@@ -39,7 +39,7 @@ test('the app plays recordings, in parts when a browser asks, and only the owner
 
 test('every line in the trips is on the recording list, in the right voice', async () => {
   const { voiceLines } = await import('../scripts/voice-lines.js'), { loadContent } = await import('../server/content.js'), { QUESTS, GOODS } = await import('../client/quests.js'), { ROLE } = await import('../client/cast.js'), { plain } = await import('../client/text.js');
-  const lines = await voiceLines(loadContent('/nonexistent')), missing = new Set(), rnd = a => a[Math.random() * a.length | 0], need = (t, w) => { if (/[ぁ-ヶ一-龠]/.test(t) && !lines.has(voiceKey(plain(t), ROLE[w] || 'n'))) missing.add(`${w || 'ミケ'}: ${plain(t)}`); };
+  const lines = await voiceLines(loadContent('/nonexistent')), missing = new Set(), asked = new Set(), rnd = a => a[Math.random() * a.length | 0], need = (t, w) => { const id = `${w}|${t}`; if (asked.has(id)) return; asked.add(id); if (/[ぁ-ヶ一-龠]/.test(t) && !lines.has(voiceKey(plain(t), ROLE[w] || 'n'))) missing.add(`${w || 'ミケ'}: ${plain(t)}`); };
   // A meaning with anything but plain English in it would leak into the Japanese.
   assert.deepEqual([...lines.values()].map(l => l.text).filter(t => /[a-zà-ž]{2,}/.test(t.replace(/Suica/g, ''))), []);
   for (const q of QUESTS) for (let k = 0; k < 3000; k++) {
