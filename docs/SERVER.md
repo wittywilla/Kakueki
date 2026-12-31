@@ -29,7 +29,7 @@ Looking around is free. Before you change anything, Kakueki asks for your passwo
 
 **Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too. Anyone studying is disconnected for a few seconds, and their answers are kept.
 
-**Connect** shows how to set up https and use Kakueki away from home, with your own addresses filled in.
+**Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
 
 ## Lessons
 

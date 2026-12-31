@@ -4,6 +4,16 @@ Kakueki starts out private: only the computer it runs on can open it. This guide
 
 **The server page can fill in your addresses for you.** Open **Settings > Manage this server > Connect** on the server computer.
 
+## The quickest way: scan a code
+
+1. On the server computer, open **Settings > Manage this server > Connect**.
+2. Choose **Let my home network in**. Kakueki asks for your password, then restarts.
+3. Point your phone's camera at the code that appears. The phone must be on the same Wi-Fi.
+
+Devices at home can also use the name `kakueki.local`, at `http://kakueki.local:4649`. Some Android phones and routers don't support names like this, so the code uses the numbered address.
+
+This way isn't encrypted, so only use it on Wi-Fi you trust. **Stop letting my home network in** turns it off again. The switch isn't available in Docker or with `SECURE_COOKIE=1`. Once you've set up https with one of the guides below, open Kakueki at its https address and the page shows a code for that instead.
+
 ## Which one should I choose?
 
 | Choose | Works away from home | Https | On the public internet | Good for |
@@ -59,10 +69,10 @@ The address can change when your router restarts. If your router lets you reserv
 
 ### 2. Write the settings file
 
-Make a new folder called `kakueki-https`. In it, save a file named exactly `Caddyfile`, with no `.txt` on the end. Use your own name and address on the first line:
+Make a new folder called `kakueki-https`. In it, save a file named exactly `Caddyfile`, with no `.txt` on the end. Keep `kakueki.local`, and put your own name and address after it:
 
 ```
-my-computer.local, 192.168.1.20 {
+kakueki.local, my-computer.local, 192.168.1.20 {
 	tls internal
 	reverse_proxy 127.0.0.1:4649
 }
@@ -166,7 +176,7 @@ A device that trusts this certificate will trust anything signed by your Caddy, 
 
 ### 6. Open Kakueki
 
-On each device, open `https://my-computer.local`, or `https://` followed by the address. There should be no warning. Then [install the app](INSTALL.md#4-install-the-app-on-each-device).
+On each device, open `https://kakueki.local`, or `https://` followed by the address. With Docker, use your computer's name instead. There should be no warning. Then [install the app](INSTALL.md#4-install-the-app-on-each-device).
 
 ## NetBird
 
@@ -182,7 +192,7 @@ On each device, open `https://my-computer.local`, or `https://` followed by the 
 3. **Add https.** Follow [Https at home](#https-at-home), and put the NetBird address on the first line of the `Caddyfile` too:
 
    ```
-   my-computer.local, 192.168.1.20, 100.74.76.17 {
+   kakueki.local, my-computer.local, 192.168.1.20, 100.74.76.17 {
    	tls internal
    	reverse_proxy 127.0.0.1:4649
    }

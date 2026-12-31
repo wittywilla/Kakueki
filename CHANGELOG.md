@@ -11,5 +11,6 @@ The first version for people to try.
 - A tutorial for new learners, and full guides to the app and the server.
 - **Report an issue** in Settings. People see everything that's sent. The owner can edit a report and post it to GitHub.
 - Real train sounds in the animated quests, recorded on Tokyo's Chūō line. The **Effects** switch turns them off.
+- **Connect** on the server page: let your home network in, then scan a code with your phone. Devices at home can also use the name `kakueki.local`.
 - Step-by-step guides for https at home and for using Kakueki away from home, on the server page and in the docs.
 - Optional downloads for natural voices (VOICEVOX) and speech recognition (Kotoba-Whisper).

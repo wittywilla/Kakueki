@@ -72,7 +72,7 @@ test('a new version goes in, keeps personal files, and can come out again', t =>
 test('the app shell lists the new pages for offline use', () => { const sw = readFileSync(new URL('../client/sw.js', import.meta.url), 'utf8'); for (const f of ['/server.js', '/report.js', '/server.css']) assert.ok(sw.includes(`'${f}'`)); });
 
 test('the server knows where other devices can find it', async () => {
-  const { whereabouts } = await import('../server/admin.js'), ip = (address, internal = false, family = 'IPv4') => ({ address, internal, family }), cards = { lo: [ip('127.0.0.1', true)], en0: [ip('192.168.1.20'), ip('fe80::1', false, 'IPv6')], en1: [ip('169.254.3.4')], wt0: [ip('100.74.76.17')] };
+  const { whereabouts } = await import('../server/home.js'), ip = (address, internal = false, family = 'IPv4') => ({ address, internal, family }), cards = { lo: [ip('127.0.0.1', true)], en0: [ip('192.168.1.20'), ip('fe80::1', false, 'IPv6')], en1: [ip('169.254.3.4')], wt0: [ip('100.74.76.17')] };
   assert.deepEqual(whereabouts(cards, 'My-Mac.lan', false, 4649), { docker: false, port: 4649, name: 'my-mac.local', home: ['192.168.1.20'], away: ['100.74.76.17'] });
   assert.deepEqual(whereabouts(cards, 'f00d', true, 4649), { docker: true, port: 4649, name: null, home: [], away: [] });
   assert.equal(whereabouts(cards, 'bad name {', false).name, null);

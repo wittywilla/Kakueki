@@ -113,6 +113,8 @@ The server page has these too, under **Settings > Manage this server > Connect**
 
 ### Plain http at home
 
+The easy way is **Let my home network in** on the server page, under **Connect**. It gives you [a code to scan](CONNECT.md#the-quickest-way-scan-a-code). The steps below do the same by hand.
+
 Nothing is encrypted on your network this way. Your password isn't sent, but someone watching could copy your sign-in or see your progress, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
 
 - **macOS and Linux:** `HOST=0.0.0.0 ./start.sh`
