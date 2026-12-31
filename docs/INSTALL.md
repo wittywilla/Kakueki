@@ -10,6 +10,7 @@ Kakueki has two parts. The **server** runs on one computer and keeps your progre
 6. [Update](#6-update)
 7. [Settings](#7-settings)
 8. [If something goes wrong](#8-if-something-goes-wrong)
+9. [Add natural voices and speech recognition](#9-add-natural-voices-and-speech-recognition)
 
 ## 1. Start the server
 
@@ -54,7 +55,7 @@ sudo useradd --system --home-dir /var/lib/kakueki --shell /usr/sbin/nologin kaku
 ```
 
 ```bash
-sudo mkdir -p /opt/kakueki && sudo cp -R package.json server client content scripts /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
+sudo mkdir -p /opt/kakueki && sudo cp -R package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md server client content scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
 ```
 
 ```bash
@@ -85,9 +86,9 @@ Settings go in a file named `.env` beside `compose.yaml`, one per line. Run `doc
 
 **Do this before you connect other devices.** The first account created becomes the owner, so anyone who can reach a new server could take it.
 
-On the server computer, open <http://localhost:4649> and create your account. After that, nobody else can sign up unless you allow it.
+On the server computer, open <http://localhost:4649> and create your account. Save the recovery code it shows you: it's how you get back in if you forget your password. After that, nobody else can sign up unless you allow it.
 
-To add someone, start the server with `ALLOW_SIGNUP=1`, let them create their account, then start it again without that setting.
+To add someone, open **Settings > Manage this server > People**, turn on **Let people create accounts**, and turn it off again once they've joined. Only the owner sees that page. The [server guide](SERVER.md) covers the rest of it.
 
 ## 3. Connect your other devices
 
@@ -205,7 +206,7 @@ A device that trusts this certificate will trust anything signed by your Caddy. 
 
 ### Plain http at home
 
-Passwords and progress cross your network unencrypted this way, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
+Nothing is encrypted on your network this way. Your password isn't sent, but someone watching could copy your sign-in or see your progress, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
 
 - **macOS and Linux:** `HOST=0.0.0.0 ./start.sh`
 - **Windows:** in Command Prompt, run `set HOST=0.0.0.0`, then `start.bat`. If Windows Firewall asks, allow private networks only.
@@ -235,7 +236,9 @@ On iPhone and iPad, the installed app keeps its data apart from Safari, so you s
 
 ## 5. Back up and restore
 
-Your accounts, progress and imported lists are all in one data folder:
+The owner can make, download and restore backups of accounts and progress under **Settings > Manage this server > Backups**. Kakueki also makes one a day and keeps the last seven. The steps below copy everything, including lesson changes.
+
+Your accounts, progress, lesson changes and imported lists are all in one data folder:
 
 | Server | Data |
 |---|---|
@@ -243,7 +246,7 @@ Your accounts, progress and imported lists are all in one data folder:
 | systemd | `/var/lib/kakueki` |
 | Docker | the `kakueki-data` volume |
 
-**Stop the server, then copy the whole folder.** Files ending in `-wal` and `-shm` belong to the database, so never copy `kakueki.db` without them. Keep backups private: they hold password hashes and everyone's study history.
+**Stop the server, then copy the whole folder.** Files ending in `-wal` and `-shm` belong to the database, so never copy `kakueki.db` without them. Keep backups private: they hold everyone's study history and hashed sign-in details.
 
 To restore, stop the server, replace the whole data folder with your copy, and start the server.
 
@@ -287,9 +290,13 @@ On a new computer, run `docker compose up -d --build` once first, so the volume 
 
 ## 6. Update
 
+If you use the start file, open **Settings > Manage this server > Updates**, choose **Check for updates**, then **Install and restart**. Kakueki makes a backup, tries the new version by itself first, and can go back afterwards. [Release channels](RELEASE-CHANNELS.md) explains the choices.
+
+With Docker or systemd, or to do it by hand:
+
 1. Make a backup.
 2. Stop the server.
-3. Replace the `server`, `client`, `content` and `scripts` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data` and `.env` alone.**
+3. Replace the `server`, `client`, `content`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
 4. Start the server. Installed apps pick up the new version the next time they open while connected.
 
 - **systemd:** in step 3, replace the copies in `/opt/kakueki`, then run the `chmod` part of the setup again.
@@ -314,7 +321,7 @@ Install Node updates as they come out if you run Kakueki without Docker.
 | `PORT` | `4649` | The port the server uses. |
 | `HOST` | `127.0.0.1` | `0.0.0.0` lets other devices connect directly. Not needed with Tailscale or Caddy. |
 | `DATA_DIR` | `data` in the Kakueki folder | Where progress is saved. |
-| `ALLOW_SIGNUP` | off | `1` lets anyone who can reach the server create an account. |
+| `ALLOW_SIGNUP` | off | `1` lets anyone who can reach the server create an account, whatever the server page says. |
 | `SECURE_COOKIE` | off | `1` when you use https. Sign in at the https address from then on, since plain http may no longer work. |
 
 How to set one:
@@ -332,5 +339,31 @@ How to set one:
 - **Another device can't connect:** check that the server is running and the computer is awake. For plain http, also check `HOST`, the firewall, and that both devices are on the same network.
 - **You sign in and it asks again:** `SECURE_COOKIE=1` is set but the address is plain http. Use the https address, or turn the setting off.
 - **It doesn't work offline:** check that the address starts with `https://`, then open the app once while connected.
-- **"Too many tries" when signing in:** wait a minute. Behind Tailscale or Caddy, all devices share this limit.
+- **"Too many tries" when signing in:** wait a minute, or up to 15 minutes after many wrong tries on one account. Behind Tailscale or Caddy, all devices share the one-minute limit.
 - **Docker says it can't write to `/data`:** this happens if you swap the volume for a folder of your own. That folder must belong to user ID 1000.
+
+## 9. Add natural voices and speech recognition
+
+Both are optional. Without them, Kakueki uses the Japanese voice built into each device, and you can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
+
+From the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
+
+1. Unpack both files. On Windows, the voices file may need [7-Zip](https://www.7-zip.org). On Linux, use `7z x` and `unzip`.
+2. Put the two folders you get in the `voice` folder inside the Kakueki folder. If there isn't one, make it. It should look like this, though the name of the voices folder depends on your system:
+
+   ```
+   Kakueki/
+     voice/
+       macos-arm64/
+       whisper/
+   ```
+
+3. Start Kakueki again. After a minute, its window says "Natural voice (VOICEVOX) is ready" and "Speech recognition (whisper.cpp) is ready".
+
+**On a Mac,** macOS blocks programs from the internet that Apple hasn't checked, and these haven't been. If you trust the files, allow just this folder: open Terminal in the Kakueki folder and run the command below, then start Kakueki again.
+
+```bash
+xattr -dr com.apple.quarantine voice
+```
+
+**On Windows,** speech recognition needs Microsoft's [Visual C++ Redistributable](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist). Many computers already have it.

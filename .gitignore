@@ -22,3 +22,7 @@ Thumbs.db
 
 # Working notes
 /docs/design-review.md
+
+# Updates waiting to go in, and the version before
+/.update/
+/.build.json

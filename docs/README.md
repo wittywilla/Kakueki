@@ -1,0 +1,15 @@
+# Kakueki documentation
+
+<img src="images/desktop.webp" width="820" alt="Kakueki on a computer, with the departure board on the left and the N5 line on the right">
+
+| Stop | Guide | It's for |
+|:---:|---|---|
+| <img src="images/stop-1.svg" width="40" alt="1"> | **[App guide](GUIDE.md)**: a step-by-step tutorial, then every part of the app | Everyone learning |
+| <img src="images/stop-2.svg" width="40" alt="2"> | **[Install](INSTALL.md)**: the server on any system, and the app on any device | Setting it up |
+| <img src="images/stop-3.svg" width="40" alt="3"> | **[Server guide](SERVER.md)**: the server page, settings, voices and commands | Server owners |
+| <img src="images/stop-4.svg" width="40" alt="4"> | **[Accounts and security](SECURITY.md)**: passwords, recovery and what's stored | Anyone curious |
+| <img src="images/stop-5.svg" width="40" alt="5"> | **[Writing lessons](CONTENT.md)**: the format of words, kanji, grammar and stories | Lesson writers |
+| <img src="images/stop-6.svg" width="40" alt="6"> | **[Changing the course](COURSE-UPDATES.md)**: edit lessons without losing progress | Lesson writers |
+| <img src="images/stop-7.svg" width="40" alt="7"> | **[Release channels](RELEASE-CHANNELS.md)**: how changes become releases | Contributors |
+
+New here? Start with [your first ten minutes](GUIDE.md#your-first-ten-minutes).

@@ -11,6 +11,8 @@ WorkingDirectory=/opt/kakueki
 # Use the path that `command -v node` prints. It cannot be inside /home.
 ExecStart=/usr/bin/node /opt/kakueki/server/index.js
 Environment=NODE_ENV=production
+# systemd starts Kakueki again after it stops to restart itself.
+Environment=KAKUEKI_RESTARTS=1
 Environment=PORT=4649
 Environment=HOST=127.0.0.1
 Environment=DATA_DIR=/var/lib/kakueki

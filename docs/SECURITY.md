@@ -1,0 +1,81 @@
+# Accounts and security
+
+**In short:** the server never receives your password. It stores nothing that can be turned back into one, and nobody can look yours up. If you forget it, you choose a new one with a code, and keep your progress.
+
+## Signing in
+
+Your device turns your password into a **key**, and sends only the key.
+
+```mermaid
+sequenceDiagram
+    participant You
+    participant Device as Your device
+    participant Server
+    You->>Device: Name and password
+    Device->>Server: Name
+    Server-->>Device: Salt (random, not secret)
+    Note over Device: Password + salt, mixed<br/>600,000 times, makes a key
+    Device->>Server: Name and key
+    Note over Server: Hashes the key again and<br/>compares it with what's stored
+    Server-->>Device: Signed in
+```
+
+| Step | How |
+|---|---|
+| On your device | PBKDF2 with SHA-256, 600,000 rounds, and a random 16-byte salt for each password |
+| On the server | scrypt (N=32768, r=8, p=3) with its own random salt. Only this result is stored |
+| If someone steals the database | They'd have to guess each password through both steps. The stored value can't be used to sign in |
+
+The server refuses any request that contains a password. New passwords need at least 10 characters, and very common ones are turned down on your device.
+
+## Getting back in
+
+| Code | Who makes it | How long it works |
+|---|---|---|
+| **Recovery code** | Your device, when you create your account | Until you use it or replace it |
+| **Reset code** | The server, when its owner chooses **Help them back in** | Once, within 24 hours |
+
+Both have about 99 random bits, far too many to guess. The server stores only a hash of each.
+
+Using either one lets you choose a new password on your device. It also signs out all your other devices and gives you a new recovery code. Your old password works until then, so asking for a code doesn't lock you out.
+
+## Guessing is slowed down
+
+- 10 wrong tries a minute from one address.
+- 20 wrong tries in 15 minutes for one account, wherever they come from.
+- A wrong name and a wrong password get the same answer, so sign-in doesn't reveal who has an account.
+
+## What the server can see
+
+Kakueki isn't end-to-end encrypted. The server reads your progress to plan your reviews and work out your statistics, so **whoever runs the server can see it**. That means:
+
+- your name, your settings, and when you joined,
+- your answers, writing progress, stories, test results and points,
+- any issue reports you send.
+
+It doesn't store recordings of your voice.
+
+## What this can't protect against
+
+- **A dishonest server.** The app comes from the server. Someone who runs one and changes its code could make it send your password. Use a server run by someone you trust, and a password you don't use anywhere else.
+- **An owner who uses a reset code themselves.** They could get into your account that way. You'd notice, because your password would stop working.
+- **Plain http.** Without https, someone on the same network could watch or change what's sent. They wouldn't see your password, but they could copy your key and sign in with it. [Set up https](INSTALL.md#3-connect-your-other-devices) for anything beyond your own computer.
+- **A device someone else controls.** Anything that can watch you type can see your password.
+
+## For server owners
+
+- Use https for every device other than the server computer.
+- Keep downloaded backups private. They hold everyone's study history.
+- Turn off **Let people create accounts** when everyone has joined.
+- Changing anything on the server page asks for your password again, then remembers for 15 minutes.
+- Kakueki has no other packages to keep up to date. Do keep Node.js or your Docker image current.
+
+## What leaves the server
+
+Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update or installs one. The optional voices run on the server, or wherever the owner points them.
+
+## Found a security problem?
+
+Please don't put the details in a public issue. [Open an issue](https://github.com/wittywilla/Kakueki/issues/new) that says only that you've found a security problem, and we'll arrange a private way to talk.
+
+The code is in [`client/secret.js`](../client/secret.js), [`client/account.js`](../client/account.js) and [`server/accounts.js`](../server/accounts.js). Its tests are in [`test/accounts.test.js`](../test/accounts.test.js).
