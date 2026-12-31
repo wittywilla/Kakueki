@@ -15,6 +15,10 @@ The course lives in plain text files in `content/`. You can edit them while peop
 
 Progress is saved for each word, kanji and grammar point, not for each lesson. That's why you can rearrange lessons freely.
 
+## From the server page
+
+The owner can edit most lessons in the app, under **Settings > Manage this server > Lessons**. Each save is checked first, and progress moves with renamed words. Those edits are kept in the data folder, apart from `content/`. The rest of this page is for editing the files themselves.
+
 ## Small changes
 
 1. Edit the files.
