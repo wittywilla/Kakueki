@@ -92,8 +92,8 @@ export const TRAIN_TYPES = TYPES;
 const CREW = [
   { id: 'penda', name: 'ペン田 係長', en: 'Section Chief Penda', jp: 'ペン田[だ] です 。 飛[と]べません=飛ぶ が 、 電車[でんしゃ] は 速[はや]い です よ 。', tr: "I'm Penda. I can't fly, but the trains are fast." },
   { id: 'penda', name: 'ペン田 係長', en: 'Section Chief Penda', jp: 'カード の 仕事[しごと] は しません=する 。 私[わたし] は 事務[じむ]=:office work です 。', tr: "I don't do cards. I'm in the office." },
-  { id: 'ponkotsu', name: 'ポンコツ3号', en: 'Ponkotsu No. 3', jp: 'ポンコツ=:heap of junk 3号[ごう]=:No. 3 です 。 ピッ … あ 、 間違[まちが]えました=間違える 。', tr: 'I am Ponkotsu No. 3. Beep... oh, wrong beep.' },
-  { id: 'ponkotsu', name: 'ポンコツ3号', en: 'Ponkotsu No. 3', jp: '私[わたし] は 新[あたら]しい ロボット です 。 昭和[しょうわ]=:the Shōwa era (1926 to 1989) から います=いる 。', tr: "I'm a brand-new robot. I've been here since the Shōwa era." },
+  { id: 'ponkotsu', name: 'ポンコツ3号', en: 'Ponkotsu No. 3', jp: 'ポンコツ 3号[ごう] です 。 ピッ … あ 、 間違[まちが]えました=間違える 。', tr: 'I am Ponkotsu No. 3. Beep... oh, wrong beep.' },
+  { id: 'ponkotsu', name: 'ポンコツ3号', en: 'Ponkotsu No. 3', jp: '私[わたし] は 新[あたら]しい ロボット です 。 昭和[しょうわ] から います=いる 。', tr: "I'm a brand-new robot. I've been here since the Shōwa era." },
   { id: 'maimai', name: 'マイマイ', en: 'Maimai the snail', jp: 'マイマイ=:snail です 。 急行[きゅうこう] が 大好[だいす]き です 。', tr: "I'm Maimai. I love express trains." },
   { id: 'maimai', name: 'マイマイ', en: 'Maimai the snail', jp: '急[いそ]いで=急ぐ 来[き]ました=来る 。 三日[みっか] かかりました=かかる 。', tr: 'I came in a hurry. It took three days.' },
   { id: 'tanuki', name: 'たぬき 駅長', en: 'Stationmaster Tanuki', jp: 'その 切符[きっぷ] 、 葉[は]っぱ=:leaf じゃない=:is not です よ ね 。', tr: "That ticket isn't a leaf, is it?" },
@@ -246,7 +246,7 @@ export const QUESTS = [
         await s.say('ミケ', 'あれ ？ 子供[こども] が 泣[な]いて います=いる 。', 'Oh? A child is crying.'); found = await s.choose('What do you do?', [{ jp: 'お母[かあ]さん は どこ です か 。', en: 'Where is your mum?', v: true, tone: 'good' }, { jp: '一緒[いっしょ] に お店[みせ] の 人[ひと] に 聞[き]きましょう=聞く 。', en: "Let's ask the staff together.", v: true, tone: 'good' }, { jp: '…', en: 'Keep shopping.', v: false, tone: 'okay', note: 'A member of staff has already seen them. Next time, try どうしましたか.' }]);
         if (found) { const [c, en] = s.pick([['赤[あか]い', 'red'], ['青[あお]い', 'blue'], ['白[しろ]い', 'white']]); await s.say('店長', 'お母[かあ]さん は どんな 服[ふく] です か 。', 'What is your mum wearing?'); await s.blank(`She's wearing a ${en} hat.`, `＿＿ 帽子[ぼうし] を かぶって います=いる 。`, s.shuffle([['赤[あか]い'], ['青[あお]い'], ['白[しろ]い']]).map(x => x[0]), c, `She's wearing a ${en} hat.|Hats take かぶる, not 着る.`); }
       } else {
-        const [a, en, bad] = s.pick([['大[おお]きい', 'bigger', '小[ちい]さい'], ['安[やす]い', 'cheaper', '高[たか]い'], ['新[あたら]しい', 'fresher', '古[ふる]い']]); await s.say('店員', 'こちら と こちら 、 どちら が いい です か 。', 'This one or this one, which would you like?'); await s.blank(`Ask for the ${en} one.`, `＿＿ 方[ほう]=:the (…) one を ください 。`, [a, bad, 'きれい'], a, `The ${en} one, please.|方 picks one of two.`);
+        const [a, en, bad] = s.pick([['大[おお]きい', 'bigger', '小[ちい]さい'], ['安[やす]い', 'cheaper', '高[たか]い'], ['新[あたら]しい', 'fresher', '古[ふる]い']]); await s.say('店員', 'こちら と こちら 、 どちら が いい です か 。', 'This one or this one, which would you like?'); await s.blank(`Ask for the ${en} one.`, `＿＿ 方[ほう]=:the one を ください 。`, [a, bad, 'きれい'], a, `The ${en} one, please.|方 picks one of two.`);
       }
       const b = await s.shop({ list: d.list, shelf, budget, sale });
       if (event === 'count' || (event !== 'where' && s.chance(.4))) {
