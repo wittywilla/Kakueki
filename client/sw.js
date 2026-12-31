@@ -1,5 +1,5 @@
 // Network first, so updates arrive at once; the cache keeps lessons and stories working offline.
-const CACHE = 'kakueki-13';
+const CACHE = 'kakueki-14';
 const SHELL = ['/', '/style.css', '/mascot.css', '/card.css', '/app.js', '/core.js', '/learn.js', '/games.js', '/conj.js', '/exam.js', '/read.js', '/progress.js', '/mascot.js', '/shop.js', '/card.js', '/kana.js', '/text.js', '/strokes.js', '/write.js', '/scenes.js', '/scenes.css', '/sound.js', '/quests.js', '/art.js', '/manga.js', '/manga-data.js', '/manga-art.js', '/course.js', '/course.css', '/report.js', '/tour.js', '/account.js', '/secret.js', '/server.js', '/qr.js', '/train.js', '/train.css', '/server.css', '/access.css', '/ime.js', '/keyboard.js', '/keyboard.css', '/placement.js', '/stops.js', '/stopgames.js', '/sounds/ride.mp3', '/sounds/stop.mp3', '/sounds/depart.mp3', '/icons/icon-192.png', '/icons/icon-512.png', '/icons/maskable-512.png', '/icons/apple-touch-icon.png', '/icon.svg', '/favicon.svg', '/manifest.webmanifest'];
 self.addEventListener('install', e => e.waitUntil(caches.open(CACHE).then(c => c.addAll(SHELL)).then(() => self.skipWaiting())));
 self.addEventListener('activate', e => e.waitUntil(caches.keys().then(ks => Promise.all(ks.filter(k => k !== CACHE).map(k => caches.delete(k)))).then(() => self.clients.claim())));
