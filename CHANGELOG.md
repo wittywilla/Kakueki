@@ -30,6 +30,7 @@ The first version for people to try.
 - Eleven new side quests. Six everyday places: the police box, the konbini's copy machine, a diner, the post office, a clinic with a pharmacy, and the ward office. Thirty conversations with your boss and coworkers, friends and neighbours. A trip with Mike Maps, our own pretend maps app, with routes, missed trains, delays and street signs. And a guide to manners on trains, around town, at the table and as a guest.
 - Four station mascots, each with their own jokes.
 - A train game: local, semi-express or express? Read the stopping chart and the sign on the train before you get on.
+- The highlight that follows the voice now covers the furigana too, in light and dark, and long lines wrap properly in Firefox.
 - Every manga speech bubble has its own sound button, and every word can be tapped.
 - Writing practice checks where each stroke sits. A stroke that keeps going wrong is shown again, and you get a few extra goes.
 - Typing at every level, from copying a short word to writing whole sentences.
