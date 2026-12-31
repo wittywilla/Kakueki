@@ -1,8 +1,10 @@
-import test from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { createHash } from 'node:crypto';
+import test, { after } from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
 import { createApp } from '../server/index.js'; import { createUpdates, newer, untar } from '../server/updates.js'; import { finishRestore } from '../server/backups.js'; import { keyOfCode } from '../server/accounts.js'; import { scrub } from '../server/log.js'; import { settle } from '../start.mjs';
 const K = s => createHash('sha256').update(s).digest('hex'), as = (name, pw) => ({ name, salt: K('s' + pw).slice(0, 32), key: K(pw), recovery: K('r' + pw) });
-const temp = t => { const d = mkdtempSync(join(tmpdir(), 'kk-admin-')); t.after(() => rmSync(d, { recursive: true, force: true, maxRetries: 5 })); return d; };
+// Removed at the very end: Windows won't delete a folder while a database in it is still open.
+const temps = [], temp = () => { const d = mkdtempSync(join(tmpdir(), 'kk-admin-')); temps.push(d); return d; };
+after(() => { for (const d of temps) rmSync(d, { recursive: true, force: true, maxRetries: 5 }); });
 async function open(t, dir, opt = {}) {
   const app = createApp({ dataDir: dir, ...opt }); await new Promise(r => app.server.listen(0, '127.0.0.1', r)); t.after(() => { app.server.close(); app.server.closeAllConnections(); try { app.db.close(); } catch {} });
   const at = `http://127.0.0.1:${app.server.address().port}/api/`, who = () => { let cookie = ''; return async (path, body) => { const r = await fetch(at + path, { method: body ? 'POST' : 'GET', headers: { 'content-type': 'application/json', cookie }, body: body && JSON.stringify(body) }); const c = r.headers.get('set-cookie'); if (c) cookie = c.split(';')[0]; return { status: r.status, ...(await r.json().catch(() => ({}))) }; }; };
