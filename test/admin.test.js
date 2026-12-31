@@ -1,6 +1,7 @@
-import test from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http';
+import test from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
-import { createApp } from '../server/index.js'; import { createUpdates, newer, untar } from '../server/updates.js'; import { finishRestore } from '../server/backups.js'; import { scrub } from '../server/log.js'; import { settle } from '../start.mjs';
+import { createApp } from '../server/index.js'; import { createUpdates, newer, untar } from '../server/updates.js'; import { finishRestore } from '../server/backups.js'; import { keyOfCode } from '../server/accounts.js'; import { scrub } from '../server/log.js'; import { settle } from '../start.mjs';
+const K = s => createHash('sha256').update(s).digest('hex'), as = (name, pw) => ({ name, salt: K('s' + pw).slice(0, 32), key: K(pw), recovery: K('r' + pw) });
 const temp = t => { const d = mkdtempSync(join(tmpdir(), 'kk-admin-')); t.after(() => rmSync(d, { recursive: true, force: true, maxRetries: 5 })); return d; };
 async function open(t, dir, opt = {}) {
   const app = createApp({ dataDir: dir, ...opt }); await new Promise(r => app.server.listen(0, '127.0.0.1', r)); t.after(() => { app.server.close(); app.server.closeAllConnections(); try { app.db.close(); } catch {} });
@@ -11,19 +12,19 @@ const tar = files => { const out = []; for (const [name, text] of Object.entries
 
 test('only the owner can manage the server, and changes need the password again', async t => {
   const { who } = await open(t, temp(t), { allowSignup: true }), a = who(), b = who();
-  await a('signup', { name: 'Owner', password: 'password-1' }); await b('signup', { name: 'Guest', password: 'password-2' });
-  assert.equal((await who()('admin')).status, 401); assert.equal((await b('admin')).status, 403); assert.equal((await b('admin/unlock', { password: 'password-2' })).status, 403); assert.equal((await b('admin/log')).status, 404);
+  await a('signup', as('Owner', 'password-1')); await b('signup', as('Guest', 'password-2'));
+  assert.equal((await who()('admin')).status, 401); assert.equal((await b('admin')).status, 403); assert.equal((await b('admin/unlock', { key: K('password-2') })).status, 403); assert.equal((await b('admin/log')).status, 404);
   const d = await a('admin'); assert.equal(d.status, 200); assert.deepEqual(d.users.map(u => [u.name, u.owner]), [['Owner', true], ['Guest', false]]); assert.ok(!JSON.stringify(d).includes('pass'));
-  const guest = d.users[1].id; assert.equal((await a('admin/user', { id: guest, do: 'reset' })).status, 423); assert.equal((await a('admin/backup?name=x.db')).status, 423); assert.equal((await a('admin/unlock', { password: 'nope' })).status, 403); assert.equal((await a('admin/unlock', { password: 'password-1' })).status, 200);
-  const { password } = await a('admin/user', { id: guest, do: 'reset' }); assert.equal((await b('state')).status, 401, 'signed out'); assert.equal((await b('login', { name: 'Guest', password })).status, 200);
+  const guest = d.users[1].id; assert.equal((await a('admin/user', { id: guest, do: 'reset' })).status, 423); assert.equal((await a('admin/backup?name=x.db')).status, 423); assert.equal((await a('admin/unlock', { key: K('nope') })).status, 403); assert.equal((await a('admin/unlock', { key: K('password-1') })).status, 200);
+  const { code } = await a('admin/user', { id: guest, do: 'reset' }); assert.equal((await b('state')).status, 200, 'nothing changes until the code is used'); const c = who(), key = await keyOfCode(code); assert.equal((await c('recover', { ...as('Guest', 'password-3'), code: key })).status, 200); assert.equal((await b('state')).status, 401, 'signed out elsewhere'); assert.equal((await c('recover', { ...as('Guest', 'password-4'), code: key })).status, 401, 'works once'); assert.equal((await b('login', as('Guest', 'password-2'))).status, 401); assert.equal((await b('login', as('Guest', 'password-3'))).status, 200);
   assert.equal((await a('admin/user', { id: d.users[0].id, do: 'remove' })).status, 400, 'the owner stays'); assert.equal((await a('admin/user', { id: guest, do: 'remove' })).status, 200); assert.equal((await a('admin')).users.length, 1); assert.ok((await a('admin')).backups.some(x => x.name.startsWith('before-removal-')));
 });
 test('the owner can open and close sign-ups without a restart', async t => {
-  const { who } = await open(t, temp(t)), a = who(); await a('signup', { name: 'Owner', password: 'password-1' }); assert.equal((await who()('signup', { name: 'B', password: 'password-2' })).status, 403);
-  await a('admin/unlock', { password: 'password-1' }); await a('admin/settings', { signup: true, channel: 'nonsense' }); assert.equal((await who()('signup', { name: 'B', password: 'password-2' })).status, 200); assert.equal((await a('admin')).channel, 'alpha');
+  const { who } = await open(t, temp(t)), a = who(); await a('signup', as('Owner', 'password-1')); assert.equal((await who()('signup', as('B', 'password-2'))).status, 403);
+  await a('admin/unlock', { key: K('password-1') }); await a('admin/settings', { signup: true, channel: 'nonsense' }); assert.equal((await who()('signup', as('B', 'password-2'))).status, 200); assert.equal((await a('admin')).channel, 'alpha');
 });
 test('lesson edits are checked, kept apart from the original, and can be undone', async t => {
-  const dir = temp(t), { who, app } = await open(t, dir), a = who(); await a('signup', { name: 'Owner', password: 'password-1' }); await a('admin/unlock', { password: 'password-1' });
+  const dir = temp(t), { who, app } = await open(t, dir), a = who(); await a('signup', as('Owner', 'password-1')); await a('admin/unlock', { key: K('password-1') });
   const file = 'vocab-n5.txt', f = await a('admin/lesson?file=' + file), row = f.text.split('\n').find(l => l && !l.startsWith('#')), [w, k, p, en] = row.split('|'), edit = (line, more) => a('admin/lesson', { file, text: f.text.replace(row, line), hash: f.hash, ...more });
   assert.equal((await a('admin/lesson?file=../server/index.js')).status, 404); assert.equal((await a('admin/lesson?file=course.json')).status, 404);
   const bad = await edit(`${w}|${k}`); assert.equal(bad.status, 422); assert.ok(bad.errors.length); assert.equal(app.content.byId.get(`v:${w}:${k}`).en, en);
@@ -34,18 +35,18 @@ test('lesson edits are checked, kept apart from the original, and can be undone'
   const h = await open(t, dir); assert.ok(h.app.content.byId.has(`v:${w}:テスト`), 'edits survive a restart');
 });
 test('undo and "use the original" bring a lesson back', async t => {
-  const { who } = await open(t, temp(t)), a = who(); await a('signup', { name: 'Owner', password: 'password-1' }); await a('admin/unlock', { password: 'password-1' }); const file = 'pitch.txt', f = await a('admin/lesson?file=' + file);
+  const { who } = await open(t, temp(t)), a = who(); await a('signup', as('Owner', 'password-1')); await a('admin/unlock', { key: K('password-1') }); const file = 'pitch.txt', f = await a('admin/lesson?file=' + file);
   const x = await a('admin/lesson', { file, text: f.text + '# one\n', hash: f.hash }), y = await a('admin/lesson', { file, text: x.text + '# two\n', hash: x.hash }); assert.equal((await a('admin/lesson', { file, do: 'undo' })).text, x.text); const o = await a('admin/lesson', { file, do: 'reset' }); assert.equal(o.text, f.text); assert.equal(o.edited, false); assert.ok(y.edited);
 });
 test('a backup can be made and restored, and a damaged one is refused', async t => {
-  const dir = temp(t), { app, who } = await open(t, dir), a = who(); await a('signup', { name: 'Owner', password: 'password-1' }); await a('admin/unlock', { password: 'password-1' }); const was = process.env.KAKUEKI_STARTER; delete process.env.KAKUEKI_STARTER; t.after(() => { if (was !== undefined) process.env.KAKUEKI_STARTER = was; });
+  const dir = temp(t), { app, who } = await open(t, dir), a = who(); await a('signup', as('Owner', 'password-1')); await a('admin/unlock', { key: K('password-1') }); const was = process.env.KAKUEKI_STARTER; delete process.env.KAKUEKI_STARTER; t.after(() => { if (was !== undefined) process.env.KAKUEKI_STARTER = was; });
   const { name } = await a('admin/backup', { do: 'make' }); assert.equal((await a('admin/backup', { do: 'restore', name: '../kakueki.db' })).status, 400); assert.equal((await a('admin/backup', { do: 'restore', name })).status, 400, 'no restart, no restore');
   const { createBackups } = await import('../server/backups.js'), b = createBackups(app.db, dir); writeFileSync(join(dir, 'backups/broken.db'), 'not a database'); assert.equal(b.restore('broken.db'), false); assert.ok(!existsSync(join(dir, 'restore-next.db')));
   app.db.exec("UPDATE users SET name='Changed'"); assert.ok(b.restore(name)); app.db.close(); assert.ok(finishRestore(dir)); const n = await open(t, dir); assert.equal(n.app.db.prepare('SELECT name FROM users').get().name, 'Owner');
   const c = createBackups(n.app.db, dir), autos = () => c.list().filter(x => x.name.startsWith('auto-')).length; c.daily(); c.daily(); assert.equal(autos(), 1, 'once a day'); assert.ok(readdirSync(join(dir, 'backups')).some(f => f.startsWith('before-restore-')));
 });
 test('reports reach the owner with only what was sent, and private details are hidden', async t => {
-  const { who } = await open(t, temp(t), { allowSignup: true }), a = who(), b = who(); await a('signup', { name: 'Owner', password: 'password-1' }); await b('signup', { name: 'Guest', password: 'password-2' });
+  const { who } = await open(t, temp(t), { allowSignup: true }), a = who(), b = who(); await a('signup', as('Owner', 'password-1')); await b('signup', as('Guest', 'password-2'));
   assert.equal((await who()('report', { text: 'hello there' })).status, 401); assert.equal((await b('report', { text: 'hi' })).status, 400); assert.equal((await b('report', { kind: 'problem', text: 'The map is blank', logs: 'from 192.168.1.20 me@example.com' })).status, 200); assert.equal((await b('report', { text: 'No logs here' })).status, 200);
   const { reports } = await a('admin/reports'); assert.equal(reports.length, 2); const r = reports.find(x => x.logs); assert.equal(r.name, 'Guest'); assert.equal(r.logs, 'from [address] [email]'); const i = await a('admin/issue?id=' + r.id); assert.ok(!JSON.stringify(i).includes('Guest')); assert.equal(i.title, 'The map is blank');
   assert.equal((await b('admin/reports')).status, 403); await a('admin/report', { id: r.id, done: true }); assert.equal((await a('admin')).reports, 1); assert.equal(scrub('/Users/someone-real/x at 127.0.0.1'), '/Users/someone/x at 127.0.0.1');

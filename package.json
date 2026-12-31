@@ -8,8 +8,9 @@
   "engines": { "node": ">=22.13" },
   "scripts": {
     "start": "node start.mjs",
-    "test": "node --test test/*.test.js",
+    "test": "node --test --test-timeout=60000 test/*.test.js",
     "import": "node scripts/import.js",
-    "course": "node scripts/course.js"
+    "course": "node scripts/course.js",
+    "reset-code": "node scripts/reset-code.js"
   }
 }

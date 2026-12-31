@@ -1,17 +1,16 @@
 // The server page: everything here is for the owner, the first account made. Anything that changes the server also asks for their password again.
 import { existsSync, readFileSync, renameSync, statfsSync, writeFileSync, createReadStream, statSync } from 'node:fs';
-import { randomBytes } from 'node:crypto';
 import { join } from 'node:path';
 import { createBackups } from './backups.js';
 import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, Fail, passHash, passOk, lessons, refresh, course, voice, envSignup, github }) {
-  const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(), tries = { n: 0, t: 0 }; let busy = false;
+export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, envSignup, github }) {
+  const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
-  const canRestart = () => process.env.KAKUEKI_STARTER === '1' || !!process.env.INVOCATION_ID || existsSync('/.dockerenv');
+  const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
   const restart = () => { setTimeout(() => { try { db.close(); } catch {} process.exit(RESTART); }, 400); };
   const plain = fn => { try { return fn(); } catch (e) { if (e.status) throw e; throw new Fail(400, e.message); } }, later = async fn => { if (busy) throw new Fail(409, 'Kakueki is already working on an update.'); busy = true; try { return await fn(); } catch (e) { throw e.status ? e : new Fail(400, e.message); } finally { busy = false; } };
   const person = id => { const u = sql('SELECT id,name FROM users WHERE id=?').get(+id || 0); if (!u) throw new Fail(404, 'No such account.'); if (isOwner(u)) throw new Fail(400, 'The owner\'s account can\'t be changed here.'); return u; };
@@ -37,10 +36,9 @@ export function createAdmin({ root, dataDir, db, sql, Fail, passHash, passOk, le
     'GET /api/admin/issue': ({ url }) => { const r = report1(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { url: ISSUES, title: scrub(r.text).split('\n')[0].slice(0, 80), text: scrub(r.text), logs: scrub(r.logs || ''), server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
     'POST /api/admin/report': ({ body }) => { const r = report1(body.id); if (body.remove) sql('DELETE FROM reports WHERE id=?').run(r.id); else sql('UPDATE reports SET status=? WHERE id=?').run(body.done ? 'done' : 'open', r.id); return { ok: true }; },
     'POST /api/admin/check-update': async () => later(() => updates.check(conf.channel)),
-    'POST /api/admin/unlock': async ({ body, user, token }) => {
-      if (tries.n >= 8 && Date.now() - tries.t < 60000) throw new Fail(429, 'Too many tries. Wait a minute, then try again.');
-      if (!await passOk(String(body.password || '').slice(0, 200), user.pass)) { tries.n = Date.now() - tries.t < 60000 ? tries.n + 1 : 1; tries.t = Date.now(); throw new Fail(403, 'That isn\'t your password.'); }
-      tries.n = 0; for (const [k, t] of unlocked) if (t < Date.now()) unlocked.delete(k); unlocked.set(token, Date.now() + UNLOCK); return { ok: true };
+    'POST /api/admin/unlock': async ({ body, user, token, req }) => {
+      accounts.need(body, 'key'); await accounts.confirm(user, body.key, req);
+      for (const [k, t] of unlocked) if (t < Date.now()) unlocked.delete(k); unlocked.set(token, Date.now() + UNLOCK); return { ok: true };
     },
   };
   const locked = {
@@ -59,7 +57,8 @@ export function createAdmin({ root, dataDir, db, sql, Fail, passHash, passOk, le
     'POST /api/admin/user': async ({ body }) => {
       const u = person(body.id);
       if (body.do === 'remove') { backups.make('before-removal'); sql('DELETE FROM users WHERE id=?').run(u.id); return { ok: true }; }
-      const password = Array.from(randomBytes(12), b => 'abcdefghjkmnpqrstuvwxyz23456789'[b % 31]).join('').replace(/(.{4})(?=.)/g, '$1-'); sql('UPDATE users SET pass=? WHERE id=?').run(await passHash(password), u.id); sql('DELETE FROM sessions WHERE user=?').run(u.id); return { password };
+      // The owner gets a one-time code to pass on, never a password. Whoever has it picks a new one on their own device.
+      return { code: await accounts.giveReset(u.id) };
     },
   };
   const addReport = ({ user, body }) => {
