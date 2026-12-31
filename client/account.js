@@ -19,7 +19,7 @@ function showCode(code, then) {
   document.querySelector('main').focus();
 }
 const page = (title, lead, ...kids) => { fill($app(), h('main.auth', mike('wave', 150), h('h1', ...title), h('p.lead', lead), ...kids, plateLine())); document.querySelector('.auth input')?.focus({ preventScroll: true }); };
-const brand = [h('span', { lang: 'ja' }, '各駅'), ' Kakueki'], link = (t, fn) => h('button.btn.quiet.wide', { type: 'button', onclick: fn }, t);
+const brand = [h('img.brandmark', { src: '/favicon.svg', width: 44, height: 44, alt: '' }), h('span', { lang: 'ja' }, '各駅'), ' Kakueki'], link = (t, fn) => h('button.btn.quiet.wide', { type: 'button', onclick: fn }, t);
 
 export function auth(st, boot, view = st.needsSetup ? 'join' : 'in') {
   const go = v => () => auth(st, boot, v);

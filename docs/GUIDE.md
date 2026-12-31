@@ -1,6 +1,6 @@
 # App guide
 
-Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's free and open source, with no subscriptions, ever.
+Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's free and open source, and you'll never need to pay for any of it. You can choose to help fund it, once or monthly, but that doesn't unlock anything.
 
 This guide starts with a tutorial, then covers each part of the app. If Kakueki isn't running yet, begin with the [install guide](INSTALL.md).
 

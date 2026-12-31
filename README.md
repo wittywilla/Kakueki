@@ -103,7 +103,7 @@ Run the tests with `npm test`. New work goes to the `testing` branch.
 
 ## ♥ Support Kakueki
 
-Kakueki is free, with no subscriptions, ever. If it helps you, [a donation](https://github.com/sponsors/wittywilla) gives its maker more time to work on it. It's always optional, and nothing is held back if you don't.
+Kakueki is free, and you'll never need to pay for any of it. If you'd like to help fund it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional and only help pay for development. They don't unlock anything.
 
 ## License
 
