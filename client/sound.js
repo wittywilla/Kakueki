@@ -1,4 +1,4 @@
-// Sound effects and background noise, all generated here. Quiet by design, and background noise always fades in.
+// Sound effects and background noise. The moving train is a public-domain recording (see CREDITS.md); the rest is generated here. Quiet by design, and background noise always fades in.
 import { muted } from './core.js';
 const LEVEL = .3;
 let ctx = null, out = null, bg = null, noiseBuf = null;
@@ -47,13 +47,23 @@ export const BEDS = {
 };
 function ready() {
   if (!effectsOn()) return false;
-  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (!out) { const lim = ctx.createDynamicsCompressor(); lim.connect(ctx.destination); out = ctx.createGain(); out.gain.value = LEVEL; out.connect(lim); } if (ctx.state === 'suspended') ctx.resume(); return true; } catch { return false; }
+  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (!out) { const lim = ctx.createDynamicsCompressor(); lim.connect(ctx.destination); out = ctx.createGain(); out.gain.value = LEVEL; out.connect(lim); } if (ctx.state === 'suspended') ctx.resume(); fetchClips(); return true; } catch { return false; }
 }
-export function sfx(name) { if (FX[name] && ready()) FX[name](ctx, out, ctx.currentTime + .01); }
+// Recordings: [file, loudness, seconds to play, seconds to fade out, where to start]. Until one has loaded, or if it can't, the generated sound plays instead.
+const CLIPS = { arrive: ['stop', .8, 6, 2.5, 4], leave: ['depart', .8, 12, 4], train: ['ride', .55] }, loaded = new Map();
+function fetchClips() { for (const [file] of Object.values(CLIPS)) if (!loaded.has(file)) { loaded.set(file, null); fetch(`/sounds/${file}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => ctx.decodeAudioData(b)).then(b => loaded.set(file, b)).catch(() => loaded.delete(file)); } }
+function clip(name, to) {
+  const [file, level, secs, fade, from = 0] = CLIPS[name] || [], b = loaded.get(file); if (!b) return null;
+  const s = ctx.createBufferSource(), g = ctx.createGain(), t = ctx.currentTime; s.buffer = b; g.gain.value = level; s.connect(g).connect(to); s.start(t, from);
+  if (secs) { g.gain.setValueAtTime(level, t + secs - fade); g.gain.linearRampToValueAtTime(0, t + secs); s.stop(t + secs); } else { s.loop = true; s.loopStart = .06; s.loopEnd = b.duration - .06; }
+  return s;
+}
+export function sfx(name) { if (FX[name] && ready() && !clip(name, out)) FX[name](ctx, out, ctx.currentTime + .01); }
 export function ambience(name) {
   if (bg) { const { g, nodes, timer } = bg; bg = null; clearInterval(timer); g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { nodes.forEach(n => { try { n.stop(); } catch {} }); g.disconnect(); }, 1500); }
   const b = BEDS[name]; if (!b || !ready()) return;
   const g = ctx.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(1, ctx.currentTime, 1.2); g.connect(out);
+  const real = clip(name, g); if (real) { bg = { g, nodes: [real, name === 'train' && clip('leave', g)].filter(Boolean), timer: 0 }; return; }
   bg = { g, nodes: b.bed(ctx, g), timer: setInterval(() => ctx.state === 'running' && !document.hidden && b.event(ctx, g, ctx.currentTime + .05), b.every * 1000) };
 }
 document.addEventListener('visibilitychange', () => { if (!ctx) return; if (document.hidden) ctx.suspend(); else if (effectsOn()) ctx.resume(); });

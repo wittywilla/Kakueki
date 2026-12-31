@@ -1,11 +1,18 @@
 // The server page: everything here is for the owner, the first account made. Anything that changes the server also asks for their password again.
 import { existsSync, readFileSync, renameSync, statfsSync, writeFileSync, createReadStream, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { hostname, networkInterfaces } from 'node:os';
 import { createBackups } from './backups.js';
 import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
+// Where other devices might find this computer. In Docker only the container's own addresses are visible, so none are given.
+export function whereabouts(cards = networkInterfaces(), name = hostname(), docker = existsSync('/.dockerenv'), port = +(process.env.PORT || 4649)) {
+  const all = docker ? [] : Object.values(cards).flat().filter(a => a.family === 'IPv4' && !a.internal && !a.address.startsWith('169.254.')).map(a => a.address), isPrivateNet = a => /^100\.(6[4-9]|[7-9]\d|1[01]\d|12[0-7])\./.test(a);
+  const host = name.split('.')[0].toLowerCase();
+  return { docker, port, name: docker || !/^[a-z0-9-]+$/.test(host) ? null : host + '.local', home: all.filter(a => !isPrivateNet(a)), away: all.filter(isPrivateNet) };
+}
 export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, envSignup, github }) {
   const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
@@ -22,7 +29,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     'GET /api/admin': ({ token }) => {
       let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
       return {
-        unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(),
+        unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
         channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup,
         course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
         reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,

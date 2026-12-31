@@ -58,7 +58,7 @@ There's nothing else to install. If you prefer Docker:
 docker compose up -d --build
 ```
 
-[The install guide](docs/INSTALL.md) covers phones and tablets, secure access away from home, and running it all the time.
+[The install guide](docs/INSTALL.md) covers every system and running it all the time. [Connecting your devices](docs/CONNECT.md) sets up https and secure access away from home.
 
 ## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> 駅長室 · Run it your way
 

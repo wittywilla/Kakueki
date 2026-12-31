@@ -10,3 +10,9 @@ test('every link and picture in the documentation leads somewhere', () => {
   }
   assert.deepEqual(bad, []);
 });
+
+test('every recording in the app is credited, served as sound, and kept for offline use', async () => {
+  const { readdirSync, readFileSync } = await import('node:fs'), root = new URL('..', import.meta.url), text = f => readFileSync(new URL(f, root), 'utf8'), sw = text('client/sw.js'), js = text('client/sound.js');
+  const files = readdirSync(new URL('client/sounds', root)); assert.ok(files.length && text('CREDITS.md').includes('client/sounds/') && text('server/index.js').includes("'.mp3': 'audio/mpeg'"));
+  for (const f of files) { assert.ok(sw.includes(`'/sounds/${f}'`), f + ' is missing from sw.js'); assert.ok(js.includes(`'${f.replace('.mp3', '')}'`), f + ' is never played'); }
+});
