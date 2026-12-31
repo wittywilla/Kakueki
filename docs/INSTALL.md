@@ -86,9 +86,9 @@ Settings go in a file named `.env` beside `compose.yaml`, one per line. Run `doc
 
 **Do this before you connect other devices.** The first account created becomes the owner, so anyone who can reach a new server could take it.
 
-On the server computer, open <http://localhost:4649> and create your account. After that, nobody else can sign up unless you allow it.
+On the server computer, open <http://localhost:4649> and create your account. Save the recovery code it shows you: it's how you get back in if you forget your password. After that, nobody else can sign up unless you allow it.
 
-To add someone, open **Settings > Manage this server > People**, turn on **Let people create accounts**, and turn it off again once they've joined. Only the owner sees that page.
+To add someone, open **Settings > Manage this server > People**, turn on **Let people create accounts**, and turn it off again once they've joined. Only the owner sees that page. The [server guide](SERVER.md) covers the rest of it.
 
 ## 3. Connect your other devices
 
@@ -206,7 +206,7 @@ A device that trusts this certificate will trust anything signed by your Caddy. 
 
 ### Plain http at home
 
-Passwords and progress cross your network unencrypted this way, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
+Nothing is encrypted on your network this way. Your password isn't sent, but someone watching could copy your sign-in or see your progress, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
 
 - **macOS and Linux:** `HOST=0.0.0.0 ./start.sh`
 - **Windows:** in Command Prompt, run `set HOST=0.0.0.0`, then `start.bat`. If Windows Firewall asks, allow private networks only.
@@ -246,7 +246,7 @@ Your accounts, progress, lesson changes and imported lists are all in one data f
 | systemd | `/var/lib/kakueki` |
 | Docker | the `kakueki-data` volume |
 
-**Stop the server, then copy the whole folder.** Files ending in `-wal` and `-shm` belong to the database, so never copy `kakueki.db` without them. Keep backups private: they hold password hashes and everyone's study history.
+**Stop the server, then copy the whole folder.** Files ending in `-wal` and `-shm` belong to the database, so never copy `kakueki.db` without them. Keep backups private: they hold everyone's study history and hashed sign-in details.
 
 To restore, stop the server, replace the whole data folder with your copy, and start the server.
 
@@ -339,12 +339,12 @@ How to set one:
 - **Another device can't connect:** check that the server is running and the computer is awake. For plain http, also check `HOST`, the firewall, and that both devices are on the same network.
 - **You sign in and it asks again:** `SECURE_COOKIE=1` is set but the address is plain http. Use the https address, or turn the setting off.
 - **It doesn't work offline:** check that the address starts with `https://`, then open the app once while connected.
-- **"Too many tries" when signing in:** wait a minute. Behind Tailscale or Caddy, all devices share this limit.
+- **"Too many tries" when signing in:** wait a minute, or up to 15 minutes after many wrong tries on one account. Behind Tailscale or Caddy, all devices share the one-minute limit.
 - **Docker says it can't write to `/data`:** this happens if you swap the volume for a folder of your own. That folder must belong to user ID 1000.
 
 ## 9. Add natural voices and speech recognition
 
-Both are optional. Without them, Kakueki uses the Japanese voice built into each device, and you can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [README](../README.md#natural-voice-and-voice-practice-optional) explains.
+Both are optional. Without them, Kakueki uses the Japanese voice built into each device, and you can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
 
 From the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
 

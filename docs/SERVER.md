@@ -1,0 +1,212 @@
+# Server guide
+
+The server keeps everyone's progress and sends the app to their devices. This guide covers what it can do once it's running. To set it up, see the [install guide](INSTALL.md).
+
+[What you get](#what-you-get) · [Server page](#the-server-page) · [Lessons](#lessons) · [Updates](#updates) · [People](#people) · [Backups](#backups) · [Reports](#reports) · [Log](#log) · [Voices](#natural-voices-and-speech-recognition) · [Settings](#settings) · [Files](#where-things-are-kept) · [Commands](#commands) · [Troubleshooting](#troubleshooting)
+
+## What you get
+
+| | |
+|---|---|
+| **One small program** | It needs Node.js 22.13 or later, or Docker. There's no separate database and nothing else to install. |
+| **Any computer** | macOS, Windows, Linux or Docker, on Intel, AMD or 64-bit ARM. |
+| **Any device** | People open it in a browser, and can install it as an app on phones, tablets and computers. |
+| **Several people** | Everyone has their own account, progress and settings. |
+| **Offline study** | Devices keep the lessons, and send their answers when they're back. |
+| **Live lesson edits** | Change the course while people use it, without losing anyone's progress. |
+| **Safe updates** | Each one is tried out first, and you can go back. |
+| **Natural voices** | Optional Japanese speech and speech recognition, both on your own computer. |
+
+At first, only the server computer can reach it. [Connect your other devices](INSTALL.md#3-connect-your-other-devices) when you're ready.
+
+## The server page
+
+<img src="images/server-overview.webp" width="820" alt="The server page's overview, with the version, accounts, last backup and free space">
+
+The first account made on a server is its **owner**. Only they see **Settings > Manage this server**.
+
+Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
+
+**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too. Anyone studying is disconnected for a few seconds, and their answers are kept.
+
+## Lessons
+
+<img src="images/server-editor.webp" width="820" alt="The lesson editor, with the N5 words open and a note on how lines are written">
+
+1. Choose a file, such as **N5 words**.
+2. Find a word and edit its line. **How lines are written** shows the format.
+3. Choose **Check and save**.
+
+Kakueki checks the whole course before anything changes. If there's a mistake, it tells you what and where, and learners keep the version that works. If you rename or remove a word that people have studied, it shows where their progress will go and asks you first.
+
+- **Undo last save** goes back a step. The last 20 versions of each file are kept.
+- **Use the original** takes out your changes to that file.
+- Updates never overwrite your changes. If the original has improved since, the list says **Newer original available**.
+
+You can edit words, kanji, grammar, daily life, Tokyo speech, pitch accent and stories. Practice tests, manga and games can't be edited here yet.
+
+[Writing lessons](CONTENT.md) describes every format. [Changing the course](COURSE-UPDATES.md) covers bigger changes.
+
+## Updates
+
+<img src="images/server-updates.webp" width="820" alt="The updates screen, with a button to check for updates and a choice of five channels">
+
+Choose where updates come from:
+
+| Channel | What you get |
+|---|---|
+| **Stable** | Versions for everyday use. *None yet* |
+| **Beta** | Nearly finished versions. *None yet* |
+| **Alpha** | Numbered early versions. **The usual choice for now** |
+| **Nightly** | New features that worked on Testing |
+| **Testing** | The newest changes. Expect things to break |
+
+Then choose **Check for updates** and **Install and restart**. Kakueki:
+
+1. downloads the version from GitHub,
+2. starts it by itself on a copy of the database, to see that it works,
+3. backs up everyone's progress,
+4. switches over and restarts.
+
+If the test fails, nothing changes. If the new version stops within its first minute, the old one comes back by itself. **Go back to the last version** undoes an update later, and keeps progress made since.
+
+Kakueki never checks by itself. It contacts GitHub only when you press a button here.
+
+This works when you use the start file. With Docker, systemd or a Git checkout, [update by hand](INSTALL.md#6-update).
+
+## People
+
+<img src="images/server-people.webp" width="820" alt="The people screen, with a switch for new accounts and a list of three people">
+
+**To add someone,** turn on **Let people create accounts**, send them your address, and turn it off once they've joined. While it's on, anyone who can reach the server can join.
+
+**If someone's locked out,** choose **Help them back in**. You get a code that works once, for 24 hours. Give it to them yourself, in person or in a message you trust. On the sign-in page they choose **I forgot my password** and pick a new one. You never see it, and their progress is kept.
+
+**To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
+
+**If you're locked out yourself,** use your recovery code. If you've lost that too, run this in the Kakueki folder on the server computer, with your own account name:
+
+```bash
+npm run reset-code -- "Your name"
+```
+
+With Docker, use `docker compose exec kakueki node scripts/reset-code.js "Your name"`. With systemd:
+
+```bash
+sudo -u kakueki env DATA_DIR=/var/lib/kakueki node /opt/kakueki/scripts/reset-code.js "Your name"
+```
+
+## Backups
+
+<img src="images/server-backups.webp" width="820" alt="The backups screen, with a daily backup switch and buttons to download, restore or delete">
+
+Each backup holds every account and everyone's progress. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone.
+
+- **Download** one now and then, and keep it on another device. The backups are on the same disk as the server, so they won't help if that disk fails.
+- **Restore** first saves how things are now, then goes back and restarts.
+
+Lesson changes aren't in these backups. To copy everything, [copy the data folder](INSTALL.md#5-back-up-and-restore).
+
+## Reports
+
+<img src="images/server-reports.webp" width="820" alt="The reports screen, with a problem and a lesson mistake waiting">
+
+**Report an issue** in the app sends reports here. Nobody else sees them.
+
+To pass one on to the people who make Kakueki, choose **Post to GitHub**:
+
+1. Edit the title and description.
+2. Choose which technical details to include: what the reporter sent, and warnings from the server around that time. The second is off until you turn it on.
+3. Read the box at the bottom. It's exactly what will be posted.
+4. Choose **Open GitHub**. Nothing is public until you press GitHub's own button.
+
+The reporter's name is never included. Kakueki also hides network addresses, email addresses, keys and home folder names, but it can't recognise everything, so do check.
+
+## Log
+
+The last few hundred things the server has said since it started, with private details hidden. It's in memory only, and is gone after a restart.
+
+## Natural voices and speech recognition
+
+Both are optional, and run on your server.
+
+| | What it adds | Made with |
+|---|---|---|
+| **Voices** | Natural speech, with exact pitch accents for Pitch check | [VOICEVOX](https://voicevox.hiroshiba.jp) |
+| **Speech** | Checks what people say in Echo | [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) on [whisper.cpp](https://github.com/ggml-org/whisper.cpp) |
+
+The easy way is the two downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases). [Unpack them into the `voice` folder](INSTALL.md#9-add-natural-voices-and-speech-recognition), and Kakueki starts and stops them for you.
+
+You can also run them yourself, on this computer or another one, and set `TTS_URL` and `STT_URL`:
+
+```bash
+docker run --rm -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-latest
+```
+
+```bash
+whisper-server -m ggml-kotoba-whisper-v2.0-q5_0.bin -l ja --port 8090
+```
+
+Set `VOICE_ENGINES=0` to leave both off.
+
+**Credits and terms.** VOICEVOX asks for a visible credit, which Settings shows. Each voice also has its own rules for the audio it makes. Kakueki leaves out the seven voices that ask for permission first for company use, commercial use or games. [CREDITS.md](../CREDITS.md) has the details.
+
+**Privacy.** Recordings go to your server, are checked, and aren't stored. Speech that's been made is kept in the data folder, so it plays at once next time.
+
+## Settings
+
+Most things are on the server page. These are set when the server starts. [How to set one](INSTALL.md#7-settings) on each system.
+
+| Name | Default | What it does |
+|---|---|---|
+| `PORT` | `4649` | The port. 4649 can be read *yo-ro-shi-ku*. |
+| `HOST` | `127.0.0.1` | `0.0.0.0` lets other devices connect directly. |
+| `DATA_DIR` | `data` | Where everything is saved. |
+| `ALLOW_SIGNUP` | off | `1` always lets people create accounts, whatever the server page says. |
+| `SECURE_COOKIE` | off | `1` when you use https. |
+| `CONTENT_DIR` | `content` | A different course folder, for trying out changes. |
+| `TTS_URL` | none | A VOICEVOX engine, such as `http://127.0.0.1:50021`. |
+| `STT_URL` | none | A whisper.cpp server, such as `http://127.0.0.1:8090`. |
+| `VOICE_ENGINES` | on | `0` stops Kakueki starting the voices itself. |
+
+Docker uses `KAKUEKI_PORT` and `KAKUEKI_BIND` in place of the first two.
+
+## Where things are kept
+
+Everything personal is in the **data folder**:
+
+| File or folder | What's in it |
+|---|---|
+| `kakueki.db` | Accounts, progress and reports. Its `-wal` and `-shm` files belong with it |
+| `backups/` | Backups |
+| `lessons/` | Your lesson changes |
+| `lessons-history/` | Earlier versions of them, for Undo |
+| `server.json` | Your channel, sign-ups and daily backup choices |
+
+In the Kakueki folder, `content` is the built-in course, `voice` holds the optional voices, and `.update` keeps the version before the last update.
+
+## Commands
+
+Run these in the Kakueki folder.
+
+| Command | What it does |
+|---|---|
+| `npm start` | Starts the server |
+| `npm run reset-code -- "Name"` | Makes a one-time code for someone who's locked out |
+| `npm run course -- check` | Checks the lessons for mistakes and lost progress |
+| `npm run course -- release "Name" "What's new"` | Records a new version of the course |
+| `npm run import -- vocab N4 words.csv` | Adds a word list |
+| `npm run import -- kanji kanji.json` | Adds kanji |
+| `npm run import -- strokes path/to/kanji` | Adds stroke order from [KanjiVG](https://github.com/KanjiVG/kanjivg/releases), for kanji you've added |
+| `npm test` | Runs the tests |
+
+## Troubleshooting
+
+| What you see | What to do |
+|---|---|
+| **The course has a mistake in it** | Someone edited the files in `content`. Learners still have the last version that worked. Run `npm run course -- check` to find the line. |
+| **Set up, but not answering** beside the voices | They can take a minute to start. If it lasts, look at the log. On a Mac, see the note about [blocked programs](INSTALL.md#9-add-natural-voices-and-speech-recognition). |
+| **This copy is a Git checkout** | Update it with Git, not from the server page. |
+| **No Restart or Restore button** | Kakueki was started without the start file. Use `npm start`, or restart it yourself. |
+
+[The install guide](INSTALL.md#8-if-something-goes-wrong) covers problems with starting, connecting and signing in.

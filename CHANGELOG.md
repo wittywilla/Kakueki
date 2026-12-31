@@ -7,5 +7,7 @@ The first version for people to try.
 - Lessons for N5 to N1, kana, daily life and Tokyo speech, with reviews that adapt to your memory.
 - Stories, manga, animated quests, games, writing practice, placement, and original practice questions in the style of the JLPT.
 - A server page for the owner: edit lessons, install updates and choose their channel, manage accounts, make and restore backups, and read the log.
+- Passwords that never leave your device, recovery codes, and one-time reset codes from the owner.
+- A tutorial for new learners, and full guides to the app and the server.
 - **Report an issue** in Settings. People see everything that's sent. The owner can edit a report and post it to GitHub.
 - Optional downloads for natural voices (VOICEVOX) and speech recognition (Kotoba-Whisper).

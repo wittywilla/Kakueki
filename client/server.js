@@ -44,6 +44,7 @@ const VIEW = {
   async lessons(d, again, page, file) {
     if (file) return editor(decodeURIComponent(file));
     const group = [['Words', f => f.startsWith('vocab')], ['Kanji and grammar', f => /^(kanji|grammar)/.test(f)], ['Speaking', f => /^(ekimae|tokyo|pitch)/.test(f)], ['Stories', f => f.startsWith('journeys')], ['Advanced', f => f === 'moves.txt']];
+    const level = f => +(/n(\d)/.exec(f)?.[1] || 0), part = f => +(/-(\d+)\.txt$/.exec(f)?.[1] || 1); d.lessons.sort((a, b) => level(b.file) - level(a.file) || part(a.file) - part(b.file)); // N5 first, as on the map
     return [h('p', 'Change any lesson here. Your changes are checked before they go live, and updates never overwrite them. Practice tests, manga and games can\'t be edited here yet.'), ...group.map(([t, f]) => panel(t, h('ul.svlist', d.lessons.filter(l => f(l.file)).map(l => h('li', h('a', { href: '#/server/lessons/' + encodeURIComponent(l.file) }, h('strong', LESSON(l.file)), l.updated ? h('span.svtag', 'Changed by you. Newer original available') : l.edited && h('span.svtag', 'Changed by you')))))))];
   },
   async updates(d, again, page) {
