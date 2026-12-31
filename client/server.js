@@ -1,4 +1,5 @@
 // The server page, for the owner: lessons, updates, people, backups, reports and the log.
+import { plate } from './plate.js';
 import { h, add, fill, api, S, sheet, toast } from './core.js';
 import { keyFor } from './account.js';
 import { qrPicture } from './qr.js';
@@ -31,7 +32,7 @@ async function comeBack(page, msg) {
 export async function serverPage(page, tab = 'overview', arg) {
   if (!S.user?.owner) return void add(page, h('h1', 'Server'), h('p', 'Only the server\'s owner can open this page.'));
   if (!TABS.some(t => t[0] === tab)) tab = 'overview'; let d; const body = h('div', h('p.muted', 'Loading…'));
-  add(page, h('h1', 'Server'), h('nav.lines.svtabs', { 'aria-label': 'Server' }, TABS.map(([id, t]) => h('a', { href: '#/server/' + id, 'aria-current': id === tab ? 'page' : null }, t))), body);
+  add(page, h('h1', 'Server'), h('nav.lines.svtabs', { 'aria-label': 'Server' }, TABS.map(([id, t]) => h('a', { href: '#/server/' + id, 'aria-current': id === tab ? 'page' : null }, t))), body, tab === 'overview' && plate());
   const again = async () => { try { d = await api('admin'); fill(body, ...[await VIEW[tab](d, again, page, arg)].flat()); } catch (e) { fill(body, h('div.panel', h('p', e.status ? e.message : 'The server isn\'t answering.'))); } }; await again();
 }
 const guides = channel => `https://github.com/wittywilla/Kakueki/blob/${['nightly', 'testing'].includes(channel) ? channel : 'alpha'}/docs/CONNECT.md`;

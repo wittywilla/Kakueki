@@ -1,4 +1,5 @@
 // Signing in, creating an account, and getting back in without a password.
+import { plateLine } from './plate.js';
 import { h, fill, $app, api, S, sheet, toast } from './core.js';
 import { mike } from './mascot.js';
 import { passwordKey, codeKey, newCode, random, weakness, MIN } from './secret.js';
@@ -17,7 +18,7 @@ function showCode(code, then) {
   fill($app(), h('main.auth', { tabindex: -1 }, mike('happy', 120), h('h1', 'Your recovery code'), h('p', 'This lets you back in if you forget your password. Write it down or keep it in a password manager. It\'s only shown now.'), h('div.panel.form', h('p.svpass', { translate: 'no' }, code), h('div.svacts', navigator.clipboard && h('button.btn', { onclick: async () => { await navigator.clipboard.writeText(text); toast('Copied.'); } }, 'Copy'), h('a.btn', { download: 'kakueki-recovery-code.txt', href: 'data:text/plain;charset=utf-8,' + encodeURIComponent(text + '\n') }, 'Save as a file')), h('label.switch', ok, h('span', h('strong', 'I\'ve saved it'), h('small', 'Even the owner of this server can\'t look it up.'))), next)));
   document.querySelector('main').focus();
 }
-const page = (title, lead, ...kids) => { fill($app(), h('main.auth', mike('wave', 150), h('h1', ...title), h('p.lead', lead), ...kids)); document.querySelector('.auth input')?.focus({ preventScroll: true }); };
+const page = (title, lead, ...kids) => { fill($app(), h('main.auth', mike('wave', 150), h('h1', ...title), h('p.lead', lead), ...kids, plateLine())); document.querySelector('.auth input')?.focus({ preventScroll: true }); };
 const brand = [h('span', { lang: 'ja' }, '各駅'), ' Kakueki'], link = (t, fn) => h('button.btn.quiet.wide', { type: 'button', onclick: fn }, t);
 
 export function auth(st, boot, view = st.needsSetup ? 'join' : 'in') {

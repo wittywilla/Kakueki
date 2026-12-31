@@ -96,6 +96,10 @@ Lessons are plain text files, so you can fix a sentence without knowing how to c
 
 Run the tests with `npm test`. New work goes to the `testing` branch.
 
+## 製造銘板 · Builder's plate
+
+**Kakueki is built with heavy use of AI.** AI wrote most of the code, lessons, stories and documentation, and drew most of the pictures. The Japanese voices are computer-generated. It can get things wrong, so please [open an issue](https://github.com/wittywilla/Kakueki/issues) if you find a mistake. [CREDITS.md](CREDITS.md) lists the work by other people that Kakueki uses.
+
 ## License
 
 The code is under [MPL 2.0](LICENSE). The lessons, stories and artwork are under [CC BY-SA 4.0](LICENSE-CONTENT). [CREDITS.md](CREDITS.md) lists what falls under each, the rules for the name and logo, and the other people's work that Kakueki uses.
