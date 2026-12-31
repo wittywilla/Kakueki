@@ -1,14 +1,15 @@
 // The server page: everything here is for the owner, the first account made. Anything that changes the server also asks for their password again.
 import { existsSync, readFileSync, renameSync, statfsSync, writeFileSync, createReadStream, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { announce, loopback, phoneLink, whereabouts } from './home.js';
 import { createBackups } from './backups.js';
 import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, envSignup, github }) {
+export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
-  const conf = { channel: 'alpha', signup: false, autoBackup: true, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
+  const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
   const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
   const restart = () => { setTimeout(() => { try { db.close(); } catch {} process.exit(RESTART); }, 400); };
@@ -18,12 +19,14 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
   const report1 = id => { const r = sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user WHERE r.id=?').get(+id || 0); if (!r) throw new Fail(404, 'That report is gone.'); return r; };
 
   // "open" routes only need the owner to be signed in. The rest need the password from the last 15 minutes too.
+  let known = null; // what kakueki.local is up to
   const open = {
+    'GET /api/admin/nearby': async () => ({ link: await phoneLink({ host: address()?.address, secure }), name: known?.name || null, listening: !loopback(address()?.address) }),
     'GET /api/admin': ({ token }) => {
       let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
       return {
-        unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(),
-        channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup,
+        unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
+        channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, secure,
         course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
         reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
         users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0 })),
@@ -42,7 +45,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     },
   };
   const locked = {
-    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; for (const k of ['signup', 'autoBackup']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
+    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; for (const k of ['signup', 'autoBackup', 'home']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
     'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(body.file) : body.do === 'reset' ? lessons.reset(body.file) : lessons.save(body.file, String(body.text ?? ''), body.hash, body.keep === true); refresh(); return r; }),
     'POST /api/admin/install-update': async () => later(async () => { const u = await updates.prepare(conf.channel); backups.make('before-update'); restart(); return { version: u.version }; }),
     'POST /api/admin/go-back': () => { if (!updates.canGoBack()) throw new Fail(400, 'There\'s no earlier version to go back to.'); backups.make('before-update'); updates.goBack(); restart(); return { ok: true }; },
@@ -68,7 +71,10 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
   };
   const tick = () => { try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
   return {
-    isOwner, addReport, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
+    isOwner, addReport,
+    // The owner can let the home network in from the server page. A trial run of an update never does.
+    host: asked => (conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
+    greet: async () => { if (process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
     handler(key, user, token) {
       const fn = open[key] || locked[key]; if (!fn) return null; if (!isOwner(user)) throw new Fail(403, 'Only the server\'s owner can do that.');
       if (locked[key] && !((unlocked.get(token) || 0) > Date.now())) throw new Fail(423, 'Enter your password to make changes.'); return fn;

@@ -1,6 +1,6 @@
 # A public domain gets a public certificate. A home name ending in .local,
 # .internal or .home.arpa gets one from Caddy's own authority, which each
-# device must be told to trust. See docs/INSTALL.md.
+# device must be told to trust. See docs/CONNECT.md.
 {$KAKUEKI_DOMAIN} {
 	reverse_proxy kakueki:4649
 }

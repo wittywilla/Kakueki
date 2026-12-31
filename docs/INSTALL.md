@@ -103,108 +103,17 @@ At first, only the server computer can open Kakueki. Phones and tablets work bes
 
 `localhost` always means "this device", so it only helps on the server computer.
 
-| Choose | When |
-|---|---|
-| [Tailscale](#tailscale) | You want the easiest https, at home and away. Recommended. |
-| [Caddy with your own domain](#caddy-with-your-own-domain) | You have a domain and want a normal web address. |
-| [Caddy with a home name](#caddy-with-a-home-name) | You want everything to stay on your home network. |
-| [Plain http](#plain-http-at-home) | You only need to study while connected at home. |
+**[Connecting your devices](CONNECT.md)** has a step-by-step guide for each way to do it:
 
-### Tailscale
+- [Tailscale](CONNECT.md#tailscale), the easiest, at home and away
+- [Https at home](CONNECT.md#https-at-home), with nothing leaving your network
+- [NetBird](CONNECT.md#netbird), [ZeroTier](CONNECT.md#zerotier), [WireGuard](CONNECT.md#wireguard), [Cloudflare Tunnel](CONNECT.md#cloudflare-tunnel) and [your own domain](CONNECT.md#your-own-domain)
 
-[Tailscale](https://tailscale.com/download) is a private network between your own devices. Kakueki stays off the public internet.
-
-1. Install Tailscale on the server computer and on each device, and sign in to the same account.
-2. In the Tailscale admin console, open [DNS](https://console.tailscale.com/admin/dns). Turn on MagicDNS if it is off, then choose **Enable HTTPS** under HTTPS Certificates. This puts your computer's name in a public certificate list, so rename the computer first if its name is private.
-3. Start Kakueki with `SECURE_COOKIE=1` and leave `HOST` alone. [Settings](#7-settings) shows how on each system.
-4. On the server computer, run:
-
-```bash
-tailscale serve --bg 4649
-```
-
-It prints an address like `https://my-computer.tail1234.ts.net`. Open that on every device. It keeps working after a restart, as long as Kakueki is running too.
-
-`tailscale serve status` shows the address, and `tailscale serve reset` turns off everything Serve is sharing. Don't use `tailscale funnel`, which puts the server on the public internet.
-
-### Caddy with your own domain
-
-Caddy gets and renews the certificate for you. These steps use Docker.
-
-1. Create your account first, as in [step 2](#2-create-your-account).
-2. Point your domain's DNS record at your public IP address.
-3. Forward ports 80 and 443 from your router to the server computer.
-4. Put your domain in `.env`:
-
-   ```
-   KAKUEKI_DOMAIN=kakueki.example.com
-   ```
-
-5. Start both services:
-
-```bash
-docker compose -f compose.yaml -f compose.https.yaml up -d --build
-```
-
-Anyone on the internet can now reach your sign-in page, so use a long password and leave `ALLOW_SIGNUP` off.
-
-Use both `-f` options in every later `docker compose` command. To avoid typing them, add this line to `.env` (on Windows, use `;` instead of `:`):
-
-```
-COMPOSE_FILE=compose.yaml:compose.https.yaml
-```
-
-Without Docker, [install Caddy](https://caddyserver.com/docs/install), start Kakueki with `SECURE_COOKIE=1`, and use this Caddyfile:
-
-```
-kakueki.example.com {
-	reverse_proxy 127.0.0.1:4649
-}
-```
-
-### Caddy with a home name
-
-Follow the Docker steps above, but skip the DNS and router steps. For the name, use one your devices can already find, such as the server computer's `.local` name:
-
-```
-KAKUEKI_DOMAIN=my-computer.local
-```
-
-Check that `https://my-computer.local` reaches the server from each device. A certificate warning is expected at this point. If the name isn't found, add a name ending in `.home.arpa` to your router's DNS and use that.
-
-Caddy makes the certificate itself, so every device must be told to trust it. Copy Caddy's root certificate out of the container:
-
-```bash
-docker compose -f compose.yaml -f compose.https.yaml cp caddy:/data/caddy/pki/authorities/local/root.crt ./root.crt
-```
-
-Send `root.crt` to each device, then:
-
-- **iPhone and iPad:** open the file and install the profile in Settings. Then go to Settings > General > About > Certificate Trust Settings and turn on full trust for it.
-- **Android:** search Settings for "CA certificate" and install the file. The menu differs between phones.
-- **macOS:**
-
-  ```bash
-  sudo security add-trusted-cert -d -r trustRoot -k /Library/Keychains/System.keychain root.crt
-  ```
-
-- **Windows,** in a Command Prompt opened as administrator:
-
-  ```bash
-  certutil -addstore -f "ROOT" root.crt
-  ```
-
-- **Debian and Ubuntu:**
-
-  ```bash
-  sudo cp root.crt /usr/local/share/ca-certificates/kakueki.crt && sudo update-ca-certificates
-  ```
-
-Some browsers, Firefox among them, keep their own list and need `root.crt` imported in their certificate settings.
-
-A device that trusts this certificate will trust anything signed by your Caddy. Only install it on your own devices, and never share the rest of Caddy's data volume.
+The server page has these too, under **Settings > Manage this server > Connect**, with your own addresses filled in.
 
 ### Plain http at home
+
+The easy way is **Let my home network in** on the server page, under **Connect**. It gives you [a code to scan](CONNECT.md#the-quickest-way-scan-a-code). The steps below do the same by hand.
 
 Nothing is encrypted on your network this way. Your password isn't sent, but someone watching could copy your sign-in or see your progress, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
 
