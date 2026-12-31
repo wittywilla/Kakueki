@@ -59,7 +59,7 @@ It doesn't store recordings of your voice.
 
 - **A dishonest server.** The app comes from the server. Someone who runs one and changes its code could make it send your password. Use a server run by someone you trust, and a password you don't use anywhere else.
 - **An owner who uses a reset code themselves.** They could get into your account that way. You'd notice, because your password would stop working.
-- **Plain http.** Without https, someone on the same network could watch or change what's sent. They wouldn't see your password, but they could copy your key and sign in with it. [Set up https](INSTALL.md#3-connect-your-other-devices) for anything beyond your own computer.
+- **Plain http.** Only the server computer can connect until the owner lets others in. Without https, someone on the same network could watch or change what's sent. They wouldn't see your password, but they could copy your key and sign in with it. [Set up https](CONNECT.md) for anything beyond your own computer.
 - **A device someone else controls.** Anything that can watch you type can see your password.
 
 ## For server owners

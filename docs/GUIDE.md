@@ -1,5 +1,7 @@
 # App guide
 
+Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's free and open source, and you'll never need to pay for any of it. You can choose to help fund it, once or monthly, but that doesn't unlock anything.
+
 This guide starts with a tutorial, then covers each part of the app. If Kakueki isn't running yet, begin with the [install guide](INSTALL.md).
 
 **Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
@@ -49,7 +51,9 @@ On the map, choose **Start lesson**. New words come with their sound, their mean
 
 - **Continue** moves on. Questions follow a few cards later.
 - **I know this** is for things you've already learned.
-- If you get one wrong, Kakueki shows you why and asks again before the lesson ends. You don't lose anything.
+- If you're close, or the word is still new, your answer turns **yellow** (おしい！ Not quite right) and you get another go. Practice tests don't do this.
+- If you miss it twice, Kakueki shows you the answer and asks again before the lesson ends. You don't lose anything.
+- A little tune plays when you get something right. Turn it off with **Sound effects** in Settings.
 
 Leaving halfway with **×** is fine. Your answers are already saved.
 
