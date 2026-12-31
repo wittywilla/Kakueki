@@ -1,0 +1,24 @@
+# Accounts, progress and imported lists
+/data/
+
+# Downloaded voice engines
+/voice/
+*.db
+*.db-shm
+*.db-wal
+kakueki-backup*
+
+# Local settings and logs
+.env
+*.log
+/logs/
+
+node_modules/
+.DS_Store
+Thumbs.db
+
+# Local editor and assistant settings
+/.claude/
+
+# Working notes
+/docs/design-review.md

@@ -1,0 +1,254 @@
+// More stories for Shanai Bunko. The format is described at the top of journeys.txt.
+@ s2-kutsu | story | いぬの くつ | いぬの くつ | The dog who wanted shoes | 1 | Shoe shop, Kichijoji |
+:start
+> 雨[あめ] です 。 道[みち] は とても 冷[つめ]たい です 。|It's raining, and the road's freezing.
+犬> 足[あし] が 冷[つめ]たい です 。 靴[くつ] が 欲[ほ]しい です 。|My feet are cold. I want some shoes.
+> 犬[いぬ] は 靴[くつ] の 店[みせ] に 入[はい]りました=入る 。|So the dog went into a shoe shop.
+店の人> こんにちは 。 赤[あか]い 靴[くつ] と 青[あお]い 靴[くつ] が あります=ある 。|Hello there. We've got red ones and blue ones.
+? Which shoes does the dog want?
+* 赤[あか]い 靴[くつ] を お願[ねが]いします 。|The red shoes, please.|red|good|
+* 青[あお]い 靴[くつ] を お願[ねが]いします 。|The blue shoes, please.|blue|good|
+:red
+> 赤[あか]い 靴[くつ] は とても きれい です 。 でも 、 少[すこ]し 大[おお]きい です 。|The red ones are really pretty. But they're a little big.
+-> feet
+:blue
+> 青[あお]い 靴[くつ] は とても かわいい です 。 でも 、 少[すこ]し 重[おも]い です 。|The blue ones are really cute. But they're a little heavy.
+-> feet
+:feet
+> 犬[いぬ] は 靴[くつ] を 二[ふた]つ 履[は]きました=履く 。|The dog put on two shoes.
+> 前[まえ] の 足[あし] は 温[あたた]かい です 。 でも 、 後[うし]ろ の 足[あし] は まだ 冷[つめ]たい です 。|His front feet are nice and warm. But his back feet are still cold.
+店の人> 犬[いぬ] さん=:Mr or Ms 、 足[あし] は いくつ あります=ある か 。|Tell me, Mr Dog, how many feet have you got?
+犬> 四[よっ]つ=:four (things) あります=ある 。|Four.
+? How many more shoes does the dog need?
+* 二[ふた]つ|Two|pay|good|四つ is four. Two feet have got shoes already, so that's two to go.
+* 四[よっ]つ=:four (things)|Four|pay|oops|He's got four feet, but he's already wearing two shoes (二つ).
+:pay
+> 犬[いぬ] は 靴[くつ] を 四[よっ]つ=:four (things) 履[は]きました=履く 。 とても いい です 。|Now the dog had shoes on all four feet. Perfect!
+犬> すみません 。 お金[かね] が ありません=ある 。 でも 、 お菓子[かし] が あります=ある 。|I'm sorry, I haven't got any money. But I've got some sweets.
+店の人> お菓子[かし] ！ 大好[だいす]き です 。 ありがとう 。|Sweets! I love sweets. Thank you!
+> 犬[いぬ] は 雨[あめ] の 中[なか] を 歩[ある]きました=歩く 。 とても 楽[たの]しかった=楽しい です 。|The dog went for a walk in the rain. It was so much fun.
+> そして 、 うち=家 に 帰[かえ]りました=帰る 。 玄関[げんかん] で 靴[くつ] を 脱[ぬ]ぎました=脱ぐ 。|Then he went home, and took off his shoes at the door.
+犬> 一[ひと]つ 、 二[ふた]つ 、 三[みっ]つ … 。 四[よっ]つ=:four (things) は 多[おお]い です ね 。|One, two, three… Four's an awful lot, isn't it?
+@ s2-tori | story | とりと ぼうし | とりと ぼうし | The bird on the hat | 1 | Yamanote Line, near Ueno |
+:start
+> 朝[あさ] です 。 電車[でんしゃ] の 中[なか] は 人[ひと] が 多[おお]い です 。|It's morning, and the train is packed.
+> おじいさん が います=いる 。 おじいさん の 帽子[ぼうし] は 黒[くろ]い です 。|There's an old man wearing a black hat.
+> 駅[えき] で 、 小[ちい]さい 鳥[とり] が 電車[でんしゃ] に 乗[の]りました=乗る 。|At one of the stations, a little bird got on.
+> 鳥[とり] は おじいさん の 帽子[ぼうし] の 上[うえ] に 止[と]まりました=止まる 。|It landed right on top of the old man's hat.
+? A girl sees the bird. What does she do?
+* おじいさん に 言[い]います=言う 。|She tells the old man.|tell|good|The person you're telling takes に.
+* 何[なに] も 言[い]いません=言う 。|She doesn't say anything.|quiet|good|何も with a negative means "nothing".
+:tell
+女の子> すみません 。 帽子[ぼうし] の 上[うえ] に 鳥[とり] が います=いる よ 。|Excuse me, there's a bird on your hat.
+おじいさん> はい 。 いつも います=いる 。 私[わたし] の 友達[ともだち] です 。|Oh, yes. It's always there. We're friends.
+-> ride
+:quiet
+> 女[おんな]の子[こ] は 鳥[とり] を 見[み]ました=見る 。 鳥[とり] も 女[おんな]の子[こ] を 見[み]ました=見る 。|The girl looked at the bird. The bird looked at the girl.
+おじいさん> 大丈夫[だいじょうぶ] です よ 。 鳥[とり] は 私[わたし] の 友達[ともだち] です 。|Don't worry. We're friends, this bird and I.
+-> ride
+:ride
+女の子> 鳥[とり] は どこ へ 行[い]きます=行く か 。|Where's the bird going?
+おじいさん> 公園[こうえん] へ 行[い]きます=行く 。 鳥[とり] は 毎朝[まいあさ] 池[いけ] で 泳[およ]ぎます=泳ぐ 。|To the park. It has a swim in the pond every morning.
+女の子> おじいさん も 泳[およ]ぎます=泳ぐ か 。|Do you go swimming, too?
+おじいさん> いいえ 、 私[わたし] は 池[いけ] の 前[まえ] で パン を 食[た]べます=食べる 。|Oh no, I sit by the pond and eat my bread.
+? What does the bird do every morning?
+* 池[いけ] で 泳[およ]ぎます=泳ぐ 。|It swims in the pond.|ueno|good|で marks the place where you do something.
+* パン を 食[た]べます=食べる 。|It eats bread.|ueno|oops|That's the old man: 私は … パンを食べます. The bird goes swimming (泳ぎます).
+:ueno
+> 電車[でんしゃ] は 駅[えき] に 着[つ]きました=着く 。 おじいさん は 電車[でんしゃ] を 降[お]りました=降りる 。|The train pulled into the station, and the old man got off.
+女の子> あ ！ 帽子[ぼうし] ！ 帽子[ぼうし] が まだ ここ に あります=ある ！|Oh! His hat! He's left his hat!
+> 鳥[とり] は 帽子[ぼうし] を 取[と]りました=取る 。 そして 、 ドア から 外[そと] へ 出[で]ました=出る 。|The bird picked up the hat and flew out of the door.
+> 鳥[とり] は おじいさん に 帽子[ぼうし] を 返[かえ]しました=返す 。|And it gave the hat back to the old man.
+女の子> いい 友達[ともだち] です ね 。|Now that's a good friend.
+@ s2-curry | story | おとうさんの カレー | おとうさんの カレー | Dad makes curry | 1 | An apartment in Koenji |
+:start
+> 日曜日[にちようび] です 。 お母[かあ]さん は 仕事[しごと] です 。|It's Sunday, and Mum's at work.
+お父さん> 今日[きょう] は 私[わたし] が 晩[ばん]ご飯[はん] を 作[つく]ります=作る 。|I'm making dinner tonight.
+> 子供[こども] は お父[とう]さん を 見[み]ました=見る 。 猫[ねこ] も お父[とう]さん を 見[み]ました=見る 。|The child looked at Dad. The cat looked at Dad, too.
+子供> お父[とう]さん 、 大丈夫[だいじょうぶ] です か 。|Are you sure about this, Dad?
+お父さん> 大丈夫[だいじょうぶ] です 。 … 多分[たぶん] 。|It'll be fine. …Probably.
+? What does the child say?
+* カレー を 作[つく]りましょう=作る 。|Let's make curry.|cook|good|〜ましょう means "let's".
+* お弁当[べんとう] を 買[か]いましょう=買う 。|Let's just buy a bento.|shop|good|
+:shop
+お父さん> いいえ 、 いいえ 。 カレー を 作[つく]ります=作る 。 カレー は 易[やさ]しい です 。|No, no. We're having curry. Curry's easy.
+-> cook
+:cook
+> お父[とう]さん は 野菜[やさい] と 肉[にく] を 切[き]りました=切る 。|Dad chopped up the vegetables and the meat.
+> そして 、 カレー に 砂糖[さとう] を たくさん 入[い]れました=入れる 。|Then he put lots and lots of sugar in the curry.
+子供> お父[とう]さん 、 それ は 塩[しお] です か 。|Dad, is that salt?
+お父さん> はい 、 塩[しお] です 。 … あ 。|Yep, it's salt. …Oh.
+? What did Dad put in the curry?
+* 砂糖[さとう]|Sugar|eat|good|砂糖を入れました. Dad only thought it was salt.
+* 塩[しお]|Salt|eat|oops|Dad says 塩, but the story says 砂糖 (sugar). That's why he says あ.
+:eat
+> 夜[よる] 、 お母[かあ]さん が うち=家 に 帰[かえ]りました=帰る 。|That evening, Mum came home.
+お母さん> あ 、 今晩[こんばん] は カレー です か 。 いい です ね 。|Ooh, curry tonight? Lovely.
+> お母[かあ]さん は カレー を 少[すこ]し 食[た]べました=食べる 。|Mum tried a little of the curry.
+お母さん> … とても 甘[あま]い です ね 。|…It's very sweet, isn't it?
+子供> お菓子[かし] の カレー です ！ 私[わたし] は 大好[だいす]き です ！|It's pudding curry! I love it!
+> 猫[ねこ] は カレー を 見[み]ました=見る 。 そして 、 外[そと] へ 出[で]ました=出る 。|The cat took one look at the curry and went outside.
+お父さん> 来週[らいしゅう] も 私[わたし] が 作[つく]ります=作る ！|I'll cook next week, too!
+お母さん> 来週[らいしゅう] は お弁当[べんとう] を 買[か]いましょう=買う 。|Next week, let's get bentos.
+@ s2-yuki | story | れいぞうこの ともだち | れいぞうこの ともだち | The friend in the fridge | 2 | A flat in Nerima, after the snow |
+:start
+> 昨日[きのう] 、 東京[とうきょう]=:Tokyo に 雪[ゆき] が 降[ふ]りました=降る 。|It snowed in Tokyo yesterday.
+> 私[わたし] は 弟[おとうと] と 小[ちい]さい 雪[ゆき]だるま=:snowman を 作[つく]りました=作る 。|My little brother and I made a tiny snowman.
+> 弟[おとうと] は 雪[ゆき]だるま=:snowman に 赤[あか]い 帽子[ぼうし] を あげました=あげる 。|My brother gave him a red hat.
+> でも 、 今日[きょう] は 晴[は]れて=晴れる います=いる 。 とても 暖[あたた]かい です 。|But today the sun's out, and it's really warm.
+弟> 見[み]て=見る ！ 雪[ゆき]だるま=:snowman が 小[ちい]さく=小さい なって=なる います=いる ！|Look! The snowman's shrinking!
+? Where do you put him?
+* 冷蔵庫[れいぞうこ] に 入[い]れます=入れる 。|In the fridge.|fridge|good|
+* 木[き] の 下[した] に 置[お]きます=置く 。|Under a tree.|tree|good|
+:tree
+> 木[き] の 下[した] は 涼[すず]しい です 。 でも 、 雪[ゆき]だるま=:snowman は もっと 小[ちい]さく=小さい なりました=なる 。|It's cool under the tree. But the snowman went on shrinking.
+弟> 冷蔵庫[れいぞうこ] に 入[い]れましょう=入れる ！|Let's put him in the fridge!
+-> fridge
+:fridge
+> 私[わたし] は 冷蔵庫[れいぞうこ] から 牛乳[ぎゅうにゅう] を 出[だ]して=出す 、 雪[ゆき]だるま=:snowman を 入[い]れました=入れる 。|I took the milk out of the fridge and put the snowman in.
+弟> 寒[さむ]い です か 。 よかった=いい です ね 。|Are you nice and cold in there? Good!
+> 夜[よる] 、 お父[とう]さん が 帰[かえ]って=帰る 来[き]て=来る 、 冷蔵庫[れいぞうこ] を 開[あ]けました=開ける 。|That night, Dad came home and opened the fridge.
+お父さん> わあ=:waah ！ 誰[だれ] です か ！|Argh! Who are you?!
+? What did Dad find in the fridge?
+* 雪[ゆき]だるま=:snowman|The snowman|dad|good|入れる is to put something in. 出す is to take it out.
+* 牛乳[ぎゅうにゅう]|The milk|dad|oops|You took the milk out (出して) and put the snowman in (入れました).
+:dad
+> 雪[ゆき]だるま=:snowman は 静[しず]か に お父[とう]さん を 見[み]て=見る います=いる 。|The snowman gazed at Dad and said nothing.
+お父さん> こんばんは=:good evening 。 牛乳[ぎゅうにゅう] は どこ です か 。|Er, good evening. Where's the milk?
+弟> 雪[ゆき]だるま=:snowman が 飲[の]みました=飲む 。|The snowman drank it.
+> 冬[ふゆ] の 間[あいだ] 、 雪[ゆき]だるま=:snowman は 冷蔵庫[れいぞうこ] に 住[す]んで=住む いました=いる 。|The snowman lived in our fridge all winter.
+> 春[はる] の 朝[あさ] 、 冷蔵庫[れいぞうこ] の 中[なか] に 赤[あか]い 帽子[ぼうし] と 小[ちい]さい 手紙[てがみ] が ありました=ある 。|Then, one spring morning, all we found in there was a red hat and a little letter.
+> 「 ありがとう 。 また=:again 冬[ふゆ] に 来[き]ます=来る 。 」|"Thank you. See you next winter."
+@ s2-ekicho | story | ねこの えきちょう | ねこの えきちょう | The cat stationmaster | 2 | A small station in Setagaya |
+:start
+> 小[ちい]さい 駅[えき] に 、 白[しろ]い 猫[ねこ] が 住[す]んで=住む います=いる 。|There's a little station where a white cat lives.
+> 猫[ねこ] は 黒[くろ]い 帽子[ぼうし] を かぶって=かぶる います=いる 。 猫[ねこ] は 駅長[えきちょう]=:stationmaster です 。|The cat wears a black hat. He's the stationmaster.
+> 駅長[えきちょう]=:stationmaster は 忙[いそが]しい です 。 朝[あさ] は 電車[でんしゃ] を 見[み]ます=見る 。 昼[ひる] は 寝[ね]ます=寝る 。 夜[よる] も 寝[ね]ます=寝る 。|A stationmaster is a busy cat. In the morning, he watches the trains. In the afternoon, he sleeps. At night, he sleeps some more.
+> 今日[きょう] は 、 男[おとこ]の子[こ] が 駅[えき] で 泣[な]いて=泣く います=いる 。|Today, there's a boy crying at the station.
+猫> どうして 泣[な]いて=泣く います=いる か 。|What's the matter?
+男の子> 切符[きっぷ] を 無[な]くしました=無くす 。 うち=家 に 帰[かえ]りたい=帰る です 。|I've lost my ticket. I want to go home.
+? What does the cat say?
+* 一緒[いっしょ]に 探[さが]しましょう=探す 。|Let's look for it together.|search|good|
+* ここ で 待[ま]って=待つ ください=:please 。|You wait here.|wait|good|
+:wait
+> 猫[ねこ] は 一人[ひとり] で 探[さが]しました=探す 。 でも 、 すぐ 椅子[いす] の 上[うえ] で 寝[ね]ました=寝る 。|The cat went off to look on his own. But before long he was fast asleep on a chair.
+男の子> 起[お]きて=起きる ください=:please ！ 一緒[いっしょ]に 探[さが]しましょう=探す ！|Wake up! Let's look for it together!
+-> search
+:search
+> 椅子[いす] の 下[した] に 、 古[ふる]い 傘[かさ] が ありました=ある 。|Under a chair, they found an old umbrella.
+> ドア の 後[うし]ろ に 、 りんご が 一[ひと]つ ありました=ある 。 切符[きっぷ] は ありません=ある 。|Behind the door, they found an apple. But no ticket.
+猫> 暑[あつ]い です ね 。 ちょっと 休[やす]みましょう=休む 。|Phew, it's hot. Let's have a little rest.
+> 猫[ねこ] は 帽子[ぼうし] を 脱[ぬ]ぎました=脱ぐ 。 帽子[ぼうし] の 中[なか] に 、 切符[きっぷ] が ありました=ある ！|The cat took off his hat. And there, inside it, was the ticket!
+? Where was the ticket?
+* 帽子[ぼうし] の 中[なか]|Inside the hat|found|good|XのYに covers inside X, under X and behind X. The place word comes after の.
+* 椅子[いす] の 下[した]|Under the chair|found|oops|椅子の下 is where they found the old umbrella (傘). The ticket was in the hat: 帽子の中.
+:found
+男の子> どうして 帽子[ぼうし] の 中[なか] に あります=ある か 。|What's it doing in your hat?
+猫> すみません 。 朝[あさ] 、 切符[きっぷ] で 遊[あそ]びました=遊ぶ 。 そして 、 忘[わす]れました=忘れる 。|Sorry. I was playing with it this morning, and then I forgot.
+> 男[おとこ]の子[こ] は 笑[わら]って=笑う 、 電車[でんしゃ] に 乗[の]りました=乗る 。|The boy laughed and got on his train.
+男の子> また=:again 来[き]ます=来る ね ！|I'll come and see you again!
+> 猫[ねこ] は 帽子[ぼうし] を かぶって=かぶる 、 また=:again 寝[ね]ました=寝る 。|The cat put his hat back on and went back to sleep.
+@ s2-ringo | story | りんごを まて | りんごを まて | Stop that apple! | 2 | The long slope of Kagurazaka |
+:start
+> おばあさん は 八百屋[やおや] で 赤[あか]い りんご を たくさん 買[か]いました=買う 。|An old lady bought a big bag of red apples at the greengrocer's.
+> 神楽坂[かぐらざか]=:Kagurazaka は 長[なが]い 坂[さか]=:slope です 。 おばあさん は ゆっくり 歩[ある]いて=歩く います=いる 。|Kagurazaka is one long hill, and she was taking it slowly.
+おばあさん> あ ！ りんご が 一[ひと]つ 落[お]ちました=落ちる ！|Oh no! I've dropped an apple!
+> ころころ=:(rolling) 、 ころころ=:(rolling) 。 りんご は 止[と]まりません=止まる 。|Roll, roll, roll. The apple wouldn't stop.
+? Who goes after it?
+* 犬[いぬ] が 走[はし]ります=走る 。|A dog.|dog|good|
+* 男[おとこ]の子[こ] が 走[はし]ります=走る 。|A boy.|boy|good|
+:dog
+> 犬[いぬ] は りんご を 見[み]て=見る 、 走[はし]りました=走る 。 でも 、 魚[さかな] の 店[みせ] の 前[まえ] で 止[と]まりました=止まる 。|The dog spotted the apple and shot off. But then he stopped outside the fishmonger's.
+男の子> じゃあ 、 僕[ぼく]=:I (used by boys) が 行[い]きます=行く ！|Right, I'll get it!
+-> boy
+:boy
+> 男[おとこ]の子[こ] は 自転車[じてんしゃ] を 置[お]いて=置く 、 走[はし]りました=走る 。|The boy left his bike and ran.
+男の子> りんご さん=:Mr or Ms 、 待[ま]って=待つ ください=:please ！|Mr Apple, wait!
+> りんご は 交番[こうばん] の 前[まえ] を 通[とお]りました=通る 。 警察[けいさつ] の 人[ひと] も 走[はし]りました=走る 。|The apple rolled past the police box. So the police officer started running, too.
+警察の人> とても 速[はや]い りんご です ね ！|That's one speedy apple!
+? What did the apple roll past?
+* 交番[こうばん]|The police box|bottom|good|前を通る is to go past the front of something. The place you pass takes を.
+* 八百屋[やおや]|The greengrocer's|bottom|oops|The 八百屋 is where she bought the apple. It rolled past the 交番, the police box.
+:bottom
+> 坂[さか]=:slope の 下[した] に 、 小[ちい]さい 女[おんな]の子[こ] が 立[た]って=立つ いました=いる 。|At the bottom of the hill stood a little girl.
+> りんご は 女[おんな]の子[こ] の 靴[くつ] の 前[まえ] で 止[と]まりました=止まる 。|The apple stopped right at her feet.
+? What does the girl do?
+* おばあさん に 返[かえ]します=返す 。|She gives it back to the old lady.|return|good|
+* りんご を 洗[あら]って=洗う 、 食[た]べます=食べる 。|She gives it a wash and eats it.|eat|okay|The て-form puts two actions in order. It's still the old lady's apple, though!
+:return
+女の子> この=:this りんご は おばあさん の です か 。|Is this your apple?
+おばあさん> はい 、 私[わたし] の です 。 ありがとう 。|It is! Thank you, dear.
+-> end
+:eat
+女の子> 甘[あま]くて=甘い 、 おいしい です ！|Mmm, it's so sweet!
+おばあさん> よかった=いい です 。 りんご は まだ たくさん あります=ある よ 。|I'm glad you like it. I've got plenty more.
+-> end
+:end
+> みんな=:everyone 、 駅[えき] の 前[まえ] に 座[すわ]って=座る 、 りんご を 食[た]べました=食べる 。|They all sat down outside the station and ate apples.
+> 大[おお]きい 犬[いぬ] も 来[き]ました=来る 。 でも 、 りんご は 食[た]べません=食べる 。|The big dog came, too. But he wasn't interested in the apples.
+> 犬[いぬ] は 魚[さかな] を 持[も]って=持つ います=いる 。|He'd got himself a fish.
+@ s2-obake | story | おばけと あさごはん | おばけと あさごはん | Breakfast with a ghost | 3 | An old apartment in Nakano |
+:start
+> 春[はる] に なって=なる 、 私[わたし] は 古[ふる]い アパート に 引[ひ]っ越[こ]しました=引っ越す 。|When spring came, I moved into an old flat.
+> 部屋[へや] は 広[ひろ]くて=広い 明[あか]るくて=明るい 、 とても 安[やす]い です 。|It's big, it's bright, and it's really cheap.
+> 最初[さいしょ] の 夜[よる] 、 冷蔵庫[れいぞうこ] の 後[うし]ろ から 、 急[きゅう]に 白[しろ]い 顔[かお] が 出[で]て=出る 来[き]ました=来る 。|On my first night, a white face suddenly popped out from behind the fridge.
+おばけ> こんばんは=:good evening 。 私[わたし] は おばけ=:ghost です 。|Good evening. I'm a ghost.
+? What do you say?
+* 怖[こわ]い です ！|Aaah! You're scary!|scared|good|
+* お茶[ちゃ] を 飲[の]みます=飲む か 。|Would you like some tea?|tea|good|
+:scared
+おばけ> 私[わたし] も あなた が 怖[こわ]い です ！|Well, I'm scared of you, too!
+> おばけ=:ghost は テーブル の 下[した] に 入[はい]って=入る 、 泣[な]いて=泣く います=いる 。|And the ghost hid under the table and cried.
+私> すみません 。 お茶[ちゃ] を 飲[の]んで=飲む 、 ゆっくり 話[はな]しましょう=話す 。|I'm sorry. Come on, let's have a cup of tea and a proper chat.
+-> tea
+:tea
+> おばけ=:ghost は お茶[ちゃ] を 飲[の]みました=飲む 。 でも 、 お茶[ちゃ] は 体[からだ] を 通[とお]って=通る 、 椅子[いす] に 落[お]ちました=落ちる 。|The ghost drank the tea. But it went straight through and landed on the chair.
+おばけ> すみません 。 いつも こう=:like this です 。|Sorry. That always happens.
+おばけ> 私[わたし] は ずっと この=:this 部屋[へや] に 住[す]んで=住む います=いる 。 でも 、 人[ひと] は 私[わたし] を 見[み]て=見る 、 すぐ 引[ひ]っ越[こ]します=引っ越す 。|I've lived in this flat for ages. But people take one look at me and move out.
+おばけ> だから 、 とても 寂[さび]しい です 。|So I get terribly lonely.
+? Why is the ghost lonely?
+* 人[ひと] が すぐ 引[ひ]っ越[こ]します=引っ越す 。|People soon move out|promise|good|だから means "so" or "that's why". The reason comes just before it.
+* 部屋[へや] が 狭[せま]い です 。|The flat is cramped|promise|oops|The flat is 広い, nice and big. The reason comes just before だから: people soon move out.
+:promise
+私> じゃあ 、 約束[やくそく] しましょう=する 。 私[わたし] は 引[ひ]っ越[こ]しません=引っ越す 。 でも 、 夜[よる] は 静[しず]か に して=する ください=:please 。|All right, let's make a deal. I won't move out. But please, keep it down at night.
+おばけ> はい ！ じゃあ 、 私[わたし] は 早[はや]く=:early 起[お]きて=起きる 、 朝[あさ]ご飯[はん] を 作[つく]ります=作る ！|I will! And I'll get up early and make breakfast!
+> 次[つぎ]=:next の 朝[あさ] 、 テーブル の 上[うえ] に パン と 卵[たまご] が ありました=ある 。|The next morning, there was bread and an egg on the table.
+> パン は 黒[くろ]くて=黒い 硬[かた]くて=硬い 、 卵[たまご] は とても 辛[から]い です 。|The bread was black and hard, and the egg was ridiculously spicy.
+おばけ> どう です か 。|What do you think?
+? How do you answer?
+* 初[はじ]めて 食[た]べました=食べる 。 面白[おもしろ]い 料理[りょうり] です ね 。|That's a first for me. What… interesting cooking!|end|good|面白い is a kind way out when おいしい wouldn't be true.
+* 明日[あした] は 一緒[いっしょ]に 作[つく]りましょう=作る 。|Tomorrow, let's make it together.|end|good|
+:end
+> おばけ=:ghost は とても 喜[よろこ]んで=喜ぶ 、 部屋[へや] の 中[なか] を 三回[さんかい]=:three times 回[まわ]りました=:went around 。|The ghost was so happy that it flew round the room three times.
+> 私[わたし] は 靴[くつ] を 履[は]いて=履く 、 かばん を 持[も]って=持つ 、 ドア を 開[あ]けました=開ける 。|I put on my shoes, picked up my bag and opened the door.
+> 後[うし]ろ から 、 小[ちい]さい 声[こえ] が しました=する 。「 行[い]ってらっしゃい=:see you later 。 」|And from behind me came a little voice. "Have a good day!"
+@ s2-wasuremono | story | わすれものの よる | わすれものの よる | Night in the lost property room | 3 | Lost property, Ueno Station |
+:start
+> 上野駅[うえのえき]=:Ueno Station に 、 忘[わす]れ物[もの] の 部屋[へや] が あります=ある 。|There's a room at Ueno Station for all the things people lose.
+> 夜[よる] 、 駅員[えきいん]=:station attendant が 電気[でんき] を 消[け]して=消す 帰[かえ]りました=帰る 。 そして 、 忘[わす]れ物[もの] が 起[お]きました=起きる 。|At night, the station attendant turned out the light and went home. And then the lost things woke up.
+眼鏡> 暗[くら]い です ね 。 誰[だれ] か=:some います=いる か 。|It's dark, isn't it? Is anyone there?
+傘> 私[わたし] です 。 傘[かさ] です 。 もう 三年[さんねん]=:three years ここ で 待[ま]って=待つ います=いる 。|Only me, the umbrella. I've been waiting here for three years now.
+> 今日[きょう] は 、 小[ちい]さい 靴[くつ] も います=いる 。 靴[くつ] は ずっと 泣[な]いて=泣く います=いる 。|There was a little shoe there that night, too. It hadn't stopped crying.
+靴> 私[わたし] は 電車[でんしゃ] の 中[なか] で 落[お]ちて=落ちる 、 一人[ひとり] に なりました=なる 。 右[みぎ] の 靴[くつ] に 会[あ]いたい=会う です 。|I fell off on the train, and now I'm all alone. I miss my right shoe.
+? What do you say to the shoe?
+* 大丈夫[だいじょうぶ] です 。 きっと 来[き]ます=来る よ 。|It's all right. They'll come for you, I'm sure of it.|song|good|きっと shows you feel sure of it.
+* 一緒[いっしょ]に 探[さが]し=探す に 行[い]きましょう=行く 。|Come on, let's go and look.|out|good|探しに行く is to go and look for something. に gives the reason for going.
+:out
+> みんな=:everyone は ドア を 開[あ]けて=開ける 、 外[そと] に 出[で]ました=出る 。 でも 、 靴[くつ] は 一[ひと]つ です から=:because 、 まっすぐ 歩[ある]けません=歩く 。|They opened the door and out they went. But one shoe on its own can't walk in a straight line.
+傘> 今晩[こんばん] は 部屋[へや] に 帰[かえ]って=帰る 、 待[ま]ちましょう=待つ 。|Let's go back for tonight and wait.
+-> song
+:song
+傘> 寂[さび]しい 夜[よる] は 長[なが]い です 。 だから 、 歌[うた] を 歌[うた]いましょう=歌う 。|Lonely nights are long. So let's sing.
+> 傘[かさ] が 歌[うた]って=歌う 、 眼鏡[めがね] が 笑[わら]って=笑う 、 靴[くつ] は やっと 眠[ねむ]りました=眠る 。|The umbrella sang, the glasses laughed, and at last the shoe fell asleep.
+> 朝[あさ] に なって=なる 、 ドア が 開[あ]きました=開く 。 お母[かあ]さん と 小[ちい]さい 男[おとこ]の子[こ] です 。|Morning came, and the door opened. It was a mum and her little boy.
+男の子> あ ！ 僕[ぼく]=:I (used by boys) の 靴[くつ] が いました=いる ！|Look! It's my shoe!
+> 男[おとこ]の子[こ] は すぐ 靴[くつ] を 履[は]いて=履く 、 部屋[へや] の 中[なか] を 走[はし]りました=走る 。|He put it straight on and ran round and round the room.
+? Which foot did he put it on?
+* 左[ひだり] の 足[あし]|His left foot|mother|good|The shoe had lost its partner, 右の靴, the right shoe. So this one is the left.
+* 右[みぎ] の 足[あし]|His right foot|mother|oops|The shoe was missing 右の靴, the right shoe. So this one is the left (左).
+:mother
+お母さん> よかった=いい です ね 。 … あ 、 この=:this 傘[かさ] も 私[わたし] の です ！|Oh, I'm so glad. …Wait, that's my umbrella, too!
+> 傘[かさ] は とても 嬉[うれ]しくて=嬉しい 、 部屋[へや] の 中[なか] で 開[ひら]きました=:opened 。|The umbrella was so happy that it popped open right there in the room.
+> 部屋[へや] は 静[しず]か に なりました=なる 。 駅員[えきいん]=:station attendant は 机[つくえ] の 上[うえ] を 探[さが]して=探す います=いる 。|And then it was quiet again. The station attendant was hunting for something on the desk.
+駅員> 困[こま]りました=困る 。 私[わたし] の 眼鏡[めがね] は どこ です か 。|Oh, bother. Where have my glasses got to?
+眼鏡> ここ です よ 。 ずっと ここ に います=いる よ … 。|Over here. I've been here all along…

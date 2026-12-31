@@ -1,0 +1,869 @@
+// A bigger library for Shanai Bunko, including the five-part serial "Summer in Nezu". The format is described at the top of journeys.txt.
+@ s3-nezu1 | story | ねづの なつ 1 ねこの あと | ねづの なつ 1 ねこの あと | Summer in Nezu 1: Follow the cat | 2 | Back streets of Nezu | s3-nezu2
+:start
+> 七月[しちがつ] です 。 ハル=:Haru (a name) は 根津[ねづ]=:Nezu の 古[ふる]い アパート に 引[ひ]っ越[こ]しました=引っ越す 。|It's July, and Haru has just moved into an old flat in Nezu.
+> 部屋[へや] に お風呂[ふろ] が ありません=ある 。 でも 、 とても 安[やす]い です 。|There's no bath. But it's really cheap.
+> 夕方[ゆうがた] 、 ハル=:Haru (a name) は 散歩[さんぽ] に 出[で]ました=出る 。 道[みち] は 細[ほそ]くて=細い 、 同[おな]じ 家[いえ] が たくさん あります=ある 。|That evening, Haru went out for a stroll. The streets were narrow, and all the houses looked the same.
+ハル> えっ=:what? ？ ここ 、 どこ ？|Huh? Where am I?
+> 家[いえ] の 前[まえ] に 、 大[おお]きい 茶色[ちゃいろ] の 猫[ねこ] が 座[すわ]って=座る います=いる 。 猫[ねこ] は ハル=:Haru (a name) を 見[み]て=見る 、 ゆっくり 歩[ある]きました=歩く 。|A big brown cat was sitting outside one of the houses. He looked at Haru, then strolled off.
+? What does Haru do?
+* 猫[ねこ] と 一緒[いっしょ]に 歩[ある]きます=歩く 。|Goes with the cat.|cat|good|と marks the one you do something with.
+* 人[ひと] に 道[みち] を 聞[き]きます=聞く 。|Asks someone the way.|ask|good|聞く is to listen, but 人に聞く is to ask a person.
+:ask
+ハル> すみません 、 駅[えき] は どこ です か 。|Excuse me, where's the station?
+男の人> 駅[えき] ？ この 猫[ねこ] が よく 知[し]って=知る います=いる よ 。 名前[なまえ] は ボス=:Boss (the cat) です 。|The station? Ask this cat, he knows the way. His name's Boss.
+-> cat
+:cat
+> 猫[ねこ] は 角[かど] を 曲[ま]がって=曲がる 、 お寺[てら] の 前[まえ] を 通[とお]りました=通る 。|The cat turned a corner and padded past a temple.
+> そして 、 大[おお]きい 煙突[えんとつ]=:chimney の 下[した] で 止[と]まりました=止まる 。 駅[えき] じゃない=:is not です 。 銭湯[せんとう]=:public bath です 。|Then he stopped under a tall chimney. This wasn't the station. It was a public bath.
+おばあさん> あら=:oh 、 ボス=:Boss (the cat) 。 今日[きょう] は 友達[ともだち] も 一緒[いっしょ]=:together です か 。|Oh, it's you, Boss. Brought a friend today, have you?
+ハル> すみません 。 猫[ねこ] と 来[き]ました=来る 。|Sorry. I just followed the cat.
+おばあさん> 私[わたし] は 千代[ちよ]=:Chiyo (a name) です 。 ここ は つる湯[ゆ]=:Tsuruyu (a bathhouse) です 。 お風呂[ふろ] は 好[す]き です か 。|I'm Chiyo, and this is Tsuruyu. Do you like a good bath?
+? What does Haru answer?
+* 大好[だいす]き です 。 でも 、 うち=家 に お風呂[ふろ] が ありません=ある 。|I love them. But I haven't got one at home.|hours|good|
+* はい 。 でも 、 今[いま] は お金[かね] が ありません=ある 。|I do. But I haven't got any money on me.|money|good|
+:money
+千代> じゃあ 、 明日[あした] 来[き]て=来る ください=:please 。 お風呂[ふろ] は 毎日[まいにち] 熱[あつ]い です よ 。|Come back tomorrow, then. The bath's hot every day.
+-> hours
+:hours
+千代> 店[みせ] は 三時[さんじ]=:three o'clock から 十一時[じゅういちじ]=:eleven o'clock まで です 。 石[せっ]けん を 持[も]って=持つ 来[き]て=来る ください=:please ね 。|We're open from three till eleven. Don't forget to bring some soap.
+? When does the bathhouse close?
+* 十一時[じゅういちじ]=:eleven o'clock|Eleven o'clock|home|good|から is "from" and まで is "until".
+* 三時[さんじ]=:three o'clock|Three o'clock|home|oops|三時から means it opens at three. まで, "until", comes after closing time: 十一時.
+:home
+> ハル=:Haru (a name) は うち=家 に 帰[かえ]りました=帰る 。 窓[まど] から 、 つる湯[ゆ]=:Tsuruyu (a bathhouse) の 煙突[えんとつ]=:chimney が 見[み]えます=見える 。|Haru went home. You can see the Tsuruyu chimney from the window.
+> 駅[えき] は まだ 分[わ]かりません=分かる 。 でも 、 お風呂[ふろ] は もう 分[わ]かります=分かる 。|Haru still doesn't know where the station is. But the bath? No problem.
+@ s3-nezu2 | story | ねづの なつ 2 あつい おゆ | ねづの なつ 2 あつい おゆ | Summer in Nezu 2: Hot water | 2 | Tsuruyu bathhouse, Nezu | s3-nezu3
+:start
+> 次[つぎ] の 日[ひ] 、 ハル=:Haru (a name) は 石[せっ]けん と タオル=:towel を 持[も]って=持つ 、 つる湯[ゆ]=:Tsuruyu (a bathhouse) へ 行[い]きました=行く 。|The next day, Haru packed some soap and a towel and went to Tsuruyu.
+千代> いらっしゃい=:welcome 。 初[はじ]めに=:first of all 、 体[からだ] を 洗[あら]って=洗う ください=:please ね 。|Hello, dear. Have a good wash before you get in, won't you?
+> お風呂[ふろ] は 二[ふた]つ あります=ある 。|There were two baths.
+千代> 左[ひだり] は 熱[あつ]い です 。 右[みぎ] は とても 熱[あつ]い です 。|The left one's hot. The right one's very hot.
+? Which bath does Haru get into?
+* 左[ひだり] の お風呂[ふろ] に 入[はい]ります=入る 。|The one on the left.|left|good|
+* 右[みぎ] の お風呂[ふろ] に 入[はい]ります=入る 。|The one on the right.|right|good|
+:right
+> ハル=:Haru (a name) は 右[みぎ] の お風呂[ふろ] に 足[あし] を 入[い]れました=入れる 。 そして 、 すぐ 出[だ]しました=出す 。|Haru dipped a foot into the bath on the right. And whipped it straight out again.
+ハル> 熱[あつ]い ！|Ow, that's hot!
+-> left
+:left
+> ハル=:Haru (a name) は ゆっくり 左[ひだり] の お風呂[ふろ] に 入[はい]りました=入る 。 熱[あつ]い です 。 でも 、 気持[きも]ちいい=:feels good です 。|Very slowly, Haru got into the bath on the left. It was hot. But oh, it felt good.
+> 隣[となり] に 若[わか]い 人[ひと] が います=いる 。 髪[かみ] は 短[みじか]くて=短い 、 声[こえ] は 大[おお]きい です 。|There was someone about Haru's age in there, too, with short hair and a big voice.
+メイ> 初[はじ]めて ？ 顔[かお] 、 赤[あか]い よ 。|First time? You've gone all red.
+ハル> うん=:yeah 。 ここ 、 熱[あつ]い ね 。|Yeah. It's so hot in here.
+メイ> 私[わたし] 、 メイ=:Mei (a name) 。 すぐ そこ の 豆腐屋[とうふや]=:tofu shop で 働[はたら]いてる=働く の 。|I'm Mei. I work at the tofu shop just round the corner.
+ハル> ハル=:Haru (a name) です 。 先週[せんしゅう] 、 引[ひ]っ越[こ]しました=引っ越す 。|I'm Haru. I moved in last week.
+? Where does Mei work?
+* 豆腐屋[とうふや]=:tofu shop|At a tofu shop|milk|good|働いてる is how people say 働いている in everyday speech.
+* 銭湯[せんとう]=:public bath|At the bathhouse|milk|oops|Mei says 豆腐屋で働いてる: at the tofu shop. She only comes to the bathhouse to bathe.
+:milk
+> お風呂[ふろ] の 後[あと] 、 二人[ふたり] は 椅子[いす] に 座[すわ]りました=座る 。 体[からだ] は まだ 温[あたた]かい です 。|Afterwards, they sat down on a couple of chairs, still glowing from the heat.
+メイ> ここ で は 、 これ を 飲[の]む の 。 コーヒー牛乳[ぎゅうにゅう]=:coffee milk ！|And now you have to have one of these. Coffee milk!
+? What does Haru say?
+* 飲[の]もう=飲む ！|Let's do it!|end|good|飲もう is the casual "let's drink". It matches the way Mei talks.
+* 飲[の]みましょう=飲む 。|Yes, let us have a drink.|end|okay|Correct and polite. But Mei's being casual, so 飲もう would sound friendlier.
+:end
+> 冷[つめ]たい コーヒー牛乳[ぎゅうにゅう]=:coffee milk は とても おいしかった=おいしい です 。|The coffee milk was ice-cold and delicious.
+メイ> じゃあ 、 また 明日[あした] ！|See you tomorrow, then!
+ハル> うん=:yeah 、 また 明日[あした] ！|Yeah, see you tomorrow!
+> 外[そと] の 風[かぜ] は 涼[すず]しい です 。 店[みせ] の 前[まえ] で 、 ボス=:Boss (the cat) も 牛乳[ぎゅうにゅう] を 飲[の]んで=飲む います=いる 。|There was a cool breeze outside. And in front of the bathhouse, Boss was having some milk, too.
+@ s3-kasajizo | story | かさじぞう | かさじぞう | The stone statues in the snow | 2 | An old tale, retold simply |
+:start
+> 昔[むかし] 、 山[やま] の 近[ちか]く に 、 おじいさん と おばあさん が 住[す]んで=住む いました=いる 。|Long ago, an old man and an old woman lived near the mountains.
+> 明日[あした] は 新[あたら]しい 年[とし] です 。 でも 、 うち=家 に 食[た]べ物[もの] が ありません=ある 。|The next day was New Year's Day. But there was nothing to eat in the house.
+おじいさん> 町[まち] で 笠[かさ]=:straw hat を 売[う]ります=売る 。 そして 、 お餅[もち]=:rice cakes を 買[か]います=買う 。|I'll go into town and sell some straw hats. Then I can buy us some rice cakes.
+> おじいさん は 笠[かさ]=:straw hat を 五[いつ]つ 持[も]って=持つ 、 町[まち] へ 行[い]きました=行く 。 でも 、 誰[だれ] も 笠[かさ]=:straw hat を 買[か]いませんでした=買う 。|He took five hats into town. But nobody bought a single one.
+> 帰[かえ]り道[みち]=:way home 、 雪[ゆき] が たくさん 降[ふ]って=降る いました=いる 。|On the way home, the snow came down thick and fast.
+> 道[みち] に お地蔵[じぞう]さん=:Jizo statue が 六人[ろくにん]=:six people 立[た]って=立つ います=いる 。 頭[あたま] の 上[うえ] に 雪[ゆき] が あります=ある 。|By the side of the road stood six stone Jizo statues, with snow piled on their heads.
+おじいさん> とても 寒[さむ]い です ね 。|You must be freezing.
+? What does the old man do?
+* お地蔵[じぞう]さん=:Jizo statue に 笠[かさ]=:straw hat を あげます=あげる 。|He gives them his hats.|give|good|Whoever you give something to takes に.
+* すぐ うち=家 に 帰[かえ]ります=帰る 。|He goes straight home.|go|okay|
+:go
+> おじいさん は 少[すこ]し 歩[ある]きました=歩く 。 でも 、 お地蔵[じぞう]さん=:Jizo statue が 心配[しんぱい] です 。 おじいさん は 戻[もど]りました=戻る 。|He walked on a little way. But he couldn't stop worrying about the statues, so he turned back.
+-> give
+:give
+> おじいさん は 頭[あたま] の 雪[ゆき] を 取[と]って=取る 、 笠[かさ]=:straw hat を あげました=あげる 。 一[ひと]つ 、 二[ふた]つ 、 三[みっ]つ 、 四[よっ]つ 、 五[いつ]つ 。|He brushed the snow off their heads and gave them his hats. One, two, three, four, five.
+? How many more hats does he need?
+* 一[ひと]つ|One|scarf|good|There are 六人 statues but only 五つ hats, so he's one short.
+* 六[むっ]つ|Six|scarf|oops|六人 is how many statues there are. Five of them have got hats, so he needs one more.
+:scarf
+> おじいさん は 自分[じぶん] の 帽子[ぼうし] を 脱[ぬ]いで=脱ぐ 、 最後[さいご] の お地蔵[じぞう]さん=:Jizo statue に あげました=あげる 。|So the old man took off his own hat and gave it to the last one.
+> うち=家 で 、 おばあさん は 笑[わら]いました=笑う 。|When he got home and told her, the old woman smiled.
+おばあさん> 食[た]べ物[もの] は ありません=ある 。 でも 、 とても いい 日[ひ] です ね 。|Well, we've got nothing to eat. But it's been a lovely day all the same.
+> 夜[よる] 、 外[そと] で 声[こえ] が しました=する 。 「 よいしょ=:heave-ho 、 よいしょ=:heave-ho 。 」|That night, they heard voices outside. "Heave-ho! Heave-ho!"
+> おばあさん は 戸[と] を 開[あ]けました=開ける 。 お餅[もち]=:rice cakes と 魚[さかな] と 野菜[やさい] が たくさん あります=ある ！|The old woman opened the door. And there were rice cakes and fish and vegetables, heaps of them!
+> 雪[ゆき] の 中[なか] を 、 六人[ろくにん]=:six people の お地蔵[じぞう]さん=:Jizo statue が 歩[ある]いて=歩く います=いる 。 一人[ひとり] は おじいさん の 帽子[ぼうし] を かぶって=かぶる います=いる 。|Off through the snow went six stone statues. And one of them was wearing the old man's hat.
+おじいさん> ありがとう ！|Thank you!
+> 新[あたら]しい 年[とし] の 朝[あさ] 、 二人[ふたり] は お餅[もち]=:rice cakes を たくさん 食[た]べました=食べる 。|And on New Year's morning, the two of them ate rice cakes till they were full.
+@ s3-lunch | story | おひる なに たべる？ | おひる なに たべる？ | What's for lunch? | 2 | Shinjuku, at noon |
+:start
+> 十二時[じゅうにじ]=:twelve o'clock です 。 ソラ=:Sora (a name) と ユイ=:Yui (a name) は 友達[ともだち] です 。 二人[ふたり] は 新宿[しんじゅく]=:Shinjuku に います=いる 。|It's twelve o'clock, and two friends, Sora and Yui, are in Shinjuku.
+ソラ> お腹[なか] すいた=空く ！ 何[なに] 食[た]べる ？|I'm starving! What do you want to eat?
+ユイ> 何[なん]でも=:anything いい よ 。|I don't mind. Anything.
+ソラ> じゃあ 、 カレー は ？|OK, how about curry?
+ユイ> 昨日[きのう] 食[た]べた=食べる 。|Had it yesterday.
+ソラ> ラーメン は ？|Ramen?
+ユイ> 今日[きょう] は 暑[あつ]い よ 。|It's boiling out.
+? What does Sora say?
+* じゃあ 、 何[なに] が いい ？|What do you fancy, then?|ask|good|Friends drop the ですか and just let their voice go up at the end.
+* 「 何[なん]でも=:anything いい 」 って=:(quoting) 言[い]った=言う よ ね ？|You did say "anything", didn't you?|tease|good|って marks the words you're quoting. よね checks that you both agree.
+:tease
+ユイ> うん=:yeah 。 何[なん]でも=:anything いい 。 でも 、 カレー と ラーメン は だめ 。|I did. Anything. Just not curry or ramen.
+-> ask
+:ask
+ユイ> 冷[つめ]たい もの=:thing が いい 。 それから 、 安[やす]い 店[みせ] ！|I want something cold. Oh, and cheap!
+ソラ> 冷[つめ]たくて=冷たい 、 安[やす]い … そば=:soba noodles ？|Cold and cheap… Soba?
+ユイ> いい ね ！|Ooh, yes!
+> でも 、 そば=:soba noodles の 店[みせ] の 前[まえ] に 、 人[ひと] が たくさん 立[た]って=立つ います=いる 。|But when they got to the soba place, there was a big queue outside.
+? What does Sora suggest?
+* 待[ま]つ ？|Shall we wait?|wait|good|A plain verb said with a rising tone is a casual "shall we?"
+* ほか の 店[みせ] に する ？|Shall we go somewhere else?|other|good|〜にする is what you say when you're settling on something.
+:wait
+> 二人[ふたり] は 少[すこ]し 待[ま]ちました=待つ 。 ソラ=:Sora (a name) の お腹[なか] が 「 ぐう=:(rumble) 」 と 言[い]いました=言う 。|They waited for a bit. Then Sora's stomach went "grrrumble".
+ユイ> ほか の 店[みせ] に しよう=する 。|Let's just go somewhere else.
+-> other
+:other
+> 二人[ふたり] は コンビニ に 入[はい]りました=入る 。 冷[つめ]たい そば=:soba noodles が あります=ある 。|They went into a konbini. And there it was: cold soba.
+ユイ> これ ！ 冷[つめ]たくて=冷たい 、 安[やす]い ！|This one! It's cold and it's cheap!
+? What did Yui want?
+* 冷[つめ]たくて=冷たい 安[やす]い もの=:thing|Something cold and cheap|park|good|To join two adjectives, swap the い for くて: 冷たい + 安い.
+* 温[あたた]かくて=温かい 安[やす]い もの=:thing|Something warm and cheap|park|oops|温かい is warm. Yui wanted 冷たいもの, something cold, because it's such a hot day (暑い).
+:park
+> 二人[ふたり] は 公園[こうえん] の 木[き] の 下[した] で そば=:soba noodles を 食[た]べました=食べる 。|They sat under a tree in the park and ate their soba.
+ソラ> おいしい ね 。|This is good.
+ユイ> うん=:yeah 。 ねえ=:hey 、 晩[ばん]ご飯[はん] は 何[なに] が いい ？|Yeah. So, what do you want for dinner?
+ソラ> 何[なん]でも=:anything いい よ 。|I don't mind. Anything.
+@ s3-penguin | story | ペンギンの なつやすみ | ペンギンの なつやすみ | The penguin's day off | 2 | Ueno Zoo, and beyond |
+:start
+> 夏[なつ] の 朝[あさ] です 。 上野[うえの]=:Ueno の 動物園[どうぶつえん] から 、 ペンギン=:penguin が 外[そと] に 出[で]ました=出る 。|One summer morning, a penguin walked out of Ueno Zoo.
+ペンギン> 今日[きょう] は とても 暑[あつ]い です 。 涼[すず]しい 所[ところ] へ 行[い]きたい=行く です 。|It's far too hot today. I want to go somewhere cool.
+> ペンギン=:penguin は 小[ちい]さい 足[あし] で 歩[ある]いて=歩く 、 駅[えき] に 着[つ]きました=着く 。|On its little feet, the penguin waddled all the way to the station.
+駅員> すみません 、 切符[きっぷ] は あります=ある か 。|Excuse me, have you got a ticket?
+> ペンギン=:penguin は かばん から 魚[さかな] を 出[だ]しました=出す 。|The penguin opened its bag and took out a fish.
+駅員> … どうぞ 。|…In you go.
+? What does the penguin take?
+* 電車[でんしゃ] に 乗[の]ります=乗る 。|The train|train|good|Whatever you get on takes に.
+* バス に 乗[の]ります=乗る 。|The bus|bus|good|Whatever you get on takes に.
+:train
+> 電車[でんしゃ] の 中[なか] は 涼[すず]しい です 。 でも 、 人[ひと] が 多[おお]くて=多い 、 ペンギン=:penguin は 外[そと] が 見[み]えません=見える 。|It's nice and cool on the train. But it's so crowded that the penguin can't see out.
+-> talk
+:bus
+> バス の 椅子[いす] は 高[たか]い です 。 ペンギン=:penguin は 座[すわ]る こと=:thing, fact が できません=できる 。|The seats on the bus are too high. The penguin can't get up there.
+-> talk
+:talk
+女の子> お母[かあ]さん 、 ペンギン=:penguin が 立[た]って=立つ います=いる 。|Mum, there's a penguin standing over there.
+お母さん> 黒[くろ]い 服[ふく] の 会社員[かいしゃいん] です よ 。|No, dear, that's just a man in a black suit.
+女の子> ペンギン=:penguin さん=:Mr or Ms 、 どこ へ 行[い]きます=行く か 。|Mr Penguin, where are you going?
+ペンギン> 涼[すず]しくて=涼しい 、 水[みず] が ある 所[ところ] です 。|Somewhere cool, with water.
+? What does the girl suggest?
+* プール が いい です よ 。|You should go to the pool.|pool|good|
+* 海[うみ] が いい です よ 。|You should go to the seaside.|sea|good|
+:pool
+> プール に 着[つ]きました=着く 。 でも 、 「 帽子[ぼうし] を かぶって=かぶる ください=:please 」 と 書[か]いて=書く あります=ある 。 ペンギン=:penguin は 帽子[ぼうし] が ありません=ある 。|The penguin got to the pool. But the sign said "Swimming caps must be worn", and the penguin didn't have one.
+ペンギン> じゃあ 、 海[うみ] へ 行[い]きます=行く 。|The sea it is, then.
+-> sea
+:sea
+> 海[うみ] の 水[みず] は 冷[つめ]たい です 。 ペンギン=:penguin は 速[はや]く=速い 泳[およ]ぎました=泳ぐ 。 とても 楽[たの]しかった=楽しい です 。|The water was lovely and cold. The penguin zoomed about and had a wonderful time.
+? Why did the penguin leave the zoo?
+* 暑[あつ]い から=:because です 。|It was too hot.|home|good|から after a reason means "because".
+* お腹[なか] が すいた=空く から=:because です 。|It was hungry.|home|oops|It even had a fish in its bag. What it said that morning was 今日はとても暑いです.
+:home
+> 夜[よる] 、 ペンギン=:penguin は 動物園[どうぶつえん] へ 帰[かえ]りました=帰る 。|That night, the penguin went home to the zoo.
+友達> 今日[きょう] は どこ へ 行[い]きました=行く か 。|Where have you been all day?
+ペンギン> 仕事[しごと] です 。 疲[つか]れました=疲れる 。|At work. I'm exhausted.
+@ s3-tofu | story | とうふを ふたつ | とうふを ふたつ | Two blocks of tofu | 2 | A shopping street in Togoshi |
+:start
+> ケン=:Ken (a name) は 五歳[ごさい]=:five years old です 。 今日[きょう] 、 初[はじ]めて 一人[ひとり] で 買[か]い物[もの] に 行[い]きます=行く 。|Ken is five, and today he's going shopping all by himself for the very first time.
+お母さん> 豆腐[とうふ]=:tofu を 二[ふた]つ 買[か]って=買う 来[き]て=来る ください=:please 。 お金[かね] は 財布[さいふ] の 中[なか] です 。|Could you get two blocks of tofu? The money's in the purse.
+ケン> はい ！ 豆腐[とうふ]=:tofu を 二[ふた]つ 。 豆腐[とうふ]=:tofu を 二[ふた]つ 。|OK! Two blocks of tofu. Two blocks of tofu.
+> ケン=:Ken (a name) は 歩[ある]きながら=歩く 、 言[い]いました=言う 。 「 豆腐[とうふ]=:tofu を 二[ふた]つ 。 」|Ken said it over and over as he walked. "Two blocks of tofu."
+> 道[みち] に 大[おお]きい 犬[いぬ] が います=いる 。 ケン=:Ken (a name) は 少[すこ]し 怖[こわ]い です 。|There was a big dog in the road. Ken was a little bit scared.
+? What does Ken do?
+* 犬[いぬ] に 「 こんにちは 」 と 言[い]います=言う 。|He says hello to it.|hello|good|と marks the words someone says.
+* とても 速[はや]く=速い 走[はし]ります=走る 。|He runs as fast as he can.|run|good|速い turns into 速く when it tells you how you do something.
+:hello
+ケン> こんにちは ！|Hello!
+> 犬[いぬ] は 寝[ね]て=寝る います=いる 。 何[なに] も 言[い]いません=言う 。|The dog was fast asleep. It didn't say a word.
+-> shop
+:run
+> ケン=:Ken (a name) は 走[はし]りました=走る 。 そして 、 後[うし]ろ を 見[み]ました=見る 。 犬[いぬ] は まだ 寝[ね]て=寝る います=いる 。|Ken ran and ran. Then he looked back. The dog was still asleep.
+-> shop
+:shop
+店の人> いらっしゃい=:welcome ！ 何[なに] が いい ？|Hello there! What can I get you?
+> ケン=:Ken (a name) は 口[くち] を 開[あ]けました=開ける 。 でも 、 言葉[ことば] が 出[で]ません=出る 。 忘[わす]れました=忘れる ！|Ken opened his mouth. But nothing came out. He'd forgotten!
+ケン> 白[しろ]い もの=:thing です 。 白[しろ]くて=白い 、 四角[しかく]い です 。|It's white. It's white and it's square.
+店の人> ノート ？|A notebook?
+ケン> いいえ 。 柔[やわ]らかい です 。|No, it's soft.
+店の人> 白[しろ]くて=白い 柔[やわ]らかい … 。 猫[ねこ] ？|White and soft… A cat?
+ケン> 食[た]べます=食べる ！|No, you eat it!
+? Help Ken. What is it?
+* 豆腐[とうふ]=:tofu です ！|It's tofu!|buy|good|It's white, it's square, it's soft, and you eat it.
+* りんご です ！|It's an apple!|buy|oops|Apples are 赤い and 丸い. Mum asked for 豆腐.
+:buy
+店の人> ああ=:ah 、 豆腐[とうふ]=:tofu ！ はい 、 どうぞ 。|Aah, tofu! There you go.
+? How many does he need?
+* 二[ふた]つ ください=:please 。|Two, please.|end|good|The number goes right before ください, with no particle in between.
+* 五[いつ]つ ください=:please 。|Five, please.|end|oops|五歳 is how old Ken is. Mum asked for 二つ.
+:end
+> ケン=:Ken (a name) は ゆっくり 歩[ある]いて=歩く 、 うち=家 に 帰[かえ]りました=帰る 。|Ken walked home, slowly and carefully.
+お母さん> ありがとう ！ 一人[ひとり] で できました=できる ね 。|Thank you, sweetheart! You did it all by yourself!
+ケン> 明日[あした] も 行[い]きます=行く ！|I'll go tomorrow, too!
+お母さん> 明日[あした] は 豆腐[とうふ]=:tofu は 要[い]りません=要る よ 。|We won't need any tofu tomorrow, love.
+> 次[つぎ] の 日[ひ] 、 ケン=:Ken (a name) は 豆腐[とうふ]=:tofu を 二[ふた]つ 買[か]って=買う 来[き]ました=来る 。|The next day, Ken came home with two blocks of tofu.
+@ s3-nezu3 | story | 根津の夏 3 はり紙 | ねづの なつ 3 はりがみ | Summer in Nezu 3: The notice | 3 | Tsuruyu bathhouse, Nezu | s3-nezu4
+:start
+> 八月[はちがつ] に なりました=なる 。 ハル=:Haru (a name) は 毎晩[まいばん] つる湯[ゆ]=:Tsuruyu (a bathhouse) に 通[かよ]って=通う います=いる 。|August came. By now, Haru was at Tsuruyu every night.
+> ある=:a certain 晩[ばん] 、 入口[いりぐち] の 前[まえ] に 人[ひと] が 集[あつ]まって=集まる いました=いる 。 ドア に 紙[かみ] が 貼[は]って=貼る あります=ある 。|One evening, there was a crowd outside. Someone had put a notice on the door.
+> 「 九月[くがつ] に 店[みせ] を 閉[し]めます=閉める 。 長[なが]い 間[あいだ] 、 ありがとう ございました=:(polite past) 。 」|"We will be closing in September. Thank you for all the wonderful years."
+ハル> えっ=:what? 、 閉[し]める の ？|What? It's closing?
+メイ> 私[わたし] も 今[いま] 見[み]た=見る 。 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms 、 何[なに] も 言[い]ってなかった=言う よ 。|It's news to me, too. Chiyo never said a word.
+? What do they do?
+* 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms に 聞[き]いて=聞く みる=:to try (doing) 。|Ask Chiyo.|ask|good|〜てみる is to try something and see what happens.
+* ボス=:Boss (the cat) に 聞[き]いて=聞く みる=:to try (doing) 。|Ask Boss.|boss|good|〜てみる is to try something and see what happens.
+:boss
+ハル> ボス=:Boss (the cat) 、 知[し]ってた=知る ？|Did you know about this, Boss?
+> ボス=:Boss (the cat) は 何[なに] も 言[い]わないで=言う 、 横[よこ] を 見[み]ました=見る 。|Boss said nothing and looked the other way.
+メイ> 知[し]ってた=知る 顔[かお] だ ね 。|Oh, he knew. Look at that face.
+-> ask
+:ask
+> 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms は 一人[ひとり] で 椅子[いす] に 座[すわ]って=座る いました=いる 。|Chiyo was sitting all alone.
+千代> ごめんなさい ね 。 早[はや]く 言[い]いたかった=言う ん=:(explaining) です けど=:but … 。|I'm sorry. I meant to tell you sooner, but…
+ハル> どうして やめる ん=:(explaining) です か 。|Why are you giving it up?
+千代> お湯[ゆ] を 沸[わ]かす 機械[きかい] が 古[ふる]くて=古い 、 もう すぐ 壊[こわ]れそう=壊れる なんです=:(explaining) 。 直[なお]す お金[かね] も ありません=ある 。|The boiler's so old, it could go any day now. And I haven't got the money to fix it.
+千代> お客[きゃく]さん も 減[へ]りました=減る 。 今[いま] は 、 みんな うち=家 に お風呂[ふろ] が あります=ある から=:because 。|We don't get the customers any more, either. Everyone's got a bath at home these days.
+? Why is the bathhouse closing?
+* 機械[きかい] が 古[ふる]くて=古い 、 お客[きゃく]さん も 減[へ]った=減る から=:because 。|The boiler's old, and there aren't as many customers.|walk|good|も adds a second reason on top of the first.
+* 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms が 引[ひ]っ越[こ]す から=:because 。|Chiyo's moving away.|walk|oops|She never says that. She talks about the 機械 (the boiler) and the お客さん (customers).
+:walk
+> 帰[かえ]り道[みち]=:way home 、 二人[ふたり] は 何[なに] も 話[はな]しませんでした=話す 。 ボス=:Boss (the cat) だけ=:only が 前[まえ] を 歩[ある]いて=歩く います=いる 。|Neither of them said a word on the way home. Only Boss trotted on ahead.
+メイ> 私[わたし] 、 子供[こども] の 時[とき]=:time, when から ずっと 来[き]てる=来る ん=:(explaining) だ 。 初[はじ]めて 一人[ひとり] で 髪[かみ] を 洗[あら]った=洗う の も 、 あそこ 。|I've been coming here since I was little. It's where I first washed my hair all by myself.
+ハル> 私[わたし] は まだ 一[いっ]か月[げつ] だ けど=:but 、 あそこ が なかったら=ない 、 この 町[まち] に 友達[ともだち] は いなかった=いる と 思[おも]う 。|I've only been here a month. But if it weren't for that place, I don't think I'd have a single friend in this town.
+メイ> … じゃあ 、 何[なに]か しよう=する よ 。|…Right, then. Let's do something about it.
+? How does Haru answer?
+* うん=:yeah 、 やろう=やる ！|Yeah, let's!|end|good|やる is a more casual する.
+* いい けど=:but 、 何[なに] が できる ？|I'm in, but what can we do?|end|good|
+:end
+> その 時[とき]=:time, when 、 ボス=:Boss (the cat) が 急[きゅう]に 止[と]まりました=止まる 。 壁[かべ] に 古[ふる]い ポスター=:poster が あります=ある 。 「 夏[なつ] の 音楽[おんがく] の 夜[よる] 」 。|Just then, Boss stopped dead. There was an old poster on the wall. "A Summer Night of Music."
+ハル> 音楽[おんがく] … 。 ねえ=:hey 、 メイ=:Mei (a name) 。 お風呂[ふろ] で 歌[うた]う と=:when 、 声[こえ] が きれい に 聞[き]こえる よ ね ？|Music… Hey, Mei. You know how everyone sounds amazing when they sing in the bath?
+メイ> … ハル=:Haru (a name) 、 それ 、 いい ！|…Haru, you're a genius!
+@ s3-nezu4 | story | 根津の夏 4 お風呂の音楽会 | ねづの なつ 4 おふろの おんがくかい | Summer in Nezu 4: A concert in the bath | 3 | Nezu, one week to go | s3-nezu5
+:start
+メイ> お風呂[ふろ] で 音楽会[おんがくかい]=:concert を する の 。 お湯[ゆ] は 入[い]れないで=入れる 、 お客[きゃく]さん は お風呂[ふろ] の 中[なか] に 座[すわ]る 。|So we put on a concert, in the bath. We leave the water out, and the audience sits in the tub.
+ハル> 靴[くつ] は ？|What about their shoes?
+メイ> もちろん 脱[ぬ]ぐ 。 銭湯[せんとう]=:public bath だ から=:because 。|Off, obviously. It's a bathhouse.
+ハル> 誰[だれ] が 歌[うた]う の ？|And who's going to sing?
+メイ> … ハル=:Haru (a name) 、 ギター が 弾[ひ]ける=弾く って=:(quoting) 言[い]った=言う よ ね 。|…Haru, didn't you say you could play the guitar?
+? How does Haru answer?
+* 弾[ひ]ける=弾く けど=:but 、 人[ひと] の 前[まえ] で は ちょっと … 。|I can, but not in front of people…|shy|good|Trailing off after ちょっと is a gentle way to say no.
+* うん=:yeah 、 やる ！|Yeah, I'll do it!|sure|good|
+:shy
+メイ> 大丈夫[だいじょうぶ] 。 私[わたし] も 歌[うた]う 。 私[わたし] の 方[ほう]=:way, side が ずっと 下手[へた] だ よ 。|You'll be fine. I'm singing, too, and I'm way worse than you.
+ハル> それ 、 安心[あんしん] して=する いい の ？|Is that meant to make me feel better?
+-> chiyo
+:sure
+> ハル=:Haru (a name) は 元気[げんき] に 答[こた]えました=答える 。 でも 、 もう 三年[さんねん]=:three years も ギター を 弾[ひ]いて=弾く いません=いる 。|Haru sounded very sure. But it had been three whole years since Haru last touched a guitar.
+-> chiyo
+:chiyo
+> 二人[ふたり] は 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms に 説明[せつめい] しました=する 。|They told Chiyo all about it.
+千代> 面白[おもしろ]い です ね 。 でも 、 誰[だれ] も 来[こ]なかったら=来る 、 寂[さび]しい です よ 。|What a fun idea. But it would be sad if nobody came.
+ハル> 大丈夫[だいじょうぶ] です 。 町[まち] の 人[ひと] を 必[かなら]ず 呼[よ]びます=呼ぶ 。|Don't worry. We'll get people here. I promise.
+? What is Chiyo worried about?
+* 誰[だれ] も 来[こ]ない=来る こと=:thing, fact|That nobody will come|town|good|来なかったら is "if they don't come". 〜たら is the "if".
+* 歌[うた] が 下手[へた] な こと=:thing, fact|That the singing will be bad|town|oops|That's Mei's joke about herself. What Chiyo says is 誰も来なかったら: if nobody comes.
+:town
+> 二人[ふたり] は ポスター=:poster を 作[つく]って=作る 、 町[まち] の 店[みせ] へ 持[も]って=持つ 行[い]きました=行く 。|They made posters and took them round all the local shops.
+> 八百屋[やおや] さん=:Mr or Ms は すぐ 窓[まど] に 貼[は]って=貼る くれました=くれる 。 お寺[てら] の 人[ひと] は 椅子[いす] を 貸[か]して=貸す くれました=くれる 。|The greengrocer put one straight up in the window. The temple lent them some chairs.
+魚屋> 俺[おれ]=:I (rough, male) も 歌[うた]って=歌う いい ？|Can I have a go at singing, too?
+メイ> 何[なに] を 歌[うた]います=歌う か 。|What would you sing?
+魚屋> 魚[さかな] の 歌[うた] 。|A song about fish.
+ハル> … お願[ねが]いします 。|…Please do.
+> ハル=:Haru (a name) は 毎晩[まいばん] うち=家 で 練習[れんしゅう] しました=する 。 ある=:a certain 夜[よる] 、 隣[となり] の 部屋[へや] の 人[ひと] が ドア の 前[まえ] に 立[た]って=立つ いました=いる 。|Haru practised at home every night. Then, one night, the next-door neighbour turned up at the door.
+ハル> すみません ！ うるさかった=うるさい です か 。|I'm so sorry! Was I being too loud?
+隣の人> いいえ 。 その 歌[うた] 、 私[わたし] も 好[す]き なんです=:(explaining) 。 音楽会[おんがくかい]=:concert は いつ です か 。|No, no. I love that song. When's the concert?
+? Invite the neighbour.
+* 土曜日[どようび] の 七時[しちじ] です 。 ぜひ 来[き]て=来る ください=:please 。|Saturday at seven. We'd love you to come.|end|good|ぜひ adds warmth to a polite invitation.
+* 土曜日[どようび] 。 来[き]て=来る 。|Saturday. Be there.|end|okay|Fine with a close friend. But you've only just met your neighbour, so it sounds abrupt.
+:end
+> そして 、 土曜日[どようび] の 朝[あさ] に なりました=なる 。 西[にし] の 空[そら] が とても 暗[くら]い です 。|And then it was Saturday morning. The sky in the west was very dark.
+ラジオ> 台風[たいふう] が 東京[とうきょう] に 近[ちか]づいて=:to approach います=いる 。 今晩[こんばん] は 外[そと] に 出[で]ないで=出る ください=:please 。|A typhoon is approaching Tokyo. Please stay indoors this evening.
+@ s3-tsuru | story | 鶴の恩返し | つるの おんがえし | The crane who said thank you | 3 | An old tale, retold simply |
+:start
+> 昔[むかし] 、 ある=:a certain 村[むら] に 、 若[わか]い 男[おとこ] が 一人[ひとり] で 住[す]んで=住む いました=いる 。 お金[かね] は ありません=ある が=:but 、 優[やさ]しい 人[ひと] でした 。|Long ago, in a certain village, there lived a young man all on his own. He was poor, but he had a kind heart.
+> 冬[ふゆ] の 日[ひ] 、 男[おとこ] は 雪[ゆき] の 中[なか] で 鶴[つる]=:crane (bird) を 見[み]つけました=見つける 。 足[あし] に 怪我[けが] を して=する 、 飛[と]べません=飛ぶ 。|One winter's day, he found a crane in the snow. She had hurt her leg and couldn't fly.
+? What does the man do?
+* すぐ 助[たす]ける 。|He helps her at once.|help|good|
+* 静[しず]か に 近[ちか]く へ 行[い]く 。|He goes closer, very quietly.|near|good|静か takes に when it tells you how you do something.
+:near
+> 鶴[つる]=:crane (bird) は 男[おとこ] を 見[み]ました=見る 。 目[め] から 涙[なみだ] が 落[お]ちました=落ちる 。|The crane looked at him. A tear rolled from her eye.
+男> 痛[いた]い です ね 。 もう 大丈夫[だいじょうぶ] です よ 。|That must hurt. It's all right, you're safe now.
+-> help
+:help
+> 男[おとこ] は 鶴[つる]=:crane (bird) の 足[あし] を 洗[あら]って=洗う 、 薬[くすり] を つけて=つける あげました=あげる 。 鶴[つる]=:crane (bird) は 元気[げんき] に なって=なる 、 山[やま] の 方[ほう]=:way, side へ 飛[と]んで=飛ぶ 行[い]きました=行く 。|He washed her leg and put some medicine on it. Soon she was well again, and she flew away towards the mountains.
+> その 夜[よる] 、 白[しろ]い 着物[きもの] の 女[おんな] の 人[ひと] が 来[き]ました=来る 。|That night, a woman in a white kimono came to his door.
+女の人> 道[みち] が 分[わ]かりません=分かる 。 今晩[こんばん] 、 ここ に 泊[と]まって=泊まる も いい です か 。|I've lost my way. Could I stay here tonight?
+> 雪[ゆき] は 何日[なんにち] も 続[つづ]きました=続く 。 女[おんな] の 人[ひと] は 毎日[まいにち] 、 料理[りょうり] や 掃除[そうじ] を して=する くれました=くれる 。|It snowed for days and days. And every day, she cooked and cleaned for him.
+女の人> お礼[れい] に 、 布[ぬの]=:cloth を 作[つく]ります=作る 。 でも 、 作[つく]って=作る いる 間[あいだ] 、 部屋[へや] の 中[なか] を 見[み]ないで=見る ください=:please 。|I'd like to make you some cloth, to say thank you. But while I'm making it, please don't look inside the room.
+? What did the man have to promise?
+* 部屋[へや] の 中[なか] を 見[み]ない=見る こと=:thing, fact|Not to look inside the room|cloth|good|〜ないでください asks someone not to do something.
+* 部屋[へや] の 外[そと] に 出[で]ない=出る こと=:thing, fact|Not to leave the room|cloth|oops|She says 見ないで, "don't look". "Don't go out" would be 出ないで.
+:cloth
+> 三日[みっか] 後[ご]=:later 、 女[おんな] の 人[ひと] は 部屋[へや] から 出[で]て=出る 来[き]ました=来る 。 布[ぬの]=:cloth は 雪[ゆき] の ように=:like 白[しろ]くて=白い 、 とても 美[うつく]しい です 。|Three days later, she came out of the room. The cloth was as white as snow, and very beautiful.
+> 男[おとこ] は 町[まち] で 布[ぬの]=:cloth を 売[う]って=売る 、 お金[かね] を たくさん もらいました=もらう 。|The young man sold it in town for a great deal of money.
+> 女[おんな] の 人[ひと] は また 布[ぬの]=:cloth を 作[つく]りました=作る 。 でも 、 少[すこ]し ずつ=:at a time 痩[や]せて=痩せる いきました=:to go on (doing) 。|She made some more. But, little by little, she was growing thinner.
+男> 心配[しんぱい] です 。 部屋[へや] の 中[なか] で 、 何[なに] を して=する いる ん=:(explaining) でしょう=:surely; right? 。|I'm worried about her. What is she doing in there?
+? What does he do?
+* 約束[やくそく] を 守[まも]って=:to keep, protect 、 待[ま]つ 。|He keeps his promise and waits.|wait|good|
+* 少[すこ]し だけ=:only 見[み]る 。|He takes just a little peek.|peek|okay|He means well. But she did ask him not to look.
+:wait
+> 男[おとこ] は 待[ま]ちました=待つ 。 でも 、 中[なか] から 苦[くる]しそう=苦しい な 声[こえ] が 聞[き]こえました=聞こえる 。 男[おとこ] は 急[いそ]いで=急ぐ 戸[と] を 開[あ]けて=開ける しまいました=:to end up (doing) 。|He waited. But then he heard a voice inside, as if someone was in pain. He rushed over and threw open the door.
+-> crane
+:peek
+> 男[おとこ] は 静[しず]か に 戸[と] を 開[あ]けて=開ける しまいました=:to end up (doing) 。|Very quietly, he opened the door.
+-> crane
+:crane
+> 部屋[へや] の 中[なか] に いた=いる の は 、 白[しろ]い 鶴[つる]=:crane (bird) でした 。 鶴[つる]=:crane (bird) は 自分[じぶん] の 羽[はね] で 布[ぬの]=:cloth を 作[つく]って=作る いました=いる 。|There in the room was a white crane, making cloth out of her own feathers.
+女の人> 私[わたし] は 、 あの 時[とき]=:time, when の 鶴[つる]=:crane (bird) です 。 助[たす]けて=助ける もらって=もらう 、 本当[ほんとう] に 嬉[うれ]しかった=嬉しい です 。|I'm the crane you saved that day. You'll never know how happy it made me.
+女の人> でも 、 見[み]られた=見る 後[あと] は 、 もう ここ に いる こと=:thing, fact が できません=できる 。|But now that you've seen me, I can't stay here any longer.
+男> 行[い]かないで=行く ください=:please ！ 布[ぬの]=:cloth は 要[い]りません=要る ！|Please don't go! I don't care about the cloth!
+> 鶴[つる]=:crane (bird) は 家[いえ] の 上[うえ] を ゆっくり 飛[と]んで=飛ぶ 、 山[やま] へ 帰[かえ]りました=帰る 。|The crane circled slowly above the house, then flew home to the mountains.
+> 男[おとこ] の 手[て] に 、 白[しろ]い 布[ぬの]=:cloth が ありました=ある 。 布[ぬの]=:cloth は 、 いつも 温[あたた]かかった=温かい そう=:they say です 。|In his hands, he still held the white cloth. And they say it was always warm.
+@ s3-walk | story | 終電のあとで | しゅうでんの あとで | After the last train | 3 | Shibuya to Shimokitazawa, on foot |
+:start
+> 夜[よる] の 十二時半[じゅうにじはん]=:half past twelve 、 渋谷[しぶや]=:Shibuya の 駅[えき] の 前[まえ] 。 最後[さいご] の 電車[でんしゃ] は もう 行[い]って=行く しまいました=:to end up (doing) 。|It's half past twelve at night, outside Shibuya Station. The last train has gone.
+リン> 行[い]っちゃった=行く ね 。|Well, there it goes.
+タク> 行[い]っちゃった=行く 。 ごめん=:sorry (casual) 、 俺[おれ]=:I (rough, male) が デザート=:dessert を 食[た]べた=食べる から=:because 。|There it goes. Sorry, that's my fault for having dessert.
+リン> 二[ふた]つ も ね 。|Two desserts.
+? What does Rin say?
+* 歩[ある]いて=歩く 帰[かえ]ろう=帰る 。|Let's just walk.|walk|good|歩いて tells you how you're getting home.
+* タクシー に 乗[の]る ？|Shall we get a taxi?|taxi|good|
+:taxi
+タク> 財布[さいふ] に 二百円[にひゃくえん]=:200 yen しか=:only (with a negative) ない 。|I've got 200 yen on me.
+リン> … 歩[ある]こう=歩く 。|…We're walking.
+-> walk
+:walk
+> 下北沢[しもきたざわ]=:Shimokitazawa まで 、 歩[ある]いて=歩く 一時間[いちじかん] ぐらい=:about です 。 夜[よる] の 道[みち] は 静[しず]か です 。|It's about an hour to Shimokitazawa on foot. The streets are quiet this late.
+タク> ねえ=:hey 、 今日[きょう] の 月[つき] 、 大[おお]きくない=大きい ？|Hey, isn't the moon huge tonight?
+リン> 本当[ほんとう] だ 。 電車[でんしゃ] だったら=:if it were 、 見[み]えなかった=見える ね 。|Oh wow, it is. We'd never have seen that from the train.
+タク> デザート=:dessert の おかげ=:thanks to だ よ 。|See? You can thank my dessert.
+> 二人[ふたり] は 笑[わら]って=笑う 、 それから しばらく 何[なに] も 言[い]わないで=言う 歩[ある]きました=歩く 。|They both laughed. And then, for a while, they just walked.
+リン> 私[わたし] ね 、 来月[らいげつ] 、 会社[かいしゃ] を やめる ん=:(explaining) だ 。|So, um, I'm quitting my job next month.
+? How should Taku answer?
+* え 、 そう なんだ=:(explaining) 。 何[なに]か あった=ある の ？|Oh, wow. Did something happen?|why|good|そうなんだ shows you've taken it in, and the question shows you care.
+* へえ=:I see, huh 。|Huh.|why|okay|On its own, へえ can sound as if you're not that interested. News this big needs a question after it.
+* おめでとう=:congratulations ございます ！|Congratulations!|why|oops|You don't know yet if it's good news. And ございます is too formal between friends.
+:why
+リン> 悪[わる]い こと=:thing, fact じゃない=:is not よ 。 ずっと パン の 店[みせ] を やりたかった=やる の 。|No, it's nothing bad. I've always wanted to open a bakery.
+タク> すごい ！ でも 、 怖[こわ]くない=怖い ？|That's amazing! Aren't you scared, though?
+リン> 怖[こわ]い よ 。 毎晩[まいばん] 眠[ねむ]れない=眠る 。 でも 、 やらなかったら=やる 、 きっと 後悔[こうかい] する 。|Terrified. I can't sleep. But if I don't do it, I know I'll regret it.
+タク> じゃあ 、 俺[おれ]=:I (rough, male) 、 毎朝[まいあさ] 買[か]い=買う に 行[い]く よ 。|Right, I'm coming in for bread every morning.
+リン> 朝[あさ] 、 起[お]きられない=起きる でしょ=:right? 。|You can't even get up in the morning.
+タク> … じゃあ 、 毎日[まいにち] 、 昼[ひる] に 。|…Every lunchtime, then.
+? What is Rin going to do?
+* パン の 店[みせ] を 始[はじ]める 。|Start a bakery|end|good|やりたかった is "wanted to do", from やる.
+* パン の 店[みせ] で 毎朝[まいあさ] 買[か]い物[もの] を する 。|Buy bread every morning|end|oops|That's what Taku promises to do. Rin's the one opening the bakery.
+:end
+> 下北沢[しもきたざわ]=:Shimokitazawa に 着[つ]きました=着く 。 コンビニ の 電気[でんき] だけ=:only が 明[あか]るい です 。|At last, Shimokitazawa. The only lights still on were at the konbini.
+リン> お腹[なか] すいた=空く 。 あ 、 パン が 一[ひと]つ だけ=:only ある 。|I'm starving. Oh, look, there's one bread roll left.
+> 二人[ふたり] は パン を 半分[はんぶん] に して=する 、 駅[えき] の 階段[かいだん] で 食[た]べました=食べる 。|They tore it in half and ate it on the station steps.
+タク> おいしい ね 。|That's good.
+リン> うん=:yeah 。 でも 、 私[わたし] の パン の 方[ほう]=:way, side が ずっと おいしい よ 。|Yeah. Mine'll be way better, though.
+@ s3-robot | story | マルの家出 | マルの いえで | The runaway robot | 3 | A quiet street in Kichijoji |
+:start
+> 母[はは] が 掃除[そうじ] の ロボット=:robot を 買[か]いました=買う 。 丸[まる]くて=丸い 、 黒[くろ]くて=黒い 、 よく 働[はたら]きます=働く 。 名前[なまえ] は マル=:Maru (a name) です 。|Mum bought a robot vacuum. It's round, it's black and it works hard. We called it Maru.
+> マル=:Maru (a name) は 毎朝[まいあさ] 九時[くじ] に 起[お]きて=起きる 、 「 掃除[そうじ] を 始[はじ]めます=始める 」 と 言[い]います=言う 。|At nine every morning, Maru wakes up and says, "Now starting to clean."
+> ある=:a certain 朝[あさ] 、 マル=:Maru (a name) が いません=いる 。 玄関[げんかん] の ドア が 少[すこ]し 開[あ]いて=開く いました=いる 。|Then, one morning, Maru was gone. The front door was open, just a crack.
+母> 大変[たいへん] ！ マル=:Maru (a name) が 外[そと] に 出[で]ちゃった=出る ！|Oh no! Maru's got out!
+? How do you look for Maru?
+* 外[そと] に 出[で]て=出る 探[さが]す 。|Go out and look.|street|good|
+* 紙[かみ] に 書[か]いて=書く 、 壁[かべ] に 貼[は]る 。|Put up a poster.|poster|good|
+:poster
+> 「 探[さが]して=探す います=いる 。 丸[まる]くて=丸い 黒[くろ]い です 。 毎日[まいにち] よく 働[はたら]きます=働く 。 」|"MISSING. Round and black. Works hard every day."
+隣の人> いい です ね 。 うち=家 の 兄[あに] も 、 マル=:Maru (a name) さん=:Mr or Ms に 会[あ]わせたい=会う です 。|Sounds wonderful. I wish my brother could meet Maru.
+-> street
+:street
+> 道[みち] を よく 見[み]る と=:when 、 真[ま]ん中[なか] だけ=:only とても きれい です 。 細[ほそ]い 線[せん] の ように=:like 続[つづ]いて=続く います=いる 。|I looked closely at the road. Right down the middle ran one thin, spotless line.
+私> これ だ ！ この 線[せん] の 上[うえ] を 行[い]こう=行く 。|That's it! Let's follow it!
+> 線[せん] は 神社[じんじゃ] の 前[まえ] を 通[とお]って=通る 、 橋[はし] を 渡[わた]って=渡る 、 公園[こうえん] まで 続[つづ]いて=続く いました=いる 。|The line went past the shrine, over the bridge and all the way to the park.
+? How do they find Maru?
+* 道[みち] が きれい に なって=なる いた=いる から=:because 。|The road was clean.|park|good|Maru had been cleaning all the way. 〜ていた tells you how things already were.
+* 道[みち] が 汚[よご]れて=汚れる いた=いる から=:because 。|The road was dirty.|park|oops|It's the other way round. The line is きれい, because Maru has cleaned it.
+:park
+> マル=:Maru (a name) は 大[おお]きい 木[き] の 下[した] に いました=いる 。 前[まえ] に 葉[は] が たくさん あります=ある 。|And there was Maru, under a big tree, facing a great heap of leaves.
+マル> 掃除[そうじ] が 終[お]わりません=終わる 。 掃除[そうじ] が 終[お]わりません=終わる 。|Cleaning not complete. Cleaning not complete.
+> 風[かぜ] が 吹[ふ]いて=吹く 、 また 葉[は] が 落[お]ちました=落ちる 。|The wind blew, and down came some more.
+マル> … 掃除[そうじ] を 始[はじ]めます=始める 。|…Now starting to clean.
+? What do you do?
+* 掃除[そうじ] を 手伝[てつだ]う 。|Help with the leaves.|help|good|
+* マル=:Maru (a name) を 持[も]って=持つ 帰[かえ]る 。|Carry Maru home.|carry|good|持って帰る is to take something home with you.
+:help
+> 母[はは] と 私[わたし] は 葉[は] を 集[あつ]めました=集める 。 公園[こうえん] に いた=いる 人[ひと] も 手伝[てつだ]って=手伝う くれました=くれる 。|Mum and I raked up the leaves. The other people in the park joined in, too.
+> 一時間[いちじかん] 後[ご]=:later 、 公園[こうえん] は とても きれい に なりました=なる 。|An hour later, the park was spotless.
+-> end
+:carry
+私> マル=:Maru (a name) 、 外[そと] は 全部[ぜんぶ] きれい に しなくて=する も いい ん=:(explaining) だ よ 。|Maru, you don't have to clean the entire outdoors, you know.
+> マル=:Maru (a name) は 私[わたし] の 腕[うで] の 中[なか] で 、 まだ 働[はたら]いて=働く いました=いる 。 セーター が きれい に なりました=なる 。|Maru was still going, even in my arms. My jumper came out lovely and clean.
+-> end
+:end
+> うち=家 に 着[つ]く と=:when 、 マル=:Maru (a name) は すぐ 自分[じぶん] の 場所[ばしょ] に 戻[もど]りました=戻る 。|The moment we got home, Maru went straight back to its spot.
+マル> 今日[きょう] の 掃除[そうじ] は 終[お]わり です 。 楽[たの]しかった=楽しい です 。|Today's cleaning is complete. That was fun.
+母> 今[いま] 、 「 楽[たの]しかった=楽しい 」 って=:(quoting) 言[い]った=言う ？|Did it just say "that was fun"?
+> 次[つぎ] の 日[ひ] 、 マル=:Maru (a name) は 九時[くじ] に 起[お]きて=起きる 、 玄関[げんかん] の 前[まえ] で 待[ま]って=待つ いました=いる 。|The next morning, Maru woke up at nine and sat waiting by the front door.
+@ s3-tonari | story | となりのカレー | となりの カレー | The curry next door | 3 | Second floor, an apartment in Nippori |
+:start
+> 毎週[まいしゅう] 金曜日[きんようび] の 夜[よる] 、 隣[となり] の 部屋[へや] から カレー の 匂[にお]い が します=する 。|Every Friday night, I can smell curry from the flat next door.
+> とても いい 匂[にお]い です 。 私[わたし] の 晩[ばん]ご飯[はん] は 、 いつも パン です 。|It smells amazing. And my dinner is always bread.
+> 隣[となり] の 人[ひと] に は 、 まだ 会[あ]った=会う こと=:thing, fact が ありません=ある 。 私[わたし] は 小[ちい]さい 紙[かみ] に 書[か]いて=書く 、 隣[となり] の ドア に 貼[は]りました=貼る 。|I'd never met my neighbour. So I wrote a little note and stuck it on their door.
+? What do you write?
+* 「 いつも いい 匂[にお]い です ね 。 」|"It always smells so good!"|reply|good|It's friendly, and it doesn't ask for anything. The ね invites them to agree.
+* 「 匂[にお]い が 気[き]になります=:to be on one's mind 。 」|"I've been noticing the smell."|reply|okay|気になる means something is on your mind. When it's your neighbour's cooking, that sounds like a complaint.
+* 「 カレー を ください=:please 。 」|"Give me some curry, please."|reply|oops|The grammar's fine, but you're asking a favour of someone you've never even met.
+:reply
+> 次[つぎ] の 朝[あさ] 、 私[わたし] の ドア に 返事[へんじ] が ありました=ある 。|The next morning, there was an answer on my door.
+> 「 すみません 。 匂[にお]い が 強[つよ]かった=強い です か 。 これから=:from now on 窓[まど] を 閉[し]めます=閉める 。 」|"I'm sorry. Is the smell too strong? I'll keep the window shut from now on."
+私> 違[ちが]います=違う ！ 閉[し]めないで=閉める ください=:please ！|No, no, no! Don't shut it!
+> 私[わたし] は 急[いそ]いで=急ぐ もう 一枚[いちまい]=:one sheet 書[か]きました=書く 。 「 カレー が 大好[だいす]き です 。 窓[まど] を 開[あ]けて=開ける ください=:please 。 」|I dashed off another note. "I love curry. Please open the window!"
+? What did the neighbour think at first?
+* 匂[にお]い が 強[つよ]くて=強い 、 困[こま]って=困る いる 。|That the smell was bothering you|box|good|強かったですか asks "was it too strong?" Your neighbour took the note as a hint.
+* カレー が まずい 。|That the curry tasted bad|box|oops|The answer is all about the 匂い (smell) and the 窓 (window), not the taste.
+:box
+> 次[つぎ] の 金曜日[きんようび] 、 ドア の 前[まえ] に 箱[はこ] が ありました=ある 。 まだ 温[あたた]かい です 。|The next Friday, there was a box outside my door. It was still warm.
+> 中[なか] は カレー でした 。 とても 辛[から]くて=辛い 、 とても おいしかった=おいしい です 。|It was curry. It was really spicy, and really good.
+> 私[わたし] は 箱[はこ] を 洗[あら]いました=洗う 。 でも 、 何[なに] も 入[い]れないで=入れる 返[かえ]す の は 残念[ざんねん] です 。|I washed the box. But it seemed a shame to give it back empty.
+? What do you put in it?
+* お菓子[かし] を 入[い]れる 。|Some sweets|sweets|good|It's an old custom to put a little something in a dish before you give it back.
+* パン を 入[い]れる 。|Some bread|bread|good|It's an old custom to put a little something in a dish before you give it back.
+:sweets
+> 私[わたし] は 京都[きょうと] の お菓子[かし] を 入[い]れて=入れる 、 隣[となり] の ドア の 前[まえ] に 置[お]きました=置く 。|I put in some sweets from Kyoto and left the box outside my neighbour's door.
+-> door
+:bread
+> 私[わたし] は 駅[えき] の 近[ちか]く の おいしい パン を 入[い]れました=入れる 。 カレー と 一緒[いっしょ]に 食[た]べる と=:when いい です 。|I put in some lovely bread from a place near the station. It'd be just right with curry.
+-> door
+:door
+> その 時[とき]=:time, when 、 ドア が 開[あ]きました=開く 。 背[せ] の 高[たか]い おじいさん が 立[た]って=立つ いました=いる 。|Just then, the door opened. And there stood a tall old man.
+おじいさん> ああ=:ah 、 あなた でした か 。|Ah, so it was you.
+おじいさん> 金曜日[きんようび] の カレー は 、 妻[つま] の 料理[りょうり] でした 。 今[いま] は 私[わたし] が 作[つく]ります=作る が=:but 、 いつも 二人分[ふたりぶん]=:enough for two 作[つく]って=作る しまう=:to end up (doing) ん=:(explaining) です 。|Friday curry was my wife's thing. I make it myself these days, but I always end up with enough for two.
+> 私[わたし] は 少[すこ]し 考[かんが]えて=考える 、 言[い]いました=言う 。|I thought about it for a moment.
+私> 来週[らいしゅう] は 、 一緒[いっしょ]に 食[た]べません=食べる か 。 ご飯[はん] は 私[わたし] が 作[つく]ります=作る 。|How about we eat together next week? I'll do the rice.
+おじいさん> … じゃあ 、 窓[まど] は 開[あ]けて=開ける おきます=:to do in advance, leave 。|…In that case, I'll leave the window open.
+> 今[いま] は 毎週[まいしゅう] 金曜日[きんようび] が とても にぎやか です 。|Fridays are a lot livelier now.
+> そして 先週[せんしゅう] 、 二人[ふたり] の ドア に 新[あたら]しい 紙[かみ] が ありました=ある 。 「 いつも いい 匂[にお]い です ね 。 一階[いっかい]=:ground floor の 人[ひと] より=:from (in a letter) 」 。|And last week, there was a new note on both our doors. "It always smells so good! From downstairs."
+@ s3-nezu5 | story | 根津の夏 5 台風の夜 | ねづの なつ 5 たいふうの よる | Summer in Nezu 5: The night of the typhoon | 4 | Tsuruyu bathhouse, Nezu |
+:start
+> 午後[ごご] に なる と=:when 、 雨[あめ] と 風[かぜ] は どんどん 強[つよ]く=強い なった=なる 。|By the afternoon, the wind and rain were getting stronger and stronger.
+メイ> 音楽会[おんがくかい]=:concert 、 やめる ？ みんな に 電話[でんわ] した=する 方[ほう]=:way, side が いい よ ね 。|Should we call it off? We'd better phone everyone.
+ハル> うん=:yeah 。 残念[ざんねん] だ けど=:but 、 誰[だれ]か が 怪我[けが] を したら=する 困[こま]る し=する 。|Yeah. It's a shame, but we can't have anyone getting hurt.
+> 二人[ふたり] は 一人[ひとり] ずつ=:at a time 電話[でんわ] を かけて=:to make (a call) 、 謝[あやま]った=謝る 。 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms は 何[なに] も 言[い]わないで=言う 、 椅子[いす] を 片付[かたづ]けて=片付ける いた=いる 。|They rang everyone, one by one, to say sorry. Chiyo put away the chairs and didn't say a word.
+> 七時[しちじ] に 、 町[まち] の 電気[でんき] が 全部[ぜんぶ] 消[き]えた=消える 。|At seven o'clock, the lights went out all over town.
+? What does Haru do?
+* つる湯[ゆ]=:Tsuruyu (a bathhouse) に 残[のこ]る 。|Stays at Tsuruyu.|stay|good|
+* うち=家 に 帰[かえ]る 。|Goes home.|leave|good|
+:leave
+> ハル=:Haru (a name) は 外[そと] に 出[で]た=出る 。 でも 、 傘[かさ] は すぐ 壊[こわ]れて=壊れる 、 まっすぐ 立[た]つ こと=:thing, fact も できない=できる 。|Haru stepped outside. The umbrella broke straight away, and it was hard even to stay standing.
+千代> 何[なに] を して=する いる の 。 早[はや]く 入[はい]りなさい=入る ！|What on earth are you doing? Get in here, quick!
+-> candle
+:stay
+千代> 昔[むかし] は よく 電気[でんき] が 消[き]えた=消える もの=:(used to happen) です 。 慌[あわ]てなくて=慌てる も 大丈夫[だいじょうぶ] 。|The lights were always going out in the old days. There's no need to panic.
+-> candle
+:candle
+> 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms は ろうそく=:candle に 火[ひ] を つけた=つける 。 その 時[とき]=:time, when 、 誰[だれ]か が ドア を たたいた=:to knock 。|Chiyo lit a candle. Just then, there was a knock at the door.
+隣の人> すみません 、 アパート の 窓[まど] が 割[わ]れて=割れる しまって=:to end up (doing) … 。 ここ に いて=いる も いい です か 。|I'm sorry, my window's just smashed… Is it all right if I stay here?
+> 次[つぎ] に 、 八百屋[やおや] さん=:Mr or Ms の 家族[かぞく] が 来[き]た=来る 。 それから 、 お寺[てら] の 人[ひと] も 来[き]た=来る 。|Then the greengrocer's family arrived. And after them, the people from the temple.
+魚屋> 店[みせ] に 水[みず] が 入[はい]った=入る 。 でも 、 魚[さかな] は 元気[げんき] だ 。|My shop's flooded. The fish are happy enough, though.
+> 一時間[いちじかん] 後[ご]=:later 、 つる湯[ゆ]=:Tsuruyu (a bathhouse) に は 二十人[にじゅうにん]=:twenty people 以上[いじょう] が 集[あつ]まって=集まる いた=いる 。|An hour later, there were more than twenty people at Tsuruyu.
+? Why did the neighbour come?
+* 窓[まど] が 割[わ]れた=割れる から=:because 。|Their window broke.|play|good|The voice trails off after 割れてしまって…, giving the reason. Then comes the request.
+* 音楽会[おんがくかい]=:concert を 聞[き]きたかった=聞く から=:because 。|They wanted to hear the concert.|play|oops|Haru and Mei had already phoned to call it off. What the neighbour says is 窓が割れてしまって.
+:play
+子供> 怖[こわ]い よ 。 うち=家 に 帰[かえ]りたい=帰る 。|I'm scared. I want to go home.
+> 誰[だれ] も 何[なに] も 言[い]えなかった=言う 。 風[かぜ] の 音[おと] だけ=:only が 聞[き]こえる 。 ハル=:Haru (a name) は ギター を 見[み]た=見る 。|Nobody knew what to say. There was only the howl of the wind. Haru looked at the guitar.
+? What does Haru do?
+* 子供[こども] に 好[す]き な 歌[うた] を 聞[き]く 。|Asks the child for a favourite song.|kid|good|
+* 何[なに] も 言[い]わないで=言う 弾[ひ]き始[はじ]める=弾く 。|Just starts playing.|guitar|good|A verb stem + 始める is to start doing something.
+:kid
+ハル> 好[す]き な 歌[うた] 、 ある ？|What's your favourite song?
+子供> … 魚[さかな] の 歌[うた] 。|…The one about the fish.
+魚屋> よし=:right then 、 俺[おれ]=:I (rough, male) の 歌[うた] だ ！|Hey, that's my song!
+-> song
+:guitar
+> 最初[さいしょ] の 音[おと] は 間違[まちが]えた=間違える 。 でも 、 お風呂[ふろ] の 中[なか] で 、 ギター の 音[おと] は とても 優[やさ]しく=優しい 聞[き]こえた=聞こえる 。|The first note was wrong. But the bath made the guitar sound so gentle.
+-> song
+:song
+> メイ=:Mei (a name) も 歌[うた]った=歌う 。 本当[ほんとう] に 下手[へた] だった 。 みんな が 笑[わら]って=笑う 、 泣[な]いて=泣く いた=いる 子供[こども] も 笑[わら]った=笑う 。|Mei sang, too. She really was terrible. Everyone laughed, even the child who'd been crying.
+> 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms は 目[め] を 閉[と]じて=:to close 、 静[しず]か に 聞[き]いて=聞く いた=いる 。|Chiyo closed her eyes and just listened.
+> 朝[あさ] に なって=なる 、 台風[たいふう] は 行[い]って=行く しまった=:to end up (doing) 。 空[そら] は 高[たか]くて=高い 、 青[あお]かった=青い 。|By morning, the typhoon had gone. The sky was high and blue.
+八百屋> 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms 。 やっぱり この 町[まち] に は 、 みんな が 集[あつ]まれる=集まる 場所[ばしょ] が 必要[ひつよう] だ よ 。|You know, Chiyo, this town needs a place where we can all get together.
+隣の人> 機械[きかい] を 直[なお]す お金[かね] 、 みんな で 集[あつ]めません=集める か 。 私[わたし] も 手伝[てつだ]います=手伝う 。|Why don't we all chip in to get the boiler fixed? I'll help, too.
+千代> 困[こま]りました=困る ね 。 もう 「 閉[し]めます=閉める 」 と 書[か]いて=書く しまいました=:to end up (doing) 。|Oh dear. But I've already put up the notice.
+? What does Haru say?
+* 一緒[いっしょ]に 新[あたら]しい 紙[かみ] を 書[か]きましょう=書く 。|Let's write a new one together.|end|good|
+* 決[き]める の は 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms です 。 でも 、 私[わたし] は 続[つづ]けて=続ける ほしい=:to want (someone to) です 。|It's up to you, Chiyo. But I'd love you to keep going.|end|good|〜てほしい is for what you want somebody else to do.
+:end
+> 次[つぎ] の 週[しゅう]=:week 、 ドア の 紙[かみ] が 変[か]わって=変わる いた=いる 。 「 九月[くがつ] は 機械[きかい] を 直[なお]す ので=:because 、 休[やす]みます=休む 。 十月[じゅうがつ] に また 会[あ]いましょう=会う 。 」|The next week, there was a new notice on the door. "Closed for September while we fix the boiler. See you in October!"
+> 下[した] に 、 小[ちい]さくて=小さい 丸[まる]い 足[あし] の 形[かたち] が ついて=:to be stuck on いた=いる 。 ボス=:Boss (the cat) も 同[おな]じ 意見[いけん] らしい=:it seems 。|And at the bottom was a small, round paw print. It looks like Boss agrees.
+@ s3-mujina | story | 赤坂のむじな | あかさかの むじな | The faceless stranger of Akasaka | 4 | An old Tokyo ghost story, retold simply |
+:start
+> 東京[とうきょう] が まだ 江戸[えど]=:Edo (old Tokyo) と 呼[よ]ばれて=呼ぶ いた=いる 頃[ころ] の 話[はなし]=:story, talk だ 。|This is a story from the days when Tokyo was still called Edo.
+> 赤坂[あかさか]=:Akasaka に 長[なが]い 坂[さか] が あった=ある 。 夜[よる] に なる と=:when 真[ま]っ暗[くら]=:pitch dark で 、 一人[ひとり] で 通[とお]る 人[ひと] は ほとんど いなかった=いる 。|There was a long hill in Akasaka. After dark it was pitch black, and hardly anyone would walk it alone.
+> ある=:a certain 晩[ばん] 、 遅[おそ]く=遅い まで 働[はたら]いて=働く いた=いる 男[おとこ] が 、 急[いそ]いで=急ぐ この 坂[さか] を 上[のぼ]って=:to go up いた=いる 。|One night, a man was hurrying up the hill after working late.
+> 道[みち] の 横[よこ] で 、 若[わか]い 女[おんな] が 一人[ひとり] 、 泣[な]いて=泣く いた=いる 。 手[て] で 顔[かお] を 隠[かく]して=隠す いる 。|By the side of the road, a young woman stood crying, all alone. She was hiding her face in her hands.
+? What does the man do?
+* 「 どう しました=する か 」 と 聞[き]く 。|He asks what's wrong.|speak|good|どうしましたか is what you ask anyone who looks ill or upset.
+* 急[いそ]いで=急ぐ 通[とお]る 。|He hurries past.|pass|good|
+:pass
+> 男[おとこ] は 急[いそ]いで=急ぐ 通[とお]ろう=通る と した=する 。 しかし 、 泣[な]く 声[こえ] が とても 悲[かな]しくて=悲しい 、 足[あし] が 止[と]まって=止まる しまった=:to end up (doing) 。|He tried to hurry past. But she sounded so sad that his feet wouldn't carry him any further.
+-> speak
+:speak
+男> こんな 所[ところ] に 一人[ひとり] で いて=いる は 危険[きけん] です よ 。 困[こま]って=困る いる なら=:if 、 手伝[てつだ]いましょう=手伝う 。|It isn't safe to be out here all alone. If you're in trouble, let me help.
+> 女[おんな] は 返事[へんじ] を しない=する 。 男[おとこ] は もう 一度[いちど]=:once 、 優[やさ]しく=優しい 声[こえ] を かけた=:to call out 。|She didn't answer. Gently, he tried again.
+> 女[おんな] は ゆっくり 立[た]って=立つ 、 顔[かお] から 手[て] を 離[はな]した=離す 。|Slowly, she stood up. And she took her hands away from her face.
+> その 顔[かお] に は 、 目[め] も 、 鼻[はな] も 、 口[くち] も なかった=ない 。|She had no eyes. She had no nose. She had no mouth.
+? What was wrong with it?
+* 顔[かお] に 何[なに] も なかった=ない 。|There was nothing there.|run|good|XもYもZもない goes through everything that isn't there.
+* 顔[かお] に 怪我[けが] を して=する いた=いる 。|She was hurt.|run|oops|The line lists 目, 鼻 and 口 and ends in なかった: she didn't have any of them.
+:run
+> 男[おとこ] は 大[おお]きい 声[こえ] を 出[だ]して=出す 、 坂[さか] を 走[はし]った=走る 。 後[うし]ろ は 見[み]なかった=見る 。 怖[こわ]くて=怖い 、 見[み]られなかった=見る 。|He screamed and ran up the hill. He didn't look back. He didn't dare.
+> やっと 遠[とお]く=遠い に 小[ちい]さい 明[あ]かり=:light が 見[み]えた=見える 。 そば=:soba noodles の 屋台[やたい]=:food stall だ 。|At last, he saw a small light in the distance. It was a soba stall.
+男> た=:(stammer) 、 助[たす]けて=助ける ください=:please ！|H-help me!
+そば屋> どう しました=する 。 悪[わる]い 人[ひと] に でも=:or something 会[あ]いました=会う か 。|What's the matter? Run into someone nasty, did you?
+? What does the man do?
+* 見[み]た=見る こと=:thing, fact を 全部[ぜんぶ] 話[はな]す 。|He tells him everything.|tell|good|
+* 「 水[みず] を ください=:please 」 と 言[い]う 。|He asks for some water.|water|good|
+:water
+> そば屋[や]=:soba seller は 後[うし]ろ を 向[む]いた=:to face, turn まま=:unchanged 、 水[みず] を 出[だ]して=出す くれた=くれる 。|The soba seller handed him some water, without turning round.
+そば屋> 落[お]ち着[つ]きました=落ち着く か 。 それで 、 何[なに] を 見[み]た=見る ん=:(explaining) です か 。|Feeling calmer? Now then, what did you see?
+-> tell
+:tell
+男> 女[おんな] が いた=いる ん=:(explaining) です 。 その 女[おんな] の 顔[かお] が … ああ=:ah 、 とても 説明[せつめい] できない=できる ！|There was this woman. And her face… Oh, I can't even describe it!
+> そば屋[や]=:soba seller は まだ 後[うし]ろ を 向[む]いて=:to face, turn いる 。 静[しず]か に そば=:soba noodles を 切[き]って=切る いる 。|The soba seller still had his back to him. He went on quietly cutting his noodles.
+そば屋> へえ=:I see, huh 。 それ は 、 もしかして=:by any chance … 。|I see. And was it, by any chance…
+> そば屋[や]=:soba seller は ゆっくり こちら を 向[む]いた=:to face, turn 。|Slowly, the soba seller turned round.
+そば屋> こんな 顔[かお] でした か 。|…a face like this?
+> その 時[とき]=:time, when 、 明[あ]かり=:light が 消[き]えた=消える 。|And at that very moment, the light went out.
+? What did the man see?
+* そば屋[や]=:soba seller の 顔[かお] に も 、 何[なに] も なかった=ない 。|The soba seller didn't have a face, either.|end|good|こんな is "like this". He's showing the man his own face.
+* そば屋[や]=:soba seller の 後[うし]ろ に 、 女[おんな] が いた=いる 。|The woman was standing behind the soba seller.|end|oops|The woman isn't there. こんな顔でしたか asks "was it a face like this one?"
+:end
+> 朝[あさ] 、 男[おとこ] は 坂[さか] の 下[した] で 目[め] を 覚[さ]ました=:to wake 。 屋台[やたい]=:food stall は どこ に も なかった=ない 。|In the morning, he woke up at the bottom of the hill. There was no sign of the stall.
+町の人> それ は むじな=:shape-shifting badger だ よ 。 人[ひと] を 驚[おどろ]かせる=驚く の が 好[す]き なんだ=:(explaining) 。|Ah, that'll have been a mujina. They love giving people a fright.
+> 今[いま] の 赤坂[あかさか]=:Akasaka は 夜[よる] も 明[あか]るくて=明るい 、 人[ひと] が 多[おお]い 。|These days, Akasaka is bright and busy, even at night.
+> けれども 、 遅[おそ]く=遅い なった=なる 夜[よる] は 、 そば屋[や]=:soba seller の 顔[かお] を 先[さき]に=:first, ahead 見[み]た=見る 方[ほう]=:way, side が いい かもしれない=:may, might 。|Still, if you're ever out late, you might want to check the soba seller's face first.
+@ s3-library | story | 二十ページの犬 | にじゅっページの いぬ | The dog on page twenty | 4 | A public library in Mejiro |
+:start
+> 雨[あめ] の 土曜日[どようび] 、 私[わたし] は いつも 図書館[としょかん] に 行[い]く 。 窓[まど] の 横[よこ] の 椅子[いす] が 好[す]き だ 。|On rainy Saturdays, I always go to the library. I like the chair by the window.
+> その 日[ひ] に 借[か]りた=借りる 本[ほん] は 古[ふる]くて=古い 、 最近[さいきん] は 誰[だれ] も 読[よ]んで=読む いない=いる ようだ=:it seems 。|The book I borrowed that day was an old one. It looked as if nobody had read it in ages.
+> 本[ほん] の 中[なか] から 、 小[ちい]さい 紙[かみ] が 落[お]ちた=落ちる 。|A little piece of paper fell out.
+> 「 この 本[ほん] を 選[えら]んだ=選ぶ あなた へ 。 二十[にじゅっ]ページ=:page 20 の 犬[いぬ] の 名前[なまえ] は 、 変[へん] だ と 思[おも]いません=思う か 。 」|"To whoever chose this book. Isn't that a strange name for the dog on page twenty?"
+? What do you do?
+* 二十[にじゅっ]ページ=:page 20 を 見[み]る 。|Turn to page twenty.|page|good|
+* すぐ 返事[へんじ] を 書[か]く 。|Write back straight away.|answer|good|
+:page
+> 犬[いぬ] の 名前[なまえ] は 「 ネコ=:Neko (Cat) 」 だった 。 私[わたし] は つい 大[おお]きい 声[こえ] で 笑[わら]って=笑う しまって=:to end up (doing) 、 隣[となり] の 人[ひと] に 見[み]られた=見る 。|The dog was called "Cat". I laughed out loud before I could stop myself, and the person next to me stared.
+-> answer
+:answer
+> 私[わたし] は 紙[かみ] の 後[うし]ろ に 書[か]いた=書く 。 「 変[へん] です 。 でも 、 いい 名前[なまえ] です 。 六十[ろくじゅっ]ページ=:page 60 の 猫[ねこ] は 必要[ひつよう] です か 。 」|I wrote on the back. "It is strange. But I like it. Do we really need the cat on page sixty?"
+> 次[つぎ] の 週[しゅう]=:week 、 もう 一度[いちど]=:once その 本[ほん] を 借[か]りて=借りる みた=:to try (doing) 。 紙[かみ] が 増[ふ]えて=増える いた=いる 。|The next week, I borrowed the book again, just to see. There was another note inside.
+> 「 必要[ひつよう] です 。 次[つぎ] は 、 本棚[ほんだな] の 一番[いちばん] 上[うえ] の 赤[あか]い 本[ほん] を 読[よ]んで=読む ください=:please 。 」|"Yes, we do. Next, try the red book on the very top shelf."
+> それから 三[さん]か月[げつ]=:three months 、 私[わたし] たち=:(plural) は 本[ほん] の 中[なか] で 話[はなし]=:story, talk を 続[つづ]けた=続ける 。 名前[なまえ] も 顔[かお] も 知[し]らない=知る まま=:unchanged だった 。|For three months, we went on talking inside the books. I never learnt their name, or what they looked like.
+? How did they talk to each other?
+* 本[ほん] の 中[なか] に 紙[かみ] を 入[い]れた=入れる 。|By leaving notes in books|quiet|good|〜まま means things stay just as they are: three months in, and they're still strangers.
+* 図書館[としょかん] で 毎週[まいしゅう] 会[あ]った=会う 。|By meeting at the library every week|quiet|oops|名前も顔も知らないまま: they never knew each other's names or faces.
+:quiet
+> ところが 、 十一月[じゅういちがつ] に なる と=:when 、 突然[とつぜん] 返事[へんじ] が 来[こ]なく=来る なった=なる 。|But then November came, and suddenly the notes stopped.
+> 一週間[いっしゅうかん] 、 二週間[にしゅうかん]=:two weeks 。 赤[あか]い 本[ほん] に も 、 青[あお]い 本[ほん] に も 、 何[なに] も ない 。|One week went by, then two. There was nothing in the red book. There was nothing in the blue one, either.
+> 私[わたし] は 不安[ふあん] に なった=なる 。 病気[びょうき] だろう=:I suppose か 。 それとも 、 もう 飽[あ]きた=飽きる の だろう=:I suppose か 。|I began to worry. Were they ill? Or had they just got bored of me?
+? What do you do?
+* 受付[うけつけ] の 人[ひと] に 聞[き]く 。|Ask at the desk.|desk|good|
+* もう 一枚[いちまい]=:one sheet 書[か]いて=書く みる=:to try (doing) 。|Leave one more note.|write|good|
+:write
+> 「 お元気[げんき]=元気 です か 。 返事[へんじ] は 急[いそ]ぎません=急ぐ 。 でも 、 最後[さいご] の 本[ほん] は 本当[ほんとう] に つまらなかった=つまらない です 。 」|"How are you? There's no rush to write back. But I have to say, that last book was awful."
+> その 紙[かみ] を 本[ほん] に 入[い]れて=入れる 、 受付[うけつけ] に 返[かえ]した=返す 。 受付[うけつけ] の 人[ひと] が 、 本[ほん] を じっと 見[み]た=見る 。|I tucked the note inside and handed the book in at the desk. The librarian stared at it.
+-> desk
+:desk
+受付の人> あの=:um 、 もしかして=:by any chance 、 「 ネコ=:Neko (Cat) 」 という=:called 犬[いぬ] の 本[ほん] の 方[かた] です か 。|Excuse me, are you by any chance the one with the book about the dog called "Cat"?
+> 私[わたし] は 驚[おどろ]いて=驚く 、 すぐ に は 声[こえ] が 出[で]なかった=出る 。|I was so surprised that I couldn't get a word out.
+受付の人> 実[じつ]は 、 手紙[てがみ] を 書[か]いて=書く いた=いる の は 、 私[わたし] の 父[ちち] です 。 先月[せんげつ] から 入院[にゅういん] して=する いる ん=:(explaining) です 。|The thing is, it was my dad writing those notes. He's been in hospital since last month.
+受付の人> もう だいたい 元気[げんき] です 。 でも 、 「 返事[へんじ] が 書[か]けない=書く 」 と 言[い]って=言う 、 毎日[まいにち] 怒[おこ]って=怒る います=いる 。|He's pretty much better now. But he grumbles every day about not being able to write back.
+? What do you say?
+* それ は 心配[しんぱい] です ね 。 この 手紙[てがみ] を お父[とう]さん に 渡[わた]して=渡す いただけません=いただく か 。|I'm so sorry to hear that. Could you possibly give him this letter?|visit|good|Sympathy first, then the favour. 〜ていただけませんか is a very polite "could you".
+* ああ=:ah 、 よかった=いい ！|Oh, thank goodness!|visit|okay|You mean "he isn't bored of me". What she hears is "he's in hospital? Great!"
+:visit
+> 次[つぎ] の 土曜日[どようび] は 、 いい 天気[てんき] だった 。 私[わたし] は 本[ほん] を 三冊[さんさつ]=:three (books) 持[も]って=持つ 、 病院[びょういん] へ 行[い]った=行く 。|The next Saturday was beautiful. I took three books and went to the hospital.
+> 白[しろ]い 髪[かみ] の 男[おとこ] の 人[ひと] が 、 ベッド で 本[ほん] を 読[よ]んで=読む いた=いる 。|A man with white hair was sitting up in bed, reading.
+お父さん> 六十[ろくじゅっ]ページ=:page 60 の 猫[ねこ] は 必要[ひつよう] です 。|We do need the cat on page sixty.
+私> 必要[ひつよう] ありません=ある 。|We do not.
+お父さん> では 、 今日[きょう] は ゆっくり 話[はな]しましょう=話す 。|Well then, let's take our time and talk it over.
+> 外[そと] は よく 晴[は]れて=晴れる いた=いる 。 でも 、 私[わたし] たち=:(plural) は 夜[よる] まで 、 一度[いちど]=:once も 窓[まど] の 外[そと] を 見[み]なかった=見る 。|It was a glorious day out there. But we talked until dark, and neither of us looked out of the window once.
+@ s3-jihanki | story | しゃべる自動販売機 | しゃべる じどうはんばいき | The vending machine that talked back | 4 | An office in Shimbashi, 22:00 |
+:start
+> 会社[かいしゃ] に 入[はい]って=入る 三週間[さんしゅうかん]=:three weeks 。 私[わたし] は 初[はじ]めて 残業[ざんぎょう] を して=する いた=いる 。 もう 夜[よる] の 十時[じゅうじ]=:ten o'clock だ 。|I was three weeks into the job and doing my first overtime. It was already ten at night.
+> 資料[しりょう] の 数字[すうじ]=:figures が 、 何度[なんど]=:how many times 見[み]て=見る も 合[あ]わない=:to match, add up 。 私[わたし] は 疲[つか]れて=疲れる 、 自動販売機[じどうはんばいき]=:vending machine の 前[まえ] に 立[た]った=立つ 。|However many times I checked, the figures wouldn't add up. I was tired, so I went and stood in front of the vending machine.
+> お金[かね] を 入[い]れて=入れる 、 コーヒー の ボタン を 押[お]した=押す 。|I put my money in and pressed the button for coffee.
+自動販売機> 本当[ほんとう] に コーヒー で いい です か 。|Are you sure you want coffee?
+私> … えっ=:what? ？|…Sorry, what?
+自動販売機> 今日[きょう] 、 もう 四本目[よんほんめ]=:the fourth (bottle) です よ 。|That's your fourth today, you know.
+? How do you answer a vending machine?
+* すみません … 。|I'm sorry…|sorry|good|
+* 早[はや]く コーヒー を ください=:please 。|Just give me my coffee.|hurry|okay|早く with a request is pushy, even when you're talking to a machine.
+:sorry
+> 機械[きかい] に 謝[あやま]った=謝る の は 、 初[はじ]めて だった 。|I'd never said sorry to a machine before.
+自動販売機> 謝[あやま]らないで=謝る ください=:please 。 心配[しんぱい] した=する だけ=:only です 。|There's no need to apologise. I was just worried about you.
+-> talk
+:hurry
+自動販売機> 急[いそ]いで=急ぐ いる 人[ひと] は 、 ボタン を よく 間違[まちが]えます=間違える 。|People in a hurry are always pressing the wrong button.
+-> talk
+:talk
+> 出[で]て=出る 来[き]た=来る の は 、 コーヒー で は なくて=ない 、 温[あたた]かい お茶[ちゃ] だった 。|What came out wasn't coffee. It was a nice warm tea.
+自動販売機> 少[すこ]し 休[やす]んで=休む ください=:please 。 私[わたし] は ここ に 十五年[じゅうごねん]=:fifteen years 立[た]って=立つ います=いる 。 新[あたら]しい 人[ひと] は みんな 、 同[おな]じ 顔[かお] を します=する 。|Take a little break. I've been standing here for fifteen years, and all you new people make the same face.
+私> どんな 顔[かお] です か 。|What face?
+自動販売機> 「 分[わ]からない=分かる と 言[い]えない=言う 」 と いう=:called 顔[かお] です 。|The "I don't get it, but I can't say so" face.
+> 私[わたし] は 返事[へんじ] が できなかった=できる 。 本当[ほんとう] に そう だった から=:because だ 。|I didn't know what to say. It was true.
+自動販売機> 今[いま] の 部長[ぶちょう] も 、 昔[むかし] ここ で 泣[な]いて=泣く いました=いる よ 。 甘[あま]い コーヒー を 飲[の]みながら=飲む 。|Your boss used to stand here crying, too, you know. Sipping a sweet coffee.
+私> あの 厳[きび]しい 部長[ぶちょう] が ？|What, my boss? The strict one?
+? What does the machine tell you?
+* 部長[ぶちょう] も 、 昔[むかし] は 困[こま]って=困る いた=いる 。|The boss used to struggle, too.|desk|good|今の部長 is "the person who's boss now". 昔 puts the crying in the past.
+* 部長[ぶちょう] は 、 今[いま] ここ で 泣[な]いて=泣く いる 。|The boss is here crying right now.|desk|oops|昔 means long ago, and 泣いていました is in the past.
+:desk
+> 私[わたし] は お茶[ちゃ] を 飲[の]んで=飲む 、 席[せき] に 戻[もど]った=戻る 。 でも 、 やっぱり 数字[すうじ]=:figures は 合[あ]わない=:to match, add up 。|I drank my tea and went back to my desk. But the figures still wouldn't add up.
+? What do you do?
+* 明日[あした] 、 先輩[せんぱい] に 聞[き]こう=聞く 。|I'll ask someone tomorrow.|ask|good|The plain 聞こう is how you talk to yourself when you're making up your mind.
+* 朝[あさ] まで 頑張[がんば]ろう=頑張る 。|I'll keep going till morning.|night|okay|頑張る is all very admirable, but the machine did tell you to rest.
+:night
+> 二時間[にじかん]=:two hours 後[ご]=:later 、 私[わたし] は 机[つくえ] で 寝[ね]て=寝る いた=いる 。 夢[ゆめ] の 中[なか] で も 、 自動販売機[じどうはんばいき]=:vending machine が 「 帰[かえ]りなさい=帰る 」 と 言[い]った=言う 。|Two hours later, I was asleep at my desk. Even in my dreams, the vending machine was telling me to go home.
+-> ask
+:ask
+私> お忙[いそが]しい=忙しい ところ=:(at a) time すみません 。 この 数字[すうじ]=:figures が 合[あ]わない=:to match, add up ん=:(explaining) です が=:but 、 見[み]て=見る いただけません=いただく か 。|Sorry to bother you, I know you're busy. I can't get these figures to add up. Could you take a look?
+先輩> どれ ？ ああ=:ah 、 この 資料[しりょう] が 間違[まちが]って=:to be mistaken いる ん=:(explaining) だ 。 早[はや]く 聞[き]いて=聞く くれて=くれる 、 よかった=いい よ 。|Let's see. Oh, it's the document that's wrong. Good thing you asked early.
+> たった=:just, only 一分[いっぷん] だった 。 昨日[きのう] の 五時間[ごじかん]=:five hours は 、 何[なん]=何 だった の だろう=:I suppose 。|It took one minute. So what were those five hours last night for?
+> 後[うし]ろ を 部長[ぶちょう] が 通[とお]った=通る 。 手[て] に 、 甘[あま]い コーヒー を 持[も]って=持つ いる 。|My boss walked past behind us, holding a sweet coffee.
+部長> … 何[なに] を 見[み]て=見る いる ん=:(explaining) だ 。|…What are you staring at?
+私> いえ=:no 、 何[なん]でも=:anything ありません=ある 。|Oh, nothing!
+> その 日[ひ] 、 私[わたし] は 六時[ろくじ]=:six o'clock に 帰[かえ]った=帰る 。 帰[かえ]る 前[まえ] に 、 自動販売機[じどうはんばいき]=:vending machine で お茶[ちゃ] を 買[か]った=買う 。|I went home at six that day. Before I left, I bought a tea from the vending machine.
+自動販売機> ありがとう ございました=:(polite past) 。|Thank you very much.
+> 普通[ふつう] の 声[こえ] だった 。 でも 、 お茶[ちゃ] は なぜか=:for some reason 二本[にほん]=:two (bottles) 出[で]て=出る 来[き]た=来る 。|It was just an ordinary voice. But, for some reason, two teas came out.
+@ s3-boxes | story | 箱だらけの夜 | はこだらけの よる | A night full of boxes | 4 | Maya's flat in Sangenjaya, the night before she moves |
+:start
+> 明日[あした] 、 マヤ=:Maya (a name) は 東京[とうきょう] から 福岡[ふくおか]=:Fukuoka に 引[ひ]っ越[こ]す 。 部屋[へや] の 中[なか] は 箱[はこ] だらけ=:full of だ 。|Tomorrow, Maya's moving from Tokyo to Fukuoka. There are boxes everywhere.
+ジュン> これ 、 全然[ぜんぜん] 終[お]わってない=終わる じゃん=:isn't it (casual) 。|You're nowhere near finished!
+マヤ> 終[お]わってない=終わる ん=:(explaining) じゃなくて=:is not, but 、 始[はじ]まってない=始まる の 。|It's not that I'm not finished. It's that I haven't started.
+ジュン> 引[ひ]っ越[こ]し=引っ越す の 人[ひと] 、 何時[なんじ] に 来[く]る の ？|What time are the movers coming?
+マヤ> 朝[あさ] の 八時[はちじ]=:eight o'clock 。|Eight in the morning.
+ジュン> あと=:remaining, another 十二時間[じゅうにじかん]=:twelve hours しか=:only (with a negative) ない じゃん=:isn't it (casual) ！|That's twelve hours away!
+? Where do they start?
+* 本棚[ほんだな] から やろう=やる 。|Let's do the bookshelf first.|books|good|〜から can also mark where you start.
+* 台所[だいどころ] から やろう=やる 。|Let's do the kitchen first.|kitchen|good|〜から can also mark where you start.
+:books
+> 五分[ごふん] 後[ご]=:later 、 二人[ふたり] は 床[ゆか] に 座[すわ]って=座る 、 古[ふる]い 雑誌[ざっし] を 読[よ]んで=読む いた=いる 。|Five minutes later, they were both on the floor, reading old magazines.
+マヤ> ねえ=:hey 、 これ 、 懐[なつ]かしくない=懐かしい ？|Aw, doesn't this take you back?
+ジュン> 懐[なつ]かしい … 。 って=:(quoting) 、 だめ だ よ ！ 片付[かたづ]けて=片付ける ！|It really does… Wait, no! Packing!
+-> photo
+:kitchen
+> 冷蔵庫[れいぞうこ] を 開[あ]ける と=:when 、 後[うし]ろ の 方[ほう]=:way, side から 去年[きょねん] の カレー が 出[で]て=出る 来[き]た=来る 。|They opened the fridge. At the back was last year's curry.
+ジュン> … これ 、 生[い]きてる=:to live ？|…Is it alive?
+マヤ> 見[み]なかった=見る こと=:thing, fact に しよう=する 。|We never saw that.
+-> photo
+:photo
+> 最後[さいご] の 箱[はこ] の 下[した] から 、 写真[しゃしん] が 一枚[いちまい]=:one sheet 出[で]て=出る 来[き]た=来る 。 大学[だいがく] に 入[はい]った=入る 日[ひ] 、 二人[ふたり] が 初[はじ]めて 会[あ]った=会う 時[とき]=:time, when の 写真[しゃしん] だ 。|Under the very last box, they found a photo. It was from their first day at uni, the day they met.
+マヤ> うわ=:whoa 、 ジュン=:Jun (a name) の 髪[かみ] 、 何[なに] これ 。|Whoa, Jun, what is going on with your hair?
+ジュン> あの 頃[ころ] は かっこよかった=:was cool ん=:(explaining) だ よ 。|It was cool at the time!
+マヤ> 誰[だれ] も そう 言[い]ってなかった=言う けど=:but 。|Literally nobody said that.
+ジュン> マヤ=:Maya (a name) が 言[い]った=言う よ 。 「 その 髪[かみ] 、 すごい ね 」 って=:(quoting) 。|You did. You said, "Wow, that's some hair."
+マヤ> … それ 、 たぶん=:probably いい 意味[いみ] じゃない=:is not 。|…I don't think I meant it nicely.
+? When did they first meet?
+* 大学[だいがく] に 入[はい]った=入る 日[ひ]|The day they started university|empty|good|Everything before 写真 describes it: a photo from when the two of them first met.
+* 大学[だいがく] を 卒業[そつぎょう] した=する 日[ひ]|The day they graduated|empty|oops|大学に入る is to start university. 卒業 is graduation.
+:empty
+> 三時[さんじ]=:three o'clock に 、 やっと 全部[ぜんぶ] 終[お]わった=終わる 。 何[なに] も ない 部屋[へや] は 、 前[まえ] より=:than 広[ひろ]く=広い 見[み]えた=見える 。|At three in the morning, they finally finished. Now that it was empty, the room looked bigger.
+ジュン> 福岡[ふくおか]=:Fukuoka って=:(quoting) 、 遠[とお]い よ な 。|Fukuoka's a long way away.
+マヤ> 飛行機[ひこうき] で 二時間[にじかん]=:two hours だ よ 。|It's two hours on a plane.
+ジュン> … 近[ちか]い な 。|…That's not far.
+マヤ> うん=:yeah 、 近[ちか]い よ 。|No. It's not far.
+> 二人[ふたり] とも=:both 、 しばらく 何[なに] も 言[い]わなかった=言う 。|Neither of them said anything for a while.
+? What does Jun say?
+* 寂[さび]しく=寂しい なる な 。|I'm going to miss you.|honest|good|People rarely say "I'll miss you" outright in Japanese. 寂しくなるな says it by describing how it's going to feel.
+* 静[しず]か に なって=なる 、 いい な 。|It'll be nice and quiet round here.|joke|good|A tease that means the exact opposite. It works because they're so close.
+:honest
+マヤ> やめて=やめる よ 。 泣[な]かない=泣く って=:(quoting) 決[き]めてた=決める のに=:although 。|Don't. I promised myself I wouldn't cry.
+-> end
+:joke
+マヤ> ひどい ！ … ねえ=:hey 、 目[め] 、 赤[あか]い よ 。|Rude! …Hey, why are your eyes all red?
+-> end
+:end
+> ジュン=:Jun (a name) は ポケット から 小[ちい]さい 鍵[かぎ] を 出[だ]した=出す 。|Jun took a little key out of his pocket.
+マヤ> 何[なん]=何 の 鍵[かぎ] ？|What's that for?
+ジュン> 俺[おれ]=:I (rough, male) の 部屋[へや] 。 東京[とうきょう] の ホテル 、 高[たか]い でしょ=:right? 。|My place. Tokyo hotels cost a fortune, right?
+> 朝[あさ] の 八時[はちじ]=:eight o'clock 、 引[ひ]っ越[こ]し=引っ越す の 人[ひと] が 来[き]た=来る 。 二人[ふたり] は 床[ゆか] で 寝[ね]て=寝る いた=いる 。|At eight in the morning, the movers arrived. The two of them were asleep on the floor.
+> 箱[はこ] は 全部[ぜんぶ] できて=できる いた=いる 。 でも 、 マヤ=:Maya (a name) の 靴[くつ] も 箱[はこ] の 中[なか] だった 。|Every box was packed. Unfortunately, so were Maya's shoes.
+ジュン> … どの 箱[はこ] ？|…Which box?
+マヤ> 聞[き]かないで=聞く 。|Don't ask.
+@ s3-neko | story | 猫対策会議 | ねこ たいさく かいぎ | The committee on the cat | 5 | A residents' association in Denenchofu |
+:start
+> 閑静[かんせい] な 住宅街[じゅうたくがい] に 、 一匹[いっぴき] の 猫[ねこ] が 現[あらわ]れた=現れる 。 それ が 全[すべ]て=:everything の 始[はじ]まり=始まる だった 。|It all began when a cat turned up in a quiet residential neighbourhood.
+> 体[からだ] は 白[しろ]く=白い 、 背中[せなか] に 黒[くろ]い 模様[もよう]=:pattern が ある 。 態度[たいど] は 大[おお]きく=大きい 、 誰[だれ] に も 遠慮[えんりょ] しない=する 。|It was white, with a black pattern on its back. It acted as if it owned the place, and it gave way to nobody.
+> 町内会[ちょうないかい]=:residents' association は すぐに=:right away 会議[かいぎ] を 開[ひら]いた=:to hold (a meeting) 。 テーマ=:theme は 「 猫[ねこ] に 関[かん]する=:concerning 対策[たいさく] に ついて=:about 」 。 参加者[さんかしゃ] は 十二人[じゅうににん]=:twelve people 。 全員[ぜんいん]=:everyone present が 真剣[しんけん] だった 。|The residents' association called a meeting at once. On the agenda: "Measures Concerning the Cat". Twelve people attended. Every one of them was deadly serious.
+会長> まず 、 状況[じょうきょう] を 確認[かくにん] します=する 。 これ まで の 被害[ひがい] を 報告[ほうこく] して=する ください=:please 。|First, let us review the situation. Please report any damage to date.
+山田> 庭[にわ] の 花[はな] の 上[うえ] で 、 堂々[どうどう]と 昼寝[ひるね]=:nap を して=する いました=いる 。|It was napping on my flower bed, bold as brass.
+佐藤> うち=家 は 魚[さかな] を 取[と]られました=取る 。 ただし 、 妻[つま] が 自分[じぶん] から あげた=あげる 可能性[かのうせい] も あります=ある 。|We had a fish stolen. Although I can't rule out that my wife simply gave it away.
+> 会議室[かいぎしつ]=:meeting room が 急[きゅう]に うるさく=うるさい なった=なる 。|The meeting room erupted.
+? You're Suzuki, the secretary. What do you say?
+* まず 飼[か]い主[ぬし]=:pet owner を 探[さが]す べき=:should だ と 思[おも]います=思う 。|I think we should start by finding the owner.|owner|good|〜べき is a firm "should". と思います turns it into an opinion that others are free to disagree with.
+* まず 名前[なまえ] を 決[き]めません=決める か 。|Why don't we start by giving it a name?|name|good|〜ませんか puts an idea to the group instead of laying down the law.
+:owner
+会長> その 通[とお]り=:just as (you say) です 。 では 、 飼[か]い主[ぬし]=:pet owner を 調[しら]べる 担当[たんとう] を 引[ひ]き受[う]けて=引き受ける くれる 方[かた] は … 。|Quite right. Now, who would like to volunteer to find the owner…?
+> 全員[ぜんいん]=:everyone present が いっせいに 下[した] を 向[む]き=:to face 、 資料[しりょう] を 読[よ]み始[はじ]めた=読む 。 資料[しりょう] に は 猫[ねこ] の 写真[しゃしん] しか=:only (with a negative) なかった=ない 。|As one, everybody looked down and began to study their documents. The documents contained nothing but photos of the cat.
+会長> … 先[さき]に=:first, ahead 、 名前[なまえ] を 決[き]めましょう=決める 。|…Let's do the name first.
+-> names
+:name
+会長> 確[たし]か に 、 「 あの 猫[ねこ] 」 で は 話[はなし]=:story, talk が 曖昧[あいまい] に なります=なる 。|True, "that cat" does make things rather vague.
+-> names
+:names
+> こうして=:in this way 、 会議[かいぎ] の 目的[もくてき] は いつの間[ま]にか 変[か]わって=変わる いた=いる 。|And so, before anyone noticed, it had become a completely different meeting.
+山田> 私[わたし] は 「 シロ=:Shiro (from "white") 」 が いい と 思[おも]います=思う 。 根拠[こんきょ] は 、 白[しろ]い から=:because です 。|I propose "Shiro". My grounds are that it is white.
+佐藤> その 主張[しゅちょう] に は 矛盾[むじゅん] が あります=ある 。 背中[せなか] は 黒[くろ]い 。 「 クロ=:Kuro (from "black") 」 が 妥当[だとう] です 。|I see a contradiction there. Its back is black. The appropriate name is "Kuro".
+> 議論[ぎろん] は ますます 激[はげ]しく=激しい なり=なる 、 互[たが]い=:each other に 相手[あいて] の 意見[いけん] を 認[みと]めよう=認める と しない=する 。|The debate grew more and more heated, and neither side would give an inch.
+会長> では 、 妥協[だきょう] して=する 「 シロクロ=:Shirokuro (black and white) 」 は どう でしょう=:surely; right? か 。|Then may I suggest a compromise? "Shirokuro".
+山田> それ は パンダ=:panda です 。|That's a panda.
+? What has Sato got against "Shiro"?
+* 背中[せなか] に 黒[くろ]い 模様[もよう]=:pattern が ある 。|The cat has a black pattern on its back.|vote|good|矛盾 is a contradiction. The name says white, but the cat is partly black.
+* ほか に も シロ=:Shiro (from "white") という=:called 猫[ねこ] が いる 。|There's another cat called Shiro.|vote|oops|Nobody mentions another cat. What Sato says is 背中は黒い.
+:vote
+> 二時間[にじかん]=:two hours が 過[す]ぎた=過ぎる 。 結論[けつろん]=:conclusion は 出[で]ない=出る 。 全員[ぜんいん]=:everyone present の 疲[つか]れ=疲れる は 明[あき]らか だった 。|Two hours went by. They were no closer to a decision, and everyone was plainly exhausted.
+> その 時[とき]=:time, when 、 開[あ]いて=開く いた=いる 窓[まど] から 、 本人[ほんにん]=:the person in question が 入[はい]って=入る 来[き]た=来る 。|It was then that the party concerned strolled in through the open window.
+> 猫[ねこ] は 机[つくえ] の 上[うえ] を ゆっくり 歩[ある]き=歩く 、 資料[しりょう] を 踏[ふ]み=踏む 、 会長[かいちょう]=:chairperson の 前[まえ] に 座[すわ]った=座る 。|The cat walked slowly across the table, trod on the documents and sat down in front of the chairperson.
+会長> … お忙[いそが]しい=忙しい ところ=:(at a) time 、 ありがとう ございます 。|…Thank you for making the time to join us.
+> 猫[ねこ] は 会長[かいちょう]=:chairperson の お茶[ちゃ] を 飲[の]んだ=飲む 。 妨[さまた]げる 者[もの]=:person は いなかった=いる 。|The cat drank the chairperson's tea. Nobody dared to interfere.
+山田> この 機会[きかい] に 、 本人[ほんにん]=:the person in question の 希望[きぼう] を 確認[かくにん] して=する は どう でしょう=:surely; right? 。|While we have the opportunity, perhaps we should ask the party concerned what it would like.
+? How do you address the cat?
+* お名前[なまえ]=名前 を 教[おし]えて=教える いただけない=いただく でしょう=:surely; right? か 。|Might I trouble you for your name?|formal|good|This is about as polite as a request can get. It asks for a favour (いただく), makes it negative, then softens it with でしょうか.
+* おい=:oi 、 名前[なまえ] は ？|Oi, what's your name?|casual|okay|Perfectly normal when you're talking to a cat. In a formal meeting, though, everyone turns to look at you.
+:formal
+> 猫[ねこ] は 「 にゃあ=:meow 」 と 答[こた]えた=答える 。 私[わたし] は 慎重[しんちょう] に 「 にゃあ=:meow 」 と 書[か]いた=書く 。|"Meow," said the cat. With great care, I wrote down "Meow".
+-> result
+:casual
+> 猫[ねこ] は 横[よこ] を 向[む]いた=:to face, turn 。 会議室[かいぎしつ]=:meeting room が 急[きゅう]に 静[しず]か に なった=なる 。|The cat turned its head away. A hush fell over the room.
+会長> 言葉[ことば] に は 十分[じゅうぶん] 注意[ちゅうい] して=する ください=:please 。|Kindly watch your language.
+-> result
+:result
+> 結局[けっきょく] 、 次[つぎ] の こと=:thing, fact が 決[き]まった=決まる 。|In the end, it was resolved as follows.
+会長> 一[いち] 、 名前[なまえ] は 、 本人[ほんにん]=:the person in question の 意見[いけん] が 明[あき]らか に なる まで 決[き]めない=決める 。 二[に] 、 魚[さかな] の 費用[ひよう] は 、 町内会[ちょうないかい]=:residents' association の 予算[よさん] から 出[だ]す 。|One: no name shall be chosen until the party concerned has made its views known. Two: the cost of the fish shall be met from the association's budget.
+佐藤> 予算[よさん] に 「 魚[さかな] 」 という=:called もの=:thing は ありません=ある 。|There's nothing in the budget called "fish".
+会長> では 、 「 安全[あんぜん] 対策[たいさく] 」 で 。|Then put it under "Safety".
+> 断[ことわ]る 者[もの]=:person は いなかった=いる 。|There were no objections.
+> それ 以来[いらい]=:since 、 この 町[まち] で は 困[こま]った=困る 事件[じけん] が 一[ひと]つ も ない 。 魚[さかな] の こと=:thing, fact 以外[いがい] は 。|Since then, there hasn't been a single incident in the neighbourhood. Not counting the fish.
+> 実[じつ]は 、 隣[となり] の 町内会[ちょうないかい]=:residents' association で も 、 よく 似[に]た=似る 猫[ねこ] に ついて=:about 、 三[さん]か月[げつ]=:three months 前[まえ] から 会議[かいぎ] が 続[つづ]いて=続く いる らしい=:it seems 。|As it happens, I hear the residents' association next door has been holding meetings for three months now. It's about a cat that looks remarkably similar.
+@ s3-dengon | story | 伝言板 | でんごんばん | The message board | 5 | A station on the Chuo Line |
+:start
+> 駅[えき] の 改札[かいさつ]=:ticket gate の 横[よこ] に 、 古[ふる]い 伝言板[でんごんばん]=:message board が 残[のこ]って=残る いる 。|By the ticket gates at the station, there's still an old message board.
+> 昔[むかし] は 、 約束[やくそく] に 遅[おく]れる 人[ひと] が ここ に 伝言[でんごん] を 書[か]いた=書く そう=:they say だ 。 携帯電話[けいたいでんわ]=:mobile phone が 普及[ふきゅう] して=する から は 、 誰[だれ] も 使[つか]わない=使う 。|Years ago, if you were running late, you'd leave your message here. Now that everyone has a mobile, nobody uses it.
+> ところが 、 ある=:a certain 朝[あさ] 、 そこ に 字[じ] が あった=ある 。|But one morning, there was something written on it.
+> 「 六時[ろくじ]=:six o'clock まで 待[ま]ちました=待つ 。 先[さき]に=:first, ahead 帰[かえ]ります=帰る 。 ヨウコ=:Yoko (a name) 」|"I waited until six. I'm going home now. Yoko."
+> 誰[だれ]か が 遊[あそ]び=遊ぶ で 書[か]いた=書く の だろう=:I suppose と 思[おも]った=思う 。 けれども 、 仕事[しごと] の 帰[かえ]り=帰る 、 なぜか=:for some reason その 字[じ] の 前[まえ] で 足[あし] が 止[と]まった=止まる 。|I assumed it was somebody's idea of a joke. And yet, on my way home from work, something made me stop and look at it again.
+? What do you write underneath?
+* 誰[だれ] を 待[ま]って=待つ いた=いる ん=:(explaining) です か 。|Who were you waiting for?|who|good|〜んですか shows you're after the story behind something, not just the facts.
+* お疲[つか]れ様[さま]=:thanks for your hard work でした 。|You must be worn out.|tired|good|お疲れ様 recognises the effort somebody has made. It suits a person who's been waiting for hours.
+:who
+> 次[つぎ] の 日[ひ] 、 返事[へんじ] が あった=ある 。 「 兄[あに] です 。 東京[とうきょう] は 初[はじ]めて な ので=:because 、 道[みち] が 分[わ]からない=分かる の かもしれません=:may, might 。 」|The next day, there was an answer. "My brother. It's his first time in Tokyo, so he may have got lost."
+-> date
+:tired
+> 次[つぎ] の 日[ひ] 、 返事[へんじ] が あった=ある 。 「 ありがとう ございます 。 兄[あに] は 今日[きょう] も 来[き]ませんでした=来る 。 」|The next day, there was an answer. "Thank you. My brother didn't come today, either."
+-> date
+:date
+> その 下[した] に 、 小[ちい]さく=小さい 日付[ひづけ]=:date が あった=ある 。 昭和[しょうわ]=:Showa era 五十八年[ごじゅうはちねん]=:year 58 十月[じゅうがつ] 三日[みっか] 。|Underneath, in small writing, was a date. 3 October, Showa 58.
+私> あの=:um 、 この 伝言板[でんごんばん]=:message board は … 。|Excuse me, this message board…
+駅員> ああ=:ah 、 毎晩[まいばん] 消[け]して=消す います=いる よ 。 もう 誰[だれ] も 使[つか]いません=使う けど=:but ね 。|Oh, that? I wipe it clean every night. Not that anyone uses it any more.
+> 昭和[しょうわ]=:Showa era 五十八年[ごじゅうはちねん]=:year 58 は 、 一九八三年[せんきゅうひゃくはちじゅうさんねん]=:the year 1983 だ 。 四十年[よんじゅうねん]=:forty years 以上[いじょう] も 前[まえ] の こと=:thing, fact に なる 。|Showa 58 was 1983. That was more than forty years ago.
+? What's strange about the message?
+* 日付[ひづけ]=:date が 四十年[よんじゅうねん]=:forty years 以上[いじょう] 前[まえ] だ 。|The date is more than forty years old.|search|good|も after a number stresses how big it is: 四十年以上も前.
+* 駅員[えきいん]=:station attendant が 毎晩[まいばん] 書[か]いて=書く いる 。|The station attendant writes it every night.|search|oops|消す is to erase. The attendant only wipes the board. Nobody knows who's doing the writing.
+:search
+> 信[しん]じた=信じる わけではない=:it is not that 。 しかし 、 見[み]なかった=見る こと=:thing, fact に も できなかった=できる 。|It's not that I believed it. But I couldn't pretend I hadn't seen it, either.
+> 私[わたし] は 図書館[としょかん] で 、 その 頃[ころ] の 駅[えき] の こと=:thing, fact を 調[しら]べた=調べる 。 すると 、 一枚[いちまい]=:one sheet の 写真[しゃしん] が 見[み]つかった=見つかる 。|I went to the library to find out what the station was like in those days. And there I came across a photograph.
+> その 年[とし] の 秋[あき] 、 駅[えき] は 工事[こうじ] を して=する いて=いる 、 改札[かいさつ]=:ticket gate が 北[きた] と 南[みなみ] の 二[ふた]つ に 分[わ]かれて=:to be divided いた=いる 。|That autumn, the station was being rebuilt, and there were two separate sets of ticket gates, one to the north and one to the south.
+> 兄[あに] は おそらく 、 南[みなみ] の 改札[かいさつ]=:ticket gate で 待[ま]って=待つ いた=いる の だろう=:I suppose 。 二人[ふたり] は 毎日[まいにち] 、 壁[かべ] 一枚[いちまい]=:one sheet の 向[む]こう で 互[たが]い=:each other を 待[ま]って=待つ いた=いる こと=:thing, fact に なる 。|Her brother must have been waiting at the south gate. Every day, the two of them had stood waiting for each other, with only a wall between them.
+? What do you write?
+* 南[みなみ] の 改札[かいさつ]=:ticket gate に も 行[い]って=行く みて=:to try (doing) ください=:please 。|Try the south gate as well.|chalk|good|〜てみてください suggests something to try. にも adds another place without saying she was wrong.
+* 南[みなみ] の 改札[かいさつ]=:ticket gate へ 行[い]け=行く 。|Go to the south gate.|chalk|oops|行け is a bare command. Imagine a stranger ordering you about at a station. She'd be frightened.
+:chalk
+> 書[か]いた=書く 後[あと] で 、 手[て] が 少[すこ]し 震[ふる]えて=:to shake いる こと=:thing, fact に 気[き]がついた=:to notice 。|It was only afterwards that I noticed my hand was shaking.
+> 次[つぎ] の 朝[あさ] 、 伝言板[でんごんばん]=:message board に は 何[なに] も なかった=ない 。 その 次[つぎ] の 朝[あさ] も 、 何[なに] も なかった=ない 。|The next morning, the board was empty. The morning after that, it was empty again.
+> 四十年[よんじゅうねん]=:forty years 前[まえ] に 手紙[てがみ] が 届[とど]く はず=:ought to が ない 。 そう 考[かんが]えて=考える 、 私[わたし] は 普段[ふだん] の 生活[せいかつ] に 戻[もど]った=戻る 。|You can't send a letter forty years into the past. I told myself that, and got on with my life.
+> 一[いっ]か月[げつ] 後[ご]=:later の 晩[ばん] 、 伝言板[でんごんばん]=:message board の 前[まえ] に 、 白[しろ]い 髪[かみ] の 女[おんな] の 人[ひと] が 立[た]って=立つ いた=いる 。|One evening, a month later, a woman with white hair was standing in front of the board.
+女の人> 懐[なつ]かしい 。 まだ 残[のこ]って=残る いた=いる の ね 。|Oh, this takes me back. I can't believe it's still here.
+私> 使[つか]った=使う こと=:thing, fact が ある ん=:(explaining) です か 。|Did you ever use it?
+女の人> ええ=:yes 。 昔[むかし] 、 ここ で 兄[あに] を 待[ま]って=待つ いた=いる の 。 知[し]らない=知る 人[ひと] が 、 南[みなみ] の 改札[かいさつ]=:ticket gate に も 行[い]って=行く みて=:to try (doing) と 書[か]いて=書く くれて=くれる ね 。|I did. Years ago, I was waiting here for my brother, and a stranger wrote that I should try the south gate, too.
+女の人> お礼[れい] を 書[か]こう=書く と 思[おも]った=思う のに=:although 、 次[つぎ] の 日[ひ] 、 伝言板[でんごんばん]=:message board は なく=ない なって=なる いた=いる の 。|I wanted to write and thank them. But the next day, the board was gone.
+? What do you do?
+* お兄[にい]さん に は 会[あ]えました=会う か 。|Did you find your brother?|met|good|会えた, the potential form, carries the relief of having managed to meet. 会った only tells you that you met.
+* 何[なに] も 言[い]わないで=言う 聞[き]く 。|Just listen.|listen|good|
+:met
+女の人> 会[あ]えた=会う わ=:(soft emphasis) よ 。 兄[あに] は ずっと 怒[おこ]って=怒る いた=いる の 。 「 どうして 来[こ]ない=来る ん=:(explaining) だ 」 って=:(quoting) 。|I did. He was cross about it for ages. "Why didn't you come?" he kept saying.
+-> end
+:listen
+女の人> 兄[あに] は 会[あ]う たび=:each time に その 話[はなし]=:story, talk を する の 。 「 あの 人[ひと] が いなかったら=いる 、 俺[おれ]=:I (rough, male) は 東京[とうきょう] が 嫌[きら]い に なって=なる いた=いる 」 って=:(quoting) 。|My brother tells that story every time I see him. "If it hadn't been for that stranger," he says, "I'd have hated Tokyo."
+-> end
+:end
+> 女[おんな] の 人[ひと] は ゆっくり と 字[じ] を 書[か]いた=書く 。 四十年[よんじゅうねん]=:forty years 前[まえ] と 同[おな]じ 、 丸[まる]い 字[じ] だった 。|Slowly, she began to write. It was the same round handwriting as forty years before.
+> 「 会[あ]えました=会う 。 ありがとう ございました=:(polite past) 。 ヨウコ=:Yoko (a name) 」|"We found each other. Thank you so much. Yoko."
+女の人> 誰[だれ] に 届[とど]く か=:whether は 、 分[わ]からない=分かる けど=:but ね 。|Who knows if anyone will ever read it.
+> 電車[でんしゃ] の 音[おと] が 近[ちか]づいて=:to approach 来[き]た=来る 。 結局[けっきょく] 、 私[わたし] は 何[なに] も 言[い]わなかった=言う 。|We heard a train coming in. In the end, I didn't tell her.
+> 女[おんな] の 人[ひと] が 帰[かえ]って=帰る から 、 その 下[した] に 小[ちい]さく=小さい 書[か]いた=書く 。 「 お疲[つか]れ様[さま]=:thanks for your hard work でした 。 」|After she'd gone, I wrote underneath, very small: "You must be worn out."
+@ s3-kissa | story | 最後の一杯 | さいごの いっぱい | The last cup | 5 | A coffee shop in Jimbocho |
+:start
+> 神保町[じんぼうちょう]=:Jimbocho の 細[ほそ]い 道[みち] に 、 「 あかり=:Akari (Light) 」 という=:called 喫茶店[きっさてん] が ある 。 五十年[ごじゅうねん]=:fifty years 以上[いじょう] 続[つづ]いて=続く いる 店[みせ] だ が=:but 、 席[せき] は 八[やっ]つ しか=:only (with a negative) ない 。|Down a narrow street in Jimbocho, there's a coffee shop called Akari. It's been going for more than fifty years, and it only has eight seats.
+> 私[わたし] の 仕事[しごと] は 、 この 店[みせ] の 主人[しゅじん]=:owner と 交渉[こうしょう] して=する 、 土地[とち]=:land を 売[う]って=売る もらう こと=:thing, fact だった 。|It was my job to negotiate with the owner and get him to sell the land.
+> 部長[ぶちょう] から は 、 今月[こんげつ] 中[ちゅう]=:within に 契約[けいやく] する よう=:way, so as to に と 、 毎日[まいにち] 催促[さいそく] されて=する いる 。|Every day, my boss was on at me to get the contract signed by the end of the month.
+主人> いらっしゃい=:welcome 。 何[なに] に しましょう=する か 。|Good afternoon. What can I get you?
+? Where do you start?
+* コーヒー を お願[ねが]いします 。|A coffee, please.|coffee|good|Order first. In a coffee shop, you're a customer before you're a negotiator.
+* 実[じつ]は 、 土地[とち]=:land の こと=:thing, fact で 参[まい]りました=参る 。|Actually, I've come about the land.|land|okay|参りました is suitably humble. But you haven't even ordered yet, and you're already talking business.
+:land
+主人> うち=家 は 喫茶店[きっさてん] です 。 話[はなし]=:story, talk は 、 コーヒー の 後[あと] に して=する ください=:please 。|This is a coffee shop. We can talk once you've had your coffee.
+私> … 失礼[しつれい] しました=する 。 コーヒー を お願[ねが]いします 。|…I'm so sorry. A coffee, please.
+-> coffee
+:coffee
+> 主人[しゅじん]=:owner は ゆっくり と お湯[ゆ] を 沸[わ]かした=沸かす 。 急[いそ]ぐ 様子[ようす] は まったく ない 。|The owner took his time boiling the water. He was in no hurry at all.
+> コーヒー は 苦[にが]く=苦い 、 その 後[あと] から 少[すこ]し だけ=:only 甘[あま]さ=甘い が 来[き]た=来る 。|The coffee was bitter. And then, just behind it, came a hint of sweetness.
+私> おいしい です 。 正直[しょうじき] に 申[もう]し上[あ]げる と=:when 、 私[わたし] は コーヒー の 味[あじ] が よく 分[わ]からない=分かる ん=:(explaining) です が=:but 。|It's delicious. Although, to be honest, I don't really know much about coffee.
+主人> 分[わ]かる 人[ひと] は 、 あまり 話[はな]しません=話す よ 。|The people who do don't tend to talk about it.
+> 私[わたし] は 資料[しりょう] を 出[だ]して=出す 、 条件[じょうけん] を 説明[せつめい] した=する 。 利益[りえき] は 十分[じゅうぶん] で 、 新[あたら]しい ビル=:building の 中[なか] で 店[みせ] を 続[つづ]ける 権利[けんり] も ある 。 悪[わる]い 取引[とりひき] で は ない はず=:ought to だった 。|I got out my documents and went through the terms. He'd make a good profit, and he'd have the right to carry on in the new building. It wasn't a bad deal, or so I thought.
+主人> 丁寧[ていねい] な 説明[せつめい] を ありがとう ございました=:(polite past) 。 考[かんが]えて=考える おきます=:to do in advance, leave 。|Thank you for explaining it so carefully. I'll think about it.
+? What is he really saying?
+* 断[ことわ]って=断る いる 。|No.|again|good|考えておきます with no date attached is usually a gentle no. 前向きに考えます sounds a little more hopeful.
+* もう すぐ 売[う]る つもり=:intention だ 。|Yes, and soon.|again|oops|It sounds promising if you take it word for word. In a negotiation, 考えておきます with no date is a soft refusal.
+:again
+> 「 考[かんが]えて=考える おきます=:to do in advance, leave 。 」 この 仕事[しごと] を して=する いれば=いる 、 それ が 断[ことわ]る 言葉[ことば] だ と 分[わ]かる 。|"I'll think about it." In this line of work, you learn that that's a no.
+> それでも=:even so 私[わたし] は 、 次[つぎ] の 日[ひ] も 、 その 次[つぎ] の 日[ひ] も 店[みせ] に 通[かよ]った=通う 。 部長[ぶちょう] に は 、 交渉[こうしょう] の ため=:purpose だ と 言[い]って=言う おいた=:to do in advance, leave 。|But I went back the next day all the same, and the day after that. I told my boss it was for the negotiations.
+> 徐々[じょじょ]に 、 お客[きゃく]さん の 顔[かお] を 覚[おぼ]えた=覚える 。 いつも 同[おな]じ 新聞[しんぶん] を 読[よ]む おじいさん 。 紅茶[こうちゃ] 一杯[いっぱい] で 三時間[さんじかん]=:three hours 書[か]き続[つづ]ける=書く 作家[さっか]=:writer 。 仕事[しごと] を 探[さが]して=探す いる 学生[がくせい] 。|Little by little, I got to know the regulars. There was an old man who always read the same newspaper. There was a writer who'd scribble away for three hours over one cup of tea. And there was a student, looking for a job.
+学生> 面接[めんせつ] に 失敗[しっぱい] した=する 日[ひ] 、 誰[だれ] に も 何[なに] も 聞[き]かれない=聞く 場所[ばしょ] が 必要[ひつよう] なんです=:(explaining) 。 ここ だけ=:only なんです=:(explaining) 。|When an interview's gone badly, I need to be somewhere nobody asks me about it. This is the only place I've got.
+> ある=:a certain 雨[あめ] の 午後[ごご] 、 お客[きゃく]さん は 私[わたし] 一人[ひとり] だった 。|One rainy afternoon, I was the only one there.
+? What do you do?
+* どうして この 店[みせ] を 続[つづ]けて=続ける いる ん=:(explaining) です か 。|Ask why he keeps it going.|why|good|
+* 静[しず]か に コーヒー を 飲[の]む 。|Just drink your coffee.|silent|good|
+:why
+主人> 妻[つま] が 始[はじ]めた=始める 店[みせ] なんです=:(explaining) 。 実[じつ]は 、 私[わたし] に は 今[いま] でも コーヒー の 味[あじ] が よく 分[わ]からない=分かる 。|It was my wife who started this place. To tell the truth, I still don't really understand coffee.
+-> laugh
+:silent
+主人> あなた も 、 静[しず]か に 飲[の]む よう=:way, so as to に なりました=なる ね 。|You've learnt to drink your coffee in peace, I see.
+主人> ここ は 、 妻[つま] が 始[はじ]めた=始める 店[みせ] なんです=:(explaining) 。 実[じつ]は 、 私[わたし] に は 今[いま] でも コーヒー の 味[あじ] が よく 分[わ]からない=分かる 。|It was my wife who started this place. To tell the truth, I still don't really understand coffee.
+-> laugh
+:laugh
+> 私[わたし] たち=:(plural) は 互[たが]い=:each other の 顔[かお] を 見[み]て=見る 、 笑[わら]った=笑う 。|We looked at each other and burst out laughing.
+主人> 来年[らいねん] の 春[はる] に 、 店[みせ] を 閉[し]めます=閉める 。 足[あし] が 痛[いた]くて=痛い 、 もう 長[なが]く=長い 立[た]って=立つ いられない=いる 。|I'm closing up next spring. My legs aren't what they were, and I can't stay on my feet for long.
+主人> 土地[とち]=:land は 売[う]りましょう=売る 。 ただし 、 条件[じょうけん] が 一[ひと]つ あります=ある 。|You can have the land. But on one condition.
+? Why is he closing up?
+* 足[あし] が 痛[いた]い から=:because 。|His legs hurt.|terms|good|痛くて gives the reason, and 立っていられない is "can't stay standing".
+* お客[きゃく]さん が 減[へ]った=減る から=:because 。|He's losing customers.|terms|oops|He never says that. What he says is 足が痛くて.
+:terms
+主人> 春[はる] まで 、 お客[きゃく]さん に は 言[い]わないで=言う ください=:please 。 あの 人[ひと] たち=:(plural) に は 、 最後[さいご] まで いつも の 店[みせ] で いたい=いる ん=:(explaining) です 。|Don't tell the customers before spring. I want this to be the same old place for them, right up to the end.
+> 会社[かいしゃ] に 戻[もど]って=戻る 、 契約[けいやく] は 来年[らいねん] に なる と 報告[ほうこく] した=する 。|I went back to the office and told my boss the contract would have to wait till next year.
+部長> なぜ 今月[こんげつ] で は だめ なんだ=:(explaining) 。|And why can't we do it this month?
+? How do you answer?
+* 急[いそ]ぐ と=:when 、 かえって 話[はなし]=:story, talk が 壊[こわ]れる 可能性[かのうせい] が あります=ある 。|If we rush this, we could end up wrecking the whole deal.|end|good|かえって says you'd get the opposite of what you want. It's an argument your boss will care about.
+* 私[わたし] が 待[ま]ちたい=待つ から=:because です 。|Because I want to wait.|end|okay|Honest, and rather brave. But at work, "because I want to" seldom wins anyone over.
+:end
+> 部長[ぶちょう] は しばらく 黙[だま]って=黙る いた=いる が=:but 、 結局[けっきょく] 、 それ 以上[いじょう] は 何[なに] も 言[い]わなかった=言う 。|My boss went quiet for a while, but in the end let it go at that.
+> 春[はる] の 最後[さいご] の 日[ひ] 、 店[みせ] は いつも と 変[か]わらなかった=変わる 。 おじいさん は 新聞[しんぶん] を 読[よ]み=読む 、 作家[さっか]=:writer は 書[か]き続[つづ]け=書く 、 学生[がくせい] は 新[あたら]しい 服[ふく] を 着[き]て=着る いた=いる 。|On the last day of spring, the place was just the same as always. The old man read his newspaper, the writer scribbled away, and the student had on a brand-new outfit.
+> 主人[しゅじん]=:owner は 何[なに] も 言[い]わないで=言う 、 全員[ぜんいん]=:everyone present に コーヒー を 出[だ]した=出す 。|Without a word, the owner brought everyone a coffee.
+> 飲[の]んで=飲む 、 私[わたし] は 顔[かお] を 上[あ]げた=上げる 。 苦[にが]さ=苦い の 後[あと] の 甘[あま]さ=甘い が 、 その 日[ひ] は はっきり 分[わ]かった=分かる 。|I took a sip and looked up. That day, there was no mistaking it: the sweetness that comes after the bitterness.
+私> … おいしい です 。 今度[こんど] は 、 本当[ほんとう] に 。|…It's delicious. And this time, I mean it.
+主人> そう です か 。 私[わたし] に は 、 やっぱり 分[わ]かりません=分かる 。|Is it? I still can't tell.

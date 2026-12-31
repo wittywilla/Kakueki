@@ -1,0 +1,250 @@
+# N5
+一|イチ,イツ|ひと|one|1
+二|ニ|ふた|two|2
+三|サン|み,みっ|three|3
+四|シ|よん,よ|four|5
+五|ゴ|いつ|five|4
+六|ロク|む,むっ|six|4
+七|シチ|なな|seven|2
+八|ハチ|や,やっ|eight|2
+九|キュウ,ク|ここの|nine|2
+十|ジュウ|とお|ten|2
+百|ヒャク||hundred|6
+千|セン|ち|thousand|3
+万|マン,バン||ten thousand|3
+円|エン|まる|yen, circle|4
+人|ジン,ニン|ひと|person|2
+日|ニチ,ジツ|ひ,か|day, sun|4
+月|ゲツ,ガツ|つき|month, moon|4
+火|カ|ひ|fire|4
+水|スイ|みず|water|4
+木|モク,ボク|き|tree, wood|4
+金|キン|かね|gold, money|8
+土|ド,ト|つち|earth, soil|3
+本|ホン|もと|book, origin|5
+学|ガク|まな|study|8
+生|セイ,ショウ|い,う,なま|life, birth|5
+先|セン|さき|before, ahead|6
+私|シ|わたし|I, private|7
+友|ユウ|とも|friend|4
+名|メイ,ミョウ|な|name|6
+何|カ|なに,なん|what|7
+上|ジョウ|うえ,あ|above, up|3
+下|カ,ゲ|した,さ|below, down|3
+中|チュウ|なか|middle, inside|4
+外|ガイ|そと|outside|5
+左|サ|ひだり|left|5
+右|ウ,ユウ|みぎ|right|5
+前|ゼン|まえ|before, front|9
+後|ゴ,コウ|あと,うし|after, behind|9
+大|ダイ,タイ|おお|big|3
+小|ショウ|ちい,こ|small|3
+高|コウ|たか|tall, expensive|10
+安|アン|やす|cheap, peaceful|6
+新|シン|あたら|new|13
+古|コ|ふる|old|5
+長|チョウ|なが|long, chief|8
+白|ハク|しろ|white|5
+男|ダン,ナン|おとこ|man|7
+女|ジョ|おんな|woman|3
+子|シ|こ|child|3
+父|フ|ちち|father|4
+母|ボ|はは|mother|5
+今|コン|いま|now|4
+時|ジ|とき|time, hour|10
+分|ブン,フン|わ|part, minute|4
+半|ハン||half|5
+午|ゴ||noon|4
+毎|マイ||every|6
+年|ネン|とし|year|6
+週|シュウ||week|11
+間|カン|あいだ,ま|between, gap|12
+朝|チョウ|あさ|morning|12
+昼|チュウ|ひる|daytime|9
+夜|ヤ|よる,よ|night|8
+行|コウ,ギョウ|い,おこな|go, carry out|6
+来|ライ|く,き|come|7
+食|ショク|た|eat|9
+飲|イン|の|drink|12
+見|ケン|み|see|7
+聞|ブン|き|hear, ask|14
+読|ドク|よ|read|14
+書|ショ|か|write|10
+話|ワ|はな,はなし|speak, story|13
+言|ゲン,ゴン|い,こと|say|7
+買|バイ|か|buy|12
+出|シュツ|で,だ|go out, take out|5
+入|ニュウ|はい,い|enter|2
+会|カイ|あ|meet|6
+休|キュウ|やす|rest|6
+立|リツ|た|stand|5
+国|コク|くに|country|8
+語|ゴ|かた|language|14
+校|コウ||school|10
+店|テン|みせ|shop|8
+駅|エキ||station|14
+車|シャ|くるま|car, vehicle|7
+電|デン||electricity|13
+道|ドウ|みち|road, way|12
+東|トウ|ひがし|east|8
+西|セイ,サイ|にし|west|6
+南|ナン|みなみ|south|9
+北|ホク|きた|north|5
+山|サン|やま|mountain|3
+川|セン|かわ|river|3
+空|クウ|そら,あ|sky, empty|8
+天|テン||heaven|4
+気|キ,ケ||spirit, air|6
+雨|ウ|あめ|rain|8
+花|カ|はな|flower|7
+魚|ギョ|さかな|fish|11
+目|モク|め|eye|5
+耳|ジ|みみ|ear|6
+口|コウ,ク|くち|mouth|3
+手|シュ|て|hand|4
+足|ソク|あし,た|foot, be enough|7
+多|タ|おお|many|6
+少|ショウ|すく,すこ|few|4
+# N4
+社|シャ|やしろ|company, shrine|7
+仕|シ|つか|serve, do|5
+事|ジ|こと|matter, thing|8
+員|イン||member|10
+医|イ||medicine, doctor|7
+者|シャ|もの|person (who does something)|8
+病|ビョウ|やまい|illness|10
+院|イン||institution|10
+家|カ,ケ|いえ|house, family|10
+族|ゾク||family, tribe|11
+兄|ケイ,キョウ|あに|older brother|5
+弟|テイ,ダイ|おとうと|younger brother|7
+姉|シ|あね|older sister|8
+妹|マイ|いもうと|younger sister|8
+英|エイ||English, excellent|8
+映|エイ|うつ|reflect, show (on a screen)|9
+画|ガ,カク||picture, stroke|8
+音|オン|おと|sound|9
+楽|ガク,ラク|たの|music, enjoyable|13
+歌|カ|うた|song|14
+写|シャ|うつ|copy, take a photo|5
+真|シン|ま|true|10
+旅|リョ|たび|travel|10
+図|ズ,ト||diagram, map|7
+館|カン||large building|16
+地|チ,ジ||ground|6
+鉄|テツ||iron|13
+自|ジ,シ|みずか|self|6
+転|テン|ころ|roll, turn over|11
+動|ドウ|うご|move|11
+運|ウン|はこ|carry, luck|12
+工|コウ,ク||craft, building work|3
+場|ジョウ|ば|place, scene|12
+町|チョウ|まち|town|7
+村|ソン|むら|village|7
+市|シ|いち|city, market|5
+京|キョウ||capital|8
+思|シ|おも|think|9
+考|コウ|かんが|think over|6
+知|チ|し|know|8
+説|セツ|と|explain|14
+試|シ|ため,こころ|try, test|13
+験|ケン||examination|18
+問|モン|と|question|11
+題|ダイ||topic|18
+答|トウ|こた|answer|12
+教|キョウ|おし|teach|11
+習|シュウ|なら|learn|11
+勉|ベン||making an effort|10
+強|キョウ|つよ|strong|11
+研|ケン|と|polish, sharpen|9
+究|キュウ|きわ|research|7
+開|カイ|あ,ひら|open|12
+閉|ヘイ|し,と|close|11
+始|シ|はじ|begin|8
+終|シュウ|お|end|11
+持|ジ|も|hold|9
+待|タイ|ま|wait|9
+送|ソウ|おく|send|9
+借|シャク|か|borrow|10
+貸|タイ|か|lend|12
+売|バイ|う|sell|7
+使|シ|つか|use|8
+作|サク,サ|つく|make|7
+急|キュウ|いそ|hurry|9
+春|シュン|はる|spring|9
+夏|カ|なつ|summer|10
+秋|シュウ|あき|autumn|9
+冬|トウ|ふゆ|winter|5
+# N3
+関|カン|かか,せき|connection, barrier|14
+係|ケイ|かか|involvement|9
+相|ソウ,ショウ|あい|mutual|9
+性|セイ||nature, gender|8
+格|カク||status, standard|10
+信|シン||trust|9
+頼|ライ|たの,たよ|rely, request|16
+助|ジョ|たす|help|7
+認|ニン|みと|recognise|14
+感|カン||feeling|13
+謝|シャ|あやま|apologise, thank|17
+職|ショク||employment|18
+残|ザン|のこ|remain|10
+面|メン|おも|face, surface|9
+接|セツ||contact|11
+能|ノウ||ability|10
+力|リョク,リキ|ちから|power|2
+成|セイ|な|become, achieve|6
+功|コウ||achievement|5
+失|シツ|うしな|lose|5
+敗|ハイ|やぶ|defeat|11
+標|ヒョウ||mark, target|15
+変|ヘン|か|change, strange|9
+化|カ|ば|transform|4
+増|ゾウ|ふ,ま|increase|14
+減|ゲン|へ|decrease|12
+果|カ|は|fruit, result|8
+結|ケツ|むす|tie, conclude|12
+情|ジョウ|なさ|emotion, circumstances|11
+報|ホウ|むく|report|12
+# N2
+契|ケイ|ちぎ|pledge, contract|9
+約|ヤク||promise|9
+需|ジュ||demand|14
+給|キュウ||supply|12
+益|エキ||benefit|10
+損|ソン|そこ|loss|13
+費|ヒ|つい|expense|12
+算|サン||calculate|14
+削|サク|けず|shave off, cut down|9
+採|サイ|と|pick, adopt|11
+傾|ケイ|かたむ|lean|13
+策|サク||plan, policy|12
+制|セイ||system, control|8
+義|ギ||duty, what's right|13
+権|ケン||authority, right|15
+普|フ||general|12
+及|キュウ|およ|reach, extend|3
+環|カン||ring, surround|17
+境|キョウ|さかい|boundary|14
+善|ゼン|よ|good, virtuous|12
+# N1
+拠|キョ,コ||basis, base|8
+矛|ム|ほこ|halberd|5
+盾|ジュン|たて|shield|9
+概|ガイ||rough outline|14
+妥|ダ||settle, reach agreement|7
+協|キョウ||cooperate|8
+推|スイ|お|infer, push|11
+唆|サ|そそのか|egg on, tempt|10
+摘|テキ|つ|pluck|14
+覆|フク|おお,くつがえ|cover, overturn|18
+措|ソ||put aside, arrange|11
+撤|テツ||take away, withdraw|15
+遂|スイ|と|carry out, accomplish|12
+献|ケン||offer|13
+破|ハ|やぶ|tear, break|10
+綻|タン|ほころ|come apart|14
+癒|ユ|い|heal|18
+祉|シ||welfare|8
+担|タン|かつ,にな|carry, take on|8
+滞|タイ|とどこお|get held up, stagnate|13

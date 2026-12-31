@@ -1,0 +1,151 @@
+import { readFileSync, existsSync, readdirSync } from 'node:fs';
+import { join, dirname } from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createHash } from 'node:crypto';
+import { KANA, KANA_ROWS } from '../client/kana.js';
+import { readRelease, readMoves, arrivals } from './course.js';
+
+let DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
+export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
+// The JLPT publishes no official lists. These are commonly cited study-list sizes per level, not cumulative.
+export const REFERENCE = {
+  vocab: { N5: 800, N4: 700, N3: 2250, N2: 2250, N1: 4000 },
+  kanji: { N5: 100, N4: 200, N3: 350, N2: 350, N1: 1000 },
+  grammar: { N5: 80, N4: 130, N3: 180, N2: 195, N1: 250 },
+};
+// vocab-n4.txt, vocab-n4-2.txt and so on are read in order, so levels can grow without touching older files.
+const byNumber = (a, b) => (/-(\d+)\./.exec(a)?.[1] || 0) - (/-(\d+)\./.exec(b)?.[1] || 0);
+const linesOf = base => readdirSync(DIR).filter(f => new RegExp(`^${base}(-\\d+)?\\.txt$`).test(f)).sort(byNumber).flatMap(lines);
+const lines = f => readFileSync(join(DIR, f), 'utf8').split('\n').filter(l => l.trim());
+
+function vocab(level) {
+  const groups = [];
+  for (const l of linesOf(`vocab-${level.toLowerCase()}`)) {
+    if (l.startsWith('#')) { const [name, jp, romaji] = l.slice(1).trim().split('|'); groups.push({ name, jp, romaji, items: [] }); continue; }
+    const [word, kana, pos, en] = l.split('|');
+    groups.at(-1).items.push({ id: `v:${word}:${kana}`, kind: 'vocab', level, word, kana, pos, en });
+  }
+  return groups;
+}
+function kanji() {
+  let level; const out = [];
+  for (const l of linesOf('kanji')) {
+    if (l.startsWith('#')) { level = l.slice(1).trim(); continue; }
+    const [char, on, kun, en, strokes] = l.split('|');
+    out.push({ id: 'k:' + char, kind: 'kanji', level, char, on: on ? on.split(',') : [], kun: kun ? kun.split(',') : [], en, strokes: +strokes });
+  }
+  return out.filter((k, i) => out.findIndex(x => x.char === k.char) === i);
+}
+function grammar() {
+  let level, g; const out = [];
+  for (const l of linesOf('grammar')) {
+    if (l.startsWith('# ')) level = l.slice(2).trim();
+    else if (l.startsWith('@ ')) { const [title, en] = l.slice(2).split('|'); g = { id: `g:${level}:${title}`, kind: 'grammar', level, title, en, body: '', examples: [] }; out.push(g); }
+    else if (l.startsWith('- ')) { const [jp, tr, wrong] = l.slice(2).split('|'); g.examples.push({ jp, en: tr, wrong: wrong.split(',') }); }
+    else g.body += (g.body ? ' ' : '') + l;
+  }
+  return out.filter((g, i) => out.findIndex(x => x.id === g.id) === i);
+}
+function phrases(file, level) {
+  const groups = [];
+  for (const l of lines(file)) {
+    if (l.startsWith('# ')) { const p = l.slice(2).split('|'); if (p.length === 3) groups.push({ name: p[0], jp: p[1], romaji: p[2], items: [] }); continue; }
+    const [phrase, kana, plain, en, register, note] = l.split('|');
+    groups.at(-1).items.push({ id: `p:${level}:${phrase}`, kind: 'phrase', level, phrase, kana, plain, en, register, note });
+  }
+  return groups;
+}
+export function parseJourneys(text) {
+  const out = []; let j, scene, last;
+  const fail = l => { throw new Error('Bad journey line: ' + l); };
+  for (const raw of text.split('\n')) {
+    const l = raw.trim();
+    if (!l || l.startsWith('//')) continue;
+    if (l.startsWith('@ ')) {
+      const [id, kind, title, kana, en, level, place, next] = l.slice(2).split('|').map(s => s.trim());
+      j = { id, kind, title, kana, en, level: +level, place, next: next || null, scenes: {}, order: [] }; out.push(j);
+    } else if (l.startsWith(':')) {
+      const name = l.slice(1).trim();
+      if (last && !last.steps.some(s => s.go || s.choices)) last.steps.push({ go: name });
+      scene = last = { steps: [] }; j.scenes[name] = scene; j.order.push(name);
+    } else if (l.startsWith('-> ')) { scene.steps.push({ go: l.slice(3).trim() }); }
+    else if (l.startsWith('? ')) scene.steps.push({ ask: l.slice(2), choices: [] });
+    else if (l.startsWith('* ')) {
+      const [jp, en, go, grade, note] = l.slice(2).split('|').map(s => s.trim());
+      const q = scene.steps.at(-1); if (!q?.choices) fail(l);
+      q.choices.push({ jp, en, go, grade, note: note || '' });
+    } else {
+      const m = l.match(/^([^>|]*)> (.*)$/); if (!m) fail(l);
+      const [jp, en] = m[2].split('|');
+      scene.steps.push({ who: m[1].trim(), jp: jp.trim(), en: (en || '').trim() });
+    }
+    if (l.startsWith('@ ')) last = null;
+  }
+  return out;
+}
+
+// Splits a list into parts whose sizes differ by at most one.
+const spread = (list, n) => Array.from({ length: n }, (_, i) => list.slice(Math.floor(i * list.length / n), Math.floor((i + 1) * list.length / n)));
+
+export const CONTENT = DIR;
+export function loadContent(dataDir, dir = CONTENT) {
+  DIR = dir;
+  const items = [...KANA], stations = [], complete = {};
+  const addStation = (line, g, ids, i) => stations.push({ id: `${line}-${String(i + 1).padStart(2, '0')}`, line, name: g.name, jp: g.jp, romaji: g.romaji, items: ids });
+
+  for (const script of ['hiragana', 'katakana'])
+    KANA_ROWS.forEach((row, i) => {
+      const ks = KANA.filter(k => k.script === script && k.row === row);
+      addStation('KANA', { name: `${script[0].toUpperCase() + script.slice(1)}: ${row} row`, jp: ks[0].char, romaji: row }, ks.map(k => k.id), i + (script === 'katakana' ? KANA_ROWS.length : 0));
+    });
+
+  const allK = kanji(), allG = grammar();
+  let imported = { vocab: [], kanji: [] };
+  const impFile = join(dataDir, 'imported.json');
+  if (existsSync(impFile)) { const f = JSON.parse(readFileSync(impFile, 'utf8')); imported = f; Object.assign(complete, f.complete); }
+  const seenV = new Set(), seenK = new Set(allK.map(k => k.char));
+  const groupsBy = Object.fromEntries(LEVELS.map(l => [l, vocab(l)]));
+  for (const l of LEVELS) for (const g of groupsBy[l]) g.items = g.items.filter(v => !seenV.has(v.id) && seenV.add(v.id));
+
+  for (const level of LEVELS) {
+    const groups = groupsBy[level];
+    const extraV = imported.vocab.filter(v => v.level === level && !seenV.has(`v:${v.word}:${v.kana}`) && seenV.add(`v:${v.word}:${v.kana}`))
+      .map(v => ({ id: `v:${v.word}:${v.kana}`, kind: 'vocab', pos: 'other', imported: true, ...v }));
+    const extraK = imported.kanji.filter(k => k.level === level && !seenK.has(k.char) && seenK.add(k.char)).map(k => ({ id: 'k:' + k.char, kind: 'kanji', imported: true, ...k }));
+    const ks = allK.filter(k => k.level === level), gs = allG.filter(g => g.level === level);
+    const pools = groups.map(() => []); let late = [];
+    for (const k of ks) { const at = groups.findIndex((g, i) => pools[i].length < 7 && g.items.some(v => v.word.includes(k.char))); at < 0 ? late.push(k) : pools[at].push(k); }
+    for (const k of late) pools.reduce((a, b) => (b.length < a.length ? b : a)).push(k);
+    const gParts = spread(gs, groups.length);
+    groups.forEach((g, i) => {
+      // Spread kanji and grammar between the words so each lesson is mixed.
+      const n = Math.max(1, Math.round((g.items.length + pools[i].length + gParts[i].length) / 7));
+      const parts = [spread(g.items, n), spread(pools[i], n), spread(gParts[i], n)];
+      const ids = Array.from({ length: n }, (_, k) => parts.flatMap(p => p[k]).map(x => x.id));
+      addStation(level, g, ids.flat(), i); stations.at(-1).lessons = ids;
+      items.push(...g.items);
+    });
+    items.push(...ks, ...gs, ...extraV, ...extraK);
+    const extras = [...extraV, ...extraK];
+    for (let i = 0; i * 21 < extras.length; i++)
+      addStation(level, { name: `More ${level}, part ${i + 1}`, jp: `${level} つづき ${i + 1}`, romaji: 'tsuzuki' }, extras.slice(i * 21, i * 21 + 21).map(x => x.id), groups.length + i);
+  }
+  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK']])
+    phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
+  for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
+
+  const journeys = readdirSync(DIR).filter(f => /^journeys.*\.txt$/.test(f)).sort().flatMap(f => parseJourneys(readFileSync(join(DIR, f), 'utf8')));
+  const pitch = lines('pitch.txt').filter(l => !l.startsWith('#')).map(l => { const [word, kana, accent, en] = l.split('|'); return { word, kana, accent: +accent, en }; });
+  const situations = JSON.parse(readFileSync(join(DIR, 'situations.json'), 'utf8'));
+  const exams = {};
+  for (const l of LEVELS) { const fs = readdirSync(join(DIR, 'exams')).filter(f => new RegExp(`^${l}(-\\d+)?\\.json$`, 'i').test(f)).sort(byNumber); if (fs.length) exams[l] = fs.flatMap((f, i) => JSON.parse(readFileSync(join(DIR, 'exams', f), 'utf8')).questions.map(q => ({ ...q, paper: i + 1 }))); }
+
+  // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
+  const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, own = new Set(items.filter(i => i.imported).map(i => i.id));
+  for (const [id, v] of arrivals(stations, release, readMoves(DIR), version + 1)) if (v > 1 && !own.has(id)) since[id] = v;
+  return pack({ items, stations, journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
+}
+export function pack(publicData, exams) {
+  const json = JSON.stringify(publicData);
+  return { ...publicData, exams, byId: new Map(publicData.items.map(i => [i.id, i])), json, etag: '"' + createHash('sha1').update(json).digest('hex') + '"' };
+}

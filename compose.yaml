@@ -1,0 +1,34 @@
+# Start:  docker compose up -d --build
+# Open:   http://localhost:4649
+# Settings can go in a file named .env beside this one. See docs/INSTALL.md.
+name: kakueki
+
+services:
+  kakueki:
+    build: .
+    image: kakueki:local
+    init: true
+    restart: unless-stopped
+    ports:
+      # Only this computer can connect until you set KAKUEKI_BIND=0.0.0.0.
+      - "${KAKUEKI_BIND:-127.0.0.1}:${KAKUEKI_PORT:-4649}:4649"
+    environment:
+      ALLOW_SIGNUP: "${ALLOW_SIGNUP:-0}"
+      SECURE_COOKIE: "${SECURE_COOKIE:-0}"
+    volumes:
+      - data:/data
+    read_only: true
+    tmpfs:
+      - /tmp
+    cap_drop:
+      - ALL
+    security_opt:
+      - no-new-privileges:true
+
+  # Optional services, such as a voice engine, go here or in their own
+  # compose.<name>.yaml file. The app reaches them by service name, for example
+  # http://voice:<port>, so they need no "ports" entry.
+
+volumes:
+  data:
+    name: kakueki-data

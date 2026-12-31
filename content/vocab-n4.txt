@@ -1,0 +1,203 @@
+# Plans and promises|よてい|yotei
+予定|よてい|n|plan, schedule
+約束|やくそく|vs|promise, appointment
+準備|じゅんび|vs|preparation
+用事|ようじ|n|something to do, an errand
+都合|つごう|n|whether a time suits you
+会議|かいぎ|n|meeting
+遅れる|おくれる|v1|to be late
+間に合う|まにあう|v5|to make it in time
+決める|きめる|v1|to decide
+決まる|きまる|v5|to be settled, get decided
+続ける|つづける|v1|to continue (something)
+続く|つづく|v5|to continue (by itself)
+始める|はじめる|v1|to begin (something)
+必要|ひつよう|adj-na|necessary
+自由|じゆう|adj-na|free, unrestricted
+無理|むり|adj-na|impossible, too much to ask
+必ず|かならず|adv|without fail, be sure to
+急に|きゅうに|adv|all of a sudden
+# Work and study|しごと|shigoto
+経験|けいけん|vs|experience
+説明|せつめい|vs|explanation
+研究|けんきゅう|vs|research
+試験|しけん|n|examination
+講義|こうぎ|n|lecture
+復習|ふくしゅう|vs|review (of lessons)
+予習|よしゅう|vs|preparation (for lessons)
+卒業|そつぎょう|vs|graduation
+入学|にゅうがく|vs|starting at a school
+教育|きょういく|vs|education
+専門|せんもん|n|specialist subject
+社長|しゃちょう|n|company president
+部長|ぶちょう|n|department head
+店員|てんいん|n|shop assistant
+受ける|うける|v1|to receive; take (an exam)
+調べる|しらべる|v1|to look up, investigate
+考える|かんがえる|v1|to think about
+比べる|くらべる|v1|to compare
+頑張る|がんばる|v5|to do one's best
+手伝う|てつだう|v5|to help
+働き方|はたらきかた|n|the way someone works
+# Feelings and opinions|きもち|kimochi
+思う|おもう|v5|to think, feel
+心配|しんぱい|vs|worry
+安心|あんしん|vs|relief
+喜ぶ|よろこぶ|v5|to be pleased
+怒る|おこる|v5|to get angry
+泣く|なく|v5|to cry
+笑う|わらう|v5|to laugh
+驚く|おどろく|v5|to be surprised
+困る|こまる|v5|to be in trouble
+嬉しい|うれしい|adj-i|happy, glad
+悲しい|かなしい|adj-i|sad
+寂しい|さびしい|adj-i|lonely
+恥ずかしい|はずかしい|adj-i|embarrassed
+怖い|こわい|adj-i|scary
+優しい|やさしい|adj-i|kind, gentle
+厳しい|きびしい|adj-i|strict
+眠い|ねむい|adj-i|sleepy
+残念|ざんねん|adj-na|a shame, disappointing
+意見|いけん|n|opinion
+気分|きぶん|n|mood, feeling
+理由|りゆう|n|reason
+# Town and travel|まち|machi
+空港|くうこう|n|airport
+神社|じんじゃ|n|shrine
+お寺|おてら|n|temple
+美術館|びじゅつかん|n|art museum
+市役所|しやくしょ|n|city hall
+工場|こうじょう|n|factory
+場所|ばしょ|n|location, spot
+受付|うけつけ|n|reception desk
+駐車場|ちゅうしゃじょう|n|car park
+特急|とっきゅう|n|limited express
+急行|きゅうこう|n|express
+新幹線|しんかんせん|n|bullet train
+運転|うんてん|vs|driving
+出発|しゅっぱつ|vs|departure
+利用|りよう|vs|making use of
+予約|よやく|vs|reservation
+案内|あんない|vs|showing someone the way
+忘れ物|わすれもの|n|something left behind
+お土産|おみやげ|n|souvenir
+泊まる|とまる|v5|to stay overnight
+通う|かよう|v5|to go regularly (to school, work)
+通る|とおる|v5|to pass through
+乗り換える|のりかえる|v1|to change trains
+迎える|むかえる|v1|to go to meet, welcome
+混む|こむ|v5|to be crowded
+空く|すく|v5|to get less crowded, empty out
+# Daily life|せいかつ|seikatsu
+生活|せいかつ|vs|daily life
+引っ越す|ひっこす|v5|to move house
+片付ける|かたづける|v1|to tidy up
+捨てる|すてる|v1|to throw away
+拾う|ひろう|v5|to pick up
+壊れる|こわれる|v1|to break (by itself)
+壊す|こわす|v5|to break (something)
+直す|なおす|v5|to fix
+治る|なおる|v5|to heal, get well
+落ちる|おちる|v1|to fall
+落とす|おとす|v5|to drop
+割れる|われる|v1|to crack, shatter
+汚れる|よごれる|v1|to get dirty
+乾く|かわく|v5|to dry
+沸かす|わかす|v5|to boil (water)
+焼く|やく|v5|to bake, grill
+足りる|たりる|v1|to be enough, go round
+増える|ふえる|v1|to increase
+減る|へる|v5|to decrease
+変える|かえる|v1|to change (something)
+変わる|かわる|v5|to change (by itself)
+見つかる|みつかる|v5|to turn up, be found
+見つける|みつける|v1|to find
+探す|さがす|v5|to look for
+集める|あつめる|v1|to collect
+集まる|あつまる|v5|to gather
+選ぶ|えらぶ|v5|to choose
+運ぶ|はこぶ|v5|to carry
+送る|おくる|v5|to send
+届ける|とどける|v1|to deliver
+# World and society|しゃかい|shakai
+世界|せかい|n|world
+社会|しゃかい|n|society
+文化|ぶんか|n|culture
+歴史|れきし|n|history
+政治|せいじ|n|politics
+経済|けいざい|n|economy
+法律|ほうりつ|n|law
+産業|さんぎょう|n|industry
+技術|ぎじゅつ|n|technology, skill
+戦争|せんそう|vs|war
+人口|じんこう|n|population
+地震|じしん|n|earthquake
+台風|たいふう|n|typhoon
+火事|かじ|n|fire (accident)
+事故|じこ|n|accident
+警察|けいさつ|n|police
+原因|げんいん|n|cause
+自然|しぜん|n|nature
+景色|けしき|n|scenery
+季節|きせつ|n|season
+# Body and care|けんこう|kenkou
+熱|ねつ|n|fever; heat
+怪我|けが|vs|injury
+喉|のど|n|throat
+指|ゆび|n|finger
+髪|かみ|n|hair
+腕|うで|n|arm
+血|ち|n|blood
+入院|にゅういん|vs|going into hospital
+退院|たいいん|vs|coming out of hospital
+注射|ちゅうしゃ|vs|injection
+お見舞い|おみまい|n|visiting someone who's ill
+太る|ふとる|v5|to gain weight
+痩せる|やせる|v1|to lose weight
+倒れる|たおれる|v1|to collapse, fall over
+眠る|ねむる|v5|to sleep
+# Making it precise|ふくし|fukushi
+特に|とくに|adv|especially
+最近|さいきん|n|recently
+最初|さいしょ|n|first, beginning
+最後|さいご|n|last, end
+やっと|やっと|adv|at last
+ずっと|ずっと|adv|all along; far more
+きっと|きっと|adv|surely
+もし|もし|adv|if
+ほとんど|ほとんど|adv|almost all
+なかなか|なかなか|adv|(not) easily; quite
+だいたい|だいたい|adv|roughly, mostly
+十分|じゅうぶん|adj-na|enough
+丁寧|ていねい|adj-na|polite, careful
+簡単|かんたん|adj-na|simple
+複雑|ふくざつ|adj-na|complicated
+大事|だいじ|adj-na|important
+安全|あんぜん|adj-na|safe
+危険|きけん|adj-na|dangerous
+正しい|ただしい|adj-i|correct
+珍しい|めずらしい|adj-i|rare, unusual
+美しい|うつくしい|adj-i|beautiful
+深い|ふかい|adj-i|deep
+浅い|あさい|adj-i|shallow
+硬い|かたい|adj-i|hard
+柔らかい|やわらかい|adj-i|soft
+けれども|けれども|conj|however
+だから|だから|conj|therefore
+# Polite speech|けいご|keigo
+いらっしゃる|いらっしゃる|v5|to be, come, go (honorific)
+召し上がる|めしあがる|v5|to eat, drink (honorific)
+おっしゃる|おっしゃる|v5|to say (honorific)
+なさる|なさる|v5|to do (honorific)
+くださる|くださる|v5|to give me (honorific)
+参る|まいる|v5|to go, come (humble)
+申す|もうす|v5|to say (humble)
+申し上げる|もうしあげる|v1|to say (very humble)
+いただく|いただく|v5|to receive, eat (humble)
+拝見|はいけん|vs|having a look (humble)
+差し上げる|さしあげる|v1|to give (humble)
+お宅|おたく|n|your home (polite)
+ご存じ|ごぞんじ|n|to know (honorific)
+遠慮|えんりょ|vs|holding back to be polite
+挨拶|あいさつ|vs|greeting
+お礼|おれい|n|a thank-you, thank-you gift

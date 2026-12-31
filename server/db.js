@@ -1,0 +1,22 @@
+import { DatabaseSync } from 'node:sqlite';
+import { mkdirSync } from 'node:fs';
+import { join } from 'node:path';
+
+export function openDb(dir) {
+  if (dir !== ':memory:') mkdirSync(dir, { recursive: true });
+  const db = new DatabaseSync(dir === ':memory:' ? ':memory:' : join(dir, 'kakueki.db'));
+  db.exec(`
+    PRAGMA journal_mode = WAL; PRAGMA foreign_keys = ON; PRAGMA busy_timeout = 3000;
+    CREATE TABLE IF NOT EXISTS users(id INTEGER PRIMARY KEY, name TEXT UNIQUE COLLATE NOCASE NOT NULL, pass TEXT NOT NULL, settings TEXT NOT NULL DEFAULT '{}', created INTEGER NOT NULL);
+    CREATE TABLE IF NOT EXISTS sessions(token TEXT PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, expires INTEGER NOT NULL);
+    CREATE TABLE IF NOT EXISTS cards(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, item TEXT NOT NULL, skill TEXT NOT NULL, s REAL, d REAL, last INTEGER, due INTEGER, reps INTEGER, lapses INTEGER, rating INTEGER, PRIMARY KEY(user, item, skill)) WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS reviews(id TEXT NOT NULL, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, item TEXT NOT NULL, skill TEXT NOT NULL, rating INTEGER NOT NULL, ts INTEGER NOT NULL, gap REAL, source TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID;
+    CREATE INDEX IF NOT EXISTS reviews_ts ON reviews(user, ts);
+    CREATE TABLE IF NOT EXISTS journeys(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, best INTEGER, total INTEGER, times INTEGER, last INTEGER, PRIMARY KEY(user, id)) WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS writing(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, item TEXT NOT NULL, stage INTEGER NOT NULL, clean INTEGER NOT NULL, tries INTEGER NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY(user, item)) WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS scenes(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ending TEXT NOT NULL, times INTEGER NOT NULL, last INTEGER NOT NULL, PRIMARY KEY(user, id, ending)) WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS wallet(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, key TEXT NOT NULL, amount INTEGER NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY(user, key)) WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS exams(id INTEGER PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, level TEXT, ts INTEGER, seconds INTEGER, result TEXT);
+  `);
+  return db;
+}

@@ -1,0 +1,58 @@
+# Argument|ろんり|ronri
+根拠|こんきょ|n|grounds for something, basis
+矛盾|むじゅん|vs|contradiction
+前提|ぜんてい|n|premise
+概念|がいねん|n|concept
+見解|けんかい|n|official view, considered opinion
+妥協|だきょう|vs|compromise
+推測|すいそく|vs|guess, conjecture
+示唆|しさ|vs|suggestion, hint
+指摘|してき|vs|pointing something out
+主張|しゅちょう|vs|claim, assertion
+論じる|ろんじる|v1|to discuss, argue
+覆す|くつがえす|v5|to overturn, reverse
+裏付ける|うらづける|v1|to back up with evidence
+踏まえる|ふまえる|v1|to take into account, build on
+# Institutions|せいど|seido
+是正|ぜせい|vs|putting right, correction
+措置|そち|vs|measures, steps taken
+撤回|てっかい|vs|taking back, withdrawal
+施行|しこう|vs|putting a law into force
+遂行|すいこう|vs|carrying out (a task, duty)
+貢献|こうけん|vs|contribution
+破綻|はたん|vs|collapse, bankruptcy
+癒着|ゆちゃく|vs|cosy, corrupt ties; adhesion
+汚職|おしょく|n|corruption
+福祉|ふくし|n|welfare
+担う|になう|v5|to shoulder (a role, burden)
+携わる|たずさわる|v5|to be involved in (work)
+講じる|こうじる|v1|to take (steps, measures)
+滞る|とどこおる|v5|to fall behind, get held up
+# Fine distinctions|びみょう|bimyou
+緻密|ちみつ|adj-na|precise, finely detailed
+顕著|けんちょ|adj-na|striking, very noticeable
+画期的|かっきてき|adj-na|ground-breaking
+円滑|えんかつ|adj-na|smooth, without a hitch
+閑静|かんせい|adj-na|quiet (neighbourhood)
+健やか|すこやか|adj-na|healthy (growth, children)
+厳か|おごそか|adj-na|solemn (ceremony)
+おびただしい|おびただしい|adj-i|a huge number of, no end of
+紛らわしい|まぎらわしい|adj-i|easy to mix up
+煩わしい|わずらわしい|adj-i|bothersome, a hassle
+潔い|いさぎよい|adj-i|gracious in defeat, with no excuses
+ひたすら|ひたすら|adv|doing nothing but, single-mindedly
+あらかじめ|あらかじめ|adv|beforehand, in advance
+もっぱら|もっぱら|adv|almost entirely, exclusively
+いかに|いかに|adv|just how, however much
+ことごとく|ことごとく|adv|every last one
+# Actions|こうどう|koudou
+培う|つちかう|v5|to build up, foster (skills, trust)
+損なう|そこなう|v5|to harm, spoil
+免れる|まぬかれる|v1|to get out of, escape
+諦める|あきらめる|v1|to give up
+慕う|したう|v5|to adore, look up to fondly
+阻む|はばむ|v5|to stand in the way of
+凌ぐ|しのぐ|v5|to outdo; get through (hardship)
+紛れる|まぎれる|v1|to get lost among
+募る|つのる|v5|to grow stronger; recruit
+仰ぐ|あおぐ|v5|to look up at; look to for guidance

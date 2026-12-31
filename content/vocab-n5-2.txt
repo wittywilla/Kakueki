@@ -1,0 +1,326 @@
+# This, that and which|この・その|kono, sono
+この|この|pn|this … (before a noun)
+その|その|pn|that … near you (before a noun)
+あの|あの|pn|that … over there (before a noun)
+どの|どの|pn|which … (before a noun)
+こちら|こちら|pn|this way, this side (polite)
+そちら|そちら|pn|that way, your side (polite)
+あちら|あちら|pn|over that way (polite)
+どちら|どちら|pn|which way; which of two (polite)
+こっち|こっち|pn|this way (casual)
+どっち|どっち|pn|which of two (casual)
+どなた|どなた|pn|who (polite)
+どんな|どんな|pn|what kind of
+こんな|こんな|pn|this kind of
+そんな|そんな|pn|that kind of
+彼|かれ|pn|he, him
+彼女|かのじょ|pn|she, her; girlfriend
+みんな|みんな|pn|everyone
+皆さん|みなさん|pn|everyone (polite, to a group)
+自分|じぶん|pn|oneself, one's own
+方|かた|n|person (polite)
+物|もの|n|thing, object
+# Greetings for every moment|あいさつ|aisatsu
+おはようございます|おはようございます|exp|good morning
+こんばんは|こんばんは|exp|good evening
+おやすみなさい|おやすみなさい|exp|good night
+さようなら|さようなら|exp|goodbye (a real parting)
+いただきます|いただきます|exp|(said before eating)
+ごちそうさま|ごちそうさま|exp|(said after eating)
+いってきます|いってきます|exp|I'm off (leaving home)
+いってらっしゃい|いってらっしゃい|exp|see you later (to someone leaving home)
+ただいま|ただいま|exp|I'm home
+お帰りなさい|おかえりなさい|exp|welcome back
+ごめんなさい|ごめんなさい|exp|I'm sorry
+どうぞ|どうぞ|exp|go ahead; here you are
+どうも|どうも|exp|thanks (short)
+どういたしまして|どういたしまして|exp|you're welcome
+もしもし|もしもし|exp|hello (on the phone)
+お元気ですか|おげんきですか|exp|how have you been?
+おめでとうございます|おめでとうございます|exp|congratulations
+失礼します|しつれいします|exp|pardon me (entering or leaving a room)
+ごめんください|ごめんください|exp|is anyone home? (at the door)
+どうぞよろしく|どうぞよろしく|exp|nice to meet you (closing an introduction)
+# Counting things|いくつ|ikutsu
+ゼロ|ゼロ|num|zero
+四つ|よっつ|num|four (things)
+五つ|いつつ|num|five (things)
+六つ|むっつ|num|six (things)
+七つ|ななつ|num|seven (things)
+八つ|やっつ|num|eight (things)
+九つ|ここのつ|num|nine (things)
+十|とお|num|ten (things)
+三人|さんにん|num|three people
+四人|よにん|num|four people
+何人|なんにん|pn|how many people
+三百|さんびゃく|num|three hundred
+六百|ろっぴゃく|num|six hundred
+八百|はっぴゃく|num|eight hundred
+三千|さんぜん|num|three thousand
+八千|はっせん|num|eight thousand
+一万|いちまん|num|10,000
+二十歳|はたち|num|twenty years old
+何歳|なんさい|pn|how old (of a person)
+おいくつ|おいくつ|pn|how old (polite)
+大勢|おおぜい|n|a crowd, lots of people
+# Counters|まい・さつ|mai, satsu
+枚|まい|ctr|counter for flat things
+冊|さつ|ctr|counter for books
+台|だい|ctr|counter for machines and vehicles
+匹|ひき|ctr|counter for small animals
+杯|はい|ctr|counter for cupfuls
+個|こ|ctr|counter for small items
+回|かい|ctr|counter for times, occasions
+階|かい|ctr|counter for floors
+歳|さい|ctr|counter for years of age
+度|ど|ctr|degrees; occasions
+番|ばん|ctr|number … (in order)
+キロ|キロ|ctr|kilogram; kilometre
+グラム|グラム|ctr|gram
+メートル|メートル|ctr|metre
+一本|いっぽん|num|one (long thing)
+三本|さんぼん|num|three (long things)
+一匹|いっぴき|num|one (small animal)
+一杯|いっぱい|num|one cupful
+一冊|いっさつ|num|one (book)
+一回|いっかい|num|once
+二階|にかい|n|upstairs, first floor
+# Days of the month|ついたち・ふつか|tsuitachi, futsuka
+一日|ついたち|n|1st of the month
+二日|ふつか|n|2nd of the month; two days
+三日|みっか|n|3rd of the month; three days
+四日|よっか|n|4th of the month; four days
+五日|いつか|n|5th of the month; five days
+六日|むいか|n|6th of the month; six days
+七日|なのか|n|7th of the month; seven days
+八日|ようか|n|8th of the month; eight days
+九日|ここのか|n|9th of the month; nine days
+十日|とおか|n|10th of the month; ten days
+十四日|じゅうよっか|n|14th of the month
+二十日|はつか|n|20th of the month; twenty days
+二十四日|にじゅうよっか|n|24th of the month
+何日|なんにち|pn|what day of the month; how many days
+一日中|いちにちじゅう|adv|all day long
+日|ひ|n|day; sun
+月|つき|n|moon; month
+年|とし|n|year; age
+何曜日|なんようび|pn|what day of the week
+週末|しゅうまつ|n|weekend
+再来週|さらいしゅう|n|week after next
+# Months and holidays|いちがつ|ichigatsu
+一月|いちがつ|n|January
+二月|にがつ|n|February
+三月|さんがつ|n|March
+四月|しがつ|n|April
+五月|ごがつ|n|May
+六月|ろくがつ|n|June
+七月|しちがつ|n|July
+八月|はちがつ|n|August
+九月|くがつ|n|September
+十月|じゅうがつ|n|October
+十一月|じゅういちがつ|n|November
+十二月|じゅうにがつ|n|December
+何月|なんがつ|pn|what month
+お正月|おしょうがつ|n|New Year
+クリスマス|クリスマス|n|Christmas
+春休み|はるやすみ|n|spring holiday
+冬休み|ふゆやすみ|n|winter holiday
+毎月|まいつき|n|every month
+一か月|いっかげつ|n|one month (length)
+再来年|さらいねん|n|year after next
+おととし|おととし|n|year before last
+# Telling the time|なんじ・なんぷん|nanji, nanpun
+何時|なんじ|pn|what time
+一時|いちじ|n|one o'clock
+四時|よじ|n|four o'clock
+七時|しちじ|n|seven o'clock
+九時|くじ|n|nine o'clock
+一分|いっぷん|n|one minute
+三分|さんぷん|n|three minutes
+五分|ごふん|n|five minutes
+何分|なんぷん|pn|how many minutes
+一時間|いちじかん|n|one hour (length)
+一週間|いっしゅうかん|n|one week (length)
+一年|いちねん|n|one year (length)
+夕方|ゆうがた|n|early evening
+ゆうべ|ゆうべ|n|last night
+頃|ころ|n|around (a time)
+後|あと|n|after (something)
+次|つぎ|n|next
+先|さき|n|ahead; first (before others)
+ちょうど|ちょうど|adv|exactly, just
+早い|はやい|adj-i|early
+早く|はやく|adv|quickly, soon
+# More things to do|もっと どうし|motto doushi
+できる|できる|v1|to be able to do
+くれる|くれる|v1|to give (to me)
+やる|やる|v5|to do (casual)
+違う|ちがう|v5|to be different; to be wrong
+頼む|たのむ|v5|to ask for, order
+出かける|でかける|v1|to go out (from home)
+急ぐ|いそぐ|v5|to hurry
+勤める|つとめる|v1|to work for (a company)
+並ぶ|ならぶ|v5|to line up, queue
+並べる|ならべる|v1|to put in a row, set out
+渡す|わたす|v5|to hand over
+止める|とめる|v1|to stop (something), park
+消える|きえる|v1|to disappear; go off (a light)
+吸う|すう|v5|to smoke, breathe in
+咲く|さく|v5|to bloom
+飛ぶ|とぶ|v5|to fly
+生まれる|うまれる|v1|to be born
+貼る|はる|v5|to stick, put up (a poster)
+締める|しめる|v1|to tie, fasten
+かける|かける|v1|to put on (glasses); hang
+差す|さす|v5|to put up (an umbrella)
+# Adjectives and colours|いろいろ|iroiro
+うるさい|うるさい|adj-i|noisy, annoying
+汚い|きたない|adj-i|dirty
+危ない|あぶない|adj-i|risky, watch out!
+すごい|すごい|adj-i|amazing
+苦い|にがい|adj-i|bitter
+酸っぱい|すっぱい|adj-i|sour
+ぬるい|ぬるい|adj-i|lukewarm
+ない|ない|adj-i|there isn't any, not there
+かっこいい|かっこいい|exp|cool, good-looking
+丈夫|じょうぶ|adj-na|sturdy
+嫌|いや|adj-na|unpleasant, not nice
+立派|りっぱ|adj-na|splendid
+色々|いろいろ|adj-na|various
+大変|たいへん|adj-na|tough, a lot of trouble
+不便|ふべん|adj-na|inconvenient
+楽|らく|adj-na|easy, comfortable
+結構|けっこう|adj-na|fine; no, thank you
+黒|くろ|n|black (the colour)
+白|しろ|n|white (the colour)
+赤|あか|n|red (the colour)
+青|あお|n|blue (the colour)
+ピンク|ピンク|n|pink
+# At the café|カフェ|kafe
+食べ物|たべもの|n|food
+飲み物|のみもの|n|a drink
+ケーキ|ケーキ|n|cake
+チョコレート|チョコレート|n|chocolate
+アイスクリーム|アイスクリーム|n|ice cream
+サンドイッチ|サンドイッチ|n|sandwich
+サラダ|サラダ|n|salad
+スープ|スープ|n|soup
+チーズ|チーズ|n|cheese
+ジュース|ジュース|n|juice
+ビール|ビール|n|beer
+ワイン|ワイン|n|wine
+バナナ|バナナ|n|banana
+トマト|トマト|n|tomato
+みかん|みかん|n|mandarin orange
+お湯|おゆ|n|hot water
+寿司|すし|n|sushi
+ラーメン|ラーメン|n|ramen
+うどん|うどん|n|udon noodles
+おにぎり|おにぎり|n|rice ball
+メニュー|メニュー|n|menu
+グラス|グラス|n|wine glass
+# Things around you|カタカナ|katakana
+ホテル|ホテル|n|hotel
+スーパー|スーパー|n|supermarket
+コンビニ|コンビニ|n|convenience store
+エレベーター|エレベーター|n|lift
+エスカレーター|エスカレーター|n|escalator
+エアコン|エアコン|n|air conditioner
+ストーブ|ストーブ|n|heater, stove
+パソコン|パソコン|n|computer
+スマホ|スマホ|n|smartphone
+インターネット|インターネット|n|internet
+メール|メール|n|email
+ニュース|ニュース|n|news
+ゲーム|ゲーム|n|game
+コピー|コピー|vs|photocopy
+ペン|ペン|n|pen
+ページ|ページ|n|page
+ポケット|ポケット|n|pocket
+ボタン|ボタン|n|button
+ハンカチ|ハンカチ|n|handkerchief
+ネクタイ|ネクタイ|n|tie (clothing)
+スリッパ|スリッパ|n|slippers
+Tシャツ|ティーシャツ|n|T-shirt
+# School and hobbies|クラス|kurasu
+クラス|クラス|n|class (of students)
+テスト|テスト|n|test
+小学校|しょうがっこう|n|primary school
+中学校|ちゅうがっこう|n|junior high school
+高校|こうこう|n|high school
+高校生|こうこうせい|n|high school student
+大学生|だいがくせい|n|university student
+紙|かみ|n|paper
+消しゴム|けしゴム|n|rubber, eraser
+黒板|こくばん|n|blackboard
+字|じ|n|letter, written character
+ひらがな|ひらがな|n|hiragana
+カタカナ|カタカナ|n|katakana
+文|ぶん|n|sentence
+ピアノ|ピアノ|n|piano
+サッカー|サッカー|n|football
+テニス|テニス|n|tennis
+野球|やきゅう|n|baseball
+プレゼント|プレゼント|n|present, gift
+荷物|にもつ|n|luggage, parcel
+# People and countries|どこの くに|doko no kuni
+大人|おとな|n|adult
+お子さん|おこさん|n|(someone's) child
+ご主人|ごしゅじん|n|(someone's) husband
+夫|おっと|n|(my) husband
+妻|つま|n|(my) wife
+おじさん|おじさん|n|uncle, middle-aged man
+おばさん|おばさん|n|aunt, middle-aged woman
+いとこ|いとこ|n|cousin
+お巡りさん|おまわりさん|n|police officer (friendly)
+アメリカ|アメリカ|n|America
+イギリス|イギリス|n|Britain
+フランス|フランス|n|France
+中国|ちゅうごく|n|China
+韓国|かんこく|n|South Korea
+中国語|ちゅうごくご|n|Chinese language
+何語|なにご|pn|what language
+東京|とうきょう|n|Tokyo
+京都|きょうと|n|Kyoto
+大阪|おおさか|n|Osaka
+お手洗い|おてあらい|n|toilet (polite)
+建物|たてもの|n|building
+# Around the block|まちの なか|machi no naka
+入口|いりぐち|n|entrance
+出口|でぐち|n|exit
+向こう|むこう|n|over there, the far side
+そば|そば|n|right beside, close by
+本屋|ほんや|n|bookshop
+花屋|はなや|n|florist
+パン屋|パンや|n|bakery
+動物園|どうぶつえん|n|zoo
+船|ふね|n|ship, boat
+廊下|ろうか|n|corridor
+灰皿|はいざら|n|ashtray
+誰か|だれか|pn|someone
+何か|なにか|pn|something
+どこか|どこか|pn|somewhere
+何も|なにも|pn|nothing (with negative)
+誰も|だれも|pn|nobody (with negative)
+食事|しょくじ|vs|a meal, dining
+電話番号|でんわばんごう|n|phone number
+# Little words|ことば|kotoba
+また|また|adv|again
+だんだん|だんだん|adv|little by little
+全然|ぜんぜん|adv|not at all (with negative)
+たいてい|たいてい|adv|mostly, as a rule
+もちろん|もちろん|adv|of course
+本当に|ほんとうに|adv|truly
+後で|あとで|adv|later on
+一人で|ひとりで|adv|by oneself
+そう|そう|adv|so, that way
+こう|こう|adv|like this, this way
+なぜ|なぜ|pn|why (formal)
+しかし|しかし|conj|but (formal, written)
+では|では|conj|well then (polite)
+それでは|それでは|conj|in that case
+ですから|ですから|conj|so, therefore (polite)
+持ってくる|もってくる|vk|to bring (a thing)
+持っていく|もっていく|exp|to take along (a thing)
+連れてくる|つれてくる|vk|to bring (a person)
+ほか|ほか|n|other, another

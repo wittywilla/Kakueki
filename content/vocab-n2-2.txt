@@ -1,0 +1,783 @@
+# In the news|ほうどう|houdou
+報道|ほうどう|vs|news coverage
+記者|きしゃ|n|reporter, journalist
+取材|しゅざい|vs|researching a news story
+見出し|みだし|n|headline
+社説|しゃせつ|n|newspaper editorial
+生中継|なまちゅうけい|vs|live broadcast
+速報|そくほう|vs|breaking news
+世論|よろん|n|public opinion
+世論調査|よろんちょうさ|n|opinion poll
+出来事|できごと|n|event, happening
+公表|こうひょう|vs|making something public
+訂正|ていせい|vs|correcting a mistake
+匿名|とくめい|n|anonymous, unnamed
+注目|ちゅうもく|vs|attention, notice
+真相|しんそう|n|what really happened
+解説|かいせつ|vs|expert commentary
+特集|とくしゅう|vs|special feature
+情勢|じょうせい|n|the political situation
+# Police and courts|じけん|jiken
+容疑者|ようぎしゃ|n|suspect
+被害者|ひがいしゃ|n|victim
+加害者|かがいしゃ|n|the person who caused the harm
+捜査|そうさ|vs|criminal investigation
+証拠|しょうこ|n|evidence, proof
+目撃|もくげき|vs|seeing it happen, witnessing
+裁判官|さいばんかん|n|judge (in court)
+弁護士|べんごし|n|lawyer
+訴える|うったえる|v1|to sue; appeal to
+有罪|ゆうざい|n|guilty verdict
+無罪|むざい|n|innocence, not guilty
+違反|いはん|vs|violation, breach
+詐欺|さぎ|n|fraud, scam
+防犯|ぼうはん|n|crime prevention
+# Politics|せいじ|seiji
+国会|こっかい|n|the Diet, parliament
+議員|ぎいん|n|member of parliament or a council
+首相|しゅしょう|n|prime minister
+大臣|だいじん|n|cabinet minister
+政党|せいとう|n|political party
+与党|よとう|n|ruling party
+野党|やとう|n|opposition party
+候補|こうほ|n|candidate
+当選|とうせん|vs|winning an election
+政策|せいさく|n|government policy
+憲法|けんぽう|n|constitution (law)
+改正|かいせい|vs|revision of a law
+可決|かけつ|vs|passing a bill, voting it through
+否決|ひけつ|vs|voting a bill down
+支持|しじ|vs|support, backing
+多数決|たすうけつ|n|majority decision
+行政|ぎょうせい|n|public administration
+自治体|じちたい|n|local council
+条例|じょうれい|n|local by-law
+# Between nations|こくさい|kokusai
+外交|がいこう|n|diplomacy
+首脳|しゅのう|n|national leader, head of state
+会談|かいだん|vs|official talks
+条約|じょうやく|n|treaty
+同盟|どうめい|vs|alliance
+国境|こっきょう|n|national border
+領土|りょうど|n|a country's territory
+援助|えんじょ|vs|aid, assistance
+難民|なんみん|n|refugee
+移民|いみん|vs|immigrant, immigration
+独立|どくりつ|vs|independence
+対立|たいりつ|vs|being opposed, clash
+紛争|ふんそう|n|conflict, fighting
+軍隊|ぐんたい|n|armed forces
+核兵器|かくへいき|n|nuclear weapon
+先進国|せんしんこく|n|developed country
+途上国|とじょうこく|n|developing country
+# The economy|けいざい|keizai
+景気|けいき|n|state of the economy
+不景気|ふけいき|adj-na|in a bad way (the economy)
+好況|こうきょう|n|economic boom
+不況|ふきょう|n|recession, slump
+物価|ぶっか|n|the cost of things, prices
+値上げ|ねあげ|vs|price rise
+値下げ|ねさげ|vs|price reduction
+消費|しょうひ|vs|consumption
+消費者|しょうひしゃ|n|consumer
+市場|しじょう|n|market (economic)
+株|かぶ|n|shares, stock; tree stump
+投資|とうし|vs|investment
+為替|かわせ|n|foreign exchange
+円高|えんだか|n|strong yen
+円安|えんやす|n|weak yen
+成長|せいちょう|vs|growth
+停滞|ていたい|vs|stagnation
+急増|きゅうぞう|vs|sharp increase
+急落|きゅうらく|vs|sudden drop in price
+倒産|とうさん|vs|going bust (a company)
+# Money matters|おかね|okane
+財政|ざいせい|n|public finances
+財産|ざいさん|n|property, fortune
+資金|しきん|n|funds, capital
+赤字|あかじ|n|deficit, being in the red
+黒字|くろじ|n|surplus, being in the black
+口座|こうざ|n|bank account
+通帳|つうちょう|n|bank passbook
+振り込む|ふりこむ|v5|to pay by bank transfer
+金融|きんゆう|n|banking and finance
+利子|りし|n|interest on money
+納税|のうぜい|vs|paying your taxes
+保険|ほけん|n|insurance
+年金|ねんきん|n|pension
+請求書|せいきゅうしょ|n|invoice, bill
+手数料|てすうりょう|n|handling fee
+# Inside the company|かいしゃ|kaisha
+本社|ほんしゃ|n|head office
+支店|してん|n|branch office
+部署|ぶしょ|n|department, section
+新入社員|しんにゅうしゃいん|n|new employee
+正社員|せいしゃいん|n|permanent full-time employee
+派遣|はけん|vs|sending staff; temp work
+人事|じんじ|n|staffing, HR
+昇進|しょうしん|vs|getting promoted
+転勤|てんきん|vs|being transferred to another branch
+勤務|きんむ|vs|working, being on duty
+賃金|ちんぎん|n|wages
+待遇|たいぐう|vs|how staff are treated, pay and conditions
+肩書き|かたがき|n|job title
+組織|そしき|vs|organisation
+# Getting work done|じつむ|jitsumu
+業務|ぎょうむ|n|day-to-day work, operations
+企画|きかく|vs|planning a project
+提案|ていあん|vs|proposal, suggesting an idea
+承認|しょうにん|vs|official approval
+依頼|いらい|vs|asking someone to do a job
+締結|ていけつ|vs|signing (an agreement)
+進行|しんこう|vs|moving ahead, progress
+延期|えんき|vs|postponement
+中断|ちゅうだん|vs|interruption
+手配|てはい|vs|arranging, getting things sorted
+手続き|てつづき|vs|formalities, official steps
+分担|ぶんたん|vs|splitting up the work
+効率|こうりつ|n|efficiency
+成果|せいか|n|results of your hard work
+実績|じっせき|n|track record
+# Selling and serving|しょうばい|shoubai
+商売|しょうばい|vs|trade, running a business
+製品|せいひん|n|manufactured product
+品質|ひんしつ|n|product quality
+在庫|ざいこ|n|stock, inventory
+仕入れる|しいれる|v1|to buy in stock
+販売|はんばい|vs|sale, selling
+売り上げ|うりあげ|n|sales, takings
+売り切れる|うりきれる|v1|to sell out
+宣伝|せんでん|vs|publicity
+顧客|こきゃく|n|client, clientele
+接客|せっきゃく|vs|serving customers
+苦情|くじょう|n|formal complaint
+返品|へんぴん|vs|returning something you bought
+交換|こうかん|vs|exchange, swap
+配送|はいそう|vs|home delivery of goods
+無料|むりょう|n|free of charge
+有料|ゆうりょう|n|not free, with a charge
+品切れ|しなぎれ|n|out of stock
+# People and places|ちいき|chiiki
+過疎|かそ|n|depopulation, everyone moving away
+少子化|しょうしか|vs|falling birth rate
+世代|せだい|n|generation
+高齢者|こうれいしゃ|n|elderly person
+未成年|みせいねん|n|under age, a minor
+住民|じゅうみん|n|resident
+個人|こじん|n|individual
+世帯|せたい|n|household
+身分|みぶん|n|social status, identity
+差別|さべつ|vs|discrimination
+貧困|ひんこん|n|poverty
+治安|ちあん|n|how safe a place is, law and order
+過密|かみつ|adj-na|too crowded, crammed (cities, timetables)
+地元|じもと|n|your home area, local
+戸籍|こせき|n|family register
+庶民|しょみん|n|ordinary folk
+# Health care and support|いりょう|iryou
+医療|いりょう|n|medical care
+診断|しんだん|vs|diagnosis
+発作|ほっさ|n|attack, fit (medical)
+感染|かんせん|vs|infection
+予防|よぼう|vs|prevention
+検査|けんさ|vs|inspection, medical test
+健康診断|けんこうしんだん|n|health check-up
+副作用|ふくさよう|n|side effect
+免疫|めんえき|n|immunity
+看護|かんご|vs|nursing
+介護|かいご|vs|caring for elderly or disabled people
+障害|しょうがい|n|disability; obstacle
+保育|ほいく|vs|childcare
+育児|いくじ|vs|bringing up small children
+支援|しえん|vs|support, help for those in need
+施設|しせつ|n|facility, institution
+救急車|きゅうきゅうしゃ|n|ambulance
+# Education and learning|がくもん|gakumon
+学問|がくもん|n|academic study
+義務教育|ぎむきょういく|n|compulsory education
+学費|がくひ|n|tuition fees
+単位|たんい|n|unit; course credit
+講師|こうし|n|lecturer, instructor
+教授|きょうじゅ|n|professor
+指導|しどう|vs|coaching, instruction
+文献|ぶんけん|n|books and papers on a subject
+引用|いんよう|vs|quotation
+要約|ようやく|vs|summary
+教養|きょうよう|n|being cultured and well read
+応用|おうよう|vs|putting knowledge into practice
+基礎|きそ|n|foundation, basics
+# Research|けんきゅう|kenkyuu
+観察|かんさつ|vs|observation
+観測|かんそく|vs|observing and recording (weather, stars)
+分析|ぶんせき|vs|analysis
+調査|ちょうさ|vs|survey, inquiry
+統計|とうけい|n|statistics
+仮定|かてい|vs|assuming, supposing
+仮説|かせつ|n|hypothesis
+理論|りろん|n|theory
+法則|ほうそく|n|law of nature, rule
+証明|しょうめい|vs|proof, proving something
+発見|はっけん|vs|discovery
+発明|はつめい|vs|invention
+開発|かいはつ|vs|development (of land, products)
+特許|とっきょ|n|patent
+誤差|ごさ|n|margin of error
+割合|わりあい|n|proportion, ratio
+要素|ようそ|n|element, factor
+分野|ぶんや|n|field of study
+# Matter and energy|ぶっしつ|busshitsu
+物質|ぶっしつ|n|substance, matter
+原子|げんし|n|atom
+酸素|さんそ|n|oxygen
+水素|すいそ|n|hydrogen
+液体|えきたい|n|liquid
+気体|きたい|n|gas (state of matter)
+固体|こたい|n|solid
+金属|きんぞく|n|metal
+圧力|あつりょく|n|pressure
+重力|じゅうりょく|n|gravity
+蒸発|じょうはつ|vs|evaporation
+反応|はんのう|vs|reaction
+発電|はつでん|vs|electricity generation
+摩擦|まさつ|vs|friction
+電流|でんりゅう|n|electric current
+濃度|のうど|n|concentration (of a solution)
+放射線|ほうしゃせん|n|radiation
+沸騰|ふっとう|vs|coming to the boil
+# Living things|せいぶつ|seibutsu
+生物|せいぶつ|n|living thing, biology
+哺乳類|ほにゅうるい|n|mammals
+細胞|さいぼう|n|cell (biology)
+遺伝子|いでんし|n|gene
+進化|しんか|vs|evolution
+絶滅|ぜつめつ|vs|extinction
+種類|しゅるい|n|kind, variety
+幹|みき|n|tree trunk
+生息|せいそく|vs|living in the wild (animals)
+繁殖|はんしょく|vs|breeding
+巣|す|n|nest
+群れ|むれ|n|herd, flock
+寿命|じゅみょう|n|lifespan
+家畜|かちく|n|livestock
+雑草|ざっそう|n|weeds
+細菌|さいきん|n|bacteria
+花粉|かふん|n|pollen
+# Earth and climate|ちきゅう|chikyuu
+惑星|わくせい|n|planet
+大陸|たいりく|n|continent
+海洋|かいよう|n|ocean
+半島|はんとう|n|peninsula
+砂漠|さばく|n|desert
+火山|かざん|n|volcano
+地下水|ちかすい|n|groundwater
+温暖化|おんだんか|vs|global warming
+気圧|きあつ|n|atmospheric pressure
+大気|たいき|n|the atmosphere
+汚染|おせん|vs|pollution
+排出|はいしゅつ|vs|emissions, giving off
+廃棄|はいき|vs|getting rid of, scrapping
+森林|しんりん|n|woodland
+破壊|はかい|vs|destruction
+保護|ほご|vs|protection
+日差し|ひざし|n|sunlight, rays of the sun
+# When disaster strikes|さいがい|saigai
+洪水|こうずい|n|flood
+断水|だんすい|vs|water being cut off
+噴火|ふんか|vs|volcanic eruption
+爆発|ばくはつ|vs|explosion
+崩れる|くずれる|v1|to crumble, collapse
+警報|けいほう|n|alarm, official warning
+警告|けいこく|vs|warning someone sternly
+救助|きゅうじょ|vs|rescue
+行方|ゆくえ|n|whereabouts
+復旧|ふっきゅう|vs|getting things up and running again
+復興|ふっこう|vs|rebuilding, recovery after a disaster
+防災|ぼうさい|n|being ready for disasters
+訓練|くんれん|vs|drill, training
+非常口|ひじょうぐち|n|emergency exit
+消防|しょうぼう|n|firefighting
+募金|ぼきん|vs|fund-raising
+負傷|ふしょう|vs|being injured
+# Industry|さんぎょう|sangyou
+漁業|ぎょぎょう|n|fishing industry
+製造|せいぞう|vs|manufacture
+設備|せつび|n|equipment, facilities in a building
+装置|そうち|n|device, apparatus
+部品|ぶひん|n|component part
+点検|てんけん|vs|routine check
+原料|げんりょう|n|raw material
+石炭|せきたん|n|coal
+耕す|たがやす|v5|to plough, till
+建設|けんせつ|vs|building (roads, dams, towers)
+建築|けんちく|vs|architecture
+工事|こうじ|vs|building work, roadworks
+省エネ|しょうエネ|n|energy saving
+# Screens and data|じょうほう|jouhou
+入力|にゅうりょく|vs|typing in, input
+削除|さくじょ|vs|deletion
+保存|ほぞん|vs|saving, preservation
+更新|こうしん|vs|update, renewal
+登録|とうろく|vs|registration
+画像|がぞう|n|image (on a screen)
+投稿|とうこう|vs|posting online, writing in to a paper
+個人情報|こじんじょうほう|n|personal data
+人工知能|じんこうちのう|n|artificial intelligence
+暗証番号|あんしょうばんごう|n|PIN code
+充電|じゅうでん|vs|charging a battery
+接続|せつぞく|vs|connecting (to the internet)
+流出|りゅうしゅつ|vs|leak (data, oil)
+データ|データ|n|data
+メディア|メディア|n|the media
+ソフト|ソフト|n|software
+アクセス|アクセス|vs|access
+エラー|エラー|n|error on a computer
+# Compound verbs: 込む|〜こむ|komu
+追い込む|おいこむ|v5|to corner, push into a tight spot
+座り込む|すわりこむ|v5|to sit down and stay put
+打ち込む|うちこむ|v5|to throw yourself into; type in
+見込む|みこむ|v5|to expect, count on
+煮込む|にこむ|v5|to stew, simmer
+考え込む|かんがえこむ|v5|to be lost in thought
+閉じ込める|とじこめる|v1|to shut in, trap inside
+引っ込む|ひっこむ|v5|to draw back, retreat indoors
+染み込む|しみこむ|v5|to soak in
+売り込む|うりこむ|v5|to pitch, promote (a product)
+踏み込む|ふみこむ|v5|to step into, go deeper into
+# Compound verbs: 取り・引き|とり・ひき|tori hiki
+取り入れる|とりいれる|v1|to adopt, take in (ideas)
+取り組む|とりくむ|v5|to tackle, get to grips with
+取り締まる|とりしまる|v5|to crack down on, police
+取り付ける|とりつける|v1|to fit, install
+取り扱う|とりあつかう|v5|to handle, deal in
+取り戻す|とりもどす|v5|to get back, regain
+取り除く|とりのぞく|v5|to remove, get rid of
+取り巻く|とりまく|v5|to encircle
+引き起こす|ひきおこす|v5|to cause, trigger
+引き継ぐ|ひきつぐ|v5|to take over (a job)
+引っかかる|ひっかかる|v5|to get caught on; fall for (a trick)
+# Compound verbs: 見・打ち|み・うち|mi uchi
+見落とす|みおとす|v5|to fail to notice
+見守る|みまもる|v5|to watch over
+見分ける|みわける|v1|to tell apart
+見習う|みならう|v5|to follow someone's example
+見かける|みかける|v1|to catch sight of
+見舞う|みまう|v5|to visit someone who is ill
+打ち消す|うちけす|v5|to deny
+打ち明ける|うちあける|v1|to confide
+打ち切る|うちきる|v5|to cut short, call an end to
+打ち上げる|うちあげる|v1|to launch, shoot up
+打ち合わせる|うちあわせる|v1|to talk through the details beforehand
+見積もる|みつもる|v5|to estimate (a cost)
+見極める|みきわめる|v1|to work out for sure
+見破る|みやぶる|v5|to see through (a trick)
+見合わせる|みあわせる|v1|to hold off; look at each other
+# Compound verbs: back, over, across|〜かえす・〜あう|kaesu au
+釣り合う|つりあう|v5|to balance, go well together
+言い返す|いいかえす|v5|to answer back
+聞き返す|ききかえす|v5|to ask again
+裏返す|うらがえす|v5|to turn inside out, flip over
+食い違う|くいちがう|v5|to not match up, differ
+奪い合う|うばいあう|v5|to fight over
+言い換える|いいかえる|v1|to put another way
+入れ替える|いれかえる|v1|to switch round, replace
+引き換える|ひきかえる|v1|to trade in, redeem
+押し返す|おしかえす|v5|to push back
+呼び戻す|よびもどす|v5|to call back, recall
+使い分ける|つかいわける|v1|to use the right one for the occasion
+# More compound verbs|ふくごうどうし|fukugou doushi
+立ち寄る|たちよる|v5|to drop in on the way
+出迎える|でむかえる|v1|to go and meet, welcome in
+思いつく|おもいつく|v5|to think of, hit on (an idea)
+思い切る|おもいきる|v5|to take the plunge
+作り上げる|つくりあげる|v1|to build up, finish making
+積み重ねる|つみかさねる|v1|to build up bit by bit, stack up
+言いつける|いいつける|v1|to order about; tell tales
+押しつける|おしつける|v1|to push onto someone else
+当てはまる|あてはまる|v5|to be true of, fit
+当てはめる|あてはめる|v1|to apply (a rule)
+突き当たる|つきあたる|v5|to come up against, reach the end of (a road)
+# Prefixes: 再・未・不・非・無|さい・み・ふ・ひ・む|sai mi fu hi mu
+再開|さいかい|vs|starting again, reopening
+再利用|さいりよう|vs|reuse
+再検討|さいけんとう|vs|looking at something again
+再会|さいかい|vs|meeting again after a long time
+未定|みてい|n|not decided yet
+未経験|みけいけん|adj-na|inexperienced
+未完成|みかんせい|adj-na|incomplete
+未解決|みかいけつ|adj-na|unsolved
+不可能|ふかのう|adj-na|impossible to do
+不公平|ふこうへい|adj-na|unfair
+不自由|ふじゆう|adj-na|inconvenient, not free to do things
+不要|ふよう|adj-na|unneeded
+不規則|ふきそく|adj-na|irregular
+不平|ふへい|n|grumbling
+非常識|ひじょうしき|adj-na|lacking common sense
+非公式|ひこうしき|adj-na|unofficial
+非現実的|ひげんじつてき|adj-na|unrealistic
+無関係|むかんけい|adj-na|unrelated
+無責任|むせきにん|adj-na|irresponsible
+無意識|むいしき|adj-na|unconscious, unaware
+# Prefixes: size and rank|さい・しょ・そう|sai sho sou
+最新|さいしん|n|the latest, newest
+最低|さいてい|adj-na|lowest, worst
+最高|さいこう|adj-na|highest, best
+最適|さいてき|adj-na|best suited, optimal
+最終|さいしゅう|n|final, last of a series
+諸国|しょこく|n|various countries
+諸問題|しょもんだい|n|various problems
+各地|かくち|n|all over, various places
+各自|かくじ|n|each person
+総合|そうごう|vs|putting it all together
+総額|そうがく|n|total amount
+総人口|そうじんこう|n|total population
+副社長|ふくしゃちょう|n|vice president of a company
+準決勝|じゅんけっしょう|n|semi-final
+準優勝|じゅんゆうしょう|vs|finishing as runner-up
+超高層|ちょうこうそう|n|very high-rise
+反比例|はんぴれい|vs|being inversely proportional
+反社会的|はんしゃかいてき|adj-na|antisocial
+現段階|げんだんかい|n|at this stage
+現時点|げんじてん|n|as things stand
+全国|ぜんこく|n|the whole country
+全身|ぜんしん|n|the whole body
+# Suffixes: 的・性・化|てき・せい・か|teki sei ka
+具体的|ぐたいてき|adj-na|concrete, specific
+抽象的|ちゅうしょうてき|adj-na|abstract
+客観的|きゃっかんてき|adj-na|objective
+主観的|しゅかんてき|adj-na|subjective
+基本的|きほんてき|adj-na|basic, fundamental
+一般的|いっぱんてき|adj-na|general, common
+一時的|いちじてき|adj-na|temporary
+効果的|こうかてき|adj-na|effective
+対照的|たいしょうてき|adj-na|contrasting
+代表的|だいひょうてき|adj-na|typical, representative
+安全性|あんぜんせい|n|how safe something is
+国際化|こくさいか|vs|internationalisation
+機械化|きかいか|vs|mechanisation
+自由化|じゆうか|vs|liberalisation
+悪化|あっか|vs|worsening
+強化|きょうか|vs|strengthening
+実用化|じつようか|vs|turning an idea into something usable
+# Suffixes on nouns|りつ・りょく・かん|ritsu ryoku kan
+失業率|しつぎょうりつ|n|unemployment rate
+出生率|しゅっしょうりつ|n|birth rate
+就職率|しゅうしょくりつ|n|employment rate for graduates
+集中力|しゅうちゅうりょく|n|ability to concentrate
+影響力|えいきょうりょく|n|clout, power to influence
+生活費|せいかつひ|n|living costs
+交通費|こうつうひ|n|travel expenses
+人件費|じんけんひ|n|labour costs
+価値観|かちかん|n|your values
+人生観|じんせいかん|n|outlook on life
+責任感|せきにんかん|n|sense of responsibility
+達成感|たっせいかん|n|sense of achievement
+選挙権|せんきょけん|n|right to vote
+著作権|ちょさくけん|n|copyright
+会員制|かいいんせい|n|members only
+就職難|しゅうしょくなん|n|shortage of jobs
+住宅街|じゅうたくがい|n|residential area
+商店街|しょうてんがい|n|shopping street
+政治家|せいじか|n|politician
+専門家|せんもんか|n|expert
+参加者|さんかしゃ|n|participant
+# Near-synonyms: nouns|にた ことば|nita kotoba
+目安|めやす|n|rough guide
+基準|きじゅん|n|standard, criterion
+水準|すいじゅん|n|level, standard reached
+規模|きぼ|n|scale, scope
+限度|げんど|n|limit you shouldn't go past
+程度|ていど|n|degree, extent of something
+効力|こうりょく|n|being in force; how well a drug works
+きっかけ|きっかけ|n|trigger, starting point
+動機|どうき|n|motive
+経緯|けいい|n|how it all came about
+事態|じたい|n|situation (a serious one)
+場面|ばめん|n|scene
+長所|ちょうしょ|n|strong point, merit
+短所|たんしょ|n|weak point, shortcoming
+欠点|けってん|n|flaw, defect
+欠陥|けっかん|n|fault in a product or building
+立場|たちば|n|standpoint, position
+手段|しゅだん|n|way of getting something done
+手法|しゅほう|n|technique, approach
+# Near-synonyms: verbs|にた どうし|nita doushi
+扱う|あつかう|v5|to treat, handle
+支える|ささえる|v1|to prop up, sustain
+防ぐ|ふせぐ|v5|to prevent, ward off
+除く|のぞく|v5|to exclude, except
+含む|ふくむ|v5|to contain, include
+含める|ふくめる|v1|to include, count in
+加える|くわえる|v1|to add in
+加わる|くわわる|v5|to join in, be added
+奪う|うばう|v5|to take away, rob of
+譲る|ゆずる|v5|to hand over, let someone have
+改める|あらためる|v1|to change for the better, put right
+果たす|はたす|v5|to carry out (a duty), fulfil
+及ぼす|およぼす|v5|to have (an effect) on
+及ぶ|およぶ|v5|to reach, stretch to
+異なる|ことなる|v5|to differ
+偏る|かたよる|v5|to be one-sided, lean too far one way
+劣る|おとる|v5|to be not as good as
+優れる|すぐれる|v1|to be excellent, better than others
+広まる|ひろまる|v5|to become widespread
+# Near-synonyms: adverbs|にた ふくし|nita fukushi
+次第に|しだいに|adv|bit by bit, over time
+直ちに|ただちに|adv|at once (formal)
+すでに|すでに|adv|already (formal)
+いずれ|いずれ|adv|sooner or later, one day
+思わず|おもわず|adv|before I knew it, without meaning to
+わざわざ|わざわざ|adv|going out of your way to
+あえて|あえて|adv|daring to, choosing to all the same
+やや|やや|adv|slightly
+極めて|きわめて|adv|exceedingly (formal)
+一層|いっそう|adv|more than ever
+ごく|ごく|adv|only a tiny (number), very
+たちまち|たちまち|adv|in no time at all
+至急|しきゅう|adv|urgently, as soon as you can
+ひとまず|ひとまず|adv|for a start, for the moment
+# Linking formal text|せつぞく|setsuzoku
+したがって|したがって|conj|therefore, so (formal)
+すなわち|すなわち|conj|namely, that is
+ただし|ただし|conj|but, on one condition
+なお|なお|conj|please also note
+さらに|さらに|adv|even more, furthermore
+しかも|しかも|conj|what's more
+あるいは|あるいは|conj|alternatively; perhaps
+および|および|conj|and, as well as (formal)
+一方|いっぽう|conj|on the other hand, meanwhile
+ところが|ところが|conj|but unexpectedly
+なぜなら|なぜなら|conj|the reason is
+もっとも|もっとも|conj|mind you, though
+ちなみに|ちなみに|conj|incidentally
+その上|そのうえ|conj|on top of that
+そのため|そのため|conj|for that reason
+# Character|じんぶつ|jinbutsu
+真剣|しんけん|adj-na|dead serious, really meaning it
+誠実|せいじつ|adj-na|sincere
+謙虚|けんきょ|adj-na|modest, humble
+活発|かっぱつ|adj-na|active, vigorous
+臆病|おくびょう|adj-na|timid, cowardly
+平気|へいき|adj-na|not bothered at all
+慌ただしい|あわただしい|adj-i|hurried, hectic
+そそっかしい|そそっかしい|adj-i|scatterbrained
+厚かましい|あつかましい|adj-i|cheeky, asking too much
+几帳面|きちょうめん|adj-na|very careful and organised
+無口|むくち|adj-na|quiet, not a big talker
+頑固|がんこ|adj-na|stubborn
+強気|つよき|adj-na|bold, bullish
+弱気|よわき|adj-na|lacking confidence, faint-hearted
+礼儀正しい|れいぎただしい|adj-i|well-mannered
+気の毒|きのどく|adj-na|poor thing, to be pitied
+# Judging things|ようす|yousu
+重大|じゅうだい|adj-na|very serious, with big consequences
+深刻|しんこく|adj-na|severe, worrying
+重要|じゅうよう|adj-na|significant, key
+貴重|きちょう|adj-na|valuable, scarce
+莫大|ばくだい|adj-na|enormous (a sum of money)
+膨大|ぼうだい|adj-na|huge, a vast amount of
+豪華|ごうか|adj-na|luxurious
+明確|めいかく|adj-na|clear-cut
+順調|じゅんちょう|adj-na|going well, on track
+微妙|びみょう|adj-na|subtle; iffy
+余計|よけい|adj-na|unnecessary, uncalled for
+手軽|てがる|adj-na|easy and quick
+急激|きゅうげき|adj-na|abrupt, drastic
+怪しい|あやしい|adj-i|suspicious
+険しい|けわしい|adj-i|steep; stern
+勇ましい|いさましい|adj-i|brave
+騒々しい|そうぞうしい|adj-i|noisy and chaotic
+やむを得ない|やむをえない|exp|unavoidable
+# Mind and heart|しんり|shinri
+意図|いと|vs|what someone meant to do, intention
+理想|りそう|n|an ideal
+確信|かくしん|vs|being convinced
+覚悟|かくご|vs|being ready for the worst
+油断|ゆだん|vs|letting your guard down
+同情|どうじょう|vs|sympathy
+嫉妬|しっと|vs|jealousy
+苦労|くろう|vs|hardship, toil
+疲労|ひろう|vs|fatigue
+好奇心|こうきしん|n|curiosity
+感激|かんげき|vs|being really touched
+不満|ふまん|adj-na|dissatisfied
+警戒|けいかい|vs|being on your guard
+絶望|ぜつぼう|vs|despair
+本音|ほんね|n|what you really think
+建前|たてまえ|n|what you say in public to be polite
+思いやり|おもいやり|n|thoughtfulness, caring about others
+反省|はんせい|vs|thinking about what you did wrong
+誇り|ほこり|n|pride
+# Arts and heritage|ぶんか|bunka
+芸術|げいじゅつ|n|art, the arts
+作品|さくひん|n|work of art
+作者|さくしゃ|n|author, creator
+伝統|でんとう|n|tradition
+行事|ぎょうじ|n|annual event
+演奏|えんそう|vs|musical performance
+演技|えんぎ|vs|acting
+舞台|ぶたい|n|stage
+俳優|はいゆう|n|actor
+観客|かんきゃく|n|audience, spectators
+彫刻|ちょうこく|vs|sculpture, carving
+陶器|とうき|n|pottery
+書道|しょどう|n|calligraphy
+宗教|しゅうきょう|n|religion
+仏教|ぶっきょう|n|Buddhism
+遺跡|いせき|n|ancient ruins
+近代|きんだい|n|the modern age
+城|しろ|n|castle
+# Traffic and transport|こうつう|koutsuu
+混雑|こんざつ|vs|congestion, crowding
+運賃|うんちん|n|fare
+運休|うんきゅう|vs|service cancelled (trains, buses)
+遅延|ちえん|vs|delay (of trains)
+通過|つうか|vs|going through without stopping
+停車|ていしゃ|vs|stopping (trains, cars)
+路線|ろせん|n|route, line
+高速道路|こうそくどうろ|n|motorway
+衝突|しょうとつ|vs|collision
+追突|ついとつ|vs|rear-end collision
+合流|ごうりゅう|vs|joining up, merging
+車両|しゃりょう|n|vehicle, railway carriage
+標識|ひょうしき|n|road sign
+停留所|ていりゅうじょ|n|bus stop
+航空|こうくう|n|aviation
+制限|せいげん|vs|restriction
+横断|おうだん|vs|crossing (a road, a continent)
+# Verbs of change|へんかの どうし|henka no doushi
+衰える|おとろえる|v1|to decline, grow frail
+栄える|さかえる|v1|to prosper, flourish
+滅びる|ほろびる|v1|to perish, die out
+傾く|かたむく|v5|to lean, tilt
+薄れる|うすれる|v1|to fade
+膨らむ|ふくらむ|v5|to swell, expand
+錆びる|さびる|v1|to rust
+湿る|しめる|v5|to get damp
+濁る|にごる|v5|to become cloudy (of liquids)
+溢れる|あふれる|v1|to overflow
+尽きる|つきる|v1|to run out, be exhausted
+途切れる|とぎれる|v1|to break off, cut out
+乱れる|みだれる|v1|to get messy, be disrupted
+整う|ととのう|v5|to be all set, be neat
+整える|ととのえる|v1|to get ready, tidy up
+深まる|ふかまる|v5|to deepen (by itself)
+弱まる|よわまる|v5|to get weaker, die down
+早める|はやめる|v1|to bring forward, hasten
+# Verbs for hands and tools|てを つかう|te o tsukau
+掴む|つかむ|v5|to seize, grab hold of
+撫でる|なでる|v1|to stroke
+叩く|たたく|v5|to hit, tap
+殴る|なぐる|v5|to punch
+突く|つく|v5|to poke, thrust
+刺す|さす|v5|to stab, sting
+剥がす|はがす|v5|to peel off
+裂く|さく|v5|to tear apart
+絞る|しぼる|v5|to wring, squeeze; narrow down
+削る|けずる|v5|to shave down, cut back
+掘る|ほる|v5|to dig
+埋める|うめる|v1|to bury, fill in
+縛る|しばる|v5|to tie up
+畳む|たたむ|v5|to fold up
+担ぐ|かつぐ|v5|to carry on your shoulder
+塞ぐ|ふさぐ|v5|to block, plug
+覆う|おおう|v5|to cover over
+# People dealing with people|たいじん|taijin
+責める|せめる|v1|to blame
+騙す|だます|v5|to deceive
+脅す|おどす|v5|to threaten
+逆らう|さからう|v5|to go against, disobey
+従う|したがう|v5|to obey, comply with
+率いる|ひきいる|v1|to lead (a team, an army)
+導く|みちびく|v5|to guide, lead towards
+招く|まねく|v5|to invite; bring about
+敬う|うやまう|v5|to look up to, respect
+見下す|みくだす|v5|to look down on (a person)
+甘やかす|あまやかす|v5|to spoil, pamper
+尽くす|つくす|v5|to do everything you can for
+訪れる|おとずれる|v1|to pay a visit; arrive (of a season)
+承る|うけたまわる|v5|to take (an order), be told (humble)
+# Work and contracts|けいやく|keiyaku
+締め切る|しめきる|v5|to close (applications)
+雇う|やとう|v5|to hire
+雇用|こよう|vs|employment
+解雇|かいこ|vs|dismissal, being fired
+求人|きゅうじん|n|job offer, vacancy
+就任|しゅうにん|vs|taking up a post
+辞任|じにん|vs|stepping down from a post
+後任|こうにん|n|the person taking over a job
+兼ねる|かねる|v1|to double as, do two jobs at once
+委託|いたく|vs|outsourcing, handing over a job
+提携|ていけい|vs|partnership between companies
+合併|がっぺい|vs|merger
+独占|どくせん|vs|monopoly, keeping it all to yourself
+創立|そうりつ|vs|founding (a school, a company)
+保証|ほしょう|vs|guarantee
+補償|ほしょう|vs|compensation
+解約|かいやく|vs|cancelling a contract
+拡大|かくだい|vs|expanding, making bigger
+縮小|しゅくしょう|vs|cutting back, making smaller
+達成|たっせい|vs|achieving a goal
+# Sound and feeling words|ぎたいご|gitaigo
+ひっそり|ひっそり|adv|quiet and deserted
+じめじめ|じめじめ|adv|damp and gloomy
+ごちゃごちゃ|ごちゃごちゃ|adv|in a jumble
+ぞっと|ぞっと|adv|with a shiver of fear
+くよくよ|くよくよ|adv|worrying over small things
+めきめき|めきめき|adv|(improving) really fast
+きっぱり|きっぱり|adv|flatly, once and for all
+ぐったり|ぐったり|adv|limp with exhaustion
+ぶつぶつ|ぶつぶつ|adv|muttering
+そわそわ|そわそわ|adv|restlessly
+さっさと|さっさと|adv|briskly, without dawdling
+しみじみ|しみじみ|adv|with deep feeling
+ちらっと|ちらっと|adv|just a quick glimpse
+ずらり|ずらり|adv|in a long line
+ゆったり|ゆったり|adv|roomy and relaxed
+# Set phrases with 気 and the body|かんようく|kan'youku
+気が済む|きがすむ|exp|to feel satisfied at last
+気を配る|きをくばる|exp|to look out for others
+気が利く|きがきく|exp|to be thoughtful, quick to help
+口が軽い|くちがかるい|exp|unable to keep a secret
+頭に来る|あたまにくる|exp|to get really angry
+耳を傾ける|みみをかたむける|exp|to listen attentively
+目を通す|めをとおす|exp|to look over (a document)
+役に立つ|やくにたつ|exp|to be useful
+仕方がない|しかたがない|exp|it can't be helped
+手が足りない|てがたりない|exp|to be short-handed
+目がない|めがない|exp|to have a weakness for
+手間がかかる|てまがかかる|exp|to take time and trouble
+肩を落とす|かたをおとす|exp|to look really disappointed
+頭が下がる|あたまがさがる|exp|to take your hat off to
+息が合う|いきがあう|exp|to work perfectly together
+心当たり|こころあたり|n|some idea, a clue
+# Adverbs of attitude|きもちの ふくし|kimochi no fukushi
+さすが|さすが|adv|living up to its name, as you'd expect
+なんとか|なんとか|adv|somehow, one way or another
+果たして|はたして|adv|I wonder if… ; sure enough
+要は|ようは|adv|the point is
+仮に|かりに|adv|let's say, supposing
+たとえ|たとえ|adv|even if (with ても)
+まるで|まるで|adv|as though; utterly (not)
+どうにか|どうにか|adv|only just managing
+一段と|いちだんと|adv|even more than before
+しばしば|しばしば|adv|frequently (formal)
+じきに|じきに|adv|before long
+当分|とうぶん|adv|for the time being
+絶えず|たえず|adv|non-stop, the whole time
+一気に|いっきに|adv|in one go
+# Shape, position and amount|かたちと いち|katachi to ichi
+内側|うちがわ|n|the inner side
+外側|そとがわ|n|the outer side
+裏側|うらがわ|n|the reverse side
+付近|ふきん|n|near, round about
+周辺|しゅうへん|n|surrounding area, outskirts
+頂上|ちょうじょう|n|summit
+垂直|すいちょく|adj-na|vertical
+水平|すいへい|adj-na|horizontal
+体積|たいせき|n|volume (of a solid)
+直径|ちょっけい|n|diameter
+角度|かくど|n|angle
+余り|あまり|n|remainder
+不足|ふそく|vs|shortage, not enough
+余裕|よゆう|n|time, money or space to spare
+大半|たいはん|n|more than half, most

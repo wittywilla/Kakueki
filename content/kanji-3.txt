@@ -1,0 +1,239 @@
+# N3
+政|セイ,ショウ|まつりごと|government|9
+治|ジ,チ|おさ,なお|govern, cure|8
+議|ギ||discussion, debate|20
+民|ミン|たみ|the people|5
+連|レン|つ,つら|link, take along|10
+対|タイ,ツイ||against, versus|7
+合|ゴウ,ガッ|あ|fit, join|6
+内|ナイ,ダイ|うち|within|4
+定|テイ,ジョウ|さだ|fix, decide on|8
+選|セン|えら|choose|15
+米|ベイ,マイ|こめ|rice, America|6
+実|ジツ|み,みの|reality, fruit|8
+決|ケツ|き|decide|7
+表|ヒョウ|おもて,あらわ|surface, chart|8
+戦|セン|たたか,いくさ|war, fight|13
+最|サイ|もっと|most|12
+現|ゲン|あらわ|present, appear|11
+調|チョウ|しら,ととの|investigate, tone|15
+当|トウ|あ|hit, appropriate|6
+首|シュ|くび|neck, chief|9
+法|ホウ||law, method|8
+要|ヨウ|かなめ,い|need, essential|9
+務|ム|つと|duty, serve|11
+期|キ||period, term|12
+和|ワ|やわ,なご|harmony, Japanese style|8
+機|キ|はた|machine, occasion|16
+平|ヘイ,ビョウ|たい,ひら|flat, even|5
+加|カ|くわ|add|5
+受|ジュ|う|receive|8
+続|ゾク|つづ|continue|13
+進|シン|すす|advance|11
+記|キ|しる|write down|10
+初|ショ|はじ,はつ|first time|7
+指|シ|ゆび,さ|finger, point|9
+支|シ|ささ|support, branch|4
+産|サン|う|give birth, produce|11
+活|カツ||lively, active|9
+原|ゲン|はら|original, plain|10
+共|キョウ|とも|together|6
+得|トク|え,う|gain|11
+解|カイ|と|untie, solve|13
+交|コウ|まじ,か|mix, exchange|6
+資|シ||resources, funds|13
+予|ヨ||in advance|4
+向|コウ|む|face towards|6
+際|サイ|きわ|occasion, edge|14
+勝|ショウ|か,まさ|win|12
+反|ハン|そ|against, anti-|4
+判|ハン,バン||judge, stamp|7
+参|サン|まい|take part, go (humble)|8
+組|ソ|く,くみ|group, assemble|11
+在|ザイ|あ|be there, exist|6
+件|ケン||matter, case|6
+側|ソク|がわ|side|11
+任|ニン|まか|entrust|6
+引|イン|ひ|pull|4
+求|キュウ|もと|seek, request|7
+所|ショ|ところ|place, spot|8
+次|ジ,シ|つぎ,つ|next|6
+昨|サク||last, previous (day, year)|9
+論|ロン||argument, theory|15
+官|カン||government official|8
+投|トウ|な|throw|7
+示|ジ,シ|しめ|show, indicate|5
+打|ダ|う|strike|5
+直|チョク,ジキ|なお,ただ|straight, mend|8
+式|シキ||ceremony, style|6
+確|カク|たし|certain|15
+容|ヨウ||contents, appearance|10
+必|ヒツ|かなら|without fail|5
+演|エン||perform|14
+歳|サイ,セイ||years old|13
+争|ソウ|あらそ|quarrel, compete|6
+談|ダン||discuss|15
+位|イ|くらい|rank, position|7
+置|チ|お|put, place|13
+流|リュウ,ル|なが|flow|10
+疑|ギ|うたが|doubt, suspect|14
+過|カ|す,あやま|pass, exceed|12
+局|キョク||bureau, office|7
+放|ホウ|はな|release|8
+常|ジョウ|つね|usual, always|11
+状|ジョウ||condition, letter|7
+球|キュウ|たま|ball, sphere|11
+供|キョウ,ク|そな,とも|offer, go with|8
+役|ヤク,エキ||role, service|7
+構|コウ|かま|build, set up|14
+割|カツ|わ,わり,さ|divide, proportion|12
+身|シン|み|body, oneself|7
+付|フ|つ|attach|5
+由|ユ,ユウ|よし|reason, cause|5
+難|ナン|むずか,かた|difficult|18
+優|ユウ|やさ,すぐ|gentle, superior|17
+夫|フ,フウ|おっと|husband|4
+収|シュウ|おさ|take in, collect|4
+断|ダン|ことわ,た|cut off, refuse|11
+石|セキ,シャク|いし|stone|5
+違|イ|ちが|differ|13
+消|ショウ|き,け|put out, disappear|10
+神|シン,ジン|かみ|god, spirit|9
+規|キ||standard, rule|11
+術|ジュツ||technique, skill|11
+備|ビ|そな|prepare, equip|12
+宅|タク||residence|6
+害|ガイ||harm|10
+配|ハイ|くば|distribute|10
+警|ケイ||warn, guard|19
+育|イク|そだ,はぐく|bring up|8
+席|セキ||seat|10
+訪|ホウ|たず,おとず|visit|11
+想|ソウ||idea, imagine|13
+念|ネン||wish, thought|8
+労|ロウ||labour|7
+例|レイ|たと|example|8
+然|ゼン,ネン||like that, as it is|12
+限|ゲン|かぎ|limit|9
+追|ツイ|お|chase|9
+商|ショウ|あきな|commerce|11
+葉|ヨウ|は|leaf|12
+伝|デン|つた|transmit|6
+形|ケイ,ギョウ|かたち,かた|shape|7
+景|ケイ||view, scene|12
+落|ラク|お|fall, drop|12
+退|タイ|しりぞ|retreat, withdraw|9
+負|フ|ま,お|lose, bear|9
+渡|ト|わた|cross over, hand over|12
+差|サ|さ|difference|10
+末|マツ|すえ|end, tip|5
+守|シュ,ス|まも,もり|protect|6
+若|ジャク|わか,も|young|8
+種|シュ|たね|kind, seed|14
+美|ビ|うつく|beauty|9
+命|メイ,ミョウ|いのち|life, command|8
+福|フク||good fortune|13
+望|ボウ,モウ|のぞ|hope, desire|11
+非|ヒ||un-, wrong|8
+観|カン||observe, outlook|18
+察|サツ||guess, sense|14
+段|ダン||step, grade|9
+横|オウ|よこ|sideways|15
+深|シン|ふか|deep|11
+申|シン|もう|say (humble)|5
+様|ヨウ|さま|manner, Mr or Ms|14
+財|ザイ,サイ||wealth|10
+港|コウ|みなと|harbour|12
+識|シキ||know, discern|19
+呼|コ|よ|call, breathe out|8
+達|タツ||reach, attain|12
+良|リョウ|よ|good|7
+候|コウ|そうろう|season, weather|10
+程|テイ|ほど|how much, extent|12
+満|マン|み|full|12
+値|チ|ね,あたい|price, value|10
+突|トツ|つ|thrust, sudden|8
+光|コウ|ひか,ひかり|light, shine|6
+路|ロ|じ|road, route|13
+科|カ||branch of study|9
+積|セキ|つ|pile up|16
+他|タ|ほか|other|5
+処|ショ||deal with, handle|5
+客|キャク,カク||guest, customer|9
+否|ヒ|いな|no, deny|7
+師|シ||master, teacher|10
+登|トウ,ト|のぼ|climb|12
+易|エキ,イ|やさ|easy, divination|8
+速|ソク|はや,すみ|fast|10
+存|ソン,ゾン||exist, be aware|6
+飛|ヒ|と|fly|9
+殺|サツ|ころ|kill|10
+単|タン||single, simple|9
+座|ザ|すわ|sit, seat|10
+除|ジョ,ジ|のぞ|remove, exclude|10
+完|カン||complete|7
+降|コウ|お,ふ|descend, fall (rain)|10
+責|セキ|せ|blame|11
+捕|ホ|つか,と|catch|10
+危|キ|あぶ,あや|danger|6
+苦|ク|くる,にが|suffer, bitter|8
+迎|ゲイ|むか|welcome|7
+園|エン|その|garden|13
+具|グ||tool|8
+辞|ジ|や|word, resign|13
+因|イン|よ|cause|6
+愛|アイ||love|13
+富|フ|と,とみ|wealth, abundant|12
+彼|ヒ|かれ,かの|he, that|8
+未|ミ||not yet|5
+舞|ブ|ま,まい|dance|15
+冷|レイ|つめ,ひ,さ|cold, cool|7
+適|テキ||suitable|14
+婦|フ||woman, wife|11
+寄|キ|よ|come closer, drop by|11
+類|ルイ|たぐ|sort, kind|18
+余|ヨ|あま|left over, extra|7
+王|オウ||king|4
+返|ヘン|かえ|return (something)|7
+妻|サイ|つま|wife|8
+背|ハイ|せ,そむ|back, height|9
+熱|ネツ|あつ|heat, fever|15
+宿|シュク|やど|inn, lodge|11
+険|ケン|けわ|steep, perilous|11
+覚|カク|おぼ,さ|memorise, wake|12
+船|セン|ふね,ふな|ship|11
+途|ト||way, route|10
+許|キョ|ゆる|permit|11
+抜|バツ|ぬ|pull out|7
+留|リュウ,ル|と|stay, detain|10
+罪|ザイ|つみ|guilt, crime|13
+努|ド|つと|try hard|7
+精|セイ,ショウ||spirit, refined|14
+散|サン|ち|scatter|12
+静|セイ,ジョウ|しず|quiet|14
+婚|コン||marriage|11
+喜|キ|よろこ|be delighted|12
+浮|フ|う|float|10
+絶|ゼツ|た|cut off, die out|12
+幸|コウ|しあわ,さいわ,さち|happiness|8
+押|オウ|お|push|8
+倒|トウ|たお|topple|10
+等|トウ|ひと|equal, and so on|12
+老|ロウ|お,ふ|old age|6
+曲|キョク|ま|bend, melody|6
+払|フツ|はら|pay, sweep away|5
+庭|テイ|にわ|garden, yard|10
+勤|キン,ゴン|つと|work for, be employed|12
+遅|チ|おく,おそ|late, slow|12
+居|キョ|い|be there, live|8
+雑|ザツ,ゾウ||miscellaneous|14
+招|ショウ|まね|invite|8
+困|コン|こま|be in trouble|7
+欠|ケツ|か|lack|4
+更|コウ|さら,ふ|renew, further|7
+刻|コク|きざ|carve, moment|8
+賛|サン||praise, approve|15
+抱|ホウ|だ,いだ,かか|embrace, hold|8
+犯|ハン|おか|commit a crime|5
+恐|キョウ|おそ|fear|10
+息|ソク|いき|breath, son|10

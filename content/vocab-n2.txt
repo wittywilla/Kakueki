@@ -1,0 +1,66 @@
+# Business|ビジネス|bijinesu
+契約|けいやく|vs|contract
+取引|とりひき|vs|transaction, dealings
+需要|じゅよう|n|demand
+供給|きょうきゅう|vs|supply
+利益|りえき|n|profit
+損害|そんがい|n|damage, loss
+費用|ひよう|n|cost
+予算|よさん|n|budget
+削減|さくげん|vs|reduction, cut
+企業|きぎょう|n|corporation
+経営|けいえい|vs|management
+採用|さいよう|vs|adoption; hiring
+交渉|こうしょう|vs|negotiation
+催促|さいそく|vs|chasing someone up
+検討|けんとう|vs|thinking it over, considering
+把握|はあく|vs|getting a clear picture of
+# Society|しゃかい|shakai
+傾向|けいこう|n|tendency
+課題|かだい|n|issue, assignment
+対策|たいさく|n|steps to deal with a problem
+制度|せいど|n|system
+義務|ぎむ|n|duty
+権利|けんり|n|right
+格差|かくさ|n|gap (in wealth, education)
+普及|ふきゅう|vs|becoming common, catching on
+環境|かんきょう|n|environment
+資源|しげん|n|resources
+高齢化|こうれいか|vs|ageing (of a population)
+反映|はんえい|vs|reflection (in results)
+維持|いじ|vs|keeping something going, maintenance
+改善|かいぜん|vs|improvement
+促す|うながす|v5|to urge, encourage
+占める|しめる|v1|to make up, take up (a share)
+# Nuance|ニュアンス|nyuansu
+曖昧|あいまい|adj-na|vague
+慎重|しんちょう|adj-na|cautious
+柔軟|じゅうなん|adj-na|flexible
+適切|てきせつ|adj-na|appropriate
+妥当|だとう|adj-na|reasonable, fair
+大げさ|おおげさ|adj-na|exaggerated
+率直|そっちょく|adj-na|frank
+鋭い|するどい|adj-i|sharp
+鈍い|にぶい|adj-i|dull
+乏しい|とぼしい|adj-i|short of, lacking
+著しい|いちじるしい|adj-i|striking, dramatic (change)
+思い切って|おもいきって|adv|taking the plunge and doing it
+あいにく|あいにく|adv|unfortunately
+いわゆる|いわゆる|adv|so-called
+かえって|かえって|adv|on the contrary
+とりあえず|とりあえず|adv|for now
+一応|いちおう|adv|just in case, more or less
+いっせいに|いっせいに|adv|all at once
+# Actions|どうさ|dousa
+補う|おぎなう|v5|to make up for, fill in
+避ける|さける|v1|to avoid
+抱える|かかえる|v1|to carry in your arms; have (problems)
+控える|ひかえる|v1|to hold back from, go easy on
+応じる|おうじる|v1|to respond to, agree to
+達する|たっする|vs|to reach (a level)
+省く|はぶく|v5|to leave out
+怠る|おこたる|v5|to neglect
+妨げる|さまたげる|v1|to get in the way of
+備える|そなえる|v1|to prepare for
+見逃す|みのがす|v5|to overlook
+引き受ける|ひきうける|v1|to take on

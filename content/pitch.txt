@@ -1,0 +1,30 @@
+# word|kana|accent (0 flat, n = drop after nth beat)|meaning
+箸|はし|1|chopsticks
+橋|はし|2|bridge
+端|はし|0|edge
+雨|あめ|1|rain
+飴|あめ|0|sweet, candy
+鮭|さけ|1|salmon
+酒|さけ|0|alcohol
+牡蠣|かき|1|oyster
+柿|かき|0|persimmon
+神|かみ|1|god
+紙|かみ|2|paper
+花|はな|2|flower
+鼻|はな|0|nose
+白|しろ|1|white
+城|しろ|0|castle
+切る|きる|1|to cut
+着る|きる|0|to wear
+帰る|かえる|1|to go home
+変える|かえる|0|to change
+飼う|かう|1|to keep (a pet)
+買う|かう|0|to buy
+朝|あさ|1|morning
+麻|あさ|2|hemp, linen
+今|いま|1|now
+居間|いま|2|living room
+熱い|あつい|2|hot
+厚い|あつい|0|thick
+位置|いち|1|position
+一|いち|2|one

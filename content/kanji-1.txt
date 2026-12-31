@@ -1,0 +1,310 @@
+# N1
+憲|ケン||constitution|16
+訴|ソ|うった|sue, appeal to|12
+訟|ショウ||lawsuit|11
+裁|サイ|さば,た|judge, pass judgement|12
+罰|バツ,バチ||punishment|14
+刑|ケイ||penalty|6
+拘|コウ||detain, stick to|8
+逮|タイ||apprehend|11
+囚|シュウ||prisoner|5
+獄|ゴク||prison|14
+賊|ゾク||bandit|13
+賄|ワイ|まかな|bribe, cover costs|13
+弁|ベン||speech, valve|5
+廷|テイ||law court|7
+閣|カク||cabinet, tower|14
+僚|リョウ||official, colleague|14
+衆|シュウ,シュ||the masses|12
+閥|バツ||clique|14
+盟|メイ||alliance|13
+征|セイ||conquer|8
+衛|エイ||defend|16
+侵|シン|おか|invade|9
+撃|ゲキ|う|strike, attack|15
+襲|シュウ|おそ|raid, inherit|22
+弾|ダン|ひ,はず,たま|bullet, bounce|12
+砲|ホウ||cannon|10
+核|カク||nucleus|10
+剣|ケン|つるぎ|sword|10
+刃|ジン|は|blade|3
+銃|ジュウ||gun|14
+陣|ジン||battle formation|10
+併|ヘイ|あわ|merge|8
+融|ユウ||melt, fuse|16
+債|サイ||debt|13
+株|シュ|かぶ|stock, tree stump|10
+騰|トウ||soar in price|20
+穏|オン|おだ|calm|16
+懸|ケン,ケ|か|hang, stake|20
+頑|ガン||stubborn|13
+頻|ヒン||frequent|17
+繁|ハン||thrive, profuse|16
+殖|ショク|ふ|multiply, breed|12
+納|ノウ,ナッ,トウ|おさ|pay in, store|10
+徴|チョウ||levy, sign|14
+懲|チョウ|こ|chastise|18
+微|ビ||minute, faint|13
+徹|テツ||see through to the end|15
+徐|ジョ||gradual|10
+循|ジュン||circulate|12
+彩|サイ|いろど|colouring|11
+彰|ショウ||honour in public|14
+彫|チョウ|ほ|carve|11
+邪|ジャ||wicked|8
+郷|キョウ,ゴウ||native place|11
+隆|リュウ||prosper, swell|11
+隔|カク|へだ|set apart|13
+障|ショウ|さわ|hinder|14
+陥|カン|おちい,おとしい|fall into, trap|10
+陳|チン||state, lay out|11
+陰|イン|かげ|shade, hidden side|11
+随|ズイ||follow along|12
+墜|ツイ||crash, fall from the sky|15
+惰|ダ||lazy|12
+怠|タイ|おこた,なま|neglect|9
+慨|ガイ||lament|13
+憤|フン|いきどお|indignation|15
+憂|ユウ|うれ|worry, gloom|15
+愁|シュウ|うれ|quiet sadness|13
+慰|イ|なぐさ|console|15
+恨|コン|うら|grudge|9
+慈|ジ|いつく|mercy|13
+惨|サン,ザン|みじ|wretched|11
+辱|ジョク|はずかし|humiliate|10
+屈|クツ||bend, yield|8
+魂|コン|たましい|soul|14
+魅|ミ||charm|15
+醜|シュウ|みにく|ugly|17
+愚|グ|おろ|foolish|13
+敏|ビン||quick-witted|10
+緩|カン|ゆる|slack, loosen|15
+緻|チ||fine-textured|16
+繊|セン||fine fibre|17
+維|イ||tie, hold together|14
+紛|フン|まぎ|get mixed up|10
+糾|キュウ||call to account, tangle|9
+紋|モン||family crest|10
+縁|エン|ふち|bond, fate; edge|15
+縛|バク|しば|bind|16
+縮|シュク|ちぢ|shrink|17
+締|テイ|し|tighten|15
+継|ケイ|つ|succeed to|13
+絞|コウ|しぼ,し|wring, strangle|12
+累|ルイ||accumulate|11
+索|サク||search, rope|10
+架|カ|か|build across|9
+栽|サイ||grow plants|10
+培|バイ|つちか|nurture|11
+壊|カイ|こわ|break, demolish|16
+塊|カイ|かたまり|lump|13
+堅|ケン|かた|firm, solid|12
+墨|ボク|すみ|ink|14
+墓|ボ|はか|grave|13
+葬|ソウ|ほうむ|bury the dead|12
+喪|ソウ|も|mourning|12
+弔|チョウ|とむら|condolence|4
+哀|アイ|あわ|pity, pathos|9
+忌|キ|い|shun, taboo|7
+悼|トウ|いた|grieve for|11
+遺|イ,ユイ||leave behind, bequeath|15
+遭|ソウ|あ|run into (trouble)|14
+遮|シャ|さえぎ|block, cut off|14
+遷|セン||relocate, shift|15
+遵|ジュン||comply with|15
+還|カン||return, restore|16
+逸|イツ||stray, let slip|11
+逝|セイ|ゆ,い|pass away|10
+迅|ジン||swift|6
+迫|ハク|せま|press close|8
+透|トウ|す|transparent|10
+逐|チク||drive out, one by one|10
+妨|ボウ|さまた|disturb|7
+妄|モウ,ボウ||delusion|6
+妙|ミョウ||odd, exquisite|7
+媒|バイ||go-between, medium|12
+妬|ト|ねた|jealous|8
+嫁|カ|よめ,とつ|bride|13
+孤|コ||alone, orphan|9
+寛|カン||lenient|13
+寡|カ||few, widowed|14
+審|シン||examine carefully|15
+宣|セン||proclaim|9
+宜|ギ||proper, fitting|8
+宴|エン||banquet|10
+尽|ジン|つ|use up, exhaust|6
+尾|ビ|お|tail|7
+履|リ|は|footwear, carry out|15
+岐|キ||fork in the road|7
+崇|スウ||revere|11
+崩|ホウ|くず|crumble|11
+巧|コウ|たく|ingenious|5
+巡|ジュン|めぐ|go around|6
+帝|テイ||emperor|9
+幻|ゲン|まぼろし|illusion|4
+幽|ユウ||ghostly, secluded|9
+廃|ハイ|すた|abolish, fall out of use|12
+廉|レン||incorrupt, cheap|13
+弊|ヘイ||harm, our (humble)|15
+忍|ニン|しの|endure, conceal|7
+忠|チュウ||loyalty|8
+恵|ケイ,エ|めぐ|blessing|10
+恒|コウ||always, constant|9
+悟|ゴ|さと|realise, become enlightened|10
+悠|ユウ||leisurely, eternal|11
+惑|ワク|まど|bewilder|12
+惜|セキ|お|precious, sorry to lose|11
+慎|シン|つつし|prudent|13
+慕|ボ|した|yearn for|14
+憶|オク||remember|16
+憧|ショウ|あこが|admire, long for|15
+懐|カイ|ふところ,なつ|bosom, nostalgia|16
+戒|カイ|いまし|admonish|7
+扶|フ||support dependants|7
+抑|ヨク|おさ|suppress|7
+抗|コウ||resist|7
+披|ヒ||open out, reveal|8
+拒|キョ|こば|refuse|8
+拓|タク||open up land|8
+拙|セツ|つたな|clumsy|8
+括|カツ||bundle together|9
+挑|チョウ|いど|challenge|9
+挫|ザ||sprain, be thwarted|10
+振|シン|ふ|shake, swing|10
+控|コウ|ひか|hold back|11
+掲|ケイ|かか|put up, display|11
+掌|ショウ||palm of the hand|12
+握|アク|にぎ|grip|12
+援|エン||assist|12
+揚|ヨウ|あ|hoist, deep-fry|12
+摂|セツ||take in|13
+携|ケイ|たずさ|carry, take part|13
+擁|ヨウ||embrace, protect|16
+擦|サツ|す|rub, chafe|17
+摩|マ||friction|15
+撲|ボク||beat down|15
+操|ソウ|あやつ,みさお|handle, manipulate|16
+敢|カン||daring|12
+斬|ザン|き|cut down (with a sword)|11
+旨|シ|むね|gist, main point|6
+旬|ジュン,シュン||ten days, in season|6
+暁|ギョウ|あかつき|daybreak|12
+暫|ザン||for a while|15
+曖|アイ||unclear|17
+昧|マイ||dim, ignorant|9
+朽|キュウ|く|rot away|6
+朴|ボク||plain, simple|6
+棄|キ||discard, abandon|13
+模|モ,ボ||imitate, pattern|14
+欺|ギ|あざむ|deceive|12
+殊|シュ|こと|particular|10
+殴|オウ|なぐ|punch|8
+殻|カク|から|shell, husk|11
+没|ボツ||sink, die|7
+沿|エン|そ|run alongside|8
+泰|タイ||peaceful, composed|10
+洞|ドウ|ほら|cave|9
+浄|ジョウ||cleanse|9
+浸|シン|ひた|soak|10
+淡|タン|あわ|pale, light|11
+渋|ジュウ|しぶ|astringent, reluctant|11
+渉|ショウ||wade, have to do with|11
+渇|カツ|かわ|thirst|11
+滅|メツ|ほろ|perish|13
+漂|ヒョウ|ただよ|drift|14
+漠|バク||vague, desert|13
+潔|ケツ|いさぎよ|pure, upright|15
+潜|セン|ひそ,もぐ|lurk, dive|15
+潤|ジュン|うるお,うる|moisten, enrich|15
+濁|ダク|にご|muddy|16
+烈|レツ||fierce|10
+焦|ショウ|こ,あせ|scorch, be impatient|12
+煩|ハン,ボン|わずら|troublesome|13
+猛|モウ||ferocious|11
+猶|ユウ||delay, hold off|12
+獲|カク|え|catch (game)|16
+甚|ジン|はなは|extreme|9
+畏|イ|おそ|awe|9
+疎|ソ|うと|estranged, sparse|12
+疫|エキ||epidemic|9
+症|ショウ||symptom|10
+痴|チ||silly|13
+盛|セイ,ジョウ|も,さか|heap up, flourish|11
+盲|モウ||blind|8
+眺|チョウ|なが|gaze at|11
+瞬|シュン|またた|blink, instant|18
+矯|キョウ|た|straighten, reform|17
+砕|サイ|くだ|smash|9
+礎|ソ|いしずえ|foundation stone|18
+祥|ショウ||good omen|10
+禍|カ||calamity|13
+秀|シュウ|ひい|excel|7
+秩|チツ||orderly sequence|10
+稚|チ||childish, immature|13
+稼|カ|かせ|earn a living|15
+穫|カク||harvest|18
+穀|コク||grain|14
+窃|セツ||steal|9
+窮|キュウ|きわ|be stuck, hard-pressed|15
+粋|スイ|いき|chic, essence|10
+粗|ソ|あら|coarse|11
+粛|シュク||solemn, purge|11
+羅|ラ||array, thin silk|19
+翻|ホン|ひるがえ|flip over, translate|18
+耐|タイ|た|withstand|9
+聴|チョウ|き|listen intently|17
+肖|ショウ||resemble|7
+肝|カン|きも|liver, crucial|7
+脅|キョウ|おびや,おど|threaten|10
+脈|ミャク||vein, pulse|10
+腐|フ|くさ|go rotten|14
+膨|ボウ|ふく|bulge|16
+臨|リン|のぞ|face, attend|18
+致|チ|いた|do (humble), bring about|10
+華|カ,ケ|はな|splendour|10
+萎|イ|な|wither|11
+蓄|チク|たくわ|store up|13
+薦|セン|すす|recommend|16
+虐|ギャク|しいた|cruelty|9
+虚|キョ,コ||void, false|11
+衝|ショウ||collide|15
+衡|コウ||balance|16
+衰|スイ|おとろ|decline, weaken|10
+裂|レツ|さ|split, rip|12
+裕|ユウ||affluent|12
+覇|ハ||supremacy|19
+詐|サ||fraud|12
+該|ガイ||the one in question|13
+誇|コ|ほこ|pride|13
+誓|セイ|ちか|vow|14
+諦|テイ|あきら|give up, clear truth|16
+諭|ユ|さと|counsel|16
+諮|シ|はか|ask for an opinion|16
+謙|ケン||modest|17
+譲|ジョウ|ゆず|hand over, concede|20
+護|ゴ||safeguard|20
+貢|コウ,ク|みつ|tribute, contribute|10
+貫|カン|つらぬ|pierce, carry through|11
+貪|ドン|むさぼ|greedy|11
+賠|バイ||compensate|15
+践|セン||put into practice|13
+踏|トウ|ふ|step on|15
+躍|ヤク|おど|leap|21
+軌|キ||track, rut|9
+酷|コク||severe, merciless|14
+醸|ジョウ|かも|brew|20
+釈|シャク||explain, release|11
+錯|サク||jumbled, mistaken|16
+鍛|タン|きた|forge, train|17
+鑑|カン|かんが|judge by eye, model|23
+閑|カン||leisure, quiet|12
+閲|エツ||peruse, inspect|15
+阻|ソ|はば|obstruct|8
+雅|ガ||elegant|13
+露|ロ,ロウ|つゆ|dew, expose|21
+顕|ケン||manifest|18
+顧|コ|かえり|look back, care for|21
+飢|キ|う|starve|10
+飽|ホウ|あ|be sated|13
+鮮|セン|あざ|vivid, fresh|17
+黙|モク|だま|fall silent|15

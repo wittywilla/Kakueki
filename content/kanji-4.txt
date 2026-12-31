@@ -1,0 +1,112 @@
+# N4
+同|ドウ|おな|same|6
+発|ハツ,ホツ||set off, send out|9
+業|ギョウ,ゴウ|わざ|business, trade|13
+方|ホウ|かた|direction, way|4
+代|ダイ,タイ|か,よ|generation, substitute|5
+明|メイ,ミョウ|あか,あ|bright, clear|8
+通|ツウ|とお,かよ|pass through, commute|10
+理|リ||reason, logic|11
+体|タイ,テイ|からだ|body|7
+田|デン|た|rice field|5
+主|シュ,ス|おも,ぬし|main, master|5
+意|イ||mind, meaning|13
+不|フ,ブ||not, un-|4
+用|ヨウ|もち|use, errand|5
+度|ド,タク|たび|degree, occasion|9
+公|コウ|おおやけ|public|4
+野|ヤ|の|field, plain|11
+以|イ||from (that point on)|5
+世|セイ,セ|よ|world, generation|5
+正|セイ,ショウ|ただ,まさ|correct|5
+心|シン|こころ|heart, mind|4
+界|カイ||world, bounds|9
+文|ブン,モン|ふみ|writing, sentence|4
+元|ゲン,ガン|もと|origin, former|4
+重|ジュウ,チョウ|おも,かさ|heavy, pile up|9
+近|キン|ちか|near|7
+海|カイ|うみ|sea|9
+集|シュウ|あつ|gather|12
+別|ベツ|わか|separate, different|7
+物|ブツ,モツ|もの|thing, object|8
+品|ヒン|しな|goods, quality|9
+計|ケイ|はか|measure, plan|9
+死|シ|し|death|6
+特|トク||special|10
+台|ダイ,タイ||stand, platform|5
+広|コウ|ひろ|wide, spacious|5
+住|ジュウ|す|live (somewhere)|7
+有|ユウ,ウ|あ|have, there is|6
+料|リョウ||fee, materials|10
+建|ケン|た|build|9
+止|シ|と|stop|4
+切|セツ|き|cut|4
+起|キ|お|wake, rise|10
+着|チャク|き,つ|wear, arrive|12
+質|シツ,シチ||quality, substance|15
+銀|ギン||silver|14
+早|ソウ,サッ|はや|early|6
+親|シン|おや,した|parent, close to|16
+去|キョ,コ|さ|leave, past|5
+味|ミ|あじ|taste|8
+字|ジ|あざ|character, letter|6
+注|チュウ|そそ|pour, pay attention|8
+帰|キ|かえ|return home|10
+悪|アク|わる|bad|11
+室|シツ|むろ|room|9
+歩|ホ,ブ|ある,あゆ|walk|8
+風|フウ,フ|かぜ|wind, style|9
+紙|シ|かみ|paper|10
+黒|コク|くろ|black|11
+赤|セキ|あか|red|7
+青|セイ|あお|blue, green|8
+屋|オク|や|roof, shop|9
+色|ショク,シキ|いろ|colour|6
+走|ソウ|はし|run|7
+洋|ヨウ||ocean, Western style|9
+服|フク||clothes|8
+夕|セキ|ゆう|evening|3
+曜|ヨウ||day of the week|18
+肉|ニク||meat|6
+堂|ドウ||hall|11
+鳥|チョウ|とり|bird|11
+飯|ハン|めし|cooked rice, meal|12
+茶|チャ,サ||tea|9
+牛|ギュウ|うし|cow|4
+犬|ケン|いぬ|dog|4
+漢|カン||China, Han|13
+好|コウ|す,この|like, fond of|6
+低|テイ|ひく|low|7
+短|タン|みじか|short|12
+暗|アン|くら|dark|13
+暑|ショ|あつ|hot (weather)|12
+寒|カン|さむ|cold (weather)|12
+軽|ケイ|かる|light (weight)|12
+弱|ジャク|よわ|weak|10
+太|タイ,タ|ふと|thick, fat|4
+遠|エン,オン|とお|far|13
+番|バン||turn, number in order|12
+号|ゴウ||number (of a room, an issue)|5
+便|ベン,ビン|たよ|convenience, post|9
+利|リ|き|advantage, profit|7
+回|カイ|まわ|turn, times|6
+部|ブ||section, part|11
+全|ゼン|すべ,まった|whole, all|6
+都|ト,ツ|みやこ|capital, big city|11
+県|ケン||prefecture|9
+区|ク||ward, district|4
+林|リン|はやし|wood, grove|8
+森|シン|もり|forest|12
+門|モン|かど|gate|8
+頭|トウ,ズ|あたま|head|16
+顔|ガン|かお|face|18
+声|セイ|こえ|voice|7
+薬|ヤク|くすり|medicine|16
+乗|ジョウ|の|ride|9
+洗|セン|あら|wash|9
+泳|エイ|およ|swim|8
+遊|ユウ|あそ|play|12
+働|ドウ|はたら|work, labour|13
+両|リョウ||both|6
+数|スウ|かず,かぞ|number, count|13
+点|テン||point, dot|9

@@ -1,0 +1,6105 @@
+c:あ	1	KANA/Hiragana: a row
+c:い	1	KANA/Hiragana: a row
+c:う	1	KANA/Hiragana: a row
+c:え	1	KANA/Hiragana: a row
+c:お	1	KANA/Hiragana: a row
+c:か	1	KANA/Hiragana: ka row
+c:が	1	KANA/Hiragana: ga row
+c:き	1	KANA/Hiragana: ka row
+c:きゃ	1	KANA/Hiragana: kya row
+c:きゅ	1	KANA/Hiragana: kya row
+c:きょ	1	KANA/Hiragana: kya row
+c:ぎ	1	KANA/Hiragana: ga row
+c:ぎゃ	1	KANA/Hiragana: gya row
+c:ぎゅ	1	KANA/Hiragana: gya row
+c:ぎょ	1	KANA/Hiragana: gya row
+c:く	1	KANA/Hiragana: ka row
+c:ぐ	1	KANA/Hiragana: ga row
+c:け	1	KANA/Hiragana: ka row
+c:げ	1	KANA/Hiragana: ga row
+c:こ	1	KANA/Hiragana: ka row
+c:ご	1	KANA/Hiragana: ga row
+c:さ	1	KANA/Hiragana: sa row
+c:ざ	1	KANA/Hiragana: za row
+c:し	1	KANA/Hiragana: sa row
+c:しゃ	1	KANA/Hiragana: kya row
+c:しゅ	1	KANA/Hiragana: kya row
+c:しょ	1	KANA/Hiragana: kya row
+c:じ	1	KANA/Hiragana: za row
+c:じゃ	1	KANA/Hiragana: gya row
+c:じゅ	1	KANA/Hiragana: gya row
+c:じょ	1	KANA/Hiragana: gya row
+c:す	1	KANA/Hiragana: sa row
+c:ず	1	KANA/Hiragana: za row
+c:せ	1	KANA/Hiragana: sa row
+c:ぜ	1	KANA/Hiragana: za row
+c:そ	1	KANA/Hiragana: sa row
+c:ぞ	1	KANA/Hiragana: za row
+c:た	1	KANA/Hiragana: ta row
+c:だ	1	KANA/Hiragana: da row
+c:ち	1	KANA/Hiragana: ta row
+c:ちゃ	1	KANA/Hiragana: cha row
+c:ちゅ	1	KANA/Hiragana: cha row
+c:ちょ	1	KANA/Hiragana: cha row
+c:ぢ	1	KANA/Hiragana: da row
+c:つ	1	KANA/Hiragana: ta row
+c:づ	1	KANA/Hiragana: da row
+c:て	1	KANA/Hiragana: ta row
+c:で	1	KANA/Hiragana: da row
+c:と	1	KANA/Hiragana: ta row
+c:ど	1	KANA/Hiragana: da row
+c:な	1	KANA/Hiragana: na row
+c:に	1	KANA/Hiragana: na row
+c:にゃ	1	KANA/Hiragana: cha row
+c:にゅ	1	KANA/Hiragana: cha row
+c:にょ	1	KANA/Hiragana: cha row
+c:ぬ	1	KANA/Hiragana: na row
+c:ね	1	KANA/Hiragana: na row
+c:の	1	KANA/Hiragana: na row
+c:は	1	KANA/Hiragana: ha row
+c:ば	1	KANA/Hiragana: ba row
+c:ぱ	1	KANA/Hiragana: pa row
+c:ひ	1	KANA/Hiragana: ha row
+c:ひゃ	1	KANA/Hiragana: hya row
+c:ひゅ	1	KANA/Hiragana: hya row
+c:ひょ	1	KANA/Hiragana: hya row
+c:び	1	KANA/Hiragana: ba row
+c:びゃ	1	KANA/Hiragana: gya row
+c:びゅ	1	KANA/Hiragana: gya row
+c:びょ	1	KANA/Hiragana: gya row
+c:ぴ	1	KANA/Hiragana: pa row
+c:ぴゃ	1	KANA/Hiragana: gya row
+c:ぴゅ	1	KANA/Hiragana: gya row
+c:ぴょ	1	KANA/Hiragana: gya row
+c:ふ	1	KANA/Hiragana: ha row
+c:ぶ	1	KANA/Hiragana: ba row
+c:ぷ	1	KANA/Hiragana: pa row
+c:へ	1	KANA/Hiragana: ha row
+c:べ	1	KANA/Hiragana: ba row
+c:ぺ	1	KANA/Hiragana: pa row
+c:ほ	1	KANA/Hiragana: ha row
+c:ぼ	1	KANA/Hiragana: ba row
+c:ぽ	1	KANA/Hiragana: pa row
+c:ま	1	KANA/Hiragana: ma row
+c:み	1	KANA/Hiragana: ma row
+c:みゃ	1	KANA/Hiragana: hya row
+c:みゅ	1	KANA/Hiragana: hya row
+c:みょ	1	KANA/Hiragana: hya row
+c:む	1	KANA/Hiragana: ma row
+c:め	1	KANA/Hiragana: ma row
+c:も	1	KANA/Hiragana: ma row
+c:や	1	KANA/Hiragana: ya row
+c:ゆ	1	KANA/Hiragana: ya row
+c:よ	1	KANA/Hiragana: ya row
+c:ら	1	KANA/Hiragana: ra row
+c:り	1	KANA/Hiragana: ra row
+c:りゃ	1	KANA/Hiragana: hya row
+c:りゅ	1	KANA/Hiragana: hya row
+c:りょ	1	KANA/Hiragana: hya row
+c:る	1	KANA/Hiragana: ra row
+c:れ	1	KANA/Hiragana: ra row
+c:ろ	1	KANA/Hiragana: ra row
+c:わ	1	KANA/Hiragana: wa row
+c:を	1	KANA/Hiragana: wa row
+c:ん	1	KANA/Hiragana: wa row
+c:ア	1	KANA/Katakana: a row
+c:イ	1	KANA/Katakana: a row
+c:ウ	1	KANA/Katakana: a row
+c:エ	1	KANA/Katakana: a row
+c:オ	1	KANA/Katakana: a row
+c:カ	1	KANA/Katakana: ka row
+c:ガ	1	KANA/Katakana: ga row
+c:キ	1	KANA/Katakana: ka row
+c:キャ	1	KANA/Katakana: kya row
+c:キュ	1	KANA/Katakana: kya row
+c:キョ	1	KANA/Katakana: kya row
+c:ギ	1	KANA/Katakana: ga row
+c:ギャ	1	KANA/Katakana: gya row
+c:ギュ	1	KANA/Katakana: gya row
+c:ギョ	1	KANA/Katakana: gya row
+c:ク	1	KANA/Katakana: ka row
+c:グ	1	KANA/Katakana: ga row
+c:ケ	1	KANA/Katakana: ka row
+c:ゲ	1	KANA/Katakana: ga row
+c:コ	1	KANA/Katakana: ka row
+c:ゴ	1	KANA/Katakana: ga row
+c:サ	1	KANA/Katakana: sa row
+c:ザ	1	KANA/Katakana: za row
+c:シ	1	KANA/Katakana: sa row
+c:シャ	1	KANA/Katakana: kya row
+c:シュ	1	KANA/Katakana: kya row
+c:ショ	1	KANA/Katakana: kya row
+c:ジ	1	KANA/Katakana: za row
+c:ジャ	1	KANA/Katakana: gya row
+c:ジュ	1	KANA/Katakana: gya row
+c:ジョ	1	KANA/Katakana: gya row
+c:ス	1	KANA/Katakana: sa row
+c:ズ	1	KANA/Katakana: za row
+c:セ	1	KANA/Katakana: sa row
+c:ゼ	1	KANA/Katakana: za row
+c:ソ	1	KANA/Katakana: sa row
+c:ゾ	1	KANA/Katakana: za row
+c:タ	1	KANA/Katakana: ta row
+c:ダ	1	KANA/Katakana: da row
+c:チ	1	KANA/Katakana: ta row
+c:チャ	1	KANA/Katakana: cha row
+c:チュ	1	KANA/Katakana: cha row
+c:チョ	1	KANA/Katakana: cha row
+c:ヂ	1	KANA/Katakana: da row
+c:ツ	1	KANA/Katakana: ta row
+c:ヅ	1	KANA/Katakana: da row
+c:テ	1	KANA/Katakana: ta row
+c:デ	1	KANA/Katakana: da row
+c:ト	1	KANA/Katakana: ta row
+c:ド	1	KANA/Katakana: da row
+c:ナ	1	KANA/Katakana: na row
+c:ニ	1	KANA/Katakana: na row
+c:ニャ	1	KANA/Katakana: cha row
+c:ニュ	1	KANA/Katakana: cha row
+c:ニョ	1	KANA/Katakana: cha row
+c:ヌ	1	KANA/Katakana: na row
+c:ネ	1	KANA/Katakana: na row
+c:ノ	1	KANA/Katakana: na row
+c:ハ	1	KANA/Katakana: ha row
+c:バ	1	KANA/Katakana: ba row
+c:パ	1	KANA/Katakana: pa row
+c:ヒ	1	KANA/Katakana: ha row
+c:ヒャ	1	KANA/Katakana: hya row
+c:ヒュ	1	KANA/Katakana: hya row
+c:ヒョ	1	KANA/Katakana: hya row
+c:ビ	1	KANA/Katakana: ba row
+c:ビャ	1	KANA/Katakana: gya row
+c:ビュ	1	KANA/Katakana: gya row
+c:ビョ	1	KANA/Katakana: gya row
+c:ピ	1	KANA/Katakana: pa row
+c:ピャ	1	KANA/Katakana: gya row
+c:ピュ	1	KANA/Katakana: gya row
+c:ピョ	1	KANA/Katakana: gya row
+c:フ	1	KANA/Katakana: ha row
+c:ブ	1	KANA/Katakana: ba row
+c:プ	1	KANA/Katakana: pa row
+c:ヘ	1	KANA/Katakana: ha row
+c:ベ	1	KANA/Katakana: ba row
+c:ペ	1	KANA/Katakana: pa row
+c:ホ	1	KANA/Katakana: ha row
+c:ボ	1	KANA/Katakana: ba row
+c:ポ	1	KANA/Katakana: pa row
+c:マ	1	KANA/Katakana: ma row
+c:ミ	1	KANA/Katakana: ma row
+c:ミャ	1	KANA/Katakana: hya row
+c:ミュ	1	KANA/Katakana: hya row
+c:ミョ	1	KANA/Katakana: hya row
+c:ム	1	KANA/Katakana: ma row
+c:メ	1	KANA/Katakana: ma row
+c:モ	1	KANA/Katakana: ma row
+c:ヤ	1	KANA/Katakana: ya row
+c:ユ	1	KANA/Katakana: ya row
+c:ヨ	1	KANA/Katakana: ya row
+c:ラ	1	KANA/Katakana: ra row
+c:リ	1	KANA/Katakana: ra row
+c:リャ	1	KANA/Katakana: hya row
+c:リュ	1	KANA/Katakana: hya row
+c:リョ	1	KANA/Katakana: hya row
+c:ル	1	KANA/Katakana: ra row
+c:レ	1	KANA/Katakana: ra row
+c:ロ	1	KANA/Katakana: ra row
+c:ワ	1	KANA/Katakana: wa row
+c:ヲ	1	KANA/Katakana: wa row
+c:ン	1	KANA/Katakana: wa row
+g:N1:あっての	1	N1/Idioms: numbers
+g:N1:いかんで	1	N1/Rise and fall
+g:N1:いかんにかかわらず	1	N1/Rise and fall
+g:N1:かいもなく	1	N1/Phrases adults use
+g:N1:かたがた	1	N1/Movements of the heart
+g:N1:かたわら	1	N1/Movements of the heart
+g:N1:がてら	1	N1/Movements of the heart
+g:N1:が早いか	1	N1/Actions
+g:N1:が最後	1	N1/Literary adverbs: time
+g:N1:きらいがある	1	N1/Taking responsibility
+g:N1:こそすれ	1	N1/Idioms: effort
+g:N1:ごとく	1	N1/A life and a family
+g:N1:さながら	1	N1/Idioms: people
+g:N1:すら	1	N1/The economy
+g:N1:ずくめ	1	N1/Graceful motion
+g:N1:ずじまい	1	N1/The body in phrases
+g:N1:ずにはおかない	1	N1/Statements
+g:N1:ずにはすまない	1	N1/Statements
+g:N1:そばから	1	N1/Making a case
+g:N1:そびれる	1	N1/The body in phrases
+g:N1:たところで	1	N1/Extent and measure
+g:N1:たりとも	1	N1/The economy
+g:N1:たる	1	N1/Idioms: numbers
+g:N1:だに	1	N1/The economy
+g:N1:っぱなし	1	N1/Learning and belief
+g:N1:つ〜つ	1	N1/Complicated feelings
+g:N1:てからというもの	1	N1/Making a case
+g:N1:てはばからない	1	N1/Problems in society
+g:N1:ても始まらない	1	N1/Phrases adults use
+g:N1:ても差し支えない	1	N1/Learning and belief
+g:N1:てやまない	1	N1/Planet and science
+g:N1:であれ〜であれ	1	N1/Bad qualities
+g:N1:ではあるまいし	1	N1/Government
+g:N1:とあって	1	N1/Government
+g:N1:とあれば	1	N1/Rules and rights
+g:N1:といい〜といい	1	N1/Bad qualities
+g:N1:というもの	1	N1/Idioms: effort
+g:N1:といえども	1	N1/Arts and mastery
+g:N1:といったところだ	1	N1/Courts and crime
+g:N1:といわず〜といわず	1	N1/Complicated feelings
+g:N1:ときたら	1	N1/Idioms: effort
+g:N1:ときりがない	1	N1/Literary adverbs: time
+g:N1:ところを	1	N1/Extent and measure
+g:N1:とて	1	N1/Good qualities
+g:N1:とは	1	N1/Literary adverbs: manner
+g:N1:とはいえ	1	N1/Arts and mastery
+g:N1:とばかりに	1	N1/Judging quality
+g:N1:とみるや	1	N1/Courtesy and ceremony
+g:N1:ともあろう者が	1	N1/Idioms: numbers
+g:N1:ともすれば	1	N1/Idioms: people
+g:N1:ともなく	1	N1/Literary adverbs: degree
+g:N1:ともなると	1	N1/Fine distinctions
+g:N1:と思いきや	1	N1/Arts and mastery
+g:N1:ないまでも	1	N1/Light and weather
+g:N1:ないものでもない	1	N1/Planet and science
+g:N1:ながらに	1	N1/Graceful motion
+g:N1:ながらも	1	N1/Institutions
+g:N1:なくして	1	N1/Inside a company
+g:N1:なくもない	1	N1/Light and weather
+g:N1:なしに	1	N1/Projects
+g:N1:なまじ	1	N1/The body in phrases
+g:N1:ならいざ知らず	1	N1/Courtesy and ceremony
+g:N1:ならではの	1	N1/Diplomacy and conflict
+g:N1:なり	1	N1/Making a case
+g:N1:なり〜なり	1	N1/Complicated feelings
+g:N1:なりに	1	N1/Learning and belief
+g:N1:にあって	1	N1/Thinking it over
+g:N1:にかこつけて	1	N1/Judging quality
+g:N1:にかまけて	1	N1/Judging quality
+g:N1:にして	1	N1/Diplomacy and conflict
+g:N1:にはあたらない	1	N1/Illness and care
+g:N1:にひきかえ	1	N1/Institutions
+g:N1:にまつわる	1	N1/Idioms: situations
+g:N1:にもほどがある	1	N1/Planet and science
+g:N1:に先駆けて	1	N1/Courtesy and ceremony
+g:N1:に即して	1	N1/Literature
+g:N1:に堪えない	1	N1/Causing an effect
+g:N1:に堪える	1	N1/Ways of telling
+g:N1:に至って	1	N1/Rules and rights
+g:N1:に至っては	1	N1/Rules and rights
+g:N1:に至るまで	1	N1/Thinking it over
+g:N1:に足る	1	N1/Ways of telling
+g:N1:に限ったことではない	1	N1/Idioms: people
+g:N1:に難くない	1	N1/Ways of telling
+g:N1:の極み	1	N1/Taking responsibility
+g:N1:の至り	1	N1/Causing an effect
+g:N1:はおろか	1	N1/Vivid adjectives
+g:N1:はさておき	1	N1/Literary adverbs: degree
+g:N1:ばこそ	1	N1/Inside a company
+g:N1:ばそれまでだ	1	N1/Light and weather
+g:N1:べからず	1	N1/Actions
+g:N1:べく	1	N1/A life and a family
+g:N1:べくもない	1	N1/Illness and care
+g:N1:まじき	1	N1/A life and a family
+g:N1:までのことだ	1	N1/Illness and care
+g:N1:までもない	1	N1/Extent and measure
+g:N1:まみれ	1	N1/Fine distinctions
+g:N1:めく	1	N1/Graceful motion
+g:N1:もさることながら	1	N1/Vivid adjectives
+g:N1:ものを	1	N1/Good qualities
+g:N1:も何もない	1	N1/Literary adverbs: degree
+g:N1:や否や	1	N1/Institutions
+g:N1:ゆえに	1	N1/Diplomacy and conflict
+g:N1:ようが	1	N1/Good qualities
+g:N1:ようが〜まいが	1	N1/Bad qualities
+g:N1:ようにも〜ない	1	N1/Literary adverbs: time
+g:N1:ようものなら	1	N1/Literary adverbs: manner
+g:N1:をいいことに	1	N1/Vivid adjectives
+g:N1:をおいて	1	N1/Fine distinctions
+g:N1:をもって	1	N1/Courts and crime
+g:N1:をもってしても	1	N1/Literature
+g:N1:をもってすれば	1	N1/Literature
+g:N1:をものともせず	1	N1/Projects
+g:N1:をよそに	1	N1/Projects
+g:N1:を余儀なくさせる	1	N1/Statements
+g:N1:を余儀なくされる	1	N1/Argument
+g:N1:を兼ねて	1	N1/Idioms: situations
+g:N1:を押して	1	N1/Phrases adults use
+g:N1:を皮切りに	1	N1/Thinking it over
+g:N1:を禁じ得ない	1	N1/Argument
+g:N1:を経て	1	N1/Idioms: situations
+g:N1:を踏まえて	1	N1/Rise and fall
+g:N1:を限りに	1	N1/Courts and crime
+g:N1:んがために	1	N1/Problems in society
+g:N1:んばかりに	1	N1/Actions
+g:N1:始末だ	1	N1/Problems in society
+g:N1:手前	1	N1/Government
+g:N1:極まりない	1	N1/Taking responsibility
+g:N2:あげく	1	N2/Suffixes: 的・性・化
+g:N2:いったん〜と	1	N2/Adverbs of attitude
+g:N2:か〜ないかのうちに	1	N2/Suffixes on nouns
+g:N2:かといって	1	N2/Adverbs of attitude
+g:N2:かと思うと	1	N2/Suffixes on nouns
+g:N2:かねない	1	N2/Society
+g:N2:かねる	1	N2/Prefixes: size and rank
+g:N2:かのようだ	1	N2/Prefixes: 再・未・不・非・無
+g:N2:からして	1	N2/Matter and energy
+g:N2:からすると	1	N2/Research
+g:N2:からといって	1	N2/Actions
+g:N2:からには	1	N2/Actions
+g:N2:がたい	1	N2/In the news
+g:N2:きり	1	N2/Prefixes: size and rank
+g:N2:げ	1	N2/Prefixes: 再・未・不・非・無
+g:N2:ことか	1	N2/Compound verbs: 見・打ち
+g:N2:ことから	1	N2/Compound verbs: back, over, across
+g:N2:ことだから	1	N2/Compound verbs: 見・打ち
+g:N2:ことなく	1	N2/Compound verbs: back, over, across
+g:N2:ことに	1	N2/Compound verbs: 見・打ち
+g:N2:ことにはならない	1	N2/Adverbs of attitude
+g:N2:ざるを得ない	1	N2/Business
+g:N2:ずにはいられない	1	N2/Politics
+g:N2:ずに済む	1	N2/Verbs for hands and tools
+g:N2:たいものだ	1	N2/Character
+g:N2:たつもりで	1	N2/Mind and heart
+g:N2:たところで	1	N2/Screens and data
+g:N2:だけあって	1	N2/When disaster strikes
+g:N2:だけに	1	N2/When disaster strikes
+g:N2:だけのことはある	1	N2/Industry
+g:N2:だけましだ	1	N2/Work and contracts
+g:N2:っこない	1	N2/Near-synonyms: adverbs
+g:N2:つつある	1	N2/More compound verbs
+g:N2:つつも	1	N2/More compound verbs
+g:N2:てからでないと	1	N2/Earth and climate
+g:N2:てたまらない	1	N2/Near-synonyms: nouns
+g:N2:てならない	1	N2/Near-synonyms: nouns
+g:N2:ては	1	N2/Traffic and transport
+g:N2:てはいられない	1	N2/Traffic and transport
+g:N2:てまで	1	N2/Near-synonyms: verbs
+g:N2:てもらっては困る	1	N2/Set phrases with 気 and the body
+g:N2:ても差し支えない	1	N2/Traffic and transport
+g:N2:て以来	1	N2/Living things
+g:N2:というものだ	1	N2/Compound verbs: 込む
+g:N2:というものではない	1	N2/Compound verbs: 込む
+g:N2:といった	1	N2/People dealing with people
+g:N2:といったら	1	N2/People dealing with people
+g:N2:ところだった	1	N2/People dealing with people
+g:N2:ところを	1	N2/Screens and data
+g:N2:とされている	1	N2/Shape, position and amount
+g:N2:とはいうものの	1	N2/Verbs of change
+g:N2:とは限らない	1	N2/The economy
+g:N2:と見られる	1	N2/Shape, position and amount
+g:N2:どうせ〜なら	1	N2/Set phrases with 気 and the body
+g:N2:どころか	1	N2/Industry
+g:N2:どころではない	1	N2/Screens and data
+g:N2:ないことには	1	N2/Earth and climate
+g:N2:ないことはない	1	N2/Police and courts
+g:N2:ないものか	1	N2/Character
+g:N2:ない限り	1	N2/Verbs of change
+g:N2:なりに	1	N2/Arts and heritage
+g:N2:にあたって	1	N2/The economy
+g:N2:にかかわらず	1	N2/Selling and serving
+g:N2:にかけては	1	N2/Research
+g:N2:にしたら	1	N2/More compound verbs
+g:N2:にしろ	1	N2/Compound verbs: back, over, across
+g:N2:にすぎない	1	N2/Business
+g:N2:にほかならない	1	N2/Judging things
+g:N2:にもかかわらず	1	N2/Selling and serving
+g:N2:にわたって	1	N2/Research
+g:N2:に伴って	1	N2/Inside the company
+g:N2:に先立って	1	N2/The economy
+g:N2:に加えて	1	N2/Getting work done
+g:N2:に反して	1	N2/Inside the company
+g:N2:に基づいて	1	N2/Inside the company
+g:N2:に応えて	1	N2/Getting work done
+g:N2:に応じて	1	N2/Money matters
+g:N2:に決まっている	1	N2/In the news
+g:N2:に沿って	1	N2/Money matters
+g:N2:に相違ない	1	N2/Police and courts
+g:N2:に越したことはない	1	N2/Judging things
+g:N2:に違いない	1	N2/Nuance
+g:N2:に関わる	1	N2/Sound and feeling words
+g:N2:に限って	1	N2/Between nations
+g:N2:に限らず	1	N2/Between nations
+g:N2:に限り	1	N2/Politics
+g:N2:に限る	1	N2/Politics
+g:N2:に際して	1	N2/Money matters
+g:N2:のみならず	1	N2/Arts and heritage
+g:N2:のもとで	1	N2/Work and contracts
+g:N2:はともかく	1	N2/People and places
+g:N2:はもとより	1	N2/People and places
+g:N2:ばかりか	1	N2/Earth and climate
+g:N2:ばかりだ	1	N2/Work and contracts
+g:N2:ばかりに	1	N2/When disaster strikes
+g:N2:ほかない	1	N2/Police and courts
+g:N2:ほどのことではない	1	N2/Sound and feeling words
+g:N2:まい	1	N2/Near-synonyms: verbs
+g:N2:までもない	1	N2/Near-synonyms: verbs
+g:N2:も〜ば〜も	1	N2/Linking formal text
+g:N2:もかまわず	1	N2/Selling and serving
+g:N2:もの	1	N2/Compound verbs: 取り・引き
+g:N2:ものか	1	N2/Compound verbs: 取り・引き
+g:N2:ものがある	1	N2/Compound verbs: 込む
+g:N2:ものなら	1	N2/Compound verbs: 取り・引き
+g:N2:ものの	1	N2/Actions
+g:N2:やら〜やら	1	N2/Near-synonyms: adverbs
+g:N2:ようがない	1	N2/Arts and heritage
+g:N2:ようでは	1	N2/Shape, position and amount
+g:N2:ようではないか	1	N2/Verbs for hands and tools
+g:N2:ろくに〜ない	1	N2/Linking formal text
+g:N2:わけがない	1	N2/In the news
+g:N2:をきっかけに	1	N2/Nuance
+g:N2:をはじめ	1	N2/Education and learning
+g:N2:をめぐって	1	N2/Getting work done
+g:N2:をもとに	1	N2/Health care and support
+g:N2:を問わず	1	N2/Nuance
+g:N2:を契機に	1	N2/People and places
+g:N2:を抜きにして	1	N2/Education and learning
+g:N2:を込めて	1	N2/Education and learning
+g:N2:を通じて	1	N2/Health care and support
+g:N2:を除いて	1	N2/Mind and heart
+g:N2:一方だ	1	N2/Society
+g:N2:一方で	1	N2/Character
+g:N2:上で	1	N2/Matter and energy
+g:N2:上に	1	N2/Living things
+g:N2:上は	1	N2/Matter and energy
+g:N2:以上は	1	N2/Living things
+g:N2:反面	1	N2/Judging things
+g:N2:向け	1	N2/Mind and heart
+g:N2:得る	1	N2/Suffixes: 的・性・化
+g:N2:恐れがある	1	N2/Near-synonyms: adverbs
+g:N2:折に	1	N2/Set phrases with 気 and the body
+g:N2:抜く	1	N2/Sound and feeling words
+g:N2:末に	1	N2/Suffixes: 的・性・化
+g:N2:次第	1	N2/Society
+g:N2:次第です	1	N2/Near-synonyms: nouns
+g:N2:次第では	1	N2/Suffixes on nouns
+g:N2:気味	1	N2/Prefixes: size and rank
+g:N2:限り	1	N2/Verbs of change
+g:N3:〜的	1	N3/At the doctor's
+g:N3:いくら〜ても	1	N3/Where exactly
+g:N3:いったい	1	N3/Weather, land and water
+g:N3:うちに	1	N3/At work
+g:N3:おかげで・せいで	1	N3/At work
+g:N3:おそれがある	1	N3/Talking and media
+g:N3:かける・かけの	1	N3/At the doctor's
+g:N3:から〜にかけて	1	N3/Adverbs: attitude and guess
+g:N3:からこそ	1	N3/Food and taste
+g:N3:かわりに	1	N3/House and home
+g:N3:がち	1	N3/In the kitchen
+g:N3:きり	1	N3/Life and family
+g:N3:きる・きれない	1	N3/Body and movement
+g:N3:くせに	1	N3/Money and shopping
+g:N3:くらい (trifling)	1	N3/Compound verbs: each other and again
+g:N3:くらいなら	1	N3/Compound verbs: each other and again
+g:N3:こそ	1	N3/City and transport
+g:N3:ことか	1	N3/Shape, size and amount
+g:N3:ことから	1	N3/Where exactly
+g:N3:ことにしている	1	N3/Pairs: it happens, you do it
+g:N3:ことになっている	1	N3/Compound verbs: out and in
+g:N3:ことはない	1	N3/Shades of meaning
+g:N3:さえ	1	N3/Plants, creatures and farms
+g:N3:さえ〜ば	1	N3/Plants, creatures and farms
+g:N3:さ・み	1	N3/Describing: finer adjectives
+g:N3:しかない	1	N3/Sport and winning
+g:N3:ずに	1	N3/Easily confused: similar meaning
+g:N3:ずにはいられない	1	N3/Clothes and appearance
+g:N3:せいか	1	N3/Clothes and appearance
+g:N3:そうもない	1	N3/Clothes and appearance
+g:N3:たて	1	N3/In the kitchen
+g:N3:たとえ〜ても	1	N3/Plants, creatures and farms
+g:N3:たところ	1	N3/Life and family
+g:N3:たとたん	1	N3/Feelings in action
+g:N3:たびに	1	N3/At work
+g:N3:ため (cause)	1	N3/Where exactly
+g:N3:たものだ	1	N3/Shape, size and amount
+g:N3:た結果	1	N3/Describing: finer adjectives
+g:N3:だけ (as much as)	1	N3/Going places
+g:N3:だけでなく	1	N3/Shades of meaning
+g:N3:だらけ	1	N3/Food and taste
+g:N3:っけ	1	N3/Society and rules
+g:N3:って・んだって	1	N3/Easily confused: same sound
+g:N3:っぱなし	1	N3/Body and movement
+g:N3:っぽい	1	N3/Subtle feelings
+g:N3:つい〜てしまう	1	N3/In the kitchen
+g:N3:ついでに	1	N3/House and home
+g:N3:つもりだった	1	N3/Describing: finer adjectives
+g:N3:つもりで	1	N3/City and transport
+g:N3:づらい	1	N3/Set phrases with ki and the body
+g:N3:てからでないと	1	N3/Abstract nouns: how things stand
+g:N3:てごらん	1	N3/Describing: finer adjectives
+g:N3:てしかたがない	1	N3/Loanwords with a twist
+g:N3:てたまらない	1	N3/Clothes and appearance
+g:N3:てはじめて	1	N3/Abstract nouns: how things stand
+g:N3:てばかりいる	1	N3/Personality
+g:N3:てもかまわない	1	N3/Loanwords with a twist
+g:N3:ということだ	1	N3/Society and rules
+g:N3:というと・といえば	1	N3/Talking and media
+g:N3:というのは	1	N3/Society and rules
+g:N3:というより	1	N3/Work and duties
+g:N3:といっても	1	N3/Weather, land and water
+g:N3:とおりに	1	N3/Going places
+g:N3:ところが	1	N3/Set phrases with ki and the body
+g:N3:ところだった	1	N3/Life and family
+g:N3:ところに・ところへ	1	N3/Body and movement
+g:N3:として	1	N3/Sound words: how it looks
+g:N3:としても	1	N3/Weather, land and water
+g:N3:とすれば・としたら	1	N3/Loanwords with a twist
+g:N3:とても〜ない	1	N3/House and home
+g:N3:とともに	1	N3/Adverbs: time and order
+g:N3:とは限らない	1	N3/Easily confused: similar meaning
+g:N3:ないうちに	1	N3/Life and family
+g:N3:ないことはない	1	N3/Easily confused: same sound
+g:N3:なんか・なんて	1	N3/City and transport
+g:N3:において	1	N3/Compound verbs: movement and contact
+g:N3:にかわって	1	N3/Sound words: feelings
+g:N3:にしては	1	N3/Money and shopping
+g:N3:につれて	1	N3/Subtle feelings
+g:N3:にとって	1	N3/Thought and change
+g:N3:によって	1	N3/Thought and change
+g:N3:によると・によれば	1	N3/Adverbs: time and order
+g:N3:に加えて	1	N3/Compound verbs: movement and contact
+g:N3:に反して	1	N3/Sound words: feelings
+g:N3:に基づいて	1	N3/Sound words: how it is done
+g:N3:に対して	1	N3/Thought and change
+g:N3:に従って	1	N3/Adverbs: time and order
+g:N3:に比べて	1	N3/Compound verbs: each other and again
+g:N3:に違いない	1	N3/Personality
+g:N3:に関して	1	N3/Compound verbs: movement and contact
+g:N3:に限る	1	N3/Feelings in action
+g:N3:のではないか	1	N3/Abstract nouns: the mind
+g:N3:はずがない	1	N3/Adverbs: degree
+g:N3:はもちろん	1	N3/Subtle feelings
+g:N3:ば〜のに	1	N3/Adverbs: degree
+g:N3:ば〜ほど	1	N3/Compound verbs: out and in
+g:N3:ばかり	1	N3/Relationships
+g:N3:ばかりでなく	1	N3/Shades of meaning
+g:N3:ばよかった	1	N3/Compound verbs: movement and contact
+g:N3:ふりをする	1	N3/Abstract nouns: the mind
+g:N3:ぶりに	1	N3/Work and duties
+g:N3:べきだ	1	N3/Easily confused: similar meaning
+g:N3:べきではない	1	N3/Abstract nouns: the mind
+g:N3:ほど (extent)	1	N3/Compound verbs: out and in
+g:N3:ほど〜はない	1	N3/Sound words: how it is done
+g:N3:まで (even)	1	N3/Work and duties
+g:N3:まま	1	N3/Pairs: it happens, you do it
+g:N3:まるで〜よう	1	N3/Shape, size and amount
+g:N3:めったに〜ない	1	N3/Money and shopping
+g:N3:ものだ (nature)	1	N3/Sport and winning
+g:N3:ものだから	1	N3/Feelings in action
+g:N3:もん・もの (reason)	1	N3/Talking and media
+g:N3:ようがない	1	N3/Set phrases with ki and the body
+g:N3:ようとしない	1	N3/Study and knowledge
+g:N3:ようとする	1	N3/Subtle feelings
+g:N3:ような気がする	1	N3/Society and rules
+g:N3:ように (purpose)	1	N3/Sound words: feelings
+g:N3:ようになっている	1	N3/Easily confused: same sound
+g:N3:ように見える	1	N3/Sport and winning
+g:N3:ように言う	1	N3/Sound words: how it is done
+g:N3:らしい (typical of)	1	N3/Abstract nouns: how things stand
+g:N3:わけがない	1	N3/Adverbs: attitude and guess
+g:N3:わけだ	1	N3/Pairs: it happens, you do it
+g:N3:わけではない	1	N3/Relationships
+g:N3:わけにはいかない	1	N3/Relationships
+g:N3:わざわざ	1	N3/Going places
+g:N3:わりに	1	N3/Weather, land and water
+g:N3:をこめて	1	N3/Adverbs: attitude and guess
+g:N3:をしている (appearance)	1	N3/At the doctor's
+g:N3:をはじめ	1	N3/Adverbs: degree
+g:N3:をもとに	1	N3/Sound words: how it looks
+g:N3:を中心に	1	N3/Sound words: how it looks
+g:N3:を通じて	1	N3/Sound words: how it looks
+g:N3:一方で	1	N3/Study and knowledge
+g:N3:上に	1	N3/Study and knowledge
+g:N3:出す・始める	1	N3/Abstract nouns: the mind
+g:N3:反面	1	N3/Study and knowledge
+g:N3:向け・向き	1	N3/Food and taste
+g:N3:最中に	1	N3/Personality
+g:N3:気味	1	N3/Food and taste
+g:N3:決して〜ない	1	N3/Pairs: it happens, you do it
+g:N4:causative	1	N4/World and society
+g:N4:causative passive	1	N4/Out in nature
+g:N4:honorific れる・られる	1	N4/News and society
+g:N4:imperative (行け・しろ)	1	N4/Humble and set phrases
+g:N4:intransitive・transitive	1	N4/How and when
+g:N4:passive	1	N4/World and society
+g:N4:potential	1	N4/Work and study
+g:N4:question word + か	1	N4/Around the house
+g:N4:relative clauses	1	N4/Joining and measuring
+g:N4:special honorific verbs	1	N4/News and society
+g:N4:special humble verbs	1	N4/Everyday actions
+g:N4:volitional + と思う	1	N4/Work and study
+g:N4:お〜ください	1	N4/Everyday actions
+g:N4:お〜になる・お〜する	1	N4/Making it precise
+g:N4:おき・ごとに	1	N4/Joining and measuring
+g:N4:おわる・つづける	1	N4/Out in nature
+g:N4:かどうか	1	N4/Around the house
+g:N4:かな	1	N4/What is it like?
+g:N4:かもしれない	1	N4/Doing it, or it happens
+g:N4:がる・たがる	1	N4/Shops and clothes
+g:N4:ことがある	1	N4/Humble and set phrases
+g:N4:ことにする	1	N4/Daily life
+g:N4:ことになっている	1	N4/Family and people
+g:N4:ことになる	1	N4/Family and people
+g:N4:ことは〜が	1	N4/Joining and measuring
+g:N4:さ	1	N4/Shops and clothes
+g:N4:させてください	1	N4/Out in nature
+g:N4:し	1	N4/Polite speech
+g:N4:すぎる	1	N4/Body and care
+g:N4:すると	1	N4/How and when
+g:N4:ずつ	1	N4/Food in detail
+g:N4:ずに	1	N4/Two verbs in one
+g:N4:そうだ (hearsay)	1	N4/Body and care
+g:N4:そうだ (looks)	1	N4/Body and care
+g:N4:そうに・そうな	1	N4/Pairs you meet every day
+g:N4:それに・それで	1	N4/How and when
+g:N4:ために	1	N4/Daily life
+g:N4:たら	1	N4/Work and study
+g:N4:たらどう・といい	1	N4/Fun and events
+g:N4:だろう	1	N4/What is it like?
+g:N4:ちゃう・ちゃだめ	1	N4/On the move
+g:N4:って	1	N4/Everyday actions
+g:N4:て (cause of a feeling)	1	N4/Respectful speech
+g:N4:てあげる	1	N4/Respectful speech
+g:N4:てある	1	N4/Polite speech
+g:N4:ていく	1	N4/Two verbs in one
+g:N4:ていただけませんか	1	N4/Begin, finish, overdo
+g:N4:ておく	1	N4/Town and travel
+g:N4:てくださる・ていただく	1	N4/Begin, finish, overdo
+g:N4:てくる	1	N4/Two verbs in one
+g:N4:てくれる・てもらう	1	N4/World and society
+g:N4:てしまう	1	N4/Town and travel
+g:N4:てほしい	1	N4/Begin, finish, overdo
+g:N4:てみる	1	N4/Town and travel
+g:N4:ても	1	N4/Doing it, or it happens
+g:N4:てよかった	1	N4/Respectful speech
+g:N4:でも (or something)	1	N4/Food in detail
+g:N4:と (conditional)	1	N4/Feelings and opinions
+g:N4:という	1	N4/House and furniture
+g:N4:とか	1	N4/Food in detail
+g:N4:ところだ	1	N4/Making it precise
+g:N4:と思う	1	N4/Plans and promises
+g:N4:と書いてある・と読む	1	N4/Around the house
+g:N4:と言っていた	1	N4/House and furniture
+g:N4:な (prohibition)	1	N4/Humble and set phrases
+g:N4:ないで	1	N4/Pairs you meet every day
+g:N4:ないと・なきゃ	1	N4/On the move
+g:N4:ながら	1	N4/Polite speech
+g:N4:なくて	1	N4/Pairs you meet every day
+g:N4:なくてはいけない	1	N4/On the move
+g:N4:なさい	1	N4/Humble and set phrases
+g:N4:なら	1	N4/Feelings and opinions
+g:N4:について	1	N4/Food in detail
+g:N4:によると	1	N4/Shops and clothes
+g:N4:の (casual question)	1	N4/What is it like?
+g:N4:ので	1	N4/Plans and promises
+g:N4:のに	1	N4/Plans and promises
+g:N4:のに (purpose)	1	N4/School life
+g:N4:のは〜だ	1	N4/School life
+g:N4:のような・のように	1	N4/Pairs you meet every day
+g:N4:のを・のが (perception)	1	N4/School life
+g:N4:はじめる・だす	1	N4/Working together
+g:N4:はずがない	1	N4/News and society
+g:N4:はずだ	1	N4/Making it precise
+g:N4:ば	1	N4/Feelings and opinions
+g:N4:ばいい	1	N4/Fun and events
+g:N4:ばよかった	1	N4/Fun and events
+g:N4:ほど〜ない	1	N4/Health and the body
+g:N4:までに	1	N4/School life
+g:N4:まま	1	N4/Working together
+g:N4:みたいだ	1	N4/More verb pairs
+g:N4:も (as many as)	1	N4/Health and the body
+g:N4:やすい・にくい	1	N4/Making it precise
+g:N4:ようだ	1	N4/More verb pairs
+g:N4:ように	1	N4/Family and people
+g:N4:ようにする	1	N4/Daily life
+g:N4:ようになる	1	N4/Town and travel
+g:N4:ように言う	1	N4/House and furniture
+g:N4:らしい	1	N4/More verb pairs
+g:N4:予定だ・つもりはない	1	N4/News and society
+g:N4:何でも・いつでも	1	N4/Doing it, or it happens
+g:N4:場合は	1	N4/Joining and measuring
+g:N4:見える・聞こえる	1	N4/Health and the body
+g:N4:間・間に	1	N4/Working together
+g:N5:number + counter	1	N5/This, that and which
+g:N5:time words without に	1	N5/Little words
+g:N5:あげる・くれる・もらう	1	N5/Adjectives and colours
+g:N5:い-adjectives	1	N5/Calendar
+g:N5:か	1	N5/Time
+g:N5:かた (方)	1	N5/School and hobbies
+g:N5:から (reason)	1	N5/Getting around
+g:N5:から・まで	1	N5/Where things are
+g:N5:が	1	N5/This and that
+g:N5:が (but)	1	N5/Counting things
+g:N5:ができる	1	N5/Around the block
+g:N5:が欲しい	1	N5/Describing things
+g:N5:くて・で (joining)	1	N5/Telling the time
+g:N5:くなる・になる	1	N5/Body and health
+g:N5:く・に (adverbs)	1	N5/Telling the time
+g:N5:けど	1	N5/Counters
+g:N5:この・その・あの	1	N5/This, that and which
+g:N5:ごろ・ぐらい	1	N5/Greetings for every moment
+g:N5:しか〜ない	1	N5/Counting things
+g:N5:た-form	1	N5/Linking it together
+g:N5:たい	1	N5/Describing things
+g:N5:たくない	1	N5/At the café
+g:N5:たことがある	1	N5/Family
+g:N5:たほうがいい	1	N5/People and countries
+g:N5:たり〜たりする	1	N5/Family
+g:N5:だけ	1	N5/Greetings for every moment
+g:N5:だ・じゃない	1	N5/Useful verbs
+g:N5:つもり	1	N5/Clothes and colours
+g:N5:て-form	1	N5/Every day
+g:N5:ている	1	N5/At the table
+g:N5:てから	1	N5/Linking it together
+g:N5:てください	1	N5/Food and drink
+g:N5:てはいけない	1	N5/Shopping
+g:N5:てもいい	1	N5/Shopping
+g:N5:で	1	N5/Places
+g:N5:で (total, limit)	1	N5/Days of the month
+g:N5:でしょう	1	N5/Weather and nature
+g:N5:です	1	N5/First words
+g:N5:と	1	N5/At home
+g:N5:とき	1	N5/Free time
+g:N5:どうして〜から	1	N5/Little words
+g:N5:どちらが	1	N5/Things around you
+g:N5:な-adjectives	1	N5/Every day
+g:N5:ない-form	1	N5/Useful verbs
+g:N5:ないでください	1	N5/At the table
+g:N5:なくてもいい	1	N5/Clothes and colours
+g:N5:なければならない	1	N5/Body and health
+g:N5:に	1	N5/Numbers
+g:N5:に (how often)	1	N5/Counters
+g:N5:にする	1	N5/Adjectives and colours
+g:N5:に乗る・を降りる	1	N5/Around the block
+g:N5:に行く	1	N5/People and feelings
+g:N5:ね・よ	1	N5/Time
+g:N5:の	1	N5/Places
+g:N5:の (one)	1	N5/More things to do
+g:N5:のが・のは	1	N5/More things to do
+g:N5:は	1	N5/This and that
+g:N5:は〜が…	1	N5/Things around you
+g:N5:へ	1	N5/Free time
+g:N5:ましょうか	1	N5/At the café
+g:N5:ましょう・ませんか	1	N5/People and feelings
+g:N5:ます・ません	1	N5/Calendar
+g:N5:も	1	N5/At home
+g:N5:もう・まだ	1	N5/Months and holidays
+g:N5:や	1	N5/Where things are
+g:N5:より・のほうが	1	N5/In class
+g:N5:を	1	N5/Numbers
+g:N5:をください	1	N5/People and countries
+g:N5:んです	1	N5/School and hobbies
+g:N5:一番	1	N5/In class
+g:N5:何か・何も	1	N5/Days of the month
+g:N5:前に・後で	1	N5/Getting around
+j:kasa	1
+j:kuma	1
+j:last	1
+j:mike	1
+j:mikefish	1
+j:momo	1
+j:q-bus	1
+j:q-doctor	1
+j:q-eki	1
+j:q-firstday	1
+j:q-flat	1
+j:q-izakaya	1
+j:q-karaoke	1
+j:q-konbini	1
+j:q-lost	1
+j:q-phone	1
+j:q-post	1
+j:q-redeliver	1
+j:q-return	1
+j:q-salon	1
+j:q-sento	1
+j:q-super	1
+j:q-ward	1
+j:s2-curry	1
+j:s2-ekicho	1
+j:s2-kutsu	1
+j:s2-obake	1
+j:s2-ringo	1
+j:s2-tori	1
+j:s2-wasuremono	1
+j:s2-yuki	1
+j:s3-boxes	1
+j:s3-dengon	1
+j:s3-jihanki	1
+j:s3-kasajizo	1
+j:s3-kissa	1
+j:s3-library	1
+j:s3-lunch	1
+j:s3-mujina	1
+j:s3-neko	1
+j:s3-nezu1	1
+j:s3-nezu2	1
+j:s3-nezu3	1
+j:s3-nezu4	1
+j:s3-nezu5	1
+j:s3-penguin	1
+j:s3-robot	1
+j:s3-tofu	1
+j:s3-tonari	1
+j:s3-tsuru	1
+j:s3-walk	1
+j:usagi	1
+k:一	1	N5/Numbers
+k:七	1	N5/Numbers
+k:万	1	N5/Counting things
+k:三	1	N5/Numbers
+k:上	1	N5/Where things are
+k:下	1	N5/Where things are
+k:不	1	N4/Two verbs in one
+k:与	1	N2/Politics
+k:世	1	N4/World and society
+k:両	1	N4/Joining and measuring
+k:中	1	N5/Where things are
+k:主	1	N4/Pairs you meet every day
+k:乏	1	N2/Nuance
+k:乗	1	N4/Two verbs in one
+k:九	1	N5/Counting things
+k:乱	1	N2/Verbs of change
+k:予	1	N3/Weather, land and water
+k:争	1	N3/Adverbs: attitude and guess
+k:事	1	N4/Plans and promises
+k:二	1	N5/Numbers
+k:五	1	N5/Numbers
+k:交	1	N3/Work and duties
+k:京	1	N4/Daily life
+k:人	1	N5/First words
+k:今	1	N5/Time
+k:介	1	N2/Compound verbs: 込む
+k:仏	1	N2/Arts and heritage
+k:仕	1	N4/More verb pairs
+k:他	1	N3/Sound words: feelings
+k:付	1	N3/In the kitchen
+k:代	1	N4/Food in detail
+k:以	1	N4/Joining and measuring
+k:仮	1	N2/Research
+k:件	1	N3/Society and rules
+k:任	1	N3/Work and duties
+k:企	1	N2/Getting work done
+k:休	1	N5/Every day
+k:会	1	N5/Places
+k:伝	1	N3/Talking and media
+k:位	1	N3/Where exactly
+k:低	1	N4/Shops and clothes
+k:住	1	N4/Around the house
+k:体	1	N4/Health and the body
+k:何	1	N5/This and that
+k:余	1	N3/Adverbs: degree
+k:作	1	N4/What is it like?
+k:併	1	N1/Literature
+k:使	1	N4/Everyday actions
+k:例	1	N3/Sound words: feelings
+k:供	1	N3/Feelings in action
+k:依	1	N2/Getting work done
+k:侵	1	N1/Rules and rights
+k:便	1	N4/Joining and measuring
+k:係	1	N3/Relationships
+k:促	1	N2/Compound verbs: 見・打ち
+k:保	1	N2/Money matters
+k:信	1	N3/Relationships
+k:俳	1	N2/Arts and heritage
+k:倒	1	N3/Subtle feelings
+k:候	1	N3/Weather, land and water
+k:借	1	N4/Fun and events
+k:値	1	N3/Loanwords with a twist
+k:停	1	N2/The economy
+k:健	1	N2/Adverbs of attitude
+k:側	1	N3/Clothes and appearance
+k:備	1	N3/Where exactly
+k:催	1	N2/Compound verbs: 込む
+k:債	1	N1/The economy
+k:傷	1	N2/Near-synonyms: nouns
+k:傾	1	N2/Society
+k:働	1	N4/Begin, finish, overdo
+k:像	1	N2/Screens and data
+k:僚	1	N1/Government
+k:償	1	N2/Work and contracts
+k:優	1	N3/Sport and winning
+k:元	1	N4/House and furniture
+k:兄	1	N4/Working together
+k:充	1	N2/Screens and data
+k:先	1	N5/First words
+k:光	1	N3/Set phrases with ki and the body
+k:児	1	N2/Compound verbs: 取り・引き
+k:党	1	N2/Politics
+k:入	1	N5/Useful verbs
+k:全	1	N4/Making it precise
+k:八	1	N5/Shopping
+k:公	1	N4/Respectful speech
+k:六	1	N5/Numbers
+k:共	1	N3/Abstract nouns: how things stand
+k:兵	1	N2/Between nations
+k:具	1	N3/Plants, creatures and farms
+k:兼	1	N2/Work and contracts
+k:内	1	N3/Abstract nouns: how things stand
+k:円	1	N5/At the table
+k:写	1	N4/Pairs you meet every day
+k:冬	1	N4/Body and care
+k:冷	1	N3/Easily confused: similar meaning
+k:凍	1	N2/More compound verbs
+k:処	1	N3/Sound words: how it is done
+k:出	1	N5/Useful verbs
+k:刃	1	N1/Learning and belief
+k:分	1	N5/Time
+k:切	1	N4/Doing it, or it happens
+k:刊	1	N2/Politics
+k:刑	1	N1/The body in phrases
+k:初	1	N3/Adverbs: attitude and guess
+k:判	1	N3/Society and rules
+k:別	1	N4/What is it like?
+k:利	1	N4/Feelings and opinions
+k:制	1	N2/Society
+k:刷	1	N2/In the news
+k:刺	1	N2/Verbs for hands and tools
+k:刻	1	N3/In the kitchen
+k:則	1	N2/Research
+k:削	1	N2/Screens and data
+k:前	1	N5/Where things are
+k:剣	1	N1/Courtesy and ceremony
+k:副	1	N2/Health care and support
+k:割	1	N3/Compound verbs: out and in
+k:創	1	N2/Work and contracts
+k:力	1	N3/At work
+k:功	1	N3/Sound words: how it is done
+k:加	1	N3/Study and knowledge
+k:劣	1	N2/Near-synonyms: verbs
+k:助	1	N3/Compound verbs: each other and again
+k:努	1	N3/Feelings in action
+k:労	1	N3/Work and duties
+k:勇	1	N2/Judging things
+k:勉	1	N4/Humble and set phrases
+k:動	1	N4/Doing it, or it happens
+k:務	1	N3/Work and duties
+k:勝	1	N3/Personality
+k:募	1	N2/Prefixes: 再・未・不・非・無
+k:勤	1	N3/Plants, creatures and farms
+k:化	1	N3/Thought and change
+k:北	1	N5/Months and holidays
+k:区	1	N4/Making it precise
+k:医	1	N4/Family and people
+k:匿	1	N2/In the news
+k:十	1	N5/Counting things
+k:千	1	N5/Counting things
+k:午	1	N5/Time
+k:半	1	N5/Time
+k:協	1	N1/Argument
+k:南	1	N5/Counters
+k:単	1	N3/Study and knowledge
+k:占	1	N2/Work and contracts
+k:危	1	N3/Food and taste
+k:厚	1	N2/Character
+k:原	1	N3/Feelings in action
+k:去	1	N4/News and society
+k:参	1	N3/Study and knowledge
+k:及	1	N2/Society
+k:友	1	N5/Clothes and colours
+k:反	1	N3/Shape, size and amount
+k:収	1	N3/Money and shopping
+k:受	1	N3/Compound verbs: movement and contact
+k:口	1	N5/Body and health
+k:古	1	N5/Shopping
+k:台	1	N4/World and society
+k:右	1	N5/Where things are
+k:号	1	N4/On the move
+k:各	1	N2/Prefixes: size and rank
+k:合	1	N3/Compound verbs: each other and again
+k:同	1	N4/Polite speech
+k:名	1	N5/People and feelings
+k:向	1	N3/Compound verbs: each other and again
+k:否	1	N3/Sound words: how it looks
+k:含	1	N2/Near-synonyms: verbs
+k:周	1	N2/Shape, position and amount
+k:味	1	N4/Food in detail
+k:呼	1	N3/Compound verbs: movement and contact
+k:命	1	N3/Talking and media
+k:和	1	N3/Sound words: how it is done
+k:哀	1	N1/Complicated feelings
+k:品	1	N4/Food in detail
+k:員	1	N4/Work and study
+k:唆	1	N1/Literary adverbs: degree
+k:商	1	N3/Money and shopping
+k:問	1	N4/Polite speech
+k:善	1	N2/Set phrases with 気 and the body
+k:喜	1	N3/At the doctor's
+k:喪	1	N1/A life and a family
+k:営	1	N2/Adverbs of attitude
+k:噴	1	N2/When disaster strikes
+k:囚	1	N1/Projects
+k:四	1	N5/Numbers
+k:回	1	N4/Doing it, or it happens
+k:因	1	N3/Sport and winning
+k:困	1	N3/Sport and winning
+k:図	1	N4/Shops and clothes
+k:固	1	N2/Matter and energy
+k:国	1	N5/Free time
+k:園	1	N3/Weather, land and water
+k:土	1	N5/Calendar
+k:圧	1	N2/Matter and energy
+k:在	1	N3/Abstract nouns: how things stand
+k:地	1	N4/World and society
+k:垂	1	N2/Shape, position and amount
+k:埋	1	N2/Verbs for hands and tools
+k:城	1	N2/Linking formal text
+k:培	1	N1/Actions
+k:堂	1	N4/Humble and set phrases
+k:堅	1	N1/Good qualities
+k:報	1	N3/Talking and media
+k:場	1	N4/Town and travel
+k:塊	1	N1/Literary adverbs: manner
+k:境	1	N2/Between nations
+k:墓	1	N1/Idioms: numbers
+k:増	1	N3/Thought and change
+k:墜	1	N1/Idioms: situations
+k:墨	1	N1/Literary adverbs: time
+k:壊	1	N1/Rise and fall
+k:士	1	N2/Police and courts
+k:声	1	N4/Pairs you meet every day
+k:売	1	N4/Shops and clothes
+k:変	1	N3/Thought and change
+k:夏	1	N4/Feelings and opinions
+k:夕	1	N4/Food in detail
+k:外	1	N5/Where things are
+k:多	1	N5/Describing things
+k:夜	1	N5/Linking it together
+k:大	1	N5/Places
+k:天	1	N5/Weather and nature
+k:太	1	N4/Body and care
+k:夫	1	N3/Life and family
+k:央	1	N2/Near-synonyms: verbs
+k:失	1	N3/Work and duties
+k:奏	1	N2/Arts and heritage
+k:契	1	N2/Business
+k:奨	1	N2/Near-synonyms: adverbs
+k:奪	1	N2/Compound verbs: back, over, across
+k:女	1	N5/Family
+k:好	1	N4/Health and the body
+k:妄	1	N1/Government
+k:妙	1	N1/Judging quality
+k:妥	1	N1/Argument
+k:妨	1	N1/Actions
+k:妬	1	N1/Movements of the heart
+k:妹	1	N4/More verb pairs
+k:妻	1	N3/Sound words: how it looks
+k:姉	1	N4/Polite speech
+k:始	1	N4/Plans and promises
+k:委	1	N2/Work and contracts
+k:婚	1	N3/Life and family
+k:婦	1	N3/Life and family
+k:媒	1	N1/Planet and science
+k:嫁	1	N1/A life and a family
+k:子	1	N5/This and that
+k:字	1	N4/Everyday actions
+k:存	1	N3/Pairs: it happens, you do it
+k:孤	1	N1/Problems in society
+k:学	1	N5/First words
+k:宅	1	N3/House and home
+k:守	1	N3/Easily confused: same sound
+k:安	1	N5/Shopping
+k:完	1	N3/Feelings in action
+k:宗	1	N2/Arts and heritage
+k:官	1	N3/Describing: finer adjectives
+k:定	1	N3/Abstract nouns: the mind
+k:宜	1	N1/Diplomacy and conflict
+k:実	1	N3/Shades of meaning
+k:客	1	N3/City and transport
+k:宣	1	N1/Statements
+k:室	1	N4/Joining and measuring
+k:害	1	N3/Clothes and appearance
+k:宴	1	N1/The economy
+k:家	1	N4/Respectful speech
+k:容	1	N3/Abstract nouns: how things stand
+k:宿	1	N3/Going places
+k:寄	1	N3/Compound verbs: movement and contact
+k:密	1	N2/People and places
+k:富	1	N3/Where exactly
+k:寒	1	N4/Everyday actions
+k:寛	1	N1/Good qualities
+k:察	1	N3/At the doctor's
+k:寡	1	N1/The economy
+k:審	1	N1/Government
+k:対	1	N3/Easily confused: same sound
+k:寿	1	N2/Compound verbs: 見・打ち
+k:専	1	N2/Suffixes on nouns
+k:射	1	N2/Matter and energy
+k:導	1	N2/Education and learning
+k:小	1	N5/Shopping
+k:少	1	N5/Describing things
+k:就	1	N2/Suffixes on nouns
+k:尽	1	N1/Idioms: numbers
+k:尾	1	N1/Idioms: people
+k:局	1	N3/Shades of meaning
+k:居	1	N3/Study and knowledge
+k:屈	1	N1/Making a case
+k:屋	1	N4/House and furniture
+k:属	1	N2/Matter and energy
+k:層	1	N2/Prefixes: size and rank
+k:履	1	N1/Inside a company
+k:山	1	N5/Weather and nature
+k:岐	1	N1/Projects
+k:島	1	N2/Earth and climate
+k:崇	1	N1/Literature
+k:崩	1	N1/Rise and fall
+k:川	1	N5/Weather and nature
+k:巡	1	N1/Bad qualities
+k:巣	1	N2/Living things
+k:工	1	N4/Town and travel
+k:左	1	N5/Where things are
+k:巧	1	N1/Judging quality
+k:差	1	N3/Compound verbs: out and in
+k:巻	1	N2/Compound verbs: 取り・引き
+k:市	1	N4/Town and travel
+k:帝	1	N1/Movements of the heart
+k:師	1	N3/Adverbs: time and order
+k:席	1	N3/City and transport
+k:帯	1	N2/People and places
+k:帰	1	N4/What is it like?
+k:帳	1	N2/Money matters
+k:常	1	N3/Adverbs: time and order
+k:平	1	N3/Society and rules
+k:年	1	N5/Calendar
+k:幸	1	N3/Food and taste
+k:幹	1	N2/Living things
+k:幻	1	N1/Light and weather
+k:幽	1	N1/Taking responsibility
+k:広	1	N4/Working together
+k:店	1	N5/Places
+k:度	1	N4/How and when
+k:座	1	N3/City and transport
+k:庫	1	N2/Selling and serving
+k:庭	1	N3/Weather, land and water
+k:庶	1	N2/People and places
+k:康	1	N2/Actions
+k:廃	1	N1/Rules and rights
+k:廉	1	N1/Ways of telling
+k:延	1	N2/Getting work done
+k:廷	1	N1/Vivid adjectives
+k:建	1	N4/Pairs you meet every day
+k:弁	1	N1/Making a case
+k:弊	1	N1/Problems in society
+k:式	1	N3/Sound words: feelings
+k:弔	1	N1/A life and a family
+k:引	1	N3/Compound verbs: out and in
+k:弟	1	N4/Everyday actions
+k:弱	1	N4/How and when
+k:強	1	N4/House and furniture
+k:弾	1	N1/Diplomacy and conflict
+k:当	1	N3/Shades of meaning
+k:形	1	N3/Sound words: how it looks
+k:彩	1	N1/Arts and mastery
+k:彫	1	N1/Literary adverbs: time
+k:彰	1	N1/Courtesy and ceremony
+k:影	1	N2/Suffixes on nouns
+k:役	1	N3/Abstract nouns: how things stand
+k:彼	1	N3/Clothes and appearance
+k:征	1	N1/Idioms: numbers
+k:径	1	N2/Shape, position and amount
+k:待	1	N4/Respectful speech
+k:後	1	N5/Time
+k:徐	1	N1/Literary adverbs: manner
+k:従	1	N2/People dealing with people
+k:得	1	N3/Money and shopping
+k:復	1	N2/When disaster strikes
+k:循	1	N1/Problems in society
+k:微	1	N1/Literary adverbs: degree
+k:徴	1	N1/Vivid adjectives
+k:徹	1	N1/Idioms: effort
+k:心	1	N4/Feelings and opinions
+k:必	1	N3/Adverbs: degree
+k:忌	1	N1/Idioms: people
+k:忍	1	N1/Good qualities
+k:忠	1	N1/Statements
+k:念	1	N3/Going places
+k:思	1	N4/Feelings and opinions
+k:怠	1	N1/Bad qualities
+k:急	1	N4/Plans and promises
+k:性	1	N3/Relationships
+k:恐	1	N3/Subtle feelings
+k:恒	1	N1/Planet and science
+k:恨	1	N1/The body in phrases
+k:息	1	N3/Body and movement
+k:恵	1	N1/Illness and care
+k:悟	1	N1/Learning and belief
+k:悠	1	N1/Literary adverbs: manner
+k:悪	1	N4/How and when
+k:悼	1	N1/Idioms: situations
+k:情	1	N3/Thought and change
+k:惑	1	N1/Thinking it over
+k:惜	1	N1/Complicated feelings
+k:惨	1	N1/Judging quality
+k:惰	1	N1/Bad qualities
+k:想	1	N3/Abstract nouns: the mind
+k:愁	1	N1/Complicated feelings
+k:意	1	N4/Feelings and opinions
+k:愚	1	N1/Projects
+k:愛	1	N3/Shape, size and amount
+k:感	1	N3/Subtle feelings
+k:慈	1	N1/Phrases adults use
+k:態	1	N2/Near-synonyms: nouns
+k:慎	1	N1/Light and weather
+k:慕	1	N1/Actions
+k:慨	1	N1/Complicated feelings
+k:慰	1	N1/Rules and rights
+k:憂	1	N1/Idioms: numbers
+k:憤	1	N1/Complicated feelings
+k:憧	1	N1/Literary adverbs: degree
+k:憲	1	N1/Idioms: situations
+k:憶	1	N1/Vivid adjectives
+k:懐	1	N1/Movements of the heart
+k:懲	1	N1/Courts and crime
+k:懸	1	N1/Ways of telling
+k:成	1	N3/Life and family
+k:戒	1	N1/Ways of telling
+k:戦	1	N3/Sport and winning
+k:戸	1	N2/People and places
+k:戻	1	N2/Compound verbs: 取り・引き
+k:所	1	N3/House and home
+k:手	1	N5/People and feelings
+k:打	1	N3/Work and duties
+k:払	1	N3/Compound verbs: out and in
+k:扶	1	N1/A life and a family
+k:批	1	N2/Near-synonyms: adverbs
+k:承	1	N2/Getting work done
+k:把	1	N2/More compound verbs
+k:抑	1	N1/Diplomacy and conflict
+k:投	1	N3/Society and rules
+k:抗	1	N1/Problems in society
+k:抜	1	N3/Compound verbs: out and in
+k:披	1	N1/Arts and mastery
+k:抱	1	N3/Easily confused: similar meaning
+k:押	1	N3/House and home
+k:抽	1	N2/Suffixes: 的・性・化
+k:担	1	N1/Literary adverbs: degree
+k:拒	1	N1/Causing an effect
+k:拓	1	N1/Literary adverbs: manner
+k:拘	1	N1/Courts and crime
+k:拙	1	N1/Judging quality
+k:招	1	N3/Talking and media
+k:拠	1	N1/Argument
+k:拡	1	N2/Sound and feeling words
+k:括	1	N1/Extent and measure
+k:持	1	N4/Begin, finish, overdo
+k:指	1	N3/Easily confused: similar meaning
+k:挑	1	N1/Taking responsibility
+k:挫	1	N1/Projects
+k:振	1	N1/Literary adverbs: time
+k:捕	1	N3/In the kitchen
+k:捜	1	N2/Police and courts
+k:授	1	N2/Education and learning
+k:掌	1	N1/Idioms: numbers
+k:排	1	N2/Earth and climate
+k:掘	1	N2/Verbs for hands and tools
+k:採	1	N2/Linking formal text
+k:接	1	N3/At work
+k:控	1	N1/Courts and crime
+k:推	1	N1/Argument
+k:措	1	N1/Institutions
+k:掲	1	N1/Taking responsibility
+k:揚	1	N1/Idioms: situations
+k:換	1	N2/Selling and serving
+k:握	1	N1/Idioms: effort
+k:援	1	N1/Idioms: people
+k:損	1	N2/Business
+k:携	1	N1/The body in phrases
+k:摂	1	N1/Illness and care
+k:摘	1	N1/Literary adverbs: time
+k:摩	1	N1/Extent and measure
+k:撃	1	N1/Idioms: people
+k:撤	1	N1/Institutions
+k:撲	1	N1/Learning and belief
+k:擁	1	N1/Phrases adults use
+k:操	1	N1/Causing an effect
+k:擦	1	N1/Courtesy and ceremony
+k:支	1	N3/Money and shopping
+k:放	1	N3/Personality
+k:政	1	N3/Society and rules
+k:敏	1	N1/Good qualities
+k:救	1	N2/Health care and support
+k:敗	1	N3/Sound words: how it looks
+k:教	1	N4/Work and study
+k:敢	1	N1/Good qualities
+k:散	1	N3/House and home
+k:敬	1	N2/People dealing with people
+k:数	1	N4/School life
+k:整	1	N2/Verbs of change
+k:文	1	N4/World and society
+k:料	1	N4/Food in detail
+k:斬	1	N1/Arts and mastery
+k:断	1	N3/City and transport
+k:新	1	N5/This and that
+k:方	1	N4/Joining and measuring
+k:施	1	N2/Health care and support
+k:旅	1	N4/On the move
+k:族	1	N4/Respectful speech
+k:日	1	N5/First words
+k:旧	1	N2/When disaster strikes
+k:旨	1	N1/Making a case
+k:早	1	N4/Fun and events
+k:旬	1	N1/Fine distinctions
+k:昇	1	N2/Inside the company
+k:明	1	N4/More verb pairs
+k:易	1	N3/Adverbs: attitude and guess
+k:星	1	N2/Earth and climate
+k:映	1	N4/Around the house
+k:春	1	N4/How and when
+k:昧	1	N1/Government
+k:昨	1	N3/Set phrases with ki and the body
+k:昼	1	N5/Food and drink
+k:時	1	N5/This and that
+k:普	1	N2/Society
+k:景	1	N3/Adverbs: degree
+k:暁	1	N1/Light and weather
+k:暑	1	N4/News and society
+k:暗	1	N4/Fun and events
+k:暫	1	N1/Actions
+k:曖	1	N1/Making a case
+k:曜	1	N4/Two verbs in one
+k:曲	1	N3/Pairs: it happens, you do it
+k:更	1	N3/Where exactly
+k:書	1	N5/This and that
+k:最	1	N3/Adverbs: degree
+k:月	1	N5/Calendar
+k:有	1	N4/Health and the body
+k:服	1	N4/Pairs you meet every day
+k:望	1	N3/Body and movement
+k:朝	1	N5/Food and drink
+k:期	1	N3/Food and taste
+k:木	1	N5/Calendar
+k:未	1	N3/Loanwords with a twist
+k:末	1	N3/Adverbs: attitude and guess
+k:本	1	N5/First words
+k:朴	1	N1/Arts and mastery
+k:朽	1	N1/Graceful motion
+k:村	1	N4/How and when
+k:来	1	N5/Every day
+k:東	1	N5/People and countries
+k:析	1	N2/Research
+k:林	1	N4/Out in nature
+k:果	1	N3/Thought and change
+k:架	1	N1/Vivid adjectives
+k:染	1	N2/Health care and support
+k:査	1	N2/In the news
+k:栄	1	N2/Verbs of change
+k:校	1	N5/Places
+k:株	1	N1/Inside a company
+k:核	1	N1/Phrases adults use
+k:格	1	N3/Relationships
+k:栽	1	N1/Literary adverbs: degree
+k:械	1	N2/Suffixes: 的・性・化
+k:棄	1	N1/Idioms: effort
+k:森	1	N4/Out in nature
+k:検	1	N2/Health care and support
+k:業	1	N4/World and society
+k:極	1	N2/Compound verbs: 見・打ち
+k:楽	1	N4/Working together
+k:概	1	N1/Argument
+k:構	1	N3/Body and movement
+k:様	1	N3/Clothes and appearance
+k:標	1	N3/Feelings in action
+k:模	1	N1/Thinking it over
+k:権	1	N2/Society
+k:横	1	N3/City and transport
+k:機	1	N3/Sound words: how it looks
+k:欠	1	N3/Shape, size and amount
+k:次	1	N3/Adverbs: time and order
+k:欺	1	N1/Causing an effect
+k:歌	1	N4/Family and people
+k:止	1	N4/Doing it, or it happens
+k:正	1	N4/Making it precise
+k:歩	1	N4/Begin, finish, overdo
+k:歳	1	N3/Sound words: how it looks
+k:死	1	N4/Around the house
+k:殊	1	N1/Diplomacy and conflict
+k:残	1	N3/At work
+k:殖	1	N1/Light and weather
+k:殴	1	N1/The economy
+k:段	1	N3/Shades of meaning
+k:殺	1	N3/Easily confused: similar meaning
+k:殻	1	N1/Planet and science
+k:母	1	N5/Family
+k:毎	1	N5/Time
+k:毒	1	N2/Character
+k:民	1	N3/Shape, size and amount
+k:気	1	N5/At home
+k:水	1	N5/Calendar
+k:求	1	N3/Loanwords with a twist
+k:汚	1	N2/Earth and climate
+k:決	1	N3/Abstract nouns: the mind
+k:没	1	N1/Inside a company
+k:油	1	N2/Mind and heart
+k:治	1	N3/At the doctor's
+k:沿	1	N1/Projects
+k:法	1	N3/Sound words: feelings
+k:注	1	N4/Body and care
+k:泰	1	N1/Literature
+k:泳	1	N4/Health and the body
+k:洋	1	N4/More verb pairs
+k:洗	1	N4/House and furniture
+k:洞	1	N1/Thinking it over
+k:洪	1	N2/When disaster strikes
+k:活	1	N3/Sport and winning
+k:派	1	N2/Inside the company
+k:流	1	N3/Easily confused: same sound
+k:浄	1	N1/Planet and science
+k:浮	1	N3/Pairs: it happens, you do it
+k:海	1	N4/Out in nature
+k:浸	1	N1/Rise and fall
+k:消	1	N3/Compound verbs: movement and contact
+k:涙	1	N2/Compound verbs: 取り・引き
+k:液	1	N2/Matter and energy
+k:淡	1	N1/Bad qualities
+k:深	1	N3/Food and taste
+k:混	1	N2/Traffic and transport
+k:清	1	N2/Near-synonyms: nouns
+k:渇	1	N1/Planet and science
+k:渉	1	N1/Diplomacy and conflict
+k:渋	1	N1/Bad qualities
+k:減	1	N3/Thought and change
+k:渡	1	N3/Compound verbs: movement and contact
+k:測	1	N2/Research
+k:港	1	N3/Shape, size and amount
+k:湿	1	N2/Verbs of change
+k:満	1	N3/Subtle feelings
+k:源	1	N2/Prefixes: 再・未・不・非・無
+k:準	1	N2/Prefixes: size and rank
+k:溶	1	N2/Prefixes: 再・未・不・非・無
+k:滅	1	N1/Rise and fall
+k:滞	1	N1/Literary adverbs: time
+k:漁	1	N2/Industry
+k:漂	1	N1/Graceful motion
+k:演	1	N3/Sound words: how it is done
+k:漠	1	N1/Literary adverbs: manner
+k:漢	1	N4/Working together
+k:潔	1	N1/Fine distinctions
+k:潜	1	N1/Graceful motion
+k:潤	1	N1/Movements of the heart
+k:激	1	N2/Judging things
+k:濁	1	N1/Movements of the heart
+k:火	1	N5/Calendar
+k:災	1	N2/More compound verbs
+k:炭	1	N2/Industry
+k:点	1	N4/School life
+k:為	1	N2/The economy
+k:烈	1	N1/Graceful motion
+k:焦	1	N1/Taking responsibility
+k:然	1	N3/Shades of meaning
+k:焼	1	N2/Compound verbs: back, over, across
+k:照	1	N2/Suffixes: 的・性・化
+k:煩	1	N1/Fine distinctions
+k:煮	1	N2/Compound verbs: 込む
+k:熱	1	N3/Adverbs: degree
+k:燃	1	N2/Compound verbs: 見・打ち
+k:爆	1	N2/When disaster strikes
+k:父	1	N5/Family
+k:版	1	N2/Actions
+k:牛	1	N4/Out in nature
+k:物	1	N4/Begin, finish, overdo
+k:特	1	N4/Making it precise
+k:犬	1	N4/School life
+k:犯	1	N3/Loanwords with a twist
+k:状	1	N3/Abstract nouns: how things stand
+k:猛	1	N1/Causing an effect
+k:献	1	N1/Institutions
+k:猶	1	N1/Ways of telling
+k:獄	1	N1/Literature
+k:獲	1	N1/Statements
+k:率	1	N2/Nuance
+k:王	1	N3/Sound words: how it is done
+k:現	1	N3/Pairs: it happens, you do it
+k:球	1	N3/House and home
+k:理	1	N4/Plans and promises
+k:環	1	N2/Sound and feeling words
+k:甘	1	N2/People dealing with people
+k:甚	1	N1/Vivid adjectives
+k:生	1	N5/First words
+k:産	1	N3/Life and family
+k:用	1	N4/Plans and promises
+k:田	1	N4/Out in nature
+k:由	1	N3/Food and taste
+k:申	1	N3/Weather, land and water
+k:男	1	N5/Family
+k:町	1	N4/Everyday actions
+k:画	1	N4/Fun and events
+k:界	1	N4/World and society
+k:畏	1	N1/Illness and care
+k:留	1	N3/Easily confused: similar meaning
+k:畜	1	N2/Living things
+k:略	1	N2/Adverbs of attitude
+k:番	1	N4/Fun and events
+k:異	1	N2/Near-synonyms: verbs
+k:畳	1	N2/Verbs for hands and tools
+k:疎	1	N1/Problems in society
+k:疑	1	N3/Abstract nouns: the mind
+k:疫	1	N1/Illness and care
+k:疲	1	N2/Mind and heart
+k:病	1	N4/Humble and set phrases
+k:症	1	N1/Illness and care
+k:痴	1	N1/A life and a family
+k:療	1	N2/Health care and support
+k:癒	1	N1/Institutions
+k:発	1	N4/Town and travel
+k:登	1	N3/Adverbs: degree
+k:白	1	N5/People and feelings
+k:百	1	N5/Shopping
+k:益	1	N2/Business
+k:盛	1	N1/Planet and science
+k:盟	1	N1/Literary adverbs: time
+k:目	1	N5/Body and health
+k:盲	1	N1/Thinking it over
+k:直	1	N3/Compound verbs: each other and again
+k:相	1	N3/Relationships
+k:盾	1	N1/Argument
+k:省	1	N2/Actions
+k:看	1	N2/The economy
+k:県	1	N4/Body and care
+k:真	1	N4/What is it like?
+k:眺	1	N1/Light and weather
+k:着	1	N4/Begin, finish, overdo
+k:瞬	1	N1/Judging quality
+k:矛	1	N1/Argument
+k:知	1	N4/Two verbs in one
+k:短	1	N4/On the move
+k:矯	1	N1/Vivid adjectives
+k:石	1	N3/Weather, land and water
+k:砂	1	N2/Earth and climate
+k:研	1	N4/Around the house
+k:砕	1	N1/Idioms: effort
+k:砲	1	N1/The body in phrases
+k:破	1	N1/Institutions
+k:確	1	N3/Shades of meaning
+k:礎	1	N1/Literary adverbs: degree
+k:示	1	N3/Work and duties
+k:礼	1	N2/Character
+k:社	1	N4/Work and study
+k:祉	1	N1/Literature
+k:神	1	N3/Plants, creatures and farms
+k:祥	1	N1/Inside a company
+k:票	1	N2/Sound and feeling words
+k:禍	1	N1/Literary adverbs: manner
+k:福	1	N3/Feelings in action
+k:秀	1	N1/Literary adverbs: time
+k:私	1	N5/First words
+k:秋	1	N4/Daily life
+k:科	1	N3/Describing: finer adjectives
+k:秩	1	N1/Problems in society
+k:程	1	N3/Going places
+k:税	1	N2/Money matters
+k:稚	1	N1/Judging quality
+k:種	1	N3/Plants, creatures and farms
+k:稼	1	N1/Projects
+k:稿	1	N2/Screens and data
+k:穀	1	N1/Idioms: effort
+k:積	1	N3/Compound verbs: each other and again
+k:穏	1	N1/Movements of the heart
+k:穫	1	N1/Idioms: numbers
+k:究	1	N4/Working together
+k:空	1	N5/Weather and nature
+k:突	1	N3/Shades of meaning
+k:窃	1	N1/Idioms: people
+k:窮	1	N1/Idioms: situations
+k:立	1	N5/Useful verbs
+k:第	1	N2/Near-synonyms: adverbs
+k:等	1	N3/Money and shopping
+k:答	1	N4/Pairs you meet every day
+k:策	1	N2/Society
+k:算	1	N2/More compound verbs
+k:築	1	N2/Industry
+k:籍	1	N2/People and places
+k:米	1	N3/Describing: finer adjectives
+k:粉	1	N2/Compound verbs: back, over, across
+k:粋	1	N1/Arts and mastery
+k:粗	1	N1/Judging quality
+k:粛	1	N1/The body in phrases
+k:精	1	N3/Body and movement
+k:糾	1	N1/Movements of the heart
+k:約	1	N2/Business
+k:紋	1	N1/Taking responsibility
+k:納	1	N1/Making a case
+k:純	1	N2/Set phrases with 気 and the body
+k:紙	1	N4/Feelings and opinions
+k:紛	1	N1/Fine distinctions
+k:素	1	N2/Research
+k:索	1	N1/Thinking it over
+k:累	1	N1/Extent and measure
+k:細	1	N2/Living things
+k:終	1	N4/Begin, finish, overdo
+k:組	1	N3/Compound verbs: each other and again
+k:結	1	N3/Thought and change
+k:絞	1	N1/Light and weather
+k:給	1	N2/Business
+k:統	1	N2/Research
+k:絶	1	N3/In the kitchen
+k:継	1	N1/Learning and belief
+k:続	1	N3/Adverbs: time and order
+k:維	1	N1/Literature
+k:綻	1	N1/Institutions
+k:総	1	N2/Prefixes: size and rank
+k:締	1	N1/Statements
+k:編	1	N2/Compound verbs: 込む
+k:緩	1	N1/Rules and rights
+k:緯	1	N2/Near-synonyms: nouns
+k:緻	1	N1/Fine distinctions
+k:縁	1	N1/A life and a family
+k:縛	1	N1/Ways of telling
+k:縮	1	N1/The economy
+k:績	1	N2/Getting work done
+k:繁	1	N1/Rise and fall
+k:繊	1	N1/Arts and mastery
+k:織	1	N2/Inside the company
+k:罪	1	N3/Personality
+k:置	1	N3/Where exactly
+k:罰	1	N1/Rules and rights
+k:署	1	N2/Inside the company
+k:羅	1	N1/Extent and measure
+k:美	1	N3/Personality
+k:群	1	N2/Living things
+k:義	1	N2/Society
+k:習	1	N4/News and society
+k:翻	1	N1/Graceful motion
+k:老	1	N3/Life and family
+k:考	1	N4/Work and study
+k:者	1	N4/Family and people
+k:耐	1	N1/Good qualities
+k:耕	1	N2/Industry
+k:耳	1	N5/Body and health
+k:聞	1	N5/This and that
+k:聴	1	N1/Phrases adults use
+k:職	1	N3/At work
+k:肉	1	N4/Respectful speech
+k:肖	1	N1/Courtesy and ceremony
+k:肝	1	N1/Extent and measure
+k:育	1	N3/Describing: finer adjectives
+k:背	1	N3/Adverbs: time and order
+k:胞	1	N2/Living things
+k:能	1	N3/At work
+k:脅	1	N1/Causing an effect
+k:脈	1	N1/Thinking it over
+k:腐	1	N1/Learning and belief
+k:膨	1	N1/Argument
+k:臣	1	N2/Politics
+k:臨	1	N1/Idioms: effort
+k:自	1	N4/Plans and promises
+k:致	1	N1/Idioms: people
+k:興	1	N2/When disaster strikes
+k:舞	1	N3/Set phrases with ki and the body
+k:航	1	N2/Traffic and transport
+k:般	1	N2/Suffixes: 的・性・化
+k:船	1	N3/Pairs: it happens, you do it
+k:良	1	N3/Clothes and appearance
+k:色	1	N4/Making it precise
+k:花	1	N5/At home
+k:芸	1	N2/Arts and heritage
+k:若	1	N3/Life and family
+k:苦	1	N3/Subtle feelings
+k:英	1	N4/Humble and set phrases
+k:茶	1	N4/Around the house
+k:菌	1	N2/Living things
+k:華	1	N1/Vivid adjectives
+k:萎	1	N1/Institutions
+k:落	1	N3/Subtle feelings
+k:葉	1	N3/Sound words: how it is done
+k:著	1	N2/Nuance
+k:葬	1	N1/A life and a family
+k:蒸	1	N2/Matter and energy
+k:蓄	1	N1/Fine distinctions
+k:薄	1	N2/Verbs of change
+k:薦	1	N1/Actions
+k:薬	1	N4/Two verbs in one
+k:虐	1	N1/Problems in society
+k:虚	1	N1/Complicated feelings
+k:融	1	N1/The economy
+k:衆	1	N1/Literary adverbs: degree
+k:行	1	N5/Places
+k:術	1	N3/At the doctor's
+k:街	1	N2/Suffixes on nouns
+k:衛	1	N1/Arts and mastery
+k:衝	1	N1/Making a case
+k:衡	1	N1/Extent and measure
+k:表	1	N3/Pairs: it happens, you do it
+k:衰	1	N1/Illness and care
+k:裁	1	N1/Government
+k:裂	1	N1/Idioms: situations
+k:装	1	N2/Industry
+k:裏	1	N2/Compound verbs: back, over, across
+k:裕	1	N1/Thinking it over
+k:補	1	N2/Actions
+k:製	1	N2/Selling and serving
+k:襲	1	N1/Idioms: situations
+k:西	1	N5/Greetings for every moment
+k:要	1	N3/Adverbs: attitude and guess
+k:覆	1	N1/The body in phrases
+k:覇	1	N1/Diplomacy and conflict
+k:見	1	N5/Shopping
+k:規	1	N3/Shape, size and amount
+k:覚	1	N3/Easily confused: similar meaning
+k:親	1	N4/Family and people
+k:観	1	N3/In the kitchen
+k:角	1	N2/Shape, position and amount
+k:解	1	N3/Abstract nouns: the mind
+k:言	1	N5/In class
+k:訂	1	N2/In the news
+k:計	1	N4/School life
+k:討	1	N2/Prefixes: 再・未・不・非・無
+k:訓	1	N2/When disaster strikes
+k:託	1	N2/Work and contracts
+k:記	1	N3/Abstract nouns: the mind
+k:訟	1	N1/Courts and crime
+k:訪	1	N3/Going places
+k:設	1	N2/Health care and support
+k:許	1	N3/City and transport
+k:訴	1	N1/Courts and crime
+k:診	1	N2/Set phrases with 気 and the body
+k:証	1	N2/Police and courts
+k:詐	1	N1/Courts and crime
+k:評	1	N2/Linking formal text
+k:試	1	N4/Work and study
+k:話	1	N5/This and that
+k:該	1	N1/Rules and rights
+k:誇	1	N1/Statements
+k:誌	1	N2/The economy
+k:認	1	N3/At work
+k:誓	1	N1/Rules and rights
+k:語	1	N5/In class
+k:誠	1	N2/Character
+k:誤	1	N2/Research
+k:説	1	N4/Work and study
+k:読	1	N5/In class
+k:調	1	N3/In the kitchen
+k:談	1	N3/Talking and media
+k:請	1	N2/Money matters
+k:論	1	N3/Study and knowledge
+k:諦	1	N1/Actions
+k:諭	1	N1/Ways of telling
+k:諮	1	N1/Taking responsibility
+k:諸	1	N2/Prefixes: size and rank
+k:謙	1	N1/Government
+k:講	1	N2/Education and learning
+k:謝	1	N3/Sound words: feelings
+k:識	1	N3/Abstract nouns: the mind
+k:警	1	N3/Set phrases with ki and the body
+k:議	1	N3/Talking and media
+k:譲	1	N1/Diplomacy and conflict
+k:護	1	N1/Diplomacy and conflict
+k:象	1	N2/Suffixes: 的・性・化
+k:豪	1	N2/Judging things
+k:負	1	N3/Sport and winning
+k:財	1	N3/Plants, creatures and farms
+k:貢	1	N1/The economy
+k:販	1	N2/Selling and serving
+k:貪	1	N1/Bad qualities
+k:貫	1	N1/Idioms: effort
+k:責	1	N3/At the doctor's
+k:貴	1	N2/Judging things
+k:買	1	N5/This, that and which
+k:貸	1	N4/News and society
+k:費	1	N2/Business
+k:貿	1	N2/Traffic and transport
+k:賃	1	N2/Inside the company
+k:賄	1	N1/Courts and crime
+k:資	1	N3/Body and movement
+k:賊	1	N1/Ways of telling
+k:賛	1	N3/Clothes and appearance
+k:賠	1	N1/Inside a company
+k:質	1	N4/Shops and clothes
+k:赤	1	N4/Family and people
+k:走	1	N4/Polite speech
+k:起	1	N4/Doing it, or it happens
+k:超	1	N2/Prefixes: size and rank
+k:足	1	N5/Body and health
+k:跡	1	N2/Arts and heritage
+k:路	1	N3/City and transport
+k:践	1	N1/Projects
+k:踏	1	N1/Phrases adults use
+k:躍	1	N1/Making a case
+k:身	1	N3/Easily confused: same sound
+k:車	1	N5/Getting around
+k:軌	1	N1/Planet and science
+k:軍	1	N2/Between nations
+k:転	1	N4/Town and travel
+k:軽	1	N4/What is it like?
+k:輸	1	N2/Mind and heart
+k:辞	1	N3/Going places
+k:辱	1	N1/Courtesy and ceremony
+k:辺	1	N2/Shape, position and amount
+k:迅	1	N1/Learning and belief
+k:迎	1	N3/Money and shopping
+k:近	1	N4/Making it precise
+k:返	1	N3/Compound verbs: movement and contact
+k:迫	1	N1/Courts and crime
+k:追	1	N3/Compound verbs: out and in
+k:退	1	N3/Subtle feelings
+k:送	1	N4/Daily life
+k:逆	1	N2/People dealing with people
+k:透	1	N1/Rise and fall
+k:逐	1	N1/Literary adverbs: manner
+k:途	1	N3/Easily confused: same sound
+k:通	1	N4/Two verbs in one
+k:逝	1	N1/Courtesy and ceremony
+k:速	1	N3/Adverbs: time and order
+k:造	1	N2/Industry
+k:連	1	N3/Loanwords with a twist
+k:逮	1	N1/Courtesy and ceremony
+k:週	1	N5/Days of the month
+k:進	1	N3/Study and knowledge
+k:逸	1	N1/Graceful motion
+k:遂	1	N1/Institutions
+k:遅	1	N3/Going places
+k:遇	1	N2/Inside the company
+k:遊	1	N4/Respectful speech
+k:運	1	N4/Town and travel
+k:過	1	N3/Abstract nouns: how things stand
+k:道	1	N5/Getting around
+k:達	1	N3/Where exactly
+k:違	1	N3/Compound verbs: movement and contact
+k:遠	1	N4/Polite speech
+k:遣	1	N2/Inside the company
+k:適	1	N3/Describing: finer adjectives
+k:遭	1	N1/The body in phrases
+k:遮	1	N1/Causing an effect
+k:遵	1	N1/Rules and rights
+k:遷	1	N1/Inside a company
+k:選	1	N3/Society and rules
+k:遺	1	N1/Illness and care
+k:還	1	N1/Phrases adults use
+k:邪	1	N1/Good qualities
+k:部	1	N4/Daily life
+k:郷	1	N1/Complicated feelings
+k:都	1	N4/Plans and promises
+k:配	1	N3/Loanwords with a twist
+k:酷	1	N1/Bad qualities
+k:酸	1	N2/Matter and energy
+k:醜	1	N1/Inside a company
+k:醸	1	N1/Rise and fall
+k:釈	1	N1/Making a case
+k:重	1	N4/Health and the body
+k:野	1	N4/Humble and set phrases
+k:金	1	N5/Calendar
+k:鈍	1	N2/Nuance
+k:鉄	1	N4/News and society
+k:銀	1	N4/On the move
+k:銃	1	N1/Inside a company
+k:鋭	1	N2/Nuance
+k:錯	1	N1/Thinking it over
+k:鍛	1	N1/Literature
+k:鑑	1	N1/Arts and mastery
+k:長	1	N5/Describing things
+k:門	1	N4/Polite speech
+k:閉	1	N4/On the move
+k:開	1	N4/Shops and clothes
+k:閑	1	N1/Fine distinctions
+k:間	1	N5/Time
+k:関	1	N3/Relationships
+k:閣	1	N1/Government
+k:閥	1	N1/Government
+k:閲	1	N1/Good qualities
+k:防	1	N2/Police and courts
+k:阻	1	N1/Actions
+k:降	1	N3/Body and movement
+k:限	1	N3/Food and taste
+k:院	1	N4/Body and care
+k:陣	1	N1/Projects
+k:除	1	N3/Personality
+k:陥	1	N1/Causing an effect
+k:陰	1	N1/Idioms: people
+k:陳	1	N1/Idioms: numbers
+k:陶	1	N2/Arts and heritage
+k:陸	1	N2/Earth and climate
+k:険	1	N3/Adverbs: attitude and guess
+k:隆	1	N1/Rise and fall
+k:隊	1	N2/Between nations
+k:随	1	N1/Literature
+k:隔	1	N1/Graceful motion
+k:際	1	N3/Plants, creatures and farms
+k:障	1	N1/Phrases adults use
+k:雅	1	N1/Bad qualities
+k:集	1	N4/Daily life
+k:雇	1	N2/Work and contracts
+k:雑	1	N3/House and home
+k:難	1	N3/Society and rules
+k:雨	1	N5/Weather and nature
+k:電	1	N5/At home
+k:需	1	N2/Business
+k:露	1	N1/Light and weather
+k:青	1	N4/Body and care
+k:静	1	N3/Personality
+k:非	1	N3/At the doctor's
+k:面	1	N3/At work
+k:音	1	N4/School life
+k:響	1	N2/Suffixes on nouns
+k:頂	1	N2/Shape, position and amount
+k:順	1	N2/Judging things
+k:頑	1	N1/Statements
+k:頭	1	N4/Doing it, or it happens
+k:頻	1	N1/Extent and measure
+k:頼	1	N3/Relationships
+k:題	1	N4/More verb pairs
+k:額	1	N2/Prefixes: size and rank
+k:顔	1	N4/More verb pairs
+k:顕	1	N1/Fine distinctions
+k:類	1	N3/Sound words: feelings
+k:顧	1	N1/Taking responsibility
+k:風	1	N4/World and society
+k:飛	1	N3/Easily confused: same sound
+k:食	1	N5/Places
+k:飢	1	N1/Complicated feelings
+k:飯	1	N4/House and furniture
+k:飲	1	N5/Every day
+k:飽	1	N1/Movements of the heart
+k:養	1	N2/Education and learning
+k:館	1	N4/Town and travel
+k:首	1	N3/Set phrases with ki and the body
+k:駅	1	N5/Places
+k:騒	1	N2/Judging things
+k:験	1	N4/Work and study
+k:騰	1	N1/The economy
+k:高	1	N5/Shopping
+k:魂	1	N1/Learning and belief
+k:魅	1	N1/Actions
+k:魚	1	N5/Food and drink
+k:鮮	1	N1/Graceful motion
+k:鳥	1	N4/Out in nature
+k:黒	1	N4/Daily life
+k:黙	1	N1/Statements
+k:齢	1	N2/People and places
+p:EK:いらっしゃいませ	1	EK/Konbini
+p:EK:お会計お願いします	1	EK/Eating out
+p:EK:お大事に	1	EK/Clinic and pharmacy
+p:EK:お次の方どうぞ	1	EK/Supermarket
+p:EK:お決まりですか	1	EK/Eating out
+p:EK:お箸はお付けしますか	1	EK/Konbini
+p:EK:お通し	1	EK/Eating out
+p:EK:お願いします	1	EK/Konbini
+p:EK:こちらです	1	EK/Supermarket
+p:EK:このバスは駅に行きますか	1	EK/Bus
+p:EK:この電車は新宿に止まりますか	1	EK/Station
+p:EK:これください	1	EK/Konbini
+p:EK:ごちそうさまでした	1	EK/Eating out
+p:EK:とりあえず生で	1	EK/Eating out
+p:EK:どうされましたか	1	EK/Clinic and pharmacy
+p:EK:まもなく電車がまいります	1	EK/Station
+p:EK:アレルギーがあります	1	EK/Clinic and pharmacy
+p:EK:カードで	1	EK/Konbini
+p:EK:セルフレジ	1	EK/Supermarket
+p:EK:チャージしたいんですけど	1	EK/Station
+p:EK:バス停	1	EK/Bus
+p:EK:ポイントカードはお持ちですか	1	EK/Konbini
+p:EK:レシートは大丈夫です	1	EK/Konbini
+p:EK:レジ袋	1	EK/Supermarket
+p:EK:一日三回	1	EK/Clinic and pharmacy
+p:EK:両替	1	EK/Bus
+p:EK:乗り換え	1	EK/Station
+p:EK:人身事故	1	EK/Station
+p:EK:何名様ですか	1	EK/Eating out
+p:EK:何番線ですか	1	EK/Station
+p:EK:保険証はお持ちですか	1	EK/Clinic and pharmacy
+p:EK:別々で	1	EK/Eating out
+p:EK:前乗り	1	EK/Bus
+p:EK:割引	1	EK/Supermarket
+p:EK:半額	1	EK/Supermarket
+p:EK:卵はどこですか	1	EK/Supermarket
+p:EK:各駅停車	1	EK/Station
+p:EK:喉が痛いんです	1	EK/Clinic and pharmacy
+p:EK:売り切れです	1	EK/Supermarket
+p:EK:年齢確認をお願いします	1	EK/Konbini
+p:EK:快速	1	EK/Station
+p:EK:改札	1	EK/Station
+p:EK:整理券をお取りください	1	EK/Bus
+p:EK:次、止まります	1	EK/Bus
+p:EK:温めますか	1	EK/Konbini
+p:EK:熱があるんです	1	EK/Clinic and pharmacy
+p:EK:発車します	1	EK/Bus
+p:EK:税込	1	EK/Supermarket
+p:EK:袋はご利用ですか	1	EK/Konbini
+p:EK:賞味期限	1	EK/Supermarket
+p:EK:降ります	1	EK/Bus
+p:EK:食券	1	EK/Eating out
+p:EK:食後	1	EK/Clinic and pharmacy
+p:EK:黄色い線の内側	1	EK/Station
+p:TK:うける	1	TK/Reacting like a local
+p:TK:うそ	1	TK/Reacting like a local
+p:TK:お世話になっております	1	TK/Work talk
+p:TK:お先に失礼します	1	TK/Work talk
+p:TK:お疲れ様です	1	TK/Work talk
+p:TK:かも	1	TK/Softening
+p:TK:じゃん	1	TK/Shrinking words
+p:TK:すいません	1	TK/Softening
+p:TK:だよね	1	TK/Reacting like a local
+p:TK:だるい	1	TK/Around Tokyo
+p:TK:ちょっと	1	TK/Softening
+p:TK:っす	1	TK/Work talk
+p:TK:っていうか	1	TK/Shrinking words
+p:TK:とりま	1	TK/Making plans
+p:TK:なるほどね	1	TK/Reacting like a local
+p:TK:なる早で	1	TK/Work talk
+p:TK:ぶっちゃけ	1	TK/Around Tokyo
+p:TK:へえ	1	TK/Reacting like a local
+p:TK:まじで	1	TK/Reacting like a local
+p:TK:また今度	1	TK/Making plans
+p:TK:みたいな	1	TK/Softening
+p:TK:めっちゃ	1	TK/Making plans
+p:TK:やばい	1	TK/Reacting like a local
+p:TK:よろしくお願いします	1	TK/Work talk
+p:TK:りょ	1	TK/Making plans
+p:TK:わかんない	1	TK/Shrinking words
+p:TK:エモい	1	TK/Around Tokyo
+p:TK:オール	1	TK/Around Tokyo
+p:TK:サブスク	1	TK/Around Tokyo
+p:TK:チンする	1	TK/Around Tokyo
+p:TK:一応	1	TK/Softening
+p:TK:何してんの	1	TK/Shrinking words
+p:TK:全然いいよ	1	TK/Making plans
+p:TK:大丈夫です	1	TK/Softening
+p:TK:微妙	1	TK/Softening
+p:TK:悪いけど	1	TK/Softening
+p:TK:承知しました	1	TK/Work talk
+p:TK:推し	1	TK/Around Tokyo
+p:TK:検討します	1	TK/Work talk
+p:TK:知らない	1	TK/Shrinking words
+p:TK:確かに	1	TK/Reacting like a local
+p:TK:空いてる	1	TK/Making plans
+p:TK:終電	1	TK/Around Tokyo
+p:TK:行かなきゃ	1	TK/Shrinking words
+p:TK:行けたら行く	1	TK/Making plans
+p:TK:買っとくね	1	TK/Shrinking words
+p:TK:食べちゃった	1	TK/Shrinking words
+p:TK:飲み行かない	1	TK/Making plans
+s:a-densha	1
+s:a-konbini	1
+s:a-supa	1
+s:m-aji	1
+s:m-ame	1
+s:m-atsui	1
+s:m-chikai	1
+s:m-daijobu	1
+s:m-diet	1
+s:m-doko	1
+s:m-golf	1
+s:m-gyokan	1
+s:m-henji	1
+s:m-hihyo	1
+s:m-hitotsu	1
+s:m-ikku	1
+s:m-kaigi	1
+s:m-kanpai	1
+s:m-karita	1
+s:m-katazuke	1
+s:m-kaze	1
+s:m-keigo	1
+s:m-ketsumatsu	1
+s:m-kitan	1
+s:m-konbini	1
+s:m-mayotta	1
+s:m-mute	1
+s:m-nebou	1
+s:m-nichiyo	1
+s:m-nijikai	1
+s:m-osaki	1
+s:m-osusume	1
+s:m-purezento	1
+s:m-purin	1
+s:m-ryori	1
+s:m-shakojirei	1
+s:m-shashin	1
+s:m-shiken	1
+s:m-shinchoku	1
+s:m-shuden	1
+s:m-tetsugaku	1
+s:m-tsumaranai	1
+s:m-wasure	1
+v:Tシャツ:ティーシャツ	1	N5/Things around you
+v:あいにく:あいにく	1	N2/Nuance
+v:あえて:あえて	1	N2/Near-synonyms: adverbs
+v:あげる:あげる	1	N5/Useful verbs
+v:あさって:あさって	1	N5/Time
+v:あそこ:あそこ	1	N5/Places
+v:あたかも:あたかも	1	N1/Literary adverbs: degree
+v:あちら:あちら	1	N5/This, that and which
+v:あっさり:あっさり	1	N3/Sound words: how it looks
+v:あなた:あなた	1	N5/First words
+v:あの:あの	1	N5/This, that and which
+v:あまり:あまり	1	N5/Linking it together
+v:あらかじめ:あらかじめ	1	N1/Fine distinctions
+v:ありがとう:ありがとう	1	N5/First words
+v:ある:ある	1	N5/Where things are
+v:あるいは:あるいは	1	N2/Linking formal text
+v:あれ:あれ	1	N5/This and that
+v:いい:いい	1	N5/Describing things
+v:いいえ:いいえ	1	N5/First words
+v:いかが:いかが	1	N4/Respectful speech
+v:いかに:いかに	1	N1/Fine distinctions
+v:いかにも:いかにも	1	N1/Literary adverbs: degree
+v:いきなり:いきなり	1	N3/Adverbs: time and order
+v:いくつ:いくつ	1	N5/Numbers
+v:いくら:いくら	1	N5/Numbers
+v:いささか:いささか	1	N1/Literary adverbs: degree
+v:いじめる:いじめる	1	N4/Everyday actions
+v:いずれ:いずれ	1	N2/Near-synonyms: adverbs
+v:いたす:いたす	1	N4/Humble and set phrases
+v:いただきます:いただきます	1	N5/Greetings for every moment
+v:いただく:いただく	1	N4/Polite speech
+v:いち早く:いちはやく	1	N1/Literary adverbs: time
+v:いっせいに:いっせいに	1	N2/Nuance
+v:いっそ:いっそ	1	N3/Adverbs: attitude and guess
+v:いってきます:いってきます	1	N5/Greetings for every moment
+v:いってらっしゃい:いってらっしゃい	1	N5/Greetings for every moment
+v:いつ:いつ	1	N5/Time
+v:いつか:いつか	1	N3/Adverbs: time and order
+v:いつの間にか:いつのまにか	1	N3/Adverbs: time and order
+v:いつまでも:いつまでも	1	N3/Adverbs: time and order
+v:いつも:いつも	1	N5/Linking it together
+v:いとこ:いとこ	1	N5/People and countries
+v:いらいら:いらいら	1	N3/Sound words: feelings
+v:いらだつ:いらだつ	1	N1/Movements of the heart
+v:いらっしゃる:いらっしゃる	1	N4/Polite speech
+v:いる:いる	1	N5/Where things are
+v:いわゆる:いわゆる	1	N2/Nuance
+v:うっかり:うっかり	1	N3/Sound words: how it is done
+v:うとうと:うとうと	1	N3/Sound words: how it is done
+v:うどん:うどん	1	N5/At the café
+v:うなずく:うなずく	1	N3/Body and movement
+v:うぬぼれる:うぬぼれる	1	N1/Movements of the heart
+v:うまい:うまい	1	N4/What is it like?
+v:うるさい:うるさい	1	N5/Adjectives and colours
+v:うろうろ:うろうろ	1	N3/Sound words: how it is done
+v:うんざり:うんざり	1	N3/Sound words: feelings
+v:おいくつ:おいくつ	1	N5/Counting things
+v:おいしい:おいしい	1	N5/At the table
+v:おいでになる:おいでになる	1	N4/Respectful speech
+v:おかげさまで:おかげさまで	1	N4/Humble and set phrases
+v:おかしい:おかしい	1	N4/What is it like?
+v:おかず:おかず	1	N3/Food and taste
+v:おじいさん:おじいさん	1	N5/Family
+v:おじさん:おじさん	1	N5/People and countries
+v:おそらく:おそらく	1	N3/Adverbs: attitude and guess
+v:おっしゃる:おっしゃる	1	N4/Polite speech
+v:おととい:おととい	1	N5/Time
+v:おととし:おととし	1	N5/Months and holidays
+v:おにぎり:おにぎり	1	N5/At the café
+v:おはようございます:おはようございます	1	N5/Greetings for every moment
+v:おばあさん:おばあさん	1	N5/Family
+v:おばさん:おばさん	1	N5/People and countries
+v:おびただしい:おびただしい	1	N1/Fine distinctions
+v:おめでとうございます:おめでとうございます	1	N5/Greetings for every moment
+v:おもちゃ:おもちゃ	1	N4/Around the house
+v:おもむろに:おもむろに	1	N1/Literary adverbs: manner
+v:おやすみなさい:おやすみなさい	1	N5/Greetings for every moment
+v:およそ:およそ	1	N3/Adverbs: degree
+v:および:および	1	N2/Linking formal text
+v:おる:おる	1	N4/Humble and set phrases
+v:お世話になりました:おせわになりました	1	N4/Humble and set phrases
+v:お互いに:おたがいに	1	N3/Adverbs: attitude and guess
+v:お亡くなりになる:おなくなりになる	1	N4/Respectful speech
+v:お代わり:おかわり	1	N4/Food in detail
+v:お休みになる:おやすみになる	1	N4/Respectful speech
+v:お元気ですか:おげんきですか	1	N5/Greetings for every moment
+v:お兄さん:おにいさん	1	N5/Family
+v:お先に:おさきに	1	N4/Humble and set phrases
+v:お入りください:おはいりください	1	N4/Respectful speech
+v:お召しになる:おめしになる	1	N4/Respectful speech
+v:お名前:おなまえ	1	N4/Respectful speech
+v:お土産:おみやげ	1	N4/Town and travel
+v:お姉さん:おねえさん	1	N5/Family
+v:お子さん:おこさん	1	N5/People and countries
+v:お子様:おこさま	1	N4/Respectful speech
+v:お孫さん:おまごさん	1	N4/Respectful speech
+v:お宅:おたく	1	N4/Polite speech
+v:お客さん:おきゃくさん	1	N4/Family and people
+v:お客様:おきゃくさま	1	N4/Respectful speech
+v:お寺:おてら	1	N4/Town and travel
+v:お巡りさん:おまわりさん	1	N5/People and countries
+v:お帰りなさい:おかえりなさい	1	N5/Greetings for every moment
+v:お年寄り:おとしより	1	N4/Health and the body
+v:お弁当:おべんとう	1	N5/At the table
+v:お待たせしました:おまたせしました	1	N4/Humble and set phrases
+v:お待ちください:おまちください	1	N4/Respectful speech
+v:お得:おとく	1	N3/Money and shopping
+v:お手洗い:おてあらい	1	N5/People and countries
+v:お掛けください:おかけください	1	N4/Respectful speech
+v:お正月:おしょうがつ	1	N5/Months and holidays
+v:お母さん:おかあさん	1	N5/Family
+v:お湯:おゆ	1	N5/At the café
+v:お父さん:おとうさん	1	N5/Family
+v:お皿:おさら	1	N5/At the table
+v:お目にかかる:おめにかかる	1	N4/Humble and set phrases
+v:お目にかける:おめにかける	1	N4/Humble and set phrases
+v:お礼:おれい	1	N4/Polite speech
+v:お祝い:おいわい	1	N4/Humble and set phrases
+v:お腹:おなか	1	N5/Body and health
+v:お腹がすく:おなかがすく	1	N3/Food and taste
+v:お茶:おちゃ	1	N5/Food and drink
+v:お菓子:おかし	1	N5/Food and drink
+v:お見えになる:おみえになる	1	N4/Respectful speech
+v:お見舞い:おみまい	1	N4/Body and care
+v:お邪魔します:おじゃまします	1	N4/Humble and set phrases
+v:お酒:おさけ	1	N5/Food and drink
+v:お金:おかね	1	N5/Shopping
+v:お釣り:おつり	1	N4/Shops and clothes
+v:お願いします:おねがいします	1	N5/First words
+v:お風呂:おふろ	1	N5/At home
+v:かえって:かえって	1	N2/Nuance
+v:かける:かける	1	N5/More things to do
+v:かしこまりました:かしこまりました	1	N4/Humble and set phrases
+v:かじる:かじる	1	N3/Food and taste
+v:かっこいい:かっこいい	1	N5/Adjectives and colours
+v:かっと:かっと	1	N3/Sound words: feelings
+v:かつて:かつて	1	N1/Literary adverbs: time
+v:かなり:かなり	1	N3/Adverbs: degree
+v:かねて:かねて	1	N1/Literary adverbs: time
+v:かばん:かばん	1	N5/This and that
+v:かぶる:かぶる	1	N5/Clothes and colours
+v:かゆい:かゆい	1	N3/At the doctor's
+v:からかう:からかう	1	N3/Feelings in action
+v:かわいい:かわいい	1	N5/People and feelings
+v:かわいそう:かわいそう	1	N4/What is it like?
+v:がっかり:がっかり	1	N3/Sound words: feelings
+v:がらがら:がらがら	1	N3/Sound words: how it looks
+v:きちんと:きちんと	1	N3/Sound words: how it is done
+v:きっかけ:きっかけ	1	N2/Near-synonyms: nouns
+v:きっと:きっと	1	N4/Making it precise
+v:きっぱり:きっぱり	1	N2/Sound and feeling words
+v:きつい:きつい	1	N3/Describing: finer adjectives
+v:きょろきょろ:きょろきょろ	1	N3/Sound words: how it is done
+v:きらきら:きらきら	1	N3/Sound words: how it looks
+v:きれい:きれい	1	N5/People and feelings
+v:ぎこちない:ぎこちない	1	N1/Vivid adjectives
+v:ぎっしり:ぎっしり	1	N3/Sound words: how it looks
+v:ぎりぎり:ぎりぎり	1	N3/Sound words: how it looks
+v:くしゃみ:くしゃみ	1	N3/At the doctor's
+v:くすくす:くすくす	1	N3/Sound words: feelings
+v:くたくた:くたくた	1	N3/Sound words: feelings
+v:くださる:くださる	1	N4/Polite speech
+v:くよくよ:くよくよ	1	N2/Sound and feeling words
+v:くれぐれも:くれぐれも	1	N1/Literary adverbs: manner
+v:くれる:くれる	1	N5/More things to do
+v:ぐっすり:ぐっすり	1	N3/Sound words: how it is done
+v:ぐったり:ぐったり	1	N2/Sound and feeling words
+v:けたたましい:けたたましい	1	N1/Vivid adjectives
+v:けち:けち	1	N3/Personality
+v:けなす:けなす	1	N1/Ways of telling
+v:けれども:けれども	1	N4/Making it precise
+v:げらげら:げらげら	1	N3/Sound words: feelings
+v:こう:こう	1	N5/Little words
+v:ここ:ここ	1	N5/Places
+v:こちら:こちら	1	N5/This, that and which
+v:こちらこそ:こちらこそ	1	N4/Humble and set phrases
+v:こっそり:こっそり	1	N3/Sound words: how it is done
+v:こっち:こっち	1	N5/This, that and which
+v:ことごとく:ことごとく	1	N1/Fine distinctions
+v:こなす:こなす	1	N1/Projects
+v:この:この	1	N5/This, that and which
+v:この間:このあいだ	1	N4/How and when
+v:この頃:このごろ	1	N4/How and when
+v:これ:これ	1	N5/This and that
+v:こんな:こんな	1	N5/This, that and which
+v:こんにちは:こんにちは	1	N5/First words
+v:こんばんは:こんばんは	1	N5/Greetings for every moment
+v:ごく:ごく	1	N2/Near-synonyms: adverbs
+v:ございます:ございます	1	N4/Humble and set phrases
+v:ごちそう:ごちそう	1	N4/Food in detail
+v:ごちそうさま:ごちそうさま	1	N5/Greetings for every moment
+v:ごちゃごちゃ:ごちゃごちゃ	1	N2/Sound and feeling words
+v:ごまかす:ごまかす	1	N1/Ways of telling
+v:ごみ:ごみ	1	N4/Around the house
+v:ごみ箱:ごみばこ	1	N4/Around the house
+v:ごめんください:ごめんください	1	N5/Greetings for every moment
+v:ごめんなさい:ごめんなさい	1	N5/Greetings for every moment
+v:ごろごろ:ごろごろ	1	N3/Sound words: how it is done
+v:ご主人:ごしゅじん	1	N5/People and countries
+v:ご存じ:ごぞんじ	1	N4/Polite speech
+v:ご家族:ごかぞく	1	N4/Respectful speech
+v:ご無沙汰:ごぶさた	1	N1/Courtesy and ceremony
+v:ご覧ください:ごらんください	1	N4/Respectful speech
+v:ご覧になる:ごらんになる	1	N4/Respectful speech
+v:ご遠慮ください:ごえんりょください	1	N4/Humble and set phrases
+v:ご飯:ごはん	1	N5/Food and drink
+v:ささやく:ささやく	1	N1/Ways of telling
+v:さすが:さすが	1	N2/Adverbs of attitude
+v:さぞ:さぞ	1	N1/Literary adverbs: degree
+v:さっき:さっき	1	N4/How and when
+v:さっさと:さっさと	1	N2/Sound and feeling words
+v:さっと:さっと	1	N3/Sound words: how it is done
+v:さっぱり:さっぱり	1	N3/Sound words: how it looks
+v:さほど:さほど	1	N1/Literary adverbs: degree
+v:さまよう:さまよう	1	N1/Graceful motion
+v:さも:さも	1	N1/Literary adverbs: degree
+v:さようなら:さようなら	1	N5/Greetings for every moment
+v:さらに:さらに	1	N2/Linking formal text
+v:ざあざあ:ざあざあ	1	N3/Sound words: how it looks
+v:ざっと:ざっと	1	N3/Sound words: how it is done
+v:しかし:しかし	1	N5/Little words
+v:しかも:しかも	1	N2/Linking formal text
+v:しくしく:しくしく	1	N3/Sound words: feelings
+v:したがって:したがって	1	N2/Linking formal text
+v:しっかり:しっかり	1	N4/How and when
+v:しつこい:しつこい	1	N3/Personality
+v:しとしと:しとしと	1	N3/Sound words: how it looks
+v:しとやか:しとやか	1	N1/Good qualities
+v:しばしば:しばしば	1	N2/Adverbs of attitude
+v:しばらく:しばらく	1	N3/Shades of meaning
+v:しぶとい:しぶとい	1	N1/Vivid adjectives
+v:しみじみ:しみじみ	1	N2/Sound and feeling words
+v:しゃがむ:しゃがむ	1	N3/Body and movement
+v:しゃべる:しゃべる	1	N3/Easily confused: similar meaning
+v:じきに:じきに	1	N2/Adverbs of attitude
+v:じっと:じっと	1	N3/Sound words: how it is done
+v:じめじめ:じめじめ	1	N2/Sound and feeling words
+v:じゃあ:じゃあ	1	N5/Linking it together
+v:すがすがしい:すがすがしい	1	N1/Vivid adjectives
+v:すぐ:すぐ	1	N5/Linking it together
+v:すこぶる:すこぶる	1	N1/Literary adverbs: degree
+v:すごい:すごい	1	N5/Adjectives and colours
+v:すっかり:すっかり	1	N4/How and when
+v:すっきり:すっきり	1	N3/Sound words: how it looks
+v:すでに:すでに	1	N2/Near-synonyms: adverbs
+v:すなわち:すなわち	1	N2/Linking formal text
+v:すみません:すみません	1	N5/First words
+v:する:する	1	N5/Every day
+v:すると:すると	1	N4/Joining and measuring
+v:すれ違う:すれちがう	1	N3/Compound verbs: movement and contact
+v:ずいぶん:ずいぶん	1	N3/Adverbs: degree
+v:ずっと:ずっと	1	N4/Making it precise
+v:ずらり:ずらり	1	N2/Sound and feeling words
+v:ずるい:ずるい	1	N3/Personality
+v:せいぜい:せいぜい	1	N3/Adverbs: degree
+v:せせらぎ:せせらぎ	1	N1/Light and weather
+v:せっかく:せっかく	1	N3/Shades of meaning
+v:せめて:せめて	1	N3/Adverbs: attitude and guess
+v:ぜひ:ぜひ	1	N4/How and when
+v:そう:そう	1	N5/Little words
+v:そこ:そこ	1	N5/Places
+v:そして:そして	1	N5/Linking it together
+v:そそっかしい:そそっかしい	1	N2/Character
+v:そちら:そちら	1	N5/This, that and which
+v:そっけない:そっけない	1	N1/Vivid adjectives
+v:そっと:そっと	1	N3/Sound words: how it is done
+v:その:その	1	N5/This, that and which
+v:そのため:そのため	1	N2/Linking formal text
+v:その上:そのうえ	1	N2/Linking formal text
+v:そば:そば	1	N5/Around the block
+v:それ:それ	1	N5/This and that
+v:それから:それから	1	N5/Linking it together
+v:それで:それで	1	N4/Joining and measuring
+v:それでは:それでは	1	N5/Little words
+v:それとも:それとも	1	N4/Joining and measuring
+v:それに:それに	1	N4/Joining and measuring
+v:そろそろ:そろそろ	1	N4/How and when
+v:そわそわ:そわそわ	1	N2/Sound and feeling words
+v:そんな:そんな	1	N5/This, that and which
+v:ぞっと:ぞっと	1	N2/Sound and feeling words
+v:たいてい:たいてい	1	N5/Little words
+v:たくさん:たくさん	1	N5/Linking it together
+v:たくましい:たくましい	1	N1/Vivid adjectives
+v:ただいま:ただいま	1	N5/Greetings for every moment
+v:ただし:ただし	1	N2/Linking formal text
+v:たちまち:たちまち	1	N2/Near-synonyms: adverbs
+v:たった今:たったいま	1	N3/Adverbs: time and order
+v:たっぷり:たっぷり	1	N3/Sound words: how it looks
+v:たとえ:たとえ	1	N2/Adverbs of attitude
+v:たどたどしい:たどたどしい	1	N1/Vivid adjectives
+v:たびたび:たびたび	1	N3/Adverbs: time and order
+v:たまたま:たまたま	1	N3/Shades of meaning
+v:たまに:たまに	1	N4/How and when
+v:ためらう:ためらう	1	N1/Movements of the heart
+v:だいたい:だいたい	1	N4/Making it precise
+v:だから:だから	1	N4/Making it precise
+v:だめ:だめ	1	N4/What is it like?
+v:だらしない:だらしない	1	N3/Personality
+v:だるい:だるい	1	N3/At the doctor's
+v:だんだん:だんだん	1	N5/Little words
+v:ちっとも:ちっとも	1	N4/How and when
+v:ちなみに:ちなみに	1	N2/Linking formal text
+v:ちゃんと:ちゃんと	1	N3/Sound words: how it is done
+v:ちょうど:ちょうど	1	N5/Telling the time
+v:ちょっと:ちょっと	1	N5/Linking it together
+v:ちらっと:ちらっと	1	N2/Sound and feeling words
+v:つい:つい	1	N3/Shades of meaning
+v:ついに:ついに	1	N3/Adverbs: time and order
+v:つかむ:つかむ	1	N3/Easily confused: similar meaning
+v:つくづく:つくづく	1	N1/Literary adverbs: manner
+v:つける:つける	1	N5/Useful verbs
+v:つぶやく:つぶやく	1	N1/Ways of telling
+v:つまらない:つまらない	1	N5/People and feelings
+v:つまり:つまり	1	N3/Adverbs: attitude and guess
+v:てきぱき:てきぱき	1	N3/Sound words: how it is done
+v:てっきり:てっきり	1	N1/Literary adverbs: degree
+v:できる:できる	1	N5/More things to do
+v:できるだけ:できるだけ	1	N4/How and when
+v:でございます:でございます	1	N4/Humble and set phrases
+v:ですから:ですから	1	N5/Little words
+v:では:では	1	N5/Little words
+v:でも:でも	1	N5/Linking it together
+v:とうとう:とうとう	1	N4/How and when
+v:とがめる:とがめる	1	N1/Ways of telling
+v:ところが:ところが	1	N2/Linking formal text
+v:ところで:ところで	1	N4/Joining and measuring
+v:とっさに:とっさに	1	N1/Literary adverbs: time
+v:とても:とても	1	N5/Linking it together
+v:とにかく:とにかく	1	N3/Adverbs: attitude and guess
+v:とりあえず:とりあえず	1	N2/Nuance
+v:とりわけ:とりわけ	1	N1/Literary adverbs: degree
+v:とんでもない:とんでもない	1	N3/Describing: finer adjectives
+v:どう:どう	1	N5/Linking it together
+v:どういたしまして:どういたしまして	1	N5/Greetings for every moment
+v:どうして:どうして	1	N5/Linking it together
+v:どうしても:どうしても	1	N3/Adverbs: attitude and guess
+v:どうせ:どうせ	1	N3/Adverbs: attitude and guess
+v:どうぞ:どうぞ	1	N5/Greetings for every moment
+v:どうぞよろしく:どうぞよろしく	1	N5/Greetings for every moment
+v:どうにか:どうにか	1	N2/Adverbs of attitude
+v:どうも:どうも	1	N5/Greetings for every moment
+v:どうやら:どうやら	1	N3/Adverbs: attitude and guess
+v:どきどき:どきどき	1	N3/Sound words: feelings
+v:どこ:どこ	1	N5/Places
+v:どこか:どこか	1	N5/Around the block
+v:どちら:どちら	1	N5/This, that and which
+v:どっち:どっち	1	N5/This, that and which
+v:どなた:どなた	1	N5/This, that and which
+v:どの:どの	1	N5/This, that and which
+v:どれ:どれ	1	N5/This and that
+v:どんどん:どんどん	1	N4/How and when
+v:どんな:どんな	1	N5/This, that and which
+v:ない:ない	1	N5/Adjectives and colours
+v:なお:なお	1	N2/Linking formal text
+v:なおさら:なおさら	1	N1/Literary adverbs: degree
+v:なかなか:なかなか	1	N4/Making it precise
+v:なさる:なさる	1	N4/Polite speech
+v:なじる:なじる	1	N1/Ways of telling
+v:なぜ:なぜ	1	N5/Little words
+v:なぜなら:なぜなら	1	N2/Linking formal text
+v:なる:なる	1	N5/Useful verbs
+v:なるべく:なるべく	1	N3/Shades of meaning
+v:なるほど:なるほど	1	N3/Adverbs: attitude and guess
+v:なんとか:なんとか	1	N2/Adverbs of attitude
+v:にぎやか:にぎやか	1	N5/People and feelings
+v:にこにこ:にこにこ	1	N3/Sound words: feelings
+v:にっこり:にっこり	1	N3/Sound words: feelings
+v:にやにや:にやにや	1	N3/Sound words: feelings
+v:にらむ:にらむ	1	N3/Easily confused: similar meaning
+v:にわかに:にわかに	1	N1/Literary adverbs: time
+v:ぬるい:ぬるい	1	N5/Adjectives and colours
+v:のんき:のんき	1	N3/Personality
+v:のんびり:のんびり	1	N3/Sound words: how it is done
+v:はい:はい	1	N5/First words
+v:はかどる:はかどる	1	N1/Projects
+v:はっきり:はっきり	1	N4/How and when
+v:はっと:はっと	1	N3/Sound words: feelings
+v:はらはら:はらはら	1	N3/Sound words: feelings
+v:ばったり:ばったり	1	N3/Sound words: how it is done
+v:ばらばら:ばらばら	1	N3/Sound words: how it looks
+v:ひげ:ひげ	1	N4/Health and the body
+v:ひしひしと:ひしひしと	1	N1/Literary adverbs: manner
+v:ひたすら:ひたすら	1	N1/Fine distinctions
+v:ひっそり:ひっそり	1	N2/Sound and feeling words
+v:ひとえに:ひとえに	1	N1/Literary adverbs: degree
+v:ひとまず:ひとまず	1	N2/Near-synonyms: adverbs
+v:ひどい:ひどい	1	N4/What is it like?
+v:ひらがな:ひらがな	1	N5/School and hobbies
+v:ひるむ:ひるむ	1	N1/Movements of the heart
+v:びしょびしょ:びしょびしょ	1	N3/Sound words: how it looks
+v:びっくり:びっくり	1	N3/Sound words: feelings
+v:ぴかぴか:ぴかぴか	1	N3/Sound words: how it looks
+v:ぴったり:ぴったり	1	N3/Sound words: how it looks
+v:ふらふら:ふらふら	1	N3/Sound words: how it is done
+v:ふわふわ:ふわふわ	1	N3/Sound words: how it looks
+v:ぶかぶか:ぶかぶか	1	N3/Sound words: how it looks
+v:ぶつぶつ:ぶつぶつ	1	N2/Sound and feeling words
+v:ぶらぶら:ぶらぶら	1	N3/Sound words: how it is done
+v:へとへと:へとへと	1	N3/Sound words: feelings
+v:べたべた:べたべた	1	N3/Sound words: how it looks
+v:ぺこぺこ:ぺこぺこ	1	N3/Sound words: feelings
+v:ぺらぺら:ぺらぺら	1	N3/Sound words: how it is done
+v:ほうき:ほうき	1	N3/House and home
+v:ほか:ほか	1	N5/Little words
+v:ほっと:ほっと	1	N3/Sound words: feelings
+v:ほとんど:ほとんど	1	N4/Making it precise
+v:ほのめかす:ほのめかす	1	N1/Causing an effect
+v:ほぼ:ほぼ	1	N3/Adverbs: degree
+v:ぼろぼろ:ぼろぼろ	1	N3/Sound words: how it looks
+v:ぼんやり:ぼんやり	1	N3/Sound words: how it is done
+v:まあまあ:まあまあ	1	N3/Sound words: how it looks
+v:まさか:まさか	1	N3/Shades of meaning
+v:まさしく:まさしく	1	N1/Literary adverbs: degree
+v:まして:まして	1	N1/Literary adverbs: degree
+v:ますます:ますます	1	N3/Shades of meaning
+v:まず:まず	1	N4/How and when
+v:まずい:まずい	1	N5/At the table
+v:また:また	1	N5/Little words
+v:または:または	1	N4/Joining and measuring
+v:まだ:まだ	1	N5/Linking it together
+v:まっすぐ:まっすぐ	1	N5/Linking it together
+v:まったく:まったく	1	N3/Adverbs: degree
+v:まな板:まないた	1	N3/In the kitchen
+v:まるで:まるで	1	N2/Adverbs of attitude
+v:みかん:みかん	1	N5/At the café
+v:みずみずしい:みずみずしい	1	N1/Vivid adjectives
+v:みっともない:みっともない	1	N3/Describing: finer adjectives
+v:みんな:みんな	1	N5/This, that and which
+v:むしろ:むしろ	1	N3/Adverbs: attitude and guess
+v:めきめき:めきめき	1	N2/Sound and feeling words
+v:めったに:めったに	1	N3/Adverbs: degree
+v:めまい:めまい	1	N3/At the doctor's
+v:もう:もう	1	N5/Linking it together
+v:もうすぐ:もうすぐ	1	N4/How and when
+v:もし:もし	1	N4/Making it precise
+v:もしかすると:もしかすると	1	N3/Adverbs: attitude and guess
+v:もしもし:もしもし	1	N5/Greetings for every moment
+v:もたらす:もたらす	1	N1/Causing an effect
+v:もたれる:もたれる	1	N1/Graceful motion
+v:もちろん:もちろん	1	N5/Little words
+v:もったいない:もったいない	1	N3/Describing: finer adjectives
+v:もっと:もっと	1	N5/Shopping
+v:もっとも:もっとも	1	N2/Linking formal text
+v:もっぱら:もっぱら	1	N1/Fine distinctions
+v:もどかしい:もどかしい	1	N1/Complicated feelings
+v:もはや:もはや	1	N1/Literary adverbs: degree
+v:もらう:もらう	1	N5/Useful verbs
+v:やがて:やがて	1	N3/Adverbs: time and order
+v:やっと:やっと	1	N4/Making it precise
+v:やっぱり:やっぱり	1	N4/How and when
+v:やはり:やはり	1	N3/Adverbs: attitude and guess
+v:やむを得ない:やむをえない	1	N2/Judging things
+v:やめる:やめる	1	N4/Working together
+v:やや:やや	1	N2/Near-synonyms: adverbs
+v:やり直す:やりなおす	1	N3/Compound verbs: each other and again
+v:やる:やる	1	N5/More things to do
+v:ゆうべ:ゆうべ	1	N5/Telling the time
+v:ゆっくり:ゆっくり	1	N5/Linking it together
+v:ゆったり:ゆったり	1	N2/Sound and feeling words
+v:ようやく:ようやく	1	N3/Adverbs: time and order
+v:よく:よく	1	N5/Linking it together
+v:よみがえる:よみがえる	1	N1/Graceful motion
+v:より:より	1	N3/Adverbs: degree
+v:よろしい:よろしい	1	N4/Respectful speech
+v:りんご:りんご	1	N5/Food and drink
+v:わがまま:わがまま	1	N3/Personality
+v:わくわく:わくわく	1	N3/Sound words: feelings
+v:わざと:わざと	1	N3/Shades of meaning
+v:わざわざ:わざわざ	1	N2/Near-synonyms: adverbs
+v:わずか:わずか	1	N3/Adverbs: degree
+v:わめく:わめく	1	N1/Ways of telling
+v:わりに:わりに	1	N3/Adverbs: degree
+v:わんわん:わんわん	1	N3/Sound words: feelings
+v:アイスクリーム:アイスクリーム	1	N5/At the café
+v:アイデア:アイデア	1	N3/Loanwords with a twist
+v:アクセサリー:アクセサリー	1	N4/Shops and clothes
+v:アクセス:アクセス	1	N2/Screens and data
+v:アニメ:アニメ	1	N4/Fun and events
+v:アパート:アパート	1	N5/At home
+v:アメリカ:アメリカ	1	N5/People and countries
+v:アルバイト:アルバイト	1	N4/Working together
+v:アンケート:アンケート	1	N3/Loanwords with a twist
+v:イギリス:イギリス	1	N5/People and countries
+v:イメージ:イメージ	1	N3/Loanwords with a twist
+v:インターネット:インターネット	1	N5/Things around you
+v:エアコン:エアコン	1	N5/Things around you
+v:エスカレーター:エスカレーター	1	N5/Things around you
+v:エラー:エラー	1	N2/Screens and data
+v:エレベーター:エレベーター	1	N5/Things around you
+v:カタカナ:カタカナ	1	N5/School and hobbies
+v:カメラ:カメラ	1	N5/Free time
+v:カレー:カレー	1	N5/At the table
+v:カンニング:カンニング	1	N3/Loanwords with a twist
+v:カーテン:カーテン	1	N4/House and furniture
+v:カード:カード	1	N4/Shops and clothes
+v:ガス:ガス	1	N4/House and furniture
+v:ガソリン:ガソリン	1	N4/On the move
+v:ガソリンスタンド:ガソリンスタンド	1	N4/On the move
+v:キャンセル:キャンセル	1	N3/Loanwords with a twist
+v:キロ:キロ	1	N5/Counters
+v:ギター:ギター	1	N5/Free time
+v:クラス:クラス	1	N5/School and hobbies
+v:クリスマス:クリスマス	1	N5/Months and holidays
+v:クレーム:クレーム	1	N3/Loanwords with a twist
+v:グラス:グラス	1	N5/At the café
+v:グラム:グラム	1	N5/Counters
+v:グループ:グループ	1	N3/Loanwords with a twist
+v:ケーキ:ケーキ	1	N5/At the café
+v:ゲーム:ゲーム	1	N5/Things around you
+v:コップ:コップ	1	N5/At the table
+v:コピー:コピー	1	N5/Things around you
+v:コンサート:コンサート	1	N4/Fun and events
+v:コンセント:コンセント	1	N3/Loanwords with a twist
+v:コンビニ:コンビニ	1	N5/Things around you
+v:コート:コート	1	N5/Clothes and colours
+v:コーヒー:コーヒー	1	N5/Food and drink
+v:サイズ:サイズ	1	N4/Shops and clothes
+v:サイン:サイン	1	N3/Loanwords with a twist
+v:サッカー:サッカー	1	N5/School and hobbies
+v:サラダ:サラダ	1	N5/At the café
+v:サンダル:サンダル	1	N4/Shops and clothes
+v:サンドイッチ:サンドイッチ	1	N5/At the café
+v:サービス:サービス	1	N3/Loanwords with a twist
+v:シャツ:シャツ	1	N5/Clothes and colours
+v:シャワー:シャワー	1	N5/Every day
+v:ジャム:ジャム	1	N4/Food in detail
+v:ジュース:ジュース	1	N5/At the café
+v:スカート:スカート	1	N5/Clothes and colours
+v:スキー:スキー	1	N4/Fun and events
+v:スケジュール:スケジュール	1	N3/Loanwords with a twist
+v:ステーキ:ステーキ	1	N4/Food in detail
+v:ストレス:ストレス	1	N3/Loanwords with a twist
+v:ストーブ:ストーブ	1	N5/Things around you
+v:スプーン:スプーン	1	N5/At the table
+v:スポーツ:スポーツ	1	N5/Free time
+v:スマホ:スマホ	1	N5/Things around you
+v:スマート:スマート	1	N3/Loanwords with a twist
+v:スリッパ:スリッパ	1	N5/Things around you
+v:スーパー:スーパー	1	N5/Things around you
+v:スープ:スープ	1	N5/At the café
+v:ズボン:ズボン	1	N5/Clothes and colours
+v:セーター:セーター	1	N5/Clothes and colours
+v:ゼロ:ゼロ	1	N5/Counting things
+v:ソファ:ソファ	1	N4/House and furniture
+v:ソフト:ソフト	1	N2/Screens and data
+v:ソース:ソース	1	N4/Food in detail
+v:タクシー:タクシー	1	N5/Getting around
+v:チャンス:チャンス	1	N3/Loanwords with a twist
+v:チョコレート:チョコレート	1	N5/At the café
+v:チーズ:チーズ	1	N5/At the café
+v:テスト:テスト	1	N5/School and hobbies
+v:テニス:テニス	1	N5/School and hobbies
+v:テレビ:テレビ	1	N5/At home
+v:テンション:テンション	1	N3/Loanwords with a twist
+v:テーブル:テーブル	1	N5/At home
+v:デパート:デパート	1	N5/Places
+v:データ:データ	1	N2/Screens and data
+v:トイレ:トイレ	1	N5/Places
+v:トマト:トマト	1	N5/At the café
+v:ドア:ドア	1	N5/At home
+v:ナイフ:ナイフ	1	N5/At the table
+v:ニュース:ニュース	1	N5/Things around you
+v:ネクタイ:ネクタイ	1	N5/Things around you
+v:ノート:ノート	1	N5/This and that
+v:ハンカチ:ハンカチ	1	N5/Things around you
+v:ハンバーグ:ハンバーグ	1	N4/Food in detail
+v:バス:バス	1	N5/Getting around
+v:バター:バター	1	N5/At the table
+v:バナナ:バナナ	1	N5/At the café
+v:バランス:バランス	1	N3/Loanwords with a twist
+v:パスポート:パスポート	1	N4/On the move
+v:パソコン:パソコン	1	N5/Things around you
+v:パン:パン	1	N5/Food and drink
+v:パンフレット:パンフレット	1	N3/Loanwords with a twist
+v:パン屋:パンや	1	N5/Around the block
+v:パーティー:パーティー	1	N5/Free time
+v:ビール:ビール	1	N5/At the café
+v:ピアノ:ピアノ	1	N5/School and hobbies
+v:ピンク:ピンク	1	N5/Adjectives and colours
+v:フォーク:フォーク	1	N5/At the table
+v:フランス:フランス	1	N5/People and countries
+v:プレゼント:プレゼント	1	N5/School and hobbies
+v:プール:プール	1	N5/Free time
+v:ベッド:ベッド	1	N5/At home
+v:ペン:ペン	1	N5/Things around you
+v:ページ:ページ	1	N5/Things around you
+v:ホテル:ホテル	1	N5/Things around you
+v:ホーム:ホーム	1	N4/On the move
+v:ボタン:ボタン	1	N5/Things around you
+v:ポケット:ポケット	1	N5/Things around you
+v:マナー:マナー	1	N3/Loanwords with a twist
+v:マンション:マンション	1	N3/Loanwords with a twist
+v:メディア:メディア	1	N2/Screens and data
+v:メニュー:メニュー	1	N5/At the café
+v:メートル:メートル	1	N5/Counters
+v:メール:メール	1	N5/Things around you
+v:ユニーク:ユニーク	1	N3/Loanwords with a twist
+v:ラジオ:ラジオ	1	N5/Free time
+v:ラーメン:ラーメン	1	N5/At the café
+v:リサイクル:リサイクル	1	N3/Loanwords with a twist
+v:ルール:ルール	1	N3/Loanwords with a twist
+v:レジ:レジ	1	N4/Shops and clothes
+v:レストラン:レストラン	1	N5/At the table
+v:レベル:レベル	1	N3/Loanwords with a twist
+v:レポート:レポート	1	N4/School life
+v:ワイン:ワイン	1	N5/At the café
+v:一:いち	1	N5/Numbers
+v:一か月:いっかげつ	1	N5/Months and holidays
+v:一つ:ひとつ	1	N5/Numbers
+v:一万:いちまん	1	N5/Counting things
+v:一人:ひとり	1	N5/Numbers
+v:一人で:ひとりで	1	N5/Little words
+v:一冊:いっさつ	1	N5/Counters
+v:一刀両断:いっとうりょうだん	1	N1/Idioms: numbers
+v:一分:いっぷん	1	N5/Telling the time
+v:一匹:いっぴき	1	N5/Counters
+v:一向に:いっこうに	1	N1/Literary adverbs: degree
+v:一喜一憂:いっきいちゆう	1	N1/Idioms: numbers
+v:一回:いっかい	1	N5/Counters
+v:一層:いっそう	1	N2/Near-synonyms: adverbs
+v:一年:いちねん	1	N5/Telling the time
+v:一心不乱:いっしんふらん	1	N1/Idioms: numbers
+v:一応:いちおう	1	N2/Nuance
+v:一戸建て:いっこだて	1	N3/House and home
+v:一方:いっぽう	1	N2/Linking formal text
+v:一日:ついたち	1	N5/Days of the month
+v:一日中:いちにちじゅう	1	N5/Days of the month
+v:一時:いちじ	1	N5/Telling the time
+v:一時的:いちじてき	1	N2/Suffixes: 的・性・化
+v:一時間:いちじかん	1	N5/Telling the time
+v:一月:いちがつ	1	N5/Months and holidays
+v:一朝一夕:いっちょういっせき	1	N1/Idioms: numbers
+v:一期一会:いちごいちえ	1	N1/Idioms: numbers
+v:一本:いっぽん	1	N5/Counters
+v:一杯:いっぱい	1	N5/Counters
+v:一概に:いちがいに	1	N1/Literary adverbs: degree
+v:一段と:いちだんと	1	N2/Adverbs of attitude
+v:一気に:いっきに	1	N2/Adverbs of attitude
+v:一番:いちばん	1	N5/Linking it together
+v:一目瞭然:いちもくりょうぜん	1	N1/Idioms: numbers
+v:一石二鳥:いっせきにちょう	1	N1/Idioms: numbers
+v:一網打尽:いちもうだじん	1	N1/Idioms: numbers
+v:一緒に:いっしょに	1	N5/Linking it together
+v:一線を画す:いっせんをかくす	1	N1/Phrases adults use
+v:一般的:いっぱんてき	1	N2/Suffixes: 的・性・化
+v:一触即発:いっしょくそくはつ	1	N1/Idioms: numbers
+v:一週間:いっしゅうかん	1	N5/Telling the time
+v:一進一退:いっしんいったい	1	N1/Idioms: numbers
+v:一部始終:いちぶしじゅう	1	N1/Idioms: numbers
+v:一長一短:いっちょういったん	1	N1/Idioms: numbers
+v:丁寧:ていねい	1	N4/Making it precise
+v:七:なな	1	N5/Numbers
+v:七つ:ななつ	1	N5/Counting things
+v:七日:なのか	1	N5/Days of the month
+v:七時:しちじ	1	N5/Telling the time
+v:七月:しちがつ	1	N5/Months and holidays
+v:七転び八起き:ななころびやおき	1	N1/Idioms: numbers
+v:七転八倒:しちてんばっとう	1	N1/Idioms: numbers
+v:万:まん	1	N5/Numbers
+v:丈夫:じょうぶ	1	N5/Adjectives and colours
+v:三:さん	1	N5/Numbers
+v:三つ:みっつ	1	N5/Numbers
+v:三人:さんにん	1	N5/Counting things
+v:三分:さんぷん	1	N5/Telling the time
+v:三千:さんぜん	1	N5/Counting things
+v:三日:みっか	1	N5/Days of the month
+v:三日坊主:みっかぼうず	1	N1/Idioms: numbers
+v:三月:さんがつ	1	N5/Months and holidays
+v:三本:さんぼん	1	N5/Counters
+v:三百:さんびゃく	1	N5/Counting things
+v:上:うえ	1	N5/Where things are
+v:上がる:あがる	1	N4/Doing it, or it happens
+v:上げる:あげる	1	N4/Doing it, or it happens
+v:上司:じょうし	1	N3/Work and duties
+v:上品:じょうひん	1	N3/Clothes and appearance
+v:上回る:うわまわる	1	N1/Extent and measure
+v:上手:じょうず	1	N5/People and feelings
+v:上着:うわぎ	1	N5/Clothes and colours
+v:下:した	1	N5/Where things are
+v:下がる:さがる	1	N4/Doing it, or it happens
+v:下げる:さげる	1	N4/Doing it, or it happens
+v:下品:げひん	1	N3/Clothes and appearance
+v:下回る:したまわる	1	N1/Extent and measure
+v:下手:へた	1	N5/People and feelings
+v:下着:したぎ	1	N4/Shops and clothes
+v:下落:げらく	1	N1/The economy
+v:下請け:したうけ	1	N1/Inside a company
+v:不便:ふべん	1	N5/Adjectives and colours
+v:不公平:ふこうへい	1	N2/Prefixes: 再・未・不・非・無
+v:不可欠:ふかけつ	1	N1/Judging quality
+v:不可能:ふかのう	1	N2/Prefixes: 再・未・不・非・無
+v:不合格:ふごうかく	1	N3/Study and knowledge
+v:不器用:ぶきよう	1	N3/Personality
+v:不安:ふあん	1	N3/Subtle feelings
+v:不平:ふへい	1	N2/Prefixes: 再・未・不・非・無
+v:不思議:ふしぎ	1	N3/Describing: finer adjectives
+v:不意に:ふいに	1	N1/Literary adverbs: time
+v:不景気:ふけいき	1	N2/The economy
+v:不況:ふきょう	1	N2/The economy
+v:不満:ふまん	1	N2/Mind and heart
+v:不眠不休:ふみんふきゅう	1	N1/Idioms: effort
+v:不祥事:ふしょうじ	1	N1/Inside a company
+v:不自由:ふじゆう	1	N2/Prefixes: 再・未・不・非・無
+v:不要:ふよう	1	N2/Prefixes: 再・未・不・非・無
+v:不規則:ふきそく	1	N2/Prefixes: 再・未・不・非・無
+v:不足:ふそく	1	N2/Shape, position and amount
+v:与党:よとう	1	N2/Politics
+v:世代:せだい	1	N2/People and places
+v:世帯:せたい	1	N2/People and places
+v:世界:せかい	1	N4/World and society
+v:世紀:せいき	1	N4/News and society
+v:世論:よろん	1	N2/In the news
+v:世論調査:よろんちょうさ	1	N2/In the news
+v:世間:せけん	1	N1/Problems in society
+v:両方:りょうほう	1	N4/Joining and measuring
+v:両替:りょうがえ	1	N3/Going places
+v:両親:りょうしん	1	N5/Family
+v:並ぶ:ならぶ	1	N5/More things to do
+v:並べる:ならべる	1	N5/More things to do
+v:中:なか	1	N5/Where things are
+v:中国:ちゅうごく	1	N5/People and countries
+v:中国語:ちゅうごくご	1	N5/People and countries
+v:中央:ちゅうおう	1	N3/Where exactly
+v:中学校:ちゅうがっこう	1	N5/School and hobbies
+v:中年:ちゅうねん	1	N3/Life and family
+v:中断:ちゅうだん	1	N2/Getting work done
+v:中枢:ちゅうすう	1	N1/Government
+v:中止:ちゅうし	1	N4/Working together
+v:丸い:まるい	1	N5/Describing things
+v:主:おも	1	N3/Describing: finer adjectives
+v:主人公:しゅじんこう	1	N1/Literature
+v:主催:しゅさい	1	N1/Courtesy and ceremony
+v:主張:しゅちょう	1	N1/Argument
+v:主権:しゅけん	1	N1/Government
+v:主観的:しゅかんてき	1	N2/Suffixes: 的・性・化
+v:乏しい:とぼしい	1	N2/Nuance
+v:乗り換える:のりかえる	1	N4/Town and travel
+v:乗り物:のりもの	1	N4/On the move
+v:乗り越える:のりこえる	1	N3/Compound verbs: movement and contact
+v:乗り越す:のりこす	1	N4/Begin, finish, overdo
+v:乗り遅れる:のりおくれる	1	N4/Two verbs in one
+v:乗る:のる	1	N5/Getting around
+v:乗客:じょうきゃく	1	N3/City and transport
+v:九:きゅう	1	N5/Numbers
+v:九つ:ここのつ	1	N5/Counting things
+v:九日:ここのか	1	N5/Days of the month
+v:九時:くじ	1	N5/Telling the time
+v:九月:くがつ	1	N5/Months and holidays
+v:乱す:みだす	1	N1/Causing an effect
+v:乱れる:みだれる	1	N2/Verbs of change
+v:乱暴:らんぼう	1	N3/Personality
+v:乾かす:かわかす	1	N4/More verb pairs
+v:乾く:かわく	1	N4/Daily life
+v:乾杯:かんぱい	1	N4/Food in detail
+v:予定:よてい	1	N4/Plans and promises
+v:予算:よさん	1	N2/Business
+v:予約:よやく	1	N4/Town and travel
+v:予習:よしゅう	1	N4/Work and study
+v:予防:よぼう	1	N2/Health care and support
+v:争点:そうてん	1	N1/Making a case
+v:事件:じけん	1	N3/Society and rules
+v:事務所:じむしょ	1	N4/Working together
+v:事実:じじつ	1	N3/Abstract nouns: how things stand
+v:事情:じじょう	1	N3/Abstract nouns: how things stand
+v:事態:じたい	1	N2/Near-synonyms: nouns
+v:事故:じこ	1	N4/World and society
+v:二:に	1	N5/Numbers
+v:二つ:ふたつ	1	N5/Numbers
+v:二の足を踏む:にのあしをふむ	1	N1/Phrases adults use
+v:二人:ふたり	1	N5/Numbers
+v:二十四日:にじゅうよっか	1	N5/Days of the month
+v:二十日:はつか	1	N5/Days of the month
+v:二十歳:はたち	1	N5/Counting things
+v:二日:ふつか	1	N5/Days of the month
+v:二月:にがつ	1	N5/Months and holidays
+v:二束三文:にそくさんもん	1	N1/Idioms: numbers
+v:二階:にかい	1	N5/Counters
+v:五:ご	1	N5/Numbers
+v:五つ:いつつ	1	N5/Counting things
+v:五分:ごふん	1	N5/Telling the time
+v:五日:いつか	1	N5/Days of the month
+v:五月:ごがつ	1	N5/Months and holidays
+v:五里霧中:ごりむちゅう	1	N1/Idioms: situations
+v:些細:ささい	1	N1/Judging quality
+v:亡くなる:なくなる	1	N4/More verb pairs
+v:亡命:ぼうめい	1	N1/Diplomacy and conflict
+v:交互に:こうごに	1	N1/Literary adverbs: manner
+v:交代:こうたい	1	N3/Work and duties
+v:交差点:こうさてん	1	N5/Getting around
+v:交換:こうかん	1	N2/Selling and serving
+v:交渉:こうしょう	1	N2/Business
+v:交番:こうばん	1	N5/Places
+v:交通:こうつう	1	N4/On the move
+v:交通費:こうつうひ	1	N2/Suffixes on nouns
+v:京都:きょうと	1	N5/People and countries
+v:人:ひと	1	N5/First words
+v:人々:ひとびと	1	N4/News and society
+v:人事:じんじ	1	N2/Inside the company
+v:人件費:じんけんひ	1	N2/Suffixes on nouns
+v:人口:じんこう	1	N4/World and society
+v:人工知能:じんこうちのう	1	N2/Screens and data
+v:人形:にんぎょう	1	N4/Around the house
+v:人柄:ひとがら	1	N1/Good qualities
+v:人生:じんせい	1	N3/Life and family
+v:人生観:じんせいかん	1	N2/Suffixes on nouns
+v:人脈:じんみゃく	1	N1/Inside a company
+v:今:いま	1	N5/Time
+v:今にも:いまにも	1	N3/Adverbs: time and order
+v:今年:ことし	1	N5/Calendar
+v:今度:こんど	1	N4/How and when
+v:今日:きょう	1	N5/Time
+v:今晩:こんばん	1	N5/Time
+v:今月:こんげつ	1	N5/Calendar
+v:今朝:けさ	1	N5/Time
+v:今週:こんしゅう	1	N5/Calendar
+v:介入:かいにゅう	1	N1/Diplomacy and conflict
+v:介護:かいご	1	N2/Health care and support
+v:仏教:ぶっきょう	1	N2/Arts and heritage
+v:仕上げる:しあげる	1	N3/Compound verbs: each other and again
+v:仕事:しごと	1	N5/Every day
+v:仕入れる:しいれる	1	N2/Selling and serving
+v:仕方がない:しかたがない	1	N2/Set phrases with 気 and the body
+v:付き合う:つきあう	1	N4/Two verbs in one
+v:付く:つく	1	N4/Doing it, or it happens
+v:付和雷同:ふわらいどう	1	N1/Idioms: people
+v:付近:ふきん	1	N2/Shape, position and amount
+v:代わりに:かわりに	1	N4/How and when
+v:代表:だいひょう	1	N3/Sport and winning
+v:代表的:だいひょうてき	1	N2/Suffixes: 的・性・化
+v:以上:いじょう	1	N4/Joining and measuring
+v:以下:いか	1	N4/Joining and measuring
+v:以内:いない	1	N4/Joining and measuring
+v:以外:いがい	1	N4/Joining and measuring
+v:以心伝心:いしんでんしん	1	N1/Idioms: people
+v:仮に:かりに	1	N2/Adverbs of attitude
+v:仮定:かてい	1	N2/Research
+v:仮説:かせつ	1	N2/Research
+v:仰ぐ:あおぐ	1	N1/Actions
+v:仲がいい:なかがいい	1	N4/What is it like?
+v:仲間:なかま	1	N3/Relationships
+v:任せる:まかせる	1	N3/Work and duties
+v:企てる:くわだてる	1	N1/Causing an effect
+v:企業:きぎょう	1	N2/Business
+v:企画:きかく	1	N2/Getting work done
+v:伏線:ふくせん	1	N1/Literature
+v:休み:やすみ	1	N5/Calendar
+v:休む:やすむ	1	N5/Every day
+v:会う:あう	1	N5/Free time
+v:会員制:かいいんせい	1	N2/Suffixes on nouns
+v:会場:かいじょう	1	N4/Working together
+v:会社:かいしゃ	1	N5/Places
+v:会社員:かいしゃいん	1	N5/First words
+v:会話:かいわ	1	N4/School life
+v:会談:かいだん	1	N2/Between nations
+v:会議:かいぎ	1	N4/Plans and promises
+v:伝える:つたえる	1	N4/More verb pairs
+v:伝わる:つたわる	1	N4/More verb pairs
+v:伝承:でんしょう	1	N1/Learning and belief
+v:伝統:でんとう	1	N2/Arts and heritage
+v:伝言:でんごん	1	N3/Talking and media
+v:伺う:うかがう	1	N4/Humble and set phrases
+v:似る:にる	1	N4/Everyday actions
+v:似合う:にあう	1	N4/Two verbs in one
+v:但し書き:ただしがき	1	N1/Rules and rights
+v:佇む:たたずむ	1	N1/Graceful motion
+v:位置:いち	1	N3/Where exactly
+v:低い:ひくい	1	N5/Describing things
+v:住む:すむ	1	N5/Useful verbs
+v:住宅:じゅうたく	1	N3/House and home
+v:住宅街:じゅうたくがい	1	N2/Suffixes on nouns
+v:住所:じゅうしょ	1	N4/Around the house
+v:住民:じゅうみん	1	N2/People and places
+v:体:からだ	1	N5/Body and health
+v:体力:たいりょく	1	N3/Sport and winning
+v:体温:たいおん	1	N4/Health and the body
+v:体積:たいせき	1	N2/Shape, position and amount
+v:体重:たいじゅう	1	N4/Health and the body
+v:何:なに	1	N5/This and that
+v:何か:なにか	1	N5/Around the block
+v:何となく:なんとなく	1	N3/Adverbs: attitude and guess
+v:何も:なにも	1	N5/Around the block
+v:何人:なんにん	1	N5/Counting things
+v:何分:なんぷん	1	N5/Telling the time
+v:何卒:なにとぞ	1	N1/Literary adverbs: time
+v:何日:なんにち	1	N5/Days of the month
+v:何時:なんじ	1	N5/Telling the time
+v:何曜日:なんようび	1	N5/Days of the month
+v:何月:なんがつ	1	N5/Months and holidays
+v:何歳:なんさい	1	N5/Counting things
+v:何語:なにご	1	N5/People and countries
+v:余り:あまり	1	N2/Shape, position and amount
+v:余る:あまる	1	N3/Shape, size and amount
+v:余剰:よじょう	1	N1/Extent and measure
+v:余命:よめい	1	N1/Illness and care
+v:余生:よせい	1	N1/A life and a family
+v:余裕:よゆう	1	N2/Shape, position and amount
+v:余計:よけい	1	N2/Judging things
+v:余計に:よけいに	1	N3/Adverbs: degree
+v:余韻:よいん	1	N1/Literature
+v:作り上げる:つくりあげる	1	N2/More compound verbs
+v:作り出す:つくりだす	1	N3/Compound verbs: out and in
+v:作る:つくる	1	N5/Useful verbs
+v:作品:さくひん	1	N2/Arts and heritage
+v:作文:さくぶん	1	N5/In class
+v:作業:さぎょう	1	N3/Work and duties
+v:作者:さくしゃ	1	N2/Arts and heritage
+v:使い分ける:つかいわける	1	N2/Compound verbs: back, over, across
+v:使う:つかう	1	N5/Useful verbs
+v:例えば:たとえば	1	N4/How and when
+v:供給:きょうきゅう	1	N2/Business
+v:依存症:いぞんしょう	1	N1/Illness and care
+v:依頼:いらい	1	N2/Getting work done
+v:価値:かち	1	N3/Thought and change
+v:価値観:かちかん	1	N2/Suffixes on nouns
+v:価格:かかく	1	N3/Money and shopping
+v:侮る:あなどる	1	N1/Movements of the heart
+v:侵害:しんがい	1	N1/Rules and rights
+v:侵略:しんりゃく	1	N1/Diplomacy and conflict
+v:便利:べんり	1	N5/People and feelings
+v:促す:うながす	1	N2/Society
+v:促進:そくしん	1	N1/Projects
+v:保存:ほぞん	1	N2/Screens and data
+v:保育:ほいく	1	N2/Health care and support
+v:保証:ほしょう	1	N2/Work and contracts
+v:保護:ほご	1	N2/Earth and climate
+v:保険:ほけん	1	N2/Money matters
+v:信じる:しんじる	1	N3/Relationships
+v:信仰:しんこう	1	N1/Learning and belief
+v:信号:しんごう	1	N4/On the move
+v:信用:しんよう	1	N3/Abstract nouns: the mind
+v:信頼:しんらい	1	N3/Abstract nouns: the mind
+v:修了:しゅうりょう	1	N3/Easily confused: same sound
+v:修正:しゅうせい	1	N3/Easily confused: same sound
+v:修理:しゅうり	1	N4/Around the house
+v:俳優:はいゆう	1	N2/Arts and heritage
+v:個:こ	1	N5/Counters
+v:個人:こじん	1	N2/People and places
+v:個人情報:こじんじょうほう	1	N2/Screens and data
+v:倍:ばい	1	N4/Joining and measuring
+v:倒す:たおす	1	N4/Doing it, or it happens
+v:倒れる:たおれる	1	N4/Body and care
+v:倒産:とうさん	1	N2/The economy
+v:候補:こうほ	1	N2/Politics
+v:借りる:かりる	1	N5/Useful verbs
+v:借金:しゃっきん	1	N3/Money and shopping
+v:値上げ:ねあげ	1	N2/The economy
+v:値下げ:ねさげ	1	N2/The economy
+v:値段:ねだん	1	N4/Shops and clothes
+v:倫理:りんり	1	N1/Learning and belief
+v:偉い:えらい	1	N3/Describing: finer adjectives
+v:偏り:かたより	1	N1/Problems in society
+v:偏る:かたよる	1	N2/Near-synonyms: verbs
+v:偏見:へんけん	1	N1/Thinking it over
+v:停戦:ていせん	1	N1/Diplomacy and conflict
+v:停滞:ていたい	1	N2/The economy
+v:停留所:ていりゅうじょ	1	N2/Traffic and transport
+v:停車:ていしゃ	1	N2/Traffic and transport
+v:停電:ていでん	1	N3/House and home
+v:健やか:すこやか	1	N1/Fine distinctions
+v:健全:けんぜん	1	N1/Illness and care
+v:健康:けんこう	1	N3/At the doctor's
+v:健康診断:けんこうしんだん	1	N2/Health care and support
+v:偶像:ぐうぞう	1	N1/Learning and belief
+v:傍若無人:ぼうじゃくぶじん	1	N1/Idioms: people
+v:傑作:けっさく	1	N1/Literature
+v:傘:かさ	1	N5/This and that
+v:傘下:さんか	1	N1/Inside a company
+v:備える:そなえる	1	N2/Actions
+v:催促:さいそく	1	N2/Business
+v:傲慢:ごうまん	1	N1/Bad qualities
+v:傷:きず	1	N3/At the doctor's
+v:傾く:かたむく	1	N2/Verbs of change
+v:傾向:けいこう	1	N2/Society
+v:働き方:はたらきかた	1	N4/Work and study
+v:働き過ぎる:はたらきすぎる	1	N4/Begin, finish, overdo
+v:働く:はたらく	1	N5/Every day
+v:僕:ぼく	1	N4/Family and people
+v:儀式:ぎしき	1	N1/Learning and belief
+v:億:おく	1	N4/News and society
+v:儚い:はかない	1	N1/Vivid adjectives
+v:償う:つぐなう	1	N1/Taking responsibility
+v:優しい:やさしい	1	N4/Feelings and opinions
+v:優れる:すぐれる	1	N2/Near-synonyms: verbs
+v:優勝:ゆうしょう	1	N3/Sport and winning
+v:優柔不断:ゆうじゅうふだん	1	N1/Idioms: people
+v:優越感:ゆうえつかん	1	N1/Complicated feelings
+v:優雅:ゆうが	1	N1/Arts and mastery
+v:元気:げんき	1	N5/People and feelings
+v:兄:あに	1	N5/Family
+v:兄弟:きょうだい	1	N5/Family
+v:充電:じゅうでん	1	N2/Screens and data
+v:兆し:きざし	1	N1/Rise and fall
+v:兆候:ちょうこう	1	N1/Rise and fall
+v:先:さき	1	N5/Telling the time
+v:先ほど:さきほど	1	N3/Adverbs: time and order
+v:先入観:せんにゅうかん	1	N1/Thinking it over
+v:先月:せんげつ	1	N5/Calendar
+v:先生:せんせい	1	N5/First words
+v:先祖:せんぞ	1	N3/Life and family
+v:先端:せんたん	1	N3/Where exactly
+v:先輩:せんぱい	1	N4/Family and people
+v:先週:せんしゅう	1	N5/Calendar
+v:先進国:せんしんこく	1	N2/Between nations
+v:先駆者:せんくしゃ	1	N1/Learning and belief
+v:光:ひかり	1	N4/Out in nature
+v:光る:ひかる	1	N4/Everyday actions
+v:克明:こくめい	1	N1/Judging quality
+v:免れる:まぬかれる	1	N1/Actions
+v:免疫:めんえき	1	N2/Health care and support
+v:免許:めんきょ	1	N3/City and transport
+v:免除:めんじょ	1	N1/Rules and rights
+v:入り江:いりえ	1	N1/Light and weather
+v:入り込む:はいりこむ	1	N3/Compound verbs: out and in
+v:入る:はいる	1	N5/Useful verbs
+v:入れる:いれる	1	N5/Useful verbs
+v:入れ替える:いれかえる	1	N2/Compound verbs: back, over, across
+v:入力:にゅうりょく	1	N2/Screens and data
+v:入口:いりぐち	1	N5/Around the block
+v:入学:にゅうがく	1	N4/Work and study
+v:入院:にゅういん	1	N4/Body and care
+v:全体:ぜんたい	1	N3/Abstract nouns: how things stand
+v:全国:ぜんこく	1	N2/Prefixes: size and rank
+v:全然:ぜんぜん	1	N5/Little words
+v:全身:ぜんしん	1	N2/Prefixes: size and rank
+v:全部:ぜんぶ	1	N5/Shopping
+v:八:はち	1	N5/Numbers
+v:八つ:やっつ	1	N5/Counting things
+v:八千:はっせん	1	N5/Counting things
+v:八方美人:はっぽうびじん	1	N1/Idioms: people
+v:八日:ようか	1	N5/Days of the month
+v:八月:はちがつ	1	N5/Months and holidays
+v:八百:はっぴゃく	1	N5/Counting things
+v:八百屋:やおや	1	N5/Shopping
+v:公園:こうえん	1	N5/Places
+v:公約:こうやく	1	N1/Government
+v:公表:こうひょう	1	N2/In the news
+v:六:ろく	1	N5/Numbers
+v:六つ:むっつ	1	N5/Counting things
+v:六日:むいか	1	N5/Days of the month
+v:六月:ろくがつ	1	N5/Months and holidays
+v:六百:ろっぴゃく	1	N5/Counting things
+v:共存:きょうぞん	1	N1/Problems in society
+v:共通点:きょうつうてん	1	N3/Abstract nouns: how things stand
+v:具体的:ぐたいてき	1	N2/Suffixes: 的・性・化
+v:具合:ぐあい	1	N4/Health and the body
+v:兼ねる:かねる	1	N2/Work and contracts
+v:内側:うちがわ	1	N2/Shape, position and amount
+v:内容:ないよう	1	N3/Abstract nouns: how things stand
+v:内閣:ないかく	1	N1/Government
+v:内需:ないじゅ	1	N1/The economy
+v:円:えん	1	N5/Numbers
+v:円安:えんやす	1	N2/The economy
+v:円満:えんまん	1	N1/Judging quality
+v:円滑:えんかつ	1	N1/Fine distinctions
+v:円高:えんだか	1	N2/The economy
+v:冊:さつ	1	N5/Counters
+v:再び:ふたたび	1	N3/Adverbs: time and order
+v:再会:さいかい	1	N2/Prefixes: 再・未・不・非・無
+v:再利用:さいりよう	1	N2/Prefixes: 再・未・不・非・無
+v:再来年:さらいねん	1	N5/Months and holidays
+v:再来週:さらいしゅう	1	N5/Days of the month
+v:再検討:さいけんとう	1	N2/Prefixes: 再・未・不・非・無
+v:再開:さいかい	1	N2/Prefixes: 再・未・不・非・無
+v:冗談:じょうだん	1	N3/Talking and media
+v:写す:うつす	1	N4/Pairs you meet every day
+v:写る:うつる	1	N4/Pairs you meet every day
+v:写真:しゃしん	1	N5/This and that
+v:冤罪:えんざい	1	N1/Courts and crime
+v:冬:ふゆ	1	N5/Weather and nature
+v:冬休み:ふゆやすみ	1	N5/Months and holidays
+v:冷える:ひえる	1	N4/More verb pairs
+v:冷たい:つめたい	1	N5/At the table
+v:冷める:さめる	1	N3/Easily confused: similar meaning
+v:冷やす:ひやす	1	N4/More verb pairs
+v:冷凍:れいとう	1	N3/Food and taste
+v:冷房:れいぼう	1	N4/House and furniture
+v:冷淡:れいたん	1	N1/Bad qualities
+v:冷蔵庫:れいぞうこ	1	N5/At home
+v:冷酷:れいこく	1	N1/Bad qualities
+v:冷静:れいせい	1	N3/Personality
+v:凌ぐ:しのぐ	1	N1/Actions
+v:凍る:こおる	1	N3/Weather, land and water
+v:凛々しい:りりしい	1	N1/Vivid adjectives
+v:几帳面:きちょうめん	1	N2/Character
+v:凡人:ぼんじん	1	N1/Learning and belief
+v:処方:しょほう	1	N1/Illness and care
+v:出かける:でかける	1	N5/More things to do
+v:出す:だす	1	N5/Useful verbs
+v:出る:でる	1	N5/Useful verbs
+v:出会う:であう	1	N3/Compound verbs: each other and again
+v:出口:でぐち	1	N5/Around the block
+v:出席:しゅっせき	1	N4/School life
+v:出張:しゅっちょう	1	N3/At work
+v:出来上がる:できあがる	1	N3/Compound verbs: each other and again
+v:出来事:できごと	1	N2/In the news
+v:出生率:しゅっしょうりつ	1	N2/Suffixes on nouns
+v:出産:しゅっさん	1	N3/Life and family
+v:出発:しゅっぱつ	1	N4/Town and travel
+v:出発点:しゅっぱつてん	1	N3/Going places
+v:出迎える:でむかえる	1	N2/More compound verbs
+v:分:ふん	1	N5/Time
+v:分かる:わかる	1	N5/In class
+v:分ける:わける	1	N3/Shape, size and amount
+v:分担:ぶんたん	1	N2/Getting work done
+v:分析:ぶんせき	1	N2/Research
+v:分野:ぶんや	1	N2/Research
+v:切ない:せつない	1	N1/Complicated feelings
+v:切り出す:きりだす	1	N1/Ways of telling
+v:切る:きる	1	N5/Useful verbs
+v:切れる:きれる	1	N4/Doing it, or it happens
+v:切実:せつじつ	1	N1/Judging quality
+v:切手:きって	1	N5/Shopping
+v:切磋琢磨:せっさたくま	1	N1/Idioms: effort
+v:切符:きっぷ	1	N5/Getting around
+v:初々しい:ういういしい	1	N1/Vivid adjectives
+v:初めて:はじめて	1	N5/Linking it together
+v:初志貫徹:しょしかんてつ	1	N1/Idioms: effort
+v:判断:はんだん	1	N3/Thought and change
+v:判決:はんけつ	1	N1/Courts and crime
+v:別に:べつに	1	N4/How and when
+v:利口:りこう	1	N3/Personality
+v:利子:りし	1	N2/Money matters
+v:利用:りよう	1	N4/Town and travel
+v:利益:りえき	1	N2/Business
+v:到底:とうてい	1	N1/Literary adverbs: degree
+v:到着:とうちゃく	1	N4/On the move
+v:制作:せいさく	1	N3/Easily confused: same sound
+v:制定:せいてい	1	N1/Rules and rights
+v:制度:せいど	1	N2/Society
+v:制裁:せいさい	1	N1/Diplomacy and conflict
+v:制限:せいげん	1	N2/Traffic and transport
+v:刺す:さす	1	N2/Verbs for hands and tools
+v:刻む:きざむ	1	N3/In the kitchen
+v:削る:けずる	1	N2/Verbs for hands and tools
+v:削減:さくげん	1	N2/Business
+v:削除:さくじょ	1	N2/Screens and data
+v:前:まえ	1	N5/Where things are
+v:前代未聞:ぜんだいみもん	1	N1/Idioms: situations
+v:前提:ぜんてい	1	N1/Argument
+v:前衛的:ぜんえいてき	1	N1/Arts and mastery
+v:前途多難:ぜんとたなん	1	N1/Idioms: situations
+v:前途洋々:ぜんとようよう	1	N1/Idioms: situations
+v:剥がす:はがす	1	N2/Verbs for hands and tools
+v:副作用:ふくさよう	1	N2/Health care and support
+v:副社長:ふくしゃちょう	1	N2/Prefixes: size and rank
+v:割り込む:わりこむ	1	N3/Compound verbs: out and in
+v:割る:わる	1	N4/Doing it, or it happens
+v:割れる:われる	1	N4/Daily life
+v:割合:わりあい	1	N2/Research
+v:割引:わりびき	1	N4/Shops and clothes
+v:創意工夫:そういくふう	1	N1/Idioms: effort
+v:創業:そうぎょう	1	N1/Inside a company
+v:創立:そうりつ	1	N2/Work and contracts
+v:力:ちから	1	N4/Health and the body
+v:加える:くわえる	1	N2/Near-synonyms: verbs
+v:加わる:くわわる	1	N2/Near-synonyms: verbs
+v:加害者:かがいしゃ	1	N2/Police and courts
+v:加速:かそく	1	N1/Rise and fall
+v:劣る:おとる	1	N2/Near-synonyms: verbs
+v:劣等感:れっとうかん	1	N1/Complicated feelings
+v:助ける:たすける	1	N3/Relationships
+v:助け合う:たすけあう	1	N3/Compound verbs: each other and again
+v:努めて:つとめて	1	N1/Literary adverbs: manner
+v:努める:つとめる	1	N3/Work and duties
+v:努力:どりょく	1	N3/At work
+v:励ます:はげます	1	N3/Feelings in action
+v:労働:ろうどう	1	N3/Work and duties
+v:効く:きく	1	N3/At the doctor's
+v:効力:こうりょく	1	N2/Near-synonyms: nouns
+v:効果:こうか	1	N3/Abstract nouns: how things stand
+v:効果的:こうかてき	1	N2/Suffixes: 的・性・化
+v:効率:こうりつ	1	N2/Getting work done
+v:勇ましい:いさましい	1	N2/Judging things
+v:勉強:べんきょう	1	N5/Every day
+v:動かす:うごかす	1	N4/Doing it, or it happens
+v:動く:うごく	1	N4/Doing it, or it happens
+v:動揺:どうよう	1	N1/Complicated feelings
+v:動機:どうき	1	N2/Near-synonyms: nouns
+v:動物:どうぶつ	1	N5/Weather and nature
+v:動物園:どうぶつえん	1	N5/Around the block
+v:動画:どうが	1	N3/Talking and media
+v:勘案:かんあん	1	N1/Thinking it over
+v:務める:つとめる	1	N3/Work and duties
+v:勝つ:かつ	1	N4/Fun and events
+v:勝手:かって	1	N3/Personality
+v:勝負:しょうぶ	1	N3/Sport and winning
+v:募る:つのる	1	N1/Actions
+v:募金:ぼきん	1	N2/When disaster strikes
+v:募集:ぼしゅう	1	N3/At work
+v:勤める:つとめる	1	N5/More things to do
+v:勤勉:きんべん	1	N1/Good qualities
+v:勤務:きんむ	1	N2/Inside the company
+v:匂い:におい	1	N4/Food in detail
+v:包む:つつむ	1	N4/Around the house
+v:包丁:ほうちょう	1	N3/In the kitchen
+v:包容力:ほうようりょく	1	N1/Good qualities
+v:包括的:ほうかつてき	1	N1/Extent and measure
+v:化学:かがく	1	N3/Study and knowledge
+v:化石:かせき	1	N1/Planet and science
+v:化粧:けしょう	1	N3/Clothes and appearance
+v:北:きた	1	N5/Where things are
+v:匹:ひき	1	N5/Counters
+v:匹敵:ひってき	1	N1/Extent and measure
+v:医学:いがく	1	N4/School life
+v:医療:いりょう	1	N2/Health care and support
+v:医者:いしゃ	1	N5/Body and health
+v:匿名:とくめい	1	N2/In the news
+v:十:じゅう	1	N5/Numbers
+v:十:とお	1	N5/Counting things
+v:十一月:じゅういちがつ	1	N5/Months and holidays
+v:十二月:じゅうにがつ	1	N5/Months and holidays
+v:十人十色:じゅうにんといろ	1	N1/Idioms: numbers
+v:十分:じゅうぶん	1	N4/Making it precise
+v:十四日:じゅうよっか	1	N5/Days of the month
+v:十日:とおか	1	N5/Days of the month
+v:十月:じゅうがつ	1	N5/Months and holidays
+v:千:せん	1	N5/Numbers
+v:千差万別:せんさばんべつ	1	N1/Idioms: numbers
+v:千載一遇:せんざいいちぐう	1	N1/Idioms: situations
+v:午前:ごぜん	1	N5/Time
+v:午後:ごご	1	N5/Time
+v:半:はん	1	N5/Time
+v:半信半疑:はんしんはんぎ	1	N1/Idioms: people
+v:半分:はんぶん	1	N5/Numbers
+v:半島:はんとう	1	N2/Earth and climate
+v:卑劣:ひれつ	1	N1/Bad qualities
+v:卑怯:ひきょう	1	N1/Bad qualities
+v:卒業:そつぎょう	1	N4/Work and study
+v:協力:きょうりょく	1	N3/Work and duties
+v:協定:きょうてい	1	N1/Diplomacy and conflict
+v:南:みなみ	1	N5/Where things are
+v:単位:たんい	1	N2/Education and learning
+v:単刀直入:たんとうちょくにゅう	1	N1/Idioms: people
+v:単純:たんじゅん	1	N3/Describing: finer adjectives
+v:単語:たんご	1	N3/Study and knowledge
+v:博識:はくしき	1	N1/Learning and belief
+v:占める:しめる	1	N2/Society
+v:印象:いんしょう	1	N3/Relationships
+v:危うい:あやうい	1	N1/Vivid adjectives
+v:危ない:あぶない	1	N5/Adjectives and colours
+v:危機一髪:ききいっぱつ	1	N1/Idioms: situations
+v:危険:きけん	1	N4/Making it precise
+v:卵:たまご	1	N5/Food and drink
+v:厄介:やっかい	1	N1/Judging quality
+v:厚い:あつい	1	N5/Describing things
+v:厚かましい:あつかましい	1	N2/Character
+v:厚意:こうい	1	N1/Courtesy and ceremony
+v:厚顔無恥:こうがんむち	1	N1/Idioms: people
+v:原告:げんこく	1	N1/Courts and crime
+v:原因:げんいん	1	N4/World and society
+v:原子:げんし	1	N2/Matter and energy
+v:原子力:げんしりょく	1	N1/Planet and science
+v:原料:げんりょう	1	N2/Industry
+v:厳か:おごそか	1	N1/Fine distinctions
+v:厳しい:きびしい	1	N4/Feelings and opinions
+v:去年:きょねん	1	N5/Calendar
+v:参る:まいる	1	N4/Polite speech
+v:参列:さんれつ	1	N1/Courtesy and ceremony
+v:参加:さんか	1	N3/Study and knowledge
+v:参加者:さんかしゃ	1	N2/Suffixes on nouns
+v:参考書:さんこうしょ	1	N3/Study and knowledge
+v:及ぶ:およぶ	1	N2/Near-synonyms: verbs
+v:及ぼす:およぼす	1	N2/Near-synonyms: verbs
+v:友人:ゆうじん	1	N4/Family and people
+v:友達:ともだち	1	N5/First words
+v:双子:ふたご	1	N3/Life and family
+v:反対:はんたい	1	N4/Working together
+v:反応:はんのう	1	N2/Matter and energy
+v:反映:はんえい	1	N2/Society
+v:反比例:はんぴれい	1	N2/Prefixes: size and rank
+v:反省:はんせい	1	N2/Mind and heart
+v:反社会的:はんしゃかいてき	1	N2/Prefixes: size and rank
+v:反証:はんしょう	1	N1/Making a case
+v:反論:はんろん	1	N1/Making a case
+v:収入:しゅうにゅう	1	N3/Money and shopping
+v:収益:しゅうえき	1	N1/Inside a company
+v:収穫:しゅうかく	1	N3/Plants, creatures and farms
+v:取りかかる:とりかかる	1	N1/Projects
+v:取り上げる:とりあげる	1	N3/Compound verbs: each other and again
+v:取り付ける:とりつける	1	N2/Compound verbs: 取り・引き
+v:取り入れる:とりいれる	1	N2/Compound verbs: 取り・引き
+v:取り出す:とりだす	1	N4/Two verbs in one
+v:取り巻く:とりまく	1	N2/Compound verbs: 取り・引き
+v:取り急ぎ:とりいそぎ	1	N1/Literary adverbs: time
+v:取り戻す:とりもどす	1	N2/Compound verbs: 取り・引き
+v:取り扱う:とりあつかう	1	N2/Compound verbs: 取り・引き
+v:取り替える:とりかえる	1	N4/Two verbs in one
+v:取り消す:とりけす	1	N3/Compound verbs: movement and contact
+v:取り組む:とりくむ	1	N2/Compound verbs: 取り・引き
+v:取り締まる:とりしまる	1	N2/Compound verbs: 取り・引き
+v:取り除く:とりのぞく	1	N2/Compound verbs: 取り・引き
+v:取る:とる	1	N5/Useful verbs
+v:取れる:とれる	1	N4/Pairs you meet every day
+v:取引:とりひき	1	N2/Business
+v:取材:しゅざい	1	N2/In the news
+v:受ける:うける	1	N4/Work and study
+v:受け入れる:うけいれる	1	N3/Compound verbs: movement and contact
+v:受け取る:うけとる	1	N4/Two verbs in one
+v:受け持つ:うけもつ	1	N3/Compound verbs: movement and contact
+v:受付:うけつけ	1	N4/Town and travel
+v:受注:じゅちゅう	1	N1/Inside a company
+v:受験:じゅけん	1	N3/Study and knowledge
+v:叙述:じょじゅつ	1	N1/Literature
+v:口:くち	1	N5/Body and health
+v:口が堅い:くちがかたい	1	N3/Set phrases with ki and the body
+v:口が滑る:くちがすべる	1	N1/The body in phrases
+v:口が軽い:くちがかるい	1	N2/Set phrases with 気 and the body
+v:口ごもる:くちごもる	1	N1/Ways of telling
+v:口ずさむ:くちずさむ	1	N1/Ways of telling
+v:口に合う:くちにあう	1	N3/Set phrases with ki and the body
+v:口を出す:くちをだす	1	N3/Set phrases with ki and the body
+v:口を挟む:くちをはさむ	1	N1/The body in phrases
+v:口実:こうじつ	1	N1/Statements
+v:口座:こうざ	1	N2/Money matters
+v:口論:こうろん	1	N1/Statements
+v:口走る:くちばしる	1	N1/Ways of telling
+v:古い:ふるい	1	N5/Shopping
+v:古典:こてん	1	N1/Literature
+v:叩く:たたく	1	N2/Verbs for hands and tools
+v:叫ぶ:さけぶ	1	N3/Easily confused: similar meaning
+v:召し上がる:めしあがる	1	N4/Polite speech
+v:可哀想:かわいそう	1	N3/Describing: finer adjectives
+v:可決:かけつ	1	N2/Politics
+v:可能性:かのうせい	1	N3/Abstract nouns: how things stand
+v:台:だい	1	N5/Counters
+v:台所:だいどころ	1	N5/At home
+v:台風:たいふう	1	N4/World and society
+v:叱る:しかる	1	N4/Everyday actions
+v:史実:しじつ	1	N1/Learning and belief
+v:右:みぎ	1	N5/Where things are
+v:右往左往:うおうさおう	1	N1/Idioms: people
+v:司る:つかさどる	1	N1/Taking responsibility
+v:各地:かくち	1	N2/Prefixes: size and rank
+v:各自:かくじ	1	N2/Prefixes: size and rank
+v:合併:がっぺい	1	N2/Work and contracts
+v:合格:ごうかく	1	N4/School life
+v:合法:ごうほう	1	N1/Rules and rights
+v:合流:ごうりゅう	1	N2/Traffic and transport
+v:合計:ごうけい	1	N3/Shape, size and amount
+v:同じ:おなじ	1	N5/Linking it together
+v:同僚:どうりょう	1	N3/Work and duties
+v:同情:どうじょう	1	N2/Mind and heart
+v:同時に:どうじに	1	N3/Adverbs: time and order
+v:同盟:どうめい	1	N2/Between nations
+v:名刺:めいし	1	N3/Work and duties
+v:名前:なまえ	1	N5/First words
+v:名所:めいしょ	1	N3/Going places
+v:名残惜しい:なごりおしい	1	N1/Complicated feelings
+v:名物:めいぶつ	1	N3/Going places
+v:吐き気:はきけ	1	N3/At the doctor's
+v:吐く:はく	1	N3/At the doctor's
+v:向かい:むかい	1	N3/Where exactly
+v:向かう:むかう	1	N3/Where exactly
+v:向き:むき	1	N3/Where exactly
+v:向き合う:むきあう	1	N3/Compound verbs: each other and again
+v:向こう:むこう	1	N5/Around the block
+v:君:きみ	1	N4/Family and people
+v:吟味:ぎんみ	1	N1/Thinking it over
+v:吠える:ほえる	1	N3/Plants, creatures and farms
+v:否決:ひけつ	1	N2/Politics
+v:含む:ふくむ	1	N2/Near-synonyms: verbs
+v:含める:ふくめる	1	N2/Near-synonyms: verbs
+v:吸う:すう	1	N5/More things to do
+v:吹く:ふく	1	N5/Weather and nature
+v:呆然と:ぼうぜんと	1	N1/Literary adverbs: manner
+v:呉越同舟:ごえつどうしゅう	1	N1/Idioms: people
+v:告げる:つげる	1	N1/Ways of telling
+v:告白:こくはく	1	N1/Statements
+v:告訴:こくそ	1	N1/Courts and crime
+v:周り:まわり	1	N4/Joining and measuring
+v:周辺:しゅうへん	1	N2/Shape, position and amount
+v:味:あじ	1	N4/Food in detail
+v:味わう:あじわう	1	N3/Food and taste
+v:味噌:みそ	1	N4/Food in detail
+v:味見:あじみ	1	N3/In the kitchen
+v:呼びかける:よびかける	1	N3/Compound verbs: movement and contact
+v:呼び出す:よびだす	1	N4/Begin, finish, overdo
+v:呼び戻す:よびもどす	1	N2/Compound verbs: back, over, across
+v:呼ぶ:よぶ	1	N5/Free time
+v:命じる:めいじる	1	N3/Work and duties
+v:命令:めいれい	1	N3/Talking and media
+v:命題:めいだい	1	N1/Making a case
+v:和む:なごむ	1	N1/Movements of the heart
+v:和らげる:やわらげる	1	N1/Causing an effect
+v:和解:わかい	1	N1/Diplomacy and conflict
+v:咲く:さく	1	N5/More things to do
+v:咳:せき	1	N3/At the doctor's
+v:哀れむ:あわれむ	1	N1/Movements of the heart
+v:哀愁:あいしゅう	1	N1/Complicated feelings
+v:品切れ:しなぎれ	1	N2/Selling and serving
+v:品格:ひんかく	1	N1/Good qualities
+v:品物:しなもの	1	N4/Shops and clothes
+v:品行方正:ひんこうほうせい	1	N1/Idioms: effort
+v:品質:ひんしつ	1	N2/Selling and serving
+v:哲学:てつがく	1	N1/Learning and belief
+v:哺乳類:ほにゅうるい	1	N2/Living things
+v:唇:くちびる	1	N3/Body and movement
+v:唯一:ゆいいつ	1	N1/Extent and measure
+v:唱える:となえる	1	N1/Taking responsibility
+v:商品:しょうひん	1	N3/Money and shopping
+v:商売:しょうばい	1	N2/Selling and serving
+v:商店街:しょうてんがい	1	N2/Suffixes on nouns
+v:問いただす:といただす	1	N1/Ways of telling
+v:問い合わせる:といあわせる	1	N3/Compound verbs: each other and again
+v:問題:もんだい	1	N5/In class
+v:啓発:けいはつ	1	N1/Problems in society
+v:喉:のど	1	N4/Body and care
+v:喉が渇く:のどがかわく	1	N3/Food and taste
+v:喜ぶ:よろこぶ	1	N4/Feelings and opinions
+v:喜怒哀楽:きどあいらく	1	N1/Idioms: people
+v:喪服:もふく	1	N1/A life and a family
+v:喫茶店:きっさてん	1	N5/Places
+v:営む:いとなむ	1	N1/Taking responsibility
+v:嘆く:なげく	1	N1/Movements of the heart
+v:嘘:うそ	1	N3/Talking and media
+v:噂:うわさ	1	N3/Talking and media
+v:噛む:かむ	1	N4/Health and the body
+v:器械:きかい	1	N3/Easily confused: same sound
+v:器用:きよう	1	N3/Personality
+v:器量:きりょう	1	N1/Good qualities
+v:噴火:ふんか	1	N2/When disaster strikes
+v:四:よん	1	N5/Numbers
+v:四つ:よっつ	1	N5/Counting things
+v:四人:よにん	1	N5/Counting things
+v:四日:よっか	1	N5/Days of the month
+v:四時:よじ	1	N5/Telling the time
+v:四月:しがつ	1	N5/Months and holidays
+v:四苦八苦:しくはっく	1	N1/Idioms: numbers
+v:四角い:しかくい	1	N3/Shape, size and amount
+v:四面楚歌:しめんそか	1	N1/Idioms: numbers
+v:回:かい	1	N5/Counters
+v:回す:まわす	1	N4/Doing it, or it happens
+v:回る:まわる	1	N4/Doing it, or it happens
+v:回復:かいふく	1	N3/At the doctor's
+v:因果応報:いんがおうほう	1	N1/Idioms: situations
+v:困る:こまる	1	N4/Feelings and opinions
+v:囲む:かこむ	1	N3/Where exactly
+v:図々しい:ずうずうしい	1	N3/Personality
+v:図る:はかる	1	N1/Taking responsibility
+v:図書館:としょかん	1	N5/Places
+v:固まる:かたまる	1	N3/Pairs: it happens, you do it
+v:固める:かためる	1	N3/Pairs: it happens, you do it
+v:固体:こたい	1	N2/Matter and energy
+v:固定観念:こていかんねん	1	N1/Thinking it over
+v:国:くに	1	N5/First words
+v:国交:こっこう	1	N1/Diplomacy and conflict
+v:国会:こっかい	1	N2/Politics
+v:国債:こくさい	1	N1/The economy
+v:国内:こくない	1	N3/Going places
+v:国境:こっきょう	1	N2/Between nations
+v:国民:こくみん	1	N4/News and society
+v:国際:こくさい	1	N4/On the move
+v:国際化:こくさいか	1	N2/Suffixes: 的・性・化
+v:土壌:どじょう	1	N1/Planet and science
+v:土曜日:どようび	1	N5/Calendar
+v:圧力:あつりょく	1	N2/Matter and energy
+v:在庫:ざいこ	1	N2/Selling and serving
+v:地下水:ちかすい	1	N2/Earth and climate
+v:地下鉄:ちかてつ	1	N5/Getting around
+v:地元:じもと	1	N2/People and places
+v:地味:じみ	1	N3/Clothes and appearance
+v:地図:ちず	1	N5/Getting around
+v:地域:ちいき	1	N3/Where exactly
+v:地方:ちほう	1	N3/Where exactly
+v:地殻:ちかく	1	N1/Planet and science
+v:地球:ちきゅう	1	N3/Weather, land and water
+v:地震:じしん	1	N4/World and society
+v:坂:さか	1	N4/On the move
+v:均等:きんとう	1	N1/Extent and measure
+v:均衡:きんこう	1	N1/Extent and measure
+v:垂直:すいちょく	1	N2/Shape, position and amount
+v:埋める:うめる	1	N2/Verbs for hands and tools
+v:城:しろ	1	N2/Arts and heritage
+v:執着:しゅうちゃく	1	N1/Complicated feelings
+v:執筆:しっぴつ	1	N1/Literature
+v:執行猶予:しっこうゆうよ	1	N1/Courts and crime
+v:培う:つちかう	1	N1/Actions
+v:基本:きほん	1	N3/Abstract nouns: how things stand
+v:基本的:きほんてき	1	N2/Suffixes: 的・性・化
+v:基準:きじゅん	1	N2/Near-synonyms: nouns
+v:基礎:きそ	1	N2/Education and learning
+v:堂々と:どうどうと	1	N1/Literary adverbs: manner
+v:堆積:たいせき	1	N1/Planet and science
+v:報いる:むくいる	1	N1/Taking responsibility
+v:報告:ほうこく	1	N3/Talking and media
+v:報道:ほうどう	1	N2/In the news
+v:場合:ばあい	1	N4/Joining and measuring
+v:場所:ばしょ	1	N4/Town and travel
+v:場面:ばめん	1	N2/Near-synonyms: nouns
+v:塗る:ぬる	1	N4/Around the house
+v:塞ぐ:ふさぐ	1	N2/Verbs for hands and tools
+v:塩:しお	1	N5/At the table
+v:塩辛い:しおからい	1	N3/Food and taste
+v:増える:ふえる	1	N4/Daily life
+v:増やす:ふやす	1	N4/More verb pairs
+v:増加:ぞうか	1	N3/Thought and change
+v:壁:かべ	1	N4/House and furniture
+v:壊す:こわす	1	N4/Daily life
+v:壊れる:こわれる	1	N4/Daily life
+v:声:こえ	1	N5/Body and health
+v:売り上げ:うりあげ	1	N2/Selling and serving
+v:売り切れ:うりきれ	1	N3/Money and shopping
+v:売り切れる:うりきれる	1	N2/Selling and serving
+v:売り場:うりば	1	N4/Shops and clothes
+v:売り込む:うりこむ	1	N2/Compound verbs: 込む
+v:売る:うる	1	N5/Shopping
+v:変:へん	1	N4/What is it like?
+v:変える:かえる	1	N4/Daily life
+v:変わる:かわる	1	N4/Daily life
+v:変動:へんどう	1	N1/The economy
+v:変化:へんか	1	N3/Thought and change
+v:変更:へんこう	1	N3/At work
+v:変遷:へんせん	1	N1/Rise and fall
+v:変革:へんかく	1	N1/Rise and fall
+v:夏:なつ	1	N5/Weather and nature
+v:夏休み:なつやすみ	1	N5/Calendar
+v:夕方:ゆうがた	1	N5/Telling the time
+v:夕闇:ゆうやみ	1	N1/Light and weather
+v:夕食:ゆうしょく	1	N4/Food in detail
+v:外:そと	1	N5/Where things are
+v:外す:はずす	1	N3/Pairs: it happens, you do it
+v:外れる:はずれる	1	N3/Pairs: it happens, you do it
+v:外交:がいこう	1	N2/Between nations
+v:外側:そとがわ	1	N2/Shape, position and amount
+v:外国:がいこく	1	N5/Free time
+v:外国人:がいこくじん	1	N5/First words
+v:外食:がいしょく	1	N3/Food and taste
+v:多い:おおい	1	N5/Describing things
+v:多分:たぶん	1	N5/Linking it together
+v:多少:たしょう	1	N3/Adverbs: degree
+v:多忙:たぼう	1	N1/Courtesy and ceremony
+v:多数決:たすうけつ	1	N2/Politics
+v:多様性:たようせい	1	N1/Problems in society
+v:夜:よる	1	N5/Time
+v:夢:ゆめ	1	N4/Health and the body
+v:大いに:おおいに	1	N3/Adverbs: degree
+v:大きい:おおきい	1	N5/Shopping
+v:大きさ:おおきさ	1	N3/Shape, size and amount
+v:大げさ:おおげさ	1	N2/Nuance
+v:大丈夫:だいじょうぶ	1	N5/People and feelings
+v:大事:だいじ	1	N4/Making it precise
+v:大人:おとな	1	N5/People and countries
+v:大人しい:おとなしい	1	N3/Personality
+v:大会:たいかい	1	N3/Sport and winning
+v:大使館:たいしかん	1	N5/Places
+v:大切:たいせつ	1	N5/People and feelings
+v:大勢:おおぜい	1	N5/Counting things
+v:大半:たいはん	1	N2/Shape, position and amount
+v:大器晩成:たいきばんせい	1	N1/Idioms: effort
+v:大変:たいへん	1	N5/Adjectives and colours
+v:大好き:だいすき	1	N5/People and feelings
+v:大学:だいがく	1	N5/Places
+v:大学生:だいがくせい	1	N5/School and hobbies
+v:大家:おおや	1	N3/House and home
+v:大気:たいき	1	N2/Earth and climate
+v:大盛り:おおもり	1	N3/Food and taste
+v:大臣:だいじん	1	N2/Politics
+v:大阪:おおさか	1	N5/People and countries
+v:大陸:たいりく	1	N2/Earth and climate
+v:天井:てんじょう	1	N4/House and furniture
+v:天気:てんき	1	N5/Weather and nature
+v:天気予報:てんきよほう	1	N4/Out in nature
+v:太い:ふとい	1	N5/Describing things
+v:太る:ふとる	1	N4/Body and care
+v:太陽:たいよう	1	N3/Weather, land and water
+v:太鼓判を押す:たいこばんをおす	1	N1/Phrases adults use
+v:夫:おっと	1	N5/People and countries
+v:夫婦:ふうふ	1	N3/Life and family
+v:失効:しっこう	1	N1/Rules and rights
+v:失敗:しっぱい	1	N3/At work
+v:失業:しつぎょう	1	N3/Work and duties
+v:失業率:しつぎょうりつ	1	N2/Suffixes on nouns
+v:失礼:しつれい	1	N4/What is it like?
+v:失礼します:しつれいします	1	N5/Greetings for every moment
+v:失言:しつげん	1	N1/Statements
+v:奇妙:きみょう	1	N3/Describing: finer adjectives
+v:奉仕:ほうし	1	N1/Problems in society
+v:契機:けいき	1	N1/Rise and fall
+v:契約:けいやく	1	N2/Business
+v:契約書:けいやくしょ	1	N3/Work and duties
+v:奥:おく	1	N3/Where exactly
+v:奥さん:おくさん	1	N5/Family
+v:奨学金:しょうがくきん	1	N3/Study and knowledge
+v:奪い合う:うばいあう	1	N2/Compound verbs: back, over, across
+v:奪う:うばう	1	N2/Near-synonyms: verbs
+v:女:おんな	1	N5/Family
+v:女の子:おんなのこ	1	N5/Family
+v:女性:じょせい	1	N4/Family and people
+v:好き:すき	1	N5/People and feelings
+v:好み:このみ	1	N3/Abstract nouns: the mind
+v:好奇心:こうきしん	1	N2/Mind and heart
+v:好況:こうきょう	1	N2/The economy
+v:妥協:だきょう	1	N1/Argument
+v:妥当:だとう	1	N2/Nuance
+v:妨げる:さまたげる	1	N2/Actions
+v:妬む:ねたむ	1	N1/Movements of the heart
+v:妹:いもうと	1	N5/Family
+v:妻:つま	1	N5/People and countries
+v:姉:あね	1	N5/Family
+v:始まる:はじまる	1	N5/Useful verbs
+v:始める:はじめる	1	N4/Plans and promises
+v:委ねる:ゆだねる	1	N1/Taking responsibility
+v:委託:いたく	1	N2/Work and contracts
+v:姿:すがた	1	N3/Clothes and appearance
+v:姿勢:しせい	1	N3/Body and movement
+v:娘:むすめ	1	N4/Family and people
+v:娘さん:むすめさん	1	N4/Respectful speech
+v:婿:むこ	1	N1/A life and a family
+v:媒体:ばいたい	1	N1/Planet and science
+v:嫁:よめ	1	N1/A life and a family
+v:嫉妬:しっと	1	N2/Mind and heart
+v:嫌:いや	1	N5/Adjectives and colours
+v:嫌い:きらい	1	N5/People and feelings
+v:嫌がる:いやがる	1	N3/Feelings in action
+v:嫌悪:けんお	1	N1/Complicated feelings
+v:嬉しい:うれしい	1	N4/Feelings and opinions
+v:子会社:こがいしゃ	1	N1/Inside a company
+v:子供:こども	1	N5/Family
+v:子孫:しそん	1	N1/A life and a family
+v:字:じ	1	N5/School and hobbies
+v:存じる:ぞんじる	1	N4/Humble and set phrases
+v:存じ上げる:ぞんじあげる	1	N4/Humble and set phrases
+v:季節:きせつ	1	N4/World and society
+v:季語:きご	1	N1/Literature
+v:孤立:こりつ	1	N1/Problems in society
+v:孤軍奮闘:こぐんふんとう	1	N1/Idioms: effort
+v:学ぶ:まなぶ	1	N3/Easily confused: similar meaning
+v:学問:がくもん	1	N2/Education and learning
+v:学期:がっき	1	N3/Study and knowledge
+v:学校:がっこう	1	N5/Places
+v:学生:がくせい	1	N5/First words
+v:学習:がくしゅう	1	N3/Study and knowledge
+v:学者:がくしゃ	1	N3/Study and knowledge
+v:学説:がくせつ	1	N1/Learning and belief
+v:学費:がくひ	1	N2/Education and learning
+v:孫:まご	1	N3/Life and family
+v:宇宙:うちゅう	1	N3/Weather, land and water
+v:安い:やすい	1	N5/Shopping
+v:安全:あんぜん	1	N4/Making it precise
+v:安全性:あんぜんせい	1	N2/Suffixes: 的・性・化
+v:安心:あんしん	1	N4/Feelings and opinions
+v:安静:あんせい	1	N1/Illness and care
+v:完成:かんせい	1	N3/At work
+v:宗教:しゅうきょう	1	N2/Arts and heritage
+v:官僚:かんりょう	1	N1/Government
+v:定める:さだめる	1	N1/Taking responsibility
+v:実は:じつは	1	N3/Shades of meaning
+v:実力:じつりょく	1	N3/Sport and winning
+v:実用化:じつようか	1	N2/Suffixes: 的・性・化
+v:実績:じっせき	1	N2/Getting work done
+v:実験:じっけん	1	N3/Study and knowledge
+v:客観的:きゃっかんてき	1	N2/Suffixes: 的・性・化
+v:宣伝:せんでん	1	N2/Selling and serving
+v:宣言:せんげん	1	N1/Statements
+v:家:いえ	1	N5/At home
+v:家事:かじ	1	N4/Around the house
+v:家具:かぐ	1	N4/House and furniture
+v:家族:かぞく	1	N5/Family
+v:家畜:かちく	1	N2/Living things
+v:家賃:やちん	1	N3/House and home
+v:容疑:ようぎ	1	N1/Courts and crime
+v:容疑者:ようぎしゃ	1	N2/Police and courts
+v:宿泊:しゅくはく	1	N3/Going places
+v:宿題:しゅくだい	1	N5/In class
+v:寂しい:さびしい	1	N4/Feelings and opinions
+v:寄りかかる:よりかかる	1	N3/Compound verbs: movement and contact
+v:密かに:ひそかに	1	N1/Literary adverbs: manner
+v:密度:みつど	1	N1/Extent and measure
+v:寒い:さむい	1	N5/Weather and nature
+v:寛大:かんだい	1	N1/Good qualities
+v:寝る:ねる	1	N5/Every day
+v:寝坊:ねぼう	1	N4/Around the house
+v:寡占:かせん	1	N1/The economy
+v:審議:しんぎ	1	N1/Government
+v:対照:たいしょう	1	N3/Easily confused: same sound
+v:対照的:たいしょうてき	1	N2/Suffixes: 的・性・化
+v:対立:たいりつ	1	N2/Between nations
+v:対策:たいさく	1	N2/Society
+v:対象:たいしょう	1	N3/Easily confused: same sound
+v:寿司:すし	1	N5/At the café
+v:寿命:じゅみょう	1	N2/Living things
+v:封筒:ふうとう	1	N5/Shopping
+v:専門:せんもん	1	N4/Work and study
+v:専門家:せんもんか	1	N2/Suffixes on nouns
+v:将来:しょうらい	1	N4/News and society
+v:尊敬:そんけい	1	N3/Relationships
+v:尋ねる:たずねる	1	N4/Everyday actions
+v:導く:みちびく	1	N2/People dealing with people
+v:導入:どうにゅう	1	N1/Projects
+v:小さい:ちいさい	1	N5/Shopping
+v:小学校:しょうがっこう	1	N5/School and hobbies
+v:小説:しょうせつ	1	N4/School life
+v:小銭:こぜに	1	N3/Money and shopping
+v:小鳥:ことり	1	N4/Out in nature
+v:小麦粉:こむぎこ	1	N3/In the kitchen
+v:少し:すこし	1	N5/Linking it together
+v:少しも:すこしも	1	N3/Adverbs: degree
+v:少ない:すくない	1	N5/Describing things
+v:少なくとも:すくなくとも	1	N3/Adverbs: degree
+v:少女:しょうじょ	1	N3/Life and family
+v:少子化:しょうしか	1	N2/People and places
+v:少年:しょうねん	1	N3/Life and family
+v:就任:しゅうにん	1	N2/Work and contracts
+v:就職:しゅうしょく	1	N3/Work and duties
+v:就職率:しゅうしょくりつ	1	N2/Suffixes on nouns
+v:就職難:しゅうしょくなん	1	N2/Suffixes on nouns
+v:尻尾:しっぽ	1	N3/Plants, creatures and farms
+v:尽きる:つきる	1	N2/Verbs of change
+v:尽くす:つくす	1	N2/People dealing with people
+v:局地的:きょくちてき	1	N1/Extent and measure
+v:屁理屈:へりくつ	1	N1/Making a case
+v:届く:とどく	1	N4/More verb pairs
+v:届ける:とどける	1	N4/Daily life
+v:屋根:やね	1	N4/House and furniture
+v:展覧会:てんらんかい	1	N4/Fun and events
+v:履く:はく	1	N5/Clothes and colours
+v:山:やま	1	N5/Weather and nature
+v:岩:いわ	1	N3/Weather, land and water
+v:岬:みさき	1	N1/Light and weather
+v:岸:きし	1	N3/Weather, land and water
+v:峠:とうげ	1	N1/Light and weather
+v:島:しま	1	N4/Out in nature
+v:崖:がけ	1	N1/Light and weather
+v:崩れる:くずれる	1	N2/When disaster strikes
+v:崩壊:ほうかい	1	N1/Rise and fall
+v:嵐:あらし	1	N3/Weather, land and water
+v:川:かわ	1	N5/Weather and nature
+v:巣:す	1	N2/Living things
+v:工事:こうじ	1	N2/Industry
+v:工場:こうじょう	1	N4/Town and travel
+v:工業:こうぎょう	1	N4/News and society
+v:工芸:こうげい	1	N1/Arts and mastery
+v:左:ひだり	1	N5/Where things are
+v:左遷:させん	1	N1/Inside a company
+v:巧み:たくみ	1	N1/Judging quality
+v:巧妙:こうみょう	1	N1/Judging quality
+v:巨匠:きょしょう	1	N1/Arts and mastery
+v:巨大:きょだい	1	N3/Shape, size and amount
+v:差し上げる:さしあげる	1	N4/Polite speech
+v:差し出す:さしだす	1	N3/Compound verbs: out and in
+v:差し掛かる:さしかかる	1	N1/Graceful motion
+v:差す:さす	1	N5/More things to do
+v:差別:さべつ	1	N2/People and places
+v:巻き込む:まきこむ	1	N3/Compound verbs: out and in
+v:市場:しじょう	1	N2/The economy
+v:市役所:しやくしょ	1	N4/Town and travel
+v:市民:しみん	1	N4/Family and people
+v:布団:ふとん	1	N4/House and furniture
+v:希望:きぼう	1	N3/Thought and change
+v:希薄:きはく	1	N1/Judging quality
+v:師匠:ししょう	1	N1/Arts and mastery
+v:席:せき	1	N4/School life
+v:帰る:かえる	1	N5/Every day
+v:帰納:きのう	1	N1/Making a case
+v:帰結:きけつ	1	N1/Making a case
+v:常に:つねに	1	N3/Adverbs: time and order
+v:常識:じょうしき	1	N3/Thought and change
+v:帽子:ぼうし	1	N5/Clothes and colours
+v:干す:ほす	1	N3/House and home
+v:干ばつ:かんばつ	1	N1/Planet and science
+v:干渉:かんしょう	1	N1/Diplomacy and conflict
+v:平ら:たいら	1	N3/Shape, size and amount
+v:平凡:へいぼん	1	N3/Describing: finer adjectives
+v:平和:へいわ	1	N4/News and society
+v:平均:へいきん	1	N3/Shape, size and amount
+v:平気:へいき	1	N2/Character
+v:平等:びょうどう	1	N3/Society and rules
+v:年:とし	1	N5/Days of the month
+v:年寄り:としより	1	N3/Life and family
+v:年金:ねんきん	1	N2/Money matters
+v:幸せ:しあわせ	1	N4/What is it like?
+v:幹:みき	1	N2/Living things
+v:幻:まぼろし	1	N1/Light and weather
+v:幼児:ようじ	1	N3/Life and family
+v:幾分:いくぶん	1	N1/Literary adverbs: degree
+v:広い:ひろい	1	N5/Describing things
+v:広がる:ひろがる	1	N3/Pairs: it happens, you do it
+v:広げる:ひろげる	1	N3/Pairs: it happens, you do it
+v:広まる:ひろまる	1	N2/Near-synonyms: verbs
+v:広告:こうこく	1	N3/Talking and media
+v:床:ゆか	1	N4/House and furniture
+v:底:そこ	1	N3/Where exactly
+v:店:みせ	1	N5/Places
+v:店員:てんいん	1	N4/Work and study
+v:度:ど	1	N5/Counters
+v:度胸:どきょう	1	N1/Good qualities
+v:座り込む:すわりこむ	1	N2/Compound verbs: 込む
+v:座る:すわる	1	N5/Useful verbs
+v:座席:ざせき	1	N3/City and transport
+v:庭:にわ	1	N5/At home
+v:庶民:しょみん	1	N2/People and places
+v:廃れる:すたれる	1	N1/Graceful motion
+v:廃棄:はいき	1	N2/Earth and climate
+v:廃止:はいし	1	N1/Rules and rights
+v:廃絶:はいぜつ	1	N1/Diplomacy and conflict
+v:廊下:ろうか	1	N5/Around the block
+v:延々と:えんえんと	1	N1/Literary adverbs: manner
+v:延期:えんき	1	N2/Getting work done
+v:建つ:たつ	1	N4/Pairs you meet every day
+v:建てる:たてる	1	N4/Pairs you meet every day
+v:建前:たてまえ	1	N2/Mind and heart
+v:建物:たてもの	1	N5/People and countries
+v:建築:けんちく	1	N2/Industry
+v:建設:けんせつ	1	N2/Industry
+v:弁明:べんめい	1	N1/Making a case
+v:弁護士:べんごし	1	N2/Police and courts
+v:弊害:へいがい	1	N1/Problems in society
+v:弊社:へいしゃ	1	N1/Courtesy and ceremony
+v:弔問:ちょうもん	1	N1/A life and a family
+v:引き出し:ひきだし	1	N4/House and furniture
+v:引き出す:ひきだす	1	N3/Compound verbs: out and in
+v:引き分け:ひきわけ	1	N3/Sport and winning
+v:引き受ける:ひきうける	1	N2/Actions
+v:引き換える:ひきかえる	1	N2/Compound verbs: back, over, across
+v:引き止める:ひきとめる	1	N3/Compound verbs: movement and contact
+v:引き継ぐ:ひきつぐ	1	N2/Compound verbs: 取り・引き
+v:引き起こす:ひきおこす	1	N2/Compound verbs: 取り・引き
+v:引き返す:ひきかえす	1	N3/Compound verbs: movement and contact
+v:引く:ひく	1	N5/Useful verbs
+v:引っかかる:ひっかかる	1	N2/Compound verbs: 取り・引き
+v:引っ張る:ひっぱる	1	N4/Everyday actions
+v:引っ越す:ひっこす	1	N4/Daily life
+v:引っ込む:ひっこむ	1	N2/Compound verbs: 込む
+v:引用:いんよう	1	N2/Education and learning
+v:引退:いんたい	1	N3/Sport and winning
+v:弟:おとうと	1	N5/Family
+v:弟子:でし	1	N1/Arts and mastery
+v:弱い:よわい	1	N5/Describing things
+v:弱まる:よわまる	1	N2/Verbs of change
+v:弱気:よわき	1	N2/Character
+v:弱肉強食:じゃくにくきょうしょく	1	N1/Idioms: situations
+v:強い:つよい	1	N5/Describing things
+v:強いて:しいて	1	N1/Literary adverbs: manner
+v:強いる:しいる	1	N1/Causing an effect
+v:強化:きょうか	1	N2/Suffixes: 的・性・化
+v:強情:ごうじょう	1	N1/Bad qualities
+v:強気:つよき	1	N2/Character
+v:弾く:ひく	1	N5/Free time
+v:弾圧:だんあつ	1	N1/Diplomacy and conflict
+v:当てはまる:あてはまる	1	N2/More compound verbs
+v:当てはめる:あてはめる	1	N2/More compound verbs
+v:当分:とうぶん	1	N2/Adverbs of attitude
+v:当然:とうぜん	1	N3/Shades of meaning
+v:当選:とうせん	1	N2/Politics
+v:当面:とうめん	1	N1/Literary adverbs: time
+v:形:かたち	1	N4/Shops and clothes
+v:彫刻:ちょうこく	1	N2/Arts and heritage
+v:影響:えいきょう	1	N3/Thought and change
+v:影響力:えいきょうりょく	1	N2/Suffixes on nouns
+v:役に立つ:やくにたつ	1	N2/Set phrases with 気 and the body
+v:役割:やくわり	1	N3/Abstract nouns: how things stand
+v:役員:やくいん	1	N1/Inside a company
+v:彼:かれ	1	N5/This, that and which
+v:彼ら:かれら	1	N4/Family and people
+v:彼女:かのじょ	1	N5/This, that and which
+v:往復:おうふく	1	N4/On the move
+v:待ち合わせる:まちあわせる	1	N3/Compound verbs: each other and again
+v:待つ:まつ	1	N5/Free time
+v:待遇:たいぐう	1	N2/Inside the company
+v:律儀:りちぎ	1	N1/Good qualities
+v:後:あと	1	N5/Telling the time
+v:後で:あとで	1	N5/Little words
+v:後ろ:うしろ	1	N5/Where things are
+v:後ろ髪を引かれる:うしろがみをひかれる	1	N1/Phrases adults use
+v:後任:こうにん	1	N2/Work and contracts
+v:後悔:こうかい	1	N3/Subtle feelings
+v:後継者:こうけいしゃ	1	N1/Learning and belief
+v:後輩:こうはい	1	N4/Family and people
+v:後遺症:こういしょう	1	N1/Illness and care
+v:徐々に:じょじょに	1	N3/Shades of meaning
+v:徒歩:とほ	1	N3/Going places
+v:従う:したがう	1	N2/People dealing with people
+v:得意:とくい	1	N4/What is it like?
+v:得点:とくてん	1	N3/Sport and winning
+v:御社:おんしゃ	1	N1/Courtesy and ceremony
+v:復旧:ふっきゅう	1	N2/When disaster strikes
+v:復習:ふくしゅう	1	N4/Work and study
+v:復興:ふっこう	1	N2/When disaster strikes
+v:微妙:びみょう	1	N2/Judging things
+v:心:こころ	1	N4/Health and the body
+v:心当たり:こころあたり	1	N2/Set phrases with 気 and the body
+v:心細い:こころぼそい	1	N1/Complicated feelings
+v:心臓:しんぞう	1	N3/Body and movement
+v:心配:しんぱい	1	N4/Feelings and opinions
+v:必ず:かならず	1	N4/Plans and promises
+v:必ずしも:かならずしも	1	N3/Adverbs: degree
+v:必要:ひつよう	1	N4/Plans and promises
+v:必要性:ひつようせい	1	N3/Abstract nouns: how things stand
+v:忍び寄る:しのびよる	1	N1/Graceful motion
+v:忍耐:にんたい	1	N1/Good qualities
+v:忘れる:わすれる	1	N5/In class
+v:忘れ物:わすれもの	1	N4/Town and travel
+v:忙しい:いそがしい	1	N5/People and feelings
+v:応じる:おうじる	1	N2/Actions
+v:応募:おうぼ	1	N3/At work
+v:応援:おうえん	1	N3/Sport and winning
+v:応用:おうよう	1	N2/Education and learning
+v:怒る:おこる	1	N4/Feelings and opinions
+v:怒鳴る:どなる	1	N3/Easily confused: similar meaning
+v:怖い:こわい	1	N4/Feelings and opinions
+v:思い:おもい	1	N3/Abstract nouns: the mind
+v:思いつく:おもいつく	1	N2/More compound verbs
+v:思いやり:おもいやり	1	N2/Mind and heart
+v:思い出す:おもいだす	1	N4/Two verbs in one
+v:思い切って:おもいきって	1	N2/Nuance
+v:思い切る:おもいきる	1	N2/More compound verbs
+v:思い込み:おもいこみ	1	N1/Thinking it over
+v:思い込む:おもいこむ	1	N3/Compound verbs: out and in
+v:思う:おもう	1	N4/Feelings and opinions
+v:思わず:おもわず	1	N2/Near-synonyms: adverbs
+v:思惑:おもわく	1	N1/Thinking it over
+v:思春期:ししゅんき	1	N1/A life and a family
+v:思索:しさく	1	N1/Thinking it over
+v:怠る:おこたる	1	N2/Actions
+v:怠惰:たいだ	1	N1/Bad qualities
+v:急ぐ:いそぐ	1	N5/More things to do
+v:急に:きゅうに	1	N4/Plans and promises
+v:急増:きゅうぞう	1	N2/The economy
+v:急性:きゅうせい	1	N1/Illness and care
+v:急激:きゅうげき	1	N2/Judging things
+v:急落:きゅうらく	1	N2/The economy
+v:急行:きゅうこう	1	N4/Town and travel
+v:性格:せいかく	1	N3/Relationships
+v:性能:せいのう	1	N3/Easily confused: same sound
+v:怪しい:あやしい	1	N2/Judging things
+v:怪我:けが	1	N4/Body and care
+v:怯える:おびえる	1	N1/Movements of the heart
+v:恋人:こいびと	1	N3/Life and family
+v:恐れ入ります:おそれいります	1	N4/Humble and set phrases
+v:恐ろしい:おそろしい	1	N3/Subtle feelings
+v:恐慌:きょうこう	1	N1/The economy
+v:恐縮:きょうしゅく	1	N1/Courtesy and ceremony
+v:恥ずかしい:はずかしい	1	N4/Feelings and opinions
+v:恨む:うらむ	1	N3/Feelings in action
+v:息:いき	1	N3/Body and movement
+v:息が合う:いきがあう	1	N2/Set phrases with 気 and the body
+v:息子:むすこ	1	N4/Family and people
+v:息子さん:むすこさん	1	N4/Respectful speech
+v:悔しい:くやしい	1	N3/Subtle feelings
+v:悔やむ:くやむ	1	N1/Movements of the heart
+v:悟り:さとり	1	N1/Learning and belief
+v:悠々と:ゆうゆうと	1	N1/Literary adverbs: manner
+v:患者:かんじゃ	1	N3/At the doctor's
+v:悩む:なやむ	1	N3/Feelings in action
+v:悪い:わるい	1	N5/Describing things
+v:悪化:あっか	1	N2/Suffixes: 的・性・化
+v:悪口:わるぐち	1	N3/Talking and media
+v:悪循環:あくじゅんかん	1	N1/Problems in society
+v:悪戦苦闘:あくせんくとう	1	N1/Idioms: effort
+v:悲しい:かなしい	1	N4/Feelings and opinions
+v:悲しむ:かなしむ	1	N3/Feelings in action
+v:悲惨:ひさん	1	N1/Judging quality
+v:情けない:なさけない	1	N1/Vivid adjectives
+v:情勢:じょうせい	1	N2/In the news
+v:情報:じょうほう	1	N3/Thought and change
+v:情景:じょうけい	1	N1/Light and weather
+v:情緒:じょうちょ	1	N1/Literature
+v:惑星:わくせい	1	N2/Earth and climate
+v:惚れる:ほれる	1	N1/Movements of the heart
+v:想像:そうぞう	1	N3/Thought and change
+v:想像力:そうぞうりょく	1	N3/Abstract nouns: the mind
+v:意味:いみ	1	N5/In class
+v:意味深長:いみしんちょう	1	N1/Idioms: situations
+v:意図:いと	1	N2/Mind and heart
+v:意地悪:いじわる	1	N3/Personality
+v:意外:いがい	1	N3/Adverbs: attitude and guess
+v:意志:いし	1	N3/Abstract nouns: the mind
+v:意思:いし	1	N3/Abstract nouns: the mind
+v:意気投合:いきとうごう	1	N1/Idioms: people
+v:意見:いけん	1	N4/Feelings and opinions
+v:意識:いしき	1	N3/Abstract nouns: the mind
+v:感じ:かんじ	1	N3/Easily confused: same sound
+v:感じる:かんじる	1	N3/Feelings in action
+v:感動:かんどう	1	N3/Subtle feelings
+v:感心:かんしん	1	N3/Easily confused: same sound
+v:感情:かんじょう	1	N3/Abstract nouns: the mind
+v:感慨:かんがい	1	N1/Complicated feelings
+v:感染:かんせん	1	N2/Health care and support
+v:感激:かんげき	1	N2/Mind and heart
+v:感覚:かんかく	1	N3/Abstract nouns: the mind
+v:感謝:かんしゃ	1	N3/Relationships
+v:態度:たいど	1	N3/Relationships
+v:慌ただしい:あわただしい	1	N2/Character
+v:慌てる:あわてる	1	N3/Subtle feelings
+v:慎重:しんちょう	1	N2/Nuance
+v:慕う:したう	1	N1/Actions
+v:慢性:まんせい	1	N1/Illness and care
+v:慣れる:なれる	1	N4/Everyday actions
+v:慣習:かんしゅう	1	N1/Problems in society
+v:慰める:なぐさめる	1	N3/Feelings in action
+v:慰謝料:いしゃりょう	1	N1/Rules and rights
+v:憎む:にくむ	1	N3/Feelings in action
+v:憎悪:ぞうお	1	N1/Complicated feelings
+v:憤り:いきどおり	1	N1/Complicated feelings
+v:憧れる:あこがれる	1	N3/Feelings in action
+v:憲法:けんぽう	1	N2/Politics
+v:懐かしい:なつかしい	1	N3/Subtle feelings
+v:懐く:なつく	1	N1/Movements of the heart
+v:懲りる:こりる	1	N1/Movements of the heart
+v:懲役:ちょうえき	1	N1/Courts and crime
+v:成し遂げる:なしとげる	1	N1/Projects
+v:成人:せいじん	1	N3/Life and family
+v:成功:せいこう	1	N3/At work
+v:成果:せいか	1	N2/Getting work done
+v:成熟:せいじゅく	1	N1/A life and a family
+v:成績:せいせき	1	N3/Study and knowledge
+v:成長:せいちょう	1	N2/The economy
+v:我慢:がまん	1	N3/Subtle feelings
+v:我田引水:がでんいんすい	1	N1/Idioms: people
+v:戒める:いましめる	1	N1/Ways of telling
+v:戦争:せんそう	1	N4/World and society
+v:戯曲:ぎきょく	1	N1/Literature
+v:戸:と	1	N5/At home
+v:戸惑い:とまどい	1	N1/Complicated feelings
+v:戸惑う:とまどう	1	N1/Movements of the heart
+v:戸籍:こせき	1	N2/People and places
+v:戻す:もどす	1	N4/More verb pairs
+v:戻る:もどる	1	N4/More verb pairs
+v:所:ところ	1	N5/Where things are
+v:手:て	1	N5/Body and health
+v:手が足りない:てがたりない	1	N2/Set phrases with 気 and the body
+v:手が離せない:てがはなせない	1	N3/Set phrases with ki and the body
+v:手すり:てすり	1	N3/House and home
+v:手に入れる:てにいれる	1	N3/Set phrases with ki and the body
+v:手に負えない:てにおえない	1	N1/The body in phrases
+v:手を抜く:てをぬく	1	N3/Set phrases with ki and the body
+v:手伝う:てつだう	1	N4/Work and study
+v:手前:てまえ	1	N3/Where exactly
+v:手厚い:てあつい	1	N1/Vivid adjectives
+v:手数料:てすうりょう	1	N2/Money matters
+v:手段:しゅだん	1	N2/Near-synonyms: nouns
+v:手法:しゅほう	1	N2/Near-synonyms: nouns
+v:手紙:てがみ	1	N5/Shopping
+v:手続き:てつづき	1	N2/Getting work done
+v:手術:しゅじゅつ	1	N3/At the doctor's
+v:手袋:てぶくろ	1	N4/Shops and clothes
+v:手軽:てがる	1	N2/Judging things
+v:手配:てはい	1	N2/Getting work done
+v:手間がかかる:てまがかかる	1	N2/Set phrases with 気 and the body
+v:才能:さいのう	1	N3/Easily confused: same sound
+v:打ち上げる:うちあげる	1	N2/Compound verbs: 見・打ち
+v:打ち出す:うちだす	1	N1/Projects
+v:打ち切る:うちきる	1	N2/Compound verbs: 見・打ち
+v:打ち合わせ:うちあわせ	1	N3/Work and duties
+v:打ち合わせる:うちあわせる	1	N2/Compound verbs: 見・打ち
+v:打ち明ける:うちあける	1	N2/Compound verbs: 見・打ち
+v:打ち消す:うちけす	1	N2/Compound verbs: 見・打ち
+v:打ち込む:うちこむ	1	N2/Compound verbs: 込む
+v:打つ:うつ	1	N4/Everyday actions
+v:打開:だかい	1	N1/Diplomacy and conflict
+v:払い込む:はらいこむ	1	N3/Compound verbs: out and in
+v:払う:はらう	1	N4/Shops and clothes
+v:扱う:あつかう	1	N2/Near-synonyms: verbs
+v:扶養:ふよう	1	N1/A life and a family
+v:批准:ひじゅん	1	N1/Diplomacy and conflict
+v:承る:うけたまわる	1	N2/People dealing with people
+v:承認:しょうにん	1	N2/Getting work done
+v:技術:ぎじゅつ	1	N4/World and society
+v:把握:はあく	1	N2/Business
+v:抑える:おさえる	1	N1/Causing an effect
+v:抑圧:よくあつ	1	N1/Diplomacy and conflict
+v:投げる:なげる	1	N4/Everyday actions
+v:投機:とうき	1	N1/The economy
+v:投票:とうひょう	1	N3/Society and rules
+v:投稿:とうこう	1	N2/Screens and data
+v:投資:とうし	1	N2/The economy
+v:抗議:こうぎ	1	N1/Problems in society
+v:折り紙付き:おりがみつき	1	N1/Phrases adults use
+v:折る:おる	1	N4/Doing it, or it happens
+v:折れる:おれる	1	N4/Doing it, or it happens
+v:抜け出す:ぬけだす	1	N3/Compound verbs: out and in
+v:抜粋:ばっすい	1	N1/Statements
+v:披露:ひろう	1	N1/Arts and mastery
+v:抱える:かかえる	1	N2/Actions
+v:抱く:だく	1	N3/Easily confused: similar meaning
+v:抵触:ていしょく	1	N1/Rules and rights
+v:押しつける:おしつける	1	N2/More compound verbs
+v:押し入れ:おしいれ	1	N4/House and furniture
+v:押し返す:おしかえす	1	N2/Compound verbs: back, over, across
+v:押す:おす	1	N5/Useful verbs
+v:抽象:ちゅうしょう	1	N1/Thinking it over
+v:抽象的:ちゅうしょうてき	1	N2/Suffixes: 的・性・化
+v:担う:になう	1	N1/Institutions
+v:担ぐ:かつぐ	1	N2/Verbs for hands and tools
+v:担当:たんとう	1	N3/At work
+v:拍車をかける:はくしゃをかける	1	N1/Phrases adults use
+v:拒む:こばむ	1	N1/Causing an effect
+v:拘束:こうそく	1	N1/Courts and crime
+v:招く:まねく	1	N2/People dealing with people
+v:招待:しょうたい	1	N4/Working together
+v:拝啓:はいけい	1	N1/Courtesy and ceremony
+v:拝見:はいけん	1	N4/Polite speech
+v:拡充:かくじゅう	1	N1/Projects
+v:拡大:かくだい	1	N2/Work and contracts
+v:拡散:かくさん	1	N1/Rise and fall
+v:拭く:ふく	1	N4/Around the house
+v:拾う:ひろう	1	N4/Daily life
+v:持ちかける:もちかける	1	N1/Ways of telling
+v:持ち上げる:もちあげる	1	N4/Begin, finish, overdo
+v:持ち込む:もちこむ	1	N3/Compound verbs: out and in
+v:持っていく:もっていく	1	N5/Little words
+v:持ってくる:もってくる	1	N5/Little words
+v:持つ:もつ	1	N5/Useful verbs
+v:指:ゆび	1	N4/Body and care
+v:指導:しどう	1	N2/Education and learning
+v:指摘:してき	1	N1/Argument
+v:指示:しじ	1	N3/Work and duties
+v:指輪:ゆびわ	1	N4/Shops and clothes
+v:挑む:いどむ	1	N1/Taking responsibility
+v:挑戦:ちょうせん	1	N3/Sport and winning
+v:挨拶:あいさつ	1	N4/Polite speech
+v:振り向く:ふりむく	1	N3/Compound verbs: movement and contact
+v:振り込む:ふりこむ	1	N2/Money matters
+v:振り返る:ふりかえる	1	N3/Compound verbs: movement and contact
+v:捕まえる:つかまえる	1	N3/Society and rules
+v:捜査:そうさ	1	N2/Police and courts
+v:捨てる:すてる	1	N4/Daily life
+v:掃く:はく	1	N3/House and home
+v:掃除:そうじ	1	N5/Every day
+v:掃除機:そうじき	1	N4/House and furniture
+v:授業:じゅぎょう	1	N5/In class
+v:排出:はいしゅつ	1	N2/Earth and climate
+v:掘る:ほる	1	N2/Verbs for hands and tools
+v:掛ける:かける	1	N4/Around the house
+v:採決:さいけつ	1	N1/Government
+v:採用:さいよう	1	N2/Business
+v:採算:さいさん	1	N1/Inside a company
+v:探す:さがす	1	N4/Daily life
+v:接客:せっきゃく	1	N2/Selling and serving
+v:接続:せつぞく	1	N2/Screens and data
+v:控える:ひかえる	1	N2/Actions
+v:控訴:こうそ	1	N1/Courts and crime
+v:推敲:すいこう	1	N1/Literature
+v:推測:すいそく	1	N1/Argument
+v:推移:すいい	1	N1/Rise and fall
+v:推進:すいしん	1	N1/Projects
+v:措置:そち	1	N1/Institutions
+v:掲げる:かかげる	1	N1/Taking responsibility
+v:掴む:つかむ	1	N2/Verbs for hands and tools
+v:描写:びょうしゃ	1	N1/Literature
+v:提出:ていしゅつ	1	N3/At work
+v:提携:ていけい	1	N2/Work and contracts
+v:提案:ていあん	1	N2/Getting work done
+v:揚げる:あげる	1	N3/In the kitchen
+v:握る:にぎる	1	N3/Easily confused: similar meaning
+v:援助:えんじょ	1	N2/Between nations
+v:揺らぐ:ゆらぐ	1	N1/Graceful motion
+v:揺れる:ゆれる	1	N4/Everyday actions
+v:損なう:そこなう	1	N1/Actions
+v:損害:そんがい	1	N2/Business
+v:携わる:たずさわる	1	N1/Institutions
+v:摂取:せっしゅ	1	N1/Illness and care
+v:摩擦:まさつ	1	N2/Matter and energy
+v:撤回:てっかい	1	N1/Institutions
+v:撫でる:なでる	1	N2/Verbs for hands and tools
+v:撮る:とる	1	N5/Free time
+v:操る:あやつる	1	N1/Causing an effect
+v:擬人化:ぎじんか	1	N1/Literature
+v:支える:ささえる	1	N2/Near-synonyms: verbs
+v:支出:ししゅつ	1	N3/Money and shopping
+v:支店:してん	1	N2/Inside the company
+v:支払い:しはらい	1	N3/Money and shopping
+v:支持:しじ	1	N2/Politics
+v:支援:しえん	1	N2/Health care and support
+v:支離滅裂:しりめつれつ	1	N1/Idioms: situations
+v:改める:あらためる	1	N2/Near-synonyms: verbs
+v:改善:かいぜん	1	N2/Society
+v:改札口:かいさつぐち	1	N4/On the move
+v:改正:かいせい	1	N2/Politics
+v:放射線:ほうしゃせん	1	N2/Matter and energy
+v:放送:ほうそう	1	N4/News and society
+v:政党:せいとう	1	N2/Politics
+v:政府:せいふ	1	N3/Society and rules
+v:政権:せいけん	1	N1/Government
+v:政治:せいじ	1	N4/World and society
+v:政治家:せいじか	1	N2/Suffixes on nouns
+v:政策:せいさく	1	N2/Politics
+v:故意に:こいに	1	N1/Literary adverbs: manner
+v:故郷:こきょう	1	N1/A life and a family
+v:故障:こしょう	1	N4/Around the house
+v:救助:きゅうじょ	1	N2/When disaster strikes
+v:救急車:きゅうきゅうしゃ	1	N2/Health care and support
+v:救済:きゅうさい	1	N1/Problems in society
+v:教える:おしえる	1	N5/In class
+v:教わる:おそわる	1	N3/Easily confused: similar meaning
+v:教室:きょうしつ	1	N5/In class
+v:教授:きょうじゅ	1	N2/Education and learning
+v:教育:きょういく	1	N4/Work and study
+v:教養:きょうよう	1	N2/Education and learning
+v:散らかす:ちらかす	1	N3/House and home
+v:散らかる:ちらかる	1	N3/House and home
+v:散る:ちる	1	N3/Plants, creatures and farms
+v:散歩:さんぽ	1	N5/Every day
+v:敬う:うやまう	1	N2/People dealing with people
+v:敬具:けいぐ	1	N1/Courtesy and ceremony
+v:敬意:けいい	1	N1/Courtesy and ceremony
+v:敬語:けいご	1	N4/Respectful speech
+v:数:かず	1	N3/Shape, size and amount
+v:数える:かぞえる	1	N4/School life
+v:数学:すうがく	1	N4/School life
+v:整う:ととのう	1	N2/Verbs of change
+v:整える:ととのえる	1	N2/Verbs of change
+v:整然と:せいぜんと	1	N1/Literary adverbs: manner
+v:文:ぶん	1	N5/School and hobbies
+v:文化:ぶんか	1	N4/World and society
+v:文句:もんく	1	N3/Talking and media
+v:文学:ぶんがく	1	N4/School life
+v:文法:ぶんぽう	1	N4/School life
+v:文献:ぶんけん	1	N2/Education and learning
+v:文豪:ぶんごう	1	N1/Literature
+v:料理:りょうり	1	N5/Food and drink
+v:料金:りょうきん	1	N3/Money and shopping
+v:斜め:ななめ	1	N3/Shape, size and amount
+v:斬新:ざんしん	1	N1/Arts and mastery
+v:断じて:だんじて	1	N1/Literary adverbs: degree
+v:断る:ことわる	1	N3/Relationships
+v:断水:だんすい	1	N2/When disaster strikes
+v:新しい:あたらしい	1	N5/Shopping
+v:新人:しんじん	1	N3/Work and duties
+v:新入社員:しんにゅうしゃいん	1	N2/Inside the company
+v:新幹線:しんかんせん	1	N4/Town and travel
+v:新聞:しんぶん	1	N5/This and that
+v:新聞社:しんぶんしゃ	1	N4/News and society
+v:新鮮:しんせん	1	N3/Food and taste
+v:方:かた	1	N5/This, that and which
+v:方向:ほうこう	1	N3/Where exactly
+v:方法:ほうほう	1	N3/Thought and change
+v:施す:ほどこす	1	N1/Taking responsibility
+v:施行:しこう	1	N1/Institutions
+v:施設:しせつ	1	N2/Health care and support
+v:旅行:りょこう	1	N5/Getting around
+v:旅費:りょひ	1	N3/Going places
+v:旅館:りょかん	1	N4/On the move
+v:日:ひ	1	N5/Days of the month
+v:日夜:にちや	1	N1/Literary adverbs: time
+v:日差し:ひざし	1	N2/Earth and climate
+v:日帰り:ひがえり	1	N3/Going places
+v:日当たり:ひあたり	1	N3/House and home
+v:日曜日:にちようび	1	N5/Calendar
+v:日本:にほん	1	N5/First words
+v:日本人:にほんじん	1	N5/First words
+v:日本語:にほんご	1	N5/In class
+v:日程:にってい	1	N3/Going places
+v:日記:にっき	1	N4/Fun and events
+v:日進月歩:にっしんげっぽ	1	N1/Idioms: effort
+v:早い:はやい	1	N5/Telling the time
+v:早く:はやく	1	N5/Telling the time
+v:早める:はやめる	1	N2/Verbs of change
+v:早速:さっそく	1	N3/Adverbs: time and order
+v:昆虫:こんちゅう	1	N3/Plants, creatures and farms
+v:昇進:しょうしん	1	N2/Inside the company
+v:明らか:あきらか	1	N3/Shades of meaning
+v:明るい:あかるい	1	N5/Describing things
+v:明日:あした	1	N5/Time
+v:明瞭:めいりょう	1	N1/Judging quality
+v:明確:めいかく	1	N2/Judging things
+v:易しい:やさしい	1	N5/People and feelings
+v:昔:むかし	1	N4/News and society
+v:星:ほし	1	N4/Out in nature
+v:映画:えいが	1	N5/Free time
+v:映画館:えいがかん	1	N5/Places
+v:春:はる	1	N5/Weather and nature
+v:春休み:はるやすみ	1	N5/Months and holidays
+v:昨日:きのう	1	N5/Time
+v:是正:ぜせい	1	N1/Institutions
+v:昼:ひる	1	N5/Time
+v:昼ご飯:ひるごはん	1	N5/Food and drink
+v:昼食:ちゅうしょく	1	N4/Food in detail
+v:時々:ときどき	1	N5/Linking it together
+v:時代:じだい	1	N4/News and society
+v:時効:じこう	1	N1/Courts and crime
+v:時差:じさ	1	N3/Going places
+v:時計:とけい	1	N5/This and that
+v:時間:じかん	1	N5/Time
+v:晩:ばん	1	N5/Time
+v:晩ご飯:ばんごはん	1	N5/Food and drink
+v:普及:ふきゅう	1	N2/Society
+v:普段:ふだん	1	N3/Shades of meaning
+v:普通:ふつう	1	N4/What is it like?
+v:普遍的:ふへんてき	1	N1/Planet and science
+v:景気:けいき	1	N2/The economy
+v:景色:けしき	1	N4/World and society
+v:晴れる:はれる	1	N5/Weather and nature
+v:暁:あかつき	1	N1/Light and weather
+v:暇:ひま	1	N5/People and feelings
+v:暑い:あつい	1	N5/Weather and nature
+v:暖かい:あたたかい	1	N5/Weather and nature
+v:暖房:だんぼう	1	N4/House and furniture
+v:暗い:くらい	1	N5/Describing things
+v:暗示:あんじ	1	N1/Statements
+v:暗記:あんき	1	N3/Study and knowledge
+v:暗証番号:あんしょうばんごう	1	N2/Screens and data
+v:暗黙:あんもく	1	N1/Statements
+v:暮らす:くらす	1	N3/House and home
+v:暴く:あばく	1	N1/Causing an effect
+v:暴落:ぼうらく	1	N1/The economy
+v:曇る:くもる	1	N5/Weather and nature
+v:曖昧:あいまい	1	N2/Nuance
+v:曲がる:まがる	1	N5/Getting around
+v:曲げる:まげる	1	N3/Pairs: it happens, you do it
+v:曲解:きょっかい	1	N1/Statements
+v:更新:こうしん	1	N2/Screens and data
+v:更迭:こうてつ	1	N1/Government
+v:書き取る:かきとる	1	N3/Compound verbs: movement and contact
+v:書き直す:かきなおす	1	N4/Two verbs in one
+v:書き終わる:かきおわる	1	N4/Begin, finish, overdo
+v:書き込む:かきこむ	1	N3/Compound verbs: out and in
+v:書く:かく	1	N5/In class
+v:書道:しょどう	1	N2/Arts and heritage
+v:書類:しょるい	1	N3/Work and duties
+v:最も:もっとも	1	N3/Adverbs: degree
+v:最低:さいてい	1	N2/Prefixes: size and rank
+v:最初:さいしょ	1	N4/Making it precise
+v:最後:さいご	1	N4/Making it precise
+v:最新:さいしん	1	N2/Prefixes: size and rank
+v:最終:さいしゅう	1	N2/Prefixes: size and rank
+v:最近:さいきん	1	N4/Making it precise
+v:最適:さいてき	1	N2/Prefixes: size and rank
+v:最高:さいこう	1	N2/Prefixes: size and rank
+v:月:つき	1	N5/Days of the month
+v:月曜日:げつようび	1	N5/Calendar
+v:有名:ゆうめい	1	N5/People and feelings
+v:有数:ゆうすう	1	N1/Extent and measure
+v:有料:ゆうりょう	1	N2/Selling and serving
+v:有罪:ゆうざい	1	N2/Police and courts
+v:有言実行:ゆうげんじっこう	1	N1/Idioms: effort
+v:服:ふく	1	N5/Clothes and colours
+v:服装:ふくそう	1	N3/Clothes and appearance
+v:朗らか:ほがらか	1	N1/Good qualities
+v:朗読:ろうどく	1	N1/Literature
+v:望ましい:のぞましい	1	N1/Vivid adjectives
+v:朝:あさ	1	N5/Time
+v:朝ご飯:あさごはん	1	N5/Food and drink
+v:朝令暮改:ちょうれいぼかい	1	N1/Idioms: people
+v:朝食:ちょうしょく	1	N4/Food in detail
+v:期待:きたい	1	N3/Thought and change
+v:木:き	1	N5/Weather and nature
+v:木曜日:もくようび	1	N5/Calendar
+v:木漏れ日:こもれび	1	N1/Light and weather
+v:木綿:もめん	1	N4/Shops and clothes
+v:未だに:いまだに	1	N1/Literary adverbs: time
+v:未完成:みかんせい	1	N2/Prefixes: 再・未・不・非・無
+v:未定:みてい	1	N2/Prefixes: 再・未・不・非・無
+v:未成年:みせいねん	1	N2/People and places
+v:未来:みらい	1	N3/Abstract nouns: how things stand
+v:未経験:みけいけん	1	N2/Prefixes: 再・未・不・非・無
+v:未練:みれん	1	N1/Complicated feelings
+v:未解決:みかいけつ	1	N2/Prefixes: 再・未・不・非・無
+v:末期:まっき	1	N1/Illness and care
+v:本:ほん	1	N5/This and that
+v:本屋:ほんや	1	N5/Around the block
+v:本当:ほんとう	1	N5/Linking it together
+v:本当に:ほんとうに	1	N5/Little words
+v:本末転倒:ほんまつてんとう	1	N1/Idioms: situations
+v:本棚:ほんだな	1	N5/At home
+v:本社:ほんしゃ	1	N2/Inside the company
+v:本質:ほんしつ	1	N1/Thinking it over
+v:本音:ほんね	1	N2/Mind and heart
+v:机:つくえ	1	N5/This and that
+v:朽ちる:くちる	1	N1/Graceful motion
+v:材料:ざいりょう	1	N3/In the kitchen
+v:村:むら	1	N5/Free time
+v:杜撰:ずさん	1	N1/Judging quality
+v:条件:じょうけん	1	N3/Thought and change
+v:条例:じょうれい	1	N2/Politics
+v:条約:じょうやく	1	N2/Between nations
+v:来る:くる	1	N5/Every day
+v:来年:らいねん	1	N5/Calendar
+v:来月:らいげつ	1	N5/Calendar
+v:来週:らいしゅう	1	N5/Calendar
+v:杯:はい	1	N5/Counters
+v:東:ひがし	1	N5/Where things are
+v:東京:とうきょう	1	N5/People and countries
+v:板につく:いたにつく	1	N1/Phrases adults use
+v:林:はやし	1	N4/Out in nature
+v:枚:まい	1	N5/Counters
+v:果たして:はたして	1	N2/Adverbs of attitude
+v:果たす:はたす	1	N2/Near-synonyms: verbs
+v:果敢:かかん	1	N1/Good qualities
+v:果物:くだもの	1	N5/Food and drink
+v:枝:えだ	1	N4/Out in nature
+v:枯れる:かれる	1	N3/Plants, creatures and farms
+v:枯渇:こかつ	1	N1/Planet and science
+v:柄:がら	1	N3/Clothes and appearance
+v:染み込む:しみこむ	1	N2/Compound verbs: 込む
+v:柔らかい:やわらかい	1	N4/Making it precise
+v:柔軟:じゅうなん	1	N2/Nuance
+v:柔道:じゅうどう	1	N4/Fun and events
+v:栄える:さかえる	1	N2/Verbs of change
+v:栄養:えいよう	1	N3/At the doctor's
+v:校長:こうちょう	1	N4/School life
+v:株:かぶ	1	N2/The economy
+v:株主:かぶぬし	1	N1/Inside a company
+v:核兵器:かくへいき	1	N2/Between nations
+v:根:ね	1	N3/Plants, creatures and farms
+v:根も葉もない:ねもはもない	1	N1/Phrases adults use
+v:根強い:ねづよい	1	N1/Vivid adjectives
+v:根拠:こんきょ	1	N1/Argument
+v:根気:こんき	1	N1/Good qualities
+v:格好:かっこう	1	N3/Clothes and appearance
+v:格差:かくさ	1	N2/Society
+v:案じる:あんじる	1	N1/Movements of the heart
+v:案の定:あんのじょう	1	N1/Literary adverbs: manner
+v:案内:あんない	1	N4/Town and travel
+v:案外:あんがい	1	N3/Adverbs: attitude and guess
+v:梅雨:つゆ	1	N3/Weather, land and water
+v:梢:こずえ	1	N1/Light and weather
+v:棚:たな	1	N4/House and furniture
+v:棚に上げる:たなにあげる	1	N1/Phrases adults use
+v:森:もり	1	N4/Out in nature
+v:森林:しんりん	1	N2/Earth and climate
+v:椅子:いす	1	N5/This and that
+v:植える:うえる	1	N4/Around the house
+v:植物:しょくぶつ	1	N3/Plants, creatures and farms
+v:検査:けんさ	1	N2/Health care and support
+v:検索:けんさく	1	N3/Talking and media
+v:検討:けんとう	1	N2/Business
+v:検証:けんしょう	1	N1/Making a case
+v:業務:ぎょうむ	1	N2/Getting work done
+v:業績:ぎょうせき	1	N1/Inside a company
+v:極めて:きわめて	1	N2/Near-synonyms: adverbs
+v:極める:きわめる	1	N1/Taking responsibility
+v:楽:らく	1	N5/Adjectives and colours
+v:楽しい:たのしい	1	N5/People and feelings
+v:楽しむ:たのしむ	1	N3/Feelings in action
+v:概ね:おおむね	1	N1/Literary adverbs: degree
+v:概念:がいねん	1	N1/Argument
+v:概算:がいさん	1	N1/Extent and measure
+v:概要:がいよう	1	N1/Statements
+v:構想:こうそう	1	N1/Projects
+v:様子:ようす	1	N3/Clothes and appearance
+v:標識:ひょうしき	1	N2/Traffic and transport
+v:模索:もさく	1	N1/Thinking it over
+v:権利:けんり	1	N2/Society
+v:権威:けんい	1	N1/Government
+v:権限:けんげん	1	N1/Government
+v:横:よこ	1	N5/Where things are
+v:横たわる:よこたわる	1	N1/Graceful motion
+v:横切る:よこぎる	1	N3/City and transport
+v:横断:おうだん	1	N2/Traffic and transport
+v:横断歩道:おうだんほどう	1	N3/City and transport
+v:横柄:おうへい	1	N1/Bad qualities
+v:横領:おうりょう	1	N1/Courts and crime
+v:橋:はし	1	N5/Getting around
+v:機会:きかい	1	N4/News and society
+v:機敏:きびん	1	N1/Good qualities
+v:機械:きかい	1	N4/Around the house
+v:機械化:きかいか	1	N2/Suffixes: 的・性・化
+v:欠席:けっせき	1	N4/School life
+v:欠点:けってん	1	N2/Near-synonyms: nouns
+v:欠陥:けっかん	1	N2/Near-synonyms: nouns
+v:次:つぎ	1	N5/Telling the time
+v:次々に:つぎつぎに	1	N3/Adverbs: time and order
+v:次第に:しだいに	1	N2/Near-synonyms: adverbs
+v:欲しい:ほしい	1	N5/People and feelings
+v:欲張り:よくばり	1	N1/Bad qualities
+v:欺く:あざむく	1	N1/Causing an effect
+v:歌:うた	1	N5/Free time
+v:歌う:うたう	1	N5/Free time
+v:歌手:かしゅ	1	N4/Family and people
+v:歓喜:かんき	1	N1/Complicated feelings
+v:止まる:とまる	1	N5/Getting around
+v:止む:やむ	1	N4/Doing it, or it happens
+v:止める:とめる	1	N5/More things to do
+v:正しい:ただしい	1	N4/Making it precise
+v:正直:しょうじき	1	N3/Relationships
+v:正確:せいかく	1	N3/Describing: finer adjectives
+v:正社員:せいしゃいん	1	N2/Inside the company
+v:正解:せいかい	1	N3/Study and knowledge
+v:正面:しょうめん	1	N3/Where exactly
+v:歩き続ける:あるきつづける	1	N4/Begin, finish, overdo
+v:歩く:あるく	1	N5/Getting around
+v:歩道:ほどう	1	N3/City and transport
+v:歯:は	1	N5/Body and health
+v:歯医者:はいしゃ	1	N4/Family and people
+v:歳:さい	1	N5/Counters
+v:歳入:さいにゅう	1	N1/The economy
+v:歳出:さいしゅつ	1	N1/The economy
+v:歴史:れきし	1	N4/World and society
+v:死ぬ:しぬ	1	N5/Body and health
+v:残す:のこす	1	N4/More verb pairs
+v:残り物:のこりもの	1	N3/Food and taste
+v:残る:のこる	1	N4/More verb pairs
+v:残念:ざんねん	1	N4/Feelings and opinions
+v:残業:ざんぎょう	1	N3/At work
+v:残酷:ざんこく	1	N1/Bad qualities
+v:殴る:なぐる	1	N2/Verbs for hands and tools
+v:毅然と:きぜんと	1	N1/Literary adverbs: manner
+v:母:はは	1	N5/Family
+v:毎年:まいとし	1	N5/Calendar
+v:毎日:まいにち	1	N5/Time
+v:毎晩:まいばん	1	N5/Time
+v:毎月:まいつき	1	N5/Months and holidays
+v:毎朝:まいあさ	1	N5/Time
+v:毎週:まいしゅう	1	N5/Calendar
+v:比べる:くらべる	1	N4/Work and study
+v:比喩:ひゆ	1	N1/Literature
+v:比率:ひりつ	1	N1/Extent and measure
+v:比較:ひかく	1	N3/Thought and change
+v:比較的:ひかくてき	1	N3/Adverbs: degree
+v:毛:け	1	N4/Health and the body
+v:毛布:もうふ	1	N4/House and furniture
+v:気がする:きがする	1	N3/Set phrases with ki and the body
+v:気がつく:きがつく	1	N3/Set phrases with ki and the body
+v:気が利く:きがきく	1	N2/Set phrases with 気 and the body
+v:気が合う:きがあう	1	N3/Set phrases with ki and the body
+v:気が引ける:きがひける	1	N1/Phrases adults use
+v:気が済む:きがすむ	1	N2/Set phrases with 気 and the body
+v:気が短い:きがみじかい	1	N3/Set phrases with ki and the body
+v:気が置けない:きがおけない	1	N1/Phrases adults use
+v:気が進まない:きがすすまない	1	N3/Set phrases with ki and the body
+v:気さく:きさく	1	N1/Good qualities
+v:気にする:きにする	1	N3/Set phrases with ki and the body
+v:気になる:きになる	1	N3/Set phrases with ki and the body
+v:気に入る:きにいる	1	N3/Set phrases with ki and the body
+v:気に障る:きにさわる	1	N1/Phrases adults use
+v:気の毒:きのどく	1	N2/Character
+v:気まぐれ:きまぐれ	1	N1/Bad qualities
+v:気まずい:きまずい	1	N1/Complicated feelings
+v:気をつける:きをつける	1	N3/Set phrases with ki and the body
+v:気を使う:きをつかう	1	N3/Set phrases with ki and the body
+v:気を配る:きをくばる	1	N2/Set phrases with 気 and the body
+v:気体:きたい	1	N2/Matter and energy
+v:気候:きこう	1	N3/Weather, land and water
+v:気分:きぶん	1	N4/Feelings and opinions
+v:気圧:きあつ	1	N2/Earth and climate
+v:気持ち:きもち	1	N4/Health and the body
+v:気流:きりゅう	1	N1/Planet and science
+v:気温:きおん	1	N3/Weather, land and water
+v:水:みず	1	N5/Food and drink
+v:水に流す:みずにながす	1	N1/Phrases adults use
+v:水を差す:みずをさす	1	N1/Phrases adults use
+v:水平:すいへい	1	N2/Shape, position and amount
+v:水曜日:すいようび	1	N5/Calendar
+v:水泳:すいえい	1	N4/Health and the body
+v:水準:すいじゅん	1	N2/Near-synonyms: nouns
+v:水素:すいそ	1	N2/Matter and energy
+v:水道:すいどう	1	N4/House and furniture
+v:求人:きゅうじん	1	N2/Work and contracts
+v:汗:あせ	1	N3/Body and movement
+v:汚い:きたない	1	N5/Adjectives and colours
+v:汚す:よごす	1	N4/Doing it, or it happens
+v:汚れる:よごれる	1	N4/Daily life
+v:汚染:おせん	1	N2/Earth and climate
+v:汚職:おしょく	1	N1/Institutions
+v:池:いけ	1	N5/Weather and nature
+v:決して:けっして	1	N4/How and when
+v:決まる:きまる	1	N4/Plans and promises
+v:決める:きめる	1	N4/Plans and promises
+v:決勝:けっしょう	1	N3/Sport and winning
+v:決定:けってい	1	N3/Abstract nouns: the mind
+v:決心:けっしん	1	N3/Abstract nouns: the mind
+v:沈む:しずむ	1	N3/Pairs: it happens, you do it
+v:沈下:ちんか	1	N1/Planet and science
+v:沈黙:ちんもく	1	N1/Statements
+v:沖:おき	1	N1/Light and weather
+v:沸かす:わかす	1	N4/Daily life
+v:沸く:わく	1	N4/More verb pairs
+v:沸騰:ふっとう	1	N2/Matter and energy
+v:油:あぶら	1	N4/Food in detail
+v:油断:ゆだん	1	N2/Mind and heart
+v:治す:なおす	1	N4/More verb pairs
+v:治る:なおる	1	N4/Daily life
+v:治安:ちあん	1	N2/People and places
+v:治療:ちりょう	1	N3/At the doctor's
+v:泊まる:とまる	1	N4/Town and travel
+v:法則:ほうそく	1	N2/Research
+v:法律:ほうりつ	1	N4/World and society
+v:法案:ほうあん	1	N1/Rules and rights
+v:波:なみ	1	N3/Weather, land and water
+v:波及:はきゅう	1	N1/Rise and fall
+v:泣き出す:なきだす	1	N4/Begin, finish, overdo
+v:泣く:なく	1	N4/Feelings and opinions
+v:泥棒:どろぼう	1	N4/Family and people
+v:注ぐ:そそぐ	1	N3/In the kitchen
+v:注射:ちゅうしゃ	1	N4/Body and care
+v:注意:ちゅうい	1	N4/Working together
+v:注文:ちゅうもん	1	N4/Food in detail
+v:注目:ちゅうもく	1	N2/In the news
+v:泳ぐ:およぐ	1	N5/Free time
+v:洗う:あらう	1	N5/Every day
+v:洗濯:せんたく	1	N5/Every day
+v:洗濯機:せんたくき	1	N4/House and furniture
+v:洗練:せんれん	1	N1/Arts and mastery
+v:洗面所:せんめんじょ	1	N3/House and home
+v:洞察:どうさつ	1	N1/Thinking it over
+v:津波:つなみ	1	N3/Weather, land and water
+v:洪水:こうずい	1	N2/When disaster strikes
+v:活発:かっぱつ	1	N2/Character
+v:活躍:かつやく	1	N3/Sport and winning
+v:派手:はで	1	N3/Clothes and appearance
+v:派遣:はけん	1	N2/Inside the company
+v:派閥:はばつ	1	N1/Government
+v:流す:ながす	1	N4/Pairs you meet every day
+v:流れる:ながれる	1	N4/Pairs you meet every day
+v:流出:りゅうしゅつ	1	N2/Screens and data
+v:流派:りゅうは	1	N1/Arts and mastery
+v:浄化:じょうか	1	N1/Planet and science
+v:浅い:あさい	1	N4/Making it precise
+v:浮かぶ:うかぶ	1	N3/Pairs: it happens, you do it
+v:浴びる:あびる	1	N5/Every day
+v:海:うみ	1	N5/Weather and nature
+v:海外:かいがい	1	N4/On the move
+v:海岸:かいがん	1	N4/Out in nature
+v:海洋:かいよう	1	N2/Earth and climate
+v:浸透:しんとう	1	N1/Rise and fall
+v:消える:きえる	1	N5/More things to do
+v:消しゴム:けしゴム	1	N5/School and hobbies
+v:消す:けす	1	N5/Useful verbs
+v:消極的:しょうきょくてき	1	N3/Personality
+v:消滅:しょうめつ	1	N1/Rise and fall
+v:消費:しょうひ	1	N2/The economy
+v:消費者:しょうひしゃ	1	N2/The economy
+v:消防:しょうぼう	1	N2/When disaster strikes
+v:涙:なみだ	1	N4/Health and the body
+v:液体:えきたい	1	N2/Matter and energy
+v:涼しい:すずしい	1	N5/Weather and nature
+v:淡々と:たんたんと	1	N1/Literary adverbs: manner
+v:深い:ふかい	1	N4/Making it precise
+v:深まる:ふかまる	1	N2/Verbs of change
+v:深める:ふかめる	1	N1/Causing an effect
+v:深刻:しんこく	1	N2/Judging things
+v:混ぜる:まぜる	1	N3/In the kitchen
+v:混む:こむ	1	N4/Town and travel
+v:混雑:こんざつ	1	N2/Traffic and transport
+v:済む:すむ	1	N4/Pairs you meet every day
+v:渋滞:じゅうたい	1	N3/City and transport
+v:渓谷:けいこく	1	N1/Light and weather
+v:渚:なぎさ	1	N1/Light and weather
+v:減らす:へらす	1	N4/More verb pairs
+v:減る:へる	1	N4/Daily life
+v:減少:げんしょう	1	N3/Thought and change
+v:渡す:わたす	1	N5/More things to do
+v:渡る:わたる	1	N5/Getting around
+v:温かい:あたたかい	1	N5/At the table
+v:温まる:あたたまる	1	N3/Pairs: it happens, you do it
+v:温める:あたためる	1	N4/More verb pairs
+v:温厚:おんこう	1	N1/Good qualities
+v:温度:おんど	1	N3/Weather, land and water
+v:温故知新:おんこちしん	1	N1/Idioms: effort
+v:温暖化:おんだんか	1	N2/Earth and climate
+v:温泉:おんせん	1	N3/Going places
+v:測る:はかる	1	N3/Shape, size and amount
+v:港:みなと	1	N4/On the move
+v:湖:みずうみ	1	N4/Out in nature
+v:湿る:しめる	1	N2/Verbs of change
+v:湿度:しつど	1	N3/Weather, land and water
+v:湿気:しっけ	1	N3/Weather, land and water
+v:満たす:みたす	1	N1/Extent and measure
+v:満場一致:まんじょういっち	1	N1/Idioms: people
+v:満室:まんしつ	1	N3/Going places
+v:満足:まんぞく	1	N3/Subtle feelings
+v:準備:じゅんび	1	N4/Plans and promises
+v:準優勝:じゅんゆうしょう	1	N2/Prefixes: size and rank
+v:準決勝:じゅんけっしょう	1	N2/Prefixes: size and rank
+v:溢れる:あふれる	1	N2/Verbs of change
+v:溶かす:とかす	1	N3/Pairs: it happens, you do it
+v:溶ける:とける	1	N3/Pairs: it happens, you do it
+v:溶け込む:とけこむ	1	N3/Compound verbs: out and in
+v:滅びる:ほろびる	1	N2/Verbs of change
+v:滅亡:めつぼう	1	N1/Rise and fall
+v:滑る:すべる	1	N4/On the move
+v:滝:たき	1	N3/Weather, land and water
+v:滞る:とどこおる	1	N1/Institutions
+v:滞在:たいざい	1	N3/Going places
+v:漁業:ぎょぎょう	1	N2/Industry
+v:漂う:ただよう	1	N1/Graceful motion
+v:漏らす:もらす	1	N1/Ways of telling
+v:演奏:えんそう	1	N2/Arts and heritage
+v:演技:えんぎ	1	N2/Arts and heritage
+v:演繹:えんえき	1	N1/Making a case
+v:漠然と:ばくぜんと	1	N1/Literary adverbs: manner
+v:漢字:かんじ	1	N5/In class
+v:漫画:まんが	1	N4/Fun and events
+v:潔い:いさぎよい	1	N1/Fine distinctions
+v:潜む:ひそむ	1	N1/Graceful motion
+v:潜る:もぐる	1	N1/Graceful motion
+v:潜伏:せんぷく	1	N1/Illness and care
+v:潤む:うるむ	1	N1/Movements of the heart
+v:激しい:はげしい	1	N3/Shades of meaning
+v:激励:げきれい	1	N1/Courtesy and ceremony
+v:激減:げきげん	1	N1/Rise and fall
+v:濁る:にごる	1	N2/Verbs of change
+v:濃い:こい	1	N4/Food in detail
+v:濃度:のうど	1	N2/Matter and energy
+v:濡らす:ぬらす	1	N3/Pairs: it happens, you do it
+v:濡れる:ぬれる	1	N4/Everyday actions
+v:火:ひ	1	N4/Out in nature
+v:火に油を注ぐ:ひにあぶらをそそぐ	1	N1/Phrases adults use
+v:火事:かじ	1	N4/World and society
+v:火傷:やけど	1	N3/At the doctor's
+v:火山:かざん	1	N2/Earth and climate
+v:火曜日:かようび	1	N5/Calendar
+v:灰皿:はいざら	1	N5/Around the block
+v:災害:さいがい	1	N3/Society and rules
+v:炊く:たく	1	N3/In the kitchen
+v:炒める:いためる	1	N3/In the kitchen
+v:点:てん	1	N4/School life
+v:点数:てんすう	1	N3/Sport and winning
+v:点検:てんけん	1	N2/Industry
+v:為替:かわせ	1	N2/The economy
+v:無くす:なくす	1	N5/Useful verbs
+v:無くなる:なくなる	1	N4/More verb pairs
+v:無事:ぶじ	1	N3/Describing: finer adjectives
+v:無口:むくち	1	N2/Character
+v:無意識:むいしき	1	N2/Prefixes: 再・未・不・非・無
+v:無我夢中:むがむちゅう	1	N1/Idioms: effort
+v:無料:むりょう	1	N2/Selling and serving
+v:無理:むり	1	N4/Plans and promises
+v:無知:むち	1	N1/Learning and belief
+v:無神経:むしんけい	1	N1/Bad qualities
+v:無罪:むざい	1	N2/Police and courts
+v:無論:むろん	1	N1/Literary adverbs: degree
+v:無謀:むぼう	1	N1/Judging quality
+v:無責任:むせきにん	1	N2/Prefixes: 再・未・不・非・無
+v:無邪気:むじゃき	1	N1/Good qualities
+v:無関係:むかんけい	1	N2/Prefixes: 再・未・不・非・無
+v:無頓着:むとんちゃく	1	N1/Bad qualities
+v:無駄:むだ	1	N3/Money and shopping
+v:焦げる:こげる	1	N3/In the kitchen
+v:焦る:あせる	1	N3/Feelings in action
+v:焼く:やく	1	N4/Daily life
+v:焼ける:やける	1	N4/More verb pairs
+v:照る:てる	1	N3/Weather, land and water
+v:煩わしい:わずらわしい	1	N1/Fine distinctions
+v:煩悩:ぼんのう	1	N1/Learning and belief
+v:煮る:にる	1	N3/In the kitchen
+v:煮込む:にこむ	1	N2/Compound verbs: 込む
+v:熟慮:じゅくりょ	1	N1/Thinking it over
+v:熱:ねつ	1	N4/Body and care
+v:熱い:あつい	1	N5/At the table
+v:熱心:ねっしん	1	N4/What is it like?
+v:燃える:もえる	1	N3/Pairs: it happens, you do it
+v:燃やす:もやす	1	N3/Pairs: it happens, you do it
+v:燃料:ねんりょう	1	N3/City and transport
+v:爆発:ばくはつ	1	N2/When disaster strikes
+v:爪:つめ	1	N3/Body and movement
+v:父:ちち	1	N5/Family
+v:片付ける:かたづける	1	N4/Daily life
+v:片道:かたみち	1	N4/On the move
+v:牛:うし	1	N4/Out in nature
+v:牛乳:ぎゅうにゅう	1	N5/Food and drink
+v:牛肉:ぎゅうにく	1	N5/Food and drink
+v:牧場:ぼくじょう	1	N3/Plants, creatures and farms
+v:物:もの	1	N5/This, that and which
+v:物価:ぶっか	1	N2/The economy
+v:物理:ぶつり	1	N3/Study and knowledge
+v:物質:ぶっしつ	1	N2/Matter and energy
+v:物足りない:ものたりない	1	N1/Vivid adjectives
+v:特に:とくに	1	N4/Making it precise
+v:特別:とくべつ	1	N4/What is it like?
+v:特徴:とくちょう	1	N3/Thought and change
+v:特急:とっきゅう	1	N4/Town and travel
+v:特許:とっきょ	1	N2/Research
+v:特集:とくしゅう	1	N2/In the news
+v:犬:いぬ	1	N5/Family
+v:犯人:はんにん	1	N3/Society and rules
+v:犯罪:はんざい	1	N3/Society and rules
+v:状態:じょうたい	1	N3/Abstract nouns: how things stand
+v:状況:じょうきょう	1	N3/Thought and change
+v:狡猾:こうかつ	1	N1/Bad qualities
+v:独創的:どくそうてき	1	N1/Arts and mastery
+v:独占:どくせん	1	N2/Work and contracts
+v:独立:どくりつ	1	N2/Between nations
+v:独裁:どくさい	1	N1/Government
+v:独身:どくしん	1	N3/Life and family
+v:狭い:せまい	1	N5/Describing things
+v:猫:ねこ	1	N5/Family
+v:猿:さる	1	N3/Plants, creatures and farms
+v:玄関:げんかん	1	N5/At home
+v:率いる:ひきいる	1	N2/People dealing with people
+v:率直:そっちょく	1	N2/Nuance
+v:珍しい:めずらしい	1	N4/Making it precise
+v:現れる:あらわれる	1	N3/Pairs: it happens, you do it
+v:現在:げんざい	1	N3/Abstract nouns: how things stand
+v:現地:げんち	1	N3/Going places
+v:現実:げんじつ	1	N3/Abstract nouns: how things stand
+v:現時点:げんじてん	1	N2/Prefixes: size and rank
+v:現段階:げんだんかい	1	N2/Prefixes: size and rank
+v:現金:げんきん	1	N4/Shops and clothes
+v:理想:りそう	1	N2/Mind and heart
+v:理由:りゆう	1	N4/Feelings and opinions
+v:理解:りかい	1	N3/Abstract nouns: the mind
+v:理論:りろん	1	N2/Research
+v:環境:かんきょう	1	N2/Society
+v:甘い:あまい	1	N5/At the table
+v:甘やかす:あまやかす	1	N2/People dealing with people
+v:甚だ:はなはだ	1	N1/Literary adverbs: degree
+v:甚だしい:はなはだしい	1	N1/Vivid adjectives
+v:生:なま	1	N4/Food in detail
+v:生々しい:なまなましい	1	N1/Vivid adjectives
+v:生まれる:うまれる	1	N5/More things to do
+v:生中継:なまちゅうけい	1	N2/In the news
+v:生徒:せいと	1	N5/In class
+v:生息:せいそく	1	N2/Living things
+v:生意気:なまいき	1	N3/Personality
+v:生態系:せいたいけい	1	N1/Planet and science
+v:生活:せいかつ	1	N4/Daily life
+v:生活費:せいかつひ	1	N2/Suffixes on nouns
+v:生涯:しょうがい	1	N1/A life and a family
+v:生物:せいぶつ	1	N2/Living things
+v:生産:せいさん	1	N4/Working together
+v:産業:さんぎょう	1	N4/World and society
+v:用事:ようじ	1	N4/Plans and promises
+v:用意:ようい	1	N4/Working together
+v:用意周到:よういしゅうとう	1	N1/Idioms: effort
+v:田んぼ:たんぼ	1	N3/Plants, creatures and farms
+v:田舎:いなか	1	N4/Out in nature
+v:申し上げる:もうしあげる	1	N4/Polite speech
+v:申し訳ございません:もうしわけございません	1	N4/Humble and set phrases
+v:申し込む:もうしこむ	1	N4/Two verbs in one
+v:申す:もうす	1	N4/Polite speech
+v:男:おとこ	1	N5/Family
+v:男の子:おとこのこ	1	N5/Family
+v:男性:だんせい	1	N4/Family and people
+v:町:まち	1	N5/Free time
+v:画像:がぞう	1	N2/Screens and data
+v:画期的:かっきてき	1	N1/Fine distinctions
+v:画面:がめん	1	N3/Talking and media
+v:畑:はたけ	1	N3/Plants, creatures and farms
+v:留学:りゅうがく	1	N4/School life
+v:留学生:りゅうがくせい	1	N5/In class
+v:留守:るす	1	N4/House and furniture
+v:番:ばん	1	N5/Counters
+v:番号:ばんごう	1	N5/Numbers
+v:番組:ばんぐみ	1	N4/Fun and events
+v:異なる:ことなる	1	N2/Near-synonyms: verbs
+v:異動:いどう	1	N3/Easily confused: same sound
+v:異口同音:いくどうおん	1	N1/Idioms: people
+v:異論:いろん	1	N1/Making a case
+v:異議:いぎ	1	N1/Making a case
+v:畳:たたみ	1	N4/House and furniture
+v:畳む:たたむ	1	N2/Verbs for hands and tools
+v:疎外:そがい	1	N1/Problems in society
+v:疑う:うたがう	1	N3/Feelings in action
+v:疑わしい:うたがわしい	1	N1/Vivid adjectives
+v:疑問:ぎもん	1	N3/Abstract nouns: the mind
+v:疑心暗鬼:ぎしんあんき	1	N1/Idioms: people
+v:疫病:えきびょう	1	N1/Illness and care
+v:疲れる:つかれる	1	N5/Body and health
+v:疲労:ひろう	1	N2/Mind and heart
+v:病気:びょうき	1	N5/Body and health
+v:病院:びょういん	1	N5/Places
+v:症状:しょうじょう	1	N3/At the doctor's
+v:痛い:いたい	1	N5/Body and health
+v:痩せる:やせる	1	N4/Body and care
+v:癒着:ゆちゃく	1	N1/Institutions
+v:発作:ほっさ	1	N2/Health care and support
+v:発効:はっこう	1	N1/Rules and rights
+v:発展:はってん	1	N3/Thought and change
+v:発想:はっそう	1	N1/Thinking it over
+v:発明:はつめい	1	N2/Research
+v:発注:はっちゅう	1	N1/Inside a company
+v:発端:ほったん	1	N1/Rise and fall
+v:発表:はっぴょう	1	N3/Talking and media
+v:発見:はっけん	1	N2/Research
+v:発言:はつげん	1	N1/Statements
+v:発電:はつでん	1	N2/Matter and energy
+v:発音:はつおん	1	N4/School life
+v:登る:のぼる	1	N5/Free time
+v:登場人物:とうじょうじんぶつ	1	N1/Literature
+v:登録:とうろく	1	N2/Screens and data
+v:白:しろ	1	N5/Adjectives and colours
+v:白い:しろい	1	N5/Clothes and colours
+v:白紙に戻す:はくしにもどす	1	N1/Phrases adults use
+v:百:ひゃく	1	N5/Numbers
+v:的を射る:まとをいる	1	N1/Phrases adults use
+v:的確:てきかく	1	N1/Judging quality
+v:皆さん:みなさん	1	N5/This, that and which
+v:皆無:かいむ	1	N1/Extent and measure
+v:皮:かわ	1	N3/In the kitchen
+v:皮肉:ひにく	1	N1/Statements
+v:皮膚:ひふ	1	N3/Body and movement
+v:盗む:ぬすむ	1	N4/News and society
+v:盛り上がる:もりあがる	1	N3/Compound verbs: each other and again
+v:盛ん:さかん	1	N4/What is it like?
+v:監督:かんとく	1	N3/Sport and winning
+v:目:め	1	N5/Body and health
+v:目がない:めがない	1	N2/Set phrases with 気 and the body
+v:目が回る:めがまわる	1	N3/Set phrases with ki and the body
+v:目に余る:めにあまる	1	N1/The body in phrases
+v:目まぐるしい:めまぐるしい	1	N1/Vivid adjectives
+v:目を引く:めをひく	1	N1/The body in phrases
+v:目を見張る:めをみはる	1	N1/The body in phrases
+v:目を通す:めをとおす	1	N2/Set phrases with 気 and the body
+v:目下:もっか	1	N1/Literary adverbs: time
+v:目安:めやす	1	N2/Near-synonyms: nouns
+v:目指す:めざす	1	N3/Easily confused: similar meaning
+v:目撃:もくげき	1	N2/Police and courts
+v:目標:もくひょう	1	N3/At work
+v:目的:もくてき	1	N3/Thought and change
+v:目的地:もくてきち	1	N3/Going places
+v:目立つ:めだつ	1	N3/Easily confused: similar meaning
+v:目覚ましい:めざましい	1	N1/Vivid adjectives
+v:盲点:もうてん	1	N1/Thinking it over
+v:直す:なおす	1	N4/Daily life
+v:直ちに:ただちに	1	N2/Near-synonyms: adverbs
+v:直る:なおる	1	N4/More verb pairs
+v:直径:ちょっけい	1	N2/Shape, position and amount
+v:相変わらず:あいかわらず	1	N3/Shades of meaning
+v:相対的:そうたいてき	1	N1/Planet and science
+v:相当:そうとう	1	N3/Adverbs: degree
+v:相手:あいて	1	N3/Relationships
+v:相次いで:あいついで	1	N1/Literary adverbs: time
+v:相続:そうぞく	1	N1/A life and a family
+v:相談:そうだん	1	N4/Working together
+v:省く:はぶく	1	N2/Actions
+v:省みる:かえりみる	1	N1/Taking responsibility
+v:省エネ:しょうエネ	1	N2/Industry
+v:看護:かんご	1	N2/Health care and support
+v:看護師:かんごし	1	N4/Family and people
+v:真ん中:まんなか	1	N4/Joining and measuring
+v:真剣:しんけん	1	N2/Character
+v:真実:しんじつ	1	N3/Abstract nouns: how things stand
+v:真理:しんり	1	N1/Thinking it over
+v:真相:しんそう	1	N2/In the news
+v:真面目:まじめ	1	N4/What is it like?
+v:眠い:ねむい	1	N4/Feelings and opinions
+v:眠る:ねむる	1	N4/Body and care
+v:眩しい:まぶしい	1	N3/Describing: finer adjectives
+v:眺める:ながめる	1	N3/Easily confused: similar meaning
+v:眼鏡:めがね	1	N5/Clothes and colours
+v:着々と:ちゃくちゃくと	1	N1/Literary adverbs: manner
+v:着く:つく	1	N5/Getting around
+v:着る:きる	1	N5/Clothes and colours
+v:着工:ちゃっこう	1	N1/Projects
+v:着手:ちゃくしゅ	1	N1/Projects
+v:着替える:きがえる	1	N4/Begin, finish, overdo
+v:着物:きもの	1	N4/Shops and clothes
+v:睡眠:すいみん	1	N3/At the doctor's
+v:矛盾:むじゅん	1	N1/Argument
+v:知らせる:しらせる	1	N4/Everyday actions
+v:知り合う:しりあう	1	N4/Two verbs in one
+v:知る:しる	1	N5/In class
+v:知恵:ちえ	1	N3/Abstract nouns: the mind
+v:知識:ちしき	1	N3/Abstract nouns: the mind
+v:短い:みじかい	1	N5/Describing things
+v:短所:たんしょ	1	N2/Near-synonyms: nouns
+v:短歌:たんか	1	N1/Literature
+v:短気:たんき	1	N3/Personality
+v:石:いし	1	N4/Out in nature
+v:石けん:せっけん	1	N5/At home
+v:石油:せきゆ	1	N4/News and society
+v:石炭:せきたん	1	N2/Industry
+v:砂:すな	1	N4/Out in nature
+v:砂漠:さばく	1	N2/Earth and climate
+v:砂糖:さとう	1	N5/At the table
+v:研究:けんきゅう	1	N4/Work and study
+v:破る:やぶる	1	N4/Doing it, or it happens
+v:破れる:やぶれる	1	N4/Doing it, or it happens
+v:破壊:はかい	1	N2/Earth and climate
+v:破産:はさん	1	N1/The economy
+v:破綻:はたん	1	N1/Institutions
+v:硬い:かたい	1	N4/Making it precise
+v:確か:たしか	1	N3/Shades of meaning
+v:確かに:たしかに	1	N3/Adverbs: attitude and guess
+v:確かめる:たしかめる	1	N4/Everyday actions
+v:確信:かくしん	1	N2/Mind and heart
+v:確認:かくにん	1	N3/At work
+v:磨く:みがく	1	N5/Every day
+v:示唆:しさ	1	N1/Argument
+v:礼儀正しい:れいぎただしい	1	N2/Character
+v:社会:しゃかい	1	N4/World and society
+v:社説:しゃせつ	1	N2/In the news
+v:社長:しゃちょう	1	N4/Work and study
+v:祈る:いのる	1	N4/Everyday actions
+v:祖母:そぼ	1	N4/Family and people
+v:祖父:そふ	1	N4/Family and people
+v:祝う:いわう	1	N3/Feelings in action
+v:祝辞:しゅくじ	1	N1/Courtesy and ceremony
+v:神社:じんじゃ	1	N4/Town and travel
+v:祭り:まつり	1	N4/Fun and events
+v:禁止:きんし	1	N3/Society and rules
+v:福祉:ふくし	1	N1/Institutions
+v:私:わたし	1	N5/First words
+v:秋:あき	1	N5/Weather and nature
+v:科学:かがく	1	N4/School life
+v:秩序:ちつじょ	1	N1/Problems in society
+v:称える:たたえる	1	N1/Ways of telling
+v:移す:うつす	1	N4/Pairs you meet every day
+v:移る:うつる	1	N4/Pairs you meet every day
+v:移動:いどう	1	N3/Easily confused: same sound
+v:移植:いしょく	1	N1/Illness and care
+v:移民:いみん	1	N2/Between nations
+v:程度:ていど	1	N2/Near-synonyms: nouns
+v:税金:ぜいきん	1	N3/Money and shopping
+v:稚拙:ちせつ	1	N1/Judging quality
+v:種:たね	1	N3/Plants, creatures and farms
+v:種類:しゅるい	1	N2/Living things
+v:稼ぐ:かせぐ	1	N3/Money and shopping
+v:稼働:かどう	1	N1/Projects
+v:稽古:けいこ	1	N1/Arts and mastery
+v:積み上げる:つみあげる	1	N3/Compound verbs: each other and again
+v:積み重ねる:つみかさねる	1	N2/More compound verbs
+v:積極的:せっきょくてき	1	N3/Relationships
+v:空:そら	1	N5/Weather and nature
+v:空く:すく	1	N4/Town and travel
+v:空気:くうき	1	N4/Out in nature
+v:空港:くうこう	1	N4/Town and travel
+v:突き当たる:つきあたる	1	N2/More compound verbs
+v:突く:つく	1	N2/Verbs for hands and tools
+v:突然:とつぜん	1	N3/Shades of meaning
+v:突然変異:とつぜんへんい	1	N1/Planet and science
+v:窃盗:せっとう	1	N1/Courts and crime
+v:窓:まど	1	N5/At home
+v:立ち上がる:たちあがる	1	N4/Begin, finish, overdo
+v:立ち寄る:たちよる	1	N2/More compound verbs
+v:立ち止まる:たちどまる	1	N4/Begin, finish, overdo
+v:立ち直る:たちなおる	1	N3/Compound verbs: each other and again
+v:立つ:たつ	1	N5/Useful verbs
+v:立てる:たてる	1	N4/Pairs you meet every day
+v:立て直す:たてなおす	1	N1/Projects
+v:立て続けに:たてつづけに	1	N1/Literary adverbs: time
+v:立場:たちば	1	N2/Near-synonyms: nouns
+v:立案:りつあん	1	N1/Projects
+v:立派:りっぱ	1	N5/Adjectives and colours
+v:立証:りっしょう	1	N1/Making a case
+v:竜頭蛇尾:りゅうとうだび	1	N1/Idioms: situations
+v:端:はし	1	N3/Where exactly
+v:端数:はすう	1	N1/Extent and measure
+v:端的:たんてき	1	N1/Judging quality
+v:競う:きそう	1	N1/Taking responsibility
+v:競争:きょうそう	1	N4/Working together
+v:笑い出す:わらいだす	1	N4/Begin, finish, overdo
+v:笑う:わらう	1	N4/Feelings and opinions
+v:等しい:ひとしい	1	N3/Shades of meaning
+v:筋書き:すじがき	1	N1/Literature
+v:筋肉:きんにく	1	N3/Body and movement
+v:答える:こたえる	1	N5/In class
+v:答弁:とうべん	1	N1/Government
+v:箱:はこ	1	N5/At home
+v:箸:はし	1	N5/At the table
+v:範囲:はんい	1	N3/Abstract nouns: how things stand
+v:築く:きずく	1	N1/Taking responsibility
+v:簡単:かんたん	1	N4/Making it precise
+v:簡潔:かんけつ	1	N1/Judging quality
+v:米:こめ	1	N4/Food in detail
+v:粉骨砕身:ふんこつさいしん	1	N1/Idioms: effort
+v:粋:いき	1	N1/Arts and mastery
+v:粗末:そまつ	1	N1/Judging quality
+v:精密:せいみつ	1	N1/Planet and science
+v:糸:いと	1	N4/Around the house
+v:約束:やくそく	1	N4/Plans and promises
+v:紅茶:こうちゃ	1	N5/Food and drink
+v:紆余曲折:うよきょくせつ	1	N1/Idioms: situations
+v:納期:のうき	1	N1/Inside a company
+v:納税:のうぜい	1	N2/Money matters
+v:純粋:じゅんすい	1	N1/Good qualities
+v:紙:かみ	1	N5/School and hobbies
+v:紛らわしい:まぎらわしい	1	N1/Fine distinctions
+v:紛れる:まぎれる	1	N1/Actions
+v:紛争:ふんそう	1	N2/Between nations
+v:素敵:すてき	1	N3/Describing: finer adjectives
+v:素晴らしい:すばらしい	1	N4/What is it like?
+v:素朴:そぼく	1	N1/Arts and mastery
+v:素直:すなお	1	N3/Personality
+v:素質:そしつ	1	N1/Learning and belief
+v:累計:るいけい	1	N1/Extent and measure
+v:細い:ほそい	1	N5/Describing things
+v:細かい:こまかい	1	N4/What is it like?
+v:細胞:さいぼう	1	N2/Living things
+v:細菌:さいきん	1	N2/Living things
+v:紹介:しょうかい	1	N4/Working together
+v:終わり:おわり	1	N4/Joining and measuring
+v:終わる:おわる	1	N5/Useful verbs
+v:終了:しゅうりょう	1	N3/Easily confused: same sound
+v:終始:しゅうし	1	N1/Literary adverbs: time
+v:終点:しゅうてん	1	N3/City and transport
+v:終電:しゅうでん	1	N4/On the move
+v:組み合わせる:くみあわせる	1	N3/Compound verbs: each other and again
+v:組み立てる:くみたてる	1	N3/Compound verbs: movement and contact
+v:組織:そしき	1	N2/Inside the company
+v:絆:きずな	1	N1/A life and a family
+v:経営:けいえい	1	N2/Business
+v:経済:けいざい	1	N4/World and society
+v:経緯:けいい	1	N2/Near-synonyms: nouns
+v:経費:けいひ	1	N1/Inside a company
+v:経験:けいけん	1	N4/Work and study
+v:結ぶ:むすぶ	1	N3/Clothes and appearance
+v:結婚:けっこん	1	N5/Family
+v:結局:けっきょく	1	N3/Shades of meaning
+v:結果:けっか	1	N3/Thought and change
+v:結構:けっこう	1	N5/Adjectives and colours
+v:絞る:しぼる	1	N2/Verbs for hands and tools
+v:給料:きゅうりょう	1	N3/At work
+v:統治:とうち	1	N1/Government
+v:統計:とうけい	1	N2/Research
+v:絵:え	1	N5/Free time
+v:絶えず:たえず	1	N2/Adverbs of attitude
+v:絶体絶命:ぜったいぜつめい	1	N1/Idioms: situations
+v:絶望:ぜつぼう	1	N2/Mind and heart
+v:絶滅:ぜつめつ	1	N2/Living things
+v:絹:きぬ	1	N4/Shops and clothes
+v:継承:けいしょう	1	N1/Learning and belief
+v:続々と:ぞくぞくと	1	N3/Adverbs: time and order
+v:続く:つづく	1	N4/Plans and promises
+v:続ける:つづける	1	N4/Plans and promises
+v:維持:いじ	1	N2/Society
+v:網羅:もうら	1	N1/Extent and measure
+v:綿密:めんみつ	1	N1/Judging quality
+v:緊張:きんちょう	1	N3/Subtle feelings
+v:緊縮:きんしゅく	1	N1/The economy
+v:総人口:そうじんこう	1	N2/Prefixes: size and rank
+v:総合:そうごう	1	N2/Prefixes: size and rank
+v:総額:そうがく	1	N2/Prefixes: size and rank
+v:緑:みどり	1	N5/Clothes and colours
+v:線:せん	1	N4/Joining and measuring
+v:線路:せんろ	1	N3/City and transport
+v:締める:しめる	1	N5/More things to do
+v:締め切り:しめきり	1	N3/At work
+v:締め切る:しめきる	1	N2/Work and contracts
+v:締結:ていけつ	1	N2/Getting work done
+v:編む:あむ	1	N3/Clothes and appearance
+v:編集:へんしゅう	1	N3/Talking and media
+v:緩い:ゆるい	1	N4/What is it like?
+v:緩める:ゆるめる	1	N1/Causing an effect
+v:緩和:かんわ	1	N1/Rules and rights
+v:練習:れんしゅう	1	N5/Every day
+v:緻密:ちみつ	1	N1/Fine distinctions
+v:縁談:えんだん	1	N1/A life and a family
+v:縛る:しばる	1	N2/Verbs for hands and tools
+v:縫う:ぬう	1	N3/Clothes and appearance
+v:縮む:ちぢむ	1	N3/Pairs: it happens, you do it
+v:縮める:ちぢめる	1	N3/Pairs: it happens, you do it
+v:縮小:しゅくしょう	1	N2/Work and contracts
+v:繁栄:はんえい	1	N1/Rise and fall
+v:繁殖:はんしょく	1	N2/Living things
+v:繊細:せんさい	1	N1/Arts and mastery
+v:繰り返す:くりかえす	1	N4/Two verbs in one
+v:缶詰:かんづめ	1	N3/Food and taste
+v:罪悪感:ざいあくかん	1	N1/Complicated feelings
+v:置く:おく	1	N5/Useful verbs
+v:罰則:ばっそく	1	N1/Rules and rights
+v:罰金:ばっきん	1	N3/Society and rules
+v:罵る:ののしる	1	N1/Ways of telling
+v:罷免:ひめん	1	N1/Government
+v:美しい:うつくしい	1	N4/Making it precise
+v:美術館:びじゅつかん	1	N4/Town and travel
+v:群れ:むれ	1	N2/Living things
+v:羨ましい:うらやましい	1	N3/Subtle feelings
+v:羨望:せんぼう	1	N1/Complicated feelings
+v:義務:ぎむ	1	N2/Society
+v:義務教育:ぎむきょういく	1	N2/Education and learning
+v:義理堅い:ぎりがたい	1	N1/Good qualities
+v:羽:はね	1	N3/Plants, creatures and farms
+v:習う:ならう	1	N5/In class
+v:習得:しゅうとく	1	N1/Learning and belief
+v:習慣:しゅうかん	1	N4/News and society
+v:翻す:ひるがえす	1	N1/Graceful motion
+v:翻る:ひるがえる	1	N1/Graceful motion
+v:翻訳:ほんやく	1	N4/School life
+v:老人:ろうじん	1	N3/Life and family
+v:老後:ろうご	1	N1/A life and a family
+v:老舗:しにせ	1	N1/Inside a company
+v:老衰:ろうすい	1	N1/Illness and care
+v:考え:かんがえ	1	N3/Abstract nouns: the mind
+v:考える:かんがえる	1	N4/Work and study
+v:考え込む:かんがえこむ	1	N2/Compound verbs: 込む
+v:考古学:こうこがく	1	N1/Learning and belief
+v:考察:こうさつ	1	N1/Thinking it over
+v:耐える:たえる	1	N3/Feelings in action
+v:耕す:たがやす	1	N2/Industry
+v:耳:みみ	1	N5/Body and health
+v:耳が痛い:みみがいたい	1	N3/Set phrases with ki and the body
+v:耳に挟む:みみにはさむ	1	N1/The body in phrases
+v:耳を傾ける:みみをかたむける	1	N2/Set phrases with 気 and the body
+v:耳を疑う:みみをうたがう	1	N1/The body in phrases
+v:聞き取る:ききとる	1	N3/Compound verbs: movement and contact
+v:聞き返す:ききかえす	1	N2/Compound verbs: back, over, across
+v:聞く:きく	1	N5/In class
+v:聞こえる:きこえる	1	N4/Pairs you meet every day
+v:聡明:そうめい	1	N1/Good qualities
+v:職場:しょくば	1	N3/At work
+v:職業:しょくぎょう	1	N3/Work and duties
+v:肉:にく	1	N5/Food and drink
+v:肘:ひじ	1	N3/Body and movement
+v:肩:かた	1	N4/Health and the body
+v:肩を持つ:かたをもつ	1	N1/The body in phrases
+v:肩を落とす:かたをおとす	1	N2/Set phrases with 気 and the body
+v:肩書き:かたがき	1	N2/Inside the company
+v:育つ:そだつ	1	N4/More verb pairs
+v:育てる:そだてる	1	N4/More verb pairs
+v:育児:いくじ	1	N2/Health care and support
+v:育成:いくせい	1	N1/Learning and belief
+v:背:せ	1	N5/Body and health
+v:背中:せなか	1	N4/Health and the body
+v:胸:むね	1	N4/Health and the body
+v:胸を張る:むねをはる	1	N1/The body in phrases
+v:能力:のうりょく	1	N3/At work
+v:脅かす:おびやかす	1	N1/Causing an effect
+v:脅す:おどす	1	N2/People dealing with people
+v:脅迫:きょうはく	1	N1/Courts and crime
+v:脈絡:みゃくらく	1	N1/Thinking it over
+v:脱ぐ:ぬぐ	1	N5/Clothes and colours
+v:脳:のう	1	N3/Body and movement
+v:腐る:くさる	1	N3/Food and taste
+v:腕:うで	1	N4/Body and care
+v:腰:こし	1	N3/Body and movement
+v:腹が立つ:はらがたつ	1	N3/Set phrases with ki and the body
+v:腹をくくる:はらをくくる	1	N1/The body in phrases
+v:腹を割る:はらをわる	1	N1/The body in phrases
+v:腹痛:ふくつう	1	N3/At the doctor's
+v:膝:ひざ	1	N3/Body and movement
+v:膠着:こうちゃく	1	N1/Diplomacy and conflict
+v:膨らむ:ふくらむ	1	N2/Verbs of change
+v:膨大:ぼうだい	1	N2/Judging things
+v:臆病:おくびょう	1	N2/Character
+v:臓器:ぞうき	1	N1/Illness and care
+v:臥薪嘗胆:がしんしょうたん	1	N1/Idioms: effort
+v:臨機応変:りんきおうへん	1	N1/Idioms: effort
+v:自信:じしん	1	N3/Easily confused: same sound
+v:自分:じぶん	1	N5/This, that and which
+v:自動車:じどうしゃ	1	N5/Getting around
+v:自暴自棄:じぼうじき	1	N1/Idioms: effort
+v:自業自得:じごうじとく	1	N1/Idioms: effort
+v:自治:じち	1	N1/Government
+v:自治体:じちたい	1	N2/Politics
+v:自炊:じすい	1	N3/Food and taste
+v:自然:しぜん	1	N4/World and society
+v:自然に:しぜんに	1	N3/Adverbs: attitude and guess
+v:自由:じゆう	1	N4/Plans and promises
+v:自由化:じゆうか	1	N2/Suffixes: 的・性・化
+v:自画自賛:じがじさん	1	N1/Idioms: effort
+v:自給自足:じきゅうじそく	1	N1/Idioms: effort
+v:自身:じしん	1	N3/Easily confused: same sound
+v:自転車:じてんしゃ	1	N5/Getting around
+v:自首:じしゅ	1	N1/Courts and crime
+v:至って:いたって	1	N1/Literary adverbs: degree
+v:至急:しきゅう	1	N2/Near-synonyms: adverbs
+v:興味:きょうみ	1	N4/Fun and events
+v:舌:した	1	N3/Body and movement
+v:舌を巻く:したをまく	1	N1/The body in phrases
+v:舞台:ぶたい	1	N2/Arts and heritage
+v:航空:こうくう	1	N2/Traffic and transport
+v:船:ふね	1	N5/Around the block
+v:色:いろ	1	N5/Clothes and colours
+v:色々:いろいろ	1	N5/Adjectives and colours
+v:色彩:しきさい	1	N1/Arts and mastery
+v:花:はな	1	N5/Weather and nature
+v:花屋:はなや	1	N5/Around the block
+v:花火:はなび	1	N4/Fun and events
+v:花瓶:かびん	1	N5/At home
+v:花粉:かふん	1	N2/Living things
+v:花見:はなみ	1	N4/Fun and events
+v:芸術:げいじゅつ	1	N2/Arts and heritage
+v:芽:め	1	N3/Plants, creatures and farms
+v:若い:わかい	1	N5/People and feelings
+v:若干:じゃっかん	1	N1/Extent and measure
+v:若者:わかもの	1	N3/Life and family
+v:苦い:にがい	1	N5/Adjectives and colours
+v:苦しい:くるしい	1	N3/Subtle feelings
+v:苦しむ:くるしむ	1	N3/Feelings in action
+v:苦労:くろう	1	N2/Mind and heart
+v:苦情:くじょう	1	N2/Selling and serving
+v:苦手:にがて	1	N4/What is it like?
+v:英語:えいご	1	N5/In class
+v:茂み:しげみ	1	N1/Light and weather
+v:茶碗:ちゃわん	1	N5/At the table
+v:茶色:ちゃいろ	1	N5/Clothes and colours
+v:茹でる:ゆでる	1	N3/In the kitchen
+v:草:くさ	1	N4/Out in nature
+v:荘厳:そうごん	1	N1/Arts and mastery
+v:荷物:にもつ	1	N5/School and hobbies
+v:莫大:ばくだい	1	N2/Judging things
+v:華々しい:はなばなしい	1	N1/Vivid adjectives
+v:華麗:かれい	1	N1/Arts and mastery
+v:落ちる:おちる	1	N4/Daily life
+v:落ち着く:おちつく	1	N3/Subtle feelings
+v:落ち込む:おちこむ	1	N3/Compound verbs: out and in
+v:落とし物:おとしもの	1	N4/Begin, finish, overdo
+v:落とす:おとす	1	N4/Daily life
+v:落胆:らくたん	1	N1/Complicated feelings
+v:葉:は	1	N4/Out in nature
+v:葉書:はがき	1	N5/Shopping
+v:著しい:いちじるしい	1	N2/Nuance
+v:著作権:ちょさくけん	1	N2/Suffixes on nouns
+v:葛藤:かっとう	1	N1/Complicated feelings
+v:葬儀:そうぎ	1	N1/A life and a family
+v:蒸し暑い:むしあつい	1	N3/Weather, land and water
+v:蒸す:むす	1	N3/In the kitchen
+v:蒸発:じょうはつ	1	N2/Matter and energy
+v:蔑む:さげすむ	1	N1/Movements of the heart
+v:蔓延:まんえん	1	N1/Rise and fall
+v:薄い:うすい	1	N5/Describing things
+v:薄れる:うすれる	1	N2/Verbs of change
+v:薬:くすり	1	N5/Body and health
+v:虐待:ぎゃくたい	1	N1/Problems in society
+v:虚しい:むなしい	1	N1/Complicated feelings
+v:虫:むし	1	N4/Out in nature
+v:虹:にじ	1	N3/Weather, land and water
+v:蚊:か	1	N3/Plants, creatures and farms
+v:蛇口:じゃぐち	1	N3/House and home
+v:融資:ゆうし	1	N1/The economy
+v:血:ち	1	N4/Body and care
+v:血縁:けつえん	1	N1/A life and a family
+v:行く:いく	1	N5/Every day
+v:行事:ぎょうじ	1	N2/Arts and heritage
+v:行列:ぎょうれつ	1	N3/Money and shopping
+v:行政:ぎょうせい	1	N2/Politics
+v:行方:ゆくえ	1	N2/When disaster strikes
+v:行間:ぎょうかん	1	N1/Literature
+v:衝突:しょうとつ	1	N2/Traffic and transport
+v:表:おもて	1	N4/Joining and measuring
+v:表す:あらわす	1	N3/Pairs: it happens, you do it
+v:表彰:ひょうしょう	1	N1/Courtesy and ceremony
+v:表明:ひょうめい	1	N1/Statements
+v:表面:ひょうめん	1	N3/Where exactly
+v:衰える:おとろえる	1	N2/Verbs of change
+v:衰弱:すいじゃく	1	N1/Illness and care
+v:衰退:すいたい	1	N1/Rise and fall
+v:袋:ふくろ	1	N4/Around the house
+v:袖:そで	1	N3/Clothes and appearance
+v:被告:ひこく	1	N1/Courts and crime
+v:被害:ひがい	1	N3/Society and rules
+v:被害者:ひがいしゃ	1	N2/Police and courts
+v:裁判:さいばん	1	N3/Society and rules
+v:裁判官:さいばんかん	1	N2/Police and courts
+v:裂く:さく	1	N2/Verbs for hands and tools
+v:装置:そうち	1	N2/Industry
+v:裏:うら	1	N4/Joining and measuring
+v:裏付ける:うらづける	1	N1/Argument
+v:裏側:うらがわ	1	N2/Shape, position and amount
+v:裏切る:うらぎる	1	N3/Feelings in action
+v:裏返す:うらがえす	1	N2/Compound verbs: back, over, across
+v:補う:おぎなう	1	N2/Actions
+v:補償:ほしょう	1	N2/Work and contracts
+v:補助金:ほじょきん	1	N1/The economy
+v:裸:はだか	1	N3/Clothes and appearance
+v:製作:せいさく	1	N3/Easily confused: same sound
+v:製品:せいひん	1	N2/Selling and serving
+v:製造:せいぞう	1	N2/Industry
+v:複雑:ふくざつ	1	N4/Making it precise
+v:褒める:ほめる	1	N4/Everyday actions
+v:襟:えり	1	N3/Clothes and appearance
+v:西:にし	1	N5/Where things are
+v:要するに:ようするに	1	N3/Adverbs: attitude and guess
+v:要は:ようは	1	N2/Adverbs of attitude
+v:要る:いる	1	N5/Useful verbs
+v:要旨:ようし	1	N1/Statements
+v:要約:ようやく	1	N2/Education and learning
+v:要素:ようそ	1	N2/Research
+v:覆う:おおう	1	N2/Verbs for hands and tools
+v:覆す:くつがえす	1	N1/Argument
+v:覇権:はけん	1	N1/Diplomacy and conflict
+v:見える:みえる	1	N4/Pairs you meet every day
+v:見かける:みかける	1	N2/Compound verbs: 見・打ち
+v:見せる:みせる	1	N5/Shopping
+v:見た目:みため	1	N3/Clothes and appearance
+v:見つかる:みつかる	1	N4/Daily life
+v:見つける:みつける	1	N4/Daily life
+v:見つめる:みつめる	1	N3/Easily confused: similar meaning
+v:見る:みる	1	N5/Shopping
+v:見上げる:みあげる	1	N3/Compound verbs: each other and again
+v:見下す:みくだす	1	N2/People dealing with people
+v:見下ろす:みおろす	1	N3/Compound verbs: each other and again
+v:見事:みごと	1	N3/Describing: finer adjectives
+v:見出し:みだし	1	N2/In the news
+v:見分ける:みわける	1	N2/Compound verbs: 見・打ち
+v:見合わせる:みあわせる	1	N2/Compound verbs: 見・打ち
+v:見守る:みまもる	1	N2/Compound verbs: 見・打ち
+v:見慣れる:みなれる	1	N3/Compound verbs: movement and contact
+v:見栄:みえ	1	N1/Bad qualities
+v:見極める:みきわめる	1	N2/Compound verbs: 見・打ち
+v:見渡す:みわたす	1	N3/Compound verbs: movement and contact
+v:見物:けんぶつ	1	N4/News and society
+v:見直す:みなおす	1	N4/Two verbs in one
+v:見破る:みやぶる	1	N2/Compound verbs: 見・打ち
+v:見積もる:みつもる	1	N2/Compound verbs: 見・打ち
+v:見習う:みならう	1	N2/Compound verbs: 見・打ち
+v:見舞う:みまう	1	N2/Compound verbs: 見・打ち
+v:見苦しい:みぐるしい	1	N1/Vivid adjectives
+v:見落とす:みおとす	1	N2/Compound verbs: 見・打ち
+v:見解:けんかい	1	N1/Argument
+v:見込む:みこむ	1	N2/Compound verbs: 込む
+v:見送る:みおくる	1	N4/Two verbs in one
+v:見逃す:みのがす	1	N2/Actions
+v:規制:きせい	1	N1/Rules and rights
+v:規則:きそく	1	N4/Working together
+v:規模:きぼ	1	N2/Near-synonyms: nouns
+v:覚える:おぼえる	1	N5/In class
+v:覚める:さめる	1	N3/Easily confused: similar meaning
+v:覚悟:かくご	1	N2/Mind and heart
+v:親:おや	1	N4/Family and people
+v:親切:しんせつ	1	N5/People and feelings
+v:親孝行:おやこうこう	1	N1/A life and a family
+v:親戚:しんせき	1	N4/Family and people
+v:観光:かんこう	1	N4/On the move
+v:観客:かんきゃく	1	N2/Arts and heritage
+v:観察:かんさつ	1	N2/Research
+v:観測:かんそく	1	N2/Research
+v:観点:かんてん	1	N1/Thinking it over
+v:角:かど	1	N5/Where things are
+v:角度:かくど	1	N2/Shape, position and amount
+v:解決:かいけつ	1	N3/Thought and change
+v:解答:かいとう	1	N3/Study and knowledge
+v:解約:かいやく	1	N2/Work and contracts
+v:解説:かいせつ	1	N2/In the news
+v:解釈:かいしゃく	1	N1/Statements
+v:解雇:かいこ	1	N2/Work and contracts
+v:触る:さわる	1	N4/Everyday actions
+v:触れる:ふれる	1	N3/Easily confused: similar meaning
+v:言いつける:いいつける	1	N2/More compound verbs
+v:言い出す:いいだす	1	N3/Compound verbs: out and in
+v:言い張る:いいはる	1	N1/Ways of telling
+v:言い換える:いいかえる	1	N2/Compound verbs: back, over, across
+v:言い渡す:いいわたす	1	N1/Ways of telling
+v:言い直す:いいなおす	1	N4/Begin, finish, overdo
+v:言い訳:いいわけ	1	N3/Talking and media
+v:言い返す:いいかえす	1	N2/Compound verbs: back, over, across
+v:言う:いう	1	N5/In class
+v:言及:げんきゅう	1	N1/Making a case
+v:言葉:ことば	1	N5/In class
+v:言語道断:ごんごどうだん	1	N1/Idioms: situations
+v:訂正:ていせい	1	N2/In the news
+v:計算:けいさん	1	N4/School life
+v:訓練:くんれん	1	N2/When disaster strikes
+v:託す:たくす	1	N1/Taking responsibility
+v:記事:きじ	1	N4/News and society
+v:記念:きねん	1	N3/Going places
+v:記憶:きおく	1	N3/Abstract nouns: the mind
+v:記者:きしゃ	1	N2/In the news
+v:記録:きろく	1	N3/Sport and winning
+v:訪ねる:たずねる	1	N4/Everyday actions
+v:訪れる:おとずれる	1	N2/People dealing with people
+v:訪問:ほうもん	1	N3/Going places
+v:設ける:もうける	1	N1/Taking responsibility
+v:設備:せつび	1	N2/Industry
+v:許す:ゆるす	1	N3/Relationships
+v:許可:きょか	1	N3/Society and rules
+v:訴える:うったえる	1	N2/Police and courts
+v:訴訟:そしょう	1	N1/Courts and crime
+v:診察:しんさつ	1	N3/At the doctor's
+v:診断:しんだん	1	N2/Health care and support
+v:証拠:しょうこ	1	N2/Police and courts
+v:証明:しょうめい	1	N2/Research
+v:証言:しょうげん	1	N1/Courts and crime
+v:詐欺:さぎ	1	N2/Police and courts
+v:試合:しあい	1	N4/Fun and events
+v:試行錯誤:しこうさくご	1	N1/Idioms: effort
+v:試験:しけん	1	N4/Work and study
+v:詭弁:きべん	1	N1/Making a case
+v:詰め込む:つめこむ	1	N3/Compound verbs: out and in
+v:話しかける:はなしかける	1	N4/Two verbs in one
+v:話し合う:はなしあう	1	N4/Two verbs in one
+v:話す:はなす	1	N5/In class
+v:話題:わだい	1	N3/Talking and media
+v:該当:がいとう	1	N1/Rules and rights
+v:詳細:しょうさい	1	N1/Statements
+v:誇り:ほこり	1	N2/Mind and heart
+v:誇張:こちょう	1	N1/Statements
+v:認める:みとめる	1	N3/Relationships
+v:認識:にんしき	1	N1/Thinking it over
+v:誕生日:たんじょうび	1	N5/Calendar
+v:誘う:さそう	1	N3/Relationships
+v:語る:かたる	1	N3/Easily confused: similar meaning
+v:誠実:せいじつ	1	N2/Character
+v:誤差:ごさ	1	N2/Research
+v:誤解:ごかい	1	N3/Abstract nouns: the mind
+v:説く:とく	1	N1/Ways of telling
+v:説明:せつめい	1	N4/Work and study
+v:読み上げる:よみあげる	1	N3/Compound verbs: each other and again
+v:読み終わる:よみおわる	1	N4/Begin, finish, overdo
+v:読む:よむ	1	N5/In class
+v:誰:だれ	1	N5/This and that
+v:誰か:だれか	1	N5/Around the block
+v:誰も:だれも	1	N5/Around the block
+v:課長:かちょう	1	N4/Working together
+v:課題:かだい	1	N2/Society
+v:調べる:しらべる	1	N4/Work and study
+v:調印:ちょういん	1	N1/Diplomacy and conflict
+v:調味料:ちょうみりょう	1	N3/In the kitchen
+v:調査:ちょうさ	1	N2/Research
+v:請求書:せいきゅうしょ	1	N2/Money matters
+v:論じる:ろんじる	1	N1/Argument
+v:論争:ろんそう	1	N1/Statements
+v:論拠:ろんきょ	1	N1/Making a case
+v:論文:ろんぶん	1	N3/Study and knowledge
+v:論旨:ろんし	1	N1/Making a case
+v:論点:ろんてん	1	N1/Making a case
+v:論破:ろんぱ	1	N1/Making a case
+v:諦める:あきらめる	1	N1/Actions
+v:諭す:さとす	1	N1/Ways of telling
+v:諮る:はかる	1	N1/Taking responsibility
+v:諸問題:しょもんだい	1	N2/Prefixes: size and rank
+v:諸国:しょこく	1	N2/Prefixes: size and rank
+v:諸行無常:しょぎょうむじょう	1	N1/Idioms: situations
+v:謙虚:けんきょ	1	N2/Character
+v:講じる:こうじる	1	N1/Institutions
+v:講師:こうし	1	N2/Education and learning
+v:講義:こうぎ	1	N4/Work and study
+v:謝る:あやまる	1	N3/Relationships
+v:謝罪:しゃざい	1	N1/Courtesy and ceremony
+v:謹んで:つつしんで	1	N1/Courtesy and ceremony
+v:警告:けいこく	1	N2/When disaster strikes
+v:警報:けいほう	1	N2/When disaster strikes
+v:警官:けいかん	1	N4/News and society
+v:警察:けいさつ	1	N4/World and society
+v:警戒:けいかい	1	N2/Mind and heart
+v:議員:ぎいん	1	N2/Politics
+v:議論:ぎろん	1	N3/Talking and media
+v:譲る:ゆずる	1	N2/Near-synonyms: verbs
+v:譲歩:じょうほ	1	N1/Diplomacy and conflict
+v:谷:たに	1	N3/Weather, land and water
+v:豆:まめ	1	N4/Food in detail
+v:豊か:ゆたか	1	N3/Shades of meaning
+v:豚肉:ぶたにく	1	N5/Food and drink
+v:豪華:ごうか	1	N2/Judging things
+v:負ける:まける	1	N4/Fun and events
+v:負債:ふさい	1	N1/The economy
+v:負傷:ふしょう	1	N2/When disaster strikes
+v:財布:さいふ	1	N5/Shopping
+v:財政:ざいせい	1	N2/Money matters
+v:財産:ざいさん	1	N2/Money matters
+v:貢献:こうけん	1	N1/Institutions
+v:貧しい:まずしい	1	N3/Society and rules
+v:貧困:ひんこん	1	N2/People and places
+v:貧弱:ひんじゃく	1	N1/Judging quality
+v:販売:はんばい	1	N2/Selling and serving
+v:貪欲:どんよく	1	N1/Bad qualities
+v:責める:せめる	1	N2/People dealing with people
+v:責任:せきにん	1	N3/At work
+v:責任感:せきにんかん	1	N2/Suffixes on nouns
+v:貯金:ちょきん	1	N3/Money and shopping
+v:貴社:きしゃ	1	N1/Courtesy and ceremony
+v:貴重:きちょう	1	N2/Judging things
+v:買い物:かいもの	1	N5/Shopping
+v:買う:かう	1	N5/Shopping
+v:買収:ばいしゅう	1	N1/Inside a company
+v:貸す:かす	1	N5/Useful verbs
+v:費用:ひよう	1	N2/Business
+v:貼る:はる	1	N5/More things to do
+v:貿易:ぼうえき	1	N4/Working together
+v:賃金:ちんぎん	1	N2/Inside the company
+v:賄う:まかなう	1	N1/Taking responsibility
+v:賄賂:わいろ	1	N1/Courts and crime
+v:資料:しりょう	1	N3/At work
+v:資源:しげん	1	N2/Society
+v:資金:しきん	1	N2/Money matters
+v:賛成:さんせい	1	N4/Working together
+v:賜る:たまわる	1	N1/Courtesy and ceremony
+v:賞:しょう	1	N3/Sport and winning
+v:賞味期限:しょうみきげん	1	N3/Food and taste
+v:賠償:ばいしょう	1	N1/Rules and rights
+v:賢い:かしこい	1	N3/Personality
+v:質問:しつもん	1	N5/In class
+v:質実剛健:しつじつごうけん	1	N1/Idioms: effort
+v:贅沢:ぜいたく	1	N3/Money and shopping
+v:贈り物:おくりもの	1	N4/Shops and clothes
+v:赤:あか	1	N5/Adjectives and colours
+v:赤い:あかい	1	N5/Clothes and colours
+v:赤ちゃん:あかちゃん	1	N4/Family and people
+v:赤ん坊:あかんぼう	1	N3/Life and family
+v:赤字:あかじ	1	N2/Money matters
+v:走る:はしる	1	N5/Getting around
+v:赴く:おもむく	1	N1/Graceful motion
+v:起きる:おきる	1	N5/Every day
+v:起こす:おこす	1	N4/Doing it, or it happens
+v:起こる:おこる	1	N4/Doing it, or it happens
+v:起承転結:きしょうてんけつ	1	N1/Idioms: situations
+v:起死回生:きしかいせい	1	N1/Idioms: situations
+v:起訴:きそ	1	N1/Courts and crime
+v:超える:こえる	1	N3/Shape, size and amount
+v:超高層:ちょうこうそう	1	N2/Prefixes: size and rank
+v:趣:おもむき	1	N1/Arts and mastery
+v:趣味:しゅみ	1	N4/Fun and events
+v:趣旨:しゅし	1	N1/Statements
+v:足:あし	1	N5/Body and health
+v:足す:たす	1	N4/Everyday actions
+v:足りる:たりる	1	N4/Daily life
+v:足を引っ張る:あしをひっぱる	1	N3/Set phrases with ki and the body
+v:足元を見る:あしもとをみる	1	N1/The body in phrases
+v:距離:きょり	1	N3/Shape, size and amount
+v:路線:ろせん	1	N2/Traffic and transport
+v:跳ぶ:とぶ	1	N3/Sport and winning
+v:踊り:おどり	1	N4/Fun and events
+v:踊る:おどる	1	N4/Fun and events
+v:踏まえる:ふまえる	1	N1/Argument
+v:踏み込む:ふみこむ	1	N2/Compound verbs: 込む
+v:踏む:ふむ	1	N4/Everyday actions
+v:踏切:ふみきり	1	N3/City and transport
+v:蹴る:ける	1	N4/Everyday actions
+v:身も蓋もない:みもふたもない	1	N1/Phrases adults use
+v:身分:みぶん	1	N2/People and places
+v:身長:しんちょう	1	N4/Health and the body
+v:車:くるま	1	N5/Getting around
+v:車両:しゃりょう	1	N2/Traffic and transport
+v:軌道:きどう	1	N1/Planet and science
+v:軍隊:ぐんたい	1	N2/Between nations
+v:転々と:てんてんと	1	N1/Literary adverbs: manner
+v:転ぶ:ころぶ	1	N4/Health and the body
+v:転勤:てんきん	1	N2/Inside the company
+v:転換:てんかん	1	N1/Rise and fall
+v:転職:てんしょく	1	N3/Work and duties
+v:軽い:かるい	1	N5/Describing things
+v:軽率:けいそつ	1	N1/Bad qualities
+v:輪郭:りんかく	1	N1/Arts and mastery
+v:輸入:ゆにゅう	1	N4/Working together
+v:輸出:ゆしゅつ	1	N4/Working together
+v:辛い:からい	1	N5/At the table
+v:辛抱強い:しんぼうづよい	1	N1/Good qualities
+v:辞める:やめる	1	N4/Working together
+v:辞任:じにん	1	N2/Work and contracts
+v:辞書:じしょ	1	N5/This and that
+v:辞退:じたい	1	N1/Courtesy and ceremony
+v:農業:のうぎょう	1	N4/News and society
+v:辺り:あたり	1	N3/Where exactly
+v:辿る:たどる	1	N1/Graceful motion
+v:迎える:むかえる	1	N4/Town and travel
+v:近い:ちかい	1	N5/Getting around
+v:近く:ちかく	1	N5/Where things are
+v:近代:きんだい	1	N2/Arts and heritage
+v:近所:きんじょ	1	N4/Around the house
+v:近道:ちかみち	1	N3/City and transport
+v:返す:かえす	1	N5/Useful verbs
+v:返事:へんじ	1	N4/Working together
+v:返品:へんぴん	1	N2/Selling and serving
+v:迫る:せまる	1	N1/Graceful motion
+v:述べる:のべる	1	N3/Easily confused: similar meaning
+v:迷い:まよい	1	N3/Abstract nouns: the mind
+v:迷う:まよう	1	N3/Feelings in action
+v:迷子:まいご	1	N3/Going places
+v:追いかける:おいかける	1	N4/Two verbs in one
+v:追いつく:おいつく	1	N4/Two verbs in one
+v:追い出す:おいだす	1	N3/Compound verbs: out and in
+v:追い越す:おいこす	1	N3/Compound verbs: each other and again
+v:追い込む:おいこむ	1	N2/Compound verbs: 込む
+v:追って:おって	1	N1/Literary adverbs: time
+v:追突:ついとつ	1	N2/Traffic and transport
+v:退ける:しりぞける	1	N1/Causing an effect
+v:退屈:たいくつ	1	N3/Subtle feelings
+v:退職:たいしょく	1	N3/Work and duties
+v:退院:たいいん	1	N4/Body and care
+v:送る:おくる	1	N4/Daily life
+v:逃げる:にげる	1	N4/News and society
+v:逃げ出す:にげだす	1	N3/Compound verbs: out and in
+v:逆らう:さからう	1	N2/People dealing with people
+v:逆転:ぎゃくてん	1	N1/Rise and fall
+v:逐一:ちくいち	1	N1/Literary adverbs: manner
+v:途上国:とじょうこく	1	N2/Between nations
+v:途中:とちゅう	1	N4/Joining and measuring
+v:途切れる:とぎれる	1	N2/Verbs of change
+v:途方に暮れる:とほうにくれる	1	N1/Phrases adults use
+v:途絶える:とだえる	1	N1/Graceful motion
+v:通う:かよう	1	N4/Town and travel
+v:通じる:つうじる	1	N3/Talking and media
+v:通り:とおり	1	N4/On the move
+v:通りかかる:とおりかかる	1	N3/Compound verbs: movement and contact
+v:通り過ぎる:とおりすぎる	1	N4/Two verbs in one
+v:通る:とおる	1	N4/Town and travel
+v:通信:つうしん	1	N3/Talking and media
+v:通勤:つうきん	1	N3/City and transport
+v:通学:つうがく	1	N3/City and transport
+v:通帳:つうちょう	1	N2/Money matters
+v:通訳:つうやく	1	N4/School life
+v:通過:つうか	1	N2/Traffic and transport
+v:速い:はやい	1	N5/Getting around
+v:速やかに:すみやかに	1	N1/Literary adverbs: time
+v:速報:そくほう	1	N2/In the news
+v:速度:そくど	1	N3/Shape, size and amount
+v:連れてくる:つれてくる	1	N5/Little words
+v:連れる:つれる	1	N4/Everyday actions
+v:連絡:れんらく	1	N4/Working together
+v:逮捕:たいほ	1	N3/Society and rules
+v:週末:しゅうまつ	1	N5/Days of the month
+v:週間:しゅうかん	1	N3/Easily confused: same sound
+v:進む:すすむ	1	N4/Pairs you meet every day
+v:進める:すすめる	1	N4/Pairs you meet every day
+v:進化:しんか	1	N2/Living things
+v:進学:しんがく	1	N3/Study and knowledge
+v:進捗:しんちょく	1	N1/Projects
+v:進行:しんこう	1	N2/Getting work done
+v:逸れる:それる	1	N1/Graceful motion
+v:遂行:すいこう	1	N1/Institutions
+v:遅い:おそい	1	N5/Getting around
+v:遅れる:おくれる	1	N4/Plans and promises
+v:遅刻:ちこく	1	N4/School life
+v:遅延:ちえん	1	N2/Traffic and transport
+v:遊ぶ:あそぶ	1	N5/Free time
+v:運ぶ:はこぶ	1	N4/Daily life
+v:運休:うんきゅう	1	N2/Traffic and transport
+v:運動:うんどう	1	N4/Health and the body
+v:運用:うんよう	1	N1/Projects
+v:運賃:うんちん	1	N2/Traffic and transport
+v:運転:うんてん	1	N4/Town and travel
+v:運転手:うんてんしゅ	1	N4/Family and people
+v:過ぎる:すぎる	1	N4/Pairs you meet every day
+v:過ごす:すごす	1	N4/Pairs you meet every day
+v:過労:かろう	1	N1/Illness and care
+v:過半数:かはんすう	1	N1/Extent and measure
+v:過去:かこ	1	N3/Abstract nouns: how things stand
+v:過密:かみつ	1	N2/People and places
+v:過疎:かそ	1	N2/People and places
+v:過酷:かこく	1	N1/Judging quality
+v:道:みち	1	N5/Getting around
+v:道徳:どうとく	1	N1/Learning and belief
+v:道路:どうろ	1	N4/On the move
+v:達する:たっする	1	N2/Actions
+v:達成:たっせい	1	N2/Work and contracts
+v:達成感:たっせいかん	1	N2/Suffixes on nouns
+v:違い:ちがい	1	N4/Joining and measuring
+v:違う:ちがう	1	N5/More things to do
+v:違反:いはん	1	N2/Police and courts
+v:遠い:とおい	1	N5/Getting around
+v:遠回り:とおまわり	1	N3/City and transport
+v:遠慮:えんりょ	1	N4/Polite speech
+v:遡る:さかのぼる	1	N1/Graceful motion
+v:適切:てきせつ	1	N2/Nuance
+v:適当:てきとう	1	N4/What is it like?
+v:適材適所:てきざいてきしょ	1	N1/Idioms: effort
+v:適用:てきよう	1	N1/Rules and rights
+v:遮る:さえぎる	1	N1/Causing an effect
+v:遵守:じゅんしゅ	1	N1/Rules and rights
+v:選ぶ:えらぶ	1	N4/Daily life
+v:選手:せんしゅ	1	N3/Sport and winning
+v:選挙:せんきょ	1	N3/Society and rules
+v:選挙権:せんきょけん	1	N2/Suffixes on nouns
+v:遺伝子:いでんし	1	N2/Living things
+v:遺族:いぞく	1	N1/A life and a family
+v:遺産:いさん	1	N1/A life and a family
+v:遺言:ゆいごん	1	N1/A life and a family
+v:遺跡:いせき	1	N2/Arts and heritage
+v:避ける:さける	1	N2/Actions
+v:避難:ひなん	1	N3/Society and rules
+v:邪魔:じゃま	1	N4/What is it like?
+v:郊外:こうがい	1	N4/Out in nature
+v:部下:ぶか	1	N3/Work and duties
+v:部分:ぶぶん	1	N3/Abstract nouns: how things stand
+v:部品:ぶひん	1	N2/Industry
+v:部屋:へや	1	N5/At home
+v:部署:ぶしょ	1	N2/Inside the company
+v:部長:ぶちょう	1	N4/Work and study
+v:郵便局:ゆうびんきょく	1	N5/Places
+v:郷愁:きょうしゅう	1	N1/Complicated feelings
+v:都会:とかい	1	N3/City and transport
+v:都合:つごう	1	N4/Plans and promises
+v:都市:とし	1	N3/City and transport
+v:配当:はいとう	1	N1/The economy
+v:配慮:はいりょ	1	N1/Courtesy and ceremony
+v:配送:はいそう	1	N2/Selling and serving
+v:酢:す	1	N3/In the kitchen
+v:酸っぱい:すっぱい	1	N5/Adjectives and colours
+v:酸素:さんそ	1	N2/Matter and energy
+v:醤油:しょうゆ	1	N5/At the table
+v:釈放:しゃくほう	1	N1/Courts and crime
+v:釈明:しゃくめい	1	N1/Making a case
+v:里帰り:さとがえり	1	N1/A life and a family
+v:重い:おもい	1	N5/Describing things
+v:重さ:おもさ	1	N3/Shape, size and amount
+v:重なる:かさなる	1	N3/Pairs: it happens, you do it
+v:重ねる:かさねる	1	N3/Pairs: it happens, you do it
+v:重力:じゅうりょく	1	N2/Matter and energy
+v:重大:じゅうだい	1	N2/Judging things
+v:重要:じゅうよう	1	N2/Judging things
+v:重要性:じゅうようせい	1	N3/Abstract nouns: how things stand
+v:野党:やとう	1	N2/Politics
+v:野球:やきゅう	1	N5/School and hobbies
+v:野菜:やさい	1	N5/Food and drink
+v:量:りょう	1	N3/Shape, size and amount
+v:金属:きんぞく	1	N2/Matter and energy
+v:金曜日:きんようび	1	N5/Calendar
+v:金融:きんゆう	1	N2/Money matters
+v:釘を刺す:くぎをさす	1	N1/Phrases adults use
+v:針小棒大:しんしょうぼうだい	1	N1/Idioms: situations
+v:釣り合う:つりあう	1	N2/Compound verbs: back, over, across
+v:釣る:つる	1	N4/Fun and events
+v:鈍い:にぶい	1	N2/Nuance
+v:鉛筆:えんぴつ	1	N5/This and that
+v:銀行:ぎんこう	1	N5/Places
+v:鋭い:するどい	1	N2/Nuance
+v:錆びる:さびる	1	N2/Verbs of change
+v:錯覚:さっかく	1	N1/Thinking it over
+v:録音:ろくおん	1	N3/Talking and media
+v:鍋:なべ	1	N4/Food in detail
+v:鍛える:きたえる	1	N3/Sport and winning
+v:鍵:かぎ	1	N5/This and that
+v:鏡:かがみ	1	N4/House and furniture
+v:鑑賞:かんしょう	1	N1/Arts and mastery
+v:長い:ながい	1	N5/Describing things
+v:長さ:ながさ	1	N3/Shape, size and amount
+v:長所:ちょうしょ	1	N2/Near-synonyms: nouns
+v:門:もん	1	N5/At home
+v:閉じ込める:とじこめる	1	N2/Compound verbs: 込む
+v:閉まる:しまる	1	N5/Useful verbs
+v:閉める:しめる	1	N5/Useful verbs
+v:開く:あく	1	N5/Useful verbs
+v:開ける:あける	1	N5/Useful verbs
+v:開発:かいはつ	1	N2/Research
+v:閑静:かんせい	1	N1/Fine distinctions
+v:間:あいだ	1	N5/Where things are
+v:間に合う:まにあう	1	N4/Plans and promises
+v:間もなく:まもなく	1	N3/Adverbs: time and order
+v:間違い:まちがい	1	N3/Study and knowledge
+v:間違える:まちがえる	1	N4/School life
+v:関係:かんけい	1	N3/Relationships
+v:関心:かんしん	1	N3/Easily confused: same sound
+v:関税:かんぜい	1	N1/The economy
+v:閣僚:かくりょう	1	N1/Government
+v:闇:やみ	1	N1/Light and weather
+v:防ぐ:ふせぐ	1	N2/Near-synonyms: verbs
+v:防災:ぼうさい	1	N2/When disaster strikes
+v:防犯:ぼうはん	1	N2/Police and courts
+v:阻む:はばむ	1	N1/Actions
+v:降りる:おりる	1	N5/Getting around
+v:降り出す:ふりだす	1	N4/Begin, finish, overdo
+v:降る:ふる	1	N5/Weather and nature
+v:限度:げんど	1	N2/Near-synonyms: nouns
+v:限界:げんかい	1	N3/Abstract nouns: how things stand
+v:除く:のぞく	1	N2/Near-synonyms: verbs
+v:陥る:おちいる	1	N1/Causing an effect
+v:陥れる:おとしいれる	1	N1/Causing an effect
+v:陶器:とうき	1	N2/Arts and heritage
+v:陶芸:とうげい	1	N1/Arts and mastery
+v:険しい:けわしい	1	N2/Judging things
+v:陽気:ようき	1	N3/Personality
+v:隅:すみ	1	N4/Joining and measuring
+v:隆盛:りゅうせい	1	N1/Rise and fall
+v:階:かい	1	N5/Counters
+v:階段:かいだん	1	N5/At home
+v:階級:かいきゅう	1	N1/Problems in society
+v:随時:ずいじ	1	N1/Literary adverbs: time
+v:随筆:ずいひつ	1	N1/Literature
+v:隔たり:へだたり	1	N1/Problems in society
+v:隔てる:へだてる	1	N1/Graceful motion
+v:隕石:いんせき	1	N1/Planet and science
+v:障害:しょうがい	1	N2/Health care and support
+v:隠す:かくす	1	N4/Pairs you meet every day
+v:隠れる:かくれる	1	N4/Pairs you meet every day
+v:隣:となり	1	N5/Where things are
+v:集まる:あつまる	1	N4/Daily life
+v:集める:あつめる	1	N4/Daily life
+v:集中力:しゅうちゅうりょく	1	N2/Suffixes on nouns
+v:雇う:やとう	1	N2/Work and contracts
+v:雇用:こよう	1	N2/Work and contracts
+v:雑巾:ぞうきん	1	N3/House and home
+v:雑草:ざっそう	1	N2/Living things
+v:雑誌:ざっし	1	N5/This and that
+v:雑談:ざつだん	1	N1/Statements
+v:離す:はなす	1	N3/Pairs: it happens, you do it
+v:離れる:はなれる	1	N3/Pairs: it happens, you do it
+v:離婚:りこん	1	N3/Life and family
+v:難しい:むずかしい	1	N5/People and feelings
+v:難民:なんみん	1	N2/Between nations
+v:難航:なんこう	1	N1/Projects
+v:雨:あめ	1	N5/Weather and nature
+v:雪:ゆき	1	N5/Weather and nature
+v:雫:しずく	1	N1/Light and weather
+v:雲:くも	1	N4/Out in nature
+v:雷:かみなり	1	N3/Weather, land and water
+v:電子レンジ:でんしレンジ	1	N4/House and furniture
+v:電気:でんき	1	N5/At home
+v:電池:でんち	1	N4/Around the house
+v:電流:でんりゅう	1	N2/Matter and energy
+v:電球:でんきゅう	1	N3/House and home
+v:電話:でんわ	1	N5/This and that
+v:電話番号:でんわばんごう	1	N5/Around the block
+v:電車:でんしゃ	1	N5/Getting around
+v:需要:じゅよう	1	N2/Business
+v:霜:しも	1	N1/Light and weather
+v:霞:かすみ	1	N1/Light and weather
+v:霧:きり	1	N3/Weather, land and water
+v:露:つゆ	1	N1/Light and weather
+v:露骨:ろこつ	1	N1/Judging quality
+v:青:あお	1	N5/Adjectives and colours
+v:青い:あおい	1	N5/Clothes and colours
+v:青春:せいしゅん	1	N3/Life and family
+v:静か:しずか	1	N5/People and feelings
+v:静寂:せいじゃく	1	N1/Light and weather
+v:非公式:ひこうしき	1	N2/Prefixes: 再・未・不・非・無
+v:非常に:ひじょうに	1	N4/How and when
+v:非常口:ひじょうぐち	1	N2/When disaster strikes
+v:非常識:ひじょうしき	1	N2/Prefixes: 再・未・不・非・無
+v:非現実的:ひげんじつてき	1	N2/Prefixes: 再・未・不・非・無
+v:面倒:めんどう	1	N3/Subtle feelings
+v:面影:おもかげ	1	N1/Light and weather
+v:面接:めんせつ	1	N3/At work
+v:面白い:おもしろい	1	N5/People and feelings
+v:面積:めんせき	1	N3/Shape, size and amount
+v:靴:くつ	1	N5/Clothes and colours
+v:靴下:くつした	1	N5/Clothes and colours
+v:韓国:かんこく	1	N5/People and countries
+v:音:おと	1	N4/Fun and events
+v:音楽:おんがく	1	N5/Free time
+v:韻:いん	1	N1/Literature
+v:頂上:ちょうじょう	1	N2/Shape, position and amount
+v:頃:ころ	1	N5/Telling the time
+v:順調:じゅんちょう	1	N2/Judging things
+v:頑固:がんこ	1	N2/Character
+v:頑張る:がんばる	1	N4/Work and study
+v:頓挫:とんざ	1	N1/Projects
+v:領収書:りょうしゅうしょ	1	N3/Money and shopping
+v:領土:りょうど	1	N2/Between nations
+v:頬:ほお	1	N3/Body and movement
+v:頭:あたま	1	N5/Body and health
+v:頭が下がる:あたまがさがる	1	N2/Set phrases with 気 and the body
+v:頭にくる:あたまにくる	1	N3/Set phrases with ki and the body
+v:頭に来る:あたまにくる	1	N2/Set phrases with 気 and the body
+v:頭を抱える:あたまをかかえる	1	N1/The body in phrases
+v:頭痛:ずつう	1	N3/At the doctor's
+v:頻度:ひんど	1	N1/Extent and measure
+v:頼む:たのむ	1	N5/More things to do
+v:頼もしい:たのもしい	1	N3/Personality
+v:頼る:たよる	1	N3/Relationships
+v:額:ひたい	1	N3/Body and movement
+v:顔:かお	1	N5/Body and health
+v:顔が広い:かおがひろい	1	N3/Set phrases with ki and the body
+v:顔を立てる:かおをたてる	1	N1/The body in phrases
+v:顕著:けんちょ	1	N1/Fine distinctions
+v:願う:ねがう	1	N3/Feelings in action
+v:類似:るいじ	1	N1/Planet and science
+v:顧みる:かえりみる	1	N1/Taking responsibility
+v:顧客:こきゃく	1	N2/Selling and serving
+v:風:かぜ	1	N5/Weather and nature
+v:風刺:ふうし	1	N1/Literature
+v:風情:ふぜい	1	N1/Arts and mastery
+v:風潮:ふうちょう	1	N1/Problems in society
+v:風邪:かぜ	1	N5/Body and health
+v:飛び出す:とびだす	1	N4/Two verbs in one
+v:飛び込む:とびこむ	1	N4/Two verbs in one
+v:飛ぶ:とぶ	1	N5/More things to do
+v:飛行機:ひこうき	1	N5/Getting around
+v:飛躍:ひやく	1	N1/Making a case
+v:飛躍的:ひやくてき	1	N1/Rise and fall
+v:食い違う:くいちがう	1	N2/Compound verbs: back, over, across
+v:食べる:たべる	1	N5/Every day
+v:食べ始める:たべはじめる	1	N4/Begin, finish, overdo
+v:食べ物:たべもの	1	N5/At the café
+v:食べ終わる:たべおわる	1	N4/Begin, finish, overdo
+v:食べ過ぎる:たべすぎる	1	N4/Begin, finish, overdo
+v:食事:しょくじ	1	N5/Around the block
+v:食卓:しょくたく	1	N3/House and home
+v:食堂:しょくどう	1	N5/Places
+v:食料品:しょくりょうひん	1	N4/Food in detail
+v:食欲:しょくよく	1	N3/Food and taste
+v:飲み物:のみもの	1	N5/At the café
+v:飲み込む:のみこむ	1	N3/Compound verbs: out and in
+v:飲み過ぎる:のみすぎる	1	N4/Begin, finish, overdo
+v:飲む:のむ	1	N5/Every day
+v:飼う:かう	1	N4/Around the house
+v:飽きる:あきる	1	N3/Subtle feelings
+v:飾る:かざる	1	N4/Around the house
+v:養子:ようし	1	N1/A life and a family
+v:餌:えさ	1	N3/Plants, creatures and farms
+v:首:くび	1	N4/Health and the body
+v:首になる:くびになる	1	N3/Set phrases with ki and the body
+v:首をかしげる:くびをかしげる	1	N1/The body in phrases
+v:首尾一貫:しゅびいっかん	1	N1/Idioms: people
+v:首相:しゅしょう	1	N2/Politics
+v:首脳:しゅのう	1	N2/Between nations
+v:首都:しゅと	1	N4/News and society
+v:香り:かおり	1	N3/Food and taste
+v:馬:うま	1	N4/Out in nature
+v:馬耳東風:ばじとうふう	1	N1/Idioms: people
+v:馴れ馴れしい:なれなれしい	1	N1/Bad qualities
+v:駄作:ださく	1	N1/Literature
+v:駅:えき	1	N5/Places
+v:駆け込む:かけこむ	1	N3/Compound verbs: out and in
+v:駐車場:ちゅうしゃじょう	1	N4/Town and travel
+v:騒々しい:そうぞうしい	1	N2/Judging things
+v:騒がしい:さわがしい	1	N3/Describing: finer adjectives
+v:騒ぐ:さわぐ	1	N4/Everyday actions
+v:騙す:だます	1	N2/People dealing with people
+v:驚く:おどろく	1	N4/Feelings and opinions
+v:骨:ほね	1	N3/Body and movement
+v:骨が折れる:ほねがおれる	1	N1/The body in phrases
+v:骨折:こっせつ	1	N3/At the doctor's
+v:高い:たかい	1	N5/Shopping
+v:高さ:たかさ	1	N3/Shape, size and amount
+v:高める:たかめる	1	N1/Causing an effect
+v:高校:こうこう	1	N5/School and hobbies
+v:高校生:こうこうせい	1	N5/School and hobbies
+v:高速道路:こうそくどうろ	1	N2/Traffic and transport
+v:高騰:こうとう	1	N1/The economy
+v:高齢化:こうれいか	1	N2/Society
+v:高齢者:こうれいしゃ	1	N2/People and places
+v:髪:かみ	1	N4/Body and care
+v:髭:ひげ	1	N3/Clothes and appearance
+v:魚:さかな	1	N5/Food and drink
+v:鳥:とり	1	N5/Weather and nature
+v:鳴らす:ならす	1	N4/Pairs you meet every day
+v:鳴る:なる	1	N4/Pairs you meet every day
+v:鶏肉:とりにく	1	N5/Food and drink
+v:麓:ふもと	1	N1/Light and weather
+v:麻痺:まひ	1	N1/Illness and care
+v:黄昏:たそがれ	1	N1/Light and weather
+v:黄色い:きいろい	1	N5/Clothes and colours
+v:黒:くろ	1	N5/Adjectives and colours
+v:黒い:くろい	1	N5/Clothes and colours
+v:黒字:くろじ	1	N2/Money matters
+v:黒板:こくばん	1	N5/School and hobbies
+v:黙々と:もくもくと	1	N1/Literary adverbs: manner
+v:黙る:だまる	1	N3/Easily confused: similar meaning
+v:黙秘:もくひ	1	N1/Courts and crime
+v:鼻:はな	1	N5/Body and health
+v:鼻にかける:はなにかける	1	N1/The body in phrases
+v:鼻水:はなみず	1	N3/At the doctor's

@@ -1,0 +1,55 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { cpSync, mkdtempSync, readFileSync, writeFileSync, appendFileSync, readdirSync } from 'node:fs';
+import { tmpdir } from 'node:os';
+import { join } from 'node:path';
+import { loadContent, CONTENT } from '../server/content.js';
+import { problems, compare, parseMoves, readMoves, readRelease } from '../server/course.js';
+import { createApp } from '../server/index.js';
+import { stopsOf, begin, answer, nextStopToAsk, verdict, settled } from '../client/placement.js';
+// The games module expects a browser; these stand-ins are enough to load it.
+globalThis.window ??= globalThis; globalThis.addEventListener ??= () => {}; globalThis.Audio ??= class {}; globalThis.document ??= { addEventListener() {}, documentElement: { dataset: {} } }; globalThis.localStorage ??= { getItem: () => null, setItem() {} };
+const { choicesAt } = await import('../client/stops.js');
+const content = loadContent('/nonexistent');
+
+test('the shipped course is sound and nobody loses progress', () => {
+  const moves = readMoves(CONTENT); assert.deepEqual(problems(content, moves), []);
+  assert.deepEqual(compare(content, readRelease(CONTENT).lock, moves).lost, []);
+});
+test('moves are followed to the end, and circles are refused', () => {
+  assert.equal(parseMoves('// note\na -> b\nb -> c').get('a'), 'c'); assert.throws(() => parseMoves('a -> b\nb -> a')); assert.throws(() => parseMoves('a b'));
+});
+test('every stop offers at least four things: reading, interacting and playing', () => {
+  for (const s of content.stations) { const c = choicesAt(content, s); assert.ok(new Set(c.map(x => x.id)).size >= 4, s.id); for (const t of ['Read', 'Interact', 'Play']) assert.ok(c.some(x => x.type === t), `${s.id} ${t}`); }
+});
+test('a rename keeps history, new words do not reopen a stop, and a broken edit is refused', async () => {
+  const dir = mkdtempSync(join(tmpdir(), 'kk-')), course = join(dir, 'content'), data = join(dir, 'data'); cpSync(CONTENT, course, { recursive: true });
+  const app = createApp({ dataDir: data, contentDir: course }), { db } = app, w = app.content.items.find(i => i.kind === 'vocab' && i.level === 'N5'), file = join(course, 'vocab-n5.txt'), before = readFileSync(file, 'utf8');
+  db.prepare("INSERT INTO users(name,pass,created) VALUES('t','x:y',0)").run(); db.prepare("INSERT INTO cards VALUES(1,?,'recognise',30,5,0,0,3,0,3)").run(w.id); db.prepare("INSERT INTO reviews VALUES('r1',1,?,'recognise',3,1,null,'t')").run(w.id);
+  const line = before.split('\n').find(l => l.startsWith(`${w.word}|${w.kana}|`)), renamed = line.replace(w.word + '|', w.word + 'ー|'), id = `v:${w.word}ー:${w.kana}`;
+  writeFileSync(file, before.replace(line, renamed + '\nテスト語|てすとご|n|made-up test word')); writeFileSync(join(course, 'moves.txt'), `${w.id} -> ${id}\n`); app.refresh();
+  assert.equal(db.prepare('SELECT s FROM cards WHERE item=?').get(id).s, 30); assert.equal(db.prepare('SELECT count(*) n FROM reviews WHERE item=?').get(id).n, 1); assert.equal(db.prepare('SELECT count(*) n FROM cards WHERE item=?').get(w.id).n, 0);
+  assert.equal(readdirSync(join(data, 'backups')).length, 1); assert.equal(app.content.course.since['v:テスト語:てすとご'], 2);
+  const good = app.content.etag; const err = console.error; console.error = () => {};
+  appendFileSync(file, '\nこわれた|こわれた\n'); app.refresh(); assert.equal(app.content.etag, good, 'the last good course stays up'); db.close();
+  const again = createApp({ dataDir: data, contentDir: course }); assert.equal(again.content.etag, good, 'also after a restart'); again.db.close(); console.error = err;
+});
+test('words that shift between stops wait there as new; a renamed stop does not', async () => {
+  const { arrivals } = await import('../server/course.js'), st = (name, ...items) => ({ line: 'N5', name, items }), was = { lock: new Map(['a', 'b', 'c', 'd', 'e'].map(x => [x, 1])), stops: new Map([['a', 'N5/One'], ['b', 'N5/One'], ['c', 'N5/Two'], ['d', 'N5/Two'], ['e', 'N5/Two']]) };
+  assert.deepEqual(Object.fromEntries(arrivals([st('Uno', 'a', 'b', 'c'), st('Two', 'd', 'e', 'f')], was, new Map(), 2)), { a: 1, b: 1, c: 2, d: 1, e: 1, f: 2 });
+  assert.equal(arrivals([st('One', 'z', 'b')], was, new Map([['a', 'z']]), 2).get('z'), 1);
+});
+test('placement finds the right stop', () => {
+  const stops = stopsOf(content), DAY = 86400000; let seed = 7; const rnd = () => (seed = (seed * 16807) % 2147483647) / 2147483647; const result = {};
+  for (const mode of ['no history', 'with history']) for (const edge of [0, 20, 60, 120, 200]) {
+    let off = 0, asked = 0; const runs = 12;
+    for (let r = 0; r < runs; r++) {
+      const cards = new Map(); if (mode === 'with history') stops.slice(0, edge).forEach(s => s.items.forEach(id => rnd() < .8 && cards.set(id, { rating: rnd() < .9 ? 3 : 1, s: 40, last: -10 * DAY })));
+      const m = begin(stops, id => cards.get(id), 0);
+      while (!settled(m)) { const at = nextStopToAsk(m), id = stops[at].items.find(x => !m.used.has(x)), p = .03 + .9 / (1 + Math.exp((at - edge + .5) / 1.5)); answer(m, at, id, rnd() < p ? 'right' : rnd() < .4 ? (rnd() < .25 ? 'right' : 'wrong') : 'unsure'); }
+      off += Math.abs(verdict(m).at - edge); asked += m.asked.length;
+    }
+    result[`${mode} ${edge}`] = [off / runs, asked / runs]; assert.ok(off / runs <= 6, `${mode}, edge ${edge}: ${off / runs} stops out`); assert.ok(asked / runs <= 25);
+  }
+  if (process.env.SHOW) console.log(result);
+});

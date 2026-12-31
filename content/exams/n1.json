@@ -1,0 +1,601 @@
+{
+  "level": "N1",
+  "questions": [
+    {
+      "id": "n1-l-01",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "最近、この道路では事故が<u>頻繁</u>に起きている。",
+      "options": [
+        "ひんはん",
+        "ひんぱつ",
+        "びんぱん",
+        "ひんぱん"
+      ],
+      "answer": 3,
+      "explain": "頻繁 is ひんぱん, frequent. ひんぱつ is 頻発, \"to keep happening\". It's a related word, but you can't put に起きる after it."
+    },
+    {
+      "id": "n1-l-02",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "この町は、短い間に急速な発展を<u>遂げた</u>。",
+      "options": [
+        "とげた",
+        "にげた",
+        "さまたげた",
+        "かかげた"
+      ],
+      "answer": 0,
+      "explain": "遂げる is とげる, to achieve, as in 発展を遂げる. にげる is 逃げる. It has the same radical, but the rest of the kanji is different."
+    },
+    {
+      "id": "n1-l-03",
+      "section": "language",
+      "type": "context",
+      "stem": "双方の主張が対立し、交渉は（　）に乗り上げた。",
+      "options": [
+        "岐路",
+        "障壁",
+        "暗礁",
+        "難関"
+      ],
+      "answer": 2,
+      "explain": "When talks get stuck, the set phrase is 暗礁に乗り上げる, literally \"to run onto a hidden reef\". You stand at a 岐路 (立つ) and you break through a 難関 (突破する), but you can't 乗り上げる either of them."
+    },
+    {
+      "id": "n1-l-04",
+      "section": "language",
+      "type": "context",
+      "stem": "長年の努力が（　）、彼の研究はようやく世に認められた。",
+      "options": [
+        "茂って",
+        "実って",
+        "熟して",
+        "咲いて"
+      ],
+      "answer": 1,
+      "explain": "When your hard work pays off, it's 努力が実る. 熟す is for fruit getting ripe, or for the time being right (機が熟す). You can't use it for effort."
+    },
+    {
+      "id": "n1-l-05",
+      "section": "language",
+      "type": "context",
+      "stem": "細かい点に（　）していては、全体を見失ってしまう。",
+      "options": [
+        "固執",
+        "固定",
+        "確執",
+        "執筆"
+      ],
+      "answer": 0,
+      "explain": "〜に固執する means you won't let go of something. 確執 has the same kanji in it, but it's a feud between people. 固定する takes を for the thing you fix in place."
+    },
+    {
+      "id": "n1-l-06",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "彼はその役目を<u>しぶしぶ</u>引き受けた。",
+      "options": [
+        "その場ですぐに",
+        "喜んで",
+        "黙ったまま",
+        "いやいやながら"
+      ],
+      "answer": 3,
+      "explain": "しぶしぶ means you do it, but you don't want to. You might well keep quiet about it too, but しぶしぶ is about being unwilling, not about being silent."
+    },
+    {
+      "id": "n1-l-07",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "結局、責任の所在は<u>うやむやに</u>された。",
+      "options": [
+        "明らかに",
+        "あいまいに",
+        "大げさに",
+        "公平に"
+      ],
+      "answer": 1,
+      "explain": "うやむや means things were left vague and never settled, so it's あいまいに. 明らかに is the opposite."
+    },
+    {
+      "id": "n1-l-08",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>目覚ましい</u>",
+      "options": [
+        "朝の光が目覚ましくて、カーテンを閉めた。",
+        "彼は目覚ましい性格で、寝坊をしたことがない。",
+        "この十年で、同社は目覚ましい成長を見せた。",
+        "隣の家の工事が目覚ましくて、勉強に集中できない。"
+      ],
+      "answer": 2,
+      "explain": "目覚ましい means remarkable, and you use it for progress or achievements. It's got nothing to do with waking up. A bright light is まぶしい, and a noisy one next door is うるさい or やかましい."
+    },
+    {
+      "id": "n1-l-09",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>配慮</u>",
+      "options": [
+        "近隣の住民に配慮して、夜間の工事は行わないことにした。",
+        "会議の資料は、前日までに全員に配慮してください。",
+        "彼は入社以来、ずっと営業部に配慮されている。",
+        "試験の結果が配慮で、昨夜は一睡もできなかった。"
+      ],
+      "answer": 0,
+      "explain": "配慮する means you think about how things are for someone else. The wrong sentences should have 配布 (hand out), 配属 (assign to a department) and 心配 (worry), and they all have a kanji in common with it."
+    },
+    {
+      "id": "n1-l-10",
+      "section": "language",
+      "type": "grammar",
+      "stem": "部下に暴言を吐くとは、上に立つ者として（　）行為だ。",
+      "options": [
+        "あっての",
+        "ありきの",
+        "あるがままの",
+        "あるまじき"
+      ],
+      "answer": 3,
+      "explain": "〜として/に あるまじき means someone in that position should never do such a thing. あっての works as AあってのB: \"there'd be no B without A\"."
+    },
+    {
+      "id": "n1-l-11",
+      "section": "language",
+      "type": "grammar",
+      "stem": "台風の接近（　）、主催者は大会の中止を発表した。",
+      "options": [
+        "をよそに",
+        "を受けて",
+        "をおいて",
+        "にひきかえ"
+      ],
+      "answer": 1,
+      "explain": "〜を受けて means \"in response to\". をよそに means you take no notice of something, so it would only fit if they'd gone ahead in spite of the typhoon."
+    },
+    {
+      "id": "n1-l-12",
+      "section": "language",
+      "type": "grammar",
+      "stem": "必ず行くと子どもに約束した（　）、今さら行けないとは言えない。",
+      "options": [
+        "手前",
+        "そばから",
+        "かたわら",
+        "とたん"
+      ],
+      "answer": 0,
+      "explain": "〜た手前 means you've said or done something, so you'd lose face if you backed out now. そばから means that as soon as you do something, it gets undone, over and over."
+    },
+    {
+      "id": "n1-l-13",
+      "section": "language",
+      "type": "composition",
+      "stem": "この絵は、 ＿＿ ＿＿ ★ ＿＿ 傑作だ。",
+      "options": [
+        "魅了して",
+        "見る者を",
+        "やまない",
+        "不朽の"
+      ],
+      "answer": 2,
+      "explain": "この絵は、 見る者を 魅了して やまない 不朽の 傑作だ。 \"This painting is an immortal masterpiece that never stops captivating people.\" 〜てやまない comes after 魅了して, and 不朽の goes right in front of 傑作. So やまない is on the star."
+    },
+    {
+      "id": "n1-l-14",
+      "section": "language",
+      "type": "composition",
+      "stem": "どんなに優れた選手 ＿＿ ＿＿ ★ ＿＿ できない。",
+      "options": [
+        "毎日の",
+        "練習を",
+        "欠かすことは",
+        "といえども"
+      ],
+      "answer": 1,
+      "explain": "どんなに優れた選手 といえども 毎日の 練習を 欠かすことは できない。 \"However good you are, you can't skip your daily practice.\" といえども attaches to the noun 選手. 練習を is what you can't 欠かす, so it's on the star."
+    },
+    {
+      "id": "n1-l-15",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（　）に入れるのに最もよいものを選びなさい。",
+      "passage": "長い本を数分で読める要約が人気だという。忙しい人にとって、要点だけをつかめるのは確かに便利だろう。しかし、読書の喜びは、要点を手に入れることだけにあるのではない。遠回りに見える描写につきあい、登場人物とともに迷い、時に本を閉じて考え込む。そうした時間そのものが、読むという経験を形づくっている。どれほどよくできた要約であっても、そこにこの豊かな時間を（　）。",
+      "options": [
+        "求めるまでもない",
+        "求めてはばからない",
+        "求めずにはおかない",
+        "求めるべくもない"
+      ],
+      "answer": 3,
+      "explain": "べくもない means there's no way it could happen. A summary can't give you the slow pleasure of reading. 求めるまでもない means \"there's no need to ask for it\", as if the summary already gave you that."
+    },
+    {
+      "id": "n1-r-01",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "筆者の主張として最も適切なものはどれか。",
+      "passage": "難しいことをわかりやすく伝える技術は、今や専門家にも欠かせないものとされる。それ自体は歓迎すべきことだ。ただ、わかりやすい説明には、しばしば切り捨てられたものがある。例外や条件、まだわかっていないこと。それらを省くからこそ、話はすっきりする。問題は省くことではなく、省いたことを黙っていることだ。「実際はもう少し複雑なのですが」と一言添える。伝え手の誠実さは、その一言に表れるのではないか。",
+      "options": [
+        "専門用語は、いかなる場合にも使うべきではない。",
+        "わかりやすい説明は、内容の正確さを必ず損なう。",
+        "わかりやすさのために何を省いたかを、伝え手は示すべきだ。",
+        "受け手は、専門家の説明をそのまま信じるべきだ。"
+      ],
+      "answer": 2,
+      "explain": "The last sentence says an honest expert adds a word about what they've left out. The writer says you always drop something to keep things simple, but not that you always end up being inaccurate."
+    },
+    {
+      "id": "n1-r-02",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "この通知の内容と合っているものはどれか。",
+      "passage": "社員各位\n\n経費申請システムの変更について\n\n四月一日より、経費の申請は新システムで受け付けます。社員情報は自動的に移されますので、再登録の必要はありません。ただし、四月付で所属が変わる方は、各自で所属を登録し直してください。\n移行作業のため、三月三十日と三十一日は申請ができません。三月二十九日までに申請されたものは、そのまま処理いたします。\nなお、旧システムは六月末まで閲覧のみ可能です。\n\n総務部",
+      "options": [
+        "新システムへの移行に伴い、全社員が再登録をする必要がある。",
+        "旧システムは、四月以降も閲覧だけはできる。",
+        "移行作業中も、経費の申請は通常どおりできる。",
+        "三月中に申請した経費は、四月にもう一度申請しなければならない。"
+      ],
+      "answer": 1,
+      "explain": "You can still look things up in the old system until the end of June. You only have to register again if you're changing departments, so 全社員 is wrong."
+    },
+    {
+      "id": "n1-r-03",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "初めて継がれた茶碗を手にしたとき、筆者はどのように感じたか。",
+      "passage": "壊れた器を漆で継ぎ、継ぎ目を金で飾る技法がある。傷を隠すのではなく、むしろ見えるように仕上げるところに、この技の特異さがある。\n\n私が初めて継がれた茶碗を手にしたとき、正直に言えば、戸惑いのほうが大きかった。修理とは元の姿に戻すことだと信じて疑わなかったからである。新品同様に直せるのなら、そのほうがよいに決まっている。わざわざ傷を目立たせるのは、直しきれなかったことへの言い訳ではないかとさえ思った。\n\nしかし、使い続けるうちに見方が変わった。金の線をたどると、器がどのように割れ、だれかがそれを捨てずに拾い集めたかが見えてくる。割れたという出来事は、なかったことにされるのではなく、器の来歴の一部として引き受けられているのだ。元に戻すことを目指す修理が時間を巻き戻そうとする営みだとすれば、これは時間を先へ進める営みだと言えよう。\n\n考えてみれば、人もまた同じではないか。失敗や喪失を経た人に向かって、私たちはつい「早く元どおりに」と声をかける。だが、元どおりになることだけが回復ではあるまい。傷を負う前とは違う姿で、なお立っている。そのことを認めるまなざしこそ、継がれた器が教えてくれるものである。",
+      "options": [
+        "金で飾られた美しさに心を奪われた。",
+        "傷を目立たせる直し方に納得がいかなかった。",
+        "だれが直したのかを知りたくなった。",
+        "新品のように直っていることに驚いた。"
+      ],
+      "answer": 1,
+      "explain": "The writer was puzzled (戸惑い) and even wondered if the gold was an excuse for a bad repair. The bowl didn't look new, because the joins were meant to show."
+    },
+    {
+      "id": "n1-r-04",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "「時間を先へ進める営み」とは、ここではどういうことか。",
+      "passage": "壊れた器を漆で継ぎ、継ぎ目を金で飾る技法がある。傷を隠すのではなく、むしろ見えるように仕上げるところに、この技の特異さがある。\n\n私が初めて継がれた茶碗を手にしたとき、正直に言えば、戸惑いのほうが大きかった。修理とは元の姿に戻すことだと信じて疑わなかったからである。新品同様に直せるのなら、そのほうがよいに決まっている。わざわざ傷を目立たせるのは、直しきれなかったことへの言い訳ではないかとさえ思った。\n\nしかし、使い続けるうちに見方が変わった。金の線をたどると、器がどのように割れ、だれかがそれを捨てずに拾い集めたかが見えてくる。割れたという出来事は、なかったことにされるのではなく、器の来歴の一部として引き受けられているのだ。元に戻すことを目指す修理が時間を巻き戻そうとする営みだとすれば、これは時間を先へ進める営みだと言えよう。\n\n考えてみれば、人もまた同じではないか。失敗や喪失を経た人に向かって、私たちはつい「早く元どおりに」と声をかける。だが、元どおりになることだけが回復ではあるまい。傷を負う前とは違う姿で、なお立っている。そのことを認めるまなざしこそ、継がれた器が教えてくれるものである。",
+      "options": [
+        "壊れた事実も含めて、器の歴史を続けていくこと",
+        "壊れる前の姿に、できるだけ早く戻すこと",
+        "古い器を捨てて、新しい器を作ること",
+        "壊れにくいように、器を前より丈夫にすること"
+      ],
+      "answer": 0,
+      "explain": "The break becomes part of the bowl's history. Putting it back the way it was is the other kind of repair, the one the writer compares to winding back time."
+    },
+    {
+      "id": "n1-r-05",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "壊れた器を漆で継ぎ、継ぎ目を金で飾る技法がある。傷を隠すのではなく、むしろ見えるように仕上げるところに、この技の特異さがある。\n\n私が初めて継がれた茶碗を手にしたとき、正直に言えば、戸惑いのほうが大きかった。修理とは元の姿に戻すことだと信じて疑わなかったからである。新品同様に直せるのなら、そのほうがよいに決まっている。わざわざ傷を目立たせるのは、直しきれなかったことへの言い訳ではないかとさえ思った。\n\nしかし、使い続けるうちに見方が変わった。金の線をたどると、器がどのように割れ、だれかがそれを捨てずに拾い集めたかが見えてくる。割れたという出来事は、なかったことにされるのではなく、器の来歴の一部として引き受けられているのだ。元に戻すことを目指す修理が時間を巻き戻そうとする営みだとすれば、これは時間を先へ進める営みだと言えよう。\n\n考えてみれば、人もまた同じではないか。失敗や喪失を経た人に向かって、私たちはつい「早く元どおりに」と声をかける。だが、元どおりになることだけが回復ではあるまい。傷を負う前とは違う姿で、なお立っている。そのことを認めるまなざしこそ、継がれた器が教えてくれるものである。",
+      "options": [
+        "失敗した人には、早く元の状態に戻るよう励ますべきだ。",
+        "人の傷は、器の傷とは違って直すことができない。",
+        "傷つく前と違う姿になることも、回復の一つとして認めたい。",
+        "伝統的な修理の技法を、もっと多くの人に広めるべきだ。"
+      ],
+      "answer": 2,
+      "explain": "The last paragraph says that getting back to how you were isn't the only way to recover. Telling people to hurry up and get back to normal is exactly what the writer has doubts about."
+    },
+    {
+      "id": "n1-r-06",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "次の団体のうち、この助成金を申請できるのはどれか。",
+      "passage": "みどり野市　地域活動助成金　募集要項\n\n【対象となる団体】次のすべてを満たす団体\n・構成員が五人以上で、その半数以上が市内に在住していること\n・設立から一年以上が経過していること\n・過去二年以内に、この助成金を受けていないこと\n\n【対象となる活動】市内で行われ、市民がだれでも参加できる活動\n※ 営利を目的とする活動、構成員のみを対象とする活動は除きます。\n\n【助成額】活動にかかる費用の二分の一以内（上限二十万円）\n※ 飲食費および構成員への謝礼は、費用に含めることができません。\n\n【申請】四月一日～四月三十日に、申請書と予算書を市民課の窓口へ提出してください。\n※ 初めて申請する団体は、申請の前に事前相談（要予約）を受けてください。",
+      "options": [
+        "二年前に設立。助成金を受けたことはない。構成員六人のうち二人が市内在住。市内の公園で、だれでも参加できる清掃活動を行う。",
+        "半年前に設立。助成金を受けたことはない。構成員十人全員が市内在住。市内で、だれでも参加できる音楽会を開く。",
+        "五年前に設立。助成金を受けたことはない。構成員八人全員が市内在住。市内で、構成員だけの勉強会を開く。",
+        "三年前に設立。助成金を受けたことはない。構成員八人のうち五人が市内在住。市内で、だれでも参加できる料理教室を無料で開く。"
+      ],
+      "answer": 3,
+      "explain": "Five of the eight members live in the city, the group's over a year old, and the event is free and open to everyone. In the first group, only two of the six live in the city. The second is too new, and the third is only for members."
+    },
+    {
+      "id": "n1-r-07",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "ある団体が、初めてこの助成金を申請する。活動の費用は、会場費二十万円、印刷費十万円、参加者に出す弁当代六万円である。助成金は最大でいくら受けられるか。",
+      "passage": "みどり野市　地域活動助成金　募集要項\n\n【対象となる団体】次のすべてを満たす団体\n・構成員が五人以上で、その半数以上が市内に在住していること\n・設立から一年以上が経過していること\n・過去二年以内に、この助成金を受けていないこと\n\n【対象となる活動】市内で行われ、市民がだれでも参加できる活動\n※ 営利を目的とする活動、構成員のみを対象とする活動は除きます。\n\n【助成額】活動にかかる費用の二分の一以内（上限二十万円）\n※ 飲食費および構成員への謝礼は、費用に含めることができません。\n\n【申請】四月一日～四月三十日に、申請書と予算書を市民課の窓口へ提出してください。\n※ 初めて申請する団体は、申請の前に事前相談（要予約）を受けてください。",
+      "options": [
+        "十五万円",
+        "十八万円",
+        "二十万円",
+        "三十万円"
+      ],
+      "answer": 0,
+      "explain": "You can't count food, so you start from 200,000 + 100,000 = 300,000 yen, and half of that is 150,000. If you got 十八万円, you left the lunches in."
+    },
+    {
+      "id": "n1-h-01",
+      "section": "listening",
+      "type": "task",
+      "stem": "社員は、このあとまず何をしますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で、部長と社員が話しています。社員は、このあとまず何をしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "企画書、読みましたよ。着眼点は面白いですね。調査の結果も説得力がありました。"
+        },
+        {
+          "voice": "B",
+          "text": "ありがとうございます。"
+        },
+        {
+          "voice": "A",
+          "text": "ただ、予算がちょっと楽観的すぎませんか。この売り上げの見込みは、どこから出したんですか。"
+        },
+        {
+          "voice": "B",
+          "text": "他社の例を参考に、私のほうで計算しました。"
+        },
+        {
+          "voice": "A",
+          "text": "うーん、それだけだと弱いなあ。現場の感覚を踏まえないと、数字を直しても、また同じことになりますよ。営業部は午後から全員外に出るそうだから、午前中に意見をもらっておいたほうがいい。"
+        },
+        {
+          "voice": "B",
+          "text": "承知しました。では、それを踏まえて予算を練り直します。"
+        },
+        {
+          "voice": "N",
+          "text": "社員は、このあとまず何をしますか。"
+        }
+      ],
+      "options": [
+        "企画書の予算を見直す",
+        "企画書に調査の結果を加える",
+        "他社の例を調べる",
+        "営業部に話を聞きに行く"
+      ],
+      "answer": 3,
+      "explain": "The manager says there's no point fixing the figures until they've heard from the sales department, and sales are only in this morning. The budget comes after that."
+    },
+    {
+      "id": "n1-h-02",
+      "section": "listening",
+      "type": "task",
+      "stem": "二人は、講演会の申し込みが多すぎる問題について、どうすることにしましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "市民会館で、職員二人が話しています。二人は、講演会の申し込みが多すぎる問題について、どうすることにしましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "来月の講演会、もう定員を五十人も超えているんです。大ホールに移せませんか。"
+        },
+        {
+          "voice": "B",
+          "text": "あいにく、その日は音楽会が入っているんですよ。"
+        },
+        {
+          "voice": "A",
+          "text": "では、午前と午後の二回に分けるのはどうでしょう。"
+        },
+        {
+          "voice": "B",
+          "text": "先生は午後に別のご予定があって、一回が限度だそうです。"
+        },
+        {
+          "voice": "A",
+          "text": "そうなると、抽選でしょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "でも、受付完了のお知らせを、もう皆さんに送ってしまっていますからね。今さらお断りするわけにも。"
+        },
+        {
+          "voice": "A",
+          "text": "でしたら、隣の会議室にスクリーンを置いて、中継するのはどうですか。"
+        },
+        {
+          "voice": "B",
+          "text": "ああ、それなら機材もありますし、全員に入っていただけますね。それでいきましょう。"
+        },
+        {
+          "voice": "N",
+          "text": "二人は、どうすることにしましたか。"
+        }
+      ],
+      "options": [
+        "広い会場に変更する",
+        "講演を二回に分けて行う",
+        "会場の様子を別の部屋で流す",
+        "申し込みを抽選にする"
+      ],
+      "answer": 2,
+      "explain": "The big hall's taken and the speaker can only do one session, so they'll show the talk on a screen in the room next door. They can't draw lots, because they've already told everyone they're in."
+    },
+    {
+      "id": "n1-h-03",
+      "section": "listening",
+      "type": "point",
+      "stem": "この作家は、作品を書くうえで何がいちばん難しいと言っていますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "ラジオで、作家が話しています。この作家は、作品を書くうえで何がいちばん難しいと言っていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "よく、題材に困りませんかと聞かれるんですが、書きたいことは日々の暮らしの中にいくらでもあるんです。毎日机に向かうのも、もう歯を磨くようなもので、苦になりません。読者の方がどう読むかは、こちらが心配しても仕方のないことですしね。ただ、何年やっても慣れないのが、手を止めることなんです。直そうと思えば、いつまでも直せてしまう。どこで完成とするか、その見極めには今でも頭を抱えます。"
+        },
+        {
+          "voice": "N",
+          "text": "この作家は、作品を書くうえで何がいちばん難しいと言っていますか。"
+        }
+      ],
+      "options": [
+        "書き終える時を決めること",
+        "新しい題材を見つけること",
+        "毎日書き続けること",
+        "読者の反応を予想すること"
+      ],
+      "answer": 0,
+      "explain": "After all these years, the writer still finds it hard to know when to stop. Finding things to write about and sitting down to it every day don't give them any trouble."
+    },
+    {
+      "id": "n1-h-04",
+      "section": "listening",
+      "type": "point",
+      "stem": "この人は、町の商店街に客が戻った理由は何だと考えていますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人は、町の商店街に客が戻った理由は何だと考えていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "商店街、ずいぶんにぎやかになりましたね。駐車場を広げたのがよかったんでしょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "私たちも最初はそう期待したんですが、あれはほとんど効果がありませんでした。"
+        },
+        {
+          "voice": "A",
+          "text": "では、値下げですか。大型店に対抗するのは大変でしょう。"
+        },
+        {
+          "voice": "B",
+          "text": "値段の勝負では、とてもかないませんよ。変わったのは、空き店舗を、だれでも座って話せる休憩所にしてからなんです。用がなくても人が来るようになって、そのついでに買い物もしてくださる。"
+        },
+        {
+          "voice": "A",
+          "text": "なるほど。有名な店を呼んだわけでもないのに、面白いですね。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、町の商店街に客が戻った理由は何だと考えていますか。"
+        }
+      ],
+      "options": [
+        "駐車場を広げたこと",
+        "商品の値段を下げたこと",
+        "有名な店が入ったこと",
+        "人が集まって過ごせる場所を作ったこと"
+      ],
+      "answer": 3,
+      "explain": "Things changed when they turned an empty shop into a place to sit and chat. They made the car park bigger first, but it hardly made any difference."
+    },
+    {
+      "id": "n1-h-05",
+      "section": "listening",
+      "type": "point",
+      "stem": "先生は、学生の発表のどこを直したほうがいいと言っていますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "大学で、先生と学生が話しています。先生は、学生の発表のどこを直したほうがいいと言っていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "先生、先ほどの発表、いかがでしたか。早口になってしまった気がするんですが。"
+        },
+        {
+          "voice": "B",
+          "text": "いや、聞き取りやすい速さでしたよ。声もはっきり聞こえました。"
+        },
+        {
+          "voice": "A",
+          "text": "グラフが多すぎたでしょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "あの内容なら、あれくらいは必要でしょう。それより、聞いている側としては、何のためのデータなのかが最後までわからなくてね。結論を先に言ってしまって、それからデータを見せたほうが、ずっと伝わると思いますよ。"
+        },
+        {
+          "voice": "A",
+          "text": "なるほど。組み立て直してみます。"
+        },
+        {
+          "voice": "N",
+          "text": "先生は、学生の発表のどこを直したほうがいいと言っていますか。"
+        }
+      ],
+      "options": [
+        "声の大きさ",
+        "結論を述べる順番",
+        "グラフの数",
+        "話す速さ"
+      ],
+      "answer": 1,
+      "explain": "The teacher says to give the conclusion first. The voice and the speed were fine, and so was the number of graphs."
+    },
+    {
+      "id": "n1-h-06",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "先日は、お力添えいただいて本当に助かりました。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "いえ、お役に立てたのなら何よりです。",
+        "いえ、助けていただくほどのことではありません。",
+        "ええ、おかげで本当に助かりました。"
+      ],
+      "answer": 0,
+      "explain": "They're thanking you for your help, so you say you're glad you could be useful. The third reply is what the person you helped would say."
+    },
+    {
+      "id": "n1-h-07",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "あと一歩のところで、優勝を逃してしまいまして。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "一歩先を行っていらしたとは、さすがですね。",
+        "逃げられてしまっては、追いようがありませんね。",
+        "惜しかったですね。次はきっと大丈夫ですよ。"
+      ],
+      "answer": 2,
+      "explain": "あと一歩のところで〜逃す means they only just missed out on winning, so you cheer them up. The second reply mixes up 逃す (to miss a chance) and 逃げる (to run away), and the first praises them for being ahead."
+    },
+    {
+      "id": "n1-h-08",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "申し訳ないのですが、今回のお話はお引き受けいたしかねます。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "お引き受けいただけるとのこと、安心いたしました。",
+        "そうですか。では、またの機会にお願いします。",
+        "いえ、こちらではお引き受けしておりません。"
+      ],
+      "answer": 1,
+      "explain": "お引き受けいたしかねます is a polite no, because かねる means \"can't\". So you accept it and leave it for another time. The first reply hears it as a yes, and the third answers as if they'd asked you."
+    }
+  ]
+}

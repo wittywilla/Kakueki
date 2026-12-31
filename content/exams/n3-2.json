@@ -1,0 +1,1584 @@
+{
+  "level": "N3",
+  "questions": [
+    {
+      "id": "n3b-l-01",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "父は小さな会社を<u>経営</u>している。",
+      "options": [
+        "けえい",
+        "きょうえい",
+        "けいえい",
+        "けいよう"
+      ],
+      "answer": 2,
+      "explain": "経営 is けいえい, running a business. 経 is けい, as in 経験 (けいけん), and 営 is えい."
+    },
+    {
+      "id": "n3b-l-02",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "この写真は、月の<u>表面</u>を写したものだ。",
+      "options": [
+        "ひょうめん",
+        "おもてめん",
+        "ひょうづら",
+        "ひょうも"
+      ],
+      "answer": 0,
+      "explain": "表面 is ひょうめん, a surface. On its own, 表 is おもて, but here both kanji use their Chinese-style readings."
+    },
+    {
+      "id": "n3b-l-03",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "友人を旅行に誘ったが、<u>断られた</u>。",
+      "options": [
+        "うらぎられた",
+        "しかられた",
+        "たすけられた",
+        "ことわられた"
+      ],
+      "answer": 3,
+      "explain": "断る is ことわる, to turn something down. うらぎられた means they were betrayed, and it's written 裏切られた."
+    },
+    {
+      "id": "n3b-l-04",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "事故を<u>防ぐ</u>ために、新しい信号がつけられた。",
+      "options": [
+        "ふさぐ",
+        "ふせぐ",
+        "さわぐ",
+        "いそぐ"
+      ],
+      "answer": 1,
+      "explain": "防ぐ is ふせぐ, to prevent. ふさぐ sounds similar, but it means to block something up, and it's a different verb, 塞ぐ."
+    },
+    {
+      "id": "n3b-l-05",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "お菓子を五人で<u>平等</u>に分けた。",
+      "options": [
+        "へいとう",
+        "へいどう",
+        "びょうとう",
+        "びょうどう"
+      ],
+      "answer": 3,
+      "explain": "平等 is びょうどう, equal. 平 is へい in words like 平和 (へいわ), but here it's びょう, and 等 turns into どう."
+    },
+    {
+      "id": "n3b-l-06",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "走ったので、<u>汗</u>が出てきた。",
+      "options": [
+        "なみだ",
+        "あせ",
+        "いき",
+        "ねつ"
+      ],
+      "answer": 1,
+      "explain": "汗 is あせ, sweat. なみだ, tears, has the same water radical, but it's written 涙."
+    },
+    {
+      "id": "n3b-l-07",
+      "section": "language",
+      "type": "orthography",
+      "stem": "困ったことがあれば、いつでも<u>そうだん</u>してください。",
+      "options": [
+        "相談",
+        "想談",
+        "相段",
+        "想段"
+      ],
+      "answer": 0,
+      "explain": "そうだん, talking something over, is 相談. 想 has a heart at the bottom and means \"thought\", as in 想像. 段 is a step."
+    },
+    {
+      "id": "n3b-l-08",
+      "section": "language",
+      "type": "orthography",
+      "stem": "この二つの事件には、何か<u>かんけい</u>があるようだ。",
+      "options": [
+        "間係",
+        "関経",
+        "関係",
+        "間経"
+      ],
+      "answer": 2,
+      "explain": "かんけい, a connection, is 関係. 間 is かん too, and it's got a gate as well, but it means the space or time between things."
+    },
+    {
+      "id": "n3b-l-09",
+      "section": "language",
+      "type": "orthography",
+      "stem": "彼は<u>まずしい</u>家に生まれた。",
+      "options": [
+        "貨しい",
+        "貸しい",
+        "賃しい",
+        "貧しい"
+      ],
+      "answer": 3,
+      "explain": "まずしい, poor, is 貧しい: 分 (divide) on top of 貝 (money). 貸 is for かす, to lend."
+    },
+    {
+      "id": "n3b-l-10",
+      "section": "language",
+      "type": "orthography",
+      "stem": "病院で目の<u>けんさ</u>を受けた。",
+      "options": [
+        "険査",
+        "検査",
+        "験査",
+        "検差"
+      ],
+      "answer": 1,
+      "explain": "けんさ, a check-up or test, is 検査, with the tree radical. 険 comes from 危険, danger, and 験 comes from 試験, an exam."
+    },
+    {
+      "id": "n3b-l-11",
+      "section": "language",
+      "type": "orthography",
+      "stem": "空港まで、友達を<u>むかえ</u>に行った。",
+      "options": [
+        "通え",
+        "逆え",
+        "迎え",
+        "途え"
+      ],
+      "answer": 2,
+      "explain": "むかえる, to go and meet someone, is 迎える. 通 has the same road radical, but it's for かよう or とおる."
+    },
+    {
+      "id": "n3b-l-12",
+      "section": "language",
+      "type": "context",
+      "stem": "暗い道で石に（　）、転んでしまった。",
+      "options": [
+        "つまずいて",
+        "ながめて",
+        "つかんで",
+        "たたいて"
+      ],
+      "answer": 0,
+      "explain": "石に つまずく means to trip over a stone. つかむ and たたく take を, and grabbing or hitting a stone wouldn't make you fall over."
+    },
+    {
+      "id": "n3b-l-13",
+      "section": "language",
+      "type": "context",
+      "stem": "明日の発表のことを考えると、胸が（　）する。",
+      "options": [
+        "ぴったり",
+        "ぐっすり",
+        "にっこり",
+        "どきどき"
+      ],
+      "answer": 3,
+      "explain": "When you're nervous, your heart goes どきどき. ぐっすり is about sleeping soundly and にっこり is a smile, so you can't use either of them with 胸が."
+    },
+    {
+      "id": "n3b-l-14",
+      "section": "language",
+      "type": "context",
+      "stem": "奨学金の申し込みの（　）は、今月の二十日です。",
+      "options": [
+        "行き先",
+        "しめきり",
+        "合図",
+        "見出し"
+      ],
+      "answer": 1,
+      "explain": "The last day you can apply is the しめきり, the deadline. A 合図 is a signal, not a date."
+    },
+    {
+      "id": "n3b-l-15",
+      "section": "language",
+      "type": "context",
+      "stem": "動かなくなった時計を、店で（　）してもらった。",
+      "options": [
+        "治療",
+        "翻訳",
+        "修理",
+        "解決"
+      ],
+      "answer": 2,
+      "explain": "When something's broken, you get it repaired: 修理. 治療 means putting something right too, but only an illness or an injury."
+    },
+    {
+      "id": "n3b-l-16",
+      "section": "language",
+      "type": "context",
+      "stem": "この道は車が多いので、渡るときは十分に（　）してください。",
+      "options": [
+        "注意",
+        "感動",
+        "反省",
+        "命令"
+      ],
+      "answer": 0,
+      "explain": "十分に 注意する means to be really careful. 反省する is when you look back and think about what you did wrong."
+    },
+    {
+      "id": "n3b-l-17",
+      "section": "language",
+      "type": "context",
+      "stem": "スープの味が（　）ので、塩を少し足した。",
+      "options": [
+        "浅かった",
+        "細かった",
+        "ゆるかった",
+        "薄かった"
+      ],
+      "answer": 3,
+      "explain": "If the soup doesn't taste of much, 味が 薄い. 浅い is for shallow water or a light sleep, not for how soup tastes."
+    },
+    {
+      "id": "n3b-l-18",
+      "section": "language",
+      "type": "context",
+      "stem": "外国の友人に、日本のお菓子を箱に（　）送った。",
+      "options": [
+        "まぜて",
+        "つめて",
+        "むいて",
+        "ふいて"
+      ],
+      "answer": 1,
+      "explain": "箱に つめる means to pack things into a box. まぜる, to mix, can take に as well, but you don't mix sweets into a box."
+    },
+    {
+      "id": "n3b-l-19",
+      "section": "language",
+      "type": "context",
+      "stem": "急に都合が悪くなって、ホテルの予約を（　）した。",
+      "options": [
+        "チャレンジ",
+        "アドバイス",
+        "キャンセル",
+        "サービス"
+      ],
+      "answer": 2,
+      "explain": "When you call off a booking, it's キャンセルする. The reason is 都合が悪くなって: something came up."
+    },
+    {
+      "id": "n3b-l-20",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "長い会議が<u>ようやく</u>終わった。",
+      "options": [
+        "すぐに",
+        "やっと",
+        "たぶん",
+        "突然"
+      ],
+      "answer": 1,
+      "explain": "ようやく means \"at last\", after a long wait, just like やっと. 突然 means suddenly, and you wouldn't say that about something you'd been waiting for."
+    },
+    {
+      "id": "n3b-l-21",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "昨日見た映画は<u>まあまあだった</u>。",
+      "options": [
+        "とてもすばらしかった",
+        "全然おもしろくなかった",
+        "思ったより長かった",
+        "それほど悪くなかった"
+      ],
+      "answer": 3,
+      "explain": "まあまあ means so-so, or not bad, so it's それほど悪くなかった. You aren't raving about it, but you aren't complaining either."
+    },
+    {
+      "id": "n3b-l-22",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "書類の間違いを<u>訂正した</u>。",
+      "options": [
+        "直した",
+        "見つけた",
+        "数えた",
+        "隠した"
+      ],
+      "answer": 0,
+      "explain": "訂正する means to correct a mistake, so 直した. You have to find it (見つけた) before you can correct it, but that isn't the same thing."
+    },
+    {
+      "id": "n3b-l-23",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "引っ越しが終わって、みんな<u>くたびれて</u>いた。",
+      "options": [
+        "喜んで",
+        "困って",
+        "疲れて",
+        "急いで"
+      ],
+      "answer": 2,
+      "explain": "くたびれる means to get tired. You might well be 喜んで when the move's finally over, but that isn't what the word means."
+    },
+    {
+      "id": "n3b-l-24",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>経由</u>",
+      "options": [
+        "事故の経由を、警察の人にくわしく話した。",
+        "この飛行機は、シンガポール経由でロンドンへ行く。",
+        "電車が遅れた経由は、昨夜の大雪だそうだ。",
+        "毎日の経由のおかげで、日本語が上手になった。"
+      ],
+      "answer": 1,
+      "explain": "経由 means you go by way of somewhere. The late train needs 理由, the reason. The accident needs 様子 or 経過, and the last one needs 練習 or 経験."
+    },
+    {
+      "id": "n3b-l-25",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>預ける</u>",
+      "options": [
+        "図書館で本を三冊預けて、家でゆっくり読んだ。",
+        "授業のあとで、先生に難しい質問を預けた。",
+        "友達の結婚のお祝いに、きれいな皿を預けて喜ばれた。",
+        "旅行に行く間、犬を近所の友人に預けた。"
+      ],
+      "answer": 3,
+      "explain": "預ける means you leave something with someone for a while. You borrow a library book (借りる), you ask a question (する), and you give a wedding present (贈る)."
+    },
+    {
+      "id": "n3b-l-26",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>ぬるい</u>",
+      "options": [
+        "おふろのお湯がぬるくなったので、熱いお湯を足した。",
+        "外は寒いから、ぬるいセーターを着ていこう。",
+        "彼の声はぬるくて、後ろの席まで聞こえない。",
+        "このかばんはぬるいので、子どもでも持てる。"
+      ],
+      "answer": 0,
+      "explain": "ぬるい is for liquids that have gone lukewarm when you wanted them hot or cold. A jumper is あたたかい, a voice is 小さい, and a bag is 軽い."
+    },
+    {
+      "id": "n3b-l-27",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>発生</u>",
+      "options": [
+        "姉の家に、三月に元気な女の子が発生した。",
+        "来月、この会社から新しいカメラが発生する。",
+        "昨夜、駅の近くで火事が発生した。",
+        "駅前に大きなデパートが発生して、便利になった。"
+      ],
+      "answer": 2,
+      "explain": "発生する is for things like accidents, fires and problems. A baby's born (生まれる), a new camera goes on sale (発売される), and a shop opens (開店する)."
+    },
+    {
+      "id": "n3b-l-28",
+      "section": "language",
+      "type": "grammar",
+      "stem": "彼女は日本に来て一年（　）、日本語がとても上手だ。",
+      "options": [
+        "として",
+        "について",
+        "によって",
+        "にしては"
+      ],
+      "answer": 3,
+      "explain": "〜にしては means \"considering…\": a year's not long, and her Japanese is really good. として means \"as\", in the role of something."
+    },
+    {
+      "id": "n3b-l-29",
+      "section": "language",
+      "type": "grammar",
+      "stem": "雨が降り出さない（　）、洗濯物を中に入れよう。",
+      "options": [
+        "ところに",
+        "うちに",
+        "ばかりに",
+        "ほどに"
+      ],
+      "answer": 1,
+      "explain": "〜ない うちに means \"before it happens\". ばかりに means \"just because\", and what follows is something bad that happened, not a plan."
+    },
+    {
+      "id": "n3b-l-30",
+      "section": "language",
+      "type": "grammar",
+      "stem": "この歌を聞く（　）、子どものころを思い出す。",
+      "options": [
+        "たびに",
+        "ために",
+        "ように",
+        "かわりに"
+      ],
+      "answer": 0,
+      "explain": "〜たびに means \"every time\". ために would mean you listen to the song in order to remember. But here, the memories just come back."
+    },
+    {
+      "id": "n3b-l-31",
+      "section": "language",
+      "type": "grammar",
+      "stem": "ホームに着いた（　）、電車が出てしまった。",
+      "options": [
+        "かわりに",
+        "まま",
+        "とたんに",
+        "うえに"
+      ],
+      "answer": 2,
+      "explain": "〜た とたんに means \"the very moment that…\". うえに means \"on top of that\", so it adds a second fact that's like the first. It isn't for two events one right after the other."
+    },
+    {
+      "id": "n3b-l-32",
+      "section": "language",
+      "type": "grammar",
+      "stem": "野菜が高くなったのは、夏に雨が降らなかった（　）だ。",
+      "options": [
+        "せい",
+        "はず",
+        "つもり",
+        "ところ"
+      ],
+      "answer": 0,
+      "explain": "〜た せいだ says what's to blame for something bad. はず is about what you expect, so it can't finish off \"the reason is…\"."
+    },
+    {
+      "id": "n3b-l-33",
+      "section": "language",
+      "type": "grammar",
+      "stem": "家族と離れて暮らす私（　）、母からの手紙は何よりの楽しみだ。",
+      "options": [
+        "に対して",
+        "によれば",
+        "にくらべて",
+        "にとって"
+      ],
+      "answer": 3,
+      "explain": "〜にとって means \"for\" someone, the way they see it. に対して means \"towards\" or \"in contrast to\", so it can't tell you how someone feels about a thing."
+    },
+    {
+      "id": "n3b-l-34",
+      "section": "language",
+      "type": "grammar",
+      "stem": "電車に間に合わなかった。もっと早く家を出れば（　）。",
+      "options": [
+        "いけない",
+        "いい",
+        "よかった",
+        "ならない"
+      ],
+      "answer": 2,
+      "explain": "〜ば よかった means you wish you'd done it. 出れば いい is advice about what to do from now on, but the train's already gone."
+    },
+    {
+      "id": "n3b-l-35",
+      "section": "language",
+      "type": "grammar",
+      "stem": "社長が来る（　）、この会議は始められない。",
+      "options": [
+        "までに",
+        "まで",
+        "ころ",
+        "さえ"
+      ],
+      "answer": 1,
+      "explain": "まで tells you how long something goes on: we can't start until the president gets here. までに is a deadline for doing something once, so it doesn't go with \"can't start\"."
+    },
+    {
+      "id": "n3b-l-36",
+      "section": "language",
+      "type": "grammar",
+      "stem": "先週、私は先生の絵を美術館で（　）。",
+      "options": [
+        "ご覧になりました",
+        "お目にかかりました",
+        "拝見しました",
+        "いらっしゃいました"
+      ],
+      "answer": 2,
+      "explain": "拝見する is humble, so use it when you're the one looking. ご覧になる is respectful, so it's for what someone else sees. お目にかかる means to meet a person."
+    },
+    {
+      "id": "n3b-l-37",
+      "section": "language",
+      "type": "grammar",
+      "stem": "あの店が今日休みの（　）がない。昨日、電話で確かめたのだから。",
+      "options": [
+        "はず",
+        "こと",
+        "もの",
+        "つもり"
+      ],
+      "answer": 0,
+      "explain": "〜の はずがない means \"it can't be\". You know that because of something, and here it's the phone call. こと がない means \"it never happens\", and it follows a verb, not 休みの."
+    },
+    {
+      "id": "n3b-l-38",
+      "section": "language",
+      "type": "composition",
+      "stem": "この仕事は ＿＿ ＿＿ ★ ＿＿ ない。",
+      "options": [
+        "では",
+        "簡単",
+        "ほど",
+        "思った"
+      ],
+      "answer": 1,
+      "explain": "この仕事は 思った ほど 簡単 では ない。 \"This job isn't as easy as I thought.\" ほど follows 思った, and 簡単 comes right before では ない. So 簡単 is on the star."
+    },
+    {
+      "id": "n3b-l-39",
+      "section": "language",
+      "type": "composition",
+      "stem": "健康の ＿＿ ＿＿ ★ ＿＿ している。",
+      "options": [
+        "使う",
+        "ように",
+        "ために",
+        "階段を"
+      ],
+      "answer": 0,
+      "explain": "健康の ために 階段を 使う ように している。 \"I try to take the stairs, to stay healthy.\" ように している follows the dictionary form 使う, so 使う is on the star."
+    },
+    {
+      "id": "n3b-l-40",
+      "section": "language",
+      "type": "composition",
+      "stem": "この映画は ＿＿ ＿＿ ★ ＿＿ ない。",
+      "options": [
+        "ことが",
+        "何度",
+        "見ても",
+        "飽きる"
+      ],
+      "answer": 3,
+      "explain": "この映画は 何度 見ても 飽きる ことが ない。 \"I never get tired of this film, however many times I watch it.\" ことが ない follows 飽きる, so 飽きる is on the star."
+    },
+    {
+      "id": "n3b-l-41",
+      "section": "language",
+      "type": "composition",
+      "stem": "弟に、 ＿＿ ＿＿ ★ ＿＿ しまった。",
+      "options": [
+        "大切に",
+        "割られて",
+        "カップを",
+        "していた"
+      ],
+      "answer": 2,
+      "explain": "弟に、 大切に していた カップを 割られて しまった。 \"My little brother went and broke my favourite cup.\" 大切に していた tells you which カップ, and カップ is what got 割られて. So カップを is on the star."
+    },
+    {
+      "id": "n3b-l-42",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（１）に入れるのに最もよいものを選びなさい。",
+      "passage": "日本では、雨が少し降っただけでも傘を差す人が多い。私の国では、小雨ならそのまま歩くのが普通なので、初めは（１）。\n\nところが、ある日、傘を持たずに歩いていると、知らない人が「どうぞ」と言って、自分の傘に（２）。その人は、駅に着くと名前も言わずに行ってしまった。\n\nその日から、私もかばんに傘を入れておくようになった。ぬれるのがいやだから（３）。今度は、私がだれかを助けたいと思ったからだ。\n\nまだ、そのチャンスは来ていない。（４）、かばんの中の小さな傘を見るたびに、あの日のことを思い出して、温かい気持ちになる。",
+      "options": [
+        "当然だと思った",
+        "安心した",
+        "うれしくなった",
+        "不思議に思った"
+      ],
+      "answer": 3,
+      "explain": "Back home, people just walk in light rain, so all those umbrellas seemed odd to the writer: 不思議に思った. 当然だと思った would only fit if people did the same back home."
+    },
+    {
+      "id": "n3b-l-43",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（２）に入れるのに最もよいものを選びなさい。",
+      "passage": "日本では、雨が少し降っただけでも傘を差す人が多い。私の国では、小雨ならそのまま歩くのが普通なので、初めは（１）。\n\nところが、ある日、傘を持たずに歩いていると、知らない人が「どうぞ」と言って、自分の傘に（２）。その人は、駅に着くと名前も言わずに行ってしまった。\n\nその日から、私もかばんに傘を入れておくようになった。ぬれるのがいやだから（３）。今度は、私がだれかを助けたいと思ったからだ。\n\nまだ、そのチャンスは来ていない。（４）、かばんの中の小さな傘を見るたびに、あの日のことを思い出して、温かい気持ちになる。",
+      "options": [
+        "入れてあげた",
+        "入れてくれた",
+        "入れてもらった",
+        "入れさせた"
+      ],
+      "answer": 1,
+      "explain": "A stranger did the writer a kindness, so it's 入れてくれた. For 入れてもらった, the subject would have to be the writer, not the stranger."
+    },
+    {
+      "id": "n3b-l-44",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（３）に入れるのに最もよいものを選びなさい。",
+      "passage": "日本では、雨が少し降っただけでも傘を差す人が多い。私の国では、小雨ならそのまま歩くのが普通なので、初めは（１）。\n\nところが、ある日、傘を持たずに歩いていると、知らない人が「どうぞ」と言って、自分の傘に（２）。その人は、駅に着くと名前も言わずに行ってしまった。\n\nその日から、私もかばんに傘を入れておくようになった。ぬれるのがいやだから（３）。今度は、私がだれかを助けたいと思ったからだ。\n\nまだ、そのチャンスは来ていない。（４）、かばんの中の小さな傘を見るたびに、あの日のことを思い出して、温かい気持ちになる。",
+      "options": [
+        "ではない",
+        "にちがいない",
+        "だそうだ",
+        "に決まっている"
+      ],
+      "answer": 0,
+      "explain": "The next sentence gives the real reason (今度は…思ったからだ). So this one says it's not the reason you'd expect: いやだから ではない. にちがいない would say the opposite, that it really is."
+    },
+    {
+      "id": "n3b-l-45",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（４）に入れるのに最もよいものを選びなさい。",
+      "passage": "日本では、雨が少し降っただけでも傘を差す人が多い。私の国では、小雨ならそのまま歩くのが普通なので、初めは（１）。\n\nところが、ある日、傘を持たずに歩いていると、知らない人が「どうぞ」と言って、自分の傘に（２）。その人は、駅に着くと名前も言わずに行ってしまった。\n\nその日から、私もかばんに傘を入れておくようになった。ぬれるのがいやだから（３）。今度は、私がだれかを助けたいと思ったからだ。\n\nまだ、そのチャンスは来ていない。（４）、かばんの中の小さな傘を見るたびに、あの日のことを思い出して、温かい気持ちになる。",
+      "options": [
+        "だから",
+        "すると",
+        "それでも",
+        "たとえば"
+      ],
+      "answer": 2,
+      "explain": "They haven't had a chance yet, but the umbrella still gives them a warm feeling. So it's それでも, \"even so\". With だから, they'd be feeling warm inside because they hadn't had a chance."
+    },
+    {
+      "id": "n3b-r-01",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "工事が終わったあと、水を使う人はまず何をしなければならないか。",
+      "passage": "みどりマンションにお住まいの皆様\n\n水道工事のお知らせ\n\n九月十日（火）の午前九時から正午まで、水道の工事を行います。この間は、水が出ません。必要な方は、前の日までに水をためておいてください。電気とガスは、いつもどおり使えます。\n工事が終わってすぐは、水が茶色くなることがあります。しばらく水を出して、きれいになってからお使いください。\n\n管理人　（電話　内線一番）",
+      "options": [
+        "水をしばらく出したままにする。",
+        "管理人に電話をする。",
+        "ふろに水をためておく。",
+        "ガスを止める。"
+      ],
+      "answer": 0,
+      "explain": "The notice says to run the water for a while before you use it, because it might come out brown at first. You store water before the work starts, not after it's finished."
+    },
+    {
+      "id": "n3b-r-02",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "この文章を書いた人が言いたいことは何か。",
+      "passage": "「どうして空は青いの？」と子どもに聞かれて、困ったことがある。以前は、親が「わからない」と言うのは恥ずかしいと思い、適当に答えたり、「あとでね」と言ったりしていた。しかし最近は、「わからないから、一緒に調べよう」と言うことにしている。二人で本を開くと、子どもは前よりたくさん質問するようになった。知らないことがあるのは、悪いことではないと思う。",
+      "options": [
+        "親は、子どもより多くのことを知っていなければならない。",
+        "子どもの質問には、できるだけ早く答えるべきだ。",
+        "答えがわからないとき、子どもと一緒に調べるのは良いことだ。",
+        "わからないことは、子どもが一人で調べたほうがいい。"
+      ],
+      "answer": 2,
+      "explain": "These days the writer says \"I don't know\" and looks it up with the child, and now the child asks even more questions. They don't tell the child to look things up alone, because doing it together is the whole point."
+    },
+    {
+      "id": "n3b-r-03",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "このメールを読んだ人が、金曜日までにしなければならないことは何か。",
+      "passage": "三年二組の皆さん\n\nお元気ですか。前にお知らせしたクラス会ですが、三月二十日の午後六時からに決まりました。\n今週の金曜日までに、来られるかどうかを、このメールに返信して教えてください。人数が決まったら、私が店を予約します。\n会費は四千円ぐらいの予定です。当日、店で集めます。高校時代の写真を持っている人は、ぜひ当日持ってきてください。\n\n西田",
+      "options": [
+        "お金を払う。",
+        "店を予約する。",
+        "思い出の写真を送る。",
+        "出席するかどうかを知らせる。"
+      ],
+      "answer": 3,
+      "explain": "The email asks you to say by Friday if you're coming, because the restaurant needs to know how many. You pay on the day. The photos are only if you have some, and you bring those on the day too."
+    },
+    {
+      "id": "n3b-r-04",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "「私」が会社に遅刻しそうになったのは、なぜか。",
+      "passage": "就職したとき、祖父から古い腕時計をもらった。毎日ねじを巻かないと止まってしまう、手のかかる時計だ。最初の一週間は、ねじを巻くのを何度も忘れて、会社に遅刻しそうになった。\n\n電池で動く時計のほうが正確だし、今は携帯電話を見れば時間がわかる。祖父はなぜこんなに不便な物を大切にしていたのだろうと、私は不思議に思った。\n\nしかし、毎朝ねじを巻いているうちに、その一分が好きになってきた。今日は何をするか、だれに会うか。時計を手に持って考えていると、気持ちが落ち着くのだ。それまでの私は、起きるとすぐに携帯電話を見て、何も考えないまま急いで家を出ていた。\n\n先日、祖父にその話をすると、「ねじを巻くのは、時計のためだけじゃないんだよ」と笑った。今は、その意味がよくわかる。",
+      "options": [
+        "ねじを巻くのに時間がかかったから",
+        "ねじを巻くのを忘れて、時計が止まったから",
+        "時計の電池がなくなってしまったから",
+        "携帯電話を見ていて、時間を忘れたから"
+      ],
+      "answer": 1,
+      "explain": "The watch stops if you don't wind it every day, and the writer kept forgetting in the first week. It hasn't got a battery. Battery watches only come up as a comparison."
+    },
+    {
+      "id": "n3b-r-05",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "「その一分」とは、どのような時間か。",
+      "passage": "就職したとき、祖父から古い腕時計をもらった。毎日ねじを巻かないと止まってしまう、手のかかる時計だ。最初の一週間は、ねじを巻くのを何度も忘れて、会社に遅刻しそうになった。\n\n電池で動く時計のほうが正確だし、今は携帯電話を見れば時間がわかる。祖父はなぜこんなに不便な物を大切にしていたのだろうと、私は不思議に思った。\n\nしかし、毎朝ねじを巻いているうちに、その一分が好きになってきた。今日は何をするか、だれに会うか。時計を手に持って考えていると、気持ちが落ち着くのだ。それまでの私は、起きるとすぐに携帯電話を見て、何も考えないまま急いで家を出ていた。\n\n先日、祖父にその話をすると、「ねじを巻くのは、時計のためだけじゃないんだよ」と笑った。今は、その意味がよくわかる。",
+      "options": [
+        "その日のことを考えながら、落ち着いて過ごす時間",
+        "携帯電話で、その日の予定を確かめる時間",
+        "遅刻しないように、急いで準備をする時間",
+        "祖父と、その日にすることを話す時間"
+      ],
+      "answer": 0,
+      "explain": "While they wind the watch, the writer thinks about the day ahead and feels calm. Checking the phone and rushing out was what mornings used to be like."
+    },
+    {
+      "id": "n3b-r-06",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "祖父の言葉は、どのような意味だと考えられるか。",
+      "passage": "就職したとき、祖父から古い腕時計をもらった。毎日ねじを巻かないと止まってしまう、手のかかる時計だ。最初の一週間は、ねじを巻くのを何度も忘れて、会社に遅刻しそうになった。\n\n電池で動く時計のほうが正確だし、今は携帯電話を見れば時間がわかる。祖父はなぜこんなに不便な物を大切にしていたのだろうと、私は不思議に思った。\n\nしかし、毎朝ねじを巻いているうちに、その一分が好きになってきた。今日は何をするか、だれに会うか。時計を手に持って考えていると、気持ちが落ち着くのだ。それまでの私は、起きるとすぐに携帯電話を見て、何も考えないまま急いで家を出ていた。\n\n先日、祖父にその話をすると、「ねじを巻くのは、時計のためだけじゃないんだよ」と笑った。今は、その意味がよくわかる。",
+      "options": [
+        "ねじを巻かなくても、時計は動く。",
+        "ねじを巻くより、電池の時計を買ったほうがいい。",
+        "ねじを巻くことは、使う人の心にとっても良いことだ。",
+        "ねじを巻くことは、時計を長く使うために必要だ。"
+      ],
+      "answer": 2,
+      "explain": "He says it's \"not only for the watch\". So winding it is good for you too, just as the writer found. Making the watch last is the \"for the watch\" part, and he says there's more to it than that."
+    },
+    {
+      "id": "n3b-r-07",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "始める前に反対した店員がいたのは、なぜか。",
+      "passage": "近所のスーパーに、「ゆっくりレジ」というレジができた。急いで払わなくてもいい、という意味だ。お金を出すのに時間がかかるお年寄りや、小さな子どもを連れた人がよく並んでいる。\n\n店長によると、始める前は、店員の中にも反対する人がいたそうだ。レジの一つを「ゆっくり」にすれば、ほかのレジの列が長くなると心配したのだ。\n\nところが、始めてみると、ほかのレジの列は前より短くなった。時間がかかる客が「ゆっくりレジ」に移ったので、ほかのレジが早く進むようになったからだ。急いでいる客にも喜ばれているという。\n\n店長は、もう一つうれしい変化があったと言う。「ゆっくりレジ」では、客と店員が短い会話をするようになったのだ。毎日その会話を楽しみに来る人もいるらしい。\n\n速いことは、確かに便利だ。しかし、客が店に求めているのは速さだけではないのだと、この小さなレジが教えてくれた。",
+      "options": [
+        "店員の仕事が増えると思ったから",
+        "客と話すのが苦手だったから",
+        "お年寄りが使わないと思ったから",
+        "ほかのレジが込むと思ったから"
+      ],
+      "answer": 3,
+      "explain": "They were worried that the queues at the other tills would get longer. The text only mentions chatting with customers later, as a nice change that came out of it."
+    },
+    {
+      "id": "n3b-r-08",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "ほかのレジの列が短くなったのは、なぜか。",
+      "passage": "近所のスーパーに、「ゆっくりレジ」というレジができた。急いで払わなくてもいい、という意味だ。お金を出すのに時間がかかるお年寄りや、小さな子どもを連れた人がよく並んでいる。\n\n店長によると、始める前は、店員の中にも反対する人がいたそうだ。レジの一つを「ゆっくり」にすれば、ほかのレジの列が長くなると心配したのだ。\n\nところが、始めてみると、ほかのレジの列は前より短くなった。時間がかかる客が「ゆっくりレジ」に移ったので、ほかのレジが早く進むようになったからだ。急いでいる客にも喜ばれているという。\n\n店長は、もう一つうれしい変化があったと言う。「ゆっくりレジ」では、客と店員が短い会話をするようになったのだ。毎日その会話を楽しみに来る人もいるらしい。\n\n速いことは、確かに便利だ。しかし、客が店に求めているのは速さだけではないのだと、この小さなレジが教えてくれた。",
+      "options": [
+        "店に来る客の数が減ったから",
+        "レジの数を増やしたから",
+        "払うのに時間がかかる客が、別のレジに移ったから",
+        "店員が前より急いで仕事をするようになったから"
+      ],
+      "answer": 2,
+      "explain": "The slower customers moved to the slow till, so the others sped up. There weren't fewer customers. The shop didn't add a till to speed things up either. It just changed one it already had."
+    },
+    {
+      "id": "n3b-r-09",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "この文章を書いた人の考えに合うものはどれか。",
+      "passage": "近所のスーパーに、「ゆっくりレジ」というレジができた。急いで払わなくてもいい、という意味だ。お金を出すのに時間がかかるお年寄りや、小さな子どもを連れた人がよく並んでいる。\n\n店長によると、始める前は、店員の中にも反対する人がいたそうだ。レジの一つを「ゆっくり」にすれば、ほかのレジの列が長くなると心配したのだ。\n\nところが、始めてみると、ほかのレジの列は前より短くなった。時間がかかる客が「ゆっくりレジ」に移ったので、ほかのレジが早く進むようになったからだ。急いでいる客にも喜ばれているという。\n\n店長は、もう一つうれしい変化があったと言う。「ゆっくりレジ」では、客と店員が短い会話をするようになったのだ。毎日その会話を楽しみに来る人もいるらしい。\n\n速いことは、確かに便利だ。しかし、客が店に求めているのは速さだけではないのだと、この小さなレジが教えてくれた。",
+      "options": [
+        "速さ以外にも、客が店に求めているものがある。",
+        "店は、もっと速く払えるように工夫するべきだ。",
+        "どの店も、すべてのレジを「ゆっくり」にするべきだ。",
+        "店員は、仕事中に客と話さないほうがいい。"
+      ],
+      "answer": 0,
+      "explain": "The last paragraph says customers want more from a shop than speed. The writer agrees that speed is useful, so making every till slow goes too far."
+    },
+    {
+      "id": "n3b-r-10",
+      "section": "reading",
+      "type": "long-passage",
+      "stem": "「私」が東京で町の言葉を使わなくなったのは、なぜか。",
+      "passage": "私は、海の近くの小さな町で育った。そこの言葉は、東京の言葉とはかなり違う。\n\n十八歳のとき、大学に入るために東京に出てきた。入学してすぐの授業で、私が意見を言うと、何人かの学生が笑った。意見がおかしかったのかと思ったが、そうではなかった。私の話し方が珍しかったのだ。悪い気持ちで笑ったのではないと、今ならわかる。しかし、そのときの私は恥ずかしくてたまらず、それからは町の言葉を使わないように気をつけて話した。話す前に頭の中で言葉を直すので、いつも返事が遅れた。そのうち、自分から話すことも少なくなった。\n\n二年生の冬、学生食堂にいるときに、母から電話がかかってきた。私はいつものように、町の言葉で十分ほど話した。電話を切ると、隣にいた友人が驚いた顔で言った。「今の話し方のほうが、ずっと楽しそうだね。初めて本当の君に会った気がするよ」\n\nその言葉を聞いて、私は、自分が隠していたのは言葉だけではなかったと気がついた。笑われないように気をつけるうちに、冗談を言ったり、怒ったりする自分まで隠してしまっていたのだ。\n\nそれから、私は少しずつ町の言葉を使うようになった。意味が通じなくて、聞き返されることもある。だが、そこから町の話が始まり、話が広がることも多い。\n\nもちろん、仕事では、だれにでもわかる言葉で話すことが必要だ。だが、いつでも正しく話そうとして黙ってしまうより、少し変わった言葉でも、自分の気持ちが伝わるほうがいい。今の私はそう思っている。",
+      "options": [
+        "町の言葉では、意見の意味が伝わらなかったから",
+        "話し方を笑われて、恥ずかしかったから",
+        "先生に、正しい言葉で話すように言われたから",
+        "町のことを早く忘れたいと思ったから"
+      ],
+      "answer": 1,
+      "explain": "Some students laughed at the way the writer talked, and the writer felt embarrassed. They weren't laughing at what the writer meant, and no teacher said anything."
+    },
+    {
+      "id": "n3b-r-11",
+      "section": "reading",
+      "type": "long-passage",
+      "stem": "友人の言葉を聞いて、「私」はどんなことに気がついたか。",
+      "passage": "私は、海の近くの小さな町で育った。そこの言葉は、東京の言葉とはかなり違う。\n\n十八歳のとき、大学に入るために東京に出てきた。入学してすぐの授業で、私が意見を言うと、何人かの学生が笑った。意見がおかしかったのかと思ったが、そうではなかった。私の話し方が珍しかったのだ。悪い気持ちで笑ったのではないと、今ならわかる。しかし、そのときの私は恥ずかしくてたまらず、それからは町の言葉を使わないように気をつけて話した。話す前に頭の中で言葉を直すので、いつも返事が遅れた。そのうち、自分から話すことも少なくなった。\n\n二年生の冬、学生食堂にいるときに、母から電話がかかってきた。私はいつものように、町の言葉で十分ほど話した。電話を切ると、隣にいた友人が驚いた顔で言った。「今の話し方のほうが、ずっと楽しそうだね。初めて本当の君に会った気がするよ」\n\nその言葉を聞いて、私は、自分が隠していたのは言葉だけではなかったと気がついた。笑われないように気をつけるうちに、冗談を言ったり、怒ったりする自分まで隠してしまっていたのだ。\n\nそれから、私は少しずつ町の言葉を使うようになった。意味が通じなくて、聞き返されることもある。だが、そこから町の話が始まり、話が広がることも多い。\n\nもちろん、仕事では、だれにでもわかる言葉で話すことが必要だ。だが、いつでも正しく話そうとして黙ってしまうより、少し変わった言葉でも、自分の気持ちが伝わるほうがいい。今の私はそう思っている。",
+      "options": [
+        "友人も、故郷の言葉を隠していたこと",
+        "母との電話が長すぎたこと",
+        "東京の言葉が、まだ上手ではないこと",
+        "言葉と一緒に、自分らしさも隠していたこと"
+      ],
+      "answer": 3,
+      "explain": "The writer realised they hadn't only hidden their dialect. They'd also hidden the side of themselves that jokes and gets angry. The friend doesn't say anything about their own home town."
+    },
+    {
+      "id": "n3b-r-12",
+      "section": "reading",
+      "type": "long-passage",
+      "stem": "「私」は、今、話し方についてどう考えているか。",
+      "passage": "私は、海の近くの小さな町で育った。そこの言葉は、東京の言葉とはかなり違う。\n\n十八歳のとき、大学に入るために東京に出てきた。入学してすぐの授業で、私が意見を言うと、何人かの学生が笑った。意見がおかしかったのかと思ったが、そうではなかった。私の話し方が珍しかったのだ。悪い気持ちで笑ったのではないと、今ならわかる。しかし、そのときの私は恥ずかしくてたまらず、それからは町の言葉を使わないように気をつけて話した。話す前に頭の中で言葉を直すので、いつも返事が遅れた。そのうち、自分から話すことも少なくなった。\n\n二年生の冬、学生食堂にいるときに、母から電話がかかってきた。私はいつものように、町の言葉で十分ほど話した。電話を切ると、隣にいた友人が驚いた顔で言った。「今の話し方のほうが、ずっと楽しそうだね。初めて本当の君に会った気がするよ」\n\nその言葉を聞いて、私は、自分が隠していたのは言葉だけではなかったと気がついた。笑われないように気をつけるうちに、冗談を言ったり、怒ったりする自分まで隠してしまっていたのだ。\n\nそれから、私は少しずつ町の言葉を使うようになった。意味が通じなくて、聞き返されることもある。だが、そこから町の話が始まり、話が広がることも多い。\n\nもちろん、仕事では、だれにでもわかる言葉で話すことが必要だ。だが、いつでも正しく話そうとして黙ってしまうより、少し変わった言葉でも、自分の気持ちが伝わるほうがいい。今の私はそう思っている。",
+      "options": [
+        "正しさを気にして黙るより、気持ちが伝わるほうがいい。",
+        "仕事でも、いつも町の言葉で話したほうがいい。",
+        "聞き返されないように、わかりやすい言葉だけを使うべきだ。",
+        "笑われるかもしれないので、親しい人とだけ話すほうがいい。"
+      ],
+      "answer": 0,
+      "explain": "The last paragraph says it's better to get your feelings across than to go quiet because you're trying to be correct. For work, though, the writer says you need words anyone can understand."
+    },
+    {
+      "id": "n3b-r-13",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "ナムさんは、日曜日に出かけたい。料金は七千円までで、長い時間歩くのはいやだ。どのコースがいいか。",
+      "passage": "あおぞら観光　秋の日帰りバス旅行\n\n【Aコース】　りんご狩りと温泉\n　　十月五日（土）　　八時出発～十八時到着　　七千円　　昼食つき\n【Bコース】　海の見える町と魚市場\n　　十月六日（日）　　七時出発～十七時到着　　六千円　　昼食なし（市場で自由に食べられます）\n【Cコース】　山のハイキング（約三時間歩きます）\n　　十月十二日（土）　七時出発～十九時到着　　五千円　　昼食なし（お弁当をお持ちください）\n【Dコース】　ガラス工場の見学と体験\n　　十月十三日（日）　九時出発～十六時到着　　八千円　　昼食つき\n\n・小学生は、どのコースも半額です。\n・申し込みは、出発の一週間前までにお願いします。\n\n〈キャンセル料〉\n・出発の七日前まで　　　　…… かかりません\n・六日前から二日前まで　　…… 料金の三十パーセント\n・前日　　　　　　　　　　…… 料金の五十パーセント\n・当日　　　　　　　　　　…… 料金の全額",
+      "options": [
+        "Aコース",
+        "Dコース",
+        "Bコース",
+        "Cコース"
+      ],
+      "answer": 2,
+      "explain": "Only B and D are on Sundays, and D costs 8,000 yen, so it has to be B. A is within budget, but it's on a Saturday."
+    },
+    {
+      "id": "n3b-r-14",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "ナムさんは、Aコースを一人で申し込んだが、出発の三日前に行けなくなった。キャンセル料はいくらか。",
+      "passage": "あおぞら観光　秋の日帰りバス旅行\n\n【Aコース】　りんご狩りと温泉\n　　十月五日（土）　　八時出発～十八時到着　　七千円　　昼食つき\n【Bコース】　海の見える町と魚市場\n　　十月六日（日）　　七時出発～十七時到着　　六千円　　昼食なし（市場で自由に食べられます）\n【Cコース】　山のハイキング（約三時間歩きます）\n　　十月十二日（土）　七時出発～十九時到着　　五千円　　昼食なし（お弁当をお持ちください）\n【Dコース】　ガラス工場の見学と体験\n　　十月十三日（日）　九時出発～十六時到着　　八千円　　昼食つき\n\n・小学生は、どのコースも半額です。\n・申し込みは、出発の一週間前までにお願いします。\n\n〈キャンセル料〉\n・出発の七日前まで　　　　…… かかりません\n・六日前から二日前まで　　…… 料金の三十パーセント\n・前日　　　　　　　　　　…… 料金の五十パーセント\n・当日　　　　　　　　　　…… 料金の全額",
+      "options": [
+        "かからない",
+        "二千百円",
+        "三千五百円",
+        "七千円"
+      ],
+      "answer": 1,
+      "explain": "Three days before is in the 30 percent period, and 30 percent of 7,000 yen is 2,100 yen. 三千五百円 is 50 percent, and that's only if you cancel the day before."
+    },
+    {
+      "id": "n3b-h-01",
+      "section": "listening",
+      "type": "task",
+      "stem": "学生は、このあとまず何をしますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "大学の事務所で、学生と係の人が話しています。学生は、このあとまず何をしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "すみません、来週、音楽クラブの集まりで二階の会議室を使いたいんですが。"
+        },
+        {
+          "voice": "B",
+          "text": "はい。先生の許可はもらいましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "いえ、まだです。直接会って話したほうがいいですか。"
+        },
+        {
+          "voice": "B",
+          "text": "今週は出張だそうですから、メールでお願いしてください。返事が来たら、それを見せてくれれば、かぎを貸します。"
+        },
+        {
+          "voice": "A",
+          "text": "わかりました。じゃあ、すぐ送ります。集まりのポスターは、廊下に貼ってもいいですか。"
+        },
+        {
+          "voice": "B",
+          "text": "ええ、でも、部屋が決まってからにしてくださいね。"
+        },
+        {
+          "voice": "N",
+          "text": "学生は、このあとまず何をしますか。"
+        }
+      ],
+      "options": [
+        "部屋のかぎを借りる",
+        "ポスターを作る",
+        "先生にメールを送る",
+        "友達に電話をかける"
+      ],
+      "answer": 2,
+      "explain": "They need the teacher's permission for the room first, so they send an email. They can't borrow the key until the teacher says yes."
+    },
+    {
+      "id": "n3b-h-02",
+      "section": "listening",
+      "type": "task",
+      "stem": "二人は、パーティーのために何を買いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "友達二人が話しています。二人は、パーティーのために何を買いますか。"
+        },
+        {
+          "voice": "A",
+          "text": "あしたのパーティー、あと何がいるかな。飲み物は足りる？"
+        },
+        {
+          "voice": "B",
+          "text": "お茶が一本しかないから、もう少し買っておこうよ。"
+        },
+        {
+          "voice": "A",
+          "text": "そうだね。ケーキは？"
+        },
+        {
+          "voice": "B",
+          "text": "それは森さんが焼いてきてくれるって。"
+        },
+        {
+          "voice": "A",
+          "text": "楽しみだね。じゃあ、花でも飾ろうか。"
+        },
+        {
+          "voice": "B",
+          "text": "庭に咲いているから、それを切って使えばいいよ。あ、紙の皿がもうないんだった。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、それも買おう。"
+        },
+        {
+          "voice": "N",
+          "text": "二人は、パーティーのために何を買いますか。"
+        }
+      ],
+      "options": [
+        "飲み物とケーキ",
+        "飲み物と皿",
+        "ケーキと花",
+        "皿と花"
+      ],
+      "answer": 1,
+      "explain": "There isn't enough to drink and they've run out of plates, so they buy both. A friend's baking the cake, and they'll use flowers from the garden."
+    },
+    {
+      "id": "n3b-h-03",
+      "section": "listening",
+      "type": "task",
+      "stem": "客は、いくら払いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "水族館の入り口で、客と係の人が話しています。客は、いくら払いますか。"
+        },
+        {
+          "voice": "A",
+          "text": "大人二人、お願いします。"
+        },
+        {
+          "voice": "B",
+          "text": "お一人、千円です。夕方五時からでしたら、一人九百円になりますが。"
+        },
+        {
+          "voice": "A",
+          "text": "今、三時ですよね。五時まで待つのはちょっと。"
+        },
+        {
+          "voice": "B",
+          "text": "学生の方でしたら、学生証があれば六百円です。"
+        },
+        {
+          "voice": "A",
+          "text": "残念ですが、二人とも学生じゃないんです。じゃあ、今、普通の料金で入ります。"
+        },
+        {
+          "voice": "B",
+          "text": "はい、ありがとうございます。"
+        },
+        {
+          "voice": "N",
+          "text": "客は、いくら払いますか。"
+        }
+      ],
+      "options": [
+        "千円",
+        "千二百円",
+        "千八百円",
+        "二千円"
+      ],
+      "answer": 3,
+      "explain": "Two adult tickets at 1,000 yen each come to 2,000 yen. The 900 yen evening price doesn't start until five, and this customer doesn't want to wait."
+    },
+    {
+      "id": "n3b-h-04",
+      "section": "listening",
+      "type": "task",
+      "stem": "社員は、会議室をどうしますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で、課長と社員が話しています。社員は、会議室をどうしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "課長、午後の会議の部屋は、これでいいでしょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "そうだね。あ、参加する人が増えて、二十人になったんだ。いすは今、いくつある？"
+        },
+        {
+          "voice": "A",
+          "text": "十四です。じゃあ、あと六つ持ってきます。"
+        },
+        {
+          "voice": "B",
+          "text": "頼むよ。机はこのままで大丈夫。"
+        },
+        {
+          "voice": "A",
+          "text": "マイクはいりますか。"
+        },
+        {
+          "voice": "B",
+          "text": "この広さなら、なくても聞こえるだろう。"
+        },
+        {
+          "voice": "A",
+          "text": "窓は開けておきましょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "外の工事の音がするから、閉めておいて。"
+        },
+        {
+          "voice": "N",
+          "text": "社員は、会議室をどうしますか。"
+        }
+      ],
+      "options": [
+        "いすを増やす",
+        "机を片づける",
+        "マイクを用意する",
+        "窓を開けておく"
+      ],
+      "answer": 0,
+      "explain": "More people are coming, so they need six more chairs. The desks can stay where they are, and the room's small enough to manage without a microphone."
+    },
+    {
+      "id": "n3b-h-05",
+      "section": "listening",
+      "type": "task",
+      "stem": "患者は、これからどうしますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "電話で、患者と歯医者の受付の人が話しています。患者は、これからどうしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "すみません、歯が痛いので、今日見ていただきたいんですが。三時ごろはどうでしょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "申し訳ありません。今日は予約がいっぱいなんです。"
+        },
+        {
+          "voice": "A",
+          "text": "五時でもだめですか。"
+        },
+        {
+          "voice": "B",
+          "text": "はい、夜までいっぱいでして。あしたでしたら、朝の九時半か、夕方の六時が空いています。"
+        },
+        {
+          "voice": "A",
+          "text": "夕方は仕事なので、朝にお願いします。"
+        },
+        {
+          "voice": "B",
+          "text": "はい。もし今夜ひどく痛むようでしたら、またお電話ください。"
+        },
+        {
+          "voice": "A",
+          "text": "わかりました。"
+        },
+        {
+          "voice": "N",
+          "text": "患者は、これからどうしますか。"
+        }
+      ],
+      "options": [
+        "今日の三時に病院に行く",
+        "今日の五時に病院に行く",
+        "あしたの朝、病院に行く",
+        "あしたの夕方、病院に行く"
+      ],
+      "answer": 2,
+      "explain": "There's nothing left today, and the patient's working tomorrow evening, so they take half past nine tomorrow morning. Three and five o'clock today are just times they ask about."
+    },
+    {
+      "id": "n3b-h-06",
+      "section": "listening",
+      "type": "point",
+      "stem": "今朝早く起きた人は、どうして早く起きましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。今朝早く起きた人は、どうして早く起きましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "眠そうだね。昨日、遅くまで仕事だったの？"
+        },
+        {
+          "voice": "B",
+          "text": "ううん、昨日は早く寝たんだ。でも、今朝四時に起きたから。"
+        },
+        {
+          "voice": "A",
+          "text": "四時？また走りに行ったの？"
+        },
+        {
+          "voice": "B",
+          "text": "いつもは走るけど、今日は時間がなくて。友達が朝の飛行機で国に帰るから、車で空港まで送ってきたんだ。"
+        },
+        {
+          "voice": "A",
+          "text": "そうだったんだ。それは大変だったね。"
+        },
+        {
+          "voice": "B",
+          "text": "でも、道がすいていて、静かで気持ちがよかったよ。"
+        },
+        {
+          "voice": "N",
+          "text": "今朝早く起きた人は、どうして早く起きましたか。"
+        }
+      ],
+      "options": [
+        "仕事が残っていたから",
+        "走りに行ったから",
+        "友達を送っていったから",
+        "外の音がうるさかったから"
+      ],
+      "answer": 2,
+      "explain": "They drove a friend to the airport for an early flight. They usually go running, but there wasn't time today."
+    },
+    {
+      "id": "n3b-h-07",
+      "section": "listening",
+      "type": "point",
+      "stem": "本を借りた人は、その本のどこがよかったと言っていますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "友達二人が話しています。本を借りた人は、その本のどこがよかったと言っていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "貸してくれた本、読んだよ。すごく厚くて、最初は読めるかどうか心配だったけど。"
+        },
+        {
+          "voice": "B",
+          "text": "あ、もう読んだんだ。どうだった？最後は、だいたい予想どおりだったでしょう？"
+        },
+        {
+          "voice": "A",
+          "text": "うん、終わり方は普通だったね。でも、主人公がね、心配性で、何でも三回確かめるでしょう。まるで自分のことを読んでいるみたいで、そこがよかった。"
+        },
+        {
+          "voice": "B",
+          "text": "ああ、確かに似ているね。途中の絵は？"
+        },
+        {
+          "voice": "A",
+          "text": "絵は、もう少しあったらうれしかったな。"
+        },
+        {
+          "voice": "N",
+          "text": "本を借りた人は、その本のどこがよかったと言っていますか。"
+        }
+      ],
+      "options": [
+        "短くて読みやすいところ",
+        "絵がたくさんあるところ",
+        "最後が意外なところ",
+        "出てくる人が自分に似ているところ"
+      ],
+      "answer": 3,
+      "explain": "They felt that the main character was just like them. The book was long, and they say the ending was what you'd expect."
+    },
+    {
+      "id": "n3b-h-08",
+      "section": "listening",
+      "type": "point",
+      "stem": "先生は、発音の練習で何がいちばん大切だと言っていますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "日本語の授業で、先生が話しています。先生は、発音の練習で何がいちばん大切だと言っていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "発音を良くしたいという人は多いですね。鏡で口の形を見る練習も、役に立ちます。毎日続けるのもいいですが、長い時間しなくてもかまいません。五分でいいんです。それより、いちばん大切なのは、自分の声を録音して、聞いてみることです。話しているときは気がつかないことが、聞くとよくわかります。それから、速く話そうとする人がいますが、最初はゆっくりで大丈夫です。"
+        },
+        {
+          "voice": "N",
+          "text": "先生は、発音の練習で何がいちばん大切だと言っていますか。"
+        }
+      ],
+      "options": [
+        "自分の声を録音して聞くこと",
+        "毎日長い時間練習すること",
+        "口の形を鏡で見ること",
+        "速く話すこと"
+      ],
+      "answer": 0,
+      "explain": "The teacher says what matters most is to record your own voice and listen to it. The mirror helps too, but the teacher doesn't say it matters most."
+    },
+    {
+      "id": "n3b-h-09",
+      "section": "listening",
+      "type": "point",
+      "stem": "この店が、来月から休みの日を変えるのは、どうしてですか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "パン屋で、客と店の人が話しています。この店が、来月から休みの日を変えるのは、どうしてですか。"
+        },
+        {
+          "voice": "A",
+          "text": "お休みが、月曜日から水曜日に変わるんですね。働く人が足りないんですか。"
+        },
+        {
+          "voice": "B",
+          "text": "いえ、おかげさまで、人は足りているんです。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、隣の花屋さんが水曜日休みだから、それに合わせるんですか。"
+        },
+        {
+          "voice": "B",
+          "text": "ああ、そういえば同じですね。偶然です。実は、裏に会社のビルができて、月曜日にパンを買いに来てくださる方が増えたんです。閉まっていて残念だと、よく言われまして。"
+        },
+        {
+          "voice": "A",
+          "text": "なるほど。そういうことですか。"
+        },
+        {
+          "voice": "N",
+          "text": "この店が、来月から休みの日を変えるのは、どうしてですか。"
+        }
+      ],
+      "options": [
+        "働く人が足りないから",
+        "近くの店と休みの日を合わせるから",
+        "店の中を新しくするから",
+        "月曜日に客が多く来るようになったから"
+      ],
+      "answer": 3,
+      "explain": "A new office building nearby means lots of customers on Mondays, so the shop's going to open then and close on Wednesdays. Being short of staff is only the customer's guess."
+    },
+    {
+      "id": "n3b-h-10",
+      "section": "listening",
+      "type": "point",
+      "stem": "旅行に行った人は、何に困りましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で、二人が話しています。旅行に行った人は、何に困りましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "初めての海外旅行、どうでしたか。言葉は大丈夫でしたか。"
+        },
+        {
+          "voice": "B",
+          "text": "ええ、店でもホテルでも、簡単な英語が通じました。"
+        },
+        {
+          "voice": "A",
+          "text": "食べ物は口に合いましたか。"
+        },
+        {
+          "voice": "B",
+          "text": "何を食べてもおいしかったです。ただ、空港でかばんが出てこなくて。二日後にやっとホテルに届いたんです。それまで着替えがなくて、大変でした。"
+        },
+        {
+          "voice": "A",
+          "text": "それは困りますね。雨は降りませんでしたか。"
+        },
+        {
+          "voice": "B",
+          "text": "最後の日だけです。その日は美術館にいたので、平気でした。"
+        },
+        {
+          "voice": "N",
+          "text": "旅行に行った人は、何に困りましたか。"
+        }
+      ],
+      "options": [
+        "言葉が通じなかったこと",
+        "荷物がすぐに届かなかったこと",
+        "天気が悪かったこと",
+        "食べ物が合わなかったこと"
+      ],
+      "answer": 1,
+      "explain": "The trouble was that their suitcase took two days to turn up. The language and the food were fine. It only rained on the last day, and they were in a museum then."
+    },
+    {
+      "id": "n3b-h-11",
+      "section": "listening",
+      "type": "gist",
+      "stem": "話を聞いて、最もよい答えを選んでください。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "市役所の人が、集まった人たちに話しています。"
+        },
+        {
+          "voice": "A",
+          "text": "皆さん、中央公園をご存じですよね。春には花がきれいで、子どもからお年寄りまで、大勢の人が利用しています。ただ、最近はごみが増えて、市の職員だけでは、なかなかきれいにできません。そこで、来月から、第一土曜日の朝に、市民の皆さんと一緒に掃除をすることにしました。時間は一時間ほどで、道具はこちらで用意します。初めての方も大歓迎です。力を貸してくださる方は、帰りに受付でお名前を書いてください。"
+        },
+        {
+          "voice": "N",
+          "text": "何について話していますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "新しい公園の場所",
+        "公園を掃除する人の募集",
+        "公園で遊ぶときの注意",
+        "公園が閉まる時間の変更"
+      ],
+      "answer": 1,
+      "explain": "The speaker tells everyone about the monthly clean-up and asks them to join in, so they're looking for people to help. They never mention closing times or rules for playing in the park."
+    },
+    {
+      "id": "n3b-h-12",
+      "section": "listening",
+      "type": "gist",
+      "stem": "話を聞いて、最もよい答えを選んでください。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "ラジオで、医者が話しています。"
+        },
+        {
+          "voice": "A",
+          "text": "朝の一杯で目が覚めるという方は多いですね。コーヒーを飲むと、頭がはっきりして、仕事や勉強が進むことがあります。一方で、飲みすぎると、胃が痛くなる人もいます。また、寝る前に飲むと、なかなか眠れなくなります。夕方からは控えたほうがいいでしょう。いちにちに三杯か四杯くらいまでなら、多くの大人には問題がないと言われていますが、感じ方は人によって違います。自分の体の様子を見ながら、楽しんでください。"
+        },
+        {
+          "voice": "N",
+          "text": "医者は、主に何について話していますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "コーヒーの歴史",
+        "コーヒーのおいしい店",
+        "コーヒーの値段が上がった理由",
+        "コーヒーと体の関係"
+      ],
+      "answer": 3,
+      "explain": "The doctor talks about coffee keeping you awake, helping you concentrate, and how much is all right to drink. It's all about what coffee does to your body. There's nothing about shops, prices or history."
+    },
+    {
+      "id": "n3b-h-13",
+      "section": "listening",
+      "type": "gist",
+      "stem": "話を聞いて、最もよい答えを選んでください。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社の朝のミーティングで、社員が話しています。"
+        },
+        {
+          "voice": "A",
+          "text": "皆さんは、携帯電話でとった写真を、あとで見ますか。私は、とるだけで、ほとんど見ていませんでした。先月、実家に帰ったとき、廊下に昔の家族の写真がたくさん飾ってあって、母と一時間も話が続いたんです。それで、うちでも、毎月一枚だけ家族の写真を選んで、紙に印刷して、居間の壁に貼ることにしました。すると、夕食のときに、子どもがその写真の話をするようになりました。小さなことですが、始めてよかったと思っています。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、どんな話をしていますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "写真のとり方を習いたい",
+        "写真を減らしたい",
+        "家族の写真を部屋に飾るようにした",
+        "古いカメラを売ることにした"
+      ],
+      "answer": 2,
+      "explain": "They used to leave their photos on their phone, but now they print family photos and put them up at home. They don't say they've got too many, or that they want lessons."
+    },
+    {
+      "id": "n3b-h-14",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "友達の部屋がとても暑いです。エアコンをつけてほしいです。なんと言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "友達の部屋がとても暑いです。エアコンをつけてほしいです。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "エアコン、つけてもらってもいい？",
+        "エアコン、つけてあげようか。",
+        "エアコン、ついていたよね？"
+      ],
+      "answer": 0,
+      "explain": "つけてもらってもいい？ asks your friend to turn it on. つけてあげようか offers to turn it on for them."
+    },
+    {
+      "id": "n3b-h-15",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "会社で、お客さんに、いすに座って待ってもらいたいです。なんと言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で、お客さんに、いすに座って待ってもらいたいです。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "こちらに座らせていただきます。",
+        "こちらに座ってもよろしいですか。",
+        "こちらにおかけになってお待ちください。"
+      ],
+      "answer": 2,
+      "explain": "おかけになってお待ちください politely asks the visitor to take a seat and wait. 座らせていただきます says you're going to sit down yourself."
+    },
+    {
+      "id": "n3b-h-16",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "電車で、前の人が切符を落としました。なんと言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "電車で、前の人が切符を落としました。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "あの、切符を落としましょうか。",
+        "あの、切符、落ちましたよ。",
+        "あの、切符を拾ってくれませんか。"
+      ],
+      "answer": 1,
+      "explain": "落ちましたよ lets them know they've dropped their ticket. 落としましょうか would be offering to drop it."
+    },
+    {
+      "id": "n3b-h-17",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "ギターは、始めてどのくらいになるんですか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "いえ、まだ始まっていません。",
+        "ええ、すぐ始めたいんです。",
+        "もう三年になります。"
+      ],
+      "answer": 2,
+      "explain": "どのくらい asks how long, so three years works. The first reply answers \"has it started?\"."
+    },
+    {
+      "id": "n3b-h-18",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "飲みに行きたいんですが、今日はちょっと用事があって。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "じゃあ、また今度にしましょう。",
+        "ええ、とてもおいしかったです。",
+        "いえ、もう帰ってきました。"
+      ],
+      "answer": 0,
+      "explain": "今日はちょっと is a gentle way of saying no, so you suggest another time. The second reply is about a meal you've already had."
+    },
+    {
+      "id": "n3b-h-19",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "かぎをかけないで出かけちゃ、だめでしょう。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "うん、よく似合っているよ。",
+        "ごめん、今度から気をつける。",
+        "本当？じゃあ、待っているね。"
+      ],
+      "answer": 1,
+      "explain": "だめでしょう here is telling you off: \"you mustn't do that!\" So you say sorry. The other replies treat it as a question or a plan."
+    },
+    {
+      "id": "n3b-h-20",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "お体の具合は、もうよろしいんですか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "はい、おかげさまで、すっかり良くなりました。",
+        "はい、お大事になさってください。",
+        "はい、病院はすぐそこです。"
+      ],
+      "answer": 0,
+      "explain": "They're asking how you are now, so you tell them you're better. お大事に is what you say to the person who's ill."
+    },
+    {
+      "id": "n3b-h-21",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "あのう、コピー機、まだかかりそうですか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "ええ、駅からは近いですよ。",
+        "はい、昨日買いました。",
+        "すみません、あと五分で終わります。"
+      ],
+      "answer": 2,
+      "explain": "They want to know when the copier will be free, so you say you're nearly done. The first reply takes かかる as how long it takes to get somewhere."
+    },
+    {
+      "id": "n3b-h-22",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "たまには外に、何か食べに行かない？"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "うん、もう食べたくないよ。",
+        "いいね。どこに行こうか。",
+        "へえ、だれが作ったの？"
+      ],
+      "answer": 1,
+      "explain": "食べに行かない？ is an invitation, so you say yes by asking where to go. The third reply would work if someone had offered you food."
+    }
+  ]
+}

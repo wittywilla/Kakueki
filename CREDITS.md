@@ -1,0 +1,43 @@
+# Licenses and credits
+
+Copyright the Kakueki contributors.
+
+## Code: MPL 2.0
+
+All the code is under the Mozilla Public License 2.0. The full text is in [LICENSE](LICENSE). This notice applies to every source file in this project, except the content listed below:
+
+> This Source Code Form is subject to the terms of the Mozilla Public License, v. 2.0. If a copy of the MPL was not distributed with this file, You can obtain one at https://mozilla.org/MPL/2.0/.
+
+## Lessons, stories and artwork: CC BY-SA 4.0
+
+These are under [Creative Commons Attribution-ShareAlike 4.0](https://creativecommons.org/licenses/by-sa/4.0/). The full text is in [LICENSE-CONTENT](LICENSE-CONTENT).
+
+- Everything in `content/`: lessons, stories, phrases and practice questions.
+- The stories and dialogue in `client/quests.js` and `client/manga-data.js`.
+- The pictures drawn by `client/art.js`, `client/manga-art.js` and `client/mascot.js`. The code that draws them is MPL 2.0.
+- The app icons: `client/icon.svg`, `client/favicon.svg` and `client/icons/`.
+
+To credit this work, write "Kakueki contributors, CC BY-SA 4.0", link to the project and the license, and say what you changed.
+
+## Name and logo
+
+These licenses don't cover trademark rights in the Kakueki (各駅) name, its logo, or Mike as the face of the app. If you publish your own version, please give it a different name and icon, and don't suggest that it's the official one.
+
+## Work by other people
+
+The KanjiVG stroke data is included in `third_party/kanjivg/`. The others aren't in this repository, but may be offered as separate downloads with a release. Each one keeps its own license.
+
+| What | Used for | License |
+|---|---|---|
+| [KanjiVG](https://kanjivg.tagaini.net), © Ulrich Apel | Stroke order in writing practice. Kakueki uses the stroke paths extracted from its files. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
+| [VOICEVOX Engine](https://github.com/VOICEVOX/voicevox_engine) | Natural voice (optional) | LGPL v3, or a separate license from its author. Each voice also has its own terms, which ask for a credit such as "VOICEVOX:ずんだもん". See the [engine and voice terms](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt). |
+| [Kotoba-Whisper v2.0](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) | Speech recognition (optional) | Apache 2.0 |
+| [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Runs Kotoba-Whisper (optional) | MIT |
+
+Review times use the FSRS-5 memory model by [Open Spaced Repetition](https://github.com/open-spaced-repetition).
+
+The practice questions are not official JLPT material, and Kakueki isn't connected with the organizations that run the JLPT.
+
+## Contributing
+
+By contributing, you agree to share your code under MPL 2.0 and your content under CC BY-SA 4.0. Only send work you have the right to share, and name the source of anything you didn't make.

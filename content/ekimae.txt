@@ -1,0 +1,61 @@
+# phrase | kana | plain version | meaning | who says it | note
+# Konbini|コンビニ|konbini
+いらっしゃいませ|いらっしゃいませ|ようこそ|Welcome|staff say|You don't have to answer. A little nod is plenty.
+袋はご利用ですか|ふくろはごりようですか|袋を使いますか|Do you need a bag?|staff say|For yes, say お願いします. For no, 大丈夫です. Bags cost a few yen.
+温めますか|あたためますか|熱くしますか|Would you like it heated up?|staff say|You'll hear this with bento and onigiri, often at top speed and all in one breath.
+お箸はお付けしますか|おはしはおつけしますか|箸が要りますか|Do you need chopsticks?|staff say|To say how many pairs you want: 二つお願いします.
+ポイントカードはお持ちですか|ぽいんとかーどはおもちですか|ポイントカードがありますか|Have you got a points card?|staff say|Say ないです or 大丈夫です, and that's the end of it.
+年齢確認をお願いします|ねんれいかくにんをおねがいします|年を教えてください|Could you confirm your age, please?|staff say|You'll get this when you buy alcohol. Just tap はい on the screen.
+これください|これください|これを買います|I'll have this one, please|you say|Point as you say it. It's natural to leave out を.
+お願いします|おねがいします|はい|Yes, please|you say|The most useful answer at any counter.
+カードで|かーどで|カードで払います|By card, please|you say|It works for however you're paying: 現金で (cash), Suicaで.
+レシートは大丈夫です|れしーとはだいじょうぶです|レシートは要りません|I don't need a receipt, thanks|you say|Softer than いりません.
+# Supermarket|スーパー|suupaa
+半額|はんがく|半分の値段|Half price|on a sign|The sticker to look out for on bento and sushi in the evening.
+割引|わりびき|安くなる|Money off|on a sign|２割引 is 20% off, not 2%.
+税込|ぜいこみ|税金が入っている|Tax included|on a sign|税抜 is before tax. The bigger number on the price tag is often the one without it.
+賞味期限|しょうみきげん|おいしく食べられる日|Best before|on a sign|消費期限 is stricter: eat it by then.
+レジ袋|れじぶくろ|店の袋|Carrier bag|on a sign|Supermarkets usually charge for these at the till.
+卵はどこですか|たまごはどこですか|卵はどこにありますか|Where are the eggs?|you say|Swap in anything you like. Start with すいません.
+こちらです|こちらです|ここです|It's just over here|staff say|They'll often walk you there, so follow along.
+売り切れです|うりきれです|もうありません|Sorry, we've sold out|staff say|Signs shorten it to 売切.
+お次の方どうぞ|おつぎのかたどうぞ|次の人、来てください|Next, please!|staff say|方 is the polite word for a person.
+セルフレジ|せるふれじ|自分で払うレジ|Self-checkout|on a sign|When you're ready to pay, press お会計.
+# Station|えき|eki
+まもなく電車がまいります|まもなくでんしゃがまいります|もうすぐ電車が来ます|The train will be arriving shortly|announcement|まいります is the humble form of 来る.
+黄色い線の内側|きいろいせんのうちがわ|線の中|Behind the yellow line|announcement|The full announcement is 黄色い線の内側までお下がりください.
+各駅停車|かくえきていしゃ|全部の駅に止まる電車|Local train (stops at every station)|on a sign|各停 for short. It's where this app gets its name.
+快速|かいそく|速い電車|Rapid train|on a sign|It skips the small stations, so check that it stops at yours.
+乗り換え|のりかえ|電車を変えること|Changing trains|on a sign|For example, 新宿で乗り換えです: you change at Shinjuku.
+改札|かいさつ|切符を入れる所|Ticket gates|on a sign|改札出たところで is "just outside the gates", where everybody meets.
+何番線ですか|なんばんせんですか|どのホームですか|Which platform is it?|you say|Start with where you're going: 渋谷行きは何番線ですか.
+この電車は新宿に止まりますか|このでんしゃはしんじゅくにとまりますか|新宿へ行きますか|Does this train stop at Shinjuku?|you say|On a rapid train, ask if it stops there (止まる), not just if it goes that way (行く).
+人身事故|じんしんじこ|人の事故|Someone has been hit by a train|announcement|The usual reason for a long delay. 運転見合わせ means the trains have stopped running.
+チャージしたいんですけど|ちゃーじしたいんですけど|お金を入れたいです|I'd like to top up my card, please|you say|んですけど invites them to help without demanding it.
+# Bus|バス|basu
+次、止まります|つぎとまります|次で止まります|Stopping at the next stop|announcement|You'll hear it once someone's pressed the button.
+整理券をお取りください|せいりけんをおとりください|紙を取ってください|Please take a ticket|announcement|You need one when the fare depends on how far you go. In central Tokyo, it's one flat fare.
+前乗り|まえのり|前から乗る|Get on at the front|on a sign|That's how it works in central Tokyo, and you pay as you get on. Elsewhere it's often 後乗り.
+バス停|ばすてい|バスに乗る所|Bus stop|on a sign|Short for バス停留所.
+降ります|おります|ここで降りたいです|Getting off, please!|you say|Say it nice and loud if the doors are about to close.
+両替|りょうがえ|お金を小さくする|Change machine|on a sign|It's next to the driver. Get your change while the bus is standing still.
+発車します|はっしゃします|バスが出ます|We're moving off now|announcement|Next comes つかまりください: hold on tight.
+このバスは駅に行きますか|このばすはえきにいきますか|駅へ行きますか|Does this bus go to the station?|you say|Ask the driver before you tap your card.
+# Eating out|レストラン|resutoran
+何名様ですか|なんめいさまですか|何人ですか|How many of you are there?|staff say|Hold up your fingers and say 二人です. Don't say 二名様, because 様 isn't for yourself.
+お決まりですか|おきまりですか|何にしますか|Are you ready to order?|staff say|If you're not, say もう少し待ってください.
+食券|しょっけん|食べ物の切符|Meal ticket|on a sign|At a lot of ramen shops, you buy one of these from the machine before you sit down.
+とりあえず生で|とりあえずなまで|まずビールをください|Draft beer to start with, please|you say|This is how a night at an izakaya begins. 生 is draft beer.
+お通し|おとおし|最初に出る小さい料理|A small starter you pay for|on a sign|You didn't order it, but don't worry, it's normal. Think of it as a cover charge.
+お会計お願いします|おかいけいおねがいします|お金を払いたいです|Can we get the bill, please?|you say|To do it without a word, cross your index fingers in an X.
+別々で|べつべつで|一人ずつ払います|We'll pay separately|you say|If you're paying together, it's 一緒で.
+ごちそうさまでした|ごちそうさまでした|おいしかったです|Thank you, that was lovely|you say|Say it to the staff on your way out. They do notice.
+# Clinic and pharmacy|びょういん・くすり|byouin, kusuri
+どうされましたか|どうされましたか|どうしましたか|So, what's the trouble?|staff say|Say what's wrong and add んです: 頭が痛いんです.
+保険証はお持ちですか|ほけんしょうはおもちですか|保険のカードがありますか|Have you got your insurance card?|staff say|These days, a lot of places read your My Number card instead.
+熱があるんです|ねつがあるんです|熱が高いです|I've got a temperature|you say|んです shows that this is why you've come.
+喉が痛いんです|のどがいたいんです|喉が痛いです|I've got a sore throat|you say|Swap in whatever hurts: 頭, お腹, 歯.
+食後|しょくご|食べた後|After meals|on a sign|食前 is before meals. 食間 is between meals, not while you're eating.
+一日三回|いちにちさんかい|一日に三度|Three times a day|on a sign|It's usually followed by 一回二錠: two tablets each time.
+アレルギーがあります|あれるぎーがあります|食べられない物があります|I've got an allergy|you say|Start with what you're allergic to: 卵アレルギーがあります.
+お大事に|おだいじに|早く元気になってください|Get well soon|staff say|They'll say this as you leave. A nod or ありがとうございます is all you need.

@@ -1,0 +1,597 @@
+{
+  "level": "N3",
+  "questions": [
+    {
+      "id": "n3-l-01",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "この機械の使い方は<u>複雑</u>だ。",
+      "options": [
+        "ふくさつ",
+        "ふくざつ",
+        "ふくぞう",
+        "ふくさい"
+      ],
+      "answer": 1,
+      "explain": "複雑 is ふくざつ, complicated. 雑 is ざつ here, with a voiced ざ. You'll also see it read ぞう, but only in words like 雑巾 (ぞうきん)."
+    },
+    {
+      "id": "n3-l-02",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "彼は毎日<u>努力</u>を続けている。",
+      "options": [
+        "のうりょく",
+        "どうりょく",
+        "どりき",
+        "どりょく"
+      ],
+      "answer": 3,
+      "explain": "努力 is どりょく, effort, and the ど is short. のうりょく is 能力, ability, and どうりょく is 動力, the power that drives a machine."
+    },
+    {
+      "id": "n3-l-03",
+      "section": "language",
+      "type": "orthography",
+      "stem": "今学期は<u>せいせき</u>が上がった。",
+      "options": [
+        "成績",
+        "成積",
+        "成責",
+        "誠績"
+      ],
+      "answer": 0,
+      "explain": "せいせき, your results at school, is 成績. 積 and 責 have the same right-hand part and the same sound, せき. For what you've achieved, though, you need 績 with the thread radical."
+    },
+    {
+      "id": "n3-l-04",
+      "section": "language",
+      "type": "orthography",
+      "stem": "電車が止まって、会議に<u>おくれて</u>しまった。",
+      "options": [
+        "送れて",
+        "贈れて",
+        "遅れて",
+        "連れて"
+      ],
+      "answer": 2,
+      "explain": "If you're late for something, it's 遅れる. 送 is for sending things, 贈 is for giving a present, and 連れて is read つれて (taking someone along)."
+    },
+    {
+      "id": "n3-l-05",
+      "section": "language",
+      "type": "context",
+      "stem": "薬を飲んだら、痛みが少しずつ（　）きた。",
+      "options": [
+        "しずんで",
+        "おさまって",
+        "たおれて",
+        "ちぢんで"
+      ],
+      "answer": 1,
+      "explain": "When pain eases off, it's 痛みが おさまる. しずむ is for the sun going down or a ship sinking. You can't use it for pain."
+    },
+    {
+      "id": "n3-l-06",
+      "section": "language",
+      "type": "context",
+      "stem": "道に迷っていたら、親切な人が駅まで（　）くれた。",
+      "options": [
+        "観察して",
+        "紹介して",
+        "案内して",
+        "招待して"
+      ],
+      "answer": 2,
+      "explain": "If you take someone to a place, it's 案内する. 紹介する means introducing a person or a thing, so it doesn't work with 駅まで."
+    },
+    {
+      "id": "n3-l-07",
+      "section": "language",
+      "type": "context",
+      "stem": "彼は約束を守らないので、だれからも（　）されていない。",
+      "options": [
+        "信用",
+        "準備",
+        "発見",
+        "完成"
+      ],
+      "answer": 0,
+      "explain": "He breaks his promises, so nobody trusts him: 信用されていない. None of the other nouns is about how people feel about someone."
+    },
+    {
+      "id": "n3-l-08",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "姉はとても<u>おしゃべりな</u>人だ。",
+      "options": [
+        "よく笑う",
+        "よく怒る",
+        "よく食べる",
+        "よく話す"
+      ],
+      "answer": 3,
+      "explain": "おしゃべり means chatty, so she talks a lot: よく話す. It doesn't tell you whether she laughs a lot."
+    },
+    {
+      "id": "n3-l-09",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>余る</u>",
+      "options": [
+        "けがの跡が、まだ腕に余っている。",
+        "昨日は夜遅くまで会社に余って、仕事をした。",
+        "料理を作りすぎて、たくさん余ってしまった。",
+        "約束の時間に余って、友達を待たせた。"
+      ],
+      "answer": 2,
+      "explain": "余る means there's more than you need. If a scar's still there, or you stay on at the office, you want 残る. If you're late, it's 遅れる."
+    },
+    {
+      "id": "n3-l-10",
+      "section": "language",
+      "type": "grammar",
+      "stem": "日本に来た（　）、まだひらがなも読めなかった。",
+      "options": [
+        "ばかりのころは",
+        "かわりに",
+        "とおりに",
+        "たびに"
+      ],
+      "answer": 0,
+      "explain": "〜た ばかりの ころ means \"when I'd only just come\". たびに means \"every time\", and it follows the dictionary form, so it can't come after 来た."
+    },
+    {
+      "id": "n3-l-11",
+      "section": "language",
+      "type": "grammar",
+      "stem": "この仕事は、経験のある人（　）できない。",
+      "options": [
+        "ほどに",
+        "までに",
+        "だけに",
+        "にしか"
+      ],
+      "answer": 3,
+      "explain": "しか goes with a negative verb: only people with experience can do it. だけに means \"only to\", and you'd need a positive verb after it."
+    },
+    {
+      "id": "n3-l-12",
+      "section": "language",
+      "type": "grammar",
+      "stem": "医者に言われた（　）、毎日薬を飲んでいる。",
+      "options": [
+        "うちに",
+        "とおりに",
+        "ついでに",
+        "とたんに"
+      ],
+      "answer": 1,
+      "explain": "〜た とおりに means you're doing it just as the doctor said. とたんに means \"the moment that…\", so what comes next has to be one sudden event, not something you do every day."
+    },
+    {
+      "id": "n3-l-13",
+      "section": "language",
+      "type": "composition",
+      "stem": "弟は ＿＿ ＿＿ ★ ＿＿ ばかりいる。",
+      "options": [
+        "しないで",
+        "見て",
+        "テレビを",
+        "宿題も"
+      ],
+      "answer": 2,
+      "explain": "弟は 宿題も しないで テレビを 見て ばかりいる。 \"My little brother doesn't even do his homework. He just watches TV.\" 見て has to come right before ばかりいる, and テレビを is what he's watching. So テレビを is on the star."
+    },
+    {
+      "id": "n3-l-14",
+      "section": "language",
+      "type": "composition",
+      "stem": "この町は ＿＿ ＿＿ ★ ＿＿ 静かになった。",
+      "options": [
+        "から",
+        "とても",
+        "なくなって",
+        "工場が"
+      ],
+      "answer": 0,
+      "explain": "この町は 工場が なくなって から とても 静かになった。 \"This town's been really quiet since the factory closed.\" とても has to sit next to 静か, so から is on the star."
+    },
+    {
+      "id": "n3-l-15",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（　）に入れるのに最もよいものを選びなさい。",
+      "passage": "以前は、友達の電話番号をいくつも覚えていた。ところが、携帯電話を使うようになってからは、家族の番号さえ言えなくなってしまった。便利になったのはいいが、これでは電話をなくしたときに困る。そこで最近は、大切な番号だけでも、紙に書いて（　）。まだ三つだけだが、少し安心した。",
+      "options": [
+        "覚えなくてもよくなった",
+        "覚えないではいられない",
+        "覚えられなくなった",
+        "覚えるようにしている"
+      ],
+      "answer": 3,
+      "explain": "The writer feels that leaning on the phone has weakened their memory, and they're trying to do something about it. 覚えるようにしている means they're making an effort to memorise the numbers. 覚えられなくなった is the problem they had before, not what they're doing about it."
+    },
+    {
+      "id": "n3-r-01",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "このメールで、いちばん伝えたいことは何か。",
+      "passage": "加藤様\n\nいつもお世話になっております。\n来週水曜日の会議のことでご連絡いたしました。実は、急な出張が入ってしまい、水曜日の会議に出られなくなってしまいました。申し訳ありませんが、会議を木曜日か金曜日にしていただくことはできないでしょうか。時間は何時でもかまいません。\nなお、資料は予定どおり、明日こちらからお送りします。\nよろしくお願いいたします。\n\n森",
+      "options": [
+        "会議の日を変えてほしい。",
+        "会議の資料を送ってほしい。",
+        "会議に出られない理由を知らせてほしい。",
+        "会議の場所を予約してほしい。"
+      ],
+      "answer": 0,
+      "explain": "The writer has to go on a business trip that day, so they'd like to move the meeting to Thursday or Friday. They do mention the documents, but they're the one sending them."
+    },
+    {
+      "id": "n3-r-02",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "この文章を書いた人の考えに合うものはどれか。",
+      "passage": "新しく入った人が失敗すると、つい、すぐに答えを教えたくなる。そのほうが早いからだ。しかし、教えてもらったことは忘れやすい。だから私は、「どうしてこうなったと思う？」と聞いて、少し待つことにしている。それから一緒に直し方を考える。時間はかかるが、自分で気がついたことは、なかなか忘れないものだ。",
+      "options": [
+        "失敗した人には、すぐに正しいやり方を教えるべきだ。",
+        "失敗した人には、まず自分で考える時間をあげたほうがいい。",
+        "失敗しないように、先に注意しておくことが大切だ。",
+        "失敗した人には、何も言わないのがいちばんだ。"
+      ],
+      "answer": 1,
+      "explain": "The writer waits before giving the answer, so the other person gets a chance to think. They do help in the end (それから一緒に), so 何も言わない goes too far."
+    },
+    {
+      "id": "n3-r-03",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "喫茶店が閉店した理由は何か。",
+      "passage": "先日、駅前の喫茶店が閉店した。私が学生のころから通っていた店で、最後の日には大勢の客が集まった。\n\n店長の話では、客が減ったわけではないそうだ。むしろ、ここ数年は若い客が増えていたという。閉店を決めたのは、建物が古くなり、直すのに大きなお金がかかるからだった。「続けたい気持ちはあったけれど、借金をしてまで続ける年ではないからね」と店長は笑っていた。\n\n私は、いつもの席でコーヒーを飲みながら、壁にかかった写真を眺めた。そこには、開店したばかりのころの店長と、若い客たちが写っていた。この店は、コーヒーを飲む場所というだけでなく、町の人の思い出をしまっておく場所でもあったのだと思う。\n\n帰るとき、店長は小さなカップを一つくれた。今、そのカップは私の机の上にある。店はなくなったが、コーヒーをいれるたびに、あの店の静かな時間が戻ってくる。",
+      "options": [
+        "客が減ってしまったから",
+        "店長が病気になったから",
+        "建物を直すのにお金がかかるから",
+        "若い客が増えすぎたから"
+      ],
+      "answer": 2,
+      "explain": "The reason's in the second paragraph: the building is old, and repairs would cost a lot. The text says outright that they hadn't lost customers."
+    },
+    {
+      "id": "n3-r-04",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "「私」は、この店はどんな場所だったと考えているか。",
+      "passage": "先日、駅前の喫茶店が閉店した。私が学生のころから通っていた店で、最後の日には大勢の客が集まった。\n\n店長の話では、客が減ったわけではないそうだ。むしろ、ここ数年は若い客が増えていたという。閉店を決めたのは、建物が古くなり、直すのに大きなお金がかかるからだった。「続けたい気持ちはあったけれど、借金をしてまで続ける年ではないからね」と店長は笑っていた。\n\n私は、いつもの席でコーヒーを飲みながら、壁にかかった写真を眺めた。そこには、開店したばかりのころの店長と、若い客たちが写っていた。この店は、コーヒーを飲む場所というだけでなく、町の人の思い出をしまっておく場所でもあったのだと思う。\n\n帰るとき、店長は小さなカップを一つくれた。今、そのカップは私の机の上にある。店はなくなったが、コーヒーをいれるたびに、あの店の静かな時間が戻ってくる。",
+      "options": [
+        "若い人が新しい友達を作る場所",
+        "写真を見せ合って楽しむ場所",
+        "一人で静かに仕事をする場所",
+        "町の人の思い出が残っている場所"
+      ],
+      "answer": 3,
+      "explain": "The writer says the café kept people's memories safe for the whole town. It was the photo on the wall that made them think of this, but people didn't go there to show each other photos."
+    },
+    {
+      "id": "n3-r-05",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "コーヒーをいれるとき、「私」はどうなるか。",
+      "passage": "先日、駅前の喫茶店が閉店した。私が学生のころから通っていた店で、最後の日には大勢の客が集まった。\n\n店長の話では、客が減ったわけではないそうだ。むしろ、ここ数年は若い客が増えていたという。閉店を決めたのは、建物が古くなり、直すのに大きなお金がかかるからだった。「続けたい気持ちはあったけれど、借金をしてまで続ける年ではないからね」と店長は笑っていた。\n\n私は、いつもの席でコーヒーを飲みながら、壁にかかった写真を眺めた。そこには、開店したばかりのころの店長と、若い客たちが写っていた。この店は、コーヒーを飲む場所というだけでなく、町の人の思い出をしまっておく場所でもあったのだと思う。\n\n帰るとき、店長は小さなカップを一つくれた。今、そのカップは私の机の上にある。店はなくなったが、コーヒーをいれるたびに、あの店の静かな時間が戻ってくる。",
+      "options": [
+        "店の静かな時間を思い出す。",
+        "店長に会いに行きたくなる。",
+        "新しい喫茶店を探したくなる。",
+        "学生のころの友達に連絡したくなる。"
+      ],
+      "answer": 0,
+      "explain": "In the last sentence, the café's quiet feeling comes back whenever the writer makes coffee. They never say they want to go and see the owner again."
+    },
+    {
+      "id": "n3-r-06",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "市内の会社で働いているキムさんは、日曜日に友達八人とギターの練習をしたい。二時間使うと、料金はいくらか。",
+      "passage": "ひばり市民館　部屋のご利用案内\n\n【部屋と料金（一時間）】\n・会議室　（二十人まで）　　五百円\n・音楽室　（十五人まで）　　八百円\n・料理室　（十二人まで）　　七百円\n・和室　　（十人まで）　　　四百円\n\n【利用時間】九時～二十一時（月曜日は休み）\n\n【申し込み】\n・利用する日の一か月前から三日前まで、受付または電話で申し込めます。\n・市内に住んでいる人、または市内で働いている人は、上の料金の半額になります。\n\n【ご注意】\n・楽器は、音楽室以外では使えません。\n・食事は、料理室と和室でだけできます。",
+      "options": [
+        "千六百円",
+        "八百円",
+        "四百円",
+        "千円"
+      ],
+      "answer": 1,
+      "explain": "You can only play instruments in the music room. That's 800 yen × 2 hours = 1,600 yen, and people who work in the city pay half, so it's 800 yen. If you picked 千六百円, you forgot the discount."
+    },
+    {
+      "id": "n3-r-07",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "次のうち、この市民館でできることはどれか。",
+      "passage": "ひばり市民館　部屋のご利用案内\n\n【部屋と料金（一時間）】\n・会議室　（二十人まで）　　五百円\n・音楽室　（十五人まで）　　八百円\n・料理室　（十二人まで）　　七百円\n・和室　　（十人まで）　　　四百円\n\n【利用時間】九時～二十一時（月曜日は休み）\n\n【申し込み】\n・利用する日の一か月前から三日前まで、受付または電話で申し込めます。\n・市内に住んでいる人、または市内で働いている人は、上の料金の半額になります。\n\n【ご注意】\n・楽器は、音楽室以外では使えません。\n・食事は、料理室と和室でだけできます。",
+      "options": [
+        "会議室でお弁当を食べる。",
+        "月曜日の夜に和室を使う。",
+        "和室で十人で食事をする。",
+        "使いたい日の前の日に電話で申し込む。"
+      ],
+      "answer": 2,
+      "explain": "The Japanese-style room holds up to ten people, and you can eat in there. You can't eat in the meeting room, the centre's closed on Mondays, and you have to book at least three days ahead."
+    },
+    {
+      "id": "n3-h-01",
+      "section": "listening",
+      "type": "task",
+      "stem": "学生は、このあとまず何をしなければなりませんか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "大学で、学生と係の人が話しています。学生は、このあとまず何をしなければなりませんか。"
+        },
+        {
+          "voice": "A",
+          "text": "夏のボランティアに申し込みたいんですが。"
+        },
+        {
+          "voice": "B",
+          "text": "はい。申込書は書いてきましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "はい、これです。"
+        },
+        {
+          "voice": "B",
+          "text": "あ、写真がまだですね。写真がないと受け付けられないんです。"
+        },
+        {
+          "voice": "A",
+          "text": "すみません、今持っていなくて。"
+        },
+        {
+          "voice": "B",
+          "text": "一階に証明写真の機械がありますから、そこで撮って、貼って出してください。今日の五時までです。"
+        },
+        {
+          "voice": "A",
+          "text": "わかりました。来週の説明会は、友達と一緒に来てもいいですか。"
+        },
+        {
+          "voice": "B",
+          "text": "ええ、もちろんです。"
+        },
+        {
+          "voice": "N",
+          "text": "学生は、このあとまず何をしなければなりませんか。"
+        }
+      ],
+      "options": [
+        "説明会に出る",
+        "申込書を書く",
+        "写真を撮る",
+        "友達に連絡する"
+      ],
+      "answer": 2,
+      "explain": "The form needs a photo and the student hasn't got one, so they have to get one taken first. The rest of the form's already filled in, and the briefing isn't until next week."
+    },
+    {
+      "id": "n3-h-02",
+      "section": "listening",
+      "type": "task",
+      "stem": "二人は、このあとまず何をしますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "バス停で、友だち二人が話しています。二人はこのあとまず何をしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "あ、バス、今行っちゃったみたい。"
+        },
+        {
+          "voice": "B",
+          "text": "えっ、次は何分？"
+        },
+        {
+          "voice": "A",
+          "text": "三十分後だって。ここで待っていたら、コンサートに遅れちゃうよ。"
+        },
+        {
+          "voice": "B",
+          "text": "じゃあ、タクシーに乗る？"
+        },
+        {
+          "voice": "A",
+          "text": "ここからだと、けっこう高いよ。駅まで歩いて十五分だから、そこから電車に乗れば間に合うんじゃない？"
+        },
+        {
+          "voice": "B",
+          "text": "そうだね。いい天気だし、そうしよう。"
+        },
+        {
+          "voice": "N",
+          "text": "二人は、このあとまず何をしますか。"
+        }
+      ],
+      "options": [
+        "電車に乗る",
+        "タクシーに乗る",
+        "次のバスを待つ",
+        "駅まで歩く"
+      ],
+      "answer": 3,
+      "explain": "The next bus is half an hour away and a taxi costs too much, so they walk to the station first (まず). They do take a train, but only once they get there."
+    },
+    {
+      "id": "n3-h-03",
+      "section": "listening",
+      "type": "point",
+      "stem": "この人は、どうして料理を習い始めましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で、二人が話しています。この人は、どうして料理を習い始めましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "最近、料理教室に通っているそうですね。健康のためですか。"
+        },
+        {
+          "voice": "B",
+          "text": "いえ、体は前から元気ですよ。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、外で食べるとお金がかかるからですか。"
+        },
+        {
+          "voice": "B",
+          "text": "それもよく言われるんですが、教室のお金のほうが高いくらいです。実は、夏に外国の友達がうちに泊まりに来るんです。それで、日本の料理を自分で作って出したいと思って。"
+        },
+        {
+          "voice": "A",
+          "text": "それはいいですね。お子さんも喜ぶでしょう。"
+        },
+        {
+          "voice": "B",
+          "text": "ええ、よく食べてくれます。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、どうして料理を習い始めましたか。"
+        }
+      ],
+      "options": [
+        "子どもに頼まれたから",
+        "体の調子が悪くなったから",
+        "外で食べるとお金がかかるから",
+        "外国の友達に日本料理を作りたいから"
+      ],
+      "answer": 3,
+      "explain": "A friend's coming to stay from abroad, and they want to cook Japanese food for them. Health and saving money are only the other person's guesses, and they say no to both."
+    },
+    {
+      "id": "n3-h-04",
+      "section": "listening",
+      "type": "point",
+      "stem": "この人は、引っ越した部屋の何がいちばん気に入っていますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人は、引っ越した部屋の何がいちばん気に入っていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "新しい部屋はどう？駅から近いって言っていたよね。"
+        },
+        {
+          "voice": "B",
+          "text": "うん、歩いて五分だから便利だよ。でも、何よりも窓からの景色がいいんだ。川がずっと遠くまで見えて、朝起きるのが楽しみになった。"
+        },
+        {
+          "voice": "A",
+          "text": "へえ、いいね。でも、家賃は高いんじゃない？"
+        },
+        {
+          "voice": "B",
+          "text": "前より少し高くなった。それに、部屋は前より狭いんだけどね。"
+        },
+        {
+          "voice": "A",
+          "text": "そうなんだ。今度遊びに行くよ。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、引っ越した部屋の何がいちばん気に入っていますか。"
+        }
+      ],
+      "options": [
+        "窓から見える景色",
+        "駅からの近さ",
+        "部屋の広さ",
+        "家賃の安さ"
+      ],
+      "answer": 0,
+      "explain": "何よりも tells you what they like best: the view of the river from the window. It's handy being near the station too, but that comes second."
+    },
+    {
+      "id": "n3-h-05",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "図書館で、隣の人の話し声が大きくて困っています。何と言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "図書館で、隣の人の話し声が大きくて困っています。何と言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "すみません、もう少し静かにしていただけますか。",
+        "すみません、もう少し静かにしてもよろしいですか。",
+        "すみません、もう少し静かにいたしましょうか。"
+      ],
+      "answer": 0,
+      "explain": "〜していただけますか is a polite way to ask someone to do something. してもよろしいですか asks if you can be quiet yourself, so it's the wrong way round."
+    },
+    {
+      "id": "n3-h-06",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "先輩に、書いたレポートを読んで意見を言ってもらいたいです。何と言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "先輩に、書いたレポートを読んで意見を言ってもらいたいです。何と言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "レポート、読んであげましょうか。",
+        "レポート、読ませてもらえませんか。",
+        "レポート、ちょっと見てもらえませんか。"
+      ],
+      "answer": 2,
+      "explain": "見てもらえませんか asks them to have a look at your report. 読ませてもらえませんか asks if you can read theirs."
+    },
+    {
+      "id": "n3-h-07",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "朝からずっと休まないで仕事をしているんですよ。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "ええ、もう終わったはずです。",
+        "じゃあ、少し休んだらどうですか。",
+        "いえ、そんなに休んでいませんよ。"
+      ],
+      "answer": 1,
+      "explain": "They've been working since morning without a break, so you tell them to have a rest. The third reply says \"I haven't rested that much\", but nobody said you had."
+    },
+    {
+      "id": "n3-h-08",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "最もよい返事を選んでください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "あのう、廊下に荷物を置きっぱなしにされると、困るんですが。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "すみません、すぐ片付けます。",
+        "ええ、本当にきれいですね。",
+        "はい、置いてもいいですよ。"
+      ],
+      "answer": 0,
+      "explain": "They're complaining that you've left things in the corridor, so you say sorry and clear them away. The third reply gives permission, but they weren't asking for any."
+    }
+  ]
+}

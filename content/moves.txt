@@ -1,0 +1,5 @@
+// When you rename or remove something in the course, say where its progress goes. One per line:
+//   v:会う:あう -> v:逢う:あう      progress moves to the new entry
+//   g:N3:〜っけ -> g:N4:〜っけ      a grammar point changes level
+//   v:テレックス:てれっくす -> -     retired on purpose
+// "npm run course -- check" lists what needs a line here and suggests it. Keep old lines: they still help people who restore a backup.

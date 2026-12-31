@@ -1,0 +1,854 @@
+{
+  "level": "N5",
+  "questions": [
+    {
+      "id": "n5-l-01",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "あの <u>山</u>は とても 高いです。",
+      "options": [
+        "かわ",
+        "やま",
+        "もり",
+        "しま"
+      ],
+      "answer": 1,
+      "explain": "山 is やま, a mountain. かわ is a river, and it's written 川."
+    },
+    {
+      "id": "n5-l-02",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "きのう、<u>古い</u> カメラを かいました。",
+      "options": [
+        "やすい",
+        "ひろい",
+        "ふるい",
+        "わるい"
+      ],
+      "answer": 2,
+      "explain": "古い is ふるい, old. You might well buy a cheap camera, but やすい is written 安い."
+    },
+    {
+      "id": "n5-l-03",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "ここに <u>名前</u>を かいて ください。",
+      "options": [
+        "なまい",
+        "めいまえ",
+        "なまえ",
+        "めいぜん"
+      ],
+      "answer": 2,
+      "explain": "名前 is なまえ, your name. You'll see 名 read as めい in words like ゆうめい (有名), but not in this one."
+    },
+    {
+      "id": "n5-l-04",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "しごとは <u>九時</u>に はじまります。",
+      "options": [
+        "くじ",
+        "きゅうじ",
+        "ここのじ",
+        "くうじ"
+      ],
+      "answer": 0,
+      "explain": "Nine o'clock is always くじ. 九 is often きゅう, as in きゅうふん, but nobody says きゅうじ for the time."
+    },
+    {
+      "id": "n5-l-05",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "<u>今週</u>は とても いそがしいです。",
+      "options": [
+        "こんしゅ",
+        "いましゅう",
+        "こんげつ",
+        "こんしゅう"
+      ],
+      "answer": 3,
+      "explain": "今週 is こんしゅう, this week. Watch the long う at the end, because こんしゅ is too short. こんげつ is this month (今月)."
+    },
+    {
+      "id": "n5-l-06",
+      "section": "language",
+      "type": "orthography",
+      "stem": "<u>くるま</u>で えきへ いきます。",
+      "options": [
+        "東",
+        "車",
+        "軍",
+        "重"
+      ],
+      "answer": 1,
+      "explain": "くるま, a car, is 車. 東 has a similar box and a line down the middle, but it means east and you read it ひがし."
+    },
+    {
+      "id": "n5-l-07",
+      "section": "language",
+      "type": "orthography",
+      "stem": "つめたい <u>みず</u>を ください。",
+      "options": [
+        "氷",
+        "木",
+        "水",
+        "本"
+      ],
+      "answer": 2,
+      "explain": "みず, water, is 水. 氷 looks almost the same, but that one extra stroke turns it into こおり, ice."
+    },
+    {
+      "id": "n5-l-08",
+      "section": "language",
+      "type": "orthography",
+      "stem": "まいあさ <u>しんぶん</u>を よみます。",
+      "options": [
+        "新聞",
+        "新間",
+        "親聞",
+        "親間"
+      ],
+      "answer": 0,
+      "explain": "しんぶん, a newspaper, is 新聞, made of \"new\" and \"hear\". Look inside the gate: 間 has 日, but you want 耳. And 親 means parent."
+    },
+    {
+      "id": "n5-l-09",
+      "section": "language",
+      "type": "orthography",
+      "stem": "よる、<u>しゃわー</u>を あびます。",
+      "options": [
+        "ツャワー",
+        "シャウー",
+        "ツャウー",
+        "シャワー"
+      ],
+      "answer": 3,
+      "explain": "Shower is シャワー. The strokes in ツ (tsu) and シ (shi) lean different ways. ウ has a little line on top, and ワ doesn't."
+    },
+    {
+      "id": "n5-l-10",
+      "section": "language",
+      "type": "context",
+      "stem": "さむいですから、まどを（　）ください。",
+      "options": [
+        "つけて",
+        "しめて",
+        "けして",
+        "あけて"
+      ],
+      "answer": 1,
+      "explain": "It's cold, so you'd ask someone to shut the window: しめて. You can use あけて with a window too, but opening it would only make you colder."
+    },
+    {
+      "id": "n5-l-11",
+      "section": "language",
+      "type": "context",
+      "stem": "きっさてんで コーヒーを 二（　）のみました。",
+      "options": [
+        "まい",
+        "さつ",
+        "だい",
+        "はい"
+      ],
+      "answer": 3,
+      "explain": "Use はい to count drinks in cups. まい is for flat things like paper, さつ is for books, and だい is for machines."
+    },
+    {
+      "id": "n5-l-12",
+      "section": "language",
+      "type": "context",
+      "stem": "わたしの へやは 八かいですから、（　）で 上に いきます。",
+      "options": [
+        "エレベーター",
+        "ハンカチ",
+        "レストラン",
+        "テーブル"
+      ],
+      "answer": 0,
+      "explain": "You take the エレベーター (lift) up to the eighth floor. The other words are a handkerchief, a restaurant and a table, and none of those will get you up there."
+    },
+    {
+      "id": "n5-l-13",
+      "section": "language",
+      "type": "context",
+      "stem": "きのうは おそくまで しごとを しましたから、とても（　）。",
+      "options": [
+        "はれました",
+        "はじまりました",
+        "つかれました",
+        "うまれました"
+      ],
+      "answer": 2,
+      "explain": "You worked late, so you're worn out: つかれました. はれました is about the weather clearing up."
+    },
+    {
+      "id": "n5-l-14",
+      "section": "language",
+      "type": "context",
+      "stem": "あねは くろい ぼうしを（　）います。",
+      "options": [
+        "はいて",
+        "きて",
+        "かけて",
+        "かぶって"
+      ],
+      "answer": 3,
+      "explain": "A hat goes on your head, so you need かぶります. Use きます for shirts and coats, はきます for shoes and trousers, and かけます for glasses."
+    },
+    {
+      "id": "n5-l-15",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "<u>けさ、シャワーを あびました。</u>",
+      "options": [
+        "きのうの あさ、シャワーを あびました。",
+        "きょうの あさ、シャワーを あびました。",
+        "きのうの よる、シャワーを あびました。",
+        "きょうの よる、シャワーを あびました。"
+      ],
+      "answer": 1,
+      "explain": "けさ is this morning, so it means the same as きょうの あさ. きのうの あさ is yesterday morning."
+    },
+    {
+      "id": "n5-l-16",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "<u>この まちには ゆうびんきょくが あります。</u>",
+      "options": [
+        "この まちには くすりを かう ところが あります。",
+        "この まちには えいがを みる ところが あります。",
+        "この まちには きってや はがきを かう ところが あります。",
+        "この まちには ほんを かりる ところが あります。"
+      ],
+      "answer": 2,
+      "explain": "A ゆうびんきょく is a post office, so you can buy stamps and postcards there. ほんを かりる ところ, a place to borrow books, is a library (としょかん)."
+    },
+    {
+      "id": "n5-l-17",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "<u>ちちは りょうりが じょうずです。</u>",
+      "options": [
+        "ちちは おいしい りょうりを つくります。",
+        "ちちは りょうりを しません。",
+        "ちちは りょうりを たくさん たべます。",
+        "ちちは りょうりを ならって います。"
+      ],
+      "answer": 0,
+      "explain": "じょうず means he's good at it, so his food tastes good. If he were still learning to cook (ならって います), he might not be any good yet."
+    },
+    {
+      "id": "n5-l-18",
+      "section": "language",
+      "type": "grammar",
+      "stem": "わたしは まいあさ 七時（　）おきます。",
+      "options": [
+        "を",
+        "が",
+        "で",
+        "に"
+      ],
+      "answer": 3,
+      "explain": "Use に with a clock time to say when something happens. で is for a place or a tool, so it doesn't work with seven o'clock."
+    },
+    {
+      "id": "n5-l-19",
+      "section": "language",
+      "type": "grammar",
+      "stem": "つくえの 上に ほん（　）ノートが あります。",
+      "options": [
+        "を",
+        "と",
+        "に",
+        "で"
+      ],
+      "answer": 1,
+      "explain": "と joins two nouns: a book and a notebook. The other three can't link the things in a list."
+    },
+    {
+      "id": "n5-l-20",
+      "section": "language",
+      "type": "grammar",
+      "stem": "この みせは やすいです（　）、おいしく ないです。",
+      "options": [
+        "が",
+        "や",
+        "も",
+        "へ"
+      ],
+      "answer": 0,
+      "explain": "Put が after です and you get \"but\": it's cheap, but it isn't tasty. や and も go with nouns, so they can't come after です."
+    },
+    {
+      "id": "n5-l-21",
+      "section": "language",
+      "type": "grammar",
+      "stem": "ごはんを（　）まえに、手を あらいます。",
+      "options": [
+        "たべた",
+        "たべて",
+        "たべる",
+        "たべ"
+      ],
+      "answer": 2,
+      "explain": "Before まえに, the verb is always in the dictionary form: たべる まえに. Save たべた for あとで, \"after eating\"."
+    },
+    {
+      "id": "n5-l-22",
+      "section": "language",
+      "type": "grammar",
+      "stem": "A「いっしょに ひるごはんを たべませんか。」\nB「ええ、（　）。」",
+      "options": [
+        "たべました",
+        "たべましょう",
+        "たべません",
+        "たべないで ください"
+      ],
+      "answer": 1,
+      "explain": "〜ませんか is an invitation, and ええ says yes to it. So you answer たべましょう, \"let's eat\". たべません would be turning it down, which doesn't go with ええ."
+    },
+    {
+      "id": "n5-l-23",
+      "section": "language",
+      "type": "grammar",
+      "stem": "きのうの テストは（　）。",
+      "options": [
+        "むずかしく ないでした",
+        "むずかしいでした",
+        "むずかしいじゃ なかったです",
+        "むずかしく なかったです"
+      ],
+      "answer": 3,
+      "explain": "To say an い-adjective \"wasn't\", use 〜く なかったです. じゃ なかったです is for nouns and な-adjectives, and you never put でした after an い-adjective."
+    },
+    {
+      "id": "n5-l-24",
+      "section": "language",
+      "type": "composition",
+      "stem": "これは ＿＿ ＿＿ ★ ＿＿ です。",
+      "options": [
+        "ケーキ",
+        "が",
+        "つくった",
+        "はは"
+      ],
+      "answer": 2,
+      "explain": "これは はは が つくった ケーキ です。 \"This is a cake my mum made.\" はは が つくった tells you which cake, so it goes in front of ケーキ. That puts つくった on the star."
+    },
+    {
+      "id": "n5-l-25",
+      "section": "language",
+      "type": "composition",
+      "stem": "つくえの 上に ＿＿ ＿＿ ★ ＿＿ ですか。",
+      "options": [
+        "は",
+        "ある",
+        "だれの",
+        "かばん"
+      ],
+      "answer": 0,
+      "explain": "つくえの 上に ある かばん は だれの ですか。 \"Whose is the bag on the desk?\" つくえの 上に ある tells you which かばん. Then は marks what you're asking about, so は is on the star."
+    },
+    {
+      "id": "n5-l-26",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（　）に なにを いれますか。いちばん いい ものを えらんで ください。",
+      "passage": "わたしは 大学生です。まいにち 電車で 大学へ いきます。うちから 大学まで 一時間 かかります。電車の 中では、いつも おんがくを ききます。（　）、きょうは おんがくを ききませんでした。とても つかれて いましたから、ずっと ねて いました。",
+      "options": [
+        "だから",
+        "でも",
+        "では",
+        "じゃあ"
+      ],
+      "answer": 1,
+      "explain": "The writer always listens to music, but today they slept instead. You need でも, \"but\". だから means \"so\", and always listening to music isn't a reason to fall asleep."
+    },
+    {
+      "id": "n5-r-01",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "リンさんは 日よう日に なにを しましたか。",
+      "passage": "リンさんの さくぶん\n\n日よう日に ともだちと うみへ いきました。てんきは よかったですが、水が つめたかったですから、およぎませんでした。わたしたちは うみの しゃしんを たくさん とりました。それから、ちかくの みせで さかなを たべました。とても たのしかったです。",
+      "options": [
+        "うみで およぎました。",
+        "うちで やすみました。",
+        "うみで しゃしんを とりました。",
+        "ともだちの うちへ いきました。"
+      ],
+      "answer": 2,
+      "explain": "The water was cold, so they didn't swim, but they took lots of photos. The sea might make you think of およぎました, but the text says およぎませんでした."
+    },
+    {
+      "id": "n5-r-02",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "ゆきさんは うちへ かえって、はじめに なにを しますか。",
+      "passage": "（つくえの 上に メモが あります。）\n\nゆきへ\n\nおかえりなさい。\nあめが ふりますから、まず まどを しめて ください。それから、スーパーで ぎゅうにゅうを かって きて ください。\nばんごはんは わたしが つくります。六時ごろ かえります。\n\nはは",
+      "options": [
+        "ぎゅうにゅうを かいます。",
+        "まどを しめます。",
+        "ばんごはんを つくります。",
+        "おかあさんに でんわを します。"
+      ],
+      "answer": 1,
+      "explain": "まず means \"first\", and it's next to closing the windows. The milk comes after that (それから), and Mum's making dinner herself."
+    },
+    {
+      "id": "n5-r-03",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "「わたし」の いまの へやは どれですか。",
+      "passage": "わたしは 先月、あたらしい へやに きました。まえの へやは ひろかったですが、えきから あるいて 三十分 かかりました。いまの へやは えきから 五分です。とても べんりです。でも、まえの へやより せまいですから、大きい つくえは ありません。",
+      "options": [
+        "えきから とおくて、ひろい へや",
+        "えきから とおくて、せまい へや",
+        "えきから ちかくて、ひろい へや",
+        "えきから ちかくて、せまい へや"
+      ],
+      "answer": 3,
+      "explain": "The writer's room now is five minutes from the station, but it's small. The big one that's far away is the old room (まえの へや)."
+    },
+    {
+      "id": "n5-r-04",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "パーティーに いく 人は、なにを もって いきますか。",
+      "passage": "みなさんへ\n\n土よう日に わたしの うちで パーティーを します。十二時に きて ください。\nたべものは わたしが つくります。のみものは みなさんが もって きて ください。おかねは いりません。プレゼントも いりません。\n\nマリア",
+      "options": [
+        "のみもの",
+        "たべもの",
+        "おかね",
+        "プレゼント"
+      ],
+      "answer": 0,
+      "explain": "Everyone brings something to drink. Maria's making the food, nobody needs any money, and she'd rather you didn't bring presents."
+    },
+    {
+      "id": "n5-r-05",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "この 人は、いま どうして じてんしゃで かいしゃへ いきますか。",
+      "passage": "わたしは まえ、バスで かいしゃへ いきました。バスは やすくて べんりです。でも、あさは いつも 人が おおくて、いやでした。ですから、先週 じてんしゃを かいました。うちから かいしゃまで じてんしゃで 四十分です。すこし とおいですが、いまは まいあさ じてんしゃで いきます。",
+      "options": [
+        "バスが たかいですから",
+        "うちから かいしゃまで ちかいですから",
+        "あさ、バスに 人が おおいですから",
+        "じてんしゃが すきですから"
+      ],
+      "answer": 2,
+      "explain": "The bus was always packed and the writer hated it, so they switched to a bicycle. They say the bus was cheap, so たかい can't be right."
+    },
+    {
+      "id": "n5-r-06",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "ジョンさんは 子どもと ふたりで どうぶつえんへ いきます。ジョンさんは おとなです。子どもは 八さいです。ふたりで いくらですか。",
+      "passage": "みどり どうぶつえん\n\n【じかん】ごぜん 九時 ～ ごご 五時\n【やすみ】月よう日\n\n【おかね】（ひとり）\n・おとな（十三さいから）…… 六百円\n・子ども（六さい～十二さい）…… 二百円\n・子ども（五さいまで）…… 〇円",
+      "options": [
+        "五百円",
+        "六百円",
+        "八百円",
+        "千円"
+      ],
+      "answer": 2,
+      "explain": "One adult is 600 yen and a child from 6 to 12 is 200 yen, so that's 800 yen. It would only be 600 yen if the child were five or younger."
+    },
+    {
+      "id": "n5-r-07",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "アンナさんは 日本ごの クラスに いきたいです。しごとは 月よう日から 金よう日まで、まいにち ごご 六時までです。どの クラスに いきますか。",
+      "passage": "さくら日本ごきょうしつ\n\nAクラス　月よう日　　ごぜん 十時 ～ 十一時\nBクラス　火よう日　　ごご 五時半 ～ 六時半\nCクラス　水よう日　　ごご 二時 ～ 三時\nDクラス　木よう日　　ごご 七時 ～ 八時\n\n※ 土よう日と 日よう日は 休みです。",
+      "options": [
+        "Aクラス",
+        "Bクラス",
+        "Cクラス",
+        "Dクラス"
+      ],
+      "answer": 3,
+      "explain": "Anna's free after 6 p.m. on weekdays, and class D starts at 7 p.m. on Thursday. B is in the evening too, but it starts at 5:30, and she's still at work then."
+    },
+    {
+      "id": "n5-r-08",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "きょうは 水よう日です。やすい ものは どれですか。",
+      "passage": "スーパー ひかり　今週の やすい もの\n\n月よう日・火よう日 …… たまご\n水よう日・木よう日 …… くだもの\n金よう日 …… さかな\n土よう日・日よう日 …… パン",
+      "options": [
+        "たまご",
+        "くだもの",
+        "さかな",
+        "パン"
+      ],
+      "answer": 1,
+      "explain": "Fruit is cheap on Wednesday. Eggs are Monday, fish is Friday, and bread is only cheap at the weekend."
+    },
+    {
+      "id": "n5-h-01",
+      "section": "listening",
+      "type": "task",
+      "stem": "おきゃくさんは どの かばんを かいますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "店で、お客さんと店の人が話しています。お客さんはどのかばんを買いますか。"
+        },
+        {
+          "voice": "A",
+          "text": "すみません。かばんを見せてください。"
+        },
+        {
+          "voice": "B",
+          "text": "はい。大きいのと小さいのがありますよ。"
+        },
+        {
+          "voice": "A",
+          "text": "小さいのがいいです。黒いのはありますか。"
+        },
+        {
+          "voice": "B",
+          "text": "すみません。小さいかばんは白だけです。黒は大きいのだけです。"
+        },
+        {
+          "voice": "A",
+          "text": "そうですか。大きいのは重いですね。じゃあ、小さいのをください。"
+        },
+        {
+          "voice": "B",
+          "text": "はい、ありがとうございます。"
+        },
+        {
+          "voice": "N",
+          "text": "お客さんはどのかばんを買いますか。"
+        }
+      ],
+      "options": [
+        "大きくて くろい かばん",
+        "大きくて しろい かばん",
+        "小さくて くろい かばん",
+        "小さくて しろい かばん"
+      ],
+      "answer": 3,
+      "explain": "The customer wants a small bag and asks for a black one. The small ones only come in white, though, so they take white. Small and black is just what they wanted at first."
+    },
+    {
+      "id": "n5-h-02",
+      "section": "listening",
+      "type": "task",
+      "stem": "がくせいは あした なにを もって いきますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "先生が学生に話しています。学生はあした何を持って行きますか。"
+        },
+        {
+          "voice": "A",
+          "text": "みなさん、あしたは動物園へ行きます。朝九時に駅へ来てください。昼ごはんはレストランで食べますから、お弁当はいりません。飲み物は持ってきてください。写真は私がカメラで撮ります。あしたは天気がいいですから、傘はいりません。"
+        },
+        {
+          "voice": "N",
+          "text": "学生はあした何を持って行きますか。"
+        }
+      ],
+      "options": [
+        "おべんとう",
+        "のみもの",
+        "カメラ",
+        "かさ"
+      ],
+      "answer": 1,
+      "explain": "The teacher asks everyone to bring a drink. Lunch is at a restaurant and the teacher's bringing the camera. The weather will be good, so nobody needs an umbrella."
+    },
+    {
+      "id": "n5-h-03",
+      "section": "listening",
+      "type": "task",
+      "stem": "ふたりは なんじに あいますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "友だち二人が話しています。二人は何時に会いますか。"
+        },
+        {
+          "voice": "A",
+          "text": "あしたの映画は何時からですか。"
+        },
+        {
+          "voice": "B",
+          "text": "三時からです。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、映画の前に、いっしょにコーヒーを飲みませんか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいですね。じゃあ、映画の一時間前に、駅で会いましょう。"
+        },
+        {
+          "voice": "A",
+          "text": "はい、わかりました。"
+        },
+        {
+          "voice": "N",
+          "text": "二人は何時に会いますか。"
+        }
+      ],
+      "options": [
+        "一時",
+        "二時",
+        "三時",
+        "四時"
+      ],
+      "answer": 1,
+      "explain": "The film starts at three, and they're meeting an hour before for coffee. That makes it two o'clock. Three is when the film starts."
+    },
+    {
+      "id": "n5-h-04",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人は きのう なにを しましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人はきのう何をしましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "きのうの日曜日は、海へ行きましたか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいえ。雨でしたから、うちにいました。"
+        },
+        {
+          "voice": "A",
+          "text": "そうですか。うちでテレビを見ましたか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいえ。妹とケーキを作りました。本も読みたかったですが、時間がありませんでした。"
+        },
+        {
+          "voice": "N",
+          "text": "この人はきのう何をしましたか。"
+        }
+      ],
+      "options": [
+        "うみへ いきました。",
+        "本を よみました。",
+        "ケーキを つくりました。",
+        "テレビを みました。"
+      ],
+      "answer": 2,
+      "explain": "It was raining, so they stayed in and made a cake with their little sister. They wanted to read a book too, but they ran out of time."
+    },
+    {
+      "id": "n5-h-05",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人は どうして きのう 学校を 休みましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "学校で二人が話しています。この人はどうしてきのう学校を休みましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "きのうは学校に来ませんでしたね。風邪でしたか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいえ、私は元気でした。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、仕事でしたか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいえ。子どもが病気でしたから、いっしょに病院へ行きました。"
+        },
+        {
+          "voice": "A",
+          "text": "そうですか。大変でしたね。"
+        },
+        {
+          "voice": "N",
+          "text": "この人はどうしてきのう学校を休みましたか。"
+        }
+      ],
+      "options": [
+        "子どもが びょうきでしたから",
+        "かぜを ひきましたから",
+        "しごとが ありましたから",
+        "電車が 来ませんでしたから"
+      ],
+      "answer": 0,
+      "explain": "This person's fine. It was their child who was ill, so they went to the hospital together. The cold is only the other person's guess."
+    },
+    {
+      "id": "n5-h-06",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人は きょう なにで かいしゃへ 来ましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で二人が話しています。この人はきょうなにで会社へ来ましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "おはようございます。いつもの電車で来ましたか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいえ。いつもは電車ですが、けさは遅く起きましたから、タクシーで来ました。"
+        },
+        {
+          "voice": "A",
+          "text": "そうですか。私は自転車です。"
+        },
+        {
+          "voice": "B",
+          "text": "いいですね。"
+        },
+        {
+          "voice": "N",
+          "text": "この人はきょうなにで会社へ来ましたか。"
+        }
+      ],
+      "options": [
+        "電車",
+        "バス",
+        "じてんしゃ",
+        "タクシー"
+      ],
+      "answer": 3,
+      "explain": "They got up late today, so they took a taxi. The train is what they take most days (いつもは), and that's the trap."
+    },
+    {
+      "id": "n5-h-07",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "レストランで 水が のみたいです。店の 人に なんと いいますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "レストランで水が飲みたいです。店の人に何と言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "水、いかがですか。",
+        "すみません、水を ください。",
+        "水は いりません。"
+      ],
+      "answer": 1,
+      "explain": "Use 〜を ください to ask for something. いかがですか offers something, so that's what the waiter would say to you."
+    },
+    {
+      "id": "n5-h-08",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "先生の へやに はいります。なんと いいますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "先生の部屋に入ります。何と言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "いってきます。",
+        "ただいま。",
+        "しつれいします。"
+      ],
+      "answer": 2,
+      "explain": "Say しつれいします when you go into a room like a teacher's office. ただいま is only for when you get back to your own home or office."
+    },
+    {
+      "id": "n5-h-09",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "先生の はなしが よく わかりませんでした。もう いちど ききたいです。なんと いいますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "先生の話がよくわかりませんでした。もう一度聞きたいです。何と言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "すみません、もう いちど おねがいします。",
+        "すみません、もう いちど いいましょうか。",
+        "すみません、もう いちど きいて ください。"
+      ],
+      "answer": 0,
+      "explain": "もう いちど おねがいします asks the teacher to say it again. きいて ください tells the teacher to listen, and いいましょうか offers to say it yourself."
+    },
+    {
+      "id": "n5-h-10",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい へんじを えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "いつ日本へ来ましたか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "ひこうきで きました。",
+        "にほんは はじめてです。",
+        "きょねんの 四月です。"
+      ],
+      "answer": 2,
+      "explain": "いつ asks when, so you need a time. ひこうきで きました would answer \"how did you get here?\"."
+    },
+    {
+      "id": "n5-h-11",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい へんじを えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "すみません、この席、いいですか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "ええ、どうぞ。",
+        "ええ、いい いすですね。",
+        "いいえ、すわりません。"
+      ],
+      "answer": 0,
+      "explain": "この せき、いいですか is asking if they can sit there, and ええ、どうぞ says go ahead. The second reply takes いい to mean \"good\", but nobody's asking whether it's a nice chair."
+    },
+    {
+      "id": "n5-h-12",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい へんじを えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "昼ごはんはもう食べましたか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "はい、たべましょう。",
+        "いいえ、まだです。",
+        "いいえ、もう たべました。"
+      ],
+      "answer": 1,
+      "explain": "When someone asks もう たべましたか, you can say いいえ、まだです, \"no, not yet\". いいえ doesn't fit with もう たべました. If you've eaten, the answer's はい."
+    }
+  ]
+}

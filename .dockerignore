@@ -1,0 +1,14 @@
+# Leave everything out, then add only what the server needs.
+# This keeps data/, .env and backups out of the image.
+*
+!package.json
+!LICENSE
+!LICENSE-CONTENT
+!CREDITS.md
+!server
+!client
+!content
+!scripts
+!third_party
+**/.DS_Store
+**/*.log

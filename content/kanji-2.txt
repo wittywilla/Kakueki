@@ -1,0 +1,218 @@
+# N2
+企|キ|くわだ|scheme, undertake|6
+営|エイ|いとな|run (a business)|12
+催|サイ|もよお|put on (an event), press|13
+促|ソク|うなが|urge, hurry along|9
+検|ケン||examine, check|12
+討|トウ|う|attack, discuss|10
+把|ハ||grasp, grip|7
+源|ゲン|みなもと|source, origin|13
+齢|レイ||age, years|17
+占|セン|し,うらな|occupy, tell fortunes|5
+率|リツ,ソツ|ひき|rate, lead|11
+鋭|エイ|するど|sharp, keen|15
+鈍|ドン|にぶ|dull, blunt|12
+乏|ボウ|とぼ|short of, scanty|4
+補|ホ|おぎな|supplement|12
+省|セイ,ショウ|はぶ,かえり|omit, ministry|9
+査|サ||look into, inspect|9
+訂|テイ||put right (text)|9
+匿|トク||hide (your name)|10
+捜|ソウ|さが|search for (a person, clue)|10
+証|ショウ||proof, evidence|12
+士|シ||warrior, qualified person|3
+防|ボウ|ふせ|prevent, defend|7
+臣|シン,ジン||lord's servant, minister|7
+党|トウ||political party|10
+与|ヨ|あた|give, grant|3
+軍|グン||army|9
+隊|タイ||squad, corps|12
+兵|ヘイ,ヒョウ||soldier|7
+為|イ||sake, purpose|9
+停|テイ||halt|11
+帳|チョウ||notebook, ledger|11
+保|ホ|たも|keep, preserve|9
+請|セイ,シン|こ,う|request, undertake|15
+署|ショ||government office, sign|13
+派|ハ||faction, dispatch|9
+遣|ケン|つか|send out, use|13
+昇|ショウ|のぼ|rise, ascend|8
+遇|グウ||come across, treat|12
+織|シキ,ショク|お|weave|18
+承|ショウ|うけたまわ|agree, be told|8
+依|イ,エ||depend on|8
+延|エン|の|put off, stretch out|8
+販|ハン||deal in, market|11
+帯|タイ|おび,お|belt, zone|10
+密|ミツ||dense, secret|11
+籍|セキ||official register, membership|20
+庶|ショ||ordinary people|11
+染|セン|そ,し|dye, soak|9
+副|フク||vice-, secondary|11
+施|シ,セ|ほどこ|carry out, give out|9
+設|セツ|もう|set up, establish|11
+救|キュウ|すく|rescue, save|11
+奨|ショウ||encourage|13
+導|ドウ|みちび|guide|15
+析|セキ||analyse|8
+統|トウ|す|unite, govern|12
+仮|カ,ケ|かり|temporary, supposed|6
+液|エキ||liquid|11
+固|コ|かた|harden, solid|8
+属|ゾク||belong to|12
+圧|アツ||pressure|5
+胞|ホウ||cell, membrane|9
+巣|ソウ|す|nest|11
+群|グン|む|flock, group|13
+畜|チク||livestock|10
+菌|キン||germ, bacteria|11
+陸|リク||land|11
+排|ハイ||expel, reject|11
+洪|コウ||flood|9
+噴|フン|ふ|spout, erupt|15
+爆|バク||explode|19
+旧|キュウ||former, old|5
+訓|クン||instruction, native reading|10
+漁|ギョ,リョウ||fishing|14
+造|ゾウ|つく|manufacture, produce|10
+炭|タン|すみ|charcoal, coal|9
+耕|コウ|たがや|plough|10
+築|チク|きず|construct|16
+稿|コウ||manuscript|15
+充|ジュウ|あ|fill up|6
+奪|ダツ|うば|snatch|14
+諸|ショ||various|15
+各|カク|おのおの|each|6
+総|ソウ||overall, gross|14
+層|ソウ||layer|14
+抽|チュウ||extract, draw out|8
+般|ハン||in general, all sorts|10
+街|ガイ,カイ|まち|street, town area|12
+緯|イ||latitude, how things went|16
+含|ガン|ふく|contain|7
+劣|レツ|おと|not as good|6
+第|ダイ||ordinal (first, second…)|11
+誠|セイ|まこと|sincerity|13
+毒|ドク||poison|8
+貴|キ|とうと,たっと|precious, noble|12
+豪|ゴウ||splendid, powerful|14
+順|ジュン||order, sequence|12
+勇|ユウ|いさ|courage|9
+芸|ゲイ||art, performance|7
+奏|ソウ|かな|play music|9
+俳|ハイ||actor, haiku|10
+陶|トウ||pottery|11
+宗|シュウ,ソウ||religion, sect|8
+仏|ブツ|ほとけ|Buddha|4
+跡|セキ|あと|trace, remains|13
+城|ジョウ|しろ|castle|9
+航|コウ||navigate, sail|10
+整|セイ|ととの|put in order|16
+掘|クツ|ほ|dig|11
+埋|マイ|う|bury|10
+逆|ギャク|さか|reverse, opposite|9
+従|ジュウ|したが|obey, follow|10
+雇|コ|やと|hire|12
+兼|ケン|か|combine, double as|10
+委|イ|ゆだ|leave to someone, committee|8
+託|タク||leave in someone's hands|10
+創|ソウ|つく|create|12
+償|ショウ|つぐな|make amends|17
+拡|カク||expand|8
+頂|チョウ|いただ,いただき|peak, humbly receive|11
+垂|スイ|た|hang down, droop|8
+径|ケイ||diameter, path|8
+税|ゼイ||tax|12
+賃|チン||wages, fare|13
+績|セキ||achievements, results|17
+製|セイ||made in, factory-made|14
+庫|コ||storehouse|10
+換|カン|か|exchange|12
+戸|コ|と|door, household|4
+療|リョウ||treat (illness)|17
+診|シン|み|examine a patient|12
+健|ケン|すこ|healthy|11
+康|コウ||good health|11
+看|カン||watch over, look after|9
+介|カイ||come between, help out|4
+児|ジ,ニ||infant, child|7
+講|コウ||lecture|17
+授|ジュ|さず|grant, instruct|11
+養|ヨウ|やしな|bring up, feed|15
+測|ソク|はか|measure (length, speed)|12
+則|ソク||rule, law|9
+誤|ゴ|あやま|mistake|14
+素|ソ,ス||element, plain|10
+酸|サン|す|acid, sour|14
+蒸|ジョウ|む|steam|13
+射|シャ|い|shoot|10
+細|サイ|ほそ,こま|slender, detailed|11
+幹|カン|みき|trunk, main part|13
+寿|ジュ|ことぶき|longevity|7
+粉|フン|こな,こ|powder|10
+星|セイ|ほし|star|9
+島|トウ|しま|island|10
+砂|サ,シャ|すな|sand|9
+汚|オ|きたな,よご,けが|dirty|6
+復|フク||back again, once more|12
+興|コウ,キョウ|おこ|interest, revive|16
+災|サイ|わざわ|disaster|7
+募|ボ|つの|recruit, raise funds|12
+傷|ショウ|きず,いた|wound, scratch|13
+装|ソウ,ショウ|よそお|dress, equip|12
+像|ゾウ||statue, image|14
+煮|シャ|に|boil, simmer|12
+戻|レイ|もど|go back to, put back|7
+巻|カン|ま,まき|roll, volume|9
+極|キョク,ゴク|きわ|the very end, pole|12
+裏|リ|うら|reverse side|13
+額|ガク|ひたい|sum, forehead|18
+準|ジュン||level, semi-|13
+超|チョウ|こ|exceed, super-|12
+象|ショウ,ゾウ||elephant, phenomenon|12
+照|ショウ|て|shine, compare|13
+械|カイ||device, mechanism|11
+就|シュウ|つ|take up (a job)|12
+影|エイ|かげ|shadow|15
+響|キョウ|ひび|echo, resound|20
+専|セン|もっぱ|exclusive, specialise|9
+態|タイ||state, attitude|14
+異|イ|こと|different, strange|11
+厚|コウ|あつ|thick (flat), kind-hearted|9
+礼|レイ||courtesy, thanks|5
+激|ゲキ|はげ|violent, intense|16
+騒|ソウ|さわ|make a noise, fuss|18
+油|ユ|あぶら|oil|8
+疲|ヒ|つか|tired|10
+混|コン|ま,こ|blend, be crowded|11
+栄|エイ|さか,は|do well, glory|9
+薄|ハク|うす|faint, not thick|16
+湿|シツ|しめ|damp|12
+乱|ラン|みだ|disorder|7
+刺|シ|さ|stab, pierce|8
+畳|ジョウ|たた,たたみ|tatami mat, fold|12
+敬|ケイ|うやま|respect|12
+甘|カン|あま|sweet, indulgent|5
+周|シュウ|まわ|circumference, around|8
+辺|ヘン|あた,べ|vicinity, side|5
+角|カク|かど,つの|angle, corner, horn|7
+批|ヒ||criticise|7
+評|ヒョウ||evaluate, comment|12
+輸|ユ||transport|16
+貿|ボウ||trade|12
+票|ヒョウ||ballot, slip|11
+純|ジュン||pure and simple|10
+略|リャク||shorten, outline|11
+版|ハン||edition, printing plate|8
+刷|サツ|す|print|8
+刊|カン||publish|5
+誌|シ||magazine|14
+著|チョ|いちじる,あらわ|author, notable|11
+編|ヘン|あ|compile, knit|15
+涙|ルイ|なみだ|tears|10
+燃|ネン|も|burn|16
+焼|ショウ|や|roast, grill|12
+凍|トウ|こお,こご|freeze|10
+溶|ヨウ|と|dissolve|13
+清|セイ,ショウ|きよ|clean, pure|11
+央|オウ||centre|5

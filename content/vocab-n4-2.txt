@@ -1,0 +1,505 @@
+# Doing it, or it happens|あげる・あがる|ageru, agaru
+上げる|あげる|v1|to raise (something)
+上がる|あがる|v5|to rise, go up
+下げる|さげる|v1|to lower (something)
+下がる|さがる|v5|to go down, drop
+動かす|うごかす|v5|to move (something)
+動く|うごく|v5|to move (by itself)
+回す|まわす|v5|to turn (something) round
+回る|まわる|v5|to go round, spin
+折る|おる|v5|to fold; snap (something)
+折れる|おれる|v1|to snap; get folded
+割る|わる|v5|to smash, split (something)
+破る|やぶる|v5|to tear (something); break (a promise)
+破れる|やぶれる|v1|to tear (by itself)
+切れる|きれる|v1|to get cut; run out
+汚す|よごす|v5|to make dirty
+倒す|たおす|v5|to knock over
+起こす|おこす|v5|to wake (someone) up
+起こる|おこる|v5|to happen, occur
+止む|やむ|v5|to stop (rain, noise)
+付く|つく|v5|to stick, be attached; come on (a light)
+# More verb pairs|なおす・なおる|naosu, naoru
+直る|なおる|v5|to get fixed
+治す|なおす|v5|to cure
+乾かす|かわかす|v5|to dry (something)
+沸く|わく|v5|to come to the boil
+焼ける|やける|v1|to be cooked through; burn down
+増やす|ふやす|v5|to get more of, add to
+減らす|へらす|v5|to cut down on
+届く|とどく|v5|to be delivered; reach
+戻す|もどす|v5|to put back
+戻る|もどる|v5|to go back, return
+残す|のこす|v5|to leave (some) behind
+残る|のこる|v5|to stay behind, be left
+冷やす|ひやす|v5|to chill (something)
+冷える|ひえる|v1|to get cold
+温める|あたためる|v1|to warm (something) up
+育てる|そだてる|v1|to raise, bring up
+育つ|そだつ|v5|to grow up
+伝える|つたえる|v1|to pass on (a message)
+伝わる|つたわる|v5|to be passed on, get across
+無くなる|なくなる|v5|to go missing; run out
+亡くなる|なくなる|v5|to pass away
+# Pairs you meet every day|みる・みえる|miru, mieru
+見える|みえる|v1|can be seen
+聞こえる|きこえる|v1|can be heard
+建てる|たてる|v1|to build
+建つ|たつ|v5|to be built
+立てる|たてる|v1|to stand (something) up; make (a plan)
+移す|うつす|v5|to transfer (something)
+移る|うつる|v5|to move over to
+写す|うつす|v5|to copy (by hand)
+写る|うつる|v5|to appear in (a photo)
+隠す|かくす|v5|to hide (something)
+隠れる|かくれる|v1|to hide (oneself)
+流す|ながす|v5|to let flow, flush
+流れる|ながれる|v1|to flow
+鳴らす|ならす|v5|to ring (a bell)
+鳴る|なる|v5|to sound, ring (by itself)
+進む|すすむ|v5|to go forward
+進める|すすめる|v1|to move (something) forward
+過ごす|すごす|v5|to spend (time)
+過ぎる|すぎる|v1|to go past, exceed
+取れる|とれる|v1|to come off
+済む|すむ|v5|to be over, be settled
+# Two verbs in one|とりかえる|torikaeru
+思い出す|おもいだす|v5|to recall
+取り替える|とりかえる|v1|to replace, swap
+取り出す|とりだす|v5|to take out (from inside)
+飛び出す|とびだす|v5|to rush out
+飛び込む|とびこむ|v5|to jump into
+申し込む|もうしこむ|v5|to apply, sign up
+話しかける|はなしかける|v1|to start talking to
+話し合う|はなしあう|v5|to talk something over
+知り合う|しりあう|v5|to get to know each other
+付き合う|つきあう|v5|to go out with; keep company
+似合う|にあう|v5|to suit (someone)
+書き直す|かきなおす|v5|to rewrite
+見直す|みなおす|v5|to check over again
+受け取る|うけとる|v5|to receive (a parcel, a letter)
+見送る|みおくる|v5|to see (someone) off
+乗り遅れる|のりおくれる|v1|to miss (a train)
+通り過ぎる|とおりすぎる|v1|to walk past
+繰り返す|くりかえす|v5|to repeat
+追いかける|おいかける|v1|to chase
+追いつく|おいつく|v5|to catch up
+# Begin, finish, overdo|たべはじめる|tabehajimeru
+食べ始める|たべはじめる|v1|to start eating
+読み終わる|よみおわる|v5|to finish reading
+書き終わる|かきおわる|v5|to finish writing
+降り出す|ふりだす|v5|to start raining
+泣き出す|なきだす|v5|to burst into tears
+笑い出す|わらいだす|v5|to burst out laughing
+食べ過ぎる|たべすぎる|v1|to eat too much
+飲み過ぎる|のみすぎる|v1|to drink too much
+働き過ぎる|はたらきすぎる|v1|to work too much
+歩き続ける|あるきつづける|v1|to keep on walking
+立ち上がる|たちあがる|v5|to get to one's feet
+立ち止まる|たちどまる|v5|to stop walking
+持ち上げる|もちあげる|v1|to lift up
+呼び出す|よびだす|v5|to call someone over, page
+乗り越す|のりこす|v5|to miss your stop
+着替える|きがえる|v1|to change clothes
+落とし物|おとしもの|n|dropped item
+食べ終わる|たべおわる|v5|to finish eating
+言い直す|いいなおす|v5|to put it another way
+# Respectful speech|そんけいご|sonkeigo
+敬語|けいご|n|polite language
+ご覧になる|ごらんになる|v5|to look at (honorific)
+お休みになる|おやすみになる|v5|to sleep (honorific)
+おいでになる|おいでになる|v5|to be, come (very honorific)
+お見えになる|おみえになる|v5|to arrive (honorific)
+お召しになる|おめしになる|v5|to wear (honorific)
+お亡くなりになる|おなくなりになる|v5|to pass away (honorific)
+ご覧ください|ごらんください|exp|please take a look
+お待ちください|おまちください|exp|please wait
+お掛けください|おかけください|exp|please have a seat
+お入りください|おはいりください|exp|please come in
+お客様|おきゃくさま|n|guest, customer (polite)
+お名前|おなまえ|n|(your) name (polite)
+ご家族|ごかぞく|n|(your) family (polite)
+お子様|おこさま|n|(your) child (very polite)
+お孫さん|おまごさん|n|(someone's) grandchild
+息子さん|むすこさん|n|(someone's) son
+娘さん|むすめさん|n|(someone's) daughter
+よろしい|よろしい|adj-i|good, acceptable (polite)
+いかが|いかが|pn|how (polite); how about
+# Humble and set phrases|けんじょうご|kenjougo
+いたす|いたす|v5|to do (humble)
+おる|おる|v5|to be (humble)
+伺う|うかがう|v5|to ask, visit (humble)
+お目にかかる|おめにかかる|v5|to meet (humble)
+お目にかける|おめにかける|v1|to show (humble)
+存じる|ぞんじる|v1|to think, know (humble)
+存じ上げる|ぞんじあげる|v1|to know (a person) (humble)
+ございます|ございます|exp|there is (very polite)
+でございます|でございます|exp|is (very polite)
+かしこまりました|かしこまりました|exp|certainly (staff to customer)
+お待たせしました|おまたせしました|exp|sorry to have kept you waiting
+申し訳ございません|もうしわけございません|exp|I deeply apologise
+お邪魔します|おじゃまします|exp|thanks for having me (entering a home)
+お世話になりました|おせわになりました|exp|thank you for all your help
+おかげさまで|おかげさまで|exp|thankfully, thanks to you
+こちらこそ|こちらこそ|exp|no, the pleasure is mine
+お先に|おさきに|exp|I'll go ahead of you (when leaving or going first)
+ご遠慮ください|ごえんりょください|exp|please refrain
+恐れ入ります|おそれいります|exp|much obliged; pardon me (very polite)
+お祝い|おいわい|n|celebration, congratulatory gift
+# Family and people|ひとびと|hitobito
+親|おや|n|parent
+祖父|そふ|n|(my) grandfather
+祖母|そぼ|n|(my) grandmother
+息子|むすこ|n|(my) son
+娘|むすめ|n|(my) daughter
+赤ちゃん|あかちゃん|n|baby (affectionate)
+親戚|しんせき|n|relative
+男性|だんせい|n|man (formal)
+女性|じょせい|n|woman (formal)
+彼ら|かれら|pn|they, them
+僕|ぼく|pn|I (used by men)
+君|きみ|pn|you (familiar)
+先輩|せんぱい|n|someone senior to you (school, work)
+後輩|こうはい|n|someone junior to you (school, work)
+友人|ゆうじん|n|friend (formal)
+お客さん|おきゃくさん|n|visitor, customer
+看護師|かんごし|n|nurse
+歯医者|はいしゃ|n|dentist
+運転手|うんてんしゅ|n|driver
+歌手|かしゅ|n|singer
+泥棒|どろぼう|n|thief
+市民|しみん|n|citizen
+# House and furniture|すまい|sumai
+家具|かぐ|n|furniture
+壁|かべ|n|wall
+天井|てんじょう|n|ceiling
+床|ゆか|n|floor (surface)
+屋根|やね|n|roof
+畳|たたみ|n|tatami mat
+布団|ふとん|n|futon
+毛布|もうふ|n|blanket
+押し入れ|おしいれ|n|built-in cupboard
+引き出し|ひきだし|n|drawer
+棚|たな|n|shelf
+鏡|かがみ|n|mirror
+カーテン|カーテン|n|curtain
+ソファ|ソファ|n|sofa
+暖房|だんぼう|n|heating
+冷房|れいぼう|n|air conditioning
+洗濯機|せんたくき|n|washing machine
+掃除機|そうじき|n|vacuum cleaner
+電子レンジ|でんしレンジ|n|microwave oven
+水道|すいどう|n|water supply
+ガス|ガス|n|gas
+留守|るす|n|being out, nobody home
+# Around the house|かじ|kaji
+家事|かじ|n|housework
+ごみ|ごみ|n|rubbish
+ごみ箱|ごみばこ|n|rubbish bin
+袋|ふくろ|n|carrier bag
+糸|いと|n|thread
+おもちゃ|おもちゃ|n|toy
+人形|にんぎょう|n|doll
+拭く|ふく|v5|to wipe
+飾る|かざる|v5|to decorate
+包む|つつむ|v5|to wrap
+塗る|ぬる|v5|to paint, spread on
+植える|うえる|v1|to plant
+飼う|かう|v5|to keep (a pet)
+掛ける|かける|v1|to hang up; sit down; multiply
+故障|こしょう|vs|breakdown (of a machine)
+修理|しゅうり|vs|repair
+電池|でんち|n|battery
+機械|きかい|n|machine
+住所|じゅうしょ|n|address
+近所|きんじょ|n|neighbourhood
+寝坊|ねぼう|vs|oversleeping
+# School life|がっこう せいかつ|gakkou seikatsu
+席|せき|n|seat, place to sit
+出席|しゅっせき|vs|attendance
+欠席|けっせき|vs|absence (from class)
+遅刻|ちこく|vs|being late (for school, work)
+合格|ごうかく|vs|passing (an exam)
+留学|りゅうがく|vs|studying abroad
+校長|こうちょう|n|head teacher
+小説|しょうせつ|n|novel
+文学|ぶんがく|n|literature
+文法|ぶんぽう|n|grammar
+発音|はつおん|vs|pronunciation
+会話|かいわ|vs|conversation
+翻訳|ほんやく|vs|translation (written)
+通訳|つうやく|vs|interpreting (spoken)
+数学|すうがく|n|mathematics
+科学|かがく|n|science
+医学|いがく|n|medicine (the subject)
+計算|けいさん|vs|calculation
+点|てん|n|point, mark
+レポート|レポート|n|report (written up)
+間違える|まちがえる|v1|to make a mistake
+数える|かぞえる|v1|to count
+# Working together|かいしゃで|kaisha de
+事務所|じむしょ|n|office
+会場|かいじょう|n|venue
+課長|かちょう|n|section manager
+アルバイト|アルバイト|vs|part-time job
+連絡|れんらく|vs|getting in touch
+相談|そうだん|vs|asking for advice
+紹介|しょうかい|vs|introduction (of people)
+招待|しょうたい|vs|invitation
+返事|へんじ|vs|reply
+用意|ようい|vs|getting things ready
+注意|ちゅうい|vs|taking care, a warning
+賛成|さんせい|vs|agreement (with a plan)
+反対|はんたい|vs|opposition; the opposite
+競争|きょうそう|vs|competition
+中止|ちゅうし|vs|cancellation (of an event)
+規則|きそく|n|rule
+貿易|ぼうえき|vs|foreign trade
+輸出|ゆしゅつ|vs|export
+輸入|ゆにゅう|vs|import
+生産|せいさん|vs|production
+辞める|やめる|v1|to quit (a job)
+やめる|やめる|v1|to stop doing, give up (a habit)
+# Out in nature|しぜんの なかで|shizen no naka de
+星|ほし|n|star
+雲|くも|n|cloud
+林|はやし|n|small wood, grove
+森|もり|n|forest
+島|しま|n|island
+湖|みずうみ|n|lake
+海岸|かいがん|n|seashore
+石|いし|n|stone
+砂|すな|n|sand
+葉|は|n|leaf
+草|くさ|n|grass
+枝|えだ|n|branch
+虫|むし|n|insect, bug
+空気|くうき|n|air
+光|ひかり|n|light (rays)
+火|ひ|n|fire, flame
+田舎|いなか|n|countryside
+郊外|こうがい|n|suburbs
+馬|うま|n|horse
+牛|うし|n|cow
+小鳥|ことり|n|small bird
+天気予報|てんきよほう|n|weather forecast
+# Health and the body|からだの ちょうし|karada no choushi
+首|くび|n|neck
+肩|かた|n|shoulder
+胸|むね|n|chest
+背中|せなか|n|back (of the body)
+毛|け|n|hair, fur
+ひげ|ひげ|n|beard, whiskers
+涙|なみだ|n|tears
+力|ちから|n|strength, power
+心|こころ|n|heart, mind
+気持ち|きもち|n|feeling
+具合|ぐあい|n|how you're feeling, condition
+夢|ゆめ|n|dream
+運動|うんどう|vs|exercise
+水泳|すいえい|n|swimming
+体温|たいおん|n|body temperature
+体重|たいじゅう|n|weight (of a person)
+身長|しんちょう|n|height (of a person)
+お年寄り|おとしより|n|elderly person (polite)
+転ぶ|ころぶ|v5|to trip and fall
+噛む|かむ|v5|to bite, chew
+# Food in detail|あじ|aji
+味|あじ|n|flavour
+匂い|におい|n|smell
+油|あぶら|n|oil
+味噌|みそ|n|miso
+ソース|ソース|n|sauce
+ジャム|ジャム|n|jam
+豆|まめ|n|bean
+米|こめ|n|rice (uncooked)
+食料品|しょくりょうひん|n|groceries
+朝食|ちょうしょく|n|breakfast (formal)
+昼食|ちゅうしょく|n|lunch (formal)
+夕食|ゆうしょく|n|evening meal
+ごちそう|ごちそう|vs|a feast; treating someone
+お代わり|おかわり|vs|a second helping, a refill
+注文|ちゅうもん|vs|order (in a shop)
+乾杯|かんぱい|vs|a toast, cheers
+鍋|なべ|n|cooking pot
+ステーキ|ステーキ|n|steak
+ハンバーグ|ハンバーグ|n|hamburger steak
+濃い|こい|adj-i|strong (coffee), dark (colour)
+生|なま|n|raw, fresh (uncooked)
+# Shops and clothes|うりば|uriba
+値段|ねだん|n|price
+品物|しなもの|n|goods
+売り場|うりば|n|sales counter, department
+レジ|レジ|n|checkout, till
+お釣り|おつり|n|change (money back)
+払う|はらう|v5|to pay
+割引|わりびき|vs|money off
+贈り物|おくりもの|n|gift (formal)
+着物|きもの|n|kimono
+下着|したぎ|n|underwear
+手袋|てぶくろ|n|gloves
+指輪|ゆびわ|n|ring (jewellery)
+アクセサリー|アクセサリー|n|jewellery, accessory
+サンダル|サンダル|n|sandals
+サイズ|サイズ|n|size (clothes)
+形|かたち|n|shape
+絹|きぬ|n|silk
+木綿|もめん|n|cotton
+現金|げんきん|n|cash
+カード|カード|n|card
+# On the move|のりもの|norimono
+乗り物|のりもの|n|transport, a ride
+旅館|りょかん|n|Japanese-style inn
+港|みなと|n|harbour, port
+道路|どうろ|n|road (formal)
+通り|とおり|n|street
+坂|さか|n|slope, hill
+信号|しんごう|n|traffic light
+交通|こうつう|n|traffic, transport
+改札口|かいさつぐち|n|ticket barrier
+ホーム|ホーム|n|platform
+終電|しゅうでん|n|last train of the day
+往復|おうふく|vs|return trip
+片道|かたみち|n|one way (ticket)
+ガソリン|ガソリン|n|petrol
+ガソリンスタンド|ガソリンスタンド|n|petrol station
+パスポート|パスポート|n|passport
+観光|かんこう|vs|sightseeing
+海外|かいがい|n|overseas
+国際|こくさい|n|international
+到着|とうちゃく|vs|arrival
+滑る|すべる|v5|to slip, slide
+# Fun and events|たのしみ|tanoshimi
+趣味|しゅみ|n|hobby
+興味|きょうみ|n|interest (in something)
+漫画|まんが|n|manga, comic
+アニメ|アニメ|n|anime
+番組|ばんぐみ|n|TV or radio programme
+コンサート|コンサート|n|concert
+展覧会|てんらんかい|n|exhibition
+試合|しあい|n|match, game (sport)
+柔道|じゅうどう|n|judo
+スキー|スキー|n|skiing
+踊る|おどる|v5|to dance
+踊り|おどり|n|a dance
+祭り|まつり|n|festival
+花見|はなみ|n|cherry-blossom viewing
+花火|はなび|n|fireworks
+釣る|つる|v5|to catch (fish)
+勝つ|かつ|v5|to win
+負ける|まける|v1|to lose (a game)
+日記|にっき|n|diary
+音|おと|n|sound, noise
+# News and society|ニュース|nyuusu
+放送|ほうそう|vs|broadcast
+新聞社|しんぶんしゃ|n|newspaper company
+記事|きじ|n|article
+時代|じだい|n|era, period
+世紀|せいき|n|century
+昔|むかし|n|long ago
+将来|しょうらい|n|future (of a person)
+習慣|しゅうかん|n|custom, habit
+平和|へいわ|adj-na|peace, peaceful
+国民|こくみん|n|the people (of a nation)
+首都|しゅと|n|capital city
+石油|せきゆ|n|oil (petroleum)
+工業|こうぎょう|n|manufacturing
+農業|のうぎょう|n|agriculture
+機会|きかい|n|opportunity
+人々|ひとびと|n|people (in general)
+億|おく|num|hundred million
+警官|けいかん|n|police constable
+逃げる|にげる|v1|to run away
+盗む|ぬすむ|v5|to steal
+見物|けんぶつ|vs|watching, taking in the sights
+# Everyday actions|うごき|ugoki
+投げる|なげる|v1|to throw
+打つ|うつ|v5|to hit; type
+踏む|ふむ|v5|to step on
+蹴る|ける|v5|to kick
+触る|さわる|v5|to touch
+光る|ひかる|v5|to shine
+騒ぐ|さわぐ|v5|to make a racket
+叱る|しかる|v5|to scold
+褒める|ほめる|v1|to praise
+いじめる|いじめる|v1|to bully
+祈る|いのる|v5|to pray
+慣れる|なれる|v1|to get used to
+似る|にる|v1|to resemble
+足す|たす|v5|to add
+引っ張る|ひっぱる|v5|to tug, pull along
+尋ねる|たずねる|v1|to ask (formal)
+訪ねる|たずねる|v1|to visit, call on
+確かめる|たしかめる|v1|to make sure
+連れる|つれる|v1|to take (someone) along
+知らせる|しらせる|v1|to let someone know
+濡れる|ぬれる|v1|to get wet
+揺れる|ゆれる|v1|to shake, sway
+# What is it like?|ようす|yousu
+細かい|こまかい|adj-i|fine, detailed
+ひどい|ひどい|adj-i|terrible, cruel
+素晴らしい|すばらしい|adj-i|wonderful
+うまい|うまい|adj-i|good at; tasty (casual)
+おかしい|おかしい|adj-i|strange, funny
+緩い|ゆるい|adj-i|loose
+幸せ|しあわせ|adj-na|happy (in life)
+真面目|まじめ|adj-na|serious, hard-working
+熱心|ねっしん|adj-na|keen, enthusiastic
+盛ん|さかん|adj-na|popular, thriving
+適当|てきとう|adj-na|suitable; slapdash
+特別|とくべつ|adj-na|special
+普通|ふつう|n|ordinary, normal
+変|へん|adj-na|odd
+邪魔|じゃま|adj-na|in the way
+だめ|だめ|adj-na|no good, not allowed
+失礼|しつれい|adj-na|rude
+得意|とくい|adj-na|good at, your strong point
+苦手|にがて|adj-na|not your thing, bad at
+かわいそう|かわいそう|adj-na|pitiful, poor thing
+仲がいい|なかがいい|exp|close, on good terms
+# How and when|いつ・どのように|itsu, dono you ni
+今度|こんど|n|next time; this time
+この頃|このごろ|n|these days
+この間|このあいだ|n|the other day
+さっき|さっき|adv|just a while ago
+もうすぐ|もうすぐ|adv|very soon
+そろそろ|そろそろ|adv|about time to
+まず|まず|adv|first of all
+たまに|たまに|adv|once in a while
+はっきり|はっきり|adv|clearly
+しっかり|しっかり|adv|firmly, properly
+すっかり|すっかり|adv|completely
+できるだけ|できるだけ|adv|as far as possible
+ぜひ|ぜひ|adv|by all means
+決して|けっして|adv|never (with negative)
+ちっとも|ちっとも|adv|not in the least (with negative)
+非常に|ひじょうに|adv|extremely
+どんどん|どんどん|adv|rapidly, one after another
+やっぱり|やっぱり|adv|just as I thought
+とうとう|とうとう|adv|in the end, finally
+別に|べつに|adv|not particularly (with negative)
+代わりに|かわりに|adv|instead
+例えば|たとえば|adv|for example
+# Joining and measuring|つなぐ|tsunagu
+すると|すると|conj|and then, just then
+それに|それに|conj|besides, moreover
+それで|それで|conj|and so
+ところで|ところで|conj|by the way
+または|または|conj|or (formal)
+それとも|それとも|conj|or (in a question)
+場合|ばあい|n|case, situation (if it happens)
+以上|いじょう|n|or more, at least
+以下|いか|n|or less, at most
+以内|いない|n|within (a limit)
+以外|いがい|n|except for
+途中|とちゅう|n|on the way, midway
+真ん中|まんなか|n|the very middle
+隅|すみ|n|corner (of a room)
+裏|うら|n|reverse side, the back
+表|おもて|n|front side, surface
+周り|まわり|n|around, the area around
+線|せん|n|line
+倍|ばい|n|double
+両方|りょうほう|n|both
+違い|ちがい|n|difference
+終わり|おわり|n|the end

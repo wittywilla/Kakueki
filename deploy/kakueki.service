@@ -1,0 +1,40 @@
+# Example systemd unit. Expects the app in /opt/kakueki and a "kakueki" user.
+# Setup steps are in docs/INSTALL.md.
+[Unit]
+Description=Kakueki Japanese learning server
+After=network.target
+
+[Service]
+User=kakueki
+Group=kakueki
+WorkingDirectory=/opt/kakueki
+# Use the path that `command -v node` prints. It cannot be inside /home.
+ExecStart=/usr/bin/node /opt/kakueki/server/index.js
+Environment=NODE_ENV=production
+Environment=PORT=4649
+Environment=HOST=127.0.0.1
+Environment=DATA_DIR=/var/lib/kakueki
+# Behind https:
+#Environment=SECURE_COOKIE=1
+# To let more people create accounts:
+#Environment=ALLOW_SIGNUP=1
+
+# Creates /var/lib/kakueki, owned by the user above.
+StateDirectory=kakueki
+StateDirectoryMode=0700
+UMask=0077
+Restart=on-failure
+RestartSec=5
+
+NoNewPrivileges=yes
+ProtectSystem=strict
+ProtectHome=yes
+PrivateTmp=yes
+PrivateDevices=yes
+ProtectKernelTunables=yes
+ProtectKernelModules=yes
+ProtectControlGroups=yes
+RestrictAddressFamilies=AF_INET AF_INET6 AF_UNIX
+
+[Install]
+WantedBy=multi-user.target

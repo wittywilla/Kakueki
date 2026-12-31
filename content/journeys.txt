@@ -1,0 +1,314 @@
+// Format: @ id | kind | title | reading | English | level | place | next
+// token[reading]=dictionaryform  or  token[reading]=:gloss for words outside the course
+// :label starts a scene. "> " narration, "name> " speech, "? " a choice prompt, "* text|English|goto|good/okay/oops|note"
+@ mike | story | ねこの ミケ | ねこの ミケ | Mike the cat | 1 | A quiet street | mikefish
+:start
+> これ は 猫[ねこ] です 。|This is a cat.
+> 名前[なまえ] は ミケ=:Mike (a common cat name) です 。|His name's Mike.
+> ミケ=:Mike (a common cat name) は 小[ちい]さい 猫[ねこ] です 。|Mike's only a little cat.
+> 朝[あさ] です 。 ミケ=:Mike (a common cat name) は お腹[なか] が すきました=空く 。|It's morning, and Mike's hungry.
+? Where should Mike go?
+* 台所[だいどころ] へ 行[い]きます=行く 。|To the kitchen.|kitchen|good|
+* 庭[にわ] へ 行[い]きます=行く 。|To the garden.|garden|good|
+:kitchen
+> 台所[だいどころ] に お母[かあ]さん が います=いる 。|Mum's in the kitchen.
+お母さん> おはよう=:good morning 、 ミケ=:Mike 。|Morning, Mike!
+> テーブル の 上[うえ] に 魚[さかな] が あります=ある 。|There's a fish on the table.
+-> fish
+:garden
+> 庭[にわ] に 鳥[とり] が います=いる 。|There's a bird in the garden.
+> ミケ=:Mike は 走[はし]ります=走る 。 でも 、 鳥[とり] は 速[はや]い です 。|Mike runs at it, but the bird's too quick for him.
+> ミケ=:Mike は うち=家 に 帰[かえ]ります=帰る 。 テーブル の 上[うえ] に 魚[さかな] が あります=ある 。|So Mike goes back indoors. There's a fish on the table.
+-> fish
+:fish
+ミケ> にゃあ=:meow 。 魚[さかな] が 好[す]き です 。|Meow. I like fish.
+? What does Mike like?
+* 魚[さかな]|Fish|end|good|好き takes が, so whatever you like goes right before it.
+* 鳥[とり]|Birds|end|oops|Mike says 魚が好きです. The word before が is the thing he likes.
+:end
+お母さん> どうぞ=:here you go 。 ゆっくり 食[た]べて=食べる ください=:please 。|Here you go. Take your time.
+> ミケ=:Mike は 魚[さかな] を 食[た]べました=食べる 。 とても おいしかった=おいしい です 。|Mike ate the fish. It was delicious.
+> そして 、 ミケ=:Mike は 寝[ね]ました=寝る 。|And then he fell asleep.
+@ kuma | story | おなかが すいた くま | おなかが すいた くま | The hungry bear | 1 | Konbini at the edge of the woods | q-konbini
+:start
+> 山[やま] に 大[おお]きい 熊[くま]=:bear が います=いる 。|Up in the mountains, there's a great big bear.
+> 冬[ふゆ] です 。 とても 寒[さむ]い です 。|It's winter, and it's freezing.
+熊> お腹[なか] が すいた=空く … 。|I'm so hungry…
+> 熊[くま]=:bear は 町[まち] へ 行[い]きました=行く 。 コンビニ=:convenience store が あります=ある 。|So the bear went into town. And there was a konbini.
+店員> いらっしゃいませ=:welcome 。|Hello, welcome!
+> 店員[てんいん] は 熊[くま]=:bear を 見[み]ました=見る 。 熊[くま]=:bear も 店員[てんいん] を 見[み]ました=見る 。|The clerk looked at the bear. The bear looked at the clerk.
+? What should the bear say?
+* これ 、 ください=:please give me 。|This one, please.|bento|good|Short, polite and just right in a shop.
+* 何[なに] も 要[い]りません=要る 。|Nothing for me, thanks.|nothing|okay|何も with a negative means "nothing". The bear is being shy.
+:nothing
+> でも 、 熊[くま]=:bear の お腹[なか] は 「 ぐう=:(rumble) 」 と 言[い]いました=言う 。|But the bear's tummy went "grrrumble".
+店員> お弁当[べんとう] は どう です か 。|How about a bento?
+-> bento
+:bento
+> 熊[くま]=:bear は お弁当[べんとう] を 一[ひと]つ 取[と]りました=取る 。|The bear picked out a bento.
+店員> 温[あたた]めます=:to warm up か 。|Would you like that heated up?
+? The bear is freezing. What does he say?
+* お願[ねが]いします 。|Yes, please.|warm|good|Works for almost any offer at a counter.
+* 大丈夫[だいじょうぶ] です 。|No, I'm fine, thanks.|cold|okay|In a shop this means "no thanks", so it's a cold lunch for the bear.
+:warm
+> 温[あたた]かい お弁当[べんとう] です 。 熊[くま]=:bear は 外[そと] で 食[た]べました=食べる 。|The bento's lovely and warm. The bear ate it outside.
+-> end
+:cold
+> 冷[つめ]たい お弁当[べんとう] です 。 でも 、 おいしい です 。|The bento's cold. But it's still good.
+-> end
+:end
+熊> ありがとう 。 また=:again 来[き]ます=来る 。|Thanks. I'll be back.
+店員> ありがとう ございました=:(polite past) 。 … 大[おお]きい お客[きゃく]さん=:customer です ね 。|Thank you very much! …That was one big customer.
+@ kasa | story | あかい かさ | あかい かさ | The red umbrella | 2 | A small station in the rain | q-lost
+:start
+> 今日[きょう] は 雨[あめ] です 。 風[かぜ] も 強[つよ]い です 。|It's raining today, and it's windy, too.
+> ゆき=:Yuki (a name) は 学校[がっこう] から 帰[かえ]ります=帰る 。 でも 、 傘[かさ] が ありません=ある 。|School's over and Yuki's heading home. But she hasn't got an umbrella.
+> 駅[えき] の 前[まえ] に おばあさん が 立[た]って=立つ います=いる 。 赤[あか]い 傘[かさ] を 持[も]って=持つ います=いる 。|An old lady is standing outside the station, holding a red umbrella.
+おばあさん> あなた の 傘[かさ] は ？|Where's yours, dear?
+? What does Yuki answer?
+* うち=家 に 忘[わす]れました=忘れる 。|I left it at home.|lend|good|に marks where the forgotten thing is.
+* 傘[かさ] は 好[す]き じゃない=:is not です 。|I don't like umbrellas.|odd|okay|Good grammar, but it doesn't answer her question.
+:odd
+おばあさん> そう=:is that so です か 。 でも 、 寒[さむ]い です よ 。|Don't you? It's cold out, though.
+-> lend
+:lend
+おばあさん> じゃあ 、 この=:this (thing) 傘[かさ] を 使[つか]って=使う ください=:please 。|Here, take this one.
+ゆき> でも 、 おばあさん の 傘[かさ] は … 。|But what about you…?
+おばあさん> 私[わたし] は 大丈夫[だいじょうぶ] です 。 うち=家 は すぐ そこ です 。|Oh, I'll be fine. I only live over there.
+> ゆき=:Yuki は 赤[あか]い 傘[かさ] を 借[か]りました=借りる 。|So Yuki borrowed the red umbrella.
+> 次[つぎ]=:next の 日[ひ] 、 天気[てんき] は とても よかった=いい です 。|The next day was beautiful.
+> ゆき=:Yuki は 駅[えき] で おばあさん を 待[ま]ちました=待つ 。 でも 、 おばあさん は 来[き]ません=来る 。|Yuki waited for the old lady at the station. But she never came.
+? What was Yuki hoping to do?
+* 傘[かさ] を 返[かえ]したい=返す です 。|Give the umbrella back|end|good|返す is to give something back. It goes hand in hand with 借りる, to borrow.
+* 傘[かさ] を 買[か]いたい=買う です 。|Buy an umbrella|end|oops|買う is to buy. Yuki borrowed this one (借りる), and now she wants to give it back (返す).
+:end
+> 駅員[えきいん]=:station attendant さん=:Mr or Ms が 言[い]いました=言う 。「 その=:that 赤[あか]い 傘[かさ] は 、 私[わたし] の 母[はは] の 傘[かさ] です よ 。 」|"That red umbrella?" said the station attendant. "That's my mum's."
+> ゆき=:Yuki は 笑[わら]いました=笑う 。|Yuki burst out laughing.
+@ usagi | story | 月の うさぎ | つきの うさぎ | The rabbit in the moon | 2 | An old tale, retold simply | q-super
+:start
+> 昔[むかし]=:long ago 、 森[もり]=:forest に 、 うさぎ=:rabbit と 狐[きつね]=:fox と 猿[さる]=:monkey が 住[す]んで=住む いました=いる 。|Long ago, a rabbit, a fox and a monkey lived together in a forest.
+> ある=:a certain 日[ひ] 、 おじいさん が 来[き]ました=来る 。|One day, an old man came by.
+おじいさん> 何[なに] か=:some 食[た]べ物[もの]=:food を ください=:please give me 。 とても お腹[なか] が すきました=空く 。|Please, could you spare me something to eat? I'm so hungry.
+> 猿[さる]=:monkey は 木[き] に 登[のぼ]って=登る 、 果物[くだもの] を 取[と]りました=取る 。|The monkey climbed a tree and picked some fruit.
+> 狐[きつね]=:fox は 川[かわ] へ 行[い]って=行く 、 魚[さかな] を 取[と]りました=取る 。|The fox went down to the river and caught some fish.
+? What did the fox bring?
+* 魚[さかな]|Fish|rabbit|good|The place gives it away: 川 is a river.
+* 果物[くだもの]|Fruit|rabbit|oops|The 果物 came from the monkey, up in the 木. The fox went to the 川.
+:rabbit
+> うさぎ=:rabbit は 何[なに] も 取[と]る こと=:(makes "can do") が できません=:cannot do でした 。|But the rabbit couldn't find anything at all.
+うさぎ> すみません 。 私[わたし] は 何[なに] も ありません=ある 。 でも 、 火[ひ]=:fire を つくって=作る ください=:please 。|I'm sorry. I've got nothing to give you. But would you light a fire?
+うさぎ> 私[わたし] を 食[た]べて=食べる ください=:please 。|And then, please, eat me.
+? What do you say to the rabbit?
+* だめ=:no good, don't です ！|No, don't!|stop|good|
+* どうして です か 。|But why?|why|good|
+:why
+うさぎ> おじいさん は とても 弱[よわ]い です から=:because 。|Because he's so weak.
+-> stop
+:stop
+> おじいさん は 立[た]ちました=立つ 。 おじいさん は 月[つき]=:moon の 神様[かみさま]=:god でした 。|The old man rose to his feet. He was really the god of the moon.
+おじいさん> あなた は とても 親切[しんせつ] です ね 。 一緒[いっしょ]に 月[つき]=:moon へ 行[い]きましょう=行く 。|What a kind heart you have. Come with me to the moon.
+> 今[いま] も 、 月[つき]=:moon の 中[なか] に うさぎ=:rabbit が います=いる 。|And the rabbit is still up there in the moon today.
+> 夜[よる] 、 空[そら] を 見[み]て=見る ください=:please 。|Look up at the sky tonight, and see for yourself.
+@ momo | story | ももたろう | ももたろう | Momotaro, the peach boy | 3 | An old tale, retold simply | q-eki
+:start
+> 昔[むかし]=:long ago 、 おじいさん と おばあさん が いました=いる 。|Once upon a time, there lived an old man and an old woman.
+> おじいさん は 山[やま] へ 、 おばあさん は 川[かわ] へ 行[い]きました=行く 。|The old man went off to the mountains, and the old woman went down to the river.
+> おばあさん は 川[かわ] で 洗濯[せんたく] を しました=する 。|She was doing her washing in the river.
+> 大[おお]きい 桃[もも]=:peach が 、 どんぶらこ=:(bobbing along) 、 どんぶらこ=:(bobbing along) と 来[き]ました=来る 。|And along came a great big peach, bobbing up and down, up and down.
+> うち=家 で 桃[もも]=:peach を 切[き]りました=切る 。 中[なか] から 、 元気[げんき] な 男[おとこ]の子[こ] が 出[で]ました=出る ！|They took it home and cut it open. And out popped a bouncing baby boy!
+? Where was the boy?
+* 桃[もも]=:peach の 中[なか]|Inside the peach|name|good|中から出る is to come out from inside something.
+* 川[かわ] の 中[なか]|In the river|name|oops|It was the peach that was in the river. The boy was in the peach.
+:name
+> 名前[なまえ] は 桃太郎[ももたろう]=:Momotaro です 。 桃太郎[ももたろう]=:Momotaro は 強[つよ]く=強い なりました=なる 。|They called him Momotaro, and he grew up big and strong.
+桃太郎> 鬼[おに]=:ogre の 島[しま]=:island へ 行[い]きます=行く 。 鬼[おに]=:ogre は 悪[わる]い です から=:because 。|I'm off to the island of the ogres. They're up to no good.
+> おばあさん は きびだんご=:millet dumplings を 作[つく]りました=作る 。|So the old woman made him some millet dumplings.
+> 道[みち] で 犬[いぬ] に 会[あ]いました=会う 。|On the way, he met a dog.
+犬> その=:that きびだんご=:millet dumplings 、 一[ひと]つ ください=:please give me 。|Can I have one of those dumplings?
+? Will you share?
+* はい 、 どうぞ=:here you go 。 一緒[いっしょ]に 行[い]きましょう=行く 。|Sure, here you go. Come with me!|share|good|ましょう takes it for granted that the dog's coming.
+* いいえ 、 これ は 私[わたし] の です 。|No, they're mine.|selfish|okay|の on its own can mean "mine" when it's clear what you're talking about.
+:selfish
+> 犬[いぬ] は 泣[な]きました=泣く 。 桃太郎[ももたろう]=:Momotaro は 「 じゃあ 、 半分[はんぶん] 」 と 言[い]いました=言う 。|The dog began to cry. "All right, all right," said Momotaro. "Let's go halves."
+-> share
+:share
+> それから 、 猿[さる]=:monkey と きじ=:pheasant も 来[き]ました=来る 。 みんな=:everyone 、 友達[ともだち] に なりました=なる 。|Then along came a monkey and a pheasant, and they all became friends.
+> 島[しま]=:island で 、 鬼[おに]=:ogre は お酒[さけ] を 飲[の]んで=飲む いました=いる 。|On the island, the ogres were busy drinking.
+桃太郎> 町[まち] の 人[ひと] の お金[かね] を 返[かえ]して=返す ください=:please ！|Give those people their money back!
+鬼> すみません でした 。 もう 悪[わる]い こと=:thing (abstract) は しません=する 。|We're sorry! We'll never be bad again.
+:end
+> みんな=:everyone 、 うち=家 へ 帰[かえ]りました=帰る 。 おしまい=:the end 。|And they all went home. The end.
+@ last | story | さいごの でんしゃ | さいごの でんしゃ | The last train | 3 | Platform 2, 00:12 | q-bus
+:start
+> 夜[よる] の 十二時[じゅうにじ]=:twelve o'clock です 。 駅[えき] は 静[しず]か です 。|It's midnight, and the station is quiet.
+> けん=:Ken (a name) は 最後[さいご] の 電車[でんしゃ] に 乗[の]りました=乗る 。 とても 疲[つか]れて=疲れる います=いる 。|Ken caught the last train. He's worn out.
+> 電車[でんしゃ] の 中[なか] に 、 小[ちい]さい 女[おんな]の子[こ] が 一人[ひとり] います=いる 。|There's one little girl in the carriage, all on her own.
+女の子> お兄[にい]さん 、 どこ で 降[お]ります=降りる か 。|Where are you getting off?
+? What does Ken say?
+* 次[つぎ]=:next の 駅[えき] で 降[お]ります=降りる 。|The next stop.|next|good|Where you do something takes で.
+* 分[わ]かりません=分かる 。|I don't know.|dunno|good|
+:dunno
+女の子> 私[わたし] も 分[わ]かりません=分かる 。 同[おな]じ です ね 。|Me neither. We're the same, then.
+-> next
+:next
+> 電車[でんしゃ] は 止[と]まりました=止まる 。 でも 、 駅[えき] の 名前[なまえ] が ありません=ある 。|The train stopped. But there was no name on the station.
+> 外[そと] は 明[あか]るい です 。 花[はな] が たくさん あります=ある 。 春[はる] です 。|It's bright outside, and there are flowers everywhere. It's spring.
+けん> でも 、 今[いま] は 冬[ふゆ] です … 。|But it's the middle of winter…
+? What's strange?
+* 冬[ふゆ] です が=:but 、 外[そと] は 春[はる] です 。|It's winter, but it's spring outside.|stay|good|が between sentences means "but".
+* 夏[なつ] です が=:but 、 外[そと] は 寒[さむ]い です 。|It's summer, but it's cold outside.|stay|oops|Ken says 今は冬です, and outside it is 春.
+:stay
+女の子> 一緒[いっしょ]に 降[お]りません=降りる か 。|Do you want to get off with me?
+? It's up to you.
+* はい 、 降[お]ります=降りる 。|Yes, let's.|off|good|
+* いいえ 、 うち=家 に 帰[かえ]ります=帰る 。|No, I'm going home.|home|good|
+:off
+> 二人[ふたり] は 花[はな] の 中[なか] を 歩[ある]きました=歩く 。 とても きれい でした 。|They walked together through the flowers. It was beautiful.
+> 「 お客[きゃく]さん=:passenger 、 起[お]きて=起きる ください=:please 。」 けん=:Ken は 目[め] を 開[あ]けました=開ける 。|"Sir? Time to wake up, sir." Ken opened his eyes.
+-> flower
+:home
+> ドア が 閉[し]まりました=閉まる 。 女[おんな]の子[こ] は 外[そと] で 手[て] を ふりました=:to wave 。|The doors closed. Outside, the girl waved goodbye.
+-> flower
+:flower
+> けん=:Ken の かばん の 中[なか] に 、 白[しろ]い 花[はな] が 一[ひと]つ ありました=ある 。|And in Ken's bag, there was a single white flower.
+@ q-konbini | quest | コンビニ クリア | コンビニ クリア | Clear the konbini checkout | 1 | Konbini, Nakano |
+:start
+> Buy a bento and a drink without using a word of English.|
+店員> いらっしゃいませ=:welcome 。 お次[つぎ]=:next の 方[かた]=:person (polite) どうぞ=:please go ahead 。|Hello! Next, please.
+店員> お弁当[べんとう] 、 温[あたた]めます=:to warm up か 。|Would you like your bento heated up?
+? You'd like it hot.
+* お願[ねが]いします 。|Yes, please.|bag|good|
+* はい 、 熱[あつ]い です 。|Yes, it's hot.|bag|okay|You've just told them the bento is hot. They'll work it out, but お願いします is the way to say yes.
+* 大丈夫[だいじょうぶ] です 。|I'm fine.|bag|oops|That means "no thanks", so you're having it cold.
+:bag
+店員> 袋[ふくろ]=:bag は ご利用[りよう] です か 。|Do you need a bag?
+? You've brought your own.
+* あ 、 大丈夫[だいじょうぶ] です 。|Oh, I'm fine, thanks.|point|good|
+* お願[ねが]いします 。|Yes, please.|point|oops|You've just bought a bag.
+* 要[い]りません=要る 。|I don't want one.|point|okay|They'll understand, but it's a little sharp to Tokyo ears.
+:point
+店員> ポイントカード=:points card は お持[も]ち=持つ です か 。|Have you got a points card?
+? You haven't.
+* ない=ある です 。|No, I haven't.|pay|good|
+* はい=はい 。|Yes.|pay|oops|Now they're waiting for you to get it out.
+* 分[わ]かりません=分かる 。|I don't know.|pay|okay|It moves things along, but you may be in for a talk about the points card.
+:pay
+店員> 六百[ろっぴゃく]=:600 二十[にじゅう]=:20 円[えん] に なります=なる 。|That's 620 yen, please.
+? You're paying with Suica.
+* Suica=:IC transit card で 。|Suica, please.|end|good|How you're paying + で is all anyone says.
+* Suica=:IC transit card を 。|(Buy) a Suica…|end|okay|を sounds as if you want to buy a Suica. で is for what you pay with.
+:end
+店員> ありがとう ございました=:(polite past) 。|Thank you!
+@ q-super | quest | はんがくを さがせ | はんがくを さがせ | Hunt the half-price sticker | 2 | Supermarket, Koenji, 19:45 |
+:start
+> Find the eggs, then bag yourself a half-price dinner.|
+? You can't find the eggs. Get someone's attention.
+* すいません=すみません 、 卵[たまご] は どこ です か 。|Excuse me, where are the eggs?|eggs|good|
+* 卵[たまご] ！|Eggs!|eggs|oops|One word, shouted. They'll help, but it sounds like an order.
+* あなた 、 卵[たまご] は どこ です か 。|Hey you, where are the eggs?|eggs|okay|Calling a stranger あなた is jarring. すいません does the job.
+:eggs
+店員> 卵[たまご] は 、 牛乳[ぎゅうにゅう] の 隣[となり] です 。|They're next to the milk.
+? Where do you look?
+* 牛乳[ぎゅうにゅう] の 近[ちか]く|Near the milk|sticker|good|
+* 肉[にく] の 後[うし]ろ|Behind the meat|sticker|oops|牛乳 is milk and 牛肉 is beef: same first kanji, different second.
+:sticker
+> お弁当[べんとう] が 三[みっ]つ あります=ある 。|There are three bentos left.
+? Which one is half price?
+* 半額[はんがく]=:half price|Half price|date|good|
+* 二割引[にわりびき]=:20% off|20% off|date|oops|１割 is 10%, so 2割引 means 20% off.
+* 税込[ぜいこみ]=:tax included|Tax included|date|oops|That only tells you that tax is included.
+:date
+> 「 消費期限[しょうひきげん]=:use-by date ： 今日[きょう] 」|"Use by: today"
+? When should you eat it?
+* 今晩[こんばん]|Tonight|end|good|
+* 来週[らいしゅう]|Next week|end|oops|今日 is today. That's why it's half price.
+:end
+店員> お疲[つか]れ様[さま]=:thanks for your hard work でした 。 半額[はんがく]=:half price は 早[はや]い 者[もの]=:person 勝[が]ち=:winning です よ 。|Nice work! With half-price stickers, it's first come, first served.
+@ q-eki | quest | しぶやへ いこう | しぶやへ いこう | Get to Shibuya | 2 | Shinjuku Station |
+:start
+> Find your platform, then find your way out.|
+? Ask a member of staff which platform you need for Shibuya.
+* すいません=すみません 、 渋谷[しぶや]=:Shibuya は 何番線[なんばんせん]=:which platform です か 。|Excuse me, which platform is it for Shibuya?|plat|good|
+* 渋谷[しぶや]=:Shibuya は 何[なん] です か 。|What is Shibuya?|plat|oops|何ですか asks what something is. To ask for a platform, say 何番線.
+:plat
+駅員> 十四番線[じゅうよんばんせん]=:platform 14 です 。 階段[かいだん] を 上[あ]がって=:to go up 、 右[みぎ] です 。|Platform 14. Up the stairs and on your right.
+? Where do you go?
+* 上[うえ] 、 そして 右[みぎ]|Up, then right|ann|good|
+* 上[うえ] 、 そして 左[ひだり]|Up, then left|ann|oops|Look inside the kanji: 右 (right) has 口 in it, and 左 (left) has 工.
+* 下[した] 、 そして 右[みぎ]|Down, then right|ann|oops|上がる is to go up. 下りる is to go down.
+:ann
+放送> まもなく=:shortly 、 電車[でんしゃ] が まいります=参る 。 黄色[きいろ]い 線[せん]=:line の 内側[うちがわ]=:inside まで お下[さ]がり=:to step back ください=:please 。|The train will be arriving shortly. Please stand behind the yellow line.
+? What should you do?
+* 黄色[きいろ]い 線[せん]=:line の 後[うし]ろ で 待[ま]ちます=待つ 。|Wait behind the yellow line.|meet|good|
+* すぐ 電車[でんしゃ] に 乗[の]ります=乗る 。|Jump straight on.|meet|oops|まもなく means it isn't here yet.
+:meet
+友達> 改札[かいさつ]=:ticket gate 出[で]た=出る ところ=所 で 待[ま]ってる=待つ よ 。|I'm just outside the ticket gates!
+? Reply to your friend.
+* りょうかい=:got it ！ もう 着[つ]く よ 。|Got it! Nearly there.|end|good|
+* かしこまりました=:certainly, sir or madam 。|Very good, sir.|end|okay|That's what a hotel would say. Funny between friends, odd if you mean it.
+:end
+> ハチ公[こう]=:Hachiko (statue) の 前[まえ] に 友達[ともだち] が います=いる 。|There's your friend, right by Hachiko.
+@ q-bus | quest | バスで かえる | バスで かえる | Ride the bus home | 2 | Bus stop, Asagaya |
+:start
+> Get on, press the button in time, and get off.|
+? Here comes the bus. Check with the driver.
+* この=:this (thing) バス は 駅[えき] に 行[い]きます=行く か 。|Does this bus go to the station?|fare|good|
+* この=:this (thing) バス は 駅[えき] です か 。|Is this bus a station?|fare|oops|AはBです says that A is B. To ask where it's going, use に行きますか.
+:fare
+運転手> はい 、 行[い]きます=行く よ 。 前[まえ] から 乗[の]って=乗る ください=:please 。|It does, yes. Hop on at the front.
+? Which door?
+* 前[まえ]|Front|stop|good|
+* 後[うし]ろ|Back|stop|oops|前 is the front. In central Tokyo you pay as you get on, and that's at the front.
+:stop
+放送> 次[つぎ]=:next は 、 駅前[えきまえ]=:in front of the station 、 駅前[えきまえ]=:in front of the station です 。|Next stop, Station Front. Station Front.
+? This is your stop.
+* Press the button.|Press the button|crowd|good|You'll hear 次、止まります.
+* Wait for the bus to stop by itself.|Wait|crowd|oops|If nobody presses it and nobody's waiting, the bus sails right past.
+:crowd
+> バス の 中[なか] は 人[ひと] が 多[おお]い です 。 ドア の 前[まえ] に 人[ひと] が います=いる 。|The bus is packed, and there are people standing in front of the door.
+? What do you call out?
+* すいません=すみません 、 降[お]ります=降りる ！|Sorry, getting off!|end|good|
+* どいて=:move! ください=:please 。|Out of the way, please.|end|okay|It works, but you sound annoyed. 降ります is what people say.
+:end
+運転手> ありがとう ございました=:(polite past) 。|Thank you!
+@ q-lost | quest | わすれもの | わすれもの | The lost umbrella | 3 | Lost property, Ogikubo Station |
+:start
+> You've left your umbrella on the train. Get it back.|
+? How do you start?
+* すいません=すみません 、 電車[でんしゃ] に 傘[かさ] を 忘[わす]れた=忘れる ん=:(explaining) です けど … 。|Excuse me, I think I left my umbrella on the train…|colour|good|んですけど… explains the problem and leaves the rest to them.
+* 傘[かさ] を ください=:please give me 。|An umbrella, please.|colour|oops|That asks for any old umbrella, as if you were in a shop.
+:colour
+駅員> 何色[なにいろ]=:what colour の 傘[かさ] です か 。|What colour is it?
+? It's blue.
+* 青[あお]い 傘[かさ] です 。|It's a blue one.|when|good|
+* 青[あお]いの 傘[かさ] です 。|It's a blue's umbrella.|when|okay|い-adjectives go straight onto the noun. No の needed.
+* 赤[あか]い 傘[かさ] です 。|It's a red one.|when|oops|赤い is red. Blue is 青い.
+:when
+駅員> いつ 忘[わす]れました=忘れる か 。|When did you leave it?
+? This morning, at about eight.
+* 今朝[けさ] の 八時[はちじ]=:eight o'clock ごろ=:around です 。|About eight this morning.|name|good|
+* 明日[あした] の 八時[はちじ]=:eight o'clock です 。|At eight tomorrow.|name|oops|明日 is tomorrow. This morning is 今朝.
+:name
+駅員> こちら=:this (polite) です か 。 ここ に 名前[なまえ] を 書[か]いて=書く ください=:please 。|Is this the one? Could you write your name here for me?
+? What do you do?
+* 名前[なまえ] を 書[か]きます=書く 。|Write your name.|end|good|
+* 名前[なまえ] を 言[い]います=言う 。|Say your name.|end|okay|書く is to write. 言う is to say.
+:end
+駅員> よかった=いい です ね 。 お気[き] を つけて=:take care 。|I'm glad we found it. Take care!
+@ mikefish | quest | ミケの さかな | ミケの さかな | Buy a fish for Mike | 1 | Fishmonger, Yanaka |
+:start
+> Mike's hungry again. Buy him a fish.|
+魚屋> いらっしゃい=:welcome ！ 今日[きょう] は 魚[さかな] が 安[やす]い よ ！|Hello, hello! Fish is cheap today!
+? Ask how much the fish is.
+* これ 、 いくら です か 。|How much is this?|price|good|
+* これ 、 いくつ です か 。|How many is this?|price|oops|いくつ asks how many. いくら asks how much it costs.
+* これ 、 誰[だれ] です か 。|Who is this?|price|oops|誰 is "who". The fishmonger looks at the fish.
+:price
+魚屋> 三百[さんびゃく]=:300 円[えん] だ よ 。|300 yen!
+? You'd like one.
+* 一[ひと]つ ください=:please give me 。|One, please.|cat|good|Fish have a counter of their own, 匹, but everyone understands 一つ.
+* 一人[ひとり] ください=:please give me 。|One person, please.|cat|oops|一人 is for counting people.
+:cat
+魚屋> 猫[ねこ] の ご飯[はん] ？ いい な=:(envious ending) 。|For the cat? Lucky thing!
+:end
+> ミケ=:Mike は とても 元気[げんき] です 。|Mike's full of beans.

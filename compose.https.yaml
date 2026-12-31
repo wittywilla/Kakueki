@@ -1,0 +1,29 @@
+# Adds https with Caddy, on top of compose.yaml.
+# Set KAKUEKI_DOMAIN in .env first, then:
+#   docker compose -f compose.yaml -f compose.https.yaml up -d --build
+services:
+  kakueki:
+    environment:
+      SECURE_COOKIE: "1"
+
+  caddy:
+    image: caddy:2-alpine
+    restart: unless-stopped
+    depends_on:
+      kakueki:
+        condition: service_healthy
+    ports:
+      - "80:80"
+      - "443:443"
+      - "443:443/udp"
+    environment:
+      KAKUEKI_DOMAIN: "${KAKUEKI_DOMAIN:?Set KAKUEKI_DOMAIN in .env, for example kakueki.example.com}"
+    volumes:
+      - ./deploy/Caddyfile:/etc/caddy/Caddyfile:ro
+      # Certificates live here. Keep this volume, or devices must trust a new one.
+      - caddy-data:/data
+      - caddy-config:/config
+
+volumes:
+  caddy-data:
+  caddy-config:

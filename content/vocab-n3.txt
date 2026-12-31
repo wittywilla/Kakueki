@@ -1,0 +1,99 @@
+# Relationships|にんげんかんけい|ningen kankei
+関係|かんけい|vs|relationship, connection
+相手|あいて|n|partner, the other person
+仲間|なかま|n|companion, mate
+性格|せいかく|n|personality
+態度|たいど|n|attitude
+印象|いんしょう|n|impression
+信じる|しんじる|v1|to believe
+頼る|たよる|v5|to rely on
+誘う|さそう|v5|to invite
+断る|ことわる|v5|to refuse
+謝る|あやまる|v5|to apologise
+許す|ゆるす|v5|to forgive, permit
+助ける|たすける|v1|to rescue, help
+認める|みとめる|v1|to acknowledge
+尊敬|そんけい|vs|respect
+感謝|かんしゃ|vs|gratitude
+正直|しょうじき|adj-na|honest
+積極的|せっきょくてき|adj-na|proactive, keen to get involved
+# At work|しょくば|shokuba
+職場|しょくば|n|workplace
+給料|きゅうりょう|n|salary
+残業|ざんぎょう|vs|overtime
+出張|しゅっちょう|vs|business trip
+募集|ぼしゅう|vs|recruitment
+応募|おうぼ|vs|application
+面接|めんせつ|vs|interview
+締め切り|しめきり|n|deadline
+資料|しりょう|n|documents, materials
+担当|たんとう|vs|being in charge of something
+責任|せきにん|n|responsibility
+能力|のうりょく|n|ability
+努力|どりょく|vs|effort
+成功|せいこう|vs|success
+失敗|しっぱい|vs|failure
+目標|もくひょう|n|goal, target
+完成|かんせい|vs|completion
+提出|ていしゅつ|vs|submission
+確認|かくにん|vs|confirmation
+変更|へんこう|vs|change of plan, alteration
+# Thought and change|かんがえ|kangae
+想像|そうぞう|vs|imagination
+期待|きたい|vs|expectation
+希望|きぼう|vs|hope, wish
+判断|はんだん|vs|judgement
+比較|ひかく|vs|comparison
+影響|えいきょう|vs|influence
+変化|へんか|vs|change
+増加|ぞうか|vs|increase
+減少|げんしょう|vs|decrease
+発展|はってん|vs|development
+解決|かいけつ|vs|solving a problem
+状況|じょうきょう|n|situation
+条件|じょうけん|n|condition, terms (of a deal)
+結果|けっか|n|result
+目的|もくてき|n|purpose
+方法|ほうほう|n|method
+特徴|とくちょう|n|characteristic
+価値|かち|n|value
+情報|じょうほう|n|information
+常識|じょうしき|n|common sense
+# Subtle feelings|こころ|kokoro
+悔しい|くやしい|adj-i|frustrating, gutting
+懐かしい|なつかしい|adj-i|nostalgic
+羨ましい|うらやましい|adj-i|envious
+恐ろしい|おそろしい|adj-i|terrifying
+苦しい|くるしい|adj-i|painful, hard to bear
+面倒|めんどう|adj-na|a hassle
+不安|ふあん|adj-na|anxious
+退屈|たいくつ|adj-na|bored, dull
+緊張|きんちょう|vs|nervousness
+我慢|がまん|vs|putting up with it, patience
+感動|かんどう|vs|being deeply moved
+後悔|こうかい|vs|regret
+満足|まんぞく|vs|satisfaction
+慌てる|あわてる|v1|to panic, get in a fluster
+落ち着く|おちつく|v5|to calm down
+飽きる|あきる|v1|to get fed up of, lose interest
+# Shades of meaning|ニュアンス|nyuansu
+徐々に|じょじょに|adv|gradually
+突然|とつぜん|adv|out of the blue
+結局|けっきょく|adv|in the end, after all that fuss
+実は|じつは|adv|actually
+なるべく|なるべく|adv|as much as you can
+せっかく|せっかく|adv|when you've gone to all this trouble
+わざと|わざと|adv|on purpose
+つい|つい|adv|before you can stop yourself
+たまたま|たまたま|adv|by chance
+まさか|まさか|adv|no way, surely not
+ますます|ますます|adv|more and more
+しばらく|しばらく|adv|for a while
+相変わらず|あいかわらず|adv|same as ever
+普段|ふだん|n|usually
+豊か|ゆたか|adj-na|rich, plentiful
+明らか|あきらか|adj-na|obvious
+確か|たしか|adj-na|certain
+当然|とうぜん|adj-na|only natural, of course
+激しい|はげしい|adj-i|fierce, intense
+等しい|ひとしい|adj-i|equal

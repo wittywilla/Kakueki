@@ -1,0 +1,450 @@
+# N5
+@ へ|To, towards
+へ (said "e") tells you which way you're heading. With 行く, 来る and 帰る you can nearly always swap it for に. The difference is small: に is about getting there, and へ is about going that way. Only へ can be followed by の, as in 友達への手紙, "a letter to a friend".
+- 来週[らいしゅう] 京都[きょうと] {へ} 行[い]きます 。|I'm going to Kyoto next week.|を,が,で
+- これ は 友達[ともだち] {へ の} プレゼント です 。|This is a present for a friend.|に の,を の,が の
+@ だ・じゃない|X is, isn't (plain)
+だ is です without the politeness. You use it with friends, in a diary, and inside longer sentences. じゃない is "isn't", だった is "was" and じゃなかった is "wasn't". Ending on a bare だ can sound blunt, so people often drop it or add よ or ね.
+- 今日[きょう] は 休[やす]み {じゃない} よ 。|It's not a day off today.|くない,だない,じゃありない
+- 子供[こども] の とき 、 犬[いぬ] が 好[す]き {だった} 。|I liked dogs when I was little.|かった,だでした,くだった
+@ ない-form|Don't, won't (plain)
+With う-verbs, change the last sound to its あ version and add ない: 飲む becomes 飲まない. If the verb ends in う, use わ: 買う becomes 買わない. With る-verbs, just swap る for ない. The odd ones are しない, 来ない (said "konai") and ない, which is the negative of ある.
+- コーヒー は あまり {飲[の]まない} 。|I don't really drink coffee.|飲[の]みない,飲[の]むない,飲[の]まくない
+- この ペン は 高[たか]い から 、 {買[か]わない} 。|This pen's expensive, so I'm not buying it.|買[か]あない,買[か]いない,買[か]うない
+@ た-form|Did (plain)
+If you know the て-form, you know this one: swap て for た, or で for だ, so 遊んで becomes 遊んだ. It's how you talk about the past with friends, and you'll need it for たことがある, たり, たら and た後で too.
+- 昨日[きのう] 友達[ともだち] と {遊[あそ]んだ} 。|I met up with a friend yesterday.|遊[あそ]びた,遊[あそ]った,遊[あそ]ぶた
+- 七時[しちじ] に うち を {出[で]た} 。|I left home at seven.|出[で]った,出[で]りた,出[で]いた
+@ てから|After doing…
+Use this when one thing has to be finished before the next one starts. Don't mix it up with た + から, which gives a reason: 食べたから is "because I ate".
+- 手[て] を {洗[あら]って から} ご飯[はん] を 食[た]べます 。|I wash my hands before I eat.|洗[あら]い から,洗[あら]って まで,洗[あら]い まで
+- 日本[にほん] に {来[き]て から} 三年[さんねん] に なります 。|It's been three years since I came to Japan.|来[き] から,来[き]って から,来[き]て まで
+@ この・その・あの|This, that … (with a noun)
+この, その and あの always need a noun after them, while これ, それ and あれ stand on their own. この is near me. その is near you, or something you've just mentioned. あの is away from both of us, or something we both remember.
+- {この} 本[ほん] は 面白[おもしろ]い です 。|This book is interesting.|これ,ここ,こちら
+- {あの} 人[ひと] は 誰[だれ] です か 。|Who's that person over there?|あれ,あそこ,どの
+@ number + counter|Saying how many
+The number and its counter usually go right before the verb, after を or が, with no particle of their own: りんごを三つ買う. Which counter you need depends on the thing: 枚 for flat things, 本 for long things, 冊 for books, 匹 for small animals, 台 for machines and 人 for people.
+- 切手[きって] を {三枚[さんまい]} ください 。|Three stamps, please.|三本[さんぼん],三冊[さんさつ],三匹[さんびき]
+- 教室[きょうしつ] に 学生[がくせい] が {五人[ごにん]} います 。|There are five students in the classroom.|五匹[ごひき],五台[ごだい],五枚[ごまい]
+@ ごろ・ぐらい|About (a time), about (an amount)
+Use ごろ for a point in time (七時ごろ) and ぐらい or くらい for an amount or a length of time (一時間ぐらい). Lots of people say 七時ぐらい these days too, but you can never use ごろ for an amount.
+- 毎朝[まいあさ] 七時[しちじ] {ごろ} 起[お]きます 。|I get up at around seven every morning.|だけ,しか,や
+- 駅[えき] まで 二十分[にじゅっぷん] {ぐらい} かかります 。|It takes about twenty minutes to get to the station.|ごろ,しか,へ
+@ だけ|Only, just
+だけ just sets a limit, with no hint that you're unhappy about it. The verb stays positive, and you can usually leave out が and を: 水だけ飲む, "I only drink water".
+- 肉[にく] は 食[た]べません 。 野菜[やさい] {だけ} 食[た]べます 。|I don't eat meat, only vegetables.|しか,へ,が
+- 一[ひと]つ {だけ} ください 。|Just one, please.|しか,ごろ,より
+@ しか〜ない|Only, nothing but
+しか always needs a negative verb, even though the meaning is positive. だけ is neutral, but しか says "and that isn't much". 百円しかない sounds like someone who's short of money.
+- 百円[ひゃくえん] {しか} ありません 。|I've only got a hundred yen.|まで,ごろ,を
+- 日本語[にほんご] は 少[すこ]し しか {分[わ]かりません} 。|I only understand a little Japanese.|分[わ]かります,分[わ]かって,分[わ]かりました
+@ が (but)|But; easing into a question
+This が joins two sentences that pull in different directions. Keep both halves equally polite, so です goes with です. In すみませんが it isn't really "but" at all: it just leads gently into your question.
+- この 店[みせ] は 高[たか]い です {が} 、 おいしい です 。|This place is expensive, but the food's good.|で,を,の
+- すみません {が} 、 駅[えき] は どこ です か 。|Excuse me, where's the station?|は,を,に
+@ けど|But (chatty)
+This is the everyday "but", short for けれども. People often stop at けど and leave the rest unsaid. That's polite: it hints that you want something and lets the other person take it from there.
+- 行[い]きたい {けど} 、 時間[じかん] が ない 。|I want to go, but I haven't got time.|から,ので,まで
+- もしもし 、 田中[たなか] です {けど} 。|Hello, it's Tanaka here…|を,に,で
+@ に (how often)|A week, a day, a year
+Say the period first, then に, then how many times. It's the other way round from English: "in a week, twice".
+- 一週間[いっしゅうかん] {に} 二回[にかい] 泳[およ]ぎます 。|I swim twice a week.|を,が,と
+- 一年[いちねん] {に} 一度[いちど] 国[くに] へ 帰[かえ]ります 。|I go back home to my country once a year.|へ,を,が
+@ で (total, limit)|Altogether; within
+で draws a line around an amount, like a total price or the time something takes. 一時間勉強する is "study for an hour", but 一時間で終わる is "be done in an hour".
+- 全部[ぜんぶ] {で} 千円[せんえん] です 。|That's a thousand yen altogether.|に,を,へ
+- この 仕事[しごと] は 一時間[いちじかん] {で} 終[お]わります 。|This job will only take an hour.|を,が,へ
+@ 何か・何も|Something, nothing
+Add か to a question word and you get "some…": 何か, 誰か, どこか. Add も and a negative verb and you get "no…" or "not any…": 何も, 誰も. Other particles go in the middle: どこへも行かない, "I'm not going anywhere".
+- {何[なに]か} 飲[の]みます か 。|Would you like something to drink?|何[なに]も,何[なに]は,何[なに]へ
+- 今朝[けさ] は {何[なに]も} 食[た]べませんでした 。|I didn't eat anything this morning.|何[なに]が,何[なに]は,何[なに]へ
+@ もう・まだ|Already, not yet
+もう with the past means "already". For "not yet", say まだ and ていません, because it still hasn't happened. まだ食べませんでした is a classic learner mistake.
+- {もう} 昼[ひる]ご飯[はん] を 食[た]べました か 。|Have you had lunch yet?|まだ,あまり,だんだん
+- いいえ 、 まだ {食[た]べて いません} 。|No, not yet.|食[た]べました,食[た]べましょう,食[た]べて ください
+@ くて・で (joining)|X and Y (describing)
+To say two things about something, change い to くて, or add で to a な-adjective or a noun. いい becomes よくて. Both should be good points or both bad points. If they pull in different directions, use が or けど.
+- この 部屋[へや] は {広[ひろ]くて} 明[あか]るい です 。|This room is big and bright.|広[ひろ]いで,広[ひろ]いくて,広[ひろ]いと
+- この 町[まち] は {静[しず]かで} 、 きれい です 。|This town is quiet and pretty.|静[しず]かくて,静[しず]かいて,静[しず]かな
+@ く・に (adverbs)|-ly: saying how it's done
+To say how something's done, change い to く, or add に to a な-adjective. いい becomes よく.
+- もっと {大[おお]きく} 書[か]いて ください 。|Could you write it a bit bigger?|大[おお]きい,大[おお]きいに,大[おお]きくに
+- 図書館[としょかん] では {静[しず]かに} 話[はな]して ください 。|Please keep your voice down in the library.|静[しず]かな,静[しず]かく,静[しず]かい
+@ のが・のは|-ing (turning a verb into a noun)
+Put の after a plain verb and it works like a noun, so you can add が, は or を. It's the usual way to say you like doing something, or that you're good at it.
+- 私[わたし] は 歌[うた]う {の が} 好[す]き です 。|I like singing.|が,を,に が
+- 日本語[にほんご] を 話[はな]す {の は} 楽[たの]しい です 。|Speaking Japanese is fun.|は,が,を
+@ の (one)|The … one
+When you both know what you're talking about, の saves you saying it again: 赤いの, "the red one". な-adjectives keep their な: 便利なの.
+- もっと 安[やす]い {の} は あります か 。|Have you got a cheaper one?|が,を,な
+- この 赤[あか]い {の} を ください 。|I'll have this red one, please.|な,が,に
+@ にする|I'll have…, I'll go for…
+This is how you say what you've picked, especially when you're ordering. コーヒーです is fine too, but don't order with を食べます or を飲みます.
+- 私[わたし] は コーヒー {に} します 。|I'll have a coffee.|で,へ,が
+- 飲[の]み物[もの] は 何[なに] {に} します か 。|What would you like to drink?|は,が,へ
+@ あげる・くれる・もらう|Giving and receiving
+It all depends on which way the thing goes. あげる is from me or my side to someone else, and くれる is from someone else to me or my side. With もらう, the person who gets it is the subject, and に or から marks who it came from. So "my mother gave me…" can never be あげる.
+- 母[はは] は 私[わたし] に 時計[とけい] を {くれました} 。|My mother gave me a watch.|あげました,もらいました,さしあげました
+- 私[わたし] は 友達[ともだち] {に} 本[ほん] を もらいました 。|I got a book from a friend.|を,が,で
+@ たくない|Don't want to…
+たい works like an い-adjective, so you get たくない, たかった and たくなかった. Don't turn down an invitation with 行きたくない, though: it's harsh. A trailing ちょっと… does the job.
+- 今日[きょう] は どこ に も {行[い]きたくない} です 。|I don't want to go anywhere today.|行[い]きたいない,行[い]くたくない,行[い]きたいじゃない
+- 子供[こども] の とき 、 医者[いしゃ] に {なりたかった} です 。|I wanted to be a doctor when I was little.|なりたいでした,なりたいかった,なりたくだった
+@ ましょうか|Shall I…?
+Use this to offer a hand, or to suggest doing something together. It's warmer than 〜たいですか, which puts the other person on the spot.
+- 暑[あつ]い です ね 。 窓[まど] を {開[あ]けましょう} か 。|It's hot, isn't it? Shall I open the window?|開[あ]けりましょう,開[あ]けるましょう,開[あ]けてましょう
+- 荷物[にもつ] を {持[も]ちましょう} か 。|Shall I carry your bags?|持[も]つましょう,持[も]ってましょう,持[も]ちでしょう
+@ は〜が…|Describing part of something
+は says who or what you're talking about, and が says which part you're describing. 妹は髪が長い is word for word "as for my sister, the hair is long". It's how Japanese covers a lot of what English does with "have", including aches and pains.
+- 妹[いもうと] は 髪[かみ] {が} 長[なが]い です 。|My little sister has long hair.|を,に,で
+- 私[わたし] は 頭[あたま] {が} 痛[いた]い です 。|I've got a headache.|を,に,で
+@ どちらが|Which of the two?
+AとBと、どちらが… asks someone to choose between two things. どっち is the casual version. If there are three or more, use どれ or 一番. To answer, use のほう: 電車のほうが安いです.
+- コーヒー と お茶[ちゃ] と 、 {どちら} が 好[す]き です か 。|Which do you prefer, coffee or tea?|いくつ,いつ,どこ
+- バス より 電車[でんしゃ] の {ほう} が 安[やす]い です 。|The train's cheaper than the bus.|こと,とき,ため
+@ かた (方)|How to do…
+Take the ます off a verb and add 方, and you've got "the way to do it". Any を turns into の: 漢字を読む becomes 漢字の読み方.
+- この 漢字[かんじ] の {読[よ]み方[かた]} を 教[おし]えて ください 。|Could you tell me how to read this kanji?|読[よ]む方[かた],読[よ]んで方[かた],読[よ]ま方[かた]
+- 箸[はし] の {使[つか]い方[かた]} が 分[わ]かりません 。|I don't know how to use chopsticks.|使[つか]う方[かた],使[つか]って方[かた],使[つか]え方[かた]
+@ んです|The thing is…, you see…
+んです links what you're saying to what's going on, so it's good for giving a reason or asking for one. どうしたんですか shows you're concerned. After nouns and な-adjectives, it's なんです. Don't use it for plain facts, or you'll sound as if you're making excuses.
+- 頭[あたま] が {痛[いた]い んです} 。|I've got a headache, you see.|痛[いた]い だんです,痛[いた]い なんです,痛[いた]く んです
+- 明日[あした] は {休[やす]み なんです} 。|I'm off tomorrow, you see.|休[やす]み んです,休[やす]み だんです,休[やす]み いんです
+@ をください|Can I have…, please?
+This is the easiest way to ask for something in a shop. With the て-form, you're asking someone to do something instead. Don't say 〜が欲しいです to shop staff: it sounds childish.
+- この りんご を 三[みっ]つ {ください} 。|Can I have three of these apples, please?|します,あります,なります
+- すみません 、 水[みず] {を} ください 。|Excuse me, could I have some water?|が,に,で
+@ たほうがいい|You'd better…
+This is how you give advice. Use the た-form for "you should" and the ない-form for "you shouldn't". It's quite strong, as if things might go wrong otherwise, so don't use it on your boss or teacher.
+- 疲[つか]れて います ね 。 早[はや]く {寝[ね]た} ほう が いい です よ 。|You look tired. You should get an early night.|寝[ね]て,寝[ね]ます,寝[ね]よう
+- お酒[さけ] は {飲[の]まない} ほう が いい です 。|You shouldn't drink any alcohol.|飲[の]まなかった,飲[の]みません,飲[の]まなくて
+@ ができる|Can do, be able to
+For skills, languages and sports, use a noun + ができる. For anything else, use a verb in the dictionary form + ことができる. That's more formal than 読める, 買える and so on, and you'll often see it on notices.
+- 妹[いもうと] は ピアノ {が} できます 。|My little sister can play the piano.|で,に,へ
+- ここ で 切符[きっぷ] を {買[か]う} こと が できます 。|You can buy tickets here.|買[か]い,買[か]って,買[か]います
+@ に乗る・を降りる|Particles for getting on and off
+You get on with に and get off with を. When you say 電車で行く, it's で because the train is how you're getting there.
+- 駅[えき] の 前[まえ] で バス {に} 乗[の]ります 。|I get on the bus in front of the station.|を,で,が
+- 次[つぎ] の 駅[えき] で 電車[でんしゃ] {を} 降[お]ります 。|I'm getting off the train at the next station.|に,へ,が
+@ time words without に|When not to use に
+Words like 今日, 昨日 and 来週 change depending on when you say them, so they don't take に. Neither do 毎〜 words. Clock times, dates and years do need it. With days of the week and seasons, you can take it or leave it.
+- 私[わたし] は {毎朝[まいあさ]} 牛乳[ぎゅうにゅう] を 飲[の]みます 。|I drink milk every morning.|毎朝[まいあさ] に,毎朝[まいあさ] を,毎朝[まいあさ] で
+- 三月[さんがつ] {三日[みっか] に} 友達[ともだち] と 会[あ]いました 。|I saw a friend on the third of March.|三日[みっか] を,三日[みっか] で,三日[みっか] へ
+@ どうして〜から|Why? Because…
+どうして is the everyday "why". なぜ is more formal and なんで is casual. To answer, you can just give the reason and put から on the end.
+- {どうして} 泣[な]いて いる の 。|Why are you crying?|どれ,だれ,いくら
+- 「 なぜ 食[た]べません か 。 」 「 お腹[なか] が 痛[いた]い です {から} 。 」|"Why aren't you eating?" "Because I've got a stomach ache."|まで,を,より
+# N4
+@ てある|Has been done (and left that way)
+Someone did this on purpose, and you can still see the result. 窓が開いている just means "the window's open". 窓が開けてある means someone opened it for a reason. The thing usually takes が, even though the verb is one that normally takes を.
+- 黒板[こくばん] に 字[じ] が {書[か]いて} あります 。|There's something written on the blackboard.|書[か]き,書[か]いた,書[か]く
+- ビール は 冷蔵庫[れいぞうこ] に 入[い]れて {あります} 。|The beer's in the fridge, ready to go.|なります,します,いります
+@ ながら|While doing (two things at once)
+Take the ます off the first verb and add ながら. One person has to be doing both things, and the second is the main one. If two different people are doing them, use 間.
+- 音楽[おんがく] を {聞[き]き ながら} 勉強[べんきょう] します 。|I listen to music while I study.|聞[き]く ながら,聞[き]いて ながら,聞[き]いた ながら
+- {歩[ある]き} ながら 電話[でんわ] を しない で ください 。|Please don't use your phone while you're walking.|歩[ある]く,歩[ある]いて,歩[ある]いた
+@ し|And what's more; for one thing
+し piles up reasons or points, often along with も. Just one し hints that there's more you could say: もう遅いし、帰ろう, "it's late and everything, so let's go". After a noun or な-adjective, say だし.
+- この 店[みせ] は 安[やす]い {し} 、 おいしい し 、 よく 来[き]ます 。|It's cheap here, and the food's good too, so I come a lot.|の,を,に
+- 今日[きょう] は {雨[あめ] だ し} 、 うち に いよう 。|It's raining and everything, so let's stay in.|雨[あめ] し,雨[あめ] な し,雨[あめ] の し
+@ ても|Even if, even though
+Whatever happens in the first half, it makes no difference to the second. With いくら or どんなに, it means "however much". After nouns and な-adjectives, it's でも.
+- 雨[あめ] が {降[ふ]って も} 、 試合[しあい] は あります 。|The match is on even if it rains.|降[ふ]る も,降[ふ]った も,降[ふ]り も
+- いくら {考[かんが]えて も} 、 分[わ]かりません 。|However much I think about it, I just don't get it.|考[かんが]える と,考[かんが]えた ので,考[かんが]える なら
+@ 何でも・いつでも|Anything, any time
+A question word + でも means "any… you like": 誰でも is anyone, どこでも is anywhere. Compare 何も〜ない, "nothing", and 何か, "something".
+- 分[わ]からない とき は 、 {いつ でも} 聞[き]いて ください 。|If there's anything you don't understand, ask me any time.|いつ に,いつ が,いつ を
+- これ は 簡単[かんたん] だ から 、 {誰[だれ] でも} できます 。|It's easy, so anyone can do it.|誰[だれ] を,誰[だれ] しか,誰[だれ] に
+@ かもしれない|Might, may
+You're about fifty-fifty, so it's less sure than でしょう. Put it straight after nouns and な-adjectives, with no だ. Friends often just say かも.
+- 明日[あした] は 雨[あめ] {かも しれません} 。|It might rain tomorrow.|だ かも しれません,の かも しれません,な かも しれません
+- 電車[でんしゃ] に 間[ま]に合[あ]わない {かも} しれません 。|We might miss the train.|ので,ほど,まで
+@ ようだ|It seems… (from what I can tell)
+You're working it out from what you can see, hear or feel, and you're being a bit careful about it. Nouns need の before it, and な-adjectives need な. みたいだ means much the same, but ようだ is more formal.
+- 誰[だれ] も いない {よう です} 。|There doesn't seem to be anyone here.|よう に です,よう な です,よう を です
+- 部屋[へや] の 電気[でんき] が 消[き]えて いる 。 もう {寝[ね]た} よう だ 。|The light's off in the room. They must have gone to bed already.|寝[ね],寝[ね]て,寝[ね]ます
+@ みたいだ|Looks like, seems (casual)
+This is what people say instead of ようだ when they're chatting. You don't need の or な: just stick it on. It can also compare things: 子供みたい, "like a child".
+- 外[そと] は {雨[あめ] みたい} です 。|It looks like it's raining out there.|雨[あめ] の みたい,雨[あめ] な みたい,雨[あめ] に みたい
+- 風邪[かぜ] を {引[ひ]いた} みたい です 。|I think I've caught a cold.|引[ひ]いて,引[ひ]き,引[ひ]きます
+@ らしい|Apparently, I hear
+You heard or read it somewhere, and you're not quite vouching for it. そうだ passes the news on more directly, and ようだ is for what you've noticed yourself.
+- あの 店[みせ] は 来月[らいげつ] {閉[し]まる} らしい です 。|Apparently that shop's closing next month.|閉[し]まり,閉[し]まって,閉[し]まります
+- 新[あたら]しい 先生[せんせい] は とても {親切[しんせつ] らしい} です 。|I've heard the new teacher's really kind.|親切[しんせつ]な らしい,親切[しんせつ]に らしい,親切[しんせつ]の らしい
+@ のような・のように|Like, as
+This says one thing is like another. Use ような before a noun, and ように before a verb or an adjective. When people are chatting, they say みたいな and みたいに instead.
+- 雪[ゆき] {の よう な} 白[しろ]い 花[はな] です 。|It's a flower as white as snow.|の よう,な よう な,の よう だ
+- 鳥[とり] {の よう に} 空[そら] を 飛[と]びたい 。|I want to fly through the sky like a bird.|の よう だ,に よう に,を よう に
+@ そうに・そうな|Looking … (with a noun or a verb)
+This is the "looks like" そう, and it behaves like a な-adjective: うれしそうな顔 is "a happy-looking face", and うれしそうに笑う is "smile happily". For "doesn't look", say なさそう. Don't use it for things anyone can see at a glance: you can't look at someone and say きれいそう.
+- 子供[こども] たち は {楽[たの]し そう に} 遊[あそ]んで います 。|The children look like they're having fun.|楽[たの]し そう な,楽[たの]しい そう に,楽[たの]し そう だ
+- {おいし そう な} ケーキ です ね 。|That cake looks delicious!|おいし そう に,おいし そう の,おいし そう だ
+@ ないで|Without doing; instead of doing
+This says what you didn't do along the way: 朝ご飯を食べないで行く, "go without eating breakfast". In writing you'll see ずに instead. If you're giving a reason, use なくて.
+- 朝[あさ]ご飯[はん] を {食[た]べない で} 学校[がっこう] へ 行[い]きました 。|I went to school without having breakfast.|食[た]べない に,食[た]べる ないで,食[た]べな で
+- 傘[かさ] を {持[も]たない で} 出[で]かけました 。|I went out without an umbrella.|持[も]ちない で,持[も]つない で,持[も]たず で
+@ なくて|Because … didn't, because … isn't
+Use this when something not happening is the reason, usually for a feeling or a problem. What comes next can't be a request or something you're planning to do.
+- 日本語[にほんご] が {分[わ]からなくて} 、 困[こま]りました 。|I couldn't understand the Japanese, so I was stuck.|分[わ]からないくて,分[わ]かりなくて,分[わ]かるなくて
+- 試験[しけん] が {難[むずか]しくなくて} 、 安心[あんしん] しました 。|I was relieved the exam wasn't hard.|難[むずか]しいなくて,難[むずか]しくないで,難[むずか]しなくて
+@ ずに|Without doing (more formal)
+It means the same as ないで but sounds more formal. Swap ない for ずに: 食べない becomes 食べずに. する is the odd one out: it's せずに.
+- 辞書[じしょ] を {使[つか]わずに} 読[よ]みました 。|I read it without using a dictionary.|使[つか]いずに,使[つか]うずに,使[つか]わないずに
+- 昨日[きのう] は 何[なに]も {せずに} 寝[ね]ました 。|I went straight to bed last night without doing anything.|しずに,するずに,さずに
+@ てくる|Go and do; start to and keep going
+Something is coming towards you, or towards now. ちょっと買ってくる means you'll go, buy it and come back. With changes, it means something has started and is still building up.
+- ちょっと 飲[の]み物[もの] を {買[か]って きます} 。|I'm just popping out to get some drinks.|買[か]い きます,買[か]った きます,買[か]う きます
+- 最近[さいきん] 、 寒[さむ]く {なって} きました 。|It's been getting colder lately.|なり,なった,なる
+@ ていく|Keep on …ing; take or go
+This is てくる in reverse: something is moving away from you, or on into the future. When people are chatting, the い drops out: 持ってく.
+- これ から も 日本語[にほんご] の 勉強[べんきょう] を {続[つづ]けて} いきます 。|I'm going to keep on studying Japanese.|続[つづ]け,続[つづ]けた,続[つづ]ける
+- 雨[あめ] が 降[ふ]り そう だ から 、 傘[かさ] を {持[も]って} いきます 。|It looks like rain, so I'll take an umbrella.|持[も]ち,持[も]った,持[も]つ
+@ てほしい|Want someone to…
+たい is for what I want to do, and てほしい is for what I want someone else to do. Mark that person with に. It can sound demanding if you say it straight to them, so soften it with んですが.
+- 母[はは] に {元気[げんき] に なって} ほしい です 。|I want my mum to get better.|元気[げんき] に なり,元気[げんき] に なる,元気[げんき] に なった
+- 友達[ともだち] {に} この 本[ほん] を 読[よ]んで ほしい です 。|I want my friend to read this book.|を,で,へ
+@ ていただけませんか|Would you mind …ing?
+This is a very polite way to ask, politer than てくれませんか or てくださいませんか. Word for word it's "could I not have you do this for me?". Use it with teachers, strangers and customers.
+- 写真[しゃしん] を {撮[と]って} いただけません か 。|Would you mind taking a photo for us?|撮[と]り,撮[と]る,撮[と]った
+- すみません 、 もう 一度[いちど] {説明[せつめい] して} いただけません か 。|Sorry, would you mind explaining that once more?|説明[せつめい] し,説明[せつめい] する,説明[せつめい] した
+@ てくださる・ていただく|Favours from people you look up to
+These are the respectful versions of てくれる and てもらう. With てくださる, the helper is the subject. With ていただく, I am. The particle tells you which one you need: 先生が〜てくださる, but 先生に〜ていただく.
+- 先生[せんせい] {が} 本[ほん] を 貸[か]して くださいました 。|My teacher kindly lent me a book.|に,を,へ
+- 先生[せんせい] に 作文[さくぶん] を 見[み]て {いただきました} 。|My teacher kindly looked over my essay.|くださいました,くれました,さしあげました
+@ てあげる|Do something for someone
+Use this for something nice you do for someone else. Don't say it to their face, because it can sound as if they owe you. Offer with ましょうか or お〜します instead. てやる is for pets, plants or a younger brother or sister.
+- 弟[おとうと] に 本[ほん] を {読[よ]んで} あげました 。|I read my little brother a book.|読[よ]み,読[よ]んだ,読[よ]む
+- 私[わたし] は 友達[ともだち] を 駅[えき] まで 送[おく]って {あげました} 。|I took my friend to the station.|くれました,くださいました,ありました
+@ てよかった|Glad that…
+You're relieved or happy about how something turned out. なくてよかった means you're glad it didn't happen. Don't mix it up with ばよかった, which is about regret.
+- 日本[にほん] に {来[き]て} よかった です 。|I'm so glad I came to Japan.|来[く]る,来[き],来[き]た
+- 雨[あめ] が {降[ふ]らなくて} よかった です ね 。|Good thing it didn't rain, isn't it?|降[ふ]らない,降[ふ]りなくて,降[ふ]らないて
+@ て (cause of a feeling)|… made me feel…; because of …
+The て-form can also give the reason for something, mostly a feeling, a state, or something you can't do. What comes next can't be a request or a plan. For those, use から or ので.
+- ニュース を {聞[き]いて} 、 びっくり しました 。|I was really surprised when I heard the news.|聞[き]き て,聞[き]く,聞[き]くて
+- {遅[おく]れて} すみません 。|Sorry I'm late.|遅[おく]れる,遅[おく]れ,遅[おく]れます
+@ なさい|Do … (told firmly)
+Take the ます off and add なさい. Parents say it to children, teachers say it to pupils, and you'll see it in exam instructions. Never say it to someone your own level or above. The short version drops さい: 食べな.
+- 早[はや]く {寝[ね]} なさい 。|Go to bed, now.|寝[ね]よう,寝[ね]る,寝[ね]た
+- 正[ただ]しい 答[こた]え を {選[えら]び} なさい 。|Choose the correct answer.|選[えら]んで,選[えら]ぶ,選[えら]べ
+@ imperative (行け・しろ)|Do it! (very blunt)
+With う-verbs, change the last sound to its え version: 行く becomes 行け. With る-verbs, add ろ: 食べろ. する becomes しろ, and 来る becomes 来い (said "koi"). It's really rough if you say it to someone. You'll mostly meet it in sports cheering, emergencies, road signs, and when people repeat what they were told.
+- 火事[かじ] だ 。 早[はや]く {逃[に]げろ} 。|Fire! Run!|逃[に]げれ,逃[に]げるろ,逃[に]げりろ
+- 父[ちち] に もっと 勉強[べんきょう] {しろ} と 言[い]われました 。|My dad told me to study harder.|せろ,しれ,すろ
+@ な (prohibition)|Don't…!
+The dictionary form + な is a flat "don't". You'll see it on signs, and hear it when someone's angry. Don't mix it up with the casual 食べな, "go on, eat", which is short for 食べなさい.
+- 危[あぶ]ない 。 ここ に {入[はい]る な} 。|Danger. Keep out.|入[はい]って ください,入[はい]ろう,入[はい]れ
+- 先生[せんせい] は 遅[おく]れる {な} と 言[い]いました 。|The teacher told us not to be late.|の,に,を
+@ ことがある|Sometimes…
+With the dictionary form or the ない-form, this means something happens now and then. With the た-form it means "have done before", so keep an eye on the verb.
+- 朝[あさ]ご飯[はん] を {食[た]べない} こと が あります 。|I sometimes skip breakfast.|食[た]べなくて,食[た]べません,食[た]べないで
+- 電車[でんしゃ] は 時々[ときどき] {遅[おく]れる} こと が あります 。|The train's late sometimes.|遅[おく]れ,遅[おく]れて,遅[おく]れます
+@ ことになる|It's been decided that…
+Someone else decided, or that's just how things worked out. If the decision was all yours, use ことにする. People often say ことになりました for their own news too, like getting married, because it sounds more modest.
+- 来月[らいげつ] から 大阪[おおさか] で {働[はたら]く} こと に なりました 。|I'm going to be working in Osaka from next month.|働[はたら]き,働[はたら]いて,働[はたら]きます
+- 会議[かいぎ] は 金曜日[きんようび] に する こと {に} なりました 。|It's been decided that the meeting will be on Friday.|を,が,で
+@ ことになっている|You're supposed to…
+This is for rules, customs and arrangements. It sounds like you're explaining the rule, not laying down the law yourself, so staff often use it to say no nicely.
+- ここ で は 靴[くつ] を {脱[ぬ]ぐ} こと に なって います 。|You're supposed to take your shoes off here.|脱[ぬ]ぎ,脱[ぬ]いで,脱[ぬ]ぎます
+- 三時[さんじ] に 友達[ともだち] と 会[あ]う こと に {なって} います 。|I'm due to meet a friend at three.|なり,なる,なった
+@ ように|So that you can, so that you don't…
+Use ように with things you can't directly control: being able to do something, 聞こえる, 分かる, or not doing something. If it's a goal you're going after yourself, use ために.
+- 忘[わす]れない {よう に} 、 メモ します 。|I'll write it down so I don't forget.|よう が,よう な,よう を
+- 後[うし]ろ の 人[ひと] に も {聞[き]こえる} よう に 、 大[おお]きい 声[こえ] で 話[はな]します 。|I'll speak up so the people at the back can hear too.|聞[き]こえ,聞[き]こえて,聞[き]こえよう
+@ ように言う|Tell someone to…
+Use this to repeat what someone told or asked you to do, without sounding harsh. 早く来るように言う is softer than 早く来いと言う. You can also use it with 頼む and お願いする.
+- 医者[いしゃ] に お酒[さけ] を {飲[の]まない} よう に 言[い]われました 。|The doctor told me not to drink alcohol.|飲[の]まなくて,飲[の]まなく,飲[の]まないで
+- 弟[おとうと] に 部屋[へや] を 片付[かたづ]ける {よう に} 言[い]いました 。|I told my little brother to tidy his room.|よう な,よう を,よう で
+@ という|Called, named
+A という B is for a name the other person may not know: "a B called A". If you both know it, という sounds as if you're not sure they do. When people are chatting, it becomes っていう.
+- 「 さくら 」 {と いう} 店[みせ] を 知[し]って います か 。|Do you know a shop called Sakura?|を いう,と いって,に いう
+- これ は 日本語[にほんご] で 何[なん] {と} 言[い]います か 。|What's this called in Japanese?|を,が,に
+@ と言っていた|They said…
+Use this to pass on what someone told you. と言いました only says that they spoke, but と言っていました hands on the message. Put what they said in the plain form.
+- 田中[たなか]さん は 明日[あした] {休[やす]む} と 言[い]って いました 。|Tanaka said they're off tomorrow.|休[やす]み に,休[やす]み を,休[やす]もう を
+- 山田[やまだ]さん は 忙[いそが]しい {と} 言[い]って いました 。|Yamada was saying how busy they are.|を,が,に
+@ と書いてある・と読む|It says…; you read it as…
+と marks what's written, or how you read something. It's handy when you can't make out a sign: just ask 何と書いてありますか.
+- あそこ に 「 入口[いりぐち] 」 {と} 書[か]いて あります 。|It says "Entrance" over there.|へ,で,や
+- この 漢字[かんじ] は 何[なん] {と} 読[よ]みます か 。|How do you read this kanji?|を,が,へ
+@ かどうか|Whether or not
+This tucks a yes-or-no question inside a sentence. Put it after the plain form. Nouns and な-adjectives don't need だ.
+- 田中[たなか]さん が 来[く]る {か どう か} 分[わ]かりません 。|I don't know if Tanaka's coming.|どう か か,か どう,と どう か
+- {本当[ほんとう] か どう か} 聞[き]いて みます 。|I'll ask if it's true.|本当[ほんとう] だ か どう か,本当[ほんとう] の か どう か,本当[ほんとう] に か どう か
+@ question word + か|(I don't know) who, when, where…
+This tucks a "who", "what" or "when" question inside a sentence. Use the plain form, then か. Because there's already a question word, you don't need どうか.
+- パーティー が {いつ} 始[はじ]まる か 教[おし]えて ください 。|Can you tell me what time the party starts?|もし,どれ,だれ
+- どこ に {置[お]いた} か 忘[わす]れました 。|I've forgotten where I put it.|置[お]いて,置[お]き,置[お]きまして
+@ のは〜だ|It was … that…
+This saves the important bit for last: 私が買ったのはこれです, "the one I bought is this". It's great for putting someone right.
+- 昨日[きのう] 来[き]た {の は} 山田[やまだ]さん です 。|It was Yamada who came yesterday.|は,を,の を
+- 日本[にほん] に 来[き]た の {は} 二年[にねん] 前[まえ] です 。|It was two years ago that I came to Japan.|を,に,で
+@ のを・のが (perception)|See or hear someone …ing
+With 見る, 見える, 聞く and 聞こえる, use の to turn what's happening into a noun. こと doesn't work here. So it's 歌うのを聞く.
+- 子供[こども] が 歌[うた]って いる {の が} 聞[き]こえます 。|I can hear a child singing.|こと が,もの が,の を
+- 猫[ねこ] が 道[みち] を 渡[わた]る {の を} 見[み]ました 。|I saw a cat crossing the road.|こと を,もの を,の に
+@ のに (purpose)|For doing…, to do…
+This のに says what something's for, or what it takes to do it. You'll see it with 使う, 便利, 必要, かかる and いい. It looks just like the のに that means "although", but the end of the sentence tells you which one it is.
+- この はさみ は 紙[かみ] を 切[き]る {の に} 使[つか]います 。|These scissors are for cutting paper.|の を,の が,の と
+- 駅[えき] まで {行[い]く の に} 一時間[いちじかん] かかります 。|It takes an hour to get to the station.|行[い]く を,行[い]って に,行[い]き の に
+@ までに|By (a deadline)
+までに is a deadline: you do it once, some time before then. まで means you keep going until then. So it's 五時まで待つ, "wait until five", but 五時までに帰る, "be home by five".
+- レポート は 金曜日[きんようび] {まで に} 出[だ]して ください 。|Please hand your report in by Friday.|まで を,から に,まで が
+- 五時[ごじ] {まで} ここ で 待[ま]って います 。|I'll wait here until five.|まで に,しか,ほど
+@ 間・間に|While, during
+間 covers the whole time, and 間に is for something that happens at some point during it. So if it goes on and on, use 間. If it happens once, use 間に.
+- 夏休[なつやす]み の {間[あいだ]} 、 ずっと 国[くに] に いました 。|I was back home in my country for the whole summer holiday.|間[あいだ] を,間[あいだ] が,間[あいだ] へ
+- 母[はは] が 寝[ね]て {いる 間[あいだ] に} 、 部屋[へや] を 掃除[そうじ] しました 。|I cleaned the room while my mum was asleep.|いる 間[あいだ] を,い 間[あいだ] に,いて 間[あいだ] に
+@ まま|Just as it is, with … still …
+Something stays as it was, often when it should have been changed: 電気をつけたまま寝る, "fall asleep with the light on". Verbs are usually in the た-form, and nouns need の.
+- テレビ を {つけた} まま 寝[ね]て しまいました 。|I fell asleep with the TV on.|つけて,つけ,つけよう
+- この 町[まち] は 昔[むかし] {の} まま です 。|This town hasn't changed a bit.|な,に,を
+@ はじめる・だす|Start to…
+Take the ます off a verb and add 始める for anything that starts, planned or not. 出す is for when it starts all of a sudden. 雨が降り出す is fine, but you can't use 出す for something you've decided to do.
+- 去年[きょねん] から 日本語[にほんご] を {習[なら]い} 始[はじ]めました 。|I started learning Japanese last year.|習[なら]う,習[なら]って,習[なら]った
+- 赤[あか]ちゃん が 急[きゅう] に {泣[な]き} 出[だ]しました 。|The baby suddenly started crying.|泣[な]く,泣[な]いて,泣[な]いた
+@ おわる・つづける|Finish …ing, keep …ing
+Take the ます off a verb and add 終わる if you've got to the end of it, or 続ける if you're carrying on. 降る is the odd one out: it's 降り続く.
+- その 本[ほん] を {読[よ]み} 終[お]わったら 、 貸[か]して ください 。|Can you lend me that book when you've finished it?|読[よ]む,読[よ]んで,読[よ]んだ
+- 三時間[さんじかん] {歩[ある]き} 続[つづ]けました 。|I walked for three hours without stopping.|歩[ある]く,歩[ある]いて,歩[ある]いた
+@ causative passive|Be made to do…
+Someone made you do it, and you didn't want to: 食べる becomes 食べさせられる. Most う-verbs have a shorter version that people use more: 飲む becomes 飲まされる. Verbs ending in す keep the long one: 話させられる.
+- 子供[こども] の とき 、 母[はは] に 野菜[やさい] を {食[た]べさせられました} 。|My mum used to make me eat vegetables when I was little.|食[た]べさせれました,食[た]べられさせました,食[た]べらせました
+- 友達[ともだち] に 一時間[いちじかん] も {待[ま]たされました} 。|My friend kept me waiting for a whole hour.|待[ま]たしられました,待[ま]ちされました,待[ま]てられました
+@ させてください|Please let me…
+This asks if you can do something yourself. させていただけませんか is politer. Be careful: with てください on its own, you're asking the other person to do it.
+- その 仕事[しごと] は 私[わたし] に {やらせて} ください 。|Please let me do that job.|やられて,やりさせて,やれさせて
+- 今日[きょう] は 早[はや]く {帰[かえ]らせて} ください 。|Could I go home early today?|帰[かえ]られて,帰[かえ]りさせて,帰[かえ]るせて
+@ 見える・聞こえる|Can be seen, can be heard
+These are for things you see or hear without trying. 見られる and 聞ける mean you get the chance to: あの映画はまだ見られる, "you can still catch that film". The thing takes が.
+- 窓[まど] から 富士山[ふじさん] {が} 見[み]えます 。|You can see Mt Fuji from the window.|を,に,で
+- 隣[となり] の 部屋[へや] から 声[こえ] が {聞[き]こえます} 。|I can hear someone's voice in the next room.|聞[き]きます,聞[き]いて います,聞[き]かせます
+@ ほど〜ない|Not as … as
+In A は B ほど〜ない, A doesn't quite match up to B, though B may not be that much either. より only tells you which one is more. The verb or adjective is always negative.
+- 今日[きょう] は 昨日[きのう] {ほど} 寒[さむ]くない です 。|It's not as cold today as it was yesterday.|しか,まで に,ずつ
+- 日本語[にほんご] は 思[おも]った ほど {難[むずか]しくない} です 。|Japanese isn't as hard as I thought.|難[むずか]しい,難[むずか]しくて,難[むずか]しかった
+@ も (as many as)|As many as; not even one
+A number + も means you think that's a lot. With 一つも, 一人も or 一度も and a negative, it means "not a single one".
+- 昨日[きのう] は 十時間[じゅうじかん] {も} 寝[ね]ました 。|I slept for ten whole hours last night.|しか,を に,が
+- 富士山[ふじさん] に は {一度[いちど] も} 登[のぼ]った こと が ありません 。|I've never climbed Mt Fuji, not even once.|一度[いちど] を,一度[いちど] が,一度[いちど] へ
+@ でも (or something)|…or something; even…
+お茶でも sounds more relaxed than お茶を, because you're leaving other options open. After an extreme example, でも means "even": 子供でも分かる, "even a child would get it". The rest of the sentence tells you which one it is.
+- お茶[ちゃ] {でも} 飲[の]みません か 。|Do you fancy a cup of tea or something?|しか,ほど,が
+- この 漢字[かんじ] は 日本人[にほんじん] {でも} 読[よ]めません 。|Even Japanese people can't read this kanji.|ずつ,ほど,を
+@ とか|Like…, things like… (casual)
+This is a casual や, and you can use it after verbs and adjectives too. Young people also use it to make things sound less definite, which can come across as vague at work.
+- 休[やす]み の 日[ひ] は 、 映画[えいが] {とか} 音楽[おんがく] とか を 楽[たの]しみます 。|On my days off I enjoy films, music, that kind of thing.|しか,ほど,まで
+- ケーキ {とか} 甘[あま]い 物[もの] が 好[す]き です 。|I like cake and other sweet things.|を,へ,しか
+@ ずつ|Each; at a time
+Use a number + ずつ when everyone gets the same amount, or when something happens in steps: 少しずつ, "little by little".
+- りんご を 一人[ひとり] 二[ふた]つ {ずつ} 取[と]って ください 。|Please take two apples each.|しか,ごろ,おき
+- 日本語[にほんご] が 少[すこ]し {ずつ} 上手[じょうず] に なりました 。|My Japanese has got better little by little.|しか,ごろ,ほど
+@ について|About
+Use this for what you're talking, thinking, writing or finding out about. Before a noun, it's についての.
+- 日本[にほん] の 文化[ぶんか] {に ついて} 調[しら]べて います 。|I'm finding out about Japanese culture.|を ついて,が ついて,で ついて
+- 旅行[りょこう] {に ついて の} 本[ほん] を 読[よ]みました 。|I read a book about travel.|に ついて な,に ついて を,を ついて の
+@ によると|According to (the news, a friend)
+This says where you got the information, so the sentence usually ends in そうだ or らしい. If it's your own opinion, use と思う.
+- ニュース {に よる と} 、 昨日[きのう] 地震[じしん] が あった そう です 。|According to the news, there was an earthquake yesterday.|を よる と,が よる と,で よる と
+- 天気予報[てんきよほう] に よる と 、 週末[しゅうまつ] は {雪[ゆき] だ} そう です 。|The forecast says it's going to snow at the weekend.|雪[ゆき],雪[ゆき] な,雪[ゆき] の
+@ さ|-ness (how high, how heavy)
+This turns an adjective into something you can measure: 高い becomes 高さ, and 便利 becomes 便利さ. いい becomes よさ. You'll also meet み (深み, 楽しみ), but that's more about a feeling and only works with a few words.
+- この 山[やま] の {高[たか]さ} は どの ぐらい です か 。|How high is this mountain?|高[たか]いさ,高[たか]くさ,高[たか]い
+- 荷物[にもつ] の {重[おも]さ} を 調[しら]べます 。|I'll check how heavy the luggage is.|重[おも]いさ,重[おも]くさ,重[おも]く
+@ がる・たがる|Seem to feel, seem to want
+In Japanese you can't just state how someone else feels, so you can't use 欲しい, たい or 怖い about them as they are. Add がる and you're describing how they act. It can sound as if they're making a fuss, so don't use it about people you look up to.
+- 弟[おとうと] は 新[あたら]しい ゲーム を {欲[ほ]しがって} います 。|My little brother really wants a new game.|欲[ほ]しくて,欲[ほ]しいがって,欲[ほ]しくがって
+- 子供[こども] は 外[そと] で {遊[あそ]びたがります} 。|Children always want to play outside.|遊[あそ]びたいがります,遊[あそ]ぶたがります,遊[あそ]んでがります
+@ なくてはいけない|Have to, must
+This is close to なければならない. いけない is often about this particular case, or aimed at the person you're talking to. ならない is more of a general duty. When people are chatting, it becomes なくちゃ.
+- 薬[くすり] を {飲[の]まなくて は} いけません 。|You have to take your medicine.|飲[の]みなくて は,飲[の]まない は,飲[の]まなくて を
+- もう うち に {帰[かえ]らなくて は} いけません 。|I have to get home now.|帰[かえ]りなくて は,帰[かえ]るなくて は,帰[かえ]らない は
+@ ないと・なきゃ|Gotta, have to (casual)
+This is what people in Tokyo really say for "must". They leave off the いけない or ならない at the end: もう行かないと, "I've got to go". なきゃ comes from なければ, and なくちゃ comes from なくては.
+- もう 十時[じゅうじ] だ 。 早[はや]く {寝[ね]ない と} 。|It's ten already. I'd better get to bed.|寝[ね]なくて と,寝[ね]る ないと,寝[ね]ます と
+- 明日[あした] まで に これ を {読[よ]まなきゃ} 。|I've got to read this by tomorrow.|読[よ]みなきゃ,読[よ]むなきゃ,読[よ]まないきゃ
+@ ちゃう・ちゃだめ|Casual short forms with ちゃ and じゃ
+てしまう becomes ちゃう, でしまう becomes じゃう, ては becomes ちゃ and では becomes じゃ. People of all ages in Tokyo talk like this, but keep it out of your writing and job interviews.
+- ケーキ を 全部[ぜんぶ] {食[た]べちゃった} 。|I ate the whole cake.|食[た]べじゃった,食[た]べるちゃった,食[た]べてちゃった
+- その 水[みず] を {飲[の]んじゃ} だめ だ よ 。|You can't drink that water.|飲[の]みちゃ,飲[の]むじゃ,飲[の]んちゃ
+@ ばよかった|I wish I had…
+You didn't do something, and now you wish you had. なければよかった is the opposite: you did it, and you wish you hadn't.
+- もっと 早[はや]く {起[お]きれば} よかった 。|I wish I'd got up earlier.|起[お]きるば,起[お]きば,起[お]きけば
+- あんな こと を {言[い]わなければ} よかった 。|I wish I hadn't said that.|言[い]わなけば,言[い]いなければ,言[い]わないければ
+@ たらどう・といい|Why don't you…; you should…
+たらどうですか makes a suggestion, but it can sound impatient, as if the answer's obvious. といい is gentler. It can also be a hope: 晴れるといいですね.
+- 少[すこ]し {休[やす]んだら} どう です か 。|Why don't you have a little rest?|休[やす]むたら,休[やす]みたら,休[やす]んでら
+- 明日[あした] 晴[は]れる {と} いい です ね 。|I hope it's sunny tomorrow.|を,が に,で
+@ ばいい|What should I do? Just do…
+With a question word, ばいいですか asks for the right way to do something. As advice, ばいい means "that's all you need to do", so it can sound a bit offhand.
+- 駅[えき] まで どう {行[い]けば} いい です か 。|What's the best way to get to the station?|行[い]くば,行[い]きば,行[い]かば に
+- 分[わ]からない とき は 、 誰[だれ] に {聞[き]けば} いい です か 。|Who should I ask if I don't understand something?|聞[き]くば,聞[き]きば,聞[き]いてば
+@ はずがない|It can't possibly be that…
+You've thought about it, and it just can't be true. It's the opposite of はずだ. ないはずだ is weaker: "it shouldn't be".
+- 彼[かれ] が そんな こと を {言[い]う} はず が ない 。|There's no way he'd say something like that.|言[い]い,言[い]って,言[い]います
+- こんな に 高[たか]い 時計[とけい] を 買[か]える {はず} が ありません 。|There's no way I could afford a watch like this.|つもり,ため,まま
+@ 予定だ・つもりはない|Be due to; have no plans to
+予定 is something fixed, often with other people. つもり is what you've got in mind yourself. つもりはない is a firm no, stronger than ないつもり.
+- 飛行機[ひこうき] は 九時[くじ] に {着[つ]く} 予定[よてい] です 。|The plane is due to arrive at nine.|着[つ]き,着[つ]いて,着[つ]きます
+- 会社[かいしゃ] を {辞[や]める} つもり は ありません 。|I've no intention of leaving the company.|辞[や]めて,辞[や]め,辞[や]めます
+@ honorific れる・られる|A light touch of respect
+It looks just like the passive, but here it shows respect for the person doing the action. It's lighter than お〜になる, and you'll hear it a lot at work. You can tell it's not the passive from the situation.
+- 社長[しゃちょう] は 何時[なんじ] に {来[こ]られます} か 。|What time is the president coming?|来[こ]らせます,来[こ]されます,来[こ]れられます
+- 先生[せんせい] は この 本[ほん] を もう {読[よ]まれました} か 。|Have you already read this book, Professor?|読[よ]みられました,読[よ]むれました,読[よ]められました
+@ special honorific verbs|Respectful words for what they do
+Some verbs swap to a completely different word. 行く, 来る and いる become いらっしゃる. 食べる and 飲む become 召し上がる. 言う becomes おっしゃる, 見る becomes ご覧になる and する becomes なさる. Never use them about yourself, or about your own family when you're talking to someone outside it.
+- どうぞ {召[め]し上[あ]がって} ください 。|Please, help yourself. (to food)|いただいて,拝見[はいけん] して,申[もう]して
+- 先生[せんせい] は 今[いま] 、 研究室[けんきゅうしつ] に {いらっしゃいます} 。|The professor's in their office at the moment.|おります,まいります,いたします
+@ special humble verbs|Humble words for what I do
+These keep you modest, which shows respect for the other person. 行く and 来る become 参る. 食べる and もらう become いただく. 聞く and 訪ねる become 伺う. 言う becomes 申す, 見る becomes 拝見する, する becomes いたす and いる becomes おる.
+- はじめまして 。 田中[たなか] と {申[もう]します} 。|Hello, nice to meet you. My name's Tanaka.|おっしゃいます,なさいます,召[め]し上[あ]がります
+- 明日[あした] 、 私[わたし] が 先生[せんせい] の お宅[たく] に {伺[うかが]います} 。|I'll come and see you at home tomorrow, Professor.|いらっしゃいます,おっしゃいます,なさいます
+@ お〜ください|Please… (respectful)
+Use お + a verb without its ます + ください, or ご + the noun part of a する-verb: お待ちください, ご注意ください. You'll hear it from staff and in announcements. People often add して (お待ちしてください), but that's a mistake, because お〜する is for what you do yourself.
+- こちら で 少々[しょうしょう] {お 待[ま]ち} ください 。|Please wait here for a moment.|お 待[ま]つ,お 待[ま]って,ご 待[ま]ち
+- 足元[あしもと] に {ご 注意[ちゅうい]} ください 。|Please watch your step.|ご 注意[ちゅうい] する,ご 注意[ちゅうい] を に,ご 注意[ちゅうい] が
+@ って|Casual "that", "called"; I hear…
+When people are chatting, って stands in for と or という. It can stand in for は when you bring something up: 田中さんって誰？ At the end of a sentence, んだって passes on something you've heard.
+- 山田[やまだ]さん 、 来月[らいげつ] 結婚[けっこん] する ん だ {って} 。|I hear Yamada's getting married next month.|を,へ,まで
+- 「 積[つ]ん読[どく] 」 {って} 何[なに] ？|What does "tsundoku" mean?|を,へ,まで
+@ かな|I wonder…
+You're thinking out loud. Everyone says it in casual conversation. With a negative, it's a wish: 早く来ないかな, "I wish they'd hurry up". かしら means the same, but it's mostly older women who say it.
+- 明日[あした] は 晴[は]れる {かな} 。|I wonder if it'll be sunny tomorrow.|を,まで に,ずつ
+- 早[はや]く 夏休[なつやす]み に {ならない} かな 。|I can't wait for the summer holidays.|ならなくて,ならないで,なりない
+@ の (casual question)|Are you…? / It's that… (casual)
+This is んですか and んです for when you're with friends. If your voice goes up, you're asking because you're interested. After nouns and な-adjectives, it's なの: 休みなの？
+- どこ へ {行[い]く の} ？|Where are you off to?|行[い]き の,行[い]って の,行[い]きて の
+- 明日[あした] は {休[やす]み な の} ？|Are you off tomorrow?|休[やす]み だ の,休[やす]み に の,休[やす]み を の
+@ だろう|Probably, I suppose (plain)
+This is でしょう without the politeness. You'll see it in writing, and before と思う. If your voice goes up, だろ？ sounds masculine and a bit pushy.
+- 彼[かれ] は もう 来[こ]ない {だろう} と 思[おも]います 。|I don't think he's coming now.|でした,ください,ましょう
+- 明日[あした] は もっと {寒[さむ]い だろう} 。|It'll probably be even colder tomorrow.|寒[さむ]く だろう,寒[さむ]い だだろう,寒[さむ]くて だろう
+@ intransitive・transitive|It opens, or I open it
+Lots of verbs come in pairs. With が, it just happens: ドアが開く, "the door opens". With を, someone does it: ドアを開ける, "open the door". Japanese often goes for the first kind to be polite: お茶が入りました, "tea's ready", with no mention of who made it.
+- 風[かぜ] で ドア が {閉[し]まりました} 。|The door blew shut in the wind.|閉[し]めました,閉[し]めて ください,閉[し]めましょう
+- 寒[さむ]い ので 、 窓[まど] を {閉[し]めました} 。|It was cold, so I closed the window.|閉[し]まりました,閉[し]まって いました,閉[し]まれました
+@ すると|And then, just then
+You did something, and then something happened, or you noticed something. The second half can't be the next thing you'd planned to do. For that, use それから.
+- 窓[まど] を 開[あ]けました 。 {する と} 、 鳥[とり] が 入[はい]って きました 。|I opened the window, and in flew a bird.|または,それとも,例[たと]えば
+- ボタン を 押[お]しました 。 する と 、 音楽[おんがく] が {聞[き]こえて きました} 。|I pressed the button, and then I heard music.|聞[き]こえて ください,聞[き]こえ きました,聞[き]こえる きました
+@ それに・それで|And besides; and so
+それに adds another point on the same side. それで says what happened as a result. You can't follow それで with a request or an order, so use だから for that.
+- この 部屋[へや] は 広[ひろ]い 。 {それ に} 、 駅[えき] に も 近[ちか]い 。|This room's big. And besides, it's close to the station.|または,それとも,する と
+- 昨日[きのう] 、 熱[ねつ] が ありました 。 {それ で} 、 学校[がっこう] を 休[やす]みました 。|I had a temperature yesterday, so I stayed off school.|それとも,例[たと]えば,または
+@ 場合は|If, in the event of
+This is a formal "if" that you'll see in rules, notices and emergency instructions. It's for something that might happen, so don't use it for things that definitely will.
+- 雨[あめ] {の 場合[ばあい] は} 、 試合[しあい] は 中止[ちゅうし] です 。|If it rains, the match will be called off.|場合[ばあい] は,な 場合[ばあい] は,だ 場合[ばあい] は
+- 電車[でんしゃ] に {遅[おく]れた} 場合[ばあい] は 、 電話[でんわ] して ください 。|If you miss the train, give us a ring.|遅[おく]れて,遅[おく]れ,遅[おく]れよう
+@ おき・ごとに|Every other…; every…
+一日おき leaves a gap, so it's every other day. ごとに doesn't, so 一日ごとに is every single day. With minutes and hours, there's hardly any difference.
+- この 薬[くすり] は 六時間[ろくじかん] {ごと に} 飲[の]んで ください 。|Take this medicine every six hours.|ずつ を,しか に,ごろ が
+- 一日[いちにち] {おき} に プール へ 行[い]きます 。|I go to the pool every other day.|しか,ごろ,だけ
+@ ことは〜が|It is …, but…
+You say the word twice to admit it's true before you get to the "but": 高いことは高いが, "it's expensive, I'll give you that, but…". な-adjectives keep their な before こと.
+- この 店[みせ] は 高[たか]い {こと は} 高[たか]い です が 、 とても おいしい です 。|It is expensive here, I'll admit, but the food's really good.|もの は,ため は,ところ は
+- 漢字[かんじ] は 読[よ]める こと は {読[よ]めます} が 、 書[か]けません 。|I can read kanji all right, but I can't write them.|読[よ]めて,読[よ]めなくて,読[よ]め
+@ relative clauses|The cake my mum made, the person who…
+In Japanese the whole description goes in front of the noun, in the plain form, and you don't need a word for "that" or "who". Inside it, は turns into が or の: 母が作ったケーキ and 母の作ったケーキ are both fine.
+- これ は 母[はは] が {作[つく]った} ケーキ です 。|This is a cake my mum made.|作[つく]って,作[つく]りました の,作[つく]った の
+- 眼鏡[めがね] を {かけて いる} 人[ひと] は 誰[だれ] です か 。|Who's the person with the glasses on?|かけて いて,かけて います の,かけて いる の

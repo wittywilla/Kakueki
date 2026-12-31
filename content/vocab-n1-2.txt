@@ -1,0 +1,858 @@
+# Making a case|りっしょう|risshou
+立証|りっしょう|vs|proving a case
+論拠|ろんきょ|n|basis of an argument
+反論|はんろん|vs|rebuttal, counterargument
+異議|いぎ|n|formal objection
+異論|いろん|n|differing opinion
+争点|そうてん|n|point people disagree on
+論点|ろんてん|n|point being discussed
+論旨|ろんし|n|main thread of an argument
+詭弁|きべん|n|sophistry
+屁理屈|へりくつ|n|nitpicking, twisted logic
+飛躍|ひやく|vs|leap; gap in logic
+帰結|きけつ|vs|logical outcome
+演繹|えんえき|vs|deduction (reasoning)
+帰納|きのう|vs|induction (reasoning)
+命題|めいだい|n|proposition (logic)
+検証|けんしょう|vs|verification
+反証|はんしょう|vs|evidence against, disproof
+論破|ろんぱ|vs|tearing an argument apart
+釈明|しゃくめい|vs|explaining yourself to critics
+弁明|べんめい|vs|defending what you did
+言及|げんきゅう|vs|bringing up, touching on
+# Thinking it over|しこう|shikou
+考察|こうさつ|vs|careful study of a question
+洞察|どうさつ|vs|insight
+思索|しさく|vs|deep thought, contemplation
+模索|もさく|vs|feeling your way to a solution
+熟慮|じゅくりょ|vs|careful deliberation
+勘案|かんあん|vs|weighing up different factors
+吟味|ぎんみ|vs|checking carefully before choosing
+錯覚|さっかく|vs|illusion, false impression
+先入観|せんにゅうかん|n|preconception
+偏見|へんけん|n|prejudice
+固定観念|こていかんねん|n|fixed idea
+思惑|おもわく|n|hidden motive, what someone's after
+発想|はっそう|vs|way of thinking, creative idea
+思い込み|おもいこみ|n|something you wrongly believe
+盲点|もうてん|n|blind spot
+観点|かんてん|n|standpoint, angle
+脈絡|みゃくらく|n|logical thread, connection
+本質|ほんしつ|n|essence
+真理|しんり|n|universal truth
+抽象|ちゅうしょう|vs|abstraction
+認識|にんしき|vs|awareness, recognition
+# Courts and crime|さいばん|saiban
+訴訟|そしょう|vs|lawsuit
+起訴|きそ|vs|charging in court, prosecution
+告訴|こくそ|vs|pressing charges
+被告|ひこく|n|defendant
+原告|げんこく|n|plaintiff
+判決|はんけつ|n|court ruling
+控訴|こうそ|vs|appeal to a higher court
+証言|しょうげん|vs|testimony
+容疑|ようぎ|n|suspicion (of a crime)
+拘束|こうそく|vs|restraint, being held
+釈放|しゃくほう|vs|release (of a prisoner)
+懲役|ちょうえき|n|imprisonment with labour (until 2025)
+執行猶予|しっこうゆうよ|n|suspended sentence
+冤罪|えんざい|n|being falsely accused or convicted
+窃盗|せっとう|n|theft
+横領|おうりょう|vs|embezzlement
+賄賂|わいろ|n|bribe
+脅迫|きょうはく|vs|threat, intimidation
+自首|じしゅ|vs|turning yourself in
+黙秘|もくひ|vs|staying silent under questioning
+時効|じこう|n|time limit for prosecution
+# Rules and rights|ほうき|houki
+法案|ほうあん|n|bill (in parliament)
+廃止|はいし|vs|doing away with, abolition
+制定|せいてい|vs|bringing in a law
+発効|はっこう|vs|taking effect
+失効|しっこう|vs|expiring, no longer being valid
+抵触|ていしょく|vs|going against (a rule)
+規制|きせい|vs|regulation, restriction
+緩和|かんわ|vs|easing, relaxing (rules, pain)
+遵守|じゅんしゅ|vs|sticking to the rules, compliance
+該当|がいとう|vs|matching, applying to (a category)
+適用|てきよう|vs|applying (a rule, discount)
+侵害|しんがい|vs|infringement
+賠償|ばいしょう|vs|compensation for damage
+慰謝料|いしゃりょう|n|damages for emotional distress
+免除|めんじょ|vs|exemption
+但し書き|ただしがき|n|small-print condition, proviso
+罰則|ばっそく|n|penal provisions
+合法|ごうほう|adj-na|lawful
+# Government|せいけん|seiken
+政権|せいけん|n|political power, administration
+内閣|ないかく|n|cabinet (government)
+閣僚|かくりょう|n|member of the cabinet
+官僚|かんりょう|n|bureaucrat
+派閥|はばつ|n|faction
+罷免|ひめん|vs|being removed from public office
+公約|こうやく|vs|election promise
+答弁|とうべん|vs|official reply in parliament
+審議|しんぎ|vs|debating a bill
+採決|さいけつ|vs|putting to the vote
+権限|けんげん|n|power to decide, authority
+権威|けんい|n|prestige; leading expert
+主権|しゅけん|n|sovereignty
+自治|じち|n|self-government
+独裁|どくさい|vs|dictatorship
+統治|とうち|vs|ruling, governance
+中枢|ちゅうすう|n|nerve centre
+更迭|こうてつ|vs|sacking and replacing an official
+# Diplomacy and conflict|がいこう|gaikou
+協定|きょうてい|n|pact, agreement
+批准|ひじゅん|vs|ratification
+調印|ちょういん|vs|signing (a treaty)
+侵略|しんりゃく|vs|invasion, aggression
+停戦|ていせん|vs|ceasefire
+和解|わかい|vs|reconciliation, settlement
+制裁|せいさい|vs|sanctions
+介入|かいにゅう|vs|intervention
+干渉|かんしょう|vs|interference, meddling
+打開|だかい|vs|breaking a deadlock
+膠着|こうちゃく|vs|deadlock, getting stuck
+譲歩|じょうほ|vs|giving ground, concession
+亡命|ぼうめい|vs|fleeing abroad for political reasons
+弾圧|だんあつ|vs|crackdown, violent suppression
+抑圧|よくあつ|vs|repression
+廃絶|はいぜつ|vs|getting rid of completely
+覇権|はけん|n|hegemony
+国交|こっこう|n|diplomatic relations
+# The economy|けいき|keiki
+恐慌|きょうこう|n|economic panic, depression
+高騰|こうとう|vs|soaring prices
+下落|げらく|vs|drop in price
+暴落|ぼうらく|vs|price crash
+変動|へんどう|vs|ups and downs, fluctuation
+融資|ゆうし|vs|loan, financing
+投機|とうき|n|speculation (financial)
+配当|はいとう|vs|dividend
+負債|ふさい|n|debts, liabilities
+破産|はさん|vs|going bankrupt
+歳出|さいしゅつ|n|annual government spending
+歳入|さいにゅう|n|annual government income
+補助金|ほじょきん|n|subsidy
+関税|かんぜい|n|customs duty
+国債|こくさい|n|government bond
+緊縮|きんしゅく|vs|austerity, tightening belts
+寡占|かせん|n|oligopoly
+内需|ないじゅ|n|domestic demand
+# Inside a company|そしき|soshiki
+買収|ばいしゅう|vs|buyout; bribery
+傘下|さんか|n|part of (a larger group)
+子会社|こがいしゃ|n|subsidiary
+下請け|したうけ|n|subcontractor
+株主|かぶぬし|n|shareholder
+役員|やくいん|n|board member, company officer
+左遷|させん|vs|being shunted to a lesser post
+業績|ぎょうせき|n|how well a business is doing
+収益|しゅうえき|n|earnings
+採算|さいさん|n|making enough to be worthwhile
+経費|けいひ|n|expenses
+納期|のうき|n|delivery deadline
+受注|じゅちゅう|vs|receiving an order
+発注|はっちゅう|vs|placing an order
+老舗|しにせ|n|long-established shop
+創業|そうぎょう|vs|founding a business
+不祥事|ふしょうじ|n|corporate scandal
+人脈|じんみゃく|n|personal connections, network
+# Projects|しんちょく|shinchoku
+進捗|しんちょく|vs|progress (of work)
+着手|ちゃくしゅ|vs|getting to work on
+着工|ちゃっこう|vs|breaking ground, starting to build
+構想|こうそう|vs|vision, big idea
+立案|りつあん|vs|drawing up a plan
+推進|すいしん|vs|pushing ahead with
+促進|そくしん|vs|encouraging, speeding up
+拡充|かくじゅう|vs|expanding and improving
+導入|どうにゅう|vs|bringing in (a system)
+運用|うんよう|vs|putting to use; managing funds
+稼働|かどう|vs|being up and running (machines)
+頓挫|とんざ|vs|falling through halfway
+難航|なんこう|vs|running into difficulties
+打ち出す|うちだす|v5|to come out with (a policy)
+取りかかる|とりかかる|v5|to get started on
+立て直す|たてなおす|v5|to put back on its feet
+はかどる|はかどる|v5|to go well, make good progress
+こなす|こなす|v5|to handle, get through easily
+成し遂げる|なしとげる|v1|to pull off, accomplish
+# Rise and fall|すいい|suii
+変遷|へんせん|vs|changes over the years
+推移|すいい|vs|how something changes over time
+変革|へんかく|vs|transformation, sweeping reform
+転換|てんかん|vs|switch, conversion
+契機|けいき|n|what set a change in motion
+発端|ほったん|n|how it all started
+兆し|きざし|n|first sign
+兆候|ちょうこう|n|telltale sign, indication
+衰退|すいたい|vs|decline
+繁栄|はんえい|vs|prosperity
+隆盛|りゅうせい|n|being at the height of success
+滅亡|めつぼう|vs|downfall, ruin
+崩壊|ほうかい|vs|caving in, falling apart
+消滅|しょうめつ|vs|vanishing, ceasing to exist
+飛躍的|ひやくてき|adj-na|dramatic, by leaps and bounds
+加速|かそく|vs|acceleration
+拡散|かくさん|vs|spreading, diffusion
+蔓延|まんえん|vs|spreading out of control
+浸透|しんとう|vs|sinking in, catching on
+波及|はきゅう|vs|knock-on effect
+激減|げきげん|vs|sharp decrease
+逆転|ぎゃくてん|vs|reversal
+# Literature|ぶんげい|bungei
+随筆|ずいひつ|n|literary essay
+戯曲|ぎきょく|n|play, drama script
+叙述|じょじゅつ|vs|narration, telling in words
+描写|びょうしゃ|vs|depiction
+比喩|ひゆ|n|figure of speech
+擬人化|ぎじんか|vs|personification
+伏線|ふくせん|n|foreshadowing
+筋書き|すじがき|n|plot outline
+主人公|しゅじんこう|n|protagonist
+登場人物|とうじょうじんぶつ|n|character (in a story)
+短歌|たんか|n|tanka, 31-syllable poem
+季語|きご|n|season word (haiku)
+韻|いん|n|rhyme
+朗読|ろうどく|vs|reading aloud
+執筆|しっぴつ|vs|writing (a book or article)
+推敲|すいこう|vs|polishing your writing
+古典|こてん|n|classic literature
+文豪|ぶんごう|n|literary giant
+傑作|けっさく|n|masterpiece
+駄作|ださく|n|dud, poor piece of work
+風刺|ふうし|vs|satire
+情緒|じょうちょ|n|mood, atmosphere (of a place)
+余韻|よいん|n|feeling that lingers afterwards
+行間|ぎょうかん|n|between the lines
+# Arts and mastery|げいどう|geidou
+陶芸|とうげい|n|ceramic art
+工芸|こうげい|n|handicrafts
+鑑賞|かんしょう|vs|appreciation (of art)
+巨匠|きょしょう|n|great master
+弟子|でし|n|disciple, apprentice
+師匠|ししょう|n|master, teacher of a traditional art
+流派|りゅうは|n|school (of an art)
+稽古|けいこ|vs|training (traditional arts)
+披露|ひろう|vs|showing off to an audience
+趣|おもむき|n|quiet charm
+風情|ふぜい|n|charm of a place or season
+粋|いき|adj-na|chic, stylish
+洗練|せんれん|vs|refinement, polish
+斬新|ざんしん|adj-na|strikingly original
+独創的|どくそうてき|adj-na|creative, inventive
+前衛的|ぜんえいてき|adj-na|avant-garde
+素朴|そぼく|adj-na|rustic, unpretentious
+華麗|かれい|adj-na|gorgeous, magnificent
+優雅|ゆうが|adj-na|elegant, graceful
+荘厳|そうごん|adj-na|majestic, sublime
+繊細|せんさい|adj-na|delicate, sensitive
+色彩|しきさい|n|colouring, hues
+輪郭|りんかく|n|contour
+# Good qualities|ひとがら|hitogara
+人柄|ひとがら|n|what someone's like, good nature
+寛大|かんだい|adj-na|generous, forgiving
+温厚|おんこう|adj-na|mild-mannered
+律儀|りちぎ|adj-na|dutiful, conscientious
+勤勉|きんべん|adj-na|hard-working
+朗らか|ほがらか|adj-na|cheerful, sunny
+しとやか|しとやか|adj-na|graceful and quiet (of a woman)
+気さく|きさく|adj-na|easy to talk to, friendly
+無邪気|むじゃき|adj-na|innocent, guileless
+純粋|じゅんすい|adj-na|pure
+聡明|そうめい|adj-na|bright, intelligent
+機敏|きびん|adj-na|nimble, alert
+果敢|かかん|adj-na|bold, daring
+忍耐|にんたい|vs|perseverance
+度胸|どきょう|n|guts, nerve
+器量|きりょう|n|calibre; good looks
+品格|ひんかく|n|dignity, class
+包容力|ほうようりょく|n|being big-hearted
+義理堅い|ぎりがたい|adj-i|careful to repay kindness
+根気|こんき|n|patience to keep going
+辛抱強い|しんぼうづよい|adj-i|patient, able to stick it out
+# Bad qualities|けってん|ketten
+傲慢|ごうまん|adj-na|arrogant
+横柄|おうへい|adj-na|haughty, bossy
+強情|ごうじょう|adj-na|pig-headed
+気まぐれ|きまぐれ|adj-na|capricious
+卑怯|ひきょう|adj-na|unfair, underhand
+卑劣|ひれつ|adj-na|despicable
+冷酷|れいこく|adj-na|cold-blooded, heartless
+冷淡|れいたん|adj-na|cold, uninterested
+残酷|ざんこく|adj-na|cruel, brutal
+狡猾|こうかつ|adj-na|cunning, sly
+怠惰|たいだ|adj-na|idle, indolent
+無神経|むしんけい|adj-na|insensitive
+無頓着|むとんちゃく|adj-na|not bothered about
+軽率|けいそつ|adj-na|rash, careless
+欲張り|よくばり|adj-na|greedy
+貪欲|どんよく|adj-na|hungry for (success, knowledge)
+馴れ馴れしい|なれなれしい|adj-i|overly familiar
+見栄|みえ|n|showing off, keeping up appearances
+# Complicated feelings|じょうねん|jounen
+憤り|いきどおり|n|anger at an injustice
+憎悪|ぞうお|vs|hatred
+嫌悪|けんお|vs|loathing, disgust
+羨望|せんぼう|vs|envy
+劣等感|れっとうかん|n|inferiority complex
+優越感|ゆうえつかん|n|sense of superiority
+罪悪感|ざいあくかん|n|sense of guilt
+戸惑い|とまどい|n|not knowing how to react
+未練|みれん|n|not being over someone or something
+哀愁|あいしゅう|n|gentle sadness
+郷愁|きょうしゅう|n|homesickness, nostalgia
+感慨|かんがい|n|being moved, looking back
+歓喜|かんき|vs|sheer joy
+落胆|らくたん|vs|having your heart sink
+動揺|どうよう|vs|being shaken up
+葛藤|かっとう|vs|inner conflict
+執着|しゅうちゃく|vs|not being able to let go
+虚しい|むなしい|adj-i|empty, futile
+切ない|せつない|adj-i|achingly sad, bittersweet
+心細い|こころぼそい|adj-i|uneasy on your own
+もどかしい|もどかしい|adj-i|frustratingly slow
+気まずい|きまずい|adj-i|awkward (atmosphere)
+名残惜しい|なごりおしい|adj-i|sad to say goodbye
+# Movements of the heart|こころ|kokoro
+案じる|あんじる|v1|to worry about (someone)
+悔やむ|くやむ|v5|to regret bitterly
+妬む|ねたむ|v5|to be jealous of
+蔑む|さげすむ|v5|to look down on, scorn
+侮る|あなどる|v5|to underestimate
+懐く|なつく|v5|to become attached to
+嘆く|なげく|v5|to lament, grieve
+哀れむ|あわれむ|v5|to take pity on
+戸惑う|とまどう|v5|to be at a loss
+ためらう|ためらう|v5|to hesitate, hang back
+怯える|おびえる|v1|to cower, be scared
+ひるむ|ひるむ|v5|to flinch
+うぬぼれる|うぬぼれる|v1|to be conceited
+懲りる|こりる|v1|to learn one's lesson
+惚れる|ほれる|v1|to fall for (someone)
+和む|なごむ|v5|to relax, soften (mood)
+潤む|うるむ|v5|to well up (eyes)
+いらだつ|いらだつ|v5|to get irritated
+# Graceful motion|たたずまい|tatazumai
+赴く|おもむく|v5|to head for (a place, a posting)
+佇む|たたずむ|v5|to stand quietly for a while
+さまよう|さまよう|v5|to wander
+漂う|ただよう|v5|to drift, hang in the air
+遡る|さかのぼる|v5|to go back in time; go upstream
+辿る|たどる|v5|to follow, trace (a path)
+隔てる|へだてる|v1|to separate, come between
+横たわる|よこたわる|v5|to lie down, stretch out
+潜む|ひそむ|v5|to lurk
+潜る|もぐる|v5|to dive
+忍び寄る|しのびよる|v5|to creep up on
+翻る|ひるがえる|v5|to flutter (flag)
+翻す|ひるがえす|v5|to go back on (your word)
+揺らぐ|ゆらぐ|v5|to waver, be shaken
+よみがえる|よみがえる|v5|to come back to life
+途絶える|とだえる|v1|to stop coming, be cut off
+廃れる|すたれる|v1|to go out of use or fashion
+朽ちる|くちる|v1|to rot away
+迫る|せまる|v5|to draw near, press
+差し掛かる|さしかかる|v5|to be just coming up to (a point)
+逸れる|それる|v1|to stray, veer off
+もたれる|もたれる|v1|to lean on
+# Taking responsibility|つとめ|tsutome
+司る|つかさどる|v5|to be in charge of, govern
+委ねる|ゆだねる|v1|to leave (a decision) to someone
+託す|たくす|v5|to leave in someone's care
+賄う|まかなう|v5|to cover (costs); provide meals
+営む|いとなむ|v5|to run (a business), lead (a life)
+施す|ほどこす|v5|to give (treatment, aid); apply
+築く|きずく|v5|to build up
+設ける|もうける|v1|to set up, provide
+定める|さだめる|v1|to lay down, stipulate
+掲げる|かかげる|v1|to hoist, hold up (a goal)
+唱える|となえる|v1|to advocate; chant
+図る|はかる|v5|to try to bring about
+諮る|はかる|v5|to put to a committee
+挑む|いどむ|v5|to take on, challenge
+競う|きそう|v5|to compete
+償う|つぐなう|v5|to atone for
+報いる|むくいる|v1|to repay, reward
+省みる|かえりみる|v1|to look back at your own conduct
+顧みる|かえりみる|v1|to look back on; give thought to
+極める|きわめる|v1|to master, carry to the extreme
+# Causing an effect|さよう|sayou
+もたらす|もたらす|v5|to bring, lead to
+遮る|さえぎる|v5|to block, interrupt
+拒む|こばむ|v5|to reject, refuse firmly
+退ける|しりぞける|v1|to repel, turn down
+脅かす|おびやかす|v5|to threaten (safety, a way of life)
+欺く|あざむく|v5|to mislead, delude
+陥る|おちいる|v5|to fall into (a bad state)
+陥れる|おとしいれる|v1|to frame, trap (someone)
+暴く|あばく|v5|to expose, disclose
+ほのめかす|ほのめかす|v5|to hint at
+企てる|くわだてる|v1|to plot
+操る|あやつる|v5|to manipulate, handle
+緩める|ゆるめる|v1|to loosen
+和らげる|やわらげる|v1|to ease, soften
+抑える|おさえる|v1|to hold down, restrain
+強いる|しいる|v1|to force, compel
+高める|たかめる|v1|to raise, enhance
+深める|ふかめる|v1|to deepen
+乱す|みだす|v5|to throw into disorder
+# Ways of telling|かたり|katari
+告げる|つげる|v1|to announce, let know
+説く|とく|v5|to explain persuasively, preach
+諭す|さとす|v5|to gently make someone see reason
+戒める|いましめる|v1|to caution, warn against
+とがめる|とがめる|v1|to tell off, blame
+なじる|なじる|v5|to have a go at, blame angrily
+罵る|ののしる|v5|to hurl abuse at
+けなす|けなす|v5|to run down, put down
+称える|たたえる|v1|to sing the praises of
+ささやく|ささやく|v5|to whisper
+つぶやく|つぶやく|v5|to mutter
+わめく|わめく|v5|to yell, scream
+口ずさむ|くちずさむ|v5|to hum, sing to yourself
+口走る|くちばしる|v5|to blurt out
+漏らす|もらす|v5|to let slip, leak
+切り出す|きりだす|v5|to broach (a subject)
+言い張る|いいはる|v5|to insist, refuse to back down
+言い渡す|いいわたす|v5|to hand down (a sentence)
+持ちかける|もちかける|v1|to approach with (an offer)
+問いただす|といただす|v5|to press for an answer
+口ごもる|くちごもる|v5|to trip over your words, mumble
+ごまかす|ごまかす|v5|to dodge, cover up, fiddle
+# Statements|げんせつ|gensetsu
+趣旨|しゅし|n|purpose, main idea
+要旨|ようし|n|gist
+概要|がいよう|n|overview
+詳細|しょうさい|n|details
+抜粋|ばっすい|vs|extract, excerpt
+誇張|こちょう|vs|exaggeration
+曲解|きょっかい|vs|twisting someone's meaning
+解釈|かいしゃく|vs|interpretation
+暗示|あんじ|vs|hinting, implying
+暗黙|あんもく|n|unspoken, tacit
+沈黙|ちんもく|vs|silence, saying nothing
+発言|はつげん|vs|remark, speaking up
+失言|しつげん|vs|saying the wrong thing in public
+雑談|ざつだん|vs|small talk
+皮肉|ひにく|n|irony, sarcasm
+口実|こうじつ|n|excuse to do or avoid something
+口論|こうろん|vs|row, quarrel
+論争|ろんそう|vs|controversy
+告白|こくはく|vs|confession
+宣言|せんげん|vs|declaration
+表明|ひょうめい|vs|saying where you stand
+# Illness and care|いりょう|iryou
+処方|しょほう|vs|prescribing (medicine)
+後遺症|こういしょう|n|lasting after-effects
+疫病|えきびょう|n|epidemic, plague
+慢性|まんせい|n|chronic (illness)
+急性|きゅうせい|n|acute (illness)
+麻痺|まひ|vs|paralysis, numbness
+臓器|ぞうき|n|internal organ
+移植|いしょく|vs|transplant
+老衰|ろうすい|vs|being frail or dying of old age
+余命|よめい|n|time someone has left to live
+安静|あんせい|n|resting quietly, bed rest
+衰弱|すいじゃく|vs|getting weaker
+過労|かろう|n|overwork
+健全|けんぜん|adj-na|wholesome, sound
+摂取|せっしゅ|vs|taking in (food, nutrients)
+依存症|いぞんしょう|n|addiction
+潜伏|せんぷく|vs|lying low; incubation
+末期|まっき|n|final stage, terminal phase
+# A life and a family|しょうがい|shougai
+生涯|しょうがい|n|one's whole life
+思春期|ししゅんき|n|adolescence
+成熟|せいじゅく|vs|maturity, ripening
+老後|ろうご|n|life after retirement, old age
+余生|よせい|n|the rest of your life
+遺言|ゆいごん|vs|will, last words
+遺族|いぞく|n|bereaved family
+遺産|いさん|n|inheritance, legacy
+相続|そうぞく|vs|inheriting
+葬儀|そうぎ|n|funeral
+喪服|もふく|n|mourning clothes
+弔問|ちょうもん|vs|visit to offer condolences
+子孫|しそん|n|descendant
+血縁|けつえん|n|blood ties
+縁談|えんだん|n|marriage proposal, match
+婿|むこ|n|son-in-law, bridegroom
+嫁|よめ|n|bride, daughter-in-law
+扶養|ふよう|vs|supporting a family
+養子|ようし|n|adopted child
+絆|きずな|n|bond between people
+親孝行|おやこうこう|vs|being good to one's parents
+故郷|こきょう|n|one's birthplace, home town
+里帰り|さとがえり|vs|going back to your parents' home
+# Problems in society|しゃかいもんだい|shakaimondai
+虐待|ぎゃくたい|vs|abuse, maltreatment
+偏り|かたより|n|imbalance, leaning too far one way
+秩序|ちつじょ|n|social order, discipline
+風潮|ふうちょう|n|the way things are going these days
+世間|せけん|n|people in general, the public
+階級|かいきゅう|n|social class, rank
+疎外|そがい|vs|alienation
+孤立|こりつ|vs|isolation
+共存|きょうぞん|vs|coexistence
+多様性|たようせい|n|diversity
+慣習|かんしゅう|n|established custom
+弊害|へいがい|n|harmful side
+悪循環|あくじゅんかん|n|vicious circle
+抗議|こうぎ|vs|protest
+啓発|けいはつ|vs|raising awareness
+奉仕|ほうし|vs|service (to others)
+救済|きゅうさい|vs|relief for those in need
+隔たり|へだたり|n|gap, distance between
+# Planet and science|かがく|kagaku
+生態系|せいたいけい|n|ecosystem
+枯渇|こかつ|vs|running out, drying up
+原子力|げんしりょく|n|nuclear power
+突然変異|とつぜんへんい|n|mutation
+化石|かせき|n|fossil
+干ばつ|かんばつ|n|drought
+軌道|きどう|n|orbit, track
+媒体|ばいたい|n|medium, media
+精密|せいみつ|adj-na|precise (machinery)
+類似|るいじ|vs|being alike, similarity
+普遍的|ふへんてき|adj-na|universal
+相対的|そうたいてき|adj-na|relative (not absolute)
+気流|きりゅう|n|air current
+地殻|ちかく|n|the earth's crust
+沈下|ちんか|vs|sinking, subsidence
+土壌|どじょう|n|soil; fertile ground for
+浄化|じょうか|vs|purification
+堆積|たいせき|vs|build-up of sediment
+隕石|いんせき|n|meteorite
+# Light and weather|けしき|keshiki
+夕闇|ゆうやみ|n|evening gloom
+黄昏|たそがれ|n|twilight (literary)
+暁|あかつき|n|daybreak (literary)
+木漏れ日|こもれび|n|sunlight through leaves
+霞|かすみ|n|spring haze
+露|つゆ|n|dew
+霜|しも|n|frost
+雫|しずく|n|droplet
+せせらぎ|せせらぎ|n|gentle sound of a stream
+渓谷|けいこく|n|ravine, gorge
+峠|とうげ|n|mountain pass
+麓|ふもと|n|foot of a mountain
+崖|がけ|n|cliff
+岬|みさき|n|cape, headland
+渚|なぎさ|n|water's edge (literary)
+入り江|いりえ|n|inlet, cove
+沖|おき|n|offshore waters
+茂み|しげみ|n|thicket
+梢|こずえ|n|treetop
+情景|じょうけい|n|scene that moves you
+静寂|せいじゃく|n|stillness, hush
+闇|やみ|n|darkness
+幻|まぼろし|n|phantom, mirage
+面影|おもかげ|n|trace of how someone used to look
+# Judging quality|ひょうか|hyouka
+的確|てきかく|adj-na|spot-on, accurate
+明瞭|めいりょう|adj-na|clear, distinct
+簡潔|かんけつ|adj-na|concise
+端的|たんてき|adj-na|straight to the point
+克明|こくめい|adj-na|in vivid detail
+綿密|めんみつ|adj-na|very thorough (plan, survey)
+巧妙|こうみょう|adj-na|clever, ingenious
+巧み|たくみ|adj-na|deft
+稚拙|ちせつ|adj-na|childish, clumsy (work)
+杜撰|ずさん|adj-na|sloppy, slipshod
+粗末|そまつ|adj-na|poor quality, plain
+貧弱|ひんじゃく|adj-na|meagre, feeble
+些細|ささい|adj-na|trivial
+厄介|やっかい|adj-na|burdensome
+過酷|かこく|adj-na|gruelling, harsh
+悲惨|ひさん|adj-na|tragic, wretched
+切実|せつじつ|adj-na|urgent, deeply felt
+不可欠|ふかけつ|adj-na|indispensable
+無謀|むぼう|adj-na|reckless
+露骨|ろこつ|adj-na|blatant
+円満|えんまん|adj-na|harmonious, amicable
+希薄|きはく|adj-na|thin (air); lacking
+# Vivid adjectives|けいよう|keiyou
+甚だしい|はなはだしい|adj-i|extreme, gross
+目覚ましい|めざましい|adj-i|impressive (progress)
+華々しい|はなばなしい|adj-i|glamorous, spectacular
+目まぐるしい|めまぐるしい|adj-i|dizzyingly fast
+たくましい|たくましい|adj-i|robust, sturdy
+凛々しい|りりしい|adj-i|gallant, dignified
+すがすがしい|すがすがしい|adj-i|refreshing
+みずみずしい|みずみずしい|adj-i|fresh and juicy
+初々しい|ういういしい|adj-i|sweetly inexperienced
+しぶとい|しぶとい|adj-i|tenacious
+けたたましい|けたたましい|adj-i|piercing, shrill
+そっけない|そっけない|adj-i|curt, brusque
+ぎこちない|ぎこちない|adj-i|clumsy, stiff (movement)
+たどたどしい|たどたどしい|adj-i|halting, unsteady
+危うい|あやうい|adj-i|precarious
+儚い|はかない|adj-i|fleeting, ephemeral
+生々しい|なまなましい|adj-i|graphic, all too real
+物足りない|ものたりない|adj-i|not quite satisfying
+望ましい|のぞましい|adj-i|desirable
+疑わしい|うたがわしい|adj-i|doubtful
+手厚い|てあつい|adj-i|generous (care, welcome)
+根強い|ねづよい|adj-i|deep-rooted
+見苦しい|みぐるしい|adj-i|not a pretty sight
+情けない|なさけない|adj-i|pathetic, disgraceful
+# Literary adverbs: degree|ていど|teido
+甚だ|はなはだ|adv|very much, most (stiffly formal)
+すこぶる|すこぶる|adv|ever so, remarkably (old-fashioned)
+至って|いたって|adv|perfectly, really (calm, healthy)
+いささか|いささか|adv|somewhat, a touch (formal)
+幾分|いくぶん|adv|a bit (better, warmer)
+概ね|おおむね|adv|on the whole, by and large
+さぞ|さぞ|adv|it must be very …, I'm sure
+さも|さも|adv|as if it really were
+あたかも|あたかも|adv|just as if (literary)
+いかにも|いかにも|adv|typically, every bit
+まして|まして|adv|let alone
+なおさら|なおさら|adv|all the more
+とりわけ|とりわけ|adv|above all, in particular
+ひとえに|ひとえに|adv|all thanks to
+無論|むろん|adv|needless to say
+もはや|もはや|adv|no longer, by now
+まさしく|まさしく|adv|precisely, unmistakably
+てっきり|てっきり|adv|sure of something (but wrong)
+断じて|だんじて|adv|absolutely not, never
+到底|とうてい|adv|(cannot) possibly
+一向に|いっこうに|adv|(not) in the least
+一概に|いちがいに|adv|(not) across the board
+さほど|さほど|adv|(not) all that
+# Literary adverbs: manner|ようす|yousu
+おもむろに|おもむろに|adv|slowly, without hurrying
+つくづく|つくづく|adv|really, deeply (feel)
+ひしひしと|ひしひしと|adv|keenly (feel)
+黙々と|もくもくと|adv|without a word, silently
+淡々と|たんたんと|adv|calmly, matter-of-factly
+着々と|ちゃくちゃくと|adv|steadily, step by step
+延々と|えんえんと|adv|on and on
+転々と|てんてんと|adv|from place to place
+悠々と|ゆうゆうと|adv|with ease, leisurely
+堂々と|どうどうと|adv|boldly, with dignity
+毅然と|きぜんと|adv|firmly, standing your ground
+漠然と|ばくぜんと|adv|vaguely
+呆然と|ぼうぜんと|adv|in a daze
+整然と|せいぜんと|adv|in perfect order
+密かに|ひそかに|adv|secretly
+故意に|こいに|adv|deliberately (in law)
+強いて|しいて|adv|if I had to say
+努めて|つとめて|adv|making a point of
+くれぐれも|くれぐれも|adv|please do (take care, be careful)
+案の定|あんのじょう|adv|sure enough, just as feared
+交互に|こうごに|adv|alternately
+逐一|ちくいち|adv|every single detail, one by one
+# Literary adverbs: time|とき|toki
+にわかに|にわかに|adv|all of a sudden (literary)
+不意に|ふいに|adv|unexpectedly
+とっさに|とっさに|adv|in a split second, by reflex
+いち早く|いちはやく|adv|before anyone else, quick to
+速やかに|すみやかに|adv|promptly
+追って|おって|adv|later on (we'll let you know)
+目下|もっか|adv|right now, at the moment (formal)
+当面|とうめん|adv|for now, for the near future
+かねて|かねて|adv|for some time now
+かつて|かつて|adv|once, formerly
+随時|ずいじ|adv|any time, as needed
+相次いで|あいついで|adv|one following another
+立て続けに|たてつづけに|adv|time after time, without a break
+取り急ぎ|とりいそぎ|adv|just a quick note (letters)
+何卒|なにとぞ|adv|kindly, please (very formal)
+未だに|いまだに|adv|even now, still (surprisingly)
+終始|しゅうし|adv|from start to finish
+日夜|にちや|adv|day and night
+# Idioms: numbers|すうじ|suuji
+一石二鳥|いっせきにちょう|exp|killing two birds with one stone
+一期一会|いちごいちえ|exp|a once-in-a-lifetime meeting
+一喜一憂|いっきいちゆう|exp|happy one minute, worried the next
+一進一退|いっしんいったい|exp|one step forward, one step back
+一朝一夕|いっちょういっせき|exp|(not) overnight
+一目瞭然|いちもくりょうぜん|exp|clear at a glance
+一心不乱|いっしんふらん|exp|completely focused
+一長一短|いっちょういったん|exp|having pros and cons
+一触即発|いっしょくそくはつ|exp|ready to blow up at any moment
+一部始終|いちぶしじゅう|exp|the whole story
+一網打尽|いちもうだじん|exp|rounding up the whole gang
+一刀両断|いっとうりょうだん|exp|cutting straight through a problem
+二束三文|にそくさんもん|exp|dirt cheap
+三日坊主|みっかぼうず|exp|someone who gives up quickly
+四苦八苦|しくはっく|exp|having a really hard time
+四面楚歌|しめんそか|exp|surrounded by enemies
+七転八倒|しちてんばっとう|exp|writhing in agony
+七転び八起き|ななころびやおき|exp|getting up after every fall
+十人十色|じゅうにんといろ|exp|to each their own
+千差万別|せんさばんべつ|exp|all different, no two alike
+# Idioms: effort|どりょく|doryoku
+試行錯誤|しこうさくご|exp|trial and error
+切磋琢磨|せっさたくま|exp|friendly rivals pushing each other
+臥薪嘗胆|がしんしょうたん|exp|putting up with anything to reach a goal
+粉骨砕身|ふんこつさいしん|exp|working your fingers to the bone
+不眠不休|ふみんふきゅう|exp|without sleep or rest
+悪戦苦闘|あくせんくとう|exp|fighting an uphill battle
+孤軍奮闘|こぐんふんとう|exp|battling on alone
+初志貫徹|しょしかんてつ|exp|sticking to one's original aim
+有言実行|ゆうげんじっこう|exp|doing what you said you'd do
+自画自賛|じがじさん|exp|blowing your own trumpet
+自業自得|じごうじとく|exp|getting what you deserve
+自暴自棄|じぼうじき|exp|not caring what happens to you
+自給自足|じきゅうじそく|exp|self-sufficiency
+創意工夫|そういくふう|exp|coming up with clever ideas
+品行方正|ひんこうほうせい|exp|perfectly well-behaved
+質実剛健|しつじつごうけん|exp|sincere, strong and no-frills
+温故知新|おんこちしん|exp|learning from the past
+大器晩成|たいきばんせい|exp|late bloomer
+適材適所|てきざいてきしょ|exp|the right person in the right place
+臨機応変|りんきおうへん|exp|adapting as you go
+用意周到|よういしゅうとう|exp|thoroughly prepared
+無我夢中|むがむちゅう|exp|completely lost in something
+日進月歩|にっしんげっぽ|exp|advancing day by day
+# Idioms: people|にんげん|ningen
+優柔不断|ゆうじゅうふだん|exp|indecisive
+八方美人|はっぽうびじん|exp|trying to please everyone
+傍若無人|ぼうじゃくぶじん|exp|acting as if no one else is there
+厚顔無恥|こうがんむち|exp|having no shame
+付和雷同|ふわらいどう|exp|just going along with the crowd
+以心伝心|いしんでんしん|exp|understanding without words
+意気投合|いきとうごう|exp|hitting it off
+異口同音|いくどうおん|exp|all saying the same thing
+疑心暗鬼|ぎしんあんき|exp|seeing threats everywhere
+半信半疑|はんしんはんぎ|exp|half in doubt
+喜怒哀楽|きどあいらく|exp|the full range of emotions
+我田引水|がでんいんすい|exp|twisting things to suit yourself
+呉越同舟|ごえつどうしゅう|exp|enemies in the same boat
+満場一致|まんじょういっち|exp|everyone in favour, unanimity
+馬耳東風|ばじとうふう|exp|(advice) in one ear and out the other
+単刀直入|たんとうちょくにゅう|exp|getting straight to the point
+朝令暮改|ちょうれいぼかい|exp|orders that keep changing
+右往左往|うおうさおう|exp|running about in confusion
+首尾一貫|しゅびいっかん|exp|consistent all the way through
+# Idioms: situations|じょうきょう|joukyou
+支離滅裂|しりめつれつ|exp|incoherent
+本末転倒|ほんまつてんとう|exp|getting one's priorities backwards
+五里霧中|ごりむちゅう|exp|having no idea what to do next
+弱肉強食|じゃくにくきょうしょく|exp|survival of the fittest
+危機一髪|ききいっぱつ|exp|by a hair's breadth
+絶体絶命|ぜったいぜつめい|exp|cornered, with no way out
+前代未聞|ぜんだいみもん|exp|unheard of
+前途多難|ぜんとたなん|exp|many difficulties ahead
+前途洋々|ぜんとようよう|exp|having a bright future
+針小棒大|しんしょうぼうだい|exp|making a mountain out of a molehill
+意味深長|いみしんちょう|exp|with a hidden, deeper meaning
+起死回生|きしかいせい|exp|coming back from the brink
+起承転結|きしょうてんけつ|exp|four-part story structure
+言語道断|ごんごどうだん|exp|outrageous, unspeakable
+竜頭蛇尾|りゅうとうだび|exp|starting strong and fizzling out
+紆余曲折|うよきょくせつ|exp|twists and turns
+千載一遇|せんざいいちぐう|exp|the chance of a lifetime
+因果応報|いんがおうほう|exp|what goes around comes around
+諸行無常|しょぎょうむじょう|exp|all things are impermanent
+# The body in phrases|かんようく|kanyouku
+目に余る|めにあまる|exp|to be too much to put up with
+目を引く|めをひく|exp|to catch the eye
+耳を疑う|みみをうたがう|exp|to not believe one's ears
+口を挟む|くちをはさむ|exp|to butt in
+口が滑る|くちがすべる|exp|to let something slip
+腹を割る|はらをわる|exp|to speak frankly
+腹をくくる|はらをくくる|exp|to be ready for whatever comes
+胸を張る|むねをはる|exp|to hold one's head high
+頭を抱える|あたまをかかえる|exp|to be at one's wits' end
+首をかしげる|くびをかしげる|exp|to be puzzled, doubtful
+肩を持つ|かたをもつ|exp|to take someone's side
+手に負えない|てにおえない|exp|beyond one's control
+足元を見る|あしもとをみる|exp|to take advantage of someone's weak spot
+顔を立てる|かおをたてる|exp|to let someone save face
+舌を巻く|したをまく|exp|to be amazed (by someone's skill)
+骨が折れる|ほねがおれる|exp|to be hard work
+目を見張る|めをみはる|exp|to be wide-eyed with wonder
+耳に挟む|みみにはさむ|exp|to happen to hear
+鼻にかける|はなにかける|exp|to be puffed up about
+# Phrases adults use|いいまわし|iimawashi
+気が置けない|きがおけない|exp|easy to be around (friend)
+気が引ける|きがひける|exp|to feel awkward about doing
+気に障る|きにさわる|exp|to get on one's nerves
+水に流す|みずにながす|exp|to let bygones be bygones
+水を差す|みずをさす|exp|to put a damper on
+拍車をかける|はくしゃをかける|exp|to spur on
+白紙に戻す|はくしにもどす|exp|to go back to the drawing board
+棚に上げる|たなにあげる|exp|to ignore your own faults
+釘を刺す|くぎをさす|exp|to give a firm reminder
+的を射る|まとをいる|exp|to hit the nail on the head
+一線を画す|いっせんをかくす|exp|to be clearly distinct from
+後ろ髪を引かれる|うしろがみをひかれる|exp|to leave with a heavy heart
+板につく|いたにつく|exp|to become second nature
+折り紙付き|おりがみつき|exp|with guaranteed quality
+太鼓判を押す|たいこばんをおす|exp|to vouch for
+二の足を踏む|にのあしをふむ|exp|to have second thoughts
+根も葉もない|ねもはもない|exp|completely made up
+身も蓋もない|みもふたもない|exp|too blunt, killing the conversation
+火に油を注ぐ|ひにあぶらをそそぐ|exp|to add fuel to the fire
+途方に暮れる|とほうにくれる|exp|to have no idea what to do
+# Courtesy and ceremony|れいぎ|reigi
+恐縮|きょうしゅく|vs|I'm much obliged; sorry to trouble you
+配慮|はいりょ|vs|thinking of others' needs
+厚意|こうい|n|someone's kindness to you
+ご無沙汰|ごぶさた|vs|not having been in touch
+拝啓|はいけい|exp|Dear Sir or Madam
+敬具|けいぐ|exp|Yours faithfully
+弊社|へいしゃ|n|our company (humble)
+御社|おんしゃ|n|your company (in speech)
+貴社|きしゃ|n|your company (in writing)
+賜る|たまわる|v5|to be given (very humble)
+謹んで|つつしんで|adv|respectfully (formal letters)
+参列|さんれつ|vs|attending (a ceremony)
+主催|しゅさい|vs|hosting (an event)
+祝辞|しゅくじ|n|congratulatory address
+敬意|けいい|n|respect, homage
+謝罪|しゃざい|vs|formal apology
+激励|げきれい|vs|cheering someone on, pep talk
+表彰|ひょうしょう|vs|giving an award, honouring
+多忙|たぼう|adj-na|extremely busy
+辞退|じたい|vs|declining politely
+# Extent and measure|はんい|hani
+比率|ひりつ|n|ratio
+過半数|かはんすう|n|more than half, majority
+若干|じゃっかん|adv|a few, slightly (formal)
+匹敵|ひってき|vs|being as good as, a match for
+均衡|きんこう|vs|equilibrium
+均等|きんとう|adj-na|equal (shares)
+上回る|うわまわる|v5|to top, be more than
+下回る|したまわる|v5|to fall below
+満たす|みたす|v5|to satisfy, fill
+網羅|もうら|vs|covering everything
+包括的|ほうかつてき|adj-na|comprehensive
+局地的|きょくちてき|adj-na|localised
+皆無|かいむ|adj-na|nil, none at all
+唯一|ゆいいつ|n|the only one
+余剰|よじょう|n|surplus, excess
+端数|はすう|n|odd bit left over, fraction
+有数|ゆうすう|n|one of the best, leading
+概算|がいさん|vs|rough estimate
+累計|るいけい|vs|cumulative total
+頻度|ひんど|n|frequency
+密度|みつど|n|density
+# Learning and belief|がくもん|gakumon
+学説|がくせつ|n|academic theory
+考古学|こうこがく|n|archaeology
+哲学|てつがく|n|philosophy
+倫理|りんり|n|ethics
+道徳|どうとく|n|morals
+信仰|しんこう|vs|religious faith
+儀式|ぎしき|n|ceremony, rite
+偶像|ぐうぞう|n|idol
+無知|むち|n|ignorance
+博識|はくしき|adj-na|very knowledgeable
+習得|しゅうとく|vs|picking up (a skill), mastering
+育成|いくせい|vs|training up, developing (people)
+素質|そしつ|n|natural talent, makings
+凡人|ぼんじん|n|ordinary person, nobody special
+史実|しじつ|n|historical fact
+伝承|でんしょう|vs|handing down traditions
+継承|けいしょう|vs|succession, carrying on
+先駆者|せんくしゃ|n|pioneer
+後継者|こうけいしゃ|n|successor
+悟り|さとり|n|enlightenment (Buddhist)
+煩悩|ぼんのう|n|worldly desires
