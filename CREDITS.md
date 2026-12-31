@@ -19,6 +19,10 @@ These are under [Creative Commons Attribution-ShareAlike 4.0](https://creativeco
 
 To credit this work, write "Kakueki contributors, CC BY-SA 4.0", link to the project and the license, and say what you changed.
 
+## Made with AI
+
+AI wrote most of the code, lessons, stories and documentation, and drew most of the pictures. The work listed under "Work by other people" isn't ours.
+
 ## Name and logo
 
 These licenses don't cover trademark rights in the Kakueki (各駅) name, its logo, or Mike as the face of the app. If you publish your own version, please give it a different name and icon, and don't suggest that it's the official one.

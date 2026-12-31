@@ -10,7 +10,8 @@
   <a href="docs/INSTALL.md"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="docs/SERVER.md"><b>Server guide</b></a> &nbsp;·&nbsp;
   <a href="docs/SECURITY.md"><b>Accounts and security</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a>
+  <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sponsors/wittywilla"><b>♥ Support Kakueki</b></a>
 </p>
 
 A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. You run it on your own computer, and your progress stays there. It's free and open source, with no ads.
@@ -95,6 +96,14 @@ Lessons are plain text files, so you can fix a sentence without knowing how to c
 - [All the documentation](docs/README.md)
 
 Run the tests with `npm test`. New work goes to the `testing` branch.
+
+## 製造銘板 · Builder's plate
+
+**Kakueki is built with heavy use of AI.** AI wrote most of the code, lessons, stories and documentation, and drew most of the pictures. The Japanese voices are computer-generated. It can get things wrong, so please [open an issue](https://github.com/wittywilla/Kakueki/issues) if you find a mistake. [CREDITS.md](CREDITS.md) lists the work by other people that Kakueki uses.
+
+## ♥ Support Kakueki
+
+Kakueki is free, and you'll never need to pay for any of it. If you'd like to help fund it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional and only help pay for development. They don't unlock anything.
 
 ## License
 

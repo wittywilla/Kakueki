@@ -156,8 +156,11 @@ async function speakNow(text, opt) {
   if (vox.voices.length && text.length <= 400) { window.speechSynthesis?.cancel(); const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r; }
   return speakDevice(text, opt);
 }
+// Firefox on a Mac plays a loud noise in place of the Mac's Japanese voice (seen in Firefox 162). Silence is better.
+const NOISY = /Macintosh.*Firefox\//.test(navigator.userAgent); let warned = false;
 function speakDevice(text, { rate = 1, pitch = 1, voice, keep = false, me } = {}) {
   if (!window.speechSynthesis) return Promise.resolve(false);
+  if (NOISY) { if (!warned) { warned = true; toast('Firefox on a Mac turns the built-in Japanese voice into a loud noise, so it\'s kept quiet here. Try another browser, or add the natural voice to your server.'); } return Promise.resolve(false); }
   if (!keep) speechSynthesis.cancel();
   return new Promise(done => {
     const u = new SpeechSynthesisUtterance(text); u.lang = 'ja-JP'; u.rate = setting('rate') * rate; u.pitch = pitch;
