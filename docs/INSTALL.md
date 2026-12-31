@@ -10,6 +10,7 @@ Kakueki has two parts. The **server** runs on one computer and keeps your progre
 6. [Update](#6-update)
 7. [Settings](#7-settings)
 8. [If something goes wrong](#8-if-something-goes-wrong)
+9. [Add natural voices and speech recognition](#9-add-natural-voices-and-speech-recognition)
 
 ## 1. Start the server
 
@@ -54,7 +55,7 @@ sudo useradd --system --home-dir /var/lib/kakueki --shell /usr/sbin/nologin kaku
 ```
 
 ```bash
-sudo mkdir -p /opt/kakueki && sudo cp -R package.json server client content scripts /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
+sudo mkdir -p /opt/kakueki && sudo cp -R package.json LICENSE LICENSE-CONTENT CREDITS.md server client content scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
 ```
 
 ```bash
@@ -289,7 +290,7 @@ On a new computer, run `docker compose up -d --build` once first, so the volume 
 
 1. Make a backup.
 2. Stop the server.
-3. Replace the `server`, `client`, `content` and `scripts` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data` and `.env` alone.**
+3. Replace the `server`, `client`, `content`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
 4. Start the server. Installed apps pick up the new version the next time they open while connected.
 
 - **systemd:** in step 3, replace the copies in `/opt/kakueki`, then run the `chmod` part of the setup again.
@@ -334,3 +335,29 @@ How to set one:
 - **It doesn't work offline:** check that the address starts with `https://`, then open the app once while connected.
 - **"Too many tries" when signing in:** wait a minute. Behind Tailscale or Caddy, all devices share this limit.
 - **Docker says it can't write to `/data`:** this happens if you swap the volume for a folder of your own. That folder must belong to user ID 1000.
+
+## 9. Add natural voices and speech recognition
+
+Both are optional. Without them, Kakueki uses the Japanese voice built into each device, and you can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [README](../README.md#natural-voice-and-voice-practice-optional) explains.
+
+From the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
+
+1. Unpack both files. On Windows, the voices file may need [7-Zip](https://www.7-zip.org). On Linux, use `7z x` and `unzip`.
+2. Put the two folders you get in the `voice` folder inside the Kakueki folder. If there isn't one, make it. It should look like this, though the name of the voices folder depends on your system:
+
+   ```
+   Kakueki/
+     voice/
+       macos-arm64/
+       whisper/
+   ```
+
+3. Start Kakueki again. After a minute, its window says "Natural voice (VOICEVOX) is ready" and "Speech recognition (whisper.cpp) is ready".
+
+**On a Mac,** macOS blocks programs from the internet that Apple hasn't checked, and these haven't been. If you trust the files, allow just this folder: open Terminal in the Kakueki folder and run the command below, then start Kakueki again.
+
+```bash
+xattr -dr com.apple.quarantine voice
+```
+
+**On Windows,** speech recognition needs Microsoft's [Visual C++ Redistributable](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist). Many computers already have it.

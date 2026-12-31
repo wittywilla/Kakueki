@@ -20,7 +20,9 @@ Open http://localhost:4649 and create your account. The first account closes sig
 
 Without these, Kakueki uses the Japanese voice built into each device, and Echo lets you record and compare by ear.
 
-The easiest way is to put the files in a `voice/` folder beside `server/`. The server then starts and stops them for you:
+The easiest way is to use the voices and speech downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases). [The install guide](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition) shows how. The server then starts and stops them for you.
+
+You can also collect the files yourself, in a `voice/` folder beside `server/`:
 
 - `voice/voicevox/`: the [VOICEVOX engine](https://github.com/VOICEVOX/voicevox_engine/releases) for your system, unpacked.
 - `voice/whisper/`: `ggml-kotoba-whisper-v2.0-q5_0.bin` from [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml). You also need whisper.cpp's `whisper-server`, either in that folder or installed (`brew install whisper-cpp` on a Mac).
