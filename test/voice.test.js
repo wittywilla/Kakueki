@@ -5,7 +5,7 @@ test('voice services: speech is cached, accents are passed on, recordings are re
     if (p === '/synthesis') return r.end('WAV'); r.setHeader('content-type', 'application/json'); r.end(JSON.stringify(p === '/speakers' ? [{ name: 'A', styles: [{ name: 'ノーマル', id: 7 }] }] : p === '/accent_phrases' ? ['exact'] : p === '/inference' ? { text: ' こんにちは\n' } : { accent_phrases: ['guess'], speedScale: 1 })); });
   await new Promise(r => fake.listen(0, '127.0.0.1', r)); const dataDir = mkdtempSync(join(tmpdir(), 'kk-')); t.after(() => { fake.close(); fake.closeAllConnections(); rmSync(dataDir, { recursive: true }); });
   const u = `http://127.0.0.1:${fake.address().port}`, v = createVoice({ ttsUrl: u, sttUrl: u, dataDir }), ask = { text: '箸が', kana: "ハ'シガ", voice: 99, speed: 0.9 };
-  assert.equal((await v.speak(ask)).toString(), 'WAV'); const n = seen.length; await v.speak(ask); assert.equal(seen.length, n, 'second time comes from the cache');
+  assert.equal((await v.speak(ask)).body.toString(), 'WAV'); const n = seen.length; await v.speak(ask); assert.equal(seen.length, n, 'second time comes from the cache');
   const sent = JSON.parse(seen.find(s => s[0].startsWith('/synthesis?speaker=7'))[1]); assert.deepEqual(sent, { accent_phrases: ['exact'], speedScale: 0.9 });
   assert.equal(await v.listen(Buffer.from('x')), 'こんにちは'); assert.match(seen.at(-1)[1], /name="language"\r\n\r\nja/);
   await assert.rejects(createVoice({ ttsUrl: '', sttUrl: '', dataDir }).speak(ask), { status: 503 });
