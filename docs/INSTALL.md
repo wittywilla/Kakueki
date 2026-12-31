@@ -55,7 +55,7 @@ sudo useradd --system --home-dir /var/lib/kakueki --shell /usr/sbin/nologin kaku
 ```
 
 ```bash
-sudo mkdir -p /opt/kakueki && sudo cp -R package.json LICENSE LICENSE-CONTENT CREDITS.md server client content scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
+sudo mkdir -p /opt/kakueki && sudo cp -R package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md server client content scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
 ```
 
 ```bash
@@ -88,7 +88,7 @@ Settings go in a file named `.env` beside `compose.yaml`, one per line. Run `doc
 
 On the server computer, open <http://localhost:4649> and create your account. After that, nobody else can sign up unless you allow it.
 
-To add someone, start the server with `ALLOW_SIGNUP=1`, let them create their account, then start it again without that setting.
+To add someone, open **Settings > Manage this server > People**, turn on **Let people create accounts**, and turn it off again once they've joined. Only the owner sees that page.
 
 ## 3. Connect your other devices
 
@@ -236,7 +236,9 @@ On iPhone and iPad, the installed app keeps its data apart from Safari, so you s
 
 ## 5. Back up and restore
 
-Your accounts, progress and imported lists are all in one data folder:
+The owner can make, download and restore backups of accounts and progress under **Settings > Manage this server > Backups**. Kakueki also makes one a day and keeps the last seven. The steps below copy everything, including lesson changes.
+
+Your accounts, progress, lesson changes and imported lists are all in one data folder:
 
 | Server | Data |
 |---|---|
@@ -288,6 +290,10 @@ On a new computer, run `docker compose up -d --build` once first, so the volume 
 
 ## 6. Update
 
+If you use the start file, open **Settings > Manage this server > Updates**, choose **Check for updates**, then **Install and restart**. Kakueki makes a backup, tries the new version by itself first, and can go back afterwards. [Release channels](RELEASE-CHANNELS.md) explains the choices.
+
+With Docker or systemd, or to do it by hand:
+
 1. Make a backup.
 2. Stop the server.
 3. Replace the `server`, `client`, `content`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
@@ -315,7 +321,7 @@ Install Node updates as they come out if you run Kakueki without Docker.
 | `PORT` | `4649` | The port the server uses. |
 | `HOST` | `127.0.0.1` | `0.0.0.0` lets other devices connect directly. Not needed with Tailscale or Caddy. |
 | `DATA_DIR` | `data` in the Kakueki folder | Where progress is saved. |
-| `ALLOW_SIGNUP` | off | `1` lets anyone who can reach the server create an account. |
+| `ALLOW_SIGNUP` | off | `1` lets anyone who can reach the server create an account, whatever the server page says. |
 | `SECURE_COOKIE` | off | `1` when you use https. Sign in at the https address from then on, since plain http may no longer work. |
 
 How to set one:

@@ -1,13 +1,13 @@
 {
   "name": "kakueki",
-  "version": "0.1.0",
+  "version": "0.1.0-alpha",
   "private": true,
   "license": "MPL-2.0 AND CC-BY-SA-4.0",
   "description": "Self-hosted Japanese, one station at a time",
   "type": "module",
   "engines": { "node": ">=22.13" },
   "scripts": {
-    "start": "node server/index.js",
+    "start": "node start.mjs",
     "test": "node --test test/*.test.js",
     "import": "node scripts/import.js",
     "course": "node scripts/course.js"

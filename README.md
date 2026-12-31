@@ -58,6 +58,16 @@ You can edit lessons while people are using them. A mistake never takes the app 
 
 See `docs/CONTENT.md`. To add word or kanji lists you have downloaded: `npm run import -- vocab N4 n4.csv` or `npm run import -- kanji kanji.json`. Practice questions are original and are not official JLPT material.
 
+## Managing your server
+
+The first account made on a server is its owner. They get **Settings > Manage this server**, with lessons, updates, accounts, backups, issue reports and the log. Lesson changes made there are kept in the data folder, so updates never overwrite them.
+
+Kakueki contacts GitHub only when the owner checks for updates or installs one. **Report an issue** sends reports to the server's owner, never straight to GitHub.
+
+## Taking part
+
+New work goes to the `testing` branch. See [Release channels](docs/RELEASE-CHANNELS.md).
+
 ## License
 
 The code is under [MPL 2.0](LICENSE). The lessons, stories and artwork are under [CC BY-SA 4.0](LICENSE-CONTENT). [CREDITS.md](CREDITS.md) lists what falls under each, the rules for the name and logo, and other people's work that Kakueki uses.
