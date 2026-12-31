@@ -14,7 +14,7 @@ node -e "const [a, b] = process.versions.node.split('.').map(Number); process.ex
 if errorlevel 1 goto old
 
 echo Starting Kakueki. Keep this window open. Press Ctrl+C to stop.
-node server\index.js
+node start.mjs
 if errorlevel 1 pause
 exit /b
 

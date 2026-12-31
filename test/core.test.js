@@ -8,6 +8,8 @@ import { vocabFrom, kanjiFrom } from '../scripts/import.js';
 import { createApp } from '../server/index.js';
 const DAY = 86400000, content = loadContent('/nonexistent');
 
+import { createHash } from 'node:crypto';
+const K = s => createHash('sha256').update(s).digest('hex'), as = (name, pw) => ({ name, salt: K('s' + pw).slice(0, 32), key: K(pw), recovery: K('r' + pw) });
 test('romaji input', () => {
   for (const [a, b] of [['konnichiha', 'こんにちは'], ['gakkou', 'がっこう'], ['onna', 'おんな'], ['shinbun', 'しんぶん'], ["kin'en", 'きんえん'], ['matcha', 'まっちゃ'], ['ko-hi-', 'こーひー'], ['ryokou', 'りょこう'], ['hon', 'ほん'], ['honn', 'ほん'], ['konnyaku', 'こんにゃく'], ['zasshi', 'ざっし']]) assert.equal(toKana(a), b, a);
   assert.equal(toKana('kon', false), 'こn'); assert.equal(normKana('コーヒー'), 'こーひー');
@@ -44,9 +46,9 @@ test('server end to end', async t => {
   const base = `http://127.0.0.1:${server.address().port}`; let cookie = '';
   const call = async (m, p, b) => { const r = await fetch(base + p, { method: m, headers: { cookie, ...(b && { 'content-type': 'application/json' }) }, body: b && JSON.stringify(b) }); const c = r.headers.get('set-cookie'); if (c) cookie = c.split(';')[0]; return { status: r.status, body: await r.json().catch(() => null) }; };
   assert.equal((await call('GET', '/api/state')).status, 401);
-  assert.equal((await call('POST', '/api/signup', { name: 'test', password: 'short' })).status, 400);
-  assert.equal((await call('POST', '/api/signup', { name: 'test', password: 'long-enough-1' })).status, 200);
-  assert.equal((await call('POST', '/api/signup', { name: 'other', password: 'long-enough-1' })).status, 403);
+  assert.equal((await call('POST', '/api/signup', { name: 'test', password: 'typed-in-full' })).status, 400);
+  assert.equal((await call('POST', '/api/signup', as('test', 'long-enough-1'))).status, 200);
+  assert.equal((await call('POST', '/api/signup', as('other', 'long-enough-1'))).status, 403);
   const item = content.items.find(i => i.kind === 'vocab').id, ts = Date.now();
   const rev = { reviews: [{ id: 'a', item, skill: 'recognise', rating: 3, ts }, { id: 'a', item, skill: 'recognise', rating: 1, ts }, { id: 'b', item: 'nope', skill: 'recognise', rating: 3, ts }] };
   const r = await call('POST', '/api/reviews', rev); assert.equal(r.body.cards.length, 1); assert.equal(r.body.cards[0].reps, 1, 'a retried answer is not counted twice');
@@ -62,6 +64,6 @@ test('server end to end', async t => {
   const many = Array.from({ length: 20 }, (_, i) => ({ id: 'g' + i, item: content.items[i].id, skill: 'recognise', rating: 3, ts: Date.now() })); const g1 = (await call('POST', '/api/reviews', { reviews: many, day: at(0), zone: 0 })).body.wallet; assert.deepEqual(g1.goals, [at(0)]);
   assert.equal((await fetch(base + '/..%2fserver%2findex.js')).status, 404); assert.equal((await fetch(base + '/%2e%2e/package.json')).status, 404);
   await call('POST', '/api/logout', {}); assert.equal((await call('GET', '/api/state')).status, 401);
-  assert.equal((await call('POST', '/api/login', { name: 'test', password: 'wrong-password' })).status, 401);
-  assert.equal((await call('POST', '/api/login', { name: 'TEST', password: 'long-enough-1' })).status, 200);
+  assert.equal((await call('POST', '/api/login', as('test', 'wrong-password'))).status, 401);
+  assert.equal((await call('POST', '/api/login', as('TEST', 'long-enough-1'))).status, 200);
 });

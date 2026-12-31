@@ -44,5 +44,7 @@ export function createVoice({ ttsUrl, sttUrl, dataDir }) {
     const form = new FormData(); form.set('file', new Blob([wav], { type: 'audio/wav' }), 'speech.wav'); form.set('language', 'ja'); form.set('response_format', 'json'); form.set('temperature', '0');
     return String((await (await call(sttUrl + '/inference', { method: 'POST', body: form }, 60000)).json()).text || '').trim();
   }
-  return { list, speak, listen, canListen: !!sttUrl };
+  // Any answer at all means the recogniser is running.
+  const hears = async () => { if (!sttUrl) return false; try { await fetch(sttUrl, { signal: AbortSignal.timeout(1500) }); return true; } catch { return false; } };
+  return { list, speak, listen, hears, canListen: !!sttUrl, setUp: { speak: !!ttsUrl, listen: !!sttUrl } };
 }

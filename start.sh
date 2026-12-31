@@ -31,4 +31,4 @@ node -e 'const [a, b] = process.versions.node.split(".").map(Number); process.ex
   help_install "This computer has $(node --version)."
 
 echo "Starting Kakueki. Keep this window open. Press Control-C to stop."
-exec node "$here/server/index.js"
+exec node "$here/start.mjs"

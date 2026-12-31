@@ -13,6 +13,7 @@ services:
       # Only this computer can connect until you set KAKUEKI_BIND=0.0.0.0.
       - "${KAKUEKI_BIND:-127.0.0.1}:${KAKUEKI_PORT:-4649}:4649"
     environment:
+      KAKUEKI_RESTARTS: "1" # Docker starts it again after it stops to restart itself
       ALLOW_SIGNUP: "${ALLOW_SIGNUP:-0}"
       SECURE_COOKIE: "${SECURE_COOKIE:-0}"
     volumes:

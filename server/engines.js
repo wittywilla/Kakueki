@@ -1,14 +1,16 @@
 // Starts the optional voice engines when their files are in voice/, and stops them with the server.
-// voice/voicevox/…/run speaks. voice/whisper/*.bin plus whisper.cpp's whisper-server listens. Both answer only on this computer.
+// The VOICEVOX engine speaks: its folder goes in voice/ or voice/voicevox/. voice/whisper/*.bin plus whisper.cpp's whisper-server listens. Both answer only on this computer.
 import { spawn } from 'node:child_process';
 import { existsSync, readdirSync, accessSync, constants } from 'node:fs';
 import { join, delimiter } from 'node:path';
 
 const win = process.platform === 'win32', runs = f => { try { accessSync(f, win ? constants.F_OK : constants.X_OK); return true; } catch { return false; } };
+// The speech download holds a whisper-server for every system, each in its own folder.
+const here = { darwin: 'mac', win32: 'windows-x64' }[process.platform] || `${process.platform}-${process.arch}`;
 export function findEngines(dir, path = process.env.PATH || '') {
   const ls = d => (existsSync(d) ? readdirSync(d) : []), vv = join(dir, 'voicevox'), wh = join(dir, 'whisper'), exe = n => n + (win ? '.exe' : '');
-  const run = [vv, ...ls(vv).map(d => join(vv, d))].map(d => join(d, exe('run'))).find(runs), model = ls(wh).filter(f => f.endsWith('.bin')).map(f => join(wh, f))[0];
-  const listen = model && [wh, ...path.split(delimiter), '/opt/homebrew/bin', '/usr/local/bin'].filter(Boolean).map(d => join(d, exe('whisper-server'))).find(runs);
+  const run = [vv, ...ls(vv).map(d => join(vv, d)), ...ls(dir).map(d => join(dir, d))].map(d => join(d, exe('run'))).find(runs), model = ls(wh).filter(f => f.endsWith('.bin')).map(f => join(wh, f))[0];
+  const listen = model && [wh, join(wh, here), ...path.split(delimiter), '/opt/homebrew/bin', '/usr/local/bin'].filter(Boolean).map(d => join(d, exe('whisper-server'))).find(runs);
   return { tts: run && { cmd: run, args: ['--host', '127.0.0.1', '--port', '50021'], url: 'http://127.0.0.1:50021', check: '/version', name: 'Natural voice (VOICEVOX)' }, stt: listen && { cmd: listen, args: ['-m', model, '-l', 'ja', '--host', '127.0.0.1', '--port', '8090'], url: 'http://127.0.0.1:8090', check: '/', name: 'Speech recognition (whisper.cpp)' } };
 }
 const up = async e => { try { return (await fetch(e.url + e.check, { signal: AbortSignal.timeout(800) })).ok; } catch { return false; } };

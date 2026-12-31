@@ -1,0 +1,259 @@
+# App guide
+
+This guide starts with a tutorial, then covers each part of the app. If Kakueki isn't running yet, begin with the [install guide](INSTALL.md).
+
+**Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
+
+**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [Search](#search) · [Settings](#settings)
+
+**Help:** [Study offline](#study-offline) · [Accessibility](#accessibility) · [Keyboard shortcuts](#keyboard-shortcuts) · [Your account](#your-account) · [Report a problem](#report-a-problem) · [Common questions](#common-questions)
+
+---
+
+## Your first ten minutes
+
+### 1. Create your account
+
+Open your Kakueki address. If you're running it on this computer, that's <http://localhost:4649>. If someone else runs it, ask them for the address, and to let you create an account.
+
+Choose a name and a password of at least 10 characters. Three or four unrelated words work well.
+
+### 2. Save your recovery code
+
+<img src="images/recovery.webp" width="260" align="right" alt="The recovery code page, with buttons to copy the code or save it as a file">
+
+You'll see a code like the one in the picture. **It's the only way back in on your own if you forget your password**, and it's shown only once.
+
+Copy it into a password manager, save it as a file, or write it down. Then turn on **I've saved it** and choose **Continue**.
+
+<br clear="right">
+
+### 3. Take the tour
+
+<img src="images/tour-question.webp" width="260" align="right" alt="The tutorial asks which sound あ makes. The answer, a, is marked right">
+
+Mike the cat shows you around and gives you a first question to try. It takes about a minute. You can skip it, and open it again later from **Settings > Help**.
+
+At the end, choose where to start:
+
+- **I'm new to Japanese** takes you to the Kana line.
+- **I know some already** starts a short quiz of 8 to 25 questions that finds the right stop for you. If you're not sure of an answer, say so. Guessing makes it less accurate.
+
+<br clear="right">
+
+### 4. Do your first lesson
+
+<img src="images/lesson.webp" width="260" align="right" alt="A lesson introduces the word 今, now, with an example sentence">
+
+On the map, choose **Start lesson**. New words come with their sound, their meaning and an example.
+
+- **Continue** moves on. Questions follow a few cards later.
+- **I know this** is for things you've already learned.
+- If you get one wrong, Kakueki shows you why and asks again before the lesson ends. You don't lose anything.
+
+Leaving halfway with **×** is fine. Your answers are already saved.
+
+<br clear="right">
+
+### 5. Come back tomorrow
+
+<img src="images/home.webp" width="260" align="right" alt="The map, with a departure board that shows 71 reviews due">
+
+The **Departures** board on the map shows what's next. Try to go from top to bottom:
+
+1. **Reviews (復習)** first, while they're due.
+2. **Lesson (学習)** when you have the energy for something new.
+3. **Story (読書)** or **quest (寄道)** to see your words in the wild.
+
+Twenty answers reaches the daily goal. That's about five minutes.
+
+<br clear="right">
+
+> [!TIP]
+> On a phone or tablet, [install Kakueki as an app](INSTALL.md#4-install-the-app-on-each-device). It opens full screen, and works offline if your address starts with `https://`.
+
+---
+
+## Map
+
+Each **line** is a level, and each **stop** is a topic with a few short lessons.
+
+| Line | What's on it |
+|---|---|
+| **Kana** | Hiragana and katakana |
+| **N5 to N1** | Words, kanji and grammar for each JLPT level, easiest first |
+| **Ekimae** | Daily life: convenience stores, supermarkets, stations and buses |
+| **Tokyo** | How people really talk in Tokyo: casual speech, set phrases and tone |
+
+You can hop between lines whenever you like. Nothing is locked.
+
+<img src="images/station.webp" width="260" align="right" alt="A stop called いま なんじ, with four lessons and things to do">
+
+Choose a stop to see its lessons and everything in it. Below them are at least four **things to do here**: something to read, something to interact with, and something to play.
+
+If you already know a whole stop, choose **I know all of this already** at the bottom. Kakueki still checks a few of those words over the next weeks.
+
+<br clear="right">
+
+## Reviews
+
+Kakueki estimates how well you remember each word from your own answers. It brings a word back just before you'd be likely to forget it. Words you find easy soon wait for weeks or months. Hard ones come back sooner.
+
+Reviews can pile up after a break. Do as many as you feel like: the rest will wait, and there's no penalty.
+
+To have fewer or more, change **Settings > Reviews > How much do you want to remember?**
+
+## Reading
+
+<img src="images/story.webp" width="260" align="right" alt="A story about a hungry bear, with furigana above the kanji and underlined words">
+
+Open **Read** for four kinds of thing:
+
+- **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
+- **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
+- **Side quests**, where you get something done in Japanese, such as buying lunch or catching a train. Three are animated, with more than one ending.
+- **Stamps**, one for each reading quest you finish.
+
+**Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
+
+On easier stories, words light up as they're read aloud. That help fades as the stories get harder. You can change it in Settings.
+
+<br clear="right">
+
+## Games
+
+| Game | What you practise |
+|---|---|
+| 色 **Colour trains** | Catching the train in the colour you hear |
+| は **Switch the track** | Picking the right particle |
+| 連 **Couple the cars** | Putting a sentence in order |
+| あ **Kana rush** | Reading kana quickly |
+| 換 **Transfer** | Matching words to meanings |
+| 工 **Verb workshop** | Verb and adjective forms |
+| 発 **Departures** | Catching times, platforms and prices |
+| 高 **Pitch check** | The melody of Tokyo speech |
+| 声 **Echo** | Saying a sentence, then comparing |
+| 街 **Tokyo situations** | What a local would really say |
+
+Stops have games of their own too. **Take your time**, at the top of the page, turns off the clocks.
+
+**Echo** needs a microphone, and an address that starts with `https://` or `http://localhost`. If your server has speech recognition, it checks what you said. If not, you can listen to yourself beside the original.
+
+## Writing
+
+<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana え, showing where the first stroke goes">
+
+Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve.
+
+If drawing isn't comfortable, choose **Pick the next stroke** instead.
+
+<br clear="right">
+
+## Tests
+
+- **Hiragana, Katakana and Kanji** tests let you choose the level, the length and the difficulty. **Show how to say it** adds the reading to kanji questions. Harder questions never show it.
+- **JLPT practice** has original questions laid out like the real test, from N5 to N1. Your result is a guide, not an official score.
+
+Anything you miss goes into your reviews.
+
+## Progress
+
+<img src="images/progress.webp" width="260" align="right" alt="Progress: 19 percent of N5 learned, 17 percent remembered">
+
+- **Learned** is everything you've studied at least once.
+- **Retained** is how much of it you'd probably remember right now.
+- **Measured recall** is how often you really got it right after at least a day.
+
+Percentages are out of an estimate of the whole level, not only what's in Kakueki. The JLPT doesn't publish official word lists, so no app can give an exact figure. Daily life and Tokyo speech are counted separately, because the JLPT doesn't test them.
+
+<br clear="right">
+
+## IC card and streak
+
+<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it and 1,593 points">
+
+Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more. Spend them on card designs and hats for Mike.
+
+Your streak counts the days you've studied. **A break only pauses it.** It never goes back to zero, and points never expire.
+
+<br clear="right">
+
+## Search
+
+Choose **辞 Search** at the top to look up any word, kanji or grammar point in the course. You can type English, romaji, kana or kanji. Before you type, it lists what you studied most recently.
+
+## Settings
+
+| Section | What you can change |
+|---|---|
+| **Reading help** | When furigana appears, whether words light up as they're read, and whether to show romaji |
+| **Typing** | When you're asked to type answers, and which on-screen keyboard to use |
+| **Voice** | Sound on or off, which voice, and how fast |
+| **Reviews** | How much you want to remember. More means more reviews |
+| **Look** | Light, dark, or the same as your device |
+| **Help** | The tutorial, this guide, and reporting an issue |
+| **Account** | Password, recovery code, a copy of your data, and signing out |
+
+**Typing in Japanese:** from N3 up, some questions ask you to type. If your device has a Japanese keyboard, use it. If not, Kakueki has its own, in four layouts: flick, QWERTY, Godan and a kana chart. With a physical keyboard, romaji works as it is.
+
+---
+
+## Study offline
+
+If your address starts with `https://`, or you're on the server computer, open the app once while connected. After that, lessons, reviews and stories work offline. Your answers are saved on the device and sent the next time you're connected.
+
+You need a connection to sign in and to use the server's natural voices.
+
+## Accessibility
+
+- You can use a keyboard throughout, and controls have labels for screen readers.
+- Pages rearrange themselves when you zoom in, so nothing runs off the side.
+- If your device is set to reduce motion, Kakueki keeps still.
+- **Take your time** in Games turns the clocks off.
+- Listening questions show their words when sound is off.
+- Writing can be done by choosing strokes instead of drawing.
+
+It hasn't been tested with every screen reader yet. If something gets in your way, please [report it](#report-a-problem).
+
+## Keyboard shortcuts
+
+| Key | What it does |
+|---|---|
+| `1` to `4` | Choose an answer |
+| `Enter` | Check or continue |
+| `Enter` or `Space` | Next line in a story |
+| `Esc` | Leave a lesson or game |
+
+## Your account
+
+- **Change your password:** Settings > Account > **Change password**. Your other devices are signed out.
+- **Forgot your password:** on the sign-in page, choose **I forgot my password**. Enter your recovery code and a new password. You'll get a new recovery code, because each one works once.
+- **Lost your recovery code too:** ask the server's owner for a reset code. It works for 24 hours. The owner never sees your password.
+- **New recovery code:** Settings > Account > **New recovery code**. The old one stops working.
+- **Your data:** **Export my data** saves your progress as a file.
+
+Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.
+
+## Report a problem
+
+<img src="images/report.webp" width="260" align="right" alt="Report an issue, with the technical details open to read before sending">
+
+Open **Settings > Help > Report an issue**. You can report a problem, a mistake in a lesson, or an idea.
+
+Your report goes to **the owner of your server**. You can include technical details, which help a lot: your browser, your screen size, the last screens you opened and any errors. Choose **See exactly what's included** to read all of it first, or turn it off. It never includes your answers or your password.
+
+The owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
+
+<br clear="right">
+
+## Common questions
+
+**There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. If it says there's no Japanese voice, add one in your device's speech or accessibility settings.
+
+**I have hundreds of reviews.** Do twenty and stop. The next day will be easier. If it keeps happening, take fewer new lessons for a week or choose **85%: fewer reviews**.
+
+**A word was too easy or too hard.** Just answer honestly. Kakueki adjusts from your answers.
+
+**Can I use it on two devices?** Yes. Sign in with the same account, and your progress follows you.
+
+**Does it replace a teacher?** No. It's good at helping you remember, read and listen. You'll still want to talk to people.

@@ -1,61 +1,103 @@
-# Kakueki 各駅
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.webp">
+    <img src="docs/images/banner-light.webp" width="820" alt="Kakueki (各駅): learn Japanese, one station at a time. Mike the cat, in a stationmaster's cap, waves beside a station sign that runs from kana to N1.">
+  </picture>
+</p>
 
-Self-hosted Japanese, one station at a time. The server needs Node 22.13 or later and nothing else.
+<p align="center">
+  <a href="docs/GUIDE.md"><b>App guide</b></a> &nbsp;·&nbsp;
+  <a href="docs/INSTALL.md"><b>Install</b></a> &nbsp;·&nbsp;
+  <a href="docs/SERVER.md"><b>Server guide</b></a> &nbsp;·&nbsp;
+  <a href="docs/SECURITY.md"><b>Accounts and security</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a>
+</p>
 
-    node server/index.js
+A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. You run it on your own computer, and your progress stays there. It's free and open source, with no ads.
 
-Open http://localhost:4649 and create your account. The first account closes sign-up. Installing on other systems and devices: `docs/INSTALL.md`.
+> [!NOTE]
+> This is an early test version. The lessons haven't been checked by a native speaker yet, so please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
 
-| Setting | Default | Purpose |
-|---|---|---|
-| `PORT` | 4649 | Port |
-| `HOST` | 127.0.0.1 | Use `0.0.0.0` to reach it from other devices |
-| `DATA_DIR` | `./data` | Database and saved speech. Back this folder up |
-| `ALLOW_SIGNUP` | off | `1` lets more people create accounts |
-| `SECURE_COOKIE` | off | `1` when served over https |
-| `TTS_URL` | none | VOICEVOX engine, such as `http://127.0.0.1:50021` |
-| `STT_URL` | none | whisper.cpp server, such as `http://127.0.0.1:8090` |
+<table>
+  <tr>
+    <td><img src="docs/images/home.webp" width="195" alt="The map: Mike says hello above today's stop and a departure board of reviews, lessons and stories"></td>
+    <td><img src="docs/images/manga.webp" width="195" alt="A four-panel manga about looking for Mike"></td>
+    <td><img src="docs/images/quest.webp" width="195" alt="An animated quest: Mike outside a convenience store"></td>
+    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first stroke of the hiragana え shown"></td>
+  </tr>
+  <tr>
+    <td align="center">Your map</td>
+    <td align="center">Manga</td>
+    <td align="center">Side quests</td>
+    <td align="center">Writing</td>
+  </tr>
+</table>
 
-## Natural voice and voice practice (optional)
+## <img src="docs/images/stop-1.svg" width="34" align="top" alt=""> 路線図 · What's on the line
 
-Without these, Kakueki uses the Japanese voice built into each device, and Echo lets you record and compare by ear.
+| Stop off for | What you'll find |
+|---|---|
+| **Lessons** | 3,995 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
+| **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
+| **Reading** | 34 stories, 40 manga and 21 side quests. Tap any word to look it up. |
+| **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
+| **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
+| **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
+| **No guilt** | Take a week off and your streak waits for you. Nothing is lost. |
+| **For everyone** | Light and dark, keyboard control, screen reader labels, untimed games, and a built-in Japanese keyboard. |
 
-The easiest way is to put the files in a `voice/` folder beside `server/`. The server then starts and stops them for you:
+## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> 出発進行 · Start in three steps
 
-- `voice/voicevox/`: the [VOICEVOX engine](https://github.com/VOICEVOX/voicevox_engine/releases) for your system, unpacked.
-- `voice/whisper/`: `ggml-kotoba-whisper-v2.0-q5_0.bin` from [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml). You also need whisper.cpp's `whisper-server`, either in that folder or installed (`brew install whisper-cpp` on a Mac).
+1. Install [Node.js](https://nodejs.org/en/download) 22.13 or later. Pick the version marked LTS.
+2. Download Kakueki from the [releases page](https://github.com/wittywilla/Kakueki/releases) and unzip it.
+3. Open `start.command` on a Mac, `start.bat` on Windows, or run `./start.sh` on Linux. Then visit <http://localhost:4649> and create your account.
 
-Set `VOICE_ENGINES=0` to leave them off. You can also run them yourself and point `TTS_URL` and `STT_URL` at them:
+There's nothing else to install. If you prefer Docker:
 
-- **Speaking: VOICEVOX.** Run the desktop app, or its engine with Docker: `docker run --rm -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-latest`. Its pitch accents can be set exactly, which Pitch check uses. VOICEVOX asks for a visible credit, which Settings shows. Its [engine and voice terms](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt) allow it to be included with an app, and each voice has its own rules for the audio it makes. Kakueki doesn't offer the seven voices that ask for permission first for company use, commercial use or games.
-- **Listening: Kotoba-Whisper v2.0** (Apache 2.0) on **whisper.cpp** (MIT): `whisper-server -m ggml-kotoba-whisper-v2.0-q5_0.bin -l ja --port 8090`. Recordings go only to your own server and are not stored.
+```bash
+docker compose up -d --build
+```
 
-## How progress is measured
+[The install guide](docs/INSTALL.md) covers phones and tablets, secure access away from home, and running it all the time.
 
-*Learned* means studied at least once. *Retained* is the number of items you would probably recall right now, predicted by the FSRS memory model from your own answers. Percentages are taken against the estimated size of the whole level (the JLPT publishes no official lists), not just what is included here. Tokyo speech and daily life are counted separately, because the JLPT doesn't test them.
+## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> 駅長室 · Run it your way
 
-## Writing practice
+<img src="docs/images/server-overview.webp" width="820" alt="The server page, with tabs for lessons, updates, people, backups, reports and the log">
 
-Writing practice checks your stroke order with data from [KanjiVG](https://kanjivg.tagaini.net) (CC BY-SA 3.0), which is included in `third_party/kanjivg/`. The app credits it on the practice screen. If you add kanji of your own, import the data again to cover them:
+Whoever makes the first account owns the server, and gets a page for looking after it:
 
-1. Download the "main" zip from [KanjiVG's releases](https://github.com/KanjiVG/kanjivg/releases) and unzip it.
-2. Run `npm run import -- strokes path/to/the/kanji/folder`.
-3. Restart the server.
+- **Edit lessons** while people study. Mistakes are caught before they go live, and renaming a word keeps everyone's progress.
+- **Install updates** from the channel you choose, and go back if you don't like one.
+- **Look after people and backups**, with a backup every day.
+- **Read issue reports**, then post them to GitHub if you want to.
 
-## Typing in Japanese
+[The server guide](docs/SERVER.md) explains every screen and setting.
 
-From N3 up, some questions ask you to type: a word, missing grammar, a whole sentence, or what you hear. Kanji and kana both count. In Settings you can have typing at every level, or never.
+## <img src="docs/images/stop-4.svg" width="34" align="top" alt=""> 改札 · Private by design
 
-Your own keyboard always comes first. If your device doesn't have a Japanese one, the app opens its own, which can turn kana into kanji. Pick a layout under any typing question or in Settings: flick (12 keys), QWERTY, Godan or a kana chart. If you have a physical keyboard, romaji works as it is.
+- Your password never leaves your device: the server only gets a key made from it. If you forget it, a recovery code or a one-time code from the owner lets you choose a new one.
+- Kakueki has no tracking. It contacts GitHub only when the owner checks for an update or installs one.
+- Reports go to your server's owner, and you see everything in them first.
 
-## Changing the course
+[Accounts and security](docs/SECURITY.md) explains how this works, and what it can't protect against.
 
-You can edit lessons while people are using them. A mistake never takes the app down, and renaming something doesn't lose anyone's progress. [docs/COURSE-UPDATES.md](docs/COURSE-UPDATES.md) explains how.
+## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · Natural voices (optional)
 
-## Adding content
+Kakueki can read aloud with the voice built into your device. For more natural speech, and to have your own speaking checked, add the two voice downloads from the [releases page](https://github.com/wittywilla/Kakueki/releases). They run on your server, so recordings never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
 
-See `docs/CONTENT.md`. To add word or kanji lists you have downloaded: `npm run import -- vocab N4 n4.csv` or `npm run import -- kanji kanji.json`. Practice questions are original and are not official JLPT material.
+## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> 乗務員募集 · Join the crew
+
+Lessons are plain text files, so you can fix a sentence without knowing how to code.
+
+- [Write lessons and stories](docs/CONTENT.md)
+- [Change the course without losing anyone's progress](docs/COURSE-UPDATES.md)
+- [How changes travel from testing to a release](docs/RELEASE-CHANNELS.md)
+- [All the documentation](docs/README.md)
+
+Run the tests with `npm test`. New work goes to the `testing` branch.
 
 ## License
 
-The code is under [MPL 2.0](LICENSE). The lessons, stories and artwork are under [CC BY-SA 4.0](LICENSE-CONTENT). [CREDITS.md](CREDITS.md) lists what falls under each, the rules for the name and logo, and other people's work that Kakueki uses.
+The code is under [MPL 2.0](LICENSE). The lessons, stories and artwork are under [CC BY-SA 4.0](LICENSE-CONTENT). [CREDITS.md](CREDITS.md) lists what falls under each, the rules for the name and logo, and the other people's work that Kakueki uses.
+
+Kakueki isn't connected to the organisations that run the JLPT. Its practice questions are its own.

@@ -3,8 +3,7 @@ import { readFile } from 'node:fs/promises';
 import { existsSync, readFileSync, realpathSync, writeFileSync, renameSync, watch } from 'node:fs';
 import { join, dirname, extname, normalize, sep } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { randomBytes, scrypt, timingSafeEqual, createHash } from 'node:crypto';
-import { promisify } from 'node:util';
+import { randomBytes, createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import { openDb } from './db.js';
 import { loadContent, pack, CONTENT, LEVELS } from './content.js';
@@ -13,24 +12,30 @@ import { review } from './fsrs.js';
 import { progress } from './progress.js';
 import { findEngines, startEngines } from './engines.js';
 import { createVoice } from './voice.js';
+import { createAdmin } from './admin.js';
+import { createAccounts } from './accounts.js';
+import { createLessons } from './lessons.js';
+import { finishRestore } from './backups.js';
+import { keepLog } from './log.js';
 import { grade, strip } from './exam.js';
 import { MANGA } from '../client/manga-data.js';
 import { QUESTS } from '../client/quests.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), CLIENT = join(ROOT, 'client');
-const hash = promisify(scrypt), DAY = 86400000;
+const VERSION = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).version, DAY = 86400000;
 const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.webmanifest': 'application/manifest+json' };
 const CSP = "default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
-export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false } = {}) {
+export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github } = {}) {
+  if (dataDir !== ':memory:' && finishRestore(dataDir)) console.log('The backup is restored.');
   const voice = createVoice({ ttsUrl: ttsUrl.replace(/\/$/, ''), sttUrl: sttUrl.replace(/\/$/, ''), dataDir });
-  const db = openDb(dataDir), saved = join(dataDir, 'last-good-course.json'); let content, gz, moves = new Map(), courseError = null;
+  const db = openDb(dataDir), saved = join(dataDir, 'last-good-course.json'); const lessons = dataDir === ':memory:' ? null : createLessons(dataDir, contentDir); let content, gz, moves = new Map(), courseError = null;
   // A course edit goes live only if it is sound. Otherwise the last good course stays up, so a typo can never stop anyone studying.
   function refresh() {
     try {
-      const m = readMoves(contentDir), c = loadContent(dataDir, contentDir), bad = problems(c, m); if (bad.length) throw new Error(bad.slice(0, 3).join('. ') + (bad.length > 3 ? `. And ${bad.length - 3} more.` : '.'));
+      const dir = lessons ? lessons.dir() : contentDir, m = readMoves(dir), c = loadContent(dataDir, dir), bad = problems(c, m); if (bad.length) throw new Error(bad.slice(0, 3).join('. ') + (bad.length > 3 ? `. And ${bad.length - 3} more.` : '.'));
       courseError = null; if (content?.etag === c.etag) return; const n = applyMoves(db, m, dataDir); if (n) console.log(`Carried progress over for ${n} renamed course ${n === 1 ? 'entry' : 'entries'}.`);
       content = c; moves = m; gz = gzipSync(c.json); if (dataDir !== ':memory:') { const { json, etag, byId, exams, ...pub } = c; writeFileSync(saved + '.new', JSON.stringify({ pub, exams })); renameSync(saved + '.new', saved); }
     } catch (e) {
@@ -44,10 +49,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const q = {}; const sql = s => (q[s] ??= db.prepare(s));
   const tx = fn => { db.exec('BEGIN IMMEDIATE'); try { const r = fn(); db.exec('COMMIT'); return r; } catch (e) { db.exec('ROLLBACK'); throw e; } };
   const digest = t => createHash('sha256').update(t).digest('hex');
-  const attempts = new Map();
-
-  const passHash = async (pw, salt = randomBytes(16)) => salt.toString('hex') + ':' + (await hash(pw, salt, 32)).toString('hex');
-  const passOk = async (pw, stored) => timingSafeEqual(Buffer.from((await passHash(pw, Buffer.from(stored.split(':')[0], 'hex'))).split(':')[1], 'hex'), Buffer.from(stored.split(':')[1], 'hex'));
+  const accounts = createAccounts({ sql, tx, Fail });
   // Browsers share cookies between ports, so the port keeps two copies on one computer from signing each other out.
   const cookie = (res, v, age) => `kakueki_${res.req.socket.localPort}=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${secureCookie ? '; Secure' : ''}`;
   const signIn = (user, res) => {
@@ -80,7 +82,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     // Real recall: first answers given at least a day after the previous one.
     const seen = sql("SELECT count(*) n, sum(rating>1) ok FROM reviews WHERE user=? AND ts>? AND gap>=1").get(user.id, since);
     return {
-      now, user: { name: user.name }, settings: JSON.parse(user.settings), cards, progress: progress(content, cards, now),
+      now, user: { name: user.name, owner: !!admin?.isOwner(user) }, settings: JSON.parse(user.settings), cards, progress: progress(content, cards, now),
       wallet: wallet(user.id),
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
@@ -92,28 +94,26 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     };
   }
 
+  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, envSignup: allowSignup, github, course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const canJoin = () => admin?.signup() ?? allowSignup;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const routes = {
-    'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: allowSignup }),
+    'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...(user && { version: VERSION }) }),
     'POST /api/signup': async ({ body, res }) => {
-      if (userCount() && !allowSignup) throw new Fail(403, 'This server isn\'t taking new accounts. To allow them, start it with ALLOW_SIGNUP=1.');
-      const name = String(body.name || '').trim(), pw = String(body.password || '');
-      if (!name || name.length > 40) throw new Fail(400, 'Pick a name that\'s 40 characters or shorter.');
-      if (pw.length < 8 || pw.length > 200) throw new Fail(400, 'Your password needs at least 8 characters.');
-      const pass = await passHash(pw);
-      if (userCount() && !allowSignup) throw new Fail(403, 'This server already has an account.');
+      if (userCount() && !canJoin()) throw new Fail(403, 'This server isn\'t taking new accounts. Its owner can allow them on the server page.');
+      const name = String(body.name || '').trim(); if (!name || name.length > 40) throw new Fail(400, 'Pick a name that\'s 40 characters or shorter.');
       if (sql('SELECT 1 FROM users WHERE name=?').get(name)) throw new Fail(409, 'Someone\'s already using that name.');
-      const { lastInsertRowid } = sql('INSERT INTO users(name,pass,created) VALUES(?,?,?)').run(name, pass, Date.now());
+      const a = await accounts.create(name, body);
+      if (userCount() && !canJoin()) throw new Fail(403, 'This server already has an account.');
+      if (sql('SELECT 1 FROM users WHERE name=?').get(name)) throw new Fail(409, 'Someone\'s already using that name.');
+      const { lastInsertRowid } = sql('INSERT INTO users(name,pass,salt,recovery,created) VALUES(?,?,?,?,?)').run(name, a.pass, a.salt, a.recovery, Date.now());
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify({ course: content.course.version }), Number(lastInsertRowid)); signIn(Number(lastInsertRowid), res); return { ok: true };
     },
-    'POST /api/login': async ({ body, res, req }) => {
-      const key = req.socket.remoteAddress, a = attempts.get(key), now = Date.now();
-      if (a && a.n >= 8 && now - a.t < 60000) throw new Fail(429, 'Too many tries. Wait a minute, then try again.');
-      const u = sql('SELECT * FROM users WHERE name=?').get(String(body.name || '').trim());
-      const ok = u && await passOk(String(body.password || '').slice(0, 200), u.pass);
-      if (!ok) { attempts.set(key, { n: a && now - a.t < 60000 ? a.n + 1 : 1, t: now }); throw new Fail(401, "That name and password don't match."); }
-      attempts.delete(key); signIn(u.id, res); return { ok: true };
-    },
+    'POST /api/salt': ({ body }) => accounts.salt(body),
+    'POST /api/login': async ({ body, req, res }) => { const u = await accounts.login(body, req); signIn(u.id, res); return { ok: true }; },
+    'POST /api/recover': async ({ body, req, res }) => { const u = await accounts.recover(body, req); signIn(u.id, res); return { ok: true }; },
+    'POST /api/password': async ({ user, body, req, token }) => { await accounts.change(user, body, req, token); return { ok: true }; },
+    'POST /api/recovery-code': async ({ user, body, req }) => { await accounts.newRecovery(user, body, req); return { ok: true }; },
     'POST /api/logout': ({ req, res }) => { const t = tokenOf(req); if (t) sql('DELETE FROM sessions WHERE token=?').run(digest(t)); res.setHeader('Set-Cookie', cookie(res, '', 0)); return { ok: true }; },
     'GET /api/state': ({ user }) => state(user),
     'POST /api/reviews': ({ user, body }) => {
@@ -175,7 +175,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); return { wallet: wallet(user.id), settings: set };
     }),
     'POST /api/settings': ({ user, body }) => {
-      const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean' };
+      const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean' };
       for (const [k, v] of Object.entries(body)) if (ok[k] === typeof v && String(v).length < 200) cur[k] = v;
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur;
     },
@@ -185,6 +185,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       sql('INSERT INTO journeys VALUES(?,?,?,?,1,?) ON CONFLICT DO UPDATE SET total=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.total ELSE journeys.total END, best=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.best ELSE journeys.best END, times=times+1, last=excluded.last').run(user.id, body.id, best, total, Date.now());
       return { ok: true };
     },
+    'POST /api/report': ({ user, body }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),
     'GET /api/exam': ({ url }) => {
       const qs = content.exams[url.searchParams.get('level')]; if (!qs) throw new Fail(404, 'No questions for that level yet.');
@@ -203,7 +204,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id) };
     },
   };
-  const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/login', 'POST /api/logout']);
+  const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/salt', 'POST /api/recover', 'POST /api/login', 'POST /api/logout']);
 
   async function readBody(req) {
     if (!/^application\/json/.test(req.headers['content-type'] || '')) throw new Fail(415, 'Send JSON.');
@@ -237,9 +238,9 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
           const heard = await voice.listen(Buffer.concat(parts)).catch(e => { throw new Fail(e.status || 502, 'Speech recognition isn\'t responding.'); });
           return res.writeHead(200, { 'Content-Type': 'application/json' }).end(JSON.stringify({ heard }));
         }
-        const fn = routes[key]; if (!fn) throw new Fail(404, 'Not found.');
+        const token = tokenOf(req), fn = routes[key] || admin?.handler(key, user, token && digest(token)); if (!fn) throw new Fail(404, 'Not found.');
         const body = req.method === 'POST' ? await readBody(req) : {};
-        const out = JSON.stringify(await fn({ req, res, url, user, body }));
+        const result = await fn({ req, res, url, user, body, token: token && digest(token) }); if (res.headersSent) return; const out = JSON.stringify(result);
         return res.writeHead(200, { 'Content-Type': 'application/json' }).end(out);
       }
       if (req.method !== 'GET' && req.method !== 'HEAD') throw new Fail(405, 'Not allowed.');
@@ -258,16 +259,16 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const status = e.status || (e instanceof URIError ? 400 : 500);
       if (status === 500) console.error(e);
       if (!res.headersSent) res.writeHead(status, { 'Content-Type': 'application/json' });
-      res.end(JSON.stringify({ error: status === 500 ? 'Something went wrong on the server. Its log will have the details.' : e.message }));
+      res.end(JSON.stringify({ error: status === 500 ? 'Something went wrong on the server. Its log will have the details.' : e.message, ...e.more }));
     }
   });
-  return { server, db, get content() { return content; }, refresh };
+  return { server, db, admin, get content() { return content; }, refresh };
 }
 
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
-  const port = +(process.env.PORT || 4649), host = process.env.HOST || '127.0.0.1';
+  keepLog(); const port = +(process.env.PORT || 4649), host = process.env.HOST || '127.0.0.1';
   const { tts, stt } = process.env.VOICE_ENGINES === '0' ? {} : findEngines(join(ROOT, 'voice')), mine = { tts: process.env.TTS_URL === undefined && tts, stt: process.env.STT_URL === undefined && stt };
   const app = createApp({ dataDir: process.env.DATA_DIR || undefined, allowSignup: process.env.ALLOW_SIGNUP === '1', secureCookie: process.env.SECURE_COOKIE === '1', ttsUrl: process.env.TTS_URL ?? (mine.tts?.url || ''), sttUrl: process.env.STT_URL ?? (mine.stt?.url || ''), contentDir: process.env.CONTENT_DIR || undefined, watchContent: true });
-  const { server, content } = app; startEngines(mine);
+  const { server, content } = app; startEngines(mine); app.admin?.start();
   server.listen(port, host, () => console.log(`Kakueki is running at http://${host === '0.0.0.0' ? 'localhost' : host}:${port}  (${content.items.length} items, ${content.stations.length} stations, ${content.journeys.length} stories and quests)`));
 }
