@@ -2,6 +2,7 @@ import { readManga } from './manga.js';
 import { playQuest } from './scenes.js';
 import { writePage } from './write.js';
 import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flush, setting, saveSettings, speak, jaVoices, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted } from './core.js';
+import { ride } from './train.js';
 import { startReview, startLesson, stationState, nextStop, teach } from './learn.js';
 import { gamesPage } from './games.js';
 import { testsPage, scriptSetup, examSetup } from './exam.js';
@@ -48,7 +49,7 @@ function home() {
   };
   const picker = h('nav.lines', { 'aria-label': 'Lines' }, Object.keys(LINES).map(id => h('button', { 'data-line': id, 'aria-pressed': String(id === line), onclick: e => { line = id; picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawMap(); const n = nextStop(id); if (n) { const s = mkSign(n); signEl.replaceWith(s); signEl = s; } saveSettings({ line: id }); } }, id === 'KANA' ? 'Kana' : LINES[id].name.replace(' Line', ''))));
   const mkSign = s => sign(s, h('button.btn.main.wide', { onclick: () => startLesson(s.id) }, stationState(s).n ? 'Continue lesson' : 'Start lesson')); let signEl = next ? mkSign(next) : h('div');
-  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('section.hello', cat, h('div', bubble, tap)), courseNotice(), goalRing(), board, !kanaDone && !S.cards.size && h('a.btn.wide', { href: '#/placement' }, 'I already know some Japanese'), signEl), h('div.right', picker, map));
+  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('div.greeting', h('section.hello', cat, h('div', bubble, tap)), ride(S.content.stations.filter(s => stationState(s).done).length)), courseNotice(), goalRing(), board, !kanaDone && !S.cards.size && h('a.btn.wide', { href: '#/placement' }, 'I already know some Japanese'), signEl), h('div.right', picker, map));
 }
 function station(id) {
   const st = S.content.stations.find(s => s.id === id); if (!st) return void (location.hash = '#/');

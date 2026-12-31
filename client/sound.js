@@ -26,6 +26,7 @@ export const FX = {
   tap: (c, o, t) => { tone(c, o, t, 1175, .09, { type: 'triangle', peak: .2 }); tone(c, o, t + .11, 1568, .16, { type: 'triangle', peak: .2 }); },
   good: (c, o, t) => [523, 659, 784].forEach((f, i) => bell(c, o, t + i * .09, f, .5)),
   oops: (c, o, t) => { tone(c, o, t, 311, .2, { peak: .22, type: 'triangle' }); tone(c, o, t + .17, 247, .3, { peak: .22, type: 'triangle' }); },
+  leave: (c, o, t) => { hiss(c, o, t, .5, { freq: 3400, slide: 1600, peak: .05, attack: .1 }); hiss(c, o, t + .4, 2.4, { freq: 90, slide: 280, peak: .4, attack: .8 }); },
   arrive: (c, o, t) => { hiss(c, o, t, 2.4, { freq: 260, slide: 90, peak: .4, attack: .5 }); hiss(c, o, t + 1.7, .7, { freq: 3800, slide: 1800, peak: .06, attack: .2 }); },
   doors: (c, o, t) => { hiss(c, o, t, .55, { freq: 2600, slide: 900, peak: .16 }); tone(c, o, t + .5, 110, .12, { peak: .35 }); },
   melody: (c, o, t) => [784, 988, 1175, 988, 880, 1047, 1319, 1175].forEach((f, i) => bell(c, o, t + i * .19, f, .55)),

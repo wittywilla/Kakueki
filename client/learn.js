@@ -1,5 +1,6 @@
 // Builds questions for any item and runs lessons, reviews and tests with one player.
 import { h, add, fill, go, S, $app, shuffle, pick, card, known, record, dueCards, muted, speak, hush, sayBtn, speaker, jp, wordFace, setting, now, say, face, LINES } from './core.js';
+import { arrival, doors } from './train.js';
 import { normKana, toKana, toRomaji, toHira } from './kana.js';
 import { mike } from './mascot.js';
 import { parseTokens, plain, hasKanji } from './text.js';
@@ -190,7 +191,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
 
 export function summary({ title, jpTitle, line, list, more = [], back = '#/', mood }) {
   const missed = list.filter(r => r.misses), right = list.length - missed.length, scheduled = missed.some(r => S.items.has(r.item.id)); // made-up game sentences are not in the review schedule
-  fill($app(), h('main.page.finish', mike(mood || (missed.length > list.length / 2 ? 'happy' : list.length && !missed.length ? 'love' : 'cheer'), 150), h('p.arrive', { lang: 'ja' }, jpTitle || '到着'), h('h1', title), h('p.lead', !list.length ? '' : right * 2 >= list.length ? `You got ${right} of ${list.length} right first time` : `${list.length} practised.` + (scheduled ? ` You'll see ${missed.length} of them again soon.` : '')),
+  fill($app(), h('main.page.finish', mike(mood || (missed.length > list.length / 2 ? 'happy' : list.length && !missed.length ? 'love' : 'cheer'), 150), h('p.arrive', { lang: 'ja' }, jpTitle || '到着'), h('h1', title), h('p.lead', !list.length ? '' : right * 2 >= list.length ? `You got ${right} of ${list.length} right first time` : `${list.length} practised.` + (scheduled ? ` You'll see ${missed.length} of them again soon.` : '')), arrival(),
     missed.length ? h('section.panel', h('h2', scheduled ? 'Coming back soon' : 'Worth another look'), h('ul.words', missed.map(r => h('li', h('span', { lang: 'ja' }, face(r.item)), h('span.muted', r.item.en || r.item.romaji))))) : null,
     h('div.stack', more, h('a.btn.wide', { href: back }, 'Back')))); scrollTo(0, 0);
 }
@@ -209,11 +210,11 @@ export function startLesson(stationId, index) {
   const steps = [], groups = []; for (let i = 0; i < items.length; i += 3) groups.push(items.slice(i, i + 3));
   for (const g of groups) { steps.push(...g.map(i => ({ teach: i }))); steps.push(...shuffle(g).map(i => i.kind === 'grammar' ? { ...M.cloze(i), item: i, skill: 'recognise' } : question(i, 'recognise', { easy: true }))); }
   steps.push(...shuffle(items).map(i => i.kind === 'vocab' || i.kind === 'phrase' ? question(i, 'produce') : i.kind === 'grammar' ? { ...(typing(i) ? M.typeGap : M.build)(i), item: i, skill: 'recognise' } : question(i, 'recognise', { easy: true })));
-  play({ title: st.name, steps, back: '#/station/' + st.id, source: 'lesson', onDone: list => {
+  doors(() => play({ title: st.name, steps, back: '#/station/' + st.id, source: 'lesson', onDone: list => {
     const left = nextLessons(st).some(x => x.left), on = nextStop(st.line);
     const more = left ? h('button.btn.main.wide', { onclick: () => startLesson(st.id) }, 'Next lesson') : on ? h('a.btn.main.wide', { href: '#/station/' + on.id }, h('span', 'Next stop: ', h('span', { lang: 'ja' }, on.jp))) : null;
     summary({ title: left ? 'Lesson complete' : `You've finished ${st.name}`, jpTitle: left ? 'つぎは' : '到着', mood: left ? null : 'proud', list: list.filter(r => r.skill === 'recognise'), more: [more], back: '#/station/' + st.id });
-  } });
+  } }));
 }
 export function startReview(limit = 25) {
   const due = dueCards(); if (!due.length) return void (go('#/'));
