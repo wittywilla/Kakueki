@@ -6,7 +6,7 @@ The server keeps everyone's progress and sends the app to their devices. This gu
 
 ## What you get
 
-| | |
+| Feature | What it means |
 |---|---|
 | **One small program** | It needs Node.js 22.13 or later, or Docker. There's no separate database and nothing else to install. |
 | **Any computer** | macOS, Windows, Linux or Docker, on Intel, AMD or 64-bit ARM. |

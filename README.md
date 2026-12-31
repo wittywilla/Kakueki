@@ -35,7 +35,7 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 
 ## <img src="docs/images/stop-1.svg" width="34" align="top" alt=""> 路線図 · What's on the line
 
-| | |
+| Stop off for | What you'll find |
 |---|---|
 | **Lessons** | 3,995 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
 | **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
