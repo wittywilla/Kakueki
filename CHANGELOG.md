@@ -11,6 +11,8 @@ The first version for people to try.
 - A tutorial for new learners, and full guides to the app and the server.
 - **Report an issue** in Settings. People see everything that's sent. The owner can edit a report and post it to GitHub.
 - Mike's cat train: it waits on the home screen, picks up a friend for each stop you finish, and pulls in after every lesson. Tap it to send it off.
+- Tapping in for the day now takes you to your card, so you can hold it to the reader yourself.
+- Kana, and short words like 木 and 目, are recorded again so they sound clear instead of breathy. Words that start with は or へ, such as はち and へいき, are no longer read as "wa" or "e".
 - Lessons on LGBTQ+ life in today's Japanese: new stops at N4 (Being yourself) and N2 (Equal rights), with conversations, newspaper articles and a radio interview. Meet Akari, a train driver who's trans, very funny, and never more than ten centimetres out. What we follow, and who we learned it from, is in [docs/INCLUSION.md](docs/INCLUSION.md).
 - Real train sounds in the animated quests, recorded on Tokyo's Chūō line. The **Effects** switch turns them off.
 - **Connect** on the server page: let your home network in, then scan a code with your phone. Devices at home can also use the name `kakueki.local`.

@@ -27,7 +27,7 @@ The first account made on a server is its **owner**. Only they see **Settings > 
 
 Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
 
-**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too. Anyone studying is disconnected for a few seconds, and their answers are kept.
+**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file or Docker. Anyone studying is disconnected for a few seconds, and their answers are kept.
 
 **Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
 

@@ -1,6 +1,6 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
-import { parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
+import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
 import { voiceKey } from '../server/recordings.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
@@ -12,7 +12,7 @@ export async function voiceLines(c) {
   const marked = (src, who) => { if (!ja(src)) return; src = src.replace(/[{}]/g, ''); const toks = parseTokens(src); put(plain(src), { src, who, read: toks.filter(t => !t.punct).map(t => t.segs.map(s => s.r ?? s.t).join('')).join('') }); for (const t of toks) if (!t.punct && ja(t.lemma)) { const i = byWord.get(t.lemma); put(t.lemma, { read: i?.kana || (t.lemma === t.surface ? t.segs.map(s => s.r ?? s.t).join('') : undefined) }); } };
   const voiceOf = (c, who) => c.spoken.people[who].voice, tapped = t => { if (!t.punct && ja(t.lemma)) put(t.lemma, { read: byWord.get(t.lemma)?.kana || (t.lemma === t.surface ? t.kana : undefined) }); };
   for (const i of c.items) {
-  if (i.kind === 'kana') put(i.char, { read: i.char }); else if (i.kind === 'kanji') { put(i.kun[0] || i.on[0], {}); }
+  if (i.kind === 'kana') { put(i.char, { read: i.char }); put(letter(i.char)); } else if (i.kind === 'kanji') { put(i.kun[0] || i.on[0], {}); }
   else if (i.kind === 'grammar') for (const e of i.examples) marked(e.jp); else { put(i.word || i.phrase, { read: i.kana }); for (const e of i.examples || []) marked(e.jp); }
   }
   for (const j of c.journeys) for (const s of Object.values(j.scenes)) for (const l of s.steps) { if (l.jp) marked(l.jp); for (const o of l.choices || []) marked(o.jp); }

@@ -1,6 +1,6 @@
 # Kakueki documentation
 
-<img src="images/desktop.webp" width="820" alt="Kakueki on a computer, with the departure board on the left and the N5 line on the right">
+<img src="images/desktop.webp" width="820" alt="Kakueki on a computer, with today's trip on the left and the N5 line on the right">
 
 | Stop | Guide | It's for |
 |:---:|---|---|

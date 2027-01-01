@@ -47,7 +47,7 @@ At the end, choose where to start:
 
 <img src="images/lesson.webp" width="260" align="right" alt="A lesson introduces the word 今, now, with an example sentence">
 
-On the map, choose **Start lesson**. New words come with their sound, their meaning and an example.
+On the map, choose **Start lesson**. First you see what you'll be able to do by the end. Choose **Let's go**. New words come with their sound, their meaning and an example.
 
 - **Continue** moves on. Questions follow a few cards later.
 - **I know this** is for things you've already learned.
@@ -61,15 +61,15 @@ Leaving halfway with **×** is fine. Your answers are already saved.
 
 ### 5. Come back tomorrow
 
-<img src="images/home.webp" width="260" align="right" alt="The map, with a departure board that shows 71 reviews due">
+<img src="images/home.webp" width="260" align="right" alt="The map: Mike and the cat train on the platform, with today's trip planned below">
 
-The **Departures** board on the map shows what's next. Try to go from top to bottom:
+Once you've done a lesson, **Today** on the map plans a short trip for you: some reviews, your next lesson, something to say or read, and a story or manga to finish.
 
-1. **Reviews (復習)** first, while they're due.
-2. **Lesson (学習)** when you have the energy for something new.
-3. **Story (読書)** or **quest (寄道)** to see your words in the wild.
+1. Choose **5, 10 or 20 minutes**.
+2. Choose **Start today's trip**. It takes you from one part to the next.
+3. **Practise tricky ones** goes over the words you keep missing.
 
-Twenty answers reaches the daily goal. That's about five minutes.
+You can leave at any point, and do things in any order you like. Twenty answers reaches the daily goal. That's about five minutes.
 
 <br clear="right">
 
@@ -89,7 +89,9 @@ Each **line** is a level, and each **stop** is a topic with a few short lessons.
 | **Ekimae** | Daily life: convenience stores, supermarkets, stations and buses |
 | **Tokyo** | How people really talk in Tokyo: casual speech, set phrases and tone |
 
-You can hop between lines whenever you like. Nothing is locked.
+You can hop between lines whenever you like. Nothing is locked. The stops you've finished fold away, so the map opens where you are.
+
+Further down, the **departure board (発車案内)** suggests a story, a side quest or a quick game for a change.
 
 <img src="images/station.webp" width="260" align="right" alt="A stop called いま なんじ, with four lessons and things to do">
 
@@ -150,7 +152,7 @@ Kakueki can also check **each sound** and show you which one to fix, such as a �
 
 ## Writing
 
-<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana え, showing where the first stroke goes">
+<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana う, showing where the first stroke goes">
 
 Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve. Each stroke has to be in the right place as well as the right shape. If one keeps going wrong, Kakueki shows it again with its direction, then gives you a few extra goes at that character.
 
@@ -167,7 +169,9 @@ Anything you miss goes into your reviews.
 
 ## Progress
 
-<img src="images/progress.webp" width="260" align="right" alt="Progress: 19 percent of N5 learned, 17 percent remembered">
+<img src="images/progress.webp" width="260" align="right" alt="Progress: 380 things learned, split into kana, words, kanji and grammar points, with the N5 line under way">
+
+The top shows everything you've learned so far, and where you are on each line. Below that:
 
 - **Learned** is everything you've studied at least once.
 - **Retained** is how much of it you'd probably remember right now.
@@ -179,9 +183,9 @@ Percentages are out of an estimate of the whole level, not only what's in Kakuek
 
 ## IC card and streak
 
-<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it and 1,593 points">
+<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it, waiting to be dragged to the reader">
 
-Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more. Spend them on card designs and hats for Mike.
+Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more: choose **Tap in for today** on the map, then drag your card to the reader. If dragging is tricky, tap the card or use the button below it. Spend them on card designs and hats for Mike.
 
 Your streak counts the days you've studied. **A break only pauses it.** It never goes back to zero, and points never expire.
 
