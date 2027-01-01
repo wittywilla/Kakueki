@@ -2,7 +2,10 @@
 
 ## Next
 
-- **Say this** tells you what to do when the microphone is blocked, including inside another app's browser, and wakes up more reliably in Safari.
+- **Say this** tells you what to do when the microphone is blocked, including inside another app's browser, and wakes up more reliably in Safari. Very quiet microphones now work, and it keeps a second copy of the sound in case the browser's recorder fails.
+- **Reading speed:** a button at the top of every lesson, manga, story, conversation and article. Everything is read more slowly to begin with.
+- **Manga** panels fit the height of the screen, and the last panel sits beside its question on a computer.
+- **Extra voices on a Mac:** get them from the server page, and macOS has nothing to stop. Kakueki no longer tries to start files that macOS is holding back.
 
 ## 0.1.0-alpha
 
