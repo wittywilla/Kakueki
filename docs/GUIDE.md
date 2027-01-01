@@ -111,9 +111,11 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 
 <img src="images/story.webp" width="260" align="right" alt="A story about a hungry bear, with furigana above the kanji and underlined words">
 
-Open **Read** for four kinds of thing:
+Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
+- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too.
+- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen at normal speed or slower, answer two or three questions, then read the script if you like.
 - **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.

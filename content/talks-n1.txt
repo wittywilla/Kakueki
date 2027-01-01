@@ -1,0 +1,130 @@
+// Conversations at stops, N1. The format is explained in docs/CONTENT.md.
+@ n1-debate | N1/Making a case | だいひょうの いけん | Making a case | defend a proposal under pressure | office-room
+部長> この 企画[きかく] は 、 正直[しょうじき] に 言[い]って 採算[さいさん] が 取[と]れる=取る と は 思[おも]えない 。|To be honest, I can't see this project paying for itself.
+ミケ> ご懸念[けねん] は ごもっとも です が 、 長期的[ちょうきてき] に 見[み]れば 十分[じゅうぶん] 採算[さいさん] は 取[と]れる=取る と 考[かんが]えて おります 。|Your concern is quite understandable, but I believe it will more than pay for itself in the long term.
+! ごもっとも|ごもっともです accepts the worry before you answer it.
+! 長期的[ちょうきてき]|長期的に見れば shifts the time frame.
+部長> 根拠[こんきょ] は ある の か 。|Do you have anything to back that up?
+ミケ> 昨年[さくねん] の 実証[じっしょう] 実験[じっけん] で は 、 利用者[りようしゃ] が 三割[さんわり] 増[ふ]えました 。 資料[しりょう] を ご覧[らん] ください 。|In last year's trial, the number of users went up by thirty per cent. Please take a look at the figures.
+! ご覧[らん] ください|ご覧ください invites someone senior to look.
+! 実験[じっけん]|Point to a fact: a trial, a survey, a number.
+部長> なるほど 。 しかし 、 人手[ひとで] が 足[た]りない だろう 。|I see. But surely you don't have enough people.
+ミケ> その 点[てん] は 、 他[ほか] の 部署[ぶしょ] の 協力[きょうりょく] なくして は 成[な]り立[た]ちません 。 ぜひ お力添[ちからぞ]え を お願[ねが]いいたします 。|On that point, it can't work without help from other departments. I'd be very grateful for your support.
+! お力添[ちからぞ]え|お力添え is a very polite word for help.
+! なくして|〜なくしては…ない: without it, nothing works.
+? What evidence does Mike offer? | More users in a trial | A letter from a client | A cheaper supplier
+= To a coworker | 心配[しんぱい] な の は 分[わ]かります けど 、 長[なが]い 目[め] で 見[み]れば 元[もと] は 取[と]れます=取る よ 。 | I know it's worrying, but it'll pay off in the long run.
+@ n1-apology | N1/Taking responsibility | しんしゃに うかがう | Apologising in person | apologise formally for a serious mistake | office-room
+ミケ> この 度[たび] は 、 弊社[へいしゃ] の 不手際[ふてぎわ] で 多大[ただい] な ご迷惑[めいわく] を おかけ し 、 誠[まこと] に 申[もう]し訳[わけ] ございません でした 。|We are truly sorry for the great trouble our mistake has caused you.
+! 申[もう]し訳[わけ] ございません でした|The full formal apology.
+! ご迷惑[めいわく]|ご迷惑をおかけし names the trouble you caused.
+高橋> 正直[しょうじき] 、 今回[こんかい] は 困[こま]りました よ 。 なぜ このような こと が 起[お]きた の です か 。|Frankly, this put us in a difficult position. How did it happen?
+ミケ> 確認[かくにん] を 怠[おこた]った こと に 尽[つ]きます 。 弁解[べんかい] の 余地[よち] も ございません 。|It comes down to our failure to check. There is no excuse.
+! 弁解[べんかい] の 余地[よち]|弁解の余地もない leaves no room for excuses.
+! 怠[おこた]った|怠る is to neglect something you should have done.
+高橋> それで 、 今後[こんご] は どう される おつもり です か 。|And what do you intend to do from now on?
+ミケ> 二度[にど] と このような こと が ない よう 、 二重[にじゅう] に 確認[かくにん] する 体制[たいせい] に 改[あらた]めました 。|So that this never happens again, we've changed our system so that everything is checked twice.
+! 二度[にど] と|二度と…ない: never again.
+! 改[あらた]め|改める is to put something right for good.
+高橋> 分[わ]かりました 。 そこ まで おっしゃる なら 、 今回[こんかい] は 水[みず] に 流[なが]しましょう 。|Very well. If you go that far, let's put it behind us this time.
+? What does Takahashi finally decide? | To let it go this time | To end the contract | To ask for money back
+~ 水に流す, "to let it flow away with the water", is to forgive and forget.
+= To a friend | 本当[ほんとう] に ごめん 。 完全[かんぜん] に 私[わたし] が 悪[わる]かった 。 | I'm really sorry. It was completely my fault.
+@ n1-artist | N1/Arts and mastery | しょくにんに きく | Interviewing a craftsman | interview an expert with respect | shrine-room
+& 先生 | Master lantern maker
+ミケ> この 道[みち] 一筋[ひとすじ] 五十年[ごじゅうねん] と 伺[うかが]いました 。 始[はじ]められた きっかけ を お聞[き]かせ 願[ねが]えます か 。|I hear you've devoted fifty years to this craft. May I ask how you came to start?
+! お聞[き]かせ|お聞かせ願えますか, or お聞かせください, is how interviewers ask.
+! きっかけ|きっかけ is what set it off.
+先生> 父[ちち] の 背中[せなか] を 見[み]て 育[そだ]った から ね 。 気[き] が つけば 、 この 仕事[しごと] を して いた 。|I grew up watching my father at work. Before I knew it, I was doing the job myself.
+ミケ> 長年[ながねん] 続[つづ]けて こられた 中[なか] で 、 やめよう と 思[おも]われた こと は あります か 。|In all those years, did you ever think of giving up?
+! 思[おも]われた|思われた is a respectful form of 思った here, not a passive.
+! こと は あります か|〜たことはありますか asks about experience.
+先生> 何度[なんど] も ある よ 。 名人[めいじん] と いえども 、 迷[まよ]う 時[とき] は 迷[まよ]う 。|Many times. Even a master has doubts when doubts come.
+ミケ> それでも 続[つづ]けて こられた の は 、 なぜ でしょう か 。|And yet you've carried on. Why is that?
+! なぜ でしょう|なぜでしょうか is gentler than なぜですか.
+! それでも|それでも is "even so".
+先生> 祭[まつ]り の 夜[よる] に 、 明[あ]かり を 見上[みあ]げる 子供[こども] の 顔[かお] だ ね 。 あれ が ある から 、 やめられない 。|It's the faces of the children looking up at the lights on festival night. That's why I can't stop.
+? What keeps the master going? | Children's faces at the festival | Winning prizes | A promise to a father
+= To a friend | なんで 始[はじ]めた の ？ | What made you start?
+@ n1-eulogy | N1/Courtesy and ceremony | おくやみの ことば | Words of condolence | offer condolences | home-room
+ミケ> この 度[たび] は 、 ご愁傷様[しゅうしょうさま] で ございます 。|Please accept my deepest condolences.
+! ご愁傷様[しゅうしょうさま]|The set phrase at a funeral. It's said quietly.
+! お悔[く]やみ|お悔やみ申し上げます is just as correct.
+隣の人> お忙[いそが]しい 中[なか] 、 お越[こ]し くださり 、 ありがとうございます 。|Thank you for coming when you must be so busy.
+ミケ> ご主人[しゅじん] に は 、 生前[せいぜん] 大変[たいへん] お世話[せわ] に なりました 。|Your husband was very kind to me during his life.
+! お世話[せわ] に なりました|Say what they did for you, simply.
+! 生前[せいぜん]|生前 is "while someone was alive".
+隣の人> 主人[しゅじん] は 、 ミケさん と 将棋[しょうぎ] を 指[さ]す の を 、 いつも 楽[たの]しみ に して おりました 。|My husband always looked forward to playing shōgi with you.
+ミケ> 私[わたし] も です 。 もう お会[あ]い できない と 思[おも]う と 、 残念[ざんねん] で なりません 。|So did I. I can't tell you how sorry I am that I won't see him again.
+! 残念[ざんねん] で なりません|〜でなりません shows a feeling you can't hold back.
+! 残念[ざんねん] です|残念です is plain and sincere.
+隣の人> 落[お]ち着[つ]いたら 、 また お茶[ちゃ] でも 飲[の]み に いらして ください ね 。|When things have settled, do come round for some tea again.
+? What did Mike and the neighbour's husband do together? | Play shōgi | Go fishing | Grow vegetables
+~ At a funeral, people avoid words that repeat, such as 重ね重ね and 度々, because they suggest it might happen again.
+= To a close friend | 大変[たいへん] だった ね 。 何[なに] か できる こと が あったら 、 いつでも 言[い]って 。 | I'm so sorry. If there's anything I can do, just say.
+@ n1-law | N1/Rules and rights | けいやくしょの かくにん | Checking a contract | question the terms of a contract | hall-room
+& 受付 | Estate agent
+受付> ご契約[けいやく] に 際[さい]して 、 こちら の 書類[しょるい] に ご署名[しょめい] を お願[ねが]いいたします 。|Please sign this document for the contract.
+ミケ> 署名[しょめい] の 前[まえ] に 、 一点[いってん] 確認[かくにん] させて いただけます か 。|Before I sign, may I check one thing?
+! 確認[かくにん] させて|〜させていただけますか asks leave to do something yourself.
+! 一点[いってん]|一点 is a businesslike "one thing".
+受付> はい 、 どういった 点[てん] でしょう か 。|Certainly. What would you like to check?
+ミケ> 第[だい] 五条[ごじょう] の 「 理由[りゆう] の いかん に かかわらず 返金[へんきん] しない 」 と いう 部分[ぶぶん] が 気[き] に なります 。|I'm concerned about Article 5, where it says "no refunds, regardless of the reason".
+! 気[き] に なります|気になります raises a concern without accusing anyone.
+! という 部分[ぶぶん]|Quote it, then point: …という部分.
+受付> そちら は 、 一般的[いっぱんてき] な 条項[じょうこう] で ございます が … 。|That's a standard clause…
+ミケ> 御社[おんしゃ] の 都合[つごう] で 中止[ちゅうし] に なった 場合[ばあい] まで 返金[へんきん] されない の は 、 納得[なっとく] いたしかねます 。|I can't accept that there'd be no refund even if your company were the one to cancel.
+! かねます|〜かねます refuses politely: "I'm unable to".
+! 納得[なっとく]|納得できません is firm and clear.
+受付> ごもっとも です 。 その 場合[ばあい] は 全額[ぜんがく] 返金[へんきん] する 旨[むね] を 、 書[か]き加[くわ]えさせて いただきます 。|That's quite fair. We'll add that you'd get a full refund in that case.
+? What will be added to the contract? | A full refund if the company cancels | A discount for early payment | A new deadline
+= To a friend | それ 、 ちょっと おかしく ない ？ | Isn't that a bit off?
+@ n1-climate | N1/Planet and science | せんもんかへの しつもん | A question for the expert | ask a probing question after a talk | hall-room
+& 先生 | Visiting researcher
+司会> では 、 会場[かいじょう] の 皆様[みなさま] から の ご質問[しつもん] を お受[う]けします 。|We'll now take questions from the audience.
+ミケ> 貴重[きちょう] な お話[はなし] を ありがとうございました 。 二点[にてん] お伺[うかが]い したい と 思[おも]います 。|Thank you for a valuable talk. I'd like to ask you two things.
+! 貴重[きちょう] な お話[はなし]|Thank the speaker first. This is the usual phrase.
+! お伺[うかが]い|お伺いする is a humble "ask".
+先生> はい 、 どうぞ 。|Please, go ahead.
+ミケ> この まま 気温[きおん] が 上[あ]がり続[つづ]けた 場合[ばあい] 、 桜[さくら] の 開花[かいか] に は どのような 影響[えいきょう] が 考[かんが]えられます か 。|If temperatures keep rising like this, what effect might it have on when the cherry trees bloom?
+! 影響[えいきょう]|影響が考えられますか asks for likely effects.
+! 場合[ばあい]|〜場合 sets the condition clearly.
+先生> 早[はや]まる だけ なら まだしも 、 地域[ちいき] に よって は 咲[さ]かなく なる こと すら あり得[え]ます 。|Blooming early would be bad enough, but in some areas they could even stop blooming altogether.
+ミケ> それ を 踏[ふ]まえて 、 私[わたし]たち 一人[ひとり]一人[ひとり] に できる こと は 何[なん] でしょう か 。|With that in mind, what can each of us do?
+! 踏[ふ]まえ|〜を踏まえて is "taking that into account".
+! できる こと|できることは何でしょうか turns the talk towards action.
+先生> まず は 、 身近[みぢか] な 変化[へんか] に 気[き] づく こと です 。 記録[きろく] は 、 誰[だれ] に でも できます から 。|To begin with, notice the changes around you. Anyone can keep a record.
+? What's the expert's advice? | Notice and record changes nearby | Plant new trees | Move further north
+= To a friend | で 、 結局[けっきょく] 私[わたし]たち は 何[なに] すれば いい の ？ | So what are we actually supposed to do?
+@ n1-advice | N1/Phrases adults use | てんしょくの そうだん | Thinking of changing jobs | give advice without pushing | diner-room
+佐藤> 実[じつ] は 、 転職[てんしょく] しよう か と 思[おも]って いまして 。|The truth is, I'm thinking of changing jobs.
+ミケ> そう でした か 。 差[さ]し支[つか]えなければ 、 理由[りゆう] を 聞[き]いて も いい です か 。|I see. If you don't mind, may I ask why?
+! 差[さ]し支[つか]えなければ|差し支えなければ gives the other person a way out.
+! もし よければ|もしよければ is a lighter way to do the same thing.
+佐藤> 今[いま] の 仕事[しごと] に 不満[ふまん] は ない ん です 。 ただ 、 この まま で いい の か な と 。|I've nothing against my job. I just wonder whether this is really it.
+ミケ> なまじ 不満[ふまん] が ない だけ に 、 かえって 迷[まよ]います よ ね 。|Having nothing to complain about only makes it harder to decide, doesn't it?
+! かえって|かえって: the opposite of what you'd expect.
+! 迷[まよ]います|迷いますよね shows that you understand.
+佐藤> そう な ん です 。 失敗[しっぱい] したら と 思[おも]う と 、 踏[ふ]み切[き]れなくて 。|Exactly. I think about what happens if it goes wrong, and I can't take the leap.
+ミケ> 悩[なや]んで いて も 始[はじ]まりません し 、 まず は 話[はなし] だけ でも 聞[き]いて みて は どう です か 。|Worrying won't get you anywhere, so why not at least go and hear what they have to say?
+! ても 始[はじ]まらない|〜ても始まらない: it's no use doing it.
+! て は どう です か|〜てはどうですか suggests without pushing.
+佐藤> そう です ね 。 少[すこ]し 気[き] が 楽[らく] に なりました 。|You're right. I feel a bit lighter now.
+? How does Satō feel about the present job? | There's nothing wrong with it | The pay is too low | The boss is unkind
+= To a close friend | 悩[なや]んで て も しょうがない し 、 話[はなし] だけ 聞[き]いて みれ ば ？ | No point fretting. Why not just hear them out?
+@ n1-negotiation | N1/Diplomacy and conflict | まちの みらい | The future of the town | find common ground between two sides | hall-room
+司会> 商店街[しょうてんがい] の 再開発[さいかいはつ] に ついて 、 賛否[さんぴ] が 分[わ]かれて おります 。|Opinion is divided on redeveloping the shopping street.
+店主> この 町[まち] ならでは の 景色[けしき] を 壊[こわ]して まで 、 ビル を 建[た]てる 必要[ひつよう] が ある ん です か 。|Do we really need to put up buildings, even if it means destroying a view you can only find in this town?
+ミケ> お気持[きも]ち は 痛[いた]い ほど 分[わ]かります 。 一方[いっぽう] で 、 建物[たてもの] の 老朽化[ろうきゅうか] も 無視[むし] できません 。|I understand how you feel, painfully well. On the other hand, we can't ignore how old the buildings are getting.
+! 一方[いっぽう] で|一方で brings in the other side.
+! 痛[いた]い ほど|痛いほど分かる is to understand all too well.
+司会> では 、 双方[そうほう] が 納得[なっとく] できる 案[あん] は ない もの でしょう か 。|Is there no plan that both sides could accept, then?
+ミケ> 外観[がいかん] は 残[のこ]しつつ 、 中[なか] だけ を 新[あたら]しく する と いう 折衷案[せっちゅうあん] は いかが でしょう か 。|How about a compromise: we keep the outside as it is and rebuild only the inside?
+! 折衷案[せっちゅうあん]|折衷案 is a compromise between two plans.
+! 残[のこ]しつつ|〜つつ is a formal "while".
+店主> … 看板[かんばん] も そのまま 残[のこ]せる ん です か 。|…Could we keep the signs as they are, too?
+ミケ> もちろん です 。 看板[かんばん] あって の 商店街[しょうてんがい] です から 。|Of course. Without its signs, it wouldn't be a shopping street.
+! あって の|AあってのB: no B without A.
+! もちろん|もちろんです is a warm, clear yes.
+? What is Mike's compromise? | Keep the outside and renew the inside | Move the shops elsewhere | Build only half the towers
+= Between friends | どっち の 言[い]い分[ぶん] も 分[わ]かる けど さ 、 間[あいだ] を 取[と]らない ？ | I see both sides, but can't we meet in the middle?

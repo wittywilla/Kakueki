@@ -1,0 +1,276 @@
+// 駅前ラジオ, Ekimae Radio. The format is explained in docs/CONTENT.md.
+@ r-n5-1 | N5 | はじめまして 、 ハナ です | Meet the hosts | Welcome aboard
+ハナ> みなさん 、 こんにちは 。 駅前[えきまえ] ラジオ の 時間[じかん] です 。 私[わたし] は ハナ です 。|Hello, everyone. It's time for Ekimae Radio. I'm Hana.
+ゲンさん> ゲン です 。 よろしく お願[ねが]いします 。|I'm Gen. It's good to be with you.
+ハナ> ゲンさん は 、 前[まえ] は 電車[でんしゃ] の 車掌[しゃしょう]さん でした ね 。|You used to be a train conductor, didn't you, Gen?
+ゲンさん> はい 。 四十年[よんじゅうねん] 、 電車[でんしゃ] で 働[はたら]きました 。 今[いま] は 毎朝[まいあさ] 、 公園[こうえん] を 散歩[さんぽ] して います 。|Yes. I worked on the trains for forty years. Now I go for a walk in the park every morning.
+ハナ> 私[わたし] は 、 朝[あさ] は 弱[よわ]い です 。 毎日[まいにち] 、 コーヒー を 三杯[さんばい] 飲[の]みます 。|I'm no good in the mornings. I drink three cups of coffee a day.
+ゲンさん> 三杯[さんばい] も です か 。 多[おお]い です ね 。|Three? That's a lot.
+ハナ> この ラジオ は 、 駅前[えきまえ] の 小[ちい]さい 部屋[へや] から です 。 窓[まど] から 電車[でんしゃ] が 見[み]えます 。|This programme comes to you from a small room by the station. We can see the trains from the window.
+ゲンさん> あ 、 今[いま] 、 青[あお]い 電車[でんしゃ] が 来[き]ました よ 。|Oh, a blue train's just come in.
+ハナ> ゲンさん は 、 電車[でんしゃ] が 本当[ほんとう] に 好[す]き です ね 。 では みなさん 、 また 明日[あした] 。|You really do love trains, Gen. Well, everyone, see you tomorrow.
+? What was Gen's job before? | Train conductor | Coffee shop owner | Park keeper
+? How much coffee does Hana drink? | Three cups a day | One cup a day | Three cups every morning
+? What can they see from the window? | Trains | The park | A café
+@ r-n5-2 | N5 | 傘[かさ] の 忘[わす]れ物[もの] | The umbrella nobody came for | Lost property
+ハナ> 駅前[えきまえ] ラジオ です 。 今日[きょう] は 、 駅[えき] の 忘[わす]れ物[もの] の 話[はなし] です 。 駅員[えきいん]さん 、 お願[ねが]いします 。|This is Ekimae Radio. Today we're talking about lost property at the station. Over to you.
+駅員> はい 。 昨日[きのう] は 雨[あめ] でした から 、 傘[かさ] が 二十本[にじゅっぽん] ありました 。|Right. It rained yesterday, so there were twenty umbrellas.
+ハナ> 二十本[にじゅっぽん] も ！|Twenty!
+駅員> それから 、 赤[あか]い 帽子[ぼうし] が 一[ひと]つ と 、 眼鏡[めがね] も ありました 。|Then there was one red hat, and some glasses, too.
+ハナ> 眼鏡[めがね] です か 。 困[こま]ります ね 。|Glasses? That must be a nuisance for someone.
+駅員> はい 。 でも 、 一番[いちばん] 面白[おもしろ]い の は 、 これ です 。 大[おお]きい 魚[さかな] です 。|Yes. But the most interesting thing is this. A big fish.
+ハナ> え 、 魚[さかな] ？ どこ に ありました か 。|What, a fish? Where was it?
+駅員> 電車[でんしゃ] の 椅子[いす] の 上[うえ] です 。 まだ 冷[つめ]たい です よ 。|On a seat on the train. It's still cold.
+ハナ> 魚[さかな] を 忘[わす]れた 人[ひと] は 、 今日[きょう] の 五時[ごじ] まで に 駅[えき] へ 来[き]て ください 。|If you forgot a fish, please come to the station by five o'clock today.
+駅員> あ 、 ミケさん 、 だめ です よ 。 この 魚[さかな] は 、 ミケさん の じゃない です よ 。|Oh no you don't, Mike. This fish isn't yours.
+? Why were there so many umbrellas? | It rained yesterday | There was a sale | It's raining today
+? Where was the fish? | On a train seat | In a bag | On the platform
+? When must the owner come by? | Five o'clock today | Five o'clock tomorrow | This morning
+@ r-n5-3 | N5 | 明日[あした] は 雪[ゆき] | Snow tomorrow | Weather
+ハナ> おはようございます 。 駅前[えきまえ] ラジオ です 。 お天気[てんき] は 、 アオイさん です 。|Good morning. This is Ekimae Radio. Here's Aoi with the weather.
+アオイ> おはようございます 。 今日[きょう] の 東京[とうきょう] は 晴[は]れ です 。 でも 、 とても 寒[さむ]い です 。|Good morning. Tokyo's sunny today. But it's very cold.
+ハナ> 何度[なんど] ぐらい です か 。|What's the temperature?
+アオイ> 朝[あさ] は 二度[にど] です 。 昼[ひる] は 七度[ななど] です 。 風[かぜ] も 強[つよ]い です よ 。|It's two degrees this morning, and seven around midday. The wind's strong, too.
+ハナ> わあ 、 寒[さむ]い 。 明日[あした] は どう です か 。|Brr, cold. What about tomorrow?
+アオイ> 明日[あした] は 、 朝[あさ] は 曇[くも]り です 。 夜[よる] は 雪[ゆき] が 降[ふ]る でしょう 。|Tomorrow morning will be cloudy. At night, it will probably snow.
+ハナ> 雪[ゆき] ！ 私[わたし] は 雪[ゆき] が 大好[だいす]き です 。|Snow! I love snow.
+アオイ> きれい です ね 。 でも 、 道[みち] は 危[あぶ]ない です 。 ゆっくり 歩[ある]いて ください 。|It is pretty. But the roads will be dangerous. Please walk slowly.
+ハナ> はい 。 みなさん も 、 温[あたた]かい 靴下[くつした] を 履[は]いて ください ね 。|I will. Do wear warm socks, everyone.
+アオイ> 帽子[ぼうし] と 手袋[てぶくろ] も 忘[わす]れないで ください 。 お天気[てんき] でした 。|And don't forget your hat and gloves. That was the weather.
+? What's today like in Tokyo? | Sunny but cold | Snowy | Cloudy and warm
+? When will it probably snow? | Tomorrow night | Tonight | Tomorrow morning
+? How should people walk tomorrow? | Slowly | Quickly | In the middle of the road
+@ r-n5-4 | N5 | パン屋[や]さん の 朝[あさ] | The baker's morning | Interview
+ミケ> 駅前[えきまえ] ラジオ の ミケ です 。 今[いま] 、 朝[あさ] の 五時[ごじ] です 。 外[そと] は まだ 暗[くら]い です 。|This is Mike from Ekimae Radio. It's five in the morning, and still dark outside.
+ミケ> でも 、 この 店[みせ] は 明[あか]るい です 。 パン屋[や]さん です 。 おはようございます 。|But the lights are on in this shop. It's the baker's. Good morning!
+小林> おはようございます 。 小林[こばやし] です 。|Good morning. I'm Kobayashi.
+ミケ> 小林[こばやし]さん 、 毎日[まいにち] 何時[なんじ] に 起[お]きます か 。|What time do you get up every day?
+小林> 三時[さんじ] に 起[お]きます 。 そして 、 四時[よじ] から パン を 作[つく]ります 。|I get up at three. Then I start making bread at four.
+ミケ> 三時[さんじ] ！ 早[はや]い です ね 。 眠[ねむ]くない です か 。|Three! That's early. Aren't you sleepy?
+小林> 眠[ねむ]い です よ 。 でも 、 パン の いい 匂[にお]い が 好[す]き です から 。|I am. But I love the smell of bread.
+ミケ> 一番[いちばん] おいしい パン は 何[なん] です か 。|Which bread is the most delicious?
+小林> 卵[たまご] の パン です 。 百八十円[ひゃくはちじゅうえん] です 。 七時[しちじ] に 店[みせ] を 開[あ]けます よ 。|The egg bread. It's 180 yen. I open the shop at seven.
+ミケ> 七時[しちじ] … 。 あと 二時間[にじかん] です ね 。 ここ で 待[ま]って も いい です か 。|Seven… That's two more hours. May I wait here?
+? What time does Kobayashi get up? | Three | Four | Five
+? Why does the baker like the job? | The smell of bread | The quiet mornings | The money
+? When does the shop open? | Seven | Five | Eight
+@ r-n5-5 | N5 | 誰[だれ] の 弁当[べんとう] ？ | Who ate Gen's lunch? | Small mystery
+ゲンさん> ハナさん 、 私[わたし] の 魚[さかな] の お弁当[べんとう] が ありません 。|Hana, my fish lunch has gone.
+ハナ> え ？ どこ に 置[お]きました か 。|What? Where did you put it?
+ゲンさん> 机[つくえ] の 上[うえ] です 。 十一時[じゅういちじ] に は ありました 。 今[いま] 、 十二時[じゅうにじ] です 。|On the desk. It was there at eleven. It's twelve now.
+ハナ> みなさん 、 事件[じけん] です ！ この 部屋[へや] に 来[き]た 人[ひと] は 、 三人[さんにん] です 。|Everyone, we have a case! Three people came into this room.
+ゲンさん> アオイさん は 十一時半[じゅういちじはん] に 来[き]ました 。 でも 、 アオイさん は 魚[さかな] を 食[た]べません 。|Aoi came at half past eleven. But Aoi doesn't eat fish.
+ハナ> 駅員[えきいん]さん も 来[き]ました 。 でも 、 すぐ 帰[かえ]りました 。|The station clerk came, too, but left straight away.
+ゲンさん> それから 、 ミケさん です 。 … ハナさん 、 床[ゆか] を 見[み]て ください 。|And then there's Mike. … Hana, look at the floor.
+ハナ> あ 、 白[しろ]い 毛[け] と 茶色[ちゃいろ] の 毛[け] が あります ！|Oh, there are white hairs and brown hairs!
+ミケ> ただいま 。 … え 、 お昼[ひる] ？ いいえ 、 もう お腹[なか] が いっぱい です 。|I'm back. … What, lunch? No, thanks, I'm full already.
+ハナ> ミケさん 。 口[くち] に ご飯[はん] が ついて います よ 。|Mike. There's rice on your mouth.
+? Where was the lunch? | On the desk | In the fridge | In a bag
+? Why isn't it Aoi? | Aoi doesn't eat fish | Aoi left at once | Aoi had a big breakfast
+? What gives Mike away? | Hairs on the floor and rice on the mouth | A photo | A fish in a bag
+@ r-n5-6 | N5 | 猫[ねこ] の 名前[なまえ] | A name for a kitten | Listener's call
+ハナ> 駅前[えきまえ] ラジオ です 。 今日[きょう] は お電話[でんわ] です 。 もしもし 。|This is Ekimae Radio. We have a call today. Hello?
+山田> もしもし 。 山田[やまだ] です 。 うち に 、 新[あたら]しい 家族[かぞく] が 来[き]ました 。 猫[ねこ] です 。|Hello. I'm Yamada. There's someone new in our family. A cat.
+ハナ> いい です ね 。 どんな 猫[ねこ] です か 。|How lovely. What's it like?
+山田> とても 小[ちい]さくて 、 黒[くろ]い 猫[ねこ] です 。 足[あし] だけ 白[しろ]い です 。|A very small black cat. Only its feet are white.
+ゲンさん> かわいい です ね 。 名前[なまえ] は 何[なん] です か 。|How sweet. What's it called?
+山田> まだ ありません 。 妻[つま] は 「 チョコ 」 が いい と 言[い]います 。 息子[むすこ] は 「 でんしゃ 」 が いい と 言[い]います 。|It hasn't got a name yet. My wife wants "Choco". My son wants "Train".
+ゲンさん> 「 でんしゃ 」 ！ いい 名前[なまえ] です 。|"Train"! That's a good name.
+ハナ> ゲンさん … 。 山田[やまだ]さん は 、 どう です か 。|Oh, Gen… What about you, Yamada?
+山田> 私[わたし] は 「 くつした 」 が 好[す]き です 。 白[しろ]い 靴下[くつした] を 履[は]いて います から 。|I like "Socks", because it's wearing white socks.
+ハナ> それ 、 いい です ね ！ くつした ちゃん 、 駅前[えきまえ] ラジオ を 聞[き]いて ね 。|That's a good one! Listen to Ekimae Radio, little Socks.
+? What does the cat look like? | Black with white feet | White with black feet | All black
+? Who likes the name "Train"? | Yamada's son, and Gen | Yamada's wife | Hana
+? Why does Yamada like "Socks"? | Because of the cat's white feet | The cat steals socks | The cat sleeps on socks
+@ r-n4-1 | N4 | 電車[でんしゃ] が 遅[おく]れて います | Delays this morning | Traffic news
+ハナ> 駅前[えきまえ] ラジオ 、 朝[あさ] の ニュース です 。 アオイさん 、 電車[でんしゃ] が 遅[おく]れて いる そう です ね 。|This is Ekimae Radio with the morning news. Aoi, I hear the trains are late.
+アオイ> はい 。 今朝[けさ] 六時[ろくじ] ごろ 、 みどり線[せん] の 線路[せんろ] に 、 大[おお]きな 木[き] が 倒[たお]れて いる の が 見[み]つかりました 。|Yes. At about six this morning, a large tree was found lying across the tracks on the Midori Line.
+ハナ> けが を した 人[ひと] は いません か 。|Was anyone hurt?
+アオイ> はい 、 けが人[にん] は いません 。 昨日[きのう] の 強[つよ]い 風[かぜ] が 原因[げんいん] の よう です 。|No, no one was hurt. Yesterday's strong wind seems to be the cause.
+ハナ> 今[いま] は 、 もう 動[うご]いて います か 。|Are the trains running now?
+アオイ> はい 、 動[うご]いて います が 、 三十分[さんじゅっぷん] ほど 遅[おく]れて います 。 急[いそ]ぐ 人[ひと] は 、 地下鉄[ちかてつ] を 使[つか]って ください 。|Yes, they're running, but about thirty minutes late. If you're in a hurry, please use the underground.
+ゲンさん> 遅[おく]れて いる 時[とき] は 、 ホーム が 混[こ]みます 。 走[はし]らないで ください ね 。|When trains are late, the platforms get crowded. Please don't run.
+ハナ> ゲンさん が 車掌[しゃしょう] だった 時[とき] も 、 こんな こと が ありました か 。|Did this kind of thing happen when you were a conductor, too?
+ゲンさん> ええ 。 木[き] じゃなくて 、 牛[うし] でした けど ね 。|Oh, yes. Although it wasn't a tree. It was a cow.
+? Why are the trains late? | A tree fell on the tracks | There was an accident with a car | It snowed heavily
+? What should people in a hurry do? | Take the underground | Take a bus | Wait for thirty minutes
+? What was on the tracks in Gen's day? | A cow | A tree | A bicycle
+@ r-n4-2 | N4 | 古[ふる]い 手紙[てがみ] | An old letter | Lost property
+ハナ> 忘[わす]れ物[もの] コーナー の 時間[じかん] です 。 今日[きょう] は 、 古[ふる]い 手紙[てがみ] です 。|It's time for lost property. Today, it's an old letter.
+駅員> 先週[せんしゅう] 、 駅[えき] の ベンチ を 直[なお]して いた 時[とき] 、 下[した] から 出[で]て きた ん です 。|Last week, when we were mending a bench at the station, it turned up underneath.
+ハナ> 名前[なまえ] は 書[か]いて あります か 。|Is there a name on it?
+駅員> 「 はるこさん へ 」 と だけ 書[か]いて あります 。 切手[きって] は 三十年[さんじゅうねん] ぐらい 前[まえ] の もの です 。|It just says "To Haruko". The stamp's about thirty years old.
+ゲンさん> 中[なか] は 読[よ]みました か 。|Did you read what's inside?
+駅員> いいえ 、 読[よ]んで いません 。 人[ひと] の 手紙[てがみ] です から 。|No, we haven't. It's someone else's letter.
+ハナ> そう です よ ね 。 … あ 、 お電話[でんわ] です 。 もしもし ？|Quite right. … Oh, there's a call. Hello?
+森> もしもし … 。 はるこ と 申[もう]します 。 その 手紙[てがみ] 、 たぶん 、 主人[しゅじん] が 書[か]いた もの です 。|Hello… My name is Haruko. I think my husband may have written that letter.
+ハナ> えっ ！ ご主人[しゅじん] は 、 今[いま] … ？|Oh! And your husband is…?
+森> 隣[となり] で 、 顔[かお] を 赤[あか]く して います 。 出[だ]す の が 恥[は]ずかしくて 、 隠[かく]した そう です 。|He's next to me, and he's gone red. He says he was too embarrassed to post it, so he hid it.
+? Where was the letter found? | Under a bench | In a postbox | On a train
+? Why didn't the staff read it? | It belongs to someone else | The writing was too old | It was locked away
+? Why was the letter never sent? | The writer was embarrassed | He lost it | He had no stamp
+@ r-n4-3 | N4 | 駅前[えきまえ] の 新[あたら]しい 店[みせ] | The shop with no sign | Neighbourhood news
+ミケ> ミケ です 。 今日[きょう] は 駅[えき] の 裏[うら] の 道[みち] に 来[き]て います 。 新[あたら]しい 店[みせ] が できた と 聞[き]いた の です が 、 看板[かんばん] が ありません 。|Mike here. Today I'm in the street behind the station. I heard there was a new shop, but there's no sign.
+小林> いらっしゃいませ 。 あ 、 ミケさん です ね 。 ラジオ 、 いつも 聞[き]いて います よ 。|Welcome. Oh, you're Mike. I always listen to the programme.
+ミケ> ありがとうございます 。 ここ は 何[なん] の 店[みせ] です か 。|Thank you. What kind of shop is this?
+小林> 直[なお]す 店[みせ] です 。 壊[こわ]れた 時計[とけい] でも 、 古[ふる]い 椅子[いす] でも 、 何[なん]でも 直[なお]します 。|It's a repair shop. Broken clocks, old chairs: I'll mend anything.
+ミケ> どうして この 店[みせ] を 始[はじ]めよう と 思[おも]った ん です か 。|What made you decide to start this shop?
+小林> まだ 使[つか]える もの が 捨[す]てられる の を 見[み]て 、 悲[かな]しく なった ん です 。|It made me sad to see things thrown away when they could still be used.
+ミケ> でも 、 看板[かんばん] が ない と 、 お客[きゃく]さん が 来[き]ません よ 。|But if you don't have a sign, nobody will come.
+小林> 実[じつ] は … 看板[かんばん] も 今[いま] 、 直[なお]して いる ところ な ん です 。|Actually… I'm in the middle of mending the sign, too.
+ミケ> なるほど 。 では みなさん 、 看板[かんばん] の ない 店[みせ] を 探[さが]して みて ください 。|I see. Well, everyone, try looking for the shop without a sign.
+? What does the shop do? | Mends broken things | Sells old clocks | Makes signs
+? Why did the owner start it? | It was sad to see usable things thrown away | The old shop closed | A friend asked
+? Why is there no sign? | It's being mended | It was stolen | The owner doesn't want one
+@ r-n4-4 | N4 | 留守番[るすばん] 電話[でんわ] | A message for Hana | Small mystery
+ハナ> 今日[きょう] は 、 ちょっと 不思議[ふしぎ] な 話[はなし] です 。 ラジオ の 留守番[るすばん] 電話[でんわ] に 、 毎週[まいしゅう] 同[おな]じ 音[おと] が 入[はい]って いる ん です 。|Today's story is a little mysterious. Every week, the same sound has been left on our answering machine.
+ゲンさん> 毎週[まいしゅう] 火曜日[かようび] の 、 夜[よる] 九時[くじ] です ね 。|Every Tuesday, at nine at night.
+ハナ> はい 。 誰[だれ] も 話[はな]しません 。 ただ 、 「 チリン 、 チリン 」 と 、 鈴[すず] の 音[おと] が する だけ です 。|Yes. Nobody speaks. You just hear a little bell: ting, ting.
+アオイ> なんだか 、 怖[こわ]い です ね 。|That's a bit creepy.
+ゲンさん> 私[わたし] は 、 怖[こわ]くない と 思[おも]います よ 。 番号[ばんごう] を 調[しら]べて みたら 、 山田[やまだ]さん の 家[いえ] でした 。|I don't think it's scary. When I looked up the number, it was Yamada's home.
+ハナ> 山田[やまだ]さん に 電話[でんわ] して みましょう 。 もしもし 、 山田[やまだ]さん ？|Let's ring Yamada. Hello, Yamada?
+山田> え ？ 火曜日[かようび] の 夜[よる] は 、 家族[かぞく] みんな 出[で]かけて います よ 。 家[いえ] に は 猫[ねこ] しか いません 。|What? We're all out on Tuesday nights. There's only the cat at home.
+ハナ> あ 、 くつした ちゃん ！ 首[くび] に 鈴[すず] を つけて いません か 。|Oh, little Socks! Does Socks wear a bell?
+山田> つけて います … 。 電話[でんわ] の 上[うえ] で 寝[ね]る の が 好[す]き な ん です 。|Yes… And likes to sleep on top of the phone.
+? What's on the answering machine? | The sound of a bell | Someone crying | A song
+? When does the call come? | Tuesdays at nine in the evening | Every night at nine | Tuesday mornings
+? How does Socks make the calls? | By lying on the phone | By copying Yamada | By knocking the phone off the table
+@ r-n4-5 | N4 | 花火[はなび] の 前[まえ] に | Before the fireworks | Town notice
+ハナ> 駅前[えきまえ] ラジオ から 、 花火大会[はなびたいかい] の お知[し]らせ です 。 アオイさん 、 お願[ねが]いします 。|A notice from Ekimae Radio about the fireworks festival. Over to you, Aoi.
+アオイ> はい 。 花火大会[はなびたいかい] は 、 今週[こんしゅう] の 土曜日[どようび] 、 夜[よる] 七時半[しちじはん] から です 。 場所[ばしょ] は 、 さくら川[がわ] です 。|Yes. The fireworks are this Saturday, from half past seven in the evening, by the Sakura River.
+ゲンさん> 雨[あめ] が 降[ふ]ったら 、 どう なります か 。|What happens if it rains?
+アオイ> 雨[あめ] の 場合[ばあい] は 、 日曜日[にちようび] に なります 。 小雨[こさめ] なら 、 土曜日[どようび] に やる 予定[よてい] です 。|If it rains, it'll be on Sunday. If it's only light rain, the plan is to go ahead on Saturday.
+ハナ> 電車[でんしゃ] は 混[こ]む でしょう ね 。|The trains will be crowded, I expect.
+アオイ> はい 。 帰[かえ]り の 切符[きっぷ] は 、 先[さき] に 買[か]って おいた ほう が いい です 。 車[くるま] で 来[く]る こと は できません 。|Yes. It's best to buy your return ticket beforehand. You can't come by car.
+ゲンさん> 川[かわ] の 近[ちか]く は 人[ひと] が 多[おお]い です が 、 神社[じんじゃ] の 階段[かいだん] から も 、 よく 見[み]えます よ 。|It's crowded near the river, but you can see well from the steps of the shrine, too.
+ハナ> ゲンさん 、 それ は 秘密[ひみつ] だった んじゃない です か 。|Gen, wasn't that supposed to be a secret?
+ゲンさん> あ … 。 みなさん 、 今[いま] の は 忘[わす]れて ください 。|Oh… Everyone, please forget I said that.
+? What if it rains heavily on Saturday? | It moves to Sunday | It's cancelled | It starts later
+? What's the advice about tickets? | Buy the return ticket early | Buy them by the river | You don't need one
+? What secret does Gen give away? | A good place to watch from | The time of the first firework | A quiet train
+@ r-n4-6 | N4 | 初[はじ]めて の 一人[ひとり] 暮[ぐ]らし | Living alone for the first time | Listener's letter
+ハナ> 今日[きょう] は 、 十九歳[じゅうきゅうさい] の 学生[がくせい] さん から の お手紙[てがみ] を 読[よ]みます 。|Today I'm going to read a letter from a nineteen-year-old student.
+ハナ> 「 四月[しがつ] に 東京[とうきょう] へ 引[ひ]っ越[こ]して きました 。 学校[がっこう] は 楽[たの]しい です が 、 夜[よる] に なる と 寂[さび]しく なります 。 」|"I moved to Tokyo in April. School's fun, but I get lonely at night."
+ゲンさん> 分[わ]かります 。 私[わたし] も 、 若[わか]い 時[とき] は 一人[ひとり] でした 。|I know that feeling. I was on my own when I was young, too.
+ハナ> ゲンさん は 、 どう しました か 。|What did you do about it?
+ゲンさん> 毎朝[まいあさ] 、 駅[えき] で 会[あ]う 人[ひと] に 「 おはようございます 」 と 言[い]う よう に しました 。 だんだん 、 友達[ともだち] が できました よ 。|I made a point of saying good morning to the people I saw at the station every day. Little by little, I made friends.
+ハナ> 素敵[すてき] です ね 。 私[わたし] は 、 料理[りょうり] が いい と 思[おも]います 。 作[つく]りすぎたら 、 隣[となり] の 人[ひと] に あげられます から 。|That's lovely. I think cooking's good, because if you make too much, you can give some to your neighbours.
+ゲンさん> ハナさん は 、 いつも 作[つく]りすぎます から ね 。|You always do make too much.
+ハナ> 手紙[てがみ] の 最後[さいご] に 、 「 この ラジオ を 聞[き]く と 、 一人[ひとり] じゃない 気[き] が します 」 と 書[か]いて ありました 。|At the end of the letter, it says, "When I listen to this programme, I feel I'm not alone."
+ゲンさん> … 困[こま]りました ね 。 涙[なみだ] が 出[で]て きました 。|…Oh dear. Now I've got tears in my eyes.
+? How does the student feel at night? | Lonely | Frightened | Busy
+? What did Gen do when he was young? | Said good morning to people at the station | Wrote letters | Joined a cooking class
+? Why does Hana suggest cooking? | You can share what you make | It's cheaper | It makes you sleepy
+@ r-n3-1 | N3 | 消[き]えた 看板[かんばん]猫[ねこ] | The cat who went missing | Small mystery
+ハナ> 駅前[えきまえ] ラジオ です 。 今日[きょう] は 、 商店街[しょうてんがい] の 魚屋[さかなや]さん から 相談[そうだん] が 来[き]て います 。|This is Ekimae Radio. Today we've had a request for help from the fishmonger in the shopping street.
+店主> うち の 看板[かんばん]猫[ねこ] の フク が 、 毎日[まいにち] 午後[ごご] 三時[さんじ] に なる と 、 必[かなら]ず いなく なる ん です 。|Every day at three in the afternoon, without fail, our shop cat Fuku disappears.
+ゲンさん> 何時[なんじ] ごろ 帰[かえ]って くる ん です か 。|What time does Fuku come back?
+店主> 五時[ごじ] ごろ です 。 しかも 、 帰[かえ]って くる たび に 、 なぜか 花[はな] の 匂[にお]い が する ん です よ 。|At about five. What's more, for some reason, Fuku smells of flowers every time.
+ハナ> そこで 、 ミケさん に 後[あと] を つけて もらいました 。 ミケさん 、 どう でした か 。|So we asked Mike to follow Fuku. How did it go, Mike?
+ミケ> はい 。 フクさん は まず 、 花屋[はなや] の 前[まえ] を 通[とお]って 、 線路[せんろ] 沿[ぞ]い の 道[みち] を 歩[ある]いて いきました 。 着[つ]いた ところ は 、 小学校[しょうがっこう] です 。|Well, Fuku first went past the florist's, then walked along the road beside the railway. And ended up at the primary school.
+店主> 小学校[しょうがっこう] ？|The primary school?
+ミケ> 校門[こうもん] の 花壇[かだん] に 座[すわ]って 、 子供[こども]たち が 帰[かえ]る の を 見送[みおく]って いた ん です 。 最後[さいご] の 一人[ひとり] が 帰[かえ]る まで 、 動[うご]きません でした 。|Fuku was sitting in the flower bed by the school gate, seeing the children off. And didn't move until the last one had gone home.
+ハナ> それで 、 花[はな] の 匂[にお]い が した ん です ね 。|So that explains the smell of flowers.
+店主> 明日[あした] から は 、 三時[さんじ] の 前[まえ] に 、 おやつ を 持[も]たせて やります よ 。|From tomorrow, I'll send Fuku off with a snack before three.
+? フク は 三時[さんじ] に どこ へ 行[い]きます か 。 | 小学校[しょうがっこう] | 花屋[はなや] | 駅[えき]
+? どうして 花[はな] の 匂[にお]い が しました か 。 | 花壇[かだん] に 座[すわ]って いた から | 花屋[はなや] で 働[はたら]いて いた から | 花[はな] を 食[た]べた から
+? 店主[てんしゅ] は これから どう します か 。 | おやつ を 持[も]たせる | 店[みせ] の ドア を 閉[し]める | 一緒[いっしょ] に 学校[がっこう] へ 行[い]く
+@ r-n3-2 | N3 | 終電[しゅうでん] の 後[あと] で | After the last train | Interview
+ミケ> ミケ です 。 時刻[じこく] は 午前[ごぜん] 一時[いちじ] 。 終電[しゅうでん] が 行[い]って しまった 駅[えき] に 来[き]て います 。|Mike here. It's one in the morning, and I'm at the station after the last train has gone.
+ミケ> 誰[だれ] も いない と 思[おも]ったら 、 線路[せんろ] に 明[あ]かり が 見[み]えます 。 すみません 、 お話[はなし] を 伺[うかが]って も いい です か 。|I thought there'd be nobody here, but I can see lights on the track. Excuse me, may I talk to you?
+小林> どうぞ 。 線路[せんろ] を 点検[てんけん] する 仕事[しごと] を して います 。 電車[でんしゃ] が 走[はし]って いない 三時間[さんじかん] の うち に 、 全部[ぜんぶ] 終[お]わらせない と いけない ん です 。|Go ahead. My job is inspecting the track. We have to get it all done in the three hours when no trains are running.
+ミケ> たった 三時間[さんじかん] です か 。 どうやって 調[しら]べる ん です か 。|Only three hours? How do you check it?
+小林> ハンマー で レール を たたいて 、 音[おと] を 聞[き]きます 。 いい レール は 、 高[たか]くて きれい な 音[おと] が する ん です よ 。|We tap the rails with a hammer and listen. A good rail makes a high, clear sound.
+ミケ> 音[おと] だけ で 分[わ]かる なんて 、 すごい です ね 。 つらい と 思[おも]う こと は あります か 。|It's amazing that you can tell from the sound alone. Is it ever hard?
+小林> 冬[ふゆ] は 寒[さむ]い です し 、 家族[かぞく] と 生活[せいかつ] の 時間[じかん] が 合[あ]いません 。 でも 、 始発[しはつ] が 無事[ぶじ] に 走[はし]り出[だ]す の を 見[み]る と 、 疲[つか]れ も 忘[わす]れます 。|It's cold in winter, and my hours don't match my family's. But when I see the first train pull out safely, I forget how tired I am.
+ミケ> 私[わたし]たち が 安心[あんしん] して 電車[でんしゃ] に 乗[の]れる の は 、 みなさん の おかげ です ね 。 ありがとうございました 。|It's thanks to all of you that we can ride the trains without worrying. Thank you very much.
+? この 人[ひと] の 仕事[しごと] は 何[なん] です か 。 | 線路[せんろ] の 点検[てんけん] | 電車[でんしゃ] の 運転[うんてん] | 駅[えき] の 掃除[そうじ]
+? いい レール は どんな 音[おと] が します か 。 | 高[たか]くて きれい な 音[おと] | 低[ひく]くて 長[なが]い 音[おと] | 小[ちい]さくて 短[みじか]い 音[おと]
+? いつ 疲[つか]れ を 忘[わす]れます か 。 | 始発[しはつ] が 走[はし]り出[だ]す の を 見[み]た 時[とき] | 家族[かぞく] と ご飯[はん] を 食[た]べる 時[とき] | 冬[ふゆ] が 終[お]わった 時[とき]
+@ r-n3-3 | N3 | 謝[あやま]りたい 人[ひと] | Someone to say sorry to | Listener's call
+ハナ> 今週[こんしゅう] の テーマ は 、 「 謝[あやま]りたい 人[ひと] 」 です 。 お電話[でんわ] が つながって います 。|This week's theme is "someone I'd like to say sorry to". We have a caller on the line.
+森> 森[もり] です 。 謝[あやま]りたい の は 、 高校[こうこう] 時代[じだい] の 友人[ゆうじん] の 、 ゆみこさん です 。|I'm Mori. The person I'd like to apologise to is Yumiko, a friend from my high school days.
+ゲンさん> 何[なに] が あった ん です か 。|What happened?
+森> 借[か]りた 本[ほん] に コーヒー を こぼして しまった の に 、 何[なに] も 言[い]わずに 返[かえ]した ん です 。 それ が ずっと 気[き] に なって いて … 。|I spilt coffee on a book I'd borrowed, and I gave it back without saying anything. It's been on my mind ever since…
+ハナ> ゆみこさん は 、 怒[おこ]って いました か 。|Was Yumiko angry?
+森> いいえ 、 何[なに] も 。 その うち に 卒業[そつぎょう] して 、 連絡[れんらく] も しなく なりました 。 もう 四十年[よんじゅうねん] も 前[まえ] の こと です 。|No, she said nothing. In time we left school, and we lost touch. It was forty years ago now.
+ゲンさん> 言[い]わなかった こと ほど 、 長[なが]く 残[のこ]る もの です ね 。|It's the things we didn't say that stay with us the longest.
+ハナ> あ 、 ちょっと 待[ま]って ください 。 今[いま] 、 メール が 届[とど]きました 。 「 その 本[ほん] 、 今[いま] も 持[も]って います 。 コーヒー の しみ を 見[み]る たび に 、 森[もり]さん を 思[おも]い出[だ]します 。 ゆみこ 」 。|Oh, wait a moment. An email's just arrived. "I still have that book. Every time I see the coffee stain, I think of Mori. Yumiko."
+森> … ゆみこさん 、 本当[ほんとう] に ごめんなさい 。 今度[こんど] は 、 コーヒー を ごちそう させて ください 。|…Yumiko, I'm so sorry. This time, let me buy you a coffee.
+? 森[もり]さん は 何[なに] を しました か 。 | 本[ほん] を 汚[よご]して 、 黙[だま]って 返[かえ]した | 本[ほん] を 無[な]くした | 本[ほん] を 返[かえ]さなかった
+? 二人[ふたり] は 最近[さいきん] も 会[あ]って いました か 。 | いいえ 、 連絡[れんらく] も して いなかった | はい 、 毎年[まいとし] 会[あ]って いた | はい 、 電話[でんわ] だけ して いた
+? ゆみこさん は 、 しみ を 見[み]て どう 思[おも]います か 。 | 森[もり]さん を 思[おも]い出[だ]す | 腹[はら] が 立[た]つ | 本[ほん] を 捨[す]てたく なる
+@ r-n2-1 | N2 | 駅[えき] の ピアノ | The piano at the station | Neighbourhood news
+ハナ> 駅前[えきまえ] 広場[ひろば] の ピアノ を めぐって 、 ちょっと した 議論[ぎろん] が 起[お]きて います 。|The piano in the station square has become the subject of a small debate.
+アオイ> 誰[だれ]でも 自由[じゆう] に 弾[ひ]ける と いう こと で 人気[にんき] を 集[あつ]めて きました が 、 近所[きんじょ] の 方[かた] から は 、 夜遅[よるおそ]く まで 音[おと] が 響[ひび]く と いう 苦情[くじょう] が 寄[よ]せられて います 。|It's been popular because anyone can play it freely, but people living nearby have complained that the sound carries until late at night.
+ゲンさん> 撤去[てっきょ] する と いう 話[はなし] も 出[で]て いる そう です ね 。|I hear there's even talk of taking it away.
+アオイ> ええ 。 ただ 、 先日[せんじつ] の 話[はな]し合[あ]い で は 、 撤去[てっきょ] に 反対[はんたい] する 声[こえ] が 意外[いがい] に も 、 苦情[くじょう] を 出[だ]した 本人[ほんにん] から 上[あ]がった ん です 。|Yes. But at the meeting the other day, one of the voices against removing it came, surprisingly, from the very person who had complained.
+ハナ> え 、 どういう こと です か 。|Really? How come?
+アオイ> その 方[かた] に よれば 、 「 うるさい から なくせ と いう わけ で は ない 。 夜[よる] は 休[やす]ませて ほしい だけ だ 」 と 。|In their words: "I'm not saying get rid of it because it's noisy. I only want it to rest at night."
+ゲンさん> なるほど 。 時間[じかん] さえ 決[き]めれば 、 解決[かいけつ] する わけ です ね 。|I see. So as long as they set some hours, the problem's solved.
+アオイ> はい 。 来月[らいげつ] から 、 演奏[えんそう] は 午前[ごぜん] 十時[じゅうじ] から 午後[ごご] 八時[はちじ] まで に 限[かぎ]られます 。 ちなみに その 方[かた] 、 最終[さいしゅう] 日[び] の 夜[よる] に 、 こっそり 一曲[いっきょく] 弾[ひ]いて いた そう です よ 。|Yes. From next month, playing will be limited to between ten in the morning and eight in the evening. Incidentally, I hear that on the last night, that same person was quietly playing a tune.
+? 近所[きんじょ] の 人[ひと] は 何[なに] に 困[こま]って いました か 。 | 夜遅[よるおそ]く まで 音[おと] が する こと | 広場[ひろば] が 混[こ]む こと | ピアノ が 古[ふる]い こと
+? 苦情[くじょう] を 出[だ]した 人[ひと] の 意見[いけん] は どれ です か 。 | 夜[よる] だけ やめて ほしい | 早[はや]く 撤去[てっきょ] して ほしい | 新[あたら]しい ピアノ が ほしい
+? 来月[らいげつ] から どう なります か 。 | 弾[ひ]ける 時間[じかん] が 決[き]まる | ピアノ が なくなる | お金[かね] が かかる よう に なる
+@ r-n2-2 | N2 | 在宅[ざいたく] か 、 出社[しゅっしゃ] か | Home or office? | Interview
+ハナ> 今日[きょう] の ゲスト は 、 家具[かぐ] メーカー を 経営[けいえい] する 小林[こばやし]さん です 。 最近[さいきん] 、 社員[しゃいん] の 働[はたら]き方[かた] を 大[おお]きく 変[か]えられた そう です ね 。|Today's guest is Kobayashi, who runs a furniture company. I hear you've recently made big changes to how your staff work.
+小林> ええ 。 一時[いちじ] は 全員[ぜんいん] を 在宅[ざいたく] 勤務[きんむ] に した の です が 、 効率[こうりつ] が 上[あ]がった 反面[はんめん] 、 新[あたら]しい 発想[はっそう] が 出[で]にくく なりまして 。|Yes. For a time we had everyone working from home, but while people became more efficient, it got harder to come up with new ideas.
+ゲンさん> 雑談[ざつだん] が なく なった から でしょう か 。|Was it because there was no more small talk?
+小林> おっしゃる とおり です 。 無駄[むだ] に 見[み]える 会話[かいわ] こそ 、 実[じつ] は 欠[か]かせない もの だった ん です 。 かといって 、 毎日[まいにち] 出社[しゅっしゃ] しろ と 言[い]えば 、 反発[はんぱつ] を 招[まね]きかねません 。|Exactly. The conversations that looked like a waste of time were actually essential. That said, if I told people to come in every day, there might well be a backlash.
+ハナ> それで 、 どう なさった ん です か 。|So what did you do?
+小林> 水曜日[すいようび] だけ 、 会社[かいしゃ] で 昼食[ちゅうしょく] を 出[だ]す こと に した ん です 。 出社[しゅっしゃ] は 義務[ぎむ] で は ありません 。 ところが 、 九割[きゅうわり] の 社員[しゃいん] が 来[く]る ん です よ 。|I decided to serve lunch at the office, on Wednesdays only. Nobody has to come in. And yet ninety per cent of the staff do.
+ゲンさん> 規則[きそく] より カレー 、 と いう わけ です な 。|So it's curry over rules, then.
+小林> まさに 。 先月[せんげつ] の ヒット 商品[しょうひん] も 、 その カレー の 席[せき] で 生[う]まれました 。|Precisely. Last month's bestseller was born over that very curry.
+? 在宅[ざいたく] 勤務[きんむ] の 問題[もんだい] は 何[なん] でした か 。 | 新[あたら]しい 考[かんが]え が 出[で]にくい | 仕事[しごと] が 遅[おそ]く なる | 社員[しゃいん] が 辞[や]める
+? 水曜日[すいようび] に は 何[なに] が あります か 。 | 会社[かいしゃ] の 昼食[ちゅうしょく] | 全員[ぜんいん] 参加[さんか] の 会議[かいぎ] | 料理[りょうり] 教室[きょうしつ]
+? 社員[しゃいん] は なぜ 出社[しゅっしゃ] します か 。 | 自分[じぶん] が 来[き]たい から | 規則[きそく] だ から | 給料[きゅうりょう] が 上[あ]がる から
+@ r-n2-3 | N2 | 嘘[うそ] の ような 忘[わす]れ物[もの] | Too strange to be lost | Lost property
+ハナ> 忘[わす]れ物[もの] コーナー 、 今月[こんげつ] は 特別編[とくべつへん] です 。 この 一年[いちねん] で 届[とど]いた もの の うち 、 最[もっと]も 変[か]わった もの を 、 駅員[えきいん]さん に 伺[うかが]います 。|This month's lost property is a special edition. We'll ask the station staff about the strangest things handed in over the past year.
+駅員> 第[だい] 三位[さんい] は 、 炊飯器[すいはんき] です 。 しかも 、 炊[た]きたて の ご飯[はん] が 入[はい]った まま でした 。|In third place, a rice cooker. And with freshly cooked rice still in it.
+ゲンさん> 持[も]ち主[ぬし] は 、 さぞ お腹[なか] を 空[す]かせた こと でしょう 。|The owner must have been terribly hungry.
+駅員> 第[だい] 二位[にい] は 、 片方[かたほう] だけ の スキー板[いた] 。 どうやって 帰[かえ]った の か 、 いまだに 謎[なぞ] です 。|Second place goes to a single ski. How its owner got home is still a mystery.
+ハナ> では 、 気[き] に なる 第[だい] 一位[いちい] は ？|And the one we're all waiting for: first place?
+駅員> 婚約[こんやく] 指輪[ゆびわ] です 。 それ だけ なら 珍[めずら]しく ない の です が 、 箱[はこ] に 「 断[ことわ]られました 。 拾[ひろ]った 方[かた] に 差[さ]し上[あ]げます 」 と いう 紙[かみ] が 添[そ]えられて いた ん です 。|An engagement ring. That alone wouldn't be unusual, but in the box there was a note: "I was turned down. Whoever finds this may keep it."
+ハナ> それ は … 切[せつ]ない です ね 。|That's… heartbreaking.
+駅員> ところが 、 三日後[みっかご] 、 息[いき] を 切[き]らした 男性[だんせい] が 駆[か]け込[こ]んで きまして ね 。 「 やっぱり 返[かえ]して ください 。 彼女[かのじょ] の 気[き] が 変[か]わった ん です 」 と 。|But three days later, a man came running in, out of breath. "Please, I need it back after all," he said. "She's changed her mind."
+ゲンさん> 忘[わす]れ物[もの] は 、 すぐ に 捨[す]てる もの で は ありません な 。|It just goes to show: you should never be too quick to throw lost things away.
+? 炊飯器[すいはんき] の 中[なか] に は 何[なに] が 入[はい]って いました か 。 | 温[あたた]かい ご飯[はん] | 指輪[ゆびわ] | 手紙[てがみ]
+? 指輪[ゆびわ] は 、 なぜ 置[お]いて あった の です か 。 | 結婚[けっこん] を 断[ことわ]られた から | うっかり 落[お]とした から | サイズ が 合[あ]わなかった から
+? 男性[だんせい] は なぜ 戻[もど]って きました か 。 | 結婚[けっこん] できる こと に なった から | 指輪[ゆびわ] を 売[う]りたかった から | 紙[かみ] を 書[か]き直[なお]したかった から
+@ r-n1-1 | N1 | 消[き]えゆく 発車[はっしゃ] の 笛[ふえ] | The last whistle | Feature
+ハナ> 機械化[きかいか] の 波[なみ] に 押[お]され 、 駅[えき] の ホーム から 人[ひと] の 声[こえ] が 消[き]えつつ あります 。 今日[きょう] は 、 かつて 車掌[しゃしょう] を 務[つと]めた ゲンさん に 、 その 思[おも]い を 語[かた]って いただきます 。|Pushed along by a wave of automation, human voices are vanishing from station platforms. Today Gen, once a conductor, tells us how he feels about it.
+ゲンさん> 自動[じどう] 放送[ほうそう] は 、 確[たし]か に 正確[せいかく] です 。 聞[き]き間違[まちが]い も なければ 、 声[こえ] が かれる こと も ない 。 便利[べんり] さ に おいて は 、 人間[にんげん] は 到底[とうてい] かないません 。|Recorded announcements are certainly accurate. They're never misheard, and they never go hoarse. For convenience, people can't begin to compete.
+ハナ> それでも 、 割[わ]り切[き]れない もの が おあり な ん です ね 。|And yet there's something you can't quite accept.
+ゲンさん> ある 冬[ふゆ] の 朝[あさ] 、 受験生[じゅけんせい] らしき 子[こ] が 、 青[あお]い 顔[かお] を して 乗[の]って きました 。 私[わたし] は いつも の 放送[ほうそう] の 後[あと] に 、 一言[ひとこと] だけ 添[そ]えた ん です 。 「 足元[あしもと] が 滑[すべ]ります 。 落[お]ち着[つ]いて 、 いつも どおり に 」 と 。|One winter morning, a young person who looked to be on the way to an exam got on, pale in the face. After the usual announcement, I added just a few words: "It's slippery underfoot. Stay calm, and do as you always do."
+ハナ> 規則[きそく] から すれば 、 余計[よけい] な 一言[ひとこと] です よ ね 。|By the rules, that was a few words too many.
+ゲンさん> ええ 、 後[あと] で しっかり 叱[しか]られました 。 ところが 春[はる] に なって 、 その 子[こ] が わざわざ 改札[かいさつ] まで 来[き]て 、 深々[ふかぶか] と 頭[あたま] を 下[さ]げて くれた 。 あの 一礼[いちれい] は 、 生涯[しょうがい] 忘[わす]れられません 。|Yes, and I got a good telling-off for it later. But when spring came, that same youngster came all the way to the ticket gate and gave me a deep bow. I'll never forget that bow as long as I live.
+ハナ> 正[ただ]しさ だけ で は 測[はか]れない もの が 、 声[こえ] に は 宿[やど]る の かもしれません 。|Perhaps there's something in a voice that can't be measured by accuracy alone.
+? ゲンさん は 自動[じどう] 放送[ほうそう] を どう 見[み]て います か 。 | 正確[せいかく] で 便利[べんり] だ と 認[みと]めて いる | 間違[まちが]い が 多[おお]い と 思[おも]って いる | すぐ に やめる べき だ と 思[おも]って いる
+? なぜ 上司[じょうし] に 叱[しか]られた の です か 。 | 規則[きそく] に ない こと を 言[い]った から | 電車[でんしゃ] を 遅[おく]らせた から | 放送[ほうそう] を 忘[わす]れた から
+? 春[はる] に 来[き]た 子[こ] は 、 何[なに] を 伝[つた]えたかった の でしょう か 。 | 感謝[かんしゃ] の 気持[きも]ち | 放送[ほうそう] へ の 苦情[くじょう] | 車掌[しゃしょう] に なりたい と いう 夢[ゆめ]
+@ r-n1-2 | N1 | 空[あ]き家[や] の 明[あ]かり | A light in the empty house | Small mystery
+ハナ> 坂[さか] の 上[うえ] の 空[あ]き家[や] に 、 夜[よ]な夜[よ]な 明[あ]かり が ともる 。 そんな 噂[うわさ] が 町[まち] を にぎわせて います 。|Night after night, a light comes on in the empty house at the top of the hill. That's the rumour the whole town's talking about.
+アオイ> 十年[じゅうねん] 以上[いじょう] 住[す]む 人[ひと] も なく 、 電気[でんき] も とうに 止[と]められて いる はず です 。 不動産屋[ふどうさんや] に 問[と]い合[あ]わせて も 、 心当[こころあ]たり は ない と の こと でした 。|Nobody's lived there for over ten years, and the electricity was surely cut off long ago. We asked the estate agent, who said they knew nothing about it.
+ゲンさん> それ を 聞[き]いた ミケさん が 、 止[と]める の も 聞[き]かず 、 乗[の]り込[こ]んで いった と いう わけ です な 。|And when Mike heard that, off Mike went, ignoring everyone who said not to.
+ミケ> 怖[こわ]い もの 知[し]らず と は 私[わたし] の こと です 。 … 正直[しょうじき] に 申[もう]し上[あ]げる と 、 門[もん] の 前[まえ] で 三十分[さんじゅっぷん] 足[あし] が すくんで いました が 。|Fearless, that's me. …To be perfectly honest, my legs wouldn't move for half an hour at the gate.
+ハナ> それで 、 正体[しょうたい] は 何[なん] だった ん です か 。|So what did it turn out to be?
+ミケ> 向[む]かい の 灯台[とうだい] です 。 一定[いってい] の 角度[かくど] に なった とき に 限[かぎ]り 、 その 光[ひかり] が 二階[にかい] の 古[ふる]い 鏡[かがみ] に 反射[はんしゃ] して いた の です 。|The lighthouse across the way. Only when it reached a certain angle did its light reflect off an old mirror upstairs.
+アオイ> でも 、 なぜ 最近[さいきん] に なって 急[きゅう] に ？|But why all of a sudden, and only recently?
+ミケ> 先月[せんげつ] の 台風[たいふう] で 、 窓[まど] を 覆[おお]って いた 木[き] が 倒[たお]れた から です 。 幽霊[ゆうれい] どころか 、 風[かぜ] の いたずら に すぎなかった わけ です 。|Because last month's typhoon brought down the tree that had covered the window. Far from being a ghost, it was nothing but a trick of the wind.
+ゲンさん> 分[わ]かって しまえば 、 少々[しょうしょう] 寂[さび]しい 気[き] も します な 。|Now that we know, I feel a little sad about it.
+? 明[あ]かり の 正体[しょうたい] は 何[なん] でした か 。 | 鏡[かがみ] に 映[うつ]った 灯台[とうだい] の 光[ひかり] | 住[す]み着[つ]いた 人[ひと] の ランプ | 壊[こわ]れた 電灯[でんとう]
+? なぜ 最近[さいきん] 見[み]える よう に なった の です か 。 | 窓[まど] を 隠[かく]す 木[き] が なく なった から | 灯台[とうだい] が 新[あたら]しく なった から | 電気[でんき] が 戻[もど]った から
+? ミケ は 門[もん] の 前[まえ] で どう しました か 。 | 怖[こわ]くて しばらく 動[うご]けなかった | すぐ に 中[なか] へ 入[はい]った | 不動産屋[ふどうさんや] に 電話[でんわ] した
+@ r-n1-3 | N1 | 言葉[ことば] の 賞味[しょうみ] 期限[きげん] | Best before: words | Discussion
+ハナ> 今夜[こんや] は 、 「 言葉[ことば] の 乱[みだ]れ 」 を めぐって 、 忌憚[きたん] の ない ご意見[いけん] を 交[か]わして いただきます 。|Tonight, we'd like a frank exchange of views on whether the language is going downhill.
+小林> 辞書[じしょ] を 編[あ]む 立場[たちば] から 申[もう]し上[あ]げれば 、 乱[みだ]れ と 呼[よ]ばれる もの の 大半[たいはん] は 、 変化[へんか] に すぎません 。|Speaking as someone who compiles dictionaries, most of what people call decline is nothing more than change.
+ゲンさん> とはいえ 、 近頃[ちかごろ] の 「 大丈夫[だいじょうぶ] です 」 に は 閉口[へいこう] します よ 。 要[い]る の か 要[い]らない の か 、 さっぱり 分[わ]からない 。|Even so, I'm at a loss with the way people say "daijōbu desu" these days. Do they want it or don't they? I haven't a clue.
+小林> そこ が 面白[おもしろ]い ところ です 。 きっぱり 断[ことわ]れば 角[かど] が 立[た]つ 。 相手[あいて] を 気遣[きづか]う あまり 、 あいまい な 言葉[ことば] が 重宝[ちょうほう] される の です 。|That's the interesting part. A flat refusal causes friction. People are so careful of each other's feelings that they come to prize vague words.
+ハナ> では 、 「 正[ただ]しい 日本語[にほんご] 」 など 、 そもそも 存在[そんざい] しない と ？|So are you saying there's no such thing as "correct Japanese" in the first place?
+小林> 存在[そんざい] しない と まで は 申[もう]しません 。 ただ 、 正[ただ]しさ に も 賞味[しょうみ] 期限[きげん] が ある 、 と いう こと です 。 百年[ひゃくねん] 前[まえ] の 人[ひと] が 聞[き]けば 、 私[わたし]たち の 会話[かいわ] こそ 嘆[なげ]かわしい 代物[しろもの] でしょう から 。|I wouldn't go as far as that. But correctness has a best-before date, too. To someone from a hundred years ago, it's our conversation that would sound deplorable.
+ゲンさん> なるほど 、 一本[いっぽん] 取[と]られました な 。|I see. You've got me there.
+ハナ> ゲンさん 、 お茶[ちゃ] の お代[か]わり は いかが です か 。|More tea, Gen?
+ゲンさん> … 大丈夫[だいじょうぶ] です 。|…Daijōbu desu.
+? 小林[こばやし]さん は 「 乱[みだ]れ 」 を どう 考[かんが]えて います か 。 | ほとんど は 変化[へんか] に すぎない | 直[なお]す べき もの だ | 若者[わかもの] だけ の 問題[もんだい] だ
+? なぜ あいまい な 言葉[ことば] が 使[つか]われる の です か 。 | 相手[あいて] を 気遣[きづか]う から | 言葉[ことば] を 知[し]らない から | 早[はや]く 話[はな]せる から
+? 最後[さいご] の ゲンさん の 返事[へんじ] は 、 なぜ おかしい の です か 。 | 自分[じぶん] も あいまい な 言葉[ことば] を 使[つか]った から | お茶[ちゃ] が 嫌[きら]い だ から | 質問[しつもん] を 聞[き]いて いなかった から

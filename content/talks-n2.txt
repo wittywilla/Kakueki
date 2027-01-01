@@ -1,0 +1,157 @@
+// Conversations at stops, N2. The format is explained in docs/CONTENT.md.
+@ n2-negotiate | N2/Business | のうきの そうだん | Talking about a deadline | tell a client about a delay and offer a solution | office-room
+高橋> 先日[せんじつ] お願[ねが]いした 件[けん] です が 、 進[すす]み具合[ぐあい] は いかが でしょう か 。|About the job we asked you for the other day: how is it coming along?
+ミケ> 大変[たいへん] 申[もう]し上[あ]げにくい の です が 、 納期[のうき] を 一週間[いっしゅうかん] 延[の]ばして いただけない でしょう か 。|This is very difficult to say, but could we possibly have one more week?
+! いただけない|Ask with いただけないでしょうか. The negative makes it softer.
+! いただけません|いただけませんか is polite and clear.
+高橋> 一週間[いっしゅうかん] です か 。 理由[りゆう] を 伺[うかが]って も よろしい です か 。|A week? May I ask why?
+ミケ> 部品[ぶひん] の 到着[とうちゃく] が 遅[おく]れて おり 、 予定[よてい] を 変更[へんこう] せざるを得[え]なく なりました 。|The parts are arriving late, so we've had no choice but to change the schedule.
+! 遅[おく]れて|Say what is late: …が遅れており.
+! せざるを得[え]|せざるを得ない is a formal "have no choice but to".
+高橋> そう です か 。 こちら も 来月[らいげつ] の 発売[はつばい] に 間[ま]に合[あ]わせない と いけない の です が … 。|I see. On our side, we have to be ready for next month's launch, though…
+ミケ> では 、 完成[かんせい] した 分[ぶん] から 、 先[さき] に お届[とど]け する と いう の は いかが でしょう か 。|In that case, how about we deliver whatever is finished first?
+! いかが|Offer an idea with …というのはいかがでしょうか.
+! お届[とど]け|お届けする is humble, because you're doing it for the client.
+高橋> それ なら 助[たす]かります 。 社内[しゃない] で 確認[かくにん] して みます 。|That would help. I'll check with my colleagues.
+? How does Mike solve the problem? | By sending finished parts first | By lowering the price | By asking another company
+= To a coworker | 一週間[いっしゅうかん] だけ 、 待[ま]って もらえません か 。 | Could you give me just one more week?
+= To a friend | ごめん 、 あと 一週間[いっしゅうかん] 待[ま]って くれない ？ | Sorry, can you give me another week?
+@ n2-community | N2/Society | ちょうないかいの かいぎ | The neighbourhood meeting | disagree politely in a meeting | hall-room
+司会> では 、 夏祭[なつまつ]り を 中止[ちゅうし] する か どうか に ついて 、 ご意見[いけん] を お願[ねが]いします 。|Now, we'd like your opinions on whether to cancel the summer festival.
+隣の人> 手伝[てつだ]う 人[ひと] が 減[へ]る 一方[いっぽう] です し 、 今年[ことし] は やめる しか ない と 思[おも]います 。|There are fewer and fewer helpers, so I think we have no choice but to stop this year.
+ミケ> おっしゃる こと は 分[わ]かります が 、 やめて しまう の は もったいない と 思[おも]います 。|I see what you mean, but I think it would be a shame to give it up.
+! 分[わ]かります が|Show you've listened first: おっしゃることは分かりますが….
+! もったいない|もったいない is a waste, or a shame.
+司会> では 、 どう すれば いい でしょう か 。|What should we do, then?
+ミケ> 規模[きぼ] を 小[ちい]さく して 、 学生[がくせい] に も 声[こえ] を かけて みて は どう でしょう か 。|How about making it smaller and asking students to help, too?
+! どう でしょう|Suggest something with …てはどうでしょうか.
+! 声[こえ] を かけ|声をかける is to approach or invite someone.
+隣の人> 若[わか]い 人[ひと] が 来[き]て くれる なら 、 話[はなし] は 別[べつ] です ね 。|If young people will come, that's a different matter.
+ミケ> 私[わたし] も 、 できる 限[かぎ]り お手伝[てつだ]い します 。|I'll help as much as I can, too.
+! 手伝[てつだ]い|お手伝いします is a humble offer.
+! できる 限[かぎ]り|できる限り is "as far as I can".
+? What is Mike's idea? | A smaller festival with student helpers | A bigger festival next year | A festival in another town
+= To a friend | 分[わ]かる けど 、 やめる の は もったいなく ない ？ | I get it, but wouldn't it be a shame to stop?
+@ n2-rumour | N2/In the news | うわさの しんそう | The truth about a rumour | question whether something is true | diner-room
+鈴木> 聞[き]きました ？ 駅前[えきまえ] の 食堂[しょくどう] 、 閉店[へいてん] する に 決[き]まって います よ 。|Have you heard? The diner by the station's bound to be closing down.
+ミケ> あんな に 混[こ]んで いる のに ？ ちょっと 信[しん]じがたい です ね 。|When it's that busy? I find that a little hard to believe.
+! 信[しん]じがたい|〜がたい is a formal "hard to".
+! 信[しん]じられ|信じられません is the everyday way to put it.
+鈴木> でも 、 昨日[きのう] から 「 休業[きゅうぎょう] 」 の 紙[かみ] が 貼[は]って ある ん です 。|But there's been a "closed" notice up since yesterday.
+ミケ> 休業[きゅうぎょう] だ から と いって 、 閉店[へいてん] する と は 限[かぎ]りません よ 。|Just because it's closed for now doesn't mean it's closing for good.
+! 限[かぎ]りません|〜とは限らない is "not necessarily".
+! 限[かぎ]らない|〜とは限らない is "not necessarily".
+鈴木> それ も そう です ね 。 直接[ちょくせつ] 聞[き]いて みましょう か 。|That's true, too. Shall we ask them ourselves?
+ミケ> そう しましょう 。 噂[うわさ] を 広[ひろ]める 前[まえ] に 、 確[たし]かめた ほう が いい です 。|Let's. It's better to check before we spread a rumour.
+! 確[たし]かめ|確かめる is to make sure.
+! ほう が いい|〜たほうがいい gives advice.
+? What does the notice actually say? | The diner is closed for now | The diner has gone bankrupt | The diner is moving
+= To a friend | え 、 嘘[うそ] でしょ ？ あんな に 混[こ]んでる のに 。 | What, seriously? When it's that busy?
+@ n2-household | N2/Money matters | かけいの みなおし | Going over the budget | discuss money calmly | home-room
+メイ> 今月[こんげつ] も 赤字[あかじ] だ よ 。 食費[しょくひ] が 特[とく]に ひどい 。|We're in the red again this month. The food bill's especially bad.
+ミケ> 魚[さかな] を 減[へ]らす くらい なら 、 服[ふく] を 我慢[がまん] する よ 。|I'd sooner go without clothes than cut down on fish.
+! 我慢[がまん]|我慢する is to go without, or to put up with.
+! くらい なら|AくらいならB: rather than A, I'd choose B.
+メイ> ミケ は もともと 服[ふく] を 買[か]わない でしょう 。|You never buy clothes in the first place.
+ミケ> ばれた か 。 じゃあ 、 収入[しゅうにゅう] に 応[おう]じて 、 食費[しょくひ] の 上限[じょうげん] を 決[き]めよう 。|You got me. All right, let's set a limit on food, based on what we earn.
+! 決[き]めよう|The volitional form suggests doing it together.
+! に 応[おう]じて|〜に応じて is "according to".
+メイ> それ が いい ね 。 弁当[べんとう] を 作[つく]れば 、 外食[がいしょく] も 減[へ]らせる し 。|Good idea. And we could eat out less if we made packed lunches.
+ミケ> 了解[りょうかい] 。 ただし 、 金曜日[きんようび] の 寿司[すし] だけ は 譲[ゆず]れない から ね 。|Deal. But Friday sushi is the one thing I won't give up.
+! 譲[ゆず]れない|譲れない is something you won't give way on.
+! だけ は|だけは singles out the one exception.
+? What will they try? | Making packed lunches | Giving up sushi | Selling clothes
+= At work | 予算[よさん] に 応[おう]じて 、 上限[じょうげん] を 決[き]めて は いかが でしょう か 。 | How about setting a limit to suit the budget?
+@ n2-complaint | N2/Selling and serving | クレームの たいおう | Handling a complaint | respond to an unhappy customer | konbini-till
+& 隣の人 | Customer
+隣の人> ちょっと 。 さっき 買[か]った お弁当[べんとう] に 、 箸[はし] が 入[はい]って いない ん です けど 。|Excuse me. There weren't any chopsticks with the lunch I just bought.
+ミケ> 大変[たいへん] 申[もう]し訳[わけ] ございません 。 すぐ に お持[も]ち いたします 。|I'm terribly sorry. I'll bring you some straight away.
+! 申[もう]し訳[わけ] ございません|To a customer, apologise with 申し訳ございません.
+! お持[も]ち|お持ちいたします is the humble "I'll bring it".
+隣の人> それ に 、 レジ で も 随分[ずいぶん] 待[ま]たされた ん です よ 。|And I was kept waiting for ages at the till, too.
+ミケ> お忙[いそが]しい ところ 、 ご不便[ふべん] を おかけ しました 。 今後[こんご] 、 気[き] を つけて まいります 。|I'm sorry for the trouble when you're so busy. We'll be more careful from now on.
+! おかけ|ご不便をおかけしました apologises for the trouble.
+! 今後[こんご]|今後 promises that things will be better from now on.
+隣の人> … まあ 、 丁寧[ていねい] に 言[い]って くれた から 、 いい です よ 。|…Well, you've been so polite about it, so never mind.
+ミケ> ありがとうございます 。 またの お越[こ]し を お待[ま]ち して おります 。|Thank you very much. We look forward to seeing you again.
+! お待[ま]ち|お待ちしております is the classic goodbye to customers.
+! お越[こ]し|お越し is a respectful word for coming.
+? What was the customer's second complaint? | A long wait at the till | Cold food | The wrong change
+~ Staff don't explain or argue first. They apologise, act, and only then explain.
+= To a friend | ごめん ごめん 、 すぐ 持[も]って くる ！ | Sorry, sorry, I'll get you some right now!
+@ n2-interview | N2/Education and learning | めんせつ | The interview | talk about your experience in an interview | office-room
+面接官> では 、 当社[とうしゃ] を 志望[しぼう] した 理由[りゆう] を お聞[き]かせ ください 。|Please tell us why you've applied to our company.
+ミケ> 留学[りゅうがく] を きっかけ に 、 鉄道[てつどう] の 仕事[しごと] に 興味[きょうみ] を 持[も]ちました 。|Studying abroad is what got me interested in working on the railways.
+! きっかけ|〜をきっかけに says what started it all.
+! 興味[きょうみ]|興味を持つ is to become interested.
+面接官> 学生[がくせい] 時代[じだい] に 、 特[とく]に 力[ちから] を 入[い]れた こと は 何[なん] です か 。|What did you put the most effort into as a student?
+ミケ> 駅[えき] の 案内[あんない] の ボランティア です 。 四年間[よねんかん] に わたって 続[つづ]けました 。|Volunteering as a station guide. I kept it up for four years.
+! に わたって|〜にわたって stresses how long it lasted.
+! 続[つづ]け|続けました shows that you stick at things.
+面接官> そこ から 何[なに] を 学[まな]びました か 。|What did you learn from it?
+ミケ> 相手[あいて] の 立場[たちば] に 立[た]って 考[かんが]える こと の 大切[たいせつ]さ を 学[まな]びました 。|I learned how important it is to put yourself in other people's shoes.
+! 立場[たちば]|相手の立場に立つ is to see things from someone else's side.
+! 学[まな]びました|学ぶ is to learn from experience.
+? How long did Mike volunteer? | Four years | Four months | Fourteen years
+= Telling a friend about it | 四年[よねん] も 続[つづ]けた んだ 、 すごい でしょ 。 | I kept it up for four whole years. Not bad, eh?
+@ n2-typhoon | N2/When disaster strikes | たいふうの まえに | Before the typhoon | prepare for a storm and urge someone to act | home-room
+大家さん> 明日[あした] の 台風[たいふう] 、 かなり 大[おお]きい よう です よ 。 準備[じゅんび] は して あります か 。|Tomorrow's typhoon looks like a big one. Are you prepared?
+ミケ> 水[みず] は 買[か]って あります が 、 ベランダ の 植木鉢[うえきばち] が まだ です 。|I've bought water, but I haven't dealt with the plant pots on the balcony.
+! 買[か]って あります|〜てあります says something is ready.
+! まだ です|まだです admits it isn't done yet.
+大家さん> 風[かぜ] で 飛[と]ばされたら 危[あぶ]ない から 、 中[なか] に 入[い]れて おいて ください 。|It'd be dangerous if they blew away, so please bring them in.
+ミケ> すぐ 入[い]れます 。 停電[ていでん] する 恐[おそ]れ も あります か 。|I'll bring them in now. Is there a risk of a power cut, too?
+! 恐[おそ]れ|〜恐れがある is the news-style "there's a risk of".
+! 停電[ていでん]|停電 is a power cut.
+大家さん> ない と は 言[い]えません ね 。 携帯[けいたい] の 充電[じゅうでん] も 忘[わす]れずに 。|I can't say there isn't. Don't forget to charge your phone, too.
+ミケ> はい 。 大家[おおや]さん も 、 一人[ひとり] で 無理[むり] を なさらないで ください 。|I won't. And please don't try to do too much on your own, either.
+! なさらない|なさらないでください is a respectful "please don't".
+! 無理[むり]|無理をする is to push yourself too hard.
+? What hasn't Mike done yet? | Brought in the plant pots | Bought water | Charged the phone
+= To a friend | 台風[たいふう] 来[く]る から 、 ベランダ の もの 、 中[なか] に 入[い]れとき な 。 | There's a typhoon coming, so bring your stuff in off the balcony.
+@ n2-screen | N2/Screens and data | ログイン できない | Locked out | explain a computer problem step by step | office-room
+電話> はい 、 情報[じょうほう] システム 部[ぶ] です 。|Hello, IT department.
+ミケ> パスワード を 変[か]えた とたん 、 ログイン できなく なって しまった の です が 。|I've been locked out ever since the moment I changed my password.
+! できなく なって|〜なくなってしまった says it used to work.
+! とたん|〜たとたん is "the moment that".
+電話> 画面[がめん] に は 、 何[なに] か 表示[ひょうじ] されて います か 。|Is there any message on the screen?
+ミケ> 「 しばらく お待[ま]ち ください 」 と 表示[ひょうじ] された まま 、 動[うご]きません 。|It's stuck on "Please wait a moment".
+! まま|〜たまま says a state hasn't changed.
+! 表示[ひょうじ]|表示される is to be shown on a screen.
+電話> 一度[いちど] 電源[でんげん] を 切[き]って みて ください 。 それ で 直[なお]らない よう でしたら 、 こちら から 伺[うかが]います 。|Try switching it off once. If that doesn't fix it, I'll come to you.
+ミケ> 電源[でんげん] を 入[い]れ直[なお]したら 、 直[なお]りました 。 お騒[さわ]がせ しました 。|It worked when I turned it off and on again. Sorry for the fuss.
+! 直[なお]りました|直る is for things that fix themselves, or end up fixed.
+! お騒[さわ]がせ|お騒がせしました is the phrase for a false alarm.
+? What fixed the computer? | Turning it off and on again | A new password | A visit from IT
+= To a friend | パスワード 変[か]えたら 、 入[はい]れなく なっちゃった 。 | I changed my password, and now I can't get in.
+@ n2-farewell | N2/Mind and heart | そうべつかい | A farewell party | give a short speech of thanks | diner-room
+司会> それでは 、 異動[いどう] される ミケさん から 、 一言[ひとこと] お願[ねが]いします 。|And now, a few words from Mike, who's moving to another office.
+ミケ> 本日[ほんじつ] は 、 このような 会[かい] を 開[ひら]いて いただき 、 ありがとうございます 。|Thank you for holding this party for me today.
+! いただき|〜ていただき is the formal way to thank people for doing something.
+! 本日[ほんじつ]|In speeches, 今日 becomes 本日.
+鈴木> ミケさん が いなく なる と 、 寂[さび]しくて なりません 。|I'll miss you terribly when you're gone, Mike.
+ミケ> 皆[みな]さん に 支[ささ]えられて 、 楽[たの]しく 働[はたら]く こと が できました 。|With your support, I've really enjoyed working here.
+! 支[ささ]え|支えられて is "supported by".
+! こと が できました|〜ことができました suits a speech.
+部長> 向[む]こう で も 、 体[からだ] に 気[き] を つけて ください 。|Take care of yourself over there.
+ミケ> 離[はな]れて も 、 皆[みな]さん の こと は 忘[わす]れません 。 お世話[せわ] に なりました 。|I won't forget you, even when I'm far away. Thank you for everything.
+! お世話[せわ] に なりました|The set phrase when you leave a job, a home or a team.
+! 忘[わす]れません|忘れません is a simple, warm promise.
+? Why is there a party? | Mike is moving to another office | Mike is retiring | It's Suzuki's birthday
+= To close friends | 今[いま] まで ありがとう 。 また 絶対[ぜったい] 集[あつ]まろう ね 。 | Thanks for everything. We've definitely got to meet up again.
+@ n2-lostluggage | N2/Traffic and transport | つぎの びんに かえたい | Changing a flight | sort out a cancelled journey | station-gate
+& 受付 | Airline desk
+受付> 大雪[おおゆき] の ため 、 札幌[さっぽろ] 行[ゆ]き は 全便[ぜんびん] 欠航[けっこう] と なって おります 。|All flights to Sapporo are cancelled because of heavy snow.
+ミケ> 明日[あした] の 朝[あさ] まで に 着[つ]かなければ ならない の です が 、 他[ほか] に 方法[ほうほう] は ない でしょう か 。|I have to be there by tomorrow morning. Is there no other way?
+! 方法[ほうほう]|Ask with 他に方法はないでしょうか.
+! なければ ならない|〜なければならない says you have no choice.
+受付> 新幹線[しんかんせん] は 、 函館[はこだて] まで なら 動[うご]いて おります 。|The bullet train is running, but only as far as Hakodate.
+ミケ> では 、 そちら に 変更[へんこう] します 。 航空券[こうくうけん] は 払[はら]い戻[もど]し して いただけます か 。|I'll switch to that, then. Can I have a refund on my air ticket?
+! 払[はら]い戻[もど]し|払い戻し is a refund for a ticket.
+! いただけます か|〜ていただけますか asks politely for a favour.
+受付> はい 。 手数料[てすうりょう] なし で 、 全額[ぜんがく] お返[かえ]し いたします 。|Yes. We'll refund the full amount, with no charge.
+ミケ> 助[たす]かります 。 領収書[りょうしゅうしょ] も お願[ねが]いできます か 。|That's a great help. Could I have a receipt, too?
+! 領収書[りょうしゅうしょ]|領収書 is a formal receipt, the kind you hand in at work.
+! お願[ねが]いできます|お願いできますか is a softer お願いします.
+? How will Mike travel? | By bullet train as far as Hakodate | By plane tomorrow | By bus to Sapporo
+= To a friend | 飛行機[ひこうき] 、 飛[と]ばない って 。 新幹線[しんかんせん] で 行[い]く しか ない わ 。 | They say the plane isn't flying. I'll have to take the bullet train.
