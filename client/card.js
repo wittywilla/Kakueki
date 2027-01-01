@@ -122,8 +122,8 @@ export function cardPage() {
   }
   // Something not owned yet opens at full size first, so nobody spends points by brushing the screen.
   function look(x) {
-    const need = x.days ? x.days - streak() : x.price - S.data.wallet.points, word = x.days ? `A gift for studying ${days(x.days)}. Only ${days(Math.max(0, need))} to go, and there's no rush.` : need > 0 ? `${x.price} pt. You need ${need} more, which is about ${Math.ceil(need / EARN.answer)} answers.` : `${x.price} pt. You have ${S.data.wallet.points.toLocaleString()}.`;
-    let close; const buy = !x.days && need <= 0 && h('button.btn.main.wide', { onclick: () => take(x, close) }, `Get it for ${x.price} pt`);
+    const need = x.days ? x.days - streak() : x.price - S.data.wallet.points, word = x.days ? `A gift for studying ${days(x.days)}. Only ${days(Math.max(0, need))} to go, and there's no rush.` : need > 0 ? `${x.price} points. You need ${need} more, which is about ${Math.ceil(need / EARN.answer)} answers.` : `${x.price} points. You have ${S.data.wallet.points.toLocaleString()}.`;
+    let close; const buy = !x.days && need <= 0 && h('button.btn.main.wide', { onclick: () => take(x, close) }, `Get it for ${x.price} points`);
     close = sheet(x.name, h('h2', x.name), tilted(x.type === 'design' ? icCard(x.id) : icCard(undefined, x.id)), h('p.look', word), buy);
   }
   const shelf = (type, title) => h('section', h('h2', title), h('div', { class: 'shelf shelf-' + type }, SHOP.filter(x => x.type === type).map(x => {
@@ -157,7 +157,7 @@ export function cardPage() {
   const cal = () => calendar(view, step => { view = new Date(view.getFullYear(), view.getMonth() + step, 1); const old = page.querySelector('.calhead').parentNode, fresh = cal(); old.replaceWith(fresh); const b = fresh.querySelector(`[data-step="${step}"]`); (b.disabled ? fresh.querySelector('.calnav:not(:disabled)') : b)?.focus({ preventScroll: true }); });
   function render() {
     const n = streak(), [box, ...below] = gate();
-    page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points never expire, and you don\'t lose anything for taking a day off.'))),
+    page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points are earned by studying, never bought. They don\'t expire, and you don\'t lose anything for taking a day off.'))),
       h('section.panel', h('h2', `${days(n)} of study`), h('p.muted', 'This number only ever goes up. If you take a break, that\'s just a transfer (', h('span', { lang: 'ja' }, '乗り換え'), '), and we\'ll be here when you get back.'), giftLine()),
       cal(), shelf('design', 'Card designs'), shelf('hat', "Mike's wardrobe"));
   }
