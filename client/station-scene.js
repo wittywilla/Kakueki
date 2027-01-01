@@ -132,6 +132,8 @@ export function stationScene({ line = 'N5', onTap, onChange, onTrain, things = [
   const wake = () => { const on = live && !document.hidden && inView; if (on === awake) return; awake = on; world.classList.toggle('asleep', !on); if (on) again(); else { clearTimeout(timer); for (const f of folk.values()) { f.move?.cancel(); f.move = null; } } }; let inView = true;
   const eye = new IntersectionObserver(es => { inView = es.at(-1).isIntersecting; wake(); }), fit = new ResizeObserver(size), less = matchMedia('(prefers-reduced-motion: reduce)'), lessNow = () => { slow = less.matches; again(); };
   document.addEventListener('visibilitychange', wake); less.addEventListener('change', lessNow); eye.observe(view); fit.observe(view);
+  // While a problem report is open everything stands still. Afterwards, everyone is where they should be by now.
+  const afterHold = e => { if (!e.detail && awake) again(); }; addEventListener('kk-hold', afterHold);
   const start = () => { size(); wake(); tick(); };
   return {
     el: view, start, look, minute, day: today, react: (id, name) => react(folk.get(id).body, name),
@@ -142,7 +144,7 @@ export function stationScene({ line = 'N5', onTap, onChange, onTrain, things = [
     hold(id) { const m = minute(), s = plan(id, m); if (s.off) return null; const at = spotOf(s, m), sit = s.do !== 'walk'; held1 = id; over.set(id, { hold: { ...s, do: sit ? (ASLEEP.has(s.do) || s.do === 'chat' ? 'stand' : s.do) : 'stand', x: at.x, y: at.y, from: m, to: Infinity, at: s.at, food: s.food } }); tick(); return s; },
     release() { const id = held1; if (!id) return; held1 = null; const o = over.get(id), m = minute(); if (!o?.hold) return; const steps = rejoin(today(), id, o.hold, m + .03); steps.unshift({ ...o.hold, from: m, to: steps[0]?.from ?? m + .03 }); over.set(id, { steps }); tick(); },
     wave(id, on) { folk.get(id).el.classList.toggle('st-hi', on); if (on) react(folk.get(id).body, 'wave'); },
-    stop() { live = false; awake = false; clearTimeout(timer); eye.disconnect(); fit.disconnect(); document.removeEventListener('visibilitychange', wake); less.removeEventListener('change', lessNow); },
+    stop() { live = false; awake = false; clearTimeout(timer); removeEventListener('kk-hold', afterHold); eye.disconnect(); fit.disconnect(); document.removeEventListener('visibilitychange', wake); less.removeEventListener('change', lessNow); },
   };
 }
 export const timeText = m => `${(m / 60 | 0) % 24}:${String(m % 60 | 0).padStart(2, '0')}`;

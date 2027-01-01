@@ -2,13 +2,14 @@
 import { h, fill, jp } from './core.js';
 import { LEVELS } from './talks.js';
 import { tutorNote } from './tutor.js';
-import { stationScene, timeText, DEST } from './station-scene.js';
+import { stationScene, timeText, DEST, lightAt } from './station-scene.js';
 import { PEOPLE } from './station-people.js';
 import { WHO, nextTrains, partOf } from './station-life.js';
 import { onlyJa, setOnlyJa, chooseLevel, LEVEL_NAMES, WORDS, whenJa, trainsJa, awayJa, calledJa } from './station-ja.js';
 import { talk, W, busy, faceOf, nameOf, memory, remember, levelNow, talksHere, moment } from './station-talk.js';
 import { trainSound, hello, munch, walksOff, background, backgroundAt } from './station-sound.js';
 import { KINDS } from './art.js';
+import { here } from './where.js';
 
 const KIND = { local: 'Local', semi: 'Semi-express', express: 'Express' }, PART = { morning: 'morning', day: 'afternoon', evening: 'evening', night: 'night' };
 const back = { home: 'home', diner: 'in the diner', office: 'in the station office' };
@@ -23,6 +24,9 @@ export function stationPage(page) {
   const people = h('ul.st-list'), away = h('ul.st-away'), awayBox = h('details.st-gone', h('summary', W('out', 'Out just now')), away), trains = h('p.st-trains'), when = h('p.muted.st-when'), visitor = h('div.st-visitor', { role: 'status' }), strip = h('div.st-strip', trains, visitor), desk = h('div.st-desk'), rows = new Map(); let talking = null, alive = true, timers = [];
   const scene = stationScene({ line: levelNow(), extras, onTap: id => start(id), onChange: () => draw(), onTrain: what => !talking && trainSound(what) });
   const nowFor = id => { const s = scene.now(id), d = scene.day(); return { seg: s, do: s.do, m: scene.minute(), season: d.season, key: d.key }; };
+
+  // For a problem report: the season and light, and which conversation. Only the app's own names for things, never what somebody told anyone here.
+  const spot = (more = {}) => { const d = new Date(), { season } = scene.day(); here(null); here({ area: 'my-station', title: 'My Station', level: levelNow(), scene: `${season}, ${lightAt(season, d.getHours() + d.getMinutes() / 60)}`, ...more }); };
 
   // ---- the list ----
   // Rows stay where they are while people move about, so nothing jumps away from a finger or a screen reader.
@@ -40,9 +44,9 @@ export function stationPage(page) {
   const list = h('div.st-people', h('h2', W('here', 'Who’s here')), people, awayBox);
   function start(id, came = false) {
     if (talking === id) return; if (!talksHere().length) return void fill(visitor, h('p', W('none', 'Nobody has anything to say yet. Connect once to get the newest course.'))); if (talking) stop(false); calling(null); const seg = scene.hold(id); if (!seg) return; talking = id;
-    const ok = talk(desk, { id, now: { ...nowFor(id), seg, do: seg.do }, came, react: scene.react, done: () => stop() }); if (!ok) { stop(); return; } hello(id); if (seg.do === 'eat') later(() => talking === id && munch(), 700); list.hidden = strip.hidden = true; page.classList.add('talking'); requestAnimationFrame(() => scene.see(id)); if (desk.getBoundingClientRect().top > innerHeight * .8) desk.scrollIntoView({ block: 'nearest' });
+    const ok = talk(desk, { id, now: { ...nowFor(id), seg, do: seg.do }, came, where: (talk, step, of) => spot({ id: talk, type: 'conversation', step, of }), react: scene.react, done: () => stop() }); if (!ok) { stop(); return; } hello(id); if (seg.do === 'eat') later(() => talking === id && munch(), 700); list.hidden = strip.hidden = true; page.classList.add('talking'); requestAnimationFrame(() => scene.see(id)); if (desk.getBoundingClientRect().top > innerHeight * .8) desk.scrollIntoView({ block: 'nearest' });
   }
-  function stop(focus = true) { const id = talking; talking = null; scene.release(); desk.replaceChildren(); list.hidden = strip.hidden = false; page.classList.remove('talking'); draw(); if (focus) (rows.get(id)?.li.isConnected ? rows.get(id).b : scene.el).focus({ preventScroll: true }); if (id && focus) later(() => !talking && scene.now(id).do === 'walk' && walksOff(id), 2200); }
+  function stop(focus = true) { const id = talking; talking = null; scene.release(); desk.replaceChildren(); list.hidden = strip.hidden = false; page.classList.remove('talking'); spot(); draw(); if (focus) (rows.get(id)?.li.isConnected ? rows.get(id).b : scene.el).focus({ preventScroll: true }); if (id && focus) later(() => !talking && scene.now(id).do === 'walk' && walksOff(id), 2200); }
 
   // ---- somebody comes over ----
   // Once in a while, and never twice close together. It sits in its own space under the picture, goes away by itself, and means nothing if it's ignored.
@@ -54,11 +58,11 @@ export function stationPage(page) {
   function come() { const l = scene.here().filter(id => scene.visible(id) && !['sleep', 'nap', 'sunbathe', 'charge', 'walk', 'chat', 'wait', 'serve', 'order'].includes(scene.now(id).do)); if (!talking && !caller && !document.hidden && l.length && Date.now() - lastCame > 6 * 60000 && talksHere().length) { lastCame = Date.now(); calling(l[Math.random() * l.length | 0]); } later(come, 45000); }
   later(come, 25000 + Math.random() * 20000);
 
-  const level = h('label.st-level', W('level', 'Level'), ' ', h('select', { onchange: e => { const m = memory(); m.level = e.target.value; remember(m); chooseLevel(m.level); fill(note, noteFor(m.level)); } }, ['NEW', ...LEVELS].map(l => h('option', { value: l, selected: l === levelNow() }, LEVEL_NAMES[l]?.[ja ? 0 : 1] || l)))), note = h('div', noteFor(levelNow()));
+  const level = h('label.st-level', W('level', 'Level'), ' ', h('select', { onchange: e => { const m = memory(); m.level = e.target.value; remember(m); chooseLevel(m.level); fill(note, noteFor(m.level)); spot(); } }, ['NEW', ...LEVELS].map(l => h('option', { value: l, selected: l === levelNow() }, LEVEL_NAMES[l]?.[ja ? 0 : 1] || l)))), note = h('div', noteFor(levelNow()));
   // Turning English off or on draws the page again in the other language.
   const only = h('button.st-only', { type: 'button', role: 'switch', 'aria-checked': String(ja), onclick: () => { setOnlyJa(!ja); leave(); stationPage(page); page.querySelector('.st-only').focus({ preventScroll: true }); } }, h('i', { 'aria-hidden': 'true' }), h('span', h('b', { lang: 'ja' }, jp('日本語[にほんご] だけ')), !ja && h('small', 'Japanese only')));
   if (ja) { scene.el.setAttribute('aria-label', '駅の絵。矢印キーで左右に動きます。'); scene.el.lang = 'ja'; }
-  fill(page, h('header.st-head', h('div', h('h1', W('title', 'My Station')), when), h('div.st-opts', level, only)), scene.el, h('div.st-under', strip, desk, list, note)); scene.start(); draw(); const clockTick = setInterval(() => !document.hidden && draw(), 20000);
+  fill(page, h('header.st-head', h('div', h('h1', W('title', 'My Station')), when), h('div.st-opts', level, only)), scene.el, h('div.st-under', strip, desk, list, note)); scene.start(); draw(); spot(); const clockTick = setInterval(() => !document.hidden && draw(), 20000);
   const leave = () => { alive = false; background(null); scene.stop(); timers.forEach(clearTimeout); clearInterval(clockTick); document.body.classList.remove('at-station'); removeEventListener('hashchange', leave); }; setTimeout(() => alive && addEventListener('hashchange', leave));
 }
 // The way in from the map.

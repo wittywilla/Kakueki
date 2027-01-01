@@ -43,7 +43,7 @@ export async function moment(id) { if (!STATION_SCENES.includes(id) || S.data.sc
 // ---- on screen ----
 export const faceOf = (id, mood = 'happy') => { const e = h('span.st-face', { 'aria-hidden': 'true' }); if (id === 'mike') { const m = mike(mood, 64); m.removeAttribute('role'); m.removeAttribute('aria-label'); e.append(m); } else { e.innerHTML = portrait(id); } return e; }; // only ever our own drawings
 export const nameOf = id => [h('span', { lang: 'ja' }, J(PEOPLE[id].ja, false)), !onlyJa() && [' ', h('small', PEOPLE[id].en)]];
-export function talk(box, { id, now, came = false, react: scene, done }) {
+export function talk(box, { id, now, came = false, where, react: scene, done }) {
   const ja = onlyJa(), m = memory(), level = levelNow(m), t = choose(talksHere(), id, level, { ...now, came, at: Date.now() }, m); if (!t) return false;
   const said = [], log = h('div.st-log', { role: 'log', 'aria-label': ja ? '話したこと' : 'What was said' }), face = faceOf(id), foot = h('div.st-foot'), title = h('h2.st-name', { tabindex: -1 }, nameOf(id)), easy = level === 'NEW' && !ja, KEEP = level === 'NEW' ? 'enNew' : 'en'; let en = !ja && (m[KEEP] ?? level === 'NEW'); // newcomers start with English showing
   const sounds = l => easy && h('span.st-romaji', { lang: 'ja-Latn', 'aria-hidden': 'true' }, romaji(l.jp));
@@ -53,7 +53,7 @@ export function talk(box, { id, now, came = false, react: scene, done }) {
   const show = () => foot.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   let at = 0;
   const on = () => {
-    while (at < t.steps.length && !t.steps[at].pick) line(t.steps[at++]); const s = t.steps[at]; if (!s) return end(); at++;
+    while (at < t.steps.length && !t.steps[at].pick) line(t.steps[at++]); const s = t.steps[at]; where?.(t.id, Math.min(at + 1, t.steps.length), t.steps.length); if (!s) return end(); at++;
     fill(foot, h('div.opts', { role: 'group', 'aria-label': ja ? '何と言いますか' : 'What do you say?' }, s.pick.map(o => h('button.opt', { type: 'button', onclick: () => { noise = false; line(o, true); if (o.keep) { const k = memory(); if (!k.knows.includes(o.keep)) { k.knows.push(o.keep); remember(k); } } for (const x of o.reply || []) line(x); on(); foot.querySelector('button')?.focus({ preventScroll: true }); show(); } }, h('span', J(o.jp, false), sounds(o), !ja && h('span.tr', o.en))))));
   };
   const end = () => {
