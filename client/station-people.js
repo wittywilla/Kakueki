@@ -28,7 +28,8 @@ const apron = (q, edge) => p('M-15 58q0-30 15-30t15 30z', q) + p('M-9 30q9 5 18 
 // The speed lines are only for when Maimai's really moving, and the foot is smooth underneath.
 const snail = () => staffArt('maimai').replace(/<path (?=d="M-58 30h-12)/, '<path class="st-whoosh" ').replace('q10 2 12 16z', 'q16 4 12 16z');
 const LOOK = {
-  penda: () => staffArt('penda'), ponkotsu: () => staffArt('ponkotsu'),
+  penda: () => staffArt('penda').replace(/<rect x="36" y="22" width="14"[\s\S]*?(?=<ellipse cx="0" cy="-8")/, '<g class="st-mug">$&</g>'), // put away whenever something else is held
+  ponkotsu: () => staffArt('ponkotsu'),
   // Walking left, Maimai turns round, and the sign on the shell still reads the right way.
   maimai: left => (left ? `<g transform="scale(-1 1)">${snail().replace('<text ', '<text transform="translate(-36 0) scale(-1 1)" ')}</g>` : snail()),
   mimi: () => dressed('rabbit', { dye: { '#9A78B5': '#E2708C' }, feet: '#CFC4BE', front: p('M-7 30L0 44L7 30z', '#FFFFFF') + ln('M0 44v13', '#B94A68', 1.6) + p('M0 32l-8-4v9zM0 32l8-4v9z', '#2F7FC1') + c(3.5, 50, 1.4, '#FFFFFF') }),

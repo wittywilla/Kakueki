@@ -13,7 +13,7 @@ export const WIDTH = 2400, START = 240, END = 1680;
 const S = (at, ...list) => list.map(([x, y]) => ({ x, y, at }));
 export const SPOTS = {
   bench: S('bench', [1470, 332], [1532, 332], [1743, 332], [1807, 332]), townbench: S('townbench', [608, 334], [670, 334]),
-  table: S('table', [1268, 346], [1208, 362]), order: S('kiosk', [1080, 348]), counter: S('counter', [1142, 322]), vending: S('vending', [1326, 342]),
+  table: S('table', [1296, 346], [1238, 354]), order: S('kiosk', [1080, 348]), counter: S('counter', [1142, 322]), vending: S('vending', [1354, 342]),
   platform: S('platform', [1596, 352], [1870, 352], [2128, 350], [2190, 358]),
   edge: S('platform', [1662, 340], [1934, 340], [2064, 340]), gates: S('gates', [838, 350], [900, 362]), booth: S('gates', [960, 334]), board: S('board', [1020, 344]),
   tree: S('tree', [544, 350], [734, 352]), street: S('street', [264, 352], [480, 358]), dinerfront: S('dinerfront', [376, 344]), garden: S('garden', [202, 342]), plug: S('plug', [1010, 336]), cushion: S('cushion', [786, 338]),
