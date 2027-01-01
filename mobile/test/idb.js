@@ -8,7 +8,7 @@ export function fakeIdb() {
   function open(name, version) {
     const req = {}; setTimeout(() => {
       let d = dbs.get(name); if (d && d.version > version) { req.error = Object.assign(new Error('newer'), { name: 'VersionError' }); return req.onerror?.(); } const old = d?.version || 0; if (!d) dbs.set(name, d = { version: 0, stores: new Map(), line: [] });
-      const con = { closed: false, close() { this.closed = true; }, createObjectStore(n, { keyPath } = {}) { const s = { keyPath, rows: new Map(), idx: {} }; d.stores.set(n, s); return { createIndex: (i, p) => { s.idx[i] = p; } }; }, transaction(names, mode) { if (this.closed) throw Object.assign(new Error('closing'), { name: 'InvalidStateError' }); return begin(d, mode); } };
+      const con = { closed: false, objectStoreNames: { contains: n => d.stores.has(n) }, close() { this.closed = true; }, createObjectStore(n, { keyPath } = {}) { const s = { keyPath, rows: new Map(), idx: {} }; d.stores.set(n, s); return { createIndex: (i, p) => { s.idx[i] = p; } }; }, transaction(names, mode) { if (this.closed) throw Object.assign(new Error('closing'), { name: 'InvalidStateError' }); return begin(d, mode); } };
       me.last = con; req.result = con; if (old < version) { d.version = version; req.onupgradeneeded?.({ oldVersion: old }); } req.onsuccess?.();
     }); return req;
   }

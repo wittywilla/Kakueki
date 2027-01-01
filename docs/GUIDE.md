@@ -288,9 +288,9 @@ On a server, you confirm with your password. Kakueki for phones and tablets has 
 
 **If you share a server,** its owner chooses how each of these works. They can let you do it yourself, ask you to send them a request, or turn it off. If you've sent a request, Settings shows that it's waiting, and you can withdraw it.
 
-**If you've connected the app to a server,** there are two copies: one on the server, and one on your device from before you connected. The screen says which one you're erasing. To erase both, do it on the server, then disconnect and do it on the device.
+**If you've connected the app to a server,** your progress is in both places. **Reset my progress** starts you again in both, and on your other devices when they next sync. Deleting is one place at a time: one button deletes your account on the server, and another erases everything on this device. Use both to remove it all.
 
-**Other devices:** a reset counts for all of them. Answers they hadn't sent yet are erased too, even ones you gave offline after the reset.
+**Other devices:** a reset counts for all of them. In a browser, answers they hadn't sent yet are erased too, even ones you gave offline after the reset. The full app asks you about those first.
 
 **Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them. While there is one, the owner can use it to bring your data back.
 

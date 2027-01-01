@@ -9,8 +9,8 @@ import { recentLog, scrub } from './log.js';
 import { MODES } from './erase.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, refresh, course, voice, recordings, listening, extras, held = [], controls, envSignup, github, secure = false, address = () => null }) {
-  const backups = createBackups(db, dataDir), bring = createBringBack({ db, tx, Fail }), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
+export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null }) {
+  const backups = createBackups(db, dataDir), bring = createBringBack({ db, tx, Fail, apart }), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
   const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';

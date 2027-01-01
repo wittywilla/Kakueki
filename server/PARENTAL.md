@@ -79,15 +79,15 @@ Every route answers JSON and needs a sign-in on a server. Where a **view** is gi
 | Lock | Routes |
 |---|---|
 | `account` | `logout`, `password`, `recovery-code` |
-| `restore` | `join` with `how: 'replace'`, and `restore` in the app. Looking at a file first (`check`) is free |
-| `server` | `join/ticket` with `to`, `carry`, and every `/api/admin/` route on an account with controls, apart from looking, unlocking, the nearby list and the voice's progress |
+| `restore` | `join` with `how: 'replace'` or `'undo'`, `sync/undo`, and `restore` in the app. Looking at a file first (`check`) is free |
+| `server` | `sync/take` with a `link`, `sync/link` with `link: null`, and every `/api/admin/` route on an account with controls, apart from looking, unlocking, the nearby list and the voice's progress |
 | `level` | `known`, and the settings above |
 | `reports` | `report` |
 | `import` | Covered by `server` for the owner's lessons. Anything new that takes in a file asks for it |
 | `reset`, `delete` | `erase`, with the same `what`. See [ERASING.md](ERASING.md) |
 | `links` | The page only |
 
-`join` with `how: 'combine'` is free, so syncing works for a child. Settings that are covered by a lock keep the value they had, unless it's open.
+`join` with `how: 'combine'` is free, and so are `carry` and everything else about syncing, so it works for a child. The page asks for `restore` before it takes the server's copy by choice. A device that only follows one, after a reset or a replacement elsewhere, doesn't ask. Things marked as known are let in when they're synced, because the device they come from has asked already. Settings that are covered by a lock keep the value they had, unless it's open.
 
 ## The owner
 
@@ -104,12 +104,12 @@ Every route answers JSON and needs a sign-in on a server. Where a **view** is gi
 
 ## When a device meets a server
 
-**The stricter wins:** the locks of both, and the easier `most`. The device's page does this when it connects, after progress is combined and before the app moves to the server. It looks at both sides afresh each time, so trying again after a lost connection is safe:
+**The stricter wins:** the locks of both, and the easier `most`. The device's page does this when it connects, after progress is combined. It looks at both sides afresh each time, so trying again after a lost connection is safe:
 
 1. Both on: each sends the other its choices with `controls/stricter`. Both keep their own PIN.
 2. Only the device: it asks for its PIN and sends the same `salt`, `key` and `codeHash` to the server with `controls/on`.
 3. Only the server: it asks for the account's PIN, then turns on the same controls on the device.
 
-Afterwards they don't change each other, apart from getting stricter at the next connection. Leaving a server needs the PIN. `join/ticket` with `to: 'leave'` or `'change'` checks that, and the ticket then opens things for the new sign-in, so nobody is asked twice.
+Afterwards they don't change each other, apart from getting stricter at the next connection. Disconnecting from a server needs the PIN. So does putting one copy in place of the other, on each side that changes. If both have the same PIN, it's asked for once.
 
 Restoring an older copy of a server's database puts back the controls that were there just before, for every account with the same name and date of joining.

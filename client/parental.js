@@ -161,6 +161,12 @@ function forgot(page, view) {
 // ask: how the server is spoken to. Gives back 'pin' if the account there needs its PIN first.
 export const theirs = async ask => { try { return await ask('controls'); } catch (e) { if (e.status === 404) return { on: false }; throw e; } };
 export async function openTheirs(ask, view, pin) { const key = await passwordKey(pin, view.salt), now = await ask('controls/open', { key }); return { ...now, key }; }
+// The same question as askFirst, for the account on the connected server. Usually it's the same PIN, so it isn't asked for twice.
+export async function askTheirs(ask, lock, where) {
+  const view = await theirs(ask); if (!view.on || !isLocked(view, lock)) return 'free'; if (view.open > 0) return 'pin';
+  if (given?.salt === view.salt) try { await ask('controls/open', { key: given.key }); return 'pin'; } catch (e) { if (e.status !== 403) throw e; }
+  return new Promise(done => { let ok = false; const f = pinField('PIN'), close = box('A grown-up\'s turn', shutIt => [mike('conductor', 96), h('h2', 'A grown-up\'s turn'), h('p', `The account on ${where} has parental controls. Enter its PIN to ${WHAT[lock] || 'do this'}.`), pinForm('Continue', async () => { await openTheirs(ask, view, f.value); ok = true; close(); }, f.el, see(f)), h('button.btn.wide', { type: 'button', onclick: shutIt }, 'Not now')], () => done(ok && 'pin')); });
+}
 export async function meet(ask, there) {
   const mine = await api('controls'), now = await theirs(ask); let code = null; there = now.on ? { ...there, ...now, key: there.key } : now; // asked again, because an earlier try may have got this far
   if (!mine.on && !there.on) return { code }; if (!mine.on && !there.key) throw ours('Parental controls were just turned on for this account. Go back, then connect again.');

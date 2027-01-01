@@ -7,6 +7,12 @@ import { MANGA } from '../client/manga-data.js';
 // Everything progress can be attached to: items, plus j: for stories and quests, s: for manga and animated quests.
 export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id), ...spokenIds(c).map(id => 's:' + id)];
 // Conversations, radio episodes and newspaper articles. A copy of the course kept from an older version has none.
+// The little that saving progress needs to know about a course.
+export const slim = (c, moves) => ({
+  etag: c.etag, version: c.course.version, complete: c.complete, items: c.items.map(({ id, kind, level, script }) => ({ id, kind, level, script })), lessons: c.stations.flatMap(s => s.lessons), journeys: c.journeys.map(j => j.id), moves: [...moves],
+  endings: { ...Object.fromEntries(MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']])), ...Object.fromEntries(spokenIds(c).map(id => [id, ['done']])), ...Object.fromEntries(QUESTS.map(q => [q.id, Object.keys(q.endings)])) },
+  examInfo: Object.fromEntries(Object.entries(c.exams).map(([l, qs]) => [l, qs.reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
+});
 export const spokenIds = c => [...(c.spoken?.talks || []), ...(c.spoken?.radio || []), ...(c.spoken?.news || []), ...(c.spoken?.briefs || [])].map(t => t.id);
 export const nameOf = i => i.word || i.phrase || i.char || i.title;
 
@@ -80,6 +86,7 @@ export function applyMoves(db, moves, dataDir) {
   try {
     for (const [t, col, a, b] of jobs) {
       if (t === 'cards') db.prepare('DELETE FROM cards WHERE item=?1 AND EXISTS(SELECT 1 FROM cards o WHERE o.user=cards.user AND o.skill=cards.skill AND o.item=?2 AND o.s>cards.s)').run(b, a);
+      if (t === 'journeys') db.prepare('DELETE FROM journeys WHERE id=?1 AND EXISTS(SELECT 1 FROM journeys o WHERE o.user=journeys.user AND o.id=?2 AND o.best*max(journeys.total,1)>journeys.best*max(o.total,1))').run(b, a);
       if (t === 'writing') db.prepare('DELETE FROM writing WHERE item=?1 AND EXISTS(SELECT 1 FROM writing o WHERE o.user=writing.user AND o.item=?2 AND o.stage>writing.stage)').run(b, a);
       db.prepare(`UPDATE OR IGNORE ${t} SET ${col}=? WHERE ${col}=?`).run(b, a); db.prepare(`DELETE FROM ${t} WHERE ${col}=?`).run(a);
     }

@@ -3,9 +3,10 @@ import { DatabaseSync } from 'node:sqlite';
 import { newEra } from './erase.js';
 
 // Never taken from a backup: who's signed in, and reports, which are the owner's to keep or delete.
+// Nor what devices have synced: that's about how things are now, and it's noted again as rows come back.
 // For someone who's still here, what was agreed since stays as it is: parental controls, what they've already moved in from the full app, and requests to erase something.
-const SKIP = new Set(['sessions', 'reports', 'erasures']), STAY = new Set(['controls', 'joins']), id = n => `"${n.replace(/"/g, '""')}"`;
-export function createBringBack({ db, tx, Fail }) {
+const SKIP = new Set(['sessions', 'reports', 'erasures', 'changes', 'synced', 'setting_times', 'outbox', 'following']), STAY = new Set(['controls', 'joins']), id = n => `"${n.replace(/"/g, '""')}"`;
+export function createBringBack({ db, tx, Fail, apart = () => {} }) {
   const cols = (d, t) => d.prepare(`PRAGMA table_info(${id(t)})`).all();
   // Every table with a "user" column belongs to people, so a table added later comes along by itself.
   const tables = d => d.prepare("SELECT name FROM sqlite_master WHERE type='table'").all().map(t => t.name).filter(t => !SKIP.has(t) && cols(d, t).some(c => c.name === 'user'));
@@ -42,7 +43,7 @@ export function createBringBack({ db, tx, Fail }) {
             const c = cols(db, t), key = c.filter(x => x.pk), own = key.length === 1 && key[0].type === 'INTEGER' && key[0].name !== 'user' ? [key[0].name] : []; // a row number of its own is given out afresh
             put(t, d.prepare(`SELECT * FROM ${id(t)} WHERE user=?`).all(u.id).map(r => ({ ...r, user: me })), own);
           }
-          return { id: me, name, back: !now };
+          if (now) apart(me); return { id: me, name, back: !now }; // a desktop app that's connected to a server asks which copy to keep
         });
       } catch (e) { if (!e.status) console.error('Bringing someone back from a backup failed: ' + e.message); throw e.status ? e : new Fail(400, 'They couldn\'t be brought back from that backup, so nothing was changed. The log has the details.'); } finally { d.close(); }
     },

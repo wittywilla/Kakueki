@@ -55,8 +55,8 @@ export async function api(path, body, asked) {
   const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
   const data = await r.json().catch(() => ({}));
   if (r.status === 423 && data.need === 'pin' && onLocked && !asked && await onLocked(data.lock)) return api(path, body, true);
-  if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status === 409 && data.reset) dispatchEvent(new Event('kk-reset')); else if (r.status !== 401 && r.status !== 423) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
-  return data;
+  if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status === 409 && data.reset) dispatchEvent(new Event('kk-reset')); else if (r.status !== 401 && r.status !== 423 && !/^(sync|carry|join)/.test(path)) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
+  if (body) dispatchEvent(new CustomEvent('kk-saved', { detail: path })); return data; // client/sync.js sends it on
 }
 const store = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
 // The course is too big for localStorage in Safari, which stops at 5 MB, so it has a database of its own.
@@ -206,7 +206,7 @@ export async function speak(text, opt = {}) {
 const once = new Set(), tell = t => { if (!once.has(t)) { once.add(t); toast(t); } };
 async function speakNow(text, opt) {
   if (!vox.voices.length) { tell(S.user?.inside ? 'This copy of Kakueki doesn\'t have its voice.' : S.user?.owner ? `${S.user.desktop ? 'Kakueki\'s voice isn\'t here yet' : 'The voice isn\'t on your server yet'}. You can add it in Settings.` : 'The voice isn\'t on this server yet. Its owner can add it.'); return false; }
-  if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
+  if (!/[\p{L}\p{N}]/u.test(text)) return true; /* "…" is a silence, not a missing line */ if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
   tell(navigator.onLine || S.user?.inside ? 'This line can\'t be read aloud yet.' : 'You\'re offline. Only lines you\'ve heard before can be read aloud.'); return false;
 }
 export const hush = () => { reading?.end(); stopPlayer?.(false); };

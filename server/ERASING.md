@@ -17,6 +17,13 @@ What belongs to a person, who may erase it, and the routes and storage behind bo
 | writing | writing practice | Deleted | Deleted |
 | wallet | study days, goals, gifts, purchases. Points and streaks come from here. | Deleted | Deleted |
 | exams | practice tests | Deleted | Deleted |
+| express | records in Express challenges, and places on the leaderboard | Deleted | Deleted |
+| express_runs | races that have started or finished | Deleted | Deleted |
+| changes | which rows changed, for syncing. Its keys say what was studied. | Deleted after all the others, because deleting those adds to it. Then `settings` is saved, which puts in the one row devices need. | Deleted |
+| synced | ids of what devices have sent | Deleted | Deleted |
+| setting_times | when each setting was last changed | Deleted | Deleted |
+| outbox | desktop app: what its own server hasn't had yet | Deleted | Deleted |
+| following | desktop app: the server it's connected to, its lessons and its recordings | Deleted, so it's disconnected | Deleted |
 | stamps | the stamp book, with stamps the owner gave them. | Deleted | Deleted |
 | joins | backups made when an app connected | `before` becomes null, rows stay | Deleted |
 | reports | problem reports they sent | Stay | Deleted |
@@ -27,17 +34,17 @@ Any other table with a `user` column is emptied by both. A new table needs `user
 
 **Pictures on stamps:** `stamp_pictures` has each picture once. Those that only this person's stamps used are deleted with them, straight away. Ones in the owner's designs, or in someone else's book, stay.
 
-**Not anyone's tables:** `secrets`, `stamp_designs`, `stamp_pictures`. The last two are the owner's work for everyone. They go only when the one person in a desktop app deletes their account.
+**Not anyone's tables:** `secrets`, `sync_seq`, `stamp_designs`, `stamp_pictures`. The last two are the owner's work for everyone. They go only when the one person in a desktop app deletes their account.
 
 **Not anyone's files,** in the data folder: `server.json`, `lessons*`, `imported.json`, `last-good-course.json`, `voice/` (course lines made by a voice engine), `recordings/`, `listening/` and `engines/`. What people say into the microphone is never saved. The log is kept in memory only, and has no names.
 
-**In memory:** wrong guesses, connection attempts and connection tickets for the account are forgotten on deletion. Account numbers are used again, so a ticket left behind would sign someone in to the next person's account.
+**In memory:** wrong guesses, and how often an account has connected and synced, are forgotten on deletion, because account numbers are used again.
 
 **In `backups/`:** whole copies of the database. Nothing is taken out of them. `auto-…` are the daily ones: the newest 7 are kept while daily backups are on. All others stay until the owner deletes them: `manual-`, `before-update-`, `before-restore-`, `before-removal-`, `before-return-`, `before-course-change-`. Restoring one brings the person's data back, and so does bringing back just that person (`server/bringback.js`), which gives them a new `era`, so a device that hasn't heard can't add anything from before.
 
-**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>`, `kk-today-<name>` and `kk-later-<name>` (not sent yet), `kk-deck`, and `kk-content` (the course, from older versions). The device that did it clears them. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared. Everything else there is about the device, and listed as `DEVICE` in `test/erase.test.js`, which fails for a new one until it's in either list.
+**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>`, `kk-today-<name>`, `kk-later-<name>` and `kk-express-<name>` (not sent yet), `kk-ghosts-<name>` (your own best races, to run against), `kk-deck`, and `kk-content` (the course, from older versions). The device that did it clears them. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared. Everything else there is about the device, and listed as `DEVICE` in `test/erase.test.js`, which fails for a new one until it's in either list.
 
-**In the app with everything inside:** every store in `KEYS` in `mobile/inside/store.js` is emptied by both. In `about`, a reset keeps `settings`, `course` and `controls`, and deleting keeps `course`.
+**In the app with everything inside:** every store in `KEYS` in `mobile/inside/store.js` is emptied by both. In `about`, a reset keeps `settings`, `course` and `controls`, and deleting keeps `course`. Everything else there goes: backups, the connection to a server, its lessons and its recordings.
 
 ## Really gone
 
@@ -45,14 +52,15 @@ Any other table with a `user` column is emptied by both. A new table needs `user
 
 ## The era
 
-`users.era TEXT`, `users.era_at INTEGER` and `users.era_why TEXT` (`reset`, or `replaced` when a person is brought back from a backup). A new account gets a random era of 16 letters a to f and digits. Accounts from before this have null, which is `''` everywhere. A reset sets a new one, and `era_at` to the time in milliseconds.
+`users.era TEXT`, `users.era_at INTEGER` and `users.era_why TEXT` (`reset`, or `replaced` when a person is brought back from a backup, or one copy took the place of another). A new account gets a random era of 16 letters a to f and digits. Accounts from before this have null, which is `''` everywhere. A reset sets a new one, and `era_at` to the time in milliseconds.
 
-- `GET /api/state` and `GET /api/join` have `era`.
-- Every `POST /api/…` needs the same `era` in the body, apart from `admin/…`, `controls/…`, `signup`, `salt`, `login`, `recover`, `logout`, `password`, `recovery-code`, `settings`, `report`, `carry`, `join/ticket`, `join/arrive`, `erase` and `erase/withdraw`. A route added later is checked too, unless it's added to that list. If the era differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
+- `GET /api/state` has `era`.
+- Every `POST /api/…` needs the same `era` in the body, apart from `admin/…`, `controls/…`, `sync`, `sync/…`, `join`, `signup`, `salt`, `login`, `recover`, `logout`, `password`, `recovery-code`, `settings`, `report`, `carry`, `erase` and `erase/withdraw`. A route added later is checked too, unless it's added to that list. If the era differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
+- `sync` and `join` go by `copy` instead, which has the era in it ([SYNCING.md](SYNCING.md)). A `join` with a `copy` that isn't the current one is refused: 409 `{ error, changed: true }`. One with an `id` that's been used before changes nothing, even after a reset.
 - The account is looked up again after the body has arrived, so a reset or deletion in between counts.
 - A device tags each row it can't send yet with its `era`, and drops rows from another one.
 
-So nothing from before a reset comes back, whatever a device's clock says. Answers given offline afterwards, on a device that hadn't heard of the reset, are dropped too.
+So nothing from before a reset comes back by itself, whatever a device's clock says. In a browser, answers given offline afterwards, on a device that hadn't heard of the reset, are dropped too. The full app asks what to do with them.
 
 ## The owner's settings
 
@@ -68,7 +76,7 @@ Errors are `{ "error": "text for the person" }`.
 
 **`GET /api/erase`** (signed in): `{ reset, delete, has, backups, wipes }`
 - `reset` and `delete`: `{ mode, request }`. `mode` is `self`, `ask`, `off` or `owner`. `request` is `{ ts, status }` or null.
-- `has`: `{ words, answers, days, stories, writing, tests, reports }`, all numbers. `stories` is the rows in journeys plus the different ids in scenes.
+- `has`: `{ words, answers, days, stories, writing, tests, races, reports }`, all numbers. `stories` is the rows in journeys plus the different ids in scenes.
 - `backups`: `{ daily, days, other }`. `daily`: there are daily backups. `days`: 7, or null if they're switched off. `other`: there are others.
 - `wipes`: deleting erases the backups too.
 
@@ -90,6 +98,16 @@ Errors are `{ "error": "text for the person" }`.
 Changing a setting leaves waiting requests as they are. The owner can still answer them, and the person can still withdraw.
 
 **The log** says what happened and never who: asked, withdrew, approved, declined, reset, deleted, or a changed setting.
+
+## While the full app is connected to a server
+
+There are two copies, and Settings shows three buttons. The first two are about the server's, and use its own `GET` and `POST /api/erase`, carried as in [JOINING.md](JOINING.md), with the password of the account there.
+
+1. **Reset my progress** resets the server first. Then the device takes the server's empty copy with `POST sync/take` and `keep: 'wipe'`, so its own backups go too (`follow()` in `client/rounds.js`). If the connection is lost in between, the next sync does it. Other devices follow when they sync, or ask first if they have something they haven't sent.
+2. **Delete my account on …** deletes the account there. The device then disconnects, and keeps its progress.
+3. **Erase everything on this device**, or in the desktop app **Delete my account on this computer**, is the device's own `POST erase`. It disconnects, and the server's copy stays.
+
+Where the account has parental controls, the PIN is needed on the side that changes.
 
 ## Without a server
 

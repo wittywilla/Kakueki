@@ -19,5 +19,5 @@ const turnOff = (u, again) => async () => { if (!await ask('Turn off parental co
 export function family(u, again) {
   const on = u.controls, me = u.name === S.user.name, b = (t, f, id) => act(t, f, '', { id: `sv-pc-${id}-${u.id}`, 'aria-label': `${t}: ${u.name}` });
   if (!on) return [me ? line('A child uses this account', 'Keeps progress and settings safe behind a PIN.', h('a.btn', { href: '/#/parents' }, 'Parental controls')) : line(`${u.name} is a child`, 'Keeps their progress and settings safe behind a PIN. Learning stays open.', b('Make this a child\'s account', () => turnOn(u, again), 'on'))];
-  return [line('Parental controls are on', 'A forgotten PIN is put right here.', h('div.acts', b('What\'s locked', () => change(u, again), 'what'), b('Set a new PIN', () => newPin(u, again), 'pin'), b('Turn off', turnOff(u, again), 'off')))];
+  return [h('div.line.pc-on', h('div', h('strong', 'Parental controls are on'), h('p', 'Forgotten the PIN? Set a new one here.')), h('div.acts', b('What\'s locked', () => change(u, again), 'what'), b('Set a new PIN', () => newPin(u, again), 'pin'), b('Turn off', turnOff(u, again), 'off')))];
 }

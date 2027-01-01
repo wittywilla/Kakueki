@@ -12,3 +12,4 @@
 @media(max-width:360px){.pc-intro .mike{display:none}}@media(max-height:520px){.pinbox .mike{display:none}}
 
 .pc-always{margin-top:0}
+.under .pc-on{display:block}.pc-on .acts{margin-top:10px}.pinbox legend{padding:0;font-weight:700}
