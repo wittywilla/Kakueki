@@ -54,7 +54,7 @@ const ART = {
     detour: ['Got lost and found a bakery', L('M24 72q-4-18 14-18t10-18', 2) + at(66, 54, 1.2, house) + at(66, 29, .8, E(0, 0, 13, 7, 'wash'), L('M-5-4l3 8M1-5l3 8', 1.5)) + at(30, 36, .8, pin)], signs: ['Read the signs along the way', at(34, 40, .95, sign('北口')) + at(66, 48, .95, sign('出口')) + at(50, 76, .9, ground) + at(50, 26, .7, star)],
   },
   'a-manners': {
-    quiet: ['Showed good manners on the train', at(40, 51, 1.5, phone()) + L('M30 36l20 30', 2.6) + who('mike', 68, 50, .75, 'nap') + L('M68 54v8', 2.4)], tidy: ['Kept the street tidy', at(36, 57, 1.25, bin) + who('mike', 65, 48, .9, 'joy') + at(38, 32, .7, D('M-7-3l5-5l7 3l3 7l-8 5l-7-4z'))], chopsticks: ['Used chopsticks politely', at(50, 61, 1.4, bowl()) + D('M31 60q4-12 19-12t19 12z') + at(63, 38, 1.3, sticks)],
+    quiet: ['Showed good manners on the train', at(40, 51, 1.5, phone()) + L('M30 36l20 30', 2.6) + who('mike', 68, 50, .75, 'nap') + L('M68 54v8', 2.4)], tidy: ['Kept the street tidy', at(36, 57, 1.25, bin) + who('mike', 65, 48, .9, 'joy') + at(38, 32, .7, D('M-7-3l5-5l7 3l3 7l-8 5l-7-4z'))], chopsticks: ['Used chopsticks politely', at(50, 52, 1.4, bowl()) + D('M31 51q4-13 19-13t19 13z') + at(50, 27, .8, steam) + R(64, 76, 8, 7, 2, 'ink') + L('M27 76l43-2M27 80l43-3', 2.4)],
     guest: ['Behaved like the perfect guest', at(32, 42, 1.05, door) + who('mike', 62, 40, .95, 'joy') + at(40, 72, .6, shoe) + at(58, 72, .6, shoe)], learning: ['Slipped up a few times and learned from it', at(50, 65, 1.3, book) + who('mike', 50, 41, .9, 'hmm', 0) + at(74, 36, .7, ask('！'))],
   },
   'a-koban': {
@@ -110,6 +110,10 @@ const ART = {
   },
 };
 
+// A few pictures reach further out than the rest, so they're printed a little smaller to keep clear of the border.
+const SMALL = { 'a-densha': { hill: .9, temple: .86, zoo: .88, asleep: .88 }, 'a-supa': { child: .84, over: .88 }, 'a-office': { trust: .88, cheers: .9 }, 'a-shokudo': { regular: .88 }, 'a-koban': { arrived: .88 }, 'a-manners': { chopsticks: .92, guest: .92 }, express: { rapid: .86, bullet: .88, limited: .9 } };
+const fit = (k, art) => (k ? `<g transform="translate(${50 - 50 * k} ${50 - 50 * k}) scale(${k})">${art}</g>` : art);
+
 // Outlines, as the distance from the middle at each angle.
 const poly = n => a => 43 / Math.cos(((a + Math.PI / n) % (2 * Math.PI / n)) - Math.PI / n) * Math.cos(Math.PI / n) * 1.1, wavy = (n, d) => a => 46 - d + d * Math.cos(n * a), soft = p => a => 43.5 / (Math.abs(Math.cos(a)) ** p + Math.abs(Math.sin(a)) ** p) ** (1 / p);
 const SHAPE = { 'a-konbini': ['#1F7A4A', soft(5)], 'a-supa': ['#B3352B', wavy(18, 1.6)], 'a-densha': ['#0B6291', () => 46], 'a-maps': ['#2F6B3A', poly(8)], 'a-manners': ['#8A3F78', wavy(5, 3)], 'a-koban': ['#2B4A9B', poly(6)], 'a-copy': ['#3F5560', soft(9)], 'a-shokudo': ['#A3421A', wavy(12, 2)], 'a-post': ['#C0282D', a => soft(8)(a) - 1.2 + 1.2 * Math.cos(36 * a)], 'a-clinic': ['#0F6E6E', wavy(4, 3)], 'a-hall': ['#6B4A9E', poly(10)], 'a-office': ['#34495E', soft(4)], 'a-friends': ['#B02F63', wavy(8, 2.500)], 'a-neighbours': ['#7A5212', wavy(6, 2.500)], express: ['#A3271F', wavy(24, 1.4)], read: ['#B3352B', () => 46] };
@@ -122,5 +126,5 @@ export function stampArt(quest, key, got = true) {
   const [ink, f] = SHAPE[quest], n = seed(quest + key), colour = quest === 'read' ? INKS[n % 4] : ink;
   if (!got) return `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>${T(50, 61, '？', 30)}</svg>`;
   const specks = Array.from({ length: 9 }, (_, i) => { const a = (n % 360 + i * 137) * Math.PI / 180, r = 30 + (n >> i) % 15; return `<circle cx="${(50 + r * Math.sin(a)).toFixed(1)}" cy="${(50 - r * Math.cos(a)).toFixed(1)}" r="${.4 + (n >>> (i + 3)) % 3 * .25}" fill="${P}"/>`; }).join('');
-  return `<svg viewBox="0 0 100 100" aria-hidden="true" style="color:${colour}"><path d="${outline(f, 1.04)}" fill="${P}"/><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="3"/><path d="${outline(f, .895)}" fill="none" stroke="currentColor" stroke-width="1"/>${ART[quest][key][1]}${specks}</svg>`;
+  return `<svg viewBox="0 0 100 100" aria-hidden="true" style="color:${colour}"><path d="${outline(f, 1.04)}" fill="${P}"/><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="3"/><path d="${outline(f, .895)}" fill="none" stroke="currentColor" stroke-width="1"/>${fit(SMALL[quest]?.[key], ART[quest][key][1])}${specks}</svg>`;
 }
