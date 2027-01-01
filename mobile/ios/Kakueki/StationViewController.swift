@@ -2,12 +2,12 @@ import UIKit
 import WebKit
 
 /// Kakueki itself, from inside the app or from the person's own server. A server's page can't ask the app for anything except to change server. The one inside can also save a file.
-final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler {
+final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler, UIDocumentPickerDelegate {
     private let server: Server
     private var web: WKWebView!, colour: NSKeyValueObservation?
     private let train = UIImageView(image: UIImage(named: "Train")), spinner = UIActivityIndicatorView(style: .medium)
     private lazy var kept = KeptPages(server: server)
-    private var offline = false, files: [ObjectIdentifier: URL] = [:]
+    private var offline = false, files: [ObjectIdentifier: URL] = [:], choosing: CheckedContinuation<[URL]?, Never>?
     static let saver = "kakuekiFiles", version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0"
 
     init(server: Server) { self.server = server; super.init(nibName: nil, bundle: nil) }
@@ -162,6 +162,20 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
     }
 
     // MARK: Files, such as "Export my data" and backups
+
+    // Every file Kakueki asks for is data, so this goes straight to Files. Before iOS 18.4 there's a menu first, with photos and the camera in it too.
+    @available(iOS 18.4, *)
+    func webView(_ webView: WKWebView, runOpenPanelWith parameters: WKOpenPanelParameters, initiatedByFrame frame: WKFrameInfo) async -> [URL]? {
+        chose(nil)
+        let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.item], asCopy: true)
+        picker.allowsMultipleSelection = parameters.allowsMultipleSelection
+        picker.delegate = self
+        return await withCheckedContinuation { choosing = $0; present(picker, animated: true) }
+    }
+
+    func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) { chose(urls) }
+    func documentPickerWasCancelled(_ controller: UIDocumentPickerViewController) { chose(nil) }
+    private func chose(_ urls: [URL]?) { choosing?.resume(returning: urls); choosing = nil }
 
     // From the page inside the app: { name, text }.
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {

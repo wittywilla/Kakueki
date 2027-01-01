@@ -213,6 +213,31 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         #expect(try left(out: site) == false && left(out: other) == true)
     }
 
+    #if FULL
+    nonisolated static let withVoice = FileManager.default.fileExists(atPath: InsidePages.folder.appending(path: "voice.bin").path())
+
+    /// The real bundle, when it was packed with its big files: a line is found in the voice file and decoded, and the speech model hears it. Nothing is played.
+    @Test(.enabled(if: withVoice, "Packed with --no-voice"), .timeLimit(.minutes(2))) func theVoiceAndTheListeningInside() async throws {
+        let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene), window = UIWindow(windowScene: scene), page = StationViewController(server: .inside)
+        window.rootViewController = page
+        window.isHidden = false
+        defer { window.isHidden = true }
+        let web = try #require(page.view.subviews.compactMap { $0 as? WKWebView }.first)
+        for _ in 0..<200 where try await web.evaluateJavaScript("document.readyState === 'complete' && !!document.querySelector('main')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
+        let heard = try await web.callAsyncJavaScript("""
+            const r = await fetch('/api/tts?text=' + encodeURIComponent('猫')); if (!r.ok) throw new Error('The voice answered ' + r.status); const sound = await new OfflineAudioContext(1, 1, 16000).decodeAudioData(await r.arrayBuffer()), pcm = sound.getChannelData(0);
+            const get = async f => (await fetch('/listening/' + f)).arrayBuffer(), w = new Worker('/hearing-worker.js', { type: 'module' }), ask = m => new Promise((ok, no) => { w.onmessage = e => e.data.error ? no(new Error(e.data.error)) : ok(e.data.result); w.onerror = e => no(new Error(e.message)); w.postMessage(m); });
+            await ask({ id: 1, runtime: await get('runtime.wasm'), model: await get('sounds.onnx') }); const result = await ask({ id: 2, pcm, kana: 'ねこ' }); w.terminate();
+            return { status: r.status, seconds: sound.duration, loudest: pcm.reduce((a, x) => Math.max(a, Math.abs(x)), 0), result: JSON.stringify(result) };
+            """, contentWorld: .page) as? [String: Any]
+        let found = try #require(heard)
+        print("VOICE", found)
+        #expect(found["status"] as? Int == 200)
+        #expect((0.2...5).contains(found["seconds"] as? Double ?? 0) && found["loudest"] as? Double ?? 0 > 0.05)
+        #expect((found["result"] as? String)?.isEmpty == false)
+    }
+    #endif
+
     // MARK: The two editions
 
     @Test func thisEdition() throws {
