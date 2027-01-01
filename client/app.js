@@ -32,7 +32,7 @@ import { toHira, normKana } from './kana.js';
 import { keyboardPicker } from './keyboard.js';
 import { reportIssue } from './report.js';
 import { serverPage } from './server.js';
-import { auth, accountButtons } from './account.js';
+import { auth, accountButtons, codeNotice } from './account.js';
 import { insidePanel, ISSUES } from './inside.js';
 import { tour } from './tour.js';
 import { todayCard, lineNow } from './today.js';
@@ -77,7 +77,7 @@ function home() {
   const picker = h('nav.lines', { 'aria-label': 'Lines' }, Object.keys(LINES).map(id => h('button', { 'data-line': id, 'aria-pressed': String(id === line), onclick: e => { line = id; picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawMap(); const n = nextStop(id); if (n) { const s = mkSign(n); signEl.replaceWith(s); signEl = s; } const v = mkScene(id); sceneEl.replaceWith(v); sceneEl = v; saveSettings({ line: id }); } }, id === 'KANA' ? 'Kana' : LINES[id].name.replace(' Line', ''))));
   // One main thing to do: the next stop, or Today once there's something to review. Reviews sit right under the lesson when some are ready.
   const mkSign = s => sign(s, [h('button.btn.wide' + (S.cards.size ? '' : '.main'), { onclick: () => startLesson(s.id) }, stationState(s).n ? 'Continue lesson' : 'Start lesson'), due > 0 && h('button.btn.wide', { onclick: () => startReview() }, 'Review', h('span.due', `${due} ready`)), !S.cards.size && h('a.btn.quiet.wide', { href: '#/placement' }, 'I already know some Japanese')], [h('span', { lang: 'ja' }, 'つぎは'), ' Next stop']); let signEl = next ? mkSign(next) : h('div');
-  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', sceneEl, S.cards.size > 0 && todayCard(), signEl, courseNotice(), goalRing(), board, voiceNotice()), h('div.right', picker, map));
+  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', sceneEl, S.cards.size > 0 && todayCard(), signEl, codeNotice(boot), courseNotice(), goalRing(), board, voiceNotice()), h('div.right', picker, map));
   add(page, h('div.homefoot', donateLine(), plateLine('#/settings/ai')));
 }
 const PATS = [['love', 'ごろごろ…', 'Purr, purr…'], ['yum', 'もぐもぐ…', 'Munch, munch…'], ['excited', 'わくわく！', 'How exciting!'], ['surprised', 'にゃっ！', 'Meow! You made me jump.'], ['sing', 'ランララン♪', 'La la la!'], ['proud', 'えっへん！', 'Smart hat, isn\'t it?'], ['cheer', 'がんばろう！', 'Let\'s do our best!']]; let pats = 0;
