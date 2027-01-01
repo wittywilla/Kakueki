@@ -39,7 +39,7 @@ Big files are downloaded from the addresses in those two JSON files, checked aga
 
 `start` also answers `edition: "full"` or `"lite"`, and in `full`, `inside: true`. In `full` the screen says a server is optional and has a **Study on this device** button, which sends `{ what: "inside" }`. The app then forgets the server and opens the bundle. If a saved server can't be reached, `full` offers the same button.
 
-Progress on the device and progress on a server are separate. The screens say so before anyone switches.
+This screen opens a server's own pages, where progress is separate from the device's. The full app's own pages can also connect to a server and sync with it, without leaving the device: `server/JOINING.md` and `server/SYNCING.md`.
 
 ## The stand-in server (`local/`)
 

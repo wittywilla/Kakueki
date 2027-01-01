@@ -37,9 +37,16 @@ test('the app plays recordings, in parts when a browser asks, and only the owner
   assert.ok(existsSync(join(dataDir, 'recordings', made.file)));
 });
 
+let list; const listed = () => list ??= (async () => (await import('../scripts/voice-lines.js')).voiceLines((await import('../server/content.js')).loadContent('/nonexistent')))();
+test('buttons with a line of their own, and everything the games at a stop say, are on the recording list', async () => {
+  const lines = await listed(), { S, lesson } = await import('./lesson-kit.js'), core = await import('../client/core.js'), { hasJapanese } = await import('../client/text.js'), at = new URL('../client/', import.meta.url), missing = []; let n = 0; assert.ok(lesson);
+  for (const f of readdirSync(at).filter(f => f.endsWith('.js'))) for (const [, t] of readFileSync(new URL(f, at), 'utf8').matchAll(/(?:\bspeak|\bsayBtn|\bvoice)\('([^'$]+)'/g)) { if (!hasJapanese(t)) continue; n++; if (![undefined, 'P'].some(w => lines.has(voiceKey(t, w)))) missing.push(`${f}: ${t}`); } assert.ok(n > 5);
+  assert.doesNotMatch(readFileSync(new URL('stopgames.js', at), 'utf8'), /speak\(face\(/, 'a kanji by itself has no recording, but its reading has'); for (const i of S.content.items) { const t = core.say(i); if (t && !lines.has(voiceKey(t))) missing.push(t); }
+  assert.deepEqual(missing, []);
+});
 test('every line in the trips is on the recording list, in the right voice', async () => {
-  const { voiceLines } = await import('../scripts/voice-lines.js'), { loadContent } = await import('../server/content.js'), { QUESTS, GOODS } = await import('../client/quests.js'), { ROLE } = await import('../client/cast.js'), { plain } = await import('../client/text.js');
-  const lines = await voiceLines(loadContent('/nonexistent')), missing = new Set(), asked = new Set(), rnd = a => a[Math.random() * a.length | 0], need = (t, w) => { const id = `${w}|${t}`; if (asked.has(id)) return; asked.add(id); if (/[ぁ-ヶ一-龠]/.test(t) && !lines.has(voiceKey(plain(t), ROLE[w] || 'n'))) missing.add(`${w || 'ミケ'}: ${plain(t)}`); };
+  const { QUESTS, GOODS } = await import('../client/quests.js'), { ROLE } = await import('../client/cast.js'), { plain } = await import('../client/text.js');
+  const lines = await listed(), missing = new Set(), asked = new Set(), rnd = a => a[Math.random() * a.length | 0], need = (t, w) => { const id = `${w}|${t}`; if (asked.has(id)) return; asked.add(id); if (/[ぁ-ヶ一-龠]/.test(t) && !lines.has(voiceKey(plain(t), ROLE[w] || 'n'))) missing.add(`${w || 'ミケ'}: ${plain(t)}`); };
   // A meaning with anything but plain English in it would leak into the Japanese.
   assert.deepEqual([...lines.values()].map(l => l.text).filter(t => /[a-zà-ž]{2,}/.test(t.replace(/Suica/g, ''))), []);
   for (const q of QUESTS) for (let k = 0; k < 3000; k++) {

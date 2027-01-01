@@ -17,10 +17,12 @@ export function openDb(dir) {
     CREATE TABLE IF NOT EXISTS scenes(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ending TEXT NOT NULL, times INTEGER NOT NULL, last INTEGER NOT NULL, PRIMARY KEY(user, id, ending)) WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS wallet(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, key TEXT NOT NULL, amount INTEGER NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY(user, key)) WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS exams(id INTEGER PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, level TEXT, ts INTEGER, seconds INTEGER, result TEXT);
+    CREATE TABLE IF NOT EXISTS express(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, scope TEXT NOT NULL, tier INTEGER NOT NULL, even INTEGER, final INTEGER, par INTEGER, splits TEXT, board INTEGER, runs INTEGER NOT NULL, last INTEGER NOT NULL, PRIMARY KEY(user, scope)) WITHOUT ROWID;
+    CREATE TABLE IF NOT EXISTS express_runs(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, scope TEXT NOT NULL, started INTEGER NOT NULL, spec TEXT, result TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS reports(id INTEGER PRIMARY KEY, user INTEGER REFERENCES users ON DELETE CASCADE, ts INTEGER NOT NULL, kind TEXT NOT NULL, text TEXT NOT NULL, logs TEXT, status TEXT NOT NULL);
   `);
   // Added after the first test builds. Copies of older databases gain them here.
-  const has = new Set(db.prepare('PRAGMA table_info(users)').all().map(c => c.name)); for (const c of ['salt TEXT', 'recovery TEXT', 'reset TEXT', 'reset_until INTEGER']) if (!has.has(c.split(' ')[0])) db.exec(`ALTER TABLE users ADD COLUMN ${c}`);
+  const has = new Set(db.prepare('PRAGMA table_info(users)').all().map(c => c.name)); for (const c of ['salt TEXT', 'recovery TEXT', 'reset TEXT', 'reset_until INTEGER', 'era TEXT', 'era_at INTEGER', 'era_why TEXT']) if (!has.has(c.split(' ')[0])) db.exec(`ALTER TABLE users ADD COLUMN ${c}`);
   db.exec('CREATE TABLE IF NOT EXISTS secrets(name TEXT PRIMARY KEY, value TEXT NOT NULL)');
   return db;
 }

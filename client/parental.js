@@ -34,7 +34,7 @@ export async function askFirst(lock) {
 }
 globalThis.kakuekiAskFirst = async lock => !!await askFirst(String(lock)); // for the desktop app's own menu
 
-const WHAT = { controls: 'change parental controls', reset: 'reset progress', delete: 'delete this', server: 'change which server is used', restore: 'bring back a saved copy', account: 'change or sign out of this account', import: 'add lessons from outside', links: 'open something outside Kakueki', level: 'change the level or course', study: 'change how studying works', sound: 'change the sound', speaking: 'change speaking practice', reminders: 'change reminders', reports: 'send a report' };
+const WHAT = { controls: 'change parental controls', reset: 'reset progress', delete: 'delete this', server: 'change which server is used', restore: 'bring back a saved copy', account: 'change or sign out of this account', import: 'add lessons from outside', links: 'open something outside Kakueki', level: 'change the level or course', study: 'change how studying works', sound: 'change the sound', speaking: 'change speaking practice', reminders: 'change reminders', reports: 'share something on the server' };
 // A dialog of its own, so it can sit on top of whatever asked for it.
 export function box(title, build, done) {
   const back = document.activeElement, d = h('dialog.sheet.pinbox', { 'aria-label': title, onclick: e => e.target === d && close() }); let over = false;
@@ -60,12 +60,27 @@ export function twoPins() {
   return { el: [a.el, b.el, see(a, b)], get value() { if (!PIN.test(a.value)) { a.input.focus(); throw ours('A PIN has 4 to 8 digits.'); } if (weak(a.value)) { a.input.focus(); throw ours('That one\'s easy to guess. Try another.'); } if (a.value !== b.value) { b.input.focus(); throw ours('Those two aren\'t the same. Enter it again.'); } return a.value; } };
 }
 
+// The server this device syncs with, if there's one: { link, ask, sync }. client/sync.js says, so this page never has to load it.
+let beside = () => null; export const besides = fn => { beside = fn; };
+const LATE = ['level', 'study', 'sound', 'speaking', 'reports'];
+// The PIN opens things on the server too, or what's changed here would be turned away there. If the PIN there is a different one, that's only found out once.
+async function openBoth(pin, lock, mine) {
+  const b = beside(); if (!b) return;
+  try { const v = await theirs(b.ask); if (!v.on || b.link.otherPin === v.salt) return; try { await b.ask('controls/open', { key: v.salt === mine.salt ? mine.key : await passwordKey(pin, v.salt) }); } catch (e) { if (e.status === 403) { b.link.otherPin = v.salt; await api('sync/link', { link: { otherPin: v.salt } }); } } }
+  catch (e) { if (e.lost && LATE.includes(lock)) toast('We can\'t reach your server right now, so it may put this setting back later. If it does, change it again while you\'re connected.'); }
+}
+// Controls that were turned on at the server have no PIN on this device yet. The server checks it once, and from then on it works here too, without a connection.
+async function takeOn(pin) {
+  const b = beside(); if (!b) throw ours(SAY.ask); let v; try { v = await theirs(b.ask); } catch (e) { if (e.lost) throw ours(SAY.ask); throw e; } if (!v.on) { await b.sync(); return { view: await api('controls') }; }
+  const now = await openTheirs(b.ask, v, pin), key = now.key; return { salt: v.salt, key, view: await api('controls/on', { salt: v.salt, key, locks: v.locks, most: v.most, ...(now.codeHash && { codeHash: now.codeHash }) }) };
+}
+
 let asking = null;
 export const askPin = (lock = 'controls') => asking ??= new Promise(done => {
   let ok = false, view = null; const f = pinField('PIN'), wait = h('p.pinwait', { role: 'status' });
   const form = pinForm('Continue', async () => {
     if (!PIN.test(f.value)) { f.input.focus(); throw ours('A PIN has 4 to 8 digits.'); }
-    try { view = await api('controls'); if (!view.on) { update(view); ok = true; return close(); } const key = await passwordKey(f.value, view.salt), now = await api('controls/open', { key }); given = { salt: view.salt, key }; const keep = given; update(now); given = keep; ok = true; close(); }
+    try { view = await api('controls'); if (!view.on) { update(view); ok = true; return close(); } const pin = f.value; let keep, now; if (view.borrowed) { const t = await takeOn(pin); now = t.view; keep = t.key ? { salt: t.salt, key: t.key } : null; } else { const key = await passwordKey(pin, view.salt); now = await api('controls/open', { key }); keep = { salt: view.salt, key }; openBoth(pin, lock, keep); } update(now); given = keep; ok = true; close(); }
     catch (e) { f.input.value = ''; f.input.focus(); throw e; }
   }, f.el, see(f));
   const close = box('A grown-up\'s turn', shutIt => [mike('conductor', 96), h('h2', 'A grown-up\'s turn'), h('p', `To ${WHAT[lock] || 'do this'}, enter the parental controls PIN.`), wait, form, h('button.btn.wide', { type: 'button', onclick: shutIt }, 'Not now'), h('button.btn.quiet.wide', { type: 'button', onclick: () => { shutIt(); go('#/parents/forgot'); } }, 'I forgot the PIN')], () => { asking = null; done(ok); });
@@ -104,7 +119,7 @@ let soon = false; new MutationObserver(() => { if (soon || !S.data) return; soon
 const ABOUT = {
   level: ['Level and course', 'Choosing a level, using the placement quiz\'s result, and marking a whole stop as known.'], study: ['How studying works', 'Furigana, romaji, typing, and how much to review.'],
   sound: ['Sound', 'Turning the voice and sound effects on or off. The reading speed stays open.'], speaking: ['Speaking practice', 'Whether lessons ask for speaking, and the listening download.'],
-  reminders: ['Reminders', 'In the apps that have them.'], reports: ['Sending reports', 'Writing to the owner of this server.'],
+  reminders: ['Reminders', 'In the apps that have them.'], reports: ['Sharing on the server', 'Writing to its owner, and joining the Express leaderboard, which shows your child\'s name and best times.'],
 };
 export function choices(c, { inside = S.user?.inside, save } = {}) {
   const ticks = CHOICES.filter(k => !(inside && k === 'reports')).map(k => [k, h('input', { type: 'checkbox', checked: c.locks.includes(k), onchange: () => save?.() })]), level = h('select', { onchange: () => save?.() }, h('option', { value: '', selected: !c.most }, 'Every level'), LEVELS.map(l => h('option', { value: l, selected: c.most === l }, l === 'N5' ? 'N5 only, the easiest' : `Up to ${l}`)));
@@ -137,7 +152,7 @@ export async function parentsPage(page, what) {
   if (!view.on) {
     const pins = twoPins(), pick = choices({ locks: USUAL, most: null });
     const turnOn = async () => { const f = await freshPin(pins.value); update(await api('controls/on', { ...f.send, ...pick.value })); await reshelve(); codeScreen(page, f.code, () => { lockNow(); toast('Parental controls are on.'); go('#/'); }); };
-    return void fill(page, title('Parental controls'), what === 'left' && h('p.note', 'Your account on the server has parental controls. They aren\'t on for this device yet, so set them up here too.'), h('div.pc-intro', mike('wave', 104), h('p.lead', 'Hand over the device without worrying. Learning stays open, and the rest needs your PIN.')),
+    return void fill(page, title('Parental controls'), h('div.pc-intro', mike('wave', 104), h('p.lead', 'Hand over the device without worrying. Learning stays open, and the rest needs your PIN.')),
       pinForm('Turn on', turnOn, h('div.panel.form', h('h2', 'Your PIN'), pins.el), h('div.panel.form', h('h2', 'What\'s locked'), h('p', 'These always need the PIN:'), h('ul.pc-always', ALWAYS_SAID(inside).map(t => h('li', t))), pick.el), limits(inside)));
   }
   if (what === 'forgot') return forgot(page, view);
@@ -153,7 +168,7 @@ const newCodeFor = (page, again) => box('New recovery code', close => { const no
 const turnOff = again => box('Turn off parental controls', close => { const now = pinField('PIN'); return [h('h2', 'Turn off parental controls?'), h('p', 'Everything in Kakueki will be open to whoever uses it. Progress stays as it is.'), pinForm('Turn them off', async () => { const { key } = await old(now); update(await api('controls/off', { key })); await reshelve(); close(); toast('Parental controls are off.'); again(); }, now.el, see(now)), h('button.btn.quiet.wide', { type: 'button', onclick: close }, 'Keep them on')]; });
 function forgot(page, view) {
   const code = h('input.type', { id: 'pc-code', autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: 40, required: true }), pins = twoPins(), inside = S.user.inside;
-  fill(page, h('h1', 'Forgot the PIN?'), view.code && h('div.panel.form', h('h2', 'Use your recovery code'), h('p', 'You saved it when you turned parental controls on. Progress and settings stay as they are.'), pinForm('Set a new PIN', async () => { if (code.value.replace(/[^a-z0-9]/gi, '').length !== 20) { code.focus(); throw ours('A recovery code has 20 letters and numbers.'); } const pin = pins.value, f = await freshPin(pin); update(await api('controls/forgot', { code: await codeKey(code.value), ...f.send })); codeScreen(page, f.code, () => go('#/parents')); }, h('div.pinrow', h('label', { for: 'pc-code' }, 'Recovery code'), code), pins.el)),
+  fill(page, h('h1', 'Forgot the PIN?'), view.borrowed && h('div.panel.form', h('h2', 'This PIN comes from your server'), h('p', 'Parental controls were turned on for this account there. The server\'s owner can set a new PIN from the People page. Then enter it here while this device can reach the server.')), view.code && h('div.panel.form', h('h2', 'Use your recovery code'), h('p', 'You saved it when you turned parental controls on. Progress and settings stay as they are.'), pinForm('Set a new PIN', async () => { if (code.value.replace(/[^a-z0-9]/gi, '').length !== 20) { code.focus(); throw ours('A recovery code has 20 letters and numbers.'); } const pin = pins.value, f = await freshPin(pin); update(await api('controls/forgot', { code: await codeKey(code.value), ...f.send })); codeScreen(page, f.code, () => go('#/parents')); }, h('div.pinrow', h('label', { for: 'pc-code' }, 'Recovery code'), code), pins.el)),
     !inside && h('div.panel.form', h('h2', view.code ? 'Or ask the server\'s owner' : 'Ask the server\'s owner'), h('p', S.user.owner ? 'That\'s you. With your account\'s password, you can set a new PIN for anyone here.' : 'They can set a new PIN from their own account, on the People page.'), S.user.owner && h('a.btn', { href: '#/server/people' }, 'Go to People')),
     inside && h('div.panel.form', h('h2', 'If you\'ve lost the code too'), h('p', h('strong', 'Nobody can open it for you, including us.'), ' The last way back is to delete the app and install it again. That deletes the progress on this device.'), h('p', 'To keep the progress, first save a copy with "Export my data" in Settings, which never needs the PIN. After you install the app again, restore that copy.')), h('a.btn.quiet.wide', { href: '#/parents' }, 'Go back'));
 }
@@ -164,7 +179,7 @@ function forgot(page, view) {
 export const theirs = async ask => { try { return await ask('controls'); } catch (e) { if (e.status === 404) return { on: false }; throw e; } };
 export async function openTheirs(ask, view, pin) { const key = await passwordKey(pin, view.salt), now = await ask('controls/open', { key }); return { ...now, key }; }
 export async function meet(ask, there) {
-  const mine = await api('controls'), now = await theirs(ask); let code = null; there = now.on ? { ...there, ...now, key: there.key } : now; // asked again, because an earlier try may have got this far
+  const held = await api('controls'), mine = held.borrowed ? { on: false } : held,  now = await theirs(ask); let code = null; there = now.on ? { ...there, ...now, key: there.key } : now; // asked again, because an earlier try may have got this far
   if (!mine.on && !there.on) return { code }; if (!mine.on && !there.key) throw ours('Parental controls were just turned on for this account. Go back, then connect again.');
   if (mine.on && there.on) { await ask('controls/stricter', { locks: mine.locks, most: mine.most }); update(await api('controls/stricter', { locks: there.locks, most: there.most })); return { code }; }
   if (mine.on) {
@@ -174,4 +189,10 @@ export async function meet(ask, there) {
   const send = { salt: there.salt, key: there.key, locks: there.locks, most: there.most }; if (there.codeHash) send.codeHash = there.codeHash; else { code = newCode(); send.recovery = await codeKey(code); }
   update(await api('controls/on', send)); return { code };
 }
+// A server that needs its PIN is asked for it here, and then the same thing is tried once more.
+export const asksPin = run => async (path, body, quietly) => { try { return await run(path, body); } catch (e) { if (quietly || e.status !== 423 || e.data?.need !== 'pin' || !await theirPin(run)) throw e; return run(path, body); } };
+const theirPin = run => new Promise(done => {
+  let ok = false; const f = pinField('PIN for your account on the server'), close = box('A grown-up\'s turn', shutIt => [mike('conductor', 96), h('h2', 'A grown-up\'s turn'), h('p', 'Your account on the server has parental controls too. Enter the PIN you use there.'), pinForm('Continue', async () => {
+    if (!PIN.test(f.value)) { f.input.focus(); throw ours('A PIN has 4 to 8 digits.'); } try { const v = await theirs(run); if (v.on) await openTheirs(run, v, f.value); ok = true; close(); } catch (e) { f.input.value = ''; f.input.focus(); throw e; } }, f.el, see(f)), h('button.btn.wide', { type: 'button', onclick: shutIt }, 'Not now')], () => done(ok));
+});
 export { codeScreen };

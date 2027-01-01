@@ -1,0 +1,55 @@
+// One round of syncing between this device and a server, and what each choice of copy does. No page is needed, so test/sync.test.js runs exactly this.
+// local(path, body): this device's own routes. ask(path, body): the server's. Errors from ask have `status`, or `lost` when there was no answer. server/SYNCING.md has the rules.
+const PAGES = 400, TRIES = 4, newId = () => [...crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join('');
+// Everything the server has, in pages.
+export async function pull(ask, copy) { const pages = []; let since = 0; do { const a = await ask('sync', { copy, now: Date.now(), events: [], pull: { since, touched: [] } }); pages.push(a); since = a.seq; } while (pages.at(-1).more && pages.length < PAGES); return pages; }
+// Puts the server's copy on this device. Anything saved here while it was on its way is never lost: before() runs again first.
+// keep: 'backup', 'skip' for a repair, or 'wipe' after a reset, when no old copies should stay either.
+async function fetchAll(local, ask, { copy, link = {}, keep = 'backup', id, before }) {
+  for (let n = 1; ; n++) {
+    const { rev } = await local('sync'); if (before) copy = await before(n) || copy; const pages = await pull(ask, copy);
+    try { return await local('sync/take', { rev, link, pages, keep, id }); } catch (e) { if (e.status !== 409 || n >= TRIES) throw e; }
+  }
+}
+// The server's customized lessons, if it has any. Without them everything still syncs, so a failure here waits for next time.
+async function lessons(local, ask, tag) { const { link } = await local('sync'); if (!link || (link.using || '') === (tag || '')) return false; try { const c = tag ? await ask('sync/course', { have: link.using || '' }) : { tag: '' }; if (c.same) return false; await local('sync/use', c); return true; } catch { return false; } }
+
+// Sends what's waiting, and gets what's new. Gives back { changed, lessons, told }, where told says another copy was taken, or throws.
+export async function round(local, ask) {
+  let changed = false, r, told = null; const { link } = await local('sync'); if (!link || link.state === 'apart') return { changed };
+  try {
+    for (let n = 0; n < PAGES; n++) {
+      const { body, full } = await local('sync/out', {}); if (!body) return { changed }; r = await local('sync/in', { answer: await ask('sync', body) }); changed ||= r.changed;
+      if ((r.full || full) && !r.left) { r = await fetchAll(local, ask, { copy: body.copy, keep: 'skip', before: async n => { if (n > 1) await local('sync/in', { answer: await ask('sync', (await local('sync/out', {})).body) }); } }); changed = true; break; }
+      if (!r.again) break;
+    }
+  } catch (e) {
+    if (e.status !== 409 || !e.data?.reset) throw e; const { why, at, copy } = e.data;
+    // Another copy took the place of the one this device knew. With nothing waiting, it just follows. Otherwise they decide, and nothing old is sent until then.
+    if (why === 'restored' || (await local('sync')).waiting) { await local('sync/link', { link: { state: 'apart', why, at } }); return { changed, apart: why }; }
+    r = await fetchAll(local, ask, { copy, keep: why === 'reset' ? 'wipe' : 'backup' }); changed = true; told = why;
+  }
+  return { changed, lessons: await lessons(local, ask, r.course), told };
+}
+
+// how: 'combine', 'server' (keep the server's copy), 'device' (keep this device's copy, which needs key), or 'add' (the server's copy, and what this device hasn't synced).
+// link: the server, when it's new. which: 'original' or 'server', for the lessons. Gives back { id }, which names the backup on each side.
+export async function choose(local, ask, how, { key, link, id = newId(), which, file } = {}) {
+  const there = await ask('join'); let copy = there.copy, r;
+  if (how === 'add') {
+    await local('sync/link', { link: { copy, since: 0, state: 'ok', why: null } });
+    for (let n = 0; n < PAGES; n++) { const { body } = await local('sync/out', {}); if (!body.events.length) break; await local('sync/in', { answer: await ask('sync', { ...body, pull: null }) }); }
+    r = await fetchAll(local, ask, { copy, id });
+  } else r = await fetchAll(local, ask, { copy, link, id, before: async n => {
+    if (how === 'server') { if (which === 'original') copy = (await ask('join', { id, how: 'combine', lessons: which, file: file || EMPTY })).copy; return copy; }
+    // A second try only adds what was saved meanwhile. The same id is used when the first answer got lost, so nothing is done twice.
+    const at = n === 1 ? id : newId(); return copy = (await ask('join', { id: at, how: how === 'device' && n === 1 ? 'replace' : 'combine', lessons: which, file: JSON.stringify(await local('export')), ...(key && { key }) })).copy;
+  } });
+  await lessons(local, ask, r.course); return { id };
+}
+// Puts back what was there before a choice: on the server if it was changed (that needs key), and on this device. Syncing then waits for another choice.
+export async function undo(local, ask, { id, how, key }) {
+  if (how !== 'server') { const { kept } = await ask('join'); if (kept.some(k => k.id === id)) await ask('join', { id: newId(), how: 'undo', of: id, key }); }
+  if ((await local('sync')).kept.some(k => k.id === id)) await local('sync/undo', { id }); await local('sync/link', { link: { state: 'apart', why: 'undone' } });
+}
+const EMPTY = JSON.stringify({ app: 'Kakueki', format: 1, settings: {}, cards: [], reviews: [], journeys: [], exams: [], scenes: {}, writing: [], wallet: [] });
