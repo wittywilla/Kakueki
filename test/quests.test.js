@@ -45,7 +45,7 @@ test('manga comes in many lengths at every level, with longer stories at the eas
   for (const l of ['N5', 'N4', 'N3', 'N2', 'N1']) { const sizes = MANGA.filter(m => m.level === l && m.long).map(m => m.panels.length); assert.ok(new Set(sizes).size >= 4 && sizes.includes(2) && Math.max(...sizes) >= 10, `${l}: ${sizes}`); if (l >= 'N4') assert.ok(Math.max(...sizes) >= 16, l); }
   for (const m of MANGA.filter(x => x.long)) m.panels.forEach((p, i) => { const at = `${m.id}, panel ${i + 1}`, art = draw(p); assert.ok(!/NaN|undefined/.test(art), at); assert.match(p.alt || '', /[.?]$/, at); for (const [side, who] of p.say) assert.ok(side === 'box' || who in ROLE, `${at}: ${who}`); });
 });
-test('manga: at least three for each level, with readings, translations and either a question or a choice', async () => {
+test('manga: at least thirty for each level, with readings, translations and either a question or a choice', async () => {
   const { MANGA, SFX } = await import('../client/manga-data.js'); const n = {}, ids = new Set();
   for (const m of MANGA) {
     n[m.level] = (n[m.level] || 0) + 1; ids.add(m.id); read(m.title, m.id);
@@ -53,5 +53,5 @@ test('manga: at least three for each level, with readings, translations and eith
     else { const asks = m.asks || [m.ask]; if (!m.long) assert.equal(m.panels.length, 4); assert.ok(m.note && asks.length >= (m.panels.length > 5 ? 2 : 1), m.id); for (const [q, o, right] of asks) { assert.ok(q && o.length === 3 && o[right] && new Set(o).size === 3, m.id); if (m.long) read(q, m.id); o.forEach(x => read(x, m.id)); } }
     for (const p of [...m.panels, ...(m.pick?.options.flatMap(o => o.panels) || [])]) { assert.ok(p.say.length); if (p.sfx) assert.ok(SFX[p.sfx[0]], p.sfx[0]); for (const [side, who, jp, en] of p.say) { read(jp, m.id); assert.ok(['r', 'l', 'box'].includes(side) && en && (side === 'box' || who), jp); } }
   }
-  assert.equal(ids.size, MANGA.length); assert.deepEqual(Object.keys(n), ['N5', 'N4', 'N3', 'N2', 'N1']); for (const l in n) assert.ok(n[l] >= 3, l);
+  assert.equal(ids.size, MANGA.length); assert.deepEqual(Object.keys(n), ['N5', 'N4', 'N3', 'N2', 'N1']); for (const l in n) assert.ok(n[l] >= 30, `${l} has ${n[l]} manga`);
 });

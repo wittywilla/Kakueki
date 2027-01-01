@@ -7,8 +7,8 @@ All content is plain text in `content/`. Numbered files (`vocab-n4-2.txt`, `kanj
 - **Grammar** `content/grammar.txt`: `# N4`, then `@ title|short meaning`, one paragraph of explanation, then two examples as `- sentence|English|wrong,wrong,wrong`. Sentences use spaces between tokens, `漢字[かんじ]` furigana on every kanji, and `{…}` around the tested part. The three wrong options must be clearly wrong in that sentence, not just less common. Explain nuance: formality, who says it, what it implies, and what learners confuse it with.
 - **Stories** `content/journeys.txt`: the format is documented at the top of that file. A scene with no `->` runs on into the next one.
 - **Conversations** `content/talks-n5.txt` to `talks-n1.txt`, and **Ekimae Radio** `content/radio.txt`: see [below](#conversations-and-ekimae-radio).
-- **The newspaper** `content/news-n5.txt` to `news-n1.txt`, and **News in brief** `content/briefs-n3.txt` to `briefs-n1.txt`: see [below](#ekimae-shimbun-the-newspaper).
-- **Manga** `client/manga-long.js`: see [below](#manga).
+- **The newspaper** `content/news-n5.txt` to `news-n1.txt` (any other file whose name starts with `news-n` is read too, such as `news-n1-2.txt`), and **News in brief** `content/briefs-n3.txt` to `briefs-n1.txt`: see [below](#ekimae-shimbun-the-newspaper).
+- **Manga** `client/manga-long.js`, and `client/manga-n5.js` to `manga-n1.js`: see [below](#manga).
 
 Everything must be original writing. The JLPT publishes no official lists, so choose items commonly taught at each level. Run `npm test` to check it.
 
@@ -83,7 +83,7 @@ Words the course doesn't teach go in `content/news-words.txt` and `content/brief
 
 ## Manga
 
-Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js` as plain text:
+Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js`, or in the file for their level, `client/manga-n5.js` to `manga-n1.js`, as plain text. Every level has at least thirty, and each one has a question or a choice:
 
 ```
 # m-l-ame | N5 | 雨[あめ] | Rain
@@ -105,4 +105,23 @@ haru R happy; mike L happy; + table 96 180 96 back
 | `?` | A question, the right answer, then the wrong ones. |
 | `~` | A note shown at the end. |
 
-Japanese pages read from right to left, so whoever speaks first stands on the right. The reader flips a panel if they don't. Figures, objects and backgrounds are in `client/manga-art.js`, and meanings for words the course doesn't teach are in `client/manga-words.js`.
+Japanese pages read from right to left, so whoever speaks first stands on the right. The reader flips a panel if they don't. Figures and backgrounds are in `client/manga-art.js`, objects in `client/manga-art.js` and `client/manga-props.js`, and meanings for words the course doesn't teach are in `client/manga-words.js` and `client/manga-words-more.js`.
+
+A figure can say more after its mood: two arms, then any of these.
+
+| Part | What it does | Examples |
+|---|---|---|
+| arms | What each arm is doing, left then right as you look at it. | `wave,down`, `hip,hip`, `cross,cross`, `chin,down` |
+| `pose=` | Anything but standing. Side-on poses need `face=1` (right) or `face=-1` (left). | `sit`, `seiza`, `floor`, `kneel`, `crouch`, `dogeza`, `bow`, `walk`, `run`, `jump`, `ride`, `bed`. Mike: `loaf`, `curl`, `walk`, `jump`, `stretch` |
+| `hold=` | An object, the hand (`l`, `r` or `both`) and its size. | `hold=phone,r,46` |
+| `wear=` | Clothes over the usual ones. | `coat`, `scarf`, `apron`, `yukata`, `work`, `blanket` |
+| `g=` and `k=` | Where the feet are, and the size. | `g=167 k=.9` |
+
+In a wide view the floor is at 190, and a seat is 24 above a sitter's feet. Put a chair, a sofa or a bed under anyone who sits or lies down.
+
+Look at every new panel before you send it in. Check that:
+
+- each hand joins an arm, and each arm and leg bends the right way
+- nobody floats, sits on air or loses the top of their head
+- hands show the number of fingers the story needs
+- the joke can be seen, and the description says only what is drawn.

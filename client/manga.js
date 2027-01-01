@@ -11,7 +11,7 @@ import { sfx } from './sound.js';
 const NAMES = { ハル: 'Haru', ミケ: 'Mike', メイ: 'Mei', 店員: 'the clerk', 部長: 'the boss', 編集者: 'the editor', 電話: 'the voice on the phone', おばあさん: 'the old lady', 子供: 'the child', 駅長: 'the stationmaster', アナウンス: 'the announcement', 先生: 'the teacher', 店主: 'the owner', 担当者: 'the official', 作業員: 'the worker', 冷蔵庫: 'the fridge', 男: 'the man', 金貸し: 'the moneylender' };
 const isRead = m => !!S.data.scenes?.[m.id];
 // The strips by length, so there's something for a two-minute wait and something for a long ride.
-const SIZES = [['Any length', () => true], ['Quick, 2 panels', m => m.panels.length === 2], ['Four panels', m => m.panels.length === 4], ['Stories, 6 or more', m => m.panels.length > 5], ['You choose the ending', m => m.pick]];
+const SIZES = [['Any length', () => true], ['Quick, 2 or 3 panels', m => m.panels.length < 4], ['Four or five panels', m => m.panels.length === 4 || m.panels.length === 5], ['Stories, 6 or more', m => m.panels.length > 5], ['You choose the ending', m => m.pick]];
 const words4 = m => (m.pick ? '' : m.panels.length === 2 ? 'Two panels' : m.panels.length === 4 ? 'Four panels' : `${m.panels.length} panels, about ${Math.max(1, Math.round(m.panels.length / 4))} min`);
 export function mangaTiles() {
   const shelf = h('div'), show = fits => fill(shelf, ['N5', 'N4', 'N3', 'N2', 'N1'].map(l => tiles(l, MANGA.filter(m => m.level === l && fits(m))))), bs = SIZES.map(([t, f], i) => h('button.btn.quiet', { 'aria-pressed': String(!i), onclick: e => { bs.forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); show(f); } }, t));
