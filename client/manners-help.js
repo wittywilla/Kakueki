@@ -16,3 +16,5 @@ export const HELP = {
   note: T('Checked on January 1, 2027. We couldn\'t confirm that 110, #8103 and #8891 have help in other languages everywhere. If you can, ask someone who speaks Japanese to stay with you.', '2027年[ねん] 1月[がつ]1日[ついたち] に 確認[かくにん]しました 。 110 、 #8103 、 #8891 で 、 どこ でも ほか の 言葉[ことば] が 使[つか]える か どう か は 、 確認[かくにん]できません でした 。'),
   src: [['警察庁 痴漢・盗撮事犯対策', 'https://www.npa.go.jp/bureau/safetylife/bouhan/chikan/chikantaisaku.html'], ['警察庁 犯罪被害者白書', 'https://www.npa.go.jp/hanzaihigai/whitepaper/2025/zenbun/siryo/siryo-9.html'], ['内閣府 ワンストップ支援センター', 'https://www.gender.go.jp/policy/no_violence/seibouryoku/consult.html'], ['法務省 みんなの人権110番', 'https://www.moj.go.jp/JINKEN/jinken20.html'], ['法務省 外国語人権相談ダイヤル', 'https://www.moj.go.jp/JINKEN/jinken21.html']],
 };
+// The # in a number such as #8103 has to be written %23, or the phone is given no number at all.
+export const telLink = no => 'tel:' + encodeURIComponent(no);

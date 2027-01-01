@@ -66,3 +66,7 @@ test('every word can be tapped', async () => {
   assert.equal([...missing].join(' '), '');
 });
 test('the game never asks for the real camera or photos', () => { const dir = new URL('../client/', import.meta.url); for (const f of readdirSync(dir).filter(f => /^manners.*\.js$/.test(f))) assert.doesNotMatch(readFileSync(new URL(f, dir), 'utf8'), /getUserMedia|mediaDevices|type: 'file'|capture/, f); });
+test('every help line can be dialed, # and all', async () => {
+  const { HELP, telLink } = await import('../client/manners-help.js'), calls = HELP.parts.flatMap(p => p.calls || []); assert.equal(calls.length, 6);
+  for (const c of calls) { const u = new URL(telLink(c.no)); assert.equal(u.hash, '', c.no); assert.equal(decodeURIComponent(u.pathname), c.no); }
+});

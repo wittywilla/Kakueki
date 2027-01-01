@@ -17,7 +17,7 @@ import { SIGNS } from './manners-sign.js';
 import { POSTS } from './manners-post.js';
 import { TALKS } from './manners-talk.js';
 import { DAILY } from './manners-daily.js';
-import { HELP } from './manners-help.js';
+import { HELP, telLink } from './manners-help.js';
 import { withReadings as E, playQuiz, playPost, playTalk } from './manners-play.js';
 
 export const LEVELS = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'];
@@ -139,7 +139,7 @@ export function mannersPage(page, tab) {
     const ja = onlyJa(), lv = level(), J = s => jp(s), t = x => (typeof x === 'string' ? t({ en: SAY[x][0], ja: SAY[x][1] }) : ja ? J(x.ja) : E(x.en));
     if (tab === 'rules') return void fill(page, h('a.backlink', { href: '#/manners' }, t('home')), h('h1', t('rules')), h('p', t(LAWYER)), Object.entries(KINDS).map(([kind, v]) => h('section', h('h2', ja ? J(v.ja) : v.en), h('p.muted', ja ? J(v.aboutJa) : v.about), Object.keys(RULES).filter(id => RULES[id].kind === kind).map(id => ruleCard(id, { ja, J, easy: easyAt(lv) })))));
     // Plain and serious: no Mike, no game, no stamp.
-    if (tab === 'help') return void fill(page, h('a.backlink', { href: '#/manners' }, t('home')), h('h1', t('help')), h('p', t(HELP.first)), HELP.parts.map(p => h('section.mnhelp', h('h2', t(p.title)), p.list && h('ul', p.list.map(x => h('li', t(x)))), p.calls && h('ul.mncalls', p.calls.map(c => h('li', h('a.btn', { href: 'tel:' + c.no }, c.no), h('div', h('strong', t(c.name)), h('p', t(c.about)))))))), ['secret', 'shareprivate', 'childimage'].map(id => ruleCard(id, { ja, J, easy: easyAt(lv) })), h('p.muted', t(HELP.note)), h('p.mnsrc', HELP.src.map(([n, u]) => h('a', { href: u, target: '_blank', rel: 'noopener noreferrer', lang: 'ja' }, n))));
+    if (tab === 'help') return void fill(page, h('a.backlink', { href: '#/manners' }, t('home')), h('h1', t('help')), h('p', t(HELP.first)), HELP.parts.map(p => h('section.mnhelp', h('h2', t(p.title)), p.list && h('ul', p.list.map(x => h('li', t(x)))), p.calls && h('ul.mncalls', p.calls.map(c => h('li', h('a.btn', { href: telLink(c.no) }, c.no), h('div', h('strong', t(c.name)), h('p', t(c.about)))))))), ['secret', 'shareprivate', 'childimage'].map(id => ruleCard(id, { ja, J, easy: easyAt(lv) })), h('p.muted', t(HELP.note)), h('p.mnsrc', HELP.src.map(([n, u]) => h('a', { href: u, target: '_blank', rel: 'noopener noreferrer', lang: 'ja' }, n))));
     const tiles = list => h('div.tiles.mntiles', list.map(q => h('a.tile.scene-tile', { href: q.page }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, jp(q.title)), !ja && h('span', q.en), h('small', ja ? J(q.about.ja) : q.about.en)))));
     const box = picker(draw);
     fill(page, h('a.backlink', { href: '#/library/quests' }, t({ en: 'Side quests', ja: '寄[よ]り道[みち]' })), h('div.phero', h('div', h('h1', t({ en: 'Manners', ja: 'マナー' })), h('p', t({ en: 'Photos, videos and getting along. What\'s the law, what\'s a house rule, and what\'s just kind.', ja: '写真[しゃしん]と 、 人[ひと]との つきあい 。 法律[ほうりつ]と 、 場所[ばしょ]の ルールと 、 マナーの 違[ちが]いが わかります=わかる 。' }))), mike('wave', 96)), box,
