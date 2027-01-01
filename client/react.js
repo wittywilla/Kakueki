@@ -49,17 +49,19 @@ export function choose(set, busy = [], chance = Math.random) {
 // The first one that fits wins. Only plain cases, because no reaction is better than a wrong one.
 const SIGNS = [
   ['relieved', /\b(phew|thank goodness|what a relief|that's a relief|you're a lifesaver|saved me|glad (?:you're|it's|that) )/i],
-  ['shy', /\b(sorry|apologi[sz]e|my fault|how embarrassing|embarrassed|forgive me|pardon)\b/i],
+  ['worried', /\b(sorry to hear|how sorry i am)\b/i], // sorry for someone, not for something they did
+  ['shy', /\b(sorry|i(?:'ll| do| must)?(?: go and)? apologi[sz]e|my apologies|my fault|how embarrassing|embarrassed|forgive me|pardon)\b/i],
   ['laugh', /\b(ha ha|haha|hee hee|that's funny|just kidding|only joking|so funny)\b/i],
   ['surprised', /\?!|!\?|^(what|really|huh|eh|oh|wow|whoa|goodness)[!?]|\b(no way|i can't believe|what a surprise|i had no idea)\b/i],
-  ['worried', /\b(oh no|oh dear|i'm worried|i've lost|i lost|in trouble|a fever|it hurts|that sounds (?:hard|rough|tough)|are you (?:ok|okay|all right)\?|what should i do|what shall (?:i|we) do)\b/i],
+  ['worried', /\b(oh no|oh dear|i'm worried|i've lost|i lost|i've left my|in trouble|a fever|it hurts|that sounds (?:hard|rough|tough)|are you (?:ok|okay|all right)\?|what should i do|what shall (?:i|we) do)\b/i],
   ['cheer', /\b(congratulations|hooray|we did it|you did it|i passed|cheers!|happy birthday)\b/i],
   ['love', /\b(delicious|so cute|how cute|how lovely|i love|so pretty|looks tasty|smells good)\b/i],
   ['sleepy', /\b(good night|so tired|exhausted|so sleepy|i'm sleepy)\b/i],
-  ['bow', /\b(welcome\b(?! back| home)|certainly|nice to meet you|good to meet you|thank you very much|thank you for (?:waiting|coming|your)|excuse me)/i],
+  ['bow', /^(?:welcome\b(?! back| home)|certainly\b)|\b(nice to meet you|good to meet you|thank you very much|thank you for (?:waiting|coming|your)|excuse me)/i],
   ['wave', /^(hello|hi|hey|good morning|good afternoon|good evening|morning|goodbye|bye|see you|welcome back|welcome home)\b|\bsee you (?:later|tomorrow|soon|then|there)\b/i],
-  ['happy', /\b(thank you|thanks|great|wonderful|brilliant|perfect|lovely|i'm (?:so )?(?:happy|glad)|good luck|have fun)\b/i],
-  ['thinking', /^(hmm|well|let me see|let's see|i wonder)\b|\b(i'm not sure|i wonder)\b/i],
+  ['happy', /\b(well done|spot on|that's great|wonderful|brilliant|perfect|lovely|i'm (?:so )?(?:happy|glad)|good luck|have fun)\b/i],
+  ['nod', /\b(thank you|thanks|great)\b/i],
+  ['thinking', /^(hmm|well,|let me see|let's see|i wonder)\b|\b(i'm not sure|i wonder)\b/i],
   ['tilt', /\?["”]?$/],
 ];
 export const feeling = (english, tag) => (tag ? (tag === 'none' ? null : tag) : SIGNS.find(([, re]) => re.test(String(english || '').trim().replace(/’/g, "'")))?.[0] || null);

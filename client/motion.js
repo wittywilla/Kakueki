@@ -1,5 +1,5 @@
 // A friendly note for anyone whose device asks for less motion. Many people don't know that setting is on. It's shown once, only then, and never during a lesson or setup.
-// It stays available in Settings. The website has the same one, so keep the words in step.
+// It stays available in Settings. The website has the same one (kakueki.app, src/page.mjs), so keep the words in step.
 import { h, fill, sheet, toast, S } from './core.js';
 const less = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)') || { matches: false }, KEY = 'kk-motion-note';
 // Checked against each system's own help pages in January 2027 (Windows 10 against MDN's list): [name, "On …", steps, last step to see motion, last step to hold still, a note].
@@ -10,8 +10,8 @@ export const SYSTEMS = {
   windows: ['Windows', 'On this PC', ['Open Start, then Settings.', 'Choose Accessibility, then Visual effects.'], 'Turn on Animation effects.', 'Turn off Animation effects.', 'In Windows 10, choose Ease of Access, then Display. The switch is called Show animations in Windows.'],
   android: ['Android', 'On this device', ['Open the Settings app.', 'Tap Accessibility, then Color and motion.'], 'Turn off Remove animations.', 'Turn on Remove animations.', 'On a Samsung Galaxy, tap Accessibility, then Vision enhancements. The switch is called Reduce animations. On other makes, search Settings for "animations".'],
   chromebook: ['Chromebook', 'On this Chromebook', ['Select the time, then Settings.', 'Choose Accessibility, then Display and magnification.'], 'Turn off Reduced animations.', 'Turn on Reduced animations.', 'If you don\'t see that, look for Remove animations under Color and motion.'],
-  gnome: ['Linux with GNOME, such as Ubuntu or Fedora', 'On GNOME, such as Ubuntu or Fedora', ['Open Settings.', 'Choose Accessibility, then Seeing.'], 'Turn off Reduced Motion.', 'Turn on Reduced Motion.', 'Before GNOME 50, look for a switch about animations in the same place.'],
-  kde: ['Linux with KDE Plasma', 'On KDE Plasma', ['Open System Settings.', 'Search for "animation speed".'], 'Move the slider away from Instant.', 'Move the slider to Instant.', 'On other Linux desktops, look for animations or effects in the system\'s settings.'],
+  gnome: ['Linux with GNOME, such as Ubuntu or Fedora', 'On GNOME, such as Ubuntu or Fedora', ['Open Settings.', 'Choose Accessibility, then Seeing.'], 'Turn off Reduced Motion.', 'Turn on Reduced Motion.', 'Before GNOME 50, there\'s a switch called Animation Effects instead. Turn that on to see motion.'],
+  kde: ['Linux with KDE Plasma', 'On KDE Plasma', ['Open System Settings.', 'Choose Animations.'], 'Move the animation speed away from Instant.', 'Move the animation speed to Instant.', 'On other Linux desktops, look for animations or effects in the system\'s settings.'],
 };
 // An iPad asks for the Mac version of pages, but a Mac has no touch screen. Linux doesn't say which desktop it runs, so both are shown.
 export function systemOf(ua = navigator.userAgent, touch = navigator.maxTouchPoints) {
@@ -22,11 +22,11 @@ const how = (k, title, tag) => [h(tag, title), h('ol.msteps', stepsFor(k, less.m
 
 let shut = null;
 function show() {
-  const mine = systemOf(), others = Object.keys(SYSTEMS).filter(k => !mine.includes(k)), title = less.matches ? 'Kakueki is holding still' : 'Motion settings', head = h('h2', { tabindex: -1, autofocus: true }, title);
+  const mine = systemOf(), others = Object.keys(SYSTEMS).filter(k => !mine.includes(k)), title = less.matches ? 'Everyone\'s holding still' : 'Motion settings', head = h('h2', { tabindex: -1, autofocus: true }, title);
   const close = sheet(title, h('div.motion', head,
-    less.matches ? [h('p', 'Your device is set to reduce motion, so the train and everyone in town are keeping still. Some people don\'t know this setting is on.'), h('p', 'If you like it this way, that\'s perfectly fine. Everything works just the same. If you\'d like to see everyone move, here\'s how:')]
+    less.matches ? [h('p', 'Kakueki normally moves: trains roll in and the passengers wander about. Your device has a setting on that asks for less motion, so we\'ve kept everything still.'), h('p', 'If you like it this way, there\'s nothing to do, and everything works just the same. If you didn\'t know it was on, here\'s how to change it:')]
       : h('p', 'Motion is on. If you\'d rather have everyone hold still, your device has a setting for that, and Kakueki follows it:'),
-    mine.map(k => how(k, SYSTEMS[k][1], 'h3')), h('details', { open: !mine.length }, h('summary', mine.length ? 'I use something else' : 'Choose your device'), others.map(k => how(k, SYSTEMS[k][0], 'h3'))),
+    mine.map(k => how(k, SYSTEMS[k][1], 'h3')), h('details', { open: !mine.length }, h('summary', mine.length ? 'Other devices' : 'Choose your device'), others.map(k => how(k, SYSTEMS[k][0], 'h3'))),
     h('p.muted', 'This changes your other apps too. You can find these steps again in Settings.')));
   head.focus({ preventScroll: true }); head.closest('dialog').scrollTop = 0; shut = () => { shut = null; if (head.isConnected) close(); };
 }
