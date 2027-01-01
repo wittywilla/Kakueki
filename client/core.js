@@ -211,6 +211,7 @@ export function lookup(tok) {
   const g = S.content.items.find(i => i.kind === 'grammar' && i.title.split('・').includes(tok.surface)); return g ? { grammar: g, word: tok.surface, kana: tok.kana, en: g.en } : null;
 }
 export function jp(text, { tap, more } = {}) {
+  if (!/[\u3040-\u30ff\u3400-\u9fff]/.test(text) && /[a-z] [a-z]/i.test(text)) return h('span', { lang: 'en' }, text); // English keeps its spaces
   // Lines break between phrases: a particle or 。 stays with its word, and an opening bracket with the next one.
   const wrap = h('span.jp', { lang: 'ja' }); let group, size = 0, open = false;
   for (const t of parseTokens(text)) {
