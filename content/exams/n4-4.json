@@ -1143,11 +1143,11 @@
       "options": [
         "雨が ふる",
         "はれる",
-        "風が 強く なる",
+        "ゆきが ふる",
         "くもる"
       ],
       "answer": 1,
-      "explain": "The rain stops early, the morning is cloudy and it's sunny from around midday. The strong wind only comes at night."
+      "explain": "The rain stops early, the morning is cloudy and it's sunny from around midday. Nobody says anything about snow."
     },
     {
       "id": "n4d-h-11",

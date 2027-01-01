@@ -511,13 +511,13 @@
       "type": "composition",
       "stem": "新しい 店は、＿＿ ＿＿ ★ ＿＿ です。",
       "options": [
-        "前の",
+        "前に あった",
         "広い",
         "より",
         "店"
       ],
       "answer": 2,
-      "explain": "新しい 店は、 前の 店 より 広い です。 \"The new shop is bigger than the old one.\" 前の 店より is \"than the old shop\", and it all comes before 広い. That puts より on the star."
+      "explain": "新しい 店は、 前に あった 店 より 広い です。 \"The new shop is bigger than the old one.\" 前に あった 店より is \"than the old shop\", and it all comes before 広い. That puts より on the star."
     },
     {
       "id": "n4e-l-38",
