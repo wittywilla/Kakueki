@@ -7,10 +7,12 @@
 火事です|かじです|火が出ています|There's a fire|you say|Say this to 119 too. Get out first, then call.
 場所はここです|ばしょはここです|ここにいます|This is where I am|you say|Show a map, or read out a shop's name. The place is what they need first.
 息をしていません|いきをしていません|呼吸がありません|They're not breathing|you say|Say this straight away. The operator will tell you what to do.
-AEDを持ってきてください|えーいーでぃーをもってきてください|AEDが必要です|Please bring an AED|you say|It's a machine that can restart a heart, and it talks you through it. Stations and big buildings have them.
+AEDを持ってきてください|えーいーでぃーをもってきてください|AEDが必要です|Please bring an AED|you say|It checks the heart, tells you out loud what to do, and only gives a shock if one is needed. Stations and big buildings have them.
 英語が話せる人はいますか|えいごがはなせるひとはいますか|英語ができますか|Does anyone speak English?|you say|Swap in your own language. 119 and 110 can often add an interpreter to the call.
 大丈夫ですか|だいじょうぶですか|具合が悪いですか|Are you all right?|you say|Say it loudly to someone who's collapsed, and tap their shoulder.
 非常口|ひじょうぐち|逃げるときに使う出口|Emergency exit|on a sign|A green sign with a running figure. Find it when you arrive anywhere new.
+119番に電話してください|ひゃくじゅうきゅうばんにでんわしてください|119番をお願いします|Please call 119|you say|119 is for a fire or an ambulance. Please never call it to practise.
+110番に電話してください|ひゃくとおばんにでんわしてください|110番をお願いします|Please call 110|you say|110 is the police. It has its own reading: ひゃくとおばん.
 # Earthquakes and storms|地震・台風|jishin taifuu
 地震です|じしんです|地面が揺れています|It's an earthquake|announcement|Get under something strong and protect your head. Don't run outside while it's shaking.
 頭を守ってください|あたまをまもってください|頭に気をつけてください|Protect your head|announcement|A bag, a cushion or your arms will do.

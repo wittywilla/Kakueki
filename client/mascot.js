@@ -1,5 +1,5 @@
 // Mike (ミケ), the calico stationmaster.
-// Moods: happy, cheer, think, surprised, sleepy, proud, love, wave, conductor, oops, excited, yum, sing.
+// Moods: happy, cheer, think, surprised, sleepy, proud, love, wave, conductor, oops, excited, yum, sing, and on the phone: phone, and call when it's urgent.
 // Mike never scolds or looks sad. Every mood is friendly, "oops" most of all.
 import { S } from './core.js';
 import { pace } from './art.js';
@@ -22,6 +22,7 @@ const EYES = {
   conductor: twice(x => round(x, 108, 1)) + line('M64 91Q72 88 81 91M136 91Q128 88 119 91', 4.5),
   oops: round(73) + line('M136 100L119 108L136 115', 5),
 };
+EYES.call = `<g class="m-blink">${twice(x => round(x))}</g>` + line('M63 93Q71 86 82 84M137 93Q129 86 118 84', 4); EYES.phone = EYES.happy;
 EYES.wave = EYES.happy; EYES.yum = EYES.cheer; EYES.sing = EYES.sleepy;
 EYES.excited = `<g class="m-beat">${twice(x => `<circle cx="${x}" cy="108" r="13" fill="${EYE}"/><path transform="translate(${x} 107) scale(.95)" d="M0-11L3-3.500L11-3L5 2.500L7 10L0 6L-7 10L-5 2.500L-11-3L-3-3.500z" fill="${GOLD}"/><circle cx="${x + 5}" cy="101" r="2.600" fill="#fff"/>`)}</g>`;
 
@@ -38,6 +39,7 @@ const MOUTH = {
   conductor: OPEN('M91 121Q100 117 109 121Q111 136 100 136T91 121z', '<ellipse cx="100" cy="132" rx="5" ry="2.600" fill="#FF8F9C"/>'),
   oops: `<path d="M95 122v6a6 6.500 0 0 0 12 0v-6z" fill="#FF8F9C" stroke="${EYE}" stroke-width="3"/>` + SMILE,
 };
+MOUTH.call = line('M92 125Q100 119 108 125', 3.5); MOUTH.phone = MOUTH.wave;
 MOUTH.love = MOUTH.wave; MOUTH.excited = MOUTH.cheer;
 MOUTH.yum = `<g class="m-chew">${line('M90 121Q100 133 110 121', 4)}</g>`; MOUTH.sing = OPEN('M93 126a7 7.500 0 1 0 14 0a7 7.500 0 1 0-14 0z', '<ellipse cx="100" cy="130" rx="4" ry="2.300" fill="#FF8F9C"/>');
 
@@ -58,7 +60,9 @@ const FRONT = {
   surprised: arm('l', 'M74 166Q60 158 57 142') + arm('r', 'M126 166Q140 158 143 142'),
   love: arm('l', 'M74 164Q82 168 91 160') + arm('r', 'M126 164Q118 168 109 160'),
   oops: arm('r', 'M130 166Q166 160 158 128'),
+  phone: `<g class="m-arm-r"><rect x="150" y="84" width="17" height="50" rx="5" transform="rotate(9 158 109)" fill="#3E4A66" stroke="${INK}" stroke-width="3.500"/>${limb('M130 168Q176 164 166 124')}</g>`,
 };
+FRONT.call = FRONT.phone;
 
 // Little signs beside the head, clear of every hat.
 const star = (x, y, s) => `<path transform="translate(${x} ${y}) scale(${s})" d="M0-12Q2-2 12 0Q2 2 0 12Q-2 2-12 0Q-2-2 0-12z" fill="${GOLD}" stroke="#C98612" stroke-width="2.500"/>`;
@@ -109,7 +113,7 @@ const EAR_L = 'M43 88C38 62 38 40 46 34S76 43 90 60z', EAR_R = 'M157 88C162 62 1
 
 const LABEL = {
   happy: 'smiling', cheer: 'cheering', think: 'thinking', surprised: 'surprised', sleepy: 'sleepy', proud: 'looking proud',
-  love: 'with heart eyes', wave: 'waving', conductor: 'pointing and calling', oops: 'winking kindly', excited: 'with stars in both eyes', yum: 'eating a rice ball', sing: 'singing',
+  love: 'with heart eyes', wave: 'waving', conductor: 'pointing and calling', oops: 'winking kindly', excited: 'with stars in both eyes', yum: 'eating a rice ball', sing: 'singing', phone: 'on the phone', call: 'on the phone, looking concerned',
 };
 
 export function mike(mood = 'happy', size = 120, hat = S.settings.hat || 'cap') {

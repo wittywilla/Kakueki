@@ -9,6 +9,7 @@ export const SOURCES = {
   call110: ['the Tokyo Metropolitan Police Department', 'https://www.keishicho.metro.tokyo.lg.jp/jiken_jiko/110/110_9110.html', '2027-01-01'],
   osaka110: ['Osaka Prefectural Police', 'https://www.police.pref.osaka.lg.jp/foreign_languag_selection/english/3898.html', '2027-01-01'],
   call118: ['Government Public Relations Online', 'https://www.gov-online.go.jp/media/cd/202509/202509_05.html', '2027-01-01'],
+  firstaid: ['the Fire and Disaster Management Agency\'s first-aid notice of 23 October 2026', 'https://www.fdma.go.jp/laws/tutatsu/items/20261023_kyuuki_01.pdf', '2027-01-01'],
   s7119: ['the Fire and Disaster Management Agency', 'https://www.fdma.go.jp/mission/enrichment/appropriate/appropriate007.html', '2027-01-01'],
   s8000: ['the Ministry of Health, Labour and Welfare', 'https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/newpage_55223.html', '2027-01-01'],
   s9110: ['Government Public Relations Online', 'https://www.gov-online.go.jp/article/201309/entry-7508.html', '2027-01-01'],
@@ -192,6 +193,9 @@ export const FACTS = {
   emergency: [
     ['Call 119 for a fire or an ambulance. They usually ask five things: fire or medical, where you are, what happened, the person\'s age, and your name and number. Don\'t hang up first. They may tell you how to help.', 'ambulance'],
     ['If you don\'t know the address, name a big building, a shop or a crossing nearby.', 'call119'],
+    ['If someone collapses: make sure it\'s safe, tap their shoulder and call to them, then shout for help. Ask one person to call 119 and another to bring an AED. If you can\'t tell whether they\'re responding, do this anyway.', 'firstaid'],
+    ['Look for normal breathing for 10 seconds at most. If there isn\'t any, or you can\'t tell, start chest compressions: the middle of the chest, about 5 cm deep for an adult, 100 to 120 times a minute. The 119 operator can guide you on speakerphone.', 'firstaid'],
+    ['An AED checks the heart and gives a shock only if one is needed. Turn it on and follow its voice. After a shock, or if it says no shock is needed, go straight back to compressions. Keep going until the crew takes over, or the person breathes normally or moves with purpose.', 'firstaid'],
     ['Call 110 for the police, for a crime or an accident that\'s happening now.', 'call110'],
     ['The ambulance itself is free. You pay for treatment at the hospital, and a few areas add a charge at large hospitals if it turns out not to have been urgent. In an emergency, call without worrying about that.', 'saitama119', 'area and hospital'],
     ['Most fire departments can bring an interpreter onto a 119 call. Say your language, then stay on the line while they connect.', 'interpret119', 'city, and not everywhere has it'],
@@ -492,4 +496,4 @@ export const FACTS = {
   ],
 };
 // Numbers shown at the top of every page. Kept as plain text, so nobody rings them by accident.
-export const NUMBERS = [['119', 'Fire or ambulance', '火事・救急'], ['110', 'Police', '警察'], ['118', 'Coast guard', '海上保安庁']];
+export const NUMBERS = [['119', 'Fire or ambulance', '火事・救急', 'ひゃくじゅうきゅうばん'], ['110', 'Police', '警察', 'ひゃくとおばん'], ['118', 'Coast guard', '海上保安庁', 'ひゃくじゅうはちばん']];

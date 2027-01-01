@@ -16,7 +16,7 @@ const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : ms));
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
-const EN = { ...ABROAD_EN, ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
+const EN = { ...ABROAD_EN, ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 救急隊員: 'Ambulance crew', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 
@@ -46,7 +46,8 @@ export function playQuest(id, theme) {
   let right = 0, asked = 0, en = false, crew = null; const view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), part = q.parts?.[theme], where = part?.room || q.scene; if (part) view.npc = part.npc;
   const set = h('div.set'), panel = h('div.panel.talkbox'), root = h('div.scene', set, panel); g.stage.classList.add('sceneplay');
   const cat = h('div.cat'), art = html('art', ''), sky = h('div.weather'); fill(set, art, cat, sky);
-  const mood = m => fill(cat, mike(m, 92));
+  // On the phone, Mike keeps holding it. In an emergency Mike looks concerned the whole time.
+  const mood = m => { const at = set.dataset.frame; fill(cat, mike(at === 'call-room' ? 'phone' : ['sos-room', 'blaze-room', 'police-room'].includes(at) ? 'call' : m, 92)); };
   const show = (name, cls = '') => { art.innerHTML = frame(name, view); set.className = 'set ' + cls; set.dataset.frame = name; };
   const live = v => (g.live ? v : new Promise(() => {})); // Leaving the quest simply stops the script here.
   const note = src => { for (const k of parseTokens(src)) if (!k.punct && !k.gloss) { const v = S.byWord.get(k.lemma); if (v) words.set(v.id, v); } };

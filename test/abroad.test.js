@@ -44,7 +44,9 @@ test('every fact has an official source, and a day it was checked', () => {
 });
 test('the emergency numbers are right, and on every page', () => {
   assert.deepEqual(NUMBERS.map(n => n.slice(0, 2)), [['119', 'Fire or ambulance'], ['110', 'Police'], ['118', 'Coast guard']]);
-  const page = text('client/abroad.js'); for (const f of ['browse', 'topicPage', 'pathPage']) assert.ok(page.split(`function ${f}(`)[1].split('\nfunction ')[0].includes('numbers('), f);
+  assert.deepEqual(NUMBERS.map(n => n[3]), ['ひゃくじゅうきゅうばん', 'ひゃくとおばん', 'ひゃくじゅうはちばん']);
+  assert.deepEqual([...levelsOf(topic('emergency'))].sort(), ['N1', 'N2', 'N3', 'N4', 'N5', 'NEW'], 'emergencies have something for everyone');
+  const page = text('client/abroad.js'); assert.match(page, /never call 119 or 110 to practise/); for (const f of ['browse', 'topicPage', 'pathPage']) assert.ok(page.split(`function ${f}(`)[1].split('\nfunction ')[0].includes('numbers('), f);
   assert.ok(!/tel:/.test(page), 'a tap would make a real call');
 });
 test('paths only suggest: each leads to real topics, and nothing is ever locked', () => {
@@ -60,7 +62,7 @@ test('each part of a quest opens on its own, and every word in it can be tapped'
   const known = new Set(content.items.flatMap(i => (i.word ? [i.word] : i.kind === 'grammar' ? i.title.split('・') : []))), missing = new Set();
   const see = src => { for (const t of parseTokens(src)) if (!t.punct && !t.gloss && hasJapanese(t.surface) && !known.has(t.lemma) && !known.has(t.surface) && !MANGA_WORDS[t.surface] && !wordHelp(t.surface)) missing.add(t.surface); };
   for (const q of ABROAD_QUESTS) { assert.equal(q.home, '#/abroad/' + q.id.slice(2)); for (const [k, p] of Object.entries(q.parts)) {
-    assert.match(p.level, /^N[1-5]$/); assert.ok(FRAMES[p.room + '-room'], `${q.id}/${k}: no room called ${p.room}`); assert.ok(p.about && p.scene && p.how && p.art.length, `${q.id}/${k}`); let asked = 0;
+    assert.match(p.level, /^(NEW|N[1-5])$/); assert.ok(FRAMES[p.room + '-room'], `${q.id}/${k}: no room called ${p.room}`); assert.ok(p.about && p.scene && p.how && p.art.length, `${q.id}/${k}`); let asked = 0;
     for (let i = 0; i < 60; i++) { const ask = (f, r) => async (...a) => { asked++; f?.(...a); return r(...a); }, s = { ...abroadPlayer({ read, id: q.id, see }), theme: k, pick, chance: p => Math.random() < p, shuffle: a => [...a].sort(() => Math.random() - .5), vary: (_, l) => pick(l), say: async (w, t) => { read(t, q.id); see(t); }, choose: ask(null, (x, os) => pick(os).v), blank: ask((x, t, os, a) => see(t.replace('＿＿', a)), () => true), form: ask(o => { assert.equal(o.facts[0], MADE_UP); for (const [ja, , os] of o.rows) { see(ja); os.forEach(see); } }, () => true), number: ask(o => see(o.line[1]), () => true) }; for (const f of ['letter', 'steps']) { const g = s[f]; s[f] = async o => { asked++; return g(o); }; } assert.equal(await q.play(s), k); }
     assert.ok(asked / 60 >= 1, `${q.id}/${k} asks nothing`);
   } }

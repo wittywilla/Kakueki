@@ -48,4 +48,4 @@ export const TOPICS = [
   T('leaving', 'paper', 'l', '帰国[きこく] の 手続[てつづ]き', 'Leaving Japan', 'Notices, deposits, last taxes, and goodbyes', 'LV', 'moving out leaving pension refund deposit tax goodbye close account', ['home', 'tax']),
 ];
 export const topic = id => TOPICS.find(t => t.id === id);
-export const levelsOf = t => { const all = new Set([t.stop[0] === 'VI' ? 'N5' : 'N4', ...(t.quest ? Object.values(t.quest.parts).map(p => p.level) : [])]); return ['N5', 'N4', 'N3', 'N2', 'N1'].filter(l => all.has(l)); };
+export const levelsOf = t => { const all = new Set([t.stop[0] === 'VI' ? 'N5' : 'N4', ...(t.quest ? Object.values(t.quest.parts).map(p => p.level) : [])]); return ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'].filter(l => all.has(l)); };
