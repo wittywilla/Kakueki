@@ -9,8 +9,8 @@ android {
         minSdk = 26
         // 37 adds a permission for reaching the home network, so read docs/MOBILE.md before raising this.
         targetSdk = 36
-        versionCode = 1
-        versionName = "0.1.0"
+        versionCode = 2
+        versionName = "0.1.1"
     }
 
     // The same app twice: Google Play has its own rules about donations, so each build says where it came from. client/stores.js reads it.

@@ -2,6 +2,8 @@
 
 ## Next
 
+## 0.1.1-alpha
+
 - Kakueki as an app for Mac, Windows and Linux, installed or portable. There's no server to set up, and nothing else to install. [How to get started](docs/DESKTOP.md).
 - **Say this** tells you what to do when the microphone is blocked, including inside another app's browser, and wakes up more reliably in Safari. Very quiet microphones now work, and it keeps a second copy of the sound in case the browser's recorder fails.
 - **Reading speed:** a button at the top of every lesson, manga, story, conversation and article. Everything is read more slowly to begin with.
