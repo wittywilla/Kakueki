@@ -44,7 +44,7 @@ function putCourse(to, contentDir) {
   put('course.json', { etag: c.etag, version: c.course.version, complete: c.complete, items: c.items.map(({ id, kind, level, script }) => ({ id, kind, level, script })), journeys: c.journeys.map(j => j.id), endings, moves: [...moves], examInfo });
   // The server's own code, as it is. What it takes from files that only run in Node comes from these two instead.
   for (const f of ['fsrs.js', 'progress.js', 'exam.js']) put('server/' + f, text('server/' + f));
-  put('server/carried.js', swap('carried.js', text('server/carried.js'), "'../client/shop.js'", "'../../shop.js'"));
+  put('server/carried.js', [['shop'], ['express-rules']].reduce((s, [f]) => swap('carried.js', s, `'../client/${f}.js'`, `'../../${f}.js'`), text('server/carried.js')));
   put('server/content.js', `// Made by mobile/tools/pack.mjs from server/content.js.\nexport const LEVELS = ${JSON.stringify(LEVELS)}, REFERENCE = ${JSON.stringify(REFERENCE)};\n`);
   put('server/recordings.js', `// Made by mobile/tools/pack.mjs from server/recordings.js.\nexport const voiceKey = ${voiceKey};\n`);
 }

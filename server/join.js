@@ -6,17 +6,17 @@ export const JOIN = 1, BIGGEST = 32e6, KEEP = 3, TICKET = 2 * 60000;
 const HOUR = 3600000, digest = t => createHash('sha256').update('ticket:' + t).digest('hex');
 // What went wrong, in words for someone who never saw a file: their app made it.
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
-const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', exams: 'id,level,ts,seconds,result' };
+const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', exams: 'id,level,ts,seconds,result' };
 
 export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
   const tickets = new Map(), tries = new Map();
-  const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); return r; };
+  const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); for (const x of r.express) x.splits = JSON.parse(x.splits); return r; };
   const save = (u, rows, was) => {
     for (const [n, c] of Object.entries(COLUMNS)) {
       // Only what's new or different is written, so joining a second time writes nothing.
       const had = new Set(was[n]), put = rows[n].filter(r => !had.has(r)); if (!put.length) continue; const cols = n === 'exams' ? c.slice(3) : c, keys = cols.split(',');
-      const q = db.prepare(`INSERT ${n === 'exams' ? '' : 'OR REPLACE '}INTO ${n}(user,${cols}) VALUES(?${',?'.repeat(keys.length)})`); for (const r of put) q.run(u, ...keys.map(k => (k === 'result' && typeof r[k] !== 'string' ? JSON.stringify(r[k]) : r[k])));
+      const q = db.prepare(`INSERT ${n === 'exams' ? '' : 'OR REPLACE '}INTO ${n}(user,${cols}) VALUES(?${',?'.repeat(keys.length)})`); for (const r of put) q.run(u, ...keys.map(k => ((k === 'result' && typeof r[k] !== 'string') || k === 'splits' ? JSON.stringify(r[k]) : r[k])));
     }
   };
   const kept = u => sql('SELECT id, ts, how FROM joins WHERE user=? AND before IS NOT NULL ORDER BY ts DESC').all(u);

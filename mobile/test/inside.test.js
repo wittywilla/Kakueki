@@ -19,7 +19,7 @@ async function server(t) {
 }
 const still = t => { t.mock.timers.enable({ apis: ['Date'], now: NOW }); t.mock.method(Math, 'random', () => .5); };
 // Lists come back in each database's own order, which nothing relies on.
-const tidy = x => { const s = a => [...a].sort((p, q) => (JSON.stringify(p) < JSON.stringify(q) ? -1 : 1)), o = { ...x }; for (const k of ['cards', 'reviews', 'writing', 'journeys', 'exams', 'wallet']) if (Array.isArray(o[k])) o[k] = s(o[k].map(r => (Array.isArray(r) ? r : Object.fromEntries(Object.entries(r).sort())))); return o; };
+const tidy = x => { const s = a => [...a].sort((p, q) => (JSON.stringify(p) < JSON.stringify(q) ? -1 : 1)), o = { ...x }; for (const k of ['cards', 'reviews', 'writing', 'journeys', 'exams', 'express', 'wallet']) if (Array.isArray(o[k])) o[k] = s(o[k].map(r => (Array.isArray(r) ? r : Object.fromEntries(Object.entries(r).sort())))); return o; };
 const day = NOW => new Date(NOW).toISOString().slice(0, 10);
 
 test('the same requests get the same answers from the server and from the device', async t => {
@@ -42,6 +42,15 @@ test('the same requests get the same answers from the server and from the device
   const j = c.journeys[0].id; for (const [id, score, total] of [[j, 1, 2], [j, 2, 2], [j, 0, 2], [j, 3, 4], [j, 500, -5], [c.journeys[1].id, 'x', null], ['nope', 1, 1]]) await both('POST', '/api/journeys', { id, score, total }); await same();
   for (const l of ['N5', 'N4', 'N3', 'N2', 'N1', 'N9', '']) { const r = await both('GET', '/api/exam?level=' + l); if (r.status !== 200) continue; assert.ok(!('answer' in r.body.questions[0])); const qs = r.body.questions; await both('POST', '/api/exam', { level: l, ids: qs.map(x => x.id), answers: Object.fromEntries(qs.map((x, i) => [x.id, i % 4])), seconds: 61.7 }); }
   await both('POST', '/api/exam', { level: 'N5', ids: ['nope'] }); await both('POST', '/api/exam', { level: 'N5' }); await both('POST', '/api/exam', { level: 'N8', ids: [] }); await same();
+  // Express challenges: the same draw, the same marks, the same points and stamps. Each place names a run its own way, so that's set aside.
+  const RID = ['', ''], race = async (p, body) => { const out = []; for (const [i, w] of [a, b].entries()) { const r = await w.call('POST', '/api/express/' + p, { ...body, ...(body.id === 'mine' && { id: RID[i] }) }); if (r.body.inside) delete r.body.inside; if (p === 'start' && r.status === 200) RID[i] = r.body.id; if ('id' in r.body && body.id === 'mine') r.body.id = 'mine'; if (p === 'start') delete r.body.id; out.push(r); } assert.equal(out[1].status, out[0].status, p); assert.deepEqual(tidy(out[1].body), tidy(out[0].body), p); return out[0]; };
+  const { isRight } = await import('../../client/express-rules.js'), right = q => { const i = c.byId.get(q.i); return ['read', 'write', 'type', 'gap', 'order'].includes(q.f) ? (q.f === 'type' ? i.romaji : q.f === 'gap' ? q.o.find(o => isRight(q, o, c.byId)) : q.f === 'order' ? null : i.kana) : q.i; };
+  const stops = c.stations.filter(s => s.line === 'N5').slice(0, 4); await race('start', { scope: 'N5-38/0' }); await race('start', {}); await both('POST', '/api/known', { items: stops.flatMap(s => s.items) });
+  for (const [scope, o, ms, clock] of [[stops[0].id + '/0', { hear: true }, 900, 'on'], [stops[0].id + '/0', { input: 'touch', pace: 2 }, 1200, 'on'], [stops[1].id + '/0', { typing: false, pace: 7 }, 40000, 'on'], ['line:N5', {}, 2000, 'on'], [stops[2].id + '/0', {}, 9000, 'off'], [stops[0].id + '/0', {}, 10, 'on']]) {
+    const s = (await race('start', { scope, ...o })).body; t.mock.timers.tick(60000); const body = { id: 'mine', clock, day: today, answers: s.questions.map((q, n) => ({ g: n % 9 === 8 ? null : right(q), ms: ms + n, slip: n === 4 })) }; const r = (await race('finish', body)).body; assert.ok(r.n === s.questions.length); await race('finish', body); await same();
+    await race('finish', { ...body, id: 'late-' + scope.replace(/\W/g, '-') + ms, run: s }); await race('finish', { ...body, id: 'odd', run: { ...s, questions: s.questions.slice(1) } });
+  }
+  for (const x of [{}, { id: 5 }, { id: 'no such' }, { id: 'gone' }, { id: 'gone', run: { scope: 'toString/0' } }]) await race('finish', x); await both('GET', '/api/express/board?scope=' + stops[0].id + '/0'); await same();
   for (const set of ['hiragana', 'katakana', 'N5', 'N1']) await both('GET', `/strokes/${set}.json`);
   for (const [m, p] of [['GET', '/api/nothing'], ['GET', '/api/reviews'], ['GET', '/api/constructor']]) await both(m, p); await both('POST', '/api/state', {});
   // Both export the same file.

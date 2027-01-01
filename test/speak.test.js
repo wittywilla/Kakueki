@@ -30,3 +30,11 @@ test('a very quiet microphone is still graded, as long as the voice stands out',
   for (const by of [.02, .005]) { const g = await grade(voice('aiueo', { seed: 4 }).map(x => x * by), ref, others); assert.equal(g.grade, 'clear', String(by)); }
   let r = 7; assert.equal((await grade(new Float32Array(24000).map(() => { r = (r * 16807) % 2147483647; return (r / 2147483647 - .5) * .004; }), ref, others)).grade, 'quiet', 'a quiet room isn\'t a voice');
 });
+test('a blocked microphone gets advice for where Kakueki is running', async () => {
+  const { S } = await import('./lesson-kit.js'), { blocked } = await import('../client/speak.js'), was = Object.getOwnPropertyDescriptor(globalThis, 'navigator'), said = () => [blocked()].flat().map(x => x?.textContent ?? x).join('');
+  const on = platform => Object.defineProperty(globalThis, 'navigator', { configurable: true, value: { platform, maxTouchPoints: 0, userAgent: 'AppleWebKit' } });
+  try {
+    S.user = { desktop: true }; on('MacIntel'); assert.match(said(), /System Settings > Privacy & Security > Microphone, then open/); on('Win32'); assert.match(said(), /Privacy & security > Microphone, turn on microphone access for desktop apps/); on('Linux x86_64'); assert.match(said(), /sound settings/);
+    for (const p of ['MacIntel', 'Win32', 'Linux x86_64']) { on(p); assert.doesNotMatch(said(), /browser|this site/); } S.user = { inside: true }; assert.match(said(), /your device's settings/); S.user = { desktop: false }; assert.match(said(), /your browser's settings/);
+  } finally { Object.defineProperty(globalThis, 'navigator', was); }
+});

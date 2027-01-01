@@ -80,6 +80,7 @@ export function applyMoves(db, moves, dataDir) {
   try {
     for (const [t, col, a, b] of jobs) {
       if (t === 'cards') db.prepare('DELETE FROM cards WHERE item=?1 AND EXISTS(SELECT 1 FROM cards o WHERE o.user=cards.user AND o.skill=cards.skill AND o.item=?2 AND o.s>cards.s)').run(b, a);
+      if (t === 'journeys') db.prepare('DELETE FROM journeys WHERE id=?1 AND EXISTS(SELECT 1 FROM journeys o WHERE o.user=journeys.user AND o.id=?2 AND o.best*max(journeys.total,1)>journeys.best*max(o.total,1))').run(b, a);
       if (t === 'writing') db.prepare('DELETE FROM writing WHERE item=?1 AND EXISTS(SELECT 1 FROM writing o WHERE o.user=writing.user AND o.item=?2 AND o.stage>writing.stage)').run(b, a);
       db.prepare(`UPDATE OR IGNORE ${t} SET ${col}=? WHERE ${col}=?`).run(b, a); db.prepare(`DELETE FROM ${t} WHERE ${col}=?`).run(a);
     }

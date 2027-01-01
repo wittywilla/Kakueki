@@ -11,13 +11,13 @@
     <uses-feature android:name="android.hardware.microphone" android:required="false" />
     <uses-feature android:name="android.hardware.touchscreen" android:required="false" />
 
-    <!-- No backup: the only thing here is a sign-in, and that should stay on this device. -->
+    <!-- No backup here: a sign-in should stay on this device. The full app backs up its own progress (src/full). -->
     <application
         android:allowBackup="false"
         android:dataExtractionRules="@xml/no_backup"
         android:fullBackupContent="false"
         android:icon="@mipmap/ic_launcher"
-        android:label="@string/app_name"
+        android:label="${name}"
         android:networkSecurityConfig="@xml/network"
         android:supportsRtl="false"
         android:theme="@style/Kakueki"
