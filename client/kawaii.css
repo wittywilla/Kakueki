@@ -45,7 +45,6 @@ body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto
 .stage:has(>.teach){display:grid;align-content:safe center}.stage:has(>.teach)>*{width:100%}.depart{margin-inline:auto}
 @media(max-width:679.98px){.q:has(>.opts):not(.exam)>.qtitle+:not(.opts){margin-block:auto}.stage:not([data-fit="4"]) .q>.sentence,.stage:not([data-fit="4"]) .q>div>.sentence{font-size:1.45rem;line-height:2}}
 .stage:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .depart .mike{width:48px!important}.stage[data-fit="4"] .depart{display:none}.stage[data-fit="4"] .teach :is(.big,.cue,.kicker){margin-block:0}.stage[data-fit="4"] .teach .example{margin:4px 0;padding:4px 10px}.stage[data-fit="4"] .teach .example p{line-height:1.55}.stage[data-fit="4"] .teach .say{margin-bottom:0}
-.track{height:14px;border-radius:var(--pill);background:var(--fill)}.track-fill{border-radius:var(--pill)}.track-train{top:-6px;width:38px;height:26px;left:calc(var(--p)*(100% - 38px));border:0;border-radius:0;background:url(/favicon.svg) center/contain no-repeat}.track-train::after{display:none}
 /* the placement quiz had a progress bar nobody could see */
 .phead>.bar{flex:1;height:14px;border-radius:var(--pill);background:var(--fill);overflow:hidden}.phead>.bar i{display:block;width:0;height:100%;border-radius:inherit;background:var(--go);transition:width .4s}
 /* the answer lands with a little bounce, and the reply slides up to meet it */
@@ -56,12 +55,12 @@ body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto
 .page:not(.home){animation:arrive .2s ease-out}
 
 /* lesson summary */
-.finish{display:flow-root}.finish h1{font-size:2rem}.finish .arrive{display:table;margin:12px auto 8px;padding:3px 18px;border-radius:var(--pill);background:var(--pink);color:var(--ink);font-size:1.15rem}.finish>.lead{display:table;margin:12px auto;padding:10px 22px;border-radius:20px;background:var(--lemon);color:var(--ink);font-weight:700}.finish>.lead:empty{display:none}.finish>.mike{animation:yay .5s .1s var(--pop)}.finish .pullin{border:2px solid var(--edge);background:var(--panel)}
+.finish{display:flow-root}.finish h1{font-size:2rem}.finish .arrive{display:table;margin:12px auto 8px;padding:3px 18px;border-radius:var(--pill);background:var(--pink);color:var(--ink);font-size:1.15rem}.finish>.lead{display:table;margin:12px auto;padding:10px 22px;border-radius:20px;background:var(--lemon);color:var(--ink);font-weight:700}.finish>.lead:empty{display:none}
 .finish>.stack:last-child{position:sticky;bottom:0;z-index:2;margin:10px -16px 0;padding:12px 16px calc(14px + env(safe-area-inset-bottom));background:var(--bg);box-shadow:0 -14px 14px var(--bg)}.page.finish:has(>.stack:last-child){padding-bottom:0}
 
 /* petals drift down once: one layer, moved by the graphics chip, gone when motion is turned down */
 .finish::before{content:"";position:fixed;z-index:3;inset:0 0 auto;height:45vh;pointer-events:none;opacity:0;background:radial-gradient(ellipse 9px 6px at 12% 20%,#FF9DB5 95%,#0000),radial-gradient(ellipse 6px 9px at 27% 64%,#FFC95C 95%,#0000),radial-gradient(ellipse 9px 6px at 41% 34%,#8FD9B3 95%,#0000),radial-gradient(ellipse 7px 10px at 58% 78%,#FF9DB5 95%,#0000),radial-gradient(ellipse 10px 7px at 71% 24%,#B9A2F0 95%,#0000),radial-gradient(ellipse 7px 9px at 86% 56%,#FF9DB5 95%,#0000),radial-gradient(ellipse 8px 6px at 94% 12%,#FFC95C 95%,#0000);animation:petals 2.6s ease-in .15s backwards}
-.finish>.lead{text-wrap:balance}@media(max-height:850px){.finish{padding-top:12px}.finish>.mike{width:112px!important}}@media(max-height:640px){.finish>.mike{width:84px!important}.finish .pullin{display:none}.finish h1{font-size:1.6rem}.finish>.stack{gap:8px}}
+.finish>.lead{text-wrap:balance}@media(max-height:850px){.finish{padding-top:12px}}@media(max-height:640px){.finish h1{font-size:1.6rem}.finish>.stack{gap:8px}}
 
 /* progress */
 .know-all{display:flex;align-items:center;justify-content:center;flex-wrap:wrap;gap:8px 24px;text-align:center}.page>.know-all{margin:8px 0 18px}.know-all h1{font-size:clamp(1.6rem,6vw,2.3rem)}.know-all .mike{flex:none}.know-all p{margin:0}.know-all .btn{white-space:nowrap}

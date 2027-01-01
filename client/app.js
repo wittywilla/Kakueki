@@ -2,7 +2,8 @@ import { readManga } from './manga.js';
 import { playQuest } from './scenes.js';
 import { writePage } from './write.js';
 import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flush, setting, saveSettings, speak, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted } from './core.js';
-import { ride, FRIENDS } from './train.js';
+import { FRIENDS } from './train.js';
+import { diorama, catTrain, friendAt, friendArt } from './diorama.js';
 import { animal } from './art.js';
 import './fit.js';
 import './sides.js';
@@ -43,9 +44,9 @@ function shell(tab, cls = '') {
     h('nav.tabs', { 'aria-label': 'Main' }, TABS.map(([id, k, t]) => h('a', { href: '#/' + id, 'aria-current': tab === id ? 'page' : null }, h('b', { lang: 'ja', 'aria-hidden': 'true' }, k), h('span', t)))), page);
   return page;
 }
-function sign(st, action) {
+function sign(st, action, kicker) {
   const sts = S.content.stations.filter(s => s.line === st.line), i = sts.indexOf(st), a = sts[i - 1], b = sts[i + 1];
-  return h('section.sign', { 'data-line': st.line }, h('div.sign-main', h('p.sign-jp', { lang: 'ja' }, st.jp), h('p', `${st.romaji} · ${st.name}`)), h('div.sign-band', h('span.num', h('small', st.line === 'KANA' ? 'KN' : st.line), String(i + 1).padStart(2, '0'))), h('div.sign-nb', a ? h('a', { href: '#/station/' + a.id, lang: 'ja', 'aria-label': 'Previous stop: ' + a.name }, '‹ ' + a.jp) : h('span'), b ? h('a', { href: '#/station/' + b.id, lang: 'ja', 'aria-label': 'Next stop: ' + b.name }, b.jp + ' ›') : h('span')), action);
+  return h('section.sign', { 'data-line': st.line }, h('div.sign-main', kicker && h('p.sign-kicker', kicker), h('p.sign-jp', { lang: 'ja' }, st.jp), h('p', `${st.romaji} · ${st.name}`)), h('div.sign-band', h('span.num', h('small', st.line === 'KANA' ? 'KN' : st.line), String(i + 1).padStart(2, '0'))), h('div.sign-nb', a ? h('a', { href: '#/station/' + a.id, lang: 'ja', 'aria-label': 'Previous stop: ' + a.name }, '‹ ' + a.jp) : h('span'), b ? h('a', { href: '#/station/' + b.id, lang: 'ja', 'aria-label': 'Next stop: ' + b.name }, b.jp + ' ›') : h('span')), action);
 }
 function home() {
   const kanaDone = S.data.progress.other.hiragana.learned; line ??= setting('line') || (kanaDone ? setting('level') : 'KANA'); if (!LINES[line]) line = 'N5';
@@ -54,8 +55,11 @@ function home() {
   const hr = new Date().getHours(), greet = hr < 5 ? ['ねむい…', "It's late. Just a quick one tonight?", 'sleepy'] : hr < 11 ? ['おはよう！', 'Good morning.', 'wave'] : hr < 18 ? ['こんにちは！', 'Good to see you.', 'wave'] : hr < 23 ? ['こんばんは！', 'Good evening.', 'happy'] : ['そろそろねるよ', 'Nearly bedtime.', 'sleepy'];
   const away = gap(); if (!tapped() && away > 0) greet.splice(0, 3, 'おかえり！', away > 2 ? 'Welcome back! Everything\'s just where you left it.' : 'Welcome back.', 'cheer');
   // Mike likes being patted, and answers a little differently each time.
-  const cat = h('button.cat', { type: 'button', 'aria-label': 'Pat Mike', onclick: () => { const [m, j, e] = PATS[pats++ % PATS.length]; fill(cat, mike(m, 120)); fill(bubble, h('p', { lang: 'ja' }, j), h('span', e)); } }, mike(greet[2], 120)), bubble = h('div.bubble', { role: 'status' }, h('p', { lang: 'ja' }, greet[0]), h('span', greet[1]));
-  const tap = tapped() ? h('p.muted', 'You\'ve tapped in today') : h('button.tapin', { onclick: async e => { const b = e.currentTarget; if (await tapIn(b)) { fill(cat, mike(MILESTONES.some(m => m.days === streak()) ? 'proud' : 'conductor', 120)); fill(bubble, h('p', { lang: 'ja' }, 'ピッ！いってらっしゃい！'), h('span', 'Beep! Have a good one.')); speak('いってらっしゃい'); b.replaceWith(h('p.muted', { role: 'status' }, '+10 points on your card')); page.parentNode.querySelector('.pts').lastChild.textContent = S.data.wallet.points.toLocaleString() + ' pt'; } } }, h('i'), 'Tap in for today');
+  const said = h('div.mikesays', { role: 'status' }, h('p', { lang: 'ja' }, greet[0]), h('span', greet[1])), say = (j, e) => fill(said, h('p', { lang: 'ja' }, j), h('span', e));
+  const cat = h('button.cat', { type: 'button', 'aria-label': 'Pat Mike', onclick: () => { const [m, j, e] = PATS[pats++ % PATS.length]; fill(cat, mike(m, 116)); say(j, e); } }, mike(greet[2], 116));
+  const tap = tapped() ? h('small.muted', 'You\'ve tapped in today') : h('button.tapin', { onclick: async e => { const b = e.currentTarget; if (await tapIn(b)) { fill(cat, mike(MILESTONES.some(m => m.days === streak()) ? 'proud' : 'conductor', 116)); say('ピッ！いってらっしゃい！', 'Beep! Have a good one.'); speak('いってらっしゃい'); b.replaceWith(h('small.muted', { role: 'status' }, '+10 points on your card')); page.parentNode.querySelector('.pts').lastChild.textContent = S.data.wallet.points.toLocaleString() + ' pt'; } } }, h('i'), 'Tap in for today'), bubble = h('div.bubble', said, tap);
+  // The platform: Mike in front, the cat train behind him, and this line's countryside beyond.
+  const aboard = S.content.stations.filter(s => stationState(s).done).length, mkScene = l => add(diorama(l, '.dio-home'), catTrain(aboard), h('i.dio-plat'), cat, bubble); let sceneEl = mkScene(line);
   const row = (jpT, t, right, href) => h('a.dep', { href }, h('span', { lang: 'ja' }, jpT), h('span', t), h('b', right));
   const board = h('section.board', { 'aria-label': 'Departures' }, h('header', h('h2', { lang: 'ja' }, '発車案内'), h('span', 'For a change')), story && row('読書', story.en, pct(readable(story)) + ' known', '#/read/' + story.id), quest && row('寄道', quest.en, 'Quest', '#/read/' + quest.id), row('遊ぶ', 'A quick game', 'Games', '#/games'));
   const map = h('section.map', { 'data-line': line }), drawMap = () => {
@@ -67,10 +71,10 @@ function home() {
       past > 0 && h('details.behind', h('summary', h('span.pals', { 'aria-hidden': 'true' }, sts.slice(Math.max(0, past - 4), past).map((s, i) => friend(Math.max(0, past - 4) + i))), h('span', `${past} finished ${past === 1 ? 'stop' : 'stops'}`)), h('ol', sts.slice(0, past).map(stop))),
       h('ol', sts.slice(past).map((s, i) => stop(s, past + i)), h('li.end', h('div', h('i.dot'), h('span.sn', h('span', { lang: 'ja' }, '終点'), h('small', after ? `End of the line. Change here for the ${LINES[after].name}.` : 'End of the line.'))))));
   };
-  const picker = h('nav.lines', { 'aria-label': 'Lines' }, Object.keys(LINES).map(id => h('button', { 'data-line': id, 'aria-pressed': String(id === line), onclick: e => { line = id; picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawMap(); const n = nextStop(id); if (n) { const s = mkSign(n); signEl.replaceWith(s); signEl = s; } saveSettings({ line: id }); } }, id === 'KANA' ? 'Kana' : LINES[id].name.replace(' Line', ''))));
+  const picker = h('nav.lines', { 'aria-label': 'Lines' }, Object.keys(LINES).map(id => h('button', { 'data-line': id, 'aria-pressed': String(id === line), onclick: e => { line = id; picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawMap(); const n = nextStop(id); if (n) { const s = mkSign(n); signEl.replaceWith(s); signEl = s; } const v = mkScene(id); sceneEl.replaceWith(v); sceneEl = v; saveSettings({ line: id }); } }, id === 'KANA' ? 'Kana' : LINES[id].name.replace(' Line', ''))));
   // One main thing to do: the next stop, or Today once there's something to review. Reviews sit right under the lesson when some are ready.
-  const mkSign = s => sign(s, [h('button.btn.wide' + (S.cards.size ? '' : '.main'), { onclick: () => startLesson(s.id) }, stationState(s).n ? 'Continue lesson' : 'Start lesson'), due > 0 && h('button.btn.wide', { onclick: () => startReview() }, 'Review', h('span.due', `${due} ready`)), !S.cards.size && h('a.btn.quiet.wide', { href: '#/placement' }, 'I already know some Japanese')]); let signEl = next ? mkSign(next) : h('div');
-  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('section.hello', cat, h('div', bubble, tap)), S.cards.size > 0 && todayCard(), signEl, courseNotice(), goalRing(), board, voiceNotice(), ride(S.content.stations.filter(s => stationState(s).done).length)), h('div.right', picker, map));
+  const mkSign = s => sign(s, [h('button.btn.wide' + (S.cards.size ? '' : '.main'), { onclick: () => startLesson(s.id) }, stationState(s).n ? 'Continue lesson' : 'Start lesson'), due > 0 && h('button.btn.wide', { onclick: () => startReview() }, 'Review', h('span.due', `${due} ready`)), !S.cards.size && h('a.btn.quiet.wide', { href: '#/placement' }, 'I already know some Japanese')], [h('span', { lang: 'ja' }, 'つぎは'), ' Next stop']); let signEl = next ? mkSign(next) : h('div');
+  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', sceneEl, S.cards.size > 0 && todayCard(), signEl, courseNotice(), goalRing(), board, voiceNotice()), h('div.right', picker, map));
   add(page, h('div.homefoot', donateLine(), plateLine('#/settings/ai')));
 }
 const PATS = [['love', 'ごろごろ…', 'Purr, purr…'], ['yum', 'もぐもぐ…', 'Munch, munch…'], ['excited', 'わくわく！', 'How exciting!'], ['surprised', 'にゃっ！', 'Meow! You made me jump.'], ['sing', 'ランララン♪', 'La la la!'], ['proud', 'えっへん！', 'Smart hat, isn\'t it?'], ['cheer', 'がんばろう！', 'Let\'s do our best!']]; let pats = 0;
