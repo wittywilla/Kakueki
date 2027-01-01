@@ -9,6 +9,8 @@
 - **Extra voices on a Mac:** get them from the server page, and macOS has nothing to stop. Kakueki no longer tries to start files that macOS is holding back.
 - Computers with no Japanese font, such as some Linux ones, get one from Kakueki instead of showing boxes.
 - The **Copy** buttons also work where the browser doesn't share the clipboard, such as over plain http.
+- Early test versions of the iPhone, iPad and Android apps, which connect to your own server. See [docs/MOBILE.md](docs/MOBILE.md).
+- Fixed the course being too big for Safari to keep, which stopped people studying offline there.
 
 ## 0.1.0-alpha
 

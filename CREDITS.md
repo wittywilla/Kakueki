@@ -39,6 +39,9 @@ The train recording, the KanjiVG stroke data, the Noto Sans JP font and `client/
 | [VOICEVOX Engine](https://github.com/VOICEVOX/voicevox_engine) | Made Kakueki's recorded voice (VOICEVOX:四国めたん, VOICEVOX:玄野武宏, VOICEVOX:春日部つむぎ, VOICEVOX:雀松朱司, VOICEVOX:麒ヶ島宗麟, VOICEVOX:東北イタコ and VOICEVOX:九州そら). Also runs the extra voices (optional). | LGPL v3, or a separate license from its author. Each voice also has its own terms, which ask for a credit such as "VOICEVOX:ずんだもん". See the [engine and voice terms](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt). |
 | [japanese-hubert-base-phoneme-ctc](https://huggingface.co/prj-beatrice/japanese-hubert-base-phoneme-ctc) by prj-beatrice, built on [rinna's Japanese HuBERT](https://huggingface.co/rinna/japanese-hubert-base) and converted by [charsiu-js](https://huggingface.co/mnaoizyyy/charsiu-js-models) | Hears each sound you make in "Say this" (optional download). Its license is in `third_party/hubert/`. | Apache 2.0 |
 | [ONNX Runtime Web](https://github.com/microsoft/onnxruntime) 1.31.1, © Microsoft Corporation | Runs that model on your device. Part of it is included as `client/ort.js`. Its license is in `third_party/onnxruntime/`. | MIT |
+| [ZXing](https://github.com/zxing/zxing) 3.6.0 and [ZXing Android Embedded](https://github.com/journeyapps/zxing-android-embedded) 4.3.0 | Scan your server's code in the Android app | Apache 2.0 |
+| [AndroidX](https://developer.android.com/jetpack/androidx) and the [Kotlin](https://kotlinlang.org) libraries | Parts of the Android app | Apache 2.0 |
+| [Gradle Wrapper](https://gradle.org) | Builds the Android app. Included in `mobile/android/gradle/`. | Apache 2.0 |
 | [Kotoba-Whisper v2.0](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) | Speech recognition (optional) | Apache 2.0 |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Runs Kotoba-Whisper (optional) | MIT |
 
