@@ -17,7 +17,7 @@
 A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. You run it on your own computer, and your progress stays there. It's free and open source, with no ads.
 
 > [!NOTE]
-> This is an early test version. The lessons haven't been checked by a native speaker yet, so please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
+> This is an early test version. AI wrote the lessons, and no native speaker has checked them yet. They're still good practice, but from N2 up, work with a tutor as well. Plenty of online platforms offer one-to-one lessons. Please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
 
 <table>
   <tr>

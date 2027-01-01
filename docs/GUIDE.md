@@ -255,6 +255,18 @@ The owner might post your report on Kakueki's public GitHub page. Your name isn'
 
 <br clear="right">
 
+## When to find a tutor
+
+AI wrote Kakueki's lessons, and no native speaker has checked them yet. They're still good practice, but some things may be wrong or sound unnatural.
+
+Work with a tutor as well when you reach N2 or N1, or sooner if you can. A tutor can tell you:
+
+- whether you sound natural, and polite enough for who you're talking to
+- which of two correct sentences someone would really say
+- what's holding back your pronunciation and pitch
+
+Plenty of online platforms offer one-to-one lessons. Take your Kakueki conversations, newspaper topics and tricky words along as things to talk about.
+
 ## Common questions
 
 **There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. If Kakueki says the voice isn't on the server yet, the server's owner can add it in the same place. A line the owner has added or changed may not have a recording.

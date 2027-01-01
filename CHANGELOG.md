@@ -49,6 +49,7 @@ The first version for people to try.
 - 206 conversations you take part in, from saying hello to N1 negotiations.
 - Ekimae Radio, 36 programmes to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
 - 110 new manga, 150 in all and 30 at every level, with every character redrawn.
+- Advice to work with a tutor as well from N2 up, and a plain note that no native speaker has checked the lessons yet.
 - 33 more N1 newspaper articles, with five or more on every topic.
 - The cat train's journey: the map opens on a platform with Mike and the train, every line has its own countryside, and the sky follows the time of day. Each lesson is a ride, with friends boarding as you go, and ends with the train pulling in.
 - A fresh look for the map, stops, Progress and the end of each lesson, and a welcome that has you reading your first Japanese word within seconds.
