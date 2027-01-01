@@ -1,6 +1,6 @@
 // The graded tests: how a test is put together, how it's marked, and what the server keeps.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { mkdtempSync, rmSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { createHash } from 'node:crypto'; import { DatabaseSync } from 'node:sqlite';
-import { TESTS, draw, gradedInfo, begin, keep, mark, letter, range, pointsFor, sheetOf, lookBack, seenIn, spoken, practice, stampFor, rewardFor, latelyOf, timeLeft, secondsFor } from '../server/exam.js'; import { loadContent } from '../server/content.js'; import { createApp } from '../server/index.js';
+import { TESTS, draw, gradedInfo, begin, keep, mark, letter, range, pointsFor, sheetOf, lookBack, seenIn, spoken, practice, stampFor, rewardFor, latelyOf, timeLeft, secondsFor, alike, choose } from '../server/exam.js'; import { graded, gradedInfoOf } from '../server/overall.js'; import { loadContent } from '../server/content.js'; import { createApp } from '../server/index.js';
 const content = loadContent('/nonexistent'), LEVELS = Object.keys(TESTS), BOTH = ['short', 'full'], count = o => Object.values(o).reduce((a, b) => a + b, 0), by = qs => new Map(qs.map(q => [q.id, q]));
 const random = seed => () => { seed = (seed + 0x6D2B79F5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
 const groupOf = q => q.passage || (q.script?.length > 1 ? JSON.stringify(q.script.slice(0, -1)) : q.id), size = q => (q.stem + (q.passage || '') + q.options.join('') + (q.script || []).map(l => l.text).join('')).length;
@@ -20,8 +20,9 @@ test('every sitting has the right mix, whole groups and no question twice, over 
 });
 test('a question comes back only when nothing fresher fits', () => {
   for (const level of LEVELS) for (const length of BOTH) for (const k of [1, 3]) {
-    const qs = grown(content.exams[level], k), of = by(qs), all = sittings(level, length, qs, 20, random(7)), last = new Map(), pool = {}; for (const q of qs) pool[q.type] = (pool[q.type] || 0) + 1;
-    all.forEach((items, n) => { for (const x of items) { const t = of.get(x.id).type, need = TESTS[level][length][t]; if (['kanji-reading', 'orthography', 'context', 'paraphrase', 'usage', 'grammar', 'composition', 'word-formation', 'task', 'point', 'gist', 'utterance', 'quick-response'].includes(t) && last.has(x.id)) assert.ok(n - last.get(x.id) >= Math.floor(pool[t] / need), `${level} ${length} ${x.id} came back after ${n - last.get(x.id)}`); last.set(x.id, n); } });
+    const qs = grown(content.exams[level], k), of = by(qs), all = sittings(level, length, qs, 20, random(7)), last = new Map();
+    // One that's fresher may only be passed over when it's too like something already in the test.
+    all.forEach((items, n) => { const here = items.map(x => of.get(x.id)), ids = new Set(items.map(x => x.id)); for (const x of items) { const t = of.get(x.id).type, when = last.get(x.id); if (when === undefined || !['kanji-reading', 'orthography', 'context', 'paraphrase', 'usage', 'grammar', 'composition', 'word-formation', 'task', 'point', 'gist', 'utterance', 'quick-response'].includes(t)) continue; for (const q of qs) if (q.type === t && !ids.has(q.id) && (last.get(q.id) ?? -1) < when) assert.ok(here.some(h => alike(h, q)), `${level} ${length} ${x.id} came back before ${q.id}`); } for (const x of items) last.set(x.id, n); });
   }
   // Groups of different sizes: a fresh group of three is better than a fresh single and two old ones.
   const q = (id, passage) => ({ id, type: 'mid-passage', section: 'reading', passage, stem: 's', options: ['a', 'b', 'c', 'd'], answer: 0, explain: 'x' }), qs = [q('one', 'A'), ...'123'.split('').map(i => q('t' + i, 'B')), q('o1', 'C'), q('o2', 'D')];
@@ -50,10 +51,10 @@ test('options move, except where that would be wrong', () => {
     for (const x of at) assert.ok(Math.abs(x / n - .25) < .05, `${level}: ${at}`);
   }
 });
-test('an unrecorded listening question is left out, or given in writing when there\'s no other', () => {
+test('an unrecorded listening question is left out of a test you listen to', () => {
   const qs = content.exams.N3, of = by(qs), tasks = qs.filter(q => q.type === 'task'), hear = q => q.type !== 'task' || tasks.indexOf(q) < 2;
   for (let i = 0; i < 30; i++) { const items = draw('N3', 'short', qs, { hear, rnd: random(i) }); assert.ok(items.every(x => !x.written)); for (const x of items) assert.ok(of.get(x.id).section !== 'listening' || hear(of.get(x.id))); }
-  const full = draw('N3', 'full', qs, { hear }); assert.equal(full.filter(x => x.written).length, 3); assert.ok(full.filter(x => x.written).every(x => !hear(of.get(x.id)))); assert.ok(draw('N3', 'full', qs).every(x => !!x.written === (of.get(x.id).section === 'listening')));
+  const full = draw('N3', 'full', qs, { hear }); assert.equal(full.filter(x => of.get(x.id).type === 'task').length, 2, 'never put in, even when there are too few'); assert.ok(full.every(x => !x.written)); assert.ok(draw('N3', 'full', qs).every(x => !!x.written === (of.get(x.id).section === 'listening')));
   const q = qs.find(x => x.spokenOptions); assert.equal(spoken(q).length, q.script.length + q.options.length); assert.match(spoken(q).at(-1)[0], /^(さん|よん)。/);
 });
 test('grades, ranges and points are exact', () => {
@@ -120,4 +121,21 @@ test('the server rewards a timed finish once a day, keeps its stamps, and shows 
   const { as, app } = await serve(t), a = await as('one'), go = async (level, timer, n = 99) => { const s = (await a.post('graded/start', { level, length: 'short', timer, sound: 'read' })).body, of = by(content.exams[level]); return (await a.post('graded/finish', { level, id: s.id, timer, answers: Object.fromEntries(s.questions.slice(0, n).map(q => [q.id, q.options.indexOf(of.get(q.id).options[of.get(q.id).answer])])) })).body; };
   const s = (await a.post('graded/start', { level: 'N5', length: 'short', timer: 'on', extra: 1.5, sound: 'read' })).body; assert.ok(s.clock <= s.limit && s.clock > s.limit - 5 && s.extra === 1.5); app.db.prepare("UPDATE sittings SET sitting=json_set(sitting,'$.started',json_extract(sitting,'$.started')-600000)").run(); assert.ok(Math.abs((await a.get('graded?level=N5')).body.going.clock - (s.limit - 600)) < 5, 'leaving doesn\'t stop it');
   assert.deepEqual([(await go('N5', 'off')).points, (await go('N5', 'on')).points, (await go('N4', 'on')).points], [15, 25, 0]); const g = (await a.get('state')).body.graded; assert.deepEqual([g.N5.stamps, g.N4.stamps, g.N3.stamps, g.ALL.stamps], [['finish', 'pass', 'top'], ['finish', 'pass', 'top'], [], []]); assert.deepEqual((await a.get('graded?level=N5')).body.past.map(r => r.timer), ['off', 'on']);
+});
+test('a voice with too few lines offers reading instead, and no voice at all means reading', () => {
+  const ask = (level, hear) => graded('start', { level, length: 'full' }, { pools: content.exams, info: gradedInfoOf(content.exams), now: 1, id: 'x', was: null, rows: () => [], hear });
+  for (const l of ['N5', 'ALL']) { assert.ok(ask(l, () => false).reply.questions.filter(q => q.section === 'listening').every(q => q.written)); assert.ok(ask(l, () => true).reply.questions.every(q => !q.written)); }
+  assert.match(ask('N2', q => q.type === 'task').error[1], /Read them instead/); assert.match(ask('ALL', q => q.type === 'task' && q.id.startsWith('n5')).error[1], /Read them instead/);
+});
+test('two questions in one test are never near-copies or about the same word', () => {
+  const q = (stem, o = {}) => ({ type: 'grammar', stem, options: ['a', 'b'], answer: 1, ...o }); const say = text => q('', { type: 'quick-response', script: [{ text }, { text: '最もよい返事を選んでください。' }] });
+  assert.ok(alike(say('お茶をもう一杯いかがですか。'), say('お茶を もう一杯、いかがですか。'))); assert.ok(!alike(say('何か飲みますか。'), say('ただいま。')), 'the instruction doesn\'t count'); assert.ok(alike(q('<u>車</u>が ある。', { type: 'kanji-reading' }), q('あの くるまは だれの?', { type: 'orthography', options: ['東', '車'] }))); assert.ok(!alike(q(''), q('')));
+  const near = q('あいうえお'), twin = q('あいうえおか'), other = q('まみむめも'), unit = x => ({ qs: [x], size: 5 }); for (let i = 0; i < 20; i++) assert.deepEqual(choose([unit(twin), unit(other)], 1, () => 0, random(i), [near])[0].qs, [other]);
+  for (const l of LEVELS) { const of = by(content.exams[l]); for (const items of sittings(l, 'full', content.exams[l], 4, random(5))) { const qs = items.map(x => of.get(x.id)); let n = 0; qs.forEach((a, i) => qs.slice(i + 1).forEach(b => { if (!(a.passage && a.passage === b.passage) && JSON.stringify(a.script?.slice(0, -1)) !== JSON.stringify(b.script?.slice(0, -1)) && alike(a, b)) n++; })); assert.ok(n < 1, `${l}: ${n}`); } }
+});
+test('papers 3 and up never leave the server outside a graded test', async t => {
+  const { as, app } = await serve(t), a = await as('one'), pool = app.content.exams.N5, secret = pool.filter(q => q.paper === 1).map(q => ({ ...q, id: q.id.replace('n5-', 'n5z-'), stem: 'ヒミツ' + q.stem, explain: 'SECRET ' + q.explain, paper: 0 })); pool.push(...secret); const leak = r => /n5z-|ヒミツ|SECRET/.test(JSON.stringify(r.body ?? ''));
+  for (const u of ['exam?level=N5', 'state', 'content', 'export', 'graded?level=N5', 'graded?level=ALL', 'status', 'voices', 'graded/result?id=1']) { const r = await a.get(u); assert.ok(r.status < 500 && !leak(r), u); }
+  const ids = secret.map(q => q.id), r = await a.post('exam', { level: 'N5', ids, answers: {} }); assert.equal(r.status, 400, 'practice won\'t mark them'); const both = await a.post('exam', { level: 'N5', ids: [...ids, pool[0].id], answers: {} }); assert.equal(both.body.count, 1); assert.ok(!leak(both)); assert.ok(!leak(await a.get('state')));
+  const s = (await a.post('graded/start', { level: 'N5', length: 'full' })).body; assert.ok(s.questions.some(q => q.id.startsWith('n5z-')), 'graded tests do use them'); assert.ok(!/SECRET|"answer"/.test(JSON.stringify(s)), 'without the answers until it\'s marked');
 });

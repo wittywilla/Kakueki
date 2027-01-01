@@ -68,16 +68,32 @@ const mix = (list, rnd) => { const a = [...list]; for (let i = a.length - 1; i >
 function totals(list, need) { const out = Array(list.length + 1); out[list.length] = new Set([0]); for (let i = list.length; i--;) out[i] = new Set([...out[i + 1], ...[...out[i + 1]].map(n => n + list[i].qs.length).filter(n => n <= need)]); return out; }
 // The first units in the list that still add up to exactly what's needed.
 function take(list, need, can) { const out = []; list.forEach((u, i) => { const n = u.qs.length; if (need && n <= need && can[i + 1].has(need - n)) { out.push(u); need -= n; } }); return out; }
+// What a question is mostly made of: pairs of letters from its text, or from what's said without "choose the best reply", and the word it asks about.
+const makeup = new WeakMap(), plain = s => s.replace(/<[^>]+>/g, '').replace(/[^\p{sc=Han}\p{sc=Hira}\p{sc=Kana}ー]/gu, '');
+function made(q) {
+  if (!makeup.has(q)) {
+    const said = (q.script || []).map(l => l.text).filter(t => !/返事|へんじ|えらんで|選んで/.test(t)).join(''), t = plain(q.passage || said || q.stem), mark = /<u>(.*?)<\/u>/.exec(q.stem)?.[1];
+    makeup.set(q, { pairs: new Set([...Array(Math.max(0, t.length - 1)).keys()].map(i => t.slice(i, i + 2))), word: ['kanji-reading', 'paraphrase', 'usage'].includes(q.type) ? mark : ['orthography', 'context'].includes(q.type) ? q.options[q.answer] : null });
+  }
+  return makeup.get(q);
+}
+// Two questions are too alike for one test when they ask about the same word, or share at least 6 in 10 of their letter pairs: 5 * 2 * shared >= 3 * (pairs in one + pairs in the other).
+export function alike(a, b) {
+  const x = made(a), y = made(b), all = x.pairs.size + y.pairs.size; if (x.word && x.word === y.word) return true; if (!x.pairs.size || !y.pairs.size || 10 * Math.min(x.pairs.size, y.pairs.size) < 3 * all) return false;
+  let same = 0; for (const p of x.pairs) if (y.pairs.has(p)) same++; return 10 * same >= 3 * all;
+}
 // Units are used in order of rank: never seen, then the longest ago. Only as many ranks are opened as it takes to fill the need.
-export function choose(units, need, rank, rnd) {
+// near: questions already in this test. A unit too like one of them is the last resort, after every other.
+export function choose(units, need, rank, rnd, near = []) {
+  const twin = new Map(units.map(u => [u, near.some(q => alike(q, u.qs[0]))])), last = rank; rank = u => twin.get(u) * 1e15 + last(u);
   const all = totals(units, need)[0]; if (!all.has(need)) need = Math.max(...all); if (!need) return [];
   const usual = need * sum(units, u => u.size) / sum(units, u => u.qs.length); let best = null;
-  // Of six tries, the one with the fewest questions seen before, then the one closest to the usual amount to read or hear. So no test is much heavier than another.
+  // Of six tries, the one with the fewest questions too like another in the test, then the fewest seen before, then the one closest to the usual amount to read or hear. So no test is much heavier than another.
   for (let t = 0; t < 6; t++) {
     const list = mix(units, rnd).sort((a, b) => rank(a) - rank(b));
     for (let end = 1; end <= list.length; end++) {
       if (end < list.length && rank(list[end]) === rank(list[end - 1])) continue; const open = list.slice(0, end), can = totals(open, need); if (!can[0].has(need)) continue;
-      const got = take(open, need, can), seen = sum(got, u => (rank(u) ? u.qs.length : 0)), off = Math.abs(sum(got, u => u.size) - usual); if (!best || seen < best.seen || (seen === best.seen && off < best.off)) best = { got, seen, off }; break;
+      const got = take(open, need, can), seen = sum(got, u => (last(u) ? u.qs.length : 0)), off = Math.abs(sum(got, u => u.size) - usual), twins = sum(got, (u, i) => twin.get(u) + got.slice(0, i).filter(x => alike(x.qs[0], u.qs[0])).length), now = [twins, seen, off], n = best ? now.findIndex((x, i) => x !== best.now[i]) : 0; if (!best || (n >= 0 && now[n] < best.now[n])) best = { got, now }; break;
     }
   }
   return best.got;
@@ -91,11 +107,12 @@ function orderOf(q, rnd) {
   const own = q.options.map((_, i) => i); if (q.spokenOptions || ORDINAL.test(q.explain)) return own;
   const order = mix(own, rnd); if (q.type === 'composition' && String(solved(q)) === String(order)) order.push(order.shift()); return order; // never the finished sentence, in order
 }
-// seen: when each question last came up. hear: whether a question can be played, or null when everything is read instead.
-export function draw(level, length, qs, how = {}) { const units = unitsOf(qs); return Object.entries(TESTS[level][length]).flatMap(([type, need]) => pick(units.get(type) || [], need, how)); }
-export function pick(units, need, { seen = new Map(), hear = null, rnd = Math.random } = {}) {
-  const silent = u => !!hear && HEARD.has(u.qs[0].type) && !u.qs.every(hear), rank = u => (silent(u) ? 1e15 : 0) + Math.max(...u.qs.map(q => seen.get(q.id) || 0));
-  return choose(units, need, rank, rnd).flatMap(u => u.qs.map(q => ({ id: q.id, order: orderOf(q, rnd), ...(HEARD.has(q.type) && (!hear || silent(u)) && { written: true }) })));
+// seen: when each question last came up. hear: whether a question can be played, or null when everything is read instead. Ones that can't be played are left out.
+export function draw(level, length, qs, how = {}) { const units = unitsOf(qs), near = []; return Object.entries(TESTS[level][length]).flatMap(([type, need]) => pick(units.get(type) || [], need, { ...how, near })); }
+export const playable = (qs, hear) => (hear ? qs.filter(q => !HEARD.has(q.type) || hear(q)) : qs);
+export function pick(units, need, { seen = new Map(), hear = null, rnd = Math.random, near = [] } = {}) {
+  const got = choose(units.filter(u => playable(u.qs, hear).length === u.qs.length), need, u => Math.max(...u.qs.map(q => seen.get(q.id) || 0)), rnd, near); near.push(...got.map(u => u.qs[0]));
+  return got.flatMap(u => u.qs.map(q => ({ id: q.id, order: orderOf(q, rnd), ...(HEARD.has(q.type) && !hear && { written: true }) })));
 }
 // Which lengths a level has enough questions for: at least nine in ten of each section.
 export function gradedInfo(level, qs) {

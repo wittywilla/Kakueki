@@ -1,6 +1,6 @@
 // The overall test: short rounds of language, reading and listening that get harder or easier, to find the JLPT level someone would probably pass now.
 // This also says how every kind of graded test is begun, continued and marked. It runs on phones too, so it only imports exam.js.
-import { PASS, TESTS, HEARD, passes, pick, draw, unitsOf, begin, secondsFor, ranOut, timeLeft, mark, grade, live, givenOf, saved, taken, pointsFor, stampFor, rewardFor, standing, standings, limit, sheetOf, seenIn, keep, brief, lookBack, latelyOf, secondsOf, gradedInfo } from './exam.js';
+import { PASS, TESTS, HEARD, passes, pick, draw, unitsOf, playable, begin, secondsFor, ranOut, timeLeft, mark, grade, live, givenOf, saved, taken, pointsFor, stampFor, rewardFor, standing, standings, limit, sheetOf, seenIn, keep, brief, lookBack, latelyOf, secondsOf, gradedInfo } from './exam.js';
 export const ORDER = ['N5', 'N4', 'N3', 'N2', 'N1'], SKILLS = ['language', 'reading', 'listening'], ALL = 'ALL';
 // ---- What the answers say ----
 // Ability is counted in half levels: 2 is N5, 4 is N4 and so on up to 10 for N1. 0 is a beginner, and 13 is well past N1.
@@ -34,9 +34,9 @@ export const PLAN = { short: { min: 2, max: 5, sure: .85 }, full: { min: 3, max:
 const WORDS = [[['kanji-reading', 'orthography'], 1], [['context', 'paraphrase', 'usage', 'word-formation'], 1], [['grammar'], 1], [['grammar', 'composition', 'text-grammar'], 1]], READ = [[['short-passage'], 2], [['info-search', 'mid-passage', 'integrated-reading'], 2], [['mid-passage', 'long-passage'], 3]], LISTEN = [[['task', 'point'], 1], [['gist', 'utterance', 'integrated-listening', 'task', 'point'], 1], [['quick-response'], 1]];
 // The next round's questions. levels: each section's level, as places in ORDER. If a kind runs out, another from the same section takes its place.
 export function round(levels, n, used, pools, how) {
-  const taken = new Set(used.map(x => x.id)), out = [], parts = [WORDS, [READ[n % 3]], LISTEN], any = [WORDS.flatMap(x => x[0]), [...READS], [...HEARD]];
+  const taken = new Set(used.map(x => x.id)), near = everything(pools).filter(q => taken.has(q.id)), out = [], parts = [WORDS, [READ[n % 3]], LISTEN], any = [WORDS.flatMap(x => x[0]), [...READS], [...HEARD]];
   parts.forEach((slots, s) => {
-    const units = unitsOf(pools[ORDER[levels[s]]]), of = types => types.flatMap(t => units.get(t) || []).filter(u => !u.qs.some(q => taken.has(q.id))), add = (types, need) => { const got = pick(of(types), need, how); for (const x of got) { taken.add(x.id); out.push(x); } return got.length; };
+    const units = unitsOf(pools[ORDER[levels[s]]]), of = types => types.flatMap(t => units.get(t) || []).filter(u => !u.qs.some(q => taken.has(q.id))), add = (types, need) => { const got = pick(of(types), need, { ...how, near }); for (const x of got) { taken.add(x.id); out.push(x); } return got.length; };
     for (const [types, need] of slots) { const got = add([...new Set(types)], need); if (got < need) add([...new Set(any[s])], need - got); }
   });
   return out;
@@ -88,9 +88,11 @@ export const TEST = {
 const GONE = [410, 'That test isn\'t open any more. It may have been finished or replaced on another device.'];
 export function graded(action, body, env) {
   const { pools, now, was } = env, level = String(body.level); if (!TEST.has(level) || !(level === ALL ? env.info[ALL]?.short : pools[level])) return { error: [404, 'No questions for that level yet.'] };
-  const qs = TEST.pool(level, pools), sheet = s => sheetOf(s, qs, now), how = s => ({ hear: env.hear, seen: seenIn(env.rows().filter(r => level === ALL || r.level === level || r.level === ALL), s) });
+  const qs = TEST.pool(level, pools), sheet = s => sheetOf(s, qs, now), hear = env.hear && qs.some(q => HEARD.has(q.type) && env.hear(q)) ? env.hear : null /* with no voice at all, everything is read */, how = s => ({ hear, seen: seenIn(env.rows().filter(r => level === ALL || r.level === level || r.level === ALL), s) });
   if (action === 'list') return { reply: { level, going: was ? sheet(was) : null, past: env.rows().filter(r => r.level === level && r.result.graded).map(brief) } };
-  if (action === 'start') { if (!Object.hasOwn(env.info[level] || {}, String(body.length))) return { error: [400, 'There aren\'t enough questions for that yet.'] }; const sitting = TEST.start({ ...body, level }, pools, how(was), { id: env.id, now, was }); return { sitting, reply: sheet(sitting) }; }
+  if (action === 'start') { if (!Object.hasOwn(env.info[level] || {}, String(body.length))) return { error: [400, 'There aren\'t enough questions for that yet.'] };
+    if (hear && !(level === ALL ? overallInfo : p => gradedInfo(level, p[level]))(Object.fromEntries(Object.entries(pools).map(([l, p]) => [l, playable(p, hear)])))[body.length]) return { error: [400, 'Too few of the listening questions have a voice here. Choose "Read them instead" to take this test.'] };
+    const sitting = TEST.start({ ...body, level }, pools, how(was), { id: env.id, now, was }); return { sitting, reply: sheet(sitting) }; }
   const done = action !== 'save' && body.id && env.rows().find(r => r.level === level && r.result.graded?.id === body.id); if (done) return { reply: lookBack(done, qs) }; // sent twice, because the first reply never arrived
   if (!was || was.id !== body.id) return { error: GONE }; if (action === 'next' && (!was.rounds || was.rounds.length !== body.round)) return { reply: sheet(was) }; const s = keep(was, body, now);
   if (action === 'save') return { sitting: s, reply: { ok: true, clock: timeLeft(s, now), timer: s.timer } };

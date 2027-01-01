@@ -19,6 +19,7 @@ export function makeClock({ limit = null, factor = 1, used = 0, now = () => perf
     start() { if (beat === null) { last = holds.size ? null : now(); beat = tick(look, every); look(); } }, stop() { count(); last = null; if (beat !== null) untick(beat); beat = null; },
     hold(name) { count(); last = null; holds.add(name); }, release(name) { if (holds.delete(name) && !holds.size && beat !== null) last = now(); }, // holds can overlap: it runs again when the last one goes
     set(ms) { spent = ms; if (last !== null) last = now(); if (limit !== null && left() > 0) over = false; look(); }, // when a server knows better
+    setLimit(ms) { limit = ms; over = false; said.clear(); if (ms !== null) due().filter(m => left() <= m).forEach(m => said.add(m)); }, // when the target changes on the way. null only counts up
     used: () => { count(); return spent; }, left: () => { count(); return left(); }, limit: full, get over() { return over; }, get held() { return holds.size > 0; },
   };
 }
