@@ -53,13 +53,13 @@ test('a server shows the guides, and tells only signed-in people its version', a
 const code = execFileSync('git', ['ls-files', '-co', '--exclude-standard', 'client', 'server', 'desktop', 'mobile', 'start.sh', 'start.bat', 'start.mjs'], { cwd: root, encoding: 'utf8' }).split('\n').filter(f => /\.(m?js|html|java|kt|swift|xml|sh|bat)$/.test(f) && !/help-answers|\/tests?\/|Tests\//.test(f) && existsSync(join(root, f))).map(read).join('\n').replace(/\\'/g, '\'').replace(/&amp;/g, '&');
 const shown = t => code.includes(t) && ['\'', '"', '`', '>', '&', ' '].some(a => ['\'', '"', '`', '<', '.', ',', ':', '?', '…', ' '].some(b => code.includes(a + t + b) && (a !== ' ' || b !== ' ' || t.includes(' '))));
 // Buttons on other companies' screens, and bold words that only look like buttons.
-const THEIRS = new Set(['Archive', 'Product', 'Share', 'Networking', 'HTTPS Certificates', 'General', 'VPN & Device Management', 'Certificate Trust Settings', 'Install anyway', 'Authentication', 'Zero Trust', 'Access controls', 'Applications', 'Integrations', 'Identity providers', 'Tunnels', 'Create a tunnel', 'Service URL', 'Open Anyway', 'More info', 'Run anyway', 'Add to Home Screen', 'Open as Web App', 'Install and create shortcut', 'Add to Dock', 'Signing & Capabilities', 'KakuekiLite', 'Google', 'meet these words again', 'the owner of your server', 'deleting the app deletes it from there']);
+const THEIRS = new Set(['Archive', 'Assets', 'About This Mac', 'Product', 'Share', 'Networking', 'HTTPS Certificates', 'General', 'VPN & Device Management', 'Certificate Trust Settings', 'Install anyway', 'Authentication', 'Zero Trust', 'Access controls', 'Applications', 'Integrations', 'Identity providers', 'Tunnels', 'Create a tunnel', 'Service URL', 'Open Anyway', 'More info', 'Run anyway', 'Add to Home Screen', 'Open as Web App', 'Install and create shortcut', 'Add to Dock', 'Signing & Capabilities', 'KakuekiLite', 'Google', 'meet these words again', 'the owner of your server', 'deleting the app deletes it from there']);
 // On another branch for now. Take each one out when it arrives: this test says when.
 const WAITING = { 'Restore my data': 'inside-core', 'Connect to a server instead': 'inside-core' };
 test('every button and setting a guide names is in the app', () => {
   const near = /(?:choose|choosing|press|pressing|open|turn(?:ed)? on|turn(?:ed)? off|tap|select|under|called|find|allow|set|to|then|or|and|on|in|see|says?)\s+(?:the\s+)?$/i, gone = new Set();
   for (const f of docs) { const t = read('docs/' + f).replace(/```[\s\S]*?```/g, ''); for (const m of t.matchAll(/\*\*([^*]+)\*\*/g)) if (m[1].includes(' > ') || near.test(t.slice(Math.max(0, m.index - 40), m.index))) for (const part of m[1].split(' > ')) { const p = part.replace(/[.:,]$/, '').replace(/<[^>]+>|`|\[|\]\([^)]*\)/g, ''); if (!shown(p) && !THEIRS.has(p) && !WAITING[p]) gone.add(`${f}: ${p}`); } }
-  for (const x of ANSWERS) for (const m of x.a.join('\n').matchAll(/\*\*([^*]+)\*\*/g)) if (!/\.$/.test(m[1]) && !shown(m[1]) && !WAITING[m[1]]) gone.add(`help-answers.js ${x.id}: ${m[1]}`);
+  for (const x of ANSWERS) for (const m of x.a.join('\n').matchAll(/\*\*([^*]+)\*\*/g)) if (!/\.$/.test(m[1]) && !shown(m[1]) && !THEIRS.has(m[1]) && !WAITING[m[1]]) gone.add(`help-answers.js ${x.id}: ${m[1]}`);
   assert.deepEqual([...gone], []); assert.deepEqual(Object.keys(WAITING).filter(shown), [], 'These have arrived, so take them out of WAITING');
 });
 test('every command, setting, file and address a guide gives is real', () => {
@@ -75,6 +75,11 @@ test('every command, setting, file and address a guide gives is real', () => {
   assert.deepEqual(bad, []);
 });
 test('every kanji in a guide has its reading', () => { const bad = []; for (const f of ['README.md', ...docs.map(d => 'docs/' + d)]) { const t = read(f).replace(/```[\s\S]*?```/g, '').replace(/`[^`\n]*`/g, '').replace(/<ruby>[^<]+<rt>[^<]+<\/rt><\/ruby>/g, ''); for (const m of t.matchAll(/.{0,12}[\u3400-\u9FFF].{0,8}/g)) bad.push(`${f}: ${m[0]}`); } assert.deepEqual(bad, []); });
+
+test('downloads have one address, and iPhone and iPad are described the same way everywhere', () => {
+  const all = ['README.md', ...docs.map(d => 'docs/' + d)], say = 'We plan to release Kakueki officially on iPhone and iPad later. There\'s no date yet. For now, the best way is your own Kakueki server, opened in your web browser.';
+  assert.deepEqual(all.filter(f => read(f).match(/wittywilla\/Kakueki\/releases(?!\/download)/)), ['docs/DOWNLOAD.md']); for (const f of ['README.md', ...['IPHONE', 'START', 'INSTALL', 'MOBILE', 'FAQ', 'DOWNLOAD'].map(x => `docs/${x}.md`)]) assert.ok(read(f).includes(say), f);
+});
 
 // ---- Help inside the app ----
 test('the app\'s own Help shows only what applies, and every "Read more" leads somewhere', () => {

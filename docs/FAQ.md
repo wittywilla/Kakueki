@@ -14,11 +14,11 @@ Apple and Microsoft charge for the certificate that makes the warning go away, a
 
 ### Which one should I get?
 
-The app called **Kakueki**, for your computer, phone or tablet. Everything is inside it. [Compare them all](INSTALL.md#do-you-need-a-server)
+On a computer or Android, the app called **Kakueki**. Everything is inside it. On an iPhone or iPad, [use your web browser](IPHONE.md) for now. [Compare them all](INSTALL.md#do-you-need-a-server)
 
 ### Do I need a server?
 
-No, not to study. A server helps when you want to share Kakueki with other people, or see the same progress on several devices.
+Not on a computer or Android. On an iPhone or iPad you do for now, because Kakueki runs best there [in your web browser](IPHONE.md). A server also helps when you want to share Kakueki with other people, or see the same progress on several devices.
 
 ### What's Kakueki Lite?
 
@@ -34,7 +34,11 @@ Yes, in the apps with everything inside. The desktop app needs the internet once
 
 ### Is it in an app store?
 
-Not yet. Android has a test download. For iPhone and iPad, you build the app on a Mac.
+Not yet. Android has [a test download](DOWNLOAD.md#android).
+
+### When is the iPhone and iPad app coming out?
+
+We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [Here's how](IPHONE.md), and your progress can move to the official app later.
 
 ### Are there other languages?
 

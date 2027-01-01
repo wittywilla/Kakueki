@@ -10,7 +10,7 @@
   <a href="docs/GUIDE.md"><b>App guide</b></a> &nbsp;·&nbsp;
   <a href="docs/SERVER.md"><b>Server guide</b></a> &nbsp;·&nbsp;
   <a href="docs/README.md"><b>All guides</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a> &nbsp;·&nbsp;
+  <a href="docs/DOWNLOAD.md"><b>Download</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/sponsors/wittywilla"><b>♥ Support Kakueki</b></a>
 </p>
 
@@ -64,27 +64,29 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
 
 ## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> <ruby>出発進行<rt>しゅっぱつしんこう</rt></ruby> · Get on board
 
-**Most people don't need a server.** Every app called **Kakueki** has everything inside. Get the one for your device from the [releases page](https://github.com/wittywilla/Kakueki/releases), open it and start. **New to this?** [Start here](docs/START.md) has a few short steps for each way of using Kakueki.
+**Most people don't need a server.** Every app called **Kakueki** has everything inside. [Download the one for your device](docs/DOWNLOAD.md), open it and start. **New to this?** [Start here](docs/START.md) has a few short steps for each way of using Kakueki.
+
+**On an iPhone or iPad?** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [Here's how, step by step](docs/IPHONE.md)
 
 **Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
 
 | | Needs a server? | Can connect to one? | Works offline? | Good for |
 |---|---|---|---|---|
 | **[Kakueki for computers](docs/DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
-| **[Kakueki for phones and tablets](docs/MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki for phones and tablets](docs/MOBILE.md)** | No | Yes | Yes | Android. On iPhone and iPad, it's an early test you build yourself |
 | **[Kakueki Lite](docs/MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
 | **[Your browser](docs/INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
 
 To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
 
-The phone and tablet apps are early tests. Android has a download. For iPhone and iPad, you build the app yourself on a Mac for now.
+The phone and tablet apps are early tests. Android has a download.
 
 ### When a server helps
 
 Run one if you want to edit the lessons, share Kakueki with family, or see the same progress on all your devices. Then connect to it from [Kakueki on a computer](docs/DESKTOP.md#5-connect-to-a-kakueki-server), from [Kakueki or Kakueki Lite on a phone or tablet](docs/MOBILE.md#connect-to-a-server), or from a browser. To set one up:
 
 1. Install [Node.js](https://nodejs.org/en/download) 22.13 or later. Pick the version marked LTS.
-2. Download Kakueki from the [releases page](https://github.com/wittywilla/Kakueki/releases) and unzip it.
+2. [Download the server](docs/DOWNLOAD.md#a-server) and unzip it.
 3. Open `start.command` on a Mac, `start.bat` on Windows, or run `./start.sh` on Linux. Then visit <http://localhost:4649> and create your account.
 
 There's nothing else to install. If you prefer Docker:

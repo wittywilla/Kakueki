@@ -16,7 +16,7 @@ Kakueki is completely free. There's no paid version, no adverts and no online ac
 
 For Mac, Windows and Linux. You need about 1 GB of free space.
 
-1. **Get the app.** Open the [releases page](https://github.com/wittywilla/Kakueki/releases) and download the file for your computer. [Which file is mine?](DESKTOP.md#1-pick-your-download)
+1. **Get the app.** [Download the file for your computer](DOWNLOAD.md).
 2. **Open it.** Your computer will ask whether you trust it, because Kakueki doesn't have a paid certificate yet. [Here's what to press](DESKTOP.md#2-open-it-the-first-time).
 3. **Choose a name and a password.** They stay on this computer.
 4. **Keep the recovery code it shows you.** It's the only way back in if you forget your password.
@@ -26,21 +26,23 @@ Now follow [your first lesson](GUIDE.md#4-do-your-first-lesson).
 
 ## Study on my phone or tablet
 
-Get the app called **Kakueki**. Everything is inside it, so you don't need an account or the internet once it's installed.
+### Android
 
-**Android 8 or later**
+For Android 8 or later. Get the app called **Kakueki**. Everything is inside it, so you don't need an account or the internet once it's installed.
 
-1. On your phone, open the [releases page](https://github.com/wittywilla/Kakueki/releases).
-2. Download the file that starts with `Kakueki-` and ends with `-android-test.apk`. Leave the one with `Lite` in its name. It's about 520 MB, so use Wi-Fi.
+1. On your phone, open [Kakueki's downloads](DOWNLOAD.md#android).
+2. Get the file that starts with `Kakueki-` and ends with `-android-test.apk`. Leave the one with `Lite` in its name. It's about 520 MB, so use Wi-Fi.
 3. Open the file. Android asks whether to allow this. Say yes this once.
 
 If you don't see that file yet, the newest release came before this app was ready. [What to do until then](MOBILE.md#android).
 
-**iPhone and iPad**
-
-There's no simple download yet. Apple only allows that through its own store, and Kakueki isn't there. Someone with a Mac can [put it on your device](MOBILE.md#iphone-and-ipad).
-
 **Keep your progress safe.** It's saved on your device, so deleting the app deletes it. [Two ways to keep a copy](MOBILE.md#keep-your-progress-safe).
+
+### iPhone and iPad
+
+We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser.
+
+It takes about 20 minutes to set up, and then it opens from your home screen like an app. [Follow the steps](IPHONE.md)
 
 ## Share it with my family
 
@@ -50,7 +52,7 @@ This takes about 20 minutes, and some of it is a little technical.
 
 1. **Choose a computer** that can stay on while people study.
 2. **Install [Node.js](https://nodejs.org/en/download)** on it. Pick the version marked LTS. Kakueki needs it to run.
-3. **Download Kakueki** from the [releases page](https://github.com/wittywilla/Kakueki/releases). Get the plain `kakueki-` file ending in `.zip`, and unzip it.
+3. **[Download the server](DOWNLOAD.md#a-server)** and unzip it.
 4. **Open the start file:** `start.command` on a Mac, or `start.bat` on Windows. On Linux, run `./start.sh`. Leave its window open. [If your computer stops it](INSTALL.md#1-start-the-server)
 5. **Open <http://localhost:4649>** in a browser on that computer, and create your account. The first account looks after the server, so make yours before anyone else does.
 6. **Let the others in.** Go to **Settings > Manage this server > Connect** and choose **Let my home network in**. Only do this on Wi-Fi you trust.

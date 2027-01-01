@@ -20,7 +20,7 @@ What happens first depends on how you use it:
 
 - **Kakueki on a phone or tablet:** it opens the course straight away. There's no account, so [go straight to step 3](#3-read-your-first-word).
 - **Kakueki on a computer:** the app asks you to create an account. It stays on your computer.
-- **Kakueki Lite, or a browser:** you need a server's address. If the server is on the computer you're using, open <http://localhost:4649> in a browser. If someone else runs it, ask them for the address, and to let you create an account.
+- **Kakueki Lite, or a browser,** which is the best way on an iPhone or iPad [for now](IPHONE.md): you need a server's address. If the server is on the computer you're using, open <http://localhost:4649> in a browser. If someone else runs it, ask them for the address, and to let you create an account.
 
 To create an account, choose a name and a password of at least 10 characters. Three or four unrelated words work well.
 

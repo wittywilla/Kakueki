@@ -35,6 +35,7 @@ Plain explanations of words used in Kakueki and its guides.
 | Word | What it means |
 |---|---|
 | **Address** | What you type to reach something on a network, such as `192.168.1.20:4649` or `https://kakueki.example.com`. |
+| **AltStore** | A free app from other developers that installs apps on an iPhone or iPad from outside Apple's store. [Not ready for Kakueki yet](ALTSTORE.md) |
 | **APK** | The file an Android app comes in. |
 | **Backup** | A copy of your progress, kept in case something goes wrong. |
 | **Browser** | The program you read websites with, such as Safari, Chrome or Firefox. |

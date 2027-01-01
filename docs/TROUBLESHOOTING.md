@@ -85,6 +85,8 @@ Find what you see, and try the first thing it says. Your progress is saved as yo
 
 ## Connecting to a server
 
+On an iPhone or iPad, try [these five checks](IPHONE.md#if-it-doesnt-connect) first.
+
 | You see | What to do |
 |---|---|
 | "No connection", or "Kakueki can't reach its server" | Check that the server computer is on and awake, and that Kakueki is running on it. Then press **Try again**. |

@@ -2,7 +2,9 @@
 
 ## Do you need a server?
 
-**Probably not.** Every app called **Kakueki** has everything inside. Get it from the [releases page](https://github.com/wittywilla/Kakueki/releases), and you don't need the rest of this page.
+**Probably not.** Every app called **Kakueki** has everything inside. [Download it](DOWNLOAD.md), and you don't need the rest of this page.
+
+**On an iPhone or iPad, yes, for now.** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [The iPhone and iPad guide](IPHONE.md) goes through it step by step.
 
 **It's all free,** whichever you choose, and nothing is locked. Running your own server costs nothing either, apart from a computer and its electricity. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
 
@@ -11,7 +13,7 @@
 | | Needs a server? | Can connect to one? | Works offline? | Good for |
 |---|---|---|---|---|
 | **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
-| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | Android. On iPhone and iPad, it's an early test you build yourself |
 | **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
 | **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
 
@@ -170,6 +172,8 @@ You can use any of these with your server:
 
 Open your Kakueki address in the browser named below. Use the https address if you set one up, because each address installs as a separate app with its own offline copy.
 
+On an iPhone or iPad, [this guide](IPHONE.md) has every step from the start.
+
 After installing, open the app once while connected and sign in. That saves the lessons for offline use. Menu names can change a little between versions.
 
 | Device | Browser | Steps |
@@ -293,7 +297,7 @@ Look for what you see in [Fix a problem](TROUBLESHOOTING.md#starting-a-server). 
 
 **Kakueki's own voice** reads the whole course aloud and sounds the same on every device. The phone and tablet app with everything inside already has it. On a server, the first time the owner opens the map, there's a **Get the voice** button. Press it once, and the server downloads the recording from GitHub, checks it, and keeps it in the data folder. It's also in **Settings > Voice** and on the server page. This works in Docker too.
 
-If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki.
+If the server can't reach the internet, download the `kakueki-voice` file from [Kakueki's downloads](DOWNLOAD.md#other-files) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki.
 
 **Sound-by-sound listening** shows people which sound to fix when they speak. The owner adds it in **Settings > Speaking**, and the server downloads it once (138 MB). If the server can't reach the internet, get the two files listed in `server/listening.json` on another computer. Name them `sounds.onnx` and `runtime.wasm`, and put them in a folder called `listening` inside the `voice` folder.
 
@@ -301,7 +305,7 @@ If the server can't reach the internet, download the `kakueki-voice` file from t
 
 **On a Mac,** go to **Settings > Manage this server**, and press **Get it** beside each one. The server downloads it, checks it and unpacks it. Then press **Restart Kakueki**. Do it this way rather than in a browser: macOS marks files that a browser downloads, and would stop every program inside them one at a time.
 
-**On Windows and Linux,** from the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
+**On Windows and Linux,** from [Kakueki's downloads](DOWNLOAD.md), get the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
 
 1. Unpack both files. On Windows, the voices file may need [7-Zip](https://www.7-zip.org). On Linux, use `7z x` and `unzip`.
 2. Put the two folders you get in the `voice` folder inside the Kakueki folder. If there isn't one, make it. It should look like this, though the name of the voices folder depends on your system:

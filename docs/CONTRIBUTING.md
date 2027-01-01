@@ -99,6 +99,7 @@ Then open <http://localhost:4755/docs/>. Change a file and reload. If something'
 - Use headings, lists, tables, **bold**, *italics*, `code`, links, pictures, `<details>`, and notes such as `> [!TIP]`. Anything else stops with an error, so that it can't look right in one place and wrong in another.
 - Write a kanji with its reading: `<ruby>駅<rt>えき</rt></ruby>`.
 - Write buttons and settings in **bold**, exactly as they appear. The tests check that each one still exists.
+- Link to [Download Kakueki](DOWNLOAD.md) for any file, never to the releases page. That way, the address is in one place.
 - Don't rename a heading lightly, because other pages link to it. If you have to, leave a heading behind that points to the new one.
 - Pictures go in `docs/images` as WebP, in light mode, with a made-up name and made-up progress. Describe each one in `alt`.
 

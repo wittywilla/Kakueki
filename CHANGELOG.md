@@ -12,6 +12,7 @@
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
 - The guides start with whether you need a server. Most people don't.
 - **New guides for everyone.** [Start here](docs/START.md) has a few short steps for studying on a computer or a phone, sharing with family, or making a lesson. There's also help for when something goes wrong, answers to common questions, and a list of what the words mean. If you want to go deeper, there are new guides to the files, the server's API, building the apps and contributing.
+- **iPhone and iPad:** we plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [A new guide](docs/IPHONE.md) has every step.
 - **Every server has the guides at `/docs/`,** with search, and they work without the internet.
 - **Help in the app:** short answers that fit the app you're using. They're in Settings, under **Find an answer**, and work offline.
 

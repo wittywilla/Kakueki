@@ -1,6 +1,8 @@
 # The phone and tablet apps
 
-There are two apps for iPhone, iPad and Android. **If you're not sure, get Kakueki.**
+There are two apps. **On Android, if you're not sure, get Kakueki.**
+
+**On an iPhone or iPad, use your web browser for now.** We plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [Here's how](IPHONE.md)
 
 **Both apps can connect to a server. Only Kakueki Lite needs one.**
 
@@ -19,7 +21,7 @@ There are two apps for iPhone, iPad and Android. **If you're not sure, get Kakue
 
 You can have both at once. On a computer, get [the desktop app](DESKTOP.md), which has everything inside too.
 
-Both are early tests, and neither is in a store yet. Android has a download. For iPhone and iPad, you build the app yourself on a Mac.
+Both are early tests, and neither is in a store yet. Android has a download. On iPhone and iPad, the apps are only for people who can build them on a Mac.
 
 - [Install a test version](#install-a-test-version)
 - [Start studying](#start-studying)
@@ -37,7 +39,7 @@ Both are early tests, and neither is in a store yet. Android has a download. For
 
 You need Android 8 or later.
 
-1. Open the [releases page](https://github.com/wittywilla/Kakueki/releases) and get the file for the app you want:
+1. Open [Kakueki's downloads](DOWNLOAD.md#android) and get the file for the app you want:
    - **Kakueki:** `Kakueki-<version>-android-test.apk`
    - **Kakueki Lite:** `Kakueki-Lite-<version>-android-test.apk`
 2. Open it on your phone. Android asks whether to allow installs from that app, so say yes this once.
@@ -47,6 +49,8 @@ You need Android 8 or later.
 **Do you have that one already?** It has become Kakueki Lite. Install Kakueki Lite over it, and it keeps your server and settings. If Android refuses, remove the old app first, then connect again. Your progress is on your server either way. If you'd rather have everything inside, install Kakueki as well.
 
 ### iPhone and iPad
+
+**Most people should [use the browser](IPHONE.md) instead.** This part is for people with a Mac who want to try the apps early. [AltStore](ALTSTORE.md) will be simpler, but it isn't ready yet.
 
 The apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet, so [tell us](https://github.com/wittywilla/Kakueki/issues) if something goes wrong on yours. Before 16.4, **Say this** uses a simpler check and can't show you which sound to fix.
 
@@ -101,7 +105,7 @@ The app remembers your server. To change it, choose **Settings > Change server**
 
 ## Update
 
-The apps don't update themselves. Get the new file from the [releases page](https://github.com/wittywilla/Kakueki/releases) and install it over the old one. On an iPhone or iPad, get the new version of the project, pack the course again for Kakueki, and press Run in Xcode.
+The apps don't update themselves. Get the new file from [Kakueki's downloads](DOWNLOAD.md#android) and install it over the old one. On an iPhone or iPad, get the new version of the project, pack the course again for Kakueki, and press Run in Xcode.
 
 Your progress stays, but **export it first if you use Kakueki without a server**. Android won't install a signed version over a test one, for example, and then you have to delete the old app. Restore your file afterwards.
 

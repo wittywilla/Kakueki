@@ -1,6 +1,6 @@
 # Connecting your devices
 
-**This is for people who run a [Kakueki server](INSTALL.md).** If you only want to study on your phone, tablet or computer, get [the app with everything inside](INSTALL.md#do-you-need-a-server). It doesn't need any of this.
+**This is for people who run a [Kakueki server](INSTALL.md).** If you only want to study on your phone, tablet or computer, get [the app with everything inside](INSTALL.md#do-you-need-a-server). It doesn't need any of this. On an iPhone or iPad, start with [the iPhone and iPad guide](IPHONE.md), which brings you back here when you need it.
 
 A server starts out private: only the computer it runs on can open it. This guide shows how to use it on your phone, tablet and other computers, at home and away.
 

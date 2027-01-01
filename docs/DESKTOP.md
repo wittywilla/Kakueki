@@ -2,7 +2,7 @@
 
 Kakueki as an ordinary app for Mac, Windows and Linux. Everything is inside it, so **you don't need a server**. There's no online account either. Once you have the voice, you can study without the internet.
 
-On a phone or tablet? [Kakueki for iPhone, iPad and Android](MOBILE.md) has everything inside too.
+On Android? [That app](MOBILE.md) has everything inside too. On an iPhone or iPad, [use your web browser](IPHONE.md) for now.
 
 1. [Pick your download](#1-pick-your-download)
 2. [Open it the first time](#2-open-it-the-first-time)
@@ -13,6 +13,8 @@ On a phone or tablet? [Kakueki for iPhone, iPad and Android](MOBILE.md) has ever
 7. [Build it yourself](#7-build-it-yourself)
 
 ## 1. Pick your download
+
+[Download Kakueki](DOWNLOAD.md) says which file to get. This is the whole list.
 
 Each system has two versions. The **installed** one is best for most people. The **portable** one installs nothing and keeps your progress in a folder beside it, so you can carry it on a USB stick.
 
@@ -94,7 +96,7 @@ Look for what you see in [Fix a problem](TROUBLESHOOTING.md).
 We can't look either of them up, because nobody else has them. Your progress is still on your computer, though, and you can make a new code yourself. It takes a few commands, so ask someone who's comfortable with a terminal if you aren't.
 
 1. Close Kakueki.
-2. Install [Node.js](https://nodejs.org/en/download), download the plain `kakueki-` file ending in `.zip` from the [releases page](https://github.com/wittywilla/Kakueki/releases), and unzip it.
+2. Install [Node.js](https://nodejs.org/en/download), [download the server](DOWNLOAD.md#a-server), and unzip it.
 3. Open a terminal in that folder and run this, with your own account name at the end. This one is for a Mac:
 
    ```bash
