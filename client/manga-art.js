@@ -151,7 +151,9 @@ function rig(q, mirror) {
   return { P, side, hx, hy, lean, names, holds, two, arms, legs, world };
 }
 // A mitten with a thumb. It lies along `dir`; the thumb is on the upper, inner side, as a relaxed hand shows it.
-function hand(x, y, [dx, dy], s, point, flat) {
+function hand(x, y, [dx, dy], s, point, flat, wrap) {
+  // Fingers closed round a glass, seen from the front. The usual fist reads as a heart there.
+  if (wrap) return `<g transform="translate(${r1(x)} ${r1(y)}) scale(${s} 1)">${p('M-5.500-3.500Q-5.500-6-3-6H3.500Q5.800-6 5.800-4T5 -2Q6.300-1.800 6.300 0T5 2Q5.600 2.300 5.600 4T3.200 6H-2.500Q-5.500 6-5.500 3.500z', W) + p('M-.500-2H5M-.500 2H5', 'none', LW * .6)}</g>`;
   const a = Math.atan2(dy, dx) * 180 / Math.PI, nx = -dy, ny = dx, flip = nx * -s * .6 - ny > 0 ? 1 : -1; // which side of the hand faces up and in
   const thumb = point ? 'M-2.400 3.600q1 4.600 5.300 3.800q2.600-.800 1.800-3.800' : 'M-3 3.500q-.400 4.800 3.600 4.800q3.200-.400 2.800-4.200';
   if (flat) return `<g transform="translate(${r1(x)} ${r1(y)}) rotate(${r1(a)})">${p('M-5-3Q-5.500 0-5 3L2 3.400Q7.500 3.200 7.500 0T2-3.400z', W)}</g>`;
@@ -191,7 +193,7 @@ const SIZE = { kid: .74, jii: .95 };
 function person(name, mood, q, mirror) {
   const R = rig(q, mirror), { P, side, hx, hy, lean, arms, legs, holds } = R, base = CAST[name] || CAST.haru, adult = name !== 'kid', fit = { ...base, ...(adult && WEAR[q.wear] ? WEAR[q.wear](base, mirror) : {}) };
   const held = holds.map(v => { const at = v.i === 2 ? R.two.at : [arms[v.i].x, arms[v.i].y], flip = v.i === 0 ? -1 : 1; return [v.i, `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${v.rot}) scale(${v.k}) translate(${-v.ax} ${-v.ay})">${PROP[v.n]}</g>`, v.n === 'umbrella' && v.i !== 2]; });
-  const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; return [tube(`M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), fit.sleevew || 9, fit.sleeve || W) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a)]; };
+  const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; return [tube(`M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), fit.sleevew || 9, fit.sleeve || W) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a, holds.some(v => v.i === i && v.n === 'glass'))]; };
   // A spill on a sleeve (`stain=1`) goes on the arm that is raised higher.
   const spill = q.stain ? (arms[0].y < arms[1].y ? 0 : 1) : -1, splash = (x, y, a) => `<g transform="translate(${r1(x)} ${r1(y)}) rotate(${r1(a)})">${p('M-6-2.500q1-3 4-2q2-2.500 4-.5q3-1 3.500 2q2.500 1 .5 3q-.5 2.500-3 1.500q-1 3.500-2.500 4.500q-1.500-1-1-4q-3 1.500-3.500-1q-3.500 0-2-3.500z', K, LW * .4)}${o(8.5, -3.5, 1.1, 1.1, K, 0)}${o(-8, 3.5, .9, .9, K, 0)}</g>`;
   // A big thing is cradled, so the arm comes across in front of it; a small one sticks out of the fist.
@@ -203,10 +205,11 @@ function person(name, mood, q, mirror) {
   // Cloth below the hips follows the legs, so a skirt swings with a stride and covers the lap of someone sitting.
   const cloth = ([reach, top, hem, tone], seam) => { const waist = [R.world(-top, -53), R.world(top, -53)], k = side ? .8 : 1, pts = [...waist.flatMap(w => ring(w[0], w[1], 1)), ...legs.flatMap(l => [0, .2, .4, .5, .6, .8, 1].flatMap(t => { const c = along(l, t * reach), r = ((top - 8) * (1 - t) + (hem - 9) * t) * k + 1; if (t < 1) return ring(c[0], c[1], r); const e = along(l, reach - .04), d = Math.hypot(c[0] - e[0], c[1] - e[1]) || 1, ux = (c[0] - e[0]) / d, uy = (c[1] - e[1]) / d; return ring(0, 0, 1).map(([a, b2]) => [c[0] - uy * a * r + ux * b2 * 1.5, c[1] + ux * a * r + uy * b2 * 1.5]); }))], d = hull(pts), a = along(legs[0], reach), b2 = along(legs[1], reach); return inked(d, tone) + (seam ? p(`M${r1(hx + seam)} ${r1(hy - 50)}L${r1((a[0] + b2[0]) / 2 + seam)} ${r1(Math.max(a[1], b2[1]) + 6)}`, 'none', LW * .7) : ''); };
   const lower = (fit.fall ? cloth(fit.fall, fit.seam) : '') + (fit.over ? cloth(fit.over) : '');
+  // A turned face moves across the head, but not so far that Mei's side hair covers an eye.
   const look = q.face ? (side ? 1.6 : 1) : 0, ear = x => o(x, 2, 4, 6);
   const specs = name === 'boss' ? `<g fill="${W}" fill-opacity=".6" stroke="${K}" stroke-width="${r1(LW * .8)}"><circle cx="-10" cy="-3" r="7.6"/><circle cx="10" cy="-3" r="7.6"/><path d="M-2.400-3h4.800" fill="none"/></g>` : '';
   const face = P.face || name === 'boss' && SPECS[mood] || FACE[mood] || FACE[{ yawn: 'sleepy', cream: 'eat' }[mood]] || FACE.happy;
-  const head = `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${ear(-25)}${side ? '' : ear(25)}${o(0, 0, 25, 25)}${HAIR[name]()}<g transform="translate(${look * 4.5} 4)">${P.face ? "" : specs}${face()}${EXTRA[name]?.() || ''}</g></g>`;
+  const head = `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${ear(-25)}${side ? '' : ear(25)}${o(0, 0, 25, 25)}${HAIR[name]()}<g transform="translate(${look * (name === 'mei' ? 2 : 4.5)} 4)">${P.face ? "" : specs}${face()}${EXTRA[name]?.() || ''}</g></g>`;
   const dress = side || P.tuck ? `<g transform="scale(${P.tuck ? .6 : .82} 1)">${fit.top()}</g>` : fit.top();
   const upper = `<g transform="translate(${hx} ${hy}) rotate(${lean} 0 -50)">${behind.map(i => inFront(arm(i))).join('')}${b(-5, -102, 10, 9)}${dress}${fit.neck?.() || ''}${under}${head}${front.filter(i => arm(i)[1]).map(i => inFront(arm(i))).join('')}${front.filter(i => !arm(i)[1]).map(i => arm(i)[0]).join('')}${both}${front.filter(i => !arm(i)[1]).map(i => arm(i)[2]).join('')}${inHands ? arm(1)[2] : ''}</g>`;
   return `<g transform="${P.flat ? 'translate(-61 -17) rotate(90) ' : ''}">${side ? leg(1) + leg(0) : leg(0) + leg(1)}${lower}${upper}</g>`;
@@ -281,6 +284,8 @@ const PROP = {
   cupboard: b(-62, -80, 124, 156, W, 2, 3.4) + p('M0-80v156', 'none', 3) + b(-54, -72, 46, 140, W, 0, 2) + b(8, -72, 46, 140, W, 0, 2) + o(-12, 0, 3.5, 6, K, 0) + o(12, 0, 3.5, 6, K, 0),
   flowers: [[-34, -40], [-16, -62], [4, -46], [22, -66], [38, -42], [-46, -18], [48, -16], [-8, -30], [16, -24]].map(([x, y]) => p(`M0 14L${x} ${y}`, 'none', 2.4)).join('') + [[-34, -40], [-16, -62], [4, -46], [22, -66], [38, -42], [-46, -18], [48, -16], [-8, -30], [16, -24]].map(([x, y], i) => `<g transform="translate(${x} ${y})">${[0, 72, 144, 216, 288].map(a => `<g transform="rotate(${a})">${o(0, -7, 4.6, 6, i % 2 ? G : W, 1.8)}</g>`).join('')}${o(0, 0, 3.6, 3.6, K, 0)}</g>`).join('') + p('M-22 8h44l-8 36h-28z', W, 3),
   dandelion: p('M1 2Q-3-16 2-34', 'none', 2.6) + `<g transform="translate(2 -38)">${Array.from({ length: 12 }, (_, i) => `<g transform="rotate(${i * 30})">${o(0, -7, 2.2, 6, W, 1.5)}</g>`).join('')}${o(0, 0, 3.4, 3.4, G, 1.6)}</g>` + p('M-10 0h20l-3 24h-14z', W, 2.6),
+  // The cool pot has no steam, for when someone's face is right behind it.
+  potcool: p('M-34-18h68l-4 40q-30 8-60 0z', G, 3) + p('M-38-18h76', 'none', 5) + p('M-34-8h-9v10h8M34-8h9v10h-8', 'none', 3),
   pot: p('M-34-18h68l-4 40q-30 8-60 0z', G, 3) + p('M-38-18h76', 'none', 5) + p('M-34-8h-9v10h8M34-8h9v10h-8', 'none', 3) + p('M-12-30q-6-8 0-15t0-14M10-30q-6-8 0-15t0-14', 'none', 2),
   box: b(-44, -26, 88, 56, W, 1, 3) + b(-44, -26, 88, 14, G, 1, 2.4) + b(-9, -26, 18, 26, W, 0, 2) + p('M18 16h16M18 22h10', 'none', 2),
   chair: p('M-24-54v104M-24-6h46v56M-24 20h46', 'none', 6) + b(-28, -8, 54, 9, W, 2, 2.6) + b(-28, -54, 9, 42, W, 2, 2.6),
@@ -301,7 +306,7 @@ const PROP = {
   laptop: inked('M-40 13L-45-25q-.5-5 4.500-5h81q5 0 4.500 5L40 13z', DOTS, 3.4) + p('M-36 9l-4-31.500q-.3-3 2.700-3h74.600q3 0 2.700 3L36 9', 'none', 1.5, M) + p('M-5-12l5-5l5 5l-5 5z', W, 2) + b(-43, 13, 86, 8, W, 3, 3.4) + p('M-24 13v3.500h48V13', 'none', 2) + p('M-38 26h76', 'none', 2.4, M),
   phone: b(-14, -36, 28, 66, W, 6, 5) + b(-8, -26, 16, 38, G, 1, 2.5),
   pudding: o(0, 13, 18, 4.5, W, 2.2) + p('M-8-9h16l5 20h-26z', W, 2.4) + p('M-8-9h16l1.600 6h-19.200z', K, 2.4),
-  cup: p('M-11-9h22l-4 21h-14z', W, 2.4) + p('M-9-2q9 4 18 0', 'none', 1.6) + p('M5-10l11-16', 'none', 2.4) + o(18, -29, 3.4, 5, W, 2) + p('M-24 10l3 2M-19 3l1 4M26 9l-3 3', 'none', 1.6),
+  cup: p('M-11-9h22l-4 21h-14z', W, 2.4) + p('M-9-2q9 4 18 0', 'none', 1.6) + p('M5-10l11-16', 'none', 2.4) + o(18, -29, 3.4, 5, W, 2),
   onigiri: p('M0-14q4 0 6 4l9 15q3 7-4 7h-22q-7 0-4-7l9-15q2-4 6-4z', W, 2.4) + p('M-6 2h12v10h-12z', K, 1),
   table: tabletop(100) + p('M-88 8v110M88 8v110', 'none', 6),
   desk: tabletop(100) + b(-96, 8, 192, 120, W, 0, 2.6) + p('M-96 30h192', 'none', 2),
@@ -332,7 +337,7 @@ const PROP = {
 };
 const GRIP = { box: [0, 30, 50, 0], key: [0, 24, 100, 14], mop: [0, -10, 80, 6], phone: [0, 22, 38, 6], umbrella: [0, 58, 100, -9], cake: [0, 44, 42, 0], camera: [0, 4, 46, 0], clock: [0, 0, 34, 0], photo: [-38, 34, 60, 0], pudding: [0, 16, 100, 0], onigiri: [0, 12, 100, 0], jug: [16, 2, 100, 0], bill: [0, 14, 100, 0], paper: [0, 20, 64, 8], blank: [0, 20, 64, 8], book: [0, 20, 100, 0], club: [1, 30, 100, 24], fork: [0, 10, 100, -20], spoon: [0, 10, 100, -20] };
 // Half the width and height of each prop at size 100, and where its middle is when that is not the origin.
-const DIM = { house: [86, 80], cupboard: [64, 80, 0, -2], flowers: [61, 63, 1, -17], dandelion: [14, 39, 2, -13], pot: [45, 44, 0, -16], box: [46, 30, 0, 2], chair: [29, 55, -1, -2], key: [12, 27], mop: [23, 60, 0, -2], clock: [42, 42], fridge: [30, 54, 0, 4], fridgeopen: [43, 57, 13, 7], umbrella: [50, 61, 0, 10], broken: [44, 48, -4, 4], cake: [54, 38, 0, 10], camera: [43, 34, 0, 1], tail: [86, 34, -36, 16], photo: [48, 40, 0, 2], train: [153, 48, 0, 2], calendar: [42, 44, 0, 2], laptop: [60, 28], phone: [17, 36, 0, -3], pudding: [19, 15, 0, 4], cup: [26, 25, 1, -11], onigiri: [17, 15, 0, -1], table: [104, 67, 0, 55], desk: [104, 71, 0, 59], counter: [108, 90, 2, 42], futon: [112, 25, 0, -17], book: [18, 25], jug: [21, 21, 2, -1], glass: [9, 12], bill: [13, 18, 0, -1], paper: [22, 26, 1, 1], blank: [22, 26, 1, 1], club: [17, 51, 13, -7], cushion: [48, 13], puff: [32, 11, 0, -2], fork: [4, 14, 0, -1], spoon: [5, 14, 0, -1] };
+const DIM = { house: [86, 80], cupboard: [64, 80, 0, -2], flowers: [61, 63, 1, -17], dandelion: [14, 39, 2, -13], pot: [45, 44, 0, -16], potcool: [45, 24, 0, 3], box: [46, 30, 0, 2], chair: [29, 55, -1, -2], key: [12, 27], mop: [23, 60, 0, -2], clock: [42, 42], fridge: [30, 54, 0, 4], fridgeopen: [43, 57, 13, 7], umbrella: [50, 61, 0, 10], broken: [44, 48, -4, 4], cake: [54, 38, 0, 10], camera: [43, 34, 0, 1], tail: [86, 34, -36, 16], photo: [48, 40, 0, 2], train: [153, 48, 0, 2], calendar: [42, 44, 0, 2], laptop: [60, 28], phone: [17, 36, 0, -3], pudding: [19, 15, 0, 4], cup: [26, 25, 1, -11], onigiri: [17, 15, 0, -1], table: [104, 67, 0, 55], desk: [104, 71, 0, 59], counter: [108, 90, 2, 42], futon: [112, 25, 0, -17], book: [18, 25], jug: [21, 21, 2, -1], glass: [9, 12], bill: [13, 18, 0, -1], paper: [22, 26, 1, 1], blank: [22, 26, 1, 1], club: [17, 51, 13, -7], cushion: [48, 13], puff: [32, 11, 0, -2], fork: [4, 14, 0, -1], spoon: [5, 14, 0, -1] };
 Object.assign(PROP, PROPS); Object.assign(GRIP, GRIPS); Object.assign(DIM, DIMS);
 // An old family photograph, a little faded: a young woman in a kimono, her father in a suit, and a cat very like Mike in the corner.
 {
