@@ -56,7 +56,7 @@ test('server end to end', async t => {
   assert.deepEqual(Object.keys(st.examInfo.N5).sort(), Object.keys(content.exams.N5.map(q => q.paper).reduce((a, p) => ({ ...a, [p]: 1 }), {})).sort(), 'papers are listed separately');
   assert.equal((await call('POST', '/api/journeys', { id: 'mike', score: 1, total: 2 })).status, 200); await call('POST', '/api/journeys', { id: 'mike', score: 2, total: 2 }); await call('POST', '/api/journeys', { id: 'mike', score: 0, total: 2 });
   assert.deepEqual((await call('GET', '/api/state')).body.journeys.mike, { best: 2, total: 2, times: 3 });
-  const at = n => new Date(Date.now() + n * DAY).toISOString().slice(0, 10), w0 = (await call('POST', '/api/tap', { day: at(0) })).body;
+  const at = n => new Date(Date.now() + n * DAY).toISOString().slice(0, 10), { newStamps, ...w0 } = (await call('POST', '/api/tap', { day: at(0) })).body; assert.ok(newStamps.some(s => s.id === 'days:1'), 'the first day has a stamp, and says so once');
   assert.deepEqual((await call('POST', '/api/tap', { day: at(0) })).body, w0, 'tapping twice pays once'); assert.equal((await call('POST', '/api/tap', { day: at(-9) })).status, 400);
   for (let i = 1; i <= 6; i++) db.prepare('INSERT INTO wallet VALUES(1,?,10,0)').run('tap:' + at(-i * 20)); // long gaps between visits
   db.prepare("DELETE FROM wallet WHERE key=?").run('tap:' + at(0)); const w7 = (await call('POST', '/api/tap', { day: at(0) })).body; assert.equal(w7.taps.length, 7); assert.ok(w7.owned.includes('scarf'), 'gaps never cost a streak gift');

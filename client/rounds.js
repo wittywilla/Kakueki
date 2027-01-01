@@ -14,6 +14,10 @@ async function fetchAll(local, ask, { copy, link = {}, keep = 'backup', id, befo
 // The server's customized lessons, if it has any. Without them everything still syncs, so a failure here waits for next time.
 async function lessons(local, ask, tag) { const { link } = await local('sync'); if (!link || (link.using || '') === (tag || '')) return false; try { const c = tag ? await ask('sync/course', { have: link.using || '' }) : { tag: '' }; if (c.same) return false; await local('sync/use', c); return true; } catch { return false; } }
 
+// Pictures on the server owner's stamps. One that can't be had is left out until the app opens again, and nothing waits for it.
+const lacking = new Set();
+async function pictures(local, ask) { try { for (const id of (await local('sync/pictures')).want.filter(id => !lacking.has(id)).slice(0, 40)) try { await local('sync/picture', await ask('stamps/picture', { id })); } catch (e) { if (e.lost) return; lacking.add(id); } } catch {} }
+
 // Sends what's waiting, and gets what's new. Gives back { changed, lessons, told }, where told says another copy was taken, or throws.
 export async function round(local, ask) {
   let changed = false, r, told = null; const { link } = await local('sync'); if (!link || link.state === 'apart') return { changed };
@@ -29,7 +33,7 @@ export async function round(local, ask) {
     if (why === 'restored' || (await local('sync')).waiting) { await local('sync/link', { link: { state: 'apart', why, at } }); return { changed, apart: why }; }
     r = await fetchAll(local, ask, { copy, keep: why === 'reset' ? 'wipe' : 'backup' }); changed = true; told = why;
   }
-  return { changed, lessons: await lessons(local, ask, r.course), told };
+  const fresh = await lessons(local, ask, r.course); await pictures(local, ask); return { changed, lessons: fresh, told };
 }
 
 // how: 'combine', 'server' (keep the server's copy), 'device' (keep this device's copy, which needs key), or 'add' (the server's copy, and what this device hasn't synced).
@@ -45,7 +49,7 @@ export async function choose(local, ask, how, { key, link, id = newId(), which, 
     // A second try only adds what was saved meanwhile. The same id is used when the first answer got lost, so nothing is done twice.
     const at = n === 1 ? id : newId(); return copy = (await ask('join', { id: at, how: how === 'device' && n === 1 ? 'replace' : 'combine', copy, lessons: which, file: JSON.stringify(await local('export')), ...(key && { key }) })).copy;
   } });
-  await lessons(local, ask, r.course); return { id };
+  await lessons(local, ask, r.course); await pictures(local, ask); return { id };
 }
 // After a reset on the server that was asked for here: this device takes the empty copy, and keeps no backups of what was erased.
 export async function follow(local, ask) { const { copy } = await ask('join'), r = await fetchAll(local, ask, { copy, keep: 'wipe' }); await lessons(local, ask, r.course); }

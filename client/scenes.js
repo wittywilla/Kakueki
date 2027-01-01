@@ -1,9 +1,10 @@
 // Plays the animated side quests: a small stage, choices, blanks to fill, a basket, a till and many endings.
-import { stampArt, stampsOf, howEarned } from './stamps.js';
-import { h, fill, go, S, api, card, record, known, pick, shuffle, jp, speak, hush, sheet, sayBtn, toast, unsaved, dayId, muted, lookup, helpAt } from './core.js';
+import { stampArt, howEarned } from './stamps.js';
+import { h, fill, go, S, send, card, record, known, pick, shuffle, jp, speak, hush, sheet, sayBtn, toast, unsaved, dayId, muted, lookup, helpAt } from './core.js';
 import { arena } from './games.js';
 import { plain, parseTokens } from './text.js';
 import { mike } from './mascot.js';
+import { react as act, everyone, feeling } from './react.js';
 import { ROLE } from './cast.js';
 import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
 import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
@@ -19,10 +20,6 @@ const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Statio
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 
 export const stampPic = (quest, key, got = true) => html('print' + (got ? '' : '.none'), stampArt(quest, key, got));
-// The animated quests' part of the stamp book. Tap a stamp to see it large, with what you did to earn it.
-export const stampTotals = () => [QUESTS.reduce((a, q) => a + Object.keys(seen(q.id)).filter(k => q.endings[k]).length, 0), QUESTS.reduce((a, q) => a + Object.keys(q.endings).length, 0)];
-const showStamp = (q, k) => { const [ja, en, , text] = q.endings[k]; sheet(en, h('div.bigstamp', stampPic(q.id, k)), h('p.stampname', { lang: 'ja' }, ja), h('p', h('strong', 'How you earned it: '), howEarned(q.id, k) + '.'), h('p.muted', text), h('a.btn.main.wide', { href: '#/play/' + q.id }, 'Play this quest')); };
-export const stampBook = () => QUESTS.map(q => { const got = seen(q.id), keys = Object.keys(q.endings); return h('section.stampset', h('h2', q.en, ' ', h('small', `${keys.filter(k => got[k]).length} of ${keys.length}`)), h('ul.stamps', keys.map(k => h('li', got[k] ? h('button.stamp.got', { onclick: () => showStamp(q, k), 'aria-label': `${q.endings[k][1]}. ${howEarned(q.id, k)}.` }, stampPic(q.id, k), h('b', { lang: 'ja' }, q.endings[k][0]), h('span', q.endings[k][1])) : h('div.stamp', stampPic(q.id, k, false), h('span', 'Not found yet')))))); });
 export const questTiles = () => QUESTS.map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
 
 // Deals from a shuffled pack that's remembered on this device, so every version turns up before one comes round again.
@@ -56,12 +53,14 @@ export function playQuest(id, theme) {
   const talking = who => { set.dataset.talk = who === 'ミケ' ? 'mike' : ['アナウンス', '電話'].includes(who) ? 'air' : 'npc'; };
   const react = (tone, text) => h('div.react', { role: 'status' }, h('div', h('strong', { class: tone === 'good' ? 'good' : tone === 'oops' ? 'bad' : '' }, tone === 'good' ? 'ばっちり！' : tone === 'okay' ? 'That works, but…' : 'Not quite'), text && h('p', text)));
   const tell = el => { panel.append(el); requestAnimationFrame(() => el.scrollIntoView({ block: 'end', behavior: calm() ? 'auto' : 'smooth' })); };
-  const judge = tone => { sfx(tone === 'good' ? 'good' : tone === 'oops' ? 'oops' : 'tap'); mood(tone === 'good' ? 'cheer' : tone === 'okay' ? 'think' : 'oops'); };
+  const judge = tone => { sfx(tone === 'good' ? 'good' : tone === 'oops' ? 'oops' : 'tap'); mood(tone === 'good' ? 'cheer' : tone === 'okay' ? 'think' : 'oops'); everyone(set, tone === 'good' ? 'right' : tone === 'okay' ? 'almost' : 'wrong'); };
   const s = {
     pick, shuffle, theme, chance: p => Math.random() < p, vary: (key, list) => deal(key, list), at: place => { view.place = place; }, staff: m => { view.staff = m.id; crew = m; },
     weather: w => { view.weather = w; sky.dataset.weather = w; show(frameOf(where)); mood('wave'); ambience(where === 'station' ? 'platform' : 'evening'); },
-    async say(who, text, english, { hideEn } = {}) {
-      talking(who); if (who === 'ミケ') mood('happy');
+    // more: { hideEn, feel }, or just the name of a reaction (react.js). Without one it's picked from the English.
+    async say(who, text, english, more = {}) {
+      const { hideEn, feel } = typeof more === 'string' ? { feel: more } : more;
+      talking(who); if (who === 'ミケ') mood('happy'); if (who === 'ミケ' || set.dataset.talk === 'npc') act(who === 'ミケ' ? cat : art, feeling(english, feel));
       const me = who === '駅員' && crew; fill(panel, h('p.who', h('span', { lang: 'ja' }, me ? me.name : who), ' ', h('small', me ? `${me.en}, station staff` : EN[who] || '')), h('div.lrow', h('p.sentence', J(text)), sayBtn(plain(text), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[who] }))), h('p.tr', { hidden: !en || hideEn }, english)); panel.dataset.hide = hideEn ? '1' : '';
       voice(plain(text), { role: ROLE[who] }); await next(); return live();
     },
@@ -251,10 +250,10 @@ export function playQuest(id, theme) {
   async function finish(end) {
     const [title, sub, face, text] = q.endings[end], first = !seen(id)[end]; g.quit(); ambience(null); sfx('win');
     S.data.scenes = { ...S.data.scenes, [id]: { ...seen(id), [end]: (seen(id)[end] || 0) + 1 } };
-    try { const r = await api('scenes', { id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { unsaved(); }
+    try { const r = await send('scenes', { id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch (e) { unsaved(e); }
     const got = seen(id), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
-    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`),
+    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', { 'data-stamp-shown': `s:${id}:${end}` }, stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`),
       h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, 'Go again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide', { href: '#/library/quests' }, 'Back to side quests')),
-      h('section', h('h2', `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), h('small', v[1])] : [h('strong', '？？？'), h('small', 'Not found yet')])))))); scrollTo(0, 0);
+      h('section', h('h2', `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('a.btn.quiet', { href: '#/stamps/see/' + encodeURIComponent(`s:${id}:${end}`) }, 'See it in your stamp book'), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), h('small', v[1])] : [h('strong', '？？？'), h('small', 'Not found yet')])))))); scrollTo(0, 0);
   }
 }

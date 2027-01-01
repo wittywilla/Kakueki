@@ -125,13 +125,27 @@ Open **Read** for:
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
-- **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
+- **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
 On easier stories, words light up as they're read aloud. That help fades as the stories get harder. You can change it in Settings.
 
 <br clear="right">
+
+### Your stamp book
+
+Open it from the map, from your IC card page, or with the **Stamps** tab in Read.
+
+- Each tab is for one kind of stamp: lessons, side quests, conversations and so on. The front page has your newest ones.
+- An empty place shows the outline and how to earn it. A question mark is a surprise.
+- Choose any stamp to see it large, with its story, the words in it, and a link to where it came from.
+- **Silver, gold and shimmering ink** are for the harder ones, such as a whole line or a hundred days of study, and for some surprises. None of them depend on luck. The ones for a date come round again every year.
+- You keep a stamp for good once you have it. Stamps for things you did before the book existed are already inside.
+- **Change the cover** to pick a colour and a name.
+- Your stamps go wherever your progress goes: **Export my data**, backups, and a new device.
+
+If you use a server, its owner can make stamps too. They have a part of the book of their own.
 
 ## Games
 

@@ -61,6 +61,10 @@ export const FX = {
   lift: (c, o, t) => tone(c, o, t, 330, .12, { peak: .22, slide: 560 }),
   coin: (c, o, t) => { bell(c, o, t, 2093, .3); bell(c, o, t + .06, 2637, .4); },
   till: (c, o, t) => { hiss(c, o, t, .12, { freq: 3000, peak: .16 }); bell(c, o, t + .1, 1319, .8); bell(c, o, t + .18, 1568, .9); },
+  // A stamp: the soft thud of rubber on paper. Special ink adds a few small bells. page: one sheet turning over.
+  stamp: (c, o, t) => { tone(c, o, t, 190, .13, { peak: .24, attack: .003, slide: 130 }); hiss(c, o, t, .07, { freq: 700, peak: .09, attack: .003 }); hiss(c, o, t + .16, .09, { freq: 1500, peak: .03, attack: .02 }); },
+  stampgold: (c, o, t) => { FX.stamp(c, o, t); [1047, 1319, 1568, 2093].forEach((f, i) => tone(c, o, t + .2 + i * .09, f, .6, { peak: .07, attack: .01 })); },
+  page: (c, o, t) => hiss(c, o, t, .22, { freq: 1400, slide: 2600, peak: .05, attack: .07 }),
   tap: (c, o, t) => { tone(c, o, t, 1175, .09, { type: 'triangle', peak: .2 }); tone(c, o, t + .11, 1568, .16, { type: 'triangle', peak: .2 }); },
   already: (c, o, t) => { tone(c, o, t, 466, .1, { type: 'triangle', peak: .2 }); tone(c, o, t + .15, 466, .16, { type: 'triangle', peak: .2 }); }, // scanned already: two level notes, where a fresh scan goes up
   good: (c, o, t) => { const [notes, gap] = CHEERS[cheer = (cheer + 1 + (Math.random() * (CHEERS.length - 1) | 0)) % CHEERS.length]; notes.forEach((f, i) => wood(c, o, t + i * gap, f, i === notes.length - 1 ? .7 : .4)); },

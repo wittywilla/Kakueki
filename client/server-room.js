@@ -11,6 +11,7 @@ import { problems } from './server-problems.js';
 import { backups, updates } from './server-care.js';
 import { lessons } from './server-lessons.js';
 import { settings } from './server-settings.js';
+import { stamps } from './server-stamps.js';
 
 // view(d, again, page, arg, X) gives the page's contents. d is the answer from GET /api/admin, and again() fetches it once more and redraws. X also has v and n, from /voice and /nearby, once they're in.
 // server: only where other devices can connect. about and desk: what the page is for, and how that reads in the desktop app. words: what else people might search for. main: a button beside the heading.
@@ -22,6 +23,7 @@ const PAGES = [
   { id: 'backups', name: 'Backups', view: backups, about: 'Copies of every account and everyone\'s progress.', guide: 'backups', words: 'save restore copy download data' },
   { id: 'updates', name: 'Updates', view: updates, about: 'New versions of Kakueki. It only looks for them when you ask.', guide: 'updates', words: 'version upgrade new release go back' },
   { id: 'lessons', name: 'Lessons', view: lessons, about: 'Change what the course teaches.', guide: 'lessons', words: 'course words kanji grammar stories edit content' },
+  { id: 'stamps', name: 'Stamps', view: stamps, about: 'Stamps you make for the people on this server.', desk: 'Stamps you make for the people on this computer.', guide: 'your-own-stamps', words: 'stamp maker reward badge design picture', main: ['stamps/new', 'Make a stamp'] },
   { id: 'options', name: 'Settings', view: settings, about: 'The voice, and choices for this server.', desk: 'The voice, and choices for this copy of Kakueki.', guide: 'settings', words: 'options preferences configuration voice' },
 ];
 // Things inside pages that people look for: [what it's called, page/part, other words, needs a server]
@@ -32,6 +34,7 @@ const FINDS = [
   ['Reports', 'problems/reports', 'problem idea mistake github'], ['Server log', 'problems/log', 'errors warnings messages'],
   ['Get the voice', 'options/recorded', 'download speech audio sound'], ['Sound-by-sound listening', 'options/listening', 'pronunciation speaking microphone'], ['Extra voices', 'options/extras', 'voicevox TTS_URL'], ['Speech recognition', 'options/extras', 'whisper STT_URL'],
   ['Check for updates', 'updates/check', 'new version'], ['Where updates come from', 'updates/channel', 'channel stable beta alpha nightly testing', true], ['Go back to the last version', 'updates/back', 'undo downgrade roll back'],
+  ['Make a stamp', 'stamps/new', 'create design reward badge'],
   ['Restart Kakueki', 'status/restart', 'reboot stop start'], ['Free space', 'status/facts', 'disk storage full'], ['Version', 'status/facts', 'system node about'],
   ['Port', 'options/port', 'PORT 4649 KAKUEKI_PORT', true], ['Who can reach the server', 'options/host', 'HOST KAKUEKI_BIND address', true], ['Where everything is saved', 'options/data', 'DATA_DIR folder', true], ['Only send sign-ins over https', 'options/secure', 'SECURE_COOKIE cookies', true], ['Your own voice programs', 'options/engines', 'TTS_URL STT_URL VOICE_ENGINES', true], ['A different course folder', 'options/content', 'CONTENT_DIR', true],
 ];

@@ -1,21 +1,21 @@
 // Keeps one person's devices and this server in step. server/SYNCING.md describes every rule here exactly, and the Rust server follows the same page.
 // Devices send what was done, as events. This applies them by the server's own rules and answers with every row that changed.
-import { randomBytes } from 'node:crypto';
+import { createHash, randomBytes } from 'node:crypto';
 import { KINDS, MOST, ONCE } from './carried.js';
 const PAGE = 20000, EVENTS = 500, TOUCHED = 20000, MINUTE = 60000, START = Date.parse('2025-01-01T00:00:00Z'), ID = /^[\w-]{8,64}$/;
 // Each progress table, what names a row in it, and what's sent. The id of a test differs on each side, so a test goes by when it was.
 export const TRACKED = {
   cards: ['item,skill', 'item,skill,s,d,last,due,reps,lapses,rating'], reviews: ['id', 'id,item,skill,rating,ts,gap,source'], journeys: ['id', 'id,best,total,times,last'], scenes: ['id,ending', 'id,ending,times,last'],
   writing: ['item', 'item,stage,clean,tries,ts'], wallet: ['key', 'key,amount,ts'], express: ['scope', 'scope,tier,even,final,par,splits,board,runs,last'], exams: ['level,ts,seconds', 'level,ts,seconds,result'],
+  stamps: ['id', 'id,ts,stamp'],
 };
-const open = { express: r => ({ ...r, splits: JSON.parse(r.splits) }), exams: r => ({ ...r, result: JSON.parse(r.result) }) };
+const open = { express: r => ({ ...r, splits: JSON.parse(r.splits) }), exams: r => ({ ...r, result: JSON.parse(r.result) }), stamps: r => ({ ...r, stamp: r.stamp && JSON.parse(r.stamp) }) };
 
 const jobs = [...Object.entries(TRACKED).map(([t, [k]]) => [t, t, 'user', p => k.split(',').map(c => p + c).join('||char(10)||')]), ['users', 'settings', 'id', () => "''"]];
 // Triggers note every change, whichever route made it. Deleting first, because "OR REPLACE" here would give way to an "OR IGNORE" in the statement that set it off.
 function watch(db) {
   db.exec(`CREATE TABLE IF NOT EXISTS sync_seq(id INTEGER PRIMARY KEY CHECK(id=1), n INTEGER NOT NULL, quiet INTEGER NOT NULL DEFAULT 0); INSERT OR IGNORE INTO sync_seq VALUES(1,0,0);
     CREATE TABLE IF NOT EXISTS changes(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, tab TEXT NOT NULL, key TEXT NOT NULL, seq INTEGER NOT NULL, PRIMARY KEY(user, tab, key)) WITHOUT ROWID;
-    CREATE INDEX IF NOT EXISTS reviews_item ON reviews(user, item, skill);
     CREATE INDEX IF NOT EXISTS changes_seq ON changes(user, seq);
     CREATE TABLE IF NOT EXISTS synced(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY(user, id)) WITHOUT ROWID;
     CREATE TABLE IF NOT EXISTS setting_times(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, key TEXT NOT NULL, ts INTEGER NOT NULL, PRIMARY KEY(user, key)) WITHOUT ROWID;`);
@@ -36,7 +36,7 @@ function watch(db) {
 }
 
 // run(user, kind, body, at): the ordinary route, told when it really happened. restored: the database has just come from a backup.
-export function createSync({ db, sql, tx, Fail, run, version, name, course, courseFor, line, restored }) {
+export function createSync({ db, sql, tx, Fail, run, version, name, course, courseFor, line, stamps, restored }) {
   watch(db); if (restored) sql("DELETE FROM secrets WHERE name='mark'").run(); sql("INSERT OR IGNORE INTO secrets VALUES('mark',?)").run(randomBytes(8).toString('hex'));
   const mark = sql("SELECT value FROM secrets WHERE name='mark'").get().value, fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), seqNow = () => sql('SELECT n FROM sync_seq').get().n, tries = new Map();
   const copyOf = u => `${u.era || ''}.${mark}`, keyed = Object.fromEntries(Object.entries(TRACKED).map(([t, [k, cols]]) => [t, `SELECT ${cols} FROM ${t} WHERE user=? AND ${k.split(',').map(c => c + '=?').join(' AND ')}`]));
@@ -49,6 +49,8 @@ export function createSync({ db, sql, tx, Fail, run, version, name, course, cour
     const list = sql('SELECT tab, key, seq FROM changes WHERE user=? AND seq>? ORDER BY seq LIMIT ?').all(u, since, PAGE + 1), more = list.length > PAGE; if (more) list.pop();
     for (const [tab, key] of touched) put(tab, key); for (const c of list) put(c.tab, c.key); return { rows, gone, more, seq: more ? list.at(-1).seq : seqNow() };
   }
+  // The stamps this server's owner made, which a device can't know by itself. Only sent when they've changed.
+  const own = (u, had) => { const { ownStamps } = stamps.show(u), tag = createHash('sha256').update(JSON.stringify(ownStamps)).digest('hex').slice(0, 16); return tag === had ? null : { tag, ...ownStamps }; };
   const shapes = e => e && typeof e === 'object' && ID.test(e.id || '') && typeof e.kind === 'string' && Number.isFinite(e.at) && Number.isInteger(e.zone) && Math.abs(e.zone) <= 900 && e.body && typeof e.body === 'object' && !Array.isArray(e.body);
   function apply(user, e, now, shift) {
     if (!KINDS.has(e.kind)) return 'unknown'; if (ONCE.has(e.kind) && sql('SELECT 1 FROM synced WHERE user=? AND id=?').get(user, e.id)) return null;
@@ -77,9 +79,10 @@ export function createSync({ db, sql, tx, Fail, run, version, name, course, cour
           user = fresh(user.id); const mine = copyOf(user), behind = pull && pull.since > seqNow();
           if (copy !== mine || behind) { const other = behind || copy.split('.')[1] !== mark; throw Object.assign(new Fail(409, other ? 'The server went back to an earlier backup.' : user.era_why === 'reset' ? 'Your progress on the server was reset.' : 'Your progress on the server was replaced.'), { more: { reset: true, why: other ? 'restored' : user.era_why || 'replaced', at: other ? null : user.era_at, copy: mine } }); }
           const done = [], refused = []; for (const e of events) { const why = shapes(e) ? apply(user.id, e, now, shift) : 'bad'; if (why) refused.push({ id: String(e?.id || '').slice(0, 64), why }); else done.push(e.id); }
+          if (events.length || pull?.since === 0) stamps.settle(user.id); // what was done offline earns its stamps here
           if (events.length) { const n = counts(user.id); if (Object.keys(MOST).some(t => n[t] > MOST[t])) throw new Fail(413, 'There\'s more progress than this server can take in, so nothing was synced.'); }
-          const got = pull && look(user.id, pull.since, pull.touched);
-          return { copy: mine, done, refused, now, name: name(), version, course: course(fresh(user.id)), ...(got && { ...got, ...(!got.more && { counts: counts(user.id) }) }) };
+          const got = pull && look(user.id, pull.since, pull.touched), made = got && !got.more && own(user.id, pull.own);
+          return { copy: mine, done, refused, now, name: name(), version, course: course(fresh(user.id)), ...(got && { ...got, ...(!got.more && { counts: counts(user.id) }), ...(made && { own: made }) }) };
         });
       },
       // The lessons this person follows, if they aren't the ones everybody has.

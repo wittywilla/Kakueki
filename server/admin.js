@@ -9,7 +9,7 @@ import { recentLog, scrub } from './log.js';
 import { MODES } from './erase.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null }) {
+export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, stamps, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), bring = createBringBack({ db, tx, Fail, apart }), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
@@ -23,6 +23,7 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase,
   // "open" routes only need the owner to be signed in. The rest need the password from the last 15 minutes too.
   let known = null; // what kakueki.local is up to
   const open = {
+    ...stamps.open,
     'GET /api/admin/nearby': async () => ({ link: await phoneLink({ host: address()?.address, secure }), name: known?.name || null, listening: !loopback(address()?.address) }),
     'GET /api/admin': ({ token }) => {
       let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
@@ -53,6 +54,7 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase,
     },
   };
   const locked = {
+    ...stamps.locked,
     'POST /api/admin/erasure': ({ body }) => erase.decide(body),
     'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; if (typeof body.name === 'string') conf.name = body.name.replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 40); for (const k of ['signup', 'autoBackup', 'home', 'original']) if (typeof body[k] === 'boolean') conf[k] = body[k]; for (const k of ['resetProgress', 'deleteAccount']) if (MODES.includes(body[k]) && body[k] !== erase.modes()[k]) { conf[k] = body[k]; console.log(`The owner changed how people ${k === 'resetProgress' ? 'reset their progress' : 'delete their account'}: ${{ self: 'they do it themselves', ask: 'they ask first', off: 'it\'s off' }[body[k]]}.`); } save(); return { ok: true }; },
     'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(body.file) : body.do === 'reset' ? lessons.reset(body.file) : lessons.save(body.file, String(body.text ?? ''), body.hash, body.keep === true); refresh(); return r; }),
