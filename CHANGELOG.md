@@ -16,6 +16,7 @@
 - **Graded tests** for every level, short or full length, with a grade from A to E and a history of your scores. [How they work](docs/GUIDE.md#graded-tests).
 - **Express challenges:** optional timed races through lessons you've finished and whole lines, with four trains to catch and eight new stamps. [How they work](docs/GUIDE.md#express-challenges).
 - **New pages for server owners,** with a search, a list of things to set up, and pages for Voice and Settings. Removing someone now asks you to type their name.
+- **Permissions:** a guide to what Kakueki asks for, what works without it, and how to change your mind. [See the list](docs/PERMISSIONS.md).
 - **Every server has the guides at `/docs/`,** with search, and they work without the internet.
 - **Help in the app:** short answers that fit the app you're using. They're in Settings, under **Find an answer**, and work offline.
 

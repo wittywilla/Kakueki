@@ -41,7 +41,7 @@ Find what you see, and try the first thing it says. Your progress is saved as yo
 
 **"The microphone is blocked."** Kakueki wasn't given permission.
 
-- **In an app:** allow Kakueki to use the microphone in your device's privacy settings, then open it again.
+- **In an app:** allow Kakueki to use the microphone in your device's privacy settings, then open it again. [Steps for each system](PERMISSIONS.md#change-your-mind)
 - **In a browser:** allow it for this site in the browser's settings. On a Mac, also check that your browser is turned on in **System Settings > Privacy & Security > Microphone**.
 
 **"Say this" never appears.** One of these is usually why:

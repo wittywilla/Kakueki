@@ -58,7 +58,7 @@ The app asks for a name and a password. They stay on your computer, and nobody e
 
 ### The microphone
 
-The first time you use **Say this**, your computer asks if Kakueki may use the microphone. What you say stays on your computer. On a Mac you may be asked again after an update, until Kakueki has a certificate. If you said no by mistake, you can allow it in your computer's privacy settings.
+The first time you use **Say this**, your computer asks if Kakueki may use the microphone. What you say stays on your computer. On a Mac you may be asked again after an update, until Kakueki has a certificate. If you said no by mistake, you can [allow it later](PERMISSIONS.md#change-your-mind).
 
 ## 3. Where your progress is
 

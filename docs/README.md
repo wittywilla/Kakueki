@@ -24,6 +24,7 @@ These need no technical knowledge.
 - **[On iPhone and iPad](IPHONE.md)**: use it in your web browser, step by step
 - **[AltStore](ALTSTORE.md)**: for iPhone and iPad, and not ready yet
 - **[The phone and tablet apps](MOBILE.md)**: Kakueki and Kakueki Lite, and keeping your progress safe
+- **[Permissions](PERMISSIONS.md)**: what Kakueki asks for, why, and how to change your mind
 - **[Fix a problem](TROUBLESHOOTING.md)**: find what you see, and what to do about it
 - **[Questions people ask](FAQ.md)**: short answers about cost, privacy, and learning
 - **[What the words mean](GLOSSARY.md)**: server, https, kanji, N5 and the rest, in plain English

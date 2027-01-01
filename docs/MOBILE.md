@@ -97,7 +97,7 @@ The app remembers your server. To change it, choose **Settings > Change server**
 
 **To stop using a server in Kakueki,** open the same screen and choose **Study on this device**. You'll see that button too if the server can't be reached. Your progress on the device will be as you left it.
 
-**The first time on an iPhone or iPad,** iOS asks whether the app can find devices on your local network. It can't reach a server at home without that.
+**The first time on an iPhone or iPad,** iOS asks whether the app can find devices on your local network. It can't reach a server at home without that. [Everything Kakueki asks for](PERMISSIONS.md)
 
 **An address that starts with http** works at home and over Tailscale, NetBird, ZeroTier or WireGuard. For anything on the open internet, the app insists on https. You'll also need https to record your voice while you're connected: see [Https at home](CONNECT.md#https-at-home).
 
