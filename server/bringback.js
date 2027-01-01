@@ -1,9 +1,11 @@
 // One person's account or progress, brought back from a backup. Nobody else's is touched, and nothing restarts.
+import { randomBytes } from 'node:crypto';
 import { DatabaseSync } from 'node:sqlite';
 
 // Never taken from a backup: who's signed in, and reports, which are the owner's to keep or delete.
 // For someone who's still here, what was agreed since stays as it is: parental controls, what they've already moved in from the full app, and requests to erase something.
-const SKIP = new Set(['sessions', 'reports', 'erasures']), STAY = new Set(['controls', 'joins']), id = n => `"${n.replace(/"/g, '""')}"`;
+// What changed, for syncing, is noted by the database itself as rows come and go. The desktop app's link to a server, and its list for it, belong to this computer.
+const SKIP = new Set(['sessions', 'reports', 'erasures', 'changes', 'outbox', 'following']), STAY = new Set(['controls', 'joins', 'synced']), id = n => `"${n.replace(/"/g, '""')}"`;
 export function createBringBack({ db, tx, Fail }) {
   const cols = (d, t) => d.prepare(`PRAGMA table_info(${id(t)})`).all();
   // Every table with a "user" column belongs to people, so a table added later comes along by itself.
@@ -40,6 +42,8 @@ export function createBringBack({ db, tx, Fail }) {
             const c = cols(db, t), key = c.filter(x => x.pk), own = key.length === 1 && key[0].type === 'INTEGER' && key[0].name !== 'user' ? [key[0].name] : []; // a row number of its own is given out afresh
             put(t, d.prepare(`SELECT * FROM ${id(t)} WHERE user=?`).all(u.id).map(r => ({ ...r, user: me })), own);
           }
+          // Their devices still have what came after the backup. This tells them that the copy here was replaced, so they follow, or ask first if something is waiting.
+          db.prepare("UPDATE users SET era=?, era_at=?, era_why='replaced' WHERE id=?").run(randomBytes(8).toString('hex'), Date.now(), me);
           return { id: me, name, back: !now };
         });
       } catch (e) { if (!e.status) console.error('Bringing someone back from a backup failed: ' + e.message); throw e.status ? e : new Fail(400, 'They couldn\'t be brought back from that backup, so nothing was changed. The log has the details.'); } finally { d.close(); }
