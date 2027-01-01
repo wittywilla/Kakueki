@@ -35,10 +35,11 @@ class Permits(private val app: ComponentActivity, prefs: () -> SharedPreferences
         else -> if (guarded && near) state(ACCESS_LOCAL_NETWORK) else "unneeded"
     }
 
-    /** Shows Android's question if it still can, then says how things stand. Only one question at a time. */
+    /** Shows Android's question if it still can, then says how things stand. Only one question at a time. It tries even after a final no, because that may have been changed in the settings, and Android answers at once if it won't ask. */
     fun ask(name: String, near: Boolean = false, then: (String) -> Unit) {
         val which = mapOf(NOTIFICATIONS to POST_NOTIFICATIONS, MICROPHONE to RECORD_AUDIO, CAMERA_ to CAMERA, HOME to ACCESS_LOCAL_NETWORK).getValue(name)
-        if (state(name, near) != "ask" || done != null) return then(state(name, near))
+        val old = which == POST_NOTIFICATIONS && Build.VERSION.SDK_INT < 33 // no question for it yet, only the settings
+        if (old || has(which) || state(name, near) !in listOf("ask", "denied") || done != null) return then(state(name, near))
         if (name == NOTIFICATIONS) Reminders.channel(app)
         val at = SystemClock.elapsedRealtime()
         done = {

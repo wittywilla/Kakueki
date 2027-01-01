@@ -285,7 +285,7 @@ class MainActivity : ComponentActivity() {
     private fun allow(name: String, text: Int?, done: (Boolean) -> Unit) {
         val before = permits.state(name)
         permits.ask(name) { now ->
-            if (before == "denied" && text != null) permits.explain(text, name)
+            if (before == "denied" && now == "denied" && text != null) permits.explain(text, name)
             done(now == "granted")
         }
     }

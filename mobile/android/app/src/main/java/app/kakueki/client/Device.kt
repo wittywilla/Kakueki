@@ -29,7 +29,7 @@ class Device(private val app: MainActivity, private val server: Server, private 
     private fun answer(what: Any?, value: Any?, reply: (Any?) -> Unit) {
         when (what) {
             "permissions" -> { used = true; reply(JSONObject(Permits.names.associateWith(::state))) }
-            "ask" -> name(value).let { if (app.isInFront && state(it) == "ask") app.permits.ask(it, near(), reply) else reply(state(it)) }
+            "ask" -> name(value).let { if (app.isInFront && state(it) in listOf("ask", "denied")) app.permits.ask(it, near(), reply) else reply(state(it)) }
             "openSettings" -> name(value).let { reply(app.isInFront && state(it) !in listOf("unneeded", "unavailable") && app.permits.openSettings(it)) }
             "setReminders" -> reply(remind(value as? JSONObject ?: wrong()))
             "studied" -> { Reminders.studied(app, Reminders.day(value, LocalDate.now()) ?: wrong()); reply(null) }
