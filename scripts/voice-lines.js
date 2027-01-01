@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
-import { voiceKey } from '../server/recordings.js';
+import { voiceKey } from '../server/recordings.js'; import { PEOPLE } from '../client/station-people.js'; import { linesOf } from '../client/station-pick.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
 export async function voiceLines(c) {
@@ -23,6 +23,8 @@ export async function voiceLines(c) {
   // The newspaper, read out by whoever wrote each article.
   for (const t of c.spoken?.news || []) { for (const l of t.lines) marked(l.jp, voiceOf(c, t.by)); for (const x of [t.talk, ...t.talk.say]) marked(x.jp); for (const x of [t.title, ...t.heads.map(x => x.jp), ...(t.chart ? [t.chart.jp, ...t.chart.rows.map(r => r.jp)] : []), ...t.ask.flatMap(a => [a.q, a.right, ...a.wrong])]) for (const k of parseTokens(x)) tapped(k); }
   for (const t of c.spoken?.briefs || []) for (const l of t.lines) marked(l.jp, voiceOf(c, 'アオイ'));
+  // Everyone at My Station, each in their own voice. What the learner says back is in the usual one.
+  for (const t of c.spoken?.station || []) for (const s of t.steps) { for (const l of linesOf({ steps: [s] })) for (const k of parseTokens(l.jp)) if (!k.punct && c.spoken.words[k.surface]) put(k.surface, { read: k.segs.map(x => x.r ?? x.t).join('') }); if (!s.pick) marked(s.jp, PEOPLE[t.who].voice); for (const o of s.pick || []) { marked(o.jp); for (const r of o.reply || []) marked(r.jp, PEOPLE[t.who].voice); } }
   for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
   for (const q of exams) for (const l of q.script || []) put(l.text, { who: l.voice === 'B' ? 'B' : 'n' });
   for (const q of exams.filter(q => q.spokenOptions)) q.options.forEach((o, i) => put(`${['いち', 'に', 'さん', 'よん'][i]}。${o}`));

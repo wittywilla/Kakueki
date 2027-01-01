@@ -74,6 +74,43 @@ Your part gets harder by level: choosing at N5, putting words in order at N4, ty
 
 `npm test` names the file and line of any mistake. New lines also need recording: see `scripts/voice-lines.js`.
 
+## My Station
+
+What people say when someone stops to chat is in `content/station-*.txt`, one file for each level, plus `station-first.txt` for first meetings. Any file called `station-something.txt` is loaded, so you can add your own without touching ours. What everybody does all day is in `client/station-life.js`.
+
+```
+@ mike5-drink | mike | N5 | time:morning
+> お茶[ちゃ] と コーヒー と 、 どちら が 好[す]き です か 。|Which do you like better, tea or coffee?
+- お茶[ちゃ] が 好[す]き です 。|I like tea.|tea
+= いい です ね 。 お茶[ちゃ] は 温[あたた]かい です 。|Good choice. Tea is nice and warm.
+- コーヒー が 好[す]き です 。|I like coffee.
+= ペン田[だ]さん と 同[おな]じ です ね 。|Just like Penda.
+```
+
+| Line | What it is |
+|---|---|
+| `@` | id, person, level or levels with commas, and when it fits. |
+| `>` | The person speaks, then the English. |
+| `-` | Something the learner can say, and its English. Give two or three. They're all good answers: nobody is ever wrong here. A word at the end is remembered. |
+| `=` | The reply to the answer above it. |
+
+After a choice and its replies, more `>` lines can follow, and one more choice. Keep it to five lines in all.
+
+**When it fits** can be left out. Otherwise use any of these, with spaces between them. All of them have to be true.
+
+| Write | For |
+|---|---|
+| `first` | The very first time you talk to this person. Each person needs one for every level. |
+| `came` | Only when they come over to you. |
+| `again` | Only once you've met a few times. |
+| `do:sit,read` | What they're doing. The list is at the top of `client/station-life.js`. |
+| `time:morning` | `morning`, `day`, `evening` or `night`. |
+| `season:spring` | `spring`, `summer`, `autumn` or `winter`. |
+| `date:01-01..01-07` | A date, or from one date to another. |
+| `knows:tea` | The learner once gave an answer with that word at the end, to anybody. |
+
+Every person needs at least two exchanges at each level that fit any moment. Words the course doesn't teach go in `content/station-words.txt`.
+
 ## Ekimae Shimbun, the newspaper
 
 Every article covers one of eight topics: Food, Trains, Seasons, Animals, Work, Technology, Our town or Language. All the news is made up. A blank line starts a new paragraph.

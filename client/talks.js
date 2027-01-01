@@ -20,7 +20,7 @@ const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; r
 export const roleOf = who => { const v = spoken().people[who]?.voice; return v === 'n' ? undefined : v; };
 const nameOf = (t, who) => t.roles?.[who] || spoken().people[who]?.en || '';
 export const modeFor = t => helpAt(LEVELS.indexOf(t.level), LEVELS.length);
-const more = t => { const en = spoken().words[t.surface]; return en && { word: t.surface, kana: t.kana, en }; };
+export const more = t => { const en = spoken().words[t.surface]; return en && { word: t.surface, kana: t.kana, en }; };
 export const J = (src, tap = true) => jp(src, { tap: tap ? tapWord : undefined, more });
 const either = (s, tap) => (hasJapanese(s) && !/[a-z]{2}/i.test(s) ? J(s, tap) : s);
 const label = (t, who) => h('p.who', h('span', { lang: 'ja' }, who === 'ミケ' && t.goal ? 'あなた' : who), ' ', h('small', who === 'ミケ' && t.goal ? 'You' : nameOf(t, who)));
