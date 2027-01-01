@@ -22,7 +22,7 @@ These always need the PIN:
 - signing out, switching accounts, and changing the password or its recovery code
 - connecting to a server, changing it, leaving it, or turning off auto-sync
 - adding lessons from outside
-- links that leave Kakueki, such as donations and reporting an issue on GitHub
+- links that leave Kakueki, such as donations, and sending a problem report to Kakueki's developer
 - the server's own pages, if your child uses the owner's account
 - parental controls themselves
 
@@ -35,7 +35,9 @@ You choose whether to lock these:
 | **Sound** | Turning the voice and sound effects on or off | No |
 | **Speaking practice** | Whether lessons ask for speaking, and the listening download | Yes |
 | **Reminders** | In the apps that have them | Yes |
-| **Sharing on the server** | Writing to its owner, and joining the Express leaderboard, which shows your child's name and best times | Yes |
+| **Sharing on the server** | Joining the Express leaderboard, which shows your child's name and best times | Yes |
+
+**Problem reports:** your child can always report a problem to the server's owner, and only to them. The owner sees your child's name. Without a server, the report waits in **Settings > Your reports** until you send it with the PIN.
 
 You can also hide harder stories, manga, conversations, radio and news. That goes by how hard the Japanese is. **It isn't an age rating.** Words, lessons and games aren't hidden.
 

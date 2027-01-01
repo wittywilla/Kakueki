@@ -1,0 +1,464 @@
+{
+ "about": "What every server must make of a report. See server/REPORTING.md.",
+ "reports": [
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "level": "N5",
+     "title": "Food",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": 12,
+     "of": 20,
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "title": "Food",
+     "level": "N5",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": "12",
+     "of": "20",
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "wrong|lesson|n5|n5:food|v:taberu 食べる",
+   "title": "[N5 · Food · question 12] Another answer should be right",
+   "labels": [
+    "from the app",
+    "report: accuracy",
+    "area: lessons"
+   ],
+   "markdown": "**My answer should be right** in Lesson\n\n_No message was written._\n\n### Where\n```text\nArea: Lesson\nName: Food\nLevel: N5\nId: n5:food\nWord or item: v:taberu 食べる\nNumber: 12\nOut of: 20\nYour answer: たべる\nAnswer marked right: 食べる\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "lesson",
+    "detail": "nope",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "level": "N5",
+     "title": " a‮b ",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": 12,
+     "of": 20,
+     "given": "たべる",
+     "want": "食べる",
+     "secret": 1
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    },
+    "name": "Ada"
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "wrong",
+    "detail": null,
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "title": "a b",
+     "level": "N5",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": "12",
+     "of": "20",
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "wrong|lesson|n5|n5:food|v:taberu 食べる",
+   "title": "[N5 · a b · question 12] Something is wrong here",
+   "labels": [
+    "from the app",
+    "report: accuracy",
+    "area: lessons"
+   ],
+   "markdown": "**Something is wrong here** in Lesson\n\n_No message was written._\n\n### Where\n```text\nArea: Lesson\nName: a b\nLevel: N5\nId: n5:food\nWord or item: v:taberu 食べる\nNumber: 12\nOut of: 20\nYour answer: たべる\nAnswer marked right: 食べる\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "kind": "problem",
+    "text": "The map is blank",
+    "logs": "x"
+   },
+   "kept": {
+    "v": 1,
+    "id": null,
+    "made": null,
+    "kind": "broken",
+    "detail": null,
+    "text": "The map is blank",
+    "quotes": [],
+    "place": {},
+    "tech": {}
+   },
+   "group": "broken",
+   "title": "[Kakueki] Something's broken",
+   "labels": [
+    "from the app",
+    "report: glitch",
+    "area: app"
+   ],
+   "markdown": "**Something's broken** in Kakueki\n\n```text\nThe map is blank\n```\n\n### Where\n```text\n\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "short",
+    "made": 1767225600000,
+    "kind": "zzz",
+    "detail": "mine",
+    "text": "Hi @you #12 ```\n![x](y)",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "level": "N5",
+     "title": "Food",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": 12,
+     "of": 20,
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": null,
+    "made": 1767225600000,
+    "kind": "other",
+    "detail": null,
+    "text": "Hi @you #12 ```\n![x](y)",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "title": "Food",
+     "level": "N5",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": "12",
+     "of": "20",
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "other|lesson|n5|n5:food|v:taberu 食べる",
+   "title": "[N5 · Food · question 12] A report",
+   "labels": [
+    "from the app",
+    "report: other",
+    "area: lessons"
+   ],
+   "markdown": "**A report** in Lesson\n\n````text\nHi @you #12 ```\n![x](y)\n````\n\n### Where\n```text\nArea: Lesson\nName: Food\nLevel: N5\nId: n5:food\nWord or item: v:taberu 食べる\nNumber: 12\nOut of: 20\nYour answer: たべる\nAnswer marked right: 食べる\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "broken",
+    "detail": "stuck",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "level": "N5",
+     "title": "Food",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": 12,
+     "of": 20,
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "errors": [
+      "GET https://a.example/b for me@example.com",
+      "/Users/ada/x token=abcdef"
+     ]
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "broken",
+    "detail": "stuck",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "lesson",
+     "title": "Food",
+     "level": "N5",
+     "id": "n5:food",
+     "item": "v:taberu 食べる",
+     "step": "12",
+     "of": "20",
+     "given": "たべる",
+     "want": "食べる"
+    },
+    "tech": {
+     "errors": [
+      "GET [address]/b for [email]",
+      "/Users/[name]/x token=[secret]"
+     ]
+    }
+   },
+   "group": "broken|lesson|n5|n5:food|v:taberu 食べる",
+   "title": "[N5 · Food · question 12] Stuck and can't go on",
+   "labels": [
+    "from the app",
+    "report: glitch",
+    "area: lessons"
+   ],
+   "markdown": "**I'm stuck and can't go on** in Lesson\n\n_No message was written._\n\n### Where\n```text\nArea: Lesson\nName: Food\nLevel: N5\nId: n5:food\nWord or item: v:taberu 食べる\nNumber: 12\nOut of: 20\nYour answer: たべる\nAnswer marked right: 食べる\n```\n\n### Device\n```text\n\n```\n\n### Recent errors\n```text\nGET [address]/b for [email]\n/Users/[name]/x token=[secret]\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  },
+  {
+   "sent": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "picture",
+    "detail": "mine",
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "manga",
+     "title": "漢字",
+     "scene": "Panel 3 of 8",
+     "screen": "あ\nい"
+    },
+    "tech": {
+     "browser": "Firefox 140",
+     "system": "Linux"
+    }
+   },
+   "kept": {
+    "v": 1,
+    "id": "example-0001",
+    "made": 1767225600000,
+    "kind": "picture",
+    "detail": null,
+    "text": "",
+    "quotes": [],
+    "place": {
+     "area": "manga",
+     "title": "漢字",
+     "scene": "Panel 3 of 8",
+     "screen": "あ\nい"
+    },
+    "tech": {
+     "system": "Linux",
+     "browser": "Firefox 140"
+    }
+   },
+   "group": "picture|manga||漢字",
+   "title": "[漢字 · Panel 3 of 8] A picture looks wrong",
+   "labels": [
+    "from the app",
+    "report: picture",
+    "area: stories"
+   ],
+   "markdown": "**A picture looks wrong** in Manga\n\n_No message was written._\n\n### Where\n```text\nArea: Manga\nName: 漢字\nScene: Panel 3 of 8\n```\n\n### Words on screen\n```text\nあ\nい\n```\n\n### Device\n```text\nSystem: Linux\nBrowser: Firefox 140\n```\n\n_Sent from Kakueki. Names and addresses are left out._"
+  }
+ ],
+ "words": [
+  {
+   "text": "The answer is wrong",
+   "found": []
+  },
+  {
+   "text": "きれいだしね。",
+   "found": []
+  },
+  {
+   "text": "約束",
+   "found": []
+  },
+  {
+   "text": "this is shit",
+   "found": [
+    {
+     "why": "swear",
+     "text": "shit"
+    }
+   ]
+  },
+  {
+   "text": "ＳＨＩＴ",
+   "found": [
+    {
+     "why": "swear",
+     "text": "ＳＨＩＴ"
+    }
+   ]
+  },
+  {
+   "text": "fuuuuck",
+   "found": [
+    {
+     "why": "swear",
+     "text": "fuuuuck"
+    }
+   ]
+  },
+  {
+   "text": "f*ck",
+   "found": [
+    {
+     "why": "swear",
+     "text": "f*ck"
+    }
+   ]
+  },
+  {
+   "text": "sh1t",
+   "found": [
+    {
+     "why": "swear",
+     "text": "sh1t"
+    }
+   ]
+  },
+  {
+   "text": "死ね",
+   "found": [
+    {
+     "why": "threat",
+     "text": "死ね"
+    }
+   ]
+  },
+  {
+   "text": "しね！",
+   "found": [
+    {
+     "why": "threat",
+     "text": "しね"
+    }
+   ]
+  },
+  {
+   "text": "me@example.com",
+   "found": [
+    {
+     "why": "email",
+     "text": "me@example.com"
+    }
+   ]
+  },
+  {
+   "text": "090-1234-5678",
+   "found": [
+    {
+     "why": "phone",
+     "text": "090-1234-5678"
+    }
+   ]
+  },
+  {
+   "text": "+1 415 555 0123",
+   "found": [
+    {
+     "why": "phone",
+     "text": "+1 415 555 0123"
+    }
+   ]
+  },
+  {
+   "text": "〒150-0001",
+   "found": [
+    {
+     "why": "address",
+     "text": "〒150-0001"
+    }
+   ]
+  },
+  {
+   "text": "192.168.1.20",
+   "found": [
+    {
+     "why": "address",
+     "text": "192.168.1.20"
+    }
+   ]
+  },
+  {
+   "text": "東京都渋谷区神南1-2-3",
+   "found": [
+    {
+     "why": "address",
+     "text": "東京都渋谷区神南1-2-3"
+    }
+   ]
+  },
+  {
+   "text": "2026-12-31 at 10:30",
+   "found": []
+  },
+  {
+   "text": "ファックスを送る",
+   "found": []
+  },
+  {
+   "text": "spicy food",
+   "found": []
+  },
+  {
+   "text": "ガイジン means foreigner",
+   "found": []
+  }
+ ]
+}

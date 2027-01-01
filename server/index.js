@@ -20,6 +20,7 @@ import { createAccounts } from './accounts.js';
 import { createLessons } from './lessons.js';
 import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
+import { relayOrigin } from './reports.js'; import { RELAY } from '../client/relay.js';
 import { allowed, named, rework, sound } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
 import { createErase, newEra, saves } from './erase.js';
@@ -35,7 +36,7 @@ import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), CLIENT = join(ROOT, 'client');
 const VERSION = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).version, DAY = 86400000;
-const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.mp3': 'audio/mpeg', '.webmanifest': 'application/manifest+json' };
+const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.woff2': 'font/woff2', '.txt': 'text/plain; charset=utf-8', '.mp3': 'audio/mpeg', '.json': 'application/json; charset=utf-8', '.webmanifest': 'application/manifest+json' };
 // 'wasm-unsafe-eval' lets the speech model run. It doesn't allow any other kind of eval.
 const CSP = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
@@ -43,7 +44,7 @@ class Fail extends Error { constructor(status, msg) { super(msg); this.status = 
 const LISTENING = JSON.parse(readFileSync(join(ROOT, 'server/listening.json'), 'utf8'));
 const EXTRAS = JSON.parse(readFileSync(join(ROOT, 'server/extras.json'), 'utf8'));
 const VOICE_FILE = (f => existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null)(join(ROOT, 'server/voice-file.json'));
-export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github, voiceFile = VOICE_FILE, listeningSpec = LISTENING, extrasSpec = EXTRAS, held = [] } = {}) {
+export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github, relay = RELAY, voiceFile = VOICE_FILE, listeningSpec = LISTENING, extrasSpec = EXTRAS, held = [] } = {}) {
   const desktop = process.env.KAKUEKI_DESKTOP === '1';
   const restored = dataDir !== ':memory:' && finishRestore(dataDir); if (restored) console.log('The backup is restored.');
   const listening = createListening({ dirs: [join(dataDir, 'listening'), join(ROOT, 'voice/listening')], spec: listeningSpec });
@@ -115,7 +116,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   }
 
   const erase = createErase({ db, sql, tx, Fail, accounts, controls, renew: (u, why) => sync.renew(u, why), isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); sync.forget(u); desk?.forget(u.id); }, unlinked: u => desk?.forget(u.id), signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, controls, apart: u => desk?.apart(u), lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const far = relayOrigin(relay) && `; connect-src 'self' ${relayOrigin(relay)}`; // the page may only reach the relay, and only if there's one
+  const admin = lessons && createAdmin({ relay, root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, controls, apart: u => desk?.apart(u), lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -246,7 +248,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const all = sql("SELECT u.id, u.name, e.board time FROM express e JOIN users u ON u.id=e.user WHERE e.scope=? AND e.board IS NOT NULL AND json_extract(u.settings,'$.expressBoard')=1 ORDER BY e.board, e.last, u.id").all(String(url.searchParams.get('scope'))), at = all.findIndex(r => r.id === user.id);
       return { joined: true, rows: all.map((r, n) => ({ place: n + 1, name: r.name, time: r.time, ...(n === at && { you: true }) })).filter((r, n) => n < 10 || n === at) };
     },
-    'POST /api/report': ({ user, body, token }) => { controls.need(user, token, 'reports'); if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
+    'POST /api/report': ({ user, body, token }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); }, // no PIN: with parental controls it can only reach the owner
+    'GET /api/reports/mine': ({ user }) => admin?.myReports(user) || { reports: [] },
     'GET /api/listening': () => listening.status(),
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),
     'GET /api/exam': ({ url, user }) => {
@@ -333,7 +336,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const file = path !== CLIENT && path !== CLIENT + sep && extname(path) ? path : join(CLIENT, 'index.html');
       if (!file.startsWith(CLIENT + sep)) throw new Fail(404, 'Not found.');
       const data = await readFile(file).catch(() => { throw new Fail(404, 'Not found.'); });
-      res.writeHead(200, { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache', 'Content-Security-Policy': CSP }).end(req.method === 'HEAD' ? undefined : data);
+      res.writeHead(200, { 'Content-Type': TYPES[extname(file)] || 'application/octet-stream', 'Cache-Control': 'no-cache', 'Content-Security-Policy': CSP + far }).end(req.method === 'HEAD' ? undefined : data);
     } catch (e) {
       const status = e.status || (e instanceof URIError ? 400 : 500);
       if (status === 500) console.error(e);

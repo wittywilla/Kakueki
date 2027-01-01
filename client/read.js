@@ -1,4 +1,5 @@
 // Shanai Bunko (stories), Tochū Gesha (side quests) and the stamp book.
+import { here } from './where.js';
 import { h, add, fill, go, S, $app, api, card, known, record, speak, hush, jp, lookup, sheet, toast, unsaved, wordFace, sayBtn, pct, PARTICLES, helpAt, speedBtn, silent } from './core.js';
 import { parseTokens, plain, hasJapanese } from './text.js';
 import { questTiles, stampBook, stampPic, stampTotals } from './scenes.js';
@@ -52,7 +53,7 @@ export function reader(id) {
   const reveal = el => { add(log, el); el.scrollIntoView({ block: 'end', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' }); };
   const line = s => { const ja = hasJapanese(s.jp), en = h('p.tr', s.en), text = ja && h('p.sentence', jp(s.jp, { tap: tapWord })); return h('div.line' + (s.who ? '.talk' : ''), s.who && h('span.who', { lang: 'ja' }, s.who), ja ? h('div.lrow', text, sayBtn(plain(s.jp), 'Play audio', () => along(text))) : h('p.mission', s.jp), ja && s.en && en); };
   function next() {
-    if (!live) return; const s = scene.steps[at++]; if (!s) return end();
+    if (!live) return; const s = scene.steps[at++]; if (!s) return end(); here({ scene: Object.keys(j.scenes).find(k => j.scenes[k] === scene), step: at, of: scene.steps.length });
     if (s.go) { scene = j.scenes[s.go]; at = 0; return next(); }
     if (s.choices) return ask(s);
     const el = line(s); reveal(el); if (hasJapanese(s.jp)) speak(plain(s.jp), { pitch: s.who ? 1.15 : 1, ...along(el.querySelector('.sentence')) }); fill(foot, h('button.btn.main.wide', { onclick: next }, 'Next'));

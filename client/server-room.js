@@ -1,5 +1,7 @@
 // The server's control room: a page of its own at /server.html, with its own frame. The menu is a line map, and every stop on it shows how that part is doing.
+import './hold.js';
 import { ready } from './parental.js';
+import './report.js';
 import { h, add, fill, api, S, sheet } from './core.js';
 import { mike } from './mascot.js';
 import { icon, docs, guide, SAYS, signal } from './server-ui.js';

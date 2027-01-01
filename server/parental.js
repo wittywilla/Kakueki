@@ -55,7 +55,7 @@ export function createParental({ db, sql, Fail }) {
     },
   };
   return {
-    need, routes, view,
+    need, routes, view, on: id => !!of(id),
     settings(user, token, was, patch) { const c = of(user.id), lock = settingLock(c, was, patch); if (lock) need(user, token, lock); },
     link: (user, token, was, link) => { if (leaves(was, link)) need(user, token, 'server'); },
     // Settings that came with progress from another device.

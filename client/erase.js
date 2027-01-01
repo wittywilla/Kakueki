@@ -15,7 +15,7 @@ const inside = () => !!S.user.inside,
   server = () => (canSync() ? linked() : null), called = l => l.name || l.url.replace(/^https?:\/\/|\/$/g, ''), here = () => (S.user.desktop ? 'this computer' : inside() ? 'this device' : 'this server');
 // What this browser keeps for one person. Everything else it remembers is about the device, such as sound being off.
 const MINE = ['kk-state', 'kk-content', 'kk-deck'], drop = k => { try { localStorage.removeItem(k); } catch {} };
-const forget = name => { for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
+const forget = name => { for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts', 'reports'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
 // Nobody is signed in here any more, so the copy kept for studying offline goes. Answers that are still waiting stay, for when they sign in again.
 export const tidyUp = () => drop('kk-state');
 

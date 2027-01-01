@@ -296,21 +296,24 @@ On a server, you confirm with your password. Kakueki for phones and tablets has 
 
 ## Report a problem
 
-<img src="images/report.webp" width="260" align="right" alt="Report an issue, with the technical details open to read before sending">
+Press the speech bubble at the top of any lesson, game, test, story or page. Everything stops while you write, and you come back to the same spot. If a test's clock can't stop, it says so, and you can save the report to finish later.
 
-Open **Settings > Help > Report an issue**. You can report a problem, a mistake in a lesson, or an idea.
+1. Choose what's wrong.
+2. Press **Send**. Adding words is optional.
 
-Where it goes depends on how you use Kakueki:
+The report already says where you are and what device you use. Open **What's sent with it** to read all of it, and turn off anything you don't want to send. It never includes passwords, recordings, your server's address, or what you typed elsewhere.
 
-- **Kakueki on a phone or tablet,** without a server: this opens [Kakueki's page on GitHub](https://github.com/wittywilla/Kakueki/issues). You need a free GitHub account, and what you write there is public.
-- **With a server:** your report goes to **the owner of your server**.
-- **Kakueki on a computer:** it stays in the app. To send it to us, open **Settings > Manage Kakueki > Reports** and choose **Post to GitHub**.
+**Who reads it** is always shown before you send:
 
-On a server or a computer, you can include technical details, which help a lot: your browser, your screen size, the last screens you opened and any errors. Choose **See exactly what's included** to read all of it first, or turn it off. It never includes your answers or your password.
+- **With a server:** the server's owner, privately. They see your name. If the problem is in Kakueki itself, you can choose Kakueki's developer instead.
+- **Without a server:** Kakueki's developer. It opens [GitHub](https://github.com/wittywilla/Kakueki/issues) with everything filled in, and you press the button there. You need a free GitHub account, and anyone can read it.
+- **With parental controls:** only the server's owner. Without a server, the report waits for a parent, who can send it with the PIN.
 
-A server's owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
+A server's owner might pass your report on to Kakueki's public GitHub page, without your name.
 
-<br clear="right">
+**Your words:** be kind, leave out anything personal, and write about one problem at a time. If something doesn't fit, Kakueki shows you which words to change and keeps the rest. Reporting something offensive in Kakueki? Press **It's a quote from Kakueki**.
+
+**If you're offline,** the report waits and goes later. **Settings > Your reports** shows what's waiting, what's been sent, and any answer from the owner.
 
 ## When to find a tutor
 

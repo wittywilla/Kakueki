@@ -2,6 +2,8 @@
 
 ## Next
 
+- **Report a problem from any screen** with the speech bubble at the top. It knows where you are, so one tap and **Send** is enough. You always see who will read it, and whether it will be public. [How it works](docs/GUIDE.md#report-a-problem).
+- **Server owners** see the same problem as one entry with a count, can reply, and can send it to GitHub.
 - **Parental controls,** in every app, with or without a server. A PIN protects progress, accounts, servers, saved copies and links that leave the app, and learning stays open. [For parents](docs/PARENTS.md).
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).

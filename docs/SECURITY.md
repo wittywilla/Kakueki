@@ -85,7 +85,7 @@ Kakueki isn't end-to-end encrypted. The server reads your progress to plan your 
 
 - your name, your settings, and when you joined,
 - your answers, writing progress, stories, test results and points,
-- any issue reports you send.
+- any problem reports you send to its owner, with your name. [What's in one](GUIDE.md#report-a-problem).
 
 It doesn't store recordings of your voice.
 
@@ -108,10 +108,10 @@ You can [reset your progress or delete your account](GUIDE.md#start-again-or-del
 
 ## What leaves the server
 
-Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. If the owner adds sound-by-sound listening, that comes from Hugging Face and jsDelivr. The optional extra voices run on the server, or wherever the owner points them.
+Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. A problem report leaves the server only if the owner sends it on, or has turned on **Pass technical reports on by themselves**. It then becomes public, without the person's name. If the owner adds sound-by-sound listening, that comes from Hugging Face and jsDelivr. The optional extra voices run on the server, or wherever the owner points them.
 
 ## Found a security problem?
 
-Please don't put the details in a public issue. [Open an issue](https://github.com/wittywilla/Kakueki/issues/new) that says only that you've found a security problem, and we'll arrange a private way to talk.
+**Never put it in a public issue, and don't use the Report button for it.** Reports can become public. [Open an issue](https://github.com/wittywilla/Kakueki/issues/new) that says only that you've found a security problem, and we'll arrange a private way to talk.
 
 The code is in [`client/secret.js`](../client/secret.js), [`client/account.js`](../client/account.js) and [`server/accounts.js`](../server/accounts.js). Its tests are in [`test/accounts.test.js`](../test/accounts.test.js).

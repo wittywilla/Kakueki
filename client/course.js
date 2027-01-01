@@ -1,4 +1,5 @@
 // Course updates and the refresher that finds your stop.
+import { here } from './where.js';
 import { h, fill, add, go, S, $app, api, loadAll, card, record, setting, saveSettings, toast, LINES, pick, hush, now, speedBtn, silent } from './core.js';
 import { M, nextStop } from './learn.js';
 import { stopsOf, begin, answer, nextStopToAsk, verdict, settled } from './placement.js';
@@ -31,7 +32,7 @@ export function placement() {
   fill(foot, h('button.btn.main.wide', { onclick: next }, 'Start'));
   function next() {
     if (!live) return; if (settled(m)) return end(); const at = nextStopToAsk(m); if (at === null) return end();
-    const left = stops[at].items.filter(id => !m.used.has(id)).map(id => S.items.get(id)), kinds = [...new Set(left.map(i => i.kind))], kind = pick(kinds), item = pick(left.filter(i => i.kind === kind)), q = ask(item); let done = false;
+    const left = stops[at].items.filter(id => !m.used.has(id)).map(id => S.items.get(id)), kinds = [...new Set(left.map(i => i.kind))], kind = pick(kinds), item = pick(left.filter(i => i.kind === kind)), q = ask(item); let done = false; here({ item: item.id, step: m.asked.length + 1, open: true });
     bar.style.width = Math.min(96, m.asked.length / 18 * 100) + '%'; score.textContent = `${m.asked.length + 1}`;
     const say = r => { if (done) return; done = true; answer(m, at, item.id, r); const c = card(item.id); if (c && (r !== 'right' || c.due <= now())) record([{ item: item.id, skill: 'recognise', rating: r === 'right' ? 3 : 1, source: 'placement' }]);
       buttons.forEach((b, i) => { b.disabled = true; if (q.options[i].ok) b.classList.add('ok'); }); setTimeout(next, r === 'right' ? 450 : 1100); };

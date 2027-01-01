@@ -1,4 +1,5 @@
 // Plays the animated side quests: a small stage, choices, blanks to fill, a basket, a till and many endings.
+import { here } from './where.js';
 import { stampArt, stampsOf, howEarned } from './stamps.js';
 import { h, fill, go, S, api, card, record, known, pick, shuffle, jp, speak, hush, sheet, sayBtn, toast, unsaved, dayId, muted, lookup, helpAt } from './core.js';
 import { arena } from './games.js';
@@ -46,7 +47,7 @@ export function playQuest(id, theme) {
   const set = h('div.set'), panel = h('div.panel.talkbox'), root = h('div.scene', set, panel); g.stage.classList.add('sceneplay');
   const cat = h('div.cat'), art = html('art', ''), sky = h('div.weather'); fill(set, art, cat, sky);
   const mood = m => fill(cat, mike(m, 92));
-  const show = (name, cls = '') => { art.innerHTML = frame(name, view); set.className = 'set ' + cls; set.dataset.frame = name; };
+  const show = (name, cls = '') => { here({ scene: name }); art.innerHTML = frame(name, view); set.className = 'set ' + cls; set.dataset.frame = name; };
   const live = v => (g.live ? v : new Promise(() => {})); // Leaving the quest simply stops the script here.
   const note = src => { for (const k of parseTokens(src)) if (!k.punct && !k.gloss) { const v = S.byWord.get(k.lemma); if (v) words.set(v.id, v); } };
   const tap = info => { const i = info.item, c = i && card(i.id), close = sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), sayBtn(info.word), i && !c && h('button.btn.main.wide', { onclick: () => { record([{ item: i.id, skill: 'recognise', rating: 1, source: 'story' }]); toast(`${info.word} is now in your reviews.`); close(); } }, 'Add to my reviews')); speak(info.word); };

@@ -1,0 +1,26 @@
+{
+  "about": "Words a report can't contain unless they're marked as a quote from Kakueki. client/reporting.js says how they're matched, and server/REPORTING.md describes it for other servers. Words that also have an ordinary meaning, or that ordinary Japanese can contain, are left out on purpose: letting a rude one through is better than stopping a learner.",
+  "en": {
+    "swear": ["fuck", "fucker", "fuckin", "motherfucker", "motherfuckin", "fuckwit", "fuckhead", "shit", "shitty", "shithead", "bullshit", "asshole", "arsehole", "dumbass", "jackass", "bitch", "bitches", "bastard", "cunt", "twat", "wanker", "dickhead", "douchebag", "kusoyaro", "stfu", "gtfo"],
+    "slur": ["nigger", "nigga", "faggot", "fag", "tranny", "retard", "retarded", "spic", "chink", "gook", "jap", "wetback", "raghead", "towelhead", "kikes", "paki", "shemale", "subhuman", "mongoloid"],
+    "sexual": ["porn", "porno", "blowjob", "handjob", "dildo", "jizz", "pussy", "dick", "horny", "masturbate", "masturbating", "gangbang", "cumshot", "hentai", "deepthroat", "chinko", "manko"],
+    "threat": ["kys"]
+  },
+  "enPhrases": {
+    "threat": [
+      [["i'll", "ill", "i will", "i'm going to", "im going to", "i'm gonna", "im gonna", "we'll", "we will", "gonna", "going to", "want to", "wanna"], ["kill", "murder", "stab", "shoot", "rape", "strangle", "beat up", "hurt"], ["you", "u", "him", "her", "them", "your"]],
+      [["kill"], ["yourself", "your self", "urself"]],
+      [["hope you", "hope u", "wish you", "wish you would"], ["die", "all die", "get hurt"]],
+      [["go die", "go and die"]],
+      [["i know where you live", "we know where you live"]]
+    ]
+  },
+  "ja": {
+    "swear": [["くそったれ"], ["くそ野郎"], ["くそやろう", "hira kanji"], ["くそばばあ"], ["くそじじい"], ["くそげー", "hira"], ["クソ", "kata", "kata"], ["糞野郎"], ["糞ったれ"], ["糞ゲー"], ["糞アプリ"], ["糞が"], ["ファック", "", "ス"], ["ビッチ", "kata", "kata"], ["くたばれ"], ["クタバレ"]],
+    "slur": [["キチガイ"], ["きちがい"], ["気違い"], ["基地外"], ["チョン公"], ["チョンコ"], ["支那人"], ["シナ人"], ["三国人"], ["土人", "", "形"], ["穢多"], ["ニガー", "kata", "kata"], ["黒んぼ"], ["クロンボ"], ["知恵遅れ"], ["ガイジ", "kata", "ンア"]],
+    "sexual": [["ちんこ", "ぱパ"], ["チンコ", "kata"], ["ちんぽ"], ["チンポ", "kata", "kata"], ["まんこ", "hira"], ["マンコ", "kata", "kata"], ["やりまん"], ["ヤリマン"], ["売女"], ["フェラチオ"], ["中出し"], ["セックスし", "kata"]],
+    "threat": [["死ね", "", "ばなるまたず"], ["氏ね", "", "ばなるまたず"], ["ぶっ殺"], ["ぶち殺"], ["ぶっころ"], ["殺してやる"], ["ころしてやる"], ["殺すぞ"], ["ころすぞ"], ["お前を殺"], ["おまえを殺"], ["貴様を殺"], ["てめえを殺"]]
+  },
+  "jaAlone": { "threat": ["しね", "しねよ", "しねや"] },
+  "sets": { "hira": "ぁ-ゖー", "kata": "ァ-ヶー", "kanji": "一-龠々" }
+}

@@ -133,16 +133,17 @@ Lesson changes aren't in these backups. To copy everything, [copy the data folde
 
 <img src="images/server-reports.webp" width="820" alt="The reports screen, with a problem and a lesson mistake waiting">
 
-**Report an issue** in the app sends reports here. Nobody else sees them.
+Reports from the app come here. Nobody else sees them. The same problem in the same place is one entry, with a count.
 
-To pass one on to the people who make Kakueki, choose **Post to GitHub**:
+- **Read all of it** shows exactly where the person was, what was on screen, and their device.
+- **Reply** sends an answer to everyone who reported it. They also see when it's been read or done.
+- **Send to GitHub** passes it on to the people who make Kakueki. **That makes it public.** You see everything that's posted first, and can change the words. Names and pictures are never included.
 
-1. Edit the title and description.
-2. Choose which technical details to include: what the reporter sent, and warnings from the server around that time. The second is off until you turn it on.
-3. Read the box at the bottom. It's exactly what will be posted.
-4. Choose **Open GitHub**. Nothing is public until you press GitHub's own button.
+Until [Kakueki's relay](../relay/README.md) is set up, **Send to GitHub** opens GitHub with everything filled in, and nothing is public until you press the button there. You can also add warnings from your server around that time.
 
-The reporter's name is never included. Kakueki also hides network addresses, email addresses, keys and home folder names, but it can't recognise everything, so do check.
+**Pass technical reports on by themselves** is off to begin with. It needs the relay. When it's on, reports about broken things, sound, pictures and accessibility go to GitHub straight away. People are told before they send. Accounts with parental controls are never included.
+
+Kakueki hides network addresses, email addresses, keys and home folder names, but it can't recognise everything, so do check.
 
 ## Log
 
