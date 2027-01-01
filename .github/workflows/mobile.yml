@@ -46,11 +46,29 @@ jobs:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
         with:
           persist-credentials: false
-      - name: Test in the simulator
+      - name: Test on an iPhone, a small iPhone, two iPads and an iPhone Duo, in the simulator
         working-directory: mobile
         run: |
-          phone=$(xcrun simctl list devices available --json | jq -r '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | startswith("iPhone"))][-1].udid')
-          xcodebuild test -project ios/Kakueki.xcodeproj -scheme Kakueki -destination "id=$phone" -derivedDataPath build/dd -parallel-testing-enabled NO
+          mkdir -p build/shots
+          xcrun simctl list devices available --json > build/devices.json
+          pick() { jq -r --arg like "$1" '[.devices | to_entries[] | select(.key | contains("iOS")) | .value[] | select(.name | test($like))][-1] // empty | .udid + " " + .name' build/devices.json; }
+          xcodebuild build-for-testing -project ios/Kakueki.xcodeproj -scheme Kakueki -destination 'generic/platform=iOS Simulator' -derivedDataPath build/dd -quiet
+          tried=0
+          for like in '^iPhone.*Pro$' '^iPhone.*(SE|e|mini)( |$)' '^iPad Pro 13' '^iPad mini' '^iPhone Duo'; do
+            found=$(pick "$like"); [ -n "$found" ] || { echo "No simulator like $like"; continue; }
+            echo "=== ${found#* }"
+            mkdir -p "$PWD/build/shots/$tried"
+            TEST_RUNNER_SHOTS="$PWD/build/shots/$tried" xcodebuild test-without-building -project ios/Kakueki.xcodeproj -scheme Kakueki -destination "id=${found%% *}" -derivedDataPath build/dd -parallel-testing-enabled NO
+            tried=$((tried + 1))
+          done
+          [ "$tried" -ge 2 ]
+      - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
+        if: always()
+        with:
+          name: pictures-ios
+          path: mobile/build/shots
+          if-no-files-found: ignore
+          retention-days: 7
       - name: Build for the simulator and for devices, unsigned
         working-directory: mobile
         run: |
