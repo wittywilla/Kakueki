@@ -48,3 +48,7 @@ test('every line in the trips is on the recording list, in the right voice', asy
     await q.play(new Proxy(base, { get: (o, n) => (n in o ? o[n] : n === 'theme' ? undefined : async () => undefined) })); }
   assert.deepEqual([...missing], []);
 });
+test('the voice this version asks for is named after its own fingerprint and comes from our releases', () => {
+  const f = JSON.parse(readFileSync(new URL('../server/voice-file.json', import.meta.url), 'utf8')); assert.match(f.sha256, /^[0-9a-f]{64}$/); assert.equal(f.file, `kakueki-voice-${f.sha256.slice(0, 8)}.bin`);
+  assert.match(f.url, /^https:\/\/github\.com\/wittywilla\/Kakueki\/releases\/download\/v[\w.-]+\//); assert.ok(f.url.endsWith('/' + f.file)); assert.ok(f.bytes > 1e6 && f.clips > 1000);
+});
