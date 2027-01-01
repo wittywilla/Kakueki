@@ -24,8 +24,8 @@ test('neighbours have different paces and starts', () => {
   for (const [b, m] of list) assert.ok(b >= 3.5 && b <= 7.5 && m >= 8 && m <= 15);
 });
 test('everyone drawn has parts that move, staff included', () => {
-  for (const k of ['shiba', 'penguin', 'rabbit', 'bear', 'tanuki', 'redpanda']) { const s = animal(k, 0, 0); for (const c of ['alive', 'a-head', 'a-eyes', 'blink']) assert.ok(s.includes(`class="${c}"`), `${k}: ${c}`); assert.equal(s.split('<g').length, s.split('</g>').length, k); }
-  for (const staff of ['penda', 'ponkotsu', 'maimai']) { const s = frame('station-platform', { staff, weather: 'sun' }); assert.match(s, /id="npc"><g class="alive" style=/); assert.equal(s.split(/<g[\s>]/).length, s.split('</g>').length, staff); }
+  for (const k of ['shiba', 'penguin', 'rabbit', 'bear', 'tanuki', 'redpanda']) { const s = animal(k, 0, 0); for (const c of ['alive', 'a-head', 'a-eyes', 'blink']) assert.ok(s.includes(`class="${c}`), `${k}: ${c}`); assert.equal(s.split('<g').length, s.split('</g>').length, k); }
+  for (const staff of ['penda', 'ponkotsu', 'maimai']) { const s = frame('station-platform', { staff, weather: 'sun' }); assert.match(s, /id="npc"><g class="alive is-\w+" style=/); assert.equal(s.split(/<g[\s>]/).length, s.split('</g>').length, staff); }
 });
 test('only one place animates eyes, and it stops when less motion is asked for', () => {
   for (const f of ['train.css', 'scenes.css']) assert.doesNotMatch(css(f), /\.blink\{/);
