@@ -12,7 +12,7 @@ pub fn digest(s: &str) -> String { hex(&Sha256::digest(s)) }
 pub fn random<const N: usize>() -> [u8; N] { let mut b = [0; N]; getrandom::fill(&mut b).expect("this computer gives no random numbers"); b }
 fn is_hex(s: &str, len: usize) -> bool { s.len() == len && s.bytes().all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f')) }
 /// Takes the same time whether or not they match.
-fn same(a: &[u8], b: &[u8]) -> bool { a.len() == b.len() && std::hint::black_box(a.iter().zip(b).fold(0, |n, (x, y)| n | (x ^ y))) == 0 }
+pub fn same(a: &[u8], b: &[u8]) -> bool { a.len() == b.len() && std::hint::black_box(a.iter().zip(b).fold(0, |n, (x, y)| n | (x ^ y))) == 0 }
 
 fn stretch(key: &str, salt: &[u8]) -> [u8; 32] {
     let mut out = [0; 32]; scrypt::scrypt(key.as_bytes(), salt, &scrypt::Params::new(15, 8, 3).unwrap(), &mut out).unwrap(); out // N 32768, r 8, p 3
@@ -35,14 +35,18 @@ pub fn need(body: &Value, keys: &[&str]) -> Result<(), Fail> {
 #[derive(Default)]
 pub struct Tries(Mutex<HashMap<String, (u32, i64)>>);
 const MINUTE: i64 = 60000;
+/// What is counted, how many wrong tries are allowed, and for how long.
+pub type Limit = (String, u32, i64);
 impl Tries {
-    fn limits(ip: &str, name: &str) -> [(String, u32, i64); 2] { [(format!("ip:{ip}"), 10, MINUTE), (format!("name:{}", name.to_lowercase()), 20, 15 * MINUTE)] }
+    pub fn sign_in(ip: &str, name: &str) -> Vec<Limit> { vec![(format!("ip:{ip}"), 10, MINUTE), (format!("name:{}", name.to_lowercase()), 20, 15 * MINUTE)] }
+    /// For someone signed in who has to give their password again.
+    pub fn confirm(user: i64) -> Vec<Limit> { vec![(format!("confirm:{user}"), 8, MINUTE)] }
     /// Counts this try as wrong until `clear` says otherwise.
-    pub fn start(&self, ip: &str, name: &str) -> Result<(), Fail> {
-        let (mut wrong, t) = (self.0.lock().unwrap(), now()); let limits = Self::limits(ip, name);
+    pub fn start(&self, limits: &[Limit]) -> Result<(), Fail> {
+        let (mut wrong, t) = (self.0.lock().unwrap(), now());
         if wrong.len() > 5000 { wrong.retain(|_, w| t - w.1 <= 15 * MINUTE); }
         if limits.iter().any(|(k, max, span)| wrong.get(k).is_some_and(|w| w.0 >= *max && t - w.1 < *span)) { return Err(Fail::new(429, "Too many tries. Wait a few minutes, then try again.")); }
-        for (k, _, span) in limits { let w = wrong.entry(k).or_insert((0, t)); if t - w.1 >= span { *w = (0, t); } w.0 += 1; } Ok(())
+        for (k, _, span) in limits { let w = wrong.entry(k.clone()).or_insert((0, t)); if t - w.1 >= *span { *w = (0, t); } w.0 += 1; } Ok(())
     }
-    pub fn clear(&self, ip: &str, name: &str) { let mut wrong = self.0.lock().unwrap(); for (k, ..) in Self::limits(ip, name) { wrong.remove(&k); } }
+    pub fn clear(&self, limits: &[Limit]) { let mut wrong = self.0.lock().unwrap(); for (k, ..) in limits { wrong.remove(k); } }
 }

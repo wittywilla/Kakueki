@@ -4,8 +4,9 @@ use rusqlite::{Connection, params, types::Value as Cell};
 use serde_json::{Map, Value, json};
 
 /// A number as JavaScript has it. Whole ones are stored as whole numbers.
-fn cell(n: f64) -> Cell { if n.fract() == 0.0 && n.abs() < 9e15 { Cell::Integer(n as i64) } else { Cell::Real(n) } }
+pub(crate) fn cell(n: f64) -> Cell { if n.fract() == 0.0 && n.abs() < 9e15 { Cell::Integer(n as i64) } else { Cell::Real(n) } }
 
+pub(crate) const CARDS: &str = "SELECT item, skill, s, d, last, due, reps, lapses, rating FROM cards WHERE user=?";
 const SETTINGS: [(&str, char); 17] = [("furigana", 's'), ("course", 'n'), ("courseAsked", 'n'), ("follow", 's'), ("typing", 's'), ("speaking", 's'), ("theme", 's'), ("romaji", 'b'), ("goal", 'n'), ("retention", 'n'), ("vox", 'n'), ("level", 's'), ("line", 's'), ("voice", 's'), ("rate", 'n'), ("kanjiKana", 'b'), ("tour", 'b')];
 
 /// Midnight UTC on a day written as 2027-01-31, or None if there's no such day.
@@ -16,14 +17,14 @@ fn midnight(day: &str) -> Option<i64> {
     let (y, m) = if m <= 2 { (y - 1, m + 9) } else { (y, m - 3) }; Some((365 * y + y / 4 - y / 100 + y / 400 + (153 * m + 2) / 5 + d - 1 - 719468) * DAY)
 }
 /// The day, if it's today somewhere on Earth.
-fn good_day(body: &Value) -> Option<(String, i64)> { let d = text(body, "day"); let at = midnight(&d)?; (((at + DAY / 2 - now()).abs() as f64) < 1.6 * DAY as f64).then_some((d, at)) }
+pub(crate) fn good_day(body: &Value) -> Option<(String, i64)> { let d = text(body, "day"); let at = midnight(&d)?; (((at + DAY / 2 - now()).abs() as f64) < 1.6 * DAY as f64).then_some((d, at)) }
 
 impl Server {
     /// Does everything or nothing.
-    fn tx<T>(&self, db: &Connection, f: impl FnOnce() -> Result<T, Fail>) -> Result<T, Fail> { db.execute_batch("BEGIN IMMEDIATE")?; let r = f(); db.execute_batch(if r.is_ok() { "COMMIT" } else { "ROLLBACK" })?; r }
+    pub(crate) fn tx<T>(&self, db: &Connection, f: impl FnOnce() -> Result<T, Fail>) -> Result<T, Fail> { db.execute_batch("BEGIN IMMEDIATE")?; let r = f(); db.execute_batch(if r.is_ok() { "COMMIT" } else { "ROLLBACK" })?; r }
 
     /// Points come from work done, right or wrong, so they are worked out from history and can never be lost.
-    fn wallet(&self, db: &Connection, u: i64) -> Result<Value, Fail> {
+    pub(crate) fn wallet(&self, db: &Connection, u: i64) -> Result<Value, Fail> {
         let e = &self.content.rules.earn; let n = |t: &str| db::count(db, &format!("SELECT count(*) FROM {t} WHERE user=?"), [u]);
         let mut points = n("reviews")? * e.answer + n("journeys")? * e.journey + n("exams")? * e.exam; let (mut owned, mut goals, mut taps) = (vec![], vec![], vec![]);
         for r in db::all(db, "SELECT key, amount FROM wallet WHERE user=? ORDER BY key", [u])? {
@@ -32,9 +33,9 @@ impl Server {
         }
         Ok(json!({ "points": points, "owned": owned, "goals": goals, "taps": taps }))
     }
-    fn credit(&self, db: &Connection, u: i64, key: &str, amount: i64) -> rusqlite::Result<usize> { db.execute("INSERT OR IGNORE INTO wallet VALUES(?,?,?,?)", params![u, key, amount, now()]) }
+    pub(crate) fn credit(&self, db: &Connection, u: i64, key: &str, amount: i64) -> rusqlite::Result<usize> { db.execute("INSERT OR IGNORE INTO wallet VALUES(?,?,?,?)", params![u, key, amount, now()]) }
     /// Studying counts as tapping in. A streak counts days studied, and a gap only pauses it.
-    fn studied(&self, db: &Connection, u: i64, day: &str) -> Result<(), Fail> {
+    pub(crate) fn studied(&self, db: &Connection, u: i64, day: &str) -> Result<(), Fail> {
         self.credit(db, u, &format!("tap:{day}"), self.content.rules.earn.tap)?; let days = db::count(db, "SELECT count(*) FROM wallet WHERE user=? AND key LIKE 'tap:%'", [u])?;
         for m in self.content.rules.milestones.iter().filter(|m| days >= m.days) { self.credit(db, u, &format!("streak:{}", m.days), m.points)?; if let Some(g) = &m.gift { self.credit(db, u, &format!("gift:{g}"), 0)?; } } Ok(())
     }
@@ -47,7 +48,6 @@ impl Server {
         let (db, t, u) = (self.db(), now(), user.id); let list = |sql: &str| db::all(&db, sql, [u]);
         // Turns rows into an object, each under its own id.
         let keyed = |rows: Vec<Map<String, Value>>, k: &str| -> Map<String, Value> { rows.into_iter().map(|mut r| (r.shift_remove(k).and_then(|v| v.as_str().map(String::from)).unwrap_or_default(), r.into())).collect() };
-        let mut scenes = json!({}); for r in list("SELECT id, ending, times FROM scenes WHERE user=?")? { let (id, end) = (r["id"].as_str().unwrap_or(""), r["ending"].as_str().unwrap_or("")); if scenes[id].is_null() { scenes[id] = json!({}); } scenes[id][end] = r["times"].clone(); }
         let exams: Vec<_> = list("SELECT id, level, ts, seconds, result FROM exams WHERE user=? ORDER BY ts DESC LIMIT 50")?.into_iter().map(|e| {
             let r: Value = e["result"].as_str().and_then(|s| serde_json::from_str(s).ok()).unwrap_or_default(); let missed: Vec<_> = r["detail"].as_array().into_iter().flatten().filter(|d| d["ok"] != true).map(|d| d["id"].clone()).collect();
             json!({ "id": e["id"], "level": e["level"], "ts": e["ts"], "seconds": e["seconds"], "right": r["right"], "count": r["count"], "estimate": r["estimate"], "missed": missed })
@@ -58,8 +58,8 @@ impl Server {
         debug_assert_eq!(LEVELS.len(), self.content.rules.exam_info.as_object().map_or(0, |o| o.len()));
         Ok(json!({
             "now": t, "user": { "name": user.name, "owner": db::count(&db, "SELECT min(id) FROM users", [])? == u, "desktop": self.conf.desktop }, "settings": user.settings,
-            "cards": list("SELECT item, skill, s, d, last, due, reps, lapses, rating FROM cards WHERE user=?")?, "progress": self.progress(&db, u, t)?, "wallet": self.wallet(&db, u)?, "recall": recall, "reviews": reviews,
-            "journeys": keyed(list("SELECT id, best, total, times FROM journeys WHERE user=?")?, "id"), "scenes": scenes, "courseError": null,
+            "cards": list(CARDS)?, "progress": self.progress(&db, u, t)?, "wallet": self.wallet(&db, u)?, "recall": recall, "reviews": reviews,
+            "journeys": keyed(list("SELECT id, best, total, times FROM journeys WHERE user=?")?, "id"), "scenes": self.scenes_of(&db, u)?, "courseError": null,
             "writing": keyed(list("SELECT item, stage, clean, tries, ts FROM writing WHERE user=?")?, "item"), "exams": exams, "examInfo": self.content.rules.exam_info,
         }))
     }

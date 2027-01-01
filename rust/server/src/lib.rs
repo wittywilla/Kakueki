@@ -6,6 +6,7 @@ pub mod course;
 pub mod db;
 pub mod fsrs;
 pub mod http;
+mod learn;
 mod study;
 pub mod voice;
 
@@ -90,10 +91,19 @@ impl Server {
                 ok(json!({ "salt": u.and_then(|u| u["salt"].as_str().map(String::from)).unwrap_or_else(|| accounts::made_up_salt(&self.secret, &name)) }))
             }
             ("POST", "/api/login") => {
-                let b = body(r)?; accounts::need(&b, &["key"])?; let name = name_of(&b); self.tries.start(&r.from, &name)?;
+                let b = body(r)?; accounts::need(&b, &["key"])?; let name = name_of(&b); let limits = accounts::Tries::sign_in(&r.from, &name); self.tries.start(&limits)?;
                 let u = db::one(&self.db(), "SELECT id, pass FROM users WHERE name=?", [&name])?;
                 if !accounts::key_matches(&text(&b, "key"), u.as_ref().and_then(|u| u["pass"].as_str())) { return Err(Fail::new(401, "That name and password don't match.")); }
-                self.tries.clear(&r.from, &name); self.sign_in(u.and_then(|u| u["id"].as_i64()).unwrap_or(0), r.port)
+                self.tries.clear(&limits); self.sign_in(u.and_then(|u| u["id"].as_i64()).unwrap_or(0), r.port)
+            }
+            ("POST", "/api/recover") => { let id = self.recover(&body(r)?, &r.from)?; self.sign_in(id, r.port) }
+            ("POST", "/api/password") => {
+                let (b, u) = (body(r)?, who()?); accounts::need(&b, &["key", "salt", "next"])?; self.confirm(u, &b)?; let pass = accounts::hash_key(&text(&b, "next")); let db = self.db();
+                self.tx(&db, || { db.execute("UPDATE users SET pass=?, salt=?, reset=NULL, reset_until=NULL WHERE id=?", params![pass, text(&b, "salt"), u.id])?; db.execute("DELETE FROM sessions WHERE user=? AND token<>?", params![u.id, token])?; Ok(()) })?; ok(json!({ "ok": true }))
+            }
+            ("POST", "/api/recovery-code") => {
+                let (b, u) = (body(r)?, who()?); accounts::need(&b, &["key", "recovery"])?; self.confirm(u, &b)?;
+                self.db().execute("UPDATE users SET recovery=? WHERE id=?", params![accounts::code_hash(&text(&b, "recovery")), u.id])?; ok(json!({ "ok": true }))
             }
             ("POST", "/api/logout") => {
                 body(r)?; if let Some(t) = token { self.db().execute("DELETE FROM sessions WHERE token=?", [t])?; }
@@ -108,6 +118,13 @@ impl Server {
             ("POST", "/api/reviews") => ok(self.reviews(who()?, &body(r)?)?),
             ("POST", "/api/writing") => ok(self.writing(who()?, &body(r)?)?),
             ("POST", "/api/tap") => ok(self.tap(who()?, &body(r)?)?),
+            ("POST", "/api/known") => ok(self.known(who()?, &body(r)?)?),
+            ("POST", "/api/journeys") => ok(self.journey(who()?, &body(r)?)?),
+            ("POST", "/api/scenes") => ok(self.scene(who()?, &body(r)?)?),
+            ("POST", "/api/buy") => ok(self.buy(who()?, &body(r)?)?),
+            ("GET", "/api/exam") => ok(self.questions(&q("level"))?),
+            ("POST", "/api/exam") => ok(self.mark(who()?, &body(r)?)?),
+            ("GET", "/api/export") => Ok(Response::json(200, &self.export(who()?)?).with("content-disposition", "attachment; filename=\"kakueki-export.json\"")),
             ("GET", "/api/voices") => ok(json!({ "voices": if self.voice.is_some() { json!([{ "id": 0, "name": "Kakueki's own voice", "credit": c.rules.credits, "recorded": true }]) } else { json!([]) }, "listen": false })),
             ("GET", "/api/tts") => self.say(&q("text"), &q("kana"), &q("role"), &r.range),
             ("GET", "/api/listening") => {
@@ -147,6 +164,23 @@ impl Server {
         if closed()? { return Err(Fail::new(403, "This server already has an account.")); } let db = self.db(); if taken(&db, &name)? { return Err(used()); }
         db.execute("INSERT INTO users(name,pass,salt,recovery,created,settings) VALUES(?,?,?,?,?,?)", params![name, pass, text(b, "salt"), accounts::code_hash(&text(b, "recovery")), now(), json!({ "course": self.content.version }).to_string()])?;
         Ok(db.last_insert_rowid())
+    }
+
+    /// Asks for the password again before something important.
+    fn confirm(&self, u: &User, b: &Value) -> Result<(), Fail> {
+        let limits = accounts::Tries::confirm(u.id); self.tries.start(&limits)?; let row = db::one(&self.db(), "SELECT pass FROM users WHERE id=?", [u.id])?;
+        if !accounts::key_matches(&text(b, "key"), row.as_ref().and_then(|u| u["pass"].as_str())) { return Err(Fail::new(403, "That isn't your password.")); } self.tries.clear(&limits); Ok(())
+    }
+    /// Works with someone's own recovery code or a one-time code from the owner. Either way they choose the new password on their own device.
+    fn recover(&self, b: &Value, from: &str) -> Result<i64, Fail> {
+        accounts::need(b, &["code", "salt", "key", "recovery"])?; let name = name_of(b); let limits = accounts::Tries::sign_in(from, &name); self.tries.start(&limits)?; let h = accounts::code_hash(&text(b, "code"));
+        let u = db::one(&self.db(), "SELECT id, recovery, reset, reset_until FROM users WHERE name=?", [&name])?; let fits = |v: &Value| v.as_str().is_some_and(|s| accounts::same(s.as_bytes(), h.as_bytes()));
+        let u = u.filter(|u| fits(&u["recovery"]) || (u["reset_until"].as_i64().is_some_and(|t| t > now()) && fits(&u["reset"]))).and_then(|u| u["id"].as_i64()).ok_or_else(|| Fail::new(401, "That name and code don't match, or the code has run out."))?;
+        let pass = accounts::hash_key(&text(b, "key")); let db = self.db();
+        self.tx(&db, || {
+            if db.execute("UPDATE users SET pass=?, salt=?, recovery=?, reset=NULL, reset_until=NULL WHERE id=? AND (recovery=? OR reset=?)", params![pass, text(b, "salt"), accounts::code_hash(&text(b, "recovery")), u, h, h])? == 0 { return Err(Fail::new(401, "That code has already been used.")); }
+            db.execute("DELETE FROM sessions WHERE user=?", [u])?; Ok(())
+        })?; self.tries.clear(&limits); Ok(u)
     }
 
     // ---- Sound

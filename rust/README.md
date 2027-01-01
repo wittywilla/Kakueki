@@ -77,7 +77,7 @@ Neither has the voice in it. The trial's server does less than Node's, which hel
 
 ### 7. The rest of the server
 
-Done here: status, sign-up, sign-in and out, state, content, settings, reviews, writing, tap, voices, tts, the listening files, stroke data and the client's own files. A test sends 79 requests to Node and to Rust and compares the answers, then opens each one's data folder with the other.
+Done here: status, sign-up, sign-in and out, recovery and new passwords, state, content, settings, reviews, writing, tap, "I already know this", stories, scenes, the shop, practice tests, export, voices, tts, the listening files, stroke data and the client's own files. A test sends 176 requests to Node and to Rust and compares the answers, then opens each one's data folder with the other.
 
 In this order, with the risky parts marked:
 
