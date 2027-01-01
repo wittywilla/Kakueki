@@ -48,7 +48,7 @@ const school = {
       await s.order({ prompt: 'Lunch is over, and it\'s cleaning time. Most schools share the work out between the children.', note: 'Another group does the stairs and another the garden. It changes every few weeks.', steps: [['机[つくえ] を 後[うし]ろ へ 運[はこ]ぶ', 'Move the desks to the back', 'You need the floor clear first.'], ['床[ゆか] を 掃[は]く', 'Sweep the floor', 'Sweep before you wipe.'], ['床[ゆか] を 拭[ふ]く', 'Wipe the floor', 'Now a damp cloth.'], ['机[つくえ] を 元[もと] に 戻[もど]す', 'Put the desks back', 'The desks go back last.']] }); return 'clean';
     }
     if (job === 'clubs') {
-      await s.say('ハル', '放課後[ほうかご]=:after school 、 クラブ を 見[み]に 行[い]かない ？', 'Want to go and see the clubs after school?');
+      await s.say('ハル', '放課後[ほうかご]=:after school 、 部活[ぶかつ]=:school club を 見[み]に 行[い]かない ？', 'Want to go and see the clubs after school?');
       await s.signs({ prompt: 'Haru wants to play in the band. Which door?', signs: s.shuffle([['info', '吹奏楽部[すいそうがくぶ]', 'Wind band', 'band'], ['info', '美術部[びじゅつぶ]', 'Art club', 'art'], ['info', '陸上部[りくじょうぶ]', 'Athletics club', 'run'], ['info', '図書室[としょしつ]', 'Library', 'books']]), answer: 'band' });
       await s.paper({ prompt: 'A poster on the wall. Who can join?', title: ['部員[ぶいん] 募集[ぼしゅう]', 'Members wanted'], lines: [['初[はじ]めて の 人[ひと] も 大歓迎[だいかんげい] 。', 'Complete beginners very welcome.'], ['練習[れんしゅう] は 火曜日[かようび] と 木曜日[もくようび] です 。', 'We practise on Tuesdays and Thursdays.']], options: [['だれ でも', 'Anyone', 'all'], ['上手[じょうず] な 人[ひと] だけ', 'Only people who are good', 'good'], ['男子[だんし] だけ', 'Only boys', 'boys']], answer: 'all', note: '初めての人 is someone trying it for the first time. 歓迎 is welcome.' });
       await s.say('先輩', 'よかったら 、 やって みない ？', 'Want to have a go?');
