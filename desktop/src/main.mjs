@@ -10,7 +10,7 @@ const here = dirname(fileURLToPath(import.meta.url)), mac = process.platform ===
 const ROOT = app.isPackaged ? join(process.resourcesPath, 'kakueki') : join(here, '../..');
 // Nothing this app keeps needs a secret from the system's password store, so it never asks for one.
 if (mac) app.commandLine.appendSwitch('use-mock-keychain'); if (process.platform === 'linux') app.commandLine.appendSwitch('password-store', 'basic');
-app.setAppUserModelId('app.kakueki.desktop'); 
+app.setAppUserModelId('app.kakueki.desktop');
 // An AppImage turns Chromium's own sandbox off on systems that block it, such as new versions of Ubuntu. Insisting would stop the app from opening there.
 if (!app.commandLine.hasSwitch('no-sandbox')) app.enableSandbox();
 
