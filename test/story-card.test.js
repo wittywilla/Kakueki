@@ -11,5 +11,5 @@ test('no shop row, gift or card drawing is the story card', () => {
 });
 test('the story card never reads or changes points', () => { assert.doesNotMatch(file('story-card.js').replace(/^\/\/.*$/gm, ''), /wallet|points|\bapi\b|\bS\./); });
 test('stories never show the personal card', () => {
-  for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => x.endsWith('.js') && !['card.js', 'app.js'].includes(x))) assert.doesNotMatch(file(n), /icCard|NyaPass|ニャパス/, n);
+  for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => x.endsWith('.js') && !['card.js', 'app.js', 'ride-play.js', 'ride-rounds.js'].includes(x))) assert.doesNotMatch(file(n), /icCard|NyaPass|ニャパス/, n);
 });

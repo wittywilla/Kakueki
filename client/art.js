@@ -142,6 +142,8 @@ export const FRAMES = {
 };
 Object.assign(FRAMES, lifeFrames({ r, c, e, p, ln, t, room, sky, town, BACK, cap, plant, animal, windowAt }));
 // The part of each picture that has to stay in view, as [top, height]. It always fits, whatever the shape of the screen, and the scenery runs on past the edges to fill the rest.
-const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+export const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
 const wider = svg => svg.replace(/<rect x="0" y="(-?[\d.]+)" width="400" height="([\d.]+)"/g, (_, y, h) => { const top = +y <= 0 ? -300 : +y, end = +y + +h >= 240 ? 540 : +y + +h; return `<rect x="-1500" y="${top}" width="3400" height="${end - top}"`; }).replace(/d="M0 ([\d.]+)h400/g, 'd="M-1500 $1h3400');
 export const frame = (name, o) => { const [y, h] = SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other; return `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(FRAMES[name](o))}</svg>`; };
+// For the drawings in other files, such as ride-art.js.
+export const draw = { r, c, e, p, ln, t, sky, town, back, strip, cap, room, windowAt, plant, platformBase, edge };

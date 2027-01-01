@@ -191,3 +191,36 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 先日はありがとうございました|せんじつはありがとうございました|この前はありがとうございました|Thank you for the other day|you say|Thanking someone again next time you meet is a lovely habit.
 贈り物用に包んでもらえますか|おくりものようにつつんでもらえますか|プレゼント用に包んでください|Could you gift-wrap it?|you say|The shop may ask 有料ですが: there's a charge.
 お返し|おかえし|もらった後に贈る物です|A gift in return|on a sign|For big gifts, people often send something worth about half.
+# Tram and taxi|しでんと タクシー|shiden to takushii
+電停|でんてい|路面電車が止まる所|Tram stop|on a sign|Often in the middle of the road. Use the crossing to get there.
+後ろ乗り|うしろのり|後ろから乗る|Get on at the back|on a sign|You'll also see 後乗り. Then you get off at the front, by the driver.
+乗り換えます|のりかえます|次の電車に乗ります|I'm changing lines|you say|Tell the driver before you pay. Some tram lines let you change for free, and some don't.
+一日券はありますか|いちにちけんはありますか|一日使える切符はありますか|Do you have a day pass?|you say|Ask before you ride. Many trams don't sell them on board.
+どちらまでですか|どちらまでですか|どこに行きますか|Where to?|driver says|The taxi driver's first question. Answer with the place and まで.
+駅までお願いします|えきまでおねがいします|駅に行ってください|To the station, please|you say|Swap 駅 for anywhere you like.
+ここで降ります|ここでおります|ここで止めてください|I'll get out here|you say|ここでいいです is just as common.
+空車|くうしゃ|乗れるタクシー|This taxi is free|on a sign|賃走 means someone's already in it.
+領収書をください|りょうしゅうしょをください|払った紙をください|A receipt, please|you say|It has the company's number on it, which helps if you leave something behind.
+トランクを開けてください|とらんくをあけてください|後ろに荷物を入れたいです|Please open the boot|you say|The driver will usually help you with your bag.
+# At the airport|くうこう|kuukou
+ご搭乗の最終案内|ごとうじょうのさいしゅうあんない|もうすぐ飛行機が出ます|Final boarding call|announcement|If you hear this with your flight number, run.
+搭乗口が変更になりました|とうじょうぐちがへんこうになりました|乗る所が変わりました|The gate has changed|announcement|Listen for the second number, after から. That's the new one.
+お預けのお荷物はございますか|おあずけのおにもつはございますか|預ける荷物はありますか|Do you have any bags to check in?|staff say|Say はい and how many: 一つです.
+窓側でお願いします|まどがわでおねがいします|窓の近くがいいです|A window seat, please|you say|For the aisle, it's 通路側.
+保安検査場|ほあんけんさじょう|荷物を調べる所|Security|on a sign|On domestic flights, be through here well before your plane leaves. Each airline sets its own time.
+手荷物受取所|てにもつうけとりしょ|荷物をもらう所|Baggage claim|on a sign|Look for your flight number on the screens.
+荷物が出てきません|にもつがでてきません|荷物がありません|My bag hasn't come out|you say|Tell staff before you go through customs.
+申告するものはありません|しんこくするものはありません|言わなければならない物はないです|I have nothing to declare|you say|At customs. Most meat can't come in at all, even sausages and jerky, so tell them if you have some.
+欠航|けっこう|飛行機が飛ばない|Cancelled|on a sign|On the departures board in red. 遅延 is only a delay.
+両替所|りょうがえじょ|お金を変える所|Currency exchange|on a sign|On a bus, 両替 only means changing notes into coins.
+# Coaches and express trains|とおくへ いく|tooku e iku
+指定席|していせき|座る席が決まっている|Reserved seat|on a sign|Your car and seat number are on the ticket.
+自由席|じゆうせき|好きな席に座れる|Unreserved seats|on a sign|First come, first served. Some expresses don't have any.
+ここ、私の席だと思うんですが|ここわたしのせきだとおもうんですが|ここは私の席です|I think this is my seat|you say|Have your ticket in your hand. It's nearly always an honest mix-up.
+席を倒してもいいですか|せきをたおしてもいいですか|席を後ろに下げてもいいですか|May I put my seat back?|you say|A quick word to the person behind is always welcome.
+シートベルトをお締めください|しーとべるとをおしめください|シートベルトをしてください|Please fasten your seat belt|announcement|On motorway coaches, everyone wears one.
+この先、揺れますのでご注意ください|このさきゆれますのでごちゅういください|少し危ないです|It may be bumpy ahead, so please take care|announcement|Time to hold on to your coffee.
+十五分休憩します|じゅうごふんきゅうけいします|十五分休みます|We'll take a fifteen-minute break|driver says|Take note of the time and the number of your coach.
+コインロッカーはどこですか|こいんろっかーはどこですか|荷物を入れる所はどこですか|Where are the coin lockers?|you say|The big ones fill up first.
+荷物をトランクに入れてください|にもつをとらんくにいれてください|大きい荷物は下に入れます|Please put my bag in the luggage space|you say|Keep valuables and power banks with you.
+運休|うんきゅう|バスや電車が走らない|Not running|on a sign|For planes and ferries, it's 欠航.

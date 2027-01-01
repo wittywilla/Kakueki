@@ -56,6 +56,12 @@ export const FX = {
   xlimited: tune('xlimited', [[[440, 0, .3], [554, .12, .3], [659, .24, .3], [880, .36, .45], [740, .6, .3], [831, .74, .3], [880, .9, 1.1]], [[392, 0, .3], [494, .12, .3], [587, .24, .3], [784, .36, .45], [659, .6, .3], [740, .74, .3], [784, .9, 1.1]]], .07),
   xbullet: tune('xbullet', [[[523, 0, .3], [659, .11, .3], [784, .22, .3], [1047, .33, .5], [880, .62, .3], [988, .75, .3], [1047, .88, .3], [1319, 1.05, .6], [1047, 1.35, .5], [1568, 1.6, 1.3]], [[440, 0, .3], [554, .11, .3], [659, .22, .3], [880, .33, .5], [740, .62, .3], [831, .75, .3], [880, .88, .3], [1109, 1.05, .6], [880, 1.35, .5], [1319, 1.6, 1.3]]], .07),
   door: (c, o, t) => { hiss(c, o, t, .5, { freq: 700, slide: 1600, peak: .12 }); [659, 880, 740, 988].forEach((f, i) => bell(c, o, t + .1 + i * .2, f, .7)); },
+  // On the road: a door letting out air, a step up, an engine pulling away, and a stop button of our own.
+  'bus-door': (c, o, t) => { hiss(c, o, t, .7, { freq: 2600, slide: 900, peak: .12, attack: .03 }); tone(c, o, t + .55, 120, .12, { peak: .16, slide: 70 }); },
+  footsteps: (c, o, t) => [0, .22].forEach(d => { tone(c, o, t + d, 120, .1, { peak: .22, slide: 75 }); hiss(c, o, t + d, .05, { freq: 800, peak: .05 }); }),
+  'bus-go': (c, o, t) => { tone(c, o, t, 62, 1.9, { type: 'triangle', peak: .26, attack: .5, slide: 48 }); hiss(c, o, t, 2, { freq: 260, slide: 160, peak: .16, attack: .6 }); },
+  'bus-button': (c, o, t) => [[988, 0], [740, .24]].forEach(([f, d]) => soft(c, o, t + d, f, .7, .2)),
+  'cabin-ding': (c, o, t) => soft(c, o, t, 587, .5, .12),
   beep: (c, o, t) => tone(c, o, t, 1760, .1, { type: 'triangle', peak: .22 }),
   drop: (c, o, t) => { tone(c, o, t, 190, .14, { peak: .4, slide: 90 }); hiss(c, o, t, .07, { freq: 2400, peak: .1 }); },
   lift: (c, o, t) => tone(c, o, t, 330, .12, { peak: .22, slide: 560 }),
@@ -84,6 +90,7 @@ export const BEDS = {
   supa: { bed: (c, o) => [loop(c, o, { freq: 600, level: .08 }), loop(c, o, { freq: 300, q: 1.5, type: 'bandpass', level: .1 })], every: 1.5, event: (c, o, t) => [0, 1, 2, 3].forEach(i => tone(c, o, t + i * .19, TUNE[(i * 2 + (Math.random() * 3 | 0)) % 5] * 1.5, .25, { type: 'triangle', peak: .025 })) },
   platform: { bed: (c, o) => [loop(c, o, { freq: 240, level: .14 }), loop(c, o, { freq: 900, q: 2, type: 'bandpass', level: .025 })], every: 4, event: (c, o, t) => (Math.random() < .5 ? [0, .14, .4, .54].forEach(d => tone(c, o, t + d, 2600, .09, { peak: .02, slide: 3100 })) : hiss(c, o, t, 2, { freq: 200, peak: .1, attack: .8 })) },
   train: { bed: (c, o) => [loop(c, o, { freq: 160, level: .3 }), hum(c, o, 62, .05), loop(c, o, { freq: 1500, q: 1, type: 'bandpass', level: .012 })], every: 1.25, event: (c, o, t) => [0, .13].forEach(d => { tone(c, o, t + d, 95, .09, { peak: .22, slide: 60 }); hiss(c, o, t + d, .05, { freq: 900, peak: .05 }); }) },
+  'bus-ride': { bed: (c, o) => [loop(c, o, { freq: 130, level: .26 }), hum(c, o, 54, .05), hum(c, o, 81, .02)], every: 3.4, event: (c, o, t) => { tone(c, o, t, 80, .16, { peak: .12, slide: 55 }); hiss(c, o, t, .12, { freq: 500, peak: .03 }); } },
   evening: { bed: (c, o) => [loop(c, o, { freq: 260, level: .07 })], every: 1.8, event: (c, o, t) => [0, .07, .14, .21].forEach(d => tone(c, o, t + d, 4100, .05, { peak: .012 })) },
 };
 function ready() {
