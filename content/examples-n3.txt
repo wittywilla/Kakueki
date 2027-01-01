@@ -26,7 +26,7 @@
 ! Don't mix it up with 頼む, which is asking someone to do something. 頼る is leaning on them for support.
 @ 誘う|さそう
 - 同僚[どうりょう] を お昼[ひる] に {誘[さそ]ったら} 、 お弁当[べんとう] が ある と 言[い]われた 。|I asked a colleague to lunch, but they said they'd brought their own.
-- {誘[さそ]って} くれて ありがとう 。 また 今度[こんど] ね 。|Thanks for inviting me. Another time, eh?
+- {誘[さそ]って} くれて ありがとう 。 また 今度[こんど] ね 。|Thanks for asking me. Let's do it another time.
 ! 誘う is asking someone to come along and do something with you. For formally inviting guests, say to a wedding, it's 招待する.
 @ 断る|ことわる
 - せっかく の 誘[さそ]い だった けど 、 用事[ようじ] が あって {断[ことわ]った} 。|It was kind of them to ask, but I had something on, so I said no.
@@ -45,7 +45,7 @@
 - 彼[かれ] は 最後[さいご] まで 自分[じぶん] の 間違[まちが]い を {認[みと]めなかった} 。|He never did admit he was wrong.
 - 三年目[さんねんめ] で 、 やっと 仕事[しごと] を {認[みと]めて} もらえた 。|It took until my third year, but my work finally got some recognition.
 @ 尊敬|そんけい
-- 一番[いちばん] {尊敬[そんけい]} して いる 人[ひと] は 、 八十歳[はちじゅっさい] でも 店[みせ] に 立[た]つ 祖母[そぼ] です 。|The person I respect most is my gran, who still works in her shop at eighty.
+- 一番[いちばん] {尊敬[そんけい]} して いる 人[ひと] は 、 八十歳[はちじゅっさい] に なって も 店[みせ] に 立[た]つ 祖母[そぼ] です 。|The person I respect most is my gran, who still works in her shop at eighty.
 ! This is looking up to someone. Respecting another person's opinion or wishes is 尊重.
 @ 感謝|かんしゃ
 - ここ まで 育[そだ]てて くれた 両親[りょうしん] に {感謝[かんしゃ]} して います 。|I'm grateful to my parents for bringing me up.
@@ -87,8 +87,8 @@
 - 店長[てんちょう] の 私[わたし] が {責任[せきにん]} を 取[と]ります 。|I'm the manager, so I'll take responsibility.
 - この 仕事[しごと] は {責任[せきにん]} が 重[おも]い けど 、 やりがい が ある 。|There's a lot of responsibility in this job, but it's rewarding.
 @ 能力|のうりょく
-- この 会社[かいしゃ] で は 、 年齢[ねんれい] より {能力[のうりょく]} で 給料[きゅうりょう] が 決[き]まる 。|At this company, your pay depends on ability, not age.
-- コンピューター の {能力[のうりょく]} は 、 毎年[まいとし] 高[たか]く なって いる 。|Computers become more capable every year.
+- この 会社[かいしゃ] で は 、 年齢[ねんれい] より {能力[のうりょく]} で 給料[きゅうりょう] が 決[き]まる 。|At this company, your pay depends more on ability than on age.
+- 人間[にんげん] の {能力[のうりょく]} に は 、 限界[げんかい] が ある 。|There's a limit to human ability.
 @ 努力|どりょく
 - {努力[どりょく]} した かい が あって 、 第一[だいいち] 志望[しぼう] の 大学[だいがく] に 合格[ごうかく] した 。|All that effort paid off, and I got into my first-choice university.
 - もう 少[すこ]し 早[はや]く 起[お]きる よう に {努力[どりょく]} します 。|I'll make an effort to get up a bit earlier.
@@ -119,7 +119,7 @@
 @ 期待|きたい
 - あまり {期待[きたい]} しない で 見[み]た けど 、 すごく いい 映画[えいが] だった 。|I wasn't expecting much, but it was a brilliant film.
 - 新人[しんじん] の 選手[せんしゅ] に 、 ファン の {期待[きたい]} が 集[あつ]まって いる 。|The fans have high hopes for the new player.
-! Only for good things. If you expect rain or trouble, use 予想.
+! It's for things you're hoping for. If you expect rain or trouble, use 予想.
 @ 希望|きぼう
 - {希望[きぼう]} の 時間[じかん] が あれば 、 教[おし]えて ください 。|Let me know if there's a time you'd prefer.
 - どんな に つらくて も 、 {希望[きぼう]} を 捨[す]てて は いけない 。|However hard things get, you mustn't give up hope.
@@ -243,7 +243,7 @@
 ! It's usually followed by のに (what a waste) or から (so let's make the most of it).
 @ わざと|わざと
 - ごめん 、 {わざと} やった ん じゃ ない よ 。|Sorry, I didn't do it on purpose.
-- 弟[おとうと] は 、 {わざと} 聞[き]こえない ふり を して いる 。|My brother's pretending on purpose that he can't hear us.
+- 弟[おとうと] は 、 {わざと} 聞[き]こえない ふり を して いる 。|My brother's deliberately pretending he can't hear us.
 ! わざと is usually for tricks and mischief. If someone kindly goes out of their way for you, that's わざわざ.
 @ つい|つい
 - ダイエット 中[ちゅう] な のに 、 {つい} お菓子[かし] に 手[て] が 伸[の]びて しまう 。|I'm on a diet, but I find myself reaching for the biscuits before I can stop.
@@ -300,13 +300,13 @@
 @ 思い込む|おもいこむ
 - 今日[きょう] は 日曜日[にちようび] だ と {思[おも]い込[こ]んで} いた 。|I was convinced it was Sunday today.
 - 山田[やまだ]さん は 独身[どくしん] だ と 、 勝手[かって]に {思[おも]い込[こ]んで} いました 。|I'd just assumed that Yamada was single, and I was wrong.
-! You only say this once it's turned out to be wrong, or when you think the other person is wrong.
+! It usually hints that the belief is wrong, or that nobody stopped to check it.
 @ 割り込む|わりこむ
 - すみません 、 列[れつ] に {割[わ]り込[こ]まないで} ください 。|Excuse me, please don't push in.
 - 急[きゅう]に 前[まえ] に 車[くるま] が {割[わ]り込[こ]んで} きて 、 危[あぶ]なかった 。|A car suddenly cut in front of me, and it was a close thing.
 @ 飲み込む|のみこむ
 - 薬[くすり] が 大[おお]きくて 、 なかなか {飲[の]み込[こ]めない} 。|This tablet's so big I can hardly swallow it.
-- 言[い]いたい こと は あった が 、 言葉[ことば] を {飲[の]み込[こ]んだ} 。|There was something I wanted to say, but I swallowed my words.
+- 言[い]いたい こと は あった が 、 言葉[ことば] を {飲[の]み込[こ]んだ} 。|There was something I wanted to say, but I swallowed it and kept quiet.
 @ 溶け込む|とけこむ
 - 転校生[てんこうせい] は 、 すぐ に クラス に {溶[と]け込[こ]んだ} 。|The new pupil soon fitted in with the rest of the class.
 @ 詰め込む|つめこむ
@@ -314,7 +314,7 @@
 - 試験[しけん] の 前[まえ] の 夜[よる] に 、 単語[たんご] を 頭[あたま] に {詰[つ]め込[こ]んだ} 。|I crammed vocabulary into my head the night before the exam.
 @ 持ち込む|もちこむ
 - この 映画館[えいがかん] に は 、 食[た]べ物[もの] を {持[も]ち込[こ]んで} は いけない 。|You aren't allowed to bring your own food into this cinema.
-- 飛行機[ひこうき] に {持[も]ち込[こ]める} 荷物[にもつ] は 、 一人[ひとり] 一個[いっこ] です 。|Each passenger can take one bag on board.
+- 飛行機[ひこうき] に {持[も]ち込[こ]める} 荷物[にもつ] は 、 一人[ひとり] 一個[いっこ] まで です 。|Each passenger can take up to one bag on board.
 @ 駆け込む|かけこむ
 - 雨[あめ] が 降[ふ]って きて 、 近[ちか]く の 店[みせ] に {駆[か]け込[こ]んだ} 。|It started raining, so I ran into the nearest shop.
 @ 巻き込む|まきこむ
@@ -331,7 +331,7 @@
 - 動物園[どうぶつえん] から 猿[さる] が {逃[に]げ出[だ]した} らしい よ 。|Apparently a monkey's escaped from the zoo.
 - 掃除[そうじ] の 時間[じかん] に なる と 、 弟[おとうと] は いつも {逃[に]げ出[だ]す} 。|My brother always runs off when it's time to clean.
 @ 作り出す|つくりだす
-- この 工場[こうじょう] で は 、 太陽[たいよう] の 光[ひかり] で 電気[でんき] を {作[つく]り出[だ]して} いる 。|This factory produces its own electricity from sunlight.
+- この 店[みせ] は 、 次々[つぎつぎ]に 新[あたら]しい 味[あじ] の パン を {作[つく]り出[だ]して} いる 。|This bakery keeps creating bread in new flavours, one after another.
 @ 差し出す|さしだす
 - 名刺[めいし] は 、 両手[りょうて] で {差[さ]し出[だ]す} の が マナー だ 。|It's good manners to hold out your business card with both hands.
 # Compound verbs: each other and again
@@ -360,11 +360,10 @@
 - この 資料[しりょう] 、 今日中[きょうじゅう] に {仕上[しあ]げて} もらえる ？|Could you get this document finished off by the end of today?
 - 最後[さいご] に ごま油[あぶら] を かけて {仕上[しあ]げます} 。|Finish it off with a drizzle of sesame oil.
 @ 盛り上がる|もりあがる
-- 久[ひさ]しぶり の 同窓会[どうそうかい] で 、 昔[むかし] の 話[はなし] で {盛[も]り上[あ]がった} 。|It was ages since our last school reunion, and we had a great time swapping old stories.
+- 久[ひさ]しぶり の 同窓会[どうそうかい] は 、 昔[むかし] の 話[はなし] で {盛[も]り上[あ]がった} 。|It was ages since our last school reunion, and we had a great time swapping old stories.
 - カラオケ で 父[ちち] が 歌[うた]う と 、 一気[いっき]に {盛[も]り上[あ]がった} 。|When Dad sang at karaoke, the party really got going.
 @ 出来上がる|できあがる
 - 写真[しゃしん] は 、 三十分[さんじゅっぷん] ほど で {出来上[できあ]がります} 。|Your photos will be ready in about half an hour.
-- ご飯[はん] が {出来上[できあ]がったら} 、 呼[よ]ぶ ね 。|I'll call you when dinner's ready.
 @ 追い越す|おいこす
 - 細[ほそ]い 道[みち] で 前[まえ] の 車[くるま] を {追[お]い越[こ]す} の は 危[あぶ]ない 。|It's dangerous to overtake the car in front on a narrow road.
 - 中学生[ちゅうがくせい] の 息子[むすこ] に 、 とうとう 背[せ] を {追[お]い越[こ]された} 。|My son's at secondary school, and he's finally taller than me.
@@ -375,7 +374,7 @@
 @ 組み合わせる|くみあわせる
 - この スカート は 、 どんな 色[いろ] と も {組[く]み合[あ]わせ}やすい 。|This skirt's easy to combine with any colour.
 @ 積み上げる|つみあげる
-- 机[つくえ] の 上[うえ] に 、 本[ほん] が 山[やま] の よう に {積[つ]み上[あ]げて} ある 。|There are books piled up like a mountain on the desk.
+- 机[つくえ] の 上[うえ] に 、 本[ほん] が 山[やま] の よう に {積[つ]み上[あ]げて} ある 。|There's a great heap of books piled up on the desk.
 @ 読み上げる|よみあげる
 - 名前[なまえ] を {読[よ]み上[あ]げます} ので 、 返事[へんじ] を して ください 。|I'm going to read out your names, so please answer.
 # Compound verbs: movement and contact
@@ -481,7 +480,7 @@
 - 今[いま] は {そっと} して おいて あげよう 。|Let's just leave them in peace for now.
 ! そっと is being gentle or quiet, often out of kindness. こっそり means you don't want to be caught.
 @ さっと|さっと
-- 野菜[やさい] は {さっと} 茹[ゆ]でる だけ で いい 。|You only need to boil the vegetables very quickly.
+- 野菜[やさい] は {さっと} 茹[ゆ]でる だけ で いい 。|You only need to boil the vegetables briefly.
 - 電車[でんしゃ] で お年寄[としよ]り が 乗[の]って くる と 、 彼[かれ] は {さっと} 席[せき] を 立[た]った 。|When an elderly passenger got on the train, he was out of his seat in a flash.
 @ ざっと|ざっと
 - 資料[しりょう] に {ざっと} 目[め] を 通[とお]した けど 、 問題[もんだい] は なさそう だ 。|I've had a quick look through the documents and they seem fine.
@@ -517,14 +516,14 @@
 - 遠[とお]く で 雷[かみなり] が {ごろごろ} 鳴[な]って いる 。|There's thunder rumbling in the distance.
 @ ふらふら|ふらふら
 - 熱[ねつ] が あって 、 立[た]つ と {ふらふら} する 。|I've got a temperature and I feel dizzy when I stand up.
-- 寝[ね]て いない ので 、 {ふらふら} 歩[ある]いて いる 。|I've had no sleep and I'm walking about unsteadily.
+- 酔[よ]った 人[ひと] が 、 ホーム を {ふらふら} 歩[ある]いて いて 危[あぶ]ない 。|There's a drunk man staggering along the platform. It isn't safe.
 @ きょろきょろ|きょろきょろ
 - {きょろきょろ} しないで 、 前[まえ] を 見[み]て 歩[ある]きなさい 。|Stop gazing all around and look where you're going.
 @ ばったり|ばったり
 - スーパー で 、 昔[むかし] の 先生[せんせい] に {ばったり} 会[あ]った 。|I bumped into an old teacher of mine at the supermarket.
 @ ぺらぺら|ぺらぺら
 - 三年[さんねん] 住[す]んで いる だけ あって 、 日本語[にほんご] が {ぺらぺら} だ ね 。|You're fluent in Japanese. You can tell you've lived here for three years.
-! It's only for speaking, and it's casual. In an interview or a CV, say 流暢 or 話せます.
+! For languages, it's about speaking, not reading or writing, and it's casual. In an interview or a CV, say 流暢 or 話せます.
 @ てきぱき|てきぱき
 - 新[あたら]しい 店長[てんちょう] は 、 {てきぱき} と 指示[しじ] を 出[だ]す 。|The new manager gives instructions briskly and efficiently.
 - 母[はは] は 朝[あさ] から {てきぱき} 家事[かじ] を 片付[かたづ]けて いる 。|Mum's been getting through the housework briskly since first thing.
@@ -558,7 +557,7 @@
 - 平日[へいじつ] の 昼[ひる] だ から 、 映画館[えいがかん] は {がらがら} だった 。|It was a weekday afternoon, so the cinema was nearly empty.
 - 始発[しはつ] の 電車[でんしゃ] は {がらがら}で 、 座[すわ]れた 。|The first train was nearly empty, so I got a seat.
 @ ばらばら|ばらばら
-- 駅[えき] で 会[あ]って 、 帰[かえ]り は {ばらばら} に 帰[かえ]った 。|We met at the station, but we all went home separately.
+- 一緒[いっしょ] に 来[き]た のに 、 帰[かえ]り は {ばらばら} だった 。|We came together, but we all went home separately.
 - 落[お]とした パズル が {ばらばら} に なって しまった 。|I dropped the jigsaw and it fell to pieces.
 @ びしょびしょ|びしょびしょ
 - 傘[かさ] が なくて 、 服[ふく] が {びしょびしょ} に なった 。|I didn't have an umbrella and my clothes got soaked through.
@@ -730,7 +729,7 @@
 @ 案外|あんがい
 - やって みたら 、 {案外[あんがい]} 簡単[かんたん] だった 。|When I tried it, it was surprisingly easy.
 @ 意外|いがい
-- あの 人[ひと] が 甘[あま]い 物[もの] を 好[す]き だ なんて 、 {意外[いがい]} だ な 。|I wouldn't have thought they had a sweet tooth. That's surprising.
+- あの 人[ひと] 、 甘[あま]い 物[もの] が 好[す]き な ん だ 。 {意外[いがい]} だ な 。|I wouldn't have thought they had a sweet tooth. That's surprising.
 - {意外[いがい]}に 思[おも]う かもしれません が 、 私[わたし] は お酒[さけ] が 飲[の]めません 。|You may find this surprising, but I can't drink alcohol.
 ! Don't confuse it with 以外, which sounds the same and means "except for".
 @ 自然に|しぜんに
@@ -744,7 +743,7 @@
 - 膝[ひざ] を {曲[ま]げて} 、 ゆっくり 座[すわ]って ください 。|Bend your knees and sit down slowly.
 - スプーン を {曲[ま]げる} マジック を 見[み]た 。|I saw a magic trick where they bent a spoon.
 @ 燃える|もえる
-- 風[かぜ] が 強[つよ]くて 、 火[ひ] が なかなか {燃[も]えない} ね 。|It's so windy that the fire won't burn properly.
+- 乾[かわ]いた 木[き] は 、 よく {燃[も]える} 。|Dry wood burns well.
 - {燃[も]える} ごみ は 、 火曜日[かようび] に 出[だ]して ください 。|Please put out burnable rubbish on Tuesdays.
 @ 燃やす|もやす
 - 昔[むかし] は 、 庭[にわ] で 落[お]ち葉[ば] を {燃[も]やして} いた 。|People used to burn fallen leaves in the garden.
@@ -984,7 +983,7 @@
 - {過去[かこ]} の こと は 、 もう 気[き]にしない で 。|Don't worry about what's in the past.
 - {過去[かこ]} 十年[じゅうねん] で 、 一番[いちばん] 暑[あつ]い 夏[なつ] に なった 。|It was the hottest summer of the past ten years.
 @ 未来|みらい
-- 百年後[ひゃくねんご] の {未来[みらい]} で は 、 どんな 乗[の]り物[もの] が 走[はし]って いる だろう 。|What kind of vehicles will be running in the future, a hundred years from now?
+- 百年後[ひゃくねんご] の {未来[みらい]} で は 、 どんな 乗[の]り物[もの] が 走[はし]って いる だろう 。|What will people be travelling in, a hundred years in the future?
 ! 未来 is the far-off or grand future. Your own plans and career are 将来.
 @ 可能性|かのうせい
 - 午後[ごご] は 雨[あめ] が 降[ふ]る {可能性[かのうせい]} が 高[たか]い 。|There's a strong possibility of rain this afternoon.
@@ -1201,7 +1200,7 @@
 - {皮膚[ひふ]} が 弱[よわ]い ので 、 日焼[ひや]け止[ど]め は 必[かなら]ず 塗[ぬ]ります 。|I've got sensitive skin, so I always put sun cream on.
 @ 心臓|しんぞう
 - 急[きゅう]に 走[はし]った ので 、 {心臓[しんぞう]} が どきどき して いる 。|I broke into a run and now my heart's pounding.
-! Only the organ. A kind heart or a broken heart is 心.
+! This is the organ. A kind heart or a broken heart is 心.
 @ 脳|のう
 - 寝[ね]て いる 間[あいだ] も 、 {脳[のう]} は 働[はたら]いて いる そう だ 。|Apparently your brain keeps working even while you're asleep.
 @ 息|いき
@@ -1306,7 +1305,7 @@
 @ 蒸す|むす
 - 野菜[やさい] は 、 {蒸[む]す} と 甘[あま]く なって おいしい 。|Vegetables turn sweet and delicious when you steam them.
 @ 炊く|たく
-- ご飯[はん] 、 {炊[た]いて} おいた よ 。|I've put the rice on, so it's all done.
+- ご飯[はん] 、 {炊[た]いて} おいた よ 。|I've cooked the rice, so it's ready.
 ! For rice, it's 炊く. Other food takes 煮る, 茹でる or 焼く, and making a whole meal is ご飯を作る.
 @ 焦げる|こげる
 - ちょっと 目[め] を 離[はな]したら 、 パン が {焦[こ]げて} しまった 。|I took my eyes off the toast for a second and it got burnt.
@@ -1326,7 +1325,7 @@
 - 今日[きょう] の お弁当[べんとう] 、 {おかず} は 何[なに] ？|What have you got with your rice in your packed lunch today?
 @ 香り|かおり
 - コーヒー の いい {香[かお]り} で 、 目[め] が 覚[さ]めた 。|I woke up to the lovely aroma of coffee.
-! 香り is always pleasant. 匂い can go either way, and a bad smell is written 臭い.
+! 香り is nearly always pleasant. 匂い can go either way, and a bad smell is written 臭い.
 @ 塩辛い|しおからい
 - この 漬物[つけもの] は {塩辛[しおから]くて} 、 ご飯[はん] が 進[すす]む 。|These pickles are so salty they make you want more and more rice.
 ! In the Tokyo area people usually say しょっぱい when they're talking.
@@ -1370,7 +1369,7 @@
 @ 蛇口|じゃぐち
 - {蛇口[じゃぐち]} を しっかり 閉[し]めない と 、 水[みず] が もったいない よ 。|Turn the tap off properly or you'll waste water.
 @ ほうき|ほうき
-- 玄関[げんかん] は 、 掃除機[そうじき] より {ほうき} の ほう が 早[はや]い 。|A broom's quicker than the vacuum cleaner for the front step.
+- 玄関[げんかん] は 、 掃除機[そうじき] より {ほうき} の ほう が 早[はや]い 。|A broom's quicker than the vacuum cleaner for the entrance hall.
 @ 雑巾|ぞうきん
 - こぼれた 牛乳[ぎゅうにゅう] を {雑巾[ぞうきん]} で 拭[ふ]いた 。|I wiped up the spilt milk with a floor cloth.
 @ 掃く|はく
@@ -1497,7 +1496,7 @@
 @ 根|ね
 - この 木[き] は 、 {根[ね]} が 深[ふか]い ので 倒[たお]れにくい 。|This tree has deep roots, so it doesn't blow over easily.
 @ 芽|め
-- 一週間[いっしゅうかん] で 、 朝顔[あさがお] の {芽[め]} が 出[で]た 。|The morning glories came up within a week.
+- 一週間[いっしゅうかん] で 、 朝顔[あさがお] の {芽[め]} が 出[で]た 。|The morning glories sprouted within a week.
 @ 畑|はたけ
 - 祖父[そふ] の {畑[はたけ]} で 取[と]れた トマト は 、 とても 甘[あま]い 。|The tomatoes from my grandfather's field are really sweet.
 @ 田んぼ|たんぼ
@@ -1624,7 +1623,7 @@
 - クイズ に 全部[ぜんぶ] {正解[せいかい]} する と 、 プレゼント が もらえる 。|If you get every quiz question right, you win a prize.
 - 傘[かさ] を 持[も]って きて {正解[せいかい]} だった ね 。|Bringing an umbrella was the right call, wasn't it?
 @ 間違い|まちがい
-- この 漢字[かんじ] 、 {間違[まちが]い} だ よ 。 点[てん] が 一[ひと]つ 足[た]りない 。|This kanji's a mistake. There's a dot missing.
+- この 書類[しょるい] 、 {間違[まちが]い} が 二[ふた]つ ある よ 。|There are two mistakes in this form.
 @ 化学|かがく
 - {化学[かがく]} の 授業[じゅぎょう] で 、 水[みず] を 電気[でんき] で 分[わ]ける 実験[じっけん] を した 。|In chemistry we did an experiment to split water using electricity.
 ! It sounds just like 科学, science. To be clear, people sometimes say ばけがく for chemistry.
@@ -1830,7 +1829,7 @@
 @ 鍛える|きたえる
 - 毎朝[まいあさ] 階段[かいだん] を 使[つか]って 、 足[あし] を {鍛[きた]えて} いる 。|I take the stairs every morning to strengthen my legs.
 @ 得点|とくてん
-- 後半[こうはん] に 入[はい]って 、 やっと 最初[さいしょ] の {得点[とくてん]} が 入[はい]った 。|The first goal finally came in the second half.
+- 後半[こうはん] に なって 、 やっと 最初[さいしょ] の {得点[とくてん]} が 入[はい]った 。|The first goal finally came in the second half.
 @ 決勝|けっしょう
 - あと 一[ひと]つ 勝[か]てば 、 {決勝[けっしょう]} だ 。|One more win and we're in the final.
 @ 引退|いんたい
@@ -1906,7 +1905,7 @@
 - 引[ひ]き出[だ]し の {奥[おく]} から 、 古[ふる]い 写真[しゃしん] が 出[で]て きた 。|An old photo turned up right at the back of the drawer.
 @ 端|はし
 - 危[あぶ]ない から 、 道[みち] の {端[はし]} を 歩[ある]いて 。|It's dangerous, so walk at the side of the road.
-! Chopsticks and a bridge are also はし, but the pitch is different: in Tokyo, chopsticks start high.
+! In Tokyo, 箸 (chopsticks) starts high. 端 and 橋 (bridge) sound alike until a particle follows: it stays high after 端 and drops after 橋.
 @ 辺り|あたり
 - この {辺[あた]り} に 、 コンビニ は ありません か 。|Is there a convenience store around here?
 @ 手前|てまえ
@@ -1998,7 +1997,7 @@
 @ ストレス|ストレス
 - {ストレス} が たまった とき は 、 大[おお]きな 声[こえ] で 歌[うた]う と いい 。|When stress builds up, it helps to sing at the top of your voice.
 @ イメージ|イメージ
-- 髪[かみ] を 切[き]った ら 、 {イメージ} が 変[か]わった ね 。|You look so different with your hair cut.
+- 髪[かみ] を 切[き]ったら 、 {イメージ} が 変[か]わった ね 。|You look so different with your hair cut.
 - 実際[じっさい] の 部屋[へや] は 、 {イメージ} と 全然[ぜんぜん] 違[ちが]った 。|The actual room was nothing like I'd pictured.
 @ アイデア|アイデア
 - 新[あたら]しい 商品[しょうひん] の {アイデア} を 、 みんな で 出[だ]し合[あ]った 。|We all threw in ideas for a new product.
@@ -2126,5 +2125,5 @@
 - {みっともない} から 、 電車[でんしゃ] の 中[なか] で けんか しないで 。|Don't argue on the train. It's embarrassing.
 ! It's about how things look to other people. If you feel shy or embarrassed yourself, say 恥ずかしい.
 @ とんでもない|とんでもない
-- 夜中[よなか] の 三時[さんじ] に 電話[でんわ] する なんて 、 {とんでもない} 人[ひと] だ 。|Ringing at three in the morning! What an outrageous person.
+- 夜中[よなか] の 三時[さんじ] に 電話[でんわ] する なんて 、 {とんでもない} 人[ひと] だ 。|Who rings at three in the morning? It's outrageous.
 - 「 ご迷惑[めいわく] でした か 。 」 「 いいえ 、 {とんでもない} です 。 」|"Was it a nuisance?" "No, not at all."
