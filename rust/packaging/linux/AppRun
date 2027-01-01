@@ -1,0 +1,26 @@
+#!/bin/sh
+# Starts Kakueki with the web engine, sound and dialogs that are inside this AppImage.
+here=${APPDIR:-$(dirname "$(readlink -f "$0")")}
+export APPDIR="$here" KAKUEKI_PACKAGE=appimage
+
+# Sound. The list of plugins is kept apart from the system's own, which may be a different version.
+cache=${XDG_CACHE_HOME:-$HOME/.cache}/@DATA_ID@
+mkdir -p "$cache" 2>/dev/null
+unset GST_PLUGIN_PATH GST_PLUGIN_PATH_1_0 GST_PLUGIN_SYSTEM_PATH GTK_PATH GTK_MODULES
+export GST_PLUGIN_SYSTEM_PATH_1_0="$here/usr/lib/gstreamer-1.0"
+export GST_PLUGIN_SCANNER_1_0="$here/usr/lib/gstreamer-1.0/gst-plugin-scanner"
+export GST_REGISTRY_1_0="$cache/sound-@VERSION@.bin"
+
+# Secure connections, pictures, settings for dialogs, and typing Japanese with IBus or Fcitx.
+export GIO_MODULE_DIR="$here/usr/lib/gio"
+export GDK_PIXBUF_MODULE_FILE="$here/usr/lib/loaders.cache"
+export GTK_IM_MODULE_FILE="$here/usr/lib/immodules.cache"
+export GSETTINGS_SCHEMA_DIR="$here/usr/share/glib-2.0/schemas"
+
+# Two paths inside the libraries were fixed when they were built: WebKit's helpers, and the list of certificates.
+# They now start from the folder the app is started in. Each of these folders points to the same helpers, and to where one kind of system keeps its certificates.
+for kind in debian fedora suse; do
+  [ -e "$here/at/$kind/ca.crt" ] && break
+done
+cd "$here/at/$kind" || exit 1
+exec "$here/usr/bin/@PROGRAM@" "$@"

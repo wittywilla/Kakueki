@@ -1,0 +1,40 @@
+{
+  "kakueki": {
+    "folder": "app",
+    "crate": "kakueki",
+    "product": "Kakueki",
+    "dataId": "app.kakueki.desktop",
+    "id": "app.kakueki.Kakueki",
+    "file": "Kakueki",
+    "generic": "Japanese Course",
+    "summary": "Learn Japanese, one station at a time",
+    "keywords": ["Japanese", "language", "learn", "kana", "hiragana", "katakana", "kanji", "JLPT", "日本語"],
+    "about": [
+      "Kakueki is a Japanese course that goes from your first kana to N1, like a train that stops at every station. It has lessons, reviews that adapt to your memory, stories, manga, listening, speaking and writing practice, and practice questions in the style of the JLPT.",
+      "Everything is inside the app. You don't need a server or an online account, and your progress stays on your computer. The recorded voice is a separate download of about 380 MB. Once you have it, you can study without the internet.",
+      "Kakueki is free and open source. There's no subscription and there are no ads.",
+      "This is an early test version. AI wrote the lessons, and no native speaker has checked them yet. They're still good practice, but from N2 up, work with a tutor as well."
+    ],
+    "replaces": { "deb": ["kakueki-desktop"] },
+    "pictures": [["home", "The map, with today's trip planned below"], ["lesson", "A question in a lesson"], ["manga", "A short manga with readings above the kanji"], ["write", "Writing practice with the stroke order shown"]]
+  },
+  "kakueki-lite": {
+    "folder": "lite",
+    "crate": "kakueki-lite",
+    "product": "Kakueki Lite",
+    "dataId": "app.kakueki.client",
+    "id": "app.kakueki.Lite",
+    "file": "Kakueki-Lite",
+    "generic": "Japanese Course",
+    "summary": "Opens your own Kakueki server",
+    "keywords": ["Japanese", "language", "learn", "kana", "kanji", "JLPT", "server", "日本語"],
+    "about": [
+      "Kakueki Lite opens a Kakueki server in a window of its own. Kakueki is a Japanese course that goes from your first kana to N1.",
+      "You need a server that you or someone you know runs. Your progress is kept on that server, so it's the same on all your devices. To study without a server, get Kakueki instead. You can have both.",
+      "Kakueki Lite is free and open source. There's no subscription and there are no ads.",
+      "This is an early test version. AI wrote the lessons, and no native speaker has checked them yet. They're still good practice, but from N2 up, work with a tutor as well."
+    ],
+    "replaces": {},
+    "pictures": [["home", "The map on a Kakueki server"], ["lesson", "A question in a lesson"]]
+  }
+}

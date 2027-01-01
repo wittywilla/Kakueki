@@ -1,0 +1,338 @@
+# Makes every Linux package of Kakueki and Kakueki Lite, then installs each one on clean systems and tries it (rust/packaging/linux/README.md).
+# It never publishes anything. The packages are kept with the run, for a person to download.
+name: linux-packages
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["rust/packaging/linux/**", ".github/workflows/linux-packages.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: linux-packages-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+env:
+  CARGO_TERM_COLOR: never
+  APPS: kakueki kakueki-lite
+
+jobs:
+  # Built on Ubuntu 22.04, because a Linux program needs a C library at least as new as the one it was built with. GitHub's own 22.04 machines stop in April 2027, so this is a container.
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: x64, os: ubuntu-24.04 }
+          - { arch: arm64, os: ubuntu-24.04-arm }
+    name: build ${{ matrix.arch }}
+    runs-on: ${{ matrix.os }}
+    container: ubuntu:22.04
+    timeout-minutes: 90
+    env:
+      ARCH: ${{ matrix.arch }}
+      DEBIAN_FRONTEND: noninteractive
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Get what it needs
+        run: |
+          apt-get update
+          apt-get install -y --no-install-recommends ca-certificates curl git build-essential pkg-config file xz-utils \
+            libwebkit2gtk-4.1-dev libxdo-dev librsvg2-dev libssl-dev \
+            patchelf squashfs-tools libglib2.0-bin libglib2.0-dev librsvg2-common glib-networking ibus-gtk3 fcitx5-frontend-gtk3 \
+            gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-pulseaudio gstreamer1.0-alsa
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Get Rust
+        run: |
+          curl --proto '=https' --tlsv1.2 -sSf https://sh.rustup.rs | sh -s -- -y --profile minimal --default-toolchain 1.95.0
+          echo "${CARGO_HOME:-$HOME/.cargo}/bin" >> "$GITHUB_PATH"
+          git config --global --add safe.directory '*'
+      - name: Prepare the course
+        working-directory: rust
+        run: npm ci && npm run course
+      # The real program, and one that the tests can get into. The second is never kept as something to download by itself.
+      - name: Build the programs
+        working-directory: rust
+        run: |
+          for app in $APPS; do
+            cargo build --locked --release -p "$app" --features tauri/custom-protocol
+            cargo build --locked --release -p "$app" --features drive,tauri/custom-protocol --target-dir target/drive
+          done
+      - name: Lay out the files
+        run: |
+          for app in $APPS; do
+            node rust/packaging/linux/tree.mjs --app "$app" --program "rust/target/release/$app" --out "trees/release/$app"
+            node rust/packaging/linux/tree.mjs --app "$app" --program "rust/target/drive/release/$app" --out "trees/test/$app"
+          done
+          tar -cf trees.tar trees
+      - name: Make the .deb and AppImage
+        run: |
+          for build in release test; do for app in $APPS; do
+            node rust/packaging/linux/pack.mjs --kind deb --app "$app" --arch "$ARCH" --tree "trees/$build/$app" --out "packages/$build"
+            node rust/packaging/linux/appimage.mjs --app "$app" --arch "$ARCH" --tree "trees/$build/$app" --out "packages/$build"
+          done; done
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: trees-${{ matrix.arch }}
+          path: trees.tar
+          if-no-files-found: error
+          retention-days: 3
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: packages-${{ matrix.arch }}-deb
+          path: packages
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  # Nothing is compiled here, so one kind of machine can pack for both processors. Flatpak and Snap want the real one.
+  pack:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { kind: rpm, arch: x64, os: ubuntu-24.04, image: "fedora:44" }
+          - { kind: rpm, arch: arm64, os: ubuntu-24.04, image: "fedora:44" }
+          - { kind: arch, arch: x64, os: ubuntu-24.04, image: "archlinux/archlinux:base-devel" }
+          - { kind: arch, arch: arm64, os: ubuntu-24.04, image: "archlinux/archlinux:base-devel" }
+          - { kind: flatpak, arch: x64, os: ubuntu-24.04, image: "ghcr.io/flathub-infra/flatpak-github-actions:gnome-51" }
+          - { kind: flatpak, arch: arm64, os: ubuntu-24.04-arm, image: "ghcr.io/flathub-infra/flatpak-github-actions:gnome-51" }
+    name: ${{ matrix.kind }} ${{ matrix.arch }}
+    runs-on: ${{ matrix.os }}
+    container:
+      image: ${{ matrix.image }}
+      options: --privileged
+    timeout-minutes: 45
+    env:
+      ARCH: ${{ matrix.arch }}
+      KIND: ${{ matrix.kind }}
+    defaults:
+      run:
+        shell: bash
+    steps:
+      - name: Get what it needs
+        run: |
+          case "$KIND" in
+            rpm) dnf install -y -q rpm-build tar git-core ;;
+            arch) pacman -Syu --noconfirm --noprogressbar git ;;
+          esac
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: trees-${{ matrix.arch }}
+      - name: Pack
+        run: |
+          tar -xf trees.tar && rm trees.tar
+          cat > pack.sh <<'S'
+          set -eu
+          for build in release test; do for app in $APPS; do
+            if [ $build = test ]; then export KAKUEKI_TEST_PACKAGE=1; else unset KAKUEKI_TEST_PACKAGE; fi
+            "$NODE" rust/packaging/linux/pack.mjs --kind "$KIND" --app "$app" --arch "$ARCH" --tree "trees/$build/$app" --out "packages/$build"
+          done; done
+          S
+          NODE=$(command -v node); export NODE
+          # makepkg refuses to run as the administrator.
+          if [ "$KIND" = arch ]; then useradd -m builder; chown -R builder .; setpriv --reuid builder --regid builder --init-groups env HOME=/home/builder bash pack.sh; else bash pack.sh; fi
+      - name: See if each package says it's for the right processor
+        if: matrix.kind == 'arch'
+        run: |
+          want=$([ "$ARCH" = arm64 ] && echo aarch64 || echo x86_64)
+          for f in packages/*/*.pkg.tar.zst; do bsdtar -xOf "$f" .PKGINFO | grep -x "arch = $want"; done
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: packages-${{ matrix.arch }}-${{ matrix.kind }}
+          path: packages
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  # Snapcraft builds for the system it's on, so this is the system the snap is based on.
+  snap:
+    needs: build
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { arch: x64, os: ubuntu-26.04 }
+          - { arch: arm64, os: ubuntu-26.04-arm }
+    name: snap ${{ matrix.arch }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 45
+    env:
+      ARCH: ${{ matrix.arch }}
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: trees-${{ matrix.arch }}
+      - name: Pack
+        run: |
+          tar -xf trees.tar && rm trees.tar
+          sudo snap install snapcraft --classic
+          for build in release test; do for app in $APPS; do
+            sudo env "PATH=$PATH:/snap/bin" node rust/packaging/linux/pack.mjs --kind snap --app "$app" --arch "$ARCH" --tree "trees/$build/$app" --out "packages/$build"
+          done; done
+          sudo chown -R "$(id -un)" packages
+      - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: packages-${{ matrix.arch }}-snap
+          path: packages
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+
+  # The names, texts and scripts, and whether every system still has what the packages ask for.
+  check:
+    needs: [build, pack, snap]
+    runs-on: ubuntu-26.04
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          pattern: packages-*
+          path: packages
+          merge-multiple: true
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: trees-x64
+      - name: Every package is there
+        run: |
+          ls packages/release
+          for app in Kakueki Kakueki-Lite; do for arch in x64 arm64; do for end in .deb .rpm .pkg.tar.zst .flatpak .snap -portable.AppImage; do
+            found=$(find packages/release -name "$app-[0-9]*-linux-$arch$end" | wc -l); [ "$found" -eq 1 ] || { echo "::error::$app $arch $end: found $found"; exit 1; }
+          done; done; done
+          (cd packages/release && echo '| File | Size |' && echo '|---|---|' && for f in *; do echo "| $f | $(($(stat -c %s "$f") / 100000))e-1 MB |" | sed -E 's/([0-9]*)([0-9])e-1/\1.\2/; s/\| \./| 0./'; done) >> "$GITHUB_STEP_SUMMARY"
+      - name: Look over the texts and scripts
+        run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq desktop-file-utils appstream lintian shellcheck
+          tar -xf trees.tar
+          for app in $APPS; do
+            desktop-file-validate "trees/release/$app"/usr/share/applications/*.desktop
+            appstreamcli validate --explain "trees/release/$app"/usr/share/metainfo/*.xml
+          done
+          shellcheck -s sh rust/packaging/linux/AppRun rust/packaging/linux/test/*.sh
+          # Advice for packages that go into Debian itself, so it's shown and doesn't stop anything.
+          lintian --no-tag-display-limit packages/release/*.deb || true
+      - name: Every system has what the packages ask for
+        run: |
+          for kind in deb rpm arch; do node rust/packaging/linux/pack.mjs --app kakueki --arch x64 --kind $kind --tree trees/release/kakueki --out recipes/out --work "recipes/$kind" --prepare; done
+          node rust/packaging/linux/test/names.mjs --work recipes
+
+  try:
+    needs: [build, pack]
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x64, arm64]
+        system:
+          # The oldest and the newest of each that's still looked after.
+          - { kind: deb, image: "ubuntu:22.04" }
+          - { kind: deb, image: "ubuntu:26.10" }
+          - { kind: deb, image: "debian:12" }
+          - { kind: deb, image: "debian:13" }
+          - { kind: rpm, image: "fedora:44" }
+          - { kind: rpm, image: "fedora:45" }
+          - { kind: rpm, image: "opensuse/leap:16.0" }
+          - { kind: rpm, image: "opensuse/leap:16.1" }
+          - { kind: rpm, image: "opensuse/tumbleweed" }
+          - { kind: rpm, image: "almalinux:10" }
+          - { kind: appimage, image: "ubuntu:22.04" }
+          - { kind: appimage, image: "ubuntu:26.10" }
+          - { kind: appimage, image: "debian:12" }
+          - { kind: appimage, image: "fedora:45" }
+          - { kind: appimage, image: "opensuse/tumbleweed" }
+        include:
+          - { arch: x64, system: { kind: deb, image: "linuxmintd/mint22-amd64" } }
+          - { arch: x64, system: { kind: arch, image: "archlinux/archlinux:base-devel" } }
+          - { arch: x64, system: { kind: appimage, image: "archlinux/archlinux:base-devel" } }
+          # Arch itself has no ARM version. Arch Linux ARM is a separate project, and this image of it is made by someone else again.
+          - { arch: arm64, system: { kind: arch, image: "menci/archlinuxarm" } }
+    name: ${{ matrix.system.kind }} on ${{ matrix.system.image }} ${{ matrix.arch }}
+    runs-on: ${{ matrix.arch == 'arm64' && 'ubuntu-24.04-arm' || 'ubuntu-24.04' }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: packages-${{ matrix.arch }}-${{ matrix.system.kind == 'appimage' && 'deb' || matrix.system.kind }}
+          path: packages
+      - name: Install it, try it, remove it
+        env:
+          KIND: ${{ matrix.system.kind }}
+          IMAGE: ${{ matrix.system.image }}
+          ARCH: ${{ matrix.arch }}
+        run: |
+          node=$(dirname "$(dirname "$(readlink -f "$(command -v node)")")"); failed=
+          for app in $APPS; do
+            docker run --rm --init --privileged --shm-size=1g -v "$PWD:/kakueki:ro" -v "$PWD/packages:/packages:ro" -v "$node:/node:ro" "$IMAGE" \
+              sh /kakueki/rust/packaging/linux/test/system.sh "$KIND" "$app" /packages "$ARCH" || failed="$failed $app"
+          done
+          if [ -n "$failed" ]; then echo "::error::Didn't work:$failed"; exit 1; fi
+
+  # These two need a whole machine.
+  try-sandboxed:
+    needs: [pack, snap]
+    strategy:
+      fail-fast: false
+      matrix:
+        arch: [x64, arm64]
+        kind: [flatpak, snap]
+        ubuntu: ["24.04", "26.04"]
+    name: ${{ matrix.kind }} on Ubuntu ${{ matrix.ubuntu }} ${{ matrix.arch }}
+    runs-on: ubuntu-${{ matrix.ubuntu }}${{ matrix.arch == 'arm64' && '-arm' || '' }}
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - uses: actions/download-artifact@9000827ccba6bdab643e8b6fd33ac0654aef8333 # v8.0.2
+        with:
+          name: packages-${{ matrix.arch }}-${{ matrix.kind }}
+          path: packages
+      - name: Install it, try it, remove it
+        env:
+          KIND: ${{ matrix.kind }}
+          ARCH: ${{ matrix.arch }}
+        run: |
+          failed=
+          for app in $APPS; do sh rust/packaging/linux/test/sandbox.sh "$KIND" "$app" "$PWD/packages" "$ARCH" || failed="$failed $app"; done
+          if [ -n "$failed" ]; then echo "::error::Didn't work:$failed"; exit 1; fi
