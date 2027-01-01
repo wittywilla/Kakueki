@@ -22,6 +22,17 @@ Keep the server computer awake while other devices use it.
 
 Double-click `start.command`. A Terminal window opens and shows the server's address. Keep it open, and press Control-C to stop.
 
+The first time, macOS may say it can't check the file, because Kakueki isn't signed with Apple yet. Close the message, open **System Settings > Privacy & Security**, scroll down and choose **Open Anyway**. You only do this once for each version you download.
+
+To skip that step, download and start Kakueki from Terminal instead. Put the version you want in the first line:
+
+```bash
+V=0.1.0-alpha
+curl -fLO "https://github.com/wittywilla/Kakueki/releases/download/v$V/kakueki-$V.zip"
+unzip -q "kakueki-$V.zip"
+"./Kakueki-$V/start.command"
+```
+
 If macOS won't open the file, open Terminal, type `sh ` with a space after it, drag `start.sh` into the window and press Return.
 
 To install Node, use the installer from nodejs.org, or Homebrew:
@@ -261,7 +272,9 @@ If the server can't reach the internet, download the `kakueki-voice` file from t
 
 **Extra voices and speech recognition** are optional. Extra voices let you choose who's speaking, and can say lines you've added to the lessons yourself. Speech recognition gives **Say this** a second opinion. Without it, you're still graded, and can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
 
-From the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
+**On a Mac,** go to **Settings > Manage this server**, and press **Get it** beside each one. The server downloads it, checks it and unpacks it. Then press **Restart Kakueki**. Do it this way rather than in a browser: macOS marks files that a browser downloads, and would stop every program inside them one at a time.
+
+**On Windows and Linux,** from the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
 
 1. Unpack both files. On Windows, the voices file may need [7-Zip](https://www.7-zip.org). On Linux, use `7z x` and `unzip`.
 2. Put the two folders you get in the `voice` folder inside the Kakueki folder. If there isn't one, make it. It should look like this, though the name of the voices folder depends on your system:
@@ -275,10 +288,6 @@ From the [releases page](https://github.com/wittywilla/Kakueki/releases), downlo
 
 3. Start Kakueki again. After a minute, its window says "Natural voice (VOICEVOX) is ready" and "Speech recognition (whisper.cpp) is ready".
 
-**On a Mac,** macOS blocks programs from the internet that Apple hasn't checked, and these haven't been. If you trust the files, allow just this folder: open Terminal in the Kakueki folder and run the command below, then start Kakueki again.
-
-```bash
-xattr -dr com.apple.quarantine voice
-```
+If you've already added the files on a Mac with a browser, Kakueki leaves them alone, so you don't get a row of warnings. Use the buttons above instead, and then delete the old folders from `voice`.
 
 **On Windows,** speech recognition needs Microsoft's [Visual C++ Redistributable](https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist). Many computers already have it.

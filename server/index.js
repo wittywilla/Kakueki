@@ -10,7 +10,7 @@ import { loadContent, pack, CONTENT, LEVELS } from './content.js';
 import { problems, readMoves, applyMoves, spokenIds } from './course.js';
 import { review } from './fsrs.js';
 import { progress } from './progress.js';
-import { findEngines, startEngines } from './engines.js';
+import { findAll, startEngines } from './engines.js'; import { createExtras } from './extras.js';
 import { createVoice } from './voice.js';
 import { createRecordings } from './recordings.js';
 import { createListening } from './listening.js';
@@ -33,10 +33,12 @@ const CSP = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
 const LISTENING = JSON.parse(readFileSync(join(ROOT, 'server/listening.json'), 'utf8'));
+const EXTRAS = JSON.parse(readFileSync(join(ROOT, 'server/extras.json'), 'utf8'));
 const VOICE_FILE = (f => existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null)(join(ROOT, 'server/voice-file.json'));
-export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github, voiceFile = VOICE_FILE, listeningSpec = LISTENING } = {}) {
+export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github, voiceFile = VOICE_FILE, listeningSpec = LISTENING, extrasSpec = EXTRAS, held = [] } = {}) {
   if (dataDir !== ':memory:' && finishRestore(dataDir)) console.log('The backup is restored.');
   const listening = createListening({ dirs: [join(dataDir, 'listening'), join(ROOT, 'voice/listening')], spec: listeningSpec });
+  const extras = createExtras({ dir: join(dataDir, 'engines'), spec: extrasSpec });
   const recordings = createRecordings({ dirs: [join(dataDir, 'recordings'), join(ROOT, 'voice')], file: voiceFile }), voice = createVoice({ ttsUrl: ttsUrl.replace(/\/$/, ''), sttUrl: sttUrl.replace(/\/$/, ''), dataDir, recordings });
   const db = openDb(dataDir), saved = join(dataDir, 'last-good-course.json'); const lessons = dataDir === ':memory:' ? null : createLessons(dataDir, contentDir); let content, gz, moves = new Map(), courseError = null;
   // A course edit goes live only if it is sound. Otherwise the last good course stays up, so a typo can never stop anyone studying.
@@ -101,7 +103,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     };
   }
 
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const routes = {
@@ -283,8 +285,9 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
 
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
   keepLog(); const port = +(process.env.PORT || 4649), asked = process.env.HOST;
-  const { tts, stt } = process.env.VOICE_ENGINES === '0' ? {} : findEngines(join(ROOT, 'voice')), mine = { tts: process.env.TTS_URL === undefined && tts, stt: process.env.STT_URL === undefined && stt };
-  const app = createApp({ dataDir: process.env.DATA_DIR || undefined, allowSignup: process.env.ALLOW_SIGNUP === '1', secureCookie: process.env.SECURE_COOKIE === '1', ttsUrl: process.env.TTS_URL ?? (mine.tts?.url || ''), sttUrl: process.env.STT_URL ?? (mine.stt?.url || ''), contentDir: process.env.CONTENT_DIR || undefined, watchContent: true });
+  const { tts, stt, held = [] } = process.env.VOICE_ENGINES === '0' ? {} : findAll([join(process.env.DATA_DIR || join(ROOT, 'data'), 'engines'), join(ROOT, 'voice')]), mine = { tts: process.env.TTS_URL === undefined && tts, stt: process.env.STT_URL === undefined && stt };
+  const app = createApp({ dataDir: process.env.DATA_DIR || undefined, allowSignup: process.env.ALLOW_SIGNUP === '1', secureCookie: process.env.SECURE_COOKIE === '1', ttsUrl: process.env.TTS_URL ?? (mine.tts?.url || ''), sttUrl: process.env.STT_URL ?? (mine.stt?.url || ''), contentDir: process.env.CONTENT_DIR || undefined, watchContent: true, held });
+  if (held.length) console.log(`macOS is holding back: ${held.join(', ')}. Kakueki left it alone, so you don't get a row of warnings. Get it from the server page in Settings instead, and there's nothing to approve.`);
   const { server, content } = app, host = app.admin?.host(asked) ?? (asked || '127.0.0.1'); startEngines(mine); app.admin?.start();
   server.listen(port, host, () => { console.log(`Kakueki is running at http://${host === '0.0.0.0' ? 'localhost' : host}:${port}  (${content.items.length} items, ${content.stations.length} stations, ${content.journeys.length} stories and quests)`); app.admin?.greet(); });
 }
