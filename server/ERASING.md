@@ -107,7 +107,7 @@ There are two copies, and Settings shows three buttons. The first two are about 
 2. **Delete my account on …** deletes the account there. The device then disconnects, and keeps its progress.
 3. **Erase everything on this device**, or in the desktop app **Delete my account on this computer**, is the device's own `POST erase`. It disconnects, and the server's copy stays.
 
-Where the account has parental controls, the PIN is needed on the side that changes.
+Where there are parental controls, the PIN is needed on the side that changes. Controls a device borrowed from its server stay when it's reset, and go when everything on the device is erased.
 
 ## Without a server
 

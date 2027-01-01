@@ -14,7 +14,8 @@ export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {
     get link() { return get(u, 'link'); }, setLink: l => set(u, 'link', l), counts: () => inner.counts(u), row: (tab, key) => inner.rowAt(u, tab, key), backup: (id, how) => keepCopy(u, id, how),
     events: () => sql('SELECT n, event FROM outbox WHERE user=? ORDER BY n').all(u).map(r => ({ ...JSON.parse(r.event), n: r.n })), setEvent: ({ n, ...e }) => sql('UPDATE outbox SET event=? WHERE n=?').run(JSON.stringify(e), n), dropEvent: e => sql('DELETE FROM outbox WHERE n=?').run(e.n),
     touched: list => [...new Map(list.flatMap(e => e.touched).map(t => [t.join('\n'), t])).values()],
-    put(tab, r) { if (tab === 'settings') return sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(r), u); if (tab === 'exams') this.drop(tab, EXAM(r)); const c = TRACKED[tab][1].split(','); sql(`INSERT OR REPLACE INTO ${tab}(user,${c}) VALUES(?${',?'.repeat(c.length)})`).run(u, ...c.map(k => plain(r[k]))); },
+    family: told => controls.hear(u, told),
+    put(tab, r, guards = []) { if (tab === 'settings') return sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(controls.arrive(u, guards, JSON.parse(fresh(u).settings), r)), u); if (tab === 'exams') this.drop(tab, EXAM(r)); const c = TRACKED[tab][1].split(','); sql(`INSERT OR REPLACE INTO ${tab}(user,${c}) VALUES(?${',?'.repeat(c.length)})`).run(u, ...c.map(k => plain(r[k]))); },
     drop: (tab, key) => sql(`DELETE FROM ${tab} WHERE user=? AND ${where(tab)}`).run(u, ...key.split('\n')), clear() { for (const t of Object.keys(TRACKED)) sql(`DELETE FROM ${t} WHERE user=?`).run(u); },
   });
   const courses = new Map(); // the customized lessons of the server each person is connected to

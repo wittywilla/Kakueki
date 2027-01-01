@@ -41,11 +41,12 @@ Body: `{ copy, now, events, pull }`. At most 4 MB, 500 events and 60 requests a 
 - `now`: the device's clock as it sends.
 - `pull`: null to send only, or `{ since, touched }`. `since` is the `seq` from last time, or 0 for everything. `touched` lists `[table, key]` for each row the device changed itself, at most 20,000.
 
-Answer: `{ copy, done, refused, rows, gone, seq, more, counts, course, name, version, now }`.
+Answer: `{ copy, done, refused, rows, gone, seq, more, counts, course, controls, name, version, now }`.
 - `done`: ids that are saved, now or before. `refused`: `[{ id, why }]` for ones that can never be saved. `why` is `unknown` (a kind this server doesn't have) or `bad`.
 - `rows`: `{ table: [row, …] }` as they are now. `gone`: `[[table, key], …]` that don't exist.
 - `seq`, `more`: where this page of changes ends, and whether there are more.
 - `counts`: how many rows each table has, only when `more` is false.
+- `controls`: the account's parental controls, without anything secret. `server/PARENTAL.md` says what a device does with them. Its own controls only ever get stricter.
 - `course`: the tag of the customized course this person follows, or `''` for the one everybody has.
 
 Everything in one request is one transaction.
@@ -65,14 +66,14 @@ Items, stories and endings this server doesn't know are kept if they look right 
 | Kind | Rule |
 |---|---|
 | `reviews` | One already saved is skipped. If all the new ones for a card are at or after its `last`, they're applied in order as usual. If one is older, see "Late answers". |
-| `known` | Only things without a card. |
+| `known` | Only things without a card. `bad` if parental controls lock the level. |
 | `tap` | The day counts. |
 | `writing` | The newest row wins. |
 | `scenes`, `journeys` | As the route does, with `last` never going back. |
 | `exam` | Marked again here if this server has all the questions. Otherwise `body.result` is checked like an export and kept. One with the same level, time and seconds is skipped. |
 | `express/finish` | `body.run` is the race as it was drawn: `{ scope, questions, input, pace }`. The server decides the result itself. Without the lesson it's refused as `bad`, and the answers are still saved. A race run on a device never gets a place on the leaderboard. |
 | `buy` | Nothing if it's owned already. Otherwise it costs its price, or whatever points are left if that's less. It's never refused for points. |
-| `settings` | For each setting, the newest `at` wins (`setting_times(user, key, ts)`). |
+| `settings` | For each setting, the newest `at` wins (`setting_times(user, key, ts)`). What parental controls lock is left out, unless the PIN was just given. |
 
 Streak rewards and the daily goal are worked out after each event, from everything that's saved. Two devices with 10 answers each on the same day make a goal of 20 together, once.
 
@@ -96,7 +97,7 @@ Two editions have the same local routes: the phone apps (`mobile/inside`, Indexe
 - `POST sync/in`: the server's answer. Rows are applied only if nothing new was added meanwhile. Otherwise the same question is asked again.
 - `POST sync/take`: `{ rev, link, pages, keep, id }` replaces everything on the device with the server's answers from `since: 0`, in one transaction. `rev` must still match, or it's 409. `keep` is `backup`, `skip` (a repair) or `wipe` (after a reset, when older backups go too).
 - `POST sync/use`: the customized lessons to use, or `{ tag: '' }` for the app's own.
-- `POST sync/undo`: puts a backup back.
+- `POST sync/undo`: puts a backup back. With parental controls, it needs the PIN.
 
 An event stays on the list until its rows have come back. One the server doesn't know (`unknown`) waits until the server has a new version, and its rows are left alone. One that's `bad` is dropped, and Settings says so. The link and the list are never in an export, and a restored file starts neither.
 

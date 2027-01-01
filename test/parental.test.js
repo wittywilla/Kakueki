@@ -23,7 +23,7 @@ test('the rules: choices, waiting times, and which of two sets is stricter', () 
 });
 test('everything a child shouldn\'t do is refused by the server itself, and learning never is', async t => {
   const { child } = await family(t), items = (await child('content')).body.items, words = items.filter(i => i.kind === 'vocab').map(i => i.id), day = new Date().toISOString().slice(0, 10);
-  for (const [path, body, lock] of [['logout', {}, 'account'], ['password', { key: K('password-2'), salt: SALT, next: K('mine') }, 'account'], ['recovery-code', { key: K('password-2'), recovery: K('mine') }, 'account'], ['join', { id: 'try-to-replace', how: 'replace', file: JSON.stringify(empty) }, 'restore'], ['known', { items: words.slice(0, 5) }, 'level'], ['report', { kind: 'idea', text: 'hello there' }, 'reports'], ['controls/change', { locks: [] }, 'controls'],
+  for (const [path, body, lock] of [['logout', {}, 'account'], ['password', { key: K('password-2'), salt: SALT, next: K('mine') }, 'account'], ['recovery-code', { key: K('password-2'), recovery: K('mine') }, 'account'], ['join', { id: 'try-to-replace', how: 'replace', file: JSON.stringify(empty) }, 'restore'], ['join', { id: 'try-to-go-back', how: 'undo', of: 'anything-1' }, 'restore'], ['known', { items: words.slice(0, 5) }, 'level'], ['report', { kind: 'idea', text: 'hello there' }, 'reports'], ['controls/change', { locks: [] }, 'controls'],
     ['settings', { level: 'N1' }, 'level'], ['settings', { theme: 'dark', speaking: 'never' }, 'speaking'], ['settings', { furigana: 'never' }, 'study'], ['settings', { lessons: 'original' }, 'level']]) pinned(await child(path, body), lock);
   for (const lock of [...ALWAYS, ...CHILD]) pinned(await child('controls/need', { lock }), lock); assert.equal((await child('controls/need', { lock: 'sound' })).status, 200, 'not chosen, so not locked');
   const s = (await child('state')).body; assert.equal(s.settings.theme, undefined, 'a change with something locked in it is refused whole'); assert.equal(s.cards.length, 0); assert.equal(s.controls.on, true); assert.equal(s.controls.open, 0);
@@ -84,6 +84,8 @@ test('a child can keep syncing, and only a grown-up can connect, disconnect or p
   const moves = [['sync/link', { link: null }, 'server'], ['sync/take', { link: { url: 'http://192.168.1.9:4649/' }, pages: [], keep: 'backup' }, 'server'], ['sync/undo', { id: 'some-backup' }, 'restore']]; for (const [p, body, lock] of moves) pinned(await child(p, body), lock);
   for (const [p, body] of [['sync/out', {}], ['carry', { url: 'http://example.com/', method: 'GET', path: '/api/status' }]]) assert.equal((await child(p, body)).status, 200, p); assert.equal((await child('sync')).status, 200);
   await child('controls/open', { key: PIN }); assert.equal((await child('sync/link', { link: null })).status, 200); assert.equal((await child('sync/undo', { id: 'some-backup' })).status, 404, 'past the lock');
+});
+test('a device can carry what it needs to meet a server, and never the way to turn controls off', () => {
   for (const r of ['GET /api/controls', 'POST /api/controls/on', 'POST /api/controls/open', 'POST /api/controls/stricter']) { assert.ok(CARRIED.has(r), r); assert.ok(readFileSync(new URL('../server/JOINING.md', import.meta.url), 'utf8').includes('`' + r + '`')); } assert.ok(!CARRIED.has('POST /api/controls/off'));
 });
 test('restoring an older copy of the whole server never turns controls off', async t => {

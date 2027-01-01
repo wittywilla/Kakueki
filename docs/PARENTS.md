@@ -20,7 +20,7 @@ These always need the PIN:
 - resetting progress, or replacing it with a saved copy
 - deleting the account, or the app's data
 - signing out, switching accounts, and changing the password or its recovery code
-- connecting to a server, changing it, or leaving it
+- connecting to a server, changing it, leaving it, or turning off auto-sync
 - adding lessons from outside
 - links that leave Kakueki, such as donations and reporting an issue on GitHub
 - the server's own pages, if your child uses the owner's account
@@ -35,7 +35,7 @@ You choose whether to lock these:
 | **Sound** | Turning the voice and sound effects on or off | No |
 | **Speaking practice** | Whether lessons ask for speaking, and the listening download | Yes |
 | **Reminders** | In the apps that have them | Yes |
-| **Sending reports** | Writing to the owner of your server | Yes |
+| **Sharing on the server** | Writing to its owner, and joining the Express leaderboard, which shows your child's name and best times | Yes |
 
 You can also hide harder stories, manga, conversations, radio and news. That goes by how hard the Japanese is. **It isn't an age rating.** Words, lessons and games aren't hidden.
 
@@ -59,17 +59,20 @@ After four wrong PINs, each further one means a wait: 1 minute, then 5, then 15,
 
 ## On a server
 
-The owner can turn controls on for anyone: open the server page, then **People**, then **Make this a child's account**. They follow the account to every device, and the server checks the PIN.
+The owner can turn controls on for anyone: open the server page, then **People**, then **Make this a child's account**. They follow the account to every device. A device that's already connected gets them the next time it syncs. Enter the PIN there once while it can reach the server. After that, the PIN works on that device offline too.
 
 Have your own account as the owner, and give your child another one. Keep your password to yourself, because it can turn off the controls.
 
-**If the device and the server both have controls,** everything that's locked on either one is locked on both. Each keeps its own PIN. If only one has them when you connect, the other gets them too, with the same PIN. Syncing, an older copy, or a restored backup of the server never turns them off.
+**If the device and the server both have controls,** everything that's locked on either one is locked on both. Each keeps its own PIN. If only one has them when you connect, the other gets them too, with the same PIN. To unlock something again, change it on the device and on the server. Syncing, an older copy, or a restored backup of the server never turns off controls you've set a PIN for on that device.
+
+**Change locked settings while the device is connected.** The PIN opens the server too. Offline, the server may not accept the change, and the setting goes back. Kakueki tells you when that could happen.
 
 ## What they can't stop
 
 - **Deleting the app.** That deletes its progress too. Your device's own family settings can prevent it.
 - **Someone with full use of a computer.** They can delete Kakueki's files, change them, or clear a browser's data.
 - **Another browser or device.** On a server, the controls are still there once your child signs in. A new account wouldn't have them, so keep **Let people create accounts** off.
+- **A server that's gone for good.** If controls came from a server and nobody ever entered the PIN on the device, only that server can check it. Save a copy with **Export my data**, then delete the app and install it again.
 - **Changing the clock.** On a device without a server, moving the clock forward skips the wait after wrong PINs. A longer PIN helps.
 - **An older backup of the whole phone.** If it was made before you turned controls on, restoring it brings back Kakueki without them.
 - **The app's own menu when a server doesn't answer.** An app may still let someone choose another server then. Progress on the first server is safe.

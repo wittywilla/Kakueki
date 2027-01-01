@@ -5,12 +5,12 @@ import { grade, strip } from './server/exam.js';
 import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
+import { digest } from '../secret.js';
+import { borrowed, fromServer, guess, isLocked, keepLocked, leaves, met, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../locks.js';
 import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT, KINDS } from './server/carried.js';
 import { event, left, newId, out, replace, take, KEY } from './server/follow.js';
 import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
-import { digest } from '../secret.js';
-import { guess, isLocked, keepLocked, leaves, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../locks.js';
 const DAY = 86400000, UNCHECKED = new Set(['settings', 'erase']);
 const SYNCED = ['cards', 'reviews', 'journeys', 'scenes', 'writing', 'wallet', 'exams', 'express'];
 export class Fail extends Error { constructor(status, msg, more) { super(msg); this.status = status; this.more = more; } }
@@ -40,6 +40,32 @@ export function createStudy({ course, about, file, store }) {
   const tapIn = (d, day) => { credit(d, 'tap:' + day, EARN.tap); rewards(d); };
   const scenes = d => { const o = {}; for (const r of d.rows('scenes')) (o[r.id] ??= {})[r.ending] = r.times; return o; };
 
+  // ---- parental controls: the same rules and answers as server/parental.js ----
+  // The PIN opens things for this page only, and only in memory, so opening the app again locks them.
+  let openTo = 0; const openFor = () => { const n = openTo - Date.now(); return n > 0 && n <= OPEN ? n : 0; }, HEX = /^[0-9a-f]{64}$/, SALT = /^[0-9a-f]{32}$/;
+  const need = (d, lock) => { if (isLocked(d.controls, lock) && !openFor()) throw new Fail(423, SAY.need, { need: 'pin', lock }); }, must = (body, ...keys) => { for (const k of keys) if (!(k === 'salt' ? SALT : HEX).test(body[k] || '')) throw new Fail(400, SAY.missing); };
+  const view = d => ({ ...show(d.controls, openFor(), Date.now()), ...(d.controls && { salt: d.controls.salt }), ...(d.controls?.code && openFor() > 0 && { codeHash: d.controls.code }) }), pinHash = key => digest('pin:' + key), codeHash = key => digest('code:' + key);
+  // A wrong guess has to be saved, so it's an answer and not an error, which would undo the whole turn. Null means the PIN was right.
+  function check(d, key) {
+    const c = d.controls; if (!c) throw new Fail(409, SAY.off); if (borrowed(c)) throw new Fail(409, SAY.ask, { borrowed: true }); const g = guess(c, Date.now()); if (g.wait) { d.set('controls', { ...c, ...g.next }); return new Fail(429, SAY.wait(g.wait), { wait: g.wait }); }
+    if (HEX.test(key || '') && pinHash(key) === c.pin) { if (c.wrong || c.until) d.set('controls', { ...c, wrong: 0, until: 0 }); return null; }
+    d.set('controls', { ...c, ...g.next }); const wait = waitLeft(g.next, Date.now()); return new Fail(403, wait ? SAY.wait(wait) : SAY.wrong(FREE + 1 - g.next.wrong), { wait });
+  }
+  const pick = (d, body) => d.set('controls', { ...d.controls, ...tidy({ locks: body.locks ?? d.controls.locks, most: body.most === undefined ? d.controls.most : body.most }) });
+  const control = {
+    'controls/on'(d, body) { must(body, 'salt', 'key'); const lent = borrowed(d.controls); if (d.controls && !lent) throw new Fail(409, SAY.on); const code = HEX.test(body.recovery || '') ? codeHash(body.recovery) : HEX.test(body.codeHash || '') ? body.codeHash : null; if (!code && !lent) throw new Fail(400, SAY.missing); d.set('controls', { salt: body.salt, pin: pinHash(body.key), code, ...(lent ? stricter(d.controls, body) : tidy(body)), by: 'self', since: Date.now(), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
+    'controls/need'(d, body) { need(d, String(body.lock)); return { ok: true, on: !!d.controls }; },
+    'controls/open'(d, body) { const no = check(d, body.key); if (no) return no; openTo = Date.now() + OPEN; return view(d); },
+    'controls/close'(d) { openTo = 0; return view(d); },
+    'controls/change'(d, body) {
+      if (!d.controls) throw new Fail(409, SAY.off); need(d, 'controls'); if (body.next === undefined) { pick(d, body); return view(d); }
+      must(body, 'salt', 'next'); const no = check(d, body.key); if (no) return no; d.set('controls', { ...d.controls, salt: body.salt, pin: pinHash(body.next), ...(HEX.test(body.recovery || '') && { code: codeHash(body.recovery) }) }); openTo = Date.now() + OPEN; return view(d);
+    },
+    'controls/off'(d, body) { const no = check(d, body.key); if (no) return no; d.set('controls', null); openTo = 0; return view(d); },
+    'controls/stricter'(d, body) { if (!d.controls) throw new Fail(409, SAY.off); pick(d, stricter(d.controls, body)); return view(d); },
+    'controls/forgot'(d, body) { must(body, 'code', 'salt', 'key', 'recovery'); if (!d.controls) throw new Fail(409, SAY.off); if (codeHash(body.code) !== d.controls.code) throw new Fail(403, SAY.code); d.set('controls', { ...d.controls, salt: body.salt, pin: pinHash(body.key), code: codeHash(body.recovery), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
+  };
+
   // A new version of the app may have renamed things. Where both names have a history, the stronger memory stays.
   async function carry(d) {
     for (const [a, b] of moves) {
@@ -57,35 +83,11 @@ export function createStudy({ course, about, file, store }) {
   const device = (d, answers, before) => ({
     get link() { return d.link; }, setLink: l => d.set('link', l), events: () => d.rows('out').sort((a, b) => a.n - b.n), setEvent: e => d.put('out', e), dropEvent: e => d.drop('out', e), touched: list => [...new Map(list.flatMap(e => e.touched).map(t => [t.join('\n'), t])).values()],
     row(tab, key) { if (tab === 'settings') return d.settings; if (tab === 'reviews') return answers.get(key); if (tab === 'exams') { const e = d.rows('exams').find(e => KEY.exams(e) === key); if (!e) return undefined; const { id, ...r } = e; return r; } return d.get(tab, ...key.split('\n')); },
-    put(tab, r) { if (tab === 'settings') return d.set('settings', r); if (tab === 'reviews') { if (answers.has(r.id)) d.again(r); else d.put(tab, r); return void answers.set(r.id, r); } d.put(tab, tab === 'exams' ? { id: d.rows('exams').find(e => KEY.exams(e) === KEY.exams(r))?.id ?? d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, ...r } : r); },
+    family(told) { const c = met(d.controls, told); if (c === d.controls) return false; d.set('controls', c); return true; },
+    put(tab, r, guards = []) { if (tab === 'settings') return d.set('settings', fromServer(d.controls, guards, d.settings, r)); if (tab === 'reviews') { if (answers.has(r.id)) d.again(r); else d.put(tab, r); return void answers.set(r.id, r); } d.put(tab, tab === 'exams' ? { id: d.rows('exams').find(e => KEY.exams(e) === KEY.exams(r))?.id ?? d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, ...r } : r); },
     drop(tab, key) { if (tab === 'reviews') { d.lose(key); return void answers.delete(key); } const r = tab === 'exams' ? d.rows('exams').find(e => KEY.exams(e) === key) : d.get(tab, ...key.split('\n')); if (r) d.drop(tab, r); },
     clear() { d.clear(SYNCED); answers.clear(); }, counts: () => Object.fromEntries(SYNCED.map(t => [t, t === 'reviews' ? d.count : d.rows(t).length])), backup(id, how) { if (before) d.keep([{ id, ts: Date.now(), how, file: before.file }, ...before.kept].slice(0, 3)); },
   });
-  // ---- parental controls: the same rules and answers as server/parental.js ----
-  // The PIN opens things for this page only, and only in memory, so opening the app again locks them.
-  let openTo = 0; const open4 = () => { const n = openTo - Date.now(); return n > 0 && n <= OPEN ? n : 0; }, HEX = /^[0-9a-f]{64}$/, SALT = /^[0-9a-f]{32}$/;
-  const need = (d, lock) => { if (isLocked(d.controls, lock) && !open4()) throw new Fail(423, SAY.need, { need: 'pin', lock }); }, must = (body, ...keys) => { for (const k of keys) if (!(k === 'salt' ? SALT : HEX).test(body[k] || '')) throw new Fail(400, SAY.missing); };
-  const view = d => ({ ...show(d.controls, open4(), Date.now()), ...(d.controls && { salt: d.controls.salt }), ...(d.controls?.code && open4() > 0 && { codeHash: d.controls.code }) }), pinHash = key => digest('pin:' + key), codeHash = key => digest('code:' + key);
-  // A wrong guess has to be saved, so it's an answer and not an error, which would undo the whole turn. Null means the PIN was right.
-  function check(d, key) {
-    const c = d.controls; if (!c) throw new Fail(409, SAY.off); const g = guess(c, Date.now()); if (g.wait) { d.set('controls', { ...c, ...g.next }); return new Fail(429, SAY.wait(g.wait), { wait: g.wait }); }
-    if (HEX.test(key || '') && pinHash(key) === c.pin) { if (c.wrong || c.until) d.set('controls', { ...c, wrong: 0, until: 0 }); return null; }
-    d.set('controls', { ...c, ...g.next }); const wait = waitLeft(g.next, Date.now()); return new Fail(403, wait ? SAY.wait(wait) : SAY.wrong(FREE + 1 - g.next.wrong), { wait });
-  }
-  const choose = (d, body) => d.set('controls', { ...d.controls, ...tidy({ locks: body.locks ?? d.controls.locks, most: body.most === undefined ? d.controls.most : body.most }) });
-  const control = {
-    'controls/on'(d, body) { must(body, 'salt', 'key'); if (d.controls) throw new Fail(409, SAY.on); const code = HEX.test(body.recovery || '') ? codeHash(body.recovery) : HEX.test(body.codeHash || '') ? body.codeHash : null; if (!code) throw new Fail(400, SAY.missing); d.set('controls', { salt: body.salt, pin: pinHash(body.key), code, ...tidy(body), by: 'self', since: Date.now(), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
-    'controls/need'(d, body) { need(d, String(body.lock)); return { ok: true, on: !!d.controls }; },
-    'controls/open'(d, body) { const no = check(d, body.key); if (no) return no; openTo = Date.now() + OPEN; return view(d); },
-    'controls/close'(d) { openTo = 0; return view(d); },
-    'controls/change'(d, body) {
-      if (!d.controls) throw new Fail(409, SAY.off); need(d, 'controls'); if (body.next === undefined) { choose(d, body); return view(d); }
-      must(body, 'salt', 'next'); const no = check(d, body.key); if (no) return no; d.set('controls', { ...d.controls, salt: body.salt, pin: pinHash(body.next), ...(HEX.test(body.recovery || '') && { code: codeHash(body.recovery) }) }); openTo = Date.now() + OPEN; return view(d);
-    },
-    'controls/off'(d, body) { const no = check(d, body.key); if (no) return no; d.set('controls', null); openTo = 0; return view(d); },
-    'controls/stricter'(d, body) { if (!d.controls) throw new Fail(409, SAY.off); choose(d, stricter(d.controls, body)); return view(d); },
-    'controls/forgot'(d, body) { must(body, 'code', 'salt', 'key', 'recovery'); if (!d.controls) throw new Fail(409, SAY.off); if (codeHash(body.code) !== d.controls.code) throw new Fail(403, SAY.code); d.set('controls', { ...d.controls, salt: body.salt, pin: pinHash(body.key), code: codeHash(body.recovery), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
-  };
 
   const mineOf = async d => sum(await rowsOf(d), course.lessons);
   // Everything here, in the shape carried.js combines.
@@ -170,7 +172,7 @@ export function createStudy({ course, about, file, store }) {
       if (!mine && thing.price) { if (w.points < thing.price) throw new Fail(400, `You need ${thing.price - w.points} more points.`); credit(d, 'buy:' + thing.id, -thing.price); }
       d.set('settings', { ...d.settings, [thing.type]: thing.id }); return { wallet: wallet(d), settings: d.settings };
     },
-    settings(d, body) { const set = Object.fromEntries(allowed(body)), next = { ...d.settings, ...set }, lock = body.synced !== true && settingLock(d.controls, d.settings, set); if (lock) need(d, lock); d.set('settings', body.synced === true && !open4() ? keepLocked(d.controls, d.settings, next) : next); return d.settings; },
+    settings(d, body) { const set = Object.fromEntries(allowed(body)), next = { ...d.settings, ...set }, lock = body.synced !== true && settingLock(d.controls, d.settings, set); if (lock) need(d, lock); d.set('settings', body.synced === true && !openFor() ? keepLocked(d.controls, d.settings, next) : next); return d.settings; },
     journeys(d, body) {
       if (!stories.has(body.id)) throw new Fail(404, 'No such story.'); const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0)), j = d.get('journeys', body.id), better = !j || best * Math.max(j.total, 1) >= j.best * Math.max(total, 1);
       d.put('journeys', { id: body.id, best: better ? best : j.best, total: better ? total : j.total, times: (j?.times || 0) + 1, last: Date.now() }); return { ok: true };
@@ -194,7 +196,7 @@ export function createStudy({ course, about, file, store }) {
       const was = await rowsOf(d), from = how === 'replace' ? nothing() : was, rows = combine(from, got, { moves });
       if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); if (how === 'replace') { d.clear(SYNCED); apart(d); }
       for (const [n, list] of Object.entries(rows)) { const had = new Set(from[n]); for (const r of list) if (!had.has(r)) d.put(n, r); }
-      const next = settle(d.settings, got.settings, rows.wallet, how === 'replace'); d.set('settings', open4() ? next : keepLocked(d.controls, d.settings, next)); return { ok: true, mine: sum(rows, course.lessons) };
+      const next = settle(d.settings, got.settings, rows.wallet, how === 'replace'); d.set('settings', openFor() ? next : keepLocked(d.controls, d.settings, next)); return { ok: true, mine: sum(rows, course.lessons) };
     });
   }
   const fixed = {

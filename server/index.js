@@ -125,7 +125,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const exported = user => ({ app: 'Kakueki', format: 1, version: VERSION, exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id), wallet: sql('SELECT key,amount,ts FROM wallet WHERE user=?').all(user.id) });
   const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, accounts, controls, lessonsOf: u => courseOf(u).stations.flatMap(s => s.lessons), sync: () => sync, left: u => desk?.apart(u) });
   const sync = createSync({
-    db, sql, tx, Fail, version: VERSION, name: () => admin?.name() || '', restored, run: (user, kind, body, at) => { synced = { at }; try { const fn = () => routes['POST /api/' + kind]({ user, body }); desk ? desk.log(user, kind, body, fn, at, body.zone) : fn(); } finally { synced = null; } },
+    db, sql, tx, Fail, version: VERSION, name: () => admin?.name() || '', restored, controls: controls.told, run: (user, kind, body, at, token) => { synced = { at }; try { const fn = () => routes['POST /api/' + kind]({ user, body, token }); desk ? desk.log(user, kind, body, fn, at, body.zone) : fn(); } finally { synced = null; } },
     course: user => { summary(); const { etag } = courseOf(user); return etag === told.plain ? '' : etag; }, courseFor: user => { const c = courseOf(user); return { course: slim(c, moves), content: c.json }; },
     line: async b => { const text = String(b.text || ''), kana = String(b.kana || ''); if (!text || text.length > 400 || kana.length > 60 || !KANA.test(kana)) throw new Fail(400, 'Nothing to read out.'); const said = await voice.speak({ text, kana, role: b.role, voice: 0, speed: 1 }).catch(() => { throw new Fail(404, 'There\'s no recording of this yet.'); }); return { type: said.type, data: said.body.toString('base64') }; },
   });
@@ -196,7 +196,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     // "I already know this": start with a month-long memory that the first review will confirm or correct.
     'POST /api/known': ({ user, body, token }) => {
-      if (!synced) controls.need(user, token, 'level'); // a device asks before it does this, so what it sends later has been allowed already
+      controls.need(user, token, 'level');
       // Large batches are spread over more weeks, so placing someone at N3 does not bury them in reviews.
       const now = clock(), items = Array.isArray(body.items) ? body.items : [], days = Math.max(17, Math.min(120, (body.of || items.length) / 20)); let n = 0;
       tx(() => { for (const id of items.slice(0, 5000)) if (either(user, id) && !sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) { saveCard(user.id, id, 'recognise', { s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; } });
@@ -230,12 +230,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       if (!w.owned.includes(thing.id) && thing.price) { if (w.points < thing.price && !synced) throw new Fail(400, `You need ${thing.price - w.points} more points.`); sql('INSERT INTO wallet VALUES(?,?,?,?)').run(user.id, 'buy:' + thing.id, Math.min(0, -Math.min(thing.price, w.points)), clock()); } // two devices may have spent the same points while they were apart
       const set = choose(user.id, { [thing.type]: thing.id }); return { wallet: wallet(user.id), settings: set };
     }),
-    'POST /api/settings': ({ user, body, token }) => {
-      const was = JSON.parse(user.settings); let set = Object.fromEntries(allowed(body));
-      // Locked settings never change through something that's synced. Anywhere else, they need the PIN.
-      if (synced || body.synced === true) { const kept = controls.keep(user, token, was, { ...was, ...set }); set = Object.fromEntries(Object.entries(set).filter(([k, v]) => JSON.stringify(kept[k]) === JSON.stringify(v))); } else controls.settings(user, token, was, set);
-      return tx(() => choose(user.id, set));
-    },
+    // What another device chose a while ago comes in without what's locked. Chosen here and now, it needs the PIN.
+    'POST /api/settings': ({ user, body, token }) => tx(() => { let set = Object.fromEntries(allowed(body)); if (synced || body.synced === true) set = controls.keep(user, token, {}, set); else controls.settings(user, token, JSON.parse(user.settings), set); return choose(user.id, set); }),
     'POST /api/journeys': ({ user, body }) => {
       if (!story(user, body.id)) throw new Fail(404, 'No such story.');
       const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0));

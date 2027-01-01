@@ -2,7 +2,7 @@
 // A PIN never reaches the server. Like a password, it arrives as a key worked out slowly on the device, and only a salted, memory-hard hash of that is kept.
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { hashKey, keyMatches } from './accounts.js';
-import { guess, isLocked, keepLocked, leaves, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../client/locks.js';
+import { borrowed, fromServer, guess, isLocked, keepLocked, leaves, met, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../client/locks.js';
 
 const KEY = /^[0-9a-f]{64}$/, SALT = /^[0-9a-f]{32}$/;
 export const TABLE = `CREATE TABLE IF NOT EXISTS controls(user INTEGER PRIMARY KEY REFERENCES users ON DELETE CASCADE, salt TEXT NOT NULL, pin TEXT NOT NULL, code TEXT, locks TEXT NOT NULL, most TEXT, "by" TEXT NOT NULL, since INTEGER NOT NULL, wrong INTEGER NOT NULL DEFAULT 0, until INTEGER NOT NULL DEFAULT 0)`;
@@ -21,15 +21,15 @@ export function createParental({ db, sql, Fail }) {
   const view = (user, token) => { const c = of(user.id); return { ...show(c, left(user.id, token), Date.now()), ...(c && { salt: c.salt }), ...(c?.code && left(user.id, token) > 0 && { codeHash: c.code }) }; }; // the hash of a code nobody could guess, so another device can keep the same one
   const count = (id, c) => { const g = guess(c, Date.now()); sql('UPDATE controls SET wrong=?, until=? WHERE user=?').run(g.next.wrong, g.next.until, id); if (g.wait) throw fail(429, SAY.wait(g.wait), { wait: g.wait }); return g; };
   async function check(user, key) {
-    const c = of(user.id); if (!c) throw new Fail(409, SAY.off); const g = count(user.id, c);
+    const c = of(user.id); if (!c) throw new Fail(409, SAY.off); if (borrowed(c)) throw fail(409, SAY.ask, { borrowed: true }); const g = count(user.id, c);
     if (!await keyMatches(key, c.pin)) { const wait = waitLeft(g.next, Date.now()); throw fail(403, wait ? SAY.wait(wait) : SAY.wrong(FREE + 1 - g.next.wrong), { wait }); }
     if (of(user.id)?.pin !== c.pin) throw new Fail(409, SAY.missing); // changed while this was being checked
     sql('UPDATE controls SET wrong=0, until=0 WHERE user=?').run(user.id);
   }
   // Turning controls on, by the person themselves or by the owner. It never takes the place of a PIN that's there.
   async function turnOn(id, body, by) {
-    must(body, 'salt', 'key'); if (of(id)) throw new Fail(409, SAY.on); const { locks, most } = tidy(body), code = KEY.test(body.recovery || '') ? codeHash(body.recovery) : by === 'self' && KEY.test(body.codeHash || '') ? body.codeHash : null; if (by === 'self' && !code) throw new Fail(400, SAY.missing);
-    const pin = await hashKey(body.key); if (!sql('INSERT OR IGNORE INTO controls(user,salt,pin,code,locks,most,"by",since) VALUES(?,?,?,?,?,?,?,?)').run(id, body.salt, pin, code, JSON.stringify(locks), most, by, Date.now()).changes) throw new Fail(409, SAY.on); shut(id);
+    must(body, 'salt', 'key'); const lent = borrowed(of(id)); if (of(id) && !lent) throw new Fail(409, SAY.on); const { locks, most } = lent ? stricter(of(id), body) : tidy(body), code = KEY.test(body.recovery || '') ? codeHash(body.recovery) : by === 'self' && KEY.test(body.codeHash || '') ? body.codeHash : null; if (by === 'self' && !code && !lent) throw new Fail(400, SAY.missing);
+    const pin = await hashKey(body.key); if (lent) sql("DELETE FROM controls WHERE user=? AND pin=''").run(id); if (!sql('INSERT OR IGNORE INTO controls(user,salt,pin,code,locks,most,"by",since) VALUES(?,?,?,?,?,?,?,?)').run(id, body.salt, pin, code, JSON.stringify(locks), most, by, Date.now()).changes) throw new Fail(409, SAY.on); shut(id);
   }
   const choose = (id, body) => { const c = of(id), t = tidy({ locks: body.locks ?? c.locks, most: body.most === undefined ? c.most : body.most }); sql('UPDATE controls SET locks=?, most=? WHERE user=?').run(JSON.stringify(t.locks), t.most, id); };
   const newPin = async (id, body, code) => { const pin = await hashKey(body.key); sql('UPDATE controls SET salt=?, pin=?, wrong=0, until=0' + (code === undefined ? '' : ', code=?') + ' WHERE user=?').run(...[body.salt, pin, ...(code === undefined ? [] : [code]), id]); shut(id); };
@@ -67,7 +67,12 @@ export function createParental({ db, sql, Fail }) {
       else if (body.do === 'change') choose(id, body); else if (body.do === 'pin') { must(body, 'salt', 'key'); await newPin(id, body); } else if (body.do === 'off') { sql('DELETE FROM controls WHERE user=?').run(id); shut(id); } else throw new Fail(400, SAY.missing);
       return { ok: true };
     },
-    allow: (id, token) => { if (of(id)) open.set(token, { user: id, until: Date.now() + OPEN }); }, // the PIN was given just before, on the page that sent them here
+    // For devices that sync with this server. Nothing here helps anyone guess the PIN.
+    told: id => { const c = of(id); return c ? { on: true, salt: c.salt, locks: c.locks, most: c.most, since: c.since } : { on: false }; },
+    // For the desktop app, which is the device. It hears from its server, and gives back whether anything changed.
+    hear(id, told) { const c = of(id), n = met(c, told); if (n === c) return false; sql('DELETE FROM controls WHERE user=?').run(id); if (n) sql('INSERT INTO controls(user,salt,pin,code,locks,most,"by",since,wrong,until) VALUES(?,?,?,?,?,?,?,?,?,?)').run(id, n.salt, n.pin, n.code, JSON.stringify(n.locks), n.most, n.by, n.since, n.wrong, n.until); return true; },
+    arrive: (id, guards, was, next) => fromServer(of(id), guards, was, next),
+    link: (user, token, was, link) => { if (leaves(was, link)) need(user, token, 'server'); },
     forget: token => open.delete(token),
   };
 }
