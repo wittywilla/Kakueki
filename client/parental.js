@@ -37,8 +37,10 @@ globalThis.kakuekiAskFirst = async lock => !!await askFirst(String(lock)); // fo
 const WHAT = { controls: 'change parental controls', reset: 'reset progress', delete: 'delete this', server: 'change which server is used', restore: 'bring back a saved copy', account: 'change or sign out of this account', import: 'add lessons from outside', links: 'open something outside Kakueki', level: 'change the level or course', study: 'change how studying works', sound: 'change the sound', speaking: 'change speaking practice', reminders: 'change reminders', reports: 'send a report' };
 // A dialog of its own, so it can sit on top of whatever asked for it.
 export function box(title, build, done) {
-  const back = document.activeElement, d = h('dialog.sheet.pinbox', { 'aria-label': title, onclick: e => e.target === d && d.close() }), close = () => d.close(); add(d, h('div.sheet-in', build(close)));
-  d.addEventListener('close', () => { d.remove(); if (back?.isConnected) back.focus?.({ preventScroll: true }); done?.(); }); document.body.append(d); d.showModal(); d.querySelector('input:not([type=checkbox])')?.focus(); return close;
+  const back = document.activeElement, d = h('dialog.sheet.pinbox', { 'aria-label': title, onclick: e => e.target === d && close() }); let over = false;
+  // Browsers hold back a dialog's own close event while the page is hidden, so this doesn't wait for it.
+  const end = () => { if (over) return; over = true; d.remove(); if (back?.isConnected) back.focus?.({ preventScroll: true }); done?.(); }, close = () => { d.close(); end(); }; add(d, h('div.sheet-in', build(close)));
+  d.addEventListener('close', end); document.body.append(d); d.showModal(); d.querySelector('input:not([type=checkbox])')?.focus(); return close;
 }
 const digits = s => s.normalize('NFKC').replace(/\D/g, '').slice(0, 8);
 let fields = 0;
