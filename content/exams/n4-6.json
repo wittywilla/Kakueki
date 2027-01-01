@@ -413,13 +413,13 @@
       "type": "grammar",
       "stem": "きのう、しゅくだいが（　）、先生に しかられました。",
       "options": [
-        "できなかったら",
+        "できなくても",
         "できなくて",
         "できなければ",
         "できるように"
       ],
       "answer": 1,
-      "explain": "できなくて gives the reason for what happened next. できなかったら and できなければ both mean \"if I can't\", but this has already happened."
+      "explain": "できなくて gives the reason for what happened next. できなければ means \"if I can't\", but this has already happened."
     },
     {
       "id": "n4f-l-31",
@@ -556,12 +556,12 @@
       "passage": "日本に 来て、はじめて コンビニで 買い物を した ときの ことです。わたしは おにぎりと お茶を レジに 持って 行きました。店の 人が、とても はやい 日本語で 何か 言いました。わたしは ぜんぜん わかりませんでしたが、もう 一度 聞くのは（１）、「はい」と 答えました。\n\nすると、店の 人は おにぎりを でんしレンジに 入れました。おにぎりは あつく なって いました。つぎの 日も、つぎの つぎの 日も、わたしは「はい」と 答えて、あつい おにぎりを（２）。\n\n一週間 後、日本人の 友だちに その 話を すると、友だちが 教えて くれました。店の 人は「おにぎり、あたためますか」と（３）。\n\n今は もう、「そのままで いいです」と 言えます。でも、寒い 日は、自分で「あたためて ください」と おねがいします。あつい おにぎりも、食べて みると、とても（４）。",
       "options": [
         "食べたがりました",
-        "食べる ことに しました",
+        "食べる ところでした",
         "食べた ことが ありません",
         "食べる ことに なりました"
       ],
       "answer": 3,
-      "explain": "They kept saying はい without understanding, so they ended up with hot rice balls: ことに なりました. ことに しました would mean they'd chosen it."
+      "explain": "They kept saying はい without understanding, so they ended up with hot rice balls: ことに なりました. ところでした means they nearly ate one but didn't."
     },
     {
       "id": "n4f-l-41",
@@ -989,11 +989,11 @@
       "script": [
         {
           "voice": "N",
-          "text": "二人が話しています。この人は、どうして自転車をやめましたか。"
+          "text": "二人が話しています。この人は、どうして自転車で会社に行くのをやめましたか。"
         },
         {
           "voice": "A",
-          "text": "あれ、今日も歩き？自転車、やめたの？"
+          "text": "あれ、今日も歩いて会社に行くの？自転車、やめたの？"
         },
         {
           "voice": "B",
@@ -1017,7 +1017,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、どうして自転車をやめましたか。"
+          "text": "この人は、どうして自転車で会社に行くのをやめましたか。"
         }
       ],
       "options": [
