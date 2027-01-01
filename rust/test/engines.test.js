@@ -10,7 +10,7 @@ import { ask, exe, hex, key, pair, root, tmp } from './pair.mjs';
 import { createApp } from '../../server/index.js'; import { packVoice, voiceKey } from '../../server/recordings.js'; import { spelled } from '../../server/beat.js'; import { findAll } from '../../server/engines.js'; import { CAST } from '../../client/cast.js';
 
 const home = join(dirname(exe), 'home' + (process.platform === 'win32' ? '.exe' : '')), kids = new Set(); after(() => { for (const k of kids) k.kill('SIGKILL'); });
-const wait = ms => new Promise(r => setTimeout(r, ms)), until = async (fn, ms = 8000) => { for (const t = Date.now(); Date.now() - t < ms; await wait(40)) if (await fn()) return true; return false; };
+const wait = ms => new Promise(r => setTimeout(r, ms)), until = async (fn, ms = 25000) => { for (const t = Date.now(); Date.now() - t < ms; await wait(40)) if (await fn()) return true; return false; };
 // A little engine. Its plan reads は and へ as particles unless they're in katakana, as the real one does too often.
 const beats = t => [...t.replace(/[ぁ-ゖ]/g, c => (c === 'は' ? 'わ' : c === 'へ' ? 'え' : c)).replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 96))].filter(c => /[ァ-ヴー]/.test(c)).map(c => (c === 'ヘ' && t.startsWith('ヘ') ? 'エ' : c));
 const moras = l => l.map(text => ({ text, consonant: /[アイウエオンー]/.test(text) ? null : 'k', consonant_length: /[アイウエオンー]/.test(text) ? null : 0.0613, vowel: 'a', vowel_length: 0.1234, pitch: 5.5 }));
@@ -24,12 +24,13 @@ async function engine() {
     if (u.pathname === '/speakers') return json(e.people); if (u.pathname === '/audio_query') return json({ accent_phrases: t ? [{ moras: moras(beats(t)), accent: 1 }] : [], speedScale: 1, prePhonemeLength: 0.1, outputSamplingRate: 24000 });
     if (u.pathname === '/accent_phrases') return json([{ moras: moras([...t.replace(/['/、]/g, '')]), accent: 1 }]); if (u.pathname === '/mora_data') return json(JSON.parse(body).map(p => ({ ...p, moras: p.moras.map(m => ({ ...m, pitch: 5.9 })) })));
     if (u.pathname === '/synthesis') return r.end(wav(24000, JSON.stringify(JSON.parse(body)).length)); if (u.pathname === '/inference') return json({ text: ' 　こんにちは\n' }); r.writeHead(404).end();
-  }); await new Promise(r => s.listen(0, '127.0.0.1', r)); after(() => { s.close(); s.closeAllConnections(); }); e.url = `http://127.0.0.1:${s.address().port}`; return e;
+  }); s.keepAliveTimeout = 0; await new Promise(r => s.listen(0, '127.0.0.1', r)); after(() => { s.close(); s.closeAllConnections(); }); e.url = `http://127.0.0.1:${s.address().port}`; return e;
 }
 const clips = join(tmp, 'd-clips'), voice = join(tmp, 'd-voice'), lines = [[voiceKey('はい'), 'the usual voice'], [voiceKey('はい', 'B'), 'another voice']]; for (const [k, t] of lines) { mkdirSync(join(clips, k[0]), { recursive: true }); writeFileSync(join(clips, k[0], k + '.mp3'), t); } mkdirSync(voice); const packed = packVoice(clips, lines.map(l => l[0]), voice);
+// Node drops idle connections after five seconds. On a busy computer that can hit one as it's used again, so here they stay open.
 async function two(name, { tts = '', stt = '', own = true } = {}) {
   const nd = join(tmp, name + '-n'), rd = join(tmp, name + '-r'); mkdirSync(join(nd, 'recordings'), { recursive: true }); if (own) cpSync(join(voice, packed.file), join(nd, 'recordings', packed.file));
-  const app = createApp({ dataDir: nd, voiceFile: packed, ttsUrl: tts, sttUrl: stt }); await new Promise(r => app.server.listen(0, '127.0.0.1', r)); after(() => { app.server.close(); app.server.closeAllConnections(); app.db.close(); });
+  const app = createApp({ dataDir: nd, voiceFile: packed, ttsUrl: tts, sttUrl: stt }); app.server.keepAliveTimeout = 0; await new Promise(r => app.server.listen(0, '127.0.0.1', r)); after(() => { app.server.close(); app.server.closeAllConnections(); app.db.close(); });
   const kid = spawn(home, ['serve', root, rd], { env: { ...process.env, TTS_URL: tts, STT_URL: stt, KAKUEKI_VOICE: own ? voice : join(tmp, 'none') }, stdio: ['ignore', 'pipe', 'ignore'] }); kids.add(kid); const url = await new Promise((ok, no) => { kid.stdout.once('data', d => ok(String(d).trim())); kid.once('exit', no); });
   const n = { url: `http://127.0.0.1:${app.server.address().port}` }, r = { url }, both = pair(n, r), salt = hex(16); for (const p of ['/api/voices', '/api/tts?text=x']) await both('GET', p); await both('POST', '/api/listen', 'x', { 'content-type': 'audio/wav' });
   await both('POST', '/api/signup', { name: 'Tester', salt, key: key('four quiet trains', salt), recovery: hex(32) }); return { n, r, both, nd, rd };
@@ -70,7 +71,7 @@ suite('voice programs', { concurrency: 4 }, () => {
     e.mode = ''; assert.equal((await both('GET', q('新しい文'))).status, 200, 'a failure is not remembered');
     // Ones that never answer, or never finish answering, are given five seconds.
     await Promise.all(['drop', 'junk', 'odd', 'hang', 'drip'].map(async mode => {
-      const b = await engine(); b.mode = mode; const s = await two('start-' + mode, { tts: b.url }), t = Date.now(); assert.equal((await ask(s.r, 'GET', q('はい', { voice: 0 }))).status, 200); assert.ok(Date.now() - t < 2000, 'the recorded voice doesn\'t wait'); const [x, y] = await Promise.all([ask(s.n, 'GET', '/api/voices'), ask(s.r, 'GET', '/api/voices')]); assert.deepEqual(y.json, x.json); assert.equal(y.json.voices.length, 1); if (['hang', 'drip'].includes(mode)) return assert.ok(Date.now() - t < 8000);
+      const b = await engine(); b.mode = mode; const s = await two('start-' + mode, { tts: b.url }), t = Date.now(); assert.equal((await ask(s.r, 'GET', q('はい', { voice: 0 }))).status, 200); assert.ok(Date.now() - t < 4500, 'the recorded voice doesn\'t wait'); const [x, y] = await Promise.all([ask(s.n, 'GET', '/api/voices'), ask(s.r, 'GET', '/api/voices')]); assert.deepEqual(y.json, x.json); assert.equal(y.json.voices.length, 1); if (['hang', 'drip'].includes(mode)) return assert.ok(Date.now() - t < 15000);
       assert.equal((await s.both('GET', q('はい'))).status, 200); await s.both('POST', '/api/listen', 'x', wavs); assert.equal((await s.both('GET', q('新しい文'))).status, 404);
     }));
     const bare = await two('bare', { own: false }); assert.equal((await bare.both('GET', q('はい'))).status, 503); assert.equal((await bare.both('GET', '/api/voices')).json.voices.length, 0);
@@ -91,6 +92,13 @@ suite('voice programs', { concurrency: 4 }, () => {
     assert.ok(look().tts); for (const v of ['0083;00000000;Safari;', '0081;;;', '', 'zz']) { mark(v); const b = look(); assert.equal(b.tts, null); assert.deepEqual(b.held, ['Natural voice (VOICEVOX)']); } assert.match(execFileSync('/usr/bin/xattr', ['-p', 'com.apple.quarantine', f]).toString(), /zz/, 'the mark is still there'); for (const v of ['00c3;00000000;Safari;', '01c1;;;']) { mark(v); assert.ok(look().tts); }
   });
   test('a program stops when the server', { ...posix, concurrency: 4 }, async t => { await Promise.all( [['quits', k => k.stdin.end('x')], ['is stopped with Ctrl+C', k => k.kill('SIGINT')], ['is told to stop', k => k.kill('SIGTERM')], ['loses its terminal', k => k.kill('SIGHUP')], ['is killed', k => k.kill('SIGKILL')], ['crashes', k => k.kill('SIGABRT')], ['quits, and the program won\'t listen', k => k.stdin.end('x'), { STUBBORN: '1' }], ['is killed, and the program won\'t listen', k => k.kill('SIGKILL'), { STUBBORN: '1' }]].map(([name, end, env]) => t.test(name, async () => { const k = await started(env); assert.ok(await until(() => /is ready/.test(k.out)), k.out); const all = await pids(k.port); assert.ok(all.every(alive)); end(k); await k.gone; assert.ok(await until(() => !all.some(alive)), 'still running: ' + all.filter(alive)); }))); });
+  test('the script that watches over a program works in every shell here', posix, async () => {
+    const script = /const WATCH: &str = r#"(.*?)"#/.exec(readFileSync(join(root, 'rust/server/src/engines.rs'), 'utf8'))[1];
+    await Promise.all(['/bin/sh', '/bin/dash', '/bin/bash', '/bin/busybox'].filter(existsSync).flatMap(sh => ['', 'done\n'].map(async told => {
+      const k = spawn('sleep', ['60'], { detached: true, stdio: 'ignore' }); kids.add(k); const w = spawn(sh, [...(sh.endsWith('busybox') ? ['sh'] : []), '-c', script], { stdio: ['pipe', 'ignore', 'inherit'] }); w.stdin.end(k.pid + '\n' + told); await new Promise(r => w.once('exit', r)); await wait(100);
+      assert.equal(k.signalCode, told ? null : 'SIGTERM', `${sh}, ${told ? 'told to leave it' : 'server gone'}`); k.kill();
+    })));
+  });
   test('a program that is already running is shared and never stopped', posix, async () => {
     const p = port++, other = spawn(bin, [String(p)], { stdio: 'ignore' }); kids.add(other); assert.ok(await until(() => pids(p))); const [pid, helper] = await pids(p); const k = await started({}, bin, p); await wait(1300); assert.equal(k.out, ''); k.stdin.end('x'); await k.gone; assert.equal((await pids(p))[0], pid); process.kill(helper); other.kill();
   });

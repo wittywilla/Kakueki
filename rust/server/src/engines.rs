@@ -225,8 +225,9 @@ impl Kid {
 }
 
 /// On a Mac and on Linux, a tiny shell script waits on a pipe from this server. The system closes the pipe when the server ends, even if it crashed or was killed, and the script then stops the program.
+/// No "--" before the number: dash, which is /bin/sh on Debian and Ubuntu, doesn't take it here.
 #[cfg(unix)] struct Guard(Child);
-#[cfg(unix)] const WATCH: &str = r#"trap '' INT HUP TERM QUIT; read -r p || exit 0; read -r x && exit 0; kill -TERM -- "-$p" 2>/dev/null; i=0; while [ $i -lt 3 ] && kill -0 -- "-$p" 2>/dev/null; do sleep 1; i=$((i+1)); done; kill -KILL -- "-$p" 2>/dev/null"#;
+#[cfg(unix)] const WATCH: &str = r#"trap '' INT HUP TERM QUIT; read -r p || exit 0; read -r x && exit 0; kill -TERM "-$p" 2>/dev/null; i=0; while [ $i -lt 3 ] && kill -0 "-$p" 2>/dev/null; do sleep 1; i=$((i+1)); done; kill -KILL "-$p" 2>/dev/null"#;
 #[cfg(unix)] impl Guard {
     fn new() -> std::io::Result<Guard> { let mut c = Command::new("/bin/sh"); std::os::unix::process::CommandExt::process_group(&mut c, 0); Ok(Guard(c.args(["-c", WATCH]).stdin(Stdio::piped()).stdout(Stdio::null()).stderr(Stdio::null()).spawn()?)) }
     fn watch(&mut self, kid: &Child) -> std::io::Result<()> { self.tell(&kid.id().to_string()) }
