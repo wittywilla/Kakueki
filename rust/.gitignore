@@ -3,3 +3,6 @@
 /node_modules/
 /app/gen/
 /shots/
+/lite/gen/
+/lite/out/
+/lite/shots/

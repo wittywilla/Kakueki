@@ -1,0 +1,96 @@
+# Builds Kakueki Lite on each system and tries its window for real (rust/lite/README.md). It never publishes anything: the files are kept with the run, for a person to download.
+name: rust-lite
+on:
+  workflow_dispatch:
+  push:
+    branches: ["claude/desktop-lite-*"]
+    paths: ["rust/lite/**", "mobile/shared/**", ".github/workflows/rust-lite.yml"]
+  pull_request:
+    paths: ["rust/lite/**", "mobile/shared/**", ".github/workflows/rust-lite.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rust-lite-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: mac-apple-silicon, os: macos-15 }
+          - { name: mac-intel, os: macos-15-intel }
+          - { name: windows-x64, os: windows-latest }
+          - { name: windows-arm64, os: windows-11-arm }
+          # Only tried here. The Linux packages have a workflow of their own.
+          - { name: linux-x64, os: ubuntu-22.04 }
+          - { name: linux-arm64, os: ubuntu-22.04-arm }
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    env:
+      CARGO_TERM_COLOR: never
+    defaults:
+      run:
+        shell: bash
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      # Node only packs the app and runs the tests, with a temporary Kakueki server. It isn't in the app.
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Get Rust
+        run: rustup toolchain install 1.95.0 --profile minimal --component clippy && rustup default 1.95.0
+      - name: Get what Linux needs
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libxdo-dev librsvg2-dev libssl-dev patchelf file xvfb dbus-x11 pulseaudio \
+            gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-pulseaudio
+      - run: npm ci
+
+      - name: Test the app's decisions
+        run: |
+          cargo clippy --locked -p kakueki-lite --all-targets -- -D warnings
+          cargo clippy --locked -p kakueki-lite --all-targets --features drive,portable -- -D warnings
+          cargo test --locked -p kakueki-lite
+
+      # Tests need a way into the window, and that's left out of the real app. So there are two builds.
+      - name: Build for testing
+        run: cargo build --locked -p kakueki-lite --features drive,tauri/custom-protocol --target-dir target/drive
+      - name: Try the window
+        if: runner.os != 'Linux'
+        run: node lite/test/window.mjs --app target/drive/debug/kakueki-lite --shots lite/shots
+      - name: Try the window on Linux
+        if: runner.os == 'Linux'
+        # The machine has no loudspeaker, so sound goes to a pretend one.
+        run: |
+          pulseaudio --start --exit-idle-time=-1 && pactl load-module module-null-sink
+          xvfb-run -a dbus-run-session -- node lite/test/window.mjs --app target/drive/debug/kakueki-lite --shots lite/shots
+
+      - name: Build the app
+        run: node lite/tools/pack.mjs | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Keep the apps
+        if: runner.os != 'Linux'
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: kakueki-lite-${{ matrix.name }}
+          path: rust/lite/out
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: kakueki-lite-pictures-${{ matrix.name }}
+          path: rust/lite/shots
+          if-no-files-found: ignore
+          retention-days: 7
