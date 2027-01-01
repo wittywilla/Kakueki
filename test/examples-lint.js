@@ -16,12 +16,12 @@ function stems(w, pos) {
   if (['v1', 'v5', 'vk', 'adj-i'].includes(pos)) return [w.slice(0, -1)];
   return pos === 'exp' && /[うくぐすつぬぶむるい]$/.test(w) ? [w, w.slice(0, -1)] : [w];
 }
-// Counters and numbers change sound: 本 is ほん, ぼん or ぽん. Their first and last sounds are left out of the check.
+// Counters change sound: 本 is ほん, ぼん or ぽん. So for those, only the written word is checked, and the same goes for words with letters in, like Tシャツ.
 export function teaches(i, jp) {
   const g = /\{([^}]+)\}/.exec(jp)[1], t = parseTokens(g), surface = t.map(x => x.surface).join(''), kana = hira(t.map(x => x.kana).join(''));
   if (i.word === 'する') return /^(し|す|さ|せ)/.test(surface); if (i.word === '来る') return surface.startsWith('来') && /^[きくこ]/.test(kana);
   const inWord = stems(i.word, i.pos).some(s => surface.includes(s)), k = stems(i.kana, i.pos).map(hira);
-  return inWord && (i.pos === 'ctr' || k.some(s => kana.includes(s)));
+  return inWord && (i.pos === 'ctr' || /[A-Za-z]/.test(i.word) || k.some(s => kana.includes(s)));
 }
 export function lint(content, files = readdirSync(CONTENT).filter(f => /^examples-/.test(f)).sort()) {
   const bad = [], seen = new Map(), notes = new Map(); for (const g of content.items) if (g.kind === 'grammar') for (const e of g.examples) seen.set(plain(e.jp), `grammar ${g.title}`);
@@ -29,7 +29,7 @@ export function lint(content, files = readdirSync(CONTENT).filter(f => /^example
     const i = content.byId.get(id), at = `${f}:${e.line} ${id.slice(2)}`, say = m => bad.push(`${at}: ${m}`);
     if (!i) { say('is not a word in the course'); continue; } if (!f.startsWith(`examples-${i.level.toLowerCase()}`)) say(`belongs with ${i.level}`);
     if (e.examples.length > 3) say('has more than three examples');
-    if (e.note) { if (notes.has(e.note)) say(`has the same note as ${notes.get(e.note)}`); notes.set(e.note, id); if (!/[.?!)]$/.test(e.note)) say('the note should end like a sentence'); if (AMERICAN.test(e.note)) say(`American spelling in the note: ${AMERICAN.exec(e.note)[0]}`); if (e.note.length > 280) say('the note is too long'); }
+    if (e.note) { if (notes.has(e.note)) say(`has the same note as ${notes.get(e.note)}`); notes.set(e.note, id); if (!/[.?!)]["']?$/.test(e.note)) say('the note should end like a sentence'); if (AMERICAN.test(e.note)) say(`American spelling in the note: ${AMERICAN.exec(e.note)[0]}`); if (e.note.length > 280) say('the note is too long'); }
     for (const { jp, en } of e.examples) {
       const p = plain(jp); if (seen.has(p)) say(`"${p}" is also used for ${seen.get(p)}`); seen.set(p, id.slice(2));
       if (!teaches(i, jp)) say(`{…} does not hold the word: ${jp}`);
@@ -43,7 +43,8 @@ export function lint(content, files = readdirSync(CONTENT).filter(f => /^example
   return bad;
 }
 if (process.argv[1] && import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const c = loadContent('/nonexistent'), lv = process.argv[2]?.toLowerCase(), files = readdirSync(CONTENT).filter(f => new RegExp(`^examples-${lv || 'n'}`).test(f)).sort(), bad = lint(c, files);
+  let c; try { c = loadContent('/nonexistent'); } catch (e) { console.error(e.message); process.exit(1); }
+  const lv = process.argv[2]?.toLowerCase(), files = readdirSync(CONTENT).filter(f => new RegExp(`^examples-${lv || 'n'}`).test(f)).sort(), bad = lint(c, files);
   for (const b of bad) console.log(b);
   for (const l of lv ? [lv.toUpperCase()] : ['N5', 'N4', 'N3', 'N2', 'N1']) { const v = c.items.filter(i => i.kind === 'vocab' && i.level === l), none = v.filter(i => !i.examples); console.log(`${l}: ${v.length - none.length} of ${v.length} words, ${v.reduce((n, i) => n + (i.examples?.length || 0), 0)} sentences, ${v.filter(i => i.note).length} notes`); if (lv && none.length) console.log('Still to write: ' + none.map(i => `${i.word}|${i.kana}`).join(' ')); }
   process.exitCode = bad.length ? 1 : 0;
