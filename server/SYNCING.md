@@ -91,7 +91,7 @@ Keys are the table's own key with a newline between parts. `exams` is the except
 Two editions have the same local routes: the phone apps (`mobile/inside`, IndexedDB) and the desktop app (its own server, SQLite).
 
 - `GET sync`: `{ link, waiting, rev, mine, kept }`. `link` is null, or the server in use: `{ url, name, user, cookie, copy, since, auto, last, state, why, course, using, version, told, lost }`. `state` is `ok`, or `apart` while syncing waits for a choice.
-- `POST sync/link`: changes some of it. `{ link: null }` disconnects, and empties the list.
+- `POST sync/link`: changes some of it. With parental controls, connecting, leaving, another server and turning `auto` off need the PIN. `{ link: null }` disconnects, and empties the list.
 - `POST sync/out`: the next body for `/api/sync`. `pull` is only there once nothing else is waiting to be sent.
 - `POST sync/in`: the server's answer. Rows are applied only if nothing new was added meanwhile. Otherwise the same question is asked again.
 - `POST sync/take`: `{ rev, link, pages, keep, id }` replaces everything on the device with the server's answers from `since: 0`, in one transaction. `rev` must still match, or it's 409. `keep` is `backup`, `skip` (a repair) or `wipe` (after a reset, when older backups go too).

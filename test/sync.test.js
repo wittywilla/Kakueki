@@ -99,6 +99,18 @@ test('a reset on the server empties every device, and nothing brings it back', a
   assert.equal((await b.sync()).told, 'reset'); await same(a.there, a, b); assert.deepEqual((await b.local('sync')).kept, []); assert.equal((await c.sync()).apart, 'reset'); assert.deepEqual(await c.sync(), { changed: false }); await same(a.there, a, b); assert.equal(await points(a.there), 0);
   await choose(c.local, c.ask, 'server'); await same(a.there, a, b, c); await a.study([w[2]]); await a.sync(); await b.sync(); await c.sync(); assert.equal((await same(a.there, a, b, c)).reviews.length, 1, 'and it all works again');
 });
+const LOCKED = { salt: 'a'.repeat(32), key: K('pin'), recovery: K('code'), locks: ['server', 'restore', 'reset'], most: null }, pin = e => e.status === 423 && e.data.lock === 'server';
+test('a device with parental controls keeps syncing, and follows a replacement and a reset', async t => {
+  const hub = await open(t), [a, b] = [await device(t, hub), await device(t, hub)], w = words(hub.app), key = K('Cat'); await a.study(w.slice(0, 10)); await a.join('combine'); await b.join('combine'); await b.local('controls/on', LOCKED); await b.local('controls/close', {});
+  await a.study([w[20]]); await a.sync(); await b.sync(); await same(a.there, a, b); await choose(a.local, a.ask, 'device', { key }); assert.equal((await b.sync()).told, 'replaced'); await same(a.there, a, b);
+  await a.ask('erase', { what: 'reset', mode: 'self', key }); assert.equal((await b.sync()).told, 'reset'); await follow(a.local, a.ask); await same(a.there, a, b);
+  for (const link of [null, { url: 'http://192.168.1.9:4649/' }, { user: 'Someone' }, { auto: false }]) await assert.rejects(b.local('sync/link', { link }), pin, JSON.stringify(link)); await assert.rejects(b.local('sync/take', { link: { url: 'http://192.168.1.9:4649/' }, pages: [] }), pin); await b.local('sync/link', { link: { cookie: b.there.cookie } });
+});
+test('a choice made while looking at something else changes nothing', async t => {
+  const hub = await open(t), [a, b] = [await device(t, hub), await device(t, hub)], w = words(hub.app), key = K('Cat'); await a.study(w.slice(0, 10)); await a.join('combine'); await b.join('combine'); await b.study([w[30]]); const { copy: seen } = await b.ask('join'); await a.ask('erase', { what: 'reset', mode: 'self', key }); const mine = await look(b.local);
+  for (const how of ['combine', 'device', 'server', 'add']) { await assert.rejects(choose(b.local, b.ask, how, { key, seen }), e => e.status === 409 && !!(e.data.changed || e.data.reset), how); assert.deepEqual(await look(b.local), mine, how); assert.equal((await b.there('state')).cards.length, 0, how); }
+  const now = (await b.ask('join')).copy, id = 'one-choice-1'; let n = 0; b.cut = (p, x) => p === 'join' && x && ++n; await assert.rejects(choose(b.local, b.ask, 'device', { key, seen: now, id })); b.cut = null; await choose(b.local, b.ask, 'device', { key, seen: now, id }); assert.equal((await same(b.there, b)).cards.length, 11, 'the same try again still works');
+});
 test('deleting the account on the server leaves the device as it was, and it can be erased on its own', async t => {
   const hub = await open(t), first = await hub.who('Owner'), a = await device(t, hub), w = words(hub.app); await a.study(w.slice(0, 5)); await a.join('combine'); assert.ok(first);
   assert.ok((await a.ask('erase', { what: 'delete', mode: 'self', key: K('Cat') })).gone); await assert.rejects(a.sync(), e => e.status === 401); assert.equal((await a.local('state')).cards.length, 5); await a.local('sync/link', { link: null }); assert.equal((await a.local('sync')).link, null); assert.equal((await a.local('state')).cards.length, 5);

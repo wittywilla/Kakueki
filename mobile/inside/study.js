@@ -10,7 +10,7 @@ import { event, left, newId, out, replace, take, KEY } from './server/follow.js'
 import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
 import { digest } from '../secret.js';
-import { guess, isLocked, keepLocked, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../locks.js';
+import { guess, isLocked, keepLocked, leaves, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../locks.js';
 const DAY = 86400000, UNCHECKED = new Set(['settings', 'erase']);
 const SYNCED = ['cards', 'reviews', 'journeys', 'scenes', 'writing', 'wallet', 'exams', 'express'];
 export class Fail extends Error { constructor(status, msg, more) { super(msg); this.status = status; this.more = more; } }
@@ -123,10 +123,10 @@ export function createStudy({ course, about, file, store }) {
   const writes = {
     erase(d, body) { if (!Object.hasOwn(erasing, body.what) || body.sure !== true) throw new Fail(400, 'Something was missing from that. Nothing was erased.'); need(d, body.what); return erasing[body.what](d); },
     ...control,
-    async 'sync/link'(d, body) { if (body.link === null) { need(d, 'server'); for (const e of d.rows('out')) d.drop('out', e); d.set('link', null); d.putMore('served', null); follow(null); return { link: null }; } d.set('link', { ...d.link, ...body.link }); return { link: d.link }; },
+    async 'sync/link'(d, body) { if (leaves(d.link, body.link)) need(d, 'server'); if (body.link === null) { for (const e of d.rows('out')) d.drop('out', e); d.set('link', null); d.putMore('served', null); follow(null); return { link: null }; } d.set('link', { ...d.link, ...body.link }); return { link: d.link }; },
     'sync/out': d => (d.link ? out(device(d, new Map())) : { body: null }),
     async 'sync/in'(d, { answer }) { if (!d.link) return { left: 0 }; const had = new Map(); for (const r of answer.rows?.reviews || []) { const a = await d.answer(r.id); if (a) had.set(a.id, a); } for (const [tab, key] of answer.gone || []) if (tab === 'reviews') { const a = await d.answer(key); if (a) had.set(key, a); } return take(device(d, had), answer); },
-    async 'sync/take'(d, body) { if (body.link) need(d, 'server'); if (body.rev !== undefined && body.rev !== d.rev) throw new Fail(409, 'Something was saved on this device meanwhile.'); const any = !['skip', 'wipe'].includes(body.keep) && some(await rowsOf(d)), before = any && { file: await reads.export(d), kept: await d.kept() }; if (body.keep === 'wipe') d.keep([]); return replace(device(d, new Map(), before), { ...body, keep: any, id: body.id || newId() }); },
+    async 'sync/take'(d, body) { if (leaves(d.link, body.link)) need(d, 'server'); if (body.rev !== undefined && body.rev !== d.rev) throw new Fail(409, 'Something was saved on this device meanwhile.'); const any = !['skip', 'wipe'].includes(body.keep) && some(await rowsOf(d)), before = any && { file: await reads.export(d), kept: await d.kept() }; if (body.keep === 'wipe') d.keep([]); return replace(device(d, new Map(), before), { ...body, keep: any, id: body.id || newId() }); },
     async 'sync/use'(d, body) { const s = body.tag ? { tag: body.tag, course: body.course, content: body.content } : null; d.putMore('served', s); d.set('link', { ...d.link, using: body.tag || '' }); follow(s); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); } return { ok: true }; },
     'sync/line'(d, body) { d.putMore('line:' + body.key, body.data); return { ok: true }; },
     async reviews(d, body) {

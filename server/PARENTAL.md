@@ -80,7 +80,7 @@ Every route answers JSON and needs a sign-in on a server. Where a **view** is gi
 |---|---|
 | `account` | `logout`, `password`, `recovery-code` |
 | `restore` | `join` with `how: 'replace'` or `'undo'`, `sync/undo`, and `restore` in the app. Looking at a file first (`check`) is free |
-| `server` | `sync/take` with a `link`, `sync/link` with `link: null`, and every `/api/admin/` route on an account with controls, apart from looking, unlocking, the nearby list and the voice's progress |
+| `server` | on the device, `sync/link` and `sync/take` when they'd connect, disconnect, change the server's `url` or `user`, or turn `auto` off. On a server, every `/api/admin/` route on an account with controls, apart from looking, unlocking, the nearby list and the voice's progress |
 | `level` | `known`, and the settings above |
 | `reports` | `report` |
 | `import` | Covered by `server` for the owner's lessons. Anything new that takes in a file asks for it |

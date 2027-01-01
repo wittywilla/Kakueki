@@ -2,7 +2,7 @@
 // A PIN never reaches the server. Like a password, it arrives as a key worked out slowly on the device, and only a salted, memory-hard hash of that is kept.
 import { createHash, timingSafeEqual } from 'node:crypto';
 import { hashKey, keyMatches } from './accounts.js';
-import { guess, isLocked, keepLocked, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../client/locks.js';
+import { guess, isLocked, keepLocked, leaves, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../client/locks.js';
 
 const KEY = /^[0-9a-f]{64}$/, SALT = /^[0-9a-f]{32}$/;
 export const TABLE = `CREATE TABLE IF NOT EXISTS controls(user INTEGER PRIMARY KEY REFERENCES users ON DELETE CASCADE, salt TEXT NOT NULL, pin TEXT NOT NULL, code TEXT, locks TEXT NOT NULL, most TEXT, "by" TEXT NOT NULL, since INTEGER NOT NULL, wrong INTEGER NOT NULL DEFAULT 0, until INTEGER NOT NULL DEFAULT 0)`;
@@ -57,6 +57,7 @@ export function createParental({ db, sql, Fail }) {
   return {
     need, routes, view,
     settings(user, token, was, patch) { const c = of(user.id), lock = settingLock(c, was, patch); if (lock) need(user, token, lock); },
+    link: (user, token, was, link) => { if (leaves(was, link)) need(user, token, 'server'); },
     // Settings that came with progress from another device.
     keep: (user, token, was, next) => (left(user.id, token) > 0 ? next : keepLocked(of(user.id), was, next)),
     // For the owner's page. A forgotten PIN is put right here: a new one, or controls off.

@@ -5,7 +5,7 @@ const PAGES = 400, TRIES = 4, newId = () => [...crypto.getRandomValues(new Uint8
 export async function pull(ask, copy) { const pages = []; let since = 0; do { const a = await ask('sync', { copy, now: Date.now(), events: [], pull: { since, touched: [] } }); pages.push(a); since = a.seq; } while (pages.at(-1).more && pages.length < PAGES); return pages; }
 // Puts the server's copy on this device. Anything saved here while it was on its way is never lost: before() runs again first.
 // keep: 'backup', 'skip' for a repair, or 'wipe' after a reset, when no old copies should stay either.
-async function fetchAll(local, ask, { copy, link = {}, keep = 'backup', id, before }) {
+async function fetchAll(local, ask, { copy, link, keep = 'backup', id, before }) {
   for (let n = 1; ; n++) {
     const { rev } = await local('sync'); if (before) copy = await before(n) || copy; const pages = await pull(ask, copy);
     try { return await local('sync/take', { rev, link, pages, keep, id }); } catch (e) { if (e.status !== 409 || n >= TRIES) throw e; }
@@ -33,9 +33,10 @@ export async function round(local, ask) {
 }
 
 // how: 'combine', 'server' (keep the server's copy), 'device' (keep this device's copy, which needs key), or 'add' (the server's copy, and what this device hasn't synced).
+// seen: the server's `copy` when they chose. If it was reset or replaced since, nothing is changed, and they look again.
 // link: the server, when it's new. which: 'original' or 'server', for the lessons. Gives back { id }, which names the backup on each side.
-export async function choose(local, ask, how, { key, link, id = newId(), which, file } = {}) {
-  const there = await ask('join'); let copy = there.copy, r;
+export async function choose(local, ask, how, { key, link, id = newId(), which, file, seen } = {}) {
+  let copy = seen ?? (await ask('join')).copy, r;
   if (how === 'add') {
     await local('sync/link', { link: { copy, since: 0, state: 'ok', why: null } });
     for (let n = 0; n < PAGES; n++) { const { body } = await local('sync/out', {}); if (!body.events.length) break; await local('sync/in', { answer: await ask('sync', { ...body, pull: null }) }); }

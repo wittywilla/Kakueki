@@ -35,3 +35,5 @@ export const SAY = {
 };
 // What anyone using this account may know about its controls. Never the PIN, its hash, or the code.
 export const show = (c, open, now) => (c ? { on: true, by: c.by, locks: c.locks, most: c.most, since: c.since, code: !!c.code, open: Math.max(0, Math.ceil(open / 1000)), wait: waitLeft(c, now) } : { on: false });
+// Joining, leaving or changing the server, or turning syncing off. Everything else about a link is only bookkeeping.
+export const leaves = (was, link) => (link === null ? !!was : !!link && (['url', 'user'].some(k => link[k] !== undefined && link[k] !== was?.[k]) || (!!was?.auto && link.auto === false)));
