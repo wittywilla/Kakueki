@@ -1,0 +1,21 @@
+import test, { after } from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { createHash } from 'node:crypto';
+import { mkdirSync, mkdtempSync, readdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
+import { createExtras } from '../server/extras.js'; import { findAll } from '../server/engines.js';
+const temps = [], temp = () => { const d = mkdtempSync(join(tmpdir(), 'kk-extra-')); temps.push(d); return d; }; after(() => { for (const d of temps) rmSync(d, { recursive: true, force: true, maxRetries: 5 }); });
+const quiet = t => { for (const k of ['log', 'error']) t.mock.method(console, k, () => {}); }, body = Buffer.from('PROGRAM');
+async function host(t, b, status = 200) { let hits = 0; const s = createServer((q, r) => { hits++; r.writeHead(status).end(b); }); await new Promise(r => s.listen(0, '127.0.0.1', r)); t.after(() => { s.close(); s.closeAllConnections(); }); return { url: `http://127.0.0.1:${s.address().port}/`, hits: () => hits }; }
+const spec = url => ({ voices: { here: { url, bytes: body.length, sha256: createHash('sha256').update(body).digest('hex'), unpacked: 10 } } }), unpack = async (f, d) => { mkdirSync(join(d, 'mac')); writeFileSync(join(d, 'mac/run'), readFileSync(f), { mode: 0o755 }); };
+test('an extra is only unpacked once every byte is right, and is fetched once', async t => {
+  quiet(t); let opened = 0; const good = await host(t, body), count = async (f, d) => { opened++; return unpack(f, d); };
+  for (const h of [await host(t, 'PROGRAX'), await host(t, 'PROGRAMPROGRAM'), await host(t, '', 404)]) { const dir = temp(), x = createExtras({ dir, spec: spec(h.url), system: 'here', unpack: count }); await x.download('voices'); assert.ok(x.status()[0].error); assert.equal(x.status()[0].ready, false); assert.deepEqual(readdirSync(dir), []); } assert.equal(opened, 0);
+  const dir = temp(), x = createExtras({ dir, spec: spec(good.url), system: 'here', unpack }); await Promise.all([x.download('voices'), x.download('voices')]); assert.equal(good.hits(), 1); assert.deepEqual(readdirSync(dir), ['voices']); assert.ok(x.status()[0].ready && x.status()[0].fresh); await x.download('voices'); assert.equal(good.hits(), 1);
+  assert.equal(x.download('../voices'), null); assert.deepEqual(createExtras({ dir, spec: spec(good.url), system: 'elsewhere' }).status(), []);
+});
+test('a download that won\'t unpack leaves nothing behind', async t => { quiet(t); const h = await host(t, body), dir = temp(), x = createExtras({ dir, spec: spec(h.url), system: 'here', unpack: async () => { throw new Error('bad'); } }); await x.download('voices'); assert.ok(x.status()[0].error); assert.deepEqual(readdirSync(dir), []); });
+test('programs macOS would stop are left alone, and a downloaded copy is used instead', () => {
+  const win = process.platform === 'win32' ? '.exe' : '', a = temp(), b = temp(), sys = { darwin: 'mac', win32: 'windows-x64' }[process.platform] || `${process.platform}-${process.arch}`;
+  mkdirSync(join(b, 'macos-arm64')); writeFileSync(join(b, 'macos-arm64/run' + win), '', { mode: 0o755 }); const held = f => f.startsWith(b); let e = findAll([a, b], '', held); assert.equal(e.tts, undefined); assert.equal(e.held.length, 1);
+  mkdirSync(join(a, 'voices/macos-arm64'), { recursive: true }); writeFileSync(join(a, 'voices/macos-arm64/run' + win), '', { mode: 0o755 }); mkdirSync(join(a, 'speech/whisper', sys), { recursive: true }); writeFileSync(join(a, 'speech/whisper/m.bin'), ''); writeFileSync(join(a, 'speech/whisper', sys, 'whisper-server' + win), '', { mode: 0o755 });
+  e = findAll([a, b], '', held); assert.ok(e.tts.cmd.startsWith(a)); assert.ok(e.stt.cmd.startsWith(a)); assert.deepEqual(e.held, []);
+});
+test('what we download comes from our own releases, with a full fingerprint', () => { const s = JSON.parse(readFileSync(new URL('../server/extras.json', import.meta.url), 'utf8')); for (const p of Object.values(s)) for (const f of Object.values(p)) { assert.match(f.url, /^https:\/\/github\.com\/wittywilla\/Kakueki\/releases\/download\/v[\w.-]+\/[\w.-]+$/); assert.match(f.sha256, /^[0-9a-f]{64}$/); assert.ok(f.bytes > 1e6 && f.unpacked > f.bytes); } });

@@ -7,7 +7,7 @@ import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, envSignup, github, secure = false, address = () => null }) {
+export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, extras, held = [], envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
@@ -32,9 +32,10 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
         users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0 })),
       };
     },
-    'GET /api/admin/voice': async () => ({ voices: (await voice.list()).filter(v => !v.recorded).length, recorded: recordings.status(), speech: await voice.hears(), setUp: voice.setUp }),
+    'GET /api/admin/voice': async () => ({ voices: (await voice.list()).filter(v => !v.recorded).length, recorded: recordings.status(), extras: extras.status(), held, speech: await voice.hears(), setUp: voice.setUp }),
     // Fetching the recorded voice from GitHub. It's checked against the fingerprint this version expects.
     'POST /api/admin/get-listening': () => { if (!listening.download()) throw new Fail(400, 'This version doesn\'t have that download.'); return listening.status(); },
+    'POST /api/admin/get-extra': ({ body }) => { if (!extras.download(String(body.part))) throw new Fail(400, 'That download isn\'t available for this computer.'); return { extras: extras.status() }; },
     'POST /api/admin/get-voice': () => { if (!recordings.download()) throw new Fail(400, 'This version doesn\'t have a voice to download.'); return recordings.status(); },
     'GET /api/admin/lesson': ({ url }) => plain(() => lessons.get(url.searchParams.get('file') || '')),
     'GET /api/admin/reports': () => ({ reports: sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user ORDER BY r.status DESC, r.ts DESC LIMIT 200').all().map(report) }),
@@ -75,9 +76,9 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
   const tick = () => { try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
   return {
     isOwner, addReport,
-    // The owner can let the home network in from the server page. A trial run of an update never does.
-    host: asked => (conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
-    greet: async () => { if (process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
+    // The desktop app only ever answers on its own computer. Elsewhere, the owner can let the home network in from the server page. A trial run of an update never does.
+    host: asked => (process.env.KAKUEKI_DESKTOP === '1' ? '127.0.0.1' : conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
+    greet: async () => { if (process.env.KAKUEKI_DESKTOP === '1' || process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
     handler(key, user, token) {
       const fn = open[key] || locked[key]; if (!fn) return null; if (!isOwner(user)) throw new Fail(403, 'Only the server\'s owner can do that.');
       if (locked[key] && !((unlocked.get(token) || 0) > Date.now())) throw new Fail(423, 'Enter your password to make changes.'); return fn;

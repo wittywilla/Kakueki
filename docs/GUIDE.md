@@ -117,7 +117,7 @@ Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
 - **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
-- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen at normal speed or slower, answer two or three questions, then read the script if you like.
+- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
@@ -146,7 +146,7 @@ On easier stories, words light up as they're read aloud. That help fades as the 
 
 Stops have games of their own too. **Take your time**, at the top of the page, turns off the clocks.
 
-**Say this** needs a microphone, and an address that starts with `https://` or `http://localhost`. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
+**Say this** needs a microphone, and an address that starts with `https://` or `http://localhost`. Open Kakueki in an ordinary browser, or install it as an app: browsers built into other apps often block the microphone without asking. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
 
 Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. That's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check.
 

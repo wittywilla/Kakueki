@@ -26,3 +26,7 @@ test('the two voices are lined up from start to end, and the melody follows the 
   for (let i = 1; i < path.length; i++) assert.ok(path[i][0] >= path[i - 1][0] && path[i][1] >= path[i - 1][1]);
   const g = await grade(voice('aiueo', { slow: 1.3, rise: 7 }), ref, others), sung = g.melody.map(x => x[1]).filter(x => x !== null); assert.ok(sung.at(-1) - sung[0] > 4, 'a rising voice should draw a rising line');
 });
+test('a very quiet microphone is still graded, as long as the voice stands out', async () => {
+  for (const by of [.02, .005]) { const g = await grade(voice('aiueo', { seed: 4 }).map(x => x * by), ref, others); assert.equal(g.grade, 'clear', String(by)); }
+  let r = 7; assert.equal((await grade(new Float32Array(24000).map(() => { r = (r * 16807) % 2147483647; return (r / 2147483647 - .5) * .004; }), ref, others)).grade, 'quiet', 'a quiet room isn\'t a voice');
+});

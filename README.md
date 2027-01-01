@@ -60,7 +60,11 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 | **No guilt** | Take a week off and your streak waits for you. Nothing is lost. |
 | **For everyone** | Light and dark, keyboard control, screen reader labels, untimed games, and a built-in Japanese keyboard. |
 
-## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> 出発進行 · Start in three steps
+## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> 出発進行 · Get on board
+
+**Studying on one computer?** Get the [desktop app](docs/DESKTOP.md) for Mac, Windows or Linux from the [releases page](https://github.com/wittywilla/Kakueki/releases). Install it, or take the portable version. Everything is inside.
+
+**Studying on a phone, or with other people?** Run a server at home, and connect to it from a browser or the [phone and tablet apps](docs/MOBILE.md), which are still early tests:
 
 1. Install [Node.js](https://nodejs.org/en/download) 22.13 or later. Pick the version marked LTS.
 2. Download Kakueki from the [releases page](https://github.com/wittywilla/Kakueki/releases) and unzip it.

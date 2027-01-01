@@ -1,0 +1,216 @@
+package app.kakueki.client
+
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.content.res.ColorStateList
+import android.graphics.Color
+import android.net.ConnectivityManager
+import android.os.Build
+import android.os.Bundle
+import android.view.Gravity
+import android.view.MotionEvent
+import android.view.View
+import android.view.ViewGroup.LayoutParams.MATCH_PARENT
+import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
+import android.webkit.CookieManager
+import android.webkit.WebView
+import android.widget.Button
+import android.widget.FrameLayout
+import android.widget.ImageView
+import android.widget.LinearLayout
+import android.widget.ProgressBar
+import android.widget.Toast
+import androidx.activity.ComponentActivity
+import androidx.activity.OnBackPressedCallback
+import androidx.activity.enableEdgeToEdge
+import androidx.activity.result.contract.ActivityResultContracts.RequestPermission
+import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
+import androidx.core.content.edit
+import androidx.core.graphics.ColorUtils
+import androidx.core.net.toUri
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
+import com.journeyapps.barcodescanner.ScanContract
+import com.journeyapps.barcodescanner.ScanOptions
+
+/** Shows the server, or the screen for choosing one. Each has a web view of its own, and only the second can ask the app for anything. */
+class MainActivity : ComponentActivity() {
+    private lateinit var root: FrameLayout
+    private lateinit var content: LinearLayout
+    private lateinit var top: View
+    private lateinit var bottom: View
+    private var web: WebView? = null
+    private var waiting: View? = null
+    private var choosing = false
+
+    private val saved by lazy { getSharedPreferences("kakueki", MODE_PRIVATE) }
+    var server: Server?
+        get() = Server.of(saved.getString("server", null))
+        private set(value) = saved.edit { putString("server", value?.url) }
+
+    private val back = object : OnBackPressedCallback(false) {
+        override fun handleOnBackPressed() {
+            if (choosing) server?.let(::open) else web?.goBack()
+            steps()
+        }
+    }
+
+    // Answers from other screens. Each is asked for by one page at a time.
+    private var onScan: ((String) -> Unit)? = null
+    private var onListen: ((Boolean) -> Unit)? = null
+    private var onResult: ((Int, Intent?) -> Unit)? = null
+    private val scanner = registerForActivityResult(ScanContract()) { onScan?.invoke(it.contents.orEmpty()); onScan = null }
+    private val listener = registerForActivityResult(RequestPermission()) { onListen?.invoke(it); onListen = null }
+    private val asker = registerForActivityResult(StartActivityForResult()) { r -> onResult?.also { onResult = null }?.invoke(r.resultCode, r.data) }
+
+    override fun onCreate(savedInstanceState: Bundle?) {
+        enableEdgeToEdge()
+        super.onCreate(savedInstanceState)
+        if (BuildConfig.DEBUG) WebView.setWebContentsDebuggingEnabled(true)
+        root = FrameLayout(this)
+        content = LinearLayout(this).apply { orientation = LinearLayout.VERTICAL }
+        top = View(this)
+        bottom = View(this)
+        root.addView(top, FrameLayout.LayoutParams(MATCH_PARENT, 0, Gravity.TOP))
+        root.addView(bottom, FrameLayout.LayoutParams(MATCH_PARENT, 0, Gravity.BOTTOM))
+        root.addView(content, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+        setContentView(root)
+        if (Build.VERSION.SDK_INT >= 29) window.isNavigationBarContrastEnforced = false
+        // The page sits between the system bars, cutouts and keyboard, and the strips behind those take the page's colours. Older web views don't tell pages about the bars.
+        ViewCompat.setOnApplyWindowInsetsListener(root) { _, all ->
+            val bars = all.getInsets(WindowInsetsCompat.Type.systemBars() or WindowInsetsCompat.Type.displayCutout())
+            val keys = all.getInsets(WindowInsetsCompat.Type.ime())
+            content.setPadding(bars.left, bars.top, bars.right, maxOf(bars.bottom, keys.bottom))
+            top.layoutParams = top.layoutParams.apply { height = bars.top }
+            bottom.layoutParams = bottom.layoutParams.apply { height = bars.bottom }
+            WindowInsetsCompat.CONSUMED
+        }
+        onBackPressedDispatcher.addCallback(this, back)
+        val saved = server
+        if (saved != null && intent.action != CHANGE) open(saved) else choose()
+    }
+
+    override fun onNewIntent(intent: Intent) {
+        super.onNewIntent(intent)
+        if (intent.action == CHANGE) choose()
+    }
+
+    override fun onStop() {
+        super.onStop()
+        CookieManager.getInstance().flush() // so a sign-in lasts even if Android closes the app straight away
+    }
+
+    override fun onDestroy() {
+        clear()
+        super.onDestroy()
+    }
+
+    fun open(next: Server) {
+        server = next
+        choosing = false
+        clear()
+        if (next.isDemo) {
+            // The demo has a way back of its own, but this one is easier to see.
+            val button = Button(this).apply {
+                setText(R.string.connect)
+                isAllCaps = false
+                setTextColor(Color.BLACK)
+                backgroundTintList = ColorStateList.valueOf(getColor(R.color.lamp))
+                setOnClickListener { choose() }
+            }
+            val band = FrameLayout(this).apply { setBackgroundColor(getColor(R.color.night)); addView(button, FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.CENTER)) }
+            content.addView(band, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
+        }
+        show(StationPage(this, next).web)
+        val dp = resources.displayMetrics.density
+        waiting = LinearLayout(this).apply {
+            orientation = LinearLayout.VERTICAL
+            gravity = Gravity.CENTER
+            setBackgroundColor(getColor(R.color.night))
+            addView(ImageView(context).apply { setImageResource(R.drawable.ic_train) }, (200 * dp).toInt(), (200 * dp).toInt())
+            addView(ProgressBar(context), (40 * dp).toInt(), (40 * dp).toInt())
+            root.addView(this, FrameLayout.LayoutParams(MATCH_PARENT, MATCH_PARENT))
+        }
+    }
+
+    /** `why` is the reason the server couldn't be reached, if that's what brought us here. */
+    fun choose(why: String? = null) {
+        choosing = true
+        clear()
+        show(ConnectPage(this, server, why).web)
+        steps(why == null && server != null)
+    }
+
+    private fun show(next: WebView) {
+        web = next
+        content.addView(next, LinearLayout.LayoutParams(MATCH_PARENT, 0, 1f))
+        paint(getColor(R.color.night), getColor(R.color.night), getColor(R.color.night))
+        next.requestFocus()
+        steps()
+    }
+
+    private fun clear() {
+        arrived()
+        content.removeAllViews()
+        web?.destroy()
+        web = null
+    }
+
+    /** The page is there, so the train can go. */
+    fun arrived() {
+        waiting?.let(root::removeView)
+        waiting = null
+    }
+
+    /** Whether the back button has anywhere to go inside the app. */
+    fun steps(can: Boolean = if (choosing) back.isEnabled else web?.canGoBack() == true) { back.isEnabled = can }
+
+    fun paint(above: Int, sides: Int, below: Int) {
+        top.setBackgroundColor(above)
+        root.setBackgroundColor(sides)
+        bottom.setBackgroundColor(below)
+        WindowCompat.getInsetsController(window, root).apply {
+            isAppearanceLightStatusBars = ColorUtils.calculateLuminance(above) > 0.4
+            isAppearanceLightNavigationBars = ColorUtils.calculateLuminance(below) > 0.4
+        }
+    }
+
+    // What the two pages need from Android.
+
+    val online get() = getSystemService(ConnectivityManager::class.java).activeNetwork != null
+    val camera get() = packageManager.hasSystemFeature(PackageManager.FEATURE_CAMERA_ANY)
+
+    fun browse(url: String) {
+        if (url.toUri().scheme?.lowercase() !in listOf("https", "http", "mailto")) return
+        runCatching { startActivity(Intent(Intent.ACTION_VIEW, url.toUri()).addCategory(Intent.CATEGORY_BROWSABLE)) }.onFailure { say(R.string.no_app) }
+    }
+
+    fun scan(done: (String) -> Unit) {
+        onScan = done
+        scanner.launch(ScanOptions().setCaptureActivity(ScanActivity::class.java).setDesiredBarcodeFormats(ScanOptions.QR_CODE).setBeepEnabled(false).setOrientationLocked(false).setPrompt(getString(R.string.scan)))
+    }
+
+    fun listen(done: (Boolean) -> Unit) {
+        if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) return done(true)
+        onListen = done
+        listener.launch(android.Manifest.permission.RECORD_AUDIO)
+    }
+
+    /** False if no app can answer. */
+    fun ask(intent: Intent, done: (Int, Intent?) -> Unit): Boolean {
+        onResult?.invoke(RESULT_CANCELED, null)
+        onResult = done
+        return runCatching { asker.launch(intent) }.onFailure { onResult = null; say(R.string.no_app) }.isSuccess
+    }
+
+    fun say(text: Int) = Toast.makeText(this, text, Toast.LENGTH_LONG).show()
+
+    /** Runs on every touch, a moment later, because changing the theme doesn't tell anyone. */
+    fun watch(web: WebView, look: () -> Unit) {
+        @Suppress("ClickableViewAccessibility")
+        web.setOnTouchListener { v, e -> if (e.action == MotionEvent.ACTION_UP) v.postDelayed(look, 350); false }
+    }
+
+    private companion object { const val CHANGE = "app.kakueki.client.CHANGE_SERVER" }
+}

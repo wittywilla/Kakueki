@@ -1,0 +1,10 @@
+{
+  "voices": {
+    "darwin-arm64": { "url": "https://github.com/wittywilla/Kakueki/releases/download/v0.1.0-alpha/kakueki-voices-0.1.0-alpha-mac-apple-silicon.7z", "bytes": 1942656855, "sha256": "0318e94a5d127f8c080dfd0b711c34686248b52c0521ed16aa8d0c1151d82e18", "unpacked": 2150000000 },
+    "darwin-x64": { "url": "https://github.com/wittywilla/Kakueki/releases/download/v0.1.0-alpha/kakueki-voices-0.1.0-alpha-mac-intel.7z", "bytes": 1947594024, "sha256": "7e483fda19f689d5191f3f23a1581f842eadd01ff9d63c826121b18858933b07", "unpacked": 2150000000 }
+  },
+  "speech": {
+    "darwin-arm64": { "url": "https://github.com/wittywilla/Kakueki/releases/download/v0.1.0-alpha/kakueki-speech-0.1.0-alpha-all-systems.zip", "bytes": 519254988, "sha256": "31857bf6023c07d96d145b02163c2d48ef84cf8c9eb9b3e1305f8f724fbf7dfc", "unpacked": 650000000 },
+    "darwin-x64": { "url": "https://github.com/wittywilla/Kakueki/releases/download/v0.1.0-alpha/kakueki-speech-0.1.0-alpha-all-systems.zip", "bytes": 519254988, "sha256": "31857bf6023c07d96d145b02163c2d48ef84cf8c9eb9b3e1305f8f724fbf7dfc", "unpacked": 650000000 }
+  }
+}
