@@ -62,20 +62,20 @@ class Permits(private val app: ComponentActivity, prefs: () -> SharedPreferences
     private val guarded by lazy { Build.VERSION.SDK_INT >= 37 && app.applicationInfo.targetSdkVersion >= 37 }
 
     /** Asks for the home network if this server is on it. `then` always runs, because with a VPN such as Tailscale a refusal may not matter. */
-    fun reach(server: Server, then: (near: Boolean) -> Unit) {
+    fun reach(server: Server, ask: Boolean = true, then: (near: Boolean) -> Unit) {
         if (!guarded) return then(false)
         thread {
             val near = server.isNear { InetAddress.getAllByName(it).map { a -> a.hostAddress.orEmpty() } }
-            app.runOnUiThread { if (near) ask(HOME, true) { then(true) } else then(false) }
+            app.runOnUiThread { if (near && ask) ask(HOME, true) { then(true) } else then(near) }
         }
     }
 
     fun isShut(near: Boolean) = state(HOME, near) in listOf("ask", "denied")
 
     /** The reason to give when a server didn't answer. */
-    fun why(reason: String, near: Boolean): String {
+    fun why(reason: String, near: Boolean, quiet: Boolean = false): String {
         if (reason !in listOf("timeout", "notfound", "refused") || !isShut(near)) return reason
-        if (state(HOME, near) == "denied") explain(R.string.no_home, HOME)
+        if (!quiet && state(HOME, near) == "denied") explain(R.string.no_home, HOME)
         return "network"
     }
 

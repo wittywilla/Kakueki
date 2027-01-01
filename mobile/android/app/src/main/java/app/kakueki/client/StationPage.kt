@@ -35,6 +35,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     private val inside = if (server === Server.inside) Inside { app.assets.open("inside/$it", AssetManager.ACCESS_RANDOM) } else null
     private var near = false // on the home network, which Android 17 guards
     private val device = Device(app, server) { near }
+    private val join = if (inside != null) Join(app) { device.used } else null
     private var left = false // for the other screen, so anything that arrives late is ignored
 
     val web = WebView(app).apply {
@@ -46,7 +47,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             allowContentAccess = false
             setGeolocationEnabled(false)
             // client/stores.js reads the store, and client/app.js the last part.
-            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1"
+            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1${if (join != null && Line.works) " KakuekiJoin/1" else ""}"
             blockNetworkLoads = inside != null
         }
         if (mayKeep(server)) {
@@ -54,6 +55,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             addJavascriptInterface(Copies(), "KakuekiKeeper")
         }
         device.attach(this)
+        join?.attach(this)
         CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
         webViewClient = Travel()
         webChromeClient = Asks()
@@ -159,7 +161,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
         }
 
         override fun onPageStarted(view: WebView, url: String, icon: android.graphics.Bitmap?) {
-            if (server.owns(url)) device.started(view) else view.stopLoading()
+            if (server.owns(url)) { device.started(view); join?.started(view) } else view.stopLoading()
         }
 
         override fun onPageCommitVisible(view: WebView, url: String) { if (!returning) { arrived = true; app.arrived() }; colours() }

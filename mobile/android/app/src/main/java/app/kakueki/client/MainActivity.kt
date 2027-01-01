@@ -273,7 +273,7 @@ class MainActivity : ComponentActivity() {
         runCatching { startActivity(Intent(Intent.ACTION_VIEW, url.toUri()).addCategory(Intent.CATEGORY_BROWSABLE)) }.onFailure { say(R.string.no_app) }
     }
 
-    fun scan(done: (String) -> Unit) = allow(Permits.CAMERA_, R.string.no_camera) { yes ->
+    fun scan(quiet: Boolean = false, done: (String) -> Unit) = allow(Permits.CAMERA_, R.string.no_camera.takeIf { !quiet }) { yes ->
         if (!yes) return@allow done("")
         onScan = done
         scanner.launch(ScanOptions().setCaptureActivity(ScanActivity::class.java).setDesiredBarcodeFormats(ScanOptions.QR_CODE).setBeepEnabled(false).setOrientationLocked(false).setPrompt(getString(R.string.scan)))

@@ -1,7 +1,5 @@
 package app.kakueki.client
 
-import androidx.webkit.WebViewCompat
-import androidx.webkit.WebViewFeature
 import android.webkit.WebView
 import org.json.JSONArray
 import org.json.JSONObject
@@ -16,20 +14,17 @@ class Device(private val app: MainActivity, private val server: Server, private 
     var used = false
         private set
 
+    private val line = Line(server, "KakuekiDevice", SCRIPT)
+
     fun attach(web: WebView) {
-        if (server.isDemo || !WebViewFeature.isFeatureSupported(WebViewFeature.WEB_MESSAGE_LISTENER)) return
-        val from = setOf(server.url.trimEnd('/'))
-        WebViewCompat.addWebMessageListener(web, "KakuekiDevice", from) { view, message, origin, top, reply ->
-            if (!top || !server.owns("$origin/") || !server.owns(view.url)) return@addWebMessageListener
-            val ask = runCatching { JSONObject(message.data!!.also { require(it.length < 1000) }) }.getOrNull() ?: return@addWebMessageListener
-            fun answer(value: Any?) { runCatching { reply.postMessage(JSONObject().put("id", ask.opt("id")).put("value", value).toString()) } } // the page may have gone
-            try { answer(ask.opt("what"), ask.opt("value"), ::answer) } catch (_: IllegalArgumentException) { reply.postMessage(JSONObject().put("id", ask.opt("id")).put("wrong", true).toString()) }
+        if (!server.isDemo) line.attach(web) { text, reply ->
+            val ask = (if (text.length < 1000) runCatching { JSONObject(text) }.getOrNull() else null) ?: return@attach
+            fun send(what: String, value: Any?) = reply(JSONObject().put("id", ask.opt("id")).put(what, value).toString())
+            try { answer(ask.opt("what"), ask.opt("value")) { send("value", it) } } catch (_: IllegalArgumentException) { send("wrong", true) }
         }
-        if (WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) WebViewCompat.addDocumentStartJavaScript(web, SCRIPT, from)
     }
 
-    /** Web views from before late 2021 can't add a script early, so there it goes in as soon as the page begins. Without the listener above, it does nothing. */
-    fun started(web: WebView) { if (!server.isDemo && !WebViewFeature.isFeatureSupported(WebViewFeature.DOCUMENT_START_SCRIPT)) web.evaluateJavascript(SCRIPT, null) }
+    fun started(web: WebView) { if (!server.isDemo) line.started(web) }
 
     private fun answer(what: Any?, value: Any?, reply: (Any?) -> Unit) {
         when (what) {
