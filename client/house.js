@@ -24,7 +24,7 @@ export const ROOMS = [
       F('chigaidana', '違[ちが]い棚[だな]', 'Staggered shelves', [334, 156, 190, 190], 'Shelves at different heights beside the alcove, for a few things worth looking at.', ['違[ちが]い棚[だな]に 人形[にんぎょう]が あります 。', 'There\'s a doll on the staggered shelves.']),
       F('ranma', '欄間[らんま]', 'Transom', [548, 52, 572, 36], 'A carved panel above the doors. It lets air and light through even when they\'re shut.', ['欄間[らんま]から 光[ひかり]が 入[はい]ります 。', 'Light comes in through the transom.']),
       F('shoji', '障子[しょうじ]', 'Paper screen', [536, 100, 92, 288], 'Paper on a wooden frame. It softens the light. The paper tears easily, and many families replace it at the end of the year.', ['障子[しょうじ]を 閉[し]めて ください 。', 'Please close the paper screen.'], { sound: 'paper' }),
-      F('engawa', '縁側[えんがわ]', 'Veranda', [632, 372, 404, 20], 'A strip of wooden floor between the room and the garden. Good for tea, naps and talking to neighbours.', ['縁側[えんがわ]で お茶[ちゃ]を 飲[の]みます 。', 'We drink tea on the veranda.']),
+      F('engawa', '縁側[えんがわ]', 'Veranda', [632, 364, 404, 32], 'A strip of wooden floor between the room and the garden. Good for tea, naps and talking to neighbours.', ['縁側[えんがわ]で お茶[ちゃ]を 飲[の]みます 。', 'We drink tea on the veranda.']),
       F('tatami', '畳[たたみ]', 'Tatami', [1180, 560, 210, 76], 'Woven rush over a firm base. Bare feet or socks only: no shoes and no slippers. Try not to step on the cloth edges. Rooms are measured in mats, and you can count twelve here.', ['この 部屋[へや]は 十二畳[じゅうにじょう]です 。', 'This room is twelve mats in size.']),
     ] },
   { id: 'kitchen', ja: '台所[だいどころ]', name: 'Kitchen', look: 640, about: 'Small, busy and close to the table. Many people just say キッチン.',
@@ -56,7 +56,7 @@ export const ROOMS = [
       F('yubune', '湯船[ゆぶね]', 'Bathtub', [960, 400, 420, 160], 'Only for soaking. Get clean before you get in, and leave the water for the next person unless you\'re told to let it out.', ['湯船[ゆぶね]に ゆっくり つかりました 。', 'I had a long soak in the tub.'], { z: 562, sound: 'water' }),
       F('futa', 'お風呂[ふろ]の ふた', 'Bath cover', [1290, 350, 84, 54], 'It keeps the water hot between baths. Roll it back out when you\'ve finished.', ['お風呂[ふろ]の ふたを して ください 。', 'Please put the cover on the bath.'], { z: 563 }),
     ],
-    mike: [{ key: 'soak', mood: 'sleepy', say: 'Having a good soak', x: 1170, y: 462, z: 500, wear: 'tenugui', plain: true }, { key: 'towel', mood: 'happy', say: 'Folding the towels', x: 250, y: 560 }] },
+    mike: [{ key: 'soak', mood: 'sleepy', say: 'Having a good soak', x: 1170, y: 462, z: 500, wear: 'hat-tenugui', plain: true }, { key: 'towel', mood: 'happy', say: 'Folding the towels', x: 250, y: 560 }] },
   { id: 'toilet', ja: 'トイレ', name: 'Toilet', look: 700, about: 'A little room of its own. Politely, it\'s お手洗[てあら]い.',
     fixed: [
       F('benki', '便器[べんき]', 'Toilet', [610, 300, 180, 200], 'Paper goes down the toilet, not in a bin, unless a sign says otherwise. Many people close the lid afterwards, which keeps a heated seat warm.', ['便器[べんき]を 掃除[そうじ]しました 。', 'I cleaned the toilet.']),
@@ -69,7 +69,7 @@ export const ROOMS = [
     mike: [{ key: 'paper', mood: 'proud', say: 'Checking there\'s enough paper', x: 930, y: 560 }, { key: 'tidy', mood: 'happy', say: 'Keeping things tidy', x: 440, y: 480 }] },
   { id: 'balcony', ja: 'ベランダ', name: 'Balcony', look: 700, view: true, about: 'For washing, bedding and a little green. In an apartment it\'s also a way out in a fire.',
     fixed: [
-      F('sao', '物干[ものほ]しざお', 'Laundry pole', [320, 88, 920, 14], 'Most washing dries outside. Wipe the pole first, because it gets dusty.', ['物干[ものほ]しざおに シャツを 干[ほ]します 。', 'I hang shirts on the laundry pole.']),
+      F('sao', '物干[ものほ]しざお', 'Laundry pole', [320, 80, 920, 30], 'Most washing dries outside. Wipe the pole first, because it gets dusty.', ['物干[ものほ]しざおに シャツを 干[ほ]します 。', 'I hang shirts on the laundry pole.']),
       F('sentaku', '洗濯物[せんたくもの]', 'Washing', [396, 102, 372, 150], 'Out in the morning, in before evening. Everybody checks the forecast first.', ['洗濯物[せんたくもの]を 取[と]り込[こ]んで ください 。', 'Please bring the washing in.']),
       F('hosu', '布団[ふとん]', 'Bedding in the sun', [810, 232, 262, 138], 'A dry, sunny morning makes bedding light and warm. Big clips hold it on. Some buildings don\'t allow it on the railing, so check the house rules.', ['天気[てんき]が いいから 布団[ふとん]を 干[ほ]そう 。', 'The weather\'s good, so let\'s air the bedding.']),
       F('shitsugaiki', '室外機[しつがいき]', 'Air conditioner unit', [80, 276, 206, 124], 'The outside half of the air conditioner. Leave space around it, or it has to work harder.', ['室外機[しつがいき]の 前[まえ]に 物[もの]を 置[お]かないで ください 。', 'Please don\'t put things in front of the unit.'], { sound: 'spin' }),

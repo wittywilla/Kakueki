@@ -7,6 +7,7 @@ import { owns, gifts, thingSheet, collectPage, ruby, mixed, fresh } from './coll
 import { roomSound } from './room-sound.js';
 import { ROOMS, roomOf } from './house.js';
 import { wordSheet, walkCard, huntCard, walksIn, planSheet } from './house-guide.js';
+import { wardrobePage } from './wardrobe.js';
 import { effectsOn } from './sound.js';
 
 // ---- saving ----
@@ -26,7 +27,7 @@ const groupsIn = room => GROUP.filter(g => RAILS.some(r => r.in === room && g[2]
 const LOOK = { mats: 'Mats', walls: 'Walls', doors: 'Doors', garden: 'Garden', view: 'View' };
 
 export function roomPage(page, part, sub) {
-  if (part === 'things') return collectPage(page, sub);
+  if (part === 'things') return collectPage(page, sub); if (part === 'wear') return wardrobePage(page, sub);
   page.classList.add('roompage'); document.body.classList.add('at-room'); sendRooms();
   const saved = roomAt('room') || START; let things = repair(saved.things, owns), look = { ...saved.look }, deco = false, room = roomOf(part) ? part : 'tatami', card = null, names = false, hand = null, undo = [], group = 'floor', timer = 0, alive = true, was = null;
   const said = h('p.rm-said', { role: 'status' }), now = h('p.rm-now'), bar = h('div.rm-bar'), tray = h('div.rm-tray', { hidden: true });

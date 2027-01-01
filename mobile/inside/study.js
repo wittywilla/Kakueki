@@ -124,7 +124,7 @@ export function createStudy({ course, about, file, store }) {
       const worn = {}; d.clear(); for (const [n, rows] of Object.entries(got.rows)) if (n !== 'rooms') for (const r of rows) d.put(n, r);
       if (!got.wallet) { for (const day of got.days) credit(d, 'tap:' + day, EARN.tap); for (const day of got.goals) credit(d, 'goal:' + day, GOAL_POINTS); for (const r of got.rows.scenes) if (r.id !== 'express') credit(d, `scene:${r.id}:${r.ending}`, EARN.ending); for (const r of got.rows.express) TIERS.slice(0, r.tier + 1).forEach(t => credit(d, `express:${r.scope}:${t.id}`, t.points * (r.scope.startsWith('line:') ? LINE_TIMES : 1))); rewards(d); }
       // What was earned is counted again, so a file from a server, which has no wallet, still fills the room with everything but what was bought.
-      await carry(d); writes.gifts(d); for (const r of got.rows.rooms) keep(d, r, r.ts);
+      await carry(d); if (!got.wallet) writes.gifts(d); for (const r of got.rows.rooms) keep(d, r, r.ts);
       const { owned } = wallet(d); for (const x of SHOP) if (WORN.includes(x.type) && got.settings[x.type] === x.id && (x.price === 0 || owned.includes(x.id))) worn[x.type] = x.id;
       d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); d.set('course', course.etag); return { ok: true };
     },

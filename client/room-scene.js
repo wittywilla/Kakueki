@@ -8,13 +8,13 @@ import { react } from './react.js';
 import { colourTrain, FRIENDS } from './train.js';
 import { many, r, p, c, e, ln, P, R, INK } from './room-draw.js';
 import { THINGS, thingOf, hangs } from './things.js';
-import { WIDE, TALL, RAILS, railOf, boxOf, depth, inRoom } from './room-rules.js';
+import { WIDE, TALL, LOOKS, RAILS, railOf, boxOf, depth, inRoom } from './room-rules.js';
 import { roomOf } from './house.js';
 import ART from './house-art.js';
 
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // ---- pictures, a file for each theme ----
-const FILES = { first: () => import('./room-art-first.js'), home: () => import('./room-art-home.js'), food: () => import('./room-art-food.js'), year: () => import('./room-art-year.js'), green: () => import('./room-art-green.js'), play: () => import('./room-art-play.js') };
+const FILES = { first: () => import('./room-art-first.js'), home: () => import('./room-art-home.js'), food: () => import('./room-art-food.js'), year: () => import('./room-art-year.js'), green: () => import('./room-art-green.js'), play: () => import('./room-art-play.js'), looks: () => import('./room-looks.js') };
 const files = new Map(), art = new Map();
 export async function loadArt(ids) {
   const need = new Set(ids.filter(id => !art.has(id)).map(id => thingOf(id)?.art || 'first'));
@@ -90,7 +90,7 @@ export function habits(things, room = 'tatami') {
 // onThing(id) when something is tapped, onMike() when Mike is.
 export function roomScene({ onThing, onMike, onSay, onFixed, now = () => new Date() } = {}) {
   const art1 = (cls, kids, box = `0 0 ${WIDE} ${TALL}`) => { const el = h('div.' + cls); el.innerHTML = `<svg viewBox="${box}" aria-hidden="true" focusable="false">${kids}</svg>`; return el; }; // only ever our own drawings
-  const train = h('div.rm-train'), fall = h('div.rm-fall'), out = h('div.rm-out', h('i.rm-sky'), h('i.rm-orb'), art1('rm-l.rm-view', VIEW()), art1('rm-l', TRACK), train, art1('rm-l', poles), art1('rm-l', `<g class="rm-tv">${tree(604, 330, .9, '')}${tree(1076, 332, 1.05, '')}${[1480, 1830, 2230, 2580].map((x, i) => tree(x, 340, 1.1 + i % 2 * .2, '')).join('')}</g>` + GARDEN), h('i.rm-night'), fall);
+  const train = h('div.rm-train'), fall = h('div.rm-fall'), out = h('div.rm-out', h('i.rm-sky'), h('i.rm-orb'), art1('rm-l.rm-view', VIEW()), art1('rm-l', TRACK), train, art1('rm-l', poles), art1('rm-l', `<g class="rm-tv">${tree(604, 330, .9, '')}${tree(1076, 332, 1.05, '')}${[1480, 1830, 2230, 2580].map((x, i) => tree(x, 340, 1.1 + i % 2 * .2, '')).join('')}</g><g class="rm-ground">${GARDEN}</g>`), h('i.rm-night'), fall);
   const house = art1('rm-l.rm-house0', ''), sun = h('i.rm-sun'), goods = h('div.rm-goods'), dark = h('i.rm-dark'), glow = h('div.rm-glow'), fixed = h('div.rm-fixed'), spot = h('i.rm-spot', { hidden: true }), names = h('div.rm-names', { hidden: true }), mark = h('div.rm-marks'), body = h('span.rm-body'), cat = h('button.rm-mike', { type: 'button', tabindex: -1, 'aria-hidden': 'true', onclick: () => onMike?.() }, body), guest = h('div.rm-guest', { hidden: true });
   const stage = h('div.rm-stage', out, house, sun, fixed, mark, goods, glow, spot, names), world = h('div.rm-world', { 'aria-hidden': 'true' }, stage), view = h('div.rm-view0', { role: 'region', tabindex: 0, 'aria-label': 'Picture of your room. Use the arrow keys to look around it' }, world); goods.append(cat, guest); stage.insertBefore(dark, glow);
   let things = [], k = 1, started = false, alive = true, awake = false, seen = true, habit = null, turnAt = 0, nextTrain = 0, clock = 0, slow = calm(), sky = '', nodes = new Map(), room = '';
@@ -109,8 +109,15 @@ export function roomScene({ onThing, onMike, onSay, onFixed, now = () => new Dat
   let writer = null; const taken = [];
   function label(on, write) { if (write) writer = write; names.hidden = !on; if (!on || !writer || !room) return names.replaceChildren(); const list = [...roomOf(room).fixed.map(f => [f, f.box]), ...things.map(s => [thingOf(s[0]), boxOn(s[0])])]; names.style.setProperty('--n', 1 / k); names.replaceChildren(...list.map(([f]) => h('span', writer(f)))); taken.length = 0;
     [...names.children].forEach((el, i) => { const b = list[i][1], w = el.offsetWidth / k, t = el.offsetHeight / k; let x = Math.min(WIDE - w / 2 - 4, Math.max(w / 2 + 4, b[0] + b[2] / 2)), y = Math.max(4, b[1] + Math.min(b[3] / 2, 60) - t / 2); for (let n = 0; n < 40; n++) { const hit = taken.find(q => Math.abs(q[0] - x) < (q[2] + w) / 2 + 4 && Math.abs(q[1] - y) < t + 3); if (!hit) break; y = hit[1] + t + 4; if (y > TALL - t) { y = 6; x += x > 700 ? -w * .6 : w * .6; } } taken.push([x, y, w]); el.style.left = x + 'px'; el.style.top = y + 'px'; }); }
+  // The mats, walls, doors, garden and view someone has chosen. Their drawings are only fetched when one of them isn't the plain one.
+  let L = null, worn = {};
+  function dress(look) {
+    worn = look; const ids = LOOKS.map(k => look[k]).filter(Boolean); if (ids.length && !L) return void import('./room-looks.js').then(m => { L = m; dress(worn); }, () => {}); if (!L) return;
+    for (const k of ['--mat', '--mat2', '--rush', '--heri', '--join', '--wall', '--deep']) world.style.setProperty(k, L.COLOURS[look.mats]?.[k] || L.COLOURS[look.walls]?.[k] || ''); const set = (el, id, svg) => { if (el && (el.dataset.look || '') !== (id || '')) { el.dataset.look = id || ''; el.innerHTML = svg; } }, d = L.DOORS[look.doors];
+    set(house.querySelector('.rm-doors'), d && look.doors, d ? d(536, 92) + d(1040, 92) : shoji(536) + shoji(1040)); set(out.querySelector('.rm-ground'), L.GARDENS[look.garden] && look.garden, L.GARDENS[look.garden] || GARDEN); set(out.querySelector('.rm-view svg'), L.VIEWS[look.view] && look.view, L.VIEWS[look.view] || VIEW());
+  }
   function draw(all, look = {}, where = 'tatami') {
-    const fresh = room !== where; enter(where); const list = inRoom(all, where); things = list; for (const key of ['mats', 'walls', 'doors', 'garden', 'view']) world.dataset[key] = look[key] || '';
+    const fresh = room !== where; enter(where); const list = inRoom(all, where); things = list; dress(look);
     const keep = new Set(list.map(s => s[0])); for (const [id, el] of nodes) if (!keep.has(id)) { el.remove(); nodes.delete(id); }
     const lights = []; for (const s of list) { const t = thingOf(s[0]), q = railOf(s[1], list); if (!q) continue; let el = nodes.get(s[0]);
       if (!el || el.dataset.bare && drawn(s[0]) || el.dataset.hang !== String(!!q.hang)) { el?.remove(); el = h('button.rm-thing', { type: 'button', tabindex: -1, 'data-id': s[0], 'data-bare': drawn(s[0]) ? null : 1, 'data-hang': String(!!q.hang), onclick: () => onThing?.(s[0]) }); const m = 12, top = q.hang ? -m : -t.h - m; el.style.cssText = `width:${t.w + m * 2}px;height:${t.h + m * 2}px;left:${-t.w / 2 - m}px;top:${top}px`; el.innerHTML = `<svg viewBox="${-t.w / 2 - m} ${top} ${t.w + m * 2} ${t.h + m * 2}" focusable="false">${q.hang || q.kind === 'shelf' ? '' : `<ellipse class="rm-shade" cx="0" cy="-1" rx="${t.w * .52}" ry="${Math.min(9, 3 + t.w * .04)}"/>`}<g transform="translate(0 ${q.hang && !hangs(t) ? t.h : !q.hang && hangs(t) ? -t.h : 0})">${drawn(s[0])}</g></svg>`; nodes.set(s[0], el); goods.append(el); }
@@ -122,7 +129,7 @@ export function roomScene({ onThing, onMike, onSay, onFixed, now = () => new Dat
     if (!room) return false; const all = habits(things, room); let to = want ? all.find(a => a.key === want) : !pickNew && habit && all.find(a => a.key === habit.key); if (want && !to) return false;
     if (!to) { const other = all.filter(a => a.key !== habit?.key), from = other.length ? other : all; to = from[Math.floor(Math.random() * from.length)]; }
     const moved = habit && (Math.abs(habit.x - to.x) > 4 || Math.abs(habit.y - to.y) > 4), far = moved ? Math.hypot(habit.x - to.x, habit.y - to.y) : 0; const was = habit; habit = to; turnAt = now().getTime() + 45000 + Math.random() * 40000;
-    const arrive = () => { if (habit !== to) return; cat.classList.remove('walking'); cat.style.zIndex = Math.round(to.z * 10); body.replaceChildren(mike(to.mood, SIZE, to.wear)); onSay?.(to.say); };
+    const arrive = () => { if (habit !== to) return; cat.classList.remove('walking'); cat.style.zIndex = Math.round(to.z * 10); body.replaceChildren(mike(to.mood, SIZE, to.wear ? { hat: to.wear } : undefined)); onSay?.(to.say); };
     cat.style.transition = 'none'; if (!moved || slow || !awake) { place(cat, to.x, to.y + (to.dy || 0)); arrive(); return true; }
     const ms = Math.min(5200, 500 + far * 7); body.replaceChildren(mike('happy', SIZE)); cat.classList.add('walking'); cat.style.zIndex = Math.round(Math.max(was.z, to.z) * 10) + 2; void cat.offsetWidth; cat.style.transition = `transform ${ms}ms cubic-bezier(.45,.05,.55,.95)`; place(cat, to.x, to.y + (to.dy || 0)); setTimeout(arrive, ms + 30); return true;
   }
