@@ -69,7 +69,14 @@ test('a new version goes in, keeps personal files, and can come out again', t =>
   assert.equal(settle(root, quiet), true); assert.equal(get('server/index.js'), 'new'); assert.ok(!existsSync(join(root, 'server/gone.js'))); assert.equal(get('data/mine'), 'progress'); assert.ok(!existsSync(join(root, 'data/evil'))); assert.equal(get('.env'), 'secret'); assert.equal(settle(root, quiet), false);
   put('.update/go-back', ''); settle(root, quiet); assert.equal(get('server/index.js'), 'old'); assert.ok(existsSync(join(root, 'server/gone.js'))); assert.equal(get('data/mine'), 'progress');
 });
-test('the app shell lists the new pages for offline use', () => { const sw = readFileSync(new URL('../client/sw.js', import.meta.url), 'utf8'); for (const f of ['/server.js', '/report.js', '/server.css']) assert.ok(sw.includes(`'${f}'`)); });
+test('the app shell lists the new pages for offline use', () => { const sw = readFileSync(new URL('../client/sw.js', import.meta.url), 'utf8'), own = readdirSync(new URL('../client/', import.meta.url)).filter(f => /^server(-\w+)?\.(js|css)$/.test(f)); assert.ok(own.length > 9); for (const f of ['report.js', ...own]) assert.ok(sw.includes(`'/${f}'`), f); });
+test('search on the server pages leads somewhere, and every guide link has a heading', () => {
+  const read = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8'), names = readdirSync(new URL('../client/', import.meta.url)).filter(f => /^server-\w+\.js$/.test(f)), all = names.map(f => read('client/' + f)).join('\n'), room = read('client/server-room.js');
+  const pages = [...room.matchAll(/\{ id: '(\w+)'/g)].map(m => m[1]), finds = room.slice(room.indexOf('const FINDS'), room.indexOf('];', room.indexOf('const FINDS'))), to = [...finds.matchAll(/', '(\w+(?:\/\w+)?)', '/g)].map(m => m[1]); assert.ok(pages.length > 9 && to.length > 15);
+  for (const t of to) { const [page, part] = t.split('/'); assert.ok(pages.includes(page), t); if (part) assert.ok(all.includes(`'sv-${part}'`) || all.includes(`['${part}', `) || all.includes(`way('${part}', `), t); }
+  const heads = f => [...read(`docs/${f}.md`).matchAll(/^#+ (.+)$/gm)].map(m => m[1].toLowerCase().replace(/[^\w\- ]/g, '').replace(/ /g, '-'));
+  for (const [, f, at] of [...all.matchAll(/docs\(d, '([A-Z]+)', '([\w-]+)'\)/g), ...[...room.matchAll(/guide: '([\w-]+)'/g)].map(m => [0, 'SERVER', m[1]])]) assert.ok(heads(f).includes(at), `${f}#${at}`);
+});
 
 test('the server knows where other devices can find it', async () => {
   const { whereabouts } = await import('../server/home.js'), ip = (address, internal = false, family = 'IPv4') => ({ address, internal, family }), cards = { lo: [ip('127.0.0.1', true)], en0: [ip('192.168.1.20'), ip('fe80::1', false, 'IPv6')], en1: [ip('169.254.3.4')], wt0: [ip('100.74.76.17')] };
