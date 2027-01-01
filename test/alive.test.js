@@ -29,5 +29,13 @@ test('everyone drawn has parts that move, staff included', () => {
 });
 test('only one place animates eyes, and it stops when less motion is asked for', () => {
   for (const f of ['train.css', 'scenes.css']) assert.doesNotMatch(css(f), /\.blink\{/);
-  assert.match(css('mascot.css'), /prefers-reduced-motion:reduce\)\{[^}]*\.alive,\.alive \*,\.blink[^}]*animation:none!important/);
+  assert.match(css('mascot.css'), /prefers-reduced-motion:reduce\)\{\.r-mark\{animation:none\}[^}]*\.alive,\.alive \*,\.blink[^}]*animation:none!important/);
 });
+test('each kind has a habit of its own', () => {
+  const s = css('mascot.css'), names = ['rabbit', 'bear', 'penguin', 'shiba', 'tanuki', 'redpanda', 'penda', 'ponkotsu', 'maimai'], habits = names.map(k => new RegExp(`\\.is-${k}[^{]*\\{[^}]*(a-(?!look)\\w+)`).exec(s)?.[1]);
+  assert.ok(habits.every(Boolean), String(habits)); assert.equal(new Set(habits).size, names.length); for (const h of habits) assert.ok(s.includes(`@keyframes ${h}{`), h);
+});
+test('only transform and opacity ever move', () => {
+  for (const [, body] of css('mascot.css').matchAll(/@keyframes [\w-]+\{((?:[^{}]*\{[^}]*\})+)\}/g)) for (const [, d] of body.matchAll(/\{([^}]*)\}/g)) for (const x of d.split(';').filter(Boolean)) assert.match(x, /^(transform|opacity):/);
+});
+test('everyone holds still in timed and graded tests', () => { assert.match(css('mascot.css'), /\.testing \.alive,\.testing \.alive \*[^}]*animation:none!important/); });

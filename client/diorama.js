@@ -5,6 +5,8 @@ import { h } from './core.js';
 import { train, FRIENDS } from './train.js';
 import { animal, pace } from './art.js';
 import { sfx } from './sound.js';
+import { atPlatform } from './riders.js';
+import { everyone } from './react.js';
 
 const W = 1600, calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // The same stop always gets the same view, so the numbers come from a fixed start, not from chance.
@@ -51,14 +53,14 @@ export function diorama(line, cls = '', reps = 2) {
   el.innerHTML = SKY + strip('dio-far', far, reps) + strip('dio-near', near, reps); seen?.observe(el); return el; // only ever this file's own drawings
 }
 const draw = (tag, markup) => { const e = h(tag); e.innerHTML = markup; return e; };
-// The cat train at the platform. A tap sends it off, and it comes back round.
+// The cat train at the platform, with its doors open and people moving about. A tap shuts the doors, everyone hurries to a seat, and off it goes and comes back round.
 export function catTrain(stops) {
   const f = Math.min(stops, FRIENDS.length), words = f ? `${f} ${f === 1 ? 'friend' : 'friends'} on board` : 'Finish a stop and a friend gets on';
   const b = h('button.dio-train', { type: 'button', 'aria-label': `The cat train. ${words}. Send it off`, title: words, onclick: async () => {
-    if (b.classList.contains('off')) return; b.classList.add('off'); sfx('leave');
-    if (!calm()) { await b.animate([{ transform: 'none' }, { transform: 'translateX(130%)' }], { duration: 2200, easing: 'cubic-bezier(.6,0,.9,.6)' }).finished.catch(() => {}); await b.animate([{ transform: 'translateX(-160%)' }, { transform: 'none' }], { duration: 2200, easing: 'cubic-bezier(.1,.5,.3,1)' }).finished.catch(() => {}); }
-    b.classList.remove('off');
-  } }, draw('span.one', train(f, 1)), draw('span.two', train(f, 2))); return b;
+    if (b.classList.contains('off')) return; b.classList.add('off'); if (!calm()) { sfx('doors'); await riders.board(); if (!b.isConnected) return; b.classList.add('away'); }
+    sfx('leave'); if (!calm()) { await b.animate([{ transform: 'none' }, { transform: 'translateX(130%)' }], { duration: 2200, easing: 'cubic-bezier(.6,0,.9,.6)' }).finished.catch(() => {}); await b.animate([{ transform: 'translateX(-160%)' }, { transform: 'none' }], { duration: 2200, easing: 'cubic-bezier(.1,.5,.3,1)' }).finished.catch(() => {}); }
+    b.classList.remove('off', 'away'); riders.start();
+  } }, draw('span.one', train(f, 1)), draw('span.two', train(f, 2))), riders = atPlatform(b); riders.start(); return b;
 }
 // A friend lives at every stop. The same one as on the map.
 export const friendAt = i => FRIENDS[i % (FRIENDS.length - 1)];
@@ -72,7 +74,7 @@ export function rideBar(total, line, halfway) {
 // The end of a lesson: the train pulls in beside whoever is waiting.
 export function arrivalScene(line, who) {
   const el = diorama(line, '.dio-arrive'); el.setAttribute('aria-hidden', 'true');
-  el.append(h('i.dio-plat'), draw('span.dio-pull', train(4, 1)), who); return el;
+  const cars = draw('span.dio-pull', train(4, 1)), riders = atPlatform(cars); el.append(h('i.dio-plat'), cars, who); setTimeout(() => { if (el.isConnected) { riders.start(); everyone(cars, 'right'); } }, 1900); return el;
 }
 // The train standing at a platform, as a picture only.
 export const parked = () => { const s = draw('span.dio-parked', train(0, 1)); s.setAttribute('aria-hidden', 'true'); return s; };
