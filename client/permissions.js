@@ -32,6 +32,12 @@ export async function startPermissions() {
 }
 addEventListener('kk-studied', studied); addEventListener('focus', () => S.user && refresh()); globalThis.document?.addEventListener('visibilitychange', () => document.visibilityState === 'visible' && S.user && refresh());
 
+// Somebody pressed "Fix permissions": asks again, one at a time, even after a no, because that can be out of date. The camera and the local network are only tried again if they were refused; otherwise they're asked about when they're needed.
+export async function fix() {
+  await refresh(); const was = NAMES.filter(n => states[n] === 'denied' || (states[n] === 'ask' && (n === 'notifications' || (n === 'microphone' && setting('speaking') !== 'never')))); for (const n of was) await request(n);
+  await refresh(); return { fixed: was.filter(n => states[n] === 'granted'), off: was.filter(n => states[n] !== 'granted'), reminders: device()?.setReminders && saved().on && states.notifications === 'granted' ? await setReminders({}) : null }; // setting them again mends reminders that are on but don't arrive
+}
+
 // ---- what has been offered ----
 const offered = list => keep(OFFERED, [...new Set([...(load(OFFERED) || []), ...list])]);
 // Worth offering: what this app can use here, and has never been offered on this device. What's been offered is kept, not the version, so an update only asks about something new.
@@ -65,7 +71,7 @@ function reminders(button) {
   const days = ORDER.map(d => h('button.chip', { type: 'button', 'aria-label': DAYS[d], onclick: () => { const now = saved().days, next = now.includes(d) ? now.filter(x => x !== d) : [...now, d].sort(); if (next.length) put({ days: next }); else said.textContent = 'Keep at least one day, or turn reminders off.'; } }, DAYS[d].slice(0, 3)));
   const more = h('div.when', h('label.field', h('strong', 'Time'), time), h('div', h('strong', { id: 'rdays' }, 'Days'), h('div.chips', { role: 'group', 'aria-labelledby': 'rdays' }, days)));
   const put = async p => { const ok = await setReminders(p); draw(); if (!ok && states.notifications !== 'denied') said.textContent = 'That didn\'t save. Please try again.'; return ok; };
-  const turnOn = async () => { if (states.notifications === 'ask') await request('notifications'); offered(['notifications']); if (states.notifications !== 'denied') await put({ on: true }); draw(); };
+  const turnOn = async () => { if (states.notifications !== 'granted') await request('notifications'); offered(['notifications']); if (states.notifications !== 'denied') await put({ on: true }); draw(); };
   const act = button ? h('button.btn.wide', { type: 'button', onclick: async () => { act.disabled = true; await turnOn(); act.disabled = false; if (act.hidden) said.focus({ preventScroll: true }); } }, 'Turn on reminders') : h('input', { type: 'checkbox', onchange: async () => { act.disabled = true; if (act.checked) await turnOn(); else await put({ on: false }); act.disabled = false; act.focus({ preventScroll: true }); } });
   function draw() {
     const r = saved(), denied = states.notifications === 'denied', on = really && r.on; if (button) act.hidden = on || denied; else act.checked = on; more.hidden = !on; time.value = r.time; days.forEach((b, i) => b.setAttribute('aria-pressed', String(r.days.includes(ORDER[i])))); if (denied !== !!no.firstChild) fill(no, denied && refused('notifications'));
@@ -75,7 +81,7 @@ function reminders(button) {
 }
 function microphone(button) {
   const said = h('p.muted', { role: 'status', tabindex: -1 }), no = h('div'), act = h('button.btn' + (button ? '.wide' : ''), { type: 'button', onclick: async () => { act.disabled = true; await request('microphone'); act.disabled = false; if (act.hidden) said.focus({ preventScroll: true }); } }, 'Allow the microphone');
-  const draw = () => { const s = states.microphone; act.hidden = s !== 'ask'; if ((s === 'denied') !== !!no.firstChild) fill(no, s === 'denied' && refused('microphone')); said.textContent = { granted: 'The microphone is allowed.', unknown: 'We\'ll ask the first time you say something aloud.', unavailable: device() ? 'The microphone can\'t be used here.' : 'This browser can\'t use the microphone at this address. It needs one that starts with https.', denied: button ? 'That\'s fine. Everything else works the same.' : '' }[s] || ''; };
+  const draw = () => { const s = states.microphone; act.hidden = s !== 'ask'; if ((s === 'denied') !== !!no.firstChild) fill(no, s === 'denied' && refused('microphone')); said.textContent = { granted: 'The microphone is allowed.', unknown: 'We\'ll ask the first time you say something aloud.', unavailable: globalThis.isSecureContext === false ? 'The microphone can\'t be used at this address. It needs one that starts with https.' : device() ? 'The microphone can\'t be used here.' : 'This browser can\'t use the microphone.', denied: button ? 'That\'s fine. Everything else works the same.' : '' }[s] || ''; };
   return live(h('div', h(button ? 'h2' : 'strong', 'Microphone'), h('p', 'For saying words aloud and hearing how clear they were. Your voice isn\'t saved, and speaking is always optional.'), act, no, said), draw);
 }
 const CARD = { notifications: reminders, microphone };
@@ -87,8 +93,16 @@ export function permissionsPage() {
   const title = h('h1', { tabindex: -1 }, asksTitle(list)), page = h('main.page.welcome', { tabindex: -1 }, h('div.wcat', mike('happy', 116)), title, h('p', asksLead(list)), cards(list), h('div.stack', h('button.btn.main.wide', { type: 'button', onclick: () => go('#/') }, 'Carry on')));
   fill($app(), page); scrollTo(0, 0); setTimeout(() => page.isConnected && title.focus({ preventScroll: true }));
 }
+function fixer() {
+  const said = h('p.muted', { role: 'status' }), list = l => l.map(n => SWITCH[n]).join(', '); let busy = false;
+  const act = h('button.btn', { type: 'button', onclick: async () => {
+    if (busy) return; busy = true; said.textContent = 'Checking…'; const r = await fix(); busy = false;
+    said.textContent = [r.fixed.length && `Now allowed: ${list(r.fixed)}.`, r.off.length && `Still off: ${list(r.off)}. ${device()?.openSettings ? 'Press "Open settings" above' : 'Follow the steps above'}${r.off.length > 1 ? ', one at a time' : ''}.`, !r.fixed.length && !r.off.length && 'Nothing is turned off.', r.reminders === true && 'Your reminders have been set again.', r.reminders === false && 'Your reminders couldn\'t be set. Please try again.'].filter(Boolean).join(' ');
+  } }, 'Fix permissions');
+  return live(h('div', act, h('p.muted', h('small', 'If something isn\'t working, this asks for it again.')), said), () => { act.parentNode.hidden = !device() && states.microphone === 'unavailable'; });
+}
 export function permissionsPanel() {
   const net = h('div'), cam = h('div'), row = (el, name, title, text) => { const s = states[name]; if (el.dataset.s === s) return; el.dataset.s = s; el.hidden = !['granted', 'ask', 'denied', 'unknown'].includes(s); fill(el, h('strong', title), s === 'denied' ? refused(name) : h('p', text[s])); };
-  const app = / Kakueki(App|Client)\//.test(navigator.userAgent), el = h('div.panel.form.perms', h('h2', 'Permissions'), device()?.setReminders ? reminders() : !device() && !app && h('div', h('strong', 'Lesson reminders'), h('p', 'The Kakueki apps can remind you to study. A browser can\'t once Kakueki is closed, so there are none here.')), microphone(), net, cam);
+  const app = / Kakueki(App|Client)\//.test(navigator.userAgent), el = h('div.panel.form.perms', h('h2', 'Permissions'), device()?.setReminders ? reminders() : !device() && !app && h('div', h('strong', 'Lesson reminders'), h('p', 'The Kakueki apps can remind you to study. A browser can\'t once Kakueki is closed, so there are none here.')), microphone(), net, cam, fixer());
   refresh(); return live(el, () => { row(net, 'localNetwork', 'Local network', { granted: 'Kakueki can reach your server at home.', ask: 'We\'ll ask when you connect to a server at home.', unknown: 'Your device doesn\'t tell us. If a server at home can\'t be reached, check this first: ' + steps('localNetwork') }); row(cam, 'camera', 'Camera', { granted: 'Allowed, for scanning a server\'s code.', ask: 'We\'ll ask if you scan a server\'s code.', unknown: 'We\'ll ask if you scan a server\'s code.' }); });
 }

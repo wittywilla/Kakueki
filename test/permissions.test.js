@@ -19,6 +19,12 @@ test('a no is a no, and a device that breaks or says nothing is not a yes', asyn
   await app({ notifications: 'ask', microphone: 'ask' }, { says: 'denied' }); assert.equal(await P.request('microphone'), 'denied'); assert.deepEqual(calls, ['ask microphone']);
   await app({ microphone: 'perhaps' }); assert.equal(await P.stateOf('microphone'), 'unavailable'); await app({}, { fns: { permissions: async () => { throw new Error('no'); } } }); assert.deepEqual(P.toOffer(), []);
 });
+test('Fix permissions asks again one at a time, and mends reminders', async () => {
+  box.clear(); const st = { notifications: 'denied', microphone: 'denied', camera: 'ask', localNetwork: 'unneeded' }; await app(st); assert.deepEqual(await P.fix(), { fixed: ['notifications', 'microphone'], off: [], reminders: null }); assert.deepEqual(calls, ['ask notifications', 'ask microphone'], 'not the camera, which nobody has needed yet');
+  await P.setReminders({ on: true }); calls.length = 0; assert.deepEqual(await P.fix(), { fixed: [], off: [], reminders: true }); assert.ok(calls.at(-1).on, 'sent again');
+  await app({ notifications: 'denied', microphone: 'granted', camera: 'denied' }, { says: 'denied' }); assert.deepEqual(await P.fix(), { fixed: [], off: ['notifications', 'camera'], reminders: null }); await P.setReminders({ on: false });
+  S.settings = { speaking: 'never' }; await app({ notifications: 'unneeded', microphone: 'ask' }); assert.deepEqual(await P.fix(), { fixed: [], off: [], reminders: null }); S.settings = {};
+});
 test('reminders are off until chosen, start again with the app, and follow the device', async () => {
   box.clear(); const st = { notifications: 'granted' }; await app(st); assert.ok(!calls.some(c => c.time), 'nothing set by itself');
   assert.ok(await P.setReminders({ on: true, time: '07:30', days: [1, 3] })); assert.deepEqual(calls.at(-1), { on: true, time: '07:30', days: [1, 3] });
