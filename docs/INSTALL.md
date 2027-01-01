@@ -257,6 +257,8 @@ How to set one:
 
 If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki.
 
+**Sound-by-sound listening** shows people which sound to fix when they speak. The owner adds it in **Settings > Speaking**, and the server downloads it once (138 MB). If the server can't reach the internet, get the two files listed in `server/listening.json` on another computer. Name them `sounds.onnx` and `runtime.wasm`, and put them in a folder called `listening` inside the `voice` folder.
+
 **Extra voices and speech recognition** are optional. Extra voices let you choose who's speaking, and can say lines you've added to the lessons yourself. Speech recognition gives **Say this** a second opinion. Without it, you're still graded, and can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
 
 From the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.

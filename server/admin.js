@@ -7,7 +7,7 @@ import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, envSignup, github, secure = false, address = () => null }) {
+export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
@@ -34,6 +34,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     },
     'GET /api/admin/voice': async () => ({ voices: (await voice.list()).filter(v => !v.recorded).length, recorded: recordings.status(), speech: await voice.hears(), setUp: voice.setUp }),
     // Fetching the recorded voice from GitHub. It's checked against the fingerprint this version expects.
+    'POST /api/admin/get-listening': () => { if (!listening.download()) throw new Fail(400, 'This version doesn\'t have that download.'); return listening.status(); },
     'POST /api/admin/get-voice': () => { if (!recordings.download()) throw new Fail(400, 'This version doesn\'t have a voice to download.'); return recordings.status(); },
     'GET /api/admin/lesson': ({ url }) => plain(() => lessons.get(url.searchParams.get('file') || '')),
     'GET /api/admin/reports': () => ({ reports: sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user ORDER BY r.status DESC, r.ts DESC LIMIT 200').all().map(report) }),
