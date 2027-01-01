@@ -4,12 +4,14 @@
 pub mod accounts;
 pub mod admin;
 mod backups;
+pub mod beat;
 pub mod course;
 pub mod db;
 mod downloads;
-mod engines;
+pub mod engines;
 pub mod fetch;
 pub mod fsrs;
+pub mod home;
 pub mod http;
 mod learn;
 pub mod log;
