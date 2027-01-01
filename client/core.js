@@ -48,10 +48,13 @@ export const known = id => { const c = card(id); return !!c && c.rating > 1; };
 
 // Which stretch of progress this is. A reset starts a new one, and nothing made before it is ever sent again (server/ERASING.md).
 export const era = () => S.data?.era || '', ours = r => (r.era || '') === era();
-export async function api(path, body) {
+// Parental controls: when something needs the PIN, this asks for it and tries once more. parental.js sets it.
+let onLocked = null; export const whenLocked = fn => { onLocked = fn; };
+export async function api(path, body, asked) {
   if (body && S.data?.era !== undefined) body = { era: S.data.era, ...body };
   const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
   const data = await r.json().catch(() => ({}));
+  if (r.status === 423 && data.need === 'pin' && onLocked && !asked && await onLocked(data.lock)) return api(path, body, true);
   if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status === 409 && data.reset) dispatchEvent(new Event('kk-reset')); else if (r.status !== 401 && r.status !== 423) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
   return data;
 }
@@ -63,15 +66,21 @@ const keep = (mode, ask) => new Promise((yes, no) => {
 });
 export async function loadAll() {
   try {
-    const [content, data] = await Promise.all([S.content || api('content'), api('state')]);
+    const [content, data] = await Promise.all([S.content?.whole || S.content || api('content'), api('state')]);
     const mine = data.user.inside; // the app that carries everything has all this already
-    if (content !== S.content && !mine) keep('readwrite', s => s.put(content, 'content')).then(() => localStorage.removeItem('kk-content')).catch(() => {});
-    useContent(content); useState(data); if (!mine) store.set('kk-state', data);
+    if (content !== (S.content?.whole || S.content) && !mine) keep('readwrite', s => s.put(content, 'content')).then(() => localStorage.removeItem('kk-content')).catch(() => {});
+    useContent(shelf(content, data)); useState(data); if (!mine) store.set('kk-state', data);
   } catch (e) {
     if (e.status) throw e;
     const c = await keep('readonly', s => s.get('content')).catch(() => null) || store.get('kk-content'), d = store.get('kk-state'); if (!c || !d) throw e;
-    useContent(c); useState(d); toast('You\'re offline. We\'ll save your answers once you\'re back.');
+    useContent(shelf(c, d)); useState(d); toast('You\'re offline. We\'ll save your answers once you\'re back.');
   }
+}
+// A parent can keep reading to easier levels. What's harder is left out here, once, so no page has to think about it. Lessons are never touched.
+export const easyEnough = (level, most) => !most || (typeof level === 'number' ? level : 6 - +level[1]) <= 6 - +most[1];
+function shelf(c, d) {
+  const most = (d.controls?.on && d.controls.most) || null; if (S.content && (S.content.whole || S.content) === c && (S.content.most || null) === most) return S.content; if (!most) return c;
+  const ok = x => easyEnough(x.level, most), sp = c.spoken; return { ...c, whole: c, most, journeys: c.journeys.filter(ok), ...(sp && { spoken: Object.fromEntries(Object.entries(sp).map(([k, v]) => [k, Array.isArray(v) ? v.filter(ok) : v])) }) };
 }
 function useContent(c) {
   if (S.content === c) return;
@@ -83,7 +92,7 @@ function useState(d) {
   S.cards = new Map(d.cards.map(c => [cardKey(c.item, c.skill), c]));
   // Answers given offline and not yet sent still count on this device.
   for (const r of queue()) local(r);
-  document.documentElement.dataset.theme = setting('theme');
+  document.documentElement.dataset.theme = setting('theme'); dispatchEvent(new Event('kk-state'));
 }
 export const now = () => Date.now() + (S.skew || 0);
 const qKey = () => 'kk-queue-' + (S.user?.name || '').toLowerCase();
@@ -115,7 +124,7 @@ export function noteGame(item, skill, ok, source) {
   if (!ok || c.due <= now()) record([{ item, skill, rating: ok ? 3 : 1, source }]);
 }
 export const dueCards = () => [...S.cards.values()].filter(c => c.due <= now() && S.items.has(c.item)).sort((a, b) => a.due - b.due);
-export async function saveSettings(patch) { Object.assign(S.settings, patch); document.documentElement.dataset.theme = setting('theme'); try { await api('settings', patch); } catch (e) { toast('Not saved: ' + e.message); } }
+export async function saveSettings(patch) { const was = S.settings; S.settings = { ...was, ...patch }; document.documentElement.dataset.theme = setting('theme'); try { await api('settings', patch); } catch (e) { if (e.status === 423) S.settings = was; else toast('Not saved: ' + e.message); } }
 
 export const unsaved = () => toast(S.user?.inside ? 'You finished, but Kakueki couldn\'t save it on this device.' : 'You finished, but we couldn\'t reach the server to save it.');
 

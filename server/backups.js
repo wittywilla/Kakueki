@@ -2,6 +2,7 @@
 import { DatabaseSync } from 'node:sqlite';
 import { copyFileSync, existsSync, mkdirSync, readdirSync, renameSync, rmSync, statSync } from 'node:fs';
 import { join } from 'node:path';
+import { putControls, readControls } from './parental.js';
 
 const NAME = /^[\w-]+\.db$/, DAY = 86400000, NEXT = 'restore-next.db';
 export function createBackups(db, dataDir) {
@@ -25,5 +26,7 @@ export function createBackups(db, dataDir) {
 }
 export function finishRestore(dataDir) {
   const next = join(dataDir, NEXT); if (!existsSync(next)) return false;
-  for (const x of ['', '-wal', '-shm']) rmSync(join(dataDir, 'kakueki.db' + x), { force: true }); renameSync(next, join(dataDir, 'kakueki.db')); return true;
+  // Parental controls that were on stay on, whatever the copy says.
+  const db = join(dataDir, 'kakueki.db'), kept = existsSync(db) ? readControls(DatabaseSync, db) : []; try { putControls(DatabaseSync, next, kept); } catch (e) { console.error('Parental controls couldn\'t be carried over to the restored copy: ' + e.message); } for (const x of ['-wal', '-shm']) rmSync(next + x, { force: true });
+  for (const x of ['', '-wal', '-shm']) rmSync(db + x, { force: true }); renameSync(next, db); return true;
 }

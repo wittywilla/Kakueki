@@ -5,6 +5,8 @@ import { createVoice } from './voice.js';
 const real = globalThis.fetch.bind(globalThis), here = new URL(location.href), file = async f => { const r = await real('/local/' + f); if (!r.ok) throw new Error(`${f} answered ${r.status}`); return r.json(); };
 const json = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'Content-Type': 'application/json' } }), line = createVoice('/voice.bin', real); let starting = null;
 const study = () => starting ??= Promise.all([file('course.json'), file('about.json')]).then(([course, about]) => createStudy({ course, about, file, store: createStore() })).catch(e => { starting = null; throw e; });
+// Out of sight, everything a parent opened locks again, whatever the page does.
+globalThis.document?.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') starting?.then(s => s('POST', 'controls/close', {}, here)).catch(() => {}); });
 // Asks the system not to clear progress when space runs low.
 try { navigator.storage?.persist?.().catch(() => {}); } catch {}
 
@@ -19,5 +21,5 @@ globalThis.fetch = async (input, init = {}) => {
   try {
     const name = url.pathname.slice(5); if (name === 'content') return real('/local/content.json'); if (name === 'tts') return await say(url.searchParams);
     return json(await (await study())(init.method || 'GET', name, init.body ? JSON.parse(init.body) : {}, url));
-  } catch (e) { if (!e.status) console.error(e); return json({ error: e.status ? e.message : sorry(e), inside: true, ...e.more }, e.status || 500); }
+  } catch (e) { if (!e.status) console.error(e); return json({ error: e.status ? e.message : sorry(e), ...e.more, inside: true }, e.status || 500); }
 };

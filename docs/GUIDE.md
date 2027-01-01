@@ -208,6 +208,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Voice** | Sound on or off, which voice, and how fast |
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
+| **Parental controls** | A PIN for anything that could lose progress or change the app. [For parents](PARENTS.md) |
 | **Help** | The tutorial, this guide, and reporting an issue |
 | **Reset or delete** | Starting again, or [deleting your account](#start-again-or-delete-your-account). Without a server, erasing everything on this device |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
@@ -283,7 +284,7 @@ Both are in **Settings > Reset or delete**. First you see exactly what's erased 
 - **Reset my progress** erases what you've studied, your reviews, points, streak and stamps. You keep your account, password and settings.
 - **Delete my account** erases your account and everything in it, and signs you out everywhere.
 
-On a server, you confirm with your password. Kakueki for phones and tablets has no password, so you type a word instead. There, the second button is **Erase everything on this device**.
+On a server, you confirm with your password. Kakueki for phones and tablets has no password, so you type a word instead. There, the second button is **Erase everything on this device**. With [parental controls](PARENTS.md) on, both need the grown-up's PIN first. Without a server, the PIN takes the place of the word.
 
 **If you share a server,** its owner chooses how each of these works. They can let you do it yourself, ask you to send them a request, or turn it off. If you've sent a request, Settings shows that it's waiting, and you can withdraw it.
 

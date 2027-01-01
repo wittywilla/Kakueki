@@ -128,3 +128,10 @@ test('resetting and erasing on the device leave nothing behind, and nothing come
   const late = await b.post('/api/reviews', { ...rev('late'), era: was }); assert.deepEqual([late.status, late.body.reset], [409, true]); assert.equal((await b.post('/api/reviews', { ...rev('new'), era: s.era })).status, 200); assert.equal((await state()).cards.length, 1);
   await erase('delete'); s = await state(); assert.deepEqual([s.cards, Object.keys(s.settings)], [[], ['course']]); s = (await (await open(b.idb)).get('/api/state')).body; assert.equal(s.cards.length, 0, 'still gone after a restart');
 });
+test('with parental controls, erasing on the device needs the PIN, and a reset leaves them alone', async t => {
+  still(t); const b = await open(), P = 'a'.repeat(64), erase = what => b.post('/api/erase', { what, sure: true }), era = async () => (await b.get('/api/state')).body.era;
+  await b.post('/api/tap', { day: day(NOW) }); const was = await era(); assert.equal((await b.post('/api/controls/on', { salt: 'b'.repeat(32), key: P, recovery: 'c'.repeat(64), locks: [], most: null })).status, 200); await b.post('/api/controls/close', {});
+  for (const what of ['reset', 'delete']) { const r = await erase(what); assert.deepEqual([r.status, r.body.need, r.body.lock], [423, 'pin', what]); } assert.equal(await era(), was, 'nothing was erased');
+  await b.post('/api/controls/open', { key: P }); assert.equal((await erase('reset')).status, 200); assert.notEqual(await era(), was); assert.equal((await b.get('/api/controls')).body.on, true);
+  assert.equal((await b.post('/api/controls/close', { era: was })).status, 200, 'the PIN works whatever the page last heard'); assert.equal((await erase('delete')).status, 423); await b.post('/api/controls/open', { key: P }); assert.equal((await erase('delete')).status, 200); assert.equal((await b.get('/api/controls')).body.on, false, 'a fresh start has none');
+});

@@ -88,6 +88,8 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **If someone's locked out,** choose **Help them back in**. You get a code that works once, for 24 hours. Give it to them yourself, in person or in a message you trust. On the sign-in page they choose **I forgot my password** and pick a new one. You never see it, and their progress is kept.
 
+**For a child,** choose **Make this a child's account** and pick a PIN. They can learn as before, and anything that could lose progress needs the PIN. You can change what's locked, set a new PIN or turn it off in the same place. [More for parents](PARENTS.md).
+
 **To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
 
 **When people want to start again or leave,** they can do it in their own Settings. You choose how, separately for **resetting progress** and **deleting an account**:

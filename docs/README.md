@@ -27,6 +27,7 @@ To study offline with a server, its address needs https. The iPhone and iPad app
 | <img src="images/stop-5.svg" width="40" alt="5"> | **[Writing lessons](CONTENT.md)**: the format of words, kanji, grammar and stories, plus [how we write about LGBTQ+ people](INCLUSION.md) | Lesson writers |
 | <img src="images/stop-6.svg" width="40" alt="6"> | **[Changing the course](COURSE-UPDATES.md)**: edit lessons without losing progress | Lesson writers |
 | <img src="images/stop-7.svg" width="40" alt="7"> | **[Release channels](RELEASE-CHANNELS.md)**: how changes become releases | Contributors |
+| <img src="images/stop-4.svg" width="40" alt=""> | **[For parents](PARENTS.md)**: a PIN that keeps progress and settings safe when a child uses Kakueki | Parents and carers |
 | ♥ | **[Donations and app stores](DONATIONS.md)**: where the donate buttons appear, and why | Anyone packaging the app |
 
 New here? Start with [your first ten minutes](GUIDE.md#your-first-ten-minutes).

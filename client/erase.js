@@ -5,6 +5,7 @@ import { keepCopy } from './inside.js';
 import { place } from './join.js';
 import { sync } from './write.js';
 import { mike } from './mascot.js';
+import { askFirst, controls } from './parental.js';
 
 const n = (x, one, many) => `${x.toLocaleString()} ${x === 1 ? one : many}`, when = ts => new Date(ts).toLocaleString('en', { dateStyle: 'medium', timeStyle: 'short' });
 const inside = () => !!S.user.inside, here = () => (S.user.desktop ? 'this computer' : inside() ? 'this device' : 'this server');
@@ -30,8 +31,8 @@ const list = (title, rows) => [h('h3', title), h('ul.er-list', rows.map(r => h('
 // The words for each of the two, in each place. ask: the owner has to agree first.
 function words(what, d, ask) {
   const on = here(), del = what === 'delete', dev = inside(), owner = S.user.owner, linked = dev && place(), app = !dev && / KakuekiJoin\/1/.test(navigator.userAgent);
-  const gone = erased(d.has); if (del) gone.push(...(dev ? ['Your settings and backups on this device'] : [`Your account, ${S.user.name}, with its password and recovery code`, 'Your settings, and any backups of your progress kept with your account', d.has.reports > 0 && n(d.has.reports, 'problem report you sent', 'problem reports you sent'), d.wipes && 'Every backup Kakueki made on this computer'])); else gone.push('Any backups of your progress kept with your account');
-  const stay = del ? [dev && 'The Kakueki app and its lessons. To remove those too, delete the app.', d.wipes && !dev && 'Kakueki itself, and any lessons you changed', linked && `Your account and progress on ${linked.name || linked.url}. To erase those, open that server and use its Settings.`, app && 'The progress this app had on this device before you connected. To erase that too, disconnect first, then open Settings.'] : [dev ? 'Your settings' : 'Your account, password and settings', !dev && d.has.reports > 0 && 'Problem reports you sent', linked && `Your progress on ${linked.name || linked.url}`, app && 'The progress this app had on this device before you connected. To erase that too, disconnect first, then open Settings.'];
+  const gone = erased(d.has); if (del && controls()) gone.push('Parental controls, and their PIN'); if (del) gone.push(...(dev ? ['Your settings and backups on this device'] : [`Your account, ${S.user.name}, with its password and recovery code`, 'Your settings, and any backups of your progress kept with your account', d.has.reports > 0 && n(d.has.reports, 'problem report you sent', 'problem reports you sent'), d.wipes && 'Every backup Kakueki made on this computer'])); else gone.push('Any backups of your progress kept with your account');
+  const stay = del ? [dev && 'The Kakueki app and its lessons. To remove those too, delete the app.', d.wipes && !dev && 'Kakueki itself, and any lessons you changed', linked && `Your account and progress on ${linked.name || linked.url}. To erase those, open that server and use its Settings.`, app && 'The progress this app had on this device before you connected. To erase that too, disconnect first, then open Settings.'] : [dev ? 'Your settings' : 'Your account, password and settings', controls() && 'Parental controls, and their PIN', !dev && d.has.reports > 0 && 'Problem reports you sent', linked && `Your progress on ${linked.name || linked.url}`, app && 'The progress this app had on this device before you connected. To erase that too, disconnect first, then open Settings.'];
   return {
     button: ask ? (del ? 'Ask to delete my account' : 'Ask to reset my progress') : del ? (dev ? 'Erase everything on this device' : 'Delete my account') : 'Reset my progress',
     title: del ? (dev ? 'Erase everything on this device?' : 'Delete your account?') : dev ? 'Reset your progress on this device?' : 'Reset your progress?',
@@ -41,16 +42,25 @@ function words(what, d, ask) {
   };
 }
 
-function box(what, d, { redraw, boot }) {
-  const ask = d[what].mode === 'ask', dev = inside(), del = what === 'delete', w = words(what, d, ask), WORD = del ? 'erase' : 'reset', err = h('p.err', { role: 'alert' });
-  const field = dev ? h('input.type', { id: 'er-word', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', 'aria-describedby': 'er-err', required: true }) : h('input.type', { id: 'er-pw', type: 'password', autocomplete: 'current-password', maxlength: 200, 'aria-describedby': 'er-err', required: true }); err.id = 'er-err';
-  const yes = h('button.btn.wide.er-go', w.button), no = m => { err.textContent = m; field.select(); field.focus(); };
+// How someone shows they mean it: their password on a server, and a typed word on a device of their own. Where there are parental controls, a grown-up's PIN has been asked for already (how: 'pin'), so the word isn't needed.
+// key: what to send. It's null if they have to try again.
+function confirmation(what, how, no) {
+  const dev = inside(), word = what === 'delete' ? 'erase' : 'reset'; if (dev && how === 'pin') return { parts: [], key: async () => ({ sure: true }) };
+  const rest = { 'aria-describedby': 'er-err', required: true }, field = dev ? h('input.type', { id: 'er-word', autocomplete: 'off', autocapitalize: 'none', autocorrect: 'off', spellcheck: 'false', ...rest }) : h('input.type', { id: 'er-pw', type: 'password', autocomplete: 'current-password', maxlength: 200, ...rest });
+  return {
+    field, parts: [!dev && h('input', { type: 'text', autocomplete: 'username', value: S.user.name, hidden: true }), h('label', { for: field.id }, dev ? ['Type ', h('strong', word), ' to confirm'] : 'Your password'), field],
+    key: async () => { if (!dev) return { key: await keyFor(S.user.name, field.value) }; if (field.value.trim().toLowerCase() === word) return { sure: true }; no(`Type ${word} to carry on. Nothing has been erased.`); return null; },
+  };
+}
+function box(what, d, how, { redraw, boot }) {
+  const ask = d[what].mode === 'ask', dev = inside(), del = what === 'delete', w = words(what, d, ask), err = h('p.err', { id: 'er-err', role: 'alert' });
+  const yes = h('button.btn.wide.er-go', w.button), no = m => { err.textContent = m; sure.field?.select(); yes.disabled = false; (sure.field || yes).focus(); }, sure = confirmation(what, how, no);
   const copy = h('button.btn', { type: 'button', onclick: async () => { copy.disabled = true; try { await flush(); await sync(); await keepCopy(); } finally { copy.disabled = false; } } }, 'Save a copy of my progress');
   async function send(e) {
-    e.preventDefault(); if (yes.disabled) return; err.textContent = ''; if (dev && field.value.trim().toLowerCase() !== WORD) return no(`Type ${WORD} to carry on. Nothing has been erased.`);
+    e.preventDefault(); if (yes.disabled) return; err.textContent = '';
     yes.disabled = true; yes.textContent = 'Just a moment…'; await new Promise(r => setTimeout(r, 30));
     try {
-      const r = await api('erase', { what, mode: d[what].mode, ...(dev ? { sure: true } : { key: await keyFor(S.user.name, field.value) }) });
+      const key = await sure.key(); if (!key) return; const r = await api('erase', { what, mode: d[what].mode, ...key });
       if (r.waiting) { close(); toast('Your request was sent to the owner.'); return redraw(); } const name = S.user.name || ''; forget(name); close(); if (del) return bye(dev, boot);
       await loadAll(); dispatchEvent(new Event('kk-line')); go('#/'); toast('Your progress was reset. Welcome back to the first stop.');
     } catch (x) {
@@ -60,7 +70,7 @@ function box(what, d, { redraw, boot }) {
   }
   const top = h('h2', { tabindex: -1 }, w.title), close = sheet(w.title, h('div.erase', top, h('p', w.lead, ' ', h('strong', 'You can\'t undo this.')), ask && h('p.er-ask', h('strong', 'The owner of this server has to agree first.'), ' They\'ll see your name, what you asked for, and the numbers below. Until they answer, nothing changes, and you can withdraw your request. Anything you study while you wait is erased too.', del && ' If they agree, you\'ll be signed out. That\'s how you\'ll know it\'s done.'),
     list('What\'s erased', w.gone), w.stay.length > 0 && list('What stays', w.stay), list('Good to know', w.notes), h('div.er-copy', copy, h('small', 'A file with everything you\'ve done. The full Kakueki app can open it if you change your mind.')),
-    h('form.form', { onsubmit: send, novalidate: true }, !dev && h('input', { type: 'text', autocomplete: 'username', value: S.user.name, hidden: true }), h('label', { for: field.id }, dev ? ['Type ', h('strong', WORD), ' to confirm'] : 'Your password'), field, err, yes)));
+    h('form.form', { onsubmit: send, novalidate: true }, sure.parts, err, yes)));
   document.querySelector('#sheet-root .sheet-in>.btn:last-child').textContent = 'Cancel'; top.focus({ preventScroll: true });
 }
 function bye(dev, boot) {
@@ -76,10 +86,10 @@ export function erasePanel(boot) {
     const at = panel.contains(document.activeElement) && document.activeElement.id; let d; try { d = await api('erase'); } catch (e) { return fill(body, h('p', e.status ? e.message : 'You\'re offline. Connect to the server to reset your progress or delete your account.'), h('button.btn', { type: 'button', onclick: draw }, 'Try again')); }
     fill(body, ['reset', 'delete'].map(what => part(what, d))); if (at) (document.getElementById(at) || body.querySelector('button'))?.focus({ preventScroll: true });
   };
-  const open = async what => { const id = 'er-' + what; let d; try { await flush(); await sync(); d = await api('erase'); } catch (e) { return toast(e.status ? e.message : 'You\'re offline. Nothing has changed.'); } const m = d[what].mode, was = document.getElementById(id)?.dataset.mode; if (m !== was || d[what].request?.status === 'waiting') { await draw(); return toast('The owner of this server has just changed how this works. Look again before you carry on.'); } box(what, d, { redraw: draw, boot }); };
+  const open = async what => { const id = 'er-' + what, how = await askFirst(what); if (!how) return; let d; try { await flush(); await sync(); d = await api('erase'); } catch (e) { return toast(e.status ? e.message : 'You\'re offline. Nothing has changed.'); } const m = d[what].mode, was = document.getElementById(id)?.dataset.mode; if (m !== was || d[what].request?.status === 'waiting') { await draw(); return toast('The owner of this server has just changed how this works. Look again before you carry on.'); } box(what, d, how, { redraw: draw, boot }); };
   function part(what, d) {
     const { mode, request: r } = d[what], del = what === 'delete', w = words(what, d, mode === 'ask'), id = 'er-' + what, thing = del ? 'delete your account' : 'reset your progress';
-    const note = t => h('small', { id: id + '-why' }, t), btn = (label, run) => h('button.btn', { type: 'button', id, 'data-mode': mode, 'aria-describedby': id + '-why', onclick: run }, label);
+    const note = t => h('small', { id: id + '-why' }, t), btn = (label, run) => h('button.btn', { type: 'button', id, 'data-mode': mode, 'data-lock-hint': what, 'aria-describedby': id + '-why', onclick: run }, label);
     if (r?.status === 'waiting') return h('div.er-part', h('p', { role: 'status' }, h('strong', del ? 'Waiting for the owner to delete your account' : 'Waiting for the owner to reset your progress')), h('button.btn', { type: 'button', id, 'aria-describedby': id + '-why', onclick: async () => { try { await api('erase/withdraw', { what }); toast('Your request was withdrawn. Nothing was erased.'); await draw(); } catch (e) { toast(e.status ? e.message : 'You\'re offline. Your request is still waiting.'); } } }, 'Withdraw my request'), note(`You asked on ${when(r.ts)}. Nothing changes until they answer.`));
     // It can still be reached with the keyboard, so that the reason is read out with it.
     const off = t => h('div.er-part', h('button.btn.er-off', { type: 'button', id, 'data-mode': mode, 'aria-disabled': 'true', 'aria-describedby': id + '-why', onclick: () => toast(t) }, w.button), note(t));

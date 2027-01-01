@@ -7,14 +7,14 @@ export const MODES = ['self', 'ask', 'off'], WHAT = ['reset', 'delete'], CONF = 
 export const newEra = () => randomBytes(8).toString('hex');
 // Saving anything from before a reset could bring back what was erased, so everything that's sent is checked, apart from these. A route added later is checked too, unless it's put here.
 const FREE = new Set(['signup', 'salt', 'login', 'recover', 'logout', 'password', 'recovery-code', 'settings', 'report', 'carry', 'join/ticket', 'join/arrive', 'erase', 'erase/withdraw']);
-export const saves = key => key.startsWith('POST /api/') && !key.startsWith('POST /api/admin/') && !FREE.has(key.slice(10));
+export const saves = key => key.startsWith('POST /api/') && !key.startsWith('POST /api/admin/') && !key.startsWith('POST /api/controls/') && !FREE.has(key.slice(10));
 // A reset empties every table with a "user" column except these, so a table added later is never forgotten. Parental controls stay, or a reset would be a way around them. A test makes sure each one is written down.
 const KEPT = new Set(['sessions', 'reports', 'erasures', 'joins', 'controls']);
 // What's learned, not chosen: where a placement quiz or the map left off.
 const PLACES = ['start', 'line'];
 const DID = { reset: 'reset their progress', delete: 'deleted their account' };
 
-export function createErase({ db, sql, tx, Fail, accounts, isOwner, conf = () => ({}), backups = () => [], daily = () => false, desktop = process.env.KAKUEKI_DESKTOP === '1', forgotten = () => {}, dropBackups = () => {}, signOut = () => {} }) {
+export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, conf = () => ({}), backups = () => [], daily = () => false, desktop = process.env.KAKUEKI_DESKTOP === '1', forgotten = () => {}, dropBackups = () => {}, signOut = () => {} }) {
   db.exec("CREATE TABLE IF NOT EXISTS erasures(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, what TEXT NOT NULL, ts INTEGER NOT NULL, status TEXT NOT NULL, PRIMARY KEY(user, what)) WITHOUT ROWID");
   const tables = () => db.prepare("SELECT m.name FROM sqlite_schema m WHERE m.type='table' AND EXISTS(SELECT 1 FROM pragma_table_info(m.name) c WHERE c.name='user') ORDER BY m.name").all().map(t => t.name);
   const alone = () => sql('SELECT count(*) n FROM users').get().n === 1, modeOf = what => { const m = conf()[CONF[what]]; return MODES.includes(m) ? m : 'self'; };
@@ -39,7 +39,7 @@ export function createErase({ db, sql, tx, Fail, accounts, isOwner, conf = () =>
       sql('UPDATE joins SET before=NULL WHERE user=?').run(user.id); // the ids stay, so a late retry can't copy anything in again
       sql("DELETE FROM erasures WHERE user=? AND what='reset'").run(user.id);
       const set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings); for (const k of PLACES) delete set[k]; for (const k of ['hat', 'design']) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k];
-      sql('UPDATE users SET settings=?, era=?, era_at=? WHERE id=?').run(JSON.stringify(set), era, Date.now(), user.id);
+      sql("UPDATE users SET settings=?, era=?, era_at=?, era_why='reset' WHERE id=?").run(JSON.stringify(set), era, Date.now(), user.id);
     });
     scrub(); return { era };
   }
@@ -64,9 +64,10 @@ export function createErase({ db, sql, tx, Fail, accounts, isOwner, conf = () =>
     routes: {
       'GET /api/erase': ({ user }) => ({ reset: { mode: mode(user, 'reset'), request: request(user, 'reset') }, delete: { mode: mode(user, 'delete'), request: request(user, 'delete') }, has: has(user.id), backups: copies(), wipes: wipes(user) }),
       // mode: what the page said would happen. If the owner has changed it since, nothing happens, and the page says so.
-      'POST /api/erase': async ({ user, body, req, res }) => {
+      'POST /api/erase': async ({ user, body, req, res, token }) => {
         const { what } = body; if (!WHAT.includes(what)) throw new Fail(400, 'Something was missing from that. Reload the page, then try again.'); accounts.need(body, 'key');
         const allowed = () => {
+          controls?.need(user, token, what); // a grown-up's PIN as well, where there are parental controls
           const m = mode(user, what), no = (status, text) => Object.assign(new Fail(status, text), { more: { changed: true } });
           if (m === 'owner') throw no(403, 'You look after this server, so your account can\'t be deleted on its own. Nothing was erased.'); if (m === 'off') throw no(403, 'The owner of this server has turned this off. Nothing was erased.');
           if (body.mode !== m) throw no(409, 'The owner of this server has just changed how this works. Nothing was erased. Look again before you carry on.'); return m;

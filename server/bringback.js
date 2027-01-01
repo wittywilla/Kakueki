@@ -31,11 +31,11 @@ export function createBringBack({ db, tx, Fail }) {
             const mine = cols(db, t).map(c => c.name).filter(c => !skip.includes(c)); let q, keys;
             for (const r of rows) { if (!q) { keys = mine.filter(c => c in r); q = db.prepare(`INSERT INTO ${id(t)}(${keys.map(id)}) VALUES(${keys.map(() => '?')})`); } const x = q.run(...keys.map(k => r[k])); if (t === 'users') return Number(x.lastInsertRowid); }
           };
-          if (now) { db.prepare('UPDATE users SET settings=?, era=?, era_at=? WHERE id=?').run(u.settings, ...fresh, me); for (const t of tables(db)) if (!STAY.has(t)) db.prepare(`DELETE FROM ${id(t)} WHERE user=?`).run(me); }
+          if (now) { db.prepare("UPDATE users SET settings=?, era=?, era_at=?, era_why='replaced' WHERE id=?").run(u.settings, ...fresh, me); for (const t of tables(db)) if (!STAY.has(t)) db.prepare(`DELETE FROM ${id(t)} WHERE user=?`).run(me); }
           else {
             // The owner is whoever has the lowest id, so nobody may come back below them.
             name = free(u.name); const own = db.prepare('SELECT min(id) n FROM users').get().n, same = u.id > own && !db.prepare('SELECT 1 FROM users WHERE id=?').get(u.id);
-            me = put('users', [{ ...u, name, reset: null, reset_until: null, era: fresh[0], era_at: fresh[1] }], same ? [] : ['id']);
+            me = put('users', [{ ...u, name, reset: null, reset_until: null, era: fresh[0], era_at: fresh[1], era_why: 'replaced' }], same ? [] : ['id']);
           }
           const old = new Set(tables(d));
           for (const t of tables(db)) if (old.has(t) && !(now && STAY.has(t))) {

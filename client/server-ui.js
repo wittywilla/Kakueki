@@ -21,7 +21,7 @@ function unlock() {
   });
 }
 const cancel = () => { const b = document.querySelector('#sheet-root .sheet-in>.btn:last-child'); b.textContent = 'Cancel'; return b; };
-export async function call(path, body) { try { return await api('admin/' + path, body); } catch (e) { if (e.status === 423 && await unlock()) return api('admin/' + path, body); throw e; } }
+export async function call(path, body) { try { return await api('admin/' + path, body); } catch (e) { if (e.status === 423 && e.data?.need !== 'pin' && await unlock()) return api('admin/' + path, body); throw e; } }
 // 423 means the password box was closed, so there's nothing to say.
 export const oops = e => { if (e.status !== 423) toast(e.status ? e.message : 'The server isn\'t answering. Nothing was changed.'); };
 // A button that's switched off while it works can't take the focus back, so it's handed back afterwards, to the same button on a page that was drawn again.

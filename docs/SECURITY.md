@@ -77,6 +77,8 @@ Using either one lets you choose a new password on your device. It also signs ou
 - Resetting your progress or deleting your account asks for your password again. Wrong tries there count towards the same limits.
 - A wrong name and a wrong password get the same answer, so sign-in doesn't reveal who has an account.
 
+**Parental controls** have a PIN of their own. It's kept like a password: only a slow, salted hash, never the PIN. After four wrong ones, each costs a longer wait. A short PIN can still be worked out by someone who can read the server's or computer's files. [For parents](PARENTS.md).
+
 ## What the server can see
 
 Kakueki isn't end-to-end encrypted. The server reads your progress to plan your reviews and work out your statistics, so **whoever runs the server can see it**. That means:

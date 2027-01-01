@@ -8,7 +8,7 @@ What belongs to a person, who may erase it, and the routes and storage behind bo
 
 | Table | What it holds | Reset | Delete |
 |---|---|---|---|
-| users | name, password hash, salt, recovery and reset code hashes, settings, era | Row stays. `settings` loses `start` and `line`, and a `hat` or `design` that isn't free. New `era` and `era_at`. | Row deleted |
+| users | name, password hash, salt, recovery and reset code hashes, settings, era | Row stays. `settings` loses `start` and `line`, and a `hat` or `design` that isn't free. New `era` and `era_at`, and `era_why` is `reset`. | Row deleted |
 | sessions | sign-ins, as hashes | Stay | Deleted |
 | cards | memory of each word and character | Deleted | Deleted |
 | reviews | every answer | Deleted | Deleted |
@@ -19,6 +19,7 @@ What belongs to a person, who may erase it, and the routes and storage behind bo
 | exams | practice tests | Deleted | Deleted |
 | joins | backups made when an app connected | `before` becomes null, rows stay | Deleted |
 | reports | problem reports they sent | Stay | Deleted |
+| controls | parental controls | Stay, or a reset would be a way around them | Deleted |
 | erasures | requests to the owner | The `reset` row is deleted | Deleted |
 
 Any other table with a `user` column is emptied by both. A new table needs `user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE`, and a row above. `test/erase.test.js` fails without it.
@@ -37,10 +38,10 @@ Any other table with a `user` column is emptied by both. A new table needs `user
 
 ## The era
 
-`users.era TEXT` and `users.era_at INTEGER`. A new account gets a random era of 16 letters a to f and digits. Accounts from before this have null, which is `''` everywhere. A reset sets a new one, and `era_at` to the time in milliseconds.
+`users.era TEXT`, `users.era_at INTEGER` and `users.era_why TEXT` (`reset`, or `replaced` when a person is brought back from a backup). A new account gets a random era of 16 letters a to f and digits. Accounts from before this have null, which is `''` everywhere. A reset sets a new one, and `era_at` to the time in milliseconds.
 
 - `GET /api/state` and `GET /api/join` have `era`.
-- Every `POST /api/…` needs the same `era` in the body, apart from `admin/…`, `signup`, `salt`, `login`, `recover`, `logout`, `password`, `recovery-code`, `settings`, `report`, `carry`, `join/ticket`, `join/arrive`, `erase` and `erase/withdraw`. A route added later is checked too, unless it's added to that list. If the era differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
+- Every `POST /api/…` needs the same `era` in the body, apart from `admin/…`, `controls/…`, `signup`, `salt`, `login`, `recover`, `logout`, `password`, `recovery-code`, `settings`, `report`, `carry`, `join/ticket`, `join/arrive`, `erase` and `erase/withdraw`. A route added later is checked too, unless it's added to that list. If the era differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
 - The account is looked up again after the body has arrived, so a reset or deletion in between counts.
 - A device tags each row it can't send yet with its `era`, and drops rows from another one.
 

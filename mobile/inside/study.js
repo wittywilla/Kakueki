@@ -5,9 +5,11 @@ import { grade, strip } from './server/exam.js';
 import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
+import { digest } from '../secret.js';
+import { guess, isLocked, keepLocked, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../locks.js';
 import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT } from './server/carried.js';
-const DAY = 86400000, FREE = new Set(['settings', 'erase']);
-export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
+const DAY = 86400000, UNCHECKED = new Set(['settings', 'erase']);
+export class Fail extends Error { constructor(status, msg, more) { super(msg); this.status = status; this.more = more; } }
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
 export function createStudy({ course, about, file, store }) {
@@ -26,6 +28,32 @@ export function createStudy({ course, about, file, store }) {
   const tapIn = (d, day) => { credit(d, 'tap:' + day, EARN.tap); rewards(d); };
   const scenes = d => { const o = {}; for (const r of d.rows('scenes')) (o[r.id] ??= {})[r.ending] = r.times; return o; };
 
+  // ---- parental controls: the same rules and answers as server/parental.js ----
+  // The PIN opens things for this page only, and only in memory, so opening the app again locks them.
+  let openTo = 0; const left = () => { const n = openTo - Date.now(); return n > 0 && n <= OPEN ? n : 0; }, KEY = /^[0-9a-f]{64}$/, SALT = /^[0-9a-f]{32}$/;
+  const need = (d, lock) => { if (isLocked(d.controls, lock) && !left()) throw new Fail(423, SAY.need, { need: 'pin', lock }); }, must = (body, ...keys) => { for (const k of keys) if (!(k === 'salt' ? SALT : KEY).test(body[k] || '')) throw new Fail(400, SAY.missing); };
+  const view = d => ({ ...show(d.controls, left(), Date.now()), ...(d.controls && { salt: d.controls.salt }), ...(d.controls?.code && left() > 0 && { codeHash: d.controls.code }) }), pinHash = key => digest('pin:' + key), codeHash = key => digest('code:' + key);
+  // A wrong guess has to be saved, so it's an answer and not an error, which would undo the whole turn. Null means the PIN was right.
+  function check(d, key) {
+    const c = d.controls; if (!c) throw new Fail(409, SAY.off); const g = guess(c, Date.now()); if (g.wait) { d.set('controls', { ...c, ...g.next }); return new Fail(429, SAY.wait(g.wait), { wait: g.wait }); }
+    if (KEY.test(key || '') && pinHash(key) === c.pin) { if (c.wrong || c.until) d.set('controls', { ...c, wrong: 0, until: 0 }); return null; }
+    d.set('controls', { ...c, ...g.next }); const wait = waitLeft(g.next, Date.now()); return new Fail(403, wait ? SAY.wait(wait) : SAY.wrong(FREE + 1 - g.next.wrong), { wait });
+  }
+  const choose = (d, body) => d.set('controls', { ...d.controls, ...tidy({ locks: body.locks ?? d.controls.locks, most: body.most === undefined ? d.controls.most : body.most }) });
+  const control = {
+    'controls/on'(d, body) { must(body, 'salt', 'key'); if (d.controls) throw new Fail(409, SAY.on); const code = KEY.test(body.recovery || '') ? codeHash(body.recovery) : KEY.test(body.codeHash || '') ? body.codeHash : null; if (!code) throw new Fail(400, SAY.missing); d.set('controls', { salt: body.salt, pin: pinHash(body.key), code, ...tidy(body), by: 'self', since: Date.now(), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
+    'controls/need'(d, body) { need(d, String(body.lock)); return { ok: true, on: !!d.controls }; },
+    'controls/open'(d, body) { const no = check(d, body.key); if (no) return no; openTo = Date.now() + OPEN; return view(d); },
+    'controls/close'(d) { openTo = 0; return view(d); },
+    'controls/change'(d, body) {
+      if (!d.controls) throw new Fail(409, SAY.off); need(d, 'controls'); if (body.next === undefined) { choose(d, body); return view(d); }
+      must(body, 'salt', 'next'); const no = check(d, body.key); if (no) return no; d.set('controls', { ...d.controls, salt: body.salt, pin: pinHash(body.next), ...(KEY.test(body.recovery || '') && { code: codeHash(body.recovery) }) }); openTo = Date.now() + OPEN; return view(d);
+    },
+    'controls/off'(d, body) { const no = check(d, body.key); if (no) return no; d.set('controls', null); openTo = 0; return view(d); },
+    'controls/stricter'(d, body) { if (!d.controls) throw new Fail(409, SAY.off); choose(d, stricter(d.controls, body)); return view(d); },
+    'controls/forgot'(d, body) { must(body, 'code', 'salt', 'key', 'recovery'); if (!d.controls) throw new Fail(409, SAY.off); if (codeHash(body.code) !== d.controls.code) throw new Fail(403, SAY.code); d.set('controls', { ...d.controls, salt: body.salt, pin: pinHash(body.key), code: codeHash(body.recovery), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
+  };
+
   // A new version of the app may have renamed things. Where both names have a history, the stronger memory stays.
   async function carry(d) {
     for (const [a, b] of moves) {
@@ -41,13 +69,14 @@ export function createStudy({ course, about, file, store }) {
   const rowsOf = async d => ({ cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), scenes: d.rows('scenes'), writing: d.rows('writing'), wallet: d.rows('wallet'), exams: d.rows('exams') });
   const reads = {
     erase: d => ({ reset: { mode: 'self', request: null }, delete: { mode: 'self', request: null }, has: numbers(d, d.count), backups: { daily: false, days: null, other: false }, wipes: true }),
+    controls: d => view(d),
     async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), era: d.era || '', kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
     async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That backup is gone.'); return k.file; },
     async state(d) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
         now, era: d.era || '', user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
-        reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), courseError: null,
+        reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), courseError: null, controls: view(d),
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
         exams: d.rows('exams').sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo,
       };
@@ -61,10 +90,11 @@ export function createStudy({ course, about, file, store }) {
   // Nobody signs in here, so there's no password to ask for. The page asks for a word to be typed instead. Backups made here go too.
   const PLACES = ['start', 'line'], erasing = {
     reset(d) { const set = { ...d.settings }; for (const k of PLACES) delete set[k]; for (const k of ['hat', 'design']) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k]; d.clear(); d.keep([]); d.set('settings', set); return fresh(d); },
-    delete(d) { d.clear(); d.keep([]); d.set('settings', { course: course.version }); return fresh(d); },
+    delete(d) { d.clear(); d.keep([]); d.set('settings', { course: course.version }); d.set('controls', null); return fresh(d); },
   }, fresh = d => { const era = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); d.set('era', era); return { done: true, era }; };
   const writes = {
-    erase(d, body) { if (!Object.hasOwn(erasing, body.what) || body.sure !== true) throw new Fail(400, 'Something was missing from that. Nothing was erased.'); return erasing[body.what](d); },
+    erase(d, body) { if (!Object.hasOwn(erasing, body.what) || body.sure !== true) throw new Fail(400, 'Something was missing from that. Nothing was erased.'); need(d, body.what); return erasing[body.what](d); },
+    ...control,
     async reviews(d, body) {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +d.settings.retention || 0.9)), now = Date.now(), out = new Map();
@@ -82,6 +112,7 @@ export function createStudy({ course, about, file, store }) {
       return { cards: [...out.values()], wallet: wallet(d), progress: progress(content, d.rows('cards'), now) };
     },
     known(d, body) {
+      need(d, 'level');
       const now = Date.now(), items = Array.isArray(body.items) ? body.items : [], days = Math.max(17, Math.min(120, (body.of || items.length || 0) / 20)); let n = 0;
       for (const item of items.slice(0, 5000)) if (content.byId.has(item) && !d.get('cards', item, 'recognise')) { d.put('cards', { item, skill: 'recognise', s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; }
       return { added: n };
@@ -105,13 +136,14 @@ export function createStudy({ course, about, file, store }) {
       if (!mine && thing.price) { if (w.points < thing.price) throw new Fail(400, `You need ${thing.price - w.points} more points.`); credit(d, 'buy:' + thing.id, -thing.price); }
       d.set('settings', { ...d.settings, [thing.type]: thing.id }); return { wallet: wallet(d), settings: d.settings };
     },
-    settings(d, body) { d.set('settings', { ...d.settings, ...Object.fromEntries(allowed(body)) }); return d.settings; },
+    settings(d, body) { const set = Object.fromEntries(allowed(body)), next = { ...d.settings, ...set }, lock = body.synced !== true && settingLock(d.controls, d.settings, set); if (lock) need(d, lock); d.set('settings', body.synced === true && !left() ? keepLocked(d.controls, d.settings, next) : next); return d.settings; },
     journeys(d, body) {
       if (!stories.has(body.id)) throw new Fail(404, 'No such story.'); const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0)), j = d.get('journeys', body.id), better = !j || best * Math.max(j.total, 1) >= j.best * Math.max(total, 1);
       d.put('journeys', { id: body.id, best: better ? best : j.best, total: better ? total : j.total, times: (j?.times || 0) + 1, last: Date.now() }); return { ok: true };
     },
     // Takes the place of everything that's here. Anything wrong with the file stops it before the first change.
     async restore(d, _, __, got) {
+      need(d, 'restore');
       const worn = {}; d.clear(); for (const [n, rows] of Object.entries(got.rows)) for (const r of rows) d.put(n, r);
       if (!got.wallet) { for (const day of got.days) credit(d, 'tap:' + day, EARN.tap); for (const day of got.goals) credit(d, 'goal:' + day, GOAL_POINTS); for (const r of got.rows.scenes) credit(d, `scene:${r.id}:${r.ending}`, EARN.ending); rewards(d); }
       const { owned } = wallet(d); for (const x of SHOP) if (got.settings[x.type] === x.id && (x.price === 0 || owned.includes(x.id))) worn[x.type] = x.id;
@@ -122,11 +154,11 @@ export function createStudy({ course, about, file, store }) {
   async function bring(body) {
     const { id, how } = body, got = readBackup(body.file, m => new Fail(400, m)); if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how)) throw new Fail(400, 'Something was missing from that. Nothing has changed.'); await ready();
     return store.write(async d => {
-      const kept = await d.kept(); if (kept.some(k => k.id === id)) return { ok: true, mine: sum(await rowsOf(d)), again: true };
+      const kept = await d.kept(); if (kept.some(k => k.id === id)) return { ok: true, mine: sum(await rowsOf(d)), again: true }; if (how === 'replace') need(d, 'restore');
       const was = await rowsOf(d), from = how === 'replace' ? nothing() : was, rows = combine(from, got, { moves });
       if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); if (how === 'replace') d.clear();
       for (const [n, list] of Object.entries(rows)) { const had = new Set(from[n]); for (const r of list) if (!had.has(r)) d.put(n, r); }
-      d.set('settings', settle(d.settings, got.settings, rows.wallet, how === 'replace')); return { ok: true, mine: sum(rows) };
+      const next = settle(d.settings, got.settings, rows.wallet, how === 'replace'); d.set('settings', left() ? next : keepLocked(d.controls, d.settings, next)); return { ok: true, mine: sum(rows) };
     });
   }
   const fixed = {
@@ -148,10 +180,10 @@ export function createStudy({ course, about, file, store }) {
   return async function answer(method, name, body, url) {
     const key = `${method} ${name}`; if (Object.hasOwn(fixed, key)) return fixed[key](body, url);
     const set = method === 'GET' ? reads : method === 'POST' ? writes : {}; if (!Object.hasOwn(set, name)) throw new Fail(404, 'Not found.');
-    await ready(); return (set === reads ? store.read : store.write)(d => {
+    await ready(); const out = await (set === reads ? store.read : store.write)(d => {
       // The same rule as the server's: nothing from before a reset is saved.
-      if (set === writes && !FREE.has(name) && body.era !== undefined && body.era !== (d.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } });
+      if (set === writes && !UNCHECKED.has(name) && !name.startsWith('controls/') && body.era !== undefined && body.era !== (d.era || '')) throw new Fail(409, 'Your progress was reset or put back to an earlier point, so what this page was saving is out of date. Reload Kakueki to carry on.', { reset: true });
       return set[name](d, body, url);
-    });
+    }); if (out instanceof Fail) throw out; return out;
   };
 }

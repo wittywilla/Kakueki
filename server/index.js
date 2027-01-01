@@ -24,6 +24,7 @@ import { allowed } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
 import { createErase, newEra, saves } from './erase.js';
 import { carry } from './carrier.js';
+import { createParental } from './parental.js';
 import { grade, strip } from './exam.js';
 import { MANGA } from '../client/manga-data.js';
 import { QUESTS } from '../client/quests.js';
@@ -62,14 +63,14 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const q = {}; const sql = s => (q[s] ??= db.prepare(s));
   const tx = fn => { db.exec('BEGIN IMMEDIATE'); try { const r = fn(); db.exec('COMMIT'); return r; } catch (e) { db.exec('ROLLBACK'); throw e; } };
   const digest = t => createHash('sha256').update(t).digest('hex');
-  const accounts = createAccounts({ sql, tx, Fail });
+  const accounts = createAccounts({ sql, tx, Fail }), controls = createParental({ db, sql, Fail });
   // Browsers share cookies between ports, so the port keeps two copies on one computer from signing each other out.
   const cookie = (res, v, age) => `kakueki_${res.req.socket.localPort}=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${secureCookie ? '; Secure' : ''}`;
   const signIn = (user, res) => {
     const token = randomBytes(32).toString('hex');
     sql('DELETE FROM sessions WHERE expires < ?').run(Date.now());
     sql('INSERT INTO sessions VALUES(?,?,?)').run(digest(token), user, Date.now() + 90 * DAY);
-    res.setHeader('Set-Cookie', cookie(res, token, 90 * 86400));
+    res.setHeader('Set-Cookie', cookie(res, token, 90 * 86400)); return digest(token);
   };
   const tokenOf = req => new RegExp(`(?:^|;\\s*)kakueki_${req.socket.localPort}=([0-9a-f]{64})`).exec(req.headers.cookie || '')?.[1];
   const userOf = req => { const t = tokenOf(req); return t ? sql('SELECT u.* FROM sessions s JOIN users u ON u.id=s.user WHERE s.token=? AND s.expires>?').get(digest(t), Date.now()) : null; };
@@ -90,7 +91,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     const days = wallet(u).taps.length;
     for (const m of MILESTONES) if (days >= m.days) { credit(u, 'streak:' + m.days, m.points); if (m.gift) credit(u, 'gift:' + m.gift, 0); }
   }
-  function state(user) {
+  function state(user, token) {
     const now = Date.now(), cards = cardsOf(user.id), since = now - 30 * DAY;
     // Real recall: first answers given at least a day after the previous one.
     const seen = sql("SELECT count(*) n, sum(rating>1) ok FROM reviews WHERE user=? AND ts>? AND gap>=1").get(user.id, since);
@@ -100,15 +101,15 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
       journeys: Object.fromEntries(sql('SELECT * FROM journeys WHERE user=?').all(user.id).map(j => [j.id, { best: j.best, total: j.total, times: j.times }])),
-      scenes: scenesOf(user.id), courseError,
+      scenes: scenesOf(user.id), courseError, controls: controls.view(user, token),
       writing: Object.fromEntries(sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id).map(({ item, ...w }) => [item, w])),
       exams: sql('SELECT id,level,ts,seconds,result FROM exams WHERE user=? ORDER BY ts DESC LIMIT 50').all(user.id).map(e => { const r = JSON.parse(e.result); return { id: e.id, level: e.level, ts: e.ts, seconds: e.seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(d => !d.ok).map(d => d.id) }; }),
       examInfo: Object.fromEntries(LEVELS.map(l => [l, (courseOf(user).exams[l] || []).reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
     };
   }
 
-  const erase = createErase({ db, sql, tx, Fail, accounts, isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); }, signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const erase = createErase({ db, sql, tx, Fail, accounts, controls, isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); }, signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
+  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, lessons, refresh, voice, recordings, listening, extras, held, controls, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -116,7 +117,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const courseOf = user => (user.settings.includes('"lessons":"original"') && original()) || content, either = (user, id) => content.byId.get(id) || courseOf(user).byId.get(id), story = (user, id) => [content, courseOf(user)].some(c => c.journeys.some(j => j.id === id));
   const summary = () => { if (told?.etag !== content.etag) { const plain = lessons && lessons.dir() !== contentDir ? loadContent(dataDir, contentDir) : content; told = { etag: content.etag, d: differs(plain, content) }; } return told.d; };
   const exported = user => ({ app: 'Kakueki', format: 1, version: VERSION, exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), wallet: sql('SELECT key,amount,ts FROM wallet WHERE user=?').all(user.id) });
-  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, signIn });
+  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, signIn, controls });
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const routes = {
     'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...joining.status(), ...(process.env.KAKUEKI_DESKTOP === '1' && { desktop: true }), ...(user && { version: VERSION }) }),
@@ -134,10 +135,11 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     'POST /api/salt': ({ body }) => accounts.salt(body),
     'POST /api/login': async ({ body, req, res }) => { const u = await accounts.login(body, req); signIn(u.id, res); return { ok: true }; },
     'POST /api/recover': async ({ body, req, res }) => { const u = await accounts.recover(body, req); signIn(u.id, res); return { ok: true }; },
-    'POST /api/password': async ({ user, body, req, token }) => { await accounts.change(user, body, req, token); return { ok: true }; },
-    'POST /api/recovery-code': async ({ user, body, req }) => { await accounts.newRecovery(user, body, req); return { ok: true }; },
-    'POST /api/logout': ({ req, res }) => { const t = tokenOf(req); if (t) sql('DELETE FROM sessions WHERE token=?').run(digest(t)); res.setHeader('Set-Cookie', cookie(res, '', 0)); return { ok: true }; },
-    'GET /api/state': ({ user }) => state(user),
+    'POST /api/password': async ({ user, body, req, token }) => { controls.need(user, token, 'account'); await accounts.change(user, body, req, token); return { ok: true }; },
+    'POST /api/recovery-code': async ({ user, body, req, token }) => { controls.need(user, token, 'account'); await accounts.newRecovery(user, body, req); return { ok: true }; },
+    'POST /api/logout': ({ req, res, user, token }) => { if (user) controls.need(user, token, 'account'); const t = tokenOf(req); if (token) controls.forget(token); if (t) sql('DELETE FROM sessions WHERE token=?').run(digest(t)); res.setHeader('Set-Cookie', cookie(res, '', 0)); return { ok: true }; },
+    'GET /api/state': ({ user, token }) => state(user, token),
+    ...controls.routes,
     'POST /api/reviews': ({ user, body }) => {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +JSON.parse(user.settings).retention || 0.9)), now = Date.now(), out = new Map();
@@ -161,7 +163,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       return { cards: [...out.values()], wallet: wallet(user.id), progress: progress(courseOf(user), cardsOf(user.id), now) };
     },
     // "I already know this": start with a month-long memory that the first review will confirm or correct.
-    'POST /api/known': ({ user, body }) => {
+    'POST /api/known': ({ user, body, token }) => {
+      controls.need(user, token, 'level');
       // Large batches are spread over more weeks, so placing someone at N3 does not bury them in reviews.
       const now = Date.now(), days = Math.max(17, Math.min(120, (body.of || body.items?.length || 0) / 20)); let n = 0;
       tx(() => { for (const id of (body.items || []).slice(0, 5000)) if (either(user, id) && !sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) { saveCard(user.id, id, 'recognise', { s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; } });
@@ -196,14 +199,14 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const set = { ...JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings), [thing.type]: thing.id };
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); return { wallet: wallet(user.id), settings: set };
     }),
-    'POST /api/settings': ({ user, body }) => { const cur = { ...JSON.parse(user.settings), ...Object.fromEntries(allowed(body)) }; sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur; },
+    'POST /api/settings': ({ user, body, token }) => { const was = JSON.parse(user.settings), set = Object.fromEntries(allowed(body)), cur = body.synced === true ? controls.keep(user, token, was, { ...was, ...set }) : { ...was, ...set }; if (body.synced !== true) controls.settings(user, token, was, set); sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur; },
     'POST /api/journeys': ({ user, body }) => {
       if (!story(user, body.id)) throw new Fail(404, 'No such story.');
       const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0));
       sql('INSERT INTO journeys VALUES(?,?,?,?,1,?) ON CONFLICT DO UPDATE SET total=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.total ELSE journeys.total END, best=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.best ELSE journeys.best END, times=times+1, last=excluded.last').run(user.id, body.id, best, total, Date.now());
       return { ok: true };
     },
-    'POST /api/report': ({ user, body }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
+    'POST /api/report': ({ user, body, token }) => { controls.need(user, token, 'reports'); if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
     'GET /api/listening': () => listening.status(),
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),
     'GET /api/exam': ({ url, user }) => {
@@ -220,7 +223,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     'GET /api/export': ({ user, res }) => { res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"'); return exported(user); },
     ...joining.routes,
-    ...(process.env.KAKUEKI_DESKTOP === '1' && admin && { 'POST /api/carry': ({ user, body }) => { if (!admin.isOwner(user)) throw new Fail(403, 'Only the owner can do that.'); return carry(body); } }),
+    ...(process.env.KAKUEKI_DESKTOP === '1' && admin && { 'POST /api/carry': ({ user, body, token }) => { if (!admin.isOwner(user)) throw new Fail(403, 'Only the owner can do that.'); controls.need(user, token, 'server'); return carry(body); } }),
   };
   const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/salt', 'POST /api/recover', 'POST /api/login', 'POST /api/logout', 'POST /api/join/arrive']);
 

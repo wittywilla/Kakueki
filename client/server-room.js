@@ -1,4 +1,5 @@
 // The server's control room: a page of its own at /server.html, with its own frame. The menu is a line map, and every stop on it shows how that part is doing.
+import { ready } from './parental.js';
 import { h, add, fill, api, S, sheet } from './core.js';
 import { mike } from './mascot.js';
 import { icon, docs, guide, SAYS, signal } from './server-ui.js';
@@ -26,7 +27,7 @@ const PAGES = [
 // Things inside pages that people look for: [what it's called, page/part, other words, needs a server]
 const FINDS = [
   ['Back up now', 'backups/now', 'make save copy'], ['Restore a backup', 'backups/saved', 'undo bring back lost'], ['Bring one person back', 'backups/saved', 'undo removed deleted account person someone individual recover lost progress restore'], ['Back up every day', 'backups/daily', 'automatic daily'],
-  ['Add a person', 'people/invite', 'invite family friend new account', true], ['Let people create accounts', 'people/signup', 'sign up ALLOW_SIGNUP register join'], ['Help someone back in', 'people/list', 'forgot password reset code locked out'], ['Remove someone', 'people/list', 'delete account user'], ['Who can reset or delete', 'people/erasing', 'erase progress account start again leave request approve'],
+  ['Add a person', 'people/invite', 'invite family friend new account', true], ['Let people create accounts', 'people/signup', 'sign up ALLOW_SIGNUP register join'], ['Help someone back in', 'people/list', 'forgot password reset code locked out'], ['Parental controls', 'people/list', 'child kids family pin lock forgotten'], ['Remove someone', 'people/list', 'delete account user'], ['Who can reset or delete', 'people/erasing', 'erase progress account start again leave request approve'],
   ['Connect a phone', 'devices/phone', 'qr code scan mobile', true], ['Let my home network in', 'devices/phone', 'wifi lan home HOST', true], ['Set up https', 'devices/https', 'secure certificate caddy', true], ['Use it away from home', 'devices/tailscale', 'tailscale vpn outside internet', true],
   ['Reports', 'problems/reports', 'problem idea mistake github'], ['Server log', 'problems/log', 'errors warnings messages'],
   ['Get the voice', 'options/recorded', 'download speech audio sound'], ['Sound-by-sound listening', 'options/listening', 'pronunciation speaking microphone'], ['Extra voices', 'options/extras', 'voicevox TTS_URL'], ['Speech recognition', 'options/extras', 'whisper STT_URL'],
@@ -124,6 +125,6 @@ addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); 
 async function boot() {
   try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('kk-state')).settings.theme || 'auto'; } catch {}
   let st = null; try { st = await api('status'); } catch {} if (st && !st.user) return void location.replace('/#/server');
-  S.user = { name: st?.user.name || '', desktop: !!st?.desktop, owner: true }; frame(); addEventListener('hashchange', route); route();
+  S.user = { name: st?.user.name || '', desktop: !!st?.desktop, owner: true }; await ready(); frame(); addEventListener('hashchange', route); route();
 }
 boot();
