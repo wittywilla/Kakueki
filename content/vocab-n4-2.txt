@@ -206,7 +206,7 @@
 塗る|ぬる|v5|to paint, spread on
 植える|うえる|v1|to plant
 飼う|かう|v5|to keep (a pet)
-掛ける|かける|v1|to hang up; sit down; multiply
+掛ける|かける|v1|to hang (something); sit down; multiply
 故障|こしょう|vs|breakdown (of a machine)
 修理|しゅうり|vs|repair
 電池|でんち|n|battery
