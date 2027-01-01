@@ -1,0 +1,17 @@
+{
+  "version": "1",
+  "files": [
+    {
+      "name": "sounds.onnx",
+      "url": "https://huggingface.co/mnaoizyyy/charsiu-js-models/resolve/d22b7e9b99d5fb2bed3e10fa8014917c2a4403dd/japanese-hubert-base-phoneme-ctc/model_quantized.onnx",
+      "bytes": 122970180,
+      "sha256": "ad29e980cb0f50044854bf25324506ace4ff0c48b98b4d194953028236c3ab6f"
+    },
+    {
+      "name": "runtime.wasm",
+      "url": "https://cdn.jsdelivr.net/npm/onnxruntime-web@1.31.1/dist/ort-wasm-simd-threaded.wasm",
+      "bytes": 14848852,
+      "sha256": "4b884c203b0fa48d057be3332c65513ff85aa3c5bddd6946acc0fab7ecda001d"
+    }
+  ]
+}

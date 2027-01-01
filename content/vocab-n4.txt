@@ -145,7 +145,7 @@
 怪我|けが|vs|injury
 喉|のど|n|throat
 指|ゆび|n|finger
-髪|かみ|n|hair
+髪|かみ|n|hair (on your head)
 腕|うで|n|arm
 血|ち|n|blood
 入院|にゅういん|vs|going into hospital

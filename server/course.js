@@ -5,7 +5,9 @@ import { QUESTS } from '../client/quests.js';
 import { MANGA } from '../client/manga-data.js';
 
 // Everything progress can be attached to: items, plus j: for stories and quests, s: for manga and animated quests.
-export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id)];
+export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id), ...spokenIds(c).map(id => 's:' + id)];
+// Conversations, radio episodes and newspaper articles. A copy of the course kept from an older version has none.
+export const spokenIds = c => [...(c.spoken?.talks || []), ...(c.spoken?.radio || []), ...(c.spoken?.news || []), ...(c.spoken?.briefs || [])].map(t => t.id);
 export const nameOf = i => i.word || i.phrase || i.char || i.title;
 
 // content/moves.txt: "old id -> new id" carries progress over, "old id -> -" retires something on purpose.

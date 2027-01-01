@@ -32,7 +32,7 @@ test('course content is consistent', () => {
   for (const i of content.items) {
     if (i.kind === 'vocab') { assert.match(i.kana, /^[\u3040-\u30FFー]+$/, i.word); assert.ok(i.en && i.pos); }
     if (i.kind === 'phrase') { assert.match(i.kana, /^[\u3040-\u30FFー]+$/, i.phrase); assert.ok(i.note && i.register); }
-    if (i.kind === 'kanji') assert.ok(i.strokes > 0 && i.on.length, i.char);
+    if (i.kind === 'kanji') assert.ok(i.strokes > 0 && (i.on.length || i.kun.length), i.char);
     if (i.kind === 'grammar') for (const e of i.examples) { const m = /\{([^}]+)\}/.exec(e.jp); assert.ok(m, e.jp); assert.equal(e.wrong.length, 3, e.jp); assert.ok(!e.wrong.map(plain).includes(plain(m[1])), e.jp); for (const t of parseTokens(e.jp.replace(/[{}]/g, ''))) for (const s of t.segs) assert.ok(s.r || !hasKanji(s.t), `no reading: ${e.jp}`); }
   }
   for (const s of content.situations) assert.equal(s.options.filter(o => o[1]).length, 1, s.id);

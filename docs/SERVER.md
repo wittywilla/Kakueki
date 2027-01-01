@@ -27,7 +27,7 @@ The first account made on a server is its **owner**. Only they see **Settings > 
 
 Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
 
-**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too. Anyone studying is disconnected for a few seconds, and their answers are kept.
+**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file or Docker. Anyone studying is disconnected for a few seconds, and their answers are kept.
 
 **Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
 
@@ -132,12 +132,14 @@ The last few hundred things the server has said since it started, with private d
 
 Kakueki has its own recorded voice for the whole course. The owner adds it with one press of **Get the voice**, on the map, in Settings or on the server page. The server downloads it once from GitHub, checks that it's the right file, and keeps it in `recordings` in the data folder. When an update comes with a newer recording, the same place offers it.
 
-Two extras are optional, and run on your server.
+**Sound-by-sound listening** lets **Say this** show people which sound to fix. The owner adds it in **Settings > Speaking**. The server downloads 138 MB once, from Hugging Face and jsDelivr, checks every byte, and keeps it in `listening` in the data folder. After that, each person can add it to their own device from your server. The listening happens on their device, so nobody's voice is sent anywhere. It runs fastest over `https://` or on `localhost`.
+
+Two more extras are optional, and run on your server.
 
 | | What it adds | Made with |
 |---|---|---|
 | **Voices** | A choice of voices, and speech for lessons you've written or changed | [VOICEVOX](https://voicevox.hiroshiba.jp) |
-| **Speech** | Checks what people say in Echo | [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) on [whisper.cpp](https://github.com/ggml-org/whisper.cpp) |
+| **Speech** | Gives **Say this** a second opinion on what people say | [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) on [whisper.cpp](https://github.com/ggml-org/whisper.cpp) |
 
 The easy way is the two downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases). [Unpack them into the `voice` folder](INSTALL.md#9-add-natural-voices-and-speech-recognition), and Kakueki starts and stops them for you.
 
@@ -155,7 +157,7 @@ Set `VOICE_ENGINES=0` to leave both extras off. The recorded voice still works.
 
 **Credits and terms.** VOICEVOX asks for a visible credit, which Settings shows. Each voice also has its own rules for the audio it makes. Kakueki leaves out the seven voices that ask for permission first for company use, commercial use or games. [CREDITS.md](../CREDITS.md) has the details.
 
-**Privacy.** Recordings go to your server, are checked, and aren't stored. Speech that's been made is kept in the data folder, so it plays at once next time.
+**Privacy.** With the **Speech** extra, recordings go to your server, are checked, and aren't stored. Speech that's been made is kept in the data folder, so it plays at once next time.
 
 ## Settings
 

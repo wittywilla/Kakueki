@@ -573,7 +573,7 @@
         "とって"
       ],
       "answer": 0,
-      "explain": "この祭りは、地元の人に とって 欠かせない 行事 として 続いてきた。 \"This festival has kept going because the locals couldn't do without it.\" として needs a noun in front of it, so 行事 is on the star."
+      "explain": "この祭りは、地元の人に とって 欠かせない 行事 として 続いてきた。 \"This festival has been kept up as an event the locals can't do without.\" として needs a noun in front of it, so 行事 is on the star."
     },
     {
       "id": "n2b-l-42",
@@ -1212,7 +1212,7 @@
         },
         {
           "voice": "A",
-          "text": "部屋で育てている植物が元気をなくすと、日が当たらないせいだと思う人が多いんですが、実は、暗い場所でも育つ種類はたくさんあるんです。冬の寒さも、窓から少し離せば、たいていは心配いりません。私が相談を受けて見に行くと、いちばんよくあるのが、かわいがって毎日水をやっているというケースです。土がいつもぬれていると、根が息をできなくなってしまうんですね。土が乾いてから、たっぷりあげてください。肥料は、弱っているときには、かえって負担になります。"
+          "text": "部屋で育てている植物が元気をなくすと、日が当たらないせいだと思う人が多いんですが、実は、暗い場所でも育つ種類はたくさんあるんです。冬の寒さも、窓から少し離せば、たいていは心配いりません。私が相談を受けて見に行くと、いちばんよくあるのが、かわいがって毎日水をやっているというケースです。土がいつもぬれていると、根が呼吸できなくなってしまうんですね。土が乾いてから、たっぷりあげてください。肥料は、弱っているときには、かえって負担になります。"
         },
         {
           "voice": "N",
@@ -1768,7 +1768,7 @@
         "町の中の料理店"
       ],
       "answer": 3,
-      "explain": "They go for the restaurant in town, because nobody has to stay the night and the teacher can walk there. The hot-spring inn sounds lovely, but it's too far for the teacher and for anyone with small children."
+      "explain": "They go for the restaurant in town, because nobody has to stay the night and the teacher can walk there. The hot-spring inn sounds lovely, but staying overnight is hard for anyone with small children, and the seaside hotel is too far for the teacher."
     },
     {
       "id": "n2b-h-26",

@@ -700,7 +700,7 @@
 編む|あむ|v5|to knit
 結ぶ|むすぶ|v5|to tie
 # Loanwords with a twist|カタカナ|katakana
-マンション|マンション|n|block of flats, condominium
+マンション|マンション|n|block of flats; a flat in one
 コンセント|コンセント|n|electrical socket
 クレーム|クレーム|n|customer complaint
 サービス|サービス|vs|service; something free

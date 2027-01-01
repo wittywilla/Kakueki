@@ -33,7 +33,7 @@
 併|ヘイ|あわ|merge|8
 融|ユウ||melt, fuse|16
 債|サイ||debt|13
-株|シュ|かぶ|stock, tree stump|10
+株||かぶ|stock, tree stump|10
 騰|トウ||soar in price|20
 穏|オン|おだ|calm|16
 懸|ケン,ケ|か|hang, stake|20

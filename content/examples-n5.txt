@@ -1,0 +1,1942 @@
+# First words
+@ 私|わたし
+- {私[わたし]} は マイク です 。|I'm Mike.
+- {私[わたし]} も 行[い]きたい です 。|I want to go too.
+! Japanese drops "I" whenever it's obvious. Starting every sentence with 私は is the quickest way to sound like a textbook.
+@ あなた|あなた
+- {あなた} は 朝[あさ] 、 何[なに] を 食[た]べます か 。|What do you eat in the morning?
+! Fine in a survey like this one. To someone you know it can sound cold or bossy, so use their name with さん, or leave it out.
+@ 人|ひと
+- あの {人[ひと]} は 学生[がくせい] です か 。|Is that person a student?
+- 今日[きょう] は {人[ひと]} が 多[おお]い です ね 。|It's crowded today, isn't it?
+@ 名前|なまえ
+- 犬[いぬ] の {名前[なまえ]} は ポチ です 。|Our dog's called Pochi.
+! When you ask for someone's name, say お名前. Your own is just 名前.
+@ はい|はい
+- {はい} 、 そう です 。|Yes, that's right.
+! はい means "what you said is right", so it can answer a negative question where English would say "no".
+@ いいえ|いいえ
+- {いいえ} 、 違[ちが]います 。|No, it isn't.
+! A flat いいえ can sound sharp. To turn something down, people usually say ちょっと… or 大丈夫です.
+@ こんにちは|こんにちは
+- {こんにちは} 。 今日[きょう] は 暑[あつ]い です ね 。|Hello. It's hot today, isn't it?
+! The last letter is は, though you say "wa". It's for neighbours, teachers and people you don't see all the time, not for your own family.
+@ ありがとう|ありがとう
+- プレゼント 、 {ありがとう} 。|Thanks for the present.
+! Fine with friends and family. To anyone else, say ありがとうございます.
+@ すみません|すみません
+- {すみません} 、 トイレ は どこ です か 。|Excuse me, where's the toilet?
+- 遅[おそ]く なって 、 {すみません} 。|Sorry I'm late.
+! People also say it where English has "thank you", when someone has gone to some trouble for them.
+@ お願いします|おねがいします
+- コーヒー を 二[ふた]つ 、 {お願[ねが]いします} 。|Two coffees, please.
+@ 学生|がくせい
+- 姉[あね] は まだ {学生[がくせい]} です 。|My older sister is still a student.
+! Usually someone at university or college. Children at school are 生徒.
+@ 先生|せんせい
+- {先生[せんせい]} 、 質問[しつもん] が あります 。|Excuse me, I have a question.
+! Also what you call a doctor. Don't use it for yourself: your own job is 教師, or you can say 英語を教えています.
+@ 日本|にほん
+- いつ {日本[にほん]} に 来[き]ました か 。|When did you come to Japan?
+@ 日本人|にほんじん
+- クラス に {日本人[にほんじん]} は いません 。|There are no Japanese people in my class.
+@ 外国人|がいこくじん
+- 京都[きょうと] は {外国人[がいこくじん]} が 多[おお]い です 。|There are a lot of people from abroad in Kyoto.
+! Neutral and polite enough. The short form 外人 can offend, so leave it alone.
+@ 友達|ともだち
+- 昨日[きのう] 、 {友達[ともだち]} の うち に 行[い]きました 。|I went to a friend's house yesterday.
+@ 会社員|かいしゃいん
+- 父[ちち] は {会社員[かいしゃいん]} です 。|My dad works in an office.
+@ 国|くに
+- お{国[くに]} は どちら です か 。|Which country are you from?
+# This and that
+@ これ|これ
+- {これ} は いくら です か 。|How much is this?
+- すみません 、 {これ} を ください 。|Excuse me, I'll have this, please.
+! Pointing at a person with これ is rude. To introduce someone, say こちら.
+@ それ|それ
+- {それ} 、 いい です ね 。|Oh, that's nice.
+! For something near the other person, or something they've just said.
+@ あれ|あれ
+- {あれ} が 東京[とうきょう]タワー です 。|That over there is Tokyo Tower.
+@ どれ|どれ
+- {どれ} が 一番[いちばん] 安[やす]い です か 。|Which one is the cheapest?
+! For three or more. If there are only two, ask どちら or どっち.
+@ 何|なに
+- 晩[ばん]ご飯[はん] は {何[なに]} を 食[た]べます か 。|What are you having for dinner?
+! It turns into なん before です and の, and with most counters: 何ですか, 何時, 何人.
+@ 誰|だれ
+- {誰[だれ]} と 行[い]きました か 。|Who did you go with?
+- この 傘[かさ] は {誰[だれ]} の です か 。|Whose umbrella is this?
+@ 本|ほん
+- 電車[でんしゃ] で よく {本[ほん]} を 読[よ]みます 。|I often read on the train.
+@ 辞書|じしょ
+- {辞書[じしょ]} を 使[つか]って も いい です か 。|Can I use a dictionary?
+@ 雑誌|ざっし
+- コンビニ で {雑誌[ざっし]} を 買[か]いました 。|I bought a magazine at the convenience store.
+@ 新聞|しんぶん
+- 父[ちち] は 毎朝[まいあさ] {新聞[しんぶん]} を 読[よ]みます 。|My dad reads the paper every morning.
+@ 鉛筆|えんぴつ
+- {鉛筆[えんぴつ]} で 書[か]いて ください 。|Please write in pencil.
+@ ノート|ノート
+- 漢字[かんじ] を {ノート} に 書[か]きます 。|I write kanji in my notebook.
+! The book you write in, not a short message. That's メモ.
+@ 鍵|かぎ
+- あれ 、 {鍵[かぎ]} が ありません 。|Hang on, my keys aren't here.
+- ドア に {鍵[かぎ]} を かけました か 。|Did you lock the door?
+@ 傘|かさ
+- {傘[かさ]} を 持[も]って いきます か 。|Are you taking an umbrella?
+@ 時計|とけい
+- あの {時計[とけい]} は 五分[ごふん] 早[はや]い です よ 。|That clock is five minutes fast.
+@ かばん|かばん
+- 黒[くろ]い {かばん} を 持[も]って います 。|I've got a black bag.
+@ 机|つくえ
+- {机[つくえ]} の 上[うえ] に 新聞[しんぶん] が あります 。|There's a newspaper on the desk.
+@ 椅子|いす
+- この {椅子[いす]} に 座[すわ]って も いい です か 。|Can I sit on this chair?
+@ 電話|でんわ
+- 夜[よる] 、 母[はは] に {電話[でんわ]} します 。|I'll ring my mum tonight.
+! The person you ring takes に: 友達に電話する.
+@ 写真|しゃしん
+- すみません 、 {写真[しゃしん]} を 撮[と]って ください 。|Excuse me, could you take a photo?
+# Numbers
+@ 一|いち
+- {一[いち]} から 十[じゅう] まで 言[い]って ください 。|Say the numbers from one to ten, please.
+@ 二|に
+- テスト の {二番[にばん]} が 分[わ]かりません 。|I don't understand number two on the test.
+@ 三|さん
+- {三番[さんばん]} の バス に 乗[の]って ください 。|Take the number three bus.
+@ 四|よん
+- この 本[ほん] は もう {四回[よんかい]} 読[よ]みました 。|I've read this book four times already.
+! よん is the safe choice, but it's よ in 四時 and 四人, and し in 四月.
+@ 五|ご
+- りんご を {五個[ごこ]} 買[か]いました 。|I bought five apples.
+@ 六|ろく
+- {六時[ろくじ]} に 会[あ]いましょう 。|Let's meet at six.
+@ 七|なな
+- 冷蔵庫[れいぞうこ] に 卵[たまご] が {七個[ななこ]} あります 。|There are seven eggs in the fridge.
+! Also read しち, as in 七時 and 七月. In phone numbers, say なな, because しち sounds too much like いち.
+@ 八|はち
+- 仕事[しごと] は {八時[はちじ]} から です 。|Work starts at eight.
+@ 九|きゅう
+- 全部[ぜんぶ] で {九人[きゅうにん]} です 。|There are nine of us altogether.
+! It's く in 九時 and 九月, and きゅう nearly everywhere else.
+@ 十|じゅう
+- バス は {十時[じゅうじ]} に 来[き]ます 。|The bus comes at ten.
+@ 百|ひゃく
+- この お茶[ちゃ] は {百円[ひゃくえん]} です 。|This tea is a hundred yen.
+! The sound changes in three places: 三百 (さんびゃく), 六百 (ろっぴゃく) and 八百 (はっぴゃく).
+@ 千|せん
+- {千円[せんえん]} で いい です か 。|Is a thousand yen all right?
+! 3,000 is さんぜん and 8,000 is はっせん. You don't say いち before it: 1,000 is just 千.
+@ 万|まん
+- この 時計[とけい] は 三[さん]{万[まん]}円[えん] です 。|This watch is thirty thousand yen.
+! Japanese counts big numbers in ten thousands, so 100,000 is 十万. And unlike 百 and 千, it does need 一: 一万円.
+@ 円|えん
+- 全部[ぜんぶ] で 五百[ごひゃく]{円[えん]} です 。|That's five hundred yen altogether.
+@ いくら|いくら
+- この 赤[あか]い 靴[くつ] は {いくら} です か 。|How much are these red shoes?
+@ いくつ|いくつ
+- 卵[たまご] は {いくつ} 要[い]ります か 。|How many eggs do you need?
+! It also asks a child's age: いくつ? With adults, say おいくつですか.
+@ 一つ|ひとつ
+- この ケーキ を {一[ひと]つ} ください 。|One of these cakes, please.
+@ 二つ|ふたつ
+- 部屋[へや] に 窓[まど] が {二[ふた]つ} あります 。|The room has two windows.
+@ 三つ|みっつ
+- おにぎり を {三[みっ]つ} 作[つく]りました 。|I made three rice balls.
+@ 一人|ひとり
+- 子供[こども] が {一人[ひとり]} います 。|I have one child.
+- {一人[ひとり]} で 映画[えいが] を 見[み]ました 。|I watched a film on my own.
+! Alone is 一人で when you're doing something. Watch the readings: ひとり and ふたり are special, then it's さんにん, よにん, ごにん.
+@ 二人|ふたり
+- {二人[ふたり]} で 昼[ひる]ご飯[はん] を 食[た]べました 。|The two of us had lunch together.
+@ 半分|はんぶん
+- この パン 、 {半分[はんぶん]} 食[た]べます か 。|Do you want half of this bread?
+@ 番号|ばんごう
+- 部屋[へや] の {番号[ばんごう]} は 何番[なんばん] です か 。|What's your room number?
+# Places
+@ ここ|ここ
+- {ここ} で 待[ま]って ください 。|Please wait here.
+- {ここ} は 静[しず]か です ね 。|It's quiet here, isn't it?
+@ そこ|そこ
+- {そこ} に 座[すわ]って ください 。|Have a seat there.
+@ あそこ|あそこ
+- トイレ は {あそこ} です 。|The toilet's over there.
+@ どこ|どこ
+- お昼[ひる] は {どこ} で 食[た]べます か 。|Where are you having lunch?
+@ 学校|がっこう
+- {学校[がっこう]} は 八時半[はちじはん] に 始[はじ]まります 。|School starts at half past eight.
+@ 大学|だいがく
+- 兄[あに] は 京都[きょうと] の {大学[だいがく]} に 行[い]って います 。|My older brother goes to university in Kyoto.
+@ 会社|かいしゃ
+- 今日[きょう] は {会社[かいしゃ]} を 休[やす]みます 。|I'm taking today off work.
+@ 銀行|ぎんこう
+- {銀行[ぎんこう]} で お金[かね] を 下[お]ろしました 。|I took some money out at the bank.
+@ 郵便局|ゆうびんきょく
+- {郵便局[ゆうびんきょく]} で 切手[きって] を 買[か]います 。|I'll buy stamps at the post office.
+@ 病院|びょういん
+- 頭[あたま] が 痛[いた]い から 、 {病院[びょういん]} に 行[い]きます 。|I've got a headache, so I'm going to see a doctor.
+! Used even for a small local clinic, where English would say "the doctor's". Keep the よ long: びよういん is a hair salon.
+@ 図書館|としょかん
+- {図書館[としょかん]} で 本[ほん] を 三冊[さんさつ] 借[か]りました 。|I borrowed three books from the library.
+@ 駅|えき
+- {駅[えき]} まで 歩[ある]いて 五分[ごふん] です 。|It's five minutes' walk to the station.
+@ 店|みせ
+- あの {店[みせ]} の ラーメン は おいしい です よ 。|The ramen at that place is good.
+@ 喫茶店|きっさてん
+- 雨[あめ] の 日[ひ] は 、 {喫茶店[きっさてん]} で 本[ほん] を 読[よ]みます 。|On rainy days I read in a coffee shop.
+@ 食堂|しょくどう
+- 昼[ひる] は 大学[だいがく] の {食堂[しょくどう]} で 食[た]べます 。|I have lunch in the university canteen.
+@ 公園|こうえん
+- 日曜日[にちようび] に {公園[こうえん]} で 遊[あそ]びました 。|We played in the park on Sunday.
+@ デパート|デパート
+- 母[はは] と {デパート} で 買[か]い物[もの] を しました 。|I went shopping at a department store with my mum.
+@ 映画館|えいがかん
+- 駅[えき] の 前[まえ] に 大[おお]きい {映画館[えいがかん]} が あります 。|There's a big cinema in front of the station.
+@ 交番|こうばん
+- {交番[こうばん]} で 道[みち] を 聞[き]きました 。|I asked the way at the police box.
+@ トイレ|トイレ
+- {トイレ} に 行[い]って も いい です か 。|Can I go to the toilet?
+@ 大使館|たいしかん
+- パスポート を なくして 、 {大使館[たいしかん]} に 行[い]きました 。|I lost my passport and went to the embassy.
+# At home
+@ 家|いえ
+- 新[あたら]しい {家[いえ]} は 駅[えき] から 近[ちか]い です 。|Our new house is near the station.
+! いえ is more the building. For "my place" or "home", people mostly say うち, often written with this same kanji.
+@ 部屋|へや
+- 私[わたし] の {部屋[へや]} は 狭[せま]い です が 、 明[あか]るい です 。|My room is small, but it's bright.
+@ 台所|だいどころ
+- 父[ちち] は {台所[だいどころ]} で 料理[りょうり] を して います 。|Dad's in the kitchen, cooking.
+@ 玄関|げんかん
+- {玄関[げんかん]} で 靴[くつ] を 脱[ぬ]いで ください 。|Please take your shoes off in the hall.
+@ 庭|にわ
+- {庭[にわ]} に 花[はな] が たくさん 咲[さ]いて います 。|There are lots of flowers out in the garden.
+@ 門|もん
+- 学校[がっこう] の {門[もん]} の 前[まえ] で 会[あ]いましょう 。|Let's meet outside the school gate.
+@ 窓|まど
+- 寒[さむ]い から 、 {窓[まど]} を 閉[し]めて ください 。|It's cold, so please close the window.
+@ ドア|ドア
+- 電車[でんしゃ] の {ドア} が 閉[し]まります 。|The train doors are closing.
+@ 戸|と
+- この {戸[と]} は 横[よこ] に 引[ひ]いて ください 。|Slide this door to the side.
+@ 電気|でんき
+- 寝[ね]る 前[まえ] に {電気[でんき]} を 消[け]します 。|I turn the light off before I go to sleep.
+! In daily life it usually means the light: 電気をつける is "put the light on".
+@ 冷蔵庫|れいぞうこ
+- ジュース は {冷蔵庫[れいぞうこ]} の 中[なか] です 。|The juice is in the fridge.
+@ お風呂|おふろ
+- 父[ちち] は 今[いま] 、 {お風呂[ふろ]} に 入[はい]って います 。|Dad's in the bath at the moment.
+! You "enter" a bath: お風呂に入る. A shower takes 浴びる.
+@ ベッド|ベッド
+- 猫[ねこ] が {ベッド} の 下[した] に います 。|The cat's under the bed.
+@ 本棚|ほんだな
+- この 本[ほん] を {本棚[ほんだな]} に 入[い]れて ください 。|Please put this book on the bookshelf.
+@ テーブル|テーブル
+- {テーブル} に お皿[さら] を 並[なら]べて ください 。|Could you set the plates out on the table?
+@ テレビ|テレビ
+- 晩[ばん]ご飯[はん] の 後[あと] で {テレビ} を 見[み]ます 。|I watch TV after dinner.
+@ 石けん|せっけん
+- {石[せっ]けん} で 手[て] を 洗[あら]いましょう 。|Let's wash our hands with soap.
+@ 花瓶|かびん
+- 花[はな] を {花瓶[かびん]} に 入[い]れました 。|I put the flowers in a vase.
+@ 箱|はこ
+- この {箱[はこ]} の 中[なか] に 何[なに] が あります か 。|What's in this box?
+@ 階段|かいだん
+- エレベーター は 混[こ]んで いる から 、 {階段[かいだん]} で 行[い]きましょう 。|The lift's packed, so let's take the stairs.
+@ アパート|アパート
+- 駅[えき] の 近[ちか]く の {アパート} に 住[す]んで います 。|I live in a flat near the station.
+! Usually a small, cheaper block of two or so storeys. A bigger concrete one is a マンション, which is nothing like a mansion.
+# Where things are
+@ 上|うえ
+- 本[ほん] は 机[つくえ] の {上[うえ]} です 。|The book is on the desk.
+! Position words come after the thing, joined by の: 机の上, 駅の前, かばんの中.
+@ 下|した
+- 木[き] の {下[した]} で お弁当[べんとう] を 食[た]べました 。|We ate our packed lunches under a tree.
+@ 中|なか
+- 鍵[かぎ] は かばん の {中[なか]} に あります 。|The keys are in my bag.
+@ 外|そと
+- {外[そと]} は 寒[さむ]い です よ 。|It's cold outside.
+@ 前|まえ
+- 駅[えき] の {前[まえ]} に コンビニ が あります 。|There's a convenience store in front of the station.
+- 食[た]べる {前[まえ]} に 手[て] を 洗[あら]います 。|I wash my hands before I eat.
+! Before a verb, 前に always follows the dictionary form, even about the past: 来る前に, never 来た前に.
+@ 後ろ|うしろ
+- 私[わたし] の {後[うし]ろ} に 座[すわ]って ください 。|Sit behind me.
+! For place only. "After" in time is 後 (あと).
+@ 右|みぎ
+- 次[つぎ] の 角[かど] を {右[みぎ]} に 曲[ま]がって ください 。|Turn right at the next corner.
+@ 左|ひだり
+- 銀行[ぎんこう] の {左[ひだり]} に 花屋[はなや] が あります 。|There's a florist to the left of the bank.
+@ 隣|となり
+- {隣[となり]} の 人[ひと] は とても 親切[しんせつ] です 。|The person next door is very kind.
+! For two of the same sort side by side, like houses, seats or people. Otherwise use 横.
+@ 横|よこ
+- テレビ の {横[よこ]} に 本棚[ほんだな] が あります 。|There's a bookshelf beside the TV.
+@ 近く|ちかく
+- この {近[ちか]く} に 銀行[ぎんこう] は あります か 。|Is there a bank near here?
+@ 間|あいだ
+- 銀行[ぎんこう] と 郵便局[ゆうびんきょく] の {間[あいだ]} に あります 。|It's between the bank and the post office.
+@ 東|ひがし
+- 日[ひ] は {東[ひがし]} から 出[で]ます 。|The sun rises in the east.
+@ 西|にし
+- {西[にし]} の 空[そら] が 赤[あか]い です ね 。|The sky's red over in the west.
+@ 南|みなみ
+- {南[みなみ]} の 海[うみ] で 泳[およ]ぎたい です 。|I want to go swimming in the sea down south.
+@ 北|きた
+- {北[きた]} の 町[まち] は 、 もう 雪[ゆき] が 降[ふ]って います 。|It's already snowing in towns up north.
+@ 角|かど
+- あの {角[かど]} を 左[ひだり] です 。|It's left at that corner.
+@ 所|ところ
+- ここ は とても いい {所[ところ]} です ね 。|This is a really nice place.
+@ ある|ある
+- 冷蔵庫[れいぞうこ] に ビール が {あります} 。|There's beer in the fridge.
+- 明日[あした] 、 テスト が {あります} 。|I've got a test tomorrow.
+! For things, plants and events. People and animals take いる.
+@ いる|いる
+- 公園[こうえん] に 犬[いぬ] が {います} 。|There's a dog in the park.
+- 兄[あに] が 二人[ふたり] {います} 。|I have two older brothers.
+# Time
+@ 今|いま
+- {今[いま]} 、 何時[なんじ] です か 。|What time is it now?
+@ 時間|じかん
+- 今日[きょう] は {時間[じかん]} が ありません 。|I haven't got time today.
+- 三[さん]{時間[じかん]} 勉強[べんきょう] しました 。|I studied for three hours.
+! 三時 is three o'clock and 三時間 is three hours. Mixing them up can cost you an afternoon.
+@ 半|はん
+- 七時[しちじ] {半[はん]} に 起[お]きました 。|I got up at half past seven.
+@ 分|ふん
+- 電車[でんしゃ] は 八時[はちじ] 十五[じゅうご]{分[ふん]} に 出[で]ます 。|The train leaves at 8.15.
+! It's ぷん after 1, 3, 4, 6, 8 and 10: 一分 (いっぷん), 三分 (さんぷん), 十分 (じゅっぷん).
+@ 午前|ごぜん
+- 銀行[ぎんこう] は {午前[ごぜん]} 九時[くじ] から です 。|The bank opens at nine in the morning.
+! It goes before the time, not after: 午前九時.
+@ 午後|ごご
+- {午後[ごご]} は 授業[じゅぎょう] が ありません 。|I haven't got any classes this afternoon.
+@ 朝|あさ
+- {朝[あさ]} は いつも パン です 。|I always have bread in the morning.
+@ 昼|ひる
+- {昼[ひる]} は 暖[あたた]かい です が 、 夜[よる] は 寒[さむ]い です 。|It's warm in the daytime but cold at night.
+@ 晩|ばん
+- 土曜日[どようび] の {晩[ばん]} に パーティー が あります 。|There's a party on Saturday evening.
+@ 夜|よる
+- {夜[よる]} は あまり コーヒー を 飲[の]みません 。|I don't drink much coffee at night.
+@ 今日|きょう
+- {今日[きょう]} は 何曜日[なんようび] です か 。|What day is it today?
+! Words like 今日, 明日 and 来週 don't take に.
+@ 明日|あした
+- {明日[あした]} 、 一緒[いっしょ]に 昼[ひる]ご飯[はん] を 食[た]べません か 。|Would you like to have lunch together tomorrow?
+@ 昨日|きのう
+- {昨日[きのう]} は とても 忙[いそが]しかった です 。|I was very busy yesterday.
+@ あさって|あさって
+- テスト は 明日[あした] じゃなくて 、 {あさって} です 。|The test isn't tomorrow, it's the day after.
+@ おととい|おととい
+- {おととい} 、 大阪[おおさか] から 帰[かえ]りました 。|I got back from Osaka the day before yesterday.
+@ 毎日|まいにち
+- {毎日[まいにち]} 三十分[さんじゅっぷん] 歩[ある]きます 。|I walk for half an hour every day.
+@ 毎朝|まいあさ
+- {毎朝[まいあさ]} 六時[ろくじ] に 起[お]きます 。|I get up at six every morning.
+@ 毎晩|まいばん
+- {毎晩[まいばん]} 子供[こども] に 本[ほん] を 読[よ]みます 。|I read to my children every evening.
+@ 今朝|けさ
+- {今朝[けさ]} 、 七時[しちじ] に 地震[じしん] が ありました 。|There was an earthquake at seven this morning.
+@ 今晩|こんばん
+- {今晩[こんばん]} 、 電話[でんわ] して も いい です か 。|Can I ring you this evening?
+@ いつ|いつ
+- 誕生日[たんじょうび] は {いつ} です か 。|When's your birthday?
+! No に after いつ: いつ行きますか. But 何時 and 何日 do take it: 何時に行きますか.
+# Calendar
+@ 月曜日|げつようび
+- {月曜日[げつようび]} から 新[あたら]しい 仕事[しごと] です 。|I start my new job on Monday.
+@ 火曜日|かようび
+- この 店[みせ] は {火曜日[かようび]} が 休[やす]み です 。|This shop's closed on Tuesdays.
+@ 水曜日|すいようび
+- {水曜日[すいようび]} の 午後[ごご] は 暇[ひま] です か 。|Are you free on Wednesday afternoon?
+@ 木曜日|もくようび
+- {木曜日[もくようび]} に 病院[びょういん] へ 行[い]きます 。|I'm going to the doctor's on Thursday.
+@ 金曜日|きんようび
+- {金曜日[きんようび]} の 夜[よる] は いつも 友達[ともだち] と 飲[の]みます 。|I always go for a drink with friends on Friday night.
+@ 土曜日|どようび
+- {土曜日[どようび]} に 部屋[へや] を 掃除[そうじ] します 。|I clean my room on Saturdays.
+@ 日曜日|にちようび
+- {日曜日[にちようび]} は 十時[じゅうじ] まで 寝[ね]て いました 。|I slept until ten on Sunday.
+@ 今週|こんしゅう
+- {今週[こんしゅう]} は 仕事[しごと] が 多[おお]い です 。|I've got a lot of work this week.
+@ 先週|せんしゅう
+- {先週[せんしゅう]} 、 風邪[かぜ] で 学校[がっこう] を 休[やす]みました 。|I was off school with a cold last week.
+@ 来週|らいしゅう
+- {来週[らいしゅう]} の 月曜日[げつようび] は 休[やす]み です 。|Next Monday is a holiday.
+@ 今月|こんげつ
+- {今月[こんげつ]} は 休[やす]み が 少[すく]ない です 。|I haven't got many days off this month.
+@ 先月|せんげつ
+- {先月[せんげつ]} 、 車[くるま] を 買[か]いました 。|I bought a car last month.
+@ 来月|らいげつ
+- {来月[らいげつ]} 、 国[くに] に 帰[かえ]ります 。|I'm going back to my country next month.
+@ 今年|ことし
+- {今年[ことし]} の 夏[なつ] は とても 暑[あつ]い です 。|It's really hot this summer.
+@ 去年|きょねん
+- {去年[きょねん]} の 冬[ふゆ] 、 北海道[ほっかいどう] へ 行[い]きました 。|I went to Hokkaido last winter.
+@ 来年|らいねん
+- {来年[らいねん]} 、 弟[おとうと] は 高校生[こうこうせい] に なります 。|My little brother starts high school next year.
+@ 毎週|まいしゅう
+- {毎週[まいしゅう]} 水曜日[すいようび] に ピアノ を 習[なら]って います 。|I have a piano lesson every Wednesday.
+@ 毎年|まいとし
+- {毎年[まいとし]} 、 夏[なつ] に 海[うみ] へ 行[い]きます 。|We go to the seaside every summer.
+@ 誕生日|たんじょうび
+- 明日[あした] は 母[はは] の {誕生日[たんじょうび]} です 。|It's my mum's birthday tomorrow.
+@ 休み|やすみ
+- 明日[あした] は {休[やす]み} です か 。|Are you off tomorrow?
+- 昼[ひる] {休[やす]み} は 一時[いちじ] まで です 。|The lunch break is until one.
+! Covers a day off, a holiday, a break and being absent. 田中さんは休みです just means Tanaka isn't in today.
+@ 夏休み|なつやすみ
+- {夏休[なつやす]み} に 、 おばあちゃん の うち へ 行[い]きました 。|I went to my gran's in the summer holidays.
+# Every day
+@ 起きる|おきる
+- 明日[あした] は 五時[ごじ] に {起[お]きます} 。|I'm getting up at five tomorrow.
+- もう {起[お]きて} います か 。|Are you up yet?
+@ 寝る|ねる
+- 昨日[きのう] は 十一時[じゅういちじ] に {寝[ね]ました} 。|I went to bed at eleven last night.
+- 子供[こども] は もう {寝[ね]て} います 。|The children are already asleep.
+@ 食べる|たべる
+- 朝[あさ]ご飯[はん] に 卵[たまご] を {食[た]べます} 。|I have eggs for breakfast.
+- 何[なに] か {食[た]べたい} です 。|I'd like something to eat.
+@ 飲む|のむ
+- お茶[ちゃ] を {飲[の]みません} か 。|Would you like some tea?
+- この 薬[くすり] は 一日[いちにち] に 三回[さんかい] {飲[の]んで} ください 。|Take this medicine three times a day.
+! Medicine is something you 飲む in Japanese, even when it's a tablet.
+@ 行く|いく
+- 昨日[きのう] 、 一人[ひとり] で 美術館[びじゅつかん] に {行[い]きました} 。|I went to an art gallery on my own yesterday.
+- 明日[あした] は 会社[かいしゃ] に {行[い]きません} 。|I'm not going to work tomorrow.
+! The て-form is 行って, not 行いて. When someone is waiting for you, say 今行きます, not 来ます: you're going away from where you are now.
+@ 来る|くる
+- 友達[ともだち] が うち に {来[き]ました} 。|A friend came round.
+- バス が {来[き]ました} よ 。|Here comes the bus.
+! The kanji stays put while the sound changes: 来る (くる), 来ます (きます), 来ない (こない).
+@ 帰る|かえる
+- そろそろ {帰[かえ]ります} 。|I'd better be going home.
+- 父[ちち] は いつも 九時[くじ] に {帰[かえ]ります} 。|Dad always gets home at nine.
+! It's for going back where you belong: home or your own country. It ends in る but it's a う-verb: 帰って, 帰らない.
+@ する|する
+- 週末[しゅうまつ] は 何[なに] を {します} か 。|What are you doing at the weekend?
+- 一緒[いっしょ]に テニス を {しません} か 。|Shall we play tennis together?
+@ 働く|はたらく
+- 姉[あね] は 病院[びょういん] で {働[はたら]いて} います 。|My older sister works at a hospital.
+! The place you work takes で. With 勤める it's に: 病院に勤めている.
+@ 休む|やすむ
+- ちょっと {休[やす]みましょう} 。|Let's have a little break.
+- 昨日[きのう] 、 学校[がっこう] を {休[やす]みました} 。|I was off school yesterday.
+! What you take time off from takes を: 仕事を休む.
+@ 勉強|べんきょう
+- 毎日[まいにち] 、 日本語[にほんご] を {勉強[べんきょう]} して います 。|I study Japanese every day.
+@ 仕事|しごと
+- お{仕事[しごと]} は 何[なん] です か 。|What do you do for a living?
+- {仕事[しごと]} の 後[あと] で ビール を 飲[の]みます 。|I have a beer after work.
+@ 洗う|あらう
+- お皿[さら] を {洗[あら]いました} か 。|Have you washed the plates?
+@ 浴びる|あびる
+- 朝[あさ] 、 シャワー を {浴[あ]びます} 。|I have a shower in the morning.
+@ 磨く|みがく
+- 歯[は] を {磨[みが]いて} から 寝[ね]ます 。|I brush my teeth and then go to bed.
+@ 掃除|そうじ
+- お風呂[ふろ] を {掃除[そうじ]} しました 。|I cleaned the bath.
+@ 洗濯|せんたく
+- 天気[てんき] が いい から 、 {洗濯[せんたく]} しましょう 。|It's a nice day, so let's do some washing.
+@ 散歩|さんぽ
+- 犬[いぬ] と {散歩[さんぽ]} に 行[い]きます 。|I'm taking the dog for a walk.
+! A stroll for its own sake. Walking to get somewhere is 歩いて行く.
+@ シャワー|シャワー
+- この ホテル の 部屋[へや] に {シャワー} は あります か 。|Is there a shower in the room at this hotel?
+@ 練習|れんしゅう
+- 毎日[まいにち] 、 漢字[かんじ] を {練習[れんしゅう]} します 。|I practise kanji every day.
+# Food and drink
+@ ご飯|ごはん
+- パン より {ご飯[はん]} が 好[す]き です 。|I like rice better than bread.
+- もう {ご飯[はん]} を 食[た]べました か 。|Have you eaten yet?
+@ 朝ご飯|あさごはん
+- {朝[あさ]ご飯[はん]} は 何時[なんじ] から です か 。|What time does breakfast start?
+@ 昼ご飯|ひるごはん
+- 今日[きょう] の {昼[ひる]ご飯[はん]} は カレー です 。|It's curry for lunch today.
+@ 晩ご飯|ばんごはん
+- 家族[かぞく] と {晩[ばん]ご飯[はん]} を 食[た]べます 。|I have dinner with my family.
+@ パン|パン
+- あの 店[みせ] の {パン} は おいしい です 。|The bread at that place is delicious.
+@ 肉|にく
+- {肉[にく]} と 魚[さかな] と どちら が いい です か 。|Would you like meat or fish?
+@ 牛肉|ぎゅうにく
+- この {牛肉[ぎゅうにく]} は ちょっと 高[たか]い です 。|This beef's a bit expensive.
+@ 豚肉|ぶたにく
+- スーパー で {豚肉[ぶたにく]} と 野菜[やさい] を 買[か]いました 。|I bought pork and vegetables at the supermarket.
+@ 鶏肉|とりにく
+- {鶏肉[とりにく]} は 好[す]き です が 、 牛肉[ぎゅうにく] は 嫌[きら]い です 。|I like chicken, but I don't like beef.
+@ 魚|さかな
+- この 川[かわ] に は {魚[さかな]} が たくさん います 。|There are lots of fish in this river.
+@ 卵|たまご
+- {卵[たまご]} を 二[ふた]つ 入[い]れます 。|Put in two eggs.
+@ 野菜|やさい
+- 子供[こども] は {野菜[やさい]} を あまり 食[た]べません 。|The children don't eat many vegetables.
+@ 果物|くだもの
+- {果物[くだもの]} の 中[なか] で 何[なに] が 一番[いちばん] 好[す]き です か 。|Which fruit do you like best?
+@ りんご|りんご
+- {りんご} を 半分[はんぶん] に 切[き]りました 。|I cut the apple in half.
+@ 水|みず
+- すみません 、 お{水[みず]} を ください 。|Excuse me, could I have some water?
+! 水 is always cold or cool. Hot water has its own word, お湯.
+@ お茶|おちゃ
+- 温[あたた]かい {お茶[ちゃ]} を 飲[の]みましょう 。|Let's have some hot tea.
+! On its own this means green tea or something like it. The tea you'd put milk in is 紅茶.
+@ 紅茶|こうちゃ
+- {紅茶[こうちゃ]} に 砂糖[さとう] を 入[い]れます か 。|Do you take sugar in your tea?
+@ コーヒー|コーヒー
+- 朝[あさ] は いつも {コーヒー} を 飲[の]みます 。|I always have coffee in the morning.
+@ 牛乳|ぎゅうにゅう
+- 寝[ね]る 前[まえ] に 温[あたた]かい {牛乳[ぎゅうにゅう]} を 飲[の]みます 。|I have some warm milk before bed.
+@ お酒|おさけ
+- すみません 、 {お酒[さけ]} は 飲[の]みません 。|Sorry, I don't drink.
+! Any alcohol, not just the Japanese rice drink. That one is 日本酒.
+@ お菓子|おかし
+- 京都[きょうと] で 買[か]った {お菓子[かし]} です 。 どうぞ 。|These are some sweets I got in Kyoto. Help yourself.
+@ 料理|りょうり
+- 日曜日[にちようび] は 父[ちち] が {料理[りょうり]} を します 。|Dad does the cooking on Sundays.
+- この 店[みせ] は 魚[さかな] {料理[りょうり]} が おいしい です 。|The fish dishes here are good.
+# At the table
+@ 砂糖|さとう
+- コーヒー に {砂糖[さとう]} は 入[い]れません 。|I don't take sugar in my coffee.
+@ 塩|しお
+- この スープ 、 {塩[しお]} が 少[すこ]し 足[た]りません ね 。|This soup needs a bit more salt, doesn't it?
+@ 醤油|しょうゆ
+- 魚[さかな] に {醤油[しょうゆ]} を かけます か 。|Do you put soy sauce on your fish?
+@ バター|バター
+- パン に {バター} を 塗[ぬ]りました 。|I put butter on the bread.
+@ カレー|カレー
+- 昨日[きのう] の {カレー} が まだ あります よ 。|There's still some of yesterday's curry left.
+@ お弁当|おべんとう
+- 毎朝[まいあさ] 、 {お弁当[べんとう]} を 作[つく]ります 。|I make a packed lunch every morning.
+@ 箸|はし
+- お{箸[はし]} で 食[た]べます か 、 フォーク で 食[た]べます か 。|Will you use chopsticks or a fork?
+! The same kana as 橋, a bridge. In Tokyo, 箸 starts high and drops, while 橋 starts low.
+@ スプーン|スプーン
+- カレー は {スプーン} で 食[た]べます 。|You eat curry with a spoon.
+@ フォーク|フォーク
+- すみません 、 {フォーク} は あります か 。|Excuse me, do you have a fork?
+@ ナイフ|ナイフ
+- この {ナイフ} は よく 切[き]れます 。|This knife cuts well.
+@ お皿|おさら
+- ケーキ を {お皿[さら]} に のせて ください 。|Put the cake on a plate, please.
+@ 茶碗|ちゃわん
+- {茶碗[ちゃわん]} に ご飯[はん] を 入[い]れます 。|I put the rice in a bowl.
+@ コップ|コップ
+- {コップ} に 水[みず] を 入[い]れて ください 。|Could you put some water in a glass?
+! For water or juice. Tea and coffee come in a カップ.
+@ レストラン|レストラン
+- 駅[えき] の 前[まえ] の {レストラン} で 会[あ]いましょう 。|Let's meet at the restaurant in front of the station.
+@ おいしい|おいしい
+- わあ 、 {おいしい} です ね 。|Mm, this is delicious.
+- あの パン屋[や] は {おいしくて} 安[やす]い です 。|That bakery's good and cheap.
+@ まずい|まずい
+- この コーヒー は {まずい} です ね 。|This coffee's horrible, isn't it?
+! Blunt, so don't say it to the cook. あまりおいしくない is gentler. Said on its own, まずい！ also means "uh-oh".
+@ 甘い|あまい
+- この ケーキ は {甘[あま]くない} です 。|This cake isn't sweet.
+@ 辛い|からい
+- {辛[から]い} 物[もの] は 大丈夫[だいじょうぶ] です か 。|Are you all right with spicy food?
+@ 熱い|あつい
+- この お茶[ちゃ] は まだ {熱[あつ]い} です よ 。|Careful, this tea's still hot.
+! 熱い is for things you touch and 暑い is for the weather. They sound the same.
+@ 冷たい|つめたい
+- {冷[つめ]たい} 水[みず] が 飲[の]みたい です 。|I want a drink of cold water.
+! For things you touch, and for cold-hearted people. Cold weather is 寒い.
+@ 温かい|あたたかい
+- 子供[こども] の 手[て] は {温[あたた]かい} です ね 。|Children's hands are so warm, aren't they?
+# Shopping
+@ 買う|かう
+- コンビニ で おにぎり を {買[か]いました} 。|I bought a rice ball at the convenience store.
+- 何[なに] も {買[か]わないで} 帰[かえ]りました 。|I went home without buying anything.
+@ 売る|うる
+- あの 店[みせ] で 切手[きって] を {売[う]って} います 。|They sell stamps at that shop.
+@ 見る|みる
+- 窓[まど] から 外[そと] を {見[み]て} います 。|I'm looking out of the window.
+- この 映画[えいが] は もう {見[み]ました} 。|I've already seen this film.
+@ 見せる|みせる
+- すみません 、 その 時計[とけい] を {見[み]せて} ください 。|Excuse me, could you show me that watch?
+@ 買い物|かいもの
+- デパート へ {買[か]い物[もの]} に 行[い]きます 。|I'm going shopping at a department store.
+@ お金|おかね
+- 今[いま] 、 {お金[かね]} が ありません 。|I haven't got any money at the moment.
+@ 財布|さいふ
+- {財布[さいふ]} を うち に 忘[わす]れました 。|I left my wallet at home.
+@ 切手|きって
+- 百円[ひゃくえん] の {切手[きって]} を 二枚[にまい] ください 。|Two hundred-yen stamps, please.
+@ 葉書|はがき
+- 京都[きょうと] から {葉書[はがき]} を 出[だ]しました 。|I sent a postcard from Kyoto.
+@ 手紙|てがみ
+- 友達[ともだち] に {手紙[てがみ]} を 書[か]いて います 。|I'm writing a letter to a friend.
+@ 封筒|ふうとう
+- {封筒[ふうとう]} に 名前[なまえ] を 書[か]いて ください 。|Please write your name on the envelope.
+@ 高い|たかい
+- この 店[みせ] は おいしい です が 、 {高[たか]い} です 。|The food here is good, but it's expensive.
+- 兄[あに] は 背[せ] が {高[たか]い} です 。|My older brother is tall.
+! For height the opposite is 低い, and for price it's 安い.
+@ 安い|やすい
+- コンビニ より スーパー の ほう が {安[やす]い} です 。|The supermarket's cheaper than the convenience store.
+@ 大きい|おおきい
+- すみません 、 これ は ちょっと {大[おお]きい} です 。|Sorry, this is a bit big.
+@ 小さい|ちいさい
+- 字[じ] が {小[ちい]さくて} 、 読[よ]めません 。|The writing's so small I can't read it.
+@ 新しい|あたらしい
+- {新[あたら]しい} 靴[くつ] で 来[き]ました 。|I came in my new shoes.
+@ 古い|ふるい
+- {古[ふる]い} です が 、 いい 家[いえ] です 。|It's old, but it's a nice house.
+! Only for things. An old person is お年寄り, and "older" is 年上.
+@ もっと|もっと
+- {もっと} ゆっくり 話[はな]して ください 。|Please speak more slowly.
+@ 全部|ぜんぶ
+- 宿題[しゅくだい] は {全部[ぜんぶ]} 終[お]わりました 。|I've finished all my homework.
+@ 八百屋|やおや
+- {八百屋[やおや]} で トマト と 果物[くだもの] を 買[か]いました 。|I bought tomatoes and some fruit at the greengrocer's.
+# Describing things
+@ いい|いい
+- 明日[あした] は 天気[てんき] が {いい} です よ 。|The weather's going to be nice tomorrow.
+- 昨日[きのう] の 映画[えいが] は とても {よかった} です 。|The film yesterday was really good.
+! Every other form starts with よ: よくない, よかった, よくて. Careful with いいです on its own, because it can mean "no, thanks".
+@ 悪い|わるい
+- 今日[きょう] は 天気[てんき] が {悪[わる]い} です ね 。|The weather's bad today, isn't it?
+@ 長い|ながい
+- 駅[えき] の 階段[かいだん] は とても {長[なが]い} です 。|The stairs at the station go on for ever.
+@ 短い|みじかい
+- 夏[なつ] の 前[まえ] に 髪[かみ] を {短[みじか]く} しました 。|I had my hair cut short before the summer.
+@ 重い|おもい
+- この かばん は {重[おも]い} です ね 。 本[ほん] です か 。|This bag's heavy. Is it books?
+@ 軽い|かるい
+- この パソコン は 小[ちい]さくて {軽[かる]い} です 。|This computer's small and light.
+@ 広い|ひろい
+- もっと {広[ひろ]い} 部屋[へや] に 住[す]みたい です 。|I want to live somewhere with more space.
+@ 狭い|せまい
+- 道[みち] が {狭[せま]い} から 、 車[くるま] は 入[はい]れません 。|The road's narrow, so cars can't get in.
+@ 明るい|あかるい
+- 朝[あさ] の 五時[ごじ] は もう {明[あか]るい} です 。|It's already light at five in the morning.
+- 田中[たなか]さん は とても {明[あか]るい} 人[ひと] です 。|Tanaka is such a cheerful person.
+@ 暗い|くらい
+- {暗[くら]く} なりました ね 。 電気[でんき] を つけましょう 。|It's got dark. Let's put the light on.
+@ 多い|おおい
+- この 道[みち] は 車[くるま] が {多[おお]い} です 。|There's a lot of traffic on this road.
+! It can't sit straight in front of a noun like "many". Say 人が多い, or たくさんの人.
+@ 少ない|すくない
+- 今日[きょう] は 人[ひと] が {少[すく]ない} です ね 。|There aren't many people today.
+@ 太い|ふとい
+- {太[ふと]い} ペン で 大[おお]きく 書[か]いて ください 。|Write it big with a thick pen.
+! For things, arms and legs. To say a person is fat, it's 太っている, and it isn't a polite thing to say.
+@ 細い|ほそい
+- この {細[ほそ]い} 道[みち] を まっすぐ 行[い]きます 。|You go straight along this narrow lane.
+@ 厚い|あつい
+- この {厚[あつ]い} 本[ほん] を 三日[みっか] で 読[よ]みました 。|I read this thick book in three days.
+@ 薄い|うすい
+- この コーヒー 、 ちょっと {薄[うす]い} です ね 。|This coffee's a bit weak.
+- {薄[うす]い} コート を 着[き]て いきます 。|I'll wear a thin coat.
+@ 強い|つよい
+- 今日[きょう] は 風[かぜ] が {強[つよ]い} です 。|It's very windy today.
+@ 弱い|よわい
+- 父[ちち] は お酒[さけ] に {弱[よわ]い} です 。|Dad gets drunk easily.
+! Goes with に: お酒に弱い, 朝に弱い (not a morning person). 強い works the same way.
+@ 丸い|まるい
+- {丸[まる]い} テーブル が 欲[ほ]しい です 。|I want a round table.
+@ 低い|ひくい
+- この テーブル は ちょっと {低[ひく]い} です ね 。|This table's a bit low, isn't it?
+# People and feelings
+@ 好き|すき
+- どんな 音楽[おんがく] が {好[す]き} です か 。|What kind of music do you like?
+- {好[す]き}な 食[た]べ物[もの] は ラーメン です 。|My favourite food is ramen.
+! What you like takes が, not を. And 好きです said to a person usually means you're in love with them.
+@ 嫌い|きらい
+- 弟[おとうと] は 野菜[やさい] が {嫌[きら]い} です 。|My little brother hates vegetables.
+! Strong in Japanese. To be polite about it, say あまり好きじゃないです or ちょっと苦手です.
+@ 大好き|だいすき
+- 妹[いもうと] は 甘[あま]い 物[もの] が {大好[だいす]き} です 。|My little sister loves sweet things.
+@ 上手|じょうず
+- 母[はは] は 歌[うた] が とても {上手[じょうず]} です 。|My mum's a really good singer.
+! Don't say it about yourself. Use 得意 instead, or just say you like doing it.
+@ 下手|へた
+- 絵[え] は {下手[へた]} です が 、 好[す]き です 。|I'm no good at drawing, but I like it.
+@ 元気|げんき
+- 隣[となり] の おばあさん は 九十歳[きゅうじゅっさい] です が 、 とても {元気[げんき]} です 。|The old lady next door's ninety, but she's full of energy.
+@ 親切|しんせつ
+- 駅[えき] の 人[ひと] が {親切[しんせつ]} に 道[みち] を 教[おし]えて くれました 。|Someone at the station kindly told me the way.
+@ 有名|ゆうめい
+- この 町[まち] は お茶[ちゃ] で {有名[ゆうめい]} です 。|This town is famous for its tea.
+@ 静か|しずか
+- 図書館[としょかん] で は {静[しず]か} に して ください 。|Please be quiet in the library.
+@ にぎやか|にぎやか
+- 新宿[しんじゅく] は 夜[よる] も {にぎやか} です 。|Shinjuku is lively at night too.
+@ きれい|きれい
+- この 部屋[へや] は {きれい} です ね 。|This room's nice and clean.
+- {きれい}な 花[はな] を ありがとう 。|Thank you for the lovely flowers.
+! It ends in い but it's a な-adjective: きれいな花, きれいじゃない, never きれくない.
+@ 便利|べんり
+- 駅[えき] が 近[ちか]くて 、 とても {便利[べんり]} です 。|The station's close by, so it's really handy.
+@ 大切|たいせつ
+- これ は 父[ちち] から もらった {大切[たいせつ]}な 時計[とけい] です 。|This watch means a lot to me. My dad gave it to me.
+@ 大丈夫|だいじょうぶ
+- 顔[かお] が 赤[あか]い です よ 。 {大丈夫[だいじょうぶ]} です か 。|Your face is red. Are you all right?
+- 袋[ふくろ] は {大丈夫[だいじょうぶ]} です 。|I don't need a bag, thanks.
+! In shops 大丈夫です usually means "no, thank you".
+@ 暇|ひま
+- 土曜日[どようび] 、 {暇[ひま]} です か 。|Are you free on Saturday?
+@ 忙しい|いそがしい
+- {忙[いそが]しくて} 、 昼[ひる]ご飯[はん] を 食[た]べません でした 。|I was so busy I didn't have lunch.
+@ 楽しい|たのしい
+- 昨日[きのう] の パーティー は とても {楽[たの]しかった} です 。|The party yesterday was great fun.
+! For the past, change the adjective and leave です alone: 楽しかったです, not 楽しいでした.
+@ 面白い|おもしろい
+- あの 先生[せんせい] の 授業[じゅぎょう] は {面白[おもしろ]い} です 。|That teacher's lessons are interesting.
+@ つまらない|つまらない
+- 映画[えいが] が {つまらなくて} 、 寝[ね]ました 。|The film was so boring I fell asleep.
+@ 難しい|むずかしい
+- 昨日[きのう] の テスト は {難[むずか]しくなかった} です 。|The test yesterday wasn't hard.
+@ 易しい|やさしい
+- この 本[ほん] は 日本語[にほんご] が {易[やさ]しい} です 。|The Japanese in this book is easy.
+! Mostly a written word. In conversation people say 簡単, because this one sounds just like 優しい, "kind".
+@ かわいい|かわいい
+- この 猫[ねこ] 、 {かわいい} です ね 。 何歳[なんさい] です か 。|What a sweet cat! How old is it?
+! Don't mix it up with こわい, "scary".
+@ 若い|わかい
+- 父[ちち] は {若[わか]い} とき 、 髪[かみ] が 長[なが]かった です 。|My dad had long hair when he was young.
+@ 欲しい|ほしい
+- 新[あたら]しい 自転車[じてんしゃ] が {欲[ほ]しい} です 。|I want a new bicycle.
+! For things, and the thing takes が. To want to do something, use たい: 食べたい. Asking an adult 欲しいですか is too direct; say いかがですか.
+# Family
+@ 家族|かぞく
+- {家族[かぞく]} は 五人[ごにん] です 。|There are five of us in my family.
+@ 父|ちち
+- {父[ちち]} は 銀行[ぎんこう] で 働[はたら]いて います 。|My dad works in a bank.
+! 父, 母, 兄 and 姉 are for talking about your own family to other people. To their faces, and for other people's families, use お父さん, お母さん and so on.
+@ 母|はは
+- {母[はは]} と よく 電話[でんわ] で 話[はな]します 。|I often talk to my mum on the phone.
+@ お父さん|おとうさん
+- {お父[とう]さん} は お元気[げんき] です か 。|How's your father?
+- {お父[とう]さん} 、 電話[でんわ] だ よ 。|Dad, phone for you!
+@ お母さん|おかあさん
+- {お母[かあ]さん} 、 今日[きょう] の 晩[ばん]ご飯[はん] は 何[なに] ？|Mum, what's for dinner tonight?
+@ 兄|あに
+- {兄[あに]} は 私[わたし] より 三[みっ]つ 上[うえ] です 。|My brother's three years older than me.
+@ 姉|あね
+- {姉[あね]} は 今[いま] 、 フランス に 住[す]んで います 。|My older sister lives in France now.
+@ お兄さん|おにいさん
+- {お兄[にい]さん} は 何[なに] を して います か 。|What does your older brother do?
+@ お姉さん|おねえさん
+- 田中[たなか]さん の {お姉[ねえ]さん} に 会[あ]いました 。|I met Tanaka's older sister.
+@ 弟|おとうと
+- {弟[おとうと]} は 私[わたし] より 背[せ] が 高[たか]い です 。|My little brother's taller than I am.
+@ 妹|いもうと
+- {妹[いもうと]} と 同[おな]じ 部屋[へや] で 寝[ね]て います 。|I share a bedroom with my little sister.
+@ 兄弟|きょうだい
+- {兄弟[きょうだい]} は います か 。|Have you got any brothers or sisters?
+@ 両親|りょうしん
+- {両親[りょうしん]} は 大阪[おおさか] に 住[す]んで います 。|My parents live in Osaka.
+@ 子供|こども
+- {子供[こども]} の とき 、 魚[さかな] が 嫌[きら]い でした 。|I didn't like fish when I was a child.
+@ 男|おとこ
+- 黒[くろ]い 服[ふく] の {男[おとこ]} が いました 。|There was a man in black.
+! Calling someone just 男 or 女 sounds like a police report. Say 男の人 or 女の人.
+@ 女|おんな
+- この 店[みせ] は {女[おんな]} の 人[ひと] が 多[おお]い です ね 。|There are a lot of women in here, aren't there?
+@ 男の子|おとこのこ
+- 姉[あね] に {男[おとこ] の 子[こ]} が 生[う]まれました 。|My sister's had a baby boy.
+@ 女の子|おんなのこ
+- あの {女[おんな] の 子[こ]} は ピアノ が 上手[じょうず] です 。|That girl plays the piano well.
+@ 奥さん|おくさん
+- 先生[せんせい] の {奥[おく]さん} は イギリス人[じん] です 。|Our teacher's wife is British.
+! Only for someone else's wife. Your own is 妻.
+@ おじいさん|おじいさん
+- あの {おじいさん} は 毎朝[まいあさ] 、 公園[こうえん] を 歩[ある]いて います 。|That old man walks round the park every morning.
+! Listen for the long い. おじいさん is a grandfather or an old man, and おじさん is an uncle.
+@ おばあさん|おばあさん
+- バス で {おばあさん} が 隣[となり] に 座[すわ]りました 。|An old lady sat down next to me on the bus.
+! Long あ for a grandmother, short for an aunt: おばあさん, おばさん.
+@ 結婚|けっこん
+- 来年[らいねん] 、 {結婚[けっこん]} します 。|I'm getting married next year.
+! The person takes と: 田中さんと結婚する. Being married is 結婚しています, not 結婚しました.
+@ 犬|いぬ
+- あの 家[いえ] に は 大[おお]きい {犬[いぬ]} が います 。|They've got a big dog at that house.
+@ 猫|ねこ
+- {猫[ねこ]} が 私[わたし] の 椅子[いす] で 寝[ね]て います 。|The cat's asleep on my chair.
+# Getting around
+@ 電車|でんしゃ
+- 朝[あさ] の {電車[でんしゃ]} は いつも 人[ひと] が 多[おお]い です 。|The morning trains are always crowded.
+@ 車|くるま
+- {車[くるま]} で 十分[じゅっぷん] です 。|It's ten minutes by car.
+@ 自転車|じてんしゃ
+- {自転車[じてんしゃ]} で 駅[えき] まで 行[い]きます 。|I cycle to the station.
+@ 自動車|じどうしゃ
+- 兄[あに] は {自動車[じどうしゃ]} の 会社[かいしゃ] で 働[はたら]いて います 。|My brother works for a car company.
+@ 地下鉄|ちかてつ
+- {地下鉄[ちかてつ]} の ほう が バス より 速[はや]い です 。|The underground's faster than the bus.
+@ バス|バス
+- ここ から {バス} に 乗[の]りましょう 。|Let's get the bus from here.
+@ タクシー|タクシー
+- 荷物[にもつ] が 多[おお]い から 、 {タクシー} で 帰[かえ]りましょう 。|We've got a lot of bags, so let's take a taxi home.
+@ 飛行機|ひこうき
+- {飛行機[ひこうき]} は 三時[さんじ] に 出[で]ます 。|The plane leaves at three.
+@ 切符|きっぷ
+- 大阪[おおさか] まで の {切符[きっぷ]} を 二枚[にまい] ください 。|Two tickets to Osaka, please.
+! For trains and buses. A concert or a match is チケット.
+@ 道|みち
+- すみません 、 {道[みち]} を 教[おし]えて ください 。|Excuse me, could you tell me the way?
+@ 橋|はし
+- あの {橋[はし]} を 渡[わた]って 、 右[みぎ] に 曲[ま]がります 。|You cross that bridge and turn right.
+@ 交差点|こうさてん
+- 次[つぎ] の {交差点[こうさてん]} で 止[と]めて ください 。|Please stop at the next junction.
+@ 地図|ちず
+- {地図[ちず]} を 見[み]ながら 歩[ある]きました 。|I looked at the map as I walked.
+@ 旅行|りょこう
+- 夏休[なつやす]み に 家族[かぞく] で {旅行[りょこう]} します 。|We're going on a family trip in the summer holidays.
+@ 乗る|のる
+- 急[いそ]いで タクシー に {乗[の]りました} 。|I jumped in a taxi.
+- 自転車[じてんしゃ] に {乗[の]る} こと が できます か 。|Can you ride a bike?
+! You get on に but get off を: 電車に乗る, 電車を降りる.
+@ 降りる|おりる
+- 次[つぎ] の 駅[えき] で {降[お]ります} 。|I'm getting off at the next station.
+@ 歩く|あるく
+- 天気[てんき] が いい から 、 {歩[ある]きましょう} 。|It's a nice day, so let's walk.
+@ 走る|はしる
+- 廊下[ろうか] を {走[はし]らないで} ください 。|Please don't run in the corridor.
+! A う-verb, though it looks like 食べる: 走って, 走らない, 走ります.
+@ 曲がる|まがる
+- 二[ふた]つ目[め] の 角[かど] を {曲[ま]がって} ください 。|Take the second turning.
+@ 渡る|わたる
+- ここ で 道[みち] を {渡[わた]りましょう} 。|Let's cross the road here.
+@ 着く|つく
+- 九時[くじ] に 東京[とうきょう] に {着[つ]きます} 。|I get to Tokyo at nine.
+- もう 駅[えき] に {着[つ]きました} か 。|Have you got to the station yet?
+! The place you reach takes に, not を.
+@ 止まる|とまる
+- この 電車[でんしゃ] は 次[つぎ] の 駅[えき] に は {止[と]まりません} 。|This train doesn't stop at the next station.
+! It stops by itself: 電車が止まる. When someone stops it, it's 止める: 車を止める.
+@ 遠い|とおい
+- うち は 駅[えき] から {遠[とお]い} です 。|My place is a long way from the station.
+@ 近い|ちかい
+- 学校[がっこう] に {近[ちか]い} アパート を 探[さが]して います 。|I'm looking for a flat near my school.
+@ 速い|はやい
+- 弟[おとうと] は 走[はし]る の が {速[はや]い} です 。|My little brother's a fast runner.
+! 速い is speed and 早い is time. They sound the same: a train that's fast is 速い, and one that comes early is 早い.
+@ 遅い|おそい
+- この パソコン は とても {遅[おそ]い} です 。|This computer's really slow.
+- 昨日[きのう] は {遅[おそ]く} まで 仕事[しごと] を しました 。|I worked late yesterday.
+# In class
+@ 教室|きょうしつ
+- {教室[きょうしつ]} に は まだ 誰[だれ] も いません 。|There's nobody in the classroom yet.
+@ 授業|じゅぎょう
+- 今日[きょう] の {授業[じゅぎょう]} は 何時[なんじ] に 終[お]わります か 。|What time do today's lessons finish?
+@ 宿題|しゅくだい
+- {宿題[しゅくだい]} を うち に 忘[わす]れました 。|I left my homework at home.
+@ 質問|しつもん
+- 何[なに] か {質問[しつもん]} は あります か 。|Any questions?
+! Something you ask. A question on a test paper is 問題.
+@ 問題|もんだい
+- 三番[さんばん] の {問題[もんだい]} は 難[むずか]しかった です 。|Question three was hard.
+- 時間[じかん] は {問題[もんだい]} ありません 。|Time's not a problem.
+@ 答える|こたえる
+- 先生[せんせい] の 質問[しつもん] に {答[こた]えました} 。|I answered the teacher's question.
+! What you answer takes に: 質問に答える.
+@ 意味|いみ
+- この 言葉[ことば] は どういう {意味[いみ]} です か 。|What does this word mean?
+@ 言葉|ことば
+- 新[あたら]しい {言葉[ことば]} を ノート に 書[か]きます 。|I write new words in my notebook.
+@ 漢字|かんじ
+- {漢字[かんじ]} を 毎日[まいにち] 三[みっ]つ 覚[おぼ]えます 。|I learn three kanji a day.
+@ 英語|えいご
+- これ は {英語[えいご]} で 何[なん] と 言[い]います か 。|What's this in English?
+@ 日本語|にほんご
+- {日本語[にほんご]} で 話[はな]しましょう 。|Let's talk in Japanese.
+@ 読む|よむ
+- この 漢字[かんじ] が {読[よ]めません} 。|I can't read this kanji.
+- 週末[しゅうまつ] に この 本[ほん] を {読[よ]みたい} です 。|I want to read this book at the weekend.
+@ 書く|かく
+- ここ に 電話番号[でんわばんごう] を {書[か]いて} ください 。|Please write your phone number here.
+@ 聞く|きく
+- 電車[でんしゃ] で 音楽[おんがく] を {聞[き]きます} 。|I listen to music on the train.
+- 駅[えき] の 人[ひと] に {聞[き]きましょう} 。|Let's ask someone who works at the station.
+! It means both "listen" and "ask". The person you ask takes に, and what you listen to takes を.
+@ 話す|はなす
+- 先生[せんせい] と 日本語[にほんご] で {話[はな]しました} 。|I talked to my teacher in Japanese.
+@ 言う|いう
+- すみません 、 もう 一度[いちど] {言[い]って} ください 。|Sorry, could you say that again?
+! Written いう but said more like "yuu".
+@ 教える|おしえる
+- メールアドレス を {教[おし]えて} ください 。|Could you give me your email address?
+- 母[はは] は 中学校[ちゅうがっこう] で 英語[えいご] を {教[おし]えて} います 。|My mum teaches English at a secondary school.
+! It covers telling someone a fact they need, as well as teaching.
+@ 習う|ならう
+- 母[はは] に 料理[りょうり] を {習[なら]いました} 。|I learnt to cook from my mum.
+! You need someone to teach you. Studying by yourself is 勉強する.
+@ 覚える|おぼえる
+- 新[あたら]しい 歌[うた] を {覚[おぼ]えました} 。|I've learnt a new song.
+- 私[わたし] の 名前[なまえ] を {覚[おぼ]えて} います か 。|Do you remember my name?
+! 覚える is getting something into your head. Having it there is 覚えている.
+@ 忘れる|わすれる
+- 電話番号[でんわばんごう] を {忘[わす]れました} 。|I've forgotten the phone number.
+- 電車[でんしゃ] に 帽子[ぼうし] を {忘[わす]れました} 。|I left my hat on the train.
+@ 分かる|わかる
+- 道[みち] が {分[わ]かりません} 。|I don't know the way.
+- はい 、 {分[わ]かりました} 。|Right, got it.
+! What you understand takes が. For "I don't know", 分かりません is often safer than 知りません, which can sound as if you don't care.
+@ 知る|しる
+- この 歌[うた] を {知[し]って} います か 。|Do you know this song?
+- すみません 、 {知[し]りません} でした 。|Sorry, I didn't know.
+! An odd pair: "I know" is 知っています, but "I don't know" is 知りません, not 知っていません.
+@ 留学生|りゅうがくせい
+- この 大学[だいがく] は {留学生[りゅうがくせい]} が 多[おお]い です 。|There are lots of overseas students at this university.
+@ 生徒|せいと
+- この クラス の {生徒[せいと]} は 三十人[さんじゅうにん] です 。|There are thirty pupils in this class.
+@ 作文|さくぶん
+- 夏休[なつやす]み の {作文[さくぶん]} を 書[か]きました 。|I wrote an essay about my summer holidays.
+# Body and health
+@ 体|からだ
+- たばこ は {体[からだ]} に 悪[わる]い です よ 。|Smoking's bad for you.
+@ 頭|あたま
+- 今日[きょう] は 朝[あさ] から {頭[あたま]} が 痛[いた]い です 。|I've had a headache since this morning.
+- 妹[いもうと] は {頭[あたま]} が いい です 。|My little sister's clever.
+@ 顔|かお
+- 起[お]きて すぐ 、 {顔[かお]} を 洗[あら]います 。|I wash my face as soon as I get up.
+@ 目|め
+- 兄[あに] は {目[め]} が 悪[わる]い です 。|My brother's got bad eyesight.
+@ 耳|みみ
+- 隣[となり] の おじいさん は {耳[みみ]} が 遠[とお]い です 。|The old man next door's hard of hearing.
+! 耳が遠い, literally "the ears are far", is the kind way to say someone doesn't hear well.
+@ 鼻|はな
+- 猫[ねこ] の {鼻[はな]} は 冷[つめ]たい です 。|Cats have cold noses.
+@ 口|くち
+- {口[くち]} を 大[おお]きく 開[あ]けて ください 。|Open wide, please.
+@ 歯|は
+- {歯[は]} が 痛[いた]い から 、 何[なに] も 食[た]べたくない です 。|I've got toothache, so I don't want to eat anything.
+@ 手|て
+- {手[て]} が 冷[つめ]たい です ね 。|Your hands are cold!
+@ 足|あし
+- 昨日[きのう] たくさん 歩[ある]いて 、 {足[あし]} が 痛[いた]い です 。|I walked a lot yesterday and my legs hurt.
+@ お腹|おなか
+- {お腹[なか]} が すきました 。|I'm hungry.
+@ 声|こえ
+- もう 少[すこ]し 大[おお]きい {声[こえ]} で お願[ねが]いします 。|Could you speak up a little, please?
+! A 声 belongs to a person or an animal. The sound of a thing is 音.
+@ 背|せ
+- 母[はは] は {背[せ]} が 低[ひく]い です 。|My mum's short.
+@ 医者|いしゃ
+- 姉[あね] は {医者[いしゃ]} に なりました 。|My older sister became a doctor.
+! The job is 医者. Talking about your own doctor, say お医者さん, and to their face, 先生.
+@ 病気|びょうき
+- 犬[いぬ] が {病気[びょうき]} に なりました 。|Our dog's been taken ill.
+! Sounds more serious than "I'm ill" in English. If you're just under the weather, say 体の調子が悪い or 風邪です.
+@ 風邪|かぜ
+- {風邪[かぜ]} を 引[ひ]きました 。|I've caught a cold.
+! You "pull" a cold: 風邪を引く. It sounds exactly like 風, the wind.
+@ 薬|くすり
+- この {薬[くすり]} は ご飯[はん] の 後[あと] で 飲[の]みます 。|You take this medicine after meals.
+@ 痛い|いたい
+- 昨日[きのう] から お腹[なか] が {痛[いた]い} です 。|I've had stomach ache since yesterday.
+@ 死ぬ|しぬ
+- 去年[きょねん] 、 うち の 猫[ねこ] が {死[し]にました} 。|Our cat died last year.
+! Blunt for people. Say 亡くなる instead: 祖父が亡くなりました.
+@ 疲れる|つかれる
+- ああ 、 {疲[つか]れました} 。|Oh, I'm worn out.
+! "I'm tired" is usually the past form, 疲れた, because you've already got that way.
+# Clothes and colours
+@ 服|ふく
+- 明日[あした] は どんな {服[ふく]} を 着[き]ます か 。|What are you going to wear tomorrow?
+@ シャツ|シャツ
+- この {シャツ} は 小[ちい]さくて 、 着[き]られません 。|This shirt's too small to wear.
+@ セーター|セーター
+- 寒[さむ]い から 、 {セーター} を 着[き]ました 。|It's cold, so I put a jumper on.
+@ 上着|うわぎ
+- 部屋[へや] の 中[なか] で は {上着[うわぎ]} を 脱[ぬ]いで ください 。|Please take your jacket off indoors.
+@ コート|コート
+- 新[あたら]しい {コート} は 軽[かる]くて 暖[あたた]かい です 。|My new coat is light and warm.
+@ ズボン|ズボン
+- この {ズボン} は 少[すこ]し 長[なが]い です 。|These trousers are a bit long.
+! Shops and younger people mostly say パンツ now, but パンツ can also be underpants. ズボン is never misunderstood.
+@ スカート|スカート
+- 妹[いもうと] は 青[あお]い {スカート} を はいて います 。|My little sister's wearing a blue skirt.
+@ 靴|くつ
+- この {靴[くつ]} で は 走[はし]れません 。|I can't run in these shoes.
+@ 靴下|くつした
+- {靴下[くつした]} の 色[いろ] が 違[ちが]います よ 。|Your socks don't match.
+@ 帽子|ぼうし
+- 外[そと] は 暑[あつ]い から 、 {帽子[ぼうし]} を かぶって ください 。|It's hot out, so put a hat on.
+@ 眼鏡|めがね
+- {眼鏡[めがね]} は どこ です か 。 何[なに] も 見[み]えません 。|Where are my glasses? I can't see a thing.
+! You put them on with かける: 眼鏡をかける.
+@ 着る|きる
+- 母[はは] は 今日[きょう] 、 着物[きもの] を {着[き]て} います 。|My mum's wearing a kimono today.
+! "Wear" depends on where it goes: 着る on the top half or the whole body, 履く from the waist down, かぶる on the head.
+@ 履く|はく
+- この 靴[くつ] を {履[は]いて} も いい です か 。|Can I try these shoes on?
+@ かぶる|かぶる
+- 弟[おとうと] は いつも 赤[あか]い 帽子[ぼうし] を {かぶって} います 。|My little brother always wears a red cap.
+@ 脱ぐ|ぬぐ
+- 暑[あつ]い から 、 セーター を {脱[ぬ]ぎました} 。|I was hot, so I took my jumper off.
+! For clothes, shoes and hats. Glasses and watches take はずす.
+@ 色|いろ
+- 何[なに]{色[いろ]} が 好[す]き です か 。|What's your favourite colour?
+@ 白い|しろい
+- 山[やま] の 上[うえ] は 雪[ゆき] で {白[しろ]い} です 。|The top of the mountain is white with snow.
+@ 黒い|くろい
+- {黒[くろ]い} 靴[くつ] と 白[しろ]い 靴[くつ] と 、 どちら が いい です か 。|Which are better, the black shoes or the white ones?
+@ 赤い|あかい
+- お酒[さけ] を 飲[の]んで 、 顔[かお] が {赤[あか]く} なりました 。|My face went red from drinking.
+@ 青い|あおい
+- 今日[きょう] は 空[そら] が {青[あお]い} です ね 。|The sky's so blue today.
+@ 黄色い|きいろい
+- 秋[あき] に 、 この 木[き] は {黄色[きいろ]く} なります 。|This tree turns yellow in autumn.
+! Only six colours have an い-adjective of their own: red, blue, white, black, yellow and brown. The rest need の: 緑の車.
+@ 緑|みどり
+- この 町[まち] は {緑[みどり]} が 多[おお]い です 。|There's a lot of greenery in this town.
+@ 茶色|ちゃいろ
+- 弟[おとうと] は 髪[かみ] が {茶色[ちゃいろ]} です 。|My little brother's got brown hair.
+# Weather and nature
+@ 天気|てんき
+- 明日[あした] の {天気[てんき]} は どう です か 。|What's the weather going to be like tomorrow?
+@ 雨|あめ
+- {雨[あめ]} です ね 。 傘[かさ] は あります か 。|It's raining. Have you got an umbrella?
+@ 雪|ゆき
+- 東京[とうきょう] で は 、 {雪[ゆき]} は あまり 降[ふ]りません 。|It doesn't snow much in Tokyo.
+@ 風|かぜ
+- {風[かぜ]} が 気持[きも]ち いい です ね 。|That breeze is lovely, isn't it?
+@ 空|そら
+- 鳥[とり] が {空[そら]} を 飛[と]んで います 。|There are birds flying across the sky.
+@ 晴れる|はれる
+- 明日[あした] は {晴[は]れます} よ 。|It'll be sunny tomorrow.
+! For "it's sunny now", say 晴れています or 晴れです.
+@ 曇る|くもる
+- 朝[あさ] は 晴[は]れて いました が 、 今[いま] は {曇[くも]って} います 。|It was sunny this morning, but now it's cloudy.
+@ 降る|ふる
+- 昨日[きのう] は 雪[ゆき] が {降[ふ]りました} 。|It snowed yesterday.
+- 雨[あめ] が {降[ふ]って} います よ 。|It's raining.
+@ 吹く|ふく
+- 今日[きょう] は 冷[つめ]たい 風[かぜ] が {吹[ふ]いて} います 。|There's a cold wind blowing today.
+@ 暑い|あつい
+- 日本[にほん] の 夏[なつ] は とても {暑[あつ]い} です 。|Summers in Japan are really hot.
+@ 寒い|さむい
+- {寒[さむ]い} から 、 中[なか] に 入[はい]りましょう 。|It's cold, so let's go inside.
+@ 涼しい|すずしい
+- この 部屋[へや] は {涼[すず]しくて} 、 気持[きも]ち いい です 。|It's lovely and cool in this room.
+@ 暖かい|あたたかい
+- {暖[あたた]かく} なりました ね 。|It's warmed up, hasn't it?
+@ 春|はる
+- {春[はる]} に なりました 。|Spring's here.
+@ 夏|なつ
+- {夏[なつ]} は 毎日[まいにち] アイスクリーム を 食[た]べます 。|In summer I have ice cream every day.
+@ 秋|あき
+- {秋[あき]} は 果物[くだもの] が おいしい です 。|Fruit's at its best in autumn.
+@ 冬|ふゆ
+- {冬[ふゆ]} の 朝[あさ] は 起[お]きたくない です 。|I never want to get up on winter mornings.
+@ 山|やま
+- 電車[でんしゃ] の 窓[まど] から {山[やま]} が 見[み]えます 。|You can see the mountains from the train window.
+@ 川|かわ
+- 夏[なつ] は この {川[かわ]} で 泳[およ]ぎます 。|We swim in this river in summer.
+@ 海|うみ
+- {海[うみ]} の 近[ちか]く に 住[す]みたい です 。|I'd like to live near the sea.
+@ 池|いけ
+- 公園[こうえん] の {池[いけ]} に 鳥[とり] が います 。|There are some birds on the pond in the park.
+@ 木|き
+- 大[おお]きい {木[き]} の 下[した] は 涼[すず]しい です 。|It's cool under a big tree.
+@ 花|はな
+- この {花[はな]} の 名前[なまえ] は 何[なん] です か 。|What's this flower called?
+@ 鳥|とり
+- 朝[あさ] 、 {鳥[とり]} の 声[こえ] が 聞[き]こえます 。|You can hear the birds in the morning.
+@ 動物|どうぶつ
+- どんな {動物[どうぶつ]} が いました か 。|What animals were there?
+# Free time
+@ 映画|えいが
+- 今度[こんど] 、 {映画[えいが]} を 見[み]に 行[い]きません か 。|Do you fancy going to see a film sometime?
+@ 音楽|おんがく
+- {音楽[おんがく]} を 聞[き]きながら 料理[りょうり] を します 。|I listen to music while I cook.
+@ 歌|うた
+- この {歌[うた]} の 名前[なまえ] を 知[し]って います か 。|Do you know what this song's called?
+@ 歌う|うたう
+- 父[ちち] は お風呂[ふろ] で {歌[うた]います} 。|Dad sings in the bath.
+@ 絵|え
+- 弟[おとうと] は 猫[ねこ] の {絵[え]} を かきました 。|My little brother drew a picture of a cat.
+@ ギター|ギター
+- 兄[あに] は 毎晩[まいばん] {ギター} の 練習[れんしゅう] を します 。|My brother practises the guitar every evening.
+@ カメラ|カメラ
+- この {カメラ} で たくさん 写真[しゃしん] を 撮[と]りました 。|I took lots of photos with this camera.
+@ ラジオ|ラジオ
+- 車[くるま] の 中[なか] で {ラジオ} を 聞[き]きます 。|I listen to the radio in the car.
+@ スポーツ|スポーツ
+- 何[なに] か {スポーツ} を して います か 。|Do you play any sports?
+@ 泳ぐ|およぐ
+- この 川[かわ] で {泳[およ]いで} は いけません 。|You mustn't swim in this river.
+@ 遊ぶ|あそぶ
+- 昨日[きのう] は 友達[ともだち] と 渋谷[しぶや] で {遊[あそ]びました} 。|I hung out with a friend in Shibuya yesterday.
+- 子供[こども] が 公園[こうえん] で {遊[あそ]んで} います 。|The children are playing in the park.
+! Adults 遊ぶ too: it's spending free time with friends. Sports and instruments have their own verbs, テニスをする and ピアノを弾く.
+@ 撮る|とる
+- ここ で 写真[しゃしん] を {撮[と]りましょう} 。|Let's take a photo here.
+@ 弾く|ひく
+- 姉[あね] は ピアノ を {弾[ひ]く} こと が できます 。|My older sister can play the piano.
+@ 登る|のぼる
+- 去年[きょねん] の 夏[なつ] 、 富士山[ふじさん] に {登[のぼ]りました} 。|I climbed Mount Fuji last summer.
+@ 会う|あう
+- 駅[えき] で 先生[せんせい] に {会[あ]いました} 。|I bumped into my teacher at the station.
+- 明日[あした] 、 友達[ともだち] と {会[あ]います} 。|I'm seeing a friend tomorrow.
+! The person takes に or と, never を.
+@ 待つ|まつ
+- もう 少[すこ]し {待[ま]って} ください 。|Please wait a little longer.
+- ここ で バス を {待[ま]ちます} 。|I'll wait for the bus here.
+@ 呼ぶ|よぶ
+- タクシー を {呼[よ]びましょう} か 。|Shall I call a taxi?
+- 誕生日[たんじょうび] に 友達[ともだち] を {呼[よ]びました} 。|I invited some friends for my birthday.
+@ パーティー|パーティー
+- 田中[たなか]さん の うち で {パーティー} を します 。|We're having a party at Tanaka's.
+@ プール|プール
+- 夏休[なつやす]み は 毎日[まいにち] {プール} で 泳[およ]ぎました 。|I swam in the pool every day in the summer holidays.
+@ 外国|がいこく
+- いつか {外国[がいこく]} に 住[す]みたい です 。|I want to live abroad one day.
+@ 町|まち
+- この {町[まち]} に は 映画館[えいがかん] が ありません 。|There's no cinema in this town.
+@ 村|むら
+- 母[はは] は 小[ちい]さい {村[むら]} で 生[う]まれました 。|My mum was born in a small village.
+# Useful verbs
+@ 開ける|あける
+- プレゼント を {開[あ]けて} も いい です か 。|Can I open my present?
+! Someone does it: 窓を開ける. When it opens without saying who did it, it's 開く: 窓が開く.
+@ 閉める|しめる
+- 寒[さむ]い から 、 ドア を {閉[し]めて} ください 。|It's cold, so close the door, please.
+@ 開く|あく
+- この 店[みせ] は 十時[じゅうじ] に {開[あ]きます} 。|This shop opens at ten.
+- 窓[まど] が {開[あ]いて} います よ 。|The window's open.
+@ 閉まる|しまる
+- 銀行[ぎんこう] は 三時[さんじ] に {閉[し]まります} 。|The bank shuts at three.
+@ つける|つける
+- 暑[あつ]い です ね 。 エアコン を {つけましょう} か 。|It's hot, isn't it? Shall I put the air conditioning on?
+@ 消す|けす
+- テレビ を {消[け]して} ください 。|Please turn the TV off.
+- 黒板[こくばん] の 字[じ] を {消[け]しました} 。|I wiped the writing off the board.
+@ 入る|はいる
+- どうぞ 、 {入[はい]って} ください 。|Come in, please.
+- この かばん に 辞書[じしょ] は {入[はい]りません} 。|A dictionary won't fit in this bag.
+! A う-verb: 入って, 入らない. What you enter takes に.
+@ 出る|でる
+- 毎朝[まいあさ] 、 八時[はちじ] に うち を {出[で]ます} 。|I leave home at eight every morning.
+- 電話[でんわ] に {出[で]て} ください 。|Could you answer the phone?
+@ 入れる|いれる
+- かばん に 傘[かさ] を {入[い]れました} 。|I put an umbrella in my bag.
+@ 出す|だす
+- 宿題[しゅくだい] は 明日[あした] {出[だ]して} ください 。|Hand in your homework tomorrow, please.
+- 財布[さいふ] から 千円[せんえん] を {出[だ]しました} 。|I took a thousand yen out of my wallet.
+@ 置く|おく
+- 荷物[にもつ] は ここ に {置[お]いて} ください 。|Please put your bags here.
+@ 取る|とる
+- すみません 、 塩[しお] を {取[と]って} ください 。|Could you pass me the salt, please?
+@ 持つ|もつ
+- その かばん 、 {持[も]ちましょう} か 。|Shall I carry that bag?
+- 車[くるま] を {持[も]って} います か 。|Have you got a car?
+! Owning something is 持っている. 持ちます on its own is about picking it up or carrying it.
+@ 使う|つかう
+- この パソコン を {使[つか]って} も いい です か 。|Can I use this computer?
+@ 作る|つくる
+- 今晩[こんばん] は カレー を {作[つく]ります} 。|I'm making curry tonight.
+@ 切る|きる
+- 肉[にく] を 小[ちい]さく {切[き]って} ください 。|Cut the meat up small, please.
+! A う-verb: 切って, 切らない. 着る (to wear) is the る-verb: 着て, 着ない.
+@ 貸す|かす
+- ペン を {貸[か]して} ください 。|Could you lend me a pen?
+! Which way is it going? 貸す is giving it out and 借りる is taking it. 貸してください and 借りてもいいですか ask for the same thing.
+@ 借りる|かりる
+- 友達[ともだち] に お金[かね] を {借[か]りました} 。|I borrowed some money from a friend.
+@ 返す|かえす
+- 図書館[としょかん] に 本[ほん] を {返[かえ]します} 。|I'm taking my books back to the library.
+@ あげる|あげる
+- 母[はは] の 誕生日[たんじょうび] に 花[はな] を {あげました} 。|I gave my mum flowers for her birthday.
+! Never for something given to you. When someone gives you something, it's くれる.
+@ もらう|もらう
+- 先生[せんせい] に 辞書[じしょ] を {もらいました} 。|I got a dictionary from my teacher.
+@ なる|なる
+- 秋[あき] に なって 、 涼[すず]しく {なりました} 。|Autumn came and it got cooler.
+- 医者[いしゃ] に {なりたい} です 。|I want to be a doctor.
+! Nouns and な-adjectives take に, as in 元気になる. い-adjectives change to く, as in 寒くなる.
+@ 始まる|はじまる
+- 映画[えいが] は 六時[ろくじ] に {始[はじ]まります} 。|The film starts at six.
+@ 終わる|おわる
+- 仕事[しごと] は もう {終[お]わりました} か 。|Have you finished work yet?
+@ 住む|すむ
+- どこ に {住[す]んで} います か 。|Where do you live?
+! It takes に. For where you live now, say 住んでいます, not 住みます.
+@ 座る|すわる
+- 疲[つか]れました ね 。 ちょっと {座[すわ]りましょう} 。|I'm tired. Let's sit down for a bit.
+@ 立つ|たつ
+- ドア の 前[まえ] に {立[た]たないで} ください 。|Please don't stand in front of the doors.
+@ 押す|おす
+- この ボタン を {押[お]して} ください 。|Press this button.
+@ 引く|ひく
+- この ドア は {引[ひ]いて} ください 。|Pull this door.
+@ 要る|いる
+- 何[なに] か {要[い]る} 物[もの] は あります か 。|Is there anything you need?
+! It sounds like いる (to be), but it's a う-verb: 要ります, 要らない. What you need takes が.
+@ 無くす|なくす
+- 鍵[かぎ] を {無[な]くしました} 。|I've lost my keys.
+# Linking it together
+@ とても|とても
+- この 本[ほん] は {とても} 面白[おもしろ]い です よ 。|This book's really interesting.
+@ あまり|あまり
+- 今日[きょう] は {あまり} 寒[さむ]くない です 。|It's not very cold today.
+@ 少し|すこし
+- 日本語[にほんご] が {少[すこ]し} 分[わ]かります 。|I understand a little Japanese.
+@ たくさん|たくさん
+- 昨日[きのう] は {たくさん} 寝[ね]ました 。|I slept a lot last night.
+@ よく|よく
+- この 店[みせ] に は {よく} 来[き]ます 。|I come here a lot.
+- すみません 、 {よく} 分[わ]かりません 。|Sorry, I don't quite understand.
+@ 時々|ときどき
+- {時々[ときどき]} 、 一人[ひとり] で 映画[えいが] を 見[み]に 行[い]きます 。|Sometimes I go to see a film on my own.
+@ いつも|いつも
+- 田中[たなか]さん は {いつも} 元気[げんき] です ね 。|Tanaka's always so cheerful.
+@ もう|もう
+- {もう} 九時[くじ] です よ 。|It's nine already!
+- {もう} 一[ひと]つ ください 。|One more, please.
+! With a negative it means "not any more": もう食べません, "I'm not eating any more".
+@ まだ|まだ
+- 昼[ひる]ご飯[はん] は {まだ} です 。|I haven't had lunch yet.
+- {まだ} 雨[あめ] が 降[ふ]って います 。|It's still raining.
+! "I haven't eaten yet" is まだ食べていません. With まだ食べません, you're saying you're not going to yet.
+@ すぐ|すぐ
+- {すぐ} 行[い]きます から 、 待[ま]って いて ください 。|I'll be right there, so please wait.
+@ ゆっくり|ゆっくり
+- 今日[きょう] は うち で {ゆっくり} 休[やす]みます 。|I'm going to have a nice rest at home today.
+@ まっすぐ|まっすぐ
+- この 道[みち] を {まっすぐ} 行[い]って ください 。|Go straight along this road.
+@ 一緒に|いっしょに
+- {一緒[いっしょ]に} 帰[かえ]りましょう 。|Let's go home together.
+@ 初めて|はじめて
+- 昨日[きのう] 、 {初[はじ]めて} 納豆[なっとう] を 食[た]べました 。|I tried natto for the first time yesterday.
+! First time is 初めて. "First of all" or "at first" is 初めに or 最初に.
+@ 多分|たぶん
+- 田中[たなか]さん は {多分[たぶん]} 来[き]ません 。|Tanaka probably won't come.
+@ 一番|いちばん
+- 一年[いちねん] で {一番[いちばん]} 寒[さむ]い 月[つき] は 二月[にがつ] です 。|February's the coldest month of the year.
+@ ちょっと|ちょっと
+- {ちょっと} 待[ま]って ください 。|Just a moment, please.
+- 土曜日[どようび] は {ちょっと} … 。|Saturday's a bit tricky.
+! Trailing off after ちょっと… is a polite no. You don't need to give a reason.
+@ 本当|ほんとう
+- え 、 {本当[ほんとう]} です か 。|Oh, really?
+@ でも|でも
+- この 店[みせ] は 高[たか]い です 。 {でも} 、 おいしい です 。|This place is expensive. It's good, though.
+! It starts a new sentence. To join two halves into one, use が or けど.
+@ そして|そして
+- 京都[きょうと] へ 行[い]きました 。 {そして} 、 古[ふる]い お寺[てら] を 見[み]ました 。|I went to Kyoto and saw some old temples.
+! It joins sentences, not nouns. "Bread and eggs" is パンと卵.
+@ それから|それから
+- シャワー を 浴[あ]びて 、 {それから} 朝[あさ]ご飯[はん] を 食[た]べます 。|I have a shower, and then breakfast.
+@ じゃあ|じゃあ
+- {じゃあ} 、 また 明日[あした] 。|Right, see you tomorrow.
+@ どうして|どうして
+- {どうして} 昨日[きのう] 来[こ]なかった んです か 。|Why didn't you come yesterday?
+@ どう|どう
+- 日本[にほん] の 食[た]べ物[もの] は {どう} です か 。|How do you like Japanese food?
+@ 同じ|おなじ
+- 私[わたし] も {同[おな]じ} 物[もの] を お願[ねが]いします 。|I'll have the same, please.
+! No な before a noun: 同じ本. "The same as" is と同じ.
+# This, that and which
+@ この|この
+- {この} 電車[でんしゃ] は 新宿[しんじゅく] に 行[い]きます か 。|Does this train go to Shinjuku?
+! この, その and あの always need a noun straight after them. On its own, "this" is これ.
+@ その|その
+- {その} 靴[くつ] 、 どこ で 買[か]いました か 。|Where did you get those shoes?
+@ あの|あの
+- {あの} 白[しろ]い 建物[たてもの] は 何[なん] です か 。|What's that white building over there?
+@ どの|どの
+- {どの} バス に 乗[の]ります か 。|Which bus do you take?
+@ こちら|こちら
+- {こちら} は 田中[たなか]さん です 。|This is Tanaka.
+- トイレ は {こちら} です 。|The toilets are this way.
+@ そちら|そちら
+- {そちら} は 今[いま] 、 寒[さむ]い です か 。|Is it cold where you are?
+@ あちら|あちら
+- エレベーター は {あちら} です 。|The lifts are over that way.
+@ どちら|どちら
+- お茶[ちゃ] と コーヒー と 、 {どちら} が いい です か 。|Which would you like, tea or coffee?
+- すみません 、 {どちら} から 来[き]ました か 。|Excuse me, where are you from?
+@ こっち|こっち
+- {こっち} に 来[き]て 。|Come over here.
+@ どっち|どっち
+- ねえ 、 {どっち} が いい ？|So, which one do you want?
+@ どなた|どなた
+- すみません 、 {どなた} です か 。|Excuse me, who is it, please?
+! Say this at the door or on the phone. 誰ですか can sound like a challenge.
+@ どんな|どんな
+- 新[あたら]しい 先生[せんせい] は {どんな} 人[ひと] です か 。|What's the new teacher like?
+@ こんな|こんな
+- {こんな} 大[おお]きい 魚[さかな] は 初[はじ]めて 見[み]ました 。|I've never seen a fish this big.
+@ そんな|そんな
+- {そんな} こと は 言[い]って いません 。|I didn't say anything of the sort.
+@ 彼|かれ
+- {彼[かれ]} は いつも 電車[でんしゃ] の 中[なか] で 寝[ね]て います 。|He's always asleep on the train.
+! It can also mean "boyfriend". In conversation people use the person's name far more than 彼 or 彼女.
+@ 彼女|かのじょ
+- 兄[あに] の {彼女[かのじょ]} は 料理[りょうり] が 上手[じょうず] です 。|My brother's girlfriend is a good cook.
+@ みんな|みんな
+- {みんな} で 写真[しゃしん] を 撮[と]りましょう 。|Let's all have a photo together.
+! Never みんなさん. With さん it becomes 皆さん. "All together" is みんなで.
+@ 皆さん|みなさん
+- {皆[みな]さん} 、 おはようございます 。|Good morning, everyone.
+@ 自分|じぶん
+- 料理[りょうり] は いつも {自分[じぶん]} で 作[つく]ります 。|I always do my own cooking.
+@ 方|かた
+- あの {方[かた]} は 英語[えいご] の 先生[せんせい] です 。|That gentleman over there is the English teacher.
+! Only for people you're being polite about, so never for yourself. Read ほう, the same kanji means "direction" or "side".
+@ 物|もの
+- 京都[きょうと] で は 、 古[ふる]い {物[もの]} を たくさん 見[み]ました 。|I saw lots of old things in Kyoto.
+! Things you can touch. For facts, events and ideas, it's こと.
+# Greetings for every moment
+@ おはようございます|おはようございます
+- 先生[せんせい] 、 {おはようございます} 。|Good morning, Miss Tanaka.
+! With friends and family, just おはよう.
+@ こんばんは|こんばんは
+- {こんばんは} 。 寒[さむ]い です ね 。|Good evening. It's cold, isn't it?
+@ おやすみなさい|おやすみなさい
+- もう 寝[ね]ます 。 {おやすみなさい} 。|I'm off to bed. Good night.
+@ さようなら|さようなら
+- 先生[せんせい] 、 {さようなら} 。 また 来週[らいしゅう] 。|Goodbye, sir. See you next week.
+! Pupils say it to teachers, but between friends it can sound final. Say じゃあね or また明日.
+@ いただきます|いただきます
+- わあ 、 カレー だ 。 {いただきます} ！|Ooh, curry. Let's eat!
+@ ごちそうさま|ごちそうさま
+- {ごちそうさま} 。 おいしかった です 。|Thank you, that was lovely.
+@ いってきます|いってきます
+- {いってきます} 。 七時[しちじ] に 帰[かえ]ります 。|I'm off. I'll be back at seven.
+@ いってらっしゃい|いってらっしゃい
+- {いってらっしゃい} 。 傘[かさ] を 忘[わす]れないで ね 。|Have a good day. Don't forget your umbrella.
+@ ただいま|ただいま
+- {ただいま} 。 ああ 、 疲[つか]れた 。|I'm home. Oh, I'm shattered.
+@ お帰りなさい|おかえりなさい
+- {お帰[かえ]りなさい} 。 寒[さむ]かった でしょう 。|Welcome home. You must be frozen.
+@ ごめんなさい|ごめんなさい
+- {ごめんなさい} 、 今日[きょう] は 行[い]けません 。|I'm sorry, I can't come today.
+! For friends, family and people close to you. At work or with strangers, say すみません.
+@ どうぞ|どうぞ
+- {どうぞ} 、 座[すわ]って ください 。|Please, have a seat.
+! It offers something: a seat, a cup of tea, a turn. To ask for something, it's ください or お願いします.
+@ どうも|どうも
+- あ 、 {どうも} 。|Oh, cheers.
+! Short and casual. For a proper thank-you, it's どうもありがとうございます.
+@ どういたしまして|どういたしまして
+- 「 ありがとう ございます 。 」 「 {どういたしまして} 。 」|"Thank you very much." "You're welcome."
+! Less common than textbooks suggest. Most people just say いえいえ.
+@ もしもし|もしもし
+- {もしもし} 、 田中[たなか] です 。|Hello, this is Tanaka.
+! For phone calls. At work, people answer with はい and the company's name instead.
+@ お元気ですか|おげんきですか
+- お久[ひさ]しぶり です 。 {お元気[げんき]です か} 。|It's been ages. How have you been?
+! For someone you haven't seen in a while. It isn't an everyday "how are you?" for people you see all the time.
+@ おめでとうございます|おめでとうございます
+- お誕生日[たんじょうび] 、 {おめでとうございます} 。|Happy birthday!
+@ 失礼します|しつれいします
+- お先[さき] に {失礼[しつれい]します} 。|I'm off now. See you tomorrow.
+! Say it when you enter or leave an office, and before you put the phone down. お先に失礼します is for leaving work before the others.
+@ ごめんください|ごめんください
+- {ごめんください} 。 どなた か いらっしゃいません か 。|Hello? Is anybody there?
+@ どうぞよろしく|どうぞよろしく
+- マリア です 。 {どうぞよろしく} 。|I'm Maria. Nice to meet you.
+! Comes at the end of an introduction. どうぞよろしくお願いします is more polite, and the safer choice at work.
+# Counting things
+@ ゼロ|ゼロ
+- テスト は {ゼロ} 点[てん] でした 。|I got nought in the test.
+@ 四つ|よっつ
+- 椅子[いす] が {四[よっ]つ} 要[い]ります 。|We need four chairs.
+@ 五つ|いつつ
+- 妹[いもうと] は {五[いつ]つ} です 。|My little sister's five.
+! 一つ to 九つ also give a small child's age.
+@ 六つ|むっつ
+- 箱[はこ] に ケーキ が {六[むっ]つ} 入[はい]って います 。|There are six cakes in the box.
+@ 七つ|ななつ
+- この 部屋[へや] に は 机[つくえ] が {七[なな]つ} あります 。|There are seven desks in this room.
+@ 八つ|やっつ
+- みかん を {八[やっ]つ} ください 。|Eight mandarins, please.
+@ 九つ|ここのつ
+- 卵[たまご] は あと {九[ここの]つ} です 。|There are nine eggs left.
+@ 十|とお
+- りんご は 全部[ぜんぶ] で {十[とお]} あります 。|There are ten apples in all.
+! The last in the 一つ, 二つ series, with no つ. From eleven you go back to じゅういち, じゅうに.
+@ 三人|さんにん
+- 私[わたし] たち は {三人[さんにん]} 兄弟[きょうだい] です 。|There are three of us children.
+@ 四人|よにん
+- {四人[よにん]} です が 、 席[せき] は あります か 。|There are four of us. Have you got a table?
+! よにん, not よんにん or しにん.
+@ 何人|なんにん
+- クラス に 学生[がくせい] は {何人[なんにん]} います か 。|How many students are there in the class?
+@ 三百|さんびゃく
+- この パン は {三百円[さんびゃくえん]} です 。|This loaf's three hundred yen.
+@ 六百|ろっぴゃく
+- この 本[ほん] は {六百[ろっぴゃく]} ページ あります 。|This book has six hundred pages.
+@ 八百|はっぴゃく
+- 昼[ひる]ご飯[はん] は {八百円[はっぴゃくえん]} でした 。|Lunch was eight hundred yen.
+@ 三千|さんぜん
+- この シャツ は {三千円[さんぜんえん]} で 買[か]いました 。|I got this shirt for three thousand yen.
+@ 八千|はっせん
+- ホテル は 一人[ひとり] {八千円[はっせんえん]} です 。|The hotel's eight thousand yen each.
+@ 一万|いちまん
+- すみません 、 {一万円[いちまんえん]} で お願[ねが]いします 。|Sorry, I've only got a ten-thousand-yen note.
+@ 二十歳|はたち
+- 来月[らいげつ] 、 {二十歳[はたち]} に なります 。|I'll be twenty next month.
+! A reading of its own, used for people. にじゅっさい is understood, but はたち is what people say.
+@ 何歳|なんさい
+- お子[こ]さん は {何歳[なんさい]} です か 。|How old is your child?
+@ おいくつ|おいくつ
+- お父[とう]さん は {おいくつ} です か 。|May I ask how old your father is?
+@ 大勢|おおぜい
+- 駅[えき] の 前[まえ] に 人[ひと] が {大勢[おおぜい]} います 。|There's a crowd of people in front of the station.
+! Only for people. たくさん works for people and things.
+# Counters
+@ 枚|まい
+- シャツ を 二[に]{枚[まい]} 買[か]いました 。|I bought two shirts.
+@ 冊|さつ
+- 一[いっ]か月[げつ] に 本[ほん] を 四[よん]{冊[さつ]} 読[よ]みます 。|I read four books a month.
+@ 台|だい
+- うち に は 車[くるま] が 二[に]{台[だい]} あります 。|We've got two cars.
+@ 匹|ひき
+- 池[いけ] に 魚[さかな] が 五[ご]{匹[ひき]} います 。|There are five fish in the pond.
+! 一匹 is いっぴき and 三匹 is さんびき. Big animals such as horses are 頭, and birds are 羽.
+@ 杯|はい
+- 毎日[まいにち] 、 コーヒー を 二[に]{杯[はい]} 飲[の]みます 。|I drink two cups of coffee a day.
+@ 個|こ
+- 消[け]しゴム を 二[に]{個[こ]} 買[か]いました 。|I bought two rubbers.
+! For small solid things. When you don't know the right counter, 一つ, 二つ will nearly always do.
+@ 回|かい
+- 京都[きょうと] に は 二[に]{回[かい]} 行[い]きました 。|I've been to Kyoto twice.
+@ 階|かい
+- トイレ は 五[ご]{階[かい]} に あります 。|The toilets are on the fourth floor.
+! The ground floor is 一階, so every number is one higher than in Britain. 三階 is often said さんがい.
+@ 歳|さい
+- うち の 犬[いぬ] は 十二[じゅうに]{歳[さい]} です 。|Our dog's twelve.
+@ 度|ど
+- 今日[きょう] は 三十五[さんじゅうご]{度[ど]} です よ 。|It's thirty-five degrees today!
+- もう 一[いち]{度[ど]} 、 お願[ねが]いします 。|Once more, please.
+@ 番|ばん
+- 電車[でんしゃ] は 二[に]{番[ばん]}線[せん] から 出[で]ます 。|The train leaves from platform two.
+@ キロ|キロ
+- 駅[えき] まで 二[に]{キロ} あります 。|It's two kilometres to the station.
+@ グラム|グラム
+- 豚肉[ぶたにく] を 三百[さんびゃく]{グラム} ください 。|Three hundred grams of pork, please.
+@ メートル|メートル
+- 百[ひゃく]{メートル} 先[さき] を 右[みぎ] です 。|It's on the right in a hundred metres.
+@ 一本|いっぽん
+- すみません 、 ビール を {一本[いっぽん]} ください 。|Excuse me, a bottle of beer, please.
+! For anything long and thin: pens, umbrellas, bottles, trees. The sound moves about: いっぽん, にほん, さんぼん.
+@ 三本|さんぼん
+- 鉛筆[えんぴつ] が {三本[さんぼん]} あります 。|There are three pencils.
+@ 一匹|いっぴき
+- 駅[えき] に 猫[ねこ] が {一匹[いっぴき]} 住[す]んで います 。|There's a cat living at the station.
+@ 一杯|いっぱい
+- お水[みず] を {一杯[いっぱい]} ください 。|A glass of water, please.
+@ 一冊|いっさつ
+- 図書館[としょかん] で 本[ほん] を {一冊[いっさつ]} 借[か]りました 。|I borrowed a book from the library.
+@ 一回|いっかい
+- 一週間[いっしゅうかん] に {一回[いっかい]} 、 母[はは] に 電話[でんわ] します 。|I ring my mum once a week.
+@ 二階|にかい
+- 私[わたし] の 部屋[へや] は {二階[にかい]} です 。|My room's upstairs.
+# Days of the month
+@ 一日|ついたち
+- 来月[らいげつ] の {一日[ついたち]} は 休[やす]み です 。|The first of next month is a holiday.
+! Read いちにち, the same characters mean "one day" as a length of time.
+@ 二日|ふつか
+- 一月[いちがつ] {二日[ふつか]} に 両親[りょうしん] の うち に 行[い]きます 。|I'm going to my parents' on the second of January.
+@ 三日|みっか
+- {三日[みっか]} 前[まえ] に 荷物[にもつ] を 出[だ]しました 。|I sent the parcel three days ago.
+@ 四日|よっか
+- テスト は {四日[よっか]} と 五日[いつか] です 。|The tests are on the fourth and fifth.
+! Easy to mishear: よっか is the 4th and ようか is the 8th.
+@ 五日|いつか
+- 五月[ごがつ] {五日[いつか]} は 子供[こども] の 日[ひ] です 。|The fifth of May is Children's Day.
+@ 六日|むいか
+- {六日[むいか]} の 朝[あさ] 、 大阪[おおさか] へ 行[い]きます 。|I'm going to Osaka on the morning of the sixth.
+@ 七日|なのか
+- 旅行[りょこう] は {七日[なのか]} から です 。|The trip starts on the seventh.
+@ 八日|ようか
+- {八日[ようか]} の 飛行機[ひこうき] で 帰[かえ]ります 。|I'm flying home on the eighth.
+@ 九日|ここのか
+- {九日[ここのか]} の 夜[よる] 、 パーティー に 来[き]ません か 。|Would you like to come to a party on the evening of the ninth?
+@ 十日|とおか
+- この 仕事[しごと] は {十日[とおか]} かかります 。|This job will take ten days.
+! Written とおか, not とうか.
+@ 十四日|じゅうよっか
+- 二月[にがつ] {十四日[じゅうよっか]} に チョコレート を あげます 。|People give chocolates on the fourteenth of February.
+@ 二十日|はつか
+- 四月[しがつ] {二十日[はつか]} に 生[う]まれました 。|I was born on the twentieth of April.
+@ 二十四日|にじゅうよっか
+- 十二月[じゅうにがつ] {二十四日[にじゅうよっか]} は 家族[かぞく] で ケーキ を 食[た]べます 。|We have cake as a family on the twenty-fourth of December.
+@ 何日|なんにち
+- 今日[きょう] は {何日[なんにち]} です か 。|What's the date today?
+- 日本[にほん] に は {何日[なんにち]} います か 。|How many days are you in Japan for?
+@ 一日中|いちにちじゅう
+- 昨日[きのう] は {一日中[いちにちじゅう]} 雨[あめ] でした 。|It rained all day yesterday.
+@ 日|ひ
+- 雨[あめ] の {日[ひ]} は バス で 行[い]きます 。|On rainy days I go by bus.
+@ 月|つき
+- 今晩[こんばん] は {月[つき]} が 明[あか]るい です ね 。|The moon's so bright this evening.
+@ 年|とし
+- 父[ちち] と 母[はは] は 同[おな]じ {年[とし]} です 。|My mum and dad are the same age.
+@ 何曜日|なんようび
+- 今年[ことし] の 誕生日[たんじょうび] は {何曜日[なんようび]} です か 。|What day's your birthday on this year?
+@ 週末|しゅうまつ
+- {週末[しゅうまつ]} 、 どこ か へ 行[い]きました か 。|Did you go anywhere at the weekend?
+@ 再来週|さらいしゅう
+- テスト は 来週[らいしゅう] です か 、 {再来週[さらいしゅう]} です か 。|Is the test next week or the week after?
+# Months and holidays
+@ 一月|いちがつ
+- この 店[みせ] は {一月[いちがつ]} 三日[みっか] まで 休[やす]み です 。|This shop's closed until the third of January.
+! Months are just numbers plus がつ. Watch April (しがつ), July (しちがつ) and September (くがつ).
+@ 二月|にがつ
+- 今年[ことし] は {二月[にがつ]} に 雪[ゆき] が 降[ふ]りました 。|It snowed in February this year.
+@ 三月|さんがつ
+- 弟[おとうと] の 学校[がっこう] は {三月[さんがつ]} に 終[お]わります 。|My little brother's school year ends in March.
+@ 四月|しがつ
+- 日本[にほん] の 学校[がっこう] は {四月[しがつ]} に 始[はじ]まります 。|The school year in Japan starts in April.
+@ 五月|ごがつ
+- {五月[ごがつ]} の 休[やす]み に 山[やま] に 登[のぼ]りました 。|I climbed a mountain in the May holidays.
+@ 六月|ろくがつ
+- 東京[とうきょう] は {六月[ろくがつ]} に 雨[あめ] が 多[おお]い です 。|Tokyo gets a lot of rain in June.
+@ 七月|しちがつ
+- プール は {七月[しちがつ]} から です 。|The pool opens in July.
+@ 八月|はちがつ
+- {八月[はちがつ]} の 東京[とうきょう] は とても 暑[あつ]い です よ 。|Tokyo's really hot in August.
+@ 九月|くがつ
+- {九月[くがつ]} に なりました が 、 まだ 暑[あつ]い です 。|It's September now, but it's still hot.
+@ 十月|じゅうがつ
+- {十月[じゅうがつ]} に 友達[ともだち] が 結婚[けっこん] します 。|A friend of mine is getting married in October.
+@ 十一月|じゅういちがつ
+- 京都[きょうと] の 山[やま] は {十一月[じゅういちがつ]} が 一番[いちばん] きれい です 。|The mountains in Kyoto are at their prettiest in November.
+@ 十二月|じゅうにがつ
+- {十二月[じゅうにがつ]} は 仕事[しごと] が とても 忙[いそが]しい です 。|Work's very busy in December.
+@ 何月|なんがつ
+- 日本[にほん] は {何月[なんがつ]} が 一番[いちばん] 寒[さむ]い です か 。|Which month is the coldest in Japan?
+@ お正月|おしょうがつ
+- {お正月[しょうがつ]} は 家族[かぞく] と うち に います 。|I spend New Year at home with my family.
+@ クリスマス|クリスマス
+- {クリスマス} に 何[なに] を もらいました か 。|What did you get for Christmas?
+@ 春休み|はるやすみ
+- {春休[はるやす]み} は 二週間[にしゅうかん] あります 。|We get two weeks off in the spring holidays.
+@ 冬休み|ふゆやすみ
+- {冬休[ふゆやす]み} に 、 北海道[ほっかいどう] で スキー を しました 。|I went skiing in Hokkaido in the winter holidays.
+@ 毎月|まいつき
+- {毎月[まいつき]} 一回[いっかい] 、 髪[かみ] を 切[き]ります 。|I get my hair cut once a month.
+@ 一か月|いっかげつ
+- 日本[にほん] に {一[いっ]か月[げつ]} います 。|I'm in Japan for a month.
+! A length of time. January is 一月, いちがつ.
+@ 再来年|さらいねん
+- {再来年[さらいねん]} 、 大学[だいがく] に 入[はい]ります 。|I start university the year after next.
+@ おととし|おととし
+- {おととし} 、 この 家[いえ] を 買[か]いました 。|We bought this house the year before last.
+# Telling the time
+@ 何時|なんじ
+- 明日[あした] は {何時[なんじ]} に 起[お]きます か 。|What time are you getting up tomorrow?
+@ 一時|いちじ
+- ゆうべ は {一時[いちじ]} に 寝[ね]ました 。|I went to bed at one last night.
+@ 四時|よじ
+- {四時[よじ]} に 学校[がっこう] の 前[まえ] で 会[あ]いましょう 。|Let's meet outside the school at four.
+! よじ, never よんじ or しじ. Seven is しちじ and nine is くじ.
+@ 七時|しちじ
+- 晩[ばん]ご飯[はん] は いつも {七時[しちじ]} です 。|We always have dinner at seven.
+@ 九時|くじ
+- 店[みせ] は {九時[くじ]} に 閉[し]まります 。|The shop shuts at nine.
+@ 一分|いっぷん
+- あと {一分[いっぷん]} です 。 急[いそ]ぎましょう 。|One minute left. Let's hurry.
+@ 三分|さんぷん
+- お湯[ゆ] を 入[い]れて 、 {三分[さんぷん]} 待[ま]ちます 。|Add hot water and wait three minutes.
+@ 五分|ごふん
+- {五分[ごふん]} 休[やす]みましょう 。|Let's take five minutes.
+@ 何分|なんぷん
+- 駅[えき] まで {何分[なんぷん]} かかります か 。|How many minutes does it take to get to the station?
+@ 一時間|いちじかん
+- バス を {一時間[いちじかん]} 待[ま]ちました 。|I waited an hour for the bus.
+@ 一週間|いっしゅうかん
+- {一週間[いっしゅうかん]} 、 会社[かいしゃ] を 休[やす]みました 。|I took a week off work.
+@ 一年|いちねん
+- 日本語[にほんご] を {一年[いちねん]} 勉強[べんきょう] しました 。|I studied Japanese for a year.
+@ 夕方|ゆうがた
+- {夕方[ゆうがた]} から 雨[あめ] が 降[ふ]ります 。|It's going to rain from early evening.
+@ ゆうべ|ゆうべ
+- {ゆうべ} は 暑[あつ]くて 、 寝[ね]られません でした 。|It was so hot last night that I couldn't sleep.
+@ 頃|ころ
+- 子供[こども] の {頃[ころ]} 、 よく この 川[かわ] で 泳[およ]ぎました 。|I often swam in this river when I was a child.
+! Said ごろ straight after a time: 七時ごろ, "around seven".
+@ 後|あと
+- 授業[じゅぎょう] の {後[あと]} で 、 一緒[いっしょ]に お茶[ちゃ] を 飲[の]みません か 。|Shall we have a cup of tea together after class?
+@ 次|つぎ
+- {次[つぎ]} の 電車[でんしゃ] は 何時[なんじ] です か 。|What time's the next train?
+@ 先|さき
+- {先[さき]} に 食[た]べて いて ください 。|Please start eating without me.
+@ ちょうど|ちょうど
+- 今[いま] 、 {ちょうど} 十二時[じゅうにじ] です 。|It's exactly twelve o'clock.
+@ 早い|はやい
+- まだ 六時[ろくじ] です よ 。 {早[はや]い} です ね 。|It's only six. You're early!
+@ 早く|はやく
+- 今日[きょう] は {早[はや]く} 寝[ね]ます 。|I'm going to bed early tonight.
+# More things to do
+@ できる|できる
+- 母[はは] は 中国語[ちゅうごくご] が {できます} 。|My mum can speak Chinese.
+- 駅[えき] の 前[まえ] に 新[あたら]しい 店[みせ] が {できました} 。|A new shop has opened in front of the station.
+! What you can do takes が: 日本語ができる.
+@ くれる|くれる
+- 友達[ともだち] が 誕生日[たんじょうび] に 本[ほん] を {くれました} 。|My friend gave me a book for my birthday.
+! Only towards you or your family. For a gift going the other way, use あげる.
+@ やる|やる
+- 宿題[しゅくだい] 、 もう {やった} ？|Have you done your homework yet?
+! Casual for する, and also "give" when it's to a plant or a pet: 犬にえさをやる.
+@ 違う|ちがう
+- この 二[ふた]つ の 字[じ] は 少[すこ]し {違[ちが]います} 。|These two characters are slightly different.
+- すみません 、 電話番号[でんわばんごう] が {違[ちが]います} よ 。|Sorry, you've got the wrong number.
+@ 頼む|たのむ
+- 何[なに] を {頼[たの]みます} か 。|What are you going to order?
+- 兄[あに] に 買[か]い物[もの] を {頼[たの]みました} 。|I asked my brother to do the shopping.
+@ 出かける|でかける
+- 母[はは] は 今[いま] 、 {出[で]かけて} います 。|My mum's out at the moment.
+@ 急ぐ|いそぐ
+- 電車[でんしゃ] が 来[き]ます よ 。 {急[いそ]ぎましょう} 。|The train's coming. Let's hurry!
+@ 勤める|つとめる
+- 父[ちち] は 郵便局[ゆうびんきょく] に {勤[つと]めて} います 。|My dad works for the post office.
+@ 並ぶ|ならぶ
+- あの 店[みせ] は いつも 人[ひと] が {並[なら]んで} います 。|There's always a queue at that place.
+@ 並べる|ならべる
+- 椅子[いす] を 二[ふた]つ {並[なら]べました} 。|I put two chairs side by side.
+@ 渡す|わたす
+- この 手紙[てがみ] を 田中[たなか]さん に {渡[わた]して} ください 。|Please give this letter to Tanaka.
+@ 止める|とめる
+- ここ に 車[くるま] を {止[と]めないで} ください 。|Please don't park here.
+@ 消える|きえる
+- 部屋[へや] の 電気[でんき] が {消[き]えて} います 。|The lights are off in the room.
+! It goes off by itself. If you turn it off, it's 消す.
+@ 吸う|すう
+- すみません 、 たばこ を {吸[す]って} も いい です か 。|Excuse me, do you mind if I smoke?
+@ 咲く|さく
+- 桜[さくら] が {咲[さ]きました} よ 。|The cherry blossom's out.
+@ 飛ぶ|とぶ
+- 風[かぜ] で 帽子[ぼうし] が {飛[と]びました} 。|My hat blew off in the wind.
+@ 生まれる|うまれる
+- 東京[とうきょう] で {生[う]まれて} 、 京都[きょうと] で 大[おお]きく なりました 。|I was born in Tokyo and grew up in Kyoto.
+@ 貼る|はる
+- 封筒[ふうとう] に 切手[きって] を {貼[は]って} ください 。|Please put a stamp on the envelope.
+@ 締める|しめる
+- 父[ちち] は 毎朝[まいあさ] 、 ネクタイ を {締[し]めます} 。|Dad puts a tie on every morning.
+@ かける|かける
+- 父[ちち] は 本[ほん] を 読[よ]む とき 、 眼鏡[めがね] を {かけます} 。|My dad wears glasses for reading.
+- コート は ここ に {かけて} ください 。|You can hang your coat here.
+@ 差す|さす
+- 雨[あめ] です が 、 誰[だれ] も 傘[かさ] を {差[さ]して} いません 。|It's raining, but nobody's got an umbrella up.
+# Adjectives and colours
+@ うるさい|うるさい
+- 隣[となり] の 部屋[へや] が {うるさくて} 、 寝[ね]られません 。|It's so noisy next door that I can't sleep.
+! Shouted on its own, うるさい！ means "shut up!"
+@ 汚い|きたない
+- 手[て] が {汚[きたな]い} です よ 。 洗[あら]いましょう 。|Your hands are dirty. Let's wash them.
+@ 危ない|あぶない
+- {危[あぶ]ない} です よ 。 車[くるま] が 来[き]ます 。|Watch out, there's a car coming.
+@ すごい|すごい
+- 百点[ひゃくてん] です か 。 {すごい} です ね 。|Full marks? That's amazing.
+- 外[そと] は {すごい} 雨[あめ] です よ 。|It's pouring outside.
+@ 苦い|にがい
+- この 薬[くすり] は とても {苦[にが]い} です 。|This medicine's really bitter.
+@ 酸っぱい|すっぱい
+- この みかん は まだ {酸[す]っぱい} です 。|This mandarin's still sour.
+@ ぬるい|ぬるい
+- お風呂[ふろ] が {ぬるい} です 。|The bath's only lukewarm.
+! Not warm enough, or not cold enough: a bath, tea, or beer. Pleasantly warm is 温かい.
+@ ない|ない
+- あれ 、 財布[さいふ] が {ない} ！|Oh no, my wallet's gone!
+@ かっこいい|かっこいい
+- その 車[くるま] 、 {かっこいい} です ね 。|That's a cool car.
+! Changes like いい: かっこよかった, かっこよくない.
+@ 丈夫|じょうぶ
+- この かばん は 安[やす]い です が 、 {丈夫[じょうぶ]} です 。|This bag was cheap, but it's sturdy.
+! One character short of 大丈夫, but it means strong and hard to break.
+@ 嫌|いや
+- 雨[あめ] の 日[ひ] に 出[で]かける の は {嫌[いや]} です 。|I hate going out on rainy days.
+@ 立派|りっぱ
+- とても {立派[りっぱ]}な 門[もん] です ね 。|What a splendid gate.
+@ 色々|いろいろ
+- 京都[きょうと] で {色々[いろいろ]}な お寺[てら] を 見[み]ました 。|We saw all sorts of temples in Kyoto.
+- {色々[いろいろ]} ありがとう ございました 。|Thank you for everything.
+@ 大変|たいへん
+- 毎日[まいにち] 遅[おそ]く まで 仕事[しごと] です か 。 {大変[たいへん]} です ね 。|You work late every day? That must be hard.
+@ 不便|ふべん
+- この 町[まち] は 電車[でんしゃ] が なくて 、 {不便[ふべん]} です 。|There are no trains in this town, so it's awkward to get around.
+@ 楽|らく
+- この 靴[くつ] は とても {楽[らく]} です 。|These shoes are really comfortable.
+@ 結構|けっこう
+- 「 お茶[ちゃ] 、 もう 一杯[いっぱい] いかが です か 。 」 「 いいえ 、 {結構[けっこう]} です 。 」|"Another cup of tea?" "No, I'm fine, thank you."
+! 結構です turns something down, and can sound stiff. Before an adjective, 結構 means "pretty": 結構高い.
+@ 黒|くろ
+- 靴[くつ] は {黒[くろ]} に します 。|I'll have the shoes in black.
+! The nouns 黒, 白, 赤 and 青 name the colour. To describe something, use 黒い, 白い, 赤い and 青い.
+@ 白|しろ
+- {白[しろ]} と 黒[くろ] の 猫[ねこ] が います 。|There's a black and white cat.
+@ 赤|あか
+- {赤[あか]} の ペン を 貸[か]して ください 。|Could you lend me a red pen?
+@ 青|あお
+- {青[あお]} に なりました 。 渡[わた]りましょう 。|It's gone green. Let's cross.
+! The green traffic light is 青 in Japanese, not 緑.
+@ ピンク|ピンク
+- {ピンク} の シャツ を 着[き]た 人[ひと] が 先生[せんせい] です 。|The one in the pink shirt is the teacher.
+# At the café
+@ 食べ物|たべもの
+- 好[す]きな {食[た]べ物[もの]} は 何[なん] です か 。|What's your favourite food?
+@ 飲み物|のみもの
+- 何[なに] か 冷[つめ]たい {飲[の]み物[もの]} を 買[か]いましょう 。|Let's get something cold to drink.
+@ ケーキ|ケーキ
+- 誕生日[たんじょうび] の {ケーキ} を 作[つく]りました 。|I made a birthday cake.
+@ チョコレート|チョコレート
+- {チョコレート} を 一[ひと]つ どうぞ 。|Have a chocolate.
+@ アイスクリーム|アイスクリーム
+- お風呂[ふろ] の 後[あと] で {アイスクリーム} を 食[た]べました 。|I had some ice cream after my bath.
+@ サンドイッチ|サンドイッチ
+- 公園[こうえん] で {サンドイッチ} を 食[た]べましょう 。|Let's eat our sandwiches in the park.
+@ サラダ|サラダ
+- トマト と 卵[たまご] で {サラダ} を 作[つく]ります 。|I'm making a salad with tomatoes and eggs.
+@ スープ|スープ
+- この {スープ} は 少[すこ]し 辛[から]い です 。|This soup's a little spicy.
+@ チーズ|チーズ
+- パン に {チーズ} を のせて 食[た]べます 。|I have my bread with cheese on top.
+@ ジュース|ジュース
+- 子供[こども] たち は りんご {ジュース} を 飲[の]みました 。|The children had apple juice.
+! Often any sweet soft drink, fizzy ones included, not only fruit juice.
+@ ビール|ビール
+- とりあえず 、 {ビール} を 三[みっ]つ ください 。|Three beers to start with, please.
+! Mind the long sound: ビール is beer and ビル is a tall building.
+@ ワイン|ワイン
+- この {ワイン} は 魚[さかな] 料理[りょうり] に 合[あ]います 。|This wine goes well with fish.
+@ バナナ|バナナ
+- 朝[あさ]ご飯[はん] は {バナナ} だけ です 。|I only have a banana for breakfast.
+@ トマト|トマト
+- 庭[にわ] の {トマト} が 赤[あか]く なりました 。|The tomatoes in the garden have turned red.
+@ みかん|みかん
+- 冬[ふゆ] は 毎日[まいにち] {みかん} を 食[た]べます 。|I eat mandarins every day in winter.
+@ お湯|おゆ
+- {お湯[ゆ]} が 出[で]ません 。|There's no hot water.
+! Already hot, so there's no need to add 熱い unless it's too hot.
+@ 寿司|すし
+- お{寿司[すし]} の 中[なか] で 、 何[なに] が 一番[いちばん] 好[す]き です か 。|What's your favourite kind of sushi?
+@ ラーメン|ラーメン
+- 夜[よる] 遅[おそ]く {ラーメン} を 食[た]べました 。|I had ramen late at night.
+@ うどん|うどん
+- 昼[ひる] は 駅[えき] で {うどん} を 食[た]べました 。|I had udon at the station for lunch.
+@ おにぎり|おにぎり
+- コンビニ の {おにぎり} は 安[やす]くて おいしい です 。|Rice balls from the convenience store are cheap and tasty.
+@ メニュー|メニュー
+- すみません 、 英語[えいご] の {メニュー} は あります か 。|Excuse me, do you have a menu in English?
+@ グラス|グラス
+- ワイン を 飲[の]む から 、 {グラス} を 二[ふた]つ 出[だ]して ください 。|We're having wine, so could you get two glasses out?
+# Things around you
+@ ホテル|ホテル
+- 駅[えき] の 近[ちか]く の {ホテル} に 泊[と]まりました 。|We stayed at a hotel near the station.
+@ スーパー|スーパー
+- {スーパー} で 牛乳[ぎゅうにゅう] を 買[か]って きて ください 。|Could you pick up some milk from the supermarket?
+@ コンビニ|コンビニ
+- この {コンビニ} は 夜[よる] も 開[あ]いて います 。|This convenience store's open at night too.
+@ エレベーター|エレベーター
+- {エレベーター} で 六階[ろっかい] まで 行[い]って ください 。|Take the lift to the fifth floor.
+@ エスカレーター|エスカレーター
+- {エスカレーター} は あちら に あります 。|The escalator's over there.
+@ エアコン|エアコン
+- 寒[さむ]い です 。 {エアコン} を 消[け]して も いい です か 。|I'm cold. Can I turn the air con off?
+@ ストーブ|ストーブ
+- 猫[ねこ] が {ストーブ} の 前[まえ] で 寝[ね]て います 。|The cat's asleep in front of the heater.
+! For heating a room, never for cooking. A cooker is コンロ.
+@ パソコン|パソコン
+- 仕事[しごと] で 毎日[まいにち] {パソコン} を 使[つか]います 。|I use a computer every day at work.
+@ スマホ|スマホ
+- {スマホ} で 地図[ちず] を 見[み]ました 。|I looked at the map on my phone.
+@ インターネット|インターネット
+- {インターネット} で ホテル を 探[さが]しました 。|I looked for a hotel on the internet.
+@ メール|メール
+- 後[あと]で {メール} を 送[おく]ります 。|I'll send you an email later.
+@ ニュース|ニュース
+- 朝[あさ] 、 テレビ で {ニュース} を 見[み]ます 。|I watch the news on TV in the morning.
+@ ゲーム|ゲーム
+- 弟[おとうと] は 一日中[いちにちじゅう] {ゲーム} を して います 。|My little brother plays games all day long.
+! Usually video games. A football or baseball game is 試合.
+@ コピー|コピー
+- これ を 五枚[ごまい] {コピー} して ください 。|Could you make five copies of this?
+! It sounds close to コーヒー. Say コーヒー with both long sounds, or you may get a photocopy.
+@ ペン|ペン
+- すみません 、 {ペン} を 借[か]りて も いい です か 。|Excuse me, could I borrow a pen?
+@ ページ|ページ
+- 二十[にじゅう]{ページ} を 見[み]て ください 。|Look at page twenty, please.
+@ ポケット|ポケット
+- 鍵[かぎ] は コート の {ポケット} に ありました 。|My keys were in my coat pocket.
+@ ボタン|ボタン
+- どの {ボタン} を 押[お]します か 。|Which button do I press?
+@ ハンカチ|ハンカチ
+- {ハンカチ} で 手[て] を ふきました 。|I dried my hands on my handkerchief.
+@ ネクタイ|ネクタイ
+- 父[ちち] の 誕生日[たんじょうび] に {ネクタイ} を 買[か]いました 。|I bought my dad a tie for his birthday.
+@ スリッパ|スリッパ
+- どうぞ 、 {スリッパ} を 履[は]いて ください 。|Here, put these slippers on.
+! Take them off before you step onto tatami.
+@ Tシャツ|ティーシャツ
+- 夏[なつ] は いつも {Tシャツ} です 。|I always wear a T-shirt in summer.
+# School and hobbies
+@ クラス|クラス
+- この {クラス} は 二十人[にじゅうにん] です 。|There are twenty people in this class.
+@ テスト|テスト
+- 明日[あした] の {テスト} の 勉強[べんきょう] を しました か 。|Have you studied for tomorrow's test?
+@ 小学校|しょうがっこう
+- 妹[いもうと] は 来年[らいねん] 、 {小学校[しょうがっこう]} に 入[はい]ります 。|My little sister starts primary school next year.
+@ 中学校|ちゅうがっこう
+- {中学校[ちゅうがっこう]} の とき 、 英語[えいご] が 好[す]き でした 。|I liked English at secondary school.
+@ 高校|こうこう
+- {高校[こうこう]} の 友達[ともだち] と 旅行[りょこう] しました 。|I went on a trip with friends from high school.
+@ 高校生|こうこうせい
+- 弟[おとうと] は {高校生[こうこうせい]} です が 、 私[わたし] より 大[おお]きい です 。|My brother's only in high school, but he's bigger than me.
+@ 大学生|だいがくせい
+- この カフェ は {大学生[だいがくせい]} が 多[おお]い です 。|You get a lot of university students in this café.
+@ 紙|かみ
+- {紙[かみ]} と ペン を 貸[か]して ください 。|Could you lend me a pen and paper?
+@ 消しゴム|けしゴム
+- すみません 、 {消[け]しゴム} を 貸[か]して ください 。|Sorry, could I borrow your rubber?
+@ 黒板|こくばん
+- 先生[せんせい] が {黒板[こくばん]} に 答[こた]え を 書[か]きました 。|The teacher wrote the answers on the blackboard.
+@ 字|じ
+- 田中[たなか]さん は {字[じ]} が きれい です ね 。|You've got lovely handwriting, Tanaka.
+@ ひらがな|ひらがな
+- {ひらがな} は 全部[ぜんぶ] 読[よ]めます 。|I can read all the hiragana.
+@ カタカナ|カタカナ
+- 名前[なまえ] は {カタカナ} で 書[か]いて ください 。|Write your name in katakana, please.
+@ 文|ぶん
+- この {文[ぶん]} の 意味[いみ] が 分[わ]かりません 。|I don't understand this sentence.
+@ ピアノ|ピアノ
+- 三歳[さんさい] から {ピアノ} を 習[なら]って います 。|I've been having piano lessons since I was three.
+@ サッカー|サッカー
+- 土曜日[どようび] に 公園[こうえん] で {サッカー} を します 。|We play football in the park on Saturdays.
+@ テニス|テニス
+- 母[はは] は 若[わか]い とき 、 {テニス} が 上手[じょうず] でした 。|My mum was good at tennis when she was young.
+@ 野球|やきゅう
+- 父[ちち] と {野球[やきゅう]} を 見[み]に 行[い]きました 。|I went to watch the baseball with my dad.
+@ プレゼント|プレゼント
+- これ 、 誕生日[たんじょうび] の {プレゼント} です 。 どうぞ 。|This is for your birthday. Here you are.
+@ 荷物|にもつ
+- {荷物[にもつ]} は これ だけ です か 。|Is this all your luggage?
+# People and countries
+@ 大人|おとな
+- {大人[おとな]} 二人[ふたり] と 子供[こども] 一人[ひとり] です 。|Two adults and one child, please.
+@ お子さん|おこさん
+- {お子[こ]さん} は おいくつ です か 。|How old is your little one?
+! For other people's children. Your own are 子供.
+@ ご主人|ごしゅじん
+- {ご主人[しゅじん]} は お元気[げんき] です か 。|How's your husband?
+! Only for someone else's husband. The word also means "master", so some people now prefer パートナー or 夫さん.
+@ 夫|おっと
+- {夫[おっと]} は 料理[りょうり] が 下手[へた] です 。|My husband's a terrible cook.
+@ 妻|つま
+- {妻[つま]} と 子供[こども] が 待[ま]って います から 、 帰[かえ]ります 。|My wife and children are waiting, so I'm going home.
+@ おじさん|おじさん
+- {おじさん} は 北海道[ほっかいどう] に 住[す]んで います 。|My uncle lives in Hokkaido.
+! Also any middle-aged man, and not everyone enjoys hearing it. The same goes for おばさん.
+@ おばさん|おばさん
+- {おばさん} から お菓子[かし] を もらいました 。|My aunt gave me some sweets.
+@ いとこ|いとこ
+- {いとこ} と 同[おな]じ 学校[がっこう] に 行[い]って います 。|I go to the same school as my cousin.
+@ お巡りさん|おまわりさん
+- {お巡[まわ]りさん} 、 財布[さいふ] を 無[な]くしました 。|Officer, I've lost my wallet.
+@ アメリカ|アメリカ
+- {アメリカ} の 大学[だいがく] で 勉強[べんきょう] したい です 。|I want to study at a university in America.
+@ イギリス|イギリス
+- {イギリス} は 今[いま] 、 朝[あさ] です か 。|Is it morning in Britain now?
+@ フランス|フランス
+- {フランス} の パン は おいしい です ね 。|French bread's so good, isn't it?
+@ 中国|ちゅうごく
+- 来月[らいげつ] 、 仕事[しごと] で {中国[ちゅうごく]} へ 行[い]きます 。|I'm going to China for work next month.
+@ 韓国|かんこく
+- {韓国[かんこく]} の 映画[えいが] を よく 見[み]ます 。|I watch a lot of Korean films.
+@ 中国語|ちゅうごくご
+- 兄[あに] は 大学[だいがく] で {中国語[ちゅうごくご]} を 勉強[べんきょう] しました 。|My brother studied Chinese at university.
+@ 何語|なにご
+- うち で は {何語[なにご]} で 話[はな]します か 。|What language do you speak at home?
+@ 東京|とうきょう
+- {東京[とうきょう]} は 駅[えき] が 多[おお]い です 。|There are a lot of stations in Tokyo.
+@ 京都|きょうと
+- {京都[きょうと]} に は 古[ふる]い お寺[てら] が たくさん あります 。|There are lots of old temples in Kyoto.
+@ 大阪|おおさか
+- {大阪[おおさか]} の 人[ひと] は 面白[おもしろ]い です 。|People from Osaka are funny.
+@ お手洗い|おてあらい
+- すみません 、 {お手洗[てあら]い} を お借[か]り して も いい です か 。|Excuse me, may I use your toilet?
+@ 建物|たてもの
+- あの 高[たか]い {建物[たてもの]} は 病院[びょういん] です 。|That tall building's a hospital.
+# Around the block
+@ 入口|いりぐち
+- 映画館[えいがかん] の {入口[いりぐち]} で 待[ま]って います 。|I'll be waiting at the entrance to the cinema.
+@ 出口|でぐち
+- {出口[でぐち]} は あの 階段[かいだん] の 上[うえ] です 。|The exit's at the top of those stairs.
+@ 向こう|むこう
+- 駅[えき] は 川[かわ] の {向[む]こう} です 。|The station's on the other side of the river.
+@ そば|そば
+- 駅[えき] の すぐ {そば} に 住[す]んで います 。|I live right by the station.
+@ 本屋|ほんや
+- {本屋[ほんや]} で 一時間[いちじかん] 本[ほん] を 見[み]て いました 。|I spent an hour looking at books in the bookshop.
+@ 花屋|はなや
+- {花屋[はなや]} で 赤[あか]い 花[はな] を 買[か]いました 。|I bought some red flowers at the florist's.
+@ パン屋|パンや
+- 朝[あさ] の {パン屋[や]} は いい 匂[にお]い が します 。|The bakery smells lovely in the morning.
+@ 動物園|どうぶつえん
+- 日曜日[にちようび] に 子供[こども] と {動物園[どうぶつえん]} に 行[い]きました 。|I took the children to the zoo on Sunday.
+@ 船|ふね
+- {船[ふね]} で 島[しま] へ 行[い]きます 。|We're going to the island by boat.
+@ 廊下|ろうか
+- トイレ は {廊下[ろうか]} の 右[みぎ] です 。|The toilet's on the right, down the corridor.
+@ 灰皿|はいざら
+- すみません 、 {灰皿[はいざら]} は あります か 。|Excuse me, is there an ashtray?
+@ 誰か|だれか
+- {誰[だれ]か} 来[き]ました よ 。|There's someone at the door.
+! Add か and a question word becomes "some…". Add も with a negative and it becomes "no…": 誰も来ません.
+@ 何か|なにか
+- 冷蔵庫[れいぞうこ] に {何[なに]か} あります か 。|Is there anything in the fridge?
+@ どこか|どこか
+- 夏休[なつやす]み は {どこか} へ 行[い]きます か 。|Are you going anywhere in the summer holidays?
+@ 何も|なにも
+- 昨日[きのう] は {何[なに]も} しません でした 。|I didn't do anything yesterday.
+@ 誰も|だれも
+- うち に は {誰[だれ]も} いません 。|There's nobody at home.
+@ 食事|しょくじ
+- 今度[こんど] 、 一緒[いっしょ]に {食事[しょくじ]} を しません か 。|Would you like to have dinner together sometime?
+@ 電話番号|でんわばんごう
+- お店[みせ] の {電話番号[でんわばんごう]} を 調[しら]べました 。|I looked up the restaurant's phone number.
+# Little words
+@ また|また
+- {また} 遊[あそ]び に 来[き]て ください 。|Do come and see us again.
+! Don't mix it up with まだ, "still" or "not yet".
+@ だんだん|だんだん
+- {だんだん} 寒[さむ]く なりました ね 。|It's been getting colder and colder, hasn't it?
+@ 全然|ぜんぜん
+- この 漢字[かんじ] は {全然[ぜんぜん]} 分[わ]かりません 。|I don't know this kanji at all.
+@ たいてい|たいてい
+- 日曜日[にちようび] は {たいてい} うち に います 。|I'm usually at home on Sundays.
+@ もちろん|もちろん
+- 「 この ペン 、 使[つか]って も いい です か 。 」 「 {もちろん} です 。 」|"Can I use this pen?" "Of course."
+@ 本当に|ほんとうに
+- {本当[ほんとう]に} ありがとう ございました 。|Thank you so much, really.
+@ 後で|あとで
+- {後[あと]で} もう 一度[いちど] 電話[でんわ] します 。|I'll ring again later.
+@ 一人で|ひとりで
+- 弟[おとうと] は まだ {一人[ひとり]で} 寝[ね]られません 。|My little brother still can't sleep on his own.
+@ そう|そう
+- はい 、 私[わたし] も {そう} 思[おも]います 。|Yes, I think so too.
+@ こう|こう
+- この 漢字[かんじ] は {こう} 書[か]きます 。|You write this kanji like this.
+@ なぜ|なぜ
+- {なぜ} 空[そら] は 青[あお]い の です か 。|Why is the sky blue?
+! Good for writing and for big questions. In conversation, people say どうして or なんで.
+@ しかし|しかし
+- 薬[くすり] を 飲[の]みました 。 {しかし} 、 まだ 熱[ねつ] が あります 。|I took some medicine. However, I still have a temperature.
+! For writing and speeches. When you're talking, use でも.
+@ では|では
+- {では} 、 授業[じゅぎょう] を 始[はじ]めましょう 。|Right then, let's start the lesson.
+@ それでは|それでは
+- {それでは} 、 また 来週[らいしゅう] 会[あ]いましょう 。|Well then, see you next week.
+@ ですから|ですから
+- 明日[あした] は 休[やす]み です 。 {ですから} 、 銀行[ぎんこう] は 開[あ]いて いません 。|Tomorrow's a holiday, so the bank won't be open.
+! Starts a new sentence. Said firmly, it can sound like "as I've already told you".
+@ 持ってくる|もってくる
+- 明日[あした] 、 お弁当[べんとう] を {持[も]ってきて} ください 。|Please bring a packed lunch tomorrow.
+! For things only. To bring a person or a pet, it's 連れてくる.
+@ 持っていく|もっていく
+- 雨[あめ] が 降[ふ]ります から 、 傘[かさ] を {持[も]っていきましょう} 。|It's going to rain, so let's take umbrellas.
+@ 連れてくる|つれてくる
+- パーティー に 友達[ともだち] を {連[つ]れてきて} も いい です か 。|Can I bring a friend to the party?
+@ ほか|ほか
+- {ほか} の 色[いろ] は あります か 。|Do you have it in any other colours?

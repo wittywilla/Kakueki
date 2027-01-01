@@ -48,9 +48,9 @@ Put か on the end and you've got a polite question. You don't need a question m
 @ ね・よ|…, isn't it? / …, you know
 Use ね when you expect the other person to agree with you, and よ when you're telling them something they don't seem to know. Go easy on よ, though: too much of it sounds pushy.
 - いい 天気[てんき] です {ね} 。|Lovely weather, isn't it?|か,を,の
-- あ、 財布[さいふ] が 落[お]ちました {よ} 。|Oh, you dropped your wallet!|ね,か,の
+- あ 、 財布[さいふ] が 落[お]ちました {よ} 。|Oh, you dropped your wallet!|ね,か,の
 @ ます・ません|Polite verbs: I do, I'll do
-Use ます for things you do regularly and things you're going to do. ません makes it negative, ました makes it past, and ませんでした is "didn't".
+Use ます for things you do regularly and things you're going to do. ません makes it negative, ました makes it past, and ませんでした is "didn't". Verbs come in two main groups. る-verbs just drop the る: 食べる, 食べます. う-verbs change their last sound to its い version: 飲む, 飲みます. する becomes します, and 来る becomes 来ます (said "kimasu").
 - 毎朝[まいあさ] コーヒー を {飲[の]みます} 。|I drink coffee every morning.|飲[の]みました,飲[の]んで,飲[の]むます
 - 昨日[きのう] は テレビ を {見[み]ませんでした} 。|I didn't watch TV yesterday.|見[み]ません,見[み]ます,見[み]ないでした
 @ い-adjectives|Describing words that end in い
@@ -62,14 +62,14 @@ These need な before a noun, as in 静かな町, "a quiet town". Everywhere els
 - 京都[きょうと] は {静[しず]かな} 町[まち] です 。|Kyoto is a quiet town.|静[しず]か,静[しず]かの,静[しず]かい
 - 駅[えき] の 前[まえ] は {にぎやかでした} 。|It was lively in front of the station.|にぎやかかった,にぎやかいでした,にぎやかくでした
 @ て-form|Do this, then that
-The て-form links actions in the order you do them. Lots of other patterns are built on it too, so it's worth practising until you don't have to think about it.
+The て-form links actions in the order you do them. Lots of other patterns are built on it too, so it's worth practising until you don't have to think about it. With る-verbs, swap る for て: 食べて. With う-verbs, look at the last sound: う, つ and る become って, む, ぶ and ぬ become んで, く becomes いて, ぐ becomes いで and す becomes して. The odd ones are 行って, して and 来て (said "kite").
 - 朝[あさ] {起[お]きて} 、 顔[かお] を 洗[あら]います 。|I get up in the morning and wash my face.|起[お]きる,起[お]きました,起[お]きます
 - うち に {帰[かえ]って} 、 寝[ね]ました 。|I went home and went to bed.|帰[かえ]て,帰[かえ]りて,帰[かえ]るて
 @ てください|Please do…
 This is how you ask or tell someone to do something politely. With friends, て on its own is enough: ちょっと待って, "hang on a sec".
 - ここ に 名前[なまえ] を {書[か]いて} ください 。|Please write your name here.|書[か]く,書[か]きて,書[か]いた
 @ ないでください|Please don't…
-This is how you politely ask someone not to do something. Take the ない-form and add でください.
+This is how you politely ask someone not to do something. Take the ない-form and add でください. To get the ない-form, change the last sound of a う-verb to its あ version and add ない: 撮る, 撮らない. With る-verbs, just swap る for ない: 食べない.
 - ここ で 写真[しゃしん] を {撮[と]らないで} ください 。|Please don't take photos here.|撮[と]らなくて,撮[と]りないで,撮[と]るないで
 @ ている|Doing something now, or how things are now
 ている can mean you're in the middle of something, but it's also for a state that carries on after a change: 結婚している means "is married", not "is getting married". When people are chatting, it shrinks to てる.
@@ -95,13 +95,13 @@ This is for things you want, and the thing takes が. If you want to do somethin
 To say why you're going somewhere, take the ます off the verb, then add に and 行く. It works with 来る and 帰る too.
 - デパート へ 靴[くつ] を {買[か]い} に 行[い]きます 。|I'm going to the department store to buy some shoes.|買[か]う,買[か]って,買[か]った
 @ たことがある|Have ever done…
-た-form + ことがある is for things you've done at some point in your life. If you're saying exactly when, just use the ordinary past.
+た-form + ことがある is for things you've done at some point in your life. The た-form is the て-form with た on the end instead of て: 食べて, 食べた. If you're saying exactly when, just use the ordinary past.
 - 富士山[ふじさん] に {登[のぼ]った} こと が あります 。|I've climbed Mt Fuji.|登[のぼ]る,登[のぼ]って,登[のぼ]り
 @ たり〜たりする|Do things like X and Y
 This gives a couple of examples of what you do or did. They don't have to be in order, and there may be more you're not mentioning.
 - 週末[しゅうまつ] は 本[ほん] を {読[よ]んだり} 、 音楽[おんがく] を 聞[き]いたり します 。|At weekends I read, listen to music and so on.|読[よ]みたり,読[よ]むたり,読[よ]んで
 @ 前に・後で|Before, after
-Use the dictionary form before 前に, and the た-form before 後で. That never changes, even if the whole sentence is about the past or the future.
+Use the dictionary form before 前に, and the た-form before 後で. That never changes, even if the whole sentence is about the past or the future. After a noun, add の: 食事の前に, 仕事の後で.
 - {寝[ね]る} 前[まえ] に 歯[は] を 磨[みが]きます 。|I brush my teeth before going to bed.|寝[ね]た,寝[ね]て,寝[ね]ます
 - ご飯[はん] を {食[た]べた} 後[あと] で 散歩[さんぽ] します 。|I go for a walk after I've eaten.|食[た]べる,食[た]べて,食[た]べます
 @ から (reason)|…, so… / because…
@@ -118,7 +118,7 @@ With an い-adjective, change い to く and add なる. With a な-adjective or
 - だんだん {寒[さむ]く} なりました 。|It gradually got colder.|寒[さむ]い,寒[さむ]に,寒[さむ]くて
 - 日本語[にほんご] が {上手[じょうず]に} なりました ね 。|Your Japanese has got really good!|上手[じょうず]く,上手[じょうず]な,上手[じょうず]で
 @ なければならない|Must…
-Word for word it's "if you don't, it won't do". That's a mouthful even in Japanese, so people usually say なきゃ or ないと instead.
+Change ない to なければ and add なりません. Word for word it's "if you don't, it won't do". That's a mouthful even in Japanese, so people usually say なきゃ or ないと instead.
 - 明日[あした] 早[はや]く {起[お]きなければ} なりません 。|I have to get up early tomorrow.|起[お]きなくて,起[お]きないで,起[お]きれば
 @ なくてもいい|Don't have to…
 Word for word it's "even if you don't, it's fine". Change ない to なくて and add もいい.
@@ -127,10 +127,10 @@ Word for word it's "even if you don't, it's fine". Change ない to なくて an
 Use a plain verb + つもりです for something you've made up your mind to do. Be careful with 〜つもりですか, though: to your boss or teacher it sounds like an accusation.
 - 来年[らいねん] 日本[にほん] へ 行[い]く {つもり} です 。|I'm planning to go to Japan next year.|から,ほう,とき
 @ でしょう|Probably
-A gentle guess. You'll hear it all the time in weather forecasts. If your voice goes up, でしょ？ means "right?".
+A gentle guess, added to the plain form. You'll hear it all the time in weather forecasts. If your voice goes up, でしょ？ means "right?".
 - 明日[あした] は 雪[ゆき] が 降[ふ]る {でしょう} 。|It'll probably snow tomorrow.|ましょう,ください,です
 @ とき|When…
-Watch the verb before とき, because it tells you what came first. 行くとき is before you get there, and 行ったとき is once you're there.
+Watch the verb before とき, because it tells you what came first. 行くとき is before you get there, and 行ったとき is once you're there. Nouns need の before とき, and な-adjectives need な.
 - 子供[こども] {の とき} 、 大阪[おおさか] に 住[す]んで いました 。|I lived in Osaka when I was a child.|な とき,だ とき,に とき
 # N4
 @ と思う|I think that…
@@ -143,16 +143,16 @@ Put your thought in the plain form, then add と思う. It makes an opinion soun
 のに shows you're surprised or let down, because things didn't turn out the way you'd expect.
 - たくさん 勉強[べんきょう] した {のに} 、 試験[しけん] に 落[お]ちました 。|I studied really hard, but I still failed the exam.|ので,から,ために
 @ potential|Can do…
-With う-verbs, change the last sound to its え version and add る: 読む becomes 読める. With る-verbs, add られる. In everyday Tokyo speech people usually drop the ら (食べれる), but don't do that in an exam or in formal writing.
+With う-verbs, change the last sound to its え version and add る: 読む becomes 読める. With る-verbs, swap る for られる. する becomes できる, and 来る becomes 来られる (said "korareru"). In everyday Tokyo speech people usually drop the ら (食べれる), but don't do that in an exam or in formal writing.
 - 漢字[かんじ] が {読[よ]めます} か 。|Can you read kanji?|読[よ]みます,読[よ]まれます,読[よ]みられます
 @ volitional + と思う|I'm thinking of doing…
-Take the "let's" form (おう or よう) and add と思っている. It's for a plan you've had in mind for a while.
+Take the "let's" form and add と思っている. With う-verbs, change the last sound to its お version and add う: 行く becomes 行こう. With る-verbs, swap る for よう: 食べよう. する becomes しよう. It's for a plan you've had in mind for a while.
 - 来年[らいねん] 留学[りゅうがく] {しよう} と 思[おも]って います 。|I'm thinking of studying abroad next year.|しろ,すれば,しそう
 @ たら|If, when (once X happens)
 Just add ら to the た-form. Of all the ways to say "if", this one fits the most situations, and it's the one you'll hear most.
 - 駅[えき] に {着[つ]いたら} 、 電話[でんわ] して ください 。|Call me when you get to the station.|着[つ]けば,着[つ]くと,着[つ]いても
 @ ば|If (that's all it takes)
-ば puts the spotlight on the condition: if this is true, then fine. Watch out for いい, which becomes よければ.
+ば puts the spotlight on the condition: if this is true, then fine. With verbs, change the last sound to its え version and add ば: 行けば, 食べれば. With い-adjectives, change い to ければ: 安ければ. Watch out for いい, which becomes よければ.
 - {安[やす]ければ} 、 買[か]います 。|If it's cheap, I'll buy it.|安[やす]いば,安[やす]くば,安[やす]かったば
 @ と (conditional)|Whenever X happens, Y does too
 Use と when one thing always or naturally leads to another. The second half can't be a request, or something you've decided to do.
@@ -182,17 +182,17 @@ Use this when the choice was yours. If someone else decided, or it just worked o
 Use this for a goal you're in control of. If it's something you can only hope for, like being able to do something, use ように instead.
 - 家[いえ] を 買[か]う {ために} 、 お金[かね] を ためて います 。|I'm saving money to buy a house.|ように,のに は,ので
 @ passive|Be done; have something done to you
-The ending is れる or られる. Japanese also uses it when something's a nuisance: 雨に降られた means "I got rained on".
+With う-verbs, change the last sound to its あ version and add れる: 呼ぶ becomes 呼ばれる. With る-verbs, swap る for られる. する becomes される. Japanese also uses it when something's a nuisance: 雨に降られた means "I got rained on".
 - 弟[おとうと] に ケーキ を {食[た]べられました} 。|My little brother ate my cake!|食[た]べました,食[た]べさせました,食[た]べれました
 @ causative|Make or let someone do
-The ending is せる or させる. It can mean "make" or "let", and only the situation tells you which.
-- 母[はは] は 子供[こども] に 野菜[やさい] を {食[た]べさせます} 。|The mother makes her children eat vegetables.|食[た]べられます,食[た]べます,食[た]べせます
+With う-verbs, change the last sound to its あ version and add せる: 飲む becomes 飲ませる. With る-verbs, swap る for させる. する becomes させる. It can mean "make" or "let", and only the situation tells you which.
+- 母[はは] は 子供[こども] に 野菜[やさい] を {食[た]べさせます} 。|My mum makes the children eat vegetables.|食[た]べられます,食[た]べます,食[た]べせます
 @ てくれる・てもらう|Do something for me; get someone to do it
 These show who's doing who a favour. If you leave them out, you can sound ungrateful: 友達が手伝った never says that it was you your friend helped.
 - 友達[ともだち] が 宿題[しゅくだい] を 手伝[てつだ]って {くれました} 。|My friend helped me with my homework.|あげました,もらいました,やりました
 - 先生[せんせい] に 作文[さくぶん] を 直[なお]して {もらいました} 。|I got my teacher to correct my essay.|くれました,あげました,くださいました
 @ そうだ (looks)|Looks like…
-This is for a guess based on how something looks. Take ます off a verb, or い off an adjective, and add そう.
+This is for a guess based on how something looks. Take ます off a verb, or い off an adjective, and add そう. いい becomes よさそう, and ない becomes なさそう.
 - この ケーキ は {おいし} そう です 。|This cake looks delicious.|おいしい,おいしく,おいしくて
 @ そうだ (hearsay)|I hear that…
 Put what you've heard in the plain form and add そうだ. You're only passing it on, not saying you've checked.

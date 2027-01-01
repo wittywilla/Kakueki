@@ -71,7 +71,7 @@
 * カレー を 作[つく]りましょう=作る 。|Let's make curry.|cook|good|〜ましょう means "let's".
 * お弁当[べんとう] を 買[か]いましょう=買う 。|Let's just buy a bento.|shop|good|
 :shop
-お父さん> いいえ 、 いいえ 。 カレー を 作[つく]ります=作る 。 カレー は 易[やさ]しい です 。|No, no. We're having curry. Curry's easy.
+お父さん> いいえ 、 いいえ 。 カレー を 作[つく]ります=作る 。 カレー は 簡単[かんたん]=:easy, simple です 。|No, no. We're having curry. Curry's easy.
 -> cook
 :cook
 > お父[とう]さん は 野菜[やさい] と 肉[にく] を 切[き]りました=切る 。|Dad chopped up the vegetables and the meat.
@@ -125,7 +125,7 @@
 > 猫[ねこ] は 黒[くろ]い 帽子[ぼうし] を かぶって=かぶる います=いる 。 猫[ねこ] は 駅長[えきちょう]=:stationmaster です 。|The cat wears a black hat. He's the stationmaster.
 > 駅長[えきちょう]=:stationmaster は 忙[いそが]しい です 。 朝[あさ] は 電車[でんしゃ] を 見[み]ます=見る 。 昼[ひる] は 寝[ね]ます=寝る 。 夜[よる] も 寝[ね]ます=寝る 。|A stationmaster is a busy cat. In the morning, he watches the trains. In the afternoon, he sleeps. At night, he sleeps some more.
 > 今日[きょう] は 、 男[おとこ]の子[こ] が 駅[えき] で 泣[な]いて=泣く います=いる 。|Today, there's a boy crying at the station.
-猫> どうして 泣[な]いて=泣く います=いる か 。|What's the matter?
+猫> どうして 泣[な]いて=泣く いる=いる ん=:(explaining) です か 。|What's the matter?
 男の子> 切符[きっぷ] を 無[な]くしました=無くす 。 うち=家 に 帰[かえ]りたい=帰る です 。|I've lost my ticket. I want to go home.
 ? What does the cat say?
 * 一緒[いっしょ]に 探[さが]しましょう=探す 。|Let's look for it together.|search|good|
@@ -143,7 +143,7 @@
 * 帽子[ぼうし] の 中[なか]|Inside the hat|found|good|XのYに covers inside X, under X and behind X. The place word comes after の.
 * 椅子[いす] の 下[した]|Under the chair|found|oops|椅子の下 is where they found the old umbrella (傘). The ticket was in the hat: 帽子の中.
 :found
-男の子> どうして 帽子[ぼうし] の 中[なか] に あります=ある か 。|What's it doing in your hat?
+男の子> どうして 帽子[ぼうし] の 中[なか] に ある=ある ん=:(explaining) です か 。|What's it doing in your hat?
 猫> すみません 。 朝[あさ] 、 切符[きっぷ] で 遊[あそ]びました=遊ぶ 。 そして 、 忘[わす]れました=忘れる 。|Sorry. I was playing with it this morning, and then I forgot.
 > 男[おとこ]の子[こ] は 笑[わら]って=笑う 、 電車[でんしゃ] に 乗[の]りました=乗る 。|The boy laughed and got on his train.
 男の子> また=:again 来[き]ます=来る ね ！|I'll come and see you again!

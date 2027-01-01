@@ -47,7 +47,7 @@ At the end, choose where to start:
 
 <img src="images/lesson.webp" width="260" align="right" alt="A lesson introduces the word 今, now, with an example sentence">
 
-On the map, choose **Start lesson**. New words come with their sound, their meaning and an example.
+On the map, choose **Start lesson**. First you see what you'll be able to do by the end. Choose **Let's go**. New words come with their sound, their meaning and an example.
 
 - **Continue** moves on. Questions follow a few cards later.
 - **I know this** is for things you've already learned.
@@ -61,15 +61,15 @@ Leaving halfway with **×** is fine. Your answers are already saved.
 
 ### 5. Come back tomorrow
 
-<img src="images/home.webp" width="260" align="right" alt="The map, with a departure board that shows 71 reviews due">
+<img src="images/home.webp" width="260" align="right" alt="The map: Mike and the cat train on the platform, with today's trip planned below">
 
-The **Departures** board on the map shows what's next. Try to go from top to bottom:
+Once you've done a lesson, **Today** on the map plans a short trip for you: some reviews, your next lesson, something to say or read, and a story or manga to finish.
 
-1. **Reviews (復習)** first, while they're due.
-2. **Lesson (学習)** when you have the energy for something new.
-3. **Story (読書)** or **quest (寄道)** to see your words in the wild.
+1. Choose **5, 10 or 20 minutes**.
+2. Choose **Start today's trip**. It takes you from one part to the next.
+3. **Practise tricky ones** goes over the words you keep missing.
 
-Twenty answers reaches the daily goal. That's about five minutes.
+You can leave at any point, and do things in any order you like. Twenty answers reaches the daily goal. That's about five minutes.
 
 <br clear="right">
 
@@ -89,7 +89,9 @@ Each **line** is a level, and each **stop** is a topic with a few short lessons.
 | **Ekimae** | Daily life: convenience stores, supermarkets, stations and buses |
 | **Tokyo** | How people really talk in Tokyo: casual speech, set phrases and tone |
 
-You can hop between lines whenever you like. Nothing is locked.
+You can hop between lines whenever you like. Nothing is locked. The stops you've finished fold away, so the map opens where you are.
+
+Further down, the **departure board (発車案内)** suggests a story, a side quest or a quick game for a change.
 
 <img src="images/station.webp" width="260" align="right" alt="A stop called いま なんじ, with four lessons and things to do">
 
@@ -111,10 +113,13 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 
 <img src="images/story.webp" width="260" align="right" alt="A story about a hungry bear, with furigana above the kanji and underlined words">
 
-Open **Read** for four kinds of thing:
+Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
-- **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
+- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
+- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen at normal speed or slower, answer two or three questions, then read the script if you like.
+- **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
+- **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
@@ -136,16 +141,18 @@ On easier stories, words light up as they're read aloud. That help fades as the 
 | 工 **Verb workshop** | Verb and adjective forms |
 | 発 **Departures** | Catching times, platforms and prices |
 | 高 **Pitch check** | The melody of Tokyo speech |
-| 声 **Echo** | Saying a sentence, then comparing |
+| 声 **Say this** | Speaking aloud, graded on the spot |
 | 街 **Tokyo situations** | What a local would really say |
 
 Stops have games of their own too. **Take your time**, at the top of the page, turns off the clocks.
 
-**Echo** needs a microphone, and an address that starts with `https://` or `http://localhost`. If your server has speech recognition, it checks what you said. If not, you can listen to yourself beside the original.
+**Say this** needs a microphone, and an address that starts with `https://` or `http://localhost`. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
+
+Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. That's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check.
 
 ## Writing
 
-<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana え, showing where the first stroke goes">
+<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana う, showing where the first stroke goes">
 
 Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve. Each stroke has to be in the right place as well as the right shape. If one keeps going wrong, Kakueki shows it again with its direction, then gives you a few extra goes at that character.
 
@@ -162,7 +169,9 @@ Anything you miss goes into your reviews.
 
 ## Progress
 
-<img src="images/progress.webp" width="260" align="right" alt="Progress: 19 percent of N5 learned, 17 percent remembered">
+<img src="images/progress.webp" width="260" align="right" alt="Progress: 380 things learned, split into kana, words, kanji and grammar points, with the N5 line under way">
+
+The top shows everything you've learned so far, and where you are on each line. Below that:
 
 - **Learned** is everything you've studied at least once.
 - **Retained** is how much of it you'd probably remember right now.
@@ -174,9 +183,9 @@ Percentages are out of an estimate of the whole level, not only what's in Kakuek
 
 ## IC card and streak
 
-<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it and 1,593 points">
+<img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it, waiting to be dragged to the reader">
 
-Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more. Spend them on card designs and hats for Mike.
+Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more: choose **Tap in for today** on the map, then drag your card to the reader. If dragging is tricky, tap the card or use the button below it. Spend them on card designs and hats for Mike.
 
 Your streak counts the days you've studied. **A break only pauses it.** It never goes back to zero, and points never expire.
 
@@ -249,6 +258,18 @@ Your report goes to **the owner of your server**. You can include technical deta
 The owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
 
 <br clear="right">
+
+## When to find a tutor
+
+AI wrote Kakueki's lessons, and no native speaker has checked them yet. They're still good practice, but some things may be wrong or sound unnatural.
+
+Work with a tutor as well when you reach N2 or N1, or sooner if you can. A tutor can tell you:
+
+- whether you sound natural, and polite enough for who you're talking to
+- which of two correct sentences someone would really say
+- what's holding back your pronunciation and pitch
+
+Plenty of online platforms offer one-to-one lessons. Take your Kakueki conversations, newspaper topics and tricky words along as things to talk about.
 
 ## Common questions
 

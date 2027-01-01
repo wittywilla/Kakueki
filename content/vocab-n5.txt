@@ -105,7 +105,7 @@
 花瓶|かびん|n|vase
 箱|はこ|n|box
 階段|かいだん|n|stairs
-アパート|アパート|n|apartment
+アパート|アパート|n|flat (in a small block)
 # Where things are|うえ・した|ue, shita
 上|うえ|n|above, on top
 下|した|n|below, under
@@ -406,7 +406,7 @@
 # Clothes and colours|ふく・いろ|fuku, iro
 服|ふく|n|clothes
 シャツ|シャツ|n|shirt
-セーター|セーター|n|sweater
+セーター|セーター|n|jumper, sweater
 上着|うわぎ|n|jacket
 コート|コート|n|coat
 ズボン|ズボン|n|trousers

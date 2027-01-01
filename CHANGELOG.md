@@ -11,6 +11,9 @@ The first version for people to try.
 - A tutorial for new learners, and full guides to the app and the server.
 - **Report an issue** in Settings. People see everything that's sent. The owner can edit a report and post it to GitHub.
 - Mike's cat train: it waits on the home screen, picks up a friend for each stop you finish, and pulls in after every lesson. Tap it to send it off.
+- Tapping in for the day now takes you to your card, so you can hold it to the reader yourself.
+- Kana, and short words like 木 and 目, are recorded again so they sound clear instead of breathy. Words that start with は or へ, such as はち and へいき, are no longer read as "wa" or "e".
+- Lessons on LGBTQ+ life in today's Japanese: new stops at N4 (Being yourself) and N2 (Equal rights), with conversations, newspaper articles and a radio interview. Meet Akari, a train driver who's trans, very funny, and never more than ten centimetres out. What we follow, and who we learned it from, is in [docs/INCLUSION.md](docs/INCLUSION.md).
 - Real train sounds in the animated quests, recorded on Tokyo's Chūō line. The **Effects** switch turns them off.
 - **Connect** on the server page: let your home network in, then scan a code with your phone. Devices at home can also use the name `kakueki.local`.
 - Step-by-step guides for https at home and for using Kakueki away from home, on the server page and in the docs.
@@ -23,6 +26,8 @@ The first version for people to try.
 - The cat-train icon now sits beside the name at the top of the app and on the sign-in pages.
 - Your card leans toward the mouse as you move over it, on the card page and in the shop.
 - A builder's plate in Settings, on the map, on the server page and at sign-in says that Kakueki is built with heavy use of AI.
+- **Say this** can hear every sound you make and show you which one to fix. It's an optional download of 138 MB for each device, and your voice never leaves it.
+- New trains in Colour trains, with doors, windows and friends on board.
 - One natural voice for the whole course, the same on every device. The owner adds it with one button. The device's own voice is no longer used.
 - The konbini counter is redrawn, with your lunch in the microwave while it heats, and the clerk says every price and all your change.
 - Seven voices for the people you meet, so the clerk, the station staff and Mike no longer sound alike. Background sounds drop while someone's speaking.
@@ -31,10 +36,26 @@ The first version for people to try.
 - Four station mascots, each with their own jokes.
 - A train game: local, semi-express or express? Read the stopping chart and the sign on the train before you get on.
 - The highlight that follows the voice now covers the furigana too, in light and dark, and long lines wrap properly in Firefox.
+- **Say this**: speak aloud in every lesson, from kana to N1, and hear at once how clear you were. On the website's demo too, where the microphone used to be blocked. It's graded on your own device, shows your melody beside Kakueki's, and replaces Echo in the games.
 - The "Built with heavy use of AI" plate on the map now opens Settings at the full notice, not at the top.
 - Every side quest ending has its own ink stamp, 118 in all with the reading quests, and the picture shows how you earned it. Find them in the stamp book.
 - The lost child in the supa is drawn now: tears, a worried manager, and a hug at the end. The mum's hat is shown, too.
 - Every manga speech bubble has its own sound button, and every word can be tapped.
 - Writing practice checks where each stroke sits. A stroke that keeps going wrong is shown again, and you get a few extra goes.
 - Typing at every level, from copying a short word to writing whole sentences.
+- **Today** on the map: a short trip made for you, with what's due, your next lesson and something to read or say. Choose 5, 10 or 20 minutes.
+- Every word from N5 to N1 has at least one example sentence, 4,815 in all, and about 900 short notes cover the things that trip learners up.
+- Clearer N5 and N4 grammar explanations that show how to build each form.
+- Lessons start by telling you what you'll be able to say, and end with you saying it.
+- Gentle sounds as you set off, pass the halfway stop and arrive, and a little tune that builds when you get several right in a row. Misses have soft, friendly sounds.
+- 206 conversations you take part in, from saying hello to N1 negotiations.
+- Ekimae Radio, 36 programmes to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
+- 110 new manga, 150 in all and 30 at every level, with every character redrawn.
+- On 32:9 screens, the scenery on each side now moves slowly: clouds, trees, petals, a balloon, and fireflies after dark. It rests during lessons, and you can turn it off in Settings.
+- Advice to work with a tutor as well from N2 up, and a plain note that no native speaker has checked the lessons yet.
+- 33 more N1 newspaper articles, with five or more on every topic.
+- The cat train's journey: the map opens on a platform with Mike and the train, every line has its own countryside, and the sky follows the time of day. Each lesson is a ride, with friends boarding as you go, and ends with the train pulling in.
+- A fresh look for the map, stops, Progress and the end of each lesson, and a welcome that has you reading your first Japanese word within seconds.
+- On super-ultrawide (32:9) screens, the app sits between Mike's platform and a picnic under the blossom.
+- A full read-through of all the Japanese by a second AI: 165 corrections to phrasing, politeness, readings, notes and quiz choices. A native speaker's check is still to come.
 - Optional downloads for extra voices (VOICEVOX) and speech recognition (Kotoba-Whisper).

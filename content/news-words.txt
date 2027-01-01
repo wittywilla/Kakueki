@@ -1,0 +1,1000 @@
+// What words in the newspaper mean when the course doesn't teach them: word | meaning. The same format as talk-words.txt.
+一秒|one second
+縮める|shorten, cut
+二分|two minutes; dividing in two
+運行|running, of trains
+戦い|battle
+乗り降り|getting on and off
+滞り|hold-up, delay
+五秒|five seconds
+天気図|weather map
+担当者|person in charge
+矢印|arrow
+センチ|centimetre
+ずらした|shifted, moved (ずらす)
+地味|plain, unshowy
+改良|improvement
+縮まり|get shorter (縮まる)
+前年|the year before
+侮る|make light of
+取材|interview, reporting
+混んで|busy, crowded (混む)
+厳しい|strict
+工夫|clever idea, effort
+慌ただしさ|rush, bustle
+余裕|room to breathe, leeway
+読書|reading
+ラッシュ|rush hour
+路線|line, route
+余り|a little over
+いまして|being (polite; いる)
+無人|unmanned
+立ち続けた|kept standing (立ち続ける)
+代表作|best-known work
+原稿|manuscript
+大量|a great amount
+百十二枚|112 sheets
+問わず|with を, regardless of (問う)
+昼夜|day and night
+混じり合う|be mixed together
+献上|presenting to a lord
+蓄え|store up (蓄える)
+三度目|the third time
+言い放った|declared (言い放つ)
+伸びます|reach out, of a hand (伸びる)
+両立|having both at once
+探る|search for
+五軒|five houses
+どよめく|stir, murmur, of a crowd
+証言台|witness stand
+はぐらかすな|don't dodge the question (はぐらかす)
+品|item, article
+一角|corner, of a place
+八十六歳|eighty-six years old
+薄暗い|dim
+百三十年|a hundred and thirty years
+三上|Mikami (a surname)
+言い切る|say flatly, without doubt
+連続|one after another, a run of
+翌朝|the next morning
+打ち始めた|began to make, of soba (打ち始める)
+家業|family business
+技|skill, craft
+守れる|can protect (守る)
+問わない|doesn't matter (問う)
+受け継げる|can inherit (受け継ぐ)
+継ぎたい|want to take over (継ぐ)
+重視|attaching importance to
+激辛|extremely spicy
+心理|psychology
+苦痛|pain
+首をかしげた|was puzzled (首をかしげる)
+五辛|level five spiciness
+一口目|the first mouthful
+胸を張った|swelled with pride (胸を張る)
+三口目|the third mouthful
+噴き出した|poured out (噴き出す)
+憎らしい|infuriating
+快感|pleasure
+翌週|the following week
+怪談|ghost story
+夜更かし|staying up late
+二度と|never again (with a negative)
+規格外|non-standard
+きゅうり|cucumber
+流通|distribution
+規格|standard, specification
+一石|one stone
+投じた|threw, cast (投じる)
+葉山|Hayama (a surname)
+書き添えた|added in writing (書き添える)
+張らない|with 見栄を, doesn't put on airs (張る)
+物差し|ruler, yardstick
+かも|perhaps (かもしれない)
+こだわらない|not fuss about (こだわる)
+第一歩|first step
+批判|criticism
+廃線|disused railway line
+汽笛|train whistle
+運転士|train driver
+朽ちかけて|starting to rot (朽ちる)
+どころ|with か, far from
+脱線|derailment; going off the subject
+自嘲|self-mockery
+当日|the day itself
+百メートル|a hundred metres
+二十秒|twenty seconds
+終え|finish (終える)
+ありがたみ|value, blessing
+小言|nagging
+失って|losing (失う)
+優先席|priority seat
+満員|full, packed
+息苦しさ|stuffiness, oppressive feeling
+光景|scene, sight
+一声|a word, a call
+向けられ|be turned on, of looks (向ける)
+埋まらない|won't be filled (埋まる)
+視線|gaze, look
+巻かれた|was rolled (巻く)
+翌日|the next day
+丸めた|crumpled up (丸める)
+いつまで|until when; with も, for ever
+手編み|hand-knitted
+マフラー|scarf
+保管|keeping, storage
+延ばした|extended (延ばす)
+老いた|old, aged (老いる)
+立ち尽くした|stood rooted to the spot (立ち尽くす)
+形見|keepsake from someone who has died
+持論|pet theory
+それまで|the end of it
+手元|at hand, by one
+高価|expensive
+巻いた|rolled (巻く)
+断ち切る|cut off, break with
+老夫婦|old couple
+当たる|be hit by; correspond to
+糖|sugar
+蓄える|store up
+一笑|a laugh; 一笑に付す, laugh off
+付された|with 一笑に, was laughed off (付す)
+寒けりゃ|if you're cold (casual for 寒ければ)
+ためる|save up, store
+肥料|fertiliser
+連想|association of ideas
+現実的|practical, realistic
+前線|front, as in weather
+さらされて|be exposed to (さらす)
+暖冬|mild winter
+有力|leading, strong
+計り知れない|immeasurable
+危惧|fear, misgivings
+ずれれば|if it slips out of step (ずれる)
+手放せなく|unable to do without (手放す)
+ずれて|slipping out of step (ずれる)
+多すぎた|was too much (多い)
+ずれる|slip out of step
+大掃除|big clean at the end of the year
+瀬|with 年の, the end of the year
+我が家|our home
+渋々|reluctantly
+胸を張って|with one's chest out (胸を張る)
+背後|behind one's back
+気配|presence, sign
+片づいた|was put in order (片づく)
+段ボール|cardboard
+一箱|one box
+覗き込み|peer into (覗き込む)
+ふっと|suddenly, gently
+表情|expression on a face
+片づけ|tidying up
+読みふけって|be lost in reading (読みふける)
+気が|with つく, notice
+見越して|in anticipation (見越す)
+過去形|past tense
+収集|collection
+置き場|place to put things
+荒らす|wreck, raid
+攻防|attack and defence
+三年目|the third year
+めくり|lift, turn over (めくる)
+夜間|night-time
+狙われ始めた|began to be targeted (狙う)
+追い払う|drive away
+いたちごっこ|endless back and forth
+習性|habits, behaviour
+助言|advice
+手帳|notebook
+一羽|one bird
+排除|getting rid of
+出し方|how to put out
+だいぶ|considerably
+ともに|together
+親しみ|affection, closeness
+老犬|old dog
+十七歳|seventeen years old
+八十|eighty
+駆け回った|ran about (駆け回る)
+十歩|ten steps
+急かして|hurrying someone (急かす)
+苛まれた|was tormented (苛む)
+十五年|fifteen years
+追われ|be pressed by, of work (追う)
+逃して|missing out on (逃す)
+誇らしかった|was proud (誇らしい)
+気づいた|noticed (気づく)
+気づいて|noticing (気づく)
+気づきました|noticed (気づく)
+気づいたら|if one notices (気づく)
+道端|roadside
+つらく|painful (つらい)
+深海|the deep sea
+長らく|for a long time
+発光|giving off light
+イカ|squid
+一拍|one beat
+応える|respond
+研究班|research team
+点滅|flashing on and off
+間隔|interval
+型|pattern, type
+突き止めた|found out (突き止める)
+慎重論|the cautious view
+言語|language
+論理|logic
+求愛|courtship
+班長|team leader
+輝かせた|with 目を, one's eyes shone (輝かせる)
+伝え合って|communicating with each other (伝え合う)
+定義|definition
+解明|working out, explaining
+映像|footage, pictures
+支給|paying, providing
+包み隠さず|hiding nothing (包み隠す)
+若手|younger member of staff
+助長|encouraging, of something bad
+共有|sharing
+右肩|right shoulder; 右肩上がり, rising steadily
+無難|safe, playing it safe
+真顔|straight face
+率先|taking the lead
+怖がらせて|frightening someone (怖がらせる)
+怠けて|being lazy (怠ける)
+お疲れ様|thank you for your work
+労う|thank someone for their efforts
+いつしか|before one knew it
+目くじら|with を立てる, make a fuss
+違和感|sense that something is off
+禁じ得ない|can't suppress, of a feeling
+構う|mind, care
+礼儀|manners
+靴磨き|shoe-polishing
+戦後|after the war
+養う|support, feed a family
+かかと|heel
+減り方|how something wears down
+爪先|toe, tiptoe
+表れる|show, appear
+けれど|but
+背広|suit
+青年|young man
+宮下|Miyashita (a surname)
+代金|payment, price
+出世払い|pay when you've made it
+常連|regular customer
+高架下|under the railway arches
+内面|inner self
+書き方|way of writing
+にじむ|show through, seep
+AI|artificial intelligence
+詠んだ|composed, of a poem (詠む)
+審査員|judge in a contest
+最優秀|the very best
+一首|one tanka poem
+作|a work by
+判明|becoming clear
+推した|recommended, backed (推す)
+問いかけたかった|wanted to put a question (問いかける)
+空虚|hollow, empty
+憤る|be indignant
+擁護|defending, standing up for
+白紙に戻された|was cancelled, back to square one (白紙に戻す)
+興味深い|interesting
+後日談|what happened afterwards
+背景|background
+過程|process
+投げかける|put, of a question
+賞金|prize money
+家電|home appliances
+反乱|revolt
+勧め|recommendation
+体重計|bathroom scales
+密告|informing on someone
+監視|surveillance
+紙一重|a paper-thin difference
+今さら|now, after all this time
+試みる|try, attempt
+愕然|appalled, stunned
+量れない|can't weigh (量る)
+羊羹|sweet bean jelly
+アカウント|account
+通知|notification
+預金|savings in a bank
+法|law
+故人|the person who has died
+勧める|recommend
+書き残す|leave in writing
+死後|after death
+止め方|how to stop it
+百段|a hundred steps
+百段坂|the Hundred Steps (a place)
+スロープ|ramp, slope
+推進派|those in favour
+一段|one step
+段差|difference in level, a step
+江戸|Edo, the old name for Tokyo
+景観|view, scenery
+失えば|if one loses (失う)
+取り返し|with がつかない, can't be undone
+糸口|clue, a way in
+木々|trees
+緩やか|gentle, gradual
+添える|add, go with
+実地|on site
+九十七段|ninety-seven steps
+優先|priority
+観光客|tourist
+騒音|noise
+踊り手|dancer
+イヤホン|earphones
+無音|no sound
+輪|ring, circle
+賢明|wise
+乳児|baby
+病人|sick person
+一抹|a touch of, of a feeling
+漏れない|doesn't leak out (漏れる)
+通りすがり|passing by
+招き入れる|invite in
+越える|go over, cross
+日頃|usually, day to day
+知らぬ|not know (知る, literary)
+隣人|neighbour
+知人|acquaintance
+交わす|exchange, of greetings
+管理人|building manager
+お互い様|we're all in the same boat
+通りがかり|passing by
+感じ方|way of feeling
+人間関係|human relations
+灯った|lit up (灯る)
+移り住んだ|moved to live (移り住む)
+森口|Moriguchi (a surname)
+くべ|feed, of a fire (くべる)
+明ける|dawn, of night
+呼び合って|calling each other (呼び合う)
+移り住み|move to live (移り住む)
+廃れかけて|starting to die out (廃れる)
+朝市|morning market
+吹き返した|with 息を, came back to life (吹き返す)
+よそ者|outsider
+器|bowl, vessel
+なんぞ|such as (scornful)
+渋って|being reluctant (渋る)
+区長|head of the district
+土地|land, place
+有名人|celebrity
+窯|kiln
+ぬくもり|warmth
+手土産|gift to take when visiting
+られ|marks the passive (られる)
+作法|manners, etiquette
+見劣り|looking poor beside
+卑下|putting oneself down
+賛辞|words of praise
+奥ゆかしい|modest and refined
+仕掛け|device, trick
+生きる|live
+教え子|former pupil
+一瞬|a moment
+添えます|add (添える)
+お口|mouth (polite)
+最終的|final, in the end
+四字熟語|four-character idiom
+げんか|quarrel (けんか after another word)
+掟|rule, law of the house
+感情的|emotional
+ならぬ|not become (なる, literary)
+手厳しい|harsh, severe
+楽器|musical instrument
+盆栽|bonsai
+脳裏|one's mind
+よぎる|flash across
+七転八起|fall seven times, rise eight
+とどめ|finishing blow
+的を射て|hit the mark (的を射る)
+何事|anything, everything
+常々|always
+けんか|quarrel
+長続き|lasting a long time
+坊主|monk
+役立った|was useful (役立つ)
+二羽|two birds
+釣り竿|fishing rod
+二本|two, of long things
+消えゆく|slowly vanishing
+話し手|speaker
+十一人|eleven people
+瀬戸際|brink
+罰|punishment
+与えられた|was given (与える)
+転換点|turning point
+一語|one word
+書き留め|note down (書き留める)
+語|word
+反響|response, echo
+見方|way of seeing
+標準語|standard Japanese
+言い回し|turn of phrase
+書き留めて|noting down (書き留める)
+話したがらない|not want to talk (話したがる)
+罰せられた|was punished (罰する)
+写真集|book of photographs
+とらえて|take, see as (とらえる)
+隣家|the house next door
+至った|reached, led to (至る)
+作り続けた|kept making (作り続ける)
+原告側|the plaintiff's side
+被告側|the defendant's side
+出尽くした|had all come out (出尽くす)
+問うた|asked (問う, literary)
+お二人|the two of you (polite)
+法廷|court
+もめごと|dispute, trouble
+交えて|including, bringing in (交える)
+一票差|a one-vote margin
+週|week
+条例案|proposed by-law
+百二十人|a hundred and twenty people
+懸念|worry, concern
+食べ残し|leftovers
+直前|just before
+予断|guessing in advance
+最年長|the oldest
+関わる|concern, affect
+投票権|the right to vote
+負う|bear, take on
+町長|mayor of a town
+されました|was done (する)
+栄養士|dietitian
+押し上げた|pushed up (押し上げる)
+包装|wrapping, packaging
+内訳|breakdown of costs
+輸送|transport
+二円|two yen
+三円|three yen
+内|with 手の, one's hand, as at cards
+明かす|reveal
+押し切った|pushed through (押し切る)
+創業者|founder
+若き|young (literary for 若い)
+散歩中|out for a walk
+掘り当てた|dug up, struck (掘り当てる)
+八千万年|eighty million years
+鑑定|expert examination
+一目|a glance
+既知|already known
+幾多|many (literary)
+危機|crisis
+名|name
+発見者|discoverer
+学名|scientific name
+ポチサウルス|Pochisaurus (made up)
+内定|provisional decision
+ポチ|Pochi (a dog's name)
+偶然|chance, coincidence
+乗り間違えた|got on the wrong one (乗り間違える)
+住まい|home
+雨宿り|sheltering from the rain
+生かせる|can make use of (生かす)
+大きすぎた|was too big (大きい)
+入らない|with 気に, don't like (入る)
+将軍|shogun
+膳|meal tray
+越え|cross over (越える)
+たやすい|easy (literary)
+守り抜こう|protect to the end (守り抜く)
+執念|tenacity
+抱かず|not feel (抱く)
+家臣|retainer, vassal
+ほんの|just, a mere
+ひとかけら|a fragment
+掌|palm of the hand
+冷凍庫|freezer
+ありがたさ|how grateful one should be
+思い知りました|learned the hard way (思い知る)
+街道|old highway
+舌を巻きました|marvelled (舌を巻く)
+半日|half a day
+愚か|foolish
+込められて|be put into, of feeling (込める)
+処方箋|prescription
+食後|after a meal
+慢性化|becoming chronic
+休まる|be rested
+襲われる|be seized by (襲う)
+根本的|fundamental
+アプリ|app
+起動|starting up
+試した|tried out (試す)
+寝息|breathing of a sleeper
+湯船|bathtub
+つかる|soak in a bath
+勧めました|recommended (勧める)
+三種類|three kinds
+陰|shadow, behind the scenes
+一枚目|the first sheet
+見栄を張って|showing off (見栄を張る)
+三十枚目|the thirtieth sheet
+七十枚目|the seventieth sheet
+余白|margin of a page
+気取るな|don't be pretentious (気取る)
+躍る|leap about, dance
+思い知らされる|be made to realise (思い知る)
+百十二枚目|the 112th sheet
+七文字|seven characters
+暮れて|with 日が, get dark (暮れる)
+寝かせて|let it rest (寝かせる)
+読み返す|read again
+不自然|unnatural
+箇所|place, passage
+凝った|elaborate (凝る)
+未発表|unpublished
+実際|actually
+何回|how many times
+湿っぽい|damp; gloomy
+九十一年|ninety-one years
+閉じた|closed (閉じる)
+参列者|person attending a ceremony
+集い|gather (集う)
+帳簿|account book
+三千食|three thousand meals
+返済|repayment
+しめやか|quiet and solemn
+笑い声|laughter
+満ちた|was filled (満ちる)
+節目|milestone
+近況|how one is getting on
+望みました|wished for (望む)
+二十|twenty
+降ります|gets off; (rain, snow) falls
+モモ|Momo (a dog's name; also "peach")
+田中|Tanaka (a surname)
+八十歳|eighty years old
+三十|thirty
+やあ|hi! (casual)
+親子丼|rice bowl with chicken and egg
+鶏|chicken, hen
+三十秒|thirty seconds
+百本|a hundred (long things)
+返って|(返ってくる) coming back
+紅葉|autumn leaves
+黄色|yellow
+変わり始めました|began to change
+十度|ten degrees
+一枚|one (flat thing)
+三年|three years
+ペット|pet
+世話|looking after
+昼休み|lunch break
+いびき|snoring
+ハコビー|Hakobī (from 運ぶ, to carry)
+上れない|can't climb (上る)
+上る|to climb, to go up
+特|(特に) in particular
+二年|two years
+ろうそく|candle
+明り|light; Akari (a name)
+さて|well then
+救え|save! (救う)
+閉店後|after closing time
+売れ残った|left unsold (売れ残る)
+半額|half price
+仕事帰り|on the way home from work
+一生懸命|with all one's heart
+つらかった|was hard to bear (つらい)
+昼間|daytime
+一両|one carriage
+減り続け|keep on falling
+五年|five years
+救った|saved (救う)
+車内|inside the train
+小さな|small
+音楽会|concert
+開いた|opened, held (開く)
+そのうち|among them
+当てる|to guess right
+鳴り始める|to start ringing
+木村さん|Kimura (a surname)
+つぼみ|flower bud
+コンピューター|computer
+二十八日|the twenty-eighth
+お花見|picnic under the cherry blossom
+外国語|foreign language
+カラス|crow
+嫌われ者|someone nobody likes
+非常|(非常に) extremely
+鳴いて|calling, crying out (鳴く)
+道具|tool
+守る|to protect, to keep
+新聞紙|newspaper (the paper itself)
+週休三日|three days off a week
+四日間|four days
+十五分|fifteen minutes
+半年|half a year
+半年後|half a year later
+気がついた|noticed (気がつく)
+気がつかなかった|didn't notice (気がつく)
+しかたなく|having no choice
+焼きたて|freshly baked
+詳しい|knowing a lot about; detailed
+算数|arithmetic
+逆|(逆に) the other way round
+細めた|(目を細める) narrowed one's eyes, smiled
+教え合う|to teach each other
+開きたい|want to hold, want to open (開く)
+空いた|empty, free (空く)
+入れ方|way of making (tea)
+四百|four hundred
+春雨|soft spring rain
+夕立|sudden evening shower in summer
+狐|fox
+嫁入り|a bride going to her wedding
+降り方|way of falling (rain, snow)
+ため息|sigh
+中身|contents
+値上がり|rise in price
+伴い|(に伴い) along with
+本紙|this newspaper
+市内|within the city
+五十|fifty
+菓子|sweets, snacks
+一割|ten per cent
+せんべい|rice cracker
+伸びた|grew (伸びる)
+とも|even (emphasis)
+分かりやすくて|clear, easy to understand
+構わない|not mind
+証明書|certificate, written proof
+列|queue, line
+求められる|to be asked for (求める)
+求める|to ask for
+求めた|asked for (求める)
+求む|wanted (in notices)
+守られる|to be protected (守る)
+遅らせない|not make late (遅らせる)
+第一|first, most important
+事前|(事前に) in advance
+おかしな|strange, odd
+半袖|short sleeves
+売れ方|how things sell
+表れて|showing, appearing (表れる)
+薄手|thin, light (cloth)
+見直さざる|(〜ざるを得ない) have no choice but to rethink
+得ない|(〜ざるを得ない) have no choice but to
+蜂|bee, wasp
+覚まして|(目を覚ます) waking up
+農園|farm, allotment
+つきあい方|way of getting along with
+時期|time, period
+できにくく|hard to produce
+合わない|not match (合う)
+合わなかった|didn't match (合う)
+戻すべき|should put back
+選択|choice
+飼い主|pet owner
+北町|Kitamachi (a place name)
+当番|being on duty, taking turns
+行う|to carry out, to do
+反対派|people against something
+抱え込む|to take on, to take in
+第三者|third party, someone neutral
+五倍|five times
+チャット|chat (online)
+恐怖|terror
+当初|at first
+用件|matter, business
+克服|overcoming
+調子|tone; condition
+すべき|should do
+文章|piece of writing
+急速|(急速に) rapidly
+お礼状|thank-you letter
+謝罪文|written apology
+数秒|a few seconds
+文書|document
+六割|sixty per cent
+設定|setting; here, part of the make-believe
+銭湯|public bath
+湯気|steam
+十二軒|twelve (buildings)
+松の湯|Matsunoyu, "Pine Bath"
+廃業|going out of business
+転機|turning point
+二年前|two years ago
+井戸水|well water
+営業|being open for business
+三日間|three days
+千人|a thousand people
+機|(を機に) taking the chance
+通い始めた|started coming regularly
+落語|comic storytelling
+開かれる|to be held (開く)
+風呂|bath
+他人|someone else, a stranger
+八十二歳|eighty-two years old
+湯加減|temperature of the bath
+言い合える|can say to each other
+気軽|(気軽に) without ceremony
+人見知り|being shy with strangers
+よさ|good point
+訳せない|can't be translated (訳す)
+訳して|translate (訳す)
+訳す|to translate
+訳さなかった|didn't translate (訳す)
+訳しにくい|hard to translate
+翻訳者|translator
+親しく|in a friendly way (親しい)
+共通|in common
+別れ|parting, goodbye
+埋めたくなかった|didn't want to fill (埋める)
+閉じて|closing (閉じる)
+お勧め|recommending
+勧めて|recommending (勧める)
+筆者|the writer
+給食費|school lunch fees
+給食|school lunch
+寄せられた|sent in (寄せる)
+要望|request
+波紋|ripples; a stir
+金|money
+礼|thanks
+理屈|logic, reasoning
+一見|at first glance
+筋|(筋が通る) to be logical
+だが|but, however
+売り手|seller
+向けられた|aimed at (向ける)
+向けさせる|to make turn towards
+命|life
+由来|origin
+本末|(本末転倒) getting things back to front
+転倒|(本末転倒) getting things back to front
+途端|(途端に) the moment that
+当の|the very one in question
+児童|schoolchild
+校庭|playground
+大根|Japanese radish
+号令|order, command
+強制|forcing
+効用|benefit
+繰り上げる|to move earlier
+示された|was shown, was announced (示す)
+示した|showed (示す)
+噴出|bursting out
+誰もが|everyone
+身構えた|braced oneself (身構える)
+蓋|lid
+歓迎|welcome
+二次会|the second party of the evening
+自ら|oneself, of one's own accord
+時刻表|timetable
+動かしがたい|immovable
+鉄道員|railway worker
+名残|(名残を惜しむ) be sad to part
+惜しむ|to be sad to lose, to grudge
+惜しんで|grudging (惜しむ)
+惜しい|a pity
+恋人たち|lovers
+貸し合う|to lend each other
+慈しむ|to cherish
+無限|(無限に) endlessly
+生まれまい|would not be born
+早まった|moved earlier (早まる)
+隠居|being retired (old-fashioned)
+役|(役に立つ) use
+立秋|first day of autumn, in early August
+盛り|height, peak
+二十四節気|the 24 solar terms of the old calendar
+二十四|twenty-four
+基づき|(に基づき) based on
+基づいて|(に基づく) based on
+実感|what you really feel
+ずれ|gap, mismatch
+こよなく|beyond measure (literary)
+愛する|to love
+探し始める|to begin to look for
+夕暮れ|dusk
+澄ませよ|(耳を澄ませよ) listen closely!
+温度計|thermometer
+予感|feeling that something is coming
+持ち合わせて|having on hand
+今宵|this evening (literary)
+猛暑|fierce heat
+かすか|faint
+変わり目|turning point, change
+気づきます|notice (気づく)
+気づきません|don't notice (気づく)
+店先|shop front
+恥ずかしながら|I'm ashamed to say
+カレンダー|calendar
+正確さ|accuracy
+熊|bear
+境界線|boundary line
+境界|boundary
+人里|where people live
+出没|appearing now and then
+絶たない|(後を絶たない) keep on happening
+実り|crop, harvest
+一因|one cause
+そろえる|(口をそろえる) to say the same
+着目|paying attention to
+里山|hills and woods looked after by villagers
+集落|village, settlement
+奥山|deep mountains
+薪|firewood
+刈る|to cut, to mow
+刈り|cutting (刈る)
+刈って|cutting (刈る)
+見通し|view, visibility
+一帯|whole area
+期せず|(期せずして) without intending it
+緩衝|(緩衝地帯) buffer
+地帯|zone
+過疎化|people leaving the countryside
+荒れ|running wild (荒れる)
+藪|thicket
+軒先|edge of the eaves
+柿|persimmon
+駆除|getting rid of (pests, animals)
+是非|rights and wrongs
+引き直す|to draw again
+手間|time and trouble
+堂々巡り|going round in circles
+終わりかねない|could well end in
+野生|wild
+互い|each other
+領域|territory, area
+尊重|respect
+負担|burden
+公平|fair
+一概|(一概には言えない) can't say across the board
+実態|the actual situation
+先決|the first thing to settle
+作り直す|to make again
+賭け|gamble
+百二十年|120 years
+豆腐店|tofu shop
+貼り出した|put up (a notice)
+不問|no questions asked
+四代目|fourth generation
+欠けて|lacking (欠ける)
+継ぐ|to take over, to inherit
+二十七件|twenty-seven (cases)
+上った|came to (a number) (上る)
+銀行員|bank employee
+問われ|being asked (問う)
+問われる|to be asked; to be what matters
+修業|training in a craft
+水加減|amount of water
+ごと|(ごとに) every, each
+控えめ|modest
+評|verdict, comment
+先代|the one before, previous head
+安定|stability
+踏み切れません|can't take the plunge
+教師|teacher
+受け継がれた|was handed on (受け継ぐ)
+十代|one's teens
+十年後|ten years later
+絵空事|something far-fetched
+ひとたび|once (literary)
+網|net
+放たれた|released (放つ)
+事業者|business, operator
+もが|(までもが) even
+硬貨|coin
+裏表|both sides, front and back
+調停|settling a dispute
+黄ばみ|turning yellow
+七十五日|seventy-five days
+絶えた|died out (絶える)
+生きて|living (生きる)
+赦し|forgiveness
+せねば|(せねばならない) must do
+残すべき|should leave, should keep
+一律|(一律に) the same for everyone
+かかりすぎる|to cost or take too much
+裁判所|court of law
+市立|run by the city
+建て替え|rebuilding
+めぐり|(をめぐり) over, concerning
+紛糾|becoming heated and tangled
+蔵書|collection of books
+空間|space
+カフェ|café
+会議室|meeting room
+充てる|to set aside for
+貸し出し|loan, lending
+八割|eighty per cent
+盾|shield
+対し|(に対し) in reply to, against
+後方|the back
+挙げた|raised (a hand) (挙げる)
+挙げられる|(やり玉に挙げられる) to be singled out
+救われた|was saved (救う)
+静まり|falling quiet (静まる)
+真っ先|(真っ先に) first of all
+処分|disposal
+豊富|plentiful
+場|place, occasion
+公共|public
+運営|running, management
+三倍|three times
+千年|a thousand years
+平安|the Heian period (794 to 1185)
+既|(既に) already
+略す|to shorten
+苦言|frank criticism
+記されて|written down (記す)
+ら|the sound "ra"
+抜き|leaving out
+やり玉|(やり玉に挙げる) to single out for blame
+言語学|linguistics
+見地|point of view
+合理的|rational
+可能|possible; "can do"
+受け身|the passive
+三役|three roles
+課されて|given as a duty (課す)
+衣服|clothing
+否|(か否か) or not
+規範|norm, standard
+便り|letter, news
+受け止めて|taking, responding to (受け止める)
+表現|expression
+失われる|to be lost
+
+// Kana words that mean something else in these sentences
+おらず|not having, not being there (おる, formal いる)
+させる|to make or let someone do
+させれば|if you make it do
+しなかった|didn't do (する)
+しなくて|not having to do (する)
+たって|(time) having passed (たつ)
+たとえて|comparing to (たとえる)
+でなくて|not being
+のせたら|once you've put on top (のせる)
+のせる|to put on top
+ひそめて|(息をひそめる) holding one's breath
+ふと|suddenly, by chance
+つけました|gave (a name) (つける)
+いなく|(いなくなる) go missing
+当てた|guessed right (当てる)
+アカリ|Akari (a name; also "light")
+アカリさん|Akari
+運転士|train driver
+虹色|rainbow colours
+開かれた|was held (開く)
+人たち|people
+三百人|three hundred people
+旗|flag
+プライドパレード|Pride parade
+ずれる|to be slightly off, out of place
+配偶者|spouse, husband or wife
+無難|safe, unlikely to offend
+二語|two words
+である|is (formal writing)
+一瞬|for a moment
+お二人|the two of you, the couple (polite)
+恋人同士|a couple, two people in love
+お連れ合い|husband, wife or partner (polite)
+心がけて|makes a point of (心がける)
+難点|drawback
+古風|old-fashioned
+確実|certain, sure
+間取り|layout (of a flat)
+混同|mixing up, confusing
+常|always (常に)
+合わせる|to match, go along with
+良かった|was good
+言語|language
+問わない|regardless of (問う)
+親しい|close, familiar
+結婚相手|the person someone is married to
+メッセージ|message
+令和元年度|the 2019 financial year, the first of Reiwa
+実際|in practice (実際に)
+接して|treat, deal with (接する)
+美容院|hair salon
