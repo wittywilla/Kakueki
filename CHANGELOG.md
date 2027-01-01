@@ -1,5 +1,9 @@
 # Changelog
 
+## Next
+
+- **Say this** tells you what to do when the microphone is blocked, including inside another app's browser, and wakes up more reliably in Safari.
+
 ## 0.1.0-alpha
 
 The first version for people to try.
