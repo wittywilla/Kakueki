@@ -3,11 +3,13 @@ package app.kakueki.client
 import android.annotation.SuppressLint
 import android.app.Activity.RESULT_OK
 import android.content.Intent
+import android.content.res.AssetManager
 import android.graphics.Color
 import android.net.Uri
 import android.net.http.SslError
 import android.util.Base64
 import android.webkit.CookieManager
+import android.webkit.JavascriptInterface
 import android.webkit.PermissionRequest
 import android.webkit.RenderProcessGoneDetail
 import android.webkit.SslErrorHandler
@@ -26,9 +28,10 @@ import java.net.HttpURLConnection
 import java.net.URL
 import kotlin.concurrent.thread
 
-/** Kakueki itself, from the person's own server. This page can't ask the app for anything except to change server. */
+/** Kakueki itself, from the files inside the app or from a server. Either can ask to change server, and only the first can ask for anything more: to save a file. */
 @SuppressLint("SetJavaScriptEnabled")
 class StationPage(private val app: MainActivity, private val server: Server) {
+    private val inside = if (server === Server.inside) Inside { app.assets.open("inside/$it", AssetManager.ACCESS_RANDOM) } else null
     private var left = false // for the other screen, so anything that arrives late is ignored
 
     val web = WebView(app).apply {
@@ -40,8 +43,10 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             allowContentAccess = false
             setGeolocationEnabled(false)
             // client/stores.js reads the store, and client/app.js the last part.
-            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) KakuekiClient/1"
+            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1"
+            blockNetworkLoads = inside != null
         }
+        if (mayKeep(server)) addJavascriptInterface(Files(), "KakuekiFiles")
         CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
         webViewClient = Travel()
         webChromeClient = Asks()
@@ -75,7 +80,24 @@ class StationPage(private val app: MainActivity, private val server: Server) {
         }
     }
 
+    private inner class Files {
+        @JavascriptInterface
+        fun save(name: String, text: String) { web.post { if (!left && server.owns(web.url)) app.keep(name, text) } }
+    }
+
     private inner class Travel : WebViewClient() {
+        // Every request from the course inside is answered here, so nothing is fetched. A server's page can't ask for the course's address at all.
+        override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
+            val url = request.url.toString()
+            val a = when {
+                request.url.scheme == "data" -> return null
+                inside != null -> inside.answer(request.method, url, request.requestHeaders.entries.firstOrNull { it.key.equals("Range", true) }?.value)
+                Server.inside.sharesHost(url) -> Inside.refused()
+                else -> return null
+            }
+            return WebResourceResponse(a.type, a.charset, a.status, a.why, a.headers - "Content-Length", a.body) // the web view adds the length itself, and two would be read as "100, 100"
+        }
+
         override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
             val url = request.url.toString()
             when {
@@ -166,6 +188,9 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     }
 
     companion object {
+        /** Only the app's own course may save files. */
+        fun mayKeep(server: Server) = server === Server.inside
+
         fun mayListen(server: Server, origin: String, wants: Array<String>) = server.owns(origin.trimEnd('/') + if (server.isDemo) "/demo/" else "/") && wants.contentEquals(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE))
 
         fun unpack(url: String): ByteArray {

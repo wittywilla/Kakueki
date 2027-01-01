@@ -37,13 +37,14 @@ class ConnectPage(private val app: MainActivity, private val server: Server?, pr
 
     private fun answer(id: Int, what: String, url: String) {
         when (what) {
-            "start" -> reply(id, mapOf("server" to server?.url.orEmpty(), "why" to why.orEmpty(), "camera" to app.camera, "needsHttps" to true))
+            "start" -> reply(id, mapOf("edition" to BuildConfig.EDITION, "inside" to FULL, "server" to server?.url.orEmpty(), "why" to why.orEmpty(), "camera" to app.camera, "needsHttps" to true))
             "check" -> {
                 val at = Server.of(url) ?: return reply(id, mapOf("failed" to "insecure"))
                 val online = app.online
                 thread { reply(id, Checker.check(at, online)) }
             }
             "open" -> Server.of(url)?.let(app::open)
+            "inside" -> if (FULL) app.open(Server.inside)
             "demo" -> app.open(Server.demo)
             "browse" -> if (url.startsWith("https://")) app.browse(url)
             "scan" -> app.scan { reply(id, mapOf("text" to it)) }

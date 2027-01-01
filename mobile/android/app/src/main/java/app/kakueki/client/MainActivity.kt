@@ -3,6 +3,7 @@ package app.kakueki.client
 import android.content.Intent
 import android.content.pm.PackageManager
 import android.content.res.ColorStateList
+import android.content.res.Configuration
 import android.graphics.Color
 import android.net.ConnectivityManager
 import android.os.Build
@@ -13,6 +14,7 @@ import android.view.View
 import android.view.ViewGroup.LayoutParams.MATCH_PARENT
 import android.view.ViewGroup.LayoutParams.WRAP_CONTENT
 import android.webkit.CookieManager
+import android.webkit.MimeTypeMap
 import android.webkit.WebView
 import android.widget.Button
 import android.widget.FrameLayout
@@ -22,6 +24,7 @@ import android.widget.ProgressBar
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
+import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
 import androidx.activity.result.contract.ActivityResultContracts.RequestPermission
 import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
@@ -33,8 +36,13 @@ import androidx.core.view.WindowCompat
 import androidx.core.view.WindowInsetsCompat
 import com.journeyapps.barcodescanner.ScanContract
 import com.journeyapps.barcodescanner.ScanOptions
+import java.io.File
+import kotlin.concurrent.thread
 
-/** Shows the server, or the screen for choosing one. Each has a web view of its own, and only the second can ask the app for anything. */
+/** The full app has the whole course inside. Kakueki Lite always needs a server. */
+const val FULL = BuildConfig.EDITION == "full"
+
+/** Shows the course inside the app, a server, or the screen for choosing one. Each has a web view of its own, which decides what it may ask the app for. */
 class MainActivity : ComponentActivity() {
     private lateinit var root: FrameLayout
     private lateinit var content: LinearLayout
@@ -43,15 +51,21 @@ class MainActivity : ComponentActivity() {
     private var web: WebView? = null
     private var waiting: View? = null
     private var choosing = false
+    private var above = Color.BLACK // the colours behind the system bars
+    private var below = Color.BLACK
+    private var look: (() -> Unit)? = null
 
     private val saved by lazy { getSharedPreferences("kakueki", MODE_PRIVATE) }
     var server: Server?
         get() = Server.of(saved.getString("server", null))
         private set(value) = saved.edit { putString("server", value?.url) }
 
+    /** What to show when nobody has asked for anything else. Null means it's time to choose. */
+    private val home get() = server ?: Server.inside.takeIf { FULL }
+
     private val back = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() {
-            if (choosing) server?.let(::open) else web?.goBack()
+            if (choosing) home?.let(::open) else web?.goBack()
             steps()
         }
     }
@@ -64,8 +78,21 @@ class MainActivity : ComponentActivity() {
     private val listener = registerForActivityResult(RequestPermission()) { onListen?.invoke(it); onListen = null }
     private val asker = registerForActivityResult(StartActivityForResult()) { r -> onResult?.also { onResult = null }?.invoke(r.resultCode, r.data) }
 
+    // The text waits in a file, because Android may close us while the person is choosing where to put it.
+    private val kept by lazy { File(cacheDir, "keep") }
+    private val keeper = registerForActivityResult(StartActivityForResult()) { r ->
+        val to = r.data?.data
+        if (r.resultCode != RESULT_OK || to == null) kept.delete()
+        else thread {
+            val saved = runCatching { contentResolver.openOutputStream(to, "wt")!!.use { out -> kept.inputStream().use { it.copyTo(out) } } }.isSuccess
+            kept.delete()
+            runOnUiThread { say(if (saved) R.string.saved else R.string.not_kept) }
+        }
+    }
+
     override fun onCreate(savedInstanceState: Bundle?) {
-        enableEdgeToEdge()
+        // Whenever the theme changes, Android asks again whether the bars need light icons. That depends on the page behind them, not on the theme.
+        enableEdgeToEdge(SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { isDark(above) }, SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT) { isDark(below) })
         super.onCreate(savedInstanceState)
         if (BuildConfig.DEBUG) WebView.setWebContentsDebuggingEnabled(true)
         root = FrameLayout(this)
@@ -87,13 +114,20 @@ class MainActivity : ComponentActivity() {
             WindowInsetsCompat.CONSUMED
         }
         onBackPressedDispatcher.addCallback(this, back)
-        val saved = server
-        if (saved != null && intent.action != CHANGE) open(saved) else choose()
+        val here = home
+        // When Android brings us back after closing us, the shortcut that started us is old news.
+        if (here != null && (intent.action != CHANGE || savedInstanceState != null)) open(here) else choose()
     }
 
     override fun onNewIntent(intent: Intent) {
         super.onNewIntent(intent)
         if (intent.action == CHANGE) choose()
+    }
+
+    // The page may be about to change its colours.
+    override fun onConfigurationChanged(newConfig: Configuration) {
+        super.onConfigurationChanged(newConfig)
+        look?.let { root.postDelayed(it, 350) }
     }
 
     override fun onStop() {
@@ -107,7 +141,7 @@ class MainActivity : ComponentActivity() {
     }
 
     fun open(next: Server) {
-        server = next
+        server = next.takeIf { it !== Server.inside }
         choosing = false
         clear()
         if (next.isDemo) {
@@ -139,7 +173,7 @@ class MainActivity : ComponentActivity() {
         choosing = true
         clear()
         show(ConnectPage(this, server, why).web)
-        steps(why == null && server != null)
+        steps(why == null && home != null)
     }
 
     private fun show(next: WebView) {
@@ -153,6 +187,7 @@ class MainActivity : ComponentActivity() {
     private fun clear() {
         arrived()
         content.removeAllViews()
+        look = null
         web?.destroy()
         web = null
     }
@@ -166,13 +201,17 @@ class MainActivity : ComponentActivity() {
     /** Whether the back button has anywhere to go inside the app. */
     fun steps(can: Boolean = if (choosing) back.isEnabled else web?.canGoBack() == true) { back.isEnabled = can }
 
+    private fun isDark(colour: Int) = ColorUtils.calculateLuminance(colour) <= 0.4
+
     fun paint(above: Int, sides: Int, below: Int) {
+        this.above = above
+        this.below = below
         top.setBackgroundColor(above)
         root.setBackgroundColor(sides)
         bottom.setBackgroundColor(below)
         WindowCompat.getInsetsController(window, root).apply {
-            isAppearanceLightStatusBars = ColorUtils.calculateLuminance(above) > 0.4
-            isAppearanceLightNavigationBars = ColorUtils.calculateLuminance(below) > 0.4
+            isAppearanceLightStatusBars = !isDark(above)
+            isAppearanceLightNavigationBars = !isDark(below)
         }
     }
 
@@ -204,10 +243,19 @@ class MainActivity : ComponentActivity() {
         return runCatching { asker.launch(intent) }.onFailure { onResult = null; say(R.string.no_app) }.isSuccess
     }
 
+    /** Asks where to save a file, and puts it there. */
+    fun keep(name: String, text: String) {
+        val type = MimeTypeMap.getSingleton().getMimeTypeFromExtension(name.substringAfterLast('.', "").lowercase()) ?: "application/octet-stream"
+        val ask = Intent(Intent.ACTION_CREATE_DOCUMENT).addCategory(Intent.CATEGORY_OPENABLE).setType(type).putExtra(Intent.EXTRA_TITLE, name.substringAfterLast('/'))
+        if (runCatching { kept.writeText(text) }.isFailure) return say(R.string.not_kept)
+        runCatching { keeper.launch(ask) }.onFailure { kept.delete(); say(R.string.no_app) }
+    }
+
     fun say(text: Int) = Toast.makeText(this, text, Toast.LENGTH_LONG).show()
 
     /** Runs on every touch, a moment later, because changing the theme doesn't tell anyone. */
     fun watch(web: WebView, look: () -> Unit) {
+        this.look = look
         @Suppress("ClickableViewAccessibility")
         web.setOnTouchListener { v, e -> if (e.action == MotionEvent.ACTION_UP) v.postDelayed(look, 350); false }
     }
