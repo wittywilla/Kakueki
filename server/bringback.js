@@ -14,7 +14,8 @@ export function createBringBack({ db, tx, Fail }) {
   }
   // An id can be used again after someone leaves, so it's only the same person if their account was made at the same moment too.
   const here = u => db.prepare('SELECT * FROM users WHERE id=? AND created=?').get(u.id, u.created);
-  const free = name => { const taken = n => db.prepare('SELECT 1 FROM users WHERE name=?').get(n); let n = name, i = 2; while (taken(n)) n = `${name} ${i++}`; return n; };
+  // A name can't be longer than 40, or its owner couldn't sign in.
+  const free = name => { const taken = n => db.prepare('SELECT 1 FROM users WHERE name=?').get(n); let n = name, i = 2; while (taken(n)) { const end = ` ${i++}`; n = name.slice(0, 40 - end.length).replace(/[\ud800-\udbff]$/, '').trimEnd() + end; } return n; };
   return {
     // name: what they'd be called here. It only differs from "was" if they've changed it, or somebody else has taken it since.
     people(path) {
