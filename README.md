@@ -21,16 +21,28 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 
 <table>
   <tr>
-    <td><img src="docs/images/home.webp" width="195" alt="The map: Mike says hello above today's stop and a departure board of reviews, lessons and stories"></td>
-    <td><img src="docs/images/manga.webp" width="195" alt="A four-panel manga about looking for Mike"></td>
-    <td><img src="docs/images/quest.webp" width="195" alt="An animated quest: Mike outside a convenience store"></td>
-    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first stroke of the hiragana え shown"></td>
+    <td><img src="docs/images/home.webp" width="195" alt="The map: Mike and the cat train on the platform, with today's trip planned below"></td>
+    <td><img src="docs/images/manga.webp" width="195" alt="A manga in a lift: one person asks which floor, the other asks for the fifth"></td>
+    <td><img src="docs/images/quest.webp" width="195" alt="An animated quest: Mike outside a convenience store by the sea"></td>
+    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first stroke of the hiragana う shown"></td>
   </tr>
   <tr>
     <td align="center">Your map</td>
     <td align="center">Manga</td>
     <td align="center">Side quests</td>
     <td align="center">Writing</td>
+  </tr>
+  <tr>
+    <td><img src="docs/images/card.webp" width="195" alt="The NyaPass card, ready to drag up to the reader"></td>
+    <td><img src="docs/images/talk.webp" width="195" alt="A conversation about meeting someone new, in a park with cherry trees"></td>
+    <td><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a bear on air in a tiny studio"></td>
+    <td><img src="docs/images/news.webp" width="195" alt="Ekimae Shimbun: an article about a bakery that opens early"></td>
+  </tr>
+  <tr>
+    <td align="center">Your card</td>
+    <td align="center">Conversations</td>
+    <td align="center">Radio</td>
+    <td align="center">Newspaper</td>
   </tr>
 </table>
 
@@ -41,6 +53,7 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 | **Lessons** | 4,037 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
 | **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
 | **Reading** | 34 stories, 150 manga, 32 side quests, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
+| **Listening and speaking** | 208 conversations to take part in, 37 radio programmes, and **Say this**, which tells you how clear you were. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
 | **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
@@ -63,7 +76,7 @@ docker compose up -d --build
 
 ## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> 駅長室 · Run it your way
 
-<img src="docs/images/server-overview.webp" width="820" alt="The server page, with tabs for lessons, updates, people, backups, reports and the log">
+<img src="docs/images/server-overview.webp" width="820" alt="The server page, with tabs for lessons, connecting devices, updates, people, backups, reports and the log">
 
 Whoever makes the first account owns the server, and gets a page for looking after it:
 
