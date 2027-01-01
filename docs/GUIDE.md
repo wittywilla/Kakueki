@@ -111,10 +111,13 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 
 <img src="images/story.webp" width="260" align="right" alt="A story about a hungry bear, with furigana above the kanji and underlined words">
 
-Open **Read** for four kinds of thing:
+Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
-- **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
+- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
+- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen at normal speed or slower, answer two or three questions, then read the script if you like.
+- **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
+- **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
@@ -251,6 +254,18 @@ Your report goes to **the owner of your server**. You can include technical deta
 The owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
 
 <br clear="right">
+
+## When to find a tutor
+
+AI wrote Kakueki's lessons, and no native speaker has checked them yet. They're still good practice, but some things may be wrong or sound unnatural.
+
+Work with a tutor as well when you reach N2 or N1, or sooner if you can. A tutor can tell you:
+
+- whether you sound natural, and polite enough for who you're talking to
+- which of two correct sentences someone would really say
+- what's holding back your pronunciation and pitch
+
+Plenty of online platforms offer one-to-one lessons. Take your Kakueki conversations, newspaper topics and tricky words along as things to talk about.
 
 ## Common questions
 

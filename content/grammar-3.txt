@@ -137,7 +137,7 @@ This is a habit you've chosen and stick to. ことにする is the moment you de
 - 夜[よる] は コーヒー を {飲[の]まない} こと に して いる 。|I don't let myself drink coffee at night.|飲[の]み,飲[の]んで,飲[の]もう
 @ 決して〜ない|Never; not at all
 This is a firm "no" or a serious promise, and it always needs a negative at the end. 全然 is about how much. 決して is about how determined or certain you are.
-- この こと は {決[けっ]して} 忘[わす]れません 。|I'll never forget this.|必[かなら]ず,ぜひ,きっと
+- この こと は {決[けっ]して} 忘[わす]れません 。|I'll never forget this.|必[かなら]ず,ぜひ,たとえ
 - 彼[かれ] は 決[けっ]して 悪[わる]い 人[ひと] で は {ない} 。|He's not a bad person at all.|ある,あった,いる
 @ って・んだって|They said; I hear…
 In relaxed speech, って stands in for と, という and は. んだって passes on something you've heard, and if your voice goes up at the end you're checking whether it's true. Avoid it in writing and with people above you. そうです and とのことです are safer there.
@@ -210,7 +210,7 @@ Something unexpected happens straight away. You're watching it happen, so you ca
 @ ものだから|Because… (I couldn't help it)
 You're explaining that something was out of your hands, which makes it great for apologies. You can't follow it with an order or an invitation. In casual speech it's もんだから.
 - 道[みち] が 込[こ]んで いた {もの だ から} 、 遅[おく]れて しまいました 。|I'm sorry I'm late. The traffic was terrible.|こと だ から,ほど だ から,つもり だ から
-- 子供[こども] が 急[きゅう] に 熱[ねつ] を 出[だ]した {もの です から} 、 今日[きょう] は 休[やす]ませて ください 。|My child's suddenly come down with a fever, so could I take today off, please?|つもり です から,ほど です から,ほう です から
+- 子供[こども] が 急[きゅう] に 熱[ねつ] を 出[だ]した {もの です から} 、 今日[きょう] は 会社[かいしゃ] を 休[やす]みました 。|My child suddenly came down with a fever, so I took today off work.|つもり です から,ほど です から,ほう です から
 @ に限る|There's nothing better than…
 Put this after a dictionary form or a noun to say what you think is best. It's only your opinion, so it doesn't suit neutral advice, such as what a doctor tells you.
 - 風邪[かぜ] を 引[ひ]いた とき は 、 温[あたた]かい スープ {に 限[かぎ]る} 。|When you have a cold, nothing beats hot soup.|を 限[かぎ]る,へ 限[かぎ]る,が 限[かぎ]る
@@ -222,7 +222,7 @@ Do something before things change, usually for the worse. Japanese uses the な�
 @ たところ|When I did…, I found out…
 You tried something, and this is what you found out. It's a little formal and works nicely in reports. The second half has to be a discovery, not the next step in your plan.
 - 先生[せんせい] に {聞[き]いた} ところ 、 テスト は 来週[らいしゅう] だ と いう こと だった 。|I asked the teacher, and it turns out the test is next week.|聞[き]き,聞[き]いて,聞[き]こう
-- 駅[えき] に 電話[でんわ] し {た ところ} 、 財布[さいふ] が 見[み]つかった 。|I rang the station, and it turned out they'd found my wallet.|て ところ,よう ところ,た とおり に
+- 駅[えき] に 電話[でんわ] し {た ところ} 、 財布[さいふ] は 届[とど]いて いる と の こと だった 。|I rang the station, and it turned out my wallet had been handed in.|て ところ,よう ところ,た とおり に
 @ ところだった|Nearly did…
 Phew, that was close! It often comes with もう少しで or 危なく, and it follows a dictionary form or a ない form. Compare 食べるところだ, which just means "about to eat".
 - もう 少[すこ]し で 電車[でんしゃ] に {乗[の]り遅[おく]れる} ところ だった 。|I nearly missed the train.|乗[の]り遅[おく]れて,乗[の]り遅[おく]れ,乗[の]り遅[おく]れよう
@@ -285,7 +285,7 @@ This is the reason, and no other. It's often a positive or surprising one, and t
 - 難[むずか]しい {から こそ} 、 やって みたい 。|The fact that it's hard is exactly why I want to try it.|こそ から,から しか,から ほど
 @ とても〜ない|Can't possibly
 When とても comes before "can't", it stops meaning "very" and means "no matter how hard you try". You're saying it's out of the question. 到底 is close, but stiffer.
-- こんな 難[むずか]しい 仕事[しごと] は 、 私[わたし] に は {とても} できない 。|I couldn't possibly do a job as hard as this.|ぜひ,たとえ,まるで
+- こんな 難[むずか]しい 仕事[しごと] は 、 私[わたし] に は {とても} できない 。|I couldn't possibly do a job as hard as this.|ぜひ,たとえ,もし
 - 一日[いちにち] で は 、 とても 全部[ぜんぶ] {覚[おぼ]えられない} 。|There's no way I can learn all this in a day.|覚[おぼ]えられる,覚[おぼ]えよう,覚[おぼ]えて いる
 @ ついでに|While you're doing that anyway
 You're doing one thing anyway, so you fit in something smaller too. The main thing comes first: 買い物のついでに. ながら is for doing two things at the very same time, and ついでに isn't.
@@ -301,7 +301,7 @@ It's like のに, but you're having a go at someone, so both halves are about th
 - 子供[こども] の {くせ に} 、 生意気[なまいき]な こと を 言[い]う な 。|Don't be so cheeky. You're only a kid!|ついで に,とおり に,たび に
 @ めったに〜ない|Hardly ever
 Something almost never happens, and you always need a negative at the end. ほとんど〜ない can be about amounts as well, but めったに is only about how often. Before a noun, めったにない means "rare".
-- 父[ちち] は {めったに} 怒[おこ]らない 。|My father hardly ever gets angry.|ぜひ,たとえ,まるで
+- 父[ちち] は {めったに} 怒[おこ]らない 。|My father hardly ever gets angry.|ぜひ,たとえ,もし
 - この 町[まち] で は 、 雪[ゆき] は めったに {降[ふ]らない} 。|It hardly ever snows in this town.|降[ふ]る,降[ふ]った,降[ふ]ろう
 @ にしては|For a…, considering it's…
 Knowing one fact, you'd have expected something different. It goes straight after nouns and plain verbs. わりに needs の after a noun, and goes with things you can have more or less of, such as 高い or 年齢.
@@ -394,7 +394,7 @@ Say how long it's been, then ぶり. Something finally happens again, and usuall
 @ まで (even)|Even (it's gone that far)
 You're surprised it's gone this far: other people are one thing, but even you? さえ is often about the bare minimum, while まで is about how far things have spread.
 - 一番[いちばん] の 友達[ともだち] {まで} 私[わたし] を 疑[うたが]って いる 。|Even my best friend thinks I did it.|しか,ほど,ばかり に
-- 風[かぜ] が 強[つよ]い のに 、 雪[ゆき] {まで} 降[ふ]って きた 。|As if the wind wasn't bad enough, now it's snowing too.|しか,ほど,を
+- 風[かぜ] が 強[つよ]い 上[うえ] に 、 雪[ゆき] {まで} 降[ふ]って きた 。|As if the wind wasn't bad enough, now it's snowing too.|しか,ほど,を
 @ というより|More… than…
 There's a better word for it, so you correct yourself. You're choosing the right description, not comparing two things. むしろ often comes next.
 - 彼[かれ] は 先生[せんせい] {と いう より} 、 友達[ともだち] の よう だ 。|He's more like a friend than a teacher.|と いう と,に つれて,と ともに
@@ -414,7 +414,7 @@ It's just a hunch, and you can't prove it. It's softer than と思う, so it's h
 @ っけ|What was it again?
 You knew it once, or you should know it, and now it's slipped your mind. You can say it to yourself too. After nouns and な-adjectives it's だっけ or だったっけ, and でしたっけ keeps it polite.
 - あの 人[ひと] の 名前[なまえ] は 何[なん] {だっけ} 。|What was that person's name again?|だほど,だもの,だのに
-- 会議[かいぎ] は 何時[なんじ] から {でした っけ} 。|What time did the meeting start again?|でした もの,です のに,でした ほど
+- 会議[かいぎ] は 何時[なんじ] から {でした っけ} 。|What time does the meeting start again?|でした もの,です のに,でした ほど
 @ しかない|All you can do is…
 There's only one option left, so you may as well accept it. It follows the dictionary form. After a noun, しかない just means that's all you have. ほかない says the same thing more stiffly.
 - 終電[しゅうでん] が ない から 、 {歩[ある]く} しか ない 。|The last train's gone, so we'll just have to walk.|歩[ある]き,歩[ある]いて,歩[ある]こう

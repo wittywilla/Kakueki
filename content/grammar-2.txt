@@ -168,7 +168,7 @@ Use the て-form or a noun + 以来. Things have been this way from then until n
 - 日本[にほん] に {来[き]て 以来[いらい]} 、 一度[いちど] も 国[くに] に 帰[かえ]って いない 。|I haven't been home once since I came to Japan.|来[く]る 次第[しだい],来[く]る 最中[さいちゅう],来[き]た とたん
 - 卒業[そつぎょう] {以来[いらい]} 、 彼女[かのじょ] に は 会[あ]って いない 。|I haven't seen her since we graduated.|次第[しだい],抜[ぬ]き に,の 末[すえ] に
 @ てからでないと|Not until after
-Use the て-form + からでないと or からでなければ. You have to finish the first thing, or the second can't happen. The sentence always ends with something you can't or mustn't do, like できない or だめだ.
+Use the て-form + からでないと or からでなければ. You have to finish the first thing, or the second can't happen. The sentence ends with something you can't or mustn't do, or with the trouble that would follow, like できない, だめだ or 困る.
 - 実物[じつぶつ] を {見[み]て から で ない と} 、 買[か]う か どう か 決[き]められない 。|I can't decide whether to buy it until I've seen it for real.|見[み]た とたん に,見[み]る に は,見[み] 次第[しだい]
 - 手[て] を {洗[あら]って から で なければ} 、 食[た]べて は いけません 。|You can't eat until you've washed your hands.|洗[あら]った ばかり に,洗[あら]った うえ に,洗[あら]い つつ も
 @ ないことには|Nothing can happen until…
@@ -324,7 +324,7 @@ Put an adjective or たい into the て-form and add たまらない. The feelin
 - 今日[きょう] は {暑[あつ]くて たまらない} 。|I can't stand how hot it is today.|暑[あつ]く かねない,暑[あつ]い っこない,暑[あつ]く がたい
 - 一人[ひとり] で 外国[がいこく] に 来[き]た ばかり の ころ は 、 {寂[さび]しくて たまらなかった} 。|When I first came abroad on my own, I was unbearably lonely.|寂[さび]しく かねなかった,寂[さび]しい っこなかった,寂[さび]しく がたかった
 @ てならない|Can't stop feeling
-Use it after the て-form with feelings, and with verbs that happen all by themselves, like 思える, 気がする and 思い出される. It's more formal and more private than てたまらない. Don't use it for aches and pains or for simply wanting something.
+Use it after the て-form with feelings, and with verbs that happen all by themselves, like 思える, 気がする and 思い出される. It's more formal and more private than てたまらない. It can follow wants and physical feelings too (会いたくてならない), but for those てたまらない is more common, especially in speech.
 - 息子[むすこ] の 将来[しょうらい] が {心配[しんぱい] で ならない} 。|I can't help worrying about my son's future.|心配[しんぱい] に かねない,心配[しんぱい] に 限[かぎ]る,心配[しんぱい] まで も ない
 - 彼[かれ] が 何[なに]か 隠[かく]して いる {気[き] が して ならない} 。|I can't shake off the feeling that he's hiding something.|気[き] が する もの か,気[き] が し がたい,気[き] が した きり だ
 @ てまで|Even going so far as to

@@ -132,9 +132,9 @@ Words like 今日, 昨日 and 来週 change depending on when you say them, so t
 - 私[わたし] は {毎朝[まいあさ]} 牛乳[ぎゅうにゅう] を 飲[の]みます 。|I drink milk every morning.|毎朝[まいあさ] に,毎朝[まいあさ] を,毎朝[まいあさ] で
 - 三月[さんがつ] {三日[みっか] に} 友達[ともだち] と 会[あ]いました 。|I saw a friend on the third of March.|三日[みっか] を,三日[みっか] で,三日[みっか] へ
 @ どうして〜から|Why? Because…
-どうして is the everyday "why". なぜ is more formal and なんで is casual. To answer, you can just give the reason and put から on the end.
+どうして is the everyday "why". なぜ is more formal and なんで is casual. どうして usually goes with んです: どうして行かないんですか. Asking どうして行きませんか sounds like a question on a test. To answer, you can just give the reason and put から on the end.
 - {どうして} 泣[な]いて いる の 。|Why are you crying?|どれ,だれ,いくら
-- 「 なぜ 食[た]べません か 。 」 「 お腹[なか] が 痛[いた]い です {から} 。 」|"Why aren't you eating?" "Because I've got a stomach ache."|まで,を,より
+- 「 どうして 食[た]べない んです か 。 」 「 お腹[なか] が 痛[いた]い です {から} 。 」|"Why aren't you eating?" "Because I've got a stomach ache."|まで,を,より
 # N4
 @ てある|Has been done (and left that way)
 Someone did this on purpose, and you can still see the result. 窓が開いている just means "the window's open". 窓が開けてある means someone opened it for a reason. The thing usually takes が, even though the verb is one that normally takes を.
@@ -157,7 +157,7 @@ A question word + でも means "any… you like": 誰でも is anyone, どこで
 - 分[わ]からない とき は 、 {いつ でも} 聞[き]いて ください 。|If there's anything you don't understand, ask me any time.|いつ に,いつ が,いつ を
 - これ は 簡単[かんたん] だ から 、 {誰[だれ] でも} できます 。|It's easy, so anyone can do it.|誰[だれ] を,誰[だれ] しか,誰[だれ] に
 @ かもしれない|Might, may
-You're about fifty-fifty, so it's less sure than でしょう. Put it straight after nouns and な-adjectives, with no だ. Friends often just say かも.
+You think it's possible but you really aren't sure, even if the chance is small, so it's less sure than でしょう. Put it straight after nouns and な-adjectives, with no だ. Friends often just say かも.
 - 明日[あした] は 雨[あめ] {かも しれません} 。|It might rain tomorrow.|だ かも しれません,の かも しれません,な かも しれません
 - 電車[でんしゃ] に 間[ま]に合[あ]わない {かも} しれません 。|We might miss the train.|ので,ほど,まで
 @ ようだ|It seems… (from what I can tell)
@@ -349,7 +349,7 @@ This says where you got the information, so the sentence usually ends in そう�
 - ニュース {に よる と} 、 昨日[きのう] 地震[じしん] が あった そう です 。|According to the news, there was an earthquake yesterday.|を よる と,が よる と,で よる と
 - 天気予報[てんきよほう] に よる と 、 週末[しゅうまつ] は {雪[ゆき] だ} そう です 。|The forecast says it's going to snow at the weekend.|雪[ゆき],雪[ゆき] な,雪[ゆき] の
 @ さ|-ness (how high, how heavy)
-This turns an adjective into something you can measure: 高い becomes 高さ, and 便利 becomes 便利さ. いい becomes よさ. You'll also meet み (深み, 楽しみ), but that's more about a feeling and only works with a few words.
+This turns an adjective into something you can measure: 高い becomes 高さ, and 便利 becomes 便利さ. いい becomes よさ. You'll also meet み (深み, 重み), but that's more about a feeling and only works with a few words.
 - この 山[やま] の {高[たか]さ} は どの ぐらい です か 。|How high is this mountain?|高[たか]いさ,高[たか]くさ,高[たか]い
 - 荷物[にもつ] の {重[おも]さ} を 調[しら]べます 。|I'll check how heavy the luggage is.|重[おも]いさ,重[おも]くさ,重[おも]く
 @ がる・たがる|Seem to feel, seem to want

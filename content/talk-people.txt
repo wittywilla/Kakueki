@@ -1,0 +1,38 @@
+// Everyone who speaks in the conversations and on Ekimae Radio.
+// name | English | voice (a letter from CAST in client/cast.js) | face (mike, shiba, rabbit, bear, tanuki, penguin or speaker)
+ミケ | Mike | n | mike
+佐藤 | Satō | B | shiba
+鈴木 | Suzuki | T | rabbit
+ハル | Haru | B | shiba
+メイ | Mei | T | rabbit
+部長 | Your boss | U | bear
+課長 | Your section chief | C | tanuki
+高橋 | Takahashi, a client | P | penguin
+店員 | Shop assistant | T | shiba
+店長 | Manager | U | bear
+店主 | Owner | U | bear
+駅員 | Station staff | B | penguin
+車掌 | Conductor | C | tanuki
+アナウンス | Announcement | P | speaker
+電話 | On the phone | P | speaker
+先生 | Teacher | C | tanuki
+薬剤師 | Pharmacist | P | penguin
+受付 | Reception | T | rabbit
+郵便局員 | Post office clerk | T | rabbit
+お巡りさん | Police officer | U | bear
+隣の人 | Your neighbour | G | rabbit
+大家さん | Your landlord | C | tanuki
+お母さん | Mum | G | rabbit
+おばあさん | Grandmother | G | rabbit
+子供 | Child | T | rabbit
+後輩 | Your junior | T | shiba
+面接官 | Interviewer | U | bear
+司会 | Chairperson | P | penguin
+// Ekimae Radio
+ハナ | Hana, host | T | rabbit
+ゲンさん | Gen, host | C | tanuki
+アオイ | Aoi, weather and news | P | penguin
+山田 | Yamada, listener | B | shiba
+森 | Mori, listener | G | rabbit
+小林 | Kobayashi, guest | U | bear
+アカリ | Akari, a train driver | G | redpanda

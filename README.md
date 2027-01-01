@@ -17,7 +17,7 @@
 A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. You run it on your own computer, and your progress stays there. It's free and open source, with no ads.
 
 > [!NOTE]
-> This is an early test version. The lessons haven't been checked by a native speaker yet, so please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
+> This is an early test version. AI wrote the lessons, and no native speaker has checked them yet. They're still good practice, but from N2 up, work with a tutor as well. Plenty of online platforms offer one-to-one lessons. Please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
 
 <table>
   <tr>
@@ -38,9 +38,9 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 
 | Stop off for | What you'll find |
 |---|---|
-| **Lessons** | 3,995 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
+| **Lessons** | 4,037 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
 | **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
-| **Reading** | 34 stories, 40 manga and 32 side quests. Tap any word to look it up. |
+| **Reading** | 34 stories, 150 manga, 32 side quests, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
 | **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
@@ -91,6 +91,7 @@ Every lesson, story and announcement is read aloud by the same natural voice, on
 Lessons are plain text files, so you can fix a sentence without knowing how to code.
 
 - [Write lessons and stories](docs/CONTENT.md)
+- [How we write about LGBTQ+ people, and who we learned it from](docs/INCLUSION.md)
 - [Change the course without losing anyone's progress](docs/COURSE-UPDATES.md)
 - [How changes travel from testing to a release](docs/RELEASE-CHANNELS.md)
 - [All the documentation](docs/README.md)

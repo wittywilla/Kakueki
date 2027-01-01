@@ -41,7 +41,7 @@ This follows a number or a rough description, in speech or writing. You're makin
 - 私[わたし] の 料理[りょうり] の 腕[うで] は 、 まあまあ {と いった ところ だ} 。|My cooking's all right, I suppose.|の 至[いた]り だ,きわまりない,に かたくない
 @ に至っては|As for … (the worst of the lot)
 This follows a noun. It's mostly written, but people also use it when they're complaining. After a few examples, you single out the most extreme one, usually in dismay.
-- 兄弟[きょうだい] は みな 朝寝坊[あさねぼう] だ 。 弟[おとうと] {に 至[いた]って は} 、 昼[ひる] まで 起[お]きて 来[こ]ない 。|Everyone in that family sleeps late. The youngest brother doesn't even surface until noon.|を もって,を おして,に かけて は
+- 兄弟[きょうだい] は みな 朝寝坊[あさねぼう] だ 。 弟[おとうと] {に 至[いた]って は} 、 昼[ひる] まで 起[お]きて 来[こ]ない 。|My brothers all sleep late. My younger brother doesn't even surface until noon.|を もって,を おして,に かけて は
 - 売[う]り上[あ]げ は 毎年[まいとし] 減[へ]り 、 今年[ことし] {に 至[いた]って は} 去年[きょねん] の 半分[はんぶん] だ 。|Sales have been falling every year, and this year they're down to half of last year's.|を よそ に,を 問[と]わず,に かまけて
 @ に至って|Only when it came to …
 This follows the dictionary form or a noun, often with ようやく or 初めて. It's formal. Things had to get that bad before anyone noticed or did anything.
@@ -390,7 +390,7 @@ Put it after a noun. It's casual, for people or things close to you. You're abou
 @ ともすれば|It's all too easy to
 This is an adverb you'll see with がちだ, やすい or かねない. It's formal, and ともすると means the same. It's for bad habits we slip into without noticing.
 - 忙[いそが]しい と 、 {とも すれば} 健康[けんこう] の こと を 忘[わす]れがち だ 。|When you're busy, it's all too easy to forget about your health.|いっこう に,ひとえ に,なにとぞ
-- 一人[ひとり] で 働[はたら]いて いる と 、 {とも すれば} 考[かんが]え が 狭[せま]く なり やすい 。|When you work alone, it's easy to get stuck in your own way of thinking.|いっこう に,ひとえ に,なにとぞ
+- 一人[ひとり] で 働[はたら]いて いる と 、 {とも すれば} 視野[しや] が 狭[せま]く なり やすい 。|When you work alone, it's easy to get stuck in your own way of thinking.|いっこう に,ひとえ に,なにとぞ
 @ さながら|Just like (something out of …)
 You can put it after a noun, or say さながら〜のようだ. It's literary, and it compares something to a vivid picture, as in 映画さながらの場面, "a scene straight out of a film". In conversation, use まるで or みたい.
 - 本番[ほんばん] {さながら} の 練習[れんしゅう] が 行[おこな]われた 。|They held a practice that was just like the real thing.|おろか,たり とも,まみれ
@@ -465,7 +465,7 @@ At N1 it also follows adjectives and verbs, as in 狭いなりに and 分から�
 - 経験[けいけん] が ない {なり に} 、 彼[かれ] は よく 考[かんが]えて 行動[こうどう] した 。|For someone with no experience, he really thought about what he was doing.|べく,が てら,が 早[はや]いか
 @ ても差し支えない|There's no harm in; you could fairly (say)
 It goes after the て-form, and nouns take でも. It isn't only for giving permission. In writing and formal speech it also backs up an opinion, as in 〜と言っても差し支えない, "it's fair to say". と言っても過言ではない is stronger: "it's no exaggeration to say".
-- この 作品[さくひん] は 、 彼[かれ] の 代表作[だいひょうさく] と 言[い]って {も 差[さ]し支[つか]えない} 。|It's fair to call this his masterpiece.|たえない,かたくない,およばない
+- この 作品[さくひん] は 、 彼[かれ] の 代表作[だいひょうさく] と 言[い]って {も 差[さ]し支[つか]えない} 。|It's fair to call this his signature work.|たえない,かたくない,およばない
 - 会議[かいぎ] の 資料[しりょう] は 、 後日[ごじつ] 提出[ていしゅつ] して {も 差[さ]し支[つか]えありません} 。|You are welcome to submit the meeting papers at a later date.|たえません,かたくありません,およびません
 @ っぱなし|Non-stop; … and just leave it at that
 It goes after the ます-stem. At N1, watch for the less literal uses: 言いっぱなし is saying something and leaving others to deal with it, and 負けっぱなし or 押されっぱなし is an unbroken bad run. It's casual, though you'll see it in newspaper columns too. It works like a noun, so で, の or だ comes next.

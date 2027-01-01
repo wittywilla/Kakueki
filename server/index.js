@@ -7,7 +7,7 @@ import { randomBytes, createHash } from 'node:crypto';
 import { gzipSync } from 'node:zlib';
 import { openDb } from './db.js';
 import { loadContent, pack, CONTENT, LEVELS } from './content.js';
-import { problems, readMoves, applyMoves } from './course.js';
+import { problems, readMoves, applyMoves, spokenIds } from './course.js';
 import { review } from './fsrs.js';
 import { progress } from './progress.js';
 import { findEngines, startEngines } from './engines.js';
@@ -167,7 +167,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       return { wallet: wallet(user.id) };
     },
     'POST /api/scenes': ({ user, body }) => {
-      const q = QUESTS.find(x => x.id === body.id) || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
+      const q = QUESTS.find(x => x.id === body.id) || (spokenIds(content).includes(body.id) && { id: body.id, endings: { done: 1 } }) || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
       tx(() => {
         sql('INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last').run(user.id, q.id, body.ending, Date.now());
         credit(user.id, `scene:${q.id}:${body.ending}`, EARN.ending); if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }
