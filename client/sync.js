@@ -40,7 +40,8 @@ export function syncNow(pressed = false) {
   if (!canSync() || !L) return Promise.resolve(); return busy ??= (async () => {
     clearTimeout(timer); shout(); let wait = OFTEN;
     try {
-      await settled(); const r = await round(api, ask); lately = null; fails = 0; if (r.told) { toast(TOLD[r.told]); await api('sync/link', { link: { told: { why: r.told, at: Date.now() } } }); } if (r.changed || r.lessons) await refresh(!!r.lessons); if (r.apart) dispatchEvent(new Event('kk-apart'));
+      await settled(); const r = await round(api, ask); lately = null; fails = 0; if (r.told) { toast(TOLD[r.told]); await api('sync/link', { link: { told: { why: r.told, at: Date.now() } } }); } if (r.changed || r.lessons) await refresh(!!r.lessons); if (r.told === 'reset' && /^#\/settings/.test(location.hash)) { await loadAll(); dispatchEvent(new Event('kk-line')); const p = document.querySelector('.pts'), n = S.data.wallet.points; if (p) { p.lastChild.textContent = `${n.toLocaleString()} pt`; p.setAttribute('aria-label', `IC card, ${n} points`); } } // the old points would stay at the top
+      if (r.apart) dispatchEvent(new Event('kk-apart'));
     } catch (e) {
       // An ordinary lost connection isn't a problem: everything waits here, and it tries again by itself.
       const kind = e.status === 401 ? 'signin' : e.status === 404 ? 'old' : e.lost ? 'away' : e.status === 423 ? 'locked' : 'other'; lately = { kind, text: e.message }; wait = e.status === 429 ? 60000 : Math.min(600000, 30000 * 2 ** fails++);

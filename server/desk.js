@@ -40,11 +40,11 @@ export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {
     line: { get: (u, key) => get(u, 'line:' + key), keep: (u, key, v) => set(u, 'line:' + key, v) },
     routes: {
       'GET /api/sync': ({ user }) => ({ link: get(user.id, 'link'), waiting: left(device(user.id)), rev: inner.seqNow(), era: user.era || '', mine: mineOf(user), kept: keptOf(user.id) }),
-      'POST /api/sync/link': ({ user, body, token }) => tx(() => { const u = user.id; if (body.link === null) { controls.need(user, token, 'server'); sql('DELETE FROM outbox WHERE user=?').run(u); sql('DELETE FROM following WHERE user=?').run(u); courses.delete(u); return { link: null }; } set(u, 'link', { ...stay(get(u, 'link')), ...body.link }); return { link: get(u, 'link') }; }),
+      'POST /api/sync/link': ({ user, body, token }) => tx(() => { const u = user.id; controls.link(user, token, get(u, 'link'), body.link); if (body.link === null) { sql('DELETE FROM outbox WHERE user=?').run(u); sql('DELETE FROM following WHERE user=?').run(u); courses.delete(u); return { link: null }; } set(u, 'link', { ...stay(get(u, 'link')), ...body.link }); return { link: get(u, 'link') }; }),
       'POST /api/sync/out': ({ user }) => (get(user.id, 'link') ? out(device(user.id)) : { body: null }),
       'POST /api/sync/in': ({ user, body }) => tx(() => (get(user.id, 'link') ? take(device(user.id), body.answer) : { left: 0 })),
       'POST /api/sync/take': ({ user, body, token }) => { const done = tx(() => {
-        if (body.link) controls.need(user, token, 'server'); // another server than before
+        controls.link(user, token, get(user.id, 'link'), body.link); // following the same server is free
         if (body.rev !== undefined && body.rev !== inner.seqNow()) throw new Fail(409, 'Something was saved on this device meanwhile.'); const u = user.id, any = some(u); if (body.keep === 'wipe') sql('UPDATE joins SET before=NULL WHERE user=?').run(u);
         // A new server's book takes the place of this one: the server was given these stamps when the two were merged. After a reset, nothing stays.
         const swap = body.keep === 'wipe' || (body.link?.url && (body.link.url !== get(u, 'link')?.url || body.link.user !== get(u, 'link')?.user) && body.pages.at(-1)?.counts?.stamps !== undefined);

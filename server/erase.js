@@ -14,7 +14,7 @@ const KEPT = new Set(['sessions', 'reports', 'erasures', 'joins', 'controls']);
 const PLACES = ['start', 'line'];
 const DID = { reset: 'reset their progress', delete: 'deleted their account' };
 
-export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, conf = () => ({}), backups = () => [], daily = () => false, desktop = process.env.KAKUEKI_DESKTOP === '1', forgotten = () => {}, unlinked = () => {}, dropBackups = () => {}, signOut = () => {} }) {
+export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, conf = () => ({}), backups = () => [], daily = () => false, desktop = process.env.KAKUEKI_DESKTOP === '1', renew, forgotten = () => {}, unlinked = () => {}, dropBackups = () => {}, signOut = () => {} }) {
   db.exec("CREATE TABLE IF NOT EXISTS erasures(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, what TEXT NOT NULL, ts INTEGER NOT NULL, status TEXT NOT NULL, PRIMARY KEY(user, what)) WITHOUT ROWID");
   const tables = () => db.prepare("SELECT m.name FROM sqlite_schema m WHERE m.type='table' AND EXISTS(SELECT 1 FROM pragma_table_info(m.name) c WHERE c.name='user') ORDER BY m.name").all().map(t => t.name);
   const there = t => !!db.prepare("SELECT 1 FROM sqlite_schema WHERE type='table' AND name=?").get(t);
@@ -41,16 +41,15 @@ export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, co
   // Deleted rows stay in the file until something else needs the space. Writing the file afresh takes them out, and emptying the log beside it takes out the rest. It's about as much work as the daily backup.
   function scrub() { try { db.exec('VACUUM'); db.prepare('PRAGMA wal_checkpoint(TRUNCATE)').get(); } catch (e) { console.error('Erased data is gone from Kakueki, but the space it used couldn\'t be cleared yet: ' + e.message); } }
   function reset(user) {
-    const era = newEra();
     tx(() => {
       const after = pictures(user.id); for (const t of tables()) if (!KEPT.has(t)) db.prepare(`DELETE FROM "${t}" WHERE user=?`).run(user.id); after();
       if (there('changes')) sql('DELETE FROM changes WHERE user=?').run(user.id); // emptying the others made notes of what was in them. Saving the settings below makes the first new one
       sql('UPDATE joins SET before=NULL WHERE user=?').run(user.id); // the ids stay, so a late retry can't copy anything in again
       sql("DELETE FROM erasures WHERE user=? AND what='reset'").run(user.id);
       const set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings); for (const k of PLACES) delete set[k]; for (const k of ['hat', 'design']) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k];
-      sql("UPDATE users SET settings=?, era=?, era_at=?, era_why='reset' WHERE id=?").run(JSON.stringify(set), era, Date.now(), user.id);
+      sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); renew(user.id, 'reset');
     });
-    unlinked(user); scrub(); return { era };
+    unlinked(user); scrub(); return { era: sql('SELECT era FROM users WHERE id=?').get(user.id).era };
   }
   // Nobody else has anything here, so their copies on this computer go too.
   const wipes = user => desktop && isOwner(user) && alone();
