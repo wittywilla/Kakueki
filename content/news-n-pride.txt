@@ -1,0 +1,67 @@
+// More of Ekimae Shimbun, with Akari the train driver and her neighbours. The format is explained in docs/CONTENT.md. All the news is made up.
+
+@ w-n5-akari | N5 | Trains | Meet the driver | 運転士[うんてんし] の アカリ です|I'm Akari, your driver | park-room | アカリ
+はじめまして 。 アカリ です 。|Hello, I'm Akari.
+私[わたし] は 電車[でんしゃ] の 運転士[うんてんし] です 。|I'm a train driver.
+毎朝[まいあさ] 、 四時[よじ] に 起[お]きます 。 とても 眠[ねむ]い です 。|I get up at four every morning. I'm very sleepy.
+
+子供[こども] の 時[とき] 、 みんな は 私[わたし] に 「 元気[げんき] な 男[おとこ]の子[こ] です ね 」 と 言[い]いました 。|When I was a child, everyone said to me, "What a lively boy!"
+でも 、 私[わたし] は 女[おんな]の子[こ] でした 。|But I was a girl.
+今[いま] は 、 みんな 「 アカリさん 」 と 呼[よ]びます 。 とても 嬉[うれ]しい です 。|Now everyone calls me Akari, and that makes me very happy.
+
+休[やす]み の 日[ひ] も 、 電車[でんしゃ] に 乗[の]ります 。|On my days off, I ride trains, too.
+電車[でんしゃ] の 中[なか] で 寝[ね]ます 。 とても 楽[たの]しい です 。|I sleep on the train. It's great fun.
+?3 アカリさん は 何時[なんじ] に 起[お]きます か 。 | 四時[よじ] | 六時[ろくじ] | 八時[はちじ]
+?6 アカリさん は 、 どうして 嬉[うれ]しい です か 。 | みんな が 「 アカリさん 」 と 呼[よ]びます から | 仕事[しごと] が 休[やす]み です から | 新[あたら]しい 電車[でんしゃ] が あります から
+?8 休[やす]み の 日[ひ] 、 電車[でんしゃ] の 中[なか] で 何[なに] を します か 。 | 寝[ね]ます | 本[ほん] を 読[よ]みます | 仕事[しごと] を します
+* 休[やす]み の 日[ひ] に 、 何[なに] を します か 。|What do you do on your days off?
++ 友達[ともだち] に 会[あ]います 。|I see my friends.
++ 家[いえ] で 寝[ね]ます 。|I sleep at home.
++ 私[わたし] も 電車[でんしゃ] に 乗[の]ります 。|I ride trains, too.
+~ Akari is a transgender woman. You'll meet her again at N4, and hear her on the radio at N3.
+
+@ w-n3-rainbow | N3 | Our town | Town news | 虹色[にじいろ] の 電車[でんしゃ] が 走[はし]った 日[ひ]|The day the rainbow train ran | train-in | アオイ
+六月[ろくがつ] の 最初[さいしょ] の 日曜日[にちようび] 、 駅前[えきまえ] で 初[はじ]めて 「 虹[にじ] の パレード 」 が 開[ひら]かれた 。|On the first Sunday in June, the town held its first ever Rainbow Parade in front of the station.
+参加[さんか] した の は 、 LGBTQ の 人[ひと]たち と 、 その 家族[かぞく] や 友人[ゆうじん] 、 約[やく] 三百人[さんびゃくにん] だ 。|About three hundred people took part: LGBTQ people, along with their families and friends.
+
+この 日[ひ] は 、 電車[でんしゃ] も 虹色[にじいろ] に 飾[かざ]られた 。|The train was decorated in rainbow colours for the day, too.
+運転[うんてん] した アカリさん は 、 「 派手[はで] な 電車[でんしゃ] は 、 止[と]まる 場所[ばしょ] が 少[すこ]し ずれた だけ で 目立[めだ]つ んです 」 と 笑[わら]う 。|Akari, who drove it, laughs. "With a train this bright, everybody notices if you stop even slightly off the mark."
+
+商店街[しょうてんがい] の 店[みせ] も 協力[きょうりょく] した 。|The shops on the high street joined in as well.
+豆腐屋[とうふや] の 店主[てんしゅ] は 「 虹色[にじいろ] の 豆腐[とうふ] は 無理[むり] だ 」 と 言[い]い 、 白[しろ]い 豆腐[とうふ] に 小[ちい]さな 旗[はた] を 立[た]てた 。|The tofu maker declared rainbow tofu impossible, and stuck a little flag in the white kind.
+
+パレード を 計画[けいかく] した の は 、 高校生[こうこうせい] たち だ 。|The parade was planned by a group of high school students.
+「 この 町[まち] に 、 自分[じぶん] と 同[おな]じ よう な 人[ひと] は いない と 思[おも]って いました 。 でも 、 こんな に いた んです ね 」 と 、 一人[ひとり] は 話[はな]す 。|"I thought there was nobody like me in this town," says one. "It turns out there were all these people."
+
+雨[あめ] の 予報[よほう] だった が 、 最後[さいご] に 本物[ほんもの] の 虹[にじ] が 出[で]た 。|Rain had been forecast, but at the very end a real rainbow came out.
+?4 アカリさん に よる と 、 派手[はで] な 電車[でんしゃ] は どう です か 。 | 止[と]まる 場所[ばしょ] が ずれる と 目立[めだ]つ | 速[はや]く 走[はし]る の が 難[むずか]しい | 掃除[そうじ] が 大変[たいへん] だ
+?6 豆腐屋[とうふや] の 店主[てんしゅ] は 何[なに] を しました か 。 | 豆腐[とうふ] に 旗[はた] を 立[た]てた | 虹色[にじいろ] の 豆腐[とうふ] を 作[つく]った | 店[みせ] を 休[やす]んだ
+?8 高校生[こうこうせい] は 、 何[なに] に 気[き]づきました か 。 | 自分[じぶん] と 同[おな]じ よう な 人[ひと] が たくさん いる こと | 町[まち] に 若[わか]い 人[ひと] が いない こと | パレード が とても 高[たか]い こと
+* あなた の 町[まち] に は 、 どんな パレード や 祭[まつ]り が あります か 。|What parades or festivals does your town have?
++ 毎年[まいとし] 六月[ろくがつ] に 、 大[おお]きな プライドパレード が あります 。|There's a big Pride parade every June.
++ 小[ちい]さな 町[まち] な ので 、 夏祭[なつまつ]り だけ です 。|It's a small town, so there's only the summer festival.
++ パレード は ありません が 、 あれば 参加[さんか] したい です 。|We don't have a parade, but I'd join in if we did.
+~ Japan's Pride events are called プライドパレード or レインボーパレード. Tokyo's fills Yoyogi Park in June.
+
+@ w-n1-partner | N1 | Language | Column | 「 ご主人[しゅじん] 」 と 呼[よ]ぶ 前[まえ] に|Before you say "your husband" | home-room | 先生
+相手[あいて] の 配偶者[はいぐうしゃ] を どう 呼[よ]ぶ か 。 長年[ながねん] 、 「 ご主人[しゅじん] 」 「 奥[おく]さん 」 と 言[い]って おけば 無難[ぶなん] だ と されて きた 。|What should you call someone's husband or wife? For years, "goshujin" and "okusan" were thought the safe choices.
+だが 、 この 二語[にご] は 、 相手[あいて] が 結婚[けっこん] して おり 、 しかも その 結婚[けっこん]相手[あいて] が 異性[いせい] である こと を 前提[ぜんてい] と して いる 。|Yet both words take it for granted that the person is married, and to someone of the opposite sex at that.
+
+駅前[えきまえ] の 不動産屋[ふどうさんや] に 勤[つと]める 男性[だんせい] は 、 部屋[へや] を 見[み] に 来[き]た 女性[じょせい] 二人[ふたり] に 、 「 ご主人[しゅじん] は 後[あと] から いらっしゃいます か 」 と 尋[たず]ねて しまった 。|A man who works at an estate agent's by the station once asked two women who'd come to see a flat, "Will your husband be joining us later?"
+「 一瞬[いっしゅん] 、 空気[くうき] が 凍[こお]りました 。 お二人[ふたり] は 恋人[こいびと]同士[どうし] だった んです 」 。|"The room went cold for a second," he says. "They were a couple."
+以来[いらい] 、 「 お連[つ]れ合[あ]い 」 「 パートナー の 方[かた] 」 と 言[い]う よう 心[こころ]がけて いる と いう 。|Since then, he says, he's made a point of saying "otsureai" or "your partner".
+
+もっとも 、 新[あたら]しい 呼[よ]び方[かた] に も 難点[なんてん] が ない わけ で は ない 。|That said, the newer words aren't without their drawbacks.
+「 パートナー 」 は 仕事[しごと] の 相手[あいて] と も 取[と]れる し 、 「 お連[つ]れ合[あ]い 」 は 若[わか]い 世代[せだい] に は いささか 古風[こふう] に 響[ひび]く 。|"Partner" can be taken to mean someone you do business with, and "otsureai" sounds rather old-fashioned to the young.
+結局[けっきょく] の ところ 、 本人[ほんにん] が 使[つか]った 言葉[ことば] を そのまま 返[かえ]す の が 、 最[もっと]も 確実[かくじつ] な の だろう 。|In the end, the surest way is probably to use whatever word the person used themselves.
+
+ちなみに 、 二人[ふたり] は その 部屋[へや] を 借[か]りた 。|The two women took the flat, by the way.
+決[き]め手[て] は 間取[まど]り で も 家賃[やちん] で も なく 、 「 すぐ に 謝[あやま]って くれた こと 」 だった そう だ 。|What decided it, apparently, wasn't the layout or the rent, but that he'd apologised straight away.
+?2 筆者[ひっしゃ] は 、 「 ご主人[しゅじん] 」 と いう 言葉[ことば] の 何[なに] を 問題[もんだい] に して います か 。 | 結婚[けっこん] や 相手[あいて] の 性別[せいべつ] を 決[き]めつけて いる 点[てん] | 若者[わかもの] に 意味[いみ] が 伝[つた]わらない 点[てん] | 仕事[しごと] の 相手[あいて] と 混同[こんどう] される 点[てん]
+?8 筆者[ひっしゃ] が 最[もっと]も 確実[かくじつ] だ と 考[かんが]える 方法[ほうほう] は どれ です か 。 | 本人[ほんにん] の 使[つか]った 言葉[ことば] に 合[あ]わせる | 常[つね] に 「 パートナー 」 と 言[い]う | 呼[よ]び方[かた] を 避[さ]けて 話[はな]す
+?10 二人[ふたり] が 部屋[へや] を 借[か]りた 決[き]め手[て] は 何[なん] でした か 。 | 男性[だんせい] が すぐ に 謝[あやま]った こと | 家賃[やちん] が 安[やす]かった こと | 間取[まど]り が 良[よ]かった こと
+* あなた の 言語[げんご] で は 、 相手[あいて] の 配偶者[はいぐうしゃ] や 恋人[こいびと] を どう 呼[よ]ぶ の が 自然[しぜん] です か 。|In your language, what's a natural way to refer to someone's husband, wife or partner?
++ 最近[さいきん] は 、 性別[せいべつ] を 問[と]わない 言葉[ことば] を 使[つか]う 人[ひと] が 増[ふ]えて きました 。|These days, more and more people use a word that fits any gender.
++ 相手[あいて] が 先[さき] に 言[い]う まで 、 名前[なまえ] で 呼[よ]ぶ よう に して います 。|I use the person's name until they tell me what they say themselves.
++ 親[した]しい 相手[あいて] なら 、 どう 呼[よ]べば いい か 直接[ちょくせつ] 聞[き]きます 。|If I know someone well, I just ask what I should say.
+~ お連れ合い is polite and fits anyone. 無難 means "safe", in the sense that nobody will object.

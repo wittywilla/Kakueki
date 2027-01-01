@@ -276,6 +276,24 @@
 ? 森[もり]さん は 炒[いた]めながら 何[なに] を します か 。 | ラジオ を 聞[き]く | 本[ほん] を 読[よ]む | 歌[うた] を 歌[うた]う
 ? ゲンさん は 、 秘密[ひみつ] の 材料[ざいりょう] は 何[なん] だ と 言[い]いました か 。 | 自分[じぶん] たち の 番組[ばんぐみ] | チョコレート | 弱[よわ]い 火[ひ]
 
+@ r-n3-9 | N3 | 十[じゅっ]センチ の 勝負[しょうぶ] | Ten centimetres | Interview
+ハナ> 今日[きょう] の お客様[きゃくさま] は 、 この 駅[えき] に 毎日[まいにち] 来[き]て いる 、 運転士[うんてんし] の アカリさん です 。|Today's guest comes to this station every day. It's Akari, the train driver.
+アカリ> よろしく お願[ねが]いします 。 いつも 一番[いちばん] 前[まえ] に いる ので 、 顔[かお] は ご存[ぞん]じない かもしれません 。|Thanks for having me. I'm always right at the front, so you may not know my face.
+ゲンさん> 運転[うんてん] で 、 何[なに] が 一番[いちばん] 難[むずか]しい です か 。|What's the hardest thing about driving?
+アカリ> 止[と]まる こと です 。 十[じゅっ]センチ ずれる と 、 悔[くや]しくて 眠[ねむ]れません 。|Stopping. If I'm ten centimetres out, it bothers me so much I can't sleep.
+ゲンさん> 昔[むかし] 、 二[に]メートル も ずれた 新人[しんじん] が いました よ 。|There was a new driver once who was two whole metres out.
+アカリ> ゲンさん 、 それ 、 私[わたし] です 。|Gen, that was me.
+ハナ> 子供[こども] の 頃[ころ] から 、 運転士[うんてんし] に なりたかった んです か 。|Did you want to be a driver even as a child?
+アカリ> はい 。 ただ 、 私[わたし] は トランスジェンダー で 、 同[おな]じ よう な 運転士[うんてんし] を 見[み]た こと が なくて 。 無理[むり] だ と 思[おも]い込[こ]んで いました 。|Yes. But I'm transgender, and I'd never seen a driver like me. I'd convinced myself it was impossible.
+アカリ> でも 、 面接[めんせつ] で 聞[き]かれた の は 、 「 電車[でんしゃ] を 安全[あんぜん] に 止[と]められます か 」 だけ でした 。|But all they asked me at the interview was, "Can you stop a train safely?"
+ゲンさん> で 、 何[なん] と 答[こた]えた んです か 。|And what did you say?
+アカリ> 「 はい 、 たぶん 」 。|"Yes, probably."
+ハナ> たぶん ！ でも 、 今[いま] は 大人気[だいにんき] です よ 。 子供[こども] たち から 手紙[てがみ] も 届[とど]く そう です ね 。|Probably! But you're hugely popular now. I hear children even write to you.
+アカリ> ええ 。 「 アカリさん みたい に なりたい 。 でも 、 朝[あさ] 起[お]きられない 」 って 。 大丈夫[だいじょうぶ] 、 私[わたし] も です 。|They do. "I want to be like you, but I can't get up in the morning." Don't worry, neither can I.
+? アカリさん に とって 、 一番[いちばん] 難[むずか]しい こと は 何[なん] です か 。 | 決[き]まった 所[ところ] に 止[と]まる こと | 速[はや]く 走[はし]る こと | お客[きゃく]さん と 話[はな]す こと
+? 二[に]メートル ずれた の は 誰[だれ] でした か 。 | アカリさん | ゲンさん | ハナさん
+? 面接[めんせつ] で は 、 何[なに] を 聞[き]かれました か 。 | 安全[あんぜん] に 止[と]められる か どうか | 朝[あさ] 早[はや]く 起[お]きられる か どうか | 家族[かぞく] が いる か どうか
+
 @ r-n2-1 | N2 | 駅[えき] の ピアノ | The piano at the station | Neighbourhood news
 ハナ> 駅前[えきまえ] 広場[ひろば] の ピアノ を めぐって 、 ちょっと した 議論[ぎろん] が 起[お]きて います 。|The piano in the station square has become the subject of a small debate.
 アオイ> 誰[だれ]でも 自由[じゆう] に 弾[ひ]ける と いう こと で 人気[にんき] を 集[あつ]めて きました が 、 近所[きんじょ] の 方[かた] から は 、 夜遅[よるおそ]く まで 音[おと] が 響[ひび]く と いう 苦情[くじょう] が 寄[よ]せられて います 。|It's been popular because anyone can play it freely, but people living nearby have complained that the sound carries until late at night.

@@ -5,7 +5,7 @@ import { parseTokens, hasJapanese } from '../client/text.js';
 import { CAST } from '../client/cast.js';
 import { loadNews } from './news.js';
 import { loadBriefs } from './briefs.js';
-const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], FACES = ['mike', 'shiba', 'rabbit', 'bear', 'tanuki', 'penguin', 'speaker'], YOU = 'ミケ';
+const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], FACES = ['mike', 'shiba', 'rabbit', 'bear', 'tanuki', 'penguin', 'redpanda', 'speaker'], YOU = 'ミケ';
 const cut = s => s.split('|').map(x => x.trim());
 // Kanji without a reading, or a stray bracket, in the file's own writing.
 const bare = jp => parseTokens(jp).some(t => t.segs.some(s => !s.r && /[\p{Script=Han}々〆ヶ[\]]/u.test(s.t)));

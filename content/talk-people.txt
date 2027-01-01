@@ -35,3 +35,4 @@
 山田 | Yamada, listener | B | shiba
 森 | Mori, listener | G | rabbit
 小林 | Kobayashi, guest | U | bear
+アカリ | Akari, a train driver | G | redpanda

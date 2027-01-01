@@ -1,0 +1,36 @@
+// Conversations for the stops "Being yourself" (N4) and "Equal rights" (N2). The format is explained in docs/CONTENT.md.
+// Akari is a train driver. She's a trans woman, and that's one fact about her among many: she also counts centimetres, loses sleep over stopping late and can't get up in the morning.
+
+@ n4-name | N4/Being yourself | じぶんの なまえ | The name she chose | respond warmly when a friend tells you about herself | park-room
+アカリ> ミケさん 。 私[わたし] 、 名前[なまえ] を 自分[じぶん] で 選[えら]んだ んです よ 。|Do you know, Mike, I chose my own name.
+ミケ> へえ 、 どうして アカリ に した んです か 。|Oh? What made you choose Akari?
+アカリ> 夜[よる] の 駅[えき] の 明[あ]かり が 好[す]き だ から です 。 私[わたし] は トランスジェンダー で 、 大人[おとな] に なって から この 名前[なまえ] に しました 。|Because I love the lights of a station at night. I'm transgender, and I took this name as an adult.
+ミケ> そう だった んです ね 。 すてき な 名前[なまえ] です 。|I see. It's a lovely name.
+アカリ> ありがとう 。 父[ちち] も 、 今[いま] は 「 アカリ 」 と 呼[よ]んで くれます 。 時々[ときどき] 「 ヒカリ 」 と 間違[まちが]えます けど 。|Thank you. Even my dad calls me Akari now. He does sometimes get it wrong and say Hikari.
+ミケ> それ は 、 速[はや]い 電車[でんしゃ] の 名前[なまえ] です よ 。|But that's the name of a fast train!
+アカリ> そう な んです 。 私[わたし] は 、 各駅停車[かくえきていしゃ] の 運転士[うんてんし] な のに ！|I know! And there I am, driving the one that stops everywhere!
+ミケ> アカリさん 、 話[はな]して くれて ありがとう ございます 。|Thank you for telling me, Akari.
+? Why did she choose the name Akari? | She loves station lights at night | It was her mother's name | It's the name of a fast train
+~ If someone tells you they're trans, use the name they give you, and don't ask what they were called before. 話してくれてありがとう is always a kind answer.
+= To a friend | 話[はな]して くれて ありがとう 。 いい 名前[なまえ] だ ね 。 | Thanks for telling me. It's a great name.
+
+@ n2-partner | N2/Equal rights | ほんにんの くちから | His news to tell | congratulate a colleague and keep his news to yourself | office-room
+佐藤> ミケさん 、 実[じつ] は 来月[らいげつ] 、 パートナー と 区役所[くやくしょ] へ 、 パートナーシップ の 証明書[しょうめいしょ] を 申請[しんせい] し に 行[い]く んです 。|Actually, Mike, next month my partner and I are going to the ward office to apply for a partnership certificate.
+ミケ> おめでとうございます ！ それ は 、 どんな 証明書[しょうめいしょ] です か 。|Congratulations! What sort of certificate is it?
+! おめでとう|Good news comes first: おめでとうございます.
+! どんな|どんな…ですか asks what sort of thing it is.
+佐藤> 同性[どうせい] の カップル を パートナー と 認[みと]める もの です 。 彼[かれ] と は 、 もう 十年[じゅうねん] 一緒[いっしょ] に 暮[く]らして いる ので 。|One that recognises same-sex couples as partners. He and I have been living together for ten years now.
+ミケ> 十年[じゅうねん] です か 。 ぜひ お祝[いわ]い させて ください 。|Ten years! You must let me do something to celebrate.
+! お祝[いわ]い|お祝い is a celebration, or a present to mark one.
+! させて ください|…させてください politely asks to be allowed to do something.
+佐藤> ありがとうございます 。 ただ 、 部長[ぶちょう] に は まだ 話[はな]して いない んです 。|Thank you. The thing is, I haven't told the boss yet.
+ミケ> 分[わ]かりました 。 佐藤[さとう]さん が 話[はな]す まで 、 誰[だれ] に も 言[い]いません 。|Understood. I won't say a word to anyone until you've told them yourself.
+! 誰[だれ] に も|誰にも言いません is "I won't tell anyone".
+! まで|Until you do: …まで.
+佐藤> 助[たす]かります 。 ちなみに 、 彼[かれ] は 僕[ぼく] より ずっと 料理[りょうり] が 上手[じょうず] な んです 。 今度[こんど] 、 食[た]べ に 来[き]ません か 。|That's a relief. He's a far better cook than me, by the way. Why don't you come over for a meal sometime?
+ミケ> ありがとうございます 。 喜[よろこ]んで 伺[うかが]います 。|Thank you. I'd love to come.
+! 喜[よろこ]んで|喜んで is "with pleasure".
+! 伺[うかが]い|伺う is the humble word for visiting.
+? What does Mike promise? | To say nothing until Satō has told people himself | To tell the boss for him | To go to the ward office with him
+~ Telling other people that someone is gay or trans without their consent is called アウティング, and it can do real harm. Many councils give couples these certificates, but they don't carry the legal rights of marriage. At the end of 2026 Japan didn't yet recognise same-sex marriage, and the Supreme Court was preparing to rule on it.
+= To a close friend | おめでとう ！ 十年[じゅうねん] って すごい ね 。 お祝[いわ]い しよう ！ | Congratulations! Ten years, wow. Let's celebrate!
