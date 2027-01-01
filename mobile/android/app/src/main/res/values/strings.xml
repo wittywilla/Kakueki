@@ -1,10 +1,12 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <string name="app_name">Kakueki</string>
     <string name="change_server">Change server</string>
     <string name="connect">Connect to your server</string>
     <string name="scan">Point the camera at the code on your server\'s Connect page.</string>
     <string name="saved">Saved.</string>
     <string name="not_saved">That didn\'t download. Check your connection to the server and try again.</string>
+    <string name="not_kept">That didn\'t save. Check that there\'s enough space, or choose somewhere else.</string>
+    <string name="returning">Bringing back your progress…</string>
+    <string name="not_back">We couldn\'t bring back your progress from the backup.</string>
     <string name="no_app">There\'s no app on this device that can open that.</string>
 </resources>

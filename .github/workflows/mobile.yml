@@ -2,7 +2,7 @@
 name: mobile
 on:
   pull_request:
-    paths: ['mobile/**', '.github/workflows/mobile.yml']
+    paths: ['mobile/**', 'client/**', 'server/**', 'content/**', '.github/workflows/mobile.yml']
   workflow_dispatch:
 
 permissions:
@@ -30,15 +30,31 @@ jobs:
           java-version: 17
       - run: npm test
         working-directory: mobile
+      # The recorded voice and the listening files are 500 MB, and nothing here listens to them. So these builds of the full app are silent, and only for testing.
+      - run: node mobile/tools/pack.mjs --no-voice
       - run: ./gradlew --no-daemon test lint assembleDebug assembleRelease bundleRelease
         working-directory: mobile/android
+      - name: Check that the course is in the full app, and not in Lite
+        working-directory: mobile/android/app/build/outputs
+        run: |
+          for f in $(find . -name '*.apk' -o -name '*.aab'); do
+            n=$(unzip -Z1 "$f" | grep -c 'assets/inside/' || true); echo "$n files: $f"
+            case "$f" in *[Ll]ite*) [ "$n" = 0 ] ;; *) [ "$n" -gt 100 ] ;; esac
+          done
+      - name: Build for Google Play, which wants the big files beside the app
+        working-directory: mobile/android
+        run: |
+          echo 'not really a voice' > ../build/inside/voice.bin
+          ./gradlew --no-daemon -PassetPack bundleFullGoogleRelease
+          [ "$(unzip -Z1 app/build/outputs/bundle/fullGoogleRelease/*.aab | grep 'voice\.bin$')" = big/assets/inside/voice.bin ]
       - uses: actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9 # v7.0.2
         with:
-          name: kakueki-android
+          name: kakueki-android-without-voice
           path: |
             mobile/android/app/build/outputs/apk/**/*.apk
             mobile/android/app/build/outputs/bundle/**/*.aab
           if-no-files-found: error
+          retention-days: 7
   ios:
     runs-on: macos-latest
     timeout-minutes: 60

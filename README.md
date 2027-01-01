@@ -14,7 +14,9 @@
   <a href="https://github.com/sponsors/wittywilla"><b>♥ Support Kakueki</b></a>
 </p>
 
-A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. You run it on your own computer, and your progress stays there. It's free and open source, with no ads.
+A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. It runs on your own computer, phone or tablet, and your progress stays there. It's open source.
+
+**Kakueki is free. Actually free, all of it.** There's no subscription to buy, no paid version, no ads, and nothing is locked. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
 
 > [!NOTE]
 > This is an early test version. AI wrote the lessons, and no native speaker has checked them yet. They're still good practice, but from N2 up, work with a tutor as well. Plenty of online platforms offer one-to-one lessons. Please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
@@ -62,9 +64,24 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 
 ## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> 出発進行 · Get on board
 
-**Studying on one computer?** Get the [desktop app](docs/DESKTOP.md) for Mac, Windows or Linux from the [releases page](https://github.com/wittywilla/Kakueki/releases). Install it, or take the portable version. Everything is inside.
+**Most people don't need a server.** Every app called **Kakueki** has everything inside. Get the one for your device from the [releases page](https://github.com/wittywilla/Kakueki/releases), open it and start.
 
-**Studying on a phone, or with other people?** Run a server at home, and connect to it from a browser or the [phone and tablet apps](docs/MOBILE.md), which are still early tests:
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
+
+| | Needs a server? | Can connect to one? | Works offline? | Good for |
+|---|---|---|---|---|
+| **[Kakueki for computers](docs/DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
+| **[Kakueki for phones and tablets](docs/MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki Lite](docs/MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Your browser](docs/INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
+
+To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
+
+The phone and tablet apps are early tests. Android has a download. For iPhone and iPad, you build the app yourself on a Mac for now.
+
+### When a server helps
+
+Run one if you want to edit the lessons, share Kakueki with family, or see the same progress on all your devices. Then connect to it from [Kakueki on a computer](docs/DESKTOP.md#5-connect-to-a-kakueki-server), from [Kakueki or Kakueki Lite on a phone or tablet](docs/MOBILE.md#connect-to-a-server), or from a browser. To set one up:
 
 1. Install [Node.js](https://nodejs.org/en/download) 22.13 or later. Pick the version marked LTS.
 2. Download Kakueki from the [releases page](https://github.com/wittywilla/Kakueki/releases) and unzip it.
@@ -82,7 +99,7 @@ docker compose up -d --build
 
 <img src="docs/images/server-overview.webp" width="820" alt="The server page, with tabs for lessons, connecting devices, updates, people, backups, reports and the log">
 
-Whoever makes the first account owns the server, and gets a page for looking after it:
+This part is for people who run a server. Whoever makes the first account owns it, and gets a page for looking after everything:
 
 - **Edit lessons** while people study. Mistakes are caught before they go live, and renaming a word keeps everyone's progress.
 - **Install updates** from the channel you choose, and go back if you don't like one.
@@ -93,15 +110,16 @@ Whoever makes the first account owns the server, and gets a page for looking aft
 
 ## <img src="docs/images/stop-4.svg" width="34" align="top" alt=""> 改札 · Private by design
 
-- Your password never leaves your device: the server only gets a key made from it. If you forget it, a recovery code or a one-time code from the owner lets you choose a new one.
-- Kakueki has no tracking. It contacts GitHub only when the owner checks for an update or installs one.
-- Reports go to your server's owner, and you see everything in them first.
+- In the phone and tablet app, your progress stays on your device and in its own backup, if you have one. We never receive it, and there's no account at all.
+- On a server, your password never leaves your device: the server only gets a key made from it. If you forget it, a recovery code or a one-time code from the owner lets you choose a new one.
+- Kakueki has no tracking. It contacts GitHub only when someone asks it to get an update or the voice.
+- You see everything in a report before you send it. On a server, it goes to the owner.
 
 [Accounts and security](docs/SECURITY.md) explains how this works, and what it can't protect against.
 
 ## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · A natural voice
 
-Every lesson, story and announcement is read aloud by the same natural voice, on every device. Your server downloads it once, when you press **Get the voice**. You can also add more voices, and have your own speaking checked. Those run on your server too, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
+Every lesson, story and announcement is read aloud by the same natural voice, on every device. It's already inside the full phone and tablet app. The desktop app and servers download it once, when you press **Get the voice**. On a computer, you can also add more voices and a second check of your speaking. Those run on that computer, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
 
 ## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> 乗務員募集 · Join the crew
 
@@ -121,7 +139,7 @@ Run the tests with `npm test`. New work goes to the `testing` branch.
 
 ## ♥ Support Kakueki
 
-Kakueki is free, and you'll never need to pay for any of it. If you'd like to help fund it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional and only help pay for development. They don't unlock anything.
+Everything in Kakueki is free, and it stays that way whether you give or not. If you'd like to support the people who make it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional, help pay for development, and unlock nothing.
 
 ## License
 

@@ -1,12 +1,14 @@
 # The desktop app
 
-Kakueki as an ordinary app for Mac, Windows and Linux. Everything is inside it, so there's no Node to install, no server to set up and no online account. Once you have the voice, you can study without the internet.
+Kakueki as an ordinary app for Mac, Windows and Linux. Everything is inside it, so **you don't need a server**. There's no online account either. Once you have the voice, you can study without the internet.
+
+On a phone or tablet? [Kakueki for iPhone, iPad and Android](MOBILE.md) has everything inside too.
 
 1. [Pick your download](#1-pick-your-download)
 2. [Open it the first time](#2-open-it-the-first-time)
 3. [Where your progress is](#3-where-your-progress-is)
 4. [Update](#4-update)
-5. [Use another Kakueki server](#5-use-another-kakueki-server)
+5. [Connect to a Kakueki server](#5-connect-to-a-kakueki-server)
 6. [If something goes wrong](#6-if-something-goes-wrong)
 7. [Build it yourself](#7-build-it-yourself)
 
@@ -73,18 +75,21 @@ Removing the app leaves this folder alone, so your progress is still there if yo
 
 The app never updates itself. Press **Check for updates** in **Settings**, **Manage Kakueki**, **Updates**, or choose **Look for a new version** in the **Help** menu. Download the new one and install it over the old one. For a portable copy, replace the app and leave `Kakueki Data` where it is.
 
-## 5. Use another Kakueki server
+## 5. Connect to a Kakueki server
 
-If you or a friend already runs a [Kakueki server](INSTALL.md), the app can open that instead. Choose **Use another Kakueki server…** in the **Kakueki** menu on a Mac, or the **File** menu elsewhere. Progress isn't copied between the two. To return, choose **Go back to this computer** in the same menu.
+This is optional. A [server](INSTALL.md) lets you share Kakueki with family, and see the same progress on all your devices. If you or someone you know runs one, choose **Connect to a Kakueki server…** in the **Kakueki** menu on a Mac, or the **File** menu elsewhere.
+
+Progress on this computer and on a server are separate, and nothing is copied between them. To return, choose **Study on this computer** in the same menu. Your progress will be as you left it.
 
 Use an `https://` address if you can. Over plain `http://`, the microphone and offline study won't work.
 
-The app itself only answers on your own computer. To study on your phone as well, [set up a server](INSTALL.md).
+Other devices can't connect to this app. Your phone can have [its own Kakueki](MOBILE.md), with its own progress. To share one set of progress between them, [set up a server](INSTALL.md).
 
 ## 6. If something goes wrong
 
 - **"Another program is using Kakueki's usual address."** Your progress is safe. You may need to sign in again until the other program is closed.
 - **"Kakueki stopped unexpectedly."** Press **Try again**. If it keeps happening, [tell us](https://github.com/wittywilla/Kakueki/issues) and include the last lines it shows.
+- **Something else is wrong, or a lesson has a mistake.** Choose **Report an issue** in **Settings**. It stays on your computer until you open **Manage Kakueki**, **Reports**, and choose **Post to GitHub**.
 - **No sound.** Press **Get the voice** on the map or in Settings.
 
 ## 7. Build it yourself

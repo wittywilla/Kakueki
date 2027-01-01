@@ -2,13 +2,26 @@
 
 <img src="images/desktop.webp" width="820" alt="Kakueki on a computer, with today's trip on the left and the N5 line on the right">
 
+**Not sure what to get?** Most people don't need a server:
+
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
+
+| | Needs a server? | Can connect to one? | Works offline? | Good for |
+|---|---|---|---|---|
+| **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
+| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
+
+To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
+
 | Stop | Guide | It's for |
 |:---:|---|---|
 | <img src="images/stop-1.svg" width="40" alt="1"> | **[App guide](GUIDE.md)**: a step-by-step tutorial, then every part of the app | Everyone learning |
-| <img src="images/stop-2.svg" width="40" alt=""> | **[Desktop app](DESKTOP.md)**: Kakueki on a Mac, Windows or Linux computer, with no server to set up | Studying on one computer |
-| <img src="images/stop-2.svg" width="40" alt="2"> | **[Install](INSTALL.md)**: the server on any system, and the app on any device | Setting it up |
-| <img src="images/stop-2.svg" width="40" alt=""> | **[Connect your devices](CONNECT.md)**: https at home, Tailscale, NetBird and other ways in | Using it on your phone |
-| <img src="images/stop-2.svg" width="40" alt=""> | **[Phone and tablet apps](MOBILE.md)**: test the iPhone, iPad and Android apps | Trying the apps early |
+| <img src="images/stop-2.svg" width="40" alt=""> | **[Desktop app](DESKTOP.md)**: Kakueki on a Mac, Windows or Linux computer, with no server needed | Studying on a computer |
+| <img src="images/stop-2.svg" width="40" alt="2"> | **[Install](INSTALL.md)**: which one to get, and how to set up a server | Anyone starting, and server owners |
+| <img src="images/stop-2.svg" width="40" alt=""> | **[Connect your devices](CONNECT.md)**: https at home, Tailscale, NetBird and other ways in | Reaching your own server from other devices |
+| <img src="images/stop-2.svg" width="40" alt=""> | **[Phone and tablet apps](MOBILE.md)**: Kakueki, with everything inside, and Kakueki Lite, for people with a server | Studying on a phone or tablet |
 | <img src="images/stop-3.svg" width="40" alt="3"> | **[Server guide](SERVER.md)**: the server page, settings, voices and commands | Server owners |
 | <img src="images/stop-4.svg" width="40" alt="4"> | **[Accounts and security](SECURITY.md)**: passwords, recovery and what's stored | Anyone curious |
 | <img src="images/stop-5.svg" width="40" alt="5"> | **[Writing lessons](CONTENT.md)**: the format of words, kanji, grammar and stories, plus [how we write about LGBTQ+ people](INCLUSION.md) | Lesson writers |

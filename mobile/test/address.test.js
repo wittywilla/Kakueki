@@ -29,3 +29,8 @@ test('the apps say which store they came from, so the donate buttons follow the 
   assert.ok(mayAsk(web + '(github) KakuekiClient/1')); assert.ok(!mayAsk(web + '(google) KakuekiClient/1')); for (const app of ['Client', 'Inside']) assert.ok(!mayAsk(web + `(apple) Kakueki${app}/1`));
   assert.match(text('../ios/Kakueki/StationViewController.swift'), /KakuekiApp\/\\\(.+\) \(apple\) Kakueki\\\(server\.isInside \? "Inside" : "Client"\)\/1/); assert.match(text('../android/app/build.gradle.kts'), /"google"/);
 });
+test('the connect screen says which app needs a server, and only the full one offers to study without it', () => {
+  const page = text('../shared/index.html'), code = text('../shared/connect.js'), notes = [...page.matchAll(/<div class="note" data-for="(\w+)"( hidden)?>([^]*?)<\/div>/g)];
+  assert.deepEqual(notes.map(n => [n[1], !!n[2], /data-inside/.test(n[3])]), [['lite', false, false], ['full', true, true], ['full', true, true]]); assert.match(notes[0][3], /needs a Kakueki server/); assert.match(notes[1][3], /You don't need a server/);
+  assert.ok(page.indexOf('needs a Kakueki server') < page.indexOf('id="address"')); assert.equal(page.match(/data-inside/g).length, 2); assert.match(code, /app\('inside'\)/);
+});

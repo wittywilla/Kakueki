@@ -15,6 +15,12 @@ Kakueki uses the same channels as WittyMediaServer. Work moves one way: **testin
 - The repository's rules refuse direct pushes, force-pushes and deletion on all five.
 - Releases, promotions to `alpha`, and anything to `beta` or `stable` need the owner's go-ahead.
 
+## What an app gets
+
+The apps don't follow a channel and never update themselves. Each numbered release has its own downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases), and you install the new one over the old one. Here's how on [a computer](DESKTOP.md#4-update), and on [a phone or tablet](MOBILE.md#update).
+
+An app that's connected to a server shows that server's version of the course.
+
 ## What a server gets
 
 The owner picks a channel on the server page, under **Updates**.

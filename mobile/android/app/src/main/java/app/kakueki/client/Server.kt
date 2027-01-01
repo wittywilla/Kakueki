@@ -2,7 +2,7 @@ package app.kakueki.client
 
 import java.net.URI
 
-/** The one server this app talks to. Everything else opens in the browser. */
+/** The one server this app talks to, or the course inside the full app. Everything else opens in the browser. */
 class Server private constructor(private val scheme: String, private val host: String, private val port: Int, private val path: String) {
     val url = "$scheme://${if (':' in host) "[$host]" else host}${if (port == usual(scheme)) "" else ":$port"}$path"
     val isDemo get() = url == DEMO
@@ -18,8 +18,11 @@ class Server private constructor(private val scheme: String, private val host: S
         const val DEMO = "https://kakueki.app/demo/"
         val demo = make(DEMO, "/demo/")!!
 
+        /** Not a server at all, but the app's own files (Inside.kt). Progress is stored under this address, so it must never change. */
+        val inside = make("https://kakueki.invalid/", "/")!!
+
         /** Null unless the address is https, or plain http on a home or private network. `isHome` in shared/address.js and Server.swift hold the same rule. */
-        fun of(text: String?) = if (text == DEMO) demo else make(text, "/")
+        fun of(text: String?) = if (text == DEMO) demo else make(text, "/")?.takeIf { it.host != inside.host }
 
         private fun make(text: String?, path: String): Server? {
             val u = parse(text) ?: return null
