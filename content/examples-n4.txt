@@ -1085,7 +1085,7 @@
 @ 会話|かいわ
 - 日本人[にほんじん] の 友達[ともだち] と {会話[かいわ]} の 練習[れんしゅう] を して います 。|I practise conversation with a Japanese friend.
 @ 翻訳|ほんやく
-- この 本[ほん] は 三十[さんじゅう] の 言葉[ことば] に {翻訳[ほんやく]} されて いる 。|This book has been translated into thirty languages.
+- この 本[ほん] は 三十[さんじゅう] の 言語[げんご] に {翻訳[ほんやく]} されて いる 。|This book has been translated into thirty languages.
 @ 通訳|つうやく
 - 病院[びょういん] で 、 友達[ともだち] が {通訳[つうやく]} を して くれました 。|A friend interpreted for me at the hospital.
 @ 数学|すうがく

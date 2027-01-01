@@ -96,7 +96,7 @@
 * 果物[くだもの]|Fruit|rabbit|oops|The 果物 came from the monkey, up in the 木. The fox went to the 川.
 :rabbit
 > うさぎ=:rabbit は 何[なに] も 取[と]る こと=:(makes "can do") が できません=:cannot do でした 。|But the rabbit couldn't find anything at all.
-うさぎ> すみません 。 私[わたし] は 何[なに] も ありません=ある 。 でも 、 火[ひ]=:fire を つくって=作る ください=:please 。|I'm sorry. I've got nothing to give you. But would you light a fire?
+うさぎ> すみません 。 私[わたし] は 何[なに] も ありません=ある 。 でも 、 火[ひ]=:fire を つけて=:to light ください=:please 。|I'm sorry. I've got nothing to give you. But would you light a fire?
 うさぎ> 私[わたし] を 食[た]べて=食べる ください=:please 。|And then, please, eat me.
 ? What do you say to the rabbit?
 * だめ=:no good, don't です ！|No, don't!|stop|good|
@@ -115,7 +115,7 @@
 > おじいさん は 山[やま] へ 、 おばあさん は 川[かわ] へ 行[い]きました=行く 。|The old man went off to the mountains, and the old woman went down to the river.
 > おばあさん は 川[かわ] で 洗濯[せんたく] を しました=する 。|She was doing her washing in the river.
 > 大[おお]きい 桃[もも]=:peach が 、 どんぶらこ=:(bobbing along) 、 どんぶらこ=:(bobbing along) と 来[き]ました=来る 。|And along came a great big peach, bobbing up and down, up and down.
-> うち=家 で 桃[もも]=:peach を 切[き]りました=切る 。 中[なか] から 、 元気[げんき] な 男[おとこ]の子[こ] が 出[で]ました=出る ！|They took it home and cut it open. And out popped a bouncing baby boy!
+> うち=家 で 桃[もも]=:peach を 切[き]りました=切る 。 中[なか] から 、 元気[げんき] な 男[おとこ]の子[こ] が 出[で]て=出る 来[き]ました=来る ！|They took it home and cut it open. And out popped a bouncing baby boy!
 ? Where was the boy?
 * 桃[もも]=:peach の 中[なか]|Inside the peach|name|good|中から出る is to come out from inside something.
 * 川[かわ] の 中[なか]|In the river|name|oops|It was the peach that was in the river. The boy was in the peach.
@@ -223,7 +223,7 @@
 * 今晩[こんばん]|Tonight|end|good|
 * 来週[らいしゅう]|Next week|end|oops|今日 is today. That's why it's half price.
 :end
-店員> お疲[つか]れ様[さま]=:thanks for your hard work でした 。 半額[はんがく]=:half price は 早[はや]い 者[もの]=:person 勝[が]ち=:winning です よ 。|Nice work! With half-price stickers, it's first come, first served.
+店員> ありがとう ございました=:(polite past) 。 半額[はんがく]=:half price は 早[はや]い 者[もの]=:person 勝[が]ち=:winning です よ 。|Nice work! With half-price stickers, it's first come, first served.
 @ q-eki | quest | しぶやへ いこう | しぶやへ いこう | Get to Shibuya | 2 | Shinjuku Station |
 :start
 > Find your platform, then find your way out.|

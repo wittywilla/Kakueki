@@ -186,7 +186,7 @@ With う-verbs, change the last sound to its あ version and add れる: 呼ぶ 
 - 弟[おとうと] に ケーキ を {食[た]べられました} 。|My little brother ate my cake!|食[た]べました,食[た]べさせました,食[た]べれました
 @ causative|Make or let someone do
 With う-verbs, change the last sound to its あ version and add せる: 飲む becomes 飲ませる. With る-verbs, swap る for させる. する becomes させる. It can mean "make" or "let", and only the situation tells you which.
-- 母[はは] は 子供[こども] に 野菜[やさい] を {食[た]べさせます} 。|The mother makes her children eat vegetables.|食[た]べられます,食[た]べます,食[た]べせます
+- 母[はは] は 子供[こども] に 野菜[やさい] を {食[た]べさせます} 。|My mum makes the children eat vegetables.|食[た]べられます,食[た]べます,食[た]べせます
 @ てくれる・てもらう|Do something for me; get someone to do it
 These show who's doing who a favour. If you leave them out, you can sound ungrateful: 友達が手伝った never says that it was you your friend helped.
 - 友達[ともだち] が 宿題[しゅくだい] を 手伝[てつだ]って {くれました} 。|My friend helped me with my homework.|あげました,もらいました,やりました

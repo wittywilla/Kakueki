@@ -2028,7 +2028,7 @@
 # Set phrases with ki and the body
 @ 気がする|きがする
 - この 道[みち] 、 前[まえ] に も 通[とお]った {気[き] が する} 。|I've got a feeling we've been down this road before.
-! It follows a whole phrase, like 忘れた気がする. 気がしない means "I don't feel as if...", not "I don't feel like it".
+! It follows a whole phrase, like 忘れた気がする. After a past or ている form, 気がしない means "I don't feel as if...". After a dictionary form it does mean "I don't feel like doing it": 食べる気がしない.
 @ 気がつく|きがつく
 - {気[き] が ついたら} 、 もう 夜[よる] の 十時[じゅうじ] だった 。|When I next noticed the time, it was already ten at night.
 - お釣[つ]り が 足[た]りない こと に 、 家[いえ] で {気[き] が ついた} 。|I only noticed at home that I'd been given too little change.

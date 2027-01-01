@@ -470,7 +470,7 @@
 ランプ|lamp
 電灯|electric light
 忌憚|(忌憚のない) frank
-閉口|being at a loss
+閉口|being fed up, not knowing what to do with something
 重宝|finding something handy
 存在|existence
 賞味|(賞味期限) best-before date
@@ -1178,3 +1178,13 @@
 正反対|the exact opposite
 響きました|resonated (響く)
 響いた|resonated (響く)
+びり|last place
+びくびく|jumpy, nervous
+見始めたら|once you start looking (見始める)
+お急ぎ|in a hurry (polite)
+満了|expiry, end of a term
+入れ直します|put in again, redo (入れ直す)
+オンライン|online
+ご親切|kindness (polite)
+インタビュー|interview
+行いました|carried out, held (行う)

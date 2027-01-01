@@ -40,4 +40,15 @@ The first version for people to try.
 - Every manga speech bubble has its own sound button, and every word can be tapped.
 - Writing practice checks where each stroke sits. A stroke that keeps going wrong is shown again, and you get a few extra goes.
 - Typing at every level, from copying a short word to writing whole sentences.
+- **Today** on the map: a short trip made for you, with what's due, your next lesson and something to read or say. Choose 5, 10 or 20 minutes.
+- Every word from N5 to N1 has at least one example sentence, 4,815 in all, and about 900 short notes cover the things that trip learners up.
+- Clearer N5 and N4 grammar explanations that show how to build each form.
+- Lessons start by telling you what you'll be able to say, and end with you saying it.
+- Gentle sounds as you set off, pass the halfway stop and arrive, and a little tune that builds when you get several right in a row. Misses have soft, friendly sounds.
+- 206 conversations you take part in, from saying hello to N1 negotiations.
+- Ekimae Radio, 36 programmes to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
+- 31 new manga, 71 in all.
+- A fresh look for the map, stops, Progress and the end of each lesson, and a welcome that has you reading your first Japanese word within seconds.
+- On super-ultrawide (32:9) screens, the app sits between Mike's platform and a picnic under the blossom.
+- A full read-through of all the Japanese by a second AI: about 155 corrections to phrasing, politeness, readings, notes and quiz choices. A native speaker's check is still to come.
 - Optional downloads for extra voices (VOICEVOX) and speech recognition (Kotoba-Whisper).

@@ -717,7 +717,7 @@
 @ 電流|でんりゅう
 - 柵[さく] に は {電流[でんりゅう]} が 流[なが]れて いる ので 、 触[さわ]らない で ください 。|There's an electric current running through the fence, so please don't touch it.
 @ 濃度|のうど
-- 塩水[えんすい] の {濃度[のうど]} を 三[さん] パーセント に すれば 、 貝[かい] が 砂[すな] を 吐[は]く 。|Make the salt water three per cent in concentration and the clams will spit out their sand.
+- 塩水[しおみず] の {濃度[のうど]} を 三[さん] パーセント に すれば 、 貝[かい] が 砂[すな] を 吐[は]く 。|Make the salt water three per cent in concentration and the clams will spit out their sand.
 @ 放射線|ほうしゃせん
 - レントゲン で 浴[あ]びる {放射線[ほうしゃせん]} は 、 ごく わずか です 。|The amount of radiation you're exposed to in an X-ray is tiny.
 @ 沸騰|ふっとう

@@ -243,7 +243,7 @@
 @ 盲点|もうてん
 - その 手口[てぐち] は 、 警備[けいび] の {盲点[もうてん]} を 突[つ]いた もの だった 。|The trick took advantage of a blind spot in the security.
 @ 観点|かんてん
-- 安全[あんぜん] の {観点[かんてん]} から 、 窓[まど] は 少[すこ]し しか 開[ひら]きません 。|From a safety standpoint, the windows only open a little.
+- 安全[あんぜん] の {観点[かんてん]} から 、 窓[まど] は 少[すこ]し しか 開[あ]きません 。|From a safety standpoint, the windows only open a little.
 - 少[すこ]し 違[ちが]った {観点[かんてん]} から 考[かんが]えて みよう 。|Let's try looking at it from a slightly different angle.
 @ 脈絡|みゃくらく
 - 酔[よ]った 父[ちち] の 話[はなし] に は 、 まったく {脈絡[みゃくらく]} が ない 。|When Dad's been drinking, there's no thread at all to what he says.
@@ -945,7 +945,7 @@
 # Graceful motion
 @ 赴く|おもむく
 - 記者[きしゃ] は すぐ に 現地[げんち] へ {赴[おもむ]いた} 。|The reporter headed straight for the scene.
-- 予定[よてい] を 決[き]めず 、 気[き] の {赴[おもむ]く} まま に 旅[たび] を したい 。|I'd like to travel without any plans, going wherever the mood takes me.
+- 予定[よてい] を 決[き]めず 、 心[こころ] の {赴[おもむ]く} まま に 旅[たび] を したい 。|I'd like to travel without any plans, going wherever the mood takes me.
 @ 佇む|たたずむ
 - 橋[はし] の 上[うえ] に 、 着物[きもの] 姿[すがた] の 女性[じょせい] が {佇[たたず]んで} いた 。|A woman in a kimono was standing quietly on the bridge.
 @ さまよう|さまよう
@@ -972,7 +972,7 @@
 @ 潜る|もぐる
 - 沖縄[おきなわ] の 海[うみ] に {潜[もぐ]って} 、 ウミガメ を 見[み]た よ 。|I went diving in Okinawa and saw a sea turtle.
 - 寒[さむ]い から 、 また 布団[ふとん] に {潜[もぐ]っちゃった} 。|It was so cold that I burrowed back under the duvet.
-! Same kanji as 潜む (ひそむ), so the ending tells you how to read it.
+! Same kanji as 潜む (ひそむ). 潜る can also be read くぐる, "to pass under or through", so check the context.
 @ 忍び寄る|しのびよる
 - 朝晩[あさばん] は 涼[すず]しく 、 秋[あき] の 気配[けはい] が {忍[しの]び寄[よ]って} いる 。|Mornings and evenings are cool, and autumn is creeping up on us.
 @ 翻る|ひるがえる

@@ -218,7 +218,7 @@
 うどん|うどん|n|udon noodles
 おにぎり|おにぎり|n|rice ball
 メニュー|メニュー|n|menu
-グラス|グラス|n|wine glass
+グラス|グラス|n|glass (for wine, beer and other cold drinks)
 # Things around you|カタカナ|katakana
 ホテル|ホテル|n|hotel
 スーパー|スーパー|n|supermarket

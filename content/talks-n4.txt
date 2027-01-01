@@ -23,9 +23,9 @@
 ミケ> メイ 、 どうした の ？ 元気[げんき] が ない ね 。|What's wrong, Mei? You seem a bit down.
 メイ> うん … 。 試験[しけん] に 落[お]ちちゃった の 。|Yeah… I failed my exam.
 ミケ> そっか 。 それ は 残念[ざんねん] だった ね 。|Oh no. I'm sorry to hear that.
-メイ> 毎日[まいにち] 頑張[がんば]った のに 、 悲[かな]しい 。|I worked at it every day, so I'm really sad.
+メイ> 毎日[まいにち] 頑張[がんば]った のに 、 だめ だった 。 悲[かな]しい よ 。|I worked at it every day and still failed. I'm so sad.
 ミケ> メイ なら 、 次[つぎ] は きっと 大丈夫[だいじょうぶ] だ よ 。|You'll be fine next time, Mei, I'm sure.
-メイ> ありがとう 。 ちょっと 安心[あんしん] した 。|Thanks. I feel a bit better.
+メイ> ありがとう 。 ちょっと 元気[げんき] が 出[で]た 。|Thanks. I feel a bit better.
 ミケ> おいしい もの を 食[た]べれば 、 もっと 元気[げんき] に なる よ 。|You'll feel even better if you eat something nice.
 メイ> ふふ 、 ミケ が お腹[なか] 空[す]いて いる ん でしょ ？|Ha, you're the one who's hungry, aren't you?
 ? Why is Mei sad? | She failed an exam | She's hungry | She lost something
@@ -39,7 +39,7 @@
 ミケ> よかった ！ 今[いま] から 取[と]り に 行[い]って も いい です か 。|Thank goodness! May I go and collect it now?
 駅員> はい 。 電話[でんわ] を して おきます ね 。|Yes. I'll phone ahead for you.
 ? Where's the bag now? | At the last station on the line | Still on the train | At this station
-= What to shout if you see someone leave something | すみません 、 落[お]としました よ ！ | Excuse me, you've dropped something!
+= What to shout if you see someone leave something | すみません 、 忘[わす]れ物[もの] です よ ！ | Excuse me, you've left something behind!
 @ n4-broken | N4/Daily life | シャワーが こわれました | The shower's broken | report a fault to your landlord | home-room
 大家さん> はい 、 もしもし 。|Hello?
 ミケ> 二階[にかい] の ミケ です 。 シャワー が 壊[こわ]れて 、 お湯[ゆ] が 出[で]ない ん です 。|It's Mike, from upstairs. The shower's broken, and there's no hot water.
@@ -55,7 +55,7 @@
 鈴木> ええ 。 でも 、 まだ エレベーター は 使[つか]わないで ください 。|Yes. But don't use the lift yet.
 ミケ> 分[わ]かりました 。 火[ひ] は 消[け]して あります か 。|All right. Has the gas been turned off?
 鈴木> 大丈夫[だいじょうぶ] です 。 お湯[ゆ] は 沸[わ]かして いません でした から 。|It's fine. Nobody was boiling any water.
-ミケ> 家族[かぞく] に 心配[しんぱい] されて いる と 思[おも]う ので 、 連絡[れんらく] します 。|I expect my family's worried about me, so I'll get in touch with them.
+ミケ> 家族[かぞく] が 心配[しんぱい] して いる と 思[おも]う ので 、 連絡[れんらく] します 。|I expect my family's worried about me, so I'll get in touch with them.
 ? What shouldn't they use yet? | The lift | The phone | The kettle
 = To a friend, by message | こっち は 無事[ぶじ] だ よ 。 そっち は ？ | We're safe here. How about you?
 @ n4-visit | N4/Body and care | おみまい | Visiting the sick | visit someone who's unwell and wish them better | clinic-room
@@ -92,7 +92,7 @@
 店員> 困[こま]った なあ 。 倉庫[そうこ] の ドア が 開[あ]かない ん です 。|Oh dear. The storeroom door won't open.
 ミケ> 鍵[かぎ] は 回[まわ]りました か 。|Did the key turn?
 店員> はい 。 でも 、 押[お]して も 引[ひ]いて も 動[うご]きません 。|Yes. But it won't budge, whether I push or pull.
-ミケ> 何[なに] か が 落[お]ちて 、 止[と]まって いる の かもしれません 。|Something might have fallen and be blocking it.
+ミケ> 何[なに] か が 落[お]ちて 、 邪魔[じゃま] に なって いる の かもしれません 。|Something might have fallen and be blocking it.
 店員> ああ 、 箱[はこ] が たくさん ある から … 。|Ah, there are a lot of boxes in there…
 ミケ> 少[すこ]し 上[あ]げながら 押[お]して みましょう 。 … 開[あ]きました ！|Let's try lifting it a little as we push. … It's open!
 店員> すごい ！ 何[なん]でも できる ん です ね 。|Amazing! Is there anything you can't do?
@@ -133,7 +133,7 @@
 ミケ> 昨日[きのう] 食[た]べ過[す]ぎて しまって 、 まだ 気持[きも]ち が 悪[わる]い ん です 。|I ate too much yesterday, and I still feel sick.
 薬剤師> それ は つらい です ね 。 お酒[さけ] も 飲[の]みました か 。|That's rough. Did you drink alcohol, too?
 ミケ> いいえ 、 お酒[さけ] は 飲[の]んで いません 。 いい 薬[くすり] を 選[えら]んで いただけません か 。|No, I didn't drink. Could you choose a good medicine for me?
-薬剤師> こちら を 食事[しょくじ] の 前[まえ] に 飲[の]んで ください 。 三日[みっか] 飲[の]んで も 治[なお]らなければ 、 病院[びょういん] に 行[い]って ほしい です 。|Take this before meals. If you're not better after three days, I'd like you to see a doctor.
+薬剤師> こちら を 食事[しょくじ] の 前[まえ] に 飲[の]んで ください 。 三日[みっか] 飲[の]んで も 治[なお]らなければ 、 病院[びょういん] に 行[い]って ください 。|Take this before meals. If you're not better after three days, please see a doctor.
 ミケ> 分[わ]かりました 。 丁寧[ていねい] に 説明[せつめい] して くださって 、 ありがとうございます 。|I will. Thank you for explaining it so carefully.
 ? When should Mike take the medicine? | Before meals | After meals | At bedtime
 = To a friend | 薬[くすり] 、 持[も]って いない ？ | You haven't got any medicine, have you?
@@ -149,7 +149,7 @@
 = To a friend | 座[すわ]って 座[すわ]って 。 何[なに] 飲[の]む ？ | Sit down, sit down. What do you want to drink?
 = To a coworker from another office | どうぞ 、 座[すわ]って ください 。 | Please, have a seat.
 @ n4-phonecall | N4/Humble and set phrases | でんわを うける | Answering the phone | take a phone call at work | office-room
-電話> もしもし 、 桜[さくら] 銀行[ぎんこう] の 森[もり] と 申[もう]します 。|Hello, this is Mori from Sakura Bank.
+電話> 桜[さくら] 銀行[ぎんこう] の 森[もり] と 申[もう]します 。|Hello, this is Mori from Sakura Bank.
 ミケ> いつも お世話[せわ] に なって おります 。|Thank you for your continued support.
 電話> こちらこそ 。 佐藤[さとう]さん は いらっしゃいます か 。|Thank you, too. Is Satō there?
 ミケ> 申[もう]し訳[わけ] ございません 。 佐藤[さとう] は 今[いま] 、 席[せき] を 外[はず]して おります 。|I'm very sorry. Satō is away from the desk at the moment.
@@ -191,7 +191,7 @@
 ミケ> 先生[せんせい] 、 遅刻[ちこく] して すみません 。 車両[しゃりょう] 点検[てんけん] で 電車[でんしゃ] が 止[と]まって いました 。|I'm sorry I'm late. The trains were stopped for an inspection.
 先生> それ は 大変[たいへん] でした ね 。 席[せき] に 着[つ]いて ください 。|That must have been difficult. Please take your seat.
 ミケ> はい 。 あの 、 レポート は いつ まで に 出[だ]せば いい です か 。|Yes. Um, when do we have to hand in the report?
-先生> 金曜日[きんようび] まで に 出[だ]して ください 。 辞書[じしょ] は 調[しら]べる の に 使[つか]って も いい です よ 。|By Friday, please. You may use a dictionary to look things up.
+先生> 金曜日[きんようび] まで に 出[だ]して ください 。 辞書[じしょ] を 使[つか]って 調[しら]べて も いい です よ 。|By Friday, please. You may use a dictionary to look things up.
 ミケ> 分[わ]かりました 。 間違[まちが]えた ところ は 、 後[あと] で 直[なお]して いただけます か 。|All right. Could you correct my mistakes afterwards?
 先生> もちろん です 。 大切[たいせつ] な の は 、 自分[じぶん] の 言葉[ことば] で 書[か]く こと です よ 。|Of course. What matters is that you write it in your own words.
 ? When is the report due? | By Friday | On Saturday | Today
@@ -240,7 +240,7 @@
 @ n4-size | N4/Shops and clothes | しちゃくしても いいですか | May I try this on? | try clothes on and ask about price | konbini-till
 ミケ> すみません 、 この セーター を 着[き]て みて も いい です か 。|Excuse me, may I try this jumper on?
 店員> はい 、 こちら で どうぞ 。 … サイズ は いかが です か 。|Of course, in here. … How's the size?
-ミケ> 腕[うで] の 長[なが]さ は いい です が 、 少[すこ]し きつい です 。|The sleeves are the right length, but it's a bit tight.
+ミケ> 袖[そで] の 長[なが]さ は ちょうど いい です が 、 少[すこ]し きつい です 。|The sleeves are the right length, but it's a bit tight.
 店員> では 、 一[ひと]つ 大[おお]きい サイズ を お持[も]ち します 。|I'll bring you the next size up, then.
 ミケ> お願[ねが]いします 。 チラシ に よる と 、 今日[きょう] は 割引[わりびき] が ある そう です が 。|Yes, please. According to the flyer, there's a discount today.
 店員> はい 、 レジ で 二割引[にわりびき] に なります 。|Yes, you'll get twenty per cent off at the till.
@@ -280,7 +280,7 @@
 ミケ> あの 、 よろしければ お掛[か]け ください 。|Excuse me, please have my seat if you'd like.
 おばあさん> まあ 、 いい ん です か 。 次[つぎ] の 駅[えき] まで です から 、 大丈夫[だいじょうぶ] です よ 。|Oh, are you sure? I'm only going to the next station, so I'm fine.
 ミケ> 揺[ゆ]れて 危[あぶ]ない です から 、 どうぞ 。|It's shaking, and it isn't safe. Please.
-おばあさん> じゃあ 、 お言葉[ことば] に 甘[あま]えて 。 若[わか]い のに 、 えらい わ ね 。|Then I'll take you up on that. How thoughtful, for someone so young.
+おばあさん> じゃあ 、 お言葉[ことば] に 甘[あま]えて 。 ご親切[しんせつ] に 、 ありがとう ね 。|Then I'll take you up on that. That's very kind of you.
 ミケ> いいえ 。 お荷物[にもつ] 、 お持[も]ち しましょう か 。|Not at all. Shall I hold your bags for you?
 おばあさん> ありがとう 。 でも 、 軽[かる]い から 平気[へいき] よ 。|Thank you. But they're light, so I'm fine.
 ? Why does the grandmother hesitate at first? | She's getting off at the next station | She doesn't like the seat | Her bags are heavy
@@ -301,7 +301,7 @@
 佐藤> そう です か 。 じゃあ 、 駅[えき] まで 送[おく]ります よ 。|I see. I'll walk you to the station, then.
 ミケ> 大丈夫[だいじょうぶ] です 。 今日[きょう] は とても 楽[たの]しかった です 。|There's no need. I had a wonderful time today.
 佐藤> こちらこそ 。 ぜひ また 来[き]て ください 。|So did I. Do come again.
-ミケ> 今度[こんど] は 代[か]わりに うち に 来[き]て ください ね 。|Next time, come round to mine instead.
+ミケ> 今度[こんど] は ぜひ うち に も 来[き]て ください ね 。|Next time, do come round to mine.
 ? Why does Mike have to leave? | There's an early start tomorrow | The last train is leaving | It's going to rain
 = To a friend | じゃ 、 そろそろ 帰[かえ]る ね 。 | Right, I'm off soon.
 @ n4-extension | N4/Joining and measuring | ばあいは どうすれば？ | What if I can't come? | ask what happens if things change | hall-room

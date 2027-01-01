@@ -117,7 +117,7 @@ export function teach(item) {
     add(c, h('p.kicker', item.script), h('div.big.glyph', { lang: 'ja' }, item.char), h('p.cue', item.romaji), sayBtn(item.char), other && h('p.muted', `${item.script === 'hiragana' ? 'Katakana' : 'Hiragana'} for the same sound: `, h('span', { lang: 'ja' }, other.char)));
   } else if (item.kind === 'kanji') {
     add(c, h('p.kicker', `${card(item.id) ? 'Kanji' : 'New kanji'} · ${item.strokes} ${item.strokes === 1 ? 'stroke' : 'strokes'}`), h('div.big.glyph', { lang: 'ja' }, item.char), h('p.cue', item.en),
-      h('dl.readings', item.kun.length ? [h('dt', 'On its own'), h('dd', { lang: 'ja' }, item.kun.join('、'))] : [], [h('dt', 'In compounds'), h('dd', { lang: 'ja' }, item.on.join('、'))]),
+      h('dl.readings', item.kun.length ? [h('dt', 'On its own'), h('dd', { lang: 'ja' }, item.kun.join('、'))] : [], item.on.length ? [h('dt', 'In compounds'), h('dd', { lang: 'ja' }, item.on.join('、'))] : []),
       h('ul.words', kanjiWords(item).slice(0, 3).map(w => h('li', h('span', wordFace(w)), h('span.muted', w.en)))));
   } else {
     add(c, h('p.kicker', 'Grammar'), h('div.big.long', { lang: 'ja' }, item.title), h('p.cue', item.en), h('p.note', item.body),

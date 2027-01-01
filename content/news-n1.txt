@@ -103,7 +103,7 @@
 
 @ w-n1-tech | N1 | Technology | Opinion | 忘[わす]れられる 権利[けんり]|The right to be forgotten | koban-room | 佐藤
 十代[じゅうだい] の 軽率[けいそつ] な 投稿[とうこう] が 、 十年後[じゅうねんご] の 就職[しゅうしょく] を 阻[はば]む 。 もはや 絵空事[えそらごと] で は ない 。|A thoughtless post in your teens gets in the way of a job ten years later. That's no longer far-fetched.
-ひとたび 網[あみ] の 上[うえ] に 放[はな]たれた 言葉[ことば] は 、 本人[ほんにん] が 忘[わす]れて も 、 検索[けんさく] 一[ひと]つ で よみがえる 。|Once words have been released on to the net, they come back to life with a single search, even if the person who wrote them has forgotten.
+ひとたび ネット 上[じょう] に 放[はな]たれた 言葉[ことば] は 、 本人[ほんにん] が 忘[わす]れて も 、 検索[けんさく] 一[ひと]つ で よみがえる 。|Once words have been released on to the net, they come back to life with a single search, even if the person who wrote them has forgotten.
 
 「 忘[わす]れられる 権利[けんり] 」 は 、 こう した 事態[じたい] を 受[う]けて 唱[とな]えられる ように なった 。|It was in response to this that people began to call for a "right to be forgotten".
 古[ふる]く なった 個人[こじん] 情報[じょうほう] の 削除[さくじょ] を 、 検索[けんさく] 事業者[じぎょうしゃ] に 求[もと]める 権利[けんり] で ある 。|It is the right to ask search companies to remove personal information that's out of date.

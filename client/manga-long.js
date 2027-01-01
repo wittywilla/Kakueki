@@ -45,7 +45,7 @@ mei R puzzled hip,down; haru L happy hold,hold hold=pudding,l;pudding,r
 ハル> … プリン に 、 入[はい]って います=いる 。|…They're in the pudding.
 [flash mid] Mei bursts out laughing. Mike sits between them, already holding a spoon.
 mei R happy; mike 170 happy hold hold=spoon,c,120; haru 60 sweat down,head
-ミケ> 正[ただ]しい です 。 いただきます 。|Correct. Let's eat.
+ミケ> その 通[とお]り です 。 いただきます 。|Correct. Let's eat.
 ? メイ は 何[なに] を 頼[たの]みました=頼む か 。 | 牛乳[ぎゅうにゅう] と 卵[たまご] と パン です 。 | プリン と お茶[ちゃ] です 。 | 肉[にく] と 魚[さかな] です 。
 ? ハル は 何[なに] を 買[か]いました=買う か 。 | プリン です 。 | 牛乳[ぎゅうにゅう] です 。 | 何[なに] も 買[か]いません=買う でした 。
 ~ と joins nouns in a complete list: milk and eggs and bread. プリンに入っています: it's true, puddings are made of milk and eggs.
@@ -82,7 +82,7 @@ haru R dizzy; mike L happy
 haru R puzzled; mike L sweat up-l
 ミケ> 私[わたし] も 、 とても 忙[いそが]しかった=忙しい です 。|I was very busy, too.
 ? ミケ は 、 午前[ごぜん] 十時[じゅうじ] から 何[なに] を しました=する か 。 | 寝[ね]ました=寝る 。 | 出[で]かけました=出かける 。 | 掃除[そうじ] を しました=する 。
-? ハル は いつ 帰[かえ]りました=帰る か 。 | 五時[ごじ] の 後[あと] です 。 | 一時[いちじ] です 。 | 朝[あさ] です 。
+? ハル は いつ 帰[かえ]りました=帰る か 。 | 五時[ごじ] すぎ です 。 | 一時[いちじ] です 。 | 朝[あさ] です 。
 ~ から is "from" and まで is "until". いってきます and いってらっしゃい always come as a pair, as do ただいま and おかえりなさい.
 
 # m-l-densha | N5 | 雨[あめ] の 電車[でんしゃ] | The rainy train
@@ -106,7 +106,7 @@ haru C! happy
 ハル> 今日[きょう] は いい 日[ひ] です 。|It's a good day today.
 [station mid] The old woman holds out an umbrella through the train doors. Haru has already got off.
 gran L shock down,hold hold=umbrella,r,70; haru R happy pose=walk
-おばあさん> 傘[かさ] ！ 傘[かさ] を 忘[わす]れました=忘れる よ ！|Your umbrella! You've forgotten it!
+おばあさん> 傘[かさ] ！ 傘[かさ] を 忘[わす]れて=忘れる います=いる よ ！|Your umbrella! You've forgotten it!
 [rain wide] The train has gone. Haru stands soaked on the platform, still smiling faintly.
 haru 170 sweat
 ! ザーザー
@@ -135,7 +135,7 @@ haru 250 puzzled pose=crouch face=-1; + desk 110 150 80 back
 ハル> 机[つくえ] の 下[した] に も ありません 。|Not under the desk, either.
 [cafe mid] At the café, the waiter shakes their head.
 clerk R puzzled; haru L sweat; + table 170 190 60 back
-ハル> すみません 、 鍵[かぎ] が ありました=ある か 。|Excuse me, did you find a key?
+ハル> すみません 、 鍵[かぎ] は ありません でした か 。|Excuse me, did you find a key?
 店員> いいえ 、 ありません でした 。|No, I'm afraid not.
 [speed wide] Haru runs through the streets.
 haru 170 sweat pose=run face=-1; + puff 240 184 120
@@ -169,7 +169,7 @@ mei R happy; mike 170 happy; haru 60 happy down,hold hold=cup,r,110
 ? 鍵[かぎ] は どこ に ありました=ある か 。 | 家[いえ] の 中[なか] です 。 | 喫茶店[きっさてん] です 。 | 会社[かいしゃ] です 。
 ~ あります is for things and います for living things. なくしました is "I lost it", and ありませんでした "it wasn't there".
 
-# m-l-tanjobi | N5 | 誕生日[たんじょうび] は いつ ？ | Whose birthday?
+# m-l-tanjobi | N5 | 誕生日[たんじょうび] は いつ ？ | When's the birthday?
 [room mid] Mike points at a calendar with a big circle on it.
 mike L happy point; haru R puzzled down,chin; + calendar 170 80 90 back
 ミケ> 明日[あした] は 、 何[なん] の 日[ひ] です か 。|What day is tomorrow?
@@ -353,7 +353,7 @@ mei C! sleepy; + flash 290 40 130
 ハル> あ 、 メイ 、 目[め] を 閉[と]じて いる よ 。|Oh, Mei, your eyes are shut.
 [flash mid] The second try. Mike is in the middle of a yawn.
 mike C! yawn
-メイ> 今度[こんど] は 、 ミケ が 口[くち] を 開[あ]けて=開ける いる 。|This time Mike's mouth is open.
+ハル> 今度[こんど] は 、 ミケ が 口[くち] を 開[あ]けて=開ける いる 。|This time Mike's mouth is open.
 [room wide] The third try. Haru races to get into the picture.
 haru 240 sweat pose=run face=-1; mei 100 happy; mike 50 happy; + puff 300 184 110
 ! ダダダ
@@ -403,7 +403,7 @@ kid 110 happy pose=walk; mike 180 happy; haru 275 happy pose=walk face=-1
 [station mid] The stationmaster picks up a microphone.
 clerk R happy down,mouth; kid 90 happy
 駅長> お母[かあ]さん を 呼[よ]びます=呼ぶ から 、 待[ま]って=待つ いて=いる ください ね 。|I'll call your mum, so just wait here.
-アナウンス> ケン さん の お母様[かあさま] 、 駅長室[えきちょうしつ] まで お越[こ]し ください 。|Would Ken's mother please come to the stationmaster's office?
+アナウンス> ケン くん の お母様[かあさま] 、 駅長室[えきちょうしつ] まで お越[こ]し ください 。|Would Ken's mother please come to the stationmaster's office?
 [speed wide] Mei comes running, out of breath.
 mei 190 sweat pose=run face=-1; + puff 270 184 110
 ! ダダダ
@@ -526,7 +526,7 @@ mei C! shock head,head
 メイ> … そう いえば 、 そう だ ね 。|…Now you mention it.
 [night wide] They carry every box back up. Mike rides on top.
 haru 110 dizzy pose=walk; mei 210 dizzy pose=walk; mike 290 happy
-! ポツン
+! グルグル
 ミケ> 引[ひ]っ越[こ]し=引っ越す は 、 いい 運動[うんどう] です ね 。|Moving house is such good exercise.
 ? 箱[はこ] は どうして 重[おも]かった=重い です か 。 | 漫画[まんが] が 入[はい]って いた=いる から 。 | ミケ が 入[はい]って いた=いる から 。 | 服[ふく] が 多[おお]かった=多い から 。
 ? 二時間[にじかん] 、 ハル は 何[なに] を して いました=いる か 。 | 漫画[まんが] を 読[よ]んで=読む いた=いる 。 | 箱[はこ] を 運[はこ]んで=運ぶ いた=いる 。 | 昼寝[ひるね] を して いた=いる 。
@@ -538,13 +538,13 @@ haru 110 dizzy pose=walk; mei 210 dizzy pose=walk; mike 290 happy
 [cafe mid] Mei waits at a café table, phone to her ear.
 mei R puzzled ear,down hold=phone,l; + table 120 190 60
 メイ> 今[いま] 、 どこ ？ もう 三十分[さんじゅっぷん] も 待[ま]って=待つ いる ん だ けど 。|Where are you? I've been waiting half an hour.
-ハル> ごめん 、 もう 出[で]た=出る ところ ！|Sorry, I've just left!
+ハル> ごめん 、 今[いま] 出[で]た=出る ところ ！|Sorry, I've just left!
 [room mid] Haru is at home in front of the bathroom mirror, hair everywhere, phone in hand. Mike watches coldly.
 haru R sweat ear,down hold=phone,l; mike L smug
 ! ギクッ
 ミケ> 出[で]た=出る の は 、 布団[ふとん] から です よ ね 。|What you've just left is your bed, isn't it?
 ? ハル は 、 本当[ほんとう] は どこ に います=いる か 。 | まだ 家[いえ] に いる 。 | 電車[でんしゃ] の 中[なか] に いる 。 | 店[みせ] の 前[まえ] に いる 。
-~ 〜たところ means "have only just". It doesn't say what you have just done, which is why Haru gets away with it.
+~ 〜たところ means "have only just". 出た doesn't say what Haru has just left, which is why it isn't quite a lie.
 
 # m-l-sale | N3 | 七割引[ななわりび]き | Seventy per cent off
 [shop mid] Haru holds up a book in triumph. Mike looks doubtful.
@@ -660,7 +660,7 @@ haru 110 sad; mike 50 sad; + house 256 116 90 back
 ハル> 泊[と]まる 所[ところ] なんて 、 あり=ある そう に ない ね 。|Doesn't look as if there's anywhere to stay.
 [snow mid] An old woman opens her door and waves them in.
 gran R happy wave,down; haru L shock
-おばあさん> そんな 所[ところ] に いたら=いる 、 凍[こお]って=凍る しまう よ 。 お入[はい]り 。|You'll freeze standing out there. Come in.
+おばあさん> そんな 所[ところ] に いたら=いる 、 凍[こご]えて=凍える しまう よ 。 お入[はい]り 。|You'll freeze standing out there. Come in.
 [room mid] Everyone sits round a low table with steaming cups.
 gran R happy down,hold hold=cup,r,110; haru 130 happy hold,down hold=cup,l,110; mike 50 happy k=1.2; + puff 190 60 110
 ! ホッ
@@ -788,7 +788,7 @@ boss R smug point,down; haru L sweat wear=work
 [night wide] Midnight. Haru and Mike wait on a dark platform with a camera.
 haru R sweat hold,hold hold=camera,c,40; mike L sleepy
 ! シーン
-ハル> 幽霊[ゆうれい] 電車[でんしゃ] なんて 、 いる わけ が ない よ 。|There's no such thing as a ghost train.
+ハル> 幽霊[ゆうれい] 電車[でんしゃ] なんて 、 ある わけ が ない よ 。|There's no such thing as a ghost train.
 [tone mid] The stationmaster appears behind them in the dark.
 clerk R smug; haru L shock
 ! ビクッ
@@ -803,7 +803,7 @@ haru R shock hold,hold; mike L shock up-r; + flash 170 30 160
 ハル> き 、 来[き]た=来る ！|I-it's here!
 [night wide] A dark train glides in. Nobody is in the windows.
 haru 285 shock cheek,cheek; + train 120 140 100 back
-! ゴロゴロ
+! ガタガタ
 ハル> 誰[だれ] も 乗[の]って=乗る いない=いる の に 、 動[うご]いて=動く いる …|It's moving, and there's nobody on board…
 [focus close] The camera shakes in Haru's hands.
 haru C! sweat cam,cam hold=camera,c,46
@@ -902,7 +902,7 @@ boss C! puzzled hold,chin hold=paper,l,54
 [cafe mid] A year later. The old waiting room is a café. The official is there, in secret, with a cake.
 boss R sweat down,hold hold=fork,r; mike L smug; + table 250 190 60; cake 236 168 50
 ! ギクッ
-ミケ> 視察[しさつ] 、 週[しゅう] に 三度目[さんどめ] で ございます ね 。|Your third inspection this week, I believe.
+ミケ> 視察[しさつ] 、 今週[こんしゅう] 三度目[さんどめ] で ございます ね 。|Your third inspection this week, I believe.
 ? 担当者[たんとうしゃ] が 駅[えき] を 残[のこ]せない=残す と した=する 理由[りゆう] は 何[なん] です か 。 | 維持[いじ] に 費用[ひよう] が かかる から 。 | 住民[じゅうみん] が 反対[はんたい] した=する から 。 | 歴史[れきし] が 浅[あさ]い から 。
 ? ハル の 案[あん] は 、 どんな 点[てん] で 優[すぐ]れて=優れる いました=いる か 。 | 思[おも]い と 採算[さいさん] を 両立[りょうりつ] させた 点[てん] 。 | 建物[たてもの] を 新[あたら]しく=新しい した=する 点[てん] 。 | 費用[ひよう] を 国[くに] に 頼[たよ]った=頼る 点[てん] 。
 ? 最後[さいご] の 場面[ばめん] の 「 視察[しさつ] 」 は 、 実際[じっさい] は 何[なん] です か 。 | ケーキ を 食[た]べ=食べる に 来[き]て=来る いる だけ 。 | 建物[たてもの] の 安全[あんぜん] の 確認[かくにん] 。 | 店[みせ] を 閉[し]める 準備[じゅんび] 。

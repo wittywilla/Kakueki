@@ -7,7 +7,7 @@ In a restaurant|何[なに] を 飲[の]みます か 。|What would you like to
 Meeting someone|お仕事[しごと] は 何[なん] です か 。|What do you do?|私[わたし] は 学生[がくせい] です 。|I'm a student.
 In a shop|これ は いくら です か 。|How much is this?|それ は 五百円[ごひゃくえん] です 。|That's 500 yen.
 Making plans|何時[なんじ] に 会[あ]います か 。|What time shall we meet?|七時[しちじ] に 駅[えき] で 会[あ]いましょう 。|Let's meet at the station at seven.
-Talking about family|兄弟[きょうだい] が います か 。|Have you got any brothers or sisters?|はい 、 妹[いもうと] が 一人[ひとり] います 。|Yes, one younger sister.
+Talking about family|兄弟[きょうだい] は います か 。|Have you got any brothers or sisters?|はい 、 妹[いもうと] が 一人[ひとり] います 。|Yes, one younger sister.
 At home|今晩[こんばん] 、 何[なに] を 食[た]べます か 。|What are we having tonight?|カレー を 作[つく]ります 。|I'm making curry.
 Talking about work|どうやって 会社[かいしゃ] に 行[い]きます か 。|How do you get to work?|毎日[まいにち] 電車[でんしゃ] で 行[い]きます 。|I go by train every day.
 At the doctor's|どう しました か 。|What seems to be the problem?|昨日[きのう] から 頭[あたま] が 痛[いた]い です 。|I've had a headache since yesterday.
@@ -60,7 +60,7 @@ In a meeting|この 案[あん] に 反対[はんたい] する 理由[りゆう
 Making plans|今度[こんど] の 旅行[りょこう] 、 どう する ？|What shall we do about the trip?|天気[てんき] 次第[しだい] だ けど 、 海[うみ] に 行[い]きたい な 。|It depends on the weather, but I'd like to go to the sea.
 With friends|試験[しけん] 、 だめ だった ん だって ？|I hear the exam didn't go well?|落[お]ち込[こ]んで も 仕方[しかた] が ない から 、 また 頑張[がんば]る よ 。|There's no use moping. I'll just try again.
 At the ward office|手続[てつづ]き に は 何[なに] が 必要[ひつよう] です か 。|What do I need for the paperwork?|身分[みぶん] を 証明[しょうめい] できる もの を お持[も]ち ください 。|Please bring something that proves who you are.
-At work|田中[たなか]さん に 頼[たの]んで も いい です か 。|Is it all right to ask Tanaka-san?|忙[いそが]し そう だ から 、 避[さ]けた ほう が いい です よ 。|They look busy, so I'd avoid it.
+At work|田中[たなか]さん に 頼[たの]んで も いい です か 。|Is it all right to ask Tanaka-san?|忙[いそが]し そう だ から 、 やめて おいた ほう が いい です よ 。|They look busy, so I'd avoid it.
 In a shop|昨日[きのう] 買[か]った 時計[とけい] が 動[うご]かない ん です が 。|The watch I bought yesterday doesn't work.|すぐ に 新[あたら]しい 品[しな] と お取[と]り替[か]え いたします 。|We'll exchange it for a new one right away.
 # N1
 In a meeting|この 方針[ほうしん] に ついて 、 ご意見[いけん] を 伺[うかが]えます か 。|Could we have your view on this policy?|趣旨[しゅし] に は 賛成[さんせい] です が 、 根拠[こんきょ] が 不十分[ふじゅうぶん] です 。|I agree with the aim, but the evidence isn't strong enough.

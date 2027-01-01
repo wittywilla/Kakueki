@@ -57,7 +57,7 @@
 ! から に は|〜からには: now that it's so, you have to follow through.
 ! 引[ひ]き受[う]けた|引き受ける is to take on a job.
 部長> 気持[きも]ち は 分[わ]かります が 、 無理[むり] を して 倒[たお]れたら 、 元[もと] も 子[こ] も ありません よ 。|I understand, but if you overdo it and collapse, it'll all have been for nothing.
-ミケ> おっしゃる とおり です 。 確認[かくにん] の 作業[さぎょう] だけ 、 手伝[てつだ]って いただけます か 。|You're right. Could someone help me with just the checking?
+ミケ> おっしゃる とおり です 。 確認[かくにん] の 作業[さぎょう] だけ 、 手伝[てつだ]って いただけます か 。|You're right. Could you help me with just the checking?
 ! おっしゃる とおり|おっしゃるとおりです agrees with someone senior.
 ! 手伝[てつだ]って|Ask for one clear piece of help.
 部長> もちろん です 。 忙[いそが]しい から と いって 、 確認[かくにん] を 省[はぶ]いて は いけません から ね 。|Of course. Being busy is no reason to skip the checks.
@@ -68,7 +68,7 @@
 = To a friend | 抱[かか]えすぎ だ よ 。 半分[はんぶん] ちょうだい 。 | You've got way too much on. Give me half.
 
 @ n2-rumour | N2/In the news | うわさの しんそう | The truth about a rumour | question whether something is true | diner-room
-鈴木> 聞[き]きました ？ 駅前[えきまえ] の 食堂[しょくどう] 、 閉店[へいてん] する に 決[き]まって います よ 。|Have you heard? The diner by the station's bound to be closing down.
+鈴木> 聞[き]きました ？ 駅前[えきまえ] の 食堂[しょくどう] 、 閉店[へいてん] する らしい です よ 。|Have you heard? Apparently the diner by the station's closing down.
 ミケ> あんな に 混[こ]んで いる のに ？ ちょっと 信[しん]じがたい です ね 。|When it's that busy? I find that a little hard to believe.
 ! 信[しん]じがたい|〜がたい is a formal "hard to".
 ! 信[しん]じられ|信じられません is the everyday way to put it.
@@ -185,7 +185,7 @@
 ! 提案[ていあん]|提案する is to propose.
 ! させて いただけます|〜させていただけますか asks leave to do something.
 部長> いい です よ 。 効率[こうりつ] が 上[あ]がる 案[あん] なら 大歓迎[だいかんげい] です 。|Go ahead. I'm all for anything that makes us more efficient.
-ミケ> 手続[てつづ]き を 紙[かみ] から 画面[がめん] に 変[か]えれば 、 時間[じかん] が 半分[はんぶん] に なります 。|If we move the paperwork onto a screen, it'll take half the time.
+ミケ> 手続[てつづ]き を 紙[かみ] から オンライン に 変[か]えれば 、 時間[じかん] が 半分[はんぶん] に なります 。|If we move the paperwork online, it'll take half the time.
 ! 手続[てつづ]き|手続き is a procedure, or the paperwork for something.
 ! 半分[はんぶん] に なります|Give a clear result: a number, or a half.
 部長> いい です ね 。 社員[しゃいん] の 声[こえ] に 応[こた]えて の 案[あん] です ね 。 承認[しょうにん] しましょう 。|I like it. It answers what the staff have been asking for. I'll approve it.
@@ -202,7 +202,7 @@
 ! 申[もう]し訳[わけ] ございません|To a customer, apologise with 申し訳ございません.
 ! お持[も]ち|お持ちいたします is the humble "I'll bring it".
 隣の人> それ に 、 レジ で も 随分[ずいぶん] 待[ま]たされた ん です よ 。|And I was kept waiting for ages at the till, too.
-ミケ> お忙[いそが]しい ところ 、 ご不便[ふべん] を おかけ しました 。 今後[こんご] 、 気[き] を つけて まいります 。|I'm sorry for the trouble when you're so busy. We'll be more careful from now on.
+ミケ> お急[いそ]ぎ の ところ 、 ご不便[ふべん] を おかけ して 申[もう]し訳[わけ] ございません 。 今後[こんご] 、 気[き] を つけて まいります 。|I'm sorry for the trouble when you're so busy. We'll be more careful from now on.
 ! おかけ|ご不便をおかけしました apologises for the trouble.
 ! 今後[こんご]|今後 promises that things will be better from now on.
 隣の人> … まあ 、 丁寧[ていねい] に 言[い]って くれた から 、 いい です よ 。|…Well, you've been so polite about it, so never mind.
@@ -396,7 +396,7 @@
 ! 取[と]り組[く]みます|取り組む is to work hard at something.
 ! 責任[せきにん] を 持[も]って|責任を持って promises to do it properly.
 鈴木> お客様[きゃくさま] の 情報[じょうほう] を 取[と]り扱[あつか]う ので 、 注意[ちゅうい] して ください 。|You'll be handling client information, so please take care.
-ミケ> これ まで に 、 何[なに] か 問題[もんだい] を 引[ひ]き起[お]こした こと は あります か 。|Has anything ever caused trouble before?
+ミケ> これ まで に 、 情報[じょうほう] の 扱[あつか]い が 問題[もんだい] を 引[ひ]き起[お]こした こと は あります か 。|Has the handling of information ever caused trouble before?
 ! 引[ひ]き起[お]こした|引き起こす is to cause something bad.
 ! これ まで に|これまでに asks about everything up to now.
 鈴木> 一度[いちど] 、 メール の 送[おく]り間違[まちが]い が … 。 信用[しんよう] を 取[と]り戻[もど]す の に 、 一年[いちねん] かかりました 。|Once, an email went to the wrong person… It took a year to win back their trust.
@@ -411,7 +411,7 @@
 ! 打[う]ち明[あ]け|打ち明ける is to open up about something hard to say.
 ! なければ ならない|〜なければならない makes it a duty.
 課長> どう しました 。 怖[こわ]い 顔[かお] を して 。|What is it? You look so serious.
-ミケ> 見積[みつ]もり の 金額[きんがく] に 、 間違[まちが]い を 見落[みお]として いました 。|I missed a mistake in the figures on the quote.
+ミケ> 見積[みつ]もり の 金額[きんがく] の 間違[まちが]い を 見落[みお]として いました 。|I missed a mistake in the figures on the quote.
 ! 見落[みお]と|見落とす is to overlook.
 ! 見積[みつ]もり|見積もり is an estimate or a quote.
 課長> 真面目[まじめ] な ミケさん の こと だ から 、 もう 直[なお]して ある の でしょう 。|Knowing how careful you are, I expect you've already put it right.
@@ -431,7 +431,7 @@
 ミケ> 私[わたし] は 八日[ようか] と 申[もう]しました 。 音[おと] が 似[に]て いる こと から 、 間違[まちが]えた の でしょう 。|I said the eighth. It must have been mixed up because they sound alike.
 ! こと から|〜ことから gives the reason something happened.
 ! 八日[ようか]|四日 (よっか) and 八日 (ようか) are easily confused.
-受付> 失礼[しつれい] いたしました 。 すぐ に 予約[よやく] を 入[い]れ替[か]えます 。|I do apologise. I'll change the booking right away.
+受付> 失礼[しつれい] いたしました 。 すぐ に 予約[よやく] を 入[い]れ直[なお]します 。|I do apologise. I'll change the booking right away.
 ミケ> お願[ねが]いします 。 次[つぎ] から は 「 はちにち 」 と 言[い]い換[か]える よう に します 。|Please do. Next time I'll put it another way and say "hachi-nichi".
 ! 言[い]い換[か]える|言い換える is to put something in other words.
 ! よう に します|〜ようにします is making a habit of it.
@@ -703,8 +703,8 @@
 ! 責[せ]める|責める is to blame.
 ! 聞[き]いて みたら|〜てみたら？ is a friendly suggestion.
 後輩> でも 、 甘[あま]やかす と 、 仕事[しごと] が 進[すす]みません 。|But if I go easy on them, nothing gets done.
-ミケ> 甘[あま]やかす の と 、 敬[うやま]う の は 違[ちが]う よ 。|Going easy on people isn't the same as respecting them.
-! 敬[うやま]う|敬う is to respect.
+ミケ> 甘[あま]やかす の と 、 尊重[そんちょう] する の は 違[ちが]う よ 。|Going easy on people isn't the same as respecting them.
+! 尊重[そんちょう]|尊重する is to respect someone's views and feelings. 敬う is respect for someone above you.
 ! 違[ちが]う|AとBは違う draws a line between two things.
 後輩> 確[たし]か に 、 私[わたし] は 少[すこ]し 見下[みくだ]して いた かもしれません 。|You're right. Maybe I was looking down on them a little.
 ミケ> 気[き]づいた だけ でも 立派[りっぱ] だ よ 。 導[みちび]く と は 、 一緒[いっしょ] に 歩[ある]く こと だ と 思[おも]う 。|Just noticing that is something to be proud of. I think leading means walking alongside people.
@@ -714,7 +714,7 @@
 = To your boss | ご指導[しどう] 、 ありがとうございます 。 | Thank you for your guidance.
 
 @ n2-contractend | N2/Work and contracts | けいやくの こうしん | Renewing a contract | ask what a contract covers and how to end it | post-room
-受付> こちら の 契約[けいやく] は 、 今月[こんげつ] で 締[し]め切[き]り です 。 続[つづ]けられます か 。|This contract runs out this month. Would you like to continue?
+受付> こちら の 契約[けいやく] は 、 今月[こんげつ] で 満了[まんりょう] です 。 更新[こうしん] されます か 。|This contract runs out this month. Would you like to continue?
 ミケ> その 前[まえ] に 、 保証[ほしょう] の 期間[きかん] を 確認[かくにん] させて ください 。|Before that, let me check how long the guarantee lasts.
 ! 保証[ほしょう]|保証 is a guarantee. 補償 sounds the same, but means compensation.
 ! 期間[きかん]|期間 is a length of time.
@@ -735,12 +735,12 @@
 ! ぶつぶつ|ぶつぶつ is muttering or grumbling.
 ! さっさと|さっさと is quickly, without fuss.
 メイ> あ 、 昔[むかし] の 写真[しゃしん] だ 。 しみじみ する なあ 。|Oh, old photos. This takes me back.
-ミケ> ちらっと 見[み]る だけ だ よ 。 読[よ]み始[はじ]めたら 、 終[お]わらない から 。|Just a quick peek. Once you start reading, we'll never finish.
+ミケ> ちらっと 見[み]る だけ だ よ 。 見[み]始[はじ]めたら 、 終[お]わらない から 。|Just a quick peek. Once you start looking, we'll never finish.
 ! ちらっと|ちらっと is a quick glance.
 ! だけ だ よ|だけだよ sets a limit.
 メイ> … ねえ 、 奥[おく] で 何[なに] か 動[うご]いた 。 ぞっと した 。|…Hey, something moved at the back. It gave me the shivers.
-ミケ> あれ は 私[わたし] の しっぽ 。 くよくよ しない で 、 手[て] を 動[うご]かして 。|That's my tail. Stop fretting and keep your hands moving.
-! くよくよ|くよくよする is to fret over something.
+ミケ> あれ は 私[わたし] の しっぽ 。 びくびく しない で 、 手[て] を 動[うご]かして 。|That's my tail. Don't be so jumpy, and keep your hands moving.
+! びくびく|びくびくする is to be jumpy and scared.
 ! しっぽ|しっぽ is a tail.
 ? What moved at the back? | Mike's tail | A mouse | A photo
 = To a coworker | 資料[しりょう] が ごちゃごちゃ です ので 、 一度[いちど] 整理[せいり] しましょう 。 | The documents are in a muddle, so let's sort them out.
@@ -783,9 +783,9 @@
 ! 裏側[うらがわ]|裏側 is the back, or the reverse side.
 ! 余[あま]り|A number with 余り is "a little over".
 高橋> それ だけ で は 、 不足[ふそく] する の で は ない です か 。|Won't that be too few?
-ミケ> 大半[たいはん] の お客様[きゃくさま] は 電車[でんしゃ] で いらっしゃる と 見[み]られます 。|We expect most of the guests to come by train.
+ミケ> 大半[たいはん] の お客様[きゃくさま] は 電車[でんしゃ] で いらっしゃる と 見込[みこ]んで おります 。|We expect most of the guests to come by train.
 ! 大半[たいはん]|大半 is most, or more than half.
-! と 見[み]られます|〜と見られる is a formal "is expected to".
+! と 見込[みこ]んで|〜と見込んでおります is a humble "we expect that". 〜と見られる is the news-report version.
 高橋> なるほど 。 時間[じかん] に も 余裕[よゆう] が あります ね 。|I see. And there's plenty of time, too.
 ミケ> はい 。 駅[えき] の 付近[ふきん] に 、 案内[あんない] の 者[もの] を 立[た]たせます 。|Yes. We'll have someone near the station to show people the way.
 ! 付近[ふきん]|付近 is the area near somewhere.

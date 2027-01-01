@@ -8,7 +8,7 @@
 現金[げんきん] を 使[つか]わない 人[ひと] が 増[ふ]える 傾向[けいこう] に ある 。|More and more people tend not to use cash.
 都会[とかい] と 地方[ちほう] の 格差[かくさ] を 減[へ]らす こと が 、 大[おお]きな 課題[かだい] だ 。|Narrowing the gap between city and country is a major challenge.
 若[わか]い 世代[せだい] が 全体[ぜんたい] の 六割[ろくわり] を 占[し]める 町[まち] が ある 。|In one town, young people make up sixty per cent of the whole.
-電気[でんき] 自転車[じてんしゃ] の 普及[ふきゅう] は 、 環境[かんきょう] へ の 関心[かんしん] を 反映[はんえい] して いる 。|The spread of electric bikes reflects concern for the environment.
+電動[でんどう] 自転車[じてんしゃ] の 普及[ふきゅう] は 、 環境[かんきょう] へ の 関心[かんしん] を 反映[はんえい] して いる 。|The spread of electric bikes reflects concern for the environment.
 限[かぎ]られた 資源[しげん] を 守[まも]る 制度[せいど] が 、 来年[らいねん] から 始[はじ]まる 。|A scheme to protect limited resources starts next year.
 @ Nuance
 市[し] の 説明[せつめい] は 曖昧[あいまい] で 、 適切[てきせつ] だ と は 言[い]えない 。|The city's explanation is vague and can't be called appropriate.
@@ -38,7 +38,7 @@
 自治体[じちたい] は 、 雪[ゆき] だるま を 守[まも]る 条例[じょうれい] を 可決[かけつ] した 。|The council passed a by-law protecting snowmen.
 首相[しゅしょう] は 、 憲法[けんぽう] の 改正[かいせい] に は 触[ふ]れなかった 。|The prime minister didn't touch on amending the constitution.
 @ Between nations
-両国[りょうこく] の 首脳[しゅのう] が 会談[かいだん] し 、 条約[じょうやく] に サイン した 。|The leaders of the two countries met and signed a treaty.
+両国[りょうこく] の 首脳[しゅのう] が 会談[かいだん] し 、 条約[じょうやく] に 署名[しょめい] した 。|The leaders of the two countries met and signed a treaty.
 国境[こっきょう] の 町[まち] で は 、 難民[なんみん] へ の 援助[えんじょ] が 続[つづ]いて いる 。|In the border town, aid for refugees continues.
 先進国[せんしんこく] と 途上国[とじょうこく] の 代表[だいひょう] が 、 同[おな]じ テーブル に ついた 。|Representatives of developed and developing countries sat down at the same table.
 長[なが]い 紛争[ふんそう] を 終[お]わらせた の は 、 軍隊[ぐんたい] で は なく 外交[がいこう] だった 。|It was diplomacy, not the army, that ended the long conflict.
@@ -193,7 +193,7 @@
 @ Near-synonyms: adverbs
 空[そら] は 次第[しだい]に 明[あか]るく なり 、 雪[ゆき] も たちまち 消[き]えた 。|The sky gradually brightened, and the snow was gone in no time.
 係[かかり] の 方[かた] は 、 至急[しきゅう] 受付[うけつけ] まで お越[こ]し ください 。|Would the person in charge please come to reception at once?
-問題[もんだい] は すでに 直[なお]った が 、 ひとまず 様子[ようす] を 見[み]る 。|The problem is already fixed, but we'll keep an eye on things for now.
+不具合[ふぐあい] は すでに 直[なお]った が 、 ひとまず 様子[ようす] を 見[み]る 。|The problem is already fixed, but we'll keep an eye on things for now.
 成功[せいこう] する の は 、 ごく 一部[いちぶ] の 人[ひと] だけ だ 。 一層[いっそう] の 努力[どりょく] が 必要[ひつよう] だ 。|Only a very few succeed. Still greater effort is needed.
 いずれ また 会[あ]おう と 言[い]って 、 二人[ふたり] は 直[ただ]ちに 別[わか]れた 。|"We'll meet again some day," they said, and parted straight away.
 @ Linking formal text

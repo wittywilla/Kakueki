@@ -301,7 +301,7 @@
 尊重|respect
 負担|burden
 公平|fair
-一概|(一概には〜ない) not as a rule
+一概|(一概には言えない) can't say across the board
 実態|the actual situation
 先決|the first thing to settle
 作り直す|to make again
@@ -413,3 +413,4 @@
 ふと|suddenly, by chance
 つけました|gave (a name) (つける)
 いなく|(いなくなる) go missing
+当てた|guessed right (当てる)

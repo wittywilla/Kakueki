@@ -46,7 +46,7 @@
 朝[あさ] は 雨[あめ] です 。|In the morning, it'll rain.
 午後[ごご] から 雪[ゆき] が 降[ふ]ります 。|From the afternoon, it'll snow.
 
-電車[でんしゃ] は 、 遅[おそ]く なります 。|The trains will run late.
+電車[でんしゃ] も 遅[おく]れます 。|The trains will run late.
 早[はや]く 家[いえ] に 帰[かえ]りましょう 。|Let's all go home early.
 道[みち] も 危[あぶ]ない です から 、 ゆっくり 歩[ある]いて ください 。|The streets will be dangerous, too, so please walk slowly.
 
@@ -140,7 +140,7 @@
 + はい 、 夏[なつ] に あります 。|Yes, in summer.
 + はい 、 でも 小[ちい]さい です 。|Yes, but it's small.
 + いいえ 、 ありません 。|No, there aren't any.
-~ Printed signs often say 無料 for "free". When people talk, they say ただ.
+~ Printed signs often say 無料 for "free". In casual talk, people often say ただ.
 
 @ w-n5-language | N5 | Language | Word of the day | 「 どうも 」 は 便利[べんり] です|The handy word "dōmo" | diner-room | 先生
 日本語[にほんご] に は 、 便利[べんり] な 言葉[ことば] が あります 。|Japanese has some handy words.

@@ -3,7 +3,7 @@
 :start
 > 七月[しちがつ] です 。 ハル=:Haru (a name) は 根津[ねづ]=:Nezu の 古[ふる]い アパート に 引[ひ]っ越[こ]しました=引っ越す 。|It's July, and Haru has just moved into an old flat in Nezu.
 > 部屋[へや] に お風呂[ふろ] が ありません=ある 。 でも 、 とても 安[やす]い です 。|There's no bath. But it's really cheap.
-> 夕方[ゆうがた] 、 ハル=:Haru (a name) は 散歩[さんぽ] に 出[で]ました=出る 。 道[みち] は 細[ほそ]くて=細い 、 同[おな]じ 家[いえ] が たくさん あります=ある 。|That evening, Haru went out for a stroll. The streets were narrow, and all the houses looked the same.
+> 夕方[ゆうがた] 、 ハル=:Haru (a name) は 散歩[さんぽ] に 出[で]ました=出る 。 道[みち] は 細[ほそ]くて=細い 、 同[おな]じ ような=:like, similar to 家[いえ] が たくさん あります=ある 。|That evening, Haru went out for a stroll. The streets were narrow, and all the houses looked the same.
 ハル> えっ=:what? ？ ここ 、 どこ ？|Huh? Where am I?
 > 家[いえ] の 前[まえ] に 、 大[おお]きい 茶色[ちゃいろ] の 猫[ねこ] が 座[すわ]って=座る います=いる 。 猫[ねこ] は ハル=:Haru (a name) を 見[み]て=見る 、 ゆっくり 歩[ある]きました=歩く 。|A big brown cat was sitting outside one of the houses. He looked at Haru, then strolled off.
 ? What does Haru do?
@@ -296,7 +296,7 @@
 * 静[しず]か に 近[ちか]く へ 行[い]く 。|He goes closer, very quietly.|near|good|静か takes に when it tells you how you do something.
 :near
 > 鶴[つる]=:crane (bird) は 男[おとこ] を 見[み]ました=見る 。 目[め] から 涙[なみだ] が 落[お]ちました=落ちる 。|The crane looked at him. A tear rolled from her eye.
-男> 痛[いた]い です ね 。 もう 大丈夫[だいじょうぶ] です よ 。|That must hurt. It's all right, you're safe now.
+男> 痛[いた]い でしょう=:surely; right? 。 もう 大丈夫[だいじょうぶ] です よ 。|That must hurt. It's all right, you're safe now.
 -> help
 :help
 > 男[おとこ] は 鶴[つる]=:crane (bird) の 足[あし] を 洗[あら]って=洗う 、 薬[くすり] を つけて=つける あげました=あげる 。 鶴[つる]=:crane (bird) は 元気[げんき] に なって=なる 、 山[やま] の 方[ほう]=:way, side へ 飛[と]んで=飛ぶ 行[い]きました=行く 。|He washed her leg and put some medicine on it. Soon she was well again, and she flew away towards the mountains.
@@ -452,7 +452,7 @@
 :start
 > 午後[ごご] に なる と=:when 、 雨[あめ] と 風[かぜ] は どんどん 強[つよ]く=強い なった=なる 。|By the afternoon, the wind and rain were getting stronger and stronger.
 メイ> 音楽会[おんがくかい]=:concert 、 やめる ？ みんな に 電話[でんわ] した=する 方[ほう]=:way, side が いい よ ね 。|Should we call it off? We'd better phone everyone.
-ハル> うん=:yeah 。 残念[ざんねん] だ けど=:but 、 誰[だれ]か が 怪我[けが] を したら=する 困[こま]る し=する 。|Yeah. It's a shame, but we can't have anyone getting hurt.
+ハル> うん=:yeah 。 残念[ざんねん] だ けど=:but 、 誰[だれ]か が 怪我[けが] を したら=する 困[こま]る し=:and besides (giving a reason) 。|Yeah. It's a shame, but we can't have anyone getting hurt.
 > 二人[ふたり] は 一人[ひとり] ずつ=:at a time 電話[でんわ] を かけて=:to make (a call) 、 謝[あやま]った=謝る 。 千代[ちよ]=:Chiyo (a name) さん=:Mr or Ms は 何[なに] も 言[い]わないで=言う 、 椅子[いす] を 片付[かたづ]けて=片付ける いた=いる 。|They rang everyone, one by one, to say sorry. Chiyo put away the chairs and didn't say a word.
 > 七時[しちじ] に 、 町[まち] の 電気[でんき] が 全部[ぜんぶ] 消[き]えた=消える 。|At seven o'clock, the lights went out all over town.
 ? What does Haru do?
@@ -561,7 +561,7 @@
 > 犬[いぬ] の 名前[なまえ] は 「 ネコ=:Neko (Cat) 」 だった 。 私[わたし] は つい 大[おお]きい 声[こえ] で 笑[わら]って=笑う しまって=:to end up (doing) 、 隣[となり] の 人[ひと] に 見[み]られた=見る 。|The dog was called "Cat". I laughed out loud before I could stop myself, and the person next to me stared.
 -> answer
 :answer
-> 私[わたし] は 紙[かみ] の 後[うし]ろ に 書[か]いた=書く 。 「 変[へん] です 。 でも 、 いい 名前[なまえ] です 。 六十[ろくじゅっ]ページ=:page 60 の 猫[ねこ] は 必要[ひつよう] です か 。 」|I wrote on the back. "It is strange. But I like it. Do we really need the cat on page sixty?"
+> 私[わたし] は 紙[かみ] の 裏[うら]=:back, reverse side に 書[か]いた=書く 。 「 変[へん] です 。 でも 、 いい 名前[なまえ] です 。 六十[ろくじゅっ]ページ=:page 60 の 猫[ねこ] は 必要[ひつよう] です か 。 」|I wrote on the back. "It is strange. But I like it. Do we really need the cat on page sixty?"
 > 次[つぎ] の 週[しゅう]=:week 、 もう 一度[いちど]=:once その 本[ほん] を 借[か]りて=借りる みた=:to try (doing) 。 紙[かみ] が 増[ふ]えて=増える いた=いる 。|The next week, I borrowed the book again, just to see. There was another note inside.
 > 「 必要[ひつよう] です 。 次[つぎ] は 、 本棚[ほんだな] の 一番[いちばん] 上[うえ] の 赤[あか]い 本[ほん] を 読[よ]んで=読む ください=:please 。 」|"Yes, we do. Next, try the red book on the very top shelf."
 > それから 三[さん]か月[げつ]=:three months 、 私[わたし] たち=:(plural) は 本[ほん] の 中[なか] で 話[はなし]=:story, talk を 続[つづ]けた=続ける 。 名前[なまえ] も 顔[かお] も 知[し]らない=知る まま=:unchanged だった 。|For three months, we went on talking inside the books. I never learnt their name, or what they looked like.

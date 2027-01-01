@@ -25,7 +25,7 @@ const left = () => scene(orb(640, 330), cloud(210, 300, 1.05) + cloud(500, 460, 
 const right = () => scene(balloon(270, 330), cloud(620, 270, 1.1) + cloud(340, 470, .7) + cloud(90, 190, .75),
   `<path class="s-far" d="M-60 740Q120 470 300 560T640 500T980 740z"/><path class="s-hill" d="M0 800V600Q170 560 340 624T660 600T900 650V800z"/>`,
   `${house(120, 672, 82, 78, 's-r2', 's-w2')}${house(226, 690, 96, 62, 's-r3', 's-w1')}${house(600, 680, 84, 86, 's-r1', 's-w1')}${house(708, 694, 92, 62, 's-r2', 's-w2')}<path class="s-near" d="M0 1000V700Q190 660 380 708T700 694T900 712V1000z"/>${tree(70, 772, 1.2)}${tree(430, 742, .8)}${tree(540, 748, .9, 's-leaf')}${tree(846, 776, 1.1)}
-  ${lamp(470, 850, 1)}${tree(170, 880, 2.5)}${tree(740, 890, 2.3)}${lamp(868, 920, 1.25)}
+  ${lamp(470, 850, 1)}${tree(170, 880, 2.5)}${tree(740, 890, 2.3)}${lamp(838, 920, 1.25)}
   <path d="M110 924H690L744 996H56z" fill="#E8604C"/><path d="M226 924L196 996M342 924L332 996M458 924L468 996M574 924L604 996M84 960H717" stroke="#FFF1E0" stroke-width="7" opacity=".75"/>${animal('rabbit', 210, 866, 1.25, '', '#DCCFCB')}${animal('bear', 330, 868, 1.3, '', '#7D5335')}${animal('shiba', 590, 866, 1.25, '', '#C28438')}
   <g stroke="${INK}" stroke-width="5" stroke-linejoin="round"><path d="M412 922H508V954H412z" fill="#4B3B36"/></g><path d="M420 929H442V947H420zM449 929H471V947H449zM478 929H500V947H478z" fill="#fff"/><path d="M426 938H436V947H426zM455 938H465V947H455zM484 938H494V947H484z" fill="#2F4536"/>${flowers([[30, 940], [800, 966], [846, 984], [770, 930]])}`);
 let box;

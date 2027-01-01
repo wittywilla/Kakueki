@@ -114,7 +114,7 @@
 ミケ> いい です ね 。 食[た]べましょう 。|That sounds nice. Let's.
 - いいえ 、 食[た]べません か 。|No, shall we not?|ません か invites someone. To say yes, use ましょう.
 - いい です ね 。 食[た]べました 。|That sounds nice. I ate it.|It hasn't happened yet.
-? When is Mike's birthday? | Next Saturday week | This Sunday | Last Saturday
+? When is Mike's birthday? | Saturday of next week | This Sunday | Last Saturday
 = To a friend | 誕生日[たんじょうび] 、 いつ ？ | When's your birthday?
 = To someone senior | お誕生日[たんじょうび] は いつ です か 。 | May I ask when your birthday is?
 @ n5-everyday | N5/Every day | なんじに おきますか | What time do you get up? | talk about your daily routine | office-room
@@ -195,7 +195,7 @@
 メイ> ミケさん は 何[なに] が 好[す]き です か 。|What do you like, Mike?
 ミケ> 魚[さかな] が 大好[だいす]き です 。|I love fish.
 - 魚[さかな] を 大好[だいす]き です 。|I love fish.|好き and 大好き take が, not を.
-- 魚[さかな] が 上手[じょうず] です 。|The fish is talented.|上手 is being good at something.
+- 魚[さかな] が 上手[じょうず] です 。|I'm good at fish.|上手 is being good at something.
 メイ> 私[わたし] も です 。 駅前[えきまえ] に 有名[ゆうめい] な 寿司屋[すしや] が あります よ 。|Me, too. There's a famous sushi place by the station.
 ミケ> 日曜日[にちようび] に 食[た]べ に 行[い]きません か 。|Shall we go there to eat on Sunday?
 - 日曜日[にちようび] に 食[た]べ に 行[い]きました か 。|Did you go there to eat on Sunday?|ました is the past. To invite someone, use ません か.
@@ -286,7 +286,7 @@
 ミケ> そう です ね 。 風[かぜ] も 強[つよ]い です ね 。|It is. The wind's strong, too.
 - そう です か 。 暑[あつ]い です 。|Is it? I'm hot.|Small talk about the weather is about agreeing. そう です ね does that.
 - そう です ね 。 風[かぜ] も 高[たか]い です ね 。|It is. The wind's high, too.|Wind is 強い, strong.
-隣の人> 明日[あした] は 雪[ゆき] が 降[ふ]る でしょう 。|It'll probably snow tomorrow.
+隣の人> 明日[あした] は 雪[ゆき] が 降[ふ]る でしょう ね 。|It'll probably snow tomorrow.
 ミケ> 雪[ゆき] です か 。 じゃあ 、 明日[あした] は 家[いえ] に います 。|Snow? I'll stay at home tomorrow, then.
 - 雪[ゆき] です か 。 じゃあ 、 明日[あした] は 家[いえ] に あります 。|Snow? I'll be placed at home tomorrow, then.|You're alive, so います.
 - 雪[ゆき] です か 。 じゃあ 、 昨日[きのう] は 家[いえ] に います 。|Snow? I'll stay at home yesterday, then.|昨日 has already gone.
@@ -346,7 +346,7 @@
 - それ 青[あお]い の を 見[み]せて ください 。|Please show me that blue one.|Before a noun it's その. それ stands alone.
 - どの 青[あお]い の を 見[み]せて ください 。|Please show me which blue one.|どの asks "which?". You've already chosen.
 店員> はい 、 どうぞ 。 どなた の プレゼント です か 。|Here you are. Who is it for?
-ミケ> 友達[ともだち] の です 。 こんな 色[いろ] が 好[す]き です 。|It's for a friend, who likes colours like this.
+ミケ> 友達[ともだち] の です 。 友達[ともだち] は こんな 色[いろ] が 好[す]き です 。|It's for a friend, who likes colours like this.
 - 友達[ともだち] です 。 こんな 色[いろ] が 好[す]き です 。|It's a friend, who likes colours like this.|Without の, you're saying the present is a friend.
 - どなた です 。 こんな 色[いろ] が 好[す]き です 。|It's who, and likes colours like this.|どなた is the polite question word. Say who it is.
 店員> 素敵[すてき] です ね 。 では 、 あちら の レジ で お願[ねが]いします 。|How lovely. Please pay at the till over there.
@@ -358,9 +358,9 @@
 = To a customer | どちら が よろしい です か 。 | Which would you prefer?
 @ n5-goingout | N5/Greetings for every moment | いってきます | See you later | say the right greeting when you leave, come home and visit | home-room
 お母さん> おはよう 。 朝[あさ]ご飯[はん] です よ 。|Good morning. Breakfast's ready.
-ミケ> おはようございます 。 いただきます 。|Good morning. Thank you for the food.
+ミケ> おはよう 。 いただきます 。|Good morning. Thank you for the food.
 - おやすみなさい 。 いただきます 。|Good night. Thank you for the food.|おやすみなさい is for bedtime.
-- おはようございます 。 ごちそうさま 。|Good morning. That was lovely.|ごちそうさま comes after the meal.
+- おはよう 。 ごちそうさま 。|Good morning. That was lovely.|ごちそうさま comes after the meal.
 お母さん> もう 八時[はちじ] です よ 。 学校[がっこう] は ？|It's eight already! What about school?
 ミケ> あ ！ いってきます ！|Oh! I'm off!
 - あ ！ いってらっしゃい ！|Oh! Have a good day!|The person staying at home says that one.
@@ -563,7 +563,7 @@
 ミケ> 分[わ]かりました 。 でも 、 雨[あめ] の 時[とき] は どう します か 。|All right. But what if it rains?
 - 分[わ]かりました 。 だから 、 雨[あめ] の 時[とき] は どう します か 。|All right. So, what if it rains?|でも brings up a problem.
 - 分[わ]かりました 。 でも 、 雨[あめ] は どうして です か 。|All right. But why is there rain?|Ask what you'll do: どう します か.
-メイ> それでは 、 私[わたし] の 家[いえ] で 食[た]べましょう 。|In that case, let's eat at my place.
+メイ> その 時[とき] は 、 私[わたし] の 家[いえ] で 食[た]べましょう 。|In that case, let's eat at my place.
 ミケ> よかった 。 じゃあ 、 また 明日[あした] 。|Great. See you tomorrow, then.
 - よかった 。 じゃあ 、 また 昨日[きのう] 。|Great. See you yesterday, then.|Tomorrow is 明日.
 - よかった 。 じゃあ 、 全然[ぜんぜん] 明日[あした] 。|Great. Not at all tomorrow, then.|"See you again" is また.

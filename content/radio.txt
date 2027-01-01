@@ -258,7 +258,7 @@
 ゲンさん> ええ 。 ところが 、 ある 日[ひ] 、 小学生[しょうがくせい] の 男[おとこ]の子[こ] が 来[き]て 、 こう 聞[き]いた ん です 。 「 電車[でんしゃ] は 、 夜[よる] 、 寂[さび]しく ない の ？ 」|Yes. But one day, a primary school boy came up and asked, "Don't the trains get lonely at night?"
 ハナ> かわいい 質問[しつもん] です ね 。 何[なん] と 答[こた]えた ん です か 。|What a sweet question. What did you say?
 ゲンさん> 困[こま]って しまって 、 「 調[しら]べて おきます 」 と 言[い]いました 。 その 夜[よる] 、 車庫[しゃこ] に 行[い]って みたら 、 電車[でんしゃ] が きれい に 並[なら]んで いた ん です 。|I didn't know what to say, so I told him, "I'll look into it." That night, I went to the depot, and there were the trains, all lined up neatly.
-ハナ> 一[いち]台[だい] だけ じゃ なかった ん です ね 。|So none of them was alone.
+ハナ> 一人[ひとり] じゃ なかった ん です ね 。|So none of them was alone.
 ゲンさん> ええ 。 次[つぎ] の 日[ひ] 、 「 みんな 一緒[いっしょ] に 寝[ね]て いる よ 」 と 伝[つた]えたら 、 安心[あんしん] した ように 笑[わら]って くれました 。|That's right. The next day I told him, "They all sleep together," and he smiled as if that had put his mind at rest.
 ? 男[おとこ]の子[こ] は 何[なに] を 聞[き]きました か 。 | 夜[よる] の 電車[でんしゃ] は 寂[さび]しく ない か | 電車[でんしゃ] は 何時[なんじ] に 来[く]る か | 家[いえ] は どちら か
 ? ゲンさん は 、 聞[き]かれた 時[とき] どう しました か 。 | 調[しら]べる と 言[い]った | すぐ に 答[こた]えた | 笑[わら]って しまった
@@ -284,7 +284,7 @@
 ハナ> え 、 どういう こと です か 。|Really? How come?
 アオイ> その 方[かた] に よれば 、 「 うるさい から なくせ と いう わけ で は ない 。 夜[よる] は 休[やす]ませて ほしい だけ だ 」 と 。|In their words: "I'm not saying get rid of it because it's noisy. I only want it to rest at night."
 ゲンさん> なるほど 。 時間[じかん] さえ 決[き]めれば 、 解決[かいけつ] する わけ です ね 。|I see. So as long as they set some hours, the problem's solved.
-アオイ> はい 。 来月[らいげつ] から 、 演奏[えんそう] は 午前[ごぜん] 十時[じゅうじ] から 午後[ごご] 八時[はちじ] まで に 限[かぎ]られます 。 ちなみに その 方[かた] 、 最終[さいしゅう] 日[び] の 夜[よる] に 、 こっそり 一曲[いっきょく] 弾[ひ]いて いた そう です よ 。|Yes. From next month, playing will be limited to between ten in the morning and eight in the evening. Incidentally, I hear that on the last night, that same person was quietly playing a tune.
+アオイ> はい 。 来月[らいげつ] から 、 演奏[えんそう] は 午前[ごぜん] 十時[じゅうじ] から 午後[ごご] 八時[はちじ] まで に 限[かぎ]られます 。 ちなみに その 方[かた] 、 話[はな]し合[あ]い の 帰[かえ]り に 、 こっそり 一曲[いっきょく] 弾[ひ]いて いた そう です よ 。|Yes. From next month, playing will be limited to between ten in the morning and eight in the evening. Incidentally, I hear that on the way home from the meeting, that same person was quietly playing a tune.
 ? 近所[きんじょ] の 人[ひと] は 何[なに] に 困[こま]って いました か 。 | 夜遅[よるおそ]く まで 音[おと] が する こと | 広場[ひろば] が 混[こ]む こと | ピアノ が 古[ふる]い こと
 ? 苦情[くじょう] を 出[だ]した 人[ひと] の 意見[いけん] は どれ です か 。 | 夜[よる] だけ やめて ほしい | 早[はや]く 撤去[てっきょ] して ほしい | 新[あたら]しい ピアノ が ほしい
 ? 来月[らいげつ] から どう なります か 。 | 弾[ひ]ける 時間[じかん] が 決[き]まる | ピアノ が なくなる | お金[かね] が かかる よう に なる
@@ -295,7 +295,7 @@
 ゲンさん> 雑談[ざつだん] が なく なった から でしょう か 。|Was it because there was no more small talk?
 小林> おっしゃる とおり です 。 無駄[むだ] に 見[み]える 会話[かいわ] こそ 、 実[じつ] は 欠[か]かせない もの だった ん です 。 かといって 、 毎日[まいにち] 出社[しゅっしゃ] しろ と 言[い]えば 、 反発[はんぱつ] を 招[まね]きかねません 。|Exactly. The conversations that looked like a waste of time were actually essential. That said, if I told people to come in every day, there might well be a backlash.
 ハナ> それで 、 どう なさった ん です か 。|So what did you do?
-小林> 水曜日[すいようび] だけ 、 会社[かいしゃ] で 昼食[ちゅうしょく] を 出[だ]す こと に した ん です 。 出社[しゅっしゃ] は 義務[ぎむ] で は ありません 。 ところが 、 九割[きゅうわり] の 社員[しゃいん] が 来[く]る ん です よ 。|I decided to serve lunch at the office, on Wednesdays only. Nobody has to come in. And yet ninety per cent of the staff do.
+小林> 水曜日[すいようび] だけ 、 会社[かいしゃ] で 昼食[ちゅうしょく] に カレー を 出[だ]す こと に した ん です 。 出社[しゅっしゃ] は 義務[ぎむ] で は ありません 。 ところが 、 九割[きゅうわり] の 社員[しゃいん] が 来[く]る ん です よ 。|I decided to serve curry for lunch at the office, on Wednesdays only. Nobody has to come in. And yet ninety per cent of the staff do.
 ゲンさん> 規則[きそく] より カレー 、 と いう わけ です な 。|So it's curry over rules, then.
 小林> まさに 。 先月[せんげつ] の ヒット 商品[しょうひん] も 、 その カレー の 席[せき] で 生[う]まれました 。|Precisely. Last month's bestseller was born over that very curry.
 ? 在宅[ざいたく] 勤務[きんむ] の 問題[もんだい] は 何[なん] でした か 。 | 新[あたら]しい 考[かんが]え が 出[で]にくい | 仕事[しごと] が 遅[おそ]く なる | 社員[しゃいん] が 辞[や]める
@@ -382,7 +382,7 @@
 ハナ> 機械化[きかいか] の 波[なみ] に 押[お]され 、 駅[えき] の ホーム から 人[ひと] の 声[こえ] が 消[き]えつつ あります 。 今日[きょう] は 、 かつて 車掌[しゃしょう] を 務[つと]めた ゲンさん に 、 その 思[おも]い を 語[かた]って いただきます 。|Pushed along by a wave of automation, human voices are vanishing from station platforms. Today Gen, once a conductor, tells us how he feels about it.
 ゲンさん> 自動[じどう] 放送[ほうそう] は 、 確[たし]か に 正確[せいかく] です 。 聞[き]き間違[まちが]い も なければ 、 声[こえ] が かれる こと も ない 。 便利[べんり] さ に おいて は 、 人間[にんげん] は 到底[とうてい] かないません 。|Recorded announcements are certainly accurate. They're never misheard, and they never go hoarse. For convenience, people can't begin to compete.
 ハナ> それでも 、 割[わ]り切[き]れない もの が おあり な ん です ね 。|And yet there's something you can't quite accept.
-ゲンさん> ある 冬[ふゆ] の 朝[あさ] 、 受験生[じゅけんせい] らしき 子[こ] が 、 青[あお]い 顔[かお] を して 乗[の]って きました 。 私[わたし] は いつも の 放送[ほうそう] の 後[あと] に 、 一言[ひとこと] だけ 添[そ]えた ん です 。 「 足元[あしもと] が 滑[すべ]ります 。 落[お]ち着[つ]いて 、 いつも どおり に 」 と 。|One winter morning, a young person who looked to be on the way to an exam got on, pale in the face. After the usual announcement, I added just a few words: "It's slippery underfoot. Stay calm, and do as you always do."
+ゲンさん> ある 冬[ふゆ] の 朝[あさ] 、 受験生[じゅけんせい] らしき 子[こ] が 、 青[あお]い 顔[かお] を して 乗[の]って きました 。 私[わたし] は いつも の 放送[ほうそう] の 後[あと] に 、 一言[ひとこと] だけ 添[そ]えた ん です 。 「 今朝[けさ] は 冷[ひ]えます 。 焦[あせ]らず 、 いつも どおり に 」 と 。|One winter morning, a young person who looked to be on the way to an exam got on, pale in the face. After the usual announcement, I added just a few words: "It's a cold morning. Don't rush, and do as you always do."
 ハナ> 規則[きそく] から すれば 、 余計[よけい] な 一言[ひとこと] です よ ね 。|By the rules, that was a few words too many.
 ゲンさん> ええ 、 後[あと] で しっかり 叱[しか]られました 。 ところが 春[はる] に なって 、 その 子[こ] が わざわざ 改札[かいさつ] まで 来[き]て 、 深々[ふかぶか] と 頭[あたま] を 下[さ]げて くれた 。 あの 一礼[いちれい] は 、 生涯[しょうがい] 忘[わす]れられません 。|Yes, and I got a good telling-off for it later. But when spring came, that same youngster came all the way to the ticket gate and gave me a deep bow. I'll never forget that bow as long as I live.
 ハナ> 正[ただ]しさ だけ で は 測[はか]れない もの が 、 声[こえ] に は 宿[やど]る の かもしれません 。|Perhaps there's something in a voice that can't be measured by accuracy alone.
@@ -407,7 +407,7 @@
 @ r-n1-3 | N1 | 言葉[ことば] の 賞味[しょうみ] 期限[きげん] | Best before: words | Discussion
 ハナ> 今夜[こんや] は 、 「 言葉[ことば] の 乱[みだ]れ 」 を めぐって 、 忌憚[きたん] の ない ご意見[いけん] を 交[か]わして いただきます 。|Tonight, we'd like a frank exchange of views on whether the language is going downhill.
 小林> 辞書[じしょ] を 編[あ]む 立場[たちば] から 申[もう]し上[あ]げれば 、 乱[みだ]れ と 呼[よ]ばれる もの の 大半[たいはん] は 、 変化[へんか] に すぎません 。|Speaking as someone who compiles dictionaries, most of what people call decline is nothing more than change.
-ゲンさん> とはいえ 、 近頃[ちかごろ] の 「 大丈夫[だいじょうぶ] です 」 に は 閉口[へいこう] します よ 。 要[い]る の か 要[い]らない の か 、 さっぱり 分[わ]からない 。|Even so, I'm at a loss with the way people say "daijōbu desu" these days. Do they want it or don't they? I haven't a clue.
+ゲンさん> とはいえ 、 近頃[ちかごろ] の 「 大丈夫[だいじょうぶ] です 」 に は 閉口[へいこう] します よ 。 要[い]る の か 要[い]らない の か 、 さっぱり 分[わ]からない 。|Even so, I'm fed up with the way people say "daijōbu desu" these days. Do they want it or don't they? I haven't a clue.
 小林> そこ が 面白[おもしろ]い ところ です 。 きっぱり 断[ことわ]れば 角[かど] が 立[た]つ 。 相手[あいて] を 気遣[きづか]う あまり 、 あいまい な 言葉[ことば] が 重宝[ちょうほう] される の です 。|That's the interesting part. A flat refusal causes friction. People are so careful of each other's feelings that they come to prize vague words.
 ハナ> では 、 「 正[ただ]しい 日本語[にほんご] 」 など 、 そもそも 存在[そんざい] しない と ？|So are you saying there's no such thing as "correct Japanese" in the first place?
 小林> 存在[そんざい] しない と まで は 申[もう]しません 。 ただ 、 正[ただ]しさ に も 賞味[しょうみ] 期限[きげん] が ある 、 と いう こと です 。 百年[ひゃくねん] 前[まえ] の 人[ひと] が 聞[き]けば 、 私[わたし]たち の 会話[かいわ] こそ 嘆[なげ]かわしい 代物[しろもの] でしょう から 。|I wouldn't go as far as that. But correctness has a best-before date, too. To someone from a hundred years ago, it's our conversation that would sound deplorable.
@@ -461,7 +461,7 @@
 アオイ> 速報[そくほう] です 。 名誉[めいよ] 駅長[えきちょう] を 務[つと]める 猫[ねこ] の タマキチ 氏[し] に 、 辞任[じにん] の 噂[うわさ] が 浮上[ふじょう] して います 。|Breaking news. Rumours have surfaced that the honorary stationmaster, a cat by the name of Tamakichi, is to resign.
 ハナ> 就任[しゅうにん] 以来[いらい] 、 乗客数[じょうきゃくすう] を 倍増[ばいぞう] させた 立役者[たてやくしゃ] です よ ね 。 一体[いったい] 何[なに] が あった の でしょう 。|Tamakichi's the one who doubled passenger numbers since taking office. What on earth has happened?
 アオイ> 関係者[かんけいしゃ] に よれば 、 ここ 数日[すうじつ] 、 帽子[ぼうし] を かぶる こと を 頑[かたく]な に 拒[こば]んで いる と の こと です 。|According to sources, for the past few days Tamakichi has stubbornly refused to wear the hat.
-ミケ> 同業者[どうぎょうしゃ] と して 、 単独[たんどく] 会見[かいけん] に 臨[のぞ]みました 。 結論[けつろん] から 申[もう]し上[あ]げます と 、 辞任[じにん] の 意思[いし] は 一切[いっさい] ございません 。|As a fellow professional, I was granted an exclusive interview. To begin with the conclusion, there is no intention whatsoever of resigning.
+ミケ> 同業者[どうぎょうしゃ] と して 、 単独[たんどく] インタビュー を 行[おこな]いました 。 結論[けつろん] から 申[もう]し上[あ]げます と 、 辞任[じにん] の 意思[いし] は 一切[いっさい] ございません 。|As a fellow professional, I was granted an exclusive interview. To begin with the conclusion, there is no intention whatsoever of resigning.
 ゲンさん> では 、 帽子[ぼうし] の 件[けん] は 。|Then what about the hat?
 ミケ> 新調[しんちょう] された 帽子[ぼうし] が 、 耳[みみ] に 当[あ]たって 痛[いた]い 。 ただ それ だけ の こと でした 。 待遇[たいぐう] へ の 不満[ふまん] で は ない か と いう 憶測[おくそく] は 、 根[ね]も葉[は]もない もの です 。|The new hat rubs the ears. It was as simple as that. Speculation about unhappiness with the job is entirely unfounded.
 アオイ> なお 、 駅[えき] で は 本日[ほんじつ] 中[じゅう] に 、 以前[いぜん] の 帽子[ぼうし] に 戻[もど]す 方針[ほうしん] です 。|The station intends to go back to the old hat by the end of the day.

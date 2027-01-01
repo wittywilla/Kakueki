@@ -16,7 +16,7 @@
 真相|しんそう|n|what really happened
 解説|かいせつ|vs|expert commentary
 特集|とくしゅう|vs|special feature
-情勢|じょうせい|n|the political situation
+情勢|じょうせい|n|the state of affairs (political, economic)
 # Police and courts|じけん|jiken
 容疑者|ようぎしゃ|n|suspect
 被害者|ひがいしゃ|n|victim
@@ -150,7 +150,7 @@
 宣伝|せんでん|vs|publicity
 顧客|こきゃく|n|client, clientele
 接客|せっきゃく|vs|serving customers
-苦情|くじょう|n|formal complaint
+苦情|くじょう|n|complaint (to whoever is responsible)
 返品|へんぴん|vs|returning something you bought
 交換|こうかん|vs|exchange, swap
 配送|はいそう|vs|home delivery of goods
@@ -701,7 +701,7 @@
 雇う|やとう|v5|to hire
 雇用|こよう|vs|employment
 解雇|かいこ|vs|dismissal, being fired
-求人|きゅうじん|n|job offer, vacancy
+求人|きゅうじん|n|job vacancy, job advert
 就任|しゅうにん|vs|taking up a post
 辞任|じにん|vs|stepping down from a post
 後任|こうにん|n|the person taking over a job

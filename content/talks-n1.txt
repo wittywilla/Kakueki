@@ -287,7 +287,7 @@
 ! で あれ|AであれBであれ is "whether A or B".
 ! 失礼[しつれい]|XはX is "X is still X".
 後輩> そう 言[い]って もらえる と 、 救[すく]われます 。|It's such a comfort to hear you say that.
-ミケ> 次[つぎ] に 来[き]たら 、 私[わたし] が 代[か]わる から 。 見栄[みえ] を 張[は]って 一人[ひとり] で 抱[かか]え込[こ]まない で ね 。|Next time, I'll take over. Don't put on a brave face and deal with it all alone.
+ミケ> 次[つぎ] に 来[き]たら 、 私[わたし] が 代[か]わる から 。 見栄[みえ] を 張[は]って 一人[ひとり] で 抱[かか]え込[こ]まない で ね 。|Next time, I'll take over. Don't try to look as if you can cope and deal with it all alone.
 ! 見栄[みえ]|見栄を張る is to put on a front to look good.
 ! 代[か]わる|代わる is to take someone's place.
 ? What does Mike praise? | Not snapping back | Apologising quickly | Asking the customer to leave
@@ -298,7 +298,7 @@
 ! 虚[むな]しく|虚しい is a hollow, empty feeling.
 ! 急[きゅう] に|急に is "all of a sudden".
 お母さん> 名残惜[なごりお]しい わ ね 。 壁[かべ] と いわず 柱[はしら] と いわず 、 思[おも]い出[で] だらけ だ もの 。|It's hard to leave. Every wall and every post is full of memories.
-ミケ> 新[あたら]しい 生活[せいかつ] へ の 期待[きたい] と 、 この 家[いえ] へ の 未練[みれん] が 、 行[い]きつ 戻[もど]りつ して いる よ 。|I keep going back and forth between looking forward to a new life and not wanting to let go of this house.
+ミケ> 新[あたら]しい 生活[せいかつ] へ の 期待[きたい] と 、 この 家[いえ] へ の 未練[みれん] の 間[あいだ] を 、 気持[きも]ち が 行[い]きつ 戻[もど]りつ して いる よ 。|I keep going back and forth between looking forward to a new life and not wanting to let go of this house.
 ! 未練[みれん]|未練 is not being able to let go of something.
 ! 行[い]きつ 戻[もど]りつ|〜つ〜つ is two actions in turn: back and forth.
 お母さん> そういう 葛藤[かっとう] が ある の は 、 大切[たいせつ] に 暮[く]らして きた 証[あかし] よ 。|Being torn like that is proof that you've loved living here.
@@ -341,7 +341,7 @@
 ? What does the place bring back for her? | Childhood | A wedding | A flood
 = To a friend | 時間[じかん] が 止[と]まった みたい だ ね 。 | It's as if time has stopped.
 
-@ n1-apology | N1/Taking responsibility | しんしゃに うかがう | Apologising in person | apologise formally for a serious mistake | office-room
+@ n1-apology | N1/Taking responsibility | おわびに うかがう | Apologising in person | apologise formally for a serious mistake | office-room
 ミケ> この 度[たび] は 、 弊社[へいしゃ] の 不手際[ふてぎわ] で 多大[ただい] な ご迷惑[めいわく] を おかけ し 、 誠[まこと] に 申[もう]し訳[わけ] ございません でした 。|We are truly sorry for the great trouble our mistake has caused you.
 ! 申[もう]し訳[わけ] ございません でした|The full formal apology.
 ! ご迷惑[めいわく]|ご迷惑をおかけし names the trouble you caused.
@@ -363,7 +363,7 @@
 ミケ> それ は きっぱり 退[しりぞ]ける べき です 。 会社[かいしゃ] を 陥[おとしい]れる こと に も なりかねません 。|You should refuse outright. It could end up putting the whole company in a trap.
 ! 退[しりぞ]ける|退ける is to turn down or drive back.
 ! なりかねません|〜かねない is "could well", for something bad.
-鈴木> 断[ことわ]れば 、 関係[かんけい] を 乱[みだ]す の で は と 不安[ふあん] で 。|I'm afraid refusing might upset the relationship.
+鈴木> 断[ことわ]れば 、 関係[かんけい] を 損[そこ]なう の で は と 不安[ふあん] で 。|I'm afraid refusing might upset the relationship.
 ミケ> 脅[おびや]かされて いる の は 、 こちら です よ 。 部長[ぶちょう] に 伝[つた]えましょう 。|We're the ones under threat. Let's tell the boss.
 ! 脅[おびや]かされて|脅かす (おびやかす) is to threaten something like safety or trust.
 ! 伝[つた]えましょう|〜ましょう makes it something you do together.
@@ -425,7 +425,7 @@
 
 @ n1-hometown | N1/A life and a family | さとがえり | Going home | talk about parents and duty | train-in
 佐藤> 久[ひさ]しぶり の 里帰[さとがえ]り です か 。|Going home for the first time in a while?
-ミケ> ええ 。 老後[ろうご] の こと も あり 、 親孝行[おやこうこう] すべく 、 帰[かえ]る こと に しました 。|Yes. My parents are getting on, so I decided to go back and be a good child to them.
+ミケ> ええ 。 親[おや] の 老後[ろうご] の こと も あり 、 親孝行[おやこうこう] すべく 、 帰[かえ]る こと に しました 。|Yes. My parents are getting on, so I decided to go back and be a good child to them.
 ! すべく|〜べく is a formal "in order to".
 ! 親孝行[おやこうこう]|親孝行 is being good to your parents.
 佐藤> 立派[りっぱ] です ね 。 私[わたし] なんて 、 電話[でんわ] も ろくに して いません 。|That's admirable. I hardly even phone mine.
@@ -465,7 +465,7 @@
 ミケ> この まま 気温[きおん] が 上[あ]がり続[つづ]けた 場合[ばあい] 、 桜[さくら] の 開花[かいか] に は どのような 影響[えいきょう] が 考[かんが]えられます か 。|If temperatures keep rising like this, what effect might it have on when the cherry trees bloom?
 ! 影響[えいきょう]|影響が考えられますか asks for likely effects.
 ! 場合[ばあい]|〜場合 sets the condition clearly.
-先生> 早[はや]まる だけ なら まだしも 、 地域[ちいき] に よって は 咲[さ]かなく なる こと すら あり得[え]ます 。|Blooming early would be bad enough, but in some areas they could even stop blooming altogether.
+先生> 早[はや]まる だけ なら まだしも 、 地域[ちいき] に よって は 咲[さ]かなく なる こと すら あり得[え]ます 。|If they only bloomed early, that would be one thing, but in some areas they could even stop blooming altogether.
 ミケ> それ を 踏[ふ]まえて 、 私[わたし]たち 一人[ひとり]一人[ひとり] に できる こと は 何[なん] でしょう か 。|With that in mind, what can each of us do?
 ! 踏[ふ]まえ|〜を踏まえて is "taking that into account".
 ! できる こと|できることは何でしょうか turns the talk towards action.
@@ -516,7 +516,7 @@
 ! たくましく|たくましい is strong and able to cope.
 鈴木> それ に 比[くら]べて 、 私[わたし] の 太鼓[たいこ] は 情[なさ]けない です 。|Compared with that, my drumming's pitiful.
 ミケ> しぶとく 続[つづ]けて いる の が 、 何[なに] より 素晴[すば]らしい です よ 。|The fact that you stubbornly keep at it is the best thing of all.
-! しぶとく|しぶとい is stubborn in a good way: it won't give in.
+! しぶとく|しぶとい is tough and hard to beat: it won't give in. It can sound grudging, so as praise it's a little teasing.
 ! 何[なに] より|何より is "above all".
 ? What does Suzuki like best about the newcomer? | The smile | The speed | The costume
 = To a friend | めっちゃ うまく なって ない ？ びっくり した 。 | Haven't you got so good? I'm amazed.
@@ -527,7 +527,7 @@
 ! さぞ|さぞ imagines how strongly someone else feels.
 ! 存[ぞん]じます|存じます is a humble "I think".
 部長> いい ね 。 成功[せいこう] は 、 ひとえに お客様[きゃくさま] の おかげ だ と も 書[か]いて くれ 。|Good. And write that we owe our success entirely to them.
-ミケ> 承知[しょうち] いたしました 。 とりわけ 、 講演[こうえん] へ の お礼[れい] を 厚[あつ]く いたします 。|Certainly. I'll be especially warm in thanking them for the talk.
+ミケ> 承知[しょうち] いたしました 。 とりわけ 、 講演[こうえん] へ の お礼[れい] は 丁寧[ていねい] に 書[か]きます 。|Certainly. I'll be especially warm in thanking them for the talk.
 ! とりわけ|とりわけ is "above all".
 ! 承知[しょうち]|承知いたしました is "certainly", to someone senior.
 部長> 硬[かた]すぎない か 。|It isn't too stiff?
@@ -546,7 +546,7 @@
 ミケ> 努[つと]めて 小[ちい]さい 目標[もくひょう] に する と いい よ 。 まず は 五分[ごふん] 。|Make a point of setting small goals. Five minutes, to begin with.
 ! 努[つと]めて|努めて is "making a point of it".
 ! 目標[もくひょう]|目標 is a goal.
-ハル> 案[あん] の 定[じょう] 、 三日[みっか] で やめる 気[き] が する 。|I've a feeling I'll give up after three days, as expected.
+ハル> どうせ 、 三日[みっか] で やめる 気[き] が する 。|I've a feeling I'll only give up after three days anyway.
 ミケ> やめよう もの なら 、 毎朝[まいあさ] 起[お]こし に 行[い]く から ね 。|If you dare to stop, I'll come and wake you every morning.
 ! もの なら|〜ようものなら warns what will happen if you do.
 ! 起[お]こし|起こす is to wake someone.

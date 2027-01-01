@@ -56,7 +56,7 @@
 佐藤> あれ 、 ミケさん ？ まさか こんな 所[ところ] で 会[あ]う と は 。|Mike? I never expected to meet you here, of all places.
 ミケ> 佐藤[さとう]さん ！ たまたま 近[ちか]く で 用事[ようじ] が あった ん です 。|Satō! I just happened to have something to do nearby.
 + 佐藤[さとう]さん ！ たまたま 近[ちか]く に 用事[ようじ] が あって 。
-佐藤> 私[わたし] は 、 実[じつ] は この 近[ちか]く に 引[ひ]っ越[こ]した ん です 。|As a matter of fact, I've moved to this area.
+佐藤> 私[わたし] は 、 実[じつ] は この 近[ちか]く に 引[ひ]っ越[こ]して きた ん です 。|As a matter of fact, I've moved to this area.
 ミケ> そう だった ん です か 。 せっかく です から 、 お茶[ちゃ] でも 飲[の]みません か 。|Have you really? Since we've run into each other, how about a cup of tea?
 + そう なん です か 。 せっかく だ から 、 お茶[ちゃ] でも 飲[の]みません か 。
 佐藤> いい です ね 。 突然[とつぜん] です が 、 うち に 来[き]ません か 。 散[ち]らかって います けど 。|Good idea. It's rather sudden, but why not come to my place? It's a mess, though.
@@ -158,7 +158,7 @@
 
 @ n3-howwasit | N3/Adverbs: degree | えいがは どうだった？ | How was the film? | say how much you liked something | diner-room
 鈴木> 昨日[きのう] の 映画[えいが] 、 どう でした か 。|How was the film yesterday?
-ミケ> かなり よかった です 。 歌[うた] を 入[い]れれば 、 もっと よかった のに 。|It was pretty good. It would have been even better with some songs.
+ミケ> かなり よかった です 。 歌[うた] が 入[はい]って いれば 、 もっと よかった のに 。|It was pretty good. It would have been even better with some songs.
 + かなり おもしろかった です 。 歌[うた] が あれば 、 もっと よかった のに 。
 鈴木> ネット で は 、 わりに 評判[ひょうばん] が 悪[わる]い みたい です けど 。|It doesn't seem to have very good reviews online, though.
 ミケ> そう です か 。 私[わたし] は 、 少[すこ]し も 退屈[たいくつ] しません でした よ 。|Really? I wasn't the least bit bored.
@@ -170,7 +170,7 @@
 = To a friend | めっちゃ よかった よ 。 絶対[ぜったい] 見[み]た ほう が いい 。 | It was so good. You've got to see it.
 
 @ n3-whatever | N3/Adverbs: attitude and guess | どうせ むりだよ | No point trying | encourage someone who's giving up | park-room
-ハル> マラソン 大会[たいかい] 、 どうせ 最後[さいご] だ から 、 出[で]る の を やめる よ 。|I'm not going to run the marathon. I'll only come last anyway.
+ハル> マラソン 大会[たいかい] 、 どうせ びり だ から 、 出[で]る の を やめる よ 。|I'm not going to run the marathon. I'll only come last anyway.
 ミケ> せめて 半分[はんぶん] だけ でも 走[はし]って みたら ？|Why not at least run half of it?
 + せめて 半分[はんぶん] だけ 走[はし]って みたら どう ？
 ハル> 途中[とちゅう] で やめる くらい なら 、 むしろ 応援[おうえん] する ほう が いい な 。|If I'm going to stop halfway, I'd rather just cheer.
@@ -250,7 +250,7 @@
 メイ> うち の ルームメイト 、 寝[ね]て ばかり いて 、 掃除[そうじ] を 全然[ぜんぜん] しない の 。|My flatmate does nothing but sleep, and never cleans.
 ミケ> それ は 大変[たいへん] だ ね 。 でも 、 悪[わる]い 人[ひと] じゃない んでしょ ？|That's tough. But it's not a bad person, is it?
 + それ は 大変[たいへん] だ ね 。 でも 、 悪[わる]い 人[ひと] で は ない んでしょう ？
-メイ> うん 、 陽気[ようき] で 、 料理[りょうり] は 器用[きよう] な んだ けど 、 とにかく だらしない の 。|No, cheerful, and clever with cooking, but just so messy.
+メイ> うん 、 陽気[ようき] で 、 器用[きよう] で 料理[りょうり] も 上手[じょうず] な んだ けど 、 とにかく だらしない の 。|No, cheerful, and clever with cooking, but just so messy.
 ミケ> 一度[いちど] 、 冷静[れいせい] に 話[はな]して みたら ？ 言[い]わない と 気[き] が つかない に 違[ちが]いない よ 。|Why not try talking it over calmly? I'm sure it won't be noticed unless you say something.
 + 一度[いちど] 冷静[れいせい] に 話[はな]して みたら ？ きっと 気[き] が ついて いない よ 。
 メイ> そう だ ね 。 でも 、 しつこい と 思[おも]われない か な 。|True. But won't I seem like a nag?
@@ -273,7 +273,7 @@
 = To a coworker | 新[あたら]しい 挑戦[ちょうせん] 、 応援[おうえん] して います 。 | I'm cheering you on in your new challenge.
 
 @ n3-baby | N3/Life and family | まごが うまれた | A new grandchild | congratulate someone on a new baby | street-room
-おばあさん> ミケさん 、 聞[き]いて 。 昨日[きのう] 、 孫[まご] が 生[う]まれた ところ な の 。|Mike, guess what. My grandchild was born, only yesterday.
+おばあさん> ミケさん 、 聞[き]いて 。 昨日[きのう] 、 孫[まご] が 生[う]まれた ばかり な の 。|Mike, guess what. My grandchild was born, only yesterday.
 ミケ> おめでとうございます ！ 男[おとこ]の子[こ] です か 、 女[おんな]の子[こ] です か 。|Congratulations! Is it a boy or a girl?
 + おめでとうございます ！ 男[おとこ]の子[こ] と 女[おんな]の子[こ] 、 どちら です か 。
 おばあさん> それ が 、 双子[ふたご] な の よ 。 私[わたし] 、 びっくり して 転[ころ]ぶ ところ だった わ 。|Well, they're twins. I was so surprised I nearly fell over.
@@ -317,9 +317,9 @@
 ハル> うまい ！ 揚[あ]げたて の コロッケ は 最高[さいこう] だ ね 。|So good! Nothing beats croquettes fresh from the pan.
 ミケ> でしょ ？ じゃがいも を 熱[あつ]い うち に つぶす の が コツ だ よ 。|Right? The trick is to mash the potatoes while they're hot.
 + でしょ ？ コツ は 、 じゃがいも を 熱[あつ]い うち に つぶす こと だ よ 。
-ハル> へえ 。 僕[ぼく] が 作[つく]る と 、 いつも 壊[こわ]れちゃう んだ 。|Huh. Mine always fall apart.
-ミケ> 油[あぶら] の 温度[おんど] が 低[ひく]い と 、 壊[こわ]れがち だ よ 。|They tend to fall apart if the oil isn't hot enough.
-+ 油[あぶら] の 温度[おんど] が 低[ひく]い と 、 壊[こわ]れやすい よ 。
+ハル> へえ 。 僕[ぼく] が 作[つく]る と 、 いつも 崩[くず]れちゃう んだ 。|Huh. Mine always fall apart.
+ミケ> 油[あぶら] の 温度[おんど] が 低[ひく]い と 、 崩[くず]れがち だ よ 。|They tend to fall apart if the oil isn't hot enough.
++ 油[あぶら] の 温度[おんど] が 低[ひく]い と 、 崩[くず]れやすい よ 。
 ハル> なるほど 。 あ 、 つい 五[いつ]つ も 食[た]べちゃった 。|I see. Oh, I've gone and eaten five.
 ミケ> メイ の 分[ぶん] は 残[のこ]して おいて ね 。|Leave some for Mei, OK?
 ? Why do Haru's croquettes fall apart? | The oil isn't hot enough | The potatoes are too hot | There's too much filling
@@ -527,7 +527,7 @@
 ミケ> 日本[にほん] の カタカナ は 、 おもしろくて しかた が ない です 。|I find Japanese katakana words endlessly fascinating.
 + カタカナ の 言葉[ことば] は 、 おもしろくて しかた が ありません 。
 佐藤> そう です ね 。 そう だ 、 土曜日[どようび] 、 スケジュール は 空[あ]いて います か 。 引[ひ]っ越[こ]し パーティー を する ん です 。|They are, aren't they? Oh, is your schedule free on Saturday? I'm having a housewarming.
-ミケ> ぜひ 。 もし 土曜日[どようび] だ と したら 、 何時[なんじ] に 行[い]けば いい です か 。|I'd love to come. If it's Saturday, what time should I be there?
+ミケ> ぜひ 。 もし 手伝[てつだ]う と したら 、 何時[なんじ] に 行[い]けば いい です か 。|I'd love to come. If I were to help out, what time should I be there?
 + ぜひ ！ 何時[なんじ] に 行[い]けば いい です か 。
 ? What is Satō's new home? | A flat | A castle | A hotel room
 ~ コンセント is a power point, クレーム is a complaint, and カンニング is cheating in an exam.
