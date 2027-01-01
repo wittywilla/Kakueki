@@ -33,6 +33,7 @@ export function createUpdates({ root, db, api = 'https://api.github.com', files 
   const get = async (p, none) => { const r = await fetch(`${api}/repos/${REPO}/${p}`, { headers: { accept: 'application/vnd.github+json', 'user-agent': 'kakueki' }, signal: AbortSignal.timeout(15000) }).catch(() => { throw new Error('Couldn\'t reach GitHub. Check the internet connection, then try again.'); }); if (r.status === 404 && none !== undefined) return none; if (r.status === 403 || r.status === 429) throw new Error('GitHub is limiting requests from here. Try again in an hour.'); if (!r.ok) throw new Error(`GitHub answered with an error (${r.status}).`); return r.json(); };
   // Why this copy can't update itself, if it can't.
   const blocked = () => {
+    if (process.env.KAKUEKI_DESKTOP === '1') return 'To update the desktop app, download the new version and put it in place of this one. Your progress stays where it is.';
     if (existsSync(join(root, '.git'))) return 'This copy is a Git checkout. Update it with Git instead.';
     if (process.env.KAKUEKI_STARTER !== '1') return 'This copy wasn\'t started with the start file, so it can\'t replace itself. The install guide has the steps for Docker and systemd.';
     try { accessSync(root, constants.W_OK); } catch { return 'Kakueki can\'t write to its own folder.'; } return null;

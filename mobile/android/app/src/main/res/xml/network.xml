@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<network-security-config xmlns:tools="http://schemas.android.com/tools">
+    <!-- Plain http has to be allowed here, because Android can't express "only home networks" in this file. The app holds that rule itself: Server.kt refuses
+         http for anything but private addresses, and the tests check it. Certificates people have installed themselves are trusted too, for https at home. -->
+    <base-config cleartextTrafficPermitted="true" tools:ignore="InsecureBaseConfiguration">
+        <trust-anchors>
+            <certificates src="system" />
+            <certificates src="user" tools:ignore="AcceptsUserCertificates" />
+        </trust-anchors>
+    </base-config>
+    <domain-config cleartextTrafficPermitted="false">
+        <domain includeSubdomains="true">kakueki.app</domain>
+    </domain-config>
+</network-security-config>
