@@ -1,0 +1,172 @@
+// 駅前新聞, Ekimae Shimbun: articles for N4. All the news is made up.
+
+@ w-n4-food | N4 | Food | Weekend magazine: recipe | 十分[じゅっぷん] で できる 親子丼[おやこどん]|Oyakodon in ten minutes | home-room | ハナ
+忙[いそが]しい 日[ひ] でも 、 すぐ に 作[つく]れる 料理[りょうり] を 紹介[しょうかい] します 。|Here's a dish you can make quickly even on a busy day.
+今日[きょう] は 、 鶏肉[とりにく] と 卵[たまご] の 「 親子丼[おやこどん] 」 です 。|Today it's oyakodon, made with chicken and egg.
+「 親子[おやこ] 」 は 、 親[おや] と 子供[こども] と いう 意味[いみ] です 。 鶏[にわとり] と 卵[たまご] だ から です ね 。|Oyako means "parent and child". That's because it's the chicken and the egg.
+
+# 作[つく]り方[かた]|How to make it
+まず 、 玉[たま]ねぎ と 鶏肉[とりにく] を 小[ちい]さく 切[き]ります 。|First, cut the onion and chicken into small pieces.
+次[つぎ] に 、 水[みず] と しょうゆ と 砂糖[さとう] を 入[い]れて 、 五分[ごふん] 煮[に]ます 。|Next, add water, soy sauce and sugar, and simmer for five minutes.
+鶏肉[とりにく] の 色[いろ] が 変[か]わったら 、 卵[たまご] を 入[い]れて ください 。|When the chicken changes colour, add the egg.
+三十[さんじゅう]秒[びょう] だけ 待[ま]って 、 火[ひ] を 止[と]めます 。|Wait just thirty seconds, then turn off the heat.
+
+卵[たまご] を 混[ま]ぜすぎない ほう が 、 おいしく できます よ 。|It turns out better if you don't mix the egg too much.
+温[あたた]かい ご飯[はん] に のせたら 、 できあがり です 。|Put it on warm rice, and it's done.
+?3 どうして 「 親子[おやこ] 」 と いう 名前[なまえ] です か 。 | 鶏[にわとり] と 卵[たまご] を 使[つか]う から | 親[おや] が 子供[こども] に 作[つく]る から | 二人[ふたり] で 食[た]べる から
+?6 いつ 卵[たまご] を 入[い]れます か 。 | 鶏肉[とりにく] の 色[いろ] が 変[か]わった 後[あと] | 水[みず] を 入[い]れる 前[まえ] | 火[ひ] を 止[と]めた 後[あと]
+?8 おいしく 作[つく]る ため に 、 何[なに] を しない ほう が いい です か 。 | 卵[たまご] を 混[ま]ぜすぎる こと | ご飯[はん] に のせる こと | 玉[たま]ねぎ を 切[き]る こと
+* あなた が よく 作[つく]る 料理[りょうり] は 何[なん] です か 。|What do you often cook?
++ カレー を よく 作[つく]ります 。 簡単[かんたん] です から 。|I often make curry, because it's easy.
++ 料理[りょうり] は 苦手[にがて] です が 、 卵[たまご] は 焼[や]けます 。|I'm not good at cooking, but I can fry an egg.
++ 母[はは] に 習[なら]った スープ を 作[つく]ります 。|I make a soup my mother taught me.
+
+@ w-n4-trains | N4 | Trains | Station notes | 傘[かさ] が 百[ひゃっ]本[ぽん]|A hundred umbrellas | station-gate | ゲンさん
+駅[えき] に は 、 毎日[まいにち] たくさん の 忘[わす]れ物[もの] が 届[とど]きます 。|Every day, a great many lost things are handed in at the station.
+一番[いちばん] 多[おお]い の は 、 傘[かさ] です 。|The most common are umbrellas.
+先週[せんしゅう] は 、 雨[あめ] が 続[つづ]いた ので 、 百[ひゃっ]本[ぽん] 以上[いじょう] ありました 。|It rained all last week, so there were more than a hundred.
+
+%% 先週[せんしゅう] の 忘[わす]れ物[もの]|Lost property last week | 
+% 傘[かさ] | Umbrellas | 104
+% 手袋[てぶくろ] | Gloves | 31
+% 電話[でんわ] | Phones | 18
+% お弁当[べんとう] | Lunch boxes | 6
+
+珍[めずら]しい 忘[わす]れ物[もの] も あります 。|There are some unusual things, too.
+去年[きょねん] は 、 大[おお]きい ケーキ が 届[とど]きました 。|Last year, a big cake was handed in.
+「 お誕生日[たんじょうび] おめでとう 」 と 書[か]いて ありました 。|It had "Happy birthday" written on it.
+駅員[えきいん] が 急[いそ]いで 電話[でんわ] を して 、 パーティー に 間[ま]に合[あ]った そう です 。|The staff phoned in a hurry, and I hear it got to the party in time.
+
+傘[かさ] に は 、 名前[なまえ] を 書[か]いて おいて ください 。 すぐ に 返[かえ]す こと が できます 。|Please write your name on your umbrella. Then we can give it back right away.
+?3 どうして 傘[かさ] が 多[おお]かった です か 。 | 雨[あめ] が 続[つづ]いた から | 傘[かさ] が 安[やす]かった から | 駅[えき] で 売[う]って いた から
+?6 ケーキ に は 何[なに] が 書[か]いて ありました か 。 | お誕生日[たんじょうび] おめでとう | 駅員[えきいん] の 名前[なまえ] | 電話[でんわ] の 番号[ばんごう]
+?8 傘[かさ] に 名前[なまえ] を 書[か]いて おく と 、 どう なります か 。 | 早[はや]く 返[かえ]って くる | 忘[わす]れなく なる | 駅員[えきいん] に 怒[おこ]られる
+* 何[なに] か を 忘[わす]れた こと が あります か 。|Have you ever left something behind?
++ 電車[でんしゃ] に 傘[かさ] を 忘[わす]れた こと が あります 。|I've left an umbrella on the train.
++ よく 忘[わす]れます 。 だから 、 名前[なまえ] を 書[か]いて います 。|I often forget things, so I write my name on them.
++ 一度[いちど] も ありません 。|Never, not once.
+~ Long thin things are counted with 本: 一本, 二本, 三本. Umbrellas, pencils and bottles all take it.
+
+@ w-n4-seasons | N4 | Seasons | Weather and life | 紅葉[こうよう] が 始[はじ]まりました|The leaves are turning | park-room | 森
+山[やま] の 木[き] が 、 赤[あか] や 黄色[きいろ] に 変[か]わり始[はじ]めました 。|The trees on the mountains have begun to turn red and yellow.
+今年[ことし] は 夏[なつ] が 長[なが]かった ので 、 いつも より 二週間[にしゅうかん] 遅[おそ]い そう です 。|They say it's two weeks later than usual this year, because the summer was so long.
+
+一番[いちばん] きれい に 見[み]える の は 、 来週[らいしゅう] の 終[お]わり ごろ でしょう 。|They'll probably look their best around the end of next week.
+朝[あさ] 早[はや]く 行[い]けば 、 人[ひと] が 少[すく]なくて 、 ゆっくり 見[み]られます 。|If you go early in the morning, there are fewer people, and you can take your time.
+
+# 気[き] を つけて ください|Please take care
+山[やま] の 上[うえ] は 、 町[まち] より 十度[じゅうど] も 寒[さむ]い こと が あります 。|On top of the mountain, it can be ten degrees colder than in town.
+暖[あたた]かい 服[ふく] を 忘[わす]れない ように しましょう 。|Be sure not to forget warm clothes.
+葉[は] は 、 取[と]らない で 、 写真[しゃしん] だけ に して ください 。|Please don't pick the leaves. Just take photos.
+
+落[お]ちて いる 葉[は] なら 、 一枚[いちまい] 持[も]って 帰[かえ]って も いい です よ 。|If a leaf has already fallen, though, you can take one home.
+?2 今年[ことし] は どうして 遅[おそ]い です か 。 | 夏[なつ] が 長[なが]かった から | 雨[あめ] が 多[おお]かった から | 木[き] が 少[すく]ない から
+?4 朝[あさ] 早[はや]く 行[い]く と 、 何[なに] が いい です か 。 | 人[ひと] が 少[すく]ない | 暖[あたた]かい | 店[みせ] が 安[やす]い
+?8 どんな 葉[は] なら 、 持[も]って 帰[かえ]って も いい です か 。 | 落[お]ちて いる 葉[は] | 赤[あか]い 葉[は] | 高[たか]い 所[ところ] の 葉[は]
+* 秋[あき] に 、 何[なに] を する の が 好[す]き です か 。|What do you like doing in autumn?
++ 山[やま] を 歩[ある]く の が 好[す]き です 。|I like walking in the mountains.
++ おいしい もの を たくさん 食[た]べます 。|I eat lots of good food.
++ 家[いえ] で 静[しず]か に 本[ほん] を 読[よ]みます 。|I read quietly at home.
+
+@ w-n4-animals | N4 | Animals | Interview | 図書館[としょかん] で 働[はたら]く 猫[ねこ]|The library cat | hall-room | アオイ
+町[まち] の 図書館[としょかん] に 、 「 課長[かちょう] 」 と 呼[よ]ばれて いる 猫[ねこ] が います 。|At the town library, there's a cat everyone calls "the Chief".
+朝[あさ] 九時[くじ] に 来[き]て 、 五時[ごじ] に 帰[かえ]る から です 。|That's because it comes at nine and goes home at five.
+
+図書館[としょかん] の 人[ひと] に 話[はなし] を 聞[き]きました 。|We spoke to someone who works there.
+「 三年[さんねん] 前[まえ] に 、 雨[あめ] の 日[ひ] に 入[はい]って きた ん です 。 それ から 毎日[まいにち] 来[き]ます 。 」|"It came in one rainy day three years ago. It's come every day since."
+「 子供[こども] が 大[おお]きい 声[こえ] を 出[だ]す と 、 課長[かちょう] は じっと 見[み]ます 。 すると 、 静[しず]か に なる ん です よ 。 」|"When a child shouts, the Chief just stares. And then they go quiet."
+
+課長[かちょう] の おかげ で 、 図書館[としょかん] に 来[く]る 子供[こども] が 増[ふ]えました 。|Thanks to the Chief, more children are coming to the library.
+猫[ねこ] の 本[ほん] も 、 よく 借[か]りられて いる そう です 。|Books about cats are being borrowed a lot, too.
+
+課長[かちょう] の 仕事[しごと] は 、 一日中[いちにちじゅう] 寝[ね]る こと です 。 とても 忙[いそが]しそう です 。|The Chief's job is to sleep all day. It looks very busy.
+?2 どうして 「 課長[かちょう] 」 と 呼[よ]ばれて います か 。 | 決[き]まった 時間[じかん] に 来[き]て 帰[かえ]る から | 体[からだ] が 大[おお]きい から | ネクタイ を して いる から
+?5 課長[かちょう] が 見[み]る と 、 子供[こども] は どう なります か 。 | 静[しず]か に なる | 泣[な]いて しまう | 逃[に]げる
+?6 図書館[としょかん] は どう 変[か]わりました か 。 | 子供[こども] が 増[ふ]えた | 本[ほん] が 減[へ]った | 新[あたら]しく なった
+* ペット を 飼[か]う なら 、 何[なに] が いい です か 。|If you had a pet, what would you like?
++ 静[しず]か な 猫[ねこ] が いい です 。|I'd like a quiet cat.
++ 一緒[いっしょ] に 走[はし]れる 犬[いぬ] が いい です 。|I'd like a dog I could run with.
++ 世話[せわ] が 大変[たいへん] だ から 、 飼[か]いたくない です 。|Looking after one is hard work, so I don't want one.
+
+@ w-n4-work | N4 | Work | Working life | 昼[ひる]休[やす]み に 寝[ね]る 会社[かいしゃ]|The office that naps | office-room | アオイ
+昼[ひる]ご飯[はん] の 後[あと] 、 眠[ねむ]く なる 人[ひと] は 多[おお]い でしょう 。|Plenty of people get sleepy after lunch.
+ある 会社[かいしゃ] で は 、 午後[ごご] 一時[いちじ] から 二十分[にじゅっぷん] 、 みんな で 寝[ね]る こと に しました 。|One company has decided that everyone should sleep for twenty minutes from one o'clock.
+電気[でんき] を 消[け]して 、 電話[でんわ] に も 出[で]ません 。|They turn off the lights and don't answer the phone.
+
+初[はじ]め は 、 「 会社[かいしゃ] で 寝[ね]る の は 恥[は]ずかしい 」 と 言[い]う 人[ひと] も いました 。|At first, some people said it was embarrassing to sleep at work.
+しかし 、 始[はじ]めて から 、 午後[ごご] の ミス が 半分[はんぶん] に なった そう です 。|But since they began, afternoon mistakes are said to have halved.
+
+%% 昼[ひる]寝[ね] を 始[はじ]めて 、 どう です か|How do you find the naps? | %
+% よく なった | Better | 72
+% 同[おな]じ | No change | 20
+% 眠[ねむ]れない | Can't sleep | 8
+
+社長[しゃちょう] は 、 「 よく 働[はたら]く ため に は 、 よく 休[やす]む こと が 必要[ひつよう] です 」 と 話[はな]して います 。|The president says, "To work well, you need to rest well."
+ただし 、 一[ひと]つ だけ 問題[もんだい] が あります 。 社長[しゃちょう] の いびき が うるさい の です 。|There's just one problem, though. The president snores loudly.
+?2 社員[しゃいん] は いつ 寝[ね]ます か 。 | 午後[ごご] 一時[いちじ] から | 朝[あさ] 会社[かいしゃ] に 着[つ]いて から | 仕事[しごと] が 終[お]わって から
+?5 昼[ひる]寝[ね] を 始[はじ]めて 、 何[なに] が 変[か]わりました か 。 | ミス が 減[へ]った | 給料[きゅうりょう] が 上[あ]がった | 電話[でんわ] が 増[ふ]えた
+?7 何[なに] が 問題[もんだい] です か 。 | 社長[しゃちょう] の いびき | 部屋[へや] の 電気[でんき] | 寝[ね]る 場所[ばしょ]
+* 会社[かいしゃ] で 昼[ひる]寝[ね] を する こと を 、 どう 思[おも]います か 。|What do you think about taking a nap at work?
++ とても いい と 思[おも]います 。 私[わたし] も したい です 。|I think it's a great idea. I'd like to as well.
++ 私[わたし] は 、 人[ひと] の 前[まえ] で は 寝[ね]られません 。|I can't sleep in front of other people.
++ 昼[ひる]寝[ね] より 、 早[はや]く 帰[かえ]りたい です 。|I'd sooner go home early than nap.
+
+@ w-n4-tech | N4 | Technology | Town news | レストラン の ロボット|The restaurant robot | diner-room | 山田
+駅前[えきまえ] の レストラン に 、 料理[りょうり] を 運[はこ]ぶ ロボット が 来[き]ました 。|A robot that carries food has come to the restaurant by the station.
+名前[なまえ] は 「 ハコビー 」 です 。 店[みせ] の お客[きゃく]さん が つけました 。|It's called Hakobī. The customers named it.
+
+ハコビー は 、 テーブル まで 料理[りょうり] を 持[も]って きて 、 「 お待[ま]たせしました 」 と 言[い]います 。|Hakobī brings food to your table and says, "Sorry to keep you waiting."
+人[ひと] が 前[まえ] に いる と 、 止[と]まって 待[ま]ちます 。|If someone's in the way, it stops and waits.
+重[おも]い 皿[さら] を 運[はこ]ばなくて も いい ので 、 店[みせ] の 人[ひと] は 楽[らく] に なりました 。|The staff no longer have to carry heavy plates, so life is easier for them.
+
+でも 、 ハコビー に も できない こと が あります 。|But there are things even Hakobī can't do.
+階段[かいだん] を 上[のぼ]れない ので 、 二階[にかい] の お客[きゃく]さん に は 、 人[ひと] が 運[はこ]びます 。|It can't climb stairs, so people carry the food to customers upstairs.
+
+先週[せんしゅう] 、 小[ちい]さい 男[おとこ]の子[こ] が ハコビー に 「 ありがとう 」 と 言[い]いました 。|Last week, a little boy said "thank you" to Hakobī.
+ハコビー は 、 少[すこ]し ゆっくり 帰[かえ]って いった ように 見[み]えました 。|As it went back, it seemed to go just a little more slowly.
+?2 名前[なまえ] は だれ が つけました か 。 | お客[きゃく]さん | 店長[てんちょう] | 男[おとこ]の子[こ]
+?5 店[みせ] の 人[ひと] は 、 どうして 楽[らく] に なりました か 。 | 重[おも]い 皿[さら] を 運[はこ]ばなくて いい から | 料理[りょうり] を しなくて いい から | お客[きゃく]さん が 減[へ]った から
+?7 ハコビー が できない こと は 何[なん] です か 。 | 階段[かいだん] を 上[のぼ]る こと | 話[はな]す こと | 止[と]まる こと
+* ロボット に 、 何[なに] を して ほしい です か 。|What would you like a robot to do for you?
++ 部屋[へや] の 掃除[そうじ] を して ほしい です 。|I'd like it to clean my room.
++ 朝[あさ] 、 起[お]こして ほしい です 。|I'd like it to wake me up in the morning.
++ 特[とく] に ありません 。 自分[じぶん] で できます 。|Nothing in particular. I can do things myself.
+
+@ w-n4-town | N4 | Our town | Letters | 隣[となり] の 人[ひと] の 名前[なまえ]|My neighbour's name | home-room | 鈴木
+この アパート に 引[ひ]っ越[こ]して から 、 もう 二年[にねん] に なります 。|It's already been two years since I moved into this block of flats.
+しかし 、 隣[となり] の 部屋[へや] の 人[ひと] の 名前[なまえ] を 知[し]りません でした 。|But I didn't know the name of the person next door.
+
+先週[せんしゅう] 、 台風[たいふう] で 電気[でんき] が 止[と]まりました 。|Last week, a typhoon cut off the electricity.
+暗[くら]くて 困[こま]って いた 時[とき] 、 だれ か が ドア を たたきました 。|I was in the dark, wondering what to do, when someone knocked.
+隣[となり] の 人[ひと] が 、 ろうそく を 持[も]って きて くれた の です 。|My neighbour had brought me a candle.
+
+二人[ふたり] で お茶[ちゃ] を 飲[の]みながら 、 二時間[にじかん] も 話[はな]しました 。|We talked for two whole hours over tea.
+名前[なまえ] は 「 明[あか]り 」 さん でした 。 本当[ほんとう] です 。|Their name was Akari, which means "light". It's true!
+
+皆[みな]さん も 、 隣[となり] の 人[ひと] に 挨拶[あいさつ] して みません か 。|Why not try saying hello to your neighbour, too?
+?3 どうして 暗[くら]く なりました か 。 | 台風[たいふう] で 電気[でんき] が 止[と]まった から | 夜[よる] 遅[おそ]く 帰[かえ]った から | 窓[まど] が なかった から
+?5 隣[となり] の 人[ひと] は 何[なに] を 持[も]って きました か 。 | ろうそく | お茶[ちゃ] | 傘[かさ]
+?8 この 人[ひと] は 、 読[よ]む 人[ひと] に 何[なに] を して ほしい です か 。 | 隣[となり] の 人[ひと] に 挨拶[あいさつ] する こと | ろうそく を 買[か]う こと | 引[ひ]っ越[こ]す こと
+* 隣[となり] の 人[ひと] と 話[はな]します か 。|Do you talk to your neighbours?
++ 会[あ]ったら 、 挨拶[あいさつ] します 。|I say hello when we meet.
++ 時々[ときどき] 、 一緒[いっしょ] に お茶[ちゃ] を 飲[の]みます 。|We have tea together sometimes.
++ 名前[なまえ] も 知[し]りません 。|I don't even know their name.
+
+@ w-n4-language | N4 | Language | Word of the day | 「 大丈夫[だいじょうぶ] 」 は 大丈夫[だいじょうぶ] ？|Is "daijōbu" all right? | konbini-till | 先生
+「 袋[ふくろ] は 要[い]ります か 。 」 「 大丈夫[だいじょうぶ] です 。 」|"Do you need a bag?" "Daijōbu desu."
+さて 、 この 人[ひと] は 袋[ふくろ] が 要[い]る の でしょう か 、 要[い]らない の でしょう か 。|Well, does this person want a bag or not?
+
+答[こた]え は 、 「 要[い]らない 」 です 。|The answer is that they don't.
+昔[むかし] 、 「 大丈夫[だいじょうぶ] 」 は 「 問題[もんだい] が ない 」 と いう 意味[いみ] だけ でした 。|In the past, daijōbu only meant "there's no problem".
+最近[さいきん] は 、 「 いいえ 、 けっこう です 」 と 言[い]う 代[か]わり に 、 よく 使[つか]われて います 。|These days, it's often used in place of "No, thank you".
+
+# 間違[まちが]えない ため に|To avoid mix-ups
+分[わ]かりにくい 時[とき] は 、 手[て] を 小[ちい]さく 振[ふ]る と 、 「 要[い]らない 」 と 伝[つた]わります 。|When it might be unclear, a small wave of the hand tells people you don't need it.
+欲[ほ]しい 時[とき] は 、 「 お願[ねが]いします 」 と 言[い]えば 、 絶対[ぜったい] に 間違[まちが]えられません 。|When you do want something, say "onegai shimasu", and nobody will ever get it wrong.
+?3 「 大丈夫[だいじょうぶ] です 」 と 言[い]った 人[ひと] は 、 袋[ふくろ] が 要[い]ります か 。 | 要[い]らない | 要[い]る | 二[ふた]つ 要[い]る
+?4 昔[むかし] の 意味[いみ] は 何[なん] でした か 。 | 問題[もんだい] が ない | ありがとう | 要[い]らない
+?7 欲[ほ]しい 時[とき] は 、 何[なん] と 言[い]えば いい です か 。 | お願[ねが]いします | 大丈夫[だいじょうぶ] です | けっこう です
+* 日本語[にほんご] で 、 困[こま]った こと が あります か 。|Have you ever got stuck in Japanese?
++ 電話[でんわ] で 、 相手[あいて] の 言葉[ことば] が 分[わ]かりません でした 。|On the phone, I couldn't understand the other person.
++ 漢字[かんじ] が 読[よ]めなくて 、 困[こま]りました 。|I couldn't read the kanji, and didn't know what to do.
++ まだ ありません が 、 少[すこ]し 心配[しんぱい] です 。|Not yet, but I'm a little worried.

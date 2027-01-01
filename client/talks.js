@@ -53,24 +53,25 @@ export function listen(g, t, { scene, title, cue, done, button, auto = true }) {
   fill(g.stage, h('div.q.listenq', h('h1.qtitle', title), scene.el, track, who, text, cue && h('p.cue.lcue', cue), h('div.row.lrowbtns', play, back, slower, see), tell)); fill(g.foot, next); draw(); play.focus({ preventScroll: true }); if (auto) start();
 }
 // A foot with a verdict in it, like the lessons have.
-function verdict(g, cls, title, text, buttons) { g.foot.className = 'foot ' + cls; fill(g.foot, h('div.peek', mike(cls === 'ok' ? 'cheer' : 'think', 64)), h('div.verdict' + (cls === 'near' ? '.nearly' : ''), { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', title), h('p', text)), h('div.row', buttons)); g.foot.querySelector('.btn.main')?.focus({ preventScroll: true }); }
+export function verdict(g, cls, title, text, buttons) { g.foot.className = 'foot ' + cls; fill(g.foot, h('div.peek', mike(cls === 'ok' ? 'cheer' : 'think', 64)), h('div.verdict' + (cls === 'near' ? '.nearly' : ''), { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', title), h('p', text)), h('div.row', buttons)); g.foot.querySelector('.btn.main')?.focus({ preventScroll: true }); }
 const ja = s => h('span', { lang: 'ja' }, s);
 // Choices with one right answer. A first miss is only crossed out, so there's always a second go.
-function choose(g, body, options, { draw, right, done, again }) {
+export function choose(g, body, options, { draw, right, again, miss = 'That\'s not what was said.' }) {
   let first = true; const list = shuffle(options), bs = list.map((o, i) => h('button.opt', { onclick: () => pick(o, i) }, h('span.key', { 'aria-hidden': 'true' }, i + 1), h('span', draw(o))));
   const mark = (b, s) => b.append(h('span.mark', { 'aria-hidden': 'true' }, s));
   const pick = (o, i) => {
     hush(); if (o.ok) { bs.forEach(b => (b.disabled = true)); bs[i].classList.add('ok'); mark(bs[i], '✓'); g.keys = null; sfx(first ? 'good' : 'tap'); return right(first); }
-    first = false; bs[i].disabled = true; bs[i].classList.add('near'); mark(bs[i], '△'); sfx('tap'); verdict(g, 'near', [ja('おしい！'), ' Have another go'], o.why || 'That\'s not what was said.', again ? [again()] : []); bs.find(b => !b.disabled)?.focus({ preventScroll: true });
+    first = false; bs[i].disabled = true; bs[i].classList.add('near'); mark(bs[i], '△'); sfx('tap'); verdict(g, 'near', [ja('おしい！'), ' Have another go'], o.why || miss, again ? [again()] : []); bs.find(b => !b.disabled)?.focus({ preventScroll: true });
   };
   add(body, h('div.opts', bs)); g.keys = n => bs[n - 1]?.click(); g.foot.className = 'foot'; fill(g.foot, again && again()); fill(g.stage, body);
 }
-export function quiz(g, t, { again, done }) {
+// The newspaper passes its own wording, and a button that shows where the answer was.
+export function quiz(g, t, { again, done, one = 'What did you hear?', look = 'Listen again', miss, good = 'You caught that one first time.', more: extra }) {
   let n = 0, right = 0;
   const ask = () => {
     const a = t.ask[n]; if (!a) return done(right);
-    const body = h('div.q', h('h1.qtitle', t.ask.length > 1 ? `Question ${n + 1} of ${t.ask.length}` : 'What did you hear?'), h('p.cue', either(a.q)));
-    choose(g, body, [{ s: a.right, ok: true }, ...a.wrong.map(s => ({ s }))], { draw: o => either(o.s, false), again: again && (() => h('button.btn.wide', { onclick: () => again(ask) }, 'Listen again')), right: first => { if (first) right++; verdict(g, 'ok', first ? ja('ばっちり！') : 'That\'s it', first ? 'You caught that one first time.' : 'You got there.', [h('button.btn.main', { onclick: () => { n++; ask(); } }, 'Continue')]); } });
+    const body = h('div.q.askq', h('h1.qtitle', t.ask.length > 1 ? `Question ${n + 1} of ${t.ask.length}` : one), h('p.cue', either(a.q)));
+    choose(g, body, [{ s: a.right, ok: true }, ...a.wrong.map(s => ({ s }))], { draw: o => either(o.s, false), again: again && (() => h('button.btn.wide', { onclick: () => again(ask) }, look)), miss, right: first => { if (first) right++; verdict(g, 'ok', first ? ja('ばっちり！') : 'That\'s it', first ? good : 'You got there.', [extra?.(a), h('button.btn.main', { onclick: () => { n++; ask(); } }, 'Continue')]); } });
     g.stage.querySelector('.opt')?.focus({ preventScroll: true });
   }; ask();
 }

@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseTokens, hasJapanese } from '../client/text.js';
 import { CAST } from '../client/cast.js';
+import { loadNews } from './news.js';
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], FACES = ['mike', 'shiba', 'rabbit', 'bear', 'tanuki', 'penguin', 'speaker'], YOU = 'ミケ';
 const cut = s => s.split('|').map(x => x.trim());
 // Kanji without a reading, or a stray bracket, in the file's own writing.
@@ -101,14 +102,15 @@ export function parseTalks(text, { kind = 'talk', people, file = '' }) {
   });
   close(); return out;
 }
-// Everything the app needs: { talks, radio, people, words }. Folders without these files simply have none.
+// Everything the app needs: { talks, radio, news, people, words }. Folders without these files simply have none.
 export function loadTalks(dir, items) {
-  const read = f => (existsSync(join(dir, f)) ? readFileSync(join(dir, f), 'utf8') : ''), people = parsePeople(read('talk-people.txt')), words = parseWords(read('talk-words.txt')), vocab = new Map();
+  const read = f => (existsSync(join(dir, f)) ? readFileSync(join(dir, f), 'utf8') : ''), people = parsePeople(read('talk-people.txt')), words = { ...parseWords(read('talk-words.txt')), ...parseWords(read('news-words.txt'), 'news-words.txt') }, vocab = new Map();
   for (const i of items) if (i.kind === 'vocab' || i.kind === 'phrase') for (const w of new Set([i.word || i.phrase, i.kana])) vocab.set(w, [...(vocab.get(w) || []), { kana: i.kana, pos: i.pos || '' }]);
   const J = s => link(s, vocab, words), Q = s => (hasJapanese(s) && !/[a-z]{2}/i.test(s) ? J(s) : s), files = re => readdirSync(dir).filter(f => re.test(f)).sort((a, b) => b.localeCompare(a)), seen = new Set();
   const all = (re, kind) => files(re).flatMap(f => parseTalks(read(f), { kind, people, file: f })).map(t => {
     if (seen.has(t.id)) throw new Error(`${t.id} is used twice`); seen.add(t.id);
     return { ...t, lines: t.lines.map(l => ({ ...l, jp: J(l.jp), ...(l.wrong && { wrong: l.wrong.map(w => ({ ...w, jp: J(w.jp) })) }) })), ask: t.ask.map(a => ({ q: Q(a.q), right: Q(a.right), wrong: a.wrong.map(Q) })), ...(t.also && { also: t.also.map(a => ({ ...a, jp: J(a.jp) })) }) };
   });
-  return { talks: all(/^talks-.*\.txt$/, 'talk'), radio: all(/^radio.*\.txt$/, 'radio'), people, words };
+  const news = loadNews(dir, { people, J, Q }); for (const t of news) { if (seen.has(t.id)) throw new Error(`${t.id} is used twice`); seen.add(t.id); }
+  return { news, talks: all(/^talks-.*\.txt$/, 'talk'), radio: all(/^radio.*\.txt$/, 'radio'), people, words };
 }

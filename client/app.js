@@ -13,6 +13,7 @@ import { gamesPage } from './games.js';
 import { testsPage, scriptSetup, examSetup } from './exam.js';
 import { playTalk } from './talks.js';
 import { playRadio } from './radio.js';
+import { playNews } from './news.js';
 import { libraryPage, reader, readable, rank } from './read.js';
 import { progressPage } from './progress.js';
 import { mike } from './mascot.js';
@@ -88,7 +89,7 @@ function settings() {
 function route() {
   if (!S.user) return; hush(); document.body.classList.remove('playing'); const [, a = '', b, c] = location.hash.split('/'); delete $app().dataset.line;
   if (a === '') home(); else if (a === 'games') gamesPage(shell('games')); else if (a === 'library') libraryPage(shell('library'), b || 'stories'); else if (a === 'read') reader(b); else if (a === 'tests') testsPage(shell('tests'));
-  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'talk') playTalk(b); else if (a === 'radio') playRadio(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') progressPage(shell('progress')); else if (a === 'station') station(b); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
+  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'talk') playTalk(b); else if (a === 'radio') playRadio(b); else if (a === 'news') playNews(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') progressPage(shell('progress')); else if (a === 'station') station(b); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
   scrollTo(0, 0); document.querySelector('.page')?.focus({ preventScroll: true });
   // The AI plate on the map leads straight to the full notice. Parts of Settings load late and push it down, so it's kept in view until the page settles or the reader moves.
   if (a === 'settings' && b === 'ai') {
