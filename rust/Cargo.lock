@@ -1725,6 +1725,13 @@ dependencies = [
 ]
 
 [[package]]
+name = "kakueki-course"
+version = "0.1.1-alpha"
+dependencies = [
+ "sha1",
+]
+
+[[package]]
 name = "kakueki-server"
 version = "0.1.1-alpha"
 dependencies = [
