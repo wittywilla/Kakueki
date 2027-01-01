@@ -120,6 +120,9 @@ struct Reminders: Equatable {
             let content = UNMutableNotificationContent()
             (content.title, content.body) = Self.words[day]
             content.sound = .default
+            #if DEBUG
+            if UserDefaults.standard.bool(forKey: "quiet") { content.sound = nil } // as in StationViewController
+            #endif
             // No time zone here, so 8 in the morning stays 8 in the morning wherever the person goes.
             var when = date
             (when.hour, when.minute) = (clock[0], clock[1])
