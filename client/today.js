@@ -24,7 +24,7 @@ export function trickyCards(at = now()) {
 export function startTricky(next) {
   const seen = new Set(), list = trickyCards().filter(c => !seen.has(c.item) && seen.add(c.item)).slice(0, 12); if (!list.length) return;
   // Extra practice only touches the review schedule when something is due, or when it's missed again.
-  practise(shuffle(list), { title: 'Tricky ones', source: 'lesson', rate: false, onDone: done => { for (const r of done) if (!r.almost) noteGame(r.item.id, r.skill, !r.misses, 'tricky'); summary({ title: 'That\'s the tricky ones faced', jpTitle: 'よくがんばりました', list: done, more: [next] }); } });
+  practise(shuffle(list), { title: 'Tricky ones', source: 'lesson', rate: false, onDone: done => { for (const r of done) if (!r.almost) noteGame(r.item.id, r.skill, !r.misses, 'tricky'); summary({ title: 'That\'s the tricky ones faced', jpTitle: 'よくがんばりました', sound: 'arrived', list: done, more: [next] }); } });
 }
 
 const lineNow = () => { const l = setting('line') || (S.data.progress.other.hiragana.learned ? setting('level') : 'KANA'); return LINES[l] ? l : 'N5'; };
@@ -44,7 +44,7 @@ function startTalk(n, next) {
   const mine = recent(30), items = mine.length ? mine : S.items.size ? [...S.items.values()].filter(i => i.kind === 'vocab' && i.level === 'N5').slice(0, 8) : [], ctx = { recent: [], miss: new Map(), right: new Map(), used: new Map() }; setMates([]);
   const steps = canTalk() ? sayable(items, n) : []; for (const make of [scene, reply, halves]) if (steps.length < n || !canTalk()) { const q = make(items, ctx); if (q && steps.length < n + 1) steps.push(q); }
   for (const i of shuffle(items)) { if (steps.length >= n) break; steps.push({ item: i, make: c => pickForm(i, 'check', c) }); }
-  play({ title: 'Today', steps, ctx, source: 'lesson', rate: false, onDone: list => summary({ title: 'Nicely done', jpTitle: 'いい感じ', list, more: [next] }) });
+  play({ title: 'Today', steps, ctx, source: 'lesson', rate: false, onDone: list => summary({ title: 'Nicely done', jpTitle: 'いい感じ', sound: 'arrived', list, more: [next] }) });
 }
 
 // The card on the map.
