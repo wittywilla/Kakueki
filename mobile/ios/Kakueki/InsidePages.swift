@@ -35,6 +35,18 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
 
     func webView(_ webView: WKWebView, stop task: WKURLSchemeTask) { running.removeValue(forKey: ObjectIdentifier(task))?.cancel() }
 
+    /// WebKit leaves a new site's storage out of the device's backups for the first week. Here that's the person's only copy of their progress, so it goes in from the start.
+    nonisolated static func backUp(_ library: URL = .libraryDirectory) async {
+        let sites = library.appending(path: "WebKit"), all = FileManager.default.enumerator(at: sites, includingPropertiesForKeys: [.isExcludedFromBackupKey])
+        while var place = all?.nextObject() as? URL {
+            guard (try? place.resourceValues(forKeys: [.isExcludedFromBackupKey]))?.isExcludedFromBackup == true,
+                  let origin = try? Data(contentsOf: place.appending(path: "origin")), origin.range(of: Data(scheme.utf8)) != nil else { continue }
+            var back = URLResourceValues()
+            back.isExcludedFromBackup = false
+            try? place.setResourceValues(back)
+        }
+    }
+
     struct Answer { let response: HTTPURLResponse, file: FileHandle?, length: Int }
 
     private nonisolated static func read(_ file: FileHandle, _ count: Int) async -> Data? { try? file.read(upToCount: count) }

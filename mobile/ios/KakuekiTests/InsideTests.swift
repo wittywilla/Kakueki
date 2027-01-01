@@ -199,6 +199,20 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         }
     }
 
+    @Test func progressGoesInBackups() async throws {
+        let library = try bundle(), site = library.appending(path: "WebKit/a/b", directoryHint: .isDirectory), other = library.appending(path: "WebKit/a/c", directoryHint: .isDirectory)
+        func left(out place: URL) throws -> Bool? { try URL(filePath: place.path()).resourceValues(forKeys: [.isExcludedFromBackupKey]).isExcludedFromBackup }
+        for (var place, origin) in [(site, "kakueki-inside app"), (other, "https kakueki.example.com")] {
+            try FileManager.default.createDirectory(at: place, withIntermediateDirectories: true)
+            try Data(origin.utf8).write(to: place.appending(path: "origin"))
+            var out = URLResourceValues()
+            out.isExcludedFromBackup = true
+            try place.setResourceValues(out)
+        }
+        await InsidePages.backUp(library)
+        #expect(try left(out: site) == false && left(out: other) == true)
+    }
+
     // MARK: The two editions
 
     @Test func thisEdition() throws {

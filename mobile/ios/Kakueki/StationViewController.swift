@@ -77,8 +77,11 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         } else {
             NSLayoutConstraint.activate([web.topAnchor.constraint(equalTo: view.topAnchor), web.bottomAnchor.constraint(equalTo: view.bottomAnchor), web.leadingAnchor.constraint(equalTo: view.leadingAnchor), web.trailingAnchor.constraint(equalTo: view.trailingAnchor)])
         }
+        if server.isInside { NotificationCenter.default.addObserver(self, selector: #selector(leaving), name: UIApplication.willResignActiveNotification, object: nil) }
         web.load(URLRequest(url: server.url, timeoutInterval: 10))
     }
+
+    @objc private func leaving() { Task { await InsidePages.backUp() } }
 
     // MARK: Where the page may go
 
