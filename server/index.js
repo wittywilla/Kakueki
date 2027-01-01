@@ -106,6 +106,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
+  const examOf = level => (LEVELS.includes(level) ? content.exams[level] : null);
   const routes = {
     'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...(process.env.KAKUEKI_DESKTOP === '1' && { desktop: true }), ...(user && { version: VERSION }) }),
     'POST /api/signup': async ({ body, res }) => {
@@ -129,8 +130,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +JSON.parse(user.settings).retention || 0.9)), now = Date.now(), out = new Map();
       tx(() => {
-        for (const r of [...body.reviews].sort((a, b) => a.ts - b.ts)) {
-          if (r && moves.has(r.item)) r.item = moves.get(r.item); // answered offline before a rename
+        for (const r of body.reviews.filter(Boolean).sort((a, b) => a.ts - b.ts)) {
+          if (moves.has(r.item)) r.item = moves.get(r.item); // answered offline before a rename
           if (!content.byId.has(r.item) || !['recognise', 'produce'].includes(r.skill) || ![1, 2, 3, 4].includes(r.rating) || typeof r.id !== 'string' || r.id.length > 64) continue;
           if (sql('SELECT 1 FROM reviews WHERE user=? AND id=?').get(user.id, r.id)) continue; // already saved: retried offline answer
           const card = sql('SELECT * FROM cards WHERE user=? AND item=? AND skill=?').get(user.id, r.item, r.skill);
@@ -150,8 +151,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     // "I already know this": start with a month-long memory that the first review will confirm or correct.
     'POST /api/known': ({ user, body }) => {
       // Large batches are spread over more weeks, so placing someone at N3 does not bury them in reviews.
-      const now = Date.now(), days = Math.max(17, Math.min(120, (body.of || body.items?.length || 0) / 20)); let n = 0;
-      tx(() => { for (const id of (body.items || []).slice(0, 5000)) if (content.byId.has(id) && !sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) { saveCard(user.id, id, 'recognise', { s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; } });
+      const now = Date.now(), items = Array.isArray(body.items) ? body.items : [], days = Math.max(17, Math.min(120, (body.of || items.length) / 20)); let n = 0;
+      tx(() => { for (const id of items.slice(0, 5000)) if (content.byId.has(id) && !sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) { saveCard(user.id, id, 'recognise', { s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; } });
       return { added: n };
     },
     'POST /api/tap': ({ user, body }) => {
@@ -171,7 +172,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     'POST /api/scenes': ({ user, body }) => {
       const q = QUESTS.find(x => x.id === body.id) || (spokenIds(content).includes(body.id) && { id: body.id, endings: { done: 1 } }) || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
       tx(() => {
-        sql('INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last').run(user.id, q.id, body.ending, Date.now());
+        sql('INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last').run(user.id, q.id, String(body.ending), Date.now());
         credit(user.id, `scene:${q.id}:${body.ending}`, EARN.ending); if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }
       });
       return { scenes: scenesOf(user.id), wallet: wallet(user.id) };
@@ -198,11 +199,11 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     'GET /api/listening': () => listening.status(),
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),
     'GET /api/exam': ({ url }) => {
-      const qs = content.exams[url.searchParams.get('level')]; if (!qs) throw new Fail(404, 'No questions for that level yet.');
+      const qs = examOf(url.searchParams.get('level')); if (!qs) throw new Fail(404, 'No questions for that level yet.');
       return { questions: qs.map(strip) };
     },
     'POST /api/exam': ({ user, body }) => {
-      const qs = content.exams[body.level]; if (!qs) throw new Fail(404, 'No questions for that level yet.');
+      const qs = examOf(body.level); if (!qs) throw new Fail(404, 'No questions for that level yet.');
       const ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = qs.filter(x => ids.has(x.id));
       if (!picked.length) throw new Fail(400, 'No questions were submitted.');
       const result = grade(body.level, picked, body.answers || {});
