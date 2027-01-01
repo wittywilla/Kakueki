@@ -6,7 +6,7 @@ import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
 import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT } from './server/carried.js';
-const DAY = 86400000, SAVES = new Set(['reviews', 'known', 'tap', 'writing', 'scenes', 'buy', 'journeys']);
+const DAY = 86400000, FREE = new Set(['settings', 'erase']);
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
@@ -150,7 +150,7 @@ export function createStudy({ course, about, file, store }) {
     const set = method === 'GET' ? reads : method === 'POST' ? writes : {}; if (!Object.hasOwn(set, name)) throw new Fail(404, 'Not found.');
     await ready(); return (set === reads ? store.read : store.write)(d => {
       // The same rule as the server's: nothing from before a reset is saved.
-      if (SAVES.has(name) && body.era !== undefined && body.era !== (d.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } });
+      if (set === writes && !FREE.has(name) && body.era !== undefined && body.era !== (d.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } });
       return set[name](d, body, url);
     });
   };

@@ -5,8 +5,9 @@ import { SHOP } from '../client/shop.js';
 
 export const MODES = ['self', 'ask', 'off'], WHAT = ['reset', 'delete'], CONF = { reset: 'resetProgress', delete: 'deleteAccount' };
 export const newEra = () => randomBytes(8).toString('hex');
-// Saving any of these from before a reset would bring back what was erased.
-export const PROGRESS = new Set(['reviews', 'known', 'tap', 'writing', 'scenes', 'buy', 'journeys', 'exam', 'join'].map(r => `POST /api/${r}`));
+// Saving anything from before a reset could bring back what was erased, so everything that's sent is checked, apart from these. A route added later is checked too, unless it's put here.
+const FREE = new Set(['signup', 'salt', 'login', 'recover', 'logout', 'password', 'recovery-code', 'settings', 'report', 'carry', 'join/ticket', 'join/arrive', 'erase', 'erase/withdraw']);
+export const saves = key => key.startsWith('POST /api/') && !key.startsWith('POST /api/admin/') && !FREE.has(key.slice(10));
 // A reset empties every table with a "user" column except these, so a table added later is never forgotten. A test makes sure each one is written down.
 const KEPT = new Set(['sessions', 'reports', 'erasures', 'joins']);
 // What's learned, not chosen: where a placement quiz or the map left off.

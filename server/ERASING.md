@@ -40,7 +40,7 @@ Any other table with a `user` column is emptied by both. A new table needs `user
 `users.era TEXT` and `users.era_at INTEGER`. A new account gets a random era of 16 letters a to f and digits. Accounts from before this have null, which is `''` everywhere. A reset sets a new one, and `era_at` to the time in milliseconds.
 
 - `GET /api/state` and `GET /api/join` have `era`.
-- These need the same `era` in the body: `POST /api/reviews`, `known`, `tap`, `writing`, `scenes`, `buy`, `journeys`, `exam` and `join`. If it differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
+- Every `POST /api/…` needs the same `era` in the body, apart from `admin/…`, `signup`, `salt`, `login`, `recover`, `logout`, `password`, `recovery-code`, `settings`, `report`, `carry`, `join/ticket`, `join/arrive`, `erase` and `erase/withdraw`. A route added later is checked too, unless it's added to that list. If the era differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
 - The account is looked up again after the body has arrived, so a reset or deletion in between counts.
 - A device tags each row it can't send yet with its `era`, and drops rows from another one.
 

@@ -22,7 +22,7 @@ import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
 import { allowed } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
-import { createErase, newEra, PROGRESS } from './erase.js';
+import { createErase, newEra, saves } from './erase.js';
 import { carry } from './carrier.js';
 import { grade, strip } from './exam.js';
 import { MANGA } from '../client/manga-data.js';
@@ -267,7 +267,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
         const token = tokenOf(req), fn = routes[key] || admin?.handler(key, user, token && digest(token)); if (!fn) throw new Fail(404, 'Not found.');
         const body = req.method === 'POST' ? await readBody(req, user && /^POST \/api\/(join|carry)$/.test(key) ? BIGGEST * 1.25 : 2e6) : {};
         // They may have been signed out, or had everything erased, while that was arriving.
-        if (user) { user = userOf(req); if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.'); if (user && PROGRESS.has(key)) erase.check(user, body); }
+        if (user) { user = userOf(req); if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.'); if (user && saves(key)) erase.check(user, body); }
         const result = await fn({ req, res, url, user, body, token: token && digest(token) }); if (res.headersSent) return; const out = JSON.stringify(result);
         return res.writeHead(200, { 'Content-Type': 'application/json' }).end(out);
       }
