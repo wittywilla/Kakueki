@@ -11,7 +11,7 @@
 出来事|できごと|n|event, happening
 公表|こうひょう|vs|making something public
 訂正|ていせい|vs|correcting a mistake
-匿名|とくめい|n|anonymous, unnamed
+匿名|とくめい|n|anonymity, keeping your name out of it
 注目|ちゅうもく|vs|attention, notice
 真相|しんそう|n|what really happened
 解説|かいせつ|vs|expert commentary

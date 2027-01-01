@@ -3,6 +3,7 @@ import { join, dirname } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { createHash } from 'node:crypto';
 import { KANA, KANA_ROWS } from '../client/kana.js';
+import { segments, hasKanji } from '../client/text.js';
 import { readRelease, readMoves, arrivals } from './course.js';
 
 let DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
@@ -45,6 +46,33 @@ function grammar() {
     else g.body += (g.body ? ' ' : '') + l;
   }
   return out.filter((g, i) => out.findIndex(x => x.id === g.id) === i);
+}
+// Example sentences and notes for words, from examples-n5.txt, examples-n5-2.txt and so on. docs/CONTENT.md explains the format.
+export function parseExamples(text, file = 'examples') {
+  const out = new Map(); let entry, head;
+  text.split('\n').forEach((raw, i) => {
+    const l = raw.trim(), fail = why => { throw new Error(`${file} line ${i + 1}: ${why}`); }; if (!l || l.startsWith('#')) return;
+    if (l.startsWith('@ ')) {
+      const p = l.slice(2).split('|').map(s => s.trim()); if (p.length !== 2 || !p[0] || !p[1]) fail('a word should read "@ word|kana"');
+      if (entry && !entry.examples.length && !entry.note) fail(`${head} above has no example and no note`);
+      head = p.join('|'); const id = 'v:' + p.join(':'); if (out.has(id)) fail(`${head} appears twice`); out.set(id, entry = { examples: [], note: '', file, line: i + 1 });
+    } else if (!entry) fail('start with a word, "@ word|kana"');
+    else if (l.startsWith('- ')) {
+      const p = l.slice(2).split('|').map(s => s.trim()), [jp, en] = p; if (p.length !== 2 || !jp || !en) fail('an example should read "- sentence|English"');
+      if (!/^[^{}]*\{[^{}]+\}[^{}]*$/.test(jp)) fail('put {…} around the word being taught, once');
+      const bare = segments(jp.replace(/[{}]/g, '')).find(s => !s.r && hasKanji(s.t)); if (bare) fail(`"${/[\u3400-\u9FFF]+/.exec(bare.t)[0]}" has a kanji with no reading. Write it as 漢字[かんじ]`);
+      entry.examples.push({ jp, en });
+    } else if (l.startsWith('! ')) { if (entry.note) fail(`${head} has two notes`); entry.note = l.slice(2).trim(); }
+    else fail('a line should start with "@ ", "- " or "! "');
+  });
+  if (entry && !entry.examples.length && !entry.note) throw new Error(`${file} line ${entry.line}: ${head} has no example and no note`);
+  return out;
+}
+function examples() {
+  const out = new Map();
+  for (const f of readdirSync(DIR).filter(f => /^examples-n[1-5](-\d+)?\.txt$/.test(f)).sort())
+    for (const [id, e] of parseExamples(readFileSync(join(DIR, f), 'utf8'), f)) { if (out.has(id)) throw new Error(`${f} line ${e.line}: ${id.slice(2)} already has examples in ${out.get(id).file}`); out.set(id, e); }
+  return out;
 }
 function phrases(file, level) {
   const groups = [];
@@ -130,6 +158,8 @@ export function loadContent(dataDir, dir = CONTENT) {
     for (let i = 0; i * 21 < extras.length; i++)
       addStation(level, { name: `More ${level}, part ${i + 1}`, jp: `${level} つづき ${i + 1}`, romaji: 'tsuzuki' }, extras.slice(i * 21, i * 21 + 21).map(x => x.id), groups.length + i);
   }
+  // An entry for a word that isn't in the course is left unused, so renaming or removing a word never stops the course loading.
+  const ex = examples(); for (const i of items) if (i.kind === 'vocab' && ex.has(i.id)) { const { examples, note } = ex.get(i.id); if (examples.length) i.examples = examples; if (note) i.note = note; }
   for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK']])
     phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
   for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
