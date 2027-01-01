@@ -16,7 +16,7 @@ For anyone writing another Kakueki server or app, including the Rust ones. `clie
 | `sound` | `vox` |
 | `speaking` | `speaking` |
 
-A settings change is refused whole if it would change any covered value. Sending the value that's already there is fine. Mute, sound effects and reminders are only kept on the device, so only the page can lock them.
+A settings change is refused whole if it would change any covered value. Sending the value that's already there is fine. With `synced: true`, a change that a device made earlier and is only now sending, the locked values are left out and the rest is saved, so it's never refused and sent again for ever. Mute, sound effects and reminders are only kept on the device, so only the page can lock them.
 
 ## The PIN and the code
 

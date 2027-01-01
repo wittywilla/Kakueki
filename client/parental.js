@@ -18,6 +18,8 @@ function update(view) {
 }
 const changed = () => { dress(); dispatchEvent(new Event('kk-controls')); };
 addEventListener('kk-state', () => S.data?.controls && update(S.data.controls));
+// The server's pages have no progress loaded, so they only ask for this.
+export async function ready() { S.data ??= {}; try { update(await api('controls')); } catch {} }
 function lockNow() { if (!isOpen()) return; openTill = 0; given = null; clearTimeout(timer); fetch('/api/controls/close', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: '{}', keepalive: true }).catch(() => {}); changed(); }
 document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') lockNow(); }); addEventListener('pagehide', lockNow);
 

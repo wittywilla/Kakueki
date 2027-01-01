@@ -1,6 +1,6 @@
 // Parental controls from the owner's side: turning them on for someone's account, choosing what's locked, and putting a forgotten PIN right.
 import { h, S, toast } from './core.js';
-import { act, ask, call } from './server-ui.js';
+import { act, ask, call, line } from './server-ui.js';
 import { box, choices, freshPin, pinForm, twoPins } from './parental.js';
 import { CHILD } from './locks.js';
 
@@ -17,6 +17,7 @@ const newPin = (u, again) => box('Set a new PIN', close => { const pins = twoPin
 const turnOff = (u, again) => async () => { if (!await ask('Turn off parental controls?', `Everything in ${u.name}'s account will be open to them, without a PIN.`, 'Turn them off', { points: [[1, 'Their progress and settings stay as they are.']] })) return; await send(u, { do: 'off' }); toast(`Parental controls are off for ${u.name}.`); again(); };
 
 export function family(u, again) {
-  const on = u.controls, me = u.name === S.user.name, b = (t, f, id) => act(t, f, '', { id: `sv-pc-${id}-${u.id}` });
-  return h('div.svfamily', h('p', on ? h('strong', 'Parental controls are on.') : me ? 'Does a child use your account?' : `Is ${u.name} a child?`), on ? h('div.svacts', b('What\'s locked', () => change(u, again), 'what'), b('Set a new PIN', () => newPin(u, again), 'pin'), b('Turn off', turnOff(u, again), 'off')) : me ? h('a.btn', { href: '#/parents' }, 'Set up parental controls') : b('Make this a child\'s account', () => turnOn(u, again), 'on'));
+  const on = u.controls, me = u.name === S.user.name, b = (t, f, id) => act(t, f, '', { id: `sv-pc-${id}-${u.id}`, 'aria-label': `${t}: ${u.name}` });
+  if (!on) return [me ? line('A child uses this account', 'Keeps progress and settings safe behind a PIN.', h('a.btn', { href: '/#/parents' }, 'Parental controls')) : line(`${u.name} is a child`, 'Keeps their progress and settings safe behind a PIN. Learning stays open.', b('Make this a child\'s account', () => turnOn(u, again), 'on'))];
+  return [line('Parental controls are on', 'A forgotten PIN is put right here.', h('div.acts', b('What\'s locked', () => change(u, again), 'what'), b('Set a new PIN', () => newPin(u, again), 'pin'), b('Turn off', turnOff(u, again), 'off')))];
 }

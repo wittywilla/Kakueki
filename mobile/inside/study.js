@@ -128,7 +128,7 @@ export function createStudy({ course, about, file, store }) {
       if (!mine && thing.price) { if (w.points < thing.price) throw new Fail(400, `You need ${thing.price - w.points} more points.`); credit(d, 'buy:' + thing.id, -thing.price); }
       d.set('settings', { ...d.settings, [thing.type]: thing.id }); return { wallet: wallet(d), settings: d.settings };
     },
-    settings(d, body) { const set = Object.fromEntries(allowed(body)), lock = settingLock(d.controls, d.settings, set); if (lock) need(d, lock); d.set('settings', { ...d.settings, ...set }); return d.settings; },
+    settings(d, body) { const set = Object.fromEntries(allowed(body)), next = { ...d.settings, ...set }, lock = body.synced !== true && settingLock(d.controls, d.settings, set); if (lock) need(d, lock); d.set('settings', body.synced === true && !left() ? keepLocked(d.controls, d.settings, next) : next); return d.settings; },
     journeys(d, body) {
       if (!stories.has(body.id)) throw new Fail(404, 'No such story.'); const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0)), j = d.get('journeys', body.id), better = !j || best * Math.max(j.total, 1) >= j.best * Math.max(total, 1);
       d.put('journeys', { id: body.id, best: better ? best : j.best, total: better ? total : j.total, times: (j?.times || 0) + 1, last: Date.now() }); return { ok: true };

@@ -107,7 +107,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     };
   }
 
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, controls, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, tx, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, controls, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -196,7 +196,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const set = { ...JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings), [thing.type]: thing.id };
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); return { wallet: wallet(user.id), settings: set };
     }),
-    'POST /api/settings': ({ user, body, token }) => { const was = JSON.parse(user.settings), set = Object.fromEntries(allowed(body)), cur = { ...was, ...set }; controls.settings(user, token, was, set); sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur; },
+    'POST /api/settings': ({ user, body, token }) => { const was = JSON.parse(user.settings), set = Object.fromEntries(allowed(body)), cur = body.synced === true ? controls.keep(user, token, was, { ...was, ...set }) : { ...was, ...set }; if (body.synced !== true) controls.settings(user, token, was, set); sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur; },
     'POST /api/journeys': ({ user, body }) => {
       if (!story(user, body.id)) throw new Fail(404, 'No such story.');
       const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0));

@@ -7,7 +7,7 @@
 .kk-note{display:flex;flex-wrap:wrap;align-items:center;gap:8px 12px;padding:10px 14px;border-radius:16px;background:var(--fill);color:var(--ink)}.kk-note>span:not(.kk-pic){flex:1 1 11rem}.kk-note .kk-pic{width:1.4em;height:1.4em}.kk-note .btn{min-height:44px;padding:0 16px}
 .pc h1{outline:none}.pc .panel.form,.pc .pinform{margin-inline:auto}.pc>h1{max-width:680px;margin-inline:auto}.pc>.note,.pc-intro,.pc>.pc-mid{max-width:680px;margin-inline:auto}.pc>.btn.wide{display:flex;max-width:680px;margin-inline:auto}
 .pc-intro{display:flex;align-items:center;gap:16px;margin-bottom:14px}.pc-intro p{margin:0}.pc-intro .mike{flex:none}.pc-mid{text-align:center}.pc-mid .mike{margin-inline:auto}.pc-list{display:grid;gap:14px}.pc-always{margin:0;padding-left:1.2em}.pc-always li{margin:3px 0}
-.svfamily{display:grid;gap:8px}.svfamily p{margin:0}
+.pinbox .btn.wide{width:100%}.pinbox .pinform>*{min-width:0}
 .pc .form{min-width:0}select:disabled,.field select:disabled{opacity:.65}.switch input:disabled{opacity:.5;cursor:default}
 @media(max-width:360px){.pc-intro .mike{display:none}}@media(max-height:520px){.pinbox .mike{display:none}}
 

@@ -3,12 +3,13 @@ import { existsSync, readFileSync, renameSync, statfsSync, writeFileSync, create
 import { join } from 'node:path';
 import { announce, loopback, phoneLink, whereabouts } from './home.js';
 import { createBackups } from './backups.js';
+import { createBringBack } from './bringback.js';
 import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, extras, held = [], controls, envSignup, github, secure = false, address = () => null }) {
-  const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
+export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, lessons, refresh, course, voice, recordings, listening, extras, held = [], controls, envSignup, github, secure = false, address = () => null }) {
+  const backups = createBackups(db, dataDir), bring = createBringBack({ db, tx, Fail }), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
   const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
@@ -57,6 +58,10 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     'POST /api/admin/backup': ({ body }) => {
       if (body.do === 'make') return { name: backups.make() };
       if (body.do === 'remove') { if (!backups.remove(body.name)) throw new Fail(404, 'That backup is gone.'); return { ok: true }; }
+      if (body.do === 'people' || body.do === 'bring-back') {
+        const p = backups.path(body.name); if (!p) throw new Fail(404, 'That backup is gone.'); if (body.do === 'people') return { people: bring.people(p) };
+        return bring.bring(p, body.id, () => backups.make('before-return'));
+      }
       if (!canRestart()) throw new Fail(400, 'Restoring needs a restart, and Kakueki can\'t restart itself here. The install guide shows how to restore by hand.');
       if (!backups.restore(body.name)) throw new Fail(400, 'That backup is missing or damaged, so nothing was changed.'); restart(); return { ok: true };
     },
