@@ -31,6 +31,7 @@ The first version for people to try.
 - Four station mascots, each with their own jokes.
 - A train game: local, semi-express or express? Read the stopping chart and the sign on the train before you get on.
 - The highlight that follows the voice now covers the furigana too, in light and dark, and long lines wrap properly in Firefox.
+- Every side quest ending has its own ink stamp, 118 in all with the reading quests, and the picture shows how you earned it. Find them in the stamp book.
 - The lost child in the supa is drawn now: tears, a worried manager, and a hug at the end. The mum's hat is shown, too.
 - Every manga speech bubble has its own sound button, and every word can be tapped.
 - Writing practice checks where each stroke sits. A stroke that keeps going wrong is shown again, and you get a few extra goes.

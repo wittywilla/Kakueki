@@ -116,7 +116,7 @@ Open **Read** for four kinds of thing:
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
 - **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
-- **Stamps**, one for each reading quest you finish.
+- **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
