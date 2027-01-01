@@ -91,11 +91,15 @@ test('inside the desktop app it never replaces itself, and only answers on its o
   const d = await a('admin'); assert.match(d.updateBlocked, /desktop app/); assert.equal(d.canGoBack, false); const r = await a('admin/install-update', {}); assert.equal(r.status, 400); assert.match(r.error, /desktop app/);
   await a('admin/settings', { home: true }); for (const h of [undefined, '127.0.0.1', '0.0.0.0']) assert.equal(app.admin.host(h), '127.0.0.1');
 });
+test('the look of the server pages is kept with the owner', async t => {
+  const { who } = await open(t, temp(t)), a = who(); await a('signup', as('Owner', 'password-1')); const look = async () => (await a('admin')).look;
+  assert.equal(await look(), 'kawaii'); for (const [to, is] of [['plain', 'plain'], ['something else', 'kawaii'], ['plain', 'plain'], ['kawaii', 'kawaii']]) { await a('settings', { serverLook: to }); assert.equal(await look(), is); }
+});
 test('old links to the server pages still lead somewhere, and its page needs nothing that isn\'t there', async () => {
   const read = f => readFileSync(new URL('../client/' + f, import.meta.url), 'utf8'), src = read('server.js'), { roomPath } = new Function(src.slice(src.indexOf('const MOVED'), src.indexOf('export function serverPage')).replace('export const', 'const') + ';return { roomPath };')(), pages = [...read('server-room.js').matchAll(/\{ id: '(\w+)'/g)].map(m => m[1]);
   for (const [from, to] of [[['overview'], '#/status'], [['connect', 'phone'], '#/devices/phone'], [['reports'], '#/problems'], [['log'], '#/problems/log'], [['voice'], '#/options/recorded'], [['voice', 'extras'], '#/options/extras'], [['settings', 'port'], '#/options/port'], [['lessons', 'vocab-n5.txt'], '#/lessons/vocab-n5.txt'], [[], '#/status']]) { assert.equal(roomPath(...from), to); assert.ok(pages.includes(to.split('/')[1]), to); }
   const html = read('server.html'), here = readdirSync(new URL('../client/', import.meta.url)); for (const [, f] of html.matchAll(/(?:src|href)="\/([\w.-]+)"/g)) assert.ok(here.includes(f), f);
-  assert.ok(!/style\.css|kawaii\.css|"\/app\.js"|"\/server\.css"/.test(html), 'the learning app\'s look stays out'); assert.ok(!/<script>/.test(html));
+  assert.ok(!/"\/(?:style|kawaii|server)\.css"|"\/app\.js"/.test(html), 'the learning app\'s look stays out'); assert.ok(!/<script>/.test(html));
 });
 test('one person can be brought back from a backup, and nobody else changes', async t => {
   const dir = temp(t), { app, who } = await open(t, dir, { allowSignup: true }), a = who(), b = who(), c = who(), db = app.db; await a('signup', as('Owner', 'password-1')); await b('signup', as('Robin', 'password-2')); await c('signup', as('Sam', 'password-3')); const ids = Object.fromEntries(db.prepare('SELECT name, id FROM users').all().map(u => [u.name, u.id]));

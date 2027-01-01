@@ -184,7 +184,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); return { wallet: wallet(user.id), settings: set };
     }),
     'POST /api/settings': ({ user, body }) => {
-      const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean' };
+      const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', serverLook: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean' };
       for (const [k, v] of Object.entries(body)) if (ok[k] === typeof v && String(v).length < 200) cur[k] = v;
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur;
     },

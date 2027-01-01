@@ -1,5 +1,6 @@
 // Is everything all right, and what should be done next? The same answer fills the Status page and the signals in the menu.
 import { h, fill, api, S, toast } from './core.js';
+import { moodOf, office } from './server-art.js';
 import { act, call, clock, facts, icon, line, near, note, panel, plural, restart, row, signal, size, table, when } from './server-ui.js';
 
 const DAY = 864e5, LOW = 5e9, FULL = 1e9, WORST = ['bad', 'look', 'wait', 'idle', 'ok'];
@@ -57,17 +58,17 @@ function firstJobs(X, again, redraw) {
 }
 
 export async function status(d, again, page, arg, X) {
-  const desk = S.user.desktop, head = h('header.head', { role: 'status' }), jobs = h('div.slot'), first = h('div.slot'), fine = h('div.slot'), COLS = ['Part', 'State', '']; let said = '';
+  const desk = S.user.desktop, head = h('header.head', { role: 'status' }), room = office(head), jobs = h('div.slot'), first = h('div.slot'), fine = h('div.slot'), COLS = ['Part', 'State', '']; let said = '';
   const draw = () => {
     const setup = firstJobs(X, again, draw), { parts, todo } = check(X, again), calm = parts.filter(p => p.tone !== 'bad' && p.tone !== 'look');
     const t = todo.length ? `${todo.length === 1 ? '1 thing needs' : todo.length + ' things need'} attention` : X.v === undefined || (X.n === undefined && !desk) ? 'Checking…' : setup ? (desk ? 'Kakueki is ready to set up' : 'Your server is ready to set up') : 'Everything is working';
     if (t !== said) fill(head, h('h1', said = t), h('p', todo.length ? (todo[0].tone === 'bad' ? 'Start at the top. Everything else is working.' : 'Nothing urgent. Everything else is working.') : setup ? desk ? 'You can already study. These steps keep your progress safe, and let you listen.' : 'Kakueki is already running. These steps make it safe and easy to reach.' : 'There\'s nothing you need to do.'));
-    fill(jobs, setup);
+    room.set(moodOf(todo, setup, X.v === undefined), parts); fill(jobs, setup);
     fill(first, todo.length > 0 && h('section.panel', { id: 'sv-todo' }, h('header.bar', h('h2', 'Needs attention')), h('ul.todo', todo.map((x, i) => { if (!i) x.button.classList.add('main'); return h('li', { 'data-tone': x.tone }, signal(x.tone), h('div', h('h3', x.title), h('p', x.text)), x.button); }))));
     fill(fine, h('section.panel', h('header.bar', h('h2', todo.length ? 'Everything else' : 'All parts')), table('Parts of the server', COLS, calm.map(p => row(COLS, [[signal(p.tone), p.name], p.says, h('a.btn.quiet.go', { href: '#/' + p.to, 'aria-label': 'Open ' + p.name }, icon('arrow'))])))));
   };
   X.draw = draw; draw();
-  return [head, h('div.cols', h('div', jobs, first, fine), h('div', h('section.panel.form', { id: 'sv-facts' }, h('h2', desk ? 'This app' : 'This server'), facts([!desk && ['Name', d.net.name || location.host], ['Version', d.version + (d.commit ? ` (${d.commit})` : '')], ['Running since', when(d.started)], d.free !== null && ['Free space', size(d.free)], ['Course', `${d.course.name}, version ${d.course.version}`], ['System', `${d.system}, Node ${d.node}`]]),
+  return [room.el, h('div.cols', h('div', jobs, first, fine), h('div', h('section.panel.form', { id: 'sv-facts' }, h('h2', desk ? 'This app' : 'This server'), facts([!desk && ['Name', d.net.name || location.host], ['Version', d.version + (d.commit ? ` (${d.commit})` : '')], ['Running since', when(d.started)], d.free !== null && ['Free space', size(d.free)], ['Course', `${d.course.name}, version ${d.course.version}`], ['System', `${d.system}, Node ${d.node}`]]),
     d.canRestart ? line('Restart', 'Takes a few seconds. Nobody loses their answers.', act('Restart…', () => restart(page), '', { id: 'sv-restart' })) : line('Restart', 'Stop Kakueki on the server computer, then start it again.')),
     (note.get('setup') === 'off' || (note.get('skipped') || []).length > 0) && h('p', h('button.link', { type: 'button', onclick: () => { note.set('setup', 'on'); note.set('skipped', null); draw(); document.querySelector('.room').focus(); scrollTo(0, 0); } }, 'Show the set-up steps again'))))];
 }

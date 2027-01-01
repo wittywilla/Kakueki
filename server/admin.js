@@ -23,10 +23,10 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, lesson
   let known = null; // what kakueki.local is up to
   const open = {
     'GET /api/admin/nearby': async () => ({ link: await phoneLink({ host: address()?.address, secure }), name: known?.name || null, listening: !loopback(address()?.address) }),
-    'GET /api/admin': ({ token }) => {
+    'GET /api/admin': ({ token, user }) => {
       let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
       return {
-        unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
+        look: JSON.parse(user.settings).serverLook === 'plain' ? 'plain' : 'kawaii', unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
         channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, secure,
         course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
         reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
