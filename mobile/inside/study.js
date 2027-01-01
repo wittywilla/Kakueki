@@ -14,7 +14,7 @@ import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
 import { digest } from '../secret.js';
 import { guess, isLocked, keepLocked, leaves, settingLock, show, stricter, tidy, waitLeft, FREE, OPEN, SAY } from '../locks.js';
-const DAY = 86400000, UNCHECKED = new Set(['settings', 'erase']);
+const DAY = 86400000, UNCHECKED = new Set(['settings', 'erase', 'stamps/picture']);
 const SYNCED = ['cards', 'reviews', 'journeys', 'scenes', 'writing', 'wallet', 'exams', 'express'];
 const EARNS = new Set(['reviews', 'tap', 'writing', 'scenes', 'journeys']);
 export class Fail extends Error { constructor(status, msg, more) { super(msg); this.status = status; this.more = more; } }
