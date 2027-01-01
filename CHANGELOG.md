@@ -7,6 +7,7 @@
 - **Reading speed:** a button at the top of every lesson, manga, story, conversation and article. Everything is read more slowly to begin with.
 - **Manga** panels fit the height of the screen, and the last panel sits beside its question on a computer.
 - **Extra voices on a Mac:** get them from the server page, and macOS has nothing to stop. Kakueki no longer tries to start files that macOS is holding back.
+- Computers with no Japanese font, such as some Linux ones, get one from Kakueki instead of showing boxes.
 - The **Copy** buttons also work where the browser doesn't share the clipboard, such as over plain http.
 
 ## 0.1.0-alpha
