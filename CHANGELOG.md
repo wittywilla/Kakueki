@@ -2,6 +2,10 @@
 
 ## Next
 
+- **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
+- **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
+- **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
+- A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).
 - Progress in Kakueki is part of your iPhone, iPad or Android device's own backup, if you have that turned on.

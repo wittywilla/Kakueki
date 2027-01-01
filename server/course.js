@@ -1,4 +1,5 @@
 // Keeps the course safe to change: checks edits, carries progress across renames, and remembers what each version added.
+import { carryStamps } from './stamps.js';
 import { readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { QUESTS } from '../client/quests.js';
@@ -74,7 +75,7 @@ export function applyMoves(db, moves, dataDir) {
   const live = [...moves].filter(([, b]) => b !== '-'); if (!live.length) return 0;
   const strip = s => s.replace(/^[js]:/, ''), T = [['cards', 'item', /^[^js]:/], ['reviews', 'item', /^[^js]:/], ['writing', 'item', /^[^js]:/], ['journeys', 'id', /^j:/], ['scenes', 'id', /^s:/]];
   const jobs = live.flatMap(([a, b]) => T.filter(t => t[2].test(a)).map(([t, col]) => [t, col, strip(a), strip(b)])).filter(([t, col, a]) => db.prepare(`SELECT 1 FROM ${t} WHERE ${col}=? LIMIT 1`).get(a));
-  if (!jobs.length) return 0;
+  if (!jobs.length) { carryStamps(db, live); return 0; }
   if (dataDir && dataDir !== ':memory:') { const d = join(dataDir, 'backups'); mkdirSync(d, { recursive: true }); db.prepare('VACUUM INTO ?').run(join(d, `before-course-change-${Date.now()}.db`)); }
   db.exec('BEGIN IMMEDIATE');
   try {
@@ -83,7 +84,7 @@ export function applyMoves(db, moves, dataDir) {
       if (t === 'writing') db.prepare('DELETE FROM writing WHERE item=?1 AND EXISTS(SELECT 1 FROM writing o WHERE o.user=writing.user AND o.item=?2 AND o.stage>writing.stage)').run(b, a);
       db.prepare(`UPDATE OR IGNORE ${t} SET ${col}=? WHERE ${col}=?`).run(b, a); db.prepare(`DELETE FROM ${t} WHERE ${col}=?`).run(a);
     }
-    db.exec('COMMIT');
+    carryStamps(db, live); db.exec('COMMIT');
   } catch (e) { db.exec('ROLLBACK'); throw e; }
   return jobs.length;
 }
