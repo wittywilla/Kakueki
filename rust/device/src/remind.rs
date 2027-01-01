@@ -46,7 +46,7 @@ pub(crate) fn start(host: Arc<dyn Host>) {
     thread::spawn(move || { let mut last = system::local_minute(); loop {
         thread::sleep(if cfg!(feature = "pretend") { Duration::from_millis(100) } else { Duration::from_secs(15) }); let now = system::local_minute(); if now == last { continue; }
         let due = Reminders::of(&host.reminders()).ok().and_then(|r| r.due(last, now)); last = step(last, now);
-        if let Some(day) = due && !host.in_front() && host.studied().as_str().and_then(date) != Some(day) { let (h, (title, text)) = (host.clone(), WORDS[weekday(day)]); system::notify(&host.id(), host.name(), title, text, move || h.show()); }
+        if let Some(day) = due && !host.in_front() && host.studied().as_str().and_then(date) != Some(day) { let (h, (title, text)) = (host.clone(), WORDS[weekday(day)]); system::notify(&if cfg!(target_os = "linux") { host.menu_entry() } else { host.id() }, host.name(), title, text, move || h.show()); }
     } });
 }
 

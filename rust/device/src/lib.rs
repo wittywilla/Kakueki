@@ -29,6 +29,8 @@ pub trait Host: Send + Sync + 'static {
     /// The app's id and name, for the system's notifications.
     fn id(&self) -> String;
     fn name(&self) -> &'static str;
+    /// What its packages on Linux call the menu entry, without .desktop. The notification gets its icon from there.
+    fn menu_entry(&self) -> String { self.id() }
     /// If this is a page that may ask.
     fn ours(&self, page: &Url) -> bool;
     /// The reminders, kept with the app's other settings.

@@ -10,6 +10,8 @@ impl Lite { fn me(&self) -> tauri::State<'_, App> { self.0.state() } }
 impl Host for Lite {
     fn id(&self) -> String { ID.into() }
     fn name(&self) -> &'static str { "Kakueki Lite" }
+    /// A Flatpak's menu entry has to start with the package's own id, and a Snap renames it.
+    fn menu_entry(&self) -> String { menu_entry(std::env::var("KAKUEKI_PACKAGE").ok().as_deref()).into() }
     /// Only the server that's open, and not the demo, which is for looking around.
     fn ours(&self, page: &Url) -> bool { self.me().open().is_some_and(|s| !s.is_demo() && s.owns(page)) }
     fn reminders(&self) -> Value { self.me().note("reminders") }
@@ -38,6 +40,7 @@ impl Host for Lite {
 }
 impl Lite { fn on_main(&self, f: fn(&AppHandle) -> bool) -> bool { let (tx, rx) = mpsc::channel(); let a = self.0.clone(); let _ = self.0.run_on_main_thread(move || { let _ = tx.send(f(&a)); }); rx.recv().unwrap_or(false) } }
 
+fn menu_entry(package: Option<&str>) -> &'static str { if package == Some("snap") { "kakueki-lite_kakueki-lite" } else { "app.kakueki.Lite" } }
 fn knows(me: &App, s: &Server) -> bool { me.note("mic") == s.url.as_str() }
 /// If the server may use the microphone. Asks once, and remembers a yes until the server changes. Call it on the main thread.
 pub fn listen(app: &AppHandle) -> bool {
@@ -52,3 +55,6 @@ pub fn first_check(app: &AppHandle, s: &Server) -> Value {
     loop { let r = check::check(s); if home && check::trouble(&r).is_none() { me.remember("home", true.into()); }
         if r["failed"] != "network" || me.note("home") == true || Instant::now() > end { return r; } thread::sleep(Duration::from_secs(1)); }
 }
+
+#[cfg(test)]
+mod tests { #[test] fn menu_entries() { for (p, e) in [(Some("snap"), "kakueki-lite_kakueki-lite"), (Some("flatpak"), "app.kakueki.Lite"), (Some("deb"), "app.kakueki.Lite"), (None, "app.kakueki.Lite")] { assert_eq!(super::menu_entry(p), e); } } }
