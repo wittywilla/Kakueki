@@ -2,7 +2,7 @@
 name: mobile
 on:
   pull_request:
-    paths: ['mobile/**', '.github/workflows/mobile.yml']
+    paths: ['mobile/**', 'client/**', 'server/**', 'content/**', '.github/workflows/mobile.yml']
   workflow_dispatch:
 
 permissions:
