@@ -3,11 +3,13 @@
 mod ask;
 mod carry;
 #[cfg(feature = "drive")] mod drive;
+mod may;
 mod menu;
 mod rules;
 
 use ask::{Level, ask, browse, sorry, tell};
 use carry::Carried;
+use kakueki_device::{Device, RING};
 use kakueki_server::{AnyError, Config, Gone, Server, admin::Host, engines, http, log};
 use rules::{Area, Home, ID, answer_of, connect_page, explain, is_note, looks_like_kakueki, may_ask, opens_outside, pick_port, place, server_address};
 use serde_json::{Value, json};
@@ -43,7 +45,7 @@ fn main() {
         .on_menu_event(|app, e| menu::chosen(app, e.id().as_ref()))
         .setup(move |app| { if let Err(e) = start(app.handle(), home, portable) { sorry("Kakueki couldn't start", &e.to_string()); app.handle().exit(1); } Ok(()) })
         .build(made);
-    match app { Ok(app) => app.run(|_, _| {}), Err(e) => { sorry("Kakueki couldn't start", &e.to_string()); std::process::exit(1) } }
+    match app { Ok(app) => app.run(|_app, _e| { #[cfg(target_os = "macos")] if let tauri::RunEvent::Reopen { has_visible_windows: false, .. } = _e { show(_app); } }), Err(e) => { sorry("Kakueki couldn't start", &e.to_string()); std::process::exit(1) } }
 }
 /// The folder for this copy's data, and if it's one of its own. Only a portable copy that can't keep its data has to ask.
 fn where_to_keep() -> (PathBuf, bool) {
@@ -74,7 +76,7 @@ fn start(app: &AppHandle, home: PathBuf, portable: bool) -> Result<(), AnyError>
     let other = notes["server"].as_str().and_then(server_address);
     app.manage(App { home, files, notes: Mutex::new(notes), at: RwLock::new(other.clone().unwrap_or(Url::parse("http://127.0.0.1/")?)), own: Mutex::new(None), last: Mutex::new(None), port: Mutex::new(None), zoom: Mutex::new(0), loads: AtomicU64::new(0), moves: AtomicU64::new(0) });
     if other.is_none() { app.state::<App>().remember("server", Value::Null); if !use_own(app)? { quit(app); return Ok(()); } }
-    if !drive::skip("menu") { app.set_menu(menu::build(app, other.is_some())?)?; } window(app)
+    app.manage(Device::new(may::Full(app.clone()))); if !drive::skip("menu") { app.set_menu(menu::build(app, other.is_some())?)?; } window(app)
 }
 /// Brings progress over from the Electron app. No means the person would rather stop here.
 fn move_in(home: &Path, notes: &mut Value, portable: bool) -> bool {
@@ -136,8 +138,9 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     let mut screens: Vec<_> = app.primary_monitor()?.into_iter().collect(); screens.extend(app.available_monitors()?);
     let areas: Vec<_> = screens.iter().map(|m| { let (r, s) = (m.work_area(), m.scale_factor()); Area { x: r.position.x as f64 / s, y: r.position.y as f64 / s, w: r.size.width as f64 / s, h: r.size.height as f64 / s } }).collect(); let p = place(&saved, &areas);
     let w = WebviewWindowBuilder::new(app, MAIN, WebviewUrl::External(me.at())).title("Kakueki").inner_size(p.size.0, p.size.1).min_inner_size(p.least.0, p.least.1).prevent_overflow().visible(false)
+        .initialization_script(may::script(me.port.lock().unwrap().map(u64::from).or(me.note("port").as_u64())))
         // Every page is kept on Kakueki's own address.
-        .on_navigation(move |u| { let stay = u.origin() == a.state::<App>().at().origin() || is_note(u); if !stay { outside(&a, u); } stay })
+        .on_navigation(move |u| { if u.scheme() == RING { if let Some(w) = a.get_webview_window(MAIN) { a.state::<Device>().rung(&w); } return false; } let stay = u.origin() == a.state::<App>().at().origin() || is_note(u); if !stay { outside(&a, u); } stay })
         .on_new_window(move |u, _| { outside(&b, &u); NewWindowResponse::Deny })
         .on_permission_request(|_, kind| { let yes = may_ask(kind); #[cfg(feature = "drive")] drive::note("asked for", &format!("{kind} {yes}")); if yes { PermissionResponse::Allow } else { PermissionResponse::Deny } })
         .on_download(|w, e| download(w.app_handle(), e))
@@ -227,7 +230,7 @@ fn connect(app: &AppHandle, text: String) {
         let to = server_address(&text); let no = match &to { None => "That doesn't look like a web address. It usually starts with https://.", Some(u) => { let u = u.clone(); if async_runtime::spawn_blocking(move || status(&u)).await.unwrap_or(false) { "" } else { "There's no Kakueki server answering there. Check the address, and that you can reach it from this computer." } } };
         let app2 = app.clone(); let _ = app.run_on_main_thread(move || {
             let Some(asking) = app2.get_webview_window(ASKING) else { return }; let (true, Some(to)) = (no.is_empty(), to) else { return ask_server(&app2, no) };
-            let me = app2.state::<App>(); me.remember("server", json!(to.origin().ascii_serialization())); *me.at.write().unwrap() = to; if let Ok(m) = menu::build(&app2, true) { let _ = app2.set_menu(m); } let _ = asking.close(); load(&app2, false); stop_own(&app2);
+            let me = app2.state::<App>(); may::forget(&me); me.remember("server", json!(to.origin().ascii_serialization())); *me.at.write().unwrap() = to; if let Ok(m) = menu::build(&app2, true) { let _ = app2.set_menu(m); } let _ = asking.close(); load(&app2, false); stop_own(&app2);
         });
     });
 }

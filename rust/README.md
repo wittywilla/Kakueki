@@ -19,7 +19,7 @@ Both failures have a fix that GitHub still has to try:
 - **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn. It can't be tried on a Mac.
 - **Recording on a clean Linux:** WebKitGTK needs `gstreamer1.0-plugins-bad`, which the package now asks for.
 
-Not tried anywhere yet: the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
+Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders in this app on Windows and Linux, the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
 
 Still to solve on Linux:
 
@@ -48,6 +48,24 @@ A portable folder is used where it is. Before the first start with it, a copy ca
 **Restarting.** Restart and Restore on the owner's page work in the app. A new server opens only when the old one has closed its files, because two with the same progress open could damage it. Connections hold the server loosely, so a request that never finishes arriving can't keep the old one alive.
 
 **In a Flatpak or Snap** the app can't see Downloads, so it asks where a file should go, through the system's own box. A Flatpak that may read `~/.config/Kakueki` can bring the Electron app's progress over. In a Snap, someone would have to download a backup from the old app, put it in `data/backups` in the new app's folder, and restore it on the owner's page. None of this has been tried yet.
+
+**Permissions and lesson reminders.** The code is in `device/`, and Kakueki Lite uses the same. The app's own pages get `window.kakuekiDevice`, as agreed in `permissions.md`. Another server's page doesn't get it, so reminders are turned off when someone connects to one.
+
+| | Mac | Windows | Linux |
+|---|---|---|---|
+| Notifications | macOS asks, when someone turns reminders on | on until someone turns them off | on, if the desktop shows notifications |
+| Microphone | macOS asks, when "Say this" first needs it | follows the privacy switches | not asked: the app allows only its own window |
+| Home network | not needed: the server only answers this computer | the same, so there's no firewall question | the same |
+| Downloads folder | macOS asks, the first time a file is saved | not asked | not asked. A Flatpak or Snap asks where each file goes |
+| Camera | not used | not used | not used |
+
+After a no, a Mac doesn't ask again, so the page can open the right settings page instead. Windows has one too. On Linux that only works for notifications, in GNOME and KDE, and not from a Flatpak or Snap.
+
+The home network will need an answer when stage G lets other devices connect.
+
+**Reminders only come while Kakueki is open**, and the page is told so. Closing the window closes the app. Nothing starts at sign-in or stays behind. A choice to do that could be added later, off by default: "Keep Kakueki open for reminders" would leave a small icon in the menu bar or tray when the window closes, with Open and Quit in its menu. Starting at sign-in would be a second choice under it. Neither is built.
+
+**What signing would change on a Mac.** Our builds are only signed for the computer itself, so macOS can take each new version for a different app, and may ask about the microphone again or forget the answer. With a Developer ID, answers should last from version to version. This is from Apple's rules and hasn't been tested.
 
 **What differs from Electron:**
 
@@ -139,6 +157,14 @@ A to D are done and joined. `server/src/lib.rs` passes any request it doesn't kn
 | G | One program file for servers, and updates | a new crate, `program/` | Needs B and C. Node swaps its own source files; a program has to be replaced whole, and checked first. |
 | H | Node's own tests, all of them, against the Rust server | `test/` | Needs everything. Then `server/` and `desktop/` can go. |
 
+**Joining a server, and auto-sync (stage I).** `server/JOINING.md` and `server/SYNCING.md` on `claude/inside-core-e2ad02` have the rules, and both come with examples the Rust server can be tested with. I read them for anything Rust can't do and found nothing. Building them needs these first, in this order:
+
+1. The branch with Express challenges, account removal and `moves.txt`, because sync saves all of them.
+2. Stage F, because the device uses a server's customized lessons in place of its own, which takes the course parser while the app runs.
+3. Then the server's half (`sync.js`, `join.js`, `carried.js`), the device's half (`follow.js`, `desk.js`), and `POST /api/carry` with `KakuekiJoin/1` in the user agent.
+
+Worth watching: bodies of 40 MB, where the limit is smaller today; and "late answers", which must work out a card's memory to the same last digit as Node.
+
 Left over from A to D, and not connected yet:
 
 - The course is still made by `tools/course.mjs`. `course/` gives the same bytes, and stage F connects it, along with moving the progress of renamed items.
@@ -148,7 +174,8 @@ Left over from A to D, and not connected yet:
 ## How it's built
 
 - `server/` is a library with no window in it. `Server::answer` takes a request and gives a response, and `http.rs` is a thin layer that puts it on a port. Phones or a plain server program could use the same library.
-- `app/` is the window. `rules.rs` has its decisions, `carry.rs` the move from Electron, `ask.rs` its questions and `menu.rs` its menu.
+- `device/` is what a page may know and ask about the computer, and the reminders. It's kept on Kakueki Lite's branch, and this is the same copy.
+- `app/` is the window. `rules.rs` has its decisions, `carry.rs` the move from Electron, `may.rs` what its pages may ask, `ask.rs` its questions and `menu.rs` its menu.
 - `program/` is Kakueki for servers, in one file. It has the owner's page, downloads and voice programs. Hosting settings and updates ([UPDATES.md](UPDATES.md)) are still to come.
 - `pack/` puts the pages and the course inside a program, for `program/` and the portable Windows app.
 - `tools/course.mjs` **is JavaScript.** It reads the course with the code Node uses and writes it to one JSON file at build time. No JavaScript from `server/` is in the app. This is a shortcut: lessons can't be changed in the app until the parser is moved.
@@ -157,7 +184,7 @@ Left over from A to D, and not connected yet:
 
 **Safety.** The page can't use any of the app's commands, and the tests try seven. Links open in the browser, other pages can't load inside the window, only the microphone is allowed, and a second start shows the first window.
 
-**Licences.** All 481 crates in the lock file, for every system, allow use in an MPL-2.0 project: MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar. A release would have to list them.
+**Licences.** All 482 crates in the lock file, for every system, allow use in an MPL-2.0 project: MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar. A release would have to list them.
 
 ## Build and run it
 
@@ -183,7 +210,7 @@ node test/smoke.mjs --app target/drive/release/kakueki
 node test/inside.mjs --app target/drive/release/kakueki
 ```
 
-`smoke.mjs` is a first visit. `inside.mjs` tries the menus, another server, restarting and restoring from the owner's page, moving from Electron, and things going wrong. On GitHub, `packaged.mjs` also opens the finished files as people get them, and `clean-linux.sh` installs the `.deb` over the released Electron version on a clean Ubuntu and Debian.
+`smoke.mjs` is a first visit. `inside.mjs` tries the menus, another server, restarting and restoring from the owner's page, permissions and reminders, moving from Electron, and things going wrong. On GitHub, `packaged.mjs` also opens the finished files as people get them, and `clean-linux.sh` installs the `.deb` over the released Electron version on a clean Ubuntu and Debian.
 
 `test/deep.mjs` measures the voice, "Say this", the listening model and the screens, and `test/measure.mjs` measures start time and memory on a Mac. The `drive` feature is a way in for tests: it's muted, uses a pretend microphone, and is never in the real app.
 
