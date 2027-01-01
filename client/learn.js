@@ -248,7 +248,7 @@ export function startLesson(stationId, index, { limit, next } = {}) {
   let items = l.ids.map(id => S.items.get(id)); if (l.left && l.left < items.length) items = items.filter(i => !card(i.id)); if (limit) items = items.slice(0, limit);
   const { steps, ctx, line } = plan(items);
   doors(() => play({ title: st.name, steps, ctx, line: st.line, back: '#/station/' + st.id, source: 'lesson', onDone: list => {
-    const left = nextLessons(st).some(x => x.left), on = nextStop(st.line), trip = tripFor(st.id);
+    const left = nextLessons(st).some(x => x.left), on = nextStop(st.line), trip = tripFor(st.id, st);
     const more = next || (left ? h('button.btn.main.wide', { onclick: () => startLesson(st.id) }, 'Next lesson') : on ? h('a.btn.main.wide', { href: '#/station/' + on.id, onclick: () => callStop(on) }, h('span', 'Next stop: ', h('span', { lang: 'ja' }, on.jp))) : null);
     summary({ title: left ? 'Lesson complete' : `You've finished ${st.name}`, jpTitle: left ? 'つぎは' : '到着', mood: left ? null : 'proud', sound: left ? 'arrived' : 'terminus', list: list.filter(r => r.skill === 'recognise'), more: [canNow(line), more, trip && !next && h('a.btn.wide.trip', { href: trip.href }, h('small', 'Try it out'), trip.about)], back: next ? '#/' : '#/station/' + st.id, talk: true, view: st.line });
   } }));

@@ -38,4 +38,4 @@ test('every kanji in an example has a reading, and no sentence is used twice', (
     assert.ok(en && teaches(w, jp), `${w.word}: ${jp}`); assert.ok(!seen.has(plain(jp)), `twice: ${plain(jp)}`); seen.add(plain(jp));
   }
 });
-test('examples leave every id where it was', () => { const { lost, added } = compare(content, readRelease(CONTENT).lock, readMoves(CONTENT)); assert.deepEqual([lost, added.filter(id => !/^[sjv]:/.test(id))], [[], []]); });
+test('examples leave every id where it was', () => { const { lost, added } = compare(content, readRelease(CONTENT).lock, readMoves(CONTENT)); assert.deepEqual([lost, added.filter(id => !/^([sjv]|p:EK):/.test(id))], [[], []]); });

@@ -1,0 +1,19 @@
+# At the airport|くうこうで|kuukou de
+搭乗|とうじょう|vs|boarding a plane
+搭乗口|とうじょうぐち|n|boarding gate
+搭乗券|とうじょうけん|n|boarding pass
+便|びん|n|a flight, a service
+国際線|こくさいせん|n|international flights
+国内線|こくないせん|n|domestic flights
+手荷物|てにもつ|n|hand luggage
+保安検査|ほあんけんさ|n|security check
+預ける|あずける|v1|to check in, leave with someone
+入国|にゅうこく|vs|entering a country
+出国|しゅっこく|vs|leaving a country
+税関|ぜいかん|n|customs
+申告|しんこく|vs|declaring (to an official)
+免税|めんぜい|n|tax exemption, duty-free
+離陸|りりく|vs|take-off
+着陸|ちゃくりく|vs|landing
+機内|きない|n|inside a plane
+乗り継ぎ|のりつぎ|n|a connection, a transfer

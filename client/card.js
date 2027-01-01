@@ -65,14 +65,14 @@ function tilt(area, c) {
   for (const t of ['pointerleave', 'pointerup', 'pointercancel']) area.addEventListener(t, e => { last = null; if (t !== 'pointerup' || e.pointerType === 'touch') flat(); });
   return c;
 }
-// Lets the card be picked up and held to the reader. It scans the moment it touches, like the real thing, and has to come away before it can scan again.
-function draggable(c, reader, hit) {
+// Lets the card be picked up and held to the reader, or to any of several. hit gets the one it touched. It scans the moment it touches, like the real thing, and has to come away before it can scan again.
+export function draggable(c, reader, hit) {
   let from = null, moved = false, on = false; c.classList.add('drag');
   c.addEventListener('pointerdown', e => { if (e.button) return; from = [e.clientX, e.clientY]; moved = false; c.setPointerCapture(e.pointerId); });
   c.addEventListener('pointermove', e => {
     if (!from) return; const x = e.clientX - from[0], y = e.clientY - from[1]; if (!moved && Math.hypot(x, y) < 6) return;
-    moved = true; c.classList.add('held'); c.style.translate = `${x}px ${y}px`; const a = c.getBoundingClientRect(), b = reader.getBoundingClientRect(), touching = a.top < b.bottom - 26 && a.bottom > b.top + 26 && a.left < b.right - 40 && a.right > b.left + 40;
-    if (touching && !on) hit(true); on = touching;
+    moved = true; c.classList.add('held'); c.style.translate = `${x}px ${y}px`; const a = c.getBoundingClientRect(), touching = [reader].flat().find(el => { const b = el.getBoundingClientRect(); return a.top < b.bottom - 26 && a.bottom > b.top + 26 && a.left < b.right - 40 && a.right > b.left + 40; });
+    if (touching && !on) hit(true, touching); on = !!touching;
   });
   const drop = () => { from = null; on = false; c.classList.remove('held'); c.style.translate = ''; };
   c.addEventListener('pointerup', drop); c.addEventListener('pointercancel', drop); c.addEventListener('dragstart', e => e.preventDefault());

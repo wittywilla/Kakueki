@@ -4,13 +4,14 @@ export async function questLines({ QUESTS, FARES, GOODS, ROLE, put, marked: mark
   const done = new Set(), marked = (t, w) => { const k = `${w}|${t}`; if (!done.has(k)) { done.add(k); mark(t, w); } };
   const rnd = a => a[Math.random() * a.length | 0], bills = new Map(), by = w => ROLE[w];
   const bill = (w, n) => { if (!bills.has(w)) bills.set(w, new Set()); bills.get(w).add(n); };
-  const player = () => ({
+  const player = () => ({ lv: rnd(['NEW', 'N5', 'N4', 'N3', 'N2', 'N1']),
     pick: rnd, shuffle: a => [...a].sort(() => Math.random() - .5), chance: p => Math.random() < p, vary: (k, l) => rnd(l), say: async (w, t) => marked(t, by(w)),
     choose: async (p, os) => { for (const o of os) if (/[ぁ-ヶ]/.test(o.jp)) marked(o.jp); return rnd(os).v; },
     blank: async (p, t, os, a) => { marked(t.replace('＿＿', a)); return Math.random() < .5; },
     shop: async ({ list, shelf, sale }) => { const items = Math.random() < .5 ? [...list] : shelf.filter(() => Math.random() < .35); if (!items.length) items.push(shelf[0]); return { items, total: items.reduce((a, x) => a + GOODS[x][2] / (x === sale ? 2 : 1), 0), sale }; },
     pay: async (n, { who = '店員' } = {}) => { bill(who, n); return rnd(['ic', 'exact', 'change']); }, board: async t => rnd(t).track, ticket: async ({ fare, stops }) => rnd([fare, ...stops.map(x => x.fare)]),
     ...Object.fromEntries(['screen', 'street', 'find', 'number'].map(k => [k, async o => { marked(o.line[1], by(o.line[0])); return Math.random() < .5; }])), form: async () => Math.random() < .5, signs: async () => Math.random() < .5, phone: async () => Math.random() < .5, coins: async n => n,
+    stopcall: async o => { if (o.how !== 'screen') marked(o.line, by(o.who)); return Math.random() < .5; }, tap: async () => Math.random() < .5, fareboard: async () => Math.random() < .5, notice: async () => Math.random() < .5,
     trains: async ({ end, endEn, reach }) => { const k = rnd([0, 1, 2]); for (const [ja, en] of [['各駅停車[かくえきていしゃ]', 'local'], ['準急[じゅんきゅう]', 'semi-express'], ['急行[きゅうこう]', 'express']]) marked(`${ja}=:${en} 、 ${end}=:${endEn} 行[い]き=:bound for です 。`, by('アナウンス')); return { type: ['local', 'semi', 'express'][k], stops: k < reach }; },
   });
   for (const q of QUESTS) for (const theme of [undefined, ...THEMES]) for (let k = 0; k < (theme ? rounds / 20 : rounds); k++) await q.play(new Proxy({ ...player(), theme }, { get: (o, n) => (n in o ? o[n] : async () => undefined) }));

@@ -140,6 +140,8 @@ export const FRAMES = {
   'station-arrive': o => platformBase(o) + r(0, 158, 400, 14, '#6E6A66') + `<g class="leaving">${train(o.dest, o.kind)}</g>` + edge + r(118, 84, 164, 48, '#FFFFFF', 4, 'stroke="#28405E" stroke-width="2"') + r(118, 116, 164, 8, '#3E8E5A') + t(200, 108, o.stop || o.dest || '', '#1D2B33', 20) + r(196, 132, 8, 46, '#6B7C88'),
 };
 // The part of each picture that has to stay in view, as [top, height]. It always fits, whatever the shape of the screen, and the scenery runs on past the edges to fill the rest.
-const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+export const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
 const wider = svg => svg.replace(/<rect x="0" y="(-?[\d.]+)" width="400" height="([\d.]+)"/g, (_, y, h) => { const top = +y <= 0 ? -300 : +y, end = +y + +h >= 240 ? 540 : +y + +h; return `<rect x="-1500" y="${top}" width="3400" height="${end - top}"`; }).replace(/d="M0 ([\d.]+)h400/g, 'd="M-1500 $1h3400');
 export const frame = (name, o) => { const [y, h] = SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other; return `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(FRAMES[name](o))}</svg>`; };
+// For the drawings in other files, such as ride-art.js.
+export const draw = { r, c, e, p, ln, t, sky, town, back, strip, cap, room, windowAt, plant, platformBase, edge };
