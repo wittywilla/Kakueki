@@ -2,7 +2,8 @@
 //! `Server::answer` takes a request and gives a response. It knows nothing about sockets or windows, so an app, a server
 //! program or a phone can share it. `http::serve` puts it on a local port.
 pub mod accounts;
-mod admin;
+pub mod admin;
+mod backups;
 pub mod course;
 pub mod db;
 mod downloads;
@@ -10,6 +11,7 @@ mod engines;
 pub mod fsrs;
 pub mod http;
 mod learn;
+pub mod log;
 mod study;
 pub mod voice;
 
@@ -33,7 +35,7 @@ pub(crate) fn text(v: &Value, k: &str) -> String { match &v[k] { Value::String(s
 /// A refusal, with words for the person.
 #[derive(Debug)] pub struct Fail { pub status: u16, pub say: String }
 impl Fail { pub fn new(status: u16, say: impl Into<String>) -> Self { Fail { status, say: say.into() } } }
-impl From<rusqlite::Error> for Fail { fn from(e: rusqlite::Error) -> Self { eprintln!("{e}"); Fail::new(500, "Something went wrong on the server. Its log will have the details.") } }
+impl From<rusqlite::Error> for Fail { fn from(e: rusqlite::Error) -> Self { log::error(e); Fail::new(500, "Something went wrong on the server. Its log will have the details.") } }
 
 /// Where everything is.
 pub struct Config { pub client: PathBuf, pub course: PathBuf, pub strokes: PathBuf, pub data: PathBuf, /** More places to look for the voice and the listening model. */ pub voice: Vec<PathBuf>, pub desktop: bool, /** Lets the page share memory between threads. Only a measurement turns it off. */ pub isolated: bool }
@@ -46,7 +48,7 @@ impl Response {
     fn with(mut self, k: &'static str, v: impl Into<String>) -> Self { self.headers.push((k, v.into())); self }
 }
 
-pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
+pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, tries: accounts::Tries, admin: admin::Admin }
 #[derive(Clone)] pub(crate) struct User { id: i64, name: String, settings: Map<String, Value> }
 /// A request that nothing in `route` knows. Each area (admin, downloads, engines) looks at it in turn.
 #[allow(dead_code)] // until the areas are filled in
@@ -54,11 +56,9 @@ pub(crate) struct Ask<'a> { pub r: &'a Request, /** Like "GET /api/status". */ p
 
 impl Server {
     pub fn open(conf: Config) -> Result<Server, AnyError> {
-        let content = Content::load(&conf.course, &conf.strokes)?; let db = db::open(&conf.data)?;
-        let saved = db::one(&db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from));
-        let secret = match saved { Some(s) => s, None => { let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; v } };
+        let content = Content::load(&conf.course, &conf.strokes)?; backups::begin(&conf.data)?; let db = db::open(&conf.data)?; salts(&db)?; // now, so every backup has it
         let dirs: Vec<_> = [conf.data.join("recordings")].into_iter().chain(conf.voice.iter().cloned()).collect(); let voice = voice::Voice::find(&dirs, &content.rules.voice.file);
-        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), secret, tries: Default::default() })
+        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), tries: Default::default(), admin: Default::default() })
     }
     pub fn voice_clips(&self) -> usize { self.voice.as_ref().map_or(0, |v| v.clips()) }
     pub fn items(&self) -> usize { self.content().items.len() }
@@ -79,7 +79,7 @@ impl Server {
     }
 
     fn api(&self, r: &Request, path: &str, query: &str) -> Result<Response, (Fail, bool)> {
-        let token = self.token(r); let user = match &token { Some(t) => self.user(t).map_err(|e| (e, false))?, None => None };
+        let _in = self.admin.gate.enter(); let token = self.token(r); let user = match &token { Some(t) => self.user(t).map_err(|e| (e, false))?, None => None };
         let open = matches!((r.method.as_str(), path), ("GET", "/api/status") | ("POST", "/api/signup" | "/api/salt" | "/api/recover" | "/api/login" | "/api/logout"));
         if user.is_none() && !open { return Err((Fail::new(401, "Please sign in first."), false)); }
         self.route(r, path, query, token, user).map(|a| if a.headers.iter().any(|h| h.0 == "cache-control") { a } else { a.with("cache-control", "no-store") }).map_err(|e| (e, true))
@@ -97,8 +97,8 @@ impl Server {
             }
             ("POST", "/api/signup") => { let id = self.sign_up(&body(r)?)?; self.sign_in(id, r.port) }
             ("POST", "/api/salt") => {
-                let b = body(r)?; let name = name_of(&b); let u = db::one(&self.db(), "SELECT salt FROM users WHERE name=?", [&name])?;
-                ok(json!({ "salt": u.and_then(|u| u["salt"].as_str().map(String::from)).unwrap_or_else(|| accounts::made_up_salt(&self.secret, &name)) }))
+                let b = body(r)?; let name = name_of(&b); let db = self.db(); let secret = salts(&db)?; let u = db::one(&db, "SELECT salt FROM users WHERE name=?", [&name])?;
+                ok(json!({ "salt": u.and_then(|u| u["salt"].as_str().map(String::from)).unwrap_or_else(|| accounts::made_up_salt(&secret, &name)) }))
             }
             ("POST", "/api/login") => {
                 let b = body(r)?; accounts::need(&b, &["key"])?; let name = name_of(&b); let limits = accounts::Tries::sign_in(&r.from, &name); self.tries.start(&limits)?;
@@ -154,8 +154,6 @@ impl Server {
 
     // ---- Accounts
     fn users(&self) -> Result<i64, Fail> { Ok(db::count(&self.db(), "SELECT count(*) FROM users", [])?) }
-    /// The owner's choice on the server page, which the Node server keeps in server.json.
-    fn can_join(&self) -> bool { fs::read(self.conf.data.join("server.json")).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok()).is_some_and(|v| v["signup"] == true) }
     fn token(&self, r: &Request) -> Option<String> {
         let name = format!("kakueki_{}=", r.port); let t = r.cookie.split(';').find_map(|c| c.trim_start().strip_prefix(&name))?;
         let t = t.get(..64)?; t.bytes().all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f')).then(|| digest(t))
@@ -227,6 +225,11 @@ impl Server {
     }
 }
 
+/// What made-up salts come from. It's in the database, so restoring a backup brings back its own.
+fn salts(db: &Connection) -> rusqlite::Result<String> {
+    if let Some(s) = db::one(db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from)) { return Ok(s); }
+    let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; Ok(v)
+}
 fn name_of(b: &Value) -> String { text(b, "name").trim().chars().take(40).collect() }
 fn cookie(port: u16, v: &str, age: i64) -> String { format!("kakueki_{port}={v}; HttpOnly; SameSite=Lax; Path=/; Max-Age={age}") }
 fn body(r: &Request) -> Result<Value, Fail> {

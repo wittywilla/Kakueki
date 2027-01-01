@@ -11,9 +11,12 @@ rust-version.workspace = true
 axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"] }
 flate2 = "1.2.0"
 form_urlencoded = "1.2.3"
+fs4 = "1.1.1"
 getrandom = "0.4.4"
 hmac = "0.13.0"
+pbkdf2 = "0.13.0"
 percent-encoding = "2.3.2"
+regex-lite = "0.1.9"
 rusqlite = { version = "0.44.0", features = ["bundled"] }
 scrypt = "0.12.0"
 serde = { version = "1.0.230", features = ["derive"] }
