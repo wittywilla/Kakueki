@@ -83,12 +83,12 @@ const MARK = {
   drop: '<path d="M0-8Q5-1 5 2A5 5 0 0 1-5 2Q-5-1 0-8z" fill="#8FD0F2" stroke="#3F95CC" stroke-width="1.500"/>', puff: stroke('M-5-3q5-5 9-1M-4 4q6-4 10 1', '#fff', 5) + stroke('M-5-3q5-5 9-1M-4 4q6-4 10 1', '#7C93A3', 2.4),
   dots: [-6, 0, 6].map(x => `<circle cx="${x}" r="2.200" fill="#2F7FC1" stroke="#fff" stroke-width="1"/>`).join(''), zed: stroke('M-4-5h8l-8 10h8', '#fff', 6) + stroke('M-4-5h8l-8 10h8', '#5A9BD0', 2.8),
 };
-// Where things go comes from the drawing itself (data-face in art.js): both eyes, their size, the mouth if it can open, the mark, and the colour of the paws.
-export const readFace = s => { const [lx, ly, rx, ry, r, mouth, mark, fur] = String(s).split(' '), at = p => p && p !== '-' ? p.split(',').map(Number) : null; return { eyes: [[+lx, +ly], [+rx, +ry]], r: +r, mouth: at(mouth), mark: at(mark), fur }; };
+// Where things go comes from the drawing itself (data-face in art.js): both eyes, their size, the mouth if it can open, the mark, the colour of the paws, and the cheeks if they aren't just under the eyes.
+export const readFace = s => { const [lx, ly, rx, ry, r, mouth, mark, fur, ...cheeks] = String(s).split(' '), at = p => p && p !== '-' ? p.split(',').map(Number) : null; return { eyes: [[+lx, +ly], [+rx, +ry]], r: +r, mouth: at(mouth), mark: at(mark), fur, cheeks: cheeks.length ? cheeks.map(at) : null }; };
 export function face(name, where, blush = '#F2808A') {
   const q = REACTIONS[name], [l, r] = where.eyes;
   return [l, r].map((p, i) => EYES[q.eyes](p, i, where.r)).join('') + (q.mouth && where.mouth ? `<path transform="translate(${where.mouth})" d="${MOUTH[q.mouth]}" fill="#8C3A3A"/>` : '')
-    + (q.blush ? [[l[0] - 7, l[1] + 8], [r[0] + 7, r[1] + 8]].map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="5.500" ry="3.500" fill="${blush}"/>`).join('') : '') + (q.mark && where.mark ? `<g class="r-mark"><g transform="translate(${where.mark})">${MARK[q.mark]}</g></g>` : '');
+    + (q.blush ? (where.cheeks || [[l[0] - 7, l[1] + 8], [r[0] + 7, r[1] + 8]]).map(([x, y]) => `<ellipse cx="${x}" cy="${y}" rx="${where.cheeks ? 4 : 5.5}" ry="${where.cheeks ? 3 : 3.5}" fill="${blush}"/>`).join('') : '') + (q.mark && where.mark ? `<g class="r-mark"><g transform="translate(${where.mark})">${MARK[q.mark]}</g></g>` : '');
 }
 
 // ---- moving ----
