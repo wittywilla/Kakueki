@@ -164,7 +164,11 @@ part('one person can be brought back from a backup, and nobody else changes', { 
   assert.equal((await a('POST', U, { do: 'bring-back', name: 'older.db', id: 2 })).json.name, 'Robin 3'); assert.ok((await good(r, 'GET', '/api/admin')).backups.some(x => x.name.startsWith('before-return-')));
   for (const to of ['plain', 'something else', 'plain', 5, 'kawaii']) { await a('POST', '/api/settings', { serverLook: to }); const [x, y] = [await good(n, 'GET', '/api/admin'), await good(r, 'GET', '/api/admin')]; assert.equal(y.look, x.look); }
   // A name that's already as long as it can be still fits, so they can sign in.
-  assert.equal((await good(r, 'POST', U, { do: 'bring-back', name: names.r.one, id: 4 })).name, 'L'.repeat(40)); change(join(dr, 'kakueki.db'), `UPDATE users SET created=1 WHERE name='${'L'.repeat(40)}'`); const fits = await good(r, 'POST', U, { do: 'bring-back', name: names.r.one, id: 4 }); assert.equal(fits.name, 'L'.repeat(38) + ' 2'); await signIn(r, { ...long, name: fits.name });
+  for (const [was, now] of [['M'.repeat(40), 'M'.repeat(38) + ' 2'], ['N'.repeat(38) + '\u{1F686}', 'N'.repeat(38) + ' 2'], ['O'.repeat(37) + '\u{1F686}', 'O'.repeat(37) + ' 2']]) {
+    const p = person(was, 'long ' + was[0]); await join1(p); await save(was); const { id } = look(join(dn, 'kakueki.db'), `SELECT id FROM users WHERE name='${was}'`)[0]; both(`UPDATE users SET created=created+1 WHERE id=${id}`);
+    assert.equal((await at(was, { do: 'people' })).people.find(x => x.id === id).name, now); assert.equal((await at(was, { do: 'bring-back', id })).name, now); await (await as({ ...p, name: now }))('GET', '/api/me');
+    for (const s of [n, r]) assert.equal((await ask({ url: s.url }, 'POST', '/api/login', { name: now, key: p.key })).status, 200);
+  }
   await n.stop(); await r.stop(); whole(dr);
 });
 
