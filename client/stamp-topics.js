@@ -162,7 +162,7 @@ j:s2-obake | ghost rice
 j:s2-wasuremono | umbrella moon
 j:s3-nezu1 | kitten:ok city
 j:s3-nezu2 | pail steam
-j:s3-kasajizo | hat snow
+j:s3-kasajizo | kasa snow
 j:s3-lunch | bento bubble=？
 j:s3-penguin | penguin sun
 j:s3-tofu | box pail
@@ -348,7 +348,7 @@ n2-museum | mask lens
 n1-riverwalk | bridge waves
 n1-sunrise | hill sun
 n1-marathon | shoe medal
-n1-eulogy | candle plum
+n1-eulogy | candle kiku
 n1-philosophy | torii bulb
 n1-verdict | hammer scales
 n1-artist | brush cup

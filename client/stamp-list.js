@@ -21,8 +21,10 @@ const LOOK = { lines: [['round', 'scallop', 'octagon', 'soft'], ['double', 'rail
 const STILL = /^(house|building|city|torii|castle|tower|lighthouse|bridge|fuji|hill|scales|train|car|bus|taxi|signal|gate|rails|candle|waves|tree|bench|wind|rain|bed|sofa)\b/;
 const size = s => [...s].length, cap = s => s.toUpperCase().replace(/[“”"]/g, ''), part = w => { const [a, text] = w.split('='), [p, mood] = a.split(':'); return { part: p, ...(mood && { mood }), ...(text && { text }) }; };
 // Where the pictures sit is worked out at the end, when the shape, the border and the words are settled: see arrange in stamp-draw.js.
+// These are about sad things, so they keep to one quiet ink.
+const SOBER = { 's:n1-eulogy': '#34495E' };
 function design(key, look, pics, { top, bottom, big, ink } = {}) {
-  const n = shapes.seed(key), [forms, borders] = LOOK[look], from = (list, k) => list[(n >>> k) % list.length], one = ink || from(INK, 3), two = INK[(INK.indexOf(one) + 4 + (n >>> 9) % 4) % INK.length], both = pics.length > 1 && (n >>> 4) % 3 === 0;
+  const n = shapes.seed(key), [forms, borders] = LOOK[look], from = (list, k) => list[(n >>> k) % list.length], one = ink || SOBER[key] || from(INK, 3), two = INK[(INK.indexOf(one) + 4 + (n >>> 9) % 4) % INK.length], both = pics.length > 1 && (n >>> 4) % 3 === 0 && !(key in SOBER);
   return { shape: from(forms, 2), border: from(borders, 7), ink: one, ...(both && { ink2: two }), parts: pics.map((w, i) => ({ ...part(w), ...(both && i > 0 && { ink: 2 }), ...((n >>> (8 + i)) % 4 === 0 && !STILL.test(w) && { turn: (n >>> (6 + i)) % 2 ? 8 : -8 }) })), ...(top && size(top) <= 14 && { top }), ...(bottom && size(bottom) <= 22 && { bottom }), ...(big && { big }) };
 }
 // The words in the picture, as far as there’s Japanese for them.

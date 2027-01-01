@@ -36,15 +36,15 @@ function arc(text, up) {
   return cs.map(c => { const w = wide(c) * size, a = (at + w / 2) / 36; at += w; const x = 50 + r * Math.sin(a), y = up ? 50 - r * Math.cos(a) : 50 + r * Math.cos(a), deg = a * 180 / Math.PI * (up ? 1 : -1); return c === ' ' ? '' : `<text transform="translate(${f1(x)} ${f1(y)}) rotate(${f1(deg)})" font-size="${f1(size)}" font-weight="800" text-anchor="middle" fill="currentColor">${esc(c)}</text>`; }).join('');
 }
 // How far in the words have to sit so they never touch the border, whatever its shape and width.
-const room = {}, roomIn = (shape, border) => (room[shape + border] ??= Math.min(1, (Math.min(...Array.from({ length: 144 }, (_, i) => FORM[shape](i * Math.PI / 72))) * FREE[border] - .5) / 40.5));
+const room = {}, roomIn = (shape, border) => (room[shape + border] ??= Math.min(1, (Math.min(...Array.from({ length: 144 }, (_, i) => FORM[shape](i * Math.PI / 72))) * FREE[border] - 1.6) / 41));
 const ink2 = (on, s) => (on ? `<g class="ink2">${s}</g>` : s);
 
 // got: false gives only a faint outline. secret: a question mark instead of the shape's own look. picture(id) gives the uploaded picture's data address, or null while it's on its way. big: a large print, with more of the paper showing through the ink.
 export function drawStamp(design, { got = true, secret = false, key = '', picture, big = false, ours = true } = {}) {
-  let d; try { d = checkDesign(design, { ours }); } catch { d = { shape: 'round', border: 'single', ink: '#34495E', parts: [], big: '？' }; }
+  let d; try { d = checkDesign(design, { ours }); } catch { d = { shape: 'round', border: 'single', ink: '#34495E', parts: [], big: '?' }; }
   const shine = svg => (d.finish ? special(svg, d.finish) : svg);
   if (d.drawn) { const [q, k] = drawnArt(d.drawn); return got ? shine(stampArt(q, k).replace(/style="color:(#\w{6})"/, (_, c) => `class="st" style="--i:${c};--il:${mix(c)};--i2:${c};--i2l:${mix(c)};color:var(--i)"`)) : hollow(stampArt(q, k, false), secret, d.finish); }
-  const f = FORM[d.shape]; if (!got) return hollow(`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="2" pathLength="31" stroke-dasharray=".56 .44"/><text x="50" y="61" font-size="30" font-weight="800" text-anchor="middle" fill="currentColor">？</text></svg>`, secret, d.finish);
+  const f = FORM[d.shape]; if (!got) return hollow(`<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="2" pathLength="31" stroke-dasharray=".56 .44"/><text x="50" y="61" font-size="30" font-weight="800" text-anchor="middle" fill="currentColor">?</text></svg>`, secret, d.finish);
   const id = `st${++n}`, s = seed(key + d.shape + d.ink), ring = !!(d.top || d.bottom), fit = ring ? roomIn(d.shape, d.border) : 1, k = ring ? .8 * fit : 1, parts = d.parts.map(p => ink2(p.ink === 2 && d.ink2, `<g transform="translate(${p.x} ${p.y}) rotate(${p.turn || 0}) scale(${f1(p.size) / 100})">${PARTS[p.part][2]({ mood: p.mood, text: p.text && esc(p.text) })}</g>`)).join('');
   const chars = d.big ? [...d.big] : [], size = d.big ? [0, 42, 30, 22, 17][chars.length] : 0, middle = (size ? `<text x="50" y="${f1(50 + size * .36)}" font-size="${size}" font-weight="800" text-anchor="middle" fill="currentColor">${esc(d.big)}</text>` : '');
   // An uploaded picture can be shown in its own colours, or pressed in the stamp's ink: dark places print, light ones don't.
@@ -69,7 +69,7 @@ const around = pts => [Math.min(...pts.map(p => p[0])), Math.min(...pts.map(p =>
 const spaces = {}; function free(d) {
   const key = [d.shape, d.border, d.top, d.bottom].join(); if (spaces[key]) return spaces[key];
   const ring = d.top || d.bottom, fit = ring ? roomIn(d.shape, d.border) : 1, k = ring ? .8 * fit : 1, span = t => (t ? sizeOf(t)[1] / 72 + .12 : -1), top = span(d.top), low = span(d.bottom);
-  return spaces[key] = Array.from({ length: 144 }, (_, i) => { const a = i * Math.PI / 72, off = Math.min(a, 2 * Math.PI - a), r = FORM[d.shape](a) * FREE[d.border] - 1.6; return Math.min(r, off < top ? 31 * fit : Math.PI - off < low ? 29.8 * fit : r) / k; });
+  return spaces[key] = Array.from({ length: 144 }, (_, i) => { const a = i * Math.PI / 72, off = Math.min(a, 2 * Math.PI - a), r = FORM[d.shape](a) * FREE[d.border] - 1.6; return Math.min(r, off < top ? 29.4 * fit : Math.PI - off < low ? 29.8 * fit : r) / k; });
 }
 export function arrange(d, n) {
   const edges = free(d), [p, q] = d.parts.map(x => x.part), up = HIGH.test(p) && !HIGH.test(q), sensible = ([w]) => !(w && ((w[0] === 'under' && (HIGH.test(q) || SEAT.test(p))) || (up && w[0] !== 'side' && w[0] !== 'under'))), ways = LIE[d.parts.length]?.filter(sensible); if (!ways?.length) return d;
