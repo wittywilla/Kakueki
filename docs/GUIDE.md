@@ -181,7 +181,7 @@ Percentages are out of an estimate of the whole level, not only what's in Kakuek
 
 <img src="images/card.webp" width="260" align="right" alt="A blue NyaPass card with Mike on it and 1,593 points">
 
-Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more. Spend them on card designs and hats for Mike.
+Your **NyaPass** collects points for every answer, right or wrong. Tap in once a day for a few more: choose **Tap in for today** on the map, then drag your card up to the reader. If dragging is tricky, tap the card or use the button below it. Spend them on card designs and hats for Mike.
 
 Your streak counts the days you've studied. **A break only pauses it.** It never goes back to zero, and points never expire.
 
