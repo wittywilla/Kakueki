@@ -3,7 +3,8 @@ import { AT, ROAD_SIGNS, SPACES } from '../client/life-signs.js';
 import assert from 'node:assert/strict';
 export const lifePlayer = ({ read, id, pick }) => ({
   place(name, npc) { assert.match(name, /-(room|out|in|gate|exit|platform)$/); if (npc) assert.match(npc, /^(shiba|penguin|rabbit|bear|tanuki|redpanda)$/); },
-  async tap({ prompt, idle, after, ok = true }) { assert.ok(prompt && idle[1] && after[1]); read(idle[0], id); read(after[0], id); assert.doesNotMatch(after[0] + after[1], /-\d|NaN|undefined/, `${id}: ${after[0]}`); return ok; },
+  balance(n) { assert.ok(n >= 0); }, async out(n) { assert.ok(n > 0); },
+  async tapCard({ prompt, idle, after, fare, ok = true }) { assert.ok(prompt && (after || fare >= 0)); for (const x of [idle, after]) if (x) { assert.ok(x[1]); read(x[0], id); } return ok; },
   async paper({ prompt, title, lines, options, answer }) { assert.ok(prompt && lines.length); for (const [ja, en] of [title, ...lines, ...options]) { read(ja, id); assert.ok(en, ja); } assert.equal(options.filter(o => o[2] === answer).length, 1); assert.equal(new Set(options.map(o => o[0])).size, options.length); return pick([true, false]); },
   async sort({ prompt, bins, items }) { assert.ok(prompt && bins.length > 1 && items.length > 2); for (const [ja, en] of [...bins, ...items]) { read(ja, id); assert.ok(en, ja); } for (const [ja, , to, why] of items) { assert.ok(bins.some(b => b[2] === to), `${id}: nowhere to put ${ja}`); assert.ok(why, ja); } return pick([0, 0, 1, 3]); },
   async order({ prompt, steps }) { assert.ok(prompt && steps.length > 2); for (const [ja, en] of steps) { read(ja, id); assert.ok(en, ja); } assert.equal(new Set(steps.map(x => x[0])).size, steps.length); return pick([0, 0, 1, 3]); },

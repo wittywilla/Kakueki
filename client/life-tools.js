@@ -1,20 +1,19 @@
 // Hands-on pieces for the "life in Japan" side quests. scenes.js adds these to the ones every quest has.
-// tap: hold your card to a reader. paper: read something and answer. sort: put each thing where it goes. place: change the scene.
+// tapCard: hold the story card to a reader. paper: read something and answer. sort: put each thing where it goes. place: change the scene.
 // order: tap the steps in order. walk: follow spoken directions. roadsigns and spaces: pick the right picture.
 import { h, fill } from './core.js';
-import { icCard, draggable } from './card.js';
+import { storyReader } from './story-card.js';
 import { AT, bikeSpace, grid, roadSign } from './life-signs.js';
 const html = (k, x) => { const e = h('span.' + k); e.innerHTML = x; return e; }, TURN = { l: 3, s: 0, r: 1 }, GO = [[0, -1], [1, 0], [0, 1], [-1, 0]];
-export const lifeTools = (s, { panel, g, J, tell, react, judge, next, live, mood, sfx, show, english, count, talk, wait, hear, speaker }) => ({
+export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, live, mood, sfx, show, english, count, talk, wait, hear, speaker }) => ({
   place: (name, npc) => { if (npc) show.npc(npc); show(name); mood('happy'); },
-  // The reader shows `idle` first and `after` once it's tapped. ok: false is a tap that doesn't go through.
-  async tap({ prompt, idle, after, ok = true }) {
-    mood('think'); talk(''); const line = h('span', { role: 'status' }, J(idle[0], { tap: false })), sub = h('small.tr', { hidden: !english() }, idle[1]), c = icCard(), reader = h('div.reader', h('div.rd-screen', h('span', line, sub)), h('div.rd-pad', { 'aria-hidden': 'true' }, h('b', 'IC'))), box = h('div.gate.lifetap', reader, c);
-    await new Promise(done => {
-      let busy = false; const hit = held => { if (busy) return; busy = true; if (!held) box.classList.add('go'); setTimeout(() => { sfx(ok ? 'tap' : 'already'); box.classList.add(ok ? 'lit' : 'refused'); fill(line, J(after[0], { tap: false })); sub.textContent = after[1]; mood(ok ? 'conductor' : 'surprised'); done(); }, held ? 0 : 200); };
-      draggable(c, reader, hit); c.classList.add('ready'); fill(panel, h('p.cue', prompt), box); panel.scrollTop = 0; const b = h('button.btn.main.wide', { onclick: () => hit(false) }, 'Tap the card'); fill(g.foot, b); b.focus({ preventScroll: true });
-    });
-    await wait(500); sub.hidden = false; box.classList.remove('go'); await next('Continue'); return live(ok);
+  // Hold the story's card to a reader. It shows `idle` first. Then `fare` comes off the card, and it shows `after`, or what's left.
+  // ok: false is a tap that doesn't go through. Gives back whether it did.
+  async tapCard({ prompt, idle = ['カード を タッチ して ください 。', 'Please tap your card.'], after, fare = 0, ok = true }) {
+    mood('happy'); talk(''); const said = passed => after || (passed ? [`残高[ざんだか] ${purse.balance}円[えん]`, `${purse.balance} yen left`] : ['残高[ざんだか] が 足[た]りません 。', "There isn't enough on the card."]), two = ([ja, en], show) => h('span', h('span', J(ja, { tap: false })), h('small.tr', { hidden: !show }, en));
+    const r = storyReader({ card: purse, idle: () => two(idle, english()), after: passed => two(said(passed), true), fare, ok, onBeep: passed => { sfx(passed ? 'tap' : 'already'); mood(passed ? 'conductor' : 'surprised'); } });
+    fill(panel, h('p.cue', prompt), r.el); panel.scrollTop = 0; const b = h('button.btn.main.wide', { onclick: r.press }, 'Tap the card'); fill(g.foot, b); b.focus({ preventScroll: true });
+    const passed = await r.done; await wait(500); await next('Continue'); return live(passed);
   },
   // A notice, a slip or a contract, with one question about it.
   paper({ prompt, title, lines, options, answer, note, kind = 'notice' }) {

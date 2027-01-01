@@ -5,8 +5,6 @@ const ID = [
   { jp: 'はい 、 パスポート です 。', en: 'Yes, my passport.', v: 1, tone: 'good' },
   { jp: 'はい 、 図書館[としょかん] カード です 。', en: 'Yes, my library card.', v: 0, tone: 'oops', note: 'They need something official with your photo or date of birth on it.' },
 ];
-const HOLD = ['カード を タッチ して ください 。', 'Please tap your card.'];
-const left = n => [`残高[ざんだか] ${n}円[えん]`, `${n} yen left`];
 
 const first = {
   id: 'l-tap', title: 'はじめて の IC カード', en: 'Your first IC card', place: 'A quiet station, with plenty of time', scene: 'card', icon: '札', level: 1,
@@ -23,8 +21,8 @@ const first = {
     await s.say('駅員', 'はい 。 預[あずか]り金[きん]=:deposit は 500円[えん] です 。', 'Certainly. The deposit is 500 yen.');
     await s.blank('You don\'t lose that money. What happens when you hand the card back?', 'カード を 返[かえ]す と 、 500円[えん] が ＿＿ 。', ['戻[もど]ります', '落[お]ちます', '歩[ある]きます'], '戻[もど]ります', 'When you return the card, the 500 yen comes back.|戻る is to go back to where it was.');
     await s.say('ミケ', 'カード に お金[かね] を 入[い]れましょう=入れる 。', "Let's put some money on the card.");
-    const n = await s.charge() || 1000, fare = s.pick([170, 190, 210]);
-    s.place('station-gate'); await s.tap({ prompt: 'Now the gate. Hold your card to the reader, or press the button.', idle: HOLD, after: left(n) });
+    s.balance(0); await s.charge(); const fare = s.pick([170, 190, 210]);
+    s.place('station-gate'); await s.tapCard({ prompt: 'Now the gate. Hold your card to the reader, or press the button.', fare: 0 });
     const how = s.vary('life-first', ['trip', 'halt', 'drink']); s.going('海[うみ]'); await s.act('train'); await s.act('ride');
     await s.say('アナウンス', '次[つぎ] は 、 海[うみ] です 。', 'Next stop: the sea.');
     if (how === 'halt') {
@@ -35,14 +33,14 @@ const first = {
       ]);
       if (!tap) return 'forgot';
       await s.signs({ prompt: 'You\'re leaving the station. Which reader do you tap?', signs: s.shuffle([['exit', '出場[しゅつじょう]', 'Leaving', 'out'], ['info', '入場[にゅうじょう]', 'Entering', 'in']]), answer: 'out' });
-      await s.tap({ prompt: 'Tap out.', idle: HOLD, after: left(n - fare) }); return 'halt';
+      await s.tapCard({ prompt: 'Tap out.', fare }); return 'halt';
     }
-    await s.act('exit'); await s.tap({ prompt: 'You\'re there. Tap once more to get out.', idle: HOLD, after: left(n - fare) });
+    await s.act('exit'); await s.tapCard({ prompt: 'You\'re there. Tap once more to get out.', fare });
     await s.say('ミケ', `電車[でんしゃ] は ${fare}円[えん] でした 。`, `The train was ${fare} yen.`);
     if (how === 'trip') return 'trip';
     s.place('vending-room'); await s.say('ミケ', '喉[のど] が 渇[かわ]きました=渇く 。 カード で お茶[ちゃ] も 買[か]えます=買う よ 。', "I'm thirsty. You can buy tea with the card, too.");
     await s.screen({ goal: 'Buy the tea.', line: ['アナウンス', '飲[の]み物[もの] を 選[えら]んで ください 。', 'Please choose a drink.'], keys: [['お茶[ちゃ]', 'Tea', 'tea'], ['お水[みず]', 'Water', 'water'], ['コーヒー', 'Coffee', 'coffee']], answer: 'tea', price: { tea: 160, water: 130, coffee: 150 } });
-    await s.tap({ prompt: 'The machine has a reader as well.', idle: HOLD, after: left(n - fare - 160) }); return 'drink';
+    await s.tapCard({ prompt: 'The machine has a reader as well.', fare: 160 }); return 'drink';
   },
 };
 
@@ -62,12 +60,12 @@ const counter = {
   async play(s) {
     const job = ['low', 'lost', 'refund', 'family', 'locker', 'away', 'battery'].includes(s.theme) ? s.theme : s.vary('life-card', ['low', 'lost', 'refund', 'family', 'locker', 'away', 'battery', 'lost', 'refund']);
     if (job === 'low') {
-      const [have, fare] = s.pick([[120, 190], [90, 210], [140, 180]]), short = fare - have; await s.act('exit');
-      await s.tap({ prompt: `You've arrived. There are ${have} yen on your card, and the fare is ${fare} yen.`, idle: HOLD, after: ['残高[ざんだか] が 足[た]りません 。', "There isn't enough on the card."], ok: false });
+      const [have, fare] = s.pick([[120, 190], [90, 210], [140, 180]]), short = fare - have; s.balance(have); await s.act('exit');
+      await s.tapCard({ prompt: `You've arrived. There are ${have} yen on your card, and the fare is ${fare} yen.`, after: ['残高[ざんだか] が 足[た]りません 。', "There isn't enough on the card."], ok: false });
       await s.choose('The gate has closed. What do you say to the staff?', [{ jp: 'すみません 、 残高[ざんだか] が 足[た]りません=足りる 。', en: "Excuse me, there isn't enough on my card.", v: 1, tone: 'good' }, { jp: 'すみません 、 出[で]られません=出る 。', en: "Excuse me, I can't get out.", v: 1, tone: 'good' }, { jp: 'すみません 、 出[で]ません=出る 。', en: "Excuse me, I won't go out.", v: 0, tone: 'oops', note: '出られません is "I can\'t get out". 出ません says you don\'t want to, and they look a little worried.' }]);
       await s.number({ prompt: 'How many yen are missing? Type it in.', line: ['駅員', `あと ${short}円[えん] 足[た]りません=足りる 。`, `You're ${short} yen short.`], answer: short });
-      await s.say('駅員', 'あちら の 機械[きかい] で チャージ できます=できる よ 。', 'You can top up at the machine over there.'); const n = await s.charge() || 1000;
-      await s.tap({ prompt: 'Try the gate again.', idle: HOLD, after: left(have + n - fare) }); return 'topped';
+      await s.say('駅員', 'あちら の 機械[きかい] で チャージ できます=できる よ 。', 'You can top up at the machine over there.'); await s.charge();
+      await s.tapCard({ prompt: 'Try the gate again.', fare }); return 'topped';
     }
     if (job === 'lost') {
       const named = s.vary('life-named', [true, false]); await s.say('駅員', 'どう しました か 。', "What's the matter?");
@@ -86,28 +84,28 @@ const counter = {
       await s.choose('What do you say?', [{ jp: 'よかった ！ ありがとうございます 。', en: 'What a relief! Thank you.', v: 1, tone: 'good' }, { jp: '名前[なまえ] を 入[い]れて もらえます か 。', en: 'Could you put my name on it?', v: 1, tone: 'good', note: 'Good thinking. A card with your name on it can be stopped and replaced.' }, { jp: 'いくら です か 。', en: 'How much is it?', v: 0, tone: 'oops', note: "It's yours already." }]); return 'luck';
     }
     if (job === 'refund') {
-      const [have, back, wrong] = s.pick([[720, 1000, 1440], [420, 700, 1140], [1220, 1500, 1940]]);
+      const [have, back, wrong] = s.pick([[720, 1000, 1440], [420, 700, 1140], [1220, 1500, 1940]]); s.balance(have);
       await s.blank('You\'re leaving Japan, and you don\'t need the card any more.', 'この カード を ＿＿ です 。', ['返[かえ]したい', '借[か]りたい', '直[なお]したい'], '返[かえ]したい', "I'd like to return this card.|The word on the sign is 払い戻し, a refund. Cards usually have to go back to a company in the same area.");
       await s.say('駅員', `残高[ざんだか] が ${have}円[えん] あります=ある 。 手数料[てすうりょう]=:fee が 220円[えん] かかります=かかる 。`, `There are ${have} yen left. There's a fee of 220 yen.`);
       const spend = await s.choose('The fee comes out of what\'s left on the card.', [{ jp: 'はい 、 お願[ねが]いします 。', en: 'Yes, please go ahead.', v: false, tone: 'good' }, { jp: '先[さき] に 買[か]い物[もの] を して 、 また 来[き]ます=来る 。', en: "I'll do some shopping first and come back.", v: true, tone: 'good', note: 'If nothing\'s left on the card, there\'s usually nothing to take a fee from.' }]);
-      if (spend) { await s.tap({ prompt: 'You buy snacks for the flight, and pay with the card.', idle: HOLD, after: left(0) }); await s.say('駅員', 'では 、 預[あずか]り金[きん]=:deposit の 500円[えん] です 。', "Here's your 500 yen deposit, then."); return 'spent'; }
+      if (spend) { await s.tapCard({ prompt: 'You buy snacks for the flight, and pay with the card.', fare: have }); await s.say('駅員', 'では 、 預[あずか]り金[きん]=:deposit の 500円[えん] です 。', "Here's your 500 yen deposit, then."); return 'spent'; }
       await s.blank(`Balance ${have}, fee 220, deposit 500. How much comes back?`, '全部[ぜんぶ] で ＿＿ 戻[もど]ります 。', [`${back}円[えん]`, '500円[えん]', `${wrong}円[えん]`], `${back}円[えん]`, `You get ${back} yen back in all.|${have} − 220 + 500 = ${back}. The deposit always comes back with the card.`); return 'refund';
     }
     if (job === 'family') {
-      await s.say('ミケ', '今日[きょう] は 子供[こども] と 一緒[いっしょ] です 。', "There's a child with us today."); s.place('station-gate'); await s.tap({ prompt: 'You tap in, then try to tap the same card for the child.', idle: HOLD, after: ['この カード は 使[つか]えません 。', "This card can't be used."], ok: false });
+      await s.say('ミケ', '今日[きょう] は 子供[こども] と 一緒[いっしょ] です 。', "There's a child with us today."); s.place('station-gate'); await s.tapCard({ prompt: 'You tap in, then try to tap the same card for the child.', after: ['この カード は 使[つか]えません 。', "This card can't be used."], ok: false });
       await s.say('駅員', 'カード は 、 一人[ひとり] 一枚[いちまい] 必要[ひつよう] です 。', 'Each person needs their own card.');
       await s.choose('The child is six. What do you ask for?', [{ jp: '子供[こども] の カード を 作[つく]りたい です 。', en: "I'd like to get a child's card.", v: 1, tone: 'good', note: 'A child\'s card takes the child fare by itself.' }, { jp: '子供[こども] の 切符[きっぷ] を 一枚[いちまい] ください 。', en: "One child's ticket, please.", v: 1, tone: 'good', note: 'That works as well. They tell you about the child\'s card, too.' }, { jp: '子供[こども] を 一枚[いちまい] ください 。', en: 'One child, please.', v: 0, tone: 'oops', note: 'You left out the word for card. The child finds this very funny.' }]);
       await s.say('駅員', 'お子[こ]さん の 生年月日[せいねんがっぴ]=:date of birth が わかる もの は あります か 。', "Do you have something with the child's date of birth on it?");
       await s.choose('What do you show?', [{ jp: 'はい 、 子供[こども] の パスポート です 。', en: "Yes, the child's passport.", v: 1, tone: 'good' }, { jp: 'はい 、 写真[しゃしん] です 。', en: 'Yes, a photo.', v: 0, tone: 'oops', note: 'Very sweet, but they need something official with the date on it.' }]);
-      await s.tap({ prompt: 'Two cards, two beeps.', idle: HOLD, after: ['どうぞ 。', 'Please go through.'] }); return 'family';
+      await s.tapCard({ prompt: 'Two cards, two beeps.', after: ['どうぞ 。', 'Please go through.'] }); return 'family';
     }
     if (job === 'locker') {
       s.place('locker-room'); await s.say('ミケ', '荷物[にもつ] が 重[おも]い です 。 ロッカー に 入[い]れましょう=入れる 。', "This bag is heavy. Let's put it in a locker.");
       await s.signs({ prompt: 'Which locker can you use?', signs: s.shuffle([['info', '空[あ]き', 'Free', 'free'], ['exit', '使用中[しようちゅう]', 'In use', 'used'], ['exit', '故障中[こしょうちゅう]', 'Out of order', 'broken']]), answer: 'free' });
       const keys = [['預[あず]ける', 'Leave luggage', 'in'], ['取[と]り出[だ]す', 'Collect luggage', 'out'], ['やめる', 'Cancel', 'x']]; await s.screen({ goal: 'Your bag is inside, and the door is shut.', line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys, answer: 'in' });
-      await s.tap({ prompt: 'Pay with your card.', idle: HOLD, after: ['500円[えん] です 。 カード が 鍵[かぎ] に なります 。', "That's 500 yen. Your card is now the key."] }); await s.say('ミケ', '三時間[さんじかん] 歩[ある]きました=歩く 。 荷物[にもつ] を 取[と]りましょう=取る 。', "We've walked for three hours. Let's get the bag.");
+      await s.tapCard({ prompt: 'Pay with your card.', fare: 500, after: ['500円[えん] です 。 カード が 鍵[かぎ] に なります 。', "That's 500 yen. Your card is now the key."] }); await s.say('ミケ', '三時間[さんじかん] 歩[ある]きました=歩く 。 荷物[にもつ] を 取[と]りましょう=取る 。', "We've walked for three hours. Let's get the bag.");
       await s.blank('Which card opens it?', '＿＿ カード で 開[あ]けます=開ける 。', ['同[おな]じ', '違[ちが]う', '古[ふる]い'], '同[おな]じ', 'I open it with the same card.|Many lockers like this print a slip as well. Keep it until you\'ve got your bag.');
-      await s.screen({ goal: 'You want your bag back.', line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys, answer: 'out' }); await s.tap({ prompt: 'Same card as before.', idle: HOLD, after: ['ドア が 開[あ]きました 。', 'The door is open.'] }); return 'locker';
+      await s.screen({ goal: 'You want your bag back.', line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys, answer: 'out' }); await s.tapCard({ prompt: 'Same card as before.', after: ['ドア が 開[あ]きました 。', 'The door is open.'] }); return 'locker';
     }
     if (job === 'away') {
       s.place('busstop-room'); await s.say('ミケ', '山[やま] の 町[まち] に 来[き]ました=来る 。 ここ で バス に 乗[の]ります=乗る 。', "We've come to a town in the mountains. We take the bus from here.");
