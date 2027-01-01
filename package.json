@@ -1,6 +1,6 @@
 {
   "name": "kakueki",
-  "version": "0.1.0-alpha",
+  "version": "0.1.1-alpha",
   "private": true,
   "license": "MPL-2.0 AND CC-BY-SA-4.0",
   "description": "Self-hosted Japanese, one station at a time",

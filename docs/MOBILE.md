@@ -29,7 +29,7 @@ The app remembers your server. To use another one, open **Settings > Change serv
 
 You need Android 8 or later.
 
-1. Get `app-github-debug.apk`, from someone who built it or from a run of the **mobile** workflow on GitHub.
+1. Get the file ending in `android-test.apk` from the [releases page](https://github.com/wittywilla/Kakueki/releases). If you build it yourself, it's called `app-github-debug.apk`.
 2. Open it on your phone. Android asks whether to allow installs from that app, so say yes this once.
 
 A later signed version won't install over a test one. Uninstall the test one first. Your progress is on your server, so you won't lose it.
