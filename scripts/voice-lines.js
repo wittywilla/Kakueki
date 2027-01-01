@@ -20,6 +20,7 @@ export async function voiceLines(c) {
   for (const t of [...(c.spoken?.talks || []), ...(c.spoken?.radio || [])]) { for (const l of t.lines) marked(l.jp, voiceOf(c, l.who)); for (const a of t.also || []) marked(a.jp); for (const a of t.ask) for (const x of [a.q, a.right, ...a.wrong]) if (ja(x) && !/[a-z]{2}/i.test(x)) for (const k of parseTokens(x)) tapped(k); }
   // The newspaper, read out by whoever wrote each article.
   for (const t of c.spoken?.news || []) { for (const l of t.lines) marked(l.jp, voiceOf(c, t.by)); for (const x of [t.talk, ...t.talk.say]) marked(x.jp); for (const x of [t.title, ...t.heads.map(x => x.jp), ...(t.chart ? [t.chart.jp, ...t.chart.rows.map(r => r.jp)] : []), ...t.ask.flatMap(a => [a.q, a.right, ...a.wrong])]) for (const k of parseTokens(x)) tapped(k); }
+  for (const t of c.spoken?.briefs || []) for (const l of t.lines) marked(l.jp, voiceOf(c, 'アオイ'));
   for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
   for (const q of exams) for (const l of q.script || []) put(l.text, { who: l.voice === 'B' ? 'B' : 'n' });
   for (const q of exams.filter(q => q.spokenOptions)) q.options.forEach((o, i) => put(`${['いち', 'に', 'さん', 'よん'][i]}。${o}`));

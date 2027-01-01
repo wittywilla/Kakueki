@@ -1,0 +1,260 @@
+// News in brief: a few short items for each N3 stop, built around that stop's own words. docs/CONTENT.md explains the format.
+@ Relationships
+性格[せいかく] は 違[ちが]う が 、 二人[ふたり] は お互[たが]い を 認[みと]めて いる 。|They have different personalities, but they respect each other.
+困[こま]った 時[とき] に 頼[たよ]れる 人[ひと] が いる 、 と 答[こた]えた 人[ひと] は 八割[はちわり] だった 。|Eight in ten said they had someone to rely on in times of trouble.
+積極的[せっきょくてき] に 話[はな]しかける 店員[てんいん] の 態度[たいど] が 、 人気[にんき] の 理由[りゆう] だ 。|The shop is popular because its staff make a point of chatting to customers.
+遅刻[ちこく] を 一度[いちど] だけ 許[ゆる]す 学校[がっこう] が ある 。|One school lets you be late just once.
+@ At work
+給料[きゅうりょう] より 、 残業[ざんぎょう] の ない 職場[しょくば] を 選[えら]ぶ 人[ひと] が 多[おお]い 。|Many people choose a workplace without overtime over higher pay.
+担当[たんとう] の 社員[しゃいん] が 、 面接[めんせつ] の 資料[しりょう] を 電車[でんしゃ] に 忘[わす]れた 。|The member of staff in charge left the interview papers on a train.
+締[し]め切[き]り の 前[まえ] に 提出[ていしゅつ] して 、 もう 一度[いちど] 確認[かくにん] しよう 。|Hand it in before the deadline, and check it once more.
+失敗[しっぱい] して も 努力[どりょく] を 続[つづ]け 、 目標[もくひょう] の 橋[はし] は 完成[かんせい] した 。|They kept trying even when they failed, and the bridge they'd aimed for was finished.
+駅[えき] の 食堂[しょくどう] が 、 朝[あさ] だけ 働[はたら]く 人[ひと] を 募集[ぼしゅう] して いる 。|The station diner is looking for people to work mornings only.
+年齢[ねんれい] より 能力[のうりょく] で 選[えら]ぶ 会社[かいしゃ] が 増[ふ]えた 。|More companies now choose people by ability rather than age.
+@ Thought and change
+町[まち] の 人口[じんこう] は 減少[げんしょう] して いる が 、 猫[ねこ] は 増加[ぞうか] して いる 。|The town's population is falling, but its number of cats is rising.
+去年[きょねん] と 比較[ひかく] する と 、 客[きゃく] は 二倍[にばい] だ 。|Compared with last year, there are twice as many customers.
+昔[むかし] の 常識[じょうしき] が 、 今[いま] は 間違[まちが]い だ と いう こと も ある 。|What was common sense long ago is sometimes wrong today.
+旅行[りょこう] の 目的[もくてき] は 、「 何[なに] も しない こと 」 だ と いう 人[ひと] が 多[おお]い 。|Many people say the purpose of their trip is to do nothing.
+この 駅[えき] の 特徴[とくちょう] は 、 想像[そうぞう] より ずっと 小[ちい]さい こと だ 。|What marks this station out is that it's far smaller than you'd imagine.
+@ Subtle feelings
+一点[いってん] の 差[さ] で 負[ま]けて 、 悔[くや]しい 。 でも 、 後悔[こうかい] は して いない 。|We lost by one point. It hurts, but I have no regrets.
+緊張[きんちょう] して いた 新人[しんじん] は 、 慌[あわ]てて 客[きゃく] の コーヒー を 飲[の]んだ 。|The nervous new starter got flustered and drank the customer's coffee.
+掃除[そうじ] は 面倒[めんどう] だ が 、 終[お]わる と 気持[きも]ち が いい 。|Cleaning is a bother, but it feels good when it's done.
+恐[おそ]ろしい 話[はなし] だ が 、 なぜ か もう 一度[いちど] 聞[き]きたく なる 。|It's a terrifying story, yet somehow you want to hear it again.
+毎日[まいにち] 昼寝[ひるね] が できる 猫[ねこ] が 羨[うらや]ましい 、 と 社員[しゃいん] は 言[い]う 。|"I envy the cat, who can nap every day," say the staff.
+@ Shades of meaning
+雨[あめ] は 徐々[じょじょ]に 弱[よわ]く なり 、 結局[けっきょく] 、 祭[まつ]り は 予定通[よていどお]り 始[はじ]まった 。|The rain gradually eased, and in the end the festival began as planned.
+朝[あさ] は なるべく 階段[かいだん] を 使[つか]って ください 。|Please use the stairs in the morning if you can.
+たまたま 入[はい]った 店[みせ] で 、 昔[むかし] の 先生[せんせい] に 会[あ]った 。|In a shop I happened to go into, I met an old teacher.
+相変[あいか]わらず 人気[にんき] の 店[みせ] は 、 来月[らいげつ] から ますます 混[こ]み そう だ 。|The shop, popular as ever, looks like getting even busier next month.
+@ Compound verbs: out and in
+銀行[ぎんこう] で お金[かね] を 引[ひ]き出[だ]し 、 その まま 忘[わす]れて 帰[かえ]る 人[ひと] が いる 。|Some people take out money at the bank, then go home without it.
+動物園[どうぶつえん] から 猿[さる] が 逃[に]げ出[だ]し 、 駅[えき] に 入[はい]り込[こ]んだ 。|A monkey escaped from the zoo and got into the station.
+列[れつ] に 割[わ]り込[こ]んだ 客[きゃく] は 、 小[ちい]さな 子供[こども] に 注意[ちゅうい] された 。|A customer who pushed into the queue was told off by a small child.
+落[お]ち込[こ]んだ 時[とき] は 、 気持[きも]ち を 紙[かみ] に 書[か]き込[こ]む と いい 。|When you're feeling down, it helps to write your feelings on paper.
+この 店[みせ] に は 、 飲[の]み物[もの] を 持[も]ち込[こ]んで も いい 。|You may bring your own drinks into this restaurant.
+@ Compound verbs: each other and again
+台風[たいふう] の 後[あと] 、 近所[きんじょ] の 人[ひと] が 助[たす]け合[あ]って 道[みち] を 片付[かたづ]けた 。|After the typhoon, neighbours helped each other clear the road.
+失敗[しっぱい] して も 、 何度[なんど] でも やり直[なお]せる 。|Even if you fail, you can start over as often as you like.
+歌[うた] が 始[はじ]まる と 、 会場[かいじょう] は 一気[いっき]に 盛[も]り上[あ]がった 。|When the singing started, the hall livened up at once.
+ゆっくり 走[はし]る 人[ひと] が 、 最後[さいご] に 全員[ぜんいん] を 追[お]い越[こ]した 。|The slow runner overtook everyone at the end.
+山[やま] の 上[うえ] から 町[まち] を 見下[みお]ろす と 、 積[つ]み上[あ]げた 箱[はこ] の よう に 見[み]える 。|Look down on the town from the hilltop, and it looks like piled-up boxes.
+@ Compound verbs: movement and contact
+雪[ゆき] の ため 、 電車[でんしゃ] は 途中[とちゅう] で 引[ひ]き返[かえ]した 。|Because of snow, the train turned back halfway.
+予約[よやく] を 取[と]り消[け]す 時[とき] は 、 電話[でんわ] を ください 。|Please phone if you need to cancel your booking.
+名前[なまえ] を 呼[よ]ばれて 振[ふ]り向[む]く と 、 見慣[みな]れない 鳥[とり] が いた 。|They heard their name and turned round, and there was an unfamiliar bird.
+通[とお]りかかった 人[ひと] が 、 椅子[いす] を 組[く]み立[た]てて くれた 。|A passer-by put the chair together for me.
+難[むずか]しい 時期[じき] を 乗[の]り越[こ]えた 店[みせ] が 、 百年[ひゃくねん] を 振[ふ]り返[かえ]る 本[ほん] を 出[だ]した 。|A shop that got through hard times has brought out a book looking back on its hundred years.
+@ Sound words: feelings
+初[はじ]めて の 発表[はっぴょう] で どきどき した が 、 終[お]わって ほっと した 。|My heart was pounding at my first talk, but I was relieved when it was over.
+遠足[えんそく] の 前[まえ] の 日[ひ] は 、 わくわく して 眠[ねむ]れない 子供[こども] が 多[おお]い 。|Many children are too excited to sleep the night before a school trip.
+電車[でんしゃ] が 来[こ]なくて いらいら する 客[きゃく] に 、 駅員[えきいん] は にっこり 笑[わら]った 。|The station worker smiled at passengers who were irritated that no train came.
+一日中[いちにちじゅう] 歩[ある]いて 、 くたくた に なった 。|After walking all day, they were worn out.
+チケット が 売[う]り切[き]れ で 、 ファン は がっかり した 。|Fans were disappointed to find the tickets sold out.
+@ Sound words: how it is done
+赤[あか]ちゃん が ぐっすり 寝[ね]て いる ので 、 ドア を そっと 閉[し]めた 。|The baby was fast asleep, so they closed the door gently.
+道[みち] が 分[わ]からず うろうろ して いたら 、 昔[むかし] の 友達[ともだち] に ばったり 会[あ]った 。|While wandering about lost, I bumped into an old friend.
+新人[しんじん] は てきぱき 働[はたら]き 、 服[ふく] も きちんと して いる 。|The new starter works briskly and dresses neatly.
+日曜日[にちようび] は 家[いえ] で ごろごろ する 、 と いう 人[ひと] が 一番[いちばん] 多[おお]かった 。|Most people said they laze about at home on Sundays.
+授業中[じゅぎょうちゅう] に うとうと した の は 、 先生[せんせい] だった 。|The one who nodded off in class was the teacher.
+@ Sound words: how it looks
+朝[あさ] の 電車[でんしゃ] は ぎっしり だ が 、 昼[ひる] は がらがら だ 。|The morning train is packed, but at midday it's almost empty.
+急[きゅう] な 雨[あめ] で 、 みんな びしょびしょ に なった 。|A sudden downpour left everyone soaked.
+部屋[へや] を 片付[かたづ]けた だけ で 、 気持[きも]ち まで すっきり した 。|Just tidying the room cleared my head as well.
+野菜[やさい] たっぷり 、 味[あじ] は あっさり 。 新[あたら]しい ラーメン だ 。|Plenty of vegetables and a light taste: it's a new ramen.
+ぼろぼろ の 靴[くつ] を 直[なお]し 、 ぴかぴか に する 店[みせ] が ある 。|There's a shop that mends worn-out shoes and makes them gleam.
+締[し]め切[き]り に は ぎりぎり 間[ま]に合[あ]った 。|They only just made the deadline.
+@ Adverbs: time and order
+いつの間[ま]にか 、 駅[えき] の 前[まえ] に 新[あたら]しい 店[みせ] が できて いた 。|Before anyone noticed, a new shop had opened in front of the station.
+十年[じゅうねん] かかった 橋[はし] が 、 ついに 完成[かんせい] した 。|After ten years, the bridge is finally complete.
+いきなり 雨[あめ] が 降[ふ]り出[だ]し 、 客[きゃく] が 次々[つぎつぎ]に 店[みせ] に 入[はい]って きた 。|It suddenly began to rain, and customers came into the shop one after another.
+早速[さっそく] 電話[でんわ] した が 、 今[いま]にも 売[う]り切[き]れ そう だ と 言[い]われた 。|I phoned straight away, but was told they could sell out any minute.
+二[ふた]つ の 電車[でんしゃ] が 同時[どうじ]に 着[つ]き 、 間[ま]もなく また 出[で]て いった 。|Two trains arrived at the same time, and soon left again.
+@ Adverbs: degree
+家[いえ] から 駅[えき] まで は 、 およそ 十分[じゅっぷん]=:ten minutes 、 長[なが]くて も せいぜい 十五分[じゅうごふん]=:fifteen minutes だ 。|It's about ten minutes from the house to the station, fifteen at the very most.
+この 町[まち] で は 、 雪[ゆき] は めったに 降[ふ]らない 。|It hardly ever snows in this town.
+一日[いちにち] に 少[すく]なくとも 一度[いちど] は 、 外[そと] に 出[で]よう 。|Go outside at least once a day.
+値段[ねだん] の わりに 、 相当[そうとう] おいしい 弁当[べんとう] だ 。|For the price, it's a pretty tasty lunch.
+多少[たしょう] 遅[おく]れて も 、 客[きゃく] は 少[すこ]しも 怒[おこ]らなかった 。|It was a little late, but the customers weren't in the least angry.
+@ Adverbs: attitude and guess
+空[そら] を 見[み]る と 、 おそらく 明日[あした] も 雨[あめ] だ 。|From the look of the sky, it'll probably rain tomorrow, too.
+どうせ 無理[むり] だ と 思[おも]わず 、 せめて 一度[いちど] は やって みよう 。|Don't assume it's hopeless. At least give it one try.
+もしかすると 、 この 絵[え] は 本物[ほんもの] かも しれない 。|This painting might just be the real thing.
+何[なん]となく 選[えら]んだ 店[みせ] が 、 やはり 一番[いちばん] だった 。|The shop we picked for no real reason was the best after all.
+どうしても 眠[ねむ]れない 時[とき] は 、 自然[しぜん]に 眠[ねむ]く なる まで 待[ま]つ 。|When you simply can't sleep, wait until you get sleepy naturally.
+@ Pairs: it happens, you do it
+氷[こおり] が 溶[と]ける 前[まえ] に 、 写真[しゃしん] を 撮[と]って ください 。|Please take your photo before the ice melts.
+バター を 溶[と]かして 、 薄[うす]く 広[ひろ]げる だけ で いい 。|Just melt the butter and spread it thinly.
+体[からだ] が 温[あたた]まる スープ が 、 駅[えき] で 人気[にんき] だ 。|A soup that warms you through is popular at the station.
+セーター を 洗[あら]ったら 、 子供[こども] の 大[おお]きさ に 縮[ちぢ]んだ 。|I washed my sweater, and it shrank to a child's size.
+二[ふた]つ の 祭[まつ]り が 重[かさ]なり 、 町[まち] は 人[ひと] で いっぱい だ 。|Two festivals fell on the same day, and the town is full of people.
+手[て] を 濡[ぬ]らして から 、 ご飯[はん] を 固[かた]める 。|Wet your hands, then press the rice firm.
+@ Easily confused: same sound
+映画[えいが] の 制作[せいさく] に は 、 一年[いちねん] かかった 。|Making the film took a year.
+椅子[いす] を 製作[せいさく] する 会社[かいしゃ] が 、 新[あたら]しい 器械[きかい] を 買[か]った 。|A company that makes chairs has bought new equipment.
+若[わか]い 人[ひと] の 政治[せいじ] へ の 関心[かんしん] が 高[たか]く なって いる 。|Young people are taking more interest in politics.
+字[じ] の 間違[まちが]い を 修正[しゅうせい] し 、 店[みせ] は 隣[となり] の 町[まち] へ 移動[いどう] した 。|They corrected the spelling mistake, and the shop moved to the next town.
+性能[せいのう] の いい カメラ より 、 自分[じぶん] 自身[じしん] の 目[め] だ と 写真家[しゃしんか]=:photographer は 言[い]う 。|It's your own eyes, not a high-performance camera, says the photographer.
+@ Easily confused: similar meaning
+優勝[ゆうしょう] を 目指[めざ]す チーム の 中[なか] で 、 一番[いちばん] 小[ちい]さい 選手[せんしゅ] が 目立[めだ]つ 。|In a team aiming for the title, the smallest player stands out.
+二人[ふたり] は 手[て] を 握[にぎ]り 、 黙[だま]って 海[うみ] を 眺[なが]めて いた 。|The two held hands and gazed at the sea without a word.
+スープ が 冷[さ]める 前[まえ] に 、 目[め] が 覚[さ]める ニュース を 。|Before your soup goes cold, here's some news to wake you up.
+「 危[あぶ]ない ！ 」 と 叫[さけ]んだ の は 、 犬[いぬ] を 抱[だ]いた 女性[じょせい] だった 。|The one who shouted "Look out!" was a woman with a dog in her arms.
+図書館[としょかん] で しゃべる 客[きゃく] を 、 猫[ねこ] が にらんで いる 。|A cat is glaring at visitors who chatter in the library.
+@ Abstract nouns: the mind
+引[ひ]っ越[こ]し の 決定[けってい] まで 、 一年[いちねん] の 迷[まよ]い が あった 。|A year of doubt came before the decision to move.
+感情[かんじょう] を 言葉[ことば] に する と 、 少[すこ]し 楽[らく] に なる 。|Putting your emotions into words makes things a little easier.
+おばあさん の 知恵[ちえ] が 、 本[ほん] に なった 。|A grandmother's wisdom has been made into a book.
+味[あじ] の 好[この]み は 、 年[とし] を 取[と]る と 変[か]わる 。|Your taste in food changes as you get older.
+強[つよ]い 意志[いし] で 、 彼[かれ] は 歩[ある]く 決心[けっしん] を した 。|With a strong will, he made up his mind to walk.
+@ Abstract nouns: how things stand
+この 話[はなし] は 、 事実[じじつ] を 基本[きほん] に して いる 。|This story is based on fact.
+二[ふた]つ の 町[まち] の 共通点[きょうつうてん] は 、 駅[えき] が ない こと だ 。|What the two towns have in common is that neither has a station.
+古[ふる]い 本[ほん] だ が 、 状態[じょうたい] は いい 。 内容[ないよう] も おもしろい 。|It's an old book, but in good condition. The contents are interesting, too.
+事情[じじょう] を 聞[き]く と 、 彼[かれ] も もう 限界[げんかい] だった と いう 。|When asked about the circumstances, he said that he, too, had been at his limit.
+大雪[おおゆき] に なる 可能性[かのうせい] が ある 。 早[はや]く 帰[かえ]る 必要性[ひつようせい] を 、 市[し] は 伝[つた]えた 。|Heavy snow is possible. The city has stressed the need to go home early.
+@ Personality
+素直[すなお] な 弟[おとうと] と 、 わがまま な 兄[あに] の 漫画[まんが] が 人気[にんき] だ 。|A manga about a good-natured boy and his selfish older brother is popular.
+不器用[ぶきよう] な 人[ひと] でも 、 簡単[かんたん] に 折[お]れる 鶴[つる]=:paper crane の 本[ほん] だ 。|It's a book of paper cranes that even clumsy people can fold.
+短気[たんき] な 客[きゃく] に も 、 店員[てんいん] は 冷静[れいせい] だった 。|Even with a short-tempered customer, the shop assistant stayed calm.
+賢[かしこ]い 犬[いぬ] が 、 一匹[いっぴき] で 電車[でんしゃ] に 乗[の]り 、 大人[おとな]しく 座[すわ]って いた 。|A clever dog took the train by itself and sat there quietly.
+のんき な 店長[てんちょう] は 、 売[う]れなくて も 陽気[ようき] だ 。|The easy-going manager is cheerful even when nothing sells.
+@ Feelings in action
+卒業[そつぎょう] を 祝[いわ]って 、 駅[えき] に 花[はな] が 飾[かざ]られた 。|Flowers were put up at the station to celebrate graduation.
+負[ま]けた チーム を 励[はげ]ました の は 、 相手[あいて] の 応援[おうえん] だった 。|It was the other side's supporters who cheered up the losing team.
+焦[あせ]る と 、 かえって 時間[じかん] が かかる 。|Rushing only makes it take longer.
+パイロット に 憧[あこが]れた 少年[しょうねん] が 、 六十歳[ろくじゅっさい] で 空[そら] を 飛[と]んだ 。|A boy who'd longed to be a pilot took to the sky at sixty.
+寒[さむ]さ に 耐[た]えて 咲[さ]く 花[はな] を 、 悲[かな]しむ 人[ひと] に 贈[おく]った 。|They gave a flower that blooms through the cold to someone who was grieving.
+@ Life and family
+双子[ふたご] の 少女[しょうじょ] が 、 同[おな]じ 日[ひ] に 出産[しゅっさん] した 母[はは] と 祖母[そぼ] の 話[はなし] を 書[か]いた 。|Twin girls wrote about their mother and grandmother, who gave birth on the same date.
+独身[どくしん] の 老人[ろうじん] が 、 幼児[ようじ] に 本[ほん] を 読[よ]む 仕事[しごと] を 始[はじ]めた 。|An unmarried old man has started a job reading to small children.
+結婚[けっこん] して 七十年[ななじゅうねん] の 夫婦[ふうふ] は 、「 今[いま] も 恋人[こいびと] です 」 と 笑[わら]う 。|A couple married for seventy years laugh, "We're still sweethearts."
+人生[じんせい] で 一番[いちばん] いい 時[とき] は 中年[ちゅうねん] だ 、 と いう 調査[ちょうさ] も ある 。|According to one survey, middle age is the best time of life.
+先祖[せんぞ] の 名前[なまえ] を 調[しら]べる 青春[せいしゅん] も ある 。|Some spend their youth looking up the names of their ancestors.
+@ Body and movement
+笑[わら]う と 、 顔[かお] の 筋肉[きんにく] だけ で なく 、 脳[のう] も 元気[げんき] に なる 。|Laughing does your brain good, as well as the muscles of your face.
+膝[ひざ] と 腰[こし] に 優[やさ]しい 椅子[いす] が できた 。|A chair that's kind to your knees and lower back has been made.
+汗[あせ] を かいた 後[あと] は 、 皮膚[ひふ] を 守[まも]る クリーム を 。|After sweating, use a cream to protect your skin.
+しゃがんで 花[はな] を 見[み]る 子供[こども] に 、 おじいさん が うなずいた 。|An old man nodded to a child crouching to look at a flower.
+辛[から]い カレー で 、 唇[くちびる] も 舌[した] も 赤[あか]く なった 。|The hot curry turned their lips and tongues red.
+@ At the doctor's
+くしゃみ と 鼻水[はなみず] だけ なら 、 風邪[かぜ] で は ない かも しれない 。|If it's only sneezing and a runny nose, it may not be a cold.
+骨折[こっせつ] した 選手[せんしゅ] は 、 早[はや]い 回復[かいふく] で 医者[いしゃ] を 驚[おどろ]かせた 。|The player with the broken bone amazed the doctors by recovering quickly.
+頭痛[ずつう] に は 薬[くすり] より 睡眠[すいみん] が 効[き]く 、 と 医者[いしゃ] は 言[い]う 。|Sleep works better on headaches than medicine, the doctor says.
+夜[よる] も 診察[しんさつ] する 病院[びょういん] に 、 患者[かんじゃ] が 集[あつ]まる 。|Patients flock to a hospital that also sees people at night.
+めまい や 吐[は]き気[け] の 症状[しょうじょう] が あれば 、 すぐ に 治療[ちりょう] を 。|If you have symptoms such as dizziness or nausea, get treatment straight away.
+@ In the kitchen
+卵[たまご] を 茹[ゆ]でる 時[とき] 、 酢[す] を 少[すこ]し 入[い]れる と いい 。|When you boil eggs, it helps to add a little vinegar.
+包丁[ほうちょう] も まな板[いた] も 使[つか]わない 料理[りょうり] の 本[ほん] だ 。|It's a cookbook that needs neither a knife nor a chopping board.
+魚[さかな] を 揚[あ]げる か 、 蒸[む]す か 。 店[みせ] に よって 違[ちが]う 。|Deep-fry the fish or steam it? It depends on the restaurant.
+味見[あじみ] を した 店長[てんちょう] が 、 全部[ぜんぶ] 食[た]べて しまった 。|The manager, tasting it, ate the lot.
+野菜[やさい] の 皮[かわ] を 刻[きざ]んで 、 ご飯[はん] と 一緒[いっしょ] に 炊[た]く 。|Chop the vegetable peelings and cook them with the rice.
+@ Food and taste
+暑[あつ]くて 食欲[しょくよく] が ない 日[ひ] は 、 冷凍[れいとう] の 果物[くだもの] を かじる 。|On days too hot for an appetite, nibble some frozen fruit.
+自炊[じすい] する 学生[がくせい] の ため に 、 一人分[ひとりぶん] の おかず を 売[う]る 。|They sell single portions of side dishes for students who cook for themselves.
+残[のこ]り物[もの] で 作[つく]った 大盛[おおも]り カレー が 、 一番[いちばん] 人気[にんき] だ 。|The extra-large curry made from leftovers is the most popular.
+缶詰[かんづめ] の 賞味期限[しょうみきげん] は 、 二十年[にじゅうねん] も 前[まえ] だった 。|The tin's best-before date was twenty years ago.
+新鮮[しんせん] な 魚[さかな] を ゆっくり 味[あじ]わう 。 塩辛[しおから]い もの は 少[すこ]し だけ 。|Enjoy fresh fish slowly, and only a little of anything salty.
+@ House and home
+日当[ひあ]たり の いい 部屋[へや] は 、 洗濯物[せんたくもの] を 干[ほ]す の に いい 。|A sunny room is good for drying washing.
+大家[おおや] さん が 毎朝[まいあさ] 、 ほうき で 道[みち] を 掃[は]いて いる 。|The landlord sweeps the street with a broom every morning.
+洗面所[せんめんじょ] の 蛇口[じゃぐち] から 、 なぜ か 温泉[おんせん] が 出[で]た 。|For some reason, hot-spring water came out of the bathroom tap.
+住宅[じゅうたく] の 調査[ちょうさ] で 、 一戸建[いっこだ]て より マンション が いい と いう 人[ひと] が 増[ふ]えた 。|In a housing survey, more people said they preferred a flat to a house.
+電球[でんきゅう] を 換[か]える 時[とき] は 、 階段[かいだん] の 手[て]すり を つかんで 。|Hold the banister when you change the light bulb.
+@ Money and shopping
+小銭[こぜに] だけ で 百万円[ひゃくまんえん] 貯金[ちょきん] した 子供[こども] が いる 。|There's a child who has saved a million yen in small change alone.
+お得[とく] な 弁当[べんとう] は 、 いつも 十時[じゅうじ] に は 売[う]り切[き]れ だ 。|The good-value lunches are always sold out by ten.
+支出[ししゅつ] を 書[か]く だけ で 、 借金[しゃっきん] が 減[へ]った 。|Simply writing down their spending brought the debt down.
+店[みせ] の 前[まえ] の 行列[ぎょうれつ] は 、 税金[ぜいきん] の 相談[そうだん] の 列[れつ] だった 。|The line outside the shop was for advice about taxes.
+贅沢[ぜいたく] を せず に 稼[かせ]いだ お金[かね] で 、 駅[えき] に 時計[とけい] を 贈[おく]った 。|With money they'd earned and never squandered, they gave the station a clock.
+@ Weather, land and water
+梅雨[つゆ] の 間[あいだ] は 湿度[しつど] が 高[たか]く 、 蒸[む]し暑[あつ]い 日[ひ] が 続[つづ]く 。|The rainy season is humid, with one muggy day after another.
+嵐[あらし] の 後[あと] 、 谷[たに] の 上[うえ] に 大[おお]きな 虹[にじ] が 出[で]た 。|After the storm, a great rainbow appeared over the valley.
+津波[つなみ] の 時[とき] は 、 岸[きし] から 離[はな]れて 高[たか]い 所[ところ] へ 。|If there's a tsunami, get away from the shore to high ground.
+宇宙[うちゅう] から 見[み]た 地球[ちきゅう] の 写真[しゃしん] で 、 滝[たき] を 探[さが]す 。|People are hunting for waterfalls in photos of the earth from space.
+雷[かみなり] が 大[おお]きな 岩[いわ] に 落[お]ちた が 、 けが人[にん] は いない 。|Lightning struck a large rock, but nobody was hurt.
+@ Plants, creatures and farms
+種[たね] を まいて 一週間[いっしゅうかん] で 、 小[ちい]さな 芽[め] が 出[で]た 。|A week after the seeds were sown, tiny shoots came up.
+田[た]んぼ に 来[く]る 昆虫[こんちゅう] を 、 子供[こども] たち が 調[しら]べた 。|Children studied the insects that come to the rice fields.
+犬[いぬ] が 吠[ほ]える と 、 猿[さる] が 山[やま] へ 帰[かえ]る 。 牧場[ぼくじょう] の 新[あたら]しい 係[かかり] だ 。|When the dog barks, the monkeys go back to the hills. It's the farm's new member of staff.
+尻尾[しっぽ] の 短[みじか]い 猫[ねこ] の 島[しま] が ある 。|There's an island of cats with short tails.
+植物[しょくぶつ] は 、 水[みず] を やり すぎて も 根[ね] が 弱[よわ]り 、 枯[か]れる 。|Give a plant too much water, and its roots weaken and it withers as well.
+@ City and transport
+渋滞[じゅうたい] の 道[みち] より 、 遠回[とおまわ]り の ほう が 早[はや]い こと も ある 。|The long way round is sometimes quicker than a jammed road.
+横断歩道[おうだんほどう] を 横切[よこぎ]る カモ=:ducks の 親子[おやこ] に 、 車[くるま] が 止[と]まった 。|Cars stopped for a family of ducks crossing at the crossing.
+都会[とかい] の 歩道[ほどう] に 、 小[ちい]さな 畑[はたけ] が できた 。|A tiny vegetable patch has been made on a city pavement.
+踏切[ふみきり] の 近[ちか]道[みち] は 危険[きけん] だ 。|Taking a short cut at a level crossing is dangerous.
+通学[つうがく] の 電車[でんしゃ] で 、 座席[ざせき] を 譲[ゆず]る 子供[こども] が 増[ふ]えた 。|More children are giving up their seats on the train to school.
+@ Going places
+時差[じさ] で 、 目的地[もくてきち] に 着[つ]いた の は 出発[しゅっぱつ] の 前[まえ] だった 。|Thanks to the time difference, they reached their destination before they'd left.
+駅[えき] から 徒歩[とほ] 三分[さんぷん]=:three minutes の 名所[めいしょ] だ が 、 迷子[まいご] が 多[おお]い 。|It's a famous sight three minutes' walk from the station, yet plenty of people get lost.
+旅費[りょひ] を 節約[せつやく] して 、 名物[めいぶつ] を 食[た]べる 日帰[ひがえ]り の 旅[たび] が 人気[にんき] だ 。|Day trips that save on travel costs to spend on the local speciality are popular.
+どこ も 満室[まんしつ] で 、 客[きゃく] は 駅[えき] に 宿泊[しゅくはく] した 。|Everywhere was full, so the guests stayed at the station.
+滞在[たいざい] の 記念[きねん] に 、 現地[げんち] の 言葉[ことば] を 一[ひと]つ 覚[おぼ]えて 帰[かえ]る 。|They go home having learned one local word as a souvenir of their stay.
+@ Study and knowledge
+毎日[まいにち] 単語[たんご] を 五[いつ]つ 暗記[あんき] する 。 学習[がくしゅう] は 少[すこ]しずつ が いい 。|Memorise five words a day. It's best to learn a little at a time.
+不合格[ふごうかく] だった 受験[じゅけん] の 経験[けいけん] が 、 論文[ろんぶん] に なった 。|The experience of failing an entrance exam became an academic paper.
+物理[ぶつり] の 解答[かいとう] に 猫[ねこ] の 絵[え] を 描[か]き 、 半分[はんぶん] の 点[てん] を もらった 。|They drew a cat as their answer in physics, and got half marks.
+奨学金[しょうがくきん] で 進学[しんがく] した 学者[がくしゃ] が 、 母校[ぼこう]=:old school に 参考書[さんこうしょ] を 贈[おく]った 。|A scholar who went to university on a scholarship gave study guides to their old school.
+@ Talking and media
+悪口[わるぐち] より 褒[ほ]め言葉[ことば] の ほう が 、 早[はや]く 伝[つた]わる と いう 。|They say compliments travel faster than insults.
+遅刻[ちこく] の 言[い]い訳[わけ] で 一番[いちばん] 多[おお]い 嘘[うそ] は 、「 電車[でんしゃ] が 遅[おく]れた 」 だ 。|The most common lie as an excuse for being late is "the train was late".
+祖母[そぼ] の 伝言[でんごん] を 録音[ろくおん] した テープ が 見[み]つかった 。|A tape of a message from Grandmother has been found.
+動画[どうが] の 編集[へんしゅう] を 、 七十歳[ななじゅっさい] から 始[はじ]めた 。|They took up video editing at seventy.
+言葉[ことば] は 通[つう]じなくて も 、 笑顔[えがお] は 通[つう]じる 。 文句[もんく] も 通[つう]じる 。|Even when words don't get through, a smile does. So does a complaint.
+@ Work and duties
+退職[たいしょく] した 上司[じょうし] が 、 若[わか]い 部下[ぶか] の 店[みせ] で 働[はたら]いて いる 。|A retired boss is working in the shop of someone who used to work for them.
+運転[うんてん] は 二時間[にじかん] ごと に 交代[こうたい] する 。|The drivers swap every two hours.
+契約書[けいやくしょ] は 、 必[かなら]ず 最後[さいご] まで 読[よ]む よう に 指示[しじ] して いる 。|They instruct people always to read a contract to the end.
+将来[しょうらい] なりたい 職業[しょくぎょう] の 一位[いちい] は 、 今年[ことし] も 駅員[えきいん] だった 。|Station worker was again this year's top choice of future career.
+失業[しつぎょう] 中[ちゅう] も 朝[あさ] は 早[はや]く 起[お]きる よう 努[つと]めた 、 と 彼[かれ] は 言[い]う 。|He says he made an effort to get up early even when he was out of work.
+@ Society and rules
+駅[えき] で の 花火[はなび] は 禁止[きんし] だ 。 罰金[ばっきん] は 五万円[ごまんえん] 。|Fireworks are forbidden at the station. The fine is fifty thousand yen.
+犯人[はんにん] を 捕[つか]まえた の は 、 買[か]い物[もの] 帰[がえ]り の おばあさん だった 。|It was an old lady on her way home from the shops who caught the culprit.
+災害[さいがい] の 時[とき] 、 どこ へ 避難[ひなん] する か 決[き]めて おこう 。|Decide now where you'll go if disaster strikes.
+政府[せいふ] は 、 被害[ひがい] を 受[う]けた 町[まち] を 助[たす]ける と 発表[はっぴょう] した 。|The government has announced that it will help the towns affected.
+許可[きょか] なく 撮影[さつえい] した 男[おとこ] は 、 逮捕[たいほ] されず 、 謝[あやま]って 帰[かえ]った 。|A man who filmed without permission wasn't arrested, but apologised and went home.
+@ Sport and winning
+決勝[けっしょう] は 引[ひ]き分[わ]け で 、 勝負[しょうぶ] は じゃんけん に なった 。|The final was a draw, so it was settled by rock, paper, scissors.
+毎朝[まいあさ] 階段[かいだん] で 鍛[きた]えた 体力[たいりょく] が 、 最後[さいご] に 役[やく] に 立[た]った 。|The stamina built up on the stairs every morning paid off at the end.
+代表[だいひょう] に 選[えら]ばれた 選手[せんしゅ] は 、 まだ 十四歳[じゅうよんさい] だ 。|The player chosen for the national side is only fourteen.
+引退[いんたい] する 試合[しあい] で 、 初[はじ]めて の 得点[とくてん] を 決[き]めた 。|They scored for the first time ever in their farewell match.
+一番[いちばん] 高[たか]く 跳[と]んだ の に 、 賞[しょう] は もらえなかった 。 実力[じつりょく] は みんな が 知[し]って いる 。|They jumped the highest, yet won no prize. Everyone knows how good they are.
+@ Shape, size and amount
+四角[しかく]い スイカ=:watermelon は 、 重[おも]さ が 六[ろく]キロ=:six kilos も ある 。|The square watermelon weighs as much as six kilos.
+この 島[しま] の 面積[めんせき] は 、 駅[えき] より 小[ちい]さい 。|This island has a smaller area than the station.
+巨大[きょだい] な たこ焼[や]き=:octopus ball が 、 平[たい]ら な 皿[さら] から 落[お]ちた 。|A gigantic octopus ball rolled off its flat plate.
+二人[ふたり] の 年齢[ねんれい] は 、 合計[ごうけい] で 二百歳[にひゃくさい] だ 。|Their ages add up to two hundred.
+雪[ゆき] の 日[ひ] は 、 電車[でんしゃ] の 速度[そくど] を 落[お]とす 。|On snowy days, trains lower their speed.
+@ Where exactly
+正面[しょうめん] の 入口[いりぐち] は 工事中[こうじちゅう] です 。 手前[てまえ] の ドア を お使[つか]い ください 。|The front entrance is being worked on. Please use the nearer door.
+町[まち] の 中央[ちゅうおう] に 、 大[おお]きな 木[き] が ある 。|There's a big tree in the centre of the town.
+地方[ちほう] へ 向[む]かう 電車[でんしゃ] に 、 本屋[ほんや] が できた 。|A bookshop has opened on a train bound for the country.
+山[やま] に 囲[かこ]まれた=囲む この 辺[あた]り は 、 星[ほし] が よく 見[み]える 。|Ringed by mountains, this area has a fine view of the stars.
+杖[つえ]=:walking stick の 先端[せんたん] で 、 正[ただ]しい 方向[ほうこう] を 示[しめ]した 。|They pointed out the right direction with the tip of a stick.
+@ Clothes and appearance
+面接[めんせつ] の 服装[ふくそう] は 、 地味[じみ] すぎて も よく ない 。|It's no good dressing too plainly for an interview, either.
+髭[ひげ] の 駅長[えきちょう] は 、 見[み]た目[め] より ずっと 若[わか]い 。|The bearded stationmaster is much younger than they look.
+派手[はで] な 柄[がら] の シャツ が 、 今年[ことし] は 上品[じょうひん] に 見[み]える 。|Loud-patterned shirts somehow look elegant this year.
+祖母[そぼ] が 縫[ぬ]った 服[ふく] の 襟[えり] に 、 小[ちい]さな 花[はな] が ある 。|There's a little flower on the collar of the clothes Grandmother sewed.
+靴[くつ] の ひも を 結[むす]ぶ 格好[かっこう] の まま 、 彼[かれ] は 寝[ね]て いた 。|He was asleep in the very position of tying his shoelaces.
+@ Loanwords with a twist
+マンション の 部屋[へや] に 、 コンセント が 一[ひと]つ も なかった 。|The flat didn't have a single power socket.
+「 サービス です 」 と 言[い]われて 、 ケーキ を 無料[むりょう] で もらった 。|"It's on the house," they were told, and got a free cake.
+クレーム を 言[い]う 客[きゃく] に も 、 マナー が 必要[ひつよう] だ 。|Customers with complaints need manners, too.
+朝[あさ] から テンション が 高[たか]い 社員[しゃいん] は 、 ストレス が 少[すく]ない そう だ 。|Staff who are in high spirits from the morning are said to have less stress.
+試験[しけん] の カンニング を 見[み]つける ユニーク な アイデア が 、 アンケート で 集[あつ]まった 。|A survey brought in some unusual ideas for catching people who cheat in exams.
+キャンセル が 出[で]て 、 明日[あした] の グループ に 入[はい]る チャンス だ 。|Someone's cancelled, so it's your chance to join tomorrow's group.
+@ Set phrases with ki and the body
+財布[さいふ] が ない こと に 気[き]がついた=気がつく の は 、 電車[でんしゃ] の 中[なか] だった 。|It was on the train that they noticed their wallet was missing.
+この 店[みせ] の パン が 気[き]に入[い]って=気に入る 、 隣[となり] に 引[ひ]っ越[こ]した 人[ひと] も いる 。|One person liked this shop's bread so much that they moved in next door.
+顔[かお]が広[ひろ]い 市長[しちょう] だ が 、 口[くち]が堅[かた]い ので 信頼[しんらい] されて いる 。|The mayor knows everyone, but is trusted for being able to keep a secret.
+忙[いそが]しくて 目[め]が回[まわ]る 日[ひ] も 、 仕事[しごと] の 手[て]を抜[ぬ]かない=手を抜く 。|Even on days so busy their head spins, they never cut corners.
+人[ひと] の 仕事[しごと] に 口[くち]を出[だ]す と 、 腹[はら]が立[た]つ 人[ひと] も いる 。|Some people get angry if you interfere in their work.
+隣[となり] の 音[おと] が 気[き]になる 時[とき] は 、 足[あし] の 音[おと] に も 気[き]をつけよう=気をつける 。|If next door's noise bothers you, be careful about your own footsteps, too.
+@ Describing: finer adjectives
+単純[たんじゅん] な 遊[あそ]び だ が 、 大人[おとな] も 夢中[むちゅう] に なる 。|It's a simple game, but adults get hooked on it, too.
+朝[あさ] の 光[ひかり] が 眩[まぶ]しく 、 奇妙[きみょう] な 影[かげ] が 見[み]えた 。|The morning light was dazzling, and there was a strange shadow.
+騒[さわ]がしい 店[みせ] を 出[で]る と 、 可哀想[かわいそう] な 声[こえ] で 猫[ねこ] が 鳴[な]いて いた 。|Outside the noisy shop, a cat was crying pitifully.
+平凡[へいぼん] な 一日[いちにち] が 、 一番[いちばん] いい 思[おも]い出[で] に なる こと も ある 。|An ordinary day sometimes turns into your best memory.

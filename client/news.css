@@ -11,3 +11,5 @@
 /* Small screens: one answer to a row, and once you've picked, yours gets the room. */
 @media(max-width:560px){.askq .opts,.stage[data-fit] .askq .opts{grid-template-columns:minmax(0,1fr)!important}.ntopics{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:6px}.ntopics .btn{padding-inline:4px;font-size:.95rem}}
 .stage[data-fit="4"] .ntalk .cue,.stage:is([data-fit="3"],[data-fit="4"]) .ntalk.answered :is(.cue,.opt:not(.ok)){display:none}.stage[data-fit="4"] .ntalk .opt{font-size:1rem;line-height:1.6;padding-block:4px}.stage[data-fit="4"] .ntalk .said .sentence{font-size:1.05rem;line-height:1.7}
+.nbriefs{list-style:none;margin:0;padding:0}.nbriefs li{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;align-items:start;padding:10px 0;border-top:1px solid var(--edge)}.nbriefs li:first-child{border-top:0}.nbriefs .sentence{margin:0;font-size:1.2rem;line-height:2.1}
+@media(max-height:620px){.bgap.answered :is(.cue,.opt:not(.ok)){display:none}.bgap .ngap{font-size:1.15rem;line-height:1.85}}

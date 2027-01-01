@@ -5,6 +5,7 @@ import { parseTokens, plain } from './text.js';
 import { mike } from './mascot.js';
 import { frame } from './art.js';
 import { sfx } from './sound.js';
+import { briefShelves } from './briefs.js';
 import { canTalk, sayThis } from './speak.js';
 import { LEVELS, spoken, heard, finished, quiz, choose, verdict, theEnd, shelves, modeFor, roleOf, J } from './talks.js';
 const SIGN = { Food: '食', Trains: '車', Seasons: '季', Animals: '動', Work: '働', Technology: '機', 'Our town': '町', Language: '語' };
@@ -75,6 +76,6 @@ export function playNews(id) {
 const tile = t => h('a.tile.talktile.ntile', { href: '#/news/' + t.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, heard(t.id) ? '✓' : SIGN[t.topic]), h('span', h('strong', { lang: 'ja' }, plain(t.title)), h('span', t.en), h('small', [t.topic, heard(t.id) > 0 && 'Read'].filter(Boolean).join(' · '))));
 // By level, or one topic all the way from N5 to N1.
 export function newsShelves() {
-  const box = h('div'), topics = Object.keys(SIGN), show = topic => { bs.forEach(b => b.setAttribute('aria-pressed', String(b.topic === topic))); fill(box, topic ? h('div.tiles', news().filter(t => t.topic === topic).map(t => { const el = tile(t); el.querySelector('small').prepend(t.level + ' · '); return el; })) : shelves(news(), tile, 'read')); };
-  const bs = ['', ...topics].map(x => { const b = h('button.btn.quiet', { onclick: () => show(x) }, x || 'By level'); b.topic = x; return b; }); show(''); return [h('div.row.ntopics', { role: 'group', 'aria-label': 'Topics' }, bs), box];
+  const box = h('div'), topics = Object.keys(SIGN), show = topic => { bs.forEach(b => b.setAttribute('aria-pressed', String(b.topic === topic))); fill(box, topic === 'In brief' ? [h('p.muted', 'A few short items for each stop from N3 up, using that stop\'s own words.'), briefShelves()] : topic ? h('div.tiles', news().filter(t => t.topic === topic).map(t => { const el = tile(t); el.querySelector('small').prepend(t.level + ' · '); return el; })) : shelves(news(), tile, 'read')); };
+  const bs = ['', 'In brief', ...topics].map(x => { const b = h('button.btn.quiet', { onclick: () => show(x) }, x || 'By level'); b.topic = x; return b; }); show(''); return [h('div.row.ntopics', { role: 'group', 'aria-label': 'Topics' }, bs), box];
 }

@@ -13,7 +13,7 @@ test('there is a conversation for every stop from N5 to N1', () => {
   assert.deepEqual(talks.filter(t => !stops.has(t.stop)).map(t => t.id), []);
   for (const s of c.stations.filter(s => LEVELS.includes(s.line))) assert.equal(talks.filter(t => t.stop === `${s.line}/${s.name}`).length, 1, s.name);
   assert.deepEqual(LEVELS.filter(l => radio.filter(t => t.level === l).length < (l > 'N3' ? 6 : 8)), []);
-  assert.equal(new Set(spokenIds(c)).size, all.length + c.spoken.news.length); assert.deepEqual(spokenIds({}), []);
+  assert.equal(new Set(spokenIds(c)).size, all.length + c.spoken.news.length + c.spoken.briefs.length); assert.deepEqual(spokenIds({}), []);
 });
 test('every speaker has a voice, and no two people in one conversation share it', () => {
   const clash = []; for (const t of all) { const v = [...new Set(t.lines.map(l => l.who))].map(w => { assert.ok(CAST[people[w].voice], w); return people[w].voice; }); if (new Set(v).size < v.length) clash.push(t.id); } assert.deepEqual(clash, []);
