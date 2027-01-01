@@ -31,7 +31,7 @@ let buying = false;
 export async function buy(x) {
   if (buying) return false; buying = true; const had = owns(x.id);
   try { const r = await api('buy', { id: x.id }); S.data.wallet = r.wallet; S.settings = r.settings; syncPill(); if (!had) toast(`${x.name} is yours!`); return true; }
-  catch (e) { toast(e.status ? e.message : 'You need to be online to use the shop. Try again once you\'re connected.'); return false; } finally { buying = false; }
+  catch (e) { toast(e.status ? e.message : had || x.price === 0 ? 'You need to be online to change that. Try again once you\'re connected.' : 'You need to be online to use the shop. Try again once you\'re connected.'); return false; } finally { buying = false; }
 }
 // Everything about one thing. acts: more buttons for where it was opened from, as functions that get close().
 export function thingSheet(x, { acts = [], after } = {}) {

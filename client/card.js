@@ -155,7 +155,7 @@ export function cardPage() {
       const w = S.data.wallet, got = w.points - w0.points, stop = MILESTONES.find(m => m.days > n0 && m.days <= streak()), gift = stop?.gift && thing(stop.gift);
       navigator.vibrate?.(25); box.classList.add('lit', 'beeping'); mood = stop ? 'proud' : 'conductor'; if (gateBits(S.settings.gate)) { const fx = h('div.gate-fx', { 'aria-hidden': 'true' }); fx.innerHTML = gateBits(S.settings.gate); box.append(fx); } c.querySelector('.ic-cat').replaceChildren(mike(mood, 88)); line.textContent = 'Beep! Have a good trip.'; read.textContent = `+${got}`; countUp(w0.points, w.points, [c.querySelector('.ic-pts')]); syncPill(); setTimeout(() => speak('いってらっしゃい'), 450);
       news = stop ? `${stop.name}! +${stop.points} pt${gift ? `, and the ${gift.name} is yours. Find it in the shop below.` : ' for reaching this stop.'}` : `+${got} points on your card. You've studied for ${days(streak())} now.`;
-      await wait(still() ? 900 : 950); box.classList.remove('go'); await wait(still() ? 0 : 650);
+      await wait(still() ? 900 : 950); box.classList.remove('go'); await wait(still() ? 0 : gateBits(S.settings.gate) ? 1300 : 650);
       const mine = document.activeElement === btn || [page, document.body].includes(document.activeElement); render(); if (mine && page.isConnected) page.querySelector('.lead')?.focus({ preventScroll: true });
     };
     const btn = h('button.btn.quiet.wide', { onclick: () => go(false) }, 'Tap in without dragging'), away = gap(); draggable(c, reader, go); c.classList.add('ready');
