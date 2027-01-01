@@ -71,6 +71,10 @@ const town = MANGA.find(m => m.id === 'm-l-yuki').panels.map(x => draw(x)).join(
   put.length = 0; diorama('N5'); const [, w, tall] = put.join('').match(/dio-clouds" viewBox="0 0 (\d+) (\d+)"/); assert.ok(w / tall > 5120 / 110);
   // A red cross may only be used by the Red Cross, in Japan as elsewhere.
   assert.ok(!/<rect x="145" y="82"[^>]*fill="#D9483B"/.test(art.frame('clinic-room', { weather: 'sun', place: {} })));
+  // Mike's picture is copied into the views beside super-wide screens, and keeps the round line ends, or the tail is cut off square.
+  const { readFileSync } = await import('node:fs'); assert.match(readFileSync(new URL('../client/sides.js', import.meta.url), 'utf8'), /stroke-linecap="round" stroke-linejoin="round"[^>]*>\$\{mike\('wave'/);
+  // The station's sign starts at the very top of the picture, with no strip of sky above it.
+  for (const name of ['station-gate', 'station-exit']) assert.match(art.frame(name, { weather: 'sun', place: {} }), /viewBox="0 40 400 /);
   // Chopsticks are never stood up in rice: that's only done at a funeral.
   const { stampArt } = await import('../client/stamps.js'); assert.ok(!stampArt('a-manners', 'chopsticks').includes('M-9 12L5-14'));
 });
