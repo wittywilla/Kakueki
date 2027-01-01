@@ -155,7 +155,7 @@ export function dayPlan(date, extras = []) {
     for (const [p, s] of list.sort(() => q.r() - .5)) for (const side of q.r() < .5 ? [-60, 60] : [60, -60]) {
       const to = { x: s.x + side, y: Math.max(342, s.y + 2), at: s.at }, w = t + walkTime(q.id, q, to); if (w > s.to - .6 || !free(to, w, w + 4, q.id)) continue;
       const end = Math.min(until, w + between(q.r, 1.2, 4), (p.plan[0]?.at ?? END) + .5); if (end < w + .6) continue;
-      if (!free(s, s.from, end, p.id)) continue; const b = booked.findLast(b => b.id === p.id && b.x === s.x && b.from === s.from); walk(q, to, t); stay(q, 'chat', w, end, { with: p.id });
+      if (!free(s, s.from, end, p.id)) continue; const b = booked[booked.findLastIndex(b => b.id === p.id && b.x === s.x && b.from === s.from)]; walk(q, to, t); stay(q, 'chat', w, end, { with: p.id });
       q.met[p.id] = p.met[q.id] = t; s.to = w; if (b) b.to = w; Object.assign(p, { free: w }); stay(p, 'chat', w, end, { with: q.id, was: s.do, food: s.food }); return true;
     } return false;
   }
