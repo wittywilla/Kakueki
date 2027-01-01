@@ -3,11 +3,12 @@ import { review } from './server/fsrs.js';
 import { progress } from './server/progress.js';
 import { grade, strip } from './server/exam.js';
 import { LEVELS } from './server/content.js';
-import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
+import { SHOP, WORN, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
 import { readBackup, FORMAT } from './backup.js';
 import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
+import { earnedBy, tallyOf, tidyRoom } from '../room-rules.js';
 const DAY = 86400000;
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number' };
@@ -37,6 +38,12 @@ export function createStudy({ course, about, file, store }) {
   const tapIn = (d, day) => { credit(d, 'tap:' + day, EARN.tap); rewards(d); };
   const scenes = d => { const o = {}; for (const r of d.rows('scenes')) (o[r.id] ??= {})[r.ending] = r.times; return o; };
 
+  // My Room: what's been earned, and how everything is arranged. server/rooms.js does the same.
+  const k = course.rooms, counted = { byId: content.byId, stations: k.stations.map(([line, items]) => ({ line, items: items.map(n => course.items[n].id) })), journeys: course.journeys.map((id, n) => ({ id, kind: k.kinds[n] })), quests: new Set(k.quests), talks: new Set(k.talks) }, free = new Set(SHOP.filter(x => x.price === 0).map(x => x.id));
+  const tally = d => tallyOf({ cards: d.rows('cards'), journeys: d.rows('journeys').map(j => j.id), scenes: d.rows('scenes'), exams: d.rows('exams').length, writing: d.rows('writing').length, answers: d.count, days: d.rows('wallet').filter(r => r.key.startsWith('tap:')).length }, counted);
+  const rooms = d => d.rows('rooms').sort((a, b) => (a.place < b.place ? -1 : 1)).map(({ place, name, look, things, ts }) => ({ place, name, look, things, ts }));
+  const keep = (d, body, ts) => { const owned = new Set(wallet(d).owned), r = tidyRoom(body, id => free.has(id) || owned.has(id)); if (r && ts >= (d.get('rooms', r.place)?.ts || 0)) d.put('rooms', { ...r, ts }); return !!r; };
+
   // A new version of the app may have renamed things. Where both names have a history, the stronger memory stays.
   async function carry(d) {
     for (const [a, b] of moves) {
@@ -52,7 +59,7 @@ export function createStudy({ course, about, file, store }) {
     async state(d) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
-        now, user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
+        now, user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), rooms: rooms(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
         reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), courseError: null,
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
         exams: d.rows('exams').sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo,
@@ -60,7 +67,7 @@ export function createStudy({ course, about, file, store }) {
     },
     // The same file a server gives, plus the wallet, which here has no other copy.
     async export(d) {
-      return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), writing: d.rows('writing'), express: d.rows('express'), wallet: d.rows('wallet') };
+      return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), writing: d.rows('writing'), express: d.rows('express'), rooms: rooms(d), wallet: d.rows('wallet') };
     },
   };
   const writes = {
@@ -101,9 +108,12 @@ export function createStudy({ course, about, file, store }) {
     buy(d, body) {
       const thing = SHOP.find(x => x.id === body.id), w = wallet(d); if (!thing) throw new Fail(404, 'That is not in the shop.'); const mine = w.owned.includes(thing.id);
       if (thing.days && !mine) throw new Fail(400, `You'll get this after studying for ${thing.days} days.`);
+      if (thing.earn && !mine) throw new Fail(400, 'This one is earned, so it can\'t be bought.');
       if (!mine && thing.price) { if (w.points < thing.price) throw new Fail(400, `You need ${thing.price - w.points} more points.`); credit(d, 'buy:' + thing.id, -thing.price); }
-      d.set('settings', { ...d.settings, [thing.type]: thing.id }); return { wallet: wallet(d), settings: d.settings };
+      if (WORN.includes(thing.type)) d.set('settings', { ...d.settings, [thing.type]: thing.id }); return { wallet: wallet(d), settings: d.settings };
     },
+    gifts(d) { const y = tally(d), fresh = earnedBy(y).filter(id => { const isNew = !d.get('wallet', 'gift:' + id); credit(d, 'gift:' + id, 0); return isNew; }); return { fresh, tally: y, wallet: wallet(d) }; },
+    room(d, body) { const now = Date.now(); if (!keep(d, body, Math.min(now, Number.isFinite(body.ts) && body.ts > 0 ? Math.round(body.ts) : now))) throw new Fail(400, 'There\'s no such place.'); return { rooms: rooms(d) }; },
     settings(d, body) { d.set('settings', { ...d.settings, ...Object.fromEntries(allowed(body)) }); return d.settings; },
     journeys(d, body) {
       if (!stories.has(body.id)) throw new Fail(404, 'No such story.'); const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0)), j = d.get('journeys', body.id), better = !j || best * Math.max(j.total, 1) >= j.best * Math.max(total, 1);
@@ -111,10 +121,12 @@ export function createStudy({ course, about, file, store }) {
     },
     // Takes the place of everything that's here. Anything wrong with the file stops it before the first change.
     async restore(d, _, __, got) {
-      const worn = {}; d.clear(); for (const [n, rows] of Object.entries(got.rows)) for (const r of rows) d.put(n, r);
+      const worn = {}; d.clear(); for (const [n, rows] of Object.entries(got.rows)) if (n !== 'rooms') for (const r of rows) d.put(n, r);
       if (!got.wallet) { for (const day of got.days) credit(d, 'tap:' + day, EARN.tap); for (const day of got.goals) credit(d, 'goal:' + day, GOAL_POINTS); for (const r of got.rows.scenes) if (r.id !== 'express') credit(d, `scene:${r.id}:${r.ending}`, EARN.ending); for (const r of got.rows.express) TIERS.slice(0, r.tier + 1).forEach(t => credit(d, `express:${r.scope}:${t.id}`, t.points * (r.scope.startsWith('line:') ? LINE_TIMES : 1))); rewards(d); }
-      const { owned } = wallet(d); for (const x of SHOP) if (got.settings[x.type] === x.id && (x.price === 0 || owned.includes(x.id))) worn[x.type] = x.id;
-      d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); await carry(d); d.set('course', course.etag); return { ok: true };
+      // What was earned is counted again, so a file from a server, which has no wallet, still fills the room with everything but what was bought.
+      await carry(d); writes.gifts(d); for (const r of got.rows.rooms) keep(d, r, r.ts);
+      const { owned } = wallet(d); for (const x of SHOP) if (WORN.includes(x.type) && got.settings[x.type] === x.id && (x.price === 0 || owned.includes(x.id))) worn[x.type] = x.id;
+      d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); d.set('course', course.etag); return { ok: true };
     },
   };
   const fixed = {

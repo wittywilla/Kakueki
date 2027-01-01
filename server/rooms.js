@@ -1,0 +1,26 @@
+// My Room on the server: what's been earned, and how everything is arranged. The rules are in client/room-rules.js, shared with the phone app.
+// Nobody can give themselves anything here. A gift comes only from counting what's saved, and an arrangement keeps only what its owner owns.
+import { SHOP } from '../client/shop.js';
+import { earnedBy, tallyOf, tidyRoom } from '../client/room-rules.js';
+
+export function createRooms({ sql, wallet, credit, course, spoken, quests }) {
+  const count = (s, u) => sql(s).get(u).n, free = new Set(SHOP.filter(x => x.price === 0).map(x => x.id)), questIds = new Set(quests.map(q => q.id)); let talks = null, from = null;
+  function tally(u) {
+    const c = course(); if (from !== c) { from = c; talks = new Set(spoken()); }
+    return tallyOf({
+      cards: sql('SELECT item, skill FROM cards WHERE user=?').all(u), journeys: sql('SELECT id FROM journeys WHERE user=?').all(u).map(j => j.id), scenes: sql('SELECT id, ending FROM scenes WHERE user=?').all(u), exams: count('SELECT count(*) n FROM exams WHERE user=?', u),
+      writing: count('SELECT count(*) n FROM writing WHERE user=?', u), answers: count('SELECT count(*) n FROM reviews WHERE user=?', u), days: count("SELECT count(*) n FROM wallet WHERE user=? AND key>='tap:' AND key<'tap;'", u),
+    }, { byId: c.byId, stations: c.stations, journeys: c.journeys, quests: questIds, talks });
+  }
+  const all = u => sql('SELECT place, name, look, things, ts FROM rooms WHERE user=? ORDER BY place').all(u).map(r => ({ place: r.place, name: r.name, look: JSON.parse(r.look), things: JSON.parse(r.things), ts: r.ts }));
+  return {
+    tally, all,
+    // Saves everything that's been earned and isn't saved yet. What's been given stays, whatever happens to the count later.
+    grant(u) { const y = tally(u), fresh = earnedBy(y).filter(id => credit(u, 'gift:' + id, 0) > 0); return { fresh, tally: y }; },
+    // The newest arrangement wins, as with handwriting. One that arrives late changes nothing.
+    save(u, body, now) {
+      const owned = new Set(wallet(u).owned), r = tidyRoom(body, id => free.has(id) || owned.has(id)); if (!r) return false; const ts = Math.min(now, Number.isFinite(body.ts) && body.ts > 0 ? Math.round(body.ts) : now);
+      sql('INSERT INTO rooms VALUES(?,?,?,?,?,?) ON CONFLICT DO UPDATE SET name=excluded.name, look=excluded.look, things=excluded.things, ts=excluded.ts WHERE excluded.ts>=rooms.ts').run(u, r.place, r.name, JSON.stringify(r.look), JSON.stringify(r.things), ts); return true;
+    },
+  };
+}

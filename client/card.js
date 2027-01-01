@@ -86,7 +86,7 @@ function countUp(from, to, els, ms = 800) {
   requestAnimationFrame(step); setTimeout(() => show(to), ms + 60); // a hidden tab gets no frames
 }
 // The points pill in the page header belongs to app.js; this keeps it true after a tap or a purchase.
-const syncPill = () => { const p = $app().querySelector('.pts'), n = S.data.wallet.points; if (p) { p.lastChild.textContent = n.toLocaleString() + ' pt'; p.setAttribute('aria-label', `IC card, ${n} points`); } };
+export const syncPill = () => { const p = $app().querySelector('.pts'), n = S.data.wallet.points; if (p) { p.lastChild.textContent = n.toLocaleString() + ' pt'; p.setAttribute('aria-label', `IC card, ${n} points`); } };
 
 function giftLine() {
   const n = streak(), next = MILESTONES.find(m => m.days > n), stops = [];

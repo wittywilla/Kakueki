@@ -24,7 +24,8 @@ import { grade, strip } from './exam.js';
 import * as express from '../client/express-host.js';
 import { MANGA } from '../client/manga-data.js';
 import { QUESTS } from '../client/quests.js';
-import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
+import { SHOP, WORN, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
+import { createRooms } from './rooms.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '..'), CLIENT = join(ROOT, 'client');
 const VERSION = JSON.parse(readFileSync(join(ROOT, 'package.json'), 'utf8')).version, DAY = 86400000;
@@ -59,7 +60,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const q = {}; const sql = s => (q[s] ??= db.prepare(s));
   const tx = fn => { db.exec('BEGIN IMMEDIATE'); try { const r = fn(); db.exec('COMMIT'); return r; } catch (e) { db.exec('ROLLBACK'); throw e; } };
   const digest = t => createHash('sha256').update(t).digest('hex');
-  const accounts = createAccounts({ sql, tx, Fail });
+  const accounts = createAccounts({ sql, tx, Fail }), rooms = createRooms({ sql, wallet: u => wallet(u), credit: (...a) => credit(...a), course: () => content, spoken: () => spokenIds(content), quests: QUESTS });
   // Browsers share cookies between ports, so the port keeps two copies on one computer from signing each other out.
   const cookie = (res, v, age) => `kakueki_${res.req.socket.localPort}=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${secureCookie ? '; Secure' : ''}`;
   const signIn = (user, res) => {
@@ -93,7 +94,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     const seen = sql("SELECT count(*) n, sum(rating>1) ok FROM reviews WHERE user=? AND ts>? AND gap>=1").get(user.id, since);
     return {
       now, user: { name: user.name, owner: !!admin?.isOwner(user), desktop: process.env.KAKUEKI_DESKTOP === '1' }, settings: JSON.parse(user.settings), cards, progress: progress(content, cards, now),
-      wallet: wallet(user.id),
+      wallet: wallet(user.id), rooms: rooms.all(user.id),
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
       journeys: Object.fromEntries(sql('SELECT * FROM journeys WHERE user=?').all(user.id).map(j => [j.id, { best: j.best, total: j.total, times: j.times }])),
@@ -191,10 +192,14 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     'POST /api/buy': ({ user, body }) => tx(() => {
       const thing = SHOP.find(x => x.id === body.id), w = wallet(user.id); if (!thing) throw new Fail(404, 'That is not in the shop.');
       if (thing.days && !w.owned.includes(thing.id)) throw new Fail(400, `You'll get this after studying for ${thing.days} days.`);
+      if (thing.earn && !w.owned.includes(thing.id)) throw new Fail(400, 'This one is earned, so it can\'t be bought.');
       if (!w.owned.includes(thing.id) && thing.price) { if (w.points < thing.price) throw new Fail(400, `You need ${thing.price - w.points} more points.`); sql('INSERT INTO wallet VALUES(?,?,?,?)').run(user.id, 'buy:' + thing.id, -thing.price, Date.now()); }
-      const set = { ...JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings), [thing.type]: thing.id };
+      const set = { ...JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings), ...(WORN.includes(thing.type) && { [thing.type]: thing.id }) };
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); return { wallet: wallet(user.id), settings: set };
     }),
+    // My Room: what's been earned so far, and where everything stands.
+    'POST /api/gifts': ({ user }) => tx(() => ({ ...rooms.grant(user.id), wallet: wallet(user.id) })),
+    'POST /api/room': ({ user, body }) => tx(() => { if (!rooms.save(user.id, body, Date.now())) throw new Fail(400, 'There\'s no such place.'); return { rooms: rooms.all(user.id) }; }),
     'POST /api/settings': ({ user, body }) => {
       const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number' };
       for (const [k, v] of Object.entries(body)) if (ok[k] === typeof v && String(v).length < 200) cur[k] = v;
@@ -231,7 +236,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     'GET /api/export': ({ user, res }) => {
       res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"');
-      return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id) };
+      return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id), rooms: rooms.all(user.id) };
     },
   };
   const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/salt', 'POST /api/recover', 'POST /api/login', 'POST /api/logout']);

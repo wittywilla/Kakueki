@@ -1,0 +1,61 @@
+// The collection: everything there is, what someone has, and what the rest costs or how it's earned. Also the card for one thing, with its word, its story and something to do with it.
+import { h, add, fill, S, api, toast, sheet, speak, sayBtn } from './core.js';
+import { segments, plain } from './text.js';
+import { SHOP, EARN } from './shop.js';
+import { thingOf, GROUPS, THEMES } from './things.js';
+import { howEarned, reached } from './room-rules.js';
+import { loadArt, picture, seasonNow } from './room-scene.js';
+import { roomSound } from './room-sound.js';
+import { syncPill } from './card.js';
+
+export const owns = id => { const x = thingOf(id) || SHOP.find(s => s.id === id); return !!x && (x.price === 0 || S.data.wallet.owned.includes(id)); };
+let tally = null; export const fresh = new Set();
+// Works out what's been earned. Offline it simply waits for the next time.
+export async function gifts() { try { const r = await api('gifts', {}); S.data.wallet = r.wallet; tally = r.tally; r.fresh.forEach(id => fresh.add(id)); return r.fresh; } catch { return []; } }
+// Names and sentences always show their readings here: they're what the page is for.
+export const ruby = src => h('span', { lang: 'ja' }, src.split(' ').map(w => h('span.nb', segments(w).map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t)))));
+const said = src => plain(src);
+const short = n => n.toLocaleString('en');
+
+export function costLine(x) {
+  if (owns(x.id)) return 'Yours'; if (x.days) return `A gift for ${x.days} days of study`; if (!x.earn) return `${short(x.price)} pt`;
+  const n = x.earn.n || 1, at = tally ? reached(x.earn, tally) : 0; return h('span', howEarned(x.earn), n > 1 && tally && h('span.cl-bar', { role: 'img', 'aria-label': `${short(at)} of ${short(n)}` }, h('i', { style: `width:${100 * at / n}%` })));
+}
+let buying = false;
+// One press buys once, however fast someone taps. The server makes sure of it too.
+export async function buy(x) {
+  if (buying) return false; buying = true; const had = owns(x.id);
+  try { const r = await api('buy', { id: x.id }); S.data.wallet = r.wallet; S.settings = r.settings; syncPill(); if (!had) toast(`${x.name} is yours!`); return true; }
+  catch (e) { toast(e.status ? e.message : 'You need to be online to use the shop. Try again once you\'re connected.'); return false; } finally { buying = false; }
+}
+// Everything about one thing. acts: more buttons for where it was opened from, as functions that get close().
+export function thingSheet(x, { acts = [], after } = {}) {
+  let close; const box = h('div.cl-one');
+  const draw = () => {
+    const mine = owns(x.id), need = (x.price || 0) - S.data.wallet.points, pic = picture(x.id, 'cl-big');
+    fill(box, pic, h('h2.cl-name', ruby(x.ja), sayBtn(said(x.ja), `Hear ${x.name} in Japanese`)), h('p.cl-en', x.name, x.rare && h('span.cl-rare', 'Rare')), h('p', x.note), x.ex && h('div.example', h('p', ruby(x.ex[0])), h('p.muted', x.ex[1]), sayBtn(said(x.ex[0]), 'Play the sentence')),
+      h('div.cl-acts', x.sound && mine && h('button.btn.wide', { type: 'button', onclick: () => { roomSound(x.sound); pic.classList.remove('ring'); void pic.offsetWidth; pic.classList.add('ring'); } }, 'Hear what it sounds like'), acts.map(f => f(() => close(), mine)),
+        mine ? null : x.price > 0 ? (need > 0 ? h('p.look', `${short(x.price)} pt. You need ${short(need)} more, which is about ${short(Math.ceil(need / EARN.answer))} answers. It'll always be here.`) : [h('p.look', `You have ${short(S.data.wallet.points)} points.`), h('button.btn.main.wide', { type: 'button', 'data-lock-hint': 'spend', onclick: async e => { e.currentTarget.disabled = true; await buy(x); draw(); box.querySelector('.btn')?.focus(); after?.(x); } }, `Get it for ${short(x.price)} pt`)]) : h('p.look', costLine(x), '. There\'s no time limit.')));
+  };
+  loadArt([x.id]).catch(() => {}).then(() => { draw(); close = sheet(x.name, box); fresh.delete(x.id); }); return box;
+}
+
+// ---- the page ----
+const VIEWS = [['all', 'Everything'], ['reach', 'In reach'], ['mine', 'Yours']];
+let show = 'all';
+export async function collectPage(page, part) {
+  page.classList.add('collect'); add(page, h('a.backlink', { href: '#/room' }, 'My Room'), h('h1', 'Collection')); const lead = h('p.cl-lead'), tabs = h('div.cl-tabs', { role: 'group', 'aria-label': 'Show' }), jump = h('nav.cl-jump', { 'aria-label': 'Sections' }), out = h('div.cl-out'); add(page, lead, tabs, jump, out);
+  const got = gifts(), all = SHOP.filter(x => x.ja), now = seasonNow(), sections = [{ id: 'season', name: { spring: 'Good for spring', summer: 'Good for summer', autumn: 'Good for autumn', winter: 'Good for winter' }[now], about: 'They suit the season outside, and you can get them all year.', has: x => x.season === now }, ...THEMES.map(t => ({ ...t, has: x => x.type === 'room' && x.theme === t.id })), ...GROUPS.map(g => ({ ...g, has: x => g.types.includes(x.type) }))];
+  const wants = x => show === 'all' || (show === 'mine' ? owns(x.id) : !owns(x.id) && x.price > 0 && x.price <= S.data.wallet.points);
+  const tile = x => { const mine = owns(x.id), slot = h('span.cl-slot'), b = h('button.cl-tile', { type: 'button', 'data-id': x.id, class: 'cl-tile' + (mine ? ' mine' : ''), onclick: () => thingSheet(x, { after: () => draw(x.id) }) }, slot, h('strong', ruby(x.ja)), h('span', x.name), h('small', costLine(x)), fresh.has(x.id) && h('span.cl-new', 'New'), x.rare && h('span.cl-rare', 'Rare')); b.pic = slot; return b; };
+  // Pictures are fetched a section at a time, as each one comes near.
+  const eye = new IntersectionObserver(es => es.filter(e => e.isIntersecting).forEach(({ target: el }) => { eye.unobserve(el); const tiles = [...el.querySelectorAll('.cl-tile')]; loadArt(tiles.map(t => t.dataset.id)).then(() => tiles.forEach(t => fill(t.pic, picture(t.dataset.id)))).catch(() => {}); }), { rootMargin: '500px' });
+  function draw(focus) {
+    const n = all.filter(x => owns(x.id)).length; fill(lead, `You have ${n} of ${all.length} things. They're all earned by studying, and nothing here ever runs out or goes away.`); fill(tabs, VIEWS.map(([k, t]) => h('button.chip', { type: 'button', 'aria-pressed': String(k === show), onclick: () => { show = k; draw(); } }, t)));
+    const secs = sections.map(s => ({ ...s, list: all.filter(x => s.has(x) && wants(x)) })).filter(s => s.list.length); fill(jump, secs.map(s => h('a', { href: '#/room/things/' + s.id, onclick: e => { e.preventDefault(); const el = document.getElementById('cl-' + s.id); el.scrollIntoView({ block: 'start' }); el.querySelector('h2').focus({ preventScroll: true }); } }, s.name)));
+    eye.disconnect(); fill(out, secs.length ? secs.map(s => { const have = all.filter(x => s.has(x)), el = h('section', { id: 'cl-' + s.id }, h('h2', { tabindex: -1 }, s.name, h('small', ` ${have.filter(x => owns(x.id)).length} of ${have.length}`)), s.about && h('p.muted', s.about), h('div.cl-grid', s.list.map(tile))); eye.observe(el); return el; }) : h('p.nothing', show === 'mine' ? 'Nothing yet.' : 'Nothing in reach just now. A lesson or two will change that.'));
+    if (focus) out.querySelector(`[data-id="${focus}"]`)?.focus({ preventScroll: true });
+  }
+  draw(); await got; if (!page.isConnected) return; draw(); if (part) document.getElementById('cl-' + part)?.scrollIntoView({ block: 'start' });
+}
+export { said };
