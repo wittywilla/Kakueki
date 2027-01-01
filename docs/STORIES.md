@@ -44,12 +44,14 @@ Blank lines are skipped, and so are lines that start with `//`. Parts of a line 
 | `[place view]` | Starts a scene, followed by a description for people who can't see it. |
 | `name place mood` | Puts somebody in the scene, or changes them. |
 | `+` | Adds a thing: `+ umbrella 250 150 60`. That's across (0 to 340), down (0 to 200) and its size in percent. |
-| `Name>` | Somebody speaks: `ハル> 雨[あめ] です 。 \| It's raining. \| how`. How is talk, think, shout, whisper, off or phone. |
+| `Name>` | Somebody speaks: `ハル> 雨[あめ] です 。 \| It's raining. \| how`. How is talk, think, shout, whisper, off, phone or write. A `write` line is shown as a note on the screen, with no voice. |
 | `box>` | A caption or an announcement. |
 | `!` | A sound word, drawn big: `! ザー` |
 | `*` | Something happens (anime). See below. |
 | `?>` and `-` | Somebody asks, and the learner answers for a character (anime). |
-| `&=` | An ending, good or oops. Its scenes come after it (anime). |
+| `&=` | An ending, good or oops. Its scenes come after it (anime). `&= always` plays after both endings, `&= before` is a recap of the last episode, and `&= next \| Japanese title \| English title` is a preview. |
+| `%` | A chapter, starting with the next scene: `% 帽子[ぼうし] \| The Hat` (anime) |
+| `??` | A question for a quick break in the middle. Otherwise like `?` (anime). |
 | `&?` and `&` | A choice, and each of its answers. The scenes for an answer come after it. |
 | `?` | A question at the end. The right answer comes first, and they're shuffled when shown. |
 | `=` | Goes under a question: `mark \| why \| the question in English` (anime). |
@@ -61,9 +63,11 @@ Put a reading after every kanji: `駅[えき]`. Put spaces between words, so tha
 
 ### Settings
 
-`@ kind anime` or `manga` · `@ series id number` · `@ cast name figure voice English name` · `@ word 傘[かさ] | umbrella` · `@ subtitles on`, `first` or `off` · `@ about` · `@ by`
+`@ kind anime` or `manga` · `@ series id number` · `@ cast name figure voice English name` · `@ word 傘[かさ] | umbrella` · `@ subtitles on`, `first` or `off` · `@ stamp` · `@ about` · `@ by`
 
-Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode shouldn't share one. A series also has `@ studio Japanese | English` and `@ theme name`.
+Voices are n, B, T, U, C, G and P, or `-` for nobody. Two people in an episode shouldn't share one. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
+
+`@ stamp round rails #B3352B #0B6291 | 公園前 | KOENMAE | mike 50 47 92 mood=love; rails 50 84 90 ink=2` is the stamp people earn by finishing the episode: shape, border and two inks, then the words at the top and bottom, then up to 12 pictures with their place and size. After changing one of ours, run `node scripts/anime-stamps.js`.
 
 ### People
 
@@ -83,13 +87,24 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 - `* sound doors` plays a sound once. `* noise train` plays in the background until `* noise none`.
 - `* camera in to=haru zoom=1.5 in=2`, and also out, left, right, up, down, home and shake.
 - `* light evening` and `* weather rain`
-- `* react haru surprise`
+- `* react haru surprised`. The reactions are the same as in the rest of the app.
+- `* titles` plays the opening titles here. Without it, they come first.
+- `* clock 23:55` shows a clock on the screen, until `* clock none`.
+- A camera move with `in=0` is a cut: `* camera in to=haru zoom=2.2 in=0`
 - `* move lost 200 150 in=1 by=arc` moves a thing that was given `id=lost`, and `* hide lost` removes it.
 - `* mark hat` names a moment, so that a question can play it again.
 
 ### Answers and endings
 
-A `?>` question has exactly one `right` answer. After a `near` answer, the other person checks what was meant, and the learner tries again. After a `wrong` one, the learner can take it back or go with it. If any answer is left wrong, the story ends with `oops`. Keep that ending kind and funny, never a punishment.
+Add `| write` after who answers if they write it instead of saying it.
+
+A `?>` question has exactly one `right` answer. After a `near` answer, the other person checks what was meant, and the learner tries again. After a `wrong` one, the learner can take it back or go with it. If any answer is left wrong, the story ends with `oops`. Keep that ending kind and funny, never a punishment. Anything that later episodes rely on goes in `&= always`.
+
+## Sounds
+
+Use sounds by name: `* sound page-turn` once, or `* noise rain` in the background. The full list is in `client/story-names.js`. A name whose sound isn't in the app yet stays silent.
+
+For how our own series fit together, see [ANIME.md](ANIME.md).
 
 ## Theme songs
 

@@ -5,7 +5,7 @@ import { parseStories } from './story-text.js';
 import { ANIME } from './anime-list.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { spoken as extra } from './talks.js';
-import { placed } from './manga-art.js';
+import { placed, headOf } from './manga-art.js';
 import { cel, thing, place, wallOf, PATTERNS } from './anime-art.js';
 import { pace as own } from './art.js';
 import { sfx, ambience } from './sound.js';
@@ -17,11 +17,19 @@ const fig1 = (n, x, mood, q, cam) => placed({ cam, who: [[n, x, mood, q]] })[0],
 const item = ([n, , , size = 100, q = {}]) => `<g transform="rotate(${q.turn || 0}) scale(${size / 100})">${thing(n)}</g>`;
 const room = (bg, wide) => `<rect x="-60" y="-60" width="460" height="320" fill="${wallOf(bg)}"/>${place(bg, wide)}`;
 
+// Where each episode was left, on this device: { id: { s, i, answers, far, name } }.
+const places = () => { try { return JSON.parse(localStorage.getItem('kk-anime')) || {}; } catch { return {}; } }, putPlace = (id, v) => { try { const all = places(); if (v) all[id] = v; else delete all[id]; localStorage.setItem('kk-anime', JSON.stringify(all)); } catch {} };
+// How each reaction moves. The names are the ones the rest of the app uses.
+const K = (...x) => x.map(t => (typeof t === 'string' ? { transform: t } : t)), N = 'none', MOVES = {
+  start: [K(N, { transform: 'translateY(-11px) scale(.97,1.06)', offset: .35 }, { transform: 'scale(1.06,.93)', offset: .7 }, N), 420], shake: [K(N, 'translateY(-4px) rotate(-1.5deg)', N, 'translateY(-4px) rotate(1.5deg)', N), 620], fidget: [K(N, 'rotate(-2deg)', 'rotate(2deg)', N), 900],
+  hop: [K(N, 'scale(1.05,.92)', 'translateY(-16px) scale(.96,1.05)', 'scale(1.05,.93)', N), 560], nod: [K(N, 'scale(1.01,.96)', N, 'scale(1.01,.96)', N), 620], tilt: [K(N, { transform: 'rotate(5deg)', offset: .3 }, { transform: 'rotate(5deg)', offset: .7 }, N), 1000], sigh: [K(N, 'scale(.99,1.03)', 'scale(1.03,.95)', N), 1100], sway: [K(N, 'rotate(-2.5deg)', N, 'rotate(2.5deg)', N), 900], stretch: [K(N, { transform: 'scale(.97,1.07)', offset: .4 }, { transform: 'scale(.97,1.07)', offset: .7 }, N), 800], bow: [K(N, { transform: 'scale(1.02,.88)', offset: .35 }, { transform: 'scale(1.02,.88)', offset: .7 }, N), 950] };
+const REACT = { happy: 'sway', hop: 'hop', clap: 'shake', cheer: 'hop', nod: 'nod', love: 'sway', proud: 'stretch', laugh: 'shake', relieved: 'sigh', tilt: 'tilt', encourage: 'nod', thinking: 'tilt', surprised: 'start', worried: 'fidget', shy: 'tilt', sleepy: 'sigh', wave: 'sway', bow: 'bow' }, moves = (g, name) => { const r = MOVES[REACT[name]]; if (g && r && !still()) g.pose.animate(r[0], { duration: r[1], easing: 'ease-in-out' }); };
+
 // ---------- The shelf in the Library ----------
 export function animeShelf() {
   return ['N5', 'N4', 'N3', 'N2', 'N1'].map(l => { const all = ANIME.filter(a => a.level === l); return all.length > 0 && h('section', h('h2', l), h('div.mtiles', all.map(a => {
     const art = h('span.mthumb.tvthumb'), [one, two] = a.star, got = Object.keys(seen(a)).length; art.innerHTML = svg(room(a.bg, true) + [[one, 110, 1], [two, 235, -1]].filter(x => x[0]).map(([n, x, face]) => { const f = fig1(n, x, 'happy', { face }, 'wide'); return `<g transform="translate(${f.at} ${f.g})">${drawn(f)}</g>`; }).join(''));
-    return h('a.mtile', { href: '#/anime/' + a.id }, art, h('strong', { lang: 'ja' }, plain(a.title)), h('span', a.en), h('small', `${got ? `${got} of 2 endings · ` : ''}about ${a.mins} min`));
+    return h('a.mtile', { href: '#/anime/' + a.id }, art, h('strong', { lang: 'ja' }, plain(a.title)), h('span', a.en), h('small', `${a.show}, episode ${a.n}`), h('small', `${got ? `${got} of 2 endings · ` : ''}about ${a.mins} min`));
   }))); });
 }
 // The vowel of each beat in a line, so a mouth can follow it. Silence where there's a comma or a full stop.
@@ -37,36 +45,39 @@ export async function watchAnime(id) {
   document.body.classList.add('playing'); fill(app, h('main.page', h('p.muted', { role: 'status' }, 'Tuning in…'))); let m, series;
   try { const [x, y] = await Promise.all([read(a.file), read('series.txt')]); m = parseStories(x).stories[0]; series = parseStories(y).series.find(s => s.id === a.series); } catch { m = null; }
   if (location.hash !== here) return; if (!m) { document.body.classList.remove('playing'); return void fill(app, h('main.page', h('h1', 'No signal'), h('p', 'This episode couldn\'t be loaded. Check your connection, then try again.'), h('button.btn.main', { onclick: () => watchAnime(id) }, 'Try again'), h('a.btn', { href: '#/library/anime' }, 'Back to Anime'))); }
-  let token = 0, playing = false, reel = [...m.scenes], at = { s: 0, i: 0 }, shown = -1, on = false, english = false, done = false, words = new Map(), answers = {}, replay = null, song = null, stage = null, figs = new Map(), things = new Map();
+  // The story as it's played: the recap, then the episode. The titles come first unless the script puts them after an opening scene.
+  const main = [...m.scenes], titled = x => x.steps.some(t => t.t === 'titles'); if (!main.some(titled)) main[0] = { ...main[0], steps: [{ t: 'titles' }, ...main[0].steps] }; const base = [...(m.before?.scenes || []).map(x => ({ ...x, recap: 1 })), ...main], chapters = base.map((x, s) => x.chapter && [s, x.chapter]).filter(Boolean);
+  const after = () => [...m.endings?.find(e => e.end === endOf())?.scenes.filter(fits) || [], ...m.always?.scenes || [], ...(m.next?.scenes || []).map(x => ({ ...x, ahead: 1 }))];
+  let token = 0, playing = false, reel = [...base], at = { s: 0, i: 0 }, shown = -1, on = false, english = false, done = false, words = new Map(), answers = {}, replay = null, song = null, stage = null, figs = new Map(), things = new Map();
   let prefer = null; try { prefer = localStorage.getItem('kk-subs'); } catch {}
   let subs = m.subtitles === 'on' || prefer === 'on' || silent() || (m.subtitles === 'first' && !Object.keys(seen(a)).length);
   // ---------- The television ----------
   const world = h('div.tvworld'), shade = h('div.tvlight'), sky = h('div.tvsky'), snow = h('div.tvsnow'), osd = h('div.tvosd', { 'aria-hidden': 'true' }), cardBox = h('div.tvcard'), pic = h('div.tvpic', { role: 'img', 'aria-label': 'The television is off.' }, world, sky, shade);
-  const start = h('button.tvstart', { onclick: () => power() }, h('span', { 'aria-hidden': 'true' }, '▶'), 'Turn on the TV');
+  const start = h('div.tvstarts'), resumeB = () => { const p = places()[a.id]; fill(start, p && h('button.tvstart', { type: 'button', onclick: () => power(p) }, h('span', { 'aria-hidden': 'true' }, '▶'), p.name ? `Carry on from “${p.name}”` : 'Carry on watching'), h('button.tvstart' + (p ? '.less' : ''), { type: 'button', onclick: () => power() }, !p && h('span', { 'aria-hidden': 'true' }, '▶'), p ? 'Start again' : 'Turn on the TV')); }; resumeB();
   const screen = h('div.tvscreen.off', pic, cardBox, osd, snow, h('div.tvglass', { 'aria-hidden': 'true' }), start);
-  const knob = (cls, label, f) => h('button.tvknob.' + cls, { type: 'button', 'aria-label': label, title: label, onclick: f }, h('i')), dial = knob('channel', 'Next scene', () => { turn(dial, 45); hop(1); }), back1 = knob('small', 'Scene before', () => { turn(back1, -45); hop(-1); }), lamp = h('button.tvpower', { type: 'button', 'aria-label': 'Turn the TV off', title: 'Power', onclick: () => (on ? off() : power()) }, h('i'));
+  const knob = (cls, label, f) => h('button.tvknob.' + cls, { type: 'button', 'aria-label': label, title: label, onclick: f }, h('i')), dial = knob('channel', 'Next scene', () => { turn(dial, 45); hop(1); }), back1 = knob('small', 'Scene before', () => { turn(back1, -45); hop(-1); }), lamp = h('button.tvpower', { type: 'button', 'aria-label': 'Turn the TV off', title: 'Power', onclick: () => (on ? off() : power(places()[a.id])) }, h('i'));
   const turn = (el, d) => { el.turned = (el.turned || 0) + d; el.firstChild.style.rotate = el.turned + 'deg'; };
   const tv = h('div.tv', h('div.tvears', { 'aria-hidden': 'true' }, h('i'), h('i')), h('div.tvbody', screen, h('div.tvpanel', h('span.tvbrand', { 'aria-hidden': 'true' }, '各駅'), dial, back1, h('span.tvgrille', { 'aria-hidden': 'true' }), lamp)), h('div.tvlegs', { 'aria-hidden': 'true' }, h('i'), h('i')));
   const sub = h('div.tvsubs'), says = h('div.vh', { role: 'status' }), desk = h('div.tvdesk', sub, says), script = h('ol.tvscript'), wrap = h('div.tvwrap', h('div.tvset', tv, desk));
   const icon = (d, label, f, cls = '') => { const b = h('button.tvbtn' + cls, { type: 'button', 'aria-label': label, title: label, onclick: f }); b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`; return b; };
-  const PLAY = 'M7 4v16l13-8z', PAUSE = 'M6 4h4v16H6zM14 4h4v16h-4z', playB = icon(PLAY, 'Play', () => (!on ? power() : playing ? pause() : play()), '.big'), showPlay = () => { playB.querySelector('path').setAttribute('d', playing ? PAUSE : PLAY); playB.setAttribute('aria-label', playing ? 'Pause' : 'Play'); wrap.classList.toggle('paused', !playing); };
+  const PLAY = 'M7 4v16l13-8z', PAUSE = 'M6 4h4v16H6zM14 4h4v16h-4z', playB = icon(PLAY, 'Play', () => (!on ? power(places()[a.id]) : playing ? pause() : play()), '.big'), showPlay = () => { playB.querySelector('path').setAttribute('d', playing ? PAUSE : PLAY); playB.setAttribute('aria-label', playing ? 'Pause' : 'Play'); wrap.classList.toggle('paused', !playing); };
   const toggle = (label, v, f) => h('button.btn.quiet', { type: 'button', 'aria-pressed': String(v), onclick: e => e.currentTarget.setAttribute('aria-pressed', String(f())) }, label);
   const full = icon('M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5', 'Full screen', () => { if (document.fullscreenElement) document.exitFullscreen(); else if (wrap.requestFullscreen) wrap.requestFullscreen().catch(() => wrap.classList.toggle('tvfull')); else wrap.classList.toggle('tvfull'); }, '.tv-line');
   const bar = h('div.tvbar', { role: 'group', 'aria-label': 'Playing' }, icon('M6 5h3v14H6zM20 5v14L9 12z', 'Line before', () => step(-1)), playB, icon('M15 5h3v14h-3zM4 5v14l11-7z', 'Next line', () => step(1)), icon('M12 5V1L6 6l6 5V7a5 5 0 1 1-5 5H5a7 7 0 1 0 7-7z', 'Hear that line again', () => step(0)), full);
   const extras = h('div.tvbar.soft', { role: 'group', 'aria-label': 'Help' }, toggle('Subtitles', subs, () => { subs = !subs; try { subs ? localStorage.setItem('kk-subs', 'on') : localStorage.removeItem('kk-subs'); } catch {} caption(); return subs; }), toggle('English', false, () => { english = !english; wrap.classList.toggle('en', english); return english; }), toggle('Script', false, () => { const v = !wrap.classList.contains('withscript'); wrap.classList.toggle('withscript', v); if (v) write(); return v; }));
-  desk.append(bar, extras); wrap.append(h('section.tvside', { 'aria-label': 'Script' }, h('h2', 'Script'), script));
+  if (chapters.length) extras.append(h('button.btn.quiet', { type: 'button', onclick: () => menu() }, 'Chapters')); desk.append(bar, extras); wrap.append(h('section.tvside', { 'aria-label': 'Script' }, h('h2', 'Script'), script));
   // ---------- Words and subtitles ----------
   const tapWord = info => { const go_ = playing; pause(); const i = info.item, c = i && card(i.id), close = sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), sayBtn(info.word), i && !c && h('button.btn.main.wide', { onclick: () => { record([{ item: i.id, skill: 'recognise', rating: 1, source: 'story' }]); toast(`${info.word} is now in your reviews.`); close(); } }, 'Add to my reviews')); if (go_) document.querySelector('#sheet-root dialog')?.addEventListener('close', () => location.hash === here && play(), { once: true }); };
   const J = (src, tap = tapWord) => { for (const t of parseTokens(src)) if (!t.punct) { const v = S.byWord.get(t.lemma); if (v) words.set(v.id, v); } return jp(src, tap ? { tap, more: t => { const en = m.words?.[t.surface] || m.cast?.[t.surface]?.en || MANGA_WORDS[t.surface] || extra().words[t.surface]; return en && { word: t.surface, kana: t.kana, en }; } } : {}); };
   const nameOf = who => m.cast?.[who]?.en || who, roleOf = who => { const v = m.cast?.[who]?.voice; return !who ? 'P' : v === 'n' || v === '-' ? undefined : v; };
-  let line = null; const caption = l => { if (l !== undefined) line = l; if (!line) return void fill(sub); if (!subs) return void fill(sub, h('p.tvnosub', 'Subtitles are off. Listen closely!')); fill(sub, h('p.tvline', line.who && h('b', nameOf(line.who)), line.el = h('span', J(line.jp)), h('span.tven', line.en))); };
+  let line = null; const caption = l => { if (l !== undefined) line = l; if (!line) return void fill(sub); if (!subs) return void fill(sub, h('p.tvnosub', 'Subtitles are off. Listen closely!')); fill(sub, h('p.tvline', line.who && h('b', nameOf(line.who) + ({ think: ', thinking', write: ', in writing', phone: ', on the phone', whisper: ', whispering' }[line.how] || '')), line.el = h('span', J(line.jp)), h('span.tven', line.en))); };
   // ---------- The stage ----------
   const G = tag => document.createElementNS('http://www.w3.org/2000/svg', tag), live = () => stage?.scene;
   const tween = (ms, f, me) => new Promise(r => { if (still() || ms <= 0) { f(1); return r(); } const t0 = performance.now(), go_ = t => { const p = Math.min(1, (t - t0) / ms); if (me !== token) return r(); f(p); p < 1 ? requestAnimationFrame(go_) : r(); }; requestAnimationFrame(go_); });
   const ease = p => p * p * (3 - 2 * p);
   function look(name, patch = {}) {
     const g = figs.get(name); if (!g) return; const q = { ...g.q, ...patch }; for (const k in q) if (q[k] === null || k === 'pose' && q[k] === 'stand') delete q[k];
-    const f = fig1(name, g.x, g.mood, q, live().cam); g.at.setAttribute('transform', `translate(${f.at.toFixed(1)} ${f.g})`); const s = drawn(f); if (g.html !== s) g.pose.innerHTML = g.html = s;
+    const f = fig1(name, g.x, g.mood, q, live().cam); g.f = f; g.at.setAttribute('transform', `translate(${f.at.toFixed(1)} ${f.g})`); const s = drawn(f); if (g.html !== s) g.pose.innerHTML = g.html = s;
   }
   const pop = g => { if (!still()) g.pose.animate([{ transform: 'scale(1.05,.93)' }, { transform: 'scale(.98,1.03)' }, { transform: 'none' }], { duration: 260, easing: 'ease-out' }); };
   function addFig(name, x, mood, q) {
@@ -78,7 +89,7 @@ export async function watchAnime(id) {
   function setScene(n) {
     const x = reel[n]; shown = n; figs = new Map(); things = new Map(); world.innerHTML = svg('<g class="far"></g><g class="near"><g class="behind"></g><g class="cast"></g><g class="front"></g></g>'); const f = c => world.querySelector('.' + c);
     stage = { scene: x, far: f('far'), near: f('near'), behind: f('behind'), cast: f('cast'), front: f('front') }; stage.far.innerHTML = `<g class="tvplace ${x.bg}">${room(x.bg, x.cam === 'wide')}</g>`; world.className = 'tvworld on-' + x.bg;
-    for (const p of x.prop || []) addThing(p); for (const w of x.who || []) addFig(w[0], w[1], w[2], w[3]); cam({ x: 170, y: 100, z: 1 }); light(x.time); weather(x.weather); pic.setAttribute('aria-label', x.alt);
+    osd.textContent = x.ahead ? 'NEXT TIME' : x.recap ? 'PREVIOUSLY' : clock; for (const p of x.prop || []) addThing(p); for (const w of x.who || []) addFig(w[0], w[1], w[2], w[3]); cam({ x: 170, y: 100, z: 1 }); light(x.time); weather(x.weather); pic.setAttribute('aria-label', x.alt);
   }
   // Moves somebody across the stage, walking on twos like a real cartoon.
   async function travel(name, to, by, secs, me, after) {
@@ -86,7 +97,6 @@ export async function watchAnime(id) {
     if (!still() && gap > 1) await tween(ms, p => { g.x = from + (to - from) * (legs ? p : ease(p)); const n = Math.floor(p * ms / 1000 * (run ? 14 : 10)); if (legs && n !== last) { last = n; look(name, { a: undefined, pose: run ? 'run' : 'walk', step: n % 8 / 8, ...(face && { face }) }); } else g.at.setAttribute('transform', g.at.getAttribute('transform').replace(/translate\(\S+/, `translate(${g.x.toFixed(1)}`)); if (by === 'hop') g.pose.setAttribute('transform', `translate(0 ${(-Math.abs(Math.sin(p * Math.PI * Math.max(2, Math.round(gap / 35)))) * 14).toFixed(1)})`); }, me);
     g.pose.removeAttribute('transform'); g.x = to; g.moving = false; after?.(g);
   }
-  const REACT = { surprise: [[{ transform: 'none' }, { transform: 'translateY(-11px) scale(.97,1.06)', offset: .35 }, { transform: 'scale(1.06,.93)', offset: .7 }, { transform: 'none' }], 420], laugh: [[{ transform: 'none' }, { transform: 'translateY(-4px) rotate(-1.5deg)' }, { transform: 'none' }, { transform: 'translateY(-4px) rotate(1.5deg)' }, { transform: 'none' }], 620], worry: [[{ transform: 'none' }, { transform: 'rotate(-2deg)' }, { transform: 'rotate(2deg)' }, { transform: 'none' }], 900] };
   // One step of a scene. `now` puts everything where it ends up without playing it, for jumping about.
   async function act(t, me, now) {
     const quick = now || still();
@@ -96,9 +106,11 @@ export async function watchAnime(id) {
       if (now || to === g.x && !gone) { g.x = to; end(g); return; } const p = travel(t.name, to, t.by || 'walk', t.in, me, end); return t.wait === 0 ? void p : p;
     }
     if (t.t === 'prop') return addThing(t.prop);
+    if (t.t === 'clock') { osd.textContent = clock = t.time === 'none' ? '' : t.time; return; } if (t.t === 'titles') return now ? undefined : titles(me);
     if (t.t === 'light') return light(t.time); if (t.t === 'weather') return weather(t.name);
     if (t.t === 'camera') {
-      const from = stage.cam, g = figs.get(t.to), x = g ? g.x : typeof t.to === 'number' ? t.to : 170, z = { in: t.zoom || 1.5, out: t.zoom || 1, home: 1 }[t.move] ?? Math.max(from.z, 1.2), by = t.by || 40, to = t.move === 'home' || t.move === 'out' ? { x: 170, y: 100, z } : t.move === 'in' ? { x, y: live().cam === 'wide' ? (t.to === 'mike' || t.to === 'maimai' ? 130 : 88) : 100, z } : { z, x: from.x + ({ left: -by, right: by }[t.move] || 0), y: from.y + ({ up: -by, down: by }[t.move] || 0) };
+      // A close shot keeps the whole head in, a little above the middle.
+      const face = (g, z) => { const b = headOf(g.f), r = 200 / z; return Math.min((b.top + b.bottom) / 2 + r * .1, b.top + r / 2 - 6); }, from = stage.cam, g = figs.get(t.to), x = g ? g.x : typeof t.to === 'number' ? t.to : 170, z = { in: t.zoom || 1.5, out: t.zoom || 1, home: 1 }[t.move] ?? Math.max(from.z, 1.2), by = t.by || 40, to = t.move === 'home' || t.move === 'out' ? { x: 170, y: 100, z } : t.move === 'in' ? { x, y: g ? face(g, z) : 100, z } : { z, x: from.x + ({ left: -by, right: by }[t.move] || 0), y: from.y + ({ up: -by, down: by }[t.move] || 0) };
       if (t.move === 'shake') { if (!quick) world.animate([{ translate: '0 0' }, { translate: '-1.2% .6%' }, { translate: '1% -.6%' }, { translate: '-.6% .3%' }, { translate: '0 0' }], { duration: 380 }); return; }
       if (quick) return cam(to); const p = tween((t.in || 1.2) * 1000, k => { k = ease(k); cam({ x: from.x + (to.x - from.x) * k, y: from.y + (to.y - from.y) * k, z: from.z + (to.z - from.z) * k }); }, me); return t.wait === 0 ? void p : p;
     }
@@ -106,26 +118,26 @@ export async function watchAnime(id) {
     if (t.t === 'hide') { things.get(t.id)?.el.remove(); things.delete(t.id); return; }
     if (now) { if (t.t === 'noise') noise = t.name; return; }
     if (t.t === 'wait') return wait(t.s * 1000); if (t.t === 'sound') { sfx(t.name); return wait(250); } if (t.t === 'noise') { noise = t.name; return ambience(noise === 'none' ? null : noise); }
-    if (t.t === 'react') { const g = figs.get(t.who), r = REACT[t.name]; if (g && r && !quick) g.pose.animate(r[0], { duration: r[1], easing: 'ease-in-out' }); return; }
+    if (t.t === 'react') return moves(figs.get(t.who), t.name);
     if (t.t === 'sfx') { const e = h('div.tvsfx', { lang: 'ja' }, t.text); screen.append(e); setTimeout(() => e.remove(), 1300); return; }
     if (t.t === 'say') return talk(t, me); if (t.t === 'talk') return question(t, me);
   }
-  let noise = 'none';
+  let noise = 'none', clock = '';
   // A spoken line: the recording sets the time, and without one the line lasts about as long as it would take to say.
   async function talk(t, me) {
-    const beats = mouths(t.jp), g = figs.get(t.figure); let last; caption(t); says.textContent = subs ? '' : `${t.who ? nameOf(t.who) + ' speaks. ' : ''}Subtitles are off.`;
+    const beats = mouths(t.jp), quietly = t.how === 'think' || t.how === 'write', g = quietly ? null : figs.get(t.figure), note = t.how === 'write' && h('div.tvnote', h('span', jp(t.jp))); let last; if (note) { screen.querySelector('.tvnote')?.remove(); screen.append(note); } caption(t); says.textContent = subs ? '' : `${t.who ? nameOf(t.who) + ' speaks. ' : ''}Subtitles are off.`;
     const mouth = v => { if (!g || v === last) return; last = v; g.pose.querySelectorAll('.v').forEach(x => x.toggleAttribute('data-on', x.classList.contains('v-' + v))); }, frac = f => mouth(beats[Math.min(beats.length - 1, Math.floor(f * beats.length))]);
-    if (g) { g.pose.classList.add('talking'); mouth('n'); } const el = line?.el, ok = !muted() && await speak(plain(t.jp), { role: roleOf(t.who), frac, quiet: true, ...(el && { el, mode: 'word' }) });
-    if (me === token && ok !== true) { const ms = (beats.length * 130 + 500) / pace()[0]; if (still()) await wait(ms); else { const t0 = performance.now(); while (me === token && performance.now() - t0 < ms) { frac((performance.now() - t0) / ms); await wait(70); } } }
-    if (g) { g.pose.classList.remove('talking'); mouth('-'); } if (me === token) await wait(260);
+    if (g) { g.pose.classList.add('talking'); mouth('n'); } const el = line?.el, ok = !note && !muted() && await speak(plain(t.jp), { role: roleOf(t.who), frac, quiet: true, ...(el && { el, mode: 'word' }) });
+    if (me === token && ok !== true) { const ms = (beats.length * (note ? 190 : 130) + (note ? 1300 : 500)) / pace()[0]; if (still()) await wait(ms); else { const t0 = performance.now(); while (me === token && performance.now() - t0 < ms) { frac((performance.now() - t0) / ms); await wait(70); } } }
+    note && note.remove(); if (g) { g.pose.classList.remove('talking'); mouth('-'); } if (me === token) await wait(260);
   }
   // Somebody asks, and the learner answers for a character. Near misses can always be said again. Only an answer that's left wrong changes the ending.
   async function question(t, me) {
     await talk(t, me); if (me !== token) return; const left = shuffle(t.options), who = nameOf(t.as || 'ハル'); delete answers[t.n];
     for (;;) {
-      const pickd = await ask(h('div.tvask', h('h3', { tabindex: -1 }, `What does ${who} say?`), h('p.tvasked', h('span', J(t.jp)), h('span.tven', t.en)), h('div.tvopts', left.map(o => h('button.tvopt', { type: 'button', 'data-pick': left.indexOf(o) }, h('span', J(o.jp, null)), h('span.tven', o.en)))))); if (me !== token) return; const o = left[pickd];
-      await talk({ who: t.as || '', figure: t.asFigure, jp: o.jp, en: o.en }, me); if (me !== token) return;
-      if (o.kind === 'right') { sfx('good'); answers[t.n] = true; const g = figs.get(t.figure); if (g && !still()) g.pose.animate(REACT.laugh[0], { duration: 500 }); break; }
+      const pickd = await ask(h('div.tvask', h('h3', { tabindex: -1 }, `What does ${who} ${t.asHow === 'write' ? 'write' : 'say'}?`), h('p.tvasked', h('span', J(t.jp)), h('span.tven', t.en)), h('div.tvopts', left.map(o => h('button.tvopt', { type: 'button', 'data-pick': left.indexOf(o) }, h('span', J(o.jp, null)), h('span.tven', o.en)))))); if (me !== token) return; const o = left[pickd];
+      await talk({ who: t.as || '', figure: t.asFigure, jp: o.jp, en: o.en, ...(t.asHow && { how: t.asHow }) }, me); if (me !== token) return;
+      if (o.kind === 'right') { sfx('good'); answers[t.n] = true; moves(figs.get(t.figure), 'nod'); break; }
       sfx('near'); const g = figs.get(t.figure), mood = g?.mood; if (g) { g.mood = o.kind === 'near' ? 'puzzled' : 'happy'; look(t.figure); pop(g); }
       await talk({ who: t.who, figure: t.figure, ...o.back }, me); if (me !== token) return; if (g) { g.mood = mood; look(t.figure); }
       const again = await ask(h('div.tvask', h('h3', { tabindex: -1 }, o.kind === 'near' ? 'Close! That isn\'t quite what they needed to hear.' : 'Is that what you meant?'), h('p.tvasked', h('span', J(o.back.jp)), h('span', o.back.en)), h('div.tvopts.two', h('button.tvopt.tv-retry', { type: 'button', 'data-pick': 'again' }, h('span', jp('あ 、 違[ちが]います 。')), h('small', 'Wait, I meant something else')), o.kind === 'wrong' && h('button.tvopt', { type: 'button', 'data-pick': 'keep' }, h('span', jp('はい 、 そう です 。')), h('small', 'Yes, go with it'))))); if (me !== token) return;
@@ -137,20 +149,26 @@ export async function watchAnime(id) {
   // ---------- Playing ----------
   const fuzz = async (ms = 260) => { if (still()) return; screen.classList.add('fuzz'); await wait(ms); screen.classList.remove('fuzz'); };
   const endOf = () => (m.endings ? (Object.values(answers).includes(false) ? 'oops' : 'good') : 'done'), fits = x => (x.missed === undefined || answers[x.missed] === false) && (x.got === undefined || answers[x.got] !== false);
+  // Whoever is already there when a scene opens is on stage from its first frame, even if the script sets the light or the sound first.
+  async function setUp(me) { const list = reel[at.s].steps; while (me === token && list[at.i] && (/^(prop|clock|light|weather|noise)$/.test(list[at.i].t) || list[at.i].t === 'fig' && !list[at.i].from && !list[at.i].off && !figs.has(list[at.i].name))) { await act(list[at.i], me); at.i++; } }
   async function play() {
     const me = ++token; playing = true; done = false; showPlay(); wake(); ambience(noise === 'none' ? null : noise);
     for (;;) {
-      if (at.s >= reel.length) { if (reel.length === m.scenes.length && m.endings) { reel = [...m.scenes, ...m.endings.find(e => e.end === endOf()).scenes.filter(fits)]; continue; } break; }
-      if (shown !== at.s) { const cut = reel[at.s].cut; caption(null); if (cut && cut !== 'cut' && !still()) { screen.dataset.cut = cut; await wait(380); if (me !== token) return; setScene(at.s); await wait(60); delete screen.dataset.cut; await wait(380); } else { await fuzz(150); if (me !== token) return; setScene(at.s); } if (me !== token) return; await wait(still() ? 100 : 350); }
-      while (at.i < reel[at.s].steps.length) { if (me !== token) return; await act(reel[at.s].steps[at.i], me); if (me !== token) return; at.i++; if (replay && at.s === replay.s && at.i >= replay.i) { const r = replay.back; replay = null; pause(); return r(); } }
+      if (at.s >= reel.length) { const more = reel.length === base.length && after(); if (more?.length) { reel = [...base, ...more]; continue; } break; }
+      const x = reel[at.s]; if (!fits(x)) { at = { s: at.s + 1, i: 0 }; continue; } if (at.i === 0 && shown !== at.s && x.steps[0]?.t === 'titles') { await titles(me); if (me !== token) return; at.i = 1; }
+      if (shown !== at.s) { const cut = reel[at.s].cut; caption(null); if (cut && cut !== 'cut' && !still()) { screen.dataset.cut = cut; await wait(380); if (me !== token) return; setScene(at.s); await wait(60); delete screen.dataset.cut; await wait(380); } else { await fuzz(150); if (me !== token) return; setScene(at.s); } if (me !== token) return; await setUp(me); await wait(still() ? 100 : 350); }
+      if (x.ahead && !reel[at.s - 1]?.ahead) { osd.textContent = 'NEXT TIME'; await act({ t: 'say', who: '', jp: '次回[じかい] 、 「 ' + m.next.jp + ' 」 。', en: `Next time: ${m.next.en}.` }, me); if (me !== token) return; }
+      while (at.i < reel[at.s].steps.length) { if (me !== token) return; const t = reel[at.s].steps[at.i]; if (!replay) keep(); if (t.t === 'ask') { const { s, i } = at; token++; playing = false; showPlay(); ambience(null); return void quiz(0, [m.asks[t.n]], () => { done = false; fill(sub); line = null; if (i + 1 < reel[s].steps.length) jump(s, i + 1); else { at = { s: s + 1, i: 0 }; } play(); }); }
+        await act(reel[at.s].steps[at.i], me); if (me !== token) return; at.i++; if (replay && at.s === replay.s && at.i >= replay.i) { const r = replay.back; replay = null; pause(); return r(); } }
       at = { s: at.s + 1, i: 0 };
     }
-    if (me === token) { playing = false; showPlay(); ambience(null); noise = 'none'; quiz(0); }
+    if (me === token) { playing = false; showPlay(); ambience(null); noise = 'none'; osd.textContent = clock = ''; quiz(0); }
   }
-  function pause() { token++; playing = false; hush(); ambience(null); showPlay(); rest(); screen.classList.remove('asking'); figs.forEach((g, n) => { g.pose.classList.remove('talking'); if (g.moving) { g.moving = false; look(n); } }); }
+  const keep = () => { if (at.s >= reel.length || reel[at.s].recap) return; far = Math.max(far, at.s); putPlace(a.id, { s: at.s, i: at.i, answers, far, name: chapters.filter(c => c[0] <= at.s).at(-1)?.[1].en }); }; let far = places()[a.id]?.far || 0;
+  function pause() { screen.querySelector('.tvnote')?.remove(); token++; playing = false; hush(); ambience(null); showPlay(); rest(); screen.classList.remove('asking'); figs.forEach((g, n) => { g.pose.classList.remove('talking'); if (g.moving) { g.moving = false; look(n); } }); }
   const spoken = t => t.t === 'say' || t.t === 'talk';
   // Puts the stage where it would be just before a step, then plays on from there.
-  function jump(s, i) { pause(); at = { s, i }; if (s < m.scenes.length) reel = [...m.scenes]; setScene(s); noise = 'none'; reel.slice(0, s).forEach(x => x.steps.forEach(t => { if (t.t === 'noise') noise = t.name; })); for (const t of reel[s].steps.slice(0, i)) act(t, token, true); }
+  function jump(s, i) { pause(); at = { s, i }; if (s < base.length) reel = [...base]; setScene(s); noise = 'none'; clock = ''; reel.slice(0, s).forEach(x => x.steps.forEach(t => { if (t.t === 'noise') noise = t.name; if (t.t === 'clock') clock = t.time === 'none' ? '' : t.time; })); osd.textContent = reel[s].ahead ? 'NEXT TIME' : reel[s].recap ? 'PREVIOUSLY' : clock; for (const t of reel[s].steps.slice(0, i)) act(t, token, true); }
   function step(d) {
     if (!on || done) return; const all = reel.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).filter(x => spoken(x[2])), n = all.findIndex(([s, i]) => s > at.s || s === at.s && i >= at.i), now = n < 0 ? all.length : n, to = all[clamp(now + d, 0, all.length - 1)];
     // Nobody can skip past a question: the story needs an answer.
@@ -158,40 +176,42 @@ export async function watchAnime(id) {
   }
   function hop(d) { if (!on || done) return; const stop = d > 0 && reel[at.s]?.steps.slice(at.i).findIndex(t => t.t === 'talk'); if (d > 0 && stop >= 0) { jump(at.s, at.i + stop); return play(); } const s = at.s + d; if (s < 0) { jump(0, 0); return play(); } if (s >= reel.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } fuzz(); jump(s, 0); play(); }
   // ---------- Switching on, the studio and the title ----------
-  async function titles(me) {
+  async function titles(me, studio) {
     const skip = h('button.tvskip', { type: 'button', onclick: () => { skipped = true; } }, 'Skip'); let skipped = false, over = false; const until = async ms => { for (let t = 0; t < ms && !skipped && !over && me === token; t += 80) await wait(80); }, show = (...x) => fill(cardBox, ...x, skip);
-    cardBox.className = 'tvcard c-studio'; show(h('div', h('span.tvlogo', { 'aria-hidden': 'true' }), h('p', { lang: 'ja' }, jp(series.studio.jp)), h('small', series.studio.en + ' presents'))); if (song) song.pause(); await until(2000);
-    if (!skipped && me === token) {
+    if (studio) { cardBox.className = 'tvcard c-studio'; show(h('div', h('span.tvlogo', { 'aria-hidden': 'true' }), h('p', { lang: 'ja' }, jp(series.studio.jp)), h('small', series.studio.en + ' presents'))); await until(2000); fill(cardBox); cardBox.className = 'tvcard'; return; }
+    if (me === token) {
       const sung = song && !muted() && await song.play().then(() => true, () => false); if (song) song.onended = () => { over = true; }; cardBox.className = 'tvcard c-title'; const parade = h('div.tvparade', { 'aria-hidden': 'true' }), cast = [...new Set(Object.values(m.cast || {}).map(c => c.figure).filter(Boolean))];
       parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${30 + i * 280 / Math.max(1, cast.length - 1)} 196) scale(.62)"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join('')); show(parade, h('div', h('h1', { lang: 'ja' }, jp(series.title)), h('small', series.en))); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
     }
     if (me === token) { cardBox.className = 'tvcard c-episode'; skipped = false; show(h('div', h('small', `Episode ${m.number || a.n}`), h('h2', { lang: 'ja' }, jp(m.title)), h('small', m.en))); await until(2600); }
     if (song) { song.onended = null; song.pause(); } fill(cardBox); cardBox.className = 'tvcard';
   }
-  async function power() {
+  async function power(from) {
     if (on) return; on = true; done = false; start.hidden = true; lamp.setAttribute('aria-label', 'Turn the TV off'); tv.classList.add('tv-lit'); pic.setAttribute('aria-label', `${series.en}. ${m.en}.`); const me = ++token; playing = true; showPlay(); wake();
-    if (series.theme && !song) { song = new Audio(`/anime/themes/${series.theme}.mp3`); song.volume = .8; if (!muted()) song.play().catch(() => {}); } // started by the tap, which phones insist on
-    at = { s: 0, i: 0 }; reel = [...m.scenes]; answers = {}; shown = -1; screen.classList.remove('off'); screen.classList.add('warming'); await wait(still() ? 50 : 1100); screen.classList.remove('warming'); if (me !== token) return; await fuzz(450); await titles(me); if (me === token) { caption(null); play(); } else if (location.hash === here && on) { fill(cardBox); cardBox.className = 'tvcard'; }
+    if (series.theme && !song) { song = new Audio(`/anime/themes/${series.theme}.mp3`); song.volume = .8; if (!muted()) song.play().then(() => song.pause(), () => {}); } // started by the tap, which phones insist on
+    const was = from; at = was ? { s: was.s, i: was.i } : { s: 0, i: 0 }; reel = [...base]; answers = was ? { ...was.answers } : {}; shown = -1; screen.classList.remove('off'); screen.classList.add('warming'); await wait(still() ? 50 : 1100); screen.classList.remove('warming'); if (me !== token) return; await fuzz(450); if (!was) await titles(me, true); if (me === token) { caption(null); if (was) { if (was.s >= base.length) reel = [...base, ...after()]; if (was.s < reel.length) { const r = reel; jump(was.s, Math.min(was.i, reel[was.s].steps.length)); reel = r; } else at = { s: 0, i: 0 }; } play(); } else if (location.hash === here && on) { fill(cardBox); cardBox.className = 'tvcard'; }
   }
-  function off() { pause(); song?.pause(); on = false; done = false; replay = null; fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; tv.classList.remove('tv-lit'); screen.classList.add('off'); start.hidden = false; lamp.setAttribute('aria-label', 'Turn the TV on'); pic.setAttribute('aria-label', 'The television is off.'); }
+  function off() { pause(); song?.pause(); on = false; done = false; replay = null; osd.textContent = ''; resumeB(); fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; tv.classList.remove('tv-lit'); screen.classList.add('off'); start.hidden = false; lamp.setAttribute('aria-label', 'Turn the TV on'); pic.setAttribute('aria-label', 'The television is off.'); }
   // ---------- Ponkotsu's quiz show: what happened, and why ----------
-  const asks = m.asks.filter(x => !x.now); let wrong = 0;
+  const ends = m.asks.filter(x => !x.now); let wrong = 0;
   const host = (lcd, mood, arms = 'hip up') => { const f = fig1('ponkotsu', 170, mood, { face: 1, a: arms, lcd }, 'wide'); world.innerHTML = svg(room('stage', true) + `<g transform="translate(170 192)"><g class="tvpose">${drawn(f)}</g></g>`); world.className = 'tvworld'; shown = -1; light(); weather(); pic.setAttribute('aria-label', 'Ponkotsu No. 3, the robot, is hosting a quiz show.'); };
-  async function quiz(n) {
-    done = true; if (!asks.length) return finish(); if (!n) { wrong = 0; await fuzz(500); sfx('jingle'); } if (!on || location.hash !== here) return; const x = asks[n]; host('？', 'happy'); let gone = [];
-    const put = () => { const all = shuffle(x.o.map((t, i) => [t, i])), note = h('div', { role: 'status' }), box = h('div.tvask', h('small', `Ponkotsu's quiz show · ${n + 1} of ${asks.length}`), h('h3', { tabindex: -1 }, J(x.q)), x.en && h('span.tven', x.en), h('div.tvopts', all.map(([t, i]) => h('button.tvopt', { type: 'button', disabled: gone.includes(i), onclick: e => choose(e.currentTarget, i) }, h('span', J(t, null))))), note); fill(sub, box); box.querySelector('h3').focus({ preventScroll: true });
-      const next = () => h('button.btn.main', { type: 'button', onclick: () => (n + 1 < asks.length ? quiz(n + 1) : finish()) }, n + 1 < asks.length ? 'Next question' : 'See your ending'), watch = () => x.mark && h('button.btn', { type: 'button', onclick: () => again(x.mark, () => { host('？', 'happy'); done = true; put(); }) }, 'Watch that bit again');
+  async function quiz(n, asks = ends, then = finish) {
+    const mid = then !== finish; done = true; caption(null); osd.textContent = ''; if (!asks.length) return then(); if (!n) { wrong = 0; await fuzz(500); sfx('jingle'); } if (!on || location.hash !== here) return; const x = asks[n]; host('？', 'happy'); let gone = [];
+    const put = () => { const all = shuffle(x.o.map((t, i) => [t, i])), note = h('div', { role: 'status' }), box = h('div.tvask', h('small', mid ? 'Quick break with Ponkotsu' : `Ponkotsu's quiz show · ${n + 1} of ${asks.length}`), h('h3', { tabindex: -1 }, J(x.q)), x.en && h('span.tven', x.en), h('div.tvopts', all.map(([t, i]) => h('button.tvopt', { type: 'button', disabled: gone.includes(i), onclick: e => choose(e.currentTarget, i) }, h('span', J(t, null))))), note); fill(sub, box); box.querySelector('h3').focus({ preventScroll: true });
+      const next = () => h('button.btn.main', { type: 'button', onclick: () => (n + 1 < asks.length ? quiz(n + 1, asks, then) : then()) }, n + 1 < asks.length ? 'Next question' : mid ? 'Back to the story' : 'See your ending'), watch = () => x.mark && h('button.btn', { type: 'button', onclick: () => again(x.mark, () => { host('？', 'happy'); done = true; put(); }) }, 'Watch that bit again');
       const choose = (b, i) => { if (i === x.right) { sfx('good'); b.classList.add('ok'); box.querySelectorAll('.tvopt').forEach(o => (o.disabled = true)); host('ピンポン', 'love', 'up up'); fill(note, h('p', h('strong', { lang: 'ja' }, 'ピンポーン！'), ' ' + (x.why || 'That\'s right.')), h('div.row', next(), watch())); } else { wrong++; sfx('near'); gone.push(i); b.disabled = true; b.classList.add('no'); host('ブー', 'sweat', 'head down'); fill(note, h('p', h('strong', { lang: 'ja' }, 'ブー！'), ' Even the robot gets things wrong. Have another go.'), h('div.row', watch())); } note.querySelector('button')?.focus({ preventScroll: true }); };
     }; put();
   }
-  function again(mark, back) { const s = m.scenes.findIndex(x => x.steps.some(t => t.t === 'mark' && t.id === mark)); if (s < 0) return back(); const i = m.scenes[s].steps.findIndex(t => t.id === mark), steps = m.scenes[s].steps; let k = i, n = 0; while (k < steps.length && n < 2) { if (spoken(steps[k])) { if (steps[k].t === 'talk') break; n++; } k++; } const keep = reel; jump(s, i); reel = keep; replay = { s, i: k, back }; play(); }
+  function again(mark, back) { const s = reel.findIndex(x => x.steps.some(t => t.t === 'mark' && t.id === mark)); if (s < 0) return back(); const steps = reel[s].steps, i = steps.findIndex(t => t.t === 'mark' && t.id === mark); let k = i, n = 0; while (k < steps.length && n < 2) { if (spoken(steps[k])) { if (steps[k].t === 'talk') break; n++; } k++; } const whole = reel; jump(s, i); reel = whole; replay = { s, i: k, back }; play(); }
   async function finish() {
-    const end = endOf(), e = m.endings?.find(x => x.end === end), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10); done = true; sfx(end === 'oops' ? 'melody' : 'win');
+    putPlace(a.id); const on_ = ANIME.find(x => x.series === a.series && x.n === a.n + 1), end = endOf(), e = m.endings?.find(x => x.end === end), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10); done = true; sfx(end === 'oops' ? 'melody' : 'win');
     cardBox.className = 'tvcard c-ending c-' + end; fill(cardBox, h('div', h('span.tvstamp', { lang: 'ja' }, end === 'oops' ? '珍' : '良'), h('h2', { lang: 'ja' }, jp(e?.jp || m.title)), h('small', `${ENDS[end] || 'The end'}: ${e?.en || m.en}`)));
-    const other = m.endings && !seen(a)[end === 'good' ? 'oops' : 'good'], rewatch = (s, i) => { fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; done = false; jump(s, i); play(); }, firstAsk = m.scenes.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).find(x => x[2].t === 'talk');
-    fill(sub, h('div.tvask', h('h3', { tabindex: -1 }, end === 'oops' ? 'Well, that worked out in the end.' : 'A perfect day out.'), h('p', e?.note || m.note), h('div.tvopts.two', firstAsk && h('button.btn.main', { type: 'button', onclick: () => { answers = {}; rewatch(firstAsk[0], firstAsk[1]); } }, end === 'oops' ? 'Go back and say it another way' : other ? 'Go back and try for the funny ending' : 'Answer differently'), fresh.length > 0 && h('button.btn', { type: 'button', onclick: ev => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); ev.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn', { href: '#/library/anime' }, 'More anime')))); sub.querySelector('h3').focus({ preventScroll: true });
+    const other = m.endings && !seen(a)[end === 'good' ? 'oops' : 'good'], rewatch = (s, i) => { fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; done = false; jump(s, i); play(); }, firstAsk = base.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).find(x => x[2].t === 'talk');
+    fill(sub, h('div.tvask', h('h3', { tabindex: -1 }, end === 'oops' ? 'You took the scenic route.' : 'You said it just right.'), h('p', e?.note || m.note), h('div.tvopts.two', on_ && h('a.btn.main', { href: '#/anime/' + on_.id }, `Next episode: ${on_.en}`), firstAsk && h('button.btn' + (on_ ? '' : '.main'), { type: 'button', onclick: () => { answers = {}; rewatch(firstAsk[0], firstAsk[1]); } }, end === 'oops' ? 'Go back and say it another way' : other ? 'Go back and try for the funny ending' : 'Answer differently'), fresh.length > 0 && h('button.btn', { type: 'button', onclick: ev => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); ev.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn', { href: '#/library/anime' }, 'More anime')))); sub.querySelector('h3').focus({ preventScroll: true });
     try { const r = await api('scenes', { id: a.id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { toast('You finished, but we couldn\'t save it. Check your connection.'); }
   }
+  // ---------- Chapters ----------
+  function menu() { const was = playing; if (on && !done) pause(); const free = Object.keys(seen(a)).length > 0, close = sheet('Chapters', h('ol.tvchapters', chapters.map(([s, c], i) => h('li', h('button.btn.wide', { type: 'button', disabled: !free && s > far, onclick: () => { close(); fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; if (!on) return power({ s, i: 0, answers: {} }); done = false; jump(s, 0); play(); } }, h('b', `${i + 1}. ${c.en}`), h('span', { lang: 'ja' }, plain(c.jp))))))); if (was) document.querySelector('#sheet-root dialog')?.addEventListener('close', () => setTimeout(() => location.hash === here && on && !playing && !done && play(), 30), { once: true }); }
   // ---------- The script, for reading along ----------
   function write() { fill(script, reel.map((x, s) => [h('li.tvalt', x.alt), x.steps.map((t, i) => spoken(t) && h('li', h('button.tvbtn.mini', { type: 'button', 'aria-label': `Play from here: ${t.en}`, onclick: () => { if (!on || done && !playing) return; jump(s, i); play(); } }, '▶'), h('div', h('b', t.who ? nameOf(t.who) : 'Announcement'), h('span', J(t.jp)), h('span.tven.always', t.en))))])); }
   let lock = null; const wake = async () => { try { lock = await navigator.wakeLock?.request('screen'); } catch {} }, rest = () => { lock?.release?.().catch(() => {}); lock = null; };

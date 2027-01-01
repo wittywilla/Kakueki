@@ -330,4 +330,28 @@ haru R shock reach,down; mike L smug up-l hold=letter,l
 ? ミケ は だれ に 手紙[てがみ] を 書[か]きました=書く か 。 | 魚屋[さかなや] さん です 。 | 先生[せんせい] です 。 | ハル です 。
 ? ミケ は 魚[さかな] を 何匹[なんびき] 頼[たの]みました=頼む か 。 | 三匹[さんびき] です 。 | 二匹[にひき] です 。 | 一匹[いっぴき] です 。
 ~ A letter starts with the person's name and へ. 匹 counts small animals and fish: 一匹, 二匹, 三匹. The sound changes each time.
+
+# m-n5-kyuukou | N5 | 急行[きゅうこう] が 好[す]き です | I love express trains
+[station wide] Maimai the snail waits on a platform, beaming. The sign on their shell says "express". Mimi the rabbit stands next to them.
+maimai R love; mimi L happy
+マイマイ> 今日[きょう] は 、 急行[きゅうこう] に 乗[の]ります=乗る ！|Today I'm taking the express!
+ミミ> いい です ね 。 何時[なんじ] です か 。|Nice. What time is it?
+[station mid] Maimai looks proud. Mimi looks at the clock.
+maimai R proud; mimi L puzzled
+マイマイ> 九時[くじ] です 。|Nine o'clock.
+ミミ> … 今[いま] 、 十時[じゅうじ] です よ 。|...It's ten now.
+[shock close] Maimai's eyestalks shoot up.
+maimai C! shock
+! ガーン
+マイマイ> えっ 。|What?
+[carriage wide] On a local train, Maimai cries. Mimi holds out a packed lunch.
+maimai R cry; mimi L happy hold,hold hold=bento,both,60
+マイマイ> 各駅停車[かくえきていしゃ] は 、 遅[おそ]い です 。|Local trains are slow.
+ミミ> はい 。 お弁当[べんとう] の 時間[じかん] が あります=ある よ 。|They are. So there's time for lunch.
+[flash mid] Maimai eats happily. Mimi smiles.
+maimai R eat; mimi L laugh
+マイマイ> … 各駅停車[かくえきていしゃ] も 、 好[す]き です 。|...I love local trains, too.
+? マイマイ は 、 どうして 急行[きゅうこう] に 乗[の]りません=乗る でした=です か 。 | 急行[きゅうこう] は 九時[くじ] でした=です から 。 | お弁当[べんとう] が ありません=ある でした=です から 。 | 各駅停車[かくえきていしゃ] が 好[す]き です から 。
+? 電車[でんしゃ] で 、 何[なに] を しました=する か 。 | お弁当[べんとう] を 食[た]べました=食べる 。 | 寝[ね]ました=寝る 。 | 本[ほん] を 読[よ]みました=読む 。
+~ 急行 stops at only some stations, and 各駅停車 stops at every one. The short way to say it is 各停.
 `;

@@ -110,7 +110,7 @@ Words the course doesn't teach go in `content/news-words.txt` and `content/brief
 
 ## Manga
 
-Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js`, or in the file for their level, `client/manga-n5.js` to `manga-n1.js`, as plain text. Every level has at least thirty, and each one has a question or a choice:
+Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js`, or in the file for their level, `client/manga-n5.js` to `manga-n1.js`, as plain text. Every level has at least thirty, and each one has a question or a choice. [STORIES.md](STORIES.md) describes the whole format, line by line, for manga and anime together. Five characters with their own shapes can star as well: `penda`, `ponkotsu`, `maimai`, `mimi` and `kumada`. This is a short one:
 
 ```
 # m-l-ame | N5 | 雨[あめ] | Rain

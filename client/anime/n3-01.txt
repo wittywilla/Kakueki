@@ -1,0 +1,320 @@
+# a-n3-1 | N3 | 二[ふた]つ目[め] の コップ | The Second Cup
+@ kind anime
+@ series five-minutes-to-the-last-train 1
+@ subtitles first
+@ about Ken is leaving on the last train. Haru has five minutes to say one sentence, and keeps talking about toothbrushes.
+@ stamp square dashed #0B6291 #B3352B | 終電 | 23:55 | cup 40 50 80; cup 64 54 62 ink=2
+@ cast クマダ kumada C Kumada
+@ cast ハル haru B Haru
+@ cast ケン ken G Ken
+@ cast 田所 clerk P Tadokoro
+@ cast 運転士 mei T The driver
+@ word 二[ふた]つ目[め] | the second
+@ word 歯[は]ブラシ | a toothbrush
+@ word 充電器[じゅうでんき] | a charger
+@ word 見送[みおく]り | seeing somebody off
+@ word おごり | a treat, paid for by somebody else
+@ word 二人分[ふたりぶん] | enough for two
+@ word 言[い]いたい | want to say
+@ word 引[ひ]かないで | don't catch (a cold)
+@ word お乗[の]り遅[おく]れ | missing a train, said politely
+@ word 行[い]ってほしくない | not wanting somebody else to go
+@ word 行[い]きたくない | not wanting to go yourself
+@ word んだろ | right? (casual)
+@ word お前[まえ] | you, between close friends
+@ word 俺[おれ] | I, casual and often used by men
+@ word ばか | idiot, here said fondly
+@ word 急[きゅう]に | suddenly
+@ word 呼[よ]び止[と]めた | called out to somebody to stop
+@ word 最終[さいしゅう] | the last
+@ word ご注意[ちゅうい] | care, said politely
+@ word かも | maybe
+@ word 五年前[ごねんまえ] | five years ago
+@ word 三年前[さんねんまえ] | three years ago
+@ word 言[い]えなかった | couldn't say
+@ word 買[か]いたかった | wanted to buy
+@ word つらそう | looking as if it hurts
+@ word こない | doesn't come
+@ word せーの | ready, set... before doing something together
+@ word どろぼう | a thief
+[station wide time=night] A nearly empty platform at night. Kumada, a large bear in an apron, wipes down his drinks stand.
+* noise evening
++ counter 172 172 130
++ kettle 130 122 60
+kumada 200 tired wear=apron
+* wait 1.2
+クマダ> もう すぐ 、 終[お]わり か 。 | Nearly done for the night.
+* camera in to=kumada zoom=2 in=0
+* wait .6
+kumada plain hold=cup,r
+* sound pour
+* wait 1.4
+[pane close time=night] A paper cup of coffee on the counter. A hand puts a second one next to it.
++ cup 140 150 190
+* wait 1
++ cup 215 150 190
+* sound thump
+* wait 1.2
+[station wide time=night] Kumada looks at the second cup, and then along the empty platform.
++ counter 172 172 130
++ cup 140 124 45
++ cup 168 124 45
+kumada 220 plain wear=apron face=-1
+* wait 1.6
+クマダ> … 遅[おそ]い な 。 | ...You're late. | whisper
+* titles
+% あと 五分[ごふん] | Five Minutes
+[station wide time=night] Two people come down the stairs with one big suitcase. Haru is wearing house slippers.
+* clock 23:55
+* noise platform
+kumada 290 plain wear=apron
+ken 190 happy hold=suitcase,l from=left by=walk in=2.6 wait=no
+haru 112 sweat from=left by=walk in=2.4
+ケン> 間[ま]に合[あ]った=間に合う な 。 | We made it.
+ハル> うん 。 … 歯[は]ブラシ 、 持[も]った=持つ ？ | Yeah. ...Got your toothbrush?
+ケン> 持[も]った=持つ 。 | Yes.
+ハル> 充電器[じゅうでんき] は ？ | Charger?
+ケン> 持[も]った=持つ 。 | Yes.
+* camera in to=haru zoom=2.2 in=0
+haru plain
+* wait 1
+ハル> … 歯[は]ブラシ は ？ | ...Toothbrush?
+* camera in to=ken zoom=2.2 in=0
+ken laugh
+ケン> さっき も 聞[き]いた=聞く よ 、 それ 。 | You just asked me that.
+[station mid time=night] Kumada leans over the counter.
+kumada 245 plain wear=apron
+haru 95 puzzled
+クマダ> お客[きゃく]さん 。 それ 、 スリッパ だ よ 。 | Hey. Those are slippers.
+* sound record-scratch
+haru shock
+* react haru surprised
+ハル> あ 。 | Oh.
+?> クマダ | 終電[しゅうでん] に 乗[の]る の は 、 どっち だ い ？ | Which of you is getting on the last train? | ハル
+- right | 乗[の]る の は こっち で 、 わたし は 見送[みおく]り です 。 | Ken is. I'm just here to see them off.
+- near | 二人[ふたり] とも 見送[みおく]り です 。 | We're both just here to see someone off. | … じゃあ 、 だれ が 乗[の]る ん だ い ？ | ...So who's getting on?
+kumada happy
+クマダ> 遠[とお]い の か い 。 | Going far?
+[station wide time=night] Ken answers. Haru studies the floor.
+* clock 23:56
+kumada 290 plain wear=apron
+ken 190 plain hold=suitcase,l
+haru 112 sad
+ケン> 仕事[しごと] で 、 三[さん]か月[げつ] 。 とても 寒[さむ]い 所[ところ] だ そう です 。 | Three months, for work. They say it's freezing there.
+* camera in to=haru zoom=2.3 in=0
+haru plain
+ハル> 手袋[てぶくろ] 、 持[も]った=持つ ？ | Got your gloves?
+* camera home in=0
+ken sweat
+ケン> … ハル 。 | ...Haru.
+* wait 1.2
+kumada happy
+* sound pour
+クマダ> はい 、 お茶[ちゃ] 二[ふた]つ 。 店[みせ] の おごり だ 。 | Here, two teas. On the house.
+haru puzzled
+ハル> あれ 、 コーヒー を … | Oh, I was going to ask for coffee...
+* mark tea
+クマダ> 今夜[こんや] は 、 お茶[ちゃ] の 顔[かお] を して=する いる よ 。 | You look like somebody who needs tea tonight.
+% あと 三分[さんぷん] | Three Minutes
+[station wide time=night] They sit side by side on a bench, each with a cup, looking straight ahead.
+* clock 23:57
+* noise evening
+ken 205 plain pose=sit hold=cup,r
+haru 120 plain pose=sit hold=cup,r
+* wait 2
+ハル> … おいしい ね 、 お茶[ちゃ] 。 | ...It's good, this tea.
+ケン> うん 。 | Yeah.
+* wait 1.8
+ハル> ケン が いない=いる 間[あいだ] 、 カレー が 余[あま]る ね 。 | There'll be curry left over, with you away.
+* camera in to=ken zoom=2.2 in=0
+ken happy
+ケン> 二人分[ふたりぶん] 作[つく]る から だ よ 。 | That's because you make enough for two.
+* camera in to=haru zoom=2.2 in=0
+haru sad
+* wait 1
+ハル> … もう ずっと 、 二人分[ふたりぶん] だった=です から 。 | ...It's been enough for two for so long.
+* wait 1.4
+[station mid time=night] Kumada wipes a cup and smiles to himself.
+kumada 240 happy wear=apron
+haru 95 puzzled
+クマダ> あの 夜[よる] も 、 お茶[ちゃ] だった=です ね 。 | It was tea that night, too.
+ハル> え ？ | Huh?
+クマダ> 三年前[さんねんまえ] 。 終電[しゅうでん] に 乗[の]り遅[おく]れた=乗り遅れる 人[ひと] が 、 二人[ふたり] 、 ここ で けんか を して=する いた=いる 。 | Three years ago. Two people who'd missed the last train stood here arguing.
+[station wide time=night cut=fade] Three years earlier. Haru and Ken, both out of breath, point at each other.
+* clock none
+* noise none
+haru 110 angry down,point
+ken 230 angry point,down
+ハル> あなた が 急[きゅう]に 呼[よ]び止[と]めた=呼び止める から ！ | Because you suddenly called me back!
+ケン> そっち が 、 切符[きっぷ] を 落[お]とした=落とす から でしょう ！ | Because you'd dropped your ticket!
+* wait 1
+ken plain down,hold hold=ticket,r
+* wait .8
+haru sweat
+ハル> … あ 。 わたし の だ 。 | ...Oh. That is mine.
+* react haru shy
+* wait 1
+[station wide time=night cut=fade] The bench again, tonight. They've both started to laugh.
+* clock 23:57
+* noise evening
+ken 205 laugh pose=sit hold=cup,r
+haru 120 laugh pose=sit hold=cup,r
+ケン> あの 切符[きっぷ] 、 まだ 持[も]ってる=持つ 。 返[かえ]す の 、 忘[わす]れてた=忘れる 。 | I've still got that ticket. I forgot to give it back.
+haru plain
+ハル> … うそ 。 | ...You don't.
+* wait 1.2
+* camera in to=ken zoom=2.2 in=0
+ken plain
+ケン> じゃあ 、 一緒[いっしょ] に 言[い]おう=言う 。 今[いま] 、 一番[いちばん] 言[い]いたい こと 。 せーの … | Then let's say it together. The thing we most want to say. Ready...
+* camera home in=0
+* wait .8
+ケン> 寂[さび]しい 。 | I'll miss you.
+haru sweat
+ハル> 歯[は]ブラシ 。 | Toothbrush.
+* sound record-scratch
+* wait 1.8
+* camera in to=haru zoom=2.2 in=0
+haru cry
+* wait 1.2
+[station mid time=night] Ken turns to look at Haru.
+* clock 23:58
+ken 235 plain
+haru 98 sad
+ケン> なあ 。 何[なに] か 、 言[い]いたい こと が ある ん じゃない の ？ | Hey. Isn't there something you want to say?
+haru sweat
+ハル> … 風邪[かぜ] 、 引[ひ]かないで ね 。 | ...Don't catch a cold.
+* wait .8
+ケン> それ じゃない と 思[おも]う 。 | I don't think that's it.
+* sound train-brake
+* wait .6
+[station wide time=night] The last train slides in behind them, its windows full of yellow light.
+* clock 23:59
++ train 190 118 300 back
+ken 215 plain hold=suitcase,l
+haru 105 shock
+* sound arrive
+* wait 1.4
+* sound doors
+box> 本日[ほんじつ] の 最終[さいしゅう] 電車[でんしゃ] です 。 お乗[の]り遅[おく]れ の ない よう 、 ご注意[ちゅうい] ください 。 | This is the last train today. Please board now.
+* camera in to=ken zoom=2 in=0
+ken sad
+* mark ask
+?> ケン | 本当[ほんとう] は 、 行[い]ってほしくない んだろ ？ | You don't really want me to go, do you? | ハル
+- right | 行[い]ってほしくない よ 。 でも 、 行[い]って=行く きて=くる 。 | No, I don't. But go, and come back.
+- near | 行[い]きたくない よ 。 | I don't want to go. | … 行[い]く の は 、 お前[まえ] じゃない 。 俺[おれ] だ よ 。 | ...You're not the one going. I am.
+- wrong | 別[べつ]に 。 好[す]き に すれば=する ？ | Not really. Do what you like. | … そう か 。 | ...Right.
+&= good | スリッパ | Slippers | 行ってほしくない means you don't want somebody else to go. 行きたくない would be about Haru going. Haru said it, with forty seconds left.
+[station wide time=night] Ken laughs with wet eyes, and takes two tickets out of his pocket.
++ train 190 118 300 back
+ken 215 cry hold,down hold=ticket,l
+haru 105 cry
+ケン> やっと 言[い]って=言う くれた=くれる 。 | You finally said it.
+ケン> 空港[くうこう] まで の 切符[きっぷ] 。 二枚[にまい] 、 買[か]って=買う おいた=おく 。 | Tickets to the airport. I bought two.
+haru shock
+ハル> えっ 。 でも 、 わたし 、 スリッパ … | What? But I'm in my slippers...
+* sound melody
+* camera in to=ken zoom=2 in=0
+ケン> 知[し]ってる=知る 。 | I know.
+* wait .6
+* camera home in=0
+haru laugh
+ken 300 laugh by=run wait=no
+haru 262 laugh by=run
+* sound doors
+* wait .8
+&= oops | 左[ひだり] の ポケット | Left Pocket | 行ってほしくない means you don't want somebody else to go. Haru couldn't say it in time. They did in the end, by text.
+[station wide time=night] The doors close between them. Ken puts a hand on the glass.
+* sound doors
++ train 190 118 300
+haru 70 sad face=1
+* wait 1.6
+[station close time=night] Haru's phone lights up.
+* sound phone-buzz
+haru C plain hold=phone,r
+ケン> 左[ひだり] の ポケット 。 | Left pocket. | write
+haru puzzled
+* wait .8
+haru shock hold=ticket,r
+ハル> … 空港[くうこう] まで の 切符[きっぷ] 。 | ...A ticket to the airport.
+haru cry
+* wait 1
+ハル> もっと 早[はや]く=早い 言[い]って=言う よ 。 行[い]ってほしくない よ 、 ばか 。 | You could've said. I don't want you to go, you idiot.
+* wait 1
+haru 360 laugh by=run
+* sound running
+* wait .6
+&= always
+% 十秒[じゅうびょう] | Ten Seconds
+[station wide time=night] The bench. Nobody's there now. Two paper cups stand side by side, one with steam still rising from it.
+* clock 0:00
+* noise none
++ bench 170 172 150
++ cup 145 150 42
++ cup 190 150 42
+* wait 1.8
+[station wide time=night cut=cut] The train stands at the platform with its doors shut and its lights on. It isn't moving.
+* clock 0:00
+* noise none
++ train 170 118 320
+* wait 1.5
+* sound clock-tick
+* wait 2
+* sound clock-tick
+* wait 2
+[station mid time=night] Tadokoro, the station worker, holds up a watch.
+clerk 220 puzzled hold=stopwatch,r
+kumada 96 plain wear=apron
+田所> … 七[なな] 、 八[はち] 、 九[きゅう] … | ...seven, eight, nine...
+* wait .6
+* sound leave
+* noise train
+* wait 1.6
+* noise none
+* clock none
+clerk sweat
+* mark ten
+田所> ほら 、 また 十秒[じゅうびょう] 遅[おく]れた=遅れる 。 毎晩[まいばん] な ん です よ 。 | There, ten seconds late again. It's every single night.
+クマダ> 運転士[うんてんし] さん が 、 だれ か を 待[ま]って=待つ いる の かも ね 。 | Maybe the driver's waiting for somebody.
+clerk plain
+田所> まさか 。 … で 、 クマダ さん 。 | As if. ...Anyway, Kumada.
+[station wide time=night] Tadokoro points at the cup nobody has touched.
++ counter 172 172 130
++ cup 168 124 45
+kumada 235 plain wear=apron
+clerk 84 puzzled down,point
+田所> その コーヒー 、 だれ の 分[ぶん] です か 。 | Who's that coffee for?
+* camera in to=kumada zoom=2.1 in=0
+* wait 1.8
+* mark cup
+クマダ> 終電[しゅうでん] まで に は 戻[もど]る 、 と 言[い]った=言う 人[ひと] の 分[ぶん] 。 | For someone who said he'd be back before the last train.
+田所> … いつ の 話[はなし] です か 。 | ...When was this?
+* wait 1.2
+クマダ> 五年前[ごねんまえ] 。 | Five years ago.
+* wait 1.6
+[window mid time=night] The driver's cab of the last train. The driver looks back at the platform lights getting smaller.
+* noise train
+mei 170 plain wear=work
+* wait 1.8
+運転士> 十秒[じゅうびょう] 、 待[ま]った=待つ よ 。 | I gave you ten seconds.
+* camera in to=mei zoom=1.5 in=2.5
+mei sad
+* wait .8
+運転士> … 今日[きょう] も 、 いなかった=いる ね 。 お父[とう]さん 。 | ...You weren't there tonight either, Dad.
+* wait 2
+&= next | 傘[かさ] どろぼう | The Umbrella Thief
+[station wide time=night weather=rain] Rain. A soaked man in a suit holds a bright pink umbrella behind his back.
+* clock 23:55
+* noise rain
+boss 190 sweat hold=umbrella,r
+kumada 290 puzzled wear=apron
+クマダ> その 傘[かさ] 、 お客[きゃく]さん の じゃない ね 。 | That umbrella isn't yours, is it?
+! ザー
+? ハル は 、 どうして 歯[は]ブラシ の こと を 二回[にかい] も 聞[き]きました=聞く か 。 | 本当[ほんとう] に 言[い]いたい こと が 言[い]えなかった=言える から です 。 | ケン が 歯[は]ブラシ を 忘[わす]れた=忘れる から です 。 | 歯[は]ブラシ を 買[か]いたかった から です 。
+= ask | Haru talks about toothbrushes and gloves to avoid the one thing they mean. | Why did Haru ask about the toothbrush twice?
+? クマダ は 、 どうして コーヒー で は なくて 、 お茶[ちゃ] を 出[だ]しました=出す か 。 | ハル が つらそう に 見[み]えた=見える から です 。 | コーヒー が なかった=ない から です 。 | ケン が お茶[ちゃ] を 頼[たの]んだ=頼む から です 。
+= tea | お茶の顔をしている, "you look like tea". It was tea the first time, too. | Why did Kumada serve tea, not coffee?
+? 終電[しゅうでん] は 、 毎晩[まいばん] いつ 出[で]ます=出る か 。 | 十秒[じゅうびょう] 遅[おく]れて=遅れる 出[で]ます=出る 。 | 時間[じかん] どおり に 出[で]ます=出る 。 | 五分[ごふん] 早[はや]く=早い 出[で]ます=出る 。
+= ten | Tadokoro times it every night. It's always ten seconds late. | When does the last train leave each night?
+? 二[ふた]つ目[め] の コーヒー は 、 だれ の 分[ぶん] です か 。 | 五年前[ごねんまえ] から 戻[もど]って=戻る こない=くる 人[ひと] の 分[ぶん] です 。 | 田所[たどころ] さん の 分[ぶん] です 。 | 運転士[うんてんし] さん の 分[ぶん] です 。
+= cup | He said he'd be back before the last train, and that was five years ago. | Who is the second coffee for?
+~ 〜てほしい is what you want somebody else to do, and 〜たい is what you want to do yourself.

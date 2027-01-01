@@ -387,6 +387,24 @@ Object.assign(PROP, PROPS); Object.assign(GRIP, GRIPS); Object.assign(DIM, DIMS)
     + small(24, .5, dark(person('jii', 'plain', { a: 'down down' }, 1))) + small(-14, .5, dark(person('gran', 'happy', { wear: 'yukata', a: 'front front' }, 1))) + small(50, .45, cat('happy', {}, 1))
     + `<rect x="-65" y="-45" width="130" height="84" fill="${W}" opacity=".22"/></g>` + b(-65, -45, 130, 84, 'none', 0, 1.6) + p('M-62 47h20', 'none', 1.2, M);
   DIM.oldphoto = [75, 55]; GRIP.oldphoto = [-60, 50, 40, 0];
+  // A working timetable: one slanting line for each train, and one in red that stops halfway.
+  PROP.diagram = b(-84, -52, 168, 104, W, 2, 2.6) + [-36, -18, 0, 18, 36].map(y => p(`M-76 ${y}h152`, 'none', .8, M)).join('') + [-60, -40, -20, 0, 20, 40, 60].map(x => p(`M${x}-44v88`, 'none', .8, M)).join('')
+    + [-76, -58, -44, -22, 2, 30, 44].map(x => p(`M${x}-44l32 88`, 'none', 1.2)).join('') + [-70, -36, -14, 14, 38].map(x => p(`M${x} 44l34-88`, 'none', 1.2)).join('') + p('M-30-44l17 44q13 1 26 0l17 44', 'none', 3, '#D8323C') + o(-13, 0, 2.6, 2.6, '#D8323C', 0) + o(13, 0, 2.6, 2.6, '#D8323C', 0);
+  // A class photo: a teacher and eleven children outside a wooden school.
+  const pupil = (x, y, k, hair) => `<g transform="translate(${x} ${y}) scale(${k})">` + p('M-9 26v-10q0-8 9-8t9 8v10z', hair ? G : W, 2) + o(0, 0, 8, 8.5, W, 2) + p(hair ? 'M-8 2q-2-11 8-11t8 11q-3-6-8-6t-8 6z' : 'M-8-1q0-8 8-8t8 8q-8-3-16 0z', K, 1) + o(-3, 1, .8, 1, K, 0) + o(3, 1, .8, 1, K, 0) + p('M-2 4.500q2 1.500 4 0', 'none', 1) + '</g>';
+  PROP.classphoto = b(-75, -55, 150, 110, W, 2, 3.4) + b(-65, -45, 130, 84, G, 0, 0) + p('M-56-22l56-20l56 20z', M, 1.6) + b(-50, -22, 100, 40, W, 0, 1.6) + [-15, -8, -1, 6].map(y => p(`M-50 ${y}h100`, 'none', .7, M)).join('') + [-40, -18, 24].map(x => b(x, -16, 15, 14, M, 0, 1.4)).join('')
+    + pupil(46, -2, 1.25, 1) + [-52, -33, -14, 5, 24].map((x, i) => pupil(x, 5, .85, i % 2)).join('') + [-56, -36, -16, 4, 24, 44].map((x, i) => pupil(x, 21, .85, i % 2 === 0)).join('') + b(-65, -45, 130, 84, 'none', 0, 1.6) + b(-73, 40, 146, 13, W, 0, 0) + p('M-62 47h20', 'none', 1.2, M);
+  // An envelope with "letter of resignation" down the front, and a small date in the corner.
+  const word = (x, y, size, s) => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${K}" font-family="Hiragino Mincho ProN,Noto Serif JP,Yu Mincho,serif">${s}</text>`;
+  PROP.resignation = b(-26, -46, 52, 92, W, 2, 2.4) + p('M-26-36h52', 'none', 1.2, M) + word(0, -10, 17, '退') + word(0, 10, 17, '職') + word(0, 30, 17, '届') + [...'二月九日'].map((c, i) => word(-20, 19 + i * 6, 5.5, c)).join('');
+  // Old rails seen from the side of the line, with weeds coming up between the sleepers.
+  PROP.track = [-150, -110, -70, -30, 10, 50, 90, 130].map(x => p(`M${x}-14l-10 24h22l6-24z`, G, 1.6)).join('') + b(-180, -14, 360, 4, M, 0, 1.6) + b(-180, 4, 360, 6, M, 0, 1.8) + [-128, -52, 30, 112].map(x => p(`M${x} 4q-2-12-8-16M${x} 4q0-14 3-20M${x} 4q3-10 9-13`, 'none', 1.8)).join('');
+  // Wall clocks at two times stories need: just before half past five, and eight sharp.
+  const face = (h, m) => o(0, 0, 40, 40, W, 3.4) + Array.from({ length: 12 }, (_, i) => `<g transform="rotate(${i * 30})">${p(i % 3 ? 'M0-35v4' : 'M0-35v7', 'none', i % 3 ? 1.6 : 2.6)}</g>`).join('') + `<g transform="rotate(${h * 30 + m / 2})">${p('M0 4v-22', 'none', 4)}</g><g transform="rotate(${m * 6})">${p('M0 6v-34', 'none', 2.8)}</g>` + o(0, 0, 2.6, 2.6, K, 0);
+  PROP.clockfive = face(5, 29); PROP.clockeight = face(8, 0);
+  // A thick card ticket from long ago, with a punched hole and the name of a station that isn't there any more.
+  PROP.oldticket = b(-46, -28, 92, 56, W, 2, 2.6) + `<rect x="-46" y="-28" width="92" height="56" rx="2" fill="${DOTS}" opacity=".35"/>` + b(-41, -23, 82, 46, 'none', 1, 1) + word(0, 2, 19, '月見沢') + word(0, 15, 7, 'ゆき') + p('M-34-14h30', 'none', 1.4) + o(37, -19, 4, 4, K, 0);
+  Object.assign(DIM, { clockfive: [40, 40], clockeight: [40, 40], oldticket: [46, 28], diagram: [84, 52], classphoto: [75, 55], resignation: [26, 46], track: [180, 16] }); Object.assign(GRIP, { oldticket: [-36, 20, 30, 0], classphoto: [-60, 50, 40, 0], resignation: [0, 40, 44, 0] });
   // A grand portrait in a heavy frame: a cat very like Mike, crowned, on a cushion.
   PROP.kingcat = b(-50, -62, 100, 124, G, 2, 3.4) + b(-44, -56, 88, 112, W, 0, 1.4) + b(-39, -51, 78, 102, W, 0, 2.4) + `<rect x="-39" y="-51" width="78" height="102" fill="${DOTS}" opacity=".5"/>`
     + [[-47, -59], [47, -59], [-47, 59], [47, 59]].map(([x, y]) => o(x, y, 4, 4, W, 1.6)).join('') + p('M-39-20q10-8 0-31M39-20q-10-8 0-31', 'none', 1.4, M)
@@ -463,7 +481,7 @@ const SOLID = { clock: 40, cake: 45, calendar: 42, laptop: 50, photo: 46, book: 
 const solids = x => [...figs(x).map(f => { const h = headBox(f), flat = pose(f.q).flat; return flat ? { left: f.at - 85 * f.k, right: f.at + 85 * f.k, top: f.g - 40 * f.k, bottom: f.g } : { left: h.left - 4 * f.k, right: h.right + 4 * f.k, top: h.bottom, bottom: Math.min(200, f.g) }; }), ...(x.prop || []).filter(v => SOLID[v[0]]).map(([n, at, y, size = 100]) => { const r = SOLID[n] * size / 100; return { left: at - r, right: at + r, top: y - r, bottom: y + r }; })];
 // What an anime needs: one figure on its own with its feet at the origin, one prop, and a background by itself.
 // On film Mike sits lower in a middle shot, cut off by the frame like everyone else, so he never hangs in the air.
-export const placed = x => figs(x, 1), figure = f => { LW = 2.4 / Math.sqrt(f.k); try { return OWN[f.n] ? staff(f, f.mirror) : f.n === 'mike' ? cat(f.mood, f.k > 2 ? { ...f.q, close: 1 } : f.q, f.mirror) : person(f.n, f.mood, f.q, f.mirror); } finally { LW = 2.4; } };
+export const headOf = headBox, placed = x => figs(x, 1), figure = f => { LW = 2.4 / Math.sqrt(f.k); try { return OWN[f.n] ? staff(f, f.mirror) : f.n === 'mike' ? cat(f.mood, f.k > 2 ? { ...f.q, close: 1 } : f.q, f.mirror) : person(f.n, f.mood, f.q, f.mirror); } finally { LW = 2.4; } };
 export const propArt = n => PROP[n], backdrop = (name, wide, cx = 170, cy = 100) => BG[name](wide, cx, cy), flatPose = q => !!pose(q).flat, TONES = DEFS;
 export const NAMES = { figures: [...Object.keys(CAST), 'mike', ...Object.keys(OWN)], props: Object.keys(PROP), backgrounds: Object.keys(BG), poses: Object.keys(POSE), catPoses: Object.keys(C_POSE), moods: [...new Set([...Object.keys(FACE), ...Object.keys(CAT)])], arms: Object.keys(ARM), catArms: [...Object.keys(C_ARM), ...Object.keys(C_SET)], wear: Object.keys(WEAR), held: Object.keys(GRIP) };
 // Puts a sound word in the emptiest place: never over a line, and off faces, bodies and props when there is room.

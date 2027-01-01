@@ -36,7 +36,7 @@ test('every name a script may use can really be drawn', () => {
 
 test('every sound a script may use exists', () => {
   const src = readFileSync(new URL('../client/sound.js', import.meta.url), 'utf8'), keys = name => { const from = src.indexOf(`const ${name} = {`); assert.ok(from >= 0, name); return src.slice(from, src.indexOf('\n};', from)); };
-  const FX = keys('FX'), BEDS = keys('BEDS'); for (const n of N.SOUNDS) assert.match(FX, new RegExp(`(^|[\\s{,])${n}\\b`), n); for (const n of N.NOISES) if (n !== 'none') assert.match(BEDS, new RegExp(`(^|[\\s{,])${n}\\b`), n);
+  const FX = keys('FX'), BEDS = keys('BEDS'); for (const n of N.SOUNDS) if (!N.RECORDED.includes(n)) assert.match(FX, new RegExp(`(^|[\\s{,])${n}\\b`), n); for (const n of N.NOISES) if (n !== 'none' && !N.LOOPS.includes(n)) assert.match(BEDS, new RegExp(`(^|[\\s{,])${n}\\b`), n);
 });
 
 test('an episode comes out in order, with its questions', () => {
