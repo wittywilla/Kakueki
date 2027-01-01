@@ -39,7 +39,10 @@ const FACE = '#3A2B2B';
 let born = 0;
 export const pace = () => { const at = k => (born * k + .17) % 1; born++; return `--tb:${(3.7 + at(.7548777) * 3.6).toFixed(2)}s;--tm:${(8.5 + at(.5698403) * 6).toFixed(2)}s;--ts:-${(at(.6180340) * 40 + 1).toFixed(2)}s`; };
 const alive = kids => `<g class="alive" style="${pace()}">${kids}</g>`, eyes = kids => `<g class="a-eyes"><g class="blink">${kids}</g></g>`;
+// More faces, added by other files: { kind: (x, y, size) => drawing }.
+export const FACES = {};
 export function animal(kind, x, y, k = 1, id = '', feet = '') {
+  if (FACES[kind]) return FACES[kind](x, y, k);
   const o = { shiba: ['#E0A050', '#FFF4E2', '#2F9A63'], penguin: ['#33475B', '#FFFFFF', '#28405E'], rabbit: ['#F3EDEA', '#FFFFFF', '#9A78B5'], bear: ['#9B6B48', '#F0D9BE', '#C4402F'], tanuki: ['#A98A6B', '#F2E3CF', '#28405E'], redpanda: ['#B9562F', '#FFF4E8', '#28405E'] }[kind];
   const ear = s => (kind === 'rabbit' ? e(s * 11, -46, 6, 20, o[0]) + e(s * 11, -44, 3, 14, '#F2B7BE') : kind === 'shiba' ? p(`M${s * 24}-14l${-s}-20l${s * -15} 9z`, o[0]) : kind === 'redpanda' ? p(`M${s * 27}-12l0-20l${s * -17} 7z`, o[1]) + p(`M${s * 23}-16l0-9l${s * -9} 4z`, '#5A2C1E') : c(s * 18, -24, 8, o[0]));
   const ears = kind === 'penguin' ? '' : `<g class="a-ear">${ear(-1)}</g><g class="a-ear r">${ear(1)}</g>`;

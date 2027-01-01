@@ -38,6 +38,8 @@ export function dailyTools({ s, g, set, panel, view, show, live, next, wait, jud
     readoff({ prompt, line, kind = 'notice', title, k, rows, answer, good, wrong = 'Look at each line again. Tap English for a hint.' }) {
       return s.solve(prompt, { line, answer, right: good, wrong, list: rows, box: bs => h('div.dpaper.' + kind, h('div.dhead', k && pic(k), h('strong', words(title[0])), small(title[1])), bs), draw: (b, o) => { b.className = 'dline'; b.append(h('span', words(o.ja)), small(o.en)); } });
     },
+    // list: [{ v, k, en }]. Small pictures to choose from, such as the marks on a care label.
+    picture({ prompt, line, list, answer, good, wrong }) { return s.solve(prompt, { line, answer, right: good, wrong, list, box: bs => h('div.dpics', bs), draw: (b, o) => { b.className = 'dpicture'; b.setAttribute('aria-label', o.en); b.append(pic(o.k)); } }); },
     // items: [{ k, o?, ja, en, to, why }], boxes: [{ v, ja, en, tone?, k? }]. `to` may be a list when more than one place is fine. Gives back how many went somewhere else first.
     async putin({ prompt, line, items, boxes, done: well = 'Everything\'s in the right place.', hint = 'Drag it, or pick it and then pick a place.' }) {
       let held = null, slips = 0; const missed = new Set(), left = new Set(items), say = h('p.dstatus', { role: 'status' }), ends = [];

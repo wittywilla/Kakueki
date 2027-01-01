@@ -2,6 +2,10 @@
 
 ## Next
 
+- **The konbini and the supa are more than shopping now.** Pay a bill, send a parcel, print a document, heat your lunch, read a label, catch the evening stickers, buy a whole fish, or work a shift yourself.
+- **Pay first:** a small game in both shops about what you may do before the register, and what has to wait until after it, such as blending a smoothie or adding hot water to cup noodles.
+- **Eight new places in side quests:** the laundromat, the ramen shop, the bakery, the hair salon, karaoke, the library, the drugstore and the summer festival. Each has three things to do, from N5 up to N2 or N1.
+- **Sort it out:** a trash game with the real rules of twelve towns. Each one names the official page it came from and the day it was checked.
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).
 - Progress in Kakueki is part of your iPhone, iPad or Android device's own backup, if you have that turned on.

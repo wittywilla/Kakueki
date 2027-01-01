@@ -32,3 +32,16 @@ test('daily: everything on a menu can be opened by its link and comes to an end'
   for (const q of DAILY) { let list; await q.play(new Proxy({}, { get: (o, n) => (n === 'menu' ? async x => { list = x.list; throw 0; } : () => {}) })).catch(e => { if (e !== 0) throw e; }); assert.ok(list?.length, q.id); assert.ok(list.length < 3 || new Set(list.map(x => x.level)).size > 1, `${q.id} is all at one level`); }
 });
 test('daily: no drawing has a hole in it', () => { for (const k of PIC_KEYS) for (const o of [undefined, new Set(['cap', 'label', 'rinse', 'crush', 'empty', 'open', 'tie', 'flat', 'set'])]) assert.ok(!/NaN|undefined/.test(picture(k, o)), k); });
+test('daily: nothing is opened, filled or eaten before it has been paid for', async () => {
+  const seen = [], said = [], s = new Proxy({ menu: async () => 'first', vary: (k, l) => l[said.length % l.length], pick: l => l[0], shuffle: l => l, chance: () => true, choose: async () => 0, blank: async () => true, putin: async o => { said.push(o); return 0; }, bench: async o => { seen.push(o); return 0; } }, { get: (o, k) => (k in o ? o[k] : k === 'then' ? undefined : async () => true) });
+  for (const id of ['d-konbini', 'd-konbini', 'd-konbini', 'd-supa']) await DAILY.find(q => q.id === id).play(s);
+  assert.ok(seen.length >= 4); for (const { jobs } of seen) { assert.ok(jobs.some(j => j.v === 'pay')); for (const j of jobs.filter(j => ['lid', 'mix', 'eat'].includes(j.v))) assert.ok([j.after].flat().includes('pay'), j.en); }
+  for (const { items } of said) { assert.ok(items.some(x => x.to === 'now') && items.some(x => x.to === 'after')); for (const x of items) if (/drinking|biting|opening|making|heating/.test(x.en)) assert.equal(x.to, 'after', x.en); }
+});
+test('daily: a yukata goes on left over right', async () => {
+  let b; const s = new Proxy({ menu: async () => 'yukata', pick: l => l[0], shuffle: l => l, choose: async () => 0, blank: async () => true, bench: async o => { b = o; return 0; } }, { get: (o, k) => (k in o ? o[k] : k === 'then' ? undefined : async () => true) });
+  await DAILY.find(q => q.id === 'd-matsuri').play(s); const at = v => b.jobs.find(j => j.v === v); assert.ok(at('left').after.includes('right')); assert.ok(!at('right').after.includes('left')); assert.ok(at('obi').after.includes('left'));
+});
+test('daily: at least eight places besides the konbini and the supa, each with something for beginners and for later', () => {
+  const towns = DAILY.filter(q => !/^d-(konbini|supa|gomi)/.test(q.id)); assert.ok(towns.length >= 8); for (const q of towns) assert.ok(Object.keys(q.endings).length >= 6, q.id);
+});

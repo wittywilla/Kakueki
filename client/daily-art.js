@@ -1,10 +1,12 @@
+import { MORE } from './daily-pics.js';
 // Drawings for the "daily" side quests: things you can pick up, and the places you go. All original, in the same flat style as art.js.
-import { FRAMES, brush, icon } from './art.js';
+import { FRAMES, FACES, brush, icon } from './art.js';
 const { r, c, e, p, ln, t, sky, town, windowAt, animal } = brush;
 const K = '#3A2B2B', edge = (q = '#7A878F', w = 1.5) => `stroke="${q}" stroke-width="${w}" stroke-linejoin="round"`;
 // ---- things, each in a 48 x 48 square. Some change as you work on them: o is a set of what's been done. ----
 const has = (o, k) => !!o?.has?.(k);
 const PICS = {
+  ...MORE,
   // trash
   pet: o => (has(o, 'crush') ? p('M12 24l4-3l3 3l5-4l4 4l5-3l4 4v11q-12 4-25 0z', '#CDE9F4', edge('#6A9DB3')) + (has(o, 'cap') ? '' : r(21, 15, 7, 5, '#3D8FC4', 1)) : p('M19 11h10l4 8v21q0 4-4 4H19q-4 0-4-4V19z', '#CDE9F4', edge('#6A9DB3')) + r(20, 7, 8, 4, '#CDE9F4', 1, edge('#6A9DB3', 1)) + (has(o, 'cap') ? '' : r(18.5, 3, 11, 6, '#3D8FC4', 2)) + (has(o, 'label') ? '' : r(15, 22, 18, 12, '#4FA05A') + r(18, 26, 12, 3, '#FFFFFF', 1))) + (has(o, 'rinse') ? ln('M38 14l3-3M40 20h4M8 20h-4M10 14l-3-3', '#3D8FC4', 2) : has(o, 'crush') ? '' : r(17, 37, 14, 4, '#C98A3C', 1, 'opacity=".7"')),
   cap: () => r(13, 17, 22, 14, '#3D8FC4', 3) + e(24, 17, 11, 4, '#7CBDE2') + ln('M17 22v7M21 23v7M26 23v7M31 22v7', '#2A6E9C', 1.5), petlabel: () => p('M9 14h30v20H9z', '#4FA05A', edge('#2F6F3B')) + r(15, 20, 18, 8, '#FFFFFF', 1) + t(24, 27, 'お茶', '#2F6F3B', 7),
@@ -31,7 +33,7 @@ export const picture = (k, o) => (PICS[k] ? `<svg viewBox="0 0 48 48" aria-hidde
 
 // ---- places ----
 // Where a street puts its trash out. o.town says what it looks like, o.night makes it dark, and o.bags is how many are there already.
-const wide = s => [-400, 0, 400].map(x => `<g transform="translate(${x} 0)">${s}</g>`).join('');
+export const wide = s => [-400, 0, 400].map(x => `<g transform="translate(${x} 0)">${s}</g>`).join('');
 const firs = (y, q, top) => [[22, 1], [44, .7], [276, .8], [378, .9]].map(([x, k]) => `<g transform="translate(${x} ${y}) scale(${k})">${r(-2, -8, 4, 8, '#7D5437') + p('M0-44l12 20h-6l9 16h-30l9-16h-6z', q) + (top ? p('M0-44l7 12q-4 2-7 0q-4 3-7 0zM-13-11q6-3 13 0t13 0l2 3h-30z', '#FFFFFF') : '')}</g>`).join('');
 const LOOK = {
   city: y => town(y), sea: y => wide(r(0, y - 34, 400, 34, '#5BA7C9') + p(`M190 ${y - 34}q16-17 40-13q22-9 34 13z`, '#8DB08A') + ln(`M20 ${y - 24}h34M96 ${y - 14}h44M292 ${y - 25}h30M350 ${y - 12}h34`, '#CDE9F3', 2)),
@@ -68,6 +70,7 @@ export function folk(kind, x, y, k = 1.02, o = {}) {
   if (o.wear) s = s.replace('<g class="a-head">', o.wear + '<g class="a-head">');
   return (o.sit ? '' : e(x, y + 60 * k, 25, 4, '#00000022')) + s;
 }
+for (const kind of Object.keys(NEW)) FACES[kind] = (x, y, k) => folk(kind, x, y, k, { sit: true });
 Object.assign(FRAMES, {
   'gomi-room': o => { const n = o.bags ?? 2, snow = o.town === 'snow', dark = o.night; return (dark ? nightSky + town(150, '#3A4675', '#323D69') : sky(o.weather || 'sun', 150) + (LOOK[o.town] || LOOK.city)(150)) + r(0, 148, 400, 92, dark ? '#4A5170' : snow ? '#E9F0F4' : '#B9BEC2') + r(0, 145, 400, 6, dark ? '#69718F' : snow ? '#F8FBFC' : '#D9DDDF') + wide(ln('M10 226h46M90 226h46M170 226h46M250 226h46M330 226h46', dark ? '#8A92B0' : snow ? '#D3DFE6' : '#E9ECEE', 4))
     + r(122, 80, 136, 68, dark ? '#6E7596' : '#E4DCCB', 2) + [0, 1, 2].map(i => ln(`M123 ${98 + i * 16}h134`, dark ? '#626A8C' : '#D3C8B2', 1)).join('') + r(118, 75, 144, 7, dark ? '#555D7E' : '#A59880', 2) + (snow ? p('M117 76q6-9 22-7t40-1t44 0t40 8z', '#FFFFFF') : '') + r(204, 94, 46, 36, '#FFFFFF', 2, edge('#5A7F5E', 2)) + t(227, 107, 'ごみ', '#2E6B44', 11) + ln('M210 114h34M210 121h24', '#9CC7AE', 2)
