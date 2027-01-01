@@ -26,6 +26,7 @@ Errors are `{ "error": "text for the person" }` with a 4xx or 5xx status. A POST
 **`POST /api/join`** (signed in): `{ id, how, file, of, key, lessons }`.
 - `id`: 8 to 64 of `A-Z a-z 0-9 _ -`, new for each attempt and the same for each retry of it. If this account has used it already, nothing is done and the answer has `again: true`.
 - `how`: `combine`, `replace` or `undo`.
+- `copy`, optional: the `copy` they were looking at when they chose. If it isn't the current one, nothing is saved: 409 `{ error, changed: true }`. Without this, progress that was reset in between would be copied back in. A repeated `id` is answered first.
 - `of`: for `undo`, the `id` of the backup to put back. 404 if it's gone.
 - `key`: the password, worked out as for signing in. `replace` and `undo` need it if this account has any progress: 403 without it or if it's wrong.
 - `file`: for the others, the text of an export. At most 32 MB. The whole body may be 40 MB.
