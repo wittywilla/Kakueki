@@ -1,17 +1,18 @@
 //! Puts a server on a local port.
 use crate::{AnyError, Body, Request, Server};
 use axum::{Router, body::{Body as Out, to_bytes}, extract::{ConnectInfo, State}, http::{Request as In, Response, header}};
-use std::{net::SocketAddr, sync::Arc};
-use tokio::net::TcpListener;
+use std::{net::SocketAddr, sync::Arc, time::Duration};
+use tokio::{net::TcpListener, sync::Notify};
 use tokio_util::io::ReaderStream;
 
 const MOST: usize = 3_000_000;
 #[derive(Clone)] struct Here(Arc<Server>, u16);
 
-/// Answers until the program ends.
+/// Answers until `Server::stop` is called. Answers already being made get two seconds. To restart, open the server again and serve it again.
 pub async fn serve(listener: TcpListener, server: Arc<Server>) -> Result<(), AnyError> {
-    let port = listener.local_addr()?.port(); let app = Router::new().fallback(one).with_state(Here(server, port));
-    Ok(axum::serve(listener, app.into_make_service_with_connect_info::<SocketAddr>()).await?)
+    let port = listener.local_addr()?.port(); let app = Router::new().fallback(one).with_state(Here(server.clone(), port)); let asked = Arc::new(Notify::new()); let a = asked.clone();
+    let all = axum::serve(listener, app.into_make_service_with_connect_info::<SocketAddr>()).with_graceful_shutdown(async move { server.stopped.notified().await; a.notify_one(); });
+    tokio::select! { r = all => Ok(r?), _ = async { asked.notified().await; tokio::time::sleep(Duration::from_secs(2)).await } => Ok(()) }
 }
 
 async fn one(State(Here(server, port)): State<Here>, ConnectInfo(from): ConnectInfo<SocketAddr>, r: In<Out>) -> Response<Out> {

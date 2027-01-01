@@ -1,35 +1,43 @@
 //! For tests only, in builds with the "drive" feature: works the window from outside, silently, with a pretend microphone and a temporary folder.
-//! None of this is in an ordinary build. Set KAKUEKI_TRIAL_HOME and KAKUEKI_TRIAL_DRIVE (a port). KAKUEKI_TRIAL_VOICE is optional.
-use axum::{Router, body::Bytes, extract::State, http::StatusCode, routing::{get, post}};
-use sha2::{Digest, Sha256};
-use std::{env, path::{Path, PathBuf}, sync::{Mutex, atomic::{AtomicU64, Ordering}, mpsc}, time::{Duration, Instant}};
-use tauri::{LogicalSize, WebviewWindow, WebviewWindowBuilder, Wry, async_runtime};
+//! None of this is in an ordinary build. Set KAKUEKI_TEST_HOME and KAKUEKI_TEST_DRIVE (a port). KAKUEKI_TEST_VOICE is optional.
+use axum::{Router, body::Bytes, extract::{Query, State}, http::StatusCode, routing::{get, post}};
+use std::{collections::HashMap, env, path::PathBuf, sync::{Mutex, atomic::{AtomicU64, Ordering}, mpsc}, time::{Duration, Instant}};
+use tauri::{LogicalSize, Manager, WebviewWindow, WebviewWindowBuilder, Wry, async_runtime, menu::MenuItemKind};
 
 static NOTES: Mutex<Vec<String>> = Mutex::new(Vec::new());
 pub fn note(what: &str, more: &str) { NOTES.lock().unwrap().push(format!("{what} {more}")); }
-pub fn home() -> PathBuf { env::var_os("KAKUEKI_TRIAL_HOME").expect("a test build needs KAKUEKI_TRIAL_HOME").into() }
-pub fn voice() -> Vec<PathBuf> { env::var_os("KAKUEKI_TRIAL_VOICE").map(PathBuf::from).into_iter().collect() }
+pub fn home() -> PathBuf { env::var_os("KAKUEKI_TEST_HOME").expect("a test build needs KAKUEKI_TEST_HOME").into() }
+pub fn voice() -> Vec<PathBuf> { env::var_os("KAKUEKI_TEST_VOICE").map(PathBuf::from).into_iter().collect() }
+
+/// A pretend older app's folder, if the test has one. The real one is never looked at.
+pub fn old_home() -> Option<PathBuf> { env::var_os("KAKUEKI_TEST_OLD").map(Into::into) }
+/// What the person would press, in order: from KAKUEKI_TEST_ANSWERS ("0,2") and then /answer. With none left, it's the last button, which never changes anything.
+static ANSWERS: Mutex<Option<Vec<usize>>> = Mutex::new(None);
+fn answers(f: impl FnOnce(&mut Vec<usize>) -> usize) -> usize { f(ANSWERS.lock().unwrap().get_or_insert_with(|| env::var("KAKUEKI_TEST_ANSWERS").unwrap_or_default().split(',').filter_map(|n| n.parse().ok()).collect())) }
+pub fn answer(buttons: usize) -> usize { answers(|a| if a.is_empty() { buttons - 1 } else { a.remove(0) }).min(buttons - 1) }
 
 /// Nothing may be heard. Everything bound for the loudspeaker goes through a gain of zero, and media elements are muted unless they're being measured.
 const SILENCE: &str = "(()=>{const c=AudioNode.prototype.connect;AudioNode.prototype.connect=function(to,...r){if(to instanceof AudioDestinationNode&&!(to.context instanceof OfflineAudioContext)){const g=to.context.__quiet??=(()=>{const g=to.context.createGain();g.gain.value=0;c.call(g,to);return g})();return c.call(this,g,...r)}return c.call(this,to,...r)};const p=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){if(!this.__measured)this.muted=true;return p.call(this)}})()";
-pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>, home: &Path) -> WebviewWindowBuilder<'a, Wry, tauri::AppHandle> {
-    let b = b.initialization_script(SILENCE); let id: [u8; 16] = Sha256::digest(home.to_string_lossy().as_bytes())[..16].try_into().unwrap();
+pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>) -> WebviewWindowBuilder<'a, Wry, tauri::AppHandle> {
+    let b = b.initialization_script(SILENCE);
     // Windows uses Chromium's own pretend microphone and silence. The first switch is what wry sets by itself.
     #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --use-fake-device-for-media-stream");
-    if cfg!(target_os = "macos") { b.profile_identifier(id) } else { b }
+    b
 }
 
 pub fn start(w: &WebviewWindow) {
-    #[cfg(target_os = "macos")] if env::var_os("KAKUEKI_TRIAL_REAL_MIC").is_none() { w.with_webview(|v| mac::quiet(v.inner())).unwrap(); }
-    #[cfg(target_os = "linux")] w.with_webview(|v| { use webkit2gtk::{SettingsExt, WebViewExt}; v.inner().set_is_muted(true); if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_mock_capture_devices(true); } }).unwrap();
-    let port: u16 = env::var("KAKUEKI_TRIAL_DRIVE").ok().and_then(|p| p.parse().ok()).expect("a test build needs KAKUEKI_TRIAL_DRIVE"); let w = w.clone();
-    let app = Router::new().route("/js", post(js)).route("/size", post(size)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
+    #[cfg(target_os = "macos")] if env::var_os("KAKUEKI_TEST_REAL_MIC").is_none() { w.with_webview(|v| mac::quiet(v.inner())).unwrap(); }
+    #[cfg(target_os = "linux")] let pretend = env::var_os("KAKUEKI_TEST_REAL_MIC").is_none();
+    #[cfg(target_os = "linux")] w.with_webview(move |v| { use webkit2gtk::{SettingsExt, WebViewExt}; v.inner().set_is_muted(true); if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_mock_capture_devices(pretend); } }).unwrap();
+    let port: u16 = env::var("KAKUEKI_TEST_DRIVE").ok().and_then(|p| p.parse().ok()).expect("a test build needs KAKUEKI_TEST_DRIVE"); let w = w.clone();
+    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/restart", post(|State(w): State<WebviewWindow>| async move { let me = w.state::<crate::App>(); if let Some(o) = &*me.own.lock().unwrap() && let Some(s) = &*o.now.lock().unwrap() { s.stop(); } })).route("/answer", post(|n: String| async move { answers(|a| { a.extend(n.parse::<usize>()); 0 }); })).route("/size", post(size)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
     async_runtime::spawn(async move { let l = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.unwrap(); axum::serve(l, app).await.unwrap(); });
 }
 
 fn eval(w: &WebviewWindow, code: String) -> Result<String, String> { let (tx, rx) = mpsc::channel(); w.eval_with_callback(code, move |s| { let _ = tx.send(s); }).map_err(|e| e.to_string())?; rx.recv_timeout(Duration::from_secs(5)).map_err(|e| e.to_string()) }
 /// Runs an expression in the page, waits for it if it's a promise, and gives back {"v": …} or {"e": …}.
-async fn js(State(w): State<WebviewWindow>, code: Bytes) -> (StatusCode, String) {
+async fn js(State(w): State<WebviewWindow>, Query(q): Query<HashMap<String, String>>, code: Bytes) -> (StatusCode, String) {
+    let Some(w) = q.get("w").map_or(Some(w.clone()), |n| w.get_webview_window(n)) else { return (StatusCode::NOT_FOUND, "No such window.".into()) };
     static N: AtomicU64 = AtomicU64::new(0); let id = N.fetch_add(1, Ordering::Relaxed); let code = String::from_utf8_lossy(&code).into_owned();
     async_runtime::spawn_blocking(move || {
         let start = eval(&w, format!("((window.__d??={{}})[{id}]=0,(async()=>({code}))().then(v=>window.__d[{id}]={{v:v===undefined?null:v}},e=>window.__d[{id}]={{e:String(e&&e.stack||e)}}),1)")); let end = Instant::now() + Duration::from_secs(40); if start.is_err() { return (StatusCode::BAD_GATEWAY, format!("{start:?}")); }
@@ -40,6 +48,12 @@ async fn js(State(w): State<WebviewWindow>, code: Bytes) -> (StatusCode, String)
         } (StatusCode::GATEWAY_TIMEOUT, "Too slow.".into())
     }).await.unwrap()
 }
+/// Every item in the menu, as "id text".
+async fn items(State(w): State<WebviewWindow>) -> String {
+    fn look(l: Vec<MenuItemKind<Wry>>, out: &mut Vec<String>) { for i in l { match i { MenuItemKind::Submenu(s) => { out.push(format!("- {}", s.text().unwrap_or_default())); look(s.items().unwrap_or_default(), out); } MenuItemKind::MenuItem(i) => out.push(format!("{} {}", i.id().as_ref(), i.text().unwrap_or_default())), MenuItemKind::Predefined(i) => out.push(format!("ready {}", i.text().unwrap_or_default())), _ => {} } } }
+    let (tx, rx) = mpsc::channel(); let app = w.app_handle().clone(); let _ = w.run_on_main_thread(move || { let mut out = vec![]; if let Some(m) = app.menu() { look(m.items().unwrap_or_default(), &mut out); } let _ = tx.send(out.join("\n")); }); async_runtime::spawn_blocking(move || rx.recv_timeout(Duration::from_secs(5)).unwrap_or_default()).await.unwrap()
+}
+async fn choose(State(w): State<WebviewWindow>, id: String) { let app = w.app_handle().clone(); let _ = w.run_on_main_thread(move || crate::menu::chosen(&app, &id)); }
 async fn size(State(w): State<WebviewWindow>, body: String) -> String { let mut n = body.split('x').filter_map(|n| n.parse::<f64>().ok()); let _ = w.set_size(LogicalSize::new(n.next().unwrap_or(1240.0), n.next().unwrap_or(880.0))); tokio::time::sleep(Duration::from_millis(400)).await; format!("inside {:?}, outside {:?}", w.inner_size(), w.outer_size()) }
 async fn shot(State(w): State<WebviewWindow>) -> Vec<u8> {
     #[cfg(target_os = "macos")] return async_runtime::spawn_blocking(move || { let (tx, rx) = mpsc::channel(); w.with_webview(move |v| mac::shot(v.inner(), tx)).unwrap(); rx.recv_timeout(Duration::from_secs(10)).unwrap_or_default() }).await.unwrap();

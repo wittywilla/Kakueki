@@ -46,7 +46,7 @@ impl Response {
     fn with(mut self, k: &'static str, v: impl Into<String>) -> Self { self.headers.push((k, v.into())); self }
 }
 
-pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
+pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries, pub(crate) stopped: tokio::sync::Notify }
 #[derive(Clone)] pub(crate) struct User { id: i64, name: String, settings: Map<String, Value> }
 /// A request that nothing in `route` knows. Each area (admin, downloads, engines) looks at it in turn.
 #[allow(dead_code)] // until the areas are filled in
@@ -58,8 +58,10 @@ impl Server {
         let saved = db::one(&db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from));
         let secret = match saved { Some(s) => s, None => { let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; v } };
         let dirs: Vec<_> = [conf.data.join("recordings")].into_iter().chain(conf.voice.iter().cloned()).collect(); let voice = voice::Voice::find(&dirs, &content.rules.voice.file);
-        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), secret, tries: Default::default() })
+        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), secret, tries: Default::default(), stopped: Default::default() })
     }
+    /// Ends `http::serve`, after the answers being made now. Whoever started it decides whether to open the server again.
+    pub fn stop(&self) { self.stopped.notify_one(); }
     pub fn voice_clips(&self) -> usize { self.voice.as_ref().map_or(0, |v| v.clips()) }
     pub fn items(&self) -> usize { self.content().items.len() }
     /// The course as it is now. Hold on to one copy for a whole answer, because `teach` can change it at any time.
