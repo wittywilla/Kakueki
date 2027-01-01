@@ -23,6 +23,8 @@ The first version for people to try.
 - The cat-train icon now sits beside the name at the top of the app and on the sign-in pages.
 - Your card leans toward the mouse as you move over it, on the card page and in the shop.
 - A builder's plate in Settings, on the map, on the server page and at sign-in says that Kakueki is built with heavy use of AI.
+- **Say this** can hear every sound you make and show you which one to fix. It's an optional download of 138 MB for each device, and your voice never leaves it.
+- New trains in Colour trains, with doors, windows and friends on board.
 - One natural voice for the whole course, the same on every device. The owner adds it with one button. The device's own voice is no longer used.
 - The konbini counter is redrawn, with your lunch in the microwave while it heats, and the clerk says every price and all your change.
 - Seven voices for the people you meet, so the clerk, the station staff and Mike no longer sound alike. Background sounds drop while someone's speaking.
