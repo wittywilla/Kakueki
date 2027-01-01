@@ -7,7 +7,10 @@
 html{-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--bg);color:var(--ink);font:1rem/1.5 "Avenir Next","Hiragino Sans","Noto Sans JP","Yu Gothic UI",system-ui,sans-serif;-webkit-tap-highlight-color:transparent}
 h1{font-size:1.7rem;line-height:1.2;margin:0 0 .4rem;font-weight:700;text-wrap:balance}h2{font-size:1.1rem;margin:0 0 .7rem;font-weight:700}p{margin:0 0 .6rem}
-a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}button:disabled{cursor:default}
+a{color:inherit}button{font:inherit;color:inherit;cursor:pointer;touch-action:manipulation}
+/* Older iPhones and iPads give every button wide sides, which pushes icons off centre. This is what newer ones do. */
+@supports(-webkit-touch-callout:none){button{padding:0 6px}}
+button:disabled{cursor:default}
 :focus-visible{outline:3px solid var(--go);outline-offset:2px}main:focus,.stage:focus{outline:none}
 .muted,small{color:var(--soft)}small{font-size:.88rem}.lead{font-size:1.1rem}.boot{padding:3rem;text-align:center}
 .kicker{color:var(--soft);font-size:.9rem;margin:0}
