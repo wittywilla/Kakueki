@@ -205,11 +205,11 @@
       "options": [
         "導いた",
         "迎えた",
-        "誘った",
+        "運んだ",
         "招いた"
       ],
       "answer": 3,
-      "explain": "誤解を招く means to cause a misunderstanding. 迎える and 誘う are also about having people along, but only 招く goes with bad results like 誤解 or 混乱."
+      "explain": "誤解を招く means to cause a misunderstanding. 迎える is also about having people round, but only 招く goes with bad results like 誤解 or 混乱."
     },
     {
       "id": "n2d-l-16",
@@ -346,10 +346,10 @@
         "だれもいないはずの部屋で、人の気配がした。",
         "朝から気配が悪いので、今日は早めに帰ります。",
         "彼女は、お客様への気配が細かい。",
-        "このスープは、かすかにレモンの気配がする。"
+        "スープの味が薄いので、塩の気配を少し足した。"
       ],
       "answer": 0,
-      "explain": "気配 is a sign that someone or something is there, even if you can't see it. Being thoughtful is 気配り, feeling ill is 気分が悪い, and a hint of lemon is 香り or 味."
+      "explain": "気配 is a sign that someone or something is there, even if you can't see it. Being thoughtful is 気配り, feeling ill is 気分が悪い, and what you add to soup is just 塩."
     },
     {
       "id": "n2d-l-26",
@@ -358,12 +358,12 @@
       "stem": "<u>思い切って</u>",
       "options": [
         "昨日の夜から、雪が思い切って降り続いている。",
-        "急に名前を呼ばれて、思い切って振り向いた。",
+        "階段で足が滑って、思い切って転んでしまった。",
         "大切な約束を、思い切って忘れてしまっていた。",
         "長い間迷っていたが、思い切って彼に声をかけてみた。"
       ],
       "answer": 3,
-      "explain": "思い切って is for doing something after you've found the courage. Forgetting completely is すっかり, snowing hard is 激しく, and turning round without thinking is 思わず."
+      "explain": "思い切って is for doing something after you've found the courage. Forgetting completely is すっかり, snowing hard is 激しく, and falling over hard is 思い切り."
     },
     {
       "id": "n2d-l-27",
@@ -654,7 +654,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "このお知らせの内容と合っているものはどれか。",
-      "passage": "市立図書館からのお知らせ\n\nコンピューターの入れ替えのため、九月一日から七日まで休館いたします。\n休館中、本の返却は、正面入り口の横にある箱をご利用ください。ただし、CDと大型の絵本は壊れやすいため、箱には入れず、八日以降に窓口までお持ちください。\n休館中に返却日が来る本は、返却日を自動的に十五日まで延ばします。手続きの必要はありません。\nインターネットでの本の予約も、この間はご利用いただけません。本の検索は、ふだんどおりできます。",
+      "passage": "市立図書館からのお知らせ\n\nコンピューターの入れ替えのため、九月一日から七日まで休館いたします。\n休館中、本の返却は、正面入り口の横にある箱をご利用ください。ただし、CDと大型の絵本は傷みやすいため、箱には入れず、八日以降に窓口までお持ちください。\n休館中に返却日が来る本は、返却日を自動的に十五日まで延ばします。手続きの必要はありません。\nインターネットでの本の予約も、この間はご利用いただけません。本の検索は、ふだんどおりできます。",
       "options": [
         "休館中も、インターネットで本を予約することができる。",
         "返却日を延ばすには、八日以降に手続きをする必要がある。",
@@ -928,7 +928,7 @@
         },
         {
           "voice": "B",
-          "text": "保険は二階、学校のことは三階の窓口になります。今、番号札をお渡ししますので、呼ばれるまで、先に上の階を回っていただいてもかまいませんよ。ただ、二階は今、とても込んでいまして、一時間ほどお待ちいただくようです。"
+          "text": "保険は二階、学校のことは三階の窓口になります。今、番号札をお渡ししますので、呼ばれるまで、先に上の階を回っていただいてもかまいませんよ。ただ、二階は今、とても込んでいまして、一時間ほどお待ちいただくことになりそうです。"
         },
         {
           "voice": "A",
@@ -1088,7 +1088,7 @@
         },
         {
           "voice": "B",
-          "text": "うん、大丈夫。今日は急ぎの仕事もないし。病院に連れていくなら、保険証がいるよね。"
+          "text": "うん、大丈夫。今日は急ぎの仕事もないし。病院に連れていくなら、診察券がいるよね。"
         },
         {
           "voice": "A",
@@ -1112,13 +1112,13 @@
         }
       ],
       "options": [
-        "家に保険証を取りに帰る",
+        "家に診察券を取りに帰る",
         "保育園に子どもを迎えに行く",
         "課長に帰ることを伝える",
         "店で夕飯を買う"
       ],
       "answer": 2,
-      "explain": "その前に puts something in front of leaving: telling the boss. Then it's the nursery. They won't need the insurance card yet, because they'll see how the child is at home first."
+      "explain": "その前に puts something in front of leaving: telling the boss. Then it's the nursery. They won't need the clinic card yet, because they'll see how the child is at home first."
     },
     {
       "id": "n2d-h-05",
@@ -1502,7 +1502,7 @@
       "spokenOptions": true,
       "options": [
         "いや、つまらないことなんてないよ。",
-        "うん、明日の午後には終わるはずだよ。",
+        "うん、明日の午後には全部終わるはずだよ。",
         "大丈夫。いつもどおりに話せばいいんだよ。"
       ],
       "answer": 2,
@@ -1583,7 +1583,7 @@
       "options": [
         "はい、お口に合って何よりです。",
         "わあ、おいしそうですね。いただきます。",
-        "いえ、私には少し大きすぎます。"
+        "いえ、このサイズは、私には少し大きすぎます。"
       ],
       "answer": 1,
       "explain": "They're offering you food and being modest about it, so you accept. お口に合って何よりです is what the person who made it says once you've said it's nice."
@@ -1663,7 +1663,7 @@
       "options": [
         "わかりました。だれにも言いません。",
         "ええ、部長は無口な方ですから。",
-        "はい、さっそく伝えておきます。"
+        "はい、さっそく部長に伝えておきます。"
       ],
       "answer": 0,
       "explain": "黙っておく means to keep it to yourself for now, so you promise not to say anything. It isn't about the boss being quiet."

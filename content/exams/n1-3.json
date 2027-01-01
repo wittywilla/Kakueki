@@ -372,12 +372,12 @@
       "stem": "子ども（　）、それくらいのことは自分で決めなさい。",
       "options": [
         "ときたら",
-        "とはいえ",
+        "にひきかえ",
         "ではあるまいし",
         "ならではの"
       ],
       "answer": 2,
-      "explain": "〜ではあるまいし means \"it's not as if you were…\". とはいえ would mean \"although you're a child\", so the person really would be one."
+      "explain": "〜ではあるまいし means \"it's not as if you were…\". ときたら picks someone out to complain about them, so what follows has to describe them, not tell them what to do."
     },
     {
       "id": "n1c-l-28",
@@ -425,7 +425,7 @@
       "id": "n1c-l-31",
       "section": "language",
       "type": "grammar",
-      "stem": "先生がお書きになった論文の写しを、一部（　）と存じまして、お電話いたしました。",
+      "stem": "先生のご論文をぜひ拝読したく、写しを一部（　）と存じまして、お電話いたしました。",
       "options": [
         "頂戴できれば",
         "お納めくだされば",
@@ -481,15 +481,15 @@
       "id": "n1c-l-35",
       "section": "language",
       "type": "composition",
-      "stem": "彼は、医師の ＿＿ ＿＿ ★ ＿＿ 練習を続けた。",
+      "stem": "彼は、医師の ＿＿ ＿＿ ★ ＿＿ 続けた。",
       "options": [
         "聞こうとも",
-        "激しい",
+        "激しい練習を",
         "忠告を",
         "せずに"
       ],
       "answer": 3,
-      "explain": "彼は、医師の 忠告を 聞こうとも せずに 激しい 練習を続けた。 \"He kept up his hard training and wouldn't even listen to the doctor's advice.\" 〜ようともせずに means \"without even trying to\". 激しい goes right in front of 練習, so せずに is on the star."
+      "explain": "彼は、医師の 忠告を 聞こうとも せずに 激しい練習を 続けた。 \"He kept up his hard training and wouldn't even listen to the doctor's advice.\" 〜ようともせずに means \"without even trying to\". 激しい練習を is what he kept doing, so it goes right in front of 続けた, and せずに is on the star."
     },
     {
       "id": "n1c-l-36",
@@ -1521,7 +1521,7 @@
       "options": [
         "いや、だれにも予想できなかったことですよ。",
         "さすがですね。お見事な読みでした。",
-        "ええ、甘いものは控えたほうがいいですね。"
+        "ええ、甘いものは、少し控えたほうがいいですね。"
       ],
       "answer": 0,
       "explain": "見通しが甘い means they were too optimistic, and they're admitting it. So you tell them nobody could have known. お見事な読み would praise them for getting it right."
@@ -1559,7 +1559,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "ええ、もう少しで見落とすところでした。",
+        "ええ、もう少しで間違いを見落とすところでした。",
         "申し訳ありません。これが精いっぱいでして。",
         "ええ、何とかなって、ほっとしましたよ。"
       ],
@@ -1601,7 +1601,7 @@
       "options": [
         "はい、午後には拝見できると思います。",
         "はい、ご確認くださって結構です。",
-        "はい、手なら、先ほど洗いました。"
+        "はい、手なら、先ほどきれいに洗いました。"
       ],
       "answer": 0,
       "explain": "お手すきの時 means \"when you've got a moment\", so you say when you'll look at it. ご確認くださって結構です tells them to check it, but they're asking you."
@@ -1639,7 +1639,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "いえ、最後まで何も言いませんでしたよ。",
+        "いえ、あの人は、最後まで何も言いませんでしたよ。",
         "じゃあ、私もあんなふうに言ってみます。",
         "本当に。もう少し言葉を選んでほしいですよね。"
       ],
@@ -1910,7 +1910,7 @@
         "石橋町"
       ],
       "answer": 2,
-      "explain": "The first speaker (A) would love the farm, but can't drive and can't take a week off. In the third town they can take their work with them and try living there for a month."
+      "explain": "The first speaker (A) would love the farm, but can't drive and can't take a week off. In Higashihara they can take their work with them and try living there for a month."
     },
     {
       "id": "n1c-h-30",

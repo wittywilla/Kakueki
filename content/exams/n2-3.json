@@ -358,12 +358,12 @@
       "stem": "<u>目安</u>",
       "options": [
         "一日に八千歩を目安に、歩くようにしている。",
-        "曲がり角の赤い看板を目安にして、左に曲がってください。",
+        "自分の傘だとわかるように、赤いひもを目安につけた。",
         "彼が何を考えているのか、まったく目安がつかない。",
         "将来の目安は、自分の店を持つことだ。"
       ],
       "answer": 0,
-      "explain": "目安 is a rough standard to aim for. A dream for the future is 目標, a landmark is 目印, and if you've no idea about something, it's 見当がつかない."
+      "explain": "目安 is a rough standard to aim for. A dream for the future is 目標, a mark to tell your umbrella by is 目印, and if you've no idea about something, it's 見当がつかない."
     },
     {
       "id": "n2c-l-27",
@@ -374,10 +374,10 @@
         "息子は、この一年で背がぐったり伸びた。",
         "炎天下を一日じゅう歩き回って、ぐったりしてしまった。",
         "久しぶりの休みなので、温泉でぐったりと楽しく過ごした。",
-        "朝までぐったり眠ったので、今日はとても気分がいい。"
+        "雨がやんで、空がぐったりと晴れてきた。"
       ],
       "answer": 1,
-      "explain": "ぐったり is when you've got no strength left and can hardly move. Relaxing is ゆったり, sleeping soundly is ぐっすり, and shooting up is ぐんと."
+      "explain": "ぐったり is when you've got no strength left and can hardly move. Relaxing is ゆったり, a sky that clears up is からりと, and shooting up is ぐんと."
     },
     {
       "id": "n2c-l-28",
@@ -484,7 +484,7 @@
       "stem": "重そうなお荷物ですね。お帰りまで、こちらで（　）。",
       "options": [
         "お預けになります",
-        "お預けいただきます",
+        "お預けいたします",
         "お預かりいたします",
         "お預かりになります"
       ],
@@ -565,15 +565,15 @@
       "id": "n2c-l-41",
       "section": "language",
       "type": "composition",
-      "stem": "事故で電車が止まって ＿＿ ＿＿ ★ ＿＿ しかない。",
+      "stem": "事故で電車が ＿＿ ＿＿ ★ ＿＿ しかない。",
       "options": [
-        "いる",
+        "止まっている",
         "帰る",
         "歩いて",
         "以上"
       ],
       "answer": 2,
-      "explain": "事故で電車が止まって いる 以上 歩いて 帰る しかない。 \"Now that the trains have stopped because of an accident, there's nothing for it but to walk home.\" 止まっている以上 is the reason, and 帰る goes right in front of しかない, so 歩いて is on the star."
+      "explain": "事故で電車が 止まっている 以上 歩いて 帰る しかない。 \"Now that the trains have stopped because of an accident, there's nothing for it but to walk home.\" 止まっている以上 is the reason, and 帰る goes right in front of しかない, so 歩いて is on the star."
     },
     {
       "id": "n2c-l-42",
@@ -581,13 +581,13 @@
       "type": "composition",
       "stem": "この仕事では、経験の ＿＿ ＿＿ ★ ＿＿ 歓迎します。",
       "options": [
-        "やる気の",
+        "やる気が",
         "かかわらず",
         "ある方を",
         "有無に"
       ],
       "answer": 0,
-      "explain": "この仕事では、経験の 有無に かかわらず やる気の ある方を 歓迎します。 \"We welcome anyone who's keen to do this job, whether they've got experience or not.\" 〜の有無にかかわらず is a set pattern. やる気の comes next, in front of ある方を, so it's on the star."
+      "explain": "この仕事では、経験の 有無に かかわらず やる気が ある方を 歓迎します。 \"We welcome anyone who's keen to do this job, whether they've got experience or not.\" 〜の有無にかかわらず is a set pattern. やる気が comes next, in front of ある方を, so it's on the star."
     },
     {
       "id": "n2c-l-43",
@@ -684,12 +684,12 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "このメールで、石田さんは森さんに何を頼んでいるか。",
-      "passage": "やまと製パン\n工場長　森様\n\n先日は、本校三年生の工場見学に際し、大変お世話になりました。子どもたちは、パンが焼き上がる瞬間を目の前で見たことが忘れられないようで、教室では今もその話でにぎわっています。\nさて、見学の様子を、来月の学校新聞で紹介したいと考えております。つきましては、当日こちらで撮影した写真のうち、工場の中が写っている三枚を載せてもよろしいか、ご確認いただけないでしょうか。写真は、このメールに添付いたしました。\nお手数ですが、今週の金曜日までにお返事をいただければ幸いです。\n\nみどり小学校　石田",
+      "passage": "やまと製パン\n工場長　森様\n\n先日は、本校三年生の工場見学に際し、大変お世話になりました。子どもたちは、パンが焼き上がる瞬間を目の前で見たことが忘れられないようで、教室では今もその話で盛り上がっています。\nさて、見学の様子を、来月の学校新聞で紹介したいと考えております。つきましては、当日こちらで撮影した写真のうち、工場の中が写っている三枚を載せてもよろしいか、ご確認いただけないでしょうか。写真は、このメールに添付いたしました。\nお手数ですが、今週の金曜日までにお返事をいただければ幸いです。\n\nみどり小学校　石田",
       "options": [
         "写真を学校新聞に載せてもよいか、返事をすること",
         "工場見学の様子を紹介する文章を、書いてくれること",
         "来月もう一度、子どもたちに工場を見せてくれること",
-        "学校新聞に載せるための写真を、送ってくること"
+        "学校新聞に載せるための写真を、送ってくれること"
       ],
       "answer": 0,
       "explain": "The school took the photos and has attached them. What it needs is a yes or no about printing them by Friday. So Mori doesn't have to send any pictures."
@@ -1128,11 +1128,11 @@
       "id": "n2c-h-05",
       "section": "listening",
       "type": "point",
-      "stem": "この人が引っ越すことにした、いちばんの理由は何ですか。",
+      "stem": "引っ越しをする人が、そう決めたいちばんの理由は何ですか。",
       "script": [
         {
           "voice": "N",
-          "text": "友達二人が話しています。この人が引っ越すことにした、いちばんの理由は何ですか。"
+          "text": "友達二人が話しています。引っ越しをする人が、そう決めたいちばんの理由は何ですか。"
         },
         {
           "voice": "A",
@@ -1160,7 +1160,7 @@
         },
         {
           "voice": "N",
-          "text": "この人が引っ越すことにした、いちばんの理由は何ですか。"
+          "text": "引っ越しをする人が、そう決めたいちばんの理由は何ですか。"
         }
       ],
       "options": [
@@ -1272,7 +1272,7 @@
         },
         {
           "voice": "B",
-          "text": "ええ。費用のほうは、寄付のおかげで何とかなっていたんですが、安全に開けないのでは意味がありません。十月にしてみたら、空気が澄んでいて花火がきれいに見えると、お客さんにも喜ばれました。それは、うれしいおまけでしたね。"
+          "text": "ええ。費用のほうは、寄付のおかげで何とかなっていたんですが、安全に開催できないのでは意味がありません。十月にしてみたら、空気が澄んでいて花火がきれいに見えると、お客さんにも喜ばれました。それは、うれしいおまけでしたね。"
         },
         {
           "voice": "N",
@@ -1460,7 +1460,7 @@
       "script": [
         {
           "voice": "A",
-          "text": "悪いけど、この荷物、二階まで運ぶのを手伝ってもらえると助かるんだけど。"
+          "text": "悪いけど、この二つの荷物、二階まで運ぶのを手伝ってもらえると助かるんだけど。"
         }
       ],
       "spokenOptions": true,
@@ -1486,7 +1486,7 @@
       "spokenOptions": true,
       "options": [
         "うん、早く目を通しておいてね。",
-        "はい、ただ今お持ちいたします。",
+        "はい、ただ今こちらにお持ちいたします。",
         "ああ、見たよ。特に問題はないね。"
       ],
       "answer": 2,
@@ -1506,11 +1506,11 @@
       "spokenOptions": true,
       "options": [
         "ええ、急に頼まれて、出てくることになったんです。",
-        "いえ、林さんなら、もう帰りましたよ。",
-        "ええ、昨日はゆっくり休ませてもらいました。"
+        "ええ、ゆっくり休んできてくださいね。",
+        "ええ、では、明日はお休みなんですね。"
       ],
       "answer": 0,
-      "explain": "They're surprised to see Hayashi at work on a day off, so Hayashi explains. Talking about 林さん as somebody else doesn't work, because they're speaking to Hayashi."
+      "explain": "They're surprised to see Hayashi at work on a day off, so Hayashi explains. 休んできてください is what you'd say to someone who's about to take time off."
     },
     {
       "id": "n2c-h-17",
@@ -1586,7 +1586,7 @@
       "spokenOptions": true,
       "options": [
         "そうだね、行ってみて正解だったよ。",
-        "うん、来てくれて、本当にうれしかったよ。",
+        "うん、みんなが来てくれて、本当にうれしかったよ。",
         "行きたかったんだけど、仕事が終わらなくてね。"
       ],
       "answer": 2,
@@ -1606,8 +1606,8 @@
       "spokenOptions": true,
       "options": [
         "そろそろ修理に来てもらおうか。",
-        "三枚あれば、十分足りるね。",
-        "じゃあ、あと二回だけお願い。"
+        "三枚あれば、じゅうぶん足りるね。",
+        "じゃあ、あと二回だけお願いするね。"
       ],
       "answer": 0,
       "explain": "It keeps breaking down, so you suggest calling someone to fix it. 三回目 counts the breakdowns, not the copies."
@@ -1646,7 +1646,7 @@
       "spokenOptions": true,
       "options": [
         "道がすいていて、よかったね。",
-        "それは残念だったね。次は頑張って。",
+        "それは残念だったね。次はきっと大丈夫だよ。",
         "準備したかいがあったね。おめでとう。"
       ],
       "answer": 2,
@@ -1798,7 +1798,7 @@
         },
         {
           "voice": "N",
-          "text": "秋の休日を楽しめる、市内の散歩コースを四つご紹介します。一番は、川のコースです。川沿いの平らな道を五キロ歩きます。途中に店がないので、飲み物をお忘れなく。二番は、お寺のコースです。三つのお寺を回ります。石の階段が多いですが、紅葉は今がいちばんきれいです。三番は、港のコースです。魚の市場を通り、昼には新鮮な魚が食べられます。四番は、森のコースです。ガイドが鳥や木の名前を教えてくれますが、三日前までに予約が必要です。"
+          "text": "秋の休日を楽しめる、市内の散歩コースを四つご紹介します。一番は、川のコースです。川沿いの平らな道を五キロ歩きます。途中に店がないので、飲み物をお忘れなく。二番は、お寺のコースです。三つのお寺を回ります。石の階段が多いですが、紅葉は今がいちばんきれいです。三番は、港のコースです。魚市場を通り、昼には新鮮な魚が食べられます。四番は、森のコースです。ガイドが鳥や木の名前を教えてくれますが、三日前までに予約が必要です。"
         },
         {
           "voice": "A",
@@ -1850,7 +1850,7 @@
         },
         {
           "voice": "N",
-          "text": "秋の休日を楽しめる、市内の散歩コースを四つご紹介します。一番は、川のコースです。川沿いの平らな道を五キロ歩きます。途中に店がないので、飲み物をお忘れなく。二番は、お寺のコースです。三つのお寺を回ります。石の階段が多いですが、紅葉は今がいちばんきれいです。三番は、港のコースです。魚の市場を通り、昼には新鮮な魚が食べられます。四番は、森のコースです。ガイドが鳥や木の名前を教えてくれますが、三日前までに予約が必要です。"
+          "text": "秋の休日を楽しめる、市内の散歩コースを四つご紹介します。一番は、川のコースです。川沿いの平らな道を五キロ歩きます。途中に店がないので、飲み物をお忘れなく。二番は、お寺のコースです。三つのお寺を回ります。石の階段が多いですが、紅葉は今がいちばんきれいです。三番は、港のコースです。魚市場を通り、昼には新鮮な魚が食べられます。四番は、森のコースです。ガイドが鳥や木の名前を教えてくれますが、三日前までに予約が必要です。"
         },
         {
           "voice": "A",
