@@ -1,6 +1,6 @@
 /* The app's first screen: a station at night, in the same colours as the web app. */
-:root{--bg:#171930;--night:#2B2F52;--panel:#fff;--ink:#2A2430;--soft:#5A4E5C;--rim:#92828B;--edge:#EEDFD2;--go:#0B6AA0;--on-go:#fff;--amber:#FFC95C;--bad:#AE3148;--bad-bg:#FFE4E8;color-scheme:light}
-@media (prefers-color-scheme:dark){:root{--panel:#232747;--ink:#F3EFF6;--soft:#CDC7DB;--rim:#7E86B4;--edge:#424870;--go:#7CCBF2;--on-go:#0A1426;--bad:#FFB3AA;--bad-bg:#43201D;color-scheme:dark}}
+:root{--bg:#171930;--night:#2B2F52;--panel:#fff;--ink:#2A2430;--soft:#5A4E5C;--rim:#92828B;--edge:#EEDFD2;--go:#0B6AA0;--on-go:#fff;--amber:#FFC95C;--bad:#AE3148;--bad-bg:#FFE4E8;--tip:#E6F3FA;color-scheme:light}
+@media (prefers-color-scheme:dark){:root{--panel:#232747;--ink:#F3EFF6;--soft:#CDC7DB;--rim:#7E86B4;--edge:#424870;--go:#7CCBF2;--on-go:#0A1426;--bad:#FFB3AA;--bad-bg:#43201D;--tip:#2F3561;color-scheme:dark}}
 *{box-sizing:border-box}
 [hidden]{display:none!important}
 html{-webkit-text-size-adjust:100%;font-size:112.5%;background:var(--bg)}
@@ -13,10 +13,13 @@ main{position:relative;display:grid;gap:20px;align-content:center;justify-conten
 .card{overflow:hidden;border-radius:24px;background:var(--panel)}
 .band{display:flex;align-items:baseline;gap:10px;padding:10px 20px;background:#0A77A8;color:#fff;font-weight:700}
 .band b{font-size:1.3rem;font-family:"Hiragino Sans","Noto Sans JP",sans-serif}
-form,#plain,#lost{display:grid;gap:10px;padding:18px 20px 20px}
+form,#plain,#lost{display:grid;grid-template-columns:minmax(0,1fr);gap:10px;padding:18px 20px 20px}
 h1{margin:0;font-size:1.45rem;line-height:1.25;outline:0}
 h2{margin:0;font-size:1rem;color:#fff;text-align:center}
 p{margin:0}
+.wait main{visibility:hidden}
+.note{display:grid;grid-template-columns:minmax(0,1fr);gap:8px;padding:12px 14px;border-radius:14px;background:var(--tip)}
+#intro,#hint,#problem{overflow-wrap:break-word;overflow-wrap:anywhere}
 label{margin-top:6px;font-weight:700}
 small{font-size:.9rem;color:var(--soft)}
 input{width:100%;min-height:52px;padding:0 14px;border:2px solid var(--rim);border-radius:14px;background:none;color:inherit;font:inherit;font-size:max(1.05rem,16px)}
@@ -29,7 +32,9 @@ button:active:not(:disabled){transform:translateY(2px)}
 #problem{padding:10px 14px;border-radius:14px;background:var(--bad-bg);color:var(--bad);font-weight:600}
 .where{overflow-wrap:break-word;overflow-wrap:anywhere;font-weight:700}
 .more{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.more h2{grid-column:1/-1}
+.more :is(h2,p){grid-column:1/-1}
+.more p{color:#D5D9F2;font-size:.9rem;text-align:center}
+.more [hidden]~button{grid-column:1/-1}
 .more button{border-color:#9AA2D0;color:#fff}
 .sky{position:fixed;inset:0;overflow:hidden}
 .star{position:absolute;width:6px;height:6px;border-radius:50%;background:#FFE9B8}

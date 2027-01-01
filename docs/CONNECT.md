@@ -1,6 +1,8 @@
 # Connecting your devices
 
-Kakueki starts out private: only the computer it runs on can open it. This guide shows how to use it on your phone, tablet and other computers, at home and away.
+**This is for people who run a [Kakueki server](INSTALL.md).** If you only want to study on your phone, tablet or computer, get [the app with everything inside](INSTALL.md#do-you-need-a-server). It doesn't need any of this.
+
+A server starts out private: only the computer it runs on can open it. This guide shows how to use it on your phone, tablet and other computers, at home and away.
 
 **The server page can fill in your addresses for you.** Open **Settings > Manage this server > Connect** on the server computer.
 
@@ -8,7 +10,7 @@ Kakueki starts out private: only the computer it runs on can open it. This guide
 
 1. On the server computer, open **Settings > Manage this server > Connect**.
 2. Choose **Let my home network in**. Kakueki asks for your password, then restarts.
-3. Point your phone's camera at the code that appears. The phone must be on the same Wi-Fi.
+3. Point your phone's camera at the code that appears, or choose **Scan the code** in [Kakueki or Kakueki Lite](MOBILE.md#connect-to-a-server). The phone must be on the same Wi-Fi.
 
 Devices at home can also use the name `kakueki.local`, at `http://kakueki.local:4649`. Some Android phones and routers don't support names like this, so the code uses the numbered address.
 
@@ -176,7 +178,7 @@ A device that trusts this certificate will trust anything signed by your Caddy, 
 
 ### 6. Open Kakueki
 
-On each device, open `https://kakueki.local`, or `https://` followed by the address. With Docker, use your computer's name instead. There should be no warning. Then [install the app](INSTALL.md#4-install-the-app-on-each-device).
+On each device, open `https://kakueki.local`, or `https://` followed by the address. With Docker, use your computer's name instead. There should be no warning. Then [install the app](INSTALL.md#4-install-the-app-on-each-device), or enter the same address in [Kakueki or Kakueki Lite](MOBILE.md#connect-to-a-server).
 
 ## NetBird
 
