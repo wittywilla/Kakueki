@@ -91,7 +91,7 @@ export const dayId = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth
 let sending = null;
 export function record(list) {
   const rows = list.map(r => ({ id: uid(), ts: now(), ...r })); if (!rows.length) return Promise.resolve();
-  store.set(qKey(), [...queue(), ...rows]); rows.forEach(local); return flush();
+  store.set(qKey(), [...queue(), ...rows]); rows.forEach(local); dispatchEvent(new Event('kk-studied')); return flush();
 }
 export function flush() {
   return sending ??= (async () => {
