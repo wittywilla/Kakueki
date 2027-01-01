@@ -1,6 +1,7 @@
 import { DatabaseSync } from 'node:sqlite';
 import { mkdirSync } from 'node:fs';
 import { join } from 'node:path';
+import { TABLES as STAMPS } from './stamps.js';
 
 export function openDb(dir) {
   if (dir !== ':memory:') mkdirSync(dir, { recursive: true });
@@ -24,5 +25,6 @@ export function openDb(dir) {
   // Added after the first test builds. Copies of older databases gain them here.
   const has = new Set(db.prepare('PRAGMA table_info(users)').all().map(c => c.name)); for (const c of ['salt TEXT', 'recovery TEXT', 'reset TEXT', 'reset_until INTEGER', 'era TEXT', 'era_at INTEGER', 'era_why TEXT']) if (!has.has(c.split(' ')[0])) db.exec(`ALTER TABLE users ADD COLUMN ${c}`);
   db.exec('CREATE TABLE IF NOT EXISTS secrets(name TEXT PRIMARY KEY, value TEXT NOT NULL)');
+  db.exec(STAMPS);
   return db;
 }

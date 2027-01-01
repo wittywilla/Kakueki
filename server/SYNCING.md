@@ -39,14 +39,15 @@ Requests are carried as in `JOINING.md`.
 
 Body: `{ copy, now, events, pull }`. At most 4 MB, 500 events and 60 requests a minute for each account (429).
 - `now`: the device's clock as it sends.
-- `pull`: null to send only, or `{ since, touched }`. `since` is the `seq` from last time, or 0 for everything. `touched` lists `[table, key]` for each row the device changed itself, at most 20,000.
+- `pull`: null to send only, or `{ since, touched, own }`. `since` is the `seq` from last time, or 0 for everything. `touched` lists `[table, key]` for each row the device changed itself, at most 20,000. `own` is the tag of the server owner's stamps the device already has, or `''`.
 
-Answer: `{ copy, done, refused, rows, gone, seq, more, counts, course, controls, name, version, now }`.
+Answer: `{ copy, done, refused, rows, gone, seq, more, counts, course, controls, name, version, now, own }`.
 - `done`: ids that are saved, now or before. `refused`: `[{ id, why }]` for ones that can never be saved. `why` is `unknown` (a kind this server doesn't have) or `bad`.
 - `rows`: `{ table: [row, …] }` as they are now. `gone`: `[[table, key], …]` that don't exist.
 - `seq`, `more`: where this page of changes ends, and whether there are more.
 - `counts`: how many rows each table has, only when `more` is false.
 - `controls`: the account's parental controls, without anything secret. `server/PARENTAL.md` says what a device does with them. Its own controls only ever get stricter.
+- `own`: `{ tag, server, name, list, secret }`, the stamps this server's owner made. Only when `more` is false and they've changed. See "Stamps".
 - `course`: the tag of the customized course this person follows, or `''` for the one everybody has.
 
 Everything in one request is one transaction.
@@ -117,6 +118,16 @@ When the app opens, 5 seconds after something is saved, when the connection retu
 
 ## Customized lessons
 `POST /api/sync/course { have }` gives `{ same: true }`, or `{ tag, course, content }` for the device to use in place of its own. `POST /api/sync/line { text, kana, role }` gives `{ type, data }` (base64) for a line the device has no recording of. The device keeps it, so it plays offline next time.
+
+## Stamps
+Stamps are never sent as events. Each side works out what has been earned from the progress it has, and a stamp is never taken away by syncing.
+
+- The server works them out after the events, before it looks for changes. It also does so when `since` is 0. New ones come back in `rows` as `{ id, ts, stamp }`, and the server's date wins. `stamp` is a copy of the design if this server's owner made it, otherwise null.
+- A device ignores `gone` for `stamps`, and leaves them out of its own `counts`. So a stamp that only the device has stays there, and doesn't make it fetch everything again. The server gets it the next time it works them out, or when the two are merged.
+- **Joining:** `POST /api/join` adds the stamps in the file, whichever way it's done: `combine`, `replace` or `undo`. The earlier date stays.
+- **Taking the server's copy** (`sync/take`): the device's stamps stay, except after a reset (`keep: 'wipe'`), or when it's a server or a person the device wasn't connected to before. Then they're cleared first, if the server sent a count for `stamps`. An older server doesn't, and nothing is cleared. The device's backup has them.
+- **The owner's own stamps** come in `own`, so they're in the book before they're earned. Disconnecting removes them, and keeps any that were earned.
+- **Pictures:** `GET sync/pictures` on the device gives `{ want: [id, …] }`. The page fetches each with `POST /api/stamps/picture { id }`, which gives `{ id, png }` in base64, and saves it with `POST sync/picture`. One that can't be fetched is skipped, and syncing carries on.
 
 ## Limits
 Rows for one account as in `MOST` (JOINING.md). A request that would go past them is refused whole: 413.

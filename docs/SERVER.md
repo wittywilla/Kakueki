@@ -53,6 +53,24 @@ You can edit words, kanji, grammar, daily life, Tokyo speech, pitch accent and s
 
 [Writing lessons](CONTENT.md) describes every format. [Changing the course](COURSE-UPDATES.md) covers bigger changes.
 
+## Your own stamps
+
+**Stamps** on the server page is where you make stamps for the people on your server.
+
+1. Choose **Make a stamp**, and give it a name.
+2. Pick a picture or two, a shape and an ink. **Surprise me** makes one for you to start from. Drag a picture to move it, or open **Adjust** for its size, place and angle.
+3. Choose how people get it: for a lesson stop, a story, a conversation, a number of study days, or a date. Or give it by hand, with **Give** beside the stamp.
+4. Save it. It's now in everyone's stamp book, in a part named after your server.
+
+**A picture of your own** can be a PNG or JPEG. Your browser makes it small, then the server draws a fresh copy and keeps only that. Anything else in the file, such as where a photo was taken, is left behind. SVG files aren't accepted.
+
+- If you change a stamp, everyone who has it sees the new look.
+- If you delete one, nobody new can get it, and everyone who has it keeps it.
+- People keep your stamps if they move to another server.
+- Your stamps and their pictures are in your [backups](#backups).
+
+[How stamps work](STAMPS.md) has the details, for developers.
+
 ## Updates
 
 <img src="images/server-updates.webp" width="820" alt="The updates screen, with a button to check for updates and a choice of five channels">

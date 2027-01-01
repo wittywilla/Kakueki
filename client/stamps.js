@@ -1,6 +1,6 @@
 // The stamp book's pictures. Every side quest ending and every reading quest has its own ink stamp, and the picture shows what you did to earn it.
 // One ink on cream paper, like the rubber stamps at Japanese stations. Each quest has its own ink and its own outline. All drawn for Kakueki.
-const P = '#FFFBF0', I = 'currentColor';
+const P = 'var(--stamp-paper,#FFFBF0)', I = 'currentColor';
 const mode = m => (m === 'ink' ? `fill="${I}"` : m === 'wash' ? `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round"` : m === 'cut' ? `fill="${P}"` : `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"`);
 const two = (tag, a, m) => `<${tag} ${a} ${mode(m)}/>` + (m === 'wash' ? `<${tag} ${a} fill="${I}" fill-opacity=".26"/>` : '');
 const D = (d, m) => two('path', `d="${d}"`, m), C = (x, y, r, m) => two('circle', `cx="${x}" cy="${y}" r="${r}"`, m), E = (x, y, a, b, m) => two('ellipse', `cx="${x}" cy="${y}" rx="${a}" ry="${b}"`, m), R = (x, y, w, h, q = 1, m) => two('rect', `x="${x}" y="${y}" width="${w}" height="${h}" rx="${q}"`, m);
@@ -121,6 +121,10 @@ export const howEarned = (quest, key) => ART[quest]?.[key]?.[0] || '';
 export function stampArt(quest, key, got = true) {
   const [ink, f] = SHAPE[quest], n = seed(quest + key), colour = quest === 'read' ? INKS[n % 4] : ink;
   if (!got) return `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>${T(50, 61, '？', 30)}</svg>`;
-  const specks = Array.from({ length: 9 }, (_, i) => { const a = (n % 360 + i * 137) * Math.PI / 180, r = 30 + (n >> i) % 15; return `<circle cx="${(50 + r * Math.sin(a)).toFixed(1)}" cy="${(50 - r * Math.cos(a)).toFixed(1)}" r="${.4 + (n >>> (i + 3)) % 3 * .25}" fill="${P}"/>`; }).join('');
+  const specks = Array.from({ length: 9 }, (_, i) => { const a = (n % 360 + i * 137) * Math.PI / 180, r = 30 + (n >>> i) % 15; return `<circle cx="${(50 + r * Math.sin(a)).toFixed(1)}" cy="${(50 - r * Math.cos(a)).toFixed(1)}" r="${.4 + (n >>> (i + 3)) % 3 * .25}" fill="${P}"/>`; }).join('');
   return `<svg viewBox="0 0 100 100" aria-hidden="true" style="color:${colour}"><path d="${outline(f, 1.04)}" fill="${P}"/><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="3"/><path d="${outline(f, .895)}" fill="none" stroke="currentColor" stroke-width="1"/>${ART[quest][key][1]}${specks}</svg>`;
 }
+// For client/stamp-parts.js and client/stamp-draw.js, which make stamps out of the same pieces.
+export const pen = { P, D, C, E, R, L, T, at, tilt }, lines = { poly, wavy, soft, outline, seed };
+export const pieces = { who, heart, steam, star, note, zzz, tick, cross, rain, rays, drops, burst, coin, say, bag, cup, bowl, pot, rice, fish, apple, box, paper, phone, brolly, slip, letter, gift, train, car, bus, house, door, tree, hill, waves, sun, moon, book, books, clock, sign, pin, lamp, tower, copier, bike, bin, mic, glass, sofa, snip, bench, bubbles, camera, card, pill, bed, tooth, kettle, plane, pail, shoe, ship, sticks };
+export const drawnArt = name => { const [q, k] = String(name).split('/'); return Object.hasOwn(ART, q) && Object.hasOwn(ART[q], k) ? [q, k] : null; };

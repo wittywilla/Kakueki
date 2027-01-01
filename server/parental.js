@@ -72,7 +72,6 @@ export function createParental({ db, sql, Fail }) {
     // For the desktop app, which is the device. It hears from its server, and gives back whether anything changed.
     hear(id, told) { const c = of(id), n = met(c, told); if (n === c) return false; sql('DELETE FROM controls WHERE user=?').run(id); if (n) sql('INSERT INTO controls(user,salt,pin,code,locks,most,"by",since,wrong,until) VALUES(?,?,?,?,?,?,?,?,?,?)').run(id, n.salt, n.pin, n.code, JSON.stringify(n.locks), n.most, n.by, n.since, n.wrong, n.until); return true; },
     arrive: (id, guards, was, next) => fromServer(of(id), guards, was, next),
-    link: (user, token, was, link) => { if (leaves(was, link)) need(user, token, 'server'); },
     forget: token => open.delete(token),
   };
 }
