@@ -2,29 +2,33 @@
 
 Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's free and open source, and you'll never need to pay for any of it. You can choose to help fund it, once or monthly, but that doesn't unlock anything.
 
-This guide starts with a tutorial, then covers each part of the app. If Kakueki isn't running yet, begin with the [install guide](INSTALL.md).
+This guide starts with a tutorial, then covers each part of the app. If you don't have Kakueki yet, [see which one to get](INSTALL.md#do-you-need-a-server). Most people only need the app.
 
 **Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
 
 **Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [Search](#search) · [Settings](#settings)
 
-**Help:** [Study offline](#study-offline) · [Accessibility](#accessibility) · [Keyboard shortcuts](#keyboard-shortcuts) · [Your account](#your-account) · [Report a problem](#report-a-problem) · [Common questions](#common-questions)
+**Help:** [Study offline](#study-offline) · [Accessibility](#accessibility) · [Keyboard shortcuts](#keyboard-shortcuts) · [Where your progress is](#where-your-progress-is) · [Your account](#your-account) · [Report a problem](#report-a-problem) · [Common questions](#common-questions)
 
 ---
 
 ## Your first ten minutes
 
-### 1. Create your account
+### 1. Open Kakueki
 
-Open your Kakueki address. If you're running it on this computer, that's <http://localhost:4649>. If someone else runs it, ask them for the address, and to let you create an account.
+What happens first depends on how you use it:
 
-Choose a name and a password of at least 10 characters. Three or four unrelated words work well.
+- **Kakueki on a phone or tablet:** it opens the course straight away. There's no account, so [go to the tour](#3-take-the-tour).
+- **Kakueki on a computer:** the app asks you to create an account. It stays on your computer.
+- **Kakueki Lite, or a browser:** you need a server's address. If the server is on the computer you're using, open <http://localhost:4649> in a browser. If someone else runs it, ask them for the address, and to let you create an account.
+
+To create an account, choose a name and a password of at least 10 characters. Three or four unrelated words work well.
 
 ### 2. Save your recovery code
 
 <img src="images/recovery.webp" width="260" align="right" alt="The recovery code page, with buttons to copy the code or save it as a file">
 
-You'll see a code like the one in the picture. **It's the only way back in on your own if you forget your password**, and it's shown only once.
+If you made an account, you'll see a code like the one in the picture. **It's the only way back in on your own if you forget your password**, and it's shown only once.
 
 Copy it into a password manager, save it as a file, or write it down. Then turn on **I've saved it** and choose **Continue**.
 
@@ -74,7 +78,7 @@ You can leave at any point, and do things in any order you like. Twenty answers 
 <br clear="right">
 
 > [!TIP]
-> On a phone or tablet, [install Kakueki as an app](INSTALL.md#4-install-the-app-on-each-device). It opens full screen, and works offline if your address starts with `https://`.
+> Using a server in your phone's browser? [Install it as an app](INSTALL.md#4-install-the-app-on-each-device). It opens full screen, and works offline if your address starts with `https://`.
 
 ---
 
@@ -146,9 +150,9 @@ On easier stories, words light up as they're read aloud. That help fades as the 
 
 Stops have games of their own too. **Take your time**, at the top of the page, turns off the clocks.
 
-**Say this** needs a microphone, and an address that starts with `https://` or `http://localhost`. Open Kakueki in an ordinary browser, or install it as an app: browsers built into other apps often block the microphone without asking. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
+**Say this** needs a microphone. It works in the apps with everything inside. On a server, you also need an address that starts with `https://` or `http://localhost`. If you use a browser, pick an ordinary one: browsers built into other apps often block the microphone without asking. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
 
-Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. That's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check.
+Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. Kakueki for phones and tablets has this inside. Everywhere else, it's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check.
 
 ## Writing
 
@@ -206,6 +210,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Look** | Light, dark, or the same as your device |
 | **Help** | The tutorial, this guide, and reporting an issue |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
+| **This app** | On a phone or tablet: a copy of your progress, or which server you use |
 
 **Typing in Japanese:** some questions ask you to type, at every level. You start by copying short words, then finish a word from its first kana, then write words and whole sentences from memory. There's more of it at each level. If your device has a Japanese keyboard, use it. If not, Kakueki has its own, in four layouts: flick, QWERTY, Godan and a kana chart. With a physical keyboard, romaji works as it is.
 
@@ -213,9 +218,11 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 
 ## Study offline
 
-If your address starts with `https://`, or you're on the server computer, open the app once while connected. After that, lessons, reviews and stories work offline. Your answers are saved on the device and sent the next time you're connected.
+**With everything inside,** you don't have to do anything. Kakueki for phones and tablets works offline from the start, with sound. So does Kakueki for computers, once you've pressed **Get the voice**.
 
-You need a connection to sign in, and to hear a line for the first time. Lines you've already heard play offline.
+**With a server,** it works if your address starts with `https://`, or if you're on the server computer. Kakueki Lite on an iPhone or iPad doesn't need https for this. Open the app once while connected. After that, lessons, reviews and stories work offline. Your answers are saved on the device and sent the next time you're connected.
+
+You need to reach the server to sign in, and to hear a line for the first time. Lines you've already heard play offline.
 
 ## Accessibility
 
@@ -237,11 +244,28 @@ It hasn't been tested with every screen reader yet. If something gets in your wa
 | `Enter` or `Space` | Next line in a story |
 | `Esc` | Leave a lesson or game |
 
+## Where your progress is
+
+| You use | Your progress is |
+|---|---|
+| **Kakueki on a phone or tablet** | On that device, inside the app. **Deleting the app deletes it** |
+| **Kakueki on a computer** | On that computer, in [a folder you can copy](DESKTOP.md#3-where-your-progress-is) |
+| **Kakueki Lite, or a browser** | On the server, which its owner backs up |
+
+**Moving to a new phone or tablet,** if Kakueki has everything inside:
+
+1. On the old one, open **Settings**, find **This app** and choose **Export my data**. Save the file somewhere the new one can reach.
+2. On the new one, install Kakueki, choose **Restore my data** in the same place, and pick the file. It replaces what's on that device.
+
+Export a copy now and then, in case you lose your device. If your progress is on a server, sign in on the new device and it's all there.
+
 ## Your account
+
+Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a server. This part is for everyone else.
 
 - **Change your password:** Settings > Account > **Change password**. Your other devices are signed out.
 - **Forgot your password:** on the sign-in page, choose **I forgot my password**. Enter your recovery code and a new password. You'll get a new recovery code, because each one works once.
-- **Lost your recovery code too:** ask the server's owner for a reset code. It works for 24 hours. The owner never sees your password.
+- **Lost your recovery code too:** ask the server's owner for a reset code. It works for 24 hours. The owner never sees your password. In the desktop app there's nobody to ask, so keep that code safe.
 - **New recovery code:** Settings > Account > **New recovery code**. The old one stops working.
 - **Your data:** **Export my data** saves your progress as a file.
 
@@ -253,9 +277,15 @@ Your progress is kept through all of these. [Accounts and security](SECURITY.md)
 
 Open **Settings > Help > Report an issue**. You can report a problem, a mistake in a lesson, or an idea.
 
-Your report goes to **the owner of your server**. You can include technical details, which help a lot: your browser, your screen size, the last screens you opened and any errors. Choose **See exactly what's included** to read all of it first, or turn it off. It never includes your answers or your password.
+Where it goes depends on how you use Kakueki:
 
-The owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
+- **Kakueki on a phone or tablet,** without a server: this opens [Kakueki's page on GitHub](https://github.com/wittywilla/Kakueki/issues). You need a free GitHub account, and what you write there is public.
+- **With a server:** your report goes to **the owner of your server**.
+- **Kakueki on a computer:** it stays in the app. To send it to us, open **Settings > Manage Kakueki > Reports** and choose **Post to GitHub**.
+
+On a server or a computer, you can include technical details, which help a lot: your browser, your screen size, the last screens you opened and any errors. Choose **See exactly what's included** to read all of it first, or turn it off. It never includes your answers or your password.
+
+A server's owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
 
 <br clear="right">
 
@@ -273,12 +303,14 @@ Plenty of online platforms offer one-to-one lessons. Take your Kakueki conversat
 
 ## Common questions
 
-**There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. If Kakueki says the voice isn't on the server yet, the server's owner can add it in the same place. A line the owner has added or changed may not have a recording.
+**There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. In the desktop app, press **Get the voice** in the same place. On a server, its owner does that. A line the owner has added or changed may not have a recording.
 
 **I have hundreds of reviews.** Do twenty and stop. The next day will be easier. If it keeps happening, take fewer new lessons for a week or choose **85%: fewer reviews**.
 
 **A word was too easy or too hard.** Just answer honestly. Kakueki adjusts from your answers.
 
-**Can I use it on two devices?** Yes. Sign in with the same account, and your progress follows you.
+**Do I need a server?** Not to study. [This table](INSTALL.md#do-you-need-a-server) shows which app to get.
+
+**Can I use it on two devices?** Yes. To see the same progress on both, connect them to [a server](INSTALL.md) and sign in with the same account. Without a server, each device keeps its own.
 
 **Does it replace a teacher?** No. It's good at helping you remember, read and listen. You'll still want to talk to people.

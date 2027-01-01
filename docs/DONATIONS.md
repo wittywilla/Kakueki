@@ -44,6 +44,6 @@ If a store insists that a purchase contains something, it should be a small cosm
 
 `client/stores.js` decides. Each app we package must add `KakuekiApp/<version> (<store>)` to its user agent, for example `KakuekiApp/1.0 (steam)`. Only `github`, `itch` and `flathub` show the buttons. A missing or unknown name hides them, and so does any web view we don't recognise.
 
-The [phone and tablet apps](MOBILE.md) do this already, as `apple`, `google` and `github`.
+Both [phone and tablet apps](MOBILE.md), Kakueki and Kakueki Lite, do this already, as `apple`, `google` and `github`. It works the same whether the app is using a server or not.
 
 Before submitting to a store that hides them, also check where the app's other links lead. GitHub pages can show a Sponsor button, and kakueki.app has a donate link.

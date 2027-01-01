@@ -1,10 +1,25 @@
 # Accounts and security
 
-**In short:** the server never receives your password. It stores nothing that can be turned back into one, and nobody can look yours up. If you forget it, you choose a new one with a code, and keep your progress.
+**If you use a server:** the server never receives your password. It stores nothing that can be turned back into one, and nobody can look yours up. If you forget it, you choose a new one with a code, and keep your progress.
+
+**If you don't use one,** most of this page isn't about you. Your progress stays on your own device.
+
+## Without a server
+
+| App | Account | Where your progress is | Who can see it |
+|---|---|---|---|
+| **Kakueki for iPhone, iPad and Android** | None | In the app, on your device | Anyone who can unlock your device and open the app |
+| **Kakueki for Mac, Windows and Linux** | A name and password, kept on your computer | In [a folder on your computer](DESKTOP.md#3-where-your-progress-is) | Anyone who can open your files. The password doesn't encrypt them |
+
+Neither app sends your progress or your voice to us or anyone else. The phone and tablet app never needs the internet. The desktop app contacts GitHub when you look for an update or get the voice, and downloads sound-by-sound listening from Hugging Face and jsDelivr if you add it.
+
+The file that **Export my data** makes isn't encrypted. Keep it somewhere private.
+
+If you connect either app to a server, the rest of this page applies while you're using it. What's on your device stays there.
 
 ## Signing in
 
-Your device turns your password into a **key**, and sends only the key.
+This is how it works on a server, and in the desktop app. Your device turns your password into a **key**, and sends only the key.
 
 ```mermaid
 sequenceDiagram
@@ -57,7 +72,7 @@ It doesn't store recordings of your voice.
 
 ## What this can't protect against
 
-- **A dishonest server.** The app comes from the server. Someone who runs one and changes its code could make it send your password. Use a server run by someone you trust, and a password you don't use anywhere else.
+- **A dishonest server.** In a browser, in Kakueki Lite, or whenever you connect to a server, the pages come from that server. Someone who runs one and changes its code could make it send your password. Use a server run by someone you trust, and a password you don't use anywhere else.
 - **An owner who uses a reset code themselves.** They could get into your account that way. You'd notice, because your password would stop working.
 - **Plain http.** Only the server computer can connect until the owner lets others in. Without https, someone on the same network could watch or change what's sent. They wouldn't see your password, but they could copy your key and sign in with it. [Set up https](CONNECT.md) for anything beyond your own computer.
 - **A device someone else controls.** Anything that can watch you type can see your password.
@@ -72,7 +87,7 @@ It doesn't store recordings of your voice.
 
 ## What leaves the server
 
-Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. The optional extra voices run on the server, or wherever the owner points them.
+Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. If the owner adds sound-by-sound listening, that comes from Hugging Face and jsDelivr. The optional extra voices run on the server, or wherever the owner points them.
 
 ## Found a security problem?
 

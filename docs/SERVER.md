@@ -1,6 +1,8 @@
 # Server guide
 
-The server keeps everyone's progress and sends the app to their devices. This guide covers what it can do once it's running. To set it up, see the [install guide](INSTALL.md).
+The server keeps everyone's progress and sends the app to their devices. You only need one to edit lessons, share Kakueki with family, or see the same progress on all your devices. Otherwise, [an app with everything inside](INSTALL.md#do-you-need-a-server) is simpler.
+
+This guide covers what a server can do once it's running. To set it up, see the [install guide](INSTALL.md). The desktop app has most of these pages too, under **Settings > Manage Kakueki**.
 
 [What you get](#what-you-get) · [Server page](#the-server-page) · [Lessons](#lessons) · [Updates](#updates) · [People](#people) · [Backups](#backups) · [Reports](#reports) · [Log](#log) · [Voices](#natural-voices-and-speech-recognition) · [Settings](#settings) · [Files](#where-things-are-kept) · [Commands](#commands) · [Troubleshooting](#troubleshooting)
 
@@ -10,7 +12,7 @@ The server keeps everyone's progress and sends the app to their devices. This gu
 |---|---|
 | **One small program** | It needs Node.js 22.13 or later, or Docker. There's no separate database and nothing else to install. |
 | **Any computer** | macOS, Windows, Linux or Docker, on Intel, AMD or 64-bit ARM. |
-| **Any device** | People open it in a browser, and can install it as an app on phones, tablets and computers. |
+| **Any device** | People open it in a browser, in [Kakueki Lite](MOBILE.md), or in Kakueki itself. |
 | **Several people** | Everyone has their own account, progress and settings. |
 | **Offline study** | Devices keep the lessons, and send their answers when they're back. |
 | **Live lesson edits** | Change the course while people use it, without losing anyone's progress. |

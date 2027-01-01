@@ -100,7 +100,7 @@ async function lost() {
 
 // ---- Another Kakueki server
 function askServer(more = {}) {
-  if (!asking) { asking = new BrowserWindow({ parent: win || undefined, width: 520, height: 440, resizable: false, minimizable: false, maximizable: false, fullscreenable: false, title: 'Connect to a Kakueki server', webPreferences: SAFE }); asking.setMenuBarVisibility(false); asking.on('closed', () => { asking = null; }); }
+  if (!asking) { asking = new BrowserWindow({ parent: win || undefined, width: 520, height: 490, resizable: false, minimizable: false, maximizable: false, fullscreenable: false, title: 'Connect to a Kakueki server', webPreferences: SAFE }); asking.setMenuBarVisibility(false); asking.on('closed', () => { asking = null; }); }
   asking.loadURL(connectPage({ value: notes.server || '', ...more })).catch(() => {});
 }
 async function connect(text) {
