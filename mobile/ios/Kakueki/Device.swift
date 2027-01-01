@@ -59,9 +59,9 @@ final class Device: NSObject, WKScriptMessageHandlerWithReply {
         }
     }
 
-    /// iOS asks once. After that, this only says what the answer was.
+    /// iOS asks once. After that, this only says what the answer is now.
     private func request(_ permission: Permission) async -> State {
-        guard await state(permission) == .ask else { return await state(permission) }
+        guard [.ask, .denied].contains(await state(permission)) else { return await state(permission) }
         switch permission {
         case .notifications: _ = try? await UNUserNotificationCenter.current().requestAuthorization(options: [.alert, .sound])
         case .microphone: _ = await AVCaptureDevice.requestAccess(for: .audio)
@@ -185,6 +185,7 @@ struct Reminders: Equatable {
         guard let day = day as? String, day.range(of: "^[0-9]{4}-[0-9]{2}-[0-9]{2}\\z", options: .regularExpression) != nil else { return false }
         let parts = day.split(separator: "-").compactMap { Int($0) }
         guard parts[0] > 0, DateComponents(calendar: Calendar(identifier: .gregorian), year: parts[0], month: parts[1], day: parts[2]).isValidDate else { return false }
+        guard [-1.0, 0, 1].contains(where: { day == name(of: Date(timeIntervalSinceNow: $0 * 86400)) }) else { return false }
         guard day == name(of: Date()), day != studied else { return true }
         UserDefaults.standard.set(day, forKey: "studied")
         await next { if let now = Reminders(UserDefaults.standard.dictionary(forKey: "reminders")) { _ = await now.put() } }

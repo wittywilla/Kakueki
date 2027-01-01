@@ -5,9 +5,9 @@ final class Joining: NSObject, URLSessionDataDelegate {
     static let name = "kakuekiJoin", most = 40_000_000
     /// What may be asked, and how long the server may stay silent. Some of these have years of progress to work through.
     static let allowed: [String: TimeInterval] = ["GET /api/status": 15, "POST /api/salt": 15, "POST /api/login": 15, "POST /api/signup": 15, "POST /api/recover": 15, "POST /api/logout": 15, "GET /api/export": 120, "GET /api/join": 120, "POST /api/join": 120, "POST /api/sync": 120, "POST /api/sync/course": 120, "POST /api/sync/line": 15,
-                                                  "GET /api/controls": 15, "POST /api/controls/on": 15, "POST /api/controls/open": 15, "POST /api/controls/stricter": 15]
+                                                  "GET /api/controls": 15, "POST /api/controls/on": 15, "POST /api/controls/open": 15, "POST /api/controls/stricter": 15, "POST /api/controls/need": 15, "POST /api/controls/close": 15, "GET /api/erase": 15, "POST /api/erase": 120, "POST /api/erase/withdraw": 15]
     private let server: Server
-    private var body = Data(), done: CheckedContinuation<Void, Error>?, tooBig = false, elsewhere = false
+    private var body = Data(), done: CheckedContinuation<Void, Error>?, tooBig = false
 
     private init(server: Server) { self.server = server }
 
@@ -22,7 +22,7 @@ final class Joining: NSObject, URLSessionDataDelegate {
             request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         }
         if let cookie = ask["cookie"] as? String {
-            guard cookie.range(of: "^kakueki_[0-9]+=[0-9A-Za-z]+\\z", options: .regularExpression) != nil else { return nil }
+            guard cookie.range(of: "^kakueki_[0-9A-Za-z_]+=[0-9A-Za-z]+\\z", options: .regularExpression) != nil else { return nil }
             request.setValue(cookie, forHTTPHeaderField: "Cookie")
         }
         return (server, request)
@@ -35,7 +35,6 @@ final class Joining: NSObject, URLSessionDataDelegate {
         for attempt in 0... {
             let one = Joining(server: server)
             do { return try await one.send(request) } catch {
-                if one.elsewhere { return ["failed": "notfound"] }
                 let reason = Checker.why(error)
                 if reason == "offline", home, attempt < 15 { try? await Task.sleep(nanoseconds: 1_000_000_000); continue }
                 return ["failed": one.tooBig ? "other" : reason == "offline" && home ? "network" : reason]
@@ -59,7 +58,8 @@ final class Joining: NSObject, URLSessionDataDelegate {
         guard let http = task.response as? HTTPURLResponse, let url = http.url else { throw URLError(.badServerResponse) }
         let cookies = HTTPCookie.cookies(withResponseHeaderFields: http.allHeaderFields as? [String: String] ?? [:], for: url)
         let cookie = cookies.first { $0.name.hasPrefix("kakueki_") }.map { "\($0.name)=\($0.value)" }
-        return ["status": http.statusCode, "body": String(decoding: body, as: UTF8.self), "cookie": cookie as Any? ?? NSNull()]
+        let there = http.value(forHTTPHeaderField: "Location").flatMap { URL(string: $0, relativeTo: url)?.absoluteString } ?? server.url.absoluteString
+        return ["status": http.statusCode, "url": there, "body": String(decoding: body, as: UTF8.self), "cookie": cookie as Any? ?? NSNull()]
     }
 
     func urlSession(_ session: URLSession, dataTask: URLSessionDataTask, didReceive data: Data) {
@@ -67,16 +67,13 @@ final class Joining: NSObject, URLSessionDataDelegate {
         if body.count > Self.most { tooBig = true; dataTask.cancel() }
     }
 
-    // A password or someone's progress never follows a redirect to another address.
+    // A password or someone's progress never follows a redirect. The page hears where it leads.
     func urlSession(_ session: URLSession, task: URLSessionTask, willPerformHTTPRedirection response: HTTPURLResponse, newRequest request: URLRequest, completionHandler: @escaping (URLRequest?) -> Void) {
-        if server.owns(request.url) { return completionHandler(request) }
-        elsewhere = true
         completionHandler(nil)
-        task.cancel()
     }
 
     func urlSession(_ session: URLSession, task: URLSessionTask, didCompleteWithError error: Error?) {
-        if elsewhere || tooBig { done?.resume(throwing: error ?? URLError(.cancelled)) } else if let error { done?.resume(throwing: error) } else { done?.resume() }
+        if let error { done?.resume(throwing: error) } else { done?.resume() }
         done = nil
     }
 }

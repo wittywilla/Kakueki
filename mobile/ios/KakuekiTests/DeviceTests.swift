@@ -70,9 +70,10 @@ private final class FakeServer: @unchecked Sendable {
     }
 
     @Test func onlyARealDayCounts() async {
-        for odd in [nil, 5, "today", "2027-1-1", "2027-02-30", "2027-13-01", "0000-01-01", "2027-01-01\n"] as [Any?] { #expect(await !Reminders.study(odd)) }
-        #expect(await Reminders.study("2001-01-01"))
-        #expect(Reminders.studied != "2001-01-01")
+        for odd in [nil, 5, "today", "2027-1-1", "2027-02-30", "2027-13-01", "0000-01-01", "2027-01-01\n", "2001-01-01", "2999-01-01"] as [Any?] { #expect(await !Reminders.study(odd)) }
+        let yesterday = Reminders.name(of: Date(timeIntervalSinceNow: -86400))
+        #expect(await Reminders.study(yesterday)) // a page that's been open past midnight
+        #expect(Reminders.studied != yesterday)
     }
 
     /// Loads a page from the app, or stands one in for a server's.
@@ -85,20 +86,28 @@ private final class FakeServer: @unchecked Sendable {
         return (page, web)
     }
 
+    /// What a page's promise gives. Asked and then waited for, because WebKit's own way to wait needs a library that iOS 18 and earlier don't have when Xcode 26 builds this.
+    private func answer(_ web: WKWebView, _ code: String) async throws -> Any? {
+        _ = try await web.evaluateJavaScript("window.heard = null; (async () => { \(code) })().then(r => { window.heard = JSON.stringify([r ?? null]); }, e => { window.heard = JSON.stringify([String(e)]); }); 1")
+        var text: String?
+        for _ in 0..<600 where text == nil { try await Task.sleep(for: .milliseconds(50)); text = try await web.evaluateJavaScript("window.heard") as? String }
+        return (try JSONSerialization.jsonObject(with: Data(#require(text).utf8)) as? [Any])?.first
+    }
+
     @Test func aServersPageHasTheseFunctionsAndNoMore() async throws {
         let (_, web) = try await page(Server("https://kakueki.example.com/")!)
         #expect(try await web.evaluateJavaScript("Object.keys(kakuekiDevice).sort().join() + Object.isFrozen(kakuekiDevice)") as? String == "ask,openSettings,permissions,reminds,setReminders,studiedtrue")
         #expect(try await web.evaluateJavaScript("typeof frames[0].kakuekiDevice") as? String == "undefined")
         #expect(try await web.evaluateJavaScript("[typeof webkit.messageHandlers.\(Joining.name), typeof webkit.messageHandlers.\(StationViewController.saver)].join()") as? String == "undefined,undefined")
-        let all = try await web.callAsyncJavaScript("return kakuekiDevice.permissions()", contentWorld: .page) as? [String: String]
+        let all = try await answer(web, "return kakuekiDevice.permissions()") as? [String: String]
         #expect(all?.keys.sorted() == ["camera", "localNetwork", "microphone", "notifications"] && all?["localNetwork"] == "unneeded" && all?["camera"] == "unneeded")
         // Each of these is refused, and none of them may ask the person anything.
         for bad in ["ask('contacts')", "ask(null)", "openSettings('wifi')", "setReminders({ on: true, time: '25:00', days: [1] })", "setReminders()", "studied('soon')"] {
-            #expect(try await web.callAsyncJavaScript("try { await kakuekiDevice.\(bad); return 'yes'; } catch (e) { return e.name; }", contentWorld: .page) as? String == "TypeError", "\(bad)")
+            #expect(try await answer(web, "try { await kakuekiDevice.\(bad); return 'yes'; } catch (e) { return e.name; }") as? String == "TypeError", "\(bad)")
         }
         // A frame can reach the handler itself, and isn't listened to.
-        #expect(try await web.callAsyncJavaScript("try { await frames[0].webkit.messageHandlers.kakuekiDevice.postMessage({ what: 'permissions' }); return 'yes'; } catch { return 'no'; }", contentWorld: .page) as? String == "no")
-        #expect(try await web.callAsyncJavaScript("return (await kakuekiDevice.setReminders({ on: false })).on", contentWorld: .page) as? Bool == false)
+        #expect(try await answer(web, "try { await frames[0].webkit.messageHandlers.kakuekiDevice.postMessage({ what: 'permissions' }); return 'yes'; } catch { return 'no'; }") as? String == "no")
+        #expect(try await answer(web, "return (await kakuekiDevice.setReminders({ on: false })).on") as? Bool == false)
     }
 
     @Test func theDemoHasNone() async throws {
@@ -144,7 +153,9 @@ private final class FakeServer: @unchecked Sendable {
         let status = await call("/api/status")
         #expect(status["status"] as? Int == 404 && status["cookie"] is NSNull)
         #expect(fake.heads.last?.lowercased().contains("cookie:") == false) // nothing was kept
-        #expect(await call("/api/controls")["failed"] as? String == "notfound")
+        let moved = await call("/api/controls") // not followed
+        #expect(moved["status"] as? Int == 302 && moved["url"] as? String == "http://localhost:9/api/controls")
+        #expect(status["url"] as? String == fake.url)
         #expect((await call("/api/export")["body"] as? String)?.utf8.count == big)
         #expect(await call("/api/join")["failed"] as? String == "other")
         #expect(await Joining.carry(["url": "http://127.0.0.1:9/", "method": "GET", "path": "/api/status"])["failed"] as? String == "refused")
@@ -152,15 +163,15 @@ private final class FakeServer: @unchecked Sendable {
         // The same from the page, at the largest size there and back.
         let (kept, web) = try await page(.inside)
         defer { withExtendedLifetime(kept) {} } // WebKit doesn't hold on to it
-        let there = try await web.callAsyncJavaScript("const body = '\"' + 'a'.repeat(size) + '\"', r = await webkit.messageHandlers.\(Joining.name).postMessage({ what: 'call', url, method: 'POST', path: '/api/sync', body, cookie: null }); return r.status === 200 && r.body === body;", arguments: ["size": big, "url": fake.url], contentWorld: .page)
+        let there = try await answer(web, "const body = '\"' + 'a'.repeat(\(big)) + '\"', r = await webkit.messageHandlers.\(Joining.name).postMessage({ what: 'call', url: '\(fake.url)', method: 'POST', path: '/api/sync', body, cookie: null }); return r.status === 200 && r.body === body;")
         #expect(there as? Bool == true)
         // Loading our own page proves nothing about the network. A server at home that answered does.
         let (fresh, other) = try await page(.inside)
         defer { withExtendedLifetime(fresh) {} }
         let network = "return (await kakuekiDevice.permissions()).localNetwork"
-        #expect(try await other.callAsyncJavaScript(network, contentWorld: .page) as? String == "unneeded")
-        #expect(try await web.callAsyncJavaScript(network, contentWorld: .page) as? String == "granted")
-        let can = try await web.callAsyncJavaScript("return typeof (await webkit.messageHandlers.\(Joining.name).postMessage({ what: 'can' })).camera", contentWorld: .page)
+        #expect(try await answer(other, network) as? String == "unneeded")
+        #expect(try await answer(web, network) as? String == "granted")
+        let can = try await answer(web, "return typeof (await webkit.messageHandlers.\(Joining.name).postMessage({ what: 'can' })).camera")
         #expect(can as? String == "boolean")
         #endif
     }
