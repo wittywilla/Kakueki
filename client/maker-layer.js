@@ -4,7 +4,7 @@ import { h, fill, add, api, sheet, toast } from './core.js';
 const LINE = { KANA: 'Kana', N5: 'N5', N4: 'N4', N3: 'N3', N2: 'N2', N1: 'N1', EK: 'Ekimae: daily life', TK: 'Tokyo speech' }, KIND = { story: 'Stories', quest: 'Side quests', talk: 'Conversations', radio: 'Ekimae Radio', news: 'News' };
 const plural = (n, w, s = w + 's') => `${n.toLocaleString('en')} ${n === 1 ? w : s}`, btn = (t, fn, cls = '', more) => h('button.btn' + cls, { type: 'button', ...more, onclick: fn }, t);
 // A line of a lesson file, as people would say it: no brackets, marks or ids.
-export const tidy = s => s.replace(/\[[^\]]*\]|[{}]|=\S*/g, '').replace(/^[@#>*?:+~&%!=-]+\s*/, '').split('|').map(x => x.trim()).filter(x => x && !/^((n5|n4|n3|n2|n1|own|w|r|b)-.*|n|v1|v5|vs|vk|adj-i|adj-na|adv|exp|pn|num|ctr|conj)$/.test(x)).join(' · ').replace(/([^\x21-\x7e]) +(?=[^\x21-\x7e])/g, '$1');
+export const tidy = s => s.replace(/\[[^\]]*\]|[{}]|=\S*/g, '').replace(/^[@#>*?:+~&%!=-]+\s*/, '').split('|').map(x => x.trim().replace(/([^\x21-\x7e]) +(?=[^\x21-\x7e])/g, '$1')).filter(x => x && !/^((n5|n4|n3|n2|n1|own|w|r|b)-.*|n|v1|v5|vs|vk|adj-i|adj-na|adv|exp|pn|num|ctr|conj)$/.test(x)).join(' · ');
 const side = (who, list, cls) => h('div.mk-side.' + cls, h('h4', who), list.some(l => l.trim()) ? h('ul', list.filter(l => l.trim()).map(l => h('li', tidy(l) || l))) : h('p.muted', 'Nothing here'));
 const pair = (a, b, la = 'The original', lb = 'Yours') => h('div.mk-pair', side(la, a, 'theirs'), side(lb, b, 'yours'));
 
