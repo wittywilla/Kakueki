@@ -1,0 +1,1180 @@
+// Words in the conversations and on the radio that the course does not teach, so tapping them still explains them.
+// One per line: word as written | meaning. A word here wins over the course. docs/CONTENT.md explains more.
+
+// People
+佐藤|Satō (a surname)
+佐藤さん|Satō
+鈴木さん|Suzuki
+ミケ|Mike, the calico cat
+ミケさん|Mike
+メイ|Mei
+メイさん|Mei
+ハル|Haru
+ハルさん|Haru
+高橋|Takahashi (a surname)
+高橋様|Takahashi (very polite)
+小林|Kobayashi (a surname)
+小林さん|Kobayashi
+山田|Yamada (a surname)
+山田さん|Yamada
+森さん|Mori
+ハナ|Hana
+ハナさん|Hana
+ゲン|Gen
+ゲンさん|Gen
+アオイさん|Aoi
+フク|Fuku, a shop cat
+フクさん|Fuku
+はるこ|Haruko
+はるこさん|Haruko
+ゆみこ|Yumiko
+ゆみこさん|Yumiko
+大家さん|landlord
+駅員さん|station worker
+車掌|train conductor
+車掌さん|train conductor
+パン屋さん|bakery, baker
+魚屋さん|fishmonger
+店主|shop owner
+主人|husband (my)
+私たち|we, us
+皆様|everyone (very polite)
+子供たち|children
+ちゃん|added to names of children, pets and close friends
+子|child
+
+// Small words and endings
+だけ|only, just
+だった|was, were
+だって|even, also; they say
+うち|while; among; my home
+とき|when
+時|when, time
+はず|should be, supposed to be
+わけ|reason; it means that
+ので|because, so
+しか|only (with a negative)
+せい|fault, because of
+お|oh
+んだ|explains or adds feeling
+ん|explains or asks for a reason
+でしょ|right?
+でしたら|in that case
+た|past ending
+よう|seems; so that
+ような|like, such as
+ほう|the one (of two), direction
+こと|thing; the act of
+かもしれません|might, may
+べき|should
+ほど|about; as much as
+たび|every time
+ため|because of; for
+とたん|the moment that
+など|such as, and so on
+わ|softens a sentence or adds feeling
+なあ|I wish, how…!
+ねえ|hey
+じゃ|well then
+じゃなくて|not… but
+んじゃない|isn't it?
+みたい|it seems, like
+みれ|try (with ば: if you try)
+ふり|pretending
+って|called; they say
+あって|there is… and
+あった|there was
+あったら|if there is
+いけない|not good; must not
+おり|be (humble いる)
+おりました|have been (humble)
+おります|be (humble いる)
+たった|only, just
+ついて|about; be attached
+つかない|doesn't turn on
+つきません|doesn't turn on
+つけば|if it comes on; before I knew it (気がつけば)
+とって|for (someone)
+なければ|if there isn't; must
+すぎない|nothing more than
+すぎません|nothing more than
+すぎなかった|was nothing more than
+やめて|stop, quit
+しまう|end up doing, do completely
+しまって|end up doing
+しまった|ended up doing; oh no!
+しまいました|ended up doing
+しまえば|once it's done
+ください|please
+こられた|has come (polite)
+いらして|come (very polite)
+ございません|there isn't (very polite)
+せざるを得なく|have no choice but to
+いかん|depending on
+かかわらず|regardless of
+いえども|even though
+ならでは|only possible with
+まだしも|would be one thing, but
+づく|based on
+際して|on the occasion of
+旨|to the effect that
+よって|depending on; because of
+よれば|according to
+よります|(によりますと) according to
+夜な夜な|night after night
+パン屋|bakery
+めぐって|over, concerning
+らしき|what looked like
+どおり|just as
+どうか|whether or not
+されて|being done to
+されない|isn't done
+あり得ます|it's possible
+
+// Feelings and replies
+ええ|yes (gentle)
+えっ|What?
+ええっ|What?!
+あら|oh my
+ああ|ah
+わあ|wow
+へえ|really? I see
+ふうん|hmm, I see
+ふふ|hee hee
+うん|yeah
+ううん|no, nah
+うーん|hmm
+まあ|oh my; well
+さあ|who knows?
+そっか|I see (casual)
+いやいや|no, no
+いえいえ|not at all
+了解|got it
+めっちゃ|really, super (casual)
+やばい|oh no! wow! (slang)
+まだまだ|not yet, still a long way to go
+それなら|in that case
+それでも|even so
+ただ|just; however
+そこで|so, that's why
+なぜか|for some reason
+なんだか|somehow
+なんで|why (casual)
+もともと|originally
+そもそも|in the first place
+まさに|exactly
+とうに|long ago
+これから|from now on
+そのまま|as it is
+絶対|definitely
+随分|quite, very
+急|sudden
+少々|a little (polite)
+直接|directly
+完全|complete
+
+// Set phrases
+はじめまして|nice to meet you
+よろしく|I look forward to it, please
+よろしければ|if you like (polite)
+よろしかったら|if you like (polite)
+よかったら|if you like
+お願い|please; a favour
+お願いできます|could I ask you to (polite)
+お願いいたします|please (very polite)
+お願いしました|asked for
+お願いした|asked for
+ありがとうございます|thank you
+ありがとうございました|thank you (for what you did)
+おはよう|morning! (casual)
+ごめん|sorry (casual)
+申し訳|excuse (申し訳ありません: I'm very sorry)
+いらっしゃいませ|welcome (in shops)
+ちょうだい|give me (casual)
+しまーす|stretched します
+お元気|well, healthy (polite)
+お先|ahead of you
+お邪魔|disturbing (said when visiting)
+お疲れ|tiredness (お疲れ様: well done)
+お大事|(お大事に) get well soon
+お構いなく|please don't go to any trouble
+お待たせ|keeping you waiting
+お待ち|waiting (polite)
+お掛け|sitting down (polite)
+おかけ|causing (trouble); sitting (polite)
+おかけして|causing (trouble)
+ご迷惑|trouble, bother
+ご不便|inconvenience
+お世話|help, care
+お忙しい|busy (polite)
+お言葉|your (kind) words
+甘えて|accept someone's kindness
+ご覧|look (polite)
+おかげ|thanks to
+明けまして|(明けましておめでとう) Happy New Year
+よい|good
+お年|year (polite)
+ご丁寧|polite, kind
+お越し|coming (very polite)
+またの|another (time)
+ご愁傷様|(ご愁傷様です) I'm sorry for your loss
+お騒がせ|causing a fuss
+お手伝い|help
+お任せ|leave it to
+お包み|wrapping (polite)
+お持ち|holding, bringing (polite)
+お持ちしましょう|let me carry it (polite)
+お渡し|handing over (polite)
+お届け|delivery (polite)
+お返し|giving back (polite)
+お決まり|decided (polite)
+お聞かせ|letting me hear (polite)
+お受けします|accept (humble)
+お伺い|ask, visit (humble)
+お会い|meet (polite)
+お力添え|your support
+ごもっとも|quite right (polite)
+いたしかねます|unable to do (very polite)
+お知らせ|notice, announcement
+おつもり|intention (polite)
+おあり|have (very polite)
+しょうがない|it can't be helped
+仕方|way (仕方ない: can't be helped)
+差し支えなければ|if you don't mind
+何名様|how many people (polite)
+どちら様|who (very polite)
+お一人|one person, alone (polite)
+お昼|lunch, midday
+
+// Polite forms with お and ご
+お誕生日|birthday (polite)
+ご注文|order (polite)
+お部屋|room (polite)
+お国|country (polite)
+お電話|phone call (polite)
+ご住所|address (polite)
+ご相談|talk, advice (polite)
+お味噌|miso
+お荷物|bags (polite)
+お肉|meat
+お話|talk, story (polite)
+ご意見|opinion (polite)
+ご懸念|concerns (polite)
+ご質問|question (polite)
+ご契約|contract (polite)
+ご署名|signature (polite)
+お気持ち|feelings (polite)
+お天気|weather
+お手紙|letter (polite)
+
+// Places
+駅前|in front of the station
+上野|Ueno, in Tokyo
+北海道|Hokkaido
+札幌|Sapporo, in Hokkaido
+函館|Hakodate, in Hokkaido
+富士山|Mount Fuji
+松風|Matsukaze (a name)
+さくら川|Sakura River
+みどり線|Midori Line
+イギリス語|a mistake for 英語, English
+寿司屋|sushi restaurant
+倉庫|storeroom, warehouse
+ベランダ|balcony
+広場|square, plaza
+校門|school gate
+花壇|flower bed
+足元|at your feet
+改札|ticket gate
+空き家|empty house
+不動産屋|estate agent
+灯台|lighthouse
+ビル|building
+社内|inside the company
+当社|our company
+沿い|along
+
+// Question words and time
+何枚|how many (flat things)
+何時間|how many hours
+何番|what number
+何度|how many times, how many degrees
+どのような|what kind of
+どういった|what kind of
+どういう|what kind of
+どうやって|how
+誰でも|anyone
+日曜|Sunday
+後ほど|later (polite)
+今週末|this weekend
+今日中|by the end of today
+先日|the other day
+本日|today (formal)
+今後|from now on
+昨年|last year (formal)
+今回|this time
+長年|many years
+近頃|these days
+今夜|tonight
+夜遅く|late at night
+時刻|time
+始発|the first train
+旅行中|while travelling
+生前|while alive
+
+// Things and ideas
+気|mind, feeling
+子猫|kitten
+502号室|room 502
+曲|piece of music
+弾き方|how to play
+食べ方|how to eat
+使い方|how to use
+行き|bound for; going
+顔色|how someone's face looks
+人気|popular
+豆腐|tofu
+きのこ|mushrooms
+チラシ|leaflet
+浴衣|yukata, summer kimono
+かき氷|shaved ice
+パイ|pie
+朝型|morning person
+夜型|night owl
+早起き|getting up early
+集中|concentration
+昼寝|nap
+バーベキュー|barbecue
+予報|forecast
+プリン|custard pudding
+実|(実は) actually
+ミス|mistake
+揚げたて|freshly fried
+コロッケ|croquette
+じゃがいも|potato
+コツ|knack, trick
+ポイント|key point
+ライト|light
+レシート|receipt
+デザイン|design
+件|matter, subject
+進み具合|how far along it is
+発売|going on sale
+夏祭り|summer festival
+話|talk, story
+別|separate, different
+閉店|closing down
+休業|closed for a while
+食費|food costs
+上限|upper limit
+弁当|packed lunch
+志望|hoping to join
+鉄道|railway
+ボランティア|volunteering
+大切さ|importance
+植木鉢|plant pot
+恐れ|risk, fear
+携帯|mobile phone
+システム|system
+部|department
+パスワード|password
+ログイン|log in
+表示|display
+電源|power
+会|gathering
+大雪|heavy snow
+全便|all flights
+欠航|flight cancellation
+他|other
+航空券|plane ticket
+払い戻し|refund
+なし|without
+全額|full amount
+長期的|long term
+実証|trial
+利用者|user
+人手|staff, hands
+元|original cost (元を取る: get your money back)
+不手際|poor handling
+多大|very great
+弁解|excuse
+余地|room (for)
+体制|system, set-up
+名人|master
+明かり|light
+将棋|shogi, Japanese chess
+署名|signature
+第|number (in order)
+返金|refund
+条項|clause
+納得|being convinced
+開花|blooming
+身近|close to us
+桜|cherry blossom
+誠|(誠に) truly
+再開発|redevelopment
+賛否|for and against
+老朽化|getting old and worn
+無視|ignoring
+双方|both sides
+案|plan, proposal
+外観|outside appearance
+折衷案|compromise
+看板|sign
+言い分|what someone has to say
+看板猫|shop cat
+チョコ|Choco, chocolate
+大きな|big
+けが人|injured person
+コーナー|corner, slot
+ベンチ|bench
+留守番|looking after the house (留守番電話: answering machine)
+チリン|ting (a small bell)
+鈴|bell
+花火大会|fireworks festival
+小雨|light rain
+秘密|secret
+おやつ|snack
+ハンマー|hammer
+レール|rail
+テーマ|theme
+しみ|stain
+腹|belly (腹が立つ: get angry)
+撤去|removal
+本人|the person themselves
+ゲスト|guest
+メーカー|manufacturer
+社員|company employee
+全員|everyone
+在宅|at home
+出社|going in to the office
+反発|backlash
+ヒット|hit
+特別編|special edition
+炊飯器|rice cooker
+炊きたて|freshly cooked (rice)
+持ち主|owner
+片方|one of a pair
+スキー板|ski
+謎|mystery
+婚約|engagement
+自動|automatic
+聞き間違い|mishearing
+人間|human being
+受験生|student taking an entrance exam
+深々|deeply
+正体|true identity
+反射|reflection
+幽霊|ghost
+いたずら|prank, trick
+ランプ|lamp
+電灯|electric light
+忌憚|(忌憚のない) frank
+閉口|being at a loss
+重宝|finding something handy
+存在|existence
+賞味|(賞味期限) best-before date
+期限|time limit
+代物|thing, article
+笛|whistle
+
+// Words in other forms
+知らない|don't know
+持っていきます|take (something) there
+そっち|there, your side (casual)
+あっち|over there (casual)
+分かれて|be divided
+分からなかったら|if you don't understand
+助かります|that's a great help
+助かりました|that was a great help
+描いた|drew, painted
+映って|be reflected, appear
+映った|was reflected
+映りません|doesn't appear
+つらい|hard, painful
+うるさかったら|if it's noisy
+越して|(越してきた) moved in
+空けて|leave empty
+抜いて|pull out
+預かって|look after
+預かりたい|want to look after
+食べちゃった|ate (oops)
+治りかけて|starting to get better
+止まんない|won't stop (casual)
+つぶす|mash, crush
+入って|be in, enter
+上って|go up
+あんな|that kind of
+向けて|towards, for
+話しづらい|hard to talk about
+延ばして|put off, extend
+信じがたい|hard to believe
+限りません|(とは限らない) not necessarily
+広める|spread
+ばれた|was found out
+待たされた|was kept waiting
+飛ばされたら|if it gets blown away
+入れとき|(入れときます) put in beforehand
+入れ直したら|when I switched it on again
+このような|this kind of
+開いて|open, hold
+成り立ちません|isn't workable
+指す|play (shogi)
+書き加えさせて|let me add in writing
+上がり続けた|kept rising
+早まる|get earlier
+踏み切れなくて|can't bring myself to take the step
+合いません|doesn't match
+合わなかった|didn't fit
+走り出す|start running
+つながって|be connected
+こぼして|spill
+捨てたく|want to throw away
+響く|echo, carry
+寄せられて|be sent in
+限られます|be limited
+かかる|cost, take
+出にくく|hard to come out
+欠かせない|essential
+招きかねません|might well invite
+添えられて|be attached
+添えた|added
+切らした|(息を切らした) out of breath
+かないません|no match for
+割り切れない|can't quite accept
+宿る|dwell
+遅らせた|made late
+ともる|be lit
+にぎわせて|liven up, be the talk of
+乗り込んで|march in
+すくんで|(足がすくむ) freeze with fear
+住み着いた|settled in
+交わして|exchange
+気遣う|be considerate of
+嘆かわしい|deplorable
+
+// Numbers and counting
+一人一人|each person
+十人|ten people
+三つ目|third (in order)
+一位|first place
+二位|second place
+三位|third place
+三回|three times
+四回|four times
+五回|five times
+一度|once
+二度|twice; two degrees
+七度|seven degrees
+一定|fixed, certain
+四年|four years
+四年間|for four years
+十年|ten years
+三十年|thirty years
+四十年|forty years
+五十年|fifty years
+百年|a hundred years
+三時|three o'clock
+四時半|half past four
+五時|five o'clock
+五時半|half past five
+六時|six o'clock
+七時半|half past seven
+八時|eight o'clock
+十時|ten o'clock
+十一時|eleven o'clock
+十一時半|half past eleven
+十二時|twelve o'clock
+二時間|two hours
+三時間|three hours
+四時間|four hours
+二十分|twenty minutes
+三十分|thirty minutes
+一曲|one tune
+二、三日|two or three days
+三日前|three days before
+三日後|three days later
+二十本|twenty (long things)
+三杯|three cups
+一点|one point
+二点|two points
+三番|number three
+二番線|platform 2
+三番線|platform 3
+三両目|the third carriage
+一礼|a bow
+一筋|devoted to one thing
+一言|a few words
+一階|ground floor (called the first floor in Japan)
+三階|second floor (called the third in Japan)
+五階|fourth floor (called the fifth in Japan)
+五条|article five
+三割|thirty per cent
+九割|ninety per cent
+二割引|20% off
+三歳|three years old
+十歳|ten years old
+十九歳|nineteen years old
+二枚|two (flat things)
+四枚|four (flat things)
+二冊|two books
+五冊|five books
+二匹|two (small animals)
+五匹|five (small animals)
+十匹|ten (small animals)
+二重|double
+百円|100 yen
+三百円|300 yen
+五百円|500 yen
+八百円|800 yen
+千円|1,000 yen
+三千円|3,000 yen
+百八十円|180 yen
+一緒|together
+
+// Everyday words with more than one meaning
+なくして|without (after a noun); losing something
+なくせ|get rid of it (from なくす)
+うまく|well, successfully
+かけた|put on, hung; called out (声をかけた)
+かけて|putting on, hanging; calling out (声をかける)
+わたって|(にわたって) over, throughout
+いって|saying (だからといって: just because)
+つけて|turning on; taking care (気をつけて)
+どうした|what happened, what's wrong
+
+// More words from the N3, N2 and N1 conversations
+同窓会|school reunion
+近づく|to get near
+卒業式|graduation ceremony
+涙もろかった|cried easily (涙もろい)
+思いがけない|unexpected
+間違った|wrong, mistaken
+数字|number, figure
+抱え込まない|don't take it all on yourself (抱え込む)
+よし|right! OK!
+お困り|having trouble (polite)
+迷惑|trouble, nuisance
+こういう|this kind of
+グラフ|graph, chart
+二回目|the second time
+もしかして|by any chance
+東口|east exit
+ほら|look, see
+予想|expectation, guess
+反して|(に反して) contrary to
+通して|(目を通す) look over
+中心|centre, middle
+ネット|the internet
+評判|reputation, reviews
+マラソン|marathon
+試して|trying out (試す)
+アイス|ice cream
+漏れて|leaking (漏れる)
+んですって|I hear that…
+限らない|(とは限らない) not necessarily
+間違って|by mistake; being wrong
+抜けて|missing, left out (抜ける)
+ルームメイト|flatmate
+んでしょ|right? isn't it?
+違いない|(に違いない) must be, no doubt
+料理人|cook, chef
+限る|(に限る) nothing beats…
+お客|customer, guest
+お客さん|customer, guest
+二人きり|just the two of them
+おめでとう|congratulations
+ご出産|giving birth (polite)
+曲げきれない|can't bend all the way
+使いっぱなし|using without a break
+硬すぎ|too stiff
+硬すぎない|not too stiff
+工夫|clever idea, making do
+あり合わせ|whatever is in the house
+七万円|70,000 yen
+かまいません|it's fine, I don't mind
+洗濯物|washing, laundry
+追い払います|will chase away (追い払う)
+見に|to see (見に行く)
+かかります|takes (time or money)
+かかりました|took (time or money)
+かかりません|doesn't take or cost
+かかって|taking (time or money)
+塀|wall, fence
+おすすめ|recommendation
+店長|shop manager
+傷つける|to hurt, to damage
+おそれ|(おそれがある) risk, danger
+詳しく|in detail
+十センチ|ten centimetres
+五センチ|five centimetres
+大した|(大したことはない) much, serious
+せーの|one, two, three! (lifting together)
+ピザ|pizza
+はさみ|scissors
+右側|the right-hand side
+結婚式|wedding
+リボン|ribbon
+お似合い|suiting you (polite)
+お城|castle
+ははは|ha ha
+空いて|free, empty (空く)
+空いてる|free, empty (casual)
+土曜|Saturday (short for 土曜日)
+ごらん|(てごらん) try doing
+一生|one's whole life
+お返事|reply (polite)
+お断り|refusal (polite)
+ぶつかりました|crashed into (ぶつかる)
+スピード|speed
+お役|(お役に立つ) being useful
+党|political party
+子育て|bringing up children
+一票|one vote
+限らず|(に限らず) not only
+交流|exchange, contact between people
+活動|activity
+例|example
+お互い|each other
+土台|foundation
+かしら|I wonder (gentle, often older women)
+札|label, tag
+伴って|(に伴って) along with
+主任|supervisor
+大歓迎|very welcome
+応えて|(に応えて) in answer to
+手分け|splitting up the work
+魅力|appeal, charm
+ともかく|(はともかく) leaving aside
+暮らし|life, living
+花粉症|hay fever
+否定|denial
+何とも|(何ともない) nothing wrong
+百パーセント|a hundred per cent
+んじゃなくて|it's not that…
+氷|ice
+百度|a hundred degrees
+つばめ|swallow (the bird)
+以来|since then
+どのくらい|how much, how long, how often
+見学|a visit to see how something works
+弱火|low heat
+じっくり|slowly and carefully
+送り間違い|sending to the wrong person
+金額|amount of money
+日付|date
+はちにち|the eighth (said clearly, instead of ようか)
+発売日|launch date, release date
+あくまで|strictly, only
+チーム|team
+疲れ気味|a bit tired
+であれ|whether, whatever
+僕ら|we (casual)
+全力|all one's strength
+三か国語|three languages
+二割|twenty per cent
+考え抜いた|thought through (考え抜く)
+末|(の末に) after, at the end of
+合う|to match, to suit
+合います|match, suit (合う)
+考え方|way of thinking
+ご自分|yourself (polite)
+慎重すぎる|too cautious
+駐輪場|bicycle park
+喧嘩|quarrel, fight
+やら|(AやらBやら) what with A and B
+お休み|rest (polite)
+要する|(要するに) in short
+午前中|in the morning
+ためて|storing up (ためる)
+用|for (a purpose)
+守ります|keep, protect (守る)
+ひび|crack
+どれどれ|let me see
+越した|(に越したことはない) it's best to
+お詫び|apology
+やばく|(やばい) bad, or amazing (slang)
+孤独|loneliness
+的|-like, -ic (makes an adjective)
+使いやすさ|ease of use
+分かんない|don't know (casual)
+活気|life, energy
+見違えます|look completely different (見違える)
+辺|area
+板|board
+はみ出ちゃう|sticks out (casual)
+痛っ|ow!
+刺さった|got stuck in (刺さる)
+穴|hole
+布|cloth
+気づかない|not notice (気づく)
+気づいた|noticed (気づく)
+押さえて|holding down (押さえる)
+ご指導|guidance (polite)
+期間|period of time
+一年間|for one year
+もと|(のもとで) under
+片づけよう|let's tidy up (片づける)
+読み始めたら|once you start reading
+整理|sorting out
+利きます|(気が利く) is thoughtful
+利く|(気が利く) to be thoughtful
+配って|(気を配る) being attentive
+通しました|(目を通す) looked over
+じゃん|isn't it! (casual Tokyo speech)
+要|(要は) the point is
+仮|(仮に) supposing
+いったん|once
+振る|to wave, to shake
+恥ずかしがらない|not be shy
+三十台|thirty cars
+者|person (humble)
+方針|policy, course
+余儀なく|(余儀なくされる) be forced to
+されます|is done (passive, or respectful)
+妥協案|a compromise
+手当|allowance, benefit
+ご指摘|pointing out (polite)
+お示し|showing (polite)
+今月末|the end of this month
+現場|the place where the work happens
+方々|people (polite)
+なんと|what a…!
+細工|fine handiwork
+釘|nail
+癖|habit, quirk
+お仕事|work (polite)
+ともなる|(ともなると) once you become
+良し悪し|good or bad quality
+ご謙遜|being modest (polite)
+静けさ|stillness
+細かっ|so detailed! (casual)
+応募者|applicant
+恐れながら|with respect
+経験者|someone with experience
+かもしれん|might be (casual かもしれない)
+皮切り|(を皮切りに) starting with
+実技|practical skills
+決めつけない|not jump to conclusions
+四十年前|forty years ago
+失った|lost (失う)
+決め手|deciding factor
+当時|at that time
+検察|the prosecution
+お約束|promise (polite)
+来年度|next financial year
+大損|a big loss
+お気の毒|unfortunate (I'm sorry to hear it)
+欲|greed, desire
+一円|one yen
+おごる|to treat someone
+ご心配|worry (polite)
+社名|company name
+精神|spirit
+守れません|can't keep, can't protect
+計画|plan
+設計|design
+よそに|(をよそに) ignoring
+説明会|meeting to explain plans
+開き|holding, opening (開く)
+行き詰まってる|stuck (casual)
+開通|opening of a line or road
+一気|(一気に) all at once
+大型店|big store
+三十年前|thirty years ago
+冒頭|the very beginning
+作家|writer
+持ち味|special quality
+名作|a classic
+読後|after reading
+お人柄|character (polite)
+やり遂げる|to see through to the end
+困難|difficulty
+直面|facing (a problem)
+忙しかろう|(忙しかろうが) however busy
+失いません|doesn't lose (失う)
+忍耐強く|patiently
+めちゃくちゃ|really, seriously (casual)
+謝るまい|(〜まいが) whether or not one apologises
+客|customer, guest
+救われます|feel comforted (救われる)
+代わる|to take someone's place
+張って|(見栄を張る) putting on a front
+何様|who (do they think they are)
+運び出す|to carry out
+柱|pillar, post
+思い出|memory
+行きつ|(行きつ戻りつ) back and forth
+戻りつ|(行きつ戻りつ) back and forth
+そういう|that kind of
+証|proof
+振られた|was rejected (振られる)
+らしく|(らしくない) not like someone
+震える|to shake, to tremble
+格好悪い|uncool, pathetic
+水車|water mill
+昔話|old tale
+人通り|people passing by
+何年|how many years
+日暮れ|dusk
+川沿い|along the river
+取引先|business contact, supplier
+内緒|secret
+なりかねません|could well become
+正直さ|honesty
+値する|to deserve, to be worthy of
+誤って|by mistake (誤る)
+本来|originally, properly
+ご提案|proposal (polite)
+感銘|deep impression
+言い方|way of saying something
+あたりません|(にはあたらない) there's no need to
+二週間|two weeks
+お忘れ|forgetting (polite)
+代わり|substitute, instead
+久しぶり|the first time in a long while
+すべく|in order to (formal)
+ろくに|(ろくに〜ない) hardly
+お墓参り|visiting a family grave
+光陰|time (in the proverb)
+矢|arrow
+ごとし|is like (literary)
+しなよ|you should (casual)
+無関心|indifference
+生んで|giving rise to (生む)
+一心|(一心で) with the single wish
+始末|(始末だ) it ends up that…
+関わり方|way of getting involved
+せんが|(せんがために) in order to
+側|side
+焼き付けて|burning into (焼き付ける)
+報告書|report
+結論|conclusion
+かまけて|(にかまけて) too caught up in
+雑|careless, sloppy
+一文|one sentence
+求めて|wanting, asking for (求める)
+完璧|perfect
+太鼓|drum
+初め|the beginning
+先輩たち|senior members
+さることながら|(もさることながら) of course, but even more
+笑顔|smile
+挨拶状|formal letter
+下書き|draft
+長旅|long journey
+礼状|thank-you letter
+承知|understood, certainly (humble)
+講演|talk, lecture
+遠くまで|all this way
+黙々|(黙々と) silently, without a break
+着々|(着々と) steadily
+伸ばして|extending (伸ばす)
+漠然|(漠然と) vaguely
+定|(案の定) as expected
+ご報告|report (humble)
+速やか|(速やかに) promptly
+総出|everyone together
+対応|dealing with
+出荷|shipment
+ご連絡|contact (humble)
+ご理解|understanding (polite)
+ませ|(くださいませ) very polite ending
+言っとく|I'll say it now (casual)
+続け方|way of keeping it up
+それぞれ|each, in their own way
+魚屋|fishmonger's
+寄れる|can stop by (寄る)
+身|(身につく) body, oneself
+百回|a hundred times
+結晶|crystal; fruit of hard work
+親子|parent and child
+初日|the first day
+限った|(に限ったことではない) not only
+五分前|five minutes before
+描いて|drawing (描く)
+拍手|applause
+経て|(を経て) after going through
+大成功|a great success
+もめて|having a dispute (もめる)
+負えなく|(手に負えない) out of control
+担当者|person in charge
+くくって|(腹をくくる) steeling yourself
+ぶっちゃけ|honestly (casual)
+前年|the year before
+一万人|ten thousand people
+ございました|there was, there were (very polite)
+ならん|won't become (gruff ならない)
+ざっくり|roughly (casual)
+八百年|eight hundred years
+お恥ずかしい|embarrassing (polite)
+鐘|bell
+腑|(腑に落ちる) to make sense
+いよいよ|at last, finally
+やる気|motivation
+真似|imitation, copying
+泣かん|(泣かんばかり) about to cry
+花束|bunch of flowers
+
+// Kana words that mean something else in these sentences
+かわり|(かわりに) in return, to make up for it
+しかた|(しかたがない) way, help for it
+しすぎない|not do too much
+しちゃおう|let's just do it (casual)
+しまいます|(てしまう) end up doing, do completely
+しれない|(かもしれない) might
+たち|(makes a word for people plural)
+つれて|(につれて) as, the more
+ひかない|(風邪をひく) not catch a cold
+まいた|sowed (種をまく)
+もって|(をもって) with, as of
+
+// More words from the radio
+目覚まし|alarm clock
+たまらない|(くてたまらない) unbearably, so very
+一駅|one station, one stop
+旅|trip, journey
+豆腐屋|tofu shop
+九十歳|ninety years old
+得|a good deal, an advantage
+小学生|primary school pupil
+車庫|depot, garage
+一台|one (vehicle or machine)
+作り方|how to make something
+はちみつ|honey
+玉ねぎ|onion
+我々|we, us (formal)
+市|city
+閉館後|after closing time
+現象|phenomenon
+職員|member of staff
+腹ぺこ|starving (casual)
+一晩|one night
+泊まり込んで|staying overnight (泊まり込む)
+夜中|the middle of the night
+二時|two o'clock
+ロボット|robot
+段|shelf, step
+ぶつかって|bumping into (ぶつかる)
+映らなかった|didn't show up on camera (映る)
+働き者|hard worker
+低すぎた|was too low
+暗すぎた|was too dark
+上がり続ける|to keep on rising
+三十年間|for thirty years
+定食屋|diner that serves set meals
+焼き魚|grilled fish
+定食|set meal
+成り立たない|not work, not pay its way (成り立つ)
+皿|plate
+それどころか|far from it
+洗い場|washing-up area
+安すぎます|is too cheap
+行われ|was held (行われる)
+二百人|two hundred people
+三十人|thirty people
+やり方|way of doing
+非常食|emergency food
+煙|smoke
+仕組み|how something works, system
+続出|happening one after another
+お悩み|worries, problems (polite)
+単に|simply, merely
+あたります|(にあたる) counts as
+行き違い|messages crossing
+添えれば|if you add (添える)
+添えて|adding (添える)
+あっ|oh!
+失う|to lose
+方言|dialect
+上京|moving to Tokyo
+出身|coming from (a place)
+結びつけた|brought together (結びつける)
+話し方|way of speaking
+ダム|dam
+一軒|one house
+お祖父様|grandfather (very polite)
+お祖父さん|grandfather
+嫁いだ|married into a family (嫁ぐ)
+見届けない|not see through to the end (見届ける)
+悪天候|bad weather
+記して|writing down (記す)
+計らい|arrangement, considerate gesture
+挿し木|growing a plant from a cutting
+ほとり|edge of a lake or river
+世|the world
+一字一句|every single word
+校正者|proofreader
+お招き|inviting (humble)
+誤字|misprint
+いわば|so to speak
+序の口|only the beginning
+もっともらしく|plausibly
+満月|full moon
+新月|new moon
+作中|within the story
+暦|calendar
+照らし合わせる|to check one thing against another
+お調べ|looking into (polite)
+こられました|came (respectful 来る)
+名文|a fine piece of writing
+化けました|turned into (化ける)
+一行|one line
+立ち会えた|was able to be there for (立ち会う)
+密かな|secret, private
+長すぎた|was too long
+生かして|making good use of (生かす)
+一例|one example
+挙げられます|can be given as an example
+十年前|ten years ago
+駅員|station staff
+回数|number of times
+途方|(途方に暮れる) be at a loss
+暮れる|(途方に暮れる) be at a loss
+めっきり|noticeably
+自体|itself
+喜ばしい|happy, welcome
+ついで|(ついでに) while you're at it
+世間話|small talk
+潤滑油|lubricating oil
+そば屋|soba restaurant
+おしゃべり|chatting
+名誉|honour, honorary
+駅長|stationmaster
+タマキチ|Tamakichi (a cat's name)
+氏|Mr, Ms (formal, in the news)
+浮上|surfacing
+乗客数|number of passengers
+倍増|doubling
+立役者|the one behind a success
+一体|(what) on earth
+関係者|people involved
+数日|a few days
+頑な|stubborn
+同業者|someone in the same line of work
+単独|exclusive, alone
+会見|interview, press conference
+臨みました|attended (臨む)
+一切|(not) at all
+新調|newly made
+当たって|touching, hitting (当たる)
+憶測|speculation
+以前|before
+一件|one matter
+落着|being settled
+失敗談|story about a mistake
+お付き合い|keeping company (polite)
+恐れられて|being feared (恐れる)
+十秒|ten seconds
+見なされます|is regarded as (見なす)
+間もない|not long after
+お母様|mother (very polite)
+宛てた|addressed to (宛てる)
+詰まって|getting stuck (詰まる)
+挟む|(言葉を挟む) to put in a word
+叱責|a reprimand
+免れまい|probably won't escape (免れる)
+お便り|letter from a listener
+正反対|the exact opposite
+響きました|resonated (響く)
+響いた|resonated (響く)

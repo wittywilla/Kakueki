@@ -22,6 +22,15 @@ test('moves are followed to the end, and circles are refused', () => {
 test('every stop offers at least four things: reading, interacting and playing', () => {
   for (const s of content.stations) { const c = choicesAt(content, s); assert.ok(new Set(c.map(x => x.id)).size >= 4, s.id); for (const t of ['Read', 'Interact', 'Play']) assert.ok(c.some(x => x.type === t), `${s.id} ${t}`); }
 });
+test('a stop brings its own words back in other reading and listening', async () => {
+  const { moreAt } = await import('../client/stops.js'), { pieces } = await import('../client/again.js'), { out } = pieces(content), n = {};
+  for (const s of content.stations.filter(x => /^N\d$/.test(x.line))) {
+    const here = choicesAt(content, s), more = moreAt(content, s, here), words = new Set(s.items.map(id => content.items.find(i => i.id === id)).map(i => i.word)); assert.ok(here.some(c => c.about === 'Newspaper') && here.some(c => c.about === 'Ekimae Radio'), s.id);
+    for (const m of more) { assert.ok(!here.some(c => c.id === m.id) && out.some(p => p.id === m.id), m.id); assert.ok(m.words.length && m.words.every(w => words.has(w)), m.id); } const l = (n[s.line] ??= [0, 0]); l[0]++; if (more.length >= (s.line === 'N1' ? 1 : 2)) l[1]++;
+    if (s.line < 'N4') assert.ok(here.some(c => c.name === 'News in brief') && here.some(c => c.about.startsWith('Conversation')), s.id);
+  }
+  for (const l in n) assert.ok(n[l][1] / n[l][0] > (l === 'N1' ? .4 : .8), `${l}: only ${n[l][1]} of ${n[l][0]} stops have somewhere else to meet their words`);
+});
 test('a rename keeps history, new words do not reopen a stop, and a broken edit is refused', async () => {
   const dir = mkdtempSync(join(tmpdir(), 'kk-')), course = join(dir, 'content'), data = join(dir, 'data'); cpSync(CONTENT, course, { recursive: true });
   const app = createApp({ dataDir: data, contentDir: course }), { db } = app, w = app.content.items.find(i => i.kind === 'vocab' && i.level === 'N5'), file = join(course, 'vocab-n5.txt'), before = readFileSync(file, 'utf8');

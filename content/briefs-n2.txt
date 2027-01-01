@@ -1,0 +1,282 @@
+// News in brief: a few short items for each N2 stop, built around that stop's own words. docs/CONTENT.md explains the format.
+@ Business
+野菜[やさい] の 供給[きょうきゅう] が 需要[じゅよう] に 追[お]いつかず 、 値段[ねだん] が 上[あ]がって いる 。|Vegetable supplies can't keep up with demand, and prices are rising.
+二[ふた]つ の 企業[きぎょう] が 、 新[あたら]しい 取引[とりひき] に ついて 交渉[こうしょう] を 始[はじ]めた 。|Two companies have begun negotiating a new deal.
+台風[たいふう] に よる 損害[そんがい] は 、 まだ 把握[はあく] できて いない 。|The extent of the typhoon damage isn't yet known.
+費用[ひよう] の 削減[さくげん] より 、 人[ひと] の 採用[さいよう] を 急[いそ]ぐ べき だ と いう 意見[いけん] も ある 。|Some say hiring people is more urgent than cutting costs.
+@ Society
+現金[げんきん] を 使[つか]わない 人[ひと] が 増[ふ]える 傾向[けいこう] に ある 。|More and more people tend not to use cash.
+都会[とかい] と 地方[ちほう] の 格差[かくさ] を 減[へ]らす こと が 、 大[おお]きな 課題[かだい] だ 。|Narrowing the gap between city and country is a major challenge.
+若[わか]い 世代[せだい] が 全体[ぜんたい] の 六割[ろくわり] を 占[し]める 町[まち] が ある 。|In one town, young people make up sixty per cent of the whole.
+電気[でんき] 自転車[じてんしゃ] の 普及[ふきゅう] は 、 環境[かんきょう] へ の 関心[かんしん] を 反映[はんえい] して いる 。|The spread of electric bikes reflects concern for the environment.
+限[かぎ]られた 資源[しげん] を 守[まも]る 制度[せいど] が 、 来年[らいねん] から 始[はじ]まる 。|A scheme to protect limited resources starts next year.
+@ Nuance
+市[し] の 説明[せつめい] は 曖昧[あいまい] で 、 適切[てきせつ] だ と は 言[い]えない 。|The city's explanation is vague and can't be called appropriate.
+「 世界一[せかいいち] 」 は 大[おお]げさ だ が 、 人気[にんき] の 伸[の]び は 著[いちじる]しい 。|"Best in the world" is overdoing it, but its popularity has grown remarkably.
+笛[ふえ] の 音[おと] で 、 選手[せんしゅ] たち が いっせいに 走[はし]り出[だ]した 。|At the whistle, the runners all set off at once.
+慎重[しんちょう] な 計画[けいかく] と 、 柔軟[じゅうなん] な 対応[たいおう] の 両方[りょうほう] が 必要[ひつよう] だ 。|You need both careful planning and a flexible response.
+@ Actions
+大雨[おおあめ] に 備[そな]え 、 川[かわ] の 近[ちか]く は 避[さ]けて ください 。|Prepare for heavy rain, and keep away from rivers.
+点検[てんけん] を 怠[おこた]った 会社[かいしゃ] は 、 多[おお]く の 問題[もんだい] を 抱[かか]えて いる 。|The company that neglected its inspections has a lot of problems on its hands.
+寄付[きふ] は 目標[もくひょう] に 達[たっ]し 、 町[まち] は 工事[こうじ] を 引[ひ]き受[う]けた 。|Donations reached the target, and the town took on the work.
+水分[すいぶん] を 補[おぎな]い 、 外[そと] で の 運動[うんどう] は 控[ひか]えて ください 。|Keep up your fluids, and avoid exercise outdoors.
+通行[つうこう] を 妨[さまた]げて いた の は 、 道[みち] の 真[ま]ん中[なか] で 眠[ねむ]る 猫[ねこ] だった 。|What was blocking the road was a cat asleep in the middle of it.
+説明[せつめい] を 省[はぶ]いた ため に 、 大事[だいじ] な 間違[まちが]い を 見逃[みのが]した 。|Because the explanation was left out, an important mistake was missed.
+@ In the news
+事件[じけん] の 真相[しんそう] を 知[し]る 人[ひと] が 、 匿名[とくめい] で 記者[きしゃ] に 手紙[てがみ] を 送[おく]った 。|Someone who knows the truth about the case wrote to a reporter anonymously.
+最新[さいしん] の 世論調査[よろんちょうさ] が 公表[こうひょう] され 、 各[かく] 紙[し] の 社説[しゃせつ] も この 話題[わだい] を 取[と]り上[あ]げた 。|The latest opinion poll was published, and every paper's editorial took it up.
+花火[はなび] 大会[たいかい] の 生中継[なまちゅうけい] は 、 音[おと] だけ に なった 。|The live broadcast of the fireworks ended up being sound only.
+「 犬[いぬ] 、 市長[しちょう] に なる 」 と いう 見出[みだ]し は 、 四月一日[しがつついたち] の もの だった 。|The headline "Dog becomes mayor" was from the first of April.
+@ Police and courts
+容疑者[ようぎしゃ] を 目撃[もくげき] した 人[ひと] が 現[あらわ]れ 、 捜査[そうさ] は 大[おお]きく 進[すす]んだ 。|A witness who'd seen the suspect came forward, and the investigation moved on greatly.
+詐欺[さぎ] の 被害者[ひがいしゃ] が 、 会社[かいしゃ] を 訴[うった]えた 。|The victims of the fraud have sued the company.
+証拠[しょうこ] が 足[た]りず 、 裁判官[さいばんかん] は 有罪[ゆうざい] と は 認[みと]めなかった 。|With too little evidence, the judge didn't find them guilty.
+駐車[ちゅうしゃ] 違反[いはん] の 車[くるま] は 、 弁護士[べんごし] の もの だった 。|The illegally parked car belonged to a lawyer.
+@ Politics
+与党[よとう] と 野党[やとう] が 、 珍[めずら]しく 同[おな]じ 政策[せいさく] を 支持[しじ] した 。|For once, the ruling and opposition parties backed the same policy.
+二十五歳[にじゅうごさい] の 候補[こうほ] が 初[はじ]めて 当選[とうせん] し 、 最[もっと]も 若[わか]い 議員[ぎいん] に なった 。|A twenty-five-year-old candidate won a first election and became the youngest member.
+自治体[じちたい] は 、 雪[ゆき] だるま を 守[まも]る 条例[じょうれい] を 可決[かけつ] した 。|The council passed a by-law protecting snowmen.
+首相[しゅしょう] は 、 憲法[けんぽう] の 改正[かいせい] に は 触[ふ]れなかった 。|The prime minister didn't touch on amending the constitution.
+@ Between nations
+両国[りょうこく] の 首脳[しゅのう] が 会談[かいだん] し 、 条約[じょうやく] に サイン した 。|The leaders of the two countries met and signed a treaty.
+国境[こっきょう] の 町[まち] で は 、 難民[なんみん] へ の 援助[えんじょ] が 続[つづ]いて いる 。|In the border town, aid for refugees continues.
+先進国[せんしんこく] と 途上国[とじょうこく] の 代表[だいひょう] が 、 同[おな]じ テーブル に ついた 。|Representatives of developed and developing countries sat down at the same table.
+長[なが]い 紛争[ふんそう] を 終[お]わらせた の は 、 軍隊[ぐんたい] で は なく 外交[がいこう] だった 。|It was diplomacy, not the army, that ended the long conflict.
+@ The economy
+不況[ふきょう] で 消費[しょうひ] が 停滞[ていたい] し 、 倒産[とうさん] する 店[みせ] も 出[で]て いる 。|Spending has stalled in the recession, and some shops are going under.
+円安[えんやす] の 影響[えいきょう] で 、 海外[かいがい] から の 客[きゃく] が 急増[きゅうぞう] した 。|The weak yen has brought a surge in visitors from abroad.
+市場[しじょう] は 回復[かいふく] し 、 投資[とうし] を 始[はじ]める 若者[わかもの] も 多[おお]い 。|The market has recovered, and many young people are starting to invest.
+景気[けいき] が よく なる と 、 明[あか]るい 色[いろ] の 服[ふく] が 売[う]れる と いう 。|They say bright clothes sell when business picks up.
+@ Money matters
+赤字[あかじ] だった 動物園[どうぶつえん] に 、 一晩[ひとばん] で 一億円[いちおくえん] の 資金[しきん] が 集[あつ]まった 。|In one night, a loss-making zoo raised a hundred million yen.
+請求書[せいきゅうしょ] を よく 見[み]ず に 、 口座[こうざ] に 振[ふ]り込[こ]む 人[ひと] が 狙[ねら]われて いる 。|People who pay into an account without checking the bill are being targeted.
+年金[ねんきん] と 保険[ほけん] の 相談[そうだん] 窓口[まどぐち] が 、 駅前[えきまえ] に できた 。|An advice desk for pensions and insurance has opened by the station.
+祖父[そふ] の 古[ふる]い 通帳[つうちょう] から 、 思[おも]わぬ 財産[ざいさん] が 見[み]つかった 。|Grandfather's old bank book turned up an unexpected fortune.
+@ Inside the company
+人事[じんじ] の 発表[はっぴょう] で 、 派遣[はけん] だった 彼女[かのじょ] が 正社員[せいしゃいん] に なった 。|When the staff changes were announced, she went from agency worker to permanent employee.
+本社[ほんしゃ] から 地方[ちほう] の 支店[してん] へ の 転勤[てんきん] を 、 自分[じぶん] から 希望[きぼう] する 人[ひと] が いる 。|Some people ask to be moved from head office to a country branch.
+昇進[しょうしん] より 休[やす]み が ほしい と 答[こた]えた 人[ひと] は 、 六割[ろくわり] だった 。|Sixty per cent said they'd rather have time off than promotion.
+組織[そしき] を 小[ちい]さく し 、 その 分[ぶん] 賃金[ちんぎん] を 上[あ]げた 会社[かいしゃ] も ある 。|One company slimmed down its organisation and put the savings into wages.
+@ Getting work done
+業務[ぎょうむ] を 分担[ぶんたん] した 結果[けっか] 、 全員[ぜんいん] が 五時[ごじ] に 帰[かえ]れる よう に なった 。|Since the work was shared out, everyone can go home at five.
+部長[ぶちょう] の 承認[しょうにん] を 待[ま]つ 間[あいだ] 、 工事[こうじ] は 中断[ちゅうだん] して いる 。|The works have stopped while they wait for the manager's approval.
+実績[じっせき] の ない 若[わか]い 会社[かいしゃ] に 、 大[おお]きな 依頼[いらい] が 来[き]た 。|A young company with no track record got a big commission.
+契約[けいやく] の 締結[ていけつ] も 、 会場[かいじょう] の 手配[てはい] も 、 一日[いちにち] で 終[お]わった 。|Signing the contract and arranging the venue both took a single day.
+@ Selling and serving
+大雪[おおゆき] で 配送[はいそう] が 遅[おく]れ 、 パン が 品切[しなぎ]れ に なった 。|Heavy snow delayed deliveries, and the shops ran out of bread.
+宣伝[せんでん] は しない が 、 品質[ひんしつ] だけ は 守[まも]る 。 それ が この 店[みせ] の 商売[しょうばい] だ 。|No advertising, but never a drop in quality: that's how this shop does business.
+在庫[ざいこ] の 古本[ふるほん] を 、 重[おも]さ で 販売[はんばい] する 店[みせ] が 人気[にんき] だ 。|A shop selling its stock of second-hand books by weight is a hit.
+ロボット の 接客[せっきゃく] は 無料[むりょう] 、 人[ひと] の 笑顔[えがお] は 有料[ゆうりょう] だ と いう 。|Service by robot is free, they say; a human smile costs extra.
+@ People and places
+過疎[かそ] の 村[むら] に 、 三[みっ]つ の 世帯[せたい] が 引[ひ]っ越[こ]して きた 。|Three households have moved to a village that was losing its people.
+少子化[しょうしか] で 閉[し]まった 学校[がっこう] が 、 ホテル に なった 。|A school that closed because of the falling birth rate has become a hotel.
+差別[さべつ] や 貧困[ひんこん] を なくす ため に 、 何[なに] が できる か 。 未成年[みせいねん] も 議論[ぎろん] に 加[くわ]わった 。|What can be done to end discrimination and poverty? Under-eighteens joined the debate, too.
+治安[ちあん] は よい が 、 過密[かみつ] な 町[まち] で は 、 庶民[しょみん] が 家[いえ] を 買[か]う の は 難[むずか]しい 。|It's a safe town, but so crowded that ordinary people can hardly buy a home.
+@ Health care and support
+検査[けんさ] と 予防[よぼう] で 、 感染[かんせん] は 半分[はんぶん] に 減[へ]った 。|Testing and prevention have halved infections.
+運転士[うんてんし]=:train driver が 発作[ほっさ] を 起[お]こし 、 乗客[じょうきゃく] が 救急車[きゅうきゅうしゃ] を 呼[よ]んだ 。|The driver had a seizure, and passengers called an ambulance.
+保育[ほいく] と 介護[かいご] の 施設[しせつ] を 、 一[ひと]つ の 建物[たてもの] に した 町[まち] が ある 。|One town has put its nursery and its care home in the same building.
+医師[いし] の 診断[しんだん] で は 、 薬[くすり] の 副作用[ふくさよう] は 軽[かる]い と いう 。|According to the doctor's diagnosis, the drug's side effects are mild.
+育児[いくじ] 中[ちゅう] の 親[おや] が 健康診断[けんこうしんだん] を 受[う]けやすい よう 、 夜[よる] も 開[ひら]く 。|It opens in the evenings, too, so that parents of young children can get a health check.
+@ Education and learning
+八十歳[はちじゅっさい] の 学生[がくせい] が 、 必要[ひつよう] な 単位[たんい] を すべて 取[と]った 。|An eighty-year-old student has earned all the credits needed.
+教授[きょうじゅ] の 本[ほん] から 引用[いんよう] した 文[ぶん] が 、 実[じつ] は 間違[まちが]って いた 。|A passage quoted from the professor's book turned out to be wrong.
+基礎[きそ] が できて こそ 応用[おうよう] が できる 、 と 講師[こうし] は 言[い]う 。|Only with the basics can you move on to applying them, says the lecturer.
+長[なが]い 文献[ぶんけん] を 一枚[いちまい] に 要約[ようやく] する 授業[じゅぎょう] が 役[やく]に立[た]つ=役に立つ と 評判[ひょうばん] だ 。|A class in summing up long texts on one page is said to be really useful.
+@ Research
+星[ほし] の 観測[かんそく] で 、 古[ふる]い 理論[りろん] の 誤差[ごさ] が 分[わ]かった 。|Observing the stars revealed an error in an old theory.
+新[あたら]しい 薬[くすり] の 発見[はっけん] は 、 一[ひと]つ の 失敗[しっぱい] から 始[はじ]まった 。|The discovery of the new drug began with a mistake.
+中学生[ちゅうがくせい] の 発明[はつめい] が 、 特許[とっきょ] を 取[と]った 。|A schoolchild's invention has been patented.
+「 猫[ねこ] は 人[ひと] の 声[こえ] を 聞[き]き分[わ]ける 」 と いう 仮説[かせつ] が 、 実験[じっけん] で 証明[しょうめい] された 。|The hypothesis that cats can tell voices apart has been proved by experiment.
+統計[とうけい] に よる と 、 左[ひだり] きき の 割合[わりあい] は 約[やく] 一割[いちわり] だ 。|According to statistics, about one person in ten is left-handed.
+@ Matter and energy
+水[みず] は 液体[えきたい] だ が 、 沸騰[ふっとう] する と 気体[きたい] に なる 。|Water is a liquid, but when it boils it becomes a gas.
+水素[すいそ] と 酸素[さんそ] の 反応[はんのう] で 走[はし]る 電車[でんしゃ] が 、 試験[しけん] 運転[うんてん] を 始[はじ]めた 。|A train that runs on the reaction of hydrogen and oxygen has begun test runs.
+海[うみ] の 波[なみ] で 発電[はつでん] する 装置[そうち] は 、 金属[きんぞく] が 塩[しお] に 弱[よわ]い の が 問題[もんだい] だ 。|The trouble with machines that make electricity from waves is that metal doesn't stand up to salt.
+重力[じゅうりょく] が 小[ちい]さい 月[つき] で は 、 摩擦[まさつ] も 小[ちい]さく なる 。|On the moon, where gravity is weak, there's less friction, too.
+@ Living things
+絶滅[ぜつめつ] した と 思[おも]われて いた 生物[せいぶつ] の 群[む]れ が 見[み]つかった 。|A group of creatures thought to be extinct has been found.
+駅[えき] の 屋根[やね] に ツバメ=:swallow が 巣[す] を 作[つく]り 、 繁殖[はんしょく] して いる 。|Swallows have nested in the station roof and are breeding there.
+クジラ は 哺乳類[ほにゅうるい] で 、 寿命[じゅみょう] が 二百年[にひゃくねん] の もの も いる 。|Whales are mammals, and some live for two hundred years.
+今年[ことし] は 花粉[かふん] が 多[おお]く 、 遺伝子[いでんし] を 変[か]えた 木[き] の 研究[けんきゅう] も 進[すす]む 。|There's a lot of pollen this year, and research on genetically modified trees is moving forward.
+太[ふと]い 幹[みき] に 、 新[あたら]しい 細胞[さいぼう] が 生[う]まれ続[つづ]けて いる 。|New cells keep forming in the thick trunk.
+@ Earth and climate
+地球[ちきゅう] の 温暖化[おんだんか] で 、 砂漠[さばく] が 広[ひろ]がって いる 。|Deserts are spreading as the earth warms.
+工場[こうじょう] の 排出[はいしゅつ] する 煙[けむり] が 、 大気[たいき] を 汚染[おせん] して いた 。|Smoke given off by the factory was polluting the air.
+火山[かざん] の 多[おお]い 半島[はんとう] で 、 温[あたた]かい 地下水[ちかすい] が 出[で]た 。|Warm groundwater has been struck on a peninsula with many volcanoes.
+森林[しんりん] の 破壊[はかい] を 止[と]め 、 保護[ほご] する 運動[うんどう] が 、 大陸[たいりく] を 越[こ]えて 広[ひろ]がる 。|A movement to stop destroying forests and protect them is spreading across continents.
+気圧[きあつ] が 下[さ]がる と 、 頭[あたま] が 痛[いた]く なる 人[ひと] が いる 。|Some people get headaches when the air pressure drops.
+@ When disaster strikes
+警報[けいほう] が 出[で]て 三十分[さんじゅっぷん] で 、 洪水[こうずい] が 橋[はし] を 越[こ]えた 。|Within thirty minutes of the warning, the flood had risen over the bridge.
+行方[ゆくえ] が 分[わ]からなかった 子供[こども] を 、 消防[しょうぼう] の 犬[いぬ] が 救助[きゅうじょ] した 。|A fire-service dog rescued the missing child.
+復興[ふっこう] の ため の 募金[ぼきん] が 、 一週間[いっしゅうかん] で 目標[もくひょう] に 届[とど]いた 。|The appeal for rebuilding reached its target within a week.
+非常口[ひじょうぐち] の 前[まえ] に 荷物[にもつ] を 置[お]かない 。 防災[ぼうさい] は そこ から だ 。|Don't leave things in front of the emergency exit. That's where being prepared begins.
+火山[かざん] が 噴火[ふんか] した が 、 負傷[ふしょう] した 人[ひと] は いなかった 。|The volcano erupted, but nobody was injured.
+@ Industry
+漁業[ぎょぎょう] の 町[まち] で 、 魚[さかな] の 骨[ほね] から 紙[かみ] を 製造[せいぞう] して いる 。|A fishing town is making paper from fish bones.
+石炭[せきたん] の 山[やま] だった 所[ところ] に 、 公園[こうえん] が 建設[けんせつ] された 。|A park has been built where there was once a heap of coal.
+省[しょう]エネ の 設備[せつび] に 変[か]え 、 電気[でんき] 代[だい] が 半分[はんぶん] に なった 。|Changing to energy-saving equipment halved the electricity bill.
+馬[うま] で 畑[はたけ] を 耕[たがや]す 若[わか]い 農家[のうか] が いる 。|There's a young farmer who ploughs with a horse.
+木[き] の 建築[けんちく] は 、 地震[じしん] に も 強[つよ]い 。|Wooden buildings stand up well to earthquakes, too.
+@ Screens and data
+暗証番号[あんしょうばんごう] を 誕生日[たんじょうび] に して いる 人[ひと] は 、 すぐ に 変更[へんこう] を 。|If your PIN is your birthday, change it now.
+個人情報[こじんじょうほう] の 流出[りゅうしゅつ] は 、 入力[にゅうりょく] の 間違[まちが]い が 原因[げんいん] だった 。|The leak of personal details was caused by a typing mistake.
+人工知能[じんこうちのう] が 描[か]いた 画像[がぞう] か どう か 、 見分[みわ]ける ソフト が できた 。|There's now software that can tell whether a picture was made by AI.
+データ を 保存[ほぞん] せず に 更新[こうしん] し 、 全部[ぜんぶ] 消[き]えた 。|They updated without saving, and everything vanished.
+アクセス が 集中[しゅうちゅう] し 、 接続[せつぞく] エラー が 続[つづ]いて いる 。|So many people are visiting that connection errors keep appearing.
+@ Compound verbs: 込む
+雨[あめ] が 壁[かべ] に 染[し]み込[こ]み 、 古[ふる]い 絵[え] が 現[あらわ]れた 。|Rain soaked into the wall, and an old painting appeared.
+肉[にく] と 野菜[やさい] を 三時間[さんじかん] 煮込[にこ]む の が 、 この 店[みせ] の やり方[かた] だ 。|Simmering the meat and vegetables for three hours is how this place does it.
+仕事[しごと] に 打[う]ち込[こ]む あまり 、 自分[じぶん] を 追[お]い込[こ]む 人[ひと] も いる 。|Some people throw themselves into work so hard that they drive themselves into a corner.
+エレベーター に 閉[と]じ込[こ]められた=閉じ込める 社長[しゃちょう] は 、 一緒[いっしょ] に いた 客[きゃく] に 商品[しょうひん] を 売[う]り込[こ]んだ 。|Trapped in a lift, the company head pitched their product to the customer stuck there, too.
+道[みち] に 座[すわ]り込[こ]んで 考[かんが]え込[こ]む 人[ひと] が いる と 思[おも]ったら 、 人形[にんぎょう] だった 。|I thought someone was sitting in the road, deep in thought, but it was a doll.
+@ Compound verbs: 取り・引き
+昔[むかし] の 知恵[ちえ] を 取[と]り入[い]れ 、 村[むら] は 元気[げんき] を 取[と]り戻[もど]した 。|By taking on old wisdom, the village got its energy back.
+父[ちち] の 店[みせ] を 引[ひ]き継[つ]いだ 娘[むすめ] は 、 紅茶[こうちゃ] も 取[と]り扱[あつか]う よう に なった 。|The daughter who took over her father's shop now deals in tea as well.
+不安[ふあん] を 取[と]り除[のぞ]く に は 、 まず 原因[げんいん] を 知[し]る こと だ 。|To get rid of worry, first know what causes it.
+木[き] の 枝[えだ] に 引[ひ]っかかった 凧[たこ]=:kite が 、 停電[ていでん] を 引[ひ]き起[お]こした 。|A kite caught in a tree caused a power cut.
+警察[けいさつ] は 、 違法[いほう] な 駐車[ちゅうしゃ] を 取[と]り締[し]まる カメラ を 取[と]り付[つ]けた 。|The police have fitted cameras to crack down on illegal parking.
+@ Compound verbs: 見・打ち
+偽物[にせもの] を 見破[みやぶ]る プロ でも 、 この 絵[え] の 間違[まちが]い は 見落[みお]とした 。|Even a professional at spotting fakes missed the mistake in this painting.
+入院中[にゅういんちゅう] の 監督[かんとく] を 、 選手[せんしゅ] たち が 見舞[みま]った 。|The players visited their coach in hospital.
+人気[にんき] 番組[ばんぐみ] が 、 理由[りゆう] も なく 打[う]ち切[き]られた 。|A popular programme was axed for no given reason.
+町[まち] が 打[う]ち上[あ]げた 小[ちい]さな ロケット を 、 全員[ぜんいん] で 見守[みまも]った 。|Everyone watched over the small rocket the town launched.
+友達[ともだち] に 悩[なや]み を 打[う]ち明[あ]ける だけ で 、 心[こころ] が 軽[かる]く なる 。|Just confiding a worry to a friend lightens the heart.
+@ Compound verbs: back, over, across
+靴下[くつした] を 裏返[うらがえ]す と 、 メモ が 出[で]て きた 。|Turning the sock inside out revealed a note.
+難[むずか]しい 言葉[ことば] を 易[やさ]しく 言[い]い換[か]える ニュース が 、 好評[こうひょう] だ 。|News that puts hard words simply is going down well.
+分[わ]からなければ 、 何度[なんど] でも 聞[き]き返[かえ]して ほしい と 窓口[まどぐち] の 人[ひと] は 言[い]う 。|If you don't understand, please ask again as often as you like, says the person at the desk.
+敬語[けいご] を 使[つか]い分[わ]ける 授業[じゅぎょう] を 、 社長[しゃちょう] も 受[う]けた 。|The company head, too, took the class on choosing the right level of politeness.
+収入[しゅうにゅう] と 支出[ししゅつ] が 、 やっと 釣[つ]り合[あ]った 。|Income and spending have balanced at last.
+@ More compound verbs
+旅行[りょこう] の 帰[かえ]り に 立[た]ち寄[よ]った 食堂[しょくどう] が 、 一番[いちばん] の 思[おも]い出[で] に なった 。|The diner we dropped into on the way home became our best memory of the trip.
+駅[えき] で は 、 大[おお]きな 犬[いぬ] が 客[きゃく] を 出迎[でむか]える 。|At the station, a big dog comes out to welcome passengers.
+小[ちい]さな 努力[どりょく] を 積[つ]み重[かさ]ねて 、 一人[ひとり] で 橋[はし] を 作[つく]り上[あ]げた 。|Building up small efforts, one person completed a whole bridge.
+面倒[めんどう] な 仕事[しごと] を 新人[しんじん] に 押[お]しつける の は 、 もう 古[ふる]い 。|Pushing tedious jobs on to new staff is out of date.
+自分[じぶん] に 当[あ]てはまる もの を 、 三[みっ]つ 選[えら]んで ください 。|Please choose the three that apply to you.
+@ Prefixes: 再・未・不・非・無
+不要[ふよう] な 服[ふく] を 再利用[さいりよう] し 、 列車[れっしゃ] の カーテン に した 。|Unwanted clothes were reused as train curtains.
+未解決[みかいけつ] の 事件[じけん] の 本[ほん] は 、 作者[さくしゃ] も 未完成[みかんせい] の まま 残[のこ]した 。|A book about an unsolved case was itself left unfinished by its author.
+四十年[よんじゅうねん] ぶり に 再会[さいかい] した 二人[ふたり] は 、 無意識[むいしき] に 手[て] を つないだ 。|Meeting again after forty years, the two took hands without thinking.
+未経験[みけいけん] でも 、 無責任[むせきにん] で なければ かまわない 。|No experience is fine, as long as you're not irresponsible.
+不可能[ふかのう] と 言[い]われた 計画[けいかく] だ が 、 完成[かんせい] の 日[ひ] は まだ 未定[みてい] だ 。|They called the plan impossible. The completion date is still undecided.
+@ Prefixes: size and rank
+全国[ぜんこく] の 駅弁[えきべん] が 、 各地[かくち] から 東京[とうきょう] に 集[あつ]まった 。|Station lunches from all over the country came together in Tokyo.
+今年[ことし] 最低[さいてい] の 気温[きおん] の 朝[あさ] 、 町[まち] の 総人口[そうじんこう] より 多[おお]い 鳥[とり] が 来[き]た 。|On the year's coldest morning, more birds arrived than the town has people.
+準決勝[じゅんけっしょう] で 負[ま]けた 副社長[ふくしゃちょう] は 、 来年[らいねん] も 出[で]る と いう 。|The vice-president, beaten in the semi-final, says they'll enter again next year.
+現時点[げんじてん] で は 、 これ が 最適[さいてき] な 方法[ほうほう] だ 。|At this point, this is the best method.
+各自[かくじ] 、 飲[の]み物[もの] を 持[も]って きて ください 。|Please each bring your own drink.
+@ Suffixes: 的・性・化
+「 幸[しあわ]せ 」 は 抽象的[ちゅうしょうてき] だ が 、 睡眠[すいみん] の 時間[じかん] は 客観的[きゃっかんてき] に 測[はか]れる 。|"Happiness" is abstract, but hours of sleep can be measured objectively.
+効果的[こうかてき] な 練習[れんしゅう] は 、 短[みじか]く 、 毎日[まいにち] する こと だ 。|Effective practice means a little, every day.
+空[そら] を 飛[と]ぶ 車[くるま] の 実用化[じつようか] に は 、 安全性[あんぜんせい] の 問題[もんだい] が 残[のこ]る 。|Before flying cars are in practical use, questions of safety remain.
+静[しず]か な 兄[あに] と 、 よく 話[はな]す 弟[おとうと] は 対照的[たいしょうてき] だ 。|The quiet older brother and the talkative younger one are a complete contrast.
+天気[てんき] の 悪化[あっか] で 、 大会[たいかい] は 一時的[いちじてき] に 止[と]まった 。|The event stopped temporarily as the weather got worse.
+@ Suffixes on nouns
+選挙権[せんきょけん] を 持[も]った ばかり の 十八歳[じゅうはっさい] が 、 列[れつ] を 作[つく]った 。|Eighteen-year-olds who'd only just got the vote queued up.
+集中力[しゅうちゅうりょく] は 、 生[う]まれつき の もの で は ない 。|Nobody is born with their powers of concentration fixed.
+就職率[しゅうしょくりつ] は 高[たか]い が 、 都会[とかい] の 生活費[せいかつひ] も 高[たか]い 。|The employment rate is high, but so is the cost of living in the city.
+山[やま] の 上[うえ] で 食[た]べた お握[にぎ]り が 、 参加者[さんかしゃ] の 人生観[じんせいかん] を 変[か]えた 。|A rice ball eaten at the summit changed how those taking part look at life.
+小[ちい]さな 目標[もくひょう] を 終[お]える たび に 、 達成感[たっせいかん] が ある 。|There's a sense of achievement each time you finish a small goal.
+@ Near-synonyms: nouns
+一日[いちにち] 八千歩[はっせんぽ] が 目安[めやす] だ が 、 限度[げんど] も ある 。|Eight thousand steps a day is a rough guide, but there are limits.
+長所[ちょうしょ] は 朝[あさ] に 強[つよ]い こと 、 短所[たんしょ] は 夜[よる] 八時[はちじ] に 寝[ね]る こと 。|Strong point: good in the mornings. Weak point: asleep by eight.
+エンジン に 欠陥[けっかん] が 見[み]つかり 、 会社[かいしゃ] は 経緯[けいい] を 説明[せつめい] した 。|A fault was found in the engine, and the company explained how it came about.
+この 水準[すいじゅん] の 技術[ぎじゅつ] なら 、 安全[あんぜん] の 基準[きじゅん] も 超[こ]えられる 。|With technology at this level, it can even beat the safety standard.
+手段[しゅだん] は 何[なん] で も いい 。 まず 、 家族[かぞく] に 無事[ぶじ] を 知[し]らせて 。|Any means will do. First, let your family know you're safe.
+@ Near-synonyms: verbs
+卵[たまご] を 含[ふく]む 食品[しょくひん] は 、 別[べつ] の 棚[たな] で 扱[あつか]う 。|Foods containing egg are handled on a separate shelf.
+一人[ひとり] の 力[ちから] は 小[ちい]さい が 、 町[まち] に 大[おお]きな 影響[えいきょう] を 及[およ]ぼした 。|One person's strength is small, yet it had a great effect on the town.
+味[あじ] は 店[みせ] に よって 異[こと]なる が 、 どこ も 都会[とかい] に 劣[おと]らない 。|The taste varies from shop to shop, but none is inferior to the city's.
+栄養[えいよう] が 偏[かたよ]らない よう 、 野菜[やさい] が 加[くわ]わった 新[あたら]しい 弁当[べんとう] だ 。|It's a new lunch with vegetables added, so that your diet doesn't get one-sided.
+約束[やくそく] を 果[は]たした 父[ちち] は 、 娘[むすめ] と 富士山[ふじさん] に 登[のぼ]った 。|Keeping his promise, the father climbed Mount Fuji with his daughter.
+@ Near-synonyms: adverbs
+空[そら] は 次第[しだい]に 明[あか]るく なり 、 雪[ゆき] も たちまち 消[き]えた 。|The sky gradually brightened, and the snow was gone in no time.
+係[かかり] の 方[かた] は 、 至急[しきゅう] 受付[うけつけ] まで お越[こ]し ください 。|Would the person in charge please come to reception at once?
+問題[もんだい] は すでに 直[なお]った が 、 ひとまず 様子[ようす] を 見[み]る 。|The problem is already fixed, but we'll keep an eye on things for now.
+成功[せいこう] する の は 、 ごく 一部[いちぶ] の 人[ひと] だけ だ 。 一層[いっそう] の 努力[どりょく] が 必要[ひつよう] だ 。|Only a very few succeed. Still greater effort is needed.
+いずれ また 会[あ]おう と 言[い]って 、 二人[ふたり] は 直[ただ]ちに 別[わか]れた 。|"We'll meet again some day," they said, and parted straight away.
+@ Linking formal text
+雪[ゆき] が 続[つづ]いて いる 。 したがって 、 明日[あした] の 朝[あさ] も 遅[おく]れる 見込[みこ]み だ 。|The snow continues. Delays are therefore expected tomorrow morning as well.
+電話[でんわ] 、 あるいは メール で 予約[よやく] して ください 。|Please book by phone or by email.
+切符[きっぷ] が 安[やす]い 。 その上[うえ] 、 弁当[べんとう] も 付[つ]く 。|The tickets are cheap. What's more, lunch is included.
+氏名[しめい] および 住所[じゅうしょ] を 書[か]いて ください 。|Please write your name and address.
+人気[にんき] は さらに 高[たか]まった 。 なぜなら 、 猫[ねこ] が 三匹[さんびき] に 増[ふ]えた から だ 。|It became even more popular. The reason? There are now three cats.
+@ Character
+臆病[おくびょう] だった 犬[いぬ] が 、 活発[かっぱつ] な 子供[こども] と 暮[く]らして 変[か]わった 。|A timid dog changed once it was living with a lively child.
+几帳面[きちょうめん] な 駅員[えきいん] の 日記[にっき] が 、 町[まち] の 歴史[れきし] に なった 。|A meticulous station worker's diary has become the town's history.
+頑固[がんこ] な 父[ちち] が 、 初[はじ]めて 「 悪[わる]かった 」 と 誠実[せいじつ] に 謝[あやま]った 。|For the first time, a stubborn father sincerely said, "I was wrong."
+優勝[ゆうしょう] して も 謙虚[けんきょ] な 選手[せんしゅ] が 、 一番[いちばん] 真剣[しんけん] に 練習[れんしゅう] して いた 。|The player who stayed modest even after winning had practised the most seriously of all.
+そそっかしい 客[きゃく] の 忘[わす]れ物[もの] は 、 年末[ねんまつ] の 慌[あわ]ただしい 時期[じき] に 増[ふ]える 。|Absent-minded customers leave more things behind in the hectic weeks at the end of the year.
+@ Judging things
+重大[じゅうだい] な 事故[じこ] に は ならず 、 手術[しゅじゅつ] も 順調[じゅんちょう] に 終[お]わった 。|It didn't turn into a serious accident, and the operation went smoothly.
+深刻[しんこく] な 水不足[みずぶそく] で 、 祭[まつ]り の 中止[ちゅうし] は やむを得[え]ない 。|With a serious water shortage, cancelling the festival can't be helped.
+手軽[てがる] に 作[つく]れる 豪華[ごうか] な 弁当[べんとう] の 本[ほん] が 売[う]れて いる 。|A book of luxurious lunches that are easy to make is selling well.
+膨大[ぼうだい] な 写真[しゃしん] の 中[なか] に 、 微妙[びみょう] に 違[ちが]う 一枚[いちまい] が あった 。|Among a vast number of photos, one was very slightly different.
+怪[あや]しい 影[かげ] が 険[けわ]しい 山道[やまみち] に 現[あらわ]れた が 、 ただ の 鹿[しか] だった 。|A suspicious shadow appeared on the steep mountain path, but it was only a deer.
+@ Mind and heart
+絶望[ぜつぼう] の 中[なか] で 、 見知[みし]らぬ 人[ひと] の 思[おも]いやり が 彼[かれ] を 救[すく]った 。|In his despair, a stranger's kindness saved him.
+勝[か]った と 思[おも]った 油断[ゆだん] が 、 反省[はんせい] の 理由[りゆう] に なった 。|Thinking we'd won and dropping our guard gave us something to reflect on.
+「 全員[ぜんいん] 賛成[さんせい] 」 は 建前[たてまえ] で 、 社員[しゃいん] は 疲労[ひろう] を 感[かん]じて いる 。|"Everyone agrees" is the official line; the staff are feeling worn out.
+好奇心[こうきしん] の 強[つよ]い 猫[ねこ] が 、 警戒[けいかい] も せず に 改札[かいさつ] を 通[とお]った 。|A very curious cat walked through the ticket gate without a trace of caution.
+苦労[くろう] を 重[かさ]ねた 母[はは] の 理想[りそう] は 、 静[しず]か な 朝[あさ] だ と いう 。|After a life of hardship, a mother's ideal, she says, is a quiet morning.
+@ Arts and heritage
+伝統[でんとう] の 舞台[ぶたい] に 、 七歳[ななさい] の 俳優[はいゆう] が 立[た]った 。|A seven-year-old actor stood on the traditional stage.
+駅前[えきまえ] の 彫刻[ちょうこく] の 作者[さくしゃ] は 、 近所[きんじょ] の 魚屋[さかなや] だった 。|The artist behind the sculpture outside the station was the local fishmonger.
+城[しろ] の 下[した] から 、 さらに 古[ふる]い 遺跡[いせき] が 出[で]た 。|Even older remains have been found beneath the castle.
+観客[かんきゃく] は 、 最後[さいご] の 演技[えんぎ] に 立[た]って 拍手[はくしゅ] した 。|The audience stood to applaud the final performance.
+仏教[ぶっきょう] の 行事[ぎょうじ] で 使[つか]う 陶器[とうき] を 、 学生[がくせい] が 作[つく]る 。|Students are making the pottery used in a Buddhist ceremony.
+@ Traffic and transport
+事故[じこ] の ため 高速道路[こうそくどうろ] は 通行[つうこう] が 制限[せいげん] され 、 混雑[こんざつ] が 続[つづ]く 。|After an accident, traffic on the motorway is restricted and congestion continues.
+急行[きゅうこう] が 、 停車[ていしゃ] する はず の 駅[えき] を 通過[つうか] した 。|The express went straight through a station where it should have stopped.
+バス の 停留所[ていりゅうじょ] が 、 花屋[はなや] の 中[なか] に ある 。|There's a bus stop inside a flower shop.
+来春[らいしゅん] から 運賃[うんちん] が 上[あ]がり 、 夜[よる] の 一部[いちぶ] の 便[びん] は 運休[うんきゅう] する 。|Fares go up next spring, and some night services will be suspended.
+線路[せんろ] を 横断[おうだん] する 亀[かめ] の ため に 、 標識[ひょうしき] が できた 。|A sign has been put up for turtles crossing the track.
+@ Verbs of change
+一度[いちど] は 衰[おとろ]えた 商店街[しょうてんがい] が 、 再[ふたた]び 人[ひと] で 溢[あふ]れて いる 。|A shopping street that had gone into decline is overflowing with people again.
+湿[しめ]った 空気[くうき] で 、 古[ふる]い 鍵[かぎ] が 錆[さ]びて しまった 。|The damp air made the old key rust.
+準備[じゅんび] が 整[ととの]い 、 期待[きたい] が 膨[ふく]らむ 。|Everything's ready, and hopes are swelling.
+大雨[おおあめ] で 川[かわ] の 水[みず] が 濁[にご]り 、 電話[でんわ] も 途切[とぎ]れた 。|Heavy rain muddied the river, and phone calls cut out.
+祭[まつ]り で 、 新[あたら]しい 住民[じゅうみん] と の 仲[なか] が 深[ふか]まった 。|The festival brought new residents closer to the rest.
+@ Verbs for hands and tools
+庭[にわ] を 掘[ほ]る と 、 昔[むかし] 埋[う]めた 手紙[てがみ] が 出[で]て きた 。|Digging up the garden brought out a letter buried long ago.
+荷物[にもつ] を 担[かつ]いで 山[やま] を 登[のぼ]る 仕事[しごと] に 、 若者[わかもの] が 集[あつ]まる 。|Young people are drawn to the job of carrying loads up the mountain on their shoulders.
+猫[ねこ] を 撫[な]でる だけ の カフェ が 、 駅前[えきまえ] に できた 。|A café where all you do is stroke cats has opened by the station.
+倒[たお]れた 木[き] が 道[みち] を 塞[ふさ]いだ が 、 ロープ で 縛[しば]って 動[うご]かした 。|A fallen tree blocked the road, but they tied ropes round it and moved it.
+レモン を 絞[しぼ]って 、 布団[ふとん] を 畳[たた]む 。 朝[あさ] の 二[ふた]つ の 仕事[しごと] だ 。|Squeeze a lemon, fold up the bedding: two morning jobs.
+@ People dealing with people
+客[きゃく] を 騙[だま]す 店[みせ] が 増[ふ]えて いる 。 声[こえ] を かけられて も 、 従[したが]わない こと だ 。|More shops are cheating customers. If someone calls out to you, don't go along with it.
+全力[ぜんりょく] を 尽[つ]くした チーム を 率[ひき]いた の は 、 一年生[いちねんせい] だった 。|The team that gave its all was led by a first-year.
+ご注文[ちゅうもん] は 、 電話[でんわ] でも 承[うけたまわ]ります=承る 。|We also take orders by phone.
+孫[まご] を 甘[あま]やかす 祖父[そふ] も 、 食事[しょくじ] の 時間[じかん] だけ は 厳[きび]しい 。|Even a grandfather who spoils his grandchildren is strict at mealtimes.
+先輩[せんぱい] を 敬[うやま]う の と 、 何[なに] も 逆[さか]らわない の は 違[ちが]う 。|Respecting your seniors isn't the same as never going against them.
+@ Work and contracts
+募集[ぼしゅう] は 金曜日[きんようび] に 締[し]め切[き]る 。 求人[きゅうじん] は 二十人[にじゅうにん] だ 。|Applications close on Friday. There are twenty openings.
+二[ふた]つ の 銀行[ぎんこう] が 合併[がっぺい] し 、 国内[こくない] の 市場[しじょう] を ほぼ 独占[どくせん] した 。|Two banks merged, and now all but monopolise the home market.
+農家[のうか] と 電車[でんしゃ] の 会社[かいしゃ] が 提携[ていけい] し 、 駅[えき] で 野菜[やさい] を 売[う]る 。|Farmers and a railway have joined forces to sell vegetables at stations.
+運転士[うんてんし]=:train driver が 車内[しゃない] 販売[はんばい] も 兼[か]ねる 、 小[ちい]さな 鉄道[てつどう] だ 。|It's a small railway, where the driver also sells the refreshments.
+誰[だれ] も 解雇[かいこ] せず 、 雇用[こよう] を 守[まも]った まま 事業[じぎょう] を 縮小[しゅくしょう] した 。|They scaled the business down while protecting jobs, without dismissing anyone.
+@ Sound and feeling words
+ひっそり と した 路地[ろじ] に 、 古[ふる]い 看板[かんばん] が ずらり と 並[なら]ぶ 。|In a hushed alley, old signs stand in a long row.
+じめじめ した 梅雨[つゆ] も 、 カエル に は 最高[さいこう] の 季節[きせつ] だ 。|The clammy rainy season is the best time of year for frogs.
+くよくよ せず に 練習[れんしゅう] し 、 めきめき と 上手[じょうず] に なった 。|They practised without brooding, and improved by leaps and bounds.
+暑[あつ]さ で ぐったり した 犬[いぬ] に 、 駅員[えきいん] が 水[みず] を あげた 。|A station worker gave water to a dog limp from the heat.
+発表[はっぴょう] の 前[まえ] は そわそわ し 、 終[お]わる と さっさと 帰[かえ]った 。|They fidgeted before the talk, and went straight home when it was over.
+@ Set phrases with 気 and the body
+よく 気[き]が利[き]く 店員[てんいん] に 、 客[きゃく] は 頭[あたま]が下[さ]がる と 話[はな]す 。|Customers say they take their hats off to the ever-thoughtful staff.
+高齢者[こうれいしゃ] の 話[はなし] に 耳[みみ]を傾[かたむ]ける アルバイト が 、 役[やく]に立[た]つ と 好評[こうひょう] だ 。|A part-time job listening to older people's stories is popular for being really useful.
+甘[あま]い もの に 目[め]がない 監督[かんとく] は 、 負[ま]けて も 肩[かた]を落[お]とさない=肩を落とす 。|The coach, who can't resist sweet things, doesn't lose heart even in defeat.
+漬物[つけもの] は 手間[てま]がかかる が 、 二人[ふたり] の 息[いき]が合[あ]えば=息が合う 楽[たの]しい 。|Pickles take a lot of work, but with two people in tune, it's fun.
+祭[まつ]り の 準備[じゅんび] は 、 まだ 手[て]が足[た]りない 。|They're still short of hands to get the festival ready.
+@ Adverbs of attitude
+財布[さいふ] は 、 なんとか 終電[しゅうでん] の 前[まえ] に 見[み]つかった 。|They somehow found the wallet before the last train.
+要[よう]は 、 寝[ね]る こと だ 。 医者[いしゃ] の 答[こた]え は 短[みじか]かった 。|The point is, get some sleep. The doctor's answer was short.
+仮[かり]に 雨[あめ] が 降[ふ]って も 、 花火[はなび] は 上[あ]げる と いう 。|Even supposing it rains, they say, the fireworks will go ahead.
+今朝[けさ] は 一段[いちだん]と 寒[さむ]く 、 当分[とうぶん] この 天気[てんき] が 続[つづ]く 。|It's colder still this morning, and the weather will stay like this for some time.
+客[きゃく] が 絶[た]えず 来[く]る ので 、 パン は 一気[いっき]に 売[う]り切[き]れた 。|With customers coming non-stop, the bread sold out in one go.
+@ Shape, position and amount
+城[しろ] の 周辺[しゅうへん] で 、 直径[ちょっけい] 二[に]メートル の 井戸[いど] が 見[み]つかった 。|A well two metres across has been found in the area round the castle.
+箱[はこ] の 内側[うちがわ] に は 、 作[つく]った 人[ひと] の 名前[なまえ] が あった 。|On the inside of the box was its maker's name.
+人手[ひとで] の 不足[ふそく] で 、 予定[よてい] に 余裕[よゆう] が ない 。|With too few people, there's no slack in the schedule.
+頂上[ちょうじょう] 付近[ふきん] で は 、 もう 雪[ゆき] が 積[つ]もって いる 。|Snow is already lying near the summit.
+水平[すいへい] な 床[ゆか] に 、 垂直[すいちょく] に 柱[はしら] を 立[た]てる 。 基本[きほん] こそ 難[むずか]しい 。|A pillar set vertically on a level floor: the basics are the hard part.

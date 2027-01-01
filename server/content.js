@@ -5,6 +5,7 @@ import { createHash } from 'node:crypto';
 import { KANA, KANA_ROWS } from '../client/kana.js';
 import { segments, hasKanji } from '../client/text.js';
 import { readRelease, readMoves, arrivals } from './course.js';
+import { loadTalks } from './talks.js';
 
 let DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
@@ -173,7 +174,7 @@ export function loadContent(dataDir, dir = CONTENT) {
   // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
   const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, own = new Set(items.filter(i => i.imported).map(i => i.id));
   for (const [id, v] of arrivals(stations, release, readMoves(DIR), version + 1)) if (v > 1 && !own.has(id)) since[id] = v;
-  return pack({ items, stations, journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
+  return pack({ items, stations, spoken: loadTalks(DIR, items), journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
 }
 export function pack(publicData, exams) {
   const json = JSON.stringify(publicData);

@@ -1,0 +1,316 @@
+// Conversations at stops, N4. The format is explained in docs/CONTENT.md.
+@ n4-plans | N4/Plans and promises | よていを かえる | Changing plans | change a plan politely and give the reason | office-room
+ミケ> 佐藤[さとう]さん 、 明日[あした] の 約束[やくそく] です が 、 急[きゅう]に 用事[ようじ] が できて しまいました 。|Satō, about our plans for tomorrow: something's suddenly come up.
+佐藤> そう です か 。 じゃあ 、 来週[らいしゅう] は どう です か 。|I see. How about next week, then?
+ミケ> 木曜日[もくようび] なら 大丈夫[だいじょうぶ] だ と 思[おも]います 。|I think Thursday would be fine.
+佐藤> 木曜日[もくようび] は 会議[かいぎ] が ある ので 、 六時[ろくじ] から でも いい です か 。|I have a meeting on Thursday, so is it all right if we start at six?
+ミケ> はい 、 もちろん です 。 ご迷惑[めいわく] を おかけして すみません 。|Yes, of course. I'm sorry for the trouble.
+佐藤> いえいえ 。 楽[たの]しみ に して います 。|Not at all. I'm looking forward to it.
+? Why can't they start earlier on Thursday? | Satō has a meeting | Mike has an errand | The office is closed
+= To a friend | ごめん 、 明日[あした] 無理[むり] に なっちゃった 。 | Sorry, I can't make it tomorrow after all.
+= To a client | 大変[たいへん] 申[もう]し訳[わけ] ありません が 、 明日[あした] の 予定[よてい] を 変更[へんこう] して いただけません か 。 | I'm terribly sorry, but could we change tomorrow's appointment?
+@ n4-firstweek | N4/Work and study | はじめての しごと | The first week | ask how to do something at work | office-room
+部長> ミケさん 、 仕事[しごと] は どう です か 。|How's the work going, Mike?
+ミケ> 楽[たの]しい です 。 でも 、 まだ 一人[ひとり] で できない こと が 多[おお]い です 。|I'm enjoying it. But there are still a lot of things I can't do on my own.
+部長> 最初[さいしょ] は みんな そう です よ 。 分[わ]からなかったら 、 いつでも 聞[き]いて ください 。|Everyone's like that at first. If you don't understand something, just ask.
+ミケ> ありがとうございます 。 この 機械[きかい] の 使[つか]い方[かた] を 教[おし]えて いただけません か 。|Thank you. Could you show me how to use this machine?
+部長> 鈴木[すずき]さん が 説明[せつめい] できます よ 。 呼[よ]びましょう か 。|Suzuki can explain it. Shall I get them?
+ミケ> いえ 、 自分[じぶん] で 聞[き]いて みます 。|No, I'll go and ask myself.
+? Who can explain the machine? | Suzuki | The boss | Nobody
+= To a friend | これ 、 どう やって 使[つか]う の ？ | How do you use this?
+= To a coworker | すみません 、 使[つか]い方[かた] を 教[おし]えて もらえます か 。 | Sorry, could you show me how to use this?
+@ n4-cheerup | N4/Feelings and opinions | どうしたの？ | What's wrong? | notice how a friend feels and say something kind | park-room
+ミケ> メイ 、 どうした の ？ 元気[げんき] が ない ね 。|What's wrong, Mei? You seem a bit down.
+メイ> うん … 。 試験[しけん] に 落[お]ちちゃった の 。|Yeah… I failed my exam.
+ミケ> そっか 。 それ は 残念[ざんねん] だった ね 。|Oh no. I'm sorry to hear that.
+メイ> 毎日[まいにち] 頑張[がんば]った のに 、 悲[かな]しい 。|I worked at it every day, so I'm really sad.
+ミケ> メイ なら 、 次[つぎ] は きっと 大丈夫[だいじょうぶ] だ よ 。|You'll be fine next time, Mei, I'm sure.
+メイ> ありがとう 。 ちょっと 安心[あんしん] した 。|Thanks. I feel a bit better.
+ミケ> おいしい もの を 食[た]べれば 、 もっと 元気[げんき] に なる よ 。|You'll feel even better if you eat something nice.
+メイ> ふふ 、 ミケ が お腹[なか] 空[す]いて いる ん でしょ ？|Ha, you're the one who's hungry, aren't you?
+? Why is Mei sad? | She failed an exam | She's hungry | She lost something
+= To a coworker | 大丈夫[だいじょうぶ] です か 。 何[なに] か あったら 言[い]って ください ね 。 | Are you all right? If anything's the matter, just say.
+= To someone senior | お疲[つか]れ の よう です が 、 大丈夫[だいじょうぶ] です か 。 | You seem tired. Are you all right?
+@ n4-forgot | N4/Town and travel | でんしゃに わすれました | Left on the train | report something you left on a train | station-gate
+ミケ> すみません 、 さっき の 電車[でんしゃ] に かばん を 忘[わす]れて しまいました 。|Excuse me, I've left my bag on the train that just left.
+駅員> どちら 行[ゆ]き の 電車[でんしゃ] です か 。|Where was the train bound for?
+ミケ> 空港[くうこう] 行[ゆ]き の 急行[きゅうこう] です 。 前[まえ] から 三両目[さんりょうめ] に 乗[の]って いました 。|The express for the airport. I was in the third carriage from the front.
+駅員> 調[しら]べて みます 。 … 終点[しゅうてん] の 駅[えき] に 届[とど]いて います ね 。|Let me check. … It's been handed in at the last station.
+ミケ> よかった ！ 今[いま] から 取[と]り に 行[い]って も いい です か 。|Thank goodness! May I go and collect it now?
+駅員> はい 。 電話[でんわ] を して おきます ね 。|Yes. I'll phone ahead for you.
+? Where's the bag now? | At the last station on the line | Still on the train | At this station
+= What to shout if you see someone leave something | すみません 、 落[お]としました よ ！ | Excuse me, you've dropped something!
+@ n4-broken | N4/Daily life | シャワーが こわれました | The shower's broken | report a fault to your landlord | home-room
+大家さん> はい 、 もしもし 。|Hello?
+ミケ> 二階[にかい] の ミケ です 。 シャワー が 壊[こわ]れて 、 お湯[ゆ] が 出[で]ない ん です 。|It's Mike, from upstairs. The shower's broken, and there's no hot water.
+大家さん> いつ から です か 。|Since when?
+ミケ> 昨日[きのう] の 夜[よる] から です 。 自分[じぶん] で 直[なお]そう と しました が 、 だめ でした 。|Since last night. I tried to fix it myself, but it was no good.
+大家さん> 分[わ]かりました 。 明日[あした] の 朝[あさ] 、 修理[しゅうり] の 人[ひと] に 行[い]って もらいます 。|All right. I'll have a repairer come tomorrow morning.
+ミケ> 助[たす]かります 。 朝[あさ] は 家[いえ] に いる よう に します 。|That's a great help. I'll make sure I'm in.
+? When will someone come to fix it? | Tomorrow morning | Tonight | The day after tomorrow
+= To a friend | 聞[き]いて よ 、 シャワー 壊[こわ]れちゃった 。 | Listen to this: my shower's broken.
+@ n4-quake | N4/World and society | じしんの とき | In an earthquake | understand what to do in an earthquake | office-room
+鈴木> あ 、 揺[ゆ]れて います 。 地震[じしん] です ！ 机[つくえ] の 下[した] に 入[はい]って ください 。|Oh, it's shaking. It's an earthquake! Get under the desk.
+ミケ> はい ！ … もう 止[と]まりました か 。|Right! … Has it stopped now?
+鈴木> ええ 。 でも 、 まだ エレベーター は 使[つか]わないで ください 。|Yes. But don't use the lift yet.
+ミケ> 分[わ]かりました 。 火[ひ] は 消[け]して あります か 。|All right. Has the gas been turned off?
+鈴木> 大丈夫[だいじょうぶ] です 。 お湯[ゆ] は 沸[わ]かして いません でした から 。|It's fine. Nobody was boiling any water.
+ミケ> 家族[かぞく] に 心配[しんぱい] されて いる と 思[おも]う ので 、 連絡[れんらく] します 。|I expect my family's worried about me, so I'll get in touch with them.
+? What shouldn't they use yet? | The lift | The phone | The kettle
+= To a friend, by message | こっち は 無事[ぶじ] だ よ 。 そっち は ？ | We're safe here. How about you?
+@ n4-visit | N4/Body and care | おみまい | Visiting the sick | visit someone who's unwell and wish them better | clinic-room
+ミケ> 佐藤[さとう]さん 、 お見舞[みま]い に 来[き]ました 。 具合[ぐあい] は どう です か 。|I've come to see you, Satō. How are you feeling?
+佐藤> ミケさん 、 わざわざ すみません 。 熱[ねつ] は もう 下[さ]がりました 。|Mike, you didn't have to come all this way! My temperature's already down.
+ミケ> よかった 。 顔色[かおいろ] も よさそう です ね 。|I'm glad. You've got some colour in your face, too.
+佐藤> 木曜日[もくようび] に 退院[たいいん] できる そう です 。 働[はたら]きすぎた と 医者[いしゃ] に 言[い]われました 。|They say I can go home on Thursday. The doctor told me I'd been working too much.
+ミケ> ゆっくり 休[やす]んで ください 。 仕事[しごと] は 私[わたし]たち が やって おきます 。|Please have a good rest. We'll take care of the work.
+佐藤> ありがとうございます 。 この りんご 、 おいしそう です ね 。|Thank you. These apples look delicious.
+ミケ> お大事[だいじ] に 。 また 来[き]ます 。|Get well soon. I'll come again.
+? Why was Satō ill? | Too much work | A bad apple | An accident
+= To a friend | 早[はや]く 元気[げんき] に なって ね 。 | Get well soon!
+= To your boss | どうぞ お大事[だいじ] に なさって ください 。 | Please take good care of yourself.
+@ n4-recommend | N4/Making it precise | どちらが つかいやすい？ | Which is easier to use? | ask for advice before you buy | konbini-till
+ミケ> すみません 、 軽[かる]くて 使[つか]いやすい かばん を 探[さが]して いる ん です が 。|Excuse me, I'm looking for a bag that's light and easy to use.
+店員> それなら 、 こちら が 一番[いちばん] 人気[にんき] です 。 雨[あめ] に も 強[つよ]い です よ 。|In that case, this one's the most popular. It stands up to rain, too.
+ミケ> 丈夫[じょうぶ]そう です ね 。 もう 少[すこ]し 安[やす]い の は あります か 。|It looks tough. Do you have one that's a little cheaper?
+店員> こちら は 半分[はんぶん] の 値段[ねだん] です が 、 少[すこ]し 重[おも]い です 。|This one's half the price, but it's a bit heavy.
+ミケ> うーん 、 やっぱり 最初[さいしょ] の に します 。|Hmm. I'll go for the first one after all.
+店員> ありがとうございます 。 今[いま] お包[つつ]み します 。|Thank you very much. I'll wrap it for you.
+? What's wrong with the cheaper bag? | It's heavier | It isn't waterproof | It's too small
+= To a friend | どっち が いい と 思[おも]う ？ | Which do you think is better?
+@ n4-teacherhome | N4/Polite speech | せんせいの おたく | At your teacher's home | be a good guest in someone's home | home-room
+先生> いらっしゃい 。 どうぞ 、 上[あ]がって ください 。|Welcome. Please, come in.
+ミケ> お邪魔[じゃま] します 。 これ 、 召[め]し上[あ]がって ください 。|Thank you for having me. This is for you to enjoy.
+先生> まあ 、 そんな に 気[き] を 使[つか]わなくて も いい のに 。 お茶[ちゃ] を 入[い]れましょう 。|Oh, you needn't have gone to the trouble. I'll make some tea.
+ミケ> どうぞ お構[かま]いなく 。 … 素敵[すてき] な 絵[え] が 飾[かざ]って あります ね 。|Please don't go to any trouble. … What a lovely picture you've got up.
+先生> 妻[つま] が 描[か]いた ん です よ 。 お菓子[かし] も 遠慮[えんりょ] しないで 食[た]べて ください ね 。|My wife painted it. Do help yourself to some sweets, too.
+ミケ> では 、 いただきます 。 先生[せんせい] は この 町[まち] に 長[なが]く 住[す]んで いらっしゃる ん です か 。|Thank you, I will. Have you lived in this town for a long time?
+先生> ええ 、 もう 三十年[さんじゅうねん] に なります 。|Yes, it's been thirty years now.
+? Who painted the picture? | The teacher's wife | The teacher | A famous artist
+= At a friend's place | お邪魔[じゃま] しまーす 。 これ 、 お土産[みやげ] 。 | Hi! Here, I brought you something.
+@ n4-stuckdoor | N4/Doing it, or it happens | ドアが あかない | The door won't open | explain that something's stuck and offer to try | konbini-till
+店員> 困[こま]った なあ 。 倉庫[そうこ] の ドア が 開[あ]かない ん です 。|Oh dear. The storeroom door won't open.
+ミケ> 鍵[かぎ] は 回[まわ]りました か 。|Did the key turn?
+店員> はい 。 でも 、 押[お]して も 引[ひ]いて も 動[うご]きません 。|Yes. But it won't budge, whether I push or pull.
+ミケ> 何[なに] か が 落[お]ちて 、 止[と]まって いる の かもしれません 。|Something might have fallen and be blocking it.
+店員> ああ 、 箱[はこ] が たくさん ある から … 。|Ah, there are a lot of boxes in there…
+ミケ> 少[すこ]し 上[あ]げながら 押[お]して みましょう 。 … 開[あ]きました ！|Let's try lifting it a little as we push. … It's open!
+店員> すごい ！ 何[なん]でも できる ん です ね 。|Amazing! Is there anything you can't do?
+? What was the matter with the door? | Something was probably blocking it | The key was broken | It was the wrong door
+= To a friend | ドア 、 開[あ]かない 。 ちょっと 来[き]て ！ | The door won't open. Come here a sec!
+@ n4-noise | N4/More verb pairs | へんな おと | A strange noise | say what something seems like | home-room
+メイ> ミケ 、 台所[だいどころ] から 変[へん] な 音[おと] が 聞[き]こえない ？|Mike, can you hear a strange noise from the kitchen?
+ミケ> うん 、 何[なに] か 割[わ]れた みたい だ ね 。|Yeah, it sounds like something broke.
+メイ> 誰[だれ] か いる の か な 。 怖[こわ]い よ 。|I wonder if someone's there. I'm scared.
+ミケ> 見[み]て くる から 、 ここ で 待[ま]って いて 。|I'll go and look, so wait here.
+メイ> … どう だった ？|…Well?
+ミケ> 隣[となり] の 猫[ねこ] だった よ 。 魚[さかな] が 全部[ぜんぶ] なくなって いる 。|It was next door's cat. All the fish is gone.
+メイ> じゃあ 、 晩[ばん]ご飯[はん] は ラーメン だ ね 。|It's ramen for dinner, then.
+? What made the noise? | The cat from next door | A burglar | The fridge
+= At work | 誰[だれ] か いらっしゃる よう です 。 | There seems to be someone here.
+@ n4-view | N4/Pairs you meet every day | ふじさんが みえる | You can see Mount Fuji | share what you can see and hear | train-in
+& おばあさん | Passenger
+おばあさん> あら 、 今日[きょう] は 富士山[ふじさん] が よく 見[み]えます よ 。|Oh, you can see Mount Fuji really well today.
+ミケ> 本当[ほんとう] だ ！ 絵[え] の よう に きれい です ね 。|So you can! It's as beautiful as a painting.
+おばあさん> 写真[しゃしん] を 撮[と]らなくて いい ん です か 。|Don't you want to take a photo?
+ミケ> 撮[と]りたい です が 、 窓[まど] に 私[わたし] の 顔[かお] が 映[うつ]って しまう ん です 。|I do, but my own face keeps showing up in the window.
+おばあさん> ふふ 。 上着[うわぎ] で 隠[かく]す と 、 映[うつ]りません よ 。|Ha. If you cover it with your jacket, it won't show.
+ミケ> あ 、 うまく 撮[と]れました ！ 教[おし]えて くださって ありがとうございます 。|Oh, it came out well! Thank you for telling me.
+? How did Mike get a good photo? | By blocking the reflection with a jacket | By opening the window | By getting off the train
+= To a friend | 見[み]て 、 富士山[ふじさん] 見[み]える よ ！ | Look, you can see Mount Fuji!
+@ n4-photoapp | N4/Two verbs in one | もうしこみたいんですが | I'd like to sign up | sign up for a class and fix a mistake on a form | post-room
+& 受付 | Community centre desk
+ミケ> 料理[りょうり] 教室[きょうしつ] に 申[もう]し込[こ]みたい ん です が 。|I'd like to sign up for the cookery class.
+受付> ありがとうございます 。 この 紙[かみ] に お名前[なまえ] と ご住所[じゅうしょ] を お願[ねが]いします 。|Thank you. Your name and address on this form, please.
+ミケ> すみません 、 間違[まちが]えて しまいました 。 書[か]き直[なお]して も いい です か 。|Sorry, I've made a mistake. May I write it again?
+受付> はい 、 新[あたら]しい 紙[かみ] と 取[と]り替[か]えましょう 。 … 今[いま] まで に 料理[りょうり] を 習[なら]った こと は あります か 。|Of course, let me swap it for a new one. … Have you ever taken cookery lessons before?
+ミケ> いいえ 。 でも 、 最近[さいきん] 家[いえ] で 作[つく]る よう に なって きました 。|No. But recently I've started cooking at home.
+受付> いい です ね 。 では 、 土曜日[どようび] に 遅[おく]れずに いらっしゃって ください 。|Wonderful. Please be here on Saturday, on time.
+? When's the class? | On Saturday | On Sunday | It isn't decided
+= To a friend | 一緒[いっしょ] に 申[もう]し込[こ]まない ？ | Want to sign up together?
+@ n4-overslept | N4/Begin, finish, overdo | たべすぎた つぎの ひ | The morning after | ask politely for something you need | pharmacy-room
+薬剤師> こんにちは 。 どう なさいました か 。|Hello. How can I help?
+ミケ> 昨日[きのう] 食[た]べ過[す]ぎて しまって 、 まだ 気持[きも]ち が 悪[わる]い ん です 。|I ate too much yesterday, and I still feel sick.
+薬剤師> それ は つらい です ね 。 お酒[さけ] も 飲[の]みました か 。|That's rough. Did you drink alcohol, too?
+ミケ> いいえ 、 お酒[さけ] は 飲[の]んで いません 。 いい 薬[くすり] を 選[えら]んで いただけません か 。|No, I didn't drink. Could you choose a good medicine for me?
+薬剤師> こちら を 食事[しょくじ] の 前[まえ] に 飲[の]んで ください 。 三日[みっか] 飲[の]んで も 治[なお]らなければ 、 病院[びょういん] に 行[い]って ほしい です 。|Take this before meals. If you're not better after three days, I'd like you to see a doctor.
+ミケ> 分[わ]かりました 。 丁寧[ていねい] に 説明[せつめい] して くださって 、 ありがとうございます 。|I will. Thank you for explaining it so carefully.
+? When should Mike take the medicine? | Before meals | After meals | At bedtime
+= To a friend | 薬[くすり] 、 持[も]って いない ？ | You haven't got any medicine, have you?
+@ n4-reception | N4/Respectful speech | おきゃくさまを あんない | Showing a visitor in | look after a visitor at work | office-room
+高橋> こんにちは 。 高橋[たかはし] と 申[もう]します 。 部長[ぶちょう] さん は いらっしゃいます か 。|Hello. My name is Takahashi. Is the head of department in?
+ミケ> 高橋様[たかはしさま] です ね 。 お待[ま]ち して おりました 。|Ms Takahashi? We've been expecting you.
+高橋> 少[すこ]し 早[はや]く 着[つ]いて しまって 、 すみません 。|I'm sorry, I've arrived a little early.
+ミケ> とんでもない です 。 こちら に お掛[か]け に なって 、 お待[ま]ち ください 。|Not at all. Please have a seat here while you wait.
+高橋> ありがとうございます 。 いい 事務所[じむしょ] です ね 。|Thank you. What a nice office.
+ミケ> お茶[ちゃ] と コーヒー 、 どちら が よろしい です か 。|Would you prefer tea or coffee?
+高橋> お茶[ちゃ] を いただけます か 。|May I have tea?
+? Why does Takahashi apologise? | For arriving early | For arriving late | For coming without an appointment
+= To a friend | 座[すわ]って 座[すわ]って 。 何[なに] 飲[の]む ？ | Sit down, sit down. What do you want to drink?
+= To a coworker from another office | どうぞ 、 座[すわ]って ください 。 | Please, have a seat.
+@ n4-phonecall | N4/Humble and set phrases | でんわを うける | Answering the phone | take a phone call at work | office-room
+電話> もしもし 、 桜[さくら] 銀行[ぎんこう] の 森[もり] と 申[もう]します 。|Hello, this is Mori from Sakura Bank.
+ミケ> いつも お世話[せわ] に なって おります 。|Thank you for your continued support.
+電話> こちらこそ 。 佐藤[さとう]さん は いらっしゃいます か 。|Thank you, too. Is Satō there?
+ミケ> 申[もう]し訳[わけ] ございません 。 佐藤[さとう] は 今[いま] 、 席[せき] を 外[はず]して おります 。|I'm very sorry. Satō is away from the desk at the moment.
+電話> そう です か 。 では 、 また 後[のち]ほど お電話[でんわ] いたします 。|I see. I'll call again later, then.
+ミケ> かしこまりました 。 佐藤[さとう] に 伝[つた]えて おきます 。|Certainly. I'll let Satō know.
+? What will Mori do? | Call again later | Come to the office | Send an email
+~ Talking to people outside your company, you drop さん for your own colleagues, even for your boss.
+= Inside the company | 佐藤[さとう]さん は 今[いま] 、 席[せき] に いません よ 。 | Satō isn't at the desk right now.
+= On the phone at home | もしもし 、 どちら様[さま] です か 。 | Hello, who's calling, please?
+@ n4-neighbours | N4/Family and people | ひっこしの あいさつ | Meeting the neighbours | introduce yourself to a neighbour | home-room
+ミケ> こんにちは 。 隣[となり] に 引[ひ]っ越[こ]して きた ミケ と 申[もう]します 。|Hello. My name is Mike. I've just moved in next door.
+隣の人> まあ 、 ご丁寧[ていねい] に 。 お一人[ひとり] です か 。|Oh, how polite of you. Are you on your own?
+ミケ> はい 。 四月[しがつ] から この 町[まち] で 働[はたら]く こと に なりました 。|Yes. I'm going to be working in this town from April.
+隣の人> そう です か 。 うち の 娘[むすめ] は 看護師[かんごし] で 、 赤[あか]ちゃん も いる ので 、 うるさかったら ごめんなさい ね 。|I see. My daughter's a nurse, and there's a baby, too, so I'm sorry if we're noisy.
+ミケ> いいえ 、 全然[ぜんぜん] 気[き] に しないで ください 。 これ 、 よろしかったら どうぞ 。|Please don't worry about it at all. This is for you, if you'd like it.
+隣の人> ありがとう 。 ごみ は 朝[あさ] 八時[はちじ] まで に 出[だ]す こと に なって います よ 。|Thank you. By the way, rubbish has to be put out by eight in the morning.
+? When does rubbish have to be out? | By 8 a.m. | The night before | By noon
+= To someone your own age | 隣[となり] に 越[こ]して きた ミケ です 。 よろしく ね 。 | I'm Mike, I've just moved in next door. Nice to meet you!
+@ n4-moving | N4/House and furniture | ソファは どこに おく？ | Where should the sofa go? | pass on what someone said | home-room
+ハル> この ソファ 、 どこ に 置[お]く ？|Where shall I put this sofa?
+ミケ> 窓[まど] の 近[ちか]く に 置[お]いて くれる ？ 棚[たな] の 隣[となり] は だめ だって 。|Could you put it by the window? I'm told it can't go next to the shelves.
+ハル> だめ ？ 誰[だれ] が そう 言[い]って いた の ？|It can't? Who said that?
+ミケ> メイ が 、 棚[たな] の 前[まえ] は 空[あ]けて おく よう に 言[い]って いた よ 。|Mei said to keep the space in front of the shelves clear.
+ハル> ふうん 。 じゃあ 、 この 鏡[かがみ] は ？|Hmm. What about this mirror, then?
+ミケ> それ は 壁[かべ] に 掛[か]ける から 、 床[ゆか] に 置[お]いて おいて 。|That's going on the wall, so just leave it on the floor for now.
+ハル> 了解[りょうかい] 。 … ねえ 、 この ソファ 、 もう 猫[ねこ] の 毛[け] だらけ だ よ 。|Got it. … Hey, this sofa's already covered in cat hair.
+? Where does the sofa go? | By the window | Next to the shelves | Against the mirror
+= At work | 棚[たな] の 前[まえ] は 空[あ]けて おく よう に と の こと です 。 | We've been asked to keep the space in front of the shelves clear.
+@ n4-rubbish | N4/Around the house | ごみの ひは いつ？ | Which day is rubbish day? | check a rule you're not sure about | street-room
+ミケ> すみません 、 この 袋[ふくろ] に 何[なん] と 書[か]いて ある か 分[わ]かります か 。|Excuse me, do you know what it says on this bag?
+隣の人> ああ 、 「 燃[も]える ごみ 」 です よ 。 紙[かみ] や 野菜[やさい] の ごみ を 入[い]れる ん です 。|Oh, it says "burnable rubbish". It's for paper, vegetable scraps and so on.
+ミケ> 電池[でんち] も 入[い]れて いい か どうか 、 知[し]りたい ん です が 。|I'd like to know whether batteries can go in, too.
+隣の人> 電池[でんち] は だめ です 。 スーパー の 入口[いりぐち] に 、 電池[でんち] の 箱[はこ] が あります よ 。|No, not batteries. There's a battery box at the entrance to the supermarket.
+ミケ> そう です か 。 燃[も]える ごみ の 日[ひ] は いつ か 、 教[おし]えて ください 。|I see. Could you tell me which day burnable rubbish goes out?
+隣の人> 火曜日[かようび] と 金曜日[きんようび] です 。 寝坊[ねぼう] しないで ね 。|Tuesdays and Fridays. Don't oversleep!
+? Where should batteries go? | In a box at the supermarket | In the burnable rubbish | Out on Fridays
+= To a friend | 電池[でんち] って 、 どこ に 捨[す]てる か 知[し]ってる ？ | Do you know where you throw away batteries?
+@ n4-late | N4/School life | ちこくの りゆう | Late for class | apologise for being late and ask about homework | office-room
+ミケ> 先生[せんせい] 、 遅刻[ちこく] して すみません 。 車両[しゃりょう] 点検[てんけん] で 電車[でんしゃ] が 止[と]まって いました 。|I'm sorry I'm late. The trains were stopped for an inspection.
+先生> それ は 大変[たいへん] でした ね 。 席[せき] に 着[つ]いて ください 。|That must have been difficult. Please take your seat.
+ミケ> はい 。 あの 、 レポート は いつ まで に 出[だ]せば いい です か 。|Yes. Um, when do we have to hand in the report?
+先生> 金曜日[きんようび] まで に 出[だ]して ください 。 辞書[じしょ] は 調[しら]べる の に 使[つか]って も いい です よ 。|By Friday, please. You may use a dictionary to look things up.
+ミケ> 分[わ]かりました 。 間違[まちが]えた ところ は 、 後[あと] で 直[なお]して いただけます か 。|All right. Could you correct my mistakes afterwards?
+先生> もちろん です 。 大切[たいせつ] な の は 、 自分[じぶん] の 言葉[ことば] で 書[か]く こと です よ 。|Of course. What matters is that you write it in your own words.
+? When is the report due? | By Friday | On Saturday | Today
+= To a friend | 遅[おく]れて ごめん ！ 電車[でんしゃ] 止[と]まって た 。 | Sorry I'm late! The trains had stopped.
+= To a client | お待[ま]たせ して 、 誠[まこと] に 申[もう]し訳[わけ] ございません 。 | I do apologise for keeping you waiting.
+@ n4-report | N4/Working together | ほうれんそう | Report, contact, consult | consult your boss about a problem | office-room
+ミケ> 部長[ぶちょう] 、 今[いま] 少[すこ]し よろしい でしょう か 。 ご相談[そうだん] が あります 。|Do you have a moment? There's something I'd like to ask your advice on.
+部長> いい です よ 。 何[なん] です か 。|Certainly. What is it?
+ミケ> 来週[らいしゅう] の 会場[かいじょう] です が 、 雨[あめ] で 使[つか]えなく なりそう です 。|It's about next week's venue. It looks as though we won't be able to use it because of the rain.
+部長> 困[こま]りました ね 。 中止[ちゅうし] に する しか ない でしょう か 。|That's a problem. Do we have no choice but to cancel?
+ミケ> 大学[だいがく] の 教室[きょうしつ] を 借[か]りられる か どうか 、 聞[き]いて みましょう か 。|Shall I ask whether we can borrow a room at the university?
+部長> それ は いい 考[かんが]え です ね 。 返事[へんじ] が 来[き]たら 、 すぐ に 連絡[れんらく] して ください 。|That's a good idea. Let me know as soon as they answer.
+? What's the problem? | They might lose the venue | The boss will be away | Nobody wants to come
+~ At work, people talk about ほうれんそう: 報告, 連絡, 相談 (report, contact, consult). It also means spinach.
+= To a coworker | ちょっと 相談[そうだん] して も いい です か 。 | Can I ask your advice about something?
+= To a friend | ちょっと 聞[き]いて ほしい こと が ある んだ けど 。 | There's something I want to talk to you about.
+@ n4-hike | N4/Out in nature | やまを おりる | Coming down the mountain | decide together what to do on a trip | park-room
+ハル> 空[そら] が 暗[くら]く なって きた ね 。|The sky's getting dark.
+ミケ> うん 、 雲[くも] も 増[ふ]えて きた 。 雨[あめ] が 降[ふ]り出[だ]す かもしれない よ 。|Yeah, and there are more clouds. It might start raining.
+ハル> 湖[みずうみ] まで あと 一時間[いちじかん] だ けど 、 歩[ある]き続[つづ]ける ？|It's another hour to the lake. Shall we keep walking?
+ミケ> 無理[むり] しないで 、 今日[きょう] は 帰[かえ]ろう よ 。|Let's not push it. Let's go back for today.
+ハル> そう だ ね 。 おにぎり を 食[た]べ終[お]わったら 、 行[い]こう 。|You're right. Let's go once we've finished our rice balls.
+ミケ> 石[いし] が 滑[すべ]りやすい から 、 気[き] を つけて ね 。|The stones are slippery, so be careful.
+? What do they decide? | To go back today | To walk on to the lake | To wait for the rain to stop
+= To someone older | 雨[あめ] が 降[ふ]りそう です から 、 そろそろ 戻[もど]りません か 。 | It looks like rain, so shall we head back soon?
+@ n4-checkup | N4/Health and the body | どのくらい いたい？ | How much does it hurt? | describe an injury in detail | clinic-room
+& 先生 | Doctor
+先生> 今日[きょう] は どう しました か 。|What brings you here today?
+ミケ> 階段[かいだん] で 転[ころ]んで 、 背中[せなか] を 打[う]って しまいました 。|I fell on the stairs and hit my back.
+先生> それ は いつ です か 。 今[いま] も 痛[いた]い です か 。|When was that? Does it still hurt now?
+ミケ> おととい です 。 前[まえ] ほど 痛[いた]くない です が 、 肩[かた] が 上[あ]がりません 。|The day before yesterday. It doesn't hurt as much as before, but I can't raise my shoulder.
+先生> 力[ちから] を 抜[ぬ]いて ください 。 … 骨[ほね] は 大丈夫[だいじょうぶ] です ね 。|Relax, please. … Your bones are fine.
+ミケ> よかった です 。 運動[うんどう] は いつ から して も いい です か 。|That's a relief. When can I start exercising again?
+先生> 一週間[いっしゅうかん] は 休[やす]んで ください 。 泳[およ]ぐ の も だめ です よ 。|Rest for a week. No swimming, either.
+? What can't Mike do? | Raise a shoulder | Walk | Sleep
+= To a friend | 背中[せなか] 、 めっちゃ 痛[いた]い 。 | My back's killing me.
+@ n4-tasting | N4/Food in detail | あじは どう？ | How does it taste? | talk about flavours and share food | diner-room
+メイ> この 鍋[なべ] 、 味[あじ] は どう ？|How's the hotpot?
+ミケ> いい 匂[にお]い ！ 味噌[みそ] の 味[あじ] が して 、 すごく おいしい よ 。|It smells great! You can taste the miso, and it's really delicious.
+メイ> ちょっと 濃[こ]い か な 。 お湯[ゆ] でも 入[い]れる ？|Is it a bit strong? Shall I add some hot water or something?
+ミケ> ううん 、 ちょうど いい よ 。 豆腐[とうふ] とか きのこ とか 、 もっと 食[た]べたい な 。|No, it's just right. I'd love some more tofu and mushrooms and things.
+メイ> はい はい 。 一人[ひとり] 二[ふた]つ ずつ ね 。|All right, all right. Two each.
+ミケ> ハル は まだ 来[き]て いない から 、 ハル の 分[ぶん] も 食[た]べて いい ？|Haru isn't here yet, so can I have Haru's share, too?
+? What does Mike want more of? | Tofu and mushrooms | Hot water | Miso
+= At your boss's table | とても おいしい です 。 お味噌[みそ] の 香[かお]り が いい です ね 。 | This is delicious. The miso smells wonderful.
+@ n4-size | N4/Shops and clothes | しちゃくしても いいですか | May I try this on? | try clothes on and ask about price | konbini-till
+ミケ> すみません 、 この セーター を 着[き]て みて も いい です か 。|Excuse me, may I try this jumper on?
+店員> はい 、 こちら で どうぞ 。 … サイズ は いかが です か 。|Of course, in here. … How's the size?
+ミケ> 腕[うで] の 長[なが]さ は いい です が 、 少[すこ]し きつい です 。|The sleeves are the right length, but it's a bit tight.
+店員> では 、 一[ひと]つ 大[おお]きい サイズ を お持[も]ち します 。|I'll bring you the next size up, then.
+ミケ> お願[ねが]いします 。 チラシ に よる と 、 今日[きょう] は 割引[わりびき] が ある そう です が 。|Yes, please. According to the flyer, there's a discount today.
+店員> はい 、 レジ で 二割引[にわりびき] に なります 。|Yes, you'll get twenty per cent off at the till.
+ミケ> じゃあ 、 これ を 現金[げんきん] で お願[ねが]いします 。|I'll take it, then, and pay in cash.
+? What was wrong with the first jumper? | It was a bit tight | The sleeves were too long | It was too expensive
+= To a friend | これ 、 似合[にあ]う ？ | Does this suit me?
+@ n4-lasttrain | N4/On the move | しゅうでんに まにあう？ | Will we make the last train? | hurry someone up and suggest another way home | street-room
+ハル> あ 、 もう 十二時[じゅうにじ] だ ！ 終電[しゅうでん] に 乗[の]り遅[おく]れちゃう 。|Oh, it's twelve already! We're going to miss the last train.
+ミケ> やばい 、 急[いそ]がなきゃ 。 こっち の 道[みち] の ほう が 近[ちか]い よ 。|Uh-oh, we've got to hurry. This way's quicker.
+ハル> 待[ま]って 、 改札口[かいさつぐち] は 反対[はんたい] だ よ 。|Wait, the ticket gates are the other way.
+ミケ> あ 、 行[い]っちゃった … 。 タクシー で 帰[かえ]る しか ない ね 。|Oh, it's gone… We'll just have to take a taxi.
+ハル> 高[たか]い なあ 。 半分[はんぶん] ずつ 払[はら]おう 。|That'll cost us. Let's split it.
+ミケ> うん 。 明日[あした] は 早[はや]く 帰[かえ]らない と 。|Yeah. Tomorrow I'll have to get home earlier.
+? How will they get home? | By taxi, sharing the fare | On the last train | On foot
+~ 急がなきゃ and 帰らないと both stop halfway. The missing part, いけない, is understood.
+= To a coworker | そろそろ 終電[しゅうでん] です ね 。 急[いそ]ぎましょう 。 | It's nearly time for the last train. Let's hurry.
+@ n4-fireworks | N4/Fun and events | はなびたいかい | The fireworks festival | suggest something and say what you wish you'd done | street-room
+メイ> わあ 、 すごい 人[ひと] ！ もっと 早[はや]く 来[く]れば よかった ね 。|Wow, what a crowd! We should have come earlier.
+ミケ> 川[かわ] の 向[む]こう に 行[い]ったら どう ？ あっち の ほう が 空[す]いて いる よ 。|How about going across the river? It's emptier over there.
+メイ> いい ね 。 浴衣[ゆかた] だ から 、 ゆっくり 歩[ある]いて 。|Good idea. I'm in a yukata, so walk slowly.
+ミケ> ごめん 、 速[はや]かった ？ … あ 、 音[おと] が した ！ 始[はじ]まった よ 。|Sorry, was I going too fast? … Oh, I heard a bang! It's started.
+メイ> きれい … 。 かき氷[ごおり] も 買[か]えば よかった な 。|So pretty… I wish I'd got a shaved ice, too.
+ミケ> 終[お]わったら 、 一緒[いっしょ] に 買[か]い に 行[い]こう 。|Let's go and get some together when it's over.
+? What do they plan to do afterwards? | Buy shaved ice | Cross the river | Change clothes
+= To a coworker | あちら の ほう が 空[す]いて います から 、 行[い]って みません か 。 | It's emptier over there. Shall we try that way?
+@ n4-newsroom | N4/News and society | ニュースを みた？ | Did you see the news? | talk about something in the news | office-room
+鈴木> 朝[あさ] の ニュース 、 見[み]ました か 。 駅前[えきまえ] の パン屋[や] に 泥棒[どろぼう] が 入[はい]った そう です 。|Did you see the morning news? Apparently a thief broke into the bakery by the station.
+ミケ> えっ 、 本当[ほんとう] です か 。 何[なに] を 盗[ぬす]まれた ん です か 。|What, really? What was stolen?
+鈴木> それ が 、 お金[かね] じゃなくて 、 魚[さかな] の パイ だけ です 。|Well, it wasn't money. Just fish pies.
+ミケ> お金[かね] を 取[と]らない なんて 、 おかしい です ね 。|How odd, not to take the money.
+鈴木> 警察[けいさつ] は 、 猫[ねこ] だ と 考[かんが]えて いる そう です よ 。 … ミケさん ？|I hear the police think it was a cat. … Mike?
+ミケ> 私[わたし] の はず が ない でしょう ！ 昨日[きのう] は ずっと 家[いえ] に いました 。|It can't possibly have been me! I was at home all day yesterday.
+? What was stolen? | Fish pies | Money | Bread
+= To a friend | ねえ 、 ニュース 見[み]た ？ | Hey, did you see the news?
+= To your boss | 今朝[けさ] の ニュース を ご覧[らん] に なりました か 。 | Did you see this morning's news?
+@ n4-busy | N4/Everyday actions | でんしゃで おせきを | Giving up your seat | offer your seat and answer kindly | train-in
+ミケ> あの 、 よろしければ お掛[か]け ください 。|Excuse me, please have my seat if you'd like.
+おばあさん> まあ 、 いい ん です か 。 次[つぎ] の 駅[えき] まで です から 、 大丈夫[だいじょうぶ] です よ 。|Oh, are you sure? I'm only going to the next station, so I'm fine.
+ミケ> 揺[ゆ]れて 危[あぶ]ない です から 、 どうぞ 。|It's shaking, and it isn't safe. Please.
+おばあさん> じゃあ 、 お言葉[ことば] に 甘[あま]えて 。 若[わか]い のに 、 えらい わ ね 。|Then I'll take you up on that. How thoughtful, for someone so young.
+ミケ> いいえ 。 お荷物[にもつ] 、 お持[も]ち しましょう か 。|Not at all. Shall I hold your bags for you?
+おばあさん> ありがとう 。 でも 、 軽[かる]い から 平気[へいき] よ 。|Thank you. But they're light, so I'm fine.
+? Why does the grandmother hesitate at first? | She's getting off at the next station | She doesn't like the seat | Her bags are heavy
+= To a friend | ここ 、 座[すわ]る ？ | Do you want to sit here?
+@ n4-gossip | N4/What is it like? | どんな ひと？ | What's the new person like? | describe someone's character | office-room
+ミケ> ねえ 、 新[あたら]しい 課長[かちょう] って 、 どんな 人[ひと] か な 。|Hey, I wonder what the new section chief's like.
+鈴木> 真面目[まじめ] だ けど 、 優[やさ]しい 人[ひと] だ と 思[おも]う よ 。|Serious but kind, I think.
+ミケ> よかった 。 細[こま]かい こと を 言[い]う 人[ひと] は 苦手[にがて] な んだ 。|That's good. I don't get on with people who fuss over details.
+鈴木> ふふ 。 でも 、 字[じ] が 下手[へた] だ と 怒[おこ]られる らしい よ 。|Ha. But I hear you get told off if your handwriting's bad.
+ミケ> うそ ！ 私[わたし] の 手[て] 、 これ だ よ ？|No way! With paws like these?
+鈴木> 大丈夫[だいじょうぶ] だ よ 。 課長[かちょう] は 猫[ねこ] が 大好[だいす]き だ から 。|You'll be fine. The chief loves cats.
+? What does the new chief apparently dislike? | Bad handwriting | Cats | Being late
+= To your boss | 新[あたら]しい 課長[かちょう] は 、 どのような 方[かた] でしょう か 。 | May I ask what the new section chief is like?
+@ n4-soon | N4/How and when | そろそろ しつれいします | I should be going | leave politely without rushing off | home-room
+ミケ> あ 、 もう こんな 時間[じかん] です ね 。 そろそろ 失礼[しつれい] します 。|Oh, look at the time. I should be going.
+佐藤> えっ 、 もう 帰[かえ]る ん です か 。 もう 一杯[いっぱい] いかが です か 。|What, already? How about one more cup?
+ミケ> ありがとうございます 。 でも 、 明日[あした] は 朝[あさ] が 早[はや]い ので 。|Thank you. But I have an early start tomorrow.
+佐藤> そう です か 。 じゃあ 、 駅[えき] まで 送[おく]ります よ 。|I see. I'll walk you to the station, then.
+ミケ> 大丈夫[だいじょうぶ] です 。 今日[きょう] は とても 楽[たの]しかった です 。|There's no need. I had a wonderful time today.
+佐藤> こちらこそ 。 ぜひ また 来[き]て ください 。|So did I. Do come again.
+ミケ> 今度[こんど] は 代[か]わりに うち に 来[き]て ください ね 。|Next time, come round to mine instead.
+? Why does Mike have to leave? | There's an early start tomorrow | The last train is leaving | It's going to rain
+= To a friend | じゃ 、 そろそろ 帰[かえ]る ね 。 | Right, I'm off soon.
+@ n4-extension | N4/Joining and measuring | ばあいは どうすれば？ | What if I can't come? | ask what happens if things change | hall-room
+& 受付 | Sports centre desk
+ミケ> すみません 、 予約[よやく] した 日[ひ] に 来[こ]られない 場合[ばあい] は 、 どう すれば いい です か 。|Excuse me, what should I do if I can't come on the day I've booked?
+受付> 三日前[みっかまえ] まで に お電話[でんわ] ください 。 それ 以外[いがい] の 場合[ばあい] は 、 料金[りょうきん] の 半分[はんぶん] を いただきます 。|Please phone at least three days before. Otherwise, we charge half the fee.
+ミケ> 分[わ]かりました 。 ところで 、 プール は 子供[こども] でも 利用[りよう] できます か 。|I see. By the way, can children use the pool, too?
+受付> 十歳[じゅっさい] 以上[いじょう] なら 、 一人[ひとり] で 入[はい]れます 。|They can go in on their own if they're ten or older.
+ミケ> バス は 何分[なんぷん] おき に 来[き]ます か 。|How often does the bus come?
+受付> 二十分[にじゅっぷん] おき です 。 表[おもて] の 入口[いりぐち] の 前[まえ] から 出[で]ます 。|Every twenty minutes. It leaves from in front of the main entrance.
+? What happens if you cancel the day before? | You pay half | You pay nothing | You pay in full
+= To a friend | 行[い]けなく なったら 連絡[れんらく] する ね 。 | I'll let you know if I can't make it.

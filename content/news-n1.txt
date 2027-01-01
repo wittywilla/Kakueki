@@ -1,0 +1,167 @@
+// 駅前新聞, Ekimae Shimbun: articles for N1. All the news is made up.
+
+@ w-n1-food | N1 | Food | Editorial | 「 いただきます 」 の 行方[ゆくえ]|What becomes of "itadakimasu" | diner-room | アオイ
+「 給食費[きゅうしょくひ] を 払[はら]って いる の だ から 、 子供[こども] に 『 いただきます 』 と 言[い]わせない で ほしい 」 。 ある 学校[がっこう] に 寄[よ]せられた と いう この 要望[ようぼう] は 、 波紋[はもん] を 呼[よ]んだ 。|"We pay for school lunches, so please don't make our child say itadakimasu." That request, said to have been made to one school, caused quite a stir.
+金[かね] を 払[はら]った 以上[いじょう] 、 礼[れい] を 述[の]べる に は 及[およ]ばない 、 と いう 理屈[りくつ] で ある 。|The reasoning is that, having paid, one has no need to give thanks.
+
+一見[いっけん] 、 筋[すじ] が 通[とお]って いる よう に も 思[おも]える 。 だが 、 この 言葉[ことば] は 、 そもそも 売[う]り手[て] に 向[む]けられた もの だろう か 。|At first glance, it seems logical enough. But were those words ever meant for the seller?
+「 いただく 」 の は 、 命[いのち] で ある 。 魚[さかな] で あれ 米[こめ] で あれ 、 何[なに] か の 命[いのち] なくして 、 我々[われわれ] の 食卓[しょくたく] は 成[な]り立[た]たない 。|What we receive is life. Be it fish or rice, without the life of something, there is no meal on our tables.
+
+もっとも 、 由来[ゆらい] を 説[と]いて 言葉[ことば] を 強[し]いる の も 、 本末[ほんまつ] 転倒[てんとう] だろう 。|That said, to lecture people on its origins and force them to say it would be getting things back to front.
+感謝[かんしゃ] は 、 命[めい]じられた 途端[とたん] に 感謝[かんしゃ] で は なくなる 。|The moment gratitude is ordered, it stops being gratitude.
+
+当[とう]の 学校[がっこう] は 、 一[ひと]つ の 答[こた]え を 出[だ]した 。 児童[じどう] に 、 校庭[こうてい] で 大根[だいこん] を 育[そだ]てさせた の で ある 。|The school in question came up with an answer. It had the children grow radishes in the playground.
+収穫[しゅうかく] の 日[ひ] 、 号令[ごうれい] を かける まで も なく 、 教室[きょうしつ] に 小[ちい]さな 「 いただきます 」 が 広[ひろ]がった と いう 。|On harvest day, we are told, without anyone giving the word, a small itadakimasu spread through the classroom.
+?2 要望[ようぼう] を 出[だ]した 人[ひと] の 理屈[りくつ] は どれ です か 。 | お金[かね] を 払[はら]って いる から 礼[れい] は 不要[ふよう] だ | 言葉[ことば] が 難[むずか]しすぎる | 給食[きゅうしょく] が おいしくない
+?6 筆者[ひっしゃ] は 、 言葉[ことば] を 強制[きょうせい] する こと を どう 考[かんが]えて います か 。 | 感謝[かんしゃ] で は なくなる | 必要[ひつよう] な 教育[きょういく] だ | 昔[むかし] の 習慣[しゅうかん] だ
+?8 収穫[しゅうかく] の 日[ひ] に 何[なに] が 起[お]こりました か 。 | 児童[じどう] が 自分[じぶん] から 言[い]った | 先生[せんせい] が 大[おお]きな 声[こえ] で 言[い]わせた | だれ も 食[た]べなかった
+* 感謝[かんしゃ] の 言葉[ことば] は 、 教[おし]える べき もの だ と 思[おも]います か 。|Do you think words of thanks should be taught?
++ 形[かたち] から 入[はい]って こそ 、 心[こころ] も 育[そだ]つ の で は ない でしょう か 。|Perhaps it's by starting with the form that the feeling grows, too.
++ 大人[おとな] が 自然[しぜん] に 言[い]って いれば 、 教[おし]える まで も ない と 思[おも]います 。|If adults say it naturally, I don't think there's any need to teach it.
++ 強[し]いられた 言葉[ことば] に は 、 意味[いみ] が ない と 考[かんが]えます 。|I believe words that are forced have no meaning.
+~ Editorials use である, and rhetorical questions such as 〜だろうか. Nobody is being asked. The writer is about to answer.
+
+@ w-n1-trains | N1 | Trains | Column | 終電[しゅうでん] の 効用[こうよう]|In praise of the last train | train-in | ゲンさん
+終電[しゅうでん] を 三十分[さんじゅっぷん] 繰[く]り上[あ]げる と いう 方針[ほうしん] が 示[しめ]された とき 、 異論[いろん] が 噴出[ふんしゅつ] する もの と 誰[だれ]もが 身構[みがま]えた 。|When it was announced that the last train would run half an hour earlier, everyone braced for an outcry.
+ところが 、 蓋[ふた] を 開[あ]けて みれば 、 寄[よ]せられた 声[こえ] の 大半[たいはん] は 歓迎[かんげい] だった 。|But when it came to it, most of the responses were welcoming.
+
+「 これ で 、 二次会[にじかい] を 断[ことわ]る 口実[こうじつ] が できた 」 。 身[み] も 蓋[ふた] も ない が 、 本音[ほんね] で あろう 。|"Now I've got an excuse to skip the second party." Blunt, perhaps, but no doubt honest.
+人[ひと] は 、 自[みずか]ら 帰[かえ]る と は 言[い]い出[だ]しにくい 。 時刻表[じこくひょう] と いう 動[うご]かしがたい 権威[けんい] が あって 、 初[はじ]めて 席[せき] を 立[た]てる の で ある 。|It's hard to be the one to say you're going home. Only with the immovable authority of the timetable can we get up from the table.
+
+鉄道員[てつどういん] だった ころ 、 私[わたし] は 終電[しゅうでん] の ホーム に 立[た]つ の が 好[す]き だった 。|In my railway days, I liked being on the platform for the last train.
+名残[なごり] を 惜[お]しむ 恋人[こいびと]たち 、 肩[かた] を 貸[か]し合[あ]う 同僚[どうりょう] 。 終[お]わり が ある から こそ 、 人[ひと] は その 一分[いっぷん] を 慈[いつく]しむ 。|Lovers reluctant to part, colleagues holding each other up. It's because there's an end that people cherish that last minute.
+
+夜[よる] が 無限[むげん] に 続[つづ]く の なら 、 別[わか]れ の 言葉[ことば] は 生[う]まれまい 。|If the night went on for ever, there'd be no words for goodbye.
+早[はや]まった 三十分[さんじゅっぷん] が 、 誰[だれ] か の 眠[ねむ]り に なり 、 また 誰[だれ] か の 「 また 明日[あした] 」 に なる 。 それ も 悪[わる]くない と 、 隠居[いんきょ] の 身[み] は 思[おも]う の で ある 。|That half-hour will become someone's sleep, and someone else's "see you tomorrow". And that, thinks this retired old man, is no bad thing.
+?2 寄[よ]せられた 声[こえ] は どう でした か 。 | 歓迎[かんげい] する 声[こえ] が 多[おお]かった | 反対[はんたい] ばかり だった | ほとんど なかった
+?4 筆者[ひっしゃ] に よれば 、 時刻表[じこくひょう] は どんな 役[やく] に 立[た]ちます か 。 | 帰[かえ]る 理由[りゆう] を くれる | 人[ひと] を 急[いそ]がせる | 駅員[えきいん] を 助[たす]ける
+?6 なぜ 人[ひと] は 最後[さいご] の 一分[いっぷん] を 大切[たいせつ] に します か 。 | 終[お]わり が ある から | 電車[でんしゃ] が 空[す]いて いる から | ホーム が 静[しず]か だ から
+* 楽[たの]しい 集[あつ]まり から 、 どう やって 先[さき] に 帰[かえ]ります か 。|How do you leave a good party early?
++ 「 明日[あした] が 早[はや]い ので 」 と 言[い]って 、 さっと 席[せき] を 立[た]ちます 。|I say, "I've got an early start," and get up quickly.
++ なかなか 言[い]い出[だ]せず 、 結局[けっきょく] 最後[さいご] まで 残[のこ]って しまいます 。|I can never bring myself to say it, and I end up staying to the end.
++ 最初[さいしょ] に 、 帰[かえ]る 時間[じかん] を 伝[つた]えて おきます 。|I tell people at the start what time I'm leaving.
+
+@ w-n1-seasons | N1 | Seasons | Essay | 暦[こよみ] と いう 発明[はつめい]|The invention of the calendar | shrine-room | 森
+立秋[りっしゅう] は 、 八月[はちがつ] の 初[はじ]め に 訪[おとず]れる 。 暑[あつ]さ の 盛[さか]り に 「 秋[あき] が 立[た]つ 」 と は 、 何[なん] の 冗談[じょうだん] か と 思[おも]う 向[む]き も あろう 。|The first day of autumn comes at the beginning of August. Some will wonder what sort of joke it is to declare autumn at the height of the heat.
+二十四節気[にじゅうしせっき] は 、 太陽[たいよう] の 動[うご]き に 基[もと]づき 、 一年[いちねん] を 二十四[にじゅうし] に 分[わ]けた もの だ 。 実感[じっかん] と の ずれ は 、 かねて 指摘[してき] されて きた 。|The twenty-four solar terms divide the year according to the movement of the sun. It has long been pointed out that they don't match how things feel.
+
+だが 、 私[わたし] は この ずれ を こよなく 愛[あい]する 。|Yet I love that mismatch beyond measure.
+立秋[りっしゅう] と 聞[き]けば 、 人[ひと] は 風[かぜ] の 中[なか] に 秋[あき] を 探[さが]し始[はじ]める 。 夕暮[ゆうぐ]れ の 雲[くも] の 高[たか]さ 、 虫[むし] の 声[こえ] の わずか な 変化[へんか] 。|Hearing that it is the first day of autumn, people begin to look for it in the wind: how high the clouds stand at dusk, the faintest change in the song of the insects.
+暦[こよみ] は 、 季節[きせつ] を 知[し]らせる の で は ない 。 季節[きせつ] に 耳[みみ] を 澄[す]ませよ 、 と 促[うなが]して いる の で ある 。|The calendar doesn't tell us the season. It urges us to listen for it.
+
+温度計[おんどけい] は 正確[せいかく] だ が 、 予感[よかん] と いう もの を 持[も]ち合[あ]わせて いない 。|A thermometer is accurate, but it has no sense of what's coming.
+兆[きざ]し を 兆[きざ]し と して 受[う]け取[と]る 力[ちから] は 、 人[ひと] の 側[がわ] に しか ない 。|The power to take a sign as a sign lies only with us.
+
+今宵[こよい] 、 窓[まど] を 開[あ]けて みて いただきたい 。 猛暑[もうしょ] の 底[そこ] に 、 かすか な 秋[あき] が 息[いき] を ひそめて いる はず だ 。|Tonight, do try opening a window. Somewhere beneath the fierce heat, a faint autumn should be holding its breath.
+?2 二十四節気[にじゅうしせっき] は 何[なに] に 基[もと]づいて います か 。 | 太陽[たいよう] の 動[うご]き | 月[つき] の 形[かたち] | 気温[きおん] の 記録[きろく]
+?5 筆者[ひっしゃ] に とって 、 暦[こよみ] は どんな もの です か 。 | 季節[きせつ] に 注意[ちゅうい] を 向[む]けさせる もの | 正確[せいかく] な 天気[てんき] の 予報[よほう] | もう 要[い]らない 古[ふる]い もの
+?6 温度計[おんどけい] に ない もの は 何[なん] だ と 言[い]って います か 。 | 予感[よかん] | 数字[すうじ] | 正確[せいかく]さ
+* 季節[きせつ] の 変[か]わり目[め] を 、 何[なに] で 感[かん]じます か 。|What tells you that the season is changing?
++ 朝[あさ] の 空気[くうき] の 匂[にお]い で 、 ふと 気[き]づきます 。|I suddenly notice it in the smell of the morning air.
++ 店先[みせさき] に 並[なら]ぶ 果物[くだもの] を 見[み]て 、 実感[じっかん] します 。|It comes home to me when I see what fruit is outside the shops.
++ 恥[は]ずかしながら 、 カレンダー を 見[み]る まで 気[き]づきません 。|I'm ashamed to say I don't notice until I look at the calendar.
+
+@ w-n1-animals | N1 | Animals | Society | 熊[くま] と の 境界[きょうかい]線[せん]|The line between us and the bears | park-room | アオイ
+人里[ひとざと] へ の 熊[くま] の 出没[しゅつぼつ] が 、 後[あと] を 絶[た]たない 。|Bears keep on appearing in places where people live.
+山[やま] の 実[み]り が 乏[とぼ]しかった こと が 一因[いちいん] と される が 、 それ だけ で は 説明[せつめい] が つかない 、 と 専門家[せんもんか] は 口[くち] を そろえる 。|A poor crop of nuts in the mountains is thought to be one cause, but experts all agree that it doesn't explain everything.
+
+着目[ちゃくもく] すべき は 、 「 里山[さとやま] 」 の 衰退[すいたい] で ある 。|What we should look at is the decline of the satoyama.
+かつて 、 集落[しゅうらく] と 奥山[おくやま] の 間[あいだ] に は 、 人[ひと] が 薪[たきぎ] を 拾[ひろ]い 、 草[くさ] を 刈[か]る 明[あか]るい 林[はやし] が 広[ひろ]がって いた 。|Between the villages and the deep mountains there used to be bright, open woods, where people gathered firewood and cut the grass.
+見通[みとお]し の よい その 一帯[いったい] が 、 期[き]せず して 緩衝[かんしょう] 地帯[ちたい] の 役割[やくわり] を 果[は]たして いた の だ 。|That open belt, without anyone intending it, served as a buffer zone.
+
+過疎化[かそか] に 伴[ともな]い 、 林[はやし] は 荒[あ]れ 、 藪[やぶ] が 軒先[のきさき] まで 迫[せま]った 。 熊[くま] に して みれば 、 境界[きょうかい]線[せん] は とうに 消[き]えて いる の で ある 。|As people left, the woods ran wild and the thickets crept up to the eaves. As far as the bears are concerned, the line disappeared long ago.
+
+ある 村[むら] で は 、 住民[じゅうみん] 総出[そうで] で 藪[やぶ] を 刈[か]り 、 柿[かき] の 実[み] を 早[はや]め に 収穫[しゅうかく] した 。 以来[いらい] 、 出没[しゅつぼつ] は 激減[げきげん] した と いう 。|In one village, everyone turned out to clear the thickets and picked the persimmons early. Since then, sightings are said to have dropped sharply.
+駆除[くじょ] の 是非[ぜひ] を 論[ろん]じる の も 結構[けっこう] だ が 、 線[せん] を 引[ひ]き直[なお]す 手間[てま] を 惜[お]しんで は 、 堂々巡[どうどうめぐ]り に 終[お]わりかねない 。|By all means let us debate the rights and wrongs of culling. But if we grudge the work of redrawing the line, we may end up going round in circles.
+?5 「 里山[さとやま] 」 は 、 どんな 役割[やくわり] を して いました か 。 | 人[ひと] と 熊[くま] の 間[あいだ] を 分[わ]ける | 熊[くま] の 食[た]べ物[もの] を 増[ふ]やす | 人[ひと] が 住[す]む 場所[ばしょ] を 作[つく]る
+?7 村[むら] の 人[ひと] は 何[なに] を しました か 。 | 藪[やぶ] を 刈[か]って 、 柿[かき] を 早[はや]く 取[と]った | 熊[くま] を 山[やま] に 運[はこ]んだ | 家[いえ] を 山[やま] から 離[はな]した
+?8 筆者[ひっしゃ] の 主張[しゅちょう] に 最[もっと]も 近[ちか]い の は どれ です か 。 | 境界[きょうかい] を 作[つく]り直[なお]す 努力[どりょく] が 必要[ひつよう] だ | 駆除[くじょ] さえ すれば 解決[かいけつ] する | 何[なに] も できる こと は ない
+* 野生[やせい] の 動物[どうぶつ] と 人[ひと] は 、 どう 共存[きょうぞん] すべき でしょう か 。|How should people and wild animals live alongside each other?
++ 互[たが]い の 領域[りょういき] を 尊重[そんちょう] すべき だ と 考[かんが]えます 。|I believe we should respect each other's territory.
++ 地域[ちいき] だけ に 負担[ふたん] を 強[し]いる の は 、 公平[こうへい] で は ありません 。|It isn't fair to put the whole burden on the local people.
++ 一概[いちがい] に は 言[い]えません が 、 まず 実態[じったい] を 知[し]る こと が 先決[せんけつ] です 。|You can't generalise, but the first thing is to find out what's really happening.
+
+@ w-n1-work | N1 | Work | Business | 「 後継者[こうけいしゃ] 求[もと]む 」 豆腐屋[とうふや] の 賭[か]け|A tofu maker's gamble | supa-in | 高橋
+創業[そうぎょう] 百二十年[ひゃくにじゅうねん] の 豆腐店[とうふてん] が 、 店先[みせさき] に 一枚[いちまい] の 紙[かみ] を 貼[は]り出[だ]した 。 「 後継者[こうけいしゃ] 求[もと]む 。 経験[けいけん] 不問[ふもん] 。 ただし 、 朝[あさ] 三時[さんじ] に 起[お]きられる 者[もの] に 限[かぎ]る 」 。|A tofu shop founded 120 years ago put up a notice outside. "Successor wanted. No experience needed. Must be able to get up at three in the morning."
+四代目[よんだいめ] の 店主[てんしゅ] に は 子[こ] が おらず 、 黒字[くろじ] で ありながら 廃業[はいぎょう] を 余儀[よぎ]なく される ところ だった 。|The fourth-generation owner has no children, and was about to be forced to close a shop that still made a profit.
+
+こう した 「 黒字[くろじ] 廃業[はいぎょう] 」 は 、 決[けっ]して 珍[めずら]しい 話[はなし] で は ない 。|Profitable businesses closing like this are by no means rare.
+技術[ぎじゅつ] も 顧客[こきゃく] も ある 。 欠[か]けて いる の は 、 継[つ]ぐ 人間[にんげん] だけ だ 。|They have the skills, and they have the customers. All they lack is someone to take over.
+
+応募[おうぼ] は 、 予想[よそう] に 反[はん]して 二十七件[にじゅうななけん] に 上[のぼ]った 。|Contrary to expectations, there were twenty-seven applications.
+選[えら]ばれた の は 、 元[もと] 銀行員[ぎんこういん] の 女性[じょせい] で ある 。 面接[めんせつ] で 志望[しぼう] 動機[どうき] を 問[と]われ 、 「 数字[すうじ] は 手[て] で 触[さわ]れません から 」 と 答[こた]えた と いう 。|The person chosen was a former bank employee. Asked at the interview why she wanted the job, she is said to have answered, "Because you can't touch numbers."
+
+修業[しゅぎょう] を 始[はじ]めて 一年[いちねん] 。 水加減[みずかげん] 一[ひと]つ とって も 、 季節[きせつ] ごと に 正解[せいかい] が 違[ちが]う 。|That was a year ago. Even something like the amount of water has a different right answer in every season.
+「 まだ 、 私[わたし] の 豆腐[とうふ] と は 呼[よ]べません 」 と 本人[ほんにん] は 控[ひか]えめ だ が 、 店主[てんしゅ] の 評[ひょう] は 簡潔[かんけつ] だった 。 「 先代[せんだい] の 味[あじ] が する 」 。|"I can't call it my tofu yet," she says modestly. The owner's verdict was brief: "It tastes like my father's."
+?2 店[みせ] は なぜ なくなる ところ でした か 。 | 継[つ]ぐ 人[ひと] が いなかった から | 利益[りえき] が 出[で]なかった から | 客[きゃく] が 減[へ]った から
+?6 選[えら]ばれた 人[ひと] の 前[まえ] の 仕事[しごと] は 何[なん] でした か 。 | 銀行員[ぎんこういん] | 料理人[りょうりにん] | 教師[きょうし]
+?8 店主[てんしゅ] の 言葉[ことば] は 、 何[なに] を 表[あらわ]して います か 。 | 味[あじ] が きちんと 受[う]け継[つ]がれた こと | 味[あじ] が 古[ふる]い こと | もっと 練習[れんしゅう] が 必要[ひつよう] な こと
+* 安定[あんてい] した 仕事[しごと] を 辞[や]めて 、 新[あたら]しい 道[みち] に 進[すす]む こと を どう 思[おも]います か 。|What do you think of leaving a secure job for something new?
++ 後悔[こうかい] しない ため に も 、 挑戦[ちょうせん] すべき だ と 思[おも]います 。|I think you should go for it, if only so as not to have regrets.
++ 家族[かぞく] の 生活[せいかつ] を 考[かんが]える と 、 そう 簡単[かんたん] に は 踏[ふ]み切[き]れません 。|When I think of my family's livelihood, it's not a step I could take so easily.
++ 準備[じゅんび] さえ 怠[おこた]らなければ 、 無謀[むぼう] と は 言[い]えない でしょう 。|As long as you prepare properly, you can't call it reckless.
+
+@ w-n1-tech | N1 | Technology | Opinion | 忘[わす]れられる 権利[けんり]|The right to be forgotten | koban-room | 佐藤
+十代[じゅうだい] の 軽率[けいそつ] な 投稿[とうこう] が 、 十年後[じゅうねんご] の 就職[しゅうしょく] を 阻[はば]む 。 もはや 絵空事[えそらごと] で は ない 。|A thoughtless post in your teens gets in the way of a job ten years later. That's no longer far-fetched.
+ひとたび 網[あみ] の 上[うえ] に 放[はな]たれた 言葉[ことば] は 、 本人[ほんにん] が 忘[わす]れて も 、 検索[けんさく] 一[ひと]つ で よみがえる 。|Once words have been released on to the net, they come back to life with a single search, even if the person who wrote them has forgotten.
+
+「 忘[わす]れられる 権利[けんり] 」 は 、 こう した 事態[じたい] を 受[う]けて 唱[とな]えられる ように なった 。|It was in response to this that people began to call for a "right to be forgotten".
+古[ふる]く なった 個人[こじん] 情報[じょうほう] の 削除[さくじょ] を 、 検索[けんさく] 事業者[じぎょうしゃ] に 求[もと]める 権利[けんり] で ある 。|It is the right to ask search companies to remove personal information that's out of date.
+
+無論[むろん] 、 異論[いろん] も ある 。 政治家[せいじか] の 汚職[おしょく] まで もが 「 過去[かこ] の こと 」 と して 消[け]されて は 、 社会[しゃかい] の 記憶[きおく] が 損[そこ]なわれる 。|There are objections, of course. If even a politician's corruption could be wiped away as "in the past", society's memory would suffer.
+知[し]る 権利[けんり] と 忘[わす]れられる 権利[けんり] は 、 いわば 一枚[いちまい] の 硬貨[こうか] の 裏表[うらおもて] だ 。|The right to know and the right to be forgotten are, so to speak, two sides of one coin.
+
+かつて は 、 時間[じかん] が その 調停[ちょうてい] を 担[にな]って いた 。 新聞[しんぶん] は 黄[き]ばみ 、 噂[うわさ] は 七十五日[しちじゅうごにち] で 絶[た]えた 。|Time used to settle the matter between them. Newspapers yellowed, and a rumour, as the saying goes, lasted seventy-five days.
+忘[わす]れる こと を 忘[わす]れた 社会[しゃかい] に 、 我々[われわれ] は 初[はじ]めて 生[い]きて いる 。 赦[ゆる]し の 仕組[しく]み を 、 今度[こんど] は 人[ひと] の 手[て] で 設計[せっけい] せねば ならない 。|We are the first to live in a society that has forgotten how to forget. This time, it's we who must design a way to forgive.
+?4 「 忘[わす]れられる 権利[けんり] 」 と は 何[なん] です か 。 | 古[ふる]い 情報[じょうほう] を 消[け]す よう 求[もと]める 権利[けんり] | 名前[なまえ] を 変[か]える 権利[けんり] | 新聞[しんぶん] を 読[よ]まない 権利[けんり]
+?5 どんな 反対[はんたい] 意見[いけん] が あります か 。 | 社会[しゃかい] に 必要[ひつよう] な 記録[きろく] まで 消[き]える | 費用[ひよう] が かかりすぎる | 若者[わかもの] が 困[こま]る
+?7 昔[むかし] は 何[なに] が 問題[もんだい] を 解決[かいけつ] して いました か 。 | 時間[じかん] | 新聞[しんぶん] | 裁判所[さいばんしょ]
+* 若[わか]い ころ の 失敗[しっぱい] は 、 記録[きろく] に 残[のこ]すべき でしょう か 。|Should the mistakes of youth stay on record?
++ 未成年[みせいねん] の うち の こと は 、 消[け]せる ように すべき だ と 思[おも]います 。|I think it should be possible to delete things from before you were an adult.
++ 内容[ないよう] に よる でしょう 。 一律[いちりつ] に は 決[き]められません 。|It depends on what it was. You can't have one rule for everything.
++ 残[のこ]る と 分[わ]かって いれば こそ 、 慎重[しんちょう] に なる の だ と 思[おも]います 。|I think it's because people know it'll stay that they're careful.
+
+@ w-n1-town | N1 | Our town | Report | 図書館[としょかん] に 本[ほん] は 要[い]る か|Does a library need books? | hall-room | アオイ
+老朽化[ろうきゅうか] した 市立[しりつ] 図書館[としょかん] の 建[た]て替[か]え を めぐり 、 住民[じゅうみん] 説明会[せつめいかい] が 紛糾[ふんきゅう] して いる 。|Public meetings about rebuilding the ageing town library have become heated.
+市[し] が 示[しめ]した 案[あん] は 、 蔵書[ぞうしょ] を 三分[さんぶん] の 一[いち] に 減[へ]らし 、 空[あ]いた 空間[くうかん] を カフェ や 会議室[かいぎしつ] に 充[あ]てる と いう もの だ 。|The council's plan would cut the collection to a third and use the space for a café and meeting rooms.
+
+市[し] の 担当者[たんとうしゃ] は 、 「 貸[か]し出[だ]し の 八割[はちわり] は 、 全体[ぜんたい] の 二割[にわり] の 本[ほん] に 集中[しゅうちゅう] して いる 」 と 、 数字[すうじ] を 盾[たて] に 理解[りかい] を 求[もと]めた 。|"Eighty per cent of loans come from twenty per cent of the books," said an official, using the figures as a shield.
+
+%% 図書館[としょかん] に 求[もと]める もの|What people want from the library | %
+% 豊富[ほうふ] な 蔵書[ぞうしょ] | A wide range of books | 46
+% 静[しず]か な 席[せき] | Quiet places to sit | 31
+% 交流[こうりゅう] の 場[ば] | Somewhere to meet | 23
+
+これ に 対[たい]し 、 会場[かいじょう] の 後方[こうほう] から 、 一人[ひとり] の 高校生[こうこうせい] が 手[て] を 挙[あ]げた 。|At this, a high school student at the back raised a hand.
+「 誰[だれ] に も 借[か]りられない 本[ほん] は 、 無駄[むだ] な の です か 。 私[わたし] は 、 三十年間[さんじゅうねんかん] 誰[だれ] も 借[か]りて いなかった 本[ほん] に 、 救[すく]われた こと が あります 」 。|"Is a book that nobody borrows a waste? I was once saved by a book nobody had borrowed for thirty years."
+会場[かいじょう] は 水[みず] を 打[う]った ように 静[しず]まり 、 やがて 拍手[はくしゅ] が 起[お]こった 。|You could have heard a pin drop. Then the applause began.
+
+効率[こうりつ] で 測[はか]れば 、 その 一冊[いっさつ] は 真[ま]っ先[さき] に 処分[しょぶん] の 対象[たいしょう] と なった に 違[ちが]いない 。|Measured by efficiency, that one book would surely have been the first to go.
+いつ 現[あらわ]れる と も 知[し]れない 一人[ひとり] の ため に 、 棚[たな] を 空[あ]けて 待[ま]つ 。 図書館[としょかん] と は 、 本来[ほんらい] そう いう 気[き] の 長[なが]い 装置[そうち] で は なかった か 。|To keep a place on the shelf for one reader who may turn up who knows when: wasn't a library always meant to be just such a patient machine?
+?2 市[し] の 案[あん] は どれ です か 。 | 本[ほん] を 減[へ]らして カフェ を 作[つく]る | 図書館[としょかん] を なくす | 本[ほん] を 三倍[さんばい] に する
+?5 高校生[こうこうせい] は 何[なに] を 伝[つた]えました か 。 | 借[か]りられない 本[ほん] に も 価値[かち] が ある | 新[あたら]しい 本[ほん] が ほしい | カフェ に 賛成[さんせい] だ
+?8 筆者[ひっしゃ] は 図書館[としょかん] を 何[なに] に たとえて います か 。 | 気[き] の 長[なが]い 装置[そうち] | 静[しず]か な 海[うみ] | 古[ふる]い 友人[ゆうじん]
+* 公共[こうきょう] の 施設[しせつ] は 、 効率[こうりつ] で 判断[はんだん] すべき でしょう か 。|Should public facilities be judged on efficiency?
++ 税金[ぜいきん] で 運営[うんえい] する 以上[いじょう] 、 ある 程度[ていど] は やむを得[え]ない と 思[おも]います 。|Since they're run on taxes, I think it can't be helped to some extent.
++ 効率[こうりつ] だけ で は 測[はか]れない 価値[かち] が ある はず です 。|There must be value that efficiency alone can't measure.
++ 利用者[りようしゃ] の 声[こえ] を 聞[き]いた 上[うえ] で 、 決[き]める べき で は ない でしょう か 。|Shouldn't it be decided after listening to the people who use them?
+
+@ w-n1-language | N1 | Language | Essay | 乱[みだ]れ か 、 変化[へんか] か|Decay, or change? | diner-room | 先生
+「 近頃[ちかごろ] の 若者[わかもの] の 言葉[ことば] は 乱[みだ]れて いる 」 。 この 嘆[なげ]き は 、 どうやら 千年[せんねん] 前[まえ] から ある らしい 。|"Young people today speak so badly." That complaint, it appears, is a thousand years old.
+平安[へいあん] の 昔[むかし] 、 ある 随筆[ずいひつ] に は 既[すで] に 、 言葉[ことば] を 略[りゃく]す 者[もの] へ の 苦言[くげん] が 記[しる]されて いる 。|In Heian times, one essay already grumbled about people who cut their words short.
+
+「 ら 抜[ぬ]き 言葉[ことば] 」 も 、 しばしば やり玉[だま] に 挙[あ]げられる 。 「 見[み]られる 」 を 「 見[み]れる 」 と 言[い]う 、 あれ で ある 。|So-called "ra-dropping" often comes under attack, too: saying mireru for mirareru.
+しかし 、 言語学[げんごがく] の 見地[けんち] から すれば 、 これ は 極[きわ]めて 合理的[ごうりてき] な 変化[へんか] だ と いう 。|From a linguistic point of view, however, it's said to be a perfectly rational change.
+「 見[み]られる 」 に は 可能[かのう] 、 受[う]け身[み] 、 尊敬[そんけい] の 三役[さんやく] が 課[か]されて いる 。 可能[かのう] だけ を 独立[どくりつ] させれば 、 誤解[ごかい] の 余地[よち] は 減[へ]る 。|Mirareru has three jobs: "can see", "be seen", and a respectful "see". Give "can" a form of its own, and there's less room for misunderstanding.
+
+もっとも 、 理屈[りくつ] が 通[とお]る から と いって 、 面接[めんせつ] の 席[せき] で 使[つか]って よい こと に は ならない 。|Of course, the fact that it's logical doesn't make it all right at a job interview.
+言葉[ことば] は 衣服[いふく] に 似[に]て いる 。 正[ただ]しい か 否[いな] か で は なく 、 場[ば] に 合[あ]う か 否[いな] か が 問[と]われる の だ 。|Words are like clothes. The question isn't whether they're correct, but whether they suit the occasion.
+
+今日[こんにち] の 「 乱[みだ]れ 」 は 、 明日[あす] の 「 規範[きはん] 」 かもしれない 。 そう 思[おも]えば 、 電車[でんしゃ] で 耳[みみ] に する 若者[わかもの] の 会話[かいわ] も 、 未来[みらい] から の 便[たよ]り の よう に 聞[き]こえて くる 。|Today's "decay" may be tomorrow's rule. Think of it that way, and the young people chatting on the train begin to sound like a letter from the future.
+?5 「 ら 抜[ぬ]き 言葉[ことば] 」 は 、 なぜ 合理的[ごうりてき] だ と 言[い]われて います か 。 | 意味[いみ] が 分[わ]かりやすく なる から | 短[みじか]くて 書[か]きやすい から | 昔[むかし] から ある から
+?7 筆者[ひっしゃ] は 言葉[ことば] を 何[なに] に たとえて います か 。 | 服[ふく] | 川[かわ] | 料理[りょうり]
+?8 筆者[ひっしゃ] の 態度[たいど] に 最[もっと]も 近[ちか]い の は どれ です か 。 | 変化[へんか] を 温[あたた]かく 見[み]て いる | 若者[わかもの] を 厳[きび]しく 責[せ]めて いる | 昔[むかし] の 言葉[ことば] に 戻[もど]したい
+* 言葉[ことば] の 変化[へんか] を 、 どう 受[う]け止[と]めて います か 。|How do you feel about language changing?
++ 通[つう]じる 限[かぎ]り 、 変[か]わって いく の は 自然[しぜん] な こと です 。|As long as we understand each other, change is only natural.
++ 美[うつく]しい 表現[ひょうげん] が 失[うしな]われる の は 、 正直[しょうじき] 惜[お]しい です 。|Honestly, I think it's a pity when beautiful expressions are lost.
++ 学[まな]ぶ 身[み] と して は 、 どちら も 知[し]って おく ほか ありません 。|As a learner, I've no choice but to know both.

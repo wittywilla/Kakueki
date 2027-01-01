@@ -12,12 +12,16 @@ import { effectsWanted, setEffects, sfx } from './sound.js';
 import { startReview, startLesson, stationState, nextStop, teach } from './learn.js';
 import { gamesPage } from './games.js';
 import { testsPage, scriptSetup, examSetup } from './exam.js';
+import { playTalk } from './talks.js';
+import { playRadio } from './radio.js';
+import { playNews } from './news.js';
+import { playBrief } from './briefs.js';
 import { libraryPage, reader, readable, rank } from './read.js';
 import { progressPage } from './progress.js';
 import { mike } from './mascot.js';
 import { icCard, cardPage, tapIn, tapped, gap, goalRing, streak } from './card.js';
 import { MILESTONES } from './shop.js';
-import { choicesAt } from './stops.js';
+import { choicesAt, moreAt } from './stops.js';
 import { playStopGame } from './stopgames.js';
 import { courseNotice, courseSettings, placement } from './course.js';
 import { toHira, normKana } from './kana.js';
@@ -63,7 +67,8 @@ function station(id) {
   const st = S.content.stations.find(s => s.id === id); if (!st) return void (location.hash = '#/');
   const page = shell(''), x = stationState(st); page.dataset.line = st.line;
   const list = h('ul.items', st.items.map(i => S.items.get(i)).map(i => h('li', h('button', { onclick: () => sheet(face(i), teach(i)) }, h('span', { lang: 'ja' }, face(i)), h('span.muted', i.en || i.romaji), h('span', { class: 'mem ' + mem(i.id), 'aria-label': MEM[mem(i.id)] })))));
-  fill(page, h('a.backlink', { href: '#/' }, 'Map'), h('h1.vh', st.name), sign(st), h('div.stack.lessons', st.lessons.map((ids, n) => { const left = ids.filter(i => !card(i)).length; return h('button.btn.wide' + (left && st.lessons.slice(0, n).every(l => l.every(i => card(i))) ? '.main' : ''), { onclick: () => startLesson(st.id, n) }, `Lesson ${n + 1}`, h('small', left ? `${left} new` : 'Practise again')); })), h('section', { 'aria-label': 'Things to do at this stop' }, h('h2', 'Things to do here'), ['Read', 'Interact', 'Play'].map(t => h('div', h('h3', t), h('div.tiles', choicesAt(S.content, st, rank).filter(c => c.type === t).map(c => h('a.tile', { href: c.href }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, c.jp), h('span', h('strong', c.name), h('span', c.about), (c.id.startsWith('j:') ? S.data.journeys[c.id.slice(2)] : S.data.scenes?.[c.id.slice(2)]) && h('small', 'Done before')))))))), h('h2', 'On this stop'), h('p.muted.memkey', h('span', h('i.mem.new'), 'Not studied'), h('span', h('i.mem.weak'), 'Needs review'), h('span', h('i.mem.ok'), 'Learned'), h('span', h('i.mem.strong'), 'Strong')), list,
+  const here = choicesAt(S.content, st, rank), more = moreAt(S.content, st, here);
+  fill(page, h('a.backlink', { href: '#/' }, 'Map'), h('h1.vh', st.name), sign(st), h('div.stack.lessons', st.lessons.map((ids, n) => { const left = ids.filter(i => !card(i)).length; return h('button.btn.wide' + (left && st.lessons.slice(0, n).every(l => l.every(i => card(i))) ? '.main' : ''), { onclick: () => startLesson(st.id, n) }, `Lesson ${n + 1}`, h('small', left ? `${left} new` : 'Practise again')); })), h('section', { 'aria-label': 'Things to do at this stop' }, h('h2', 'Things to do here'), ['Read', 'Interact', 'Play'].map(t => h('div', h('h3', t), h('div.tiles', here.filter(c => c.type === t).map(c => h('a.tile', { href: c.href }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, c.jp), h('span', h('strong', c.name), h('span', c.about), (c.id.startsWith('j:') ? S.data.journeys[c.id.slice(2)] : S.data.scenes?.[c.id.slice(2)]) && h('small', 'Done before')))))))), more.length > 0 && h('section.again', h('h2', 'Meet these words again'), h('p.muted', 'This stop\'s words in other places. A different sentence each time is what makes them stick.'), h('div.tiles', more.map(c => h('a.tile', { href: c.href }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, c.jp), h('span', h('strong', c.name), h('span', c.about), h('span.uses', { lang: 'ja' }, c.words.join('・')), S.data.scenes?.[c.id.slice(2)] && h('small', 'Done before')))))), h('h2', 'On this stop'), h('p.muted.memkey', h('span', h('i.mem.new'), 'Not studied'), h('span', h('i.mem.weak'), 'Needs review'), h('span', h('i.mem.ok'), 'Learned'), h('span', h('i.mem.strong'), 'Strong')), list,
     x.n < x.total && h('button.btn.quiet.wide', { onclick: async () => { if (!confirm('Mark everything at this stop as known? We\'ll still quiz you on it over the next few weeks, just to be sure.')) return; try { await api('known', { items: st.items }); await loadAll(); station(id); } catch (e) { toast(e.message); } } }, 'I know all of this already'));
 }
 const MEM = { new: 'Not studied', weak: 'Needs review', ok: 'Learned', strong: 'Strong' };
@@ -88,7 +93,7 @@ function settings() {
 function route() {
   if (!S.user) return; hush(); document.body.classList.remove('playing'); const [, a = '', b, c] = location.hash.split('/'); delete $app().dataset.line;
   if (a === '') home(); else if (a === 'games') gamesPage(shell('games')); else if (a === 'library') libraryPage(shell('library'), b || 'stories'); else if (a === 'read') reader(b); else if (a === 'tests') testsPage(shell('tests'));
-  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') progressPage(shell('progress')); else if (a === 'station') station(b); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
+  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'talk') playTalk(b); else if (a === 'radio') playRadio(b); else if (a === 'news') playNews(b); else if (a === 'brief') playBrief(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') progressPage(shell('progress')); else if (a === 'station') station(b); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
   scrollTo(0, 0); document.querySelector('.page')?.focus({ preventScroll: true });
   // The AI plate on the map leads straight to the full notice. Parts of Settings load late and push it down, so it's kept in view until the page settles or the reader moves.
   if (a === 'settings' && b === 'ai') {
