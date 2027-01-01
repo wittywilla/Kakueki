@@ -63,7 +63,7 @@ Close the old app first. It's only ever read, never changed.
 |---|---|
 | `.deb`, `.rpm`, Arch, Flatpak | the first start copies your progress from `~/.config/Kakueki` |
 | AppImage | it only looks beside itself. Put it where the old portable version was, next to `Kakueki Data`. Progress from an installed version doesn't come over by itself |
-| Snap | it can't see the old folder. Make a backup in the old app, then use Restore on the owner's page of the new one. **Untested**, and Restore has to be finished first |
+| Snap | it can't see the old folder. Download a backup from the old app, and open the new one once. Copy the backup into `~/snap/kakueki/common/data/app.kakueki.desktop/data/backups`, then choose Restore on the owner's page. **Untested** |
 
 ## What each package may do
 
@@ -100,6 +100,10 @@ Tauri's own was 130 MB, because it takes in every sound plugin the building comp
 - It uses the system's list of trusted certificates, in the places where Debian, Fedora and openSUSE keep it.
 - It has the parts for typing Japanese with IBus and Fcitx 5.
 - It doesn't work on Alpine or NixOS, which don't have the usual C library in the usual place.
+
+## Recording for "Say this"
+
+WebKitGTK can only record with a plugin called `transcode`, from GStreamer's "bad" set. On a clean Ubuntu 22.04 without it, the app said that recording isn't supported. The `.deb`, `.rpm` and Arch packages ask for that set, and GNOME's parts for Flatpak include it. GNOME's parts for Snap don't, so the snap carries the two plugins it needs, and so does the AppImage. The tests record from a pretend microphone in every kind.
 
 ## Japanese letters
 

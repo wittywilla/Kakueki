@@ -56,6 +56,7 @@ License: ${a.licence.replaceAll(' AND ', ' and ')}
 }
 
 function rpm() {
+  // The "bad" plugins are for recording: without them WebKitGTK says it has no MediaRecorder.
   // rpm adds the libraries by looking at the program. GStreamer's parts are asked for by what they do, because Fedora and openSUSE use different package names but the same words for these.
   const does = ['decoder-audio/mpeg)(mpegversion=1)(layer=3', 'element-scaletempo', 'element-opusenc', 'element-webmmux', 'element-pulsesink', 'element-pulsesrc'].map(x => `gstreamer1(${x})()(64bit)`);
   const paths = [`/usr/bin/${a.crate}`, `"/usr/lib/${a.product}"`, `/usr/share/applications/${a.id}.desktop`, `/usr/share/metainfo/${a.id}.metainfo.xml`, `/usr/share/icons/hicolor/*/apps/${a.id}.png`, `/usr/share/doc/${a.crate}`];
@@ -132,6 +133,7 @@ function snap() {
   // The lock stands in for the D-Bus name that other packages use to show the open window. In a snap, that name would need the store's approval.
   mkdirSync(join(work, 'snap'), { recursive: true }); mkdirSync(join(files, 'snap-bin')); writeFileSync(join(files, 'snap-bin/start'), `#!/bin/sh
 export XDG_DATA_HOME="$SNAP_USER_COMMON/data" KAKUEKI_PACKAGE=snap
+export GST_PLUGIN_PATH="$SNAP/usr/lib/${ARCH[o.arch].triplet}/gstreamer-1.0\${GST_PLUGIN_PATH:+:$GST_PLUGIN_PATH}"
 mkdir -p "$XDG_DATA_HOME"
 exec 9>"$SNAP_USER_COMMON/open.lock"
 flock -n 9 || { echo "${a.product} is already open." >&2; exit 0; }
@@ -171,6 +173,16 @@ parts:
   ${a.crate}:
     plugin: dump
     source: files
+  # WebKitGTK can't record without these, and GNOME's shared snap doesn't have them. Only these files are kept, not the whole package.
+  recording:
+    plugin: nil
+    stage-packages: [gstreamer1.0-plugins-bad]
+    stage:
+      - usr/lib/*/gstreamer-1.0/libgsttranscode.so
+      - usr/lib/*/gstreamer-1.0/libgstopusparse.so
+      - usr/lib/*/libgsttranscoder-1.0.so*
+      - usr/share/doc/gstreamer1.0-plugins-bad/copyright
+      - usr/share/doc/libgstreamer-plugins-bad1.0-0/copyright
 `);
   run('snapcraft', ['pack', '--destructive-mode', '--output', file]);
 }
