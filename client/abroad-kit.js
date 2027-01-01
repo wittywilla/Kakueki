@@ -11,3 +11,20 @@ export function quest(id, icon, title, en, place, parts) {
   return { id, icon, title, en, place, scene: first.room, level: Math.min(...keys.map(k => 6 - +parts[k].level[1])), home: '#/abroad/' + id.slice(2), parts, endings: Object.fromEntries(keys.map(k => [k, parts[k].end])),
     async play(s) { const k = parts[s.theme] ? s.theme : keys.length > 1 ? s.vary(id, keys) : keys[0], p = parts[k]; await s.setup(p.scene, p.room, p.npc); await p.play(s); return k; } };
 }
+
+// A part can also be written as a list of steps, played from top to bottom. Punctuation gets its own spaces here, so lines stay easy to read and write.
+export const sp = t => t.replace(/([、。？！「」（）・：〜※])/g, ' $1 ').replace(/\s+/g, ' ').trim();
+const opt = o => ({ ...o, jp: sp(o.jp) }), pair = l => l.map((x, i) => (i % 2 ? x : sp(x)));
+export const say = (who, jp, en) => s => s.say(who, sp(jp), en);
+export const ask = (q, ...os) => s => s.choose(q, os.map(opt));
+// gap: the sentence has ＿＿ in it, and the first answer is the right one. after: 'English|why'
+export const gap = (q, text, os, after) => s => s.blank(q, sp(text), os.map(sp), sp(os[0]), after);
+// rows: [label, English, right answer, …wrong ones]
+export const fillIn = (prompt, facts, ...rows) => s => form(s, prompt, facts, rows.map(([ja, en, ...os]) => [sp(ja), en, s.shuffle(os.map(sp)), sp(os[0])]));
+export const readIt = (kind, from, title, lines, ...asks) => s => s.letter({ kind, from: from && pair(from), title: pair(title), lines: lines.map(pair), asks: asks.map(([q, os, why]) => [q, os.map(o => (Array.isArray(o) ? pair(o) : [o])), why]) });
+export const order = (prompt, steps, why) => s => s.steps({ prompt, steps: steps.map(pair), why });
+export const hear = (prompt, who, jp, en, answer) => s => s.number({ prompt, line: [who, sp(jp), en], answer });
+// One of several small scenes, so a part isn't the same every time.
+export const either = (...lists) => async s => { for (const f of s.pick(lists)) await f(s); };
+// part('N5', 'hotel', 'bear', about, scene, how, [stamp pieces], [Japanese ending, English, mood, text], …steps)
+export const part = (level, room, npc, about, scene, how, art, end, ...steps) => ({ level, room, npc, about, scene, how, art, end, play: async s => { for (const f of steps) await f(s); } });

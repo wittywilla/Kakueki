@@ -12,6 +12,7 @@ import { MADE_UP } from '../client/abroad-kit.js';
 import { parseTokens, hasKanji, hasJapanese } from '../client/text.js';
 import { loadContent } from '../server/content.js';
 import { MANGA_WORDS } from '../client/manga-words.js';
+import { FRAMES } from '../client/art.js';
 import { wordHelp } from '../client/quest-words.js';
 const content = loadContent('/nonexistent'), read = (src, at) => { for (const t of parseTokens(src)) for (const g of t.segs) assert.ok(g.r || !hasKanji(g.t), `${at}: no reading for ${g.t}`); };
 const pick = a => a[Math.random() * a.length | 0], text = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
@@ -26,13 +27,16 @@ test('every topic has its phrases, a level and somewhere to belong', () => {
   const used = new Set(TOPICS.map(t => t.stop.join('/'))); for (const s of content.stations.filter(s => ['VI', 'LV'].includes(s.line))) assert.ok(used.has(`${s.line}/${s.name}`), `${s.name} has no topic`);
 });
 test('phrases have a reading in kana, and notes explain their kanji', () => {
+  const bare = [];
   for (const i of content.items.filter(i => ['VI', 'LV'].includes(i.level))) {
     assert.match(i.kana, /^[ぁ-ゖァ-ヺー、。！？・\s]+$/, i.phrase); assert.ok(i.register && i.note && i.en, i.phrase);
-    for (const m of i.note.replace(/[（(][ぁ-ゖァ-ヺー、]+[）)]/g, '※').matchAll(/[\u3400-\u9FFF]+[^\u3400-\u9FFF]?/g)) if (!m[0].endsWith('※')) for (const k of m[0]) if (hasKanji(k)) { const after = i.note.slice(i.note.indexOf(m[0])); assert.ok(i.phrase.includes(k) || /^[^ .,:;]*\s?[（(][ぁ-ゖァ-ヺー、]+[）)]/.test(after), `${i.phrase}: no reading for ${k} in the note`); }
+    // A word in a note is either in the phrase above it, or has its kana in brackets straight after.
+    const left = i.note.replace(/[^\s.,:;"]*\s?[（(][ぁ-ゖァ-ヺー、。]+[）)]/g, ''); for (const m of left.matchAll(/[\u3400-\u9FFF]+/g)) if (![...m[0]].every(k => i.phrase.includes(k))) bare.push(`${i.phrase}: ${m[0]}`);
   }
+  assert.equal(bare.join('\n'), '');
 });
 test('every fact has an official source, and a day it was checked', () => {
-  const official = /(\.go\.jp|\.lg\.jp|\.metro\.tokyo\.jp|(pref|city|vill|town)\.[a-z.-]+\.jp|www\.jnto\.go\.jp|www\.japan\.travel|www\.post\.japanpost\.jp|www\.houterasu\.or\.jp|www\.nenkin\.go\.jp|www\.ur-net\.go\.jp|telljp\.com|www\.since2011\.net|www\.jaf\.or\.jp)$/;
+  const official = /(\.go\.jp|\.lg\.jp|\.metro\.tokyo\.jp|(pref|city|vill|town)\.[a-z.-]+\.jp|www\.jnto\.go\.jp|www\.japan\.travel|www\.gotokyo\.org|kyoto\.travel|www\.jp-bank\.japanpost\.jp|www\.post\.japanpost\.jp|www\.houterasu\.or\.jp|www\.nenkin\.go\.jp|www\.ur-net\.go\.jp|telljp\.com|www\.since2011\.net|www\.jaf\.or\.jp)$/;
   for (const t of TOPICS) assert.ok(FACTS[t.id]?.length, `${t.id} has no facts`);
   for (const [id, list] of Object.entries(FACTS)) { assert.ok(topic(id), id); for (const [say, key, differs] of list) { assert.ok(SOURCES[key], `${id}: no source called ${key}`); assert.match(say, /[.?!]$/, say); if (differs) assert.doesNotMatch(differs, /\.$|^by /, differs); } }
   const used = new Set(Object.values(FACTS).flat().map(f => f[1]));
@@ -56,7 +60,7 @@ test('each part of a quest opens on its own, and every word in it can be tapped'
   const known = new Set(content.items.flatMap(i => (i.word ? [i.word] : i.kind === 'grammar' ? i.title.split('・') : []))), missing = new Set();
   const see = src => { for (const t of parseTokens(src)) if (!t.punct && !t.gloss && hasJapanese(t.surface) && !known.has(t.lemma) && !known.has(t.surface) && !MANGA_WORDS[t.surface] && !wordHelp(t.surface)) missing.add(t.surface); };
   for (const q of ABROAD_QUESTS) { assert.equal(q.home, '#/abroad/' + q.id.slice(2)); for (const [k, p] of Object.entries(q.parts)) {
-    assert.match(p.level, /^N[1-5]$/); assert.ok(p.about && p.room && p.scene && p.how && p.art.length, `${q.id}/${k}`); let asked = 0;
+    assert.match(p.level, /^N[1-5]$/); assert.ok(FRAMES[p.room + '-room'], `${q.id}/${k}: no room called ${p.room}`); assert.ok(p.about && p.scene && p.how && p.art.length, `${q.id}/${k}`); let asked = 0;
     for (let i = 0; i < 60; i++) { const ask = (f, r) => async (...a) => { asked++; f?.(...a); return r(...a); }, s = { ...abroadPlayer({ read, id: q.id, see }), theme: k, pick, chance: p => Math.random() < p, shuffle: a => [...a].sort(() => Math.random() - .5), vary: (_, l) => pick(l), say: async (w, t) => { read(t, q.id); see(t); }, choose: ask(null, (x, os) => pick(os).v), blank: ask((x, t, os, a) => see(t.replace('＿＿', a)), () => true), form: ask(o => { assert.equal(o.facts[0], MADE_UP); for (const [ja, , os] of o.rows) { see(ja); os.forEach(see); } }, () => true), number: ask(o => see(o.line[1]), () => true) }; for (const f of ['letter', 'steps']) { const g = s[f]; s[f] = async o => { asked++; return g(o); }; } assert.equal(await q.play(s), k); }
     assert.ok(asked / 60 >= 1, `${q.id}/${k} asks nothing`);
   } }
