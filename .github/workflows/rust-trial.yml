@@ -61,7 +61,8 @@ jobs:
         run: |
           cargo clippy --locked --all-targets -- -D warnings
           cargo test --locked
-          cargo build --locked --example serve
+          cargo build --locked -p kakueki-server --example serve
+          cargo build --locked -p kakueki-program
           node --test test/*.test.js
 
       # Tests need a way into the window, and that's left out of the real app. So there are two builds.
@@ -72,6 +73,11 @@ jobs:
         run: |
           node test/smoke.mjs --app target/drive/release/kakueki --shots shots
           node test/inside.mjs --app target/drive/release/kakueki
+      # If the window doesn't answer, this finds the piece at fault by leaving out one at a time.
+      - name: Find what stops the window
+        if: failure() && runner.os == 'Windows'
+        run: |
+          for s in none menu zoom theme watch menu,zoom,theme,watch; do echo "== without $s"; KAKUEKI_TEST_SKIP=$s timeout 90 node test/inside.mjs --app target/drive/release/kakueki --only window 2>&1 | head -12 || true; done
       - name: Try the window on Linux
         if: runner.os == 'Linux'
         # The machine has no loudspeaker, so sound goes to a pretend one.

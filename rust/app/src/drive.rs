@@ -30,7 +30,7 @@ pub fn start(w: &WebviewWindow) {
     #[cfg(target_os = "linux")] let pretend = env::var_os("KAKUEKI_TEST_REAL_MIC").is_none();
     #[cfg(target_os = "linux")] w.with_webview(move |v| { use webkit2gtk::{SettingsExt, WebViewExt}; v.inner().set_is_muted(true); if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_mock_capture_devices(pretend); } }).unwrap();
     let port: u16 = env::var("KAKUEKI_TEST_DRIVE").ok().and_then(|p| p.parse().ok()).expect("a test build needs KAKUEKI_TEST_DRIVE"); let w = w.clone();
-    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/restart", post(|State(w): State<WebviewWindow>| async move { let me = w.state::<crate::App>(); if let Some(o) = &*me.own.lock().unwrap() && let Some(s) = &*o.now.lock().unwrap() { s.stop(); } })).route("/answer", post(|n: String| async move { answers(|a| { a.extend(n.parse::<usize>()); 0 }); })).route("/size", post(size)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
+    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/restart", post(|State(w): State<WebviewWindow>| async move { let me = w.state::<crate::App>(); if let Some(o) = &*me.own.lock().unwrap() && let Some(s) = &*o.now.lock().unwrap() { s.stop(); } })).route("/health", get(health)).route("/answer", post(|n: String| async move { answers(|a| { a.extend(n.parse::<usize>()); 0 }); })).route("/size", post(size)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
     async_runtime::spawn(async move { let l = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.unwrap(); axum::serve(l, app).await.unwrap(); });
 }
 
@@ -48,6 +48,12 @@ async fn js(State(w): State<WebviewWindow>, Query(q): Query<HashMap<String, Stri
         } (StatusCode::GATEWAY_TIMEOUT, "Too slow.".into())
     }).await.unwrap()
 }
+/// For a window that doesn't answer: is the main thread free, where is the page, and can it be seen?
+async fn health(State(w): State<WebviewWindow>) -> String {
+    let (tx, rx) = mpsc::channel(); let _ = w.run_on_main_thread(move || { let _ = tx.send(()); }); async_runtime::spawn_blocking(move || { if rx.recv_timeout(Duration::from_secs(4)).is_err() { return "the main thread is stuck".into(); } format!("the main thread is free, the page is {:?}, the window is visible: {:?}\n{}", w.url().map(|u| u.to_string()), w.is_visible(), NOTES.lock().unwrap().join("\n")) }).await.unwrap()
+}
+/// Leaves out a piece, to find which one is at fault: KAKUEKI_TEST_SKIP=menu,watch
+pub fn skip(what: &str) -> bool { env::var("KAKUEKI_TEST_SKIP").is_ok_and(|s| s.split(',').any(|s| s == what)) }
 /// Every item in the menu, as "id text".
 async fn items(State(w): State<WebviewWindow>) -> String {
     fn look(l: Vec<MenuItemKind<Wry>>, out: &mut Vec<String>) { for i in l { match i { MenuItemKind::Submenu(s) => { out.push(format!("- {}", s.text().unwrap_or_default())); look(s.items().unwrap_or_default(), out); } MenuItemKind::MenuItem(i) => out.push(format!("{} {}", i.id().as_ref(), i.text().unwrap_or_default())), MenuItemKind::Predefined(i) => out.push(format!("ready {}", i.text().unwrap_or_default())), _ => {} } } }

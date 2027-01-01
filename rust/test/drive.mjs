@@ -1,7 +1,8 @@
 // Starts a test build of the app (the "drive" feature) and works its window. It needs nothing but Node.
 import { spawn } from 'node:child_process';
-import { writeFileSync } from 'node:fs';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
+import { join } from 'node:path';
 export const wait = ms => new Promise(r => setTimeout(r, ms));
 export const freePort = () => new Promise(done => { const s = createServer(); s.listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => done(port)); }); });
 export async function until(what, fn, ms = 30000) { const end = Date.now() + ms; let last; for (;;) { try { const v = await fn(); if (v) return v; } catch (e) { if (e.final) throw e; last = e; } if (Date.now() > end) throw new Error(`Gave up waiting for ${what}${last ? ': ' + last.message : ''}`); await wait(100); } }
@@ -10,7 +11,10 @@ export async function launch(exe, home, { voice, env = {}, started } = {}) {
   for (const s of [kid.stdout, kid.stderr]) s.on('data', d => { said = (said + d).slice(-6000); }); kid.on('exit', (c, sig) => { code = c ?? sig; }); kid.on('error', e => { said += e.message; code = 'error'; });
   const at = `http://127.0.0.1:${port}`, call = async (path, body) => fetch(at + path, { ...(body !== undefined && { method: 'POST', body }), signal: AbortSignal.timeout(130000) });
   const js = async expr => { const r = await call('/js', expr), t = await r.text(); if (!r.ok) throw new Error(t); const a = JSON.parse(t); if ('e' in a) throw new Error(a.e); return a.v; };
-  await until('the window', async () => { if (code !== null) throw Object.assign(new Error(`the app stopped (${code})`), { final: true }); return await js(`location.protocol==='http:'&&document.readyState==='complete'`); }, 60000).catch(e => { kid.kill(); throw new Error(e.message + '\n' + said); });
+  await until('the window', async () => { if (code !== null) throw Object.assign(new Error(`the app stopped (${code})`), { final: true }); return await js(`location.protocol==='http:'&&document.readyState==='complete'`); }, 60000).catch(async e => {
+    const health = code === null ? await call('/health').then(r => r.text(), x => String(x)) : '', file = join(home, 'desktop.json'), at = existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')).port : 0, server = at ? await fetch(`http://127.0.0.1:${at}/api/status`, { signal: AbortSignal.timeout(4000) }).then(r => 'answers ' + r.status, x => 'doesn\'t answer: ' + x.message) : 'has no port';
+    kid.kill(); throw new Error(`${e.message}\n${health}\nIts server ${server}.\n${said}`);
+  });
   return {
     kid, js, asked: async () => (await (await call('/notes')).text()).split('\n').filter(n => n.startsWith('asked ')).map(n => n.slice(6)), answer: n => call('/answer', String(n)), menu: async () => (await (await call('/menu')).text()).split('\n'), choose: id => call('/menu', id), restart: () => call('/restart', ''), inside: async (w, expr) => { const r = await call('/js?w=' + w, expr), t = await r.text(); if (!r.ok) throw new Error(t); const a = JSON.parse(t); if ('e' in a) throw new Error(a.e); return a.v; }, said: () => said, code: () => code, notes: async () => (await (await call('/notes')).text()).split('\n').filter(Boolean),
     see: (text, ms) => until(`"${text}"`, () => js(`document.body.innerText.toLowerCase().includes(${JSON.stringify(text.toLowerCase())})`), ms),

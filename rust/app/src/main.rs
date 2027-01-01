@@ -14,6 +14,8 @@ use serde_json::{Value, json};
 use std::{fs, path::{Path, PathBuf}, sync::{Arc, Mutex, RwLock, atomic::{AtomicU64, Ordering::SeqCst}}, time::{Duration, Instant}};
 use tauri::{AppHandle, Manager, PhysicalPosition, Theme, Url, WebviewUrl, WebviewWindowBuilder, WindowEvent, async_runtime, webview::{Color, DownloadEvent, NewWindowResponse, PageLoadEvent, PermissionResponse}};
 
+#[cfg(not(feature = "drive"))] mod drive { pub const fn skip(_: &str) -> bool { false } }
+
 const MAIN: &str = "main";
 const ASKING: &str = "connect";
 const QUIET: Duration = Duration::from_millis(400);
@@ -35,7 +37,7 @@ fn save(home: &Path, n: &Value) { let (f, new) = (home.join("desktop.json"), hom
 fn main() {
     let (home, portable) = where_to_keep(); let mut made = tauri::generate_context!();
     // One window for each data folder. The installed app keeps its plain id, and every other copy gets one of its own.
-    if portable { made.config_mut().identifier = format!("{ID}.{}", kakueki_server::accounts::hex(&fingerprint(&home)[..6])); }
+    if portable { made.config_mut().identifier = own_id(&home); }
     let app = tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|app, _, _| show(app)))
         .on_menu_event(|app, e| menu::chosen(app, e.id().as_ref()))
@@ -54,6 +56,8 @@ fn where_to_keep() -> (PathBuf, bool) {
 }
 /// Windows writes full paths as \\?\C:\…, which its web engine doesn't accept.
 fn plain(p: PathBuf) -> PathBuf { p.to_str().and_then(|s| s.strip_prefix(r"\\?\")).filter(|s| !s.starts_with("UNC")).map_or(p.clone(), PathBuf::from) }
+/// Linux wants each part of an id to begin with a letter.
+fn own_id(home: &Path) -> String { format!("{ID}.copy{}", kakueki_server::accounts::hex(&fingerprint(home)[..6])) }
 fn fingerprint(home: &Path) -> [u8; 16] { let mut k = [0; 16]; for (i, who) in ["a", "b"].iter().enumerate() { k[i * 8..][..8].copy_from_slice(&kakueki_server::voice::key(&home.to_string_lossy(), who)); } k }
 
 fn show(app: &AppHandle) { if let Some(w) = app.get_webview_window(ASKING).or_else(|| app.get_webview_window(MAIN)) { let _ = w.unminimize(); let _ = w.show(); let _ = w.set_focus(); } }
@@ -70,7 +74,7 @@ fn start(app: &AppHandle, home: PathBuf, portable: bool) -> Result<(), AnyError>
     let other = notes["server"].as_str().and_then(server_address);
     app.manage(App { home, files, notes: Mutex::new(notes), at: RwLock::new(other.clone().unwrap_or(Url::parse("http://127.0.0.1/")?)), own: Mutex::new(None), port: Mutex::new(None), zoom: Mutex::new(0), loads: AtomicU64::new(0), moves: AtomicU64::new(0) });
     if other.is_none() { app.state::<App>().remember("server", Value::Null); if !use_own(app)? { quit(app); return Ok(()); } }
-    app.set_menu(menu::build(app, other.is_some())?)?; window(app)
+    if !drive::skip("menu") { app.set_menu(menu::build(app, other.is_some())?)?; } window(app)
 }
 /// Brings progress over from the Electron app. No means the person would rather stop here.
 fn move_in(home: &Path, notes: &mut Value, portable: bool) -> bool {
@@ -134,10 +138,10 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     // A Mac keeps web data in the person's Library, by app. Elsewhere it goes beside the progress. A portable copy on a Mac gets a part of its own there.
     #[cfg(not(target_os = "macos"))] let w = w.data_directory(me.home.join("web"));
     #[cfg(target_os = "macos")] let w = if app.config().identifier == ID { w } else { w.profile_identifier(web_id(&me)) };
-    #[cfg(windows)] let w = w.zoom_hotkeys_enabled(true);
+    #[cfg(windows)] let w = w.zoom_hotkeys_enabled(!drive::skip("zoom"));
     #[cfg(feature = "drive")] let w = drive::prepare(w);
     let w = w.build()?;
-    if matches!(w.theme(), Ok(Theme::Dark)) { let _ = w.set_background_color(Some(Color(20, 33, 43, 255))); }
+    if !drive::skip("theme") && matches!(w.theme(), Ok(Theme::Dark)) { let _ = w.set_background_color(Some(Color(20, 33, 43, 255))); }
     if let Some((i, x, y)) = p.at { let s = screens[i].scale_factor(); let _ = w.set_position(PhysicalPosition::new((x * s).round() as i32, (y * s).round() as i32)); }
     if saved["full"] == true { let _ = w.maximize(); }
     // WebKitGTK has no microphone until it's told to have one.
@@ -148,7 +152,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
         WindowEvent::Moved(_) | WindowEvent::Resized(_) => { let (w, app) = (w2.clone(), app2.clone()); let n = app.state::<App>().moves.fetch_add(1, SeqCst) + 1; async_runtime::spawn(async move { tokio::time::sleep(QUIET).await; if app.state::<App>().moves.load(SeqCst) == n { keep_place(&w); } }); }
         WindowEvent::CloseRequested { .. } => keep_place(&w2), WindowEvent::Destroyed => quit(&app2), _ => {}
     });
-    watch(app); Ok(())
+    if !drive::skip("watch") { watch(app); } Ok(())
 }
 #[cfg(target_os = "macos")] fn web_id(me: &App) -> [u8; 16] {
     let saved = me.note("web").as_str().and_then(|s| u128::from_str_radix(s, 16).ok()); let id = saved.unwrap_or_else(|| u128::from_be_bytes(kakueki_server::accounts::random())); if saved.is_none() { me.remember("web", json!(format!("{id:032x}"))); } id.to_be_bytes()
@@ -214,3 +218,5 @@ fn status(at: &Url) -> bool {
     let r = ureq::Agent::config_builder().timeout_global(Some(Duration::from_secs(10))).max_redirects(0).tls_config(tls).build().new_agent().get(at.join("api/status").unwrap().as_str()).call();
     r.ok().filter(|r| r.status() == 200).and_then(|mut r| r.body_mut().with_config().limit(1 << 20).read_to_string().ok()).and_then(|t| serde_json::from_str(&t).ok()).is_some_and(|s| looks_like_kakueki(&s))
 }
+
+#[test] fn ids() { let all: std::collections::HashSet<_> = (0..50).map(|n| own_id(Path::new(&format!("/usb {n}/Kakueki Data")))).collect(); assert_eq!(all.len(), 50); for id in all { assert!(id.split('.').all(|p| p.starts_with(|c: char| c.is_ascii_alphabetic()) && p.chars().all(|c| c.is_ascii_alphanumeric())), "{id}"); } }

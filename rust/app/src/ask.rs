@@ -5,18 +5,24 @@ pub enum Level { Info, Warning, Error }
 
 /// Asks, and gives the number of the button that was pressed. Closing the box counts as the last one. Call it on the main thread.
 pub fn ask(level: Level, title: &str, more: &str, buttons: &[&str]) -> usize {
-    #[cfg(feature = "drive")] { crate::drive::note("asked", title); if std::env::var_os("KAKUEKI_TEST_REAL_BOXES").is_none() { return crate::drive::answer(buttons.len()); } }
+    #[cfg(feature = "drive")] { crate::drive::note("asked", title); eprintln!("{title}: {more}"); if std::env::var_os("KAKUEKI_TEST_REAL_BOXES").is_none() { return crate::drive::answer(buttons.len()); } }
     show(level, title, more, buttons).min(buttons.len() - 1)
 }
-#[cfg(not(target_os = "linux"))] fn show(level: Level, title: &str, more: &str, buttons: &[&str]) -> usize {
+#[cfg(windows)] fn show(level: Level, title: &str, more: &str, buttons: &[&str]) -> usize {
     use rfd::{MessageButtons, MessageDialog, MessageDialogResult, MessageLevel};
     let b: Vec<String> = buttons.iter().map(|b| b.to_string()).collect(); let last = b.len() - 1;
     let kind = match &b[..] { [a] => MessageButtons::OkCustom(a.clone()), [a, c] => MessageButtons::OkCancelCustom(a.clone(), c.clone()), [a, c, d] => MessageButtons::YesNoCancelCustom(a.clone(), c.clone(), d.clone()), _ => MessageButtons::Ok };
-    // A Mac shows the title in bold. On Windows it's the name of the box, so the text starts with it again.
-    let (name, text) = if cfg!(target_os = "macos") { (title, more.to_string()) } else { ("Kakueki", format!("{title}\n\n{more}")) };
-    match MessageDialog::new().set_level(match level { Level::Info => MessageLevel::Info, Level::Warning => MessageLevel::Warning, Level::Error => MessageLevel::Error }).set_title(name).set_description(text).set_buttons(kind).show() {
+    match MessageDialog::new().set_level(match level { Level::Info => MessageLevel::Info, Level::Warning => MessageLevel::Warning, Level::Error => MessageLevel::Error }).set_title("Kakueki").set_description(format!("{title}\n\n{more}")).set_buttons(kind).show() {
         MessageDialogResult::Custom(t) => b.iter().position(|b| *b == t).unwrap_or(last), MessageDialogResult::Ok | MessageDialogResult::Yes => 0, MessageDialogResult::No => 1, MessageDialogResult::Cancel => last,
     }
+}
+/// The app's own alert, with its icon. rfd would ask another program to show a plain one.
+#[cfg(target_os = "macos")] fn show(level: Level, title: &str, more: &str, buttons: &[&str]) -> usize {
+    use objc2_app_kit::{NSAlert, NSAlertFirstButtonReturn, NSAlertStyle, NSApplication, NSApplicationActivationPolicy}; use objc2_foundation::{MainThreadMarker, NSString};
+    let Some(here) = MainThreadMarker::new() else { eprintln!("{title}\n{more}"); return buttons.len() - 1 }; let app = NSApplication::sharedApplication(here); app.setActivationPolicy(NSApplicationActivationPolicy::Regular); #[allow(deprecated)] app.activateIgnoringOtherApps(true);
+    let a = NSAlert::new(here); a.setAlertStyle(match level { Level::Info => NSAlertStyle::Informational, Level::Warning => NSAlertStyle::Warning, Level::Error => NSAlertStyle::Critical }); a.setMessageText(&NSString::from_str(title)); a.setInformativeText(&NSString::from_str(more));
+    for (i, b) in buttons.iter().enumerate() { let b = a.addButtonWithTitle(&NSString::from_str(b)); if i > 0 && i == buttons.len() - 1 { b.setKeyEquivalent(&NSString::from_str("\u{1b}")); } } // Return presses the first, and Escape the last
+    usize::try_from(a.runModal() - NSAlertFirstButtonReturn).unwrap_or(buttons.len() - 1)
 }
 /// rfd gives GTK a thread of its own, and would wait for ever here, because GTK already belongs to this one.
 #[cfg(target_os = "linux")] fn show(level: Level, title: &str, more: &str, buttons: &[&str]) -> usize {
