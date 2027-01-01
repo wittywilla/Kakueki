@@ -41,7 +41,7 @@
         "ふるい"
       ],
       "answer": 1,
-      "explain": "長い is ながい, long. たかい is 高い. Both kanji can describe things that go on and on, but only 長い is about length or time."
+      "explain": "長い is ながい, long. たかい is 高い. 高い is for how tall something is or how much it costs, and 長い is for length or time."
     },
     {
       "id": "n5e-l-04",
@@ -223,7 +223,7 @@
         "さいふ"
       ],
       "answer": 0,
-      "explain": "You stick a stamp, きって, on a letter. きっぷ is a ticket for a train or a film. They sound very close."
+      "explain": "You stick a stamp, きって, on a letter. きっぷ is a ticket for a train or a bus. They sound very close."
     },
     {
       "id": "n5e-l-17",
@@ -313,15 +313,15 @@
       "id": "n5e-l-23",
       "section": "language",
       "type": "grammar",
-      "stem": "きのう、スーパーへ たまごを（　）いきました。",
+      "stem": "きのう、こうえんへ しゃしんを（　）いきました。",
       "options": [
-        "かう",
-        "かいて",
-        "かいに",
-        "かった"
+        "とる",
+        "とりを",
+        "とりに",
+        "とった"
       ],
       "answer": 2,
-      "explain": "Take the ます off かいます and add に to say why you went: かいに いきました. かいて looks close, but it comes from かきます, to write."
+      "explain": "Take the ます off とります and add に to say why you went: とりに いきました. を marks the photos, しゃしんを, so it can't come again after とり."
     },
     {
       "id": "n5e-l-24",
@@ -453,15 +453,15 @@
       "id": "n5e-l-33",
       "section": "language",
       "type": "composition",
-      "stem": "あしたは ＿＿ ＿＿ ★ ＿＿ いいです。",
+      "stem": "この 本は ＿＿ ＿＿ ★ ＿＿ いっしょに 読みましょう。",
       "options": [
-        "おきなくても",
-        "から",
-        "はやく",
-        "休みです"
+        "から、",
+        "読まなくても",
+        "いいです",
+        "一人で"
       ],
       "answer": 2,
-      "explain": "あしたは 休みです から はやく おきなくても いいです。 \"I'm off tomorrow, so I don't have to get up early.\" はやく goes with おきる, so it's right before おきなくても, on the star."
+      "explain": "この 本は 一人で 読まなくても いいです から、 いっしょに 読みましょう。 \"You don't have to read this book on your own, so let's read it together.\" 〜なくても いいです is one pattern, so いいです comes right after 読まなくても, on the star."
     },
     {
       "id": "n5e-l-34",
@@ -679,11 +679,11 @@
       "id": "n5e-h-02",
       "section": "listening",
       "type": "task",
-      "stem": "この 人は はじめに なにを しますか。",
+      "stem": "あたまが いたい 人は はじめに なにを しますか。",
       "script": [
         {
           "voice": "N",
-          "text": "病院で、病院の人が話しています。この人は、はじめに何をしますか。"
+          "text": "病院で、二人が話しています。頭が痛い人は、はじめに何をしますか。"
         },
         {
           "voice": "A",
@@ -711,7 +711,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、はじめに何をしますか。"
+          "text": "頭が痛い人は、はじめに何をしますか。"
         }
       ],
       "options": [
@@ -807,11 +807,11 @@
       "id": "n5e-h-05",
       "section": "listening",
       "type": "task",
-      "stem": "ふたりは なにで いきますか。",
+      "stem": "びじゅつかんまで どのくらい かかりますか。",
       "script": [
         {
           "voice": "N",
-          "text": "駅で、二人が話しています。二人はなにで行きますか。"
+          "text": "駅で、二人が話しています。美術館まで、どのくらいかかりますか。"
         },
         {
           "voice": "A",
@@ -835,17 +835,17 @@
         },
         {
           "voice": "N",
-          "text": "二人はなにで行きますか。"
+          "text": "美術館まで、どのくらいかかりますか。"
         }
       ],
       "options": [
-        "タクシーで いきます。",
-        "電車で いきます。",
-        "あるいて いきます。",
-        "バスで いきます。"
+        "四十分ぐらい",
+        "一時間ぐらい",
+        "二十分ぐらい",
+        "十分ぐらい"
       ],
       "answer": 2,
-      "explain": "The next bus is forty minutes away and a taxi costs too much. そうしましょう agrees to the last idea, and that was walking."
+      "explain": "They decide to walk, そうしましょう, and that takes about twenty minutes. Forty minutes is how long they'd wait for the next bus."
     },
     {
       "id": "n5e-h-06",
@@ -899,11 +899,11 @@
       "id": "n5e-h-07",
       "section": "listening",
       "type": "task",
-      "stem": "この 人は 日よう日に なにを しますか。",
+      "stem": "りょうりが へたな 人は 日よう日に なにを しますか。",
       "script": [
         {
           "voice": "N",
-          "text": "学校で、二人が話しています。この人は、日曜日に何をしますか。"
+          "text": "学校で、二人が話しています。料理が下手な人は、日曜日に何をしますか。"
         },
         {
           "voice": "A",
@@ -927,7 +927,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、日曜日に何をしますか。"
+          "text": "料理が下手な人は、日曜日に何をしますか。"
         }
       ],
       "options": [
@@ -943,11 +943,11 @@
       "id": "n5e-h-08",
       "section": "listening",
       "type": "point",
-      "stem": "この 人は どうして ほかの へやに すみたいですか。",
+      "stem": "この 人は どうして ほかの へやに すみたいと いって いますか。",
       "script": [
         {
           "voice": "N",
-          "text": "二人が話しています。この人は、どうしてほかの部屋に住みたいですか。"
+          "text": "二人が話しています。この人は、どうしてほかの部屋に住みたいと言っていますか。"
         },
         {
           "voice": "A",
@@ -971,7 +971,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、どうしてほかの部屋に住みたいですか。"
+          "text": "この人は、どうしてほかの部屋に住みたいと言っていますか。"
         }
       ],
       "options": [
@@ -1251,11 +1251,11 @@
       "id": "n5e-h-17",
       "section": "listening",
       "type": "utterance",
-      "stem": "ともだちの はなしが はやいです。なんと いいますか。",
+      "stem": "ともだちは はなすのが はやいです。なんと いいますか。",
       "script": [
         {
           "voice": "N",
-          "text": "友だちの話が速いです。なんと言いますか。"
+          "text": "友だちは話すのが速いです。なんと言いますか。"
         }
       ],
       "spokenOptions": true,

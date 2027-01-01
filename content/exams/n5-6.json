@@ -779,7 +779,7 @@
         },
         {
           "voice": "B",
-          "text": "いいえ、上は、きょうが何月何日かを書く所です。"
+          "text": "いいえ、上は、きょうの日にちを書く所です。"
         },
         {
           "voice": "A",
@@ -899,15 +899,15 @@
       "id": "n5f-h-07",
       "section": "listening",
       "type": "task",
-      "stem": "この 人は これから なにを しますか。",
+      "stem": "しごとを して いる 人は これから なにを しますか。",
       "script": [
         {
           "voice": "N",
-          "text": "会社で、二人が話しています。この人は、これから何をしますか。"
+          "text": "会社で、二人が話しています。仕事をしている人は、これから何をしますか。"
         },
         {
           "voice": "A",
-          "text": "もう六時ですね。まだ帰りませんか。"
+          "text": "もう六時ですね。まだ帰らないんですか。"
         },
         {
           "voice": "B",
@@ -931,7 +931,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、これから何をしますか。"
+          "text": "仕事をしている人は、これから何をしますか。"
         }
       ],
       "options": [
@@ -1039,11 +1039,11 @@
       "id": "n5f-h-10",
       "section": "listening",
       "type": "point",
-      "stem": "この 人は 子どもの とき、なにに なりたかったですか。",
+      "stem": "ぎんこうで はたらいて いる 人は 子どもの とき、なにに なりたかったですか。",
       "script": [
         {
           "voice": "N",
-          "text": "二人が話しています。この人は、子どものとき、何になりたかったですか。"
+          "text": "二人が話しています。銀行で働いている人は、子どものとき、何になりたかったですか。"
         },
         {
           "voice": "A",
@@ -1071,7 +1071,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、子どものとき、何になりたかったですか。"
+          "text": "銀行で働いている人は、子どものとき、何になりたかったですか。"
         }
       ],
       "options": [
@@ -1081,7 +1081,7 @@
         "かしゅ"
       ],
       "answer": 2,
-      "explain": "They liked planes because they enjoyed drawing them, and they wanted to teach art. The singer is the other person's dream, and the bank is their job now."
+      "explain": "They liked planes, so they drew lots of pictures of them, but they wanted to teach art. The singer is the other person's dream, and the bank is their job now."
     },
     {
       "id": "n5f-h-11",
@@ -1107,7 +1107,7 @@
         },
         {
           "voice": "B",
-          "text": "冷蔵庫は、初めから部屋にありました。でも、カーテンがまだありません。朝、とても明るくて、早く起きますよ。"
+          "text": "冷蔵庫は、初めから部屋にありました。でも、カーテンがまだありません。朝、とても明るくて、早く目が覚めますよ。"
         },
         {
           "voice": "A",
@@ -1273,7 +1273,7 @@
         "えきまで おねがいします。"
       ],
       "answer": 2,
-      "explain": "In a taxi, say the place and then まで おねがいします. The last one only makes conversation, so the driver still wouldn't know where to go."
+      "explain": "In a taxi, say the place and then まで おねがいします. えきは とおいですね only makes conversation, so the driver still wouldn't know where to go."
     },
     {
       "id": "n5f-h-17",

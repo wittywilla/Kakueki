@@ -131,15 +131,15 @@
       "id": "n4e-l-10",
       "section": "language",
       "type": "orthography",
-      "stem": "この にもつを <u>もって</u> ください。",
+      "stem": "この いすを 二かいに <u>はこんで</u> ください。",
       "options": [
-        "寺って",
-        "時って",
-        "待って",
-        "持って"
+        "送んで",
+        "進んで",
+        "速んで",
+        "運んで"
       ],
       "answer": 3,
-      "explain": "もちます, to hold, is 持って, with a hand, 扌, on the left. 待って is まって, waiting."
+      "explain": "はこびます, to carry, is 運んで. 運 is also in 運転, driving. 進んで is すすんで, moving forward."
     },
     {
       "id": "n4e-l-11",
@@ -453,7 +453,7 @@
       "id": "n4e-l-33",
       "section": "language",
       "type": "grammar",
-      "stem": "先生が 来るのが おそいので、みんなが 先に（　）はじめました。",
+      "stem": "先生が 来るのが おそいので、みんな 先に（　）はじめました。",
       "options": [
         "食べる",
         "食べた",
@@ -598,7 +598,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "四月から、何が かわりますか。",
-      "passage": "しみん図書館を ご利用の みなさまへ\n\n四月から、本を 借りられる 数が かわります。今までは 一人 五さつまででしたが、これからは 一人 十さつまで 借りられます。借りられる 長さは 二週間で、今までと 同じです。\nざっしは、今までと 同じように、図書館の 中で 読んで ください。",
+      "passage": "しみん図書館を ご利用の みなさまへ\n\n四月から、本を 借りられる 数が かわります。今までは 一人 五さつまででしたが、これからは 一人 十さつまで 借りられます。借りられる 日数は 二週間で、今までと 同じです。\nざっしは、今までと 同じように、図書館の 中で 読んで ください。",
       "options": [
         "図書館の 中で ざっしが 読めなく なる。",
         "一度に 借りられる 本が 多く なる。",
@@ -1359,7 +1359,7 @@
         "ごめん、もう ねて いたんだ。"
       ],
       "answer": 2,
-      "explain": "電話に 出る is to answer the phone. It can also mean going out, and that's the trap in the second reply."
+      "explain": "電話に 出る is to answer the phone. It can also mean going out, and that's the trap in 外に 出て いるよ."
     },
     {
       "id": "n4e-h-19",

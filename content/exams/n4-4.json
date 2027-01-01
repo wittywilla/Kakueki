@@ -687,7 +687,7 @@
       "id": "n4d-r-07",
       "section": "reading",
       "type": "info-search",
-      "stem": "大学生の ハンさんは、今月 十回 ここを 使いたいです。タオルも 毎回 借ります。いちばん 安いのは いくらですか。",
+      "stem": "大学生の ハンさんは、今月 十回 ここを 使いたいです。タオルも 毎回 借ります。いちばん 安い 払い方だと、いくらですか。",
       "passage": "スポーツセンター「みなみ」　ご利用あんない\n\n　　　　　　　　　一回　　　　一か月カード\n大人　　　　　　　五百円　　　四千円\n学生　　　　　　　三百円　　　二千五百円\n六十五さい以上　　三百円　　　二千円\n\n・はじめて 使う 人は、うけつけで 名前と 電話番号を 書いて ください。\n・一か月カードを 作る ときは、しゃしんが 一まい いります。学生は、学生しょうも 見せて ください。\n・タオルは 一まい 百円で 借りられます。カードの 人は ただです。\n・休みは 毎週 火曜日です。",
       "options": [
         "二千五百円",
@@ -821,7 +821,7 @@
         },
         {
           "voice": "A",
-          "text": "次は、一週間あとに来てくださいと、先生に言われたんですが。"
+          "text": "次は、一週間後に来てくださいと、先生に言われたんですが。"
         },
         {
           "voice": "B",
@@ -1027,7 +1027,7 @@
         "駅から 近いから"
       ],
       "answer": 0,
-      "explain": "The park's next door and they can hear birds in the morning: それが 気に入って. It's further from the station and smaller, and the rent hasn't changed."
+      "explain": "The park's next door and they can hear birds in the morning: それが 気に入って. It's a long walk from the station and a bit smaller, and the rent hasn't changed."
     },
     {
       "id": "n4d-h-08",
