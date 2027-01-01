@@ -2,16 +2,16 @@
 // It stays available in Settings. The website has the same one (kakueki.app, src/page.mjs), so keep the words in step.
 import { h, fill, sheet, toast, S } from './core.js';
 const less = globalThis.matchMedia?.('(prefers-reduced-motion: reduce)') || { matches: false }, KEY = 'kk-motion-note';
-// Checked against each system's own help pages in January 2027 (Windows 10 against MDN's list): [name, "On …", steps, last step to see motion, last step to hold still, a note].
+// Checked against each system's own help pages in January 2027: [name, "On …", steps, last step to see motion, last step to hold still, a note].
 export const SYSTEMS = {
   mac: ['Mac', 'On this Mac', ['Open the Apple menu and choose System Settings.', 'Choose Accessibility, then Motion.'], 'Turn off Reduce motion.', 'Turn on Reduce motion.', 'In macOS 15 and earlier, it\'s under Accessibility, then Display.'],
   iphone: ['iPhone', 'On this iPhone', ['Open the Settings app.', 'Tap Accessibility, then Motion.'], 'Turn off Reduce Motion.', 'Turn on Reduce Motion.'],
   ipad: ['iPad', 'On this iPad', ['Open the Settings app.', 'Tap Accessibility, then Motion.'], 'Turn off Reduce Motion.', 'Turn on Reduce Motion.'],
   windows: ['Windows', 'On this PC', ['Open Start, then Settings.', 'Choose Accessibility, then Visual effects.'], 'Turn on Animation effects.', 'Turn off Animation effects.', 'In Windows 10, choose Ease of Access, then Display. The switch is called Show animations in Windows.'],
-  android: ['Android', 'On this device', ['Open the Settings app.', 'Tap Accessibility, then Color and motion.'], 'Turn off Remove animations.', 'Turn on Remove animations.', 'On a Samsung Galaxy, tap Accessibility, then Vision enhancements. The switch is called Reduce animations. On other makes, search Settings for "animations".'],
+  android: ['Android', 'On this device', ['Open the Settings app.', 'Tap Accessibility, then Color and motion.'], 'Turn off Remove animations.', 'Turn on Remove animations.', 'On a Samsung Galaxy, tap Accessibility, then Vision enhancements or Visibility enhancements. The switch is called Reduce animations or Remove animations. On other makes, search Settings for "animations".'],
   chromebook: ['Chromebook', 'On this Chromebook', ['Select the time, then Settings.', 'Choose Accessibility, then Display and magnification.'], 'Turn off Reduced animations.', 'Turn on Reduced animations.', 'If you don\'t see that, look for Remove animations under Color and motion.'],
-  gnome: ['Linux with GNOME, such as Ubuntu or Fedora', 'On GNOME, such as Ubuntu or Fedora', ['Open Settings.', 'Choose Accessibility, then Seeing.'], 'Turn off Reduced Motion.', 'Turn on Reduced Motion.', 'Before GNOME 50, there\'s a switch called Animation Effects instead. Turn that on to see motion.'],
-  kde: ['Linux with KDE Plasma', 'On KDE Plasma', ['Open System Settings.', 'Choose Animations.'], 'Move the animation speed away from Instant.', 'Move the animation speed to Instant.', 'On other Linux desktops, look for animations or effects in the system\'s settings.'],
+  gnome: ['Linux with GNOME, such as Ubuntu or Fedora', 'On GNOME, such as Ubuntu or Fedora', ['Open Settings.', 'Choose Accessibility, then Seeing.'], 'Turn off Reduced Motion.', 'Turn on Reduced Motion.', 'In GNOME 47 to 49 the switch is called Animation Effects, and it\'s on when things can move. In 44 to 46 it\'s called Reduce Animation.'],
+  kde: ['Linux with KDE Plasma', 'On KDE Plasma', ['Open System Settings.', 'Choose Animations.'], 'Move Global animation speed away from Instant.', 'Move Global animation speed to Instant.', 'In Plasma 6.0 to 6.3, choose Workspace Behavior, then General Behavior. On other Linux desktops, look for animations or effects in the system\'s settings.'],
 };
 // An iPad asks for the Mac version of pages, but a Mac has no touch screen. Linux doesn't say which desktop it runs, so both are shown.
 export function systemOf(ua = navigator.userAgent, touch = navigator.maxTouchPoints) {

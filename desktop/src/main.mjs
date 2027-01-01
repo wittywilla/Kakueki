@@ -109,12 +109,14 @@ async function connect(text) {
   if (!looksLikeKakueki(s)) return no('There\'s no Kakueki server answering there. Check the address, and that you can reach it from this computer.'); if (!asking) return;
   remember({ server: to }); home = to; Menu.setApplicationMenu(menu()); asking.close(); load(); await stopServer();
 }
+// Parental controls: the page asks for the PIN, if there is one. A page that isn't there can't ask, so this can't help when the server doesn't answer.
+const mayChange = () => win?.webContents.executeJavaScript("globalThis.kakuekiAskFirst ? kakuekiAskFirst('server') : true").catch(() => true) ?? true;
 async function useThisComputer() { if (!notes.server) return; remember({ server: undefined }); try { await useOwn(); } catch (e) { dialog.showErrorBox('Kakueki couldn\'t start', e.message); return app.quit(); } Menu.setApplicationMenu(menu()); load(); }
 
 // ---- The menu
 function menu() {
   const go = hash => () => { show(); win?.webContents.executeJavaScript(`location.hash = ${JSON.stringify(hash)}`).catch(() => {}); }, web = (label, url) => ({ label, click: () => shell.openExternal(url) }), line = { type: 'separator' };
-  const settings = { label: 'Settings…', accelerator: 'CmdOrCtrl+,', click: go('#/settings') }, others = [{ label: 'Connect to a Kakueki server…', click: () => askServer() }, ...(notes.server ? [{ label: 'Study on this computer', click: useThisComputer }] : [])];
+  const settings = { label: 'Settings…', accelerator: 'CmdOrCtrl+,', click: go('#/settings') }, others = [{ label: 'Connect to a Kakueki server…', click: async () => { show(); if (await mayChange()) askServer(); } }, ...(notes.server ? [{ label: 'Study on this computer', click: async () => { show(); if (await mayChange()) await useThisComputer(); } }] : [])];
   return Menu.buildFromTemplate([
     ...(mac ? [{ label: 'Kakueki', submenu: [{ role: 'about' }, line, settings, ...others, line, { role: 'services' }, line, { role: 'hide' }, { role: 'hideOthers' }, { role: 'unhide' }, line, { role: 'quit' }] }] : [{ label: '&File', submenu: [settings, ...others, line, { role: 'quit' }] }]),
     { label: '&Edit', submenu: [{ role: 'undo' }, { role: 'redo' }, line, { role: 'cut' }, { role: 'copy' }, { role: 'paste' }, { role: 'selectAll' }] },

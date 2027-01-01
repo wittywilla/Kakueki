@@ -125,13 +125,27 @@ Open **Read** for:
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
-- **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
+- **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
 On easier stories, words light up as they're read aloud. That help fades as the stories get harder. You can change it in Settings.
 
 <br clear="right">
+
+### Your stamp book
+
+Open it from the map, from your IC card page, or with the **Stamps** tab in Read.
+
+- Each tab is for one kind of stamp: lessons, side quests, conversations and so on. The front page has your newest ones.
+- An empty place shows the outline and how to earn it. A question mark is a surprise.
+- Choose any stamp to see it large, with its story, the words in it, and a link to where it came from.
+- **Silver, gold and shimmering ink** are for the harder ones, such as a whole line or a hundred days of study, and for some surprises. None of them depend on luck. The ones for a date come round again every year.
+- You keep a stamp for good once you have it. Stamps for things you did before the book existed are already inside.
+- **Change the cover** to pick a colour and a name.
+- Your stamps go wherever your progress goes: **Export my data**, backups, and a new device.
+
+If you use a server, its owner can make stamps too. They have a part of the book of their own.
 
 ## Games
 
@@ -224,7 +238,9 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Voice** | Sound on or off, which voice, and how fast |
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
+| **Parental controls** | A PIN for anything that could lose progress or change the app. [For parents](PARENTS.md) |
 | **Help** | The tutorial, this guide, and reporting an issue |
+| **Reset or delete** | Starting again, or [deleting your account](#start-again-or-delete-your-account). Without a server, erasing everything on this device |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 | **This app** | On a phone or tablet: a copy of your progress, or which server you use |
 
@@ -290,6 +306,23 @@ Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a s
 - **Your data:** **Export my data** saves your progress as a file.
 
 Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.
+
+## Start again, or delete your account
+
+Both are in **Settings > Reset or delete**. First you see exactly what's erased and what stays, and you can save a copy of your progress. Neither can be undone.
+
+- **Reset my progress** erases what you've studied, your reviews, points, streak and stamps. You keep your account, password and settings.
+- **Delete my account** erases your account and everything in it, and signs you out everywhere.
+
+On a server, you confirm with your password. Kakueki for phones and tablets has no password, so you type a word instead. There, the second button is **Erase everything on this device**. With [parental controls](PARENTS.md) on, both need the grown-up's PIN first. Without a server, the PIN takes the place of the word.
+
+**If you share a server,** its owner chooses how each of these works. They can let you do it yourself, ask you to send them a request, or turn it off. If you've sent a request, Settings shows that it's waiting, and you can withdraw it.
+
+**If you've connected the app to a server,** your progress is in both places. **Reset my progress** starts you again in both, and on your other devices when they next sync. Deleting is one place at a time: one button deletes your account on the server, and another erases everything on this device. Use both to remove it all.
+
+**Other devices:** a reset counts for all of them. In a browser, answers they hadn't sent yet are erased too, even ones you gave offline after the reset. The full app asks you about those first.
+
+**Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them. While there is one, the owner can use it to bring your data back.
 
 ## Report a problem
 

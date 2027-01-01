@@ -29,6 +29,8 @@ async function stretch(text, salt, rounds) {
   if (!globalThis.crypto?.subtle) return hex(await slowKey(pw, salt, rounds));
   return hex(new Uint8Array(await crypto.subtle.deriveBits({ name: 'PBKDF2', hash: 'SHA-256', salt, iterations: rounds }, await crypto.subtle.importKey('raw', pw, 'PBKDF2', false, ['deriveBits']), 256)));
 }
+// One plain SHA-256, for the app that carries everything: it checks a PIN itself, and has no server to hash the key a second time.
+export const digest = text => hex(out(finish(IV.slice(), enc.encode(text), 0)));
 export const passwordKey = (password, salt) => stretch(password, unhex(salt), ROUNDS);
 // Codes are 20 random letters and numbers (about 99 bits), far too many to guess, so they need no slow stretching. The fixed salt keeps their keys apart from passwords.
 const LETTERS = 'ABCDEFGHJKMNPQRSTUVWXYZ23456789';

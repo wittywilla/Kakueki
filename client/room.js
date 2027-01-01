@@ -1,5 +1,5 @@
 // My Room: a small Japanese house to look round, learn from and decorate. The picture is room-scene.js, the rules are room-rules.js, what's built in is house.js, and what there is to put in it is things.js.
-import { h, add, fill, S, api, toast, sheet } from './core.js';
+import { h, add, fill, S, api, toast, sheet, era, ours } from './core.js';
 import { THINGS, thingOf } from './things.js';
 import { roomScene, loadArt, picture, calm } from './room-scene.js';
 import { RAILS, LOOKS, START, STEP, railOf, railsFor, boxOf, nearest, findRoom, inRoom, move, putAway, repair, wrong } from './room-rules.js';
@@ -11,15 +11,15 @@ import { wardrobePage } from './wardrobe.js';
 import { effectsOn } from './sound.js';
 
 // ---- saving ----
-// Kept on this device first, then sent. What couldn't be sent waits here, and the newest arrangement wins wherever it was made.
-const KEY = () => 'kk-rooms-' + (S.user?.name || '').toLowerCase(), held = () => { try { return JSON.parse(localStorage.getItem(KEY())) || {}; } catch { return {}; } }, hold = o => { try { localStorage.setItem(KEY(), JSON.stringify(o)); } catch {} };
+// Kept on this device first, then sent. It belongs to the progress it was made with, so nothing from before a reset comes back. What couldn't be sent waits here, and the newest arrangement wins wherever it was made.
+const KEY = () => 'kk-rooms-' + (S.user?.name || '').toLowerCase(), held = () => { try { return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(KEY())) || {}).filter(([, r]) => ours(r))); } catch { return {}; } }, hold = o => { try { localStorage.setItem(KEY(), JSON.stringify(o)); } catch {} };
 export const roomAt = place => { const saved = S.data.rooms?.find(r => r.place === place), mine = held()[place]; return mine && mine.ts >= (saved?.ts || 0) ? mine : saved || null; };
 let sending = null, again = false;
 export function sendRooms() {
   if (sending) { again = true; return sending; }
   return sending = (async () => { do { again = false; for (const [place, r] of Object.entries(held())) { try { S.data.rooms = (await api('room', r)).rooms; } catch (e) { if (!e.status || e.status >= 500 || e.status === 401) return; } const now = held(); if (now[place]?.ts === r.ts) { delete now[place]; hold(now); } } } while (again); })().finally(() => { sending = null; });
 }
-export function keepRoom(r) { const o = held(); o[r.place] = { ...r, ts: Math.max(Date.now() + (S.skew || 0), (roomAt(r.place)?.ts || 0) + 1) }; hold(o); S.data.rooms = [...(S.data.rooms || []).filter(x => x.place !== r.place), o[r.place]]; return sendRooms(); }
+export function keepRoom(r) { const o = held(); o[r.place] = { ...r, era: era(), ts: Math.max(Date.now() + (S.skew || 0), (roomAt(r.place)?.ts || 0) + 1) }; hold(o); S.data.rooms = [...(S.data.rooms || []).filter(x => x.place !== r.place), o[r.place]]; return sendRooms(); }
 addEventListener('online', () => S.user && sendRooms());
 
 const GROUP = [['floor', 'Floor', ['floor']], ['step', 'Shoes', ['step']], ['top', 'Table and shelves', ['table', 'shelf']], ['toko', 'Alcove', ['toko', 'scroll']], ['wall', 'On the wall', ['wall']], ['garden', 'Outside', ['garden', 'veranda', 'eave']]], fits = (t, kinds) => t.at.some(k => kinds.includes(k));

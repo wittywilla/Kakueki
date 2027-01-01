@@ -8,10 +8,9 @@ import { basename, dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { parseArgs } from 'node:util';
 import { loadContent, CONTENT, LEVELS, REFERENCE } from '../../server/content.js';
-import { problems, readMoves, spokenIds } from '../../server/course.js';
+import { problems, readMoves, slim } from '../../server/course.js';
 import { voiceKey } from '../../server/recordings.js';
-import { QUESTS } from '../../client/quests.js';
-import { MANGA } from '../../client/manga-data.js';
+import { catalogue } from '../../client/stamp-list.js';
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), '../..'), BUILD = join(ROOT, 'mobile/build'), CACHE = join(BUILD, 'cache'), text = f => readFileSync(join(ROOT, f), 'utf8'), json = f => JSON.parse(text(f)), mb = n => (n / 1e6).toFixed(1) + ' MB';
 const list = (dir, at = '') => readdirSync(dir, { withFileTypes: true }).sort((a, b) => (a.name < b.name ? -1 : 1)).flatMap(e => (e.isDirectory() ? list(join(dir, e.name), at + e.name + '/') : [{ path: at + e.name, bytes: statSync(join(dir, e.name)).size }]));
@@ -39,12 +38,11 @@ function putCourse(to, contentDir) {
   for (const d of ['exams', 'strokes', 'server']) mkdirSync(join(to, d), { recursive: true }); put('content.json', c.json); for (const [l, qs] of Object.entries(c.exams)) put(`exams/${l}.json`, qs);
   const { strokes, credit } = json('third_party/kanjivg/strokes.json'), setOf = i => (i.kind === 'kana' ? i.script : i.kind === 'kanji' && i.level);
   for (const set of ['hiragana', 'katakana', ...LEVELS]) put(`strokes/${set}.json`, { credit, strokes: Object.fromEntries(c.items.filter(i => setOf(i) === set && strokes[i.char]).map(i => [i.char, strokes[i.char]])) });
-  const endings = { ...Object.fromEntries(MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']])), ...Object.fromEntries(spokenIds(c).map(id => [id, ['done']])), ...Object.fromEntries(QUESTS.map(q => [q.id, Object.keys(q.endings)])) };
-  const at = new Map(c.items.map((i, n) => [i.id, n])); // what My Room counts is in every state, so stops name their words by number, which is much shorter
-  const examInfo = Object.fromEntries(LEVELS.map(l => [l, (c.exams[l] || []).reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})]));
-  put('course.json', { etag: c.etag, version: c.course.version, complete: c.complete, items: c.items.map(({ id, kind, level, script }) => ({ id, kind, level, script })), journeys: c.journeys.map(j => j.id), endings, rooms: { kinds: c.journeys.map(j => j.kind), stations: c.stations.map(s => [s.line, s.items.map(i => at.get(i))]), quests: QUESTS.map(q => q.id), talks: spokenIds(c) }, moves: [...moves], examInfo });
+  put('course.json', { ...slim(c, moves), examInfo: { ...Object.fromEntries(LEVELS.map(l => [l, {}])), ...slim(c, moves).examInfo } });
+  put('stamps.json', { list: catalogue(c), stations: c.stations.map(({ line, name, own, items }) => ({ line, name, ...(own && { own }), items })) });
   // The server's own code, as it is. What it takes from files that only run in Node comes from these two instead.
-  for (const f of ['fsrs.js', 'progress.js', 'exam.js']) put('server/' + f, text('server/' + f));
+  for (const f of ['fsrs.js', 'progress.js', 'exam.js', 'follow.js']) put('server/' + f, text('server/' + f));
+  put('server/carried.js', [['shop'], ['express-rules']].reduce((s, [f]) => swap('carried.js', s, `'../client/${f}.js'`, `'../../${f}.js'`), text('server/carried.js')));
   put('server/content.js', `// Made by mobile/tools/pack.mjs from server/content.js.\nexport const LEVELS = ${JSON.stringify(LEVELS)}, REFERENCE = ${JSON.stringify(REFERENCE)};\n`);
   put('server/recordings.js', `// Made by mobile/tools/pack.mjs from server/recordings.js.\nexport const voiceKey = ${voiceKey};\n`);
 }

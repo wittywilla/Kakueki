@@ -116,7 +116,7 @@ export function react(el, name, { after = 0, keep = false } = {}) {
   const who = find(el), q = REACTIONS[name]; if (!who || !q || document.body.classList.contains('testing')) return;
   if (after) return void setTimeout(() => who.isConnected && react(who, name, { keep }), after);
   calm(who); const now = { bits: [], moves: [] }, mike = who.classList.contains('mike'), k = .9 + Math.random() * .25; busy.set(who, now);
-  if (mike) { if (!keep && who.look) now.back = who.look(q.mike); } else { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'), where = readFace(who.dataset.face); g.innerHTML = face(name, where); (who.querySelector('.a-head') || who).append(g); now.bits.push(g); who.classList.add('reacting'); if (q.paws && !still()) { const p = paws(q.paws, where.fur, k); who.append(p); now.bits.push(p); } }
+  if (mike) { if (!keep && who.look) now.back = who.look(q.mike); } else { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'), where = readFace(who.dataset.face); if (where.mark && who.closest('.asker')) where.mark = [where.mark[0] - 6, where.mark[1] + 5]; /* round portraits would cut it off */ g.innerHTML = face(name, where); (who.querySelector('.a-head') || who).append(g); now.bits.push(g); who.classList.add('reacting'); if (q.paws && !still()) { const p = paws(q.paws, where.fur, k); who.append(p); now.bits.push(p); } }
   let lasts = 1700 * k;
   if (!still() && who.animate) {
     const [part, steps, ms] = MOVES[q.move](mike ? (who.clientWidth || 90) / 90 : 1, Math.random() < .5 ? 1 : -1), body = mike ? who.querySelector('svg') : who.closest('.npc') || who, on = (part === 'head' && who.querySelector(mike ? '.m-head' : '.a-head')) || body;

@@ -1,5 +1,5 @@
 // Express challenges: an optional race through a lesson that's already finished, or a whole line. The rules are in express-rules.js, and docs/EXPRESS.md explains them in words.
-import { h, add, fill, go, S, $app, api, card, record, now, speak, silent, hush, speaker, jp, wordFace, face, setting, saveSettings, toast, dayId, uid, LINES, shuffle } from './core.js';
+import { era, ours, h, add, fill, go, S, $app, api, card, record, now, speak, silent, hush, speaker, jp, wordFace, face, setting, saveSettings, toast, dayId, uid, LINES, shuffle } from './core.js';
 import { TIERS, TYPED, PACES, LINE_NEEDS, LINE_TIMES, RUN_POINTS, RUNS_A_DAY, poolOf, draw, settle, decide, isRight, accepts, limitOf, parOf, skillOf, askOf } from './express-rules.js';
 import { makeClock } from './clock.js';
 import { gapThen } from './sentences.js';
@@ -12,7 +12,7 @@ import { mike } from './mascot.js';
 import { rideBar, arrivalScene } from './diorama.js';
 import { doors, train } from './train.js';
 import { cue, sfx } from './sound.js';
-import { stampArt, howEarned } from './stamps.js';
+import { stampArt } from './stamps.js';
 
 const opt = (k, d) => S.settings[k] ?? d, still = () => matchMedia('(prefers-reduced-motion: reduce)').matches, touch = () => matchMedia('(pointer: coarse)').matches;
 const SHORT = ['Rapid', 'Express', 'Limited', 'Bullet'], LOOK = { rapid: '#B8540F', express: '#A3271F', limited: '#7A4FB0', bullet: '#0A5FA0' };
@@ -30,7 +30,8 @@ const keep = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k +
 const take = r => { S.data.wallet = r.wallet; S.data.scenes = r.scenes; S.data.express = r.express; }, drop = id => keep.set(QUEUE, keep.get(QUEUE, []).filter(x => x.id !== id));
 let sending = null;
 export function flushExpress() {
-  return sending ??= (async () => { await null; const got = new Map(); try { for (const b of keep.get(QUEUE, [])) { try { const r = await api('express/finish', b); take(r); got.set(b.id, r); drop(b.id); } catch (e) { if (!(e.status >= 400 && e.status < 500) || e.status === 401 || e.status === 423) break; drop(b.id); toast(e.message); } } } finally { sending = null; } return got; })();
+  // One from before a reset is never sent.
+  return sending ??= (async () => { await null; const got = new Map(); try { for (const b of keep.get(QUEUE, [])) { if (!ours(b)) { drop(b.id); continue; } try { const r = await api('express/finish', b); take(r); got.set(b.id, r); drop(b.id); } catch (e) { if (!(e.status >= 400 && e.status < 500) || e.status === 401 || e.status === 423) break; drop(b.id); toast(e.message); } } } finally { sending = null; } return got; })();
 }
 addEventListener('online', () => S.user && flushExpress());
 
@@ -167,7 +168,7 @@ export function race(run, { aim = 0, calm = false }) {
   function go2() { if (finished) return; if (covered) { later = setTimeout(go2, 200); return; } next(); clock.release('between'); }
   async function end() {
     clock.stop(); const body = { id: run.id, answers, clock: timed ? 'on' : 'off', day: dayId(), run: { scope, questions, input: run.input, pace } }, prev = bestOf(scope), guess = decide({ ...run, started: null }, body, prev ? { ...prev, board: null, par: 1, splits: [] } : null, S.items, now());
-    keep.set(QUEUE, [...keep.get(QUEUE, []), body]); fill(stage, h('p.boot', { role: 'status' }, 'Adding up your time…')); const got = (await flushExpress()).get(run.id) || (keep.get(QUEUE, []).some(x => x.id === run.id) ? (await flushExpress()).get(run.id) : null); if (finished) return; cleanup();
+    keep.set(QUEUE, [...keep.get(QUEUE, []), { era: era(), ...body }]); fill(stage, h('p.boot', { role: 'status' }, 'Adding up your time…')); const got = (await flushExpress()).get(run.id) || (keep.get(QUEUE, []).some(x => x.id === run.id) ? (await flushExpress()).get(run.id) : null); if (finished) return; cleanup();
     const r = got || { ...guess.result, points: null, stamps: [] }; if (!got) S.data.express = { ...S.data.express, [scope]: { tier: guess.keep.tier, final: guess.keep.final, even: guess.keep.even, runs: guess.keep.runs } };
     if (r.timed && (r.first || r.beat)) keep.set(GHOST, { ...keep.get(GHOST, {}), [scope]: { final: r.final, even: r.even, par: r.par, splits: r.splits } }); results(run, answers, r, { ghost, saved: !keep.get(QUEUE, []).some(x => x.id === run.id), prev, calm });
   }
@@ -179,8 +180,6 @@ export function race(run, { aim = 0, calm = false }) {
 // ---- after a race ----
 const NAMES = { rapid: ['かいそく', 'Rapid'], express: ['きゅうこう', 'Express'], limited: ['とっきゅう', 'Limited Express'], bullet: ['しんかんせん', 'Bullet Train'], clean: ['ノーミス', 'Not one miss'], ghost: ['じこベスト', 'Personal best'], line: ['ぜんせん', 'The whole line'], calm: ['マイペース', 'At my own pace'] };
 const pic = (k, got = true) => { const e = h('div.print' + (got ? '' : '.none')); e.innerHTML = stampArt('express', k, got); return e; }; // only ever our own drawings
-export const expressStamps = () => { const got = S.data.scenes?.express || {}, all = Object.keys(NAMES); return !expressOn() && !Object.keys(got).length ? null : h('section.stampset', h('h2', 'Express ', h('small', `${all.filter(k => got[k]).length} of ${all.length}`)), h('ul.stamps', all.map(k => h('li', h('div.stamp' + (got[k] ? '.got' : ''), pic(k, !!got[k]), got[k] ? [h('b', { lang: 'ja' }, NAMES[k][0]), h('span', NAMES[k][1]), h('small', howEarned('express', k))] : h('span', 'Not found yet')))))); };
-export const expressTotals = () => (expressOn() || S.data.scenes?.express ? [Object.keys(S.data.scenes?.express || {}).length, Object.keys(NAMES).length] : [0, 0]);
 
 function results(run, answers, r, { ghost, saved, prev, calm }) {
   const { questions, scope, pace } = run, n = r.n, s = settle(questions, answers, S.items, run.input), t = r.tier, up = t + 1, title = !r.timed ? 'You made it to the end' : t >= 0 ? `You caught ${name(t)}!` : r.beat ? 'Your best time yet' : 'You made it to the end', tierUp = t > (prev?.tier ?? -1);
@@ -191,7 +190,7 @@ function results(run, answers, r, { ghost, saved, prev, calm }) {
   const short = q => { const i = S.items.get(q.i); return ['gap', 'order'].includes(q.f) ? h('span', i.title ? h('span', { lang: 'ja' }, i.title) : '', h('small', i.en)) : answerOf(q); }, board = h('section.xboard'), row = (a, b, c) => h('div', h('dt', a), h('dd', b, c && [' ', h('small', c)]));
   fill($app(), h('main.page.finish.xfinish', { 'data-line': lineOf(scope) }, h('div.xarrive', arrivalScene(lineOf(scope), mike(t >= 2 ? 'love' : t >= 0 || r.beat ? 'proud' : 'cheer', 104)), t >= 0 && h('div.xplate', { style: `--tier:${LOOK[TIERS[t].id]}` }, ja(TIERS[t].jp, TIERS[t].kana))), h('p.arrive', { lang: 'ja' }, t >= 0 ? ja('到着', 'とうちゃく') : ja('お疲れ様', 'おつかれさま')), h('h1', { tabindex: -1 }, title),
     r.timed && h('p.xtime', h('strong', { 'aria-label': spoken(r.final) }, clockText(r.final, true)), r.beat && h('span.xtag', 'Personal best'), r.first && h('span.xtag', 'First time set')), h('p.lead', `${r.right} of ${n} right`, r.longest > 2 && `, ${r.longest} in a row`, '.'), hint && h('p.xhint', hint),
-    (r.stamps.length > 0 || r.points > 0) && h('div.xwon', r.stamps.length > 0 && h('ul', { 'aria-label': 'New stamps' }, r.stamps.map(k => h('li', h('div.slam', pic(k)), h('span', NAMES[k][1])))), r.points > 0 && h('p', h('b', `+${r.points}`), ' points on your card')), !saved && h('p.note', 'You\'re offline, so this run is waiting on your device. Any points and stamps arrive when you\'re back.'),
+    (r.stamps.length > 0 || r.points > 0) && h('div.xwon', r.stamps.length > 0 && h('ul', { 'aria-label': 'New stamps' }, r.stamps.map(k => h('li', h('div.slam', { 'data-stamp-shown': 's:express:' + k }, pic(k)), h('span', NAMES[k][1])))), r.points > 0 && h('p', h('b', `+${r.points}`), ' points on your card')), !saved && h('p.note', 'You\'re offline, so this run is waiting on your device. Any points and stamps arrive when you\'re back.'),
     h('div.stack', h('button.btn.main.wide', { onclick: () => begin(scope, { aim: Math.min(3, Math.max(t, prev?.tier ?? -1) + 1), calm }) }, calm ? 'Go again' : 'Race again'), h('a.btn.wide', { href: homeOf(scope) }, scope.startsWith('line:') ? 'Back to the map' : 'Back to the stop')),
     missed.length > 0 && h('section.panel', h('h2', 'Worth another look'), h('p.muted', 'These are in your reviews now.'), h('ul.xmissed', missed.map(({ q, g }) => h('li', answerOf(q), givenOf(q, g) ? h('small', TYPED.includes(q.f) ? 'You typed ' : 'You chose ', chosen(q, g)) : h('small', 'You skipped this one'))))),
     r.timed && h('section.panel', h('h2', 'Your time'), h('dl.xsum', row('On the clock', clockText(s.used, true)), s.added > 0 && row('Misses', `+${secs(s.added)} s`), s.bonus > 0 && row('Answers in a row', `−${secs(s.bonus)} s`), row('Total', clockText(s.final, true))),

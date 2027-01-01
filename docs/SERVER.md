@@ -53,6 +53,24 @@ You can edit words, kanji, grammar, daily life, Tokyo speech, pitch accent and s
 
 [Writing lessons](CONTENT.md) describes every format. [Changing the course](COURSE-UPDATES.md) covers bigger changes.
 
+## Your own stamps
+
+**Stamps** on the server page is where you make stamps for the people on your server.
+
+1. Choose **Make a stamp**, and give it a name.
+2. Pick a picture or two, a shape and an ink. **Surprise me** makes one for you to start from. Drag a picture to move it, or open **Adjust** for its size, place and angle.
+3. Choose how people get it: for a lesson stop, a story, a conversation, a number of study days, or a date. Or give it by hand, with **Give** beside the stamp.
+4. Save it. It's now in everyone's stamp book, in a part named after your server.
+
+**A picture of your own** can be a PNG or JPEG. Your browser makes it small, then the server draws a fresh copy and keeps only that. Anything else in the file, such as where a photo was taken, is left behind. SVG files aren't accepted.
+
+- If you change a stamp, everyone who has it sees the new look.
+- If you delete one, nobody new can get it, and everyone who has it keeps it.
+- People keep your stamps if they move to another server.
+- Your stamps and their pictures are in your [backups](#backups).
+
+[How stamps work](STAMPS.md) has the details, for developers.
+
 ## Updates
 
 <img src="images/server-updates.webp" width="820" alt="The updates screen, with a button to check for updates and a choice of five channels">
@@ -88,7 +106,23 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **If someone's locked out,** choose **Help them back in**. You get a code that works once, for 24 hours. Give it to them yourself, in person or in a message you trust. On the sign-in page they choose **I forgot my password** and pick a new one. You never see it, and their progress is kept.
 
+**For a child,** choose **Make this a child's account** and pick a PIN. They can learn as before, and anything that could lose progress needs the PIN. You can change what's locked, set a new PIN or turn it off in the same place. [More for parents](PARENTS.md).
+
 **To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
+
+**When people want to start again or leave,** they can do it in their own Settings. You choose how, separately for **resetting progress** and **deleting an account**:
+
+| Choice | What happens |
+|---|---|
+| **They do it themselves** | They confirm with their password, and it's done. *The usual choice* |
+| **They ask you first** | Their request appears on the server page, with what would be erased. You approve or decline it. |
+| **Off** | They see the option, greyed out, and are told to ask you. |
+
+- Approving a request erases everything at once, and Kakueki doesn't make a backup first. That's different from **Remove**, which does.
+- Your older backups still have what was erased, and restoring one, or bringing that person back from it, brings it back. If someone wants to be gone completely, delete the backups that have them.
+- The log says what was done, but never who.
+- Your own account can't be deleted, because a server needs an owner. To close the server and erase everyone's data, stop Kakueki and delete [its data folder](#where-things-are-kept). You can always reset your own progress.
+- **If people create accounts from an app they got in a store,** leave deleting on, or answer requests within a few days. Apple and Google expect everyone who can create an account in an app to be able to delete it. Privacy laws may ask the same of you.
 
 **If you're locked out yourself,** use your recovery code. If you've lost that too, run this in the Kakueki folder on the server computer, with your own account name:
 
@@ -191,7 +225,7 @@ Everything personal is in the **data folder**:
 | `backups/` | Backups |
 | `lessons/` | Your lesson changes |
 | `lessons-history/` | Earlier versions of them, for Undo |
-| `server.json` | Your channel, sign-ups and daily backup choices |
+| `server.json` | Your channel, sign-ups, daily backups, and who can reset or delete |
 
 In the Kakueki folder, `content` is the built-in course, `voice` holds the optional voices, and `.update` keeps the version before the last update.
 

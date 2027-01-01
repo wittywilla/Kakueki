@@ -85,7 +85,13 @@ Counts what's been done from the saved rows, adds `gift:<id>` for everything ear
 
 Arranging works offline. The page keeps the arrangement on the device and sends it when it can. Buying needs the server's answer, because only the server knows whether another device has just spent the same points. In the phone app the "server" is inside the app, so buying always works.
 
-A backup made by the phone app comes back exactly as it was. An export from a server has no wallet, so when it's opened in the phone app, points are worked out again from what was studied, earned things are given again, and points that were spent are free to spend again.
+What waits on a device is tagged with the `era` it was made in, so nothing from before a reset comes back.
+
+**Syncing** ([SYNCING.md](../server/SYNCING.md)) carries `buy` and `room` as events, and `rooms` is one of the tables that's followed. An event's own time decides which arrangement is newest. Whatever's been earned is given again on each side after the events, so both agree. **Joining** two copies keeps the newest arrangement of each place, then leaves out anything the person doesn't own.
+
+**A reset** empties `rooms` and `wallet`, and takes off anything that isn't free ([ERASING.md](../server/ERASING.md)).
+
+A backup comes back exactly as it was. One from an older server has no wallet, so points are worked out again from what was studied, earned things are given again, and points that were spent are free to spend again.
 
 ## What counts as earned
 
