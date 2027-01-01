@@ -18,12 +18,23 @@ async function open(t) {
 // Every file there is, looked through byte by byte.
 const everywhere = (dir, text, skip) => readdirSync(dir, { recursive: true }).filter(f => !skip?.test(f) && statSync(join(dir, f)).isFile()).filter(f => { const b = readFileSync(join(dir, f)); return b.includes(text) || b.includes(Buffer.from(text, 'utf16le')); });
 
-test('every table that belongs to someone is written down, and goes with them', async t => {
-  const { app } = await open(t), doc = readFileSync(new URL('../server/ERASING.md', import.meta.url), 'utf8'), db = app.db;
-  for (const { name } of db.prepare("SELECT name FROM sqlite_schema WHERE type='table'").all()) {
-    const cols = db.prepare(`PRAGMA table_info("${name}")`).all().map(c => c.name); assert.ok(doc.includes(`| ${name} |`) || name === 'secrets', `${name} isn't in server/ERASING.md: say what a reset and a deletion do to it`);
-    if (cols.includes('user')) assert.ok(db.prepare(`PRAGMA foreign_key_list("${name}")`).all().some(k => k.table === 'users' && k.on_delete === 'CASCADE'), name); else assert.ok(['users', 'secrets'].includes(name), `${name}: whose is it?`);
+const DOC = readFileSync(new URL('../server/ERASING.md', import.meta.url), 'utf8'), NOBODYS = DOC.match(/\*\*Not anyone's tables:\*\*([^.]*)\./)[1].match(/\w+/g);
+// What's wrong with how a database keeps people's things. An empty list is fine.
+function undecided(db) {
+  const bad = [], Q = s => db.prepare(s).all();
+  for (const { name } of Q("SELECT name FROM sqlite_schema WHERE type='table' AND name NOT LIKE 'sqlite_%'")) {
+    const cols = Q(`PRAGMA table_info("${name}")`), keys = Q(`PRAGMA foreign_key_list("${name}")`).filter(k => k.table === 'users'), row = DOC.includes(`| ${name} |`), no = why => bad.push(`${name}: ${why}`);
+    if (!row && !NOBODYS.includes(name)) no('server/ERASING.md has to say what a reset and a deletion do to it'); if (name === 'users') continue;
+    for (const k of keys) if (!['CASCADE', 'SET NULL'].includes(k.on_delete)) no(`${k.from} has to go when that person is deleted`);
+    for (const c of cols) if (/^(user|owner|person|people|who|by|from|to|maker|author|friend|guest|host|sender|giver|visitor|parent|child)(_?id)?$|(user|person)(_?id)?$/i.test(c.name) && /INT/i.test(c.type) && !keys.some(k => k.from === c.name)) no(`${c.name} looks like someone's number, so it needs REFERENCES users`);
+    if (row && !cols.some(c => c.name === 'user')) no('a reset can only empty it if the person\'s column is called user'); if (!row && keys.length) no('it isn\'t nobody\'s, because it has people in it');
   }
+  return bad;
+}
+test('every table that belongs to someone is written down, and goes with them', async t => {
+  const { app } = await open(t), db = app.db; assert.deepEqual(undecided(db), []);
+  // The check itself: each of these has to be noticed.
+  for (const [sql, want] of [['CREATE TABLE room(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, item TEXT)', /ERASING/], ['CREATE TABLE room(user INTEGER, item TEXT)', /REFERENCES/], ['CREATE TABLE room(id TEXT, guest INTEGER)', /guest looks/], ['CREATE TABLE room(user INTEGER REFERENCES users, item TEXT)', /has to go/], ['CREATE TABLE room(note TEXT)', /ERASING/]]) { db.exec(sql); assert.match(undecided(db).join('\n'), want, sql); db.exec('DROP TABLE room'); }
 });
 test('resetting erases progress and keeps the account', async t => {
   const { who, study, count, idOf, app } = await open(t), a = await who('Ada'), b = await who('Ada', 'login'), c = await who('Cy'), id = idOf('Ada'); await study(a, 'ada'); await study(c, 'cy');
@@ -48,6 +59,8 @@ test('after a deletion, nothing of them is left in the database or the data fold
   const { who, study, owner, app, dir, idOf } = await open(t), name = 'Zephyrine Quokka', a = await who(name), b = await who(name, 'login'), c = await who('Cy'); await study(c, 'cymbal'); await study(a, 'zephyr'); const id = idOf(name), u = app.db.prepare('SELECT * FROM users WHERE id=?').get(id);
   const traces = [name, 'zephyr-answer', 'zephyr-voice', 'zephyr wrote', 'zephyr logs', 'zephyr-join', 'zephyr', u.pass, u.salt, u.recovery, u.era, K(a.token()), K(b.token())]; app.db.exec('PRAGMA wal_checkpoint(PASSIVE)'); for (const x of traces) assert.ok(everywhere(dir, x).length, 'the search itself works: ' + x);
   await owner('admin/backup', { do: 'make' }); assert.deepEqual((await a('erase')).backups, { daily: false, days: 7, other: true });
+  await a('controls/on', { salt: K('s').slice(0, 32), key: K('pin'), recovery: K('code'), locks: [], most: null }); app.db.prepare("INSERT INTO erasures VALUES(?,'reset',1,'declined')").run(id);
+  for (const { name: n } of app.db.prepare("SELECT name FROM sqlite_schema WHERE type='table'").all()) if (n !== 'users' && !NOBODYS.includes(n)) assert.ok(app.db.prepare(`SELECT count(*) n FROM "${n}" WHERE user=?`).get(id).n, `study() puts nothing in ${n}, so this can't tell whether it's erased`);
   const r = await a('erase', { what: 'delete', mode: 'self', key: K(name) }); assert.ok(r.gone); assert.equal((await a('state')).status, 401); assert.equal((await b('state')).status, 401, 'every device'); assert.equal((await b('reviews', { reviews: [] })).status, 401); assert.equal((await (await who())('login', ID(name))).status, 401);
   for (const x of traces) assert.deepEqual(everywhere(dir, x, /^backups/), [], x); for (const { name: n } of app.db.prepare("SELECT name FROM sqlite_schema WHERE type='table'").all()) if (app.db.prepare(`PRAGMA table_info("${n}")`).all().some(k => k.name === 'user')) assert.equal(app.db.prepare(`SELECT count(*) n FROM "${n}" WHERE user=?`).get(id).n, 0, n);
   assert.ok(everywhere(dir, 'cymbal').length, 'someone else\'s is still there'); assert.equal((await c('state')).cards.length, 35); assert.equal(everywhere(join(dir, 'backups'), name).length, 1, 'as the page says, older backups still have it'); assert.ok(!JSON.stringify(recentLog()).includes('Zephyr'));
@@ -98,4 +111,22 @@ test('with parental controls, the PIN is needed as well as the password', async 
   await a('controls/open', { key: PIN }); assert.equal((await ask('reset', K('wrong'))).status, 403, 'and neither is the PIN'); assert.equal(count('reviews', id), 30); assert.equal((await ask('reset')).done, true); assert.equal(count('reviews', id), 0); assert.equal(count('controls', id), 1, 'a reset isn\'t a way around them'); assert.equal(row().era_why, 'reset');
   assert.equal((await a('controls/close', { era: was })).status, 200, 'the PIN works whatever the page last heard'); await set({ deleteAccount: 'ask' }); assert.equal((await ask('delete', K('Kid'), 'ask')).status, 423, 'asking needs it too'); await set({ deleteAccount: 'self' });
   await a('controls/open', { key: PIN }); assert.ok((await ask('delete')).gone); const b = await who('New'); assert.equal(idOf('New'), id); assert.equal((await b('controls')).on, false, 'the next person with this number has none');
+});
+// Sounds, looks, what's been asked about already, and which server the app is connected to.
+// The tables are the ones in docs/STAMPS.md, for as long as stamps are on a branch of their own.
+const DEVICE = ['kk-voices', 'kk-mute', 'kk-sfx', 'kk-server', 'kk-untimed', 'kk-hearing', 'kk-hearing-no', 'kk-hearing-asked', 'kk-keys', 'kk-ime', 'kk-tate', 'kk-scenery', 'kk-tutor', 'kk-sv-'];
+const STAMPS = `CREATE TABLE IF NOT EXISTS stamps(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, stamp TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID;
+  CREATE TABLE IF NOT EXISTS stamp_designs(id TEXT PRIMARY KEY, stamp TEXT NOT NULL, created INTEGER NOT NULL, updated INTEGER NOT NULL) WITHOUT ROWID; CREATE TABLE IF NOT EXISTS stamp_pictures(id TEXT PRIMARY KEY, png BLOB NOT NULL, ts INTEGER NOT NULL);`;
+test('stamps go with a reset and a deletion, with the pictures nobody else has', async t => {
+  const { who, idOf, count, app, dir } = await open(t), db = app.db; db.exec(STAMPS); assert.deepEqual(undecided(db), []); const a = await who('Ada'), c = await who('Cy'), A = idOf('Ada'), C = idOf('Cy');
+  const P = n => K('picture ' + n).slice(0, 32), pic = id => JSON.stringify({ en: 'Given by hand', design: { picture: { id } } }), give = (u, id, n) => db.prepare('INSERT INTO stamps VALUES(?,?,1,?)').run(u, id, n && pic(P(n))), has = n => !!db.prepare('SELECT 1 FROM stamp_pictures WHERE id=?').get(P(n));
+  const fill = u => { for (const n of ['hers', 'shared', 'design', 'unsaved']) db.prepare('INSERT OR IGNORE INTO stamp_pictures VALUES(?,?,?)').run(P(n), Buffer.from('dots of ' + n), Date.now()); give(u, 'own:aaaaaaaa:aaaaa1', 'hers'); give(u, 'own:aaaaaaaa:aaaaa2', 'shared'); give(u, 'own:bbbbbbbb:bbbbb1', 'design'); give(u, 's:one', null); };
+  db.prepare('INSERT INTO stamp_designs VALUES(?,?,1,1)').run('own:bbbbbbbb:bbbbb1', pic(P('design'))); give(C, 'own:aaaaaaaa:aaaaa2', 'shared');
+  for (const what of ['reset', 'delete']) { fill(A); await a('erase', { what, mode: 'self', key: K('Ada') }); assert.equal(count('stamps', A), 0, what); assert.deepEqual(['hers', 'shared', 'design', 'unsaved'].map(has), [false, true, true, true], what); assert.deepEqual(everywhere(dir, 'dots of hers'), [], 'the picture itself is gone from the file'); }
+  assert.equal(count('stamps', C), 1); assert.equal((await c('state')).status, 200); assert.equal(db.prepare('SELECT count(*) n FROM stamp_designs').get().n, 1);
+});
+test('everything a browser keeps is either cleared with the person or known to be about the device', () => {
+  const at = new URL('../client/', import.meta.url), all = new Set(); for (const f of readdirSync(at).filter(f => f.endsWith('.js'))) { const s = readFileSync(new URL(f, at), 'utf8').replace(/(EventListener|Event|contains)\(\s*'kk-[\w-]*'/g, ''); for (const [, k] of s.matchAll(/['"`](kk-[\w-]*)/g)) all.add(k); }
+  const erase = readFileSync(new URL('erase.js', at), 'utf8'), mine = [...erase.match(/const MINE = \[([^\]]*)\]/)[1].matchAll(/'([^']+)'/g)].map(m => m[1]), named = [...erase.match(/\.\.\.\[([^\]]*)\]\.map\(x => `kk-/)[1].matchAll(/'([^']+)'/g)].map(m => `kk-${m[1]}-`);
+  assert.deepEqual([...all].filter(k => k !== 'kk-' && !mine.includes(k) && !named.includes(k) && !DEVICE.includes(k)), [], 'if it belongs to a person, add it to client/erase.js and server/ERASING.md, or else to DEVICE in this test'); for (const k of [...mine, ...named]) assert.ok(DOC.includes('`' + k), k);
 });

@@ -1,4 +1,5 @@
-import test, { after, before } from 'node:test'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto'; import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url';
+import test, { after, before } from 'node:test'; import assert from 'node:assert/strict'; import { TABLES } from '../inside/store.js';
+import { createHash } from 'node:crypto'; import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url';
 import { pack } from '../tools/pack.mjs'; import { createApp } from '../../server/index.js'; import { createRecordings, packVoice, voiceKey } from '../../server/recordings.js'; import { CAST } from '../../client/cast.js'; import { fakeIdb } from './idb.js';
 const DAY = 86400000, NOW = Date.parse('2027-01-10T12:00:00Z'), K = s => createHash('sha256').update(s).digest('hex'), web = globalThis.fetch, home = mkdtempSync(join(tmpdir(), 'kk-inside-')), out = join(home, 'inside'), ASKED = []; let n = 0;
 before(() => pack({ out, voice: false, log() {} })); after(() => rmSync(home, { recursive: true, force: true }));
@@ -134,4 +135,12 @@ test('with parental controls, erasing on the device needs the PIN, and a reset l
   for (const what of ['reset', 'delete']) { const r = await erase(what); assert.deepEqual([r.status, r.body.need, r.body.lock], [423, 'pin', what]); } assert.equal(await era(), was, 'nothing was erased');
   await b.post('/api/controls/open', { key: P }); assert.equal((await erase('reset')).status, 200); assert.notEqual(await era(), was); assert.equal((await b.get('/api/controls')).body.on, true);
   assert.equal((await b.post('/api/controls/close', { era: was })).status, 200, 'the PIN works whatever the page last heard'); assert.equal((await erase('delete')).status, 423); await b.post('/api/controls/open', { key: P }); assert.equal((await erase('delete')).status, 200); assert.equal((await b.get('/api/controls')).body.on, false, 'a fresh start has none');
+});
+test('everything kept on the device is emptied, whatever is added later', async t => {
+  still(t); const b = await open(), ask = r => new Promise((yes, no) => { r.onsuccess = () => yes(r.result); r.onerror = () => no(r.error); }), d = await ask(b.idb.open('kakueki-inside')), stores = ['about', ...TABLES], known = ['rev', 'settings', 'course', 'era', 'kept', 'controls'];
+  for (const what of ['reset', 'delete']) {
+    await b.post('/api/tap', { day: day(NOW) }); assert.ok(await ask(d.transaction('wallet').objectStore('wallet').count())); await b.post('/api/erase', { what, sure: true });
+    for (const s of stores.filter(s => s !== 'about')) assert.equal(await ask(d.transaction(s).objectStore(s).count()), 0, `${what}: ${s}`);
+    assert.deepEqual((await ask(d.transaction('about').objectStore('about').getAllKeys())).filter(k => !known.includes(k)), [], 'something new in "about": say in server/ERASING.md what erasing does to it, then add it here'); assert.deepEqual(await ask(d.transaction('about').objectStore('about').get('kept')), []);
+  }
 });

@@ -17,6 +17,14 @@ const DID = { reset: 'reset their progress', delete: 'deleted their account' };
 export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, conf = () => ({}), backups = () => [], daily = () => false, desktop = process.env.KAKUEKI_DESKTOP === '1', forgotten = () => {}, dropBackups = () => {}, signOut = () => {} }) {
   db.exec("CREATE TABLE IF NOT EXISTS erasures(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, what TEXT NOT NULL, ts INTEGER NOT NULL, status TEXT NOT NULL, PRIMARY KEY(user, what)) WITHOUT ROWID");
   const tables = () => db.prepare("SELECT m.name FROM sqlite_schema m WHERE m.type='table' AND EXISTS(SELECT 1 FROM pragma_table_info(m.name) c WHERE c.name='user') ORDER BY m.name").all().map(t => t.name);
+  const there = t => !!db.prepare("SELECT 1 FROM sqlite_schema WHERE type='table' AND name=?").get(t);
+  // A picture on a stamp is kept once, whoever has it. The ones only this person's stamps used go along with them. Gives back what to do once their stamps are gone.
+  function pictures(id) {
+    if (!there('stamps') || !there('stamp_pictures')) return () => {};
+    const theirs = db.prepare('SELECT p.id FROM stamp_pictures p WHERE EXISTS(SELECT 1 FROM stamps s WHERE s.user=? AND instr(s.stamp, p.id))').all(id);
+    return () => { for (const p of theirs) db.prepare('DELETE FROM stamp_pictures WHERE id=?1 AND NOT EXISTS(SELECT 1 FROM stamps WHERE instr(stamp, ?1)) AND NOT EXISTS(SELECT 1 FROM stamp_designs WHERE instr(stamp, ?1))').run(p.id); };
+  }
+  const MADE = ['stamp_designs', 'stamp_pictures']; // what the owner made for everyone. It only goes when they erase a whole desktop app.
   const alone = () => sql('SELECT count(*) n FROM users').get().n === 1, modeOf = what => { const m = conf()[CONF[what]]; return MODES.includes(m) ? m : 'self'; };
   // The owner decides for everyone else, so nothing holds them back from their own reset. Without them nobody could look after the server.
   // In the desktop app, someone who is the only person there may erase it all, and the app goes back to its first page.
@@ -35,7 +43,7 @@ export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, co
   function reset(user) {
     const era = newEra();
     tx(() => {
-      for (const t of tables()) if (!KEPT.has(t)) db.prepare(`DELETE FROM "${t}" WHERE user=?`).run(user.id);
+      const after = pictures(user.id); for (const t of tables()) if (!KEPT.has(t)) db.prepare(`DELETE FROM "${t}" WHERE user=?`).run(user.id); after();
       sql('UPDATE joins SET before=NULL WHERE user=?').run(user.id); // the ids stay, so a late retry can't copy anything in again
       sql("DELETE FROM erasures WHERE user=? AND what='reset'").run(user.id);
       const set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings); for (const k of PLACES) delete set[k]; for (const k of ['hat', 'design']) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k];
@@ -45,7 +53,7 @@ export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, co
   }
   // Nobody else has anything here, so their copies on this computer go too.
   const wipes = user => desktop && isOwner(user) && alone();
-  function remove(user) { const all = wipes(user); tx(() => { for (const t of tables()) db.prepare(`DELETE FROM "${t}" WHERE user=?`).run(user.id); sql('DELETE FROM users WHERE id=?').run(user.id); }); forgotten(user); if (all) dropBackups(); scrub(); return { gone: true }; }
+  function remove(user) { const all = wipes(user); tx(() => { const after = pictures(user.id); for (const t of tables()) db.prepare(`DELETE FROM "${t}" WHERE user=?`).run(user.id); sql('DELETE FROM users WHERE id=?').run(user.id); after(); if (all) for (const t of MADE) if (there(t)) db.exec(`DELETE FROM ${t}`); }); forgotten(user); if (all) dropBackups(); scrub(); return { gone: true }; }
   const run = { reset, delete: remove };
 
   return {
@@ -62,7 +70,7 @@ export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, co
       if (mode(u, what) === 'owner') throw new Fail(400, 'The owner\'s account can\'t be deleted here.'); run[what](u); console.log(`The owner approved a request to ${what === 'reset' ? 'reset progress' : 'delete an account'}. It's done.`); return { ok: true };
     },
     routes: {
-      'GET /api/erase': ({ user }) => ({ reset: { mode: mode(user, 'reset'), request: request(user, 'reset') }, delete: { mode: mode(user, 'delete'), request: request(user, 'delete') }, has: has(user.id), backups: copies(), wipes: wipes(user) }),
+      'GET /api/erase': ({ user }) => ({ reset: { mode: mode(user, 'reset'), request: request(user, 'reset') }, delete: { mode: mode(user, 'delete'), request: request(user, 'delete') }, has: { ...has(user.id), ...(wipes(user) && there('stamp_designs') && { designs: db.prepare('SELECT count(*) n FROM stamp_designs').get().n }) }, backups: copies(), wipes: wipes(user) }),
       // mode: what the page said would happen. If the owner has changed it since, nothing happens, and the page says so.
       'POST /api/erase': async ({ user, body, req, res, token }) => {
         const { what } = body; if (!WHAT.includes(what)) throw new Fail(400, 'Something was missing from that. Reload the page, then try again.'); accounts.need(body, 'key');

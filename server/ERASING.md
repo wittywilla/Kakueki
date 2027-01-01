@@ -17,20 +17,27 @@ What belongs to a person, who may erase it, and the routes and storage behind bo
 | writing | writing practice | Deleted | Deleted |
 | wallet | study days, goals, gifts, purchases. Points and streaks come from here. | Deleted | Deleted |
 | exams | practice tests | Deleted | Deleted |
+| stamps | the stamp book, with stamps the owner gave them. | Deleted | Deleted |
 | joins | backups made when an app connected | `before` becomes null, rows stay | Deleted |
 | reports | problem reports they sent | Stay | Deleted |
 | controls | parental controls | Stay, or a reset would be a way around them | Deleted |
 | erasures | requests to the owner | The `reset` row is deleted | Deleted |
 
-Any other table with a `user` column is emptied by both. A new table needs `user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE`, and a row above. `test/erase.test.js` fails without it.
+Any other table with a `user` column is emptied by both. A new table needs `user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE`, and a row above. If it has another column with someone's number in it, such as who a message is from, that one needs `REFERENCES users ON DELETE CASCADE` or `SET NULL` too, and its row says what a reset does to it. `test/erase.test.js` fails until all of that is there, and until its `study()` puts something in the table.
 
-**Not anyone's:** `secrets` in the database. In the data folder: `server.json`, `lessons*`, `imported.json`, `last-good-course.json`, `voice/` (course lines made by a voice engine), `recordings/`, `listening/` and `engines/`. What people say into the microphone is never saved. The log is kept in memory only, and has no names.
+**Pictures on stamps:** `stamp_pictures` has each picture once. Those that only this person's stamps used are deleted with them, straight away. Ones in the owner's designs, or in someone else's book, stay.
+
+**Not anyone's tables:** `secrets`, `stamp_designs`, `stamp_pictures`. The last two are the owner's work for everyone. They go only when the one person in a desktop app deletes their account.
+
+**Not anyone's files,** in the data folder: `server.json`, `lessons*`, `imported.json`, `last-good-course.json`, `voice/` (course lines made by a voice engine), `recordings/`, `listening/` and `engines/`. What people say into the microphone is never saved. The log is kept in memory only, and has no names.
 
 **In memory:** wrong guesses, connection attempts and connection tickets for the account are forgotten on deletion. Account numbers are used again, so a ticket left behind would sign someone in to the next person's account.
 
 **In `backups/`:** whole copies of the database. Nothing is taken out of them. `auto-…` are the daily ones: the newest 7 are kept while daily backups are on. All others stay until the owner deletes them: `manual-`, `before-update-`, `before-restore-`, `before-removal-`, `before-return-`, `before-course-change-`. Restoring one brings the person's data back, and so does bringing back just that person (`server/bringback.js`), which gives them a new `era`, so a device that hasn't heard can't add anything from before.
 
-**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>` and `kk-today-<name>` (not sent yet), and `kk-deck`. The device that did it clears them. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared.
+**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>`, `kk-today-<name>` and `kk-later-<name>` (not sent yet), `kk-deck`, and `kk-content` (the course, from older versions). The device that did it clears them. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared. Everything else there is about the device, and listed as `DEVICE` in `test/erase.test.js`, which fails for a new one until it's in either list.
+
+**In the app with everything inside:** every store in `KEYS` in `mobile/inside/store.js` is emptied by both. In `about`, a reset keeps `settings`, `course` and `controls`, and deleting keeps `course`.
 
 ## Really gone
 

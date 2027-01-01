@@ -11,7 +11,7 @@ const n = (x, one, many) => `${x.toLocaleString()} ${x === 1 ? one : many}`, whe
 const inside = () => !!S.user.inside, here = () => (S.user.desktop ? 'this computer' : inside() ? 'this device' : 'this server');
 // What this browser keeps for one person. Everything else it remembers is about the device, such as sound being off.
 const MINE = ['kk-state', 'kk-content', 'kk-deck'], drop = k => { try { localStorage.removeItem(k); } catch {} };
-const forget = name => { for (const k of [...MINE, ...['queue', 'writing', 'today'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
+const forget = name => { for (const k of [...MINE, ...['queue', 'writing', 'today', 'later'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
 // Nobody is signed in here any more, so the copy kept for studying offline goes. Answers that are still waiting stay, for when they sign in again.
 export const tidyUp = () => drop('kk-state');
 
@@ -31,7 +31,7 @@ const list = (title, rows) => [h('h3', title), h('ul.er-list', rows.map(r => h('
 // The words for each of the two, in each place. ask: the owner has to agree first.
 function words(what, d, ask) {
   const on = here(), del = what === 'delete', dev = inside(), owner = S.user.owner, linked = dev && place(), app = !dev && / KakuekiJoin\/1/.test(navigator.userAgent);
-  const gone = erased(d.has); if (del && controls()) gone.push('Parental controls, and their PIN'); if (del) gone.push(...(dev ? ['Your settings and backups on this device'] : [`Your account, ${S.user.name}, with its password and recovery code`, 'Your settings, and any backups of your progress kept with your account', d.has.reports > 0 && n(d.has.reports, 'problem report you sent', 'problem reports you sent'), d.wipes && 'Every backup Kakueki made on this computer'])); else gone.push('Any backups of your progress kept with your account');
+  const gone = erased(d.has); if (del && controls()) gone.push('Parental controls, and their PIN'); if (del) gone.push(...(dev ? ['Your settings and backups on this device'] : [`Your account, ${S.user.name}, with its password and recovery code`, 'Your settings, and any backups of your progress kept with your account', d.has.reports > 0 && n(d.has.reports, 'problem report you sent', 'problem reports you sent'), d.has.designs > 0 && n(d.has.designs, 'stamp you designed', 'stamps you designed'), d.wipes && 'Every backup Kakueki made on this computer'])); else gone.push('Any backups of your progress kept with your account');
   const stay = del ? [dev && 'The Kakueki app and its lessons. To remove those too, delete the app.', d.wipes && !dev && 'Kakueki itself, and any lessons you changed', linked && `Your account and progress on ${linked.name || linked.url}. To erase those, open that server and use its Settings.`, app && 'The progress this app had on this device before you connected. To erase that too, disconnect first, then open Settings.'] : [dev ? 'Your settings' : 'Your account, password and settings', controls() && 'Parental controls, and their PIN', !dev && d.has.reports > 0 && 'Problem reports you sent', linked && `Your progress on ${linked.name || linked.url}`, app && 'The progress this app had on this device before you connected. To erase that too, disconnect first, then open Settings.'];
   return {
     button: ask ? (del ? 'Ask to delete my account' : 'Ask to reset my progress') : del ? (dev ? 'Erase everything on this device' : 'Delete my account') : 'Reset my progress',
