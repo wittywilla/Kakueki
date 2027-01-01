@@ -137,7 +137,7 @@ Two extras are optional, and run on your server.
 | | What it adds | Made with |
 |---|---|---|
 | **Voices** | A choice of voices, and speech for lessons you've written or changed | [VOICEVOX](https://voicevox.hiroshiba.jp) |
-| **Speech** | Checks what people say in Echo | [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) on [whisper.cpp](https://github.com/ggml-org/whisper.cpp) |
+| **Speech** | Gives **Say this** a second opinion on what people say | [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) on [whisper.cpp](https://github.com/ggml-org/whisper.cpp) |
 
 The easy way is the two downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases). [Unpack them into the `voice` folder](INSTALL.md#9-add-natural-voices-and-speech-recognition), and Kakueki starts and stops them for you.
 

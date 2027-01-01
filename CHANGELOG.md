@@ -31,6 +31,7 @@ The first version for people to try.
 - Four station mascots, each with their own jokes.
 - A train game: local, semi-express or express? Read the stopping chart and the sign on the train before you get on.
 - The highlight that follows the voice now covers the furigana too, in light and dark, and long lines wrap properly in Firefox.
+- **Say this**: speak aloud in every lesson, from kana to N1, and hear at once how clear you were. On the website's demo too, where the microphone used to be blocked. It's graded on your own device, shows your melody beside Kakueki's, and replaces Echo in the games.
 - The "Built with heavy use of AI" plate on the map now opens Settings at the full notice, not at the top.
 - Every side quest ending has its own ink stamp, 118 in all with the reading quests, and the picture shows how you earned it. Find them in the stamp book.
 - The lost child in the supa is drawn now: tears, a worried manager, and a hug at the end. The mum's hat is shown, too.
