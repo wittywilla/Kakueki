@@ -13,8 +13,8 @@ async function bringBack(input) {
   const [f] = input.files; if (!f) return; let file, it; try { await waiting(); file = await f.text(); it = await api('restore', { file, check: true }); } catch (e) { return toast(e.status ? e.message : 'That file couldn\'t be opened. Try another copy of it.'); } finally { input.value = ''; }
   const when = new Date(it.exported || NaN), n = (x, one, many) => `${x.toLocaleString()} ${x === 1 ? one : many}`, err = h('p.err', { role: 'alert' });
   const yes = h('button.btn.main.wide', { type: 'button', onclick: async () => {
-    yes.disabled = true; err.textContent = '';
-    try { await waiting(); await api('restore', { file }); } catch (e) { err.textContent = e.message; yes.disabled = false; return; }
+    yes.disabled = true; yes.textContent = 'Just a moment…'; err.textContent = '';
+    try { await waiting(); await api('restore', { file }); } catch (e) { err.textContent = e.message; yes.disabled = false; yes.textContent = 'Replace my progress'; return; }
     for (const k of ['queue', 'writing', 'today']) try { localStorage.removeItem(`kk-${k}-`); } catch {}
     close(); try { await loadAll(); } catch { return location.reload(); } dispatchEvent(new Event('kk-line')); go('#/'); toast('Your data is back.');
   } }, 'Replace my progress');
