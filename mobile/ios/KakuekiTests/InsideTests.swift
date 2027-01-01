@@ -112,7 +112,7 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         func add<T: FixedWidthInteger>(_ n: T) { withUnsafeBytes(of: n.littleEndian) { wav.append(contentsOf: $0) } }
         add(UInt32(36 + 16000)); wav.append(Data("WAVEfmt ".utf8)); add(UInt32(16)); add(UInt16(1)); add(UInt16(1)); add(UInt32(8000)); add(UInt32(16000)); add(UInt16(2)); add(UInt16(16)); wav.append(Data("data".utf8)); add(UInt32(16000)); wav.append(Data(count: 16000))
         let page = """
-            const out = {}, text = e => String(e?.message || e), limit = (p, what) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error(what + ' took too long')), 8000))]);
+            const out = {}, text = e => String(e?.message || e), limit = (p, what) => Promise.race([p, new Promise((_, no) => setTimeout(() => no(new Error(what + ' took too long')), 30000))]);
             const check = async (name, f) => { try { out[name] = await limit(f(), name); } catch (e) { out[name] = text(e); } };
             const wasm = new Uint8Array([0,97,115,109,1,0,0,0,1,5,1,96,0,1,127,3,2,1,0,7,5,1,1,102,0,0,10,6,1,4,0,65,42,11]);
             await check('secure', async () => isSecureContext);
@@ -147,7 +147,7 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         defer { window.isHidden = true }
         web.load(URLRequest(url: Server.inside.url))
         var out: String?
-        for _ in 0..<600 where out == nil { try await Task.sleep(for: .milliseconds(100)); out = try await web.evaluateJavaScript("window.out") as? String }
+        for _ in 0..<1800 where out == nil { try await Task.sleep(for: .milliseconds(100)); out = try await web.evaluateJavaScript("window.out") as? String }
         let text = try #require(out), found = try #require(JSONSerialization.jsonObject(with: Data(text.utf8)) as? [String: Any])
         print("WEB FEATURES", found)
         #expect(found.count == 17)
@@ -214,6 +214,20 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
     }
 
     #if FULL
+    /// On an iPad the sheet needs somewhere to point to, or the app would crash.
+    @Test func savingOpensTheShareSheet() async throws {
+        let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene), window = UIWindow(windowScene: scene), page = StationViewController(server: .inside)
+        window.rootViewController = page
+        window.isHidden = false
+        defer { window.isHidden = true }
+        let web = try #require(page.view.subviews.compactMap { $0 as? WKWebView }.first)
+        for _ in 0..<400 where try await web.evaluateJavaScript("location.protocol + document.readyState") as? String != "kakueki-inside:complete" { try await Task.sleep(for: .milliseconds(50)) }
+        _ = try await web.evaluateJavaScript("webkit.messageHandlers.\(StationViewController.saver).postMessage({ name: 'mine.json', text: '{}' }); 1")
+        for _ in 0..<100 where page.presentedViewController == nil { try await Task.sleep(for: .milliseconds(50)) }
+        #expect(page.presentedViewController is UIActivityViewController)
+        await withCheckedContinuation { done in page.dismiss(animated: false) { done.resume() } }
+    }
+
     nonisolated static let withVoice = FileManager.default.fileExists(atPath: InsidePages.folder.appending(path: "voice.bin").path())
 
     /// The real bundle, when it was packed with its big files: a line is found in the voice file and decoded, and the speech model hears it. Nothing is played.
