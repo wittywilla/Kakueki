@@ -59,3 +59,18 @@ test('Mike in every mood and hat, the trains, the view along the line, the trave
 test('drawings kept as files or written straight into the code', () => {
   const at = new URL('../client/', import.meta.url), dirs = ['', 'icons/']; for (const d of dirs) for (const f of readdirSync(new URL(d, at)).filter(f => /\.(js|svg|html)$/.test(f))) { const s = readFileSync(new URL(d + f, at), 'utf8'); if (f.endsWith('.svg')) add(f, s.replace(/<\?.*?\?>|<!--[\s\S]*?-->/g, '')); for (const [, v] of s.matchAll(/[\s']d(?:="|: '|', ')([Mm][^"'`$]*)["']/g)) { const no = badPath(v); if (no) all.set(`${f}: ${no}`, 1); } } assert.ok(content); clean();
 });
+test('faults that were once in the pictures stay out of them', async () => {
+  const art = await import('../client/art.js'), { train } = await import('../client/train.js'), { MANGA } = await import('../client/manga-data.js'), { draw } = await import('../client/manga-art.js'), { diorama } = await import('../client/diorama.js');
+  // Two drawings on one page may only share an id when what it names is the same, or one takes the other's colours.
+  const ids = new Map(); for (const name of Object.keys(art.FRAMES)) for (const weather of ['sun', 'rain', 'evening']) for (const [whole, id] of art.frame(name, { weather, place: {} }).matchAll(/<linearGradient id="([^"]+)".*?<\/linearGradient>/g)) { assert.equal(ids.get(id) ?? whole, whole, id); ids.set(id, whole); }
+  // The train's open doors slide behind the wall, and never show in the windows beside them.
+  const cars = train(3, 1), leaf = cars.indexOf('class="leaf'), group = cars.lastIndexOf('<g clip-path=', leaf); assert.ok(leaf > 0 && group > 0 && !cars.slice(group, leaf).includes('</g>'));
+  // A roof made only of lines lets the town behind show through, so there's paper under it.
+const town = MANGA.find(m => m.id === 'm-l-yuki').panels.map(x => draw(x)).join(''), roof = [...town.matchAll(/<path d="M-84-20[^"]*" fill="([^"]*)"/g)].map(m => m[1]); assert.ok(roof.length); roof.forEach((fill, i) => assert.equal(fill, i % 2 ? 'url(#dense)' : '#FFFEFA'));
+  // The clouds are as wide as the widest screens, so they're never blown up and cut off.
+  put.length = 0; diorama('N5'); const [, w, tall] = put.join('').match(/dio-clouds" viewBox="0 0 (\d+) (\d+)"/); assert.ok(w / tall > 5120 / 110);
+  // A red cross may only be used by the Red Cross, in Japan as elsewhere.
+  assert.ok(!/<rect x="145" y="82"[^>]*fill="#D9483B"/.test(art.frame('clinic-room', { weather: 'sun', place: {} })));
+  // Chopsticks are never stood up in rice: that's only done at a funeral.
+  const { stampArt } = await import('../client/stamps.js'); assert.ok(!stampArt('a-manners', 'chopsticks').includes('M-9 12L5-14'));
+});
