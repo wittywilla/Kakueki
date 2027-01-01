@@ -17,7 +17,7 @@ The server keeps everyone's progress and sends the app to their devices. This gu
 | **Safe updates** | Each one is tried out first, and you can go back. |
 | **Natural voices** | Optional Japanese speech and speech recognition, both on your own computer. |
 
-At first, only the server computer can reach it. [Connect your other devices](INSTALL.md#3-connect-your-other-devices) when you're ready.
+At first, only the server computer can reach it. [Connect your other devices](CONNECT.md) when you're ready.
 
 ## The server page
 
@@ -28,6 +28,8 @@ The first account made on a server is its **owner**. Only they see **Settings > 
 Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
 
 **Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too. Anyone studying is disconnected for a few seconds, and their answers are kept.
+
+**Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
 
 ## Lessons
 
@@ -128,11 +130,13 @@ The last few hundred things the server has said since it started, with private d
 
 ## Natural voices and speech recognition
 
-Both are optional, and run on your server.
+Kakueki has its own recorded voice for the whole course. The owner adds it with one press of **Get the voice**, on the map, in Settings or on the server page. The server downloads it once from GitHub, checks that it's the right file, and keeps it in `recordings` in the data folder. When an update comes with a newer recording, the same place offers it.
+
+Two extras are optional, and run on your server.
 
 | | What it adds | Made with |
 |---|---|---|
-| **Voices** | Natural speech, with exact pitch accents for Pitch check | [VOICEVOX](https://voicevox.hiroshiba.jp) |
+| **Voices** | A choice of voices, and speech for lessons you've written or changed | [VOICEVOX](https://voicevox.hiroshiba.jp) |
 | **Speech** | Checks what people say in Echo | [Kotoba-Whisper](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) on [whisper.cpp](https://github.com/ggml-org/whisper.cpp) |
 
 The easy way is the two downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases). [Unpack them into the `voice` folder](INSTALL.md#9-add-natural-voices-and-speech-recognition), and Kakueki starts and stops them for you.
@@ -147,7 +151,7 @@ docker run --rm -p 127.0.0.1:50021:50021 voicevox/voicevox_engine:cpu-latest
 whisper-server -m ggml-kotoba-whisper-v2.0-q5_0.bin -l ja --port 8090
 ```
 
-Set `VOICE_ENGINES=0` to leave both off.
+Set `VOICE_ENGINES=0` to leave both extras off. The recorded voice still works.
 
 **Credits and terms.** VOICEVOX asks for a visible credit, which Settings shows. Each voice also has its own rules for the audio it makes. Kakueki leaves out the seven voices that ask for permission first for company use, commercial use or games. [CREDITS.md](../CREDITS.md) has the details.
 

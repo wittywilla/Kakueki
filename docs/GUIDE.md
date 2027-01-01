@@ -1,5 +1,7 @@
 # App guide
 
+Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's free and open source, and you'll never need to pay for any of it. You can choose to help fund it, once or monthly, but that doesn't unlock anything.
+
 This guide starts with a tutorial, then covers each part of the app. If Kakueki isn't running yet, begin with the [install guide](INSTALL.md).
 
 **Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
@@ -49,7 +51,9 @@ On the map, choose **Start lesson**. New words come with their sound, their mean
 
 - **Continue** moves on. Questions follow a few cards later.
 - **I know this** is for things you've already learned.
-- If you get one wrong, Kakueki shows you why and asks again before the lesson ends. You don't lose anything.
+- If you're close, or the word is still new, your answer turns **yellow** (おしい！ Not quite right) and you get another go. Practice tests don't do this.
+- If you miss it twice, Kakueki shows you the answer and asks again before the lesson ends. You don't lose anything.
+- A little tune plays when you get something right. Turn it off with **Sound effects** in Settings.
 
 Leaving halfway with **×** is fine. Your answers are already saved.
 
@@ -111,8 +115,8 @@ Open **Read** for four kinds of thing:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
 - **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
-- **Side quests**, where you get something done in Japanese, such as buying lunch or catching a train. Three are animated, with more than one ending.
-- **Stamps**, one for each reading quest you finish.
+- **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
+- **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
@@ -143,7 +147,7 @@ Stops have games of their own too. **Take your time**, at the top of the page, t
 
 <img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana え, showing where the first stroke goes">
 
-Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve.
+Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve. Each stroke has to be in the right place as well as the right shape. If one keeps going wrong, Kakueki shows it again with its direction, then gives you a few extra goes at that character.
 
 If drawing isn't comfortable, choose **Pick the next stroke** instead.
 
@@ -194,7 +198,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Help** | The tutorial, this guide, and reporting an issue |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 
-**Typing in Japanese:** from N3 up, some questions ask you to type. If your device has a Japanese keyboard, use it. If not, Kakueki has its own, in four layouts: flick, QWERTY, Godan and a kana chart. With a physical keyboard, romaji works as it is.
+**Typing in Japanese:** some questions ask you to type, at every level. You start by copying short words, then finish a word from its first kana, then write words and whole sentences from memory. There's more of it at each level. If your device has a Japanese keyboard, use it. If not, Kakueki has its own, in four layouts: flick, QWERTY, Godan and a kana chart. With a physical keyboard, romaji works as it is.
 
 ---
 
@@ -202,7 +206,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 
 If your address starts with `https://`, or you're on the server computer, open the app once while connected. After that, lessons, reviews and stories work offline. Your answers are saved on the device and sent the next time you're connected.
 
-You need a connection to sign in and to use the server's natural voices.
+You need a connection to sign in, and to hear a line for the first time. Lines you've already heard play offline.
 
 ## Accessibility
 
@@ -248,7 +252,7 @@ The owner might post your report on Kakueki's public GitHub page. Your name isn'
 
 ## Common questions
 
-**There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. If it says there's no Japanese voice, add one in your device's speech or accessibility settings.
+**There's no sound.** Check that **Settings > Voice > Sound** is on and that your device isn't on silent. If Kakueki says the voice isn't on the server yet, the server's owner can add it in the same place. A line the owner has added or changed may not have a recording.
 
 **I have hundreds of reviews.** Do twenty and stop. The next day will be easier. If it keeps happening, take fewer new lessons for a week or choose **85%: fewer reviews**.
 

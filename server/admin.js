@@ -1,0 +1,85 @@
+// The server page: everything here is for the owner, the first account made. Anything that changes the server also asks for their password again.
+import { existsSync, readFileSync, renameSync, statfsSync, writeFileSync, createReadStream, statSync } from 'node:fs';
+import { join } from 'node:path';
+import { announce, loopback, phoneLink, whereabouts } from './home.js';
+import { createBackups } from './backups.js';
+import { createUpdates, CHANNELS } from './updates.js';
+import { recentLog, scrub } from './log.js';
+
+const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
+export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, envSignup, github, secure = false, address = () => null }) {
+  const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
+  const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
+  const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
+  const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
+  const restart = () => { setTimeout(() => { try { db.close(); } catch {} process.exit(RESTART); }, 400); };
+  const plain = fn => { try { return fn(); } catch (e) { if (e.status) throw e; throw new Fail(400, e.message); } }, later = async fn => { if (busy) throw new Fail(409, 'Kakueki is already working on an update.'); busy = true; try { return await fn(); } catch (e) { throw e.status ? e : new Fail(400, e.message); } finally { busy = false; } };
+  const person = id => { const u = sql('SELECT id,name FROM users WHERE id=?').get(+id || 0); if (!u) throw new Fail(404, 'No such account.'); if (isOwner(u)) throw new Fail(400, 'The owner\'s account can\'t be changed here.'); return u; };
+  const report = r => ({ id: r.id, ts: r.ts, kind: r.kind, text: r.text, logs: r.logs, status: r.status, name: r.name });
+  const report1 = id => { const r = sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user WHERE r.id=?').get(+id || 0); if (!r) throw new Fail(404, 'That report is gone.'); return r; };
+
+  // "open" routes only need the owner to be signed in. The rest need the password from the last 15 minutes too.
+  let known = null; // what kakueki.local is up to
+  const open = {
+    'GET /api/admin/nearby': async () => ({ link: await phoneLink({ host: address()?.address, secure }), name: known?.name || null, listening: !loopback(address()?.address) }),
+    'GET /api/admin': ({ token }) => {
+      let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
+      return {
+        unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
+        channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, secure,
+        course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
+        reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
+        users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0 })),
+      };
+    },
+    'GET /api/admin/voice': async () => ({ voices: (await voice.list()).filter(v => !v.recorded).length, recorded: recordings.status(), speech: await voice.hears(), setUp: voice.setUp }),
+    // Fetching the recorded voice from GitHub. It's checked against the fingerprint this version expects.
+    'POST /api/admin/get-voice': () => { if (!recordings.download()) throw new Fail(400, 'This version doesn\'t have a voice to download.'); return recordings.status(); },
+    'GET /api/admin/lesson': ({ url }) => plain(() => lessons.get(url.searchParams.get('file') || '')),
+    'GET /api/admin/reports': () => ({ reports: sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user ORDER BY r.status DESC, r.ts DESC LIMIT 200').all().map(report) }),
+    // Nothing is sent from here. The owner gets the text to edit, and GitHub's own page to post it from.
+    'GET /api/admin/issue': ({ url }) => { const r = report1(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { url: ISSUES, title: scrub(r.text).split('\n')[0].slice(0, 80), text: scrub(r.text), logs: scrub(r.logs || ''), server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
+    'POST /api/admin/report': ({ body }) => { const r = report1(body.id); if (body.remove) sql('DELETE FROM reports WHERE id=?').run(r.id); else sql('UPDATE reports SET status=? WHERE id=?').run(body.done ? 'done' : 'open', r.id); return { ok: true }; },
+    'POST /api/admin/check-update': async () => later(() => updates.check(conf.channel)),
+    'POST /api/admin/unlock': async ({ body, user, token, req }) => {
+      accounts.need(body, 'key'); await accounts.confirm(user, body.key, req);
+      for (const [k, t] of unlocked) if (t < Date.now()) unlocked.delete(k); unlocked.set(token, Date.now() + UNLOCK); return { ok: true };
+    },
+  };
+  const locked = {
+    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; for (const k of ['signup', 'autoBackup', 'home']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
+    'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(body.file) : body.do === 'reset' ? lessons.reset(body.file) : lessons.save(body.file, String(body.text ?? ''), body.hash, body.keep === true); refresh(); return r; }),
+    'POST /api/admin/install-update': async () => later(async () => { const u = await updates.prepare(conf.channel); backups.make('before-update'); restart(); return { version: u.version }; }),
+    'POST /api/admin/go-back': () => { if (!updates.canGoBack()) throw new Fail(400, 'There\'s no earlier version to go back to.'); backups.make('before-update'); updates.goBack(); restart(); return { ok: true }; },
+    'POST /api/admin/restart': () => { if (!canRestart()) throw new Fail(400, 'Kakueki can\'t restart itself here. Stop it and start it again.'); restart(); return { ok: true }; },
+    'POST /api/admin/backup': ({ body }) => {
+      if (body.do === 'make') return { name: backups.make() };
+      if (body.do === 'remove') { if (!backups.remove(body.name)) throw new Fail(404, 'That backup is gone.'); return { ok: true }; }
+      if (!canRestart()) throw new Fail(400, 'Restoring needs a restart, and Kakueki can\'t restart itself here. The install guide shows how to restore by hand.');
+      if (!backups.restore(body.name)) throw new Fail(400, 'That backup is missing or damaged, so nothing was changed.'); restart(); return { ok: true };
+    },
+    'GET /api/admin/backup': ({ url, res }) => { const p = backups.path(url.searchParams.get('name')); if (!p) throw new Fail(404, 'That backup is gone.'); res.writeHead(200, { 'Content-Type': 'application/octet-stream', 'Content-Length': statSync(p).size, 'Content-Disposition': `attachment; filename="kakueki-${url.searchParams.get('name')}"` }); createReadStream(p).pipe(res); },
+    'POST /api/admin/user': async ({ body }) => {
+      const u = person(body.id);
+      if (body.do === 'remove') { backups.make('before-removal'); sql('DELETE FROM users WHERE id=?').run(u.id); return { ok: true }; }
+      // The owner gets a one-time code to pass on, never a password. Whoever has it picks a new one on their own device.
+      return { code: await accounts.giveReset(u.id) };
+    },
+  };
+  const addReport = ({ user, body }) => {
+    const text = String(body.text || '').trim().slice(0, 4000), logs = String(body.logs || '').slice(0, 8000), kind = KINDS.includes(body.kind) ? body.kind : 'problem'; if (text.length < 5) throw new Fail(400, 'Tell us a little about what happened.');
+    if (sql('SELECT count(*) n FROM reports WHERE user=? AND ts>?').get(user.id, Date.now() - 86400000).n >= 20) throw new Fail(429, 'That\'s a lot of reports for one day. Try again tomorrow.');
+    sql("INSERT INTO reports(user,ts,kind,text,logs,status) VALUES(?,?,?,?,?,'open')").run(user.id, Date.now(), kind, text, scrub(logs)); return { ok: true };
+  };
+  const tick = () => { try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
+  return {
+    isOwner, addReport,
+    // The owner can let the home network in from the server page. A trial run of an update never does.
+    host: asked => (conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
+    greet: async () => { if (process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
+    handler(key, user, token) {
+      const fn = open[key] || locked[key]; if (!fn) return null; if (!isOwner(user)) throw new Fail(403, 'Only the server\'s owner can do that.');
+      if (locked[key] && !((unlocked.get(token) || 0) > Date.now())) throw new Fail(423, 'Enter your password to make changes.'); return fn;
+    },
+  };
+}

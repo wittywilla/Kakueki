@@ -1,7 +1,13 @@
 import { readManga } from './manga.js';
 import { playQuest } from './scenes.js';
 import { writePage } from './write.js';
-import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flush, setting, saveSettings, speak, jaVoices, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted } from './core.js';
+import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flush, setting, saveSettings, speak, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted } from './core.js';
+import { ride } from './train.js';
+import './fit.js';
+import { plate, plateLine } from './plate.js';
+import { donateLine, donatePanel } from './donate.js';
+import { voiceBox, voiceNotice } from './getvoice.js';
+import { effectsWanted, setEffects, sfx } from './sound.js';
 import { startReview, startLesson, stationState, nextStop, teach } from './learn.js';
 import { gamesPage } from './games.js';
 import { testsPage, scriptSetup, examSetup } from './exam.js';
@@ -15,12 +21,16 @@ import { playStopGame } from './stopgames.js';
 import { courseNotice, courseSettings, placement } from './course.js';
 import { toHira, normKana } from './kana.js';
 import { keyboardPicker } from './keyboard.js';
+import { reportIssue } from './report.js';
+import { serverPage } from './server.js';
+import { auth, accountButtons } from './account.js';
+import { tour } from './tour.js';
 
 const TABS = [['', '路', 'Map'], ['games', '遊', 'Games'], ['library', '読', 'Read'], ['tests', '試', 'Tests'], ['progress', '録', 'Progress']];
 let line = null;
 function shell(tab, cls = '') {
   const page = h('main.page', { class: 'page ' + cls, tabindex: -1 });
-  fill($app(), h('header.top', h('a.brand', { href: '#/' }, h('b', { lang: 'ja' }, '各駅'), ' Kakueki'), h('a.pts', { href: '#/card', 'aria-label': `IC card, ${S.data.wallet.points} points` }, h('i'), S.data.wallet.points.toLocaleString() + ' pt'), h('a.iconbtn', { href: '#/words', 'aria-label': 'Search words' }, h('b', { lang: 'ja', 'aria-hidden': 'true' }, '辞'), h('span', { 'aria-hidden': 'true' }, 'Search')), h('a.iconbtn', { href: '#/settings', 'aria-label': 'Settings' }, h('b', { lang: 'ja', 'aria-hidden': 'true' }, '設'), h('span', { 'aria-hidden': 'true' }, 'Settings'))),
+  fill($app(), h('header.top', h('a.brand', { href: '#/' }, h('img', { src: '/favicon.svg', width: 34, height: 34, alt: '' }), h('b', { lang: 'ja' }, '各駅'), h('span.brandname', ' Kakueki')), h('a.pts', { href: '#/card', 'aria-label': `IC card, ${S.data.wallet.points} points` }, h('i'), S.data.wallet.points.toLocaleString() + ' pt'), h('a.iconbtn', { href: '#/words', 'aria-label': 'Search words' }, h('b', { lang: 'ja', 'aria-hidden': 'true' }, '辞'), h('span', { 'aria-hidden': 'true' }, 'Search')), h('a.iconbtn', { href: '#/settings', 'aria-label': 'Settings' }, h('b', { lang: 'ja', 'aria-hidden': 'true' }, '設'), h('span', { 'aria-hidden': 'true' }, 'Settings'))),
     h('nav.tabs', { 'aria-label': 'Main' }, TABS.map(([id, k, t]) => h('a', { href: '#/' + id, 'aria-current': tab === id ? 'page' : null }, h('b', { lang: 'ja', 'aria-hidden': 'true' }, k), h('span', t)))), page);
   return page;
 }
@@ -44,7 +54,8 @@ function home() {
   };
   const picker = h('nav.lines', { 'aria-label': 'Lines' }, Object.keys(LINES).map(id => h('button', { 'data-line': id, 'aria-pressed': String(id === line), onclick: e => { line = id; picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawMap(); const n = nextStop(id); if (n) { const s = mkSign(n); signEl.replaceWith(s); signEl = s; } saveSettings({ line: id }); } }, id === 'KANA' ? 'Kana' : LINES[id].name.replace(' Line', ''))));
   const mkSign = s => sign(s, h('button.btn.main.wide', { onclick: () => startLesson(s.id) }, stationState(s).n ? 'Continue lesson' : 'Start lesson')); let signEl = next ? mkSign(next) : h('div');
-  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('section.hello', cat, h('div', bubble, tap)), courseNotice(), goalRing(), board, !kanaDone && !S.cards.size && h('a.btn.wide', { href: '#/placement' }, 'I already know some Japanese'), signEl), h('div.right', picker, map));
+  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('div.greeting', h('section.hello', cat, h('div', bubble, tap)), ride(S.content.stations.filter(s => stationState(s).done).length)), courseNotice(), voiceNotice(), goalRing(), board, !kanaDone && !S.cards.size && h('a.btn.wide', { href: '#/placement' }, 'I already know some Japanese'), signEl), h('div.right', picker, map));
+  add(page, h('div.homefoot', donateLine(), plateLine('#/settings/ai')));
 }
 function station(id) {
   const st = S.content.stations.find(s => s.id === id); if (!st) return void (location.hash = '#/');
@@ -61,33 +72,35 @@ function words() {
   add(page, h('h1', 'Words'), input, note, out); find(); input.focus();
 }
 function settings() {
-  const page = shell(null), sel = (k, label, opts, help) => h('label.field', h('strong', label), h('select', { onchange: e => saveSettings({ [k]: typeof opts[0][0] === 'number' ? +e.target.value : e.target.value }) }, opts.map(([v, t]) => h('option', { value: v, selected: String(setting(k)) === String(v) }, t))), help && h('small', help)), tog = (k, label, help) => h('label.switch', h('input', { type: 'checkbox', checked: setting(k), onchange: e => saveSettings({ [k]: e.target.checked }) }), h('span', h('strong', label), h('small', help)));
-  const vs = jaVoices(), nv = engine().voices, short = Object.entries(S.data.progress.levels).filter(([, L]) => ['vocab', 'kanji', 'grammar'].some(k => L[k].bundled < L[k].total));
+  const page = shell(null, 'column'), sel = (k, label, opts, help) => h('label.field', h('strong', label), h('select', { onchange: e => saveSettings({ [k]: typeof opts[0][0] === 'number' ? +e.target.value : e.target.value }) }, opts.map(([v, t]) => h('option', { value: v, selected: String(setting(k)) === String(v) }, t))), help && h('small', help)), tog = (k, label, help) => h('label.switch', h('input', { type: 'checkbox', checked: setting(k), onchange: e => saveSettings({ [k]: e.target.checked }) }), h('span', h('strong', label), h('small', help)));
+  const voicePart = h('div.voicepart'), drawVoice = () => { const nv = engine().voices; fill(voicePart, nv.length ? [nv.length > 1 && sel('vox', 'Voice', nv.map(v => [v.id, v.name])), h('small', 'Speech by ' + [...new Set(nv.flatMap(v => v.credit.split(', ')))].join(', '))] : S.user.owner ? voiceBox(drawVoice) : h('p.muted', 'The voice isn\'t on this server yet. Its owner can add it.')); }, short = Object.entries(S.data.progress.levels).filter(([, L]) => ['vocab', 'kanji', 'grammar'].some(k => L[k].bundled < L[k].total));
+  drawVoice(); if (!engine().voices.length) findVoices(1).then(v => v.voices.length && drawVoice());
   add(page, h('h1', 'Settings'), h('div.panel.form', h('h2', 'Reading help'), sel('furigana', 'Furigana', [['smart', 'Only on kanji I\'m still learning'], ['always', 'Always'], ['never', 'Never']]), sel('follow', 'Highlight words as they\'re read aloud', [['fade', 'Less and less as stories get harder'], ['always', 'Always'], ['never', 'Never']]), tog('kanjiKana', 'Show how to say kanji in tests', 'Harder questions never show it.'), tog('romaji', 'Show romaji on word cards', 'Handy at first. Turn it off once you\'re comfortable with kana.')),
-    h('div.panel.form', h('h2', 'Typing'), sel('typing', 'Type answers in Japanese', [['advanced', 'From N3 up'], ['always', 'At every level'], ['never', 'Never, just let me choose']]), h('div.field', keyboardPicker(() => {}, 'Keyboard on this device'), h('small', 'If your device doesn\'t have a Japanese keyboard, Kakueki has its own. You can type in romaji or kana and turn it into kanji.'))),
-    h('div.panel.form', h('h2', 'Voice'), h('label.switch', h('input', { type: 'checkbox', checked: !muted(), onchange: e => setMuted(!e.target.checked) }), h('span', h('strong', 'Sound'), h('small', 'Reads Japanese aloud on this device. You\'ll need it for listening questions.'))), nv.length ? [sel('vox', 'Voice', nv.map(v => [v.id, v.name])), h('small', 'Speech by ' + nv.map(v => v.credit).join(', '))] : vs.length ? sel('voice', 'Japanese voice', [['', 'Best available'], ...vs.map(v => [v.voiceURI, v.name])]) : h('p.muted', 'This device doesn\'t have a Japanese voice yet. You can add one in its speech or accessibility settings.'), sel('rate', 'Speed', [[0.7, 'Slow'], [0.9, 'Relaxed'], [1, 'Natural'], [1.15, 'Fast']]), h('button.btn', { onclick: () => speak('次は、各駅。各駅です。') }, 'Try it')),
+    h('div.panel.form', h('h2', 'Typing'), sel('typing', 'Type answers in Japanese', [['advanced', 'At every level, getting harder'], ['always', 'As often as possible'], ['never', 'Never, just let me choose']], 'You\'ll start by copying short words, and build up to whole sentences.'), h('div.field', keyboardPicker(() => {}, 'Keyboard on this device'), h('small', 'If your device doesn\'t have a Japanese keyboard, Kakueki has its own. You can type in romaji or kana and turn it into kanji.'))),
+    h('div.panel.form', h('h2', 'Voice'), h('label.switch', h('input', { type: 'checkbox', checked: !muted(), onchange: e => setMuted(!e.target.checked) }), h('span', h('strong', 'Sound'), h('small', 'Reads Japanese aloud on this device. You\'ll need it for listening questions.'))), h('label.switch', h('input', { type: 'checkbox', checked: effectsWanted(), onchange: e => { setEffects(e.target.checked); sfx('good'); } }), h('span', h('strong', 'Sound effects'), h('small', 'A little tune when you get something right, and train sounds between stops. Needs Sound to be on.'))), voicePart, sel('rate', 'Speed', [[0.7, 'Slow'], [0.9, 'Relaxed'], [1, 'Natural'], [1.15, 'Fast']]), h('button.btn', { onclick: () => speak('次は、各駅。各駅です。') }, 'Try it')),
     h('div.panel.form', h('h2', 'Reviews'), sel('retention', 'How much do you want to remember?', [[0.85, '85%: fewer reviews'], [0.9, '90%: balanced'], [0.95, '95%: many more reviews']], 'This takes effect the next time each word comes up.')), h('div.panel.form', h('h2', 'Look'), sel('theme', 'Theme', [['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']])),
     short.length > 0 && h('div.panel.form', h('h2', 'Course content'), h('p.muted', 'What\'s in Kakueki so far. Your progress is measured against everything the level covers, not just this.'), h('ul.words', short.map(([l, L]) => h('li', h('strong', l), h('span', `${L.vocab.bundled} words, ${L.kanji.bundled} kanji, ${L.grammar.bundled} grammar points`))))),
-    courseSettings(), h('div.panel.form', h('h2', 'Account'), h('p.muted', `Signed in as ${S.user.name}`), h('a.btn', { href: '/api/export', download: '' }, 'Export my data'), h('button.btn', { onclick: async () => { await flush(); try { await api('logout', {}); localStorage.removeItem('kk-state'); } catch (e) { return toast(e.message); } S.user = null; S.data = null; line = null; boot(); } }, 'Sign out')));
-}
-function auth(first) {
-  const err = h('p.err', { role: 'alert' }), name = h('input.type', { autocomplete: 'username', required: true, maxlength: 40, id: 'nm' }), pw = h('input.type', { type: 'password', autocomplete: first ? 'new-password' : 'current-password', required: true, minlength: first ? 8 : null, id: 'pw' });
-  fill($app(), h('main.auth', mike('wave', 150), h('h1', h('span', { lang: 'ja' }, '各駅'), ' Kakueki'), h('p.lead', first ? 'Learn Japanese one station at a time. Let\'s set up your account.' : 'Welcome back.'), h('form.panel.form', { onsubmit: async e => { e.preventDefault(); err.textContent = ''; try { await api(first ? 'signup' : 'login', { name: name.value, password: pw.value }); pw.value = ''; await boot(); } catch (x) { err.textContent = x.message; } } }, h('label', { for: 'nm' }, 'Name'), name, h('label', { for: 'pw' }, first ? 'Password (8 characters or more)' : 'Password'), pw, err, h('button.btn.main.wide', first ? 'Create account' : 'Sign in'))));
+    courseSettings(), h('div.panel.form', h('h2', 'Help'), h('a.btn', { href: '#/tour' }, 'Show me the tutorial'), h('a.btn', { href: 'https://github.com/wittywilla/Kakueki/blob/alpha/docs/GUIDE.md', target: '_blank', rel: 'noopener' }, 'Read the full guide'), h('button.btn', { onclick: reportIssue }, 'Report an issue'), h('small', 'It goes to the owner of this server. You\'ll see everything that\'s sent.')), S.user.owner && h('div.panel.form', h('h2', 'Server'), h('a.btn', { href: '#/server' }, 'Manage this server'), h('small', 'Lessons, updates, accounts and backups.')), h('div.panel.form', h('h2', 'Account'), h('p.muted', `Signed in as ${S.user.name}`), accountButtons(boot), h('a.btn', { href: '/api/export', download: '' }, 'Export my data'), h('button.btn', { onclick: async () => { await flush(); try { await api('logout', {}); localStorage.removeItem('kk-state'); } catch (e) { return toast(e.message); } S.user = null; S.data = null; line = null; boot(); } }, 'Sign out')), donatePanel(), plate());
 }
 function route() {
   if (!S.user) return; hush(); document.body.classList.remove('playing'); const [, a = '', b, c] = location.hash.split('/'); delete $app().dataset.line;
   if (a === '') home(); else if (a === 'games') gamesPage(shell('games')); else if (a === 'library') libraryPage(shell('library'), b || 'stories'); else if (a === 'read') reader(b); else if (a === 'tests') testsPage(shell('tests'));
-  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'play') playQuest(b); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') progressPage(shell('progress')); else if (a === 'station') station(b); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
-  scrollTo(0, 0); document.querySelector('.page')?.focus({ preventScroll: true }); setTimeout(nameTab);
+  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') progressPage(shell('progress')); else if (a === 'station') station(b); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
+  scrollTo(0, 0); document.querySelector('.page')?.focus({ preventScroll: true });
+  // The AI plate on the map leads straight to the full notice. Parts of Settings load late and push it down, so it's kept in view until the page settles or the reader moves.
+  if (a === 'settings' && b === 'ai') {
+    const el = document.querySelector('.plate'), stay = () => el.scrollIntoView({ block: 'start' }), ro = new ResizeObserver(stay), stop = () => ro.disconnect();
+    el.tabIndex = -1; el.focus({ preventScroll: true }); stay(); ro.observe(el.parentNode); setTimeout(stop, 2000); for (const t of ['wheel', 'touchstart', 'pointerdown', 'keydown', 'hashchange']) addEventListener(t, stop, { once: true, passive: true });
+  } setTimeout(nameTab);
 }
 // The tab title says where you are, which screen readers announce on every move.
 const nameTab = () => { const t = document.querySelector('#app h1, #app .gname')?.textContent.trim(); document.title = t && location.hash.length > 2 ? `${t} · Kakueki` : 'Kakueki'; };
 async function boot() {
   try { let st; try { st = await api('status'); } catch (e) { if (e.status) throw e; }
-    if (st && !st.user) return auth(st.needsSetup); await loadAll(); findVoices(); await flush(); route(); }
+    if (st && !st.user) return auth(st, boot); await loadAll(); findVoices(); await flush(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/tour'); route(); }
   catch (e) { fill($app(), h('main.auth', mike('sleepy', 150), h('h1', 'No connection'), h('p', e.status ? e.message : 'Kakueki can\'t reach its server. Is it running?'), h('button.btn.main', { onclick: boot }, 'Try again'))); }
 }
-addEventListener('hashchange', route); addEventListener('kk-line', () => (line = null));
+addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null));
 addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && a.getAttribute('href') === location.hash && !e.defaultPrevented) { e.preventDefault(); dispatchEvent(new HashChangeEvent('hashchange')); } });
 if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('/sw.js').catch(() => {});
 boot();

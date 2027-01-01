@@ -1,6 +1,7 @@
 // The IC card: tap in each day, charge it by studying, spend points on Mike and new designs.
 import { h, S, $app, api, toast, sheet, dayId } from './core.js';
 import { mike } from './mascot.js';
+import { sfx } from './sound.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from './shop.js';
 export const today = dayId;
 export const tapped = () => S.data.wallet.taps.includes(today());
@@ -55,9 +56,30 @@ export function goalRing(link = true) {
 // el is the button on the home page. It gets a moment to light up before the page swaps it for a message.
 export async function tapIn(el) {
   if (el?.disabled) return false; if (el) el.disabled = true;
-  try { S.data.wallet = await api('tap', { day: today() }); if (el) { el.classList.add('tapped'); navigator.vibrate?.(25); if (!still()) await wait(520); } return true; }
+  try { S.data.wallet = await api('tap', { day: today() }); sfx('tap'); if (el) { el.classList.add('tapped'); navigator.vibrate?.(25); if (!still()) await wait(520); } return true; }
   catch (e) { if (el) el.disabled = false; toast(e.status ? e.message : 'You need to be online to tap in. Try again once you\'re connected.'); return false; }
 }
+// The card leans toward the pointer, like something you could pick up. A finger has no hover, so there it leans the way it's being dragged.
+function tilt(area, c) {
+  const flat = () => { c.style.removeProperty('--rx'); c.style.removeProperty('--ry'); }, lean = (x, y) => { c.style.setProperty('--ry', `${Math.max(-1, Math.min(1, x)) * 11}deg`); c.style.setProperty('--rx', `${Math.max(-1, Math.min(1, y)) * -8}deg`); }; let last = null;
+  area.addEventListener('pointermove', e => { if (still()) return; if (e.pointerType === 'touch') { if (last) lean((e.clientX - last[0]) / 14, (e.clientY - last[1]) / 14); last = [e.clientX, e.clientY]; return; } const b = c.getBoundingClientRect(); lean((e.clientX - b.left) / b.width * 2 - 1, (e.clientY - b.top) / b.height * 2 - 1); });
+  for (const t of ['pointerleave', 'pointerup', 'pointercancel']) area.addEventListener(t, e => { last = null; if (t !== 'pointerup' || e.pointerType === 'touch') flat(); });
+  return c;
+}
+// Lets the card be picked up and held to the reader. It scans the moment it touches, like the real thing, and has to come away before it can scan again.
+function draggable(c, reader, hit) {
+  let from = null, moved = false, on = false; c.classList.add('drag');
+  c.addEventListener('pointerdown', e => { if (e.button) return; from = [e.clientX, e.clientY]; moved = false; c.setPointerCapture(e.pointerId); });
+  c.addEventListener('pointermove', e => {
+    if (!from) return; const x = e.clientX - from[0], y = e.clientY - from[1]; if (!moved && Math.hypot(x, y) < 6) return;
+    moved = true; c.classList.add('held'); c.style.translate = `${x}px ${y}px`; const a = c.getBoundingClientRect(), b = reader.getBoundingClientRect(), touching = a.top < b.bottom - 26 && a.bottom > b.top + 26 && a.left < b.right - 40 && a.right > b.left + 40;
+    if (touching && !on) hit(true); on = touching;
+  });
+  const drop = () => { from = null; on = false; c.classList.remove('held'); c.style.translate = ''; };
+  c.addEventListener('pointerup', drop); c.addEventListener('pointercancel', drop); c.addEventListener('dragstart', e => e.preventDefault());
+  c.addEventListener('click', () => { if (moved) moved = false; else hit(false); });
+}
+const tilted = c => { const box = h('div.tilts', c); tilt(box, c); return box; };
 function countUp(from, to, els, ms = 800) {
   const show = v => els.forEach(e => (e.textContent = Math.round(v).toLocaleString()));
   if (still()) return show(to);
@@ -103,7 +125,7 @@ export function cardPage() {
   function look(x) {
     const need = x.days ? x.days - streak() : x.price - S.data.wallet.points, word = x.days ? `A gift for studying ${days(x.days)}. Only ${days(Math.max(0, need))} to go, and there's no rush.` : need > 0 ? `${x.price} pt. You need ${need} more, which is about ${Math.ceil(need / EARN.answer)} answers.` : `${x.price} pt. You have ${S.data.wallet.points.toLocaleString()}.`;
     let close; const buy = !x.days && need <= 0 && h('button.btn.main.wide', { onclick: () => take(x, close) }, `Get it for ${x.price} pt`);
-    close = sheet(x.name, h('h2', x.name), x.type === 'design' ? icCard(x.id) : icCard(undefined, x.id), h('p.look', word), buy);
+    close = sheet(x.name, h('h2', x.name), tilted(x.type === 'design' ? icCard(x.id) : icCard(undefined, x.id)), h('p.look', word), buy);
   }
   const shelf = (type, title) => h('section', h('h2', title), h('div', { class: 'shelf shelf-' + type }, SHOP.filter(x => x.type === type).map(x => {
     const own = x.price === 0 || S.data.wallet.owned.includes(x.id), on = using(type) === x.id;
@@ -113,11 +135,16 @@ export function cardPage() {
   function gate() {
     const done = tapped(), c = icCard(undefined, undefined, mood), read = h('span.rd-big', done ? { lang: 'ja' } : null, done ? '済' : `+${EARN.tap}`), line = h('span', { role: 'status' }, done ? 'You\'ve tapped in today' : 'Hold your card to the reader');
     const box = h('div', { class: 'gate' + (done ? ' lit' : '') }, h('div.reader', h('div.rd-screen', line, read), h('div.rd-pad', svg('', '0 0 24 24', WAVES))), h('div.beep', { 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), c);
-    if (done) return [box, h('p.lead', { tabindex: -1 }, news || 'You\'ve tapped in today.')];
+    const reader = box.querySelector('.reader'); tilt(box, c);
+    if (done) {
+      let off = 0; const again = () => { clearTimeout(off); sfx('already'); navigator.vibrate?.([15, 60, 15]); line.textContent = ''; box.classList.remove('again'); void box.offsetWidth; box.classList.add('again'); requestAnimationFrame(() => { line.textContent = 'Already scanned today'; }); off = setTimeout(() => { box.classList.remove('again'); line.textContent = 'You\'ve tapped in today'; }, 2600); };
+      draggable(c, reader, again); c.tabIndex = 0; c.setAttribute('role', 'button'); c.setAttribute('aria-label', 'Your card. Scan it again'); c.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); again(); } });
+      return [box, h('p.lead', { tabindex: -1 }, news || 'You\'ve tapped in today.')];
+    }
     let busy = false;
-    const go = async () => {
+    const go = async held => {
       if (busy) return; busy = true; btn.disabled = true; const w0 = S.data.wallet, n0 = streak();
-      box.classList.add('go'); const [ok] = await Promise.all([tapIn(), wait(still() ? 0 : 300)]);
+      if (!held) box.classList.add('go'); const [ok] = await Promise.all([tapIn(), wait(still() || held ? 0 : 300)]);
       if (!ok) { box.classList.remove('go'); btn.disabled = false; busy = false; return; }
       const w = S.data.wallet, got = w.points - w0.points, stop = MILESTONES.find(m => m.days > n0 && m.days <= streak()), gift = stop?.gift && thing(stop.gift);
       navigator.vibrate?.(25); box.classList.add('lit', 'beeping'); mood = stop ? 'proud' : 'conductor'; c.querySelector('.ic-cat').replaceChildren(mike(mood, 88)); line.textContent = 'Beep! Have a good trip.'; read.textContent = `+${got}`; countUp(w0.points, w.points, [c.querySelector('.ic-pts')]); syncPill();
@@ -125,7 +152,7 @@ export function cardPage() {
       await wait(still() ? 900 : 950); box.classList.remove('go'); await wait(still() ? 0 : 650);
       const mine = document.activeElement === btn || [page, document.body].includes(document.activeElement); render(); if (mine && page.isConnected) page.querySelector('.lead')?.focus({ preventScroll: true });
     };
-    const btn = h('button.btn.main.wide', { onclick: go }, `Tap in (+${EARN.tap})`), away = gap(); c.addEventListener('click', go); c.classList.add('ready');
+    const btn = h('button.btn.main.wide', { onclick: () => go(false) }, `Tap in (+${EARN.tap})`), away = gap(); draggable(c, reader, go); c.classList.add('ready');
     return [box, away > 0 ? h('p.lead', 'Welcome back! All your points and days are still here.') : null, btn];
   }
   const cal = () => calendar(view, step => { view = new Date(view.getFullYear(), view.getMonth() + step, 1); const old = page.querySelector('.calhead').parentNode, fresh = cal(); old.replaceWith(fresh); const b = fresh.querySelector(`[data-step="${step}"]`); (b.disabled ? fresh.querySelector('.calnav:not(:disabled)') : b)?.focus({ preventScroll: true }); });

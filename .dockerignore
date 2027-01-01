@@ -2,6 +2,7 @@
 # This keeps data/, .env and backups out of the image.
 *
 !package.json
+!start.mjs
 !LICENSE
 !LICENSE-CONTENT
 !CREDITS.md

@@ -10,7 +10,8 @@
   <a href="docs/INSTALL.md"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="docs/SERVER.md"><b>Server guide</b></a> &nbsp;·&nbsp;
   <a href="docs/SECURITY.md"><b>Accounts and security</b></a> &nbsp;·&nbsp;
-  <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a>
+  <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a> &nbsp;·&nbsp;
+  <a href="https://github.com/sponsors/wittywilla"><b>♥ Support Kakueki</b></a>
 </p>
 
 A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. You run it on your own computer, and your progress stays there. It's free and open source, with no ads.
@@ -39,7 +40,7 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 |---|---|
 | **Lessons** | 3,995 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
 | **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
-| **Reading** | 34 stories, 40 manga and 21 side quests. Tap any word to look it up. |
+| **Reading** | 34 stories, 40 manga and 32 side quests. Tap any word to look it up. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
 | **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
@@ -58,7 +59,7 @@ There's nothing else to install. If you prefer Docker:
 docker compose up -d --build
 ```
 
-[The install guide](docs/INSTALL.md) covers phones and tablets, secure access away from home, and running it all the time.
+[The install guide](docs/INSTALL.md) covers every system and running it all the time. [Connecting your devices](docs/CONNECT.md) sets up https and secure access away from home.
 
 ## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> 駅長室 · Run it your way
 
@@ -81,9 +82,9 @@ Whoever makes the first account owns the server, and gets a page for looking aft
 
 [Accounts and security](docs/SECURITY.md) explains how this works, and what it can't protect against.
 
-## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · Natural voices (optional)
+## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · A natural voice
 
-Kakueki can read aloud with the voice built into your device. For more natural speech, and to have your own speaking checked, add the two voice downloads from the [releases page](https://github.com/wittywilla/Kakueki/releases). They run on your server, so recordings never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
+Every lesson, story and announcement is read aloud by the same natural voice, on every device. Your server downloads it once, when you press **Get the voice**. You can also add more voices, and have your own speaking checked. Those run on your server too, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
 
 ## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> 乗務員募集 · Join the crew
 
@@ -95,6 +96,14 @@ Lessons are plain text files, so you can fix a sentence without knowing how to c
 - [All the documentation](docs/README.md)
 
 Run the tests with `npm test`. New work goes to the `testing` branch.
+
+## 製造銘板 · Builder's plate
+
+**Kakueki is built with heavy use of AI.** AI wrote most of the code, lessons, stories and documentation, and drew most of the pictures. The Japanese voices are computer-generated. It can get things wrong, so please [open an issue](https://github.com/wittywilla/Kakueki/issues) if you find a mistake. [CREDITS.md](CREDITS.md) lists the work by other people that Kakueki uses.
+
+## ♥ Support Kakueki
+
+Kakueki is free, and you'll never need to pay for any of it. If you'd like to help fund it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional and only help pay for development. They don't unlock anything.
 
 ## License
 

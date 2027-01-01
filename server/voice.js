@@ -1,4 +1,5 @@
-// Optional local voice services. VOICEVOX (or an engine with the same API) speaks; whisper.cpp's server listens.
+// Speech. The recorded voice (recordings.js) says everything in the course. Two optional local services add to it: VOICEVOX (or an engine with the same API) says anything else, and whisper.cpp's server listens.
+import { CAST, CREDITS } from '../client/cast.js';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -16,18 +17,28 @@ const NEEDS_PERMISSION = new Set([
 ]);
 const CREDIT = { 里石ユカ: '里石ユカ（つぼみ）' }; // credited differently from the name the engine gives
 
-export function createVoice({ ttsUrl, sttUrl, dataDir }) {
+export const RECORDED = 0; // the recorded voice's id. The engine's own ids are left as they are, and 四国めたん's plain style is 2.
+export function createVoice({ ttsUrl, sttUrl, dataDir, recordings }) {
   const cache = join(dataDir, 'voice'), busy = new Map(); let voices = null, checked = 0;
   const call = async (url, opt = {}, ms = 20000) => { const r = await fetch(url, { ...opt, signal: AbortSignal.timeout(ms) }); if (!r.ok) throw new Error(`Voice engine answered ${r.status}`); return r; };
-  async function list() {
+  const list = async () => [...(recordings?.ready() ? [{ id: RECORDED, name: 'Kakueki\'s own voice', credit: CREDITS, recorded: true }] : []), ...(await engineVoices())];
+  async function engineVoices() {
     if (!ttsUrl) return []; if (voices && Date.now() - checked < (voices.length ? 30000 : 3000)) return voices; // ask again soon while the engine starts
     checked = Date.now();
     try { voices = (await (await call(ttsUrl + '/speakers', {}, 5000)).json()).filter(s => !NEEDS_PERMISSION.has(s.speaker_uuid)).map(s => ({ name: s.name, credit: 'VOICEVOX:' + (CREDIT[s.name] || s.name), id: (s.styles.find(x => x.name === 'ノーマル') || s.styles[0]).id })); } catch { voices = []; }
     return voices;
   }
+  // The recordings answer first, unless another voice was chosen. A line that isn't recorded, such as one from a changed lesson, goes to the engine if there is one.
+  async function speak({ text, kana, voice, speed, role }) {
+    const recorded = async () => { const b = await recordings?.read(text, kana, role); return b && { type: 'audio/mpeg', body: b }; };
+    if (voice === RECORDED) { const r = await recorded(); if (r) return r; }
+    if (!ttsUrl || !(await engineVoices()).length) { const r = await recorded(); if (r) return r; throw recordings?.ready() ? Object.assign(new Error('Not recorded'), { status: 404 }) : Object.assign(new Error('No voice engine'), { status: 503 }); }
+    if (voice === RECORDED) { voice = (Object.hasOwn(CAST, role || '') ? CAST[role] : CAST.n)[0]; speed = 1; } // the app sets the recorded voice's speed as it plays
+    return { type: 'audio/wav', body: await synth({ text, kana, voice, speed }) };
+  }
   // kana uses the engine's accent notation (ハ'シ), so the pitch exercises play exactly the melody being taught.
-  async function speak({ text, kana, voice, speed }) {
-    const vs = await list(); if (!vs.length) throw Object.assign(new Error('No voice engine'), { status: 503 });
+  async function synth({ text, kana, voice, speed }) {
+    const vs = await engineVoices();
     const id = vs.some(v => v.id === voice) ? voice : vs[0].id, key = createHash('sha256').update(JSON.stringify([text, kana, id, speed])).digest('hex'), file = join(cache, key + '.wav');
     try { return await readFile(file); } catch {}
     if (!busy.has(key)) busy.set(key, (async () => {
@@ -44,5 +55,7 @@ export function createVoice({ ttsUrl, sttUrl, dataDir }) {
     const form = new FormData(); form.set('file', new Blob([wav], { type: 'audio/wav' }), 'speech.wav'); form.set('language', 'ja'); form.set('response_format', 'json'); form.set('temperature', '0');
     return String((await (await call(sttUrl + '/inference', { method: 'POST', body: form }, 60000)).json()).text || '').trim();
   }
-  return { list, speak, listen, canListen: !!sttUrl };
+  // Any answer at all means the recogniser is running.
+  const hears = async () => { if (!sttUrl) return false; try { await fetch(sttUrl, { signal: AbortSignal.timeout(1500) }); return true; } catch { return false; } };
+  return { list, speak, listen, hears, canListen: !!sttUrl, setUp: { speak: !!ttsUrl, listen: !!sttUrl } };
 }
