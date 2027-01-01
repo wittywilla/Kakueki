@@ -1,6 +1,7 @@
 // The phone and tablet app that carries everything itself: keeping a copy of your progress, and moving to a server. Nobody else sees any of this.
 import { h, fill, api, flush, go, loadAll, sheet, toast, dayId } from './core.js';
 import { sync } from './write.js';
+import { canJoin } from './join.js';
 export const ISSUES = 'https://github.com/wittywilla/Kakueki/issues';
 // The app asks where to keep the file. In a plain browser it's an ordinary download.
 function save(name, text) {
@@ -26,5 +27,5 @@ export function insidePanel() {
   return h('div.panel.form', h('h2', 'This app'), h('p', h('strong', 'Everything is on this device.'), ' The lessons and your progress are here, and you don\'t need the internet.'),
     h('button.btn', { type: 'button', onclick: keepCopy }, 'Export my data'), h('small', 'Saves your progress as a file. Keep a copy somewhere else, in case you lose this device or delete the app.'),
     h('button.btn', { type: 'button', onclick: () => input.click() }, 'Restore my data'), input, h('small', 'Brings your progress back from a file you exported. You\'ll see what\'s in it before anything changes.'),
-    h('a.btn.quiet', { href: 'kakueki-app:server' }, 'Connect to a server instead'), h('small', 'This is optional. Progress on a server is separate, and what\'s on this device stays here.'));
+    !canJoin() && [h('a.btn.quiet', { href: 'kakueki-app:server' }, 'Connect to a server instead'), h('small', 'This is optional. Progress on a server is separate, and what\'s on this device stays here.')]);
 }
