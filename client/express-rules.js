@@ -62,13 +62,15 @@ function make(f, i, { items, mates, kin, rnd, typing }) {
   const out = [i], take = list => { for (const b of shuffle(list, rnd)) { if (out.length > 3) return; if (fair(f, i, b) && out.every(o => o === b ? false : o === i || (LABEL[f](o) !== LABEL[f](b) && word(o) + (o.char || '') !== word(b) + (b.char || '')))) out.push(b); } };
   take(mates.map(id => items.get(id)).filter(b => b.kind === i.kind)); if (out.length < 4) { const all = kin(i); take(all.filter(x => x.met).map(x => x.item)); if (out.length < 4) take(all.filter(x => i.kind !== 'kana' || x.item.row === i.row).map(x => x.item)); } return out.length < 3 ? null : { f, i: i.id, o: shuffle(out, rnd).map(x => x.id) };
 }
+const akin = (a, b) => a.en === b.en || (!!a.char && word(b).includes(a.char)) || (!!b.char && word(a).includes(b.char));
 // A fresh mix each time, but always with the same share of typing and listening, so times can be compared.
 export function draw({ scope, pool, items, content, met, hear = false, typing = true, rnd = Math.random }) {
   const n = countFor(scope, pool.length), cache = new Map(), kin = i => { const k = `${i.kind} ${i.level} ${i.script}`; if (!cache.has(k)) cache.set(k, content.items.filter(x => x.kind === i.kind && x.level === i.level && x.script === i.script).map(item => ({ item, met: met(item.id) }))); return cache.get(k); };
   const seats = (k, off) => new Set(Array.from({ length: k }, (_, j) => Math.floor((j + off) * n / k))), typed = seats(Math.floor(n / 4), .7), heard = hear ? seats(Math.floor(n / 5), .2) : new Set(), out = [], used = new Set(), ctx = { items, mates: pool, kin, rnd, typing };
   let bag = []; const next = () => { if (!bag.length) { bag = shuffle(pool, rnd); if (bag[0] === out[out.length - 1]?.i) bag.push(bag.shift()); } return items.get(bag.shift()); };
   for (let s = 0, tries = 0; out.length < n && tries < n * 9; tries++) {
-    const i = next(), ways = WAYS[i.kind], w = typed.has(s) ? 2 : heard.has(s) ? 1 : 0, list = [...new Set([...shuffle(ways[w], rnd), ...shuffle(ways[0], rnd), ...(w === 2 ? [] : ways[2])])], key = q => `${q.i} ${q.f} ${q.e ?? ''}`;
+    // The word 何 and the kanji 何 don't follow each other: one would give the other away.
+    let i = next(); if (out.length && bag.length && akin(i, items.get(out[out.length - 1].i))) { bag.unshift(i.id); i = next(); } const ways = WAYS[i.kind], w = typed.has(s) ? 2 : heard.has(s) ? 1 : 0, list = [...new Set([...shuffle(ways[w], rnd), ...shuffle(ways[0], rnd), ...(w === 2 ? [] : ways[2])])], key = q => `${q.i} ${q.f} ${q.e ?? ''}`;
     const all = list.map(f => make(f, i, ctx)).filter(Boolean), q = all.find(x => !used.has(key(x))) || all[0]; if (!q) continue; used.add(key(q)); out.push(q); s++;
   }
   return out;
