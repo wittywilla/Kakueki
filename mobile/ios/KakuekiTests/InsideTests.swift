@@ -128,7 +128,7 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
             await check('digest', async () => new Uint8Array(await crypto.subtle.digest('SHA-256', new Uint8Array(3))).length === 32);
             await check('microphone', async () => typeof navigator.mediaDevices?.getUserMedia === 'function');
             await check('database', () => new Promise((ok, no) => { const o = indexedDB.open('t', 1); o.onupgradeneeded = () => o.result.createObjectStore('s'); o.onerror = () => no(o.error); o.onsuccess = () => { const t = o.result.transaction('s', 'readwrite'); t.objectStore('s').put(42, 'k'); t.oncomplete = () => { o.result.transaction('s').objectStore('s').get('k').onsuccess = e => ok(e.target.result === 42); }; t.onerror = () => no(t.error); }; }));
-            await check('blob', async () => { const a = new Audio(URL.createObjectURL(await (await fetch('/quiet.wav')).blob())); a.muted = true; await new Promise((ok, no) => { a.oncanplaythrough = ok; a.onerror = () => no(new Error('audio ' + a.error?.message)); a.load(); }); return Math.abs(a.duration - 1) < .05; });
+            await check('blob', async () => { const a = new Audio(URL.createObjectURL(new Blob([await (await fetch('/quiet.wav')).arrayBuffer()], { type: 'audio/wav' }))); a.muted = true; await new Promise((ok, no) => { a.oncanplaythrough = ok; a.onerror = () => no(new Error('audio ' + a.error?.message)); a.load(); }); return Math.abs(a.duration - 1) < .05; });
             await check('file', async () => { const a = new Audio('/quiet.wav'); a.muted = true; await new Promise((ok, no) => { a.oncanplaythrough = ok; a.onerror = () => no(new Error('audio ' + a.error?.message)); a.load(); }); return Math.abs(a.duration - 1) < .05; });
             await check('outside', async () => { try { await fetch('https://example.com/'); return false; } catch { return true; } });
             await check('inline', async () => { const s = document.createElement('script'); s.textContent = 'globalThis.bad = 1'; document.head.append(s); return !globalThis.bad; });
@@ -238,17 +238,21 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         defer { window.isHidden = true }
         let web = try #require(page.view.subviews.compactMap { $0 as? WKWebView }.first)
         for _ in 0..<200 where try await web.evaluateJavaScript("document.readyState === 'complete' && !!document.querySelector('main')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
-        let heard = try await web.callAsyncJavaScript("""
-            const r = await fetch('/api/tts?text=' + encodeURIComponent('猫')); if (!r.ok) throw new Error('The voice answered ' + r.status); const sound = await new OfflineAudioContext(1, 1, 16000).decodeAudioData(await r.arrayBuffer()), pcm = sound.getChannelData(0);
+        let answer = try await web.callAsyncJavaScript("""
+            const r = await fetch('/api/tts?text=' + encodeURIComponent('猫')); if (!r.ok) throw new Error('The voice answered ' + r.status); const line = await r.blob(), sound = await new OfflineAudioContext(1, 1, 16000).decodeAudioData(await line.arrayBuffer()), pcm = sound.getChannelData(0);
+            const a = new Audio(URL.createObjectURL(line)); a.muted = true; await new Promise((ok, no) => { a.oncanplaythrough = ok; a.onerror = () => no(new Error('The line would not load: ' + a.error?.code)); a.load(); }); // as the app plays it
             const get = async f => (await fetch('/listening/' + f)).arrayBuffer(), w = new Worker('/hearing-worker.js', { type: 'module' }), ask = m => new Promise((ok, no) => { w.onmessage = e => e.data.error ? no(new Error(e.data.error)) : ok(e.data.result); w.onerror = e => no(new Error(e.message)); w.postMessage(m); });
-            await ask({ id: 1, runtime: await get('runtime.wasm'), model: await get('sounds.onnx') }); const result = await ask({ id: 2, pcm, kana: 'ねこ' }); w.terminate();
-            return { status: r.status, seconds: sound.duration, loudest: pcm.reduce((a, x) => Math.max(a, Math.abs(x)), 0), result: JSON.stringify(result) };
+            let result = null, trouble = ''; try { await ask({ id: 1, runtime: await get('runtime.wasm'), model: await get('sounds.onnx') }); result = await ask({ id: 2, pcm, kana: 'ねこ' }); } catch (e) { trouble = e.message; } w.terminate();
+            return { status: r.status, seconds: sound.duration, line: a.duration, loudest: pcm.reduce((a, x) => Math.max(a, Math.abs(x)), 0), result: JSON.stringify(result), trouble };
             """, contentWorld: .page) as? [String: Any]
-        let found = try #require(heard)
+        let found = try #require(answer)
         print("VOICE", found)
         #expect(found["status"] as? Int == 200)
         #expect((0.2...5).contains(found["seconds"] as? Double ?? 0) && found["loudest"] as? Double ?? 0 > 0.05)
-        #expect((found["result"] as? String)?.isEmpty == false)
+        #expect((0.2...5).contains(found["line"] as? Double ?? 0))
+        // On iOS 17.0 the model can't start. It has to say so, because then the page uses its simpler check instead.
+        let heard = found["result"] as? String != "null"
+        if #available(iOS 18, *) { #expect(heard, "\(found["trouble"] ?? "")") } else { #expect(heard || (found["trouble"] as? String)?.isEmpty == false) }
     }
     #endif
 

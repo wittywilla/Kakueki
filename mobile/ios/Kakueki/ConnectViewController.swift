@@ -23,6 +23,13 @@ final class ConnectViewController: UIViewController, WKNavigationDelegate, WKScr
         web.backgroundColor = UIColor(named: "Night")
         web.scrollView.contentInsetAdjustmentBehavior = .never
         view = web
+        // The page scrolls under the clock, which would be white on white.
+        let strip = UIView()
+        strip.backgroundColor = UIColor(named: "Night")
+        strip.isUserInteractionEnabled = false
+        strip.translatesAutoresizingMaskIntoConstraints = false
+        web.addSubview(strip)
+        NSLayoutConstraint.activate([strip.topAnchor.constraint(equalTo: web.topAnchor), strip.leadingAnchor.constraint(equalTo: web.leadingAnchor), strip.trailingAnchor.constraint(equalTo: web.trailingAnchor), strip.bottomAnchor.constraint(equalTo: web.safeAreaLayoutGuide.topAnchor)])
     }
 
     override func viewDidLoad() {
