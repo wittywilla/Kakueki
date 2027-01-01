@@ -13,7 +13,7 @@ const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : ms));
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
-const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
+const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 
@@ -70,13 +70,18 @@ export function playQuest(id, theme) {
       let again = false; const ok = await new Promise(done => { const bs = shuffle(options).map(o => { const x = h('button.opt', { onclick: () => { if (o !== answer && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); mood('think'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Have another go.')); return; } panel.querySelector('.nearnote')?.remove(); bs.forEach(y => { y.el.disabled = true; if (y.o === answer) y.el.classList.add('ok'); }); if (o !== answer) x.classList.add('no'); fill(slot, jp(answer)); slot.classList.add('filled'); done(o === answer); } }, h('span', J(o, { tap: false }))); return { el: x, o }; }); fill(panel, h('p.cue', prompt), h('p.sentence', a.trim() && J(a), slot, b.trim() && J(b)), h('div.opts.three', bs.map(x => x.el))); fill(g.foot); });
       if (ok) right++; judge(ok ? 'good' : 'oops'); voice(plain(text.replace('＿＿', answer))); tell(react(ok ? 'good' : 'oops', [english, why].filter(Boolean).join(' '))); await next('Continue'); return live(ok);
     },
-    async act(name) {
+    async act(name, detail) {
       fill(g.foot); set.dataset.talk = '';
       const A = {
         door: async () => { sfx('door'); set.classList.add('open'); mood('happy'); await wait(900); ambience(where); set.classList.add('walk'); await wait(700); show(where + '-in'); },
         counter: async () => { show(where + '-till'); mood('happy'); await wait(300); },
         microwave: async () => { fill(panel, h('p.cue', 'ブーン… It\'s heating up.')); set.classList.add('hot'); sfx('steam'); await wait(2100); set.classList.replace('hot', 'warm'); for (let i = 0; i < 3; i++) { sfx('beep'); await wait(260); } fill(panel, h('p.cue', 'ピピピ！ Nice and warm.')); await wait(900); },
         sale: async () => { show(where + '-in', 'bellring'); sfx('sale'); mood('surprised'); await wait(700); },
+        lost: async () => { view.hat = ''; show('supa-lost'); mood('surprised'); fill(panel, h('p.cue', h('span', { lang: 'ja' }, 'えーん！'), ' Someone is crying between the shelves.')); await wait(1500); },
+        helper: async () => { show('supa-help'); mood('think'); fill(panel, h('p.cue', 'The manager hurries over to help.')); await wait(1300); },
+        hat: async () => { view.hat = detail; show('supa-help'); mood('happy'); await wait(300); },
+        reunite: async () => { sfx('sale'); mood('happy'); fill(panel, h('p.cue', 'The manager calls for her over the speakers…')); await wait(1700); show('supa-found'); sfx('win'); mood('love'); fill(panel, h('p.cue', h('strong', 'Found her!'), ' The little one runs straight into her arms.')); await next('Continue'); show('supa-in'); },
+        aisle: async () => { fill(panel, h('p.cue', 'The manager is looking after the child now.')); await wait(1500); show('supa-in'); mood('happy'); },
         leave: async () => { sfx('door'); show(where + '-out', 'open'); mood('wave'); ambience('evening'); await wait(1100); },
         gate: async () => { sfx('tap'); set.classList.remove('shut'); set.classList.add('open'); fill(panel, h('p.cue', 'You tap your NyaPass. ピッ！')); mood('conductor'); await wait(1100); show('station-platform'); mood('happy'); },
         stop: async () => { fill(panel, h('p.cue', h('span', { lang: 'ja' }, 'ピンポーン！'), ' The gate shuts.')); set.classList.add('shut'); sfx('already'); mood('surprised'); await wait(1000); },

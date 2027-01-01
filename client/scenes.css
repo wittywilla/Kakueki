@@ -105,3 +105,7 @@
 @media(max-height:620px){.scene:has(.touch,.streets,.form-paper,.pad10,.mphone,.signs,.lostshelf) .set{display:none}}
 @media(max-height:620px){.pad10{grid-template-columns:repeat(5,1fr);max-width:340px}.pad10 span{display:none}.digits{font-size:1.6rem}}
 @media(max-width:389px){.rsign{font-size:1rem;padding-inline:6px;white-space:nowrap}}
+/* The lost child: tears run down and the sobs wobble, so nobody misses them. */
+.tear{animation:tear 1.3s ease-in infinite}.tear.t1{animation-delay:.55s}@keyframes tear{from{transform:translateY(0);opacity:0}25%{opacity:1}80%{opacity:1}to{transform:translateY(26px);opacity:0}}
+.sob{transform-box:fill-box;transform-origin:center;animation:sob .5s ease-in-out infinite alternate}@keyframes sob{from{transform:rotate(-3deg)}to{transform:rotate(3deg) scale(1.05)}}
+.set[data-frame=supa-lost] .cat,.set[data-frame=supa-help] .cat{left:2%}.set[data-frame=supa-lost] .cat .mike{width:min(92px,44cqh)!important}
