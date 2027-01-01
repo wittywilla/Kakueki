@@ -6,7 +6,7 @@ import { SHOP } from '../client/shop.js';
 export const MODES = ['self', 'ask', 'off'], WHAT = ['reset', 'delete'], CONF = { reset: 'resetProgress', delete: 'deleteAccount' };
 export const newEra = () => randomBytes(8).toString('hex');
 // Saving anything from before a reset could bring back what was erased, so everything that's sent is checked, apart from these. Joining and syncing check it in their own way, by copy. A route added later is checked too, unless it's put here.
-const FREE = new Set(['signup', 'salt', 'login', 'recover', 'logout', 'password', 'recovery-code', 'settings', 'report', 'carry', 'join', 'sync', 'erase', 'erase/withdraw']);
+const FREE = new Set(['signup', 'salt', 'login', 'recover', 'logout', 'password', 'recovery-code', 'settings', 'report', 'carry', 'join', 'sync', 'erase', 'erase/withdraw', 'stamps/picture']);
 export const saves = key => key.startsWith('POST /api/') && !/^POST \/api\/(admin|controls|sync)\//.test(key) && !FREE.has(key.slice(10));
 // A reset empties every table with a "user" column except these, so a table added later is never forgotten. Parental controls stay, or a reset would be a way around them. A test makes sure each one is written down.
 const KEPT = new Set(['sessions', 'reports', 'erasures', 'joins', 'controls']);

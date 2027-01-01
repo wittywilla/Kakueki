@@ -42,7 +42,7 @@ const here = x => !S.user.desktop || !(x.server || x[3]), pages = () => PAGES.fi
 const X = { d: null, v: undefined, n: undefined, draw: null }; let now = 'status', away = false, turn = 0, fetched = 0;
 
 // ---- The frame. It's built once, and only the page inside it changes.
-const nav = h('nav.map', { 'aria-label': 'Server pages' }), chip = h('a.chip', { href: '#/status' }), place = h('span.place'), here1 = h('span'), main = h('main.room', { tabindex: -1 });
+const nav = h('nav.map', { 'aria-label': 'Server pages' }), chip = h('a.chip', { href: '#/status' }), place = h('span.where'), here1 = h('span'), main = h('main.room', { tabindex: -1 });
 function frame() {
   document.title = named(); 
   fill(document.getElementById('app'), h('a.skip', { href: '#main', onclick: e => { e.preventDefault(); main.focus(); } }, 'Skip to the page'),

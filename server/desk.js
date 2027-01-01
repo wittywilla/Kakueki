@@ -22,7 +22,7 @@ export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {
   const served = u => { if (!courses.has(u)) { const s = get(u, 'link')?.using ? get(u, 'served') : null; courses.set(u, s && pack(JSON.parse(s.content), exams())); } return courses.get(u); };
   const some = u => Object.values(inner.counts(u)).some(Boolean), fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), stay = l => { if (!l) throw new Fail(409, 'This app isn\'t connected to a server.'); return l; };
   // The stamp book, with the stamps the connected server's owner made.
-  const book = u => { const all = stamps.show(u), own = get(u, 'link') && get(u, 'ownStamps'); if (!own) return all; const has = new Set(own.list.map(s => s.id)); return { ...all, ownStamps: { server: own.server, name: own.name, secret: own.secret + all.ownStamps.secret, list: [...own.list, ...all.ownStamps.list.filter(s => !has.has(s.id))] } }; };
+  const book = u => { const all = stamps.show(u), own = get(u, 'link') && get(u, 'ownStamps'); if (!own) return all; const has = new Set(own.list.map(s => s.id)); return { ...all, ownStamps: { tag: own.tag, server: own.server, name: own.name, secret: own.secret + all.ownStamps.secret, list: [...own.list, ...all.ownStamps.list.filter(s => !has.has(s.id))] } }; };
   return {
     book, served, link: u => get(u, 'link'), forget: u => courses.delete(u),
     // Runs the ordinary route, and notes what it did in the same transaction.

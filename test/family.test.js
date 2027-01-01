@@ -77,6 +77,7 @@ test('a family\'s devices keep syncing after a replacement and a reset, and the 
   // Reset: the same, and everything goes except the controls.
   const reset = () => a.there('erase', { what: 'reset', mode: 'self', key: K('Kid') }); await pinned(reset(), 'reset'); assert.equal((await all(a.there)).reviews.length, 10); await a.there('controls/open', { key: PIN }); assert.ok((await reset()).done); await a.there('controls/close', {}); await follow(a.local, a.there); assert.equal((await b.sync()).told, 'reset');
   const none = await alike(a.there, a.local, b.local); assert.deepEqual([none.reviews, none.cards, none.wallet, none.stamps], [[], [], [], {}]); assert.deepEqual(await now(), held, 'a reset isn\'t a way around them'); await carryOn(30, 2, 'reset');
+  const next = stampFor(hub, [kid], 120, 'A fresh start'); await a.sync(); await b.sync(); for (const d of [a, b]) assert.deepEqual(await d.local('stamps/picture', { id: next.pic.id }), next.pic, 'and new stamps still come with their pictures');
 });
 test('deleting a child\'s account takes everything of theirs, with their controls and stamp pictures, and nobody else\'s', async t => {
   const { hub, tell, owner } = await family(t), a = await device(t, hub), w = words(hub.app), db = hub.app.db, id = n => db.prepare('SELECT id FROM users WHERE name=?').get(n)?.id, kid = id('Kid'), boss = id('Owner'); await a.study(w.slice(0, 4)); await a.join(); await tell('on', ON); await owner('controls/on', MINE);
