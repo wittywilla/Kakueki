@@ -10,7 +10,8 @@ import { parseArgs } from 'node:util';
 import { loadContent, CONTENT, LEVELS, REFERENCE } from '../../server/content.js';
 import { problems, readMoves, spokenIds } from '../../server/course.js';
 import { voiceKey } from '../../server/recordings.js';
-import { paperInfo, gradedInfo as lengths } from '../../server/exam.js';
+import { paperInfo } from '../../server/exam.js';
+import { gradedInfoOf } from '../../server/overall.js';
 import { QUESTS } from '../../client/quests.js';
 import { MANGA } from '../../client/manga-data.js';
 
@@ -41,10 +42,10 @@ function putCourse(to, contentDir) {
   const { strokes, credit } = json('third_party/kanjivg/strokes.json'), setOf = i => (i.kind === 'kana' ? i.script : i.kind === 'kanji' && i.level);
   for (const set of ['hiragana', 'katakana', ...LEVELS]) put(`strokes/${set}.json`, { credit, strokes: Object.fromEntries(c.items.filter(i => setOf(i) === set && strokes[i.char]).map(i => [i.char, strokes[i.char]])) });
   const endings = { ...Object.fromEntries(MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']])), ...Object.fromEntries(spokenIds(c).map(id => [id, ['done']])), ...Object.fromEntries(QUESTS.map(q => [q.id, Object.keys(q.endings)])) };
-  const examInfo = Object.fromEntries(LEVELS.map(l => [l, paperInfo(c.exams[l])])), gradedInfo = Object.fromEntries(LEVELS.map(l => [l, lengths(l, c.exams[l])]));
+  const examInfo = Object.fromEntries(LEVELS.map(l => [l, paperInfo(c.exams[l])])), gradedInfo = gradedInfoOf(c.exams);
   put('course.json', { etag: c.etag, version: c.course.version, complete: c.complete, items: c.items.map(({ id, kind, level, script }) => ({ id, kind, level, script })), journeys: c.journeys.map(j => j.id), endings, moves: [...moves], examInfo, gradedInfo });
   // The server's own code, as it is. What it takes from files that only run in Node comes from these two instead.
-  for (const f of ['fsrs.js', 'progress.js', 'exam.js']) put('server/' + f, text('server/' + f));
+  for (const f of ['fsrs.js', 'progress.js', 'exam.js', 'overall.js']) put('server/' + f, text('server/' + f));
   put('server/content.js', `// Made by mobile/tools/pack.mjs from server/content.js.\nexport const LEVELS = ${JSON.stringify(LEVELS)}, REFERENCE = ${JSON.stringify(REFERENCE)};\n`);
   put('server/recordings.js', `// Made by mobile/tools/pack.mjs from server/recordings.js.\nexport const voiceKey = ${voiceKey};\n`);
 }

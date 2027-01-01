@@ -1,7 +1,8 @@
 // What server/index.js does for one learner, with the same rules and the same answers. mobile/test/inside.test.js sends both the same requests and compares.
 import { review } from './server/fsrs.js';
 import { progress } from './server/progress.js';
-import { grade, strip, practice, TESTS, spoken, draw, begin, keep, sheetOf, mark, brief, lookBack, seenIn, standings } from './server/exam.js';
+import { grade, strip, practice, spoken, lookBack } from './server/exam.js';
+import { TEST, ORDER, ALL, graded } from './server/overall.js';
 import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
@@ -15,10 +16,16 @@ export const allowed = body => Object.entries(body).filter(([k, v]) => Object.ha
 export function createStudy({ course, about, file, store, heard }) {
   const content = { ...course, byId: new Map(course.items.map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
   const questions = async level => { if (!LEVELS.includes(level) || !Object.keys(course.examInfo[level]).length) throw new Fail(404, 'No questions for that level yet.'); if (!exams.has(level)) exams.set(level, await file(`exams/${level}.json`)); return exams.get(level); };
-  // ---- graded tests: the rules are in exam.js ----
-  const poolOf = async level => { if (!Object.hasOwn(TESTS, String(level))) throw new Fail(404, 'No questions for that level yet.'); return questions(level); }, older = (a, b) => a.ts - b.ts || a.id - b.id, resultsOf = (d, level) => d.rows('exams').filter(e => e.level === level).sort(older), nextId = d => d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1;
+  // ---- graded tests: the rules are in exam.js and overall.js ----
+  const poolsFor = async level => Object.fromEntries(await Promise.all((level === ALL ? ORDER : ORDER.filter(l => l === level)).filter(l => Object.keys(course.examInfo[l]).length).map(async l => [l, await questions(l)]))), older = (a, b) => a.ts - b.ts || a.id - b.id, resultsOf = d => d.rows('exams').sort(older), nextId = d => d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1;
+  // One request about a graded test: what it was, what overall.js says to do, and keeping that.
+  const gradedCall = async (action, body, hear = null) => {
+    const level = String(body.level), pools = await poolsFor(level), id = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); await ready(); return store[action === 'list' ? 'read' : 'write'](d => {
+      const out = graded(action, body, { pools, info: course.gradedInfo, now: Date.now(), id, hear, was: d.get('sittings', level) || null, rows: () => resultsOf(d) }); if (out.error) throw new Fail(...out.error);
+      if (out.sitting) d.put('sittings', out.sitting); if (!out.row) return out.reply; const row = { id: nextId(d), ...out.row }; d.put('exams', row); d.drop('sittings', { level }); if (goodDay(body.day)) tapIn(d, body.day); return out.reply(row.id);
+    });
+  };
   const canPlay = async () => { const has = about.voice && heard ? await heard().catch(() => null) : null; return q => !!has && spoken(q).every(([text, who]) => text.length <= 400 && has(text, who)); };
-  const GONE = 'That test isn\'t open any more. It may have been finished or replaced on another device.';
   const byKey = (a, b) => (a.key < b.key ? -1 : 1);
 
   // Points come from work done, right or wrong, so they are worked out from history and can never be lost.
@@ -51,7 +58,7 @@ export function createStudy({ course, about, file, store, heard }) {
         reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), courseError: null,
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
         exams: d.rows('exams').filter(e => !e.result.graded).sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo, gradedInfo: course.gradedInfo,
-        graded: standings(LEVELS, d.rows('exams').filter(e => e.result.graded).sort(older).map(({ id, level, ts, result: r }) => ({ id, level, ts, grade: r.graded.grade, score: r.estimate?.score ?? null })), d.rows('sittings')),
+        graded: TEST.standings(resultsOf(d).filter(r => r.result.graded), d.rows('sittings')),
       };
     },
     // The same file a server gives, plus the wallet, which here has no other copy.
@@ -122,20 +129,12 @@ export function createStudy({ course, about, file, store, heard }) {
       const qs = await questions(body.level), ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = practice(qs).filter(x => ids.has(x.id)); if (!picked.length) throw new Fail(400, 'No questions were submitted.'); await ready();
       const result = grade(body.level, picked, body.answers || {}); await store.write(d => d.put('exams', { id: nextId(d), level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: { ...result, detail: result.detail.map(({ explain, ...x }) => x) } })); return result;
     },
-    async 'GET graded'(_, url) { const level = url.searchParams.get('level'), qs = await poolOf(level); await ready(); return store.read(d => { const s = d.get('sittings', level); return { level, going: s ? sheetOf(s, qs) : null, past: resultsOf(d, level).filter(r => r.result.graded).map(brief) }; }); },
-    async 'GET graded/result'(_, url) { await ready(); const r = await store.read(d => d.get('exams', +url.searchParams.get('id') || 0)); if (!r?.result.graded) throw new Fail(404, 'That result isn\'t here.'); return lookBack(r, await poolOf(r.level)); },
-    async 'POST graded/start'(body) {
-      const { level, length } = body, qs = await poolOf(level); if (!Object.hasOwn(course.gradedInfo[level], String(length))) throw new Fail(400, 'There aren\'t enough questions for that yet.'); const hear = body.sound === 'read' ? null : await canPlay(), id = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); await ready();
-      return store.write(d => { const was = d.get('sittings', level) || null, s = begin(body, { id, level, now: Date.now(), was, items: draw(level, length, qs, { hear, seen: seenIn(resultsOf(d, level), was) }) }); d.put('sittings', s); return sheetOf(s, qs); });
-    },
-    async 'POST graded/save'(body) { await ready(); return store.write(d => { const s = d.get('sittings', String(body.level)); if (!s || s.id !== body.id) throw new Fail(410, GONE); d.put('sittings', keep(s, body)); return { ok: true }; }); },
-    async 'POST graded/finish'(body) {
-      const qs = await poolOf(body.level), now = Date.now(); await ready(); return store.write(d => {
-        const done = resultsOf(d, body.level).find(r => r.result.graded?.id === body.id); if (body.id && done) return lookBack(done, qs); const was = d.get('sittings', body.level); if (!was || was.id !== body.id) throw new Fail(410, GONE);
-        const s = keep(was, body); if (!Object.keys(s.answers).length) throw new Fail(400, 'Answer at least one question first.'); const lately = d.rows('exams').filter(e => e.result.graded && e.ts > now - 20 * 3600e3).reduce((n, e) => n + (e.result.points || 0), 0), row = { id: nextId(d), level: s.level, ts: now, seconds: s.spent, result: mark(s, qs, lately) };
-        d.put('exams', row); d.drop('sittings', s); if (goodDay(body.day)) tapIn(d, body.day); return lookBack(row, qs);
-      });
-    },
+    'GET graded': (_, url) => gradedCall('list', { level: url.searchParams.get('level') }),
+    async 'GET graded/result'(_, url) { await ready(); const r = await store.read(d => d.get('exams', +url.searchParams.get('id') || 0)); if (!r?.result.graded) throw new Fail(404, 'That result isn\'t here.'); return lookBack(r, TEST.pool(r.level, await poolsFor(r.level))); },
+    'POST graded/start': async body => gradedCall('start', body, body.sound === 'read' ? null : await canPlay()),
+    'POST graded/save': body => gradedCall('save', body),
+    'POST graded/next': async body => gradedCall('next', body, body.sound === 'read' ? null : await canPlay()),
+    'POST graded/finish': body => gradedCall('finish', body),
     // check: only say what's in the file.
     async 'POST restore'(body) {
       const got = readBackup(body.file, m => new Fail(400, m)), { cards, reviews } = got.rows; if (body.check) return { words: cards.filter(c => c.skill === 'recognise').length, answers: reviews.length, exported: got.exported, server: !got.wallet };

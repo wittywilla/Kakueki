@@ -3,6 +3,9 @@ const RULES = {
   N5: { total: 80, combined: true }, N4: { total: 90, combined: true },
   N3: { total: 95 }, N2: { total: 90 }, N1: { total: 100 },
 };
+export const PASS = RULES;
+// Whether marks for language, reading and listening would pass a level: the total, and the minimum in each scored part.
+export const passes = (level, [l, r, a]) => l + r + a >= RULES[level].total && (RULES[level].combined ? l + r >= 38 : l >= 19 && r >= 19) && a >= 19;
 export const strip = q => { const { answer, explain, ...rest } = q; return rest; };
 export function grade(level, questions, answers) {
   const sections = {}, detail = [];
@@ -44,14 +47,14 @@ export const TESTS = {
   N1: { time: [110, 55], full: { 'kanji-reading': 6, context: 6, paraphrase: 6, usage: 5, grammar: 9, composition: 4, 'text-grammar': 4, 'short-passage': 4, 'mid-passage': 6, 'long-passage': 6, 'integrated-reading': 2, 'info-search': 2, task: 5, point: 5, gist: 5, 'quick-response': 11, 'integrated-listening': 4 },
     short: { 'kanji-reading': 2, context: 3, paraphrase: 2, usage: 1, grammar: 4, composition: 2, 'short-passage': 2, 'mid-passage': 3, 'info-search': 2, task: 2, point: 2, gist: 2, 'quick-response': 3, 'integrated-listening': 2 } },
 };
-const HEARD = new Set(['task', 'point', 'gist', 'utterance', 'quick-response', 'integrated-listening']), COUNT = ['いち', 'に', 'さん', 'よん'];
+export const HEARD = new Set(['task', 'point', 'gist', 'utterance', 'quick-response', 'integrated-listening']), COUNT = ['いち', 'に', 'さん', 'よん'];
 const split = counts => Object.entries(counts).reduce((a, [t, n]) => { a[HEARD.has(t) ? 1 : 0] += n; return a; }, [0, 0]), sum = (a, f) => a.reduce((n, x) => n + f(x), 0), squash = s => s.replace(/\s/g, '');
-const limit = (level, counts) => { const [w, l] = split(counts), [fw, fl] = split(TESTS[level].full), [tw, tl] = TESTS[level].time; return Math.round(60 * (tw * w / fw + tl * l / fl)); };
+export const limit = (level, counts) => { const [w, l] = split(counts), [fw, fl] = split(TESTS[level].full), [tw, tl] = TESTS[level].time; return Math.round(60 * (tw * w / fw + tl * l / fl)); };
 // Everything a listening question says aloud, and who says it. Lines over 400 characters can't be said.
 export const spoken = q => [...(q.script || []).map(l => [l.text, l.voice]), ...(q.spokenOptions ? q.options.map((o, i) => [`${COUNT[i]}。${o}`, '']) : [])];
 
 // Questions about the same text or conversation make one unit, which is used whole or not at all.
-function unitsOf(qs) {
+export function unitsOf(qs) {
   const types = new Map();
   for (const q of qs) {
     const share = q.passage || (q.script?.length > 1 && JSON.stringify(q.script.slice(0, -1))) || q.id; if (!types.has(q.type)) types.set(q.type, new Map());
@@ -66,7 +69,7 @@ function totals(list, need) { const out = Array(list.length + 1); out[list.lengt
 // The first units in the list that still add up to exactly what's needed.
 function take(list, need, can) { const out = []; list.forEach((u, i) => { const n = u.qs.length; if (need && n <= need && can[i + 1].has(need - n)) { out.push(u); need -= n; } }); return out; }
 // Units are used in order of rank: never seen, then the longest ago. Only as many ranks are opened as it takes to fill the need.
-function choose(units, need, rank, rnd) {
+export function choose(units, need, rank, rnd) {
   const all = totals(units, need)[0]; if (!all.has(need)) need = Math.max(...all); if (!need) return [];
   const usual = need * sum(units, u => u.size) / sum(units, u => u.qs.length); let best = null;
   // Of six tries, the one with the fewest questions seen before, then the one closest to the usual amount to read or hear. So no test is much heavier than another.
@@ -89,38 +92,41 @@ function orderOf(q, rnd) {
   const order = mix(own, rnd); if (q.type === 'composition' && String(solved(q)) === String(order)) order.push(order.shift()); return order; // never the finished sentence, in order
 }
 // seen: when each question last came up. hear: whether a question can be played, or null when everything is read instead.
-export function draw(level, length, qs, { seen = new Map(), hear = null, rnd = Math.random } = {}) {
-  const units = unitsOf(qs), items = [];
-  for (const [type, need] of Object.entries(TESTS[level][length])) {
-    const silent = u => !!hear && HEARD.has(type) && !u.qs.every(hear), rank = u => (silent(u) ? 1e15 : 0) + Math.max(...u.qs.map(q => seen.get(q.id) || 0));
-    for (const u of choose(units.get(type) || [], need, rank, rnd)) for (const q of u.qs) items.push({ id: q.id, order: orderOf(q, rnd), ...(HEARD.has(type) && (!hear || silent(u)) && { written: true }) });
-  }
-  return items;
+export function draw(level, length, qs, how = {}) { const units = unitsOf(qs); return Object.entries(TESTS[level][length]).flatMap(([type, need]) => pick(units.get(type) || [], need, how)); }
+export function pick(units, need, { seen = new Map(), hear = null, rnd = Math.random } = {}) {
+  const silent = u => !!hear && HEARD.has(u.qs[0].type) && !u.qs.every(hear), rank = u => (silent(u) ? 1e15 : 0) + Math.max(...u.qs.map(q => seen.get(q.id) || 0));
+  return choose(units, need, rank, rnd).flatMap(u => u.qs.map(q => ({ id: q.id, order: orderOf(q, rnd), ...(HEARD.has(q.type) && (!hear || silent(u)) && { written: true }) })));
 }
 // Which lengths a level has enough questions for: at least nine in ten of each section.
 export function gradedInfo(level, qs) {
   const units = unitsOf(qs || []), out = {};
   for (const length of ['short', 'full']) {
     const want = {}, have = {}, counts = {}; for (const [type, need] of Object.entries(TESTS[level][length])) { const list = units.get(type) || [], s = HEARD.has(type) ? 'l' : /passage|reading$|search/.test(type) && type !== 'kanji-reading' ? 'r' : 'w', n = Math.max(...totals(list, need)[0]); counts[type] = n; want[s] = (want[s] || 0) + need; have[s] = (have[s] || 0) + n; }
-    if (Object.keys(want).every(s => have[s] * 10 >= want[s] * 9)) out[length] = { count: sum(Object.values(counts), n => n), seconds: limit(level, counts) };
+    if (Object.keys(want).every(s => have[s] * 10 >= want[s] * 9)) out[length] = { count: sum(Object.values(counts), n => n), seconds: limit(level, counts), listen: limit(level, Object.fromEntries(Object.entries(counts).filter(([t]) => HEARD.has(t)))) };
   }
   return out;
 }
 
-// A sitting: { id, level, length, timer: on | off | over, sound: hear | read, started, items, answers, read, at, spent, left }. Answers are places on the screen, not in the file.
-const whole = (v, max) => (Number.isFinite(v) ? Math.max(0, Math.min(max, Math.floor(v))) : 0);
-export const begin = (body, { id, level, now, items, was }) => ({ id, level, length: body.length, timer: body.timer === 'off' ? 'off' : 'on', sound: body.sound === 'read' ? 'read' : 'hear', started: now, items, answers: {}, read: [], at: 0, spent: 0, left: was ? [...new Set([...was.left, ...Object.keys(was.answers)])] : [] });
-// Each answer is saved by itself, so a second device or a late message never wipes out the others.
-export function keep(s, body) {
-  const answers = { ...s.answers }, ids = new Map(s.items.map(x => [x.id, x])), sent = body.answers && typeof body.answers === 'object' ? body.answers : {};
-  for (const [id, n] of Object.entries(sent)) if (ids.has(id) && Number.isInteger(n) && n >= 0 && n < ids.get(id).order.length) answers[id] = n;
-  return { ...s, answers, read: [...new Set([...s.read, ...(Array.isArray(body.read) ? body.read : []).filter(id => ids.has(id))])], at: Number.isInteger(body.at) ? whole(body.at, s.items.length - 1) : s.at, spent: Math.max(s.spent, whole(body.spent, 1e6)), timer: s.timer === 'on' && body.timer === 'over' ? 'over' : s.timer };
+// A sitting: { id, level, length, timer, extra, limit, sound, started, items, answers, read, at, spent, left }. Answers are places on the screen, not in the file.
+// timer: on, off, or over for one that began timed and went on without the clock. A timed test's clock runs from when it was drawn, by the server's own time, and never stops. extra: 1, or 1.5 or 2 times as long for anyone who needs it.
+const whole = (v, max) => (Number.isFinite(v) ? Math.max(0, Math.min(max, Math.floor(v))) : 0), GRACE = 20000; // for answers on their way when time runs out
+export const begin = (body, { id, level, now, items, was, seconds = 0 }) => { const timer = body.timer === 'on' ? 'on' : 'off', extra = timer === 'on' && [1.5, 2].includes(body.extra) ? body.extra : 1; return { id, level, length: body.length, timer, extra, limit: Math.round(seconds * extra), sound: body.sound === 'read' ? 'read' : 'hear', started: now, items, answers: {}, read: [], at: 0, spent: 0, left: was ? [...new Set([...was.left, ...Object.keys(was.answers)])] : [] }; };
+export const secondsFor = (level, items, qs) => { const of = new Map(qs.map(q => [q.id, q])), counts = {}; for (const x of items) { const t = of.get(x.id).type; counts[t] = (counts[t] || 0) + 1; } return limit(level, counts); };
+// Seconds left on a timed test's clock, or null when there isn't one.
+export const timeLeft = (s, now) => (s.timer === 'on' ? Math.max(0, Math.ceil(s.limit - (now - s.started) / 1000)) : null);
+export const ranOut = (s, now) => timeLeft(s, now + 3000) === 0; // the page hands it in just as its own clock ends
+// Each answer is saved by itself, so a second device or a late message never wipes out the others. New answers after time has run out are kept too, but then it's no longer a timed test.
+export function keep(s, body, now = s.started) {
+  const answers = { ...s.answers }, from = s.from || 0, ids = new Map(s.items.slice(from).map(x => [x.id, x])), sent = body.answers && typeof body.answers === 'object' ? body.answers : {}; let fresh = false;
+  for (const [id, n] of Object.entries(sent)) if (ids.has(id) && Number.isInteger(n) && n >= 0 && n < ids.get(id).order.length) { fresh ||= answers[id] !== n; answers[id] = n; }
+  const late = s.timer === 'on' && fresh && now > s.started + s.limit * 1000 + GRACE;
+  return { ...s, answers, read: [...new Set([...s.read, ...(Array.isArray(body.read) ? body.read : []).filter(id => ids.has(id))])], at: Number.isInteger(body.at) ? whole(body.at, ids.size - 1) : s.at, spent: Math.max(s.spent, whole(body.spent, 1e6)), timer: s.timer === 'on' && (late || body.timer === 'over') ? 'over' : s.timer };
 }
 // Only questions that are still in the course, and still have the same number of options.
-const live = (items, qs) => { const by = new Map(qs.map(q => [q.id, q])); return items.map(x => [x, by.get(x.id)]).filter(([x, q]) => q && q.options.length === x.order.length); };
-export function sheetOf(s, qs) {
-  const all = live(s.items, qs), counts = {}; for (const [, q] of all) counts[q.type] = (counts[q.type] || 0) + 1; const { items, left, ...rest } = s;
-  return { ...rest, limit: limit(s.level, counts), questions: all.map(([x, q]) => { const { paper, ...open } = strip(q); return { ...open, options: x.order.map(i => q.options[i]), ...(x.written && { written: true }) }; }) };
+export const live = (items, qs) => { const by = new Map(qs.map(q => [q.id, q])); return items.map(x => [x, by.get(x.id)]).filter(([x, q]) => q && q.options.length === x.order.length); };
+export function sheetOf(s, qs, now = s.started) {
+  const { items, left, from, rounds, ...rest } = s;
+  return { ...rest, clock: timeLeft(s, now), ...(rounds && { round: rounds.length }), questions: live(items.slice(from || 0), qs).map(([x, q]) => { const { paper, ...open } = strip(q); return { ...open, options: x.order.map(i => q.options[i]), ...(x.written && { written: true }) }; }) };
 }
 // A to C would pass, and D and E wouldn't yet. A is at least halfway from the pass mark to full marks, B a fifth of the way. D is within 20 points, or only held back by one section.
 export const letter = ({ score, need, pass }) => (pass ? (2 * (score - need) >= 180 - need ? 'A' : 5 * (score - need) >= 180 - need ? 'B' : 'C') : score >= need - 20 ? 'D' : 'E');
@@ -131,15 +137,23 @@ export function range({ parts, score, need, pass }, counts) {
 }
 // Points: one for every two answers, up to 20 in any 20 hours. lately: what graded tests already earned in that time.
 export const pointsFor = (answered, lately) => Math.max(0, Math.min(Math.floor(answered / 2), 20 - lately));
-export function mark(s, qs, lately = 0) {
-  const all = live(s.items, qs), given = {}; for (const [x] of all) if (s.answers[x.id] !== undefined) given[x.id] = x.order[s.answers[x.id]];
-  const r = grade(s.level, all.map(([, q]) => q), given), e = r.estimate, c = r.sections, orders = new Map(all.map(([x]) => [x.id, x])), heard = all.filter(([, q]) => q.section === 'listening').map(([x]) => x), read = heard.filter(x => x.written || s.read.includes(x.id)).length;
-  const counts = e && (e.parts.length === 2 ? [{ right: c.language.right + c.reading.right, count: c.language.count + c.reading.count }, c.listening] : [c.language, c.reading, c.listening]);
-  return { ...r, detail: r.detail.map(({ explain, ...d }) => ({ ...d, order: orders.get(d.id).order })), points: pointsFor(Object.keys(given).length, lately),
-    graded: { id: s.id, length: s.length, timer: s.timer, sound: s.sound, read, heard: heard.length, answered: Object.keys(given).length, started: s.started, left: s.left, grade: e && letter(e), ...(e ? range(e, counts) : { low: null, high: null, sure: false }) } };
+// Finishing against the clock, with at least half of it answered, earns a stamp: one for finishing, a better one for a pass, and the best for an A. The first in any 20 hours earns extra points as well.
+export const stampFor = ({ timer, answered, count, pass, grade }) => (timer !== 'on' || answered * 2 < count ? null : grade === 'A' ? 'top' : pass ? 'pass' : 'finish');
+export const BONUS = { finish: 10, pass: 15, top: 20 }, rewardFor = (stamp, points, lately) => { const bonus = stamp && !lately.bonus ? BONUS[stamp] : 0; return { points: points + bonus, bonus }; };
+// What graded tests have earned in the last 20 hours. rows: [{ ts, result }]
+export const latelyOf = (rows, now) => rows.filter(r => r.result.graded && r.ts > now - 20 * 3600e3).reduce((a, { result: r }) => ({ points: a.points + r.points - r.graded.bonus, bonus: a.bonus + r.graded.bonus }), { points: 0, bonus: 0 });
+// What's saved about how a test was taken. out: time ran out before the end.
+export const taken = (s, all, now = s.started) => { const heard = all.filter(([, q]) => q.section === 'listening').map(([x]) => x), answered = all.filter(([x]) => s.answers[x.id] !== undefined).length; return { id: s.id, length: s.length, timer: s.timer, extra: s.extra, out: answered < all.length && ranOut(s, now), sound: s.sound, read: heard.filter(x => x.written || s.read.includes(x.id)).length, heard: heard.length, answered, started: s.started, left: s.left }; };
+export const givenOf = (s, all) => Object.fromEntries(all.filter(([x]) => s.answers[x.id] !== undefined).map(([x]) => [x.id, x.order[s.answers[x.id]]]));
+export const secondsOf = (s, now) => (s.timer === 'on' ? Math.min(s.limit, Math.floor((now - s.started) / 1000)) : s.spent);
+export const saved = (r, all) => { const orders = new Map(all.map(([x]) => [x.id, x.order])); return { ...r, detail: r.detail.map(({ explain, ...d }) => ({ ...d, order: orders.get(d.id) })) }; };
+export function mark(s, qs, { lately = { points: 0, bonus: 0 }, now } = {}) {
+  const all = live(s.items, qs), r = grade(s.level, all.map(([, q]) => q), givenOf(s, all)), e = r.estimate, c = r.sections, how = taken(s, all, now);
+  const counts = e && (e.parts.length === 2 ? [{ right: c.language.right + c.reading.right, count: c.language.count + c.reading.count }, c.listening] : [c.language, c.reading, c.listening]), letters = e && letter(e), stamp = stampFor({ ...how, count: all.length, pass: e?.pass, grade: letters }), won = rewardFor(stamp, pointsFor(how.answered, lately.points), lately);
+  return { ...saved(r, all), points: won.points, graded: { ...how, grade: letters, ...(e ? range(e, counts) : { low: null, high: null, sure: false }), stamp, bonus: won.bonus } };
 }
 // One line of history, from a saved result.
-export const brief = ({ id, ts, seconds, result: r }) => ({ id, ts, seconds, right: r.right, count: r.count, score: r.estimate?.score ?? null, need: r.estimate?.need ?? null, pass: r.estimate?.pass ?? null, grade: r.graded.grade, low: r.graded.low, high: r.graded.high, length: r.graded.length, timer: r.graded.timer, read: r.graded.read });
+export const brief = ({ id, ts, seconds, result: r }) => ({ id, ts, seconds, right: r.right, count: r.count, score: r.estimate?.score ?? null, need: r.estimate?.need ?? null, pass: r.estimate?.pass ?? null, grade: r.graded.grade, low: r.graded.low, high: r.graded.high, length: r.graded.length, timer: r.graded.timer, extra: r.graded.extra, out: r.graded.out, answered: r.graded.answered, read: r.graded.read, stamp: r.graded.stamp, ...(r.overall && { overall: r.overall }) });
 // A saved result with its questions as they were asked. The reasons come from the course as it is today.
 export function lookBack(row, qs) {
   const by = new Map(qs.map(q => [q.id, q])), { detail, ...r } = row.result; const { left, ...graded } = r.graded;
@@ -151,7 +165,10 @@ export function seenIn(results, was) {
   for (const { ts, result: r } of results) { for (const d of r.detail) put(d.id, ts); for (const id of r.graded?.left || []) put(id, r.graded.started); }
   if (was) for (const id of [...was.left, ...Object.keys(was.answers)]) put(id, was.started); return seen;
 }
-// For the Tests page: each level's best, latest and unfinished test. rows are in the order they were taken.
-export function standings(levels, rows, sittings) {
-  const out = {}; for (const l of levels) { const mine = rows.filter(r => r.level === l), s = sittings.find(x => x.level === l), by = x => x && { id: x.id, ts: x.ts, grade: x.grade, score: x.score }; out[l] = { times: mine.length, best: by(mine.reduce((a, b) => (!a || b.score > a.score ? b : a), null)), last: by(mine[mine.length - 1]) || null, going: s ? { answered: Object.keys(s.answers).length, count: s.items.length, length: s.length } : null }; } return out;
+// For the Tests page: each test's best, latest, unfinished one and stamps. rows are in the order they were taken, and better(a, b) says whether a beats b.
+const STAMPS = ['finish', 'pass', 'top'];
+export function standing(rows, s, better = (a, b) => a.score > b.score) {
+  const by = x => x && { id: x.id, ts: x.ts, grade: x.grade, score: x.score, ...(x.reached !== undefined && { reached: x.reached }) }, top = STAMPS.indexOf(rows.reduce((a, r) => (STAMPS.indexOf(r.stamp) > STAMPS.indexOf(a) ? r.stamp : a), null));
+  return { times: rows.length, best: by(rows.reduce((a, b) => (!a || better(b, a) ? b : a), null)), last: by(rows[rows.length - 1]) || null, stamps: STAMPS.slice(0, top + 1), going: s ? { answered: Object.keys(s.answers).length, count: s.items.length, length: s.length, ...(s.rounds && { round: s.rounds.length }) } : null };
 }
+export const standings = (levels, rows, sittings) => Object.fromEntries(levels.map(l => [l, standing(rows.filter(r => r.level === l), sittings.find(x => x.level === l))]));
