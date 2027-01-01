@@ -63,7 +63,7 @@ The `.deb`, `.rpm`, Arch package and AppImage run as you, like any ordinary prog
 
 | Door | Flatpak | Snap | Why |
 |---|---|---|---|
-| Network | `--share=network` | `network`, `network-bind` | the voice download, a server at home, and the app's own pages, which it serves to itself at `127.0.0.1` |
+| Network | `--share=network` | `network`, `network-bind` | the voice download, a server at home, and the app's own pages, which it serves to itself at `127.0.0.1`. Lite serves nothing, so its snap leaves `network-bind` out |
 | Window | `--socket=wayland`, `--socket=fallback-x11`, `--share=ipc` | added by the GNOME extension | to be seen. X11 is only for systems without Wayland, and needs `ipc` to draw at a normal speed |
 | Graphics | `--device=dri` | added by the GNOME extension | smooth animations |
 | Sound and microphone | `--socket=pulseaudio` | `audio-playback`, `audio-record` | the voice, and speaking practice. Flatpak has no way to ask for one without the other |
@@ -71,7 +71,7 @@ The `.deb`, `.rpm`, Arch package and AppImage run as you, like any ordinary prog
 
 Neither asks for your files. To save one, the app must open the system's own "Save" box, and the system then lets it write only the file you chose.
 
-**The app doesn't do that yet.** It puts files straight in Downloads, and from inside a Flatpak or Snap that would be lost. **Don't release those two before it's fixed.** The tests print a warning until then.
+The apps know they're shut in from `KAKUEKI_PACKAGE`, which these packages set. **Each app has to ask there, and not write to Downloads, or the file is lost.** `test/chooser.mjs` presses Save in the real box, and the workflow fails for an app that doesn't ask. Don't release the Flatpak or Snap of an app that fails it.
 
 Snap doesn't connect the microphone by itself. People who want speaking practice have to type this once:
 
@@ -116,7 +116,7 @@ node rust/packaging/linux/pack.mjs --app kakueki --arch x64 --kind deb --tree tr
 | `pack.mjs`, `appimage.mjs`, `AppRun` | make the packages |
 | `aur.mjs` | writes the AUR recipe from a release |
 | `test/system.sh`, `test/sandbox.sh` | install, try and remove a package on a clean system |
-| `test/released.mjs`, `test/lesson.mjs`, `test/close.mjs` | work the window |
+| `test/released.mjs`, `test/lesson.mjs`, `test/close.mjs`, `test/chooser.mjs` | work the window |
 | `test/names.mjs` | asks every system if it has what the packages need |
 
 ## What the tests cover
@@ -128,7 +128,7 @@ For each package the workflow installs the real one, sees its window open, makes
 - Mint 21 and 27, Pop!_OS, Manjaro, EndeavourOS, RHEL and Rocky themselves. Their close relatives are, and so is Mint 22.
 - The window on AlmaLinux 10, which has no virtual screen to test with. Only installing and removing.
 - Real loudspeakers and microphones, real graphics cards, Wayland, and typing with IBus or Fcitx.
-- Saving through the system's "Save" box.
+- Lite's "Find it on my Wi-Fi" from inside a Flatpak or Snap. It looks for `kakueki.local`, and a sandbox may not know such names. Typing the address doesn't need that.
 - The software centres' own pages, and updating from one version to the next.
 - The AUR recipe, which needs a release to download.
 

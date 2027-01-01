@@ -191,8 +191,8 @@ jobs:
         run: |
           tar -xf trees.tar && rm trees.tar
           sudo snap install snapcraft --classic
-          for build in release test; do for app in $APPS; do
-            sudo env "PATH=$PATH:/snap/bin" node rust/packaging/linux/pack.mjs --kind snap --app "$app" --arch "$ARCH" --tree "trees/$build/$app" --out "packages/$build"
+          for build in release test; do test=; if [ $build = test ]; then test=1; fi; for app in $APPS; do
+            sudo env "PATH=$PATH:/snap/bin" ${test:+KAKUEKI_TEST_PACKAGE=1} node rust/packaging/linux/pack.mjs --kind snap --app "$app" --arch "$ARCH" --tree "trees/$build/$app" --out "packages/$build"
           done; done
           sudo chown -R "$(id -un)" packages
       - uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1

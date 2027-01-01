@@ -10,8 +10,10 @@ case $app in
 esac
 named() { for f in "$packages/$1/$start"[0-9]*"-linux-$arch.$kind"; do [ -f "$f" ] && { echo "$f"; return; }; done; echo "There's no $start*-linux-$arch.$kind in $packages/$1." >&2; exit 1; }
 echo "== $(uname -m), $app $kind"
-sudo apt-get update -qq; sudo apt-get install -y -qq xvfb xdotool dbus-user-session pulseaudio pulseaudio-utils openssl >/dev/null
-if [ "$kind" = flatpak ]; then sudo apt-get install -y -qq flatpak xdg-desktop-portal xdg-desktop-portal-gtk >/dev/null; flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo; fi
+sudo apt-get update -qq; sudo apt-get install -y -qq xvfb xdotool dbus-user-session pulseaudio pulseaudio-utils openssl xdg-desktop-portal xdg-desktop-portal-gtk >/dev/null
+# No desktop is running, so say which one's "Save" box to use.
+mkdir -p "$HOME/.config/xdg-desktop-portal"; printf '[preferred]\ndefault=gtk\n' > "$HOME/.config/xdg-desktop-portal/portals.conf"
+if [ "$kind" = flatpak ]; then sudo apt-get install -y -qq flatpak >/dev/null; flatpak remote-add --user --if-not-exists flathub https://dl.flathub.org/repo/flathub.flatpakrepo; fi
 # A session of the kind people have. Snap won't start an app outside one.
 sudo loginctl enable-linger "$(id -un)"; XDG_RUNTIME_DIR=/run/user/$(id -u); DBUS_SESSION_BUS_ADDRESS=unix:path=$XDG_RUNTIME_DIR/bus; DISPLAY=:7; export XDG_RUNTIME_DIR DBUS_SESSION_BUS_ADDRESS DISPLAY; sleep 2
 pulseaudio --check || pulseaudio --start --exit-idle-time=-1; pactl load-module module-null-sink >/dev/null
@@ -39,6 +41,11 @@ for build in release test; do
     mkdir -p "$tests"
     if [ -z "$lite" ]; then TMPDIR=$tests node "$repo/rust/test/smoke.mjs" --app "$run"; TMPDIR=$tests node "$here/lesson.mjs" --app "$run" --home "$tests"
     else TMPDIR=$tests node "$repo/rust/lite/test/window.mjs" --app "$run"; fi
+    # Files have to go through the system's own "Save" box, because the sandbox can't see Downloads.
+    if grep -rqs KAKUEKI_TEST_CHOOSER "$repo/rust/$([ -z "$lite" ] && echo app || echo lite)/src"; then
+      # shellcheck disable=SC2086
+      node "$here/chooser.mjs" --app "$run" --home "$tests" $lite
+    else echo "FAILED: $title doesn't ask where to save, so a file saved from the $kind would be lost. See rust/packaging/linux/README.md."; exit 1; fi
   fi
   if [ "$kind" = flatpak ]; then
     flatpak uninstall --user -y --noninteractive "$id"; [ -d "$where" ] || { echo "FAILED: $where went with it."; exit 1; }; echo 'ok  progress is still there after removing it'
@@ -49,6 +56,4 @@ for build in release test; do
     if snap list "$app" 2>/dev/null; then echo 'FAILED: it is still listed.'; exit 1; fi
   fi
 done
-# Files have to go through the system's own "Save" box, because the sandbox can't see Downloads.
-grep -rqs FileChooserNative "$repo/rust/$([ -z "$lite" ] && echo app || echo lite)/src" || echo "::warning::$title doesn't ask where to save yet, so a file saved from the $kind would be lost. Don't release it before that's done: see rust/packaging/linux/README.md."
 echo "== $app $kind: everything that was tried works"

@@ -164,8 +164,7 @@ apps:
     common-id: ${a.id}
     plugs:
       - network
-      - network-bind
-      - audio-playback
+${a.listens || process.env.KAKUEKI_TEST_PACKAGE ? '      - network-bind\n' : ''}      - audio-playback
       - audio-record
 
 parts:
