@@ -67,3 +67,8 @@ button.good{color:var(--ink);display:flex;flex-direction:column;align-items:cent
 .gate.lit{background:var(--night);box-shadow:none;border-radius:20px;color:inherit}
 /* The card leans toward the pointer */
 .gate .ic,.tilts .ic{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}.tilts .ic{transition:transform .25s ease-out}.gate .ic.drag{transition:translate .35s cubic-bezier(.2,1.2,.4,1),transform .25s ease-out}.gate .ic.held{transition:transform .2s ease-out}
+/* A phone on its side: the card waits beside the reader, so both are in view and the drag goes across. */
+@media(max-height:520px) and (min-width:520px){
+.page .cardrow{grid-template-columns:minmax(0,1fr)}.gate{width:auto;max-width:660px;display:grid;grid-template-columns:minmax(0,285px) minmax(0,1fr);gap:16px;align-items:center;padding:12px}.gate .ic{grid-area:1/1;width:100%}.reader{grid-area:1/2;width:100%;margin:0}
+.beep{left:auto;right:25%;top:50%}.gate.go .ic{transform:translateX(34%) scale(.95) rotate(1.5deg)}@keyframes lift{0%,60%,100%{translate:0 0}30%{translate:14px 0}}
+}

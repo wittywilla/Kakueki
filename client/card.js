@@ -132,7 +132,7 @@ export function cardPage() {
       type === 'hat' ? mike(own ? (on && mood === 'love' ? 'love' : 'happy') : 'think', 84, x.id) : mini(x.id), h('strong', x.name), h('small', on ? 'In use' : own ? 'Use this' : x.days ? `Gift at ${x.days} days` : x.price + ' pt'));
   })));
   function gate() {
-    const done = tapped(), c = icCard(undefined, undefined, mood), read = h('span.rd-big', done ? { lang: 'ja' } : null, done ? '済' : `+${EARN.tap}`), line = h('span', { role: 'status' }, done ? 'You\'ve tapped in today' : 'Drag your card up to the reader');
+    const done = tapped(), c = icCard(undefined, undefined, mood), read = h('span.rd-big', done ? { lang: 'ja' } : null, done ? '済' : `+${EARN.tap}`), line = h('span', { role: 'status' }, done ? 'You\'ve tapped in today' : 'Drag your card to the reader');
     const box = h('div', { class: 'gate' + (done ? ' lit' : '') }, h('div.reader', h('div.rd-screen', line, read), h('div.rd-pad', svg('', '0 0 24 24', WAVES))), h('div.beep', { 'aria-hidden': 'true' }, h('i'), h('i'), h('i')), c);
     const reader = box.querySelector('.reader'); tilt(box, c);
     if (done) {
