@@ -42,9 +42,9 @@ Looking around is free. Before you change anything, Kakueki asks for your passwo
 | **Lessons** | [Change what the course teaches](#lessons) |
 | **Settings** | [The voice](#natural-voices-and-speech-recognition), and [choices for this server](#settings) |
 
-**The menu shows how each part is doing,** so you can tell from any page whether everything's all right. Each signal has words beside it, such as "All working". On a phone, the menu is at the bottom.
+**The menu shows how each part is doing,** so you can tell from any page whether everything's all right. Each signal has words beside it, such as "All working". On a phone, press the button at the bottom left to open the menu. It has the name of the page you're on.
 
-**Start with Status.** It lists anything that needs attention, with a button that takes you to it. On a new server it also has a few steps: make the first backup, get the voice, connect a phone and add your family. You can skip any of them. **Restart** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept.
+**Start with Status.** It lists anything that needs attention, with a button that takes you to it. On a new server it also has a few steps: make the first backup, get the voice, connect a phone and add your family. You can skip any of them. **Restart** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept. **Technical details** says which system and version of Node your server runs on, which helps if you report a problem.
 
 **To find something,** press **Search**, or use Command K on a Mac, Ctrl K elsewhere, or `/`. Type what you're after, such as "phone" or "password".
 
@@ -54,6 +54,8 @@ There are two looks. Everything works the same in both.
 
 - **Station office** is what you start with. It has Mike, his office and the line outside, in bright colours.
 - **Tidy desk** is calm and compact, with more on the screen at once.
+
+<img src="images/server-looks.webp" width="620" alt="The How these pages look part of Settings, with a small picture of each look: Station office, which is chosen, and Tidy desk">
 
 To switch, open **Settings** on the server page and find **How these pages look**. Your choice is kept with your account, so it's the same on all your devices, and only you see it. Light or dark follows your choice in the learning app.
 
