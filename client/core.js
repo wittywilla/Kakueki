@@ -130,6 +130,8 @@ export function sheet(title, ...kids) {
 // One shared player: phones only allow sound from an element the learner has already started.
 const player = new Audio(); let vox = { voices: [], listen: false }, stopPlayer = null, turn = null;
 const lineAt = q => '/api/tts?' + q;
+// An owner's own lessons can come with recordings. The course lists them, each with a stamp that changes when it's made again, so a phone that kept the old one fetches the new one.
+export const stampOf = (text, role) => { const said = S.content?.said, t = said && String(text).replace(/[\s{}]/g, ''); return said && (said[`${role || 'n'}|${t}`] || said['n|' + t]); };
 // In the app that carries everything, a line is read out of one big file, so it's fetched whole and played from memory. Only the newest one is held.
 let held = ''; const whole = async url => { const r = await fetch(url); if (!r.ok) throw new Error('No recording'); return r.blob(); };
 export const engine = () => vox;
@@ -155,7 +157,7 @@ function speakVox(text, { rate, pace: fixed, kana, role, me }) {
   const mine = vox.voices.find(v => v.id === S.settings.vox) || vox.voices[0], by = re => vox.voices.find(v => !v.recorded && re.test(v.name));
   const v = mine.recorded ? mine : (role === 'A' && by(/四国めたん|春日部つむぎ/)) || (role === 'B' && by(/玄野武宏/)) || mine, speed = Math.max(.5, (fixed || pace()[0]) * rate); lineRate = rate; lineFixed = !!fixed || !v.recorded;
   // The recorded voice is sped up or slowed down here. An engine makes the line at the speed asked for.
-  const q = new URLSearchParams({ text, voice: v.id }); if (kana) q.set('kana', kana); if (v.recorded) { if (role) q.set('role', role); } else q.set('speed', speed.toFixed(2));
+  const q = new URLSearchParams({ text, voice: v.id }); if (kana) q.set('kana', kana); if (v.recorded) { if (role) q.set('role', role); const s = !kana && stampOf(text, role); if (s) q.set('v', s); } else q.set('speed', speed.toFixed(2));
   stopPlayer?.(false); const mineNow = turn = {}; document.dispatchEvent(new CustomEvent('kk-voice', { detail: true })); // background noise drops while someone speaks
   if (me) player.onplaying = () => { const step = () => { if (reading !== me) return; if (player.duration) me.frac(player.currentTime / player.duration); requestAnimationFrame(step); }; step(); };
   // Only the line that's playing now may clear the player. A line that was cut off reports back late, and mustn't touch the one after it.
@@ -199,7 +201,7 @@ async function speakNow(text, opt) {
 }
 export const hush = () => { reading?.end(); stopPlayer?.(false); };
 // The recording of one line, for comparing with what someone says.
-export async function lineAudio(text) { const v = vox.voices.find(x => x.recorded) || vox.voices[0], r = await fetch(lineAt(new URLSearchParams({ text, voice: v.id }))); if (!r.ok) throw new Error('No recording'); return r.blob(); }
+export async function lineAudio(text) { const v = vox.voices.find(x => x.recorded) || vox.voices[0], s = stampOf(text), r = await fetch(lineAt(new URLSearchParams({ text, voice: v.id, ...(s && { v: s }) }))); if (!r.ok) throw new Error('No recording'); return r.blob(); }
 // Any sound file or browser recording as plain 16 kHz mono numbers.
 export async function toPcm(blob) {
   const b = await new OfflineAudioContext(1, 1, 16000).decodeAudioData(await blob.arrayBuffer()), out = new Float32Array(b.length); for (let c = 0; c < b.numberOfChannels; c++) b.getChannelData(c).forEach((x, i) => { out[i] += x / b.numberOfChannels; }); return out;

@@ -1,7 +1,7 @@
 // Looks over a lesson as it's written and says, in plain words, what's missing, where, and how to put it right. The server checks everything again before anything goes live.
 import { parseTokens, hasJapanese } from './text.js';
 import { toHira, toKana } from './kana.js';
-import { words, look, inGap, setGap, join } from './maker-doc.js';
+import { words, look, inGap, setGap, join, PARTS } from './maker-doc.js';
 import { findWord } from './maker-words.js';
 
 export const YOU = 'ミケ', KANA = /^[ぁ-ゖァ-ヶー・、。〜～？！ 　]+$/;
@@ -50,5 +50,18 @@ export function check(doc, { people, lex, stops = [] } = {}) {
     } else if (t === 'phrase') { for (const [f, w] of [['phrase', 'The Japanese'], ['kana', 'The reading'], ['en', 'The meaning']]) if (!get(n, f)) bad(n, f, `${w} is empty.`); } else if (t === 'kanji') { if (!get(n, 'char') || !get(n, 'en')) bad(n, 'en', 'A kanji needs its meaning.'); if (!(+get(n, 'strokes') > 0)) bad(n, 'strokes', `How many strokes does ${get(n, 'char')} have?`); }
     else if (t === 'line' || t === 'topic' || t === 'answer' || t === 'head') { if (jp(n, 'jp', 'This sentence')) en(n, 'en', `“${short(get(n, 'jp'))}”`); } else if (t === 'gloss' || t === 'person') { if (!get(n, 'en')) bad(n, 'en', `${get(n, 'word') || get(n, 'name') || 'This'} needs its English.`); }
   }
-  for (const i of doc.odd) bad({ at: i, type: 'odd' }, '', `Line ${i + 1} isn't written in a way Kakueki can read: “${doc.lines[i].trim().slice(0, 40)}”. Change it in the text view.`); return out;
+  for (const i of doc.odd) bad({ at: i, type: 'odd' }, '', `Line ${i + 1} isn't written in a way Kakueki can read: “${doc.lines[i].trim().slice(0, 40)}”. Change it with “Edit as text”.`); return out;
+}
+// What the friendly view couldn't show, and might lose track of: lines that aren't any kind of line, and lines with nothing above them to belong to. [[line number, what's wrong], ...]
+const UNDER = { ex: ['entry', '@'], note: ['entry', '@'], gap: ['point', '@'], body: ['point', '@'], part: ['story', '@'], go: ['part', ':'], ask: ['part', ':'], reply: ['ask', '?'], role: ['talk', '@'], quiz: ['talk', '@'], also: ['talk', '@'], about: ['talk', '@'], wrong: ['say', '>'], or: ['say', '>'], key: ['say', '>'], chart: ['talk', '@'], bar: ['chart', '%%'], head: ['talk', '@'], topic: ['talk', '@'], answer: ['topic', '*'], line: ['talk', '@'], word: ['stop', '#'], phrase: ['stop', '#'], kanji: ['level', '#'], point: ['level', '#'] };
+export function faults(doc, id) {
+  const own = doc.kind === 'own', out = [], names = PARTS.map(p => p[0]), seen = new Map(), cut = i => { const t = doc.lines[i].trim(); return t.length > 40 ? t.slice(0, 39) + '…' : t; };
+  const lost = i => { const k = doc.top.kids.filter(k => k.type === 'section' && k.at < i).at(-1); return k && !names.includes(k.name); }; // one misspelt part is one mistake, however many lines are in it
+  for (const i of doc.odd) { if (lost(i)) continue; const l = doc.lines[i].trim(), bars = (l.match(/\|/g) || []).length; out.push([i + 1, own && !doc.top.kids.some(k => k.at < i) ? 'A lesson starts with a line that says == lesson.' : bars > 1 ? `“${cut(i)}” has too many | signs for this kind of line.` : `“${cut(i)}” isn't a kind of line Kakueki knows here.`]); }
+  for (const n of doc.all) {
+    if (n.type === 'section') { if (!names.includes(n.name)) out.push([n.at + 1, `There's no part called “${n.name}”. The parts are ${names.slice(0, -1).join(', ')} and ${names.at(-1)}.`]); else if (seen.has(n.name)) out.push([n.at + 1, `“== ${n.name}” is here twice. The first one is on line ${seen.get(n.name)}.`]); else seen.set(n.name, n.at + 1); continue; }
+    const u = UNDER[n.type]; if (!u || (own && ['word', 'point'].includes(n.type))) continue; let up = n.up; const ok = { brief: 1, talk: 1, story: 1 }, want = u[0] === 'talk' || u[0] === 'say' && n.type === 'line' ? ok : null; while (up && up.depth >= 0 && !(up.type === u[0] || want?.[up.type])) up = up.up; if (!up || up.depth < 0) out.push([n.at + 1, `“${cut(n.at)}” needs a line starting with ${u[1]} above it.`]);
+  }
+  if (own) { if (!seen.has('lesson') && !out.length) out.push([1, 'A lesson starts with a line that says == lesson.']); else if (id && seen.has('lesson') && doc.head('id')[0] !== id) { const s = doc.part('lesson').kids.find(k => doc.get(k, 'key') === 'id'); out.push([(s?.at ?? doc.part('lesson').at) + 1, `The id of this lesson has to stay ${id}, so that learners keep their progress. Write: id | ${id}`]); } }
+  return out.sort((a, b) => a[0] - b[0]);
 }

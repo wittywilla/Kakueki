@@ -26,7 +26,7 @@ const SECTION = Object.fromEntries(PARTS), HEADS = ['story', 'talk'];
 export const isOwn = f => /^own-[a-z0-9]{6}\.txt$/.test(f);
 export const kindOf = f => (isOwn(f) ? 'own' : f.startsWith('vocab') ? 'vocab' : f.startsWith('kanji') ? 'kanji' : f.startsWith('grammar') ? 'grammar' : /^(ekimae|tokyo)/.test(f) ? 'phrases' : f.startsWith('pitch') ? 'pitch' : f.startsWith('moves') ? 'moves' : f.startsWith('examples') ? 'examples' : f.startsWith('journeys') ? 'journeys' : f.startsWith('talks-') ? 'talks' : f.startsWith('radio') ? 'radio' : f.startsWith('news-n') ? 'news' : f.startsWith('briefs') ? 'briefs' : f === 'talk-people.txt' ? 'people' : 'words');
 
-const remark = (kind, l, own) => !l || (own ? /^(\/\/|#)/.test(l) : kind === 'vocab' || kind === 'kanji' ? false : kind === 'pitch' || kind === 'examples' ? l[0] === '#' : kind === 'grammar' ? false : kind === 'phrases' ? l.startsWith('# ') && l.split('|').length !== 3 || /^# *phrase *\|/.test(l) : l.startsWith('//'));
+export const remark = (kind, l, own) => !l || (own ? /^(\/\/|#)/.test(l) : kind === 'vocab' || kind === 'kanji' ? false : kind === 'pitch' || kind === 'examples' ? l[0] === '#' : kind === 'grammar' ? false : kind === 'phrases' ? l.startsWith('# ') && l.split('|').length !== 3 || /^# *phrase *\|/.test(l) : l.startsWith('//'));
 // Pulls a line apart into the letters around each value and the value itself, so that joined together they're the line again.
 function bits(raw, [type, mark, names, , more], kind) {
   const lead = /^\s*/.exec(raw)[0], out = []; let rest = raw.slice(lead.length), pre = lead;
@@ -36,7 +36,7 @@ function bits(raw, [type, mark, names, , more], kind) {
   parts.forEach((p, i) => { if (i) pre += sep; push(p); }); if (!more && parts.length > names.length && kind !== 'lesson') return null;
   return { out, tail: pre };
 }
-function kindOfLine(kind, l) { for (const d of LINE[kind]) { const m = d[1]; if (m === '>' ? /^[^>|]*>/.test(l) : l.startsWith(m) || (m.endsWith(' ') && l === m.trim())) return d; } return null; }
+export function kindOfLine(kind, l) { for (const d of LINE[kind]) { const m = d[1]; if (m === '>' ? /^[^>|]*>/.test(l) : l.startsWith(m) || (m.endsWith(' ') && l === m.trim())) return d; } return null; }
 
 // An explanation has no mark of its own, so an empty one would be a blank line and get lost. It's kept as three dots until there are words.
 const BLANK = '…';
