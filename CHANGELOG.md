@@ -48,6 +48,7 @@ The first version for people to try.
 - 206 conversations you take part in, from saying hello to N1 negotiations.
 - Ekimae Radio, 36 programmes to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
 - 31 new manga, 71 in all.
+- The cat train's journey: the map opens on a platform with Mike and the train, every line has its own countryside, and the sky follows the time of day. Each lesson is a ride, with friends boarding as you go, and ends with the train pulling in.
 - A fresh look for the map, stops, Progress and the end of each lesson, and a welcome that has you reading your first Japanese word within seconds.
 - On super-ultrawide (32:9) screens, the app sits between Mike's platform and a picnic under the blossom.
 - A full read-through of all the Japanese by a second AI: 165 corrections to phrasing, politeness, readings, notes and quiz choices. A native speaker's check is still to come.

@@ -19,14 +19,14 @@ position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--s
 .dio-home>.cat{grid-area:1/1/3/2;position:relative;z-index:2;margin-bottom:5px;border:0;background:none;padding:0;border-radius:40px}
 .dio-home>.bubble{grid-area:1/2;position:relative;z-index:2;align-self:start;justify-self:start;margin:0 0 10px 8px;max-width:100%}
 .dio-home>.bubble::before{top:auto;bottom:12px;translate:0}
-.bubble .tapin{margin:8px 0 2px;width:100%}.bubble>.muted{display:block;margin:4px 0 0;font-size:.9rem}
+.bubble .tapin{margin:8px 0 2px;width:100%}@media(min-width:360px){.dio-home .tapin{padding-inline:10px;gap:7px;white-space:nowrap}}.bubble>.muted{display:block;margin:4px 0 0;font-size:.9rem}
 .dio-train{grid-area:2/1/3/3;justify-self:end;position:relative;border:0;background:none;padding:0;margin:0 -2px calc(var(--ground) - 6px) 0;cursor:pointer;border-radius:14px}
-.dio-train span{display:block}.dio-train .two{display:none}.dio-train .cattrain{height:min(62px,17cqw);max-width:none}
+.dio-train span{display:block}.dio-train .two{display:none}.dio-train .cattrain{height:min(62px,(100cqw - 120px)/4);max-width:none} /* the train is four times as long as it's tall, and stays clear of Mike's paw */
 @container (min-width:560px){.dio-train .one{display:none}.dio-train .two{display:block}}
 .dio-train.off .wheel{animation:roll .7s linear infinite}
 .dio-home>.cat:focus-visible,.dio-train:focus-visible{outline-offset:-3px}
 @media(min-width:680px){.dio-home{--land:140px;min-height:230px}}
-@media(max-width:359.98px){.dio-home{padding-inline:8px}.dio-home>.cat .mike{width:92px!important;height:auto}}
+@media(max-width:359.98px){.dio-home{padding-inline:8px}.dio-home>.cat .mike{width:92px!important;height:auto}.dio-train .cattrain{height:min(62px,(100cqw - 96px)/4)}}
 
 /* a stop: whoever lives there is waiting by the sign */
 .depot{border-radius:var(--r);border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge);background:var(--panel);overflow:hidden;margin:0 0 14px}
