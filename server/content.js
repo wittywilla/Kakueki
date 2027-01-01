@@ -5,7 +5,8 @@ import { createHash } from 'node:crypto';
 import { KANA, KANA_ROWS } from '../client/kana.js';
 import { segments, hasKanji } from '../client/text.js';
 import { readRelease, readMoves, arrivals } from './course.js';
-import { loadTalks } from './talks.js';
+import { loadTalks, parsePeople, parseTalks } from './talks.js';
+import { addOwn, loadOwn } from './own.js';
 
 let DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
@@ -164,17 +165,19 @@ export function loadContent(dataDir, dir = CONTENT) {
   for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK']])
     phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
   for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
+  const builtIn = [...stations], people = existsSync(join(DIR, 'talk-people.txt')) ? parsePeople(readFileSync(join(DIR, 'talk-people.txt'), 'utf8')) : {}, own = loadOwn(DIR, { people, read: { examples: parseExamples, talks: parseTalks, journeys: parseJourneys } }), { kept, held } = addOwn(own.good, { items, stations, spread });
 
-  const journeys = readdirSync(DIR).filter(f => /^journeys.*\.txt$/.test(f)).sort().flatMap(f => parseJourneys(readFileSync(join(DIR, f), 'utf8')));
+  const journeys = readdirSync(DIR).filter(f => /^journeys.*\.txt$/.test(f)).sort().flatMap(f => parseJourneys(readFileSync(join(DIR, f), 'utf8'))); journeys.push(...kept.flatMap(o => o.journeys));
   const pitch = lines('pitch.txt').filter(l => !l.startsWith('#')).map(l => { const [word, kana, accent, en] = l.split('|'); return { word, kana, accent: +accent, en }; });
   const situations = JSON.parse(readFileSync(join(DIR, 'situations.json'), 'utf8'));
   const exams = {};
   for (const l of LEVELS) { const fs = readdirSync(join(DIR, 'exams')).filter(f => new RegExp(`^${l}(-\\d+)?\\.json$`, 'i').test(f)).sort(byNumber); if (fs.length) exams[l] = fs.flatMap((f, i) => JSON.parse(readFileSync(join(DIR, 'exams', f), 'utf8')).questions.map(q => ({ ...q, paper: i + 1 }))); }
 
   // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
-  const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, own = new Set(items.filter(i => i.imported).map(i => i.id));
-  for (const [id, v] of arrivals(stations, release, readMoves(DIR), version + 1)) if (v > 1 && !own.has(id)) since[id] = v;
-  return pack({ items, stations, spoken: loadTalks(DIR, items), journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
+  const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, brought = new Set(items.filter(i => i.imported).map(i => i.id));
+  for (const [id, v] of arrivals(builtIn, release, readMoves(DIR), version + 1)) if (v > 1 && !brought.has(id)) since[id] = v;
+  const all = pack({ items, stations, spoken: loadTalks(DIR, items, kept.flatMap(o => o.talks)), journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
+  return Object.defineProperty(all, 'held', { value: [...own.held, ...held] }); // own lessons that were left out, and why. Hidden, so it's never sent or saved with the course
 }
 export function pack(publicData, exams) {
   const json = JSON.stringify(publicData);

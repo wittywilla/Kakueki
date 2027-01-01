@@ -5,6 +5,7 @@ import { announce, loopback, phoneLink, whereabouts } from './home.js';
 import { createBackups } from './backups.js';
 import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
+import { plain as plainText, hasJapanese } from '../client/text.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
 export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, extras, held = [], envSignup, github, secure = false, address = () => null }) {
@@ -27,7 +28,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
       return {
         unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
         channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, secure,
-        course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
+        course: course(), lessons: lessons.list(), own: lessons.own(), backups: backups.list(), log: recentLog(150), voices: null,
         reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
         users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0 })),
       };
@@ -38,6 +39,13 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     'POST /api/admin/get-extra': ({ body }) => { if (!extras.download(String(body.part))) throw new Fail(400, 'That download isn\'t available for this computer.'); return { extras: extras.status() }; },
     'POST /api/admin/get-voice': () => { if (!recordings.download()) throw new Fail(400, 'This version doesn\'t have a voice to download.'); return recordings.status(); },
     'GET /api/admin/lesson': ({ url }) => plain(() => lessons.get(url.searchParams.get('file') || '')),
+    'GET /api/admin/lesson-find': ({ url }) => plain(() => lessons.find(url.searchParams.get('q'))),
+    // Tries a lesson without saving it, and says which of its lines nobody has recorded.
+    'POST /api/admin/lesson-check': async ({ body }) => {
+      const r = plain(() => lessons.try(String(body.file || ''), String(body.text ?? ''))); if (!r.stop) return r; const said = new Map(), put = (t, who) => { t = plainText(t); if (hasJapanese(t)) said.set(t + who, [t, who]); };
+      for (const i of r.items) { put(i.word || ''); for (const e of i.examples || []) put(e.jp); } for (const t of r.talks) for (const l of t.lines) put(l.jp, r.people?.[l.who]); for (const j of r.journeys) for (const s of Object.values(j.scenes)) for (const x of s.steps) for (const l of x.choices || [x]) if (l.jp) put(l.jp);
+      const missing = [...said.values()].filter(([t, who]) => !recordings.has(t, null, who)).map(x => x[0]); return { ...r, voice: { installed: recordings.ready(), any: (await voice.list()).some(v => !v.recorded), lines: said.size, missing: missing.length, some: missing.slice(0, 30) } };
+    },
     'GET /api/admin/reports': () => ({ reports: sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user ORDER BY r.status DESC, r.ts DESC LIMIT 200').all().map(report) }),
     // Nothing is sent from here. The owner gets the text to edit, and GitHub's own page to post it from.
     'GET /api/admin/issue': ({ url }) => { const r = report1(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { url: ISSUES, title: scrub(r.text).split('\n')[0].slice(0, 80), text: scrub(r.text), logs: scrub(r.logs || ''), server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
@@ -50,7 +58,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
   };
   const locked = {
     'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; for (const k of ['signup', 'autoBackup', 'home']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
-    'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(body.file) : body.do === 'reset' ? lessons.reset(body.file) : lessons.save(body.file, String(body.text ?? ''), body.hash, body.keep === true); refresh(); return r; }),
+    'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(String(body.file || '')) : body.do === 'reset' ? lessons.reset(String(body.file || '')) : lessons.save(String(body.file || ''), String(body.text ?? ''), body.hash, body.keep === true, body.moves); refresh(); return r; }),
     'POST /api/admin/install-update': async () => later(async () => { const u = await updates.prepare(conf.channel); backups.make('before-update'); restart(); return { version: u.version }; }),
     'POST /api/admin/go-back': () => { if (!updates.canGoBack()) throw new Fail(400, 'There\'s no earlier version to go back to.'); backups.make('before-update'); updates.goBack(); restart(); return { ok: true }; },
     'POST /api/admin/restart': () => { if (!canRestart()) throw new Fail(400, 'Kakueki can\'t restart itself here. Stop it and start it again.'); restart(); return { ok: true }; },
