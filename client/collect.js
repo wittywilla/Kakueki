@@ -14,6 +14,8 @@ let tally = null; export const fresh = new Set();
 export async function gifts() { try { const r = await api('gifts', {}); S.data.wallet = r.wallet; tally = r.tally; r.fresh.forEach(id => fresh.add(id)); return r.fresh; } catch { return []; } }
 // Names and sentences always show their readings here: they're what the page is for.
 export const ruby = src => h('span', { lang: 'ja' }, src.split(' ').map(w => h('span.nb', segments(w).map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t)))));
+// English with Japanese in it: every kanji keeps its reading.
+export const mixed = src => h('span', segments(src).map(s => (s.r ? h('ruby', { lang: 'ja' }, s.t, h('rt', s.r)) : s.t)));
 const said = src => plain(src);
 const short = n => n.toLocaleString('en');
 
@@ -33,7 +35,7 @@ export function thingSheet(x, { acts = [], after } = {}) {
   let close; const box = h('div.cl-one');
   const draw = () => {
     const mine = owns(x.id), need = (x.price || 0) - S.data.wallet.points, pic = picture(x.id, 'cl-big');
-    fill(box, pic, h('h2.cl-name', ruby(x.ja), sayBtn(said(x.ja), `Hear ${x.name} in Japanese`)), h('p.cl-en', x.name, x.rare && h('span.cl-rare', 'Rare')), h('p', x.note), x.ex && h('div.example', h('p', ruby(x.ex[0])), h('p.muted', x.ex[1]), sayBtn(said(x.ex[0]), 'Play the sentence')),
+    fill(box, pic, h('h2.cl-name', ruby(x.ja), sayBtn(said(x.ja), `Hear ${x.name} in Japanese`)), h('p.cl-en', x.name, x.rare && h('span.cl-rare', 'Rare')), h('p', mixed(x.note)), x.ex && h('div.example', h('p', ruby(x.ex[0])), h('p.muted', x.ex[1]), sayBtn(said(x.ex[0]), 'Play the sentence')),
       h('div.cl-acts', x.sound && mine && h('button.btn.wide', { type: 'button', onclick: () => { roomSound(x.sound); pic.classList.remove('ring'); void pic.offsetWidth; pic.classList.add('ring'); } }, 'Hear what it sounds like'), acts.map(f => f(() => close(), mine)),
         mine ? null : x.price > 0 ? (need > 0 ? h('p.look', `${short(x.price)} pt. You need ${short(need)} more, which is about ${short(Math.ceil(need / EARN.answer))} answers. It'll always be here.`) : [h('p.look', `You have ${short(S.data.wallet.points)} points.`), h('button.btn.main.wide', { type: 'button', 'data-lock-hint': 'spend', onclick: async e => { e.currentTarget.disabled = true; await buy(x); draw(); box.querySelector('.btn')?.focus(); after?.(x); } }, `Get it for ${short(x.price)} pt`)]) : h('p.look', costLine(x), '. There\'s no time limit.')));
   };

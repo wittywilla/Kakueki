@@ -39,7 +39,7 @@ export function createStudy({ course, about, file, store }) {
   const scenes = d => { const o = {}; for (const r of d.rows('scenes')) (o[r.id] ??= {})[r.ending] = r.times; return o; };
 
   // My Room: what's been earned, and how everything is arranged. server/rooms.js does the same.
-  const k = course.rooms, counted = { byId: content.byId, stations: k.stations.map(([line, items]) => ({ line, items: items.map(n => course.items[n].id) })), journeys: course.journeys.map((id, n) => ({ id, kind: k.kinds[n] })), quests: new Set(k.quests), talks: new Set(k.talks) }, free = new Set(SHOP.filter(x => x.price === 0).map(x => x.id));
+  const k = course.rooms, counted = { byId: content.byId, stations: k.stations.map(([line, items]) => ({ line, items: items.map(n => course.items[n]?.id) })), journeys: course.journeys.map((id, n) => ({ id, kind: k.kinds[n] })), quests: new Set(k.quests), talks: new Set(k.talks) }, free = new Set(SHOP.filter(x => x.price === 0).map(x => x.id));
   const tally = d => tallyOf({ cards: d.rows('cards'), journeys: d.rows('journeys').map(j => j.id), scenes: d.rows('scenes'), exams: d.rows('exams').length, writing: d.rows('writing').length, answers: d.count, days: d.rows('wallet').filter(r => r.key.startsWith('tap:')).length }, counted);
   const rooms = d => d.rows('rooms').sort((a, b) => (a.place < b.place ? -1 : 1)).map(({ place, name, look, things, ts }) => ({ place, name, look, things, ts }));
   const keep = (d, body, ts) => { const owned = new Set(wallet(d).owned), r = tidyRoom(body, id => free.has(id) || owned.has(id)); if (r && ts >= (d.get('rooms', r.place)?.ts || 0)) d.put('rooms', { ...r, ts }); return !!r; };

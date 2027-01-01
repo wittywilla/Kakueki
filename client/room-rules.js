@@ -6,13 +6,14 @@
 // A table or a chest brings a rail of its own, called on:<its id>, and whatever stands there moves along with it.
 import { THINGS, thingOf } from './things.js';
 
-export const WIDE = 1400, TALL = 640, STEP = 10, MOST = 120, LOOKS = ['mats', 'walls', 'doors', 'garden', 'view'];
+export const WIDE = 1400, TALL = 640, STEP = 10, MOST = 300, LOOKS = ['mats', 'walls', 'doors', 'garden', 'view'];
+// in: which room of the house. tall: how high something can be there.
 export const RAILS = [
-  { id: 'scroll', kind: 'scroll', name: 'the alcove wall', y: 142, x0: 30, x1: 300, hang: true },
-  { id: 'toko', kind: 'toko', name: 'the alcove', y: 378, x0: 34, x1: 296 },
-  { id: 'shelf1', kind: 'shelf', name: 'the upper shelf', y: 224, x0: 412, x1: 518 },
-  { id: 'shelf2', kind: 'shelf', name: 'the lower shelf', y: 268, x0: 322, x1: 434 },
-  { id: 'shelf3', kind: 'shelf', name: 'the cabinet', y: 346, x0: 322, x1: 518 },
+  { id: 'scroll', kind: 'scroll', name: 'the alcove wall', y: 142, x0: 30, x1: 300, hang: true, tall: 226 },
+  { id: 'toko', kind: 'toko', name: 'the alcove', y: 378, x0: 34, x1: 296, tall: 230 },
+  { id: 'shelf1', kind: 'shelf', name: 'the upper shelf', y: 224, x0: 412, x1: 518, tall: 74 },
+  { id: 'shelf2', kind: 'shelf', name: 'the lower shelf', y: 268, x0: 322, x1: 434, tall: 112 },
+  { id: 'shelf3', kind: 'shelf', name: 'the cabinet', y: 346, x0: 322, x1: 518, tall: 76 },
   { id: 'eave', kind: 'eave', name: 'the eaves', y: 112, x0: 634, x1: 1032, hang: true },
   { id: 'garden2', kind: 'garden', name: 'the back of the garden', y: 322, x0: 634, x1: 1032 },
   { id: 'garden', kind: 'garden', name: 'the front of the garden', y: 360, x0: 634, x1: 1032 },
@@ -21,16 +22,41 @@ export const RAILS = [
   { id: 'back', kind: 'floor', name: 'the back of the room', y: 432, x0: 12, x1: 1388 },
   { id: 'mid', kind: 'floor', name: 'the middle of the room', y: 522, x0: 12, x1: 1388 },
   { id: 'front', kind: 'floor', name: 'the front of the room', y: 616, x0: 12, x1: 1388 },
-];
+  { in: 'genkan', id: 'g-wall', kind: 'wall', name: 'the wall', y: 72, x0: 84, x1: 466, hang: true, tall: 176 },
+  { in: 'genkan', id: 'g-top', kind: 'shelf', name: 'the shoe cupboard', y: 252, x0: 84, x1: 466, tall: 190 },
+  { in: 'genkan', id: 'g-step', kind: 'step', name: 'the entrance floor', y: 460, x0: 724, x1: 1388 },
+  { in: 'genkan', id: 'g-hall', kind: 'floor', name: 'the hallway', y: 590, x0: 12, x1: 560 },
+  { in: 'genkan', id: 'g-hall2', kind: 'floor', name: 'the end of the hallway', y: 626, x0: 600, x1: 1388 },
+  { in: 'kitchen', id: 'k-wall', kind: 'wall', name: 'the wall', y: 76, x0: 890, x1: 1120, hang: true, tall: 230 },
+  { in: 'kitchen', id: 'k-sill', kind: 'shelf', name: 'the windowsill', y: 232, x0: 322, x1: 592, tall: 126 },
+  { in: 'kitchen', id: 'k-counter', kind: 'table', name: 'the counter', y: 294, x0: 530, x1: 676, tall: 62 },
+  { in: 'kitchen', id: 'k-table', kind: 'table', name: 'the dining table', y: 494, x0: 830, x1: 930, front: 598 },
+  { in: 'kitchen', id: 'k-left', kind: 'floor', name: 'the left side of the kitchen', y: 600, x0: 12, x1: 540 },
+  { in: 'kitchen', id: 'k-right', kind: 'floor', name: 'the right side of the kitchen', y: 600, x0: 960, x1: 1388 },
+  { in: 'bath', id: 'b-shelf', kind: 'shelf', name: 'the washroom shelf', y: 196, x0: 328, x1: 478, tall: 140 },
+  { in: 'bath', id: 'b-sill', kind: 'shelf', name: 'the windowsill', y: 192, x0: 992, x1: 1198, tall: 130 },
+  { in: 'bath', id: 'b-rim', kind: 'shelf', name: 'the edge of the bath', y: 412, x0: 962, x1: 1090, tall: 90, front: 563 },
+  { in: 'bath', id: 'b-floor', kind: 'floor', name: 'the washroom floor', y: 600, x0: 12, x1: 610 },
+  { in: 'toilet', id: 't-sill', kind: 'shelf', name: 'the windowsill', y: 162, x0: 642, x1: 758, tall: 100 },
+  { in: 'toilet', id: 't-wall', kind: 'wall', name: 'the wall', y: 70, x0: 800, x1: 1028, hang: true, tall: 120 },
+  { in: 'toilet', id: 't-floor', kind: 'floor', name: 'the floor', y: 620, x0: 374, x1: 1026 },
+  { in: 'balcony', id: 'v-pole', kind: 'eave', name: 'the laundry pole', y: 98, x0: 1080, x1: 1236, hang: true },
+  { in: 'balcony', id: 'v-back', kind: 'veranda', name: 'the back of the balcony', y: 424, x0: 300, x1: 1080 },
+  { in: 'balcony', id: 'v-left', kind: 'veranda', name: 'the left side of the balcony', y: 600, x0: 12, x1: 530 },
+  { in: 'balcony', id: 'v-right', kind: 'veranda', name: 'the right side of the balcony', y: 600, x0: 670, x1: 1388 },
+].map(r => ({ in: 'tatami', ...r }));
 const FIXED = new Map(RAILS.map(r => [r.id, r]));
 
 // things: [[id, rail, x], …]. Gives the rail, or null if it isn't there (its table has been put away).
 export function railOf(id, things) {
   if (!id.startsWith('on:')) return FIXED.get(id) || null;
   const t = thingOf(id.slice(3)), at = t?.top && things.find(x => x[0] === t.id), base = at && !at[1].startsWith('on:') && FIXED.get(at[1]); if (!base) return null;
-  return { id, kind: t.top.kind || 'table', name: 'the ' + t.name.toLowerCase(), y: base.y - t.top.y, x0: at[2] - t.top.half, x1: at[2] + t.top.half, under: t.id, front: base.y };
+  return { id, kind: t.top.kind || 'table', name: 'the ' + t.name.toLowerCase(), y: base.y - t.top.y, x0: at[2] - t.top.half, x1: at[2] + t.top.half, under: t.id, front: base.y, in: base.in };
 }
-export const railsFor = (t, things) => [...RAILS, ...things.filter(([id]) => thingOf(id)?.top && id !== t.id).map(([id]) => railOf('on:' + id, things)).filter(Boolean)].filter(r => t.at.includes(r.kind));
+// The rails something suits, in one room or, without one, in the whole house.
+export const railsFor = (t, things, room) => [...RAILS, ...things.filter(([id]) => thingOf(id)?.top && id !== t.id).map(([id]) => railOf('on:' + id, things)).filter(Boolean)].filter(r => t.at.includes(r.kind) && (!room || r.in === room) && !(r.tall < t.h));
+// What's in one room.
+export const inRoom = (things, room) => things.filter(s => railOf(s[1], things)?.in === room);
 // The rectangle something covers.
 export function boxOf([id, rail, x], things) { const t = thingOf(id), r = railOf(rail, things); return { x0: x - t.w / 2, x1: x + t.w / 2, y0: r.hang ? r.y : r.y - t.h, y1: r.hang ? r.y + t.h : r.y, z: depth(r), r }; }
 export const depth = r => (r.front ? r.front + .5 : r.y) + (r.id === 'scroll' || r.id === 'wall' ? -40 : 0);
@@ -41,10 +67,10 @@ const HIDES = .34;
 // Can it go exactly here? Gives null when it can, or the reason when it can't.
 export function wrong(spot, things) {
   const [id, rail, x] = spot, t = thingOf(id), rest = things.filter(s => s[0] !== id), r = railOf(rail, rest); if (!t || !r) return 'place';
-  if (!t.at.includes(r.kind)) return 'kind'; if (t.top && rail.startsWith('on:')) return 'kind';
+  if (!t.at.includes(r.kind)) return 'kind'; if (r.tall < t.h) return 'tall'; if (t.top && rail.startsWith('on:')) return 'kind';
   const all = [...rest, spot], me = boxOf(spot, all); if (me.x0 < r.x0 - .5 || me.x1 > r.x1 + .5) return 'edge';
   for (const s of rest) {
-    if (!railOf(s[1], all)) continue; const o = boxOf(s, all), side = Math.min(me.x1, o.x1) - Math.max(me.x0, o.x0);
+    if (railOf(s[1], all)?.in !== r.in) continue; const o = boxOf(s, all), side = Math.min(me.x1, o.x1) - Math.max(me.x0, o.x0);
     if (s[1] === rail) { if (side > 1) return 'taken'; continue; }
     if (o.r.under === id || r.under === s[0]) continue; // a table and what's on it
     if (me.z > o.z ? hidden(me, o) > HIDES : hidden(o, me) > HIDES) return 'hidden';
@@ -58,7 +84,7 @@ export function nearest(id, rail, x, things) {
   return null;
 }
 // Puts something where there's room, starting with the places it suits best.
-export function findRoom(id, things) { const t = thingOf(id); for (const k of t.at) for (const r of railsFor(t, things).filter(r => r.kind === k)) { const x = nearest(id, r.id, t.likes ?? (r.x0 + r.x1) / 2, things); if (x !== null) return [id, r.id, x]; } return null; }
+export function findRoom(id, things, room) { const t = thingOf(id); for (const k of t.at) for (const r of railsFor(t, things, room).filter(r => r.kind === k)) { const x = nearest(id, r.id, t.likes ?? (r.x0 + r.x1) / 2, things); if (x !== null) return [id, r.id, x]; } return null; }
 // Moving a table takes along what's on it. Gives the new list, or null when it can't go there.
 export function move(things, spot) {
   const from = things.find(s => s[0] === spot[0]), rest = things.filter(s => s[0] !== spot[0]), on = 'on:' + spot[0], dx = from ? spot[2] - from[2] : 0, riders = rest.filter(s => s[1] === on).map(([a, b, x]) => [a, b, x + dx]), base = rest.filter(s => s[1] !== on);

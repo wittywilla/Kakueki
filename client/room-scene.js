@@ -8,11 +8,13 @@ import { react } from './react.js';
 import { colourTrain, FRIENDS } from './train.js';
 import { many, r, p, c, e, ln, P, R, INK } from './room-draw.js';
 import { THINGS, thingOf } from './things.js';
-import { WIDE, TALL, RAILS, railOf, boxOf, depth } from './room-rules.js';
+import { WIDE, TALL, RAILS, railOf, boxOf, depth, inRoom } from './room-rules.js';
+import { roomOf } from './house.js';
+import ART from './house-art.js';
 
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // ---- pictures, a file for each theme ----
-const FILES = { first: () => import('./room-art-first.js') };
+const FILES = { first: () => import('./room-art-first.js'), home: () => import('./room-art-home.js'), food: () => import('./room-art-food.js') };
 const files = new Map(), art = new Map();
 export async function loadArt(ids) {
   const need = new Set(ids.filter(id => !art.has(id)).map(id => thingOf(id)?.art || 'first'));
@@ -72,12 +74,13 @@ const HOUSE = LEFT + RIGHT + wall(0, 536) + wall(1132, 268) + ALCOVE + `<rect cl
 // ---- what Mike does ----
 const DOES = { sit: { mood: 'happy', dy: -15, say: 'Sitting on the cushion' }, nap: { mood: 'sleepy', behind: true, dy: -60, say: 'Dozing in the warm' }, eat: { mood: 'yum', behind: true, dy: -34, say: 'Having a snack at the table' }, warm: { mood: 'sleepy', beside: true, dy: 0, say: 'Keeping warm' }, watch: { mood: 'excited', beside: true, dy: 0, say: 'Having a good look' }, play: { mood: 'cheer', beside: true, dy: 0, say: 'Playing' } };
 const SIZE = 128;
-const clear = (x, y, things) => !things.some(s => { const b = boxOf(s, things); return ['mid', 'front', 'back'].includes(b.r.id) && Math.abs(b.y1 - y) < 50 && x + SIZE * .42 > b.x0 && x - SIZE * .42 < b.x1; });
+const clear = (x, y, things) => !things.some(s => { const b = boxOf(s, things); return ['floor', 'veranda'].includes(b.r.kind) && Math.abs(b.y1 - y) < 50 && x + SIZE * .42 > b.x0 && x - SIZE * .42 < b.x1; });
 // Everything Mike could be doing in this room, and where. There's always somewhere to sit, even in an empty one.
-export function habits(things) {
+export function habits(things, room = 'tatami') {
   const out = []; for (const s of things) { const t = thingOf(s[0]), d = DOES[t.does], r0 = railOf(s[1], things); if (!d || !['floor', 'veranda'].includes(r0?.kind)) continue;
     if (things.some(o => o[1] === 'on:' + s[0]) && d.behind && Math.abs((things.find(o => o[1] === 'on:' + s[0])[2]) - s[2]) < 30) { out.push({ key: s[0], ...d, x: s[2] + t.w * .28, y: r0.y, z: depth(r0) - 1 }); continue; } // the middle of the table is taken
     if (d.beside) { const x = [s[2] + t.w / 2 + 64, s[2] - t.w / 2 - 64].find(x => x > 70 && x < WIDE - 70 && clear(x, r0.y, things)); if (x) out.push({ key: s[0], ...d, x, y: r0.y, z: depth(r0) + .2 }); } else out.push({ key: s[0], ...d, x: s[2], y: r0.y, z: depth(r0) + (d.behind ? -1 : .2) }); }
+  const own = roomOf(room).mike; if (own) { const free = own.filter(m => clear(m.x, m.y, things)); out.push(...(free.length || out.length ? free : own.slice(0, 1)).map(m => ({ z: m.y + .2, ...m }))); return out; }
   const spot = (xs, y) => xs.find(x => clear(x, y, things)), view = spot([830, 720, 940, 660, 1010], 432), rest = spot([1010, 420, 260, 1180, 1290, 120, 560], 522) ?? spot([1010, 420, 260, 1180, 120], 616);
   if (view) out.push({ key: 'view', mood: 'happy', say: 'Watching the trains go by', x: view, y: 432, z: 432.2, trains: true }); if (rest) out.push({ key: 'rest', mood: 'happy', say: 'Taking it easy', x: rest, y: 522, z: 522.2 });
   if (!out.length) out.push({ key: 'rest', mood: 'happy', say: 'Taking it easy', x: 700, y: 640, z: 640 }); return out;
@@ -85,37 +88,52 @@ export function habits(things) {
 
 // ---- the picture ----
 // onThing(id) when something is tapped, onMike() when Mike is.
-export function roomScene({ onThing, onMike, onSay, now = () => new Date() } = {}) {
+export function roomScene({ onThing, onMike, onSay, onFixed, now = () => new Date() } = {}) {
   const art1 = (cls, kids, box = `0 0 ${WIDE} ${TALL}`) => { const el = h('div.' + cls); el.innerHTML = `<svg viewBox="${box}" aria-hidden="true" focusable="false">${kids}</svg>`; return el; }; // only ever our own drawings
   const train = h('div.rm-train'), fall = h('div.rm-fall'), out = h('div.rm-out', h('i.rm-sky'), h('i.rm-orb'), art1('rm-l.rm-view', VIEW()), art1('rm-l', TRACK), train, art1('rm-l', poles), art1('rm-l', `<g class="rm-tv">${tree(604, 330, .9, '')}${tree(1076, 332, 1.05, '')}${[1480, 1830, 2230, 2580].map((x, i) => tree(x, 340, 1.1 + i % 2 * .2, '')).join('')}</g>` + GARDEN), h('i.rm-night'), fall);
-  const house = art1('rm-l.rm-house0', HOUSE), sun = h('i.rm-sun'), goods = h('div.rm-goods'), dark = h('i.rm-dark'), glow = h('div.rm-glow'), mark = h('div.rm-marks'), body = h('span.rm-body'), cat = h('button.rm-mike', { type: 'button', tabindex: -1, 'aria-hidden': 'true', onclick: () => onMike?.() }, body), guest = h('div.rm-guest', { hidden: true });
-  const stage = h('div.rm-stage', out, house, sun, mark, goods, glow), world = h('div.rm-world', { 'aria-hidden': 'true' }, stage), view = h('div.rm-view0', { role: 'region', tabindex: 0, 'aria-label': 'Picture of your room. Use the arrow keys to look around it' }, world); goods.append(cat, guest); stage.insertBefore(dark, glow);
-  let things = [], k = 1, started = false, alive = true, awake = false, seen = true, habit = null, turnAt = 0, nextTrain = 0, clock = 0, slow = calm(), sky = '', nodes = new Map();
+  const house = art1('rm-l.rm-house0', ''), sun = h('i.rm-sun'), goods = h('div.rm-goods'), dark = h('i.rm-dark'), glow = h('div.rm-glow'), fixed = h('div.rm-fixed'), spot = h('i.rm-spot', { hidden: true }), names = h('div.rm-names', { hidden: true }), mark = h('div.rm-marks'), body = h('span.rm-body'), cat = h('button.rm-mike', { type: 'button', tabindex: -1, 'aria-hidden': 'true', onclick: () => onMike?.() }, body), guest = h('div.rm-guest', { hidden: true });
+  const stage = h('div.rm-stage', out, house, sun, fixed, mark, goods, glow, spot, names), world = h('div.rm-world', { 'aria-hidden': 'true' }, stage), view = h('div.rm-view0', { role: 'region', tabindex: 0, 'aria-label': 'Picture of your room. Use the arrow keys to look around it' }, world); goods.append(cat, guest); stage.insertBefore(dark, glow);
+  let things = [], k = 1, started = false, alive = true, awake = false, seen = true, habit = null, turnAt = 0, nextTrain = 0, clock = 0, slow = calm(), sky = '', nodes = new Map(), room = '';
   const place = (el, x, y) => { el.style.transform = `translate(${x}px,${y}px)`; };
-  function draw(list, look = {}) {
-    things = list; for (const key of ['mats', 'walls', 'doors', 'garden', 'view']) world.dataset[key] = look[key] || '';
+  // Goes to another room: its walls, what's built in, and whatever Mike can be behind.
+  function enter(id) {
+    if (room === id) return; room = id; const a = ART[id], R0 = roomOf(id); world.dataset.room = id; out.hidden = !!a && !a.open; sun.hidden = !!a; house.firstChild.innerHTML = a ? a.back : HOUSE; for (const el of goods.querySelectorAll('.rm-piece')) el.remove();
+    for (const [z, svg] of a?.pieces || []) { const el = art1('rm-l.rm-piece', svg); el.style.zIndex = z * 10; goods.append(el); }
+    fixed.replaceChildren(...R0.fixed.map(f => h('button', { type: 'button', tabindex: -1, 'data-fixed': f.id, style: boxStyle(f.box), onclick: () => onFixed?.(f.id) }))); habit = null; guest.hidden = true; guest.dataset.key = ''; show(null); label(!names.hidden); started = false;
+  }
+  const boxStyle = ([x, y, w, t], m = 0) => `left:${x - m}px;top:${y - m}px;width:${w + m * 2}px;height:${t + m * 2}px`;
+  // A ring around one thing, built in or placed.
+  const boxOn = id => { const f = roomOf(room).fixed.find(f => f.id === id); if (f) return f.box; const s = things.find(s => s[0] === id); if (!s) return null; const b = boxOf(s, things); return [b.x0, b.y0, b.x1 - b.x0, b.y1 - b.y0]; };
+  function show(id) { const b = id && boxOn(id); spot.hidden = !b; if (b) { spot.style.cssText = boxStyle(b, 8); look(b[0] + b[2] / 2); } return !!b; }
+  // Every name at once, moved apart where they'd overlap. The words are made by the page, which knows how to write readings.
+  let writer = null; const taken = [];
+  function label(on, write) { if (write) writer = write; names.hidden = !on; if (!on || !writer || !room) return names.replaceChildren(); const list = [...roomOf(room).fixed.map(f => [f, f.box]), ...things.map(s => [thingOf(s[0]), boxOn(s[0])])]; names.style.setProperty('--n', 1 / k); names.replaceChildren(...list.map(([f]) => h('span', writer(f)))); taken.length = 0;
+    [...names.children].forEach((el, i) => { const b = list[i][1], w = el.offsetWidth / k, t = el.offsetHeight / k; let x = Math.min(WIDE - w / 2 - 4, Math.max(w / 2 + 4, b[0] + b[2] / 2)), y = Math.max(4, b[1] + Math.min(b[3] / 2, 60) - t / 2); for (let n = 0; n < 40; n++) { const hit = taken.find(q => Math.abs(q[0] - x) < (q[2] + w) / 2 + 4 && Math.abs(q[1] - y) < t + 3); if (!hit) break; y = hit[1] + t + 4; if (y > TALL - t) { y = 6; x += x > 700 ? -w * .6 : w * .6; } } taken.push([x, y, w]); el.style.left = x + 'px'; el.style.top = y + 'px'; }); }
+  function draw(all, look = {}, where = 'tatami') {
+    const fresh = room !== where; enter(where); const list = inRoom(all, where); things = list; for (const key of ['mats', 'walls', 'doors', 'garden', 'view']) world.dataset[key] = look[key] || '';
     const keep = new Set(list.map(s => s[0])); for (const [id, el] of nodes) if (!keep.has(id)) { el.remove(); nodes.delete(id); }
     const lights = []; for (const s of list) { const t = thingOf(s[0]), q = railOf(s[1], list); if (!q) continue; let el = nodes.get(s[0]);
       if (!el || el.dataset.bare && drawn(s[0])) { el?.remove(); el = h('button.rm-thing', { type: 'button', tabindex: -1, 'data-id': s[0], 'data-bare': drawn(s[0]) ? null : 1, onclick: () => onThing?.(s[0]) }); const m = 12, top = q.hang ? -m : -t.h - m; el.style.cssText = `width:${t.w + m * 2}px;height:${t.h + m * 2}px;left:${-t.w / 2 - m}px;top:${top}px`; el.innerHTML = `<svg viewBox="${-t.w / 2 - m} ${top} ${t.w + m * 2} ${t.h + m * 2}" focusable="false">${q.hang || q.kind === 'shelf' ? '' : `<ellipse class="rm-shade" cx="0" cy="-1" rx="${t.w * .52}" ry="${Math.min(9, 3 + t.w * .04)}"/>`}${drawn(s[0])}</svg>`; nodes.set(s[0], el); goods.append(el); }
       place(el, s[2], q.y); el.style.zIndex = Math.round(depth(q) * 10); el.classList.toggle('outside', ['garden', 'eave'].includes(q.kind)); if (t.lit) lights.push([s[2] + t.lit[0], q.y + t.lit[1], t.lit[2]]); }
-    glow.replaceChildren(...[[700, 150, 620], ...lights].map(([x, y, n], i) => h('i', { class: i ? '' : 'big', style: `left:${x - n}px;top:${y - n * (i ? 1 : .6)}px;width:${n * 2}px;height:${n * (i ? 2 : 1.5)}px` }))); settle();
+    glow.replaceChildren(...[ART[room]?.light || [700, 150, 620], ...lights].map(([x, y, n], i) => h('i', { class: i ? '' : 'big', style: `left:${x - n}px;top:${y - n * (i ? 1 : .6)}px;width:${n * 2}px;height:${n * (i ? 2 : 1.5)}px` }))); settle(); if (!names.hidden) label(true); if (fresh) { size(); tick(); }
   }
   // Mike picks something to do, and changes their mind every minute or so.
   function settle(pickNew = false, want) {
-    const all = habits(things); let to = want ? all.find(a => a.key === want) : !pickNew && habit && all.find(a => a.key === habit.key); if (want && !to) return false;
+    if (!room) return false; const all = habits(things, room); let to = want ? all.find(a => a.key === want) : !pickNew && habit && all.find(a => a.key === habit.key); if (want && !to) return false;
     if (!to) { const other = all.filter(a => a.key !== habit?.key), from = other.length ? other : all; to = from[Math.floor(Math.random() * from.length)]; }
     const moved = habit && (Math.abs(habit.x - to.x) > 4 || Math.abs(habit.y - to.y) > 4), far = moved ? Math.hypot(habit.x - to.x, habit.y - to.y) : 0; const was = habit; habit = to; turnAt = now().getTime() + 45000 + Math.random() * 40000;
-    const arrive = () => { if (habit !== to) return; cat.classList.remove('walking'); cat.style.zIndex = Math.round(to.z * 10); body.replaceChildren(mike(to.mood, SIZE)); onSay?.(to.say); };
+    const arrive = () => { if (habit !== to) return; cat.classList.remove('walking'); cat.style.zIndex = Math.round(to.z * 10); body.replaceChildren(mike(to.mood, SIZE, to.wear)); onSay?.(to.say); };
     cat.style.transition = 'none'; if (!moved || slow || !awake) { place(cat, to.x, to.y + (to.dy || 0)); arrive(); return true; }
     const ms = Math.min(5200, 500 + far * 7); body.replaceChildren(mike('happy', SIZE)); cat.classList.add('walking'); cat.style.zIndex = Math.round(Math.max(was.z, to.z) * 10) + 2; void cat.offsetWidth; cat.style.transition = `transform ${ms}ms cubic-bezier(.45,.05,.55,.95)`; place(cat, to.x, to.y + (to.dy || 0)); setTimeout(arrive, ms + 30); return true;
   }
   // A friend drops by now and then. The same one for the whole hour, and only when there's a free cushion's width of floor.
   function visit(d) {
+    if (room !== 'tatami') return;
     const n = Math.imul(d.getDate() * 24 + d.getHours() + d.getMonth() * 800, 2654435761) >>> 16, hr = d.getHours(), on = hr >= 9 && hr < 21 && n % 5 < 2, who = ['bear', 'rabbit', 'shiba', 'penguin', 'tanuki', 'redpanda'][n % 6], x = on && [1230, 380, 240, 1060, 560].find(x => clear(x, 522, things) && Math.abs(x - habit.x) > 130), key = x ? who + x : ''; if (guest.dataset.key === key) return; guest.dataset.key = key; guest.hidden = !x; if (!x) return;
     guest.innerHTML = `<svg viewBox="-50 -70 100 134" aria-hidden="true">${e(0, 61, 30, 5, '#5A403830') + animal(who, 0, 0, 1, '', who === 'penguin' ? '#F2A33A' : '#6B4A3A')}</svg>`; for (const q of guest.querySelectorAll('[id]')) q.removeAttribute('id'); place(guest, x, 522); guest.style.zIndex = 5221;
   }
   function rails(t) {
-    if (t < nextTrain || !awake) return; const first = !nextTrain; nextTrain = t + 26000 + Math.random() * 26000; if (slow) { if (first) { train.innerHTML = colourTrain('#3F6E8C', { dark: true, riders: FRIENDS }); train.style.transform = 'translateX(700px)'; } return; }
+    if (t < nextTrain || !awake || out.hidden) return; const first = !nextTrain; nextTrain = t + 26000 + Math.random() * 26000; if (slow) { if (first) { train.innerHTML = colourTrain('#3F6E8C', { dark: true, riders: FRIENDS }); train.style.transform = 'translateX(700px)'; } return; }
     const dir = Math.random() < .5 ? 1 : -1; train.innerHTML = colourTrain(['#3F6E8C', '#2E7D4F', '#C0392B', '#E8882B'][Math.random() * 4 | 0], { dark: true, riders: [0, 1, 2, 3].map(() => FRIENDS[Math.random() * FRIENDS.length | 0]) }); const edge = Math.max(0, view.clientWidth / k - WIDE) / 2, a = 560 * (edge < 1), from = (dir > 0 ? a - edge - 420 : WIDE - a * .55 + edge + 120), to = (dir > 0 ? WIDE - a * .55 + edge + 120 : a - edge - 420);
     train.animate([{ transform: `translateX(${from}px) scaleX(${dir})` }, { transform: `translateX(${to}px) scaleX(${dir})` }], { duration: Math.abs(to - from) * 8.5, easing: 'linear', fill: 'both' }); if (habit?.trains) setTimeout(() => habit.trains && awake && react(body, 'hop'), 1400);
   }
@@ -125,14 +143,16 @@ export function roomScene({ onThing, onMike, onSay, now = () => new Date() } = {
   }
   const wake = () => { const on = alive && !document.hidden && seen; if (on !== awake) { awake = on; world.classList.toggle('asleep', !on); for (const a of train.getAnimations()) on ? a.play() : a.pause(); } tick(); };
   const look = (x, smooth = true) => view.scrollTo({ left: Math.max(0, x * k - view.clientWidth / 2), behavior: smooth && !slow ? 'smooth' : 'auto' });
-  function size() { const n = view.clientHeight / TALL, w = view.clientWidth; if (!n) return; const mid = (view.scrollLeft + w / 2) / k; k = n; world.style.width = Math.max(w, WIDE * k) + 'px'; stage.style.transform = `translateX(${Math.max(0, (w - WIDE * k) / 2)}px) scale(${k})`; world.style.setProperty('--k', k); look(started ? mid : habit?.x ?? 700, false); started = true; }
+  function size() { const n = view.clientHeight / TALL, w = view.clientWidth; if (!n) return; const mid = (view.scrollLeft + w / 2) / k; k = n; world.style.width = Math.max(w, WIDE * k) + 'px'; stage.style.transform = `translateX(${Math.max(0, (w - WIDE * k) / 2)}px) scale(${k})`; world.style.setProperty('--k', k); look(started ? mid : roomOf(room)?.look || habit?.x || 700, false); started = true; if (!names.hidden) label(true); }
   const eye = new IntersectionObserver(es => { seen = es.at(-1).isIntersecting; wake(); }), fit = new ResizeObserver(size), less = matchMedia('(prefers-reduced-motion: reduce)'), lessNow = () => { slow = less.matches; if (slow) { train.getAnimations().forEach(a => a.cancel()); nextTrain = 0; } settle(); };
   document.addEventListener('visibilitychange', wake); less.addEventListener('change', lessNow); eye.observe(view); fit.observe(view);
   return {
-    el: view, stage, mark, draw, look, tick, wake: () => { size(); wake(); }, node: id => nodes.get(id), go: key => settle(false, key), doing: () => habit, react: name => react(body, name), scale: () => k, still: on => view.classList.toggle('deco', on),
+    el: view, stage, mark, draw, look, show, label, room: () => room, tick, wake: () => { size(); wake(); }, node: id => nodes.get(id), go: key => settle(false, key), doing: () => habit, react: name => react(body, name), scale: () => k, still: on => view.classList.toggle('deco', on),
     // A point on the screen, in the room's own units.
     at: (X, Y) => { const b = stage.getBoundingClientRect(); return [(X - b.left) / k, (Y - b.top) / k]; }, nudge: dx => { view.scrollLeft += dx; },
     stop() { alive = false; clearTimeout(clock); eye.disconnect(); fit.disconnect(); document.removeEventListener('visibilitychange', wake); less.removeEventListener('change', lessNow); },
   };
 }
+// A close-up of one part of a room, cut out of the same drawing.
+export function closeUp(room, [x, y, w, t]) { const a = ART[room], s = h('span.cl-big', { 'aria-hidden': 'true' }), m = 14; s.innerHTML = `<svg viewBox="${x - m} ${y - m} ${w + m * 2} ${t + m * 2}" class="rm-world rm-close" stroke-linecap="round">${a ? a.back + a.pieces.map(p => p[1]).join('') : HOUSE}</svg>`; return s; }
 export { THINGS, RAILS };
