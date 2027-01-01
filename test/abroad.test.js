@@ -13,6 +13,7 @@ import { parseTokens, hasKanji, hasJapanese } from '../client/text.js';
 import { loadContent } from '../server/content.js';
 import { MANGA_WORDS } from '../client/manga-words.js';
 import { FRAMES } from '../client/art.js';
+import { PARTS, READY, readTable } from '../client/abroad-only.js';
 import { wordHelp } from '../client/quest-words.js';
 const content = loadContent('/nonexistent'), read = (src, at) => { for (const t of parseTokens(src)) for (const g of t.segs) assert.ok(g.r || !hasKanji(g.t), `${at}: no reading for ${g.t}`); };
 const pick = a => a[Math.random() * a.length | 0], text = f => readFileSync(new URL('../' + f, import.meta.url), 'utf8');
@@ -69,8 +70,22 @@ test('each part of a quest opens on its own, and every word in it can be tapped'
   assert.equal([...missing].join(' '), '', 'add these to client/abroad-words.js: ' + [...missing].join(' '));
   for (const [w, en] of Object.entries(ABROAD_WORDS)) assert.ok(hasJapanese(w) && en, w);
 });
+test('a topic offered in Japanese only has every line of it in Japanese, with readings', async () => {
+  const table = new Map(), twice = []; for (const p of PARTS) for (const [en, ja] of readTable((await import(`../client/abroad-ja-${p}.js`)).default)) { if (table.has(en)) twice.push(en); assert.ok(hasJapanese(ja), en); read(ja, en); table.set(en, ja); } assert.deepEqual(twice, []);
+  const missing = new Set(), need = en => { if (en && /[A-Za-z]{2}/.test(en) && !table.has(en)) missing.add(en); };
+  for (const id of READY) { const q = ABROAD_QUESTS.find(x => x.id === id); need(q.place); for (const [k, p] of Object.entries(q.parts)) { [p.about, p.how, p.scene, p.end[3]].forEach(need);
+    for (let i = 0; i < 80; i++) await p.play({ theme: k, pick, chance: c => Math.random() < c, shuffle: a => [...a].sort(() => Math.random() - .5), vary: (_, l) => pick(l), say: async () => {}, setup: async t => need(t), choose: async (t, os) => { need(t); os.forEach(o => need(o.note)); return pick(os).v; }, blank: async (t, x, os, a, after) => { need(t); need(after.split('|')[1]); return true; },
+      number: async o => { need(o.prompt); need(o.line[2]); return true; }, form: async o => { need(o.prompt); o.facts.forEach(need); return true; }, steps: async o => { need(o.prompt); need(o.why); return true; }, letter: async o => { for (const [t, os, why] of o.asks) { need(t); need(why); os.forEach(x => !x[1] && need(x[0])); } return true; } }); } }
+  assert.equal([...missing].join('\n'), '');
+  for (const f of ['scenes', 'abroad-tools', 'abroad']) for (const m of text(`client/${f}.js`).matchAll(/\bT\('((?:[^'\\]|\\.)+)'\)/g)) need(m[1].replace(/\\'/g, "'")); assert.equal([...missing].join('\n'), '');
+});
+test('every emergency phrase and call can be kept for offline', async () => {
+  const { emergencyLines, LINKS } = await import('../client/abroad-links.js'), { S } = await import('../client/core.js'); S.content = content; S.items = new Map(content.items.map(i => [i.id, i])); const lines = (await emergencyLines()).map(l => l[0]);
+  for (const want of ['救急です', '助けてください', '１１９番です。火事ですか、救急ですか。', '１１０番です。事件ですか、事故ですか。']) assert.ok(lines.includes(want), want); assert.ok(lines.length < 160, lines.length);
+  for (const id of Object.keys(LINKS)) assert.ok(topic(id), id);
+});
 test('no practice form or call takes real details', () => { for (const f of ['client/abroad-tools.js', 'client/abroad-kit.js', 'client/abroad.js', 'client/abroad-path.js']) assert.ok(!/type: '(?!button|search)[a-z]+'|h\('textarea/.test(text(f)), f); });
 test('the path you choose is saved by the server and by the phone app, and every file is kept for offline', () => {
   for (const f of ['server/index.js', 'mobile/inside/study.js']) assert.match(text(f), /\bpath: 'string'/, f);
-  const shell = text('client/sw.js'); for (const f of ['', '-art', '-facts', '-help', '-kit', '-life', '-path', '-quests', '-settle', '-stamps', '-tools', '-topics', '-trip', '-visit', '-words']) assert.ok(shell.includes(`'/abroad${f}.js'`), f); assert.ok(shell.includes("'/abroad.css'"));
+  const shell = text('client/sw.js'); for (const f of ['', '-art', '-facts', '-help', '-kit', '-only', '-links', '-ja-ui', '-ja-help', '-life', '-path', '-quests', '-settle', '-stamps', '-tools', '-topics', '-trip', '-visit', '-words']) assert.ok(shell.includes(`'/abroad${f}.js'`), f); assert.ok(shell.includes("'/abroad.css'"));
 });

@@ -11,6 +11,8 @@ import { startLesson, stationState } from './learn.js';
 import { stampPic } from './scenes.js';
 import { mike } from './mascot.js';
 import { frame } from './art.js';
+import { moreLinks, keepEmergencies } from './abroad-links.js';
+import { onlyJa, setOnly, loadJa, inJa, READY } from './abroad-only.js';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const day = d => { const [y, m, n] = d.split('-').map(Number); return `${n} ${MONTHS[m - 1]} ${y}`; };
 export const stopOf = t => S.content.stations.find(s => s.line === t.stop[0] && s.name === t.stop[1]);
@@ -26,7 +28,7 @@ const tile = (t, note) => h('a.tile.vtile', { href: '#/abroad/' + t.id }, h('spa
 
 const pathCard = k => { const p = PATHS[k], all = pathTopics(k), next = all.filter(t => !tried(t)).slice(0, 3); return h('section.panel.vpath', h('p.kicker', `Your suggestions: ${p.name}`), h('h2', p.title), next.length ? h('div.tiles', next.map(t => tile(t))) : h('p', 'You\'ve tried everything on this list. Have a look around for more.'), h('div.row.vlinks', h('a.btn', { href: '#/abroad/path/' + k }, 'See the whole list'), h('a.btn.quiet', { href: '#/abroad/path' }, 'Change'))); };
 // Where it happens, until you've earned its stamp.
-const LEVEL = { NEW: 'New to Japanese' }, levels = t => levelsOf(t).map(l => LEVEL[l] || l).join(', ');
+const ORDER = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'], LEVEL = { NEW: 'New to Japanese' }, levels = t => levelsOf(t).map(l => LEVEL[l] || l).join(', ');
 const place = p => { const el = h('span.vplace', { 'aria-hidden': 'true' }); el.innerHTML = frame(p.room + '-room', { npc: p.npc, weather: 'sun', place: {} }); return el; }; // only ever our own drawings
 const pick = { who: '', level: '', q: '' }; // kept while the app is open, so coming back finds the same list
 function browse(page) {
@@ -43,22 +45,27 @@ const source = k => { const [name, url, when] = SOURCES[k]; return h('small.vsrc
 function topicPage(page, t) {
   const st = stopOf(t), x = st && stationState(st), have = got(t), facts = FACTS[t.id] || [], see = t.see.map(id => topic(id) ? [`#/abroad/${id}`, topic(id).en] : QUESTS.some(q => q.id === id) ? ['#/play/' + id, QUESTS.find(q => q.id === id).en, 'Side quest'] : (s => s && ['#/station/' + s.id, s.name, 'Lesson'])(S.content.stations.find(s => `${s.line}/${s.name}` === id))).filter(Boolean);
   if (st) page.dataset.line = st.line;
+  const ready = t.quest && READY.includes(t.quest.id), only = ready && onlyJa(), T = inJa(only);
+  if (only) loadJa().then(() => { const a = page.querySelector('.vscenes'); if (a) a.replaceWith(scenes()); });
+  const scenes = () => h('section.vscenes', h('h2', T('Try it')), h('p.muted', T('Nothing here is real, so mistakes cost nothing.')), t.id === 'emergency' && h('p.vreal', h('strong', 'Please never call 119 or 110 to practise.'), ' Someone may be waiting for real help. Practise here as often as you like.'),
+    ready && h('button.onlyja', { type: 'button', role: 'switch', 'aria-checked': String(only), onclick: () => { setOnly(!only); page.replaceChildren(); topicPage(page, t); page.querySelector('.onlyja').focus(); } }, h('i', { 'aria-hidden': 'true' }), h('span', h('b', { lang: 'ja' }, '日本語だけ'), h('small', 'Japanese only'))),
+    h('div.tiles', Object.entries(t.quest.parts).sort(([, a], [, b]) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)).map(([k, p]) => h('a.tile.vtry', { href: `#/play/${t.quest.id}/${k}` }, have[k] ? stampPic(t.quest.id, k) : place(p), h('span', h('strong', T(p.about)), h('small', T(LEVEL[p.level] || p.level), have[k] && (only ? ' · ✓' : ' · ✓ Stamp found')))))));
   const phrase = i => h('li', h('div.lrow', h('p.vsay', h('span', { lang: 'ja' }, i.phrase), i.kana !== i.phrase && h('span.reading', { lang: 'ja' }, i.kana)), sayBtn(i.phrase)), h('p', h('strong', i.en), h('small.vreg', i.register)), h('p.muted', i.note));
   add(page, h('a.backlink', { href: '#/abroad' }, 'All topics'), numbers(t.id === 'emergency'), h('header.vhead', h('p.vjp', ruby(t)), h('h1', t.en), h('p.lead', t.about), h('p.muted', `${[...t.for].map(k => WHO[k]).join(' · ')} · ${levels(t)}`)),
     st && h('section', h('h2', 'Say it'), h('div.stack.vstart', st.lessons.map((ids, n) => { const left = ids.filter(i => !card(i)).length; return h('button.btn.wide' + (left && st.lessons.slice(0, n).every(l => l.every(i => card(i))) ? '.main' : ''), { onclick: () => startLesson(st.id, n) }, st.lessons.length > 1 ? `Lesson ${n + 1}` : 'Learn these', h('small', left ? `${left} new` : '✓ Practise')); })), h('details.vphrases', { open: t.id === 'emergency' || !x.n }, h('summary', `All ${st.items.length} phrases`), h('ul', st.items.map(i => S.items.get(i)).map(phrase)))),
-    t.quest && h('section', h('h2', 'Try it'), h('p.muted', 'Nothing here is real, so mistakes cost nothing.'), t.id === 'emergency' && h('p.vreal', h('strong', 'Please never call 119 or 110 to practise.'), ' Someone may be waiting for real help. Practise here as often as you like.'), h('div.tiles', Object.entries(t.quest.parts).map(([k, p]) => h('a.tile.vtry', { href: `#/play/${t.quest.id}/${k}` }, have[k] ? stampPic(t.quest.id, k) : place(p), h('span', h('strong', p.about), h('small', `${LEVEL[p.level] || p.level}${have[k] ? ' · ✓ Stamp found' : ''}`)))))),
+    t.quest && scenes(),
     facts.length > 0 && h('section', h('h2', 'Good to know'), h('ul.vfacts', facts.map(([text, key, differs]) => h('li', h('p', text), differs && h('p.vdiff', h('strong', 'This differs by '), differs + '.'), source(key)))), h('p.muted.vfoot', 'This teaches the language and what to expect. It isn\'t legal, tax, immigration or medical advice. Rules and prices change, and yours may be different, so check before you decide anything.')),
-    see.length > 0 && h('section', h('h2', 'Goes well with'), h('ul.vsee', see.map(([href, name, kind]) => h('li', h('a', { href }, name, kind && h('small', ' ' + kind)))))));
+    see.length > 0 && h('section', h('h2', 'Goes well with'), h('ul.vsee', see.map(([href, name, kind]) => h('li', h('a', { href }, name, kind && h('small', ' ' + kind))))), moreLinks(t.id)));
 }
 function pathPage(page, k) {
   if (!PATHS[k]) { const back = () => { location.hash = pathNow() ? '#/abroad/path/' + pathNow() : '#/abroad'; }; return void add(page, h('a.backlink', { href: '#/abroad' }, 'All topics'), pathQuestion({ done: back, heading: 'h1' })); }
   const p = PATHS[k]; let n = 0;
   add(page, h('a.backlink', { href: '#/abroad' }, 'All topics'), h('header.vhead', h('p.vjp', { lang: 'ja' }, p.jp), h('h1', p.title), h('p.lead', p.lead)), numbers(), p.parts.map(([name, ids]) => { const ts = ids.map(topic).filter(Boolean); return ts.length > 0 && h('section', h('h2', name), h('ol.vroute', { start: n + 1 }, ts.map(t => (n++, h('li', tile(t)))))); }), h('p.muted.vfoot', 'This is only a suggestion. Skip whatever you don\'t need.'), h('div.row.vlinks', h('a.btn', { href: '#/abroad' }, 'See every topic'), h('a.btn.quiet', { href: '#/abroad/path' }, 'Change my answer')));
 }
-export function abroadPage(page, a, b) { page.classList.add('abroad'); const t = topic(a); if (a === 'path') pathPage(page, b); else if (t) topicPage(page, t); else browse(page); }
+export function abroadPage(page, a, b) { page.classList.add('abroad'); setTimeout(keepEmergencies, 1500); const t = topic(a); if (a === 'path') pathPage(page, b); else if (t) topicPage(page, t); else browse(page); }
 
 // On the map: one line on the departures board, and the question once, for people who have started.
-export const abroadRow = row => { const k = pathNow(), next = k && pathTopics(k).find(t => !tried(t)); return row(k ? PATHS[k].jp : '旅・暮', next ? next.en : 'Visiting and living in Japan', next ? 'For you' : 'Browse', next ? '#/abroad/' + next.id : '#/abroad'); };
+export const abroadRow = row => { if (['visit', 'move', 'live'].includes(pathNow())) setTimeout(keepEmergencies, 8000); const k = pathNow(), next = k && pathTopics(k).find(t => !tried(t)); return row(k ? PATHS[k].jp : '旅・暮', next ? next.en : 'Visiting and living in Japan', next ? 'For you' : 'Browse', next ? '#/abroad/' + next.id : '#/abroad'); };
 export function abroadAsk() { if (pathAsked() || !S.cards.size) return null; const box = pathQuestion({ done: k => { if (k === 'none') box.remove(); else location.hash = '#/abroad/path/' + k; } }); box.classList.add('panel'); return box; }
 // At the top of the two lines these lessons are on.
 export const abroadLine = line => ['VI', 'LV'].includes(line) && h('p.vlinks', h('a.btn', { href: '#/abroad' }, 'Practice, facts and every topic'));

@@ -30,7 +30,7 @@ export const HELP_QUESTS = [quest('v-emergency', '助', 'もしもの時[とき]
       await s.say('電話', '逃[に]げ遅[おく]れた=逃げ遅れる 人[ひと] は います か 。', 'Is there anyone who hasn\'t got out?');
       await s.choose('You\'re not sure.', [yes('分[わ]かりません=分かる 。', 'I don\'t know.'), yes('中[なか] に 人[ひと] が いる かも しれません 。', 'There might be someone inside.'), no('はい 、 私[わたし] が 見[み]て きます=来る 。', 'Yes, I\'ll go and look.', 'Please don\'t go back in. Say what you know, and leave the rest to them.')]);
     } },
-  street: { about: 'Someone has collapsed in front of you', level: 'N5', room: 'street', scene: 'You\'re walking past a station. A person in front of you sits down, then falls over.', how: 'Got help for a stranger', art: ['mike', 'heart', 'sign:AED'], end: ['みんなで助けた', 'You didn\'t do it alone', 'love', 'You asked people by pointing, one job each. A crowd turned into a team.'],
+  street: { about: 'Someone has collapsed in front of you', level: 'N5', room: 'fallen', scene: 'You\'re walking past a station. A person in front of you sits down, then falls over.', how: 'Got help for a stranger', art: ['mike', 'heart', 'sign:AED'], end: ['みんなで助けた', 'You didn\'t do it alone', 'love', 'You asked people by pointing, one job each. A crowd turned into a team.'],
     async play(s) {
       await s.choose('You crouch beside them. What do you say?', [yes('大丈夫[だいじょうぶ] です か 。', 'Are you all right?'), no('お元気[げんき] です か 。', 'How have you been?', 'お元気ですか is for catching up with people. In trouble, say 大丈夫ですか.')]);
       await s.blank('They don\'t answer. Shout for help.', '誰[だれ]か ＿＿ ！ 人[ひと] が 倒[たお]れて います ！', ['来[き]て', '食[た]べて', '書[か]いて'], '来[き]て', 'Somebody, come here! Someone has collapsed!|If you can\'t tell whether they\'re responding, shout anyway.');
@@ -79,7 +79,7 @@ export const HELP_QUESTS = [quest('v-emergency', '助', 'もしもの時[とき]
     } },
   crew: { about: 'Answer the ambulance crew', level: 'N3', room: 'street', npc: 'bear', scene: 'The ambulance is here. Your friend Sam is awake but in pain, and doesn\'t speak Japanese. You answer for them.', how: 'Answered the ambulance crew for a friend', art: ['heart', 'paper', 'tick'], end: ['そばにいてくれた', 'You stayed with them', 'love', 'When it started, what they take, what they\'re allergic to. That\'s what the crew needed.'],
     async play(s) {
-      const [when, whenEn] = s.pick([['三十分[さんじゅっぷん] ほど 前[まえ]', 'about half an hour ago'], ['昼[ひる]ご飯[はん] の あと', 'after lunch'], ['今朝[けさ] 起[お]きて から', 'since they got up this morning']]);
+      const [when, whenEn] = s.pick([['三十分[さんじゅっぷん] ほど 前[まえ]', 'about half an hour ago'], ['昼[ひる]ご飯[はん] の あと', 'after lunch'], ['今朝[けさ] 起[お]きて から', 'this morning, after getting up']]);
       await s.say('救急隊員', '痛[いた]み が 出[で]た の は 、 いつごろ です か 。', 'About when did the pain start?');
       await s.choose(`It started ${whenEn}.`, [yes(`${when} です 。`, `${whenEn[0].toUpperCase() + whenEn.slice(1)}.`), hmm('だいぶ 前[まえ] です 。', 'Quite a while ago.', 'True, but a time helps the crew more. A rough one is fine.'), no('病院[びょういん] の 前[まえ] です 。', 'In front of the hospital.', '前 can be a place or a time. They asked when.')]);
       await s.say('救急隊員', '持病[じびょう] や 、 普段[ふだん] 飲[の]んで いる 薬[くすり] は あります=ある か 。', 'Any ongoing conditions, or medicine they usually take?');
