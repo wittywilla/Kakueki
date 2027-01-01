@@ -45,7 +45,7 @@ The tests use this computer only: every socket is at `127.0.0.1`, and there are 
 4. **Removing a device ends its connection at once.**
 5. **Another app on the same phone can't use the address.** It needs a key that only Kakueki's own web view has.
 6. **The server side says which device is asking** (`x-kakueki-device`), and drops anything that arrived claiming to.
-7. **Files over 20 MB wait for a direct path**, such as the full voice.
+7. **Files over 20 MB wait for a direct path**, such as the full voice. This goes by the size the server announces, and doesn't cover uploads, so the meeting point needs its own speed limit too.
 
 ## What a real one still needs
 
