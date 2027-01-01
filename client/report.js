@@ -55,7 +55,7 @@ let words = null; const needWords = async () => { try { words ??= await (await f
 // ---- the button ----
 const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2.500 2.500 0 0 1 2.500 2.500v8A2.500 2.500 0 0 1 19 17h-6l-5 4v-4H5a2.500 2.500 0 0 1-2.500-2.500v-8A2.500 2.500 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 7.500v3.500" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/><circle cx="12" cy="13.800" r="1.350" fill="currentColor"/></svg>';
 const pic = () => { const s = h('span.rp-ic', { 'aria-hidden': 'true' }); s.innerHTML = ICON; return s; };
-const button = (kind, sheet) => h('button.kk-report.' + kind, { type: 'button', title: kind === 'foot' ? null : 'Report a problem', 'aria-label': kind === 'foot' ? null : 'Report a problem', 'aria-haspopup': 'dialog', onclick: e => { e.stopPropagation(); reportIssue({ sheet }); } }, pic(), kind.startsWith('bar') ? h('span', { 'aria-hidden': 'true' }, 'Report') : kind === 'foot' && 'Report a problem');
+const button = (kind, sheet) => h('button.kk-report.' + kind, { type: 'button', title: kind === 'foot' ? null : 'Report a problem', 'aria-label': kind === 'foot' ? null : 'Report a problem', 'aria-haspopup': 'dialog', onclick: e => { e.stopPropagation(); reportIssue({ sheet, back: e.currentTarget }); } }, pic(), kind.startsWith('bar') ? h('span', { 'aria-hidden': 'true' }, 'Report') : kind === 'foot' && 'Report a problem');
 const HEADS = 'header.phead,header.top', CARD = 'dialog.sheet:not(.pinbox):not(.rp)';
 export function place1() {
   const app = $app(); if (!app) return;
@@ -79,8 +79,8 @@ const left = { text: '', at: '' }; // what someone wrote and then closed, for wh
 let opened = null;
 
 // from: one that's waiting in the list, to finish or to change.
-export async function reportIssue({ sheet = null, from = null } = {}) {
-  if (opened) return; const runs = clockRuns(), release = runs || from ? () => {} : hold(), back = document.activeElement;
+export async function reportIssue({ sheet = null, from = null, back = document.activeElement } = {}) {
+  if (opened) return; const runs = clockRuns(), release = runs || from ? () => {} : hold(); // Safari doesn't focus a button that's pressed, so the button says it's the one to go back to.
   const at = clean({ place: from ? from.r.place : whereAmI({ sheet }), tech: from ? from.r.tech : device() }), nm = names(); for (const k of Object.keys(at.place)) at.place[k] = k === 'area' ? at.place[k] : hide(at.place[k], nm);
   const secret = !from && unanswered() && !!at.place.item, w = who(), spot = spotName({ place: at.place }), id = from?.id || uid(), made = from?.made || Date.now(), on = { screen: true, answer: true, tech: true, errors: true }, test = ['test', 'script-test', 'express', 'placement'].includes(at.place.area);
   let kind = from?.r.draft ? '' : from?.r.kind || '', detail = from?.r.detail || null, to = from && w.to.includes(from.to) ? from.to : w.to[0], quotes = from?.r.quotes || [], picture = from?.r.picture || null, sent = false;
@@ -172,4 +172,4 @@ export function reportsPage(page) {
   const again = () => (page.isConnected ? draw() : removeEventListener('kk-reports', again)); addEventListener('kk-reports', again); draw(); box.seen(); news(); go1();
 }
 // The part of Settings about reports.
-export const reportsPanel = () => { const n = box.list().filter(e => e.state !== 'sent').length; return h('div.panel.form', h('h2', 'Report a problem'), h('p.muted', 'The speech bubble at the top of every lesson, game and page does this too, and knows where you are.'), h('button.btn', { type: 'button', onclick: () => reportIssue() }, 'Report a problem'), h('a.btn', { href: '#/reports' }, 'Your reports', n > 0 && h('span.due', `${n} waiting`))); };
+export const reportsPanel = () => { const n = box.list().filter(e => e.state !== 'sent').length; return h('div.panel.form', h('h2', 'Report a problem'), h('p.muted', 'The speech bubble at the top of every lesson, game and page does this too, and knows where you are.'), h('button.btn', { type: 'button', onclick: e => reportIssue({ back: e.currentTarget }) }, 'Report a problem'), h('a.btn', { href: '#/reports' }, 'Your reports', n > 0 && h('span.due', `${n} waiting`))); };
