@@ -27,7 +27,7 @@ Any other table with a `user` column is emptied by both. A new table needs `user
 
 **In memory:** wrong guesses, connection attempts and connection tickets for the account are forgotten on deletion. Account numbers are used again, so a ticket left behind would sign someone in to the next person's account.
 
-**In `backups/`:** whole copies of the database. Nothing is taken out of them. `auto-…` are the daily ones: the newest 7 are kept while daily backups are on. All others stay until the owner deletes them: `manual-`, `before-update-`, `before-restore-`, `before-removal-`, `before-course-change-`. Restoring one brings the person's data back.
+**In `backups/`:** whole copies of the database. Nothing is taken out of them. `auto-…` are the daily ones: the newest 7 are kept while daily backups are on. All others stay until the owner deletes them: `manual-`, `before-update-`, `before-restore-`, `before-removal-`, `before-return-`, `before-course-change-`. Restoring one brings the person's data back, and so does bringing back just that person (`server/bringback.js`), which gives them a new `era`, so a device that hasn't heard can't add anything from before.
 
 **In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>` and `kk-today-<name>` (not sent yet), and `kk-deck`. The device that did it clears them. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared.
 

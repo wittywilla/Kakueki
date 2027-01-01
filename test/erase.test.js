@@ -85,3 +85,9 @@ test('in the desktop app, the only person there can erase it all', async t => {
   await b('erase', { what: 'delete', mode: 'self', key: K('Zephyrine') }); assert.equal((await owner('erase')).wipes, true); assert.ok((await go()).gone); assert.deepEqual(readdirSync(join(dir, 'backups')), []); assert.deepEqual(everywhere(dir, 'Zephyrine'), []); assert.deepEqual(everywhere(dir, 'Owner', /course/), []); // the course has that word too
   assert.equal((await owner('status')).needsSetup, true);
 });
+test('someone brought back from a backup doesn\'t get what was undone added again', async t => {
+  const { who, owner, study, count, idOf, words } = await open(t), a = await who('Ada'); await study(a, 'ada'); const id = idOf('Ada'), { name } = await owner('admin/backup', { do: 'make' }), one = x => ({ reviews: [{ id: x, item: words[0], skill: 'recognise', rating: 3, ts: Date.now() }], day: today, zone: 0 });
+  const old = (await a('state')).era; assert.equal((await a('reviews', { ...one('undone'), era: old })).status, 200); assert.equal((await owner('admin/backup', { do: 'bring-back', name, id })).status, 200); assert.equal(count('reviews', id), 30);
+  for (const e of [{ era: old }, {}]) { const r = await a('reviews', { ...one('undone'), ...e }); assert.deepEqual([r.status, r.reset], [409, true]); } const { era } = await a('state'); assert.notEqual(era, old); assert.equal((await a('reviews', { ...one('new'), era })).status, 200);
+  await a('erase', { what: 'delete', mode: 'self', key: K('Ada') }); const back = await owner('admin/backup', { do: 'bring-back', name, id }); assert.equal(back.back, true); const b = await who('Ada', 'login'), now = (await b('state')).era; assert.ok(![old, era].includes(now)); assert.equal((await b('reviews', { ...one('late'), era })).status, 409); assert.equal(count('reviews', back.id), 30);
+});

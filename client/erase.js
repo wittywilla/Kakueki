@@ -23,7 +23,7 @@ function erased(x) {
 function kept(b, me) {
   const they = me ? 'you' : 'the owner', put = `until ${they} delete${me ? '' : 's'} them.`;
   if (!b.daily && !b.other) return me ? 'There are no backups right now. If you keep copies somewhere else, they still have your data.' : 'There are no backups on this server right now. If its owner keeps copies somewhere else, they may still have your data.';
-  return ['Older backups may still have your data.', b.daily && (b.days ? `Daily ones are replaced after about ${b.days} days.` : `Daily backups are switched off, so the ones already made stay ${put}`), b.other && `${b.daily ? 'Other backups' : 'They'} stay ${put}`, `If ${they} restore${me ? '' : 's'} one, it comes back.`].filter(Boolean).join(' ');
+  return ['Older backups may still have your data.', b.daily && (b.days ? `Daily ones are replaced after about ${b.days} days.` : `Daily backups are switched off, so the ones already made stay ${put}`), b.other && `${b.daily ? 'Other backups' : 'They'} stay ${put}`, me ? 'Restoring one brings it back.' : 'The owner can use one to bring it back.'].filter(Boolean).join(' ');
 }
 const list = (title, rows) => [h('h3', title), h('ul.er-list', rows.map(r => h('li', r)))];
 

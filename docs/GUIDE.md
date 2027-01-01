@@ -291,7 +291,7 @@ On a server, you confirm with your password. Kakueki for phones and tablets has 
 
 **Other devices:** a reset counts for all of them. Answers they hadn't sent yet are erased too, even ones you gave offline after the reset.
 
-**Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them.
+**Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them. While there is one, the owner can use it to bring your data back.
 
 ## Report a problem
 

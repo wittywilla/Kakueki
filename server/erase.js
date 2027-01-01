@@ -8,8 +8,8 @@ export const newEra = () => randomBytes(8).toString('hex');
 // Saving anything from before a reset could bring back what was erased, so everything that's sent is checked, apart from these. A route added later is checked too, unless it's put here.
 const FREE = new Set(['signup', 'salt', 'login', 'recover', 'logout', 'password', 'recovery-code', 'settings', 'report', 'carry', 'join/ticket', 'join/arrive', 'erase', 'erase/withdraw']);
 export const saves = key => key.startsWith('POST /api/') && !key.startsWith('POST /api/admin/') && !FREE.has(key.slice(10));
-// A reset empties every table with a "user" column except these, so a table added later is never forgotten. A test makes sure each one is written down.
-const KEPT = new Set(['sessions', 'reports', 'erasures', 'joins']);
+// A reset empties every table with a "user" column except these, so a table added later is never forgotten. Parental controls stay, or a reset would be a way around them. A test makes sure each one is written down.
+const KEPT = new Set(['sessions', 'reports', 'erasures', 'joins', 'controls']);
 // What's learned, not chosen: where a placement quiz or the map left off.
 const PLACES = ['start', 'line'];
 const DID = { reset: 'reset their progress', delete: 'deleted their account' };
@@ -51,7 +51,7 @@ export function createErase({ db, sql, tx, Fail, accounts, isOwner, conf = () =>
   return {
     tables, reset, remove, has,
     // Progress made before a reset is refused, whatever its date says. An app that doesn't send an era at all is fine until the first reset.
-    check(user, body) { const now = sql('SELECT era, era_at FROM users WHERE id=?').get(user.id); if (body.era === undefined ? now.era_at !== null : body.era !== (now.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } }); },
+    check(user, body) { const now = sql('SELECT era, era_at FROM users WHERE id=?').get(user.id); if (body.era === undefined ? now.era_at !== null : body.era !== (now.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset or put back to an earlier point, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } }); },
     waiting: () => sql("SELECT e.user, u.name, e.what, e.ts FROM erasures e JOIN users u ON u.id=e.user WHERE e.status='waiting' ORDER BY e.ts").all().map(r => ({ ...r, has: has(r.user) })),
     count: () => sql("SELECT count(*) n FROM erasures WHERE status='waiting'").get().n,
     modes: () => Object.fromEntries(WHAT.map(w => [CONF[w], modeOf(w)])),

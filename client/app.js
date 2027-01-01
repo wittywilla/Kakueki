@@ -134,7 +134,7 @@ async function boot() {
 }
 addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null));
 // Progress was reset somewhere else, so this page is showing what no longer exists.
-let again = null; addEventListener('kk-reset', () => (again ??= loadAll().then(() => { line = null; go('#/'); toast('Your progress was reset on another device, so this one starts fresh too.'); }, () => {}).finally(() => { again = null; })));
+let again = null; addEventListener('kk-reset', () => (again ??= loadAll().then(() => { line = null; go('#/'); toast('Your progress was reset or put back to an earlier point, so this device now matches it.'); }, () => {}).finally(() => { again = null; })));
 addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && a.getAttribute('href') === location.hash && !e.defaultPrevented) { e.preventDefault(); dispatchEvent(new HashChangeEvent('hashchange')); } });
 if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('/sw.js').catch(() => {});
 boot();

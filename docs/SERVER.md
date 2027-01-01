@@ -99,7 +99,7 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 | **Off** | They see the option, greyed out, and are told to ask you. |
 
 - Approving a request erases everything at once, and Kakueki doesn't make a backup first. That's different from **Remove**, which does.
-- Your older backups still have what was erased, and restoring one brings it back. If someone wants to be gone completely, delete the backups that have them.
+- Your older backups still have what was erased, and restoring one, or bringing that person back from it, brings it back. If someone wants to be gone completely, delete the backups that have them.
 - The log says what was done, but never who.
 - Your own account can't be deleted, because a server needs an owner. To close the server and erase everyone's data, stop Kakueki and delete [its data folder](#where-things-are-kept). You can always reset your own progress.
 - **If people create accounts from an app they got in a store,** leave deleting on, or answer requests within a few days. Apple and Google expect everyone who can create an account in an app to be able to delete it. Privacy laws may ask the same of you.
