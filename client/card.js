@@ -45,7 +45,7 @@ export function icCard(design = S.settings.design || 'sky', hat, mood = 'happy')
   const since = S.data.wallet.taps[0], when = since && new Date(since + 'T12:00').toLocaleDateString('en', { month: 'short', year: 'numeric' });
   return h('div', { class: 'ic ic-' + design }, picture(design),
     h('div.ic-top', h('span.ic-name', h('b', 'NyaPass'), h('span', { lang: 'ja' }, 'ニャパス')), svg('ic-waves', '0 0 24 24', WAVES)),
-    h('div.ic-low', h('span.ic-who', h('span', S.user.name), when && h('small', 'since ' + when)), h('strong', h('span.ic-pts', S.data.wallet.points.toLocaleString()), h('small', ' pt'))),
+    h('div.ic-low', h('span.ic-who', S.user.name ? h('span', S.user.name) : null, when && h('small', 'since ' + when)), h('strong', h('span.ic-pts', S.data.wallet.points.toLocaleString()), h('small', ' pt'))),
     h('div.ic-cat', mike(mood, 88, hat)));
 }
 export function goalRing(link = true) {
@@ -111,7 +111,7 @@ function calendar(view, move) {
   const nav = (step, label, glyph, ok) => h('button.calnav', { type: 'button', 'aria-label': label, 'data-step': step, disabled: !ok, onclick: () => move(step) }, h('span', { 'aria-hidden': 'true' }, glyph));
   return h('section.panel', h('div.calhead', h('h2', { 'aria-live': 'polite' }, view.toLocaleDateString('en', { month: 'long', year: 'numeric' })), nav(-1, 'Previous month', '‹', today(new Date(y, m, 1)) > first), nav(1, 'Next month', '›', today(new Date(y, m + 1, 1)) <= t)),
     h('div.calweek', { 'aria-hidden': 'true' }, [...'MTWTFSS'].map(d => h('span', d))), h('ol.cal', Array.from({ length: lead }, () => h('li', { 'aria-hidden': 'true' })), cells),
-    h('p.calkey', h('span', h('i.k-on'), `${days(studied)} studied`), h('span', h('i.k-x'), transfers === 1 ? '1 transfer ' : `${transfers} transfers `, h('span', { lang: 'ja' }, '乗り換え'))));
+    h('p.calkey', h('span', h('i.k-on'), `${days(studied)} studied`), h('span', h('i.k-x'), transfers === 1 ? '1 transfer ' : `${transfers} transfers `, h('span', { lang: 'ja' }, h('ruby', '乗', h('rt', 'の')), 'り', h('ruby', '換', h('rt', 'か')), 'え'))));
 }
 export function cardPage() {
   const page = $app().querySelector('.page'); let view = new Date(), news = null, mood = 'happy'; view = new Date(view.getFullYear(), view.getMonth(), 1);
@@ -158,7 +158,7 @@ export function cardPage() {
   function render() {
     const n = streak(), [box, ...below] = gate();
     page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points never expire, and you don\'t lose anything for taking a day off.'))),
-      h('section.panel', h('h2', `${days(n)} of study`), h('p.muted', 'This number only ever goes up. If you take a break, that\'s just a transfer (', h('span', { lang: 'ja' }, '乗り換え'), '), and we\'ll be here when you get back.'), giftLine()),
+      h('section.panel', h('h2', `${days(n)} of study`), h('p.muted', 'This number only ever goes up. If you take a break, that\'s just a transfer (', h('span', { lang: 'ja' }, h('ruby', '乗', h('rt', 'の')), 'り', h('ruby', '換', h('rt', 'か')), 'え'), '), and we\'ll be here when you get back.'), giftLine()),
       cal(), shelf('design', 'Card designs'), shelf('hat', "Mike's wardrobe"));
   }
   render();

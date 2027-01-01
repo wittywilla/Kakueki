@@ -1,8 +1,31 @@
 # Installing Kakueki
 
-Kakueki has two parts. The **server** runs on one computer and keeps your progress. The **app** is the server's web page, which you install from the browser on each device.
+## Do you need a server?
 
-Only studying on one computer? The [desktop app](DESKTOP.md) has both parts inside and needs no set-up.
+**Probably not.** Every app called **Kakueki** has everything inside. Get it from the [releases page](https://github.com/wittywilla/Kakueki/releases), and you don't need the rest of this page.
+
+**It's all free,** whichever you choose, and nothing is locked. Running your own server costs nothing either, apart from a computer and its electricity. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
+
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
+
+| | Needs a server? | Can connect to one? | Works offline? | Good for |
+|---|---|---|---|---|
+| **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
+| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
+
+To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
+
+Set up a server if you want to:
+
+- edit the lessons,
+- share Kakueki with family, each with their own progress, or
+- see the same progress on all your devices.
+
+You can start without one and connect later. Progress in an app and progress on a server are separate, though, and connecting doesn't copy it across.
+
+The rest of this page is about the server. It runs on one computer and keeps everyone's progress. Other devices reach it with Kakueki, Kakueki Lite or a browser.
 
 1. [Start the server](#1-start-the-server)
 2. [Create your account](#2-create-your-account)
@@ -139,6 +162,12 @@ Find the server computer's address with `ipconfig getifaddr en0` (macOS), `ipcon
 
 ## 4. Install the app on each device
 
+You can use any of these with your server:
+
+- **Kakueki on a computer:** [connect it from the menu](DESKTOP.md#5-connect-to-a-kakueki-server).
+- **Kakueki or Kakueki Lite on a phone or tablet:** [connect it with a code or an address](MOBILE.md#connect-to-a-server).
+- **A browser:** follow the steps below to install the server's own web page as an app.
+
 Open your Kakueki address in the browser named below. Use the https address if you set one up, because each address installs as a separate app with its own offline copy.
 
 After installing, open the app once while connected and sign in. That saves the lessons for offline use. Menu names can change a little between versions.
@@ -172,7 +201,7 @@ Your accounts, progress, lesson changes and imported lists are all in one data f
 
 To restore, stop the server, replace the whole data folder with your copy, and start the server.
 
-**Export my data** in the app's settings saves one person's progress as a file to keep. The app can't load that file back in, so it doesn't replace a backup.
+**Export my data** in the app's settings saves one person's progress as a file to keep. A server can't load that file back in, so it doesn't replace a backup. The [phone and tablet app](MOBILE.md#keep-your-progress-safe) with everything inside is different: there, **Restore my data** brings it back.
 
 ### systemd
 
@@ -211,6 +240,8 @@ docker run --rm -v kakueki-data:/data -v "${PWD}:/backup:ro" node:24-alpine sh -
 On a new computer, run `docker compose up -d --build` once first, so the volume exists.
 
 ## 6. Update
+
+This is for servers. To update an app, see [the desktop app](DESKTOP.md#4-update) or [the phone and tablet apps](MOBILE.md#update).
 
 If you use the start file, open **Settings > Manage this server > Updates**, choose **Check for updates**, then **Install and restart**. Kakueki makes a backup, tries the new version by itself first, and can go back afterwards. [Release channels](RELEASE-CHANNELS.md) explains the choices.
 
@@ -266,7 +297,7 @@ How to set one:
 
 ## 9. Add natural voices and speech recognition
 
-**Kakueki's own voice** reads the whole course aloud and sounds the same on every device. The first time the owner opens the map, there's a **Get the voice** button. Press it once, and the server downloads the recording from GitHub, checks it, and keeps it in the data folder. It's also in **Settings > Voice** and on the server page. This works in Docker too.
+**Kakueki's own voice** reads the whole course aloud and sounds the same on every device. The phone and tablet app with everything inside already has it. On a server, the first time the owner opens the map, there's a **Get the voice** button. Press it once, and the server downloads the recording from GitHub, checks it, and keeps it in the data folder. It's also in **Settings > Voice** and on the server page. This works in Docker too.
 
 If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki.
 

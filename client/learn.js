@@ -4,7 +4,7 @@ import { h, add, fill, go, S, $app, shuffle, pick, card, known, record, dueCards
 import { doors } from './train.js';
 import { rideBar, arrivalScene, friendAt, friendArt } from './diorama.js';
 import { cue } from './sound.js';
-import { closeTo, closeOrder } from './near.js';
+import { closeTo, closeOrder, clash, sameSentence } from './near.js';
 import { nextStop as callStop, onBoard } from './board.js';
 import { normKana, toKana, toRomaji, toHira } from './kana.js';
 import { mike } from './mascot.js';
@@ -17,9 +17,7 @@ import { explain, pickForm, alike } from './drills.js';
 import { plan, ready, shown, answered as noteAnswer, canNow } from './lesson.js';
 
 const pool = (item, f) => S.content.items.filter(i => i.kind === item.kind && i.id !== item.id && f(i));
-// Two meanings that share a word, such as "one" and "one (thing)", can't both be offered: nobody could tell which is right.
-const heard = new WeakMap(), senses = i => heard.get(i) || heard.set(i, String(i.en || '').toLowerCase().replace(/\([^)]*\)/g, '').split(/[;,]/).map(x => x.replace(/^\s*(to|a|an|the)\s+/, '').trim()).filter(Boolean)).get(i);
-export const clash = (a, b) => { const s = senses(a); return senses(b).some(x => s.includes(x)); };
+export { clash, sameSentence };
 function distract(item, label, n = 3, ok = () => true) {
   const base = i => label(i) && label(i) !== label(item) && ok(i) && (i.kind === 'kana' || !clash(i, item));
   // Kana choices come from the same row or from kana already studied, so nobody is asked about signs they have never met.
@@ -81,18 +79,6 @@ export const M = {
 };
 // Each question knows its own kind, so a lesson can keep the kinds apart.
 for (const [k, f] of Object.entries(M)) M[k] = (...a) => ({ kind: k, ...f(...a) });
-// Japanese lets phrases move around as long as each particle stays with its word and the predicate comes last.
-const HOLD = new Set(['は', 'が', 'を', 'に', 'で', 'へ', 'も', 'から', 'まで']);
-export function sameSentence(target, given) {
-  if (target.join('') === given.join('')) return 'exact';
-  if (target.length !== given.length || target.some(t => ['と', 'や', 'より', 'の', 'ない', 'なら', 'のに', 'ので'].includes(t))) return false;
-  const chunks = []; let cur = [];
-  for (const t of target) { cur.push(t); if (HOLD.has(t)) { chunks.push(cur.join('\u0001')); cur = []; } }
-  const end = cur.join('\u0001'), g = given.join('\u0001'); if (!end || !g.endsWith(end)) return false;
-  const rest = g.slice(0, -end.length).split('\u0001').filter(Boolean), out = []; cur = [];
-  for (const t of rest) { cur.push(t); if (HOLD.has(t)) { out.push(cur.join('\u0001')); cur = []; } }
-  return !cur.length && [...out].sort().join('|') === [...chunks].sort().join('|') ? 'moved' : false;
-}
 export function buildQ(text, en, extra) {
   const comma = /、/.test(text), toks = parseTokens(text).filter(t => !t.punct), src = text.trim().split(/\s+/).filter(t => !parseTokens(t)[0].punct);
   return { title: 'Put the words in order', prompt: () => h('div.cue', en), tiles: src.map((s, i) => ({ s, t: toks[i]?.surface ?? plain(s) })), check: g => { const r = sameSentence(toks.map(t => t.surface), g); return comma && r === 'moved' ? false : r; }, nearly: g => closeOrder(toks.map(t => t.surface), g), answer: plain(text), after: plain(text), extra };

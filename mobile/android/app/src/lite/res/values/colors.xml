@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- A yellow sky instead of a blue one tells Lite's icon from the full app's. It's the same on iOS. -->
+    <color name="icon">#FFE08A</color>
+</resources>

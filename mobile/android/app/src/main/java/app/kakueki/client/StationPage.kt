@@ -3,11 +3,13 @@ package app.kakueki.client
 import android.annotation.SuppressLint
 import android.app.Activity.RESULT_OK
 import android.content.Intent
+import android.content.res.AssetManager
 import android.graphics.Color
 import android.net.Uri
 import android.net.http.SslError
 import android.util.Base64
 import android.webkit.CookieManager
+import android.webkit.JavascriptInterface
 import android.webkit.PermissionRequest
 import android.webkit.RenderProcessGoneDetail
 import android.webkit.SslErrorHandler
@@ -20,15 +22,17 @@ import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import org.json.JSONArray
+import java.io.File
 import java.io.IOException
 import java.io.OutputStream
 import java.net.HttpURLConnection
 import java.net.URL
 import kotlin.concurrent.thread
 
-/** Kakueki itself, from the person's own server. This page can't ask the app for anything except to change server. */
+/** Kakueki itself, from the files inside the app or from a server. Either can ask to change server, and only the first can ask for anything more: to save a file. */
 @SuppressLint("SetJavaScriptEnabled")
 class StationPage(private val app: MainActivity, private val server: Server) {
+    private val inside = if (server === Server.inside) Inside { app.assets.open("inside/$it", AssetManager.ACCESS_RANDOM) } else null
     private var left = false // for the other screen, so anything that arrives late is ignored
 
     val web = WebView(app).apply {
@@ -40,7 +44,12 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             allowContentAccess = false
             setGeolocationEnabled(false)
             // client/stores.js reads the store, and client/app.js the last part.
-            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) KakuekiClient/1"
+            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1"
+            blockNetworkLoads = inside != null
+        }
+        if (mayKeep(server)) {
+            addJavascriptInterface(Files(), "KakuekiFiles")
+            addJavascriptInterface(Copies(), "KakuekiKeeper")
         }
         CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
         webViewClient = Travel()
@@ -54,7 +63,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     private fun leave(why: String? = null) {
         if (left) return
         left = true
-        web.post { app.choose(why) } // not now: the web view is still in the middle of calling us
+        web.post { keepCopy { app.choose(why) } } // not now: the web view is still in the middle of calling us
     }
 
     private fun settle() {
@@ -75,7 +84,65 @@ class StationPage(private val app: MainActivity, private val server: Server) {
         }
     }
 
+    private inner class Files {
+        @JavascriptInterface
+        fun save(name: String, text: String) { web.post { if (!left && server.owns(web.url)) app.keep(name, text) } }
+    }
+
+    // The copy for Android's backup. Saving it starts when the person leaves, and bringing it back happens once, on a device that has just been given one.
+    private val keeper = Keeper(File(app.filesDir, "backup"), File(app.filesDir, "copy"))
+    private val returning = inside != null && keeper.exists && !app.settled
+    private var saving = false
+    private var then: (() -> Unit)? = null
+    private var arrived = false
+    private var asked = false
+
+    /** Makes a new copy if anything has changed since the last one. `next` always runs, and waits a few seconds at most. */
+    fun keepCopy(next: () -> Unit = {}) {
+        val data = File(app.dataDir, "app_webview/Default/IndexedDB/https_kakueki.invalid_0.indexeddb.leveldb").listFiles().orEmpty().filter { it.extension in listOf("log", "ldb") }.maxOfOrNull { it.lastModified() }
+        if (inside == null || returning || !arrived || (data != null && !keeper.olderThan(data))) return next()
+        then = next
+        web.postDelayed(::carryOn, 5000)
+        if (!saving) { saving = true; keeper.begin(); web.evaluateJavascript(Keeper.SAVE, null) }
+    }
+
+    private fun carryOn() { then?.also { then = null }?.invoke() }
+
+    private inner class Copies {
+        @JavascriptInterface
+        fun put(piece: String) = keeper.put(piece)
+
+        @JavascriptInterface
+        fun done(whole: Boolean) { if (keeper.done(whole)) app.settled = true; web.post { saving = false; carryOn() } }
+
+        @JavascriptInterface
+        fun next() = keeper.next()
+
+        @JavascriptInterface
+        fun back(ok: Boolean) { web.post { if (!left && returning) returned(ok) } }
+    }
+
+    // Starts the page again from nothing, because it has already begun to welcome somebody new.
+    private fun returned(ok: Boolean) {
+        if (!ok) { keeper.setAside(); app.say(R.string.not_back) }
+        app.settled = true
+        left = true
+        app.open(server)
+    }
+
     private inner class Travel : WebViewClient() {
+        // Every request from the course inside is answered here, so nothing is fetched. A server's page can't ask for the course's address at all.
+        override fun shouldInterceptRequest(view: WebView, request: WebResourceRequest): WebResourceResponse? {
+            val url = request.url.toString()
+            val a = when {
+                request.url.scheme == "data" -> return null
+                inside != null -> inside.answer(request.method, url, request.requestHeaders.entries.firstOrNull { it.key.equals("Range", true) }?.value)
+                Server.inside.sharesHost(url) -> Inside.refused()
+                else -> return null
+            }
+            return WebResourceResponse(a.type, a.charset, a.status, a.why, a.headers - "Content-Length", a.body) // the web view adds the length itself, and two would be read as "100, 100"
+        }
+
         override fun shouldOverrideUrlLoading(view: WebView, request: WebResourceRequest): Boolean {
             val url = request.url.toString()
             when {
@@ -92,8 +159,13 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             if (!server.owns(url)) view.stopLoading()
         }
 
-        override fun onPageCommitVisible(view: WebView, url: String) { app.arrived(); colours() }
-        override fun onPageFinished(view: WebView, url: String) { view.postDelayed(::colours, 600) }
+        override fun onPageCommitVisible(view: WebView, url: String) { if (!returning) { arrived = true; app.arrived() }; colours() }
+        override fun onPageFinished(view: WebView, url: String) {
+            view.postDelayed(::colours, 600)
+            if (!returning || asked) return
+            asked = true
+            if (app.tryReturning()) { app.waitFor(R.string.returning); view.evaluateJavascript(Keeper.BRING_BACK, null) } else view.post { returned(false) }
+        }
         override fun doUpdateVisitedHistory(view: WebView, url: String, again: Boolean) { app.steps(); view.postDelayed(::settle, 350) }
 
         override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
@@ -166,6 +238,9 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     }
 
     companion object {
+        /** Only the app's own course may save files. */
+        fun mayKeep(server: Server) = server === Server.inside
+
         fun mayListen(server: Server, origin: String, wants: Array<String>) = server.owns(origin.trimEnd('/') + if (server.isDemo) "/demo/" else "/") && wants.contentEquals(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE))
 
         fun unpack(url: String): ByteArray {

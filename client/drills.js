@@ -1,7 +1,7 @@
 // Exercise types for lessons and reviews, and a useful sentence for every wrong answer.
 // Each maker returns a question for the player in learn.js, or null when it can't be made for that item.
 import { S, h, add, shuffle, pick, card, known, silent, setting, speak, say, speaker, jp, wordFace, face, PARTICLES } from './core.js';
-import { parseTokens, plain, hasKanji } from './text.js';
+import { parseTokens, plain, hasKanji, hasJapanese } from './text.js';
 import { toRomaji, toHira, toKata, normKana } from './kana.js';
 import { M, choices, buildQ, typedWord, typedKind, kanjiWords, RAMP } from './learn.js';
 import { gapThen, sentencesFor, split, lit, gapped, bare, itemOf, particleAt, unknown, met, rankOf } from './sentences.js';
@@ -18,7 +18,7 @@ const kanaSide = i => i.kana || ''; const nameOf = i => (i.kana && hasKanji(face
 function parts(i) { const ks = [...(i.word || '')].filter(hasKanji).map(c => S.items.get('k:' + c)).filter(Boolean); return ks.length && ks.length <= 3 && [...(i.word || '')].length > 1 ? ks.map(k => `${k.char} is ${q$(k.en.split(/[,;]/)[0])}`).join(', ') + '.' : ''; }
 const grams = new Map(); let gramSource;
 function gramOf(piece) { if (gramSource !== S.content) { gramSource = S.content; grams.clear(); for (const g of S.content.items) if (g.kind === 'grammar') for (const t of g.title.split('・')) { const k = t.replace(/\s*\(.*\)|〜|…/g, '').trim(); if (k.length > 1 && !grams.has(k)) grams.set(k, g); } } return grams.get(piece); }
-const firstWords = (text, max = 130) => { let out = ''; for (const s of String(text).split(/(?<=[.!?])\s+(?=[A-Z“"ぁ-んァ-ヶ一-龠])/)) { if (out && (out + ' ' + s).length > max) break; out += (out ? ' ' : '') + s; } return out; };
+const firstWords = (text, max = 130) => { let out = ''; for (const s of String(text).replace(/([.!?])\s+(?=[A-Z“"ぁ-んァ-ヶ一-龠])/g, '$1\0').split('\0')) { if (out && (out + ' ' + s).length > max) break; out += (out ? ' ' : '') + s; } return out; };
 export const low = t => (/^(I|X|A|B|N|Japan\w*)\b/.test(t) ? t : t[0].toLowerCase() + t.slice(1)); // a title, as it reads inside a sentence
 const meansOf = i => i.kind === 'kana' ? `${i.char} is ${q$(i.romaji)}.` : i.kind === 'kanji' ? `${i.char} means ${said(i.en)}` : i.kind === 'grammar' ? `${i.title} means ${said(low(i.en))}` : `${i.kind === 'phrase' ? i.phrase : nameOf(i)} means ${said(gloss(i.en))}`;
 const ALIKE = [['は', 'ほ', 'ほ has one more bar across the top.'], ['き', 'さ', 'き has two bars and さ has one.'], ['ち', 'さ', 'ち bulges to the right and さ to the left.'], ['ね', 'れ', 'ね ends in a loop and れ flicks outwards.'], ['ね', 'わ', 'ね ends in a loop and わ stays open.'], ['れ', 'わ', 'れ flicks outwards and わ curls in.'], ['る', 'ろ', 'る ends in a loop and ろ stays open.'], ['ぬ', 'め', 'ぬ has a loop at the end.'], ['い', 'り', 'い is wide and り is tall.'], ['あ', 'お', 'お has a dot on the right.'], ['シ', 'ツ', 'The short strokes of シ are stacked and those of ツ sit side by side.'], ['ソ', 'ン', 'ソ is drawn downwards and ン upwards.'], ['ク', 'ケ', 'The bar of ケ sticks out on the right.'], ['ク', 'タ', 'タ has an extra stroke inside.'], ['ウ', 'ワ', 'ウ has a little mark on top.'], ['コ', 'ユ', 'The bottom bar of ユ is longer.'], ['ヌ', 'ス', 'ヌ has a stroke crossing it.'], ['チ', 'テ', 'The top of チ slants and テ has two flat bars.'], ['マ', 'ム', 'マ points down and ム points up.']];
@@ -148,7 +148,7 @@ export function scene(items, ctx = {}) {
 }
 const both = async t => { if (await speak(plain(t.a), { role: 'A' }) === true) speak(plain(t.b), { role: 'B' }); };
 // Everyday situations in Tokyo, with a reason beside every choice.
-export function situation(items) { const s = tight() ? null : pick(S.content.situations || []); return s && { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', s.scene)), options: shuffle(s.options).map(o => ({ node: ja(o[0]), ok: !!o[1], text: o[2] })), answer: s.options.find(o => o[1])[0], after: s.options.find(o => o[1])[0], extra: s.options.find(o => o[1])[2], why: g => [g?.text && !g.ok ? g.text : '', s.options.find(o => o[1])[2]] }; }
+export function situation(items) { const s = tight() ? null : pick(S.content.situations || []); return s && { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', s.scene)), options: shuffle(s.options).map(o => ({ node: ja(o[0]), ok: !!o[1], text: o[2] })), answer: s.options.find(o => o[1])[0], after: hasJapanese(s.options.find(o => o[1])[0].slice(0, 1)) ? s.options.find(o => o[1])[0] : null, extra: s.options.find(o => o[1])[2], why: g => [g?.text && !g.ok ? g.text : '', s.options.find(o => o[1])[2]] }; }
 
 // ---- which exercise suits this item now ----
 // 0: brand new or just missed. 1: still settling. 2: firm. 3: strong.

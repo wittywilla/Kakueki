@@ -8,17 +8,17 @@ enum Checker {
         settings.timeoutIntervalForResource = 12
         let session = URLSession(configuration: settings)
         defer { session.invalidateAndCancel() }
-        let home = Server.isHome(server.url.host() ?? "")
+        let home = Server.isHome(server.url.host ?? "")
         // The first time, iOS asks about the local network, and every request fails until the person has answered. So keep trying for a while.
         for attempt in 0... {
             do {
-                let (bytes, response) = try await session.bytes(from: server.url.appending(path: "api/status"))
+                let (bytes, response) = try await session.bytes(from: server.url.file("api/status"))
                 var body = Data()
                 for try await byte in bytes { body.append(byte); if body.count > 20_000 { break } }
                 return ["status": (response as? HTTPURLResponse)?.statusCode ?? 0, "url": response.url?.absoluteString ?? "", "body": String(decoding: body, as: UTF8.self)]
             } catch {
                 let reason = why(error)
-                if reason == "offline", home, attempt < 15 { try? await Task.sleep(for: .seconds(1)); continue }
+                if reason == "offline", home, attempt < 15 { try? await Task.sleep(nanoseconds: 1_000_000_000); continue }
                 return ["failed": reason == "offline" && home ? "network" : reason]
             }
         }
