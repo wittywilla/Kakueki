@@ -7,6 +7,7 @@ pub mod course;
 pub mod db;
 mod downloads;
 mod engines;
+pub mod fetch;
 pub mod fsrs;
 pub mod http;
 mod learn;
@@ -46,7 +47,7 @@ impl Response {
     fn with(mut self, k: &'static str, v: impl Into<String>) -> Self { self.headers.push((k, v.into())); self }
 }
 
-pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
+pub struct Server { conf: Config, content: RwLock<Arc<Content>>, downloads: Arc<downloads::Downloads>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
 #[derive(Clone)] pub(crate) struct User { id: i64, name: String, settings: Map<String, Value> }
 /// A request that nothing in `route` knows. Each area (admin, downloads, engines) looks at it in turn.
 #[allow(dead_code)] // until the areas are filled in
@@ -57,10 +58,10 @@ impl Server {
         let content = Content::load(&conf.course, &conf.strokes)?; let db = db::open(&conf.data)?;
         let saved = db::one(&db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from));
         let secret = match saved { Some(s) => s, None => { let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; v } };
-        let dirs: Vec<_> = [conf.data.join("recordings")].into_iter().chain(conf.voice.iter().cloned()).collect(); let voice = voice::Voice::find(&dirs, &content.rules.voice.file);
-        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), secret, tries: Default::default() })
+        let downloads = downloads::Downloads::open(&conf.data, &conf.voice);
+        Ok(Server { conf, content: RwLock::new(Arc::new(content)), downloads, db: Mutex::new(db), secret, tries: Default::default() })
     }
-    pub fn voice_clips(&self) -> usize { self.voice.as_ref().map_or(0, |v| v.clips()) }
+    pub fn voice_clips(&self) -> usize { self.downloads.voice().map_or(0, |v| v.clips()) }
     pub fn items(&self) -> usize { self.content().items.len() }
     /// The course as it is now. Hold on to one copy for a whole answer, because `teach` can change it at any time.
     pub(crate) fn content(&self) -> Arc<Content> { self.content.read().unwrap_or_else(|e| e.into_inner()).clone() }
@@ -135,14 +136,11 @@ impl Server {
             ("GET", "/api/exam") => ok(self.questions(&q("level"))?),
             ("POST", "/api/exam") => ok(self.mark(who()?, &body(r)?)?),
             ("GET", "/api/export") => Ok(Response::json(200, &self.export(who()?)?).with("content-disposition", "attachment; filename=\"kakueki-export.json\"")),
-            ("GET", "/api/voices") => ok(json!({ "voices": if self.voice.is_some() { json!([{ "id": 0, "name": "Kakueki's own voice", "credit": c.rules.credits, "recorded": true }]) } else { json!([]) }, "listen": false })),
+            ("GET", "/api/voices") => ok(json!({ "voices": if self.downloads.voice().is_some() { json!([{ "id": 0, "name": "Kakueki's own voice", "credit": c.rules.credits, "recorded": true }]) } else { json!([]) }, "listen": false })),
             ("GET", "/api/tts") => self.say(&q("text"), &q("kana"), &q("role"), &r.range),
-            ("GET", "/api/listening") => {
-                let l = &c.rules.listening; let files: Vec<_> = l.files.iter().map(|f| json!({ "name": f.name, "bytes": f.bytes, "sha256": f.sha256 })).collect();
-                ok(json!({ "ready": l.files.iter().all(|f| self.listening(&f.name).is_some()), "available": true, "busy": false, "bytes": l.files.iter().map(|f| f.bytes).sum::<u64>(), "version": l.version, "files": files, "done": 0, "error": null }))
-            }
+            ("GET", "/api/listening") => ok(self.downloads.listening_status()),
             ("GET", p) if p.starts_with("/api/listening/") => {
-                let (f, bytes) = self.listening(&p[15..]).ok_or_else(|| Fail::new(404, "That isn't on this server yet."))?;
+                let (f, bytes) = self.downloads.listening(&p[15..]).ok_or_else(|| Fail::new(404, "That isn't on this server yet."))?;
                 Ok(Response { status: 200, headers: vec![("content-type", "application/octet-stream".into()), ("content-length", bytes.to_string()), ("cache-control", "private, no-store".into())], body: Body::File(f) })
             }
             _ => {
@@ -200,13 +198,9 @@ impl Server {
     fn say(&self, line: &str, kana: &str, role: &str, range: &str) -> Result<Response, Fail> {
         let wide = |s: &str| s.encode_utf16().count(); let notation = |c: char| matches!(c, 'ァ'..='ヶ' | 'ー' | '\'' | '/' | '、');
         if line.is_empty() || wide(line) > 400 || wide(kana) > 60 || !kana.chars().all(notation) { return Err(Fail::new(400, "Nothing to read out.")); }
-        let v = self.voice.as_ref().ok_or_else(|| Fail::new(503, "The voice engine isn't responding."))?;
-        let clip = v.read(line, kana, role, &self.content().rules.cast).ok_or_else(|| Fail::new(404, "There's no recording of this yet."))?;
+        // The recorded voice always comes first. A voice program can say the rest: that goes here, before the refusal.
+        let clip = self.downloads.clip(line, kana, role, &self.content().rules.cast).ok_or_else(|| if self.downloads.voice().is_some() { Fail::new(404, "There's no recording of this yet.") } else { Fail::new(503, "The voice engine isn't responding.") })?;
         let a = part(clip, range); Ok(if a.status == 416 { a } else { a.with("cache-control", "private, max-age=2592000") })
-    }
-    fn listening(&self, name: &str) -> Option<(PathBuf, u64)> {
-        let c = self.content(); let f = c.rules.listening.files.iter().find(|f| f.name == name)?;
-        [self.conf.data.join("listening")].into_iter().chain(self.conf.voice.iter().map(|d| d.join("listening"))).map(|d| d.join(&f.name)).find(|p| fs::metadata(p).is_ok_and(|m| m.len() == f.bytes)).map(|p| (p, f.bytes))
     }
 
     // ---- The page's own files

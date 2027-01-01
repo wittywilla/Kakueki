@@ -14,11 +14,16 @@ pub fn key(text: &str, who: &str) -> [u8; 8] {
     let mut k = [0; 8]; k[..4].copy_from_slice(&b.to_be_bytes()); k[4..].copy_from_slice(&a.to_be_bytes()); k
 }
 
+/// The voice files in a folder, by name only.
+pub fn packs(dir: &Path) -> Vec<PathBuf> {
+    let named = |f: &str| f.strip_prefix("kakueki-voice-").and_then(|f| f.strip_suffix(".bin")).is_some_and(|h| h.len() == 8 && h.bytes().all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f')));
+    fs::read_dir(dir).into_iter().flatten().flatten().filter(|e| named(&e.file_name().to_string_lossy())).map(|e| e.path()).collect()
+}
+
 impl Voice {
     /// Looks in each folder for a whole, sound voice file. The one this version wants comes first.
     pub fn find(dirs: &[PathBuf], want: &str) -> Option<Voice> {
-        let named = |f: &str| f.strip_prefix("kakueki-voice-").and_then(|f| f.strip_suffix(".bin")).is_some_and(|h| h.len() == 8 && h.bytes().all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f')));
-        let mut found: Vec<PathBuf> = dirs.iter().filter_map(|d| fs::read_dir(d).ok()).flatten().flatten().filter(|e| named(&e.file_name().to_string_lossy())).map(|e| e.path()).collect();
+        let mut found: Vec<PathBuf> = dirs.iter().flat_map(|d| packs(d)).collect();
         found.sort_by_key(|p| !p.ends_with(want));
         found.iter().find_map(|p| Voice::open(p))
     }
@@ -33,6 +38,7 @@ impl Voice {
         for c in index.chunks_exact(12) { let len = u32::from_le_bytes(c[8..].try_into().ok()?); at.insert(c[..8].try_into().ok()?, (o, len)); o += u64::from(len); }
         (o == total).then(|| Voice { path: path.into(), at })
     }
+    pub fn path(&self) -> &Path { &self.path }
     pub fn clips(&self) -> usize { self.at.len() }
     /// The clip for a line, in this person's voice if there is one. cast: the letters that have a voice of their own.
     pub fn read(&self, text: &str, kana: &str, who: &str, cast: &[String]) -> Option<Vec<u8>> {
