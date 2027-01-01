@@ -82,6 +82,8 @@ pub fn free_name(dir: &Path, name: &Path) -> PathBuf {
 /// An AppImage points programs at the libraries inside it. The person's browser needs the system's own, so those paths are left out.
 #[cfg(any(target_os = "linux", test))] pub fn outside_path(value: &str, inside: &str) -> Option<String> { let left: Vec<_> = value.split(':').filter(|p| !p.is_empty() && !p.starts_with(inside)).collect(); (!left.is_empty()).then(|| left.join(":")) }
 
+pub fn shut_in(package: Option<&str>) -> bool { matches!(package, Some("flatpak" | "snap")) }
+
 #[cfg(test)]
 mod tests {
     use super::*;
@@ -121,3 +123,4 @@ mod tests {
     }
     #[test] fn clean_paths() { assert_eq!(outside_path("/tmp/.mount_1/lib:/usr/lib", "/tmp/.mount_1").as_deref(), Some("/usr/lib")); assert_eq!(outside_path("/tmp/.mount_1/lib:", "/tmp/.mount_1"), None); }
 }
+#[test] fn packages() { assert!(shut_in(Some("flatpak")) && shut_in(Some("snap"))); for p in [None, Some("deb"), Some("appimage"), Some("")] { assert!(!shut_in(p)); } }

@@ -36,6 +36,16 @@ pub fn ask(level: Level, title: &str, more: &str, buttons: &[&str]) -> usize {
 pub fn tell(title: &str, more: &str) { ask(Level::Info, title, more, &["OK"]); }
 pub fn sorry(title: &str, more: &str) { ask(Level::Error, title, more, &["OK"]); }
 
+/// A Flatpak or Snap is kept apart from the person's folders. Their launchers say which they are. A test build only asks when it's told to.
+pub fn shut_in() -> bool { cfg!(target_os = "linux") && crate::rules::shut_in(std::env::var("KAKUEKI_PACKAGE").ok().as_deref()) && (!cfg!(feature = "drive") || std::env::var_os("KAKUEKI_TEST_CHOOSER").is_some()) }
+/// Asks where a waiting file should go. GTK asks through the system, which then lets the app write to that one place.
+#[cfg(target_os = "linux")] pub fn save_as(from: &Path) -> std::io::Result<()> {
+    use gtk::{FileChooserAction, FileChooserNative, ResponseType, prelude::*};
+    let d = FileChooserNative::new(Some("Save"), None::<&gtk::Window>, FileChooserAction::Save, Some("Save"), Some("Cancel")); d.set_current_name(&*from.file_name().unwrap_or_default().to_string_lossy()); d.set_do_overwrite_confirmation(true);
+    let done = if d.run() == ResponseType::Accept { d.filename().ok_or_else(|| std::io::Error::other("That isn't a folder on this computer.")).and_then(|to| std::fs::copy(from, to)).map(|_| ()) } else { Ok(()) };
+    let _ = std::fs::remove_file(from); done
+}
+
 /// A web page in the person's own browser.
 pub fn browse(url: &str) { #[cfg(feature = "drive")] crate::drive::note("opened", url); #[cfg(not(feature = "drive"))] hand_over(url.as_ref()); }
 /// A folder in Finder, Explorer or Files.

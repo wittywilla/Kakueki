@@ -8,8 +8,11 @@ use std::{fs, io, path::Path, time::{Duration, SystemTime}};
 #[derive(Debug, PartialEq)] pub enum Carried { /** There's nothing to bring, or there's progress here already. */ Nothing, /** How many accounts came over. */ Yes(i64), /** The old app is open. */ Open }
 const DB: &str = "kakueki.db";
 
-/// Where the Electron app kept everything: "Kakueki" in Application Support, %APPDATA% or ~/.config.
-#[cfg(not(feature = "drive"))] pub fn old_home() -> Option<std::path::PathBuf> { dirs::config_dir().map(|d| d.join("Kakueki")) }
+/// Where the Electron app kept everything: "Kakueki" in Application Support, %APPDATA% or ~/.config. A Flatpak is given that one folder to read, and has a different ~/.config of its own.
+#[cfg(not(feature = "drive"))] pub fn old_home() -> Option<std::path::PathBuf> {
+    let dir = if std::env::var("KAKUEKI_PACKAGE").is_ok_and(|p| p == "flatpak") { std::env::var_os("HOST_XDG_CONFIG_HOME").map(Into::into).or_else(|| Some(dirs::home_dir()?.join(".config"))) } else { dirs::config_dir() };
+    dir.map(|d| d.join("Kakueki"))
+}
 
 /// Brings everything in `old` to `new`, if `new` has no progress yet. `notes` are this app's own, and gain the old app's server and window.
 pub fn carry(old: &Path, new: &Path, notes: &mut Value) -> Result<Carried, AnyError> {

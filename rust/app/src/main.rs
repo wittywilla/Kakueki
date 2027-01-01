@@ -133,7 +133,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
         .on_navigation(move |u| { let stay = u.origin() == a.state::<App>().at().origin() || is_note(u); if !stay { outside(&a, u); } stay })
         .on_new_window(move |u, _| { outside(&b, &u); NewWindowResponse::Deny })
         .on_permission_request(|_, kind| { let yes = may_ask(kind); #[cfg(feature = "drive")] drive::note("asked for", &format!("{kind} {yes}")); if yes { PermissionResponse::Allow } else { PermissionResponse::Deny } })
-        .on_download(|w, e| { if let DownloadEvent::Requested { destination, .. } = e && let (Some(name), Ok(dir)) = (destination.file_name().map(|n| n.to_owned()), downloads(w.app_handle())) { *destination = rules::free_name(&dir, Path::new(&name)); } true })
+        .on_download(|w, e| download(w.app_handle(), e))
         .on_page_load(|w, e| if e.event() == PageLoadEvent::Finished && !w.app_handle().state::<App>().elsewhere() { let _ = w.show(); });
     // A Mac keeps web data in the person's Library, by app. Elsewhere it goes beside the progress. A portable copy on a Mac gets a part of its own there.
     #[cfg(not(target_os = "macos"))] let w = w.data_directory(me.home.join("web"));
@@ -162,6 +162,23 @@ fn keep_place(w: &tauri::WebviewWindow) {
     if !full && size.width > 0 { let (size, at) = (size.to_logical::<f64>(s), at.to_logical::<f64>(s)); for (k, v) in [("x", at.x), ("y", at.y), ("width", size.width), ("height", size.height)] { n[k] = json!(v.round()); } } n["full"] = json!(full); me.remember("window", n);
 }
 fn downloads(app: &AppHandle) -> tauri::Result<PathBuf> { #[cfg(feature = "drive")] { let _ = app; Ok(drive::home()) } #[cfg(not(feature = "drive"))] app.path().download_dir() }
+
+/// Files go in Downloads. A Flatpak or Snap can't see that, so there they wait in the app's own folder until the person has said where they belong.
+fn download(app: &AppHandle, e: DownloadEvent<'_>) -> bool {
+    let waiting = ask::shut_in().then(|| app.state::<App>().home.join("waiting"));
+    match e {
+        DownloadEvent::Requested { destination, .. } => {
+            let dir = match &waiting { Some(d) => fs::create_dir_all(d).is_ok().then(|| d.clone()), None => downloads(app).ok() };
+            let (Some(name), Some(dir)) = (destination.file_name().map(|n| n.to_owned()), dir) else { return waiting.is_none() }; *destination = rules::free_name(&dir, Path::new(&name));
+        }
+        #[cfg(target_os = "linux")] DownloadEvent::Finished { path, success, .. } if let Some(dir) = waiting => {
+            let Some(at) = path.filter(|p| p.starts_with(&dir)) else { return true }; if !success { let _ = fs::remove_file(at); }
+            else { let a = app.clone(); std::thread::spawn(move || { let _ = a.run_on_main_thread(move || if let Err(e) = ask::save_as(&at) { sorry("That file couldn't be saved", &format!("Try again, and choose another place.\n\n{e}")); }); }); }
+        }
+        _ => {}
+    }
+    true
+}
 
 /// Waits for the page to be there, then shows it. These engines don't say when a page can't be reached, so with another server the app looks for itself.
 fn watch(app: &AppHandle) {
