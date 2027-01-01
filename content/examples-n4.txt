@@ -12,7 +12,6 @@
 - 会議[かいぎ] の {準備[じゅんび]} を して おきます 。|I'll get things ready for the meeting.
 @ 用事|ようじ
 - すみません 、 {用事[ようじ]} が ある ので 、 お先[さき] に 失礼[しつれい] します 。|Sorry, I've got something I need to do, so I'll be off now.
-! A handy polite excuse: you can say 用事がある without explaining what it is, and people won't usually ask.
 @ 都合|つごう
 - 来週[らいしゅう] の 火曜日[かようび] は ご {都合[つごう]} いかが です か 。|Would next Tuesday suit you?
 - 明日[あした] は ちょっと {都合[つごう]} が 悪[わる]い んです 。|Tomorrow's a bit difficult for me, I'm afraid.
@@ -26,7 +25,6 @@
 @ 間に合う|まにあう
 - 走[はし]れば 、 終電[しゅうでん] に {間[ま]に合[あ]います} よ 。|If you run, you'll catch the last train.
 - よかった 、 {間[ま]に合[あ]った} 。|Phew, made it!
-! What you're in time for takes に: 電車に間に合う.
 @ 決める|きめる
 - 旅行[りょこう] の 日[ひ] を 早[はや]く {決[き]めよう} よ 。|Let's hurry up and decide when we're going away.
 ! 決める is you making the decision, with を. 決まる is the decision being made, with が.
@@ -42,7 +40,6 @@
 @ 始める|はじめる
 - では 、 授業[じゅぎょう] を {始[はじ]めます} 。|Right, let's start the lesson.
 - 去年[きょねん] から ピアノ を {始[はじ]めました} 。|I took up the piano last year.
-! Somebody starts it, so it takes を. When the lesson or film starts by itself, use 始まる with が.
 @ 必要|ひつよう
 - 図書館[としょかん] で 本[ほん] を 借[か]りる には カード が {必要[ひつよう]} です 。|You need a card to borrow books from the library.
 - 急[いそ]ぐ {必要[ひつよう]} は ない よ 。|There's no need to rush.
@@ -133,7 +130,7 @@
 @ 喜ぶ|よろこぶ
 - プレゼント を あげたら 、 母[はは] は とても {喜[よろこ]んで} くれた 。|Mum was so pleased when I gave her the present.
 - 「 手伝[てつだ]って くれる ？ 」 「 {喜[よろこ]んで} 。 」|"Could you help me?" "With pleasure."
-! Use it for other people's visible delight. For how you feel yourself, say 嬉しい.
+! Use it for other people's delight, and say 嬉しい for your own. The set phrase 喜んで ("with pleasure") is the exception.
 @ 怒る|おこる
 - そんな こと を 言[い]ったら 、 お母[かあ]さん に {怒[おこ]られる} よ 。|Mum'll be cross with you if you say things like that.
 - まだ {怒[おこ]って} いる の ？|Are you still angry?
@@ -157,11 +154,11 @@
 @ 寂しい|さびしい
 - 君[きみ] が いない と {寂[さび]しい} よ 。|I miss you when you're not here.
 - 一人[ひとり] で 食[た]べる 晩[ばん]ご飯[はん] は {寂[さび]しい} 。|It's lonely eating dinner on your own.
-! Japanese has no everyday verb for missing a person. You say 寂しい instead. さみしい is also common.
+! Japanese has no everyday verb for missing a person. You say 寂しい instead.
 @ 恥ずかしい|はずかしい
 - みんな の 前[まえ] で 転[ころ]んで 、 すごく {恥[は]ずかしかった} 。|I fell over in front of everyone. It was so embarrassing.
 @ 怖い|こわい
-- {怖[こわ]い} 夢[ゆめ] を 見[み]て 、 夜中[よなか] に 起[お]きた 。|I had a nightmare and woke up in the middle of the night.
+- {怖[こわ]い} 夢[ゆめ] を 見[み]て 、 夜中[よなか] に 目[め] が 覚[さ]めた 。|I had a nightmare and woke up in the middle of the night.
 - 犬[いぬ] が {怖[こわ]い} んです 。|I'm scared of dogs.
 ! It means both "scary" and "scared". Whatever frightens you takes が: 犬が怖い.
 @ 優しい|やさしい
@@ -228,7 +225,6 @@
 - あっ 、 {忘[わす]れ物[もの]} した 。 先[さき] に 行[い]って て 。|Oh, I've forgotten something. You go on ahead.
 @ お土産|おみやげ
 - これ 、 北海道[ほっかいどう] の {お土産[みやげ]} です 。 皆[みな]さん で どうぞ 。|I brought this back from Hokkaido. It's for everyone to share.
-! Unlike an English souvenir, it's mostly something you buy for other people, and usually something to eat.
 @ 泊まる|とまる
 - 京都[きょうと] で は 古[ふる]い 旅館[りょかん] に {泊[と]まりました} 。|In Kyoto, we stayed at an old inn.
 - 今夜[こんや] 、 うち に {泊[と]まって} いったら ？|Why don't you stay the night at ours?
@@ -273,7 +269,6 @@
 @ 直す|なおす
 - この 自転車[じてんしゃ] 、 {直[なお]して} もらえます か 。|Could you fix this bike for me?
 - 先生[せんせい] に 作文[さくぶん] を {直[なお]して} もらった 。|My teacher corrected my essay for me.
-! 直す is for fixing things and mistakes. Curing an illness is 治す, which sounds the same.
 @ 治る|なおる
 - 風邪[かぜ] は もう {治[なお]りました} か 。|Are you over your cold now?
 ! People and illnesses 治る; machines and habits 直る. They sound the same, so the kanji does the work.
@@ -292,14 +287,14 @@
 - 雨[あめ] の 日[ひ] は 洗濯物[せんたくもの] が なかなか {乾[かわ]かない} 。|The washing takes ages to dry on rainy days.
 @ 沸かす|わかす
 - お湯[ゆ] を {沸[わ]かして} 、 お茶[ちゃ] を 入[い]れます 。|I'll boil some water and make tea.
-! Japanese boils お湯 (hot water), not 水. お風呂を沸かす means heating the bath.
+! You normally boil お湯 (hot water) in Japanese, not 水. お風呂を沸かす means heating the bath.
 @ 焼く|やく
 - 庭[にわ] で 肉[にく] を {焼[や]いて} 、 みんな で 食[た]べた 。|We grilled some meat in the garden and all ate together.
 - 日曜日[にちようび] に は よく パン を {焼[や]きます} 。|I often bake bread on Sundays.
 @ 足りる|たりる
 - お金[かね] が 百円[ひゃくえん] {足[た]りない} 。|I'm a hundred yen short.
 - 飲[の]み物[もの] 、 これ で {足[た]りる} かな 。|I wonder if this'll be enough to drink.
-! What there's enough of takes が, never を. The everyday form is the negative: 時間が足りない.
+! What's enough or short takes が, not を: 時間が足りない.
 @ 増える|ふえる
 - 最近[さいきん] 、 駅前[えきまえ] に 外国[がいこく] 料理[りょうり] の 店[みせ] が {増[ふ]えた} ね 。|There are more foreign restaurants by the station these days, aren't there?
 @ 減る|へる
@@ -331,7 +326,6 @@
 @ 送る|おくる
 - 写真[しゃしん] 、 後[あと] で {送[おく]る} ね 。|I'll send you the photos later.
 - もう 遅[おそ]い から 、 車[くるま] で 家[いえ] まで {送[おく]ります} よ 。|It's late, so I'll drive you home.
-! It's for people too: 駅まで送る is seeing or driving somebody to the station.
 @ 届ける|とどける
 - 花[はな] を この 住所[じゅうしょ] に {届[とど]けて} ください 。|Please deliver the flowers to this address.
 # World and society
@@ -364,7 +358,6 @@
 - {台風[たいふう]} が 近[ちか]づいて いる ので 、 早[はや]めに 帰[かえ]りましょう 。|There's a typhoon on its way, so let's go home early.
 @ 火事|かじ
 - 昨日[きのう] の 夜[よる] 、 近所[きんじょ] で {火事[かじ]} が あった 。|There was a fire in our neighbourhood last night.
-! 火事 is a fire that's out of control. The flame on your cooker or a campfire is 火.
 @ 事故|じこ
 - {事故[じこ]} で 電車[でんしゃ] が 止[と]まって いる らしい 。|Apparently the trains have stopped because of an accident.
 @ 警察|けいさつ
@@ -389,7 +382,6 @@
 - 朝[あさ] から {喉[のど]} が 痛[いた]い んです 。|I've had a sore throat since this morning.
 @ 指|ゆび
 - 料理[りょうり] を して いて 、 {指[ゆび]} を 切[き]って しまった 。|I cut my finger while I was cooking.
-! Toes are 指 as well. Say 足の指 when you need to be clear.
 @ 髪|かみ
 - {髪[かみ]} 、 切[き]った ？ 似合[にあ]う ね 。|Have you had your hair cut? It suits you.
 @ 腕|うで
@@ -451,7 +443,7 @@
 - ありがとう 、 もう {十分[じゅうぶん]} です 。|Thank you, I've had plenty.
 ! The same kanji read じゅっぷん means "ten minutes". Writing 充分 for "enough" avoids the mix-up.
 @ 丁寧|ていねい
-- あの 店員[てんいん]さん は 、 とても {丁寧[ていねい]} に 教[おし]えて くれた 。|That shop assistant explained it all very politely.
+- あの 店員[てんいん]さん は 、 とても {丁寧[ていねい]} に 教[おし]えて くれた 。|That shop assistant took great care to explain everything properly.
 - もっと {丁寧[ていねい]} に 字[じ] を 書[か]きなさい 。|Write more neatly.
 @ 簡単|かんたん
 - {簡単[かんたん]}な 料理[りょうり] なら 作[つく]れる よ 。|I can cook, as long as it's something simple.
@@ -516,7 +508,7 @@
 ! Say it about yourself and your own side, and you'll hear it for trains in station announcements. For the person you're being polite to, it's いらっしゃる.
 @ 申す|もうす
 - 初[はじ]めまして 。 山田[やまだ] と {申[もう]します} 。|How do you do? My name's Yamada.
-! It's for giving your own name in formal settings. Never ask 何と申しますか; ask for a name with お名前は.
+! It's mostly for giving your own name in formal settings. Never ask 何と申しますか; ask for a name with お名前は.
 @ 申し上げる|もうしあげる
 - 皆様[みなさま] に 心[こころ] から お礼[れい] を {申[もう]し上[あ]げます} 。|I'd like to offer you all my heartfelt thanks.
 ! Humbler than 申す, and only when your words are directed at someone you respect. It's at home in speeches and letters, not for giving your name.
@@ -533,14 +525,13 @@
 ! Humble あげる, for things. Avoid 〜て差し上げましょうか to someone's face, as it sounds like you're doing them a favour. Say お持ちしましょうか.
 @ お宅|おたく
 - 明日[あした] 、 {お宅[たく]} に 伺[うかが]って も よろしい です か 。|Would it be all right if I came to your house tomorrow?
-! Only for someone else's home; yours is うち. The same word, usually in katakana, gave us オタク, a "geek".
+! Only for someone else's home. Yours is うち.
 @ ご存じ|ごぞんじ
 - この 近[ちか]く の いい 病院[びょういん] を {ご存[ぞん]じ} です か 。|Do you happen to know a good hospital near here?
 ! ご存じ is for what the other person knows, and it takes です. About yourself, say 存じております or plain 知っています.
 @ 遠慮|えんりょ
 - {遠慮[えんりょ]} しないで 、 たくさん 食[た]べて ね 。|Don't be shy. Help yourself to plenty.
 - 今日[きょう] は ちょっと {遠慮[えんりょ]} して おきます 。|I think I'll give it a miss today.
-! 遠慮しておきます is a soft way to turn something down.
 @ 挨拶|あいさつ
 - 隣[となり] の 人[ひと] は 、 会[あ]う と いつも {挨拶[あいさつ]} して くれる 。|My neighbour always says hello when we meet.
 - 引[ひ]っ越[こ]し の {挨拶[あいさつ]} に 来[き]ました 。|I've just moved in, so I've come to introduce myself.
@@ -555,16 +546,14 @@
 @ 上がる|あがる
 - 来月[らいげつ] から 電車[でんしゃ] の 料金[りょうきん] が {上[あ]がる} そう です 。|I hear train fares are going up next month.
 - どうぞ 、 {上[あ]がって} ください 。|Please, come on in.
-! 上がってください is said at the door of a home, because you step up from the entrance as you take your shoes off.
 @ 下げる|さげる
 - もう 少[すこ]し 値段[ねだん] を {下[さ]げて} もらえません か 。|Could you bring the price down a bit more?
 - お皿[さら] を お {下[さ]げ} して も よろしい です か 。|May I take your plates?
 @ 下がる|さがる
 - 薬[くすり] を 飲[の]んだら 、 熱[ねつ] が {下[さ]がりました} 。|My temperature came down after I took the medicine.
-- 黄色[きいろ]い 線[せん] の 内側[うちがわ] に {下[さ]がって} ください 。|Please stand back behind the yellow line.
+- 黄色[きいろ]い 線[せん] の 内側[うちがわ] まで {下[さ]がって} ください 。|Please stand back behind the yellow line.
 @ 動かす|うごかす
 - 掃除[そうじ] する から 、 机[つくえ] を {動[うご]かす} の を 手伝[てつだ]って 。|I'm going to clean, so help me move the desk.
-! 動かす needs someone to do the moving, with を. 動く is for things that move or work on their own, with が.
 @ 動く|うごく
 - 写真[しゃしん] を 撮[と]る から 、 {動[うご]かないで} ！|I'm taking a photo, so keep still!
 - 急[きゅう]に パソコン が {動[うご]かなく} なった 。|My computer suddenly stopped working.
@@ -582,7 +571,6 @@
 @ 割る|わる
 - お皿[さら] を {割[わ]った} の は 誰[だれ] ？|Who broke the plate?
 - 卵[たまご] を 二[ふた]つ {割[わ]って} 、 よく 混[ま]ぜます 。|Crack two eggs and mix them well.
-! 割る takes を and points to who did it. お皿が割れた just says the plate broke.
 @ 破る|やぶる
 - 怒[おこ]って 手紙[てがみ] を {破[やぶ]って} しまった 。|I was so angry that I tore up the letter.
 - 約束[やくそく] を {破[やぶ]る} 人[ひと] と は 、 もう 会[あ]いたくない 。|I don't want to see people who break their promises any more.
@@ -686,7 +674,6 @@
 @ 移る|うつる
 - うるさい から 、 あちら の 席[せき] に {移[うつ]りましょう} か 。|It's noisy here, so shall we move to those seats over there?
 - 風邪[かぜ] が {移[うつ]る} と いけない から 、 近[ちか]く に 来[こ]ないで 。|Don't come near me, or you might catch my cold.
-! A cold that spreads is 風邪が移る. Passing it on to somebody is 風邪を移す.
 @ 写す|うつす
 - 黒板[こくばん] の 字[じ] を ノート に {写[うつ]して} ください 。|Copy what's on the board into your notebooks.
 - 友達[ともだち] の 宿題[しゅくだい] を {写[うつ]しちゃ} だめ だ よ 。|You can't just copy your friend's homework.
@@ -700,7 +687,7 @@
 - 猫[ねこ] が ベッド の 下[した] に {隠[かく]れて} 、 出[で]て こない 。|The cat's hiding under the bed and won't come out.
 @ 流す|ながす
 - トイレ の 水[みず] は 、 この ボタン で {流[なが]します} 。|You flush the toilet with this button.
-- 駅[えき] の ホーム で は いつも 音楽[おんがく] を {流[なが]して} いる 。|They always play music on the station platform.
+- この 喫茶店[きっさてん] は いつも 静[しず]かな 音楽[おんがく] を {流[なが]して} いる 。|This café always has quiet music playing.
 @ 流れる|ながれる
 - 町[まち] の 真[ま]ん中[なか] を 大[おお]きな 川[かわ] が {流[なが]れて} います 。|A big river flows through the middle of the town.
 @ 鳴らす|ならす
@@ -740,7 +727,6 @@
 - 市[し] の 日本語[にほんご] 教室[きょうしつ] に {申[もう]し込[こ]みました} 。|I signed up for the city's Japanese classes.
 @ 話しかける|はなしかける
 - 電車[でんしゃ] で 知[し]らない 人[ひと] に {話[はな]しかけられた} 。|A stranger started talking to me on the train.
-! The person you speak to takes に, not を.
 @ 話し合う|はなしあう
 - 旅行[りょこう] の こと は 、 家族[かぞく] で {話[はな]し合[あ]って} 決[き]めます 。|We'll talk the trip over as a family and then decide.
 @ 知り合う|しりあう
@@ -749,7 +735,6 @@
 @ 付き合う|つきあう
 - あの 二人[ふたり] 、 {付[つ]き合[あ]って} いる らしい よ 。|Apparently those two are going out.
 - 買[か]い物[もの] に {付[つ]き合[あ]って} くれない ？|Will you come shopping with me?
-! Both a relationship and simply keeping someone company. With an activity (買い物に付き合う), nobody means romance.
 @ 似合う|にあう
 - その 帽子[ぼうし] 、 よく {似合[にあ]って} いる ね 。|That hat really suits you.
 ! The clothes take が and the person takes に: 青が母に似合う. It isn't for a time that suits you; that's 都合がいい.
@@ -788,7 +773,7 @@
 @ 食べ過ぎる|たべすぎる
 - おいしくて 、 つい {食[た]べ過[す]ぎて} しまいました 。|It was so good that I ended up eating too much.
 @ 飲み過ぎる|のみすぎる
-- 昨日[きのう] 、 {飲[の]み過[す]ぎて} 頭[あたま] が 痛[いた]い 。|I had too much to drink last night and my head hurts.
+- 昨日[きのう] {飲[の]み過[す]ぎて} 、 頭[あたま] が 痛[いた]い 。|I had too much to drink last night and my head hurts.
 @ 働き過ぎる|はたらきすぎる
 - {働[はたら]き過[す]ぎて} 、 体[からだ] を 壊[こわ]さない よう に ね 。|Don't work so hard that you make yourself ill.
 @ 歩き続ける|あるきつづける
@@ -803,7 +788,6 @@
 - 息子[むすこ] の こと で 、 学校[がっこう] に {呼[よ]び出[だ]された} 。|The school called me in to talk about my son.
 @ 乗り越す|のりこす
 - 電車[でんしゃ] で 寝[ね]て しまって 、 二[ふた]駅[えき] も {乗[の]り越[こ]した} 。|I fell asleep on the train and went two stops too far.
-! 乗り越す is staying on past your stop. Not catching the train at all is 乗り遅れる.
 @ 着替える|きがえる
 - 汗[あせ] を かいた から 、 {着替[きが]えて} くる 。|I'm all sweaty, so I'll go and get changed.
 @ 落とし物|おとしもの
@@ -821,17 +805,14 @@
 ! This is 見る for someone you respect. When it's you who looks, say 拝見する or plain 見る.
 @ お休みになる|おやすみになる
 - 昨夜[ゆうべ] は よく {お休[やす]み に なれました} か 。|Did you sleep well last night?
-! お+ます-stem+になる makes many verbs honorific: お帰りになる, お読みになる. 寝る has no such form, so this one steps in.
 @ おいでになる|おいでになる
 - 社長[しゃちょう] は 今[いま] 、 京都[きょうと] に {おいで に なります} 。|The president is in Kyoto at the moment.
 - 何時[なんじ] ごろ {おいで に なります} か 。|What time will you be coming?
-! It means the same as いらっしゃる, 行く included, and sounds a shade more formal.
 @ お見えになる|おみえになる
 - 山田様[やまださま] が {お見[み]え に なりました} 。|Mr Yamada has arrived.
-! Only for someone arriving, never for leaving or "can be seen". It's what you tell your boss when a visitor turns up.
 @ お召しになる|おめしになる
 - 奥様[おくさま] は いつも すてきな 着物[きもの] を {お召[め]し に なって} います ね 。|Your wife always wears such lovely kimonos.
-! Don't mix it up with 召し上がる, which is for eating and drinking. Both are very respectful.
+! Don't mix it up with 召し上がる, which is for eating and drinking.
 @ お亡くなりになる|おなくなりになる
 - 先生[せんせい] の お父様[とうさま] が {お亡[な]くなり に なった} そう です 。|I hear the professor's father has passed away.
 ! For a death in someone else's family. For your own relatives, say 亡くなりました, without the honorific.
@@ -839,7 +820,6 @@
 - 詳[くわ]しい こと は 、 こちら の 紙[かみ] を {ご覧[らん] ください} 。|For more details, please have a look at this sheet.
 @ お待ちください|おまちください
 - 今[いま] 調[しら]べます ので 、 少々[しょうしょう] {お待[ま]ち ください} 。|I'll look that up now, if you'd just bear with me.
-! It's what staff say to customers. With friends, ちょっと待って is plenty.
 @ お掛けください|おかけください
 - どうぞ 、 こちら の いす に {お掛[か]け ください} 。|Please, have a seat here.
 ! Politer than 座ってください, which can sound like a teacher giving orders.
@@ -883,10 +863,9 @@
 ! Use it when you visit or ask someone you respect. For going to a place with nobody to respect there, such as the seaside, use 参る.
 @ お目にかかる|おめにかかる
 - {お目[め] に かかれて} うれしい です 。|I'm delighted to meet you.
-! Humble 会う. The person you meet takes に: 先生にお目にかかる.
 @ お目にかける|おめにかける
 - ぜひ {お目[め] に かけたい} 絵[え] が ある んです 。|There's a painting I'd very much like to show you.
-! One sound changes everything: お目にかける is "show", お目にかかる is "meet". ご覧に入れる is another humble "show".
+! One sound changes everything: お目にかける is "show", お目にかかる is "meet".
 @ 存じる|ぞんじる
 - その こと は よく {存[ぞん]じて} おります 。|Yes, I'm well aware of that.
 - お忙[いそが]しい と {存[ぞん]じます} が 、 よろしく お願[ねが]いします 。|I realise you must be busy, but I'd be grateful for your help.
@@ -900,14 +879,13 @@
 ! This is ある at its most polite, so it's for things. For people, it's おります or いらっしゃいます.
 @ でございます|でございます
 - こちら が メニュー {で ございます} 。|Here is the menu.
-- はい 、 さくら ホテル {で ございます} 。|Good morning, Sakura Hotel.
+- はい 、 さくら ホテル {で ございます} 。|Hello, Sakura Hotel.
 ! It's です at its most polite, for you and your own side. About a customer, say でいらっしゃいます: 田中様でいらっしゃいますか.
 @ かしこまりました|かしこまりました
 - 「 コーヒー を 二[ふた]つ ください 。 」 「 {かしこまりました} 。 」|"Two coffees, please." "Certainly."
 ! Staff say it to customers, or you to a client. 了解です is for colleagues, and can seem too casual for a customer.
 @ お待たせしました|おまたせしました
 - {お待[ま]たせ しました} 。 カレー の お客様[きゃくさま] は 。|Sorry to keep you waiting. Who's having the curry?
-! Staff say it even when you've hardly waited at all. To a friend, just say お待たせ.
 @ 申し訳ございません|もうしわけございません
 - お返事[へんじ] が 遅[おそ]く なって 、 {申[もう]し訳[わけ] ございません} 。|I do apologise for the delay in replying.
 ! A business apology, far heavier than すみません. Between friends it sounds like a joke, so say ごめん.
@@ -922,7 +900,6 @@
 ! You can say it even if the other person did nothing to help. It only goes with good news.
 @ こちらこそ|こちらこそ
 - 「 今日[きょう] は ありがとう 。 」 「 {こちらこそ} 、 楽[たの]しかった です 。 」|"Thanks for today." "No, thank you. I had a lovely time."
-! It returns the same words to the speaker, so it also answers よろしくお願いします and even an apology.
 @ お先に|おさきに
 - 「 {お先[さき] に} 失礼[しつれい] します 。 」 「 お疲[つか]れさま でした 。 」|"I'm off home now." "See you tomorrow."
 - どうぞ 、 {お先[さき] に} 。|After you.
@@ -960,7 +937,7 @@
 - {彼[かれ]ら} は 高校[こうこう] の とき から 、 一緒[いっしょ] に 音楽[おんがく] を やって いる 。|They've been making music together since they were at school.
 @ 僕|ぼく
 - {僕[ぼく]} は 後[あと] で 行[い]く から 、 先[さき] に 始[はじ]めて て 。|I'll come along later, so start without me.
-! Softer than 俺, and mostly used by boys and men. In formal settings, everyone says 私.
+! Softer than 俺, and mostly used by boys and men. In formal settings, 私 is the safe choice.
 @ 君|きみ
 - {君[きみ]} の 考[かんが]え を 聞[き]かせて くれない か 。|Won't you tell me what you think?
 ! Said to people your own age or below you, and common in songs. Never use it to a teacher or your boss. Names are safer.
@@ -987,7 +964,7 @@
 - この プール は 、 {市民[しみん]} なら 三百円[さんびゃくえん] で 入[はい]れます 。|If you live in the city, you can use this pool for three hundred yen.
 # House and furniture
 @ 家具|かぐ
-- 新[あたら]しい 部屋[へや] に は まだ {家具[かぐ]} が 何[なに]も ない 。|There's no furniture in my new place yet.
+- 新[あたら]しい 部屋[へや] に は まだ {家具[かぐ]} が 何[なに] も ない 。|There's no furniture in my new place yet.
 @ 壁|かべ
 - {壁[かべ]} に 家族[かぞく] の 写真[しゃしん] が 掛[か]けて あります 。|There are family photos hanging on the wall.
 @ 天井|てんじょう
@@ -1002,7 +979,7 @@
 - 寒[さむ]くて 、 {布団[ふとん]} から 出[で]られない 。|It's so cold I can't get out of bed.
 - 天気[てんき] が いい から 、 {布団[ふとん]} を 干[ほ]そう 。|It's a nice day, so let's air the futons.
 @ 毛布|もうふ
-- 機内[きない] が 寒[さむ]い ので 、 {毛布[もうふ]} を 貸[か]して もらえます か 。|It's cold on board. Could I have a blanket?
+- すみません 、 ちょっと 寒[さむ]い ので 、 {毛布[もうふ]} を 貸[か]して もらえます か 。|Excuse me, I'm a bit cold. Could I have a blanket?
 @ 押し入れ|おしいれ
 - 朝[あさ] 、 布団[ふとん] を {押[お]し入[い]れ} に しまいます 。|In the morning, I put the futon away in the cupboard.
 @ 引き出し|ひきだし
@@ -1020,7 +997,7 @@
 @ 冷房|れいぼう
 - この 教室[きょうしつ] は {冷房[れいぼう]} が 効[き]きすぎて 寒[さむ]い 。|It's freezing in this classroom because the air con's on too high.
 @ 洗濯機|せんたくき
-- 帰[かえ]ったら すぐ 、 汚[よご]れた シャツ を {洗濯機[せんたくき]} に 入[い]れて 。|Put your dirty shirt in the washing machine as soon as you get home.
+- 帰[かえ]ったら すぐ 、 汚[よご]れた シャツ を {洗濯機[せんたくき]} に 入[い]れて ね 。|Put your dirty shirt in the washing machine as soon as you get home.
 @ 掃除機|そうじき
 - 夜[よる] 遅[おそ]く に {掃除機[そうじき]} を かけないで ください 。|Please don't do the hoovering late at night.
 ! The verb for using one is かける: 掃除機をかける.
@@ -1035,7 +1012,7 @@
 - {留守[るす]} の 間[あいだ] 、 猫[ねこ] を お願[ねが]い できる ？|Could you look after the cat while I'm away?
 # Around the house
 @ 家事|かじ
-- うち で は 夫[おっと] と {家事[かじ]} を 半分[はんぶん] ずつ して います 。|My husband and I split the housework half and half.
+- うち で は 夫[おっと] と {家事[かじ]} を 半分[はんぶん] ずつ して います 。|My husband and I split the housework fifty-fifty.
 @ ごみ|ごみ
 - {ごみ} は 朝[あさ] 八時[はちじ] まで に 出[だ]して ください 。|Please put your rubbish out by eight in the morning.
 @ ごみ箱|ごみばこ
@@ -1126,7 +1103,7 @@
 - 明日[あした] まで の {レポート} 、 まだ 一枚[いちまい] も 書[か]いて いない 。|I haven't written a single page of the essay that's due tomorrow.
 ! For students, レポート is usually an essay or a write-up, not a school report with your marks on it.
 @ 間違える|まちがえる
-- 電話番号[でんわばんごう] を {間違[まちが]えました} 。 すみません 。|Sorry, I've got the wrong number.
+- すみません 、 番号[ばんごう] を {間違[まちが]えました} 。|Sorry, I've got the wrong number.
 @ 数える|かぞえる
 - いす が いくつ ある か {数[かぞ]えて} ください 。|Could you count how many chairs there are?
 # Working together
@@ -1141,7 +1118,7 @@
 @ 連絡|れんらく
 - 着[つ]いたら {連絡[れんらく]} して ね 。|Let me know when you get there.
 - 田中[たなか]さん から 、 まだ {連絡[れんらく]} が ありません 。|We still haven't heard from Tanaka.
-! It covers calls, texts and emails. The person you contact takes に.
+! The person you contact takes に, not を: 友達に連絡する.
 @ 相談|そうだん
 - ちょっと {相談[そうだん]} したい こと が ある んだ けど 。|There's something I'd like your advice on.
 ! You ask for the advice: 先生に相談する. The teacher's reply is アドバイス, not 相談.
@@ -1154,7 +1131,6 @@
 - メール を 送[おく]った のに 、 {返事[へんじ]} が 来[こ]ない 。|I sent an email, but I haven't had a reply.
 @ 用意|ようい
 - 朝[あさ]ご飯[はん] の {用意[ようい]} が できました よ 。|Breakfast's ready!
-! Much like 準備. 用意 leans towards getting things laid out and ready, while 準備 also covers longer planning.
 @ 注意|ちゅうい
 - 車[くるま] に {注意[ちゅうい]} して 、 道[みち] を 渡[わた]りましょう 。|Watch out for cars when you cross the road.
 - 授業中[じゅぎょうちゅう] に 話[はな]して いて 、 先生[せんせい] に {注意[ちゅうい]} された 。|The teacher told me off for talking in class.
@@ -1209,7 +1185,7 @@
 @ 草|くさ
 - 夏[なつ] は 庭[にわ] の {草[くさ]} が すぐ 伸[の]びる 。|The grass in the garden grows so fast in summer.
 @ 枝|えだ
-- 鳥[とり] が 木[き] の {枝[えだ]} に 止[と]まって いる 。|There's a bird sitting on the branch.
+- 鳥[とり] が あの 木[き] の {枝[えだ]} に 止[と]まって いる 。|There's a bird sitting on a branch of that tree.
 @ 虫|むし
 - 窓[まど] を 開[あ]けて おく と 、 {虫[むし]} が 入[はい]って くる よ 。|If you leave the window open, insects will get in.
 @ 空気|くうき
@@ -1227,7 +1203,7 @@
 @ 馬|うま
 - 北海道[ほっかいどう] で 初[はじ]めて {馬[うま]} に 乗[の]りました 。|I rode a horse for the first time in Hokkaido.
 @ 牛|うし
-- この 牧場[ぼくじょう] で は 、 {牛[うし]} の 乳[ちち] を 搾[しぼ]る こと が できます 。|You can have a go at milking a cow on this farm.
+- 田舎[いなか] の 道[みち] を 歩[ある]いて いたら 、 {牛[うし]} が こちら を 見[み]て いた 。|As I was walking along a country road, I noticed a cow looking at me.
 @ 小鳥|ことり
 - 毎朝[まいあさ] 、 {小鳥[ことり]} の 声[こえ] で 目[め] が 覚[さ]める 。|I wake up to birdsong every morning.
 @ 天気予報|てんきよほう
@@ -1251,7 +1227,6 @@
 @ 力|ちから
 - {力[ちから]} を 入[い]れて 引[ひ]かない と 、 この ドア は 開[あ]かない よ 。|You have to pull this door hard or it won't open.
 @ 心|こころ
-- {心[こころ]} から お祝[いわ]い を 申[もう]し上[あ]げます 。|My warmest congratulations to you.
 - あの 人[ひと] は {心[こころ]} が 広[ひろ]い ね 。 全然[ぜんぜん] 怒[おこ]らない 。|They're so big-hearted. They never get angry.
 @ 気持ち|きもち
 - お {気持[きも]ち} は よく 分[わ]かります 。|I know just how you feel.
@@ -1261,7 +1236,7 @@
 @ 夢|ゆめ
 - ゆうべ 、 空[そら] を 飛[と]ぶ {夢[ゆめ]} を 見[み]た 。|I had a dream last night that I was flying.
 - 自分[じぶん] の 店[みせ] を 持[も]つ の が {夢[ゆめ]} です 。|My dream is to have my own shop.
-! You "see" a dream in Japanese: 夢を見る, not 夢をする.
+! The dream you have at night is 夢を見る, literally "see a dream". 夢がある is having a dream for your life.
 @ 運動|うんどう
 - 最近[さいきん] 、 {運動[うんどう]} して いない から 、 階段[かいだん] が つらい 。|I haven't been exercising lately, so stairs are hard work.
 @ 水泳|すいえい
@@ -1283,7 +1258,6 @@
 @ 味|あじ
 - この スープ 、 {味[あじ]} が 薄[うす]い ね 。 塩[しお] を 入[い]れよう か 。|This soup's a bit bland. Shall I add some salt?
 - どんな {味[あじ]} が する ？|What does it taste like?
-! To say something tastes of a thing, use 味がする: レモンの味がする.
 @ 匂い|におい
 - カレー の いい {匂[にお]い} が する 。|I can smell curry. Mmm!
 @ 油|あぶら
@@ -1330,7 +1304,7 @@
 @ 濃い|こい
 - 朝[あさ] は {濃[こ]い} コーヒー を 飲[の]まない と 、 目[め] が 覚[さ]めない 。|I can't wake up in the morning without a strong coffee.
 - もう 少[すこ]し {濃[こ]い} 青[あお] の セーター は あります か 。|Have you got a jumper in a slightly darker blue?
-! Strong coffee and tea are 濃い, never 強い. The opposite is 薄い.
+! Strong coffee and tea are 濃い, not 強い. The opposite is 薄い.
 @ 生|なま
 - この 魚[さかな] は {生[なま]} で 食[た]べられます か 。|Can you eat this fish raw?
 # Shops and clothes
@@ -1347,7 +1321,7 @@
 @ 払う|はらう
 - ここ は 私[わたし] が {払[はら]います} よ 。|I'll get this one.
 @ 割引|わりびき
-- 学生[がくせい] は 二割[にわり] {割引[わりびき]} に なります 。|Students get twenty per cent off.
+- 学生証[がくせいしょう] を 見[み]せる と 、 {割引[わりびき]} に なります 。|You get a discount if you show your student card.
 @ 贈り物|おくりもの
 - 大切[たいせつ]な 人[ひと] へ の {贈[おく]り物[もの]} に いかが です か 。|How about this as a gift for someone special?
 @ 着物|きもの
@@ -1361,7 +1335,6 @@
 - 結婚[けっこん] {指輪[ゆびわ]} を なくして 、 妻[つま] に 叱[しか]られた 。|I lost my wedding ring and got told off by my wife.
 @ アクセサリー|アクセサリー
 - 仕事[しごと] の とき は 、 大[おお]きい {アクセサリー} を つけない よう に して います 。|I try not to wear big jewellery at work.
-! Necklaces, earrings and the like. Bags and scarves aren't usually called アクセサリー.
 @ サンダル|サンダル
 - ちょっと そこ まで だ から 、 {サンダル} で いい よ 。|We're only popping round the corner, so sandals will do.
 @ サイズ|サイズ
@@ -1530,12 +1503,12 @@
 - 絵[え] に {触[さわ]らないで} ください 。|Please don't touch the paintings.
 ! What you touch usually takes に.
 @ 光る|ひかる
-- 夜[よる] に なる と 、 虫[むし] が 川[かわ] の そば で {光[ひか]る} んだ よ 。|At night, there are insects that glow by the river.
+- 夜[よる] に なる と 、 川[かわ] の そば で 虫[むし] が {光[ひか]る} んだ よ 。|At night, there are insects that glow by the river.
 @ 騒ぐ|さわぐ
 - 夜[よる] 遅[おそ]い から 、 {騒[さわ]がないで} 。|It's late, so don't make such a racket.
 @ 叱る|しかる
 - 宿題[しゅくだい] を 忘[わす]れて 、 先生[せんせい] に {叱[しか]られた} 。|I forgot my homework and got told off by the teacher.
-! 叱る is telling someone off for their own good, as a parent or teacher does, and it takes を. 怒る is being angry.
+! The person you tell off takes を. In conversation, 怒られた is just as common as 叱られた for "I got told off".
 @ 褒める|ほめる
 - 発音[はつおん] が いい と 先生[せんせい] に {褒[ほ]められた} 。|The teacher praised my pronunciation.
 @ いじめる|いじめる
@@ -1544,7 +1517,6 @@
 - 神社[じんじゃ] で 、 試験[しけん] の 合格[ごうかく] を {祈[いの]った} 。|I prayed at the shrine to pass my exam.
 @ 慣れる|なれる
 - 新[あたら]しい 仕事[しごと] に は もう {慣[な]れました} か 。|Have you settled into your new job yet?
-! What you get used to takes に.
 @ 似る|にる
 - 声[こえ] が お父[とう]さん に {似[に]て} いる ね 。|You sound just like your dad.
 ! "Looks like" is nearly always 似ている, not 似る.
@@ -1557,7 +1529,7 @@
 - 知[し]らない 人[ひと] に 道[みち] を {尋[たず]ねられた} 。|A stranger asked me for directions.
 ! The everyday word is 聞く. 尋ねる is for writing and careful speech.
 @ 訪ねる|たずねる
-- 夏休[なつやす]み に 、 昔[むかし] の 先生[せんせい] を {訪[たず]ねた} 。|I went to see an old teacher of mine in the summer holidays.
+- 夏休[なつやす]み に 、 高校[こうこう] の とき の 先生[せんせい] を {訪[たず]ねた} 。|I went to see one of my old school teachers in the summer holidays.
 @ 確かめる|たしかめる
 - 出[で]かける 前[まえ] に 、 電車[でんしゃ] の 時間[じかん] を {確[たし]かめよう} 。|Let's double-check the train times before we go.
 @ 連れる|つれる
@@ -1631,7 +1603,6 @@
 @ 今度|こんど
 - {今度[こんど]} の 日曜日[にちようび] 、 暇[ひま] ？|Are you free this Sunday?
 - {今度[こんど]} 、 一緒[いっしょ] に 飲[の]み に 行[い]きましょう 。|Let's go for a drink some time.
-! "Let's do it 今度" with no date is often just friendliness, not a firm plan.
 @ この頃|このごろ
 - {この頃[ごろ]} 、 朝[あさ] と 夜[よる] は 涼[すず]しく なりました ね 。|The mornings and evenings have got cooler these days, haven't they?
 @ この間|このあいだ
@@ -1642,7 +1613,6 @@
 - {もうすぐ} 着[つ]く から 、 店[みせ] の 前[まえ] で 待[ま]って て 。|I'm nearly there, so wait outside the shop.
 @ そろそろ|そろそろ
 - もう 九時[くじ] です ね 。 {そろそろ} 失礼[しつれい] します 。|It's nine already. I'd better be going.
-! A graceful way to end a visit or a party: そろそろ hints that it's time, so you don't seem eager to leave.
 @ まず|まず
 - {まず} 、 手[て] を よく 洗[あら]って ください 。 それから 、 野菜[やさい] を 切[き]ります 。|First, wash your hands well. Then cut up the vegetables.
 @ たまに|たまに
@@ -1671,7 +1641,6 @@
 @ やっぱり|やっぱり
 - {やっぱり} 家[うち] が 一番[いちばん] だ ね 。|There's no place like home, is there?
 - あ 、 {やっぱり} コーヒー じゃ なくて 、 お茶[ちゃ] に します 。|Oh, actually, I'll have tea instead of coffee.
-! It's also how you change your mind out loud, like "actually". やはり is the formal version.
 @ とうとう|とうとう
 - 十年[じゅうねん] 使[つか]った 冷蔵庫[れいぞうこ] が 、 {とうとう} 壊[こわ]れた 。|After ten years, our fridge has finally given up.
 @ 別に|べつに
@@ -1722,7 +1691,6 @@
 - 紙[かみ] の {裏[うら]} に も 名前[なまえ] を 書[か]いて ください 。|Please write your name on the back of the sheet too.
 @ 表|おもて
 - 封筒[ふうとう] の {表[おもて]} に 住所[じゅうしょ] を 書[か]きます 。|You write the address on the front of the envelope.
-! Read ひょう, the same kanji is a table or chart.
 @ 周り|まわり
 - 駅[えき] の {周[まわ]り} に は 、 安[やす]くて おいしい 店[みせ] が たくさん ある 。|There are lots of good, cheap places to eat around the station.
 @ 線|せん
