@@ -1,0 +1,171 @@
+// 駅前新聞, Ekimae Shimbun: articles for N2. All the news is made up.
+
+@ w-n2-food | N2 | Food | Economy | 小[ちい]さく なる お菓子[かし]|The shrinking snack | supa-in | アオイ
+値段[ねだん] は 同[おな]じ な のに 、 袋[ふくろ] を 開[あ]ける と 中身[なかみ] が 減[へ]って いる 。 そんな 経験[けいけん] を した 人[ひと] は 少[すく]なくない だろう 。|The price is the same, but when you open the bag there's less inside. Many of us will have had that experience.
+原料[げんりょう] の 値上[ねあ]がり に 伴[ともな]い 、 量[りょう] を 減[へ]らす こと で 価格[かかく] を 維持[いじ] する 商品[しょうひん] が 増[ふ]えて いる 。|As raw materials get dearer, more and more products hold their price by cutting the quantity.
+
+本紙[ほんし] が 市内[しない] の 店[みせ] で 五十[ごじゅう] 種類[しゅるい] の 菓子[かし] を 調[しら]べた ところ 、 十年前[じゅうねんまえ] に 比[くら]べ 、 平均[へいきん] で 一割[いちわり] 五分[ごぶ] 軽[かる]く なって いた 。|When this paper checked fifty kinds of snack in local shops, they were on average fifteen per cent lighter than ten years ago.
+メーカー 側[がわ] に も 言[い]い分[ぶん] は ある 。 「 値上[ねあ]げ を すれば 、 買[か]って もらえなく なる 恐[おそ]れ が ある 」 と いう の だ 。|The makers have their side of the story. "If we put the price up, people may stop buying," they say.
+
+一方[いっぽう] で 、 消費者[しょうひしゃ] から は 「 黙[だま]って 減[へ]らされる くらい なら 、 正直[しょうじき] に 値上[ねあ]げ して ほしい 」 と いう 声[こえ] も 上[あ]がる 。|Consumers, meanwhile, say, "If it's going to shrink on the quiet, we'd sooner you were honest and raised the price."
+
+%% どちら が いい か|Which would you prefer? | %
+% 量[りょう] を 減[へ]らす | A smaller pack | 34
+% 値段[ねだん] を 上[あ]げる | A higher price | 52
+% どちら とも 言[い]えない | Not sure | 14
+
+そう した 中[なか] 、 ある 店[みせ] の せんべい が 注目[ちゅうもく] を 集[あつ]めて いる 。|Against this background, one shop's rice crackers are attracting attention.
+袋[ふくろ] に 大[おお]きく 「 二枚[にまい] 減[へ]りました 。 ごめんなさい 」 と 書[か]いた の だ 。|They printed on the bag, in large letters, "Two fewer inside. Sorry."
+売[う]り上[あ]げ は 、 減[へ]る どころか 二割[にわり] 伸[の]びた と いう 。|Sales, far from falling, are said to have risen by twenty per cent.
+正直[しょうじき]さ も 、 立派[りっぱ] な 味[あじ] の うち な の だろう 。|Honesty, it seems, is a fine flavour in its own right.
+?2 メーカー は なぜ 量[りょう] を 減[へ]らして います か 。 | 値段[ねだん] を 変[か]えない ため | 健康[けんこう] の ため | 味[あじ] を よく する ため
+?5 消費者[しょうひしゃ] の 中[なか] に は 、 どんな 意見[いけん] が あります か 。 | 正直[しょうじき] に 値上[ねあ]げ して ほしい | もっと 軽[かる]く して ほしい | 種類[しゅるい] を 増[ふ]やして ほしい
+?8 せんべい の 売[う]り上[あ]げ は どう なりました か 。 | 増[ふ]えた | 減[へ]った | 変[か]わらなかった
+* 量[りょう] が 減[へ]る の と 、 値段[ねだん] が 上[あ]がる の と 、 どちら が いい と 思[おも]います か 。|Which do you think is better, less for the same price or a higher price?
++ 値段[ねだん] が 上[あ]がる ほう が 、 分[わ]かりやすくて いい と 思[おも]います 。|I think a higher price is better, because it's clear.
++ 食[た]べすぎない から 、 量[りょう] が 減[へ]って も かまいません 。|I don't mind getting less, since it stops me overeating.
++ 説明[せつめい] さえ あれば 、 どちら でも 構[かま]わない と 思[おも]います 。|As long as it's explained, I think either's fine.
+
+@ w-n2-trains | N2 | Trains | Society | 遅延[ちえん] 証明書[しょうめいしょ] は 必要[ひつよう] か|Do we need late-train slips? | station-gate | ゲンさん
+電車[でんしゃ] が 遅[おく]れる と 、 改札[かいさつ] の 前[まえ] に 長[なが]い 列[れつ] が できる 。 「 遅延[ちえん] 証明書[しょうめいしょ] 」 を 受[う]け取[と]る ため だ 。|When a train is late, a long queue forms at the ticket gate. People are waiting for a slip that proves it.
+わずか 五分[ごふん] の 遅[おく]れ でも 、 会社[かいしゃ] や 学校[がっこう] に 提出[ていしゅつ] を 求[もと]められる こと が 多[おお]い 。|Even when it's only five minutes, companies and schools often ask to see one.
+
+ところが 、 証明書[しょうめいしょ] を もらう 列[れつ] に 並[なら]んだ せい で 、 かえって 遅[おそ]く なる と いう 、 笑[わら]う に 笑[わら]えない 事態[じたい] も 起[お]きて いる 。|And yet queueing for the slip can make you even later, which would be funny if it weren't true.
+
+駅前[えきまえ] の ある 会社[かいしゃ] は 、 昨年[さくねん] 、 提出[ていしゅつ] を 廃止[はいし] した 。|Last year, one company near the station did away with them.
+「 社員[しゃいん] を 信[しん]じる こと に しました 」 と 担当者[たんとうしゃ] は 言[い]う 。|"We decided to trust our staff," says the person in charge.
+反対[はんたい] も あった が 、 遅刻[ちこく] が 増[ふ]える こと は なく 、 むしろ 少[すこ]し 減[へ]った そう だ 。|Some objected, but lateness didn't increase. If anything, it fell slightly.
+
+紙[かみ] 一枚[いちまい] で 守[まも]られる 信用[しんよう] も あれば 、 紙[かみ] を なくす こと で 生[う]まれる 信用[しんよう] も ある 。|Some trust is protected by a slip of paper, and some is born when the paper goes.
+元[もと] 駅員[えきいん] の 私[わたし] と して は 、 まず 電車[でんしゃ] を 遅[おく]らせない こと が 第一[だいいち] だ と 、 申[もう]し上[あ]げる ほか ない 。|As a former station attendant, I can only say that the first duty is not to let the trains run late.
+?3 どんな おかしな こと が 起[お]きて います か 。 | 列[れつ] に 並[なら]んで 、 もっと 遅[おく]れる | 証明書[しょうめいしょ] が 売[う]られて いる | 電車[でんしゃ] が 早[はや]く 着[つ]く
+?6 提出[ていしゅつ] を やめた 会社[かいしゃ] で は 、 遅刻[ちこく] は どう なりました か 。 | 少[すこ]し 減[へ]った | とても 増[ふ]えた | 調[しら]べて いない
+?8 書[か]いた 人[ひと] の 昔[むかし] の 仕事[しごと] は 何[なん] です か 。 | 駅員[えきいん] | 会社[かいしゃ] の 社長[しゃちょう] | 先生[せんせい]
+* 五分[ごふん] の 遅刻[ちこく] は 、 許[ゆる]される べき だ と 思[おも]います か 。|Do you think five minutes late should be forgiven?
++ 事前[じぜん] に 連絡[れんらく] が あれば 、 問題[もんだい] ない と 思[おも]います 。|If they let you know beforehand, I don't think it matters.
++ 仕事[しごと] なら 、 五分[ごふん] でも 相手[あいて] に 迷惑[めいわく] を かける と 思[おも]います 。|At work, I think even five minutes causes trouble for other people.
++ 国[くに] に よって 、 考[かんが]え方[かた] が かなり 違[ちが]います ね 。|The way people see it varies a lot from country to country.
+
+@ w-n2-seasons | N2 | Seasons | Living | 春[はる] が 短[みじか]く なる|Where did spring go? | park-room | 森
+コート を しまった と 思[おも]ったら 、 もう 半袖[はんそで] の 季節[きせつ] だ 。|No sooner have you put your coat away than it's time for short sleeves.
+「 ちょうど いい 気温[きおん] の 日[ひ] が 減[へ]った 」 と 感[かん]じて いる 人[ひと] も 多[おお]い の で は ない だろう か 。|I expect many of you feel there are fewer days when the temperature is just right.
+
+市[し] の 記録[きろく] に よる と 、 春[はる] と 呼[よ]べる 期間[きかん] は 、 この 三十年[さんじゅうねん] で 二週間[にしゅうかん] 近[ちか]く 短[みじか]く なって いる 。|According to the town's records, the period you could call spring has shrunk by nearly two weeks in thirty years.
+影響[えいきょう] は 、 服[ふく] の 売[う]れ方[かた] に も 表[あらわ]れて いる 。 薄手[うすで] の 上着[うわぎ] が 売[う]れず 、 店[みせ] は 仕入[しい]れ を 見直[みなお]さざる を 得[え]ない と いう 。|It even shows in what clothes people buy. Light jackets aren't selling, and shops say they have no choice but to rethink their stock.
+
+困[こま]って いる の は 、 人間[にんげん] だけ で は ない 。|People aren't the only ones in difficulty.
+花[はな] が 早[はや]く 咲[さ]く 一方[いっぽう] で 、 蜂[はち] は まだ 目[め] を 覚[さ]まして いない 。 その 結果[けっか] 、 実[み] の つき が 悪[わる]く なる 果物[くだもの] も ある 。|The flowers open early while the bees are still asleep, so some trees bear less fruit.
+
+とは いえ 、 悪[わる]い 話[はなし] ばかり で も ない 。 市民[しみん] 農園[のうえん] で は 、 これ まで 育[そだ]たなかった 南[みなみ] の 野菜[やさい] に 挑戦[ちょうせん] する 人[ひと] が 増[ふ]えて いる 。|Still, it isn't all bad. At the community allotments, more people are trying southern vegetables that never used to grow here.
+変化[へんか] を 嘆[なげ]く だけ で なく 、 つきあい方[かた] を 探[さが]す 時期[じき] に 来[き]て いる の かもしれない 。|Perhaps the time has come not just to lament the change but to find a way of living with it.
+?3 この 三十年[さんじゅうねん] で 、 何[なに] が 変[か]わりました か 。 | 春[はる] が 短[みじか]く なった | 冬[ふゆ] が 長[なが]く なった | 雨[あめ] が 減[へ]った
+?6 なぜ 果物[くだもの] が できにくく なって います か 。 | 花[はな] と 蜂[はち] の 時期[じき] が 合[あ]わない から | 人[ひと] が 取[と]って しまう から | 水[みず] が 足[た]りない から
+?8 書[か]いた 人[ひと] の 考[かんが]え に 近[ちか]い の は どれ です か 。 | 変化[へんか] と どう つきあう か を 考[かんが]えよう | 昔[むかし] に 戻[もど]すべき だ | 何[なに] も する 必要[ひつよう] は ない
+* 子供[こども] の ころ と 比[くら]べて 、 季節[きせつ] は 変[か]わった と 思[おも]います か 。|Do you think the seasons have changed since you were a child?
++ 夏[なつ] が ずっと 暑[あつ]く なった 気[き] が します 。|I feel the summers have got much hotter.
++ 雪[ゆき] の 日[ひ] が 減[へ]って 、 少[すこ]し 寂[さび]しい です 。|There are fewer snowy days, and I miss them a little.
++ 正直[しょうじき] 、 あまり 意識[いしき] した こと が ありません 。|To be honest, I've never really noticed.
+
+@ w-n2-animals | N2 | Animals | Community | 「 地域[ちいき] 猫[ねこ] 」 と いう 選択[せんたく]|Cats that belong to everyone | street-room | アオイ
+飼[か]い主[ぬし] の いない 猫[ねこ] を めぐって 、 住民[じゅうみん] の 意見[いけん] が 対立[たいりつ] する こと は 珍[めずら]しくない 。|It isn't unusual for residents to fall out over cats without owners.
+「 かわいそう だ から 餌[えさ] を やりたい 」 と いう 人[ひと] が いる 一方[いっぽう] で 、 「 庭[にわ] を 汚[よご]されて 困[こま]る 」 と いう 人[ひと] も いる 。|Some feel sorry for them and want to feed them, while others are fed up with the mess in their gardens.
+
+北町[きたまち] で は 、 三年[さんねん] に わたる 話[はな]し合[あ]い の 末[すえ] 、 猫[ねこ] を 「 地域[ちいき] で 飼[か]う 」 こと に した 。|In Kitamachi, after three years of talks, people decided that the whole neighbourhood would keep them.
+手術[しゅじゅつ] を 受[う]けさせて 数[かず] が 増[ふ]えない ように し 、 餌[えさ] の 時間[じかん] と 場所[ばしょ] を 決[き]め 、 掃除[そうじ] も 当番[とうばん] で 行[おこな]う 。|The cats are neutered so that their numbers don't grow, feeding has a set time and place, and people take turns to clean up.
+
+反対派[はんたいは] だった 男性[だんせい] は 、 今[いま] や 最[もっと]も 熱心[ねっしん] な 当番[とうばん] だ 。|A man who used to be against it is now the keenest of the helpers.
+「 猫[ねこ] の ため と いう より 、 近所[きんじょ] の 人[ひと] と 話[はな]す きっかけ に なる から ね 」 と 照[て]れながら 話[はな]して くれた 。|"It isn't so much for the cats. It gives me a reason to talk to the neighbours," he told us, a little embarrassed.
+
+苦情[くじょう] は 、 始[はじ]める 前[まえ] の 五分[ごぶん] の 一[いち] に まで 減[へ]った 。|Complaints are down to a fifth of what they were.
+問題[もんだい] を 追[お]い出[だ]す の で は なく 、 抱[かか]え込[こ]む 。 その 選択[せんたく] が 、 結果[けっか] と して 町[まち] を 一[ひと]つ に した 。|They didn't drive the problem out. They took it in, and that choice ended up bringing the neighbourhood together.
+?4 「 地域[ちいき] 猫[ねこ] 」 の 活動[かつどう] で 、 して いない こと は どれ です か 。 | 猫[ねこ] を 遠[とお]く へ 運[はこ]ぶ | 餌[えさ] の 時間[じかん] を 決[き]める | 当番[とうばん] で 掃除[そうじ] する
+?6 男性[だんせい] は なぜ 当番[とうばん] を して います か 。 | 近所[きんじょ] の 人[ひと] と 話[はな]せる から | お金[かね] が もらえる から | 昔[むかし] から 猫[ねこ] が 好[す]き だ から
+?7 苦情[くじょう] は どう なりました か 。 | 大[おお]きく 減[へ]った | 五倍[ごばい] に なった | 前[まえ] と 同[おな]じ だ
+* 近所[きんじょ] で 意見[いけん] が 分[わ]かれたら 、 どう する の が いい と 思[おも]います か 。|If neighbours disagree, what do you think is the best thing to do?
++ まず 、 相手[あいて] の 話[はなし] を 最後[さいご] まで 聞[き]く べき だ と 思[おも]います 。|I think you should begin by hearing the other side out.
++ 第三者[だいさんしゃ] に 入[はい]って もらう の が いい の で は ない でしょう か 。|It might be good to bring in someone neutral.
++ 小[ちい]さい こと から 、 試[ため]して みれば いい と 思[おも]います 。|I think you could start by trying something small.
+
+@ w-n2-work | N2 | Work | Opinion | 電話[でんわ] に 出[で]たくない 新人[しんじん]|New staff who dread the phone | office-room | 高橋
+今年[ことし] の 新入[しんにゅう]社員[しゃいん] に 苦手[にがて] な 仕事[しごと] を 尋[たず]ねた ところ 、 最[もっと]も 多[おお]かった 答[こた]え は 「 電話[でんわ] 」 だった 。|When we asked this year's new recruits what they found hardest at work, the commonest answer was "the phone".
+メール や チャット で 育[そだ]った 世代[せだい] に とって 、 相手[あいて] の 顔[かお] も 見[み]えず 、 考[かんが]える 時間[じかん] も ない 電話[でんわ] は 、 恐怖[きょうふ] に 近[ちか]い らしい 。|For a generation raised on email and chat, a phone call, with no face to see and no time to think, seems to be close to terrifying.
+
+私[わたし] は 当初[とうしょ] 、 「 慣[な]れれば いい だけ の こと だ 」 と 考[かんが]えて いた 。|At first, I thought they simply needed to get used to it.
+しかし 、 ある 新人[しんじん] の 一言[ひとこと] で 考[かんが]え を 改[あらた]めた 。 「 急[きゅう] に 電話[でんわ] を かける の は 、 相手[あいて] の 時間[じかん] を 奪[うば]う こと に なりません か 」 。|But one recruit's remark made me think again: "If you phone out of the blue, aren't you taking the other person's time?"
+
+言[い]われて みれば 、 その とおり だ 。|Now that they'd said it, it was true.
+急[いそ]ぎ で ない 用件[ようけん] は メール で 済[す]ませ 、 大事[だいじ] な 話[はなし] こそ 声[こえ] で 伝[つた]える 。 そう 決[き]めて から 、 職場[しょくば] の 電話[でんわ] は 半分[はんぶん] に 減[へ]った 。|We now settle anything that isn't urgent by email, and keep the phone for what really matters. Since then, calls at the office have halved.
+
+苦手[にがて] を 克服[こくふく] させる こと ばかり が 、 教育[きょういく] で は ない 。|Training isn't only about making people overcome their weak points.
+なぜ 苦手[にがて] な の か に 耳[みみ] を 傾[かたむ]ける と 、 古[ふる]い やり方[かた] の ほう に 無駄[むだ] が 見[み]つかる こと も ある 。|Listen to why they find something hard, and sometimes it's the old way that turns out to be wasteful.
+?1 新入[しんにゅう]社員[しゃいん] が 一番[いちばん] 苦手[にがて] な の は 何[なん] です か 。 | 電話[でんわ] | 会議[かいぎ] | 早起[はやお]き
+?4 新人[しんじん] は なぜ 電話[でんわ] を ためらって いました か 。 | 相手[あいて] の 時間[じかん] を 奪[うば]う から | 声[こえ] が 小[ちい]さい から | 機械[きかい] が 古[ふる]い から
+?8 書[か]いた 人[ひと] が 一番[いちばん] 言[い]いたい こと は 何[なん] です か 。 | 苦手[にがて] の 理由[りゆう] を 聞[き]く こと に 意味[いみ] が ある | 電話[でんわ] は 全部[ぜんぶ] やめる べき だ | 新人[しんじん] は もっと 努力[どりょく] すべき だ
+* 大事[だいじ] な 話[はなし] は 、 電話[でんわ] と メール と 、 どちら で 伝[つた]えたい です か 。|Would you rather discuss something important by phone or by email?
++ 声[こえ] の 調子[ちょうし] が 分[わ]かる ので 、 電話[でんわ] の ほう が いい です 。|By phone, because you can hear the tone of voice.
++ 記録[きろく] が 残[のこ]る と いう 点[てん] で 、 メール の ほう が 安心[あんしん] です 。|Email feels safer, in that there's a record.
++ できれば 、 直接[ちょくせつ] 会[あ]って 話[はな]したい です 。|If possible, I'd like to talk face to face.
+
+@ w-n2-tech | N2 | Technology | Science | 機械[きかい] が 書[か]いた 手紙[てがみ]|A letter written by a machine | post-room | アオイ
+文章[ぶんしょう] を 自動[じどう] で 作[つく]る 技術[ぎじゅつ] が 、 急速[きゅうそく] に 広[ひろ]まって いる 。 お礼状[れいじょう] も 、 謝罪文[しゃざいぶん] も 、 数秒[すうびょう] で 完成[かんせい] する 。|The technology for writing text automatically is spreading fast. Thank-you letters and apologies are done in seconds.
+
+便利[べんり] に なった こと は 確[たし]か だ 。 とりわけ 、 外国語[がいこくご] で 文書[ぶんしょ] を 書[か]かなければ ならない 人[ひと] に とって は 、 大[おお]きな 助[たす]け と なって いる 。|It's certainly convenient. For people who have to write in a foreign language, above all, it's a great help.
+
+しかし 、 受[う]け取[と]る 側[がわ] の 気持[きも]ち は 複雑[ふくざつ] だ 。|But the people on the receiving end have mixed feelings.
+本紙[ほんし] の 調査[ちょうさ] で は 、 「 機械[きかい] が 書[か]いた と 知[し]ったら 、 うれしさ が 減[へ]る 」 と 答[こた]えた 人[ひと] が 六割[ろくわり] を 超[こ]えた 。|In our survey, over sixty per cent said they'd be less pleased if they knew a machine had written it.
+
+%% 機械[きかい] が 書[か]いた お礼状[れいじょう] を もらったら|If you got a machine-written thank-you letter | %
+% うれしさ が 減[へ]る | Less pleased | 63
+% 変[か]わらない | No different | 28
+% 分[わ]からない | Don't know | 9
+
+ある 女性[じょせい] は 、 孫[まご] から の 手紙[てがみ] を 見[み]せて くれた 。|One woman showed us a letter from her grandchild.
+字[じ] は 曲[ま]がり 、 漢字[かんじ] も 間違[まちが]って いる 。 それ でも 、 「 これ だけ は 捨[す]てられない 」 と いう 。|The writing is crooked, and some of the kanji are wrong. Even so, she says, "This is one thing I could never throw away."
+うまく 書[か]く こと と 、 気持[きも]ち が 伝[つた]わる こと は 、 必[かなら]ずしも 同[おな]じ で は ない 。|Writing well and getting your feelings across aren't necessarily the same thing.
+ちなみに 、 この 記事[きじ] は 人間[にんげん] が 三時間[さんじかん] かけて 書[か]いた と いう 設定[せってい] で ある 。|Incidentally, in the world of this newspaper, a human spent three hours writing this article.
+?2 特[とく] に だれ の 助[たす]け に なって います か 。 | 外国語[がいこくご] で 書[か]く 人[ひと] | 子供[こども] | 郵便局[ゆうびんきょく] の 人[ひと]
+?4 調査[ちょうさ] の 結果[けっか] は どう でした か 。 | うれしさ が 減[へ]る と いう 人[ひと] が 多[おお]かった | 気[き] に しない 人[ひと] が 多[おお]かった | 全員[ぜんいん] が 反対[はんたい] した
+?7 この 記事[きじ] の 言[い]いたい こと は 何[なん] です か 。 | 上手[じょうず] でなくて も 気持[きも]ち は 伝[つた]わる | 手紙[てがみ] は 短[みじか]い ほう が いい | 漢字[かんじ] を 正[ただ]しく 書[か]く べき だ
+* 機械[きかい] に 手紙[てがみ] を 書[か]いて もらう こと を 、 どう 思[おも]います か 。|What do you think about having a machine write your letters?
++ 仕事[しごと] の 文書[ぶんしょ] なら 、 問題[もんだい] ない と 思[おも]います 。|For work documents, I don't see a problem.
++ 大切[たいせつ] な 人[ひと] に は 、 自分[じぶん] の 言葉[ことば] で 書[か]きたい です 。|To people I care about, I want to write in my own words.
++ 下書[したが]き だけ 頼[たの]んで 、 後[あと] は 自分[じぶん] で 直[なお]します 。|I have it do the draft, then fix the rest myself.
+
+@ w-n2-town | N2 | Our town | Feature | 消[き]える 銭湯[せんとう] 、 残[のこ]る 湯気[ゆげ]|The last public bath | street-room | ハナ
+かつて この 町[まち] に は 、 銭湯[せんとう] が 十二軒[じゅうにけん] あった 。 今[いま] 残[のこ]る の は 、 「 松[まつ]の湯[ゆ] 」 ただ 一軒[いっけん] だ 。|This town once had twelve public baths. Today only one is left: Matsunoyu.
+燃料[ねんりょう] の 値上[ねあ]がり に 加[くわ]え 、 店主[てんしゅ] の 高齢化[こうれいか] も 進[すす]み 、 廃業[はいぎょう] は 時間[じかん] の 問題[もんだい] と 見[み]られて いた 。|With fuel costs rising and the owners getting older, closure was thought to be only a matter of time.
+
+転機[てんき] と なった の は 、 二年前[にねんまえ] の 断水[だんすい] だ 。|The turning point was a break in the water supply two years ago.
+井戸水[いどみず] を 使[つか]う 松[まつ]の湯[ゆ] は 休[やす]まず に 営業[えいぎょう] し 、 三日間[みっかかん] で 千人[せんにん] 以上[いじょう] を 無料[むりょう] で 受[う]け入[い]れた 。|Matsunoyu has its own well. It stayed open throughout, and took in over a thousand people in three days, free of charge.
+それ を 機[き] に 、 若[わか]い 世代[せだい] が 通[かよ]い始[はじ]めた 。|That was when younger people started coming.
+
+現在[げんざい] は 、 入口[いりぐち] の 横[よこ] に 本棚[ほんだな] が 置[お]かれ 、 週末[しゅうまつ] に は 落語[らくご] の 会[かい] も 開[ひら]かれる 。|There's now a bookcase by the entrance, and comic storytelling at weekends.
+「 風呂[ふろ] は 家[いえ] に も ある でしょう 。 でも 、 家[いえ] に は 他人[たにん] が いない 」 。 八十二歳[はちじゅうにさい] の 店主[てんしゅ] は 、 湯加減[ゆかげん] を 見[み]ながら そう 語[かた]った 。|"You've all got baths at home. But there aren't any strangers there," says the owner, eighty-two, checking the temperature of the water.
+裸[はだか] で 、 肩書[かたが]き も なく 、 ただ 「 いい お湯[ゆ] です ね 」 と 言[い]い合[あ]える 場所[ばしょ] は 、 今[いま] や 貴重[きちょう] だ 。|A place where people can sit with no clothes and no job titles and just say "Lovely water, isn't it?" is a precious thing these days.
+?2 銭湯[せんとう] が 減[へ]った 理由[りゆう] に 入[はい]らない もの は どれ です か 。 | 水[みず] が 足[た]りない こと | 燃料[ねんりょう] が 高[たか]い こと | 店主[てんしゅ] が 年[とし] を 取[と]った こと
+?4 断水[だんすい] の 時[とき] 、 なぜ 営業[えいぎょう] できました か 。 | 井戸水[いどみず] を 使[つか]って いた から | 市[し] が 水[みず] を 運[はこ]んだ から | お客[きゃく] が 水[みず] を 持[も]って きた から
+?7 店主[てんしゅ] は 、 銭湯[せんとう] の よさ は 何[なん] だ と 考[かんが]えて います か 。 | 知[し]らない 人[ひと] が いる こと | お湯[ゆ] が 熱[あつ]い こと | 値段[ねだん] が 安[やす]い こと
+* 知[し]らない 人[ひと] と 気軽[きがる] に 話[はな]せる 場所[ばしょ] は 、 必要[ひつよう] だ と 思[おも]います か 。|Do you think we need places where it's easy to talk to strangers?
++ 必要[ひつよう] だ と 思[おも]います 。 一人[ひとり] 暮[ぐ]らし の 人[ひと] が 増[ふ]えて います から 。|I do, because more people are living alone.
++ 話[はな]さなくて も 、 同[おな]じ 場所[ばしょ] に いる だけ で 安心[あんしん] します 。|Even without talking, just being in the same place is reassuring.
++ 私[わたし] は 人見知[ひとみし]り な ので 、 少[すこ]し 緊張[きんちょう] します 。|I'm shy with strangers, so it makes me a bit nervous.
+
+@ w-n2-language | N2 | Language | Culture | 「 よろしく 」 は 訳[やく]せない|The word you can't translate | office-room | 先生
+「 よろしく お願[ねが]いします 」 を 英語[えいご] に 訳[やく]して ください 。 そう 頼[たの]まれる たび に 、 翻訳者[ほんやくしゃ] は 頭[あたま] を 抱[かか]える 。|"Please translate yoroshiku onegai shimasu into English." Every time translators are asked that, they despair.
+何[なに] を お願[ねが]い して いる の か 、 日本語[にほんご] で は はっきり 言[い]って いない から で ある 。|That's because the Japanese doesn't actually say what's being asked for.
+
+初[はじ]めて 会[あ]った 人[ひと] に は 「 これ から 親[した]しく して ください 」 、 仕事[しごと] の メール で は 「 では 、 頼[たの]みます よ 」 。 場面[ばめん] 次第[しだい] で 意味[いみ] が 変[か]わる 。|To someone you've just met, it's "I hope we'll get on". In a work email, it's "I'm counting on you". The meaning depends on the situation.
+共通[きょうつう] して いる の は 、 「 この 先[さき] も 関係[かんけい] が 続[つづ]く 」 と いう 前提[ぜんてい] だ 。|What they share is the assumption that the relationship will go on.
+
+ある 翻訳者[ほんやくしゃ] は 、 映画[えいが] の 別[わか]れ の 場面[ばめん] で 、 この 言葉[ことば] を あえて 訳[やく]さなかった と いう 。|One translator says that in a farewell scene in a film, they deliberately left it untranslated.
+二度[にど] と 会[あ]えない と 知[し]りながら 、 「 よろしく 」 と 頭[あたま] を 下[さ]げる 。 その 沈黙[ちんもく] を 、 言葉[ことば] で 埋[う]めたくなかった の だ 。|A character bows and says yoroshiku, knowing they'll never meet again. The translator didn't want to fill that silence with words.
+
+訳[やく]せない 言葉[ことば] に 出会[であ]った とき こそ 、 その 国[くに] の 考[かんが]え方[かた] に 触[ふ]れる 機会[きかい] だ 。|When you meet a word you can't translate, that's your chance to touch the way a country thinks.
+辞書[じしょ] を 閉[と]じて 、 使[つか]われる 場面[ばめん] を 集[あつ]めて みる こと を お勧[すす]め したい 。|My advice is to close the dictionary and collect the moments when it's used.
+?2 なぜ 訳[やく]す の が 難[むずか]しい の です か 。 | 何[なに] を 頼[たの]む か 言[い]って いない から | とても 長[なが]い 言葉[ことば] だ から | 古[ふる]い 漢字[かんじ] を 使[つか]う から
+?4 いつも 共通[きょうつう] して いる の は 何[なん] です か 。 | 関係[かんけい] が 続[つづ]く と いう 考[かんが]え | 相手[あいて] が 偉[えら]い と いう こと | 仕事[しごと] の 話[はなし] だ と いう こと
+?8 筆者[ひっしゃ] は 、 どう やって 言葉[ことば] を 学[まな]ぶ こと を 勧[すす]めて います か 。 | 使[つか]われる 場面[ばめん] を 集[あつ]める | 辞書[じしょ] を 覚[おぼ]える | 英語[えいご] に 直[なお]す
+* あなた の 国[くに] の 言葉[ことば] で 、 訳[やく]しにくい もの は あります か 。|Is there a word in your language that's hard to translate?
++ あります 。 天気[てんき] や 気分[きぶん] を 表[あらわ]す 言葉[ことば] が 多[おお]い です 。|There is. Lots of them are about the weather or moods.
++ 冗談[じょうだん] は 、 訳[やく]す と 面白[おもしろ]く なくなります 。|Jokes stop being funny when you translate them.
++ すぐ に は 思[おも]いつきません が 、 考[かんが]えて みます 。|I can't think of one right away, but I'll give it some thought.

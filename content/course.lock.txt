@@ -2065,8 +2065,19 @@ p:TK:行けたら行く	1	TK/Making plans
 p:TK:買っとくね	1	TK/Shrinking words
 p:TK:食べちゃった	1	TK/Shrinking words
 p:TK:飲み行かない	1	TK/Making plans
+s:a-clinic	1
+s:a-copy	1
 s:a-densha	1
+s:a-friends	1
+s:a-hall	1
+s:a-koban	1
 s:a-konbini	1
+s:a-manners	1
+s:a-maps	1
+s:a-neighbours	1
+s:a-office	1
+s:a-post	1
+s:a-shokudo	1
 s:a-supa	1
 s:m-aji	1
 s:m-ame	1

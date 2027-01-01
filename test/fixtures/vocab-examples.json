@@ -1,0 +1,9 @@
+{
+  "about": "Two words in the shape the course files give them: examples uses the same markup as grammar examples, with {} around the taught word, and note is one plain sentence.",
+  "items": [
+    { "id": "v:fix-umbrella", "kind": "vocab", "level": "N5", "word": "傘", "kana": "かさ", "en": "umbrella", "pos": "n", "note": "Any umbrella, for rain or sun.",
+      "examples": [{ "jp": "雨[あめ] です から 、 {傘[かさ]} を 持[も]って いきます 。", "en": "It's raining, so I'll take an umbrella." }, { "jp": "{傘[かさ]} を 忘[わす]れました 。", "en": "I forgot my umbrella." }] },
+    { "id": "v:fix-wake", "kind": "vocab", "level": "N5", "word": "起きる", "kana": "おきる", "en": "to get up", "pos": "v1",
+      "examples": [{ "jp": "毎朝[まいあさ] 六時[ろくじ] に {起[お]きて います} 。", "en": "I get up at six every morning." }] }
+  ]
+}

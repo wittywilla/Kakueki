@@ -1,0 +1,572 @@
+// Conversations at stops, N5. The format is explained in docs/CONTENT.md.
+@ n5-hello | N5/First words | はじめまして | Nice to meet you | introduce yourself to someone new | park-room
+佐藤> こんにちは 。 はじめまして 。 佐藤[さとう] です 。|Hello. Nice to meet you. I'm Satō.
+ミケ> はじめまして 。 ミケ です 。|Nice to meet you. I'm Mike.
+- ミケさん です 。|I'm Mr Mike.|さん is for other people, never for yourself.
+- ありがとう 。|Thank you.|Satō has just told you their name, so now it's your turn.
+佐藤> ミケさん は 学生[がくせい] です か 。|Are you a student, Mike?
+ミケ> はい 、 学生[がくせい] です 。|Yes, I am.
+- はい 、 先生[せんせい] です 。|Yes, I'm a teacher.|はい agrees that you're a student, so the rest has to match.
+- いいえ 、 学生[がくせい] です 。|No, I'm a student.|いいえ would mean you aren't one.
+佐藤> そう です か 。 私[わたし] は 会社員[かいしゃいん] です 。 よろしく お願[ねが]いします 。|I see. I work for a company. It's good to meet you.
+ミケ> よろしく お願[ねが]いします 。|It's good to meet you, too.
+- すみません 。|Excuse me.|Give the same friendly phrase back.
+- こんにちは 。|Hello.|You've already said hello. This phrase closes an introduction.
+? What does Satō do? | Works for a company | Studies | Teaches
+= To someone your own age | ミケ です 。 よろしく ね 。 | I'm Mike. Nice to meet you!
+= At work | ミケ と 申[もう]します 。 よろしく お願[ねが]いいたします 。 | My name is Mike. I look forward to working with you.
+@ n5-whose | N5/This and that | これは なんですか | What's this? | ask what something is and say what's yours | home-room
+メイ> それ は 何[なん] です か 。|What's that?
+ミケ> これ は 辞書[じしょ] です 。|This is a dictionary.
+- それ は 辞書[じしょ] です 。|That's a dictionary.|It's in your own hands, so use これ.
+- 辞書[じしょ] は 何[なん] です か 。|What's a dictionary?|Mei asked you. Answer with です.
+メイ> あれ も 辞書[じしょ] です か 。|Is that one over there a dictionary, too?
+ミケ> いいえ 、 あれ は 雑誌[ざっし] です 。|No, that's a magazine.
+- はい 、 あれ は 雑誌[ざっし] です 。|Yes, that's a magazine.|It isn't a dictionary, so start with いいえ.
+- いいえ 、 これ は 雑誌[ざっし] です 。|No, this is a magazine.|It's far from both of you, so it stays あれ.
+メイ> この 傘[かさ] は 誰[だれ] の です か 。|Whose umbrella is this?
+ミケ> あ 、 それ は 私[わたし] の です 。|Oh, that one's mine.
+- あ 、 それ は 私[わたし] です 。|Oh, that's me.|Without の, you'd be the umbrella.
+- あ 、 それ は 時計[とけい] です 。|Oh, that's a clock.|Mei asked whose it is, not what it is.
+? What's over there? | A magazine | A dictionary | An umbrella
+= To a friend | それ 、 何[なに] ？ | What's that?
+= To a shop assistant | すみません 、 それ は 何[なん] です か 。 | Excuse me, what's that?
+@ n5-stamps | N5/Numbers | いくらですか | How much is it? | ask a price and say how many you want | post-room
+郵便局員> こんにちは 。|Hello.
+ミケ> すみません 、 これ は いくら です か 。|Excuse me, how much is this?
+- すみません 、 これ は いくつ です か 。|Excuse me, how many is this?|いくつ counts things. For a price, it's いくら.
+- すみません 、 これ は 誰[だれ] です か 。|Excuse me, who is this?|誰 is for people.
+郵便局員> 一[ひと]つ 百円[ひゃくえん] です 。|They're 100 yen each.
+ミケ> じゃあ 、 三[みっ]つ お願[ねが]いします 。|Three, please, then.
+- じゃあ 、 三人[さんにん] お願[ねが]いします 。|Three people, please, then.|三人 counts people. Small things can be counted with 三つ.
+- じゃあ 、 百[ひゃく] お願[ねが]いします 。|A hundred, please, then.|100 was the price, not how many you need!
+郵便局員> はい 、 三百円[さんびゃくえん] です 。|Right, that's 300 yen.
+ミケ> はい 、 千円[せんえん] で お願[ねが]いします 。|Here, out of 1,000, please.
+- はい 、 一人[ひとり] で お願[ねが]いします 。|Here, by myself, please.|Say how much you're handing over.
+- いいえ 、 三百円[さんびゃくえん] です 。|No, it's 300 yen.|That's what the clerk just said. Time to pay.
+? How much does Mike pay in all? | 300 yen | 100 yen | 1,000 yen
+@ n5-toilet | N5/Places | トイレは どこですか | Where are the toilets? | ask where something is and understand the answer | station-gate
+ミケ> すみません 、 トイレ は どこ です か 。|Excuse me, where are the toilets?
+- すみません 、 トイレ は 何[なん] です か 。|Excuse me, what's a toilet?|To ask about a place, use どこ.
+- すみません 、 トイレ は いくら です か 。|Excuse me, how much is the toilet?|They're free! Ask どこ.
+駅員> トイレ は あそこ です 。 銀行[ぎんこう] の 隣[となり] です 。|They're over there, next to the bank.
+ミケ> 銀行[ぎんこう] の 隣[となり] です ね 。|Next to the bank, right?
+- 図書館[としょかん] の 隣[となり] です ね 。|Next to the library, right?|The station staff said 銀行, the bank.
+- 銀行[ぎんこう] です か 。 いいえ 。|The bank? No.|Repeating what you heard, with ね, is how you check it.
+駅員> はい 、 そう です 。|Yes, that's right.
+ミケ> ありがとうございます 。|Thank you.
+- お願[ねが]いします 。|Please.|They've already helped, so now it's time for thanks.
+- はじめまして 。|Nice to meet you.|That's for introductions.
+? Where are the toilets? | Next to the bank | In front of the bank | Next to the library
+= To a friend | トイレ 、 どこ ？ | Where's the loo?
+= To staff in a nice hotel | お手洗[てあら]い は どちら です か 。 | Could you tell me where the toilets are?
+@ n5-room | N5/At home | わたしの へや | My room | describe your home | home-room
+メイ> ミケさん の 家[いえ] は 大[おお]きい です か 。|Is your home big, Mike?
+ミケ> いいえ 、 小[ちい]さい アパート です 。|No, it's a small flat.
+- はい 、 小[ちい]さい アパート です 。|Yes, it's a small flat.|Small isn't big, so the answer is いいえ.
+- いいえ 、 小[ちい]さい 花瓶[かびん] です 。|No, it's a small vase.|Cats fit into many things, but nobody lives in a 花瓶.
+メイ> 部屋[へや] に 何[なに] が あります か 。|What's in your room?
+ミケ> ベッド と 本棚[ほんだな] が あります 。|A bed and a bookcase.
+- ベッド と 本棚[ほんだな] が います 。|There live a bed and a bookcase.|います is for people and animals. Furniture takes あります.
+- ベッド は 本棚[ほんだな] です 。|The bed is a bookcase.|と joins things in a list.
+メイ> テレビ も あります か 。|Is there a TV, too?
+ミケ> いいえ 、 テレビ は ありません 。|No, there isn't a TV.
+- いいえ 、 テレビ も あります 。|No, there's a TV, too.|After いいえ comes ありません.
+- はい 、 テレビ は ありません 。|Yes, there isn't a TV.|A plain "no" here is いいえ.
+? What does Mike NOT have? | A TV | A bed | A bookcase
+@ n5-cat | N5/Where things are | ねこは どこ？ | Where's the cat? | say where things are | home-room
+お母さん> 猫[ねこ] が いません 。 どこ です か 。|The cat's gone. Where is she?
+ミケ> 机[つくえ] の 下[した] に いません か 。|Isn't she under the desk?
+- 机[つくえ] の 下[した] に ありません か 。|Isn't it under the desk?|A cat is alive, so it's います and いません.
+- 下[した] の 机[つくえ] に いません か 。|Isn't she at the desk below?|The place word comes last: 机 の 下, "the desk's underneath".
+お母さん> 机[つくえ] の 下[した] … いいえ 、 いません 。|Under the desk… No, she isn't there.
+ミケ> あ 、 いました ！ 箱[はこ] の 中[なか] です 。|Oh, there she is! In the box.
+- あ 、 いました ！ 箱[はこ] の 東[ひがし] です 。|Oh, there she is! East of the box.|東 is a compass direction. Inside is 中.
+- あ 、 いました ！ 駅[えき] の 前[まえ] です 。|Oh, there she is! In front of the station.|You're still at home.
+お母さん> 本当[ほんとう] ！ 箱[はこ] は 本棚[ほんだな] の 横[よこ] です ね 。|So she is! The box beside the bookcase.
+ミケ> はい 、 本棚[ほんだな] と ベッド の 間[あいだ] です 。|Yes, between the bookcase and the bed.
+- はい 、 本棚[ほんだな] の ベッド の 間[あいだ] です 。|Yes, between the bookcase's bed.|"Between A and B" is A と B の 間.
+- はい 、 本棚[ほんだな] の 上[うえ] です 。|Yes, on top of the bookcase.|横 is beside it, not on top.
+? Where's the cat? | In a box | Under the desk | On the bed
+@ n5-time | N5/Time | いま なんじ？ | What time is it? | ask the time and agree when to meet | park-room
+ミケ> 今[いま] 、 何時[なんじ] です か 。|What time is it now?
+- 今[いま] 、 いくつ です か 。|How many is it now?|The time is 何時.
+- 今[いま] 、 いつ です か 。|When is it now?|いつ asks for a day or a moment. For the clock, it's 何時.
+ハル> 午後[ごご] 三時[さんじ] です 。|It's three in the afternoon.
+ミケ> 映画[えいが] は 何時[なんじ] から です か 。|What time does the film start?
+- 映画[えいが] は 何時[なんじ] まで です か 。|What time does the film finish?|まで is the end. The start is から.
+- 映画[えいが] は どこ から です か 。|Where does the film start from?|You want the time, so 何時.
+ハル> 四時半[よじはん] から です よ 。|From half past four.
+ミケ> じゃあ 、 四時[よじ] に 駅[えき] で ね 。|See you at the station at four, then.
+- じゃあ 、 四時[よじ] で 駅[えき] に ね 。|See you with four to the station, then.|The time takes に, and the place where you meet takes で.
+- じゃあ 、 五時[ごじ] に 駅[えき] で ね 。|See you at the station at five, then.|By five, the film will have started.
+? When does the film start? | Half past four | Three o'clock | Four o'clock
+@ n5-birthday | N5/Calendar | たんじょうびは いつ？ | When's your birthday? | talk about birthdays and days off | park-room
+メイ> ミケさん 、 誕生日[たんじょうび] は いつ です か 。|When's your birthday, Mike?
+ミケ> 来週[らいしゅう] の 土曜日[どようび] です 。|Saturday of next week.
+- 先週[せんしゅう] の 誕生日[たんじょうび] です 。|Last week's birthday.|Say which day it is.
+- 毎週[まいしゅう] の 土曜日[どようび] です 。|Every Saturday.|One birthday a week? We can dream.
+メイ> わあ 、 おめでとうございます ！ 土曜日[どようび] は 休[やす]み です か 。|Oh, happy birthday! Do you have Saturday off?
+ミケ> はい 、 休[やす]み です 。|Yes, I'm off.
+- いいえ 、 休[やす]み です 。|No, I'm off.|If you're off, it's はい.
+- はい 、 会社[かいしゃ] に 行[い]きます 。|Yes, I'm going to the office.|Going to work isn't a day off.
+メイ> じゃあ 、 一緒[いっしょ] に ケーキ を 食[た]べません か 。|Then shall we have some cake together?
+ミケ> いい です ね 。 食[た]べましょう 。|That sounds nice. Let's.
+- いいえ 、 食[た]べません か 。|No, shall we not?|ません か invites someone. To say yes, use ましょう.
+- いい です ね 。 食[た]べました 。|That sounds nice. I ate it.|It hasn't happened yet.
+? When is Mike's birthday? | Saturday of next week | This Sunday | Last Saturday
+= To a friend | 誕生日[たんじょうび] 、 いつ ？ | When's your birthday?
+= To someone senior | お誕生日[たんじょうび] は いつ です か 。 | May I ask when your birthday is?
+@ n5-everyday | N5/Every day | なんじに おきますか | What time do you get up? | talk about your daily routine | office-room
+鈴木> ミケさん は 毎日[まいにち] 何時[なんじ] に 起[お]きます か 。|What time do you get up every day, Mike?
+ミケ> 六時[ろくじ] に 起[お]きます 。|I get up at six.
+- 六時[ろくじ] に 寝[ね]ます 。|I go to bed at six.|寝ます is to go to bed.
+- 六時[ろくじ] を 起[お]きます 。|I get six o'clock up.|Clock times take に.
+鈴木> 早[はや]い です ね 。 朝[あさ] 、 何[なに] を します か 。|That's early. What do you do in the morning?
+ミケ> シャワー を 浴[あ]びて 、 散歩[さんぽ] を します 。|I have a shower and go for a walk.
+- シャワー を 食[た]べて 、 散歩[さんぽ] を します 。|I eat a shower and go for a walk.|A shower goes with 浴びる.
+- シャワー を 浴[あ]びます 、 散歩[さんぽ] を します て 。|I shower, I walk and.|The て form goes on the first action and joins it to the next.
+鈴木> 元気[げんき] です ね 。 私[わたし] は 毎朝[まいあさ] 七時半[しちじはん] まで 寝[ね]ます 。|You're full of energy! I sleep until half past seven every morning.
+ミケ> それ も いい です ね 。|That sounds nice, too.
+- それ は 机[つくえ] です ね 。|That's a desk, isn't it?|Say something kind about Suzuki's lie-in.
+- いただきます 。|(said before a meal)|There's nothing to eat here.
+? What does Mike do after a shower? | Goes for a walk | Has breakfast | Goes back to bed
+@ n5-breakfast | N5/Food and drink | あさごはん | Breakfast | say what you eat and offer someone a drink | home-room
+ハル> おはよう 。 朝[あさ]ご飯[はん] は 何[なに] を 食[た]べます か 。|Morning. What do you have for breakfast?
+ミケ> パン と 卵[たまご] を 食[た]べます 。|I have bread and eggs.
+- パン と 卵[たまご] を 飲[の]みます 。|I drink bread and eggs.|You drink with 飲みます and eat with 食べます.
+- パン と 卵[たまご] が 食[た]べます 。|Bread and eggs do the eating.|What you eat is marked with を.
+ハル> いい です ね 。 コーヒー も 飲[の]みます か 。|Nice. Do you drink coffee, too?
+ミケ> いいえ 、 コーヒー は 飲[の]みません 。 紅茶[こうちゃ] を 飲[の]みます 。|No, I don't drink coffee. I have tea.
+- いいえ 、 コーヒー は 飲[の]みます 。|No, I do drink coffee.|After いいえ you need 飲みません.
+- はい 、 紅茶[こうちゃ] を 飲[の]みます 。|Yes, I drink tea.|Haru asked about coffee.
+ハル> 紅茶[こうちゃ] は あります よ 。|We've got tea.
+ミケ> じゃあ 、 紅茶[こうちゃ] を ください 。|I'll have tea, then, please.
+- じゃあ 、 紅茶[こうちゃ] を 飲[の]んで ください 。|Please drink some tea, then.|That tells Haru to drink it. To ask for it, use を ください.
+- じゃあ 、 紅茶[こうちゃ] は いくら です か 。|How much is the tea, then?|You're at a friend's home, not in a café.
+? What will Mike drink? | Tea | Coffee | Milk
+= To a friend | 紅茶[こうちゃ] 、 ちょうだい 。 | Can I have some tea?
+= In a café | 紅茶[こうちゃ] を お願[ねが]いします 。 | I'd like tea, please.
+@ n5-curry | N5/At the table | からいですか | Is it spicy? | ask how food tastes | diner-room
+店主> いらっしゃいませ 。 ご注文[ちゅうもん] は ？|Welcome. What can I get you?
+ミケ> この カレー は 辛[から]い です か 。|Is this curry spicy?
+- この カレー は 甘[あま]い を ください 。|This curry, a sweet please.|To ask how something is, end with です か.
+- この カレー は 誰[だれ] です か 。|Who is this curry?|誰 is for people.
+店主> いいえ 、 あまり 辛[から]くない です よ 。 でも 、 とても 熱[あつ]い です 。|No, not very. It is very hot, though.
+ミケ> じゃあ 、 カレー を 一[ひと]つ お願[ねが]いします 。|One curry, then, please.
+- じゃあ 、 カレー が 一人[ひとり] お願[ねが]いします 。|One curry person, then, please.|一人 is one person. One dish is 一つ.
+- じゃあ 、 カレー は 熱[あつ]くて 、 いいえ 。|The curry's hot, then, so no.|That sounds very blunt. To turn it down, you'd say すみません first.
+店主> はい 。 スプーン は そこ に あります 。|Right. The spoons are just there.
+ミケ> いただきます 。 … あ 、 おいしい です ！|(before eating) Oh, it's delicious!
+- ごちそうさま 。 … あ 、 おいしい です ！|(after eating) Oh, it's delicious!|ごちそうさま is for when you've finished.
+- いってきます 。 … あ 、 おいしい です ！|(leaving home) Oh, it's delicious!|You say いってきます on your way out of the house.
+? What does the owner warn about? | The curry is very hot to touch | The curry is very spicy | There are no spoons
+= To a friend | これ 、 辛[から]い ？ | Is this spicy?
+= Praising a friend's cooking | おいしい ！ これ 、 好[す]き 。 | Delicious! I like this.
+@ n5-wallet | N5/Shopping | もっと おおきいのは？ | Do you have a bigger one? | look around a shop and ask to see something | konbini-till
+店員> いらっしゃいませ 。|Welcome.
+ミケ> すみません 、 あの 財布[さいふ] を 見[み]せて ください 。|Excuse me, could you show me that wallet?
+- すみません 、 あの 財布[さいふ] を 見[み]て ください 。|Excuse me, please look at that wallet.|見る is to look. 見せる is to show.
+- すみません 、 あの 財布[さいふ] を 売[う]って も いい です か 。|Excuse me, may I sell that wallet?|売る is to sell. You're here to buy.
+店員> はい 、 どうぞ 。|Of course, here you are.
+ミケ> もっと 大[おお]きい の は あります か 。|Do you have a bigger one?
+- もっと 大[おお]きい を あります か 。|Do you have a bigger?|大きい needs の after it to mean "a big one".
+- 全部[ぜんぶ] 大[おお]きい です か 。|Are they all big?|もっと asks for more: bigger, cheaper and so on.
+店員> はい 。 この 黒[くろ]い の は 少[すこ]し 大[おお]きい です 。 三千円[さんぜんえん] です 。|Yes. This black one's a little bigger. It's 3,000 yen.
+ミケ> いい です ね 。 これ を ください 。|That's nice. I'll take this one.
+- いい です ね 。 これ を あげます 。|That's nice. I'll give you this.|あげます gives it away.
+- いい です ね 。 それ は 本[ほん] です 。|That's nice. That's a book.|It's a wallet. To buy it, say を ください.
+? Which wallet does Mike buy? | A bigger black one | The first one | A smaller black one
+@ n5-lostbag | N5/Describing things | どんな かばん？ | What's your bag like? | describe something you've lost | koban-room
+お巡りさん> どう しました か 。|What's happened?
+ミケ> かばん を 無[な]くしました 。|I've lost my bag.
+- かばん が 欲[ほ]しい です 。|I want a bag.|That sounds like shopping. 無くしました says you've lost it.
+- かばん を 買[か]いました 。|I bought a bag.|買いました is "bought".
+お巡りさん> どんな かばん です か 。|What's it like?
+ミケ> 小[ちい]さくて 、 軽[かる]い かばん です 。|It's a small, light bag.
+- 小[ちい]さい 、 と 軽[かる]い かばん です 。|It's a small and light bag.|と joins nouns only. Adjectives join with くて.
+- 小[ちい]さくて 、 若[わか]い かばん です 。|It's a small, young bag.|若い is for people. For things, it's 新しい.
+お巡りさん> この 長[なが]い の です か 。|Is it this long one?
+ミケ> いいえ 、 その 丸[まる]い の です ！|No, it's that round one!
+- はい 、 その 丸[まる]い の です ！|Yes, it's that round one!|The officer asked about the long one.
+- いいえ 、 その 長[なが]い の です ！|No, it's that long one!|That's what the officer asked, so it can't follow いいえ.
+? What's Mike's bag like? | Small, light and round | Small, heavy and long | Big, light and round
+@ n5-likes | N5/People and feelings | なにが すき？ | What do you like? | say what you like and invite someone along | park-room
+メイ> ミケさん は 何[なに] が 好[す]き です か 。|What do you like, Mike?
+ミケ> 魚[さかな] が 大好[だいす]き です 。|I love fish.
+- 魚[さかな] を 大好[だいす]き です 。|I love fish.|好き and 大好き take が, not を.
+- 魚[さかな] が 上手[じょうず] です 。|I'm good at fish.|上手 is being good at something.
+メイ> 私[わたし] も です 。 駅前[えきまえ] に 有名[ゆうめい] な 寿司屋[すしや] が あります よ 。|Me, too. There's a famous sushi place by the station.
+ミケ> 日曜日[にちようび] に 食[た]べ に 行[い]きません か 。|Shall we go there to eat on Sunday?
+- 日曜日[にちようび] に 食[た]べ に 行[い]きました か 。|Did you go there to eat on Sunday?|ました is the past. To invite someone, use ません か.
+- 日曜日[にちようび] に 忙[いそが]しい です か 。|Are you busy at Sunday?|That only asks. 行きません か is the invitation.
+メイ> いい です ね 。 でも 、 日曜日[にちようび] は ちょっと … 。|That'd be nice. But Sunday's a bit…
+ミケ> じゃあ 、 土曜日[どようび] は どう です か 。|How about Saturday, then?
+- じゃあ 、 日曜日[にちようび] に 行[い]きましょう 。|Let's go on Sunday, then.|ちょっと… was a gentle "no" to Sunday.
+- じゃあ 、 魚[さかな] は 嫌[きら]い です か 。|Do you hate fish, then?|Mei likes fish. It's the day that doesn't suit.
+? Why does Mei say ちょっと…? | Sunday doesn't suit her | She doesn't like fish | The shop is far away
+= To a friend | 日曜[にちよう] 、 寿司[すし] 食[た]べ に 行[い]かない ？ | Want to go for sushi on Sunday?
+= To a coworker | よかったら 、 日曜日[にちようび] に 食[た]べ に 行[い]きません か 。 | Would you like to go for a meal on Sunday, if you're free?
+@ n5-family | N5/Family | かぞくの しゃしん | A family photo | talk about your family | home-room
+鈴木> この 写真[しゃしん] は ミケさん の ご家族[かぞく] です か 。|Is this a photo of your family?
+ミケ> はい 、 父[ちち] と 母[はは] と 姉[あね] です 。|Yes, it's my father, my mother and my big sister.
+- はい 、 お父[とう]さん と お母[かあ]さん と お姉[ねえ]さん です 。|Yes, it's the father, the mother and the big sister.|Talking to others about your own family, use 父, 母 and 姉.
+- はい 、 父[ちち] は 母[はは] は 姉[あね] です 。|Yes, my father is my mother is my sister.|と joins the people in the list.
+鈴木> お姉[ねえ]さん は 何[なに] を して います か 。|What does your sister do?
+ミケ> 姉[あね] は 大阪[おおさか] で 働[はたら]いて います 。|My sister works in Ōsaka.
+- お姉[ねえ]さん は 大阪[おおさか] で 働[はたら]いて います 。|Your sister works in Ōsaka.|Your own sister is 姉 when you're talking to others.
+- 姉[あね] は 大阪[おおさか] に 働[はたら]いて います 。|My sister works to Ōsaka.|The place where something is done takes で.
+鈴木> この 猫[ねこ] も 家族[かぞく] です か 。|Is this cat part of the family, too?
+ミケ> それ は 私[わたし] です ！|That's me!
+- それ は 犬[いぬ] です ！|That's a dog!|Look again. Whiskers, stripes, a very handsome face…
+- それ は 姉[あね] の です ！|That's my sister's!|の would make it something she owns.
+? What does Mike's sister do? | Works in Ōsaka | Studies in Ōsaka | Works in Tokyo
+= Talking about your own mother | 母[はは] は 元気[げんき] です 。 | My mother's well.
+= Asking about someone else's | お母[かあ]さん は お元気[げんき] です か 。 | Is your mother well?
+@ n5-museum | N5/Getting around | この でんしゃは うえのに いきますか | Does this train go to Ueno? | check you're getting on the right train | station-platform
+ミケ> すみません 、 この 電車[でんしゃ] は 上野[うえの] に 行[い]きます か 。|Excuse me, does this train go to Ueno?
+- すみません 、 この 電車[でんしゃ] は 上野[うえの] を 行[い]きます か 。|Excuse me, does this train go Ueno?|Where you're going takes に.
+- すみません 、 この 電車[でんしゃ] は 上野[うえの] です か 。|Excuse me, is this train Ueno?|That asks whether the train is Ueno. Ask whether it goes there.
+駅員> いいえ 、 これ は 行[い]きません 。 二番線[にばんせん] の 電車[でんしゃ] に 乗[の]って ください 。|No, this one doesn't. Please take the train from platform 2.
+ミケ> 二番線[にばんせん] です ね 。 上野[うえの] まで 遠[とお]い です か 。|Platform 2. Is it far to Ueno?
+- 二番線[にばんせん] です ね 。 上野[うえの] から 遅[おそ]い です か 。|Platform 2. Is it slow from Ueno?|遠い is far, and まで is "as far as".
+- 三番線[さんばんせん] です ね 。 上野[うえの] まで 遠[とお]い です か 。|Platform 3. Is it far to Ueno?|It was 二番線, platform 2.
+駅員> いいえ 、 近[ちか]い です よ 。 三[みっ]つ目[め] の 駅[えき] で 降[お]りて ください 。|No, it's close. Get off at the third station.
+ミケ> 三[みっ]つ目[め] です ね 。 ありがとうございました 。|The third one. Thank you very much.
+- 三[みっ]つ です ね 。 お願[ねが]いしました 。|Three. I asked you.|目 makes it "third", and thanks is ありがとうございました.
+- 三番[さんばん] です ね 。 ごめんなさい 。|Number 3. I'm sorry.|There's nothing to be sorry for. Say thank you.
+? What should Mike do? | Go to platform 2 and get off at the third stop | Go to platform 3 and get off at the second stop | Stay on this platform
+@ n5-class | N5/In class | もういちど おねがいします | Once more, please | get help when you don't understand | office-room
+先生> では 、 この 漢字[かんじ] を 読[よ]んで ください 。|Now, please read this kanji.
+ミケ> すみません 、 分[わ]かりません 。 どう 読[よ]みます か 。|Sorry, I don't know. How do you read it?
+- すみません 、 知[し]って います 。 どう 読[よ]みます か 。|Sorry, I know it. How do you read it?|知っています means that you do know.
+- すみません 、 分[わ]かりません 。 誰[だれ] が 読[よ]みます か 。|Sorry, I don't know. Who reads it?|"How" is どう.
+先生> 「 えき 」 と 読[よ]みます 。|You read it "eki".
+ミケ> すみません 、 もう 一度[いちど] お願[ねが]いします 。|Sorry, once more, please.
+- すみません 、 もっと お願[ねが]いします 。|Sorry, more, please.|もっと asks for a bigger amount. "One more time" is もう 一度.
+- すみません 、 もう いい です 。|Sorry, that's enough.|もう いい です stops the lesson, and sounds annoyed.
+先生> え 、 き 。 意味[いみ] は 分[わ]かります か 。|E, ki. Do you know what it means?
+ミケ> はい 、 分[わ]かりました 。 電車[でんしゃ] の 駅[えき] です ね 。|Yes, I've got it. A train station, isn't it?
+- はい 、 分[わ]かりません 。 電車[でんしゃ] の 駅[えき] です ね 。|Yes, I don't know. A train station, isn't it?|はい goes with 分かりました, "now I understand".
+- はい 、 忘[わす]れました 。 電車[でんしゃ] の 駅[えき] です ね 。|Yes, I've forgotten. A train station, isn't it?|You remember very well!
+? What did the kanji mean? | Station | Train | School
+= To a friend | ごめん 、 もう 一回[いっかい] 言[い]って 。 | Sorry, say that again?
+= To a client or boss | 申[もう]し訳[わけ] ありません 、 もう 一度[いちど] お願[ねが]いできます か 。 | I'm very sorry, could you say that once more?
+@ n5-doctor | N5/Body and health | どこが いたいですか | Where does it hurt? | tell a doctor what's wrong | clinic-room
+& 先生 | Doctor
+先生> どう しました か 。|What seems to be the problem?
+ミケ> 昨日[きのう] から お腹[なか] が 痛[いた]い です 。|My stomach's been hurting since yesterday.
+- 昨日[きのう] まで お腹[なか] が 痛[いた]い です 。|My stomach hurts until yesterday.|から is "since". まで would mean it's over.
+- 昨日[きのう] から お腹[なか] を 痛[いた]い です 。|My stomach's been hurting since yesterday.|The part that hurts takes が.
+先生> 昨日[きのう] 、 何[なに] を 食[た]べました か 。|What did you eat yesterday?
+ミケ> 魚[さかな] を 十匹[じゅっぴき] 食[た]べました 。|I ate ten fish.
+- 魚[さかな] を 十匹[じゅっぴき] 食[た]べます 。|I'm going to eat ten fish.|Yesterday is over, so ました.
+- 魚[さかな] が 十人[じゅうにん] いました 。|There were ten fish people.|人 counts people. Small animals are 匹.
+先生> それ は 多[おお]い です ね 。 今日[きょう] は この 薬[くすり] を 飲[の]んで 、 早[はや]く 寝[ね]て ください 。|That's a lot. Take this medicine today and go to bed early.
+ミケ> 分[わ]かりました 。 ありがとうございます 。|I will. Thank you.
+- 分[わ]かりません 。 ありがとうございます 。|I don't understand. Thank you.|The doctor was clear, so 分かりました.
+- いただきます 。 ありがとうございます 。|(before eating) Thank you.|It's medicine, not lunch.
+? Why does Mike's stomach hurt? | Too much fish | Something cold | A cold
+@ n5-hat | N5/Clothes and colours | あの あかい ぼうし | That red hat | pick someone out of a crowd | street-room
+ハル> メイさん は どこ です か 。|Where's Mei?
+ミケ> あそこ です 。 赤[あか]い 帽子[ぼうし] を かぶって います 。|Over there. She's wearing a red hat.
+- あそこ です 。 赤[あか]い 帽子[ぼうし] を 着[き]て います 。|Over there. She's wearing a red hat.|着る is for the body. Hats go with かぶる.
+- あそこ です 。 赤[あか]い 帽子[ぼうし] を 脱[ぬ]いで います 。|Over there. She's taking off a red hat.|脱ぐ is to take off.
+ハル> 白[しろ]い セーター の 人[ひと] です か 。|The person in the white jumper?
+ミケ> いいえ 、 黒[くろ]い コート を 着[き]て います 。|No, she's wearing a black coat.
+- いいえ 、 黒[くろ]い コート を 履[は]いて います 。|No, she's wearing a black coat.|履く is for shoes, socks and trousers. A coat goes with 着る.
+- いいえ 、 白[しろ]い セーター を 着[き]て います 。|No, she's wearing a white jumper.|That's what Haru said, so it would be はい.
+ハル> あ 、 いました ！ 眼鏡[めがね] を かけて います ね 。|Oh, there she is! She's wearing glasses.
+ミケ> はい 。 メイさん ！ こっち です ！|Yes. Mei! Over here!
+- はい 。 メイさん ！ どっち です ！|Yes. Mei! Which way!|どっち is a question. "This way" is こっち.
+- はい 。 メイさん ！ さようなら ！|Yes. Mei! Goodbye!|You've only just found her.
+? What's Mei wearing? | A red hat and a black coat | A black hat and a red coat | A red hat and a white jumper
+@ n5-weather | N5/Weather and nature | あしたの てんき | Tomorrow's weather | talk about the weather and plan around it | park-room
+隣の人> 今日[きょう] は 寒[さむ]い です ね 。|It's cold today, isn't it?
+ミケ> そう です ね 。 風[かぜ] も 強[つよ]い です ね 。|It is. The wind's strong, too.
+- そう です か 。 暑[あつ]い です 。|Is it? I'm hot.|Small talk about the weather is about agreeing. そう です ね does that.
+- そう です ね 。 風[かぜ] も 高[たか]い です ね 。|It is. The wind's high, too.|Wind is 強い, strong.
+隣の人> 明日[あした] は 雪[ゆき] が 降[ふ]る でしょう ね 。|It'll probably snow tomorrow.
+ミケ> 雪[ゆき] です か 。 じゃあ 、 明日[あした] は 家[いえ] に います 。|Snow? I'll stay at home tomorrow, then.
+- 雪[ゆき] です か 。 じゃあ 、 明日[あした] は 家[いえ] に あります 。|Snow? I'll be placed at home tomorrow, then.|You're alive, so います.
+- 雪[ゆき] です か 。 じゃあ 、 昨日[きのう] は 家[いえ] に います 。|Snow? I'll stay at home yesterday, then.|昨日 has already gone.
+隣の人> そう です ね 。 温[あたた]かい お茶[ちゃ] が いい です よ 。|Good idea. A warm cup of tea is just the thing.
+ミケ> はい 。 では 、 また 。|Yes. Well, see you.
+- はい 。 では 、 まだ 。|Yes. Well, not yet.|まだ is "not yet". また is "again".
+- はい 。 はじめまして 。|Yes. Nice to meet you.|You're neighbours already.
+? What will Mike do tomorrow? | Stay at home | Play in the snow | Go out for tea
+= To a friend | 寒[さむ]い ね 。 | Cold, isn't it?
+= To a neighbour or your boss | 今日[きょう] は 寒[さむ]い です ね 。 | It's cold today, isn't it?
+@ n5-hobby | N5/Free time | しゅみは なんですか | What do you do for fun? | talk about what you do in your free time | park-room
+佐藤> 休[やす]み の 日[ひ] は 何[なに] を します か 。|What do you do on your days off?
+ミケ> 山[やま] に 登[のぼ]ります 。 写真[しゃしん] も 撮[と]ります 。|I climb mountains. I take photos, too.
+- 山[やま] に 乗[の]ります 。 写真[しゃしん] も 撮[と]ります 。|I ride mountains. I take photos, too.|乗る is for trains and bikes. Mountains take 登る.
+- 山[やま] に 登[のぼ]ります 。 写真[しゃしん] も 弾[ひ]きます 。|I climb mountains. I play photos, too.|弾く is for pianos and guitars.
+佐藤> いい です ね 。 私[わたし] は ギター を 弾[ひ]きます 。|That's nice. I play the guitar.
+ミケ> すごい です ね 。 いつ 弾[ひ]きます か 。|That's great. When do you play?
+- すごい です ね 。 いつ 泳[およ]ぎます か 。|That's great. When do you swim?|Satō plays the guitar. Ask about that.
+- そう です か 。 私[わたし] は 忙[いそが]しい です 。|I see. I'm busy.|That closes the door. A question keeps the chat going.
+佐藤> 夜[よる] 、 仕事[しごと] の 後[あと] で 弾[ひ]きます 。 今度[こんど] 、 聞[き]き に 来[き]ません か 。|At night, after work. Would you like to come and listen some time?
+ミケ> はい 、 ぜひ 行[い]きたい です 。|Yes, I'd love to.
+- はい 、 ぜひ 来[き]たい です 。|Yes, I'd love to come here.|Going to Satō's place is 行く for you, even though English says "come".
+- はい 、 ぜひ 行[い]きました 。|Yes, I definitely went.|It's still in the future.
+? When does Satō play the guitar? | At night, after work | In the morning, before work | At weekends
+@ n5-window | N5/Useful verbs | まどを あけても いいですか | May I open the window? | ask if you may do something | office-room
+ミケ> すみません 、 窓[まど] を 開[あ]けて も いい です か 。|Excuse me, may I open the window?
+- すみません 、 窓[まど] が 開[あ]いて も いい です か 。|Excuse me, may the window be open?|You're going to do it yourself, so を 開ける.
+- すみません 、 窓[まど] を 開[あ]けて ください か 。|Excuse me, please open the window?|てください tells someone else to do it.
+鈴木> はい 、 どうぞ 。 あ 、 電気[でんき] も つけて ください 。|Yes, go ahead. Oh, and please turn on the light.
+ミケ> はい 、 つけます ね 。|Sure, I'll turn it on.
+- はい 、 消[け]します ね 。|Sure, I'll turn it off.|消す is to turn off.
+- はい 、 開[あ]けます ね 。|Sure, I'll open it.|Lights go with つける.
+鈴木> ありがとうございます 。 この ペン 、 使[つか]います か 。|Thank you. Are you going to use this pen?
+ミケ> はい 、 ちょっと 貸[か]して ください 。|Yes, please lend it to me for a moment.
+- はい 、 ちょっと 借[か]りて ください 。|Yes, please borrow it for a moment.|借りる is to borrow. You want Suzuki to lend it, 貸す.
+- はい 、 ちょっと 返[かえ]して ください 。|Yes, please give it back for a moment.|It's Suzuki's pen, so you can't ask for it back.
+? What does Suzuki ask Mike to do? | Turn on the light | Open the window | Give back a pen
+= To a friend | 窓[まど] 、 開[あ]けて いい ？ | OK if I open the window?
+= To your boss | 窓[まど] を 開[あ]けて も よろしい です か 。 | Would it be all right if I opened the window?
+@ n5-firsttime | N5/Linking it together | はじめてですか | Is this your first time? | say how often you do something | shrine-room
+おばあさん> よく ここ に 来[き]ます か 。|Do you come here often?
+ミケ> いいえ 、 今日[きょう] 初[はじ]めて 来[き]ました 。|No, today's the first time.
+- いいえ 、 いつも 来[き]ます 。|No, I always come.|いいえ and いつも pull in different directions.
+- いいえ 、 今日[きょう] 全部[ぜんぶ] 来[き]ました 。|No, I came all today.|"For the first time" is 初めて.
+おばあさん> そう です か 。 この 道[みち] を まっすぐ 行[い]って 、 池[いけ] を 見[み]て ください 。 とても きれい です よ 。|I see. Go straight along this path and look at the pond. It's very beautiful.
+ミケ> まっすぐ です ね 。 遠[とお]い です か 。|Straight on, right? Is it far?
+- ゆっくり です ね 。 遠[とお]い です か 。|Slowly, right? Is it far?|まっすぐ is straight on.
+- まっすぐ です ね 。 同[おな]じ です か 。|Straight on, right? Is it the same?|遠い asks about distance.
+おばあさん> いいえ 、 すぐ そこ です 。 私[わたし] も 時々[ときどき] 行[い]きます 。|No, it's just there. I go sometimes, too.
+ミケ> じゃあ 、 一緒[いっしょ] に 行[い]きましょう 。|Let's go together, then.
+- じゃあ 、 一人[ひとり] で 行[い]って ください 。|Please go on your own, then.|That's rather cold. 一緒に is together.
+- じゃあ 、 一緒[いっしょ] に 帰[かえ]りました 。|We went home together, then.|ました is the past, and you haven't seen the pond yet.
+? How often does Mike come here? | This is the first time | Sometimes | Every day
+@ n5-which | N5/This, that and which | どちらが いいですか | Which would you like? | choose between two things | konbini-till
+店員> プレゼント です か 。 こちら と そちら 、 どちら が いい です か 。|Is it a present? Which would you like, this one or that one?
+ミケ> その 青[あお]い の を 見[み]せて ください 。|Please show me that blue one.
+- それ 青[あお]い の を 見[み]せて ください 。|Please show me that blue one.|Before a noun it's その. それ stands alone.
+- どの 青[あお]い の を 見[み]せて ください 。|Please show me which blue one.|どの asks "which?". You've already chosen.
+店員> はい 、 どうぞ 。 どなた の プレゼント です か 。|Here you are. Who is it for?
+ミケ> 友達[ともだち] の です 。 友達[ともだち] は こんな 色[いろ] が 好[す]き です 。|It's for a friend, who likes colours like this.
+- 友達[ともだち] です 。 こんな 色[いろ] が 好[す]き です 。|It's a friend, who likes colours like this.|Without の, you're saying the present is a friend.
+- どなた です 。 こんな 色[いろ] が 好[す]き です 。|It's who, and likes colours like this.|どなた is the polite question word. Say who it is.
+店員> 素敵[すてき] です ね 。 では 、 あちら の レジ で お願[ねが]いします 。|How lovely. Please pay at the till over there.
+ミケ> あちら です ね 。 分[わ]かりました 。|Over there. Right.
+- どちら です ね 。 分[わ]かりました 。|Which way. Right.|どちら is a question. Repeat あちら to show you've understood.
+- あちら です ね 。 分[わ]かりません 。|Over there. I don't understand.|You did understand, so 分かりました.
+? Who is the present for? | A friend | Mike's mother | The shop assistant
+= To a friend | どっち が いい ？ | Which one do you like?
+= To a customer | どちら が よろしい です か 。 | Which would you prefer?
+@ n5-goingout | N5/Greetings for every moment | いってきます | See you later | say the right greeting when you leave, come home and visit | home-room
+お母さん> おはよう 。 朝[あさ]ご飯[はん] です よ 。|Good morning. Breakfast's ready.
+ミケ> おはよう 。 いただきます 。|Good morning. Thank you for the food.
+- おやすみなさい 。 いただきます 。|Good night. Thank you for the food.|おやすみなさい is for bedtime.
+- おはよう 。 ごちそうさま 。|Good morning. That was lovely.|ごちそうさま comes after the meal.
+お母さん> もう 八時[はちじ] です よ 。 学校[がっこう] は ？|It's eight already! What about school?
+ミケ> あ ！ いってきます ！|Oh! I'm off!
+- あ ！ いってらっしゃい ！|Oh! Have a good day!|The person staying at home says that one.
+- あ ！ ただいま ！|Oh! I'm home!|ただいま is for when you come back.
+お母さん> いってらっしゃい 。 車[くるま] に 気[き] を つけて ね 。|Have a good day. Mind the cars.
+アナウンス> その 日[ひ] の 夕方[ゆうがた] 。|That evening.
+ミケ> ただいま 。|I'm home.
+- お帰[かえ]りなさい 。|Welcome back.|The person already at home answers with that.
+- ごめんください 。|Hello, is anyone in?|That's for visiting someone else's home.
+お母さん> お帰[かえ]りなさい 。|Welcome back.
+? What time is it when Mike rushes out? | Eight | Seven | Nine
+= Leaving the office first | お先[さき] に 失礼[しつれい] します 。 | I'm off. (to people still working)
+= Arriving at someone's home | お邪魔[じゃま] します 。 | Thank you for having me.
+@ n5-table | N5/Counting things | なんめいさまですか | How many people? | ask for a table in a restaurant | diner-room
+店員> いらっしゃいませ 。 何名様[なんめいさま] です か 。|Welcome. How many of you are there?
+ミケ> 三人[さんにん] です 。|Three.
+- 三[みっ]つ です 。|Three things.|People are counted with 人.
+- 三千[さんぜん] です 。|Three thousand.|You'd need a bigger restaurant.
+店員> こちら へ どうぞ 。 お子[こ]さん は おいくつ です か 。|This way, please. How old is the child?
+ミケ> 四[よっ]つ です 。 子供[こども] の 椅子[いす] は あります か 。|Four. Is there a child's chair?
+- 四人[よにん] です 。 子供[こども] の 椅子[いす] は あります か 。|Four people. Is there a child's chair?|おいくつ asks someone's age.
+- 四[よっ]つ です 。 子供[こども] の 椅子[いす] は います か 。|Four. Does a child's chair live here?|Chairs take あります.
+店員> はい 、 一[ひと]つ だけ あります 。 どうぞ 。|Yes, we've got just one. Here you are.
+ミケ> ありがとうございます 。 水[みず] を 三[みっ]つ お願[ねが]いします 。|Thank you. Three waters, please.
+- ありがとうございます 。 水[みず] を 三人[さんにん] お願[ねが]いします 。|Thank you. Three people of water, please.|Order things with 三つ.
+- ありがとうございます 。 水[みず] は 三[みっ]つ しか お願[ねが]いします 。|Thank you. Only three waters, please.|しか needs a negative after it.
+? How old is the child? | Four | Three | Nine
+@ n5-tickets | N5/Counters | きっぷを にまい | Two tickets | ask for the right number of things | station-till
+& 店員 | Ticket clerk
+店員> いらっしゃいませ 。 何枚[なんまい] です か 。|Hello. How many?
+ミケ> 大人[おとな] を 二枚[にまい] お願[ねが]いします 。|Two adults, please.
+- 大人[おとな] を 二匹[にひき] お願[ねが]いします 。|Two adults, please.|匹 is for small animals. Tickets are flat, so 枚.
+- 大人[おとな] を 二冊[にさつ] お願[ねが]いします 。|Two adults, please.|冊 is for books.
+店員> はい 、 二枚[にまい] で 千円[せんえん] です 。 動物園[どうぶつえん] は 初[はじ]めて です か 。|That's 1,000 yen for two. Is it your first time at the zoo?
+ミケ> いいえ 、 一年[いちねん] に 三回[さんかい] ぐらい 来[き]ます 。|No, I come about three times a year.
+- いいえ 、 一年[いちねん] で 三階[さんがい] ぐらい 来[き]ます 。|No, I come about the third floor in a year.|階 is a floor. Times are 回, and "per year" is 一年 に.
+- いいえ 、 一年[いちねん] に 三歳[さんさい] ぐらい 来[き]ます 。|No, I come about three years old a year.|歳 is for ages.
+店員> ありがとうございます 。 猫[ねこ] は 一階[いっかい] です 。 子猫[こねこ] が 五匹[ごひき] います よ 。|Thank you! The cats are on the ground floor. There are five kittens.
+ミケ> 五匹[ごひき] も ！ 早[はや]く 見[み]たい です 。|Five! I can't wait to see them.
+- 五冊[ごさつ] も ！ 早[はや]く 見[み]たい です 。|Five volumes! I can't wait to see them.|Kittens are 匹.
+- 五匹[ごひき] も ！ 早[はや]く 見[み]ました 。|Five! I saw them quickly.|You haven't seen them yet.
+? How many kittens are there? | Five | Three | Two
+@ n5-dates | N5/Days of the month | なんにちが いいですか | Which date suits you? | book a date and check it | clinic-room
+受付> 次[つぎ] の 予約[よやく] は 何日[なんにち] が いい です か 。|Which date would you like for your next appointment?
+ミケ> 四日[よっか] は どう です か 。|How about the fourth?
+- 四[よっ]つ は どう です か 。|How about four things?|四つ counts things. The fourth of the month is 四日, よっか.
+- 四回[よんかい] は どう です か 。|How about four times?|回 counts times.
+受付> すみません 、 四日[よっか] は 休[やす]み です 。 八日[ようか] は どう です か 。|Sorry, we're closed on the fourth. How about the eighth?
+ミケ> 八日[ようか] は 何曜日[なんようび] です か 。|What day of the week is the eighth?
+- 八日[ようか] は 何時[なんじ] です か 。|What time is the eighth?|You want the day of the week, 何曜日.
+- 八日[ようか] は 何歳[なんさい] です か 。|How old is the eighth?|歳 is for ages.
+受付> 水曜日[すいようび] です 。 午前[ごぜん] は 十時[じゅうじ] から です 。|It's a Wednesday. In the morning, we open at ten.
+ミケ> じゃあ 、 八日[ようか] の 十時[じゅうじ] に お願[ねが]いします 。|The eighth at ten, then, please.
+- じゃあ 、 四日[よっか] の 十時[じゅうじ] に お願[ねが]いします 。|The fourth at ten, then, please.|They're closed on the fourth.
+- じゃあ 、 二十日[はつか] の 十時[じゅうじ] に お願[ねが]いします 。|The twentieth at ten, then, please.|二十日, はつか, is the twentieth. The eighth is ようか.
+? When is Mike's appointment? | The eighth at ten | The fourth at ten | The tenth at eight
+@ n5-newyear | N5/Months and holidays | おしょうがつは なにを しますか | What are you doing at New Year? | talk about holiday plans | office-room
+鈴木> もう 十二月[じゅうにがつ] です ね 。 お正月[しょうがつ] は 何[なに] を します か 。|It's December already. What are you doing at New Year?
+ミケ> まだ 決[き]めて いません 。 鈴木[すずき]さん は ？|I haven't decided yet. How about you?
+- もう 決[き]めて いません 。 鈴木[すずき]さん は ？|I'm no longer decided. How about you?|"Not yet" is まだ with ていません.
+- まだ 決[き]めました 。 鈴木[すずき]さん は ？|I still decided. How about you?|まだ goes with the negative here.
+鈴木> 北海道[ほっかいどう] へ 行[い]きます 。 もう 切符[きっぷ] を 買[か]いました 。|I'm going to Hokkaidō. I've already bought the tickets.
+ミケ> いい です ね 。 一月[いちがつ] は 寒[さむ]い でしょう 。|How nice. It must be cold in January.
+- いい です ね 。 八月[はちがつ] は 寒[さむ]い でしょう 。|How nice. It must be cold in August.|New Year is in 一月.
+- いい です ね 。 一[いっ]か月[げつ] は 寒[さむ]い でしょう 。|How nice. One month must be cold.|一か月 is how long. January is 一月.
+鈴木> ええ 、 でも 温[あたた]かい 温泉[おんせん] が あります 。|Yes, but there are warm hot springs.
+ミケ> 楽[たの]しみ です ね 。 よい お年[とし] を 。|You must be looking forward to it. Happy New Year, when it comes.
+- 楽[たの]しみ です ね 。 明[あ]けまして おめでとうございます 。|You must be looking forward to it. Happy New Year!|That one is only said once New Year has arrived. Before then, it's よい お年 を.
+- 楽[たの]しみ です ね 。 お誕生日[たんじょうび] おめでとうございます 。|You must be looking forward to it. Happy birthday!|Wrong celebration.
+? What has Suzuki already done? | Bought tickets | Packed a bag | Booked a hot spring
+= Before New Year, to a friend | よい お年[とし] を ！ | Happy New Year! (see you next year)
+= After New Year, at work | 明[あ]けまして おめでとうございます 。 今年[ことし] も よろしく お願[ねが]いします 。 | Happy New Year. I look forward to working with you again this year.
+@ n5-museumtime | N5/Telling the time | なんじまで あいていますか | How late are you open? | ask about opening times on the phone | home-room
+電話> はい 、 猫[ねこ] 美術館[びじゅつかん] です 。|Hello, the Cat Museum.
+ミケ> すみません 、 今日[きょう] は 何時[なんじ] まで 開[あ]いて います か 。|Excuse me, until what time are you open today?
+- すみません 、 今日[きょう] は 何時間[なんじかん] まで 開[あ]いて います か 。|Excuse me, until how many hours are you open today?|何時間 is how long. A clock time is 何時.
+- すみません 、 今日[きょう] は 何分[なんぷん] 開[あ]いて います か 。|Excuse me, how many minutes are you open today?|You want the closing time: 何時 まで.
+電話> 五時半[ごじはん] まで です 。 でも 、 入[はい]る の は 五時[ごじ] まで です 。|Until half past five. But last entry is at five.
+ミケ> 今[いま] 四時[よじ] です 。 駅[えき] から 何分[なんぷん] ぐらい です か 。|It's four now. About how many minutes is it from the station?
+- 今[いま] 四時[よじ] です 。 駅[えき] から 何時[なんじ] ぐらい です か 。|It's four now. About what o'clock is it from the station?|For a length of time, use 何分.
+- 今[いま] 四時間[よじかん] です 。 駅[えき] から 何分[なんぷん] ぐらい です か 。|It's four hours now. About how many minutes is it from the station?|四時間 is four hours. Four o'clock is 四時.
+電話> 歩[ある]いて 十分[じゅっぷん]=:ten minutes です 。|Ten minutes on foot.
+ミケ> じゃあ 、 急[いそ]いで 行[い]きます 。 ありがとうございました 。|I'll hurry over, then. Thank you.
+- じゃあ 、 六時[ろくじ] に 行[い]きます 。 ありがとうございました 。|I'll come at six, then. Thank you.|They'll be shut by then.
+- じゃあ 、 急[いそ]いで 帰[かえ]ります 。 ありがとうございました 。|I'll hurry home, then. Thank you.|帰る is to go home.
+? What's the latest Mike can go in? | Five o'clock | Half past five | Four o'clock
+@ n5-present | N5/More things to do | てつだって くれますか | Can you help me? | ask for a favour and say what you enjoy | home-room
+メイ> ミケさん 、 料理[りょうり] は できます か 。|Can you cook, Mike?
+ミケ> はい 、 料理[りょうり] を 作[つく]る の が 好[す]き です 。|Yes, I like cooking.
+- はい 、 料理[りょうり] を 作[つく]る が 好[す]き です 。|Yes, I like cook.|A verb needs の before が 好き.
+- はい 、 料理[りょうり] が できません 。|Yes, I can't cook.|はい goes with できます.
+メイ> よかった 。 お皿[さら] を 並[なら]べて くれます か 。|Good. Would you put out the plates for me?
+ミケ> はい 、 いい です よ 。 何枚[なんまい] です か 。|Sure. How many?
+- はい 、 いい です よ 。 何人[なんにん] の お皿[さら] です か 。|Sure. How many people are the plates?|Plates are flat, so count them with 枚.
+- いいえ 、 けっこう です 。 何枚[なんまい] です か 。|No, thank you. How many?|けっこう です turns something down. Mei is asking you for help.
+メイ> 四枚[よんまい] です 。 ハルさん も もうすぐ 来[き]ます 。|Four. Haru's coming soon, too.
+ミケ> じゃあ 、 急[いそ]ぎましょう 。|Let's hurry, then.
+- じゃあ 、 急[いそ]ぎません 。|I won't hurry, then.|ましょう is "let's".
+- じゃあ 、 急[いそ]いで 食[た]べました 。|I ate in a hurry, then.|The cooking isn't even done yet.
+? How many plates do they need? | Four | Three | Two
+= To a friend | ちょっと 手伝[てつだ]って 。 | Give me a hand, will you?
+= To a coworker | すみません 、 ちょっと 手伝[てつだ]って もらえます か 。 | Sorry, could you give me a hand?
+@ n5-quiet | N5/Adjectives and colours | だいじょうぶですか | Are you all right? | show concern and thank someone for their trouble | train-in
+& おばあさん | Passenger
+おばあさん> あら 、 荷物[にもつ] が 多[おお]くて 大変[たいへん] です ね 。|Oh dear, all those bags must be hard work.
+ミケ> いいえ 、 大丈夫[だいじょうぶ] です 。 ありがとうございます 。|No, I'm fine. Thank you.
+- はい 、 うるさい です 。 ありがとうございます 。|Yes, it's noisy. Thank you.|The passenger said 大変, hard work. うるさい is noisy.
+- いいえ 、 危[あぶ]ない です 。 ありがとうございます 。|No, it's dangerous. Thank you.|That would worry anyone. 大丈夫 is "I'm fine".
+おばあさん> その 黒[くろ]い かばん 、 重[おも]そう です ね 。 ここ に 置[お]いて ください 。|That black bag looks heavy. Put it here.
+ミケ> すみません 。 お願[ねが]いします 。|Thank you, that's kind. If you don't mind.
+- すみません 。 結構[けっこう] な です 。|Sorry. It's a fine.|結構 です would turn the offer down.
+- すみません 。 汚[きたな]い です ね 。|Sorry. It's dirty, isn't it?|That's no way to thank someone.
+おばあさん> あら 、 かわいい 猫[ねこ] の 人形[にんぎょう] です ね 。|Oh, what a sweet toy cat.
+ミケ> 友達[ともだち] に もらいました 。|I got it from a friend.
+- 友達[ともだち] に くれました 。|A friend gave it at a friend.|"Got from" is に もらいました. With くれました, the friend takes が.
+- 友達[ともだち] を もらいました 。|I got a friend.|を would make the friend the present.
+? Where did the toy cat come from? | A friend | A shop | The passenger
+@ n5-cafe | N5/At the café | カフェで | At a café | order and pay at a café | diner-room
+店員> いらっしゃいませ 。 お決[き]まり です か 。|Welcome. Are you ready to order?
+ミケ> チーズ ケーキ と 紅茶[こうちゃ] を お願[ねが]いします 。|A cheesecake and a tea, please.
+- チーズ ケーキ と 紅茶[こうちゃ] が 飲[の]みたくない です 。|I don't want to drink cheesecake and tea.|That's the opposite of ordering.
+- チーズ ケーキ と 紅茶[こうちゃ] を あります 。|There is a cheesecake and a tea.|To order, finish with を お願いします or を ください.
+店員> 温[あたた]かい 紅茶[こうちゃ] と 冷[つめ]たい 紅茶[こうちゃ] 、 どちら が いい です か 。|Would you like your tea hot or iced?
+ミケ> 温[あたた]かい の を お願[ねが]いします 。|Hot, please.
+- 温[あたた]かい を お願[ねが]いします 。|Hot, please.|温かい needs の to mean "the hot one".
+- はい 、 お願[ねが]いします 。|Yes, please.|It's an either-or question, so say which.
+店員> 八百円[はっぴゃくえん] です 。 こちら で 食[た]べます か 。|That's 800 yen. Are you eating in?
+ミケ> はい 、 ここ で 食[た]べます 。 カード で いい です か 。|Yes, I'll eat here. Can I pay by card?
+- はい 、 持[も]って 帰[かえ]ります 。 カード で いい です か 。|Yes, I'll take it away. Can I pay by card?|Eating in and taking away can't both be true.
+- はい 、 ここ で 食[た]べます 。 カード を いい です か 。|Yes, I'll eat here. Is the card good?|How you pay takes で.
+店員> はい 、 大丈夫[だいじょうぶ] です 。 少[すこ]し 待[ま]って ください 。|Yes, that's fine. Just a moment, please.
+? What does Mike order? | Cheesecake and hot tea | Cheesecake and iced tea | Chocolate cake and hot coffee
+= To a friend at the table | 何[なに] に する ？ | What are you having?
+= What staff often say | ご注文[ちゅうもん] は お決[き]まり でしょう か 。 | Are you ready to order?
+@ n5-hotel | N5/Things around you | へやの エアコンが… | The air conditioner… | report a problem in a hotel room | home-room
+& 受付 | Hotel reception
+受付> はい 、 受付[うけつけ] です 。|Hello, reception.
+ミケ> すみません 、 部屋[へや] の エアコン が つきません 。|Excuse me, the air conditioner in my room won't come on.
+- すみません 、 部屋[へや] の エアコン を つけません 。|Excuse me, I don't turn on the air conditioner in my room.|It won't come on by itself, so が つきません.
+- すみません 、 部屋[へや] の エアコン が 好[す]き です 。|Excuse me, I like the air conditioner in my room.|Lovely, but it isn't working.
+受付> 申[もう]し訳[わけ] ありません 。 お部屋[へや] は 何番[なんばん] です か 。|I'm very sorry. What's your room number?
+ミケ> 五階[ごかい] の 502号室[ごうしつ] です 。|502, on the fifth floor.
+- 五回[ごかい] の 502号室[ごうしつ] です 。|502, five times.|They sound alike, but a floor is written 階.
+- 五百円[ごひゃくえん] です 。|It's 500 yen.|That's a price.
+受付> すぐ 行[い]きます 。 部屋[へや] は 寒[さむ]い です か 。|I'll be right there. Is the room cold?
+ミケ> はい 、 とても 寒[さむ]い です 。 お願[ねが]いします 。|Yes, it's very cold. Please do.
+- はい 、 とても 冷[つめ]たい です 。 お願[ねが]いします 。|Yes, it's very cold to touch. Please do.|冷たい is for things you touch. Air and weather are 寒い.
+- はい 、 あまり 寒[さむ]い です 。 お願[ねが]いします 。|Yes, it's not very cold. Please do.|あまり needs a negative.
+? What's the problem? | The air conditioner won't come on | The lift has stopped | There's no internet
+@ n5-practice | N5/School and hobbies | ピアノの ひきかた | How to play the piano | explain why, and ask how to do something | home-room
+ハル> どうして 今日[きょう] は サッカー を しない ん です か 。|Why aren't you playing football today?
+ミケ> ピアノ の テスト が ある ん です 。|It's because I've got a piano test.
+- ピアノ の テスト が ある です 。|I've got a piano test.|To give a reason, put ん です after the plain verb.
+- ピアノ の テスト が いる ん です 。|It's because a piano test lives here.|A test isn't alive, so ある.
+ハル> へえ 。 この 曲[きょく] 、 難[むずか]しい です か 。|Oh, really? Is this piece difficult?
+ミケ> はい 、 ここ の 弾[ひ]き方[かた] が 分[わ]かりません 。|Yes, I don't know how to play this part.
+- はい 、 ここ の 弾[ひ]く 方[かた] が 分[わ]かりません 。|Yes, I don't know the playing person here.|"How to" is the ます stem with 方: 弾き方.
+- はい 、 ここ の 食[た]べ方[かた] が 分[わ]かりません 。|Yes, I don't know how to eat this part.|It's a piano.
+ハル> ゆっくり 弾[ひ]いて みて ください 。 … あ 、 上手[じょうず] です よ 。|Try playing it slowly. … Oh, that's good!
+ミケ> ありがとうございます 。 もう 少[すこ]し 練習[れんしゅう] します 。|Thank you. I'll practise a little more.
+- ありがとうございます 。 私[わたし] は 上手[じょうず] です 。|Thank you. I'm talented.|Most people stay modest about praise.
+- ありがとうございます 。 もう 練習[れんしゅう] しました か 。|Thank you. Have you practised yet?|Haru isn't the one with a test.
+? Why isn't Mike playing football? | There's a piano test | It's raining | There's homework to do
+@ n5-from | N5/People and countries | どちらから きましたか | Where are you from? | say where you're from and which languages you speak | park-room
+おばあさん> お国[くに] は どちら です か 。|Which country are you from?
+ミケ> イギリス から 来[き]ました 。|I'm from Britain.
+- イギリス まで 来[き]ました 。|I came as far as Britain.|まで is where you end up. から is where you started.
+- イギリス語[ご] です 。|It's British.|語 makes a language, and you were asked for a country.
+おばあさん> そう です か 。 日本語[にほんご] が 上手[じょうず] です ね 。|I see. Your Japanese is very good.
+ミケ> いいえ 、 まだまだ です 。 毎日[まいにち] 勉強[べんきょう] して います 。|Oh, I've a long way to go. I study every day.
+- はい 、 上手[じょうず] です 。 毎日[まいにち] 勉強[べんきょう] して います 。|Yes, I'm good. I study every day.|It may be true, but まだまだ です is the usual modest reply.
+- いいえ 、 下手[へた] です か 。 毎日[まいにち] 勉強[べんきょう] して います 。|No, is it bad? I study every day.|That turns a compliment into an awkward question.
+おばあさん> 京都[きょうと] へ は もう 行[い]きました か 。|Have you been to Kyōto yet?
+ミケ> いいえ 、 まだ です 。 でも 、 行[い]きたい です 。|No, not yet. But I want to go.
+- いいえ 、 もう です 。 でも 、 行[い]きたい です 。|No, already. But I want to go.|"Not yet" is まだ です.
+- いいえ 、 まだ です 。 でも 、 行[い]きました 。|No, not yet. But I went.|That contradicts itself.
+おばあさん> 春[はる] に 行[い]った ほう が いい です よ 。 とても きれい です 。|You should go in spring. It's very beautiful.
+? When should Mike go to Kyōto? | In spring | In autumn | At New Year
+= To someone your own age | どこ から 来[き]た の ？ | Where are you from?
+= To a guest | どちら から いらっしゃいました か 。 | May I ask where you're from?
+@ n5-directions | N5/Around the block | ほんやは どこですか | Where's the bookshop? | follow directions in the street | street-room
+ミケ> すみません 、 この 近[ちか]く に 本屋[ほんや] は あります か 。|Excuse me, is there a bookshop near here?
+- すみません 、 この 近[ちか]く に 本屋[ほんや] は います か 。|Excuse me, does a bookshop live near here?|Buildings take あります.
+- すみません 、 この 近[ちか]く に 本屋[ほんや] が できます か 。|Excuse me, can you do a bookshop near here?|できます is being able to do something.
+お巡りさん> はい 。 この 道[みち] を まっすぐ 行[い]って 、 二[ふた]つ 目[め] の 角[かど] を 左[ひだり] に 曲[ま]がって ください 。|Yes. Go straight along this road and turn left at the second corner.
+ミケ> 二[ふた]つ 目[め] の 角[かど] を 左[ひだり] です ね 。|Left at the second corner, right?
+- 二[ふた]つ の 角[かど] を 左[ひだり] です ね 。|Left at two corners, right?|目 makes it "second".
+- 二[ふた]つ 目[め] の 角[かど] を 右[みぎ] です ね 。|Right at the second corner, right?|The officer said 左, left.
+お巡りさん> はい 。 花屋[はなや] の 向[む]こう に あります 。 入口[いりぐち] は 緑[みどり] です 。|Yes. It's just past the florist's. The entrance is green.
+ミケ> 分[わ]かりました 。 行[い]って みます 。|Got it. I'll go and see.
+- 分[わ]かりました 。 行[い]って ください 。|Got it. Please go.|That sends the officer there.
+- 分[わ]かりました 。 出口[でぐち] は どこ です か 。|Got it. Where's the exit?|You're outdoors already.
+? Where's the bookshop? | Left at the second corner, past the florist's | Right at the second corner, before the florist's | Straight on, past the green door
+@ n5-carry | N5/Little words | なにを もっていきますか | What shall I bring? | plan a picnic together | park-room
+メイ> 明日[あした] 、 公園[こうえん] で ご飯[はん] を 食[た]べましょう 。 ハルさん も 来[き]ます 。|Let's eat in the park tomorrow. Haru's coming, too.
+ミケ> いい です ね 。 何[なに] を 持[も]っていきます か 。|Good idea. What shall I bring?
+- いい です ね 。 何[なに] を 持[も]ってきます か 。|Good idea. What will you bring here?|You're taking it there, so 持っていく.
+- いい です ね 。 誰[だれ] を 持[も]っていきます か 。|Good idea. Who shall I carry?|People aren't carried. For them it's 連れていく.
+メイ> 飲[の]み物[もの] を お願[ねが]いします 。 お弁当[べんとう] は 私[わたし] が 作[つく]ります 。|Drinks, please. I'll make the lunch.
+ミケ> 分[わ]かりました 。 でも 、 雨[あめ] の 時[とき] は どう します か 。|All right. But what if it rains?
+- 分[わ]かりました 。 だから 、 雨[あめ] の 時[とき] は どう します か 。|All right. So, what if it rains?|でも brings up a problem.
+- 分[わ]かりました 。 でも 、 雨[あめ] は どうして です か 。|All right. But why is there rain?|Ask what you'll do: どう します か.
+メイ> その 時[とき] は 、 私[わたし] の 家[いえ] で 食[た]べましょう 。|In that case, let's eat at my place.
+ミケ> よかった 。 じゃあ 、 また 明日[あした] 。|Great. See you tomorrow, then.
+- よかった 。 じゃあ 、 また 昨日[きのう] 。|Great. See you yesterday, then.|Tomorrow is 明日.
+- よかった 。 じゃあ 、 全然[ぜんぜん] 明日[あした] 。|Great. Not at all tomorrow, then.|"See you again" is また.
+? What does Mike have to bring? | Drinks | Lunch | An umbrella
+= To a friend | 何[なに] 持[も]ってく ？ | What should I bring?
+= To a host you don't know well | 何[なに] か お持[も]ちしましょう か 。 | May I bring something?

@@ -1,0 +1,286 @@
+// What words in News in brief mean when the course doesn't teach them. word | meaning
+年齢|age
+二倍|twice as much
+差|gap, difference
+聞きたく|want to hear (聞く)
+予定通り|as planned
+遠足|school trip
+チケット|ticket
+ファン|fan
+授業中|during class
+かかった|took, of time (かかる)
+本物|the real thing
+パイロット|pilot
+六十歳|sixty years old
+贈った|gave as a gift (贈る)
+七十年|seventy years
+クリーム|cream
+一人分|a portion for one
+二十年|twenty years
+換える|replace
+百万円|a million yen
+係|person in charge
+弱り|weaken (弱る)
+節約|saving, economising
+少しずつ|little by little
+描き|draw (描く)
+褒め言葉|compliment
+テープ|tape
+七十歳|seventy years old
+五万円|fifty thousand yen
+帰り|on the way home
+撮影|filming, taking photos
+されず|without being done to (する)
+じゃんけん|rock, paper, scissors
+十四歳|fourteen years old
+二百歳|two hundred years old
+工事中|under construction
+お使い|use (polite)
+ひも|string, lace
+市長|mayor
+夢中|absorbed in something
+影|shadow
+限られた|limited (限る)
+世界一|best in the world
+伸び|growth
+走り出した|started running (走り出す)
+水分|fluids, moisture
+通行|passing through, traffic
+され|is done (する)
+各|each
+四月一日|the first of April
+駐車|parking
+二十五歳|twenty-five years old
+だるま|round doll; 雪だるま is a snowman
+両国|both countries
+一億円|a hundred million yen
+狙われて|being targeted (狙う)
+窓口|counter, desk
+思わぬ|unexpected
+古本|second-hand book
+医師|doctor
+中学生|junior high pupil
+聞き分ける|tell apart by ear
+約|about
+クジラ|whale
+二百年|two hundred years
+生まれ続けて|keep being born (生まれ続ける)
+越えて|crossing, going beyond (越える)
+越えた|went over (越える)
+代|charge, cost
+農家|farmer
+違法|illegal
+偽物|a fake
+プロ|professional
+入院中|in hospital
+ロケット|rocket
+メモ|note
+好評|well received
+列車|train
+ぶり|for the first time in
+つないだ|joined, held (つなぐ)
+かまわない|it doesn't matter (かまう)
+駅弁|station lunch box
+十八歳|eighteen years old
+生まれつき|from birth
+お握り|rice ball
+終える|finish
+八千歩|eight thousand steps
+エンジン|engine
+食品|food product
+一部|a part
+別れた|parted (別れる)
+氏名|full name
+高まった|rose, grew (高まる)
+三匹|three, of small animals
+年末|end of the year
+水不足|water shortage
+山道|mountain path
+鹿|deer
+見知らぬ|unknown, strange
+七歳|seven years old
+便|service, flight
+亀|turtle
+大雨|heavy rain
+仲|relationship
+ロープ|rope
+レモン|lemon
+一年生|first-year
+二十人|twenty people
+守った|protected, kept (守る)
+事業|business, operation
+路地|alley
+カエル|frog
+漬物|pickles
+二メートル|two metres
+井戸|well
+積もって|piling up, of snow (積もる)
+不十分|not enough
+豊かさ|wealth, richness
+そのもの|itself
+両者|both sides
+見いだした|found (見いだす)
+回収|collection
+業者|contractor
+県|prefecture
+新た|new
+任務|duty, mission
+消防団|volunteer fire corps
+感謝状|letter of thanks
+新薬|new drug
+限られる|be limited (限る)
+式|ceremony
+町工場|small local factory
+隣町|the next town
+寄付|donation
+登山隊|climbing party
+登頂|reaching the summit
+人混み|crowd
+子ザル|young monkey
+ずれた|off the mark (ずれる)
+示し|show (示す)
+会長|chair, head
+相次いだ|came one after another (相次ぐ)
+最大|greatest
+罪|crime
+長引き|drag on (長引く)
+前日|the day before
+遭った|met with, suffered (遭う)
+校則|school rules
+し直した|did over again (し直す)
+減税|tax cut
+二回|twice
+争い|quarrel, fight
+議会|council, parliament
+強める|strengthen
+合意|agreement
+線引き|drawing a line
+原油|crude oil
+株価|share price
+多額|a large sum
+寸前|on the verge of
+大手|major company
+広げよ|widen (広げる, an order)
+資金不足|lack of funds
+用地|site, land
+秘訣|the secret, the trick
+炭鉱|coal mine
+文字|writing, letters
+展示|exhibition
+移住|moving to live elsewhere
+跡|trace
+一行目|the first line
+何気ない|casual
+仏像|statue of Buddha
+愛された|was loved (愛する)
+定年|retirement age
+黙り込んだ|fell silent (黙り込む)
+恩人|someone you owe a lot to
+説得|persuasion
+食べきれない|can't finish eating (食べきる)
+損|loss
+登山客|mountain walkers
+初対面|first meeting
+力士|sumo wrestler
+詩|poem
+読者|reader
+王者|champion
+子犬|puppy
+単身|alone
+カメラマン|photographer
+捉えた|captured (捉える)
+鮭|salmon
+校舎|school building
+ともった|came on, of a light (ともる)
+消息|news of someone
+本線|main line
+運営費|running costs
+頂点|the top
+棋士|professional shogi or go player
+行い|conduct, deeds
+日々|days
+順番|order
+朝日|morning sun
+混乱|confusion
+偽|fake
+手口|trick, method
+危機感|sense of crisis
+保護者|parents and guardians
+寝言|talking in one's sleep
+歌詞|lyrics
+開会|opening of an event
+記念誌|commemorative booklet
+勧めた|recommended (勧める)
+病室|hospital room
+塩分|salt content
+食生活|eating habits
+配った|handed out (配る)
+投書|letter to the editor
+殺到|flood, rush
+人手不足|staff shortage
+新種|new species
+恐竜|dinosaur
+地盤|ground
+つつ|while; with ある, in the process of
+割り出した|worked out (割り出す)
+たなびいた|trailed, of mist (たなびく)
+初霜|first frost of the year
+増した|increased (増す)
+航海|voyage
+管理|management
+示す|show
+鳴き声|cry, of an animal
+セミ|cicada
+心遣い|consideration
+スピーチ|speech
+体調|physical condition
+良好|good, in good order
+旺盛|hearty, full of energy
+うれし|happy (うれしい)
+歌い始めた|began to sing (歌い始める)
+逃げ込んだ|ran into for shelter (逃げ込む)
+受け付ける|accept, take
+異変|something wrong
+気づき|notice (気づく)
+不明|unknown
+調査中|under investigation
+語学|language learning
+身に|with つく, to become part of you
+七回|seven times
+応援席|supporters' stand
+亡き|late, no longer living
+パン職人|baker
+求められた|was called for (求める)
+おまかせ|leaving it to the chef
+宝くじ|lottery
+当たった|won, hit (当たる)
+経た|went through (経る)
+新駅|new station
+九回|ninth inning; nine times
+一打|a hit
+好機|good chance
+逃し|miss (逃す)
+一手|a move, in shogi or go
+招き猫|beckoning lucky cat
+審判|referee
+旅行者|traveller
+料理長|head chef
+エプロン|apron
+怒り|anger
+ご多忙|very busy (polite)
+平素|usually (formal)
+恩師|teacher you're grateful to
+三億円|three hundred million yen
+誇る|boast, be proud of
+書き換える|rewrite
+満席|fully booked
+体操|gymnastics
+屋台|food stall
+三言|three words, a few words
+不具合|fault, glitch
+危機|crisis, danger
+地層|layer of rock, stratum
+地表|surface of the earth
+電動|electric, motor-driven
+区役所|ward office
+旗|flag

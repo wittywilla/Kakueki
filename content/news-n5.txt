@@ -1,0 +1,163 @@
+// 駅前新聞, Ekimae Shimbun: short articles for N5. The format is explained in docs/CONTENT.md. All the news is made up.
+
+@ w-n5-food | N5 | Food | Town news | 朝[あさ] の パン屋[や]|The early bakery | street-room | アオイ
+駅[えき] の 前[まえ] に 、 新[あたら]しい パン屋[や] が あります 。|There's a new bakery in front of the station.
+朝[あさ] の 六時[ろくじ] に 開[あ]きます 。|It opens at six in the morning.
+とても 早[はや]い です ね 。|That's very early, isn't it?
+
+パン は 二十[にじゅう] ぐらい あります 。|There are about twenty kinds of bread.
+一番[いちばん] 人気[にんき] の パン は 、 りんご の パン です 。|The most popular one is the apple bread.
+甘[あま]くて 、 とても おいしい です 。|It's sweet, and really delicious.
+
+でも 、 りんご の パン は 、 八時[はちじ] に なくなります 。|But the apple bread is gone by eight.
+食[た]べたい 人[ひと] は 、 早[はや]く 起[お]きて ください 。|If you want some, please get up early.
+?2 パン屋[や] は 何時[なんじ] に 開[あ]きます か 。 | 六時[ろくじ] | 七時[しちじ] | 八時[はちじ]
+?5 一番[いちばん] 人気[にんき] の パン は 何[なん] です か 。 | りんご の パン | 魚[さかな] の パン | 卵[たまご] の パン
+?7 りんご の パン は 、 いつ なくなります か 。 | 八時[はちじ] | 夜[よる] | 十時[じゅうじ]
+* 朝[あさ] 、 何[なに] を 食[た]べます か 。|What do you eat in the morning?
++ 毎朝[まいあさ] 、 パン を 食[た]べます 。|I eat bread every morning.
++ ご飯[はん] と 卵[たまご] を 食[た]べます 。|I eat rice and eggs.
++ 朝[あさ] は 、 何[なに] も 食[た]べません 。|I don't eat anything in the morning.
+~ 人気 means popular. 一番人気 is a phrase you'll see on shop signs everywhere.
+
+@ w-n5-trains | N5 | Trains | Town news | 猫[ねこ] と 電車[でんしゃ]|The cat on the train | train-in | ゲンさん
+昨日[きのう] の 朝[あさ] 、 電車[でんしゃ] に 猫[ねこ] が 乗[の]りました 。|Yesterday morning, a cat got on the train.
+白[しろ]くて 、 小[ちい]さい 猫[ねこ] です 。|It was a small white cat.
+猫[ねこ] は 、 窓[まど] の 近[ちか]く に 座[すわ]りました 。|The cat sat down by the window.
+
+電車[でんしゃ] の 人[ひと] は 、 みんな 静[しず]か に 見[み]て いました 。|Everyone on the train watched quietly.
+猫[ねこ] は 、 三[みっ]つ 目[め] の 駅[えき] で 降[お]りました 。|The cat got off at the third station.
+駅[えき] の 前[まえ] に 、 魚屋[さかなや] が あります 。|There's a fishmonger's in front of that station.
+
+駅員[えきいん] は 言[い]いました 。|The station attendant had this to say.
+「 切符[きっぷ] は ありません でした 。 でも 、 とても いい お客[きゃく]さん でした 。 」|"There was no ticket. But it was a very good passenger."
+?3 猫[ねこ] は どこ に 座[すわ]りました か 。 | 窓[まど] の 近[ちか]く | ドア の 前[まえ] | 人[ひと] の 上[うえ]
+?5 猫[ねこ] は どこ で 降[お]りました か 。 | 三[みっ]つ 目[め] の 駅[えき] | 次[つぎ] の 駅[えき] | 五[いつ]つ 目[め] の 駅[えき]
+?6 駅[えき] の 前[まえ] に 何[なに] が あります か 。 | 魚屋[さかなや] | 花屋[はなや] | 病院[びょういん]
+* 電車[でんしゃ] の 中[なか] で 、 何[なに] を します か 。|What do you do on the train?
++ 本[ほん] を 読[よ]みます 。|I read a book.
++ 音楽[おんがく] を 聞[き]きます 。|I listen to music.
++ 窓[まど] の 外[そと] を 見[み]ます 。|I look out of the window.
+~ 三つ目 is "the third". Add 目 to a counting word and you can say how many stops away something is.
+
+@ w-n5-seasons | N5 | Seasons | Weather | 明日[あした] は 雪[ゆき] です|Snow tomorrow | park-room | アオイ
+今日[きょう] は とても 寒[さむ]い です ね 。|It's very cold today, isn't it?
+明日[あした] は 、 もっと 寒[さむ]く なります 。|It'll be even colder tomorrow.
+朝[あさ] は 雨[あめ] です 。|In the morning, it'll rain.
+午後[ごご] から 雪[ゆき] が 降[ふ]ります 。|From the afternoon, it'll snow.
+
+電車[でんしゃ] も 遅[おく]れます 。|The trains will run late.
+早[はや]く 家[いえ] に 帰[かえ]りましょう 。|Let's all go home early.
+道[みち] も 危[あぶ]ない です から 、 ゆっくり 歩[ある]いて ください 。|The streets will be dangerous, too, so please walk slowly.
+
+日曜日[にちようび] は 、 いい 天気[てんき] です 。|On Sunday, the weather will be good.
+公園[こうえん] で 、 雪[ゆき] の 猫[ねこ] を 作[つく]りません か 。|Why not make a snow cat in the park?
+?4 雪[ゆき] は いつ から 降[ふ]ります か 。 | 明日[あした] の 午後[ごご] | 今日[きょう] の 夜[よる] | 日曜日[にちようび] の 朝[あさ]
+?7 どうして ゆっくり 歩[ある]きます か 。 | 道[みち] が 危[あぶ]ない です から | 人[ひと] が 多[おお]い です から | 時間[じかん] が あります から
+?8 日曜日[にちようび] の 天気[てんき] は どう です か 。 | いい です | 雨[あめ] です | 雪[ゆき] です
+* どの 季節[きせつ] が 好[す]き です か 。|Which season do you like?
++ 春[はる] が 好[す]き です 。 花[はな] が きれい です 。|I like spring. The flowers are beautiful.
++ 夏[なつ] が 好[す]き です 。 海[うみ] に 行[い]きます 。|I like summer. I go to the sea.
++ 冬[ふゆ] が 好[す]き です 。 雪[ゆき] が 好[す]き です 。|I like winter. I like snow.
+
+@ w-n5-animals | N5 | Animals | Lost and found | 犬[いぬ] を 探[さが]して います|Looking for a dog | park-room | ハル
+私[わたし] の 犬[いぬ] が いません 。|My dog is missing.
+名前[なまえ] は モモ です 。|Her name is Momo.
+茶色[ちゃいろ] で 、 耳[みみ] が 大[おお]きい です 。|She's brown and has big ears.
+赤[あか]い リボン を して います 。|She's wearing a red ribbon.
+
+土曜日[どようび] の 午後[ごご] 、 公園[こうえん] で いなく なりました 。|She disappeared in the park on Saturday afternoon.
+モモ は 、 人[ひと] が 大好[だいす]き です 。|Momo loves people.
+でも 、 大[おお]きい 音[おと] が 嫌[きら]い です 。|But she hates loud noises.
+
+モモ を 見[み]た 人[ひと] は 、 駅[えき] の 人[ひと] に 話[はな]して ください 。|If you've seen Momo, please tell the station staff.
+
+モモ が 帰[かえ]りました ！ パン屋[や] の 前[まえ] に 座[すわ]って いました 。 ありがとうございました 。|Momo's back! She was sitting in front of the bakery. Thank you, everyone.
+?3 モモ は どんな 犬[いぬ] です か 。 | 茶色[ちゃいろ] で 、 耳[みみ] が 大[おお]きい | 白[しろ]くて 、 小[ちい]さい | 黒[くろ]くて 、 足[あし] が 長[なが]い
+?7 モモ は 何[なに] が 嫌[きら]い です か 。 | 大[おお]きい 音[おと] | 人[ひと] | 公園[こうえん]
+?9 モモ は どこ に いました か 。 | パン屋[や] の 前[まえ] | 公園[こうえん] の 中[なか] | 駅[えき] の 中[なか]
+* 犬[いぬ] と 猫[ねこ] と 、 どちら が 好[す]き です か 。|Which do you like better, dogs or cats?
++ 犬[いぬ] の ほう が 好[す]き です 。|I like dogs better.
++ 猫[ねこ] の ほう が 好[す]き です 。|I like cats better.
++ どちら も 大好[だいす]き です 。|I love both.
+~ Notices like this are common on station boards. いなくなりました means "has gone missing", for people and animals.
+
+@ w-n5-work | N5 | Work | Meet a worker | 花屋[はなや] の 一日[いちにち]|A day at the flower shop | street-room | ハナ
+田中[たなか] さん は 、 花屋[はなや] で 働[はたら]いて います 。|Tanaka works at a flower shop.
+毎朝[まいあさ] 、 四時[よじ] に 起[お]きます 。|Tanaka gets up at four every morning.
+五時[ごじ] に 、 車[くるま] で 花[はな] を 買[か]い に 行[い]きます 。|At five, it's off in the van to buy flowers.
+
+店[みせ] は 十時[じゅうじ] から 六時[ろくじ] まで です 。|The shop is open from ten until six.
+水[みず] が 冷[つめ]たい です から 、 冬[ふゆ] は 大変[たいへん] です 。|The water's cold, so winter is hard.
+
+「 でも 、 お客[きゃく]さん は みんな 、 花[はな] を 見[み]て 笑[わら]います 。 」|"But every customer smiles when they see the flowers."
+「 それ が 、 一番[いちばん] うれしい です 。 」|"That makes me happiest of all."
+
+田中[たなか] さん の 家[いえ] に も 、 花[はな] が たくさん あります 。|Tanaka's home is full of flowers, too.
+?2 田中[たなか] さん は 何時[なんじ] に 起[お]きます か 。 | 四時[よじ] | 五時[ごじ] | 十時[じゅうじ]
+?5 どうして 冬[ふゆ] は 大変[たいへん] です か 。 | 水[みず] が 冷[つめ]たい です から | お客[きゃく]さん が 来[き]ません から | 花[はな] が 高[たか]い です から
+?6 お客[きゃく]さん は 花[はな] を 見[み]て 、 どう します か 。 | 笑[わら]います | 泣[な]きます | 帰[かえ]ります
+* どんな 仕事[しごと] が したい です か 。|What kind of work would you like to do?
++ 花屋[はなや] で 働[はたら]きたい です 。|I'd like to work in a flower shop.
++ 先生[せんせい] に なりたい です 。|I'd like to be a teacher.
++ 家[いえ] で 仕事[しごと] が したい です 。|I'd like to work from home.
+
+@ w-n5-tech | N5 | Technology | Letters | おばあさん の 電話[でんわ]|Grandma's phone | home-room | メイ
+私[わたし] の おばあさん は 、 八十[はちじゅっ]歳[さい] です 。|My grandma is eighty.
+先月[せんげつ] 、 新[あたら]しい 電話[でんわ] を 買[か]いました 。|Last month, she bought a new phone.
+初[はじ]め は 、 全然[ぜんぜん] 分[わ]かりません でした 。|At first, she couldn't work it at all.
+私[わたし] は 、 毎日[まいにち] おばあさん に 教[おし]えました 。|I taught her every day.
+
+今[いま] は 、 とても 上手[じょうず] です 。|Now she's very good at it.
+毎日[まいにち] 、 写真[しゃしん] を 送[おく]ります 。|She sends me photos every day.
+花[はな] の 写真[しゃしん] と 、 晩[ばん]ご飯[はん] の 写真[しゃしん] です 。|They're of flowers, and of her dinner.
+
+昨日[きのう] の 写真[しゃしん] は 、 おばあさん の 指[ゆび] でした 。|Yesterday's photo was of her finger.
+?2 おばあさん は 何[なに] を 買[か]いました か 。 | 新[あたら]しい 電話[でんわ] | 新[あたら]しい カメラ | 新[あたら]しい テレビ
+?6 おばあさん は 毎日[まいにち] 何[なに] を します か 。 | 写真[しゃしん] を 送[おく]ります | 手紙[てがみ] を 書[か]きます | 電話[でんわ] を 買[か]います
+?8 昨日[きのう] の 写真[しゃしん] は 何[なん] でした か 。 | 指[ゆび] | 花[はな] | 晩[ばん]ご飯[はん]
+* 電話[でんわ] で 、 何[なに] を します か 。|What do you do on your phone?
++ 写真[しゃしん] を 撮[と]ります 。|I take photos.
++ 友達[ともだち] と 話[はな]します 。|I talk to my friends.
++ 日本語[にほんご] を 勉強[べんきょう] します 。|I study Japanese.
+
+@ w-n5-town | N5 | Our town | What's on | 土曜日[どようび] の 祭[まつ]り|Saturday's festival | shrine-room | ハナ
+今週[こんしゅう] の 土曜日[どようび] 、 神社[じんじゃ] で 祭[まつ]り が あります 。|This Saturday, there's a festival at the shrine.
+午後[ごご] 三時[さんじ] から 、 夜[よる] の 九時[くじ] まで です 。|It's from three in the afternoon until nine at night.
+
+食[た]べ物[もの] の 店[みせ] が 、 三十[さんじゅう] あります 。|There'll be thirty food stalls.
+子供[こども] は 、 ジュース が ただ です 。|Juice is free for children.
+
+七時[しちじ] から 、 みんな で 踊[おど]ります 。|At seven, everyone will dance together.
+踊[おど]り が 下手[へた] でも 、 大丈夫[だいじょうぶ] です 。|It doesn't matter if you're bad at dancing.
+
+車[くるま] で 来[こ]ない で ください 。|Please don't come by car.
+雨[あめ] の 日[ひ] は 、 日曜日[にちようび] に なります 。|If it rains, it'll be on Sunday.
+?2 祭[まつ]り は 何時[なんじ] から です か 。 | 三時[さんじ] | 七時[しちじ] | 九時[くじ]
+?4 子供[こども] は 何[なに] が ただ です か 。 | ジュース | アイスクリーム | 食[た]べ物[もの]
+?8 雨[あめ] の 日[ひ] は どう なります か 。 | 日曜日[にちようび] に します | 祭[まつ]り は ありません | 駅[えき] で します
+* あなた の 町[まち] に 、 祭[まつ]り が あります か 。|Are there festivals in your town?
++ はい 、 夏[なつ] に あります 。|Yes, in summer.
++ はい 、 でも 小[ちい]さい です 。|Yes, but it's small.
++ いいえ 、 ありません 。|No, there aren't any.
+~ Printed signs often say 無料 for "free". In casual talk, people often say ただ.
+
+@ w-n5-language | N5 | Language | Word of the day | 「 どうも 」 は 便利[べんり] です|The handy word "dōmo" | diner-room | 先生
+日本語[にほんご] に は 、 便利[べんり] な 言葉[ことば] が あります 。|Japanese has some handy words.
+「 どうも 」 です 。|One of them is "dōmo".
+
+友達[ともだち] に 会[あ]いました 。 「 どうも 。 」|You meet a friend. "Dōmo."
+お茶[ちゃ] を もらいました 。 「 どうも 。 」|Someone gives you tea. "Dōmo."
+店[みせ] で 、 人[ひと] の 前[まえ] を 通[とお]ります 。 「 どうも 。 」|You walk past someone in a shop. "Dōmo."
+
+とても 短[みじか]い です が 、 いろいろ な 意味[いみ] が あります 。|It's very short, but it has lots of meanings.
+「 こんにちは 」 と 「 ありがとう 」 と 「 すみません 」 です 。|It's "hello", "thank you" and "excuse me".
+
+でも 、 先生[せんせい] や 会社[かいしゃ] の 人[ひと] に は 、 「 ありがとうございます 」 が いい です よ 。|But for teachers and people at work, "arigatō gozaimasu" is better.
+?6 「 どうも 」 は どんな 言葉[ことば] です か 。 | 短[みじか]くて 、 意味[いみ] が 多[おお]い | 長[なが]くて 、 難[むずか]しい | 古[ふる]くて 、 使[つか]いません
+?4 お茶[ちゃ] を もらいました 。 「 どうも 」 の 意味[いみ] は 何[なん] です か 。 | ありがとう | こんにちは | さようなら
+?8 先生[せんせい] に は 、 何[なに] が いい です か 。 | ありがとうございます | どうも | やあ
+* 好[す]き な 日本語[にほんご] の 言葉[ことば] は 何[なん] です か 。|What's your favourite Japanese word?
++ 「 ありがとう 」 が 好[す]き です 。|I like "arigatō".
++ 「 猫[ねこ] 」 です 。 かわいい です から 。|"Neko", because cats are cute.
++ たくさん あります 。|I have lots.

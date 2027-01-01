@@ -39,7 +39,7 @@
 バス停|ばすてい|バスに乗る所|Bus stop|on a sign|Short for バス停留所.
 降ります|おります|ここで降りたいです|Getting off, please!|you say|Say it nice and loud if the doors are about to close.
 両替|りょうがえ|お金を小さくする|Change machine|on a sign|It's next to the driver. Get your change while the bus is standing still.
-発車します|はっしゃします|バスが出ます|We're moving off now|announcement|Next comes つかまりください: hold on tight.
+発車します|はっしゃします|バスが出ます|We're moving off now|announcement|Next comes おつかまりください: hold on tight.
 このバスは駅に行きますか|このばすはえきにいきますか|駅へ行きますか|Does this bus go to the station?|you say|Ask the driver before you tap your card.
 # Eating out|レストラン|resutoran
 何名様ですか|なんめいさまですか|何人ですか|How many of you are there?|staff say|Hold up your fingers and say 二人です. Don't say 二名様, because 様 isn't for yourself.

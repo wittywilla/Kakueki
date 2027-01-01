@@ -134,7 +134,7 @@
 @ q-ward | quest | 引っ越しの届け | ひっこしの とどけ | Register your new address | 3 | Suginami Ward Office |
 :start
 > You've just moved here from another city. Time to make it official.|
-案内の人> おはよう=:good morning ございます 。 今日[きょう] は どう しました=する か 。|Good morning. How can I help you today?
+案内の人> おはよう=:good morning ございます 。 今日[きょう] は どう されました=する か 。|Good morning. How can I help you today?
 ? Say why you're here.
 * 引[ひ]っ越[こ]して=引っ越す 来[き]た=来る ので=:because 、 住所[じゅうしょ] の 手続[てつづ]き を したい=する ん=:(explaining) です が=:but 。|I've just moved here, and I need to register my address.|ticket|good|ので gives your reason softly, and んですが leaves it to them to guide you.
 * 引[ひ]っ越[こ]しました=引っ越す 。|I've moved house.|ticket|okay|True, but they still have to ask what you need.
@@ -198,7 +198,7 @@
 :start
 > You've got a sore throat and a temperature. Go and get some medicine.|
 受付の人> こんにちは 。 初[はじ]めて です か 。|Hello. Have you been here before?
-? You haven't. You hand over your insurance card.
+? You haven't. You hand over your proof of health insurance.
 * はい 、 初[はじ]めて です 。 これ を お願[ねが]いします 。|No, it's my first time. Here's my card.|fever|good|You can say これをお願いします whenever you hand something over.
 * はい 、 初[はじ]めまして=:how do you do 。|Yes, how do you do?|fever|oops|初めまして is for meeting people. "For the first time" is 初めて.
 :fever
@@ -232,7 +232,7 @@
 @ q-redeliver | quest | 不在票が入っていた | ふざいひょうが はいって いた | The parcel you missed | 3 | Your flat, Asagaya |
 :start
 > You've missed a delivery, and there's a slip in your letterbox. Ring the driver.|
-運転手> はい 、 運転手[うんてんしゅ] の 山田[やまだ]=:Yamada (a name) です 。|Hello, Yamada here, the driver.
+運転手> はい 、 配達[はいたつ]=:delivery 担当[たんとう]=:person in charge の 山田[やまだ]=:Yamada (a name) です 。|Hello, Yamada here, the driver.
 ? Say why you're calling.
 * 不在票[ふざいひょう]=:missed-delivery slip が 入[はい]って=入る いた=いる ん=:(explaining) です が=:but 。|Hi, I've had a missed-delivery slip.|number|good|You don't have to ask for anything. んですが tells the driver the rest.
 * 荷物[にもつ] は どこ です か 。|Where's my parcel?|number|okay|Fair enough, but as an opening line it sounds like an accusation.
@@ -248,7 +248,7 @@
 * 今日[きょう] は ちょっと … 。 明日[あした] の 夜[よる] は どう です か 。|Tonight's a bit tricky… How about tomorrow night?|slot|good|A soft no, then another suggestion. It'll get you through any appointment.
 * いいえ 。|No.|slot|okay|Clear enough, but now the driver has to guess when you're free.
 :slot
-運転手> では 、 明日[あした] の 七時[しちじ] から 九時[くじ] の 間[あいだ] に 行[い]きます=行く 。|OK, I'll be there between seven and nine tomorrow.
+運転手> では 、 明日[あした] の 七時[しちじ] から 九時[くじ] の 間[あいだ] に 伺[うかが]います=:to visit (humble) 。|OK, I'll be there between seven and nine tomorrow.
 ? Make sure you've got that right.
 * 七時[しちじ] から 九時[くじ] です ね 。 お願[ねが]いします 。|Between seven and nine. Great, thank you.|door|good|Say the time back with ですね, and you'll catch any mistakes before they happen.
 * 七時[しちじ] に 来[き]て=来る ください=:please ね 。|Come at seven, please.|door|okay|The driver said some time between seven and nine, not seven on the dot.
@@ -315,7 +315,7 @@
 * 一度[いちど]=:once だけ=:only 使[つか]いました=使う 。|Just once.|choose|good|だけ goes with an ordinary positive verb.
 * 一度[いちど]=:once しか=:only (with a negative) 使[つか]いました=使う 。|I used it but once not.|choose|oops|しか needs a negative: 一度しか使っていません.
 :choose
-店員> 交換[こうかん] と 返金[へんきん]=:refund 、 どちら が いい です か 。|Would you prefer an exchange or a refund?
+店員> 交換[こうかん] と 返金[へんきん]=:refund 、 どちら が よろしい です か 。|Would you prefer an exchange or a refund?
 ? You want your money back.
 * 返金[へんきん]=:refund で お願[ねが]いします 。|A refund, please.|card|good|返 is "give back", as in 返す, and 金 is money.
 * 交換[こうかん] で お願[ねが]いします 。|An exchange, please.|card|oops|交換 is an exchange, so you're going home with another kettle.
