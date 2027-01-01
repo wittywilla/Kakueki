@@ -136,12 +136,12 @@ On easier stories, words light up as they're read aloud. That help fades as the 
 | 工 **Verb workshop** | Verb and adjective forms |
 | 発 **Departures** | Catching times, platforms and prices |
 | 高 **Pitch check** | The melody of Tokyo speech |
-| 声 **Echo** | Saying a sentence, then comparing |
+| 声 **Say this** | Speaking aloud, graded on the spot |
 | 街 **Tokyo situations** | What a local would really say |
 
 Stops have games of their own too. **Take your time**, at the top of the page, turns off the clocks.
 
-**Echo** needs a microphone, and an address that starts with `https://` or `http://localhost`. If your server has speech recognition, it checks what you said. If not, you can listen to yourself beside the original.
+**Say this** needs a microphone, and an address that starts with `https://` or `http://localhost`. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
 
 ## Writing
 
