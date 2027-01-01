@@ -58,7 +58,7 @@ export const scenes = ({ r, c, e, p, ln, t, at, times, K, board, stands, wear, a
     genkan: o => r(0, 0, 480, 210, '#F3EAD9') + r(0, 196, 480, 14, '#C9A77C') + r(150, 40, 180, 156, '#E5D3B4', 2) + r(158, 48, 164, 148, '#FBF7EC') + times(7, i => r(158 + i * 27, 48, i % 3 ? 1 : 3, 132, '#A9865A')) + times(4, i => r(158, 48 + i * 33, 164, 1.2, '#A9865A')) + r(158, 178, 164, 18, '#C3CF9E') + r(158, 178, 164, 2, '#4E6B5C') + r(238, 178, 2, 18, '#4E6B5C')
       + r(24, 88, 92, 108, '#A9814F', 3) + r(28, 92, 40, 100, '#BF9561', 2) + r(72, 92, 40, 100, '#BF9561', 2) + c(66, 142, 2.5, '#6B5030') + c(74, 142, 2.5, '#6B5030') + e(52, 80, 12, 8, '#6FA36B') + r(44, 80, 16, 10, '#8C5A33', 2)
       + r(0, 206, 480, 22, '#B98A5E') + r(0, 204, 480, 5, '#D9AE7C') + r(0, 228, 480, 72, '#9DA3A3') + times(5, i => r(i * 104, 228, 1.5, 72, '#868D8D')) + r(0, 262, 480, 1.5, '#868D8D')
-      + (o.slippers === 'none' ? '' : pair(176, 206, '#C46A7E', 0, .8)) + (o.tatamislippers ? pair(294, 190, '#C46A7E', 0, .7) : '') + pair(96, 262, '#4A3A34', o.out ? 180 : 0) + pair(148, 262, '#B5402F', o.out ? 180 : 0)
+      + (o.slippers === 'none' ? '' : pair(176, 206, '#C46A7E', 0, .8)) + (o.tatamislippers ? pair(294, 205, '#C46A7E', 0, .7) : '') + pair(96, 262, '#4A3A34', o.out ? 180 : 0) + pair(148, 262, '#B5402F', o.out ? 180 : 0)
       + (o.host ? person(o.host, 384, 206, .92, o.gift === 'host' ? r(-13, 32, 26, 18, '#8C3B5A', 2) + r(-2, 32, 4, 18, '#F4E2BE') : '') : '') + (o.guest ? person(o.guest, 246, 292, .92, o.gift === 'guest' ? r(-13, 32, 26, 18, '#8C3B5A', 2) + r(-2, 32, 4, 18, '#F4E2BE') : '') : '') + end(o),
 
     // The front desk of a public bath, with the two curtains behind it.
