@@ -3,6 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseTokens, hasJapanese } from '../client/text.js';
 import { CAST } from '../client/cast.js';
+import { REACTIONS } from '../client/react.js';
 import { loadNews } from './news.js';
 import { loadBriefs } from './briefs.js';
 import { loadStation, stationWords } from './station.js';
@@ -98,8 +99,8 @@ export function parseTalks(text, { kind = 'talk', people, file = '' }) {
       if (mark === '-') { if (!en || !why) bad('a wrong answer needs Japanese | English | why not'); (said.wrong ??= []).push({ jp, en, why }); }
       else if (mark === '+') (said.or ??= []).push(jp); else { if (!en) bad('a key phrase needs Japanese | tip'); (said.key ??= []).push({ jp, tip: en }); }
     } else {
-      const m = /^([^>|]+)>(.*)$/.exec(l); if (!m) bad(`this line isn't in the format: ${l}`); const who = m[1].trim(), [jp, en, ...more] = cut(m[2]);
-      if (!people[who]) bad(`${who} is not in talk-people.txt`); if (!en || more.length) bad('a line needs name> Japanese | English'); t.lines.push(said = { who, jp: ja(jp, 'a line'), en });
+      const m = /^([^>|]+)>(.*)$/.exec(l); if (!m) bad(`this line isn't in the format: ${l}`); const who = m[1].trim(), [jp, en, feel, ...more] = cut(m[2]);
+      if (!people[who]) bad(`${who} is not in talk-people.txt`); if (!en || more.length) bad('a line needs name> Japanese | English'); if (feel !== undefined && feel !== 'none' && !Object.hasOwn(REACTIONS, feel)) bad(`there is no reaction "${feel}"`); t.lines.push(said = { who, jp: ja(jp, 'a line'), en, ...(feel && { feel }) });
     }
   });
   close(); return out;

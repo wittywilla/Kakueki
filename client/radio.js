@@ -4,6 +4,7 @@ import { arena } from './games.js';
 import { mike } from './mascot.js';
 import { animal } from './art.js';
 import { sfx } from './sound.js';
+import { react, feeling } from './react.js';
 import { spoken, heard, finished, listen, quiz, script, theEnd, shelves } from './talks.js';
 const ja = s => h('span', { lang: 'ja' }, s);
 
@@ -20,7 +21,7 @@ function studio(t) {
 ${cast.map((w, i) => { const f = spoken().people[w].face, x = cast.length === 1 && !cat ? 200 : from + i * step; return `<g data-who="${i}">${animal(f === 'speaker' ? 'penguin' : f, x, 126, .95, '', '', cans)}</g>`; }).join('')}
 <rect x="-1500" y="174" width="3400" height="300" fill="#A06A3C"/><rect x="-1500" y="170" width="3400" height="8" fill="#C98F5A"/>${cast.map((w, i) => mic((cast.length === 1 && !cat ? 200 : from + i * step) - 34)).join('')}</svg>`;
   fill(el, art, cat && h('div.cat', mike('happy', 84)));
-  return { el, who: who => { const i = cast.indexOf(who); art.querySelectorAll('[data-who]').forEach((x, n) => x.classList.toggle('on', n === i)); el.dataset.talk = who === 'ミケ' ? 'mike' : who ? 'npc' : ''; } };
+  return { el, who: (who, l) => { const i = cast.indexOf(who); art.querySelectorAll('[data-who]').forEach((x, n) => x.classList.toggle('on', n === i)); el.dataset.talk = who === 'ミケ' ? 'mike' : who ? 'npc' : ''; if (l) react(who === 'ミケ' ? el.querySelector('.cat') : art.querySelector(`[data-who="${i}"]`), feeling(l.en, l.feel)); } };
 }
 export function playRadio(id) {
   const t = spoken().radio.find(x => x.id === id); if (!t) return void go('#/library/radio');
