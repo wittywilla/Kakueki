@@ -52,8 +52,8 @@ export async function open(page, tab, arg) {
     const opened = [...body.querySelectorAll('details[open][id]')].map(x => x.id);
     let d; try { d = await api('admin'); } catch (e) { clearTimeout(slow); if (page.isConnected) fill(body, trouble(e, again)); return; }
     try {
-      const kids = [await p.view(d, again, page, arg && decodeURIComponent(arg))].flat(); if (!page.isConnected) return; last = d; draw(); const at = document.activeElement?.id; fill(body, ...kids, p.guide && guide(docs(d, 'SERVER', p.guide), 'Read more in the server guide'));
-      for (const id of opened) { const x = document.getElementById(id); if (x) x.open = true; } if (at) document.getElementById(at)?.focus({ preventScroll: true });
+      const kids = [await p.view(d, again, page, arg && decodeURIComponent(arg))].flat(); if (!page.isConnected) return; last = d; draw(); const on = document.activeElement, lost = body.contains(on), at = lost && on.id; fill(body, ...kids, p.guide && guide(docs(d, 'SERVER', p.guide), 'Read more in the server guide'));
+      for (const id of opened) { const x = document.getElementById(id); if (x) x.open = true; } if (lost) ((at && document.getElementById(at)) || page).focus({ preventScroll: true });
     } catch (e) { if (!e.status && await fetch('/api/status', { cache: 'no-store' }).then(r => r.ok, () => false)) { console.error(e); e.ours = true; } if (page.isConnected) fill(body, trouble(e, again)); } finally { clearTimeout(slow); }
   };
   await again(); if (page.isConnected && arg) show(arg);

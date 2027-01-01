@@ -4,7 +4,7 @@ import { mike } from './mascot.js';
 import { act, ask, call, clock, comeBack, day, docs, empty, guide, icon, near, note, out, panel, plural, size, toggle, when } from './server-ui.js';
 
 const KIND = { auto: 'Daily backup', manual: 'Made by you', 'before-update': 'Made before an update', 'before-restore': 'Made before restoring', 'before-removal': 'Made before removing someone', 'before-course-change': 'Made before a course change' }, kind = n => KIND[Object.keys(KIND).find(k => n.startsWith(k + '-'))] || 'Backup';
-export const daily = (d, again) => toggle('sv-daily', 'Back up every day', d.autoBackup ? 'Kakueki keeps the last seven daily ones.' : 'Off. Kakueki only makes a backup when you ask, and before risky changes.', d.autoBackup, async on => { await call('settings', { autoBackup: on }); toast(on ? 'Daily backups are on.' : 'Daily backups are off.'); again(); });
+export const daily = (d, again) => toggle('sv-daily', 'Back up every day', d.autoBackup ? 'Kakueki keeps the last seven daily ones.' : 'Off. Kakueki only makes a backup when you ask, and before risky changes.', d.autoBackup, async on => { await call('settings', { autoBackup: on }); toast(on ? 'Daily backups are on.' : 'Daily backups are off.'); await again(); });
 
 export async function backups(d, again, page) {
   const all = d.backups, last = all[0], took = note.get('took'), desk = S.user.desktop, download = b => async () => { await call('settings', {}); note.set('took', Date.now()); location.href = '/api/admin/backup?name=' + encodeURIComponent(b.name); };

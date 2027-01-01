@@ -4,7 +4,7 @@ import { mike } from './mascot.js';
 import { qrPicture } from './qr.js';
 import { act, ask, call, copyBtn, day, empty, face, near, panel, plural, toggle, when } from './server-ui.js';
 
-export const signup = (d, again) => toggle('sv-signup', 'Let people create accounts', d.envSignup ? 'Always on, because this server was started with the ALLOW_SIGNUP setting.' : d.signup ? 'Anyone who can open this server can join. Turn it off once everyone\'s in.' : 'Nobody new can join until you turn this on.', d.signup, async on => { await call('settings', { signup: on }); toast(on ? 'New accounts are open.' : 'New accounts are closed.'); again(); }, { disabled: d.envSignup });
+export const signup = (d, again) => toggle('sv-signup', 'Let people create accounts', d.envSignup ? 'Always on, because this server was started with the ALLOW_SIGNUP setting.' : d.signup ? 'Anyone who can open this server can join. Turn it off once everyone\'s in.' : 'Nobody new can join until you turn this on.', d.signup, async on => { await call('settings', { signup: on }); toast(on ? 'New accounts are open.' : 'New accounts are closed.'); await again(); }, { disabled: d.envSignup });
 
 export async function people(d, again) {
   const desk = S.user.desktop, n = desk ? {} : await api('admin/nearby').catch(() => ({})), local = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname), link = local ? n.link : location.origin + '/', shownLink = link && h('strong.svlink', link);
