@@ -1,9 +1,10 @@
 import AVFoundation
+import PhotosUI
 import UIKit
 import WebKit
 
 /// Kakueki itself, from inside the app or from the person's own server. A server's page can ask to change server, and for what Device.swift allows. The one inside can also save a file and join a server.
-final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler, WKScriptMessageHandlerWithReply, UIDocumentPickerDelegate {
+final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler, WKScriptMessageHandlerWithReply, UIDocumentPickerDelegate, PHPickerViewControllerDelegate {
     private let server: Server, device: Device
     private var web: WKWebView!, colour: NSKeyValueObservation?
     private let train = UIImageView(image: UIImage(named: "Train")), spinner = UIActivityIndicatorView(style: .medium)
@@ -171,10 +172,21 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     // MARK: Files, such as "Export my data" and backups
 
-    // Every file Kakueki asks for is data, so this goes straight to Files. Before iOS 18.4 there's a menu first, with photos and the camera in it too.
+    // Data comes from Files, and a picture for a report from Photos, which needs no permission. Before iOS 18.4 there's a menu first, with files, photos and the camera in it.
+    // iOS doesn't say which kind a page wants, but only the report has a place for pictures.
+    static let wantsPicture = "!!document.querySelector('input[type=file][accept^=\"image/\"]')"
     @available(iOS 18.4, *)
     func webView(_ webView: WKWebView, runOpenPanelWith parameters: WKOpenPanelParameters, initiatedByFrame frame: WKFrameInfo) async -> [URL]? {
         chose(nil)
+        if (try? await webView.evaluateJavaScript(Self.wantsPicture)) as? Bool == true {
+            var wanted = PHPickerConfiguration()
+            wanted.filter = .images
+            wanted.preferredAssetRepresentationMode = .compatible
+            let photos = PHPickerViewController(configuration: wanted)
+            photos.delegate = self
+            photos.isModalInPresentation = true // so it always ends with an answer
+            return await withCheckedContinuation { choosing = $0; present(photos, animated: true) }
+        }
         let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.item], asCopy: true)
         picker.allowsMultipleSelection = parameters.allowsMultipleSelection
         picker.delegate = self
@@ -183,6 +195,15 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) { chose(urls) }
     func documentPickerWasCancelled(_ controller: UIDocumentPickerViewController) { chose(nil) }
+    func picker(_ picker: PHPickerViewController, didFinishPicking results: [PHPickerResult]) {
+        picker.dismiss(animated: true)
+        guard let photo = results.first?.itemProvider else { return chose(nil) }
+        photo.loadFileRepresentation(forTypeIdentifier: UTType.image.identifier) { url, _ in
+            // iOS takes its copy away when this ends.
+            let mine = url.flatMap { from -> URL? in let to = Self.place(from.lastPathComponent); return (try? FileManager.default.copyItem(at: from, to: to)).map { to } }
+            DispatchQueue.main.async { self.chose(mine.map { [$0] }) }
+        }
+    }
     private func chose(_ urls: [URL]?) { choosing?.resume(returning: urls); choosing = nil }
 
     // From the page inside the app: { name, text }.
