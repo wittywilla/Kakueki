@@ -53,7 +53,7 @@ class Join(private val app: MainActivity, private val quiet: () -> Boolean) {
         const val MOST = 40_000_000
         private const val PIECE = 1_000_000
         private const val STATUS = "GET /api/status"
-        val CARRIED = setOf(STATUS, "POST /api/salt", "POST /api/login", "POST /api/signup", "POST /api/recover", "POST /api/logout", "GET /api/export", "GET /api/join", "POST /api/join", "POST /api/sync", "POST /api/sync/course", "POST /api/sync/line", "GET /api/controls", "POST /api/controls/on", "POST /api/controls/open", "POST /api/controls/stricter")
+        val CARRIED = setOf(STATUS, "POST /api/salt", "POST /api/login", "POST /api/signup", "POST /api/recover", "POST /api/logout", "GET /api/export", "GET /api/join", "POST /api/join", "POST /api/sync", "POST /api/sync/course", "POST /api/sync/line", "GET /api/controls", "POST /api/controls/on", "POST /api/controls/open", "POST /api/controls/stricter", "POST /api/controls/need", "POST /api/controls/close", "GET /api/erase", "POST /api/erase", "POST /api/erase/withdraw")
         private val COOKIE = Regex("kakueki_\\w+=[0-9a-f]+")
 
         /** One request, with no redirects followed and no cookie but the one given. The answer's text goes to `piece` as it arrives. */
