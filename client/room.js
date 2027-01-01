@@ -5,7 +5,10 @@ import { roomScene, loadArt, picture, calm } from './room-scene.js';
 import { RAILS, LOOKS, START, STEP, railOf, railsFor, boxOf, nearest, findRoom, inRoom, move, putAway, repair, wrong } from './room-rules.js';
 import { owns, gifts, thingSheet, collectPage, ruby, mixed, fresh } from './collect.js';
 import { ROOMS, roomOf } from './house.js';
-import { wordSheet, walkCard, huntCard, walksIn, planSheet } from './house-guide.js';
+import { wordSheet, walkCard, huntCard, walksIn, planSheet, W, noteJa, options } from './house-guide.js';
+import { WALKS_JA } from './house-ja.js';
+import { PANELS } from './panels.js';
+import { onlyJa } from './station-ja.js';
 import { wardrobePage } from './wardrobe.js';
 import { sfx } from './sound.js';
 
@@ -23,18 +26,22 @@ addEventListener('online', () => S.user && sendRooms());
 
 const GROUP = [['floor', 'Floor', ['floor']], ['step', 'Shoes', ['step']], ['top', 'Table and shelves', ['table', 'shelf']], ['toko', 'Alcove', ['toko', 'scroll']], ['wall', 'On the wall', ['wall']], ['garden', 'Outside', ['garden', 'veranda', 'eave']]], fits = (t, kinds) => t.at.some(k => kinds.includes(k));
 const groupsIn = room => GROUP.filter(g => RAILS.some(r => r.in === room && g[2].includes(r.kind)) || (g[0] === 'top' && room === 'tatami'));
+// Keys are only worth mentioning where there's likely to be a keyboard.
+const keyboard = () => matchMedia('(any-hover:hover) and (any-pointer:fine)').matches;
 const LOOK = { mats: 'Mats', walls: 'Walls', doors: 'Doors', garden: 'Garden', view: 'View' };
 
 export function roomPage(page, part, sub) {
+  if (part === 'panels' || part === 'homes') return void import('./home-guide.js').then(m => page.isConnected && (part === 'panels' ? m.panelsPage : m.homesPage)(page, sub)).catch(() => toast('That page couldn\'t be loaded. Try again once you\'re connected.'));
   if (part === 'things') return collectPage(page, sub); if (part === 'wear') return wardrobePage(page, sub);
   page.classList.add('roompage'); document.body.classList.add('at-room'); sendRooms();
   const saved = roomAt('room') || START; let things = repair(saved.things, owns), look = { ...saved.look }, deco = false, room = roomOf(part) ? part : 'tatami', card = null, names = false, hand = null, undo = [], group = 'floor', timer = 0, alive = true, was = null;
   const said = h('p.rm-said', { role: 'status' }), now = h('p.rm-now'), bar = h('div.rm-bar'), tray = h('div.rm-tray', { hidden: true });
-  const scene = roomScene({ onThing: id => (deco ? null : card?.answer ? card.answer(id) : open(id)), onFixed: id => (deco ? null : card?.answer ? card.answer(id) : wordSheet(room, id)), onMike: () => { scene.react(['love', 'cheer', 'surprised', 'laugh'][Math.random() * 4 | 0]); sfx('purr'); }, onSay: t => { now.textContent = `Mike: ${t}`; } });
-  const list = h('ul.rm-list'), box = h('details.rm-here', h('summary', 'Everything in this room'), list), doors = h('nav.rm-doors', { 'aria-label': 'Rooms' }), guide = h('div.rm-guide'), about = h('p.rm-about');
-  add(page, h('div.rm-head', h('h1', 'My Room'), now), doors, scene.el, about, said, guide, bar, tray, box);
+  const scene = roomScene({ onThing: id => (deco ? null : card?.answer ? card.answer(id) : open(id)), onFixed: id => (deco ? null : card?.answer ? card.answer(id) : wordSheet(room, id)), onMike: () => { scene.react(['love', 'cheer', 'surprised', 'laugh'][Math.random() * 4 | 0]); sfx('purr'); }, onSay: t => { now.textContent = onlyJa() ? '' : `Mike: ${t}`; } });
+  const list = h('ul.rm-list'), box = h('details.rm-here', h('summary', W('all', 'Everything in this room')), list), doors = h('nav.rm-doors', { 'aria-label': 'Rooms' }), guide = h('div.rm-guide'), about = h('p.rm-about');
+  const ja = onlyJa(), again = () => { dispatchEvent(new Event('rm-again')); page.replaceChildren(); roomPage(page, room === 'tatami' ? undefined : room, sub); };
+  add(page, h('div.rm-head', h('h1', W('title', 'My Room')), options(again), now), doors, scene.el, about, said, guide, bar, tray, box);
 
-  const draw = () => { scene.draw(things, look, room); fill(list, roomOf(room).fixed.map(f => h('li', h('button.linkish', { type: 'button', onclick: () => wordSheet(room, f.id) }, ruby(f.ja), ` ${f.name}`))), inRoom(things, room).map(s => h('li', h('button.linkish', { type: 'button', onclick: () => open(s[0]) }, ruby(thingOf(s[0]).ja), ` ${thingOf(s[0]).name}`, h('small', `, ${where(s)}`))))); };
+  const draw = () => { scene.draw(things, look, room); fill(list, roomOf(room).fixed.map(f => h('li', h('button.linkish', { type: 'button', onclick: () => wordSheet(room, f.id) }, ruby(f.ja), !ja && ` ${f.name}`))), inRoom(things, room).map(s => h('li', h('button.linkish', { type: 'button', onclick: () => open(s[0]) }, ruby(thingOf(s[0]).ja), !ja && [` ${thingOf(s[0]).name}`, h('small', `, ${where(s)}`)])))); };
   const where = s => { const r = railOf(s[1], things); return r ? `${r.hang ? 'in' : r.kind === 'floor' ? 'at' : 'on'} ${r.name}`.replace('in the wall', 'on the wall').replace('in the alcove wall', 'on the alcove wall').replace('in the eaves', 'under the eaves').replace('on the alcove', 'in the alcove').replace('in the alcove wall', 'on the alcove wall').replace(/on the (back|front|left side|right side) of/, 'at the $1 of').replace('at the left side', 'on the left side').replace('at the right side', 'on the right side').replace('at the left', 'on the left').replace('at the hallway', 'in the hallway').replace('at the floor', 'on the floor').replace('at the washroom floor', 'on the washroom floor').replace('at the middle', 'in the middle') : ''; };
   const save = () => { clearTimeout(timer); timer = setTimeout(flush, 700); }, flush = () => { if (!timer) return; clearTimeout(timer); timer = 0; keepRoom({ place: 'room', name: '', look, things }); };
   const change = (next, words, nextLook) => { undo.push([things, look]); if (undo.length > 60) undo.shift(); things = next; if (nextLook) look = nextLook; draw(); save(); tools(); drawTray(); if (words) said.textContent = words; };
@@ -42,25 +49,27 @@ export function roomPage(page, part, sub) {
 
   // ---- going round the house ----
   function go(id, focus = true) { if (id === room) return; if (hand) drop(true); stopCard(''); room = id; if (!groupsIn(id).some(g => g[0] === group) && !(id === 'tatami' && LOOKS.includes(group))) group = groupsIn(id)[0][0]; history.replaceState(null, '', '#/room' + (id === 'tatami' ? '' : '/' + id)); draw(); tools(); drawTray(); drawDoors(); said.textContent = ''; if (focus) doors.querySelector('[aria-current]')?.focus({ preventScroll: true }); }
-  function drawDoors() { fill(doors, ROOMS.map(r => h('a', { href: '#/room/' + r.id, 'aria-current': r.id === room ? 'page' : null, onclick: e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); go(r.id); } }, h('strong', ruby(r.ja)), h('span', r.name)))); fill(about, mixed(roomOf(room).about)); const on = doors.querySelector('[aria-current]'); if (on) doors.scrollLeft = on.offsetLeft - doors.clientWidth / 2 + on.offsetWidth / 2; }
-  const stopCard = words => { if (!card) return; card = null; page.classList.remove('guiding'); fill(guide); scene.show(null); bar.hidden = false; about.hidden = false; tools(); said.textContent = words || ''; };
+  function drawDoors() { fill(doors, ROOMS.map(r => h('a', { href: '#/room/' + r.id, 'aria-current': r.id === room ? 'page' : null, onclick: e => { if (e.metaKey || e.ctrlKey) return; e.preventDefault(); go(r.id); } }, h('strong', ruby(r.ja)), !ja && h('span', r.name)))); fill(about, ja ? ruby(noteJa(room)) : mixed(roomOf(room).about)); const on = doors.querySelector('[aria-current]'); if (on) doors.scrollLeft = on.offsetLeft - doors.clientWidth / 2 + on.offsetWidth / 2; }
+  const stopCard = words => { if (!card) return; card = null; page.classList.remove('guiding'); fill(guide); scene.show(null); bar.hidden = false; about.hidden = false; tools(); fill(said, words || ''); };
   function startCard(make) { stopCard(); if (names) { names = false; scene.label(false); } bar.hidden = true; about.hidden = true; said.textContent = ''; page.classList.add('guiding'); card = make({ show: id => scene.show(id), done: words => { stopCard(words); bar.querySelector('.btn')?.focus({ preventScroll: true }); } }); if (card) { fill(guide, card); card.focus({ preventScroll: true }); guide.scrollIntoView({ block: 'nearest' }); } }
   const writeName = x => ruby(x.ja);
 
   // ---- just being there ----
   function open(id) {
     const x = thingOf(id), act = { sit: 'Ask Mike to sit here', nap: 'Tell Mike it\'s warm', eat: 'Call Mike for a snack', warm: 'Tell Mike it\'s warm', watch: 'Show Mike', play: 'Ask Mike to play' }[x.does];
-    thingSheet(x, { acts: [close => act && things.some(s => s[0] === id) && h('button.btn.wide', { type: 'button', onclick: () => { close(); if (scene.go(id)) { scene.look(scene.doing().x); if (x.sound) sfx(x.sound); } } }, act), close => h('button.btn.wide', { type: 'button', onclick: () => { close(); decorate(true); pick(id); } }, 'Move it')] });
+    thingSheet(x, { acts: [close => act && things.some(s => s[0] === id) && h('button.btn.wide', { type: 'button', onclick: () => { close(); if (scene.go(id)) { scene.look(scene.doing().x); if (x.sound) sfx(x.sound); } } }, ja ? ruby('マイクを 呼[よ]ぶ') : act), close => h('button.btn.wide', { type: 'button', onclick: () => { close(); decorate(true); pick(id); } }, ja ? ruby('動[うご]かす') : 'Move it')] });
   }
   function tools() {
-    fill(bar, deco ? [h('button.btn.main', { type: 'button', onclick: () => decorate(false) }, 'Done'), h('button.btn', { type: 'button', disabled: !undo.length && !hand, 'aria-keyshortcuts': 'Control+Z', onclick: back }, hand ? 'Put it back' : 'Undo'), hand && things.some(s => s[0] === hand.id) && h('button.btn', { type: 'button', onclick: away }, 'Put away')]
-      : [walksIn(room).map(w => h('button.btn.main', { type: 'button', onclick: () => startCard(o => walkCard(w, o)) }, w.name)), h('button.btn', { type: 'button', onclick: () => startCard(o => huntCard(room, inRoom(things, room), o)) }, 'Find it'), h('button.btn', { type: 'button', 'aria-pressed': String(names), onclick: () => { names = !names; scene.label(names, writeName); tools(); bar.querySelector('[aria-pressed]')?.focus({ preventScroll: true }); } }, 'Names'), h('button.btn', { type: 'button', onclick: () => planSheet(room, id => go(id)) }, 'Floor plan'), h('button.btn', { type: 'button', onclick: () => decorate(true) }, 'Decorate'), h('a.btn', { href: '#/room/things' }, 'Collection'), h('button.btn', { type: 'button', 'aria-label': 'Saved rooms', onclick: rooms }, 'Saved')]);
+    const b = (key, en, onclick, more) => h('button.btn', { type: 'button', onclick, ...more }, W(key, en));
+    fill(bar, deco ? [h('button.btn.main', { type: 'button', onclick: () => decorate(false) }, W('done', 'Done')), h('button.btn', { type: 'button', disabled: !undo.length && !hand, 'aria-keyshortcuts': 'Control+Z', onclick: back }, hand ? W('putBack', 'Put it back') : W('undo', 'Undo')), hand && things.some(s => s[0] === hand.id) && b('away', 'Put away', away)]
+      : [walksIn(room).map(w => h('button.btn.main', { type: 'button', onclick: () => startCard(o => walkCard(w, o)) }, ja ? ruby(WALKS_JA[w.id][0]) : w.name)), b('find', 'Find it', () => startCard(o => huntCard(room, inRoom(things, room), o))), b('names', 'Names', () => { names = !names; scene.label(names, writeName); tools(); bar.querySelector('[aria-pressed]')?.focus({ preventScroll: true }); }, { 'aria-pressed': String(names) }), b('plan', 'Floor plan', () => planSheet(room, id => go(id))), h('a.btn', { href: '#/room/homes' }, W('homes', 'Kinds of home')), h('a.btn', { href: '#/room/panels' + (PANELS.find(p => p.room === room) ? '/' + PANELS.find(p => p.room === room).id : '') }, W('panels', 'Buttons explained')),
+        h('div.rm-three', b('decorate', 'Decorate', () => decorate(true)), h('a.btn', { href: '#/room/things' }, W('things', 'Collection')), b('saved', 'Saved', rooms, ja ? {} : { 'aria-label': 'Saved rooms' }))]);
   }
-  function decorate(on) { if (hand) drop(true); deco = on; about.hidden = on; if (on && names) { names = false; scene.label(false); } page.classList.toggle('deco', on); scene.still(on); tray.hidden = !on; box.hidden = on; now.hidden = on; said.textContent = on ? 'Tap something to pick it up, or drag it where you want it.' : ''; if (!on) { undo = []; flush(); } tools(); drawTray(); bar.querySelector('.btn')?.focus({ preventScroll: true }); }
+  function decorate(on) { if (hand) drop(true); deco = on; about.hidden = on; if (on && names) { names = false; scene.label(false); } page.classList.toggle('deco', on); scene.still(on); tray.hidden = !on; box.hidden = on; now.hidden = on; fill(said, on ? (ja ? ruby('動[うご]かす 物[もの]を 押[お]して ください 。') : 'Tap something to pick it up, or drag it where you want it.') : ''); if (!on) { undo = []; flush(); } tools(); drawTray(); bar.querySelector('.btn')?.focus({ preventScroll: true }); }
 
   // ---- picking up and putting down ----
   function pick(id) { if (hand) drop(true); let at = things.find(s => s[0] === id); const away = at && railOf(at[1], things)?.in !== room, before = things; if (away) { things = putAway(things, id); at = null; } hand = { id, from: before, spot: at || null }; if (!at) { const s = findRoom(id, things, room); if (!s) { hand = null; things = before; said.textContent = 'There\'s no room for it just now. Try putting something away first.'; return; } things = [...things, s]; hand.spot = s; } draw(); marks(); tools(); scene.node(id)?.classList.add('held'); scene.look(hand.spot[2]); tell(); scene.el.focus({ preventScroll: true }); }
-  const tell = () => { said.textContent = `${thingOf(hand.id).name}, ${where(hand.spot)}. Tap a glowing place or use the arrow keys, then press Enter or Done.`; };
+  const tell = () => { said.textContent = `${thingOf(hand.id).name}, ${where(hand.spot)}. ${keyboard() ? 'Tap a glowing place or use the arrow keys, then press Enter or Done.' : 'Tap a glowing place, then Done.'}`; if (ja) fill(said, ruby(thingOf(hand.id).ja), '： ', ruby('光[ひか]って いる 所[ところ]を 押[お]して ください 。')); };
   // Every rail it could go on glows, where there's room.
   function marks() { const t = thingOf(hand.id), rest = things.filter(s => s[0] !== hand.id); fill(scene.mark, railsFor(t, rest, room).map(r => h('i', { class: 'rm-mark' + (r.id === hand.spot[1] ? ' on' : ''), style: `left:${r.x0}px;width:${r.x1 - r.x0}px;top:${r.hang ? r.y - 5 : r.y - 7}px` }))); }
   function put(spot) { const was0 = hand.from.find(s => s[0] === hand.id), near = was0 && railOf(was0[1], hand.from)?.in === room, next = move(near ? hand.from : putAway(hand.from, hand.id), spot); if (!next) return false; things = next; hand.spot = spot; draw(); marks(); scene.node(hand.id)?.classList.add('held'); return true; }
@@ -108,6 +117,6 @@ export function roomPage(page, part, sub) {
   const load = () => loadArt([...things.map(s => s[0]), ...Object.values(look)]).catch(() => toast('Some pictures couldn\'t be loaded. They\'ll appear once you\'re connected.'));
   if (!groupsIn(room).some(g => g[0] === group)) group = groupsIn(room)[0][0]; drawDoors(); tools(); load().then(() => { if (!alive) return; draw(); scene.wake(); });
   gifts().then(got => { if (!alive || !got.length) return; const n = got.map(thingOf).filter(Boolean); said.textContent = n.length === 1 ? `Something new for you: ${n[0].name}. It's in your collection.` : `${n.length} new things for you. They're in your collection.`; });
-  const hide = () => flush(), leave = () => { alive = false; flush(); scene.stop(); document.body.classList.remove('at-room'); removeEventListener('hashchange', leave); removeEventListener('pagehide', hide); }; addEventListener('pagehide', hide); setTimeout(() => addEventListener('hashchange', leave));
+  const hide = () => flush(), leave = () => { alive = false; flush(); scene.stop(); document.body.classList.remove('at-room'); for (const k of ['hashchange', 'rm-again']) removeEventListener(k, leave); removeEventListener('pagehide', hide); }; addEventListener('pagehide', hide); addEventListener('rm-again', leave); setTimeout(() => alive && addEventListener('hashchange', leave));
 }
 export const roomLink = () => h('a.tile.rm-link', { href: '#/room' }, h('span', h('strong', 'My Room'), h('span', 'Look round a Japanese home and make it yours')));

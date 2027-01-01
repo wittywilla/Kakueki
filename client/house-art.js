@@ -23,6 +23,30 @@ const genkan = shell('#F1E4C8', tiles(0, 392, 1400, 80, 62, '#B9B6AE', '#A3A098'
   + R(1030, 118, 92, 222, '#B98253', 6) + R(1038, 126, 76, 206, '#DDEEF2', 3) + p('M1048 214l44-60h14l-58 80z', '#fff', 'opacity=".7"')
   + R(1176, 130, 190, 12, '#B98253', 4) + [1200, 1252, 1304, 1346].map(x => ln(`M${x} 142v8q0 8 8 6`, INK, 3)).join('') + base(820, 571);
 
+// ---- the bedroom ----
+// Six mats under the futon, laid so that no four corners meet, and wood under the bed.
+export const SIX = ['ABBC', 'ADDC', 'EEFF'];
+const sixMats = (x, w) => { const u = w / 4, t = 250 / 3, seen = new Set(); return SIX.flatMap((row, y) => [...row].map((m, i) => { if (seen.has(m)) return ''; seen.add(m); const long = row[i + 1] === m, X = x + i * u, Y = 392 + y * t, W = long ? u * 2 : u, D = long ? t : t * 2; return r(X, Y, W, D, long ? '#CFCF94' : '#C4C688') + ln(long ? many(W / 7 | 0, k => `M${X + 4 + k * 7} ${Y + 5}v${D - 10}`) : many(D / 5 | 0, k => `M${X + 7} ${Y + 3 + k * 5}h${W - 14}`), '#AEB27680', 1) + (long ? r(X, Y, W, 5, '#3E6B52') + r(X, Y + D - 5, W, 5, '#3E6B52') : r(X, Y, 7, D, '#3E6B52') + r(X + W - 7, Y, 7, D, '#3E6B52')) + ln(`M${X} ${Y}h${W}v${D}h${-W}z`, '#8D9160', 1); })).join(''); };
+const folded = (x, y, w, t, f, l) => P(`M${x + 8} ${y}H${x + w - 8}Q${x + w + 4} ${y + t / 2} ${x + w - 8} ${y + t}H${x + 8}Q${x - 4} ${y + t / 2} ${x + 8} ${y}z`, f) + ln(`M${x + 14} ${y + t / 2}H${x + w - 4}`, l, 2);
+const coat = (x, f, n) => ln(`M${x} 112v-9q0-7 6-7`, '#8D999C', 3) + P(`M${x - 5} 112L${x - 24} 124L${x - 22} ${n}H${x + 22}L${x + 24} 124L${x + 5} 112z`, f) + ln(`M${x} 114V${n - 4}`, INK, 1.6);
+const bedroom = HALL(-1700) + HALL(1400) + `<path d="M0 40H1400V392H0zM480 108V286H680V108z" fill="#EFE6D6" fill-rule="evenodd"/>` + planks(612, 788) + sixMats(0, 612) + r(606, 392, 12, 250, '#A5774C') + r(-1300, 0, 4000, 42, '#F3EBDB') + r(-1300, 40, 4000, 8, '#D9C6A3') + base(410, 990) + [0, 1400].map(x => r(x - 9, 40, 18, 602, '#D6BE96') + ln(`M${x - 9} 40v602M${x + 9} 40v602`, wood2, 1.5)).join('')
+  // the closet, half open, with the bedding on its shelf
+  + R(34, 48, 376, 346, '#B98253', 3) + r(46, 118, 352, 272, '#6B4F3A') + r(46, 118, 174, 272, '#8A6A4E') + R(46, 262, 176, 12, '#D8B184', 2)
+  + folded(54, 226, 156, 34, '#FFF4E6', '#E3C8B0') + folded(54, 194, 156, 32, '#F2B7BE', '#D98E98') + folded(58, 164, 148, 30, '#A9C6E0', '#7FA3C4') + R(72, 146, 52, 18, '#fff', 8) + R(134, 146, 52, 18, '#fff', 8)
+  + R(56, 312, 92, 74, '#DCE8EA', 4) + ln('M56 336h92M90 325h24M90 356h24', '#8D999C', 3) + R(160, 330, 52, 56, '#E3C08E', 3) + ln('M160 346h52', '#B98650', 2.4) + [0, 1].map(i => R(44 + i * 180, 56, 176, 52, '#F6EEDC', 2) + p(`M${52 + i * 180} 98q40-22 80-8t80-8v20h-160z`, '#C9D3AE', 'opacity=".8"') + C(i ? 236 : 208, 84, 5, '#4A3434')).join('')
+  + R(232, 118, 168, 272, '#EADFC8', 2) + R(222, 118, 172, 272, '#F6EEDC', 2) + p('M230 330q42-40 82-18t76-12v60q-40 20-78 8t-80 8z', '#C9D3AE', 'opacity=".8"') + `<rect x="222" y="118" width="172" height="272" fill="none" stroke="#4A3434" stroke-width="5"/>` + C(240, 256, 7, '#4A3434')
+  // the window, with lace inside and thick curtains either side
+  + `<rect x="475" y="103" width="210" height="188" fill="none" stroke="#F8F4EA" stroke-width="11"/><rect x="469" y="97" width="222" height="200" fill="none" stroke="${INK}" stroke-width="2.6"/>` + ln('M580 108v178', '#F8F4EA', 8) + ln('M580 108v178', '#CFC6B2', 2)
+  + p('M482 104H598V318H482z', '#fff', 'opacity=".62"') + ln(many(7, i => `M${494 + i * 16} 104v212`), '#E4DCCB', 1.6) + ln('M482 318' + many(8, () => 'q7 7 14.500 0'), '#E4DCCB', 2) + P('M452 98H496Q500 210 484 332H452z', '#7FA3B8') + P('M664 98H708V332H676Q660 210 664 98z', '#7FA3B8') + ln('M464 100v230M476 100q3 120-2 230M684 100q-3 120 2 230M697 100v230', '#5E8299', 2) + ln('M442 94h276', wood2, 8) + C(440, 94, 6, '#D8B184') + C(720, 94, 6, '#D8B184')
+  // the air conditioner, its remote, and the wardrobe closet
+  + R(744, 58, 178, 60, white, 9) + ln('M754 72h158', '#DAD6CC', 2) + P('M758 102h150l-6 12H764z', '#DDE2E0', 2) + c(900, 88, 3, '#8CBF9A') + R(938, 158, 42, 84, '#EDE7DA', 6) + R(944, 150, 30, 80, white, 6) + R(949, 157, 20, 22, '#BFE0D0', 2) + c(954, 190, 4, '#E8873A') + c(964, 190, 4, '#7FB3CC') + c(954, 202, 4, '#C9CDCB') + c(964, 202, 4, '#C9CDCB') + ln('M951 214h16', '#C9CDCB', 4) + R(936, 218, 46, 26, '#EDE7DA', 5)
+  + R(1104, 68, 280, 326, '#D8B184', 3) + r(1114, 78, 260, 312, '#7A5C43') + ln('M1116 100h256', '#C9CDCB', 6) + coat(1168, '#5E7F8C', 270) + coat(1202, '#D98B6B', 226) + coat(1234, '#F2D9A0', 236) + R(1154, 336, 86, 52, '#E3C08E', 3) + ln('M1154 352h86', '#B98650', 2.4)
+  + P('M1114 78l17 12V396l-17-6z', '#EBCFA2') + P('M1131 90l15-12V390l-15 6z', '#F3E0BE') + [1246, 1310].map(x => R(x, 78, 64, 312, '#F3E0BE', 2) + R(x + 10, 92, 44, 126, '#EBCFA2', 2) + R(x + 10, 236, 44, 140, '#EBCFA2', 2)).join('') + R(1298, 222, 6, 26, steel, 3) + R(1316, 222, 6, 26, steel, 3);
+const NIGHT = R(618, 352, 122, 84, '#C98F5B', 4) + R(612, 346, 134, 12, '#D8A271', 4) + R(628, 366, 102, 28, '#E5C397', 2) + R(628, 400, 102, 28, '#E5C397', 2) + C(679, 380, 4, '#8A5C39') + C(679, 414, 4, '#8A5C39') + E(652, 344, 18, 5, '#8A5C39') + ln('M652 342v-44', '#8A5C39', 5) + `<path class="rm-lit" d="M636 250h32l12 48h-56z" fill="#FFF3D2" stroke="${INK}" stroke-width="2.6" stroke-linejoin="round"/>`;
+const BED = e(920, 470, 176, 7, '#3A2A3033') + R(748, 304, 18, 162, '#B97B4A', 6) + R(1074, 388, 16, 78, '#B97B4A', 5) + R(760, 424, 322, 26, '#C98F5B', 3) + P('M764 392H1076V424H764z', '#FFFDF7') + P('M770 394Q766 366 790 364H836Q852 368 848 394z', '#fff') + ln('M782 378q20-6 52 0', '#D9D3C6', 2) + P('M838 396Q836 376 860 374H1060Q1080 376 1078 398V432H838z', '#8FB7D8') + P('M838 396Q836 376 860 374H884Q878 404 880 432H838z', '#F4F1E8') + ln('M930 376q-6 28-2 54M986 376q-6 28-2 54M1040 376q-6 28-2 54', '#6F9BC0', 2.4);
+const SHIKI = e(354, 574, 224, 7, '#3A2A3033') + R(134, 464, 436, 108, '#FFFDF7', 16) + ln('M146 556H560', '#DAD3C2', 2.4), MAKURA = R(152, 486, 82, 58, '#fff', 18) + ln('M166 500q24-8 52 0M166 530q24 8 52 0', '#DAD3C2', 2.2);
+const KAKE = R(256, 456, 318, 110, '#F2B7BE', 18) + R(256, 456, 62, 110, '#FFF4E6', 16) + ln('M392 460v102M466 460v102M322 511h250', '#DB96A0', 2.2) + [[356, 484], [430, 538], [504, 484], [356, 538], [430, 484], [504, 538]].map(([x, y]) => many(5, i => `<ellipse cx="0" cy="-7" rx="4" ry="6" transform="translate(${x} ${y}) rotate(${i * 72})" fill="#FFF0F2"/>`) + c(x, y, 2.4, '#DB96A0')).join('');
+
 // ---- the kitchen ----
 const bin = (x, f, mark) => P(`M${x} 334h56l-5 64h-46z`, f) + R(x - 3, 322, 62, 14, f, 4) + R(x + 11, 352, 34, 20, '#fff', 3) + tx(x + 28, 366, mark, 10, INK);
 const kitchenWall = `<path d="M0 40H1400V392H0zM318 100V226H596V100z" fill="#F4EAD2" fill-rule="evenodd"/>`;
@@ -79,6 +103,7 @@ function ring8(x, y) { return many(4, i => `<path d="M0-6Q14-20 4-38Q-8-26 0-6z"
 
 export default {
   genkan: { back: genkan, pieces: [], light: [680, 90, 560] },
+  bedroom: { back: bedroom, open: true, pieces: [[440, NIGHT], [470, BED], [564, SHIKI], [565, MAKURA], [566, KAKE]], light: [780, 100, 620] },
   kitchen: { back: kitchen, open: true, pieces: [[480, chair(650) + chair(850)], [598, TABLE]], light: [640, 100, 620] },
   bath: { back: bath, pieces: [[562, TUB], [563, COVER]], light: [860, 90, 640] },
   toilet: { back: toilet, pieces: [], light: [700, 60, 480] },

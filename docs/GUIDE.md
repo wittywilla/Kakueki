@@ -228,9 +228,12 @@ Your streak counts the days you've studied. **A break only pauses it.** It never
 
 A Japanese house of your own, and a friendly way to learn what's in one. Choose **My Room** on the map.
 
-- **Look round.** There's an entrance, a tatami room, a kitchen, a bathroom, a toilet and a balcony. Choose a room from the floor plan, or go through its doors. Time, weather and season follow your device's clock.
+- **Look round.** There's an entrance, a tatami room, a bedroom, a kitchen, a bathroom, a toilet and a balcony. Choose a room from the floor plan, or go through its doors. Time, weather and season follow your device's clock.
 - **Tap anything** to hear its name, see its reading, and find out how it's used in real life.
-- **Take a walk.** Each walk goes through something step by step, such as coming home and taking your shoes off, or having a bath.
+- **Take a walk.** Each walk goes through something step by step, such as coming home and taking your shoes off, having a bath or laying out a futon.
+- **Buttons explained** shows the panels people struggle with most: the bath, the rice cooker, the air conditioner, the washing machine and the toilet. Press anything to hear what it says and what it does, or try a small job.
+- **Kinds of home** compares a small apartment, a modern house and an older one, with floor plans and what the letters in an advert mean.
+- **Japanese only** leaves English out, and **Level** makes the Japanese easier or fuller.
 - **Find it** names something in Japanese, and you look for it. There's no clock.
 - **Decorate.** Drag things, tap them, or use the keyboard: arrow keys move what you've picked up, **Enter** puts it down, and **Escape** puts it back. You can undo every step, change the mats, walls, doors, garden and view, and keep up to six arrangements.
 - **Collection** shows everything there is, with its price or how it's earned. Nothing is random, nothing ever runs out, and points can't be bought.

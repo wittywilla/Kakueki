@@ -2,7 +2,7 @@
 
 ## Next
 
-- **My Room:** a small Japanese house to look round and decorate, with an entrance, a tatami room, a kitchen, a bathroom, a toilet and a balcony. Tap anything to hear its name and find out how it's used. Guided walks go through coming home, having a bath and more.
+- **My Room:** a small Japanese house to look round and decorate, with an entrance, a tatami room, a bedroom, a kitchen, a bathroom, a toilet and a balcony. Tap anything to hear its name and find out how it's used. Guided walks go through coming home, having a bath and more. Try the buttons on a bath panel, rice cooker, air conditioner, washing machine and toilet, and see how three kinds of home differ. Turn on **Japanese only** to leave English out at any level.
 - **Much more for your points:** 149 objects, new looks for the room, over 50 more things for Mike to wear, and designs, cases, charms, sounds and gate effects for your card. Some are earned by studying. Nothing is random, nothing runs out, and points still can't be bought.
 - **Parental controls,** in every app, with or without a server. A PIN protects progress, accounts, servers, saved copies and links that leave the app, and learning stays open. [For parents](docs/PARENTS.md).
 - **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.

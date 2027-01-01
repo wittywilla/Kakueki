@@ -110,7 +110,7 @@ export const GOODS = [
   G('case', 'case-ki', '木[き]の ケース', 'Wooden case', 180, 'Small offcuts from a workshop that makes trays.', ['木[き]の 手触[てざわ]りが 好[す]きです 。', 'I like the feel of wood.']),
   G('case', 'case-chirimen', 'ちりめんの ケース', 'Crepe silk case', 240, 'A crinkled silk from Kyoto, in an old flower pattern.', ['ちりめんは 京都[きょうと]の 織物[おりもの]です 。', 'Chirimen is a cloth from Kyoto.']),
   G('case', 'case-makie', '蒔絵[まきえ]の ケース', 'Gold lacquer case', 1500, 'Gold dust sprinkled onto wet lacquer, by hand, in many thin layers.', ['金[きん]の 粉[こな]で 絵[え]を 描[か]きます 。', 'Pictures are drawn in gold powder.'], rare),
-  G('charm', 'charm-suzu', '鈴[すず]の ストラップ', 'Bell charm', 30, 'So you can find it at the bottom of your bag.', ['かばんの 中[なか]で 鈴[すず]が 鳴[な]った 。', 'A bell rang in my bag.'], { sound: 'ding' }),
+  G('charm', 'charm-suzu', '鈴[すず]の ストラップ', 'Bell charm', 30, 'So you can find it at the bottom of your bag.', ['かばんの 中[なか]で 鈴[すず]が 鳴[な]った 。', 'A bell rang in my bag.'], { sound: 'shrine-bell' }),
   G('charm', 'charm-onigiri', 'おにぎりの ストラップ', 'Rice ball charm', 50, 'Not real rice. Mike checked.', ['本物[ほんもの]みたいですね 。', 'It looks real, doesn\'t it?']),
   G('charm', 'charm-densha', '電車[でんしゃ]の ストラップ', 'Train charm', 60, 'A little train on a little train card.', ['小[ちい]さい 電車[でんしゃ]が 付[つ]いて います 。', 'There\'s a little train on it.']),
   G('charm', 'charm-teruteru', 'てるてる坊主[ぼうず]の ストラップ', 'Sunshine doll charm', 60, 'For a dry walk from the station.', ['傘[かさ]を 忘[わす]れました 。', 'I forgot my umbrella.'], summer),

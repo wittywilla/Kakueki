@@ -9,11 +9,26 @@ Nothing in the course depends on My Room. Points come only from studying and can
 | [`client/things.js`](../client/things.js) | The objects for the house: names, prices, sizes, where they can go, notes |
 | [`client/goods.js`](../client/goods.js) | Clothes, looks for the room, card extras, things for the station |
 | [`client/shop.js`](../client/shop.js) | `SHOP`, the full list of what can be owned, and what studying earns |
-| [`client/house.js`](../client/house.js) | The six rooms, what's built into them, and the guided walks |
+| [`client/house.js`](../client/house.js) | The seven rooms, what's built into them, and the guided walks |
+| [`client/house-ja.js`](../client/house-ja.js) | The same notes in Japanese, easier and fuller, and the page's own words in Japanese |
+| [`client/panels.js`](../client/panels.js) | The five appliance panels: their buttons, what each does, and small jobs to try |
+| [`client/homes.js`](../client/homes.js) | The three kinds of home: plans, facts and what's different in each |
 | [`client/room-rules.js`](../client/room-rules.js) | Every rule: places, overlaps, tidying a saved room, counting what's earned |
 | [`server/rooms.js`](../server/rooms.js) | Saving on the server. The phone app does the same in `mobile/inside/study.js` |
 
 The page, the server and the phone app all run `room-rules.js`, so they can't disagree.
+
+## Pages, levels and Japanese only
+
+| Address | Page |
+|---|---|
+| `#/room` | The tatami room |
+| `#/room/<genkan, bedroom, kitchen, bath, toilet or balcony>` | The other rooms |
+| `#/room/panels/<bath, rice, aircon, washer or toilet>` | A panel, button by button |
+| `#/room/homes/<apartment, modern or older>` | A kind of home |
+| `#/room/things`, `#/room/wear` | The collection, and Mike's wardrobe |
+
+The level (`kk-ride-level`) and the Japanese-only switch (`kk-only-ja`) are shared with My Station and stay on the device. Each note in `house-ja.js` has two versions: an easy one for N5 and N4, and a fuller one for N3 and up. Every sound goes through `sfx()` in `client/sound.js`. One that this version doesn't have is silent, and its button isn't shown.
 
 ## Points and prices
 

@@ -106,3 +106,32 @@ test('buying, gifts and rooms on the server', async t => {
   // It all comes along in an export, and somebody else sees none of it.
   assert.equal((await me('GET', '/api/export')).body.rooms.length, 1); const other = await user('Ben'), s = (await other('GET', '/api/state')).body; assert.deepEqual(s.rooms, []); assert.ok(!s.wallet.owned.includes('kokeshi'));
 });
+
+// ---- the house as a guide ----
+test('no four corners of the mats ever meet, which is a layout for sad occasions', async () => {
+  const { MATS } = await import('../client/room-scene.js'), { SIX } = await import('../client/house-art.js');
+  for (const rows of [MATS, SIX]) { for (let y = 1; y < rows.length; y++) for (let x = 1; x < rows[0].length; x++) assert.ok(new Set([rows[y - 1][x - 1], rows[y - 1][x], rows[y][x - 1], rows[y][x]]).size < 4, `${rows} at ${x},${y}`); const n = {}; for (const m of rows.join('')) n[m] = (n[m] || 0) + 1; assert.ok(Object.values(n).every(k => k === 2), 'every mat is two squares'); }
+});
+test('the house can be read in Japanese alone, at two levels', async () => {
+  const { NOTES, WALKS_JA, PAGE } = await import('../client/house-ja.js'), read = (id, s) => { for (const q of segments(s)) assert.ok(!hasKanji(q.t) || q.r, `${id}: ${q.t} has no reading`); }, want = ROOMS.flatMap(r => [r.id, ...r.fixed.map(f => `${r.id}/${f.id}`)]);
+  assert.deepEqual(Object.keys(NOTES).sort(), want.sort()); for (const [k, two] of Object.entries(NOTES)) { assert.equal(two.length, 2, k); two.forEach(s => { read(k, s); assert.ok(!/[a-z]{3}/i.test(s), k); }); }
+  for (const w of WALKS) { const [name, steps] = WALKS_JA[w.id]; assert.equal(steps.length, w.steps.length, w.id); [name, ...steps].forEach(s => read(w.id, s)); } for (const [k, s] of Object.entries(PAGE)) read(k, s);
+});
+test('every panel works, and every task can be done', async () => {
+  const { PANELS, panelOf } = await import('../client/panels.js'), read = (id, s) => { for (const q of segments(s)) assert.ok(!hasKanji(q.t) || q.r, `${id}: ${q.t} has no reading`); };
+  for (const p of PANELS) { const ids = p.keys.map(k => k.id); assert.equal(new Set(ids).size, ids.length); assert.ok(roomOf(p.room), p.id); for (const s of [p.ja, p.easy, p.idle]) read(p.id, s); for (const k of p.keys) { for (const s of [k.ja, k.easy, k.screen]) read(`${p.id} ${k.id}`, s); assert.ok(k.by || k.screen, k.id); assert.ok(k.note.length > 15); } for (const t of p.tasks) { read(p.id, t.ja); assert.ok(t.ask && t.keys.length && t.keys.every(k => ids.includes(k)), t.ask); } }
+  for (const r of ROOMS) for (const f of r.fixed) if (f.panel) assert.ok(panelOf(f.panel), f.id);
+});
+test('three homes, each with a plan and a picture of everything in it', async () => {
+  const { HOMES, DECODE } = await import('../client/homes.js'), art = (await import('../client/homes-art.js')).default, read = (id, s) => { for (const q of segments(s)) assert.ok(!hasKanji(q.t) || q.r, `${id}: ${q.t} has no reading`); }; assert.equal(HOMES.length, 3);
+  for (const h of HOMES) { for (const s of [h.ja, h.whereJa, h.easy, ...h.facts.flatMap(f => [f[1], f[3]]), ...h.items.flatMap(i => [i.ja, i.note, i.easy, i.ex[0]])]) read(h.id, s); for (const i of h.items) assert.ok(art[i.id], i.id);
+    for (const p of h.plans) for (const [a, kana, x, y, w, d] of p.rooms) { assert.ok(!hasKanji(a) || kana, a); assert.ok(x >= 0 && y >= 0 && x + w <= p.w && y + d <= p.h); for (const [b, , x2, y2, w2, d2] of p.rooms) if (a !== b) assert.ok(x + w <= x2 || x2 + w2 <= x || y + d <= y2 || y2 + d2 <= y, `${h.id}: ${a} and ${b} overlap`); } } DECODE.forEach(d => { read(d[0], d[0]); read(d[0], d[1]); });
+});
+test('nothing here makes its own way to the speakers', () => {
+  for (const f of readdirSync(client).filter(f => /^(room|house|home|card-more|collect|things|goods|panels|wardrobe)/.test(f) && f.endsWith('.js'))) assert.ok(!/AudioContext|new Audio\(/.test(readFileSync(new URL(f, client), 'utf8')), f);
+});
+test('the collection and wardrobe have all their words in Japanese, each kanji with a reading', async () => {
+  const { SHELF } = await import('../client/house-ja.js'), { THEMES, GROUPS } = await import('../client/things.js');
+  for (const x of [...THEMES, ...GROUPS]) assert.ok(SHELF[x.id], x.id);
+  for (const [k, v] of Object.entries(SHELF)) assert.doesNotMatch(v.replace(/[一-龠々]+\[[ぁ-ん]+\]/g, ''), /[一-龠]/, k);
+});
