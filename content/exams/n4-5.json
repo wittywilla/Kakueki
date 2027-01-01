@@ -495,7 +495,7 @@
       "id": "n4e-l-36",
       "section": "language",
       "type": "composition",
-      "stem": "わたしは まだ、 ＿＿ ＿＿ ★ ＿＿ いません。",
+      "stem": "わたしは まだ、＿＿ ＿＿ ★ ＿＿ いません。",
       "options": [
         "きめて",
         "何時の",
@@ -509,7 +509,7 @@
       "id": "n4e-l-37",
       "section": "language",
       "type": "composition",
-      "stem": "新しい 店は、 ＿＿ ＿＿ ★ ＿＿ です。",
+      "stem": "新しい 店は、＿＿ ＿＿ ★ ＿＿ です。",
       "options": [
         "前の",
         "広い",
@@ -1335,7 +1335,7 @@
       "spokenOptions": true,
       "options": [
         "小学校で 教えて います。",
-        "毎日 八時間です。",
+        "毎日 八時間ぐらいです。",
         "駅の 近くです。"
       ],
       "answer": 0,
@@ -1354,7 +1354,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "うん、外に 出て いるよ。",
+        "うん、いま 外に 出て いるよ。",
         "ううん、電話しなかった。",
         "ごめん、もう ねて いたんだ。"
       ],
@@ -1376,7 +1376,7 @@
       "options": [
         "いいえ、はじめて 食べます。",
         "そこの ソースを つけて ください。",
-        "ええ、もう 食べました。"
+        "ええ、もう ぜんぶ 食べました。"
       ],
       "answer": 1,
       "explain": "どうやって asks for the way to do it, so tell them: dip it in the sauce. The other two are about whether you've had it before."
@@ -1396,7 +1396,7 @@
       "options": [
         "いいえ、かえて いません。",
         "わかりました。ありがとうございます。",
-        "それでは、三時間 待ちます。"
+        "それでは、ここで 三時間 待ちますね。"
       ],
       "answer": 1,
       "explain": "It's a message about a new time, so you just say you've got it. 三時から is a starting time and 三時間 is three hours."

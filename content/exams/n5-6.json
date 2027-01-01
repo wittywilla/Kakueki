@@ -117,7 +117,7 @@
       "id": "n5f-l-09",
       "section": "language",
       "type": "orthography",
-      "stem": "<u>はは</u>は りょうりが じょうずです。",
+      "stem": "あの 人は わたしの <u>はは</u>です。",
       "options": [
         "毎",
         "母",
@@ -453,7 +453,7 @@
       "id": "n5f-l-33",
       "section": "language",
       "type": "composition",
-      "stem": "すみません、 ＿＿ ＿＿ ★ ＿＿ 。",
+      "stem": "すみません、＿＿ ＿＿ ★ ＿＿。",
       "options": [
         "ここに",
         "とめないで",
@@ -467,7 +467,7 @@
       "id": "n5f-l-34",
       "section": "language",
       "type": "composition",
-      "stem": "この りんごは ＿＿ ＿＿ ★ ＿＿ 。",
+      "stem": "この りんごは ＿＿ ＿＿ ★ ＿＿。",
       "options": [
         "です",
         "いくら",
