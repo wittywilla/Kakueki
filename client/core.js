@@ -46,10 +46,13 @@ export const cardKey = (item, skill) => item + '\n' + skill;
 export const card = (item, skill = 'recognise') => S.cards.get(cardKey(item, skill));
 export const known = id => { const c = card(id); return !!c && c.rating > 1; };
 
+// Which stretch of progress this is. A reset starts a new one, and nothing made before it is ever sent again (server/ERASING.md).
+export const era = () => S.data?.era || '', ours = r => (r.era || '') === era();
 export async function api(path, body) {
+  if (body && S.data?.era !== undefined) body = { era: S.data.era, ...body };
   const r = await fetch('/api/' + path, body ? { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) } : {});
   const data = await r.json().catch(() => ({}));
-  if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status !== 401 && r.status !== 423) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
+  if (!r.ok) { const e = new Error(data.error || 'Something went wrong. Please try again.'); e.status = r.status; e.data = data; if (r.status === 409 && data.reset) dispatchEvent(new Event('kk-reset')); else if (r.status !== 401 && r.status !== 423) dispatchEvent(new CustomEvent('kk-api', { detail: `${path.split('?')[0]} (${r.status})` })); throw e; }
   return data;
 }
 const store = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
@@ -84,12 +87,12 @@ function useState(d) {
 }
 export const now = () => Date.now() + (S.skew || 0);
 const qKey = () => 'kk-queue-' + (S.user?.name || '').toLowerCase();
-const queue = () => store.get(qKey()) || [];
+const queue = () => (store.get(qKey()) || []).filter(ours); // answers from before a reset are left out, and go the next time this is saved
 const local = r => { const k = cardKey(r.item, r.skill), c = S.cards.get(k); S.cards.set(k, { ...(c || { item: r.item, skill: r.skill, s: 1, d: 5, reps: 0, lapses: 0 }), rating: r.rating, last: r.ts, due: r.ts + (r.rating === 1 ? 600000 : Math.max(86400000, (c?.s || 1) * 86400000)) }); };
 export const dayId = (d = new Date()) => `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`;
 let sending = null;
 export function record(list) {
-  const rows = list.map(r => ({ id: uid(), ts: now(), ...r })); if (!rows.length) return Promise.resolve();
+  const rows = list.map(r => ({ id: uid(), ts: now(), era: era(), ...r })); if (!rows.length) return Promise.resolve();
   store.set(qKey(), [...queue(), ...rows]); rows.forEach(local); return flush();
 }
 export function flush() {
@@ -102,7 +105,7 @@ export function flush() {
         for (const c of r.cards) S.cards.set(cardKey(c.item, c.skill), c);
         S.data.progress = r.progress; S.data.wallet = r.wallet; for (const x of q) S.data.reviews.push([x.ts, 0, x.rating]);
       }
-    } catch (e) { if (e.status) toast(e.message); } finally { sending = null; }
+    } catch (e) { if (e.status && !e.data?.reset) toast(e.message); } finally { sending = null; }
   })();
 }
 addEventListener('online', () => S.user && flush());

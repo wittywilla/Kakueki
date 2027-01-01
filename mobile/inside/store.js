@@ -23,12 +23,12 @@ export function createStore(idb = globalThis.indexedDB) {
     const { t, over, rev } = b, at = n => t.objectStore(n); let changed = false;
     try {
       if (M?.rev !== rev) { // the first time, or another tab has saved something
-        const [settings, course, count, ...rows] = await Promise.all([ask(at('about').get('settings')), ask(at('about').get('course')), ask(at('reviews').count()), ...TABLES.map(n => (n === 'reviews' ? [] : ask(at(n).getAll())))]);
-        M = { rev, settings, course, count, rows: Object.fromEntries(TABLES.map((n, i) => [n, new Map(rows[i].map(r => [keyOf(n, r), r]))])) };
+        const [settings, course, era, count, ...rows] = await Promise.all([ask(at('about').get('settings')), ask(at('about').get('course')), ask(at('about').get('era')), ask(at('reviews').count()), ...TABLES.map(n => (n === 'reviews' ? [] : ask(at(n).getAll())))]);
+        M = { rev, settings, course, era, count, rows: Object.fromEntries(TABLES.map((n, i) => [n, new Map(rows[i].map(r => [keyOf(n, r), r]))])) };
       }
       const touch = () => { if (!changed) { changed = true; at('about').put(++M.rev, 'rev'); } };
       const out = await work({
-        get settings() { return M.settings; }, get course() { return M.course; }, get count() { return M.count; },
+        get settings() { return M.settings; }, get course() { return M.course; }, get era() { return M.era; }, get count() { return M.count; },
         set: (k, v) => { touch(); M[k] = v; at('about').put(v, k); },
         kept: async () => await ask(at('about').get('kept')) || [], keep(list) { touch(); at('about').put(list, 'kept'); }, // copies from before something was brought in
         rows: n => [...M.rows[n].values()], get: (n, ...k) => M.rows[n].get(k.join('\n')),

@@ -1,0 +1,87 @@
+import test from 'node:test'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto'; import { mkdtempSync, readFileSync, readdirSync, rmSync, statSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
+import { createApp } from '../server/index.js'; import { recentLog, keepLog } from '../server/log.js';
+const K = s => createHash('sha256').update(s).digest('hex'), ID = n => ({ name: n, salt: K('s' + n).slice(0, 32), key: K(n), recovery: K('r' + n) }), today = new Date().toISOString().slice(0, 10); keepLog();
+async function open(t) {
+  const dir = mkdtempSync(join(tmpdir(), 'kk-erase-')), app = createApp({ dataDir: dir, allowSignup: true }); await new Promise(r => app.server.listen(0, '127.0.0.1', r)); t.after(() => { app.server.close(); app.server.closeAllConnections(); try { app.db.close(); } catch {} rmSync(dir, { recursive: true, force: true, maxRetries: 5 }); });
+  const at = `http://127.0.0.1:${app.server.address().port}/api/`, who = async (name, how = 'signup') => { let cookie = ''; const ask = async (path, body) => { const r = await fetch(at + path, { method: body ? 'POST' : 'GET', headers: { 'content-type': 'application/json', cookie }, body: body && JSON.stringify(body) }), c = r.headers.get('set-cookie'); if (c) cookie = c.split(';')[0]; return { status: r.status, ...(await r.json().catch(() => ({}))) }; }; ask.token = () => cookie.split('=')[1]; if (name) assert.equal((await ask(how, ID(name))).status, 200); return ask; };
+  const words = app.content.items.filter(i => i.kind === 'vocab').map(i => i.id), kana = app.content.items.find(i => i.kind === 'kana').id, count = (t, id) => app.db.prepare(`SELECT count(*) n FROM "${t}" WHERE user=?`).get(id).n, idOf = name => app.db.prepare('SELECT id FROM users WHERE name=?').get(name)?.id;
+  // Something in every part of Kakueki.
+  const study = async (ask, tag) => {
+    const era = (await ask('state')).era, go = async (p, b) => assert.equal((await ask(p, { era, ...b })).status, 200, p);
+    await go('reviews', { reviews: words.slice(0, 30).map((item, i) => ({ id: `${tag}-answer-${i}`, item, skill: 'recognise', rating: 3, ts: Date.now() - 1000 * i, source: tag.slice(0, 18) })), day: today, zone: 0 }); await go('known', { items: words.slice(40, 45) }); await go('writing', { rows: [{ item: kana, stage: 2, clean: 1, tries: 3, ts: Date.now() }], day: today }); await go('tap', { day: today });
+    await go('journeys', { id: app.content.journeys[0].id, score: 2, total: 3 }); await go('scenes', { id: app.content.spoken.talks[0].id, ending: 'done', day: today }); await go('buy', { id: 'cap' }); await go('settings', { theme: 'dark', line: 'N3', voice: tag + '-voice' });
+    const qs = (await ask('exam?level=N5')).questions.slice(0, 3); await go('exam', { level: 'N5', ids: qs.map(q => q.id), answers: {}, seconds: 9 }); await go('report', { kind: 'idea', text: tag + ' wrote this report', logs: tag + ' logs' });
+    const { era: _, ...file } = await ask('export'); await go('join', { id: tag + '-join-1', how: 'combine', file: JSON.stringify({ ...file, status: undefined }) }); assert.equal((await ask('join')).kept.length, 1);
+  };
+  const owner = await who('Owner'); await owner('admin/unlock', { key: K('Owner') }); return { app, dir, who, study, owner, count, idOf, words, set: b => owner('admin/settings', b) };
+}
+// Every file there is, looked through byte by byte.
+const everywhere = (dir, text, skip) => readdirSync(dir, { recursive: true }).filter(f => !skip?.test(f) && statSync(join(dir, f)).isFile()).filter(f => { const b = readFileSync(join(dir, f)); return b.includes(text) || b.includes(Buffer.from(text, 'utf16le')); });
+
+test('every table that belongs to someone is written down, and goes with them', async t => {
+  const { app } = await open(t), doc = readFileSync(new URL('../server/ERASING.md', import.meta.url), 'utf8'), db = app.db;
+  for (const { name } of db.prepare("SELECT name FROM sqlite_schema WHERE type='table'").all()) {
+    const cols = db.prepare(`PRAGMA table_info("${name}")`).all().map(c => c.name); assert.ok(doc.includes(`| ${name} |`) || name === 'secrets', `${name} isn't in server/ERASING.md: say what a reset and a deletion do to it`);
+    if (cols.includes('user')) assert.ok(db.prepare(`PRAGMA foreign_key_list("${name}")`).all().some(k => k.table === 'users' && k.on_delete === 'CASCADE'), name); else assert.ok(['users', 'secrets'].includes(name), `${name}: whose is it?`);
+  }
+});
+test('resetting erases progress and keeps the account', async t => {
+  const { who, study, count, idOf, app } = await open(t), a = await who('Ada'), b = await who('Ada', 'login'), c = await who('Cy'), id = idOf('Ada'); await study(a, 'ada'); await study(c, 'cy');
+  const see = await a('erase'); assert.deepEqual([see.reset, see.delete, see.wipes], [{ mode: 'self', request: null }, { mode: 'self', request: null }, false]); assert.deepEqual(see.has, { words: 35, answers: 30, days: 1, stories: 2, writing: 1, tests: 1, reports: 1 });
+  assert.equal((await a('erase', { what: 'reset', mode: 'self', key: K('wrong') })).status, 403); assert.equal((await a('erase', { what: 'reset', mode: 'self' })).status, 400); assert.equal((await a('erase', { what: 'all', mode: 'self', key: K('Ada') })).status, 400); assert.equal(count('reviews', id), 30, 'nothing yet');
+  const was = await c('state'), r = await a('erase', { what: 'reset', mode: 'self', key: K('Ada') }); assert.ok(r.done && /^[0-9a-f]{16}$/.test(r.era));
+  for (const x of ['cards', 'reviews', 'journeys', 'scenes', 'writing', 'wallet', 'exams']) assert.equal(count(x, id), 0, x); assert.equal(count('reports', id), 1); assert.equal(count('joins', id), 1);
+  const s = await a('state'); assert.equal(s.settings.theme, 'dark'); assert.equal(s.settings.line, undefined); assert.equal(s.wallet.points, 0); assert.deepEqual(s.wallet.taps, []); assert.equal((await b('state')).status, 200, 'still signed in'); assert.deepEqual((await a('join')).kept, [], 'the backups are progress too');
+  const now = await c('state'); assert.deepEqual([now.cards, now.wallet], [was.cards, was.wallet], 'nobody else is touched'); assert.equal((await who('Ada', 'login').then(x => x('state'))).status, 200);
+  assert.equal(app.db.prepare('PRAGMA integrity_check').get().integrity_check, 'ok');
+});
+test('nothing from before a reset comes back, from any device', async t => {
+  const { who, study, count, idOf, words } = await open(t), a = await who('Ada'), b = await who('Ada', 'login'), id = idOf('Ada'); await study(a, 'ada'); const old = (await b('state')).era, file = JSON.stringify(await b('export')), ahead = Date.now() + 9e7;
+  const one = (x, ts = ahead) => ({ reviews: [{ id: x, item: words[0], skill: 'recognise', rating: 3, ts }], day: today, zone: 0 }); await a('erase', { what: 'reset', mode: 'self', key: K('Ada') });
+  const late = [['reviews', one('late')], ['known', { items: [words[1]] }], ['tap', { day: today }], ['writing', { rows: [], day: today }], ['scenes', { id: 'x', ending: 'done' }], ['buy', { id: 'cap' }], ['journeys', { id: 'x' }], ['exam', { level: 'N5' }], ['join', { id: 'ada-join-2', how: 'combine', file }]];
+  for (const [p, body] of late) for (const e of [{ era: old }, {}, { era: null }]) { const r = await b(p, { ...body, ...e }); assert.equal(r.status, 409, p); assert.equal(r.reset, true); }
+  for (const x of ['cards', 'reviews', 'wallet', 'writing']) assert.equal(count(x, id), 0, x);
+  const { era } = await b('state'); assert.notEqual(era, old); assert.equal((await b('join', { id: 'ada-join-1', how: 'combine', file, era })).again, true); assert.equal(count('reviews', id), 0, 'a late retry does nothing'); assert.equal((await b('reviews', { ...one('new'), era })).status, 200); assert.equal(count('reviews', id), 1);
+  const c = await who('Cy'); assert.equal((await c('reviews', one('fine'))).status, 200, 'an older app works until there\'s been a reset');
+});
+test('after a deletion, nothing of them is left in the database or the data folder', async t => {
+  const { who, study, owner, app, dir, idOf } = await open(t), name = 'Zephyrine Quokka', a = await who(name), b = await who(name, 'login'), c = await who('Cy'); await study(c, 'cymbal'); await study(a, 'zephyr'); const id = idOf(name), u = app.db.prepare('SELECT * FROM users WHERE id=?').get(id);
+  const traces = [name, 'zephyr-answer', 'zephyr-voice', 'zephyr wrote', 'zephyr logs', 'zephyr-join', 'zephyr', u.pass, u.salt, u.recovery, u.era, K(a.token()), K(b.token())]; app.db.exec('PRAGMA wal_checkpoint(PASSIVE)'); for (const x of traces) assert.ok(everywhere(dir, x).length, 'the search itself works: ' + x);
+  await owner('admin/backup', { do: 'make' }); assert.deepEqual((await a('erase')).backups, { daily: false, days: 7, other: true });
+  const r = await a('erase', { what: 'delete', mode: 'self', key: K(name) }); assert.ok(r.gone); assert.equal((await a('state')).status, 401); assert.equal((await b('state')).status, 401, 'every device'); assert.equal((await b('reviews', { reviews: [] })).status, 401); assert.equal((await (await who())('login', ID(name))).status, 401);
+  for (const x of traces) assert.deepEqual(everywhere(dir, x, /^backups/), [], x); for (const { name: n } of app.db.prepare("SELECT name FROM sqlite_schema WHERE type='table'").all()) if (app.db.prepare(`PRAGMA table_info("${n}")`).all().some(k => k.name === 'user')) assert.equal(app.db.prepare(`SELECT count(*) n FROM "${n}" WHERE user=?`).get(id).n, 0, n);
+  assert.ok(everywhere(dir, 'cymbal').length, 'someone else\'s is still there'); assert.equal((await c('state')).cards.length, 35); assert.equal(everywhere(join(dir, 'backups'), name).length, 1, 'as the page says, older backups still have it'); assert.ok(!JSON.stringify(recentLog()).includes('Zephyr'));
+});
+test('a new account never inherits anything from the one before it', async t => {
+  const { who, study, idOf } = await open(t), a = await who('Ada'), id = idOf('Ada'); await study(a, 'ada'); const { ticket } = await a('join/ticket', {}), { era } = await a('state'); await a('erase', { what: 'delete', mode: 'self', key: K('Ada') });
+  const b = await who('Ada'); assert.equal(idOf('Ada'), id, 'the number is used again'); assert.equal((await (await who())('join/arrive', { ticket })).status, 401); assert.equal((await b('reviews', { reviews: [], era })).status, 409); assert.equal((await b('state')).cards.length, 0);
+});
+test('wrong passwords are limited as for signing in, together with signing in', async t => {
+  const { who, count, idOf, study } = await open(t), a = await who('Ada'); await study(a, 'ada'); const bad = () => a('erase', { what: 'delete', mode: 'self', key: K('guess') }), all = []; for (let i = 0; i < 9; i++) all.push((await bad()).status); assert.deepEqual(all, [...Array(8).fill(403), 429]);
+  const b = await who(); assert.equal((await b('login', { ...ID('Ada'), key: K('x') })).status, 401); assert.equal((await b('login', { ...ID('Ada'), key: K('x') })).status, 401); assert.equal((await b('login', ID('Ada'))).status, 429, 'the guesses above count here too'); assert.equal((await a('erase', { what: 'delete', mode: 'self', key: K('Ada') })).status, 429, 'even the right one waits'); assert.ok(idOf('Ada') && count('cards', idOf('Ada')));
+});
+test('asking the owner: withdrawn, declined, asked again and approved', async t => {
+  const { who, study, owner, set, idOf, count, dir } = await open(t), a = await who('Ada'), id = idOf('Ada'); await study(a, 'ada'); assert.equal((await set({ resetProgress: 'ask', deleteAccount: 'ask' })).status, 200);
+  const ask = what => a('erase', { what, mode: 'ask', key: K('Ada') }), list = async () => (await owner('admin/erasures')).waiting, say = (w, yes) => owner('admin/erasure', { user: w.user, what: w.what, ts: w.ts, do: yes });
+  assert.equal((await a('erase', { what: 'delete', mode: 'ask', key: K('no') })).status, 403); assert.deepEqual(await list(), []); assert.equal((await ask('delete')).waiting.status, 'waiting'); const [w] = await list(); assert.deepEqual([w.user, w.name, w.what, w.has], [id, 'Ada', 'delete', (await a('erase')).has]); assert.equal((await owner('admin')).erasures, 1); assert.deepEqual((await ask('delete')).waiting.ts, w.ts, 'asking twice is one request');
+  await a('erase/withdraw', { what: 'delete' }); assert.deepEqual(await list(), []); assert.equal((await say(w, 'approve')).status, 404, 'it was withdrawn while the owner was looking'); assert.ok(idOf('Ada'));
+  await ask('reset'); const [x] = await list(); assert.equal((await say(x, 'decline')).status, 200); assert.equal((await a('erase')).reset.request.status, 'declined'); assert.equal((await say(x, 'approve')).status, 404); assert.equal(count('reviews', id), 30);
+  await ask('reset'); assert.equal((await say((await list())[0], 'approve')).status, 200); assert.equal(count('reviews', id), 0); assert.equal((await a('erase')).reset.request, null);
+  await ask('delete'); await set({ deleteAccount: 'off' }); assert.equal((await list()).length, 1, 'still waiting after a change'); assert.equal((await say((await list())[0], 'maybe')).status, 400); assert.equal((await say((await list())[0], 'approve')).status, 200); assert.equal((await a('state')).status, 401); assert.equal(idOf('Ada'), undefined); assert.ok(!readdirSync(dir).includes('backups'), 'no backup was made of someone who asked to go');
+  const b = await who('Bo'); for (const p of ['admin/erasures', 'admin']) assert.equal((await b(p)).status, 403); assert.equal((await b('admin/erasure', { user: 1, what: 'delete', ts: 1, do: 'approve' })).status, 403); assert.ok(!/Ada/.test(JSON.stringify(recentLog()))); assert.ok(recentLog().some(l => /approved a request to delete an account/.test(l.text)));
+});
+test('the server keeps to the owner\'s choice, whatever the page says', async t => {
+  const { who, set, idOf, owner } = await open(t), a = await who('Ada'), go = (what, mode) => a('erase', { what, mode, key: K('Ada') });
+  await set({ deleteAccount: 'off' }); for (const m of ['self', 'ask', 'off', undefined]) { const r = await go('delete', m); assert.deepEqual([r.status, r.changed], [403, true]); } assert.ok(idOf('Ada')); assert.equal((await a('erase')).delete.mode, 'off'); assert.equal((await go('reset', 'self')).done, true, 'the two are separate');
+  await set({ deleteAccount: 'ask' }); let r = await go('delete', 'self'); assert.deepEqual([r.status, r.changed], [409, true]); assert.equal((await a('erase')).delete.request, null); await set({ deleteAccount: 'self' }); r = await go('delete', 'ask'); assert.equal(r.status, 409); assert.ok(idOf('Ada'), 'they were told the owner would decide');
+  const [mid] = await Promise.all([go('delete', 'self'), set({ deleteAccount: 'off' })]); assert.ok(mid.gone || mid.changed); await set({ deleteAccount: 'nonsense' }); assert.equal((await owner('admin')).deleteAccount, 'off');
+});
+test('a server is never left without its owner', async t => {
+  const { who, owner, set, idOf } = await open(t), go = what => owner('erase', { what, mode: 'self', key: K('Owner') }); await who('Ada'); await set({ resetProgress: 'off', deleteAccount: 'self' }); let see = await owner('erase'); assert.deepEqual([see.reset.mode, see.delete.mode], ['self', 'owner']);
+  assert.equal((await go('delete')).status, 403); assert.ok(idOf('Owner')); assert.equal((await go('reset')).done, true); assert.equal((await (await who('Ada', 'login'))('erase')).reset.mode, 'off');
+});
+test('in the desktop app, the only person there can erase it all', async t => {
+  process.env.KAKUEKI_DESKTOP = '1'; t.after(() => { delete process.env.KAKUEKI_DESKTOP; }); const { who, owner, dir } = await open(t), b = await who('Zephyrine'), go = () => owner('erase', { what: 'delete', mode: 'self', key: K('Owner') }); await owner('admin/backup', { do: 'make' }); assert.equal((await go()).status, 403, 'someone else is there');
+  await b('erase', { what: 'delete', mode: 'self', key: K('Zephyrine') }); assert.equal((await owner('erase')).wipes, true); assert.ok((await go()).gone); assert.deepEqual(readdirSync(join(dir, 'backups')), []); assert.deepEqual(everywhere(dir, 'Zephyrine'), []); assert.deepEqual(everywhere(dir, 'Owner', /course/), []); // the course has that word too
+  assert.equal((await owner('status')).needsSetup, true);
+});

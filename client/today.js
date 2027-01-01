@@ -1,5 +1,5 @@
 // "Today": one button for a balanced session of about 5, 10 or 20 minutes, and practice for whatever keeps going wrong.
-import { S, h, fill, dueCards, now, dayId, shuffle, silent, setting, LINES, noteGame } from './core.js';
+import { S, era, ours, h, fill, dueCards, now, dayId, shuffle, silent, setting, LINES, noteGame } from './core.js';
 import { startLesson, startReview, practise, play, summary, nextStop, stationState } from './learn.js';
 import { halves, reply, scene, pickForm } from './drills.js';
 import { sayable, canTalk } from './speak.js';
@@ -13,8 +13,8 @@ const DAY = 86400000;
 export const SIZES = { 5: { reviews: 8, fresh: 4, lines: 2, fun: 'quick' }, 10: { reviews: 20, fresh: 0, lines: 2, fun: 'manga' }, 20: { reviews: 40, fresh: 0, lessons: 2, lines: 3, fun: 'quest' } };
 // Kept on this device, and fresh each morning.
 const key = () => 'kk-today-' + (S.user?.name || '').toLowerCase();
-const load = () => { try { const t = JSON.parse(localStorage.getItem(key())); if (t?.day === dayId()) return t; if (t) return { day: dayId(), size: t.size, done: [] }; } catch {} return { day: dayId(), size: 10, done: [] }; };
-const save = t => { try { localStorage.setItem(key(), JSON.stringify(t)); } catch {} };
+const load = () => { try { const t = JSON.parse(localStorage.getItem(key())); if (t?.day === dayId() && ours(t)) return t; if (t) return { day: dayId(), size: t.size, done: [] }; } catch {} return { day: dayId(), size: 10, done: [] }; };
+const save = t => { try { localStorage.setItem(key(), JSON.stringify({ ...t, era: era() })); } catch {} };
 
 // Missed last time, or forgotten again and again and still shaky. The worst come first.
 export function trickyCards(at = now()) {

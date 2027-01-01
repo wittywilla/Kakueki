@@ -209,6 +209,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
 | **Help** | The tutorial, this guide, and reporting an issue |
+| **Reset or delete** | Starting again, or [deleting your account](#start-again-or-delete-your-account). Without a server, erasing everything on this device |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 | **This app** | On a phone or tablet: a copy of your progress, or which server you use |
 
@@ -274,6 +275,23 @@ Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a s
 - **Your data:** **Export my data** saves your progress as a file.
 
 Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.
+
+## Start again, or delete your account
+
+Both are in **Settings > Reset or delete**. First you see exactly what's erased and what stays, and you can save a copy of your progress. Neither can be undone.
+
+- **Reset my progress** erases what you've studied, your reviews, points, streak and stamps. You keep your account, password and settings.
+- **Delete my account** erases your account and everything in it, and signs you out everywhere.
+
+On a server, you confirm with your password. Kakueki for phones and tablets has no password, so you type a word instead. There, the second button is **Erase everything on this device**.
+
+**If you share a server,** its owner chooses how each of these works. They can let you do it yourself, ask you to send them a request, or turn it off. If you've sent a request, Settings shows that it's waiting, and you can withdraw it.
+
+**If you've connected the app to a server,** there are two copies: one on the server, and one on your device from before you connected. The screen says which one you're erasing. To erase both, do it on the server, then disconnect and do it on the device.
+
+**Other devices:** a reset counts for all of them. Answers they hadn't sent yet are erased too, even ones you gave offline after the reset.
+
+**Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them.
 
 ## Report a problem
 

@@ -19,5 +19,5 @@ globalThis.fetch = async (input, init = {}) => {
   try {
     const name = url.pathname.slice(5); if (name === 'content') return real('/local/content.json'); if (name === 'tts') return await say(url.searchParams);
     return json(await (await study())(init.method || 'GET', name, init.body ? JSON.parse(init.body) : {}, url));
-  } catch (e) { if (!e.status) console.error(e); return json({ error: e.status ? e.message : sorry(e), inside: true }, e.status || 500); }
+  } catch (e) { if (!e.status) console.error(e); return json({ error: e.status ? e.message : sorry(e), inside: true, ...e.more }, e.status || 500); }
 };

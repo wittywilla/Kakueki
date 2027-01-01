@@ -22,6 +22,7 @@ import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
 import { allowed } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
+import { createErase, newEra, PROGRESS } from './erase.js';
 import { carry } from './carrier.js';
 import { grade, strip } from './exam.js';
 import { MANGA } from '../client/manga-data.js';
@@ -94,7 +95,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     // Real recall: first answers given at least a day after the previous one.
     const seen = sql("SELECT count(*) n, sum(rating>1) ok FROM reviews WHERE user=? AND ts>? AND gap>=1").get(user.id, since);
     return {
-      now, user: { name: user.name, owner: !!admin?.isOwner(user), desktop: process.env.KAKUEKI_DESKTOP === '1' }, settings: JSON.parse(user.settings), cards, progress: progress(courseOf(user), cards, now),
+      now, era: user.era || '', user: { name: user.name, owner: !!admin?.isOwner(user), desktop: process.env.KAKUEKI_DESKTOP === '1' }, settings: JSON.parse(user.settings), cards, progress: progress(courseOf(user), cards, now),
       wallet: wallet(user.id),
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
@@ -106,7 +107,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     };
   }
 
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const erase = createErase({ db, sql, tx, Fail, accounts, isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); }, signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
+  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, erase, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -125,9 +127,10 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const a = await accounts.create(name, body);
       if (userCount() && !canJoin()) throw new Fail(403, 'This server already has an account.');
       if (sql('SELECT 1 FROM users WHERE name=?').get(name)) throw new Fail(409, 'Someone\'s already using that name.');
-      const { lastInsertRowid } = sql('INSERT INTO users(name,pass,salt,recovery,created) VALUES(?,?,?,?,?)').run(name, a.pass, a.salt, a.recovery, Date.now());
+      const { lastInsertRowid } = sql('INSERT INTO users(name,pass,salt,recovery,created,era) VALUES(?,?,?,?,?,?)').run(name, a.pass, a.salt, a.recovery, Date.now(), newEra());
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify({ course: content.course.version }), Number(lastInsertRowid)); signIn(Number(lastInsertRowid), res); return { ok: true };
     },
+    ...erase.routes,
     'POST /api/salt': ({ body }) => accounts.salt(body),
     'POST /api/login': async ({ body, req, res }) => { const u = await accounts.login(body, req); signIn(u.id, res); return { ok: true }; },
     'POST /api/recover': async ({ body, req, res }) => { const u = await accounts.recover(body, req); signIn(u.id, res); return { ok: true }; },
@@ -234,7 +237,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     try {
       const url = new URL(req.url, 'http://x');
       if (url.pathname.startsWith('/api/')) {
-        const user = userOf(req), key = `${req.method} ${url.pathname}`;
+        let user = userOf(req); const key = `${req.method} ${url.pathname}`;
         if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.');
         res.setHeader('Cache-Control', 'no-store');
         if (key === 'GET /api/content') {
@@ -263,6 +266,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
         }
         const token = tokenOf(req), fn = routes[key] || admin?.handler(key, user, token && digest(token)); if (!fn) throw new Fail(404, 'Not found.');
         const body = req.method === 'POST' ? await readBody(req, user && /^POST \/api\/(join|carry)$/.test(key) ? BIGGEST * 1.25 : 2e6) : {};
+        // They may have been signed out, or had everything erased, while that was arriving.
+        if (user) { user = userOf(req); if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.'); if (user && PROGRESS.has(key)) erase.check(user, body); }
         const result = await fn({ req, res, url, user, body, token: token && digest(token) }); if (res.headersSent) return; const out = JSON.stringify(result);
         return res.writeHead(200, { 'Content-Type': 'application/json' }).end(out);
       }

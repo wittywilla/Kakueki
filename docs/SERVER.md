@@ -90,6 +90,20 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
 
+**When people want to start again or leave,** they can do it in their own Settings. You choose how, separately for **resetting progress** and **deleting an account**:
+
+| Choice | What happens |
+|---|---|
+| **They do it themselves** | They confirm with their password, and it's done. *The usual choice* |
+| **They ask you first** | Their request appears on the server page, with what would be erased. You approve or decline it. |
+| **Off** | They see the option, greyed out, and are told to ask you. |
+
+- Approving a request erases everything at once, and Kakueki doesn't make a backup first. That's different from **Remove**, which does.
+- Your older backups still have what was erased, and restoring one brings it back. If someone wants to be gone completely, delete the backups that have them.
+- The log says what was done, but never who.
+- Your own account can't be deleted, because a server needs an owner. To close the server and erase everyone's data, stop Kakueki and delete [its data folder](#where-things-are-kept). You can always reset your own progress.
+- **If people create accounts from an app they got in a store,** leave deleting on, or answer requests within a few days. Apple and Google expect everyone who can create an account in an app to be able to delete it. Privacy laws may ask the same of you.
+
 **If you're locked out yourself,** use your recovery code. If you've lost that too, run this in the Kakueki folder on the server computer, with your own account name:
 
 ```bash
@@ -191,7 +205,7 @@ Everything personal is in the **data folder**:
 | `backups/` | Backups |
 | `lessons/` | Your lesson changes |
 | `lessons-history/` | Earlier versions of them, for Undo |
-| `server.json` | Your channel, sign-ups and daily backup choices |
+| `server.json` | Your channel, sign-ups, daily backups, and who can reset or delete |
 
 In the Kakueki folder, `content` is the built-in course, `voice` holds the optional voices, and `.update` keeps the version before the last update.
 

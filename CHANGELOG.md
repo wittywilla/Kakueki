@@ -10,6 +10,7 @@
 - The guides say plainly that Kakueki is completely free, and that the only thing you could ever pay for is optional support for the developers.
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
+- **Reset my progress** and **Delete my account** are in Settings. You see what's erased first, and can save a copy. A server's owner can let people do it themselves, ask first, or turn it off. Without a server, you can erase everything on the device.
 - The guides start with whether you need a server. Most people don't.
 
 ## 0.1.1-alpha

@@ -1,7 +1,7 @@
 import { readManga } from './manga.js';
 import { playQuest } from './scenes.js';
 import { writePage } from './write.js';
-import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flush, setting, saveSettings, speak, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted, PACES } from './core.js';
+import { h, add, fill, S, $app, api, loadAll, go, LINES, card, known, dueCards, flush, setting, saveSettings, speak, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted, PACES } from './core.js';
 import { FRIENDS } from './train.js';
 import { diorama, catTrain, friendAt, friendArt } from './diorama.js';
 import { animal } from './art.js';
@@ -34,6 +34,7 @@ import { reportIssue } from './report.js';
 import { serverPage } from './server.js';
 import { auth, accountButtons } from './account.js';
 import { insidePanel, ISSUES } from './inside.js';
+import { erasePanel, tidyUp } from './erase.js';
 import { arrive, connectPage, connectPanel } from './join.js';
 import { tour } from './tour.js';
 import { todayCard } from './today.js';
@@ -111,7 +112,7 @@ function settings() {
     h('div.panel.form', h('h2', 'Voice'), h('label.switch', h('input', { type: 'checkbox', checked: !muted(), onchange: e => setMuted(!e.target.checked) }), h('span', h('strong', 'Sound'), h('small', 'Reads Japanese aloud on this device. You\'ll need it for listening questions.'))), h('label.switch', h('input', { type: 'checkbox', checked: effectsWanted(), onchange: e => { setEffects(e.target.checked); sfx('good'); } }), h('span', h('strong', 'Sound effects'), h('small', 'A little tune when you get something right, and train sounds between stops. Needs Sound to be on.'))), voicePart, sel('rate', 'Speed', PACES.map(([v, t]) => [v, `${t} (${v}×)`]), 'You can also change it from the top of any lesson, story or manga.'), h('button.btn', { onclick: () => speak('次は、各駅。各駅です。') }, 'Try it')),
     h('div.panel.form', h('h2', 'Reviews'), sel('retention', 'How much do you want to remember?', [[0.85, '85%: fewer reviews'], [0.9, '90%: balanced'], [0.95, '95%: many more reviews']], 'This takes effect the next time each word comes up.')), h('div.panel.form', h('h2', 'Look'), sel('theme', 'Theme', [['auto', 'Match my device'], ['light', 'Light'], ['dark', 'Dark']]), WIDE.matches && h('label.switch', h('input', { type: 'checkbox', checked: sceneryMoves(), onchange: e => moveScenery(e.target.checked) }), h('span', h('strong', 'Moving scenery'), h('small', 'The views on each side drift slowly. They always rest during lessons.')))),
     short.length > 0 && h('div.panel.form', h('h2', 'Course content'), h('p.muted', 'What\'s in Kakueki so far. Your progress is measured against everything the level covers, not just this.'), h('ul.words', short.map(([l, L]) => h('li', h('strong', l), h('span', `${L.vocab.bundled} words, ${L.kanji.bundled} kanji, ${L.grammar.bundled} grammar points`))))),
-    courseSettings(), connectPanel(), h('div.panel.form', h('h2', 'Help'), h('a.btn', { href: '#/tour' }, 'Show me the tutorial'), h('a.btn', { href: 'https://github.com/wittywilla/Kakueki/blob/alpha/docs/GUIDE.md', target: '_blank', rel: 'noopener' }, 'Read the full guide'), S.user.inside ? h('a.btn', { href: ISSUES, target: '_blank', rel: 'noopener' }, 'Report an issue') : h('button.btn', { onclick: reportIssue }, 'Report an issue'), h('small', S.user.inside ? 'Opens Kakueki\'s page on GitHub.' : 'It goes to the owner of this server. You\'ll see everything that\'s sent.')), S.user.owner && h('div.panel.form', h('h2', S.user.desktop ? 'This app' : 'Server'), h('a.btn', { href: '#/server' }, S.user.desktop ? 'Manage Kakueki' : 'Manage this server'), h('small', 'Lessons, updates, accounts and backups.')), S.user.inside ? insidePanel() : h('div.panel.form', h('h2', 'Account'), h('p.muted', `Signed in as ${S.user.name}`), accountButtons(boot), h('a.btn', { href: '/api/export', download: '' }, 'Export my data'), h('button.btn', { onclick: async () => { await flush(); try { await api('logout', {}); localStorage.removeItem('kk-state'); } catch (e) { return toast(e.message); } S.user = null; S.data = null; line = null; boot(); } }, 'Sign out')), donatePanel(), plate());
+    courseSettings(), connectPanel(), h('div.panel.form', h('h2', 'Help'), h('a.btn', { href: '#/tour' }, 'Show me the tutorial'), h('a.btn', { href: 'https://github.com/wittywilla/Kakueki/blob/alpha/docs/GUIDE.md', target: '_blank', rel: 'noopener' }, 'Read the full guide'), S.user.inside ? h('a.btn', { href: ISSUES, target: '_blank', rel: 'noopener' }, 'Report an issue') : h('button.btn', { onclick: reportIssue }, 'Report an issue'), h('small', S.user.inside ? 'Opens Kakueki\'s page on GitHub.' : 'It goes to the owner of this server. You\'ll see everything that\'s sent.')), S.user.owner && h('div.panel.form', h('h2', S.user.desktop ? 'This app' : 'Server'), h('a.btn', { href: '#/server' }, S.user.desktop ? 'Manage Kakueki' : 'Manage this server'), h('small', 'Lessons, updates, accounts and backups.')), S.user.inside ? insidePanel() : h('div.panel.form', h('h2', 'Account'), h('p.muted', `Signed in as ${S.user.name}`), accountButtons(boot), h('a.btn', { href: '/api/export', download: '' }, 'Export my data'), h('button.btn', { onclick: async () => { await flush(); try { await api('logout', {}); localStorage.removeItem('kk-state'); } catch (e) { return toast(e.message); } S.user = null; S.data = null; line = null; boot(); } }, 'Sign out')), erasePanel(boot), donatePanel(), plate());
 }
 function route() {
   if (!S.user) return; hush(); document.body.classList.remove('playing'); const [, a = '', b, c] = location.hash.split('/'); delete $app().dataset.line;
@@ -128,10 +129,12 @@ function route() {
 const nameTab = () => { const t = document.querySelector('#app h1, #app .gname')?.textContent.trim(); document.title = t && location.hash.length > 2 ? `${t} · Kakueki` : 'Kakueki'; };
 async function boot() {
   try { if (location.hash.startsWith('#/arrive/')) await arrive(); let st; try { st = await api('status'); } catch (e) { if (e.status) throw e; }
-    if (st && !st.user) return auth(st, boot); await loadAll(); findVoices(); await flush(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/welcome'); route(); }
+    if (st && !st.user) { tidyUp(); return auth(st, boot); } await loadAll(); findVoices(); await flush(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/welcome'); route(); }
   catch (e) { fill($app(), h('main.auth', mike('sleepy', 150), h('h1', e.data?.inside ? 'Kakueki couldn\'t start' : 'No connection'), h('p', e.status ? e.message : 'Kakueki can\'t reach its server. Is it running?'), h('button.btn.main', { onclick: boot }, 'Try again'))); }
 }
 addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null));
+// Progress was reset somewhere else, so this page is showing what no longer exists.
+let again = null; addEventListener('kk-reset', () => (again ??= loadAll().then(() => { line = null; go('#/'); toast('Your progress was reset on another device, so this one starts fresh too.'); }, () => {}).finally(() => { again = null; })));
 addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && a.getAttribute('href') === location.hash && !e.defaultPrevented) { e.preventDefault(); dispatchEvent(new HashChangeEvent('hashchange')); } });
 if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('/sw.js').catch(() => {});
 boot();

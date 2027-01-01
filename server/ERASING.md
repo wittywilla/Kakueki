@@ -1,0 +1,88 @@
+# Resetting progress and deleting an account
+
+What belongs to a person, who may erase it, and the routes and storage behind both. The Rust server follows this page. The code is `server/erase.js`, and on the device `mobile/inside/study.js`.
+
+## What belongs to a person
+
+**In the database.** `id` is the account's number.
+
+| Table | What it holds | Reset | Delete |
+|---|---|---|---|
+| users | name, password hash, salt, recovery and reset code hashes, settings, era | Row stays. `settings` loses `start` and `line`, and a `hat` or `design` that isn't free. New `era` and `era_at`. | Row deleted |
+| sessions | sign-ins, as hashes | Stay | Deleted |
+| cards | memory of each word and character | Deleted | Deleted |
+| reviews | every answer | Deleted | Deleted |
+| journeys | stories finished | Deleted | Deleted |
+| scenes | quests, manga, conversations, radio and news. Stamps come from here. | Deleted | Deleted |
+| writing | writing practice | Deleted | Deleted |
+| wallet | study days, goals, gifts, purchases. Points and streaks come from here. | Deleted | Deleted |
+| exams | practice tests | Deleted | Deleted |
+| joins | backups made when an app connected | `before` becomes null, rows stay | Deleted |
+| reports | problem reports they sent | Stay | Deleted |
+| erasures | requests to the owner | The `reset` row is deleted | Deleted |
+
+Any other table with a `user` column is emptied by both. A new table needs `user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE`, and a row above. `test/erase.test.js` fails without it.
+
+**Not anyone's:** `secrets` in the database. In the data folder: `server.json`, `lessons*`, `imported.json`, `last-good-course.json`, `voice/` (course lines made by a voice engine), `recordings/`, `listening/` and `engines/`. What people say into the microphone is never saved. The log is kept in memory only, and has no names.
+
+**In memory:** wrong guesses, connection attempts and connection tickets for the account are forgotten on deletion. Account numbers are used again, so a ticket left behind would sign someone in to the next person's account.
+
+**In `backups/`:** whole copies of the database. Nothing is taken out of them. `auto-…` are the daily ones: the newest 7 are kept while daily backups are on. All others stay until the owner deletes them: `manual-`, `before-update-`, `before-restore-`, `before-removal-`, `before-course-change-`. Restoring one brings the person's data back.
+
+**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>` and `kk-today-<name>` (not sent yet), and `kk-deck`. The device that did it clears them. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared.
+
+## Really gone
+
+`PRAGMA secure_delete = ON` is set each time the database opens. After either action: `VACUUM`, then `PRAGMA wal_checkpoint(TRUNCATE)`. If that fails, such as on a full disk, the action still counts, and the log says so.
+
+## The era
+
+`users.era TEXT` and `users.era_at INTEGER`. A new account gets a random era of 16 letters a to f and digits. Accounts from before this have null, which is `''` everywhere. A reset sets a new one, and `era_at` to the time in milliseconds.
+
+- `GET /api/state` and `GET /api/join` have `era`.
+- These need the same `era` in the body: `POST /api/reviews`, `known`, `tap`, `writing`, `scenes`, `buy`, `journeys`, `exam` and `join`. If it differs: 409 `{ error, reset: true }`, and nothing is saved. Without any `era`, it's accepted only while `era_at` is null.
+- The account is looked up again after the body has arrived, so a reset or deletion in between counts.
+- A device tags each row it can't send yet with its `era`, and drops rows from another one.
+
+So nothing from before a reset comes back, whatever a device's clock says. Answers given offline afterwards, on a device that hadn't heard of the reset, are dropped too.
+
+## The owner's settings
+
+In `server.json`, and in `GET /api/admin` and `POST /api/admin/settings`: `resetProgress` and `deleteAccount`, each `self` (the default), `ask` or `off`. Any other value is ignored.
+
+Each account has a mode for each action. For the owner's own account, a reset is always `self`, and deleting is `owner`, which means it can't be done. In the desktop app (`KAKUEKI_DESKTOP=1`), when the owner's is the only account, deleting is `self`, and erases every backup too.
+
+`erasures(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, what TEXT NOT NULL, ts INTEGER NOT NULL, status TEXT NOT NULL, PRIMARY KEY(user, what)) WITHOUT ROWID`. `what` is `reset` or `delete`, and `status` is `waiting` or `declined`.
+
+## Routes
+
+Errors are `{ "error": "text for the person" }`.
+
+**`GET /api/erase`** (signed in): `{ reset, delete, has, backups, wipes }`
+- `reset` and `delete`: `{ mode, request }`. `mode` is `self`, `ask`, `off` or `owner`. `request` is `{ ts, status }` or null.
+- `has`: `{ words, answers, days, stories, writing, tests, reports }`, all numbers. `stories` is the rows in journeys plus the different ids in scenes.
+- `backups`: `{ daily, days, other }`. `daily`: there are daily backups. `days`: 7, or null if they're switched off. `other`: there are others.
+- `wipes`: deleting erases the backups too.
+
+**`POST /api/erase`** (signed in): `{ what, mode, key }`
+- `mode` is what the page told the person. `key` is made from the password, as for signing in.
+- In this order: 400 if `what` or `key` is malformed. 403 with `changed: true` if the mode is `owner` or `off`. 409 with `changed: true` if it isn't the `mode` sent. Then the password: 403 if it's wrong, and 429 after too many. Then the mode is checked again.
+- Wrong guesses count towards 8 a minute for the account, and towards the limits for signing in: 10 a minute for the address, and 20 in 15 minutes for the name.
+- `self`: it's done. `{ done: true, era }` for a reset. `{ done: true, gone: true }` for a deletion, and the cookie is cleared.
+- `ask`: `{ waiting: { ts, status } }`. Asking again while one is waiting changes nothing. After a declined one, it's a new request.
+
+**`POST /api/erase/withdraw`** (signed in): `{ what }`. Removes the request. Always `{ ok: true }`.
+
+**`GET /api/admin`** also has `resetProgress`, `deleteAccount` and `erasures`, the number waiting.
+
+**`GET /api/admin/erasures`** (owner): `{ waiting: [{ user, name, what, ts, has }] }`, oldest first.
+
+**`POST /api/admin/erasure`** (owner, unlocked): `{ user, what, ts, do }`. `do` is `approve` or `decline`, and `ts` is the request's. 404 if that exact request isn't waiting any more. An approved one is carried out at once, without making a backup. A declined one stays, so the person can see it.
+
+Changing a setting leaves waiting requests as they are. The owner can still answer them, and the person can still withdraw.
+
+**The log** says what happened and never who: asked, withdrew, approved, declined, reset, deleted, or a changed setting.
+
+## Without a server
+
+The same `GET` and `POST /api/erase`, answered on the device. There's no password, so `key` is replaced by `sure: true`, and the page asks for a word to be typed first. `reset` empties every store, the backups in `kept`, and `start` and `line`. `delete` also puts the settings back to the beginning. Both set a new `era` in `about`.

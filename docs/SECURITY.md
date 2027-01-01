@@ -74,6 +74,7 @@ Using either one lets you choose a new password on your device. It also signs ou
 
 - 10 wrong tries a minute from one address.
 - 20 wrong tries in 15 minutes for one account, wherever they come from.
+- Resetting your progress or deleting your account asks for your password again. Wrong tries there count towards the same limits.
 - A wrong name and a wrong password get the same answer, so sign-in doesn't reveal who has an account.
 
 ## What the server can see
@@ -85,6 +86,8 @@ Kakueki isn't end-to-end encrypted. The server reads your progress to plan your 
 - any issue reports you send.
 
 It doesn't store recordings of your voice.
+
+You can [reset your progress or delete your account](GUIDE.md#start-again-or-delete-your-account) in Settings, unless the owner has turned that off. What you erase is taken out of the database file itself, not just hidden. Backups made earlier still have it, until they're replaced or the owner deletes them.
 
 ## What this can't protect against
 

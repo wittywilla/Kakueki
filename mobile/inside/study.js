@@ -6,7 +6,7 @@ import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
 import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT } from './server/carried.js';
-const DAY = 86400000;
+const DAY = 86400000, SAVES = new Set(['reviews', 'known', 'tap', 'writing', 'scenes', 'buy', 'journeys']);
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
@@ -40,12 +40,13 @@ export function createStudy({ course, about, file, store }) {
   // Everything here, in the shape carried.js combines.
   const rowsOf = async d => ({ cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), scenes: d.rows('scenes'), writing: d.rows('writing'), wallet: d.rows('wallet'), exams: d.rows('exams') });
   const reads = {
-    async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
+    erase: d => ({ reset: { mode: 'self', request: null }, delete: { mode: 'self', request: null }, has: numbers(d, d.count), backups: { daily: false, days: null, other: false }, wipes: true }),
+    async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), era: d.era || '', kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
     async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That backup is gone.'); return k.file; },
     async state(d) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
-        now, user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
+        now, era: d.era || '', user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
         reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), courseError: null,
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
         exams: d.rows('exams').sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo,
@@ -56,7 +57,14 @@ export function createStudy({ course, about, file, store }) {
       return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), writing: d.rows('writing'), wallet: d.rows('wallet') };
     },
   };
+  const numbers = (d, count) => ({ words: d.rows('cards').filter(c => c.skill === 'recognise').length, answers: count, days: d.rows('wallet').filter(w => w.key.startsWith('tap:')).length, stories: d.rows('journeys').length + new Set(d.rows('scenes').map(s => s.id)).size, writing: d.rows('writing').length, tests: d.rows('exams').length, reports: 0 });
+  // Nobody signs in here, so there's no password to ask for. The page asks for a word to be typed instead. Backups made here go too.
+  const PLACES = ['start', 'line'], erasing = {
+    reset(d) { const set = { ...d.settings }; for (const k of PLACES) delete set[k]; for (const k of ['hat', 'design']) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k]; d.clear(); d.keep([]); d.set('settings', set); return fresh(d); },
+    delete(d) { d.clear(); d.keep([]); d.set('settings', { course: course.version }); return fresh(d); },
+  }, fresh = d => { const era = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); d.set('era', era); return { done: true, era }; };
   const writes = {
+    erase(d, body) { if (!Object.hasOwn(erasing, body.what) || body.sure !== true) throw new Fail(400, 'Something was missing from that. Nothing was erased.'); return erasing[body.what](d); },
     async reviews(d, body) {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +d.settings.retention || 0.9)), now = Date.now(), out = new Map();
@@ -140,6 +148,10 @@ export function createStudy({ course, about, file, store }) {
   return async function answer(method, name, body, url) {
     const key = `${method} ${name}`; if (Object.hasOwn(fixed, key)) return fixed[key](body, url);
     const set = method === 'GET' ? reads : method === 'POST' ? writes : {}; if (!Object.hasOwn(set, name)) throw new Fail(404, 'Not found.');
-    await ready(); return (set === reads ? store.read : store.write)(d => set[name](d, body, url));
+    await ready(); return (set === reads ? store.read : store.write)(d => {
+      // The same rule as the server's: nothing from before a reset is saved.
+      if (SAVES.has(name) && body.era !== undefined && body.era !== (d.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } });
+      return set[name](d, body, url);
+    });
   };
 }

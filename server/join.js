@@ -22,9 +22,10 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
   const kept = u => sql('SELECT id, ts, how FROM joins WHERE user=? AND before IS NOT NULL ORDER BY ts DESC').all(u);
   function busy(u) { const now = Date.now(), t = (tries.get(u) || []).filter(x => now - x < HOUR); if (t.length >= 20) throw new Fail(429, 'That\'s a lot of tries. Wait an hour, then try again. Nothing has changed.'); tries.set(u, [...t, now]); }
   return {
+    forget: user => { tries.delete(user.id); for (const [k, t] of tickets) if (t.user === user.id) tickets.delete(k); }, // ids are used again after an account is deleted
     status: () => ({ join: JOIN, ...(name() && { name: name() }) }),
     routes: {
-      'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, mine: sum(rowsOf(user.id)), course: { ...course(), original: original() }, kept: kept(user.id) }),
+      'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, mine: sum(rowsOf(user.id)), course: { ...course(), original: original() }, kept: kept(user.id), era: user.era || '' }),
       // how: "combine" keeps the best of both. "replace" puts the app's progress in place of what's here. Everything happens in one go, or nothing does.
       'POST /api/join': ({ user, body }) => {
         const { id, how } = body; if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how) || typeof body.file !== 'string') throw new Fail(400, DAMAGED);

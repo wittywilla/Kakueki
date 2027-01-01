@@ -96,8 +96,8 @@ export function join({ from = 'settings' } = {}) {
       sending = true; show(null, 'conductor', 'Connecting…', how === 'server' ? 'This usually takes a few seconds.' : `Copying your progress to ${there()}. Keep Kakueki open.`);
       try {
         // The same number is used for every try, so a server that heard us the first time doesn't do it again.
-        retry ??= { id: uid() + uid(), how, lessons }; if (how !== 'server') { await settled(); retry.file ??= JSON.stringify(await api('export')); await ask('join', { id: retry.id, how, lessons, file: retry.file }); }
-        else if (found.course.original) await ask('join', { id: retry.id, how: 'combine', lessons, file: EMPTY });
+        retry ??= { id: uid() + uid(), how, lessons, era: found.era }; if (how !== 'server') { await settled(); retry.file ??= JSON.stringify(await api('export')); await ask('join', { id: retry.id, how, lessons, era: retry.era, file: retry.file }); }
+        else if (found.course.original) await ask('join', { id: retry.id, how: 'combine', lessons, era: retry.era, file: EMPTY });
         const { ticket } = await ask('join/ticket', {}); ask('logout', {}).catch(() => {}); sending = false; open(ticket);
       } catch (e) {
         sending = false; const again = () => send(how, lessons);
