@@ -47,6 +47,8 @@ pub(crate) fn route(s: &Server, a: &Ask) -> Result<Option<Response>, Fail> {
             match b["do"].as_str() {
                 Some("make") => json!({ "name": backups::make(&s.db(), &s.conf.data, "manual")? }),
                 Some("remove") => { fs::remove_file(backups::path(&s.conf.data, &name).ok_or_else(no_backup)?).map_err(backups::oops)?; done() }
+                Some("people") => s.people_in(&name)?,
+                Some("bring-back") => s.bring_back(&name, &b["id"])?,
                 _ => { s.restore(&name)?; s.admin.unlocked.lock().unwrap().clear(); done() }
             }
         }
@@ -63,10 +65,10 @@ pub(crate) fn route(s: &Server, a: &Ask) -> Result<Option<Response>, Fail> {
 }
 fn answer(v: Value) -> Option<Response> { Some(Response::json(200, &v)) }
 fn done() -> Value { json!({ "ok": true }) }
-fn no_backup() -> Fail { Fail::new(404, "That backup is gone.") }
+pub(crate) fn no_backup() -> Fail { Fail::new(404, "That backup is gone.") }
 fn truthy(v: &Value) -> bool { match v { Value::Null => false, Value::Bool(b) => *b, Value::Number(n) => n.as_f64() != Some(0.0), Value::String(s) => !s.is_empty(), _ => true } }
 /// An account's or a report's number, or 0, which nothing has.
-fn number(v: &Value) -> i64 { v.as_f64().or_else(|| v.as_str()?.trim().parse().ok()).filter(|n| n.fract() == 0.0).map_or(0, |n| n as i64) }
+pub(crate) fn number(v: &Value) -> i64 { v.as_f64().or_else(|| v.as_str()?.trim().parse().ok()).filter(|n| n.fract() == 0.0).map_or(0, |n| n as i64) }
 /// The computer, in the words Node uses.
 fn system() -> String { use std::env::consts::{ARCH, OS}; format!("{} {}", match OS { "macos" => "darwin", "windows" => "win32", o => o }, match ARCH { "aarch64" => "arm64", "x86_64" => "x64", "x86" => "ia32", a => a }) }
 
@@ -111,7 +113,7 @@ impl Server {
         let reports = db::count(&db, "SELECT count(*) FROM reports WHERE status='open'", [])?; drop(db);
         let log: Vec<_> = log::recent(150).into_iter().map(|l| json!({ "ts": l.ts, "level": l.level, "text": l.text })).collect();
         let mut o = json!({
-            "unlocked": self.unlocked(a.token), "version": c.rules.version, "started": self.admin.started, "node": null, "system": system(), "free": fs4::available_space(&self.conf.data).ok(), "canRestart": can_restart,
+            "look": if a.user.settings.get("serverLook").is_some_and(|v| v == "plain") { "plain" } else { "kawaii" }, "unlocked": self.unlocked(a.token), "version": c.rules.version, "started": self.admin.started, "node": null, "system": system(), "free": fs4::available_space(&self.conf.data).ok(), "canRestart": can_restart,
             "channel": choice["channel"], "signup": choice["signup"] == true || self.always_open(), "envSignup": self.always_open(), "autoBackup": choice["autoBackup"], "home": choice["home"],
             "course": c.about, "backups": backups::listed(&self.conf.data), "log": log, "voices": null, "reports": reports, "users": users,
         });

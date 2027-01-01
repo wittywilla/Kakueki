@@ -4,6 +4,7 @@
 pub mod accounts;
 pub mod admin;
 mod backups;
+mod bringback;
 pub mod course;
 pub mod db;
 mod downloads;

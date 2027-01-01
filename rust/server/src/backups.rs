@@ -55,7 +55,7 @@ fn daily(db: &Connection, data: &Path) -> Result<(), Fail> {
 
 // ---- Restoring
 /// Is every page of this file as it should be, and does it have accounts in it?
-fn sound(c: &Connection) -> rusqlite::Result<bool> {
+pub(crate) fn sound(c: &Connection) -> rusqlite::Result<bool> {
     let n = |sql: &str| db::count(c, sql, []);
     Ok(c.query_row("PRAGMA integrity_check", [], |r| r.get::<_, String>(0))? == "ok" && n("SELECT count(*) FROM sqlite_master WHERE type IN ('trigger','view')")? == 0 && n("SELECT count(*) FROM users")? > 0)
 }
