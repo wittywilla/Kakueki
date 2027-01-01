@@ -1,6 +1,7 @@
 // The server page, for the owner: lessons, updates, people, backups, reports and the log.
 import { plate } from './plate.js';
 import { donatePanel } from './donate.js';
+import { voiceBox } from './getvoice.js';
 import { h, add, fill, api, S, sheet, toast } from './core.js';
 import { keyFor } from './account.js';
 import { qrPicture } from './qr.js';
@@ -61,11 +62,11 @@ const VIEW = {
       way('Other ways to connect from anywhere', 'NetBird, ZeroTier, WireGuard, Cloudflare or your own domain.', false, h('ul.svsteps', [['#netbird', 'NetBird', 'an open source private network'], ['#zerotier', 'ZeroTier', 'a private network for up to 10 devices on its free plan'], ['#wireguard', 'WireGuard', 'run it all yourself'], ['#cloudflare-tunnel', 'Cloudflare Tunnel', 'a public address behind a sign-in'], ['#your-own-domain', 'Your own domain', 'a public server with a normal web address']].map(([x, n, t]) => h('li', h('a', { href: GUIDE + x, target: '_blank', rel: 'noopener' }, n, h('span.vh', ' (opens in a new tab)')), ': ' + t))))];
   },
   async overview(d, again, page) {
-    const voice = h('div', h('p.muted', 'Checking…')); api('admin/voice').then(v => fill(voice, facts([['Natural voices', v.voices ? plural(v.voices, 'voice') + ' ready' : v.setUp.speak ? 'Set up, but not answering. They can take a minute to start.' : 'Not installed'], ['Speech recognition', v.speech ? 'Ready' : v.setUp.listen ? 'Set up, but not answering' : 'Not installed']])), () => fill(voice, h('p.muted', 'Couldn\'t check.')));
+    const voice = h('div', h('p.muted', 'Checking…')); api('admin/voice').then(v => fill(voice, facts([['Extra voices', v.voices ? plural(v.voices, 'voice') + ' ready' : v.setUp.speak ? 'Set up, but not answering. They can take a minute to start.' : 'Not installed'], ['Speech recognition', v.speech ? 'Ready' : v.setUp.listen ? 'Set up, but not answering' : 'Not installed']])), () => fill(voice, h('p.muted', 'Couldn\'t check.')));
     return [d.reports > 0 && h('a.panel.svnote', { href: '#/server/reports' }, h('strong', plural(d.reports, 'open report')), h('span', 'Have a look')), d.course.error && h('div.panel.svbad', h('strong', 'The course has a mistake in it'), h('p', d.course.error), h('p.muted', 'Everyone still sees the last version that worked.')),
       panel('This server', facts([['Version', d.version + (d.commit ? ` (${d.commit})` : '')], ['Update channel', CHANNEL[d.channel][0]], ['Running since', when(d.started)], ['Accounts', String(d.users.length)], ['Last backup', d.backups[0] ? when(d.backups[0].ts) : 'None yet'], d.free !== null && ['Free space', size(d.free)], ['System', `${d.system}, Node ${d.node}`]]),
         d.canRestart ? act('Restart Kakueki', async () => { if (!await ask('Restart Kakueki?', 'Anyone studying will lose the connection for a few seconds. Their answers are kept.', 'Restart')) return; await call('restart', {}); comeBack(page, 'Restarting…'); }) : h('p.muted', 'To restart, stop Kakueki on the server computer and start it again.')),
-      panel('Course', facts([['Course', `${d.course.name}, version ${d.course.version}`], ['Inside', `${d.course.items.toLocaleString('en')} words, kanji and grammar points, ${d.course.stops} stops, ${d.course.stories} stories`], ['Files you\'ve changed', String(d.lessons.filter(l => l.edited).length)]])), panel('Voices', voice, h('p.muted', 'The install guide shows how to add them.'))];
+      panel('Course', facts([['Course', `${d.course.name}, version ${d.course.version}`], ['Inside', `${d.course.items.toLocaleString('en')} words, kanji and grammar points, ${d.course.stops} stops, ${d.course.stories} stories`], ['Files you\'ve changed', String(d.lessons.filter(l => l.edited).length)]])), panel('Voice', voiceBox(), voice, h('p.muted', 'Extra voices and speech recognition are optional. The install guide shows how to add them.'))];
   },
   async lessons(d, again, page, file) {
     if (file) return editor(decodeURIComponent(file));

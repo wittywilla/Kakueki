@@ -1,0 +1,36 @@
+// Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
+import { readFileSync } from 'node:fs';
+import { parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
+import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
+import { voiceKey } from '../server/recordings.js';
+const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
+export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
+export async function voiceLines(c) {
+  const lines = new Map(), exams = Object.values(c.exams).flat(), byWord = new Map(c.items.filter(i => i.word).map(i => [i.word, i]));
+  // what: the text as spoken. read: how it should sound, where the course says. src: the same with readings marked.
+  const put = (text, { read, src, who = 'n', kana } = {}) => { if (!ja(text)) return; const k = voiceKey(text + (kana ? '|' + kana : ''), who); if (!lines.has(k)) lines.set(k, { text: text.trim(), read, src, who, kana }); };
+  const marked = (src, who) => { if (!ja(src)) return; src = src.replace(/[{}]/g, ''); const toks = parseTokens(src); put(plain(src), { src, who, read: toks.filter(t => !t.punct).map(t => t.segs.map(s => s.r ?? s.t).join('')).join('') }); for (const t of toks) if (!t.punct && ja(t.lemma)) { const i = byWord.get(t.lemma); put(t.lemma, { read: i?.kana || (t.lemma === t.surface ? t.segs.map(s => s.r ?? s.t).join('') : undefined) }); } };
+  for (const i of c.items) {
+  if (i.kind === 'kana') put(i.char, { read: i.char }); else if (i.kind === 'kanji') { put(i.kun[0] || i.on[0], {}); }
+  else if (i.kind === 'grammar') for (const e of i.examples) marked(e.jp); else put(i.word || i.phrase, { read: i.kana });
+  }
+  for (const j of c.journeys) for (const s of Object.values(j.scenes)) for (const l of s.steps) { if (l.jp) marked(l.jp); for (const o of l.choices || []) marked(o.jp); }
+  for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
+  for (const q of exams) for (const l of q.script || []) put(l.text, { who: l.voice === 'B' ? 'B' : 'n' });
+  for (const q of exams.filter(q => q.spokenOptions)) q.options.forEach((o, i) => put(`${['いち', 'に', 'さん', 'よん'][i]}。${o}`));
+  for (const [a] of [['赤い'], ['青い'], ['緑の'], ['黄色い'], ['白い'], ['黒い'], ['茶色の']]) put(`${a}電車に乗ってください。`);
+  for (const t of ['いってらっしゃい', '次は、各駅。各駅です。', 'こんにちは', 'あ']) put(t);
+  for (const g of Object.values(GOODS)) marked(g[0]);
+  // Announcements and prices the games make up as they go
+  for (let h = 5; h <= 12; h++) for (const m of [0, 5, 10, 15, 20, 30, 40, 45, 50]) put(`次の電車は、${h}時${m === 30 ? '半' : m ? m + '分' : ''}です。`);
+  for (let p = 1; p <= 14; p++) put(`電車は${p}番線から出ます。`); for (let n = 12; n <= 98; n++) for (const x of [10, 100]) put(`${n * x}円になります。`);
+  for (const p of c.pitch || []) { const b = [...toKata(p.kana + 'が')]; b.splice(p.accent || b.length, 0, "'"); put(p.word + 'が', { kana: b.join('') }); }
+  await questLines({ QUESTS, FARES, GOODS, ROLE, put, marked });
+  // Switch the track has its own sentences, written with the particle in braces.
+  const track = /^const P = (\[.*\]);$/m.exec(readFileSync(new URL('../client/games.js', import.meta.url), 'utf8')); if (!track) throw new Error('No sentences found for Switch the track'); for (const [t] of new Function('return ' + track[1])()) { const x = t.replace(/[{}]/g, ''); put(x, { read: x.replace(/ /g, '') }); }
+  for (let p = 1; p <= 14; p++) { put(`${p}番線`); put(`${p}番線で待ちます。`); }
+  for (const [src] of LINES_ON_BOARD) marked(src); for (const st of c.stations) put(nextStopText(st.jp));
+  // Every form the verb workshop can ask for
+  for (const v of c.items.filter(i => i.kind === 'vocab' && (['v1', 'v5', 'vk', 'adj-i', 'adj-na'].includes(i.pos) || (i.pos === 'vs' && i.kana.endsWith('する'))))) for (const x of Object.values(conjugate(v.kana, v.pos))) put(x, { read: x });
+  return lines;
+}

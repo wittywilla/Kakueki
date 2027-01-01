@@ -40,7 +40,7 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 |---|---|
 | **Lessons** | 3,995 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
 | **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
-| **Reading** | 34 stories, 40 manga and 21 side quests. Tap any word to look it up. |
+| **Reading** | 34 stories, 40 manga and 32 side quests. Tap any word to look it up. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
 | **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
@@ -82,9 +82,9 @@ Whoever makes the first account owns the server, and gets a page for looking aft
 
 [Accounts and security](docs/SECURITY.md) explains how this works, and what it can't protect against.
 
-## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · Natural voices (optional)
+## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · A natural voice
 
-Kakueki can read aloud with the voice built into your device. For more natural speech, and to have your own speaking checked, add the two voice downloads from the [releases page](https://github.com/wittywilla/Kakueki/releases). They run on your server, so recordings never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
+Every lesson, story and announcement is read aloud by the same natural voice, on every device. Your server downloads it once, when you press **Get the voice**. You can also add more voices, and have your own speaking checked. Those run on your server too, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
 
 ## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> 乗務員募集 · Join the crew
 

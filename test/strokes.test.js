@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { pathPoints, resample, judge, mark, advance, explain } from '../client/strokes.js';
+import { pathPoints, resample, judge, mark, advance, explain, extraGoes, PLACE } from '../client/strokes.js';
 // Simple strokes drawn for this test.
 const D = { ten: ['M15,50C40,50,70,50,95,50', 'M55,12c0,30,0,60,0,85'], three: ['M25,25c20,0,40,0,60,0', 'M30,52c17,0,33,0,50,0', 'M12,85c30,0,60,0,86,0'], i: ['M20,30c0,20,0,40,14,50', 'M75,35c8,8,14,20,16,32'], dots: ['M30,30c4,3,8,6,11,11', 'M60,28c4,3,8,6,11,11'] };
 const model = k => D[k].map(d => resample(pathPoints(d))), wobble = (s, dx = 0, dy = 0, k = 1) => s.map(([x, y], i) => [x * k + dx + Math.sin(i * 1.7) * 1.2, y * k + dy + Math.cos(i * 2.3) * 1.2]);
@@ -42,4 +42,21 @@ test('picking strokes always offers one right answer and says where each one goe
 test('two swapped strokes are explained once', async () => {
   const { explainAll } = await import('../client/strokes.js'), [a, b, c] = model('three');
   assert.equal(explainAll(mark([a, c, b], [a, b, c]).faults), 'You swapped strokes 2 and 3.');
+});
+test('a stroke has to start, run and end where it belongs', () => {
+  const m = model('ten'), [a, b] = m, move = (s, dx, dy) => s.map(([x, y]) => [x + dx, y + dy]), turn = (s, dx, dy) => s.map(([x, y], i) => [x + dx * i / 23, y + dy * i / 23]);
+  for (const place of Object.values(PLACE)) { assert.ok(judge(wobble(b, 4, 4), m, 1, { place }).ok); assert.deepEqual(judge(move(b, -12, 0), m, 1, { place }), { ok: false, why: 'position', where: 'far left' }); assert.equal(judge(move(a, 0, 12), m, 0, { place }).where, 'low'); }
+  assert.equal(judge(turn(a, 0, 16), m, 0).why, 'end'); assert.equal(judge(turn([...a].reverse(), 0, -15).reverse(), m, 0).why, 'start');
+  assert.equal(explain({ why: 'start', at: 1, where: 'high' }), 'Stroke 2 starts too high.');
+});
+test('strokes that should cross have to cross', () => {
+  const m = [[[20, 40], [90, 40]], [[55, 25], [55, 90]]].map(s => resample(s)), r = mark([m[0], resample([[55, 42], [55, 92]])], m); assert.deepEqual(r.faults.map(f => f.why), ['cross']); assert.equal(explain(r.faults[0]), 'Stroke 2 should cross stroke 1.');
+});
+test('every real character passes when it is written well, and not when a stroke has moved', async () => {
+  const { readFileSync } = await import('node:fs'), { strokes } = JSON.parse(readFileSync(new URL('../third_party/kanjivg/strokes.json', import.meta.url))); let caught = 0, all = 0; const bad = [];
+  for (const [ch, ds] of Object.entries(strokes)) { const m = ds.map(d => resample(pathPoints(d))); if (!mark(m.map(s => wobble(s, 3, -2, .97)), m).ok) bad.push(ch); m.forEach((_, i) => { if (m.length < 3) return; all++; if (!mark(m.map((s, j) => (j === i ? s.map(([x, y]) => [x + 13, y + 9]) : s)), m).ok) caught++; }); }
+  assert.deepEqual(bad, []); assert.ok(caught / all > .9, `${caught} of ${all}`);
+});
+test('strokes that keep going wrong earn extra goes, which clean goes work off', () => {
+  let n = extraGoes(0, 1, 2); assert.equal(n, 2); n = extraGoes(n, 0, 1); assert.equal(n, 2); n = extraGoes(n, 0, 0); assert.equal(n, 1); assert.equal(extraGoes(n, 0, 0), 0); assert.equal(extraGoes(0, 0, 1), 0); assert.equal(extraGoes(1, 9, 9), 4);
 });
