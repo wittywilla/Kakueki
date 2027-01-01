@@ -20,3 +20,11 @@
 /* Whole sentences need the full width. Once you've answered, the model answer gets the room. */
 .stage[data-fit] .turnq .opts{grid-template-columns:minmax(0,1fr)!important}.stage[data-fit="4"] .turnq .opt{padding-block:4px;font-size:1rem;line-height:1.6}.turnq.answered :is(.hint,.kbpick){display:none}.stage[data-fit="4"] .turnq.answered .said:not(.mine),.turnq.compared .yard,.stage[data-fit="4"] .turnq.compared .rail,.stage[data-fit="4"] .turnq .kbpick{display:none}
 @media(prefers-reduced-motion:reduce){.passing,.playing .bars rect,.studio .npc{animation:none!important}.playing .bars rect{transform:scaleY(.7)}.passing{transform:none}}
+/* Manga shelves by length, and how far through a long story you are. */
+.msizes{display:flex;flex-wrap:wrap;gap:8px;margin:12px 0}.msizes .btn[aria-pressed=true]{background:var(--ink);color:var(--bg)}
+.mprog{position:absolute;inset:auto 0 0;height:4px;background:var(--fill)}.mprog i{display:block;height:100%;background:var(--go)}
+/* A caption above a bubble takes its own row, however long it is. */
+.frame.top-note{padding-top:10px;flex-wrap:wrap;align-content:flex-start}.frame.top-note .narr{position:relative;inset:auto;order:-1;flex:0 0 100%}.frame.two.top-note{flex-wrap:nowrap}.frame.two.top-note .narr{flex:none;align-self:flex-start}.tate .frame.two.top-note{flex-wrap:wrap}.tate .frame.two.top-note .narr{flex:0 0 100%}
+@media(max-width:360px){.tate .frame.two .bub:not(.narr){font-size:1rem;max-height:262px;padding:10px 5px;line-height:1.7}}
+.manga .panel h2:focus{outline:none}
+.again .uses{font-weight:600;color:var(--go)}
