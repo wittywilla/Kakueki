@@ -57,7 +57,8 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
 | **Reading** | 34 stories, 150 manga, 32 side quests, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
 | **Listening and speaking** | 208 conversations to take part in, 37 radio programmes, and **Say this**, which tells you how clear you were. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
-| **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
+| **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. Graded tests for N5 to N1 are a new mix each time, with an estimated grade from A to E. |
+| **Express challenges** | Optional races against your own best time, through lessons you've finished. Nobody loses anything by taking their time. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
 | **No guilt** | Take a week off and your streak waits for you. Nothing is lost. |
 | **For everyone** | Light and dark, keyboard control, screen reader labels, untimed games, and a built-in Japanese keyboard. |

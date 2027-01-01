@@ -25,15 +25,21 @@ At first, only the server computer can reach it. [Connect your other devices](CO
 
 ## The server page
 
-<img src="images/server-overview.webp" width="820" alt="The server page's overview, with the version, accounts, last backup and free space">
+<img src="images/server-overview.webp" width="820" alt="The server page's overview. Mike says all clear, above a row of checks, the people who've been studying, and the server's version and free space">
 
 The first account made on a server is its **owner**. Only they see **Settings > Manage this server**.
 
 Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
 
-**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept.
+**To find something,** press **Search**, or Command K on a Mac and Ctrl K elsewhere. Type what you're after, such as "phone" or "password". On a phone, **Menu** lists every page.
+
+**Overview** shows a short list of things to set up when the server is new. It also shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept.
 
 **Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
+
+**Voice** shows what Kakueki can say aloud and how well it can listen. [More about voices](#natural-voices-and-speech-recognition)
+
+**Settings** has the choices for this server in one place. At the bottom are the ones [set when Kakueki starts](#settings). You can read about those there, but not change them.
 
 ## Lessons
 
@@ -88,7 +94,7 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **If someone's locked out,** choose **Help them back in**. You get a code that works once, for 24 hours. Give it to them yourself, in person or in a message you trust. On the sign-in page they choose **I forgot my password** and pick a new one. You never see it, and their progress is kept.
 
-**To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
+**To remove someone,** choose **Remove**, then type their name to show that you mean it. This deletes their account and progress. Kakueki makes a backup first.
 
 ### Locked-out owner
 
@@ -103,6 +109,10 @@ With Docker, use `docker compose exec kakueki node scripts/reset-code.js "Your n
 ```bash
 sudo -u kakueki env DATA_DIR=/var/lib/kakueki node /opt/kakueki/scripts/reset-code.js "Your name"
 ```
+
+### Leaderboards
+
+[Express challenges](GUIDE.md#express-challenges) have a leaderboard for each lesson and line. It only shows people who choose to join, and only to each other. It has a name and a best time, and nothing else. Nothing leaves your server.
 
 ## Backups
 

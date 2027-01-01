@@ -6,7 +6,7 @@ This guide starts with your first ten minutes, then covers each part of the app.
 
 **Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
 
-**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [Search](#search) · [Settings](#settings)
+**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Express challenges](#express-challenges) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [Search](#search) · [Settings](#settings)
 
 **Help:** [Study offline](#study-offline) · [Accessibility](#accessibility) · [Keyboard shortcuts](#keyboard-shortcuts) · [Where your progress is](#where-your-progress-is) · [Your account](#your-account) · [Report a problem](#report-a-problem) · [Common questions](#common-questions)
 
@@ -170,9 +170,48 @@ If drawing isn't comfortable, choose **Pick the next stroke** instead.
 ## Tests
 
 - **Hiragana, Katakana and Kanji** tests let you choose the level, the length and the difficulty. **Show how to say it** adds the reading to kanji questions. Harder questions never show it.
+- **Graded tests** give you a grade from A to E, for N5 to N1. [How they work](#graded-tests)
 - **JLPT practice** has original questions laid out like the real test, from N5 to N1. Your result is a guide, not an official score.
 
 Anything you miss goes into your reviews.
+
+### Graded tests
+
+Take one as often as you like. Each is a new mix of our own questions, balanced like the real test.
+
+1. Open **Tests** and choose a level under **Graded tests**.
+2. Choose the length. The short one is a rough guide. The full one is as long as the real test, so its grade is steadier.
+3. Choose whether you want the timer, and whether to hear the listening questions or read them.
+4. Press **Start**.
+
+You can leave and carry on later, and the clock stops while you're away. If time runs out, you can hand it in or keep going. Your result will just say that you went on.
+
+| Grade | What it means |
+|---|---|
+| A | You'd probably pass, with lots to spare |
+| B | You'd probably pass comfortably |
+| C | You'd probably pass, but only just |
+| D | You're close |
+| E | This level needs more time |
+
+**It's Kakueki's own estimate, not an official result.** Questions come back once you've seen most of them, and remembering one can make your score a little high.
+
+With a server, you need to be connected to start a test and to get your grade.
+
+## Express challenges
+
+Finished a lesson? You can race through it. **It's always optional.** Normal lessons never have a clock, nothing in the course waits for a race, and you lose nothing by taking your time.
+
+Open the lesson's stop on the map and look for **Express**. Once you've finished three lessons on a line, you can race the whole line too.
+
+- **You race your own best time.** A faster time catches a faster train: the Rapid, the Express, the Limited Express, then the Bullet Train.
+- **Knowing beats guessing.** Every miss adds time.
+- **The clock waits for you.** It stops while a recording plays, while you read the answer to something you missed, and when you pause.
+- **You get extra points and stamps** for new trains and for finishing. There's a stamp for going without the clock, too.
+
+**Want more time?** Choose 1.5× or 2×. The rewards are the same. You can also hide the clock, or choose **Do it without the clock**. To hide the races altogether, turn off **Show Express challenges** in Settings.
+
+On a server, you can choose **Join the leaderboard**. Others who've joined then see your name and best times, and nothing else. It's off until you turn it on.
 
 ## Progress
 

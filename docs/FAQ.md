@@ -68,7 +68,7 @@ Mostly, we hope, but we can't promise it. AI wrote them, and no native speaker h
 
 ### Can I pass the JLPT with this?
 
-It can help you prepare. The practice tests are original, and laid out like the real one. Your result is a guide, not a prediction. Kakueki isn't connected to the people who run the JLPT.
+It can help you prepare. The practice tests are original, and laid out like the real one. [Graded tests](GUIDE.md#graded-tests) give you an estimate from A to E. Your result is a guide, not a prediction. Kakueki isn't connected to the people who run the JLPT.
 
 ### Does it replace a teacher?
 
