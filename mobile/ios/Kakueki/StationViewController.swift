@@ -13,8 +13,9 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
     init(server: Server) { self.server = server; super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("not used") }
 
-    // Kakueki has its own light and dark themes, so the clock follows the page and not the device.
+    // Kakueki has its own light and dark themes, so the clock follows the page and not the device. Above the demo it's on our own dark bar.
     override var preferredStatusBarStyle: UIStatusBarStyle {
+        if server.isDemo { return .lightContent }
         var white: CGFloat = 1
         web.underPageBackgroundColor.resolvedColor(with: traitCollection).getWhite(&white, alpha: nil)
         return white < 0.5 ? .lightContent : .darkContent
