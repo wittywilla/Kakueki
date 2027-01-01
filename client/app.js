@@ -5,6 +5,7 @@ import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flus
 import { ride, FRIENDS } from './train.js';
 import { animal } from './art.js';
 import './fit.js';
+import './sides.js';
 import { plate, plateLine } from './plate.js';
 import { donateLine, donatePanel } from './donate.js';
 import { voiceBox, voiceNotice } from './getvoice.js';

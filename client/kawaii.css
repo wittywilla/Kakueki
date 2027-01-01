@@ -1,8 +1,8 @@
 /* The look of Kakueki: soft, round and friendly, like stickers on a train pass. It loads last. Colours come from the tokens at the top of style.css; shapes come from these. */
-:root{--pill:99px;--btn:18px;--lift:4px;--gap:16px;--lineup:min(100%,680px);--pop:cubic-bezier(.3,1.6,.5,1)}
+:root{--wide:1480px;--pill:99px;--btn:18px;--lift:4px;--gap:16px;--lineup:min(100%,680px);--pop:cubic-bezier(.3,1.6,.5,1)}
 body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto Sans JP","Yu Gothic UI",system-ui,sans-serif}
 /* Big monitors: everything grows together, so nothing looks lost in the middle. */
-@media(min-width:1600px) and (min-height:850px){html{font-size:118.75%}}@media(min-width:2400px) and (min-height:1200px){html{font-size:150%}}
+@media(min-width:1600px) and (min-height:850px){html{font-size:118.75%}}@media(min-width:2400px) and (min-height:1200px){html{font-size:150%}:root{--wide:1900px}}
 
 /* buttons, cards and answers */
 .btn{border-radius:var(--btn);border-color:var(--rim);box-shadow:0 var(--lift) 0 var(--edge);margin-bottom:0;transition:translate .08s,box-shadow .08s}
@@ -31,7 +31,7 @@ body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto
 @media(min-width:680px) and (max-width:899.98px){.lines{grid-template-columns:repeat(8,minmax(0,1fr))}.home .left{display:grid;grid-template-columns:1fr 1fr;align-items:start}.home .left>*{grid-column:1/-1}.home .left>.goals{grid-column:1;align-self:stretch}.home .left>.board{grid-column:2}.home .left>.goals:has(+:not(.board)){grid-column:1/-1}}
 @media(min-width:900px){.home{gap:32px}.home .left{top:76px}.lines{grid-template-columns:repeat(4,minmax(0,1fr))}}
 /* wide screens: three columns, so the day's work, the map and the extras are all in view */
-@media(min-width:1500px){:root{--gut:max(0px,(100vw - 112px - 1480px)/2)}.page{max-width:1480px}.home .lines{grid-template-columns:repeat(8,minmax(0,1fr))}.home{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.books{grid-template-columns:repeat(3,1fr)}.tabs+.page>.items{grid-template-columns:repeat(3,1fr)}.map ol{columns:2;column-gap:36px}.map li{break-inside:avoid}}
+@media(min-width:1500px){:root{--gut:max(0px,(100vw - 112px - var(--wide))/2)}.page{max-width:var(--wide)}.home .lines{grid-template-columns:repeat(8,minmax(0,1fr))}.home{grid-template-columns:minmax(0,1fr) minmax(0,1.35fr)}.books{grid-template-columns:repeat(3,1fr)}.tabs+.page>.items{grid-template-columns:repeat(3,1fr)}.map ol{columns:2;column-gap:36px}.map li{break-inside:avoid}}
 
 /* a stop */
 .lessons:has(>:nth-child(3)){display:flex;flex-wrap:wrap}.lessons:has(>:nth-child(3))>.btn{flex:1 1 96px;width:auto}.lessons:has(>:nth-child(3))>.main{flex-basis:100%}.lessons>.btn{flex-direction:column;gap:0;padding-block:8px;padding-inline:8px}.lessons>.btn:not(.main){background:var(--panel)}.lessons>.learned{background:var(--good-bg);border-color:var(--good)}.lessons>.learned small{color:var(--good);font-weight:600}
@@ -96,3 +96,21 @@ body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto
 .sentence[lang=ja]{word-break:keep-all;overflow-wrap:anywhere}.foot>.row{justify-content:center}.foot>.row>.btn:not(.main):only-of-type{flex:0 1 auto}
 @media(max-width:400px){.phead{gap:6px}.phead .tools .btn{padding-inline:6px}.phead>.gname{line-height:1.2;font-size:.95rem}}
 @media(max-height:480px) and (min-width:560px){.stage .opts:has(>:nth-child(3):last-child){grid-template-columns:repeat(3,minmax(0,1fr))!important}.stage .twin{display:flex;align-items:center;justify-content:center;gap:12px}.stage .twin>.muted{max-width:20ch;margin:0;text-align:left}}
+
+/* Super-ultrawide (32:9) screens: the app keeps to a 16:9 window in the middle, with the view from the train on both sides (sides.js). */
+.sides{display:none}
+@media(min-aspect-ratio:14/5) and (min-width:2200px){
+:root{--side:calc((100vw - max(1280px,100vh*16/9))/2);--gut:max(0px,(100vw - 2*var(--side) - 112px - var(--wide))/2)}
+body{padding-inline:var(--side)}.tabs{left:var(--side)}.player,.traindoors{inset-inline:var(--side)}.finish::before{inset-inline:var(--side)}
+.sides{display:block;position:fixed;inset:0;z-index:95;pointer-events:none;user-select:none;contain:strict;font-family:inherit;--glass:light-dark(#BFE6F5,#FFDF8E)}
+.side{position:absolute;inset-block:0;width:var(--side);overflow:hidden;--e:var(--bg)}.side.l{left:0}.side.r{right:0}body:has(.tabs) .side.l{--e:var(--panel)}
+.side::after{content:"";position:absolute;inset:0 -1px 0 auto;width:23px;background:radial-gradient(circle at 100% 50%,var(--e) 18px,var(--edge) 18.5px 21px,#0000 21.5px) 0 0/100% 36px}.side.r::after{inset:0 auto 0 -1px;scale:-1 1}
+.sideview{display:block;width:100%;height:100%}.sides *{animation:none!important}
+.s-sky{fill:light-dark(#BFE5F7,#1B2147)}.s-glow{stop-color:light-dark(#FFF1E0,#46437E)}.s-stars{fill:light-dark(#0000,#FFE9A8)}.s-halo{fill:light-dark(#FFE9A8,#F6EFD0);opacity:.28}.s-orb{fill:light-dark(#FFD873,#F6EFD0)}.s-cloud{fill:light-dark(#fff,#4A5088)}
+.s-far{fill:light-dark(#A9CDEB,#3A457C)}.s-snow{fill:light-dark(#fff,#C9D2F0)}.s-hill{fill:light-dark(#B9E3BE,#2C4A5E)}.s-near{fill:light-dark(#8FD09E,#234350)}.s-pink{fill:light-dark(#FFC2D1,#A9688A)}.s-leaf{fill:light-dark(#79C08D,#2F6A60)}.s-dots{fill:#fff;opacity:.45}
+.s-w1{fill:light-dark(#FFF8EC,#565B90)}.s-w2{fill:light-dark(#FFE9D2,#4B5184)}.s-r1{fill:light-dark(#F2938C,#8C5878)}.s-r2{fill:light-dark(#8FB6E3,#4F6FA8)}.s-r3{fill:light-dark(#C6A9E8,#6F5AA0)}.s-win{fill:light-dark(#BFE6F5,#FFDF8E)}
+.s-plat{fill:light-dark(#F1E2D2,#3B3F6B)}.s-platline{fill:light-dark(#DCC7B4,#2F3359)}.s-bed{fill:light-dark(#D9C7B4,#3E4068)}.s-tie{fill:light-dark(#96705D,#6B5560)}.s-rail{fill:light-dark(#8E99A3,#9AA3C4)}.s-flower{fill:light-dark(#fff,#D9C2EE)}
+.sides .s-drift{animation:drift 140s ease-in-out infinite alternate!important}body:has(.player) .sides .s-drift{animation-play-state:paused!important}@keyframes drift{from{transform:translateX(-50px)}to{transform:translateX(50px)}}
+}
+@media(prefers-reduced-motion:reduce){.sides .s-drift{animation:none!important;transform:none}}
+@media(min-aspect-ratio:14/5) and (min-width:2200px) and (max-height:820px){.map ol{columns:1}}
