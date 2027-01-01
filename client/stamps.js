@@ -113,6 +113,6 @@ export const howEarned = (quest, key) => ART[quest]?.[key]?.[0] || '';
 export function stampArt(quest, key, got = true) {
   const [ink, f] = SHAPE[quest], n = seed(quest + key), colour = quest === 'read' ? INKS[n % 4] : ink;
   if (!got) return `<svg viewBox="0 0 100 100" aria-hidden="true"><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="2" stroke-dasharray="5 4"/>${T(50, 61, '？', 30)}</svg>`;
-  const specks = Array.from({ length: 9 }, (_, i) => { const a = (n % 360 + i * 137) * Math.PI / 180, r = 30 + (n >> i) % 15; return `<circle cx="${(50 + r * Math.sin(a)).toFixed(1)}" cy="${(50 - r * Math.cos(a)).toFixed(1)}" r="${.4 + (n >> (i + 3)) % 3 * .25}" fill="${P}"/>`; }).join('');
+  const specks = Array.from({ length: 9 }, (_, i) => { const a = (n % 360 + i * 137) * Math.PI / 180, r = 30 + (n >> i) % 15; return `<circle cx="${(50 + r * Math.sin(a)).toFixed(1)}" cy="${(50 - r * Math.cos(a)).toFixed(1)}" r="${.4 + (n >>> (i + 3)) % 3 * .25}" fill="${P}"/>`; }).join('');
   return `<svg viewBox="0 0 100 100" aria-hidden="true" style="color:${colour}"><path d="${outline(f, 1.04)}" fill="${P}"/><path d="${outline(f, .97)}" fill="none" stroke="currentColor" stroke-width="3"/><path d="${outline(f, .895)}" fill="none" stroke="currentColor" stroke-width="1"/>${ART[quest][key][1]}${specks}</svg>`;
 }

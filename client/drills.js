@@ -1,7 +1,7 @@
 // Exercise types for lessons and reviews, and a useful sentence for every wrong answer.
 // Each maker returns a question for the player in learn.js, or null when it can't be made for that item.
 import { S, h, add, shuffle, pick, card, known, silent, setting, speak, say, speaker, jp, wordFace, face, PARTICLES } from './core.js';
-import { parseTokens, plain, hasKanji } from './text.js';
+import { parseTokens, plain, hasKanji, hasJapanese } from './text.js';
 import { toRomaji, toHira, toKata, normKana } from './kana.js';
 import { M, choices, buildQ, typedWord, typedKind, kanjiWords, RAMP } from './learn.js';
 import { gapThen, sentencesFor, split, lit, gapped, bare, itemOf, particleAt, unknown, met, rankOf } from './sentences.js';
@@ -148,7 +148,7 @@ export function scene(items, ctx = {}) {
 }
 const both = async t => { if (await speak(plain(t.a), { role: 'A' }) === true) speak(plain(t.b), { role: 'B' }); };
 // Everyday situations in Tokyo, with a reason beside every choice.
-export function situation(items) { const s = tight() ? null : pick(S.content.situations || []); return s && { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', s.scene)), options: shuffle(s.options).map(o => ({ node: ja(o[0]), ok: !!o[1], text: o[2] })), answer: s.options.find(o => o[1])[0], after: s.options.find(o => o[1])[0], extra: s.options.find(o => o[1])[2], why: g => [g?.text && !g.ok ? g.text : '', s.options.find(o => o[1])[2]] }; }
+export function situation(items) { const s = tight() ? null : pick(S.content.situations || []); return s && { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', s.scene)), options: shuffle(s.options).map(o => ({ node: ja(o[0]), ok: !!o[1], text: o[2] })), answer: s.options.find(o => o[1])[0], after: hasJapanese(s.options.find(o => o[1])[0].slice(0, 1)) ? s.options.find(o => o[1])[0] : null, extra: s.options.find(o => o[1])[2], why: g => [g?.text && !g.ok ? g.text : '', s.options.find(o => o[1])[2]] }; }
 
 // ---- which exercise suits this item now ----
 // 0: brand new or just missed. 1: still settling. 2: firm. 3: strong.
