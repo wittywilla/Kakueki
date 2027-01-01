@@ -41,7 +41,7 @@ function maker(all, old, stop) {
   let s = old ? JSON.parse(JSON.stringify(old)) : blank(), on = 0, shelf = SHELVES[0], fineOpen = false; const past = [];
   if (!old) { try { const was = JSON.parse(sessionStorage.getItem(DRAFT)); if (was?.design) { checkStamp({ ...was, id: 'own:aaaaaaaa:aaaaaa', en: was.en || 'x' }); s = was; } } catch {} if (stop) s.earn = { when: 'stop', id: stopKey(stop) }; }
   if (s.how === tell(s.earn)) s.how = '';
-  const D = () => s.design, view = h('div.proof', { role: 'img' }), err = h('p.err', { role: 'alert' }), form = h('div.makerform'), undo = h('button.btn.quiet', { type: 'button', disabled: true, onclick: () => { const was = past.pop(); if (was) { s.design = JSON.parse(was); on = 0; build(); } } }, 'Undo');
+  const D = () => s.design, view = h('div.proof', { role: 'img' }), errs = [1, 2].map(() => h('p.err', { role: 'alert' })), wrong = m => errs.forEach(e => { e.textContent = m; }), form = h('div.makerform'), undo = h('button.btn.quiet', { type: 'button', disabled: true, onclick: () => { const was = past.pop(); if (was) { s.design = JSON.parse(was); on = 0; build(); } } }, 'Undo');
   const keep = () => { past.push(JSON.stringify(D())); if (past.length > 60) past.shift(); };
   const show = () => { view.replaceChildren(picture(s, true)); view.setAttribute('aria-label', `Your stamp: ${SHAPES[D().shape]}, ${D().parts.map(p => PARTS[p.part][0]).join(', ') || 'no pictures'}`); undo.disabled = !past.length; if (!old) try { sessionStorage.setItem(DRAFT, JSON.stringify(s)); } catch {} };
   const change = fn => { keep(); fn(D()); show(); }, rebuild = fn => { keep(); fn(D()); build(); };
@@ -94,10 +94,10 @@ function maker(all, old, stop) {
     const list = places[e.when](), box = h('select', { 'aria-label': 'Which one', onchange: x => set({ when: e.when, id: x.target.value }) }), draw = q => fill(box, list.filter(x => x.id === e.id || !q || x.en.toLowerCase().includes(q)).map(x => h('option', { value: x.id, selected: x.id === e.id }, x.en))); draw('');
     return [way, h('label.field', h('strong', 'Which one'), list.length > 20 && h('input.type', { type: 'search', placeholder: 'Type to shorten the list', 'aria-label': 'Shorten the list', oninput: x => draw(x.target.value.trim().toLowerCase()) }), box)];
   }
-  const save = act(old ? 'Save changes' : 'Save this stamp', async () => {
-    err.textContent = ''; const ready = { ...s, how: s.how?.trim() || tell(s.earn) }; delete ready.server; try { checkStamp({ ...ready, id: old?.id || 'own:aaaaaaaa:aaaaaa' }); } catch (e) { err.textContent = e.message; return; }
+  const save = () => act(old ? 'Save changes' : 'Save this stamp', async () => {
+    wrong(''); const ready = { ...s, how: s.how?.trim() || tell(s.earn) }; delete ready.server; try { checkStamp({ ...ready, id: old?.id || 'own:aaaaaaaa:aaaaaa' }); } catch (e) { return wrong(e.message); }
     await call('stamp', { do: 'save', id: old?.id, stamp: ready }); if (!old) try { sessionStorage.removeItem(DRAFT); } catch {} toast(old ? 'Saved. Everyone who has it sees the new look.' : 'Saved. It’s in everyone’s stamp book, waiting to be earned.'); location.hash = at();
   }, '.main.wide');
   build();
-  return h('div.maker', h('div.makerside', h('a.backlink', { href: at() }, 'Your own stamps'), h('h2', old ? `Change “${old.en}”` : 'Make a stamp'), view, h('div.minis', h('button.btn', { type: 'button', onclick: surprise }, 'Surprise me'), undo, !old && h('button.btn.quiet', { type: 'button', onclick: () => { keep(); s = blank(); on = 0; build(); } }, 'Start again')), err, save), form);
+  return h('div.maker', h('div.makerside', h('a.backlink', { href: at() }, 'Your own stamps'), h('h2', old ? `Change “${old.en}”` : 'Make a stamp'), h('div.proofbar', view), h('div.minis', h('button.btn', { type: 'button', onclick: surprise }, 'Surprise me'), undo, !old && h('button.btn.quiet', { type: 'button', onclick: () => { keep(); s = blank(); on = 0; build(); } }, 'Start again')), errs[0], save()), h('div', form, h('div.saveend', errs[1], save())));
 }
