@@ -1,6 +1,6 @@
 # App guide
 
-Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's free and open source, and you'll never need to pay for any of it. You can choose to help fund it, once or monthly, but that doesn't unlock anything.
+Kakueki teaches Japanese in English. We'd like to add other languages, but there's no date yet. It's in early access, so expect rough edges. It's open source, and it's actually free: every lesson and every feature, with no ads and no paid version. The only thing you could ever pay for is optional support for the developers, once or monthly, and it unlocks nothing.
 
 This guide starts with a tutorial, then covers each part of the app. If you don't have Kakueki yet, [see which one to get](INSTALL.md#do-you-need-a-server). Most people only need the app.
 
@@ -152,7 +152,7 @@ Stops have games of their own too. **Take your time**, at the top of the page, t
 
 **Say this** needs a microphone. It works in the apps with everything inside. On a server, you also need an address that starts with `https://` or `http://localhost`. If you use a browser, pick an ordinary one: browsers built into other apps often block the microphone without asking. It's also in every lesson, from first words in kana to full sentences at N1. Kakueki compares you with its own voice, tells you how clear you were, and draws both melodies. The grading happens on your device, and your recording isn't saved. It's a guide, not an exam. It judges whole lines best, and a short word, a strong accent or a noisy room can fool it. You can always skip, it never affects your reviews, and you can turn it off in **Settings > Speaking**.
 
-Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. Kakueki for phones and tablets has this inside. Everywhere else, it's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check.
+Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. Kakueki for phones and tablets has this inside. Everywhere else, it's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check. So do iPhones and iPads before iOS 16.4.
 
 ## Writing
 

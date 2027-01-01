@@ -6,6 +6,8 @@
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).
 - Progress in Kakueki is part of your iPhone, iPad or Android device's own backup, if you have that turned on.
 - **Both apps can connect to a server.** Only Kakueki Lite needs one.
+- Both iPhone and iPad apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet. Before 16.4, **Say this** uses a simpler check.
+- The guides say plainly that Kakueki is completely free, and that the only thing you could ever pay for is optional support for the developers.
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
 - The guides start with whether you need a server. Most people don't.

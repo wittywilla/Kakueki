@@ -14,7 +14,9 @@
   <a href="https://github.com/sponsors/wittywilla"><b>♥ Support Kakueki</b></a>
 </p>
 
-A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. It runs on your own computer, phone or tablet, and your progress stays there. It's free and open source, with no ads.
+A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. It runs on your own computer, phone or tablet, and your progress stays there. It's open source.
+
+**Kakueki is free. Actually free, all of it.** There's no subscription to buy, no paid version, no ads, and nothing is locked. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
 
 > [!NOTE]
 > This is an early test version. AI wrote the lessons, and no native speaker has checked them yet. They're still good practice, but from N2 up, work with a tutor as well. Plenty of online platforms offer one-to-one lessons. Please [report anything that sounds off](docs/GUIDE.md#report-a-problem).
@@ -137,7 +139,7 @@ Run the tests with `npm test`. New work goes to the `testing` branch.
 
 ## ♥ Support Kakueki
 
-Kakueki is free, and you'll never need to pay for any of it. If you'd like to help fund it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional and only help pay for development. They don't unlock anything.
+Everything in Kakueki is free, and it stays that way whether you give or not. If you'd like to support the people who make it, you can [give once](https://github.com/sponsors/wittywilla?frequency=one-time) or [support it monthly](https://github.com/sponsors/wittywilla?frequency=recurring). Both are optional, help pay for development, and unlock nothing.
 
 ## License
 

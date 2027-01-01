@@ -4,6 +4,8 @@ There are two apps for iPhone, iPad and Android. **If you're not sure, get Kakue
 
 **Both apps can connect to a server. Only Kakueki Lite needs one.**
 
+**Both are completely free,** with no ads and nothing locked. If you ever see a way to pay in either one, it's optional support for the developers, and it unlocks nothing.
+
 | | **Kakueki** | **Kakueki Lite** |
 |---|---|---|
 | Needs a server? | No | **Yes** |
@@ -46,7 +48,9 @@ You need Android 8 or later.
 
 ### iPhone and iPad
 
-You need iOS 17 or later, and a Mac with Xcode, because Apple doesn't let people pass apps around as files.
+The apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet, so [tell us](https://github.com/wittywilla/Kakueki/issues) if something goes wrong on yours. Before 16.4, **Say this** uses a simpler check and can't show you which sound to fix.
+
+You also need a Mac with Xcode, because Apple doesn't let people pass apps around as files.
 
 1. For Kakueki, pack the course first: run `node mobile/tools/pack.mjs` in the project folder. It downloads about 520 MB once. Kakueki Lite doesn't need this.
 2. Open `mobile/ios/Kakueki.xcodeproj`.
@@ -108,7 +112,7 @@ Your progress stays, but **export it first if you use Kakueki without a server**
 | Lessons, stories, manga and games | Yes | Yes |
 | The voice | Yes, it's inside | If the owner has added it |
 | Recording your voice for **Say this** | Yes | With https |
-| Seeing which sound to fix | Yes, it's inside | If the owner has added it, as a 138 MB download |
+| Seeing which sound to fix | Yes, it's inside. iPhone and iPad need 16.4 or later | If the owner has added it, as a 138 MB download. iPhone and iPad need 16.4 or later |
 | Studying offline | Yes | iPhone and iPad: yes. Android: with https |
 | Same progress on several devices | No | Yes |
 | Editing lessons | No | Yes, for the owner |
@@ -168,7 +172,8 @@ Nothing is signed. These steps are for whoever publishes the apps.
 - Write a privacy page. It can say that we collect nothing. Kakueki keeps progress on the device. The device's own backup can include a copy, which goes to the person's own Google or Apple account and never to us. Say that plainly, with [how to turn it off](SECURITY.md#your-phones-own-backup). When someone connects to a server, either app talks only to the server they chose, or to kakueki.app for the demo.
 - Tell the reviewers how to get in. **Kakueki** opens without a server or an account, so they can try all of it. For **Kakueki Lite**, point them to **Try the demo**, or lend them an account on a server.
 - Check what Lite's **Get the full app** opens. It's our releases page for now. Stores may not like a button that leads to downloads somewhere else, so point it to Kakueki's page in the same store.
-- Keep donations out. The store versions already hide the buttons, and [Donations and app stores](DONATIONS.md) says why. The links to our guides on GitHub can still lead to a page with a Sponsor button. Check that before you submit, and move those guides to kakueki.app if it's a problem.
+- Say that the app is free, and what any purchase is for. [Donations and app stores](DONATIONS.md#what-to-write-on-the-store-page) has wording for each store.
+- Keep donation links out. The store versions already hide the buttons, and the same page says why. The links to our guides on GitHub can still lead to a page with a Sponsor button. Check that before you submit, and move those guides to kakueki.app if it's a problem.
 
 **App Store**
 

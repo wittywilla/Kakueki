@@ -4,6 +4,8 @@
 
 **Probably not.** Every app called **Kakueki** has everything inside. Get it from the [releases page](https://github.com/wittywilla/Kakueki/releases), and you don't need the rest of this page.
 
+**It's all free,** whichever you choose, and nothing is locked. Running your own server costs nothing either, apart from a computer and its electricity. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
+
 **Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
 
 | | Needs a server? | Can connect to one? | Works offline? | Good for |
