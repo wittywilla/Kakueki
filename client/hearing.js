@@ -3,7 +3,9 @@ import { h, fill, api, S } from './core.js';
 const BOX = 'kakueki-listening', where = f => `/api/listening/${f.name}?v=${f.sha256.slice(0, 12)}`, mb = b => Math.round(b / 1e6) + ' MB';
 let info = null, worker = null, waking = null, next = 1, broken = false; const waiting = new Map(), flag = on => { try { on === undefined || localStorage.setItem('kk-hearing', on ? '1' : '0'); return localStorage.getItem('kk-hearing'); } catch { return null; } };
 // The model needs about half a gigabyte of memory while it runs, so the smallest phones keep the lighter check.
-const inside = () => !!S.user?.inside, able = () => (inside() || 'caches' in self) && typeof Worker === 'function' && typeof WebAssembly === 'object' && !(navigator.deviceMemory < 3);
+// The model also needs SIMD, which came with iOS 16.4. This is the smallest piece of code that uses it.
+const simd = () => WebAssembly.validate(new Uint8Array([0, 97, 115, 109, 1, 0, 0, 0, 1, 5, 1, 96, 0, 1, 123, 3, 2, 1, 0, 10, 10, 1, 8, 0, 65, 0, 253, 15, 253, 98, 11]));
+const inside = () => !!S.user?.inside, able = () => (inside() || 'caches' in self) && typeof Worker === 'function' && typeof WebAssembly === 'object' && simd() && !(navigator.deviceMemory < 3);
 export const askListening = async () => (info = await api('listening'));
 // The app that carries everything has the files beside it, so there's nothing to download and no second copy.
 async function held() { if (!info?.files.length) return null; if (inside()) { const all = await Promise.all(info.files.map(f => fetch('/listening/' + f.name))); return all.every(r => r.ok) ? all : null; } const box = await caches.open(BOX), all = await Promise.all(info.files.map(f => box.match(where(f)))); return all.every(Boolean) ? all : null; }

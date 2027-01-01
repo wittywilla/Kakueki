@@ -162,7 +162,7 @@ function speakVox(text, { rate, pace: fixed, kana, role, me }) {
   return new Promise(done => {
     const fin = r => { if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
     stopPlayer = r => { player.pause(); fin(r); }; player.onended = () => fin(true); player.onerror = () => fin('failed');
-    const start = src => { player.src = src; player.preservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed')); };
+    const start = src => { player.src = src; player.preservesPitch = player.webkitPreservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed')); };
     if (!S.user?.inside) return start(lineAt(q)); whole(lineAt(q)).then(b => { if (turn !== mineNow) return; URL.revokeObjectURL(held); start(held = URL.createObjectURL(b)); }).catch(() => fin('failed'));
   });
 }
