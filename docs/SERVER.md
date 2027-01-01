@@ -129,7 +129,7 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 ## People
 
-<img src="images/server-people.webp" width="820" alt="The People page. Sam's Manage menu is open, with buttons to put progress back, help them back in or remove them, beside the steps for adding a person">
+<img src="images/server-people.webp" width="820" alt="The People page. Sam's Manage menu is open, with buttons to put progress back, help them back in or remove them">
 
 **To add someone,** choose **Add a person**. Turn on **Let people create accounts**, send them the address it shows, and turn it off once they've joined. While it's on, anyone who can reach the server can join.
 
