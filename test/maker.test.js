@@ -1,7 +1,7 @@
 // The lesson maker: every file can be opened and changed without touching a byte that wasn't meant to change.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, readdirSync } from 'node:fs'; import { join as at } from 'node:path';
 import { Doc, kindOf, words, join, mates } from '../client/maker-doc.js'; import { CONTENT, loadContent } from '../server/content.js'; import { parsePeople } from '../server/talks.js'; import { plain } from '../client/text.js';
-import { check } from '../client/maker-check.js'; import { align, findWord, joinWord, lexicon, reread, retype, romajiOf, search, splitWord } from '../client/maker-words.js';
+import { check } from '../client/maker-check.js'; import { STARTS, readShared } from '../client/maker-start.js'; import { align, findWord, joinWord, lexicon, reread, retype, romajiOf, search, splitWord } from '../client/maker-words.js';
 const files = readdirSync(CONTENT).filter(f => f.endsWith('.txt') && f !== 'course.lock.txt'), read = f => readFileSync(at(CONTENT, f), 'utf8');
 test('every line of every course file is understood, and nothing changes by looking', () => {
   for (const f of files) { const t = read(f), d = new Doc(kindOf(f), t); assert.equal(d.text, t, f); assert.deepEqual(d.odd.map(i => d.lines[i]).slice(0, 3), [], f); assert.ok(d.all.length || f === 'moves.txt', f);
@@ -38,4 +38,16 @@ test('one word can be read another way, split, joined and found', () => {
 test('nothing someone types can break out of its place', () => {
   const nasty = ['a|b|c', 'x\ny', '== moves', '@ z', '<script>alert(1)</script>', '\u202eabc', '- no', '// gone', '# no', 'a\u0000b', '-> x', '{x}'], base = '== lesson\nid | abc123\n\n== words\n猫|ねこ|n|cat\n\n== grammar\n@ 〜て|x\nbody\n- {猫} です 。|cat|a,b,c\n\n== talk\n@ own-abc123 | N5/A | あ | A | b | home-room\nミケ> はい 。|Yes\n';
   for (const s of nasty) { const d = new Doc('own', base), n = d.all.length; for (let i = 0; i < n; i++) { const x = d.all[i]; if (!x.def || x.type === 'set') continue; for (const k of x.def[2]) { d.set(d.all[i], k, s); } } const back = new Doc('own', d.text); assert.equal(back.all.length, n, s + '\n' + d.text); assert.deepEqual(back.all.map(x => x.type), d.all.map(x => x.type), s); assert.equal(back.odd.length, 0, s + d.text); assert.doesNotMatch(d.text, /<[a-z/!]|[\u0000\u202e]/i); }
+});
+test('every kind of lesson starts sound, full or empty, and shares as it is', () => {
+  assert.deepEqual(STARTS.map(s => s.id), ['words', 'talk', 'grammar', 'story']);
+  for (const s of STARTS) for (const k of ['full', 'empty']) { const t = s[k]('abc234'), d = new Doc('own', t); assert.deepEqual(d.odd, [], s.id); assert.equal(d.text, t); const bad = check(d, { people, lex }).filter(x => x.bad); if (k === 'full') { assert.deepEqual(bad.map(x => x.say), [], s.id); assert.equal(readShared(t).text, t); } else assert.ok(bad.length, `an empty ${s.id} says what's left to do`); }
+});
+test('a lesson from someone else gets its own number when it has to, and everything inside follows', () => {
+  for (const s of STARTS) { const t = s.full('abc234'), x = readShared(t, { taken: ['abc234'] }); assert.ok(x.again); assert.match(x.id, /^[a-z0-9]{6}$/); assert.ok(!x.text.includes('abc234'), s.id); assert.equal(x.text.replaceAll(x.id, 'abc234'), t); }
+  assert.match(readShared(STARTS[1].full('abc234').replaceAll('abc234', '../../x')).id, /^[a-z0-9]{6}$/); assert.equal(readShared('\ufeff' + STARTS[0].full('abc234').replace(/\n/g, '\r\n')).text, STARTS[0].full('abc234'));
+});
+test('files that aren\'t lessons are turned away at once', () => {
+  for (const t of ['', '\x89PNG\r\n', '<!doctype html><script>alert(1)</script>', 'hello\n== lesson\n', '\n'.repeat(190000), '# x\n'.repeat(45000), ' '.repeat(199000)]) { const at = Date.now(); assert.throws(() => readShared(t), /isn't a Kakueki lesson/); assert.ok(Date.now() - at < 500, 'quickly'); }
+  assert.throws(() => readShared(STARTS[0].full('abc234') + '// x\n'.repeat(50000)), /too big/);
 });
