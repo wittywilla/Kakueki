@@ -18,7 +18,7 @@ const drill = {
     }
     if (job === 'fire') {
       await s.say('係の人', '火事[かじ] だ ！ と 、 大[おお]きい 声[こえ] で 言[い]って ください 。', 'Shout "Fire!" as loud as you can.');
-      await s.order({ prompt: 'Use the extinguisher on the painted fire.', note: 'If the flames reach the ceiling, leave, close the door and call 119.', steps: [['「 火事[かじ] だ ！ 」 と 言[い]う', 'Shout "Fire!"', 'Let everyone know first.'], ['ピン を 抜[ぬ]く', 'Pull out the pin', 'The lever won\'t move with the pin in.'], ['ホース を 火[ひ] の 下[した] に 向[む]ける', 'Aim the hose at the base of the fire', 'Aim before you squeeze.'], ['レバー を 握[にぎ]る', 'Squeeze the lever', 'Now squeeze.']] });
+      await s.order({ prompt: 'Use the extinguisher on the painted fire.', note: 'If the flames reach the ceiling, leave, close the door and call 119.', steps: [['「 火事[かじ] だ ！ 」 と 言[い]う', 'Shout "Fire!"', 'Let everyone know first.'], ['ピン を 抜[ぬ]く', 'Pull out the pin', 'The lever won\'t move with the pin in.'], ['ホース を 火[ひ] の 根元[ねもと] に 向[む]ける', 'Aim the hose at the base of the fire', 'Aim before you squeeze.'], ['レバー を 握[にぎ]る', 'Squeeze the lever', 'Now squeeze.']] });
       await s.say('電話', '119番[ばん] です 。 火事[かじ] です か 、 救急[きゅうきゅう] です か 。', 'Fire and ambulance. Is it a fire or a medical emergency?');
       await s.blank('Practise the call.', '＿＿ です 。 桜町[さくらちょう] 三丁目[さんちょうめ] です 。', ['火事[かじ]', '救急[きゅうきゅう]', '事故[じこ]'], '火事[かじ]', "It's a fire. I'm in Sakura-chō, area 3.|Say which one it is, then where. They keep asking, so you don't have to remember everything."); return 'fire';
     }
@@ -54,7 +54,7 @@ const bath = {
       const ok = s.chance(.6); await s.say('受付', ok ? 'はい 、 大丈夫[だいじょうぶ] です よ 。 ごゆっくり 。' : '小[ちい]さい もの は 、 シール で 隠[かく]して ください 。', ok ? 'Yes, no problem. Take your time.' : 'If it\'s small, please cover it with a patch.');
       await s.choose('And the towels?', [{ jp: 'タオル を 借[か]りたい です 。', en: "I'd like to hire a towel.", v: 1, tone: 'good' }, { jp: '石鹸[せっけん] は 中[なか] に あります か 。', en: 'Is there soap inside?', v: 1, tone: 'good', note: 'At some baths there is, and at others people bring their own in a little basket.' }]); return 'cover';
     }
-    await s.signs({ prompt: 'Two curtains hang over two doors. One of them is the women\'s bath. Which?', signs: s.shuffle([['exit', '女湯[おんなゆ]', "Women's bath", 'f'], ['info', '男湯[おとこゆ]', "Men's bath", 'm']]), answer: 'f' });
+    await s.signs({ prompt: 'Two curtains hang over two doors. One of them is the women\'s bath. Which?', signs: s.shuffle([['info', '女湯[おんなゆ]', "Women's bath", 'f'], ['info', '男湯[おとこゆ]', "Men's bath", 'm']]), answer: 'f' });
     await s.say('受付', '大人[おとな] 一人[ひとり] 、 600円[えん] です 。', 'One adult, 600 yen.'); await s.pay(600, { who: '受付' });
     await s.order({ prompt: 'Your first time. What do you do?', note: 'Wash before you soak. The bath is shared, so everyone gets in clean.', steps: [['服[ふく] を 脱[ぬ]ぐ', 'Undress', 'Everything comes off, in the changing room.'], ['体[からだ] を 洗[あら]う', 'Wash yourself', 'Always wash before the bath.'], ['お湯[ゆ] に 入[はい]る', 'Get into the bath', 'Now the hot water.'], ['体[からだ] を 拭[ふ]く', 'Dry yourself', 'Dry off a little before the changing room.']] });
     s.place('tub-room'); await s.sort({ prompt: 'In the bath room.', bins: [['いい', 'Fine', 'ok'], ['だめ', 'Please don\'t', 'no']], items: s.shuffle([['タオル を お湯[ゆ] に 入[い]れる', 'Putting your towel in the bath', 'no', 'Fold it on your head, or leave it on the side.'], ['長[なが]い 髪[かみ] を 結[むす]ぶ', 'Tying up long hair', 'ok', 'It keeps hair out of the water.'], ['スマホ を 使[つか]う', 'Using your phone', 'no', 'No phones or cameras, and that includes the changing room.'], ['座[すわ]って 体[からだ] を 洗[あら]う', 'Sitting down to wash', 'ok', 'It saves splashing your neighbour.'], ['泳[およ]ぐ', 'Swimming', 'no', 'Tempting. But no.']]) });
@@ -119,7 +119,7 @@ const home = {
     }
     if (job === 'tub') {
       await s.screen({ goal: 'Fill the bath.', line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys: [['お湯[ゆ]はり', 'Fill the bath', 'fill'], ['追[お]い焚[だ]き', 'Heat it up again', 'heat'], ['呼[よ]び出[だ]し', 'Call someone', 'call']], answer: 'fill' });
-      await s.choose('Before you press it…', [{ jp: 'お風呂[ふろ] の 栓[せん] を 閉[し]めます=閉める 。', en: 'I put the plug in.', v: 1, tone: 'good', note: 'Everyone forgets it once. Only once.' }, { jp: 'すぐ 入[はい]ります=入る 。', en: "I'll get straight in.", v: 0, tone: 'okay', note: 'It takes about fifteen minutes. And the plug is still out.' }]);
+      await s.choose('Before you press it…', [{ jp: 'お風呂[ふろ] の 栓[せん] を します=する 。', en: 'I put the plug in.', v: 1, tone: 'good', note: 'Everyone forgets it once. Only once.' }, { jp: 'すぐ 入[はい]ります=入る 。', en: "I'll get straight in.", v: 0, tone: 'okay', note: 'It takes about fifteen minutes. And the plug is still out.' }]);
       await s.say('アナウンス', 'お風呂[ふろ] が 沸[わ]きました 。', 'The bath is ready.');
       await s.blank('You live with two friends. They\'ll use the same water.', '体[からだ] を ＿＿ から 入[はい]ります=入る 。', ['洗[あら]って', '洗[あら]い', '洗[あら]う'], '洗[あら]って', "I'll wash, then get in.|てから puts two things in order. In many homes everyone shares the same bathwater, so you wash first."); return 'tub';
     }
