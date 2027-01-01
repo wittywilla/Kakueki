@@ -28,6 +28,11 @@ export const oops = e => { if (e.status !== 423) toast(e.status ? e.message : 'T
 const refocus = b => { const at = document.activeElement, x = b.isConnected ? b : b.id && document.getElementById(b.id); if (x && (!at || at === document.body || at.classList.contains('room'))) x.focus({ preventScroll: true }); };
 export const act = (label, fn, cls = '', more = {}) => h('button.btn' + cls, { type: 'button', ...more, onclick: async e => { const b = e.currentTarget; b.disabled = true; try { await fn(b); } catch (x) { oops(x); } finally { b.disabled = false; refocus(b); } } }, label);
 export const panel = (title, ...kids) => h('section.panel.form', h('h2', title), ...kids), facts = rows => h('dl.facts', rows.filter(Boolean).map(([k, v]) => h('div', h('dt', k), h('dd', v))));
+// A short list to choose one thing from. Each is [title, what about it, value].
+export const choose = (title, text, list) => new Promise(done => {
+  let got = null; const close = sheet(title, h('div.ask', h('h2', title), text && h('p', text), h('ul.choices', list.map(([t, about, v]) => h('li', h('button.btn', { type: 'button', onclick: () => { got = v; close(); } }, h('span', h('strong', t), h('small', about)), icon('arrow')))))));
+  cancel(); const box = document.querySelector('#sheet-root dialog'); box.addEventListener('close', () => done(got)); box.querySelector('.choices .btn').focus();
+});
 // Every change that can't simply be changed back says what will happen first. danger: red, and the safe button has the focus. type: a name to type, for the few that lose something.
 export const ask = (title, text, yes, { points = [], danger, type, above } = {}) => new Promise(done => {
   let ok = false; const word = type && h('input.type', { id: 'sv-word', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, oninput: () => { go.disabled = word.value.trim().toLowerCase() !== type.toLowerCase(); } }), go = h('button.btn.main.wide' + (danger ? '.danger' : ''), { disabled: !!type });

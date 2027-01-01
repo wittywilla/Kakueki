@@ -25,7 +25,7 @@ const PAGES = [
 ];
 // Things inside pages that people look for: [what it's called, page/part, other words, needs a server]
 const FINDS = [
-  ['Back up now', 'backups/now', 'make save copy'], ['Restore a backup', 'backups/saved', 'undo bring back lost'], ['Back up every day', 'backups/daily', 'automatic daily'],
+  ['Back up now', 'backups/now', 'make save copy'], ['Restore a backup', 'backups/saved', 'undo bring back lost'], ['Bring one person back', 'backups/saved', 'undo removed deleted account person someone individual recover lost progress restore'], ['Back up every day', 'backups/daily', 'automatic daily'],
   ['Add a person', 'people/invite', 'invite family friend new account', true], ['Let people create accounts', 'people/signup', 'sign up ALLOW_SIGNUP register join'], ['Help someone back in', 'people/list', 'forgot password reset code locked out'], ['Remove someone', 'people/list', 'delete account user'],
   ['Connect a phone', 'devices/phone', 'qr code scan mobile', true], ['Let my home network in', 'devices/phone', 'wifi lan home HOST', true], ['Set up https', 'devices/https', 'secure certificate caddy', true], ['Use it away from home', 'devices/tailscale', 'tailscale vpn outside internet', true],
   ['Reports', 'problems/reports', 'problem idea mistake github'], ['Server log', 'problems/log', 'errors warnings messages'],
@@ -42,7 +42,7 @@ const nav = h('nav.map', { 'aria-label': 'Server pages' }), chip = h('a.chip', {
 function frame() {
   document.title = named(); 
   fill(document.getElementById('app'), h('a.skip', { href: '#main', onclick: e => { e.preventDefault(); main.focus(); } }, 'Skip to the page'),
-    h('header.top', h('a.brand', { href: '#/status' }, h('img', { src: '/favicon.svg', width: 26, height: 26, alt: '' }), h('strong', named())), place, chip, h('button.find', { type: 'button', 'aria-haspopup': 'dialog', 'aria-keyshortcuts': mac ? 'Meta+K' : 'Control+K', onclick: find }, icon('search'), h('span', 'Search'), h('kbd', { 'aria-hidden': 'true' }, mac ? '⌘K' : 'Ctrl K')), h('a.leave', { href: '/' }, icon('back'), h('span', 'Back to studying'))),
+    h('header.top', h('a.brand', { href: '#/status' }, h('img', { src: '/favicon.svg', width: 26, height: 26, alt: '' }), h('strong', S.user.desktop ? ['Kakueki', h('span.wide', ' on this computer')] : named())), place, chip, h('button.find', { type: 'button', 'aria-haspopup': 'dialog', 'aria-keyshortcuts': mac ? 'Meta+K' : 'Control+K', onclick: find }, icon('search'), h('span', 'Search'), h('kbd', { 'aria-hidden': 'true' }, mac ? '⌘K' : 'Ctrl K')), h('a.leave', { href: '/' }, icon('back'), h('span', 'Back to studying'))),
     nav, main, h('div.thumb', h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: everything }, icon('menu'), h('span.vh', 'Menu. You\'re on: '), here1), h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: find }, icon('search'), h('span', 'Search'))));
 }
 const stops = () => { const { parts, todo } = X.d ? check(X, () => {}) : { parts: [], todo: [] }; return pages().map(p => {
@@ -88,8 +88,8 @@ function trouble(e, again, head) {
   if (e.status === 403) return box('Only the server\'s owner can open this page', e.message, reload('Back to studying', '/'));
   // The server is fine, but this page couldn't be drawn: that's our mistake, not the network's.
   if (e.ours) return box('This page couldn\'t be shown', 'The server is running, and nothing was changed. Reload the page. If it happens again, please report it.', reload('Reload'));
-  const retry = h('button.btn.main', { type: 'button', onclick: async () => { retry.disabled = true; retry.textContent = 'Trying…'; await again(); } }, 'Try again'), off = navigator.onLine === false;
-  return box(e.status ? 'The server had a problem' : 'The server isn\'t answering', e.status ? e.message : off ? 'This device is offline. Connect it to your network, then try again.' : 'Nobody has lost any progress. Here\'s what to check:', !e.status && !off && h('ul', h('li', 'Is the server computer on, and awake?'), h('li', 'Is Kakueki still running on it?'), !S.user.desktop && h('li', 'Is this device on the same network?')), retry);
+  const retry = h('button.btn.main', { type: 'button', onclick: async () => { retry.disabled = true; retry.textContent = 'Trying…'; await again(); } }, 'Try again'), off = navigator.onLine === false, desk = S.user.desktop;
+  return box(`${desk ? 'Kakueki' : 'The server'} ${e.status ? 'had a problem' : 'isn\'t answering'}`, e.status ? e.message : desk ? 'No progress has been lost. Close Kakueki and open it again, then come back to this page.' : off ? 'This device is offline. Connect it to your network, then try again.' : 'Nobody has lost any progress. Here\'s what to check:', !e.status && !off && !desk && h('ul', h('li', 'Is the server computer on, and awake?'), h('li', 'Is Kakueki still running on it?'), h('li', 'Is this device on the same network?')), retry);
 }
 // Goes to one part of a page, opens it if it's closed, and marks it for a moment.
 function show(part) {
