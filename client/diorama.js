@@ -45,8 +45,8 @@ const layers = line => { if (!made.has(line)) made.set(line, (VIEWS[line] || VIE
 // One layer, drawn once and shown as many times as the screen needs.
 const strip = (cls, art, reps) => { const id = 'dio' + ++n; return `<svg class="${cls}" viewBox="0 0 ${W * reps} 200" aria-hidden="true" focusable="false"><g id="${id}">${art}</g>${Array.from({ length: reps - 1 }, (_, i) => `<use href="#${id}" x="${W * (i + 1)}"/>`).join('')}</svg>`; };
 const CLOUD = 'M-70 24Q-98 24-98 2Q-98-20-74-22Q-64-52-32-46Q-12-74 20-56Q48-62 56-34Q92-36 94-4Q94 24 68 24z';
-// Nine skies side by side, so a very wide screen sees more clouds and not the same three grown huge. They're counted from the right, like the sun, and sit where they don't hide it on common screens.
-const SKY = `<i class="dio-orb"></i><svg class="dio-clouds" viewBox="0 0 7200 110" preserveAspectRatio="xMaxYMin slice" aria-hidden="true"><g class="dio-drift">${Array.from({ length: 9 }, (_, i) => `<path transform="translate(${i * 800 + 445} 44) scale(.5)" d="${CLOUD}"/><path transform="translate(${i * 800 + 640} 72) scale(.36)" d="${CLOUD}"/><path transform="translate(${i * 800 + 90} 36) scale(.44)" d="${CLOUD}"/>`).join('')}</g></svg>`;
+// Nine skies side by side, so a very wide screen sees more clouds and not the same three grown huge. They're hung from the sun, not from the screen's edge, so the clear sky around it is there at every width, however far the clouds drift.
+const SKY = `<i class="dio-orb"></i><svg class="dio-clouds" viewBox="0 0 7200 110" aria-hidden="true"><g class="dio-drift">${Array.from({ length: 9 }, (_, i) => `<path transform="translate(${i * 800 + 445} 44) scale(.5)" d="${CLOUD}"/><path transform="translate(${i * 800 + 640} 72) scale(.36)" d="${CLOUD}"/><path transform="translate(${i * 800 + 90} 36) scale(.44)" d="${CLOUD}"/>`).join('')}</g></svg>`;
 export const timeOf = (hr = new Date().getHours()) => (hr < 5 || hr >= 19 ? 'night' : hr >= 16 ? 'dusk' : 'day');
 // Asleep while out of sight.
 const seen = 'IntersectionObserver' in globalThis ? new IntersectionObserver(es => { for (const e of es) e.target.classList.toggle('asleep', !e.isIntersecting); }) : null;
