@@ -54,7 +54,7 @@ Take the て form and add みて ください. You're inviting someone to try so
 - この ケーキ を 食[た]べて {みて} ください 。|Please have a taste of this cake.|みる,みた,いて
 - この 帽子[ぼうし] を かぶって {みて} ください 。|Try this hat on.|みます,見[み]る,いる
 - もう 一度[いちど] {言[い]って} みて ください 。|Have a go at saying it again.|言[い]う,言[い]います,言[い]った
-`, empty: id => head(id, '', true) + '\n== grammar\n@ |\n- ||,,\n' },
+`, empty: id => head(id, '', true) + '\n== grammar\n@ |\n…\n- ||,,\n' },
   { id: 'story', icon: '本', name: 'A little story', about: 'A few lines to read, with a question or two along the way.', steps: ['story', 'words', 'sentences'],
     full: id => head(id, 'A rainy day | 雨の日 | ame no hi') + `\n== words
 雨|あめ|n|rain

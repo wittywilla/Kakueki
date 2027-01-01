@@ -1,6 +1,6 @@
 // The lesson maker: every file can be opened and changed without touching a byte that wasn't meant to change.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync, readdirSync } from 'node:fs'; import { join as at } from 'node:path';
-import { Doc, kindOf, words, join, mates } from '../client/maker-doc.js'; import { CONTENT, loadContent } from '../server/content.js'; import { parsePeople } from '../server/talks.js'; import { plain } from '../client/text.js';
+import { Doc, kindOf, words, join, mates, write } from '../client/maker-doc.js'; import { CONTENT, loadContent } from '../server/content.js'; import { parsePeople } from '../server/talks.js'; import { plain } from '../client/text.js';
 import { check } from '../client/maker-check.js'; import { STARTS, readShared } from '../client/maker-start.js'; import { align, findWord, joinWord, lexicon, reread, retype, romajiOf, search, splitWord } from '../client/maker-words.js';
 const files = readdirSync(CONTENT).filter(f => f.endsWith('.txt') && f !== 'course.lock.txt'), read = f => readFileSync(at(CONTENT, f), 'utf8');
 test('every line of every course file is understood, and nothing changes by looking', () => {
@@ -47,6 +47,11 @@ test('a lesson from someone else gets its own number when it has to, and everyth
   for (const s of STARTS) { const t = s.full('abc234'), x = readShared(t, { taken: ['abc234'] }); assert.ok(x.again); assert.match(x.id, /^[a-z0-9]{6}$/); assert.ok(!x.text.includes('abc234'), s.id); assert.equal(x.text.replaceAll(x.id, 'abc234'), t); }
   assert.match(readShared(STARTS[1].full('abc234').replaceAll('abc234', '../../x')).id, /^[a-z0-9]{6}$/); assert.equal(readShared('\ufeff' + STARTS[0].full('abc234').replace(/\n/g, '\r\n')).text, STARTS[0].full('abc234'));
 });
+test('an explanation that\'s still empty stays in its place', () => {
+  const d = new Doc('own', STARTS[2].empty('abc234')), at = () => d.all.find(n => n.type === 'body'); assert.equal(d.get(at(), 'text'), ''); assert.ok(check(d, { people, lex }).some(x => /explanation is empty/.test(x.say))); const was = d.text;
+  d.set(at(), 'text', 'Like this.'); assert.match(d.text, /\nLike this\.\n/); d.set(at(), 'text', ''); assert.equal(d.text, was); assert.equal(write('grammar', 'body'), '…');
+});
+test('small kana stay with the letter before them', () => { assert.equal(romajiOf(retype('', 'カフェ', lex).src), 'kafe'); for (const s of ['ねこかふぇ', 'ぱーてぃーへいく', 'しゃしんをとって']) assert.ok(words(retype('', s, lex).src).every(w => !/^[ぁぃぅぇぉゃゅょー]/.test(w.raw)), s); });
 test('files that aren\'t lessons are turned away at once', () => {
   for (const t of ['', '\x89PNG\r\n', '<!doctype html><script>alert(1)</script>', 'hello\n== lesson\n', '\n'.repeat(190000), '# x\n'.repeat(45000), ' '.repeat(199000)]) { const at = Date.now(); assert.throws(() => readShared(t), /isn't a Kakueki lesson/); assert.ok(Date.now() - at < 500, 'quickly'); }
   assert.throws(() => readShared(STARTS[0].full('abc234') + '// x\n'.repeat(50000)), /too big/);

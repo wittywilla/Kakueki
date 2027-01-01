@@ -26,12 +26,15 @@ export function lexicon(content) {
     const cut = stem(i.kana, i.pos || ''); if (cut && i.word.slice(-cut) === i.kana.slice(-cut)) { const k0 = i.kana.slice(0, -cut), w0 = i.word.slice(0, -cut); for (const f of forms(i.kana, i.pos)) if (f.startsWith(k0)) { const w = w0 + f.slice(k0.length), r = align(w, f); if (r) { note(w, r, i.word, .15, i.pos); if (w !== f) note(f, f, i.word, .01, i.pos); } } }
   }
   let longest = Math.min(16, Math.max(...[...all.keys()].map(k => k.length))), uni = s => (all.get(s)?.n || 0) / total;
+  // A word never starts with one of these: they belong to the letter before.
+  const SMALL = /[ぁぃぅぇぉゃゅょゎァィゥェォャュョヮー]/;
   // The cheapest way to cut a run of letters into words. Long words and words seen together before win.
   function cut(text) {
     const s = text.replace(/\s+/g, ''), best = [new Map([['^', { c: 0 }]])]; if (!s) return [];
     for (let i = 0; i < s.length; i++) { const from = best[i]; if (!from) continue;
+      let one = i + 1; while (one < s.length && SMALL.test(s[one])) one++;
       const reach = [], kind = KIND(s[i]); let run = i + 1; while (run < s.length && KIND(s[run]) === kind && kind !== 'p') run++;
-      for (let j = i + 1; j <= Math.min(s.length, i + longest); j++) if (all.has(s.slice(i, j))) reach.push([j, 0]); if (kind === 'p') reach.push([i + 1, 0]); else { if (kind === 'h') reach.push([i + 1, 12]); else if (!reach.some(r => r[0] === run)) reach.push([run, kind === 'j' ? 13 + (run - i) * 1.5 : 9]); if (kind === 'j' && run > i + 1) reach.push([i + 1, 16]); }
+      for (let j = i + 1; j <= Math.min(s.length, i + longest); j++) if (!SMALL.test(s[j] || '') && all.has(s.slice(i, j))) reach.push([j, 0]); if (kind === 'p') reach.push([i + 1, 0]); else { if (kind === 'h') reach.push([one, 12]); else if (!reach.some(r => r[0] === run)) reach.push([run, kind === 'j' ? 13 + (run - i) * 1.5 : 9]); if (kind === 'j' && run > i + 1) reach.push([i + 1, 16]); }
       for (const [j, odd] of reach) { const w = s.slice(i, j), u = uni(w), to = best[j] ||= new Map(); for (const [p, v] of from) { const pn = p === '^' ? lines.size : all.get(p)?.n || 0, both = pairs.get(p + ' ' + w) || 0, c = v.c + (odd || (kind === 'p' ? 2 : -Math.log(.55 * both / (pn + 1) + .45 * u + 1e-9))); const had = to.get(w); if (!had || c < had.c) to.set(w, { c, p, i }); } }
     }
     const out = []; let j = s.length, w = [...best[j]].sort((a, b) => a[1].c - b[1].c)[0][0]; while (j > 0) { const v = best[j].get(w); out.unshift(w); j = v.i; w = v.p; } return out;
@@ -90,5 +93,6 @@ export function guessPos(word, kana, en = '') {
   const e = en.toLowerCase().trim(); if (/する$/.test(word)) return 'vs'; if (/^to /.test(e) && /[うくぐすつぬぶむる]$/.test(kana)) return !kana.endsWith('る') ? 'v5' : /[いきしちにひみりぎじびぴえけせてねへめれげぜでべぺ]る$/.test(kana) ? 'v1' : 'v5';
   if (/い$/.test(word) && hasKanji(word) && !hasKanji(word.at(-1)) && !/^(a|an|the) /.test(e)) return 'adj-i'; if (/[!?！？。]/.test(word + e)) return 'exp'; return 'n';
 }
-export const romajiOf = src => parseTokens(src.replace(/[{}]/g, '')).filter(t => !t.punct).map(t => (({ は: 'wa', へ: 'e', を: 'o' })[t.surface] || toRomaji(toHira(t.kana)))).join(' ').replace(/ー/g, '');
+const ODD = { ふぁ: 'fa', ふぃ: 'fi', ふぇ: 'fe', ふぉ: 'fo', てぃ: 'ti', でぃ: 'di', しぇ: 'she', じぇ: 'je', ちぇ: 'che', うぃ: 'wi', うぇ: 'we', うぉ: 'wo', ゔぁ: 'va', ゔぃ: 'vi', ゔぇ: 've', ゔぉ: 'vo', ゔ: 'vu' }, spell = k => toRomaji(k.replace(/[ふてでしじちうゔ][ぁぃぇぉ]|ゔ/g, m => ODD[m] || m));
+export const romajiOf = src => parseTokens(src.replace(/[{}]/g, '')).filter(t => !t.punct).map(t => (({ は: 'wa', へ: 'e', を: 'o' })[t.surface] || spell(toHira(t.kana)))).join(' ').replace(/ー/g, '');
 export const kanaOf = src => parseTokens(src.replace(/[{}]/g, '')).map(t => t.kana).join('');

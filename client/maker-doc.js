@@ -38,6 +38,8 @@ function bits(raw, [type, mark, names, , more], kind) {
 }
 function kindOfLine(kind, l) { for (const d of LINE[kind]) { const m = d[1]; if (m === '>' ? /^[^>|]*>/.test(l) : l.startsWith(m) || (m.endsWith(' ') && l === m.trim())) return d; } return null; }
 
+// An explanation has no mark of its own, so an empty one would be a blank line and get lost. It's kept as three dots until there are words.
+const BLANK = '…';
 export class Doc {
   constructor(kind, text) { this.kind = kind; this.load(text); }
   get text() { return this.lines.join('\n'); }
@@ -53,13 +55,13 @@ export class Doc {
     function put(n, i) { n.kids = []; while (open.at(-1).depth >= n.depth) open.pop(); n.at = i; n.end = i + 1; n.up = open.at(-1); n.up.kids.push(n); for (const o of open) if (o !== top) o.end = i + 1; open.push(n); self.all.push(n); }
   }
   names(n) { return n.def[2]; }
-  get(n, name) { const i = n.def[2].indexOf(name), b = n.bits[i]; return b ? (n.def[4] && i === n.def[2].length - 1 ? n.bits.slice(i).map(x => x[1]).join('|') : b[1]) : ''; }
+  get(n, name) { const i = n.def[2].indexOf(name), b = n.bits[i]; return b ? n.type === 'body' && b[1] === BLANK ? '' : (n.def[4] && i === n.def[2].length - 1 ? n.bits.slice(i).map(x => x[1]).join('|') : b[1]) : ''; }
   // Several values in one: the wrong answers of a question.
   list(n, name) { const s = this.get(n, name); return s ? s.split(n.def[4] ? '|' : ',').map(x => x.trim()) : []; }
   set(n, name, v) {
     const i = n.def[2].indexOf(name), rep = n.def[4] && i === n.def[2].length - 1, sep = n.kind === 'moves' ? ' -> ' : '|', gap = n.bits.length > 1 && /\s$/.test(n.bits[1][0]) ? [' ', ' '] : ['', ''];
-    const val = rep ? null : clean(v, n, i); if (rep) { const vs = (Array.isArray(v) ? v : [v]).map(x => clean(x, n, i)); if (vs.join('|') === this.get(n, name)) return this; n.bits.length = Math.min(n.bits.length, i); vs.forEach(x => n.bits.push([gap[0] + sep + gap[1], x])); }
-    else { if (val === this.get(n, name)) return this; while (n.bits.length <= i) n.bits.push([gap[0] + sep + gap[1], '']); n.bits[i][1] = val; }
+    const val = rep ? null : clean(v, n, i) || (n.type === 'body' ? BLANK : ''); if (rep) { const vs = (Array.isArray(v) ? v : [v]).map(x => clean(x, n, i)); if (vs.join('|') === this.get(n, name)) return this; n.bits.length = Math.min(n.bits.length, i); vs.forEach(x => n.bits.push([gap[0] + sep + gap[1], x])); }
+    else { if (val === n.bits[i]?.[1] || (!val && !this.get(n, name))) return this; while (n.bits.length <= i) n.bits.push([gap[0] + sep + gap[1], '']); n.bits[i][1] = val; }
     // A mark needs a space after it when there was none because the line was empty.
     this.lines[n.at] = n.bits.map(b => b.join('')).join('') + n.tail; return this;
   }
@@ -91,7 +93,7 @@ export function clean(v, n, i) {
 export function write(kind, type, v = {}) {
   const d = LINE[kind].find(x => x[0] === type), spaced = HEADS.includes(type) && kind !== 'news' || kind === 'people' || type === 'quiz' || type === 'also' || kind === 'lesson', sep = kind === 'moves' ? ' -> ' : spaced ? ' | ' : '|'; let names = d[2], mark = d[1];
   const val = k => [v[k] ?? ''].flat(), tidy = (s, k) => clean(s, { def: d, type, kind }, d[2].indexOf(k)); if (mark === '>') { mark = tidy(val('who')[0], 'who') + '> '; names = names.slice(1); } else if (mark && !/[\s:]$/.test(mark)) mark += ' '; else if (kind === 'vocab' && type === 'stop') mark = '# ';
-  return mark + names.flatMap((k, i) => (Array.isArray(v[k]) && !d[4] ? [v[k].map(x => tidy(x, k).replace(/,/g, '、')).join(',')] : val(k).map(s => tidy(s, k)))).join(sep);
+  return type === 'body' && !tidy(val('text')[0], 'text') ? BLANK : mark + names.flatMap((k, i) => (Array.isArray(v[k]) && !d[4] ? [v[k].map(x => tidy(x, k).replace(/,/g, '、')).join(',')] : val(k).map(s => tidy(s, k)))).join(sep);
 }
 
 // ---- sentences ----
