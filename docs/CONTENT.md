@@ -7,6 +7,8 @@ All content is plain text in `content/`. Numbered files (`vocab-n4-2.txt`, `kanj
 - **Grammar** `content/grammar.txt`: `# N4`, then `@ title|short meaning`, one paragraph of explanation, then two examples as `- sentence|English|wrong,wrong,wrong`. Sentences use spaces between tokens, `漢字[かんじ]` furigana on every kanji, and `{…}` around the tested part. The three wrong options must be clearly wrong in that sentence, not just less common. Explain nuance: formality, who says it, what it implies, and what learners confuse it with.
 - **Stories** `content/journeys.txt`: the format is documented at the top of that file. A scene with no `->` runs on into the next one.
 - **Conversations** `content/talks-n5.txt` to `talks-n1.txt`, and **Ekimae Radio** `content/radio.txt`: see [below](#conversations-and-ekimae-radio).
+- **The newspaper** `content/news-n5.txt` to `news-n1.txt`, and **News in brief** `content/briefs-n3.txt` to `briefs-n1.txt`: see [below](#ekimae-shimbun-the-newspaper).
+- **Manga** `client/manga-long.js`: see [below](#manga).
 
 Everything must be original writing. The JLPT publishes no official lists, so choose items commonly taught at each level. Run `npm test` to check it.
 
@@ -44,3 +46,63 @@ Your part gets harder by level: choosing at N5, putting words in order at N4, ty
 **People** are in `content/talk-people.txt`: `name | English | voice | face`. Everyone in one conversation needs a different voice. **Other words** are in `content/talk-words.txt`: `word as written|meaning`. Add a word there when the course doesn't teach it, so that tapping it still explains it.
 
 `npm test` names the file and line of any mistake. New lines also need recording: see `scripts/voice-lines.js`.
+
+## Ekimae Shimbun, the newspaper
+
+Every article covers one of eight topics: Food, Trains, Seasons, Animals, Work, Technology, Our town or Language. All the news is made up. A blank line starts a new paragraph.
+
+```
+@ w-n5-food | N5 | Food | Living | 新[あたら]しい パン屋[や]|A new bakery | street-room | アオイ
+駅[えき] の 前[まえ] に 、 パン屋[や] が できました 。|A bakery has opened in front of the station.
+?1 Where is the bakery? | In front of the station | In the park | Next to the school
+* どんな パン が 好[す]き です か 。|What kind of bread do you like?
++ 甘[あま]い パン が 好[す]き です 。|I like sweet bread.
++ 毎朝[まいあさ] 食[た]べます 。|I have some every morning.
+```
+
+| Line | What it is |
+|---|---|
+| `@` | id, level, topic, section, headline, English headline, picture, writer. The writer is someone from `content/talk-people.txt`, whose voice reads the article. |
+| (no mark) | A sentence, then its English. |
+| `#` | A subheading and its English. |
+| `%%` | The title of a chart, its English, and the unit. |
+| `%` | A row of that chart: label, English, number. |
+| `?3` | A question answered by sentence 3, the right answer, then at least two wrong ones. |
+| `*` | The topic to talk about at the end. |
+| `+` | A sample answer. Each topic needs at least two. |
+| `~` | A note shown at the end. |
+
+**News in brief** has a few short items for every stop from N3 up. Write `@` and the stop's English name exactly as in the vocabulary file, then one sentence to a line with its English. Use as many of that stop's own words as read naturally: the app takes one out of each sentence and asks for it back. Renaming a stop means renaming it here too.
+
+```
+@ Pairs: it happens, you do it
+氷[こおり] が 溶[と]ける 前[まえ] に 、 写真[しゃしん] を 撮[と]って ください 。|Please take your photo before the ice melts.
+```
+
+Words the course doesn't teach go in `content/news-words.txt` and `content/brief-words.txt`.
+
+## Manga
+
+Stories run from two panels to sixteen. Older four-panel ones are in `client/manga-data.js`. New ones go in `client/manga-long.js` as plain text:
+
+```
+# m-l-ame | N5 | 雨[あめ] | Rain
+[platform wide] Haru and Mike wait on the platform in the rain.
+haru R happy; mike L happy; + table 96 180 96 back
+! ザーザー
+ハル> 雨[あめ] です ね 。|It's raining, isn't it?
+? 天気[てんき] は どう です か 。 | 雨[あめ] です 。 | 雪[ゆき] です 。 | いい 天気[てんき] です 。
+~ ザーザー is the sound of heavy rain.
+```
+
+| Line | What it is |
+|---|---|
+| `#` | id, level, title, English title. |
+| `[ ]` | Starts a panel: its background and how close the view is, then a description for people who can't see it. |
+| (no mark) | Who is there, where and in what mood, separated by `;`. The place is `L`, `C`, `R`, `C!` for a close-up, or a number. After `+` come objects, each with its position and size, and `back` if it goes behind everyone. |
+| `!` | A sound drawn in the picture. |
+| `Name>` | A speech bubble and its English. `box>` is a caption. Someone who isn't in the picture is heard from outside it. |
+| `?` | A question, the right answer, then the wrong ones. |
+| `~` | A note shown at the end. |
+
+Japanese pages read from right to left, so whoever speaks first stands on the right. The reader flips a panel if they don't. Figures, objects and backgrounds are in `client/manga-art.js`, and meanings for words the course doesn't teach are in `client/manga-words.js`.

@@ -114,9 +114,10 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
-- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too.
+- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
 - **Ekimae Radio**, short programmes from a tiny studio by the station. Listen at normal speed or slower, answer two or three questions, then read the script if you like.
-- **Manga** in four panels. **Vertical** switches to traditional top-to-bottom text.
+- **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
+- **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
