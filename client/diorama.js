@@ -74,3 +74,5 @@ export function arrivalScene(line, who) {
   const el = diorama(line, '.dio-arrive'); el.setAttribute('aria-hidden', 'true');
   el.append(h('i.dio-plat'), draw('span.dio-pull', train(4, 1)), who); return el;
 }
+// The train standing at a platform, as a picture only.
+export const parked = () => { const s = draw('span.dio-parked', train(0, 1)); s.setAttribute('aria-hidden', 'true'); return s; };

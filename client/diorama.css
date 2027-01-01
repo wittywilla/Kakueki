@@ -31,7 +31,7 @@ position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--s
 .depot{border-radius:var(--r);border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge);background:var(--panel);overflow:hidden;margin:0 0 14px}
 .depot>.sign{border:0;box-shadow:none;border-radius:0;margin:0}
 .dio-stop{--ground:26px;--land:96px;height:128px;display:flex;align-items:flex-end;justify-content:center;gap:10px;padding:0 12px 4px}
-.dio-stop>*{position:relative;z-index:2}.dio-stop .dio-pal{margin-bottom:2px}
+.dio-stop>.dio-pal,.dio-stop>.palsays{position:relative;z-index:2}.dio-stop .dio-pal{margin-bottom:2px}
 .palsays{align-self:center;margin:0 0 18px;padding:6px 14px;border-radius:16px;background:var(--panel);border:2px solid var(--edge);color:var(--ink);font-weight:700;line-height:1.3;text-align:center;max-width:62%}.palsays small{display:block;font-weight:500}
 
 /* a lesson: the train crosses the view as the answers come in */
@@ -61,3 +61,18 @@ position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--s
 .stage:is([data-fit="0"],[data-fit="1"]) .q:not(.exam)>.qtitle>.asker+span{position:relative;min-width:0;padding:9px 16px;border-radius:18px;background:var(--panel);border:2px solid var(--edge);text-wrap:balance}
 .stage:is([data-fit="0"],[data-fit="1"]) .q:not(.exam)>.qtitle>.asker+span::before{content:"";position:absolute;left:-8px;top:50%;width:13px;height:13px;margin-top:-7px;rotate:45deg;background:var(--panel);border:solid var(--edge);border-width:0 0 2px 2px;border-radius:0 0 0 3px}
 .asker .dio-pal{width:100%!important}
+
+/* lessons are tickets, clipped at both ends */
+.lessons>.btn{position:relative;overflow:hidden}.lessons>.btn::before,.lessons>.btn::after{content:"";position:absolute;top:50%;width:16px;height:16px;margin-top:-8px;border-radius:50%;background:var(--bg);box-shadow:inset 0 0 0 2px var(--rim)}.lessons>.btn::before{left:-9px}.lessons>.btn::after{right:-9px}.lessons>.btn.main::before,.lessons>.btn.main::after{box-shadow:none}.lessons>.learned::before,.lessons>.learned::after{box-shadow:inset 0 0 0 2px var(--good)}
+.page>.depot{margin:4px 0 14px}.page>section.depot{margin:4px 0 14px}
+
+/* first visit: Mike on the platform of the Kana line */
+.dio-welcome{--ground:22px;--land:96px;display:flex;justify-content:center;align-items:flex-end;flex:none;min-height:150px;padding:12px 0 3px;border-radius:var(--r);border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge)}
+.dio-welcome>.wcat{position:relative;z-index:2}.dio-parked{position:absolute;left:-92px;bottom:calc(var(--ground) - 5px);animation:dio-pull 1.7s cubic-bezier(.1,.6,.3,1) both}.dio-welcome{container-type:inline-size}.dio-parked .cattrain{display:block;height:54px;width:auto;max-width:none}
+@media(max-height:640px){.dio-welcome{min-height:0;--land:70px;padding-top:6px}.dio-welcome .wcat .mike{width:76px!important}.dio-parked .cattrain{height:42px}}
+@media(max-height:480px) and (min-width:560px){.dio-welcome{--land:56px;--ground:16px;padding-top:4px}.dio-welcome .wcat .mike{width:52px!important}.dio-parked .cattrain{height:34px}}
+
+/* the top of Games, Read, Tests and Writing: Mike on a platform under a pale sky */
+.phero{position:relative;overflow:hidden;padding:14px 16px 22px;margin:4px 0 14px;border-radius:var(--r);border:2px solid var(--edge);box-shadow:0 3px 0 var(--edge);background:linear-gradient(color-mix(in srgb,#7CC9EF 34%,var(--panel)),var(--panel) 85%)}
+.phero::after{content:"";position:absolute;inset:auto 0 0;height:12px;background:linear-gradient(#FFCB4D 0 4px,var(--fill) 4px)}
+.phero>*{position:relative;z-index:1}.phero>.mike{margin-bottom:-12px;align-self:flex-end}.phero h1{margin-bottom:.2rem}.phero p:last-child{margin-bottom:0}.phero .muted{color:var(--ink)}

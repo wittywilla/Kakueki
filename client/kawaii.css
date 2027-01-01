@@ -14,9 +14,11 @@ body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto
 .opt{border-radius:var(--btn);transition:translate .08s,background-color .15s,border-color .15s}.opt:active:not(:disabled){transform:none;translate:0 2px}
 .car,.tilekey{border-radius:14px}.say{background:var(--lav)}.listen{box-shadow:0 6px 0 color-mix(in srgb,var(--go) 68%,#000)}.roundel{background:color-mix(in srgb,var(--line) 12%,var(--panel))}
 .page>section>h2::before{width:12px;height:12px;border-radius:50%;background:var(--panel);border:4px solid var(--line);box-sizing:border-box}.page:not(.column)>h2{margin-top:26px}
-.pts{border:2px solid var(--edge)}.tabs{border-color:var(--edge)}.tabs b{border-radius:18px;transition:scale .15s var(--pop)}.tabs a[aria-current] b{scale:1.04}.due{background:var(--amber);color:#2A2430;border-radius:var(--pill);padding:2px 12px}
+.pts{border:2px solid var(--edge)}.tabs{border-color:var(--edge)}.tabs a{position:relative}.tabs b{position:relative;z-index:1;border-radius:18px;border:3px solid var(--edge);background:var(--panel);transition:scale .15s var(--pop)}.tabs a[aria-current] b{scale:1.04;border-color:var(--go)}.due{background:var(--amber);color:#2A2430;border-radius:var(--pill);padding:2px 12px}
 .teach .say{margin-bottom:12px}.auth h1{margin-top:12px}.newmark,.know i{border-radius:var(--pill)}
 
+/* the menu is a little line of its own: five stops on one track */
+@media(max-width:899.98px) and (min-height:480.02px),(max-width:559.98px){.tabs a+a::before{content:"";position:absolute;right:50%;top:23px;width:100%;height:6px;background:color-mix(in srgb,var(--go) 30%,var(--panel))}}
 /* home */
 .home .left{display:flex;flex-direction:column;gap:var(--gap)}.home .left>*{margin:0;min-width:0;max-width:100%}.home .left>.btn{margin:0}
 .hello{justify-content:center;gap:10px}.hello .cat{border:0;background:none;padding:0;border-radius:40px;flex:none}.bubble{border:2px solid var(--edge);margin:0 0 10px;border-radius:22px;max-width:100%}.bubble::before{border:solid var(--edge);border-width:0 0 2px 2px;left:-9px}.tapin{margin-left:0;background:var(--night);max-width:100%;text-align:left}.hello>div:last-child{min-width:0}.hello .muted{margin:0 6px}
@@ -36,7 +38,7 @@ body{font-family:ui-rounded,"SF Pro Rounded","Avenir Next","Hiragino Sans","Noto
 /* a stop */
 .lessons:has(>:nth-child(3)){display:flex;flex-wrap:wrap}.lessons:has(>:nth-child(3))>.btn{flex:1 1 96px;width:auto}.lessons:has(>:nth-child(3))>.main{flex-basis:100%}.lessons>.btn{flex-direction:column;gap:0;padding-block:8px;padding-inline:8px}.lessons>.btn:not(.main){background:var(--panel)}.lessons>.learned{background:var(--good-bg);border-color:var(--good)}.lessons>.learned small{color:var(--good);font-weight:600}
 @media(max-width:679.98px){.stopover .tile{min-height:64px;padding:10px 12px}}
-@media(min-width:900px){.stopover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(8,auto) 1fr;column-gap:36px;align-items:start}.stopover>*{grid-column:1;min-width:0}.stopover>section:not(.sign){grid-column:2;grid-row:2/-1;margin-top:4px}.stopover>section:not(.sign)~section{grid-row:auto;grid-column:1/-1}.tabs+.stopover>.items{grid-template-columns:1fr}.stopover .tiles{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
+@media(min-width:900px){.stopover{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);grid-template-rows:repeat(8,auto) 1fr;column-gap:36px;align-items:start}.stopover>*{grid-column:1;min-width:0}.stopover>section:not(.depot){grid-column:2;grid-row:2/-1;margin-top:4px}.stopover>section:not(.depot)~section{grid-row:auto;grid-column:1/-1}.tabs+.stopover>.items{grid-template-columns:1fr}.stopover .tiles{grid-template-columns:repeat(auto-fill,minmax(230px,1fr))}}
 .nothing:not(:empty){text-align:center;padding:24px 0}.nothing .mike{margin:0 auto 12px}.nothing p{max-width:34ch;margin-inline:auto}
 
 /* questions: everything on one centre line, with the question in the middle of the space above the answers */
