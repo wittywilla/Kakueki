@@ -15,7 +15,7 @@ const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : ms));
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
-const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone', 係の人: 'Attendant' };
+const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone', 係の人: 'Attendant', 担任の先生: 'Your teacher', 教授: 'Professor', 先輩: 'An older student', 面接官: 'Interviewer', 配達員: 'Delivery driver' };
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 

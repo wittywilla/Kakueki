@@ -1,0 +1,130 @@
+// School, from first bell to clubs, and a first year at university. Same format as quests.js.
+// School life follows the education ministry's own guide for families. Times and customs differ between schools, so lines say "often". docs/LIFE.md lists the sources.
+const DAYS = [['月曜日[げつようび]', 'Monday', ['国語[こくご]', '体育[たいいく]', '算数[さんすう]'], ['体操着[たいそうぎ]', 'PE clothes']], ['水曜日[すいようび]', 'Wednesday', ['算数[さんすう]', '図工[ずこう]', '理科[りか]'], ['絵[え]の具[ぐ]', 'Paints']], ['金曜日[きんようび]', 'Friday', ['音楽[おんがく]', '国語[こくご]', '社会[しゃかい]'], ['リコーダー', 'Recorder']]];
+const NEED = { '体育[たいいく]': 'PE', '図工[ずこう]': 'art and craft', '音楽[おんがく]': 'music' };
+
+const school = {
+  id: 'l-school', title: '学校[がっこう] の 一日[いちにち]', en: 'A day at school', place: 'A school near the river, from the gate to the last bell', scene: 'schoolgate', icon: '校', level: 2,
+  endings: {
+    ready: ['忘れ物なし', 'Nothing left behind', 'cheer', 'Every single thing was in the bag. That hasn\'t happened since April.'],
+    lent: ['貸してもらった', 'Someone had a spare', 'happy', 'One thing stayed on the kitchen table. The next desk had two.'],
+    lunch: ['ごちそうさまでした', 'Lunch, served by the class', 'love', 'White aprons, one big pot and exactly enough for everyone. There was even a draw for the last pudding.'],
+    clean: ['ぴかぴか', 'The cleanest classroom', 'proud', 'Desks back, sweep, wipe, desks forward. Fifteen minutes, and everybody helped.'],
+    club: ['入部しました', 'You joined a club', 'cheer', 'They practise after school. They were so pleased to have one more that they clapped.'],
+    home: ['また明日', 'See you tomorrow', 'happy', 'You thought about it, and going home is a good plan, too. Clubs are for people who want one.'],
+    exam: ['受験の朝', 'The morning of the exam', 'proud', 'Snow on the roofs, four sharp pencils, and a whole platform of people being quietly brave.'],
+    sports: ['運動会', 'Sports day', 'cheer', 'The red team won by one bean bag. Everyone has a sunburnt nose, and lunch was enormous.'],
+    letter: ['学校からの手紙', 'The letter in the bag', 'proud', 'It was under a worksheet and half a leaf. You read it, signed it and sent it back in time.'],
+  },
+  async play(s) {
+    const job = ['pack', 'lunch', 'clubs', 'letter', 'exam', 'events'].includes(s.theme) ? s.theme : s.vary('life-school', ['pack', 'lunch', 'clubs', 'letter', 'exam', 'events']);
+    if (job === 'exam') {
+      s.place('classroom-room', null); await s.say('担任の先生', '明日[あした] は 入学試験[にゅうがくしけん]=:entrance exam です ね 。 早[はや]く 寝[ね]て ください 。', "Your entrance exam's tomorrow. Get an early night.");
+      await s.sort({ prompt: 'What do you take tomorrow?', bins: [['持[も]って 行[い]く', 'Take it', 'in'], ['置[お]いて 行[い]く', 'Leave it', 'out']], items: s.shuffle([['受験票[じゅけんひょう]', 'Exam ticket', 'in', 'If you do forget it, tell the staff straight away. They can usually help.'], ['鉛筆[えんぴつ] と 消[け]しゴム', 'Pencils and a rubber', 'in', 'Take a few. They roll away.'], ['お弁当[べんとう]', 'A packed lunch', 'in', 'Exams often run all day.'], ['温[あたた]かい 上着[うわぎ]', 'A warm jacket', 'in', 'Most exams are in January and February.'], ['ゲーム機[き]', 'A games console', 'out', 'It\'ll still be there tomorrow night.']]) });
+      await s.choose('It\'s snowing, and the train has stopped.', [{ jp: '試験[しけん] の 会場[かいじょう] に 電話[でんわ] します=する 。', en: "I'll ring the exam hall.", v: 1, tone: 'good', note: 'The number is on the exam ticket. When trains stop, exams often start later for everyone.' }, { jp: '家[いえ] に 帰[かえ]ります=帰る 。', en: "I'll go home.", v: 0, tone: 'okay', note: 'Ring first! You do, and they\'ve already moved the start by an hour.' }]);
+      await s.blank('Your friend is going in. What do you say?', '＿＿ ね 。', ['応援[おうえん] してる', '落[お]ち着[つ]かない', '残念[ざんねん] だ'], '応援[おうえん] してる', "I'm rooting for you.|Some people avoid words like 落ちる, to fall, before an exam, because it also means to fail. Nobody minds if you forget."); return 'exam';
+    }
+    if (job === 'events') {
+      s.place('schoolgate-room'); await s.say('担任の先生', '土曜日[どようび] は 運動会[うんどうかい]=:sports day です 。 雨[あめ] なら 日曜日[にちようび] に なります 。', "Sports day is on Saturday. If it rains, it'll be Sunday.");
+      await s.blank('It\'s pouring on Saturday morning. When is it?', '運動会[うんどうかい]=:sports day は ＿＿ です 。', ['日曜日[にちようび]', '土曜日[どようび]', '来年[らいねん]'], '日曜日[にちようび]', "Sports day is on Sunday.|Written notes say 雨天順延: moved to the next day if it rains.");
+      await s.choose('Which race do you want to be in?', [{ jp: '二人三脚[ににんさんきゃく]=:three-legged race に 出[で]たい です 。', en: "I'd like to do the three-legged race.", v: 1, tone: 'good', note: 'Say いち、に together and you\'ll be fine.' }, { jp: '応援[おうえん] を したい です 。', en: "I'd like to cheer.", v: 1, tone: 'good', note: 'Every team needs somebody loud.' }, { jp: '走[はし]れない ので 、 時計[とけい] の 係[かかり] を やりたい です 。', en: "I can't run, so I'd like to keep the time.", v: 1, tone: 'good', note: 'Good idea. There\'s a job for everyone.' }]);
+      await s.paper({ prompt: 'A note about uniforms came home, too. What can you wear in October?', title: ['制服[せいふく] に ついて', 'About uniforms'], lines: [['10月[がつ] から 冬[ふゆ] の 制服[せいふく] です 。', 'Winter uniform from October.'], ['ズボン と スカート は 、 自由[じゆう] に 選[えら]べます 。', 'You can choose trousers or a skirt.']], options: [['ズボン でも スカート でも いい 。', 'Trousers or a skirt, either is fine.', 'any'], ['スカート だけ 。', 'Only a skirt.', 'one'], ['夏[なつ] の 制服[せいふく] 。', 'The summer uniform.', 'sum']], answer: 'any', note: 'Changing between summer and winter clothes is called 衣替え. More and more schools let everyone choose, and many primary schools have no uniform.' }); return 'sports';
+    }
+    if (job === 'pack') {
+      s.place('home-room'); const [day, dayEn, lessons, [thing, thingEn]] = s.pick(DAYS), key = lessons.find(x => NEED[x]);
+      await s.say('子供', `明日[あした] は ${day} だ 。 一緒[いっしょ] に 見[み]て 。`, `Tomorrow's ${dayEn}. Check it with me?`);
+      await s.paper({ prompt: 'Sora is eight, and this is tomorrow\'s timetable. Which lesson needs something extra?', title: [day, dayEn], lines: lessons.map((x, i) => [`${i + 1}時間目[じかんめ] ： ${x}`, `Lesson ${i + 1}`]), options: lessons.map(x => [x, x === key ? NEED[x] : { '国語[こくご]': 'Japanese', '算数[さんすう]': 'maths', '理科[りか]': 'science', '社会[しゃかい]': 'social studies' }[x], x]), answer: key, note: `Lessons are often 45 minutes at primary school and 50 at junior high. 算数 becomes 数学 at junior high.` });
+      const wrong = await s.sort({ prompt: 'Pack the bag for tomorrow.', bins: [['ランドセル', 'School bag', 'bag'], ['家[いえ]', 'Leave at home', 'home']], items: s.shuffle([['教科書[きょうかしょ]', 'Textbooks', 'bag', 'Every lesson has one.'], [thing, thingEn, 'bag', `It's for ${NEED[key]}.`], ['連絡帳[れんらくちょう]', 'Message book', 'bag', 'Families and teachers often write to each other in it, or in an app.'], ['ゲーム機[き]', 'Games console', 'home', 'Most schools ask you to leave games at home.'], ['上履[うわば]き', 'Indoor shoes', 'bag', 'They often go home at the weekend to be washed.'], ['お菓子[かし]', 'Sweets', 'home', 'Snacks usually stay at home, except on trips.']]) });
+      await s.say('子供', 'いってきます ！', "I'm off!"); await s.blank('What do you call back?', '＿＿ ！', ['いってらっしゃい', 'おかえりなさい', 'いただきます'], 'いってらっしゃい', 'Have a good day!|The person leaving says いってきます, and the one staying says いってらっしゃい.'); return wrong > 1 ? 'lent' : 'ready';
+    }
+    if (job === 'lunch') {
+      await s.order({ prompt: 'Good morning! What does everyone do when they arrive?', note: 'Outdoor shoes stay in a box by the door.', steps: [['校門[こうもん] で あいさつ する', 'Say good morning at the gate', 'You come in at the gate first.'], ['靴[くつ] を 脱[ぬ]ぐ', 'Take your shoes off', 'Shoes come off at the door.'], ['上履[うわば]き を 履[は]く', 'Put on indoor shoes', 'Indoor shoes next.'], ['教室[きょうしつ] に 入[はい]る', 'Go into the classroom', 'Now the classroom.']] });
+      s.place('classroom-room', 'bear'); await s.say('担任の先生', '皆[みな]さん 、 おはようございます 。', 'Good morning, everyone.');
+      await s.choose('The person on duty calls 「起立[きりつ]」, and every chair moves.', [{ jp: '立[た]ちます=立つ 。', en: 'I stand up.', v: 1, tone: 'good', note: '起立, 礼, 着席: stand, bow, sit. Plenty of schools do it, and plenty don\'t.' }, { jp: '手[て] を 上[あ]げます=上げる 。', en: 'I put my hand up.', v: 0, tone: 'okay', note: 'That\'s for answering. 起立 is stand up. You\'re up a second after everyone else.' }]);
+      await s.say('担任の先生', '給食[きゅうしょく]=:school lunch の 時間[じかん] です 。 当番[とうばん]=:person whose turn it is は 前[まえ] へ どうぞ 。', "It's lunchtime. Whoever's turn it is, come to the front, please.");
+      await s.choose('You\'re serving today. Hana can\'t eat eggs.', [{ jp: 'この スープ に 、 卵[たまご] は 入[はい]って います か 。', en: 'Are there eggs in this soup?', v: 1, tone: 'good', note: 'Families tell the school about allergies and religious food rules in advance. Asking again is always right.' }, { jp: '少[すこ]し だけ なら 大丈夫[だいじょうぶ] です 。', en: "A little is fine.", v: 0, tone: 'oops', note: 'It isn\'t. With an allergy, a little can be dangerous. The teacher checks the menu, and Hana\'s has its own tray.' }]);
+      await s.blank('Everyone is waiting to start. What do you all say?', '手[て] を 合[あ]わせて 、 ＿＿ 。', ['いただきます', 'ごちそうさま', 'ただいま'], 'いただきます', "Hands together, and let's eat.|ごちそうさまでした comes at the end.");
+      if (s.vary('life-lunch', ['eat', 'clean']) === 'eat') return 'lunch';
+      await s.order({ prompt: 'Lunch is over, and it\'s cleaning time. Most schools share the work out between the children.', note: 'Another group does the stairs and another the garden. It changes every few weeks.', steps: [['机[つくえ] を 後[うし]ろ へ 運[はこ]ぶ', 'Move the desks to the back', 'You need the floor clear first.'], ['床[ゆか] を 掃[は]く', 'Sweep the floor', 'Sweep before you wipe.'], ['床[ゆか] を 拭[ふ]く', 'Wipe the floor', 'Now a damp cloth.'], ['机[つくえ] を 元[もと] に 戻[もど]す', 'Put the desks back', 'The desks go back last.']] }); return 'clean';
+    }
+    if (job === 'clubs') {
+      await s.say('ハル', '放課後[ほうかご]=:after school 、 クラブ を 見[み]に 行[い]かない ？', 'Want to go and see the clubs after school?');
+      await s.signs({ prompt: 'Haru wants to play in the band. Which door?', signs: s.shuffle([['info', '吹奏楽部[すいそうがくぶ]', 'Wind band', 'band'], ['info', '美術部[びじゅつぶ]', 'Art club', 'art'], ['info', '陸上部[りくじょうぶ]', 'Athletics club', 'run'], ['info', '図書室[としょしつ]', 'Library', 'books']]), answer: 'band' });
+      await s.paper({ prompt: 'A poster on the wall. Who can join?', title: ['部員[ぶいん] 募集[ぼしゅう]', 'Members wanted'], lines: [['初[はじ]めて の 人[ひと] も 大歓迎[だいかんげい] 。', 'Complete beginners very welcome.'], ['練習[れんしゅう] は 火曜日[かようび] と 木曜日[もくようび] です 。', 'We practise on Tuesdays and Thursdays.']], options: [['だれ でも', 'Anyone', 'all'], ['上手[じょうず] な 人[ひと] だけ', 'Only people who are good', 'good'], ['男子[だんし] だけ', 'Only boys', 'boys']], answer: 'all', note: '初めての人 is someone trying it for the first time. 歓迎 is welcome.' });
+      await s.say('先輩', 'よかったら 、 やって みない ？', 'Want to have a go?');
+      return await s.choose('The older students are all looking at you.', [{ jp: '入[はい]りたい です 。 よろしくお願[ねが]いします 。', en: "I'd like to join. I'm looking forward to it.", v: 'club', tone: 'good', note: 'Students a year or more above you are your 先輩. You\'re their 後輩.' }, { jp: 'もう 少[すこ]し 考[かんが]えて も いい です か 。', en: 'Can I think about it a bit more?', v: 'home', tone: 'good', note: 'Of course. Most clubs let you watch for a week or two first.' }]);
+    }
+    s.place('home-room'); await s.say('子供', 'あ 、 先生[せんせい] から 手紙[てがみ] 。 はい 。', "Oh, there's a letter from my teacher. Here.");
+    const [d, dEn] = s.pick([['五月[ごがつ] 十日[とおか]', '10 May'], ['六月[ろくがつ] 五日[いつか]', '5 June']]);
+    await s.paper({ kind: 'notice', prompt: 'What does the school want you to do?', title: ['授業参観[じゅぎょうさんかん] の お知[し]らせ', 'Visiting day'], lines: [['保護者[ほごしゃ] の 皆様[みなさま]', 'To all parents and guardians'], [`${d} に 、 授業参観[じゅぎょうさんかん] を 行[おこな]います 。`, `Visiting day will be on ${dEn}.`], ['上履[うわば]き を お持[も]ち ください 。', 'Please bring indoor shoes.'], ['下[した] の 紙[かみ] を 、 金曜日[きんようび] まで に 出[だ]して ください 。', 'Please return the slip below by Friday.']], options: [['金曜日[きんようび] まで に 紙[かみ] を 出[だ]す 。', 'Hand in the slip by Friday.', 'slip'], ['金曜日[きんようび] に 学校[がっこう] へ 行[い]く 。', 'Go to the school on Friday.', 'go'], ['お金[かね] を 払[はら]う 。', 'Pay some money.', 'pay']], answer: 'slip', note: '保護者 is whoever looks after the child: parents, grandparents, a guardian. までに sets a deadline.' });
+    await s.form({ prompt: 'Fill in the slip.', facts: ['You\'re coming', 'Two adults', 'Sora is in class 2-1'], rows: [['出欠[しゅっけつ]', 'Coming or not', ['出席[しゅっせき]', '欠席[けっせき]'], '出席[しゅっせき]'], ['人数[にんずう]', 'How many', ['一名[いちめい]', '二名[にめい]', '三名[さんめい]'], '二名[にめい]'], ['学年[がくねん] ・ 組[くみ]', 'Year and class', ['1年[ねん] 2組[くみ]', '2年[ねん] 1組[くみ]'], '2年[ねん] 1組[くみ]']] });
+    s.place('classroom-room', 'bear'); await s.say('担任の先生', 'ソラ さん は 、 友達[ともだち] に とても 優[やさ]しい です よ 。', 'Sora is very kind to the other children.');
+    await s.choose('The teacher has ten minutes with each family.', [{ jp: 'いつも お世話[せわ] に なって います 。', en: 'Thank you for everything you do.', v: 1, tone: 'good', note: 'This is how most of these talks begin.' }, { jp: '家[いえ] で 何[なに] を したら いい です か 。', en: 'What can we do at home?', v: 1, tone: 'good', note: 'Teachers love this one. You can also ask for an interpreter when you book. Some schools and towns can arrange one.' }]); return 'letter';
+  },
+};
+
+const uni = {
+  id: 'l-uni', title: '大学[だいがく] 一年生[いちねんせい]', en: 'First year at university', place: 'A campus with too many stairs', scene: 'campus', icon: '学', level: 3,
+  endings: {
+    full: ['履修登録完了', 'A timetable that works', 'proud', 'Everything you have to take, something you want to take, and nobody has booked you for two rooms at once.'],
+    clash: ['二つの教室', 'In two places at once', 'oops', 'The system let you know before anyone else did. You moved one class to the autumn.'],
+    seminar: ['ゼミに入った', 'The round table', 'happy', 'Nine people, one teacher, and everyone has to speak. You did, twice.'],
+    circle: ['新しい仲間', 'Forty new friends', 'love', 'You went for the free snacks. You left with a T-shirt.'],
+    job: ['初出勤', 'Your first shift', 'cheer', 'Three evenings a week and nothing in exam time. They let you choose the apron.'],
+    offer: ['内定', 'The offer', 'proud', 'Eleven interviews, one plain suit and a phone call on the platform. Mike heard you shout.'],
+    placed: ['自分に合うクラス', 'The right class', 'happy', 'Eleven people, seven countries, and one language to order lunch in. You start on Monday.'],
+    campus: ['学食のカレー', 'Curry in the canteen', 'happy', 'The student office sorted it out in two minutes. The curry was cheaper than the bus.'],
+  },
+  async play(s) {
+    const job = ['classes', 'seminar', 'circle', 'work', 'hunt', 'office', 'language'].includes(s.theme) ? s.theme : s.vary('life-uni', ['classes', 'seminar', 'circle', 'work', 'hunt', 'office', 'language']);
+    if (job === 'language') {
+      s.place('classroom-room', null); await s.say('担任の先生', '日本語学校[にほんごがっこう]=:Japanese-language school へ ようこそ 。 最初[さいしょ] に 、 クラス を 決[き]める テスト を します=する 。', "Welcome to the language school. First there's a test to choose your class.");
+      await s.choose('The test gets hard very quickly.', [{ jp: 'わからない 問題[もんだい] は 、 書[か]かなくて も いい です か 。', en: 'Can I leave the ones I don\'t know?', v: 1, tone: 'good', note: 'Yes. Guessing could put you in a class that\'s too hard.' }, { jp: '隣[となり] の 人[ひと] の 答[こた]え を 見[み]ます=見る 。', en: "I'll look at my neighbour's answers.", v: 0, tone: 'oops', note: 'Then you\'d be in their class, not yours. You look back at your own page.' }]);
+      await s.paper({ prompt: 'When are your lessons?', title: ['クラス と 時間[じかん]', 'Classes and times'], lines: [['Aクラス ： 午前[ごぜん] 9時[じ] ～ 12時[じ] 半[はん]', 'Class A: 9:00 to 12:30'], ['Bクラス ： 午後[ごご] 1時[じ] 半[はん] ～ 5時[じ]', 'Class B: 1:30 to 5:00'], ['あなた は Bクラス です 。', "You're in class B."]], options: [['午前[ごぜん]', 'Mornings', 'am'], ['午後[ごご]', 'Afternoons', 'pm'], ['夜[よる]', 'Evenings', 'eve']], answer: 'pm', note: 'Many schools teach half the students in the morning and half in the afternoon.' });
+      await s.blank('You wake up with a fever. Ring the school.', '熱[ねつ] が ある ので 、 今日[きょう] は ＿＿ 。', ['休[やす]みます', '休[やす]みです か', '休[やす]みましょう'], '休[やす]みます', "I have a temperature, so I won't be in today.|Always ring. On a student visa, the school has to keep a record of how often you come."); return 'placed';
+    }
+    if (job === 'classes') {
+      await s.say('メイ', '履修[りしゅう]=:taking a course 登録[とうろく]=:registration 、 もう 終[お]わった ？', 'Have you finished registering for classes?');
+      await s.blank('You haven\'t. The deadline is Friday.', 'まだ 。 締[し]め切[き]り は 金曜日[きんようび] ＿＿ だ よね 。', ['まで', 'から', 'より'], 'まで', "Not yet. We've got until Friday, right?|締め切り is a deadline. Miss this one and it's very hard to add a class.");
+      const picks = [], ask = async (prompt, rows, v) => picks.push(await s.paper({ prompt, title: ['時間割[じかんわり]', 'Timetable'], lines: [['必修[ひっしゅう]=:required ： 英語[えいご] 月曜日[げつようび] 2限[げん]', 'Required: English, Monday, period 2'], ['選択[せんたく]=:optional ： 一[ひと]つ 選[えら]ぶ', 'Optional: choose one']], ...rows, answer: v }));
+      await ask('Which class can you add?', { options: [['日本[にほん] の 歴史[れきし] ： 火曜日[かようび] 3限[げん]', 'History of Japan: Tuesday, period 3', 'ok'], ['心理学[しんりがく] ： 月曜日[げつようび] 2限[げん]', 'Psychology: Monday, period 2', 'clash'], ['英語[えいご] ： 月曜日[げつようび] 2限[げん]', 'English: Monday, period 2', 'same']], note: '限 is a period in the day. Classes are often 90 or 100 minutes long.' }, 'ok');
+      await s.paper({ prompt: 'How do you pass this class?', title: ['日本[にほん] の 歴史[れきし] ・ 2単位[たんい]', 'History of Japan, 2 credits'], lines: [['出席[しゅっせき] 30％ 、 レポート 70％', 'Attendance 30%, essay 70%'], ['試験[しけん] は 行[おこな]いません 。', 'There is no exam.']], options: [['レポート を 書[か]いて 出[だ]す 。', 'Write an essay and hand it in.', 'essay'], ['試験[しけん] で いい 点[てん] を 取[と]る 。', 'Do well in the exam.', 'exam'], ['毎週[まいしゅう] 本[ほん] を 買[か]う 。', 'Buy a book every week.', 'book']], answer: 'essay', note: '単位 are credits. Most four-year degrees need at least 124.' });
+      await s.screen({ goal: 'Send your choices.', line: ['アナウンス', '登録[とうろく] しても よろしい です か 。', 'Are you sure you want to register?'], keys: [['登録[とうろく] する', 'Register', 'go'], ['戻[もど]る', 'Back', 'back'], ['取[と]り消[け]す', 'Cancel', 'x']], answer: 'go' }); return picks.every(Boolean) ? 'full' : 'clash';
+    }
+    if (job === 'seminar') {
+      s.place('seminar-room', 'bear'); await s.say('教授', 'では 、 順番[じゅんばん] に 意見[いけん] を 聞[き]かせて ください 。', "Let's hear from each of you in turn.");
+      await s.choose('The topic is whether towns should have fewer cars. It\'s your turn.', [{ jp: '私[わたし] は 賛成[さんせい] です 。 理由[りゆう] は 二[ふた]つ あります 。', en: "I agree, for two reasons.", v: 1, tone: 'good', note: 'Saying how many reasons you have makes you easy to follow.' }, { jp: '確[たし]か に そう です が 、 田舎[いなか] で は 車[くるま] が 必要[ひつよう] だ と 思[おも]います=思う 。', en: "That's true, but I think people in the country need cars.", v: 1, tone: 'good', note: '確かに…が: agree first, then add your own point.' }, { jp: '特[とく]に ありません=ある 。', en: 'Nothing in particular.', v: 0, tone: 'okay', note: 'Everyone has done it once. The professor waits, kindly, and comes back to you.' }]);
+      await s.say('教授', '来週[らいしゅう] の 発表[はっぴょう]=:presentation は 、 だれ が しますか=する 。', "Who'd like to present next week?");
+      await s.blank('You\'re brave today.', '私[わたし] に ＿＿ ください 。', ['やらせて', 'やられて', 'やって'], 'やらせて', "Let me do it.|させてください asks to be allowed to do something. やってください would tell somebody else to do it."); return 'seminar';
+    }
+    if (job === 'circle') {
+      await s.say('先輩', '新入生[しんにゅうせい] です か 。 写真[しゃしん] サークル です 。 どう です か 。', "Are you a first-year? We're the photography circle. Interested?");
+      await s.choose('April on campus. Everyone is handing out leaflets.', [{ jp: '見学[けんがく] して も いい です か 。', en: 'Could I come and watch?', v: 1, tone: 'good' }, { jp: '活動[かつどう] は 週[しゅう] に 何回[なんかい] です か 。', en: 'How many times a week do you meet?', v: 1, tone: 'good', note: 'サークル are usually relaxed. 部活 or 体育会 clubs often train most days.' }, { jp: 'すみません 、 急[いそ]いで います 。', en: "Sorry, I'm in a hurry.", v: 1, tone: 'good', note: 'They bow, give you a leaflet anyway, and you see them again at lunch.' }]);
+      await s.say('先輩', '金曜日[きんようび] に 食事会[しょくじかい] が あります 。 お酒[さけ] は 二十歳[はたち] から です よ 。', "There's a meal on Friday. Alcohol is only for people of 20 and over.");
+      await s.blank('You\'re 19, and you\'d like to go.', 'まだ 十九歳[じゅうきゅうさい] です が 、 ＿＿ です 。', ['行[い]きたい', '行[い]きにくい', '行[い]かない'], '行[い]きたい', "I'm still 19, but I'd like to go.|You have to be 20 to drink in Japan. At any age, 飲みません is a complete answer."); return 'circle';
+    }
+    if (job === 'work') {
+      await s.paper({ prompt: 'You have Monday classes until six. Does this job fit?', title: ['アルバイト 募集[ぼしゅう]', 'Part-time staff wanted'], lines: [['時給[じきゅう] 1,300円[えん] 、 交通費[こうつうひ] あり', '1,300 yen an hour, travel paid'], ['週[しゅう] 2日[ふつか] から 、 曜日[ようび] は 相談[そうだん] できます 。', 'From two days a week. We can agree on the days.']], options: [['はい 、 曜日[ようび] を 選[えら]べます 。', 'Yes, you can choose the days.', 'yes'], ['いいえ 、 毎日[まいにち] 働[はたら]きます 。', 'No, you work every day.', 'no'], ['いいえ 、 月曜日[げつようび] だけ です 。', "No, it's only Mondays.", 'mon']], answer: 'yes', note: '相談できます means it\'s open to discussion. 時給 is pay by the hour.' });
+      await s.say('店長', '週[しゅう] に 何日[なんにち] 働[はたら]けます か 。', 'How many days a week can you work?');
+      await s.choose('You\'re on a student visa. Classes come first.', [{ jp: '週[しゅう] に 三日[みっか] 働[はたら]けます=働く 。', en: 'I can do three days a week.', v: 1, tone: 'good' }, { jp: '留学生[りゅうがくせい] な ので 、 週[しゅう] 28時間[じかん] まで です 。', en: "I'm an international student, so up to 28 hours a week.", v: 1, tone: 'good', note: 'On a student visa you need permission to work, and 28 hours a week is the usual limit in term time. Your university\'s office knows the current rules.' }, { jp: '毎日[まいにち] 、 朝[あさ] から 夜[よる] まで 働[はたら]けます=働く 。', en: 'Every day, from morning to night.', v: 0, tone: 'oops', note: 'Kind of you, but you have classes, and a student visa has limits. They suggest three evenings.' }]);
+      await s.blank('Exams are in July. Tell them now.', '七月[しちがつ] は 試験[しけん] が ある ので 、 ＿＿ いただけますか 。', ['休[やす]ませて', '休[やす]んで', '休[やす]まれて'], '休[やす]ませて', 'I have exams in July, so could I take some time off?|休ませていただけますか asks them to let you be off. It\'s polite and very useful.'); return 'job';
+    }
+    if (job === 'hunt') {
+      s.place('office-room', 'bear'); await s.order({ prompt: 'It\'s your interview. Many people follow these steps. What comes first?', note: 'Not every company minds. Knowing the steps just leaves you one less thing to think about.', steps: [['ドア を ノック する', 'Knock', 'You\'re still outside.'], ['「 失礼[しつれい]します 」 と 言[い]う', 'Say 失礼します', 'Say it as you come in.'], ['椅子[いす] の 横[よこ] に 立[た]つ', 'Stand beside the chair', 'Don\'t sit just yet.'], ['「 どうぞ 」 と 言[い]われて から 座[すわ]る', 'Sit when you\'re asked to', 'Now you can sit.']] });
+      await s.say('面接官', '学生[がくせい] 時代[じだい] に 力[ちから] を 入[い]れた こと を 教[おし]えて ください 。', 'Tell me about something you put your energy into as a student.');
+      await s.choose('Nearly every interviewer asks this one.', [{ jp: '写真[しゃしん] サークル で 、 展示会[てんじかい] を 企画[きかく] しました=する 。', en: 'I planned an exhibition with the photography circle.', v: 1, tone: 'good', note: 'One real thing you did, then what you learned from it.' }, { jp: 'アルバイト で 、 新[あたら]しい 人[ひと] に 仕事[しごと] を 教[おし]えました=教える 。', en: 'I trained new people at my part-time job.', v: 1, tone: 'good', note: 'A part-time job is a perfectly good answer.' }, { jp: '寝[ね]る こと です 。', en: 'Sleeping.', v: 0, tone: 'okay', note: 'Honest. One of them writes it down and smiles. They ask for one more.' }]);
+      await s.blank('They ask if you have any questions.', '御社[おんしゃ]=:your company で は 、 新人[しんじん] は どんな 研修[けんしゅう]=:training を ＿＿ か 。', ['受[う]けます', '受[う]かります', '受[う]け付[つ]けます'], '受[う]けます', 'What training do new people get at your company?|御社 is "your company" when you speak. In writing it\'s 貴社.');
+      await s.say('電話', '内定[ないてい]=:job offer を お伝[つた]えしたく 、 お電話[でんわ] しました=する 。', "I'm calling to offer you the job."); return 'offer';
+    }
+    s.place('hall-room', 'redpanda'); await s.say('係の人', '学生課[がくせいか]=:student office です 。 どう しました か 。', 'Student office. How can I help?');
+    await s.choose('You need a paper to prove you\'re a student.', [{ jp: '在学[ざいがく]=:being enrolled 証明書[しょうめいしょ]=:certificate が 欲[ほ]しい です 。', en: "I'd like a certificate of enrolment.", v: 1, tone: 'good', note: 'You\'ll need it for your visa, a flat or a student pass.' }, { jp: '学生[がくせい] だ と 証明[しょうめい]=:proof する 紙[かみ] は あります か 。', en: 'Is there a paper that proves I\'m a student?', v: 1, tone: 'good', note: 'They know exactly what you mean: a 在学証明書.' }]);
+    await s.screen({ goal: 'The machine in the corner prints them. Choose the right one.', line: ['アナウンス', '証明書[しょうめいしょ]=:certificate を 選[えら]んで ください 。', 'Please choose a certificate.'], keys: [['在学[ざいがく]=:being enrolled 証明書[しょうめいしょ]=:certificate', 'Certificate of enrolment', 'in'], ['成績[せいせき] 証明書[しょうめいしょ]=:certificate', 'Academic record', 'marks'], ['卒業[そつぎょう] 証明書[しょうめいしょ]=:certificate', 'Certificate of graduation', 'done']], answer: 'in', price: { in: 200, marks: 300, done: 300 } });
+    await s.say('係の人', 'ほか に 困[こま]って いる こと は あります か 。', "Is there anything else you're having trouble with?");
+    await s.choose('They really do want to know.', [{ jp: '先生[せんせい] の 日本語[にほんご] が 速[はや]くて 、 大変[たいへん] です 。', en: "My teachers speak fast, and it's hard.", v: 1, tone: 'good', note: 'They know a free class, and a student who takes notes for others.' }, { jp: '車椅子[くるまいす] で 入[はい]れる 教室[きょうしつ] に 変[か]えて ほしい です 。', en: "I'd like my class moved to a room I can get into in my wheelchair.", v: 1, tone: 'good', note: 'Universities have to make reasonable changes when you ask. 合理的配慮 is the official term.' }, { jp: 'おなか が すきました=すく 。', en: "I'm hungry.", v: 1, tone: 'good', note: 'They point at the canteen without looking up.' }]); return 'campus';
+  },
+};
+export const SCHOOL_QUESTS = [school, uni];
+export const SCHOOL_TRIPS = {
+  'EK-10': ['l-school', 'pack', 'Pack the bag, serve lunch, join a club and read the letter home.'],
+  'EK-11': ['l-uni', 'classes', 'Choose classes, speak up in a seminar and find a part-time job.'],
+};

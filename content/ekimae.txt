@@ -70,3 +70,124 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 無記名|むきめい|名前が書いてない|No name on it|on a sign|記名 is the kind with your name. A 無記名 card can't be replaced if you lose it.
 払い戻し|はらいもどし|お金を返すこと|Refund|on a sign|You get the deposit and the balance, usually less a small fee.
 使用中|しようちゅう|今、使っています|In use|on a sign|On lockers and toilets. A free one says 空き.
+# Roads and crossings|どうろ|dooro
+まっすぐ行ってください|まっすぐいってください|曲がらないでください|Go straight on|people say|You'll hear まっすぐ a lot. Listen for what comes after it.
+次の角を右です|つぎのかどをみぎです|次の角で右に曲がってください|It's right at the next corner|people say|角 is a corner, 信号 is a traffic light. Either one can be the place to turn.
+止まれ|とまれ|ここで止まってください|Stop|on a sign|White on a red triangle, and often painted on the road. Bicycles have to stop, too.
+歩行者専用|ほこうしゃせんよう|歩く人だけの道です|People on foot only|on a sign|歩行者 is anyone walking. People using wheelchairs count, too.
+押してください|おしてください|ボタンを押してください|Press the button|on a sign|Found on the yellow box at some crossings. The light won't change until somebody does.
+横断禁止|おうだんきんし|ここで渡らないでください|No crossing|on a sign|Look for a crossing or a footbridge nearby.
+通行止め|つうこうどめ|この道は通れません|Road closed|on a sign|You'll see it for roadworks, snow and festivals. 迂回 on the next sign means the way round.
+三丁目はどこですか|さんちょうめはどこですか|三丁目に行きたいです|Where's area three?|you say|Addresses go from area to block to building, not by street name.
+駅まで歩けますか|えきまであるけますか|駅は近いですか|Can I walk to the station?|you say|徒歩五分 on a sign is five minutes on foot.
+踏切注意|ふみきりちゅうい|電車が通ります|Look out for the level crossing|on a sign|Once the bell rings, wait. There may be a second train.
+# Bicycles|じてんしゃ|jitensha
+自転車を買いたいです|じてんしゃをかいたいです|自転車がほしいです|I'd like to buy a bicycle|you say|Ask for a 中古 one if you'd like it second-hand.
+防犯登録をお願いします|ぼうはんとうろくをおねがいします|自転車の登録をしたいです|Please register it|you say|It's required, and it helps you get it back. There's a small fee, which differs by prefecture.
+駐輪場はどこですか|ちゅうりんじょうはどこですか|自転車はどこに止めますか|Where's the bicycle park?|you say|駐車場 is for cars. 駐輪場 is for bicycles.
+駐輪禁止|ちゅうりんきんし|自転車を止めないでください|No bicycle parking|on a sign|A bicycle left here can be taken to a depot, sometimes the same day.
+満車|まんしゃ|もう止められません|Full|on a sign|空車 or 空 means there's space.
+一時利用です|いちじりようです|今日だけ使います|Just for today|you say|The other kind is 定期利用, a monthly space.
+定期利用の申し込み|ていきりようのもうしこみ|毎月使いたい人の申し込み|Applying for a monthly space|on a sign|Popular garages have a waiting list. Ask どのくらい待ちますか.
+ライトをつけてください|らいとをつけてください|暗いので明かりをつけます|Please turn your light on|people say|You need it after dark and in tunnels.
+自転車がありません|じてんしゃがありません|自転車がなくなりました|My bicycle isn't here|you say|Look for a notice nearby first. If there isn't one, tell a police box.
+空気を入れてもいいですか|くうきをいれてもいいですか|タイヤに空気を入れたいです|Can I put some air in?|you say|Many bicycle shops have a pump outside. Some are free.
+# At school|がっこう|gakkoo
+いってきます|いってきます|出かけます|I'm off|you say|Whoever stays at home answers いってらっしゃい.
+起立|きりつ|立ってください|Stand up|people say|The student on duty calls 起立, 礼, 着席: stand, bow, sit. Not every school does it.
+何時間目ですか|なんじかんめですか|今は何番目の授業ですか|Which lesson is it?|you say|一時間目 is the first lesson of the day.
+トイレに行ってもいいですか|といれにいってもいいですか|トイレに行きたいです|May I go to the toilet?|you say|In some places you can just go. Ask on the first day.
+もう一度説明してください|もういちどせつめいしてください|もう一回教えてください|Please explain it once more|you say|If it was only too fast, try もう少しゆっくりお願いします.
+給食当番|きゅうしょくとうばん|昼ご飯を出す係です|On lunch duty|on a sign|The children take turns to serve. 掃除当番 is the same for cleaning.
+忘れ物をしました|わすれものをしました|必要な物を家に置いてきました|I've left something at home|you say|Say it before the lesson starts, and somebody will usually lend you one.
+保健室|ほけんしつ|具合が悪い時に行く部屋です|School nurse's room|on a sign|For a scraped knee, a headache or a quiet ten minutes.
+部活に入りたいです|ぶかつにはいりたいです|クラブに入りたいです|I'd like to join a club|you say|You can nearly always watch first. Ask 見学してもいいですか.
+保護者の皆様へ|ほごしゃのみなさまへ|家の人に読んでほしい手紙です|To parents and guardians|on a sign|Letters home start like this. Look for までに, which comes after the deadline.
+# At university|だいがく|daigaku
+履修登録をしたいです|りしゅうとうろくをしたいです|授業を選んで申し込みたいです|I'd like to register for classes|you say|Each term has a short window for it. Put the last day in your calendar.
+必修科目|ひっしゅうかもく|全員が取る授業です|Required subject|on a sign|選択科目 are the ones you choose.
+単位|たんい|授業に合格するともらえます|Credit|on a sign|単位を落とす is to fail a class. You'll hear it a lot in February.
+休講|きゅうこう|今日は授業がありません|Class cancelled|on a sign|補講 is the extra class that makes up for it.
+締め切りはいつですか|しめきりはいつですか|いつまでに出しますか|When's the deadline?|you say|必着 on a form means it has to arrive by that day.
+レポートを提出します|れぽーとをていしゅつします|レポートを出します|I'm handing in my essay|you say|レポート is an essay for a class. A graduation thesis is 卒論.
+質問してもよろしいですか|しつもんしてもよろしいですか|質問してもいいですか|May I ask a question?|you say|よろしい is いい in polite clothes. It suits professors.
+意見を聞かせてください|いけんをきかせてください|どう思いますか|Please tell us what you think|people say|Begin with 私は…と思います, then one reason.
+在学証明書をください|ざいがくしょうめいしょをください|学生だとわかる紙がほしいです|I'd like a certificate of enrolment|you say|You'll need it for visas, flats and student passes.
+週に三日働けます|しゅうにみっかはたらけます|一週間に三日仕事ができます|I can work three days a week|you say|On a student visa, get permission first, and check the limit on hours.
+# Visiting old places|めいしょ|meisho
+大人二枚お願いします|おとなにまいおねがいします|大人のチケットを二枚ください|Two adults, please|you say|Add 学生一枚 if you have a student card. Many places charge less.
+写真を撮ってもいいですか|しゃしんをとってもいいですか|撮影は大丈夫ですか|May I take a photo?|you say|Ask before taking pictures of people, too.
+撮影禁止|さつえいきんし|写真を撮らないでください|No photography|on a sign|Each hall can have its own rule. フラッシュ禁止 means no flash.
+拝観料|はいかんりょう|お寺などに入るお金です|Entrance fee|on a sign|At museums and castles it's usually 入場料 or 入館料.
+靴を脱いでください|くつをぬいでください|靴のまま入らないでください|Please take your shoes off|on a sign|土足厳禁 says the same thing, more sternly.
+立入禁止|たちいりきんし|ここに入らないでください|Keep out|on a sign|You'll see it on ropes, lawns and old stairs.
+何時に閉まりますか|なんじにしまりますか|何時までですか|What time do you close?|you say|Ask about 最終入場, too. That's the last time they let people in.
+パンフレットはありますか|ぱんふれっとはありますか|案内の紙をください|Do you have a leaflet?|you say|Try 英語のはありますか if you'd like one in English.
+車椅子で入れますか|くるまいすではいれますか|車椅子でも大丈夫ですか|Can I get in with a wheelchair?|you say|Some old buildings lend wheelchairs or have a route without steps.
+お静かにお願いします|おしずかにおねがいします|静かにしてください|Quiet, please|on a sign|Many of these places are where people come to pray.
+# A disaster drill|ぼうさい|bousai
+地震です|じしんです|地面が揺れています|It's an earthquake|announcement|Protect your head first, then wait for it to stop.
+頭を守ってください|あたまをまもってください|頭にけがをしないようにしてください|Protect your head|people say|Get under a table, or hold a bag or a cushion over your head.
+火事だ|かじだ|火が出ています|Fire!|people say|Shout it as loudly as you can. Nobody will mind if it's small.
+避難所|ひなんじょ|危ない時に泊まる場所です|Evacuation shelter|on a sign|It's often a school. Find yours on a calm day.
+避難場所|ひなんばしょ|危ない時に逃げる場所です|Evacuation area|on a sign|This is somewhere open and safe to go first. 避難所 is where you can stay.
+訓練です|くんれんです|本当ではなく、練習です|This is a drill|announcement|If you hear 訓練 repeated, it's only practice.
+けがはありませんか|けがはありませんか|大丈夫ですか|Are you hurt?|people say|If you are, say けがをしました and point.
+ここは安全ですか|ここはあんぜんですか|ここにいても大丈夫ですか|Is it safe here?|you say|The answer may change near the sea or a river. Follow people to higher ground.
+非常持ち出し袋|ひじょうもちだしぶくろ|逃げる時に持っていく袋です|Emergency bag|on a sign|Water, a torch, medicine and copies of your papers.
+手伝いましょうか|てつだいましょうか|手伝ってもいいですか|Shall I help?|you say|A good question in a drill, and a very good one in a real emergency.
+# The public bath|せんとう|sentoo
+大人一人です|おとなひとりです|大人が一人入ります|One adult|you say|You pay at the desk, in cash at some baths.
+男湯|おとこゆ|男の人のお風呂です|Men's bath|on a sign|Often a blue curtain, though not always. Read the kanji.
+女湯|おんなゆ|女の人のお風呂です|Women's bath|on a sign|Some baths swap sides from day to day, so look each time.
+貸切のお風呂はありますか|かしきりのおふろはありますか|自分たちだけで入れますか|Do you have a private bath?|you say|More common at hot springs than at neighbourhood baths.
+タトゥーがあっても大丈夫ですか|たとぅーがあってもだいじょうぶですか|タトゥーがありますが、入れますか|Is it all right if I have a tattoo?|you say|It depends on the place. Asking is normal.
+先に体を洗ってください|さきにからだをあらってください|お湯に入る前に洗います|Please wash first|on a sign|Sit down, wash, rinse everything off, then get in.
+タオルをお湯に入れないでください|たおるをおゆにいれないでください|タオルは外に置いてください|No towels in the bath|on a sign|Most people fold a small one and put it on their head.
+いいお湯でした|いいおゆでした|お風呂が気持ちよかったです|That was a lovely bath|you say|Say it to the person at the desk as you leave.
+鍵をなくしました|かぎをなくしました|ロッカーの鍵がありません|I've lost the key|you say|Look on your wrist first.
+定休日|ていきゅうび|毎週休む日です|Regular day off|on a sign|Many baths close one day a week.
+# Parcels|にもつ|nimotsu
+再配達をお願いします|さいはいたつをおねがいします|もう一度持ってきてください|Please deliver it again|you say|Most people do it from the code on the slip.
+不在票|ふざいひょう|留守の時に入る紙です|Missed delivery slip|on a sign|It has a number on it. That's what you type in.
+お届け物です|おとどけものです|荷物を持ってきました|A delivery for you|people say|Answer はい and go to the door, or はい、置いてください.
+玄関の前に置いてください|げんかんのまえにおいてください|ドアの外に置いてください|Please leave it by the door|you say|This is called 置き配.
+ここにサインをお願いします|ここにさいんをおねがいします|ここに名前を書いてください|Please sign here|people say|Your usual signature is fine.
+今日の夜は家にいます|きょうのよるはいえにいます|今晩は留守ではありません|I'm home this evening|you say|Useful on the phone with the driver.
+荷物を受け取りに来ました|にもつをうけとりにきました|荷物を取りに来ました|I've come to collect a parcel|you say|Bring the slip and something with your name on it.
+時間指定|じかんしてい|届く時間を選べます|Choose a time|on a sign|The slots are two or three hours long.
+宅配ボックス|たくはいぼっくす|荷物を入れるロッカーです|Delivery locker|on a sign|Look for a slip with a code in your letterbox.
+割れ物注意|われものちゅうい|割れやすい物が入っています|Fragile|on a sign|Ask for this sticker when you send a cup.
+# Buttons at home|おうち|ouchi
+冷房|れいぼう|部屋を涼しくします|Cooling|on a sign|冷 is cold. On a remote it's often blue.
+暖房|だんぼう|部屋を暖かくします|Heating|on a sign|暖 is warm. On a remote it's often red or orange.
+停止|ていし|止めます|Stop|on a sign|Some machines say 止 or 切 instead.
+お湯はり|おゆはり|お風呂にお湯を入れます|Fill the bath|on a sign|Put the plug in first.
+追い焚き|おいだき|冷めたお湯を温めます|Reheat the bath|on a sign|Handy when several people bathe one after another.
+洗濯|せんたく|服を洗います|Washing|on a sign|洗濯・乾燥 washes and then dries.
+炊飯|すいはん|ご飯を炊きます|Cook rice|on a sign|保温 keeps it warm afterwards.
+予約|よやく|後で始まります|Timer|on a sign|At a restaurant 予約 is a booking. On a machine it's a timer.
+流す|ながす|トイレの水を流します|Flush|on a sign|大 is a full flush and 小 is a small one.
+エアコンが動きません|えあこんがうごきません|エアコンが壊れました|The air conditioner isn't working|you say|In a rented flat, tell the landlord or agent before you call anyone to fix it.
+# The year's greetings|ねんちゅうぎょうじ|nenchuu gyooji
+よいお年を|よいおとしを|新しい年もいい年にしてください|Have a good New Year|you say|Only before New Year's Day.
+あけましておめでとうございます|あけましておめでとうございます|新しい年になりました。うれしいですね|Happy New Year|you say|Only once the new year has begun.
+今年もよろしくお願いします|ことしもよろしくおねがいします|今年も仲良くしてください|I look forward to this year with you|you say|It follows あけましておめでとうございます.
+祝日|しゅくじつ|国の休みの日です|Public holiday|on a sign|Buses may run to a 土日祝 timetable: weekends and holidays.
+本日休業|ほんじつきゅうぎょう|今日は店が休みです|Closed today|on a sign|臨時休業 is an unplanned day off.
+年末年始|ねんまつねんし|一年の終わりと始めのころです|The New Year period|on a sign|Offices often close from 29 December to 3 January.
+鬼は外、福は内|おにはそとふくはうち|悪いものは出て、いいものは入ってください|Out with the demons, in with good luck|people say|You shout it while throwing beans in early February.
+お花見に行きませんか|おはなみにいきませんか|一緒に桜を見に行きましょう|Shall we go and see the cherry blossom?|people say|Late March to early April in many cities, later in the north.
+暑いですね|あついですね|今日は本当に暑いです|Hot, isn't it?|people say|A greeting as much as a comment. Answer 本当に暑いですね.
+よいお休みを|よいおやすみを|休みを楽しんでください|Have a good break|you say|For any holiday, long or short.
+# Gifts and ceremonies|おくりもの|okurimono
+ご結婚おめでとうございます|ごけっこんおめでとうございます|結婚してよかったですね|Congratulations on your marriage|you say|Use it for any couple.
+ご愁傷さまです|ごしゅうしょうさまです|亡くなって、とても悲しいです|I'm so sorry for your loss|you say|Say it quietly. A bow alone is fine, too.
+お見舞いに来ました|おみまいにきました|病気の人に会いに来ました|I've come to visit a patient|you say|Look up 面会時間, the visiting hours, first.
+よかったらどうぞ|よかったらどうぞ|ほしい時は食べてください|Please have one if you'd like|you say|Good for handing round sweets.
+これ、お土産です|これおみやげです|旅行先で買ってきました|This is a souvenir for you|you say|Something small to eat suits most offices.
+ほんの気持ちです|ほんのきもちです|小さい物ですが、受け取ってください|It's only a small thing|you say|A modest way to hand over a present.
+いいんですか|いいんですか|本当にもらってもいいですか|Are you sure?|you say|Warm and grateful. Say ありがとうございます straight after.
+先日はありがとうございました|せんじつはありがとうございました|この前はありがとうございました|Thank you for the other day|you say|Thanking someone again next time you meet is a lovely habit.
+贈り物用に包んでもらえますか|おくりものようにつつんでもらえますか|プレゼント用に包んでください|Could you gift-wrap it?|you say|The shop may ask 有料ですが: there's a charge.
+お返し|おかえし|もらった後に贈る物です|A gift in return|on a sign|For big gifts, people often send something worth about half.

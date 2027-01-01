@@ -22,6 +22,6 @@ export async function questLines({ QUESTS, FARES, GOODS, ROLE, put, marked: mark
   for (const t of ['チャージ する 金額[きんがく] を 選[えら]んでください=選ぶ 。', ...[1000, 2000, 3000].map(n => `${n}円[えん] チャージ しました=する 。`)]) marked(t, by('アナウンス'));
 }
 // The side quests about daily life have themes of their own.
-const LIFE_THEMES = ['low', 'refund', 'family', 'locker', 'away', 'battery'];
+const LIFE_THEMES = ['low', 'refund', 'family', 'locker', 'away', 'battery', 'route', 'signs', 'address', 'cross', 'rail', 'crash', 'buy', 'rules', 'park', 'pass', 'towed', 'shared', 'drive', 'exam', 'events', 'language', 'pack', 'lunch', 'clubs', 'letter', 'classes', 'seminar', 'circle', 'work', 'hunt', 'office', 'castle', 'temple', 'sea', 'torii', 'village', 'shake', 'fire', 'bag', 'shelter', 'bath', 'ask', 'private', 'again', 'box', 'window', 'air', 'washer', 'rice', 'tub', 'toilet', 'january', 'february', 'holiday', 'summer', 'autumn', 'december', 'wedding', 'funeral', 'omiyage', 'thanks'];
 const THEMES = ['count', 'where', 'time', 'order', 'sale', 'describe', 'types', 'send', 'taste', 'ticket', 'change', 'polite', 'delay', 'charge', 'staff', 'lost', 'way', 'print', 'send', 'card', 'sick', 'checkup', 'trash', 'library', 'machine', 'late', 'phone', 'cowork', 'boss', 'drinks', 'first', 'leave', 'plans', 'gift', 'fun', 'help', 'news', 'food', 'visit', 'small', 'sorry', 'train', 'table', 'street', ...LIFE_THEMES];
 const TOP = { 店員: 4600, 店長: 5200 }; // everything on the shelf at once, and a little over

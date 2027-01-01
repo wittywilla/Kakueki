@@ -111,7 +111,7 @@ const ART = {
   },
 };
 
-Object.assign(ART, lifeArt({ P, D, C, E, R, L, T, at, tilt, who, heart, star, tick, cross, zzz, ask, coin, say, bag, cup, phone, sign, bus, hill, pin, paper }));
+Object.assign(ART, lifeArt({ box, P, D, C, E, R, L, T, at, tilt, who, heart, star, tick, cross, zzz, ask, coin, say, bag, cup, phone, sign, bus, hill, pin, paper }));
 // Outlines, as the distance from the middle at each angle.
 const poly = n => a => 43 / Math.cos(((a + Math.PI / n) % (2 * Math.PI / n)) - Math.PI / n) * Math.cos(Math.PI / n) * 1.1, wavy = (n, d) => a => 46 - d + d * Math.cos(n * a), soft = p => a => 43.5 / (Math.abs(Math.cos(a)) ** p + Math.abs(Math.sin(a)) ** p) ** (1 / p);
 const SHAPE = { 'a-konbini': ['#1F7A4A', soft(5)], 'a-supa': ['#B3352B', wavy(18, 1.6)], 'a-densha': ['#0B6291', () => 46], 'a-maps': ['#2F6B3A', poly(8)], 'a-manners': ['#8A3F78', wavy(5, 3)], 'a-koban': ['#2B4A9B', poly(6)], 'a-copy': ['#3F5560', soft(9)], 'a-shokudo': ['#A3421A', wavy(12, 2)], 'a-post': ['#C0282D', a => soft(8)(a) - 1.2 + 1.2 * Math.cos(36 * a)], 'a-clinic': ['#0F6E6E', wavy(4, 3)], 'a-hall': ['#6B4A9E', poly(10)], 'a-office': ['#34495E', soft(4)], 'a-friends': ['#B02F63', wavy(8, 2.500)], 'a-neighbours': ['#7A5212', wavy(6, 2.500)], express: ['#A3271F', wavy(24, 1.4)], read: ['#B3352B', () => 46] };

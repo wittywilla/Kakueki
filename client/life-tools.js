@@ -43,8 +43,8 @@ export const lifeTools = (s, { panel, g, J, tell, react, judge, next, live, mood
   // A walk through town by ear. turns is a list of l, s and r, and lines says each one. Gives back how many turns went wrong.
   async walk({ prompt, who, turns, lines }) {
     count.asked(); mood('think'); let wrong = 0, x = 1, y = 3, face = 0, spin = 0; const me = h('span.walker', { 'aria-hidden': 'true' }, '▲'), map = h('div.walkmap', html('smap', grid()), me), say = h('div.lrow'), tr = h('p.tr', { hidden: !english() }), why = h('p.sortwhy', { role: 'status' });
-    const put = () => { const [dx, dy] = GO[face]; me.style.left = (AT.x[x] - dx * 27) / 3.22 + '%'; me.style.top = (AT.y[y] - dy * 23) / 2.46 + '%'; me.style.transform = `translate(-50%,-50%) rotate(${spin}deg)`; };
-    const row = h('div.turns', { role: 'group', 'aria-label': 'Which way?' }), names = [['l', '←', 'Left'], ['s', '↑', 'Straight on'], ['r', '→', 'Right']]; fill(panel, h('p.cue', prompt), say, tr, map, row, why); panel.scrollTop = 0; fill(g.foot); put();
+    const put = () => { const [dx, dy] = GO[face]; me.style.left = (AT.x[x] - dx * 27) / 3.22 + '%'; me.style.top = (AT.y[y] - dy * 16) / 2.46 + '%'; me.style.transform = `translate(-50%,-50%) rotate(${spin}deg)`; };
+    const row = h('div.turns', { role: 'group', 'aria-label': 'Which way?' }), names = [['l', '←', 'Left'], ['s', '↑', 'Straight'], ['r', '→', 'Right']]; fill(panel, h('p.cue', prompt), say, tr, map, row, why); panel.scrollTop = 0; fill(g.foot); put();
     for (const [i, turn] of turns.entries()) {
       const [ja, en] = lines[i]; fill(say, h('p.sentence', J(ja)), speaker(ja, who)); tr.textContent = en; hear(ja, who); let ok = true;
       await new Promise(done => fill(row, names.map(([v, mark, name]) => h('button.btn', { type: 'button', onclick: () => { if (v !== turn) { ok = false; sfx('tap'); mood('think'); fill(why, h('strong', { lang: 'ja' }, 'おしい！'), ' Listen for 右 (right), 左 (left) or まっすぐ (straight on).'); return; } done(); } }, h('span', { 'aria-hidden': 'true' }, mark), ' ' + name))));
