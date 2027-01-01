@@ -1,0 +1,100 @@
+# Builds the Rust trial on each system and tries its window for real (rust/README.md). It never publishes anything: the files are kept with the run, for a person to download.
+name: rust-trial
+on:
+  workflow_dispatch:
+  pull_request:
+    paths: ["rust/**", ".github/workflows/rust-trial.yml"]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: rust-trial-${{ github.event.pull_request.number || github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    strategy:
+      fail-fast: false
+      matrix:
+        include:
+          - { name: mac-apple-silicon, os: macos-15, bundles: "app,dmg" }
+          - { name: mac-intel, os: macos-15-intel, bundles: "app,dmg" }
+          - { name: windows-x64, os: windows-latest, bundles: nsis }
+          - { name: windows-arm64, os: windows-11-arm, bundles: nsis }
+          # The oldest Ubuntu that can build it, because a Linux program needs a C library at least as new as the one it was built with.
+          - { name: linux-x64, os: ubuntu-22.04, bundles: "deb,appimage" }
+          - { name: linux-arm64, os: ubuntu-22.04-arm, bundles: "deb,appimage" }
+    name: ${{ matrix.name }}
+    runs-on: ${{ matrix.os }}
+    timeout-minutes: 60
+    env:
+      CARGO_TERM_COLOR: never
+    defaults:
+      run:
+        shell: bash
+        working-directory: rust
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      # Node only prepares the course, packs the app and runs the tests. It isn't in the app.
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - name: Get Rust
+        run: rustup toolchain install 1.95.0 --profile minimal --component clippy && rustup default 1.95.0
+      - name: Get what Linux needs
+        if: runner.os == 'Linux'
+        run: |
+          sudo apt-get update
+          sudo apt-get install -y libwebkit2gtk-4.1-dev libxdo-dev librsvg2-dev libssl-dev patchelf file xvfb dbus-x11 fuse3 libfuse2 \
+            gstreamer1.0-plugins-base gstreamer1.0-plugins-good gstreamer1.0-plugins-bad gstreamer1.0-pulseaudio
+      - run: npm ci
+      - run: npm run course
+
+      - name: Test the server and the app's decisions
+        run: |
+          cargo clippy --locked --all-targets -- -D warnings
+          cargo test --locked
+          cargo build --locked --example serve
+          node --test test/compare.test.js
+
+      # Tests need a way into the window, and that's left out of the real app. So there are two builds.
+      - name: Build for testing
+        run: cargo build --locked --release -p kakueki-trial --features drive,tauri/custom-protocol --target-dir target/drive
+      - name: Try the window
+        if: runner.os != 'Linux'
+        run: node test/smoke.mjs --app target/drive/release/kakueki-trial --shots shots
+      - name: Try the window on Linux
+        if: runner.os == 'Linux'
+        run: xvfb-run -a dbus-run-session -- node test/smoke.mjs --app target/drive/release/kakueki-trial --shots shots
+
+      - name: Build the app
+        env:
+          BUNDLES: ${{ matrix.bundles }}
+        run: npm run tauri -- build --ci --bundles "$BUNDLES" -- --locked
+      - name: Sizes
+        run: find target/release/bundle -type f \( -name '*.dmg' -o -name '*.exe' -o -name '*.deb' -o -name '*.AppImage' \) -exec ls -l {} + | tee -a "$GITHUB_STEP_SUMMARY"
+
+      - name: Keep the apps
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: kakueki-rust-trial-${{ matrix.name }}
+          path: |
+            rust/target/release/bundle/dmg/*.dmg
+            rust/target/release/bundle/nsis/*.exe
+            rust/target/release/bundle/deb/*.deb
+            rust/target/release/bundle/appimage/*.AppImage
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 14
+      - name: Keep the pictures
+        if: always()
+        uses: actions/upload-artifact@043fb46d1a93c77aae656e7c1c64a875d1fc6a0a # v7.0.1
+        with:
+          name: rust-trial-pictures-${{ matrix.name }}
+          path: rust/shots
+          if-no-files-found: ignore
+          retention-days: 7

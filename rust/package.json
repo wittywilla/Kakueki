@@ -1,0 +1,9 @@
+{
+  "name": "kakueki-rust-trial",
+  "private": true,
+  "license": "MPL-2.0",
+  "description": "Only for building: Tauri's packager. None of this is in the app.",
+  "type": "module",
+  "scripts": { "course": "node tools/course.mjs", "tauri": "tauri" },
+  "devDependencies": { "@tauri-apps/cli": "2.13.1" }
+}
