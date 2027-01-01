@@ -114,7 +114,7 @@ stamp_pictures(id PRIMARY KEY, png, ts)                 -- uploaded pictures
 |---|---|
 | `GET /api/state` | Gains `stamps: { id: ts }` and `ownStamps: { server, name, list, secret }`. `list` has the stamps the page can't know by itself. `secret` is how many of this server's surprises are left |
 | `GET /api/stamps` | Just those two |
-| `GET /api/stamps/picture?id=` | `{ id, png }`, in base64. 404 if it's gone |
+| `POST /api/stamps/picture { id }` | `{ id, png }`, in base64. 404 if it's gone. It only reads, but the apps can't carry a query |
 | Any route that can earn one | Gains `newStamps: [{ id, ts, stamp }]` when there's something new. `stamp` is only there for an owner's |
 | `GET /api/admin/stamps` | `{ server, name, most, designs: [{ stamp, created, updated, has }], people }`. `has` lists user ids |
 | `POST /api/admin/stamp` | `{ do: 'save', stamp, id }` gives `{ stamp }`. `{ do: 'remove', id }` gives `{ ok }`. `{ do: 'give', id, users }` gives `{ given }` |

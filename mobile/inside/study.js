@@ -70,9 +70,9 @@ export function createStudy({ course, about, file, store }) {
       return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), writing: d.rows('writing'), stamps: d.rows('stamps').map(({ id, ts, stamp }) => ({ id, ts, ...(!b.known.has(id) && stamp && { stamp }) })), stampPictures: Object.fromEntries(d.rows('stampPictures').map(p => [p.id, p.png])), wallet: d.rows('wallet') };
     },
     async stamps(d) { return shown(d, await book()); },
-    'stamps/picture': (d, _, url) => { const p = d.get('stampPictures', url.searchParams.get('id') || ''); if (!p) throw new Fail(404, 'That picture is gone.'); return p; },
   };
   const writes = {
+    'stamps/picture': (d, body) => { const p = d.get('stampPictures', String(body.id || '')); if (!p) throw new Fail(404, 'That picture is gone.'); return p; },
     async reviews(d, body) {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +d.settings.retention || 0.9)), now = Date.now(), out = new Map();

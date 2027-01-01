@@ -196,7 +196,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       return { ok: true };
     },
     'GET /api/stamps': ({ user }) => { const newStamps = stamps.settle(user.id); return { ...stamps.show(user.id), ...(newStamps.length && { newStamps }) }; },
-    'GET /api/stamps/picture': ({ url }) => stamps.picture(url.searchParams.get('id')),
+    'POST /api/stamps/picture': ({ body }) => stamps.picture(String(body.id || '')), // only reads, but the apps can't carry an address with a question in it
     'POST /api/report': ({ user, body }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
     'GET /api/listening': () => listening.status(),
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),

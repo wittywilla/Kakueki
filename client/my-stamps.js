@@ -23,7 +23,7 @@ export const special = s => FINISHES[s.design.finish];
 const pictures = new Map(), keep = (mode, ask) => new Promise((yes, no) => { const o = indexedDB.open('kakueki-stamps', 1); o.onupgradeneeded = () => o.result.createObjectStore('pictures'); o.onerror = () => no(o.error); o.onsuccess = () => { const t = o.result.transaction('pictures', mode), r = ask(t.objectStore('pictures')); t.oncomplete = () => { o.result.close(); yes(r.result); }; t.onabort = () => { o.result.close(); no(t.error); }; }; });
 export const pictureOf = id => {
   if (pictures.has(id)) return pictures.get(id); pictures.set(id, null);
-  (async () => { let png = await keep('readonly', s => s.get(id)).catch(() => null); if (!png) { png = (await api('stamps/picture?id=' + id)).png; keep('readwrite', s => s.put(png, id)).catch(() => {}); } addPicture(id, png); })().catch(() => { setTimeout(() => pictures.delete(id), 20000); }); return null;
+  (async () => { let png = await keep('readonly', s => s.get(id)).catch(() => null); if (!png) { png = (await api('stamps/picture', { id })).png; keep('readwrite', s => s.put(png, id)).catch(() => {}); } addPicture(id, png); })().catch(() => { setTimeout(() => pictures.delete(id), 20000); }); return null;
 };
 export const addPicture = (id, png) => { pictures.set(id, 'data:image/png;base64,' + png); document.querySelectorAll(`[data-picture="${id}"]`).forEach(el => el.redraw?.()); };
 // One print. It’s always made by stamp-draw.js from checked numbers and letters, never from anything that could be markup.
