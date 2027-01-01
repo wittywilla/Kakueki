@@ -3,7 +3,7 @@ import { h, fill, $app, api, S, flush, loadAll, go, sheet, toast } from './core.
 import { keyFor } from './account.js';
 import { keepCopy } from './inside.js';
 import { follow } from './rounds.js';
-import { alone, ask as askServer, canSync, linked, status } from './sync.js';
+import { alone, ask as askServer, canSync, linked, look, status } from './sync.js';
 import { passwordKey } from './secret.js';
 import { sync } from './write.js';
 import { mike } from './mascot.js';
@@ -35,7 +35,7 @@ const list = (title, rows) => [h('h3', title), h('ul.er-list', rows.map(r => h('
 // The words for each of the two, in each place. ask: the owner has to agree first. l: this is about the connected server's copy.
 function words(what, d, ask, l) {
   const on = l ? called(l) : here(), del = what === 'delete', dev = !l && inside(), owner = !l && S.user.owner, other = !l && del && server();
-  const gone = erased(d.has); if (del && controls()) gone.push(l ? 'The parental controls on that account' : 'Parental controls, and their PIN'); if (del) gone.push(...(dev ? ['Your settings and backups on this device'] : [`Your account, ${l ? l.user : S.user.name}, with its password and recovery code`, 'Your settings, and any backups of your progress kept with your account', d.has.reports > 0 && n(d.has.reports, 'problem report you sent', 'problem reports you sent'), d.has.designs > 0 && n(d.has.designs, 'stamp you designed', 'stamps you designed'), d.wipes && 'Every backup Kakueki made on this computer'])); else gone.push('Any backups of your progress kept with your account', l && 'The same progress on this device, and its backups');
+  const gone = erased(d.has); if (del && controls()) gone.push(l ? 'The parental controls on that account' : 'Parental controls, and their PIN'); if (del) gone.push(...(dev ? ['Your settings and backups on this device'] : [`Your account, ${l ? l.user : S.user.name}, with its password and recovery code`, 'Your settings, and any backups of your progress kept with your account', d.has.reports > 0 && n(d.has.reports, 'problem report you sent', 'problem reports you sent'), d.has.designs > 0 && n(d.has.designs, 'stamp you designed', 'stamps you designed'), d.wipes && 'Every backup Kakueki made on this computer'])); else gone.push(dev ? 'Any backups of your progress on this device' : 'Any backups of your progress kept with your account', l && 'The same progress on this device, and its backups');
   const stay = del ? [dev && 'The Kakueki app and its lessons. To remove those too, delete the app.', d.wipes && !dev && 'Kakueki itself, and any lessons you changed', other && `Your account and progress on ${called(other)}. To erase those too, delete that account first.`, l && `Your progress on this device, and on any other device with the full app. To erase it here too, come back and choose "${hereButton()}".`] : [dev ? 'Your settings' : 'Your account, password and settings', controls() && 'Parental controls, and their PIN', !dev && d.has.reports > 0 && 'Problem reports you sent'];
   return {
     button: ask ? (del ? `Ask to delete my account${l ? ` on ${on}` : ''}` : 'Ask to reset my progress') : del ? (l ? `Delete my account on ${on}` : other ? hereButton() : dev ? 'Erase everything on this device' : 'Delete my account') : 'Reset my progress',
@@ -94,12 +94,16 @@ function bye(dev, boot) {
 export function erasePanel(boot) {
   const body = h('div.form', h('p.muted', 'Just a moment…')), panel = h('section.panel.form', { id: 'erase', 'aria-labelledby': 'er-title' }, h('h2', { id: 'er-title' }, inside() ? 'Reset or erase' : 'Reset or delete'), body), dev = inside();
   const wrong = (e, l) => (e.status === 404 ? `${called(l)} needs a newer version of Kakueki before you can do this here. Its owner can update it.` : e.status === 401 ? `You need to sign in to ${called(l)} again first.` : e.status ? e.message : `We can't reach ${called(l)} right now, so your progress there can't be reset and your account there can't be deleted.`);
+  let drawn = null; const place = () => server()?.url || null;
   const draw = async () => {
+    // Settings can be the first page to open, before anything has read whether this app is connected.
+    if (canSync()) try { await look(); } catch {} drawn = place();
     const at = panel.contains(document.activeElement) && document.activeElement.id, l = server(), again = h('button.btn', { type: 'button', onclick: () => draw() }, 'Try again'); let d, far = null, why = ''; try { d = await api('erase'); } catch (e) { return fill(body, h('p', e.status ? e.message : 'You\'re offline. Connect to the server to reset your progress or delete your account.'), again); }
     if (l) try { far = await askServer('erase'); } catch (e) { why = wrong(e, l); }
     fill(body, !l ? ['reset', 'delete'].map(what => part(what, d)) : [far ? ['reset', 'delete'].map(what => part(what, far, l)) : [h('p', { role: 'status' }, why), again], part('delete', d)]); if (at) (document.getElementById(at) || body.querySelector('button'))?.focus({ preventScroll: true });
   };
   const open = async (what, l, id) => {
+    if (canSync()) try { await look(); } catch { return toast('Something went wrong on this device. Nothing has changed.'); } if (place() !== drawn) { await draw(); return toast('This app was just connected or disconnected. Look again before you carry on.'); }
     const how = await askFirst(what); if (!how) return; let d; try { await flush(); await sync(); if (l && !await askTheirs(askServer, what, called(l))) return; d = await (l ? askServer : api)('erase'); } catch (e) { return toast(l ? wrong(e, l) : e.status ? e.message : 'You\'re offline. Nothing has changed.'); }
     const m = d[what].mode, was = document.getElementById(id)?.dataset.mode; if (m !== was || d[what].request?.status === 'waiting') { await draw(); return toast('The owner of this server has just changed how this works. Look again before you carry on.'); } box(what, d, how, { redraw: draw, boot, l });
   };
