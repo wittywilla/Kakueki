@@ -21,7 +21,7 @@ export const SPOTS = {
 export const DOORS = { home: { x: 138, y: 326 }, diner: { x: 418, y: 326 }, office: { x: 764, y: 326 } };
 // Where decorations can stand, clear of everybody's spots and every door. x is the middle and y the bottom edge (for the sky, the top), and w is the most they can be across.
 export const PLACES = [
-  { id: 'street-1', kind: 'street', x: 320, y: 352, w: 56 }, { id: 'street-2', kind: 'street', x: 60, y: 352, w: 56 }, { id: 'wall-1', kind: 'wall', x: 352, y: 240, w: 60 }, { id: 'wall-2', kind: 'wall', x: 985, y: 262, w: 44 },
+  { id: 'street-1', kind: 'street', x: 320, y: 352, w: 56 }, { id: 'street-2', kind: 'street', x: 60, y: 352, w: 56 }, { id: 'wall-1', kind: 'wall', x: 764, y: 236, w: 50 }, { id: 'wall-2', kind: 'wall', x: 985, y: 262, w: 44 },
   { id: 'counter-1', kind: 'counter', x: 1106, y: 302, w: 28 }, { id: 'sky-1', kind: 'sky', x: 1335, y: 156, w: 60 }, { id: 'sky-2', kind: 'sky', x: 1640, y: 156, w: 60 }, { id: 'sky-3', kind: 'sky', x: 1900, y: 156, w: 60 },
   { id: 'platform-1', kind: 'platform', x: 2000, y: 330, w: 50 }, { id: 'platform-2', kind: 'platform', x: 2255, y: 330, w: 60 }, { id: 'event', kind: 'platform', x: 2340, y: 336, w: 110 },
 ];
