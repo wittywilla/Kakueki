@@ -1,5 +1,5 @@
 // Unlimited writing practice. Help fades for each character as it is repeated, and the last stage is marked strictly.
-import { h, fill, go, S, api, card, shuffle, pick, now, dayId, toast, sayBtn, say } from './core.js';
+import { h, fill, go, S, era, ours, api, card, shuffle, pick, now, dayId, toast, sayBtn, say } from './core.js';
 import { arena } from './games.js';
 import { pathPoints, resample, judge, mark, explain, explainAll, advance, describe, choicesFor, extraGoes, PLACE, RETEACH, STAGES, MASTERED, BOX } from './strokes.js';
 import { mike } from './mascot.js';
@@ -10,7 +10,7 @@ const inSet = set => S.content.items.filter(i => (i.kind === 'kana' ? i.script :
 
 // ---- Progress, kept on the device until the server has it ----
 const key = () => 'kk-writing-' + (S.user?.name || '').toLowerCase();
-const waiting = () => { try { return JSON.parse(localStorage.getItem(key())) || {}; } catch { return {}; } };
+const waiting = () => { try { return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(key())) || {}).filter(([, r]) => ours(r))); } catch { return {}; } };
 const keep = w => { try { localStorage.setItem(key(), JSON.stringify(w)); } catch {} };
 const state = id => waiting()[id] || S.data.writing?.[id] || { stage: 0, clean: 0, tries: 0 };
 const mastered = id => { const s = state(id); return s.stage === 3 && s.clean >= MASTERED; };
@@ -20,9 +20,9 @@ export async function sync() {
   try {
     const r = await api('writing', { rows, day: dayId() }), left = waiting(); S.data.writing ??= {};
     for (const { item, ...s } of rows) { S.data.writing[item] = s; if (left[item]?.ts === s.ts) delete left[item]; } keep(left); S.data.wallet = r.wallet;
-  } catch (e) { if (e.status) toast(e.message); } finally { busy = false; }
+  } catch (e) { if (e.status && !e.data?.reset) toast(e.message); } finally { busy = false; }
 }
-const save = (id, s) => { keep({ ...waiting(), [id]: { ...s, ts: now() } }); sync(); };
+const save = (id, s) => { keep({ ...waiting(), [id]: { ...s, ts: now(), era: era() } }); sync(); };
 addEventListener('online', () => S.user && sync());
 
 // ---- Choosing what to write ----

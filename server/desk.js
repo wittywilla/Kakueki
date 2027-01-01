@@ -5,7 +5,7 @@ import { EXAM, event, left, newId, out, replace, take } from './follow.js';
 import { pack } from './content.js';
 
 // inner: what sync.js already knows how to do with rows. keepCopy(user, id, how) backs up what's here. restore(user, id) puts a backup back.
-export function createDesk({ db, sql, tx, Fail, inner, mineOf, keptOf, keepCopy, putBack, exams }) {
+export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {}, mineOf, keptOf, keepCopy, putBack, exams }) {
   db.exec(`CREATE TABLE IF NOT EXISTS outbox(n INTEGER PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, event TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS following(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, key TEXT NOT NULL, value TEXT NOT NULL, PRIMARY KEY(user, key)) WITHOUT ROWID;`);
   const get = (u, k) => { const r = sql('SELECT value FROM following WHERE user=? AND key=?').get(u, k); return r ? JSON.parse(r.value) : null; }, set = (u, k, v) => (v === null ? sql('DELETE FROM following WHERE user=? AND key=?').run(u, k) : sql('INSERT OR REPLACE INTO following VALUES(?,?,?)').run(u, k, JSON.stringify(v)));
@@ -21,7 +21,7 @@ export function createDesk({ db, sql, tx, Fail, inner, mineOf, keptOf, keepCopy,
   const served = u => { if (!courses.has(u)) { const s = get(u, 'link')?.using ? get(u, 'served') : null; courses.set(u, s && pack(JSON.parse(s.content), exams())); } return courses.get(u); };
   const some = u => Object.values(inner.counts(u)).some(Boolean), fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), stay = l => { if (!l) throw new Fail(409, 'This app isn\'t connected to a server.'); return l; };
   return {
-    served, link: u => get(u, 'link'),
+    served, link: u => get(u, 'link'), forget: u => courses.delete(u),
     // Runs the ordinary route, and notes what it did in the same transaction.
     log(user, kind, body, fn, at, zone) {
       if (!KINDS.has(kind) || !get(user.id, 'link')) return fn();
@@ -37,16 +37,17 @@ export function createDesk({ db, sql, tx, Fail, inner, mineOf, keptOf, keepCopy,
     apart(u) { const l = get(u, 'link'); if (l) { sql('DELETE FROM outbox WHERE user=?').run(u); set(u, 'link', { ...l, state: 'apart', why: 'undone' }); } },
     line: { get: (u, key) => get(u, 'line:' + key), keep: (u, key, v) => set(u, 'line:' + key, v) },
     routes: {
-      'GET /api/sync': ({ user }) => ({ link: get(user.id, 'link'), waiting: left(device(user.id)), rev: inner.seqNow(), mine: mineOf(user), kept: keptOf(user.id) }),
-      'POST /api/sync/link': ({ user, body }) => tx(() => { const u = user.id; if (body.link === null) { sql('DELETE FROM outbox WHERE user=?').run(u); sql('DELETE FROM following WHERE user=?').run(u); courses.delete(u); return { link: null }; } set(u, 'link', { ...stay(get(u, 'link')), ...body.link }); return { link: get(u, 'link') }; }),
+      'GET /api/sync': ({ user }) => ({ link: get(user.id, 'link'), waiting: left(device(user.id)), rev: inner.seqNow(), era: user.era || '', mine: mineOf(user), kept: keptOf(user.id) }),
+      'POST /api/sync/link': ({ user, body, token }) => tx(() => { const u = user.id; if (body.link === null) { controls.need(user, token, 'server'); sql('DELETE FROM outbox WHERE user=?').run(u); sql('DELETE FROM following WHERE user=?').run(u); courses.delete(u); return { link: null }; } set(u, 'link', { ...stay(get(u, 'link')), ...body.link }); return { link: get(u, 'link') }; }),
       'POST /api/sync/out': ({ user }) => (get(user.id, 'link') ? out(device(user.id)) : { body: null }),
       'POST /api/sync/in': ({ user, body }) => tx(() => (get(user.id, 'link') ? take(device(user.id), body.answer) : { left: 0 })),
-      'POST /api/sync/take': ({ user, body }) => tx(() => {
+      'POST /api/sync/take': ({ user, body, token }) => { const done = tx(() => {
+        if (body.link) controls.need(user, token, 'server'); // another server than before
         if (body.rev !== undefined && body.rev !== inner.seqNow()) throw new Fail(409, 'Something was saved on this device meanwhile.'); const u = user.id, any = some(u); if (body.keep === 'wipe') sql('UPDATE joins SET before=NULL WHERE user=?').run(u);
-        const r = inner.bulk(u, () => replace(device(u), { ...body, keep: any && !['skip', 'wipe'].includes(body.keep), id: body.id || newId() })); if (any && body.keep !== 'skip') inner.renew(u, 'replaced'); return r; // phones that sync with this computer follow it
-      }),
+        const r = inner.bulk(u, () => replace(device(u), { ...body, keep: any && !['skip', 'wipe'].includes(body.keep), id: body.id || newId() })); if (any && body.keep !== 'skip') inner.renew(u, body.keep === 'wipe' ? 'reset' : 'replaced'); return r; // phones that sync with this computer follow it
+      }); if (body.keep === 'wipe') scrub(); return done; },
       'POST /api/sync/use': ({ user, body }) => tx(() => { const u = user.id; stay(get(u, 'link')); set(u, 'served', body.tag ? { content: body.content } : null); set(u, 'link', { ...get(u, 'link'), using: body.tag || '' }); courses.delete(u); return { ok: true }; }),
-      'POST /api/sync/undo': ({ user, body }) => { putBack(fresh(user.id), body.id, newId()); return { ok: true }; },
+      'POST /api/sync/undo': ({ user, body, token }) => { controls.need(user, token, 'restore'); putBack(fresh(user.id), body.id, newId(), token); return { ok: true }; },
     },
   };
 }

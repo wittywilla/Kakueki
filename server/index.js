@@ -22,6 +22,8 @@ import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
 import { allowed, named, rework, sound } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
+import { createErase, newEra, saves } from './erase.js';
+import { createParental } from './parental.js';
 import { createSync } from './sync.js';
 import { createDesk } from './desk.js';
 import { carry } from './carrier.js';
@@ -67,7 +69,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   // Something synced from a device happened at another time than now. Saving it never waits for anything, so one variable is enough.
   let synced = null; const clock = () => synced?.at ?? Date.now();
   const digest = t => createHash('sha256').update(t).digest('hex');
-  const accounts = createAccounts({ sql, tx, Fail });
+  const accounts = createAccounts({ sql, tx, Fail }), controls = createParental({ db, sql, Fail });
   // Browsers share cookies between ports, so the port keeps two copies on one computer from signing each other out.
   const cookie = (res, v, age) => `kakueki_${res.req.socket.localPort}=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${secureCookie ? '; Secure' : ''}`;
   const signIn = (user, res) => {
@@ -95,24 +97,25 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     const days = sql("SELECT count(*) n FROM wallet WHERE user=? AND key>='tap:' AND key<'tap;'").get(u).n;
     for (const m of MILESTONES) if (days >= m.days) { credit(u, 'streak:' + m.days, m.points); if (m.gift) credit(u, 'gift:' + m.gift, 0); }
   }
-  function state(user) {
+  function state(user, token) {
     const now = Date.now(), cards = cardsOf(user.id), since = now - 30 * DAY;
     // Real recall: first answers given at least a day after the previous one.
     const seen = sql("SELECT count(*) n, sum(rating>1) ok FROM reviews WHERE user=? AND ts>? AND gap>=1").get(user.id, since);
     return {
-      now, user: { name: user.name, owner: !!admin?.isOwner(user), desktop }, settings: JSON.parse(user.settings), cards, progress: progress(courseOf(user), cards, now),
+      now, era: user.era || '', user: { name: user.name, owner: !!admin?.isOwner(user), desktop }, settings: JSON.parse(user.settings), cards, progress: progress(courseOf(user), cards, now),
       wallet: wallet(user.id),
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
       journeys: Object.fromEntries(sql('SELECT * FROM journeys WHERE user=?').all(user.id).map(j => [j.id, { best: j.best, total: j.total, times: j.times }])),
-      scenes: scenesOf(user.id), express: express.medals(bestsOf(user.id)), courseError,
+      scenes: scenesOf(user.id), express: express.medals(bestsOf(user.id)), courseError, controls: controls.view(user, token),
       writing: Object.fromEntries(sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id).map(({ item, ...w }) => [item, w])),
       exams: sql('SELECT id,level,ts,seconds,result FROM exams WHERE user=? ORDER BY ts DESC LIMIT 50').all(user.id).map(e => { const r = JSON.parse(e.result); return { id: e.id, level: e.level, ts: e.ts, seconds: e.seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(d => !d.ok).map(d => d.id) }; }),
       examInfo: Object.fromEntries(LEVELS.map(l => [l, (courseOf(user).exams[l] || []).reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
     };
   }
 
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const erase = createErase({ db, sql, tx, Fail, accounts, controls, isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); sync.forget(u); desk?.forget(u.id); }, unlinked: u => desk?.forget(u.id), signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
+  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, controls, apart: u => desk?.apart(u), lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -120,13 +123,13 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const courseOf = user => desk?.served(user.id) || (user.settings.includes('"lessons":"original"') && original()) || content, either = (user, id) => content.byId.get(id) || courseOf(user).byId.get(id) || (synced && named(id) ? { kind: 'kana' } : undefined), story = (user, id) => [content, courseOf(user)].some(c => c.journeys.some(j => j.id === id)) || (!!synced && named(id));
   const summary = () => { if (told?.etag !== content.etag) { const plain = lessons && lessons.dir() !== contentDir ? loadContent(dataDir, contentDir) : content; told = { etag: content.etag, plain: plain.etag, d: differs(plain, content) }; } return told.d; };
   const exported = user => ({ app: 'Kakueki', format: 1, version: VERSION, exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id), wallet: sql('SELECT key,amount,ts FROM wallet WHERE user=?').all(user.id) });
-  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, accounts, lessonsOf: u => courseOf(u).stations.flatMap(s => s.lessons), sync: () => sync, left: u => desk?.apart(u) });
+  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, accounts, controls, lessonsOf: u => courseOf(u).stations.flatMap(s => s.lessons), sync: () => sync, left: u => desk?.apart(u) });
   const sync = createSync({
     db, sql, tx, Fail, version: VERSION, name: () => admin?.name() || '', restored, run: (user, kind, body, at) => { synced = { at }; try { const fn = () => routes['POST /api/' + kind]({ user, body }); desk ? desk.log(user, kind, body, fn, at, body.zone) : fn(); } finally { synced = null; } },
     course: user => { summary(); const { etag } = courseOf(user); return etag === told.plain ? '' : etag; }, courseFor: user => { const c = courseOf(user); return { course: slim(c, moves), content: c.json }; },
     line: async b => { const text = String(b.text || ''), kana = String(b.kana || ''); if (!text || text.length > 400 || kana.length > 60 || !KANA.test(kana)) throw new Fail(400, 'Nothing to read out.'); const said = await voice.speak({ text, kana, role: b.role, voice: 0, speed: 1 }).catch(() => { throw new Fail(404, 'There\'s no recording of this yet.'); }); return { type: said.type, data: said.body.toString('base64') }; },
   });
-  const desk = desktop && admin ? createDesk({ db, sql, tx, Fail, inner: sync, mineOf: joining.mineOf, keptOf: joining.kept, keepCopy: joining.keepCopy, putBack: joining.putBack, exams: () => content.exams }) : null;
+  const desk = desktop && admin ? createDesk({ db, sql, tx, Fail, inner: sync, controls, scrub: () => erase.scrub(), mineOf: joining.mineOf, keptOf: joining.kept, keepCopy: joining.keepCopy, putBack: joining.putBack, exams: () => content.exams }) : null;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const examOf = (level, user) => (LEVELS.includes(level) ? courseOf(user).exams[level] : null);
   // Express challenges: the rules are in client/express-rules.js, and what happens at the start and the finish in client/express-host.js.
@@ -155,16 +158,18 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const a = await accounts.create(name, body);
       if (userCount() && !canJoin()) throw new Fail(403, 'This server already has an account.');
       if (sql('SELECT 1 FROM users WHERE name=?').get(name)) throw new Fail(409, 'Someone\'s already using that name.');
-      const { lastInsertRowid } = sql('INSERT INTO users(name,pass,salt,recovery,created) VALUES(?,?,?,?,?)').run(name, a.pass, a.salt, a.recovery, Date.now());
+      const { lastInsertRowid } = sql('INSERT INTO users(name,pass,salt,recovery,created,era) VALUES(?,?,?,?,?,?)').run(name, a.pass, a.salt, a.recovery, Date.now(), newEra());
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify({ course: content.course.version }), Number(lastInsertRowid)); signIn(Number(lastInsertRowid), res); return { ok: true };
     },
     'POST /api/salt': ({ body }) => accounts.salt(body),
     'POST /api/login': async ({ body, req, res }) => { const u = await accounts.login(body, req); signIn(u.id, res); return { ok: true }; },
     'POST /api/recover': async ({ body, req, res }) => { const u = await accounts.recover(body, req); signIn(u.id, res); return { ok: true }; },
-    'POST /api/password': async ({ user, body, req, token }) => { await accounts.change(user, body, req, token); return { ok: true }; },
-    'POST /api/recovery-code': async ({ user, body, req }) => { await accounts.newRecovery(user, body, req); return { ok: true }; },
-    'POST /api/logout': ({ req, res }) => { const t = tokenOf(req); if (t) sql('DELETE FROM sessions WHERE token=?').run(digest(t)); res.setHeader('Set-Cookie', cookie(res, '', 0)); return { ok: true }; },
-    'GET /api/state': ({ user }) => state(user),
+    ...erase.routes,
+    ...controls.routes,
+    'POST /api/password': async ({ user, body, req, token }) => { controls.need(user, token, 'account'); await accounts.change(user, body, req, token); return { ok: true }; },
+    'POST /api/recovery-code': async ({ user, body, req, token }) => { controls.need(user, token, 'account'); await accounts.newRecovery(user, body, req); return { ok: true }; },
+    'POST /api/logout': ({ req, res, user, token }) => { if (user) controls.need(user, token, 'account'); const t = tokenOf(req); if (token) controls.forget(token); if (t) sql('DELETE FROM sessions WHERE token=?').run(digest(t)); res.setHeader('Set-Cookie', cookie(res, '', 0)); return { ok: true }; },
+    'GET /api/state': ({ user, token }) => state(user, token),
     'POST /api/reviews': ({ user, body }) => {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +JSON.parse(user.settings).retention || 0.9)), now = Date.now(), out = new Map(), late = new Map();
@@ -190,7 +195,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       if (synced) return null; return { cards: [...out.values()], wallet: wallet(user.id), progress: progress(courseOf(user), cardsOf(user.id), now) };
     },
     // "I already know this": start with a month-long memory that the first review will confirm or correct.
-    'POST /api/known': ({ user, body }) => {
+    'POST /api/known': ({ user, body, token }) => {
+      if (!synced) controls.need(user, token, 'level'); // a device asks before it does this, so what it sends later has been allowed already
       // Large batches are spread over more weeks, so placing someone at N3 does not bury them in reviews.
       const now = clock(), items = Array.isArray(body.items) ? body.items : [], days = Math.max(17, Math.min(120, (body.of || items.length) / 20)); let n = 0;
       tx(() => { for (const id of items.slice(0, 5000)) if (either(user, id) && !sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(user.id, id)) { saveCard(user.id, id, 'recognise', { s: 20, d: 5, last: now, due: Math.round(now + (3 + Math.random() * days) * DAY), reps: 1, lapses: 0, rating: 3 }); n++; } });
@@ -224,7 +230,12 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       if (!w.owned.includes(thing.id) && thing.price) { if (w.points < thing.price && !synced) throw new Fail(400, `You need ${thing.price - w.points} more points.`); sql('INSERT INTO wallet VALUES(?,?,?,?)').run(user.id, 'buy:' + thing.id, Math.min(0, -Math.min(thing.price, w.points)), clock()); } // two devices may have spent the same points while they were apart
       const set = choose(user.id, { [thing.type]: thing.id }); return { wallet: wallet(user.id), settings: set };
     }),
-    'POST /api/settings': ({ user, body }) => tx(() => choose(user.id, Object.fromEntries(allowed(body)))),
+    'POST /api/settings': ({ user, body, token }) => {
+      const was = JSON.parse(user.settings); let set = Object.fromEntries(allowed(body));
+      // Locked settings never change through something that's synced. Anywhere else, they need the PIN.
+      if (synced || body.synced === true) { const kept = controls.keep(user, token, was, { ...was, ...set }); set = Object.fromEntries(Object.entries(set).filter(([k, v]) => JSON.stringify(kept[k]) === JSON.stringify(v))); } else controls.settings(user, token, was, set);
+      return tx(() => choose(user.id, set));
+    },
     'POST /api/journeys': ({ user, body }) => {
       if (!story(user, body.id)) throw new Fail(404, 'No such story.');
       const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0));
@@ -239,7 +250,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const all = sql("SELECT u.id, u.name, e.board time FROM express e JOIN users u ON u.id=e.user WHERE e.scope=? AND e.board IS NOT NULL AND json_extract(u.settings,'$.expressBoard')=1 ORDER BY e.board, e.last, u.id").all(String(url.searchParams.get('scope'))), at = all.findIndex(r => r.id === user.id);
       return { joined: true, rows: all.map((r, n) => ({ place: n + 1, name: r.name, time: r.time, ...(n === at && { you: true }) })).filter((r, n) => n < 10 || n === at) };
     },
-    'POST /api/report': ({ user, body }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
+    'POST /api/report': ({ user, body, token }) => { controls.need(user, token, 'reports'); if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
     'GET /api/listening': () => listening.status(),
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),
     'GET /api/exam': ({ url, user }) => {
@@ -281,7 +292,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     try {
       const url = new URL(req.url, 'http://x');
       if (url.pathname.startsWith('/api/')) {
-        const user = userOf(req), key = `${req.method} ${url.pathname}`;
+        let user = userOf(req); const key = `${req.method} ${url.pathname}`;
         if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.');
         res.setHeader('Cache-Control', 'no-store');
         if (key === 'GET /api/content') {
@@ -310,6 +321,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
         }
         const token = tokenOf(req), fn = routes[key] || admin?.handler(key, user, token && digest(token)); if (!fn) throw new Fail(404, 'Not found.');
         const body = req.method === 'POST' ? await readBody(req, user && /^POST \/api\/(join|carry|sync\/(in|take|use))$/.test(key) ? BIGGEST * 1.25 : user && key === 'POST /api/sync' ? 4e6 : 2e6) : {};
+        // They may have been signed out, or had everything erased, while that was arriving.
+        if (user) { user = userOf(req); if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.'); if (user && saves(key)) erase.check(user, body); }
         const go = () => fn({ req, res, url, user, body, token: token && digest(token) }), result = await (desk && user && req.method === 'POST' ? desk.log(user, url.pathname.slice(5), body, go) : go()); if (res.headersSent) return; const out = JSON.stringify(result);
         return res.writeHead(200, { 'Content-Type': 'application/json' }).end(out);
       }

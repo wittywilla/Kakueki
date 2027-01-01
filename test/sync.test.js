@@ -1,6 +1,6 @@
 // Several devices that share one account, with the same code the apps run. Each device here is the desktop app's own server. mobile/test/sync.test.js does the phones.
 import test from 'node:test'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto'; import { createServer } from 'node:http'; import { mkdtempSync, readFileSync, rmSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
-import { runExample } from './syncing.mjs'; import { createApp } from '../server/index.js'; import { choose, round, undo } from '../client/rounds.js'; import { rework } from '../server/carried.js'; import { review } from '../server/fsrs.js';
+import { runExample } from './syncing.mjs'; import { createApp } from '../server/index.js'; import { choose, follow, round, undo } from '../client/rounds.js'; import { rework } from '../server/carried.js'; import { review } from '../server/fsrs.js';
 const DAY = 86400000, K = s => createHash('sha256').update(s).digest('hex'), zone = new Date().getTimezoneOffset(), dayOf = ts => new Date(ts - zone * 60000).toISOString().slice(0, 10), rnd = () => Math.random().toString(36).slice(2, 12);
 async function open(t, desktop, more) {
   const dir = mkdtempSync(join(tmpdir(), 'kk-sync-')); if (desktop) process.env.KAKUEKI_DESKTOP = '1'; const app = createApp({ dataDir: dir, allowSignup: true, ...more }); delete process.env.KAKUEKI_DESKTOP; await new Promise(r => app.server.listen(0, '127.0.0.1', r)); const at = `http://127.0.0.1:${app.server.address().port}`;
@@ -10,7 +10,8 @@ async function open(t, desktop, more) {
 }
 // A device of its own, and its way to the server, which can be switched off or cut short.
 async function device(t, hub, name = 'Cat') {
-  const own = await open(t, true), local = await own.who('Me'), there = await hub.who(name, hub.known?.has(name)); (hub.known ??= new Set()).add(name); const d = { app: own.app, at: own.at, local, there, off: false, cut: null };
+  const own = await open(t, true), me = await own.who('Me'), local = async (path, body) => me(path, body && !path.startsWith('sync') ? { era: (await me('sync')).era, ...body } : body), // as the page does
+    there = await hub.who(name, hub.known?.has(name)); (hub.known ??= new Set()).add(name); Object.defineProperty(local, 'cookie', { get: () => me.cookie }); const d = { app: own.app, at: own.at, local, there, off: false, cut: null };
   d.ask = async (path, body) => { if (d.off) throw Object.assign(new Error('off'), { lost: true }); const r = await there(path, body); if (d.cut?.(path, body)) { d.cut = null; throw Object.assign(new Error('cut'), { lost: true }); } return r; };
   d.sync = () => round(local, d.ask); d.join = how => choose(local, d.ask, how, { key: K(name), link: { url: hub.at, user: name, cookie: there.cookie, auto: true } });
   d.study = (ids, o = {}) => local('reviews', { reviews: ids.map(item => ({ id: o.id || rnd(), item, skill: 'recognise', rating: o.rating || 3, ts: o.ts || Date.now(), source: 'lesson' })), day: dayOf(o.ts || Date.now()), zone }); return d;
@@ -87,4 +88,18 @@ test('answers that come in late are put in their place', () => {
 test('the examples every server must agree on', async () => {
   const { now, examples } = JSON.parse(readFileSync(new URL('syncing.json', import.meta.url), 'utf8')), sort = v => (Array.isArray(v) ? v.map(sort).sort((a, b) => (JSON.stringify(a) < JSON.stringify(b) ? -1 : 1)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).sort().map(([k, x]) => [k, sort(x)])) : v);
   for (const x of examples) { const got = await runExample({ now, ...x }); assert.deepEqual(got.refused, x.refused, x.name); assert.deepEqual(sort(got.rows), sort(x.rows), x.name); }
+});
+test('a reset on the server empties every device, and nothing brings it back', async t => {
+  const hub = await open(t), [a, b, c] = [await device(t, hub), await device(t, hub), await device(t, hub)], w = words(hub.app), key = K('Cat'); await a.study(w.slice(0, 20)); await a.join('combine'); await b.join('combine'); await c.join('combine'); await a.study([w[30]], { id: 'zebra-crossing' }); await a.sync(); await b.sync(); await c.sync(); await same(a.there, a, b, c);
+  await choose(a.local, a.ask, 'server'); assert.ok((await a.local('sync')).kept.length, 'there\'s a backup to get rid of'); await c.study([w[40]], { id: 'not-sent-yet' }); await a.study([w[41]], { id: 'not-sent-either' });
+  // What Settings does on the connected device: the server first, and then this device.
+  assert.equal((await a.ask('erase', { what: 'reset', mode: 'self', key })).done, true); await follow(a.local, a.ask); const none = await same(a.there, a); assert.deepEqual([none.cards, none.reviews, none.wallet], [[], [], []]); assert.deepEqual((await a.local('sync')).kept, [], 'no old copies here');
+  const { readdirSync } = await import('node:fs'), dir = a.app.db.prepare('PRAGMA database_list').get().file.replace(/[^/]+$/, ''); for (const f of readdirSync(dir).filter(f => /\.db/.test(f))) assert.ok(!readFileSync(join(dir, f)).includes('zebra-crossing'), f);
+  // One with nothing waiting follows. One with something waiting asks, and sends nothing until then.
+  assert.equal((await b.sync()).told, 'reset'); await same(a.there, a, b); assert.deepEqual((await b.local('sync')).kept, []); assert.equal((await c.sync()).apart, 'reset'); assert.deepEqual(await c.sync(), { changed: false }); await same(a.there, a, b); assert.equal(await points(a.there), 0);
+  await choose(c.local, c.ask, 'server'); await same(a.there, a, b, c); await a.study([w[2]]); await a.sync(); await b.sync(); await c.sync(); assert.equal((await same(a.there, a, b, c)).reviews.length, 1, 'and it all works again');
+});
+test('deleting the account on the server leaves the device as it was, and it can be erased on its own', async t => {
+  const hub = await open(t), first = await hub.who('Owner'), a = await device(t, hub), w = words(hub.app); await a.study(w.slice(0, 5)); await a.join('combine'); assert.ok(first);
+  assert.ok((await a.ask('erase', { what: 'delete', mode: 'self', key: K('Cat') })).gone); await assert.rejects(a.sync(), e => e.status === 401); assert.equal((await a.local('state')).cards.length, 5); await a.local('sync/link', { link: null }); assert.equal((await a.local('sync')).link, null); assert.equal((await a.local('state')).cards.length, 5);
 });

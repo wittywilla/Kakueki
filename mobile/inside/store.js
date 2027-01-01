@@ -24,16 +24,17 @@ export function createStore(idb = globalThis.indexedDB) {
     const { t, over, rev } = b, at = n => t.objectStore(n); let changed = false;
     try {
       if (M?.rev !== rev) { // the first time, or another tab has saved something
-        const [settings, course, link, count, ...rows] = await Promise.all([ask(at('about').get('settings')), ask(at('about').get('course')), ask(at('about').get('link')), ask(at('reviews').count()), ...TABLES.map(n => (n === 'reviews' ? [] : ask(at(n).getAll())))]);
-        M = { rev, settings, course, link, count, rows: Object.fromEntries(TABLES.map((n, i) => [n, new Map(rows[i].map(r => [keyOf(n, r), r]))])) };
+        const [settings, course, controls, era, link, count, ...rows] = await Promise.all([ask(at('about').get('settings')), ask(at('about').get('course')), ask(at('about').get('controls')), ask(at('about').get('era')), ask(at('about').get('link')), ask(at('reviews').count()), ...TABLES.map(n => (n === 'reviews' ? [] : ask(at(n).getAll())))]);
+        M = { rev, settings, course, controls, era, link, count, rows: Object.fromEntries(TABLES.map((n, i) => [n, new Map(rows[i].map(r => [keyOf(n, r), r]))])) };
       }
       const touched = new Map(), mark = (n, key) => { if (SYNCED.includes(n) || n === 'settings') touched.set(n + '\n' + key, [n, key]); };
       const touch = () => { if (!changed) { changed = true; at('about').put(++M.rev, 'rev'); } };
       const out = await work({
-        get settings() { return M.settings; }, get course() { return M.course; }, get count() { return M.count; }, get link() { return M.link || null; }, get rev() { return M.rev; }, touched: () => [...touched.values()],
+        get settings() { return M.settings; }, get course() { return M.course; }, get controls() { return M.controls || null; }, get era() { return M.era; }, get count() { return M.count; }, get link() { return M.link || null; }, get rev() { return M.rev; }, touched: () => [...touched.values()], // controls: parental controls, which nothing that clears or replaces progress touches
         set: (k, v) => { touch(); if (k === 'settings') mark(k, ''); M[k] = v; at('about').put(v, k); },
         kept: async () => await ask(at('about').get('kept')) || [], keep(list) { touch(); at('about').put(list, 'kept'); }, more: k => ask(at('about').get(k)), putMore(k, v) { touch(); at('about').put(v, k); }, // big things that aren't held in mind // copies from before something was brought in
         rows: n => [...M.rows[n].values()], get: (n, ...k) => M.rows[n].get(k.join('\n')),
+        forget() { touch(); at('about').clear(); at('about').put(M.rev, 'rev'); for (const k of ['settings', 'course', 'controls', 'era', 'link']) M[k] = undefined; }, // everything that isn't in a table: backups, the server, its lessons and its recordings
         put(n, row) { touch(); mark(n, nameOf(n, row)); if (n === 'reviews') M.count++; else M.rows[n].set(keyOf(n, row), row); at(n).put(row); }, // for answers, only ever new ones
         again(row) { touch(); at('reviews').put(row); }, lose(id) { touch(); M.count--; at('reviews').delete(id); }, // an answer that's already counted
         drop(n, row) { touch(); mark(n, nameOf(n, row)); M.rows[n].delete(keyOf(n, row)); at(n).delete([KEYS[n]].flat().length > 1 ? KEYS[n].map(k => row[k]) : row[KEYS[n]]); },

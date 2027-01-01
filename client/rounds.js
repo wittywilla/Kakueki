@@ -41,12 +41,14 @@ export async function choose(local, ask, how, { key, link, id = newId(), which, 
     for (let n = 0; n < PAGES; n++) { const { body } = await local('sync/out', {}); if (!body.events.length) break; await local('sync/in', { answer: await ask('sync', { ...body, pull: null }) }); }
     r = await fetchAll(local, ask, { copy, id });
   } else r = await fetchAll(local, ask, { copy, link, id, before: async n => {
-    if (how === 'server') { if (which === 'original') copy = (await ask('join', { id, how: 'combine', lessons: which, file: file || EMPTY })).copy; return copy; }
+    if (how === 'server') { if (which === 'original') copy = (await ask('join', { id, how: 'combine', copy, lessons: which, file: file || EMPTY })).copy; return copy; }
     // A second try only adds what was saved meanwhile. The same id is used when the first answer got lost, so nothing is done twice.
-    const at = n === 1 ? id : newId(); return copy = (await ask('join', { id: at, how: how === 'device' && n === 1 ? 'replace' : 'combine', lessons: which, file: JSON.stringify(await local('export')), ...(key && { key }) })).copy;
+    const at = n === 1 ? id : newId(); return copy = (await ask('join', { id: at, how: how === 'device' && n === 1 ? 'replace' : 'combine', copy, lessons: which, file: JSON.stringify(await local('export')), ...(key && { key }) })).copy;
   } });
   await lessons(local, ask, r.course); return { id };
 }
+// After a reset on the server that was asked for here: this device takes the empty copy, and keeps no backups of what was erased.
+export async function follow(local, ask) { const { copy } = await ask('join'), r = await fetchAll(local, ask, { copy, keep: 'wipe' }); await lessons(local, ask, r.course); }
 // Puts back what was there before a choice: on the server if it was changed (that needs key), and on this device. Syncing then waits for another choice.
 export async function undo(local, ask, { id, how, key }) {
   if (how !== 'server') { const { kept } = await ask('join'); if (kept.some(k => k.id === id)) await ask('join', { id: newId(), how: 'undo', of: id, key }); }

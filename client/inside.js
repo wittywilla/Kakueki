@@ -2,6 +2,7 @@
 import { h, fill, api, flush, go, loadAll, sheet, toast, dayId } from './core.js';
 import { sync } from './write.js';
 import { canJoin } from './join.js';
+import { askFirst } from './parental.js';
 export const ISSUES = 'https://github.com/wittywilla/Kakueki/issues';
 // The app asks where to keep the file. In a plain browser it's an ordinary download.
 function save(name, text) {
@@ -9,9 +10,10 @@ function save(name, text) {
   const url = URL.createObjectURL(new Blob([text], { type: 'application/json' })), a = h('a', { href: url, download: name }); document.body.append(a); a.click(); a.remove(); setTimeout(() => URL.revokeObjectURL(url), 60000);
 }
 const waiting = async () => { await flush(); await sync(); }; // answers still on their way go in first
-async function keepCopy() { try { await waiting(); save(`kakueki-${dayId()}.json`, JSON.stringify(await api('export'))); } catch (e) { toast(e.message); } }
+export async function keepCopy() { try { await waiting(); save(`kakueki-${dayId()}.json`, JSON.stringify(await api('export'))); } catch (e) { toast(e.message); } }
 async function bringBack(input) {
   const [f] = input.files; if (!f) return; let file, it; try { await waiting(); file = await f.text(); it = await api('restore', { file, check: true }); } catch (e) { return toast(e.status ? e.message : 'That file couldn\'t be opened. Try another copy of it.'); } finally { input.value = ''; }
+  if (!await askFirst('restore')) return; // after the file is picked: a phone hides the app for that, which locks things again
   const when = new Date(it.exported || NaN), n = (x, one, many) => `${x.toLocaleString()} ${x === 1 ? one : many}`, err = h('p.err', { role: 'alert' });
   const yes = h('button.btn.main.wide', { type: 'button', onclick: async () => {
     yes.disabled = true; yes.textContent = 'Just a moment…'; err.textContent = '';
@@ -26,6 +28,6 @@ export function insidePanel() {
   const input = h('input', { type: 'file', hidden: true, onchange: () => bringBack(input) }); // any file can be picked, because some phones hide .json files otherwise
   return h('div.panel.form', h('h2', 'This app'), h('p', h('strong', 'Everything is on this device.'), ' The lessons and your progress are here, and you don\'t need the internet.'),
     h('button.btn', { type: 'button', onclick: keepCopy }, 'Export my data'), h('small', 'Saves your progress as a file. Keep a copy somewhere else, in case you lose this device or delete the app.'),
-    h('button.btn', { type: 'button', onclick: () => input.click() }, 'Restore my data'), input, h('small', 'Brings your progress back from a file you exported. You\'ll see what\'s in it before anything changes.'),
+    h('button.btn', { type: 'button', 'data-lock-hint': 'restore', onclick: () => input.click() }, 'Restore my data'), input, h('small', 'Brings your progress back from a file you exported. You\'ll see what\'s in it before anything changes.'),
     !canJoin() && [h('a.btn.quiet', { href: 'kakueki-app:server' }, 'Connect to a server instead'), h('small', 'This is optional. Progress on the server and on this device is separate.')]);
 }

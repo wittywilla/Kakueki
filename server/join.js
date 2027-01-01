@@ -7,7 +7,7 @@ const HOUR = 3600000;
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
 const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', exams: 'id,level,ts,seconds,result' };
 
-export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, lessonsOf, sync, left = () => {} }) {
+export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, controls, lessonsOf, sync, left = () => {} }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
   const tries = new Map();
   const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); for (const x of r.express) x.splits = JSON.parse(x.splits); return r; };
@@ -23,28 +23,31 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
   const fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), mineOf = u => sum(rowsOf(u.id), lessonsOf(u));
   const trim = u => { for (const old of kept(u).slice(KEEP)) sql('UPDATE joins SET before=NULL WHERE user=? AND id=?').run(u, old.id); };
   // how: "combine" adds got to what's here. Anything else puts it in place of what's here.
-  function swapIn(user, got, id, how, lessons) {
+  function swapIn(user, got, id, how, lessons, token) {
     const swap = how !== 'combine', was = rowsOf(user.id), any = some(was), from = swap ? nothing() : was, rows = combine(from, got, { moves: moves() }), set = JSON.parse(user.settings);
     sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null); trim(user.id);
-    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); }); const next = settle(set, got.settings, rows.wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons;
+    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); }); let next = settle(set, got.settings, rows.wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons; next = controls.keep(user, token, set, next);
     sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id); if (swap && any) sync().renew(user.id, 'replaced'); if (swap) left(user.id);
   }
   return {
     forget: u => tries.delete(u.id), mineOf, kept,
     // The desktop app's own backups, made and put back by server/desk.js.
     keepCopy(u, id, how) { sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(u, id, Date.now(), how, JSON.stringify(exported(fresh(u)))); trim(u); },
-    putBack(user, of, id) { const old = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, of)?.before; if (!old) throw new Fail(404, 'That backup is gone.'); const got = readBackup(old, m => new Fail(400, m)); return tx(() => swapIn(fresh(user.id), got, id, 'undo')); },
+    putBack(user, of, id, token) { const old = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, of)?.before; if (!old) throw new Fail(404, 'That backup is gone.'); const got = readBackup(old, m => new Fail(400, m)); return tx(() => swapIn(fresh(user.id), got, id, 'undo', undefined, token)); },
     status: () => ({ join: JOIN, ...(name() && { name: name() }) }),
     routes: {
       'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, sync: 1, copy: sync().copyOf(user), mine: mineOf(user), course: { ...course(), original: original() }, kept: kept(user.id) }),
       // how: "combine" keeps the best of both. "replace" puts the app's progress in place of what's here, and "undo" puts one of this server's own backups back. Everything happens in one go, or nothing does.
-      'POST /api/join': async ({ user, body, req }) => {
+      'POST /api/join': async ({ user, body, req, token }) => {
         const { id, how } = body; if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace', 'undo'].includes(how) || typeof (how === 'undo' ? body.of : body.file) !== 'string') throw new Fail(400, DAMAGED);
         const done = () => { const u = fresh(user.id); return { ok: true, copy: sync().copyOf(u), mine: mineOf(u) }; }, again = () => !!sql('SELECT 1 FROM joins WHERE user=? AND id=?').get(user.id, id); if (again()) return { ...done(), again: true }; // sent twice, because the first answer got lost
-        busy(user.id); const swap = how !== 'combine', old = how === 'undo' && sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, body.of)?.before; if (how === 'undo' && !old) throw new Fail(404, 'That backup is gone.');
+        if (how !== 'combine') controls.need(user, token, 'restore'); busy(user.id); const swap = how !== 'combine', old = how === 'undo' && sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, body.of)?.before; if (how === 'undo' && !old) throw new Fail(404, 'That backup is gone.');
         const got = readBackup(old || body.file, (_, code) => new Fail(400, WHY[code] || DAMAGED)); if (swap && some(rowsOf(user.id))) { if (!body.key) throw new Fail(403, 'Enter your password to replace your progress on the server.'); await accounts.confirm(user, body.key, req); }
         return tx(() => {
-          if (again()) return { ...done(), again: true }; swapIn(fresh(user.id), got, id, how, body.lessons); return done();
+          if (again()) return { ...done(), again: true }; const now = fresh(user.id);
+          // copy: the one they were looking at when they chose. If it was reset or replaced since, they have to look again, or what was erased would come back.
+          if (body.copy !== undefined && body.copy !== sync().copyOf(now)) throw Object.assign(new Fail(409, 'Your progress on the server has just changed, so nothing was copied. Look at both again, then choose.'), { more: { changed: true } });
+          swapIn(now, got, id, how, body.lessons, token); return done();
         });
       },
       // What was here before. They can save it.

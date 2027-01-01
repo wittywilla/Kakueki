@@ -1,5 +1,5 @@
 // Express challenges: an optional race through a lesson that's already finished, or a whole line. The rules are in express-rules.js, and docs/EXPRESS.md explains them in words.
-import { h, add, fill, go, S, $app, api, card, record, now, speak, silent, hush, speaker, jp, wordFace, face, setting, saveSettings, toast, dayId, uid, LINES, shuffle } from './core.js';
+import { era, ours, h, add, fill, go, S, $app, api, card, record, now, speak, silent, hush, speaker, jp, wordFace, face, setting, saveSettings, toast, dayId, uid, LINES, shuffle } from './core.js';
 import { TIERS, TYPED, PACES, LINE_NEEDS, LINE_TIMES, RUN_POINTS, RUNS_A_DAY, poolOf, draw, settle, decide, isRight, accepts, limitOf, parOf, skillOf, askOf } from './express-rules.js';
 import { makeClock } from './clock.js';
 import { gapThen } from './sentences.js';
@@ -30,7 +30,8 @@ const keep = { get: (k, d) => { try { return JSON.parse(localStorage.getItem(k +
 const take = r => { S.data.wallet = r.wallet; S.data.scenes = r.scenes; S.data.express = r.express; }, drop = id => keep.set(QUEUE, keep.get(QUEUE, []).filter(x => x.id !== id));
 let sending = null;
 export function flushExpress() {
-  return sending ??= (async () => { await null; const got = new Map(); try { for (const b of keep.get(QUEUE, [])) { try { const r = await api('express/finish', b); take(r); got.set(b.id, r); drop(b.id); } catch (e) { if (!(e.status >= 400 && e.status < 500) || e.status === 401 || e.status === 423) break; drop(b.id); toast(e.message); } } } finally { sending = null; } return got; })();
+  // One from before a reset is never sent.
+  return sending ??= (async () => { await null; const got = new Map(); try { for (const b of keep.get(QUEUE, [])) { if (!ours(b)) { drop(b.id); continue; } try { const r = await api('express/finish', b); take(r); got.set(b.id, r); drop(b.id); } catch (e) { if (!(e.status >= 400 && e.status < 500) || e.status === 401 || e.status === 423) break; drop(b.id); toast(e.message); } } } finally { sending = null; } return got; })();
 }
 addEventListener('online', () => S.user && flushExpress());
 
@@ -167,7 +168,7 @@ export function race(run, { aim = 0, calm = false }) {
   function go2() { if (finished) return; if (covered) { later = setTimeout(go2, 200); return; } next(); clock.release('between'); }
   async function end() {
     clock.stop(); const body = { id: run.id, answers, clock: timed ? 'on' : 'off', day: dayId(), run: { scope, questions, input: run.input, pace } }, prev = bestOf(scope), guess = decide({ ...run, started: null }, body, prev ? { ...prev, board: null, par: 1, splits: [] } : null, S.items, now());
-    keep.set(QUEUE, [...keep.get(QUEUE, []), body]); fill(stage, h('p.boot', { role: 'status' }, 'Adding up your time…')); const got = (await flushExpress()).get(run.id) || (keep.get(QUEUE, []).some(x => x.id === run.id) ? (await flushExpress()).get(run.id) : null); if (finished) return; cleanup();
+    keep.set(QUEUE, [...keep.get(QUEUE, []), { era: era(), ...body }]); fill(stage, h('p.boot', { role: 'status' }, 'Adding up your time…')); const got = (await flushExpress()).get(run.id) || (keep.get(QUEUE, []).some(x => x.id === run.id) ? (await flushExpress()).get(run.id) : null); if (finished) return; cleanup();
     const r = got || { ...guess.result, points: null, stamps: [] }; if (!got) S.data.express = { ...S.data.express, [scope]: { tier: guess.keep.tier, final: guess.keep.final, even: guess.keep.even, runs: guess.keep.runs } };
     if (r.timed && (r.first || r.beat)) keep.set(GHOST, { ...keep.get(GHOST, {}), [scope]: { final: r.final, even: r.even, par: r.par, splits: r.splits } }); results(run, answers, r, { ghost, saved: !keep.get(QUEUE, []).some(x => x.id === run.id), prev, calm });
   }

@@ -21,7 +21,7 @@ export const linked = () => L, status = () => ({ link: L, waiting, busy: !!busy,
 const shout = () => dispatchEvent(new Event('kk-sync'));
 // Asks the connected server something. Other pages use this too.
 export const ask = async (path, body) => { if (!L) throw new Error('This app isn\'t connected to a server.'); const at = { url: L.url, cookie: L.cookie }, got = await call(at, path, body); if (L && at.cookie !== L.cookie) { L.cookie = at.cookie; await api('sync/link', { link: { cookie: at.cookie } }); } return got; };
-export async function look() { const s = await api('sync'); L = s.link; waiting = s.waiting; shout(); return s; }
+export async function look() { const s = await api('sync'); L = s.link; waiting = s.waiting; if (S.data && s.era !== undefined) S.data.era = s.era; shout(); return s; }
 // Answers still on their way go in first, or they'd be left out.
 export async function settled() { await flush(); await writing(); let q = []; try { q = JSON.parse(localStorage.getItem('kk-queue-' + (S.user?.name || '').toLowerCase())) || []; } catch {} if (q.length) throw new Error('Your last few answers aren\'t saved yet. Close Kakueki, open it again, and then try this.'); }
 
