@@ -3,11 +3,13 @@
 //! program or a phone can share it. `http::serve` puts it on a local port.
 pub mod accounts;
 mod admin;
+pub mod beat;
 pub mod course;
 pub mod db;
 mod downloads;
-mod engines;
+pub mod engines;
 pub mod fsrs;
+pub mod home;
 pub mod http;
 mod learn;
 mod study;
