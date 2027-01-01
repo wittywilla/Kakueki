@@ -1,7 +1,8 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { QUESTS, GOODS, TRIPS, yen } from '../client/quests.js';
+import { QUESTS as ALL, GOODS, TRIPS, yen } from '../client/quests.js';
 import { parseTokens, plain, hasJapanese, hasKanji } from '../client/text.js';
+const QUESTS = ALL.filter(q => q.play); // the rest have a page and tests of their own
 const pick = a => a[Math.random() * a.length | 0], shuffle = a => [...a].sort(() => Math.random() - .5);
 // Every kanji a learner sees must carry a reading.
 const read = (src, at) => { for (const t of parseTokens(src)) { assert.ok(!/[[\]=|]/.test(t.surface), `${at}: stray markup in ${t.surface}`); for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${at}: no reading for ${g.t}`); } };

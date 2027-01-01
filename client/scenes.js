@@ -22,9 +22,9 @@ const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate
 export const stampPic = (quest, key, got = true) => html('print' + (got ? '' : '.none'), stampArt(quest, key, got));
 // The animated quests' part of the stamp book. Tap a stamp to see it large, with what you did to earn it.
 export const stampTotals = () => [QUESTS.reduce((a, q) => a + Object.keys(seen(q.id)).filter(k => q.endings[k]).length, 0), QUESTS.reduce((a, q) => a + Object.keys(q.endings).length, 0)];
-const showStamp = (q, k) => { const [ja, en, , text] = q.endings[k]; sheet(en, h('div.bigstamp', stampPic(q.id, k)), h('p.stampname', { lang: 'ja' }, ja), h('p', h('strong', 'How you earned it: '), howEarned(q.id, k) + '.'), h('p.muted', text), h('a.btn.main.wide', { href: '#/play/' + q.id }, 'Play this quest')); };
+const showStamp = (q, k) => { const [ja, en, , text] = q.endings[k]; sheet(en, h('div.bigstamp', stampPic(q.id, k)), h('p.stampname', { lang: 'ja' }, ja), h('p', h('strong', 'How you earned it: '), howEarned(q.id, k) + '.'), h('p.muted', text), h('a.btn.main.wide', { href: q.page || '#/play/' + q.id }, 'Play this quest')); };
 export const stampBook = () => QUESTS.map(q => { const got = seen(q.id), keys = Object.keys(q.endings); return h('section.stampset', h('h2', q.en, ' ', h('small', `${keys.filter(k => got[k]).length} of ${keys.length}`)), h('ul.stamps', keys.map(k => h('li', got[k] ? h('button.stamp.got', { onclick: () => showStamp(q, k), 'aria-label': `${q.endings[k][1]}. ${howEarned(q.id, k)}.` }, stampPic(q.id, k), h('b', { lang: 'ja' }, q.endings[k][0]), h('span', q.endings[k][1])) : h('div.stamp', stampPic(q.id, k, false), h('span', 'Not found yet')))))); });
-export const questTiles = () => QUESTS.map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
+export const questTiles = () => QUESTS.map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: q.page || '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
 
 // Deals from a shuffled pack that's remembered on this device, so every version turns up before one comes round again.
 function deal(key, list) {
@@ -38,7 +38,8 @@ const PAY = [['cash', '現金[げんきん] で 。', 'Cash'], ['ic', 'IC カー
 const COINS = [1000, 500, 100, 50, 10, 5];
 
 export function playQuest(id, theme) {
-  const q = QUESTS.find(x => x.id === id); if (!q) return void go('#/library/quests');
+  const q = QUESTS.find(x => x.id === id); if (!q) return void go('#/library/quests'); if (q.page) return void go(q.page); // some have a page of their own
+
   const g = arena(q.en, '#/library/quests'), stop = () => ambience(null); g.off(stop);
   // Repeat trips give less help: words light up, then only the line, then nothing, and choices lose their English.
   const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6), regular = trips >= 4;
