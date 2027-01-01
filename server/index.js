@@ -21,6 +21,7 @@ import { createLessons } from './lessons.js';
 import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
 import { grade, strip } from './exam.js';
+import * as express from '../client/express-host.js';
 import { MANGA } from '../client/manga-data.js';
 import { QUESTS } from '../client/quests.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
@@ -96,7 +97,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
       journeys: Object.fromEntries(sql('SELECT * FROM journeys WHERE user=?').all(user.id).map(j => [j.id, { best: j.best, total: j.total, times: j.times }])),
-      scenes: scenesOf(user.id), courseError,
+      scenes: scenesOf(user.id), express: express.medals(bestsOf(user.id)), courseError,
       writing: Object.fromEntries(sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id).map(({ item, ...w }) => [item, w])),
       exams: sql('SELECT id,level,ts,seconds,result FROM exams WHERE user=? ORDER BY ts DESC LIMIT 50').all(user.id).map(e => { const r = JSON.parse(e.result); return { id: e.id, level: e.level, ts: e.ts, seconds: e.seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(d => !d.ok).map(d => d.id) }; }),
       examInfo: Object.fromEntries(LEVELS.map(l => [l, (content.exams[l] || []).reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
@@ -106,6 +107,16 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
+  // Express challenges: the rules are in client/express-rules.js, and what happens at the start and the finish in client/express-host.js.
+  const bestRow = r => r && { ...r, splits: JSON.parse(r.splits) }, bestsOf = u => sql('SELECT scope,tier,even,final,par,splits,board,runs,last FROM express WHERE user=? ORDER BY scope').all(u).map(bestRow), runRow = r => r && { ...r, spec: JSON.parse(r.spec), result: JSON.parse(r.result) };
+  const raceOf = (user, u = user.id) => ({
+    course: JSON.parse(user.settings).course || 1, met: id => !!sql("SELECT 1 FROM cards WHERE user=? AND item=? AND skill='recognise'").get(u, id),
+    run: id => runRow(sql('SELECT id,scope,started,spec,result FROM express_runs WHERE user=? AND id=?').get(u, id)), runs: () => sql('SELECT id,scope,started,spec,result FROM express_runs WHERE user=?').all(u).map(runRow), dropRun: r => sql('DELETE FROM express_runs WHERE user=? AND id=?').run(u, r.id),
+    putRun: r => sql('INSERT OR REPLACE INTO express_runs VALUES(?,?,?,?,?,?)').run(u, r.id, r.scope, r.started, JSON.stringify(r.spec), JSON.stringify(r.result)),
+    best: scope => bestRow(sql('SELECT scope,tier,even,final,par,splits,board,runs,last FROM express WHERE user=? AND scope=?').get(u, scope)) || null, putBest: b => sql('INSERT OR REPLACE INTO express VALUES(?,?,?,?,?,?,?,?,?,?)').run(u, b.scope, b.tier, b.even, b.final, b.par, JSON.stringify(b.splits), b.board, b.runs, b.last),
+    credit: (key, n) => credit(u, key, n) > 0, tap: day => { if (!goodDay(day)) return false; credit(u, 'tap:' + day, EARN.tap); rewards(u); return true; },
+    stamp: k => { const had = sql("SELECT 1 FROM scenes WHERE user=? AND id='express' AND ending=?").get(u, k); sql("INSERT INTO scenes VALUES(?,'express',?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last").run(u, k, Date.now()); return !had; },
+  });
   const routes = {
     'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...(process.env.KAKUEKI_DESKTOP === '1' && { desktop: true }), ...(user && { version: VERSION }) }),
     'POST /api/signup': async ({ body, res }) => {
@@ -184,7 +195,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); return { wallet: wallet(user.id), settings: set };
     }),
     'POST /api/settings': ({ user, body }) => {
-      const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean' };
+      const cur = JSON.parse(user.settings), ok = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number' };
       for (const [k, v] of Object.entries(body)) if (ok[k] === typeof v && String(v).length < 200) cur[k] = v;
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(cur), user.id); return cur;
     },
@@ -193,6 +204,14 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0));
       sql('INSERT INTO journeys VALUES(?,?,?,?,1,?) ON CONFLICT DO UPDATE SET total=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.total ELSE journeys.total END, best=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.best ELSE journeys.best END, times=times+1, last=excluded.last').run(user.id, body.id, best, total, Date.now());
       return { ok: true };
+    },
+    'POST /api/express/start': ({ user, body }) => tx(() => express.start(raceOf(user), body, content, Date.now(), Fail)),
+    'POST /api/express/finish': ({ user, body }) => { const result = tx(() => express.finish(raceOf(user), body, content, Date.now(), Fail)); return { ...result, wallet: wallet(user.id), scenes: scenesOf(user.id), express: express.medals(bestsOf(user.id)) }; },
+    // A name and a time, and only for people who have both joined.
+    'GET /api/express/board': ({ user, url }) => {
+      if (JSON.parse(user.settings).expressBoard !== true) return { joined: false, rows: [] };
+      const all = sql("SELECT u.id, u.name, e.board time FROM express e JOIN users u ON u.id=e.user WHERE e.scope=? AND e.board IS NOT NULL AND json_extract(u.settings,'$.expressBoard')=1 ORDER BY e.board, e.last, u.id").all(String(url.searchParams.get('scope'))), at = all.findIndex(r => r.id === user.id);
+      return { joined: true, rows: all.map((r, n) => ({ place: n + 1, name: r.name, time: r.time, ...(n === at && { you: true }) })).filter((r, n) => n < 10 || n === at) };
     },
     'POST /api/report': ({ user, body }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
     'GET /api/listening': () => listening.status(),
@@ -211,7 +230,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     'GET /api/export': ({ user, res }) => {
       res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"');
-      return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id) };
+      return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id) };
     },
   };
   const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/salt', 'POST /api/recover', 'POST /api/login', 'POST /api/logout']);
