@@ -20,7 +20,7 @@ export function fakeIdb() {
     t.abort = () => { if (over) throw Object.assign(new Error('finished'), { name: 'InvalidStateError' }); end(false); };
     t.objectStore = n => {
       const s = d.stores.get(n), sorted = () => [...s.rows.values()].sort((a, b) => cmp(a.k, b.k)), copy = v => structuredClone(v), write = f => { if (mode !== 'readwrite') throw Object.assign(new Error('read only'), { name: 'ReadOnlyError' }); return ask(f); }, set = (k, x) => { const was = s.rows.get(k); undo.push(() => (was ? s.rows.set(k, was) : s.rows.delete(k))); x ? s.rows.set(k, x) : s.rows.delete(k); };
-      return { get: k => ask(() => copy(s.rows.get(id(k))?.v)), getKey: k => ask(() => s.rows.get(id(k))?.k), count: () => ask(() => s.rows.size), getAll: () => ask(() => sorted().map(x => copy(x.v))), delete: k => write(() => set(id(k))), clear: () => write(() => { for (const k of [...s.rows.keys()]) set(k); }),
+      return { get: k => ask(() => copy(s.rows.get(id(k))?.v)), getKey: k => ask(() => s.rows.get(id(k))?.k), count: () => ask(() => s.rows.size), getAll: () => ask(() => sorted().map(x => copy(x.v))), getAllKeys: () => ask(() => sorted().map(x => x.k)), delete: k => write(() => set(id(k))), clear: () => write(() => { for (const k of [...s.rows.keys()]) set(k); }),
         put: (v, k) => { const c = copy(v), key = s.keyPath ? (Array.isArray(s.keyPath) ? s.keyPath.map(p => c[p]) : c[s.keyPath]) : k; return write(() => { me.fail?.('put', n, c); set(id(key), { k: key, v: c }); }); },
         index: i => { const p = s.idx[i], hit = q => sorted().filter(x => (q instanceof Range ? q.has(x.v[p]) : x.v[p] === q)).sort((a, b) => cmp(a.v[p], b.v[p])); return { getAll: q => ask(() => hit(q).map(x => copy(x.v))), count: q => ask(() => hit(q).length) }; } };
     };

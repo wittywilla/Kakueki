@@ -208,7 +208,9 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Voice** | Sound on or off, which voice, and how fast |
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
+| **Parental controls** | A PIN for anything that could lose progress or change the app. [For parents](PARENTS.md) |
 | **Help** | The tutorial, this guide, and reporting an issue |
+| **Reset or delete** | Starting again, or [deleting your account](#start-again-or-delete-your-account). Without a server, erasing everything on this device |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 | **This app** | On a phone or tablet: a copy of your progress, or which server you use |
 
@@ -274,6 +276,23 @@ Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a s
 - **Your data:** **Export my data** saves your progress as a file.
 
 Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.
+
+## Start again, or delete your account
+
+Both are in **Settings > Reset or delete**. First you see exactly what's erased and what stays, and you can save a copy of your progress. Neither can be undone.
+
+- **Reset my progress** erases what you've studied, your reviews, points, streak and stamps. You keep your account, password and settings.
+- **Delete my account** erases your account and everything in it, and signs you out everywhere.
+
+On a server, you confirm with your password. Kakueki for phones and tablets has no password, so you type a word instead. There, the second button is **Erase everything on this device**. With [parental controls](PARENTS.md) on, both need the grown-up's PIN first. Without a server, the PIN takes the place of the word.
+
+**If you share a server,** its owner chooses how each of these works. They can let you do it yourself, ask you to send them a request, or turn it off. If you've sent a request, Settings shows that it's waiting, and you can withdraw it.
+
+**If you've connected the app to a server,** your progress is in both places. **Reset my progress** starts you again in both, and on your other devices when they next sync. Deleting is one place at a time: one button deletes your account on the server, and another erases everything on this device. Use both to remove it all.
+
+**Other devices:** a reset counts for all of them. In a browser, answers they hadn't sent yet are erased too, even ones you gave offline after the reset. The full app asks you about those first.
+
+**Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them. While there is one, the owner can use it to bring your data back.
 
 ## Report a problem
 

@@ -4,16 +4,16 @@ import { h, fill, $app, api, S, sheet, toast, copyText } from './core.js';
 import { mike } from './mascot.js';
 import { passwordKey, codeKey, newCode, random, weakness, MIN } from './secret.js';
 
-const field = (id, label, attrs, help) => [h('label', { for: id }, label), h('input.type', { id, required: true, 'aria-describedby': help ? id + '-h' : null, ...attrs }), help && h('small', { id: id + '-h' }, help)], val = id => document.getElementById(id).value;
+export const field = (id, label, attrs, help) => [h('label', { for: id }, label), h('input.type', { id, required: true, 'aria-describedby': help ? id + '-h' : null, ...attrs }), help && h('small', { id: id + '-h' }, help)], val = id => document.getElementById(id).value;
 const name = () => field('nm', 'Name', { autocomplete: 'username', maxlength: 40 }), fresh = label => field('pw', label, { type: 'password', autocomplete: 'new-password', maxlength: 200 }, `${MIN} characters or more. Three or four unrelated words work well.`);
 // Working out the key is slow on purpose, which is what makes guessing a stolen one slow too.
-const form = (label, run, ...kids) => { const err = h('p.err', { role: 'alert' }), go = h('button.btn.main.wide', label); return h('form.panel.form', { onsubmit: async e => { e.preventDefault(); if (go.disabled) return; err.textContent = ''; go.disabled = true; go.textContent = 'Just a moment…'; await new Promise(r => setTimeout(r, 30)); try { await run(); } catch (x) { err.textContent = x.message; } finally { go.disabled = false; go.textContent = label; } } }, ...kids, err, go); };
-const strong = (pw, who) => { const w = weakness(pw, who); if (w) throw new Error(w); };
+export const form = (label, run, ...kids) => { const err = h('p.err', { role: 'alert' }), go = h('button.btn.main.wide', label); return h('form.panel.form', { onsubmit: async e => { e.preventDefault(); if (go.disabled) return; err.textContent = ''; go.disabled = true; go.textContent = 'Just a moment…'; await new Promise(r => setTimeout(r, 30)); try { await run(); } catch (x) { err.textContent = x.message; } finally { go.disabled = false; go.textContent = label; } } }, ...kids, err, go); };
+export const strong = (pw, who) => { const w = weakness(pw, who); if (w) throw new Error(w); };
 export const keyFor = async (who, pw) => passwordKey(pw, (await api('salt', { name: who })).salt);
-async function fresher(pw) { const salt = random(16), code = newCode(); return { code, send: { salt, key: await passwordKey(pw, salt), recovery: await codeKey(code) } }; }
+export async function fresher(pw) { const salt = random(16), code = newCode(); return { code, send: { salt, key: await passwordKey(pw, salt), recovery: await codeKey(code) } }; }
 
 // Shown once. Nobody else ever has it, the server included.
-function showCode(code, then) {
+export function showCode(code, then) {
   const text = `Kakueki recovery code: ${code}`, ok = h('input', { type: 'checkbox', id: 'rc-ok', onchange: () => { next.disabled = !ok.checked; } }), next = h('button.btn.main.wide', { disabled: true, onclick: then }, 'Continue');
   fill($app(), h('main.auth', { tabindex: -1 }, mike('happy', 120), h('h1', 'Your recovery code'), h('p', 'This lets you back in if you forget your password. Write it down or keep it in a password manager. It\'s only shown now.'), h('div.panel.form', h('p.svpass', { translate: 'no' }, code), h('div.svacts', h('button.btn', { onclick: async () => toast(await copyText(text) ? 'Copied.' : 'Couldn\'t copy it. Write it down, or save it as a file.') }, 'Copy'), h('a.btn', { download: 'kakueki-recovery-code.txt', href: 'data:text/plain;charset=utf-8,' + encodeURIComponent(text + '\n') }, 'Save as a file')), h('label.switch', ok, h('span', h('strong', 'I\'ve saved it'), h('small', 'Even the owner of this server can\'t look it up.'))), next)));
   document.querySelector('main').focus();
@@ -29,6 +29,6 @@ export function auth(st, boot, view = st.needsSetup ? 'join' : 'in') {
 }
 export function accountButtons(boot) {
   const now = () => field('cp', 'Current password', { type: 'password', autocomplete: 'current-password' }), who = h('input', { type: 'text', autocomplete: 'username', value: S.user.name, hidden: true });
-  return [h('button.btn', { onclick: () => { const close = sheet('Change password', h('div.report', h('h2', 'Change password'), h('p.muted', 'Your other devices will be signed out.'), form('Change password', async () => { const pw = val('pw'); strong(pw, S.user.name); const salt = random(16); await api('password', { key: await keyFor(S.user.name, val('cp')), salt, next: await passwordKey(pw, salt) }); close(); toast('Password changed.'); }, who, now(), fresh('New password')))); } }, 'Change password'),
-    h('button.btn', { onclick: () => { const close = sheet('New recovery code', h('div.report', h('h2', 'New recovery code'), h('p.muted', 'Your old code stops working as soon as you make a new one.'), form('Make a new code', async () => { const code = newCode(); await api('recovery-code', { key: await keyFor(S.user.name, val('cp')), recovery: await codeKey(code) }); close(); showCode(code, boot); }, who, now()))); } }, 'New recovery code')];
+  return [h('button.btn', { 'data-lock': 'account', onclick: () => { const close = sheet('Change password', h('div.report', h('h2', 'Change password'), h('p.muted', 'Your other devices will be signed out.'), form('Change password', async () => { const pw = val('pw'); strong(pw, S.user.name); const salt = random(16); await api('password', { key: await keyFor(S.user.name, val('cp')), salt, next: await passwordKey(pw, salt) }); close(); toast('Password changed.'); }, who, now(), fresh('New password')))); } }, 'Change password'),
+    h('button.btn', { 'data-lock': 'account', onclick: () => { const close = sheet('New recovery code', h('div.report', h('h2', 'New recovery code'), h('p.muted', 'Your old code stops working as soon as you make a new one.'), form('Make a new code', async () => { const code = newCode(); await api('recovery-code', { key: await keyFor(S.user.name, val('cp')), recovery: await codeKey(code) }); close(); showCode(code, boot); }, who, now()))); } }, 'New recovery code')];
 }

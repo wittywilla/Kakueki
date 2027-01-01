@@ -1,4 +1,5 @@
-import test, { after, before } from 'node:test'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto'; import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url';
+import test, { after, before } from 'node:test'; import assert from 'node:assert/strict'; import { TABLES } from '../inside/store.js';
+import { createHash } from 'node:crypto'; import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, renameSync, rmSync, statSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url';
 import { pack } from '../tools/pack.mjs'; import { createApp } from '../../server/index.js'; import { createRecordings, packVoice, voiceKey } from '../../server/recordings.js'; import { CAST } from '../../client/cast.js'; import { fakeIdb } from './idb.js';
 const DAY = 86400000, NOW = Date.parse('2027-01-10T12:00:00Z'), K = s => createHash('sha256').update(s).digest('hex'), web = globalThis.fetch, home = mkdtempSync(join(tmpdir(), 'kk-inside-')), out = join(home, 'inside'), ASKED = []; let n = 0;
 before(() => pack({ out, voice: false, log() {} })); after(() => rmSync(home, { recursive: true, force: true }));
@@ -19,13 +20,13 @@ async function server(t) {
 }
 const still = t => { t.mock.timers.enable({ apis: ['Date'], now: NOW }); t.mock.method(Math, 'random', () => .5); };
 // Lists come back in each database's own order, which nothing relies on.
-const tidy = x => { const s = a => [...a].sort((p, q) => (JSON.stringify(p) < JSON.stringify(q) ? -1 : 1)), o = { ...x }; for (const k of ['cards', 'reviews', 'writing', 'journeys', 'exams', 'express']) if (Array.isArray(o[k])) o[k] = s(o[k].map(r => (Array.isArray(r) ? r : Object.fromEntries(Object.entries(r).sort())))); return o; };
+const tidy = x => { const s = a => [...a].sort((p, q) => (JSON.stringify(p) < JSON.stringify(q) ? -1 : 1)), o = { ...x }; for (const k of ['cards', 'reviews', 'writing', 'journeys', 'exams', 'express', 'wallet']) if (Array.isArray(o[k])) o[k] = s(o[k].map(r => (Array.isArray(r) ? r : Object.fromEntries(Object.entries(r).sort())))); return o; };
 const day = NOW => new Date(NOW).toISOString().slice(0, 10);
 
 test('the same requests get the same answers from the server and from the device', async t => {
   still(t); const a = await server(t), b = await open(), c = a.app.content, ids = c.items.map(i => i.id), words = c.items.filter(i => i.kind === 'vocab').map(i => i.id), kana = c.items.filter(i => i.kind === 'kana').map(i => i.id), today = day(NOW), rev = (id, item, rating, ts, skill = 'recognise') => ({ id, item, rating, ts, skill, source: 'lesson' });
   let steps = 0; const both = async (m, p, body) => { const copy = body && JSON.stringify(body), [x, y] = [await a.call(m, p, copy && JSON.parse(copy)), await b.call(m, p, copy && JSON.parse(copy))]; steps++; if (y.body.inside) delete y.body.inside; const w = `${m} ${p} ${copy?.slice(0, 120) || ''}`; assert.equal(y.status, x.status, w); assert.deepEqual(tidy(y.body), tidy(x.body), w); return y; };
-  const same = async () => { const [x, y] = [(await a.get('/api/state')).body, (await b.get('/api/state')).body]; assert.deepEqual(y.user, { name: '', owner: false, desktop: false, inside: true }); delete x.user; delete y.user; assert.deepEqual(tidy(y), tidy(x)); return y; };
+  const same = async () => { const [x, y] = [(await a.get('/api/state')).body, (await b.get('/api/state')).body]; assert.deepEqual(y.user, { name: '', owner: false, desktop: false, inside: true }); delete x.user; delete y.user; delete x.era; delete y.era; assert.deepEqual(tidy(y), tidy(x)); return y; };
   assert.deepEqual((await b.get('/api/content')).body, (await a.get('/api/content')).body); await same();
   // Answers: old ones, retried ones, two in one go, out of order, from the future, and nonsense.
   await both('POST', '/api/reviews', { reviews: [rev('a', words[0], 3, NOW - 40 * DAY), rev('b', words[0], 4, NOW - 20 * DAY), rev('a', words[0], 1, NOW), rev('c', words[1], 1, NOW - 3 * DAY), rev('d', words[1], 2, NOW - DAY)], day: today, zone: -60 });
@@ -53,8 +54,8 @@ test('the same requests get the same answers from the server and from the device
   for (const x of [{}, { id: 5 }, { id: 'no such' }, { id: 'gone' }, { id: 'gone', run: { scope: 'toString/0' } }]) await race('finish', x); await both('GET', '/api/express/board?scope=' + stops[0].id + '/0'); await same();
   for (const set of ['hiragana', 'katakana', 'N5', 'N1']) await both('GET', `/strokes/${set}.json`);
   for (const [m, p] of [['GET', '/api/nothing'], ['GET', '/api/reviews'], ['GET', '/api/constructor']]) await both(m, p); await both('POST', '/api/state', {});
-  // The exported file is the server's, and what only this app needs.
-  const x = (await a.get('/api/export')).body, { app, format, version, wallet, ...y } = (await b.get('/api/export')).body; assert.equal(app, 'Kakueki'); assert.ok(format && version && wallet.length); assert.deepEqual(tidy(y), tidy(x)); assert.ok(steps > 70, steps + ' requests');
+  // Both export the same file.
+  const x = (await a.get('/api/export')).body, y = (await b.get('/api/export')).body; assert.equal(y.app, 'Kakueki'); assert.ok(y.format && y.version && y.wallet.length); assert.deepEqual(tidy(y), tidy(x)); assert.ok(steps > 70, steps + ' requests');
 });
 test('a streak of study days earns the same gifts', async t => {
   still(t); const a = await server(t), b = await open(); for (let i = 0; i < 31; i++) { t.mock.timers.setTime(NOW + i * DAY); const d = { day: day(NOW + i * DAY) }; assert.deepEqual((await b.post('/api/tap', d)).body, (await a.post('/api/tap', d)).body); }
@@ -97,9 +98,22 @@ test('a damaged or unrelated file is refused, and changes nothing', async t => {
   for (const file of broken) for (const check of [true, false]) { const r = await b.post('/api/restore', { file, check }); assert.equal(r.status, 400, file.slice(0, 200)); assert.match(r.body.error, /damaged/); }
   for (const file of ['', 'hello', '{}', '[]', 'null', '{"app":"Other","cards":[]}', undefined]) assert.match((await b.post('/api/restore', { file })).body.error, /isn't a file from/); assert.match((await b.post('/api/restore', { file: bad(c => { c.format = 2; }) })).body.error, /newer version/); assert.deepEqual((await b.get('/api/state')).body, was);
 });
-test('a file from a server works too, with its points worked out again', async t => {
+test('a file from a server works too, and from an older one its points are worked out again', async t => {
   still(t); const a = await server(t), b = await open(), w = a.app.content.items.filter(i => i.kind === 'vocab').map(i => i.id); await a.post('/api/reviews', { reviews: w.slice(0, 25).map((item, i) => ({ id: 'r' + i, item, skill: 'recognise', rating: 3, ts: NOW - i })), day: day(NOW), zone: new Date(NOW).getTimezoneOffset() }); await a.post('/api/scenes', { id: a.app.content.spoken.talks[0].id, ending: 'done', day: day(NOW) }); await a.post('/api/settings', { theme: 'light' });
-  const file = JSON.stringify((await a.get('/api/export')).body); assert.equal((await b.post('/api/restore', { file, check: true })).body.server, true); await b.post('/api/restore', { file }); const [x, y] = [(await a.get('/api/state')).body, (await b.get('/api/state')).body]; delete x.user; delete y.user; assert.deepEqual(tidy(y), tidy(x));
+  const { app, format, version, wallet, ...older } = (await a.get('/api/export')).body; assert.ok(wallet.length);
+  for (const [f, server] of [[{ app, format, version, wallet, ...older }, false], [older, true]]) { const file = JSON.stringify(f); assert.equal((await b.post('/api/restore', { file, check: true })).body.server, server); await b.post('/api/restore', { file }); } const [x, y] = [(await a.get('/api/state')).body, (await b.get('/api/state')).body]; delete x.user; delete y.user; delete x.era; delete y.era; assert.deepEqual(tidy(y), tidy(x));
+});
+test('progress from a server is added to the device by the server\'s own rules, once, with a backup', async t => {
+  still(t); const a = await server(t), b = await open(), c = a.app.content, w = c.items.filter(i => i.kind === 'vocab').map(i => i.id), sent = (tag, ids, ts) => ({ reviews: ids.map((item, i) => ({ id: tag + i, item, skill: 'recognise', rating: 3, ts: ts - i })), day: day(NOW), zone: 0 }), id = 'device-try-1';
+  // Something to add, studied somewhere else.
+  await b.get('/api/state'); const x = await open(); await x.post('/api/reviews', sent('x', w.slice(5, 40), NOW)); await x.post('/api/buy', { id: 'bow' }); await x.post('/api/settings', { level: 'N3' }); await x.post('/api/scenes', { id: c.spoken.talks[0].id, ending: 'done' }); const file = JSON.stringify((await x.get('/api/export')).body);
+  for (const s of [a, b]) { await s.post('/api/reviews', sent('m', w.slice(0, 10), NOW - 5 * DAY)); await s.post('/api/settings', { theme: 'dark' }); } const before = (await b.get('/api/export')).body, sides = async () => { const r = []; for (const s of [a, b]) { const { user, era, ...z } = (await s.get('/api/state')).body; r.push(tidy(z)); } return r; };
+  for (const body of [{ id, how: 'combine', file: file.slice(0, -5) }, { id: '!', how: 'combine', file }, { id, how: 'add', file }]) assert.equal((await b.post('/api/join', body)).status, 400); assert.deepEqual(tidy((await b.get('/api/export')).body), tidy(before), 'a bad file changes nothing');
+  // A full disk half-way leaves everything as it was.
+  t.mock.method(console, 'error', () => {}); let puts = 0; b.idb.fail = () => { if (++puts > 20) throw Object.assign(new Error('full'), { name: 'QuotaExceededError' }); }; assert.equal((await b.post('/api/join', { id, how: 'combine', file })).status, 500); b.idb.fail = null; assert.deepEqual(tidy((await b.get('/api/export')).body), tidy(before));
+  const r = []; for (const s of [a, b]) r.push((await s.post('/api/join', { id, how: 'combine', file })).body); delete r[0].copy; assert.deepEqual(r[1], r[0]); let [p, q] = await sides(); assert.deepEqual(q, p); assert.equal(q.cards.length, 40); assert.equal(q.settings.level, 'N3'); assert.ok(q.wallet.owned.includes('bow'));
+  for (const s of [a, b]) { assert.equal((await s.post('/api/join', { id, how: 'combine', file })).body.again, true); await s.post('/api/join', { id: 'device-try-2', how: 'combine', file }); } assert.deepEqual(await sides(), [p, q], 'nothing is counted twice');
+  const kept = (await b.get('/api/join')).body.kept; assert.equal(kept.length, 2); const back = (await b.get('/api/join/kept?id=' + id)).body; assert.deepEqual(tidy(back), tidy(before)); for (const s of [a, b]) await s.post('/api/join', { id: 'device-try-3', how: 'replace', file: JSON.stringify(back), key: K('k') }); [p, q] = await sides(); assert.deepEqual(q, p); assert.deepEqual(q.cards, tidy(before).cards); assert.equal((await b.get('/api/join/kept?id=nope')).status, 404);
 });
 test('each line comes out of the voice file by voice, and only that part is read', async t => {
   const src = join(home, 'voice'), clips = join(home, 'clips'), LINES = [['猫です', 'n'], ['猫です', 'B'], ['猫です', 'T'], ["箸が|ハ'シガ", 'n'], ['はい', 'G'], ...Array.from({ length: 300 }, (_, i) => ['文' + i, 'n'])], keys = LINES.map(([x, who]) => { const k = voiceKey(x, who); mkdirSync(join(clips, k[0]), { recursive: true }); writeFileSync(join(clips, k[0], k + '.mp3'), `${who}:${x}`); return k; }); mkdirSync(src);
@@ -115,3 +129,27 @@ test('the bundle is complete, lists itself, and leaves out what only a server ne
   for (const f of js.filter(f => f.startsWith('local/'))) { assert.ok(!/from 'node:/.test(text(f)), f); for (const [, to] of text(f).matchAll(/from '(\.[^']+)'/g)) assert.ok(existsSync(join(out, f, '..', to)), `${f} needs ${to}`); } for (const f of ['fsrs.js', 'progress.js', 'exam.js']) assert.equal(text('local/server/' + f), readFileSync(new URL('../../server/' + f, import.meta.url), 'utf8'));
 });
 test('a wrong voice file stops the build, and the last good bundle stays', async () => { const f = join(home, 'wrong.bin'); writeFileSync(f, 'no'); await assert.rejects(pack({ out, voicePath: f, log() {} }), /isn't the file/); assert.ok(existsSync(join(out, 'index.html'))); });
+
+test('resetting and erasing on the device leave nothing behind, and nothing comes back', async t => {
+  still(t); const b = await open(), a = await server(t), item = a.app.content.items[0].id, rev = id => ({ reviews: [{ id, item, skill: 'recognise', rating: 3, ts: NOW + DAY }], day: day(NOW), zone: 0 }), state = async () => (await b.get('/api/state')).body, erase = (what, sure = true) => b.post('/api/erase', { what, sure });
+  await b.post('/api/settings', { theme: 'dark', line: 'N3' }); await b.post('/api/reviews', rev('one')); const file = JSON.stringify((await b.get('/api/export')).body); await b.post('/api/join', { id: 'bring-it-back', how: 'combine', file }); assert.equal((await b.get('/api/join')).body.kept.length, 1);
+  const see = (await b.get('/api/erase')).body; assert.deepEqual([see.has.words, see.has.answers, see.has.days, see.delete.mode], [1, 1, 1, 'self']); assert.equal((await erase('reset', 'yes')).status, 400); assert.equal((await erase('toString')).status, 400); assert.equal((await state()).cards.length, 1);
+  const was = (await state()).era, r = await erase('reset'); assert.ok(r.body.done && r.body.era !== was); let s = await state(); assert.deepEqual([s.cards, s.reviews, s.wallet.points, s.settings.theme, s.settings.line], [[], [], 0, 'dark', undefined]); assert.deepEqual((await b.get('/api/join')).body.kept, []);
+  const late = await b.post('/api/reviews', { ...rev('late'), era: was }); assert.deepEqual([late.status, late.body.reset], [409, true]); assert.equal((await b.post('/api/reviews', { ...rev('new'), era: s.era })).status, 200); assert.equal((await state()).cards.length, 1);
+  await erase('delete'); s = await state(); assert.deepEqual([s.cards, Object.keys(s.settings)], [[], ['course']]); s = (await (await open(b.idb)).get('/api/state')).body; assert.equal(s.cards.length, 0, 'still gone after a restart');
+});
+test('with parental controls, erasing on the device needs the PIN, and a reset leaves them alone', async t => {
+  still(t); const b = await open(), P = 'a'.repeat(64), erase = what => b.post('/api/erase', { what, sure: true }), era = async () => (await b.get('/api/state')).body.era;
+  await b.post('/api/tap', { day: day(NOW) }); const was = await era(); assert.equal((await b.post('/api/controls/on', { salt: 'b'.repeat(32), key: P, recovery: 'c'.repeat(64), locks: [], most: null })).status, 200); await b.post('/api/controls/close', {});
+  for (const what of ['reset', 'delete']) { const r = await erase(what); assert.deepEqual([r.status, r.body.need, r.body.lock], [423, 'pin', what]); } assert.equal(await era(), was, 'nothing was erased');
+  await b.post('/api/controls/open', { key: P }); assert.equal((await erase('reset')).status, 200); assert.notEqual(await era(), was); assert.equal((await b.get('/api/controls')).body.on, true);
+  assert.equal((await b.post('/api/controls/close', { era: was })).status, 200, 'the PIN works whatever the page last heard'); assert.equal((await erase('delete')).status, 423); await b.post('/api/controls/open', { key: P }); assert.equal((await erase('delete')).status, 200); assert.equal((await b.get('/api/controls')).body.on, false, 'a fresh start has none');
+});
+test('everything kept on the device is emptied, whatever is added later', async t => {
+  still(t); const b = await open(), ask = r => new Promise((yes, no) => { r.onsuccess = () => yes(r.result); r.onerror = () => no(r.error); }), d = await ask(b.idb.open('kakueki-inside')), stores = ['about', ...TABLES], known = ['rev', 'settings', 'course', 'era', 'kept', 'controls'], about = k => ask(d.transaction('about').objectStore('about').get(k));
+  for (const what of ['reset', 'delete']) {
+    await b.post('/api/sync/link', { link: { url: 'http://192.168.1.9:4649/', copy: 'x.y', since: 0, auto: false } }); await b.post('/api/sync/line', { key: 'a|b|', data: { type: 'audio/wav', data: '' } }); await b.post('/api/tap', { day: day(NOW) }); assert.ok(await ask(d.transaction('wallet').objectStore('wallet').count())); await b.post('/api/erase', { what, sure: true });
+    assert.ok(!(await about('link')), 'not connected any more, or the server\'s copy would come straight back'); for (const s of stores.filter(s => s !== 'about')) assert.equal(await ask(d.transaction(s).objectStore(s).count()), 0, `${what}: ${s}`);
+    assert.deepEqual((await ask(d.transaction('about').objectStore('about').getAllKeys())).filter(k => !known.includes(k)), [], 'something new in "about": say in server/ERASING.md what erasing does to it, then add it here'); assert.ok(!(await ask(d.transaction('about').objectStore('about').get('kept')))?.length);
+  }
+});
