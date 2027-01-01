@@ -1,0 +1,4 @@
+// What words in the "life in Japan" side quests mean when the course doesn't teach them. quest-words.js looks here too.
+export const LIFE_WORDS = {
+  "戻ります": "comes back, goes back (from 戻る)", "渇きました": "got dry, got thirsty (from 渇く)", "改札": "ticket gates", "返したい": "want to give back (from 返す)", "残高": "balance, the money left", "かかります": "costs, takes (from かかる)", "ロッカー": "locker", "押して": "pressing (from 押す)", "記名": "with your name on it", "無記名": "with no name on it", "移ります": "moves over (from 移る)", "切れました": "ran out (from 切れる)", "窓口": "counter, service window", "見せて": "showing (from 見せる)", "調べて": "checking, looking up (from 調べる)", "みます": "try doing (from みる)", "ありました": "there it was (from ある)", "横浜": "Yokohama", "払い戻し": "refund", "出場": "leaving (through the gates)", "入場": "entering (through the gates)", "チャージ": "topping up",
+};

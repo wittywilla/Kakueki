@@ -59,3 +59,14 @@
 一日三回|いちにちさんかい|一日に三度|Three times a day|on a sign|It's usually followed by 一回二錠: two tablets each time.
 アレルギーがあります|あれるぎーがあります|食べられない物があります|I've got an allergy|you say|Start with what you're allergic to: 卵アレルギーがあります.
 お大事に|おだいじに|早く元気になってください|Get well soon|staff say|They'll say this as you leave. A nod or ありがとうございます is all you need.
+# IC cards|アイシーカード|ai shii kaado
+カードを一枚ください|かーどをいちまいください|カードを買いたいです|One card, please|you say|Machines sell them too, and most have an English button.
+預り金|あずかりきん|カードを返すと戻るお金|Deposit|on a sign|It's usually 500 yen. You get it back when you hand in the card.
+残高が足りません|ざんだかがたりません|カードのお金が足りません|There isn't enough on the card|announcement|残高 is what's left on the card. Top up, then tap again.
+入金|にゅうきん|カードにお金を入れること|Topping up|on a sign|Some machines say チャージ. It means the same.
+ICカード専用|あいしーかーどせんよう|カードだけ使えます|IC cards only|on a sign|Paper tickets won't go in here. Use the gate next to it.
+ICカードは使えますか|あいしーかーどはつかえますか|カードで払えますか|Can I use an IC card?|you say|Ask before you get on a country bus, because not every area takes them.
+カードをなくしました|かーどをなくしました|カードがありません|I've lost my card|you say|Say it soon. A card with your name on it can be stopped and replaced.
+無記名|むきめい|名前が書いてない|No name on it|on a sign|記名 is the kind with your name. A 無記名 card can't be replaced if you lose it.
+払い戻し|はらいもどし|お金を返すこと|Refund|on a sign|You get the deposit and the balance, usually less a small fee.
+使用中|しようちゅう|今、使っています|In use|on a sign|On lockers and toilets. A free one says 空き.

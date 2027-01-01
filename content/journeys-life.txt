@@ -1,0 +1,44 @@
+// Reading for the "life in Japan" topics: notices, letters and contracts, from N3 to N1. The format is at the top of journeys.txt.
+// Rules and amounts are typical ones. docs/LIFE.md says where they come from and when they were checked.
+@ lf-card-n3 | story | IC カードの お知らせ | あいしーかーどの おしらせ | A notice about IC cards | 3 | A poster by the ticket gates | lf-card-n1
+:start
+> 駅[えき] の 改札[かいさつ]=:ticket gates の 横[よこ] に 、 新[あたら]しい ポスター が 貼[は]って=貼る ありました=ある 。|There was a new poster up beside the ticket gates.
+ポスター> IC カード を ご利用[りよう] の お客様[きゃくさま] へ 。|To customers using IC cards.
+ポスター> 乗[の]る=乗る 時[とき] と 降[お]りる=降りる 時[とき] に 、 必[かなら]ず カード を タッチ して ください 。|Please be sure to tap your card both when you get on and when you get off.
+ポスター> タッチ を 忘[わす]れる=忘れる と 、 次[つぎ] に 乗[の]る=乗る 時[とき] に カード が 使[つか]えない=:can't be used こと が あります=ある 。|If you forget, your card may not work the next time you travel.
+ポスター> その 場合[ばあい] は 、 駅員[えきいん] に お申[もう]し出[で]=:telling (us), very polite ください 。|If that happens, please tell a member of staff.
+? Yesterday, Ren walked straight out of a small station with no gates. What might happen today?
+* 改札[かいさつ]=:ticket gates が 閉[し]まる=閉まる かもしれない 。|The gate might close.|closed|good|The card still counts as being inside the station.
+* カード の お金[かね] が 全部[ぜんぶ] なくなる=無くなる 。|All the money on the card will be gone.|closed|oops|The poster only says the card might not work next time.
+:closed
+> 次[つぎ] の 朝[あさ] 、 レン=:Ren (a name) が カード を タッチ する と 、 改札[かいさつ]=:ticket gates が 閉[し]まりました=閉まる 。|The next morning, Ren tapped the card, and the gate closed.
+レン> すみません 。 昨日[きのう] 、 降[お]りる=降りる 時[とき] に タッチ する の を 忘[わす]れた=忘れる みたい です 。|Excuse me. I think I forgot to tap when I got off yesterday.
+駅員> わかりました=分かる 。 どこ から どこ まで 乗[の]りました=乗る か 。|I see. Where did you travel from, and to?
+? What does the member of staff need to know?
+* どの 駅[えき] で 乗[の]って=乗る 、 どの 駅[えき] で 降[お]りた=降りる か 。|Where Ren got on, and where they got off.|end|good|どこからどこまで asks for both ends of the trip.
+* カード を いつ 買[か]った=買う か 。|When Ren bought the card.|end|oops|They asked どこ, where, not いつ, when.
+:end
+駅員> はい 、 直[なお]しました=直す 。 どうぞ 、 お気[き]をつけて=:take care (polite) 。|There, it's fixed. Take care.
+> レン=:Ren (a name) は 、 それから 駅[えき] を 出[で]る=出る 前[まえ] に 、 いつも 機械[きかい] を 探[さが]す=探す よう に なりました 。|From then on, Ren always looked for the reader before leaving a station.
+@ lf-card-n1 | story | 利用規約を 読む | りようきやくを よむ | Reading the small print | 5 | The card's terms of use | 
+:start
+> カード を 申[もう]し込[こ]む=申し込む 前[まえ] に 、 アオイ=:Aoi (a name) は 珍[めずら]しく 利用[りよう] 規約[きやく]=:terms of use を 最後[さいご] まで 読[よ]んで=読む みる こと に した 。|Before applying for the card, Aoi decided, for once, to read the terms of use right to the end.
+規約> 第[だい]三[さん]条[じょう]=:Article 3 　 カード の 所有権[しょゆうけん]=:ownership は 当社[とうしゃ]=:this company に 帰属[きぞく]=:to belong to し 、 利用者[りようしゃ] に 貸与[たいよ]=:to lend する もの と する 。|Article 3. Ownership of the card belongs to this company, and the card is lent to the user.
+? Who owns the card?
+* 会社[かいしゃ]|The company|lost|good|貸与する is to lend. That's why there's a deposit, and why you hand the card back.
+* アオイ=:Aoi (a name)|Aoi|lost|oops|所有権 is ownership, and 当社に帰属し says it stays with the company.
+:lost
+規約> 第[だい]九[きゅう]条[じょう]=:Article 9 　 無記名[むきめい]=:with no name on it の カード を 紛失[ふんしつ]=:to lose した 場合[ばあい] 、 当社[とうしゃ]=:this company は 再発行[さいはっこう]=:reissuing の 責[せ]め=:responsibility を 負[お]わない=:doesn't take on 。|Article 9. If a card with no name on it is lost, this company accepts no responsibility for reissuing it.
+規約> ただし 、 記名[きめい]=:with your name on it の カード に ついて は 、 所定[しょてい]=:set, prescribed の 手続[てつづ]き を 経[へ]た=:having gone through うえ で 再発行[さいはっこう]=:reissuing する 。|However, a card with a name on it will be reissued once the set procedure has been completed.
+? Aoi wants to be able to replace the card. Which kind should they get?
+* 記名[きめい]=:with your name on it の カード|One with a name on it|expire|good|ただし introduces the exception, and in a contract the exception is often the part you need.
+* 無記名[むきめい]=:with no name on it の カード|One with no name on it|expire|oops|責めを負わない means they won't take responsibility, so that one can't be replaced.
+:expire
+規約> 第[だい]十二[じゅうに]条[じょう]=:Article 12 　 最後[さいご] の 利用[りよう] から 十年間[じゅうねんかん] 取扱[とりあつか]い=:use, handling が ない 場合[ばあい] 、 カード は その 効力[こうりょく]=:validity を 失[うしな]う=:to lose こと が ある 。|Article 12. If a card isn't used for ten years after its last use, it may cease to be valid.
+アオイ> 十年[じゅうねん] か 。 引[ひ]き出[だ]し の 奥[おく] の 、 あの カード … 。|Ten years. That card at the back of my drawer...
+? What is Aoi worried about?
+* 昔[むかし] の カード が 、 もう 使[つか]えない=:can't be used かもしれない こと|That an old card may no longer work|end|good|効力を失う is how contracts say something stops being valid.
+* カード の 色[いろ] が 変[か]わる=変わる こと|That the card will change colour|end|oops|効力 is validity. It's nothing to do with how the card looks.
+:end
+> 引[ひ]き出[だ]し から 出[で]て=出る きた の は 、 九年[きゅうねん] 前[まえ] の カード だった 。 残高[ざんだか]=:balance は 六十円[ろくじゅうえん] 。|What came out of the drawer was a card last used nine years ago. The balance was sixty yen.
+アオイ> … 間[ま]に合[あ]った=間に合う 。|...Just in time.

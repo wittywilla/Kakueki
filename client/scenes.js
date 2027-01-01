@@ -10,11 +10,12 @@ import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
 import { wordHelp } from './quest-words.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { sfx, ambience, effectsOn, setEffects } from './sound.js';
+import { lifeTools } from './life-tools.js';
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : ms));
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
-const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
+const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone', 係の人: 'Attendant' };
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 
@@ -237,6 +238,7 @@ export function playQuest(id, theme) {
       fill(panel, h('p.cue', `Platform ${got.track}, the ${got.time}.`), h('p.sentence', J(`${got.track}番線[ばんせん]=:platform number で 待[ま]ちます=待つ 。`))); voice(`${got.track}番線で待ちます。`); await next(); return live(got.track);
     },
   };
+  Object.assign(s, lifeTools(s, { panel, g, J, tell, react, judge, next, live, mood, sfx, wait, show: Object.assign(name => show(name), { npc: k => { view.npc = k; } }), english: () => en, count: { asked: () => asked++, right: () => right++ }, talk: w => { set.dataset.talk = w; }, hear: (ja, who) => { talking(who); voice(plain(ja), { role: ROLE[who] }); }, speaker: (ja, who) => sayBtn(plain(ja), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[who] })) }));
   const fly = (from, to, k) => { if (calm() || !from?.animate) return; const a = from.getBoundingClientRect(), b = to.getBoundingClientRect(), el = html('flying', icon(k)); el.style.cssText = `left:${a.left + a.width / 2 - 24}px;top:${a.top + 8}px`; document.body.append(el); el.animate([{ transform: 'none' }, { transform: `translate(${(b.left - a.left) / 2}px,${(b.top - a.top) / 2 - 60}px) scale(1.15)`, offset: .45 }, { transform: `translate(${b.left + b.width / 2 - a.left - a.width / 2}px,${b.top - a.top}px) scale(.5)` }], { duration: 460, easing: 'ease-in' }).onfinish = () => el.remove(); };
   const fxBtn = h('button.btn.quiet', { 'aria-pressed': String(effectsOn()), onclick: e => { if (muted()) return toast('Sound is off for the whole app. You can turn it on in Settings.'); const on = !effectsOn(); setEffects(on); e.currentTarget.setAttribute('aria-pressed', String(on)); if (on) { sfx('tap'); toast('Sound effects on.'); } else toast('Sound effects off.'); } }, 'Effects');
   const enBtn = h('button.btn.quiet', { 'aria-pressed': 'false', onclick: e => { en = !en; e.currentTarget.setAttribute('aria-pressed', String(en)); panel.querySelectorAll('.tr:not(.keep)').forEach(x => { x.hidden = !en || (panel.dataset.hide === '1'); }); } }, 'English');

@@ -66,7 +66,7 @@ function tilt(area, c) {
   return c;
 }
 // Lets the card be picked up and held to the reader. It scans the moment it touches, like the real thing, and has to come away before it can scan again.
-function draggable(c, reader, hit) {
+export function draggable(c, reader, hit) {
   let from = null, moved = false, on = false; c.classList.add('drag');
   c.addEventListener('pointerdown', e => { if (e.button) return; from = [e.clientX, e.clientY]; moved = false; c.setPointerCapture(e.pointerId); });
   c.addEventListener('pointermove', e => {
@@ -157,7 +157,7 @@ export function cardPage() {
   const cal = () => calendar(view, step => { view = new Date(view.getFullYear(), view.getMonth() + step, 1); const old = page.querySelector('.calhead').parentNode, fresh = cal(); old.replaceWith(fresh); const b = fresh.querySelector(`[data-step="${step}"]`); (b.disabled ? fresh.querySelector('.calnav:not(:disabled)') : b)?.focus({ preventScroll: true }); });
   function render() {
     const n = streak(), [box, ...below] = gate();
-    page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points never expire, and you don\'t lose anything for taking a day off.'))),
+    page.replaceChildren(h('h1', 'IC card'), h('div.cardrow', box, h('div.cardside', below, goalRing(false), h('ul.earn', [[EARN.answer, 'Every answer, right or wrong'], [EARN.journey, 'A new story or side quest'], [EARN.ending, 'A new ending in an animated quest'], [EARN.exam, 'A JLPT practice test']].map(([p, t]) => h('li', h('b', `+${p}`), h('span', t)))), h('p.muted', 'Points never expire, and you don\'t lose anything for taking a day off.'), h('a.btn.wide', { href: '#/play/l-tap' }, 'New to IC cards? See how one works'))),
       h('section.panel', h('h2', `${days(n)} of study`), h('p.muted', 'This number only ever goes up. If you take a break, that\'s just a transfer (', h('span', { lang: 'ja' }, h('ruby', '乗', h('rt', 'の')), 'り', h('ruby', '換', h('rt', 'か')), 'え'), '), and we\'ll be here when you get back.'), giftLine()),
       cal(), shelf('design', 'Card designs'), shelf('hat', "Mike's wardrobe"));
   }

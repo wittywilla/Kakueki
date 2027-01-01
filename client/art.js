@@ -1,4 +1,5 @@
 // Flat drawings for the animated side quests. All original.
+import { lifeFrames } from './life-art.js';
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`;
 const c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`;
 const e = (x, y, a, b, f, more = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${more}/>`;
@@ -139,6 +140,7 @@ export const FRAMES = {
   'train-in': o => r(0, 0, 400, 240, '#EFEBE1') + `<svg x="24" y="34" width="352" height="98" viewBox="24 34 352 98">${sky(o.weather, 140)}<g class="scroll">${strip(0) + strip(1)}</g></svg>` + [24, 200].map(x => r(x, 34, 176, 98, 'none', 8, 'stroke="#B9C0C2" stroke-width="7"')).join('') + ln('M0 20h400', '#B9C0C2', 5) + [50, 110, 170, 230, 290, 350].map(x => `<g class="strap" style="transform-origin:${x}px 20px">${ln(`M${x} 20v14`, '#8F9AA0', 2) + c(x, 41, 7, 'none', 'stroke="#fff" stroke-width="3.5"')}</g>`).join('') + (o.rack ? ln('M236 30h62M240 30v-8M294 30v-8', '#8F9AA0', 3) + r(250, 8, 34, 20, '#C4402F', 4) + ln('M260 8q7-8 14 0', '#8A2A1F', 3) : '') + r(0, 140, 400, 44, '#4E8A72', 6) + r(0, 180, 400, 22, '#3D6F5B') + r(0, 202, 400, 38, '#B9B3A6') + (o.who ? animal(o.who, 268, 134, .95, 'npc') : ''),
   'station-arrive': o => platformBase(o) + r(0, 158, 400, 14, '#6E6A66') + `<g class="leaving">${train(o.dest, o.kind)}</g>` + edge + r(118, 84, 164, 48, '#FFFFFF', 4, 'stroke="#28405E" stroke-width="2"') + r(118, 116, 164, 8, '#3E8E5A') + t(200, 108, o.stop || o.dest || '', '#1D2B33', 20) + r(196, 132, 8, 46, '#6B7C88'),
 };
+Object.assign(FRAMES, lifeFrames({ r, c, e, p, ln, t, room, sky, town, BACK, cap, plant, animal }));
 // The part of each picture that has to stay in view, as [top, height]. It always fits, whatever the shape of the screen, and the scenery runs on past the edges to fill the rest.
 const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
 const wider = svg => svg.replace(/<rect x="0" y="(-?[\d.]+)" width="400" height="([\d.]+)"/g, (_, y, h) => { const top = +y <= 0 ? -300 : +y, end = +y + +h >= 240 ? 540 : +y + +h; return `<rect x="-1500" y="${top}" width="3400" height="${end - top}"`; }).replace(/d="M0 ([\d.]+)h400/g, 'd="M-1500 $1h3400');
