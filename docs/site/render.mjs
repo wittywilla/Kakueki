@@ -15,7 +15,7 @@ const halt = (at, why) => { throw new Error(`${at.file}:${at.n}: ${why}`); };
 
 // How big a picture is, so the page doesn't jump as it loads.
 export function measure(b, name) {
-  if (name.endsWith('.svg')) { const m = /viewBox="0 0 ([\d.]+) ([\d.]+)"/.exec(b.toString('utf8', 0, 600)); return m && [+m[1], +m[2]]; }
+  if (name.endsWith('.svg')) { const m = /viewBox="[-\d.]+ [-\d.]+ ([\d.]+) ([\d.]+)"/.exec(b.toString('utf8', 0, 600)); return m && [+m[1], +m[2]]; }
   if (b.toString('latin1', 8, 12) !== 'WEBP') return null; const kind = b.toString('latin1', 12, 16);
   if (kind === 'VP8X') return [b.readUIntLE(24, 3) + 1, b.readUIntLE(27, 3) + 1]; if (kind === 'VP8 ') return [b.readUInt16LE(26) & 16383, b.readUInt16LE(28) & 16383];
   const n = b.readUInt32LE(21); return [(n & 16383) + 1, ((n >> 14) & 16383) + 1];

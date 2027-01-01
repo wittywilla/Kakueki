@@ -159,7 +159,7 @@ Kakueki can also check **each sound** and show you which one to fix, such as a �
 
 ## Writing
 
-<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana う, showing where the first stroke goes">
+<img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana あ, showing where the first stroke goes">
 
 Open **Games > Writing practice**. Draw each stroke with a finger, a pen or a mouse. At first Mike shows you where to go, and that help fades as you improve. Each stroke has to be in the right place as well as the right shape. If one keeps going wrong, Kakueki shows it again with its direction, then gives you a few extra goes at that character.
 

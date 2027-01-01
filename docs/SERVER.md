@@ -48,6 +48,15 @@ Looking around is free. Before you change anything, Kakueki asks for your passwo
 
 **To find something,** press **Search**, or use Command K on a Mac, Ctrl K elsewhere, or `/`. Type what you're after, such as "phone" or "password".
 
+### Choose how it looks
+
+There are two looks. Everything works the same in both.
+
+- **Station office** is what you start with. It has Mike, his office and the line outside, in bright colours.
+- **Tidy desk** is calm and compact, with more on the screen at once.
+
+To switch, open **Settings** on the server page and find **How these pages look**. Your choice is kept with your account, so it's the same on all your devices, and only you see it. Light or dark follows your choice in the learning app.
+
 ## Lessons
 
 You can make lessons of your own, and change the ones that come with Kakueki.
@@ -163,7 +172,7 @@ Did someone lose progress, or did you remove them by mistake? You can bring back
 2. Choose **Choose a person**, then pick them.
 3. Read what will change, and confirm.
 
-If they still have an account, you can also start from **People**: press **Manage** beside their name, then **Put it back**, and choose the backup.
+If they still have an account, you can also start from **People**: press **Manage** beside their name, then **Put it back**, and choose the backup. If you removed them, press **Bring back someone who was removed**, at the bottom of that page.
 
 - **If they're still here,** their progress and settings go back to that backup. Anything they've studied since is undone. Their name and password stay as they are now.
 - **If they were removed,** their account comes back with the password they had then. If someone else has taken their name, they get a number after it, such as "Robin 2".

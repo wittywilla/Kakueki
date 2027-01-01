@@ -25,8 +25,8 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
   <tr>
     <td><img src="docs/images/home.webp" width="195" alt="The map: Mike and the cat train on the platform, with today's trip planned below"></td>
     <td><img src="docs/images/manga.webp" width="195" alt="A manga in a lift: one person asks which floor, the other asks for the fifth"></td>
-    <td><img src="docs/images/quest.webp" width="195" alt="An animated quest: Mike outside a convenience store by the sea"></td>
-    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first stroke of the hiragana う shown"></td>
+    <td><img src="docs/images/quest.webp" width="195" alt="An animated quest: Mike outside a convenience store in the mountains, in the rain"></td>
+    <td><img src="docs/images/write.webp" width="195" alt="Writing practice, with the first of three strokes of the hiragana あ shown"></td>
   </tr>
   <tr>
     <td align="center">Your map</td>
@@ -37,7 +37,7 @@ A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) 
   <tr>
     <td><img src="docs/images/card.webp" width="195" alt="The NyaPass card, ready to drag up to the reader"></td>
     <td><img src="docs/images/talk.webp" width="195" alt="A conversation about meeting someone new, in a park with cherry trees"></td>
-    <td><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a bear on air in a tiny studio"></td>
+    <td><img src="docs/images/radio.webp" width="195" alt="Ekimae Radio: a rabbit and a bear at their microphones in a tiny studio"></td>
     <td><img src="docs/images/news.webp" width="195" alt="Ekimae Shimbun: an article about a bakery that opens early"></td>
   </tr>
   <tr>
