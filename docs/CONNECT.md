@@ -276,8 +276,4 @@ kakueki.example.com {
 
 ## If it doesn't work
 
-- **The page doesn't open:** check that Kakueki and Caddy are both running and the server computer is awake. At home, check that both devices are on the same Wi-Fi, and not a guest network.
-- **The name isn't found:** use the address with numbers. Some phones and networks don't support `.local` names.
-- **There's a certificate warning:** the device doesn't trust `root.crt` yet, or the address isn't on the first line of your `Caddyfile`. On an iPhone, check that you turned it on in **Certificate Trust Settings**.
-- **You sign in and it asks again:** `SECURE_COOKIE=1` is on, but you opened an `http://` address. Use the `https://` one.
-- **Caddy says the address is already in use:** another program is using port 443. Close it, or stop the other web server.
+Look for what you see in [Fix a problem](TROUBLESHOOTING.md#connecting-to-a-server). [Https and certificates](TROUBLESHOOTING.md#https-and-certificates) have a part of their own.

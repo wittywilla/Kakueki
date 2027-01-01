@@ -126,84 +126,12 @@ To study offline with a server, open the app once while you're connected, and it
 
 ## Build the apps
 
-Everything is in `mobile/`. The server and the web app don't depend on it.
-
-**Pack the course first.** Kakueki carries it, so it can't be built without this. Run it again whenever the course or the app's pages change.
-
-```sh
-node mobile/tools/pack.mjs             # everything, with the voice
-node mobile/tools/pack.mjs --no-voice  # small and quick, for testing
-```
-
-The big files are downloaded once, checked, and kept in `mobile/build/`. Kakueki Lite doesn't need any of this.
-
-**Android** needs JDK 17 or later and the Android SDK.
-
-```sh
-cd mobile/android
-./gradlew assembleFullGithubDebug      # Kakueki, for testing
-./gradlew assembleLiteGithubDebug      # Kakueki Lite, for testing
-./gradlew assembleFullGithubRelease assembleLiteGithubRelease   # unsigned, for signing later
-./gradlew bundleLiteGoogleRelease                # Kakueki Lite for Google Play
-./gradlew -PassetPack bundleFullGoogleRelease    # Kakueki for Google Play
-```
-
-`full` and `lite` are the two apps. `github` and `google` differ only in the store they name. The test files are called `app-full-github-debug.apk` and `app-lite-github-debug.apk`, and everything is under `mobile/android/app/build/outputs`.
-
-**iPhone and iPad** need a Mac with Xcode 16 or later. The schemes are `Kakueki` and `KakuekiLite`.
-
-```sh
-cd mobile/ios
-xcodebuild build -project Kakueki.xcodeproj -scheme Kakueki -destination 'generic/platform=iOS Simulator'
-xcodebuild build -project Kakueki.xcodeproj -scheme KakuekiLite -destination 'generic/platform=iOS Simulator'
-xcodebuild archive -project Kakueki.xcodeproj -scheme Kakueki -destination 'generic/platform=iOS' -archivePath Kakueki.xcarchive CODE_SIGNING_ALLOWED=NO
-```
-
-Run `npm test` in `mobile` for the rules both apps share. After changing the icon or Mike, run `npm run art` on a Mac to redraw the pictures. After changing an Android library, run `./gradlew --write-locks test lint assembleRelease`.
+[Build the apps](BUILD.md#the-phone-and-tablet-apps) has the commands for Android, iPhone and iPad.
 
 ## Before the stores
 
-Nothing is signed. These steps are for whoever publishes the apps.
-
-**Every store**
-
-- Decide whether to publish both apps. Each one needs its own listing. Lite's should say in its first line that it needs a server.
-- Raise the version: `versionCode` and `versionName` in `mobile/android/app/build.gradle.kts`, and `CURRENT_PROJECT_VERSION` and `MARKETING_VERSION` in the Xcode project. Pack the course from that same version.
-- Write a privacy page. It can say that we collect nothing. Kakueki keeps progress on the device. The device's own backup can include a copy, which goes to the person's own Google or Apple account and never to us. Say that plainly, with [how to turn it off](SECURITY.md#your-phones-own-backup). When someone connects to a server, either app talks only to the server they chose, or to kakueki.app for the demo.
-- Tell the reviewers how to get in. **Kakueki** opens without a server or an account, so they can try all of it. For **Kakueki Lite**, point them to **Try the demo**, or lend them an account on a server.
-- Check what Lite's **Get the full app** opens. It's our releases page for now. Stores may not like a button that leads to downloads somewhere else, so point it to Kakueki's page in the same store.
-- Say that the app is free, and what any purchase is for. [Donations and app stores](DONATIONS.md#what-to-write-on-the-store-page) has wording for each store.
-- Keep donation links out. The store versions already hide the buttons, and the same page says why. The links to our guides on GitHub can still lead to a page with a Sponsor button. Check that before you submit, and move those guides to kakueki.app if it's a problem.
-
-**App Store**
-
-- Join the Apple Developer Program, register `app.kakueki` and `app.kakueki.client`, and choose your team in Xcode. Then use **Product > Archive** for each scheme.
-- Apple can refuse apps that only show a website ([guideline 4.2](https://developer.apple.com/app-store/review/guidelines/)). Kakueki has its whole course inside, so this is mostly a risk for Lite. Lite has its own first screen, code scanner, offline copy and file sharing, which helps.
-- The privacy answers start from `PrivacyInfo.xcprivacy`, which says that nothing is collected or tracked. Answer **Data Not Collected** for both apps, if that's still true.
-
-**Google Play**
-
-- Create an upload key and keep it somewhere safe, outside this repository. Without it, nobody can update an app that's already installed.
-- Google Play wants the `google` bundles (`.aab`).
-- The app itself can be 200 MB at most there, and Kakueki is bigger. `-PassetPack` puts the voice and sound-by-sound listening in an asset pack, which Google Play installs together with the app. Check [Google's current limits](https://support.google.com/googleplay/android-developer/answer/9859372) before you upload.
-- In the data safety form, neither app sends us anything. Kakueki's progress can be in [Android's own backup](https://developer.android.com/identity/data/autobackup), in the person's Google account, so check how Google wants that answered. Read its definitions again for Lite too, because it sends progress to the server each person chooses.
-- The apps target Android 16 (API 36). From API 37, Android asks people before an app can reach their home network. Before raising `targetSdk`, add that permission and ask for it on the connect screen.
-
-**GitHub Releases**
-
-- Use the `github` APKs, signed with `apksigner`. There's no 200 MB limit, so Kakueki is one file with everything inside.
-- Name them `Kakueki-<version>-android-test.apk` and `Kakueki-Lite-<version>-android-test.apk` while they're test versions.
+[What to do before publishing them](BUILD.md#before-the-stores) is in the same guide.
 
 ## How they're made, and why
 
-Each app is a small native shell around a web view: Swift for Apple, Kotlin for Android. We didn't use a framework such as Capacitor. Ours have to play one big voice file from the middle, switch between what's inside and a server, and keep their own rules about http, so we'd have had to write the important parts anyway. This way the iPhone apps have no outside code at all, and the Android apps have only Google's AndroidX and a code scanner.
-
-[EDITIONS.md](../mobile/EDITIONS.md) is the agreement between the parts: what goes inside, how it's served, and what each app says.
-
-- **One app, built two ways.** Kakueki and Kakueki Lite share all their code. Only Kakueki carries the course.
-- **No server inside.** In Kakueki, a small stand-in answers the app's questions on the device, with the same code for reviews, progress and tests that a server uses. Nothing is fetched from the network for it.
-- **The connect screen** is one page in `mobile/shared`, used by both apps on every system. It can ask the app to check an address, scan a code or open a server. The server's own pages can't do any of that. All they can do is ask to go back to this screen. Only the course inside the app can also ask to save a file.
-- **One place at a time.** The web view stays on the course inside the app, or on the server you chose. Other links open in your browser. Only Kakueki's own pages can use the microphone, and nothing can use the camera except the scanner.
-- **Plain http** is allowed only for home and private addresses. iOS enforces part of that itself (`NSAllowsLocalNetworking`). Android has no such setting, so the app checks every address. `mobile/test/addresses.json` tests the rule in both apps and in the page.
-- **Certificates** are never skipped. Android trusts the ones you've installed yourself, which https at home needs, and iOS does the same once you've turned the certificate on in Settings.
-- **Offline, when you use a server.** On Android, the web app's service worker does the job, and it needs https. Apple doesn't allow service workers in apps like this one, so the iPhone apps keep their own copy of Kakueki's files.
+[Why each app is a small shell of its own](BUILD.md#how-the-phone-apps-are-made-and-why), and what keeps it safe, is there too.

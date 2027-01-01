@@ -6,12 +6,12 @@ Kakueki's lessons include LGBTQ+ people because the people you'll meet in Japan 
 
 - **People come first.** Akari drives trains, oversleeps and worries about centimetres. She's also a trans woman. Being LGBTQ+ is never the joke, and never all there is to somebody.
 - **People tell their own story.** Characters say who they are in their own words, when they choose to.
-- **Use the name and gender people have now,** including when they talk about the past. We don't give former names, and we don't write "born a boy", "used to be a man" or 元男性.
+- **Use the name and gender people have now,** including when they talk about the past. We don't give former names, and we don't write "born a boy", "used to be a man" or <ruby>元男性<rt>もとだんせい</rt></ruby>.
 - **Don't out anyone.** Conversations show people keeping a friend's news to themselves.
-- **Transgender is an adjective.** In Japanese, トランスジェンダーの女性 or トランス女性.
-- **Use today's words:** 性的指向 (not 性的嗜好 or 性的志向), 性自認 (not 心の性) and 性別移行 (not 性転換).
+- **Transgender is an adjective.** In Japanese, トランスジェンダーの<ruby>女性<rt>じょせい</rt></ruby> or トランス<ruby>女性<rt>じょせい</rt></ruby>.
+- **Use today's words:** <ruby>性的指向<rt>せいてきしこう</rt></ruby> (not <ruby>性的嗜好<rt>せいてきしこう</rt></ruby> or <ruby>性的志向<rt>せいてきしこう</rt></ruby>), <ruby>性自認<rt>せいじにん</rt></ruby> (not <ruby>心<rt>こころ</rt></ruby>の<ruby>性<rt>せい</rt></ruby>) and <ruby>性別移行<rt>せいべついこう</rt></ruby> (not <ruby>性転換<rt>せいてんかん</rt></ruby>).
 - **Slurs appear only in a note** that tells learners not to use them.
-- **Same-sex marriage isn't "legalised".** It was never a crime, so we say recognised, or 認める and 法制化.
+- **Same-sex marriage isn't "legalised".** It was never a crime, so we say recognised, or <ruby>認<rt>みと</rt></ruby>める and <ruby>法制化<rt>ほうせいか</rt></ruby>.
 - **Real facts carry a date,** because the law is changing.
 
 ## Where it comes from

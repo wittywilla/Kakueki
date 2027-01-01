@@ -6,7 +6,7 @@ The server keeps everyone's progress and sends the app to their devices. You onl
 
 This guide covers what a server can do once it's running. To set it up, see the [install guide](INSTALL.md). The desktop app has most of these pages too, under **Settings > Manage Kakueki**.
 
-[What you get](#what-you-get) · [Server page](#the-server-page) · [Lessons](#lessons) · [Updates](#updates) · [People](#people) · [Backups](#backups) · [Reports](#reports) · [Log](#log) · [Voices](#natural-voices-and-speech-recognition) · [Settings](#settings) · [Files](#where-things-are-kept) · [Commands](#commands) · [Troubleshooting](#troubleshooting)
+[What you get](#what-you-get) · [Server page](#the-server-page) · [Lessons](#lessons) · [Updates](#updates) · [People](#people) · [Backups](#backups) · [Reports](#reports) · [Help](#help) · [Log](#log) · [Voices](#natural-voices-and-speech-recognition) · [Settings](#settings) · [Files](#where-things-are-kept) · [Commands](#commands) · [Troubleshooting](#troubleshooting)
 
 ## What you get
 
@@ -31,7 +31,7 @@ The first account made on a server is its **owner**. Only they see **Settings > 
 
 Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
 
-**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file or Docker. Anyone studying is disconnected for a few seconds, and their answers are kept.
+**Overview** shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept.
 
 **Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
 
@@ -90,7 +90,9 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
 
-**If you're locked out yourself,** use your recovery code. If you've lost that too, run this in the Kakueki folder on the server computer, with your own account name:
+### Locked-out owner
+
+If you're locked out yourself, use your recovery code. If you've lost that too, run this in the Kakueki folder on the server computer, with your own account name:
 
 ```bash
 npm run reset-code -- "Your name"
@@ -127,6 +129,10 @@ To pass one on to the people who make Kakueki, choose **Post to GitHub**:
 4. Choose **Open GitHub**. Nothing is public until you press GitHub's own button.
 
 The reporter's name is never included. Kakueki also hides network addresses, email addresses, keys and home folder names, but it can't recognise everything, so do check.
+
+## Help
+
+Every server has these guides, at `/docs/`. They match the version you're running, they work without the internet, and anyone who can open the server can read them. In the app, open **Settings > Find an answer** and choose **Open the full guides**.
 
 ## Log
 
@@ -179,7 +185,7 @@ Most things are on the server page. These are set when the server starts. [How t
 | `STT_URL` | none | A whisper.cpp server, such as `http://127.0.0.1:8090`. |
 | `VOICE_ENGINES` | on | `0` stops Kakueki starting the voices itself. |
 
-Docker uses `KAKUEKI_PORT` and `KAKUEKI_BIND` in place of the first two.
+Docker uses `KAKUEKI_PORT` and `KAKUEKI_BIND` in place of the first two. With `compose.https.yaml`, `KAKUEKI_DOMAIN` is the address.
 
 ## Where things are kept
 
@@ -193,7 +199,7 @@ Everything personal is in the **data folder**:
 | `lessons-history/` | Earlier versions of them, for Undo |
 | `server.json` | Your channel, sign-ups and daily backup choices |
 
-In the Kakueki folder, `content` is the built-in course, `voice` holds the optional voices, and `.update` keeps the version before the last update.
+In the Kakueki folder, `content` is the built-in course, `voice` holds the optional voices, and `.update` keeps the version before the last update. [Files and data](FILES.md) lists everything.
 
 ## Commands
 
@@ -208,15 +214,9 @@ Run these in the Kakueki folder.
 | `npm run import -- vocab N4 words.csv` | Adds a word list |
 | `npm run import -- kanji kanji.json` | Adds kanji |
 | `npm run import -- strokes path/to/kanji` | Adds stroke order from [KanjiVG](https://github.com/KanjiVG/kanjivg/releases), for kanji you've added |
+| `node scripts/docs.mjs --preview` | Shows these guides, for people [working on them](CONTRIBUTING.md#write-a-guide) |
 | `npm test` | Runs the tests |
 
 ## Troubleshooting
 
-| What you see | What to do |
-|---|---|
-| **The course has a mistake in it** | Someone edited the files in `content`. Learners still have the last version that worked. Run `npm run course -- check` to find the line. |
-| **Set up, but not answering** beside the voices | They can take a minute to start. If it lasts, look at the log. On a Mac, see the note about [blocked programs](INSTALL.md#9-add-natural-voices-and-speech-recognition). |
-| **This copy is a Git checkout** | Update it with Git, not from the server page. |
-| **No Restart or Restore button** | Kakueki was started without the start file. Use `npm start`, or restart it yourself. |
-
-[The install guide](INSTALL.md#8-if-something-goes-wrong) covers problems with starting, connecting and signing in.
+Look for what you see in [Fix a problem](TROUBLESHOOTING.md#running-a-server).

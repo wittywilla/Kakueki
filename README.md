@@ -1,20 +1,20 @@
 <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="docs/images/banner-dark.webp">
-    <img src="docs/images/banner-light.webp" width="820" alt="Kakueki (各駅): learn Japanese, one station at a time. Mike the cat, in a stationmaster's cap, waves beside a station sign that runs from kana to N1.">
+    <img src="docs/images/banner-light.webp" width="820" alt="Kakueki: learn Japanese, one station at a time. Mike the cat, in a stationmaster's cap, waves beside a station sign that runs from kana to N1.">
   </picture>
 </p>
 
 <p align="center">
+  <a href="docs/START.md"><b>Start here</b></a> &nbsp;·&nbsp;
   <a href="docs/GUIDE.md"><b>App guide</b></a> &nbsp;·&nbsp;
-  <a href="docs/INSTALL.md"><b>Install</b></a> &nbsp;·&nbsp;
   <a href="docs/SERVER.md"><b>Server guide</b></a> &nbsp;·&nbsp;
-  <a href="docs/SECURITY.md"><b>Accounts and security</b></a> &nbsp;·&nbsp;
+  <a href="docs/README.md"><b>All guides</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/wittywilla/Kakueki/releases"><b>Releases</b></a> &nbsp;·&nbsp;
   <a href="https://github.com/sponsors/wittywilla"><b>♥ Support Kakueki</b></a>
 </p>
 
-A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. It runs on your own computer, phone or tablet, and your progress stays there. It's open source.
+A <ruby>各駅停車<rt>かくえきていしゃ</rt></ruby> (*kakueki teisha*) is the train that stops at every station. **Kakueki** is a Japanese course that works the same way: from your first kana to N1, stopping everywhere worth getting off. It runs on your own computer, phone or tablet, and your progress stays there. It's open source.
 
 **Kakueki is free. Actually free, all of it.** There's no subscription to buy, no paid version, no ads, and nothing is locked. The only thing you could ever pay for is optional support for the developers, and it unlocks nothing.
 
@@ -48,7 +48,7 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
   </tr>
 </table>
 
-## <img src="docs/images/stop-1.svg" width="34" align="top" alt=""> 路線図 · What's on the line
+## <img src="docs/images/stop-1.svg" width="34" align="top" alt=""> <ruby>路線図<rt>ろせんず</rt></ruby> · What's on the line
 
 | Stop off for | What you'll find |
 |---|---|
@@ -62,9 +62,9 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 | **No guilt** | Take a week off and your streak waits for you. Nothing is lost. |
 | **For everyone** | Light and dark, keyboard control, screen reader labels, untimed games, and a built-in Japanese keyboard. |
 
-## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> 出発進行 · Get on board
+## <img src="docs/images/stop-2.svg" width="34" align="top" alt=""> <ruby>出発進行<rt>しゅっぱつしんこう</rt></ruby> · Get on board
 
-**Most people don't need a server.** Every app called **Kakueki** has everything inside. Get the one for your device from the [releases page](https://github.com/wittywilla/Kakueki/releases), open it and start.
+**Most people don't need a server.** Every app called **Kakueki** has everything inside. Get the one for your device from the [releases page](https://github.com/wittywilla/Kakueki/releases), open it and start. **New to this?** [Start here](docs/START.md) has a few short steps for each way of using Kakueki.
 
 **Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
 
@@ -95,7 +95,7 @@ docker compose up -d --build
 
 [The install guide](docs/INSTALL.md) covers every system and running it all the time. [Connecting your devices](docs/CONNECT.md) sets up https and secure access away from home.
 
-## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> 駅長室 · Run it your way
+## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> <ruby>駅長室<rt>えきちょうしつ</rt></ruby> · Run it your way
 
 <img src="docs/images/server-overview.webp" width="820" alt="The server page, with tabs for lessons, connecting devices, updates, people, backups, reports and the log">
 
@@ -106,9 +106,9 @@ This part is for people who run a server. Whoever makes the first account owns i
 - **Look after people and backups**, with a backup every day.
 - **Read issue reports**, then post them to GitHub if you want to.
 
-[The server guide](docs/SERVER.md) explains every screen and setting.
+[The server guide](docs/SERVER.md) explains every screen and setting. Your server has all of these guides too, at `/docs/`, and they work without the internet.
 
-## <img src="docs/images/stop-4.svg" width="34" align="top" alt=""> 改札 · Private by design
+## <img src="docs/images/stop-4.svg" width="34" align="top" alt=""> <ruby>改札<rt>かいさつ</rt></ruby> · Private by design
 
 - In the phone and tablet app, your progress stays on your device and in its own backup, if you have one. We never receive it, and there's no account at all.
 - On a server, your password never leaves your device: the server only gets a key made from it. If you forget it, a recovery code or a one-time code from the owner lets you choose a new one.
@@ -117,23 +117,24 @@ This part is for people who run a server. Whoever makes the first account owns i
 
 [Accounts and security](docs/SECURITY.md) explains how this works, and what it can't protect against.
 
-## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> 案内放送 · A natural voice
+## <img src="docs/images/stop-5.svg" width="34" align="top" alt=""> <ruby>案内放送<rt>あんないほうそう</rt></ruby> · A natural voice
 
 Every lesson, story and announcement is read aloud by the same natural voice, on every device. It's already inside the full phone and tablet app. The desktop app and servers download it once, when you press **Get the voice**. On a computer, you can also add more voices and a second check of your speaking. Those run on that computer, so recordings of you never go anywhere else. [How to add them](docs/INSTALL.md#9-add-natural-voices-and-speech-recognition)
 
-## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> 乗務員募集 · Join the crew
+## <img src="docs/images/stop-6.svg" width="34" align="top" alt=""> <ruby>乗務員募集<rt>じょうむいんぼしゅう</rt></ruby> · Join the crew
 
 Lessons are plain text files, so you can fix a sentence without knowing how to code.
 
+- [Contribute](docs/CONTRIBUTING.md): run the code, find your way around, and send a change
 - [Write lessons and stories](docs/CONTENT.md)
 - [How we write about LGBTQ+ people, and who we learned it from](docs/INCLUSION.md)
 - [Change the course without losing anyone's progress](docs/COURSE-UPDATES.md)
 - [How changes travel from testing to a release](docs/RELEASE-CHANNELS.md)
-- [All the documentation](docs/README.md)
+- [All the guides](docs/README.md), for beginners and for going deeper
 
 Run the tests with `npm test`. New work goes to the `testing` branch.
 
-## 製造銘板 · Builder's plate
+## <ruby>製造銘板<rt>せいぞうめいばん</rt></ruby> · Builder's plate
 
 **Kakueki is built with heavy use of AI.** AI wrote most of the code, lessons, stories and documentation, and drew most of the pictures. The Japanese voices are computer-generated. It can get things wrong, so please [open an issue](https://github.com/wittywilla/Kakueki/issues) if you find a mistake. [CREDITS.md](CREDITS.md) lists the work by other people that Kakueki uses.
 

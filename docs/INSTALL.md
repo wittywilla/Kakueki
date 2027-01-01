@@ -91,7 +91,7 @@ sudo useradd --system --home-dir /var/lib/kakueki --shell /usr/sbin/nologin kaku
 ```
 
 ```bash
-sudo mkdir -p /opt/kakueki && sudo cp -R package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md server client content scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
+sudo mkdir -p /opt/kakueki && sudo cp -R package.json start.mjs LICENSE LICENSE-CONTENT CREDITS.md server client content docs scripts third_party /opt/kakueki/ && sudo chmod -R a+rX /opt/kakueki
 ```
 
 ```bash
@@ -249,7 +249,7 @@ With Docker or systemd, or to do it by hand:
 
 1. Make a backup.
 2. Stop the server.
-3. Replace the `server`, `client`, `content`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
+3. Replace the `server`, `client`, `content`, `docs`, `scripts` and `third_party` folders and the files beside them with the new version. Delete the old folders rather than copying over them. **Leave `data`, `voice` and `.env` alone.**
 4. Start the server. Installed apps pick up the new version the next time they open while connected.
 
 - **systemd:** in step 3, replace the copies in `/opt/kakueki`, then run the `chmod` part of the setup again.
@@ -269,13 +269,13 @@ Install Node updates as they come out if you run Kakueki without Docker.
 
 ## 7. Settings
 
-| Name | Default | Use |
-|---|---|---|
-| `PORT` | `4649` | The port the server uses. |
-| `HOST` | `127.0.0.1` | `0.0.0.0` lets other devices connect directly. Not needed with Tailscale or Caddy. |
-| `DATA_DIR` | `data` in the Kakueki folder | Where progress is saved. |
-| `ALLOW_SIGNUP` | off | `1` lets anyone who can reach the server create an account, whatever the server page says. |
-| `SECURE_COOKIE` | off | `1` when you use https. Sign in at the https address from then on, since plain http may no longer work. |
+Most things are on the server page. A few are set when the server starts, and the ones people need most are:
+
+- **`HOST`:** set it to `0.0.0.0` to let other devices connect directly. You don't need it with Tailscale or Caddy.
+- **`SECURE_COOKIE`:** set it to `1` when you use https. Sign in at the https address from then on, because plain http may no longer work.
+- **`PORT`:** use another number if 4649 is taken.
+
+[Every setting](SERVER.md#settings) is in the server guide.
 
 How to set one:
 
@@ -287,13 +287,7 @@ How to set one:
 
 ## 8. If something goes wrong
 
-- **`EADDRINUSE`:** another program, or a second copy of Kakueki, is using the port. Close it, or set a different `PORT`.
-- **The start window closes at once, with no address shown:** open a terminal in the Kakueki folder and run `node server/index.js` to see the message.
-- **Another device can't connect:** check that the server is running and the computer is awake. For plain http, also check `HOST`, the firewall, and that both devices are on the same network.
-- **You sign in and it asks again:** `SECURE_COOKIE=1` is set but the address is plain http. Use the https address, or turn the setting off.
-- **It doesn't work offline:** check that the address starts with `https://`, then open the app once while connected.
-- **"Too many tries" when signing in:** wait a minute, or up to 15 minutes after many wrong tries on one account. Behind Tailscale or Caddy, all devices share the one-minute limit.
-- **Docker says it can't write to `/data`:** this happens if you swap the volume for a folder of your own. That folder must belong to user ID 1000.
+Look for what you see in [Fix a problem](TROUBLESHOOTING.md#starting-a-server). It covers starting, connecting, signing in and Docker.
 
 ## 9. Add natural voices and speech recognition
 

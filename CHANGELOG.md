@@ -11,6 +11,9 @@
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
 - The guides start with whether you need a server. Most people don't.
+- **New guides for everyone.** [Start here](docs/START.md) has a few short steps for studying on a computer or a phone, sharing with family, or making a lesson. There's also help for when something goes wrong, answers to common questions, and a list of what the words mean. If you want to go deeper, there are new guides to the files, the server's API, building the apps and contributing.
+- **Every server has the guides at `/docs/`,** with search, and they work without the internet.
+- **Help in the app:** short answers that fit the app you're using. They're in Settings, under **Find an answer**, and work offline.
 
 ## 0.1.1-alpha
 
