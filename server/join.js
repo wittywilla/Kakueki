@@ -26,7 +26,7 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
   function swapIn(user, got, id, how, lessons, token) {
     const swap = how !== 'combine', was = rowsOf(user.id), any = some(was), from = swap ? nothing() : was, rows = combine(from, got, { moves: moves() }), set = JSON.parse(user.settings);
     sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null); trim(user.id);
-    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); stamps.take(user.id, got.stamps); }); let next = settle(set, got.settings, rows.wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons; next = controls.keep(user, token, set, next);
+    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); stamps.take(user.id, got.stamps); }); let next = settle(set, got.settings, rows.wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons; next = controls.keep(user, token, set, next); // what's locked keeps the value it had
     sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id); if (swap && any) sync().renew(user.id, 'replaced'); if (swap) left(user.id);
   }
   return {

@@ -3,6 +3,7 @@ import './address.js';
 import { S, api, flush, loadAll, toast } from './core.js';
 import { sync as writing } from './write.js';
 import { round } from './rounds.js';
+import { asksPin, besides, ready } from './parental.js';
 const { say } = globalThis.KakuekiAddress, ABLE = / KakuekiJoin\/1/, SOON = 5000, OFTEN = 5 * 60000, HOME = /^(localhost|127\.0\.0\.1|\[::1\])$/;
 
 // The phone apps and the desktop app each have their own way to carry a request. A phone that only visits a desktop app has none.
@@ -19,8 +20,9 @@ export async function call(at, path, body) {
 let L = null, waiting = 0, busy = null, timer = 0, fails = 0, stale = false, lately = null;
 export const linked = () => L, status = () => ({ link: L, waiting, busy: !!busy, problem: lately });
 const shout = () => dispatchEvent(new Event('kk-sync'));
-// Asks the connected server something. Other pages use this too.
-export const ask = async (path, body) => { if (!L) throw new Error('This app isn\'t connected to a server.'); const at = { url: L.url, cookie: L.cookie }, got = await call(at, path, body); if (L && at.cookie !== L.cookie) { L.cookie = at.cookie; await api('sync/link', { link: { cookie: at.cookie } }); } return got; };
+// Asks the connected server something. Other pages use this too, and there a server with parental controls may ask for its PIN.
+const quiet = async (path, body) => { if (!L) throw new Error('This app isn\'t connected to a server.'); const at = { url: L.url, cookie: L.cookie }, got = await call(at, path, body); if (L && at.cookie !== L.cookie) { L.cookie = at.cookie; await api('sync/link', { link: { cookie: at.cookie } }); } return got; };
+export const ask = asksPin(quiet); besides(() => L && { link: L, ask: quiet, sync: () => syncNow(true) });
 export async function look() { const s = await api('sync'); L = s.link; waiting = s.waiting; if (S.data && s.era !== undefined) S.data.era = s.era; shout(); return s; }
 // Answers still on their way go in first, or they'd be left out.
 export async function settled() { await flush(); await writing(); let q = []; try { q = JSON.parse(localStorage.getItem('kk-queue-' + (S.user?.name || '').toLowerCase())) || []; } catch {} if (q.length) throw new Error('Your last few answers aren\'t saved yet. Close Kakueki, open it again, and then try this.'); }
@@ -40,8 +42,8 @@ export function syncNow(pressed = false) {
   if (!canSync() || !L) return Promise.resolve(); return busy ??= (async () => {
     clearTimeout(timer); shout(); let wait = OFTEN;
     try {
-      await settled(); const r = await round(api, ask); lately = null; fails = 0; if (r.told) { toast(TOLD[r.told]); await api('sync/link', { link: { told: { why: r.told, at: Date.now() } } }); } if (r.changed || r.lessons) await refresh(!!r.lessons); if (r.told === 'reset' && /^#\/settings/.test(location.hash)) { await loadAll(); dispatchEvent(new Event('kk-line')); const p = document.querySelector('.pts'), n = S.data.wallet.points; if (p) { p.lastChild.textContent = `${n.toLocaleString()} pt`; p.setAttribute('aria-label', `IC card, ${n} points`); } } // the old points would stay at the top
-      if (r.apart) dispatchEvent(new Event('kk-apart'));
+      await settled(); const r = await round(api, quiet); lately = null; fails = 0; if (r.told) { toast(TOLD[r.told]); await api('sync/link', { link: { told: { why: r.told, at: Date.now() } } }); } if (r.changed || r.lessons) await refresh(!!r.lessons); if (r.told === 'reset' && /^#\/settings/.test(location.hash)) { await loadAll(); dispatchEvent(new Event('kk-line')); const p = document.querySelector('.pts'), n = S.data.wallet.points; if (p) { p.lastChild.textContent = `${n.toLocaleString()} pt`; p.setAttribute('aria-label', `IC card, ${n} points`); } } // the old points would stay at the top
+      if (r.apart) dispatchEvent(new Event('kk-apart')); if (r.changed) await ready(); // the server's locks may be new
     } catch (e) {
       // An ordinary lost connection isn't a problem: everything waits here, and it tries again by itself.
       const kind = e.status === 401 ? 'signin' : e.status === 404 ? 'old' : e.lost ? 'away' : e.status === 423 ? 'locked' : 'other'; lately = { kind, text: e.message }; wait = e.status === 429 ? 60000 : Math.min(600000, 30000 * 2 ** fails++);

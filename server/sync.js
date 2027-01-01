@@ -36,7 +36,7 @@ function watch(db) {
 }
 
 // run(user, kind, body, at): the ordinary route, told when it really happened. restored: the database has just come from a backup.
-export function createSync({ db, sql, tx, Fail, run, version, name, course, courseFor, line, stamps, restored }) {
+export function createSync({ db, sql, tx, Fail, run, version, name, course, courseFor, line, stamps, restored, controls }) {
   watch(db); if (restored) sql("DELETE FROM secrets WHERE name='mark'").run(); sql("INSERT OR IGNORE INTO secrets VALUES('mark',?)").run(randomBytes(8).toString('hex'));
   const mark = sql("SELECT value FROM secrets WHERE name='mark'").get().value, fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), seqNow = () => sql('SELECT n FROM sync_seq').get().n, tries = new Map();
   const copyOf = u => `${u.era || ''}.${mark}`, keyed = Object.fromEntries(Object.entries(TRACKED).map(([t, [k, cols]]) => [t, `SELECT ${cols} FROM ${t} WHERE user=? AND ${k.split(',').map(c => c + '=?').join(' AND ')}`]));
@@ -52,12 +52,12 @@ export function createSync({ db, sql, tx, Fail, run, version, name, course, cour
   // The stamps this server's owner made, which a device can't know by itself. Only sent when they've changed.
   const own = (u, had) => { const { ownStamps } = stamps.show(u), tag = createHash('sha256').update(JSON.stringify(ownStamps)).digest('hex').slice(0, 16); return tag === had ? null : { tag, ...ownStamps }; };
   const shapes = e => e && typeof e === 'object' && ID.test(e.id || '') && typeof e.kind === 'string' && Number.isFinite(e.at) && Number.isInteger(e.zone) && Math.abs(e.zone) <= 900 && e.body && typeof e.body === 'object' && !Array.isArray(e.body);
-  function apply(user, e, now, shift) {
+  function apply(user, e, now, shift, token) {
     if (!KINDS.has(e.kind)) return 'unknown'; if (ONCE.has(e.kind) && sql('SELECT 1 FROM synced WHERE user=? AND id=?').get(user, e.id)) return null;
     const fix = t => { const x = Math.min(now, Math.round(t + shift)); return x < START ? now : x; }, at = fix(e.at), body = { ...e.body, day: new Date(at - e.zone * MINUTE).toISOString().slice(0, 10), zone: e.zone };
     for (const k of ['reviews', 'rows']) if (Array.isArray(body[k])) body[k] = body[k].map(r => (r && Number.isFinite(r.ts) ? { ...r, ts: fix(r.ts) } : r));
     db.exec('SAVEPOINT event');
-    try { run(fresh(user), e.kind, body, at); if (ONCE.has(e.kind)) sql('INSERT INTO synced VALUES(?,?,?)').run(user, e.id, now); db.exec('RELEASE event'); return null; }
+    try { run(fresh(user), e.kind, body, at, token); if (ONCE.has(e.kind)) sql('INSERT INTO synced VALUES(?,?,?)').run(user, e.id, now); db.exec('RELEASE event'); return null; }
     catch (x) { db.exec('ROLLBACK TO event; RELEASE event'); if (x.status >= 400 && x.status < 500) return 'bad'; throw x; }
   }
   return {
@@ -71,18 +71,18 @@ export function createSync({ db, sql, tx, Fail, run, version, name, course, cour
     // A new era: what devices still hold from before isn't sent without asking. why: 'reset' or 'replaced'.
     renew: (u, why) => { const now = Date.now(); sql('UPDATE users SET era=?, era_at=?, era_why=? WHERE id=?').run(randomBytes(8).toString('hex'), now, why, u); },
     routes: {
-      'POST /api/sync': ({ user, body }) => {
+      'POST /api/sync': ({ user, body, token }) => {
         const { copy, now: theirs, events = [], pull = null } = body, seqs = pull && Number.isInteger(pull.since) && pull.since >= 0;
         if (typeof copy !== 'string' || !Number.isFinite(theirs) || !Array.isArray(events) || events.length > EVENTS || (pull && (!seqs || !Array.isArray(pull.touched) || pull.touched.length > TOUCHED || !pull.touched.every(t => Array.isArray(t) && t.length === 2 && t.every(x => typeof x === 'string' && x.length <= 500))))) throw new Fail(400, 'Something was missing from that, so nothing was synced.');
         busy(user.id); const now = Date.now(), off = now - theirs, shift = Math.abs(off) > 5 * MINUTE ? off : 0;
         return tx(() => {
           user = fresh(user.id); const mine = copyOf(user), behind = pull && pull.since > seqNow();
           if (copy !== mine || behind) { const other = behind || copy.split('.')[1] !== mark; throw Object.assign(new Fail(409, other ? 'The server went back to an earlier backup.' : user.era_why === 'reset' ? 'Your progress on the server was reset.' : 'Your progress on the server was replaced.'), { more: { reset: true, why: other ? 'restored' : user.era_why || 'replaced', at: other ? null : user.era_at, copy: mine } }); }
-          const done = [], refused = []; for (const e of events) { const why = shapes(e) ? apply(user.id, e, now, shift) : 'bad'; if (why) refused.push({ id: String(e?.id || '').slice(0, 64), why }); else done.push(e.id); }
+          const done = [], refused = []; for (const e of events) { const why = shapes(e) ? apply(user.id, e, now, shift, token) : 'bad'; if (why) refused.push({ id: String(e?.id || '').slice(0, 64), why }); else done.push(e.id); }
           if (events.length || pull?.since === 0) stamps.settle(user.id); // what was done offline earns its stamps here
           if (events.length) { const n = counts(user.id); if (Object.keys(MOST).some(t => n[t] > MOST[t])) throw new Fail(413, 'There\'s more progress than this server can take in, so nothing was synced.'); }
           const got = pull && look(user.id, pull.since, pull.touched), made = got && !got.more && own(user.id, pull.own);
-          return { copy: mine, done, refused, now, name: name(), version, course: course(fresh(user.id)), ...(got && { ...got, ...(!got.more && { counts: counts(user.id) }), ...(made && { own: made }) }) };
+          return { copy: mine, done, refused, now, name: name(), version, course: course(fresh(user.id)), controls: controls(user.id), ...(got && { ...got, ...(!got.more && { counts: counts(user.id) }), ...(made && { own: made }) }) };
         });
       },
       // The lessons this person follows, if they aren't the ones everybody has.

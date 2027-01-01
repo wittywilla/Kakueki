@@ -67,7 +67,7 @@ function box(what, d, how, { redraw, boot, l }) {
     yes.disabled = true; yes.textContent = 'Just a moment…'; await new Promise(r => setTimeout(r, 30));
     try {
       const key = await sure.key(); if (!key) return; const other = dev && del && server(), r = await (l ? askServer : api)('erase', { what, mode: d[what].mode, ...key });
-      if (r.waiting) { close(); toast('Your request was sent to the owner.'); return redraw(); } if (l) return await after(what, l, close, redraw); if (other) askServer('logout', {}).catch(() => {}); const name = S.user.name || ''; forget(name); close(); if (del) return bye(dev, boot);
+      if (r.waiting) { close(); toast('Your request was sent to the owner.'); return redraw(); } if (l) return await after(what, l, close, redraw); if (other) askServer('logout', {}, true).catch(() => {}); const name = S.user.name || ''; forget(name); close(); if (del) return bye(dev, boot);
       await loadAll(); dispatchEvent(new Event('kk-line')); go('#/'); toast('Your progress was reset. Welcome back to the first stop.');
     } catch (x) {
       if (x.status === 401) { close(); if (!l) return boot(); toast(`You need to sign in to ${called(l)} again.`); return go('#/connect/signin'); } if (x.data?.changed) { close(); toast(x.message); return redraw(); }

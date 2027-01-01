@@ -110,6 +110,15 @@ Phones also answer `{ what: 'can' }` with `{ camera }`, and `{ what: 'scan' }` w
 
 Permission for the local network is only asked for when someone connects to a server at home, and the camera only when they press **Scan a code**. A failed connection is only put down to a permission if the system says it's refused.
 
+## Parental controls
+
+`server/PARENTAL.md` has the whole of it. For connecting and disconnecting:
+
+- On a device with controls, both need the PIN, and so does turning auto-sync off.
+- `combine` never needs a PIN, so copying progress works for a child. `replace` and `undo` do.
+- Controls are never in an export. Settings that are locked stay as they are, whatever the file says.
+- When connecting, the device and the account end up with everything that's locked on either side.
+
 ## When something goes wrong
 
 - **The connection drops while progress is sent:** the page can't know if it arrived, and says so. Trying again uses the same `id`, so it's only done once.

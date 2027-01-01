@@ -73,7 +73,7 @@ export function expressPage(page, a, b) {
     h('section.panel.form', timePick('Time allowed', show), clock), board);
 }
 async function drawBoard(box, scope) {
-  const joined = opt('expressBoard', false); if (!joined) return void fill(box, h('h2', 'Leaderboard'), h('p.muted', 'See how you compare with others on this server who\'ve joined. They\'ll see your name and best time, and nothing else. You can leave at any time.'), h('button.btn', { onclick: async () => { await saveSettings({ expressBoard: true }); drawBoard(box, scope); } }, 'Join the leaderboard'));
+  const joined = opt('expressBoard', false); if (!joined) return void fill(box, h('h2', 'Leaderboard'), h('p.muted', 'See how you compare with others on this server who\'ve joined. They\'ll see your name and best time, and nothing else. You can leave at any time.'), h('button.btn', { 'data-lock': 'reports', onclick: async () => { await saveSettings({ expressBoard: true }); drawBoard(box, scope); } }, 'Join the leaderboard'));
   let r; try { r = await api('express/board?scope=' + encodeURIComponent(scope)); } catch { return void fill(box, h('h2', 'Leaderboard'), h('p.muted', 'The leaderboard needs a connection.')); }
   fill(box, h('h2', 'Leaderboard'), r.rows.length ? h('ol.xrows', r.rows.map(x => h('li' + (x.you ? '.you' : ''), { value: x.place }, h('span', x.place), h('b', x.name, x.you && h('small', ' you')), h('span', clockText(x.time, true))))) : h('p.muted', 'No times yet. Yours could be the first.'), h('p.muted.xsmall', 'Mixes differ a little, so times here are evened out. Races with long pauses aren\'t listed.'), h('button.btn.quiet', { onclick: async () => { await saveSettings({ expressBoard: false }); drawBoard(box, scope); } }, 'Leave the leaderboard'));
 }
