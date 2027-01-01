@@ -583,7 +583,7 @@
 @ 予防|よぼう
 - 風邪[かぜ] の {予防[よぼう]} に は 、 手洗[てあら]い が 一番[いちばん] です 。|Washing your hands is the best way to avoid catching a cold.
 @ 検査|けんさ
-- {検査[けんさ]} の 結果[けっか] は 、 一週間[いっしゅうかん] 後[ご] に わかります 。|You'll have your test results in a week.
+- 胃[い] の {検査[けんさ]} を 受[う]ける ので 、 朝[あさ] から 何[なに]も 食[た]べて いません 。|I'm having my stomach examined, so I haven't eaten anything today.
 - 空港[くうこう] の 手荷物[てにもつ] {検査[けんさ]} で 、 はさみ を 没収[ぼっしゅう] された 。|They took my scissors off me at the airport baggage check.
 @ 健康診断|けんこうしんだん
 - 会社[かいしゃ] の {健康診断[けんこうしんだん]} が ある から 、 明日[あした] は 朝[あさ]ご飯[はん] 抜[ぬ]き だ 。|I've got my health check at work tomorrow, so no breakfast for me.
