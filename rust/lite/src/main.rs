@@ -40,8 +40,8 @@ impl Budget { fn new() -> Mutex<Self> { Mutex::new(Self { left: 5.0, at: Instant
 
 fn main() {
     let (home, own) = where_to_keep(); let mut made = tauri::generate_context!();
-    // One window for each data folder. The installed app keeps its plain id, and every other copy gets one of its own.
-    if own { made.config_mut().identifier = format!("{ID}.{:016x}", fingerprint(&home)); }
+    // One window for each data folder. The installed app keeps its plain id, and every other copy gets one of its own. Linux makes a D-Bus name of it, where no part may start with a digit.
+    if own { made.config_mut().identifier = format!("{ID}.p{:016x}", fingerprint(&home)); }
     let app = tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|app, _, _| show(app)))
         .register_asynchronous_uri_scheme_protocol(SCHEME, |c, r, to| { let app = c.app_handle().clone(); serve(&app, &r, move |a| to.respond(a)); })
@@ -67,7 +67,7 @@ fn random() -> u128 { let mut b = [0; 16]; getrandom::fill(&mut b).expect("This 
 fn show(app: &AppHandle) { if let Some(w) = app.get_webview_window(MAIN) { let _ = w.unminimize(); let _ = w.show(); let _ = w.set_focus(); } }
 
 fn start(app: &AppHandle, home: PathBuf) -> Result<(), AnyError> {
-    fs::create_dir_all(&home)?; let notes = fs::read(home.join("lite.json")).ok().and_then(|b| serde_json::from_slice(&b).ok()).filter(Value::is_object).unwrap_or_else(|| json!({}));
+    fs::create_dir_all(&home)?; let _ = fs::remove_dir_all(home.join(WAITING)); let notes = fs::read(home.join("lite.json")).ok().and_then(|b| serde_json::from_slice(&b).ok()).filter(Value::is_object).unwrap_or_else(|| json!({}));
     if tauri::webview_version().is_err() {
         if ask(Kind::Error, "Kakueki Lite needs one more part", "This computer doesn't have the web engine that Kakueki shows its pages with. On Windows it's Microsoft's WebView2, which is free. Install it, then open Kakueki Lite again.", if cfg!(windows) { &["Get WebView2", "Quit"] } else { &["Quit"] }) == 0 && cfg!(windows) { browse("https://developer.microsoft.com/microsoft-edge/webview2/"); } app.exit(0); return Ok(());
     }
@@ -170,24 +170,29 @@ fn may_listen(app: &AppHandle, kind: PermissionKind) -> PermissionResponse {
     };
     if yes { PermissionResponse::Allow } else { PermissionResponse::Deny }
 }
-/// Files go in Downloads. They have to come from the server's page, and be of a kind that Kakueki makes: the recovery code, an export, a backup.
+/// Files go in Downloads, or where the person chooses in a Flatpak or Snap. They have to come from the server's page, and be of a kind that Kakueki makes: the recovery code, an export, a backup.
 fn save(app: &AppHandle, e: DownloadEvent<'_>) -> bool {
     let me = app.state::<App>();
     match e {
         DownloadEvent::Requested { url, destination } => {
             let ours = me.open().is_some_and(|s| url.scheme() == "data" || s.owns(&url) || url.scheme() == "blob" && s.shares_origin(&url)); let Some(name) = destination.file_name().map(|n| n.to_string_lossy().trim_start_matches('.').to_string()) else { return false };
-            if !ours || !is_ours(&name) || !me.files.lock().unwrap().take() { return false; } let Ok(dir) = downloads(app) else { return false }; *destination = desk::free_name(&dir, Path::new(&name)); me.saving.lock().unwrap().insert(url.into(), destination.clone()); true
+            if !ours || !is_ours(&name) || !me.files.lock().unwrap().take() { return false; } let Ok(dir) = (if desk::shut_in() { let d = me.home.join(WAITING); fs::create_dir_all(&d).map(|_| d).map_err(Into::into) } else { downloads(app) }) else { return false }; *destination = desk::free_name(&dir, Path::new(&name)); me.saving.lock().unwrap().insert(url.into(), destination.clone()); true
         }
         DownloadEvent::Finished { url, success, .. } => {
             let Some(at) = me.saving.lock().unwrap().remove(url.as_str()) else { return true }; let a = app.clone();
             thread::spawn(move || { let _ = a.run_on_main_thread(move || {
-                let name = at.file_name().unwrap_or_default().to_string_lossy(); if !success { return sorry("That file couldn't be saved", &format!("{name} didn't arrive. Check that your Downloads folder has room, then try again.")); }
+                let name = at.file_name().unwrap_or_default().to_string_lossy(); if !success { return sorry("That file couldn't be saved", &format!("{name} didn't arrive. Check that {} has room, then try again.", if desk::shut_in() { "this computer" } else { "your Downloads folder" })); }
+                #[cfg(target_os = "linux")] if desk::shut_in() {
+                    match desk::save_as(&at, &name) { None => {} Some(Ok(to)) => { ask(Kind::Info, "Saved", &format!("{} is in the place you chose.", to.file_name().unwrap_or_default().to_string_lossy()), &["OK"]); } Some(Err(e)) => sorry("That file couldn't be saved", &format!("{name} couldn't be put there: {e}. Try again, and choose another place.")) } return;
+                }
                 if ask(Kind::Info, "Saved", &format!("{name} is in your Downloads folder."), &["Show the folder", "OK"]) == 0 { desk::folder(at.parent().unwrap()); }
             }); }); true
         }
         _ => true,
     }
 }
+/// Where a file waits, in the app's own folder, until a Flatpak or Snap has asked where it should go.
+const WAITING: &str = "waiting";
 fn is_ours(name: &str) -> bool { Path::new(name).extension().is_some_and(|e| ["txt", "json", "db", "csv"].contains(&e.to_string_lossy().to_lowercase().as_str())) }
 fn downloads(app: &AppHandle) -> tauri::Result<PathBuf> { #[cfg(feature = "drive")] { let _ = app; Ok(drive::home()) } #[cfg(not(feature = "drive"))] app.path().download_dir() }
 

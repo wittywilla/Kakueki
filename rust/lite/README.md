@@ -7,7 +7,7 @@ A small app for Mac, Windows and Linux that opens a Kakueki server in a window o
 - **The first screen** says that Lite needs a server and the full app doesn't. You can type an address, look for `kakueki.local` on your network, or open the demo. The app remembers your choice.
 - **Change server** is in the **Kakueki Lite** menu on a Mac and the **File** menu elsewhere, and in Kakueki's own Settings.
 - **When the server can't be reached**, it says why, with **Try again**. If Kakueki kept a copy for studying offline, that opens instead.
-- **Files** such as the recovery code go in Downloads, and the app says so.
+- **Files** such as the recovery code go in Downloads, and the app says so. A Flatpak or Snap can't see Downloads, so there it asks where to put them.
 
 ## What needs https
 
@@ -27,7 +27,7 @@ The app trusts its own first screen and nothing else. A server's page might be a
 - There are no Tauri commands at all. The first screen asks its questions through a script address that needs a key, and nothing answers there while a server is open.
 - The window stays on its server. Links elsewhere open in the normal browser, `https` only, and not in floods.
 - The page can use the microphone once you've allowed it for that server. The camera, place and notifications are refused. Windows asks with its own question.
-- A page can save only `.txt`, `.json`, `.csv` and `.db` files, only in Downloads, and never over another file.
+- A page can save only `.txt`, `.json`, `.csv` and `.db` files, only in Downloads, and never over another file. In a Flatpak or Snap you choose the place.
 - A certificate the computer doesn't trust is refused, with no way past it.
 - Its id is `app.kakueki.client`, and its data is never in the full app's folder:
   - Mac: `~/Library/Application Support/app.kakueki.client`, and WebKit's part in `~/Library/WebKit`

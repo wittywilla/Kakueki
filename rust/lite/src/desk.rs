@@ -34,6 +34,15 @@ fn ask_for_real(kind: Kind, title: &str, more: &str, buttons: &[&str]) -> usize 
 pub fn browse(url: &str) { #[cfg(feature = "drive")] crate::drive::note("opened", url); if !cfg!(feature = "drive") { hand_over(url.as_ref()); } }
 /// A folder in Finder, Explorer or Files.
 pub fn folder(p: &Path) { #[cfg(feature = "drive")] crate::drive::note("folder", &p.to_string_lossy()); if !cfg!(feature = "drive") { hand_over(p.as_os_str()); } }
+/// A Flatpak or Snap can't see Downloads. The packages' launchers say which kind they are. A test build only asks when it's told to.
+pub fn shut_in() -> bool { cfg!(target_os = "linux") && shut_in_by(std::env::var("KAKUEKI_PACKAGE").ok().as_deref()) && (!cfg!(feature = "drive") || std::env::var_os("KAKUEKI_TEST_CHOOSER").is_some()) }
+fn shut_in_by(package: Option<&str>) -> bool { matches!(package, Some("flatpak" | "snap")) }
+/// Asks where a file should go, and moves it there. Nothing means the person changed their mind. GTK asks through the system, which then lets the app write to that one place.
+#[cfg(target_os = "linux")]
+pub fn save_as(from: &Path, name: &str) -> Option<std::io::Result<PathBuf>> {
+    use gtk::{FileChooserAction, FileChooserNative, ResponseType, prelude::*}; let d = FileChooserNative::new(Some("Save"), None::<&gtk::Window>, FileChooserAction::Save, Some("Save"), Some("Cancel")); d.set_current_name(name); d.set_do_overwrite_confirmation(true);
+    let to = (d.run() == ResponseType::Accept).then(|| d.filename().ok_or_else(|| std::io::Error::other("that isn't a folder on this computer"))); let done = to.map(|t| t.and_then(|t| std::fs::copy(from, &t).map(|_| t))); let _ = std::fs::remove_file(from); done
+}
 fn hand_over(what: &OsStr) {
     #[cfg(target_os = "linux")] if let Some(inside) = std::env::var_os("APPDIR").map(|d| d.to_string_lossy().into_owned()).filter(|d| !d.is_empty()) {
         let mut c = std::process::Command::new("xdg-open"); c.arg(what); for (k, v) in std::env::vars_os() { let v = v.to_string_lossy(); if v.contains(&inside) { match outside_path(&v, &inside) { Some(v) => c.env(&k, v), None => c.env_remove(&k) }; } }
@@ -86,5 +95,6 @@ mod tests {
         let (a, b) = (Area { x: 0.0, y: 25.0, w: 1440.0, h: 850.0 }, Area { x: 1440.0, y: 0.0, w: 1920.0, h: 1080.0 }); assert_eq!(place(&json!(null), &[a]), Place { size: (1240.0, 850.0), least: (380.0, 560.0), at: None }); assert_eq!(place(&json!(null), &[Area { x: 0.0, y: 0.0, w: 360.0, h: 500.0 }]).least, (360.0, 500.0));
         let far = json!({ "x": 1600, "y": 50, "width": 1000, "height": 700 }); assert_eq!(place(&far, &[a, b]).at, Some((1, 1600.0, 50.0))); assert_eq!(place(&far, &[a]).at, None, "that screen was unplugged"); assert_eq!(place(&json!({ "width": "x" }), &[]).size, (1240.0, 880.0));
     }
+    #[test] fn packages() { assert!(shut_in_by(Some("flatpak")) && shut_in_by(Some("snap"))); for p in [None, Some("deb"), Some("appimage"), Some("")] { assert!(!shut_in_by(p)); } }
     #[test] fn clean_paths() { assert_eq!(outside_path("/tmp/.mount_1/lib:/usr/lib", "/tmp/.mount_1").as_deref(), Some("/usr/lib")); assert_eq!(outside_path("/tmp/.mount_1/lib:", "/tmp/.mount_1"), None); }
 }
