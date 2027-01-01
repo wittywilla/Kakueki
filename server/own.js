@@ -73,9 +73,10 @@ export function loadOwn(dir, opt) {
 // Adds them to a course that's otherwise complete. Nothing in the built-in course moves: its stops keep their ids, their words and their grammar.
 // A word the course already has is shared, so what someone knows about it counts in both places.
 export function addOwn(own, { items, stations, spread }) {
-  const byId = new Map(items.map(i => [i.id, i])), held = [], kept = [];
+  const byId = new Map(items.map(i => [i.id, i])), held = [], kept = [], taken = (o, n) => stations.some(s => s.line === o.level && s.name === n);
   for (const o of own) {
-    if (stations.some(s => s.line === o.level && s.name === o.name)) { held.push({ file: `own-${o.id}.txt`, why: `There's already a stop called "${o.name}" on the ${o.level} line.` }); continue; }
+    // Two stops can't share a name. If an update brings one that's already here, the owner's lesson stays and gets a number. Saving a new one under a name that's taken is refused.
+    if (taken(o, o.name)) { held.push({ file: `own-${o.id}.txt`, why: `There's already a stop called "${o.name}" on the ${o.level} line.`, renamed: true }); let n = 2; while (taken(o, `${o.name} (${n})`)) n++; o.name += ` (${n})`; for (const t of o.talks) t.stop = `${o.level}/${o.name}`; }
     const take = i => { const e = o.examples.get(i.id), had = byId.get(i.id); if (!had) { items.push(i); byId.set(i.id, i); } const to = had || i; if (e?.examples.length) to.examples = [...(to.examples || []), ...e.examples]; if (e?.note && !to.note) to.note = e.note; return to.id; };
     const w = o.words.map(take), g = o.grammar.map(take), n = Math.max(1, Math.round((w.length + g.length) / 7)), a = spread(w, n), b = spread(g, n), lessons = a.map((x, k) => [...x, ...b[k]]), line = stations.filter(s => s.line === o.level), at = line.find(s => s.name === o.after && !s.own) || line.at(-1);
     let to = stations.indexOf(at) + 1; while (stations[to]?.own && stations[to].line === o.level) to++; // lessons after the same stop stay in order

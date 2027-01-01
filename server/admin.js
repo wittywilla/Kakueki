@@ -39,6 +39,8 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     'POST /api/admin/get-extra': ({ body }) => { if (!extras.download(String(body.part))) throw new Fail(400, 'That download isn\'t available for this computer.'); return { extras: extras.status() }; },
     'POST /api/admin/get-voice': () => { if (!recordings.download()) throw new Fail(400, 'This version doesn\'t have a voice to download.'); return recordings.status(); },
     'GET /api/admin/lesson': ({ url }) => plain(() => lessons.get(url.searchParams.get('file') || '')),
+    // Every lesson of ours, with what the owner changed, switched off or still has to choose after an update. With ?key=, one lesson beside its original.
+    'GET /api/admin/lessons': ({ url }) => plain(() => { const k = url.searchParams.get('key'); return k ? lessons.compare(k) : lessons.layer(); }),
     'GET /api/admin/lesson-find': ({ url }) => plain(() => lessons.find(url.searchParams.get('q'))),
     // Tries a lesson without saving it, and says which of its lines nobody has recorded.
     'POST /api/admin/lesson-check': async ({ body }) => {
@@ -59,6 +61,10 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
   const locked = {
     'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; for (const k of ['signup', 'autoBackup', 'home']) if (typeof body[k] === 'boolean') conf[k] = body[k]; save(); return { ok: true }; },
     'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(String(body.file || '')) : body.do === 'reset' ? lessons.reset(String(body.file || '')) : lessons.save(String(body.file || ''), String(body.text ?? ''), body.hash, body.keep === true, body.moves); refresh(); return r; }),
+    'POST /api/admin/lessons': ({ body }) => plain(() => {
+      const k = String(body.key || ''), does = { off: () => lessons.switch(k, false), on: () => lessons.switch(k, true), restore: () => lessons.restore(k), back: () => lessons.bringBack(body.id), choose: () => lessons.choose(String(body.file || ''), Number.isInteger(body.n) ? body.n : null, body.pick, body.hash), seen: () => lessons.seenNews() };
+      if (!Object.hasOwn(does, body.do)) throw new Fail(400, 'Nothing to do.'); const r = does[body.do](); refresh(); return r;
+    }),
     'POST /api/admin/install-update': async () => later(async () => { const u = await updates.prepare(conf.channel); backups.make('before-update'); restart(); return { version: u.version }; }),
     'POST /api/admin/go-back': () => { if (!updates.canGoBack()) throw new Fail(400, 'There\'s no earlier version to go back to.'); backups.make('before-update'); updates.goBack(); restart(); return { ok: true }; },
     'POST /api/admin/restart': () => { if (!canRestart()) throw new Fail(400, 'Kakueki can\'t restart itself here. Stop it and start it again.'); restart(); return { ok: true }; },

@@ -85,10 +85,10 @@ test('hostile and broken lessons are turned away with a reason', async t => {
   for (const [text, why] of bad) { if (!text) continue; const r = await a('admin/lesson-check', { file: FILE, text }); assert.ok(r.errors?.length, text.slice(0, 60)); assert.match(r.errors.join(' '), why); assert.doesNotMatch(r.errors.join(' '), /Cannot read|undefined/); assert.equal((await put(a, text)).status, 422); }
   assert.equal(app.content.etag, was); assert.equal((await a('admin/lesson?file=own-ABC.txt')).status, 404); assert.equal((await a('admin/lesson?file=own-../../ab.txt')).status, 404); assert.ok(!existsSync(join('lessons-own', FILE)));
 });
-test('an update that clashes with a lesson leaves that lesson out, not everyone else', async t => {
+test('an update that uses the same name for a stop leaves the owner\'s lesson where it was, with a number', async t => {
   const dir = temp(), content = temp(); cpSync(CONTENT, content, { recursive: true }); { const { a } = await open(t, { dir, contentDir: content }); await put(a, LESSON); }
   const f = join(content, 'vocab-n5.txt'); writeFileSync(f, readFileSync(f, 'utf8') + '# Grandma\'s kitchen|だいどころ|daidokoro\n茶碗蒸し|ちゃわんむし|n|savoury egg custard\n');
-  const { app } = await open(t, { dir, contentDir: content }); assert.ok(app.content.byId.has('v:茶碗蒸し:ちゃわんむし')); assert.ok(!app.content.stations.some(s => s.own)); assert.match(app.content.held[0].why, /already a stop/); assert.ok(existsSync(join(dir, 'lessons-own', FILE)), 'the lesson itself is still there');
+  const { app } = await open(t, { dir, contentDir: content }); assert.ok(app.content.byId.has('v:茶碗蒸し:ちゃわんむし')); const st = app.content.stations.find(s => s.own); assert.equal(st.name, 'Grandma\'s kitchen (2)'); assert.equal(st.id, 'N5-abc123'); assert.equal(app.content.spoken.talks.find(x => x.id === 'own-abc123').stop, 'N5/Grandma\'s kitchen (2)'); assert.match(app.content.held[0].why, /already a stop/); assert.ok(existsSync(join(dir, 'lessons-own', FILE)));
 });
 test('search finds sentences as they\'re read, not as they\'re written', async t => {
   const { a } = await open(t); const r = await a('admin/lesson-find?q=' + encodeURIComponent('私は学生')); assert.ok(r.hits.some(h => h.file === 'grammar.txt'), JSON.stringify(r).slice(0, 300)); assert.equal((await a('admin/lesson-find?q=')).hits.length, 0); const m = await a('admin/lesson-find?q=e'); assert.ok(m.more); assert.equal(m.hits.length, 60);

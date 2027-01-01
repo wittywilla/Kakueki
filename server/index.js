@@ -280,7 +280,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       res.end(JSON.stringify({ error: status === 500 ? 'Something went wrong on the server. Its log will have the details.' : e.message, ...e.more }));
     }
   });
-  return { server, db, admin, get content() { return content; }, refresh };
+  return { server, db, admin, lessons, get content() { return content; }, refresh };
 }
 
 if (process.argv[1] && realpathSync(process.argv[1]) === fileURLToPath(import.meta.url)) {
