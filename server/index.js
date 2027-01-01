@@ -14,6 +14,7 @@ import { findAll, startEngines } from './engines.js'; import { createExtras } fr
 import { createVoice } from './voice.js';
 import { createRecordings } from './recordings.js';
 import { createListening } from './listening.js';
+import { createGuides } from './guides.js';
 import { pipeline } from 'node:stream/promises';
 import { createAdmin } from './admin.js';
 import { createAccounts } from './accounts.js';
@@ -58,7 +59,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const q = {}; const sql = s => (q[s] ??= db.prepare(s));
   const tx = fn => { db.exec('BEGIN IMMEDIATE'); try { const r = fn(); db.exec('COMMIT'); return r; } catch (e) { db.exec('ROLLBACK'); throw e; } };
   const digest = t => createHash('sha256').update(t).digest('hex');
-  const accounts = createAccounts({ sql, tx, Fail });
+  const accounts = createAccounts({ sql, tx, Fail }), guides = createGuides(VERSION);
   // Browsers share cookies between ports, so the port keeps two copies on one computer from signing each other out.
   const cookie = (res, v, age) => `kakueki_${res.req.socket.localPort}=${v}; HttpOnly; SameSite=Lax; Path=/; Max-Age=${age}${secureCookie ? '; Secure' : ''}`;
   const signIn = (user, res) => {
@@ -268,6 +269,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
         const out = {}; for (const i of content.items) if ((i.kind === 'kana' ? i.script : i.kind === 'kanji' && i.level) === set && strokes.strokes[i.char]) out[i.char] = strokes.strokes[i.char];
         return res.writeHead(200, { 'Content-Type': 'application/json', 'Cache-Control': 'no-cache' }).end(JSON.stringify({ credit: strokes.credit, strokes: out }));
       }
+      if (/^\/docs(\/|$)/.test(url.pathname)) { if (await guides(req, res, { 'Content-Security-Policy': CSP }, () => !!userOf(req))) return; throw new Fail(404, 'There\'s no guide at this address. All of them are at /docs/.'); }
       const path = normalize(join(CLIENT, decodeURIComponent(url.pathname)));
       const file = path !== CLIENT && path !== CLIENT + sep && extname(path) ? path : join(CLIENT, 'index.html');
       if (!file.startsWith(CLIENT + sep)) throw new Fail(404, 'Not found.');
