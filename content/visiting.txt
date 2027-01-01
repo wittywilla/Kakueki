@@ -1,0 +1,82 @@
+# phrase | kana | plain version | meaning | who says it | note
+# Emergencies|緊急のとき|kinkyuu no toki
+助けてください|たすけてください|助けて|Please help me|you say|In real danger, just shout 助けて！ Short is fine.
+救急車を呼んでください|きゅうきゅうしゃをよんでください|救急車をお願いします|Please call an ambulance|you say|Point at one person as you say it, so they know you mean them.
+警察を呼んでください|けいさつをよんでください|警察をお願いします|Please call the police|you say|110 is the police. 119 is for a fire or an ambulance.
+救急です|きゅうきゅうです|救急車が要ります|I need an ambulance|you say|This is your answer when 119 asks if it's a fire or an ambulance.
+火事です|かじです|火が出ています|There's a fire|you say|Say this to 119 too. Get out first, then call.
+場所はここです|ばしょはここです|ここにいます|This is where I am|you say|Show a map, or read out a shop's name. The place is what they need first.
+息をしていません|いきをしていません|呼吸がありません|They're not breathing|you say|Say this straight away. The operator will tell you what to do.
+AEDを持ってきてください|えーいーでぃーをもってきてください|AEDが必要です|Please bring an AED|you say|It's a machine that can restart a heart, and it talks you through it. Stations and big buildings have them.
+英語が話せる人はいますか|えいごがはなせるひとはいますか|英語ができますか|Does anyone speak English?|you say|Swap in your own language. 119 and 110 can often add an interpreter to the call.
+大丈夫ですか|だいじょうぶですか|元気ですか|Are you all right?|you say|Say it loudly to someone who's collapsed, and tap their shoulder.
+非常口|ひじょうぐち|逃げるときに使う出口|Emergency exit|on a sign|A green sign with a running figure. Find it when you arrive anywhere new.
+# Earthquakes and storms|地震・台風|jishin taifuu
+地震です|じしんです|地面が揺れています|It's an earthquake|announcement|Get under something strong and protect your head. Don't run outside while it's shaking.
+頭を守ってください|あたまをまもってください|頭に気をつけてください|Protect your head|announcement|A bag, a cushion or your arms will do.
+津波が来ます|つなみがきます|大きい波が来ます|A tsunami is coming|announcement|Go somewhere high straight away, on foot if you can. Don't wait to see it.
+高い所に逃げてください|たかいところににげてください|高い所へ行ってください|Please get to high ground|announcement|逃げて on its own is an order to run. Follow the people around you.
+避難所はどこですか|ひなんじょはどこですか|逃げる所はどこですか|Where's the evacuation shelter?|you say|Schools and community halls are often used. You don't need to live nearby to go in.
+警報が出ています|けいほうがでています|危ないという知らせがあります|There's a warning in force|announcement|注意報 (ちゅういほう) is an advisory, one step milder.
+電車は動いていますか|でんしゃはうごいていますか|電車は走っていますか|Are the trains running?|you say|After a strong earthquake or in a big storm, trains stop so the track can be checked.
+ここは安全ですか|ここはあんぜんですか|ここは大丈夫ですか|Is it safe here?|you say|The opposite is 危ない (あぶない).
+水をもらえますか|みずをもらえますか|水をください|Could I have some water?|you say|At a shelter, もらえますか is a gentle way to ask for anything.
+外に出ないでください|そとにでないでください|中にいてください|Please don't go outside|announcement|You'll hear this in strong wind or heavy rain.
+# When you don't understand|分からないとき|wakaranai toki
+すみません、分かりません|すみません、わかりません|分からないです|Sorry, I don't understand|you say|Say it early. People would much rather explain again.
+もう一度お願いします|もういちどおねがいします|もう一回言ってください|Once more, please|you say|It works for anything: a price, a name, directions.
+ゆっくり話してください|ゆっくりはなしてください|もっとゆっくりお願いします|Please speak slowly|you say|Add もう少し (もうすこし) to ask for a little slower.
+これはどういう意味ですか|これはどういういみですか|これは何ですか|What does this mean?|you say|Point at the word on a sign or a form.
+紙に書いてもらえますか|かみにかいてもらえますか|書いてください|Could you write it down for me?|you say|Good for times, prices and addresses. You can look it up later.
+やさしい日本語でお願いします|やさしいにほんごでおねがいします|簡単な言葉で話してください|In simple Japanese, please|you say|やさしい日本語 is a real thing: many city offices train their staff to speak it.
+英語のメニューはありますか|えいごのめにゅーはありますか|英語で書いてあるメニューがありますか|Do you have a menu in English?|you say|Swap in 説明書 (せつめいしょ), instructions, or 地図 (ちず), a map.
+翻訳アプリを使ってもいいですか|ほんやくあぷりをつかってもいいですか|アプリで話してもいいですか|Is it all right if I use a translation app?|you say|Ask, then hold the phone where both of you can see it.
+合っていますか|あっていますか|これで正しいですか|Is this right?|you say|Repeat what you heard first, then ask. It catches mix-ups.
+日本語は少しだけ話せます|にほんごはすこしだけはなせます|日本語が少しできます|I speak just a little Japanese|you say|People often slow down once they hear this.
+# Hotels|ホテル|hoteru
+予約しているスミスです|よやくしているすみすです|スミスです。予約があります|I have a booking, under Smith|you say|Put your own name in. ています, because the booking is still in place.
+チェックインをお願いします|ちぇっくいんをおねがいします|泊まりに来ました|I'd like to check in, please|you say|チェックアウトをお願いします works the same way when you leave.
+パスポートを拝見します|ぱすぽーとをはいけんします|パスポートを見せてください|May I see your passport?|staff say|拝見する is a humble word for seeing something.
+荷物を預かってもらえますか|にもつをあずかってもらえますか|荷物を置いてもいいですか|Could you look after my bags?|you say|Most hotels will, before check-in and after check-out.
+朝食は何時からですか|ちょうしょくはなんじからですか|朝ご飯は何時に始まりますか|What time does breakfast start?|you say|For when it ends, change から to まで.
+お湯が出ません|おゆがでません|お湯が使えません|There's no hot water|you say|Swap in テレビがつきません for a TV that won't turn on.
+部屋を変えてもらえますか|へやをかえてもらえますか|違う部屋がいいです|Could I change rooms?|you say|Give a reason first, and it sounds softer: 少しうるさいので (すこしうるさいので).
+鍵をなくしました|かぎをなくしました|鍵がありません|I've lost my key|you say|Tell them soon, so they can block the card.
+満室です|まんしつです|部屋が全部使われています|We're fully booked|staff say|The opposite is 空室 (くうしつ), on a sign outside.
+タオルをもう一枚ください|たおるをもういちまいください|タオルがもう一つ欲しいです|Could I have another towel?|you say|枚 counts flat things, like towels, sheets and tickets.
+もう一泊できますか|もういっぱくできますか|明日も泊まれますか|Can I stay one more night?|you say|泊 counts nights: 一泊, 二泊 (にはく), 三泊 (さんぱく).
+# Food you can't eat|食べられないもの|taberarenai mono
+卵アレルギーがあります|たまごあれるぎーがあります|卵が体に合いません|I'm allergic to egg|you say|Put the food first. If it's serious, say so too, and show it in writing.
+これに小麦は入っていますか|これにこむぎははいっていますか|小麦を使っていますか|Does this have wheat in it?|you say|Soy sauce usually has wheat in it, so ask about sauces as well.
+食べると命に関わります|たべるといのちにかかわります|食べると死ぬかもしれません|It could kill me if I eat it|you say|Strong words, for when it's true. Nobody will think it's a matter of taste.
+肉と魚は食べません|にくとさかなはたべません|肉も魚も食べないです|I don't eat meat or fish|you say|Fish stock is in a lot of dishes that look vegetarian, so ask about だし too.
+だしは魚ですか|だしはさかなですか|スープに魚を使っていますか|Is the stock made from fish?|you say|だし is stock. かつおだし is made from a fish called bonito, and 昆布だし (こんぶだし) from seaweed.
+豚肉は食べられません|ぶたにくはたべられません|豚肉がだめです|I can't eat pork|you say|Lard and pork stock count too: ask about ラード and 豚骨 (とんこつ).
+お酒は入っていますか|おさけははいっていますか|お酒を使っていますか|Is there any alcohol in it?|you say|Cooking sake and mirin go into many sauces.
+抜いてもらえますか|ぬいてもらえますか|入れないで作れますか|Could you leave it out?|you say|Say what first: ねぎを抜いてもらえますか.
+同じ油で揚げていますか|おなじあぶらであげていますか|油は別ですか|Is it fried in the same oil?|you say|Worth asking if traces matter to you.
+確認してまいります|かくにんしてまいります|聞いてきます|I'll go and check|staff say|They're asking the kitchen, so give them a minute.
+ハラールの料理はありますか|はらーるのりょうりはありますか|ハラールの食べ物がありますか|Do you have any halal food?|you say|Certificates differ from place to place, so look at who issued it.
+# Shopping and tax-free|買い物・免税|kaimono menzei
+免税できますか|めんぜいできますか|税金なしで買えますか|Can I buy this tax-free?|you say|Look for a 免税 sign by the door first. Not every shop does it.
+パスポートをお願いします|ぱすぽーとをおねがいします|パスポートを出してください|Your passport, please|staff say|For tax-free shopping it has to be the real one, not a photo.
+試着してもいいですか|しちゃくしてもいいですか|着てみてもいいですか|Can I try this on?|you say|Shoes off before you step into the fitting room.
+ほかの色はありますか|ほかのいろはありますか|違う色がありますか|Do you have it in another colour?|you say|Swap in サイズ for size.
+もう少し大きいのはありますか|もうすこしおおきいのはありますか|大きいサイズがありますか|Do you have a slightly bigger one?|you say|For smaller, 小さいの (ちいさいの).
+見ているだけです|みているだけです|今は買いません|I'm just looking|you say|Say it with a smile and a small nod, and staff will leave you to it.
+返品できますか|へんぴんできますか|返すことができますか|Can I return this?|you say|Shops set their own rules, so ask before you pay. Keep the レシート.
+別々に包んでください|べつべつにつつんでください|一つずつ包んでください|Please wrap them separately|you say|Useful for presents. Ask for spare bags too: 小さい袋もください (ちいさいふくろもください).
+在庫がありません|ざいこがありません|今、店にありません|It's out of stock|staff say|They may offer to order it in: お取り寄せ (おとりよせ).
+お買い上げありがとうございます|おかいあげありがとうございます|買ってくれてありがとう|Thank you for your purchase|staff say|No answer needed. A nod is fine.
+# Clinics and medicine|病院・薬|byouin kusuri
+熱があります|ねつがあります|体が熱いです|I have a temperature|you say|Add the number if you know it: 三十八度です (さんじゅうはちどです).
+ここが痛いです|ここがいたいです|この場所が痛みます|It hurts here|you say|Point as you say it. That's all you need.
+昨日からです|きのうからです|昨日始まりました|Since yesterday|you say|The doctor will ask いつからですか, since when.
+吐き気がします|はきけがします|吐きそうです|I feel sick|you say|This is the "about to throw up" kind. Feeling generally ill is 気分が悪い (きぶんがわるい).
+保険証を持っていません|ほけんしょうをもっていません|保険がありません|I don't have health insurance here|you say|Say it at the desk before you're seen, and ask roughly what it'll cost.
+いくらぐらいかかりますか|いくらぐらいかかりますか|だいたいいくらですか|Roughly how much will it cost?|you say|かかる is for both time and money.
+薬のアレルギーがあります|くすりのあれるぎーがあります|飲めない薬があります|I'm allergic to some medicines|you say|Have the name of the medicine written down.
+妊娠しています|にんしんしています|おなかに赤ちゃんがいます|I'm pregnant|you say|Say it before any X-ray or medicine, even if it's early.
+英語の分かる先生はいますか|えいごのわかるせんせいはいますか|英語ができる先生がいますか|Is there a doctor who speaks English?|you say|Doctors are 先生 too, not only teachers.
+診断書をお願いします|しんだんしょをおねがいします|病気の証明の紙をください|I need a medical certificate, please|you say|Travel insurance often asks for one. There's usually a charge.
+歯が痛いです|はがいたいです|歯の具合が悪いです|I have toothache|you say|The dentist is 歯医者 (はいしゃ), or 歯科 (しか) on the sign.

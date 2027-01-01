@@ -3,7 +3,7 @@ import { STOP_GAMES } from './stopgames.js';
 import { MANGA } from './manga-data.js';
 import { QUESTS, TRIPS } from './quests.js';
 import { using, againAt } from './again.js';
-const LEVEL = { KANA: 1, N5: 1, N4: 2, N3: 3, N2: 4, N1: 5, EK: 2, TK: 3 };
+const LEVEL = { KANA: 1, N5: 1, N4: 2, N3: 3, N2: 4, N1: 5, EK: 2, TK: 3, VI: 1, LV: 3 };
 // Takes turns through the list, so neighbouring stops offer different things. When a level is short, it borrows from the one below.
 const turn = (all, level, at, min = 3) => { let l = level, from = all.filter(x => x.level === l); while (from.length < min && l > 1) { l--; from = [...from, ...all.filter(x => x.level === l)]; } return (from.length ? from : all)[at % (from.length || all.length)]; };
 // A trip that puts this stop's lesson to use, if there is one.

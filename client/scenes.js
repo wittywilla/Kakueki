@@ -9,12 +9,14 @@ import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
 import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
 import { wordHelp } from './quest-words.js';
 import { MANGA_WORDS } from './manga-words.js';
+import { abroadTools } from './abroad-tools.js';
+import { ABROAD_EN } from './abroad-words.js';
 import { sfx, ambience, effectsOn, setEffects } from './sound.js';
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : ms));
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
-const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
+const EN = { ...ABROAD_EN, ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 
@@ -38,7 +40,7 @@ const COINS = [1000, 500, 100, 50, 10, 5];
 
 export function playQuest(id, theme) {
   const q = QUESTS.find(x => x.id === id); if (!q) return void go('#/library/quests');
-  const g = arena(q.en, '#/library/quests'), stop = () => ambience(null); g.off(stop);
+  const g = arena(q.en, q.home || '#/library/quests'), stop = () => ambience(null); g.off(stop);
   // Repeat trips give less help: words light up, then only the line, then nothing, and choices lose their English.
   const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6), regular = trips >= 4;
   let right = 0, asked = 0, en = false, crew = null; const view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), where = q.scene;
@@ -237,6 +239,7 @@ export function playQuest(id, theme) {
       fill(panel, h('p.cue', `Platform ${got.track}, the ${got.time}.`), h('p.sentence', J(`${got.track}番線[ばんせん]=:platform number で 待[ま]ちます=待つ 。`))); voice(`${got.track}番線で待ちます。`); await next(); return live(got.track);
     },
   };
+  Object.assign(s, abroadTools(s, { panel, g, J, tell, react, judge, next, live, mood, sfx, show: (name, npc) => { view.npc = npc; show(name); }, english: () => en, count: { asked: () => asked++, right: () => right++ }, talk: w => { set.dataset.talk = w; } }));
   const fly = (from, to, k) => { if (calm() || !from?.animate) return; const a = from.getBoundingClientRect(), b = to.getBoundingClientRect(), el = html('flying', icon(k)); el.style.cssText = `left:${a.left + a.width / 2 - 24}px;top:${a.top + 8}px`; document.body.append(el); el.animate([{ transform: 'none' }, { transform: `translate(${(b.left - a.left) / 2}px,${(b.top - a.top) / 2 - 60}px) scale(1.15)`, offset: .45 }, { transform: `translate(${b.left + b.width / 2 - a.left - a.width / 2}px,${b.top - a.top}px) scale(.5)` }], { duration: 460, easing: 'ease-in' }).onfinish = () => el.remove(); };
   const fxBtn = h('button.btn.quiet', { 'aria-pressed': String(effectsOn()), onclick: e => { if (muted()) return toast('Sound is off for the whole app. You can turn it on in Settings.'); const on = !effectsOn(); setEffects(on); e.currentTarget.setAttribute('aria-pressed', String(on)); if (on) { sfx('tap'); toast('Sound effects on.'); } else toast('Sound effects off.'); } }, 'Effects');
   const enBtn = h('button.btn.quiet', { 'aria-pressed': 'false', onclick: e => { en = !en; e.currentTarget.setAttribute('aria-pressed', String(en)); panel.querySelectorAll('.tr:not(.keep)').forEach(x => { x.hidden = !en || (panel.dataset.hide === '1'); }); } }, 'English');
@@ -254,7 +257,7 @@ export function playQuest(id, theme) {
     try { const r = await api('scenes', { id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { unsaved(); }
     const got = seen(id), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
     fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`),
-      h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, 'Go again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide', { href: '#/library/quests' }, 'Back to side quests')),
+      h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, 'Go again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide', { href: q.home || '#/library/quests' }, q.home ? 'Back to this topic' : 'Back to side quests')),
       h('section', h('h2', `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), h('small', v[1])] : [h('strong', '？？？'), h('small', 'Not found yet')])))))); scrollTo(0, 0);
   }
 }
