@@ -1,13 +1,13 @@
 //! The trial's three parts. Each prints one line of JSON for each thing that happens.
 use anyhow::{Context, Result, bail};
 use iroh_relay::server::{ClientRateLimit, RelayConfig, Server, ServerConfig};
-use kakueki_remote::{Net, away, code::Code, home::{Home, WAITS}};
+use kakueki_remote::{Net, away, code::{Code, outside}, home::{Home, WAITS}};
 use serde_json::{Value, json};
 use std::{io::Write, net::SocketAddr, path::PathBuf, time::Duration};
 use tokio::io::{AsyncBufReadExt, BufReader};
 
 const HELP: &str = "kakueki-remote meet [--port N] [--rate BYTES]
-kakueki-remote home --data DIR --server 127.0.0.1:4649 [--meet URL] [--only-here]
+kakueki-remote home --data DIR --server 127.0.0.1:4649 [--meet URL] [--out NAME:PORT] [--only-here]
 kakueki-remote join --data DIR --name NAME CODE [--only-here]
 kakueki-remote away --data DIR [--port N] [--meet URL] [--near] [--only-here] [--only-meet]
 kakueki-remote id --data DIR
@@ -19,10 +19,11 @@ fn tell(v: Value) { let mut o = std::io::stdout().lock(); let _ = writeln!(o, "{
 #[tokio::main]
 async fn main() -> Result<()> {
     let mut all: Vec<String> = std::env::args().skip(1).collect(); if all.is_empty() { println!("{HELP}"); return Ok(()); } let what = all.remove(0);
-    let mut has = |n: &str| all.iter().position(|a| a == n).map(|i| all.remove(i)).is_some(); let (only_here, only_meet, near) = (has("--only-here"), has("--only-meet"), has("--near"));
+    let mut has = |n: &str| all.iter().position(|a| a == n).map(|i| all.remove(i)).is_some(); let (only_here, only_meet, near, far) = (has("--only-here"), has("--only-meet"), has("--near"), has("--far"));
     let mut take = |n: &str| all.iter().position(|a| a == n).filter(|i| i + 1 < all.len()).map(|i| { all.remove(i); all.remove(i) });
     let (data, port, meet, server, name, rate) = (take("--data").map(PathBuf::from), take("--port").map(|p| p.parse::<u16>()).transpose()?.unwrap_or(0), take("--meet").map(|m| m.parse()).transpose()?, take("--server"), take("--name").unwrap_or("A device".into()), take("--rate"));
-    let net = Net { meet, only_here, only_meet }; let data = || data.clone().context("say where to keep things, with --data");
+    let out: Vec<String> = take("--out").into_iter().collect(); if out.iter().any(|o| !outside(o)) { bail!("write the address as name:port"); }
+    let net = Net { meet, only_here, only_meet, out, far }; let data = || data.clone().context("say where to keep things, with --data");
     match what.as_str() {
         // On this computer only, and without https. A real one is iroh's own relay program, with a certificate.
         "meet" => {

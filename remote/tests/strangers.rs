@@ -8,7 +8,7 @@ use tokio::time::timeout;
 
 async fn meeting_point() -> (Server, RelayUrl) { let mut c = ServerConfig::default(); c.relay = Some(RelayConfig::new(SocketAddr::from(([127, 0, 0, 1], 0)))); let s = Server::spawn(c).await.unwrap(); let u = format!("http://{}", s.http_addr().unwrap()).parse().unwrap(); (s, u) }
 fn folder(n: &str) -> PathBuf { let d = std::env::temp_dir().join(format!("kk-remote-{}-{n}", std::process::id())); let _ = std::fs::remove_dir_all(&d); std::fs::create_dir_all(&d).unwrap(); d }
-fn here(meet: &RelayUrl) -> Net { Net { meet: Some(meet.clone()), only_here: true, only_meet: false } }
+fn here(meet: &RelayUrl) -> Net { Net { meet: Some(meet.clone()), only_here: true, ..Net::default() } }
 async fn stranger(meet: &RelayUrl, n: u8) -> Endpoint { let e = Endpoint::builder(presets::Minimal).secret_key(SecretKey::from_bytes(&[n; 32])).clear_ip_transports().bind_addr("127.0.0.1:0").unwrap().relay_mode(RelayMode::custom([meet.clone()])).bind().await.unwrap(); timeout(Duration::from_secs(20), e.online()).await.expect("no meeting point"); e }
 const NOBODY: &str = "127.0.0.1:9";
 
@@ -48,6 +48,21 @@ async fn a_code_works_once_for_a_while_and_never_by_guessing() {
     // A real code for a server that isn't this one: whoever answers has to have that server's key.
     let mut fake = h.invite(Duration::from_secs(60)); fake.server = SecretKey::from_bytes(&[9; 32]).public(); assert!(away::join(&b, &fake, "Fooled", &net).await.is_err()); assert_eq!(h.devices().len(), 1);
     h.close().await; for x in [d, a, b] { let _ = std::fs::remove_dir_all(x); }
+}
+
+// The owner opened a port, so strangers can reach it. They still get nothing, and being approved only ever happens at home.
+#[tokio::test(flavor = "multi_thread")]
+async fn from_the_internet_an_open_port_helps_only_approved_devices() {
+    let d = folder("open"); let e = Endpoint::builder(presets::Minimal).secret_key(SecretKey::from_bytes(&[4; 32])).clear_ip_transports().bind_addr("127.0.0.1:0").unwrap().relay_mode(RelayMode::Disabled).bind().await.unwrap();
+    let closed = Home::open(&d, NOBODY.parse().unwrap(), Net { only_here: true, far: true, ..Net::default() }).await.unwrap(); let to = |h: &Home| EndpointAddr::new(h.id()).with_addrs(h.at().into_iter().map(TransportAddr::Ip)); closed.allow(e.id(), "Friend").unwrap();
+    assert!(!matches!(timeout(Duration::from_secs(4), e.connect(to(&closed), WEB)).await, Ok(Ok(_))), "no port was opened, so not even a friend is heard"); closed.remove(e.id()).unwrap(); closed.close().await;
+    let h = Home::open(&d, NOBODY.parse().unwrap(), Net { only_here: true, far: true, out: vec!["home.example:4650".into()], ..Net::default() }).await.unwrap(); let code = h.invite(Duration::from_secs(60));
+    for what in [WEB, JOIN] { if let Ok(Ok(c)) = timeout(Duration::from_secs(5), e.connect(to(&h), what)).await { timeout(Duration::from_secs(5), c.closed()).await.expect("left open"); assert!(c.accept_uni().await.is_err()); } }
+    let a = folder("open-a"); assert!(away::join(&a, &code, "From far", &Net { only_here: true, ..Net::default() }).await.is_err(), "a real code works only at home"); assert!(h.devices().is_empty());
+    // A burst of rubbish from the internet doesn't keep a friend out.
+    h.allow(e.id(), "Friend").unwrap(); let s = tokio::net::UdpSocket::bind("127.0.0.1:0").await.unwrap(); for _ in 0..2000 { let _ = s.send_to(&[0xc3; 1200], h.at()[0]).await; }
+    let c = timeout(Duration::from_secs(10), e.connect(to(&h), WEB)).await.unwrap().unwrap(); assert!(timeout(Duration::from_secs(5), c.accept_uni()).await.unwrap().is_ok()); assert!(h.devices()[&e.id().to_string()].away > 0, "the owner can see that it works");
+    h.close().await; e.close().await; for x in [d, a] { let _ = std::fs::remove_dir_all(x); }
 }
 
 #[cfg(unix)]

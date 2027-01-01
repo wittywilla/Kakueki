@@ -21,7 +21,10 @@ pub const REMOVED: u32 = 16;
 
 /// How to reach the network.
 #[derive(Clone, Default)]
-pub struct Net { /** The meeting point. Without one, only devices on the same network find each other. */ pub meet: Option<RelayUrl>, /** Nothing leaves this computer. For tests. */ pub only_here: bool, /** Never by a direct path, to try what happens when a router allows none. */ pub only_meet: bool }
+pub struct Net { /** The meeting point. Without one, only devices on the same network find each other. */ pub meet: Option<RelayUrl>, /** Nothing leaves this computer. For tests. */ pub only_here: bool, /** Never by a direct path, to try what happens when a router allows none. */ pub only_meet: bool,
+    /** Where this server can be reached from the internet, as `name:port` or `address:port`. Its owner has opened that port. Empty means nobody is heard from there. */ pub out: Vec<String>,
+    /** Acts as if the other side were far away, even on this computer. For tests. */ pub far: bool }
+impl Net { pub(crate) fn near(&self, ip: IpAddr) -> bool { !self.far && near(ip) } }
 
 /// Is this address on the same network, and not on the internet?
 pub fn near(ip: IpAddr) -> bool {

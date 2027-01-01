@@ -1,5 +1,5 @@
 //! The app's side. The app opens an address on the device itself, and this passes the requests to the server at home, wherever the device is.
-use crate::{JOIN, NO, Net, REMOVED, WEB, carry::{self, Body}, code::Code, endpoint, hex, home::{Whereabouts, how}, keep, near, own_key, random};
+use crate::{JOIN, NO, Net, REMOVED, WEB, carry::{self, Body}, code::{Code, outside}, endpoint, hex, home::{Whereabouts, how}, keep, near, own_key, random};
 use anyhow::{Context, Result, bail};
 use http_body_util::{BodyExt, Empty};
 use hyper::{Method, Request, Response, StatusCode, body::Incoming as Sent, header, service::service_fn};
@@ -11,19 +11,19 @@ use tokio::{net::TcpListener, sync::{Notify, watch}, time::{Instant, timeout, ti
 
 /// The server this device has joined.
 #[derive(Clone, Serialize, Deserialize)]
-struct Server { id: EndpointId, at: Vec<SocketAddr>, meet: Option<String> }
+struct Server { id: EndpointId, at: Vec<SocketAddr>, meet: Option<String>, #[serde(default)] out: Vec<String> }
 
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum State { Looking, Direct, Meet, /** The owner removed this device while it was connected. */ Removed }
 
-struct Inner { dir: PathBuf, server: Mutex<Server>, line: watch::Sender<Option<Connection>>, state: watch::Sender<State>, hurry: Notify, /** When the line was lost, or when there was last a reason to hope. */ since: Mutex<Instant>, key: String, port: u16, near_only: bool }
+struct Inner { dir: PathBuf, server: Mutex<Server>, line: watch::Sender<Option<Connection>>, state: watch::Sender<State>, hurry: Notify, /** When the line was lost, or when there was last a reason to hope. */ since: Mutex<Instant>, key: String, port: u16, near_only: bool, far: bool }
 #[derive(Clone)] pub struct Away { ep: Endpoint, my: Arc<Inner> }
 
 /// This device's own name, to give to the server when signing in at home.
 pub fn id(dir: &Path) -> Result<EndpointId> { Ok(own_key(dir)?.public()) }
 
 /// Remembers a server that has already approved this device.
-pub fn remember(dir: &Path, c: &Code) -> Result<()> { keep(&dir.join("server.json"), &serde_json::to_vec(&Server { id: c.server, at: c.at.clone(), meet: c.meet.as_ref().map(|m| m.to_string()) })?) }
+pub fn remember(dir: &Path, c: &Code) -> Result<()> { keep(&dir.join("server.json"), &serde_json::to_vec(&Server { id: c.server, at: c.at.clone(), meet: c.meet.as_ref().map(|m| m.to_string()), out: c.out.clone() })?) }
 
 /// Uses a code to join a server. This only works at home, on the same network.
 pub async fn join(dir: &Path, c: &Code, name: &str, net: &Net) -> Result<()> {
@@ -42,7 +42,7 @@ impl Away {
         let server: Server = serde_json::from_slice(&std::fs::read(dir.join("server.json")).context("this device hasn't joined a server")?)?;
         if near_only { net.meet = None; } else if net.meet.is_none() { net.meet = server.meet.as_ref().and_then(|m| m.parse().ok()); }
         let desk = TcpListener::bind(("127.0.0.1", port)).await?; let port = desk.local_addr()?.port();
-        let away = Away { ep: endpoint(own_key(dir)?, &net, 0, vec![]).await?, my: Arc::new(Inner { dir: dir.into(), server: Mutex::new(server), line: watch::channel(None).0, state: watch::channel(State::Looking).0, hurry: Notify::new(), since: Mutex::new(Instant::now()), key: hex(&random::<32>()), port, near_only }) };
+        let away = Away { ep: endpoint(own_key(dir)?, &net, 0, vec![]).await?, my: Arc::new(Inner { dir: dir.into(), server: Mutex::new(server), line: watch::channel(None).0, state: watch::channel(State::Looking).0, hurry: Notify::new(), since: Mutex::new(Instant::now()), key: hex(&random::<32>()), port, near_only, far: net.far }) };
         tokio::spawn(away.clone().stay()); tokio::spawn(away.clone().answer(desk)); Ok(away)
     }
     /// What the app's own web view opens first. Other apps on the device can reach the port too, but they don't have this key.
@@ -54,12 +54,14 @@ impl Away {
     pub async fn close(&self) { self.ep.close().await }
 
     async fn dial(&self) -> Result<Connection> {
-        let s = self.my.server.lock().unwrap().clone(); let mut to = EndpointAddr::new(s.id).with_addrs(s.at.iter().filter(|a| near(a.ip())).map(|a| iroh::TransportAddr::Ip(*a)));
+        let s = self.my.server.lock().unwrap().clone(); let mut to = EndpointAddr::new(s.id).with_addrs(s.at.iter().filter(|a| !self.my.far && near(a.ip())).map(|a| iroh::TransportAddr::Ip(*a)));
+        // The owner's own address on the internet. It's looked up each time, because most homes' addresses change.
+        if !self.my.near_only { for o in s.out.iter().filter(|o| outside(o)).take(4) { if let Ok(Ok(all)) = timeout(Duration::from_secs(4), tokio::net::lookup_host(o.as_str())).await { to = to.with_addrs(all.take(4).map(iroh::TransportAddr::Ip)); } } }
         if !self.my.near_only && let Some(m) = s.meet.as_ref().and_then(|m| m.parse::<RelayUrl>().ok()) { to = to.with_relay_url(m); }
         let c = timeout(Duration::from_secs(12), self.ep.connect(to, WEB)).await??;
         // The first thing a server sends. Without it, this device isn't approved.
         let mut r = timeout(Duration::from_secs(12), c.accept_uni()).await??; let w: Whereabouts = serde_json::from_slice(&r.read_to_end(4000).await?)?;
-        let new = Server { id: s.id, at: w.at, meet: w.meet }; keep(&self.my.dir.join("server.json"), &serde_json::to_vec(&new)?)?; *self.my.server.lock().unwrap() = new; Ok(c)
+        let new = Server { id: s.id, at: w.at, meet: w.meet, out: w.out }; keep(&self.my.dir.join("server.json"), &serde_json::to_vec(&new)?)?; *self.my.server.lock().unwrap() = new; Ok(c)
     }
     /// Stays connected while the app is open.
     async fn stay(self) {

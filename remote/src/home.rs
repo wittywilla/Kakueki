@@ -7,24 +7,25 @@ use hyper_util::rt::TokioIo;
 use iroh::{Endpoint, EndpointId, endpoint::{Connection, Incoming, IncomingAddr, WeakConnectionHandle}};
 use serde::{Deserialize, Serialize};
 use sha2::{Digest, Sha256};
-use std::{collections::{BTreeMap, HashMap}, convert::Infallible, net::SocketAddr, path::{Path, PathBuf}, sync::{Arc, Mutex, atomic::{AtomicU32, Ordering}}, time::{Duration, Instant}};
-use tokio::{net::TcpStream, time::timeout};
+use std::{collections::{BTreeMap, HashMap}, convert::Infallible, net::SocketAddr, path::{Path, PathBuf}, sync::{Arc, Mutex}, time::{Duration, Instant}};
+use tokio::{net::TcpStream, sync::Semaphore, time::timeout};
 
 /// How long an invitation waits, and how many wrong secrets end it.
 pub const WAITS: Duration = Duration::from_secs(600);
 const TRIES: u32 = 5;
 /// Connections being set up at once. More than this and new ones are dropped, so a flood can't fill the memory.
-const ARRIVING: u32 = 32;
+/// Callers from the internet have their own count, so they can't keep out the people at home.
+const ARRIVING: usize = 32;
 
 #[derive(Clone, Serialize, Deserialize)]
-pub struct Device { pub name: String, pub added: u64, pub seen: u64 }
+pub struct Device { pub name: String, pub added: u64, pub seen: u64, /** When it last connected straight from the internet. 0 is never, so its owner can be told it hasn't worked yet. */ #[serde(default)] pub away: u64 }
 struct Invitation { hash: [u8; 32], until: Instant, tries: u32 }
 
 /// What the server tells an approved device each time, so it can find its way home later.
 #[derive(Serialize, Deserialize)]
-pub(crate) struct Whereabouts { pub at: Vec<SocketAddr>, pub meet: Option<String> }
+pub(crate) struct Whereabouts { pub at: Vec<SocketAddr>, pub meet: Option<String>, #[serde(default)] pub out: Vec<String> }
 
-struct Inner { dir: PathBuf, to: SocketAddr, net: Net, devices: Mutex<BTreeMap<String, Device>>, live: Mutex<HashMap<EndpointId, Vec<WeakConnectionHandle>>>, invitation: Mutex<Option<Invitation>>, arriving: AtomicU32 }
+struct Inner { dir: PathBuf, to: SocketAddr, net: Net, devices: Mutex<BTreeMap<String, Device>>, live: Mutex<HashMap<EndpointId, Vec<WeakConnectionHandle>>>, invitation: Mutex<Option<Invitation>>, arriving: [Arc<Semaphore>; 2] }
 #[derive(Clone)] pub struct Home { ep: Endpoint, my: Arc<Inner> }
 
 impl Home {
@@ -36,7 +37,7 @@ impl Home {
         let port = read("remote.port")?.and_then(|t| t.trim().parse().ok()).unwrap_or(0);
         let ep = match endpoint(key.clone(), &net, port, vec![WEB.to_vec()]).await { Err(_) if port != 0 => endpoint(key, &net, 0, vec![WEB.to_vec()]).await?, e => e? };
         if let Some(a) = ep.bound_sockets().iter().find(|a| a.is_ipv4()) { keep(&dir.join("remote.port"), a.port().to_string().as_bytes())?; }
-        let home = Home { ep, my: Arc::new(Inner { dir: dir.into(), to, net, devices: Mutex::new(devices), live: Mutex::default(), invitation: Mutex::new(None), arriving: AtomicU32::new(0) }) };
+        let home = Home { ep, my: Arc::new(Inner { dir: dir.into(), to, net, devices: Mutex::new(devices), live: Mutex::default(), invitation: Mutex::new(None), arriving: [Arc::new(Semaphore::new(ARRIVING)), Arc::new(Semaphore::new(ARRIVING))] }) };
         tokio::spawn(home.clone().listen()); Ok(home)
     }
     pub fn id(&self) -> EndpointId { self.ep.id() }
@@ -50,7 +51,7 @@ impl Home {
     /// Approves a device. The server calls this when someone signs in at home and their app says which key is its own.
     pub fn allow(&self, id: EndpointId, name: &str) -> Result<()> {
         let mut d = self.my.devices.lock().unwrap(); let was = d.clone(); let name: String = name.chars().filter(|c| !c.is_control()).take(40).collect();
-        d.entry(id.to_string()).and_modify(|x| x.name = name.clone()).or_insert(Device { name, added: now(), seen: 0 });
+        d.entry(id.to_string()).and_modify(|x| x.name = name.clone()).or_insert(Device { name, added: now(), seen: 0, away: 0 });
         self.save(&d).inspect_err(|_| *d = was)
     }
     /// Takes a device off the list and ends what it's doing, in that order.
@@ -66,31 +67,35 @@ impl Home {
     pub fn invite(&self, waits: Duration) -> Code {
         let secret = hex(&random::<16>()); *self.my.invitation.lock().unwrap() = Some(Invitation { hash: Sha256::digest(&secret).into(), until: Instant::now() + waits, tries: 0 });
         self.ep.set_alpns(vec![WEB.to_vec(), JOIN.to_vec()]); let h = self.clone(); tokio::spawn(async move { tokio::time::sleep(waits).await; h.inviting(); });
-        Code { server: self.id(), secret, meet: self.my.net.meet.clone(), at: self.at() }
+        Code { server: self.id(), secret, meet: self.my.net.meet.clone(), at: self.at(), out: self.my.net.out.clone() }
     }
     fn inviting(&self) -> bool { let mut i = self.my.invitation.lock().unwrap(); if i.as_ref().is_some_and(|x| Instant::now() >= x.until || x.tries >= TRIES) { *i = None; } if i.is_none() { self.ep.set_alpns(vec![WEB.to_vec()]); } i.is_some() }
 
     async fn listen(self) {
         while let Some(i) = self.ep.accept().await {
-            if !self.welcome(&i) || self.my.arriving.load(Ordering::Relaxed) >= ARRIVING { i.ignore(); continue; }
-            self.my.arriving.fetch_add(1, Ordering::Relaxed); let h = self.clone();
-            tokio::spawn(async move { let c = timeout(Duration::from_secs(10), async { i.accept()?.await.map_err(anyhow::Error::from) }).await; h.my.arriving.fetch_sub(1, Ordering::Relaxed); if let Ok(Ok(c)) = c { h.meet(c).await; } });
+            let Some(far) = self.welcome(&i) else { i.ignore(); continue };
+            // Someone on the internet first has to prove they're at the address they call from. A flood with made-up ones costs nothing, and can't be turned on others.
+            if far && !i.remote_addr_validated() { let _ = i.retry(); continue; }
+            let Ok(turn) = self.my.arriving[far as usize].clone().try_acquire_owned() else { i.ignore(); continue }; let h = self.clone();
+            tokio::spawn(async move { let c = timeout(Duration::from_secs(if far { 5 } else { 10 }), async { i.accept()?.await.map_err(anyhow::Error::from) }).await; drop(turn); if let Ok(Ok(c)) = c { h.meet(c, far).await; } });
         }
     }
     /// Decides before a single byte goes back. A handshake would tell a stranger this home's addresses, so they don't get that far.
     /// Through the meeting point, which has checked who is calling, only approved devices are heard. Nobody is heard straight from the
-    /// internet: approved devices start through the meeting point and find the direct path from there.
-    fn welcome(&self, i: &Incoming) -> bool { match i.remote_addr() { IncomingAddr::Relay { endpoint_id, .. } => self.knows(endpoint_id), IncomingAddr::Ip(a) => near(a.ip()), _ => false } }
+    /// internet unless the owner opened a port for it. Then there has to be a handshake before it's known who is calling, and strangers
+    /// are shut out right after it. The answer says whether they're calling from the internet.
+    fn welcome(&self, i: &Incoming) -> Option<bool> { match i.remote_addr() { IncomingAddr::Relay { endpoint_id, .. } => self.knows(endpoint_id).then_some(false), IncomingAddr::Ip(a) if self.my.net.near(a.ip()) => Some(false), IncomingAddr::Ip(_) => (!self.my.net.out.is_empty()).then_some(true), _ => None } }
 
-    async fn meet(&self, c: Connection) {
+    async fn meet(&self, c: Connection, far: bool) {
         // Only now is it certain who this is: the handshake proved they have the key.
         let id = c.remote_id();
+        if c.alpn() == JOIN && far { c.close(NO.into(), b""); return; } // only ever at home
         if c.alpn() == JOIN { let ok = timeout(Duration::from_secs(10), self.join(&c)).await; if !matches!(ok, Ok(Ok(()))) { c.close(NO.into(), b""); } return; }
         {   // Held together, so a device that's removed right now is either not let in or already on the list of those to cut off.
             let mut d = self.my.devices.lock().unwrap(); let Some(x) = d.get_mut(&id.to_string()) else { c.close(NO.into(), b""); return };
-            x.seen = now(); let _ = self.save(&d); let mut live = self.my.live.lock().unwrap(); let v = live.entry(id).or_default(); v.retain(|w| w.upgrade().is_some_and(|c| c.close_reason().is_none())); v.push(c.weak_handle());
+            x.seen = now(); if far { x.away = x.seen; } let _ = self.save(&d); let mut live = self.my.live.lock().unwrap(); let v = live.entry(id).or_default(); v.retain(|w| w.upgrade().is_some_and(|c| c.close_reason().is_none())); v.push(c.weak_handle());
         }
-        let news = Whereabouts { at: self.at(), meet: self.my.net.meet.as_ref().map(|m| m.to_string()) };
+        let news = Whereabouts { at: self.at(), meet: self.my.net.meet.as_ref().map(|m| m.to_string()), out: self.my.net.out.clone() };
         if let (Ok(mut s), Ok(t)) = (c.open_uni().await, serde_json::to_vec(&news)) { let _ = s.write_all(&t).await; let _ = s.finish(); }
         while let Ok((send, recv)) = c.accept_bi().await {
             let (h, c) = (self.clone(), c.clone());

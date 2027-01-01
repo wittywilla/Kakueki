@@ -22,7 +22,7 @@ export function kit(t) {
       const app = createApp({ dataDir, allowSignup: true, ...(voiceFile && { voiceFile }) }); await new Promise(r => app.server.listen(0, '127.0.0.1', r)); ends.push(() => { app.server.close(); app.server.closeAllConnections(); app.db.close(); }); return { at: `127.0.0.1:${app.server.address().port}`, app };
     },
     async meet(...a) { const p = run('meet', ...a); return { url: (await p.first('meet')).meet, p }; },
-    async home(server, meet, dir = temp()) { const p = run('home', '--data', dir, '--server', server, '--only-here', ...(meet ? ['--meet', meet] : [])); await p.first('home'); return { ...p, dir, id: p.said[0].home }; },
+    async home(server, meet, dir = temp(), ...a) { const p = run('home', '--data', dir, '--server', server, '--only-here', ...(meet ? ['--meet', meet] : []), ...a); await p.first('home'); return { ...p, dir, id: p.said[0].home }; },
     async join(home, name = 'Phone', dir = temp()) { const { code } = await home.ask('invite', 'code'), p = run('join', '--data', dir, '--name', name, '--only-here', code); await p.first('joined'); return dir; },
     async away(dir, ...a) { const p = run('away', '--data', dir, '--only-here', ...a), { open } = await p.first('open'); return { ...p, dir, open, ...(await browser(open)) }; },
   };

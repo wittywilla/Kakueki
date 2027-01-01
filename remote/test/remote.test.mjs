@@ -6,7 +6,7 @@ const LINE = '/api/tts?voice=0&text=' + encodeURIComponent('猫です'), bytes =
 const review = (app, id, n = 0) => ({ reviews: [{ id, item: app.app.content.items[n].id, skill: 'recognise', rating: 3, ts: Date.now() }] });
 
 // All at once: each has its own servers, ports and folders.
-describe('remote access', { concurrency: 9 }, () => {
+describe('remote access', { concurrency: 10 }, () => {
 
 test('pages, the course, accounts, saved answers and the voice go through unchanged, straight from device to device', async t => {
   const k = kit(t), app = await k.kakueki(), m = await k.meet(), h = await k.home(app.at, m.url), a = await k.away(await k.join(h)); await a.state('direct'); const near = 'http://' + app.at;
@@ -62,6 +62,18 @@ test('when no direct path is possible the meeting point carries it, but not the 
   const m = await k.meet(), line = await slow(new URL(m.url).port, { wait: 0, rate: 1e9 }); k.ends.push(line.close); const h = await k.home(`127.0.0.1:${big.address().port}`, `http://127.0.0.1:${line.port}`), dir = await k.join(h), a = await k.away(dir, '--only-meet'); await a.state('meet');
   const ok = await a.get('/fine'); assert.equal((await bytes(ok)).length, 1e6); const no = await a.get('/big'); assert.equal(no.status, 503); assert.match((await no.json()).error, /home Wi-Fi/); assert.ok(line.bytes > 1e6, 'it did go that way');
   const d = await k.away(dir); await d.state('direct'); assert.equal((await bytes(await d.get('/big'))).length, 25e6, 'straight to the device it is fine');
+});
+
+test('with no meeting point at all, an open port is enough, and the owner can see whether it works', async t => {
+  const k = kit(t), app = await k.kakueki(); let h = await k.home(app.at); const dir = await k.join(h), port = h.said[0].at[0].split(':')[1], seen = async () => Object.values((await h.ask('devices', 'devices')).devices)[0].away;
+  // From here on, both sides act as if they were far apart: no home address is used, and everyone calls from the internet.
+  const stop = async p => { p.p.kill('SIGKILL'); await p.gone; }; await stop(h); h = await k.home(app.at, null, h.dir, '--far'); const a = await k.away(dir, '--far'); await lost(a.get('/')); assert.equal(await seen(), 0, 'it never worked, and the owner can be told'); await stop(a);
+  // The address is a name that's looked up, as with a name for a home whose address changes. The device learns it while it's at home.
+  const out = ['--out', `localhost:${port}`]; await stop(h); h = await k.home(app.at, null, h.dir, ...out); const b = await k.away(dir); await b.state('direct'); assert.equal(await seen(), 0, 'at home is not away'); await stop(b);
+  await stop(h); h = await k.home(app.at, null, h.dir, '--far', ...out); const c = await k.away(dir, '--far'); await c.state('direct'); assert.equal((await c.post('signup', account('Nao'))).status, 200); assert.equal((await c.get('/api/state')).status, 200); assert.ok(await seen() > 0);
+  const only = await k.away(dir, '--far', '--near'); await lost(only.get('/')); await stop(only);
+  await stop(h); h = await k.home(app.at, null, h.dir, '--far', ...out); await until(() => c.get('/api/state').then(r => r.status === 200, () => false), 40000, 'coming back');
+  assert.equal((await h.ask('remove ' + Object.keys((await h.ask('devices', 'devices')).devices)[0], 'removed')).removed, true); await c.state('removed'); await lost(c.get('/'));
 });
 
 test('a whole progress of 40 MB can be sent up, either way, and arrives exactly as it was', async t => {
