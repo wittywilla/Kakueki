@@ -35,6 +35,8 @@ In the app's data, a word gains `examples`, a list of `{ jp, en }`, and `note`. 
 
 ## Everything else
 
+Writing about LGBTQ+ people? Read [INCLUSION.md](INCLUSION.md) first.
+
 Everything must be original writing. The JLPT publishes no official lists, so choose items commonly taught at each level. Run `npm test` to check it.
 
 ## Conversations and Ekimae Radio

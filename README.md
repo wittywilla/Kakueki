@@ -40,7 +40,7 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 |---|---|
 | **Lessons** | 4,037 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
 | **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
-| **Reading** | 34 stories, 71 manga, 32 side quests, a town newspaper with 43 articles, and news in brief. Tap any word to look it up. |
+| **Reading** | 34 stories, 71 manga, 32 side quests, a town newspaper with 44 articles, and news in brief. Tap any word to look it up. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
 | **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |
 | **Reviews that adapt** | Each word comes back just before you'd forget it. Progress shows what you've learned *and* what you still remember. |
@@ -91,6 +91,7 @@ Every lesson, story and announcement is read aloud by the same natural voice, on
 Lessons are plain text files, so you can fix a sentence without knowing how to code.
 
 - [Write lessons and stories](docs/CONTENT.md)
+- [How we write about LGBTQ+ people, and who we learned it from](docs/INCLUSION.md)
 - [Change the course without losing anyone's progress](docs/COURSE-UPDATES.md)
 - [How changes travel from testing to a release](docs/RELEASE-CHANNELS.md)
 - [All the documentation](docs/README.md)

@@ -41,9 +41,10 @@
 ! Say the whole word. The short form レズ is often used as an insult.
 @ バイセクシュアル|バイセクシュアル
 - {バイセクシュアル} の 友達[ともだち] が 、 いい 本[ほん] を 教[おし]えて くれました 。|A bisexual friend told me about a good book.
+! Say the whole word. Some people find the short form バイ hurtful.
 @ トランスジェンダー|トランスジェンダー
 - アカリさん は {トランスジェンダー} の 女性[じょせい] で 、 電車[でんしゃ] の 運転士[うんてんし] です 。|Akari's a trans woman, and she drives trains.
-! It describes someone, as in トランスジェンダーの女性. People also say トランス女性 (trans woman) and トランス男性 (trans man).
+! It describes someone, as in トランスジェンダーの女性. People also say トランス女性 (trans woman) and トランス男性 (trans man). Never 元男性 or 元女性 ("former man", "former woman").
 @ ノンバイナリー|ノンバイナリー
 - リン は {ノンバイナリー} な ので 、 「 さん 」 を つけて 呼[よ]んで います 。|Rin's non-binary, so I call them Rin-san.
 ! さん suits everybody, which makes it a safer choice than くん or ちゃん.

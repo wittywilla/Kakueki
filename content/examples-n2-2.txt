@@ -4,6 +4,7 @@
 ! It's 指向, a direction. 嗜好 and 志向 sound the same, but mean a taste and an aim, so they're wrong here.
 @ 性自認|せいじにん
 - {性自認[せいじにん]} に 合[あ]った 制服[せいふく] を 選[えら]べる 学校[がっこう] が 増[ふ]えて いる 。|More and more schools let pupils choose the uniform that fits their gender identity.
+! You may hear 心の性 and 体の性 ("heart" and "body" gender), but LGBTQ+ groups call them inaccurate. They say 性自認, and 出生時に割り当てられた性別 (the sex assigned at birth).
 @ 性的少数者|せいてきしょうすうしゃ
 - 市[し] は {性的少数者[せいてきしょうすうしゃ]} の ため の 相談[そうだん] 窓口[まどぐち] を 設[もう]けた 。|The city has set up an advice desk for LGBTQ+ people.
 ! This is the formal word, used in news and official papers. In conversation, people say LGBTQ or name the group they mean.

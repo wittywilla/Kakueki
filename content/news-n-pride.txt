@@ -5,8 +5,8 @@
 私[わたし] は 電車[でんしゃ] の 運転士[うんてんし] です 。|I'm a train driver.
 毎朝[まいあさ] 、 四時[よじ] に 起[お]きます 。 とても 眠[ねむ]い です 。|I get up at four every morning. I'm very sleepy.
 
-子供[こども] の 時[とき] 、 みんな は 私[わたし] に 「 元気[げんき] な 男[おとこ]の子[こ] です ね 」 と 言[い]いました 。|When I was a child, everyone said to me, "What a lively boy!"
-でも 、 私[わたし] は 女[おんな]の子[こ] でした 。|But I was a girl.
+私[わたし] は トランスジェンダー です 。 「 アカリ 」 は 、 自分[じぶん] で 選[えら]んだ 名前[なまえ] です 。|I'm transgender. Akari is the name I chose for myself.
+夜[よる] の 駅[えき] の 明[あ]かり が 、 大好[だいす]き です から 。|It means "light", and I love the lights of a station at night.
 今[いま] は 、 みんな 「 アカリさん 」 と 呼[よ]びます 。 とても 嬉[うれ]しい です 。|Now everyone calls me Akari, and that makes me very happy.
 
 休[やす]み の 日[ひ] も 、 電車[でんしゃ] に 乗[の]ります 。|On my days off, I ride trains, too.
@@ -18,7 +18,7 @@
 + 友達[ともだち] に 会[あ]います 。|I see my friends.
 + 家[いえ] で 寝[ね]ます 。|I sleep at home.
 + 私[わたし] も 電車[でんしゃ] に 乗[の]ります 。|I ride trains, too.
-~ Akari is a transgender woman. You'll meet her again at N4, and hear her on the radio at N3.
+~ You'll meet Akari again at N4, hear her on the radio at N3, and read her column at N2.
 
 @ w-n3-rainbow | N3 | Our town | Town news | 虹色[にじいろ] の 電車[でんしゃ] が 走[はし]った 日[ひ]|The day the rainbow train ran | train-in | アオイ
 六月[ろくがつ] の 最初[さいしょ] の 日曜日[にちようび] 、 駅前[えきまえ] で 初[はじ]めて 「 虹[にじ] の パレード 」 が 開[ひら]かれた 。|On the first Sunday in June, the town held its first ever Rainbow Parade in front of the station.
@@ -42,6 +42,31 @@
 + 小[ちい]さな 町[まち] な ので 、 夏祭[なつまつ]り だけ です 。|It's a small town, so there's only the summer festival.
 + パレード は ありません が 、 あれば 参加[さんか] したい です 。|We don't have a parade, but I'd join in if we did.
 ~ Japan's Pride events are called プライドパレード or レインボーパレード. Tokyo's fills Yoyogi Park in June.
+
+@ w-n2-out | N2 | Work | Column | 「 言[い]う 」 は 一度[いちど] で は 終[お]わらない|You never come out just once | park-room | アカリ
+カミングアウト は 、 一度[いちど] すれば 終[お]わり だ と 思[おも]われがち だ 。|People tend to think that once you've come out, that's it.
+だが 実際[じっさい] に は 、 職場[しょくば] 、 友人[ゆうじん] 、 美容院[びよういん] と 、 新[あたら]しい 相手[あいて] に 出会[であ]う たび に 、 言[い]う か 言[い]わない か を 考[かんが]える こと に なる 。|In practice, every new job, new friend and new hairdresser means deciding all over again whether to say it.
+
+私[わたし] が 最初[さいしょ] に 話[はな]した 相手[あいて] は 、 会社[かいしゃ] の 先輩[せんぱい] だった 。 言[い]おう と 決[き]めて から 、 二年[にねん] かかった 。|The first person I told was an older colleague. It took me two years from deciding to do it.
+先輩[せんぱい] は 少[すこ]し 黙[だま]って から 、 「 話[はな]して くれて ありがとう 。 で 、 昼[ひる]ご飯[はん] は 何[なに] に する ？ 」 と 言[い]った 。|My colleague was quiet for a moment, then said, "Thank you for telling me. So, what are we having for lunch?"
+いつも と 変[か]わらない その 一言[ひとこと] が 、 何[なに] より 嬉[うれ]しかった 。|Nothing could have made me happier than that perfectly ordinary question.
+
+父[ちち] の 場合[ばあい] は 違[ちが]った 。 長[なが]い メッセージ を 送[おく]った が 、 返事[へんじ] が 来[き]た の は 一[いっ]か月[げつ] 後[ご] だ 。|With my father it was different. I sent a long message, and the reply took a month to come.
+「 駅弁[えきべん] 、 何[なに] が いい ？ アカリ 」 。 それ が 、 父[ちち] の 答[こた]え だった 。|"Which station lunch box would you like, Akari?" That was his answer.
+
+もちろん 、 言[い]わない と いう 選択[せんたく] も ある 。 令和元年度[れいわがんねんど] の 国[くに] の 調査[ちょうさ] で は 、 職場[しょくば] の 誰[だれ]か に 伝[つた]えて いる トランスジェンダー の 人[ひと] は 、 二割[にわり] に も 届[とど]かなかった 。|Of course, you can also choose not to say anything. In a government survey in 2019, fewer than two in ten transgender people had told anyone at work.
+言[い]う か どうか 、 いつ 誰[だれ] に 言[い]う か を 決[き]める の は 、 いつも 本人[ほんにん] だ 。|Whether to say it, and when, and to whom, is always that person's own decision.
+
+だから 、 誰[だれ]か が 話[はな]して くれた なら 、 それ は 信頼[しんらい] された と いう こと だ 。|So if someone does tell you, it means they trust you.
+うまい 返事[へんじ] は 要[い]らない 。 昼[ひる]ご飯[はん] の 話[はなし] で 、 十分[じゅうぶん] な の だ 。|You don't need a clever reply. Talking about lunch will do just fine.
+?5 筆者[ひっしゃ] は 、 先輩[せんぱい] の 言葉[ことば] の どんな 点[てん] が 嬉[うれ]しかった の です か 。 | いつも と 同[おな]じ よう に 接[せっ]して くれた 点[てん] | 昼[ひる]ご飯[はん] を ごちそう して くれた 点[てん] | すぐ に 父[ちち] へ 連絡[れんらく] して くれた 点[てん]
+?7 父[ちち] の 返事[へんじ] から 、 何[なに] が 分[わ]かります か 。 | 新[あたら]しい 名前[なまえ] を 受[う]け入[い]れて くれた こと | 怒[おこ]って いて 会[あ]いたくない こと | メッセージ を 読[よ]んで いない こと
+?9 カミングアウト する か どうか は 、 誰[だれ] が 決[き]めます か 。 | 本人[ほんにん] | 会社[かいしゃ] | 家族[かぞく]
+* 大切[たいせつ] な こと を 誰[だれ]か に 話[はな]す 時[とき] 、 どんな 返事[へんじ] が あれば 嬉[うれ]しい です か 。|When you tell someone something important, what sort of reply would you like?
++ ただ 最後[さいご] まで 聞[き]いて くれれば 、 それ で 十分[じゅうぶん] です 。|If they just hear me out, that's enough.
++ 「 話[はな]して くれて ありがとう 」 と 言[い]われたら 、 安心[あんしん] します 。|I'd feel at ease if they said, "Thank you for telling me."
++ 普段[ふだん] と 同[おな]じ よう に 接[せっ]して ほしい です 。|I'd want them to treat me just as they always do.
+~ Akari is made up, but her column draws on accounts trans people in Japan have published, and the 2019 survey is real. If you'd like to talk to someone in Japan, TELL (telljp.com) offers support in English, and Pride House Tokyo (pridehouse.jp) welcomes everyone.
 
 @ w-n1-partner | N1 | Language | Column | 「 ご主人[しゅじん] 」 と 呼[よ]ぶ 前[まえ] に|Before you say "your husband" | home-room | 先生
 相手[あいて] の 配偶者[はいぐうしゃ] を どう 呼[よ]ぶ か 。 長年[ながねん] 、 「 ご主人[しゅじん] 」 「 奥[おく]さん 」 と 言[い]って おけば 無難[ぶなん] だ と されて きた 。|What should you call someone's husband or wife? For years, "goshujin" and "okusan" were thought the safe choices.
