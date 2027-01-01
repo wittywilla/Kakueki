@@ -53,7 +53,7 @@ test('server end to end', async t => {
   const rev = { reviews: [{ id: 'a', item, skill: 'recognise', rating: 3, ts }, { id: 'a', item, skill: 'recognise', rating: 1, ts }, { id: 'b', item: 'nope', skill: 'recognise', rating: 3, ts }] };
   const r = await call('POST', '/api/reviews', rev); assert.equal(r.body.cards.length, 1); assert.equal(r.body.cards[0].reps, 1, 'a retried answer is not counted twice');
   const st = (await call('GET', '/api/state')).body; assert.equal(st.progress.levels.N5.vocab.learned, 1); assert.ok(st.progress.levels.N5.vocab.retained > 0.99); assert.equal(st.progress.levels.N5.vocab.total, Math.max(800, content.items.filter(i => i.kind === 'vocab' && i.level === 'N5').length), 'measured against the whole level, or our list once it is longer');
-  assert.deepEqual(Object.keys(st.examInfo.N5).sort(), Object.keys(content.exams.N5.map(q => q.paper).reduce((a, p) => ({ ...a, [p]: 1 }), {})).sort(), 'papers are listed separately');
+  assert.deepEqual(Object.keys(st.examInfo.N5).sort(), Object.keys(content.exams.N5.filter(q => q.paper).map(q => q.paper).reduce((a, p) => ({ ...a, [p]: 1 }), {})).sort(), 'papers are listed separately');
   assert.equal((await call('POST', '/api/journeys', { id: 'mike', score: 1, total: 2 })).status, 200); await call('POST', '/api/journeys', { id: 'mike', score: 2, total: 2 }); await call('POST', '/api/journeys', { id: 'mike', score: 0, total: 2 });
   assert.deepEqual((await call('GET', '/api/state')).body.journeys.mike, { best: 2, total: 2, times: 3 });
   const at = n => new Date(Date.now() + n * DAY).toISOString().slice(0, 10), w0 = (await call('POST', '/api/tap', { day: at(0) })).body;

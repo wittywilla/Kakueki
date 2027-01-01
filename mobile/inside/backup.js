@@ -4,6 +4,8 @@ import { GOAL } from '../shop.js';
 export const FORMAT = 1;
 const str = (v, max = 200) => typeof v === 'string' && v.length > 0 && v.length <= max, num = Number.isFinite, int = (v, lo = 0, hi = 1e9) => Number.isInteger(v) && v >= lo && v <= hi, thing = v => !!v && typeof v === 'object' && !Array.isArray(v), time = v => num(v) && v >= 0 && v < 8.64e15, skill = v => v === 'recognise' || v === 'produce', orNull = (v, ok) => v === null || ok(v);
 const part = p => thing(p) && str(p.name) && num(p.score) && num(p.max) && num(p.min), estimate = e => thing(e) && num(e.score) && num(e.need) && typeof e.pass === 'boolean' && Array.isArray(e.parts) && e.parts.every(part);
+const LETTERS = ['A', 'B', 'C', 'D', 'E', null], graded = g => thing(g) && str(g.id, 64) && ['full', 'short'].includes(g.length) && ['on', 'off', 'over'].includes(g.timer) && LETTERS.includes(g.grade) && num(g.started) && ['read', 'heard', 'answered'].every(k => int(g[k])) && ['low', 'high'].every(k => orNull(g[k], int)) && Array.isArray(g.left) && g.left.every(x => str(x));
+const order = o => Array.isArray(o) && o.length > 1 && o.length < 9 && o.every(n => int(n, 0, o.length - 1)) && new Set(o).size === o.length, test = r => r.graded === undefined || (graded(r.graded) && int(r.points, 0, 20) && r.detail.every(d => order(d.order) && int(d.answer, 0, d.order.length - 1) && orNull(d.given, n => int(n, 0, d.order.length - 1))));
 const OK = {
   cards: c => str(c.item) && skill(c.skill) && num(c.s) && c.s > 0 && num(c.d) && c.d >= 1 && c.d <= 10 && time(c.last) && time(c.due) && int(c.reps) && int(c.lapses) && int(c.rating, 1, 4),
   reviews: r => str(r.id, 64) && str(r.item) && skill(r.skill) && int(r.rating, 1, 4) && time(r.ts) && orNull(r.gap, g => num(g) && g >= 0) && orNull(r.source, s => typeof s === 'string' && s.length <= 20),
@@ -11,7 +13,7 @@ const OK = {
   scenes: s => str(s.id) && str(s.ending) && int(s.times, 1),
   writing: w => str(w.item) && int(w.stage, 0, 3) && int(w.clean, 0, 99) && int(w.tries, 0, 1e6) && time(w.ts),
   wallet: w => str(w.key) && /^(tap|goal|streak|gift|buy|scene):./.test(w.key) && int(w.amount, -1e6, 1e6) && time(w.ts),
-  exams: e => LEVELS.includes(e.level) && time(e.ts) && int(e.seconds, -2147483648, 2147483647) && thing(e.result) && int(e.result.right) && int(e.result.count) && orNull(e.result.estimate, estimate) && Array.isArray(e.result.detail) && e.result.detail.every(d => thing(d) && str(d.id) && typeof d.ok === 'boolean'),
+  exams: e => LEVELS.includes(e.level) && time(e.ts) && int(e.seconds, -2147483648, 2147483647) && thing(e.result) && int(e.result.right) && int(e.result.count) && orNull(e.result.estimate, estimate) && Array.isArray(e.result.detail) && e.result.detail.every(d => thing(d) && str(d.id) && typeof d.ok === 'boolean') && test(e.result) && (e.result.points === undefined || int(e.result.points, 0, 20)),
 };
 const FIELDS = { cards: 'item skill s d last due reps lapses rating', reviews: 'id item skill rating ts gap source', journeys: 'id best total times last', scenes: 'id ending times last', writing: 'item stage clean tries ts', wallet: 'key amount ts', exams: 'id level ts seconds result' };
 const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, writing: r => r.item, wallet: r => r.key, exams: r => r.id };

@@ -4,7 +4,7 @@ import { createStudy, Fail } from './study.js';
 import { createVoice } from './voice.js';
 const real = globalThis.fetch.bind(globalThis), here = new URL(location.href), file = async f => { const r = await real('/local/' + f); if (!r.ok) throw new Error(`${f} answered ${r.status}`); return r.json(); };
 const json = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'Content-Type': 'application/json' } }), line = createVoice('/voice.bin', real); let starting = null;
-const study = () => starting ??= Promise.all([file('course.json'), file('about.json')]).then(([course, about]) => createStudy({ course, about, file, store: createStore() })).catch(e => { starting = null; throw e; });
+const study = () => starting ??= Promise.all([file('course.json'), file('about.json')]).then(([course, about]) => createStudy({ course, about, file, store: createStore(), heard: line.has })).catch(e => { starting = null; throw e; });
 // Asks the system not to clear progress when space runs low.
 try { navigator.storage?.persist?.().catch(() => {}); } catch {}
 

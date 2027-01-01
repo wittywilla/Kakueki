@@ -121,7 +121,7 @@ export function toast(msg) { const t = document.getElementById('toast'); t.textC
 export function sheet(title, ...kids) {
   const root = document.getElementById('sheet-root'), back = document.activeElement; root.replaceChildren();
   const close = () => { d.close(); };
-  const d = h('dialog.sheet', { 'aria-label': title, onclick: e => e.target === d && close(), onclose: () => { root.replaceChildren(); back?.isConnected && back.focus?.({ preventScroll: true }); } }, h('div.sheet-in', ...kids, h('button.btn.quiet.wide', { onclick: close }, 'Close')));
+  const d = h('dialog.sheet', { 'aria-label': title, onclick: e => e.target === d && close(), onclose: () => { d.remove(); /* only this one: another may have opened since */ back?.isConnected && back.focus?.({ preventScroll: true }); } }, h('div.sheet-in', ...kids, h('button.btn.quiet.wide', { onclick: close }, 'Close')));
   root.append(d); d.showModal(); return close;
 }
 

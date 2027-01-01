@@ -169,7 +169,7 @@ export function loadContent(dataDir, dir = CONTENT) {
   const pitch = lines('pitch.txt').filter(l => !l.startsWith('#')).map(l => { const [word, kana, accent, en] = l.split('|'); return { word, kana, accent: +accent, en }; });
   const situations = JSON.parse(readFileSync(join(DIR, 'situations.json'), 'utf8'));
   const exams = {};
-  for (const l of LEVELS) { const fs = readdirSync(join(DIR, 'exams')).filter(f => new RegExp(`^${l}(-\\d+)?\\.json$`, 'i').test(f)).sort(byNumber); if (fs.length) exams[l] = fs.flatMap((f, i) => JSON.parse(readFileSync(join(DIR, 'exams', f), 'utf8')).questions.map(q => ({ ...q, paper: i + 1 }))); }
+  for (const l of LEVELS) { const fs = readdirSync(join(DIR, 'exams')).filter(f => new RegExp(`^${l}(-\\d+)?\\.json$`, 'i').test(f)).sort(byNumber); if (fs.length) exams[l] = fs.flatMap(f => { const n = +(/-(\d+)/.exec(f)?.[1] || 1); return JSON.parse(readFileSync(join(DIR, 'exams', f), 'utf8')).questions.map(q => ({ ...q, paper: n < 3 ? n : 0 })); }); } // n5.json and n5-2.json are the practice papers. The rest only go into graded tests.
 
   // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
   const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, own = new Set(items.filter(i => i.imported).map(i => i.id));
