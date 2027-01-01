@@ -45,6 +45,7 @@ $('find').onclick = async () => {
   problem(['cert', 'network', 'offline'].includes(r.no) ? say[r.no] : 'We couldn\'t find it by name. Not every phone and router allows that, so type the address or scan the code instead.');
 };
 $('board').onclick = () => app('open', { url: ready });
+for (const b of document.querySelectorAll('[data-inside]')) b.onclick = () => app('inside');
 $('demo').onclick = () => app('demo');
 $('keep').onclick = () => app('open', { url: server });
 $('change').onclick = () => { $('address').value = server; show('ask'); };
@@ -54,8 +55,16 @@ $('again').onclick = async () => {
 };
 for (const b of document.querySelectorAll('[data-open]')) b.onclick = () => app('browse', { url: b.dataset.open });
 
+// "full" has the course inside, so a server is optional. "lite" needs one, and so does an older app that doesn't say which it is.
+function edition(which) {
+  const full = which === 'full'; for (const x of document.querySelectorAll('[data-for]')) x.hidden = (x.dataset.for === 'full') !== full;
+  if (full) { $('title').textContent = 'Connect to a server'; $('none').textContent = 'Want your own server?'; }
+  if (which === 'lite') $('who').textContent = $('name').textContent = document.title = 'Kakueki Lite';
+}
+const reveal = () => document.body.classList.remove('wait'); setTimeout(reveal, 1500); // nothing shows until we know which app this is, so nobody reads the wrong advice
 app('start').then(s => {
-  server = s.server || null; $('scan').hidden = !s.camera; if (s.needsHttps) $('voice').textContent = 'To record your voice or study offline, you\'ll need https. It\'s free, and our guide shows you how to set it up.';
+  edition(s.edition); server = s.server || null; $('scan').hidden = !s.camera; if (s.needsHttps) $('voice').textContent = 'To record your voice or study offline, you\'ll need https. It\'s free, and our guide shows you how to set it up.';
+  reveal();
   if (server && s.why) { $('why').textContent = say[s.why] || say.timeout; $('where').textContent = short(server); return show('lost', 'think'); }
-  if (server) { $('title').textContent = 'Use another server'; $('intro').textContent = `You're connected to ${short(server)}. Each server has its own accounts and progress.`; $('keep').hidden = false; }
+  if (server) { $('title').textContent = 'Use another server'; $('intro').textContent = `You're connected to ${short(server)}. Each server has its own accounts and progress.`; $('intro').hidden = false; $('keep').hidden = false; }
 });
