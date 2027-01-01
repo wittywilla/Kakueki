@@ -2,6 +2,8 @@
 
 ## Next
 
+- **My Room:** a small Japanese house to look round and decorate, with an entrance, a tatami room, a kitchen, a bathroom, a toilet and a balcony. Tap anything to hear its name and find out how it's used. Guided walks go through coming home, having a bath and more.
+- **Much more for your points:** 149 objects, new looks for the room, over 50 more things for Mike to wear, and designs, cases, charms, sounds and gate effects for your card. Some are earned by studying. Nothing is random, nothing runs out, and points still can't be bought.
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).
 - Progress in Kakueki is part of your iPhone, iPad or Android device's own backup, if you have that turned on.

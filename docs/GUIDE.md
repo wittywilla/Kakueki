@@ -6,7 +6,7 @@ This guide starts with a tutorial, then covers each part of the app. If you don'
 
 **Tutorial:** [Your first ten minutes](#your-first-ten-minutes)
 
-**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [Search](#search) · [Settings](#settings)
+**Around the app:** [Map](#map) · [Reviews](#reviews) · [Reading](#reading) · [Games](#games) · [Writing](#writing) · [Tests](#tests) · [Progress](#progress) · [IC card and streak](#ic-card-and-streak) · [My Room](#my-room) · [Search](#search) · [Settings](#settings)
 
 **Help:** [Study offline](#study-offline) · [Accessibility](#accessibility) · [Keyboard shortcuts](#keyboard-shortcuts) · [Where your progress is](#where-your-progress-is) · [Your account](#your-account) · [Report a problem](#report-a-problem) · [Common questions](#common-questions)
 
@@ -194,6 +194,22 @@ Your **NyaPass** collects points for every answer, right or wrong. Tap in once a
 Your streak counts the days you've studied. **A break only pauses it.** It never goes back to zero, and points never expire.
 
 <br clear="right">
+
+## My Room
+
+A Japanese house of your own, and a friendly way to learn what's in one. Choose **My Room** on the map.
+
+- **Look round.** There's an entrance, a tatami room, a kitchen, a bathroom, a toilet and a balcony. Choose a room from the floor plan, or go through its doors. Time, weather and season follow your device's clock.
+- **Tap anything** to hear its name, see its reading, and find out how it's used in real life.
+- **Take a walk.** Each walk goes through something step by step, such as coming home and taking your shoes off, or having a bath.
+- **Find it** names something in Japanese, and you look for it. There's no clock.
+- **Decorate.** Drag things, tap them, or use the keyboard: arrow keys move what you've picked up, **Enter** puts it down, and **Escape** puts it back. You can undo every step, change the mats, walls, doors, garden and view, and keep up to six arrangements.
+- **Collection** shows everything there is, with its price or how it's earned. Nothing is random, nothing ever runs out, and points can't be bought.
+- **Mike's wardrobe** has hats, clothes, glasses, scarves and bags. Try anything on before you choose.
+
+There's more for your card too: designs, cases, charms, sounds and something to see as you go through the gate.
+
+Homes differ from one family and one part of Japan to another. The notes say what's common, not what's right for everyone.
 
 ## Search
 

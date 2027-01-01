@@ -30,15 +30,20 @@ const BY = new Map(GOODS.filter(g => g.type === 'station').map(g => [g.id, g])),
 // What's been put up, in the shapes My Station's picture and its day plan ask for. room is the saved arrangement, or null.
 export const stationThings = room => (room?.things || []).flatMap(([id, place]) => { const a = stationArt(id); return a ? [{ id, place, ...a }] : []; });
 export const stationExtras = room => (room?.things || []).flatMap(([id, place]) => { const x = BY.get(id)?.extra; return x ? [{ id, place, ...x }] : []; });
-const NAMES = { street: 'In front of the station', wall: 'On the wall', counter: 'On the kiosk counter', sky: 'Under the roof', platform: 'On the platform', event: 'The open space on the platform' };
+const NAMES = { street: 'Outside', wall: 'On the wall', counter: 'On the kiosk counter', sky: 'Under the roof', platform: 'On the platform', event: 'End of the platform' };
 // The sheet for choosing what goes where. places is My Station's PLACES; done() runs after each change, so the picture can be drawn again.
 export async function decorateStation(places, done) {
-  const { owns } = await import('./collect.js'), { roomAt, keepRoom } = await import('./room.js'); let things = (roomAt('station')?.things || []).filter(s => owns(s[0]) && places.some(q => q.id === s[1])), at0 = null; const box = h('div.st-decor');
+  const { owns } = await import('./collect.js'), { roomAt, keepRoom } = await import('./room.js'); let things = (roomAt('station')?.things || []).filter(s => owns(s[0]) && places.some(q => q.id === s[1])), at0 = null, close = null; const box = h('div.st-decor');
   const title = q => { const same = places.filter(x => x.kind === q.kind && x.id !== 'event'); return q.id === 'event' ? NAMES.event : NAMES[q.kind] + (same.length > 1 ? `, ${same.indexOf(q) + 1}` : ''); }, pic = id => { const s = h('span.cl-slot', { 'aria-hidden': 'true' }); s.innerHTML = stationArt(id).svg; return s; };
   const put = (id, q) => { things = things.filter(s => s[0] !== id && s[1] !== q.id); if (id) things.push([id, q.id, 0]); void keepRoom({ place: 'station', name: '', look: {}, things }); at0 = null; draw(q.id); done?.(); };
   function draw(focus) {
     if (at0) { const mine = [...BY.values()].filter(g => suits(g, at0) && owns(g.id)), now = things.find(s => s[1] === at0.id)?.[0]; fill(box, h('h2', { tabindex: -1 }, title(at0)), mine.length ? h('div.cl-grid', mine.map(g => h('button.cl-tile', { type: 'button', 'aria-pressed': String(now === g.id), onclick: () => put(g.id, at0) }, pic(g.id), h('strong', g.name), things.some(s => s[0] === g.id) && now !== g.id && h('small', 'It\'s somewhere else now')))) : h('p', 'You don\'t have anything that goes here yet.'), now && h('button.btn.wide', { type: 'button', onclick: () => put(null, at0) }, 'Leave it empty'), h('button.btn.quiet.wide', { type: 'button', onclick: () => { const id = at0.id; at0 = null; draw(id); } }, 'Back')); box.querySelector('h2').focus({ preventScroll: true }); return; }
-    fill(box, h('h2', 'Decorate the station'), h('ul.st-places', places.map(q => { const id = things.find(s => s[1] === q.id)?.[0]; return h('li', h('button.btn.wide', { type: 'button', 'data-place': q.id, onclick: () => { at0 = q; draw(); } }, h('span', title(q)), h('small', id ? BY.get(id).name : 'Empty'))); })), h('a.btn.quiet.wide', { href: '#/room/things/mystation' }, 'See everything for the station')); if (focus) box.querySelector(`[data-place="${focus}"]`)?.focus({ preventScroll: true });
+    fill(box, h('h2', 'Decorate the station'), h('ul.st-places', places.map(q => { const id = things.find(s => s[1] === q.id)?.[0]; return h('li', h('button.btn.wide', { type: 'button', 'data-place': q.id, onclick: () => { at0 = q; draw(); } }, h('span', title(q)), h('small', id ? BY.get(id).name : 'Empty'))); })), h('a.btn.quiet.wide', { href: '#/room/things/mystation', onclick: () => close?.() }, 'See everything for the station')); if (focus) box.querySelector(`[data-place="${focus}"]`)?.focus({ preventScroll: true });
   }
-  draw(); return sheet('Decorate the station', box);
+  draw(); close = sheet('Decorate the station', box); return close;
+}
+// Everything My Station's page needs: what to pass to its picture, and the button. The page is drawn again once the sheet closes, if anything moved.
+export function stationDecor(places) {
+  const room = S.data.rooms?.find(r => r.place === 'station') || null;
+  return { things: stationThings(room), extras: stationExtras(room), button: h('button.btn', { type: 'button', onclick: async () => { let moved = false; await decorateStation(places, () => { moved = true; }); document.querySelector('#sheet-root dialog')?.addEventListener('close', () => moved && dispatchEvent(new Event('hashchange'))); } }, 'Decorate the station') };
 }
