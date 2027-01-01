@@ -181,7 +181,7 @@ export function loadContent(dataDir, dir = CONTENT) {
     phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
   for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
   const layer = readLayer(DIR); if (layer.stops) keepIds(stations, layer.stops);
-  const builtIn = [...stations], people = existsSync(join(DIR, 'talk-people.txt')) ? parsePeople(readFileSync(join(DIR, 'talk-people.txt'), 'utf8')) : {}, own = loadOwn(DIR, { people, read: { examples: parseExamples, talks: parseTalks, journeys: parseJourneys } }), { kept, held } = addOwn(own.good, { items, stations, spread });
+  const builtIn = [...stations], people = existsSync(join(DIR, 'talk-people.txt')) ? parsePeople(readFileSync(join(DIR, 'talk-people.txt'), 'utf8')) : {}, own = loadOwn(DIR, { people, read: { examples: parseExamples, talks: parseTalks, journeys: parseJourneys } }), { kept, held } = addOwn(own.good, { items, stations, spread }); for (const s of stations) if (s.own && layer.credits?.[s.own]) s.credit = layer.credits[s.own];
 
   const journeys = readdirSync(DIR).filter(f => /^journeys.*\.txt$/.test(f)).sort().flatMap(f => parseJourneys(readFileSync(join(DIR, f), 'utf8'))); journeys.push(...kept.flatMap(o => o.journeys)); const spoken = loadTalks(DIR, items, kept.flatMap(o => o.talks)), away = switchOff(layer, { stations, journeys, spoken });
   const pitch = lines('pitch.txt').filter(l => !l.startsWith('#')).map(l => { const [word, kana, accent, en] = l.split('|'); return { word, kana, accent: +accent, en }; });

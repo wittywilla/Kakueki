@@ -46,7 +46,7 @@ export function createLessons(dataDir, official) {
     // Renames inside own lessons go last, and only those that still make sense, so an update to the course can never clash with them.
     if (renamed) { const ids = new Set([...idsIn(dir), ...ownIds(dir)]), m = read(join(dir, MOVES)) ?? '', had = parseMoves(m), keep = [...parseMoves(renamed)].filter(([a, b]) => !ids.has(a) && !had.has(a) && ids.has(b)); if (keep.length) writeFileSync(join(dir, MOVES), lined(m) + keep.map(([a, b]) => `${a} -> ${b}\n`).join('')); }
     const off = original ? [] : offNow(), touched = theirs.length || Object.keys(extra).some(f => !isOwn(f));
-    writeFileSync(join(dir, 'layer.json'), JSON.stringify({ ...(touched && { stops: builtIn().stops.map(({ id, key, items }) => ({ id, key, items })) }), off: off.map(o => o.stop?.id).filter(Boolean), without: off.map(o => o.without).filter(Boolean), notices: original ? [] : notices(), said: said() }));
+    writeFileSync(join(dir, 'layer.json'), JSON.stringify({ ...(touched && { stops: builtIn().stops.map(({ id, key, items }) => ({ id, key, items })) }), off: off.map(o => o.stop?.id).filter(Boolean), without: off.map(o => o.without).filter(Boolean), notices: original ? [] : notices(), ...said() }));
     return dir;
   }
   const loads = (d, { moves = readMoves(d) } = {}) => { const c = loadContent(dataDir, d); return { c, moves, bad: problems(c, moves) }; }, sound = (extra, opt) => { const d = join(dataDir, 'lessons-try'); try { build(d, extra, undefined, opt); const { bad } = loads(d); return bad[0] || null; } catch (e) { return e.message; } finally { rmSync(d, { recursive: true, force: true }); } };
@@ -65,7 +65,7 @@ export function createLessons(dataDir, official) {
     const was = state.from1?.[f]; if (!was || was === hash(base(f))) return write1(join(based, f), base(f)); const a = text(f).split('\n'), b = base(f).split('\n'), out = [...a]; for (const [p, q, r, t] of changes(a, b).reverse()) out.splice(p, q - p, ...(r === t ? [] : [GAP])); write1(join(based, f), out.join('\n'));
   }
   const forget = f => { rmSync(join(based, f), { force: true }); delete state.seen[f]; delete state.stuck[f]; state.held = state.held.filter(x => x !== f); };
-  const dir = () => { bring(); return edited().length || owns().length || Object.keys(state.off).length || notices().length ? build(live) : official; };
+  const dir = () => { bring(); return edited().length || owns().length || Object.keys(state.off).length || notices().length || Object.keys(said().said || {}).length ? build(live) : official; };
   // What the course holds right now, remembered until a file changes.
   let now = null; const stamp = () => stampOf([official, mine, owned]) + Object.keys(state.off).join();
   function course() { const s = stamp(); if (now?.s !== s) { let c = null; try { c = loadContent(dataDir, dir()); } catch { /* nothing to compare with */ } now = { s: stamp(), c, ids: new Set(c ? allIds(c) : []) }; } return now; } const current = () => course().ids;
@@ -111,6 +111,8 @@ export function createLessons(dataDir, official) {
     const b = builtIn(), c = course().c, live = new Map((c?.stations || []).filter(s => !s.own).map(s => [`${s.line}/${s.name}`, b.stops.find(x => x.id === s.id)?.key])), mineAt = new Map((c?.stations || []).filter(s => !s.own).flatMap(s => s.items.map(i => [i, live.get(`${s.line}/${s.name}`) || `${s.line}/${s.name}`])));
     return edited().map(f => ({ file: f, hunks: differences(f, base(f), text(f), b.at, new Map([...b.at, ...mineAt])).map(h => ({ ...h, keys: [...new Set(h.keys.map(k => live.get(k) || k))] })) }));
   }
+  // Where each lesson starts: { file, line }, so it can be opened at the right place.
+  const places = () => { const b = builtIn(), at = new Map(); for (const f of readdirSync(official).filter(f => EDITABLE.test(f) && !/^(examples|kanji|grammar|briefs)/.test(f))) pieces(f, text(f)).forEach((p, i) => { const k = /^(vocab|ekimae|tokyo)/.test(f) ? p.stop : p.id; if (k && !at.has(k)) at.set(k, { file: f, line: i + 1 }); }); for (const s of course().c?.stations || []) if (!s.own) { const k = b.stops.find(x => x.id === s.id)?.key, here = at.get(`${s.line}/${s.name}`); if (k && here && !at.has(k)) at.set(k, here); } return at; };
   const waiting = () => { const b = builtIn(); return edited().filter(f => !state.stuck[f] && existsSync(join(based, f)) && read(join(based, f)) !== base(f)).flatMap(f => { const m = merge(baseOf(f), text(f), base(f)), on = pieces(f, text(f), b.at); return m.clashes.map((c, n) => ({ file: f, n, hash: hash(text(f)), before: c.before.includes(GAP) ? null : c.before, mine: c.mine, ours: c.ours, keys: [...new Set(on.slice(c.mine.length ? c.at : Math.max(0, c.at - 1), c.at + c.mine.length || 1).map(x => x.stop || x.id).filter(Boolean))] })); }); };
   // Saves several files at once, keeping everyone's progress. Used for putting things back, where nobody is asked about renames.
   function swap(files, bases, what) {
@@ -151,7 +153,7 @@ export function createLessons(dataDir, official) {
     reset(f) { known(f); if (isOwn(f)) throw new Refused(404, 'This lesson is your own, so there\'s no original to go back to.'); keepMine({ key: f, name: f }, { [f]: base(f) }); return this.get(f); },
     // What's different from the built-in course: every lesson of ours, whether it's changed or off, and what's waiting for the owner to choose.
     layer() {
-      const b = builtIn(), d = different(), n = new Map(); for (const f of d) for (const h of f.hunks) for (const k of h.keys) n.set(k, (n.get(k) || 0) + 1); const off = new Set(offNow().flatMap(o => o.stop?.key || o.without || [])), mark = x => ({ changes: n.get(x.key) || 0, off: off.has(x.key) }), known = new Set([...b.stops, ...b.more].map(x => x.key));
+      const b = builtIn(), d = different(), n = new Map(); for (const f of d) for (const h of f.hunks) for (const k of h.keys) n.set(k, (n.get(k) || 0) + 1); const off = new Set(offNow().flatMap(o => o.stop?.key || o.without || [])), where = places(), mark = x => ({ changes: n.get(x.key) || 0, off: off.has(x.key), ...where.get(x.key) }), known = new Set([...b.stops, ...b.more].map(x => x.key));
       return { stops: b.stops.map(x => ({ key: x.key, id: x.id, line: x.line, name: x.name, jp: x.jp, ...mark(x) })), more: b.more.map(x => ({ ...x, ...mark(x) })), rest: [...n].filter(([k]) => !known.has(k)).map(([key, changes]) => ({ key, changes, files: d.filter(f => f.hunks.some(h => h.keys.includes(key))).map(f => f.file) })), waiting: waiting(), stuck: { ...state.stuck }, held: [...state.held], news: state.news, kept: keptList() };
     },
     // One lesson beside its original: every place where they differ.
@@ -181,6 +183,10 @@ export function createLessons(dataDir, official) {
     seenNews() { state.news = null; keep(); return { ok: true }; },
     // The built-in course with the owner's own lessons, but without their changes to ours. For people who'd rather have the originals.
     original() { if (!owns().length) return official; return build(join(dataDir, 'lessons-original'), {}, undefined, { original: true }); },
+    // What the owner changed in our lessons, and the same things as they were. For finding lines that have no recording.
+    altered() {
+      const c = course().c, o = loadContent(dataDir, official), pick = (c, other) => { const same = (a, b) => JSON.stringify(a) === JSON.stringify(b), by = (l, k) => new Map(l.map(x => [x.id, x])), was = by(other.items), talks = by(other.spoken.talks), js = by(other.journeys); return { items: c.items.filter(i => !i.own && !same(i, was.get(i.id))), talks: [...c.spoken.talks, ...c.spoken.radio].filter(t => !t.id.startsWith('own-') && !same(t, talks.get(t.id) || other.spoken.radio.find(x => x.id === t.id))), journeys: c.journeys.filter(j => !j.id.startsWith('own-') && !same(j, js.get(j.id))), people: Object.fromEntries(Object.entries(c.spoken.people).map(([n, p]) => [n, p.voice])) }; }; return { now: pick(c, o), was: pick(o, c) };
+    },
     course: () => course().c, text, files: () => ({ edited: edited(), own: owns() }), voices(fn) { said = fn; },
   };
   function keptList(full) { return ls(keptIn, f => /^\d+\.json$/.test(f)).sort().reverse().map(f => { const k = JSON.parse(read(join(keptIn, f))); return full ? { id: f.slice(0, -5), ...k } : { id: f.slice(0, -5), key: k.key, name: k.name, jp: k.jp, ts: k.ts }; }); }
