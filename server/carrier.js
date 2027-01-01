@@ -1,4 +1,4 @@
-// The desktop app's page can't reach another server itself, so this carries its requests there. The phone apps do the same in their own code, by the same rules (docs/JOINING.md).
+// The desktop app's page can't reach another server itself, so this carries its requests there. The phone apps do the same in their own code, by the same rules (server/JOINING.md).
 import '../client/address.js';
 const { isHome } = globalThis.KakuekiAddress, MOST = 40e6;
 export const CARRIED = new Set(['GET /api/status', 'POST /api/salt', 'POST /api/login', 'POST /api/signup', 'POST /api/recover', 'POST /api/logout', 'GET /api/export', 'GET /api/join', 'POST /api/join', 'POST /api/join/ticket', 'POST /api/join/arrive']);

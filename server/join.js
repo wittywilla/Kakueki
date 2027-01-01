@@ -1,11 +1,11 @@
-// Joining this server from an app that has progress of its own. docs/JOINING.md describes every route here exactly, and the Rust server follows the same page.
+// Joining this server from an app that has progress of its own. server/JOINING.md describes every route here exactly, and the Rust server follows the same page.
 import { createHash, randomBytes } from 'node:crypto';
 import { combine, nothing, readBackup, settle, some, sum } from './carried.js';
 
 export const JOIN = 1, BIGGEST = 32e6, KEEP = 3, TICKET = 2 * 60000;
 const HOUR = 3600000, digest = t => createHash('sha256').update('ticket:' + t).digest('hex');
 // What went wrong, in words for someone who never saw a file: their app made it.
-const WHY = { newer: 'Your app is newer than this server, so the server can\'t take your progress yet. Its owner can update it. Nothing has changed.', big: 'There\'s more progress here than this server can take in. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t arrive in one piece. Nothing has changed, so try again.';
+const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
 const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', exams: 'id,level,ts,seconds,result' };
 
 export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn }) {
@@ -42,7 +42,7 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
       },
       // What was here before someone joined. They can save it, or send it back with "replace".
       'GET /api/join/kept': ({ user, url, res }) => {
-        const r = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, url.searchParams.get('id') || ''); if (!r?.before) throw new Fail(404, 'That copy is gone.');
+        const r = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, url.searchParams.get('id') || ''); if (!r?.before) throw new Fail(404, 'That backup is gone.');
         res.setHeader('Content-Disposition', 'attachment; filename="kakueki-before-joining.json"'); return JSON.parse(r.before);
       },
       // The app signs in on its own pages, then opens the server's. A ticket takes the sign-in across: it works once, and for two minutes.

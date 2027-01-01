@@ -1,5 +1,5 @@
 // Progress on its way from one Kakueki to another: reading the file, and combining two lots of it without losing or doubling anything.
-// A server uses this, and so does the app that carries everything, so both always agree. docs/JOINING.md describes it exactly.
+// A server uses this, and so does the app that carries everything, so both always agree. server/JOINING.md describes it exactly.
 import { LEVELS } from './content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 export const FORMAT = 1;

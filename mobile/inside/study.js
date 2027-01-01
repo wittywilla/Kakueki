@@ -41,7 +41,7 @@ export function createStudy({ course, about, file, store }) {
   const rowsOf = async d => ({ cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), scenes: d.rows('scenes'), writing: d.rows('writing'), wallet: d.rows('wallet'), exams: d.rows('exams') });
   const reads = {
     async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
-    async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That copy is gone.'); return k.file; },
+    async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That backup is gone.'); return k.file; },
     async state(d) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
