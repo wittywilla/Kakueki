@@ -1,7 +1,7 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
-import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
+import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js';
 import { voiceKey } from '../server/recordings.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
@@ -26,7 +26,7 @@ export async function voiceLines(c) {
   for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
   for (const q of exams) for (const l of q.script || []) put(l.text, { who: l.voice === 'B' ? 'B' : 'n' });
   for (const q of exams.filter(q => q.spokenOptions)) q.options.forEach((o, i) => put(`${['いち', 'に', 'さん', 'よん'][i]}。${o}`));
-  for (const [a] of [['赤い'], ['青い'], ['緑の'], ['黄色い'], ['白い'], ['黒い'], ['茶色の']]) put(`${a}電車に乗ってください。`);
+  for (const t of spoken()) marked(t); // Colour trains
   for (const t of ['いってらっしゃい', '次は、各駅。各駅です。', 'こんにちは', 'あ']) put(t);
   for (const g of Object.values(GOODS)) marked(g[0]);
   // Announcements and prices the games make up as they go

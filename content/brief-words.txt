@@ -284,3 +284,4 @@
 電動|electric, motor-driven
 区役所|ward office
 旗|flag
+塗り替えられた|was repainted
