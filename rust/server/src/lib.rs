@@ -2,8 +2,11 @@
 //! `Server::answer` takes a request and gives a response. It knows nothing about sockets or windows, so an app, a server
 //! program or a phone can share it. `http::serve` puts it on a local port.
 pub mod accounts;
+mod admin;
 pub mod course;
 pub mod db;
+mod downloads;
+mod engines;
 pub mod fsrs;
 pub mod http;
 mod learn;
@@ -14,7 +17,7 @@ use accounts::{digest, hex, random};
 use course::Content;
 use rusqlite::{Connection, params};
 use serde_json::{Map, Value, json};
-use std::{fs, path::{Path, PathBuf}, sync::{Mutex, MutexGuard}, time::{SystemTime, UNIX_EPOCH}};
+use std::{fs, path::{Path, PathBuf}, sync::{Arc, Mutex, MutexGuard, RwLock}, time::{SystemTime, UNIX_EPOCH}};
 
 pub type AnyError = Box<dyn std::error::Error + Send + Sync>;
 /// 'wasm-unsafe-eval' lets the speech model run. It doesn't allow any other kind of eval.
@@ -43,8 +46,11 @@ impl Response {
     fn with(mut self, k: &'static str, v: impl Into<String>) -> Self { self.headers.push((k, v.into())); self }
 }
 
-pub struct Server { conf: Config, content: Content, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
-pub(crate) struct User { id: i64, name: String, settings: Map<String, Value> }
+pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
+#[derive(Clone)] pub(crate) struct User { id: i64, name: String, settings: Map<String, Value> }
+/// A request that nothing in `route` knows. Each area (admin, downloads, engines) looks at it in turn.
+#[allow(dead_code)] // until the areas are filled in
+pub(crate) struct Ask<'a> { pub r: &'a Request, /** Like "GET /api/status". */ pub key: String, pub query: &'a str, /** Whoever is signed in. */ pub user: &'a User, /** Their session, for things that need the password again. */ pub token: &'a str }
 
 impl Server {
     pub fn open(conf: Config) -> Result<Server, AnyError> {
@@ -52,10 +58,14 @@ impl Server {
         let saved = db::one(&db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from));
         let secret = match saved { Some(s) => s, None => { let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; v } };
         let dirs: Vec<_> = [conf.data.join("recordings")].into_iter().chain(conf.voice.iter().cloned()).collect(); let voice = voice::Voice::find(&dirs, &content.rules.voice.file);
-        Ok(Server { conf, content, voice, db: Mutex::new(db), secret, tries: Default::default() })
+        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), secret, tries: Default::default() })
     }
     pub fn voice_clips(&self) -> usize { self.voice.as_ref().map_or(0, |v| v.clips()) }
-    pub fn items(&self) -> usize { self.content.items.len() }
+    pub fn items(&self) -> usize { self.content().items.len() }
+    /// The course as it is now. Hold on to one copy for a whole answer, because `teach` can change it at any time.
+    pub(crate) fn content(&self) -> Arc<Content> { self.content.read().unwrap_or_else(|e| e.into_inner()).clone() }
+    /// Puts a new course in place without stopping. Answers already being made keep the old one.
+    pub fn teach(&self, c: Content) { *self.content.write().unwrap_or_else(|e| e.into_inner()) = Arc::new(c); }
     fn db(&self) -> MutexGuard<'_, Connection> { self.db.lock().unwrap_or_else(|e| e.into_inner()) }
 
     /// Never fails: a mistake becomes an answer with an explanation.
@@ -76,7 +86,7 @@ impl Server {
     }
 
     fn route(&self, r: &Request, path: &str, query: &str, token: Option<String>, user: Option<User>) -> Result<Response, Fail> {
-        let c = &self.content; let q = |k: &str| form_urlencoded::parse(query.as_bytes()).find(|(n, _)| n == k).map(|(_, v)| v.into_owned()).unwrap_or_default();
+        let c = self.content(); let q = |k: &str| form_urlencoded::parse(query.as_bytes()).find(|(n, _)| n == k).map(|(_, v)| v.into_owned()).unwrap_or_default();
         let who = || user.as_ref().ok_or_else(|| Fail::new(401, "Please sign in first."));
         let ok = |v: Value| Ok(Response::json(200, &v));
         match (r.method.as_str(), path) {
@@ -135,7 +145,10 @@ impl Server {
                 let (f, bytes) = self.listening(&p[15..]).ok_or_else(|| Fail::new(404, "That isn't on this server yet."))?;
                 Ok(Response { status: 200, headers: vec![("content-type", "application/octet-stream".into()), ("content-length", bytes.to_string()), ("cache-control", "private, no-store".into())], body: Body::File(f) })
             }
-            _ => Err(Fail::new(404, "Not found.")),
+            _ => {
+                let a = Ask { r, key: format!("{} {path}", r.method), query, user: who()?, token: token.as_deref().unwrap_or("") };
+                for area in [admin::route, downloads::route, engines::route] { if let Some(done) = area(self, &a)? { return Ok(done); } } Err(Fail::new(404, "Not found."))
+            }
         }
     }
 
@@ -162,7 +175,7 @@ impl Server {
         let used = || Fail::new(409, "Someone's already using that name."); if taken(&self.db(), &name)? { return Err(used()); }
         accounts::need(b, &["salt", "key", "recovery"])?; let pass = accounts::hash_key(&text(b, "key")); // slow on purpose, so the database isn't held meanwhile
         if closed()? { return Err(Fail::new(403, "This server already has an account.")); } let db = self.db(); if taken(&db, &name)? { return Err(used()); }
-        db.execute("INSERT INTO users(name,pass,salt,recovery,created,settings) VALUES(?,?,?,?,?,?)", params![name, pass, text(b, "salt"), accounts::code_hash(&text(b, "recovery")), now(), json!({ "course": self.content.version }).to_string()])?;
+        db.execute("INSERT INTO users(name,pass,salt,recovery,created,settings) VALUES(?,?,?,?,?,?)", params![name, pass, text(b, "salt"), accounts::code_hash(&text(b, "recovery")), now(), json!({ "course": self.content().version }).to_string()])?;
         Ok(db.last_insert_rowid())
     }
 
@@ -188,11 +201,11 @@ impl Server {
         let wide = |s: &str| s.encode_utf16().count(); let notation = |c: char| matches!(c, 'ァ'..='ヶ' | 'ー' | '\'' | '/' | '、');
         if line.is_empty() || wide(line) > 400 || wide(kana) > 60 || !kana.chars().all(notation) { return Err(Fail::new(400, "Nothing to read out.")); }
         let v = self.voice.as_ref().ok_or_else(|| Fail::new(503, "The voice engine isn't responding."))?;
-        let clip = v.read(line, kana, role, &self.content.rules.cast).ok_or_else(|| Fail::new(404, "There's no recording of this yet."))?;
+        let clip = v.read(line, kana, role, &self.content().rules.cast).ok_or_else(|| Fail::new(404, "There's no recording of this yet."))?;
         let a = part(clip, range); Ok(if a.status == 416 { a } else { a.with("cache-control", "private, max-age=2592000") })
     }
     fn listening(&self, name: &str) -> Option<(PathBuf, u64)> {
-        let f = self.content.rules.listening.files.iter().find(|f| f.name == name)?;
+        let c = self.content(); let f = c.rules.listening.files.iter().find(|f| f.name == name)?;
         [self.conf.data.join("listening")].into_iter().chain(self.conf.voice.iter().map(|d| d.join("listening"))).map(|d| d.join(&f.name)).find(|p| fs::metadata(p).is_ok_and(|m| m.len() == f.bytes)).map(|p| (p, f.bytes))
     }
 
@@ -200,7 +213,7 @@ impl Server {
     fn page(&self, r: &Request, path: &str) -> Result<Response, (Fail, bool)> {
         let no = |s, t: &str| (Fail::new(s, t), false); if r.method != "GET" && r.method != "HEAD" { return Err(no(405, "Not allowed.")); }
         if let Some(set) = path.strip_prefix("/strokes/").and_then(|p| p.strip_suffix(".json")).filter(|s| matches!(*s, "hiragana" | "katakana") || course::LEVELS.contains(s)) {
-            return Ok(Response::json(200, &self.content.strokes(set).ok_or_else(|| no(404, "The stroke data isn't installed yet."))?).with("cache-control", "no-cache"));
+            return Ok(Response::json(200, &self.content().strokes(set).ok_or_else(|| no(404, "The stroke data isn't installed yet."))?).with("cache-control", "no-cache"));
         }
         if path.split('%').skip(1).any(|p| !p.as_bytes().get(..2).is_some_and(|h| h.iter().all(u8::is_ascii_hexdigit))) { return Err(no(400, "URI malformed")); }
         let path = percent_encoding::percent_decode_str(path).decode_utf8().map_err(|_| no(400, "URI malformed"))?;

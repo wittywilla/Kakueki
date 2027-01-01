@@ -1,5 +1,5 @@
 //! Stories, scenes, the shop, practice tests, "I already know this" and the export. Each of these follows a route in server/index.js.
-use crate::{DAY, Fail, Server, User, accounts::random, db, now, study::cell, text};
+use crate::{DAY, Fail, Server, User, accounts::random, course::Content, db, now, study::cell, text};
 use rusqlite::{Connection, params};
 use serde_json::{Map, Value, json};
 
@@ -31,6 +31,8 @@ pub fn grade(level: &str, questions: &[&Value], answers: &Value) -> Value {
     json!({ "sections": sections, "right": right, "count": detail.len(), "detail": detail, "estimate": estimate })
 }
 
+fn exam<'a>(c: &'a Content, level: &str) -> Result<&'a Vec<Value>, Fail> { c.rules.exams.get(level).ok_or_else(|| Fail::new(404, "No questions for that level yet.")) }
+
 impl Server {
     pub(crate) fn scenes_of(&self, db: &Connection, u: i64) -> Result<Value, Fail> {
         let mut o = Map::new(); for r in db::all(db, "SELECT id, ending, times FROM scenes WHERE user=?", [u])? { o.entry(r["id"].as_str().unwrap_or("").to_string()).or_insert_with(|| json!({}))[r["ending"].as_str().unwrap_or("")] = r["times"].clone(); } Ok(o.into())
@@ -39,9 +41,9 @@ impl Server {
     /// "I already know this": starts with a month-long memory that the first review will confirm or correct.
     pub(crate) fn known(&self, user: &User, body: &Value) -> Result<Value, Fail> {
         // Large batches are spread over more weeks, so placing someone at N3 doesn't bury them in reviews.
-        let none = vec![]; let (items, at, db) = (body["items"].as_array().unwrap_or(&none), now() as f64, self.db()); let of = body["of"].as_f64().filter(|n| *n != 0.0).unwrap_or(items.len() as f64); let days = (of / 20.0).clamp(17.0, 120.0); let mut n = 0;
+        let (none, c) = (vec![], self.content()); let (items, at, db) = (body["items"].as_array().unwrap_or(&none), now() as f64, self.db()); let of = body["of"].as_f64().filter(|n| *n != 0.0).unwrap_or(items.len() as f64); let days = (of / 20.0).clamp(17.0, 120.0); let mut n = 0;
         self.tx(&db, || {
-            for id in items.iter().take(5000).filter_map(Value::as_str).filter(|i| self.content.ids.contains(*i)) {
+            for id in items.iter().take(5000).filter_map(Value::as_str).filter(|i| c.ids.contains(*i)) {
                 let luck = f64::from(u32::from_le_bytes(random())) / 4_294_967_296.0; let due = (at + (3.0 + luck * days) * DAY as f64).round();
                 n += db.execute("INSERT OR IGNORE INTO cards VALUES(?,?,'recognise',20,5,?,?,1,0,3)", params![user.id, id, cell(at), cell(due)])?;
             } Ok(())
@@ -50,24 +52,24 @@ impl Server {
     }
 
     pub(crate) fn journey(&self, user: &User, body: &Value) -> Result<Value, Fail> {
-        let id = body["id"].as_str().filter(|i| self.content.journeys.contains(*i)).ok_or_else(|| Fail::new(404, "No such story."))?; let (best, total) = (int(&body["score"]).clamp(0, 99), int(&body["total"]).clamp(0, 99));
+        let id = body["id"].as_str().filter(|i| self.content().journeys.contains(*i)).ok_or_else(|| Fail::new(404, "No such story."))?; let (best, total) = (int(&body["score"]).clamp(0, 99), int(&body["total"]).clamp(0, 99));
         // The best score is the best share of its own total, because a story can gain questions.
         self.db().execute("INSERT INTO journeys VALUES(?,?,?,?,1,?) ON CONFLICT DO UPDATE SET total=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.total ELSE journeys.total END, best=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.best ELSE journeys.best END, times=times+1, last=excluded.last", params![user.id, id, best, total, now()])?;
         Ok(json!({ "ok": true }))
     }
 
     pub(crate) fn scene(&self, user: &User, body: &Value) -> Result<Value, Fail> {
-        let (id, end) = (text(body, "id"), text(body, "ending")); if !self.content.rules.endings.get(&id).is_some_and(|e| e.contains(&end)) { return Err(Fail::new(404, "No such ending.")); } let db = self.db();
+        let (id, end) = (text(body, "id"), text(body, "ending")); if !self.content().rules.endings.get(&id).is_some_and(|e| e.contains(&end)) { return Err(Fail::new(404, "No such ending.")); } let db = self.db();
         self.tx(&db, || {
             db.execute("INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last", params![user.id, id, end, now()])?;
-            self.credit(&db, user.id, &format!("scene:{id}:{end}"), self.content.rules.earn.ending)?; if let Some((day, _)) = crate::study::good_day(body) { self.studied(&db, user.id, &day)?; } Ok(())
+            self.credit(&db, user.id, &format!("scene:{id}:{end}"), self.content().rules.earn.ending)?; if let Some((day, _)) = crate::study::good_day(body) { self.studied(&db, user.id, &day)?; } Ok(())
         })?;
         Ok(json!({ "scenes": self.scenes_of(&db, user.id)?, "wallet": self.wallet(&db, user.id)? }))
     }
 
     pub(crate) fn buy(&self, user: &User, body: &Value) -> Result<Value, Fail> {
-        let db = self.db(); self.tx(&db, || {
-            let want = text(body, "id"); let thing = self.content.rules.shop.iter().find(|t| t.id == want).ok_or_else(|| Fail::new(404, "That is not in the shop."))?; let w = self.wallet(&db, user.id)?; let owned = w["owned"].as_array().is_some_and(|o| o.iter().any(|i| *i == *thing.id));
+        let (db, c) = (self.db(), self.content()); self.tx(&db, || {
+            let want = text(body, "id"); let thing = c.rules.shop.iter().find(|t| t.id == want).ok_or_else(|| Fail::new(404, "That is not in the shop."))?; let w = self.wallet(&db, user.id)?; let owned = w["owned"].as_array().is_some_and(|o| o.iter().any(|i| *i == *thing.id));
             if let (Some(days), false) = (thing.days.filter(|d| *d > 0), owned) { return Err(Fail::new(400, format!("You'll get this after studying for {days} days."))); }
             if let (Some(price), false) = (thing.price.filter(|p| *p > 0), owned) {
                 let points = int(&w["points"]); if points < price { return Err(Fail::new(400, format!("You need {} more points.", price - points))); }
@@ -78,13 +80,12 @@ impl Server {
         })
     }
 
-    fn exam(&self, level: &str) -> Result<&Vec<Value>, Fail> { self.content.rules.exams.get(level).ok_or_else(|| Fail::new(404, "No questions for that level yet.")) }
     /// The questions without their answers.
     pub(crate) fn questions(&self, level: &str) -> Result<Value, Fail> {
-        Ok(json!({ "questions": self.exam(level)?.iter().map(|q| q.as_object().map(|o| o.iter().filter(|(k, _)| !matches!(k.as_str(), "answer" | "explain")).map(|(k, v)| (k.clone(), v.clone())).collect::<Map<_, _>>())).collect::<Vec<_>>() }))
+        let c = self.content(); Ok(json!({ "questions": exam(&c, level)?.iter().map(|q| q.as_object().map(|o| o.iter().filter(|(k, _)| !matches!(k.as_str(), "answer" | "explain")).map(|(k, v)| (k.clone(), v.clone())).collect::<Map<_, _>>())).collect::<Vec<_>>() }))
     }
     pub(crate) fn mark(&self, user: &User, body: &Value) -> Result<Value, Fail> {
-        let level = text(body, "level"); let none = vec![]; let ids = body["ids"].as_array().unwrap_or(&none); let picked: Vec<_> = self.exam(&level)?.iter().filter(|q| ids.contains(&q["id"])).collect();
+        let level = text(body, "level"); let (none, c) = (vec![], self.content()); let ids = body["ids"].as_array().unwrap_or(&none); let picked: Vec<_> = exam(&c, &level)?.iter().filter(|q| ids.contains(&q["id"])).collect();
         if picked.is_empty() { return Err(Fail::new(400, "No questions were submitted.")); } let result = grade(&level, &picked, &body["answers"]);
         let mut kept = result.clone(); for d in kept["detail"].as_array_mut().into_iter().flatten() { d.as_object_mut().map(|d| d.shift_remove("explain")); }
         self.db().execute("INSERT INTO exams(user,level,ts,seconds,result) VALUES(?,?,?,?,?)", params![user.id, level, now(), int(&body["seconds"]), kept.to_string()])?; Ok(result)

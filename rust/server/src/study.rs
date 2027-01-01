@@ -25,7 +25,7 @@ impl Server {
 
     /// Points come from work done, right or wrong, so they are worked out from history and can never be lost.
     pub(crate) fn wallet(&self, db: &Connection, u: i64) -> Result<Value, Fail> {
-        let e = &self.content.rules.earn; let n = |t: &str| db::count(db, &format!("SELECT count(*) FROM {t} WHERE user=?"), [u]);
+        let c = self.content(); let e = &c.rules.earn; let n = |t: &str| db::count(db, &format!("SELECT count(*) FROM {t} WHERE user=?"), [u]);
         let mut points = n("reviews")? * e.answer + n("journeys")? * e.journey + n("exams")? * e.exam; let (mut owned, mut goals, mut taps) = (vec![], vec![], vec![]);
         for r in db::all(db, "SELECT key, amount FROM wallet WHERE user=? ORDER BY key", [u])? {
             points += r["amount"].as_i64().unwrap_or(0); let Some((kind, rest)) = r["key"].as_str().and_then(|k| k.split_once(':')) else { continue };
@@ -36,12 +36,12 @@ impl Server {
     pub(crate) fn credit(&self, db: &Connection, u: i64, key: &str, amount: i64) -> rusqlite::Result<usize> { db.execute("INSERT OR IGNORE INTO wallet VALUES(?,?,?,?)", params![u, key, amount, now()]) }
     /// Studying counts as tapping in. A streak counts days studied, and a gap only pauses it.
     pub(crate) fn studied(&self, db: &Connection, u: i64, day: &str) -> Result<(), Fail> {
-        self.credit(db, u, &format!("tap:{day}"), self.content.rules.earn.tap)?; let days = db::count(db, "SELECT count(*) FROM wallet WHERE user=? AND key LIKE 'tap:%'", [u])?;
-        for m in self.content.rules.milestones.iter().filter(|m| days >= m.days) { self.credit(db, u, &format!("streak:{}", m.days), m.points)?; if let Some(g) = &m.gift { self.credit(db, u, &format!("gift:{g}"), 0)?; } } Ok(())
+        self.credit(db, u, &format!("tap:{day}"), self.content().rules.earn.tap)?; let days = db::count(db, "SELECT count(*) FROM wallet WHERE user=? AND key LIKE 'tap:%'", [u])?;
+        let c = self.content(); for m in c.rules.milestones.iter().filter(|m| days >= m.days) { self.credit(db, u, &format!("streak:{}", m.days), m.points)?; if let Some(g) = &m.gift { self.credit(db, u, &format!("gift:{g}"), 0)?; } } Ok(())
     }
     fn progress(&self, db: &Connection, u: i64, at: i64) -> Result<Value, Fail> {
         let mut q = db.prepare_cached("SELECT item, skill, s, last, rating FROM cards WHERE user=?")?;
-        let cards = q.query_map([u], |r| Ok(Seen { item: r.get(0)?, produce: r.get::<_, String>(1)? != "recognise", s: r.get(2)?, last: r.get(3)?, rating: r.get(4)? }))?.collect::<Result<Vec<_>, _>>()?; Ok(self.content.progress(&cards, at as f64))
+        let cards = q.query_map([u], |r| Ok(Seen { item: r.get(0)?, produce: r.get::<_, String>(1)? != "recognise", s: r.get(2)?, last: r.get(3)?, rating: r.get(4)? }))?.collect::<Result<Vec<_>, _>>()?; Ok(self.content().progress(&cards, at as f64))
     }
 
     pub(crate) fn state(&self, user: &User) -> Result<Value, Fail> {
@@ -55,12 +55,12 @@ impl Server {
         // Real recall: first answers given at least a day after the previous one.
         let recall = db.query_row("SELECT count(*), ifnull(sum(rating>1), 0) FROM reviews WHERE user=? AND ts>? AND gap>=1", params![u, t - 30 * DAY], |r| Ok(json!({ "n": r.get::<_, i64>(0)?, "ok": r.get::<_, i64>(1)? })))?;
         let mut q = db.prepare_cached("SELECT ts, gap IS NULL AND skill='recognise', rating FROM reviews WHERE user=? AND ts>? ORDER BY ts")?; let reviews = q.query_map(params![u, t - 120 * DAY], |r| Ok(json!([r.get::<_, f64>(0)?, r.get::<_, i64>(1)?, r.get::<_, i64>(2)?])))?.collect::<Result<Vec<_>, _>>()?;
-        debug_assert_eq!(LEVELS.len(), self.content.rules.exam_info.as_object().map_or(0, |o| o.len()));
+        debug_assert_eq!(LEVELS.len(), self.content().rules.exam_info.as_object().map_or(0, |o| o.len()));
         Ok(json!({
             "now": t, "user": { "name": user.name, "owner": db::count(&db, "SELECT min(id) FROM users", [])? == u, "desktop": self.conf.desktop }, "settings": user.settings,
             "cards": list(CARDS)?, "progress": self.progress(&db, u, t)?, "wallet": self.wallet(&db, u)?, "recall": recall, "reviews": reviews,
             "journeys": keyed(list("SELECT id, best, total, times FROM journeys WHERE user=?")?, "id"), "scenes": self.scenes_of(&db, u)?, "courseError": null,
-            "writing": keyed(list("SELECT item, stage, clean, tries, ts FROM writing WHERE user=?")?, "item"), "exams": exams, "examInfo": self.content.rules.exam_info,
+            "writing": keyed(list("SELECT item, stage, clean, tries, ts FROM writing WHERE user=?")?, "item"), "exams": exams, "examInfo": self.content().rules.exam_info,
         }))
     }
 
@@ -73,12 +73,12 @@ impl Server {
     pub(crate) fn reviews(&self, user: &User, body: &Value) -> Result<Value, Fail> {
         let mut list: Vec<&Value> = body["reviews"].as_array().filter(|l| l.len() <= 2000).ok_or_else(|| Fail::new(400, "Expected a list of reviews."))?.iter().collect();
         let ts = |r: &Value| r["ts"].as_f64(); list.sort_by(|a, b| ts(a).partial_cmp(&ts(b)).unwrap_or(std::cmp::Ordering::Equal));
-        let want = user.settings.get("retention").and_then(Value::as_f64).filter(|r| *r != 0.0).unwrap_or(0.9).clamp(0.75, 0.97); let (at, u, db) = (now(), user.id, self.db()); let mut out: Map<String, Value> = Map::new();
+        let want = user.settings.get("retention").and_then(Value::as_f64).filter(|r| *r != 0.0).unwrap_or(0.9).clamp(0.75, 0.97); let (at, u, db) = (now(), user.id, self.db()); let c = self.content(); let mut out: Map<String, Value> = Map::new();
         self.tx(&db, || {
             for r in list {
                 let (Some(id), Some(item), Some(skill), Some(rating)) = (r["id"].as_str(), r["item"].as_str(), r["skill"].as_str(), r["rating"].as_f64()) else { continue };
-                let item = self.content.rules.moves.get(item).map_or(item, |s| s); // answered offline before a rename
-                if !self.content.ids.contains(item) || !matches!(skill, "recognise" | "produce") || ![1.0, 2.0, 3.0, 4.0].contains(&rating) || id.encode_utf16().count() > 64 { continue; }
+                let item = c.rules.moves.get(item).map_or(item, |s| s); // answered offline before a rename
+                if !c.ids.contains(item) || !matches!(skill, "recognise" | "produce") || ![1.0, 2.0, 3.0, 4.0].contains(&rating) || id.encode_utf16().count() > 64 { continue; }
                 if db::count(&db, "SELECT count(*) FROM reviews WHERE user=? AND id=?", params![u, id])? > 0 { continue; } // already saved: an offline answer sent again
                 let card = db.prepare_cached("SELECT s, d, last, due, reps, lapses, rating FROM cards WHERE user=? AND item=? AND skill=?")?.query_map(params![u, item, skill], |r| Ok(Card { s: r.get(0)?, d: r.get(1)?, last: r.get(2)?, due: r.get(3)?, reps: r.get(4)?, lapses: r.get(5)?, rating: r.get(6)? }))?.next().transpose()?;
                 let t = ts(r).unwrap_or(at as f64).min(at as f64).max(card.map_or(f64::MIN, |c| c.last)); let n = fsrs::review(card, rating as i64, t, want);
@@ -90,7 +90,7 @@ impl Server {
         })?;
         // Studying counts as tapping in, and meeting the daily goal pays a bonus.
         if let (Some((day, start)), Some(zone), false) = (good_day(body), body["zone"].as_f64().filter(|z| z.abs() <= 900.0), out.is_empty()) {
-            let from = start as f64 + zone * 60000.0; let rules = &self.content.rules;
+            let from = start as f64 + zone * 60000.0; let rules = &c.rules;
             self.tx(&db, || { self.studied(&db, u, &day)?; if db::count(&db, "SELECT count(*) FROM reviews WHERE user=? AND ts>=? AND ts<?", params![u, from, from + DAY as f64])? >= rules.goal { self.credit(&db, u, &format!("goal:{day}"), rules.goal_points)?; } Ok(()) })?;
         }
         Ok(json!({ "cards": out.into_iter().map(|(_, v)| v).collect::<Vec<_>>(), "wallet": self.wallet(&db, u)?, "progress": self.progress(&db, u, at)? }))
@@ -102,11 +102,11 @@ impl Server {
 
     /// Each row is the learner's current state for one character, so the newest one wins.
     pub(crate) fn writing(&self, user: &User, body: &Value) -> Result<Value, Fail> {
-        let (db, at, none) = (self.db(), now() as f64, vec![]); let rows = body["rows"].as_array().unwrap_or(&none); let whole = |v: &Value, max: f64| v.as_f64().filter(|n| n.fract() == 0.0 && (0.0..=max).contains(n));
+        let (db, at, none, c) = (self.db(), now() as f64, vec![], self.content()); let rows = body["rows"].as_array().unwrap_or(&none); let whole = |v: &Value, max: f64| v.as_f64().filter(|n| n.fract() == 0.0 && (0.0..=max).contains(n));
         self.tx(&db, || {
             for r in rows.iter().take(5000) {
                 let (Some(item), Some(stage), Some(clean), Some(tries), Some(ts)) = (r["item"].as_str(), whole(&r["stage"], 3.0), whole(&r["clean"], 99.0), whole(&r["tries"], 1e6), r["ts"].as_f64()) else { continue };
-                if !self.content.writable.contains(item) { continue; }
+                if !c.writable.contains(item) { continue; }
                 db.execute("INSERT INTO writing VALUES(?,?,?,?,?,?) ON CONFLICT DO UPDATE SET stage=excluded.stage, clean=excluded.clean, tries=excluded.tries, ts=excluded.ts WHERE excluded.ts>=writing.ts", params![user.id, item, stage as i64, clean as i64, tries as i64, at.min(fsrs::round(ts)) as i64])?;
             }
             if !rows.is_empty() && let Some((day, _)) = good_day(body) { self.studied(&db, user.id, &day)?; } Ok(())
