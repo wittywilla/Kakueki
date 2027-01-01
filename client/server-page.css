@@ -87,4 +87,4 @@ dialog{color:inherit}.sheet{width:min(30rem,calc(100% - 24px));max-width:none;ma
 @media(prefers-reduced-motion:reduce){*,*::before,*::after{animation-duration:.01ms!important;animation-iteration-count:1!important;transition-duration:.01ms!important}}
 @media(forced-colors:active){.sig{forced-color-adjust:none}.switch input{border:1px solid}}
 /* Requests to reset or delete. */
-.asks{list-style:none;margin:0;padding:0}.asks>li{display:grid;gap:4px;padding:14px 0;border-top:1px solid var(--edge)}.asks>li ul{margin:0;padding-left:1.2em}.asks .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#sv-erasing fieldset{border:0;margin:0;padding:0}#sv-erasing legend{font-weight:700;padding:0}#sv-erasing fieldset+fieldset{margin-top:6px}
+.asks{list-style:none;margin:0;padding:0}.asks>li{display:grid;gap:4px;padding:14px 20px}.asks>li+li{border-top:1px solid var(--edge)}@media(max-width:39.99em){.asks>li{padding-inline:16px}}.asks>li ul{margin:0;padding-left:1.2em}.asks .acts{display:flex;flex-wrap:wrap;gap:8px;margin-top:8px}#sv-erasing fieldset{border:0;margin:0;padding:0}#sv-erasing legend{font-weight:700;padding:0}#sv-erasing fieldset+fieldset{margin-top:6px}
