@@ -35,6 +35,8 @@ import { serverPage } from './server.js';
 import { auth, accountButtons } from './account.js';
 import { tour } from './tour.js';
 import { todayCard } from './today.js';
+import { japaneseFont } from './fonts.js';
+japaneseFont();
 
 const TABS = [['', '路', 'Map'], ['games', '遊', 'Games'], ['library', '読', 'Read'], ['tests', '試', 'Tests'], ['progress', '録', 'Progress']];
 let line = null;
