@@ -57,7 +57,15 @@ Keep your computer on with AltServer open, and your device on the same Wi-Fi or 
 2. Go to **Sources**, tap **+**, and type `https://kakueki.app/altstore/altstore.json`. Then tap **ADD**.
 3. Choose **Kakueki** or **Kakueki Lite**, and tap **FREE**. Kakueki is a big download, so use Wi-Fi.
 
-**Does AltStore close while it installs Kakueki?** That can happen on an older iPhone with little memory, because Kakueki is so big. Close your other apps, connect the cable and try again. If it still closes, use [the browser](IPHONE.md), or Kakueki Lite with a server.
+**Do you have Kakueki's file instead?** It ends in `.ipa`. Save it on your iPhone or iPad. In AltStore, go to **My Apps**, tap **+** and choose the file.
+
+**Does AltStore close while it installs Kakueki?** That may happen on an older iPhone with little memory, because Kakueki is a download of about 480 MB. Close your other apps, connect the cable and try again. If it still closes, use [the browser](IPHONE.md), or Kakueki Lite with a server.
+
+## What Kakueki asks for
+
+It's the same as in any other copy of Kakueki: the microphone for speaking, and the local network and camera if you connect to a server. It only asks when you use them, and you can say no. [What each one is for, and how to change your mind](PERMISSIONS.md)
+
+**Lesson reminders** are on their way. They've worked in a simulated iPhone, but nobody has tried them in a copy from AltStore.
 
 ## Every 7 days
 
@@ -79,4 +87,4 @@ Keep your computer on with AltServer open, and your device on the same Wi-Fi or 
 
 ## Apple's limits
 
-With a free account, you can have three apps like this at once. AltStore is one of them, so there's room for two more.
+With a free account, you can have three apps like this at once. AltStore is one of them, so there's room for two more. Kakueki and Kakueki Lite each count as one.

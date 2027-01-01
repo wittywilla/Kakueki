@@ -54,7 +54,7 @@ You need Android 8 or later.
 
 The apps are built for iOS and iPadOS 15 and later. They haven't been tested on a real older device yet, so [tell us](https://github.com/wittywilla/Kakueki/issues) if something goes wrong on yours. Before 16.4, **Say this** uses a simpler check and can't show you which sound to fix.
 
-You also need a Mac with Xcode, because Apple doesn't let people pass apps around as files.
+For now, you build the apps yourself, so you need a Mac with Xcode.
 
 1. For Kakueki, pack the course first: run `node mobile/tools/pack.mjs` in the project folder. It downloads about 520 MB once. Kakueki Lite doesn't need this.
 2. Open `mobile/ios/Kakueki.xcodeproj`.
