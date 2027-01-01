@@ -75,7 +75,7 @@ export class Doc {
   // A part of an own lesson, made when it's first needed.
   part(name, make = false) {
     let s = this.top.kids.find(x => x.name === name); if (s || !make) return s; const order = PARTS.map(p => p[0]), next = this.top.kids.find(x => order.indexOf(x.name) > order.indexOf(name)); let at = next ? next.at : this.lines.length;
-    if (!next) while (at > 0 && !this.lines[at - 1].trim()) at--; this.lines.splice(at, 0, '== ' + name); if (at === this.lines.length - 1) this.lines.push(''); this.read(); return this.part(name);
+    if (!next) while (at > 0 && !this.lines[at - 1].trim()) at--; const gap = at && this.lines[at - 1].trim() ? [''] : []; this.lines.splice(at, 0, ...gap, '== ' + name, ...(next ? [''] : [])); if (at + gap.length === this.lines.length - 1) this.lines.push(''); this.read(); return this.part(name);
   }
   // The lesson's own facts: its level, stop and so on.
   head(key) { const s = this.part('lesson')?.kids.find(k => this.get(k, 'key') === key); return s ? s.bits.slice(1).map(b => b[1]) : []; }

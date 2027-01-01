@@ -24,7 +24,7 @@ export function check(doc, { people, lex, stops = [] } = {}) {
   const section = k => doc.part(k)?.kids.filter(n => n.type !== 'set') || [], lessonWords = own ? section('words') : [], byKey = new Map(lessonWords.map(n => [get(n, 'word') + '|' + get(n, 'kana'), n]));
   if (own) {
     const [name, j, romaji] = doc.head('stop'), level = doc.head('level')[0], sec = doc.part('lesson') || null, set = k => sec?.kids.find(n => get(n, 'key') === k) || sec; if (!name) bad(set('stop'), 'name', 'Your stop needs a name.'); else if (stops.some(s => s.line === level && s.name === name)) bad(set('stop'), 'name', `There's already a stop called ${name} on this line. Pick another name.`); if (!j) bad(set('stop'), 'jp', 'Your stop needs a Japanese name.'); else if (!hasJapanese(j)) bad(set('stop'), 'jp', 'The stop\'s Japanese name isn\'t in Japanese yet.'); else if (!romaji) bad(set('stop'), 'romaji', 'Say how the Japanese name sounds, in our letters.');
-    if (!lessonWords.length && !section('grammar').length) bad(doc.part('words') || sec, 'words', 'Add at least one word, so there\'s something to learn.'); else if (lessonWords.length && lessonWords.length < 4) tip(doc.part('words'), 'words', `A lesson feels best with five to ten words. You have ${lessonWords.length}.`);
+    if (!lessonWords.length && !section('grammar').length) bad(doc.part('words') || sec, 'words', 'Add at least one word, so there\'s something to learn.'); else if (lessonWords.length && lessonWords.length < 4 && !section('grammar').length) tip(doc.part('words'), 'words', `A lesson feels best with five to ten words. You have ${lessonWords.length}.`);
   }
   const seen = new Map(); for (const n of doc.all) {
     const t = n.type, k = n.kind;

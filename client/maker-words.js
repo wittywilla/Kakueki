@@ -25,7 +25,7 @@ export function lexicon(content) {
     // Every shape of a verb or describing word: the kanji stay, the kana ending changes.
     const cut = stem(i.kana, i.pos || ''); if (cut && i.word.slice(-cut) === i.kana.slice(-cut)) { const k0 = i.kana.slice(0, -cut), w0 = i.word.slice(0, -cut); for (const f of forms(i.kana, i.pos)) if (f.startsWith(k0)) { const w = w0 + f.slice(k0.length), r = align(w, f); if (r) { note(w, r, i.word, .15, i.pos); if (w !== f) note(f, f, i.word, .01, i.pos); } } }
   }
-  const longest = Math.min(16, Math.max(...[...all.keys()].map(k => k.length))), uni = s => (all.get(s)?.n || 0) / total;
+  let longest = Math.min(16, Math.max(...[...all.keys()].map(k => k.length))), uni = s => (all.get(s)?.n || 0) / total;
   // The cheapest way to cut a run of letters into words. Long words and words seen together before win.
   function cut(text) {
     const s = text.replace(/\s+/g, ''), best = [new Map([['^', { c: 0 }]])]; if (!s) return [];
@@ -38,14 +38,16 @@ export function lexicon(content) {
   }
   // Ways to read one word, best first. "sure" means the course only ever reads it one way. Otherwise a person has to say.
   function readings(w) {
-    const e = all.get(w), had = e ? [...e.raws].sort((a, b) => b[1].n - a[1].n).map(([raw, r]) => ({ raw, lemma: r.lemma, pos: r.pos, kana: segments(raw).map(s => s.r ?? s.t).join(''), n: r.n, vocab: !!r.vocab })) : []; if (had.length || !hasKanji(w)) return { list: had.length ? had : [{ raw: w, kana: w }], sure: had.length < 2 || !hasKanji(w) };
+    const e = all.get(w), had = e ? [...e.raws].sort((a, b) => b[1].n - a[1].n).map(([raw, r]) => ({ raw, lemma: r.lemma, pos: r.pos, kana: segments(raw).map(s => s.r ?? s.t).join(''), n: r.n, vocab: !!r.vocab })) : []; if (had.length || !hasKanji(w)) return { list: had.length ? had : [{ raw: w, kana: w }], sure: had.length < 2 || !hasKanji(w) || (had[0].n >= 8 && had[0].n > .96 * had.reduce((a, x) => a + x.n, 0)) };
     // Never seen whole: each run of kanji on its own, then kanji by kanji. Only ever a guess.
     const opts = [...w.matchAll(RUN)].map(m => { const r = all.get(m[0]); if (r) return [...r.raws.keys()].map(k => segments(k).map(s => s.r ?? s.t).join('')); const after = w[m.index + m[0].length], k1 = marks.get(m[0]); if (m[0].length === 1) return k1 ? [...(after && KIND(after) === 'h' ? k1.kun : k1.on), ...k1.kun, ...k1.on].map(x => toHira(x)) : []; let a = ['']; for (const c of m[0]) { const k = marks.get(c), rs = k ? [...k.on, ...k.kun].map(x => toHira(x)).slice(0, 2) : []; if (!rs.length) return []; a = a.flatMap(x => rs.map(r => x + r)).slice(0, 6); } return a; }).map(o => [...new Set(o)].slice(0, 5));
     if (opts.some(o => !o.length)) return { list: [], sure: false }; const list = []; for (let n = 0; n < Math.max(...opts.map(o => o.length)); n++) { let i = 0; const raw = w.replace(RUN, m => { const o = opts[i++]; return `${m}[${o[Math.min(n, o.length - 1)]}]`; }); list.push({ raw, kana: segments(raw).map(s => s.r ?? s.t).join('') }); } return { list, sure: false };
   }
   // Plain text to words. state: 'ok' needs no look (kana, marks), 'hint' is how the course reads it, 'ask' could be wrong.
   const fit = (w, dict) => { const r = readings(w), b = r.list[0]; if (!b) return { raw: w, state: 'none' }; const raw = b.raw + (dict && b.lemma && all.has(b.lemma) ? '=' + b.lemma : ''); return { raw, state: !hasKanji(w) && !/[々〆ヶ]/.test(w) ? 'ok' : r.sure ? 'hint' : 'ask' }; };
-  return { all, cut, readings, fit, size: lines.size };
+  // The words of the lesson being written count too, as soon as they have a reading.
+  const own = new Set(), learn = list => { for (const { word, kana, pos } of list) { const k = word + '|' + kana, raw = word && kana && !own.has(k) && align(word, kana); if (!raw) continue; own.add(k); const had = all.get(word); note(word, raw, '', had ? .1 : 3, pos, true); longest = Math.max(longest, Math.min(16, word.length)); for (const f of forms(kana, pos || '')) { const c = stem(kana, pos), w = word.slice(0, -c || undefined) + f.slice(kana.length - c), x = align(w, f); if (c && x && !all.has(w)) note(w, x, word, .5, pos); } } };
+  return { all, cut, readings, fit, learn, size: lines.size };
 }
 function forms(kana, pos) { const f = conjugate(kana, pos); if (!f) return []; const out = Object.values(f); if (f.polite) { const m = f.polite.slice(0, -2); out.push(m + 'ました', m + 'ませんでした', m + 'ましょう', m + 'たく', f.te.slice(0, -1) + (f.te.endsWith('で') ? 'でる' : 'てる')); if (pos !== 'vs') out.push(m); } return out; }
 
@@ -80,7 +82,7 @@ export function findWord(src, word, kana, pos, lex) {
 // Looks for a word by its Japanese, its sound or its meaning.
 export function search(items, q, n = 8) {
   const s = q.trim().toLowerCase(), k = toHira(toKana(s)), jp = /[\u3040-\u9fff]/.test(s), out = []; if (!s) return out;
-  for (const i of items) { if (i.kind !== 'vocab') continue; let r = 0; if (i.word === s || toHira(i.kana) === toHira(s)) r = 9; else if (jp) r = i.word.startsWith(s) || i.kana.startsWith(s) ? 5 : i.word.includes(s) ? 2 : 0; else { const en = i.en.toLowerCase(), parts = en.split(/[;,]/).map(x => x.replace(/\([^)]*\)/g, '').trim().replace(/^(to|a|an|the) /, '')), want = s.replace(/^(to|a|an|the) /, ''); r = parts[0] === want ? 8 : parts.includes(want) ? 7 : toHira(i.kana) === k ? 6 : en.split(/[^a-z']+/).includes(want) ? 4 : want.length > 2 && en.includes(want) ? 2 : want.length > 2 && toHira(i.kana).startsWith(k) && !/[a-z]/.test(k) ? 1 : 0; } if (r) out.push([r - i.word.length / 50, i]); }
+  for (const i of items) { if (i.kind !== 'vocab') continue; let r = 0; if (i.word === s || toHira(i.kana) === toHira(s)) r = 9; else if (jp) r = i.word.startsWith(s) || i.kana.startsWith(s) ? 5 : i.word.includes(s) ? 2 : 0; else { const en = i.en.toLowerCase(), parts = en.split(/[;,]/).map(x => x.replace(/\([^)]*\)/g, '').trim().replace(/^(to|a|an|the) /, '')), want = s.replace(/^(to|a|an|the) /, ''); r = parts[0] === want ? 8 : parts.includes(want) ? 7 : toHira(i.kana) === k ? 6 : en.split(/[^a-z']+/).includes(want) ? 4 : want.length > 2 && en.split(/[^a-z']+/).some(x => x.startsWith(want)) ? 2 : want.length > 2 && toHira(i.kana).startsWith(k) && !/[a-z]/.test(k) ? 1 : 0; } if (r) out.push([r - i.word.length / 50, i]); }
   return out.sort((a, b) => b[0] - a[0]).slice(0, n).map(x => x[1]);
 }
 // What sort of word it might be, from how it ends and how it's described in English.
