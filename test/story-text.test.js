@@ -57,6 +57,32 @@ test('a choice leads to its own scenes', () => {
   assert.deepEqual(r.problems, []); assert.deepEqual(r.stories[0].pick.options.map(o => [o.end, o.scenes.length]), [['right', 1], ['left', 1]]); assert.equal(r.stories[0].scenes.length, 1);
 });
 
+const TALK = `# tickets | N5 | 切符[きっぷ] | Tickets
+@ kind anime
+[gate wide] A ticket robot.
+ponkotsu L happy
+haru R plain
+?> ポンコツ3号 | どこへ 行[い]きますか。 | Where are you going? | ハル
+- right | 公園[こうえん]です。 | The park.
+- near | 公園[こうえん]。 はい。 | Park. Yes. | 公園[こうえん]ですね？ | The park, right?
+- wrong | 海[うみ]です。 | The sea. | はい、 海[うみ]。 | Right, the sea.
+ハル> ありがとう。 | Thanks.
+&= good | 公園[こうえん] | At the park | You made it.
+[park wide] The park.
+haru C happy
+&= oops | 海[うみ] | At the sea | Not the park.
+[beach wide] The sea.
+haru C shock
+? どこ？ | 公園[こうえん] | 海[うみ]
+`;
+test('answers can be right, nearly right or wrong, and lead to two endings', () => {
+  const { stories: [s], problems } = parseStories(TALK); assert.deepEqual(problems, []); const t = s.scenes[0].steps.find(x => x.t === 'talk'); assert.equal(t.figure, 'ponkotsu'); assert.equal(t.asFigure, 'haru'); assert.deepEqual(t.options.map(o => o.kind), ['right', 'near', 'wrong']); assert.equal(t.options[2].back.en, 'Right, the sea.');
+  assert.deepEqual(s.endings.map(e => [e.end, e.scenes.length]), [['good', 1], ['oops', 1]]); assert.equal(s.asks.length, 1);
+  const wrong = (a, b, n, like) => { assert.ok(TALK.includes(a)); bad(TALK.replace(a, b), n, like); };
+  wrong('- right', '- rigt', 7, /Did you mean "right"/); wrong('- right', '- wrong', 7, /needs a reply/); wrong(' | はい、 海[うみ]。 | Right, the sea.', '', 9, /What does ポンコツ3号 say/); wrong('- near', 'ハル> はい。 | Yes.\n- near', 9, /straight under a question/);
+  wrong('&= oops | 海[うみ] | At the sea | Not the park.\n', '', 1, /needs both endings/); assert.ok(parseStories(TALK.slice(0, TALK.indexOf('&='))).problems.some(p => /needs endings/.test(p.message)));
+});
+
 test('mistakes are explained, with the line they are on', () => {
   bad(swap('haru L sad', 'haruu L sad'), lineOf('haru L sad'), /Did you mean "haru"/);
   bad(swap('[station wide', '[staton wide'), lineOf('[station'), /Did you mean "station"/);
@@ -93,3 +119,7 @@ test('line endings and comments make no difference', () => {
 });
 
 test('our own manga stop the app if one has a mistake', () => assert.throws(() => parseManga('# a | N5 | あ | A\n[room wide] x\nharu Q happy'), /Line 3/));
+
+test('the example in the guide works', () => {
+  const doc = readFileSync(new URL('../docs/STORIES.md', import.meta.url), 'utf8'), r = parseStories(/```\n([\s\S]*?)```/.exec(doc)[1]); assert.deepEqual(r.problems, []); assert.equal(r.stories[0].endings.length, 2); assert.equal(r.stories[0].asks.length, 1);
+});

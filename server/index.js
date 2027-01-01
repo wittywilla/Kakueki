@@ -22,6 +22,7 @@ import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
 import { grade, strip } from './exam.js';
 import { MANGA } from '../client/manga-data.js';
+import { ANIME } from '../client/anime-list.js';
 import { QUESTS } from '../client/quests.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 
@@ -169,7 +170,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       return { wallet: wallet(user.id) };
     },
     'POST /api/scenes': ({ user, body }) => {
-      const q = QUESTS.find(x => x.id === body.id) || (spokenIds(content).includes(body.id) && { id: body.id, endings: { done: 1 } }) || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
+      const q = QUESTS.find(x => x.id === body.id) || (spokenIds(content).includes(body.id) && { id: body.id, endings: { done: 1 } }) || ANIME.filter(a => a.id === body.id).map(a => ({ id: a.id, endings: { good: 1, oops: 1 } }))[0] || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
       tx(() => {
         sql('INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last').run(user.id, q.id, body.ending, Date.now());
         credit(user.id, `scene:${q.id}:${body.ending}`, EARN.ending); if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }

@@ -2,7 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
-import { voiceKey } from '../server/recordings.js';
+import { voiceKey } from '../server/recordings.js'; import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
 export async function voiceLines(c) {
@@ -24,6 +24,8 @@ export async function voiceLines(c) {
   for (const t of c.spoken?.news || []) { for (const l of t.lines) marked(l.jp, voiceOf(c, t.by)); for (const x of [t.talk, ...t.talk.say]) marked(x.jp); for (const x of [t.title, ...t.heads.map(x => x.jp), ...(t.chart ? [t.chart.jp, ...t.chart.rows.map(r => r.jp)] : []), ...t.ask.flatMap(a => [a.q, a.right, ...a.wrong])]) for (const k of parseTokens(x)) tapped(k); }
   for (const t of c.spoken?.briefs || []) for (const l of t.lines) marked(l.jp, voiceOf(c, 'アオイ'));
   for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
+  // Anime, each part in the voice its cast list gives. Answers are spoken as well, and so are the replies to them.
+  for (const a of ANIME) { const m = parseStories(readFileSync(new URL('../client/anime/' + a.file, import.meta.url), 'utf8')).stories[0], voice = who => { const v = m.cast?.[who]?.voice; return !who ? 'P' : v === '-' || !v ? 'n' : v; }; for (const x of [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes)]) for (const t of x.steps) if (t.t === 'say' || t.t === 'talk') { marked(t.jp, voice(t.who)); for (const o of t.options || []) { marked(o.jp, voice(t.as)); if (o.back) marked(o.back.jp, voice(t.who)); } } }
   for (const q of exams) for (const l of q.script || []) put(l.text, { who: l.voice === 'B' ? 'B' : 'n' });
   for (const q of exams.filter(q => q.spokenOptions)) q.options.forEach((o, i) => put(`${['いち', 'に', 'さん', 'よん'][i]}。${o}`));
   for (const [a] of [['赤い'], ['青い'], ['緑の'], ['黄色い'], ['白い'], ['黒い'], ['茶色の']]) put(`${a}電車に乗ってください。`);

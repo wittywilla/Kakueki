@@ -1,0 +1,138 @@
+# a-n5-1 | N5 | 公園[こうえん] は どこ です か | Which Way to the Park?
+@ kind anime
+@ series my-first-local-train 1
+@ subtitles on
+@ about Haru takes a train alone for the first time, to meet a friend at the park.
+@ cast ハル haru B Haru
+@ cast ミケ mike n Mike
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast マイマイ maimai G Maimai
+@ cast ミミ mimi T Mimi
+@ word 初[はじ]めて | the first time
+@ word 各駅停車[かくえきていしゃ] | a local train, which stops at every station
+@ word 急行[きゅうこう] | an express train
+@ word ピー | beep
+@ word マイマイ | Maimai the snail
+@ word ミミ | Mimi the rabbit
+@ word います | to be doing it now, after a て form
+@ word じゃありません | is not
+@ word 公園前[こうえんまえ] | Kōen-mae, the stop by the park
+@ word 間[ま]に合[あ]わない | not to be in time
+@ word お弁当[べんとう] | a packed lunch
+@ word わあ | wow
+@ word えっ | huh?
+@ word あれ | huh?
+[station wide time=dawn] A small station, early in the morning. Mike the cat sits on the platform in a stationmaster's cap.
+* noise platform
+mike 250 sleepy
+haru 105 plain hip,down from=left by=walk
+ハル> おはよう ございます 。 | Good morning.
+mike happy
+ミケ> おはよう ございます 。 電車[でんしゃ] は 、 初[はじ]めて です か 。 | Good morning. Is this your first time on a train?
+haru happy
+ハル> はい 。 一人[ひとり] で 乗[の]ります=乗る 。 | Yes. I'm taking it on my own.
+* mark plan
+* camera in to=haru zoom=1.5 in=1.4 wait=no
+ハル> 今日[きょう] 、 公園[こうえん] で 友達[ともだち] に 会[あ]います=会う 。 | I'm meeting a friend at the park today.
+* camera home in=1
+ミケ> いい です ね 。 切符[きっぷ] は 、 あそこ です 。 | That sounds nice. You can get a ticket over there.
+haru R happy by=walk in=2
+[gate mid cut=wipe] At the ticket gate stands a dented brass robot with a plaster on its head.
+ponkotsu 92 happy
+haru 255 plain
+* sound beep
+* react ponkotsu surprise
+ポンコツ3号> ピー ！ … あ 、 間違[まちが]えました=間違える 。 | Beep! ...Oh. Wrong beep.
+haru puzzled
+?> ポンコツ3号 | どこ へ 行[い]きます=行く か 。 | Where are you going? | ハル
+- right | 公園[こうえん] へ 行[い]きます=行く 。 | I'm going to the park.
+- near | 公園[こうえん] から 来[き]ました=来る 。 | I came from the park. | 公園[こうえん] から ？ ここ は 駅[えき] です よ 。 | From the park? This is the station.
+- wrong | 海[うみ] へ 行[い]きます=行く 。 | I'm going to the sea. | 海[うみ] です ね 。 海[うみ] は きれい です 。 | The sea! It's lovely there.
+ponkotsu happy down,hold hold=ticket,r
+* sound pass
+ポンコツ3号> はい 、 切符[きっぷ] です 。 ピー ！ | Here's your ticket. Beep!
+haru happy
+ハル> ありがとう ございます 。 | Thank you.
+[carriage wide cut=fade] On the train, Haru sits down beside a large snail whose sign says "Express".
+* noise train
+maimai 85 proud
+haru 215 happy pose=sit
+* mark express
+マイマイ> わたし は 、 急行[きゅうこう] が 好[す]き です 。 | I love express trains.
+haru puzzled
+ハル> この 電車[でんしゃ] は 、 急行[きゅうこう] です か 。 | Is this train an express?
+maimai sad
+マイマイ> いいえ 。 各駅停車[かくえきていしゃ] です 。 | No. It's a local.
+ハル> じゃあ 、 どうして 乗[の]りました=乗る か 。 | Then why did you get on it?
+* mark why
+* camera in to=maimai zoom=1.5 in=1.2 wait=no
+マイマイ> 急行[きゅうこう] は 、 とても 速[はや]い です 。 | Expresses are very fast.
+maimai cry
+マイマイ> わたし は 、 いつも 間[ま]に合[あ]いません=間に合う 。 | I never make it in time.
+* react haru worry
+* camera home in=1
+* sound coin
+maimai plain
+box> 次[つぎ] は 、 公園前[こうえんまえ] 。 公園前[こうえんまえ] です 。 | The next stop is Kōen-mae. Kōen-mae.
+?> マイマイ | 次[つぎ] の 駅[えき] で 降[お]ります=降りる か 。 | Are you getting off at the next stop? | ハル
+- right | はい 、 降[お]ります=降りる 。 | Yes, I'm getting off.
+- near | はい 、 乗[の]ります=乗る 。 | Yes, I'm getting on. | えっ 、 もう 乗[の]って=乗る います よ 。 | Huh? You're already on.
+- wrong | いいえ 、 降[お]りません=降りる 。 | No, I'm not getting off. | そう です か 。 じゃあ 、 海[うみ] へ 行[い]きましょう=行く 。 | I see. Let's go to the sea, then.
+maimai happy
+* sound doors
+マイマイ> ドア が 開[あ]きます=開く よ 。 | The doors are opening.
+&= good | 公園[こうえん] の お弁当[べんとう] | Lunch in the Park | You said where you were going and got off at the right stop. へ marks where you're heading, and から marks where you've come from.
+[park wide cut=iris] A sunny park. Mimi the rabbit waves from beside a bench.
+* noise none
+* sound good
+mimi 250 happy down,wave
+haru 90 happy from=left by=run
+ミミ> ハル さん ！ こっち です よ 。 | Haru! Over here!
+ハル> ミミ さん 、 こんにちは ！ | Hi, Mimi!
+mimi love hold,hold hold=bento,both,60
+ミミ> お弁当[べんとう] を 作[つく]りました=作る 。 一緒[いっしょ] に 食[た]べましょう=食べる 。 | I made lunch. Let's eat together.
+haru love
+ハル> わあ 、 ありがとう ！ | Wow, thank you!
+mike 170 puzzled from=right by=walk
+ミケ> わたし の お弁当[べんとう] は ？ | Where's mine?
+* react haru laugh
+ミミ> ミケ さん の お弁当[べんとう] は 、 魚[さかな] です 。 | Yours is fish, Mike.
+mike love
+ミケ> 大好[だいす]き です ！ | I love fish!
+* camera in to=mike zoom=1.6 in=1.5
+&= oops | 海[うみ] の お弁当[べんとう] | Lunch by the Sea | The park is 公園 and the sea is 海. 降ります is getting off a train, and 乗ります is getting on one. Go back and say it another way to see the park.
+[gate mid missed=1 got=2] Haru has got off at the park, but there's a familiar robot at the gate.
+ponkotsu 92 puzzled
+haru 255 happy
+* sound oops
+ポンコツ3号> ピー ！ これ は 、 海[うみ] の 切符[きっぷ] です 。 | Beep! This ticket is for the sea.
+haru shock cheek,cheek
+ハル> えっ ！ | What?!
+[carriage wide missed=2] The park goes past the window, and Haru is still on the train.
+* noise train
+maimai 85 happy
+haru 215 shock cheek,cheek pose=sit
+ハル> あ ！ 公園[こうえん] ！ | Oh! The park!
+マイマイ> さようなら 、 公園[こうえん] 。 | Goodbye, park.
+[beach wide cut=iris] A wide, empty beach. Haru stands on the sand, and Mike looks very pleased.
+* noise none
+haru 100 puzzled
+mike 245 happy
+ハル> あれ ？ ここ は 、 公園[こうえん] じゃありません 。 | Huh? This isn't the park.
+ミケ> はい 。 海[うみ] です 。 | No. It's the sea.
+mimi 175 sweat from=right by=run
+ミミ> ハル さん ！ わたし も 、 電車[でんしゃ] を 間違[まちが]えました=間違える ！ | Haru! I took the wrong train, too!
+* react haru surprise
+haru laugh
+ハル> 一緒[いっしょ] です ね 。 | That makes two of us.
+mimi happy hold,hold hold=bento,both,60
+ミミ> じゃあ 、 ここ で お弁当[べんとう] を 食[た]べましょう=食べる 。 | Let's have our lunch here, then.
+mike love
+ミケ> 海[うみ] 、 大好[だいす]き です 。 | I love the sea.
+? ハル は 、 どこ で 友達[ともだち] に 会[あ]います=会う か 。 | 公園[こうえん] です 。 | 学校[がっこう] です 。 | 海[うみ] です 。
+= plan | Haru tells Mike about meeting a friend 公園で, "at the park". Where it really happens is up to you. | Where does Haru plan to meet a friend?
+? マイマイ は 、 何[なに] が 好[す]き です か 。 | 急行[きゅうこう] です 。 | 各駅停車[かくえきていしゃ] です 。 | お弁当[べんとう] です 。
+= express | Maimai says 急行が好きです, "I love express trains". It's on the sign, too. | What does Maimai love?
+? マイマイ は 、 どうして 各駅停車[かくえきていしゃ] に 乗[の]りました=乗る か 。 | 急行[きゅうこう] に 間[ま]に合[あ]わない から です 。 | 急行[きゅうこう] が 遅[おそ]い から です 。 | 海[うみ] が 好[す]き だ から です 。
+= why | Expresses are fast and snails aren't, so Maimai never makes it in time. | Why did Maimai take the local train?
+~ へ marks where you're going. 降ります is getting off a train, and 乗ります is getting on one.

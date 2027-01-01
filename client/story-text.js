@@ -73,7 +73,7 @@ function action(src) {
 const swapSide = s => ({ l: 'r', r: 'l' })[s] || s;
 const mirror = ([name, x, mood, q]) => [name, 340 - x, mood, { ...q, ...(q.face && { face: -q.face }), ...(q.a && { a: name === 'mike' ? q.a.replace(/-(l|r)/g, (_, s) => '-' + swapSide(s)) : q.a.split(' ').reverse().join(' ') }), ...(q.hold && { hold: Array.isArray(q.hold[0]) ? q.hold.map(h => [h[0], swapSide(h[1]), ...h.slice(2)]) : [q.hold[0], swapSide(q.hold[1]), ...q.hold.slice(2)] }) }];
 export function parseStories(src) {
-  const stories = [], series = [], problems = [], ids = new Set(); let m = null, p = null, at = 0, prop_ = false, ask = null, branch = null;
+  const stories = [], series = [], problems = [], ids = new Set(); let m = null, p = null, at = 0, prop_ = false, ask = null, branch = null, talk = null, return_ = 0; const talks = [];
   const say = (line, message) => { if (problems.length < MAX.problems) problems.push({ line, message }); };
   if (typeof src !== 'string') return { stories, series, problems: [{ line: 0, message: 'This isn\'t a text file.' }] };
   if (src.length > MAX.file) return { stories, series, problems: [{ line: 0, message: `This file is too big: ${src.length} characters, and the most is ${MAX.file}. Try splitting it into two.` }] };
@@ -92,7 +92,9 @@ export function parseStories(src) {
     if (s.kind === 'series') { if (!s.scenes.length) delete s.scenes; delete s.kind; return; }
     const scenes = s.scenes || s.panels; if (!scenes.length) say(line, `${s.id} has no scenes yet. A scene starts with a line such as [room wide].`);
     if (s.pick && s.pick.options.length < 2) say(line, `${s.id} has a choice with only one answer. Add another line that starts with &.`);
-    const marks = new Set(s.scenes?.flatMap(x => x.steps.filter(t => t.t === 'mark').map(t => t.id)) || []); for (const a of s.scenes ? s.asks : []) { if (a.mark && !marks.has(a.mark)) say(a.line, `There's no "* mark ${a.mark}" in this story, so there's nothing to play again.`); delete a.line; }
+    for (const [n, t] of talks.splice(0)) { if (t.options.filter(o => o.kind === 'right').length !== 1) say(n, 'This question needs exactly one answer marked right.'); else if (t.options.length < 2) say(n, 'This question needs at least one more answer, marked near or wrong.'); if (t.options.some(o => o.kind === 'wrong') && !s.endings) say(n, 'A wrong answer can change how the story ends, so the story needs endings: lines that start with &= good and &= oops.'); }
+    if (s.endings && s.endings.length !== 2) say(line, `${s.id} needs both endings, good and oops.`); for (const e of s.endings || []) if (!e.scenes.length) say(line, `The ${e.end} ending of ${s.id} has no scenes.`);
+    const marks = new Set([...(s.scenes || []), ...(s.endings || []).flatMap(e => e.scenes)].flatMap(x => x.steps.filter(t => t.t === 'mark').map(t => t.id))); for (const a of s.scenes ? s.asks : []) { if (a.mark && !marks.has(a.mark)) say(a.line, `There's no "* mark ${a.mark}" in this story, so there's nothing to play again.`); delete a.line; }
     if (s.kind === 'manga') { delete s.kind; if (!s.pick && !s.asks.length) say(line, `${s.id} needs a question at the end: a line that starts with ?.`); else if (s.pick) delete s.asks; }
   };
   const step = s => { const n = (p.steps ||= []); if (n.length >= MAX.steps) no(`A scene can have up to ${MAX.steps} things happen in it. Start a new one.`); n.push(s); };
@@ -119,7 +121,7 @@ export function parseStories(src) {
   const start = line => {
     need('A scene'); close(); ask = null; const g = /^\[([^\]]*)\]\s*(.*)$/.exec(line); if (!g) no('A scene looks like this: [room wide] Haru comes in.'); const [bg, cam, ...rest] = g[1].trim().split(/\s+/), o = {};
     from('BACKGROUNDS', 'background', bg); if (!cam) no(`How close is the camera? After ${bg} comes wide, mid or close.`); from('VIEWS', 'view', cam); const alt = text(g[2], 'A description of the picture, for people who can\'t see it,', MAX.note);
-    for (const [k, v = ''] of pairs(rest)) { if (!anime()) no(`In a manga, a scene only has a background and a view. "${k.slice(0, 20)}" is for anime.`); if (k === 'time') o.time = from('TIMES', 'time of day', v); else if (k === 'weather') o.weather = from('WEATHER', 'kind of weather', v); else if (k === 'cut') o.cut = from('CUTS', 'kind of cut', v); else no(`"${k.slice(0, 20)}" isn't something a scene can have. Try time=, weather= or cut=.`); }
+    for (const [k, v = ''] of pairs(rest)) { if (!anime()) no(`In a manga, a scene only has a background and a view. "${k.slice(0, 20)}" is for anime.`); if (k === 'time') o.time = from('TIMES', 'time of day', v); else if (k === 'weather') o.weather = from('WEATHER', 'kind of weather', v); else if (k === 'cut') o.cut = from('CUTS', 'kind of cut', v); else if (k === 'missed' || k === 'got') { o[k] = number(v, k, 1, talks.length); if (v % 1) no(`${k} is the number of a question, counting from 1.`); } else no(`"${k.slice(0, 20)}" isn't something a scene can have. Try time=, weather=, cut=, missed= or got=.`); }
     const list = branch ? branch[anime() ? 'scenes' : 'panels'] : m.scenes || m.panels; if (list.length >= MAX.scenes) no(`A story can have up to ${MAX.scenes} scenes.`);
     list.push(p = anime() ? { bg, cam, alt, ...o, who: [], prop: [], steps: [] } : { cam, bg, focus: 0, alt, who: [], prop: [], say: [], line: at });
   };
@@ -133,6 +135,16 @@ export function parseStories(src) {
       else if (line[0] === '[') start(line);
       else if (line[0] === '!') { scene('A sound word'); const t = text(body, 'The sound word', 12); if (anime()) step({ t: 'sfx', text: t }); else { const pos = SFX_AT[(m.panels.length + m.id.length) % 4]; p.sfx = [t, ...pos]; } }
       else if (line[0] === '*') { scene('A line that starts with *'); if (!anime()) no('Lines that start with * are for anime. Add "@ kind anime" under the title to use them.'); step(action(body)); }
+      else if (line.startsWith('?>')) { scene('A question to answer'); if (!anime()) no('Answering for a character (?>) is for anime.'); const [name, jp, en, as] = fields(line.slice(2)); if (!name || name.length > 20) no('After ?> comes who is asking, then | and the Japanese, the English and who answers.'); if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`); step(talk = { t: 'talk', who: name, ...(who(name) && { figure: who(name) }), jp: japanese(jp, 'The Japanese'), en: text(en, 'The English', MAX.english), ...(as && { as, ...(who(as) && { asFigure: who(as) }) }), options: [], n: talks.length + 1 }); talks.push([at, talk]); return_ = 1; }
+      else if (line.startsWith('- ')) {
+        if (!talk) no('An answer that starts with - goes straight under a question that starts with ?>.'); if (talk.options.length >= MAX.options) no(`A question can have up to ${MAX.options} answers.`); const [kind, jp, en, back, backEn] = fields(line.slice(1)); if (!['right', 'near', 'wrong'].includes(kind)) no(`An answer is right, near or wrong, not "${kind.slice(0, 20)}".${near(kind, ['right', 'near', 'wrong'])}`);
+        if (kind !== 'right' && !back) no(`What does ${talk.who} say to that? A ${kind} answer needs a reply: the Japanese, then | and the English.`); if (++spoken > MAX.lines) no(`A story can have up to ${MAX.lines} spoken lines.`);
+        talk.options.push({ kind, jp: japanese(jp, 'The answer'), en: text(en, 'The English', MAX.english), ...(back && { back: { jp: japanese(back, 'The reply'), en: text(backEn, 'The English for the reply', MAX.english) } }) }); return_ = 1;
+      }
+      else if (line.startsWith('&=')) {
+        need('An ending'); close(); if (!anime()) no('Endings that start with &= are for anime. In a manga, use &? and &.'); const [end, jp, en, note] = fields(line.slice(2)); if (end !== 'good' && end !== 'oops') no('An ending is good or oops.'); if (m.endings?.some(e => e.end === end)) no(`This story already has its ${end} ending.`);
+        (m.endings ||= []).push(branch = { end, jp: japanese(jp, 'The name of the ending', MAX.title), en: text(en, 'The English name', MAX.title), note: text(note, 'The note', MAX.note), scenes: [] });
+      }
       else if (line.startsWith('&?')) { need('A choice'); close(); if (m.pick) no('A story can have one choice.'); m.pick = { q: either(line.slice(2), 'The question', MAX.english), options: [] }; }
       else if (line[0] === '&') { need('A choice'); close(); if (!m.pick) no('Before the first & comes the question, in a line that starts with &?.'); if (m.pick.options.length >= MAX.choices) no(`A choice can have up to ${MAX.choices} answers.`); const [jp, en, end, note] = fields(body); if (!ID.test(end || '') || m.pick.options.some(o => o.end === end)) no('A choice has four parts: Japanese, English, a short name for this ending, and a note. Each ending needs its own name.'); m.pick.options.push(branch = { end, jp: japanese(jp, 'The choice'), en: text(en, 'The English', MAX.english), note: text(note, 'The note', MAX.note), [anime() ? 'scenes' : 'panels']: [] }); }
       else if (line[0] === '?') {
@@ -155,6 +167,7 @@ export function parseStories(src) {
         }
         prop_ = things;
       }
+      if (return_) return_ = 0; else talk = null; // answers have to follow their question
       if (prop_ && (line[0] === '!' || /^[^|;]+?> /.test(line))) prop_ = false;
     } catch (e) { if (!(e instanceof Oops)) throw e; say(at, e.message); }
   }

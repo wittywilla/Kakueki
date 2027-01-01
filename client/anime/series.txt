@@ -1,0 +1,22 @@
+// The five series from Studio Norikoshi. docs/STORIES.md explains the format.
+// To add a theme song, save it as client/anime/themes/<the name after @ theme>.mp3. Up to 90 seconds plays.
+## my-first-local-train | N5 | はじめて の 各駅[かくえき] | My First Local Train
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme my-first-local-train
+@ about Haru has never taken a train alone. Mike the station cat comes along, and every stop has somebody odd waiting at it.
+## the-next-platform-over | N4 | となり の ホーム | The Next Platform Over
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-next-platform-over
+@ about Every morning, Mei and Mimi wait on opposite platforms. One day, one of them waves.
+## five-minutes-to-the-last-train | N3 | 終電[しゅうでん] まで あと 五分[ごふん] | Five Minutes to the Last Train
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme five-minutes-to-the-last-train
+@ about Each episode is the last five minutes before the last train, and somebody always has one more thing to say.
+## section-chief-penda-works-late | N2 | ペン田[だ] 係長[かかりちょう] の 残業[ざんぎょう] | Section Chief Penda Works Late
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme section-chief-penda-works-late
+@ about A tired penguin, a cold mug of tea, and a station office where nothing ends on time.
+## the-moonlit-timetable | N1 | 月下[げっか] の 時刻表[じこくひょう] | The Moonlit Timetable
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-moonlit-timetable
+@ about There's a train in the old timetable that nobody remembers running. Under a full moon, somebody hears it.
