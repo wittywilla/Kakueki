@@ -73,7 +73,7 @@ const EYES = {
   smile: ([a, b]) => stroke(`M${a - 4.5} ${b + 1.5}q4.500-6 9 0`), rest: ([a, b]) => stroke(`M${a - 4.5} ${b - .5}q4.500 4.500 9 0`),
   wide: ([a, b]) => `<circle cx="${a}" cy="${b}" r="5.500" fill="#fff" stroke="${INK}" stroke-width="1.800"/><circle cx="${a}" cy="${b}" r="2.400" fill="${INK}"/>`,
   up: ([a, b], i, r) => `<circle cx="${a + 1.5}" cy="${b - 1.8}" r="${r}" fill="${INK}"/>`, brows: ([a, b], i, r) => `<circle cx="${a}" cy="${b + .6}" r="${r}" fill="${INK}"/>` + stroke(i ? `M${a + 5} ${b - 5.5}l-7-3` : `M${a - 5} ${b - 5.5}l7-3`, INK, 2),
-  heart: ([a, b]) => `<path transform="translate(${a} ${b + 1})" d="${HEART}" fill="#E8516A"/>`, wink: (p, i, r) => (i ? EYES.smile(p) : `<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${INK}"/>`),
+  heart: ([a, b]) => `<path transform="translate(${a} ${b + 1})" d="${HEART}" fill="#E8516A" stroke="#FFF6EE" stroke-width="1" stroke-linejoin="round"/>`, wink: (p, i, r) => (i ? EYES.smile(p) : `<circle cx="${p[0]}" cy="${p[1]}" r="${r}" fill="${INK}"/>`),
 };
 const MOUTH = { open: 'M-5.500-1.500Q0 1 5.500-1.500Q5 5.500 0 5.500T-5.500-1.500z', round: 'M-3 1.500a3 3.800 0 1 0 6 0a3 3.800 0 1 0-6 0z' };
 const rim = `stroke="#fff" stroke-width="1.500" paint-order="stroke" stroke-linejoin="round"`;

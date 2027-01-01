@@ -131,7 +131,7 @@ function picture(mood, hat) {
   // Fixed markup only: nothing here comes from user input. No ids, so any number of Mikes can share a page.
   // The m-halo copy is the white sticker edge that keeps dark parts visible on dark backgrounds. It moves with the same classes.
   return `<svg viewBox="0 0 200 200" aria-hidden="true" stroke-linecap="round" stroke-linejoin="round">
-<g class="m-halo" stroke="#fff" stroke-width="13" fill="#fff"><g class="m-tail"><path class="m-limb" d="${TAIL}" fill="none"/></g><path d="M38 160L72 146V182H46z" stroke="none"/>${back}<path d="${BODY}"/>${neckShape}
+<g class="m-halo" stroke="#fff" stroke-width="13" fill="#fff"><g class="m-tail"><path class="m-limb" d="${TAIL}" fill="none"/></g><path d="M38 160L48 142H72V182H46z" stroke="none"/>${back}<path d="${BODY}"/>${neckShape}
 <g class="m-head"><g class="m-ear-l"><path d="${EAR_L}"/></g><g class="m-ear-r"><path d="${EAR_R}"/></g><path d="${HEAD}"/>${hatShape}</g>${front}</g>
 <g class="m-tail">${limb(TAIL, ORANGE)}${line('M25 164Q23 151 33 150', 17, DARK)}</g>${back}
 <g stroke="${INK}" stroke-width="4"><path d="${BODY}" fill="${FUR}" stroke="none"/>${mood === 'think' ? '' : `<path d="M127.700 150Q136.500 161 135 184Q119 179 121 153z" fill="${ORANGE}" stroke="none"/>`}<path d="${BODY}" fill="none"/>
