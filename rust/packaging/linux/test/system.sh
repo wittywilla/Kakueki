@@ -97,6 +97,8 @@ for build in release test; do
   fi
   if [ -z "$screen" ]; then echo '--  the window was not tried: this system has no virtual screen'
   elif [ $build = release ]; then
+    # A portable copy only looks beside itself, and Lite never had an older version.
+    if [ "$kind" != appimage ] && [ -z "$lite" ]; then as_person node $here/carried.mjs --app "$program" --data "$where"; fi
     # shellcheck disable=SC2086
     as_person node $here/released.mjs --app "$program" --data "$where" --title "$title" $lite
   elif [ -z "$lite" ]; then

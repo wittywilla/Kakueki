@@ -55,7 +55,15 @@ Lite keeps only its server's address and your sign-in, because progress is on th
 4. Open the new one. If it asks, sign in with the same name and password.
 5. Remove the old one when you've seen that your progress is there.
 
-Progress from the Electron app (0.1.1-alpha, in `~/.config/Kakueki`) comes over by itself in the `.deb`, `.rpm`, Arch package and AppImage. Flatpak and Snap can't look in that folder. Those people should start with one of the others, or install the AppImage once and then move.
+### From the Electron app (0.1.1-alpha)
+
+Close the old app first. It's only ever read, never changed.
+
+| You're moving to | What happens |
+|---|---|
+| `.deb`, `.rpm`, Arch, Flatpak | the first start copies your progress from `~/.config/Kakueki` |
+| AppImage | it only looks beside itself. Put it where the old portable version was, next to `Kakueki Data`. Progress from an installed version doesn't come over by itself |
+| Snap | it can't see the old folder. Make a backup in the old app, then use Restore on the owner's page of the new one. **Untested**, and Restore has to be finished first |
 
 ## What each package may do
 
@@ -68,8 +76,9 @@ The `.deb`, `.rpm`, Arch package and AppImage run as you, like any ordinary prog
 | Graphics | `--device=dri` | added by the GNOME extension | smooth animations |
 | Sound and microphone | `--socket=pulseaudio` | `audio-playback`, `audio-record` | the voice, and speaking practice. Flatpak has no way to ask for one without the other |
 | One window at a time | `--own-name=app.kakueki.desktop.SingleInstance` | not asked for | opening it again shows the open window. In a snap the store would have to approve that name, so a lock file is used, and a second start does nothing |
+| Old progress, to read only | `--filesystem=xdg-config/Kakueki:ro`, not in Lite | not asked for | to bring over progress from the Electron app. It's that one folder. In a snap the store would have to approve it |
 
-Neither asks for your files. To save one, the app must open the system's own "Save" box, and the system then lets it write only the file you chose.
+Apart from that, neither asks for your files. To save one, the app must open the system's own "Save" box, and the system then lets it write only the file you chose.
 
 The apps know they're shut in from `KAKUEKI_PACKAGE`, which these packages set. **Each app has to ask there, and not write to Downloads, or the file is lost.** `test/chooser.mjs` presses Save in the real box, and the workflow fails for an app that doesn't ask. Don't release the Flatpak or Snap of an app that fails it.
 
@@ -116,7 +125,7 @@ node rust/packaging/linux/pack.mjs --app kakueki --arch x64 --kind deb --tree tr
 | `pack.mjs`, `appimage.mjs`, `AppRun` | make the packages |
 | `aur.mjs` | writes the AUR recipe from a release |
 | `test/system.sh`, `test/sandbox.sh` | install, try and remove a package on a clean system |
-| `test/released.mjs`, `test/lesson.mjs`, `test/close.mjs`, `test/chooser.mjs` | work the window |
+| `test/released.mjs`, `test/lesson.mjs`, `test/close.mjs`, `test/chooser.mjs`, `test/carried.mjs` | work the window |
 | `test/names.mjs` | asks every system if it has what the packages need |
 
 ## What the tests cover

@@ -8,6 +8,7 @@
     "file": "Kakueki",
     "sky": "#8fd3f0",
     "listens": true,
+    "reads": ["xdg-config/Kakueki"],
     "generic": "Japanese Course",
     "summary": "Learn Japanese, one station at a time",
     "keywords": ["Japanese", "language", "learn", "kana", "hiragana", "katakana", "kanji", "JLPT", "日本語"],

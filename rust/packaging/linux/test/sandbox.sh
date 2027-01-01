@@ -35,6 +35,8 @@ for build in release test; do
     sudo snap connect "$app:audio-record"; snap connections "$app"
   fi
   if [ $build = release ]; then
+    # A snap can't be given the old folder without the store's approval.
+    if [ "$kind" = flatpak ] && [ -z "$lite" ]; then node "$here/carried.mjs" --app "$run" --data "$where"; fi
     # shellcheck disable=SC2086
     node "$here/released.mjs" --app "$run" --data "$where" --title "$title" $lite
   else
