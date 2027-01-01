@@ -79,3 +79,10 @@ test('stamps from a file are checked', () => {
   const p = redraw(png(20, 20).toString('base64')), s = checkStamp(art({ picture: { id: p.id } })), got = read([{ id: s.id, ts: 5, stamp: s }, { id: 'own:zzzzzzzz:abcdef', ts: 1, stamp: own({ id: 'own:zzzzzzzz:abcdef' }) }, { id: 'own:qqqqqqqq:abcdef', ts: 1, stamp: { en: '<b>' } }], { stampPictures: { [p.id]: p.png.toString('base64') } });
   assert.deepEqual(got.stamps.map(r => r.id), [s.id], 'this server\'s own stamps and broken ones stay out'); assert.ok(got.pictures.has(p.id)); assert.equal(copyOf(list[0]).id, list[0].id);
 });
+
+test('a graded test counts for everything up to its best stamp, and practice never does', () => {
+  const l = list.filter(s => s.earn.when === 'graded'), got = (...rows) => earned(l, facts({ exams: rows.map(([level, stamp, ts]) => ({ level, ts, result: { estimate: { pass: true }, ...(stamp !== undefined && { graded: { stamp } }) } })) }), new Map(), content).map(r => `${r.id} ${r.ts}`).sort();
+  assert.equal(l.length, 16); assert.deepEqual(got(['N5', 'top', 5]), ['graded:N5:finish 5', 'graded:N5:pass 5', 'graded:N5:top 5']);
+  assert.deepEqual(got(['N4', 'finish', 1], ['N4', 'pass', 3]), ['graded:N4:finish 1', 'graded:N4:pass 3']);
+  assert.deepEqual(got(['ALL', 'finish', 2]), ['graded:ALL:finish 2']); assert.deepEqual(got(['N3', null, 1], ['N3', undefined, 2]), []);
+});
