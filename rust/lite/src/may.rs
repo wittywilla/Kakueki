@@ -25,20 +25,34 @@ impl Host for Lite {
         let me = self.me(); let Some(s) = me.open() else { return State::Unavailable }; if !(s.url.scheme() == "https" || is_this_computer(&s.url)) { return State::Unavailable; } // web engines refuse it there
         match system::microphone() { now @ (State::Ask | State::Granted) => if knows(&me, &s) { now } else if me.no_mic.load(SeqCst) { State::Denied } else { State::Ask }, no => no }
     }
-    fn ask_microphone(&self) -> State { if !self.on_main(listen) { return self.microphone(); }
-        if system::microphone() == State::Ask { system::ask_microphone(); } self.microphone() }
+    /// "Fix permissions" in Settings comes here too, so a no can be changed. A server only gets to ask again a few times.
+    fn ask_microphone(&self) -> State {
+        let me = self.me(); if matches!(system::microphone(), State::Denied | State::Unavailable) { return self.microphone(); }
+        if me.no_mic.load(SeqCst) && me.again.fetch_add(1, SeqCst) < AGAIN { me.no_mic.store(false, SeqCst); }
+        if self.on_main(listen) && system::microphone() == State::Ask { system::ask_microphone(); } self.microphone()
+    }
     /// Only a Mac has a switch for this, and it won't say which way it's set. If the server answers, it's on.
     fn local_network(&self) -> State {
         let Some(s) = self.me().open().filter(|s| cfg!(target_os = "macos") && is_home(&s.url) && !is_this_computer(&s.url)) else { return State::Unneeded };
-        if !self.me().reached.load(SeqCst) { let (tx, rx) = mpsc::channel(); let a = self.0.clone(); thread::spawn(move || { let ok = check::trouble(&check::check(&s)).is_none(); if ok && a.state::<App>().open().as_ref() == Some(&s) { a.state::<App>().reached.store(true, SeqCst); } let _ = tx.send(()); }); let _ = rx.recv_timeout(Duration::from_secs(2)); }
-        if self.me().reached.load(SeqCst) { State::Granted } else { State::Unknown }
+        self.look(s, Duration::from_secs(2))
     }
+    /// Looks again, because the switch may have been changed since.
+    fn ask_local_network(&self) -> State { if self.local_network() == State::Unneeded { return State::Unneeded; } let Some(s) = self.me().open() else { return State::Unneeded }; self.me().reached.store(false, SeqCst); self.look(s, Duration::from_secs(10)) }
     fn open_settings(&self, p: Permission) -> Option<bool> {
         // When the answer was Lite's own, the system's settings have nothing to change, so Lite asks again.
-        if p == Permission::Microphone && self.microphone() == State::Denied && matches!(system::microphone(), State::Ask | State::Granted) { self.me().no_mic.store(false, SeqCst); self.on_main(listen); return Some(true); } None
+        if p == Permission::Microphone && self.microphone() == State::Denied && matches!(system::microphone(), State::Ask | State::Granted) { self.ask_microphone(); return Some(true); } None
     }
 }
-impl Lite { fn on_main(&self, f: fn(&AppHandle) -> bool) -> bool { let (tx, rx) = mpsc::channel(); let a = self.0.clone(); let _ = self.0.run_on_main_thread(move || { let _ = tx.send(f(&a)); }); rx.recv().unwrap_or(false) } }
+impl Lite {
+    /// If the server answers in time, this Mac lets the app reach it.
+    fn look(&self, s: Server, wait: Duration) -> State {
+        if !self.me().reached.load(SeqCst) { let (tx, rx) = mpsc::channel(); let a = self.0.clone(); thread::spawn(move || { let ok = check::trouble(&check::check(&s)).is_none(); if ok && a.state::<App>().open().as_ref() == Some(&s) { a.state::<App>().reached.store(true, SeqCst); } let _ = tx.send(()); }); let _ = rx.recv_timeout(wait); }
+        if self.me().reached.load(SeqCst) { State::Granted } else { State::Unknown }
+    }
+    fn on_main(&self, f: fn(&AppHandle) -> bool) -> bool { let (tx, rx) = mpsc::channel(); let a = self.0.clone(); let _ = self.0.run_on_main_thread(move || { let _ = tx.send(f(&a)); }); rx.recv().unwrap_or(false) }
+}
+/// How often, each time the app is open, a server may ask about the microphone after a no.
+const AGAIN: u32 = 5;
 
 fn menu_entry(package: Option<&str>) -> &'static str { if package == Some("snap") { "kakueki-lite_kakueki-lite" } else { "app.kakueki.Lite" } }
 fn knows(me: &App, s: &Server) -> bool { me.note("mic") == s.url.as_str() }

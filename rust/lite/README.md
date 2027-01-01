@@ -32,9 +32,10 @@ The app asks for each of these only when something needs it. Kakueki's setup and
 | Downloads | To save files such as your recovery code | A Mac may ask when you save one. |
 
 - It never uses the camera or your location.
+- If you said no and change your mind, **Fix permissions** in Settings asks again wherever it can. A server can only bring up the microphone question a few times, so it can't pester you.
 - **Reminders only appear while Kakueki Lite is running**, and not while its window is in front. They make no sound, and turn off when you change server.
 - macOS doesn't tell an app if it may use the home network. So when a server at home can't be reached, the app says what to check, with a button to the right settings. It doesn't say that you refused.
-- Linux has no settings page that every desktop shares, so there the app can't open one for you.
+- On Linux, the app can open the notification settings in GNOME and KDE. Other desktops, Flatpaks and Snaps have to be set by hand.
 
 ## Safety
 
