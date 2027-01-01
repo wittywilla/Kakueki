@@ -1,4 +1,68 @@
 // Conversations at stops, N1. The format is explained in docs/CONTENT.md.
+@ n1-evidence | N1/Argument | こんきょを しめす | Show me the grounds | challenge an argument without attacking the person | office-room
+課長> 若者[わかもの] は 新聞[しんぶん] を 読[よ]まない 。 だから 広告[こうこく] は 無駄[むだ] だ 、 と いう の が 私[わたし] の 見解[けんかい] です 。|Young people don't read newspapers, so advertising in them is a waste. That's my view.
+ミケ> その 前提[ぜんてい] に は 、 少[すこ]し 疑問[ぎもん] が ございます 。|I have some doubts about that premise.
+! 前提[ぜんてい]|前提 is the premise an argument rests on.
+! 疑問[ぎもん]|疑問があります doubts the idea, not the person.
+課長> ほう 。 何[なに] か 根拠[こんきょ] が ある の です か 。|Oh? Do you have grounds for that?
+ミケ> 調査[ちょうさ] を 踏[ふ]まえる と 、 若者[わかもの] の 三割[さんわり] は 、 家族[かぞく] の 新聞[しんぶん] を 読[よ]んで いる の です 。|Going by the survey, thirty per cent of young people read the family's newspaper.
+! 踏[ふ]まえる|〜を踏まえると is "taking that into account".
+! 調査[ちょうさ]|Bring in a source: a survey, a report, a record.
+課長> それ は 鋭[するど]い 指摘[してき] だ 。 方針[ほうしん] の 変更[へんこう] を 余儀[よぎ]なく されます ね 。|That's a sharp point. It leaves us no choice but to change course.
+ミケ> 広告[こうこく] を 半分[はんぶん] に する と いう 妥協案[だきょうあん] は いかが でしょう か 。|How about a compromise, where we halve the advertising?
+! 妥協案[だきょうあん]|妥協案 is a compromise.
+! いかが|いかがでしょうか offers a way forward.
+? What does Mike question? | That young people never see newspapers | That the survey is accurate | That advertising is expensive
+= To a friend | それ って 、 本当[ほんとう] に そう か な ？ | Is that really true, though?
+
+@ n1-citizens | N1/Institutions | しみんの しつもん | A question at the town hall | press an official for action | hall-room
+司会> 福祉[ふくし] の 予算[よさん] に ついて 、 ご質問[しつもん] の ある 方[かた] は いらっしゃいます か 。|Does anyone have a question about the welfare budget?
+ミケ> はい 。 手当[てあて] の 支払[しはら]い が 滞[とどこお]って いる と 聞[き]きました が 、 どのような 措置[そち] を 講[こう]じられます か 。|Yes. I hear benefit payments have been held up. What measures will you take?
+! 措置[そち]|措置を講じる is to take measures, in official language.
+! 滞[とどこお]って|滞る is to be held up or overdue.
+司会> ご指摘[してき] の とおり 、 遅[おく]れながら も 、 手続[てつづ]き は 進[すす]めて おります 。|As you point out, it is late, but the process is under way.
+ミケ> いつ まで に 是正[ぜせい] される の か 、 期限[きげん] を お示[しめ]し いただけない でしょう か 。|Could you give us a date by which this will be put right?
+! 是正[ぜせい]|是正 is putting right something unfair or wrong.
+! 期限[きげん]|Asking for a 期限 turns a promise into a plan.
+司会> 今月末[こんげつまつ] まで に は 、 必[かなら]ず 。|By the end of this month, without fail.
+ミケ> ありがとうございます 。 現場[げんば] を 担[にな]う 方々[かたがた] の 努力[どりょく] に は 、 感謝[かんしゃ] して おります 。|Thank you. I'm grateful for all the work of the people on the ground.
+! 担[にな]う|担う is to carry a responsibility.
+! 感謝[かんしゃ]|Thanking the staff keeps criticism of the system fair.
+? What does Mike ask for? | A deadline | A bigger budget | An apology
+= To a friend | いつ まで 待[ま]たせる つもり な ん だろう ね 。 | How long do they mean to keep everyone waiting?
+
+@ n1-workshop | N1/Fine distinctions | ちみつな しごと | Delicate work | choose precise words of praise | shrine-room
+& 先生 | Shrine carpenter
+ミケ> なんと 緻密[ちみつ] な 細工[さいく] でしょう 。 釘[くぎ] は 一本[いっぽん] も 使[つか]われて いない の です か 。|What intricate work! Didn't you use a single nail?
+! 緻密[ちみつ]|緻密 is fine and exact, down to the smallest part.
+! なんと|なんと…でしょう is an exclamation fit for formal talk.
+先生> ええ 。 あらかじめ 木[き] の 癖[くせ] を 読[よ]んで 、 ひたすら 削[けず]る だけ です 。|That's right. You read the quirks of the wood beforehand, then just keep on shaving.
+ミケ> いかに 根気[こんき] の いる お仕事[しごと] か 、 よく 分[わ]かります 。|I can see just how much patience it takes.
+! いかに|いかに…か is a formal "how very".
+! 根気[こんき]|根気 is patience for long, steady work.
+先生> 名人[めいじん] ともなる と 、 音[おと] だけ で 良[よ]し悪[あ]し が 分[わ]かる そう です よ 。 私[わたし] は まだまだ です 。|They say that once you're a true master, you can judge it by sound alone. I've a long way to go.
+ミケ> ご謙遜[けんそん] を 。 この 静[しず]けさ に は 、 厳[おごそ]か な もの さえ 感[かん]じます 。|You're too modest. There's something almost solemn in this stillness.
+! ご謙遜[けんそん]|ご謙遜を politely refuses to accept someone's modesty.
+! 厳[おごそ]か|厳か is solemn, as at a shrine or a ceremony.
+? How can a true master judge the wood? | By its sound | By its smell | By its weight
+= To a friend | 細[こま]かっ ！ これ 、 手[て] で 作[つく]った の ？ | So detailed! You made this by hand?
+
+@ n1-retiring | N1/Actions | しょくばを さる ひ | The last day at work | mark a respected colleague's retirement | office-room
+鈴木> 課長[かちょう] も 、 いよいよ 今日[きょう] で 最後[さいご] です ね 。 寂[さび]しさ が 募[つの]ります 。|So today's the chief's last day. I feel sadder by the minute.
+ミケ> ええ 。 誰[だれ] から も 慕[した]われて いました から ね 。|Yes. Everyone was so fond of the chief.
+! 慕[した]われて|慕う is to look up to someone with affection.
+! 誰[だれ] から も|誰からも is "by everyone".
+鈴木> 厳[きび]しかった です が 、 部下[ぶか] の やる気[き] を 損[そこ]なう 言[い]い方[かた] は 、 一度[いちど] も しません でした 。|Strict, yes, but never once in a way that put people off.
+ミケ> 長年[ながねん] 培[つちか]って きた 信頼[しんらい] は 、 簡単[かんたん] に は 真似[まね] できません 。|Trust built up over so many years isn't easily copied.
+! 培[つちか]って|培う is to build up over time, like growing a plant.
+! 真似[まね]|真似する is to copy.
+鈴木> あ 、 いらっしゃいました 。 泣[な]かん ばかり の 顔[かお] です よ 、 ミケさん 。|Oh, here comes the chief. Mike, you look about to burst into tears.
+ミケ> 忙[いそが]しさ に 紛[まぎ]れて 、 考[かんが]えない よう に して いた の です が … 。 花束[はなたば] は 、 私[わたし] から お渡[わた]し します 。|I'd been keeping busy so as not to think about it… Let me be the one to give the flowers.
+! 紛[まぎ]れて|忙しさに紛れて is being too busy to notice something.
+! お渡[わた]し します|お渡しします is a humble "I'll hand it over".
+? How was the chief as a boss? | Strict, but never hurtful | Easy-going and funny | Quiet and distant
+= To a friend | いなく なる なんて 、 まだ 信[しん]じられない よ 。 | I still can't believe you're leaving.
+
 @ n1-debate | N1/Making a case | だいひょうの いけん | Making a case | defend a proposal under pressure | office-room
 部長> この 企画[きかく] は 、 正直[しょうじき] に 言[い]って 採算[さいさん] が 取[と]れる=取る と は 思[おも]えない 。|To be honest, I can't see this project paying for itself.
 ミケ> ご懸念[けねん] は ごもっとも です が 、 長期的[ちょうきてき] に 見[み]れば 十分[じゅうぶん] 採算[さいさん] は 取[と]れる=取る と 考[かんが]えて おります 。|Your concern is quite understandable, but I believe it will more than pay for itself in the long term.
@@ -14,54 +78,39 @@
 ! なくして|〜なくしては…ない: without it, nothing works.
 ? What evidence does Mike offer? | More users in a trial | A letter from a client | A cheaper supplier
 = To a coworker | 心配[しんぱい] な の は 分[わ]かります けど 、 長[なが]い 目[め] で 見[み]れば 元[もと] は 取[と]れます=取る よ 。 | I know it's worrying, but it'll pay off in the long run.
-@ n1-apology | N1/Taking responsibility | しんしゃに うかがう | Apologising in person | apologise formally for a serious mistake | office-room
-ミケ> この 度[たび] は 、 弊社[へいしゃ] の 不手際[ふてぎわ] で 多大[ただい] な ご迷惑[めいわく] を おかけ し 、 誠[まこと] に 申[もう]し訳[わけ] ございません でした 。|We are truly sorry for the great trouble our mistake has caused you.
-! 申[もう]し訳[わけ] ございません でした|The full formal apology.
-! ご迷惑[めいわく]|ご迷惑をおかけし names the trouble you caused.
-高橋> 正直[しょうじき] 、 今回[こんかい] は 困[こま]りました よ 。 なぜ このような こと が 起[お]きた の です か 。|Frankly, this put us in a difficult position. How did it happen?
-ミケ> 確認[かくにん] を 怠[おこた]った こと に 尽[つ]きます 。 弁解[べんかい] の 余地[よち] も ございません 。|It comes down to our failure to check. There is no excuse.
-! 弁解[べんかい] の 余地[よち]|弁解の余地もない leaves no room for excuses.
-! 怠[おこた]った|怠る is to neglect something you should have done.
-高橋> それで 、 今後[こんご] は どう される おつもり です か 。|And what do you intend to do from now on?
-ミケ> 二度[にど] と このような こと が ない よう 、 二重[にじゅう] に 確認[かくにん] する 体制[たいせい] に 改[あらた]めました 。|So that this never happens again, we've changed our system so that everything is checked twice.
-! 二度[にど] と|二度と…ない: never again.
-! 改[あらた]め|改める is to put something right for good.
-高橋> 分[わ]かりました 。 そこ まで おっしゃる なら 、 今回[こんかい] は 水[みず] に 流[なが]しましょう 。|Very well. If you go that far, let's put it behind us this time.
-? What does Takahashi finally decide? | To let it go this time | To end the contract | To ask for money back
-~ 水に流す, "to let it flow away with the water", is to forgive and forget.
-= To a friend | 本当[ほんとう] に ごめん 。 完全[かんぜん] に 私[わたし] が 悪[わる]かった 。 | I'm really sorry. It was completely my fault.
-@ n1-artist | N1/Arts and mastery | しょくにんに きく | Interviewing a craftsman | interview an expert with respect | shrine-room
-& 先生 | Master lantern maker
-ミケ> この 道[みち] 一筋[ひとすじ] 五十年[ごじゅうねん] と 伺[うかが]いました 。 始[はじ]められた きっかけ を お聞[き]かせ 願[ねが]えます か 。|I hear you've devoted fifty years to this craft. May I ask how you came to start?
-! お聞[き]かせ|お聞かせ願えますか, or お聞かせください, is how interviewers ask.
-! きっかけ|きっかけ is what set it off.
-先生> 父[ちち] の 背中[せなか] を 見[み]て 育[そだ]った から ね 。 気[き] が つけば 、 この 仕事[しごと] を して いた 。|I grew up watching my father at work. Before I knew it, I was doing the job myself.
-ミケ> 長年[ながねん] 続[つづ]けて こられた 中[なか] で 、 やめよう と 思[おも]われた こと は あります か 。|In all those years, did you ever think of giving up?
-! 思[おも]われた|思われた is a respectful form of 思った here, not a passive.
-! こと は あります か|〜たことはありますか asks about experience.
-先生> 何度[なんど] も ある よ 。 名人[めいじん] と いえども 、 迷[まよ]う 時[とき] は 迷[まよ]う 。|Many times. Even a master has doubts when doubts come.
-ミケ> それでも 続[つづ]けて こられた の は 、 なぜ でしょう か 。|And yet you've carried on. Why is that?
-! なぜ でしょう|なぜでしょうか is gentler than なぜですか.
-! それでも|それでも is "even so".
-先生> 祭[まつ]り の 夜[よる] に 、 明[あ]かり を 見上[みあ]げる 子供[こども] の 顔[かお] だ ね 。 あれ が ある から 、 やめられない 。|It's the faces of the children looking up at the lights on festival night. That's why I can't stop.
-? What keeps the master going? | Children's faces at the festival | Winning prizes | A promise to a father
-= To a friend | なんで 始[はじ]めた の ？ | What made you start?
-@ n1-eulogy | N1/Courtesy and ceremony | おくやみの ことば | Words of condolence | offer condolences | home-room
-ミケ> この 度[たび] は 、 ご愁傷様[しゅうしょうさま] で ございます 。|Please accept my deepest condolences.
-! ご愁傷様[しゅうしょうさま]|The set phrase at a funeral. It's said quietly.
-! お悔[く]やみ|お悔やみ申し上げます is just as correct.
-隣の人> お忙[いそが]しい 中[なか] 、 お越[こ]し くださり 、 ありがとうございます 。|Thank you for coming when you must be so busy.
-ミケ> ご主人[しゅじん] に は 、 生前[せいぜん] 大変[たいへん] お世話[せわ] に なりました 。|Your husband was very kind to me during his life.
-! お世話[せわ] に なりました|Say what they did for you, simply.
-! 生前[せいぜん]|生前 is "while someone was alive".
-隣の人> 主人[しゅじん] は 、 ミケさん と 将棋[しょうぎ] を 指[さ]す の を 、 いつも 楽[たの]しみ に して おりました 。|My husband always looked forward to playing shōgi with you.
-ミケ> 私[わたし] も です 。 もう お会[あ]い できない と 思[おも]う と 、 残念[ざんねん] で なりません 。|So did I. I can't tell you how sorry I am that I won't see him again.
-! 残念[ざんねん] で なりません|〜でなりません shows a feeling you can't hold back.
-! 残念[ざんねん] です|残念です is plain and sincere.
-隣の人> 落[お]ち着[つ]いたら 、 また お茶[ちゃ] でも 飲[の]み に いらして ください ね 。|When things have settled, do come round for some tea again.
-? What did Mike and the neighbour's husband do together? | Play shōgi | Go fishing | Grow vegetables
-~ At a funeral, people avoid words that repeat, such as 重ね重ね and 度々, because they suggest it might happen again.
-= To a close friend | 大変[たいへん] だった ね 。 何[なに] か できる こと が あったら 、 いつでも 言[い]って 。 | I'm so sorry. If there's anything I can do, just say.
+
+@ n1-settle | N1/Thinking it over | せんにゅうかんを すてる | Beyond first impressions | reconsider a judgement together | office-room
+部長> あの 応募者[おうぼしゃ] は 経験[けいけん] が ない 。 熟慮[じゅくりょ] の 結果[けっか] 、 見送[みおく]ろう と 思[おも]う 。|That applicant has no experience. After much thought, I'm inclined to pass.
+ミケ> 恐[おそ]れながら 、 それ は 先入観[せんにゅうかん] で は ない でしょう か 。|With respect, might that not be a preconception?
+! 先入観[せんにゅうかん]|先入観 is an idea formed before you know the facts.
+! 恐[おそ]れながら|恐れながら softens disagreement with someone senior.
+部長> と いう と ？|Meaning?
+ミケ> 経験者[けいけんしゃ] に は ない 発想[はっそう] が 、 本質[ほんしつ] を 突[つ]く こと も ございます 。|Ideas that experienced people don't have can sometimes go straight to the heart of the matter.
+! 発想[はっそう]|発想 is a way of thinking, or an idea.
+! 本質[ほんしつ]|本質を突く is to get to the heart of something.
+部長> 確[たし]か に 、 盲点[もうてん] だった かもしれん な 。 別[べつ] の 観点[かんてん] から 吟味[ぎんみ] して みる か 。|True, it may have been my blind spot. Let's examine it from another angle.
+ミケ> ありがとうございます 。 面接[めんせつ] を 皮切[かわき]り に 、 実技[じつぎ] も 見[み]て は いかが でしょう 。|Thank you. How about starting with an interview, then seeing some practical work, too?
+! 皮切[かわき]り|〜を皮切りに is "starting with", when more will follow.
+! て は いかが|〜てはいかがでしょう suggests without pushing.
+? Why did the boss want to turn the applicant down? | No experience | A bad interview | Arriving late
+= To a friend | 決[き]めつけない ほう が いい よ 。 | You shouldn't jump to conclusions.
+
+@ n1-verdict | N1/Courts and crime | えんざいの ニュース | A wrongful conviction | discuss a court case with care | diner-room
+佐藤> 四十年前[よんじゅうねんまえ] の 事件[じけん] 、 無罪[むざい] の 判決[はんけつ] が 出[で]ました ね 。|They've ruled "not guilty" in that case from forty years ago.
+ミケ> 冤罪[えんざい] だった わけ です ね 。 失[うしな]った 時間[じかん] を 思[おも]う と 、 言葉[ことば] も ありません 。|So it was a wrongful conviction. When I think of the years lost, I have no words.
+! 冤罪[えんざい]|冤罪 is being convicted of something you didn't do.
+! 言葉[ことば] も ありません|言葉もありません is for when nothing you say is enough.
+佐藤> 新[あたら]しい 証言[しょうげん] が 、 決[き]め手[て] に なった そう です 。|Apparently new testimony settled it.
+ミケ> 黙秘[もくひ] を 続[つづ]けた の も 、 当時[とうじ] は 誤解[ごかい] された の でしょう ね 。|I suppose staying silent was misunderstood at the time, too.
+! 黙秘[もくひ]|黙秘 is using the right to stay silent.
+! の でしょう ね|〜のでしょうね marks it as your guess, not a fact.
+佐藤> 検察[けんさつ] は 控訴[こうそ] する でしょう か 。|Will the prosecution appeal, do you think?
+ミケ> さあ 、 どう でしょう 。 本日[ほんじつ] を もって 終[お]わり に して ほしい と 願[ねが]う ばかり です 。|Who knows? I can only hope it ends here, today.
+! を もって|〜をもって marks the formal end of something.
+! 願[ねが]う ばかり|〜ばかりです is "all I can do is".
+? What decided the case? | New testimony | A confession | A lost document
+= To a friend | 四十年[よんじゅうねん] って … 長[なが]すぎる よ 。 | Forty years… That's just too long.
+
 @ n1-law | N1/Rules and rights | けいやくしょの かくにん | Checking a contract | question the terms of a contract | hall-room
 & 受付 | Estate agent
 受付> ご契約[けいやく] に 際[さい]して 、 こちら の 書類[しょるい] に ご署名[しょめい] を お願[ねが]いいたします 。|Please sign this document for the contract.
@@ -79,6 +128,333 @@
 受付> ごもっとも です 。 その 場合[ばあい] は 全額[ぜんがく] 返金[へんきん] する 旨[むね] を 、 書[か]き加[くわ]えさせて いただきます 。|That's quite fair. We'll add that you'd get a full refund in that case.
 ? What will be added to the contract? | A full refund if the company cancels | A discount for early payment | A new deadline
 = To a friend | それ 、 ちょっと おかしく ない ？ | Isn't that a bit off?
+
+@ n1-pressroom | N1/Government | きしゃかいけん | At the press conference | ask a politician a pointed question | hall-room
+& 部長 | Government minister
+部長> 公約[こうやく] は 、 必[かなら]ず 守[まも]ります 。 国民[こくみん] の 皆様[みなさま] に お約束[やくそく] いたします 。|We will keep our election promises. You have my word.
+ミケ> 大臣[だいじん] 、 昨日[きのう] の 国会[こっかい] 答弁[とうべん] と は 、 食[く]い違[ちが]って いる よう です が 。|Minister, that seems to contradict your answer in the Diet yesterday.
+! 答弁[とうべん]|答弁 is a formal answer given in parliament.
+! よう です が|〜ようですが puts a contradiction politely.
+部長> あれ は 、 審議[しんぎ] の 途中[とちゅう] の 発言[はつげん] です 。|That was a remark made in the middle of a debate.
+ミケ> 途中[とちゅう] と は いえ 、 撤回[てっかい] なさらない の です か 。|Even so, aren't you going to withdraw it?
+! 撤回[てっかい]|撤回する is to take back what you said.
+! と は いえ|とはいえ is "that may be so, but".
+部長> … 誤解[ごかい] を 招[まね]いた と すれば 、 訂正[ていせい] いたします 。|…If it has caused any misunderstanding, I will correct it.
+ミケ> では 、 予算[よさん] は 来年度[らいねんど] も 減[へ]らさない 、 と 理解[りかい] して よろしい です ね 。|May we take it, then, that the budget won't be cut next year?
+! と 理解[りかい] して|〜と理解してよろしいですね pins down what was meant.
+! 予算[よさん]|Name the exact thing, so the answer can't drift.
+? What did the minister agree to do? | Correct yesterday's remark | Resign | Cut the budget
+~ 「誤解を招いたとすれば」 is a well-known way to apologise without quite apologising.
+= To a friend | 昨日[きのう] と 言[い]ってる こと 、 違[ちが]わない ？ | Isn't that different from what you said yesterday?
+
+@ n1-negotiation | N1/Diplomacy and conflict | まちの みらい | The future of the town | find common ground between two sides | hall-room
+司会> 商店街[しょうてんがい] の 再開発[さいかいはつ] に ついて 、 賛否[さんぴ] が 分[わ]かれて おります 。|Opinion is divided on redeveloping the shopping street.
+店主> この 町[まち] ならでは の 景色[けしき] を 壊[こわ]して まで 、 ビル を 建[た]てる 必要[ひつよう] が ある ん です か 。|Do we really need to put up buildings, even if it means destroying a view you can only find in this town?
+ミケ> お気持[きも]ち は 痛[いた]い ほど 分[わ]かります 。 一方[いっぽう] で 、 建物[たてもの] の 老朽化[ろうきゅうか] も 無視[むし] できません 。|I understand how you feel, painfully well. On the other hand, we can't ignore how old the buildings are getting.
+! 一方[いっぽう] で|一方で brings in the other side.
+! 痛[いた]い ほど|痛いほど分かる is to understand all too well.
+司会> では 、 双方[そうほう] が 納得[なっとく] できる 案[あん] は ない もの でしょう か 。|Is there no plan that both sides could accept, then?
+ミケ> 外観[がいかん] は 残[のこ]しつつ 、 中[なか] だけ を 新[あたら]しく する と いう 折衷案[せっちゅうあん] は いかが でしょう か 。|How about a compromise: we keep the outside as it is and rebuild only the inside?
+! 折衷案[せっちゅうあん]|折衷案 is a compromise between two plans.
+! 残[のこ]しつつ|〜つつ is a formal "while".
+店主> … 看板[かんばん] も そのまま 残[のこ]せる ん です か 。|…Could we keep the signs as they are, too?
+ミケ> もちろん です 。 看板[かんばん] あって の 商店街[しょうてんがい] です から 。|Of course. Without its signs, it wouldn't be a shopping street.
+! あって の|AあってのB: no B without A.
+! もちろん|もちろんです is a warm, clear yes.
+? What is Mike's compromise? | Keep the outside and renew the inside | Move the shops elsewhere | Build only half the towers
+= Between friends | どっち の 言[い]い分[ぶん] も 分[わ]かる けど さ 、 間[あいだ] を 取[と]らない ？ | I see both sides, but can't we meet in the middle?
+
+@ n1-markets | N1/The economy | かぶが ぼうらく | The crash | talk about money worries without giving advice | diner-room
+鈴木> 昨日[きのう] 、 株[かぶ] が 暴落[ぼうらく] しました ね 。 うち は 大損[おおぞん] です 。|Shares crashed yesterday. We've lost a fortune.
+ミケ> それ は お気[き]の毒[どく] に 。 変動[へんどう] が 激[はげ]しくて 、 専門家[せんもんか] すら 読[よ]めなかった そう です ね 。|I'm so sorry. It's been so volatile that they say even the experts didn't see it coming.
+! すら|すら is a formal "even".
+! 変動[へんどう]|変動 is fluctuation, as in prices or temperatures.
+鈴木> 投機[とうき] の つもり は なかった ん です けど 、 欲[よく] が 出[で]て しまって 。|I never meant to speculate, but I got greedy.
+ミケ> 誰[だれ] に でも ある こと です 。 一円[いちえん] たりとも 無駄[むだ] に しない と いう の は 、 難[むずか]しい です よ 。|It happens to everyone. It's hard never to waste a single yen.
+! たりとも|たりとも…ない is "not even one".
+! 誰[だれ] に でも ある|誰にでもあることです takes the sting out of a mistake.
+鈴木> しばらく は 緊縮[きんしゅく] 財政[ざいせい] です 。 お昼[ひる] は おにぎり だけ 。|It's austerity for a while. Nothing but rice balls for lunch.
+ミケ> では 、 今日[きょう] の 昼[ひる] は 私[わたし] が 持[も]ちます 。 負債[ふさい] に は 数[かぞ]えません から 。|Lunch is on me today, then. I won't count it as a debt.
+! 私[わたし] が 持[も]ちます|私が持ちます is "I'll pay".
+! 負債[ふさい]|負債 is a debt. Here it's a joke.
+? What is Suzuki cutting back on? | Lunches | Travel | Clothes
+= To a friend | 今日[きょう] は おごる よ 。 | My treat today.
+
+@ n1-merger | N1/Inside a company | ばいしゅうの うわさ | Takeover talk | calm a worried client about your company | office-room
+高橋> 御社[おんしゃ] が 買収[ばいしゅう] される と いう 話[はなし] を 耳[みみ] に しました が 。|I've heard that your company's being taken over.
+ミケ> ご心配[しんぱい] を おかけ して おります 。 傘下[さんか] に は 入[はい]ります が 、 社名[しゃめい] は 変[か]わりません 。|I'm sorry to have worried you. We're joining a larger group, but our name will stay the same.
+! 傘下[さんか]|傘下に入る is to come under a bigger group, literally under its umbrella.
+! ご心配[しんぱい] を おかけ|ご心配をおかけしております is the standard first line.
+高橋> 納期[のうき] や 担当[たんとう] の 方[かた] は 、 どう なります か 。|What about delivery times and our contact?
+ミケ> これ まで どおり です 。 長年[ながねん] の お客様[きゃくさま] あれ ば こそ 、 今[いま] の 弊社[へいしゃ] が ございます ので 。|Just as before. We are where we are today only because of clients like you.
+! ば こそ|〜ばこそ stresses the one true reason.
+! これ まで どおり|これまでどおり is "just as before".
+高橋> それ を 聞[き]いて 安心[あんしん] しました 。 老舗[しにせ] の 看板[かんばん] は 大事[だいじ] です から ね 。|I'm relieved to hear it. An old firm's name is precious.
+ミケ> はい 。 創業[そうぎょう] の 精神[せいしん] なくして 、 信頼[しんらい] は 守[まも]れません 。|Yes. Without the spirit we were founded on, we couldn't keep your trust.
+! なくして|〜なくして is a formal "without".
+! 創業[そうぎょう]|創業 is the founding of a business.
+? What will change for Takahashi? | Nothing | The company name | The delivery times
+= To a coworker | 会社[かいしゃ] の 名前[なまえ] 、 変[か]わらない らしい です よ 。 | Apparently our name isn't changing.
+
+@ n1-stalled | N1/Projects | とんざした けいかく | The stalled project | get a stuck project moving again | office-room
+課長> 駅前[えきまえ] の 計画[けいかく] が 頓挫[とんざ] した と 聞[き]いた が 、 本当[ほんとう] か 。|I hear the station project has stalled. Is that true?
+ミケ> 難航[なんこう] は して おります が 、 頓挫[とんざ] した わけ で は ございません 。|It's been hard going, but it hasn't stalled.
+! 難航[なんこう]|難航 is rough going, literally a hard voyage.
+! わけ で は ございません|〜わけではございません corrects someone politely.
+課長> 進捗[しんちょく] は どう な んだ 。|How far along is it?
+ミケ> 設計[せっけい] は 終[お]わり 、 来月[らいげつ] 着工[ちゃっこう] の 見込[みこ]み です 。 反対[はんたい] の 声[こえ] を よそに 進[すす]める こと だけ は 、 避[さ]けたい と 存[ぞん]じます 。|The design's finished, and we expect to start building next month. The one thing I want to avoid is pushing on without regard for people's objections.
+! を よそに|〜をよそに is "ignoring", or "in spite of".
+! 着工[ちゃっこう]|着工 is the start of building work.
+課長> 住民[じゅうみん] の 理解[りかい] なし に は 、 成[な]し遂[と]げられない から な 。|We'll never pull it off without the residents behind us.
+ミケ> はい 。 まず は 説明会[せつめいかい] を 開[ひら]き 、 体制[たいせい] を 立[た]て直[なお]します 。|No. I'll start by holding a public meeting, then get the team back on its feet.
+! 立[た]て直[なお]し|立て直す is to rebuild, or get back on track.
+! 説明会[せつめいかい]|説明会 is a meeting to explain plans to the people affected.
+? What's next for the project? | A public meeting | A new design | Cancellation
+= To a friend | ちょっと 行[い]き詰[づ]まってる けど 、 なんとか する 。 | I'm a bit stuck, but I'll sort it out.
+
+@ n1-riseandfall | N1/Rise and fall | しょうてんがいの へんせん | The story of a street | trace how something rose and fell | street-room
+先生> この 商店街[しょうてんがい] の 変遷[へんせん] を 、 どう 見[み]ます か 。|How do you see the changes this shopping street has been through?
+ミケ> 鉄道[てつどう] の 開通[かいつう] が 契機[けいき] と なり 、 一気[いっき] に 繁栄[はんえい] した よう です 。|The coming of the railway seems to have been the turning point, and it flourished all at once.
+! 契機[けいき]|契機 is a turning point or trigger.
+! 繁栄[はんえい]|繁栄 is prosperity. Its opposite is 衰退.
+先生> では 、 衰退[すいたい] の 兆[きざ]し は いつ から でしょう 。|And when did the first signs of decline appear?
+ミケ> 大型店[おおがたてん] の 影響[えいきょう] が 波及[はきゅう] した 三十年前[さんじゅうねんまえ] だ と 考[かんが]えられます 。|Thirty years ago, I believe, when the effects of the big stores reached it.
+! 波及[はきゅう]|波及する is to spread outwards, like ripples.
+! と 考[かんが]えられます|〜と考えられます is how you state a view in a report.
+先生> 今後[こんご] は 、 取[と]り組[く]み の いかん で 変[か]わる でしょう ね 。|What happens next will depend on what people do.
+ミケ> ええ 。 若[わか]い 店主[てんしゅ] が 増[ふ]えた こと を 踏[ふ]まえる と 、 逆転[ぎゃくてん] も 夢[ゆめ] で は ありません 。|Yes. Now that there are more young shopkeepers, a turnaround isn't just a dream.
+! 逆転[ぎゃくてん]|逆転 is a reversal, or coming from behind to win.
+! 夢[ゆめ] で は ありません|夢ではない is "it really could happen".
+? What made the street flourish? | The railway | The big stores | A festival
+= To a friend | 昔[むかし] は すごかった んだ って 、 この 通[とお]り 。 | They say this street was really something once.
+
+@ n1-bookclub | N1/Literature | ぎょうかんを よむ | Reading between the lines | discuss a novel's style and meaning | diner-room
+メイ> 主人公[しゅじんこう] が 最後[さいご] に 黙[だま]って 窓[まど] を 開[あ]ける 場面[ばめん] 、 どう 思[おも]った ？|What did you make of the scene at the end, where the main character silently opens the window?
+ミケ> 冒頭[ぼうとう] の 雨[あめ] の 描写[びょうしゃ] が 、 見事[みごと] な 伏線[ふくせん] に なって いた と 思[おも]う 。|I thought the description of the rain at the start set it up beautifully.
+! 伏線[ふくせん]|伏線 is a hint planted early that pays off later.
+! 描写[びょうしゃ]|描写 is how a writer describes a scene.
+メイ> なるほど 。 私[わたし] は 、 あの 余韻[よいん] が 好[す]き 。 説明[せつめい] しすぎない の が いい 。|I see. I love how it lingers. It's good that it doesn't explain too much.
+ミケ> 行間[ぎょうかん] を 読[よ]ませる の が 、 この 作家[さっか] の 持[も]ち味[あじ] だ ね 。|Making you read between the lines is what this writer does best.
+! 行間[ぎょうかん]|行間を読む is to read between the lines.
+! 持[も]ち味[あじ]|持ち味 is someone's own special quality.
+メイ> 傑作[けっさく] だ と 思[おも]う ？|Do you think it's a masterpiece?
+ミケ> 名作[めいさく] の 比喩[ひゆ] を もって して も 、 あの 静[しず]けさ は 表[あらわ]せない よ 。 傑作[けっさく] だ ね 。|Not even the metaphors of the classics could capture that stillness. Yes, it's a masterpiece.
+! を もって して も|〜をもってしても is "not even with".
+! 比喩[ひゆ]|比喩 is a metaphor or simile.
+? What does Mei like about the ending? | It doesn't explain too much | It's a happy one | It's a surprise
+= In a review | 読後[どくご] に 深[ふか]い 余韻[よいん] が 残[のこ]る 一冊[いっさつ] です 。 | It's a book that stays with you long after the last page.
+
+@ n1-artist | N1/Arts and mastery | しょくにんに きく | Interviewing a craftsman | interview an expert with respect | shrine-room
+& 先生 | Master lantern maker
+ミケ> この 道[みち] 一筋[ひとすじ] 五十年[ごじゅうねん] と 伺[うかが]いました 。 始[はじ]められた きっかけ を お聞[き]かせ 願[ねが]えます か 。|I hear you've devoted fifty years to this craft. May I ask how you came to start?
+! お聞[き]かせ|お聞かせ願えますか, or お聞かせください, is how interviewers ask.
+! きっかけ|きっかけ is what set it off.
+先生> 父[ちち] の 背中[せなか] を 見[み]て 育[そだ]った から ね 。 気[き] が つけば 、 この 仕事[しごと] を して いた 。|I grew up watching my father at work. Before I knew it, I was doing the job myself.
+ミケ> 長年[ながねん] 続[つづ]けて こられた 中[なか] で 、 やめよう と 思[おも]われた こと は あります か 。|In all those years, did you ever think of giving up?
+! 思[おも]われた|思われた is a respectful form of 思った here, not a passive.
+! こと は あります か|〜たことはありますか asks about experience.
+先生> 何度[なんど] も ある よ 。 名人[めいじん] と いえども 、 迷[まよ]う 時[とき] は 迷[まよ]う 。|Many times. Even a master has doubts when doubts come.
+ミケ> それでも 続[つづ]けて こられた の は 、 なぜ でしょう か 。|And yet you've carried on. Why is that?
+! なぜ でしょう|なぜでしょうか is gentler than なぜですか.
+! それでも|それでも is "even so".
+先生> 祭[まつ]り の 夜[よる] に 、 明[あ]かり を 見上[みあ]げる 子供[こども] の 顔[かお] だ ね 。 あれ が ある から 、 やめられない 。|It's the faces of the children looking up at the lights on festival night. That's why I can't stop.
+? What keeps the master going? | Children's faces at the festival | Winning prizes | A promise to a father
+= To a friend | なんで 始[はじ]めた の ？ | What made you start?
+
+@ n1-goodperson | N1/Good qualities | ひとがらを ほめる | A reference for a friend | recommend someone sincerely | office-room
+面接官> 佐藤[さとう]さん の お人柄[ひとがら] に ついて 、 お聞[き]かせ ください 。|Please tell us what sort of person Satō is.
+ミケ> 律儀[りちぎ] で 、 一度[いちど] 引[ひ]き受[う]けた こと は 必[かなら]ず やり遂[と]げる 人[ひと] です 。|Someone who keeps their word and always sees things through.
+! 律儀[りちぎ]|律儀 is faithful about promises and duties.
+! やり遂[と]げる|やり遂げる is to see something through.
+面接官> 困難[こんなん] に 直面[ちょくめん] した とき は 、 いかが でしょう 。|And when faced with difficulty?
+ミケ> どんな に 忙[いそが]しかろう が 、 朗[ほが]らか さ を 失[うしな]いません 。|However busy things get, Satō never stops being cheerful.
+! 忙[いそが]しかろう が|忙しかろうが is the 〜ようが pattern: "however busy".
+! 朗[ほが]らか|朗らか is bright and cheerful by nature.
+面接官> 後輩[こうはい] の 指導[しどう] は 得意[とくい] です か 。|Is Satō good at training juniors?
+ミケ> はい 。 気[き]さく な 上[うえ] に 忍耐[にんたい]強[づよ]く 、 誰[だれ] から も 慕[した]われて おります 。|Yes. Easy to talk to, and patient as well. Everyone looks up to Satō.
+! 慕[した]われて|慕う is to look up to someone with affection.
+! 気[き]さく|気さく is friendly and easy to approach.
+? What does Mike say about Satō under pressure? | Still cheerful | Quiet and cold | Easily annoyed
+= To a friend | あの 人[ひと] 、 めちゃくちゃ いい 人[ひと] だ よ 。 | That's a seriously nice person.
+
+@ n1-rude | N1/Bad qualities | おうへいな おきゃく | A difficult customer | let off steam fairly with a coworker | diner-room
+後輩> さっき の お客様[きゃくさま] 、 横柄[おうへい] でした ね 。 もう 我慢[がまん] できません 。|That customer was so high-handed. I can't take any more.
+ミケ> 確[たし]か に 無神経[むしんけい] だった ね 。 でも 、 軽率[けいそつ] に 言[い]い返[かえ]さなかった の は 偉[えら]い よ 。|It was insensitive, certainly. But you did well not to snap back without thinking.
+! 軽率[けいそつ]|軽率 is rash, done without thinking.
+! 無神経[むしんけい]|無神経 is insensitive.
+後輩> 謝[あやま]ろう が 謝[あやま]るまい が 、 怒[おこ]る ん です もの 。|Well, people like that get angry whether you apologise or not.
+ミケ> 相手[あいて] が 客[きゃく] で あれ 社長[しゃちょう] で あれ 、 失礼[しつれい] は 失礼[しつれい] だ よ 。|Customer or company president, rude is rude.
+! で あれ|AであれBであれ is "whether A or B".
+! 失礼[しつれい]|XはX is "X is still X".
+後輩> そう 言[い]って もらえる と 、 救[すく]われます 。|It's such a comfort to hear you say that.
+ミケ> 次[つぎ] に 来[き]たら 、 私[わたし] が 代[か]わる から 。 見栄[みえ] を 張[は]って 一人[ひとり] で 抱[かか]え込[こ]まない で ね 。|Next time, I'll take over. Don't put on a brave face and deal with it all alone.
+! 見栄[みえ]|見栄を張る is to put on a front to look good.
+! 代[か]わる|代わる is to take someone's place.
+? What does Mike praise? | Not snapping back | Apologising quickly | Asking the customer to leave
+= To a friend | 何様[なにさま] の つもり だろう ね 、 まったく 。 | Who do they think they are, honestly?
+
+@ n1-mixedfeelings | N1/Complicated feelings | なごりおしい ひっこし | Leaving home | put mixed feelings into words | home-room
+ミケ> 荷物[にもつ] を 運[はこ]び出[だ]す と 、 急[きゅう] に 虚[むな]しく なる ね 。|Now that everything's been carried out, it suddenly feels so empty.
+! 虚[むな]しく|虚しい is a hollow, empty feeling.
+! 急[きゅう] に|急に is "all of a sudden".
+お母さん> 名残惜[なごりお]しい わ ね 。 壁[かべ] と いわず 柱[はしら] と いわず 、 思[おも]い出[で] だらけ だ もの 。|It's hard to leave. Every wall and every post is full of memories.
+ミケ> 新[あたら]しい 生活[せいかつ] へ の 期待[きたい] と 、 この 家[いえ] へ の 未練[みれん] が 、 行[い]きつ 戻[もど]りつ して いる よ 。|I keep going back and forth between looking forward to a new life and not wanting to let go of this house.
+! 未練[みれん]|未練 is not being able to let go of something.
+! 行[い]きつ 戻[もど]りつ|〜つ〜つ is two actions in turn: back and forth.
+お母さん> そういう 葛藤[かっとう] が ある の は 、 大切[たいせつ] に 暮[く]らして きた 証[あかし] よ 。|Being torn like that is proof that you've loved living here.
+ミケ> そう だ ね 。 切[せつ]ない けど 、 もどかしい より は いい か 。|You're right. It aches, but that's better than feeling stuck.
+! 切[せつ]ない|切ない is an ache in the heart, sad and sweet at once.
+! もどかしい|もどかしい is the frustration of things not moving.
+お母さん> 心細[こころぼそ]く なったら 、 電話[でんわ] なり 手紙[てがみ] なり 、 いつでも ちょうだい 。|If you ever feel lonely, phone or write, any time.
+? What does Mum say about being torn? | It shows the home was loved | It means they shouldn't move | It will soon pass
+= To a friend | なんか 、 寂[さび]しい ような 、 楽[たの]しみ な ような 。 | I'm sort of sad, and sort of excited.
+
+@ n1-heartbreak | N1/Movements of the heart | ためらう きもち | Held back by fear | help someone past their hesitation | park-room
+ハル> 告白[こくはく] しよう と 思[おも]う と 、 どうして も ためらって しまう んだ 。|Whenever I make up my mind to say how I feel, I hesitate.
+ミケ> 断[ことわ]られる の を 案[あん]じて いる の ？|Are you worried you'll be turned down?
+! 案[あん]じて|案じる is to worry, a literary 心配する.
+! 断[ことわ]られる|断られる is "to be turned down".
+ハル> うん 。 前[まえ] に 振[ふ]られた 時[とき] の こと を 、 いまだに 悔[く]やんで いて 。|Yes. I still haven't got over being rejected last time.
+ミケ> 一度[いちど] で 懲[こ]りた なんて 、 ハル らしく ない よ 。|Giving up after one try isn't like you, Haru.
+! 懲[こ]りた|懲りる is to have learned your lesson and not want to try again.
+! らしく ない|〜らしくない is "not like you".
+ハル> 手[て] が 震[ふる]える し 、 目[め] も 潤[うる]む し 、 格好悪[かっこうわる]い だろう 。|My hands shake and my eyes water. I must look pathetic.
+ミケ> ひるまない で 。 散歩[さんぽ] がてら 、 花[はな] でも 渡[わた]して きたら ？ それ で 気持[きも]ち は 和[なご]む よ 。|Don't lose your nerve. Why not go for a walk and take some flowers on the way? That'll ease the tension.
+! がてら|〜がてら is doing one thing while you're at another.
+! ひるまない|ひるむ is to flinch or lose your nerve.
+? What does Mike suggest? | Taking flowers while out for a walk | Writing a long letter | Forgetting about it
+= To a coworker | そんな に 心配[しんぱい] なさらなくて も 大丈夫[だいじょうぶ] です よ 。 | There's really no need to worry so much.
+
+@ n1-riverwalk | N1/Graceful motion | かわを さかのぼる | Following the river | describe a place poetically | park-room
+おばあさん> この 川[かわ] を 遡[さかのぼ]る と 、 古[ふる]い 水車[すいしゃ] が 佇[たたず]んで いる の よ 。|If you follow this river upstream, you'll find an old water mill standing there.
+ミケ> 霧[きり] が 漂[ただよ]って いて 、 昔話[むかしばなし] の よう です ね 。|With the mist drifting, it's like an old tale.
+! 漂[ただよ]って|漂う is to drift, or hang in the air.
+! 昔話[むかしばなし]|昔話 is an old folk tale.
+おばあさん> 人通[ひとどお]り が 途絶[とだ]えて 、 もう 何年[なんねん] に なる かしら 。|I wonder how many years it's been since people stopped coming by.
+ミケ> それでも 、 水車[すいしゃ] は 朽[く]ちる こと なく 、 昔[むかし] ながら に 回[まわ]って いる の です ね 。|And yet the mill turns as it always has, and hasn't rotted away.
+! ながら に|昔ながらに is "just as in the old days".
+! 朽[く]ちる|朽ちる is to rot or decay.
+おばあさん> ええ 。 ここ に 来[く]る と 、 子供[こども] の 頃[ころ] が よみがえる の 。|Yes. Coming here brings my childhood back to life.
+ミケ> 日暮[ひぐ]れ が 迫[せま]って きました 。 足元[あしもと] に 気[き] を つけて 、 川沿[かわぞ]い を 辿[たど]って 帰[かえ]りましょう 。|Dusk is closing in. Let's mind our step and follow the river home.
+! 辿[たど]って|辿る is to follow a path or trail.
+! 迫[せま]って|迫る is to draw near.
+? What does the place bring back for her? | Childhood | A wedding | A flood
+= To a friend | 時間[じかん] が 止[と]まった みたい だ ね 。 | It's as if time has stopped.
+
+@ n1-apology | N1/Taking responsibility | しんしゃに うかがう | Apologising in person | apologise formally for a serious mistake | office-room
+ミケ> この 度[たび] は 、 弊社[へいしゃ] の 不手際[ふてぎわ] で 多大[ただい] な ご迷惑[めいわく] を おかけ し 、 誠[まこと] に 申[もう]し訳[わけ] ございません でした 。|We are truly sorry for the great trouble our mistake has caused you.
+! 申[もう]し訳[わけ] ございません でした|The full formal apology.
+! ご迷惑[めいわく]|ご迷惑をおかけし names the trouble you caused.
+高橋> 正直[しょうじき] 、 今回[こんかい] は 困[こま]りました よ 。 なぜ このような こと が 起[お]きた の です か 。|Frankly, this put us in a difficult position. How did it happen?
+ミケ> 確認[かくにん] を 怠[おこた]った こと に 尽[つ]きます 。 弁解[べんかい] の 余地[よち] も ございません 。|It comes down to our failure to check. There is no excuse.
+! 弁解[べんかい] の 余地[よち]|弁解の余地もない leaves no room for excuses.
+! 怠[おこた]った|怠る is to neglect something you should have done.
+高橋> それで 、 今後[こんご] は どう される おつもり です か 。|And what do you intend to do from now on?
+ミケ> 二度[にど] と このような こと が ない よう 、 二重[にじゅう] に 確認[かくにん] する 体制[たいせい] に 改[あらた]めました 。|So that this never happens again, we've changed our system so that everything is checked twice.
+! 二度[にど] と|二度と…ない: never again.
+! 改[あらた]め|改める is to put something right for good.
+高橋> 分[わ]かりました 。 そこ まで おっしゃる なら 、 今回[こんかい] は 水[みず] に 流[なが]しましょう 。|Very well. If you go that far, let's put it behind us this time.
+? What does Takahashi finally decide? | To let it go this time | To end the contract | To ask for money back
+~ 水に流す, "to let it flow away with the water", is to forgive and forget.
+= To a friend | 本当[ほんとう] に ごめん 。 完全[かんぜん] に 私[わたし] が 悪[わる]かった 。 | I'm really sorry. It was completely my fault.
+
+@ n1-turnaround | N1/Causing an effect | ゆうわくを しりぞける | Resisting temptation | talk about outside pressure | office-room
+鈴木> 取引先[とりひきさき] から 、 値段[ねだん] を 内緒[ないしょ] で 教[おし]えろ と ほのめかされました 。|A supplier hinted that I should slip them our prices on the quiet.
+ミケ> それ は きっぱり 退[しりぞ]ける べき です 。 会社[かいしゃ] を 陥[おとしい]れる こと に も なりかねません 。|You should refuse outright. It could end up putting the whole company in a trap.
+! 退[しりぞ]ける|退ける is to turn down or drive back.
+! なりかねません|〜かねない is "could well", for something bad.
+鈴木> 断[ことわ]れば 、 関係[かんけい] を 乱[みだ]す の で は と 不安[ふあん] で 。|I'm afraid refusing might upset the relationship.
+ミケ> 脅[おびや]かされて いる の は 、 こちら です よ 。 部長[ぶちょう] に 伝[つた]えましょう 。|We're the ones under threat. Let's tell the boss.
+! 脅[おびや]かされて|脅かす (おびやかす) is to threaten something like safety or trust.
+! 伝[つた]えましょう|〜ましょう makes it something you do together.
+鈴木> そう です ね 。 少[すこ]し 気[き] が 楽[らく] に なりました 。|You're right. That's a weight off my mind.
+ミケ> 一人[ひとり] に 無理[むり] を 強[し]いる 仕事[しごと] は 、 いい 結果[けっか] を もたらしません から 。|Work that forces one person to carry too much never brings good results.
+! もたらし|もたらす is to bring about.
+! 強[し]いる|強いる is to force something on someone.
+? What did the supplier want? | The company's prices | A discount | An introduction to the boss
+= To a friend | それ 、 絶対[ぜったい] 断[ことわ]った ほう が いい って 。 | You've absolutely got to say no.
+
+@ n1-scolding | N1/Ways of telling | いいわけを さとす | A word to a junior | correct someone without crushing them | office-room
+後輩> 遅刻[ちこく] は 電車[でんしゃ] の せい です 。 とがめられる の は 納得[なっとく] できません 。|It was the train's fault I was late. I don't see why I should be blamed.
+ミケ> 責[せ]めて いる ん じゃない よ 。 ただ 、 ごまかさず に 話[はな]して ほしい んだ 。|I'm not blaming you. I'd just like you to be straight with me.
+! ごまかさず|ごまかす is to gloss over or fudge the truth.
+! ほしい|〜てほしい asks without ordering.
+後輩> … 実[じつ] は 、 寝坊[ねぼう] しました 。 言[い]い張[は]って すみません 。|…To be honest, I overslept. I'm sorry for insisting.
+ミケ> よく 切[き]り出[だ]して くれた ね 。 その 正直[しょうじき]さ は 称[たた]える に 値[あたい]する よ 。|Well done for bringing it up. That kind of honesty deserves praise.
+! 切[き]り出[だ]して|切り出す is to bring up something difficult.
+! に 値[あたい]する|〜に値する is "worthy of". 〜に足る is close in meaning.
+後輩> 課長[かちょう] に は 、 何[なん] と 告[つ]げれば … 。|What should I tell the chief…?
+ミケ> そのまま 伝[つた]えれば いい 。 口[くち]ごもる と 、 かえって 疑[うたが]われる から ね 。|Just say it as it is. If you mumble, it'll only look suspicious.
+! 口[くち]ごもる|口ごもる is to mumble or trail off.
+! かえって|かえって is the opposite of what you'd hoped.
+? Why was the junior really late? | Oversleeping | A delayed train | A forgotten bag
+= To a friend | 怒[おこ]らない から 、 本当[ほんとう] の こと 言[い]って 。 | I won't be angry, so just tell me the truth.
+
+@ n1-slip | N1/Statements | しつげんの あと | After a slip of the tongue | repair things after saying the wrong thing | office-room
+ミケ> 先[さき]ほど の 私[わたし] の 発言[はつげん] は 、 失言[しつげん] でした 。 お詫[わ]び いたします 。|What I said just now was out of place. I apologise.
+! 失言[しつげん]|失言 is saying something you shouldn't have.
+! お詫[わ]び|お詫びいたします is a formal apology.
+高橋> 正直[しょうじき] 、 皮肉[ひにく] か と 思[おも]いました よ 。|To be honest, I took it as sarcasm.
+ミケ> とんでもない こと で ございます 。 言葉[ことば] の 解釈[かいしゃく] を 誤[あやま]って おりました 。|Not at all. I had misunderstood what the word meant.
+! 解釈[かいしゃく]|解釈 is an interpretation.
+! とんでもない|とんでもないことでございます firmly denies it.
+高橋> では 、 本来[ほんらい] の 趣旨[しゅし] は 。|What did you mean to say, then?
+ミケ> 御社[おんしゃ] の ご提案[ていあん] の 概要[がいよう] に 、 感銘[かんめい] を 受[う]けた と 申[もう]し上[あ]げたかった の です 。|I wanted to say how impressed I was by the outline of your proposal.
+! 概要[がいよう]|概要 is an outline.
+! 感銘[かんめい]|感銘を受ける is to be deeply impressed.
+高橋> そう でした か 。 沈黙[ちんもく] せず に 、 すぐ 話[はな]して くださって よかった 。|I see. I'm glad you spoke up at once and didn't just keep quiet.
+? How did Takahashi take the first remark? | As sarcasm | As a compliment | As a joke
+= To a friend | ごめん 、 今[いま] の は 言[い]い方[かた] が 悪[わる]かった 。 | Sorry, that came out wrong.
+
+@ n1-hospitalwords | N1/Illness and care | あんせいに する | Strict rest | talk with a doctor about someone's recovery | clinic-room
+& 先生 | Doctor
+先生> 過労[かろう] です 。 しばらく 安静[あんせい] に して ください 。|It's overwork. You'll need complete rest for a while.
+ミケ> 慢性[まんせい] の もの に なる 恐[おそ]れ は あります か 。|Is there a risk of it becoming chronic?
+! 慢性[まんせい]|慢性 is chronic. Its opposite, acute, is 急性.
+! 恐[おそ]れ|恐れはありますか asks about risk.
+先生> 今[いま] 休[やす]めば 、 心配[しんぱい] する に は あたりません 。 後遺症[こういしょう] も 残[のこ]らない でしょう 。|If you rest now, there's no call to worry. There shouldn't be any lasting effects.
+ミケ> では 、 処方[しょほう] して いただいた 薬[くすり] は 、 いつ まで 続[つづ]ければ よろしい でしょう か 。|How long should I keep taking the medicine you've prescribed, then?
+! 処方[しょほう]|処方 is a prescription.
+! いつ まで|いつまで…ば asks how long to keep something up.
+先生> 二週間[にしゅうかん] です 。 栄養[えいよう] を 十分[じゅうぶん] に 摂取[せっしゅ] する こと も 、 お忘[わす]れ なく 。|Two weeks. And don't forget to eat properly.
+ミケ> 仕事[しごと] は 、 代[か]わり の 者[もの] に 頼[たの]む まで の こと です 。 しっかり 休[やす]みます 。|As for work, I'll simply ask someone to stand in. I'll get some real rest.
+! まで の こと です|〜までのことです is "I'll just do that, that's all".
+! しっかり|しっかり is "properly".
+? What caused the illness? | Overwork | An infection | Bad food
+= To a friend | 倒[たお]れる 前[まえ] に 休[やす]み な よ 。 | Get some rest before you collapse.
+
+@ n1-hometown | N1/A life and a family | さとがえり | Going home | talk about parents and duty | train-in
+佐藤> 久[ひさ]しぶり の 里帰[さとがえ]り です か 。|Going home for the first time in a while?
+ミケ> ええ 。 老後[ろうご] の こと も あり 、 親孝行[おやこうこう] すべく 、 帰[かえ]る こと に しました 。|Yes. My parents are getting on, so I decided to go back and be a good child to them.
+! すべく|〜べく is a formal "in order to".
+! 親孝行[おやこうこう]|親孝行 is being good to your parents.
+佐藤> 立派[りっぱ] です ね 。 私[わたし] なんて 、 電話[でんわ] も ろくに して いません 。|That's admirable. I hardly even phone mine.
+ミケ> 離[はな]れて いて も 、 絆[きずな] は 切[き]れません よ 。|Even at a distance, the bond doesn't break.
+! 絆[きずな]|絆 is the bond between people.
+! 離[はな]れて いて も|〜ていても is "even while".
+佐藤> 祖父[そふ] の 葬儀[そうぎ] 以来[いらい] 、 故郷[こきょう] に は 帰[かえ]って いない な 。|I haven't been home since my grandfather's funeral.
+ミケ> では 、 一緒[いっしょ] に お墓参[はかまい]り に 行[い]きません か 。 光陰[こういん] 矢[や] の ごとし と 申[もう]します し 。|Shall we visit his grave together, then? Time flies like an arrow, as they say.
+! ごとし|ごとし is an old 〜のようだ. Proverbs still use it.
+! お墓参[はかまい]り|お墓参り is visiting a family grave.
+? When did Satō last go home? | For a grandfather's funeral | Last New Year | Ten years ago, for a wedding
+= To a friend | たまに は 、 親[おや] に 電話[でんわ] しなよ 。 | You should phone your parents now and then.
+
+@ n1-lonelytown | N1/Problems in society | こりつを ふせぐ | Nobody left alone | discuss a social problem and what to do | hall-room
+司会> 高齢者[こうれいしゃ] の 孤立[こりつ] を 防[ふせ]ぐ に は 、 何[なに] が 必要[ひつよう] でしょう か 。|What will it take to stop older people becoming isolated?
+ミケ> 世間[せけん] の 無関心[むかんしん] こそ が 、 悪循環[あくじゅんかん] を 生[う]んで いる と 思[おも]います 。|I think it's the public's indifference that creates a vicious circle.
+! 悪循環[あくじゅんかん]|悪循環 is a vicious circle.
+! こそ が|こそが points to the real cause.
+隣の人> でも 、 助[たす]けたい 一心[いっしん] で 声[こえ] を かけて も 、 嫌[いや]がられる 始末[しまつ] です 。|But even when I speak to people, wanting only to help, they end up annoyed.
+ミケ> 救済[きゅうさい] する と いう 姿勢[しせい] が 、 かえって 隔[へだ]たり を 作[つく]る の かもしれません 。|Perhaps it's the attitude of rescuing people that puts a distance between us.
+! 隔[へだ]たり|隔たり is a gap or distance between people.
+! 救済[きゅうさい]|救済 is relief or rescue.
+司会> では 、 どのような 関[かか]わり方[かた] が 望[のぞ]ましい でしょう か 。|How should we approach it, then?
+ミケ> 共存[きょうぞん] せんが ため に は 、 助[たす]けて もらう 側[がわ] に も 、 役割[やくわり] が 要[い]る と 思[おも]います 。|If we're to live together, I think the people being helped need a role, too.
+! せんが ため|〜んがために is a very formal "in order to".
+! 役割[やくわり]|役割 is a role.
+? What does Mike say people being helped need? | A role of their own | More money | A new home
+= To a friend | 近所[きんじょ] の 人[ひと] に 、 挨拶[あいさつ] だけ でも しよう かな 。 | Maybe I'll at least start saying hello to the neighbours.
+
 @ n1-climate | N1/Planet and science | せんもんかへの しつもん | A question for the expert | ask a probing question after a talk | hall-room
 & 先生 | Visiting researcher
 司会> では 、 会場[かいじょう] の 皆様[みなさま] から の ご質問[しつもん] を お受[う]けします 。|We'll now take questions from the audience.
@@ -96,6 +472,183 @@
 先生> まず は 、 身近[みぢか] な 変化[へんか] に 気[き] づく こと です 。 記録[きろく] は 、 誰[だれ] に でも できます から 。|To begin with, notice the changes around you. Anyone can keep a record.
 ? What's the expert's advice? | Notice and record changes nearby | Plant new trees | Move further north
 = To a friend | で 、 結局[けっきょく] 私[わたし]たち は 何[なに] すれば いい の ？ | So what are we actually supposed to do?
+
+@ n1-sunrise | N1/Light and weather | あかつきの とうげ | The pass at dawn | share the beauty of a landscape | park-room
+ハル> あ 、 峠[とうげ] の 向[む]こう が 明[あか]るく なって きた 。|Oh, it's getting light beyond the pass.
+ミケ> 暁[あかつき] の 空[そら] だ ね 。 麓[ふもと] の 霞[かすみ] が 、 海[うみ] の よう に 見[み]える 。|A daybreak sky. The haze at the foot of the mountain looks like a sea.
+! 暁[あかつき]|暁 is daybreak, in poetry.
+! 麓[ふもと]|麓 is the foot of a mountain.
+ハル> 静寂[せいじゃく] って 、 こういう こと か 。 雫[しずく] の 音[おと] まで 聞[き]こえる 。|So this is what silence means. You can even hear the dew dripping.
+ミケ> 寒[さむ]く なく も ない けど 、 来[き]て よかった 。|I can't say I'm not cold, but I'm glad we came.
+! なく も ない|〜なくもない admits something a little: "I can't say it isn't".
+! 来[き]て よかった|〜てよかった is "I'm glad that".
+ハル> 写真[しゃしん] に 撮[と]って しまえば それ まで だ から 、 目[め] に 焼[や]き付[つ]けて おこう 。|A photo and that's that, so let's burn it into our memories.
+ミケ> うん 。 この 情景[じょうけい] は 、 幻[まぼろし] の ように 消[き]えて しまう から ね 。|Yes. This scene will vanish like a dream.
+! 情景[じょうけい]|情景 is a scene that stirs a feeling.
+! 幻[まぼろし]|幻 is an illusion or a vision.
+? What can they hear? | Dripping dew | A train | Birds
+= In a travel piece | 息[いき] を のむ ほど の 美[うつく]しさ でした 。 | It was breathtakingly beautiful.
+
+@ n1-feedback | N1/Judging quality | てきかくな ひひょう | Useful feedback | give criticism someone can use | office-room
+後輩> 報告書[ほうこくしょ] 、 読[よ]んで いただけました か 。 率直[そっちょく] な ご意見[いけん] を お願[ねが]いします 。|Have you read my report? Please be frank.
+ミケ> 分析[ぶんせき] は 綿密[めんみつ] で 、 とても いい 。 ただ 、 結論[けつろん] が もう 少[すこ]し 明瞭[めいりょう] だ と いい ね 。|The analysis is thorough, and very good. I'd just like the conclusion to be a little clearer.
+! 綿密[めんみつ]|綿密 is thorough, with no gaps.
+! 明瞭[めいりょう]|明瞭 is clear and easy to grasp.
+後輩> 忙[いそが]しさ に かまけて 、 最後[さいご] が 雑[ざつ] に なりました 。|I let being busy become an excuse, and the end got sloppy.
+ミケ> 些細[ささい] な 直[なお]し で 済[す]む よ 。 端的[たんてき] に 、 一文[いちぶん] で 言[い]う と ？|It only needs small changes. If you had to put it plainly, in one sentence?
+! 端的[たんてき] に|端的に is "plainly, in a nutshell".
+! 些細[ささい]|些細 is small and unimportant.
+後輩> … 「 客[きゃく] は 安[やす]さ より 速[はや]さ を 求[もと]めて いる 」 です 。|…"Customers want speed more than low prices."
+ミケ> 的確[てきかく] だ ！ それ を 冒頭[ぼうとう] に 置[お]けば 、 完璧[かんぺき] だ よ 。|Spot on! Put that right at the start, and it's perfect.
+! 的確[てきかく]|的確 is exactly to the point.
+! 冒頭[ぼうとう]|冒頭 is the very beginning.
+? What does the report need? | A clearer conclusion | More analysis | Better pictures
+= To your boss | 大変[たいへん] 勉強[べんきょう] に なりました 。 一点[いってん] だけ 、 よろしい でしょう か 。 | I learned a great deal. May I raise just one point?
+
+@ n1-newstar | N1/Vivid adjectives | めざましい せいちょう | Remarkable progress | describe people vividly | hall-room
+鈴木> 新人[しんじん] の 太鼓[たいこ] 、 聞[き]きました か 。 初々[ういうい]しくて 、 かわいい です ね 。|Did you hear the newcomer on the drum? So fresh, and so sweet.
+ミケ> 初[はじ]め は ぎこちなかった のに 、 目覚[めざ]ましい 成長[せいちょう] です ね 。|So awkward at first, and now such remarkable progress.
+! 目覚[めざ]ましい|目覚ましい is remarkable, as if it woke you up.
+! ぎこちなかった|ぎこちない is stiff and awkward.
+鈴木> 先輩[せんぱい]たち の 演奏[えんそう] も さることながら 、 あの 笑顔[えがお] が いい です 。|The older players are good, of course, but it's that smile I love.
+ミケ> 手厚[てあつ]い 指導[しどう] の おかげ でしょう 。 たくましく なりました よ 。|It must be all that careful teaching. Our newcomer's grown so strong.
+! 手厚[てあつ]い|手厚い is generous and attentive.
+! たくましく|たくましい is strong and able to cope.
+鈴木> それ に 比[くら]べて 、 私[わたし] の 太鼓[たいこ] は 情[なさ]けない です 。|Compared with that, my drumming's pitiful.
+ミケ> しぶとく 続[つづ]けて いる の が 、 何[なに] より 素晴[すば]らしい です よ 。|The fact that you stubbornly keep at it is the best thing of all.
+! しぶとく|しぶとい is stubborn in a good way: it won't give in.
+! 何[なに] より|何より is "above all".
+? What does Suzuki like best about the newcomer? | The smile | The speed | The costume
+= To a friend | めっちゃ うまく なって ない ？ びっくり した 。 | Haven't you got so good? I'm amazed.
+
+@ n1-speechdraft | N1/Literary adverbs: degree | さぞ おつかれでしょう | You must be tired | use formal adverbs in a speech or letter | office-room
+部長> 挨拶状[あいさつじょう] の 下書[したが]き を 頼[たの]む 。 長旅[ながたび] の お客様[きゃくさま] へ の 礼状[れいじょう] だ 。|Draft me a letter, would you? It's to thank a guest who travelled a long way.
+ミケ> 「 さぞ お疲[つか]れ の こと と 存[ぞん]じます 」 で 始[はじ]めて は いかが でしょう か 。|How about beginning, "You must surely be tired"?
+! さぞ|さぞ imagines how strongly someone else feels.
+! 存[ぞん]じます|存じます is a humble "I think".
+部長> いい ね 。 成功[せいこう] は 、 ひとえに お客様[きゃくさま] の おかげ だ と も 書[か]いて くれ 。|Good. And write that we owe our success entirely to them.
+ミケ> 承知[しょうち] いたしました 。 とりわけ 、 講演[こうえん] へ の お礼[れい] を 厚[あつ]く いたします 。|Certainly. I'll be especially warm in thanking them for the talk.
+! とりわけ|とりわけ is "above all".
+! 承知[しょうち]|承知いたしました is "certainly", to someone senior.
+部長> 硬[かた]すぎない か 。|It isn't too stiff?
+ミケ> いささか 硬[かた]い です が 、 礼状[れいじょう] なら 、 なおさら この くらい が よろしい か と 。|It is a little stiff, but for a letter of thanks, that's all the more fitting.
+! いささか|いささか is a formal "a little".
+! なおさら|なおさら is "all the more".
+? What is the letter for? | To thank a guest | To invite a speaker | To apologise for a delay
+= To a friend | 遠[とお]くまで ありがとう 。 疲[つか]れた でしょ ？ | Thanks for coming all this way. You must be tired.
+
+@ n1-marathon | N1/Literary adverbs: manner | もくもくと はしる | One step at a time | describe how someone goes about things | park-room
+ハル> あの 人[ひと] 、 雨[あめ] の 日[ひ] も 黙々[もくもく] と 走[はし]って いる ね 。|That runner's out there without a word, even in the rain.
+ミケ> うん 。 着々[ちゃくちゃく] と 距離[きょり] を 伸[の]ばして いる よ 。|Yes, and steadily going further each time.
+! 着々[ちゃくちゃく] と|着々と is "steadily, step by step".
+! 伸[の]ばして|伸ばす is to extend.
+ハル> 僕[ぼく] なんか 、 漠然[ばくぜん] と 「 痩[や]せたい 」 と 思[おも]って いる だけ だ 。|And here I am, just vaguely wanting to lose weight.
+ミケ> 努[つと]めて 小[ちい]さい 目標[もくひょう] に する と いい よ 。 まず は 五分[ごふん] 。|Make a point of setting small goals. Five minutes, to begin with.
+! 努[つと]めて|努めて is "making a point of it".
+! 目標[もくひょう]|目標 is a goal.
+ハル> 案[あん] の 定[じょう] 、 三日[みっか] で やめる 気[き] が する 。|I've a feeling I'll give up after three days, as expected.
+ミケ> やめよう もの なら 、 毎朝[まいあさ] 起[お]こし に 行[い]く から ね 。|If you dare to stop, I'll come and wake you every morning.
+! もの なら|〜ようものなら warns what will happen if you do.
+! 起[お]こし|起こす is to wake someone.
+? What does Mike advise? | Small goals | Better shoes | Running with the stranger
+= In a speech | くれぐれも 、 無理[むり] を なさいません よう に 。 | Please be sure not to overdo it.
+
+@ n1-delaymail | N1/Literary adverbs: time | とりいそぎ ごれんらく | A quick word first | send urgent news formally | office-room
+ミケ> 取[と]り急[いそ]ぎ 、 ご報告[ほうこく] いたします 。 工場[こうじょう] が にわかに 停電[ていでん] いたしました 。|This is just a quick report. The factory has suddenly lost power.
+! 取[と]り急[いそ]ぎ|取り急ぎ is "a quick word before the full details".
+! にわかに|にわかに is a literary "suddenly".
+高橋> それ は 大変[たいへん] だ 。 目下[もっか] の 状況[じょうきょう] は 。|Oh no. What's the situation at present?
+ミケ> 速[すみ]やか に 復旧[ふっきゅう] すべく 、 総出[そうで] で 対応[たいおう] して おります 。|Everyone is working to get it back as quickly as possible.
+! 速[すみ]やか に|速やかに is a formal "promptly".
+! 対応[たいおう]|対応する is to deal with a situation.
+高橋> 当面[とうめん] 、 出荷[しゅっか] は 止[と]まる の です ね 。|So shipments will stop for the time being.
+ミケ> はい 。 詳細[しょうさい] は 追[お]って ご連絡[れんらく] いたします ので 、 何卒[なにとぞ] ご理解[りかい] ください ませ 。|Yes. I'll be in touch with the details later. We ask for your kind understanding.
+! 追[お]って|追って is "later on", in letters and notices.
+! 何卒[なにとぞ]|何卒 is a very formal どうか.
+? What has happened at the factory? | A power cut | A fire | A strike
+= To a friend | とりあえず 先[さき] に 言[い]っとく ね 。 | I'll just tell you this first.
+
+@ n1-threedays | N1/Idioms: numbers | みっかぼうず | Three-day wonder | use number idioms naturally | diner-room
+佐藤> また 日記[にっき] を やめて しまいました 。 三日坊主[みっかぼうず] です 。|I've given up my diary again. I never stick at anything.
+ミケ> 十人十色[じゅうにんといろ] です から 、 続[つづ]け方[かた] も 人[ひと] それぞれ です よ 。|Everyone's different, so everyone has their own way of keeping things up.
+! 十人十色[じゅうにんといろ]|十人十色: ten people, ten colours. Everyone's different.
+! それぞれ|人それぞれ is "each to their own".
+佐藤> ミケさん は 毎日[まいにち] 歩[ある]いて いる そう です ね 。|I hear you walk every day, Mike.
+ミケ> ええ 。 体[からだ] に いい し 、 魚屋[さかなや] に も 寄[よ]れる し 、 一石二鳥[いっせきにちょう] です 。|Yes. It's good for me, and I can stop at the fishmonger's. Two birds with one stone.
+! 一石二鳥[いっせきにちょう]|一石二鳥: one stone, two birds.
+! に も 寄[よ]れる|〜し、〜し lists your reasons.
+佐藤> なるほど 。 楽[たの]しみ あって の 習慣[しゅうかん] です ね 。|I see. A habit needs something to look forward to.
+ミケ> 一朝一夕[いっちょういっせき] に は 身[み] に つきません が 、 七転[ななころ]び八起[やお]き です よ 。|It doesn't come overnight, but fall seven times, get up eight.
+! 一朝一夕[いっちょういっせき]|一朝一夕には…ない is "not overnight".
+! 七転[ななころ]び八起[やお]き|七転び八起き: fall seven times, get up eight.
+? Why is Mike's walk worth it twice over? | It's healthy, and there's fish | It's free, and it's quiet | It's short, and it's pretty
+= To a friend | どうせ また 三日坊主[みっかぼうず] でしょ ？ | You'll only give up in three days again, won't you?
+
+@ n1-bakery | N1/Idioms: effort | しこうさくごの パン | A hundred failed loaves | praise effort with four-character idioms | konbini-till
+& 店主 | Baker
+店主> この パン は 、 試行錯誤[しこうさくご] の 末[すえ] に できた ん です 。 百回[ひゃっかい] は 失敗[しっぱい] しました 。|This loaf came out of a lot of trial and error. I must have failed a hundred times.
+ミケ> まさに 創意工夫[そういくふう] の 結晶[けっしょう] です ね 。 香[かお]り が 違[ちが]います 。|It really is the fruit of your ingenuity. You can tell by the smell.
+! 創意工夫[そういくふう]|創意工夫 is creative thinking and ingenuity.
+! 結晶[けっしょう]|努力の結晶 is the fruit of hard work, literally its crystal.
+店主> 最初[さいしょ] は 無我夢中[むがむちゅう] で 、 寝[ね]る 間[ま] も ありません でした 。|At first I was so absorbed in it, there was no time to sleep.
+ミケ> それでも 初志貫徹[しょしかんてつ] なさった の です から 、 頭[あたま] が 下[さ]がります 。|And yet you stuck to what you set out to do. I take my hat off to you.
+! 初志貫徹[しょしかんてつ]|初志貫徹 is carrying out your first intention to the end.
+! 頭[あたま] が 下[さ]がります|頭が下がる is deep respect.
+店主> 息子[むすこ] ときたら 、 「 大器晩成[たいきばんせい] 」 だ と 言[い]って 寝[ね]て ばかり です が 。|My son, on the other hand, says he's a "late bloomer" and does nothing but sleep.
+ミケ> ははは 。 親子[おやこ] で 切磋琢磨[せっさたくま] なさる 日[ひ] も 、 近[ちか]い でしょう 。|Ha! I'm sure it won't be long before the two of you are spurring each other on.
+! 切磋琢磨[せっさたくま]|切磋琢磨 is improving by pushing each other.
+! 近[ちか]い でしょう|でしょう keeps the hope gentle.
+? How many times did the baker fail? | About a hundred | Three | Ten
+= To a friend | よく 諦[あきら]めなかった ね 。 すごい よ 。 | I can't believe you never gave up. That's amazing.
+
+@ n1-heartoheart | N1/Idioms: people | たんとうちょくにゅうに | Straight to the point | talk about how people get on | diner-room
+鈴木> 単刀直入[たんとうちょくにゅう] に 聞[き]きます が 、 新[あたら]しい チーム 、 どう です か 。|I'll get straight to the point: how's the new team?
+ミケ> 初日[しょにち] から 意気投合[いきとうごう] しました 。 今[いま] で は 、 以心伝心[いしんでんしん] です よ 。|We hit it off from day one. Now we hardly need to speak.
+! 意気投合[いきとうごう]|意気投合 is hitting it off at once.
+! 以心伝心[いしんでんしん]|以心伝心 is understanding each other without words.
+鈴木> うらやましい 。 うち は 課長[かちょう] が 優柔不断[ゆうじゅうふだん] で 、 何[なに] も 決[き]まりません 。|I envy you. Our chief can't make up their mind, and nothing ever gets settled.
+ミケ> ともすれば 、 みんな 右往左往[うおうさおう] して しまいます よ ね 。|And then everyone ends up running around in circles.
+! 右往左往[うおうさおう]|右往左往 is running this way and that in confusion.
+! ともすれば|ともすれば is "if you're not careful, it tends to".
+鈴木> そう な ん です 。 でも 、 優柔不断[ゆうじゅうふだん] は 課長[かちょう] に 限[かぎ]った こと で は ありません が 。|Exactly. Not that the chief's the only one who can't decide.
+ミケ> 正直[しょうじき] に 言[い]えば 、 半信半疑[はんしんはんぎ] でも 、 まず やって みる の が 一番[いちばん] です 。|To be honest, even if you're only half convinced, it's best just to try.
+! 半信半疑[はんしんはんぎ]|半信半疑 is half believing, half doubting.
+! まず|まずやってみる is "just try it first".
+? What's the matter with Suzuki's chief? | Indecision | A bad temper | Being new
+= To a friend | 言[い]わなくて も 分[わ]かる でしょ ？ | You know what I mean without my saying it, right?
+
+@ n1-closecall | N1/Idioms: situations | ききいっぱつ | A close call | tell a dramatic story | street-room
+メイ> 聞[き]いて ！ 昨日[きのう] の 発表[はっぴょう] 、 危機一髪[ききいっぱつ] だった の 。|Listen to this! Yesterday's presentation was such a close call.
+ミケ> 何[なに] が あった の ？ 前代未聞[ぜんだいみもん] の 事件[じけん] でも ？|What happened? Something nobody's ever seen before?
+! 前代未聞[ぜんだいみもん]|前代未聞 is unheard of.
+! でも|でも after a noun is "or something like that".
+メイ> 始[はじ]まる 五分前[ごふんまえ] に 、 パソコン が 壊[こわ]れて 。 絶体絶命[ぜったいぜつめい] だ と 思[おも]った 。|Five minutes before the start, my computer broke. I thought I was done for.
+ミケ> それ で 、 どう やって 起死回生[きしかいせい] した の ？|So how did you pull it out of the fire?
+! 起死回生[きしかいせい]|起死回生 is coming back from the brink.
+! どう やって|どうやって asks about the method.
+メイ> 紙[かみ] に 絵[え] を 描[か]いて 説明[せつめい] したら 、 拍手[はくしゅ] が 起[お]きた の ！|I drew pictures on paper to explain it, and they clapped!
+ミケ> 紆余曲折[うよきょくせつ] を 経[へ]て 、 大成功[だいせいこう] だ ね 。 針小棒大[しんしょうぼうだい] で は ない よ ね ？|Twists and turns, and then a triumph. You're not making a mountain out of a molehill, are you?
+! 紆余曲折[うよきょくせつ]|紆余曲折 is twists and turns.
+! 針小棒大[しんしょうぼうだい]|針小棒大: a needle told as a pole. It's exaggeration.
+? How did Mei save the presentation? | By drawing on paper | By borrowing a computer | By putting it off
+= At work | 一時[いちじ] は どう なる か と 思[おも]いました が 、 無事[ぶじ] 終[お]わりました 。 | For a while I wondered how it would turn out, but it ended well.
+
+@ n1-saveface | N1/The body in phrases | かおを たてる | Saving face | talk openly to settle a quarrel | diner-room
+部長> 今日[きょう] は 腹[はら] を 割[わ]って 話[はな]そう 。 取引先[とりひきさき] と もめて いる そう だ な 。|Let's talk openly today. I hear you've fallen out with a supplier.
+ミケ> はい 。 正直[しょうじき] 、 手[て] に 負[お]えなく なって おりました 。|Yes. To be honest, it had got out of hand.
+! 手[て] に 負[お]えなく|手に負えない is more than you can handle.
+! 正直[しょうじき]|正直 on its own is "honestly".
+部長> あちら に も 言[い]い分[ぶん] が ある だろう 。 担当者[たんとうしゃ] の 顔[かお] を 立[た]てて は どう だ 。|They must have their side of it. Why not let their contact save face?
+ミケ> おっしゃる とおり です 。 つい 口[くち] が 滑[すべ]って 、 きつい こと を 申[もう]しました 。|You're right. I let something slip and said some harsh things.
+! 口[くち] が 滑[すべ]って|口が滑る is letting something slip.
+! きつい|きつい words are harsh ones.
+部長> 誰[だれ] に でも ある 。 頭[あたま] を 抱[かか]える 前[まえ] に 、 会[あ]い に 行[い]こう 。 私[わたし] も 一緒[いっしょ] に 行[い]く 。|It happens to everyone. Before you tear your hair out, let's go and see them. I'll come, too.
+ミケ> ありがとうございます 。 腹[はら] を くくって 、 謝[あやま]って まいります 。|Thank you. I'll brace myself, and go and apologise.
+! 腹[はら] を くくって|腹をくくる is to steel yourself.
+! まいります|まいります is a humble 行く.
+? What does the boss suggest? | Going to see the supplier together | Ending the contract | Sending a letter
+= To a friend | ぶっちゃけ 、 もう 無理[むり] か も 。 | Honestly, I don't think I can do this any more.
+
 @ n1-advice | N1/Phrases adults use | てんしょくの そうだん | Thinking of changing jobs | give advice without pushing | diner-room
 佐藤> 実[じつ] は 、 転職[てんしょく] しよう か と 思[おも]って いまして 。|The truth is, I'm thinking of changing jobs.
 ミケ> そう でした か 。 差[さ]し支[つか]えなければ 、 理由[りゆう] を 聞[き]いて も いい です か 。|I see. If you don't mind, may I ask why?
@@ -112,19 +665,53 @@
 佐藤> そう です ね 。 少[すこ]し 気[き] が 楽[らく] に なりました 。|You're right. I feel a bit lighter now.
 ? How does Satō feel about the present job? | There's nothing wrong with it | The pay is too low | The boss is unkind
 = To a close friend | 悩[なや]んで て も しょうがない し 、 話[はなし] だけ 聞[き]いて みれ ば ？ | No point fretting. Why not just hear them out?
-@ n1-negotiation | N1/Diplomacy and conflict | まちの みらい | The future of the town | find common ground between two sides | hall-room
-司会> 商店街[しょうてんがい] の 再開発[さいかいはつ] に ついて 、 賛否[さんぴ] が 分[わ]かれて おります 。|Opinion is divided on redeveloping the shopping street.
-店主> この 町[まち] ならでは の 景色[けしき] を 壊[こわ]して まで 、 ビル を 建[た]てる 必要[ひつよう] が ある ん です か 。|Do we really need to put up buildings, even if it means destroying a view you can only find in this town?
-ミケ> お気持[きも]ち は 痛[いた]い ほど 分[わ]かります 。 一方[いっぽう] で 、 建物[たてもの] の 老朽化[ろうきゅうか] も 無視[むし] できません 。|I understand how you feel, painfully well. On the other hand, we can't ignore how old the buildings are getting.
-! 一方[いっぽう] で|一方で brings in the other side.
-! 痛[いた]い ほど|痛いほど分かる is to understand all too well.
-司会> では 、 双方[そうほう] が 納得[なっとく] できる 案[あん] は ない もの でしょう か 。|Is there no plan that both sides could accept, then?
-ミケ> 外観[がいかん] は 残[のこ]しつつ 、 中[なか] だけ を 新[あたら]しく する と いう 折衷案[せっちゅうあん] は いかが でしょう か 。|How about a compromise: we keep the outside as it is and rebuild only the inside?
-! 折衷案[せっちゅうあん]|折衷案 is a compromise between two plans.
-! 残[のこ]しつつ|〜つつ is a formal "while".
-店主> … 看板[かんばん] も そのまま 残[のこ]せる ん です か 。|…Could we keep the signs as they are, too?
-ミケ> もちろん です 。 看板[かんばん] あって の 商店街[しょうてんがい] です から 。|Of course. Without its signs, it wouldn't be a shopping street.
-! あって の|AあってのB: no B without A.
-! もちろん|もちろんです is a warm, clear yes.
-? What is Mike's compromise? | Keep the outside and renew the inside | Move the shops elsewhere | Build only half the towers
-= Between friends | どっち の 言[い]い分[ぶん] も 分[わ]かる けど さ 、 間[あいだ] を 取[と]らない ？ | I see both sides, but can't we meet in the middle?
+
+@ n1-eulogy | N1/Courtesy and ceremony | おくやみの ことば | Words of condolence | offer condolences | home-room
+ミケ> この 度[たび] は 、 ご愁傷様[しゅうしょうさま] で ございます 。|Please accept my deepest condolences.
+! ご愁傷様[しゅうしょうさま]|The set phrase at a funeral. It's said quietly.
+! お悔[く]やみ|お悔やみ申し上げます is just as correct.
+隣の人> お忙[いそが]しい 中[なか] 、 お越[こ]し くださり 、 ありがとうございます 。|Thank you for coming when you must be so busy.
+ミケ> ご主人[しゅじん] に は 、 生前[せいぜん] 大変[たいへん] お世話[せわ] に なりました 。|Your husband was very kind to me during his life.
+! お世話[せわ] に なりました|Say what they did for you, simply.
+! 生前[せいぜん]|生前 is "while someone was alive".
+隣の人> 主人[しゅじん] は 、 ミケさん と 将棋[しょうぎ] を 指[さ]す の を 、 いつも 楽[たの]しみ に して おりました 。|My husband always looked forward to playing shōgi with you.
+ミケ> 私[わたし] も です 。 もう お会[あ]い できない と 思[おも]う と 、 残念[ざんねん] で なりません 。|So did I. I can't tell you how sorry I am that I won't see him again.
+! 残念[ざんねん] で なりません|〜でなりません shows a feeling you can't hold back.
+! 残念[ざんねん] です|残念です is plain and sincere.
+隣の人> 落[お]ち着[つ]いたら 、 また お茶[ちゃ] でも 飲[の]み に いらして ください ね 。|When things have settled, do come round for some tea again.
+? What did Mike and the neighbour's husband do together? | Play shōgi | Go fishing | Grow vegetables
+~ At a funeral, people avoid words that repeat, such as 重ね重ね and 度々, because they suggest it might happen again.
+= To a close friend | 大変[たいへん] だった ね 。 何[なに] か できる こと が あったら 、 いつでも 言[い]って 。 | I'm so sorry. If there's anything I can do, just say.
+
+@ n1-figures | N1/Extent and measure | すうじで みる | What the figures say | present figures clearly | office-room
+ミケ> 利用者[りようしゃ] は 前年[ぜんねん] を 上回[うわまわ]り 、 累計[るいけい] で 一万人[いちまんにん] に 達[たっ]しました 。|User numbers were higher than last year, and the total has reached ten thousand.
+! 上回[うわまわ]り|上回る is to exceed. Its opposite is 下回る.
+! 累計[るいけい]|累計 is a running total.
+部長> 素晴[すば]らしい 。 満足[まんぞく] して いる 人[ひと] の 比率[ひりつ] は 。|Splendid. What proportion are satisfied?
+ミケ> 過半数[かはんすう] どころか 、 九割[きゅうわり] に 及[およ]びます 。 苦情[くじょう] は 若干[じゃっかん] ございました 。|Not just more than half, but ninety per cent. There were a few complaints.
+! 過半数[かはんすう]|過半数 is more than half.
+! 若干[じゃっかん]|若干 is "some, a small number".
+部長> 皆無[かいむ] と は いかない か 。 改善[かいぜん] した ところ で 、 ゼロ に は ならん だろう が 。|Not quite none, then. Even if we improve, I don't suppose it'll ever be zero.
+ミケ> はい 。 ただ 、 同[おな]じ 苦情[くじょう] の 頻度[ひんど] は 、 下[さ]げる こと が できます 。|No. But we can lower how often the same complaint comes up.
+! 頻度[ひんど]|頻度 is how often something happens.
+! こと が できます|Turn a problem into something you can do.
+? How many users were satisfied? | Ninety per cent | Just over half | All of them
+= To a friend | ざっくり 言[い]う と 、 去年[きょねん] の 倍[ばい] 。 | Roughly speaking, double last year.
+
+@ n1-philosophy | N1/Learning and belief | さとりへの みち | The road to wisdom | have a thoughtful talk about belief | shrine-room
+& おばあさん | Temple keeper
+おばあさん> この 儀式[ぎしき] は 、 八百年[はっぴゃくねん] も 継承[けいしょう] されて いる の よ 。|This ceremony has been handed down for eight hundred years.
+ミケ> 無知[むち] で お恥[は]ずかしい の です が 、 どのような 意味[いみ] が ある の でしょう か 。|I'm embarrassed to say I don't know, but what does it mean?
+! 無知[むち]|無知 is ignorance. Saying it of yourself is modest.
+! お恥[は]ずかしい|お恥ずかしいのですが opens an honest question.
+おばあさん> 鐘[かね] を つく たび に 、 煩悩[ぼんのう] が 一[ひと]つ ずつ 消[き]える と 言[い]われて いる の 。|They say that each time the bell is struck, one worldly desire disappears.
+ミケ> 私[わたし] の 場合[ばあい] 、 魚[さかな] へ の 煩悩[ぼんのう] だけ で 、 鐘[かね] が 足[た]りなく なりそう です 。|In my case, my desire for fish alone might use up all the bells.
+! 煩悩[ぼんのう]|煩悩 is a worldly desire, in Buddhism.
+! 場合[ばあい]|私の場合 is "in my case".
+おばあさん> 凡人[ぼんじん] は 凡人[ぼんじん] なり に 、 で いい の 。 悟[さと]り は 急[いそ]ぐ もの で は ない わ 。|Ordinary people can do it in their own ordinary way. Enlightenment isn't something you hurry.
+ミケ> 哲学[てつがく] の 本[ほん] より 、 ずっと 腑[ふ] に 落[お]ちました 。|That made more sense to me than any book of philosophy.
+! 腑[ふ] に 落[お]ち|腑に落ちる is to sink in and make sense.
+! 哲学[てつがく]|哲学 is philosophy.
+? What does the bell take away? | Worldly desires | Old age | Evil spirits
+~ At New Year, temple bells ring 108 times, once for each worldly desire.
+= To a friend | 急[いそ]がなくて いい って 、 いい 言[い]い方[かた] だ ね 。 | "There's no hurry." I like the way they put that.

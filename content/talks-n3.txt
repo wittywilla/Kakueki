@@ -11,6 +11,7 @@
 + 気[き] に しないで 。 次[つぎ] は 必[かなら]ず 手伝[てつだ]う から 。
 ? Why can't Mike look after the dog? | A business trip | A dislike of dogs | An allergy
 = To a coworker | お手伝[てつだ]い したい の です が 、 あいにく 出張[しゅっちょう] が 入[はい]って いまして 。 | I'd like to help, but unfortunately I'm away on business.
+
 @ n3-thanks | N3/At work | おかげさまで | Thanks to you | share credit when you're praised | office-room
 部長> 昨日[きのう] の 発表[はっぴょう] 、 とても よかった です よ 。|Yesterday's presentation was very good.
 ミケ> ありがとうございます 。 鈴木[すずき]さん の おかげ です 。|Thank you. It's all thanks to Suzuki.
@@ -24,6 +25,7 @@
 ? What should Mike do today? | Email the clients | Practise with Suzuki | Prepare another presentation
 = Praised by a friend | いやいや 、 メイ の おかげ だ よ 。 | No, no, it's thanks to you, Mei.
 = Praised by a client | 恐[おそ]れ入[い]ります 。 皆様[みなさま] の おかげ です 。 | You're too kind. It's thanks to all of you.
+
 @ n3-opinion | N3/Thought and change | ひとに よって ちがう | It depends on the person | give a balanced opinion | diner-room
 佐藤> ミケさん は 、 朝[あさ]型[がた] と 夜[よる]型[がた] 、 どっち が いい と 思[おも]います か 。|Do you think it's better to be a morning person or a night owl?
 ミケ> 人[ひと] に よって 違[ちが]う と 思[おも]います 。|I think it depends on the person.
@@ -36,6 +38,112 @@
 ? What does Satō prefer? | Getting up early | Working at night | Taking naps
 = To a friend | それ は 人[ひと] に よる んじゃない ？ | Doesn't that depend on the person?
 = In a meeting | ご意見[いけん] は 分[わ]かります が 、 状況[じょうきょう] に よって 違[ちが]う か と 思[おも]います 。 | I see your point, but I think it depends on the situation.
+
+@ n3-reunion | N3/Subtle feelings | ひさしぶりの どうそうかい | Before the reunion | talk about nerves and old memories | train-in
+メイ> もう すぐ 着[つ]く ね 。 同窓会[どうそうかい] 、 緊張[きんちょう] して きた 。|We're nearly there. I'm getting nervous about this reunion.
+ミケ> 私[わたし] も 。 でも 、 駅[えき] が 近[ちか]づく に つれて 、 懐[なつ]かしく なって きた よ 。|Me too. But the closer we get to the station, the more it all comes back.
++ 私[わたし] も 。 でも 、 駅[えき] に 近[ちか]づく に つれて 、 懐[なつ]かしく なって きた 。
+メイ> 卒業式[そつぎょうしき] の 日[ひ] 、 先生[せんせい] に お礼[れい] を 言[い]えなかった の を 、 まだ 後悔[こうかい] して いる んだ 。|I still regret not thanking our teacher on graduation day.
+ミケ> 私[わたし] は 言[い]おう と した けど 、 泣[な]いて しまって 、 だめ だった 。|I tried to, but I burst into tears and couldn't.
++ 私[わたし] は 言[い]おう と した けど 、 泣[な]いちゃって 、 だめ だった 。
+メイ> ふふ 、 ミケ は 昔[むかし] から 涙[なみだ]もろかった ね 。 先生[せんせい] も 今日[きょう] 来[く]る そう だ よ 。|Ha, you always did cry easily. I hear our teacher's coming today, too.
+ミケ> じゃあ 、 今日[きょう] こそ 二人[ふたり] で お礼[れい] を 言[い]おう 。|Then today's the day. Let's say thank you together.
++ それなら 、 今日[きょう] こそ 一緒[いっしょ] に お礼[れい] を 言[い]おう 。
+? What does Mei regret? | Not thanking a teacher | Missing the last reunion | Crying at graduation
+= To your old teacher | 先生[せんせい] 、 あの 時[とき] は 本当[ほんとう] に お世話[せわ] に なりました 。 | Thank you so much for everything you did for me back then.
+
+@ n3-coincidence | N3/Shades of meaning | まさか ここで！ | Fancy meeting you here! | greet someone you bump into by chance | street-room
+佐藤> あれ 、 ミケさん ？ まさか こんな 所[ところ] で 会[あ]う と は 。|Mike? I never expected to meet you here, of all places.
+ミケ> 佐藤[さとう]さん ！ たまたま 近[ちか]く で 用事[ようじ] が あった ん です 。|Satō! I just happened to have something to do nearby.
++ 佐藤[さとう]さん ！ たまたま 近[ちか]く に 用事[ようじ] が あって 。
+佐藤> 私[わたし] は 、 実[じつ] は この 近[ちか]く に 引[ひ]っ越[こ]した ん です 。|As a matter of fact, I've moved to this area.
+ミケ> そう だった ん です か 。 せっかく です から 、 お茶[ちゃ] でも 飲[の]みません か 。|Have you really? Since we've run into each other, how about a cup of tea?
++ そう なん です か 。 せっかく だ から 、 お茶[ちゃ] でも 飲[の]みません か 。
+佐藤> いい です ね 。 突然[とつぜん] です が 、 うち に 来[き]ません か 。 散[ち]らかって います けど 。|Good idea. It's rather sudden, but why not come to my place? It's a mess, though.
+ミケ> うれしい です 。 じゃあ 、 途中[とちゅう] で ケーキ を 買[か]って いきましょう 。|I'd love to. Let's pick up some cake on the way, then.
++ うれしい です 。 じゃあ 、 ケーキ を 買[か]って いきましょう 。
+? Why is Satō in this area? | It's home now | There was an errand to run | There's a good cake shop
+= To a friend | うそ 、 なんで ここ に いる の ？ | No way! What are you doing here?
+= To a client | 思[おも]いがけない 所[ところ] で お会[あ]い しました ね 。 | What an unexpected place to meet you.
+
+@ n3-confide | N3/Compound verbs: out and in | いいだせなくて | Hard to bring up | get a worried friend to talk | park-room
+ミケ> ハル 、 最近[さいきん] 落[お]ち込[こ]んで いる みたい だ けど 、 何[なに] か あった ？|Haru, you've seemed down lately. Has something happened?
++ ハル 、 最近[さいきん] 落[お]ち込[こ]んで いる ね 。 何[なに] か あった の ？
+ハル> うん … 。 なかなか 言[い]い出[だ]せなくて 。 大事[だいじ] な 書類[しょるい] に 、 間違[まちが]った 数字[すうじ] を 書[か]き込[こ]んじゃった んだ 。|Yeah… I couldn't bring myself to say. I wrote the wrong figures on some important papers.
+ミケ> そっか 。 でも 、 一人[ひとり] で 抱[かか]え込[こ]まない ほう が いい よ 。|I see. But you shouldn't keep it all to yourself.
++ そう だった んだ 。 でも 、 一人[ひとり] で 悩[なや]まない ほう が いい よ 。
+ハル> もう 首[くび] だ と 思[おも]い込[こ]んで いた 。 課長[かちょう] に 話[はな]した ほう が いい か な 。|I'd convinced myself I was going to be fired. Do you think I should tell the chief?
+ミケ> うん 。 早[はや]ければ 早[はや]い ほど 、 直[なお]す の も 簡単[かんたん] だ よ 。|Yes. The sooner you do, the easier it'll be to put right.
++ 早[はや]ければ 早[はや]い ほど いい と 思[おも]う よ 。
+ハル> よし 、 今[いま] から 行[い]って くる 。 聞[き]いて くれて ありがとう 。|Right, I'll go now. Thanks for listening.
+? What did Haru do? | Wrote down the wrong figures | Lost some papers | Argued with the chief
+= To a coworker | 何[なに] か お困[こま]り でしたら 、 いつでも 声[こえ] を かけて ください ね 。 | If anything's troubling you, just let me know.
+
+@ n3-comeback | N3/Compound verbs: each other and again | もう いちど やりなおそう | Let's start again | get a team going after a setback | office-room
+鈴木> せっかく 仕上[しあ]げた 資料[しりょう] が 、 全部[ぜんぶ] 消[き]えて しまいました … 。|The documents I'd only just finished have all disappeared…
+ミケ> えっ 、 全部[ぜんぶ] です か 。 でも 、 二人[ふたり] で やり直[なお]せば 、 間[ま]に合[あ]います よ 。|What, all of them? But if we redo them together, we'll be in time.
++ 全部[ぜんぶ] です か 。 でも 、 一緒[いっしょ] に やり直[なお]せば 間[ま]に合[あ]います よ 。
+鈴木> ミケさん に 迷惑[めいわく] を かける くらい なら 、 一人[ひとり] で 残[のこ]ります 。|I'd rather stay late on my own than put you to any trouble.
+ミケ> こういう 時[とき] こそ 、 助[たす]け合[あ]いましょう 。 どこ から 始[はじ]めます か 。|It's at times like this that we should help each other. Where shall we start?
++ こんな 時[とき] こそ 助[たす]け合[あ]いましょう 。 どこ から やります か 。
+鈴木> じゃあ 、 この グラフ から お願[ねが]いします 。 … あれ 、 昨日[きのう] より きれい に 出来上[できあ]がりました ね 。|With this graph, please, then. … Oh, it's come out better than yesterday's.
+ミケ> 二回目[にかいめ] です から ね 。 さあ 、 お昼[ひる] まで に 終[お]わらせましょう 。|Well, it is our second go. Come on, let's finish by lunch.
++ 二回目[にかいめ] です から ね 。 お昼[ひる] まで に 終[お]わらせましょう 。
+? What happened to Suzuki's documents? | They disappeared | They were sent to the wrong person | The boss didn't like them
+= To a friend | 大丈夫[だいじょうぶ] 、 一緒[いっしょ] に やり直[なお]そう よ 。 | Don't worry, let's do it again together.
+
+@ n3-wrongplace | N3/Compound verbs: movement and contact | すれちがい | Just missed each other | sort out a missed meeting by phone | station-gate
+ミケ> もしもし 、 メイ ？ 今[いま] どこ ？ ずっと 改札[かいさつ] の 前[まえ] で 待[ま]って いる んだ けど 。|Hello, Mei? Where are you? I've been waiting in front of the ticket gates.
++ もしもし 、 メイ ？ 今[いま] どこ に いる の ？ 改札[かいさつ] の 前[まえ] で 待[ま]って いる よ 。
+メイ> えっ 、 私[わたし] も 改札[かいさつ] の 前[まえ] だ よ 。 見渡[みわた]して も 、 ミケ は いない けど 。|What? I'm in front of them too. I've looked all around, and I can't see you.
+ミケ> もしかして 、 東口[ひがしぐち] に いる ？ ちゃんと 場所[ばしょ] を 決[き]めて おけば よかった ね 。|You're not at the east exit, are you? We should have agreed on a proper spot.
++ もしかして 東口[ひがしぐち] ？ ちゃんと 場所[ばしょ] を 決[き]めれば よかった ね 。
+メイ> ごめん 、 後[うし]ろ が うるさくて 聞[き]き取[と]れない 。 何[なん] て 言[い]った ？|Sorry, it's noisy behind me and I can't make you out. What did you say?
+ミケ> 東口[ひがしぐち] ！ 今[いま] から そっち に 行[い]く から 、 動[うご]かないで 。|The east exit! I'm coming to you now, so don't move.
++ 東口[ひがしぐち] ！ そっち に 行[い]く から 、 そこ で 待[ま]って いて 。
+メイ> ねえ 、 振[ふ]り向[む]いて みて 。 実[じつ] は 、 もう 後[うし]ろ に いる よ 。|Hey, try turning round. I'm actually right behind you.
+? Why couldn't they find each other? | They were at different exits | Mei was late | Mike's phone was off
+= To a client | 申[もう]し訳[わけ] ありません 、 場所[ばしょ] を もう 一度[いちど] 確認[かくにん] させて いただけます か 。 | I'm sorry, may I check the meeting place again?
+
+@ n3-results | N3/Sound words: feelings | どきどきの はっぴょう | Waiting for the results | share someone's excitement with sound words | home-room
+ハル> ああ 、 どきどき する 。 あと 五分[ごふん] で 、 試験[しけん] の 結果[けっか] が 出[で]る んだ 。|Oh, my heart's pounding. My exam results come out in five minutes.
+ミケ> あんな に 勉強[べんきょう] した んだ から 、 大丈夫[だいじょうぶ] だ よ 。|You studied so hard. You'll be fine.
++ あれだけ 勉強[べんきょう] した んだ から 、 きっと 大丈夫[だいじょうぶ] だ よ 。
+ハル> でも 、 最後[さいご] の 問題[もんだい] で うっかり して … 。 がっかり する の が 怖[こわ]い よ 。|But I was careless with the last question… I'm scared of being disappointed.
+ミケ> ほら 、 時間[じかん] だ よ 。 一緒[いっしょ] に 見[み]よう か 。|Look, it's time. Shall we look together?
++ もう 時間[じかん] だ よ 。 一緒[いっしょ] に 見[み]よう 。
+ハル> … あった ！ 僕[ぼく] の 番号[ばんごう] だ ！ 予想[よそう] に 反[はん]して 、 合格[ごうかく] だ ！|…There it is! That's my number! Against all my expectations, I've passed!
+ミケ> やった ！ ほっと したら 、 お腹[なか] が 空[す]いた ね 。|You did it! Now that I can breathe again, I'm hungry.
++ おめでとう ！ ほっと したら 、 お腹[なか] が 空[す]いて きた 。
+? How did Haru do? | Passed | Failed | The results were late
+= To a coworker | 合格[ごうかく] 、 おめでとうございます 。 私[わたし] まで うれしい です 。 | Congratulations on passing. I'm so happy for you.
+
+@ n3-sleepyhead | N3/Sound words: how it is done | ぐっすり ねむって | Fast asleep | describe how someone does something | home-room
+お母さん> ミケ 、 子供[こども]たち は もう 寝[ね]た ？|Mike, are the children asleep yet?
+ミケ> うん 、 さっき まで うろうろ して いた けど 、 今[いま] は ぐっすり 眠[ねむ]って いる よ 。|Yes. They were wandering about until a moment ago, but now they're fast asleep.
++ うん 、 さっき まで うろうろ して いた けど 、 今[いま] は ぐっすり 寝[ね]て いる よ 。
+お母さん> よかった 。 じゃあ 、 そっと ドア を 閉[し]めて おいて 。 あと 、 宿題[しゅくだい] は ちゃんと やった の か な 。|Good. Close the door gently, then. And I wonder if they did their homework properly.
+ミケ> ざっと 見[み]た けど 、 きちんと 終[お]わって いた よ 。|I had a quick look, and it was all properly done.
++ ざっと 見[み]た けど 、 ちゃんと 終[お]わって いた よ 。
+お母さん> ありがとう 。 お礼[れい] に 、 こっそり ケーキ を 食[た]べよう か 。|Thank you. As a reward, shall we have some cake on the quiet?
+ミケ> いい ね 。 たまに は 、 夜[よる] に のんびり する の も 悪[わる]くない ね 。|Lovely. It's not bad to take it easy in the evening now and then.
++ いい ね 。 たまに は のんびり しよう 。
+? What are the children doing? | Sleeping soundly | Doing homework | Eating cake
+= To your boss, about work | 資料[しりょう] は 、 ざっと 目[め] を 通[とお]して おきました 。 | I've had a quick look through the documents.
+
+@ n3-wardrobe | N3/Sound words: how it looks | ぶかぶかの コート | The baggy coat | say how clothes look and fit | konbini-till
+店員> サイズ は いかが です か 。|How's the size?
+ミケ> 肩[かた] は ぴったり です が 、 袖[そで] が ちょっと ぶかぶか です 。|The shoulders fit perfectly, but the sleeves are a bit baggy.
++ 肩[かた] は ぴったり です けど 、 袖[そで] が 少[すこ]し ぶかぶか です 。
+店員> では 、 こちら は いかが でしょう 。 デザイン が すっきり して いて 、 若[わか]い 方[かた] を 中心[ちゅうしん] に 人気[にんき] です 。|How about this one, then? It has a clean design, and it's popular, mainly with younger people.
+ミケ> いい です ね 。 前[まえ] の コート が ぼろぼろ な ので 、 これ に します 。|I like it. My old coat's falling to pieces, so I'll take this.
++ いい です ね 。 今[いま] の コート は ぼろぼろ な ので 、 これ に します 。
+店員> ありがとうございます 。 外[そと] は 雨[あめ] が ざあざあ 降[ふ]って います よ 。 着[き]て いかれます か 。|Thank you. It's pouring outside. Would you like to wear it now?
+ミケ> いえ 、 びしょびしょ に なる と 困[こま]る ので 、 袋[ふくろ] に 入[い]れて ください 。|No, I don't want it to get soaked, so please put it in a bag.
++ いいえ 、 びしょびしょ に したくない ので 、 袋[ふくろ] に 入[い]れて ください 。
+? Why doesn't Mike wear the new coat home? | It's pouring with rain | It's too big | It's a present
+= To a friend | それ 、 ぴったり だ ね 。 似合[にあ]う よ 。 | That fits you perfectly. It suits you.
+
 @ n3-secondhand | N3/Adverbs: time and order | てんきよほうに よると | According to the forecast | pass on information and change plans | home-room
 メイ> 明日[あした] の バーベキュー 、 大丈夫[だいじょうぶ] か な 。|I wonder if tomorrow's barbecue will be all right.
 ミケ> 天気[てんき] 予報[よほう] に よる と 、 午後[ごご] から 雨[あめ] だ そう だ よ 。|According to the forecast, it's going to rain from the afternoon.
@@ -47,6 +155,72 @@
 ミケ> お肉[にく] の 匂[にお]い が すれば 、 すぐ 起[お]きる よ 。|The smell of meat will wake Haru up in no time.
 ? When will they have the barbecue? | In the morning | In the afternoon | On another day
 = At work | 予報[よほう] に よります と 、 午後[ごご] は 雨[あめ] の よう です 。 | According to the forecast, it will rain in the afternoon.
+
+@ n3-howwasit | N3/Adverbs: degree | えいがは どうだった？ | How was the film? | say how much you liked something | diner-room
+鈴木> 昨日[きのう] の 映画[えいが] 、 どう でした か 。|How was the film yesterday?
+ミケ> かなり よかった です 。 歌[うた] を 入[い]れれば 、 もっと よかった のに 。|It was pretty good. It would have been even better with some songs.
++ かなり おもしろかった です 。 歌[うた] が あれば 、 もっと よかった のに 。
+鈴木> ネット で は 、 わりに 評判[ひょうばん] が 悪[わる]い みたい です けど 。|It doesn't seem to have very good reviews online, though.
+ミケ> そう です か 。 私[わたし] は 、 少[すこ]し も 退屈[たいくつ] しません でした よ 。|Really? I wasn't the least bit bored.
++ そう です か 。 私[わたし] は まったく 退屈[たいくつ] しません でした よ 。
+鈴木> お客[きゃく]さん は 多[おお]かった です か 。|Were there many people?
+ミケ> いいえ 、 せいぜい 十人[じゅうにん] ぐらい でした 。 おかげ で 、 のんびり 見[み]られました 。|No, ten at the most. So I could watch it in peace.
++ せいぜい 十人[じゅうにん] でした 。 おかげ で ゆっくり 見[み]られました 。
+? How many people were in the cinema? | About ten | About a hundred | It was full
+= To a friend | めっちゃ よかった よ 。 絶対[ぜったい] 見[み]た ほう が いい 。 | It was so good. You've got to see it.
+
+@ n3-whatever | N3/Adverbs: attitude and guess | どうせ むりだよ | No point trying | encourage someone who's giving up | park-room
+ハル> マラソン 大会[たいかい] 、 どうせ 最後[さいご] だ から 、 出[で]る の を やめる よ 。|I'm not going to run the marathon. I'll only come last anyway.
+ミケ> せめて 半分[はんぶん] だけ でも 走[はし]って みたら ？|Why not at least run half of it?
++ せめて 半分[はんぶん] だけ 走[はし]って みたら どう ？
+ハル> 途中[とちゅう] で やめる くらい なら 、 むしろ 応援[おうえん] する ほう が いい な 。|If I'm going to stop halfway, I'd rather just cheer.
+ミケ> とにかく 、 一緒[いっしょ] に 練習[れんしゅう] しよう 。 案外[あんがい] 、 楽[たの]しい かもしれない よ 。|Anyway, let's train together. You might find it's more fun than you think.
++ とにかく 一緒[いっしょ] に 走[はし]ろう 。 意外[いがい] に 楽[たの]しい かもしれない よ 。
+ハル> うーん 、 確[たし]か に 、 ミケ と なら 続[つづ]く か も 。|Hmm. It's true, I might keep it up if it's with you.
+ミケ> 決[き]まり ！ おそらく 、 先[さき] に 疲[つか]れる の は 私[わたし] だ けど ね 。|That's settled, then! I'll probably be the one who gets tired first, mind you.
++ 決[き]まり ！ たぶん 、 先[さき] に 疲[つか]れる の は 私[わたし] だ けど 。
+? What do they agree to do? | Train together | Go and cheer | Run half the race on their own
+= To a coworker | せっかく です から 、 一度[いちど] 試[ため]して みません か 。 | Since we have the chance, shall we give it a try?
+
+@ n3-breaker | N3/Pairs: it happens, you do it | アイスが とけた | The ice cream melted | explain a small kitchen disaster | home-room
+メイ> あれ 、 床[ゆか] が 濡[ぬ]れて いる 。 どうした の ？|Hey, the floor's wet. What happened?
+ミケ> 冷蔵庫[れいぞうこ] の ドア を 開[あ]けた まま 、 寝[ね]て しまった んだ 。|I fell asleep with the fridge door open.
++ 冷蔵庫[れいぞうこ] の ドア を 開[あ]けた まま 、 寝[ね]ちゃった んだ 。
+メイ> だから 、 アイス が 全部[ぜんぶ] 溶[と]けた わけ だ 。|So that's why all the ice cream's melted.
+ミケ> うん 。 もう 一度[いちど] 固[かた]めて みよう か 。|Yeah. Shall we try freezing it again?
++ うん 。 もう 一度[いちど] 固[かた]まる か な 。
+メイ> それ は やめて おこう よ 。 お腹[なか] を 壊[こわ]す から 。|Let's not. It'll upset our stomachs.
+ミケ> ごめん 。 これから は 、 寝[ね]る 前[まえ] に 必[かなら]ず 確[たし]かめる こと に する よ 。|Sorry. From now on, I'll make a point of checking before bed.
++ ごめん 。 これから は 、 寝[ね]る 前[まえ] に 確[たし]かめる よう に する 。
+? Why did the ice cream melt? | The fridge door was left open | There was a power cut | It was left on the table
+= To your landlord | 水[みず] が 漏[も]れて 、 床[ゆか] が 濡[ぬ]れて しまいました 。 | There's been a leak, and the floor's got wet.
+
+@ n3-transfer | N3/Easily confused: same sound | いどうって どっち？ | Which "idō"? | clear up a mix-up between words that sound alike | office-room
+鈴木> 課長[かちょう] が 来月[らいげつ] 「 いどう 」 する んですって 。|They say the chief's going to "idō" next month.
+ミケ> 「 いどう 」 って 、 席[せき] を 移動[いどう] する こと です か 。|By "idō", do you mean moving to another desk?
++ 「 いどう 」 って 、 席[せき] の 移動[いどう] の こと です か 。
+鈴木> いえ 、 大阪[おおさか] へ の 「 異動[いどう] 」 です 。 別[べつ] の 部署[ぶしょ] に 移[うつ]る こと です よ 。|No, a transfer to Ōsaka. It means moving to another department.
+ミケ> なるほど 、 音[おと] は 同[おな]じ な のに 、 意味[いみ] が 違[ちが]う ん です ね 。|I see. They sound the same, but the meaning's different.
++ なるほど 、 同[おな]じ 音[おと] でも 、 意味[いみ] が 違[ちが]う ん です ね 。
+鈴木> 日本語[にほんご] に は 多[おお]い です よ ね 。 慣[な]れました か 。|There are a lot of those in Japanese. Have you got used to it?
+ミケ> 分[わ]からない こと は ない です が 、 まだ 自信[じしん] が ありません 。|It's not that I don't understand, but I'm still not confident.
++ 分[わ]からない こと は ありません が 、 まだ 自信[じしん] が ない です 。
+? What's happening to the chief? | A transfer to Ōsaka | A move to another desk | Retirement
+= To a friend | ねえ 、 どういう 字[じ] を 書[か]く の ？ | Hey, how do you write that?
+
+@ n3-staring | N3/Easily confused: similar meaning | にらんで いません | I'm not glaring | clear up a misunderstanding about your manner | office-room
+後輩> あの 、 先輩[せんぱい] … 。 怒[おこ]って います か 。 さっき から 、 にらんで いる ので 。|Um… are you angry? You've been glaring at me for a while.
+ミケ> 怒[おこ]って いない よ 。 画面[がめん] を 見[み]つめて いた だけ 。|I'm not angry. I was only staring at the screen.
++ 怒[おこ]って ない よ 。 画面[がめん] を 見[み]て いた だけ だ よ 。
+後輩> よかった 。 黙[だま]って いる ので 、 怒鳴[どな]られる か と 思[おも]いました 。|Thank goodness. You weren't saying anything, so I thought you were going to shout at me.
+ミケ> 黙[だま]って いる から と いって 、 怒[おこ]って いる と は 限[かぎ]らない よ 。|Just because someone's quiet doesn't mean they're angry.
++ 静[しず]か だ から と いって 、 怒[おこ]って いる と は 限[かぎ]らない よ 。
+後輩> そう です よ ね 。 聞[き]かず に 心配[しんぱい] して いました 。|That's true. I was worrying without asking.
+ミケ> 分[わ]からない こと が あったら 、 遠慮[えんりょ] せず に 聞[き]く べき だ よ 。|If there's something you don't understand, you should ask, and not hold back.
++ 分[わ]からない こと は 、 遠慮[えんりょ] せず に 聞[き]いて ね 。
+? What was Mike really doing? | Staring at a screen | Feeling angry | Falling asleep
+= To a coworker | 誤解[ごかい] させて しまって 、 すみません 。 | I'm sorry for giving you the wrong idea.
+
 @ n3-lie | N3/Abstract nouns: the mind | しらない ふり | Pretending not to know | confess to something small | home-room
 メイ> 冷蔵庫[れいぞうこ] の プリン 、 知[し]らない ？ 私[わたし] の な んだ けど 。|Have you seen the custard pudding in the fridge? It's mine.
 ミケ> さ 、 さあ … 。 ハル が 食[た]べた の かもしれない よ 。|Er, no idea… Haru might have eaten it.
@@ -58,6 +232,73 @@
 ミケ> 本当[ほんとう] に ごめん 。 同[おな]じ の を 買[か]って くる ね 。|I'm really sorry. I'll go and buy you the same one.
 ? Who ate the pudding? | Mike | Haru | Mei
 = At work | 申[もう]し訳[わけ] ありません 。 実[じつ] は 、 私[わたし] の ミス です 。 | I'm very sorry. The truth is, it was my mistake.
+
+@ n3-whattrue | N3/Abstract nouns: how things stand | じじつは ひとつ？ | What really happened? | work out the facts with a colleague | office-room
+部長> お客様[きゃくさま] から 、 商品[しょうひん] が 届[とど]かない と 連絡[れんらく] が ありました 。 事情[じじょう] は 分[わ]かります か 。|A client says the goods haven't arrived. Do you know the circumstances?
+ミケ> 現在[げんざい] 、 確認[かくにん] して います 。 住所[じゅうしょ] が 間違[まちが]って いた 可能性[かのうせい] が あります 。|I'm checking now. There's a possibility that the address was wrong.
++ 今[いま] 、 確認[かくにん] して います 。 住所[じゅうしょ] が 違[ちが]って いた 可能性[かのうせい] が あります 。
+部長> 事実[じじつ] が 分[わ]かって から で ない と 、 返事[へんじ] が できません ね 。|We can't reply until we know the facts.
+ミケ> はい 。 調[しら]べて はじめて 分[わ]かった の です が 、 部屋[へや] の 番号[ばんごう] が 抜[ぬ]けて いました 。|No. I only found out when I looked into it, but the flat number was missing.
++ はい 。 調[しら]べて みたら 、 部屋[へや] の 番号[ばんごう] が 抜[ぬ]けて いました 。
+部長> なるほど 。 よく 見[み]つけました ね 。 これから どう します か 。|I see. Well spotted. What will you do now?
+ミケ> お客様[きゃくさま] に 謝[あやま]って 、 今日中[きょうじゅう] に もう 一度[いちど] 送[おく]ります 。|I'll apologise to the client and send it again today.
++ お客様[きゃくさま] に 謝[あやま]って 、 今日中[きょうじゅう] に 送[おく]り直[なお]します 。
+? What was wrong with the address? | The flat number was missing | The town was wrong | The name was misspelt
+= To a friend | 本当[ほんとう] は 、 何[なに] が あった の ？ | What really happened?
+
+@ n3-roommate | N3/Personality | わがままな ルームメイト | A difficult flatmate | complain fairly about someone's habits | diner-room
+メイ> うち の ルームメイト 、 寝[ね]て ばかり いて 、 掃除[そうじ] を 全然[ぜんぜん] しない の 。|My flatmate does nothing but sleep, and never cleans.
+ミケ> それ は 大変[たいへん] だ ね 。 でも 、 悪[わる]い 人[ひと] じゃない んでしょ ？|That's tough. But it's not a bad person, is it?
++ それ は 大変[たいへん] だ ね 。 でも 、 悪[わる]い 人[ひと] で は ない んでしょう ？
+メイ> うん 、 陽気[ようき] で 、 料理[りょうり] は 器用[きよう] な んだ けど 、 とにかく だらしない の 。|No, cheerful, and clever with cooking, but just so messy.
+ミケ> 一度[いちど] 、 冷静[れいせい] に 話[はな]して みたら ？ 言[い]わない と 気[き] が つかない に 違[ちが]いない よ 。|Why not try talking it over calmly? I'm sure it won't be noticed unless you say something.
++ 一度[いちど] 冷静[れいせい] に 話[はな]して みたら ？ きっと 気[き] が ついて いない よ 。
+メイ> そう だ ね 。 でも 、 しつこい と 思[おも]われない か な 。|True. But won't I seem like a nag?
+ミケ> 一回[いっかい] だけ なら 、 大丈夫[だいじょうぶ] だ よ 。 素直[すなお] に 言[い]う の が 一番[いちばん] だ から 。|Once is fine. It's always best to be open about it.
++ 一回[いっかい] なら 大丈夫[だいじょうぶ] 。 素直[すなお] に 言[い]う の が 一番[いちばん] だ よ 。
+? What's Mei's flatmate good at? | Cooking | Cleaning | Getting up early
+= To the flatmate | 悪[わる]い んだ けど 、 台所[だいどころ] だけ 片付[かたづ]けて もらって も いい ？ | Sorry to ask, but could you just tidy the kitchen?
+
+@ n3-dream | N3/Feelings in action | ゆめを おうか なやむ | Following a dream | support someone with a big decision | park-room
+ハル> 実[じつ] は 、 料理人[りょうりにん] に なる か どうか 、 ずっと 悩[なや]んで いる んだ 。|The truth is, I've been agonising over whether to become a cook.
+ミケ> ハル が 迷[まよ]う なんて 、 珍[めずら]しい ね 。 何[なに] が 心配[しんぱい] な の ？|It's not like you to be unsure. What's worrying you?
++ ハル が 迷[まよ]う の は 珍[めずら]しい ね 。 何[なに] が 心配[しんぱい] ？
+ハル> 親[おや] が 悲[かな]しむ か な と 思[おも]って 。 それに 、 一度[いちど] 失敗[しっぱい] した もの だ から 。|I wonder if my parents would be upset. And, well, I've failed once before.
+ミケ> 私[わたし] は 、 ハル の 料理[りょうり] を 食[た]べた とたん 、 元気[げんき] に なった よ 。|The moment I tasted your cooking, I felt better.
++ ハル の 料理[りょうり] を 食[た]べた とたん に 、 元気[げんき] が 出[で]た よ 。
+ハル> 励[はげ]まして くれて ありがとう 。 疲[つか]れた とき は 、 ミケ と 話[はな]す に 限[かぎ]る ね 。|Thanks for cheering me up. When I'm worn out, nothing beats talking to you.
+ミケ> 応援[おうえん] する よ 。 最初[さいしょ] の お客[きゃく] は 、 もちろん 私[わたし] だ よ ね ？|I'm behind you all the way. And your first customer's going to be me, of course?
++ 応援[おうえん] する よ 。 最初[さいしょ] の お客[きゃく]さん は 私[わたし] だ から ね 。
+? What does Haru want to become? | A cook | A teacher | A singer
+= To a coworker | 新[あたら]しい 挑戦[ちょうせん] 、 応援[おうえん] して います 。 | I'm cheering you on in your new challenge.
+
+@ n3-baby | N3/Life and family | まごが うまれた | A new grandchild | congratulate someone on a new baby | street-room
+おばあさん> ミケさん 、 聞[き]いて 。 昨日[きのう] 、 孫[まご] が 生[う]まれた ところ な の 。|Mike, guess what. My grandchild was born, only yesterday.
+ミケ> おめでとうございます ！ 男[おとこ]の子[こ] です か 、 女[おんな]の子[こ] です か 。|Congratulations! Is it a boy or a girl?
++ おめでとうございます ！ 男[おとこ]の子[こ] と 女[おんな]の子[こ] 、 どちら です か 。
+おばあさん> それ が 、 双子[ふたご] な の よ 。 私[わたし] 、 びっくり して 転[ころ]ぶ ところ だった わ 。|Well, they're twins. I was so surprised I nearly fell over.
+ミケ> それ は 、 にぎやか に なります ね 。 娘[むすめ]さん は お元気[げんき] です か 。|That'll be lively. Is your daughter well?
++ にぎやか に なります ね 。 娘[むすめ]さん は いかが です か 。
+おばあさん> ええ 、 おかげさまで 。 でも 、 若[わか]い 夫婦[ふうふ] 二人[ふたり]きり で は 大変[たいへん] だ から 、 手伝[てつだ]い に 行[い]く の 。|Yes, thank you. But it'll be hard for a young couple on their own, so I'm going to help.
+ミケ> 赤[あか]ちゃん が 寝[ね]て いる 間[あいだ] に 、 おばあさん も 休[やす]んで ください ね 。|Do get some rest yourself while the babies are asleep.
++ 赤[あか]ちゃん が 寝[ね]て いる うち に 、 おばあさん も 休[やす]んで ください 。
+? What surprised the grandmother? | It was twins | The baby came early | Her daughter got married
+= To a friend | 生[う]まれた の ？ おめでとう ！ 写真[しゃしん] 見[み]せて ！ | The baby's here? Congratulations! Show me a photo!
+= In a card at work | ご出産[しゅっさん] おめでとうございます 。 | Congratulations on your new baby.
+
+@ n3-yoga | N3/Body and movement | いきを はいて | Breathe out | follow instructions at an exercise class | hall-room
+先生> では 、 膝[ひざ] を 曲[ま]げて 、 ゆっくり 息[いき] を 吐[は]いて ください 。|Now bend your knees and slowly breathe out.
+ミケ> 先生[せんせい] 、 腰[こし] が 痛[いた]くて 、 これ 以上[いじょう] 曲[ま]げられません 。|My lower back hurts, and I can't bend any further.
++ 先生[せんせい] 、 腰[こし] が 痛[いた]くて 、 もう 曲[ま]げられません 。
+先生> 無理[むり] を しないで 。 曲[ま]げきれない 時[とき] は 、 手[て] で 支[ささ]えて も いい です よ 。|Don't force it. If you can't bend all the way, you can support yourself with your hands.
+ミケ> あ 、 楽[らく] に なりました 。 この 姿勢[しせい] で いい です か 。|Oh, that's easier. Is this posture all right?
++ 楽[らく] に なりました 。 こんな 姿勢[しせい] で いい です か 。
+先生> ええ 。 普段[ふだん] は 、 パソコン を 使[つか]いっぱなし です か 。|Yes. Do you normally sit at a computer without a break?
+ミケ> はい 。 ちょうど 、 運動[うんどう] しなければ と 思[おも]って いた ところ です 。|Yes. I was just thinking I ought to get some exercise.
++ はい 。 運動[うんどう] しなければ と 思[おも]って いた ところ です 。
+? Where does it hurt? | Mike's lower back | Mike's knee | Mike's shoulder
+= To a friend | 体[からだ] 、 硬[かた]すぎ ！ 全然[ぜんぜん] 曲[ま]がらない 。 | I'm so stiff! I can't bend at all.
+
 @ n3-doctor | N3/At the doctor's | せきが とまらない | A cough that won't stop | answer a doctor's questions in detail | clinic-room
 & 先生 | Doctor
 先生> 咳[せき] が 続[つづ]いて いる そう です ね 。|I hear you've had a cough for a while.
@@ -71,6 +312,7 @@
 先生> 二[に]、三日[さんにち] は 家[いえ] で ゆっくり して ください 。|Please rest at home for two or three days.
 ? What may be causing the cough? | Dry air | A new medicine | Too much talking
 = To a friend | 咳[せき] が 全然[ぜんぜん] 止[と]まんない んだ よ ね 。 | This cough just won't go away.
+
 @ n3-recipe | N3/In the kitchen | できたての コロッケ | Fresh from the pan | explain how to make something and warn about a mistake | home-room
 ハル> うまい ！ 揚[あ]げたて の コロッケ は 最高[さいこう] だ ね 。|So good! Nothing beats croquettes fresh from the pan.
 ミケ> でしょ ？ じゃがいも を 熱[あつ]い うち に つぶす の が コツ だ よ 。|Right? The trick is to mash the potatoes while they're hot.
@@ -82,6 +324,34 @@
 ミケ> メイ の 分[ぶん] は 残[のこ]して おいて ね 。|Leave some for Mei, OK?
 ? Why do Haru's croquettes fall apart? | The oil isn't hot enough | The potatoes are too hot | There's too much filling
 = Explaining to a class | 熱[あつ]い うち に つぶす の が ポイント です 。 | The key is to mash them while they're hot.
+
+@ n3-leftovers | N3/Food and taste | のこりもので ばんごはん | Dinner from leftovers | decide what to eat with what you have | home-room
+メイ> 外食[がいしょく] 続[つづ]き だ から 、 今日[きょう] は 自炊[じすい] しよう よ 。|We've been eating out day after day. Let's cook at home today.
+ミケ> 賛成[さんせい] 。 冷蔵庫[れいぞうこ] は 残[のこ]り物[もの] だらけ だ し ね 。|Agreed. And the fridge is full of leftovers.
++ 賛成[さんせい] 。 冷蔵庫[れいぞうこ] の 中[なか] は 残[のこ]り物[もの] だらけ だ から 。
+メイ> この 豆腐[とうふ] 、 賞味[しょうみ] 期限[きげん] が 昨日[きのう] だ 。 ちょっと 腐[くさ]って いない ？|This tofu's best before was yesterday. Hasn't it gone off a bit?
+ミケ> 匂[にお]い は 大丈夫[だいじょうぶ] 。 でも 、 一応[いちおう] よく 焼[や]こう 。|It smells fine. But let's cook it well, just in case.
++ 匂[にお]い は 大丈夫[だいじょうぶ] だ けど 、 よく 焼[や]いた ほう が いい ね 。
+メイ> じゃあ 、 私[わたし] は ご飯[はん] を 大盛[おおも]り に する ね 。 お腹[なか] が ぺこぺこ 。|I'll have a big helping of rice, then. I'm starving.
+ミケ> 残[のこ]り物[もの] だ から こそ 、 工夫[くふう] して おいしく しよう 。|It's precisely because they're leftovers that we should get creative and make them tasty.
++ 残[のこ]り物[もの] だ から こそ 、 おいしく 作[つく]ろう よ 。
+? What's the matter with the tofu? | It's a day past its date | It's frozen | It's too salty
+= To a guest | あり合[あ]わせ の もの です が 、 よろしければ どうぞ 。 | It's only what we had in, but please help yourself.
+
+@ n3-flathunt | N3/House and home | へやさがし | Flat hunting | ask about a flat before you rent it | home-room
+& 大家さん | Landlord
+大家さん> こちら の 部屋[へや] は 、 日当[ひあ]たり が とても いい です よ 。|This flat gets plenty of sun.
+ミケ> 本当[ほんとう] です ね 。 家賃[やちん] は いくら です か 。|So it does. How much is the rent?
++ 明[あか]るい です ね 。 家賃[やちん] は いくら です か 。
+大家さん> 七万円[ななまんえん] です 。 少[すこ]し 古[ふる]い かわり に 、 駅[えき] から 三分[さんぷん] です 。|70,000 yen. It's a little old, but to make up for that, it's three minutes from the station.
+ミケ> 駅[えき] が 近[ちか]い の は 助[たす]かります 。 ついでに 、 洗面所[せんめんじょ] も 見[み]て いい です か 。|Being near the station's a big help. While I'm here, may I see the washroom, too?
++ 駅[えき] に 近[ちか]い の は いい です ね 。 ついでに 、 洗面所[せんめんじょ] も 見[み]せて ください 。
+大家さん> どうぞ 。 猫[ねこ] を 飼[か]って も かまいません よ 。|Go ahead. You're welcome to keep a cat, too.
+ミケ> 私[わたし] が 猫[ねこ] な ん です が … 。 ここ に 決[き]めます ！|I am the cat… I'll take it!
++ 私[わたし] が 猫[ねこ] です けど … 。 ここ に します ！
+? What makes up for the flat being old? | It's close to the station | It has a garden | It's very quiet
+= To a friend | 駅[えき] 近[ちか]い し 、 ここ に しちゃおう か な 。 | It's near the station, so I might just go for this one.
+
 @ n3-refund | N3/Money and shopping | へんぴん できますか | Can I return this? | return something you bought | konbini-till
 ミケ> すみません 、 昨日[きのう] 買[か]った この ライト が 、 つかない ん です が 。|Excuse me, this lamp I bought yesterday won't come on.
 店員> 申[もう]し訳[わけ] ございません 。 レシート は お持[も]ち でしょう か 。|I'm very sorry. Do you have the receipt?
@@ -93,6 +363,46 @@
 店員> では 、 こちら で 確認[かくにん] して から お渡[わた]し いたします 。|I'll test one here before I give it to you, then.
 ? What does Mike decide on? | An exchange | A refund | A repair
 = To a friend who lent you something | ごめん 、 これ つかない んだ けど 。 | Sorry, this won't come on.
+
+@ n3-stormwatch | N3/Weather, land and water | つゆの はなし | The rainy season | chat about the seasons | street-room
+隣の人> 梅雨[つゆ] に 入[はい]って 、 毎日[まいにち] 蒸[む]し暑[あつ]い です ね 。|Now the rainy season's here, it's muggy every day.
+ミケ> ええ 、 湿気[しっけ] が ひどくて 、 洗濯物[せんたくもの] が 乾[かわ]きません 。|Yes, it's so humid the washing won't dry.
++ そう です ね 。 湿気[しっけ] が ひどくて 、 洗濯物[せんたくもの] が 乾[かわ]かない です 。
+隣の人> 夏[なつ] と いって も 、 朝[あさ] は 気温[きおん] が 低[ひく]い でしょう 。 風邪[かぜ] を ひかない よう に ね 。|It may be summer, but the temperature's low in the mornings. Mind you don't catch a cold.
+ミケ> ありがとうございます 。 この 雨[あめ] 、 いったい いつ まで 続[つづ]く ん でしょう ね 。|Thank you. How long on earth is this rain going to last?
++ ありがとうございます 。 いったい いつ まで 降[ふ]る ん でしょう ね 。
+隣の人> 来週[らいしゅう] に は 晴[は]れる そう です よ 。 あ 、 見[み]て 、 虹[にじ] ！|They say it'll clear up next week. Oh, look, a rainbow!
+ミケ> 本当[ほんとう] だ ！ 雨[あめ] の 日[ひ] も 、 悪[わる]い こと ばかり じゃない です ね 。|So there is! Rainy days aren't all bad, are they?
++ 本当[ほんとう] だ ！ 雨[あめ] の 日[ひ] も 悪[わる]くない です ね 。
+? What's Mike's problem with the rain? | The washing won't dry | The roof leaks | There's nothing to do
+= To a friend | じめじめ して 、 やだ ね 。 | It's so sticky. Yuck.
+
+@ n3-allotment | N3/Plants, creatures and farms | はたけの しゅうかく | At the allotment | talk about growing things | park-room
+おばあさん> ミケさん 、 見[み]て 。 やっと 芽[め] が 出[で]た の よ 。|Look, Mike. The shoots have come up at last.
+ミケ> わあ 、 何[なん] の 種[たね] を まいた ん です か 。|Wow. What seeds did you plant?
++ わあ 、 何[なん] の 種[たね] です か 。
+おばあさん> トマト よ 。 水[みず] さえ やれば 、 育[そだ]つ わ 。 でも 、 虫[むし] が 多[おお]くて ね 。|Tomatoes. All they need is water. But there are so many insects.
+ミケ> たとえ 虫[むし] が 来[き]て も 、 私[わたし] が 追[お]い払[はら]います よ 。|Even if insects come, I'll chase them off.
++ 虫[むし] が 来[き]て も 、 私[わたし] が 追[お]い払[はら]います 。
+おばあさん> まあ 、 頼[たの]もしい 。 じゃあ 、 収穫[しゅうかく] の 時[とき] に は 、 半分[はんぶん] あげる わ ね 。|My, what a hero. I'll give you half when we harvest them, then.
+ミケ> やった ！ 花[はな] が 枯[か]れない よう に 、 毎日[まいにち] 見[み]に 来[き]ます 。|Hooray! I'll come and check every day so the flowers don't wither.
++ うれしい です ！ 枯[か]れない よう に 、 毎日[まいにち] 見[み]に 来[き]ます 。
+? What will Mike get for helping? | Half the tomatoes | Some seeds | A plant pot
+= To a friend | うち の トマト 、 やっと なった よ 。 | My tomatoes have finally come in.
+
+@ n3-commute | N3/City and transport | つうきんの ちかみち | The short cut to work | compare ways of getting to work | street-room
+佐藤> ミケさん 、 毎日[まいにち] 歩[ある]いて 通勤[つうきん] して いる ん です か 。|Do you walk to work every day, Mike?
+ミケ> ええ 、 電車[でんしゃ] は 混[こ]む し 、 座席[ざせき] に なんか 座[すわ]れません から 。|Yes, the trains are packed, and you can never get a seat.
++ はい 、 電車[でんしゃ] は 混[こ]む し 、 座[すわ]れません から 。
+佐藤> 私[わたし] は 車[くるま] です が 、 渋滞[じゅうたい] で 一時間[いちじかん] も かかります 。|I drive, but it takes me a whole hour in the traffic.
+ミケ> じゃあ 、 この 近道[ちかみち] を 通[とお]って みません か 。 踏切[ふみきり] の 先[さき] です 。|Why not try this short cut, then? It's just past the level crossing.
++ じゃあ 、 この 近道[ちかみち] は どう です か 。 踏切[ふみきり] の 先[さき] です 。
+佐藤> へえ 、 こんな 道[みち] が あった ん です か 。 でも 、 猫[ねこ] しか 通[とお]れません よ 。|Well, I never knew about this. But only a cat could get through here.
+ミケ> あ … 。 すみません 、 近道[ちかみち] の つもり で 、 塀[へい] の 上[うえ] を 案内[あんない] して いました 。|Oh… Sorry. I thought I was showing you a short cut, and I've been taking you along the top of a wall.
++ あ 、 すみません 。 近道[ちかみち] の つもり で 、 塀[へい] の 上[うえ] を 歩[ある]いて いました 。
+? What's wrong with Mike's short cut? | Only a cat can use it | It's closed today | It's longer than the main road
+= To a friend | こっち の ほう が 早[はや]い よ 。 | It's quicker this way.
+
 @ n3-lostway | N3/Going places | みちに まよった | Lost on the way | phone ahead when you're lost | street-room
 電話> はい 、 旅館[りょかん] 松風[まつかぜ] で ございます 。|Hello, this is the Matsukaze Inn.
 ミケ> 今日[きょう] 予約[よやく] して いる ミケ です が 、 道[みち] に 迷[まよ]って しまって 。|This is Mike. I have a booking for today, but I'm lost.
@@ -103,6 +413,33 @@
 ミケ> 助[たす]かりました 。 あと 十分[じゅっぷん]=:ten minutes ほど で 着[つ]く と 思[おも]います 。|That's a great help. I think I'll be there in about ten minutes.
 ? What's just ahead of Mike? | A bridge and a hill | A station and a shop | A beach
 = To a friend | 迷[まよ]っちゃった 。 今[いま] 、 赤[あか]い 橋[はし] の 前[まえ] に いる 。 | I'm lost. I'm in front of a red bridge.
+
+@ n3-studygroup | N3/Study and knowledge | テストの まえの ひ | The day before the test | swap study tips | hall-room
+後輩> 先輩[せんぱい] 、 明日[あした] の 試験[しけん] 、 暗記[あんき] が 全然[ぜんぜん] 間[ま]に合[あ]いません 。|I'll never finish memorising everything for tomorrow's exam.
+ミケ> 単語[たんご] だけ 覚[おぼ]えよう と する と 、 忘[わす]れやすい よ 。|If you try to memorise just the words, they're easy to forget.
++ 単語[たんご] だけ 覚[おぼ]える と 、 すぐ 忘[わす]れる よ 。
+後輩> じゃあ 、 どう やって 覚[おぼ]えた ん です か 。|How did you learn them, then?
+ミケ> 文[ぶん] の 中[なか] で 覚[おぼ]えて 、 次[つぎ] の 日[ひ] に もう 一度[いちど] 声[こえ] に 出[だ]した よ 。|I learned them in sentences and said them aloud again the next day.
++ 文[ぶん] で 覚[おぼ]えて 、 次[つぎ] の 日[ひ] に もう 一度[いちど] 読[よ]んだ よ 。
+後輩> なるほど 。 時間[じかん] は かかる 一方[いっぽう] で 、 忘[わす]れにくい ん です ね 。|I see. It takes time, but on the other hand, it sticks.
+ミケ> そう 。 今夜[こんや] は 早[はや]く 寝[ね]る こと 。 寝[ね]ない と 、 正解[せいかい] も 出[で]て こない よ 。|Exactly. And get an early night. Without sleep, the right answers won't come to you.
++ そう 。 今夜[こんや] は 早[はや]く 寝[ね]て ね 。 寝[ね]ない と 思[おも]い出[だ]せない よ 。
+? How did Mike learn new words? | In sentences, then aloud the next day | By writing lists | By staying up all night
+= To a teacher | 先生[せんせい] 、 おすすめ の 参考書[さんこうしょ] は あります か 。 | Is there a study guide you'd recommend?
+
+@ n3-gossipmill | N3/Talking and media | そのうわさ、ほんと？ | Is that rumour true? | stop a rumour kindly | diner-room
+鈴木> ねえ 、 店長[てんちょう] が 店[みせ] を やめる って いう 噂[うわさ] 、 知[し]って います か 。|Have you heard the rumour that the manager's leaving the café?
+ミケ> ただ の 冗談[じょうだん] でしょう ？ 昨日[きのう] も 元気[げんき] でした よ 。|That's just a joke, surely? The manager was fine yesterday.
++ 冗談[じょうだん] でしょう ？ 昨日[きのう] は 元気[げんき] でした よ 。
+鈴木> だって 、 みんな 言[い]って いる ん です もの 。|But everyone's saying so.
+ミケ> 悪[わる]い 噂[うわさ] は 、 人[ひと] を 傷[きず]つける おそれ が あります よ 。|Bad rumours can end up hurting people.
++ 噂[うわさ] で 、 人[ひと] が 傷[きず]つく おそれ が あります よ 。
+鈴木> そう です ね 。 店長[てんちょう] と いえば 、 来週[らいしゅう] 旅行[りょこう] に 行[い]く そう です 。 その 話[はなし] が 変[か]わった の か な 。|You're right. Speaking of the manager, there's a trip next week, apparently. Maybe that's how the story started.
+ミケ> きっと そう です よ 。 直接[ちょくせつ] 聞[き]けば 、 すぐ 分[わ]かります 。|I bet that's it. If we ask directly, we'll soon know.
++ きっと そう です 。 直接[ちょくせつ] 聞[き]いて みましょう 。
+? What's probably true? | The manager is going on a trip | The café is closing | Suzuki is leaving
+= To a friend | それ 、 ただ の 噂[うわさ] でしょ ？ | That's just a rumour, right?
+
 @ n3-hours | N3/Work and duties | ざんぎょうを たのまれた | Asked to work late | negotiate a deadline | office-room
 課長> ミケさん 、 悪[わる]い けど 、 この 資料[しりょう] 、 今日中[きょうじゅう] に できる か な 。|Sorry to ask, Mike, but could you finish these documents today?
 ミケ> 申[もう]し訳[わけ] ありません 。 今日[きょう] は 予定[よてい] が あって 、 残業[ざんぎょう] できない ん です 。|I'm very sorry. I have plans today, so I can't work late.
@@ -114,6 +451,21 @@
 ミケ> はい 、 お任[まか]せ ください 。|Of course. You can count on me.
 ? When will the documents be ready? | Tomorrow morning | Tonight | Tomorrow afternoon
 = To a friend | 今日[きょう] は 無理[むり] だ けど 、 明日[あした] なら できる よ 。 | I can't today, but I could do it tomorrow.
+
+@ n3-wallet | N3/Society and rules | さいふを とどける | Handing in a wallet | report something you've found to the police | koban-room
+ミケ> すみません 、 駅前[えきまえ] で この 財布[さいふ] を 拾[ひろ]った ん です が 。|Excuse me, I found this wallet in front of the station.
++ すみません 、 駅前[えきまえ] で 財布[さいふ] を 拾[ひろ]いました 。
+お巡りさん> ありがとうございます 。 事件[じけん] か も しれない ので 、 詳[くわ]しく 教[おし]えて ください 。 何時[なんじ] ごろ です か 。|Thank you. It might be connected with a crime, so please tell me the details. About what time was it?
+ミケ> 八時[はちじ] ごろ だった と 思[おも]います 。 ベンチ の 下[した] に ありました 。|I think it was about eight. It was under a bench.
++ 八時[はちじ] ごろ だった ような 気[き] が します 。 ベンチ の 下[した] に ありました 。
+お巡りさん> 中[なか] は 見[み]ました か 。|Did you look inside?
+ミケ> いいえ 、 勝手[かって] に 開[あ]けて は いけない と 思[おも]って 、 そのまま 持[も]って きました 。|No. I thought I shouldn't open it without permission, so I brought it just as it was.
++ いいえ 、 そのまま 持[も]って きました 。
+お巡りさん> 助[たす]かります 。 持[も]ち主[ぬし] が 見[み]つかったら 、 お礼[れい] が ある かもしれません よ 。|That's a great help. If the owner turns up, there may be a reward.
+? Where was the wallet? | Under a bench | On a train | In a shop
+~ If you hand something in and the owner claims it, the law entitles you to a small reward. Many people turn it down.
+= To someone who's just dropped it | あの 、 財布[さいふ] 、 落[お]としました よ 。 | Excuse me, you've dropped your wallet.
+
 @ n3-match | N3/Sport and winning | まけた しあい | After a lost match | console someone and look ahead | park-room
 & 後輩 | Younger teammate
 後輩> すみません 、 先輩[せんぱい] 。 僕[ぼく] が 最後[さいご] に 外[はず]した から 、 負[ま]けた ん です 。|I'm sorry. We lost because I missed that last shot.
@@ -126,6 +478,61 @@
 ミケ> もちろん 。 でも 、 今日[きょう] は まず ラーメン だ ね 。|Of course. But today, ramen comes first.
 ? Why does the younger player feel bad? | The last shot missed | Practice was skipped | The team was late
 = To someone senior | 本当[ほんとう] に いい 試合[しあい] でした 。 次[つぎ] も 応援[おうえん] して います 。 | It was a truly good match. I'll be cheering you on next time, too.
+
+@ n3-bigbox | N3/Shape, size and amount | はいるかな？ | Will it fit? | measure something and compare sizes | home-room
+ハル> この 本棚[ほんだな] 、 まるで 壁[かべ] の よう だ ね 。 部屋[へや] に 入[はい]る か な 。|This bookcase is like a wall. I wonder if it'll fit in the room.
+ミケ> 高[たか]さ を 測[はか]って みよう 。 … ドア より 十[じゅっ]センチ 高[たか]い よ 。|Let's measure the height. … It's ten centimetres taller than the door.
++ 高[たか]さ を 測[はか]ろう 。 … ドア より 十[じゅっ]センチ 高[たか]い ね 。
+ハル> 斜[なな]め に すれば 、 通[とお]る かもしれない 。 重[おも]さ は 二人[ふたり] で 大丈夫[だいじょうぶ] ？|It might go through at an angle. Can the two of us manage the weight?
+ミケ> 二人[ふたり] で 持[も]てば 、 大[たい]した こと は ない よ 。 せーの ！|If we both carry it, it's nothing much. One, two, three!
++ 二人[ふたり] なら 大丈夫[だいじょうぶ] だ よ 。 せーの ！
+ハル> 入[はい]った ！ でも 、 どんな に 疲[つか]れた こと か 。|It's in! But I can't tell you how tired I am.
+ミケ> お疲[つか]れ ！ 昔[むかし] は 引[ひ]っ越[こ]し の たび に 、 二人[ふたり] で ピザ を 食[た]べた もの だ ね 。|Well done! In the old days, we used to have pizza together every time one of us moved.
++ お疲[つか]れ ！ 引[ひ]っ越[こ]し の たび に 、 一緒[いっしょ] に ピザ を 食[た]べた もの だ ね 。
+? How did they get the bookcase through the door? | At an angle | By taking it apart | By removing the door
+= To delivery staff | すみません が 、 あと 五[ご]センチ だけ 右[みぎ] に お願[ねが]いします 。 | Sorry, could you move it just five centimetres to the right?
+
+@ n3-whereis | N3/Where exactly | いちばん おくの たな | The shelf at the back | describe exactly where something is | home-room
+ミケ> もしもし 、 お母[かあ]さん ？ はさみ が いくら 探[さが]して も 見[み]つからない んだ けど 。|Hello, Mum? I can't find the scissors, however hard I look.
++ もしもし 、 お母[かあ]さん ？ いくら 探[さが]して も 、 はさみ が ない んだ けど 。
+お母さん> 台所[だいどころ] の 棚[たな] の 、 一番[いちばん] 奥[おく] に ある でしょう ？|They're right at the back of the kitchen shelf, aren't they?
+ミケ> 手前[てまえ] に は お皿[さら] しか ない よ 。 右[みぎ] の 端[はし] ？|There's nothing but plates at the front. Is it at the right-hand end?
++ 手前[てまえ] に は お皿[さら] だけ だ よ 。 右[みぎ] の 端[はし] か な ？
+お母さん> ううん 、 左[ひだり] 。 青[あお]い 箱[はこ] の 底[そこ] に 入[はい]って いる わ 。|No, the left. They're at the bottom of the blue box.
+ミケ> あった ！ お菓子[かし] も 入[はい]って いる けど 、 食[た]べて いい ？|Found them! There are some sweets in here, too. Can I have them?
++ あった ！ お菓子[かし] も ある けど 、 食[た]べて も いい ？
+お母さん> それ を 隠[かく]す ため に 、 奥[おく] に 置[お]いた の に … 。|And I put it at the back precisely to hide those…
+? Where are the scissors? | In a blue box, at the back on the left | On the plates, at the front | In a drawer, on the right
+= To a customer | 正面[しょうめん] の 入口[いりぐち] から 入[はい]って 、 右側[みぎがわ] に ございます 。 | Go in through the main entrance, and it's on your right.
+
+@ n3-partydress | N3/Clothes and appearance | なにを きていく？ | What should I wear? | give honest advice about clothes | home-room
+メイ> 結婚式[けっこんしき] に この 服[ふく] で 行[い]こう と 思[おも]う んだ けど 、 どう ？|I'm thinking of wearing this to the wedding. What do you think?
+ミケ> 上品[じょうひん] だ けど 、 白[しろ] は やめた ほう が いい よ 。|It's elegant, but you shouldn't wear white.
++ 上品[じょうひん] だ ね 。 でも 、 白[しろ] は やめた ほう が いい と 思[おも]う 。
+メイ> あ 、 そう か 。 じゃあ 、 この 赤[あか] は 派手[はで] か な 。|Oh, of course. Is this red too showy, then?
+ミケ> 柄[がら] の せい か 、 少[すこ]し 派手[はで] に 見[み]える ね 。 青[あお] の は どう ？|Maybe it's the pattern, but it does look a bit loud. How about the blue one?
++ 柄[がら] の せい か 、 ちょっと 派手[はで] だ ね 。 青[あお] の は ？
+メイ> 似合[にあ]う ？ よかった 。 ミケ は 何[なに] を 着[き]て いく の ？|Does it suit me? Great. What are you wearing?
+ミケ> 私[わたし] は 、 リボン を 結[むす]ぶ だけ 。 楽[らく] で 、 やめられない よ 。|I just tie on a ribbon. It's so easy I can't give it up.
++ 私[わたし] は リボン を 結[むす]ぶ だけ だ よ 。
+? Why shouldn't Mei wear the first outfit? | It's white | It's too old | It's too warm
+~ White is for the bride, so guests choose another colour.
+= To a coworker | その ネクタイ 、 とても お似合[にあ]い です ね 。 | That tie really suits you.
+
+@ n3-mansion | N3/Loanwords with a twist | マンション？ | A "mansion"? | sort out loanwords that don't mean what they seem | office-room
+佐藤> 先週[せんしゅう] 、 マンション に 引[ひ]っ越[こ]した ん です 。|I moved into a "mansion" last week.
+ミケ> マンション です か ！ お城[しろ] みたい な 家[いえ] を イメージ して しまいました 。|A mansion! I was picturing a house like a castle.
++ マンション ！ お城[しろ] みたい な 家[いえ] を イメージ しました 。
+佐藤> ははは 、 ただ の アパート より 少[すこ]し 大[おお]きい だけ です よ 。 コンセント も 二[ふた]つ しか なくて 。|Ha, it's just a bit bigger than an ordinary block of flats. It's only got two power points.
+ミケ> 日本[にほん] の カタカナ は 、 おもしろくて しかた が ない です 。|I find Japanese katakana words endlessly fascinating.
++ カタカナ の 言葉[ことば] は 、 おもしろくて しかた が ありません 。
+佐藤> そう です ね 。 そう だ 、 土曜日[どようび] 、 スケジュール は 空[あ]いて います か 。 引[ひ]っ越[こ]し パーティー を する ん です 。|They are, aren't they? Oh, is your schedule free on Saturday? I'm having a housewarming.
+ミケ> ぜひ 。 もし 土曜日[どようび] だ と したら 、 何時[なんじ] に 行[い]けば いい です か 。|I'd love to come. If it's Saturday, what time should I be there?
++ ぜひ ！ 何時[なんじ] に 行[い]けば いい です か 。
+? What is Satō's new home? | A flat | A castle | A hotel room
+~ コンセント is a power point, クレーム is a complaint, and カンニング is cheating in an exam.
+= To a friend | 土曜[どよう] 、 空[あ]いてる ？ | Are you free on Saturday?
+
 @ n3-ki | N3/Set phrases with ki and the body | きを つかわないで | Don't go to any trouble | talk about other people's feelings | diner-room
 鈴木> 課長[かちょう] 、 最近[さいきん] 元気[げんき] が ない と 思[おも]いません か 。|Don't you think the chief's been a bit low recently?
 ミケ> 私[わたし] も 気[き] に なって いました 。|I've been wondering about that, too.
@@ -137,3 +544,16 @@
 ミケ> いい です ね 。 課長[かちょう] の 好[す]き な そば に しましょう 。|Good idea. Let's have soba, the chief's favourite.
 ? What will they do? | Invite the chief to lunch | Write the chief a letter | Leave the chief alone
 = To a friend | なんか 元気[げんき] ない よ ね 。 気[き] に なってた 。 | You seem a bit down. I've been wondering.
+
+@ n3-yard | N3/Describing: finer adjectives | もったいない！ | What a waste! | praise something without overdoing it | shrine-room
+おばあさん> この 着物[きもの] 、 もう 着[き]ない から 、 捨[す]てる つもり だった の 。|I'd been meaning to throw this kimono away, since I don't wear it any more.
+ミケ> とんでもない ！ こんな に 見事[みごと] な 着物[きもの] 、 もったいない です よ 。|You mustn't! It'd be such a waste of a magnificent kimono.
++ もったいない です よ 。 こんな に 見事[みごと] な 着物[きもの] な のに 。
+おばあさん> そう ？ じゃあ 、 着[き]て ごらん 。 … まあ 、 不思議[ふしぎ] ね 、 ぴったり だ わ 。|Do you think so? Try it on, then. … My, how strange. It fits you perfectly.
+ミケ> 少[すこ]し きつい です が 、 色[いろ] の 美[うつく]しさ に 感動[かんどう] しました 。|It's a bit tight, but I'm moved by how beautiful the colours are.
++ ちょっと きつい です が 、 この 美[うつく]しさ に は 感動[かんどう] します 。
+おばあさん> 迷[まよ]った 結果[けっか] 、 あなた に あげる こと に した わ 。|After some thought, I've decided to give it to you.
+ミケ> 本当[ほんとう] に いい ん です か 。 一生[いっしょう] 、 大切[たいせつ] に します 。|Are you really sure? I'll treasure it all my life.
++ いい ん です か 。 ずっと 大切[たいせつ] に します 。
+? What did the grandmother plan to do with the kimono? | Throw it away | Sell it | Wear it to a wedding
+= To a friend | 捨[す]てる の ？ もったいない ！ | You're chucking it? What a waste!

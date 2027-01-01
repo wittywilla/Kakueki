@@ -11,8 +11,8 @@ const texts = t => [...t.lines.flatMap(l => [l.jp, ...(l.wrong || []).map(w => w
 test('there is a conversation for every N5 and N4 stop, and plenty above', () => {
   const stops = new Set(c.stations.map(s => `${s.line}/${s.name}`)), of = l => talks.filter(t => t.level === l).length;
   assert.deepEqual(talks.filter(t => !stops.has(t.stop)).map(t => t.id), []);
-  for (const s of c.stations.filter(s => ['N5', 'N4'].includes(s.line))) assert.equal(talks.filter(t => t.stop === `${s.line}/${s.name}`).length, 1, s.name);
-  assert.ok(of('N3') >= 10 && of('N2') >= 8 && of('N1') >= 8); assert.deepEqual(LEVELS.map(l => radio.filter(t => t.level === l).length >= (l > 'N3' ? 6 : 3)), [true, true, true, true, true]);
+  for (const s of c.stations.filter(s => LEVELS.includes(s.line))) assert.equal(talks.filter(t => t.stop === `${s.line}/${s.name}`).length, 1, s.name);
+  assert.deepEqual(LEVELS.filter(l => radio.filter(t => t.level === l).length < (l > 'N3' ? 6 : 8)), []);
   assert.equal(new Set(spokenIds(c)).size, all.length); assert.deepEqual(spokenIds({}), []);
 });
 test('every speaker has a voice, and no two people in one conversation share it', () => {
