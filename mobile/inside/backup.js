@@ -10,11 +10,12 @@ const OK = {
   journeys: j => str(j.id) && int(j.best, 0, 99) && int(j.total, 0, 99) && int(j.times, 1) && time(j.last),
   scenes: s => str(s.id) && str(s.ending) && int(s.times, 1),
   writing: w => str(w.item) && int(w.stage, 0, 3) && int(w.clean, 0, 99) && int(w.tries, 0, 1e6) && time(w.ts),
-  wallet: w => str(w.key) && /^(tap|goal|streak|gift|buy|scene):./.test(w.key) && int(w.amount, -1e6, 1e6) && time(w.ts),
+  wallet: w => str(w.key) && /^(tap|goal|streak|gift|buy|scene|express):./.test(w.key) && int(w.amount, -1e6, 1e6) && time(w.ts),
+  express: x => str(x.scope, 60) && int(x.tier, -1, 3) && int(x.runs, 1) && time(x.last) && ['even', 'final', 'par', 'board'].every(k => orNull(x[k], int)) && orNull(x.splits, s => Array.isArray(s) && s.length > 0 && s.length < 50 && s.every(n => int(n))) && (x.even === null) === (x.splits === null) && (x.even === null || (x.final !== null && x.par > 0)),
   exams: e => LEVELS.includes(e.level) && time(e.ts) && int(e.seconds, -2147483648, 2147483647) && thing(e.result) && int(e.result.right) && int(e.result.count) && orNull(e.result.estimate, estimate) && Array.isArray(e.result.detail) && e.result.detail.every(d => thing(d) && str(d.id) && typeof d.ok === 'boolean'),
 };
-const FIELDS = { cards: 'item skill s d last due reps lapses rating', reviews: 'id item skill rating ts gap source', journeys: 'id best total times last', scenes: 'id ending times last', writing: 'item stage clean tries ts', wallet: 'key amount ts', exams: 'id level ts seconds result' };
-const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, writing: r => r.item, wallet: r => r.key, exams: r => r.id };
+const FIELDS = { cards: 'item skill s d last due reps lapses rating', reviews: 'id item skill rating ts gap source', journeys: 'id best total times last', scenes: 'id ending times last', writing: 'item stage clean tries ts', wallet: 'key amount ts', express: 'scope tier even final par splits board runs last', exams: 'id level ts seconds result' };
+const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, writing: r => r.item, wallet: r => r.key, express: r => r.scope, exams: r => r.id };
 const dayOf = ts => { const d = new Date(ts); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 export function readBackup(text, fail) {
@@ -24,9 +25,10 @@ export function readBackup(text, fail) {
   if (f.format !== undefined && f.format !== FORMAT) throw int(f.format) && f.format > FORMAT ? fail('This file is from a newer version of Kakueki. Update the app, then try again.') : broken();
   const own = f.app !== undefined; // a server's file has no wallet: its points are worked out again from what was studied
   if (!thing(f.settings) || !thing(f.scenes) || (own && !Array.isArray(f.wallet)) || !['cards', 'reviews', 'journeys', 'exams', 'writing'].every(k => Array.isArray(f[k]) && f[k].every(thing))) throw broken();
+  if (f.express !== undefined && !Array.isArray(f.express)) throw broken(); // files from before there were challenges don't have it
   let exams; try { exams = f.exams.map((e, i) => ({ ...e, id: i + 1, result: JSON.parse(e.result) })); } catch { throw broken(); }
   const scenes = []; for (const [id, ends] of Object.entries(f.scenes)) { if (!thing(ends)) throw broken(); for (const [ending, times] of Object.entries(ends)) scenes.push({ id, ending, times, last: 0 }); }
-  const raw = { cards: f.cards, reviews: f.reviews, journeys: f.journeys, scenes, writing: f.writing, exams, wallet: own ? f.wallet : [] }, rows = {};
+  const raw = { cards: f.cards, reviews: f.reviews, journeys: f.journeys, scenes, writing: f.writing, express: f.express || [], exams, wallet: own ? f.wallet : [] }, rows = {};
   for (const [n, list] of Object.entries(raw)) {
     if (!list.every(r => thing(r) && OK[n](r)) || new Set(list.map(ID[n])).size !== list.length) throw broken();
     rows[n] = list.map(r => Object.fromEntries(FIELDS[n].split(' ').map(k => [k, r[k]])));
