@@ -55,7 +55,7 @@ export function createStudy({ course, about, file, store }) {
     if (HEX.test(key || '') && pinHash(key) === c.pin) { if (c.wrong || c.until) d.set('controls', { ...c, wrong: 0, until: 0 }); return null; }
     d.set('controls', { ...c, ...g.next }); const wait = waitLeft(g.next, Date.now()); return new Fail(403, wait ? SAY.wait(wait) : SAY.wrong(FREE + 1 - g.next.wrong), { wait });
   }
-  const pick = (d, body) => d.set('controls', { ...d.controls, ...tidy({ locks: body.locks ?? d.controls.locks, most: body.most === undefined ? d.controls.most : body.most }) });
+  const pick = (d, body) => d.set('controls', { ...d.controls, ...tidy({ locks: body.locks ?? d.controls.locks, most: body.most === undefined ? d.controls.most : body.most, topics: body.topics ?? d.controls.topics }) });
   const control = {
     'controls/on'(d, body) { must(body, 'salt', 'key'); const lent = borrowed(d.controls); if (d.controls && !lent) throw new Fail(409, SAY.on); const code = HEX.test(body.recovery || '') ? codeHash(body.recovery) : HEX.test(body.codeHash || '') ? body.codeHash : null; if (!code && !lent) throw new Fail(400, SAY.missing); d.set('controls', { salt: body.salt, pin: pinHash(body.key), code, ...(lent ? stricter(d.controls, body) : tidy(body)), by: 'self', since: Date.now(), wrong: 0, until: 0 }); openTo = Date.now() + OPEN; return view(d); },
     'controls/need'(d, body) { need(d, String(body.lock)); return { ok: true, on: !!d.controls }; },

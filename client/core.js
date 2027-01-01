@@ -120,8 +120,8 @@ export function flush() {
   })();
 }
 // Something finished with no connection is kept on this device and sent later, with its stamp to follow.
-const lKey = () => 'kk-later-' + (S.user?.name || '').toLowerCase(), later = () => store.get(lKey()) || []; let posting = null;
-export async function send(path, body) { try { return await api(path, body); } catch (e) { if (!e.status && !S.user?.inside) { store.set(lKey(), [...later(), { path, body }].slice(-200)); e.kept = true; } throw e; } }
+const lKey = () => 'kk-later-' + (S.user?.name || '').toLowerCase(), later = () => (store.get(lKey()) || []).filter(x => ours(x.body)); let posting = null;
+export async function send(path, body) { try { return await api(path, body); } catch (e) { if (!e.status && !S.user?.inside) { store.set(lKey(), [...later(), { path, body: { era: era(), ...body } }].slice(-200)); e.kept = true; } throw e; } }
 const catchUp = () => posting ??= (async () => { await null; try { let x; while ((x = later()[0])) { try { await api(x.path, x.body); } catch (e) { if (!e.status || e.status === 401 || e.status >= 500) break; } store.set(lKey(), later().slice(1)); } } finally { posting = null; } })();
 addEventListener('online', () => S.user && (flush(), catchUp()));
 // Games only touch the schedule when it is fair: a due card, or a slip on something already learned.

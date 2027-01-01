@@ -39,11 +39,15 @@ You choose whether to lock these:
 
 You can also hide harder stories, manga, conversations, radio and news. That goes by how hard the Japanese is. **It isn't an age rating.** Words, lessons and games aren't hidden.
 
+**Smoking and alcohol** stay hidden until you turn on **Show these topics**. They cover laws, health and how to say no, and nothing there is needed for progress. Short safety messages always stay.
+
 ## What stays open
 
 Lessons, reviews, games, reading, writing and tests always work. So do earning points and spending them in the shop, which never uses real money. Your child can also change the theme and the reading speed, and use **Export my data**. That only saves a copy, and it's how you'd rescue progress if you lost both the PIN and the code.
 
 Locked things stay where they are, with a small lock. When you enter the PIN, everything opens for five minutes. It locks again sooner if you press **Lock now**, leave the app, or reload it.
+
+Phone numbers, such as the police or a helpline, are never locked.
 
 After four wrong PINs, each further one means a wait: 1 minute, then 5, then 15, then an hour each time. Closing the app or using another device doesn't shorten it.
 
@@ -63,7 +67,7 @@ The owner can turn controls on for anyone: open the server page, then **People**
 
 Have your own account as the owner, and give your child another one. Keep your password to yourself, because it can turn off the controls.
 
-**If the device and the server both have controls,** everything that's locked on either one is locked on both. Each keeps its own PIN. If only one has them when you connect, the other gets them too, with the same PIN. To unlock something again, change it on the device and on the server. Syncing, an older copy, or a restored backup of the server never turns off controls you've set a PIN for on that device.
+**If the device and the server both have controls,** everything that's locked on either one is locked on both. Each keeps its own PIN. If only one has them when you connect, the other gets them too, with the same PIN. To unlock something again, change it on the device while it's connected, and the server changes too. Another device with its own PIN has to be changed as well. Syncing, an older copy, or a restored backup of the server never turns off controls you've set a PIN for on that device.
 
 **Change locked settings while the device is connected.** The PIN opens the server too. Offline, the server may not accept the change, and the setting goes back. Kakueki tells you when that could happen.
 

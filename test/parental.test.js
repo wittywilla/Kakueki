@@ -1,6 +1,6 @@
 // Parental controls on a server, and every way around them we could think of. The same rules are tested for the app with everything inside in mobile/test/parental.test.js.
 import test, { after } from 'node:test'; import assert from 'node:assert/strict'; import { createHash } from 'node:crypto'; import { mkdtempSync, readFileSync, rmSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
-import { createApp } from '../server/index.js'; import { finishRestore } from '../server/backups.js'; import { ALWAYS, CHILD, CHOICES, KEYS, guess, keepLocked, settingLock, stricter, tidy, waitAfter } from '../client/locks.js'; import { KNOWN } from '../server/carried.js'; import { CARRIED } from '../server/carrier.js';
+import { createApp } from '../server/index.js'; import { finishRestore } from '../server/backups.js'; import { ALWAYS, CHILD, CHOICES, KEYS, guess, keepLocked, settingLock, showsTopic, stricter, tidy, waitAfter, TOPICS } from '../client/locks.js'; import { KNOWN } from '../server/carried.js'; import { CARRIED } from '../server/carrier.js';
 const K = s => createHash('sha256').update(s).digest('hex'), SALT = K('salt').slice(0, 32), MIN = 60000, as = (name, pw) => ({ name, salt: K('s' + pw).slice(0, 32), key: K(pw), recovery: K('r' + pw) }), PIN = K('pin 4826'), CODE = K('code'), ON = { salt: SALT, key: PIN, recovery: CODE, locks: CHILD, most: null };
 const temps = [], temp = () => { const d = mkdtempSync(join(tmpdir(), 'kk-parents-')); temps.push(d); return d; }; after(() => { for (const d of temps) rmSync(d, { recursive: true, force: true, maxRetries: 5 }); });
 async function open(t, dir = temp()) {
@@ -13,8 +13,8 @@ async function family(t, more) { const s = await open(t), owner = s.who(), child
 const empty = { app: 'Kakueki', format: 1, settings: {}, cards: [], reviews: [], journeys: [], exams: [], scenes: {}, writing: [], wallet: [] }, pinned = (r, lock) => { assert.equal(r.status, 423); assert.equal(r.body.need, 'pin'); if (lock) assert.equal(r.body.lock, lock); };
 
 test('the rules: choices, waiting times, and which of two sets is stricter', () => {
-  assert.deepEqual(tidy({ locks: ['sound', 'nope', 'level', 'sound'], most: 'N9' }), { locks: ['level', 'sound'], most: null }); assert.deepEqual(tidy({ locks: 'level' }), { locks: [], most: null }); assert.deepEqual(tidy(), { locks: [], most: null });
-  assert.deepEqual(stricter({ locks: ['level'], most: 'N3' }, { locks: ['sound'], most: 'N4' }), { locks: ['level', 'sound'], most: 'N4' }); assert.equal(stricter({ locks: [], most: null }, { locks: [], most: 'N2' }).most, 'N2');
+  assert.deepEqual(tidy({ locks: ['sound', 'nope', 'level', 'sound'], most: 'N9' }), { locks: ['level', 'sound'], most: null, topics: [] }); assert.deepEqual(tidy({ locks: 'level', topics: 'smoking-alcohol' }), { locks: [], most: null, topics: [] }); assert.deepEqual(tidy(), { locks: [], most: null, topics: [] });
+  assert.deepEqual(stricter({ locks: ['level'], most: 'N3' }, { locks: ['sound'], most: 'N4' }), { locks: ['level', 'sound'], most: 'N4', topics: [] }); assert.equal(stricter({ locks: [], most: null }, { locks: [], most: 'N2' }).most, 'N2');
   assert.deepEqual([0, 4, 5, 6, 7, 8, 50].map(waitAfter), [0, 0, MIN, 5 * MIN, 15 * MIN, 60 * MIN, 60 * MIN]);
   let c = { wrong: 0, until: 0 }, now = 1e12; for (let i = 0; i < 5; i++) { const g = guess(c, now); assert.equal(g.wait, 0); c = g.next; } assert.equal(guess(c, now).wait, 60); assert.equal(guess(c, now + 59000).wait, 1); assert.equal(guess(c, now + MIN).wait, 0);
   assert.equal(guess(c, now - 9e9).wait, 60, 'a clock that was put back never makes the wait longer'); assert.equal(guess({ wrong: 0, until: now + 9e9 }, now).wait, 0);
@@ -86,7 +86,7 @@ test('a child can keep syncing, and only a grown-up can connect, disconnect or p
   await child('controls/open', { key: PIN }); assert.equal((await child('sync/link', { link: null })).status, 200); assert.equal((await child('sync/undo', { id: 'some-backup' })).status, 404, 'past the lock');
 });
 test('a device can carry what it needs to meet a server, and never the way to turn controls off', () => {
-  for (const r of ['GET /api/controls', 'POST /api/controls/on', 'POST /api/controls/open', 'POST /api/controls/stricter']) { assert.ok(CARRIED.has(r), r); assert.ok(readFileSync(new URL('../server/JOINING.md', import.meta.url), 'utf8').includes('`' + r + '`')); } assert.ok(!CARRIED.has('POST /api/controls/off'));
+  for (const r of ['GET /api/controls', 'POST /api/controls/on', 'POST /api/controls/open', 'POST /api/controls/stricter', 'POST /api/controls/change']) { assert.ok(CARRIED.has(r), r); assert.ok(readFileSync(new URL('../server/JOINING.md', import.meta.url), 'utf8').includes('`' + r + '`')); } assert.ok(!CARRIED.has('POST /api/controls/off'));
 });
 test('restoring an older copy of the whole server never turns controls off', async t => {
   const dir = temp(), a = await open(t, dir), owner = a.who(), kid = a.who(); await owner('signup', as('Owner', 'password-1')); await kid('signup', as('Kid', 'password-2')); await owner('admin/unlock', { key: K('password-1') }); const { name } = (await owner('admin/backup', { do: 'make' })).body; await kid('controls/on', ON); await kid('controls/open', { key: K('no') });
@@ -94,3 +94,25 @@ test('restoring an older copy of the whole server never turns controls off', asy
   const b = await open(t, dir), again = b.who(); await again('login', as('Kid', 'password-2')); const v = (await again('controls')).body; assert.deepEqual([v.on, v.locks], [true, CHILD]); pinned(await again('logout', {})); assert.equal((await again('controls/open', { key: PIN })).status, 200); assert.equal(finishRestore(dir), false);
 });
 test('the controls go when the account does', async t => { const { owner, app } = await family(t); await owner('admin/unlock', { key: K('password-1') }); const id = (await owner('admin')).body.users[1].id; await owner('admin/user', { id, do: 'remove' }); assert.equal(app.db.prepare('SELECT count(*) n FROM controls').get().n, 0); });
+const SMOKE = 'smoking-alcohol';
+test('topics: hidden until a parent shows them, and shown only where both sides agree', () => {
+  assert.equal(showsTopic(undefined, SMOKE), false, 'not known yet'); assert.equal(showsTopic({ on: false }, SMOKE), true); assert.equal(showsTopic({ on: true, topics: [] }, SMOKE), false); assert.equal(showsTopic({ on: true }, SMOKE), false, 'from before there were topics'); assert.equal(showsTopic({ on: true, topics: [SMOKE] }, SMOKE), true); assert.throws(() => showsTopic({ on: false }, 'smokeing'));
+  const s = (a, b) => stricter({ topics: a }, { topics: b }).topics; assert.deepEqual([s([SMOKE], [SMOKE]), s([SMOKE], []), s([], [SMOKE]), s([SMOKE], undefined), s(undefined, [SMOKE]), s(undefined, undefined)], [[SMOKE], [], [], [SMOKE], [SMOKE], []]);
+  assert.ok(!TOPICS.some(x => /lgbt|gay|lesbian|trans|queer|gender|family|love/i.test(x)), 'who people are is never a topic to hide'); const page = readFileSync(new URL('../client/parental.js', import.meta.url), 'utf8'); for (const x of TOPICS) assert.ok(page.includes(`'${x}': [`), 'every topic has words for parents');
+});
+test('a topic is hidden on a child\'s account, and only the PIN or the owner shows it', async t => {
+  const { owner, child, app } = await family(t), topics = async () => (await child('controls')).body.topics; assert.deepEqual(await topics(), []); assert.deepEqual((await child('state')).body.controls.topics, []);
+  pinned(await child('controls/change', { topics: [SMOKE] }), 'controls'); await child('controls/stricter', { locks: [], most: null, topics: [SMOKE] }); assert.deepEqual(await topics(), [], 'this route can\'t show anything'); await child('controls/open', { key: PIN }); await child('controls/change', { topics: [SMOKE, 'nope'] }); assert.deepEqual(await topics(), [SMOKE]); await child('controls/change', { locks: ['level'] }); assert.deepEqual(await topics(), [SMOKE], 'changing something else leaves it'); await child('controls/close', {});
+  await owner('admin/unlock', { key: K('password-1') }); const id = app.db.prepare("SELECT id FROM users WHERE name='Kid'").get().id; assert.equal((await owner('admin/controls', { id, do: 'change', topics: [] })).status, 200); assert.deepEqual(await topics(), []); assert.deepEqual((await owner('admin')).body.users.find(u => u.id === id).controls.topics, []);
+});
+test('controls from before there were topics keep working, with every topic hidden', async t => {
+  const dir = temp(), a = await open(t, dir), child = a.who(); await child('signup', as('Kid', 'password-2')); await child('controls/on', { ...ON, topics: [SMOKE] }); a.app.db.exec('ALTER TABLE controls DROP COLUMN topics'); a.shut(); const b = await open(t, dir), again = b.who(); assert.equal((await again('login', as('Kid', 'password-2'))).status, 200); const c = (await again('controls')).body; assert.deepEqual([c.on, c.locks, c.topics], [true, CHILD, []]); assert.equal((await again('controls/open', { key: PIN })).status, 200);
+});
+test('something finished offline before a reset isn\'t sent after it', async () => {
+  const kept = new Map(), sent = []; let on = false; globalThis.window ??= globalThis; globalThis.addEventListener ??= () => {}; globalThis.dispatchEvent ??= () => {}; globalThis.Audio ??= class {}; globalThis.document ??= { addEventListener() {}, documentElement: { dataset: {} }, getElementById: () => ({}) }; globalThis.localStorage = { getItem: k => kept.get(k) ?? null, setItem: (k, v) => kept.set(k, v), removeItem: k => kept.delete(k) };
+  const web = globalThis.fetch; globalThis.fetch = async (url, o) => { if (!on) throw new TypeError('offline'); sent.push([String(url).split('/api/')[1], JSON.parse(o.body).id]); return new Response('{}', { status: 200, headers: { 'content-type': 'application/json' } }); };
+  try {
+    const { S, flush, send } = await import('../client/core.js'); S.user = { name: 'Kid' }; S.data = { era: 'before' }; await assert.rejects(send('journeys', { id: 'old' }), e => e.kept); assert.equal(JSON.parse(kept.get('kk-later-kid'))[0].body.era, 'before');
+    S.data = { era: 'after' }; await assert.rejects(send('journeys', { id: 'new' }), e => e.kept); on = true; await flush(); for (let i = 0; i < 50 && !sent.length; i++) await new Promise(r => setTimeout(r, 10)); await new Promise(r => setTimeout(r, 30)); assert.deepEqual(sent, [['journeys', 'new']]); assert.deepEqual(JSON.parse(kept.get('kk-later-kid')), []);
+  } finally { globalThis.fetch = web; }
+});

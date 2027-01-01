@@ -3,17 +3,19 @@
 import { h, fill, add, go, S, api, toast, copyText, loadAll, whenLocked } from './core.js';
 import { passwordKey, codeKey, newCode, random } from './secret.js';
 import { mike } from './mascot.js';
-import { isLocked, CHOICES, LEVELS, PIN, SAY, USUAL } from './locks.js';
+import { isLocked, showsTopic, CHOICES, LEVELS, PIN, SAY, TOPICS, USUAL } from './locks.js';
 
 let openTill = 0, timer = null, given = null; // given: the key someone typed a moment ago, for handing the controls to a server they're joining
 export const controls = () => (S.data?.controls?.on ? S.data.controls : null), isOpen = () => openTill > Date.now();
 export const shut = lock => isLocked(controls(), lock) && !isOpen();
+// Whether pages may show something about one of the topics in locks.js. It works offline. changed() tells the page when the answer may be different.
+export const topicShown = topic => showsTopic(S.data?.controls, topic);
 
 function update(view) {
-  const was = JSON.stringify([!!controls(), controls()?.locks, controls()?.most]); if (S.data) S.data.controls = view; openTill = view.on ? Date.now() + view.open * 1000 : 0; if (!openTill || !view.open) given = null;
+  const was = JSON.stringify([!!controls(), controls()?.locks, controls()?.most, controls()?.topics]); if (S.data) S.data.controls = view; openTill = view.on ? Date.now() + view.open * 1000 : 0; if (!openTill || !view.open) given = null;
   clearTimeout(timer); if (view.open > 0) timer = setTimeout(() => { given = null; changed(); }, view.open * 1000 + 200);
   // What this device remembers for when it's offline has to know too, or a lock would vanish along with the connection.
-  if (was !== JSON.stringify([view.on, view.locks, view.most]) && !S.user?.inside) try { const d = JSON.parse(localStorage.getItem('kk-state')); if (d) localStorage.setItem('kk-state', JSON.stringify({ ...d, controls: { ...view, open: 0 } })); } catch {}
+  if (was !== JSON.stringify([view.on, view.locks, view.most, view.topics]) && !S.user?.inside) try { const d = JSON.parse(localStorage.getItem('kk-state')); if (d) localStorage.setItem('kk-state', JSON.stringify({ ...d, controls: { ...view, open: 0 } })); } catch {}
   changed(); return view;
 }
 const changed = () => { dress(); dispatchEvent(new Event('kk-controls')); };
@@ -72,7 +74,12 @@ async function openBoth(pin, lock, mine) {
 // Controls that were turned on at the server have no PIN on this device yet. The server checks it once, and from then on it works here too, without a connection.
 async function takeOn(pin) {
   const b = beside(); if (!b) throw ours(SAY.ask); let v; try { v = await theirs(b.ask); } catch (e) { if (e.lost) throw ours(SAY.ask); throw e; } if (!v.on) { await b.sync(); return { view: await api('controls') }; }
-  const now = await openTheirs(b.ask, v, pin), key = now.key; return { salt: v.salt, key, view: await api('controls/on', { salt: v.salt, key, locks: v.locks, most: v.most, ...(now.codeHash && { codeHash: now.codeHash }) }) };
+  const now = await openTheirs(b.ask, v, pin), key = now.key; return { salt: v.salt, key, view: await api('controls/on', { salt: v.salt, key, locks: v.locks, most: v.most, topics: v.topics, ...(now.codeHash && { codeHash: now.codeHash }) }) };
+}
+
+// A parent's choices go to the server as well. Otherwise the next sync would bring back what was just allowed. Gives back false if they're still to be changed there.
+async function tellServer(choice) {
+  const b = beside(); if (!b) return true; try { if ((await theirs(b.ask)).on) await asksPin(b.ask)('controls/change', choice); return true; } catch { return false; }
 }
 
 let asking = null;
@@ -90,7 +97,8 @@ whenLocked(askPin);
 
 // ---- the small locks ----
 // data-lock on a button or link: a press waits for the PIN. On anything bigger: the inputs in it rest, and an Unlock button appears. data-lock-hint: only the look.
-const outside = a => { let u; try { u = new URL(a.getAttribute('href'), location.href); } catch { return false; } return !['data:', 'blob:', 'javascript:'].includes(u.protocol) && (u.protocol !== location.protocol || u.host !== location.host); };
+// A phone number is never locked. Someone may need the police or a helpline, and a child shouldn't have to ask first.
+const outside = a => { let u; try { u = new URL(a.getAttribute('href'), location.href); } catch { return false; } return !['data:', 'blob:', 'javascript:', 'tel:'].includes(u.protocol) && (u.protocol !== location.protocol || u.host !== location.host); };
 const PRESS = 'a,button,summary', lockOf = el => { const own = el.closest('[data-lock]'); if (own) return own.dataset.lock; const a = el.closest('a[href]'); return a && outside(a) ? (/^kakueki-app:/.test(a.getAttribute('href')) ? 'server' : 'links') : null; };
 function gate(e) {
   const el = e.target.closest?.(PRESS); if (!el || el.classList.contains('kk-unlock') || !controls()) return; const lock = lockOf(el); if (!lock || !shut(lock)) return;
@@ -121,10 +129,13 @@ const ABOUT = {
   sound: ['Sound', 'Turning the voice and sound effects on or off. The reading speed stays open.'], speaking: ['Speaking practice', 'Whether lessons ask for speaking, and the listening download.'],
   reminders: ['Reminders', 'In the apps that have them.'], reports: ['Sharing on the server', 'Writing to its owner, and joining the Express leaderboard, which shows your child\'s name and best times.'],
 };
+const TOPIC = { 'smoking-alcohol': ['Smoking and alcohol', 'Laws, health and how to say no. Nothing here is needed for progress.'] };
 export function choices(c, { inside = S.user?.inside, save } = {}) {
   const ticks = CHOICES.filter(k => !(inside && k === 'reports')).map(k => [k, h('input', { type: 'checkbox', checked: c.locks.includes(k), onchange: () => save?.() })]), level = h('select', { onchange: () => save?.() }, h('option', { value: '', selected: !c.most }, 'Every level'), LEVELS.map(l => h('option', { value: l, selected: c.most === l }, l === 'N5' ? 'N5 only, the easiest' : `Up to ${l}`)));
-  const el = [h('fieldset.pc-list', h('legend', 'Also lock'), ticks.map(([k, t]) => h('label.switch', t, h('span', h('strong', ABOUT[k][0]), h('small', ABOUT[k][1]))))), h('label.field', h('strong', 'Show stories, manga, conversations, radio and news at'), level, h('small', 'Harder ones are hidden, and nothing is lost. This goes by how hard the Japanese is. It isn\'t an age rating.'))];
-  return { el, get value() { return { locks: [...ticks.filter(([, t]) => t.checked).map(([k]) => k), ...(inside && c.locks.includes('reports') ? ['reports'] : [])], most: level.value || null }; } };
+  const shown = TOPICS.map(k => [k, h('input', { type: 'checkbox', checked: !!c.topics?.includes(k), onchange: () => save?.() })]);
+  const el = [h('fieldset.pc-list', h('legend', 'Also lock'), ticks.map(([k, t]) => h('label.switch', t, h('span', h('strong', ABOUT[k][0]), h('small', ABOUT[k][1]))))), h('label.field', h('strong', 'Show stories, manga, conversations, radio and news at'), level, h('small', 'Harder ones are hidden, and nothing is lost. This goes by how hard the Japanese is. It isn\'t an age rating.')),
+    h('fieldset.pc-list', h('legend', 'Show these topics'), shown.map(([k, t]) => h('label.switch', t, h('span', h('strong', TOPIC[k][0]), h('small', TOPIC[k][1])))), h('small', 'They\'re hidden until you turn them on. Short safety messages always stay.'))];
+  return { el, get value() { return { locks: [...ticks.filter(([, t]) => t.checked).map(([k]) => k), ...(inside && c.locks.includes('reports') ? ['reports'] : [])], most: level.value || null, topics: shown.filter(([, t]) => t.checked).map(([k]) => k) }; } };
 }
 const ALWAYS_SAID = inside => ['Resetting progress, or replacing it with a saved copy', inside ? 'Deleting the app\'s data' : 'Deleting the account', 'Signing out, switching accounts and changing the password', 'Connecting to a server, or leaving one', 'Adding lessons from outside', 'Links that leave Kakueki, such as donations and reporting an issue', 'These controls'].filter((_, i) => !(inside && i === 2));
 const GUIDE = 'https://github.com/wittywilla/Kakueki/blob/alpha/docs/PARENTS.md';
@@ -157,7 +168,7 @@ export async function parentsPage(page, what) {
   }
   if (what === 'forgot') return forgot(page, view);
   if (!(view.open > 0)) return void fill(page, title('Parental controls'), h('div.panel.form.pc-mid', mike('conductor', 120), h('h2', 'Parental controls are on'), h('p', 'You can learn, play and read as much as you like. A grown-up looks after the rest.'), h('button.btn.main.wide', { type: 'button', onclick: async () => { if (await askPin('controls')) again(); } }, 'Enter the PIN'), h('a.btn.quiet.wide', { href: '#/parents/forgot' }, 'I forgot the PIN')));
-  const said = h('p.muted', { role: 'status' }), pick = choices(view, { save: async () => { try { update(await api('controls/change', pick.value)); await reshelve(); said.textContent = 'Saved.'; } catch (e) { if (e.status !== 423) toast(e.status ? e.message : 'That wasn\'t saved. Check your connection.'); again(); } } });
+  const said = h('p.muted', { role: 'status' }), pick = choices(view, { save: async () => { try { const there = await tellServer(pick.value); update(await api('controls/change', pick.value)); await reshelve(); said.textContent = there ? 'Saved.' : 'Saved on this device, but not on your server. Whatever it locks or hides will be locked or hidden here again. Try again when you\'re connected.'; } catch (e) { if (e.status !== 423) toast(e.status ? e.message : 'That wasn\'t saved. Check your connection.'); again(); } } });
   fill(page, title('Parental controls'), h('div.panel.form', h('h2', 'Open for now'), h('p', 'Everything is unlocked for a few minutes, or until you leave the app.'), h('button.btn.main', { type: 'button', onclick: lockNow }, 'Lock now')), h('div.panel.form', h('h2', 'What\'s locked'), h('p', 'These always need the PIN:'), h('ul.pc-always', ALWAYS_SAID(inside).map(t => h('li', t))), pick.el, said),
     h('div.panel.form', h('h2', 'PIN'), h('button.btn', { type: 'button', onclick: () => changePin(again) }, 'Change the PIN'), h('button.btn', { type: 'button', onclick: () => newCodeFor(page, again) }, view.code ? 'New recovery code' : 'Make a recovery code'), h('small', view.code ? 'The old code stops working.' : 'There isn\'t one yet. It lets you back in if you forget the PIN.'), h('button.btn', { type: 'button', onclick: () => turnOff(again) }, 'Turn off parental controls')), limits(inside));
 }
@@ -187,12 +198,12 @@ export async function askTheirs(ask, lock, where) {
 export async function meet(ask, there) {
   const held = await api('controls'), mine = held.borrowed ? { on: false } : held,  now = await theirs(ask); let code = null; there = now.on ? { ...there, ...now, key: there.key } : now; // asked again, because an earlier try may have got this far
   if (!mine.on && !there.on) return { code }; if (!mine.on && !there.key) throw ours('Parental controls were just turned on for this account. Go back, then connect again.');
-  if (mine.on && there.on) { await ask('controls/stricter', { locks: mine.locks, most: mine.most }); update(await api('controls/stricter', { locks: there.locks, most: there.most })); return { code }; }
+  if (mine.on && there.on) { await ask('controls/stricter', { locks: mine.locks, most: mine.most, topics: mine.topics }); update(await api('controls/stricter', { locks: there.locks, most: there.most, topics: there.topics })); return { code }; }
   if (mine.on) {
     if (!given && !await askPin('server')) throw ours('The PIN for parental controls is needed to connect.'); if (!given) { openTill = 0; await api('controls/close', {}); if (!await askPin('server') || !given) throw ours('The PIN for parental controls is needed to connect.'); }
-    const { codeHash } = await api('controls'); await ask('controls/on', { ...given, codeHash, locks: mine.locks, most: mine.most }); return { code };
+    const { codeHash } = await api('controls'); await ask('controls/on', { ...given, codeHash, locks: mine.locks, most: mine.most, topics: mine.topics }); return { code };
   }
-  const send = { salt: there.salt, key: there.key, locks: there.locks, most: there.most }; if (there.codeHash) send.codeHash = there.codeHash; else { code = newCode(); send.recovery = await codeKey(code); }
+  const send = { salt: there.salt, key: there.key, locks: there.locks, most: there.most, topics: there.topics }; if (there.codeHash) send.codeHash = there.codeHash; else { code = newCode(); send.recovery = await codeKey(code); }
   update(await api('controls/on', send)); return { code };
 }
 // A server that needs its PIN is asked for it here, and then the same thing is tried once more.

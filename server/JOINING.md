@@ -94,7 +94,7 @@ The pages can't reach another address, so the app carries their requests. It say
 
 - In: `{ url, method, path, body, cookie }`. Out: `{ status, url, body, cookie }` or `{ failed }`.
 - `url` must follow the address rule: https anywhere, http only at home.
-- `method` and `path` must be one of: `GET /api/status`, `POST /api/salt`, `POST /api/login`, `POST /api/signup`, `POST /api/recover`, `POST /api/logout`, `GET /api/export`, `GET /api/join`, `POST /api/join`, `POST /api/sync`, `POST /api/sync/course`, `POST /api/sync/line`, `GET /api/controls`, `POST /api/controls/on`, `POST /api/controls/open`, `POST /api/controls/stricter`, `POST /api/controls/need`, `POST /api/controls/close`, `GET /api/erase`, `POST /api/erase`, `POST /api/erase/withdraw`, `POST /api/stamps/picture`. A server that doesn't have one answers 404.
+- `method` and `path` must be one of: `GET /api/status`, `POST /api/salt`, `POST /api/login`, `POST /api/signup`, `POST /api/recover`, `POST /api/logout`, `GET /api/export`, `GET /api/join`, `POST /api/join`, `POST /api/sync`, `POST /api/sync/course`, `POST /api/sync/line`, `GET /api/controls`, `POST /api/controls/on`, `POST /api/controls/open`, `POST /api/controls/stricter`, `POST /api/controls/change`, `POST /api/controls/need`, `POST /api/controls/close`, `GET /api/erase`, `POST /api/erase`, `POST /api/erase/withdraw`, `POST /api/stamps/picture`. A server that doesn't have one answers 404.
 - `cookie` is the `kakueki_…=…` part of the sign-in, and the only cookie sent. Keep none.
 - Don't follow redirects. `url` in the answer is where one points, or the server's address.
 - At most 40 MB each way and 120 seconds.
