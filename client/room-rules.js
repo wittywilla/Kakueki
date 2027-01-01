@@ -14,7 +14,7 @@ export const RAILS = [
   { id: 'shelf1', kind: 'shelf', name: 'the upper shelf', y: 224, x0: 412, x1: 518, tall: 74 },
   { id: 'shelf2', kind: 'shelf', name: 'the lower shelf', y: 268, x0: 322, x1: 434, tall: 112 },
   { id: 'shelf3', kind: 'shelf', name: 'the cabinet', y: 346, x0: 322, x1: 518, tall: 76 },
-  { id: 'eave', kind: 'eave', name: 'the eaves', y: 112, x0: 634, x1: 1032, hang: true },
+  { id: 'eave', kind: 'eave', name: 'the eaves', y: 102, x0: 634, x1: 1032, hang: true },
   { id: 'garden2', kind: 'garden', name: 'the back of the garden', y: 322, x0: 634, x1: 1032 },
   { id: 'garden', kind: 'garden', name: 'the front of the garden', y: 360, x0: 634, x1: 1032 },
   { id: 'veranda', kind: 'veranda', name: 'the veranda', y: 389, x0: 634, x1: 1032 },
