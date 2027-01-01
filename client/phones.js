@@ -2,7 +2,7 @@
 const ROWS = { a: 'あいうえお', k: 'かきくけこ', s: 'さ_すせそ', t: 'た__てと', n: 'なにぬねの', h: 'はひ_へほ', m: 'まみむめも', y: 'や_ゆ_よ', r: 'らりるれろ', w: 'わ____', g: 'がぎぐげご', z: 'ざ_ずぜぞ', d: 'だ__でど', b: 'ばびぶべぼ', p: 'ぱぴぷぺぽ' }, VOWELS = 'aiueo', KANA = {};
 for (const c in ROWS) [...ROWS[c]].forEach((k, i) => { if (k !== '_') KANA[k] = c === 'a' ? [VOWELS[i]] : [c, VOWELS[i]]; });
 Object.assign(KANA, { し: ['sh', 'i'], ち: ['ch', 'i'], つ: ['ts', 'u'], ふ: ['f', 'u'], じ: ['j', 'i'], ぢ: ['j', 'i'], づ: ['z', 'u'], を: ['o'], ん: ['N'], っ: ['cl'], ゔ: ['v', 'u'] });
-const GLIDE = { き: 'ky', し: 'sh', ち: 'ch', に: 'ny', ひ: 'hy', み: 'my', り: 'ry', ぎ: 'gy', じ: 'j', ぢ: 'j', び: 'by', ぴ: 'py', て: 't', で: 'd', ふ: 'f', う: 'w', ゔ: 'v', つ: 'ts' }, SMALL = { ゃ: 'a', ゅ: 'u', ょ: 'o', ぁ: 'a', ぃ: 'i', ぅ: 'u', ぇ: 'e', ぉ: 'o' };
+const GLIDE = { き: 'ky', し: 'sh', ち: 'ch', に: 'ny', ひ: 'hy', み: 'my', り: 'ry', ぎ: 'gy', じ: 'j', ぢ: 'j', び: 'by', ぴ: 'py', て: 't', で: 'd', と: 't', ど: 'd', ふ: 'f', う: 'w', ゔ: 'v', つ: 'ts' }, SMALL = { ゃ: 'a', ゅ: 'u', ょ: 'o', ぁ: 'a', ぃ: 'i', ぅ: 'u', ぇ: 'e', ぉ: 'o' };
 // How a sound is written in kana, so feedback can show "し" rather than "shi".
 const WRITTEN = new Map(Object.entries(KANA).filter(([k]) => !'をぢづ'.includes(k)).map(([k, v]) => [v.join(' '), k]));
 for (const [k, g] of Object.entries(GLIDE)) for (const [s, v] of Object.entries(SMALL)) if (('きしちにひみりぎじびぴ'.includes(k) ? 'ゃゅょ' : 'ぁぃぅぇぉ').includes(s) && !WRITTEN.has(g + ' ' + v)) WRITTEN.set(g + ' ' + v, k + s);

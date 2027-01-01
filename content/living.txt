@@ -12,7 +12,7 @@
 少し考えてもいいですか|すこしかんがえてもいいですか|すぐに決めなくてもいいですか|Can I think about it for a bit?|you say|You can take the papers home. Nobody has to sign on the day.
 # At the city office|市役所|shiyakusho
 引っ越してきました|ひっこしてきました|この町に引っ越しました|I've just moved here|you say|This one sentence gets you to the right desk.
-転入届を出したいです|てんにゅうとどけをだしたいです|新しい住所を出したいです|I'd like to register my new address|you say|転入 is moving in from elsewhere, 転出 (てんしゅつ) is moving away, and 転居 (てんきょ) is moving within the city.
+転入届を出したいです|てんにゅうとどけをだしたいです|新しい住所を登録したいです|I'd like to register my new address|you say|転入 is moving in from elsewhere, 転出 (てんしゅつ) is moving away, and 転居 (てんきょ) is moving within the city.
 番号札を取ってお待ちください|ばんごうふだをとっておまちください|番号の紙を取って、待ってください|Please take a number and wait|staff say|Your number comes up on a screen and is read out.
 在留カードをお願いします|ざいりゅうかーどをおねがいします|在留カードを見せてください|Your residence card, please|staff say|Bring everyone's cards if your family is registering together.
 住民票を一枚ください|じゅうみんひょうをいちまいください|住所の証明を一枚ください|One copy of my residence record, please|you say|It proves your address. Banks, schools and employers ask for it.
@@ -38,7 +38,7 @@
 一番安いプランはどれですか|いちばんやすいぷらんはどれですか|安いのはどれですか|Which is the cheapest plan?|you say|Ask what happens when the data runs out.
 今の番号をそのまま使えますか|いまのばんごうをそのままつかえますか|番号は変わりませんか|Can I keep my number?|you say|そのまま is "just as it is".
 オプションはいりません|おぷしょんはいりません|ほかのサービスは要りません|I don't need any extras|you say|Some are free for a month, then charged. It's fine to say no to all of them.
-解約するとき、お金がかかりますか|かいやくするとき、おかねがかかりますか|やめるとき、お金を払いますか|Is there a charge for cancelling?|you say|解約 is ending a contract.
+解約するとき、お金がかかりますか|かいやくするときおかねがかかりますか|やめるとき、お金を払いますか|Is there a charge for cancelling?|you say|解約 is ending a contract.
 契約期間はありますか|けいやくきかんはありますか|何年使わなければなりませんか|Is there a minimum contract?|you say|Ask for it in writing if you aren't sure.
 電波が悪いです|でんぱがわるいです|電話がつながりにくいです|The signal's bad|you say|Worth checking inside your own home before you sign.
 画面が割れました|がめんがわれました|画面が壊れました|My screen's cracked|you say|Repair is 修理 (しゅうり).
@@ -50,8 +50,8 @@
 この仕事ができるビザです|このしごとができるびざです|私のビザで、この仕事ができます|My visa allows this work|you say|Check first. What you can do depends on your status of residence.
 面接はいつですか|めんせつはいつですか|いつ会って話しますか|When's the interview?|you say|Write it down and say it back.
 よろしくお願いいたします|よろしくおねがいいたします|よろしくお願いします|Thank you for your time today|you say|Say it as you sit down, and again as you leave.
-以前、レストランで働いていました|いぜん、れすとらんではたらいていました|前に、レストランの仕事をしました|I used to work in a restaurant|you say|Swap in your own job. 以前 is a tidier word for 前に.
-人と話すのが好きです|ひととはなすのがすきです|人と話すことが得意です|I enjoy talking with people|you say|A plain strength with one real example beats a grand one.
+以前、レストランで働いていました|いぜんれすとらんではたらいていました|前に、レストランの仕事をしました|I used to work in a restaurant|you say|Swap in your own job. 以前 is a tidier word for 前に.
+人と話すのが好きです|ひととはなすのがすきです|人と話すのは楽しいです|I enjoy talking with people|you say|A plain strength with one real example beats a grand one.
 何か質問はありますか|なにかしつもんはありますか|聞きたいことがありますか|Do you have any questions?|staff say|Have one ready. Asking what a normal day looks like always works.
 # Work contracts and pay slips|契約と給料|keiyaku to kyuuryou
 時給はいくらですか|じきゅうはいくらですか|一時間いくらですか|What's the hourly pay?|you say|Monthly pay is 月給 (げっきゅう).
@@ -65,9 +65,9 @@
 給料日はいつですか|きゅうりょうびはいつですか|いつお金をもらえますか|When's payday?|you say|Often the 25th, but every company picks its own.
 給料がまだ入っていません|きゅうりょうがまだはいっていません|お金がまだ来ていません|My pay hasn't come in yet|you say|Ask politely the first time. If it goes on, a labour standards office can help.
 # Moving in|引っ越しと電気・水道|hikkoshi to denki suidou
-来週、引っ越します|らいしゅう、ひっこします|来週、新しい家に行きます|I'm moving next week|you say|Use it with the electricity, gas and water companies.
+来週、引っ越します|らいしゅうひっこします|来週、新しい家に行きます|I'm moving next week|you say|Use it with the electricity, gas and water companies.
 電気を使い始めたいです|でんきをつかいはじめたいです|電気をお願いしたいです|I'd like to start my electricity|you say|Swap in 水道 (すいどう), water. For gas, someone has to visit.
-ガスの立ち会いはいつできますか|がすのたちあいはいつできますか|ガスの人はいつ来ますか|When can you come to turn on the gas?|you say|立ち会い means you have to be there.
+ガスの開栓はいつできますか|がすのかいせんはいつできますか|ガスの人はいつ来ますか|When can you come to turn on the gas?|you say|開栓 is turning on the gas. You have to be there for it: that's 立ち会い (たちあい).
 午前中でお願いします|ごぜんちゅうでおねがいします|朝から昼までがいいです|In the morning, please|you say|The afternoon is 午後 (ごご). You'll get a window, not an exact time.
 これは粗大ごみですか|これはそだいごみですか|これは大きいごみですか|Does this count as bulky waste?|you say|Sofas and the like need a booking and a paid sticker.
 ごみの出し方を教えてください|ごみのだしかたをおしえてください|ごみはどう捨てますか|How do I put the rubbish out?|you say|Every town sorts it differently, so ask for the chart.
@@ -78,8 +78,8 @@
 隣に引っ越してきました|となりにひっこしてきました|隣の部屋に来ました|I've just moved in next door|you say|Add your name. A small gift, such as a towel or biscuits, is kind but optional.
 これからよろしくお願いします|これからよろしくおねがいします|よろしくお願いします|I look forward to being neighbours|you say|The right ending for any first meeting.
 うるさかったら言ってください|うるさかったらいってください|うるさいときは、教えてください|Please tell me if I'm too noisy|you say|It makes the first complaint much easier on both of you.
-すみません、気をつけます|すみません、きをつけます|すみません、これから注意します|I'm sorry, I'll be careful|you say|For a noise you didn't know you were making.
-夜、少し音が気になります|よる、すこしおとがきになります|夜、音がうるさいです|The noise at night bothers me a little|you say|少し and 気になります keep it soft. You can ask the building manager to pass it on.
+すみません、気をつけます|すみませんきをつけます|すみません、これから注意します|I'm sorry, I'll be careful|you say|For a noise you didn't know you were making.
+夜、少し音が気になります|よるすこしおとがきになります|夜、音がうるさいです|The noise at night bothers me a little|you say|少し and 気になります keep it soft. You can ask the building manager to pass it on.
 町内会に入ったほうがいいですか|ちょうないかいにはいったほうがいいですか|近所の会に入りますか|Should I join the neighbourhood association?|you say|It's up to you. Ask about the fee and what people do.
 今度の日曜日に掃除があります|こんどのにちようびにそうじがあります|日曜日にみんなで掃除します|There's a clean-up this Sunday|staff say|Half an hour with a broom is a good way to meet everyone.
 荷物を預かっています|にもつをあずかっています|あなたの荷物がここにあります|I've got a parcel for you|staff say|A neighbour saying this is a good sign.
@@ -120,21 +120,21 @@
 いつまでに払えばいいですか|いつまでにはらえばいいですか|最後の日はいつですか|When do I have to pay by?|you say|Look for 納期限 (のうきげん) on the letter.
 コンビニで払えますか|こんびにではらえますか|コンビニで払ってもいいですか|Can I pay at a convenience store?|you say|If there's a barcode on the slip, usually yes.
 一度に払うのは難しいです|いちどにはらうのはむずかしいです|全部すぐには払えません|I can't pay it all at once|you say|Talk to them before the date. They'd much rather hear from you.
-国に家族がいて、お金を送っています|くににかぞくがいて、おかねをおくっています|外国の家族にお金を送っています|I send money to my family back home|you say|It can matter for your tax. Keep the transfer receipts.
+国に家族がいて、お金を送っています|くににかぞくがいておかねをおくっています|外国の家族にお金を送っています|I send money to my family back home|you say|It can matter for your tax. Keep the transfer receipts.
 税金が戻ることはありますか|ぜいきんがもどることはありますか|払ったお金をもらえますか|Could I get any tax back?|you say|A refund is 還付 (かんぷ).
 # Seals and signatures|はんこ|hanko
 ここに判子を押してください|ここにはんこをおしてください|ここにはんこをお願いします|Please put your seal here|staff say|印 (いん) in a circle marks the spot.
 判子は持っていません|はんこはもっていません|はんこがありません|I don't have a seal|you say|Ask if a signature will do. It very often will.
-サインでお願いします|さいんでおねがいします|名前を書いてください|A signature is fine|staff say|Sign the way you signed your residence card.
+サインでお願いします|さいんでおねがいします|名前を書いてください|A signature, please|staff say|Sign the way you signed your residence card.
 判子を作りたいです|はんこをつくりたいです|自分のはんこが欲しいです|I'd like to have a seal made|you say|Katakana, letters or kanji can all work, but ask the bank or city office what they accept.
-名前が長いんですが、入りますか|なまえがながいんですが、はいりますか|長い名前でも大丈夫ですか|My name's long. Will it fit?|you say|Shops can often do just one part of it.
+名前が長いんですが、入りますか|なまえがながいんですがはいりますか|長い名前でも大丈夫ですか|My name's long. Will it fit?|you say|Shops can often do just one part of it.
 印鑑登録をしたいです|いんかんとうろくをしたいです|はんこを市役所に登録したいです|I'd like to register my seal|you say|Only needed for big things, such as buying a home.
 ここに受け取りのサインをください|ここにうけとりのさいんをください|もらったというサインをください|Please sign for it here|staff say|For parcels. Your surname is plenty.
 # At work|職場|shokuba
 お先に失礼します|おさきにしつれいします|先に帰ります|I'm heading off now|you say|For leaving while others are still working. They'll answer お疲れ様でした (おつかれさまでした).
 お疲れ様です|おつかれさまです|こんにちは、仕事はどうですか|Hello (at work)|you say|The all-day greeting between people who work together.
 確認してもいいですか|かくにんしてもいいですか|もう一度聞いてもいいですか|Can I just check something?|you say|Much better than guessing.
-少し遅れます。すみません|すこしおくれます。すみません|少し遅くなります|I'm running a little late, sorry|you say|Call or message before you're due to start.
+少し遅れます。すみません|すこしおくれますすみません|少し遅くなります|I'm running a little late, sorry|you say|Call or message before you're due to start.
 今日は休ませていただけますか|きょうはやすませていただけますか|今日、休んでもいいですか|Could I take today off?|you say|One reason is enough: 熱があるので (ねつがあるので).
 有給を取りたいんですが|ゆうきゅうをとりたいんですが|お金がもらえる休みを取りたいです|I'd like to take some paid leave|you say|You don't have to give a reason.
 手伝いましょうか|てつだいましょうか|手伝ってもいいですか|Shall I give you a hand?|you say|A small offer that people remember.
@@ -161,7 +161,7 @@
 記録しておきます|きろくしておきます|書いておきます|I'll keep a record of this|you say|Date, place, and what was said.
 一緒に来てもらえますか|いっしょにきてもらえますか|一緒に行ってください|Could you come with me?|you say|To a friend or colleague. You don't have to do this by yourself.
 # LGBTQ+ life|LGBTQ+の暮らし|LGBTQ+ no kurashi
-パートナーです|ぱーとなーです|大切な人で、一緒に暮らしています|This is my partner|you say|Gives away as much or as little as you like.
+パートナーです|ぱーとなーです|私の大切な人です|This is my partner|you say|Gives away as much or as little as you like.
 同性のパートナーがいます|どうせいのぱーとなーがいます|私とパートナーは同じ性別です|I have a same-sex partner|you say|Only if you want to say so. Nobody can make you.
 パートナーシップ制度はありますか|ぱーとなーしっぷせいどはありますか|パートナーの証明がもらえますか|Is there a partnership system here?|you say|Most places have one now. It isn't marriage, but it can help with housing and hospitals.
 二人で住む部屋を探しています|ふたりですむへやをさがしています|二人で暮らす家が欲しいです|We're looking for a place for two|you say|You don't have to explain who you are to each other. 二人入居可 (ふたりにゅうきょか) means two people can live there.
@@ -171,11 +171,11 @@
 ほかの人には言わないでください|ほかのひとにはいわないでください|秘密にしてください|Please don't tell anyone else|you say|Sharing this without permission is アウティング, and workplaces have to take it seriously.
 家族として話を聞けますか|かぞくとしてはなしをきけますか|家族と同じように、説明を聞けますか|Can I hear this as family?|you say|For a partner in hospital. Each hospital decides, so ask early.
 # Looking after your mind|心の相談|kokoro no soudan
-最近、眠れません|さいきん、ねむれません|このごろ、夜、寝られません|I haven't been sleeping lately|you say|A good place to start with any doctor.
+最近、眠れません|さいきんねむれません|このごろ、夜、寝られません|I haven't been sleeping lately|you say|A good place to start with any doctor.
 気持ちが落ち込んでいます|きもちがおちこんでいます|ずっと元気が出ません|I've been feeling low|you say|Say how long: 一か月ぐらい (いっかげつぐらい).
 話を聞いてもらえますか|はなしをきいてもらえますか|少し話してもいいですか|Could you just listen for a bit?|you say|Works with a friend, and with a helpline.
 誰にも言っていません|だれにもいっていません|まだ誰も知りません|I haven't told anyone|you say|You've told someone now. That counts.
-不安で、仕事に行けません|ふあんで、しごとにいけません|心配で、仕事に行くことができません|I'm too anxious to go to work|you say|A doctor can write a note for your employer.
+不安で、仕事に行けません|ふあんでしごとにいけません|心配で、仕事に行くことができません|I'm too anxious to go to work|you say|A doctor can write a note for your employer.
 予約を取りたいです|よやくをとりたいです|行く日を決めたいです|I'd like to make an appointment|you say|The sign may say 心療内科 (しんりょうないか) or 精神科 (せいしんか). First visits can take weeks, so book early.
 カウンセリングを受けたいです|かうんせりんぐをうけたいです|心のことを専門の人に話したいです|I'd like to see a counsellor|you say|Insurance often doesn't cover it. Ask the price first.
 一人でいるのがつらいです|ひとりでいるのがつらいです|一人だと、苦しいです|It's hard being on my own|you say|If you're in danger, call 119. If you need to talk, helplines are open today.
@@ -209,7 +209,7 @@
 一時停止|いちじていし|ここで一度止まります|Stop|on a sign|The sign itself says 止まれ (とまれ), in a red triangle pointing down.
 一方通行|いっぽうつうこう|一つの方向だけに行けます|One way|on a sign|A white arrow on blue.
 駐車禁止|ちゅうしゃきんし|車を止めてはいけません|No parking|on a sign|駐車場 (ちゅうしゃじょう) is where you can.
-ゆっくり走ってください|ゆっくりはしってください|速く走らないでください|Please drive slowly|staff say|徐行 (じょこう) on a sign means the same.
+ゆっくり走ってください|ゆっくりはしってください|速く走らないでください|Please drive slowly|staff say|徐行 (じょこう) on a sign means go slowly enough to stop at once.
 免許証を見せてください|めんきょしょうをみせてください|免許を出してください|Please show me your licence|staff say|Carry it every time you drive.
 # Pets|ペット|petto
 犬を登録したいです|いぬをとうろくしたいです|犬のことを市役所に知らせたいです|I'd like to register my dog|you say|At the city office, within 30 days of getting one.
@@ -222,9 +222,9 @@
 猫がいなくなりました|ねこがいなくなりました|猫が帰ってきません|My cat's gone missing|you say|Tell the police box and the city's animal centre. Both take in lost pets.
 ふんは持って帰りましょう|ふんはもってかえりましょう|犬のうんちを拾ってください|Please pick up after your dog|on a sign|Carry a bag, and a small bottle of water for the rest.
 # Leaving Japan|帰国の手続き|kikoku no tetsuzuki
-来月、国に帰ります|らいげつ、くににかえります|来月、日本を出ます|I'm moving back next month|you say|帰国 (きこく) covers both a visit and for good, so add もう戻りません (もうもどりません) if you're sure.
+来月、国に帰ります|らいげつくににかえります|来月、日本を出ます|I'm moving back next month|you say|帰国 (きこく) covers both a visit and for good, so add もう戻りません (もうもどりません) if you're sure.
 転出届を出したいです|てんしゅつとどけをだしたいです|この町を出ることを知らせたいです|I'd like to file a moving-out notice|you say|At the city office, before you go.
-部屋を出るので、解約したいです|へやをでるので、かいやくしたいです|引っ越すので、契約をやめます|I'm moving out, so I'd like to end my lease|you say|Check how much notice your contract asks for. One or two months is common.
+部屋を出るので、解約したいです|へやをでるのでかいやくしたいです|引っ越すので、契約をやめます|I'm moving out, so I'd like to end my lease|you say|Check how much notice your contract asks for. One or two months is common.
 敷金はいつ戻りますか|しききんはいつもどりますか|敷金はいつ返してもらえますか|When will I get my deposit back?|you say|Ask for a list of anything they take off: 明細 (めいさい).
 口座を閉じたいです|こうざをとじたいです|銀行の口座をやめたいです|I'd like to close my account|you say|Wait until the last bills have gone through.
 年金の一時金について聞きたいです|ねんきんのいちじきんについてききたいです|払った年金が戻るか、聞きたいです|I'd like to ask about the pension refund|you say|You claim it after you've left. Get advice first if you might come back.

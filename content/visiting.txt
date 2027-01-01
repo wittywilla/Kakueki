@@ -9,7 +9,7 @@
 息をしていません|いきをしていません|呼吸がありません|They're not breathing|you say|Say this straight away. The operator will tell you what to do.
 AEDを持ってきてください|えーいーでぃーをもってきてください|AEDが必要です|Please bring an AED|you say|It's a machine that can restart a heart, and it talks you through it. Stations and big buildings have them.
 英語が話せる人はいますか|えいごがはなせるひとはいますか|英語ができますか|Does anyone speak English?|you say|Swap in your own language. 119 and 110 can often add an interpreter to the call.
-大丈夫ですか|だいじょうぶですか|元気ですか|Are you all right?|you say|Say it loudly to someone who's collapsed, and tap their shoulder.
+大丈夫ですか|だいじょうぶですか|具合が悪いですか|Are you all right?|you say|Say it loudly to someone who's collapsed, and tap their shoulder.
 非常口|ひじょうぐち|逃げるときに使う出口|Emergency exit|on a sign|A green sign with a running figure. Find it when you arrive anywhere new.
 # Earthquakes and storms|地震・台風|jishin taifuu
 地震です|じしんです|地面が揺れています|It's an earthquake|announcement|Get under something strong and protect your head. Don't run outside while it's shaking.
@@ -23,7 +23,7 @@ AEDを持ってきてください|えーいーでぃーをもってきてくだ�
 水をもらえますか|みずをもらえますか|水をください|Could I have some water?|you say|At a shelter, もらえますか is a gentle way to ask for anything.
 外に出ないでください|そとにでないでください|中にいてください|Please don't go outside|announcement|You'll hear this in strong wind or heavy rain.
 # When you don't understand|分からないとき|wakaranai toki
-すみません、分かりません|すみません、わかりません|分からないです|Sorry, I don't understand|you say|Say it early. People would much rather explain again.
+すみません、分かりません|すみませんわかりません|分からないです|Sorry, I don't understand|you say|Say it early. People would much rather explain again.
 もう一度お願いします|もういちどおねがいします|もう一回言ってください|Once more, please|you say|It works for anything: a price, a name, directions.
 ゆっくり話してください|ゆっくりはなしてください|もっとゆっくりお願いします|Please speak slowly|you say|Add もう少し (もうすこし) to ask for a little slower.
 これはどういう意味ですか|これはどういういみですか|これは何ですか|What does this mean?|you say|Point at the word on a sign or a form.
@@ -46,7 +46,7 @@ AEDを持ってきてください|えーいーでぃーをもってきてくだ�
 タオルをもう一枚ください|たおるをもういちまいください|タオルがもう一つ欲しいです|Could I have another towel?|you say|枚 counts flat things, like towels, sheets and tickets.
 もう一泊できますか|もういっぱくできますか|明日も泊まれますか|Can I stay one more night?|you say|泊 counts nights: 一泊, 二泊 (にはく), 三泊 (さんぱく).
 # Food you can't eat|食べられないもの|taberarenai mono
-卵アレルギーがあります|たまごあれるぎーがあります|卵が体に合いません|I'm allergic to egg|you say|Put the food first. If it's serious, say so too, and show it in writing.
+卵アレルギーがあります|たまごあれるぎーがあります|卵を食べると、アレルギーが出ます|I'm allergic to egg|you say|Put the food first. If it's serious, say so too, and show it in writing.
 これに小麦は入っていますか|これにこむぎははいっていますか|小麦を使っていますか|Does this have wheat in it?|you say|Soy sauce usually has wheat in it, so ask about sauces as well.
 食べると命に関わります|たべるといのちにかかわります|食べると死ぬかもしれません|It could kill me if I eat it|you say|Strong words, for when it's true. Nobody will think it's a matter of taste.
 肉と魚は食べません|にくとさかなはたべません|肉も魚も食べないです|I don't eat meat or fish|you say|Fish stock is in a lot of dishes that look vegetarian, so ask about だし too.
@@ -87,12 +87,12 @@ AEDを持ってきてください|えーいーでぃーをもってきてくだ�
 指をここに置いてください|ゆびをここにおいてください|指で触ってください|Place your fingers here, please|staff say|It's for fingerprints. Most visitors aged 16 and over give them.
 カメラを見てください|かめらをみてください|こちらを見てください|Please look at the camera|staff say|Hat and mask off for this one.
 申告するものはありますか|しんこくするものはありますか|税関に言うものはありますか|Do you have anything to declare?|staff say|If not, いいえ、ありません.
-これは自分で使う薬です|これはじぶんでつかうくすりです|私が飲む薬です|This is medicine for my own use|you say|Keep it in its packet, with the prescription.
+これは自分で使う薬です|これはじぶんでつかうくすりです|私が飲む薬です|This is medicine for my own use|you say|Keep it in its packet, with the prescription. Some medicines need permission before you travel, so check first.
 荷物が出てきません|にもつがでてきません|荷物がまだありません|My bag hasn't come out|you say|Show the tag you were given at check-in.
 市内へはどう行けばいいですか|しないへはどういけばいいですか|町までの行き方を教えてください|How do I get into the city?|you say|Ask at the 案内所 (あんないじょ), the information desk.
 # Inns and hot springs|旅館・温泉|ryokan onsen
 お世話になります|おせわになります|よろしくお願いします|Thank you for having me|you say|A warm thing to say as you arrive. It means you'll be in their care.
-靴はここで脱ぎますか|くつはここでぬぎますか|ここで靴を取りますか|Do I take my shoes off here?|you say|If the floor goes up a step, the answer is yes.
+靴はここで脱ぎますか|くつはここでぬぎますか|靴のまま入ってもいいですか|Do I take my shoes off here?|you say|If the floor goes up a step, the answer is yes.
 お風呂は何時までですか|おふろはなんじまでですか|お風呂は何時に終わりますか|What time is the bath open until?|you say|Some baths swap between the men's and women's sides overnight, so check the curtain each time.
 夕食は何時がよろしいですか|ゆうしょくはなんじがよろしいですか|晩ご飯は何時がいいですか|What time would you like dinner?|staff say|Dinner is often at six or seven. Tell them if you'll be late.
 布団を敷いてもよろしいですか|ふとんをしいてもよろしいですか|布団を出してもいいですか|May I lay out your bedding?|staff say|Say はい, and they'll do the rest.
@@ -133,7 +133,7 @@ Wi-Fiはありますか|わいふぁいはありますか|Wi-Fiが使えます�
 財布をなくしました|さいふをなくしました|財布がありません|I've lost my wallet|you say|Swap in 携帯 (けいたい), phone, or パスポート.
 電車に忘れました|でんしゃにわすれました|電車の中に置いてきました|I left it on the train|you say|Tell them the line, the time and the carriage if you can.
 落とし物は届いていますか|おとしものはとどいていますか|誰かが見つけてくれましたか|Has anything been handed in?|you say|Ask at the station, the shop, then the police box.
-黒くて、小さいです|くろくて、ちいさいです|色は黒で、大きくないです|It's black, and small|you say|Colour, size, then what's inside.
+黒くて、小さいです|くろくてちいさいです|色は黒で、大きくないです|It's black, and small|you say|Colour, size, then what's inside.
 一時ごろまでありました|いちじごろまでありました|一時には持っていました|I had it until about one|you say|It helps them narrow down where to look.
 遺失届を出したいです|いしつとどけをだしたいです|なくした物の紙を書きたいです|I'd like to report something lost|you say|This is the police form for lost property. Any police box will help.
 見つかったら連絡してください|みつかったられんらくしてください|あったら電話してください|Please contact me if it turns up|you say|Leave a hotel's number if you don't have a Japanese one.
@@ -152,7 +152,7 @@ Wi-Fiはありますか|わいふぁいはありますか|Wi-Fiが使えます�
 順番にお待ちください|じゅんばんにおまちください|並んで待ってください|Please wait your turn|announcement|Look for a line on the floor, or the end of the queue: 最後尾 (さいこうび).
 # Everyday manners|マナー|manaa
 ここに座ってもいいですか|ここにすわってもいいですか|この席は空いていますか|May I sit here?|you say|Good for benches, shared tables and trains.
-すみません、通してください|すみません、とおしてください|すみません、前を通ります|Excuse me, may I get past?|you say|降ります (おります) does the same job when you're getting off a train.
+すみません、通してください|すみませんとおしてください|すみません、前を通ります|Excuse me, may I get past?|you say|降ります (おります) does the same job when you're getting off a train.
 ごみ箱はありますか|ごみばこはありますか|ごみを捨てる所がありますか|Is there a bin?|you say|There may not be one. Most people take their rubbish home.
 たばこはどこで吸えますか|たばこはどこですえますか|たばこを吸ってもいい所はどこですか|Where can I smoke?|you say|Many streets don't allow it. Look for 喫煙所 (きつえんじょ).
 お先にどうぞ|おさきにどうぞ|先に行ってください|After you|you say|For doors, lifts and the last seat.
@@ -166,8 +166,8 @@ Wi-Fiはありますか|わいふぁいはありますか|Wi-Fiが使えます�
 熱中症に気をつけてください|ねっちゅうしょうにきをつけてください|暑いので、水を飲んでください|Watch out for heatstroke|announcement|Common on loudspeakers from June to September. Drink before you're thirsty.
 気分が悪いです|きぶんがわるいです|具合がよくないです|I feel unwell|you say|In the heat, say this early and sit somewhere cool.
 涼しい所で休みたいです|すずしいところでやすみたいです|暑くない所に行きたいです|I'd like to rest somewhere cool|you say|Shops, stations and libraries are good for this.
-台風で休みです|たいふうでやすみです|台風なので閉まっています|Closed because of the typhoon|on a sign|Shops and trains may say so the day before.
-滑りやすいです|すべりやすいです|転びやすいので気をつけてください|It's slippery|on a sign|Seen on snow, wet stairs and bath floors.
+台風のため休業します|たいふうのためきゅうぎょうします|台風なので閉まっています|Closed because of the typhoon|on a sign|Shops may say so the day before. For trains, the word is 運休 (うんきゅう).
+滑りやすいので注意|すべりやすいのでちゅうい|転びやすいので気をつけてください|Careful, slippery|on a sign|Seen on snow, wet stairs and bath floors.
 花粉症です|かふんしょうです|春になると、鼻水が出ます|I have hay fever|you say|Cedar pollen starts around February. Pharmacies have a whole shelf for it.
 今日は蒸し暑いですね|きょうはむしあついですね|今日は暑くて、湿気がありますね|It's so humid today, isn't it?|you say|Weather is the easiest small talk there is.
 # Getting around with a disability|バリアフリー|bariafurii
@@ -178,7 +178,7 @@ Wi-Fiはありますか|わいふぁいはありますか|Wi-Fiが使えます�
 耳が聞こえません|みみがきこえません|音が聞こえないです|I can't hear|you say|Show it on your phone, then ask for 筆談 (ひつだん), talking in writing.
 目が見えにくいです|めがみえにくいです|目がよく見えません|I have trouble seeing|you say|読んでもらえますか (よんでもらえますか) asks someone to read it to you.
 多目的トイレはありますか|たもくてきといれはありますか|広いトイレがありますか|Is there an accessible toilet?|you say|The sign may say バリアフリートイレ.
-盲導犬と一緒です|もうどうけんといっしょです|目の代わりになる犬がいます|I have a guide dog with me|you say|Other working dogs are 補助犬 (ほじょけん).
+盲導犬と一緒です|もうどうけんといっしょです|目の代わりになる犬がいます|I have a guide dog with me|you say|補助犬 (ほじょけん) covers guide dogs, hearing dogs and service dogs.
 座れる所はありますか|すわれるところはありますか|いすがありますか|Is there somewhere I can sit?|you say|You don't have to explain why.
 # Travelling with children|子ども連れ|kodomozure
 ベビーカーで入れますか|べびーかーではいれますか|ベビーカーがありますが、入ってもいいですか|Can we come in with a pushchair?|you say|It sounds like "baby car", but it means a pushchair.

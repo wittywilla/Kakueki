@@ -43,7 +43,7 @@ export function playQuest(id, theme) {
   const g = arena(q.en, q.home || '#/library/quests'), stop = () => ambience(null); g.off(stop);
   // Repeat trips give less help: words light up, then only the line, then nothing, and choices lose their English.
   const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6), regular = trips >= 4;
-  let right = 0, asked = 0, en = false, crew = null; const view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), where = q.scene;
+  let right = 0, asked = 0, en = false, crew = null; const view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), part = q.parts?.[theme], where = part?.room || q.scene; if (part) view.npc = part.npc;
   const set = h('div.set'), panel = h('div.panel.talkbox'), root = h('div.scene', set, panel); g.stage.classList.add('sceneplay');
   const cat = h('div.cat'), art = html('art', ''), sky = h('div.weather'); fill(set, art, cat, sky);
   const mood = m => fill(cat, mike(m, 92));

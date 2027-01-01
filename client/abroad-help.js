@@ -1,6 +1,6 @@
 // Emergencies: 119, 110, helping someone in the street, and when to call which number.
 import { quest, yes, hmm, no } from './abroad-kit.js';
-const PLACES = [['駅前[えきまえ] の 公園[こうえん]', 'the park in front of the station'], ['みどり 図書館[としょかん] の 前[まえ]', 'outside Midori Library'], ['さくら ホテル の 三階[さんがい]', 'the third floor of the Sakura Hotel']];
+const PLACES = [['駅前[えきまえ] の 公園[こうえん]', 'the park in front of the station'], ['ねこやま 図書館[としょかん] の 前[まえ]', 'outside Nekoyama Library'], ['さくら ホテル の 三階[さんがい]', 'the third floor of the Sakura Hotel']];
 const SICK = [['胸[むね] が 痛[いた]い', 'chest pain', '胸[むね]', ['足[あし]', '靴[くつ]'], '胸 is the chest.'], ['頭[あたま] を 打[う]って 、 動[うご]けない', 'a hit to the head, and they can\'t move', '頭[あたま]', ['手[て]', '傘[かさ]'], '頭 is the head.'], ['息[いき] が 苦[くる]しい', 'trouble breathing', '息[いき]', ['耳[みみ]', '家[いえ]'], '息が苦しい means it\'s hard to breathe.']];
 const AGES = [['二十代[にじゅうだい]', 'in their twenties'], ['五十代[ごじゅうだい]', 'in their fifties'], ['七十代[ななじゅうだい]', 'in their seventies']];
 export const HELP_QUESTS = [quest('v-emergency', '助', 'もしもの時[とき]', 'In an emergency', 'Practice only. Nothing here makes a real call.', {
@@ -27,7 +27,7 @@ export const HELP_QUESTS = [quest('v-emergency', '助', 'もしもの時[とき]
       await s.say('電話', '何[なに] が 燃[も]えて います か 。', 'What\'s burning?');
       const [x, xEn] = s.pick([['ビル の 二階[にかい]', 'the second floor of a building'], ['台所[だいどころ]', 'the kitchen'], ['車[くるま]', 'a car']]);
       await s.blank(`It's ${xEn}.`, `${x} が ＿＿ います 。`, ['燃[も]えて', '食[た]べて', '寝[ね]て'], '燃[も]えて', `${xEn[0].toUpperCase() + xEn.slice(1)} is on fire.|燃える is to burn. You\'ll also see it on rubbish bags: 燃えるごみ.`);
-      await s.say('電話', '逃[に]げて いない 人[ひと] は います か 。', 'Is there anyone who hasn\'t got out?');
+      await s.say('電話', '逃[に]げ遅[おく]れた=逃げ遅れる 人[ひと] は います か 。', 'Is there anyone who hasn\'t got out?');
       await s.choose('You\'re not sure.', [yes('分[わ]かりません=分かる 。', 'I don\'t know.'), yes('中[なか] に 人[ひと] が いる かも しれません 。', 'There might be someone inside.'), no('はい 、 私[わたし] が 見[み]て きます=来る 。', 'Yes, I\'ll go and look.', 'Please don\'t go back in. Say what you know, and leave the rest to them.')]);
     } },
   street: { about: 'Someone has collapsed in front of you', level: 'N5', room: 'street', scene: 'You\'re walking past a station. A person in front of you sits down, then falls over.', how: 'Got help for a stranger', art: ['mike', 'heart', 'sign:AED'], end: ['みんなで助けた', 'You didn\'t do it alone', 'love', 'You asked people by pointing, one job each. A crowd turned into a team.'],
@@ -55,12 +55,12 @@ export const HELP_QUESTS = [quest('v-emergency', '助', 'もしもの時[とき]
       const N = [['１１９', 'fire and ambulance'], ['１１０', 'police'], ['１１８', 'coast guard'], ['＃７１１９', 'medical advice, in many areas'], ['＃９１１０', 'police advice, not urgent']], ask = async (say, en, right, why) => { await s.say('隣の人', say, en); const o = s.shuffle(N.filter(x => x[0] !== right)).slice(0, 2); await s.choose('Which number?', [yes(`${right} です 。`, N.find(x => x[0] === right)[1]), ...o.map(x => no(`${x[0]} です 。`, x[1], why))]); };
       await ask('家[いえ] に 泥棒[どろぼう] が 入[はい]りました=入る 。', 'Someone has broken into my house.', '１１０', '１１０ is for crimes and accidents happening now.');
       await ask('夜[よる] 、 熱[ねつ] が 出[で]ました=出る 。 病院[びょういん] へ 行[い]く か 、 迷[まよ]って います 。', 'I\'ve got a fever, and it\'s late. I can\'t decide whether to go to hospital.', '＃７１１９', '＃７１１９ is for when you\'re not sure. If someone\'s life may be in danger, don\'t wait: call １１９.');
-      await ask('海[うみ] で 船[ふね] が 困[こま]って います 。', 'There\'s a boat in trouble at sea.', '１１８', '１１８ is the coast guard.');
+      await ask('海[うみ] で 船[ふね] が 沈[しず]みそう です 。', 'There\'s a boat about to sink at sea.', '１１８', '１１８ is the coast guard.');
       await ask('最近[さいきん] 、 知[し]らない 人[ひと] に よく 後[あと] を つけられます=つける 。 今[いま] は 大丈夫[だいじょうぶ] です 。', 'Lately a stranger keeps following me. I\'m safe right now.', '＃９１１０', '＃９１１０ is for worries that aren\'t urgent. If it\'s happening now, call １１０.');
     } },
   leaflet: { about: 'Read a leaflet from the fire station', level: 'N2', room: 'home', scene: 'A leaflet from the fire station has come through your door.', how: 'Read the fire station\'s leaflet', art: ['letter', '119', 'tick'], end: ['迷ったら電話', 'When in doubt, ask', 'think', 'Some things can\'t wait. For the rest, there\'s someone to ask.'],
     async play(s) {
-      await s.letter({ kind: 'notice', from: ['みどり市[し] 消防署[しょうぼうしょ]', 'Midori City Fire Station (made up)'], title: ['救急車[きゅうきゅうしゃ] を 呼[よ]ぶ か 迷[まよ]ったら=迷う', 'If you can\'t decide whether to call an ambulance'], lines: [
+      await s.letter({ kind: 'notice', from: ['ねこやま市[し] 消防署[しょうぼうしょ]', 'Nekoyama City Fire Station (made up)'], title: ['救急車[きゅうきゅうしゃ] を 呼[よ]ぶ か 迷[まよ]ったら=迷う', 'If you can\'t decide whether to call an ambulance'], lines: [
         ['次[つぎ] の ような 症状[しょうじょう] が ある 場合[ばあい] は 、 ためらわず=ためらう １１９番[ばん] に 通報[つうほう] して ください 。', 'If you have any of these symptoms, call 119 without hesitating.'],
         ['・ 突然[とつぜん] の 激[はげ]しい 頭痛[ずつう] や 胸[むね] の 痛[いた]み', '· A sudden, severe headache or chest pain'], ['・ 急[きゅう] な 息切[いきぎ]れ 、 呼吸[こきゅう] 困難[こんなん]', '· Sudden shortness of breath, difficulty breathing'], ['・ 片方[かたほう] の 手足[てあし] に 力[ちから] が 入[はい]らない', '· Weakness in the arm and leg on one side'],
         ['判断[はんだん] に 迷[まよ]う とき は 、 救急[きゅうきゅう] 安心[あんしん] センター （ ＃７１１９ ） へ ご相談[そうだん] ください 。 看護師[かんごし] など が 対応[たいおう] します=する 。', 'If you aren\'t sure, call the emergency advice centre (#7119). A nurse or other specialist will answer.'], ['※ 実施[じっし] して いない 地域[ちいき] も あります=ある 。', '※ Some areas don\'t have this service.']],
