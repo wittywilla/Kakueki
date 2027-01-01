@@ -92,3 +92,22 @@ test('places: a list of things to meet, which don\'t count as words', () => {
   assert.deepEqual(got([['pl:aomori', 5]]), []); assert.deepEqual(got([['pl:aomori', 5], ['pl:akita', 9]]), ['place:aomori 9']); assert.deepEqual(got([['pl:akita', 1], ['a', 3], ['b', 4]]), ['words:2 4']);
   assert.deepEqual(checkEarn({ when: 'met', of: ['pl:aomori'] }), { when: 'met', of: ['pl:aomori'] }); for (const of of [[], undefined, Array(201).fill('a')]) assert.throws(() => checkEarn({ when: 'met', of })); assert.throws(() => checkEarn({ when: 'met', of: ['a'] }, OWN_WAYS));
 });
+
+test('no picture on our own stamps touches the border or another picture', async () => {
+  const { outlineOf, measured, PARTS } = await import('../client/stamp-parts.js'), { PLACE_PARTS = {} } = await import('../client/stamp-places.js').catch(() => ({})), { pathOf, sizeIn } = await import('../client/stamp-draw.js');
+  for (const k of Object.keys(PARTS)) if (!PLACE_PARTS[k]) assert.ok(measured(k), `${k} has no row in REACH`);
+  const corners = (p, k) => { const c = Math.cos((p.turn || 0) * Math.PI / 180), s = Math.sin((p.turn || 0) * Math.PI / 180), z = p.size / 100; return outlineOf(p).map(([x, y]) => [50 + (p.x - 50 + (x * c - y * s) * z) * k, 50 + (p.y - 50 + (x * s + y * c) * z) * k]); };
+  const split = (a, b, nx, ny) => { const on = q => q.map(p => p[0] * nx + p[1] * ny); return Math.max(...on(a)) <= Math.min(...on(b)) + .01 || Math.max(...on(b)) <= Math.min(...on(a)) + .01; };
+  const apart = (a, b) => split(a, b, 1, 0) || split(a, b, 0, 1) || [a, b].some(s => s.some(([x, y], i) => { const [u, v] = s[(i + 1) % s.length]; return (v !== y || x !== u) && split(a, b, v - y, x - u); }));
+  const edges = {}, edge = shape => (edges[shape] ||= pathOf(shape, 1).slice(1, -1).split('L').map(p => { const [x, y] = p.split(' ').map(Number); return Math.hypot(x - 50, y - 50); }));
+  for (const s of list) {
+    if (s.design.drawn || !s.design.parts?.length) continue; const all = s.design.parts.map(p => corners(p, sizeIn(s.design))), e = edge(s.design.shape);
+    for (const c of all) for (const [x, y] of c) { const i = Math.round(((Math.atan2(x - 50, 50 - y) + 2 * Math.PI) % (2 * Math.PI)) / (2 * Math.PI) * e.length) % e.length; assert.ok(Math.hypot(x - 50, y - 50) < e[i] * .96, `${s.id}: a picture crosses the border`); }
+    for (let i = 0; i < all.length; i++) for (let k = i + 1; k < all.length; k++) assert.ok(apart(all[i], all[k]), `${s.id}: ${s.design.parts[i].part} and ${s.design.parts[k].part} overlap`);
+  }
+});
+
+test('a short word inside a longer one does not choose the picture', async () => {
+  const { picturesFor } = await import('../client/stamp-topics.js'), has = (text, part) => JSON.stringify(picturesFor('nobody', text)).includes(part);
+  assert.ok(!has('a quiet village', 'pill')); assert.ok(!has('still raining', 'pill')); assert.ok(has('feeling ill today', 'pill'));
+});

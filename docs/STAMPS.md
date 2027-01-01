@@ -126,6 +126,12 @@ stamp_pictures(id PRIMARY KEY, png, ts)                 -- uploaded pictures
 
 The admin routes are for the owner. The ones that change something also need the password, like the rest of the server page. A server can have 300 stamps of its own.
 
+## Where the pictures go
+
+Kakueki's own stamps only say which pictures they have. `arrange()` in `stamp-draw.js` works out the places, so nothing touches the border, the words or another picture. A stamp that gives its own `x` and `y` keeps them, and so does every stamp an owner makes.
+
+It needs to know how far each picture reaches, which is the `REACH` table at the end of `stamp-parts.js`. Each row has eight numbers, lines included: the smallest `x`, `y`, `x + y` and `x - y`, then the largest of each. After drawing or changing a picture, measure it again in a browser: walk along every shape with `getPointAtLength`, add half the line's width (times 1.414 for the two slanting numbers), and round. A picture that isn't in the table counts as 36 wide and 36 high.
+
 ## Uploaded pictures
 
 The page turns a photo into a PNG before it's sent. The server then:

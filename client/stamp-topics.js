@@ -31,7 +31,7 @@ m-osaki | bag moon
 m-mute | mic laptop
 m-kaigi | board=会議 zzz
 m-tsumaranai | gift bubble=…
-m-golf | flag ball
+m-golf | flag bubble=…
 m-shinchoku | chart mike:gasp
 m-nijikai | glass lamp
 m-tetsugaku | mike:hmm moon
@@ -77,8 +77,8 @@ m-n5-kutsushita | sock sock
 m-n5-nankai | building bubble=何階
 m-n5-obake | ghost moon
 m-n5-ramen | ramen bear:joy
-m-n5-onaka | pup:cry tooth
-m-n5-yukidaruma | snowman scissors
+m-n5-onaka | pup:cry pill
+m-n5-yukidaruma | snowman snow
 m-n5-basu | bus bubble=？
 m-n5-robotto | robot heart
 m-n5-tenki | cloud sun
@@ -144,7 +144,7 @@ m-n1-otemae | tea flower
 m-n1-yojijukugo | board=四字 flag
 m-n1-kotowaza | scroll shogi=矛
 m-n1-kigo | maple sakura
-m-n1-bonsai | tree pot
+m-n1-bonsai | tree scissors
 m-n1-jiganjisan | vacuum rays
 m-n1-keiyaku | scroll ghost
 m-n1-todai | lighthouse waves
@@ -162,7 +162,7 @@ j:s2-obake | ghost rice
 j:s2-wasuremono | umbrella moon
 j:s3-nezu1 | kitten:ok city
 j:s3-nezu2 | pail steam
-j:s3-kasajizo | hat snow
+j:s3-kasajizo | kasa snow
 j:s3-lunch | bento bubble=？
 j:s3-penguin | penguin sun
 j:s3-tofu | box pail
@@ -223,6 +223,108 @@ r-n1-5 | pencil lens
 r-n1-6 | vending scales
 r-n1-7 | kitten:hmm hat
 r-n1-8 | mic clock
+n5-birthday | cake balloon
+n5-class | board=？ bubble=…
+n5-doctor | pill bubble=？
+n5-lostbag | bag lens
+n5-likes | heart bubble=？
+n5-weather | umbrella sun
+n5-hobby | guitar ball
+n5-window | wind bubble=？
+n5-goingout | door shoe
+n5-tickets | ticket bubble=二
+n5-dates | paper=日 tick
+n5-present | box heart
+n5-quiet | heart bubble=…
+n5-directions | books pin
+n4-plans | paper=日 tick
+n4-cheerup | pup:hmm heart
+n4-forgot | train umbrella
+n4-visit | bed flower
+n4-photoapp | pencil paper
+n4-moving | sofa pin
+n4-hike | hill leaf
+n4-checkup | pill bubble=…
+n4-size | shirt tick
+n4-fireworks | fireworks star
+n4-extension | bubble=？ paper=日
+n3-favour | bubble=… gift
+n3-thanks | trophy heart
+n3-opinion | scales bubble=！
+n3-reunion | glass bubble=！
+n3-coincidence | mike:gasp star
+n3-comeback | flag star
+n3-wrongplace | phone clock
+n3-howwasit | tv star
+n3-whatever | bear:hmm star
+n3-breaker | ice drops
+n3-transfer | books bubble=？
+n3-lie | mask bubble=！
+n3-whattrue | lens scroll
+n3-roommate | house bin
+n3-dream | moon star
+n3-recipe | pan steam
+n3-leftovers | bento pot
+n3-commute | shoe train
+n3-studygroup | pencil book
+n3-wallet | coin tick
+n3-match | ball bear:hmm
+n3-bigbox | box bubble=？
+n3-whereis | books pin
+n3-partydress | shirt bubble=？
+n3-mansion | building bubble=？
+n2-nuance | cloud bubble=？
+n2-rumour | bird bubble=？
+n2-witness | lens bubble=！
+n2-election | paper=票 box
+n2-household | house coin
+n2-transferorder | suitcase building
+n2-village | house tree
+n2-checkupresult | paper heart
+n2-warming | sun globe
+n2-stew | pot steam
+n2-handover | case key
+n2-overlook | lens pencil
+n2-mixedup | rails bubble=？
+n2-dropby | bulb door
+n2-undecided | scales bubble=…
+n2-semifinal | ball flag
+n2-jobhunt | case shoe
+n2-strengths | scales star
+n2-urgent | bolt bubble=！
+n2-serious | scales bubble=？
+n2-diy | hammer pencil
+n2-teamcaptain | crown ball
+n2-clutter | bin sock
+n2-hangon | umbrella star
+n2-parking | building pin
+n1-evidence | lens books
+n1-citizens | mic building
+n1-workshop | brush lens
+n1-retiring | case rose
+n1-debate | chart bubble=！
+n1-settle | lens mask
+n1-pressroom | mic bubble=？
+n1-negotiation | scales city
+n1-markets | chart coin
+n1-merger | building coin
+n1-stalled | gear zzz
+n1-goodperson | letter star
+n1-rude | bag bolt
+n1-mixedfeelings | suitcase heart
+n1-heartbreak | door heart
+n1-apology | bubble=ごめん letter
+n1-turnaround | cake bubble=！
+n1-scolding | heart bubble=…
+n1-slip | bubble=あっ drops
+n1-hospitalwords | bed zzz
+n1-lonelytown | lamp heart
+n1-feedback | pencil bubble=！
+n1-delaymail | letter bolt
+n1-threedays | board=三 zzz
+n1-heartoheart | tea bubble=！
+n1-saveface | mask heart
+n1-figures | chart lens
 n4-name | paper=名 heart
 n5-hello | pup:joy bubble=やあ
 n5-toilet | sign=？ door
@@ -246,13 +348,17 @@ n2-museum | mask lens
 n1-riverwalk | bridge waves
 n1-sunrise | hill sun
 n1-marathon | shoe medal
-n1-eulogy | candle plum
+n1-eulogy | candle kiku
 n1-philosophy | torii bulb
 n1-verdict | hammer scales
 n1-artist | brush cup
 First words | bubble=はい flower
 This and that | box tick
 Numbers | board=三 coin
+Places | house pin
+Body and care | heart pill
+Out in nature | tree hill
+Health and the body | pill leaf
 At home | house tea
 Where things are | kitten:ok box
 Calendar | paper=日 pencil
@@ -465,7 +571,7 @@ Our town | city
 Language | bubble=言
 `);
 // Words that name a picture. The first ones to match win, and the earlier in the list the better.
-const WORDS = [[/birthday/, 'cake'], [/\bphoto|camera/, 'camera'], [/umbrella/, 'umbrella'], [/rain|storm|typhoon/, 'rain'], [/snow|cold/, 'snow'], [/curry|spicy/, 'curry'], [/breakfast|bakery|loa/, 'bread'], [/caf|coffee/, 'cup'], [/tea\b/, 'tea'], [/stew|simmer|cook|recipe|kitchen/, 'pot'], [/ice cream|melt/, 'ice'], [/dinner|lunch|leftover/, 'bento'], [/restaurant|taste|flavour|food|eat/, 'spoon'], [/piano/, 'piano'], [/picnic|hike|mountain/, 'hill'], [/fireworks/, 'fireworks'], [/hometown|home town|going home|leave home/, 'suitcase'], [/luggage|flight|hotel|trip|travel/, 'suitcase'], [/last train|train|commute/, 'train'], [/station|missed/, 'signal'], [/bus\b/, 'bus'], [/lost|find|found|where|direction|map/, 'pin'], [/wallet|money|price|budget|how much|market/, 'coin'], [/ticket/, 'ticket'], [/bag\b|shop|buy|customer|return/, 'bag'], [/clothes|coat|wear|dress|try .* on|wardrobe/, 'shirt'], [/\bhats?\b/, 'hat'], [/doctor|hurt|cough|injury|check-?up|sick|ill|recovery|treatment/, 'pill'], [/\bparty|farewell|toast/, 'glass'], [/gift|present|favour/, 'gift'], [/interview|job|boss|company|client|work|colleague|team/, 'case'], [/contract|form\b|sign up|terms|notice/, 'scroll'], [/computer|screen|email|locked/, 'laptop'], [/\bphone|\bcall/, 'phone'], [/deadline|time|late|hurry|hours|when/, 'clock'], [/date|plan|new year|holiday/, 'paper=日'], [/study|test|exam|class|homework|learn/, 'book'], [/novel|book|read|librar/, 'books'], [/experiment|science|theory/, 'flask'], [/factory|machine|repair|fault|broken/, 'gear'], [/shelf|build|diy|tool/, 'hammer'], [/figures|results/, 'chart'], [/idea|proposal|think|philosoph/, 'bulb'], [/news|press|tv|film/, 'tv'], [/speech|debate|argument/, 'mic'], [/rumour|secret|truth|vague|mean/, 'bubble=？'], [/climate|summer|sun|weather|forecast/, 'sun'], [/season|flower|garden|grow|allotment/, 'plant'], [/town|street|building|village|parking/, 'city'], [/world|countr|language/, 'globe'], [/police|witness|court|law/, 'scales'], [/match|semi|sport|captain|lead/, 'ball'], [/sofa|furniture|moving|move/, 'sofa'], [/rubbish|clutter|mess|tidy/, 'bin'], [/door|window/, 'door'], [/noise|sound|listen/, 'bell'], [/sleep|dream|tired|get up/, 'moon'], [/neighbour|flat|house|home|room|landlord/, 'house'], [/apolog|sorry|mistake/, 'bubble=ごめん'], [/thank|praise|kind|love|feel|heart|friend|worr/, 'heart'], [/describe|explain|tell/, 'bubble=…'], [/talk|say|speak/, 'bubble=！'], [/cat\b/, 'kitten:joy'], [/dog\b/, 'pup:joy'], [/family|grand/, 'granny:joy'], [/number|how many|count/, 'board=三'], [/box|parcel|size|measure/, 'box'], [/music|song/, 'note'], [/choose|which|question|ask/, 'bubble=？'], [/future|hope|progress|star/, 'star']];
+const WORDS = [[/birthday/, 'cake'], [/\bphoto|camera/, 'camera'], [/umbrella/, 'umbrella'], [/\brain|storm|typhoon/, 'rain'], [/snow|cold/, 'snow'], [/curry|spicy/, 'curry'], [/breakfast|bakery|\bloa(f|ves)/, 'bread'], [/caf[eé]|coffee/, 'cup'], [/tea\b/, 'tea'], [/stew|simmer|cook|recipe|kitchen/, 'pot'], [/ice cream|melt/, 'ice'], [/dinner|lunch|leftover/, 'bento'], [/restaurant|taste|flavour|food|\beat/, 'spoon'], [/piano/, 'piano'], [/picnic|hike|mountain/, 'hill'], [/fireworks/, 'fireworks'], [/hometown|home town|going home|leave home/, 'suitcase'], [/luggage|flight|hotel|trip|travel/, 'suitcase'], [/last train|train|commute/, 'train'], [/station|missed/, 'signal'], [/bus\b/, 'bus'], [/lost|find|found|where|direction|\bmap/, 'pin'], [/wallet|money|price|budget|how much|market/, 'coin'], [/ticket/, 'ticket'], [/bag\b|shop|buy|customer|return/, 'bag'], [/clothes|\bcoat|\bwear|\bdress|try .* on|wardrobe/, 'shirt'], [/\bhats?\b/, 'hat'], [/doctor|hurt|cough|injury|check-?up|sick|\bill(ness)?\b|recovery|treatment/, 'pill'], [/\bparty|farewell|toast/, 'glass'], [/gift|present|favour/, 'gift'], [/interview|job|boss|company|client|work|colleague|team/, 'case'], [/contract|form\b|sign up|terms|notice/, 'scroll'], [/computer|screen|email|locked/, 'laptop'], [/\bphone|\bcall/, 'phone'], [/deadline|\btime|\blate\b|hurry|\bhours|\bwhen\b/, 'clock'], [/\bdates?\b|\bplan(s|ning)?\b|new year|holiday/, 'paper=日'], [/study|\btest|\bexam|class|homework|learn/, 'book'], [/novel|book|\bread|librar/, 'books'], [/experiment|science|theory/, 'flask'], [/factory|machine|repair|fault|broken/, 'gear'], [/shelf|build|diy|tool/, 'hammer'], [/figures|results/, 'chart'], [/idea|proposal|think|philosoph/, 'bulb'], [/news|press|tv|film/, 'tv'], [/speech|debate|argument/, 'mic'], [/rumour|secret|truth|vague|mean/, 'bubble=？'], [/climate|summer|sun|weather|forecast/, 'sun'], [/season|flower|garden|grow|allotment/, 'plant'], [/town|street|building|village|parking/, 'city'], [/world|countr|language/, 'globe'], [/police|witness|\bcourt|\blaw/, 'scales'], [/match|semi|sport|captain|lead/, 'ball'], [/sofa|furniture|moving|move/, 'sofa'], [/rubbish|clutter|mess|tidy/, 'bin'], [/door|window/, 'door'], [/noise|sound|listen/, 'bell'], [/sleep|dream|tired|get up/, 'moon'], [/neighbour|flat|house|home|room|landlord/, 'house'], [/apolog|sorry|mistake/, 'bubble=ごめん'], [/thank|praise|kind|love|feel|heart|friend|worr/, 'heart'], [/describe|explain|tell/, 'bubble=…'], [/talk|say|speak/, 'bubble=！'], [/cat\b/, 'kitten:joy'], [/dog\b/, 'pup:joy'], [/family|grand/, 'granny:joy'], [/number|how many|count/, 'board=三'], [/box|parcel|size|measure/, 'box'], [/music|song/, 'note'], [/choose|which|question|ask/, 'bubble=？'], [/future|hope|progress|star/, 'star']];
 const ROOM = { 'home-room': 'house', 'diner-room': 'bowl', 'street-room': 'city', 'park-room': 'bench', 'office-room': 'building', 'shrine-room': 'torii', 'hall-room': 'scroll', 'clinic-room': 'pill', 'pharmacy-room': 'pill', 'post-room': 'letter', 'koban-room': 'lamp', 'copier-room': 'copier', 'konbini-in': 'rice', 'konbini-till': 'bag', 'supa-in': 'apple', 'supa-till': 'bag', 'station-till': 'ticket', 'station-gate': 'gate', 'station-platform': 'train', 'train-in': 'car' };
 const MORE = ['star', 'flower', 'heart', 'leaf', 'tick', 'moon', 'bubble=！', 'note', 'flag', 'mike:joy'];
 // Two pictures for something: chosen by hand, then by its words, then by the room it happens in.
