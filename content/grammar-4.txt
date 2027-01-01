@@ -132,9 +132,9 @@ Words like 今日, 昨日 and 来週 change depending on when you say them, so t
 - 私[わたし] は {毎朝[まいあさ]} 牛乳[ぎゅうにゅう] を 飲[の]みます 。|I drink milk every morning.|毎朝[まいあさ] に,毎朝[まいあさ] を,毎朝[まいあさ] で
 - 三月[さんがつ] {三日[みっか] に} 友達[ともだち] と 会[あ]いました 。|I saw a friend on the third of March.|三日[みっか] を,三日[みっか] で,三日[みっか] へ
 @ どうして〜から|Why? Because…
-どうして is the everyday "why". なぜ is more formal and なんで is casual. To answer, you can just give the reason and put から on the end.
+どうして is the everyday "why". なぜ is more formal and なんで is casual. どうして usually goes with んです: どうして行かないんですか. Asking どうして行きませんか sounds like a question on a test. To answer, you can just give the reason and put から on the end.
 - {どうして} 泣[な]いて いる の 。|Why are you crying?|どれ,だれ,いくら
-- 「 なぜ 食[た]べません か 。 」 「 お腹[なか] が 痛[いた]い です {から} 。 」|"Why aren't you eating?" "Because I've got a stomach ache."|まで,を,より
+- 「 どうして 食[た]べない んです か 。 」 「 お腹[なか] が 痛[いた]い です {から} 。 」|"Why aren't you eating?" "Because I've got a stomach ache."|まで,を,より
 # N4
 @ てある|Has been done (and left that way)
 Someone did this on purpose, and you can still see the result. 窓が開いている just means "the window's open". 窓が開けてある means someone opened it for a reason. The thing usually takes が, even though the verb is one that normally takes を.

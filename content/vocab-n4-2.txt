@@ -196,7 +196,7 @@
 家事|かじ|n|housework
 ごみ|ごみ|n|rubbish
 ごみ箱|ごみばこ|n|rubbish bin
-袋|ふくろ|n|carrier bag
+袋|ふくろ|n|bag (paper, plastic)
 糸|いと|n|thread
 おもちゃ|おもちゃ|n|toy
 人形|にんぎょう|n|doll
