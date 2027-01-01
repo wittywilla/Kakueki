@@ -5,7 +5,7 @@ const { content, S } = await import('./lesson-kit.js'), El = Object.getPrototype
 // Whatever is given to innerHTML is kept, so drawings that are only made inside a screen are read as well.
 Object.defineProperty(El, 'innerHTML', { set(v) { this.html = v; put.push(v); }, get() { return this.html || ''; } });
 const plain = document.createElement; document.createElement = t => { const e = plain(t); e.style.setProperty = () => {}; return e; };
-Object.assign(El, { querySelector() { return { innerHTML: this.html.replace(/^<svg[^>]*>|<\/svg>$/g, '') }; }, removeEventListener() {}, classList: { toggle() {}, add() {}, remove() {} } }); document.body ??= document.createElement('body'); document.querySelectorAll ??= () => [];
+Object.assign(El, { querySelector() { return { innerHTML: this.html.replace(/^<svg[^>]*>|<\/svg>$/g, '') }; }, querySelectorAll() { return []; }, removeEventListener() {}, classList: { toggle() {}, add() {}, remove() {} } }); document.body ??= document.createElement('body'); document.querySelectorAll ??= () => [];
 
 const NUM = /[\s,]*([+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?)/iy, FLAG = /[\s,]*([01])/y, TAKES = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, T: 2, A: 7, Z: 0 };
 // What's wrong with a path, or null. The same grammar a browser uses: a letter, then whole sets of numbers for it.
