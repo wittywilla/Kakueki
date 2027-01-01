@@ -26,3 +26,4 @@ test('mistakes in a file are explained with a line number', () => {
   const head = '@ w-x | N5 | Food | News | 猫[ねこ] | The cat | street-room | ハナ\n', rest = '猫[ねこ] です 。|A cat.\n?1 Q | a | b | c\n* 猫[ねこ] は ？|Cats?\n+ はい 。|Yes.\n+ いいえ 。|No.\n', bad = (t, re) => assert.throws(() => parseNews(t, { people, file: 'news-n5.txt' }), re);
   assert.equal(parseNews(head + rest, { people }).length, 1); bad(head.replace('Food', 'Sport') + rest, /line 1: there is no topic "Sport"/); bad(head + rest.replace('猫[ねこ] です', '猫 です'), /line 2: every kanji needs its reading/); bad(head + rest.replace('?1', '?9'), /there is no sentence 9/); bad(head + rest.replace('?1', '?'), /starts with the number/); bad(head + rest.split('*')[0], /needs a topic/);
 });
+test('N1 has several articles on every topic', () => { for (const t of new Set(news.map(n => n.topic))) assert.ok(news.filter(n => n.level === 'N1' && n.topic === t).length >= 5, t); });

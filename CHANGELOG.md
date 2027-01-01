@@ -48,7 +48,8 @@ The first version for people to try.
 - Gentle sounds as you set off, pass the halfway stop and arrive, and a little tune that builds when you get several right in a row. Misses have soft, friendly sounds.
 - 206 conversations you take part in, from saying hello to N1 negotiations.
 - Ekimae Radio, 36 programmes to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
-- 31 new manga, 71 in all.
+- 110 new manga, 150 in all and 30 at every level, with every character redrawn.
+- 33 more N1 newspaper articles, with five or more on every topic.
 - The cat train's journey: the map opens on a platform with Mike and the train, every line has its own countryside, and the sky follows the time of day. Each lesson is a ride, with friends boarding as you go, and ends with the train pulling in.
 - A fresh look for the map, stops, Progress and the end of each lesson, and a welcome that has you reading your first Japanese word within seconds.
 - On super-ultrawide (32:9) screens, the app sits between Mike's platform and a picnic under the blossom.
