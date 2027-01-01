@@ -22,6 +22,7 @@ import { finishRestore } from './backups.js';
 import { keepLog } from './log.js';
 import { allowed } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
+import { createLoading } from './loading.js';
 import { carry } from './carrier.js';
 import { grade, strip } from './exam.js';
 import { MANGA } from '../client/manga-data.js';
@@ -35,6 +36,8 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; ch
 const CSP = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'";
 class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
+// The endings a quest or a manga can have. Anything that's only listened to or read has one: done.
+const ENDINGS = new Map([...MANGA.map(m => [m.id, m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 }]), ...QUESTS.map(q => [q.id, q.endings])]), endingsOf = (id, said) => ENDINGS.get(id) || (said.has(id) ? { done: 1 } : null);
 const LISTENING = JSON.parse(readFileSync(join(ROOT, 'server/listening.json'), 'utf8'));
 const EXTRAS = JSON.parse(readFileSync(join(ROOT, 'server/extras.json'), 'utf8'));
 const VOICE_FILE = (f => existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null)(join(ROOT, 'server/voice-file.json'));
@@ -79,7 +82,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   // Points come from work done, right or wrong, so they are worked out from history and can never be lost.
   function wallet(u) {
     const n = s => sql(s).get(u).n || 0, rows = sql('SELECT key, amount FROM wallet WHERE user=? ORDER BY key').all(u);
-    const earned = n('SELECT count(*) n FROM reviews WHERE user=?') * EARN.answer + n('SELECT count(*) n FROM journeys WHERE user=?') * EARN.journey + n('SELECT count(*) n FROM exams WHERE user=?') * EARN.exam;
+    const earned = n('SELECT count(*) n FROM reviews WHERE user=?') * EARN.answer + (n('SELECT count(*) n FROM journeys WHERE user=?') - loading.stories(u)) * EARN.journey + n('SELECT count(*) n FROM exams WHERE user=?') * EARN.exam;
     return { points: earned + rows.reduce((a, r) => a + r.amount, 0), owned: rows.filter(r => /^(buy|gift):/.test(r.key)).map(r => r.key.split(':')[1]), goals: rows.filter(r => r.key.startsWith('goal:')).map(r => r.key.slice(5)), taps: rows.filter(r => r.key.startsWith('tap:')).map(r => r.key.slice(4)) };
   }
   const goodDay = day => /^\d{4}-\d\d-\d\d$/.test(day) && Math.abs(Date.parse(day + 'T12:00:00Z') - Date.now()) < 1.6 * DAY;
@@ -113,9 +116,12 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const original = () => { if (!mayKeep() || lessons.dir() === contentDir) return null; if (other?.etag !== content.etag) { let c = null; try { c = loadContent(dataDir, lessons.original()); if (problems(c, readMoves(lessons.original())).length) c = null; } catch {} other = { etag: content.etag, c, gz: c && gzipSync(c.json) }; } return other.c; };
   const courseOf = user => (user.settings.includes('"lessons":"original"') && original()) || content, either = (user, id) => content.byId.get(id) || courseOf(user).byId.get(id), story = (user, id) => [content, courseOf(user)].some(c => c.journeys.some(j => j.id === id));
   const summary = () => { if (told?.etag !== content.etag) { const plain = lessons && lessons.dir() !== contentDir ? loadContent(dataDir, contentDir) : content; told = { etag: content.etag, d: differs(plain, content) }; } return told.d; };
-  const exported = user => ({ app: 'Kakueki', format: 1, version: VERSION, exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), wallet: sql('SELECT key,amount,ts FROM wallet WHERE user=?').all(user.id) });
-  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, signIn });
-  const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
+  const exported = user => { const brought = loading.marks(user.id); return { app: 'Kakueki', format: 1, version: VERSION, exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), wallet: sql('SELECT key,amount,ts FROM wallet WHERE user=?').all(user.id), ...(brought.length && { brought }) }; };
+  // What a progress file may bring in: only what's in this person's course, each thing by its id.
+  const courseFor = user => { const c = courseOf(user), said = new Set(spokenIds(c)); return { stops: c.stations, kind: id => c.byId.get(id)?.kind, story: id => c.journeys.some(j => j.id === id), ending: (id, end) => Object.hasOwn(endingsOf(id, said) || {}, end) }; };
+  const loading = createLoading({ sql, tx, Fail, moves: () => moves, courseFor });
+  const joining = createJoin({ loading, db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, signIn });
+  const scenesOf = id => { const o = Object.create(null); for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const routes = {
     'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...joining.status(), ...(process.env.KAKUEKI_DESKTOP === '1' && { desktop: true }), ...(user && { version: VERSION }) }),
     'POST /api/signup': async ({ body, res }) => {
@@ -173,16 +179,16 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       const now = Date.now(), int = (v, max) => Number.isInteger(v) && v >= 0 && v <= max;
       tx(() => {
         for (const r of (Array.isArray(body.rows) ? body.rows : []).slice(0, 5000)) if (r && ['kana', 'kanji'].includes(either(user, r.item)?.kind) && int(r.stage, 3) && int(r.clean, 99) && int(r.tries, 1e6) && Number.isFinite(r.ts))
-          sql('INSERT INTO writing VALUES(?,?,?,?,?,?) ON CONFLICT DO UPDATE SET stage=excluded.stage, clean=excluded.clean, tries=excluded.tries, ts=excluded.ts WHERE excluded.ts>=writing.ts').run(user.id, r.item, r.stage, r.clean, r.tries, Math.min(now, Math.round(r.ts)));
+          sql('INSERT INTO writing VALUES(?,?,?,?,?,?) ON CONFLICT DO UPDATE SET stage=excluded.stage, clean=excluded.clean, tries=excluded.tries, ts=excluded.ts WHERE excluded.ts>=writing.ts').run(user.id, r.item, r.stage, r.clean, r.tries, Math.min(now, Math.round(r.ts))), loading.done(user.id, 'w:' + r.item);
         if (body.rows?.length && goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }
       });
       return { wallet: wallet(user.id) };
     },
     'POST /api/scenes': ({ user, body }) => {
-      const q = QUESTS.find(x => x.id === body.id) || ((spokenIds(content).includes(body.id) || spokenIds(courseOf(user)).includes(body.id)) && { id: body.id, endings: { done: 1 } }) || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
+      const q = { id: body.id, endings: endingsOf(body.id, new Set([...spokenIds(content), ...spokenIds(courseOf(user))])) }; if (!q.endings || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
       tx(() => {
         sql('INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last').run(user.id, q.id, body.ending, Date.now());
-        credit(user.id, `scene:${q.id}:${body.ending}`, EARN.ending); if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }
+        loading.done(user.id, `s:${q.id}:${body.ending}`); credit(user.id, `scene:${q.id}:${body.ending}`, EARN.ending); if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }
       });
       return { scenes: scenesOf(user.id), wallet: wallet(user.id) };
     },
@@ -197,7 +203,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     'POST /api/journeys': ({ user, body }) => {
       if (!story(user, body.id)) throw new Fail(404, 'No such story.');
       const best = Math.max(0, Math.min(99, body.score | 0)), total = Math.max(0, Math.min(99, body.total | 0));
-      sql('INSERT INTO journeys VALUES(?,?,?,?,1,?) ON CONFLICT DO UPDATE SET total=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.total ELSE journeys.total END, best=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.best ELSE journeys.best END, times=times+1, last=excluded.last').run(user.id, body.id, best, total, Date.now());
+      sql('INSERT INTO journeys VALUES(?,?,?,?,1,?) ON CONFLICT DO UPDATE SET total=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.total ELSE journeys.total END, best=CASE WHEN excluded.best*max(journeys.total,1)>=journeys.best*max(excluded.total,1) THEN excluded.best ELSE journeys.best END, times=times+1, last=excluded.last').run(user.id, body.id, best, total, Date.now()); loading.done(user.id, 'j:' + body.id);
       return { ok: true };
     },
     'POST /api/report': ({ user, body }) => { if (!admin) throw new Fail(404, 'Not found.'); return admin.addReport({ user, body }); },
@@ -217,6 +223,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     'GET /api/export': ({ user, res }) => { res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"'); return exported(user); },
     ...joining.routes,
+    ...loading.routes,
     ...(process.env.KAKUEKI_DESKTOP === '1' && admin && { 'POST /api/carry': ({ user, body }) => { if (!admin.isOwner(user)) throw new Fail(403, 'Only the owner can do that.'); return carry(body); } }),
   };
   const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/salt', 'POST /api/recover', 'POST /api/login', 'POST /api/logout', 'POST /api/join/arrive']);
@@ -262,7 +269,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
           return res.writeHead(200, { 'Content-Type': 'application/json' }).end(JSON.stringify({ heard }));
         }
         const token = tokenOf(req), fn = routes[key] || admin?.handler(key, user, token && digest(token)); if (!fn) throw new Fail(404, 'Not found.');
-        const body = req.method === 'POST' ? await readBody(req, user && /^POST \/api\/(join|carry)$/.test(key) ? BIGGEST * 1.25 : 2e6) : {};
+        const body = req.method === 'POST' ? await readBody(req, user && /^POST \/api\/(join|carry|load)$/.test(key) ? BIGGEST * 1.25 : 2e6) : {};
         const result = await fn({ req, res, url, user, body, token: token && digest(token) }); if (res.headersSent) return; const out = JSON.stringify(result);
         return res.writeHead(200, { 'Content-Type': 'application/json' }).end(out);
       }

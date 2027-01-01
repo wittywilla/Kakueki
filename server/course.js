@@ -78,6 +78,11 @@ export function applyMoves(db, moves, dataDir) {
   if (dataDir && dataDir !== ':memory:') { const d = join(dataDir, 'backups'); mkdirSync(d, { recursive: true }); db.prepare('VACUUM INTO ?').run(join(d, `before-course-change-${Date.now()}.db`)); }
   db.exec('BEGIN IMMEDIATE');
   try {
+    // What came from a progress file is still known to have come from one under its new name.
+    for (const [a, b] of live) {
+      if (/^j:/.test(a)) db.prepare("DELETE FROM brought WHERE mark=?1 AND EXISTS(SELECT 1 FROM journeys j WHERE j.user=brought.user AND j.id=?2)").run(a, b.slice(2));
+      const [x, y] = /^s:/.test(a) ? [a + ':', b + ':'] : /^j:/.test(a) ? [a, b] : ['w:' + a, 'w:' + b]; db.prepare(`UPDATE OR REPLACE brought SET mark=?2||substr(mark,length(?1)+1) WHERE ${/^s:/.test(a) ? 'substr(mark,1,length(?1))' : 'mark'}=?1`).run(x, y);
+    }
     for (const [t, col, a, b] of jobs) {
       if (t === 'cards') db.prepare('DELETE FROM cards WHERE item=?1 AND EXISTS(SELECT 1 FROM cards o WHERE o.user=cards.user AND o.skill=cards.skill AND o.item=?2 AND o.s>cards.s)').run(b, a);
       if (t === 'writing') db.prepare('DELETE FROM writing WHERE item=?1 AND EXISTS(SELECT 1 FROM writing o WHERE o.user=writing.user AND o.item=?2 AND o.stage>writing.stage)').run(b, a);

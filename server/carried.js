@@ -18,16 +18,20 @@ export const FIELDS = { cards: 'item skill s d last due reps lapses rating', rev
 export const ID = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, writing: r => r.item, wallet: r => r.key, exams: r => r.id };
 // More than anyone could need, and little enough that a made-up file can't fill a server.
 export const MOST = { cards: 60000, reviews: 500000, journeys: 5000, scenes: 5000, writing: 20000, wallet: 40000, exams: 5000 };
+// Things that came from a progress file (progress-file.js) and haven't been done here yet. They give no points and no stamps, wherever they're taken next.
+export const markOf = { writing: w => 'w:' + w.item, journeys: j => 'j:' + j.id, scenes: s => 's:' + s.id + ':' + s.ending };
+const MARKED = Object.keys(markOf), readMarks = list => list === undefined || (Array.isArray(list) && list.length <= 30000 && list.every(m => str(m, 410) && /^[wjs]:./.test(m)));
 const dayOf = ts => { const d = new Date(ts); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
 
 export function readBackup(text, fail) {
   const broken = () => fail('This file is damaged, so nothing has changed. Try another copy of it.', 'damaged'), other = () => fail('This isn\'t a file from Export my data, so nothing has changed.', 'other');
-  let f; try { f = JSON.parse(text); } catch { throw /^\s*\{\s*"(app|exported)"/.test(text) ? broken() : other(); }
+  let f = text; if (!thing(text)) try { f = JSON.parse(text); } catch { throw /^\s*\{\s*"(app|exported)"/.test(text) ? broken() : other(); }
   if (!thing(f) || !['cards', 'reviews', 'settings'].every(k => Object.hasOwn(f, k))) throw other();
   if (f.format !== undefined && f.format !== FORMAT) throw int(f.format) && f.format > FORMAT ? fail('This file is from a newer version of Kakueki. Update the app, then try again.', 'newer') : broken();
   const own = f.app !== undefined; // a server's file has no wallet: its points are worked out again from what was studied
   if (!thing(f.settings) || !thing(f.scenes) || (own && !Array.isArray(f.wallet)) || !['cards', 'reviews', 'journeys', 'exams', 'writing'].every(k => Array.isArray(f[k]) && f[k].every(thing))) throw broken();
   let exams; try { exams = f.exams.map((e, i) => ({ ...e, id: i + 1, result: JSON.parse(e.result) })); } catch { throw broken(); }
+  if (!readMarks(f.brought)) throw broken();
   const scenes = []; for (const [id, ends] of Object.entries(f.scenes)) { if (!thing(ends)) throw broken(); for (const [ending, times] of Object.entries(ends)) scenes.push({ id, ending, times, last: 0 }); }
   const raw = { cards: f.cards, reviews: f.reviews, journeys: f.journeys, scenes, writing: f.writing, exams, wallet: own ? f.wallet : [] }, rows = {};
   for (const [n, list] of Object.entries(raw)) {
@@ -36,7 +40,7 @@ export function readBackup(text, fail) {
     rows[n] = list.map(r => Object.fromEntries(FIELDS[n].split(' ').map(k => [k, r[k]])));
   }
   const days = new Map(); if (!own) for (const r of rows.reviews) { const d = dayOf(r.ts); days.set(d, (days.get(d) || 0) + 1); }
-  return { rows, settings: f.settings, exported: typeof f.exported === 'string' ? f.exported : null, wallet: own, days: [...days.keys()], goals: [...days].filter(([, n]) => n >= GOAL).map(([d]) => d) };
+  return { rows, brought: f.brought || [], settings: f.settings, exported: typeof f.exported === 'string' ? f.exported : null, wallet: own, days: [...days.keys()], goals: [...days].filter(([, n]) => n >= GOAL).map(([d]) => d) };
 }
 
 // ---- combining ----
@@ -57,7 +61,8 @@ function worth(key, amount) {
   if (kind === 'streak') return MILESTONES.find(m => String(m.days) === a)?.points ?? 0; const thing = SHOP.find(x => x.id === a); return thing ? -(thing.price || 0) : Math.min(0, amount);
 }
 const realDay = (key, now) => { const d = key.slice(key.indexOf(':') + 1), t = Date.parse(d + 'T12:00:00Z'); return /^\d{4}-\d\d-\d\d$/.test(d) && new Date(t || 0).toISOString().slice(0, 10) === d && t < now + 1.6 * 86400000; };
-export const pointsOf = rows => rows.reviews.length * EARN.answer + rows.journeys.length * EARN.journey + rows.exams.length * EARN.exam + rows.wallet.reduce((n, w) => n + w.amount, 0);
+const unearned = ({ journeys, brought = [] }) => { const b = new Set(brought); return b.size && journeys.filter(j => b.has(markOf.journeys(j))).length; };
+export const pointsOf = rows => rows.reviews.length * EARN.answer + (rows.journeys.length - unearned(rows)) * EARN.journey + rows.exams.length * EARN.exam + rows.wallet.reduce((n, w) => n + w.amount, 0);
 
 // mine: what's here. theirs: what readBackup made of the file. moves: this course's renames. Gives back everything there should be afterwards, and changes nothing itself.
 export function combine(mine, theirs, { moves = new Map(), now = Date.now() } = {}) {
@@ -66,6 +71,9 @@ export function combine(mine, theirs, { moves = new Map(), now = Date.now() } = 
   came.journeys = theirs.rows.journeys.map(j => ({ ...j, id: to('j:' + j.id).slice(2), last: past(j.last) })); came.scenes = theirs.rows.scenes.map(s => ({ ...s, id: to('s:' + s.id).slice(2), last: past(s.last) })); came.exams = theirs.rows.exams.map(e => ({ ...e, ts: past(e.ts) }));
   for (const [n, rows] of Object.entries(came)) { const all = new Map(mine[n].map(r => [keyOf(n, r), r])); for (const r of rows) { const k = keyOf(n, r), had = all.get(k); all.set(k, had ? join(n, had, r) : r); } out[n] = [...all.values()]; }
   if (out.exams.length > mine.exams.length) { let id = mine.exams.reduce((n, e) => Math.max(n, e.id), 0); const old = new Set(mine.exams); out.exams = out.exams.map(e => (old.has(e) ? e : { ...e, id: ++id })); }
+  // Something done on either side counts as done. For writing it's the row that stays that says where it came from.
+  const here = new Set(mine.brought), there = new Set(theirs.brought); out.brought = [];
+  for (const n of MARKED) { const m = new Map(mine[n].map(r => [markOf[n](r), r])), t = new Map(came[n].map((r, i) => [markOf[n](r), there.has(markOf[n](theirs.rows[n][i]))])); for (const r of out[n]) { const k = markOf[n](r), a = m.has(k) ? here.has(k) : null, b = t.get(k) ?? null; if (a === null ? b : b === null ? a : n === 'writing' ? (r === m.get(k) ? a : b) : a && b) out.brought.push(k); } }
   const purse = new Map(mine.wallet.map(w => [w.key, w])), put = (key, amount, ts) => { if (!purse.has(key)) purse.set(key, { key, amount, ts: past(ts) }); }, bought = [];
   if (theirs.wallet) for (const w of theirs.rows.wallet) if (w.key.startsWith('buy:')) bought.push(w); else if (!/^(tap|goal):/.test(w.key) || realDay(w.key, now)) put(w.key, worth(w.key, w.amount), w.ts);
   if (!theirs.wallet) { for (const d of theirs.days) put('tap:' + d, EARN.tap, now); for (const d of theirs.goals) put('goal:' + d, GOAL_POINTS, now); for (const s of came.scenes) put(`scene:${s.id}:${s.ending}`, EARN.ending, now); }
@@ -74,7 +82,7 @@ export function combine(mine, theirs, { moves = new Map(), now = Date.now() } = 
   out.wallet = [...purse.values()]; let left = pointsOf(out); for (const w of bought.sort((a, b) => a.ts - b.ts || (a.key < b.key ? -1 : 1))) if (!purse.has(w.key)) { const cost = Math.min(-worth(w.key, w.amount), Math.max(0, left)); left -= cost; put(w.key, cost ? -cost : 0, w.ts); }
   out.wallet = [...purse.values()]; return out;
 }
-export const nothing = () => ({ cards: [], reviews: [], journeys: [], scenes: [], writing: [], wallet: [], exams: [] });
+export const nothing = () => ({ cards: [], reviews: [], journeys: [], scenes: [], writing: [], wallet: [], exams: [], brought: [] });
 // Settings: what's here stays, and the other side fills the gaps. In a replacement it's the other way round. A hat or a card design needs to be owned.
 export function settle(mine, theirs, wallet, replace) {
   const own = new Set(wallet.filter(w => /^(buy|gift):/.test(w.key)).map(w => w.key.split(':')[1])), other = Object.fromEntries(allowed(theirs)), worn = {}; delete other.course; delete other.courseAsked; delete other.lessons;
