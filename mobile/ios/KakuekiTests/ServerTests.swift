@@ -2,7 +2,11 @@ import Foundation
 import Testing
 import UIKit
 import WebKit
+#if FULL
 @testable import Kakueki
+#else
+@testable import KakuekiLite
+#endif
 
 /// The same table the page and the Android app are tested against.
 private struct Addresses: Decodable {

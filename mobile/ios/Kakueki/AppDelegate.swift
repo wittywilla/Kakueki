@@ -22,7 +22,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 }
 
-/// Shows the server, or the screen for choosing one.
+/// Shows the course inside the app, the server, or the screen for choosing one.
 final class RootViewController: UIViewController {
     private var current: UIViewController?
     private let choosing: Bool
@@ -35,11 +35,11 @@ final class RootViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = UIColor(named: "Night")
-        if let server = Saved.server, !choosing { open(server) } else { chooseServer() }
+        if choosing { chooseServer() } else if let server = Saved.server { open(server) } else if Edition.full { open(.inside) } else { chooseServer() }
     }
 
     func open(_ server: Server) {
-        Saved.server = server
+        Saved.server = server.isInside ? nil : server
         show(StationViewController(server: server))
     }
 

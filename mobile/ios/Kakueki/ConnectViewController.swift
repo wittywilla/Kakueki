@@ -35,18 +35,24 @@ final class ConnectViewController: UIViewController, WKNavigationDelegate, WKScr
         action.request.url?.isFileURL == true ? .allow : .cancel
     }
 
+    static func start(_ server: Server?, _ why: String?, camera: Bool) -> [String: Any] {
+        ["server": server?.url.absoluteString ?? "", "why": why ?? "", "camera": camera, "edition": Edition.name].merging(Edition.full ? ["inside": true] : [:]) { $1 }
+    }
+
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) async -> (Any?, String?) {
         guard let ask = message.body as? [String: Any], let what = ask["what"] as? String else { return (nil, "unclear") }
         let address = ask["url"] as? String ?? ""
         switch what {
         case "start":
-            return (["server": server?.url.absoluteString ?? "", "why": why ?? "", "camera": AVCaptureDevice.default(for: .video) != nil] as [String: Any], nil)
+            return (Self.start(server, why, camera: AVCaptureDevice.default(for: .video) != nil), nil)
         case "check":
             // Only iOS's own rule for local addresses applies to plain http, so a name such as "my-nas" and numbers work, and public names don't.
             guard let server = Server(address) else { return (["failed": "insecure"], nil) }
             return (await Checker.check(server), nil)
         case "open":
             if let server = address == Server.demo.url.absoluteString ? .demo : Server(address) { root?.open(server) }
+        case "inside":
+            if Edition.full { root?.open(.inside) }
         case "demo":
             root?.open(.demo)
         case "browse":

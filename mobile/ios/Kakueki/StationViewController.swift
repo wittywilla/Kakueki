@@ -1,14 +1,14 @@
 import UIKit
 import WebKit
 
-/// Kakueki itself, from the person's own server. This page can't ask the app for anything except to change server.
-final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate {
+/// Kakueki itself, from inside the app or from the person's own server. A server's page can't ask the app for anything except to change server. The one inside can also save a file.
+final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler {
     private let server: Server
     private var web: WKWebView!, colour: NSKeyValueObservation?
     private let train = UIImageView(image: UIImage(named: "Train")), spinner = UIActivityIndicatorView(style: .medium)
     private lazy var kept = KeptPages(server: server)
     private var offline = false, files: [ObjectIdentifier: URL] = [:]
-    static let version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0"
+    static let saver = "kakuekiFiles", version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0"
 
     init(server: Server) { self.server = server; super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("not used") }
@@ -24,12 +24,17 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         super.viewDidLoad()
         let settings = WKWebViewConfiguration()
         // client/stores.js reads the store, and client/app.js the last part.
-        settings.applicationNameForUserAgent = "Mobile/15E148 KakuekiApp/\(Self.version) (apple) KakuekiClient/1"
+        settings.applicationNameForUserAgent = "Mobile/15E148 KakuekiApp/\(Self.version) (apple) Kakueki\(server.isInside ? "Inside" : "Client")/1"
         settings.allowsInlineMediaPlayback = true
         settings.mediaTypesRequiringUserActionForPlayback = []
-        settings.setURLSchemeHandler(kept, forURLScheme: KeptPages.scheme)
+        if server.isInside {
+            settings.setURLSchemeHandler(InsidePages(), forURLScheme: InsidePages.scheme)
+            settings.userContentController.add(WeakHandler(self), contentWorld: .page, name: Self.saver)
+        } else {
+            settings.setURLSchemeHandler(kept, forURLScheme: KeptPages.scheme)
+        }
         #if DEBUG
-        // For testing without a sound: defaults write app.kakueki.client quiet -bool YES
+        // For testing without a sound: defaults write app.kakueki quiet -bool YES
         if UserDefaults.standard.bool(forKey: "quiet") {
             settings.userContentController.addUserScript(WKUserScript(source: "localStorage.setItem('kk-mute', '1')", injectionTime: .atDocumentStart, forMainFrameOnly: false))
         }
@@ -108,7 +113,7 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         train.removeFromSuperview()
         spinner.removeFromSuperview()
         web.isOpaque = true
-        if !offline, !server.isDemo { Task { await kept.refresh() } }
+        if !offline, !server.isDemo, !server.isInside { Task { await kept.refresh() } }
     }
 
     // MARK: When the server can't be reached
@@ -124,7 +129,7 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     private func unreachable(_ why: String) {
         // Studying goes on from the copy, unless it's the connection itself that can't be trusted.
-        if !offline, ["offline", "notfound", "refused", "timeout", "asleep"].contains(why), let page = kept.page() {
+        if !offline, !server.isInside, ["offline", "notfound", "refused", "timeout", "asleep"].contains(why), let page = kept.page() {
             offline = true
             web.loadSimulatedRequest(URLRequest(url: server.url), responseHTML: page)
         } else {
@@ -155,19 +160,37 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     // MARK: Files, such as "Export my data" and backups
 
+    // From the page inside the app: { name, text }.
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) {
+        let from = message.frameInfo.securityOrigin
+        guard server.isInside, message.frameInfo.isMainFrame, server.owns(scheme: from.protocol, host: from.host, port: from.port),
+              let ask = message.body as? [String: Any], let name = ask["name"] as? String, let text = ask["text"] as? String else { return }
+        let file = Self.place(name)
+        do { try text.write(to: file, atomically: true, encoding: .utf8); share(file) } catch { sorry("That didn't save", "Check that this device has some free space and try again.") }
+    }
+
+    /// A new folder for one file. The name can't lead anywhere else.
+    static func place(_ name: String) -> URL {
+        let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
+        let clean = String((name.split(whereSeparator: { "/\\:\0".contains($0) }).last ?? "").drop { $0 == "." }.suffix(80))
+        return folder.appending(path: clean.isEmpty ? "Kakueki" : clean, directoryHint: .notDirectory)
+    }
+
     func webView(_ webView: WKWebView, navigationAction: WKNavigationAction, didBecome download: WKDownload) { download.delegate = self }
     func webView(_ webView: WKWebView, navigationResponse: WKNavigationResponse, didBecome download: WKDownload) { download.delegate = self }
 
     func download(_ download: WKDownload, decideDestinationUsing response: URLResponse, suggestedFilename: String) async -> URL? {
-        let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString)
-        try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
-        let file = folder.appending(path: URL(filePath: suggestedFilename).lastPathComponent)
+        let file = Self.place(suggestedFilename)
         files[ObjectIdentifier(download)] = file
         return file
     }
 
     func downloadDidFinish(_ download: WKDownload) {
-        guard let file = files.removeValue(forKey: ObjectIdentifier(download)) else { return }
+        if let file = files.removeValue(forKey: ObjectIdentifier(download)) { share(file) }
+    }
+
+    private func share(_ file: URL) {
         let share = UIActivityViewController(activityItems: [file], applicationActivities: nil)
         share.completionWithItemsHandler = { _, _, _, _ in try? FileManager.default.removeItem(at: file.deletingLastPathComponent()) }
         share.popoverPresentationController?.sourceView = view
@@ -178,8 +201,19 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     func download(_ download: WKDownload, didFailWithError error: Error, resumeData: Data?) {
         files[ObjectIdentifier(download)] = nil
-        let box = UIAlertController(title: "That didn't download", message: "Check your connection to the server and try again.", preferredStyle: .alert)
+        sorry("That didn't download", "Check your connection to the server and try again.")
+    }
+
+    private func sorry(_ title: String, _ message: String) {
+        let box = UIAlertController(title: title, message: message, preferredStyle: .alert)
         box.addAction(UIAlertAction(title: "OK", style: .default))
         present(box, animated: true)
     }
+}
+
+/// WebKit holds on to its message handlers, so this one doesn't hold on to us.
+private final class WeakHandler: NSObject, WKScriptMessageHandler {
+    weak var target: StationViewController?
+    init(_ target: StationViewController) { self.target = target }
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) { target?.userContentController(controller, didReceive: message) }
 }
