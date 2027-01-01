@@ -32,3 +32,5 @@
 /* Mike is there for every answer. Where it's tight he's smaller, and the words keep clear of him. */
 @media(max-height:620px) and (orientation:portrait){.stage[data-fit="4"]~.foot .peek{top:5px;right:14px;height:36px}.stage[data-fit="4"]~.foot .peek .mike{width:38px!important;height:auto!important}.stage[data-fit="4"]~.foot:is(.ok,.no,.near) .verdict strong{display:block;min-height:31px;padding:4px 46px 0 0}}
 @media(max-height:480px) and (orientation:landscape){.player>.foot .peek{flex:none}.player>.foot.no .peek{height:40px}.player>.foot.no .peek .mike{width:44px!important;height:auto!important}.player>.foot:is(.no,.near) .verdict strong{font-size:1rem;line-height:1.25}}
+/* After an answer, the story has been read, so the reply gets its room. */
+@media(orientation:portrait){.stage[data-fit="4"]:has(~.foot:is(.ok,.no)) .q>div:has(>.scene-text){display:none}.stage[data-fit="4"]:has(~.foot:is(.ok,.no)) .opts:has(.no) .near{display:none}}
