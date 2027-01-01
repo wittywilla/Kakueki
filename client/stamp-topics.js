@@ -82,7 +82,7 @@ m-n5-yukidaruma | snowman snow
 m-n5-basu | bus bubble=？
 m-n5-robotto | robot heart
 m-n5-tenki | cloud sun
-m-n5-kotatsu | sofa snow
+m-n5-kotatsu | kotatsu snow
 m-n5-denwa | phone bubble=はい
 m-n5-jitensha | bike flower
 m-n5-kazoku | camera granny:joy
@@ -135,7 +135,7 @@ m-n2-kekko | bubble=結構 tea
 m-n2-warikan | coin=1 scissors
 m-n2-hosho | tv scroll
 m-n2-ofisu | robot bubble=空気
-m-n1-kintsugi | cup bolt
+m-n1-kintsugi | teabowl star
 m-n1-zensho | scroll mic
 m-n1-shogi | shogi=王 shogi=歩
 m-n1-yuigon | scroll mike:ok
