@@ -30,6 +30,7 @@ export function createStore(idb = globalThis.indexedDB) {
       const out = await work({
         get settings() { return M.settings; }, get course() { return M.course; }, get count() { return M.count; },
         set: (k, v) => { touch(); M[k] = v; at('about').put(v, k); },
+        kept: async () => await ask(at('about').get('kept')) || [], keep(list) { touch(); at('about').put(list, 'kept'); }, // copies from before something was brought in
         rows: n => [...M.rows[n].values()], get: (n, ...k) => M.rows[n].get(k.join('\n')),
         put(n, row) { touch(); if (n === 'reviews') M.count++; else M.rows[n].set(keyOf(n, row), row); at(n).put(row); }, // for answers, only ever new ones
         drop(n, row) { touch(); M.rows[n].delete(keyOf(n, row)); at(n).delete([KEYS[n]].flat().length > 1 ? KEYS[n].map(k => row[k]) : row[KEYS[n]]); },

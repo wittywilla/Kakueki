@@ -5,11 +5,9 @@ import { grade, strip } from './server/exam.js';
 import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
-import { readBackup, FORMAT } from './backup.js';
+import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT } from './server/carried.js';
 const DAY = 86400000;
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
-const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean' };
-export const allowed = body => Object.entries(body).filter(([k, v]) => Object.hasOwn(KNOWN, k) && KNOWN[k] === typeof v && String(v).length < 200);
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
 export function createStudy({ course, about, file, store }) {
@@ -39,7 +37,11 @@ export function createStudy({ course, about, file, store }) {
   }
   const ready = () => started ??= store.write(async d => { if (!d.settings) d.set('settings', { course: course.version }); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); } }).catch(e => { started = null; throw e; }); let started = null;
 
+  // Everything here, in the shape carried.js combines.
+  const rowsOf = async d => ({ cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), scenes: d.rows('scenes'), writing: d.rows('writing'), wallet: d.rows('wallet'), exams: d.rows('exams') });
   const reads = {
+    async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
+    async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That copy is gone.'); return k.file; },
     async state(d) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
@@ -108,7 +110,19 @@ export function createStudy({ course, about, file, store }) {
       d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); await carry(d); d.set('course', course.etag); return { ok: true };
     },
   };
+  // Bringing progress back from a server. The same rules as the server's own POST /api/join, and a copy of what was here stays too.
+  async function bring(body) {
+    const { id, how } = body, got = readBackup(body.file, m => new Fail(400, m)); if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how)) throw new Fail(400, 'Something was missing from that. Nothing has changed.'); await ready();
+    return store.write(async d => {
+      const kept = await d.kept(); if (kept.some(k => k.id === id)) return { ok: true, mine: sum(await rowsOf(d)), again: true };
+      const was = await rowsOf(d), from = how === 'replace' ? nothing() : was, rows = combine(from, got, { moves });
+      if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); if (how === 'replace') d.clear();
+      for (const [n, list] of Object.entries(rows)) { const had = new Set(from[n]); for (const r of list) if (!had.has(r)) d.put(n, r); }
+      d.set('settings', settle(d.settings, got.settings, rows.wallet, how === 'replace')); return { ok: true, mine: sum(rows) };
+    });
+  }
   const fixed = {
+    'POST join': body => bring(body),
     'GET status': () => ({ user: { name: '', inside: true }, needsSetup: false, signup: false, version: about.version }),
     'GET voices': () => ({ voices: about.voice ? [{ id: 0, name: 'Kakueki\'s own voice', credit: CREDITS, recorded: true }] : [], listen: false }),
     'GET listening': () => ({ ready: about.listening.length > 0, available: about.listening.length > 0, busy: false, bytes: about.listening.reduce((n, f) => n + f.bytes, 0), version: '1', files: about.listening, done: 0, error: null }),
