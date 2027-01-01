@@ -1,0 +1,11 @@
+{
+  "name": "kakueki-mobile",
+  "version": "0.1.0",
+  "private": true,
+  "license": "MPL-2.0",
+  "description": "The iPhone, iPad and Android apps. They connect to a Kakueki server.",
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "art": "node tools/art.mjs"
+  }
+}

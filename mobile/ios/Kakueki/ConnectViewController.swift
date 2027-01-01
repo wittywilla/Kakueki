@@ -1,0 +1,69 @@
+import AVFoundation
+import UIKit
+import WebKit
+
+/// The first screen. It's a page inside the app (mobile/shared), and the only page that can ask the app to do things.
+final class ConnectViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHandlerWithReply {
+    private let server: Server?, why: String?
+    private var web: WKWebView!
+    private let folder = Bundle.main.resourceURL!.appending(path: "shared", directoryHint: .isDirectory)
+
+    init(server: Server?, why: String?) { self.server = server; self.why = why; super.init(nibName: nil, bundle: nil) }
+    required init?(coder: NSCoder) { fatalError("not used") }
+
+    override var preferredStatusBarStyle: UIStatusBarStyle { .lightContent }
+
+    override func loadView() {
+        let settings = WKWebViewConfiguration()
+        settings.websiteDataStore = .nonPersistent()
+        settings.userContentController.addScriptMessageHandler(WeakHandler(self), contentWorld: .page, name: "kakueki")
+        web = WKWebView(frame: .zero, configuration: settings)
+        web.navigationDelegate = self
+        web.isOpaque = false
+        web.backgroundColor = UIColor(named: "Night")
+        web.scrollView.contentInsetAdjustmentBehavior = .never
+        view = web
+    }
+
+    override func viewDidLoad() {
+        super.viewDidLoad()
+        web.loadFileURL(folder.appending(path: "index.html"), allowingReadAccessTo: folder)
+    }
+
+    // Nothing but our own page ever loads here.
+    func webView(_ webView: WKWebView, decidePolicyFor action: WKNavigationAction) async -> WKNavigationActionPolicy {
+        action.request.url?.isFileURL == true ? .allow : .cancel
+    }
+
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) async -> (Any?, String?) {
+        guard let ask = message.body as? [String: Any], let what = ask["what"] as? String else { return (nil, "unclear") }
+        let address = ask["url"] as? String ?? ""
+        switch what {
+        case "start":
+            return (["server": server?.url.absoluteString ?? "", "why": why ?? "", "camera": AVCaptureDevice.default(for: .video) != nil] as [String: Any], nil)
+        case "check":
+            // Only iOS's own rule for local addresses applies to plain http, so a name such as "my-nas" and numbers work, and public names don't.
+            guard let server = Server(address) else { return (["failed": "insecure"], nil) }
+            return (await Checker.check(server), nil)
+        case "open":
+            if let server = address == Server.demo.url.absoluteString ? .demo : Server(address) { root?.open(server) }
+        case "demo":
+            root?.open(.demo)
+        case "browse":
+            if let url = URL(string: address), url.scheme == "https" { await UIApplication.shared.open(url) }
+        case "scan":
+            return (["text": await ScannerViewController.scan(from: self) ?? ""], nil)
+        default: break
+        }
+        return ([String: Any](), nil)
+    }
+}
+
+/// WebKit holds on to its message handlers, so this one doesn't hold on to us.
+private final class WeakHandler: NSObject, WKScriptMessageHandlerWithReply {
+    weak var target: ConnectViewController?
+    init(_ target: ConnectViewController) { self.target = target }
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) async -> (Any?, String?) {
+        await target?.userContentController(controller, didReceive: message) ?? (nil, "gone")
+    }
+}

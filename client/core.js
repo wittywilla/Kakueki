@@ -53,13 +53,19 @@ export async function api(path, body) {
   return data;
 }
 const store = { get: k => { try { return JSON.parse(localStorage.getItem(k)); } catch { return null; } }, set: (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} } };
+// The course is too big for localStorage in Safari, which stops at 5 MB, so it has a database of its own.
+const keep = (mode, ask) => new Promise((yes, no) => {
+  const o = indexedDB.open('kakueki', 1); o.onupgradeneeded = () => o.result.createObjectStore('kept'); o.onerror = () => no(o.error);
+  o.onsuccess = () => { const t = o.result.transaction('kept', mode), r = ask(t.objectStore('kept')), end = f => () => { o.result.close(); f(); }; t.oncomplete = end(() => yes(r.result)); t.onabort = end(() => no(t.error)); };
+});
 export async function loadAll() {
   try {
     const [content, data] = await Promise.all([S.content || api('content'), api('state')]);
-    useContent(content); useState(data); store.set('kk-content', content); store.set('kk-state', data);
+    if (content !== S.content) keep('readwrite', s => s.put(content, 'content')).then(() => localStorage.removeItem('kk-content')).catch(() => {});
+    useContent(content); useState(data); store.set('kk-state', data);
   } catch (e) {
     if (e.status) throw e;
-    const c = store.get('kk-content'), d = store.get('kk-state'); if (!c || !d) throw e;
+    const c = await keep('readonly', s => s.get('content')).catch(() => null) || store.get('kk-content'), d = store.get('kk-state'); if (!c || !d) throw e;
     useContent(c); useState(d); toast('You\'re offline. We\'ll save your answers once you\'re back.');
   }
 }
