@@ -64,18 +64,22 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 
 **Most people don't need a server.** Every app called **Kakueki** has everything inside. Get the one for your device from the [releases page](https://github.com/wittywilla/Kakueki/releases), open it and start.
 
-| | Needs a server? | Works offline? | Good for |
-|---|---|---|---|
-| **[Kakueki for Mac, Windows and Linux](docs/DESKTOP.md)** | No | Yes | Studying on a computer |
-| **[Kakueki for iPhone, iPad and Android](docs/MOBILE.md)** | No | Yes | Studying on a phone or tablet |
-| **[Kakueki Lite for iPhone, iPad and Android](docs/MOBILE.md)** | **Yes** | After you've connected once. On Android, the server needs https | People who have a server, and want a small app for it |
-| **[Your browser](docs/INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | After you've connected once, if the server has https | Any device that can reach a server, with nothing to download |
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
+
+| | Needs a server? | Can connect to one? | Works offline? | Good for |
+|---|---|---|---|---|
+| **[Kakueki for computers](docs/DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
+| **[Kakueki for phones and tablets](docs/MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki Lite](docs/MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Your browser](docs/INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
+
+To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
 
 The phone and tablet apps are early tests. Android has a download. For iPhone and iPad, you build the app yourself on a Mac for now.
 
 ### When a server helps
 
-Run one if you want to edit the lessons, share Kakueki with family, or see the same progress on all your devices. Every app can connect to it. To set one up:
+Run one if you want to edit the lessons, share Kakueki with family, or see the same progress on all your devices. Then connect to it from [Kakueki on a computer](docs/DESKTOP.md#5-connect-to-a-kakueki-server), from [Kakueki or Kakueki Lite on a phone or tablet](docs/MOBILE.md#connect-to-a-server), or from a browser. To set one up:
 
 1. Install [Node.js](https://nodejs.org/en/download) 22.13 or later. Pick the version marked LTS.
 2. Download Kakueki from the [releases page](https://github.com/wittywilla/Kakueki/releases) and unzip it.

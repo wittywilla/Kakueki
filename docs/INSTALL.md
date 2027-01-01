@@ -4,12 +4,16 @@
 
 **Probably not.** Every app called **Kakueki** has everything inside. Get it from the [releases page](https://github.com/wittywilla/Kakueki/releases), and you don't need the rest of this page.
 
-| | Needs a server? | Works offline? | Good for |
-|---|---|---|---|
-| **[Kakueki for Mac, Windows and Linux](DESKTOP.md)** | No | Yes | Studying on a computer |
-| **[Kakueki for iPhone, iPad and Android](MOBILE.md)** | No | Yes | Studying on a phone or tablet |
-| **[Kakueki Lite for iPhone, iPad and Android](MOBILE.md)** | **Yes** | After you've connected once. On Android, the server needs https | People who have a server, and want a small app for it |
-| **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | After you've connected once, if the server has https | Any device that can reach a server, with nothing to download |
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
+
+| | Needs a server? | Can connect to one? | Works offline? | Good for |
+|---|---|---|---|---|
+| **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
+| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
+
+To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
 
 Set up a server if you want to:
 
@@ -17,9 +21,9 @@ Set up a server if you want to:
 - share Kakueki with family, each with their own progress, or
 - see the same progress on all your devices.
 
-You can start without one. Progress in an app and progress on a server are separate, though, and connecting doesn't copy it across.
+You can start without one and connect later. Progress in an app and progress on a server are separate, though, and connecting doesn't copy it across.
 
-The rest of this page is about the server. It runs on one computer and keeps everyone's progress. Other devices reach it with an app or a browser.
+The rest of this page is about the server. It runs on one computer and keeps everyone's progress. Other devices reach it with Kakueki, Kakueki Lite or a browser.
 
 1. [Start the server](#1-start-the-server)
 2. [Create your account](#2-create-your-account)
@@ -156,7 +160,11 @@ Find the server computer's address with `ipconfig getifaddr en0` (macOS), `ipcon
 
 ## 4. Install the app on each device
 
-These steps put the server's own web page on each device as an app. On a phone or tablet, you can use [Kakueki Lite](MOBILE.md) instead. Kakueki with everything inside can also connect: see [the desktop app](DESKTOP.md#5-connect-to-a-kakueki-server) and [the phone and tablet apps](MOBILE.md#connect-to-a-server).
+You can use any of these with your server:
+
+- **Kakueki on a computer:** [connect it from the menu](DESKTOP.md#5-connect-to-a-kakueki-server).
+- **Kakueki or Kakueki Lite on a phone or tablet:** [connect it with a code or an address](MOBILE.md#connect-to-a-server).
+- **A browser:** follow the steps below to install the server's own web page as an app.
 
 Open your Kakueki address in the browser named below. Use the https address if you set one up, because each address installs as a separate app with its own offline copy.
 

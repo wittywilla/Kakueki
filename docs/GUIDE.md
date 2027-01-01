@@ -311,6 +311,6 @@ Plenty of online platforms offer one-to-one lessons. Take your Kakueki conversat
 
 **Do I need a server?** Not to study. [This table](INSTALL.md#do-you-need-a-server) shows which app to get.
 
-**Can I use it on two devices?** Yes. To see the same progress on both, connect them to [a server](INSTALL.md) and sign in with the same account. Without a server, each device keeps its own.
+**Can I use it on two devices?** Yes. To see the same progress on both, connect them to [a server](INSTALL.md) and sign in with the same account. Every Kakueki app can do that: [on a computer](DESKTOP.md#5-connect-to-a-kakueki-server), and [on a phone or tablet](MOBILE.md#connect-to-a-server), with Kakueki or Kakueki Lite. A browser works too. Without a server, each device keeps its own.
 
 **Does it replace a teacher?** No. It's good at helping you remember, read and listen. You'll still want to talk to people.

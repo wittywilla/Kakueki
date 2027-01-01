@@ -2,10 +2,13 @@
 
 There are two apps for iPhone, iPad and Android. **If you're not sure, get Kakueki.**
 
+**Both apps can connect to a server. Only Kakueki Lite needs one.**
+
 | | **Kakueki** | **Kakueki Lite** |
 |---|---|---|
-| Needs a server? | **No.** You can connect to one if you like | **Yes.** It does nothing without one |
-| Works offline? | Yes, always | After you've connected once. On Android, the server needs https |
+| Needs a server? | No | **Yes** |
+| Can connect to one? | Yes | Yes |
+| Works offline? | Yes | After connecting once. On Android, the server needs https |
 | Good for | Almost everyone | People who have a server, and want a small app for it |
 | What's inside | The whole course, the voice, and sound-by-sound listening | Only the app. Everything else comes from the server |
 | Size | About 520 MB | A few MB |

@@ -2,6 +2,8 @@
 
 The server keeps everyone's progress and sends the app to their devices. You only need one to edit lessons, share Kakueki with family, or see the same progress on all your devices. Otherwise, [an app with everything inside](INSTALL.md#do-you-need-a-server) is simpler.
 
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.** Here's how to connect [Kakueki on a computer](DESKTOP.md#5-connect-to-a-kakueki-server), [Kakueki or Kakueki Lite on a phone or tablet](MOBILE.md#connect-to-a-server), and [a browser](INSTALL.md#4-install-the-app-on-each-device).
+
 This guide covers what a server can do once it's running. To set it up, see the [install guide](INSTALL.md). The desktop app has most of these pages too, under **Settings > Manage Kakueki**.
 
 [What you get](#what-you-get) · [Server page](#the-server-page) · [Lessons](#lessons) · [Updates](#updates) · [People](#people) · [Backups](#backups) · [Reports](#reports) · [Log](#log) · [Voices](#natural-voices-and-speech-recognition) · [Settings](#settings) · [Files](#where-things-are-kept) · [Commands](#commands) · [Troubleshooting](#troubleshooting)

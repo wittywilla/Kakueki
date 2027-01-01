@@ -4,12 +4,16 @@
 
 **Not sure what to get?** Most people don't need a server:
 
-| | Needs a server? | Works offline? | Good for |
-|---|---|---|---|
-| **[Kakueki for Mac, Windows and Linux](DESKTOP.md)** | No | Yes | Studying on a computer |
-| **[Kakueki for iPhone, iPad and Android](MOBILE.md)** | No | Yes | Studying on a phone or tablet |
-| **[Kakueki Lite for iPhone, iPad and Android](MOBILE.md)** | **Yes** | After you've connected once. On Android, the server needs https | People who have a server, and want a small app for it |
-| **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | After you've connected once, if the server has https | Any device that can reach a server, with nothing to download |
+**Every Kakueki app can connect to a server. Only Kakueki Lite and the browser need one.**
+
+| | Needs a server? | Can connect to one? | Works offline? | Good for |
+|---|---|---|---|---|
+| **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
+| **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
+| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
+
+To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
 
 | Stop | Guide | It's for |
 |:---:|---|---|
