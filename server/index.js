@@ -91,7 +91,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     // Real recall: first answers given at least a day after the previous one.
     const seen = sql("SELECT count(*) n, sum(rating>1) ok FROM reviews WHERE user=? AND ts>? AND gap>=1").get(user.id, since);
     return {
-      now, user: { name: user.name, owner: !!admin?.isOwner(user) }, settings: JSON.parse(user.settings), cards, progress: progress(content, cards, now),
+      now, user: { name: user.name, owner: !!admin?.isOwner(user), desktop: process.env.KAKUEKI_DESKTOP === '1' }, settings: JSON.parse(user.settings), cards, progress: progress(content, cards, now),
       wallet: wallet(user.id),
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
@@ -107,7 +107,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const canJoin = () => admin?.signup() ?? allowSignup;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const routes = {
-    'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...(user && { version: VERSION }) }),
+    'GET /api/status': ({ user }) => ({ user: user ? { name: user.name } : null, needsSetup: userCount() === 0, signup: canJoin(), ...(process.env.KAKUEKI_DESKTOP === '1' && { desktop: true }), ...(user && { version: VERSION }) }),
     'POST /api/signup': async ({ body, res }) => {
       if (userCount() && !canJoin()) throw new Fail(403, 'This server isn\'t taking new accounts. Its owner can allow them on the server page.');
       const name = String(body.name || '').trim(); if (!name || name.length > 40) throw new Fail(400, 'Pick a name that\'s 40 characters or shorter.');

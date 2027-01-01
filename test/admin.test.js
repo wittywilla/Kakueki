@@ -77,3 +77,10 @@ test('the server knows where other devices can find it', async () => {
   assert.deepEqual(whereabouts(cards, 'f00d', true, 4649), { docker: true, port: 4649, name: null, home: [], away: [] });
   assert.equal(whereabouts(cards, 'bad name {', false).name, null);
 });
+
+test('inside the desktop app it never replaces itself, and only answers on its own computer', async t => {
+  process.env.KAKUEKI_DESKTOP = '1'; t.after(() => { delete process.env.KAKUEKI_DESKTOP; }); const { app, who } = await open(t, temp(t)), a = who(); await a('signup', as('Owner', 'password-1'));
+  assert.equal((await a('status')).desktop, true); assert.equal((await a('state')).user.desktop, true); await a('admin/unlock', { key: K('password-1') });
+  const d = await a('admin'); assert.match(d.updateBlocked, /desktop app/); assert.equal(d.canGoBack, false); const r = await a('admin/install-update', {}); assert.equal(r.status, 400); assert.match(r.error, /desktop app/);
+  await a('admin/settings', { home: true }); for (const h of [undefined, '127.0.0.1', '0.0.0.0']) assert.equal(app.admin.host(h), '127.0.0.1');
+});

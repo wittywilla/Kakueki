@@ -41,6 +41,19 @@ The train recording, the KanjiVG stroke data and `client/ort.js` are included. T
 | [Kotoba-Whisper v2.0](https://huggingface.co/kotoba-tech/kotoba-whisper-v2.0-ggml) | Speech recognition (optional) | Apache 2.0 |
 | [whisper.cpp](https://github.com/ggml-org/whisper.cpp) | Runs Kotoba-Whisper (optional) | MIT |
 
+### In the desktop app
+
+The desktop app is built with these. They're downloaded when it's built, and aren't in this repository.
+
+| What | Used for | License |
+|---|---|---|
+| [Electron](https://github.com/electron/electron) 45.8.3, © Electron contributors and GitHub Inc. | The window, and the Node that runs the server. It's inside the app. | MIT |
+| [Chromium](https://www.chromium.org), [Node.js](https://nodejs.org) and the other parts of Electron | Inside Electron. FFmpeg, one of them, is a separate library under LGPL 2.1. | BSD, MIT and others. The full list is in the app, as `LICENSES.chromium.html`. |
+| [electron-builder](https://github.com/electron-userland/electron-builder) 26.18.1 | Makes the installers. Only used while building. | MIT |
+| [NSIS](https://nsis.sourceforge.io) and the [AppImage runtime](https://github.com/AppImage/type2-runtime) | Start the Windows versions and the AppImage | zlib and MIT |
+
+These licenses all work alongside MPL 2.0. The building tools' own packages use MIT, ISC, BSD, Apache 2.0, BlueOak 1.0.0, 0BSD, Python 2.0, WTFPL or CC0 licenses, and none of them are in the app.
+
 Review times use the FSRS-5 memory model by [Open Spaced Repetition](https://github.com/open-spaced-repetition).
 
 The practice questions are not official JLPT material, and Kakueki isn't connected with the organizations that run the JLPT.

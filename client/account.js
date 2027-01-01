@@ -1,6 +1,6 @@
 // Signing in, creating an account, and getting back in without a password.
 import { plateLine } from './plate.js';
-import { h, fill, $app, api, S, sheet, toast } from './core.js';
+import { h, fill, $app, api, S, sheet, toast, copyText } from './core.js';
 import { mike } from './mascot.js';
 import { passwordKey, codeKey, newCode, random, weakness, MIN } from './secret.js';
 
@@ -15,7 +15,7 @@ async function fresher(pw) { const salt = random(16), code = newCode(); return {
 // Shown once. Nobody else ever has it, the server included.
 function showCode(code, then) {
   const text = `Kakueki recovery code: ${code}`, ok = h('input', { type: 'checkbox', id: 'rc-ok', onchange: () => { next.disabled = !ok.checked; } }), next = h('button.btn.main.wide', { disabled: true, onclick: then }, 'Continue');
-  fill($app(), h('main.auth', { tabindex: -1 }, mike('happy', 120), h('h1', 'Your recovery code'), h('p', 'This lets you back in if you forget your password. Write it down or keep it in a password manager. It\'s only shown now.'), h('div.panel.form', h('p.svpass', { translate: 'no' }, code), h('div.svacts', navigator.clipboard && h('button.btn', { onclick: async () => { await navigator.clipboard.writeText(text); toast('Copied.'); } }, 'Copy'), h('a.btn', { download: 'kakueki-recovery-code.txt', href: 'data:text/plain;charset=utf-8,' + encodeURIComponent(text + '\n') }, 'Save as a file')), h('label.switch', ok, h('span', h('strong', 'I\'ve saved it'), h('small', 'Even the owner of this server can\'t look it up.'))), next)));
+  fill($app(), h('main.auth', { tabindex: -1 }, mike('happy', 120), h('h1', 'Your recovery code'), h('p', 'This lets you back in if you forget your password. Write it down or keep it in a password manager. It\'s only shown now.'), h('div.panel.form', h('p.svpass', { translate: 'no' }, code), h('div.svacts', h('button.btn', { onclick: async () => toast(await copyText(text) ? 'Copied.' : 'Couldn\'t copy it. Write it down, or save it as a file.') }, 'Copy'), h('a.btn', { download: 'kakueki-recovery-code.txt', href: 'data:text/plain;charset=utf-8,' + encodeURIComponent(text + '\n') }, 'Save as a file')), h('label.switch', ok, h('span', h('strong', 'I\'ve saved it'), h('small', 'Even the owner of this server can\'t look it up.'))), next)));
   document.querySelector('main').focus();
 }
 const page = (title, lead, ...kids) => { fill($app(), h('main.auth', mike('wave', 150), h('h1', ...title), h('p.lead', lead), ...kids, plateLine())); document.querySelector('.auth input')?.focus({ preventScroll: true }); };
@@ -23,7 +23,7 @@ const brand = [h('img.brandmark', { src: '/favicon.svg', width: 44, height: 44, 
 
 export function auth(st, boot, view = st.needsSetup ? 'join' : 'in') {
   const go = v => () => auth(st, boot, v);
-  if (view === 'join') return page(brand, st.needsSetup ? 'Learn Japanese one station at a time. Let\'s set up your account.' : 'Create your account.', form('Create account', async () => { const who = val('nm').trim(), pw = val('pw'); strong(pw, who); const f = await fresher(pw); await api('signup', { name: who, ...f.send }); showCode(f.code, boot); }, name(), fresh('Password')), !st.needsSetup && link('I have an account', go('in')));
+  if (view === 'join') return page(brand, st.needsSetup ? 'Learn Japanese one station at a time. ' + (st.desktop ? 'Your account is kept on this computer only. There\'s no email to give, and nothing to sign up for online.' : 'Let\'s set up your account.') : 'Create your account.', form('Create account', async () => { const who = val('nm').trim(), pw = val('pw'); strong(pw, who); const f = await fresher(pw); await api('signup', { name: who, ...f.send }); showCode(f.code, boot); }, name(), fresh('Password')), !st.needsSetup && link('I have an account', go('in')));
   if (view === 'forgot') return page(['Back on track'], 'Use your recovery code, or a reset code from the owner of this server.', form('Set new password', async () => { const who = val('nm').trim(), pw = val('pw'); strong(pw, who); const code = await codeKey(val('cd')), f = await fresher(pw); await api('recover', { name: who, code, ...f.send }); showCode(f.code, boot); }, name(), field('cd', 'Recovery or reset code', { autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: 40 }), fresh('New password')), link('Back to sign in', go('in')));
   page(brand, 'Welcome back.', form('Sign in', async () => { const who = val('nm').trim(); await api('login', { name: who, key: await keyFor(who, val('pw')) }); await boot(); }, name(), field('pw', 'Password', { type: 'password', autocomplete: 'current-password', maxlength: 200 })), link('I forgot my password', go('forgot')), st.signup && link('Create an account', go('join')));
 }

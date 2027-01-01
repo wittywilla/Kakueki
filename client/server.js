@@ -2,7 +2,7 @@
 import { plate } from './plate.js';
 import { donatePanel } from './donate.js';
 import { voiceBox, extrasBox } from './getvoice.js';
-import { h, add, fill, api, S, sheet, toast } from './core.js';
+import { h, add, fill, api, S, sheet, toast, copyText } from './core.js';
 import { keyFor } from './account.js';
 import { qrPicture } from './qr.js';
 const TABS = [['overview', 'Overview'], ['lessons', 'Lessons'], ['connect', 'Connect'], ['updates', 'Updates'], ['people', 'People'], ['backups', 'Backups'], ['reports', 'Reports'], ['log', 'Log']];
@@ -33,14 +33,15 @@ async function comeBack(page, msg) {
 
 export async function serverPage(page, tab = 'overview', arg) {
   if (!S.user?.owner) return void add(page, h('h1', 'Server'), h('p', 'Only the server\'s owner can open this page.'));
-  if (!TABS.some(t => t[0] === tab)) tab = 'overview'; let d; const body = h('div', h('p.muted', 'Loading…'));
-  add(page, h('h1', 'Server'), h('nav.lines.svtabs', { 'aria-label': 'Server' }, TABS.map(([id, t]) => h('a', { href: '#/server/' + id, 'aria-current': id === tab ? 'page' : null }, t))), body, tab === 'overview' && donatePanel(), tab === 'overview' && plate());
+  const inApp = S.user.desktop, tabs = TABS.filter(([id]) => !inApp || id !== 'connect'), name = inApp ? 'Manage Kakueki' : 'Server'; // the desktop app only answers on its own computer
+  if (!tabs.some(t => t[0] === tab)) tab = 'overview'; let d; const body = h('div', h('p.muted', 'Loading…'));
+  add(page, h('h1', name), h('nav.lines.svtabs', { 'aria-label': name }, tabs.map(([id, t]) => h('a', { href: '#/server/' + id, 'aria-current': id === tab ? 'page' : null }, t))), body, tab === 'overview' && donatePanel(), tab === 'overview' && plate());
   const again = async () => { try { d = await api('admin'); fill(body, ...[await VIEW[tab](d, again, page, arg)].flat()); } catch (e) { fill(body, h('div.panel', h('p', e.status ? e.message : 'The server isn\'t answering.'))); } }; await again();
 }
 const guides = channel => `https://github.com/wittywilla/Kakueki/blob/${['nightly', 'testing'].includes(channel) ? channel : 'alpha'}/docs/CONNECT.md`;
 const guide = (at, text) => h('p', h('a', { href: at, target: '_blank', rel: 'noopener' }, text, h('span.vh', ' (opens in a new tab)')));
 // A command or file to copy. Without https the clipboard may be missing, so the text is selected instead.
-const code = (text, what) => { const pre = h('pre.svcode', { tabindex: 0, 'aria-label': what }, text); return h('div.svcopy', pre, h('button.btn', { type: 'button', 'aria-label': 'Copy ' + what, onclick: async () => { try { await navigator.clipboard.writeText(text); toast('Copied'); } catch { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('Selected. Now copy it.'); } } }, 'Copy')); };
+const code = (text, what) => { const pre = h('pre.svcode', { tabindex: 0, 'aria-label': what }, text); return h('div.svcopy', pre, h('button.btn', { type: 'button', 'aria-label': 'Copy ' + what, onclick: async () => { if (await copyText(text)) toast('Copied'); else { const r = document.createRange(); r.selectNodeContents(pre); const s = getSelection(); s.removeAllRanges(); s.addRange(r); toast('Selected. Now copy it.'); } } }, 'Copy')); };
 const way = (title, about, open, ...steps) => h('details.panel.svway', { open: open || null }, h('summary', h('h2', title), h('span', about)), ...steps), steps = (...s) => h('ol.svsteps', s.map(x => h('li', x)));
 // The quickest way in: a code for the phone's camera, or a switch that lets the home network in.
 async function phone(d, page, safe, here) {
@@ -65,7 +66,7 @@ const VIEW = {
     const reboot = async () => { if (!await ask('Restart Kakueki?', 'Anyone studying will lose the connection for a few seconds. Their answers are kept.', 'Restart')) return; await call('restart', {}); comeBack(page, 'Restarting…'); };
     const voice = h('div', h('p.muted', 'Checking…')); api('admin/voice').then(v => fill(voice, v.held?.length > 0 && h('div.panel.svnote', h('div', h('strong', 'macOS is holding back the files you added'), h('p', 'A browser downloaded them, so macOS would stop each program inside, one at a time. Get them here instead, and there\'s nothing to approve.'))), facts([['Extra voices', v.voices ? plural(v.voices, 'voice') + ' ready' : v.setUp.speak ? 'Set up, but not answering. They can take a minute to start.' : 'Not installed'], ['Speech recognition', v.speech ? 'Ready' : v.setUp.listen ? 'Set up, but not answering' : 'Not installed']]), v.extras?.length > 0 && extrasBox(v.extras.filter(x => x.fresh || x.busy || !(x.part === 'voices' ? v.voices || v.setUp.speak : v.speech || v.setUp.listen)), d.canRestart && reboot)), () => fill(voice, h('p.muted', 'Couldn\'t check.')));
     return [d.reports > 0 && h('a.panel.svnote', { href: '#/server/reports' }, h('strong', plural(d.reports, 'open report')), h('span', 'Have a look')), d.course.error && h('div.panel.svbad', h('strong', 'The course has a mistake in it'), h('p', d.course.error), h('p.muted', 'Everyone still sees the last version that worked.')),
-      panel('This server', facts([['Version', d.version + (d.commit ? ` (${d.commit})` : '')], ['Update channel', CHANNEL[d.channel][0]], ['Running since', when(d.started)], ['Accounts', String(d.users.length)], ['Last backup', d.backups[0] ? when(d.backups[0].ts) : 'None yet'], d.free !== null && ['Free space', size(d.free)], ['System', `${d.system}, Node ${d.node}`]]),
+      panel(S.user.desktop ? 'This app' : 'This server', facts([['Version', d.version + (d.commit ? ` (${d.commit})` : '')], !S.user.desktop && ['Update channel', CHANNEL[d.channel][0]], ['Running since', when(d.started)], ['Accounts', String(d.users.length)], ['Last backup', d.backups[0] ? when(d.backups[0].ts) : 'None yet'], d.free !== null && ['Free space', size(d.free)], ['System', `${d.system}, Node ${d.node}`]]),
         d.canRestart ? act('Restart Kakueki', reboot) : h('p.muted', 'To restart, stop Kakueki on the server computer and start it again.')),
       panel('Course', facts([['Course', `${d.course.name}, version ${d.course.version}`], ['Inside', `${d.course.items.toLocaleString('en')} words, kanji and grammar points, ${d.course.stops} stops, ${d.course.stories} stories`], ['Files you\'ve changed', String(d.lessons.filter(l => l.edited).length)]])), panel('Voice', voiceBox(), voice, h('p.muted', 'Extra voices and speech recognition are optional. The install guide shows how to add them.'))];
   },
@@ -80,9 +81,9 @@ const VIEW = {
     const look = act('Check for updates', async () => {
       fill(out, h('p.muted', 'Checking GitHub…')); let u; try { u = await api('admin/check-update', {}); } catch (e) { return fill(out, h('p.err', e.message)); }
       if (u.none) return fill(out, h('p', `Nothing has been released on ${CHANNEL[d.channel][0]} yet.`)); if (u.current) return fill(out, h('p', 'You have the newest version on this channel.'));
-      fill(out, h('h3', `${u.version} is available`), h('p.muted', day(Date.parse(u.date))), u.notes && h('details', h('summary', 'What\'s new'), h('pre.logbox', { tabindex: 0 }, u.notes)), d.updateBlocked ? h('p', d.updateBlocked) : [h('p.muted', 'Kakueki backs up everyone\'s progress, tries the new version by itself, then switches over. If it doesn\'t start, nothing changes.'), act('Install and restart', async b => { b.textContent = 'Downloading and testing…'; try { const r = await call('install-update', {}); comeBack(page, `Installing ${r.version}…`); } finally { b.textContent = 'Install and restart'; } }, '.main')]);
+      fill(out, h('h3', `${u.version} is available`), h('p.muted', day(Date.parse(u.date))), u.notes && h('details', h('summary', 'What\'s new'), h('pre.logbox', { tabindex: 0 }, u.notes)), d.updateBlocked ? [h('p', d.updateBlocked), S.user.desktop && guide('https://github.com/wittywilla/Kakueki/releases', 'Go to the download page')] : [h('p.muted', 'Kakueki backs up everyone\'s progress, tries the new version by itself, then switches over. If it doesn\'t start, nothing changes.'), act('Install and restart', async b => { b.textContent = 'Downloading and testing…'; try { const r = await call('install-update', {}); comeBack(page, `Installing ${r.version}…`); } finally { b.textContent = 'Install and restart'; } }, '.main')]);
     }, '.main');
-    return [panel('Updates', facts([['Installed', d.version + (d.commit ? ` (${d.commit})` : '')]]), look, out, d.updateBlocked && h('p.muted', d.updateBlocked), h('small', 'Kakueki only contacts GitHub when you press a button here.')), panel('Where updates come from', pick, h('small', 'You\'re never offered a version older than the one you have.')),
+    return [panel('Updates', facts([['Installed', d.version + (d.commit ? ` (${d.commit})` : '')]]), look, out, d.updateBlocked && h('p.muted', d.updateBlocked), h('small', 'Kakueki only contacts GitHub when you press a button here.')), !S.user.desktop && panel('Where updates come from', pick, h('small', 'You\'re never offered a version older than the one you have.')),
       d.canGoBack && panel('Go back', h('p', 'Return to the version you had before the last update. Progress made since then is kept.'), act('Go back to the last version', async () => { if (!await ask('Go back to the last version?', 'Kakueki makes a backup, then restarts.', 'Go back')) return; await call('go-back', {}); comeBack(page, 'Going back…'); }))];
   },
   async people(d, again) {
@@ -113,7 +114,7 @@ async function toGitHub(r, again) {
   const whole = () => `${text.value.trim()}\n\n<details><summary>Technical details</summary>\n\n\`\`\`text\n${all.value.replaceAll('```', "'''").trim()}\n\`\`\`\n</details>\n`;
   const close = sheet('Post to GitHub', h('form.form.report', { onsubmit: async e => {
     e.preventDefault(); const full = whole(), link = b => `${i.url}?title=${encodeURIComponent(title.value)}&body=${encodeURIComponent(b)}`; let url = link(full);
-    if (url.length > 7500) { await navigator.clipboard?.writeText(full).catch(() => {}); url = link('Paste the report here. It was too long for the link, so Kakueki copied it for you.'); if (!navigator.clipboard) return toast('This is too long to send. Shorten the technical details.'); }
+    if (url.length > 7500) { url = link('Paste the report here. It was too long for the link, so Kakueki copied it for you.'); if (!await copyText(full)) return toast('This is too long to send. Shorten the technical details.'); }
     open(url, '_blank', 'noopener'); close(); if (await ask('Did you post it?', 'If you posted the issue on GitHub, you can mark this report as done.', 'Yes, mark as done')) { await api('admin/report', { id: r.id, done: true }); again(); }
   } }, h('h2', 'Post to GitHub'), h('p', h('strong', 'Anyone can read issues on GitHub. '), 'Check there\'s nothing private below. The reporter\'s name isn\'t included.'), h('label', { for: 'gh-t' }, 'Title'), title, h('label', { for: 'gh-b' }, 'Description'), text,
     h('label.switch', withLogs, h('span', h('strong', 'Include the app\'s log'), h('small', i.logs ? 'What the reporter chose to send.' : 'The reporter didn\'t send one.'))), h('label.switch', withServer, h('span', h('strong', 'Include the server\'s log'), h('small', i.server ? 'Warnings and errors from within half an hour of the report.' : 'It has no errors from around that time.'))),
