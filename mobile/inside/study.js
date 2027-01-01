@@ -5,18 +5,21 @@ import { grade, strip } from './server/exam.js';
 import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
-import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT } from './server/carried.js';
+import { allowed, combine, nothing, readBackup, settle, some, sum, FORMAT, KINDS } from './server/carried.js';
+import { event, left, newId, out, replace, take, KEY } from './server/follow.js';
 import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
 const DAY = 86400000;
+const SYNCED = ['cards', 'reviews', 'journeys', 'scenes', 'writing', 'wallet', 'exams', 'express'];
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
 export function createStudy({ course, about, file, store }) {
-  const content = { ...course, byId: new Map(course.items.map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
+  // The lessons in use: this app's own, or a server's customized ones while it's connected to one.
+  let content, moves, stories, served = null; const own = course, exams = new Map(), follow = s => { served = s || null; course = s ? { ...s.course, examInfo: own.examInfo } : own; content = { ...course, byId: new Map(course.items.map(i => [i.id, i])) }; moves = new Map(course.moves); stories = new Set(course.journeys); whole = null; }; let whole = null; follow(null);
   const questions = async level => { if (!LEVELS.includes(level) || !Object.keys(course.examInfo[level]).length) throw new Fail(404, 'No questions for that level yet.'); if (!exams.has(level)) exams.set(level, await file(`exams/${level}.json`)); return exams.get(level); };
   // Express challenges need the whole course, which is only read when someone races.
-  let whole = null; const full = () => whole ??= file('content.json').then(c => ({ ...c, byId: new Map(c.items.map(i => [i.id, i])) })).catch(e => { whole = null; throw e; });
+  const full = () => whole ??= (served ? Promise.resolve(JSON.parse(served.content)) : file('content.json')).then(c => ({ ...c, byId: new Map(c.items.map(i => [i.id, i])) })).catch(e => { whole = null; throw e; });
   const raceOf = d => ({
     course: d.settings.course || 1, met: id => !!d.get('cards', id, 'recognise'), run: id => d.get('runs', id), runs: () => d.rows('runs'), dropRun: r => d.drop('runs', r), putRun: r => d.put('runs', r), best: scope => d.get('express', scope) || null, putBest: b => d.put('express', b),
     credit: (key, n) => { const fresh = !d.get('wallet', key); credit(d, key, n); return fresh; }, tap: day => { if (!goodDay(day)) return false; tapIn(d, day); return true; },
@@ -44,13 +47,27 @@ export function createStudy({ course, about, file, store }) {
       else { for (const k of ['recognise', 'produce']) better('cards', d.get('cards', a, k), { was: d.get('cards', b, k), as: { item: b } }, 's'); better('writing', d.get('writing', a), { was: d.get('writing', b), as: { item: b } }, 'stage'); await d.moveAnswers(a, b); }
     }
   }
-  const ready = () => started ??= store.write(async d => { if (!d.settings) d.set('settings', { course: course.version }); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); } }).catch(e => { started = null; throw e; }); let started = null;
+  const ready = () => started ??= store.write(async d => { if (d.link?.using) follow(await d.more('served')); if (!d.settings) d.set('settings', { course: course.version }); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); } }).catch(e => { started = null; throw e; }); let started = null;
 
+  // While a server is connected, everything that's finished is also put on a list for it, in the same transaction.
+  const note = (d, kind, body, at) => { const t = d.touched(); if (d.link && KINDS.has(kind) && t.length) d.put('out', { n: d.rows('out').reduce((n, e) => Math.max(n, e.n), 0) + 1, ...event(kind, body, t, at) }); };
+  // What follow.js needs to know about this device. answers: the answers it's about to ask for.
+  const device = (d, answers, before) => ({
+    get link() { return d.link; }, setLink: l => d.set('link', l), events: () => d.rows('out').sort((a, b) => a.n - b.n), setEvent: e => d.put('out', e), dropEvent: e => d.drop('out', e), touched: list => [...new Map(list.flatMap(e => e.touched).map(t => [t.join('\n'), t])).values()],
+    row(tab, key) { if (tab === 'settings') return d.settings; if (tab === 'reviews') return answers.get(key); if (tab === 'exams') { const e = d.rows('exams').find(e => KEY.exams(e) === key); if (!e) return undefined; const { id, ...r } = e; return r; } return d.get(tab, ...key.split('\n')); },
+    put(tab, r) { if (tab === 'settings') return d.set('settings', r); if (tab === 'reviews') { if (answers.has(r.id)) d.again(r); else d.put(tab, r); return void answers.set(r.id, r); } d.put(tab, tab === 'exams' ? { id: d.rows('exams').find(e => KEY.exams(e) === KEY.exams(r))?.id ?? d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, ...r } : r); },
+    drop(tab, key) { if (tab === 'reviews') { d.lose(key); return void answers.delete(key); } const r = tab === 'exams' ? d.rows('exams').find(e => KEY.exams(e) === key) : d.get(tab, ...key.split('\n')); if (r) d.drop(tab, r); },
+    clear() { d.clear(SYNCED); answers.clear(); }, counts: () => Object.fromEntries(SYNCED.map(t => [t, t === 'reviews' ? d.count : d.rows(t).length])), backup(id, how) { if (before) d.keep([{ id, ts: Date.now(), how, file: before.file }, ...before.kept].slice(0, 3)); },
+  });
+  const mineOf = async d => sum(await rowsOf(d), course.lessons);
   // Everything here, in the shape carried.js combines.
   const rowsOf = async d => ({ cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), scenes: d.rows('scenes'), writing: d.rows('writing'), wallet: d.rows('wallet'), express: d.rows('express'), exams: d.rows('exams') });
   const reads = {
-    async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
+    async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: await mineOf(d), kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
     async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That backup is gone.'); return k.file; },
+    async sync(d) { return { link: d.link, waiting: left(device(d, new Map())), rev: d.rev, mine: await mineOf(d), kept: (await d.kept()).map(({ id, ts, how }) => ({ id, ts, how })) }; },
+    async 'sync/line'(d, _, url) { return { data: await d.more('line:' + url.searchParams.get('key')) || null }; },
+    content: () => served?.content || null,
     async state(d) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
@@ -66,6 +83,12 @@ export function createStudy({ course, about, file, store }) {
     },
   };
   const writes = {
+    async 'sync/link'(d, body) { if (body.link === null) { for (const e of d.rows('out')) d.drop('out', e); d.set('link', null); d.putMore('served', null); follow(null); return { link: null }; } d.set('link', { ...d.link, ...body.link }); return { link: d.link }; },
+    'sync/out': d => (d.link ? out(device(d, new Map())) : { body: null }),
+    async 'sync/in'(d, { answer }) { if (!d.link) return { left: 0 }; const had = new Map(); for (const r of answer.rows?.reviews || []) { const a = await d.answer(r.id); if (a) had.set(a.id, a); } for (const [tab, key] of answer.gone || []) if (tab === 'reviews') { const a = await d.answer(key); if (a) had.set(key, a); } return take(device(d, had), answer); },
+    async 'sync/take'(d, body) { if (body.rev !== undefined && body.rev !== d.rev) throw new Fail(409, 'Something was saved on this device meanwhile.'); const any = !['skip', 'wipe'].includes(body.keep) && some(await rowsOf(d)), before = any && { file: await reads.export(d), kept: await d.kept() }; if (body.keep === 'wipe') d.keep([]); return replace(device(d, new Map(), before), { ...body, keep: any, id: body.id || newId() }); },
+    async 'sync/use'(d, body) { const s = body.tag ? { tag: body.tag, course: body.course, content: body.content } : null; d.putMore('served', s); d.set('link', { ...d.link, using: body.tag || '' }); follow(s); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); } return { ok: true }; },
+    'sync/line'(d, body) { d.putMore('line:' + body.key, body.data); return { ok: true }; },
     async reviews(d, body) {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +d.settings.retention || 0.9)), now = Date.now(), out = new Map();
@@ -116,32 +139,36 @@ export function createStudy({ course, about, file, store }) {
       const worn = {}; d.clear(); for (const [n, rows] of Object.entries(got.rows)) for (const r of rows) d.put(n, r);
       if (!got.wallet) { for (const day of got.days) credit(d, 'tap:' + day, EARN.tap); for (const day of got.goals) credit(d, 'goal:' + day, GOAL_POINTS); for (const r of got.rows.scenes) if (r.id !== 'express') credit(d, `scene:${r.id}:${r.ending}`, EARN.ending); for (const r of got.rows.express) TIERS.slice(0, r.tier + 1).forEach(t => credit(d, `express:${r.scope}:${t.id}`, t.points * (r.scope.startsWith('line:') ? LINE_TIMES : 1))); rewards(d); }
       const { owned } = wallet(d); for (const x of SHOP) if (got.settings[x.type] === x.id && (x.price === 0 || owned.includes(x.id))) worn[x.type] = x.id;
-      d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); await carry(d); d.set('course', course.etag); return { ok: true };
+      d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); await carry(d); d.set('course', course.etag); apart(d); return { ok: true };
     },
   };
+  // A file or a backup has taken the place of everything here, so this device and its server no longer match. They choose which to keep before anything syncs again.
+  const apart = d => { if (d.link) { for (const e of d.rows('out')) d.drop('out', e); d.set('link', { ...d.link, state: 'apart', why: 'undone' }); } };
   // Bringing progress back from a server. The same rules as the server's own POST /api/join, and a copy of what was here stays too.
   async function bring(body) {
     const { id, how } = body, got = readBackup(body.file, m => new Fail(400, m)); if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how)) throw new Fail(400, 'Something was missing from that. Nothing has changed.'); await ready();
     return store.write(async d => {
-      const kept = await d.kept(); if (kept.some(k => k.id === id)) return { ok: true, mine: sum(await rowsOf(d)), again: true };
+      const kept = await d.kept(); if (kept.some(k => k.id === id)) return { ok: true, mine: await mineOf(d), again: true };
       const was = await rowsOf(d), from = how === 'replace' ? nothing() : was, rows = combine(from, got, { moves });
-      if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); if (how === 'replace') d.clear();
+      if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); if (how === 'replace') { d.clear(SYNCED); apart(d); }
       for (const [n, list] of Object.entries(rows)) { const had = new Set(from[n]); for (const r of list) if (!had.has(r)) d.put(n, r); }
-      d.set('settings', settle(d.settings, got.settings, rows.wallet, how === 'replace')); return { ok: true, mine: sum(rows) };
+      d.set('settings', settle(d.settings, got.settings, rows.wallet, how === 'replace')); return { ok: true, mine: sum(rows, course.lessons) };
     });
   }
   const fixed = {
     'POST join': body => bring(body),
+    'POST sync/undo': async body => { await ready(); const k = (await store.read(d => d.kept())).find(k => k.id === body.id); if (!k) throw new Fail(404, 'That backup is gone.'); return bring({ id: newId(), how: 'replace', file: JSON.stringify(k.file) }); },
     'GET status': () => ({ user: { name: '', inside: true }, needsSetup: false, signup: false, version: about.version }),
     'GET voices': () => ({ voices: about.voice ? [{ id: 0, name: 'Kakueki\'s own voice', credit: CREDITS, recorded: true }] : [], listen: false }),
     'GET listening': () => ({ ready: about.listening.length > 0, available: about.listening.length > 0, busy: false, bytes: about.listening.reduce((n, f) => n + f.bytes, 0), version: '1', files: about.listening, done: 0, error: null }),
     'GET exam': async (_, url) => ({ questions: (await questions(url.searchParams.get('level'))).map(strip) }),
     async 'POST exam'(body) {
       const qs = await questions(body.level), ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = qs.filter(x => ids.has(x.id)); if (!picked.length) throw new Fail(400, 'No questions were submitted.'); await ready();
-      const result = grade(body.level, picked, body.answers || {}); await store.write(d => d.put('exams', { id: d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: { ...result, detail: result.detail.map(({ explain, ...x }) => x) } })); return result;
+      const result = grade(body.level, picked, body.answers || {}); const kept = { ...result, detail: result.detail.map(({ explain, ...x }) => x) };
+      await store.write(d => { const e = { id: d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: kept }; d.put('exams', e); note(d, 'exam', { level: body.level, ids: picked.map(x => x.id), answers: body.answers || {}, seconds: e.seconds, result: kept }, e.ts); }); return result;
     },
     async 'POST express/start'(body) { const c = await full(); await ready(); return store.write(d => express.start(raceOf(d), body, c, Date.now(), Fail)); },
-    async 'POST express/finish'(body) { const c = await full(); await ready(); return store.write(d => ({ ...express.finish(raceOf(d), body, c, Date.now(), Fail), wallet: wallet(d), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))) })); },
+    async 'POST express/finish'(body) { const c = await full(); await ready(); return store.write(d => { const was = d.get('runs', String(body.id)), run = body.run || (was?.spec && { scope: was.scope, ...was.spec }), got = express.finish(raceOf(d), body, c, Date.now(), Fail); note(d, 'express/finish', { ...body, run }); return { ...got, wallet: wallet(d), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))) }; }); },
     'GET express/board': () => ({ joined: false, rows: [] }), // there's only one person here
     // check: only say what's in the file.
     async 'POST restore'(body) {
@@ -152,6 +179,6 @@ export function createStudy({ course, about, file, store }) {
   return async function answer(method, name, body, url) {
     const key = `${method} ${name}`; if (Object.hasOwn(fixed, key)) return fixed[key](body, url);
     const set = method === 'GET' ? reads : method === 'POST' ? writes : {}; if (!Object.hasOwn(set, name)) throw new Fail(404, 'Not found.');
-    await ready(); return (set === reads ? store.read : store.write)(d => set[name](d, body, url));
+    await ready(); return (set === reads ? store.read : store.write)(async d => { const got = await set[name](d, body, url); if (set === writes) note(d, name, body); return got; });
   };
 }

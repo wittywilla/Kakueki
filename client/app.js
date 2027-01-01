@@ -35,6 +35,7 @@ import { serverPage } from './server.js';
 import { auth, accountButtons } from './account.js';
 import { insidePanel, ISSUES } from './inside.js';
 import { connectPage, connectPanel } from './join.js';
+import { startSync } from './sync.js';
 import { tour } from './tour.js';
 import { todayCard } from './today.js';
 import { japaneseFont } from './fonts.js';
@@ -117,7 +118,7 @@ function settings() {
 function route() {
   if (!S.user) return; hush(); document.body.classList.remove('playing'); const [, a = '', b, c] = location.hash.split('/'); delete $app().dataset.line;
   if (a === '') home(); else if (a === 'games') gamesPage(shell('games')); else if (a === 'library') libraryPage(shell('library'), b || 'stories'); else if (a === 'read') reader(b); else if (a === 'tests') testsPage(shell('tests'));
-  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'talk') playTalk(b); else if (a === 'radio') playRadio(b); else if (a === 'news') playNews(b); else if (a === 'brief') playBrief(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') glance(shell('progress', 'glance')); else if (a === 'station') station(b); else if (a === 'express') expressPage(shell('', 'column'), b, c); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'connect') connectPage(); else if (a === 'welcome') welcome(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
+  else if (a === 'test' && ['hiragana', 'katakana', 'kanji'].includes(b)) scriptSetup(shell('tests'), b); else if (a === 'exam') examSetup(shell('tests'), b); else if (a === 'manga') readManga(b); else if (a === 'talk') playTalk(b); else if (a === 'radio') playRadio(b); else if (a === 'news') playNews(b); else if (a === 'brief') playBrief(b); else if (a === 'play') playQuest(b, c); else if (a === 'write') writePage(shell('games')); else if (a === 'progress') glance(shell('progress', 'glance')); else if (a === 'station') station(b); else if (a === 'express') expressPage(shell('', 'column'), b, c); else if (a === 'placement') placement(); else if (a === 'at' && S.content.stations.some(s => s.id === b)) playStopGame(S.content.stations.find(s => s.id === b), c); else if (a === 'words') words(); else if (a === 'settings') settings(); else if (a === 'connect') connectPage(b, c); else if (a === 'welcome') welcome(); else if (a === 'tour') tour(shell(null)); else if (a === 'server') serverPage(shell(null), b, c); else if (a === 'card') { shell(null); cardPage(); } else location.hash = '#/';
   scrollTo(0, 0); document.querySelector('.page')?.focus({ preventScroll: true });
   // The AI plate on the map leads straight to the full notice. Parts of Settings load late and push it down, so it's kept in view until the page settles or the reader moves.
   if (a === 'settings' && b === 'ai') {
@@ -129,10 +130,10 @@ function route() {
 const nameTab = () => { const t = document.querySelector('#app h1, #app .gname')?.textContent.trim(); document.title = t && location.hash.length > 2 ? `${t} · Kakueki` : 'Kakueki'; };
 async function boot() {
   try { let st; try { st = await api('status'); } catch (e) { if (e.status) throw e; }
-    if (st && !st.user) return auth(st, boot); await loadAll(); findVoices(); await flush(); flushExpress(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/welcome'); route(); }
+    if (st && !st.user) return auth(st, boot); await loadAll(); findVoices(); await flush(); flushExpress(); startSync(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/welcome'); route(); }
   catch (e) { fill($app(), h('main.auth', mike('sleepy', 150), h('h1', e.data?.inside ? 'Kakueki couldn\'t start' : 'No connection'), h('p', e.status ? e.message : 'Kakueki can\'t reach its server. Is it running?'), h('button.btn.main', { onclick: boot }, 'Try again'))); }
 }
-addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null));
+addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null)); addEventListener('kk-fresh', route); // another device's progress has arrived
 addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && a.getAttribute('href') === location.hash && !e.defaultPrevented) { e.preventDefault(); dispatchEvent(new HashChangeEvent('hashchange')); } });
 if ('serviceWorker' in navigator && isSecureContext) navigator.serviceWorker.register('/sw.js').catch(() => {});
 boot();

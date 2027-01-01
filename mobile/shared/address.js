@@ -39,7 +39,7 @@
     refused: 'We found that device, but Kakueki isn\'t answering on it. Check that the server is running, and that it lets your home network in.',
     timeout: 'Nothing answered. Check that the server computer is awake and that this device is on the same Wi-Fi, or that Tailscale is on if you use it.',
     offline: 'This device isn\'t connected to a network. Check your Wi-Fi and try again.',
-    network: `This app isn't allowed to reach your home network. To allow it, go to ${/Android/.test(globalThis.navigator?.userAgent || '') ? 'Settings > Apps > Kakueki > Permissions > Nearby devices' : 'Settings > Privacy & Security > Local Network and turn on Kakueki'}.`,
+    network: `We couldn't reach your home network. Check your Wi-Fi, and that the server is on. If both are fine, check that Kakueki is allowed to use the local network: ${/Android/.test(globalThis.navigator?.userAgent || '') ? 'Settings > Apps > Kakueki > Permissions > Nearby devices' : 'Settings > Privacy & Security > Local Network'}.`,
     cert: 'This device doesn\'t trust the server\'s certificate yet. Install and trust it first, then try again.',
     tls: 'We couldn\'t make a secure connection. If you haven\'t set up https on your server, start the address with http://.',
     other: 'Something answered, but it isn\'t Kakueki. Check the address and the number at the end. It\'s usually :4649.',

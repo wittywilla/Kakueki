@@ -7,6 +7,12 @@ import { MANGA } from '../client/manga-data.js';
 // Everything progress can be attached to: items, plus j: for stories and quests, s: for manga and animated quests.
 export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id), ...spokenIds(c).map(id => 's:' + id)];
 // Conversations, radio episodes and newspaper articles. A copy of the course kept from an older version has none.
+// The little that saving progress needs to know about a course.
+export const slim = (c, moves) => ({
+  etag: c.etag, version: c.course.version, complete: c.complete, items: c.items.map(({ id, kind, level, script }) => ({ id, kind, level, script })), lessons: c.stations.flatMap(s => s.lessons), journeys: c.journeys.map(j => j.id), moves: [...moves],
+  endings: { ...Object.fromEntries(MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']])), ...Object.fromEntries(spokenIds(c).map(id => [id, ['done']])), ...Object.fromEntries(QUESTS.map(q => [q.id, Object.keys(q.endings)])) },
+  examInfo: Object.fromEntries(Object.entries(c.exams).map(([l, qs]) => [l, qs.reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
+});
 export const spokenIds = c => [...(c.spoken?.talks || []), ...(c.spoken?.radio || []), ...(c.spoken?.news || []), ...(c.spoken?.briefs || [])].map(t => t.id);
 export const nameOf = i => i.word || i.phrase || i.char || i.title;
 

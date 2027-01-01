@@ -20,12 +20,12 @@ async function bringBack(input) {
     close(); try { await loadAll(); } catch { return location.reload(); } dispatchEvent(new Event('kk-line')); go('#/'); toast('Your data is back.');
   } }, 'Replace my progress');
   const close = sheet('Restore my data', h('h2', 'Restore my data'), h('p', `This file has ${n(it.words, 'word or character', 'words and characters')} and ${n(it.answers, 'answer', 'answers')}`, isNaN(when) ? '.' : `, saved on ${when.toLocaleDateString('en', { day: 'numeric', month: 'long', year: 'numeric' })}.`),
-    h('p', h('strong', 'It replaces all the progress and settings on this device.'), ' To keep what\'s here now, close this and export it first.'), it.server && h('p.muted', 'It comes from a Kakueki server. Your points are worked out again from what you studied, and things you bought in the shop don\'t come with it.'), err, yes);
+    h('p', h('strong', 'It replaces all the progress and settings on this device.'), ' To keep what\'s here now, close this and export it first.'), it.server && h('p.muted', 'It comes from a Kakueki server. Your points are worked out again from what you studied, and things you got in the shop don\'t come with it.'), err, yes);
 }
 export function insidePanel() {
   const input = h('input', { type: 'file', hidden: true, onchange: () => bringBack(input) }); // any file can be picked, because some phones hide .json files otherwise
   return h('div.panel.form', h('h2', 'This app'), h('p', h('strong', 'Everything is on this device.'), ' The lessons and your progress are here, and you don\'t need the internet.'),
     h('button.btn', { type: 'button', onclick: keepCopy }, 'Export my data'), h('small', 'Saves your progress as a file. Keep a copy somewhere else, in case you lose this device or delete the app.'),
     h('button.btn', { type: 'button', onclick: () => input.click() }, 'Restore my data'), input, h('small', 'Brings your progress back from a file you exported. You\'ll see what\'s in it before anything changes.'),
-    !canJoin() && [h('a.btn.quiet', { href: 'kakueki-app:server' }, 'Connect to a server instead'), h('small', 'This is optional. Progress on a server is separate, and what\'s on this device stays here.')]);
+    !canJoin() && [h('a.btn.quiet', { href: 'kakueki-app:server' }, 'Connect to a server instead'), h('small', 'This is optional. Progress on the server and on this device is separate.')]);
 }

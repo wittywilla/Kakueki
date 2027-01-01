@@ -1,16 +1,15 @@
 // Joining this server from an app that has progress of its own. server/JOINING.md describes every route here exactly, and the Rust server follows the same page.
-import { createHash, randomBytes } from 'node:crypto';
 import { combine, nothing, readBackup, settle, some, sum } from './carried.js';
 
-export const JOIN = 1, BIGGEST = 32e6, KEEP = 3, TICKET = 2 * 60000;
-const HOUR = 3600000, digest = t => createHash('sha256').update('ticket:' + t).digest('hex');
+export const JOIN = 1, BIGGEST = 32e6, KEEP = 3;
+const HOUR = 3600000;
 // What went wrong, in words for someone who never saw a file: their app made it.
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
 const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', exams: 'id,level,ts,seconds,result' };
 
-export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn }) {
+export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, lessonsOf, sync, left = () => {} }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
-  const tickets = new Map(), tries = new Map();
+  const tries = new Map();
   const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); for (const x of r.express) x.splits = JSON.parse(x.splits); return r; };
   const save = (u, rows, was) => {
     for (const [n, c] of Object.entries(COLUMNS)) {
@@ -21,38 +20,37 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
   };
   const kept = u => sql('SELECT id, ts, how FROM joins WHERE user=? AND before IS NOT NULL ORDER BY ts DESC').all(u);
   function busy(u) { const now = Date.now(), t = (tries.get(u) || []).filter(x => now - x < HOUR); if (t.length >= 20) throw new Fail(429, 'That\'s a lot of tries. Wait an hour, then try again. Nothing has changed.'); tries.set(u, [...t, now]); }
+  const fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), mineOf = u => sum(rowsOf(u.id), lessonsOf(u));
+  const trim = u => { for (const old of kept(u).slice(KEEP)) sql('UPDATE joins SET before=NULL WHERE user=? AND id=?').run(u, old.id); };
+  // how: "combine" adds got to what's here. Anything else puts it in place of what's here.
+  function swapIn(user, got, id, how, lessons) {
+    const swap = how !== 'combine', was = rowsOf(user.id), any = some(was), from = swap ? nothing() : was, rows = combine(from, got, { moves: moves() }), set = JSON.parse(user.settings);
+    sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null); trim(user.id);
+    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); }); const next = settle(set, got.settings, rows.wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons;
+    sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id); if (swap && any) sync().renew(user.id, 'replaced'); if (swap) left(user.id);
+  }
   return {
+    forget: u => tries.delete(u.id), mineOf, kept,
+    // The desktop app's own backups, made and put back by server/desk.js.
+    keepCopy(u, id, how) { sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(u, id, Date.now(), how, JSON.stringify(exported(fresh(u)))); trim(u); },
+    putBack(user, of, id) { const old = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, of)?.before; if (!old) throw new Fail(404, 'That backup is gone.'); const got = readBackup(old, m => new Fail(400, m)); return tx(() => swapIn(fresh(user.id), got, id, 'undo')); },
     status: () => ({ join: JOIN, ...(name() && { name: name() }) }),
     routes: {
-      'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, mine: sum(rowsOf(user.id)), course: { ...course(), original: original() }, kept: kept(user.id) }),
-      // how: "combine" keeps the best of both. "replace" puts the app's progress in place of what's here. Everything happens in one go, or nothing does.
-      'POST /api/join': ({ user, body }) => {
-        const { id, how } = body; if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how) || typeof body.file !== 'string') throw new Fail(400, DAMAGED);
-        const done = () => ({ ok: true, mine: sum(rowsOf(user.id)) }); if (sql('SELECT 1 FROM joins WHERE user=? AND id=?').get(user.id, id)) return { ...done(), again: true }; // sent twice, because the first answer got lost
-        busy(user.id); const got = readBackup(body.file, (_, code) => new Fail(400, WHY[code] || DAMAGED));
-        tx(() => {
-          const was = rowsOf(user.id), any = some(was), rows = combine(how === 'replace' ? nothing() : was, got, { moves: moves() }), set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings);
-          sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null);
-          for (const old of kept(user.id).slice(KEEP)) sql('UPDATE joins SET before=NULL WHERE user=? AND id=?').run(user.id, old.id);
-          if (how === 'replace') for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id);
-          save(user.id, rows, how === 'replace' ? nothing() : was); const next = settle(set, got.settings, rows.wallet, how === 'replace'); if (body.lessons === 'original' && original()) next.lessons = 'original'; else if (body.lessons === 'server') delete next.lessons;
-          sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id);
+      'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, sync: 1, copy: sync().copyOf(user), mine: mineOf(user), course: { ...course(), original: original() }, kept: kept(user.id) }),
+      // how: "combine" keeps the best of both. "replace" puts the app's progress in place of what's here, and "undo" puts one of this server's own backups back. Everything happens in one go, or nothing does.
+      'POST /api/join': async ({ user, body, req }) => {
+        const { id, how } = body; if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace', 'undo'].includes(how) || typeof (how === 'undo' ? body.of : body.file) !== 'string') throw new Fail(400, DAMAGED);
+        const done = () => { const u = fresh(user.id); return { ok: true, copy: sync().copyOf(u), mine: mineOf(u) }; }, again = () => !!sql('SELECT 1 FROM joins WHERE user=? AND id=?').get(user.id, id); if (again()) return { ...done(), again: true }; // sent twice, because the first answer got lost
+        busy(user.id); const swap = how !== 'combine', old = how === 'undo' && sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, body.of)?.before; if (how === 'undo' && !old) throw new Fail(404, 'That backup is gone.');
+        const got = readBackup(old || body.file, (_, code) => new Fail(400, WHY[code] || DAMAGED)); if (swap && some(rowsOf(user.id))) { if (!body.key) throw new Fail(403, 'Enter your password to replace your progress on the server.'); await accounts.confirm(user, body.key, req); }
+        return tx(() => {
+          if (again()) return { ...done(), again: true }; swapIn(fresh(user.id), got, id, how, body.lessons); return done();
         });
-        return done();
       },
-      // What was here before someone joined. They can save it, or send it back with "replace".
+      // What was here before. They can save it.
       'GET /api/join/kept': ({ user, url, res }) => {
         const r = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, url.searchParams.get('id') || ''); if (!r?.before) throw new Fail(404, 'That backup is gone.');
         res.setHeader('Content-Disposition', 'attachment; filename="kakueki-before-joining.json"'); return JSON.parse(r.before);
-      },
-      // The app signs in on its own pages, then opens the server's. A ticket takes the sign-in across: it works once, and for two minutes.
-      'POST /api/join/ticket': ({ user }) => {
-        const now = Date.now(); let mine = 0; for (const [k, t] of tickets) if (t.until < now || (t.user === user.id && ++mine >= 5)) tickets.delete(k);
-        const ticket = randomBytes(32).toString('hex'); tickets.set(digest(ticket), { user: user.id, until: now + TICKET }); return { ticket };
-      },
-      'POST /api/join/arrive': ({ body, res }) => {
-        const k = digest(String(body.ticket || '')), t = tickets.get(k); tickets.delete(k); const u = t && t.until >= Date.now() && sql('SELECT name FROM users WHERE id=?').get(t.user);
-        if (!u) throw new Fail(401, 'That sign-in has run out. Sign in with your name and password instead.'); signIn(t.user, res); return { ok: true, name: u.name };
       },
     },
   };

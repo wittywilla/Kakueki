@@ -1,6 +1,7 @@
 // Progress on its way from one Kakueki to another: reading the file, and combining two lots of it without losing or doubling anything.
 // A server uses this, and so does the app that carries everything, so both always agree. server/JOINING.md describes it exactly.
 import { LEVELS } from './content.js';
+import { review } from './fsrs.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 import { TIERS, LINE_TIMES, RUN_POINTS, RUNS_A_DAY } from '../client/express-rules.js';
 export const FORMAT = 1;
@@ -88,6 +89,21 @@ export function settle(mine, theirs, wallet, replace) {
   for (const x of SHOP) if (theirs[x.type] === x.id && (x.price === 0 || own.has(x.id))) worn[x.type] = x.id; Object.assign(other, worn);
   const all = replace ? { ...mine, ...other } : { ...other, ...mine }; for (const t of ['hat', 'design']) if (all[t] && !SHOP.some(x => x.type === t && x.id === all[t] && (x.price === 0 || own.has(x.id)))) delete all[t]; return all;
 }
-// A few numbers to show someone before they choose.
-export const sum = rows => ({ words: rows.cards.filter(c => c.skill === 'recognise').length, answers: rows.reviews.length, days: rows.wallet.filter(w => w.key.startsWith('tap:')).length, points: pointsOf(rows), last: Math.max(0, rows.cards.reduce((n, c) => Math.max(n, c.last), 0), rows.writing.reduce((n, w) => Math.max(n, w.ts), 0), rows.exams.reduce((n, e) => Math.max(n, e.ts), 0)) || null });
+// A few numbers to show someone before they choose. lessons: the course's lessons, each a list of what it teaches.
+export const sum = (rows, lessons = [], met = new Set(rows.cards.filter(c => c.skill === 'recognise').map(c => c.item))) => ({ lessons: lessons.filter(l => l.length && l.every(i => met.has(i))).length, words: rows.cards.filter(c => c.skill === 'recognise').length, answers: rows.reviews.length, days: rows.wallet.filter(w => w.key.startsWith('tap:')).length, points: pointsOf(rows), last: Math.max(0, rows.cards.reduce((n, c) => Math.max(n, c.last), 0), rows.writing.reduce((n, w) => Math.max(n, w.ts), 0), rows.exams.reduce((n, e) => Math.max(n, e.ts), 0)) || null });
 export const some = rows => ['cards', 'reviews', 'journeys', 'scenes', 'writing', 'exams', 'express', 'wallet'].some(n => rows[n].length > 0);
+
+// ---- syncing (server/SYNCING.md) ----
+// What a device can send: the names of the routes that save it. Those in ONCE would count twice if they arrived twice, so their ids are remembered.
+export const KINDS = new Set(['reviews', 'known', 'tap', 'writing', 'scenes', 'journeys', 'exam', 'buy', 'settings', 'express/finish']), ONCE = new Set(['scenes', 'journeys', 'exam', 'express/finish']);
+export const sound = (table, row) => thing(row) && OK[table](row);
+// A name for something this course doesn't have. It may be a lesson from another version, or one the owner switched off.
+export const named = v => str(v) && !/[\u0000-\u001f]/.test(v);
+// Answers that come in after another device has already answered the same card later. had: those already saved. new: the ones coming in. Gives back the card, and the rows that are new or whose gap has changed.
+export function rework(card, had, fresh, target) {
+  const order = (a, b) => a.ts - b.ts || (a.id < b.id ? -1 : 1), all = [...had, ...fresh].sort(order), is = new Set(fresh), whole = card.reps === had.length; let c = whole ? null : card;
+  const rows = all.map((r, i) => ({ ...r, gap: i ? (r.ts - all[i - 1].ts) / 86400000 : is.has(r) ? null : r.gap })).filter((r, i) => is.has(all[i]) || r.gap !== all[i].gap);
+  // All its answers are here, so the memory can be worked out again in the right order. Otherwise an older answer only counts as one more.
+  for (const r of whole ? all : fresh.slice().sort(order)) c = !c || r.ts >= c.last ? review(c, r.rating, r.ts, target) : { ...c, reps: c.reps + 1, lapses: c.lapses + (r.rating === 1 ? 1 : 0) };
+  return { card: c, rows };
+}

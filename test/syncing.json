@@ -1,0 +1,235 @@
+{
+ "about": "server/SYNCING.md. Each example starts with an account that has `mine`, at the time `now`. Each of `send` is the body of one POST /api/sync, with `copy` and `pull: null` added, and `now` unless it has its own. Then `refused` is what was refused, in order, and `rows` is the progress. Lists are in any order.",
+ "now": 1799582400000,
+ "examples": [
+  {
+   "name": "answers in order, the same one sent twice",
+   "send": [
+    { "events": [ { "id": "event-of-a", "kind": "reviews", "at": 1799409600000, "zone": 0, "body": { "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799409600000, "source": "lesson" } ] } }, { "id": "event-of-b", "kind": "reviews", "at": 1799578800000, "zone": 0, "body": { "reviews": [ { "id": "b", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "source": "lesson" } ] } } ]
+    },
+    { "events": [ { "id": "event-of-b", "kind": "reviews", "at": 1799578800000, "zone": 0, "body": { "reviews": [ { "id": "b", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "source": "lesson" } ] } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:私:わたし", "skill": "recognise", "s": 8.28291085581241, "d": 5.272967931287446, "last": 1799578800000, "due": 1800294443498, "reps": 2, "lapses": 0, "rating": 3 }
+    ],
+    "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799409600000, "gap": null, "source": "lesson" }, { "id": "b", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "gap": 1.9583333333333333, "source": "lesson" }
+    ],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-08", "amount": 10, "ts": 1799409600000 }, { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  },
+  {
+   "name": "an answer that is older than the last one",
+   "send": [
+    { "events": [ { "id": "event-of-a", "kind": "reviews", "at": 1798804800000, "zone": 0, "body": { "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1798804800000, "source": "lesson" } ] } }, { "id": "event-of-b", "kind": "reviews", "at": 1799578800000, "zone": 0, "body": { "reviews": [ { "id": "b", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "source": "lesson" } ] } } ]
+    },
+    { "events": [ { "id": "event-of-late", "kind": "reviews", "at": 1799236800000, "zone": 0, "body": { "reviews": [ { "id": "late", "item": "v:私:わたし", "skill": "recognise", "rating": 1, "ts": 1799236800000, "source": "lesson" } ] } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:私:わたし", "skill": "recognise", "s": 7.8636412894019685, "d": 6.780499397376408, "last": 1799578800000, "due": 1800258218607, "reps": 3, "lapses": 1, "rating": 3 }
+    ],
+    "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1798804800000, "gap": null, "source": "lesson" }, { "id": "b", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "gap": 3.9583333333333335, "source": "lesson" }, { "id": "late", "item": "v:私:わたし", "skill": "recognise", "rating": 1, "ts": 1799236800000, "gap": 5, "source": "lesson" }
+    ],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "streak:3", "amount": 30, "ts": 1799236800000 }, { "key": "tap:2027-01-01", "amount": 10, "ts": 1798804800000 }, { "key": "tap:2027-01-06", "amount": 10, "ts": 1799236800000 }, { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  },
+  {
+   "name": "an older answer, for a word whose answers are not all here",
+   "mine": {
+    "cards": [ { "item": "v:私:わたし", "skill": "recognise", "s": 20, "d": 5, "last": 1799496000000, "due": 1800360000000, "reps": 4, "lapses": 1, "rating": 3 }
+    ]
+   },
+   "send": [
+    { "events": [ { "id": "event-of-late", "kind": "reviews", "at": 1799236800000, "zone": 0, "body": { "reviews": [ { "id": "late", "item": "v:私:わたし", "skill": "recognise", "rating": 1, "ts": 1799236800000, "source": "lesson" } ] } }, { "id": "event-of-next", "kind": "reviews", "at": 1799578800000, "zone": 0, "body": { "reviews": [ { "id": "next", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "source": "lesson" } ] } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:私:わたし", "skill": "recognise", "s": 23, "d": 4.991832707311108, "last": 1799578800000, "due": 1801566000000, "reps": 6, "lapses": 2, "rating": 3 }
+    ],
+    "reviews": [ { "id": "late", "item": "v:私:わたし", "skill": "recognise", "rating": 1, "ts": 1799236800000, "gap": null, "source": "lesson" }, { "id": "next", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "gap": 0.9583333333333334, "source": "lesson" }
+    ],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-06", "amount": 10, "ts": 1799236800000 }, { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  },
+  {
+   "name": "a clock three days fast",
+   "send": [
+    { "now": 1799841600000, "events": [ { "id": "event-of-a", "kind": "reviews", "at": 1799838000000, "zone": 0, "body": { "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799838000000, "source": "lesson" } ] } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:私:わたし", "skill": "recognise", "s": 3.173, "d": 5.282434422319005, "last": 1799578800000, "due": 1799665200000, "reps": 1, "lapses": 0, "rating": 3 }
+    ],
+    "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "gap": null, "source": "lesson" }
+    ],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  },
+  {
+   "name": "the future, and before Kakueki existed",
+   "send": [
+    { "events": [ { "id": "event-of-a", "kind": "reviews", "at": 1800360000000, "zone": 0, "body": { "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1800360000000, "source": "lesson" } ] } }, { "id": "event-of-b", "kind": "reviews", "at": 915148800000, "zone": 0, "body": { "reviews": [ { "id": "b", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 915148800000, "source": "lesson" } ] } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:あなた:あなた", "skill": "recognise", "s": 3.173, "d": 5.282434422319005, "last": 1799582400000, "due": 1799668800000, "reps": 1, "lapses": 0, "rating": 3 }, { "item": "v:私:わたし", "skill": "recognise", "s": 3.173, "d": 5.282434422319005, "last": 1799582400000, "due": 1799668800000, "reps": 1, "lapses": 0, "rating": 3 }
+    ],
+    "reviews": [ { "id": "a", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799582400000, "gap": null, "source": "lesson" }, { "id": "b", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799582400000, "gap": null, "source": "lesson" }
+    ],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-10", "amount": 10, "ts": 1799582400000 }
+    ]
+   }
+  },
+  {
+   "name": "just after midnight in Tokyo, and the day before",
+   "send": [
+    { "events": [ { "id": "event-t1", "kind": "tap", "at": 1799506800000, "zone": -540, "body": {} }, { "id": "event-t2", "kind": "tap", "at": 1799506799000, "zone": -540, "body": {} } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [],
+    "reviews": [],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-09", "amount": 10, "ts": 1799506799000 }, { "key": "tap:2027-01-10", "amount": 10, "ts": 1799506800000 }
+    ]
+   }
+  },
+  {
+   "name": "a scene and a story, each sent twice",
+   "send": [
+    { "events": [ { "id": "event-s1", "kind": "scenes", "at": 1799578800000, "zone": 0, "body": { "id": "n4-name", "ending": "done" } }, { "id": "event-j1", "kind": "journeys", "at": 1799578800000, "zone": 0, "body": { "id": "s2-kutsu", "score": 2, "total": 5 } } ]
+    },
+    { "events": [ { "id": "event-s1", "kind": "scenes", "at": 1799578800000, "zone": 0, "body": { "id": "n4-name", "ending": "done" } }, { "id": "event-j1", "kind": "journeys", "at": 1799578800000, "zone": 0, "body": { "id": "s2-kutsu", "score": 2, "total": 5 } }, { "id": "event-j2", "kind": "journeys", "at": 1799575200000, "zone": 0, "body": { "id": "s2-kutsu", "score": 5, "total": 5 } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [],
+    "reviews": [],
+    "journeys": [ { "id": "s2-kutsu", "best": 5, "total": 5, "times": 2, "last": 1799578800000 }
+    ],
+    "scenes": { "n4-name": { "done": 1 }
+    },
+    "wallet": [ { "key": "scene:n4-name:done", "amount": 15, "ts": 1799578800000 }, { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  },
+  {
+   "name": "the same points spent twice",
+   "mine": {
+    "reviews": [ { "id": "r0", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799496000000, "gap": null, "source": "lesson" }, { "id": "r1", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999999, "gap": null, "source": "lesson" }, { "id": "r2", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999998, "gap": null, "source": "lesson" }, { "id": "r3", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999997, "gap": null, "source": "lesson" }, { "id": "r4", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999996, "gap": null, "source": "lesson" }, { "id": "r5", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999995, "gap": null, "source": "lesson" }, { "id": "r6", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999994, "gap": null, "source": "lesson" }, { "id": "r7", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999993, "gap": null, "source": "lesson" }, { "id": "r8", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999992, "gap": null, "source": "lesson" }, { "id": "r9", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999991, "gap": null, "source": "lesson" }, { "id": "r10", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999990, "gap": null, "source": "lesson" }, { "id": "r11", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999989, "gap": null, "source": "lesson" }, { "id": "r12", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999988, "gap": null, "source": "lesson" }, { "id": "r13", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999987, "gap": null, "source": "lesson" }, { "id": "r14", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999986, "gap": null, "source": "lesson" }, { "id": "r15", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999985, "gap": null, "source": "lesson" }, { "id": "r16", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999984, "gap": null, "source": "lesson" }, { "id": "r17", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999983, "gap": null, "source": "lesson" }, { "id": "r18", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999982, "gap": null, "source": "lesson" }, { "id": "r19", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999981, "gap": null, "source": "lesson" }, { "id": "r20", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999980, "gap": null, "source": "lesson" }, { "id": "r21", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999979, "gap": null, "source": "lesson" }, { "id": "r22", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999978, "gap": null, "source": "lesson" }, { "id": "r23", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999977, "gap": null, "source": "lesson" }, { "id": "r24", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999976, "gap": null, "source": "lesson" }, { "id": "r25", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999975, "gap": null, "source": "lesson" }, { "id": "r26", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999974, "gap": null, "source": "lesson" }, { "id": "r27", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999973, "gap": null, "source": "lesson" }, { "id": "r28", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999972, "gap": null, "source": "lesson" }, { "id": "r29", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999971, "gap": null, "source": "lesson" }, { "id": "r30", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999970, "gap": null, "source": "lesson" }, { "id": "r31", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999969, "gap": null, "source": "lesson" }, { "id": "r32", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999968, "gap": null, "source": "lesson" }, { "id": "r33", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999967, "gap": null, "source": "lesson" }, { "id": "r34", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999966, "gap": null, "source": "lesson" }, { "id": "r35", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999965, "gap": null, "source": "lesson" }, { "id": "r36", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999964, "gap": null, "source": "lesson" }, { "id": "r37", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999963, "gap": null, "source": "lesson" }, { "id": "r38", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999962, "gap": null, "source": "lesson" }, { "id": "r39", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999961, "gap": null, "source": "lesson" }, { "id": "r40", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999960, "gap": null, "source": "lesson" }, { "id": "r41", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999959, "gap": null, "source": "lesson" }, { "id": "r42", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999958, "gap": null, "source": "lesson" }, { "id": "r43", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999957, "gap": null, "source": "lesson" }, { "id": "r44", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999956, "gap": null, "source": "lesson" }, { "id": "r45", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999955, "gap": null, "source": "lesson" }, { "id": "r46", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999954, "gap": null, "source": "lesson" }, { "id": "r47", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999953, "gap": null, "source": "lesson" }, { "id": "r48", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999952, "gap": null, "source": "lesson" }, { "id": "r49", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999951, "gap": null, "source": "lesson" }, { "id": "r50", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999950, "gap": null, "source": "lesson" }, { "id": "r51", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999949, "gap": null, "source": "lesson" }, { "id": "r52", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999948, "gap": null, "source": "lesson" }, { "id": "r53", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999947, "gap": null, "source": "lesson" }, { "id": "r54", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999946, "gap": null, "source": "lesson" }, { "id": "r55", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999945, "gap": null, "source": "lesson" }, { "id": "r56", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999944, "gap": null, "source": "lesson" }, { "id": "r57", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999943, "gap": null, "source": "lesson" }, { "id": "r58", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999942, "gap": null, "source": "lesson" }, { "id": "r59", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999941, "gap": null, "source": "lesson" }, { "id": "r60", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999940, "gap": null, "source": "lesson" }, { "id": "r61", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999939, "gap": null, "source": "lesson" }, { "id": "r62", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999938, "gap": null, "source": "lesson" }, { "id": "r63", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999937, "gap": null, "source": "lesson" }, { "id": "r64", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999936, "gap": null, "source": "lesson" }, { "id": "r65", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999935, "gap": null, "source": "lesson" }, { "id": "r66", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999934, "gap": null, "source": "lesson" }, { "id": "r67", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999933, "gap": null, "source": "lesson" }, { "id": "r68", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999932, "gap": null, "source": "lesson" }, { "id": "r69", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999931, "gap": null, "source": "lesson" }, { "id": "r70", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999930, "gap": null, "source": "lesson" }, { "id": "r71", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999929, "gap": null, "source": "lesson" }, { "id": "r72", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999928, "gap": null, "source": "lesson" }, { "id": "r73", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999927, "gap": null, "source": "lesson" }, { "id": "r74", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999926, "gap": null, "source": "lesson" }, { "id": "r75", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999925, "gap": null, "source": "lesson" }, { "id": "r76", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999924, "gap": null, "source": "lesson" }, { "id": "r77", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999923, "gap": null, "source": "lesson" }, { "id": "r78", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999922, "gap": null, "source": "lesson" }, { "id": "r79", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999921, "gap": null, "source": "lesson" }, { "id": "r80", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999920, "gap": null, "source": "lesson" }, { "id": "r81", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799495999919, "gap": null, "source": "lesson" }, { "id": "r82", "item": "v:あなた:あなた", "skill": "recognise", "rating": 3, "ts": 1799495999918, "gap": null, "source": "lesson" }, { "id": "r83", "item": "v:人:ひと", "skill": "recognise", "rating": 3, "ts": 1799495999917, "gap": null, "source": "lesson" }, { "id": "r84", "item": "v:名前:なまえ", "skill": "recognise", "rating": 3, "ts": 1799495999916, "gap": null, "source": "lesson" }, { "id": "r85", "item": "v:はい:はい", "skill": "recognise", "rating": 3, "ts": 1799495999915, "gap": null, "source": "lesson" }, { "id": "r86", "item": "v:いいえ:いいえ", "skill": "recognise", "rating": 3, "ts": 1799495999914, "gap": null, "source": "lesson" }, { "id": "r87", "item": "v:こんにちは:こんにちは", "skill": "recognise", "rating": 3, "ts": 1799495999913, "gap": null, "source": "lesson" }, { "id": "r88", "item": "v:ありがとう:ありがとう", "skill": "recognise", "rating": 3, "ts": 1799495999912, "gap": null, "source": "lesson" }, { "id": "r89", "item": "v:すみません:すみません", "skill": "recognise", "rating": 3, "ts": 1799495999911, "gap": null, "source": "lesson" }
+    ],
+    "wallet": []
+   },
+   "send": [
+    { "events": [ { "id": "event-b1", "kind": "buy", "at": 1799575200000, "zone": 0, "body": { "id": "bow" } }, { "id": "event-b2", "kind": "buy", "at": 1799578800000, "zone": 0, "body": { "id": "petal" } }, { "id": "event-b3", "kind": "buy", "at": 1799578800000, "zone": 0, "body": { "id": "bow" } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": { "hat": "bow", "design": "petal"
+    },
+    "cards": [],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "buy:bow", "amount": -60, "ts": 1799575200000 }, { "key": "buy:petal", "amount": -30, "ts": 1799578800000 }
+    ],
+    "count": 90
+   }
+  },
+  {
+   "name": "settings that arrive in the wrong order",
+   "send": [
+    { "events": [ { "id": "event-c1", "kind": "settings", "at": 1799578800000, "zone": 0, "body": { "theme": "dark" } } ]
+    },
+    { "events": [ { "id": "event-c2", "kind": "settings", "at": 1799575200000, "zone": 0, "body": { "theme": "light", "romaji": true } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": { "theme": "dark", "romaji": true
+    },
+    "cards": [],
+    "reviews": [],
+    "journeys": [],
+    "scenes": {},
+    "wallet": []
+   }
+  },
+  {
+   "name": "things that can't be saved, next to one that can",
+   "send": [
+    { "events": [ { "id": "event-x1", "kind": "teleport", "at": 1799582400000, "zone": 0, "body": {} }, { "id": "event-x2", "kind": "buy", "at": 1799582400000, "zone": 0, "body": { "id": "nope" } }, { "id": "x", "kind": "tap", "at": 1799582400000, "zone": 0, "body": {} }, { "id": "event-of-ok", "kind": "reviews", "at": 1799578800000, "zone": 0, "body": { "reviews": [ { "id": "ok", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "source": "lesson" } ] } } ]
+    }
+   ],
+   "refused": [
+    { "id": "event-x1", "why": "unknown"
+    },
+    { "id": "event-x2", "why": "bad"
+    },
+    { "id": "x", "why": "bad"
+    }
+   ],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:私:わたし", "skill": "recognise", "s": 3.173, "d": 5.282434422319005, "last": 1799578800000, "due": 1799665200000, "reps": 1, "lapses": 0, "rating": 3 }
+    ],
+    "reviews": [ { "id": "ok", "item": "v:私:わたし", "skill": "recognise", "rating": 3, "ts": 1799578800000, "gap": null, "source": "lesson" }
+    ],
+    "journeys": [],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  },
+  {
+   "name": "progress for a lesson this server doesn't have",
+   "send": [
+    { "events": [ { "id": "event-of-a", "kind": "reviews", "at": 1799578800000, "zone": 0, "body": { "reviews": [ { "id": "a", "item": "v:a lesson from elsewhere:x", "skill": "recognise", "rating": 3, "ts": 1799578800000, "source": "lesson" } ] } }, { "id": "event-j3", "kind": "journeys", "at": 1799578800000, "zone": 0, "body": { "id": "elsewhere", "score": 1, "total": 2 } } ]
+    }
+   ],
+   "refused": [],
+   "rows": {
+    "settings": {},
+    "cards": [ { "item": "v:a lesson from elsewhere:x", "skill": "recognise", "s": 3.173, "d": 5.282434422319005, "last": 1799578800000, "due": 1799665200000, "reps": 1, "lapses": 0, "rating": 3 }
+    ],
+    "reviews": [ { "id": "a", "item": "v:a lesson from elsewhere:x", "skill": "recognise", "rating": 3, "ts": 1799578800000, "gap": null, "source": "lesson" }
+    ],
+    "journeys": [ { "id": "elsewhere", "best": 1, "total": 2, "times": 1, "last": 1799578800000 }
+    ],
+    "scenes": {},
+    "wallet": [ { "key": "tap:2027-01-10", "amount": 10, "ts": 1799578800000 }
+    ]
+   }
+  }
+ ]
+}
