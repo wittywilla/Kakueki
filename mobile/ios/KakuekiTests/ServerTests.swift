@@ -74,6 +74,12 @@ private func server(_ text: String) -> Server { text == Server.demo.url.absolute
         #expect(wide == Int(size.width))
         let outside = try await web.evaluateJavaScript("[...document.querySelectorAll('h1,h2,p,small,input,button,img')].filter(e => e.offsetParent && (e.getBoundingClientRect().left < 0 || e.getBoundingClientRect().right > innerWidth || e.scrollWidth > e.clientWidth + 1)).map(e => e.id || e.tagName).join()") as? String
         #expect(outside == "")
+        // White on white once the card is under the clock, unless the strip comes in.
+        let strip = try #require(web.subviews.first { $0.backgroundColor == UIColor(named: "Night") && !($0 is UIScrollView) })
+        #expect(strip.alpha == 0)
+        web.scrollView.contentOffset.y = 100
+        #expect(strip.alpha == 1)
+        web.scrollView.contentOffset.y = 0
         if let folder = ProcessInfo.processInfo.environment["SHOTS"] {
             let picture = try await web.takeSnapshot(configuration: nil)
             try picture.jpegData(compressionQuality: 0.7)?.write(to: URL(filePath: "\(folder)/\(Int(size.width))x\(Int(size.height)).jpg"))
