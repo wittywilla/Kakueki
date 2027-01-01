@@ -1,7 +1,9 @@
-// The server's pages, for its owner. They're fetched only when an owner opens them, so learners never download them.
+// The server has a control room of its own, at /server.html, so it can't be mistaken for the place to study. This sends its owner there.
 import { h, add, S } from './core.js';
-export async function serverPage(page, tab, arg) {
-  if (!S.user?.owner || S.user.inside) return void add(page, h('h1', 'Server'), h('p', 'Only the server\'s owner can open this page.'));
-  let room; try { room = await import('./server-room.js'); } catch { return void (page.isConnected && add(page, h('h1', 'Server'), h('div.panel', h('p', 'This page couldn\'t be fetched. Check that the server is running and this device is connected, then try again.'), h('button.btn.main', { onclick: () => location.reload() }, 'Try again')))); }
-  if (page.isConnected) room.open(page, tab, arg);
+// Pages have moved since the first version. Old links and bookmarks still arrive at the right place.
+const MOVED = { overview: 'status', connect: 'devices', reports: 'problems', log: 'problems', voice: 'options', settings: 'options' }, FIRST = { log: 'log', voice: 'recorded' };
+export const roomPath = (tab = '', arg = '') => { const to = MOVED[tab] || tab || 'status', part = arg || FIRST[tab]; return '#/' + to + (part ? '/' + part : ''); };
+export function serverPage(page, tab, arg) {
+  if (S.user?.owner && !S.user.inside) return void location.replace('/server.html' + roomPath(tab, arg));
+  add(page, h('h1', 'Server'), h('p', 'Only the server\'s owner can open this page.'));
 }

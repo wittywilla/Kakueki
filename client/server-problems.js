@@ -1,0 +1,38 @@
+// Something's wrong: what people have reported, and what the server has written down.
+import { h, fill, api, S, sheet, toast, copyText } from './core.js';
+import { act, ask, day, docs, empty, near, out, plural, when } from './server-ui.js';
+
+export const problems = async (d, again) => h('div.cols.even', h('div', await reports(again)), h('div', log(d, again)));
+
+const KIND = { problem: 'Problem', lesson: 'Lesson mistake', idea: 'Idea' }; let showing = 'open';
+async function reports(again) {
+  const { reports: all } = await api('admin/reports'), box = h('div'), desk = S.user.desktop, some = s => all.filter(r => (r.status === 'done') === (s === 'done')), tabs = h('div.pick', { role: 'group', 'aria-label': 'Which reports to show' }), draw = () => {
+    fill(tabs, [['open', 'To read'], ['done', 'Done']].map(([k, t]) => h('button.btn', { type: 'button', id: 'sv-show-' + k, 'aria-pressed': String(showing === k), onclick: () => { showing = k; draw(); document.getElementById('sv-show-' + k).focus(); } }, `${t} (${some(k).length})`)));
+    fill(box, some(showing).length ? h('ul.reports', some(showing).map(r => one(r, again))) : showing === 'done' ? empty('Nothing here yet', 'Reports you mark as done are kept here.') : empty(all.length ? 'All read' : 'No reports', desk ? 'If you spot a problem or a mistake, send one from the learning app: Settings > Report an issue. It\'s kept here, and you choose whether to post it.' : 'People can send you one from Settings > Report an issue. They see exactly what\'s in it first, and only you can read it here.'));
+  }; draw(); return h('section.panel', { id: 'sv-reports' }, h('header.bar', h('h2', 'Reports'), all.length > 0 && tabs), box);
+}
+const one = (r, again) => h('li', h('header', h('span.tag', KIND[r.kind]), h('h3', r.name || 'Someone'), h('small', when(r.ts))), h('p.words', r.text), r.logs ? h('details', { id: 'sv-logs' + r.id }, h('summary', 'Technical details they chose to send'), h('pre.logbox', { tabindex: 0 }, r.logs)) : h('p.muted', 'Sent without technical details.'),
+  h('div.acts', r.status === 'open' ? act('Mark as done', async () => { await api('admin/report', { id: r.id, done: true }); toast('Marked as done.'); await again(); }) : act('Open again', async () => { await api('admin/report', { id: r.id, done: false }); await again(); }), act('Post to GitHub…', () => toGitHub(r, again)), act('Delete…', async () => { if (await ask('Delete this report?', `From ${r.name || 'someone'}, ${when(r.ts)}. You can't undo this.`, 'Delete it', { danger: true })) { await api('admin/report', { id: r.id, remove: true }); await again(); } }, '.warn.end')));
+// The owner edits the text, then posts it from GitHub's own page. The server never holds a GitHub key.
+async function toGitHub(r, again) {
+  const i = await api('admin/issue?id=' + r.id), title = h('input.type', { id: 'gh-t', value: i.title, maxlength: 120 }), text = h('textarea.type', { id: 'gh-b', rows: 6 }, i.text), withLogs = h('input', { type: 'checkbox', checked: !!i.logs, disabled: !i.logs, onchange: () => show() }), withServer = h('input', { type: 'checkbox', checked: false, disabled: !i.server, onchange: () => show() }), all = h('textarea.type.logbox', { id: 'gh-l', rows: 8, spellcheck: false });
+  const show = () => { all.value = [i.version, withLogs.checked && `\n[App]\n${i.logs}`, withServer.checked && `\n[Server]\n${i.server}`].filter(Boolean).join('\n'); }; show();
+  const whole = () => `${text.value.trim()}\n\n<details><summary>Technical details</summary>\n\n\`\`\`text\n${all.value.replaceAll('```', "'''").trim()}\n\`\`\`\n</details>\n`;
+  const close = sheet('Post to GitHub', h('form.form.report', { onsubmit: async e => {
+    e.preventDefault(); const full = whole(), link = b => `${i.url}?title=${encodeURIComponent(title.value)}&body=${encodeURIComponent(b)}`; let url = link(full);
+    if (url.length > 7500) { url = link('Paste the report here. It was too long for the link, so Kakueki copied it for you.'); if (!await copyText(full)) return toast('This is too long to send. Shorten the technical details.'); }
+    open(url, '_blank', 'noopener'); close(); if (await ask('Did you post it?', 'If you posted the issue on GitHub, you can mark this report as done.', 'Yes, mark as done')) { await api('admin/report', { id: r.id, done: true }); again(); }
+  } }, h('h2', 'Post to GitHub'), h('p', h('strong', 'Anyone can read issues on GitHub. '), 'Check there\'s nothing private below. The reporter\'s name isn\'t included.'), h('label', { for: 'gh-t' }, 'Title'), title, h('label', { for: 'gh-b' }, 'Description'), text,
+    h('label.switch', withLogs, h('span', h('strong', 'Include the app\'s log'), h('small', i.logs ? 'What the reporter chose to send.' : 'The reporter didn\'t send one.'))), h('label.switch', withServer, h('span', h('strong', 'Include the server\'s log'), h('small', i.server ? 'Warnings and errors from within half an hour of the report.' : 'It has no errors from around that time.'))),
+    h('label', { for: 'gh-l' }, 'Technical details, exactly as they\'ll be posted'), all, h('button.btn.main.wide', 'Open GitHub'), h('small', 'GitHub opens with everything filled in. Nothing is posted until you press its button. You\'ll need a GitHub account.')));
+}
+
+const LEVEL = { info: ['', ''], warn: ['Warning', 'look'], error: ['Error', 'bad'] }; let only = false;
+function log(d, again) {
+  const wrap = (...x) => h('section.panel', { id: 'sv-log' }, h('header.bar', h('h2', 'Server log'), h('p.muted', out(docs(d, 'SERVER', 'log'), 'About the log'))), ...x);
+  const list = h('ol.log', { tabindex: 0, 'aria-label': 'Log' }), find = h('input.type', { type: 'search', id: 'sv-logfind', placeholder: 'Find in the log', 'aria-label': 'Find in the log' }), tell = h('p.muted', { role: 'status' }), bad = d.log.filter(l => l.level !== 'info').length, text = ls => ls.map(l => `${new Date(l.ts).toLocaleTimeString('en-GB')} ${l.level === 'info' ? '' : l.level.toUpperCase() + ' '}${l.text}`).join('\n'); let shown = [];
+  if (!d.log.length) return wrap(empty('Nothing yet', 'Kakueki hasn\'t written anything down since it started.'));
+  const draw = () => { const q = find.value.trim().toLowerCase(); shown = d.log.filter(l => (!only || l.level !== 'info') && (!q || l.text.toLowerCase().includes(q))); fill(list, shown.map((l, i) => [(!i || day(l.ts) !== day(shown[i - 1].ts)) && h('li.logday', near(l.ts)), h('li', { 'data-tone': LEVEL[l.level][1] || null }, h('time', new Date(l.ts).toLocaleTimeString('en-GB')), h('span', LEVEL[l.level][0] && h('b', LEVEL[l.level][0] + ' '), l.text))])); list.hidden = !shown.length; tell.textContent = !shown.length ? (only && !q ? 'No warnings or errors.' : 'Nothing matches.') : `${plural(shown.length, 'line')}. The newest is at the bottom.`; list.scrollTop = list.scrollHeight; };
+  find.oninput = draw; setTimeout(() => { list.scrollTop = list.scrollHeight; }); draw();
+  return wrap(h('div.form', h('div.logbar', find, h('label.switch', h('input', { type: 'checkbox', id: 'sv-only', checked: only, onchange: e => { only = e.target.checked; draw(); } }), h('span', h('strong', 'Only problems'), h('small', bad ? plural(bad, 'warning or error', 'warnings and errors') : 'None so far')))), tell, list, h('div.acts', act('Refresh', again, '', { id: 'sv-logagain' }), h('button.btn', { type: 'button', onclick: async () => { toast(await copyText(text(shown)) ? `Copied ${plural(shown.length, 'line')}` : 'Couldn\'t copy. Select the lines instead.'); } }, 'Copy these lines')), h('small', 'Addresses, email addresses and folder names are hidden. It\'s kept in memory only, and starts again when Kakueki does.')));
+}
