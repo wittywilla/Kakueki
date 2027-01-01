@@ -13,7 +13,7 @@ export function earned(list, facts, have, content, now = Date.now()) {
   const stops = memo.stops = new Map(content.stations.map(s => [stopKey(s), s])), RANK = ['finish', 'pass', 'top'], days = () => (memo.sorted ??= [...get('days')].sort());
   const nth = (values, n) => (values.length >= n ? [...values].sort((a, b) => a - b)[n - 1] : null);
   const WHEN = {
-    scene: e => first((scenes().get(e.id) || []).filter(r => e.ending === undefined || r.ending === e.ending)), any: e => first(e.of.flatMap(id => scenes().get(id) || [])), story: e => { const r = stories().get(e.id); return r ? r.last || now : null; },
+    scene: e => first((scenes().get(e.id) || []).filter(r => e.ending === undefined || r.ending === e.ending)), any: e => first(e.of.flatMap(id => scenes().get(id) || [])), all: e => { const each = e.of.map(id => first(scenes().get(id) || [])); return each.length && each.every(t => t !== null) ? Math.max(...each) : null; }, story: e => { const r = stories().get(e.id); return r ? r.last || now : null; },
     stop: e => { const s = stops.get(e.id); if (!s?.items.length) return null; const met = get('met'); return s.items.every(i => met.has(i)) ? Math.max(...s.items.map(i => met.get(i))) : null; },
     line: e => { const own = content.stations.filter(s => s.line === e.id && !s.own); return own.length && own.every(s => held('stop:' + stopKey(s))) ? Math.max(...own.map(s => out.get('stop:' + stopKey(s)) ?? have.get('stop:' + stopKey(s)))) : null; },
     days: e => (days().length >= e.n ? noon(days()[e.n - 1]) : null), date: e => { const d = days().find(x => (e.on.length === 5 ? x.slice(5) : x) === e.on); return d ? noon(d) : null; },

@@ -48,7 +48,7 @@ export function checkDesign(d, { ours = false } = {}) {
 // How a stamp is earned.
 const LEVEL = /^N[1-5]$/, day = s => { const m = /^(?:(\d{4})-)?(\d\d)-(\d\d)$/.exec(s ?? ''); if (!m) return false; const t = new Date(Date.UTC(+(m[1] || 2024), m[2] - 1, +m[3])); return t.getUTCMonth() === m[2] - 1 && t.getUTCDate() === +m[3]; }, name = s => typeof s === 'string' && s.length > 0 && s.length <= 80 && clean(s), count = n => Number.isInteger(n) && n > 0 && n <= 100000;
 const WAYS = {
-  scene: e => name(e.id) && (e.ending === undefined || name(e.ending)) && { id: e.id, ...(e.ending !== undefined && { ending: e.ending }) }, any: e => Array.isArray(e.of) && e.of.length > 0 && e.of.length <= 200 && e.of.every(name) && { of: [...e.of] }, story: e => name(e.id) && { id: e.id }, stop: e => name(e.id) && { id: e.id }, line: e => name(e.id) && { id: e.id },
+  scene: e => name(e.id) && (e.ending === undefined || name(e.ending)) && { id: e.id, ...(e.ending !== undefined && { ending: e.ending }) }, any: e => Array.isArray(e.of) && e.of.length > 0 && e.of.length <= 200 && e.of.every(name) && { of: [...e.of] }, all: e => WAYS.any(e), story: e => name(e.id) && { id: e.id }, stop: e => name(e.id) && { id: e.id }, line: e => name(e.id) && { id: e.id },
   days: e => count(e.n) && { n: e.n }, words: e => count(e.n) && { n: e.n }, date: e => day(e.on) && { on: e.on }, writing: e => ['hiragana', 'katakana'].includes(e.set) && { set: e.set },
   exam: e => LEVEL.test(e.level) && ['done', 'pass'].includes(e.result) && { level: e.level, result: e.result }, graded: e => name(e.level) && ['finish', 'pass', 'top'].includes(e.stamp) && { level: e.level, stamp: e.stamp }, hand: () => ({}),
 };

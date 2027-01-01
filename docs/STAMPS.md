@@ -79,6 +79,7 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 |---|---|---|
 | `{ when: 'scene', id, ending }` | There's a row in `scenes`. Without `ending`, any will do | `last` |
 | `{ when: 'any', of }` | There's a row for any of these scenes | The earliest |
+| `{ when: 'all', of }` | There's a row for every one of these scenes, up to 200 | The last one |
 | `{ when: 'story', id }` | There's a row in `journeys` | `last` |
 | `{ when: 'stop', id }` | Everything at the stop has been answered once, right or wrong | The last thing met |
 | `{ when: 'line', id }` | Every stop on the line has its stamp, except the owner's own | The last stop |

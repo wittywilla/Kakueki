@@ -41,6 +41,10 @@ test('stamps are earned by what was done', () => {
   const days = n => Array.from({ length: n }, (_, i) => new Date(i * 9 * DAY).toISOString().slice(0, 10)); assert.ok(ids({ days: days(30) }).includes('days:30'), 'days needn\'t be in a row'); assert.ok(!ids({ days: days(29) }).includes('days:30'));
   assert.ok(ids({ scenes: [{ id: 'a-supa', ending: 'bargain', last: 7 }] }).some(i => i.startsWith('s:') || i.includes('a-supa')));
 });
+test('a whole season needs every episode, and is dated by the last', () => {
+  const s = { id: 's:season', earn: checkEarn({ when: 'all', of: ['a', 'b'] }) }, go = scenes => earned([s], facts({ scenes }), new Map(), content); assert.deepEqual(go([{ id: 'a', ending: 'done', last: 9 }]), []); assert.deepEqual(go([{ id: 'a', ending: 'done', last: 9 }, { id: 'b', ending: 'done', last: 4 }]), [{ id: 's:season', ts: 9 }]);
+  for (const of of [[], 'a', [5]]) assert.throws(() => checkEarn({ when: 'all', of })); assert.ok(!OWN_WAYS.includes('all'));
+});
 test('a stamp once earned is never looked at again', () => { const have = new Map([['days:1', 1]]); assert.ok(!ids({ days: ['2026-01-01'] }, have).includes('days:1')); });
 test('a stop keeps its stamp when its number changes', () => { const s = content.stations.find(s => s.line === 'N5'); assert.equal(stopKey({ ...s, id: 'N5-99' }), stopKey(s)); });
 test('an owner\'s stamp has limits', () => {
