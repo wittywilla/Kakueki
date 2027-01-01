@@ -20,7 +20,7 @@ kakueki-pack = { path = "../pack", optional = true }
 kakueki-server = { path = "../server" }
 open = "5.4.5"
 rusqlite = { version = "0.44.0", features = ["bundled"] }
-rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+rustls = { version = "0.23.49", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
 serde_json = "1.0.158"
 tauri = { version = "2.13.1", default-features = false, features = ["wry", "compression", "common-controls-v6", "objc-exception", "webview-data-url"] }
 tauri-plugin-single-instance = "2.5.5"

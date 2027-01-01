@@ -1,11 +1,8 @@
 //! Voice programs an owner can run beside Kakueki. The VOICEVOX engine says anything that isn't recorded, and whisper.cpp's whisper-server listens.
 //! Both answer only on this computer. Follows server/engines.js and the parts of server/voice.js that aren't the recorded voice.
-use crate::{AnyError, Ask, Fail, Request, Response, Server, accounts::digest, beat};
+use crate::{AnyError, Fail, Request, Response, accounts::digest, beat, log};
 use serde_json::{Value, json};
 use std::{collections::HashMap, env, ffi::{OsStr, OsString}, fs, path::{Path, PathBuf}, process::{Child, Command, Stdio}, sync::{Arc, Mutex, MutexGuard, mpsc}, thread, time::{Duration, Instant}};
-
-/// Answers a request that belongs here, or gives None. Everything here needs `Speech`, so it's empty until the server holds one.
-pub(crate) fn route(_s: &Server, _a: &Ask) -> Result<Option<Response>, Fail> { Ok(None) }
 
 // ---- Speaking and listening
 // These voices ask for permission first when a company is involved, for commercial use, or for games. Kakueki leaves them out so nobody has to ask.
@@ -32,8 +29,7 @@ type Made = Arc<Mutex<Option<Option<Vec<u8>>>>>;
 pub struct Speech { tts: String, stt: String, cache: PathBuf, web: ureq::Agent, known: Mutex<(Option<Vec<Value>>, Option<Instant>)>, busy: Mutex<HashMap<String, Made>> }
 
 fn hold<T>(m: &Mutex<T>) -> MutexGuard<'_, T> { m.lock().unwrap_or_else(|e| e.into_inner()) }
-/// rustls would rather have aws-lc-rs, which also guards against future quantum computers. Nothing secret goes through here, and ring is far easier to build on Windows.
-#[allow(deprecated)] pub(crate) fn tls() -> ureq::tls::TlsConfigBuilder { ureq::tls::TlsConfig::builder().unversioned_rustls_crypto_provider(Arc::new(rustls::crypto::ring::default_provider())) }
+pub(crate) fn tls() -> ureq::tls::TlsConfigBuilder { ureq::tls::TlsConfig::builder().unversioned_rustls_crypto_provider(Arc::new(rustls::crypto::aws_lc_rs::default_provider())) }
 /// A plain web client: no proxy, because everything it talks to is at home, and nothing kept open, because a program may have stopped since.
 pub(crate) fn web() -> ureq::config::ConfigBuilder<ureq::typestate::AgentScope> {
     ureq::Agent::config_builder().http_status_as_error(false).proxy(None).max_idle_connections(0).user_agent("kakueki").tls_config(tls().build())
@@ -84,8 +80,8 @@ impl Speech {
         let mut what = vec![json!(text), json!(kana), id.clone(), if speed == 1.0 { json!(1) } else { json!(speed) }]; if text.encode_utf16().count() < 3 || beat::spelled(text) != text { what.push("beat".into()); }
         let key = digest(&Value::Array(what).to_string()); let file = self.cache.join(format!("{key}.wav")); if let Ok(b) = fs::read(&file) { return Some(b); }
         let made = hold(&self.busy).entry(key.clone()).or_default().clone(); let mut made = hold(&made); if let Some(r) = &*made { return r.clone(); }
-        let r = self.make(text, kana, &id.to_string(), speed).inspect_err(|e| eprintln!("The voice engine couldn't say a line: {e}")).ok();
-        if let Some(b) = &r { let part = file.with_extension("wav.part"); let _ = fs::create_dir_all(&self.cache).and_then(|()| fs::write(&part, b)).and_then(|()| fs::rename(&part, &file)).inspect_err(|e| eprintln!("A spoken line couldn't be kept: {e}")); }
+        let r = self.make(text, kana, &id.to_string(), speed).inspect_err(|e| log::warn(format!("The voice engine couldn't say a line: {e}"))).ok();
+        if let Some(b) = &r { let part = file.with_extension("wav.part"); let _ = fs::create_dir_all(&self.cache).and_then(|()| fs::write(&part, b)).and_then(|()| fs::rename(&part, &file)).inspect_err(|e| log::warn(format!("A spoken line couldn't be kept: {e}"))); }
         *made = Some(r.clone()); hold(&self.busy).remove(&key); r
     }
     /// kana uses the engine's accent notation (ハ'シ), so the pitch exercises play exactly the melody being taught.
@@ -102,7 +98,7 @@ impl Speech {
         let no = |s| Fail::new(s, "Speech recognition isn't responding."); if self.stt.is_empty() { return Err(no(503)); }
         let edge = format!("----kakueki{}", crate::accounts::hex(&crate::accounts::random::<12>())); let mut b = format!("--{edge}\r\nContent-Disposition: form-data; name=\"file\"; filename=\"speech.wav\"\r\nContent-Type: audio/wav\r\n\r\n").into_bytes(); b.extend(wav);
         for (k, v) in [("language", "ja"), ("response_format", "json"), ("temperature", "0")] { b.extend(format!("\r\n--{edge}\r\nContent-Disposition: form-data; name=\"{k}\"\r\n\r\n{v}").bytes()); } b.extend(format!("\r\n--{edge}--\r\n").bytes());
-        let heard = self.post(&format!("{}/inference", self.stt), &format!("multipart/form-data; boundary={edge}"), Some(&b)).and_then(|b| Ok(serde_json::from_slice::<Value>(&b)?)).inspect_err(|e| eprintln!("Speech recognition failed: {e}")).map_err(|_| no(502))?;
+        let heard = self.post(&format!("{}/inference", self.stt), &format!("multipart/form-data; boundary={edge}"), Some(&b)).and_then(|b| Ok(serde_json::from_slice::<Value>(&b)?)).inspect_err(|e| log::warn(format!("Speech recognition failed: {e}"))).map_err(|_| no(502))?;
         Ok(crate::text(&heard, "text").trim_matches(|c: char| c.is_whitespace() || c == '\u{feff}').into())
     }
 

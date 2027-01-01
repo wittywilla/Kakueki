@@ -21,8 +21,8 @@ if-addrs = "0.16.0"
 pbkdf2 = "0.13.0"
 percent-encoding = "2.3.2"
 regex-lite = "0.1.9"
-# The voice programs, and one look at this computer's own https address. ring, because aws-lc-rs needs more tools to build on Windows.
-rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+# The voice programs, and one look at this computer's own https address.
+rustls = { version = "0.23.49", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
 rusqlite = { version = "0.44.0", features = ["bundled"] }
 scrypt = "0.12.0"
 serde = { version = "1.0.230", features = ["derive"] }
@@ -31,7 +31,7 @@ sha1 = "0.11.0"
 sha2 = "0.11.3"
 socket2 = { version = "0.6.7", features = ["all"] }
 tokio = { version = "1.55.1", features = ["rt-multi-thread", "net", "sync", "fs", "time", "macros"] }
-# AWS-LC, because rustls no longer recommends ring. Certificates come from Mozilla's list, built in.
+# AWS-LC everywhere, because rustls no longer recommends ring. Certificates come from Mozilla's list, built in.
 tokio-rustls = { version = "0.26.6", default-features = false, features = ["aws_lc_rs", "tls12"] }
 tokio-util = { version = "0.7.20", features = ["io"] }
 ureq = { version = "3.6.1", default-features = false, features = ["rustls-no-provider", "rustls-webpki-roots"] }

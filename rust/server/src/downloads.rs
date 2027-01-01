@@ -1,5 +1,5 @@
 //! Fetching the voice, the listening model and the optional extras, and finding what's already here. Follows server/recordings.js, listening.js and extras.js.
-use crate::{Ask, Fail, Response, Server, body, db, fetch::{Trouble, Want, fetch, gather}, voice::{Voice, packs}};
+use crate::{Ask, Fail, Response, Server, body, fetch::{Trouble, Want, fetch, gather}, log, voice::{Voice, packs}};
 use serde::Deserialize;
 use serde_json::{Map, Value, json};
 use std::{collections::HashMap, fs, panic::{AssertUnwindSafe, catch_unwind}, path::{Path, PathBuf}, process::{Command, Stdio}, sync::{Arc, Mutex, MutexGuard, RwLock}, thread, time::Duration};
@@ -43,7 +43,7 @@ impl Downloads {
     fn start(self: &Arc<Self>, k: &str, work: impl FnOnce(&Downloads) -> Result<(), Sorry> + Send + 'static) {
         { let mut all = self.jobs(); let j = all.entry(k.into()).or_default(); if j.busy { return; } *j = Job { busy: true, fresh: j.fresh, ..Job::default() }; }
         let (me, key) = (self.clone(), k.to_string());
-        let end = move |me: &Downloads, r: Result<(), Sorry>| { let error = r.err().map(|Sorry(say, why)| { eprintln!("The {key} download failed: {why}"); say }); me.note(&key, |j| { j.busy = false; j.unpacking = false; j.error = error; }); };
+        let end = move |me: &Downloads, r: Result<(), Sorry>| { let error = r.err().map(|Sorry(say, why)| { log::warn(format!("The {key} download failed: {why}")); say }); me.note(&key, |j| { j.busy = false; j.unpacking = false; j.error = error; }); };
         let late = end.clone(); if let Err(e) = thread::Builder::new().name("download".into()).spawn(move || { let r = catch_unwind(AssertUnwindSafe(|| work(&me))).unwrap_or_else(|_| Err(plain(STOPPED))); end(&me, r); }) { late(self, Err(e.into())); }
     }
 
@@ -60,7 +60,7 @@ impl Downloads {
         self.start("voice", move |d| {
             let dir = &d.voices[0]; let refused = |n| if n == 404 { "The voice isn't on GitHub yet. Try again later.".into() } else { format!("GitHub answered {n}. Try again later.") };
             fetch(&Want::new(&f.url, f.bytes, &f.sha256), &dir.join("voice.part"), &dir.join(&f.name), &|n| d.note("voice", |j| j.done = n)).map_err(|e| sorry(e, GITHUB, refused))?;
-            d.look(); for old in packs(dir) { if !old.ends_with(&f.name) { let _ = fs::remove_file(old); } } println!("The voice is ready."); Ok(())
+            d.look(); for old in packs(dir) { if !old.ends_with(&f.name) { let _ = fs::remove_file(old); } } log::info("The voice is ready."); Ok(())
         }); true
     }
     fn voice_status(&self) -> Value {
@@ -83,7 +83,7 @@ impl Downloads {
                 }
                 sum += f.bytes; d.note("listening", |j| j.done = sum);
             }
-            println!("Sound-by-sound listening is ready."); Ok(())
+            log::info("Sound-by-sound listening is ready."); Ok(())
         }); true
     }
     pub fn listening_status(&self) -> Value {
@@ -101,7 +101,7 @@ impl Downloads {
             let want = Want { within: Duration::from_secs(4 * 3600), ..Want::new(&f.url, f.bytes, &f.sha256) };
             gather(&want, &file, &|n| d.note(&p, |j| j.done = n)).map_err(|e| sorry(e, GITHUB, |n| format!("GitHub answered {n}. Try again later.")))?;
             d.note(&p, |j| j.unpacking = true); let out = unpack(&file, &new).and_then(|_| Ok(fs::rename(&new, dir.join(&p))?)); let _ = fs::remove_file(&file); let _ = fs::remove_dir_all(&new); out?;
-            d.note(&p, |j| j.fresh = true); let (are, them) = if p == "voices" { ("extra voices are", "them") } else { ("speech recognition is", "it") }; println!("The {are} downloaded. Restart Kakueki to use {them}."); Ok(())
+            d.note(&p, |j| j.fresh = true); let (are, them) = if p == "voices" { ("extra voices are", "them") } else { ("speech recognition is", "it") }; log::info(format!("The {are} downloaded. Restart Kakueki to use {them}.")); Ok(())
         }); true
     }
     fn extras_status(&self) -> Value { self.want.extras.iter().map(|(p, f)| { let j = self.job(p); json!({ "part": p, "ready": self.engines.join(p).exists(), "busy": j.busy, "bytes": f.bytes, "done": j.done, "error": j.error, "fresh": j.fresh, "unpacking": j.unpacking }) }).collect() }
@@ -117,16 +117,14 @@ fn unpack(file: &Path, dir: &Path) -> Result<(), Sorry> {
 /// Windows has no extras to fetch.
 #[cfg(not(unix))] fn free(_: &Path) -> Option<u64> { None }
 
-/// Answers a request that belongs here, or gives None. Only the owner may ask, but without their password again.
+/// Answers a request that belongs here, or gives None. admin.rs has already checked that it's the owner.
 pub(crate) fn route(s: &Server, a: &Ask) -> Result<Option<Response>, Fail> {
     if !matches!(a.key.as_str(), "GET /api/admin/voice" | "POST /api/admin/get-voice" | "POST /api/admin/get-listening" | "POST /api/admin/get-extra") { return Ok(None); }
-    if db::count(&s.db(), "SELECT min(id) FROM users", [])? != a.user.id { return Err(Fail::new(403, "Only the server's owner can do that.")); }
     let d = &s.downloads; let b = if a.r.method == "POST" { body(a.r)? } else { Value::Null }; let or = |yes: bool, no: &str| if yes { Ok(()) } else { Err(Fail::new(400, no)) };
     Ok(Some(Response::json(200, &match a.key.as_str() {
         "POST /api/admin/get-voice" => { or(d.get_voice(), "This version doesn't have a voice to download.")?; d.voice_status() }
         "POST /api/admin/get-listening" => { or(d.get_listening(), "This version doesn't have that download.")?; d.listening_status() }
         "POST /api/admin/get-extra" => { or(d.get_extra(b["part"].as_str().unwrap_or("")), "That download isn't available for this computer.")?; json!({ "extras": d.extras_status() }) }
-        // engines.rs will know about the voice programs. Until then there are none.
-        _ => json!({ "voices": 0, "recorded": d.voice_status(), "extras": d.extras_status(), "held": [], "speech": false, "setUp": { "speak": false, "listen": false } }),
+        _ => { let p = s.programs(); json!({ "voices": p.speech.engine_voices().len(), "recorded": d.voice_status(), "extras": d.extras_status(), "held": p.held, "speech": p.speech.hears(), "setUp": p.speech.set_up() }) }
     })))
 }

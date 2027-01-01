@@ -61,7 +61,7 @@ jobs:
         run: |
           cargo clippy --locked --all-targets -- -D warnings
           cargo test --locked
-          cargo build --locked -p kakueki-server --example serve
+          cargo build --locked -p kakueki-server -p kakueki-course --examples
           cargo build --locked -p kakueki-program
           node --test test/*.test.js
 
@@ -77,7 +77,7 @@ jobs:
       - name: Find what stops the window
         if: failure() && runner.os == 'Windows'
         run: |
-          for s in none menu zoom theme watch menu,zoom,theme,watch; do echo "== without $s"; KAKUEKI_TEST_SKIP=$s timeout 90 node test/inside.mjs --app target/drive/release/kakueki --only window 2>&1 | head -12 || true; done
+          for s in none menu zoom theme watch menu,zoom,theme,watch; do echo "== without $s"; KAKUEKI_TEST_SKIP=$s timeout 90 node test/inside.mjs --app target/drive/release/kakueki.exe --only window 2>&1 | head -12 || true; done
       - name: Try the window on Linux
         if: runner.os == 'Linux'
         # The machine has no loudspeaker, so sound goes to a pretend one.

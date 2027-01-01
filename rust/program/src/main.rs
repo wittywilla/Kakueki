@@ -3,7 +3,7 @@
 #[allow(dead_code)] // nothing downloads an update yet
 mod update;
 
-use kakueki_server::{AnyError, Config, Server, http::serve};
+use kakueki_server::{AnyError, Config, Server, admin::Host, engines, http::{finish, serve}, log};
 use std::{env, net::IpAddr, path::PathBuf, process::ExitCode, sync::Arc};
 
 const HELP: &str = "Kakueki, to study Japanese in your browser.
@@ -29,11 +29,15 @@ async fn main() -> ExitCode { match run().await { Ok(()) => ExitCode::SUCCESS, E
 async fn run() -> Result<(), AnyError> {
     let Some(a) = read(env::args().skip(1), |k| env::var(k).ok())? else { return Ok(()) };
     std::fs::create_dir_all(&a.data).map_err(|e| format!("Kakueki can't use the folder {}: {e}", a.data.display()))?; let files = kakueki_pack::unpack(include_bytes!(concat!(env!("OUT_DIR"), "/pack.bin")), env!("KAKUEKI_PACK"), &a.data.join("app"))?;
-    let l = std::net::TcpListener::bind((a.host, a.port)).map_err(|e| format!("Kakueki can't use port {}: {e}. Another program may have it. Choose another with --port.", a.port))?; l.set_nonblocking(true)?;
-    let open = || Server::open(Config { client: files.join("client"), course: files.join("course"), strokes: files.join("strokes.json"), data: a.data.clone(), voice: vec![], desktop: false, isolated: true }).map(Arc::new);
+    let l = std::net::TcpListener::bind((a.host, a.port)).map_err(|e| format!("Kakueki can't use port {}: {e}. Another program may have it. Choose another with --port.", a.port))?; l.set_nonblocking(true)?; let l = Arc::new(tokio::net::TcpListener::from_std(l)?);
+    let open = || -> Result<Arc<Server>, AnyError> {
+        let s = Server::open(Config { client: files.join("client"), course: files.join("course"), strokes: files.join("strokes.json"), data: a.data.clone(), voice: vec![], desktop: false, isolated: true })?; s.with_programs(engines::set_up(&a.data, &[], Arc::new(|t| log::info(t)))); let s = Arc::new(s); let weak = Arc::downgrade(&s);
+        s.hosted_by(Host { signup: env::var("ALLOW_SIGNUP").is_ok_and(|v| v == "1"), restart: Some(Arc::new(move || if let Some(s) = weak.upgrade() { s.stop(); })) }); Ok(s)
+    };
     let mut server = open()?; println!("Kakueki {} is running at http://{}:{}", env!("CARGO_PKG_VERSION"), if a.host.is_unspecified() { "localhost".into() } else { a.host.to_string() }, l.local_addr()?.port());
     // The server stops when it's asked to restart. Then it's opened again, on the same port. Ctrl+C or the system's own stop ends the program.
-    loop { let end = { let s = server.clone(); let going = serve(tokio::net::TcpListener::from_std(l.try_clone()?)?, server); tokio::pin!(going); tokio::select! { r = &mut going => { r?; false } _ = asked_to_end() => { s.stop(); going.await?; true } } }; if end { return Ok(()); } server = open()?; }
+    loop { let end = { let s = server.clone(); let going = serve(l.clone(), server.clone()); tokio::pin!(going); tokio::select! { r = &mut going => { r?; false } _ = asked_to_end() => { s.stop(); going.await?; true } } }; let gone = finish(server).await; if end { return Ok(()); }
+        if !gone { return Err("Kakueki couldn't restart, because it's still finishing something. Start it again.".into()); } server = open()?; }
 }
 async fn asked_to_end() {
     #[cfg(unix)] { let mut t = tokio::signal::unix::signal(tokio::signal::unix::SignalKind::terminate()).unwrap(); tokio::select! { _ = tokio::signal::ctrl_c() => {} _ = t.recv() => {} } }

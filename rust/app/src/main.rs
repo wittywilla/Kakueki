@@ -8,7 +8,7 @@ mod rules;
 
 use ask::{Level, ask, browse, sorry, tell};
 use carry::Carried;
-use kakueki_server::{AnyError, Config, Server, http};
+use kakueki_server::{AnyError, Config, Gone, Server, admin::Host, engines, http, log};
 use rules::{Area, Home, ID, answer_of, connect_page, explain, is_note, looks_like_kakueki, may_ask, opens_outside, pick_port, place, server_address};
 use serde_json::{Value, json};
 use std::{fs, path::{Path, PathBuf}, sync::{Arc, Mutex, RwLock, atomic::{AtomicU64, Ordering::SeqCst}}, time::{Duration, Instant}};
@@ -24,7 +24,7 @@ const LONG: Duration = Duration::from_secs(45);
 /// The server on this computer, while it runs. Clearing `stay` and stopping the server frees the port.
 struct Own { stay: Arc<Mutex<bool>>, now: Arc<Mutex<Option<Arc<Server>>>> }
 /// What the app knows while it's open.
-struct App { home: PathBuf, files: PathBuf, notes: Mutex<Value>, /** The address the window is kept on. */ at: RwLock<Url>, own: Mutex<Option<Own>>, /** This time's port, once it's chosen. */ port: Mutex<Option<u16>>, zoom: Mutex<i32>, loads: AtomicU64, moves: AtomicU64 }
+struct App { home: PathBuf, files: PathBuf, notes: Mutex<Value>, /** The address the window is kept on. */ at: RwLock<Url>, own: Mutex<Option<Own>>, /** Ends when the last server has closed its files. */ last: Mutex<Option<Gone>>, /** This time's port, once it's chosen. */ port: Mutex<Option<u16>>, zoom: Mutex<i32>, loads: AtomicU64, moves: AtomicU64 }
 impl App {
     fn note(&self, k: &str) -> Value { self.notes.lock().unwrap()[k].clone() }
     fn remember(&self, k: &str, v: Value) { let mut n = self.notes.lock().unwrap(); if v.is_null() { n.as_object_mut().unwrap().remove(k); } else { n[k] = v; } save(&self.home, &n); }
@@ -72,7 +72,7 @@ fn start(app: &AppHandle, home: PathBuf, portable: bool) -> Result<(), AnyError>
     #[cfg(feature = "portable")] let files = kakueki_pack::unpack(include_bytes!(concat!(env!("OUT_DIR"), "/pack.bin")), env!("KAKUEKI_PACK"), &home.join("app"))?;
     #[cfg(not(feature = "portable"))] let files = app.path().resource_dir()?.join("inside");
     let other = notes["server"].as_str().and_then(server_address);
-    app.manage(App { home, files, notes: Mutex::new(notes), at: RwLock::new(other.clone().unwrap_or(Url::parse("http://127.0.0.1/")?)), own: Mutex::new(None), port: Mutex::new(None), zoom: Mutex::new(0), loads: AtomicU64::new(0), moves: AtomicU64::new(0) });
+    app.manage(App { home, files, notes: Mutex::new(notes), at: RwLock::new(other.clone().unwrap_or(Url::parse("http://127.0.0.1/")?)), own: Mutex::new(None), last: Mutex::new(None), port: Mutex::new(None), zoom: Mutex::new(0), loads: AtomicU64::new(0), moves: AtomicU64::new(0) });
     if other.is_none() { app.state::<App>().remember("server", Value::Null); if !use_own(app)? { quit(app); return Ok(()); } }
     if !drive::skip("menu") { app.set_menu(menu::build(app, other.is_some())?)?; } window(app)
 }
@@ -103,9 +103,9 @@ fn use_own(app: &AppHandle) -> Result<bool, AnyError> {
     let Some(first) = open_server(app) else { return Ok(false) }; let own = Own { stay: Arc::new(Mutex::new(true)), now: Arc::new(Mutex::new(Some(first.clone()))) }; let (stay, seen, app2) = (own.stay.clone(), own.now.clone(), app.clone());
     *me.at.write().unwrap() = Url::parse(&format!("http://127.0.0.1:{port}/"))?; *me.own.lock().unwrap() = Some(own);
     // The server stops when it's asked to restart, and then it's opened again on the same port. `l` holds the port in between.
-    async_runtime::spawn(async move { let mut server = first; loop {
-        let Ok(listener) = l.try_clone().and_then(tokio::net::TcpListener::from_std) else { break }; if let Err(e) = http::serve(listener, server.clone()).await { eprintln!("{e}"); tokio::time::sleep(Duration::from_secs(1)).await; }
-        *seen.lock().unwrap() = None; drop(server); if !*stay.lock().unwrap() { break; }
+    async_runtime::spawn(async move { let mut server = first; let l = match tokio::net::TcpListener::from_std(l) { Ok(l) => Arc::new(l), Err(e) => { log::error(e); return quit(&app2); } }; loop {
+        if let Err(e) = http::serve(l.clone(), server.clone()).await { eprintln!("{e}"); tokio::time::sleep(Duration::from_secs(1)).await; }
+        *seen.lock().unwrap() = None; http::finish(server).await; if !*stay.lock().unwrap() { break; }
         let (tx, rx) = tokio::sync::oneshot::channel(); let app3 = app2.clone(); let _ = app2.run_on_main_thread(move || { let _ = tx.send(open_server(&app3)); });
         match rx.await { Ok(Some(s)) => { *seen.lock().unwrap() = Some(s.clone()); if !*stay.lock().unwrap() { break; } server = s; } _ => { quit(&app2); break; } }
     } });
@@ -114,8 +114,15 @@ fn use_own(app: &AppHandle) -> Result<bool, AnyError> {
 fn open_server(app: &AppHandle) -> Option<Arc<Server>> {
     let me = app.state::<App>(); #[cfg(feature = "drive")] let (voice, isolated) = (drive::voice(), std::env::var_os("KAKUEKI_TEST_APART").is_none()); #[cfg(not(feature = "drive"))] let (voice, isolated) = (vec![], true);
     loop {
-        match Server::open(Config { client: me.files.join("client"), course: me.files.join("course"), strokes: me.files.join("strokes.json"), data: me.home.join("data"), voice: voice.clone(), desktop: true, isolated }) {
-            Ok(s) => return Some(Arc::new(s)),
+        // Two servers must never have the same files open. The last one is nearly always gone by now.
+        let end = Instant::now() + Duration::from_secs(10); let busy = loop { match &*me.last.lock().unwrap() { Some(g) if !g.yet() => {} _ => break false } if Instant::now() > end { break true; } std::thread::sleep(Duration::from_millis(20)); };
+        #[cfg(feature = "drive")] drive::note("opening", if busy { "while the last one is still there" } else { "alone" });
+        let config = Config { client: me.files.join("client"), course: me.files.join("course"), strokes: me.files.join("strokes.json"), data: me.home.join("data"), voice: voice.clone(), desktop: true, isolated };
+        match if busy { Err("Kakueki is still finishing something. Wait a moment, then try again.".into()) } else { Server::open(config) } {
+            Ok(s) => {
+                s.with_programs(engines::set_up(&me.home.join("data"), &voice, Arc::new(|t| log::info(t)))); *me.last.lock().unwrap() = Some(s.gone()); let s = Arc::new(s); let weak = Arc::downgrade(&s);
+                s.hosted_by(Host { signup: false, restart: Some(Arc::new(move || if let Some(s) = weak.upgrade() { s.stop(); })) }); return Some(s);
+            }
             Err(e) => match ask(Level::Error, "Kakueki can't open its files", &format!("Your progress is in a folder on this computer, and nothing in it was deleted.\n\n{e}"), &["Try again", "Open the data folder", "Quit"]) { 0 => {} 1 => { ask::folder(&me.home); return None; } _ => return None },
         }
     }
@@ -231,7 +238,7 @@ fn use_this_computer(app: &AppHandle) {
 /// If a Kakueki answers there. Certificates are judged the way the system does it, so a home server's own certificate works if this computer trusts it. Redirects aren't followed.
 #[allow(deprecated)] // ring has no protection against future quantum computers. This only reads a public page, and sends nothing of the person's.
 fn status(at: &Url) -> bool {
-    use ureq::tls::{RootCerts, TlsConfig}; let tls = TlsConfig::builder().root_certs(RootCerts::PlatformVerifier).unversioned_rustls_crypto_provider(Arc::new(rustls::crypto::ring::default_provider())).build();
+    use ureq::tls::{RootCerts, TlsConfig}; let tls = TlsConfig::builder().root_certs(RootCerts::PlatformVerifier).unversioned_rustls_crypto_provider(Arc::new(rustls::crypto::aws_lc_rs::default_provider())).build();
     let r = ureq::Agent::config_builder().timeout_global(Some(Duration::from_secs(10))).max_redirects(0).tls_config(tls).build().new_agent().get(at.join("api/status").unwrap().as_str()).call();
     r.ok().filter(|r| r.status() == 200).and_then(|mut r| r.body_mut().with_config().limit(1 << 20).read_to_string().ok()).and_then(|t| serde_json::from_str(&t).ok()).is_some_and(|s| looks_like_kakueki(&s))
 }

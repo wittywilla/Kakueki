@@ -1,10 +1,10 @@
-// The parts of the app a first look doesn't reach: node rust/test/inside.mjs --app <test build> [--only move,servers,window,boxes]
+// The parts of the app a first look doesn't reach: node rust/test/inside.mjs --app <test build> [--only move,servers,window,owner,boxes]
 // Questions are answered by the test, nothing opens a browser, and the "older version" is a folder made by the real Node server.
 import assert from 'node:assert/strict';
 import { spawn } from 'node:child_process';
 import { createHash } from 'node:crypto';
 import { cpSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs';
-import { createServer } from 'node:net';
+import { connect, createServer } from 'node:net';
 import { tmpdir } from 'node:os';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -54,11 +54,22 @@ const parts = {
     const port = +new URL(await a.js('location.origin')).port; for (let i = 0; i < 3; i++) { await a.restart(); assert.ok(!await isFree(port)); await until('the server again', () => a.js(`fetch('/api/state').then(r=>r.json()).then(s=>s.user?.name==='Smoke')`).catch(() => false)); } ok('its server can restart');
     await a.size(900, 640); await until('the size to be kept', () => notes(home).window?.width === 900); await a.close(); a = await launch(exe, home); await until('the size', async () => Math.abs(await a.js('innerWidth') - 900) < 3); await a.close(); ok('the window size is remembered');
   },
+  // The owner's page, worked with its own buttons: a restart, then a restored backup.
+  async owner() {
+    const home = join(dir, 'owner'), a = await launch(exe, home); await signUp(a); const port = +new URL(await a.js('location.origin')).port;
+    const go = async tab => { await a.js(`(location.hash='#/server/${tab}',1)`); }, state = p => a.js(`fetch('/api/${p}').then(r=>r.json())`), opened = async () => (await a.notes()).filter(n => n.startsWith('opening ')), fresh = async () => { await until('the page to come back', async () => await a.js(`window.__was===undefined&&document.readyState==='complete'`).catch(() => false), 40000); };
+    const learn = id => a.js(`(async()=>{const item=(await (await fetch('/api/content')).json()).items.find(i=>i.kind==='kana').id;return (await fetch('/api/reviews',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({reviews:[{id:'${id}',item,skill:'recognise',rating:3,ts:Date.now()}]})})).status})()`);
+    await go('backups'); await a.click('Back up now'); await a.see('Confirm it'); await a.js(`(()=>{const e=document.getElementById('sv-pw');e.value=${JSON.stringify(PW)};e.dispatchEvent(new Event('input',{bubbles:true}))})()`); await a.click('Continue'); await until('the backup', async () => (await state('admin')).backups.length === 1); assert.equal(await learn('own-1'), 200); assert.equal((await state('state')).cards.length, 1);
+    const was = (await state('admin')).started, half = connect(port, '127.0.0.1'); half.on('error', () => {}); half.write('POST /api/reviews HTTP/1.1\r\nHost: x\r\nContent-Length: 500\r\n\r\n{"rev');
+    await go('overview'); await a.js('(window.__was=1)'); await a.click('Restart Kakueki'); await a.see('Anyone studying will lose'); await a.click('Restart'); await fresh(); half.destroy(); const now = await state('admin'); assert.ok(now.started > was); assert.equal((await state('state')).cards.length, 1); assert.deepEqual(await opened(), ['opening alone', 'opening alone']); ok('Restart on the owner\'s page: the old server is gone before the new one opens, and progress is kept');
+    await go('backups'); await a.see('Saved backups'); await a.js('(window.__was=1)'); await a.js(`[...document.querySelectorAll('.svacts button')].filter(b=>b.innerText.trim()==='Restore').at(-1).click()`); await a.see('goes back to how it was'); await a.js(`document.querySelector('#sheet-root dialog button.main').click()`); await a.see('Confirm it'); await a.js(`(()=>{const e=document.getElementById('sv-pw');e.value=${JSON.stringify(PW)};e.dispatchEvent(new Event('input',{bubbles:true}))})()`); await a.click('Continue'); await fresh(); assert.equal((await state('state')).cards.length, 0); assert.equal((await state('state')).user.name, 'Smoke');
+    await a.restart(); await until('the server again', async () => (await state('admin').catch(() => ({}))).started > now.started); assert.equal((await state('state')).cards.length, 0); assert.ok((await state('admin')).backups.some(b => b.name.startsWith('before-restore-'))); assert.ok(!(await opened()).some(o => o !== 'opening alone')); assert.equal(await learn('own-2'), 200); await a.close(); ok('Restore brings the old progress back, and it\'s still there after another restart');
+  },
 };
 // A real box, answered with a real key press. It comes to the front, so it's only for computers nobody is using: --only boxes
 parts.boxes = async () => {
   const home = join(dir, 'boxes'), port = await freePort(), s = createServer(); mkdirSync(home); writeFileSync(join(home, 'desktop.json'), JSON.stringify({ port })); await new Promise(r => s.listen(port, '127.0.0.1', r)); let hand;
   const a = await launch(exe, home, { env: { KAKUEKI_TEST_REAL_BOXES: '1' }, started: k => { hand = presser(k.pid); } }).catch(e => { throw new Error(e.message + '\n' + hand.said()); }).finally(() => hand.stop()); assert.ok(hand.pressed(), 'no box was answered'); assert.deepEqual(await a.asked(), ['Another program is using Kakueki\'s usual address']); await a.close(); s.close(); ok('a real box appears, and a key press answers it');
 };
-let bad = false; for (const k of o.only ? o.only.split(',') : ['move', 'servers', 'window']) try { await parts[k](); } catch (e) { bad = true; console.error(`\nFAILED (${k}): ${e.stack}`); } for (const k of kids) k.kill('SIGKILL'); await wait(300);
+let bad = false; for (const k of o.only ? o.only.split(',') : ['move', 'servers', 'window', 'owner']) try { await parts[k](); } catch (e) { bad = true; console.error(`\nFAILED (${k}): ${e.stack}`); } for (const k of kids) k.kill('SIGKILL'); await wait(300);
 try { rmSync(dir, { recursive: true, force: true, maxRetries: 10, retryDelay: 300 }); } catch {} if (!bad) console.log('\nThe app works from the inside.'); process.exit(bad ? 1 : 0);
