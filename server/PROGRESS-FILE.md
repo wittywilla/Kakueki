@@ -71,7 +71,7 @@ If a name is in an object twice, the last one counts. Names such as `__proto__` 
 
 **Better informed.** A card with `reps` 1 and `s` of 20 or more is a guess: it comes from "I already know this", not from an answer. A guess in the file never replaces anything. A guess here gives way to any card in the file that isn't one, even if that card is weaker. Otherwise the file's card needs both more `reps` and a higher `s`.
 
-**Settings** fill gaps and never replace a choice: `level` if it's N5 to N1, `line` and `start` if the course has that line or stop, `furigana` if it's `smart`, `always` or `never`, and `romaji` and `kanjiKana` if they're true or false. They're only used if the file adds something.
+**Settings** fill gaps and never replace a choice: `level` if it's N5 to N1, `line` if the course has that line, `start` if it's a word or character in one of the course's stops (an item's id such as `c:あ`, not a stop's id; an id that has changed is followed to its new one first), `furigana` if it's `smart`, `always` or `never`, and `romaji` and `kanjiKana` if they're true or false. They're only used if the file adds something.
 
 **Nothing else changes.** There are no new rows in `reviews`, `wallet` or `exams`. Anything competitive should count from those three, and then a file can't touch it.
 

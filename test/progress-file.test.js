@@ -79,3 +79,11 @@ test('a renamed story stays marked, and one that\'s done on either side counts',
   const { app, who } = await open(t), a = await who('Owner'); app.db.exec("INSERT INTO journeys VALUES(1,'old',1,1,1,1); INSERT INTO brought VALUES(1,'j:old'); INSERT INTO scenes VALUES(1,'qa','won',1,1); INSERT INTO brought VALUES(1,'s:qa:won')"); applyMoves(app.db, new Map([['j:old', 'j:new'], ['s:qa', 's:qb']]), ':memory:'); assert.deepEqual(app.db.prepare('SELECT mark FROM brought ORDER BY mark').all().map(r => r.mark), ['j:new', 's:qb:won']); assert.equal((await state(a)).wallet.points, 0);
   const j = [{ id: 'st', best: 1, total: 1, times: 1, last: NOW }], side = brought => readBackup(JSON.stringify(file({ journeys: j, ...(brought && { brought }) })), fail), put = (x, y) => combine(combine(nothing(), x, { now: NOW }), y, { now: NOW }), m = ['j:st']; assert.deepEqual([put(side(m), side(m)), put(side(m), side()), put(side(), side(m))].map(o => [o.brought, pointsOf(o)]), [[m, 0], [[], 30], [[], 30]]);
 });
+
+test('the place to start comes along as the first item of a stop, never as a stop\'s own id', async t => {
+  const { app, who } = await open(t), c = app.content, st = c.stations.filter(s => s.line === 'N5')[3], now = Date.now(), cards = [card(st.items[0], 5, 2, { last: now - DAY, due: now + DAY })];
+  for (const [name, start, want] of [['One', st.items[0], st.items[0]], ['Two', st.id, undefined], ['Three', 'nowhere', undefined], ['Four', 7, undefined]]) {
+    const a = await who(name); assert.equal((await a('load', { id: 'start-test-1', file: JSON.stringify(file({ settings: { line: 'N5', start }, cards })) })).status, 200); assert.equal((await state(a)).settings.start, want, name);
+    await a('load/undo', { id: 'start-test-1' }); assert.equal((await state(a)).settings.start, undefined);
+  }
+});

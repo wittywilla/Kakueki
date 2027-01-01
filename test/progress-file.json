@@ -779,7 +779,7 @@
     "settings": {
      "level": "N5",
      "line": "N5",
-     "start": "nowhere",
+     "start": "s1",
      "furigana": "always",
      "romaji": "yes",
      "theme": "dark",
@@ -808,6 +808,91 @@
     "settings": {
      "line": "N5",
      "furigana": "always"
+    },
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 1,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "the place to start is an item in a stop, under its new name if it has one",
+   "now": 1799582400000,
+   "moves": [
+    [
+     "old",
+     "b"
+    ]
+   ],
+   "mine": {},
+   "file": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     }
+    ],
+    "settings": {
+     "start": "old"
+    }
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {
+     "start": "b"
     },
     "marks": [],
     "summary": {
