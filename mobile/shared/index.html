@@ -7,16 +7,27 @@
 <title>Kakueki</title>
 <link rel="stylesheet" href="connect.css">
 </head>
-<body>
+<body class="wait">
 <div class="sky" aria-hidden="true"><i class="star s1"></i><i class="star s2"></i><i class="star s3"></i><i class="star s4"></i><i class="star s5"></i></div>
 <main>
   <section class="stand"><img class="mike" id="mike" src="mike-wave.svg" alt="Mike the cat, waving"><div class="track" aria-hidden="true"></div></section>
   <section class="card">
-    <div class="band" aria-hidden="true"><b lang="ja">各駅</b><span>Kakueki</span></div>
+    <div class="band" aria-hidden="true"><b lang="ja">各駅</b><span id="name">Kakueki</span></div>
 
     <form id="ask" novalidate>
       <h1 id="title" tabindex="-1">Connect to your server</h1>
-      <p id="intro">Kakueki runs on your own computer, and this app connects to it.</p>
+      <div class="note" data-for="lite">
+        <p><b><span id="who">This app</span> needs a Kakueki server.</b> That's Kakueki running on a computer, yours or someone else's.</p>
+        <p>Don't have one? Get the full Kakueki app instead. It has everything inside.</p>
+        <button type="button" data-open="https://github.com/wittywilla/Kakueki/releases">Get the full app</button>
+      </div>
+      <div class="note" data-for="full" hidden>
+        <p><b>You don't need a server.</b> Everything is already in this app.</p>
+        <button type="button" data-inside>Study on this device</button>
+      </div>
+      <p data-for="full" hidden>With a server, you can edit lessons, share Kakueki with family, and see the same progress on all your devices.</p>
+      <p data-for="full" hidden>Progress on this device and on a server are separate. Switching doesn't copy or delete either one.</p>
+      <p id="intro" hidden></p>
       <label for="address">Server address</label>
       <input id="address" type="url" inputmode="url" autocomplete="off" autocapitalize="none" autocorrect="off" spellcheck="false" enterkeyhint="go" aria-describedby="hint problem">
       <small id="hint">Such as 192.168.1.20:4649. To find yours, open <b>Settings &gt; Manage this server &gt; Connect</b> on the server computer.</small>
@@ -25,7 +36,7 @@
       <button class="main" id="go">Connect</button>
       <button type="button" id="scan" hidden>Scan the code</button>
       <button type="button" id="find">Find it on my Wi-Fi</button>
-      <button type="button" class="quiet" id="keep" hidden>Go back</button>
+      <button type="button" class="quiet" id="keep" hidden>Keep using this server</button>
     </form>
 
     <div id="plain" hidden>
@@ -41,14 +52,18 @@
       <p id="why" role="status"></p>
       <p class="where" id="where"></p>
       <button type="button" class="main" id="again">Try again</button>
+      <div class="note" data-for="full" hidden>
+        <p>You can study without it. Progress on this device is separate, and what's on your server stays there.</p>
+        <button type="button" data-inside>Study on this device</button>
+      </div>
       <button type="button" id="change">Use another server</button>
     </div>
   </section>
 
   <section class="more" id="more">
-    <h2>No server yet?</h2>
-    <button type="button" id="demo">Try the demo</button>
-    <button type="button" data-open="https://github.com/wittywilla/Kakueki/blob/alpha/docs/INSTALL.md">Set one up</button>
+    <h2 id="none">No server yet?</h2>
+    <button type="button" id="demo" data-for="lite">Try the demo</button>
+    <button type="button" data-open="https://github.com/wittywilla/Kakueki/blob/alpha/docs/INSTALL.md">Set up a server</button>
   </section>
 </main>
 <script src="address.js"></script>

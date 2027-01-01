@@ -94,13 +94,13 @@ function openWindow() {
 const load = () => win?.loadURL(home + '/').catch(() => {}); // did-fail-load has the answer
 async function lost() {
   if (!notes.server) { await new Promise(r => setTimeout(r, 1000)); return load(); } // our own server is restarting
-  const pick = ask({ type: 'warning', message: 'Kakueki can\'t reach that server', detail: `${notes.server} isn't answering. Check that it's on and that you're connected.`, buttons: ['Try again', 'Use this computer instead', 'Quit'], cancelId: 2 });
+  const pick = ask({ type: 'warning', message: 'Kakueki can\'t reach that server', detail: `${notes.server} isn't answering. Check that it's on and that you're connected. You can study on this computer without it, but progress here is separate.`, buttons: ['Try again', 'Study on this computer', 'Quit'], cancelId: 2 });
   if (pick === 0) load(); else if (pick === 1) await useThisComputer(); else app.quit();
 }
 
 // ---- Another Kakueki server
 function askServer(more = {}) {
-  if (!asking) { asking = new BrowserWindow({ parent: win || undefined, width: 520, height: 400, resizable: false, minimizable: false, maximizable: false, fullscreenable: false, title: 'Use another Kakueki server', webPreferences: SAFE }); asking.setMenuBarVisibility(false); asking.on('closed', () => { asking = null; }); }
+  if (!asking) { asking = new BrowserWindow({ parent: win || undefined, width: 520, height: 440, resizable: false, minimizable: false, maximizable: false, fullscreenable: false, title: 'Connect to a Kakueki server', webPreferences: SAFE }); asking.setMenuBarVisibility(false); asking.on('closed', () => { asking = null; }); }
   asking.loadURL(connectPage({ value: notes.server || '', ...more })).catch(() => {});
 }
 async function connect(text) {
@@ -114,7 +114,7 @@ async function useThisComputer() { if (!notes.server) return; remember({ server:
 // ---- The menu
 function menu() {
   const go = hash => () => { show(); win?.webContents.executeJavaScript(`location.hash = ${JSON.stringify(hash)}`).catch(() => {}); }, web = (label, url) => ({ label, click: () => shell.openExternal(url) }), line = { type: 'separator' };
-  const settings = { label: 'Settings…', accelerator: 'CmdOrCtrl+,', click: go('#/settings') }, others = [{ label: 'Use another Kakueki server…', click: () => askServer() }, ...(notes.server ? [{ label: 'Go back to this computer', click: useThisComputer }] : [])];
+  const settings = { label: 'Settings…', accelerator: 'CmdOrCtrl+,', click: go('#/settings') }, others = [{ label: 'Connect to a Kakueki server…', click: () => askServer() }, ...(notes.server ? [{ label: 'Study on this computer', click: useThisComputer }] : [])];
   return Menu.buildFromTemplate([
     ...(mac ? [{ label: 'Kakueki', submenu: [{ role: 'about' }, line, settings, ...others, line, { role: 'services' }, line, { role: 'hide' }, { role: 'hideOthers' }, { role: 'unhide' }, line, { role: 'quit' }] }] : [{ label: '&File', submenu: [settings, ...others, line, { role: 'quit' }] }]),
     { label: '&Edit', submenu: [{ role: 'undo' }, { role: 'redo' }, line, { role: 'cut' }, { role: 'copy' }, { role: 'paste' }, { role: 'selectAll' }] },
