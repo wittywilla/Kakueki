@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<data-extraction-rules>
+    <!-- Only what's listed is copied, so sign-ins, the chosen server, caches and everything a server's page stored stay on this device. Android 8 to 11 read backup_before_12.xml instead. -->
+    <cloud-backup><include domain="file" path="backup/" /></cloud-backup>
+    <device-transfer><include domain="file" path="backup/" /></device-transfer>
+</data-extraction-rules>
