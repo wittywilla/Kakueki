@@ -50,5 +50,5 @@ The first version for people to try.
 - 31 new manga, 71 in all.
 - A fresh look for the map, stops, Progress and the end of each lesson, and a welcome that has you reading your first Japanese word within seconds.
 - On super-ultrawide (32:9) screens, the app sits between Mike's platform and a picnic under the blossom.
-- A full read-through of all the Japanese by a second AI: about 155 corrections to phrasing, politeness, readings, notes and quiz choices. A native speaker's check is still to come.
+- A full read-through of all the Japanese by a second AI: 165 corrections to phrasing, politeness, readings, notes and quiz choices. A native speaker's check is still to come.
 - Optional downloads for extra voices (VOICEVOX) and speech recognition (Kotoba-Whisper).
