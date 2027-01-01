@@ -68,7 +68,7 @@
 - 丁寧[ていねい] すぎて 困[こま]る こと は ない でしょう 。|You can’t really be too polite, can you?
 = それ が 、 小石[こいし] に も 道[みち] を お譲[ゆず]り して しまい 、 改札[かいさつ] まで 一時間[いちじかん] かかりました 。|Well, I also gave way to a pebble, and it took me an hour to reach the gates.
 - 直[なお]さなくて いい と 思[おも]います 。|I wouldn’t fix it.
-= 恐悦至極[きょうえつしごく] に 存[ぞん]じ奉[たてまつ]り … ピッ 。 失礼[しつれい] 、 悪化[あっか] しました 。|I am most humbly and exceedingly honoured to… Beep. Excuse me, it’s got worse.
+= お言葉[ことば] に 甘[あま]えて 、 当面[とうめん] は この まま 稼働[かどう] いたします 。 ピッ 。|Then I’ll take you at your word and carry on as I am for now. Beep.
 
 @ ponkotsu1-dream | ponkotsu | N1 | do:charge,stand,tickets,sit
 > ロボット が 夢[ゆめ] を 見[み]る か 、 と いう 議論[ぎろん] が ある そう です が 、 昨晩[さくばん] は 改札口[かいさつぐち] が 三千[さんぜん] ある 駅[えき] でした 。|I hear there’s a debate about whether robots dream. Last night, mine was a station with three thousand ticket gates.
@@ -110,7 +110,7 @@
 - 下[お]ろしたい と 思[おも]う こと は ？|Do you ever want to put it down?
 = 重荷[おもに] と 呼[よ]べば 重荷[おもに] 、 我[わ]が家[や] と 呼[よ]べば 我[わ]が家[や] 。 呼[よ]び名[な] 一[ひと]つ で 、 存外[ぞんがい] 軽[かる]く なる もの です 。|Call it a burden and it’s a burden. Call it home and it’s home. A change of name makes it surprisingly light.
 - 説得力[せっとくりょく] が 違[ちが]います ね 。|It means more coming from you.
-= 説得力[せっとくりょく] も 、 敷金[しききん] も 礼金[れいきん] も 、 込[こ]み で ございます 。|Wisdom, deposit and key money, all included.
+= 恐[おそ]れ入[い]ります 。 何[なに]しろ 、 引[ひ]っ越[こ]し の 経験[けいけん] は 一度[いちど] も ございません が 。|You’re too kind. Though I must admit, I’ve never once moved house.
 
 @ mimi1-listen | mimi | N1
 > 聞[き]き上手[じょうず] って 言[い]われる けど 、 この 耳[みみ] で 聞[き]き下手[べた] だったら 、 もう 看板倒[かんばんだお]れ だ よ ね 。|People call me a good listener. But with these ears, it’d be false advertising if I weren’t.
@@ -218,25 +218,25 @@
 = 書[か]きました よ 。 読[よ]み返[かえ]したら 、 「 塩[しお] 、 いい 感[かん]じ に 」 と あって 。 血[ち] は 争[あらそ]えません 。|I did. When I read it back, it said “salt, until it feels right”. It runs in the blood.
 
 @ haruko1-photo | haruko | N1
-> 古[ふる]い アルバム を 繰[く]って いたら 、 この ホーム で 撮[と]った 一枚[いちまい] が 出[で]て きて ね 。 後[うし]ろ に 、 若[わか]かりし 日[ひ] の ポンコツさん が 写[うつ]り込[こ]んで いた の 。|I was leafing through an old album and came across a photo taken on this platform. There in the background was Ponkotsu, in younger days.
-- 今[いま] と 変[か]わって いました か 。|Any different from now?
-= それ が 寸分[すんぶん] 違[たが]わず 。 向[む]こう は 歳[とし]=:age を 取[と]らない のに 、 ネジ だけ 年相応[としそうおう] に 緩[ゆる]む の ねえ 。|Not one bit. Ponkotsu never ages, but those screws have loosened in keeping with the years.
-- 見[み]て みたい です 。|I’d love to see it.
-= 今度[こんど] 持[も]って くる わ 。 ただし 、 私[わたし] の 髪型[かみがた] に ついて は 不問[ふもん] に 付[ふ]す こと 。|I’ll bring it next time. On condition that nothing is said about my hair.
+> 推理小説[すいりしょうせつ] は 、 犯人[はんにん] より も 時刻表[じこくひょう] の 方[ほう] が 気[き] に なって しまう んです 。 乗[の]り換[か]え が 三分[さんぷん] で は 、 さすが に 無理[むり] が ある だろう 、 と 。|With mystery novels, I’m drawn less to the culprit than to the timetable. Changing trains in three minutes? Surely that’s pushing it, I think.
+- 実際[じっさい] に 試[ため]した こと は ？|Have you ever tried it out?
+= あります 。 本[ほん] を 片手[かたて] に 走[はし]りました が 、 間[ま]に合[あ]いません でした 。 犯人[はんにん] は 、 相当[そうとう] な 健脚[けんきゃく] です 。|I have. I ran for it with the book in one hand, and I didn’t make it. The culprit must be quite the athlete.
+- 楽[たの]しみ方[かた] が 独特[どくとく] です ね 。|That’s a unique way to enjoy them.
+= よく 言[い]われます 。 おかげ で 、 この 路線[ろせん] の 時刻表[じこくひょう] は ほぼ 頭[あたま] に 入[はい]って います 。|So I’m told. Thanks to that, I know this line’s timetable almost by heart.
 
 @ haruko1-goodbye | haruko | N1 | time:evening,day
-> この 歳[とし]=:age に なる と 、 「 また ね 」 の 一言[ひとこと] が 、 約束[やくそく] と いう より 贈[おく]り物[もの] に 思[おも]える の 。|At my age, “see you again” feels less like a promise and more like a gift.
-- じゃあ 、 何度[なんど] でも 言[い]います 。 また ね 。|Then I’ll say it as often as you like. See you again.
-= まあ 、 大盤振[おおばんぶ]る舞[ま]い ねえ 。 では お返[かえ]し に 、 また ね 。|My, how generous. Then here’s one in return. See you again.
-- 含[ふく]み の ある 言葉[ことば] です ね 。|There’s a lot in those words.
-= 深刻[しんこく] に 取[と]らないで 。 来週[らいしゅう] も 再来週[さらいしゅう] も 、 ここ で ようかん を 食[た]べる 予定[よてい] だ から 。|Don’t take it too seriously. I plan to be here eating sweet bean jelly next week, and the week after that.
+> 終点[しゅうてん] で 降[お]りる と 、 折[お]り返[かえ]し の 電車[でんしゃ] が もう 待[ま]って いる 。 あの 光景[こうけい] が 、 どう に も 好[す]き な んです 。|You get off at the last stop, and the train back is already waiting. I can’t help loving that sight.
+- 終[お]わり が 始[はじ]まり に なる んです ね 。|The end turns into a beginning.
+= ええ 。 もっとも 、 私[わたし] の 場合[ばあい] は 、 帰[かえ]り に もう 一冊[いっさつ] 読[よ]める と いう だけ の 話[はなし] です が 。|Yes. Though in my case, it only means I can fit in another book on the way home.
+- 終着駅[しゅうちゃくえき] に は 趣[おもむき] が あります よ ね 。|There’s something special about a terminus.
+= あります ね 。 駅[えき] ごと に 、 静[しず]けさ の 質[しつ] が 違[ちが]う んです 。|There is. Every station is quiet in its own way.
 
 @ haruko1-spring | haruko | N1 | season:spring
-> 花[はな] は 散[ち]り際[ぎわ] が 見事[みごと] だ と いう けれど 、 私[わたし] は 葉桜[はざくら] に 肩入[かたい]れ して しまう の 。|They say blossom is at its finest as it falls, but I’ve always had a soft spot for the green leaves that come after.
+> 花[はな] は 散[ち]り際[ぎわ] が 見事[みごと] だ と いいます が 、 私[わたし] は 葉桜[はざくら] に 肩入[かたい]れ して しまう んです 。|They say blossom is at its finest as it falls, but I’ve always had a soft spot for the green leaves that come after.
 - 誰[だれ] も 見上[みあ]げなく なる 頃[ころ] です ね 。|That’s when everyone stops looking up.
-= そう 。 注目[ちゅうもく] を 浴[あ]びた 後[あと] 、 黙々[もくもく] と 葉[は] を 広[ひろ]げる 姿[すがた] が 、 いじらしくて ねえ 。|Exactly. After all that attention, it quietly gets on with growing its leaves. I find it rather touching.
+= そう な んです 。 注目[ちゅうもく] を 浴[あ]びた 後[あと] も 、 黙々[もくもく] と 葉[は] を 広[ひろ]げて いく 。 なかなか できる こと で は ありません 。|It is. Even after all that attention, it quietly gets on with growing its leaves. Not everyone could do that.
 - 毛虫[けむし] に は ご用心[ようじん] を 。|Watch out for caterpillars.
-= 先日[せんじつ] 、 帽子[ぼうし] に 一匹[いっぴき] お招[まね]き して いました 。 礼儀正[れいぎただ]しい 子[こ] でした よ 。|I had one as a guest on my hat the other day. A very well-mannered child.
+= 先日[せんじつ] 、 帽子[ぼうし] に 一匹[いっぴき] 乗[の]って いました 。 終点[しゅうてん] まで 一緒[いっしょ] でした よ 。|I had one on my hat the other day. We rode to the end of the line together.
 
 @ haru1-thesis | haru | N1
 > 卒論[そつろん] の テーマ 、 「 駅[えき] における 無駄[むだ] な 時間[じかん] の 効用[こうよう] 」 に した 。 目下[もっか] 、 鋭意[えいい] 実地調査中[じっちちょうさちゅう] 。|My thesis is on “the benefits of wasted time at stations”. I’m currently hard at work on the field research.

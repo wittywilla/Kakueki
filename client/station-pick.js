@@ -1,7 +1,7 @@
 // Which exchange somebody at My Station starts with. Nothing here touches the screen.
 import { partOf } from './station-life.js';
 
-const EASIER = { N1: ['N2', 'N3'], N2: ['N3', 'N4'], N3: ['N4'], N4: ['N5'] };
+const EASIER = { N1: ['N2', 'N3'], N2: ['N3', 'N4'], N3: ['N4'], N4: ['N5'], N5: ['NEW'] };
 const inDates = (range, key) => { const [a, b = a] = range.split('..'), d = key.slice(5); return a <= b ? d >= a && d <= b : d >= a || d <= b; };
 // Does this exchange fit who it is, what they're doing and when? now: { do, m, season, key, came }
 export function fits(t, id, level, now, m) {

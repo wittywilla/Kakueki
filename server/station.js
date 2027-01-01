@@ -3,7 +3,7 @@ import { existsSync, readFileSync, readdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { parseTokens, hasJapanese } from '../client/text.js';
 import { WHO } from '../client/station-life.js';
-const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], cut = s => s.split('|').map(x => x.trim()), bare = jp => parseTokens(jp).some(t => t.segs.some(s => !s.r && /[\p{Script=Han}々〆ヶ[\]]/u.test(s.t)));
+const LEVELS = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'], cut = s => s.split('|').map(x => x.trim()), bare = jp => parseTokens(jp).some(t => t.segs.some(s => !s.r && /[\p{Script=Han}々〆ヶ[\]]/u.test(s.t)));
 // What an exchange can depend on. Everything is optional, and everything given has to fit.
 const WHEN = { do: /^[a-z]+(,[a-z]+)*$/, time: /^(morning|day|evening|night)(,(morning|day|evening|night))*$/, season: /^(spring|summer|autumn|winter)(,(spring|summer|autumn|winter))*$/, date: /^\d\d-\d\d(\.\.\d\d-\d\d)?$/, knows: /^[a-z-]+$/ }, FLAGS = ['first', 'came', 'again'];
 export function parseStation(text, file = '') {

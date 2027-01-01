@@ -2,9 +2,9 @@
 import test from 'node:test'; import assert from 'node:assert/strict';
 import { loadContent } from '../server/content.js'; import { parseStation } from '../server/station.js'; import { spokenIds } from '../server/course.js';
 import { parseTokens, hasJapanese } from '../client/text.js'; 
-import { fits, choose, linesOf } from '../client/station-pick.js'; import { STATION_STAMPS, STATION_SCENES } from '../client/stamp-station.js'; import { PEOPLE, doing } from '../client/station-people.js'; import { WHO, dayPlan, partOf, segAt } from '../client/station-life.js';
+import { fits, choose, linesOf } from '../client/station-pick.js'; import { STATION_STAMPS, STATION_SCENES } from '../client/stamp-station.js'; import { PEOPLE, doing } from '../client/station-people.js'; import { WORDS, addJa, addedJa, calledJa, trainsJa, awayJa, whenJa, doingJa, romaji } from '../client/station-ja.js'; import { WHO, dayPlan, partOf, segAt } from '../client/station-life.js';
 const PARTICLES = new Set('は が を に で へ と も の や か ね よ な から まで より です でした ます だ'.split(' '));
-const c = loadContent('/nonexistent'), all = c.spoken.station, LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], vocab = new Map(c.items.filter(i => i.word || i.phrase).map(i => [i.word || i.phrase, i])), grammar = new Set(c.items.filter(i => i.kind === 'grammar').map(i => i.word || i.phrase)), { words } = c.spoken;
+const c = loadContent('/nonexistent'), all = c.spoken.station, LEVELS = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'], vocab = new Map(c.items.filter(i => i.word || i.phrase).map(i => [i.word || i.phrase, i])), grammar = new Set(c.items.filter(i => i.kind === 'grammar').map(i => i.word || i.phrase)), { words } = c.spoken;
 
 test('everyone has plenty to say at every level, and a first hello of their own', () => {
   for (const lv of LEVELS) for (const id of WHO) { const mine = all.filter(t => t.who === id && t.levels.includes(lv)); assert.equal(mine.filter(t => t.first).length, 1, `${id} ${lv} first`); assert.ok(mine.filter(t => !t.first).length >= 2, `${id} ${lv}`); assert.ok(mine.some(t => !t.first && !t.when && !t.came), `${id} ${lv} needs something for any moment`); }
@@ -30,6 +30,16 @@ test('people introduce themselves once, and notice what you told them', () => {
   const m = MEM(), steady = () => .5; let t = choose(all, 'mike', 'N5', NOW, m, steady); assert.ok(t.first); m.met.mike = { n: 1 }; m.seen[t.id] = 1;
   for (let i = 0; i < 30; i++) assert.ok(!choose(all, 'mike', 'N5', { ...NOW, at: NOW.at + i }, m).first); m.knows.push('tea'); assert.equal(choose(all, 'mike', 'N5', NOW, m, steady).id, 'mike5-tea');
   assert.ok(!all.filter(t => t.when?.knows).some(t => !all.some(u => linesOf(u).some(l => l.keep === t.when.knows))), 'nobody remembers something you can\'t have said');
+});
+test('everything the page says can be said in Japanese, with a reading on every kanji', () => {
+  const bare = s => parseTokens(s).some(t => t.segs.some(x => !x.r && /[\p{Script=Han}々]/u.test(x.t))), good = s => { assert.ok(hasJapanese(s), s); assert.ok(!bare(s), s); assert.doesNotMatch(s, /undefined|[a-z]{3}/, s); };
+  for (const s of [...Object.values(WORDS), addJa(3), addedJa(3), calledJa('ミケ'), trainsJa([['local', 'うみねこ', '12:10'], ['express', 'こもれび', false]]), ...['train', 'home', 'diner', 'office'].flatMap(x => ['', 'soon', '12:30'].map(b => awayJa('ミケ', x, b)))]) good(s);
+  for (let h = 0; h < 24; h++) good(whenJa(new Date(2027, 0, 3 + h % 7, h), '12:10')); const seen = new Map(); for (let i = 0; i < 60; i++) for (const l of Object.values(dayPlan(new Date(Date.UTC(2027, 0, 1 + i * 6)).toISOString().slice(0, 10)).people)) for (const s of l) if (!s.off) seen.set(doing(s), doingJa(s, { mike: 'ミケ' }));
+  for (const [en, ja] of seen) { good(ja); assert.match(ja, /ます$/); if (!en.startsWith('standing') && !en.startsWith('chatting')) assert.doesNotMatch(ja, /立\[た\]って/, en); }
+});
+test('newcomers get short lines, and the sounds are spelled the way they are said', () => {
+  const mine = all.filter(t => t.levels.includes('NEW')); for (const t of mine) { assert.deepEqual(t.levels, ['NEW']); for (const l of linesOf(t)) { assert.ok(parseTokens(l.jp).filter(k => !k.punct).length <= 9, `${t.id}: ${l.jp}`); assert.match(romaji(l.jp), /^[“…A-Za-z0-9 .,!?”-]+$/, romaji(l.jp)); } }
+  assert.equal(romaji('こんにちは 。 ミケ です 。'), 'Konnichiwa. Mike desu.'); assert.equal(romaji('ペン田[だ]さん は 、 どこ へ 行[い]きます か 。'), 'Penda-san wa, doko e ikimasu ka.'); assert.equal(romaji('水[みず] を ください 。'), 'Mizu o kudasai.'); assert.equal(romaji('おはよう … ございます 。'), 'Ohayou… gozaimasu.'); assert.equal(romaji('コーヒー 、 コーヒー … 。'), 'Koohii, koohii…');
 });
 test('season, date, time and doing are respected', () => {
   const m = { ...MEM(), met: Object.fromEntries(WHO.map(w => [w, { n: 3 }])) };

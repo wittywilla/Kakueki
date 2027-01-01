@@ -65,11 +65,11 @@
 = 暖[あたた]かい 所[ところ] 、 と いう 意味[いみ] です 。|It means a warm, sunny spot.
 
 @ haruko-first | haruko | N5, N4 | first
-> あら 、 こんにちは 。 はるこ です 。 この 町[まち] に 長[なが]く 住[す]んで います 。|Oh, hello. I’m Haruko. I’ve lived in this town a long time.
-- いい 町[まち] です ね 。|It’s a nice town.
-= ええ 。 花[はな] も 木[き] も たくさん あります よ 。|It is. There are lots of flowers and trees.
-- はじめまして 。|Nice to meet you.
-= はじめまして 。 ゆっくり して ください ね 。|Nice to meet you. Do make yourself at home.
+> はじめまして 。 はるこ です 。 本[ほん] を 読[よ]む こと と 、 電車[でんしゃ] に 乗[の]る こと が 好[す]き です 。|Nice to meet you. I’m Haruko. I like reading books and riding trains.
+- どこ へ 行[い]きます か 。|Where do you go?
+= 終点[しゅうてん] です 。 いつも 、 一番[いちばん] 遠[とお]い 駅[えき] まで 乗[の]ります 。|The end of the line. I always ride to the farthest station.
+- 私[わたし] も 電車[でんしゃ] が 好[す]き です 。|I like trains too.
+= よかった 。 今度[こんど] 、 一緒[いっしょ] に 乗[の]りましょう 。|I’m glad. Let’s take one together sometime.
 
 @ haru-first | haru | N5, N4 | first
 > あ 、 どうも 。 ハル です 。 学生[がくせい] です 。|Oh, hi. I’m Haru. I’m a student.
@@ -149,11 +149,11 @@
 = 魚[さかな] か な 。 佐藤[さとう]さん が 食[た]べたい と 言[い]って いた ので 。 あ 、 うち の パートナー です 。|Fish, I think. Satō said it sounded good. That’s my partner.
 
 @ haruko-first3 | haruko | N3, N2, N1 | first
-> あら 、 見[み]かけない 顔[かお] ねえ 。 はるこ と いいます 。 この 木[き] が 私[わたし] より 小[ちい]さい 頃[ころ] から 、 ここ に いる の よ 。|Well, here’s a new face. I’m Haruko. I’ve been here since this tree was shorter than me.
-- 昔[むかし] の 駅[えき] は 、 どんな 感[かん]じ でした か 。|What was the station like back then?
-= 小[ちい]さくて 、 待合室[まちあいしつ] に ストーブ が 一[ひと]つ 。 冬[ふゆ] は みんな 、 仲良[なかよ]し だった わ 。|It was tiny, with one stove in the waiting room. In winter, we were all the best of friends.
+> こんにちは 。 はるこ です 。 推理小説[すいりしょうせつ] と 、 終点[しゅうてん] まで 乗[の]る 電車[でんしゃ] が 好[す]き です 。|Hello. I’m Haruko. I like mystery novels, and riding trains to the end of the line.
+- 終点[しゅうてん] に は 、 何[なに] が あります か 。|What’s at the end of the line?
+= 静[しず]か な ホーム と 、 帰[かえ]り の 電車[でんしゃ] です 。 本[ほん] を 一冊[いっさつ] 読[よ]む に は ちょうど いい です よ 。|A quiet platform, and the train back. It’s just right for finishing a book.
 - これから よろしく お願[ねが]いします 。|I hope we’ll see each other again.
-= こちらこそ 。 花[はな] の 名前[なまえ] なら 、 いくら でも 聞[き]いて ちょうだい 。|So do I. If you ever want the name of a flower, just ask.
+= こちらこそ 。 この 辺[へん] の 木[き] や 花[はな] の こと も 、 よかったら 聞[き]いて ください 。|So do I. Ask me about the trees and flowers around here too, if you like.
 
 @ haru-first3 | haru | N3, N2, N1 | first
 > あ 、 すみません 、 聞[き]こえて なかった 。 ハル です 。 これ 、 音[おと] が 良[よ]すぎて 。|Oh, sorry, I didn’t hear you. I’m Haru. These headphones are a bit too good.

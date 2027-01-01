@@ -232,25 +232,25 @@
 = 焼[や]きたて の イカ です ね 。 におい に 負[ま]けて 、 仕入[しい]れ を 忘[わす]れた こと が あります 。|Freshly grilled squid. The smell got me once, and I forgot to do my shopping.
 
 @ haruko3-young | haruko | N3
-> 若[わか]い 頃[ころ] は 、 終点[しゅうてん] まで 切符[きっぷ] を 買[か]って 、 ただ 乗[の]って いた の 。|When I was young, I’d buy a ticket to the last stop and just ride.
-- 何[なに] か 悩[なや]み が あった んです か 。|Was something on your mind?
-= あった はず な んだ けど 、 景色[けしき] しか 覚[おぼ]えて いない わ 。 そういう もの よ 。|There must have been, but all I remember now is the view. That’s how it goes.
-- それ 、 やって みたい です 。|I’d like to try that.
-= いい わ よ 。 窓側[まどがわ] に 座[すわ]って 、 帰[かえ]り の 分[ぶん] の お菓子[かし] も 忘[わす]れず に ね 。|Do. Sit by the window, and don’t forget snacks for the way back.
+> 今度[こんど] の 休[やす]み は 、 終点[しゅうてん] まで 乗[の]って みる つもり です 。 終点[しゅうてん] に は 、 まだ 知[し]らない 木[き] が ある はず な ので 。|On my next day out, I’m planning to ride to the end of the line. There are bound to be trees there I haven’t met yet.
+- いい です ね 。 私[わたし] も やって みたい です 。|Sounds good. I’d like to try that too.
+= おすすめ です よ 。 窓側[まどがわ] に 座[すわ]って 、 帰[かえ]り の 分[ぶん] の お菓子[かし] も 忘[わす]れず に 。|I recommend it. Sit by the window, and don’t forget snacks for the way back.
+- 寝[ね]て しまいません か 。|Don’t you fall asleep?
+= 終点[しゅうてん] な ので 、 寝[ね]て も 大丈夫[だいじょうぶ] な んです 。|It’s the last stop, so it’s fine if I do.
 
 @ haruko3-weed | haruko | N3 | do:garden,stroll,tree,sit
-> この 草[くさ] 、 抜[ぬ]こう と 思[おも]って いた のに 、 かわいい 花[はな] が 咲[さ]いちゃって 。|I meant to pull this weed up, but then it went and grew such a sweet little flower.
+> この 草[くさ] 、 抜[ぬ]こう と 思[おも]って いた のに 、 かわいい 花[はな] が 咲[さ]いた んです 。|I meant to pull this weed up, but then it grew such a sweet little flower.
 - じゃあ 、 もう 抜[ぬ]けません ね 。|Then you can’t pull it up now.
-= そう な の 。 雑草[ざっそう] も なかなか 、 交渉[こうしょう] が 上手[じょうず] ねえ 。|Exactly. Weeds drive a hard bargain.
+= そう な んです 。 だから 、 水[みず] を あげる こと に しました 。|Exactly. So I’ve decided to water it.
 - 何[なん] と いう 花[はな] です か 。|What’s it called?
-= さあ 。 私[わたし] は 「 おとなりさん 」 って 呼[よ]んで いる わ 。|Who knows? I call it “the neighbour”.
+= 今[いま] 、 図鑑[ずかん] で 調[しら]べて いる ところ です 。 犯人[はんにん] 探[さが]し みたい で 楽[たの]しい です よ 。|I’m looking it up in my plant guide. It’s fun, like tracking down a culprit.
 
 @ haruko3-winter | haruko | N3 | season:winter
-> 寒[さむ]い 日[ひ] は 、 駅[えき] まで 来[く]る だけ で 大冒険[だいぼうけん] よ 。|On cold days, just getting to the station is a great adventure.
-- 無理[むり] しないで ください ね 。|Please don’t push yourself.
-= 大丈夫[だいじょうぶ] 。 懐[ふところ] に カイロ 、 かばん に ようかん 。 装備[そうび] は 完璧[かんぺき] な の 。|I’m fine. A hand warmer in my coat and sweet bean jelly in my bag. I’m fully equipped.
-- 会[あ]えて うれしい です 。|I’m glad to see you.
-= あら 、 カイロ より 温[あたた]まる わ 。|Oh, that’s warmer than any hand warmer.
+> 冬[ふゆ] の アイス は 、 溶[と]けない ので 、 ゆっくり 食[た]べられます 。|Ice cream doesn’t melt in winter, so you can take your time over it.
+- 寒[さむ]く ない んです か 。|Aren’t you cold?
+= 寒[さむ]い です 。 でも 、 右手[みぎて] に アイス 、 左手[ひだりて] に カイロ です から 。|I am. But I’ve got ice cream in my right hand and a hand warmer in my left.
+- 私[わたし] も 食[た]べたく なりました 。|Now I want one too.
+= 売店[ばいてん] に あります よ 。 バニラ が おすすめ です 。|They have them at the kiosk. I’d go for vanilla.
 
 @ haru3-job | haru | N3
 > 将来[しょうらい] の 夢[ゆめ] を 書[か]け って 言[い]われて も 、 昼[ひる]ご飯[はん] だって 決[き]められない のに 。|They told us to write about our future dreams. I can’t even decide on lunch.

@@ -118,6 +118,8 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 Open **My Station** from the map to see what everyone in town is doing. Trains come and go, people eat, nap, knit and chat, and the time of day and the season are the same as yours.
 
 - **Tap someone** to stop for a short chat at your level, or choose them from **Who's here** under the picture. Tap any word for its meaning. **English** shows the translation.
+- **New to Japanese?** Choose that under **Level**. The chats are very short, with the sounds in English letters and the English shown from the start.
+- **Japanese only** turns off English on this page, at any level. Tap a word and choose 英語で見る if you get stuck.
 - **Nobody minds what you answer.** There are no wrong answers and no scores. People may remember something you told them.
 - **Now and then, someone says hello first.** Chat, choose **Not now**, or just leave it.
 - At the end of a chat, you can add its new words to your reviews.

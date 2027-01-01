@@ -253,11 +253,11 @@
 = 分[わ]かりません 。 でも 、 とても 元気[げんき] です 。|I don’t know. But they’re doing very well.
 
 @ haruko5-old | haruko | N5
-> 私[わたし] は 毎日[まいにち] 、 駅[えき] まで 歩[ある]きます 。|I walk to the station every day.
-- 元気[げんき] です ね 。|You’re in good shape.
-= ええ 。 友[とも]だち に 会[あ]いたい です から 。|I am. I like to see my friends, you see.
-- どこ へ 行[い]きます か 。|Where do you go?
-= ここ です よ 。 電車[でんしゃ] に は 乗[の]りません 。|Here. I don’t take the train.
+> 昨日[きのう] 、 終点[しゅうてん] まで 電車[でんしゃ] に 乗[の]りました 。|Yesterday I took the train all the way to the last stop.
+- 何[なに] を しました か 。|What did you do there?
+= アイス を 食[た]べました 。 それから 、 帰[かえ]りました 。|I had an ice cream. Then I came home.
+- いい です ね 。|That sounds nice.
+= はい 。 電車[でんしゃ] で 本[ほん] も 読[よ]みました 。|It was. I read on the train, too.
 
 @ haruko5-spring | haruko | N5 | season:spring
 > 春[はる] です ね 。 桜[さくら] を 見[み]ました か 。|It’s spring. Have you seen the cherry blossom?

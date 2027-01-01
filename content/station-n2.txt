@@ -113,11 +113,11 @@
 = では 、 いつか 遊[あそ]び に 来[き]て ください 。 玄関先[げんかんさき] まで です けど 。|Then do come and visit some day. Only as far as the front door, though.
 
 @ mimi2-trend | mimi | N2
-> 最近[さいきん] 、 「 タイパ 」 って 言葉[ことば] を よく 耳[みみ] に する んだ けど 、 おにぎり は 昔[むかし] から タイパ 最強[さいきょう] だ よ ね 。|I keep hearing people talk about getting value for their time. Rice balls have always been unbeatable at that, haven’t they?
-- 片手[かたて] で 食[た]べられます から ね 。|You can eat them with one hand.
-= でしょ ？ でも 、 うち の は 両手[りょうて] で ゆっくり 食[た]べて ほしい な 。 具[ぐ] が 端[はし] まで 入[はい]って る から 。|Right? But I’d like people to take their time over ours, with both hands. The filling goes right to the edge.
-- 時間[じかん] を かける 良[よ]さ も あります よ 。|There’s something to be said for taking your time.
-= それ 、 マイマイ に 言[い]ったら 泣[な]いて 喜[よろこ]ぶ よ 。 三日後[みっかご] ぐらい に 。|Say that to Maimai and there’ll be tears of joy. In about three days.
+> 新[あたら]しい おにぎり 、 具[ぐ] を 何[なに] に する か で 、 三日[みっか] も 迷[まよ]って る んだ よ ね 。|I’ve been going back and forth for three days over what to put in our new rice ball.
+- 鮭[さけ] は どう です か 。|How about salmon?
+= やっぱり 鮭[さけ] か な 。 定番[ていばん] に は 、 定番[ていばん] に なる だけ の 理由[りゆう] が ある もん ね 。|Maybe salmon after all. Favourites are favourites for a reason.
+- カレー は どう です か 。|How about curry?
+= それ 、 ナオさん に 相談[そうだん] して みる ！ 食堂[しょくどう] と 一緒[いっしょ] に 作[つく]れたら 、 面白[おもしろ]い か も 。|I’ll ask Nao about that! It could be fun to make one together with the diner.
 
 @ mimi2-complaint | mimi | N2 | do:serve,tidy,cook
 > さっき 、 「 あんパン の あん が 多[おお]すぎる 」 って 苦情[くじょう] が 来[き]た の 。 人生[じんせい] 初[はつ] だ よ 。|Someone just complained that there’s too much filling in the sweet bean buns. That’s a first in my life.
@@ -225,25 +225,25 @@
 = コーヒー を 少[すこ]し 。 ペン田[だ]さん の 飲[の]み残[のこ]し じゃ ない です よ 。 念[ねん] の ため 。|A little coffee. Not what Penda left in the cup, just so we’re clear.
 
 @ haruko2-change | haruko | N2
-> 駅前[えきまえ] も ずいぶん 変[か]わった けれど 、 変[か]わらない の は 、 この ベンチ の 座[すわ]り心地[ごこち] の 悪[わる]さ ぐらい ね 。|It’s changed so much around the station. About the only thing that hasn’t is how uncomfortable this bench is.
-- それ でも 座[すわ]る んです ね 。|And yet you still sit on it.
-= 硬[かた]い から 、 ちょうど いい ところ で 腰[こし] が 上[あ]がる の 。 長居[ながい] し ない コツ よ 。|It’s so hard that I get up at just the right moment. That’s the trick to not overstaying.
-- 昔[むかし] が 懐[なつ]かしい です か 。|Do you miss the old days?
-= 懐[なつ]かしい けど 、 戻[もど]りたい と は 思[おも]わない わ 。 今[いま] の 方[ほう] が 、 みんな 楽[らく] そう に 笑[わら]って いる もの 。|I think of them fondly, but I wouldn’t go back. People smile more easily these days.
+> 終点[しゅうてん] まで 乗[の]る 楽[たの]しみ は 、 目的[もくてき] が ない こと に 尽[つ]きる と 思[おも]う んです 。|For me, the joy of riding to the end of the line is simply that there’s no reason to go.
+- 着[つ]いたら 、 何[なに] を する んです か 。|What do you do when you get there?
+= 駅[えき] の 周[まわ]り を 一周[いっしゅう] して 、 一番[いちばん] 立派[りっぱ] な 木[き] を 決[き]めて 、 帰[かえ]って きます 。|I walk once round the station, decide which tree is the finest, and come home.
+- 忙[いそが]しい 人[ひと] ほど 、 必要[ひつよう] かも しれません ね 。|The busier you are, the more you might need that.
+= ええ 。 ペン田[だ]さん に も 、 一度[いちど] 勧[すす]めて みました 。 会議[かいぎ] が 入[はい]った そう です 。|Yes. I suggested it to Penda once. Apparently a meeting came up.
 
 @ haruko2-read | haruko | N2 | do:read,sit,drink
-> この 推理小説[すいりしょうせつ] 、 三回[さんかい] 目[め] な んだ けど 、 犯人[はんにん] を きれい に 忘[わす]れて いる の 。 得[とく] な 性分[しょうぶん] でしょう 。|This is my third time through this mystery, and I’ve completely forgotten who did it. Lucky me, don’t you think?
-- 毎回[まいかい] 驚[おどろ]ける んです ね 。|So you’re surprised every time.
-= ええ 。 しかも 毎回[まいかい] 、 同[おな]じ ところ で 執事[しつじ] を 疑[うたが]う の 。|I am. And every time, I suspect the butler at exactly the same point.
-- 犯人[はんにん] 、 言[い]いましょう か 。|Shall I tell you who did it?
-= だめ よ ！ … でも 、 どうせ 来月[らいげつ] に は 忘[わす]れる わ ね 。|Don’t you dare! …Though I’d only forget by next month.
+> この 推理小説[すいりしょうせつ] 、 三回[さんかい] 目[め] な んです けど 、 犯人[はんにん] が 分[わ]かって いて も 面白[おもしろ]い んです 。|This is my third time through this mystery, and it’s good even when you know who did it.
+- 何[なに] が 面白[おもしろ]い んです か 。|What’s good about it?
+= 二回目[にかいめ] から は 、 犯人[はんにん] の 演技[えんぎ] を 楽[たの]しめる んです 。 なかなか 上手[じょうず] です よ 。|From the second time on, you can enjoy the culprit’s acting. They’re rather good.
+- 犯人[はんにん] は 誰[だれ] です か 。|Who did it?
+= それ は 言[い]えません 。 貸[か]します から 、 ぜひ 自分[じぶん] で 。|I can’t tell you that. I’ll lend it to you, so do find out for yourself.
 
 @ haruko2-summer | haruko | N2 | season:summer
-> 風鈴[ふうりん] って 不思議[ふしぎ] ねえ 。 気温[きおん] は ちっとも 下[さ]がらない のに 、 涼[すず]しく なる んだ から 。|Wind chimes are strange things. The temperature doesn’t drop at all, and yet you feel cooler.
-- 気[き] の 持[も]ちよう です ね 。|It’s all in the mind, isn’t it?
-= そう 。 だから 私[わたし] は 、 麦茶[むぎちゃ] と 扇風機[せんぷうき] も 一緒[いっしょ] に 使[つか]う の 。 念[ねん] に は 念[ねん] を 入[い]れて 。|It is. Which is why I also use barley tea and a fan. Better safe than sorry.
+> 暑[あつ]い 日[ひ] は 、 この 木[き] の 下[した] が 一番[いちばん] です 。 日陰[ひかげ] は 涼[すず]しい し 、 電車[でんしゃ] も よく 見[み]えます から 。|On hot days, there’s nowhere better than under this tree. It’s cool in the shade, and there’s a good view of the trains.
+- 風[かぜ] も 通[とお]ります ね 。|There’s a breeze, too.
+= そう な んです 。 せっかく な ので 、 本[ほん] は 怖[こわ]い 話[はなし] に しました 。|There is. And to make the most of it, I’ve brought a scary story.
 - 水分[すいぶん] は 取[と]って います か 。|Are you drinking enough?
-= もちろん 。 あなた も ね 。 のど が 渇[かわ]いた と 思[おも]う 前[まえ] に 飲[の]む の よ 。|Of course. You should too. Drink before you feel thirsty.
+= はい 、 麦茶[むぎちゃ] を 持[も]って きました 。 あなた も 、 のど が 渇[かわ]く 前[まえ] に 飲[の]んで ください ね 。|Yes, I’ve brought barley tea. You should drink before you get thirsty too.
 
 @ haru2-interview | haru | N2
 > 面接[めんせつ] の 練習[れんしゅう] で 「 長所[ちょうしょ] は 」 って 聞[き]かれて 、 「 どこ でも 寝[ね]られます 」 って 答[こた]えちゃった 。|In interview practice they asked what my strengths were, and I said, “I can sleep anywhere.”
@@ -276,9 +276,9 @@
 @ akari2-came | akari | N2 | came
 > すみません 、 急[きゅう] に 。 今[いま] の アナウンス 、 噛[か]んだ の 、 分[わ]かりました か 。|Sorry to spring this on you, but could you tell I stumbled over that announcement just now?
 - 全然[ぜんぜん] 気[き] づきません でした 。|I didn’t notice at all.
-= よかった … ！ 「 お降[お]り の 方[かた] 」 が 、 「 お踊[おど]り の 方[かた] 」 に なって いた 気[き] が して 。|Thank goodness… I had a feeling “passengers getting off” had come out as “passengers who are dancing”.
+= よかった … ！ 次[つぎ] は 、 もう 少[すこ]し ゆっくり 言[い]って みます 。|Thank goodness…! I’ll try saying it a little more slowly next time.
 - 少[すこ]し だけ 。 でも 、 和[なご]みました 。|A little. But it made me smile.
-= じゃあ 、 一日[いちにち] 一回[いっかい] まで は サービス と いう こと に して おきます 。|Then I’ll call it a free extra, limited to one a day.
+= そう 言[い]って もらえる と 、 気[き] が 楽[らく] に なります 。|It’s a relief to hear you say that.
 
 @ penda2-came | penda | N2 | came
 > 突然[とつぜん] すみません 。 五分[ごふん] だけ 、 「 誰[だれ]か と 打[う]ち合[あ]わせ中[ちゅう] 」 に 見[み]える よう 、 隣[となり] に いて いただけません か 。|Sorry to bother you. Could you stand next to me for five minutes, so it looks as if I’m in a meeting?

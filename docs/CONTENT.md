@@ -76,7 +76,7 @@ Your part gets harder by level: choosing at N5, putting words in order at N4, ty
 
 ## My Station
 
-What people say when someone stops to chat is in `content/station-*.txt`, one file for each level, plus `station-first.txt` for first meetings. Any file called `station-something.txt` is loaded, so you can add your own without touching ours. What everybody does all day is in `client/station-life.js`.
+What people say when someone stops to chat is in `content/station-*.txt`, one file for each level, plus `station-first.txt` for first meetings. `station-new.txt` is for people who are new to Japanese: one short line of nine words at most, one short answer, and a first meeting for everybody. The app adds the sounds in English letters there by itself. The page's own words in Japanese are in `client/station-ja.js`. Any file called `station-something.txt` is loaded, so you can add your own without touching ours. What everybody does all day is in `client/station-life.js`.
 
 ```
 @ mike5-drink | mike | N5 | time:morning

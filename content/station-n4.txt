@@ -232,18 +232,18 @@
 = もう 十年[じゅうねん] です 。 けんか は 、 だいたい 塩[しお] の こと です 。|It’s been ten years. When we argue, it’s usually about salt.
 
 @ haruko4-tree | haruko | N4
-> この 木[き] は 、 私[わたし] が 子[こ]ども の 時[とき] に 植[う]えた んです よ 。|I planted this tree when I was a child, you know.
-- 大[おお]きく なりました ね 。|It’s got big.
-= ええ 。 私[わたし] は 少[すこ]し ずつ 小[ちい]さく なって います けど 。|It has. I’m getting a little smaller each year, though.
-- 大切[たいせつ] な 木[き] です ね 。|It’s a special tree, then.
-= 毎日[まいにち] 、 「 おはよう 」 と 言[い]います 。 まだ 返事[へんじ] は ありません 。|I say good morning to it every day. No answer yet.
+> この 木[き] に 名前[なまえ] を つけました 。 「 田中[たなか]さん 」 です 。|I’ve given this tree a name. It’s “Tanaka”.
+- どうして 田中[たなか]さん です か 。|Why Tanaka?
+= 静[しず]か で 、 背[せ] が 高[たか]い から です 。 昔[むかし] の 先生[せんせい] に 似[に]て います 。|Because it’s quiet and tall. It reminds me of a teacher I once had.
+- こんにちは 、 田中[たなか]さん 。|Hello, Tanaka.
+= ありがとう 。 田中[たなか]さん も 喜[よろこ]んで いる と 思[おも]います 。|Thank you. I think Tanaka’s pleased too.
 
 @ haruko4-phone | haruko | N4
-> 孫[まご] に スマホ を もらった んです が 、 勝手[かって] に 写真[しゃしん] を 撮[と]って しまう の 。|My grandchild gave me a smartphone, but it keeps taking photos by itself.
+> 電車[でんしゃ] の 写真[しゃしん] を 撮[と]る の が 好[す]き な んです 。 今朝[けさ] も 五十枚[ごじゅうまい] 撮[と]りました 。|I like taking photos of trains. I took fifty this morning alone.
 - 見[み]せて ください 。|Let me see.
-= ほら 、 私[わたし] の 親指[おやゆび] が 百枚[ひゃくまい] 。 よく 撮[と]れて いる でしょう 。|Look, a hundred pictures of my thumb. They’ve come out well, haven’t they?
-- 使[つか]い方[かた] を 教[おし]えましょう か 。|Shall I show you how to use it?
-= ありがとう 。 でも 、 親指[おやゆび] の 写真[しゃしん] は 消[け]さないで ね 。|Thank you. But don’t delete my thumbs.
+= どうぞ 。 これ は 急行[きゅうこう] です 。 速[はや]くて 、 半分[はんぶん] しか 写[うつ]って いません 。|Here you are. This one’s the express. It was so fast I only got half of it.
+- 五十枚[ごじゅうまい] も です か 。|Fifty?
+= はい 。 でも 、 四十枚[よんじゅうまい] は 田中[たなか]さん の 木[き] でした 。|Yes. But forty of them turned out to be of the tree I call Tanaka.
 
 @ haruko4-autumn | haruko | N4 | season:autumn
 > 落[お]ち葉[ば] を 踏[ふ]む 音[おと] 、 好[す]き です か 。|Do you like the sound of stepping on fallen leaves?

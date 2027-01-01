@@ -1,6 +1,6 @@
 // Who lives around My Station: what they're called, how they look, which voice they have, and what to say about what they're doing.
 // What they do all day is in station-life.js. What they say is in content/station-*.txt. All original characters, drawn for Kakueki.
-import { animal, staffArt, icon, thing } from './art.js';
+import { animal, staffArt, icon } from './art.js';
 
 // voice is a letter from CAST in cast.js. about is one line for the list, never a spoiler.
 export const PEOPLE = {
@@ -25,10 +25,12 @@ const HAT = /<path d="M-20-20q20-20 40 0l-2 5q-18-7-36 0z"[^>]*\/><rect x="-20" 
 // An animal from art.js with other colours, clothes on its front and something on its head.
 const dressed = (kind, { dye = {}, front = '', worn = '', bare = false, feet = '#8A6A4C' }) => { let s = animal(kind, 0, 0, 1, '', feet, worn); if (bare) s = s.replace(HAT, ''); for (const [a, b] of Object.entries(dye)) s = s.replaceAll(a, b); return s.replace('<g class="a-head">', front + '<g class="a-head">'); };
 const apron = (q, edge) => p('M-15 58q0-30 15-30t15 30z', q) + p('M-9 30q9 5 18 0v6q-9 5-18 0z', edge) + r(-7, 43, 14, 9, edge, 2);
+// The speed lines are only for when Maimai's really moving, and the foot is smooth underneath.
+const snail = () => staffArt('maimai').replace(/<path (?=d="M-58 30h-12)/, '<path class="st-whoosh" ').replace('q10 2 12 16z', 'q16 4 12 16z');
 const LOOK = {
   penda: () => staffArt('penda'), ponkotsu: () => staffArt('ponkotsu'),
   // Walking left, Maimai turns round, and the sign on the shell still reads the right way.
-  maimai: left => (left ? `<g transform="scale(-1 1)">${staffArt('maimai').replace('<text ', '<text transform="translate(-36 0) scale(-1 1)" ')}</g>` : staffArt('maimai')),
+  maimai: left => (left ? `<g transform="scale(-1 1)">${snail().replace('<text ', '<text transform="translate(-36 0) scale(-1 1)" ')}</g>` : snail()),
   mimi: () => dressed('rabbit', { dye: { '#9A78B5': '#E2708C' }, feet: '#CFC4BE', front: p('M-7 30L0 44L7 30z', '#FFFFFF') + ln('M0 44v13', '#B94A68', 1.6) + p('M0 32l-8-4v9zM0 32l8-4v9z', '#2F7FC1') + c(3.5, 50, 1.4, '#FFFFFF') }),
   kumada: () => dressed('bear', { dye: { '#C4402F': '#F4EBDD' }, feet: '#7A5238', front: p('M-14 58q0-26 14-26t14 26z', '#3E7C6B') + ln('M-11 44l4-4l4 4l3-4l3 4l4-4l4 4', '#F2C14E', 2.2) + ln('M-12 52l4-3l4 3l4-3l4 3l4-3l4 3', '#F4EBDD', 1.8) }),
   akari: () => dressed('redpanda', { feet: '#5A2C1E', front: p('M-6 31L0 41L6 31z', '#FFFFFF') + p('M-1.500 34h3l1.500 8l-3 3l-3-3z', '#C4402F') + [44, 50].map(y => c(-5, y, 1.5, '#F2C14E') + c(5, y, 1.5, '#F2C14E')).join('') }),
@@ -43,12 +45,24 @@ export const portrait = (id, left = false) => `<svg viewBox="-50 -72 100 136" ar
 
 // ---- what they're holding ----
 const K = '#3A2B2B', draw = s => `<svg viewBox="0 0 48 48" aria-hidden="true">${s}</svg>`;
+// Books and phones face the person who's looking at them, so we see the back.
+const FISH = draw(ln('M3 30L45 18', '#D9B36C', 2.5) + p('M7 28q9-14 24-8l9-9q0 9 3 15l-11-1q-11 13-25 3z', '#B98A55', 'stroke="#7A5230" stroke-width="1.6" stroke-linejoin="round"') + ln('M16 20l4 12M22 18l4 12M28 19l2 8', '#7A5230', 1.8) + c(12, 26, 1.3, '#3A2B2B'));
 const HOLD = {
-  read: draw(p('M24 14q-9-6-19-3v25q10-3 19 3q9-6 19-3V11q-10-3-19 3z', '#FFFDF5', `stroke="${K}" stroke-width="2.5" stroke-linejoin="round"`) + ln('M24 14v24M10 18q5-1 9 2M10 24q5-1 9 2M38 18q-5-1-9 2M38 24q-5-1-9 2', '#A58F86', 1.8)),
-  phone: thing('keitai', '#5A6FB0'), sweep: draw(ln('M36 3L20 30', '#A9744A', 4) + p('M12 28l14 8l-7 11q-10 0-15-8z', '#E9B93F', `stroke="${K}" stroke-width="2"`)), knit: draw(c(20, 30, 12, '#E8776A') + ln('M10 26q10-6 20 6M12 36q6-10 16-12', '#C4503F', 2) + ln('M14 8l16 28M38 10L18 34', '#A9744A', 2.5)),
-  garden: draw(p('M12 22h20v18H12z', '#4BA3B8', `stroke="${K}" stroke-width="2"`) + ln('M32 28l12-8M14 22q8-14 16 0', '#3A7F90', 3)), tickets: draw(r(8, 16, 32, 18, '#F9CDB8', 3, 'stroke="#A85A3A" stroke-width="2"') + ln('M15 25h12', '#A85A3A', 2)),
+  read: draw(p('M24 12q-9-5-20-2v27q11-3 20 2q9-5 20-2V10q-11-3-20 2z', '#4F7CAC', `stroke="${K}" stroke-width="2.2" stroke-linejoin="round"`) + ln('M24 12v27', '#35587E', 3) + r(29, 17, 10, 8, '#FFF6E2', 1.5) + ln('M31.500 21h5', '#A58F86', 1.6)),
+  phone: draw(r(15, 6, 19, 36, '#5A6FB0', 5, `stroke="${K}" stroke-width="1.6"`) + c(20, 12, 2.2, '#2B2F52') + c(20, 12, .8, '#BDE4F4')),
+  // A broom that reaches the ground.
+  sweep: '<svg viewBox="0 0 48 110" aria-hidden="true">' + ln('M30 6L23 76', '#A9744A', 4) + p('M15 74h17l7 32q-16 5-31 0z', '#E9B93F', `stroke="${K}" stroke-width="2" stroke-linejoin="round"`) + ln('M15 80h18M19 88l-3 15M24 88v17M29 88l3 15', '#B98520', 2) + '</svg>',
+  knit: draw(p('M8 20h32v20q-16 5-32 0z', '#E8776A') + ln('M8 27l4 3l4-3l4 3l4-3l4 3l4-3l4 3l4-3M8 34l4 3l4-3l4 3l4-3l4 3l4-3l4 3l4-3', '#F9D3CB', 1.8) + ln('M4 10L30 22M44 10L18 22', '#A9744A', 2.8) + c(4, 10, 2.4, '#A9744A') + c(44, 10, 2.4, '#A9744A')),
+  garden: draw(p('M10 20h20v19H10z', '#4BA3B8', `stroke="${K}" stroke-width="2" stroke-linejoin="round"`) + ln('M30 34L42 20M38 18l7 5M12 20q8-14 16 0', '#3A7F90', 3) + '<g class="st-drops">' + ln('M44 28v4M40 27v3M46 36v3', '#4BA3D8', 2) + '</g>'),
+  tickets: draw(r(8, 16, 32, 18, '#F9CDB8', 3, 'stroke="#A85A3A" stroke-width="2"') + ln('M15 25h12', '#A85A3A', 2)),
 };
-export const held = s => (s.food && ['eat', 'drink', 'chat'].includes(s.do) ? icon(s.food) : HOLD[s.do] || '');
+// Paws go round whatever's held, in the colour of whoever's holding it: one underneath, or both sides of a book or some knitting. Penda has a wing, Ponkotsu an arm, and Maimai neither.
+const PAW = { mimi: '#F3EDEA', kumada: '#9C6B46', akari: '#B8532F', sato: '#E0A050', nao: '#A98B68', haruko: '#DAD2D8', haru: '#6E5A52', sora: '#E0A050', penda: '#57447D' }, BOTH = ['read', 'knit'];
+const paw = (x, y, f) => `<ellipse cx="${x}" cy="${y}" rx="9" ry="7.5" fill="${f}" stroke="#3A2B2B" stroke-opacity=".28" stroke-width="1.6"/>`;
+export function held(s, id) {
+  const food = s.food && ['eat', 'drink', 'chat'].includes(s.do), art = food ? (s.food === 'sakana' ? FISH : id === 'penda' && s.food === 'coffee' ? '' : icon(s.food)) : HOLD[s.do] || ''; if (!art) return '';
+  const f = PAW[id]; return art + (f ? `<svg class="st-paws" viewBox="0 0 48 48" aria-hidden="true">${!food && BOTH.includes(s.do) ? paw(3, 32, f) + paw(45, 32, f) : paw(s.do === 'sweep' ? 26 : 8, s.do === 'sweep' ? 14 : 36, f)}</svg>` : '');
+}
 
 // ---- what they're doing, in words ----
 const FOODS = { onigiri: 'a rice ball', sakana: 'some grilled fish', coffee: 'a coffee', sando: 'a sandwich', purin: 'a pudding', bento: 'a boxed lunch', nikuman: 'a steamed bun', melonpan: 'some melon bread', ocha: 'some green tea', mizu: 'some water', gyunyu: 'some milk', ice: 'an ice cream', hakusai: 'a cabbage leaf' };
