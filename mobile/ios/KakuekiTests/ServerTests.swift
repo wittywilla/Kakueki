@@ -59,8 +59,12 @@ private func server(_ text: String) -> Server { text == Server.demo.url.absolute
     func theFirstScreenFits(_ size: CGSize) async throws {
         let scene = try #require(UIApplication.shared.connectedScenes.first as? UIWindowScene)
         let window = UIWindow(windowScene: scene), page = ConnectViewController(server: nil, why: nil)
-        window.rootViewController = page
-        window.frame = CGRect(origin: .zero, size: size)
+        // iOS turns a window back upright if it's the same size as the screen on its side, so only the page gets the size.
+        let room = UIViewController()
+        room.addChild(page)
+        room.view.addSubview(page.view)
+        window.rootViewController = room
+        page.view.frame = CGRect(origin: .zero, size: size)
         window.isHidden = false
         defer { window.isHidden = true }
         let web = try #require(page.view as? WKWebView)
