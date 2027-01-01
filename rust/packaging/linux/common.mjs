@@ -21,9 +21,9 @@ export const day = () => process.env.SOURCE_DATE_EPOCH ? new Date(process.env.SO
 /** An app from apps.json, checked against the app's own settings. Packages with the wrong id would look for progress in the wrong folder. */
 export function load(name) {
   const a = APPS[name]; if (!a) throw new Error(`Unknown app ${name}. There's ${Object.keys(APPS).join(' and ')}.`);
-  const dir = join(rust, a.folder), conf = JSON.parse(readFileSync(join(dir, 'tauri.conf.json'), 'utf8')), crate = /^name = "([^"]+)"/m.exec(readFileSync(join(dir, 'Cargo.toml'), 'utf8'))[1];
+  const dir = join(rust, a.folder), conf = JSON.parse(readFileSync(join(dir, 'tauri.conf.json'), 'utf8')), cargo = readFileSync(join(dir, 'Cargo.toml'), 'utf8'), crate = /^name = "([^"]+)"/m.exec(cargo)[1];
   for (const [what, mine, theirs] of [['productName', a.product, conf.productName], ['identifier', a.dataId, conf.identifier], ['package name', a.crate, crate]]) if (mine !== theirs) throw new Error(`rust/${a.folder} has the ${what} "${theirs}", and packaging/linux/apps.json has "${mine}".`);
-  return { ...a, name, dir, resources: conf.bundle.resources, licence: LICENCES[name] };
+  return { ...a, name, dir, resources: conf.bundle.resources, reminds: /^kakueki-device\b/m.test(cargo), licence: LICENCES[name] };
 }
 
 const xml = t => t.replace(/[&<>"]/g, c => `&#${c.charCodeAt(0)};`);

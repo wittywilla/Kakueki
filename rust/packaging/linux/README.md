@@ -77,6 +77,7 @@ The `.deb`, `.rpm`, Arch package and AppImage run as you, like any ordinary prog
 | Sound and microphone | `--socket=pulseaudio` | `audio-playback`, `audio-record` | the voice, and speaking practice. Flatpak has no way to ask for one without the other |
 | One window at a time | `--own-name=app.kakueki.desktop.SingleInstance` | not asked for | opening it again shows the open window. In a snap the store would have to approve that name, so a lock file is used, and a second start does nothing |
 | Old progress, to read only | `--filesystem=xdg-config/Kakueki:ro`, not in Lite | not asked for | to bring over progress from the Electron app. It's that one folder. In a snap the store would have to approve it |
+| Notifications | `--talk-name=org.freedesktop.Notifications`, only in an app that has reminders | part of `desktop`, which the GNOME extension adds | lesson reminders |
 
 Apart from that, neither asks for your files. To save one, the app must open the system's own "Save" box, and the system then lets it write only the file you chose.
 
@@ -137,6 +138,7 @@ For each package the workflow installs the real one, sees its window open, makes
 - Mint 21 and 27, Pop!_OS, Manjaro, EndeavourOS, RHEL and Rocky themselves. Their close relatives are, and so is Mint 22.
 - The window on AlmaLinux 10, which has no virtual screen to test with. Only installing and removing.
 - Real loudspeakers and microphones, real graphics cards, Wayland, and typing with IBus or Fcitx.
+- Lesson reminders: whether they appear, and with the right icon.
 - Lite's "Find it on my Wi-Fi" from inside a Flatpak or Snap. It looks for `kakueki.local`, and a sandbox may not know such names. Typing the address doesn't need that.
 - The software centres' own pages, and updating from one version to the next.
 - The AUR recipe, which needs a release to download.

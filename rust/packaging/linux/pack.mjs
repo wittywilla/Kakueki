@@ -118,7 +118,7 @@ package() {
 function flatpak() {
   // This makes the .flatpak file on Kakueki's own page, from the program that's in every other package. It can't be sent to Flathub: see README.md.
   const manifest = { id: a.id, runtime: 'org.gnome.Platform', 'runtime-version': '51', sdk: 'org.gnome.Sdk', command: a.crate,
-    'finish-args': ['--share=network', '--share=ipc', '--socket=wayland', '--socket=fallback-x11', '--device=dri', '--socket=pulseaudio', `--own-name=${a.dataId}.SingleInstance`, '--env=KAKUEKI_PACKAGE=flatpak', ...(a.reads || []).map(d => `--filesystem=${d}:ro`), ...(process.env.KAKUEKI_TEST_PACKAGE ? [`--own-name=${a.dataId}.*`] : [])],
+    'finish-args': ['--share=network', '--share=ipc', '--socket=wayland', '--socket=fallback-x11', '--device=dri', '--socket=pulseaudio', `--own-name=${a.dataId}.SingleInstance`, '--env=KAKUEKI_PACKAGE=flatpak', ...(a.reminds ? ['--talk-name=org.freedesktop.Notifications'] : []), ...(a.reads || []).map(d => `--filesystem=${d}:ro`), ...(process.env.KAKUEKI_TEST_PACKAGE ? [`--own-name=${a.dataId}.*`] : [])],
     modules: [{ name: a.crate, buildsystem: 'simple', 'build-options': { strip: false, 'no-debuginfo': true }, 'build-commands': ['cp -r bin lib share /app/'], sources: [{ type: 'dir', path: 'files/usr' }] }] };
   const made = join(work, `${a.id}.json`), repo = join(work, 'repo'); writeFileSync(made, JSON.stringify(manifest, null, 2) + '\n');
   run('flatpak-builder', ['--install-deps-from=flathub', '--force-clean', '--disable-rofiles-fuse', `--arch=${machine}`, '--default-branch=stable', `--repo=${repo}`, `--state-dir=${join(work, 'state')}`, join(work, 'build'), made]);
