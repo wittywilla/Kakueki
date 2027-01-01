@@ -16,7 +16,7 @@ if (process.platform === 'darwin') {
   const chip = { arm64: 'apple-silicon', x64: 'intel' }[process.arch]; tauri(only ? 'app' : 'app,dmg'); if (!only) keep(only1('dmg', '.dmg'), `mac-${chip}.dmg`);
   // The portable copy differs by one empty file, which tells it to keep its data beside itself. It has to be inside the app, under the signature.
   const dir = join(made, 'bundle/portable'), app = join(dir, 'Kakueki.app'); mkdirSync(dir, { recursive: true }); run('/usr/bin/ditto', join(made, 'bundle/macos/Kakueki.app'), app); writeFileSync(join(app, 'Contents/Resources/portable'), '');
-  run('/usr/bin/codesign', '--force', '--deep', '--sign', '-', app); run('/usr/bin/codesign', '--verify', '--deep', '--strict', app);
+  run('/usr/bin/codesign', '--force', '--deep', '--options', 'runtime', '--entitlements', join(here, 'app/Entitlements.plist'), '--sign', '-', app); run('/usr/bin/codesign', '--verify', '--deep', '--strict', app);
   if (!only) { const zip = join(out, `Kakueki-${version}-mac-${chip}-portable.zip`); rmSync(zip, { force: true }); run('/usr/bin/ditto', '-c', '-k', '--keepParent', app, zip); }
 } else if (process.platform === 'win32') {
   tauri('nsis'); keep(only1('nsis', '.exe'), `windows-${process.arch}-setup.exe`);
