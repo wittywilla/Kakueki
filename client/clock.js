@@ -1,19 +1,32 @@
-// A clock for timed challenges and tests. It counts up in whole milliseconds, and only while nothing is holding it.
-// It never looks at the time of day, so changing the clock does nothing. A gap between two ticks longer than `gap` means the device was asleep or the page was frozen, and isn't counted.
-// limit: when to call onEnd, once. It can be changed while running. say: gets each of `marks` once, when that many milliseconds are left.
-export function makeClock({ limit = Infinity, now = () => performance.now(), gap = 2000, every = 200, marks = [], onTick, onEnd, say, timer = setInterval, clear = clearInterval } = {}) {
-  let used = 0, at = null, beat = null, over = false, told = new Set(); const holds = new Set(['start']);
-  const count = () => { if (at === null) return; const t = now(), d = t - at; at = t; if (d > 0 && d <= gap) used += d; };
-  const check = () => { const left = limit - used; for (const m of marks) if (left <= m && !told.has(m)) { told.add(m); if (left > m - 1500) say?.(m); } if (!over && left <= 0) { over = true; onEnd?.(); } };
-  const tick = () => { count(); if (at !== null) { onTick?.(used, limit - used); check(); } };
-  return {
-    start() { holds.delete('start'); if (!holds.size && at === null) at = now(); beat ??= timer(tick, every); },
-    // Each hold has a name, so a recording that ends doesn't restart a clock that's also waiting for something else.
-    hold(name) { count(); holds.add(name); at = null; },
-    release(name) { holds.delete(name); if (!holds.size && at === null && beat !== null) at = now(); },
-    stop() { count(); at = null; clear(beat); beat = null; holds.add('start'); },
-    add(ms) { used += ms; check(); }, // extra time for a missed question, or a little taken off
-    setLimit(ms) { limit = ms; over = false; told = new Set(marks.filter(m => ms - used <= m)); },
-    get used() { count(); return Math.round(used); }, get left() { return Math.round(limit - this.used); }, get running() { return at !== null; }, get limit() { return limit; }, get holds() { return [...holds]; },
+// One calm clock for anything timed. It imports nothing and makeClock touches no page, so it can be tested by itself.
+const plural = (n, one) => `${n} ${one}${n === 1 ? '' : 's'}`;
+export const clockText = ms => { const s = Math.max(0, Math.ceil(ms / 1000)), h = s / 3600 | 0, m = (s / 60 | 0) % 60; return `${h ? h + ':' + String(m).padStart(2, '0') : m}:${String(s % 60).padStart(2, '0')}`; };
+export const timeWords = ms => { const s = Math.round(ms / 1000); return s < 60 ? plural(s, 'second') : plural(Math.round(s / 60), 'minute'); };
+// All times are in milliseconds.
+// limit: how long there is, or null to only count up. factor: 1, 1.5 or 2 for extra time. used: time already spent.
+// gap: a longer wait than this between two looks means the device slept. It isn't counted, and onGap(ms) hears about it. Infinity counts everything.
+// say(text, left) gets a few reminders, and only the latest when several pass at once. marks: when they come, as time left.
+export function makeClock({ limit = null, factor = 1, used = 0, now = () => performance.now(), gap = 2000, every = 1000, marks, onTick, onEnd, onGap, say, tick = setInterval, untick = clearInterval } = {}) {
+  let spent = used, last = null, beat = null, over = false; const holds = new Set(), full = () => (limit === null ? null : limit * factor), left = () => (limit === null ? null : Math.max(0, full() - spent));
+  const due = () => (marks || (full() >= 600000 ? [full() / 2, 300000, 60000] : [full() / 2, 30000, 10000])).filter(m => m < full()), said = new Set(limit === null ? [] : due().filter(m => full() - used <= m));
+  const count = () => { if (last === null) return; const t = now(), d = t - last; last = t; if (d > gap) onGap?.(d); else if (d > 0) spent += d; };
+  const check = () => {
+    if (limit === null || over) return; if (left() <= 0) { over = true; onEnd?.(); return; }
+    const passed = due().filter(m => left() <= m && !said.has(m)); passed.forEach(m => said.add(m)); if (passed.length) say?.(Math.min(...passed) === full() / 2 ? 'Half the time is left.' : `${timeWords(Math.min(...passed))} left.`, left());
   };
+  const look = () => { count(); onTick?.(spent, left()); check(); };
+  return {
+    start() { if (beat === null) { last = holds.size ? null : now(); beat = tick(look, every); look(); } }, stop() { count(); last = null; if (beat !== null) untick(beat); beat = null; },
+    hold(name) { count(); last = null; holds.add(name); }, release(name) { if (holds.delete(name) && !holds.size && beat !== null) last = now(); }, // holds can overlap: it runs again when the last one goes
+    set(ms) { spent = ms; if (last !== null) last = now(); if (limit !== null && left() > 0) over = false; look(); }, // when a server knows better
+    setLimit(ms) { limit = ms; over = false; said.clear(); if (ms !== null) due().filter(m => left() <= m).forEach(m => said.add(m)); }, // when the target changes on the way. null only counts up
+    used: () => { count(); return spent; }, left: () => { count(); return left(); }, limit: full, get over() { return over; }, get held() { return holds.size > 0; },
+  };
+}
+// The clock on the page: a button that hides or shows the time. h is core.js's. The choice is kept on this device. It's never read out by itself; reminders are for that.
+export function clockFace(h, name = 'time left') {
+  const time = h('span', { 'aria-hidden': 'true' }), el = h('button.clock', { type: 'button' }, time); let hidden = false, text = ''; try { hidden = localStorage.getItem('kk-clock') === 'hidden'; } catch {}
+  const draw = () => { time.textContent = hidden ? 'Show time' : text; el.setAttribute('aria-label', hidden ? `Show the ${name}` : `${text} ${name}. Hide it`); };
+  el.onclick = () => { hidden = !hidden; try { localStorage.setItem('kk-clock', hidden ? 'hidden' : 'shown'); } catch {} draw(); }; draw();
+  return { el, show(t) { if (t !== text) { text = t; draw(); } } };
 }

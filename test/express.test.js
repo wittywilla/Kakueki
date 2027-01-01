@@ -50,10 +50,11 @@ test('slow, average and fast learners each have a tier to aim for, on a keyboard
   }
   let lucky = 0; for (let k = 0; k < 1000; k++) { const qs = mix(lessons[k % lessons.length], { rnd, typing: false }); if (tierOf(settle(qs, qs.map(q => ({ g: q.o ? q.o[rnd() * q.o.length | 0] : null, ms: 500 })), items, 'keys')) >= 0) lucky++; } assert.ok(lucky < 15, `${lucky} of 1000 guessers`);
 });
-test('the clock only counts while it should', () => {
-  let t = 0, tick, ended = 0; const said = [], k = makeClock({ limit: 60000, now: () => t, timer: f => (tick = f, 1), clear() {}, marks: [30000, 10000], say: m => said.push(m), onEnd: () => ended++ }), go = ms => { for (let n = 0; n < ms; n += 200) { t += 200; tick(); } };
-  t = 5000; k.start(); go(10000); assert.equal(k.used, 10000); k.hold('audio'); go(4000); k.hold('hidden'); k.release('audio'); go(4000); assert.equal(k.used, 10000, 'two things can hold it at once'); k.release('hidden'); go(1000); assert.equal(k.used, 11000);
-  t += 3600000; tick(); assert.equal(k.used, 11000, 'an hour asleep is not counted'); go(1000); t -= 500; tick(); assert.equal(k.used, 12000, 'nothing ever goes backwards'); go(18000); assert.deepEqual(said, [30000]); k.add(21000); assert.deepEqual(said, [30000, 10000]); assert.equal(ended, 0); go(9000); assert.equal(ended, 1); go(5000); assert.equal(ended, 1); assert.equal(k.left, -5000); k.setLimit(70000); go(5000); assert.equal(ended, 2); k.stop(); t += 1000; assert.equal(k.used, 70000);
+// The rest of the clock is tested in clock.test.js. A race also changes trains on the way, and adds time for a miss.
+test('the clock can change trains on the way, and reminds again for each', () => {
+  let t = 0, tick, ended = 0; const said = [], k = makeClock({ limit: 60000, every: 200, now: () => t, tick: f => (tick = f, 1), untick() {}, marks: [30000, 10000], say: (_, left) => said.push(left), onEnd: () => ended++ }), go = ms => { for (let n = 0; n < ms; n += 200) { t += 200; tick(); } };
+  k.start(); go(30000); assert.deepEqual(said, [30000]); k.hold('between'); k.set(k.used() + 21000); assert.deepEqual(said, [30000, 9000], 'a miss can bring a reminder on'); k.release('between'); go(9000); assert.equal(ended, 1); go(5000); assert.equal(ended, 1);
+  k.setLimit(85000); assert.equal(k.left(), 20000); go(10000); assert.deepEqual(said, [30000, 9000, 10000], '30 seconds had gone by already'); go(10000); assert.equal(ended, 2); k.setLimit(null); go(60000); assert.equal(ended, 2); assert.equal(k.left(), null); assert.equal(k.used(), 145000);
 });
 
 // ---- the server ----
