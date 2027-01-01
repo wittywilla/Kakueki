@@ -1,15 +1,17 @@
 // Kakueki Lite: a window for a Kakueki server. There's no course, voice or server in it.
 //
 // It shows one page at a time, and trusts only its own. The connect screen (mobile/shared, the same as on phones) can ask the app for the few things in `answer`.
-// A server's page can ask for nothing: there are no Tauri commands at all, and `serve` answers nobody while a server is open.
+// A server's page can call nothing: there are no Tauri commands at all, and `serve` answers nobody while a server is open. It can leave a question about permissions or reminders, which rust/device reads and may.rs answers.
 #![cfg_attr(not(debug_assertions), windows_subsystem = "windows")]
 mod check;
 mod desk;
 #[cfg(feature = "drive")] mod drive;
+mod may;
 mod menu;
 mod server;
 
 use desk::{Area, Home, Kind, ask, browse, sorry};
+use kakueki_device::{Device, Permission};
 use serde_json::{Value, json};
 use server::Server;
 use std::{collections::HashMap, fs, path::{Path, PathBuf}, sync::{Mutex, atomic::{AtomicBool, AtomicU64, Ordering::SeqCst}, mpsc}, thread, time::{Duration, Instant}};
@@ -27,7 +29,7 @@ const WHO: &str = concat!("KakuekiApp/", env!("CARGO_PKG_VERSION"), " (github) K
 
 /// What's in the window: the connect screen, with the reason if a server couldn't be reached, or a server.
 enum Now { Connect(Option<&'static str>), Open(Server) }
-struct App { home: PathBuf, notes: Mutex<Value>, now: Mutex<Now>, /** Proves that a question comes from the connect screen. */ key: String, loads: AtomicU64, moves: AtomicU64, /** The person said no to the microphone, this time. */ no_mic: AtomicBool, links: Mutex<Budget>, files: Mutex<Budget>, saving: Mutex<HashMap<String, PathBuf>> }
+struct App { home: PathBuf, notes: Mutex<Value>, now: Mutex<Now>, /** Proves that a question comes from the connect screen. */ key: String, loads: AtomicU64, moves: AtomicU64, /** The person said no to the microphone, this time. */ no_mic: AtomicBool, /** If the server that's open has answered. */ reached: AtomicBool, links: Mutex<Budget>, files: Mutex<Budget>, saving: Mutex<HashMap<String, PathBuf>> }
 impl App {
     fn note(&self, k: &str) -> Value { self.notes.lock().unwrap()[k].clone() }
     fn remember(&self, k: &str, v: Value) { let mut n = self.notes.lock().unwrap(); if v.is_null() { n.as_object_mut().unwrap().remove(k); } else { n[k] = v; } let (f, new) = (self.home.join("lite.json"), self.home.join("lite.json.new")); if fs::write(&new, format!("{n:#}")).is_ok() { let _ = fs::rename(new, f); } }
@@ -71,7 +73,7 @@ fn start(app: &AppHandle, home: PathBuf) -> Result<(), AnyError> {
     if tauri::webview_version().is_err() {
         if ask(Kind::Error, "Kakueki Lite needs one more part", "This computer doesn't have the web engine that Kakueki shows its pages with. On Windows it's Microsoft's WebView2, which is free. Install it, then open Kakueki Lite again.", if cfg!(windows) { &["Get WebView2", "Quit"] } else { &["Quit"] }) == 0 && cfg!(windows) { browse("https://developer.microsoft.com/microsoft-edge/webview2/"); } app.exit(0); return Ok(());
     }
-    app.manage(App { home, notes: Mutex::new(notes), now: Mutex::new(Now::Connect(None)), key: format!("{:032x}", random()), loads: AtomicU64::new(0), moves: AtomicU64::new(0), no_mic: AtomicBool::new(false), links: Budget::new(), files: Budget::new(), saving: Mutex::default() });
+    app.manage(App { home, notes: Mutex::new(notes), now: Mutex::new(Now::Connect(None)), key: format!("{:032x}", random()), loads: AtomicU64::new(0), moves: AtomicU64::new(0), no_mic: AtomicBool::new(false), reached: AtomicBool::new(false), links: Budget::new(), files: Budget::new(), saving: Mutex::default() }); app.manage(Device::new(may::Lite(app.clone())));
     app.set_menu(menu::build(app, false)?)?; window(app)
 }
 
@@ -102,8 +104,9 @@ fn answer(app: &AppHandle, what: &str, url: &str, to: impl FnOnce(Value) + Send 
     let me = app.state::<App>();
     match what {
         "start" => { let why = if let Now::Connect(w) = *me.now.lock().unwrap() { w } else { None }; to(json!({ "edition": "lite", "server": me.saved().map(|s| s.url.to_string()), "why": why, "camera": false, "needsHttps": true })); }
-        "check" => { let Some(s) = Server::of(url) else { return to(json!({ "failed": "insecure" })) }; thread::spawn(move || to(check::check(&s))); }
+        "check" => { let Some(s) = Server::of(url) else { return to(json!({ "failed": "insecure" })) }; let a = app.clone(); thread::spawn(move || to(may::first_check(&a, &s))); }
         "open" | "demo" => { to(json!({})); if let Some(s) = Server::of(if what == "demo" { server::DEMO } else { url }) { let a = app.clone(); let _ = app.run_on_main_thread(move || open(&a, s)); } }
+        "settings" => { thread::spawn(move || kakueki_device::system::open_settings(Permission::LocalNetwork, ID)); to(json!({})); }
         "browse" => { if url.starts_with("https://") && me.links.lock().unwrap().take() { browse(url); } to(json!({})); }
         _ => to(json!({})),
     }
@@ -117,7 +120,7 @@ fn go(app: &AppHandle, now: Now, to: Url) {
     if open { watch(app); }
 }
 fn open(app: &AppHandle, s: Server) {
-    let me = app.state::<App>(); if me.saved().as_ref() != Some(&s) { me.remember("mic", Value::Null); me.no_mic.store(false, SeqCst); } me.remember("server", s.url.as_str().into()); let to = s.url.clone(); go(app, Now::Open(s), to);
+    let me = app.state::<App>(); if me.saved().as_ref() != Some(&s) { me.remember("mic", Value::Null); me.no_mic.store(false, SeqCst); me.remember("reminders", Value::Null); me.remember("studied", Value::Null); } me.reached.store(false, SeqCst); me.remember("server", s.url.as_str().into()); let to = s.url.clone(); go(app, Now::Open(s), to);
 }
 /// `why` is the reason the server couldn't be reached, if that's what brought us here.
 fn choose(app: &AppHandle, why: Option<&'static str>) { go(app, Now::Connect(why), Url::parse(OURS).unwrap()); }
@@ -151,25 +154,14 @@ fn outside(app: &AppHandle, u: &Url) { if u.scheme() == "https" && app.state::<A
 fn may_go(app: &AppHandle, u: &Url) -> bool {
     let me = app.state::<App>(); let Some(s) = me.open() else { return u.as_str().starts_with(OURS) };
     if s.owns(u) { watch(app); return true; }
+    if u.scheme() == kakueki_device::RING { if let Some(w) = app.get_webview_window(MAIN) { app.state::<Device>().rung(&w); } return false; }
     let leave = u.scheme() == "kakueki-app" || s.is_demo() && s.shares_origin(u); // "Change server" in Settings, and the demo's own way out
     if leave { let a = app.clone(); thread::spawn(move || { let b = a.clone(); let _ = a.run_on_main_thread(move || if b.state::<App>().open().is_some() { choose(&b, None) }); }); return false; }
     // WebKitGTK asks about a file the page made, like the recovery code, as if it were a new page.
     if cfg!(target_os = "linux") && u.as_str().starts_with("data:text/plain") { return true; }
     outside(app, u); false
 }
-fn may_listen(app: &AppHandle, kind: PermissionKind) -> PermissionResponse {
-    let me = app.state::<App>(); let yes = match (kind, me.open()) {
-        (PermissionKind::Microphone, Some(s)) => {
-            // Windows has a clear question of its own, names the server in it, and remembers the answer.
-            if cfg!(windows) { return PermissionResponse::Default; }
-            let known = me.note("mic") == s.url.as_str(); if !known && !me.no_mic.load(SeqCst) {
-                let yes = ask(Kind::Info, &format!("Can {} use your microphone?", s.name()), "Say this listens while you speak, so Kakueki can tell you how clear you were. Your voice is graded on this computer. If this server has speech recognition, it may listen too.\n\nOnly allow it if you trust this server.", &["Allow", "Don't allow"]) == 0; if yes { me.remember("mic", s.url.as_str().into()); } else { me.no_mic.store(true, SeqCst); } yes
-            } else { known }
-        }
-        _ => false,
-    };
-    if yes { PermissionResponse::Allow } else { PermissionResponse::Deny }
-}
+fn may_listen(app: &AppHandle, kind: PermissionKind) -> PermissionResponse { if kind == PermissionKind::Microphone && may::listen(app) { PermissionResponse::Allow } else { PermissionResponse::Deny } }
 /// Files go in Downloads, or where the person chooses in a Flatpak or Snap. They have to come from the server's page, and be of a kind that Kakueki makes: the recovery code, an export, a backup.
 fn save(app: &AppHandle, e: DownloadEvent<'_>) -> bool {
     let me = app.state::<App>();
@@ -202,7 +194,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     let areas: Vec<_> = screens.iter().map(|m| { let (r, s) = (m.work_area(), m.scale_factor()); Area { x: r.position.x as f64 / s, y: r.position.y as f64 / s, w: r.size.width as f64 / s, h: r.size.height as f64 / s } }).collect(); let p = desk::place(&saved, &areas);
     let first = Url::parse(OURS)?.join(if old.is_some() { "wait.html" } else { "" })?; let first = if cfg!(windows) { Url::parse(&format!("{SCHEME}://localhost{}", first.path()))? } else { first }; let old = Mutex::new(old);
     let w = WebviewWindowBuilder::new(app, MAIN, WebviewUrl::CustomProtocol(first)).title("Kakueki Lite").inner_size(p.size.0, p.size.1).min_inner_size(p.least.0, p.least.1).prevent_overflow().visible(false).background_color(Color(23, 25, 48, 255)).disable_drag_drop_handler()
-        .on_navigation(move |u| may_go(&a, u))
+        .initialization_script(format!("if(!location.href.startsWith({OURS:?})&&!location.href.startsWith({:?})){{{}}}", server::DEMO, kakueki_device::SCRIPT)).on_navigation(move |u| may_go(&a, u))
         .on_new_window(move |u, _| { if b.state::<App>().open().is_some_and(|s| s.owns(&u)) { if let Some(w) = b.get_webview_window(MAIN) { thread::spawn(move || w.navigate(u)); } } else { outside(&b, &u); } NewWindowResponse::Deny })
         .on_permission_request(move |_, kind| { let r = may_listen(&c, kind); #[cfg(feature = "drive")] drive::note("permission", &format!("{kind} {r}")); r })
         .on_download(move |_, e| save(&d, e))

@@ -23,7 +23,7 @@ pub fn start(w: &WebviewWindow) {
     #[cfg(target_os = "macos")] w.with_webview(|v| mac::quiet(v.inner())).unwrap();
     #[cfg(target_os = "linux")] w.with_webview(|v| { use webkit2gtk::{SettingsExt, WebViewExt}; v.inner().set_is_muted(true); if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_mock_capture_devices(true); } }).unwrap();
     let port: u16 = env::var("KAKUEKI_TEST_DRIVE").ok().and_then(|p| p.parse().ok()).expect("a test build needs KAKUEKI_TEST_DRIVE"); let w = w.clone();
-    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/answer", post(|n: String| async move { ANSWERS.lock().unwrap().extend(n.parse::<usize>()); })).route("/size", post(size)).route("/theme", post(theme)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
+    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/answer", post(|n: String| async move { ANSWERS.lock().unwrap().extend(n.parse::<usize>()); })).route("/size", post(size)).route("/theme", post(theme)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/device", get(|| async { kakueki_device::system::list() }).post(|s: String| async move { kakueki_device::system::set(&s) })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
     async_runtime::spawn(async move { let l = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.unwrap(); axum::serve(l, app).await.unwrap(); });
 }
 

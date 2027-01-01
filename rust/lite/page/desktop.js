@@ -4,5 +4,10 @@
   const key = document.querySelector('meta[name="kakueki-key"]').content;
   globalThis.KakuekiAndroid = { post(ask) { const s = document.createElement('script'); s.src = `app?key=${key}&ask=${encodeURIComponent(ask)}`; s.onload = s.onerror = () => s.remove(); document.head.append(s); } };
   // The phone's words name a phone's settings. Only the Mac app gives this reason.
-  KakuekiAddress.say.network = 'We couldn\'t reach that address. Check that the server computer is awake and on the same network. Then look in System Settings > Privacy & Security > Local Network and make sure Kakueki Lite is turned on.';
+  const why = KakuekiAddress.say.network = 'We couldn\'t reach that address. Check that the server computer is awake and on the same network. If it is, look in System Settings > Privacy & Security > Local Network, and check that Kakueki Lite is turned on.';
+  // A way there, under those words, wherever the screen shows them.
+  addEventListener('DOMContentLoaded', () => { for (const p of [document.getElementById('problem'), document.getElementById('why')]) {
+    const b = document.createElement('button'); b.type = 'button'; b.textContent = 'Open System Settings'; b.hidden = true; b.onclick = () => KakuekiAndroid.post(JSON.stringify({ id: 0, what: 'settings' })); p.after(b);
+    new MutationObserver(() => { b.hidden = p.hidden || p.textContent !== why; }).observe(p, { childList: true, attributes: true, characterData: true, subtree: true });
+  } });
 })();

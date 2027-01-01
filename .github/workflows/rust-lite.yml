@@ -4,9 +4,9 @@ on:
   workflow_dispatch:
   push:
     branches: ["claude/desktop-lite-*"]
-    paths: ["rust/lite/**", "mobile/shared/**", ".github/workflows/rust-lite.yml"]
+    paths: ["rust/lite/**", "rust/device/**", "mobile/shared/**", ".github/workflows/rust-lite.yml"]
   pull_request:
-    paths: ["rust/lite/**", "mobile/shared/**", ".github/workflows/rust-lite.yml"]
+    paths: ["rust/lite/**", "rust/device/**", "mobile/shared/**", ".github/workflows/rust-lite.yml"]
 
 permissions:
   contents: read
@@ -61,6 +61,8 @@ jobs:
           cargo clippy --locked -p kakueki-lite --all-targets -- -D warnings
           cargo clippy --locked -p kakueki-lite --all-targets --features drive,portable -- -D warnings
           cargo test --locked -p kakueki-lite
+          cargo clippy --locked -p kakueki-device --all-targets -- -D warnings
+          cargo test --locked -p kakueki-device --features pretend
 
       # Tests need a way into the window, and that's left out of the real app. So there are two builds.
       - name: Build for testing
