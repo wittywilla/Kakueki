@@ -5,7 +5,7 @@ import { parseTokens, plain, hasKanji } from './text.js';
 import { sayable, sayStep, canTalk, beatsOf } from './speak.js';
 import { mike } from './mascot.js';
 import { M, buildQ, kanjiWords } from './learn.js';
-import { lessonLines, pickForm, odd, match, halves, reply, scene, situation, D, gloss, strength, typedWhy, kanaWord, low } from './drills.js';
+import { lessonLines, pickForm, odd, match, halves, reply, scene, situation, D, gloss, strength, typedWhy, kanaWord, low, tight } from './drills.js';
 import { bare, setMates, unknown, met, itemOf, rankOf } from './sentences.js';
 
 const CAP = { N5: 14, N4: 17, N3: 21, N2: 24, N1: 26 }, tokens = src => parseTokens(bare(src)).filter(t => !t.punct), wordy = i => i.kind === 'vocab' || i.kind === 'phrase';
@@ -41,7 +41,7 @@ export function plan(items, { talk = canTalk() } = {}) {
   if (line) ctx.goal = plain(line.jp);
   // A kanji comes straight after a word it's used in.
   const order = items.filter(i => i.kind !== 'kanji' && i.kind !== 'grammar'); for (const k of items.filter(i => i.kind === 'kanji')) { const at = order.findLastIndex(i => i.word?.includes(k.char)); at < 0 ? order.push(k) : order.splice(at + 1, 0, k); } order.push(...items.filter(i => i.kind === 'grammar'));
-  const words = order.filter(wordy), meets = order.filter(i => !card(i.id) || strength(i) === 0), paired = words.length >= 4 ? words.slice(Math.max(words.length - 4, 2)).filter(i => face(i).length < 11).filter((i, n, a) => a.findIndex(x => gloss(x.en) === gloss(i.en)) === n) : [], inPair = new Set(paired.length > 2 ? paired.slice(-Math.max(2, paired.length - 1)).map(i => i.id) : []), lastWord = words.at(-1);
+  const words = order.filter(wordy), meets = order.filter(i => !card(i.id) || strength(i) === 0), paired = words.length >= 4 ? words.slice(Math.max(words.length - 4, 2)).filter(i => face(i).length < (tight() ? 7 : 11)).filter((i, n, a) => a.findIndex(x => gloss(x.en) === gloss(i.en)) === n) : [], inPair = new Set(paired.length > 2 ? paired.slice(-Math.max(2, paired.length - 1)).map(i => i.id) : []), lastWord = words.at(-1);
   const waiting = [], flush = n => { while (waiting.length > n) steps.push(lazy(waiting.shift(), 'check')); };
   for (const i of order) {
     if (meets.includes(i)) steps.push({ teach: i }); if (!inPair.has(i.id)) waiting.push(i); flush(meets.length ? 1 : 0);

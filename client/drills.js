@@ -29,7 +29,7 @@ const look = (a, b) => ALIKE.find(x => x.includes(a) && x.includes(b))?.[2] || '
 export function explain(q, given) {
   if (q.why) { const w = q.why(given); if (w) return Array.isArray(w) ? w : [w, '']; }
   const i = q.item; if (!i || i.kind === 'game') return ['', ''];
-  if (given?.item && given.item !== i) { const c = given.item; return [meansOf(c), i.kind === 'phrase' && q.kind !== 'meaning' ? '' : i.kind === 'kana' ? `${meansOf(i)} ${look(i.char, c.char)}`.trim() : /^(hear|meaning|kanjiMeaning|context)$/.test(q.kind) ? meansOf(i) + (parts(i) && i.kind === 'vocab' && !parts(i).includes(gloss(i.en)) ? ' ' + parts(i) : '') : meansOf(i)]; }
+  if (given?.item && given.item !== i) { const c = given.item; return [meansOf(c), i.kind === 'phrase' ? '' : i.kind === 'kana' ? `${meansOf(i)} ${look(i.char, c.char)}`.trim() : /^(hear|meaning|kanjiMeaning|context)$/.test(q.kind) ? meansOf(i) + (parts(i) && i.kind === 'vocab' && !parts(i).includes(gloss(i.en)) ? ' ' + parts(i) : '') : meansOf(i)]; }
   if (i.kind === 'grammar') { const piece = typeof given === 'string' ? given : given?.t && plain(given.t), other = piece && gramOf(piece); return [other && other !== i ? `${piece} means ${said(low(other.en))}` : Array.isArray(given) ? orderWhy(q, given)[0] : '', `${meansOf(i)} ${firstWords(i.body, 90)}`]; }
   if (typeof given === 'string' && given) {
     const g = normKana(given), other = g && S.byWord.get(given) || S.content.items.find(x => x.kind === 'vocab' && x.kana === g && x.id !== i.id), want = (q.accept || []).filter(a => /^[ぁ-ゖァ-ヶー]+$/.test(a)), s = want.map(w => slip(given, w)).find(Boolean);
@@ -156,7 +156,7 @@ export function strength(item, ctx = {}) { if (ctx.miss?.get(item.id)) return 0;
 const FAMILY = { meaning: 'mean', kanjiMeaning: 'mean', choose: 'pick', kanjiPick: 'pick', kanaPick: 'pick', copy: 'type', finishIt: 'type', write: 'type', kanaType: 'type', kanaWrite: 'type', kanaSay: 'type', read: 'type', gapType: 'type', typeGap: 'type', typeSentence: 'type', dictation: 'type', cloze: 'gap', wordGap: 'gap', particle: 'gap', sentence: 'tiles', build: 'tiles', reply: 'tiles', spell: 'tiles', kanaSpell: 'tiles', findWord: 'chips', fix: 'chips', halves: 'match' };
 export const family = k => FAMILY[k] || k;
 // The smallest phones get the shorter exercises, so a question never needs scrolling.
-export const tight = () => globalThis.innerHeight < 620 && globalThis.innerWidth < 500;
+export const tight = () => globalThis.innerHeight < 380 || (globalThis.innerHeight < 620 && globalThis.innerWidth < 500);
 const allowed = () => setting('typing') !== 'never', rolls = i => { const t = setting('typing'); return t === 'always' || (t !== 'never' && Math.random() < (RAMP[i.level] || RAMP.N5).share); };
 export function forms(item, stage, ctx = {}, type) {
   const s = strength(item, ctx), step = stepOf(item), long = tight() && (item.phrase || '').length > 6, out = [], f = (w, kind, fn) => w > 0 && out.push([w, kind, fn]), loud = !silent(), m = k => () => M[k](item), d = k => () => D[k](item, ctx), c = card(item.id, 'produce')?.s, kanji = hasKanji(item.word || ''), one1 = k => () => { const e = choose(item, ctx); return e && M[k](one(item, e)); };
