@@ -1,7 +1,7 @@
 // Starts the parts of the trial for the tests: the real Kakueki server, a meeting point, the server's side and the app's side.
 import { spawn } from 'node:child_process'; import { createHash } from 'node:crypto'; import { createServer as tcp, connect } from 'node:net'; import { existsSync, mkdirSync, mkdtempSync, rmSync, symlinkSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { fileURLToPath } from 'node:url';
 import { createApp } from '../../server/index.js'; import { packVoice, voiceKey } from '../../server/recordings.js';
-export const ROOT = fileURLToPath(new URL('..', import.meta.url)), BIN = process.env.KAKUEKI_REMOTE || ['release', 'debug'].map(k => join(ROOT, 'target', k, 'kakueki-remote')).find(existsSync);
+export const ROOT = fileURLToPath(new URL('..', import.meta.url)), BIN = process.env.KAKUEKI_REMOTE || ['release', 'debug'].map(k => join(process.env.CARGO_TARGET_DIR || join(ROOT, 'target'), k, 'kakueki-remote')).find(existsSync);
 export const sleep = ms => new Promise(r => setTimeout(r, ms)), K = s => createHash('sha256').update(s).digest('hex');
 export const until = async (f, ms = 20000, what = 'it') => { const end = Date.now() + ms; for (;;) { const v = await f(); if (v) return v; if (Date.now() > end) throw new Error(`${what} didn't happen in ${ms} ms`); await sleep(25); } };
 

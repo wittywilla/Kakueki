@@ -7,7 +7,7 @@ use hyper_util::rt::TokioIo;
 use iroh::{Endpoint, EndpointAddr, EndpointId, RelayUrl, endpoint::{ApplicationClose, Connection, ConnectionError}};
 use serde::{Deserialize, Serialize};
 use std::{net::SocketAddr, path::{Path, PathBuf}, sync::{Arc, Mutex}, time::Duration};
-use tokio::{net::TcpListener, sync::{Notify, watch}, time::timeout};
+use tokio::{net::TcpListener, sync::{Notify, watch}, time::{Instant, timeout, timeout_at}};
 
 /// The server this device has joined.
 #[derive(Clone, Serialize, Deserialize)]
@@ -16,7 +16,7 @@ struct Server { id: EndpointId, at: Vec<SocketAddr>, meet: Option<String> }
 #[derive(Clone, Copy, PartialEq, Debug)]
 pub enum State { Looking, Direct, Meet, /** The owner removed this device while it was connected. */ Removed }
 
-struct Inner { dir: PathBuf, server: Mutex<Server>, line: watch::Sender<Option<Connection>>, state: watch::Sender<State>, hurry: Notify, key: String, port: u16, near_only: bool }
+struct Inner { dir: PathBuf, server: Mutex<Server>, line: watch::Sender<Option<Connection>>, state: watch::Sender<State>, hurry: Notify, /** When the line was lost, or when there was last a reason to hope. */ since: Mutex<Instant>, key: String, port: u16, near_only: bool }
 #[derive(Clone)] pub struct Away { ep: Endpoint, my: Arc<Inner> }
 
 /// This device's own name, to give to the server when signing in at home.
@@ -42,14 +42,15 @@ impl Away {
         let server: Server = serde_json::from_slice(&std::fs::read(dir.join("server.json")).context("this device hasn't joined a server")?)?;
         if near_only { net.meet = None; } else if net.meet.is_none() { net.meet = server.meet.as_ref().and_then(|m| m.parse().ok()); }
         let desk = TcpListener::bind(("127.0.0.1", port)).await?; let port = desk.local_addr()?.port();
-        let away = Away { ep: endpoint(own_key(dir)?, &net, 0, vec![]).await?, my: Arc::new(Inner { dir: dir.into(), server: Mutex::new(server), line: watch::channel(None).0, state: watch::channel(State::Looking).0, hurry: Notify::new(), key: hex(&random::<32>()), port, near_only }) };
+        let away = Away { ep: endpoint(own_key(dir)?, &net, 0, vec![]).await?, my: Arc::new(Inner { dir: dir.into(), server: Mutex::new(server), line: watch::channel(None).0, state: watch::channel(State::Looking).0, hurry: Notify::new(), since: Mutex::new(Instant::now()), key: hex(&random::<32>()), port, near_only }) };
         tokio::spawn(away.clone().stay()); tokio::spawn(away.clone().answer(desk)); Ok(away)
     }
     /// What the app's own web view opens first. Other apps on the device can reach the port too, but they don't have this key.
     pub fn door(&self) -> String { format!("http://127.0.0.1:{}/kakueki-open/{}", self.my.port, self.my.key) }
     pub fn state(&self) -> watch::Receiver<State> { self.my.state.subscribe() }
     /// The app calls this when it comes back to the front, or when the phone changes network.
-    pub async fn wake(&self) { self.ep.network_change().await; self.my.hurry.notify_one(); }
+    pub async fn wake(&self) { self.hope(); self.ep.network_change().await; self.my.hurry.notify_one(); }
+    fn hope(&self) { *self.my.since.lock().unwrap() = Instant::now(); }
     pub async fn close(&self) { self.ep.close().await }
 
     async fn dial(&self) -> Result<Connection> {
@@ -67,7 +68,7 @@ impl Away {
             if let Ok(c) = self.dial().await {
                 wait = 250; self.my.line.send_replace(Some(c.clone())); let mut ways = c.paths_stream(); let tell = |s| self.my.state.send_if_modified(|x| { let new = *x != s; *x = s; new });
                 let why = loop { tell(if how(&c) == "direct" { State::Direct } else { State::Meet }); tokio::select! { w = c.closed() => break w, w = n0_next(&mut ways) => if w.is_none() { break c.closed().await }, _ = quiet(&c) => c.close(NO.into(), b"") } };
-                self.my.line.send_replace(None);
+                self.hope(); self.my.line.send_replace(None);
                 if matches!(&why, ConnectionError::ApplicationClosed(ApplicationClose { error_code, .. }) if *error_code == REMOVED.into()) { tell(State::Removed); self.ep.close().await; return; }
                 tell(State::Looking);
             }
@@ -100,14 +101,15 @@ impl Away {
         Ok(a.map(|b| b.boxed()))
     }
     async fn once<B>(&self, r: Request<B>) -> Result<Response<Sent>> where B: hyper::body::Body<Data = hyper::body::Bytes> + Send + 'static, B::Error: Into<Box<dyn std::error::Error + Send + Sync>> {
-        let mut line = self.my.line.subscribe(); let c = timeout(Duration::from_secs(5), line.wait_for(|c| c.as_ref().is_some_and(|c| c.close_reason().is_none()))).await??.clone().context("not connected")?;
+        // All requests share one wait of five seconds after the line is lost. A page is over a hundred files, so if each waited, opening it offline would take minutes.
+        let mut line = self.my.line.subscribe(); let until = *self.my.since.lock().unwrap() + Duration::from_secs(5); let c = timeout_at(until, line.wait_for(|c| c.as_ref().is_some_and(|c| c.close_reason().is_none()))).await??.clone().context("not connected")?;
         let (send, recv) = c.open_bi().await?; carry::send(tokio::io::join(recv, send), r).await
     }
 }
 /// Ends when nothing at all has arrived for ten seconds. Both sides say something every four, so by then the other one is gone, and waiting longer
 /// would only keep the page waiting too.
 async fn quiet(c: &Connection) {
-    let (mut last, mut since) = (c.stats().udp_rx.datagrams, tokio::time::Instant::now());
-    while since.elapsed() < Duration::from_secs(10) { tokio::time::sleep(Duration::from_secs(1)).await; let n = c.stats().udp_rx.datagrams; if n != last { (last, since) = (n, tokio::time::Instant::now()); } }
+    let (mut last, mut since) = (c.stats().udp_rx.datagrams, Instant::now());
+    while since.elapsed() < Duration::from_secs(10) { tokio::time::sleep(Duration::from_secs(1)).await; let n = c.stats().udp_rx.datagrams; if n != last { (last, since) = (n, Instant::now()); } }
 }
 async fn n0_next<S: futures_core::Stream + Unpin>(s: &mut S) -> Option<S::Item> { std::future::poll_fn(|x| std::pin::Pin::new(&mut *s).poll_next(x)).await }

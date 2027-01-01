@@ -1,12 +1,12 @@
 // The whole way: a browser's requests, the app's side, the meeting point or a direct path, the server's side, and the real Kakueki server.
-import { describe, it as test } from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { readdirSync, copyFileSync } from 'node:fs'; import { join } from 'node:path';
+import { describe, it as test } from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { createHash, randomBytes } from 'node:crypto'; import { readdirSync, copyFileSync } from 'node:fs'; import { join } from 'node:path';
 import { BIN, K, account, browser, kit, slow, sleep, until } from './kit.mjs';
 if (!BIN) throw new Error('Build it first: cargo build --features meet');
 const LINE = '/api/tts?voice=0&text=' + encodeURIComponent('猫です'), bytes = async r => Buffer.from(await r.arrayBuffer()), lost = p => assert.rejects(p, TypeError);
 const review = (app, id, n = 0) => ({ reviews: [{ id, item: app.app.content.items[n].id, skill: 'recognise', rating: 3, ts: Date.now() }] });
 
 // All at once: each has its own servers, ports and folders.
-describe('remote access', { concurrency: 8 }, () => {
+describe('remote access', { concurrency: 9 }, () => {
 
 test('pages, the course, accounts, saved answers and the voice go through unchanged, straight from device to device', async t => {
   const k = kit(t), app = await k.kakueki(), m = await k.meet(), h = await k.home(app.at, m.url), a = await k.away(await k.join(h)); await a.state('direct'); const near = 'http://' + app.at;
@@ -42,6 +42,8 @@ test('removing a device cuts it off in the middle of a download, and it stays ou
 test('the server restarts, and the app finds it again by itself', async t => {
   const k = kit(t), app = await k.kakueki(), m = await k.meet(); let h = await k.home(app.at, m.url); const a = await k.away(await k.join(h)); await a.state('direct'); assert.equal((await a.post('signup', account('Ren'))).status, 200);
   h.p.kill('SIGKILL'); await h.gone; const t0 = Date.now(); await lost(a.get('/api/state')); t.diagnostic(`a request fails after ${Date.now() - t0} ms, like being offline`);
+  // A page has over a hundred files and a browser asks for six at a time. Only the first ones may wait, or opening the app offline would take minutes.
+  await sleep(5000); const t2 = Date.now(); for (let i = 0; i < 20; i++) await Promise.all(Array.from({ length: 6 }, () => lost(a.get('/app.js')))); const all = Date.now() - t2; assert.ok(all < 2000, `${all} ms`); t.diagnostic(`120 more fail after ${all} ms`);
   h = await k.home(app.at, m.url, h.dir); const t1 = Date.now(); await until(() => a.get('/api/state').then(r => r.status === 200, () => false), 40000, 'coming back'); t.diagnostic(`back ${Date.now() - t1} ms after the server`);
   // The owner's switch: off means nothing is listening, and on means the same devices and the same key.
   assert.equal((await h.ask('off', 'off')).off, true); await lost(a.get('/')); assert.equal((await h.ask('on', 'on')).on, true); await until(() => a.get('/api/state').then(r => r.status === 200, () => false), 40000, 'coming back');
@@ -60,6 +62,12 @@ test('when no direct path is possible the meeting point carries it, but not the 
   const m = await k.meet(), line = await slow(new URL(m.url).port, { wait: 0, rate: 1e9 }); k.ends.push(line.close); const h = await k.home(`127.0.0.1:${big.address().port}`, `http://127.0.0.1:${line.port}`), dir = await k.join(h), a = await k.away(dir, '--only-meet'); await a.state('meet');
   const ok = await a.get('/fine'); assert.equal((await bytes(ok)).length, 1e6); const no = await a.get('/big'); assert.equal(no.status, 503); assert.match((await no.json()).error, /home Wi-Fi/); assert.ok(line.bytes > 1e6, 'it did go that way');
   const d = await k.away(dir); await d.state('direct'); assert.equal((await bytes(await d.get('/big'))).length, 25e6, 'straight to the device it is fine');
+});
+
+test('a whole progress of 40 MB can be sent up, either way, and arrives exactly as it was', async t => {
+  const k = kit(t), sum = b => createHash('sha256').update(b).digest('hex'), body = randomBytes(40e6), want = sum(body); const inbox = createServer((q, r) => { const h = createHash('sha256'); q.on('data', d => h.update(d)); q.on('end', () => r.end(h.digest('hex'))); }); await new Promise(r => inbox.listen(0, '127.0.0.1', r)); k.ends.push(() => { inbox.closeAllConnections(); inbox.close(); });
+  const m = await k.meet(), h = await k.home(`127.0.0.1:${inbox.address().port}`, m.url), dir = await k.join(h);
+  for (const [how, ...args] of [['meet', '--only-meet'], ['direct']]) { const a = await k.away(dir, ...args); await a.state(how); const t0 = Date.now(), r = await a.get('/api/join', { method: 'POST', body, wait: 80000 }); assert.equal(r.status, 200); assert.equal(await r.text(), want); t.diagnostic(`${how}: ${Date.now() - t0} ms`); a.p.kill(); await a.gone; }
 });
 
 test('a slow, distant line that drops for a while', async t => {

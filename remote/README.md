@@ -33,7 +33,7 @@ node --test test/remote.test.mjs
 node test/page.mjs
 ```
 
-The last one opens the real app in a hidden, muted Chrome. `test/phones.sh` builds the app's side for iPhone and Android and measures it. It doesn't run it there.
+The last one opens the real app in a hidden, muted Chrome. Give it the path of a voice file to check the real voice too. `test/phones.sh` builds the app's side for iPhone and Android and measures it. It doesn't run it there.
 
 The tests use this computer only: every socket is at `127.0.0.1`, and there are no look-ups and no public relays.
 
@@ -45,11 +45,12 @@ The tests use this computer only: every socket is at `127.0.0.1`, and there are 
 4. **Removing a device ends its connection at once.**
 5. **Another app on the same phone can't use the address.** It needs a key that only Kakueki's own web view has.
 6. **The server side says which device is asking** (`x-kakueki-device`), and drops anything that arrived claiming to.
-7. **Files over 20 MB wait for a direct path**, such as the full voice. This goes by the size the server announces, and doesn't cover uploads, so the meeting point needs its own speed limit too.
+7. **Downloads over 20 MB wait for a direct path**, such as the full voice. This goes by the size the server announces. Uploads aren't limited, because someone's whole progress can be 40 MB, so the meeting point needs a speed limit that allows for that.
 
 ## What a real one still needs
 
 - **Sign-in limits for each device.** The server counts wrong passwords by address, and through this every device has the same one. So one device's wrong guesses slow down everyone. The server should count by rule 6's name instead.
+- **A mark on requests that came this way.** To the server they look local, so it must not take the address as proof that someone is at home.
 - **Keys in the Keychain and Android's Keystore**, not in a file.
 - **`https` on the meeting point**, with its UDP port 7842 on, or direct connections will often fail.
 - **The app telling the page when the server is back**, with an `online` event. The phone itself was never offline, so the page can't know.
