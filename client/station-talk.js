@@ -11,6 +11,7 @@ import { WHO, partOf } from './station-life.js';
 import { onlyJa, WORDS, addJa, addedJa, doingJa, chosenLevel, romaji } from './station-ja.js';
 import { choose } from './station-pick.js';
 import { STATION_SCENES } from './stamp-station.js';
+import { felt } from './station-sound.js';
 
 // None of these lines has been recorded yet, so they're silent. When the voice file has them, this becomes true and nothing else changes.
 export const RECORDED = false;
@@ -47,13 +48,13 @@ export function talk(box, { id, now, came = false, react: scene, done }) {
   const said = [], log = h('div.st-log', { role: 'log', 'aria-label': ja ? '話したこと' : 'What was said' }), face = faceOf(id), foot = h('div.st-foot'), title = h('h2.st-name', { tabindex: -1 }, nameOf(id)), easy = level === 'NEW' && !ja, KEEP = level === 'NEW' ? 'enNew' : 'en'; let en = !ja && (m[KEEP] ?? level === 'NEW'); // newcomers start with English showing
   const sounds = l => easy && h('span.st-romaji', { lang: 'ja-Latn', 'aria-hidden': 'true' }, romaji(l.jp));
   const english = h('button.btn.quiet', { type: 'button', 'aria-pressed': String(en), onclick: () => { en = !en; english.setAttribute('aria-pressed', String(en)); log.classList.toggle('en', en); foot.classList.toggle('en', en); const now = memory(); now[KEEP] = en; remember(now); } }, 'English'), bye = h('button.btn.quiet', { type: 'button', onclick: () => done() }, W('leave', 'Leave'));
-  const line = (l, me) => { said.push(l); const s = h('p.sentence', J(l.jp)); add(log, h('div.line.talk' + (me ? '.me' : ''), h('p.vh', me ? W('you', 'You') : ja ? J(PEOPLE[id].ja, false) : PEOPLE[id].en), h('div.lrow', s, aloud() && sayBtn(plain(l.jp), 'Play audio', () => ({ role: me ? undefined : PEOPLE[id].voice === 'n' ? undefined : PEOPLE[id].voice }))), sounds(l), !ja && h('p.tr', l.en))); if (!me) { const f = feeling(l.en); if (f) { react(face, f); scene?.(id, f); } if (aloud()) speak(plain(l.jp), { role: PEOPLE[id].voice === 'n' ? undefined : PEOPLE[id].voice }); } };
+  let noise = true; /* one small noise for each turn, and none over the hello */ const line = (l, me) => { said.push(l); const s = h('p.sentence', J(l.jp)); add(log, h('div.line.talk' + (me ? '.me' : ''), h('p.vh', me ? W('you', 'You') : ja ? J(PEOPLE[id].ja, false) : PEOPLE[id].en), h('div.lrow', s, aloud() && sayBtn(plain(l.jp), 'Play audio', () => ({ role: me ? undefined : PEOPLE[id].voice === 'n' ? undefined : PEOPLE[id].voice }))), sounds(l), !ja && h('p.tr', l.en))); if (!me) { const f = feeling(l.en); if (f) { react(face, f); scene?.(id, f); if (!noise) { noise = true; felt(id, f); } } if (aloud()) speak(plain(l.jp), { role: PEOPLE[id].voice === 'n' ? undefined : PEOPLE[id].voice }); } };
   // Keep the newest line and the answers in sight, above the tabs.
   const show = () => foot.scrollIntoView({ block: 'nearest', behavior: matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
   let at = 0;
   const on = () => {
     while (at < t.steps.length && !t.steps[at].pick) line(t.steps[at++]); const s = t.steps[at]; if (!s) return end(); at++;
-    fill(foot, h('div.opts', { role: 'group', 'aria-label': ja ? '何と言いますか' : 'What do you say?' }, s.pick.map(o => h('button.opt', { type: 'button', onclick: () => { line(o, true); if (o.keep) { const k = memory(); if (!k.knows.includes(o.keep)) { k.knows.push(o.keep); remember(k); } } for (const x of o.reply || []) line(x); on(); foot.querySelector('button')?.focus({ preventScroll: true }); show(); } }, h('span', J(o.jp, false), sounds(o), !ja && h('span.tr', o.en))))));
+    fill(foot, h('div.opts', { role: 'group', 'aria-label': ja ? '何と言いますか' : 'What do you say?' }, s.pick.map(o => h('button.opt', { type: 'button', onclick: () => { noise = false; line(o, true); if (o.keep) { const k = memory(); if (!k.knows.includes(o.keep)) { k.knows.push(o.keep); remember(k); } } for (const x of o.reply || []) line(x); on(); foot.querySelector('button')?.focus({ preventScroll: true }); show(); } }, h('span', J(o.jp, false), sounds(o), !ja && h('span.tr', o.en))))));
   };
   const end = () => {
     const k = memory(), was = k.met[id]?.n || 0; k.met[id] = { n: was + 1, last: Date.now() }; k.seen[t.id] = Date.now(); remember(k);

@@ -59,8 +59,8 @@ const KIND_OF = { mimi: 'rabbit', haruko: 'rabbit', kumada: 'bear', penda: 'peng
 const clean = el => { for (const x of el.querySelectorAll('[id]')) x.removeAttribute('id'); };
 
 // things are decorations: [{ place, w, h, svg }], place being an id from PLACES and svg one of the app's own drawings. extras are activities to join, as in station-life.js.
-// onTap(id) when somebody is tapped. onChange() whenever anyone starts something new.
-export function stationScene({ line = 'N5', onTap, onChange, things = [], extras = [] }) {
+// onTap(id) when somebody is tapped. onChange() whenever anyone starts something new. onTrain('in', 'stop' or 'shut') at the moment a train comes, stops or closes its doors.
+export function stationScene({ line = 'N5', onTap, onChange, onTrain, things = [], extras = [] }) {
   const sky = diorama(line, '.st-sky', 3), train = h('div.st-train', { hidden: true }), cabin = h('div.st-train.st-cabin', { hidden: true }), board = h('div.st-next', { lang: 'ja' }), dark = h('i.st-dark'), fall = h('div.st-fall'), stage = h('div.st-stage'), world = h('div.st-world', { 'aria-hidden': 'true' }, sky, fall, stage);
   const view = h('div.st-view', { role: 'region', tabindex: 0, 'aria-label': 'Picture of the station. Use the arrow keys to look along it' }, world);
   const art = s => { const e = h('div.st-layer'); e.innerHTML = s; return e.firstChild; }; // only this file's own drawings
@@ -68,7 +68,7 @@ export function stationScene({ line = 'N5', onTap, onChange, things = [], extras
   const folk = new Map(WHO.map(id => { const body = h('span.st-body'), el = h('button.st-who', { type: 'button', tabindex: -1, 'data-who': id, hidden: true, onclick: () => onTap?.(id) }, body); return [id, { id, el, body, shown: null, mood: null, seg: null }]; }));
   stage.append(back, train, front, board, kioskFront, ...[...folk.values()].map(f => f.el)); world.append(dark); cabin.innerHTML = TRAINLIT; stage.append(art(svg('st-lights', LIT + GLOW)), cabin, art(svg('st-signs', SIGNS)));
   for (const o of things) { const p = PLACES.find(p => p.id === o.place); if (!p) continue; const q = Math.min(1, p.w / o.w), e = h('div.st-thing', { style: `left:calc(var(--k)*${p.x - o.w * q / 2}px);top:calc(var(--k)*${p.kind === 'sky' ? p.y : p.y - o.h * q}px);width:calc(var(--k)*${o.w * q}px);z-index:${p.kind === 'counter' ? 342 : ['street', 'platform'].includes(p.kind) ? p.y : 8}` }); e.innerHTML = o.svg; clean(e); stage.append(e); }
-  let k = 1, day = null, timer = 0, awake = false, live = true, over = new Map(), trainNow = null, held1 = null, slow = calm();
+  let k = 1, day = null, timer = 0, awake = false, live = true, over = new Map(), trainNow = null, heard = '', held1 = null, slow = calm();
   const when = () => new Date(), minute = () => clock(when());
   const today = () => { const key = dayKey(when()); if (day?.key !== key) { day = dayPlan(key, extras); over.clear(); world.dataset.season = day.season; world.classList.toggle('newyear', /-01-0[1-7]$/.test(key)); drop(); } return day; };
   // Petals, leaves or snow, depending on the month. A handful is enough.
@@ -100,6 +100,11 @@ export function stationScene({ line = 'N5', onTap, onChange, things = [], extras
     const far = (TRAIN.w + (T.dir > 0) * TRAIN.x + (T.dir < 0) * (WIDTH - TRAIN.x - TRAIN.w) + 300 + Math.max(0, world.clientWidth / k - WIDTH) / 2) * k, gone = Math.max(0, stage1 === 'in' ? m - (T.arr - .15) : m - T.dep) * 60000;
     for (const e of [train, cabin]) { const a = e.animate(stage1 === 'in' ? [{ transform: `translateX(${-far * T.dir}px)` }, { transform: 'none' }] : [{ transform: 'none' }, { transform: `translateX(${far * T.dir}px)` }], { duration: 9000, easing: stage1 === 'in' ? 'cubic-bezier(.1,.55,.35,1)' : 'cubic-bezier(.6,0,.9,.5)', fill: 'both' }); a.currentTime = gone; }
   }
+  // Told once for each train, and only as it happens: not on opening the page halfway through, and not again after a change of size.
+  function listen(m) {
+    const T = trainAt(today(), m); if (!T) return; const [what, at] = m < T.arr ? ['in', T.arr - .15] : m < T.dep - .04 ? ['stop', T.arr] : m < T.dep ? ['shut', T.dep - .04] : []; if (!what || heard === T.n + what) return;
+    heard = T.n + what; if (m - at < (slow ? .2 : .04) && !(slow && what !== 'stop')) onTrain?.(what);
+  }
   function show(d = when()) {
     const m = clock(d), hr = d.getHours() + d.getMinutes() / 60, tm = lightAt(day.season, hr), orb = orbAt(day.season, hr); world.style.setProperty('--ox', orb.x.toFixed(1) + '%'); world.style.setProperty('--oy', orb.y.toFixed(1) + '%'); if (world.dataset.time !== tm) world.dataset.time = sky.dataset.time = tm;
     const [hour, min] = [front.querySelector('.sn-hour'), front.querySelector('.sn-min')]; hour.setAttribute('transform', `rotate(${(hr % 12) * 30})`); min.setAttribute('transform', `rotate(${d.getMinutes() * 6})`);
@@ -107,7 +112,7 @@ export function stationScene({ line = 'N5', onTap, onChange, things = [], extras
   }
   // Move everything to now, then sleep until the next thing happens.
   function tick() {
-    clearTimeout(timer); if (!live || !awake) return; const m = minute(); today(); show(); rails(m); let changed = false; for (const f of folk.values()) if (put(f, m)) changed = true; if (changed) onChange?.();
+    clearTimeout(timer); if (!live || !awake) return; const m = minute(); today(); show(); rails(m); listen(m); let changed = false; for (const f of folk.values()) if (put(f, m)) changed = true; if (changed) onChange?.();
     let next = m + 1; for (const f of folk.values()) { const s = f.seg; if (s.to > m && s.to < next) next = s.to; } for (const T of day.trains) for (const x of [T.arr - .15, T.arr, T.dep - .04, T.dep, T.dep + .15]) if (x > m && x < next) next = x;
     timer = setTimeout(tick, slow ? 8000 : Math.max(40, (next - m) * 60000 + 15));
   }
