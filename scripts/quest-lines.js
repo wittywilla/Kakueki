@@ -13,7 +13,7 @@ export async function questLines({ QUESTS, FARES, GOODS, ROLE, put, marked: mark
     ...Object.fromEntries(['screen', 'street', 'find', 'number'].map(k => [k, async o => { marked(o.line[1], by(o.line[0])); return Math.random() < .5; }])), form: async () => Math.random() < .5, signs: async () => Math.random() < .5, phone: async () => Math.random() < .5, coins: async n => n,
     trains: async ({ end, endEn, reach }) => { const k = rnd([0, 1, 2]); for (const [ja, en] of [['各駅停車[かくえきていしゃ]', 'local'], ['準急[じゅんきゅう]', 'semi-express'], ['急行[きゅうこう]', 'express']]) marked(`${ja}=:${en} 、 ${end}=:${endEn} 行[い]き=:bound for です 。`, by('アナウンス')); return { type: ['local', 'semi', 'express'][k], stops: k < reach }; },
   });
-  for (const q of QUESTS) for (const theme of [undefined, ...THEMES]) for (let k = 0; k < (theme ? rounds / 20 : rounds); k++) await q.play(new Proxy({ ...player(), theme }, { get: (o, n) => (n in o ? o[n] : async () => undefined) }));
+  for (const q of QUESTS.filter(x => x.play)) for (const theme of [undefined, ...THEMES]) for (let k = 0; k < (theme ? rounds / 20 : rounds); k++) await q.play(new Proxy({ ...player(), theme }, { get: (o, n) => (n in o ? o[n] : async () => undefined) }));
   // A ticket for one fare used to go further leaves any of these to pay at the other end.
   for (const a of FARES) for (const b of FARES) if (a > b) { bill('駅員', a - b); marked(`あと ${a - b}円[えん] です 。 精算[せいさん]=:fare adjustment を お願[ねが]いします 。`, by('駅員')); }
   // Baskets add up to anything in steps of 5, so the shops get every total up to the largest. The station only has its fares.
