@@ -9,7 +9,7 @@ This is for developers, and for anyone writing another server for Kakueki. Learn
 | File | What it does |
 |---|---|
 | `client/stamp-list.js` | The list of Kakueki's own stamps, made from the course |
-| `client/stamp-topics.js`, `stamp-words.js`, `stamp-anime.js` | The pictures and words for that list |
+| `client/stamp-topics.js`, `stamp-words.js`, `stamp-anime.js`, `stamp-station.js` | The pictures and words for that list |
 | `client/stamp-parts.js`, `stamp-draw.js` | The drawings, and putting them together |
 | `client/stamp-format.js` | What's allowed in a stamp |
 | `client/stamp-rules.js` | Who has earned what |
@@ -34,7 +34,7 @@ This is for developers, and for anyone writing another server for Kakueki. Learn
 | Field | Rule |
 |---|---|
 | `id` | See [Ids](#ids) |
-| `section` | `lines`, `quests`, `talks`, `stories`, `radio`, `news`, `manga`, `anime`, `tests`, `express`, `daily`, `days`, `own` |
+| `section` | `lines`, `quests`, `talks`, `stories`, `radio`, `news`, `manga`, `anime`, `station`, `tests`, `express`, `daily`, `days`, `own` |
 | `en` | Needed. Up to 60 letters |
 | `ja` | Needed for Kakueki's own. Up to 40, not counting readings in `[ ]` |
 | `how`, `story`, `group` | Optional. Up to 120, 300 and 40 |
@@ -118,8 +118,8 @@ stamp_pictures(id PRIMARY KEY, png, ts)                 -- uploaded pictures
 | `GET /api/admin/stamps` | `{ server, name, most, designs: [{ stamp, created, updated, has }], people }`. `has` lists user ids |
 | `POST /api/admin/stamp` | `{ do: 'save', stamp, id }` gives `{ stamp }`. `{ do: 'remove', id }` gives `{ ok }`. `{ do: 'give', id, users }` gives `{ given }` |
 | `POST /api/admin/stamp-picture` | `{ png }` in base64 gives `{ id, png }` |
-| `GET /api/admin/stamps/pack?lesson=` | `{ lesson, stamps, pictures }` for one of the owner's lessons, by its six letters |
-| `POST /api/admin/stamps/unpack` | `{ pack, lesson }` gives `{ made }`. They become this server's own, with new ids |
+| `GET /api/admin/stamps/pack?stop=` | `{ lesson, stamps, pictures }` for one of the owner's lessons, by its stop's id. `?lesson=` takes its six letters instead |
+| `POST /api/admin/stamps/unpack` | `{ stamps, pictures, stop }` gives `{ made }`. They become this server's own, with new ids, and belong to that stop. `{ pack, lesson }` works too |
 
 The admin routes are for the owner. The ones that change something also need the password, like the rest of the server page. A server can have 300 stamps of its own.
 

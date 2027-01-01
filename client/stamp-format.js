@@ -1,13 +1,13 @@
-// What a stamp is. Ours, the anime's and the owners' all pass through here, and so does anything that arrives in a file. docs/STAMPS.md explains it in words.
+// What a stamp is. Ours, the anime’s and the owners' all pass through here, and so does anything that arrives in a file. docs/STAMPS.md explains it in words.
 // A stamp is only ever data: no markup, no addresses outside the app and no code. Anything not listed here is dropped.
 import { PARTS, MOODS, HOLDS } from './stamp-parts.js';
 import { drawnArt } from './stamps.js';
 
 export const SHAPES = { round: 'Round', square: 'Square', soft: 'Cushion', wavy: 'Wavy', scallop: 'Scalloped', flower: 'Flower', clover: 'Clover', hexagon: 'Hexagon', octagon: 'Octagon', ticket: 'Postage stamp', plum: 'Plum blossom', shield: 'Shield', sun: 'Sunburst', drop: 'Petal' };
 export const BORDERS = { double: 'Double line', single: 'Single line', thick: 'Thick line', dotted: 'Dots', dashed: 'Dashes', rails: 'Rails', beads: 'Beads', stars: 'Stars', lace: 'Lace', none: 'No border' };
-// Special inks, from special to rarest. They're for stamps that took real work, and for the secret ones. Never for luck, and never for a day that can be missed for good.
+// Special inks, from special to rarest. They’re for stamps that took real work, and for the secret ones. Never for luck, and never for a day that can be missed for good.
 export const FINISHES = { silver: 'Silver ink', gold: 'Gold ink', shimmer: 'Shimmering ink' };
-export const SECTIONS = ['lines', 'quests', 'talks', 'stories', 'radio', 'news', 'manga', 'anime', 'tests', 'express', 'daily', 'days', 'own'];
+export const SECTIONS = ['lines', 'quests', 'talks', 'stories', 'radio', 'news', 'manga', 'anime', 'station', 'tests', 'express', 'daily', 'days', 'own'];
 export const INKS = { '#B3352B': 'Vermilion', '#C2410C': 'Persimmon', '#8A5A00': 'Mustard', '#1F7A4A': 'Pine', '#4D7C0F': 'Matcha', '#0F6E6E': 'Teal', '#0B6291': 'Sea blue', '#2B4A9B': 'Indigo', '#6B4A9E': 'Wisteria', '#B02F63': 'Plum', '#7A5212': 'Chestnut', '#34495E': 'Slate' };
 export const MOST = { parts: 12, ja: 40, kana: 120, en: 60, how: 120, story: 300, words: 8, group: 40, top: 14, bottom: 22, big: 4, held: 3, name: 40, bytes: 6000 };
 export const PAPER = '#FFFBF0';
@@ -29,14 +29,14 @@ export const isStampId = s => typeof s === 'string' && ID.test(s);
 export function checkDesign(d, { ours = false } = {}) {
   const no = m => { throw new Error(m); }, out = {}; if (!thing(d)) no('The stamp has no design.');
   const finish = Object.hasOwn(FINISHES, d.finish ?? '') ? { finish: d.finish } : {};
-  if (ours && d.drawn !== undefined) { if (!drawnArt(d.drawn)) no(`There's no picture called "${d.drawn}".`); return { drawn: d.drawn, ...finish }; }
+  if (ours && d.drawn !== undefined) { if (!drawnArt(d.drawn)) no(`There’s no picture called "${d.drawn}".`); return { drawn: d.drawn, ...finish }; }
   Object.assign(out, finish);
   if (!Object.hasOwn(SHAPES, d.shape)) no('Choose one of the shapes.'); out.shape = d.shape; if (!Object.hasOwn(BORDERS, d.border)) no('Choose one of the borders.'); out.border = d.border;
   if (!goodInk(d.ink)) no('That ink is too pale to read on paper. Choose a darker one.'); out.ink = d.ink.toUpperCase(); if (d.ink2 !== undefined && d.ink2 !== null) { if (!goodInk(d.ink2)) no('The second ink is too pale to read on paper. Choose a darker one.'); out.ink2 = d.ink2.toUpperCase(); }
-  const num = (v, lo, hi, or) => { if (v === undefined) return or; if (!Number.isFinite(v) || v < lo || v > hi) no('A picture part is too big, too small or outside the stamp.'); return Math.round(v * 10) / 10; }, text = (v, most, what) => { if (!clean(v)) no(`${what} has letters that can't be used.`); v = v.trim(); if (len(v) > most) no(`${what} can have up to ${most} letters.`); return v; };
+  const num = (v, lo, hi, or) => { if (v === undefined) return or; if (!Number.isFinite(v) || v < lo || v > hi) no('A picture part is too big, too small or outside the stamp.'); return Math.round(v * 10) / 10; }, text = (v, most, what) => { if (!clean(v)) no(`${what} has letters that can’t be used.`); v = v.trim(); if (len(v) > most) no(`${what} can have up to ${most} letters.`); return v; };
   const parts = d.parts ?? []; if (!Array.isArray(parts)) no('The stamp has no design.'); if (parts.length > MOST.parts) no(`A stamp can have up to ${MOST.parts} picture parts.`);
   out.parts = parts.map(p => {
-    if (!thing(p) || !Object.hasOwn(PARTS, p.part)) no('One of the picture parts isn\'t known here.');
+    if (!thing(p) || !Object.hasOwn(PARTS, p.part)) no('One of the picture parts isn’t known here.');
     const q = { part: p.part, x: num(p.x, 0, 100, 50), y: num(p.y, 0, 100, 50), size: num(p.size, 30, 300, 100) }, turn = num(p.turn, -180, 180, 0); if (turn) q.turn = turn; if (p.ink === 2) q.ink = 2; if (Object.hasOwn(MOODS, p.mood ?? '')) q.mood = p.mood;
     if (p.text !== undefined && HOLDS.includes(p.part)) { const t = text(p.text, MOST.held, 'The writing on a picture part'); if (t) q.text = t; } return q;
   });
@@ -55,13 +55,13 @@ const WAYS = {
 export const OWN_WAYS = ['stop', 'story', 'scene', 'days', 'date', 'hand'];
 export function checkEarn(e, ways = Object.keys(WAYS)) { const got = thing(e) && ways.includes(e.when) && Object.hasOwn(WAYS, e.when) && WAYS[e.when](e); if (!got) throw new Error('Choose what earns this stamp.'); return { when: e.when, ...got }; }
 
-// A whole stamp. ours: one that comes with Kakueki. Everyone else's goes in the "own" section, under the name of its server.
+// A whole stamp. ours: one that comes with Kakueki. Everyone else’s goes in the "own" section, under the name of its server.
 export function checkStamp(s, { ours = false } = {}) {
-  const no = m => { throw new Error(m); }; if (!thing(s)) no('That isn\'t a stamp.'); if (JSON.stringify(s).length > MOST.bytes) no('That stamp has too much in it.');
-  const text = (k, what, need, most = MOST[k]) => { const v = s[k]; if (v === undefined || v === null || v === '') { if (need) no(`${what} is missing.`); return undefined; } if (!clean(v)) no(`${what} has letters that can't be used.`); const t = v.trim(); if (!t && need) no(`${what} is missing.`); if (len(k === 'ja' ? bare(t) : t) > most || len(t) > MOST.kana * 3) no(`${what} can have up to ${most} letters.`); return t || undefined; };
-  const out = { id: s.id, section: ours ? s.section : 'own' }; if (typeof s.id !== 'string' || !ID.test(s.id) || isOwnId(s.id) === ours) no('The stamp has no proper number.'); if (!SECTIONS.includes(out.section)) no('The stamp isn\'t in a section.');
+  const no = m => { throw new Error(m); }; if (!thing(s)) no('That isn’t a stamp.'); if (JSON.stringify(s).length > MOST.bytes) no('That stamp has too much in it.');
+  const text = (k, what, need, most = MOST[k]) => { const v = s[k]; if (v === undefined || v === null || v === '') { if (need) no(`${what} is missing.`); return undefined; } if (!clean(v)) no(`${what} has letters that can’t be used.`); const t = v.trim(); if (!t && need) no(`${what} is missing.`); if (len(k === 'ja' ? bare(t) : t) > most || len(t) > MOST.kana * 3) no(`${what} can have up to ${most} letters.`); return t || undefined; };
+  const out = { id: s.id, section: ours ? s.section : 'own' }; if (typeof s.id !== 'string' || !ID.test(s.id) || isOwnId(s.id) === ours) no('The stamp has no proper number.'); if (!SECTIONS.includes(out.section)) no('The stamp isn’t in a section.');
   out.en = text('en', 'The name', true); const ja = text('ja', 'The Japanese name', ours); if (ja) out.ja = ja; if (ours && s.kana) out.kana = text('kana', 'The reading', false, MOST.kana); for (const [k, what] of [['how', 'How to earn it'], ['story', 'The story'], ['group', 'The heading']]) { const t = text(k, what, false); if (t) out[k] = t; }
-  if (!ours) { const t = text('server', 'The server\'s name', false, MOST.name); if (t) out.server = t; }
+  if (!ours) { const t = text('server', 'The server’s name', false, MOST.name); if (t) out.server = t; }
   if (s.words !== undefined) { if (!Array.isArray(s.words) || s.words.length > MOST.words || !s.words.every(w => Array.isArray(w) && w.length === 2 && w.every(x => clean(x) && x.trim() && len(x) <= 60))) no(`A stamp can have up to ${MOST.words} words, each with its meaning.`); if (s.words.length) out.words = s.words.map(w => w.map(x => x.trim())); }
   if (s.from !== undefined && s.from !== null) { if (typeof s.from !== 'string' || !LINK.test(s.from)) no('The link can only go to a page in Kakueki.'); out.from = s.from; } if (s.secret === true) out.secret = true;
   out.earn = checkEarn(s.earn, ours ? undefined : OWN_WAYS); out.design = checkDesign(s.design, { ours }); return out;

@@ -50,6 +50,8 @@ export function drawStamp(design, { got = true, secret = false, key = '', pictur
   const specks = Array.from({ length: big ? 46 : 11 }, (_, i) => { const a = (s % 360 + i * 137.5) * Math.PI / 180, r = big ? 8 + (s >>> (i % 17)) % 38 : 28 + (s >>> i) % 17; return `<circle cx="${f1(50 + r * Math.sin(a))}" cy="${f1(50 - r * Math.cos(a))}" r="${f1(.3 + (s >>> (i % 13 + 3)) % 4 * .2)}" fill="${P}"/>`; }).join('');
   return shine(`<svg viewBox="0 0 100 100" aria-hidden="true" class="st${d.picture ? ' photo' : ''}" style="--i:${d.ink};--il:${mix(d.ink)};--i2:${d.ink2 || d.ink};--i2l:${mix(d.ink2 || d.ink)};color:var(--i)">${defs}<path d="${outline(f, 1.04)}" fill="${P}"/>${BORDER[d.border](f)}<g${ring ? ` transform="translate(50 50) scale(${Math.round(k * 100) / 100}) translate(-50 -50)"` : ''}>${photo}${parts}${middle}</g>${ring ? `<g${fit < 1 ? ` transform="translate(50 50) scale(${Math.round(fit * 100) / 100}) translate(-50 -50)"` : ''}>${d.top ? arc(d.top, true) : ''}${d.bottom ? arc(d.bottom, false) : ''}</g>` : ''}${specks}</svg>`);
 }
-// A special one that's still to be earned already has its glints, so you know it's worth finding.
+// How much smaller the pictures are when there are words around them.
+export const sizeIn = d => (d.top || d.bottom ? .8 * roomIn(d.shape) : 1);
 export const drawPart = name => `<svg viewBox="-29 -29 58 58" aria-hidden="true">${PARTS[name][2]({ text: HOLDS.includes(name) ? 'あ' : undefined })}</svg>`; // one picture on its own, for the stamp maker
+// A special one that's still to be earned already has its glints, so you know it's worth finding.
 const hollow = (svg, secret, finish) => (secret ? svg : svg.replace(/<text[^]*?<\/text>/, '')).replace('</svg>', () => (finish ? GLINTS.slice(0, finish === 'silver' ? 2 : 4).map(([x, y, z]) => `<path d="${spark(x, y, z)}" style="fill:var(--sp-${finish}-2,${FINISH[finish][1]})"/>`).join('') : '') + '</svg>'); // only secret stamps show a question mark

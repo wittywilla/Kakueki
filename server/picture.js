@@ -3,21 +3,21 @@
 import { createHash } from 'node:crypto';
 import { crc32, deflateSync, inflateSync } from 'node:zlib';
 
-export const SIDE = 200, LARGEST = 1400000, WIDEST = 2000; // dots along the longer side of what's kept, bytes sent at most, dots along a side at most
+export const SIDE = 200, LARGEST = 1400000, WIDEST = 2000; // dots along the longer side of what’s kept, bytes sent at most, dots along a side at most
 const SIGN = Buffer.from([137, 80, 78, 71, 13, 10, 26, 10]), CHANNELS = { 0: 1, 2: 3, 3: 1, 4: 2, 6: 4 };
 const no = m => { const e = new Error(m); e.status = 400; throw e; }, BROKEN = 'That picture is damaged. Try another one.';
 
 // -> { w, h, rgb }, on white where the picture is see-through.
 export function readPng(buf) {
-  if (!Buffer.isBuffer(buf) || buf.length > LARGEST) no('That picture is too big. Try a smaller one.'); if (buf.length < 57 || !buf.subarray(0, 8).equals(SIGN)) no('That isn\'t a picture Kakueki can use. Try a PNG or JPEG.');
+  if (!Buffer.isBuffer(buf) || buf.length > LARGEST) no('That picture is too big. Try a smaller one.'); if (buf.length < 57 || !buf.subarray(0, 8).equals(SIGN)) no('That isn’t a picture Kakueki can use. Try a PNG or JPEG.');
   let at = 8, head = null, plte = null, trns = null, ended = false; const data = [];
   while (at + 12 <= buf.length) {
     const n = buf.readUInt32BE(at), type = buf.toString('latin1', at + 4, at + 8), body = buf.subarray(at + 8, at + 8 + n); if (n > buf.length - at - 12 || (crc32(buf.subarray(at + 4, at + 8 + n)) >>> 0) !== buf.readUInt32BE(at + 8 + n)) no(BROKEN); at += 12 + n;
     if (!head !== (type === 'IHDR')) no(BROKEN);
     if (type === 'IHDR') {
       if (n !== 13) no(BROKEN); head = { w: body.readUInt32BE(0), h: body.readUInt32BE(4), depth: body[8], color: body[9] }; if (!head.w || !head.h) no(BROKEN); if (head.w > WIDEST || head.h > WIDEST) no('That picture is too big. Try a smaller one.');
-      if (head.depth !== 8 || !CHANNELS[head.color] || body[10] || body[11] || body[12]) no('That kind of PNG can\'t be used here. Save it again in another program, then try once more.');
-    } else if (type === 'PLTE') { if (plte || n % 3 || n > 768 || !n) no(BROKEN); plte = body; } else if (type === 'tRNS') trns = body; else if (type === 'IDAT') data.push(body); else if (type === 'IEND') { ended = true; break; } else if (type[0] < 'a') no(BROKEN); // a part nobody may skip, and that isn't known here
+      if (head.depth !== 8 || !CHANNELS[head.color] || body[10] || body[11] || body[12]) no('That kind of PNG can’t be used here. Save it again in another program, then try once more.');
+    } else if (type === 'PLTE') { if (plte || n % 3 || n > 768 || !n) no(BROKEN); plte = body; } else if (type === 'tRNS') trns = body; else if (type === 'IDAT') data.push(body); else if (type === 'IEND') { ended = true; break; } else if (type[0] < 'a') no(BROKEN); // a part nobody may skip, and that isn’t known here
   }
   if (!ended || !data.length || (head.color === 3 && !plte)) no(BROKEN);
   const { w, h, color } = head, c = CHANNELS[color], row = w * c, want = (row + 1) * h; let raw; try { raw = inflateSync(Buffer.concat(data), { maxOutputLength: want + 1 }); } catch { no(BROKEN); } if (raw.length !== want) no(BROKEN);
@@ -45,6 +45,6 @@ export function writePng({ w, h, rgb }) {
 }
 // base64 in, { id, png } out. The id comes from the dots, so the same picture is only kept once.
 export function redraw(base64) {
-  if (typeof base64 !== 'string' || base64.length > LARGEST * 1.4 || !/^[\w+/]+=*$/.test(base64)) no('That picture didn\'t arrive in one piece. Try again.');
+  if (typeof base64 !== 'string' || base64.length > LARGEST * 1.4 || !/^[\w+/]+=*$/.test(base64)) no('That picture didn’t arrive in one piece. Try again.');
   const pic = shrink(readPng(Buffer.from(base64, 'base64'))), png = writePng(pic); return { id: createHash('sha256').update(`${pic.w}x${pic.h}:`).update(pic.rgb).digest('hex').slice(0, 32), png };
 }

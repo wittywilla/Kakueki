@@ -12,7 +12,7 @@ function next() {
   clearTimeout(timer); if (slip || !waiting.length) return; if (busy()) { timer = setTimeout(next, 700); return; }
   // The end of a side quest already shows its own stamp landing.
   const ids = waiting.splice(0), on = new Set([...document.querySelectorAll('[data-stamp-shown]')].map(x => x.dataset.stampShown)), fresh = ids.filter(id => !on.has(id)).map(find).filter(Boolean); if (!fresh.length) return;
-  if (fresh.length > 3) return show(h('div.slipbody', h('span.slipfan', fresh.slice(-3).map(s => print(s))), h('div', h('p.kicker', 'Your stamp book'), h('strong', `${fresh.length} stamps are waiting for you`), h('p', 'You\'ve earned them all already.'))), '#/stamps/front', 'Open your stamp book', fresh.some(special));
+  if (fresh.length > 3) return show(h('div.slipbody', h('span.slipfan', fresh.slice(-3).map(s => print(s))), h('div', h('p.kicker', 'Your stamp book'), h('strong', `${fresh.length} stamps are waiting for you`), h('p', 'You’ve earned them all already.'))), '#/stamps/front', 'Open your stamp book', fresh.some(special));
   const s = fresh.shift(); waiting.unshift(...fresh.map(x => x.id)); show(h('div.slipbody', h('span.slam', print(s)), h('div', h('p.kicker', special(s) ? `New stamp in ${special(s).toLowerCase()}!` : 'New stamp!'), s.ja && h('strong', { lang: 'ja' }, jp(s.ja)), h(s.ja ? 'p' : 'strong', s.en))), '#/stamps/see/' + encodeURIComponent(s.id), 'See it in your book', !!special(s));
 }
 function show(body, href, label, shiny) {
