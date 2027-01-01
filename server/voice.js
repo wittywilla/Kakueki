@@ -1,5 +1,6 @@
 // Speech. The recorded voice (recordings.js) says everything in the course. Two optional local services add to it: VOICEVOX (or an engine with the same API) says anything else, and whisper.cpp's server listens.
 import { CAST, CREDITS } from '../client/cast.js';
+import { oneBeat, plan, spelled } from './beat.js';
 import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { join } from 'node:path';
@@ -39,12 +40,12 @@ export function createVoice({ ttsUrl, sttUrl, dataDir, recordings }) {
   // kana uses the engine's accent notation (ハ'シ), so the pitch exercises play exactly the melody being taught.
   async function synth({ text, kana, voice, speed }) {
     const vs = await engineVoices();
-    const id = vs.some(v => v.id === voice) ? voice : vs[0].id, key = createHash('sha256').update(JSON.stringify([text, kana, id, speed])).digest('hex'), file = join(cache, key + '.wav');
+    const id = vs.some(v => v.id === voice) ? voice : vs[0].id, key = createHash('sha256').update(JSON.stringify([text, kana, id, speed, ...(text.length < 3 || spelled(text) !== text ? ['beat'] : [])])).digest('hex'), file = join(cache, key + '.wav');
     try { return await readFile(file); } catch {}
     if (!busy.has(key)) busy.set(key, (async () => {
-      const enc = encodeURIComponent, q = await (await call(`${ttsUrl}/audio_query?speaker=${id}&text=${enc(text)}`, { method: 'POST' })).json();
-      if (kana) q.accent_phrases = await (await call(`${ttsUrl}/accent_phrases?speaker=${id}&is_kana=true&text=${enc(kana)}`, { method: 'POST' })).json();
-      q.speedScale = speed; const wav = Buffer.from(await (await call(`${ttsUrl}/synthesis?speaker=${id}`, { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(q) }, 60000)).arrayBuffer());
+      const ask = (path, query, body) => call(ttsUrl + path + '?' + new URLSearchParams(query), { method: 'POST', ...(body && { headers: { 'Content-Type': 'application/json' }, body: JSON.stringify(body) }) }, 60000), q = await plan(ask, id, text);
+      if (kana) q.accent_phrases = await (await ask('/accent_phrases', { speaker: id, is_kana: 'true', text: kana })).json();
+      q.speedScale = speed; const wav = (!kana && await oneBeat(ask, id, text, q)) || Buffer.from(await (await ask('/synthesis', { speaker: id }, q)).arrayBuffer());
       await mkdir(cache, { recursive: true }); await writeFile(file + '.part', wav); await rename(file + '.part', file); return wav;
     })().finally(() => busy.delete(key)));
     return busy.get(key);
