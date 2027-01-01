@@ -2,11 +2,13 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import { QUESTS, GOODS, TRIPS, yen } from '../client/quests.js';
 import { parseTokens, plain, hasJapanese, hasKanji } from '../client/text.js';
+import { dailyPlayer } from '../scripts/daily-player.js';
+import { dailyChecks } from './daily-kit.js';
 const pick = a => a[Math.random() * a.length | 0], shuffle = a => [...a].sort(() => Math.random() - .5);
 // Every kanji a learner sees must carry a reading.
 const read = (src, at) => { for (const t of parseTokens(src)) { assert.ok(!/[[\]=|]/.test(t.surface), `${at}: stray markup in ${t.surface}`); for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${at}: no reading for ${g.t}`); } };
 const player = (id, log) => {
-  const s = { pick, shuffle, chance: p => Math.random() < p, vary: (k, l) => { assert.ok(k && l.length > 1); return pick(l); }, at() {}, staff(m) { assert.ok(m.id && m.name && m.en); }, theme: log.theme, weather() {}, async act(n) { log.acts.add(n); }, async scan() {},
+  const s = { ...dailyChecks({ read, id, theme: log.theme }), pick, shuffle, chance: p => Math.random() < p, vary: (k, l) => { assert.ok(k && l.length > 1); return pick(l); }, at() {}, staff(m) { assert.ok(m.id && m.name && m.en); }, theme: log.theme, weather() {}, async act(n) { log.acts.add(n); }, async scan() {},
     async say(who, jp, en) { assert.ok(who && en, id); read(jp, id); assert.ok(hasJapanese(jp)); },
     async choose(q, os) { assert.ok(q && os.length > 1); for (const o of os) { read(o.jp, id); assert.ok(o.en && ['good', 'okay', 'oops'].includes(o.tone), `${id}: ${o.jp}`); if (o.tone !== 'good') assert.ok(o.note || o.v !== undefined); } assert.ok(os.some(o => o.tone === 'good')); return pick(os).v; },
     async blank(q, text, os, answer, after) { assert.equal(text.split('＿＿').length, 2, text); assert.equal(os.filter(o => o === answer).length, 1, `${id}: ${text}`); assert.equal(new Set(os).size, os.length); read(text.replace('＿＿', ''), id); os.forEach(o => read(o, id)); assert.ok(after.split('|')[0] && plain(text)); return Math.random() < .5; },
@@ -31,7 +33,7 @@ test('lessons that lead into a trip point at real lessons and trips', async () =
 test('every word in the side quests can be tapped', async () => {
   const { wordHelp } = await import('../client/quest-words.js'), { MANGA_WORDS } = await import('../client/manga-words.js'), { loadContent } = await import('../server/content.js'), c = loadContent('/nonexistent'), known = new Set(c.items.flatMap(i => (i.word ? [i.word] : i.kind === 'grammar' ? i.title.split('・') : []))), missing = new Set();
   const see = src => { for (const t of parseTokens(src)) if (!t.punct && !t.gloss && hasJapanese(t.surface) && !known.has(t.lemma) && !known.has(t.surface) && !MANGA_WORDS[t.surface] && !wordHelp(t.surface)) missing.add(t.surface); };
-  for (const q of QUESTS) for (let i = 0; i < 1500; i++) { const p = player(q.id, { acts: new Set() }), on = f => async o => { see(o.line[1]); return p[f](o); }; await q.play({ ...p, say: async (w, t) => see(t), blank: async (a, t, os, ans) => { see(t.replace('＿＿', ans)); return Math.random() < .5; }, screen: on('screen'), street: on('street'), find: on('find'), number: on('number') }); }
+  for (const q of QUESTS) for (let i = 0; i < 1500; i++) { const p = player(q.id, { acts: new Set() }), on = f => async o => { see(o.line[1]); return p[f](o); }; await q.play({ ...p, ...dailyPlayer({ line: see }), say: async (w, t) => see(t), blank: async (a, t, os, ans) => { see(t.replace('＿＿', ans)); return Math.random() < .5; }, screen: on('screen'), street: on('street'), find: on('find'), number: on('number') }); }
   assert.deepEqual([...missing], []);
 });
 test('every word in the manga can be tapped', async () => {
