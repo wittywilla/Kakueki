@@ -208,6 +208,7 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Voice** | Sound on or off, which voice, and how fast |
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
+| **Parental controls** | A PIN for anything that could lose progress or change the app. [For parents](PARENTS.md) |
 | **Help** | The tutorial, this guide, and reporting an issue |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 | **This app** | On a phone or tablet: a copy of your progress, or which server you use |

@@ -41,7 +41,7 @@ export function box(title, build, done) {
 const digits = s => s.normalize('NFKC').replace(/\D/g, '').slice(0, 8);
 let fields = 0;
 export function pinField(label, help) {
-  const id = 'pin-' + ++fields, input = h('input.type.pin', { id, type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: 8, required: true, 'data-1p-ignore': '', 'data-lpignore': 'true', 'aria-describedby': help ? id + '-h' : null, oninput: () => { const v = digits(input.value); if (v !== input.value && !/[^\x00-\x7f]/.test(input.value)) input.value = v; } });
+  const id = 'pin-' + ++fields, input = h('input.type.pincode', { id, type: 'password', inputmode: 'numeric', autocomplete: 'off', maxlength: 8, required: true, 'data-1p-ignore': '', 'data-lpignore': 'true', 'aria-describedby': help ? id + '-h' : null, oninput: () => { const v = digits(input.value); if (v !== input.value && !/[^\x00-\x7f]/.test(input.value)) input.value = v; } });
   return { input, el: h('div.pinrow', h('label', { for: id }, label), input, help && h('small', { id: id + '-h' }, help)), get value() { return digits(input.value); } };
 }
 const see = (...fs) => h('label.seepin', h('input', { type: 'checkbox', onchange: e => fs.forEach(f => { f.input.type = e.target.checked ? 'text' : 'password'; }) }), h('span', fs.length > 1 ? 'Show the PINs' : 'Show the PIN'));
@@ -160,7 +160,8 @@ function forgot(page, view) {
 export const theirs = async ask => { try { return await ask('controls'); } catch (e) { if (e.status === 404) return { on: false }; throw e; } };
 export async function openTheirs(ask, view, pin) { const key = await passwordKey(pin, view.salt), now = await ask('controls/open', { key }); return { ...now, key }; }
 export async function meet(ask, there) {
-  const mine = await api('controls'); let code = null; if (!mine.on && !there.on) return { code };
+  const mine = await api('controls'), now = await theirs(ask); let code = null; there = now.on ? { ...there, ...now, key: there.key } : now; // asked again, because an earlier try may have got this far
+  if (!mine.on && !there.on) return { code }; if (!mine.on && !there.key) throw ours('Parental controls were just turned on for this account. Go back, then connect again.');
   if (mine.on && there.on) { await ask('controls/stricter', { locks: mine.locks, most: mine.most }); update(await api('controls/stricter', { locks: there.locks, most: there.most })); return { code }; }
   if (mine.on) {
     if (!given && !await askPin('server')) throw ours('The PIN for parental controls is needed to connect.'); if (!given) { openTill = 0; await api('controls/close', {}); if (!await askPin('server') || !given) throw ours('The PIN for parental controls is needed to connect.'); }

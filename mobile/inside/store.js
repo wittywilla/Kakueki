@@ -28,7 +28,7 @@ export function createStore(idb = globalThis.indexedDB) {
       }
       const touch = () => { if (!changed) { changed = true; at('about').put(++M.rev, 'rev'); } };
       const out = await work({
-        get settings() { return M.settings; }, get course() { return M.course; }, get controls() { return M.controls || null; }, // parental controls, which nothing that clears or replaces progress touches get count() { return M.count; },
+        get settings() { return M.settings; }, get course() { return M.course; }, get controls() { return M.controls || null; }, get count() { return M.count; }, // controls: parental controls, which nothing that clears or replaces progress touches
         set: (k, v) => { touch(); M[k] = v; at('about').put(v, k); },
         kept: async () => await ask(at('about').get('kept')) || [], keep(list) { touch(); at('about').put(list, 'kept'); }, // copies from before something was brought in
         rows: n => [...M.rows[n].values()], get: (n, ...k) => M.rows[n].get(k.join('\n')),
