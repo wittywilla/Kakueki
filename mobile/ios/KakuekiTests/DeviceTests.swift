@@ -131,7 +131,8 @@ private final class FakeServer: @unchecked Sendable {
     @Test func onlyWhatJoiningNeedsIsCarried() {
         let good: [String: Any] = ["url": "https://a.example/", "method": "POST", "path": "/api/login", "body": "{}", "cookie": "kakueki_443=ab12"]
         #expect(Joining.request(good)?.1.url?.absoluteString == "https://a.example/api/login")
-        #expect(Joining.request(good.merging(["path": "/api/report"]) { $1 }) != nil && Joining.request(["url": "https://a.example/", "method": "GET", "path": "/api/reports/mine"]) != nil)
+        for path in ["/api/report", "/api/stamps/picture"] { #expect(Joining.request(good.merging(["path": path]) { $1 }) != nil, "\(path)") }
+        #expect(Joining.request(["url": "https://a.example/", "method": "GET", "path": "/api/reports/mine"]) != nil)
         let odd: [(String, Any)] = [("path", "/api/admin/report"), ("path", "/api/reports/mine"), ("url", "http://a.example/"), ("url", "file:///etc/hosts"), ("path", "/api/admin"), ("path", "/api/join/ticket"), ("path", "/api/login/../admin"), ("path", "//b.example/api/login"), ("method", "DELETE"), ("method", "GET"), ("cookie", "other=1"), ("cookie", "kakueki_443=ab\r\nX: 1"), ("cookie", "kakueki_443=ab\n")]
         for (key, value) in odd { #expect(Joining.request(good.merging([key: value]) { $1 }) == nil, "\(key) \(value)") }
     }
