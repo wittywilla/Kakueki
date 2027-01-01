@@ -111,7 +111,7 @@ async function finish(k, q, r) {
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [r.end]: (S.data.scenes?.[q.id]?.[r.end] || 0) + 1 } };
   try { const a = await api('scenes', { id: q.id, ending: r.end, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
   const count = { en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}回[かい]の うち 、 ${r.right}回[かい] 、 一度[いちど]で できました 。` };
-  fill(document.getElementById('app'), h('main.page.finish.ending.mnend', { tabindex: -1 }, h('div.stamped', mike(end[2], 130), h('div.slam', stampPic(q.id, r.end))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(end[0])), !ja && h('p.lead', end[1]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, r.end) + '.'), h('p', t(count)),
+  fill(document.getElementById('app'), h('main.page.finish.ending.mnend', { tabindex: -1 }, h('div.stamped', mike(end[2], 130), h('div.slam', stampPic(q.id, r.end))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(end[0])), !ja && h('p.lead', end[1]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, r.end) + '.'), r.right ? h('p', t(count)) : null,
     h('p.muted', t(LAWYER)), h('div.stack', h('button.btn.main.wide', { onclick: () => playManners(q.id) }, t('again')), h('a.btn.wide', { href: '#/manners/rules' }, t('rules')), h('a.btn.wide', { href: '#/manners' }, t('home')))));
   scrollTo(0, 0); document.querySelector('.mnend').focus({ preventScroll: true });
 }
