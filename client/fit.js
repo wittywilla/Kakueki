@@ -3,13 +3,14 @@ import { h } from './core.js';
 const LEVELS = 4, LEAST = 84, LONG = '.passage,.q>.sentence,.script[open],.stem,.talkbox,.example,.examples,.detail,.words,.note,.react,.lostgrid,.q>div:not([class]),.opts';
 const over = s => s.scrollHeight - s.clientHeight;
 const cue = el => { const m = el.querySelector(':scope>.more'); if (m) m.hidden = el.scrollHeight - el.clientHeight - el.scrollTop < 12; };
+const onlyJa = () => { try { return localStorage.getItem('kk-only-ja') === '1'; } catch { return false; } }; // the Japanese-only switch
 function scroller(el) {
   if (!el.classList.contains('scroller')) {
-    el.classList.add('scroller'); el.tabIndex = 0; if (!el.matches('main,details')) { el.setAttribute('role', 'region'); el.setAttribute('aria-label', 'Scroll to read more'); }
+    el.classList.add('scroller'); el.tabIndex = 0; if (!el.matches('main,details')) { el.setAttribute('role', 'region'); el.setAttribute('aria-label', onlyJa() ? '続きがあります' : 'Scroll to read more'); }
     el.addEventListener('scroll', () => cue(el), { passive: true });
   }
   // The region takes focus and the arrow keys, so the hint itself is only for the eyes and for a tap.
-  const more = el.querySelector(':scope>.more') || h('div.more', { 'aria-hidden': 'true' }, h('span', { onclick: () => el.scrollBy({ top: el.clientHeight * .75, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) }, 'More ↓'));
+  const more = el.querySelector(':scope>.more') || h('div.more', { 'aria-hidden': 'true' }, h('span', { onclick: () => el.scrollBy({ top: el.clientHeight * .75, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) }, onlyJa() ? 'つづき ↓' : 'More ↓'));
   if (el.lastElementChild !== more) el.append(more); cue(el);
 }
 function plain(el) { el.classList.remove('scroller'); if (!el.className) el.removeAttribute('class'); el.style.maxHeight = ''; el.removeAttribute('tabindex'); if (!el.matches('main,details')) { el.removeAttribute('role'); el.removeAttribute('aria-label'); } el.querySelector(':scope>.more')?.remove(); }
