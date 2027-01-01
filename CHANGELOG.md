@@ -15,7 +15,9 @@
 - **iPhone and iPad:** we plan to release Kakueki officially on iPhone and iPad later. There's no date yet. For now, the best way is your own Kakueki server, opened in your web browser. [A new guide](docs/IPHONE.md) has every step.
 - **Graded tests** for every level, short or full length, with a grade from A to E and a history of your scores. [How they work](docs/GUIDE.md#graded-tests).
 - **Express challenges:** optional timed races through lessons you've finished and whole lines, with four trains to catch and eight new stamps. [How they work](docs/GUIDE.md#express-challenges).
-- **New pages for server owners,** with a search, a list of things to set up, and pages for Voice and Settings. Removing someone now asks you to type their name.
+- **Make your own lessons** by filling in boxes: words, sentences, a conversation, a grammar point or a story. Try it first, put it on the map, and share it as a file. [How to do it](docs/SERVER.md#make-your-own).
+- **New pages for server owners,** at an address of their own. The menu shows how each part is doing, **Status** lists what needs attention, and there's a search. Removing someone now asks you to type their name.
+- **Bring one person back from a backup,** while everyone else stays as they are. [How to do it](docs/SERVER.md#bring-one-person-back).
 - **Permissions:** a guide to what Kakueki asks for, what works without it, and how to change your mind. [See the list](docs/PERMISSIONS.md).
 - **Every server has the guides at `/docs/`,** with search, and they work without the internet.
 - **Help in the app:** short answers that fit the app you're using. They're in Settings, under **Find an answer**, and work offline.

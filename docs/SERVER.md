@@ -25,23 +25,53 @@ At first, only the server computer can reach it. [Connect your other devices](CO
 
 ## The server page
 
-<img src="images/server-overview.webp" width="820" alt="The server page's overview. Mike says all clear, above a row of checks, the people who've been studying, and the server's version and free space">
+<img src="images/server-overview.webp" width="820" alt="The server page on Status. The menu is a line map with a signal beside each page, and the page lists what needs attention and how each part is doing">
 
-The first account made on a server is its **owner**. Only they see **Settings > Manage this server**.
+The first account made on a server is its **owner**. Only they can open this page, from **Settings > Manage this server**. It has an address of its own, `/server.html`, so you can bookmark it. Old links still work.
 
 Looking around is free. Before you change anything, Kakueki asks for your password, then remembers for 15 minutes on that device.
 
-**To find something,** press **Search**, or Command K on a Mac and Ctrl K elsewhere. Type what you're after, such as "phone" or "password". On a phone, **Menu** lists every page.
+| Page | What it's for |
+|---|---|
+| **Status** | What needs attention, and how each part is doing |
+| **People** | [Add people, help them back in, or remove them](#people) |
+| **Devices** | [Get Kakueki onto phones, tablets and other computers](CONNECT.md) |
+| **Problems** | [Reports from people](#reports), and the [log](#log) |
+| **Backups** | [Copies of everyone's progress](#backups) |
+| **Updates** | [New versions](#updates) |
+| **Lessons** | [Change what the course teaches](#lessons) |
+| **Settings** | [The voice](#natural-voices-and-speech-recognition), and [choices for this server](#settings) |
 
-**Overview** shows a short list of things to set up when the server is new. It also shows the version, free space, the last backup, what's in the course and whether the voices are running. **Restart Kakueki** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept.
+**The menu shows how each part is doing,** so you can tell from any page whether everything's all right. Each signal has words beside it, such as "All working". On a phone, the menu is at the bottom.
 
-**Connect** gets Kakueki onto your other devices. It can let your home network in, shows a code to scan with your phone, and has steps for https and for using Kakueki away from home.
+**Start with Status.** It lists anything that needs attention, with a button that takes you to it. On a new server it also has a few steps: make the first backup, get the voice, connect a phone and add your family. You can skip any of them. **Restart** is here too, if you use the start file, Docker or systemd. Anyone studying is disconnected for a few seconds, and their answers are kept.
 
-**Voice** shows what Kakueki can say aloud and how well it can listen. [More about voices](#natural-voices-and-speech-recognition)
-
-**Settings** has the choices for this server in one place. At the bottom are the ones [set when Kakueki starts](#settings). You can read about those there, but not change them.
+**To find something,** press **Search**, or use Command K on a Mac, Ctrl K elsewhere, or `/`. Type what you're after, such as "phone" or "password".
 
 ## Lessons
+
+You can make lessons of your own, and change the ones that come with Kakueki.
+
+### Make your own
+
+Each lesson becomes a stop on the map. You don't need to write any code.
+
+1. Open **Lessons** and press **Make a lesson**.
+2. Pick a kind: a word list, a short conversation, a grammar point or a little story. You can mix them later. If you're not sure, start with an example and change it.
+3. Fill in the boxes. Five to ten words make a good lesson.
+4. Check the readings. A `?` on a word means that Kakueki guessed how it's read, so confirm each one.
+5. Press **Try it** to play the lesson just as learners will. None of your own progress changes.
+6. Choose where it goes, and press **Put it on the map**.
+
+- **Nobody sees it until then.** A draft stays in the browser you're using, on that device. Carry on there, or save it as a file.
+- **Learners keep what they've learned,** even if you change the lesson later, go back to an earlier version, or choose **Take off the map**. Anyone already past that point gets it as their next stop.
+- **Updates never touch your lessons.**
+- **To give a lesson to someone else,** press **Share**. You get one file, ending in `.kakueki.txt`. They choose **Add one from a file**, and it starts as a draft.
+- **New lines have no recording.** Learners read them instead. To hear them, add the free [extra voices](#natural-voices-and-speech-recognition). Kakueki never uses a robot voice.
+
+Your lessons are in the server's [backups](#backups). Drafts aren't, because they're still in your browser.
+
+### Change a lesson we made
 
 <img src="images/server-editor.webp" width="820" alt="The lesson editor, with the N5 words open and a note on how lines are written">
 
@@ -61,7 +91,7 @@ You can edit words, kanji, grammar, daily life, Tokyo speech, pitch accent and s
 
 ## Updates
 
-<img src="images/server-updates.webp" width="820" alt="The updates screen, with a button to check for updates and a choice of five channels">
+<img src="images/server-updates.webp" width="820" alt="The Updates page, with a button to check for updates and a choice of five channels">
 
 Choose where updates come from:
 
@@ -88,13 +118,15 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 ## People
 
-<img src="images/server-people.webp" width="820" alt="The people screen, with a switch for new accounts and a list of three people">
+<img src="images/server-people.webp" width="820" alt="The People page. Sam's Manage menu is open, with buttons to put progress back, help them back in or remove them, beside the steps for adding a person">
 
-**To add someone,** turn on **Let people create accounts**, send them your address, and turn it off once they've joined. While it's on, anyone who can reach the server can join.
+**To add someone,** choose **Add a person**. Turn on **Let people create accounts**, send them the address it shows, and turn it off once they've joined. While it's on, anyone who can reach the server can join.
+
+**For anything else,** press **Manage** beside their name.
 
 **If someone's locked out,** choose **Help them back in**. You get a code that works once, for 24 hours. Give it to them yourself, in person or in a message you trust. On the sign-in page they choose **I forgot my password** and pick a new one. You never see it, and their progress is kept.
 
-**To remove someone,** choose **Remove**, then type their name to show that you mean it. This deletes their account and progress. Kakueki makes a backup first.
+**To remove someone,** choose **Remove**, then type their name to show that you mean it. This deletes their account and progress. Kakueki makes a backup first, so you can [bring them back](#bring-one-person-back).
 
 ### Locked-out owner
 
@@ -116,20 +148,37 @@ sudo -u kakueki env DATA_DIR=/var/lib/kakueki node /opt/kakueki/scripts/reset-co
 
 ## Backups
 
-<img src="images/server-backups.webp" width="820" alt="The backups screen, with a daily backup switch and buttons to download, restore or delete">
+<img src="images/server-backups.webp" width="820" alt="The Backups page, with the saved backups, a Manage button beside each one, and a switch for daily backups">
 
-Each backup holds every account and everyone's progress. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone.
+Each backup holds every account, everyone's progress, the lessons you've made and your changes to ours. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone or bringing them back. Press **Manage** beside a backup to use it.
 
 - **Download** one now and then, and keep it on another device. The backups are on the same disk as the server, so they won't help if that disk fails.
-- **Restore** first saves how things are now, then goes back and restarts.
+- **Restore** takes everyone back to that moment. Your lessons go back too, unless the backup was made by version 0.1.1-alpha or earlier. Those don't have lessons in them. It saves how things are now first, then restarts.
 
-Lesson changes aren't in these backups. To copy everything, [copy the data folder](INSTALL.md#5-back-up-and-restore).
+### Bring one person back
+
+Did someone lose progress, or did you remove them by mistake? You can bring back just that person. Everyone else stays exactly as they are. Nothing restarts, so it works with Docker too.
+
+1. Open **Backups**, and press **Manage** beside one from before it went wrong.
+2. Choose **Choose a person**, then pick them.
+3. Read what will change, and confirm.
+
+If they still have an account, you can also start from **People**: press **Manage** beside their name, then **Put it back**, and choose the backup.
+
+- **If they're still here,** their progress and settings go back to that backup. Anything they've studied since is undone. Their name and password stay as they are now.
+- **If they were removed,** their account comes back with the password they had then. If someone else has taken their name, they get a number after it, such as "Robin 2".
+
+Kakueki makes a backup first, so you can undo this as well.
+
+### Copy everything
+
+Backups leave out a few things, such as the voice and the server's own choices. To copy the lot, [copy the data folder](INSTALL.md#5-back-up-and-restore).
 
 ## Reports
 
-<img src="images/server-reports.webp" width="820" alt="The reports screen, with a problem and a lesson mistake waiting">
+<img src="images/server-reports.webp" width="820" alt="The Problems page, with two reports to read beside the server log">
 
-**Report an issue** in the app sends reports here. Nobody else sees them.
+**Report an issue** in the app sends reports to **Problems**. Nobody else sees them.
 
 To pass one on to the people who make Kakueki, choose **Post to GitHub**:
 
@@ -146,13 +195,13 @@ Every server has these guides, at `/docs/`. They match the version you're runnin
 
 ## Log
 
-The last few hundred things the server has said since it started, with private details hidden. It's in memory only, and is gone after a restart.
+Find it under **Problems**. It has the last few hundred things the server has said since it started, with private details hidden. It's in memory only, and is gone after a restart.
 
 ## Natural voices and speech recognition
 
-Kakueki has its own recorded voice for the whole course. The owner adds it with one press of **Get the voice**, on the map, in Settings or on the server page. The server downloads it once from GitHub, checks that it's the right file, and keeps it in `recordings` in the data folder. When an update comes with a newer recording, the same place offers it.
+Kakueki has its own recorded voice for the whole course. The owner adds it with one press of **Get the voice**, on the map or in the server page's **Settings**. The server downloads it once from GitHub, checks that it's the right file, and keeps it in `recordings` in the data folder. When an update comes with a newer recording, the same place offers it.
 
-**Sound-by-sound listening** lets **Say this** show people which sound to fix. The owner adds it in **Settings > Speaking**. The server downloads 138 MB once, from Hugging Face and jsDelivr, checks every byte, and keeps it in `listening` in the data folder. After that, each person can add it to their own device from your server. The listening happens on their device, so nobody's voice is sent anywhere. It runs fastest over `https://` or on `localhost`.
+**Sound-by-sound listening** lets **Say this** show people which sound to fix. The owner adds it in the server page's **Settings** too. The server downloads 138 MB once, from Hugging Face and jsDelivr, checks every byte, and keeps it in `listening` in the data folder. After that, each person can add it to their own device from your server. The listening happens on their device, so nobody's voice is sent anywhere. It runs fastest over `https://` or on `localhost`.
 
 Two more extras are optional, and run on your server.
 
@@ -181,7 +230,7 @@ Set `VOICE_ENGINES=0` to leave both extras off. The recorded voice still works.
 
 ## Settings
 
-Most things are on the server page. These are set when the server starts. [How to set one](INSTALL.md#7-settings) on each system.
+The server page's **Settings** has the voice, and shows the choices below so you can look them up. You can't change those there, because Kakueki reads them as it starts. [How to set one](INSTALL.md#7-settings) on each system.
 
 | Name | Default | What it does |
 |---|---|---|
@@ -205,7 +254,8 @@ Everything personal is in the **data folder**:
 |---|---|
 | `kakueki.db` | Accounts, progress and reports. Its `-wal` and `-shm` files belong with it |
 | `backups/` | Backups |
-| `lessons/` | Your lesson changes |
+| `lessons/` | Your changes to our lessons |
+| `lessons-own/` | The lessons you've made |
 | `lessons-history/` | Earlier versions of them, for Undo |
 | `server.json` | Your channel, sign-ups and daily backup choices |
 

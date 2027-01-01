@@ -327,7 +327,7 @@ Where it goes depends on how you use Kakueki:
 
 - **Kakueki on a phone or tablet,** without a server: this opens [Kakueki's page on GitHub](https://github.com/wittywilla/Kakueki/issues). You need a free GitHub account, and what you write there is public.
 - **With a server:** your report goes to **the owner of your server**.
-- **Kakueki on a computer:** it stays in the app. To send it to us, open **Settings > Manage Kakueki > Reports** and choose **Post to GitHub**.
+- **Kakueki on a computer:** it stays in the app. To send it to us, open **Settings > Manage Kakueki > Problems** and choose **Post to GitHub**.
 
 On a server or a computer, you can include technical details, which help a lot: your browser, your screen size, the last screens you opened and any errors. Choose **See exactly what's included** to read all of it first, or turn it off. It never includes your answers or your password.
 

@@ -55,7 +55,7 @@ This takes about 20 minutes, and some of it is a little technical.
 3. **[Download the server](DOWNLOAD.md#a-server)** and unzip it.
 4. **Open the start file:** `start.command` on a Mac, or `start.bat` on Windows. On Linux, run `./start.sh`. Leave its window open. [If your computer stops it](INSTALL.md#1-start-the-server)
 5. **Open <http://localhost:4649>** in a browser on that computer, and create your account. The first account looks after the server, so make yours before anyone else does.
-6. **Let the others in.** Go to **Settings > Manage this server > Connect** and choose **Let my home network in**. Only do this on Wi-Fi you trust.
+6. **Let the others in.** Go to **Settings > Manage this server > Devices** and choose **Let my home network in**. Only do this on Wi-Fi you trust.
 7. **Scan the code** that appears with each phone's camera. The phone has to be on the same Wi-Fi.
 8. **Let them make accounts.** Under **People**, turn on **Let people create accounts**. Turn it off once everyone has joined.
 
@@ -66,18 +66,22 @@ That's enough to study together at home. Two things to do later:
 
 ## Make a lesson
 
-You can fix a word, or add new ones, without writing any code. You need [the desktop app](#study-on-this-computer) or [a server](#share-it-with-my-family). The phone and tablet apps can't do this by themselves.
+You can make a lesson of your own, or fix a word in one of ours, without writing any code. You need [the desktop app](#study-on-this-computer) or [a server](#share-it-with-my-family). The phone and tablet apps can't do this by themselves.
 
 1. Open **Settings > Manage Kakueki** in the desktop app, or **Settings > Manage this server** on a server.
-2. Choose **Lessons**, then a file, such as **N5 words**.
-3. Find the line you want, or add one. A word looks like this:
+2. Choose **Lessons**, then **Make a lesson**, and fill in the boxes. Kakueki helps all the way. [Every step](SERVER.md#make-your-own)
+
+**To change one of ours,**
+
+1. Choose **Lessons**, then a file, such as **N5 words**.
+2. Find the line you want, or add one. A word looks like this:
 
    ```
    猫|ねこ|n|cat
    ```
 
    That's the word, how to say it, what kind of word it is, and what it means. Keep the `|` marks.
-4. Choose **Check and save**. If there's a mistake, Kakueki says where it is, and nothing changes until you fix it.
+3. Choose **Check and save**. If there's a mistake, Kakueki says where it is, and nothing changes until you fix it.
 
 Your change shows up the next time someone opens Kakueki. **Undo last save** takes it back.
 

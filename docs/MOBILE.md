@@ -88,7 +88,7 @@ You also need a Mac with Xcode, because Apple doesn't let people pass apps aroun
 
 In Kakueki this is optional. A [server](INSTALL.md) lets you edit lessons, share Kakueki with family, and see the same progress on all your devices. **Progress on your device and on a server are separate.** Connecting doesn't copy or delete either one.
 
-1. On the server computer, open **Settings > Manage this server > Connect**.
+1. On the server computer, open **Settings > Manage this server > Devices**.
 2. In Kakueki, choose **Settings > Connect to a server instead**. Kakueki Lite starts on this screen.
 3. Scan the code on the server's page, or type the address below it. At home it looks like `192.168.1.20:4649`.
 4. Sign in with your account on that server.

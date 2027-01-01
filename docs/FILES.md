@@ -22,6 +22,7 @@ It's `data` in the Kakueki folder, unless you set [`DATA_DIR`](SERVER.md#setting
 | `backups/` | Copies of the database. The name says why each was made, such as `auto-`, `manual-` or `before-update-` |
 | `server.json` | The update channel, and whether sign-ups, daily backups and the home network are on |
 | `lessons/` | The lesson files the owner has changed, whole |
+| `lessons-own/` | Lessons the owner has made, one file each |
 | `lessons.json` | Which original each of those started from |
 | `lessons-history/` | Up to 20 earlier versions of each, for **Undo last save** |
 | `lessons-live/` | The built-in course with those changes on top. It's made again whenever it's needed |

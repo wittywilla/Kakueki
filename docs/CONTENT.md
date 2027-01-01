@@ -1,5 +1,8 @@
 # Writing course content
 
+> [!TIP]
+> Just want to add a lesson to your own Kakueki? [Make one by filling in boxes](SERVER.md#make-your-own). This page is for people who write the course files themselves.
+
 All content is plain text in `content/`. Numbered files (`vocab-n4-2.txt`, `kanji-4.txt`, `grammar-4.txt`) load after the unnumbered ones, and entries that already exist are skipped, so add new files rather than editing old ones.
 
 - **Vocabulary** `content/vocab-n4.txt`: a station header `# English name|日本語|romaji`, then about 18 to 24 related words as `word|kana|pos|meaning`. `pos` is one of `n vs v1 v5 vk adj-i adj-na adv exp pn num ctr conj`. `vs` words are the bare noun. Kana is hiragana, or katakana for loanwords. Meanings are short, in British spelling, and different from the meaning of any other word in the course, because they appear as quiz options.
@@ -14,6 +17,32 @@ All content is plain text in `content/`. Numbered files (`vocab-n4-2.txt`, `kanj
 - **Conversations** `content/talks-n5.txt` to `talks-n1.txt`, and **Ekimae Radio** `content/radio.txt`: see [below](#conversations-and-ekimae-radio).
 - **The newspaper** `content/news-n5.txt` to `news-n1.txt` (any other file whose name starts with `news-n` is read too, such as `news-n1-2.txt`), and **News in brief** `content/briefs-n3.txt` to `briefs-n1.txt`: see [below](#ekimae-shimbun-the-newspaper).
 - **Manga** `client/manga-long.js`, and `client/manga-n5.js` to `manga-n1.js`: see [below](#manga).
+
+## Lessons of your own
+
+The [lesson maker](SERVER.md#make-your-own) writes these for you. This is what's inside, in case you'd like to read or write one by hand. **Share** gives you the same text, in a file ending in `.kakueki.txt`.
+
+```
+// A line like this is a comment
+== lesson
+id | k3f9x2
+level | N5
+stop | Grandma's kitchen | おばあちゃんの台所 | obaachan no daidokoro
+after | First words
+by | Your name
+== words
+鍋|なべ|n|cooking pot
+```
+
+`after` and `by` are optional. Without `after`, the stop goes at the end of the line. The parts after `lesson` can be any of these, once each. A lesson needs at least one word or grammar point.
+
+- `== words`: `word|kana|type|meaning`
+- `== examples`: as in [Examples for words](#examples-for-words), for this lesson's words
+- `== grammar`: `@ pattern|meaning`, then an explanation, then `- sentence with {gap}|English|three,wrong,answers`
+- `== talk`: as in [Conversations](#conversations-and-ekimae-radio). Its id is `own-`, then the lesson's id
+- `== story`: as in the other stories, with the kind `story`. Its id is made the same way
+
+One lesson can have up to 200 words, 40 grammar points, 20 conversations and 20 stories. Kakueki checks the whole file first. If something's wrong with it, the lesson is left out and the rest of the course carries on.
 
 ## Examples for words
 

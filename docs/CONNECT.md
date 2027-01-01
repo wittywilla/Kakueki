@@ -4,11 +4,11 @@
 
 A server starts out private: only the computer it runs on can open it. This guide shows how to use it on your phone, tablet and other computers, at home and away.
 
-**The server page can fill in your addresses for you.** Open **Settings > Manage this server > Connect** on the server computer.
+**The server page can fill in your addresses for you.** Open **Settings > Manage this server > Devices** on the server computer.
 
 ## The quickest way: scan a code
 
-1. On the server computer, open **Settings > Manage this server > Connect**.
+1. On the server computer, open **Settings > Manage this server > Devices**.
 2. Choose **Let my home network in**. Kakueki asks for your password, then restarts.
 3. Point your phone's camera at the code that appears, or choose **Scan the code** in [Kakueki or Kakueki Lite](MOBILE.md#connect-to-a-server). The phone must be on the same Wi-Fi.
 

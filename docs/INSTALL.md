@@ -147,11 +147,11 @@ At first, only the server computer can open Kakueki. Phones and tablets work bes
 - [Https at home](CONNECT.md#https-at-home), with nothing leaving your network
 - [NetBird](CONNECT.md#netbird), [ZeroTier](CONNECT.md#zerotier), [WireGuard](CONNECT.md#wireguard), [Cloudflare Tunnel](CONNECT.md#cloudflare-tunnel) and [your own domain](CONNECT.md#your-own-domain)
 
-The server page has these too, under **Settings > Manage this server > Connect**, with your own addresses filled in.
+The server page has these too, under **Settings > Manage this server > Devices**, with your own addresses filled in.
 
 ### Plain http at home
 
-The easy way is **Let my home network in** on the server page, under **Connect**. It gives you [a code to scan](CONNECT.md#the-quickest-way-scan-a-code). The steps below do the same by hand.
+The easy way is **Let my home network in** on the server page, under **Devices**. It gives you [a code to scan](CONNECT.md#the-quickest-way-scan-a-code). The steps below do the same by hand.
 
 Nothing is encrypted on your network this way. Your password isn't sent, but someone watching could copy your sign-in or see your progress, so use it only on a network you trust. Never forward this port on your router. Leave `SECURE_COOKIE` off, or sign-in won't work.
 
@@ -303,7 +303,7 @@ If the server can't reach the internet, download the `kakueki-voice` file from [
 
 **Extra voices and speech recognition** are optional. Extra voices let you choose who's speaking, and can say lines you've added to the lessons yourself. Speech recognition gives **Say this** a second opinion. Without it, you're still graded, and can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
 
-**On a Mac,** go to **Settings > Manage this server**, and press **Get it** beside each one. The server downloads it, checks it and unpacks it. Then press **Restart Kakueki**. Do it this way rather than in a browser: macOS marks files that a browser downloads, and would stop every program inside them one at a time.
+**On a Mac,** go to **Settings > Manage this server > Settings**, and press **Get it** beside each one. The server downloads it, checks it and unpacks it. Then press **Restart Kakueki**. Do it this way rather than in a browser: macOS marks files that a browser downloads, and would stop every program inside them one at a time.
 
 **On Windows and Linux,** from [Kakueki's downloads](DOWNLOAD.md), get the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
 

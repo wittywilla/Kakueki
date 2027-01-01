@@ -92,7 +92,7 @@ On an iPhone or iPad, try [these five checks](IPHONE.md#if-it-doesnt-connect) fi
 | "No connection", or "Kakueki can't reach its server" | Check that the server computer is on and awake, and that Kakueki is running on it. Then press **Try again**. |
 | "Nothing answered" | Check that your device is on the same Wi-Fi, and not a guest network. If you use Tailscale or something like it, check that it's on. |
 | "We couldn't find that address" | If the address ends in `.local`, use the one with numbers. Some phones and routers don't support names. |
-| "We found that device, but Kakueki isn't answering on it" | The server is off, or it hasn't let your network in. On the server computer, open **Settings > Manage this server > Connect**. |
+| "We found that device, but Kakueki isn't answering on it" | The server is off, or it hasn't let your network in. On the server computer, open **Settings > Manage this server > Devices**. |
 | "We couldn't reach your home network" | On an iPhone or iPad, open **Settings > Privacy & Security > Local Network** and turn on Kakueki. |
 | "This address isn't encrypted" | The app only allows `http://` at home. Use the server's `https://` address. |
 | "This device doesn't trust the server's certificate yet" | [Install the certificate and trust it](CONNECT.md#5-trust-it-on-each-device), then try again. |

@@ -36,7 +36,7 @@ Did your computer stop the start file? [The install guide](INSTALL.md#1-start-th
 
 Still on the computer:
 
-1. Open **Settings > Manage this server > Connect**.
+1. Open **Settings > Manage this server > Devices**.
 2. Choose **Let my home network in**. Kakueki asks for your password, then restarts.
 
 A code appears. This way isn't encrypted, so only use it on Wi-Fi you trust.
@@ -114,7 +114,7 @@ There's more in [Fix a problem](TROUBLESHOOTING.md#connecting-to-a-server).
 
 ## If you'd rather have an app now
 
-**[AltStore](ALTSTORE.md)** will be the way to install Kakueki as an app before the official release. It isn't ready yet.
+**[AltStore](ALTSTORE.md)** will be the way to install Kakueki as an app before the official release. It isn't ready yet, but you can see what it takes. You'd need a computer, and with a free Apple Account the app has to be refreshed every 7 days.
 
 If you have a Mac with Xcode, you can [build the app yourself](MOBILE.md#iphone-and-ipad) today.
 

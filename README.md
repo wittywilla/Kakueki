@@ -100,7 +100,7 @@ docker compose up -d --build
 
 ## <img src="docs/images/stop-3.svg" width="34" align="top" alt=""> <ruby>駅長室<rt>えきちょうしつ</rt></ruby> · Run it your way
 
-<img src="docs/images/server-overview.webp" width="820" alt="The server page, with tabs for lessons, connecting devices, updates, people, backups, reports and the log">
+<img src="docs/images/server-overview.webp" width="820" alt="The server page, with a menu like a line map, what needs attention, and how each part is doing">
 
 This part is for people who run a server. Whoever makes the first account owns it, and gets a page for looking after everything:
 
