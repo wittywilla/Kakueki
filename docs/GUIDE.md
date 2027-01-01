@@ -248,16 +248,20 @@ It hasn't been tested with every screen reader yet. If something gets in your wa
 
 | You use | Your progress is |
 |---|---|
-| **Kakueki on a phone or tablet** | On that device, inside the app. **Deleting the app deletes it** |
+| **Kakueki on a phone or tablet** | On that device, inside the app. **Deleting the app deletes it from there** |
 | **Kakueki on a computer** | On that computer, in [a folder you can copy](DESKTOP.md#3-where-your-progress-is) |
 | **Kakueki Lite, or a browser** | On the server, which its owner backs up |
 
-**Moving to a new phone or tablet,** if Kakueki has everything inside:
+**Moving to a new phone or tablet,** if you use Kakueki without a server: your phone or tablet's own backup includes your progress, if you have that turned on. Set up the new one from that backup, or move straight from the old one, and your progress can come with it. That works from Android to Android, and from Apple to Apple.
+
+To be sure, or to switch between the two, move it yourself:
 
 1. On the old one, open **Settings**, find **This app** and choose **Export my data**. Save the file somewhere the new one can reach.
 2. On the new one, install Kakueki, choose **Restore my data** in the same place, and pick the file. It replaces what's on that device.
 
-Export a copy now and then, in case you lose your device. If your progress is on a server, sign in on the new device and it's all there.
+Export a copy now and then, in case you lose your device. The phone's backup can be a day or more behind.
+
+If your progress is on a server, it isn't in your phone's backup, and it doesn't need to be. Sign in on the new device and it's all there.
 
 ## Your account
 

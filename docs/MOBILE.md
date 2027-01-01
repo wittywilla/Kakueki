@@ -61,7 +61,11 @@ You need iOS 17 or later, and a Mac with Xcode, because Apple doesn't let people
 
 ## Keep your progress safe
 
-**In Kakueki,** your progress is only on your device. **Deleting the app deletes it.** An iPhone or iPad's own backup includes it, but Android's doesn't. So keep a copy yourself:
+**In Kakueki,** your progress is on your device, and **deleting the app deletes it from there**.
+
+**Your phone or tablet's own backup includes it,** if you have that turned on. On Android, it comes back by itself the first time you open Kakueki on a new or reset phone. Android makes its backup about once a day at most, so the newest answers can be missing. [Accounts and security](SECURITY.md#your-phones-own-backup) says where the backup goes and how to turn it off.
+
+**The sure way is to keep a copy yourself.** It works without a Google or Apple account, and you decide where it goes:
 
 1. Open **Settings** and find **This app**.
 2. Choose **Export my data**, and save the file somewhere else, such as your computer or cloud storage.
@@ -70,7 +74,7 @@ You need iOS 17 or later, and a Mac with Xcode, because Apple doesn't let people
 
 **From a server to this device:** Kakueki can also restore a file exported from a server. Your points are worked out again, and things you bought in the shop don't come along. It doesn't work the other way: a server can't load an exported file.
 
-**In Kakueki Lite,** or when Kakueki is connected to a server, your progress is on the server. Its owner [looks after the backups](SERVER.md#backups).
+**In Kakueki Lite,** or when Kakueki is connected to a server, your progress is on the server, so your phone's backup doesn't include it. The server's owner [looks after the backups](SERVER.md#backups).
 
 ## Connect to a server
 
@@ -109,6 +113,7 @@ Your progress stays, but **export it first if you use Kakueki without a server**
 | Same progress on several devices | No | Yes |
 | Editing lessons | No | Yes, for the owner |
 | Export my data | Yes | Yes |
+| Part of your phone's own backup | Yes, if it's turned on | No. The server has its own backups |
 | Restore my data | Yes | No. The owner can restore the server's backups |
 | Report an issue | On GitHub | To the server's owner |
 | Donate buttons | Android: shown in the GitHub version, hidden in the Google Play one. iPhone and iPad: hidden | The same |
@@ -139,7 +144,7 @@ cd mobile/android
 ./gradlew -PassetPack bundleFullGoogleRelease    # Kakueki for Google Play
 ```
 
-`full` and `lite` are the two apps. `github` and `google` differ only in the store they name. The finished files are under `mobile/android/app/build/outputs`.
+`full` and `lite` are the two apps. `github` and `google` differ only in the store they name. The test files are called `app-full-github-debug.apk` and `app-lite-github-debug.apk`, and everything is under `mobile/android/app/build/outputs`.
 
 **iPhone and iPad** need a Mac with Xcode 16 or later. The schemes are `Kakueki` and `KakuekiLite`.
 
@@ -160,7 +165,7 @@ Nothing is signed. These steps are for whoever publishes the apps.
 
 - Decide whether to publish both apps. Each one needs its own listing. Lite's should say in its first line that it needs a server.
 - Raise the version: `versionCode` and `versionName` in `mobile/android/app/build.gradle.kts`, and `CURRENT_PROJECT_VERSION` and `MARKETING_VERSION` in the Xcode project. Pack the course from that same version.
-- Write a privacy page. It can say that we collect nothing. Kakueki keeps everything on the device. When someone connects to a server, either app talks only to the server they chose, or to kakueki.app for the demo.
+- Write a privacy page. It can say that we collect nothing. Kakueki keeps progress on the device. The device's own backup can include a copy, which goes to the person's own Google or Apple account and never to us. Say that plainly, with [how to turn it off](SECURITY.md#your-phones-own-backup). When someone connects to a server, either app talks only to the server they chose, or to kakueki.app for the demo.
 - Tell the reviewers how to get in. **Kakueki** opens without a server or an account, so they can try all of it. For **Kakueki Lite**, point them to **Try the demo**, or lend them an account on a server.
 - Check what Lite's **Get the full app** opens. It's our releases page for now. Stores may not like a button that leads to downloads somewhere else, so point it to Kakueki's page in the same store.
 - Keep donations out. The store versions already hide the buttons, and [Donations and app stores](DONATIONS.md) says why. The links to our guides on GitHub can still lead to a page with a Sponsor button. Check that before you submit, and move those guides to kakueki.app if it's a problem.
@@ -176,7 +181,7 @@ Nothing is signed. These steps are for whoever publishes the apps.
 - Create an upload key and keep it somewhere safe, outside this repository. Without it, nobody can update an app that's already installed.
 - Google Play wants the `google` bundles (`.aab`).
 - The app itself can be 200 MB at most there, and Kakueki is bigger. `-PassetPack` puts the voice and sound-by-sound listening in an asset pack, which Google Play installs together with the app. Check [Google's current limits](https://support.google.com/googleplay/android-developer/answer/9859372) before you upload.
-- In the data safety form, both apps collect and share nothing with us. Read Google's definitions again for Lite, because it sends progress to the server each person chooses.
+- In the data safety form, neither app sends us anything. Kakueki's progress can be in [Android's own backup](https://developer.android.com/identity/data/autobackup), in the person's Google account, so check how Google wants that answered. Read its definitions again for Lite too, because it sends progress to the server each person chooses.
 - The apps target Android 16 (API 36). From API 37, Android asks people before an app can reach their home network. Before raising `targetSdk`, add that permission and ask for it on the connect screen.
 
 **GitHub Releases**

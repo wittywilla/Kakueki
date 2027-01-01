@@ -108,7 +108,7 @@ This part is for people who run a server. Whoever makes the first account owns i
 
 ## <img src="docs/images/stop-4.svg" width="34" align="top" alt=""> 改札 · Private by design
 
-- In the phone and tablet app, your progress stays on your device. There's no account at all.
+- In the phone and tablet app, your progress stays on your device and in its own backup, if you have one. We never receive it, and there's no account at all.
 - On a server, your password never leaves your device: the server only gets a key made from it. If you forget it, a recovery code or a one-time code from the owner lets you choose a new one.
 - Kakueki has no tracking. It contacts GitHub only when someone asks it to get an update or the voice.
 - You see everything in a report before you send it. On a server, it goes to the owner.

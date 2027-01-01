@@ -4,6 +4,7 @@
 
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).
+- Progress in Kakueki is part of your iPhone, iPad or Android device's own backup, if you have that turned on.
 - **Both apps can connect to a server.** Only Kakueki Lite needs one.
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.

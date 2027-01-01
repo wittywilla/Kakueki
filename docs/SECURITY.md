@@ -8,12 +8,28 @@
 
 | App | Account | Where your progress is | Who can see it |
 |---|---|---|---|
-| **Kakueki for iPhone, iPad and Android** | None | In the app, on your device | Anyone who can unlock your device and open the app |
+| **Kakueki for iPhone, iPad and Android** | None | In the app, on your device, and in [its own backup](#your-phones-own-backup) if that's on | Anyone who can unlock your device and open the app |
 | **Kakueki for Mac, Windows and Linux** | A name and password, kept on your computer | In [a folder on your computer](DESKTOP.md#3-where-your-progress-is) | Anyone who can open your files. The password doesn't encrypt them |
 
-Neither app sends your progress or your voice to us or anyone else. The phone and tablet app never needs the internet. The desktop app contacts GitHub when you look for an update or get the voice, and downloads sound-by-sound listening from Hugging Face and jsDelivr if you add it.
+Neither app sends your progress or your voice to us. The phone and tablet app never needs the internet. The desktop app contacts GitHub when you look for an update or get the voice, and downloads sound-by-sound listening from Hugging Face and jsDelivr if you add it.
 
 The file that **Export my data** makes isn't encrypted. Keep it somewhere private.
+
+### Your phone's own backup
+
+Phones and tablets can back up their apps. If yours does, the copy includes your progress in Kakueki and your study settings. It doesn't include recordings, sign-ins, or anything that's on a server. **The people who make Kakueki never receive it.** Kakueki Lite has no progress of its own to back up.
+
+**On Android,** the copy goes to your own Google account. Google's documentation says:
+
+- It's kept in a private folder in your Google Drive. It doesn't count towards your Drive storage, and other apps can't read it.
+- It's [always encrypted](https://developer.android.com/privacy-and-security/risks/backup-best-practices) on its way to Google and while it's stored there.
+- On Android 9 and later, it's [end-to-end encrypted](https://developer.android.com/identity/data/autobackup) with your PIN, pattern or password. Without one of those, or on Android 8, don't count on that: it's protected by your Google account.
+
+To turn it off, open your phone's **Settings**, then **Google**, **All services** and **Backup**, and switch off **Backup by Google One**. That covers your whole phone, not only Kakueki. Menus differ between phones, so see [Google's guide](https://support.google.com/android/answer/2819582) if yours doesn't match. It also says where to manage the backups you already have.
+
+**On an iPhone or iPad,** it's part of the backup you make to iCloud or your computer. You can turn that off in Apple's settings.
+
+If you move straight from one phone to another, the copy can go across directly.
 
 If you connect either app to a server, the rest of this page applies while you're using it. What's on your device stays there.
 
