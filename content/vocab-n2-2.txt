@@ -531,7 +531,7 @@
 やや|やや|adv|slightly
 極めて|きわめて|adv|exceedingly (formal)
 一層|いっそう|adv|more than ever
-ごく|ごく|adv|only a tiny (number), very
+ごく|ごく|adv|very, extremely (small, ordinary)
 たちまち|たちまち|adv|in no time at all
 至急|しきゅう|adv|urgently, as soon as you can
 ひとまず|ひとまず|adv|for a start, for the moment
@@ -612,7 +612,7 @@
 作品|さくひん|n|work of art
 作者|さくしゃ|n|author, creator
 伝統|でんとう|n|tradition
-行事|ぎょうじ|n|annual event
+行事|ぎょうじ|n|organised event, function
 演奏|えんそう|vs|musical performance
 演技|えんぎ|vs|acting
 舞台|ぶたい|n|stage

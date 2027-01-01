@@ -334,7 +334,7 @@
 車|くるま|n|car
 自転車|じてんしゃ|n|bicycle
 自動車|じどうしゃ|n|car (formal)
-地下鉄|ちかてつ|n|subway
+地下鉄|ちかてつ|n|underground (train)
 バス|バス|n|bus
 タクシー|タクシー|n|taxi
 飛行機|ひこうき|n|aeroplane

@@ -99,7 +99,7 @@ To say why you're going somewhere, take the ます off the verb, then add に an
 - 富士山[ふじさん] に {登[のぼ]った} こと が あります 。|I've climbed Mt Fuji.|登[のぼ]る,登[のぼ]って,登[のぼ]り
 @ たり〜たりする|Do things like X and Y
 This gives a couple of examples of what you do or did. They don't have to be in order, and there may be more you're not mentioning.
-- 週末[しゅうまつ] は 本[ほん] を {読[よ]んだり} 、 音楽[おんがく] を 聞[き]いたり します 。|At weekends I read, listen to music and so on.|読[よ]みたり,読[よ]むたり,読[よ]んで
+- 週末[しゅうまつ] は 本[ほん] を {読[よ]んだり} 、 音楽[おんがく] を 聞[き]いたり します 。|At weekends I read, listen to music and so on.|読[よ]みたり,読[よ]むたり,読[よ]んたり
 @ 前に・後で|Before, after
 Use the dictionary form before 前に, and the た-form before 後で. That never changes, even if the whole sentence is about the past or the future. After a noun, add の: 食事の前に, 仕事の後で.
 - {寝[ね]る} 前[まえ] に 歯[は] を 磨[みが]きます 。|I brush my teeth before going to bed.|寝[ね]た,寝[ね]て,寝[ね]ます
@@ -122,7 +122,7 @@ Change ない to なければ and add なりません. Word for word it's "if yo
 - 明日[あした] 早[はや]く {起[お]きなければ} なりません 。|I have to get up early tomorrow.|起[お]きなくて,起[お]きないで,起[お]きれば
 @ なくてもいい|Don't have to…
 Word for word it's "even if you don't, it's fine". Change ない to なくて and add もいい.
-- 日曜日[にちようび] は 会社[かいしゃ] に {行[い]かなくて} も いい です 。|I don't have to go to work on Sundays.|行[い]かないで,行[い]かなければ,行[い]きなくて
+- 日曜日[にちようび] は 会社[かいしゃ] に {行[い]かなくて} も いい です 。|I don't have to go to work on Sundays.|行[い]かない,行[い]かなければ,行[い]きなくて
 @ つもり|Be planning to…
 Use a plain verb + つもりです for something you've made up your mind to do. Be careful with 〜つもりですか, though: to your boss or teacher it sounds like an accusation.
 - 来年[らいねん] 日本[にほん] へ 行[い]く {つもり} です 。|I'm planning to go to Japan next year.|から,ほう,とき
@@ -296,7 +296,7 @@ Add it to the ます-stem when something's hard to do in your heart or mind, lik
 # N1
 @ を禁じ得ない|Can't help feeling
 You'll meet this in formal writing, after nouns for emotions such as 怒り, 同情 and 驚き. The feeling is so strong that you can't hold it back.
-- 被害者[ひがいしゃ] に は 同情[どうじょう] {を 禁[きん]じ得[え]ない} 。|I can't help feeling sorry for the victims.|に たえない,を 余儀[よぎ]なく する,に かたくない
+- 被害者[ひがいしゃ] に は 同情[どうじょう] {を 禁[きん]じ得[え]ない} 。|I can't help feeling sorry for the victims.|に は 及[およ]ばない,を 余儀[よぎ]なく する,に かたくない
 @ を余儀なくされる|Be forced to
 Circumstances leave you no choice, and you're the one who has to live with it. It's formal and turns up a lot in the news.
 - 選手[せんしゅ] は けが で 引退[いんたい] {を 余儀[よぎ]なく された} 。|The athlete was forced to retire because of an injury.|を 余儀[よぎ]なく した,を 禁[きん]じ得[え]なかった,に は 及[およ]ばなかった
