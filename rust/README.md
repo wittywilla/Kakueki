@@ -4,17 +4,22 @@ This folder is where Kakueki moves from Node and Electron to Rust. It shows the 
 
 ## Where it stands
 
-GitHub built it and tried its window on six kinds of computer on 1 January 2027 ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53190431251)). That was the trial, before it had its real name and the parts under "The desktop app".
+The course parser, downloads, the owner's page and the voice programs (stages A to D below) are now joined with the desktop app. On 1 January 2027 that passed on one Mac with an M-series chip: all the Rust tests, 106 tests that mostly compare it with Node, and every window test. **GitHub hasn't run the joined version yet.**
 
-| System | Window test | Problems found |
-|---|---|---|
-| Windows x64 and ARM | passed | none |
-| Linux x64 and ARM | passed | no shared memory |
-| Mac, M-series and Intel | passed, except one check | slowed sound measured at the wrong pitch |
+The last version GitHub ran was the desktop app before the joining ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53197234331)):
 
-"Passed" covers the first screen, an account, a saved answer, recording from a pretend microphone, playing an MP3, slowed sound, saving a file, three window sizes, links, no commands for the page, one copy at a time, and everything still there after a restart.
+| System | Result |
+|---|---|
+| Mac, M-series and Intel | everything passed, including the finished apps and a real question box |
+| Linux x64 and ARM | the window tests, a real question box and the AppImage passed. On a clean Ubuntu 22.04 the `.deb` took the Electron version's place, but couldn't record |
+| Windows x64 and ARM | failed: the server started, but never answered |
 
-**The Mac failure looks like the measurement, not the app.** On those busy machines it also got the wrong answer where the right one is known (434 and 295 Hz, when 264 was certain). The same check passes on a real Mac. It now takes the middle of three tries, leaves out gaps in the sound, and times how long the sound lasts. Linux showed why the timing matters: it keeps the pitch even when told not to, so pitch alone didn't prove that anything was slower.
+Both failures have a fix that GitHub still has to try:
+
+- **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn. It can't be tried on a Mac.
+- **Recording on a clean Linux:** WebKitGTK needs `gstreamer1.0-plugins-bad`, which the package now asks for.
+
+Not tried anywhere yet: the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
 
 Still to solve on Linux:
 
@@ -38,7 +43,11 @@ It does what `docs/DESKTOP.md` says the Electron app does, with the same words a
 
 A portable folder is used where it is. Before the first start with it, a copy called `before-the-new-app.db` goes with the other backups.
 
-**Installing over Electron.** The Windows installer and the `.deb` take the old app away and leave its folder of progress. On a Mac, the new app replaces the old one in Applications.
+**Installing over Electron.** The Windows installer (not tried yet) and the `.deb` take the old app away and leave its folder of progress. On a Mac, the new app replaces the old one in Applications.
+
+**Restarting.** Restart and Restore on the owner's page work in the app. A new server opens only when the old one has closed its files, because two with the same progress open could damage it. Connections hold the server loosely, so a request that never finishes arriving can't keep the old one alive.
+
+**In a Flatpak or Snap** the app can't see Downloads, so it asks where a file should go, through the system's own box. A Flatpak that may read `~/.config/Kakueki` can bring the Electron app's progress over. In a Snap, someone would have to download a backup from the old app, put it in `data/backups` in the new app's folder, and restore it on the owner's page. None of this has been tried yet.
 
 **What differs from Electron:**
 
@@ -117,7 +126,7 @@ What's left is under "What comes next".
 
 ## What comes next
 
-Each row can have its own branch. Rows A to E can all be done at the same time, because each owns its files. The slots are already there: `server/src/lib.rs` passes any request it doesn't know to `admin.rs`, `downloads.rs` and `engines.rs`, and `Server::teach` swaps the course while it runs.
+A to D are done and joined. `server/src/lib.rs` passes any request it doesn't know to `admin.rs` and `downloads.rs`, and `Server::teach` swaps the course while it runs.
 
 | | Stage | Owns | Risky parts |
 |---|---|---|---|
@@ -130,13 +139,17 @@ Each row can have its own branch. Rows A to E can all be done at the same time, 
 | G | One program file for servers, and updates | a new crate, `program/` | Needs B and C. Node swaps its own source files; a program has to be replaced whole, and checked first. |
 | H | Node's own tests, all of them, against the Rust server | `test/` | Needs everything. Then `server/` and `desktop/` can go. |
 
-Rules that keep them apart: each stage adds its own `test/<stage>.test.js`, using `test/pair.mjs`. Only `mod` lines, `Cargo.toml` and `Cargo.lock` are shared, and those are easy to merge. Anything else needed in `lib.rs`, `study.rs`, `learn.rs` or `accounts.rs` goes through whoever owns the main branch of this work.
+Left over from A to D, and not connected yet:
+
+- The course is still made by `tools/course.mjs`. `course/` gives the same bytes, and stage F connects it, along with moving the progress of renamed items.
+- Opening Kakueki to the home network, and the link for phones: the code is in `home.rs`, and stage G uses it. The owner's page says nothing about them until then.
+- Updates from the owner's page.
 
 ## How it's built
 
 - `server/` is a library with no window in it. `Server::answer` takes a request and gives a response, and `http.rs` is a thin layer that puts it on a port. Phones or a plain server program could use the same library.
 - `app/` is the window. `rules.rs` has its decisions, `carry.rs` the move from Electron, `ask.rs` its questions and `menu.rs` its menu.
-- `program/` is Kakueki for servers, in one file. So far it has the shape and the check for updates ([UPDATES.md](UPDATES.md)), and waits for stages B to D.
+- `program/` is Kakueki for servers, in one file. It has the owner's page, downloads and voice programs. Hosting settings and updates ([UPDATES.md](UPDATES.md)) are still to come.
 - `pack/` puts the pages and the course inside a program, for `program/` and the portable Windows app.
 - `tools/course.mjs` **is JavaScript.** It reads the course with the code Node uses and writes it to one JSON file at build time. No JavaScript from `server/` is in the app. This is a shortcut: lessons can't be changed in the app until the parser is moved.
 
@@ -144,7 +157,7 @@ Rules that keep them apart: each stage adds its own `test/<stage>.test.js`, usin
 
 **Safety.** The page can't use any of the app's commands, and the tests try seven. Links open in the browser, other pages can't load inside the window, only the microphone is allowed, and a second start shows the first window.
 
-**Licences.** All 471 crates in the lock file, for every system, allow use in an MPL-2.0 project: MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar. A release would have to list them.
+**Licences.** All 481 crates in the lock file, for every system, allow use in an MPL-2.0 project: MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar. A release would have to list them.
 
 ## Build and run it
 
@@ -164,13 +177,13 @@ The tests:
 
 ```bash
 cargo test
-cargo build --example serve && node --test test/*.test.js
+cargo build -p kakueki-server -p kakueki-course --examples && cargo build -p kakueki-program && node --test test/*.test.js
 cargo build --release -p kakueki --features drive,tauri/custom-protocol --target-dir target/drive
 node test/smoke.mjs --app target/drive/release/kakueki
 node test/inside.mjs --app target/drive/release/kakueki
 ```
 
-`smoke.mjs` is a first visit. `inside.mjs` tries the menus, another server, moving from Electron, and things going wrong. On GitHub, `packaged.mjs` also opens the finished files as people get them, and `clean-linux.sh` installs the `.deb` over the released Electron version on a clean Ubuntu and Debian.
+`smoke.mjs` is a first visit. `inside.mjs` tries the menus, another server, restarting and restoring from the owner's page, moving from Electron, and things going wrong. On GitHub, `packaged.mjs` also opens the finished files as people get them, and `clean-linux.sh` installs the `.deb` over the released Electron version on a clean Ubuntu and Debian.
 
 `test/deep.mjs` measures the voice, "Say this", the listening model and the screens, and `test/measure.mjs` measures start time and memory on a Mac. The `drive` feature is a way in for tests: it's muted, uses a pretend microphone, and is never in the real app.
 
