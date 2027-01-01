@@ -1176,4 +1176,30 @@ SNS|social media
 あって|even if there is
 十八歳|18 years old
 重い|serious; heavy
+座り続けた|stayed seated
+批判する|criticize
+健康そう|healthy-looking
+外見|appearance
+抱えて|having (a problem)
+かも|maybe
+説明すべき|should explain
+病状|state of someone's health
+明かす|reveal
+年齢|age
+妊娠|pregnancy
+初期|early stage
+内臓|internal organs
+人工|artificial
+関節|joint
+見えにくく|hard to see
+新作|new film or work
+公開されて|being released
+8か月|eight months
+認められる|be permitted
+いただけます|could you…? (polite)
+履き直して|putting back on
+言い聞かせ|telling (yourself)
+祝日|public holiday
+カスハラ|customer harassment
+例|example
 `.trim().split('\n').map(l => l.split('|')));

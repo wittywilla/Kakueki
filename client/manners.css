@@ -27,5 +27,7 @@
 @media(min-width:560px) and (max-height:480px){.mnitems{grid-template-columns:1fr}}
 .mnq .jp,.mnq .jp *{color:inherit;font-size:inherit}.mn p:has(.mnq rt),.mnrule p:has(.mnq rt),.mn .tr:has(rt){line-height:2}
 /* A word about answers already tried, and room around the buttons on the front page. */
-.mn .mark{display:block;color:var(--soft);font-weight:600;font-size:.85rem}.mnacts .btn:has(small){flex-direction:column;gap:0}.mnacts .btn:has(small):disabled{opacity:1}.mn .mark .jp,.mn .mark .jp *{color:inherit;font-size:inherit}
+:is(.mn,.mnacts) .mark{display:block;color:var(--soft);font-weight:600;font-size:.85rem}.mnacts .btn:has(small){flex-direction:column;gap:0}.mnacts .btn:has(small):disabled{opacity:1}:is(.mn,.mnacts) .mark .jp,:is(.mn,.mnacts) .mark .jp *{color:inherit;font-size:inherit}
 .mntiles{margin-bottom:20px}.mntiles~p{margin:14px 0}.mntiles~p:last-child{margin-top:24px}
+/* Answers break between words, never inside one, and readings on a button or a photo take the color of the words under them. */
+.mn .opt .jp{text-wrap:balance}.mn .opt .phrase>*{word-break:keep-all;overflow-wrap:break-word;overflow-wrap:anywhere}.player:has(.mn) .foot .btn.main rt,.mnphoto figcaption rt{color:inherit}
