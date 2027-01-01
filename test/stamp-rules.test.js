@@ -86,3 +86,9 @@ test('a graded test counts for everything up to its best stamp, and practice nev
   assert.deepEqual(got(['N4', 'finish', 1], ['N4', 'pass', 3]), ['graded:N4:finish 1', 'graded:N4:pass 3']);
   assert.deepEqual(got(['ALL', 'finish', 2]), ['graded:ALL:finish 2']); assert.deepEqual(got(['N3', null, 1], ['N3', undefined, 2]), []);
 });
+
+test('places: a list of things to meet, which don\'t count as words', () => {
+  const s = [{ id: 'place:aomori', earn: { when: 'met', of: ['pl:aomori', 'pl:akita'] } }, { id: 'words:2', earn: { when: 'words', n: 2 } }], got = m => earned(s, facts({ met: new Map(m) }), new Map(), content).map(r => `${r.id} ${r.ts}`);
+  assert.deepEqual(got([['pl:aomori', 5]]), []); assert.deepEqual(got([['pl:aomori', 5], ['pl:akita', 9]]), ['place:aomori 9']); assert.deepEqual(got([['pl:akita', 1], ['a', 3], ['b', 4]]), ['words:2 4']);
+  assert.deepEqual(checkEarn({ when: 'met', of: ['pl:aomori'] }), { when: 'met', of: ['pl:aomori'] }); for (const of of [[], undefined, Array(201).fill('a')]) assert.throws(() => checkEarn({ when: 'met', of })); assert.throws(() => checkEarn({ when: 'met', of: ['a'] }, OWN_WAYS));
+});

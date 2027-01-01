@@ -3,6 +3,7 @@ import { h, fill, api, S, toast, sheet } from './core.js';
 import { act, ask, call } from './server.js';
 import { mike } from './mascot.js';
 import { SHAPES, BORDERS, INKS, FINISHES, MOST, checkStamp, goodInk } from './stamp-format.js';
+import { PLACE_PARTS } from './stamp-places.js';
 import { PARTS, SHELVES, HOLDS, FACES, MOODS } from './stamp-parts.js';
 import { drawStamp, drawPart, sizeIn } from './stamp-draw.js';
 import { stopKey } from './stamp-rules.js';
@@ -57,7 +58,7 @@ function maker(all, old, stop) {
   const slider = (label, p, key, lo, hi, or) => h('label.slide', h('span', label), h('input', { type: 'range', min: lo, max: hi, value: p[key] ?? or, onpointerdown: keep, oninput: e => { p[key] = +e.target.value; show(); } }));
   function surprise() {
     rebuild(d => {
-      const names = Object.keys(PARTS), face = Math.random() < .5, n = pick([1, 2, 2, 3]), parts = Array.from({ length: n }, (_, i) => ({ part: pick(i === 0 && face ? FACES : names.filter(x => !FACES.includes(x) && !HOLDS.includes(x))) })); tidy(parts); if (face && Math.random() < .6) parts[0].mood = pick(Object.keys(MOODS)); const inks = Object.keys(INKS), ink = pick(inks);
+      const names = Object.keys(PARTS), face = Math.random() < .5, n = pick([1, 2, 2, 3]), parts = Array.from({ length: n }, (_, i) => ({ part: pick(i === 0 && face ? FACES : names.filter(x => !PLACE_PARTS[x] && !FACES.includes(x) && !HOLDS.includes(x))) })); tidy(parts); if (face && Math.random() < .6) parts[0].mood = pick(Object.keys(MOODS)); const inks = Object.keys(INKS), ink = pick(inks);
       Object.assign(d, { shape: pick(Object.keys(SHAPES)), border: pick(Object.keys(BORDERS).filter(b => b !== 'none')), ink, parts }); if (n > 1 && Math.random() < .5) { d.ink2 = pick(inks.filter(x => x !== ink)); parts[1].ink = 2; } else delete d.ink2; delete d.picture;
     });
   }

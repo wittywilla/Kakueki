@@ -9,7 +9,7 @@ This is for developers, and for anyone writing another server for Kakueki. Learn
 | File | What it does |
 |---|---|
 | `client/stamp-list.js` | The list of Kakueki's own stamps, made from the course |
-| `client/stamp-topics.js`, `stamp-words.js`, `stamp-anime.js`, `stamp-station.js` | The pictures and words for that list |
+| `client/stamp-topics.js`, `stamp-words.js`, `stamp-anime.js`, `stamp-station.js`, `stamp-places.js` | The pictures and words for that list |
 | `client/stamp-parts.js`, `stamp-draw.js` | The drawings, and putting them together |
 | `client/stamp-format.js` | What's allowed in a stamp |
 | `client/stamp-rules.js` | Who has earned what |
@@ -34,7 +34,7 @@ This is for developers, and for anyone writing another server for Kakueki. Learn
 | Field | Rule |
 |---|---|
 | `id` | See [Ids](#ids) |
-| `section` | `lines`, `quests`, `talks`, `stories`, `radio`, `news`, `manga`, `anime`, `station`, `tests`, `express`, `daily`, `days`, `own` |
+| `section` | `lines`, `quests`, `talks`, `stories`, `radio`, `news`, `manga`, `anime`, `station`, `places`, `tests`, `express`, `daily`, `days`, `own` |
 | `en` | Needed. Up to 60 letters |
 | `ja` | Needed for Kakueki's own. Up to 40, not counting readings in `[ ]` |
 | `how`, `story`, `group` | Optional. Up to 120, 300 and 40 |
@@ -71,6 +71,7 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 | `days:<n>`, `day:<MM-DD>`, `words:<n>`, `write:<set>` | Study days, a date, things met, and characters written |
 | `exam:<level>:<done or pass>`, `graded:<level>:<finish, pass or top>` | Tests. The overall test is `graded:ALL:finish` |
 | `news:<level>:<topic>` | A newspaper topic |
+| `place:<name>`, `place:region:<name>` | Somewhere in Japan, or a whole region |
 | `own:<server>:<six>` | An owner's stamp. The server's number is 8 letters and digits, kept in `secrets` as `stamp-server` |
 
 ## Earning
@@ -82,10 +83,11 @@ The whole thing is at most 6,000 characters as JSON. Hidden letters and ones tha
 | `{ when: 'all', of }` | There's a row for every one of these scenes, up to 200 | The last one |
 | `{ when: 'story', id }` | There's a row in `journeys` | `last` |
 | `{ when: 'stop', id }` | Everything at the stop has been answered once, right or wrong | The last thing met |
+| `{ when: 'met', of }` | Every one of these course items has been answered once, right or wrong, up to 200 | The last one met |
 | `{ when: 'line', id }` | Every stop on the line has its stamp, except the owner's own | The last stop |
 | `{ when: 'days', n }` | There are `n` rows `tap:<day>` in `wallet` | Noon on that day, UTC |
 | `{ when: 'date', on }` | There's a tap on `MM-DD`, or `YYYY-MM-DD` | Noon on that day, UTC |
-| `{ when: 'words', n }` | `n` different things are in `reviews` | The `n`th first meeting |
+| `{ when: 'words', n }` | `n` different things are in `reviews`, leaving out places (`pl:`) | The `n`th first meeting |
 | `{ when: 'writing', set }` | Every character in `hiragana` or `katakana` is at stage 3 | The last one |
 | `{ when: 'exam', level, result }` | A practice test was finished, or `estimate.pass` is true | `ts` |
 | `{ when: 'graded', level, stamp }` | `result.graded.stamp` is at least this good | `ts` |

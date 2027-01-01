@@ -7,7 +7,7 @@ export const SHAPES = { round: 'Round', square: 'Square', soft: 'Cushion', wavy:
 export const BORDERS = { double: 'Double line', single: 'Single line', thick: 'Thick line', dotted: 'Dots', dashed: 'Dashes', rails: 'Rails', beads: 'Beads', stars: 'Stars', lace: 'Lace', none: 'No border' };
 // Special inks, from special to rarest. They’re for stamps that took real work, and for the secret ones. Never for luck, and never for a day that can be missed for good.
 export const FINISHES = { silver: 'Silver ink', gold: 'Gold ink', shimmer: 'Shimmering ink' };
-export const SECTIONS = ['lines', 'quests', 'talks', 'stories', 'radio', 'news', 'manga', 'anime', 'station', 'tests', 'express', 'daily', 'days', 'own'];
+export const SECTIONS = ['lines', 'quests', 'talks', 'stories', 'radio', 'news', 'manga', 'anime', 'station', 'places', 'tests', 'express', 'daily', 'days', 'own'];
 export const INKS = { '#B3352B': 'Vermilion', '#C2410C': 'Persimmon', '#8A5A00': 'Mustard', '#1F7A4A': 'Pine', '#4D7C0F': 'Matcha', '#0F6E6E': 'Teal', '#0B6291': 'Sea blue', '#2B4A9B': 'Indigo', '#6B4A9E': 'Wisteria', '#B02F63': 'Plum', '#7A5212': 'Chestnut', '#34495E': 'Slate' };
 export const MOST = { parts: 12, ja: 40, kana: 120, en: 60, how: 120, story: 300, words: 8, group: 40, top: 14, bottom: 22, big: 4, held: 3, name: 40, bytes: 6000 };
 export const PAPER = '#FFFBF0';
@@ -21,7 +21,7 @@ export const contrast = (a, b) => { const [x, y] = [light(a), light(b)].sort((m,
 export const goodInk = s => typeof s === 'string' && /^#[0-9a-f]{6}$/i.test(s) && contrast(s, PAPER) >= 3;
 export const bare = ja => ja.replace(/\[[^\]]*\]/g, '').replace(/([^\x21-\x7e]) +(?=[^\x21-\x7e])/g, '$1').replace(/([^\x21-\x7e]) +(?=[^\x21-\x7e])/g, '$1').trim();
 export const isOwnId = s => /^own:[a-z0-9]{8}:[a-z0-9]{6}$/.test(s), pictureId = s => /^[0-9a-f]{32}$/.test(s);
-const ID = /^(s|j|stop|line|days|day|words|write|exam|graded|news|own):[\p{L}\p{M}\p{N}_:.'-]{1,110}$/u, LINK = /^#\/[\w/.%'-]{0,150}$/;
+const ID = /^(s|j|stop|line|days|day|words|write|exam|graded|news|place|own):[\p{L}\p{M}\p{N}_:.'-]{1,110}$/u, LINK = /^#\/[\w/.%'-]{0,150}$/;
 
 export const isStampId = s => typeof s === 'string' && ID.test(s);
 
@@ -48,7 +48,7 @@ export function checkDesign(d, { ours = false } = {}) {
 // How a stamp is earned.
 const LEVEL = /^N[1-5]$/, day = s => { const m = /^(?:(\d{4})-)?(\d\d)-(\d\d)$/.exec(s ?? ''); if (!m) return false; const t = new Date(Date.UTC(+(m[1] || 2024), m[2] - 1, +m[3])); return t.getUTCMonth() === m[2] - 1 && t.getUTCDate() === +m[3]; }, name = s => typeof s === 'string' && s.length > 0 && s.length <= 80 && clean(s), count = n => Number.isInteger(n) && n > 0 && n <= 100000;
 const WAYS = {
-  scene: e => name(e.id) && (e.ending === undefined || name(e.ending)) && { id: e.id, ...(e.ending !== undefined && { ending: e.ending }) }, any: e => Array.isArray(e.of) && e.of.length > 0 && e.of.length <= 200 && e.of.every(name) && { of: [...e.of] }, all: e => WAYS.any(e), story: e => name(e.id) && { id: e.id }, stop: e => name(e.id) && { id: e.id }, line: e => name(e.id) && { id: e.id },
+  scene: e => name(e.id) && (e.ending === undefined || name(e.ending)) && { id: e.id, ...(e.ending !== undefined && { ending: e.ending }) }, any: e => Array.isArray(e.of) && e.of.length > 0 && e.of.length <= 200 && e.of.every(name) && { of: [...e.of] }, all: e => WAYS.any(e), met: e => WAYS.any(e), story: e => name(e.id) && { id: e.id }, stop: e => name(e.id) && { id: e.id }, line: e => name(e.id) && { id: e.id },
   days: e => count(e.n) && { n: e.n }, words: e => count(e.n) && { n: e.n }, date: e => day(e.on) && { on: e.on }, writing: e => ['hiragana', 'katakana'].includes(e.set) && { set: e.set },
   exam: e => LEVEL.test(e.level) && ['done', 'pass'].includes(e.result) && { level: e.level, result: e.result }, graded: e => name(e.level) && ['finish', 'pass', 'top'].includes(e.stamp) && { level: e.level, stamp: e.stamp }, hand: () => ({}),
 };
