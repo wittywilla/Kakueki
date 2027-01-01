@@ -2,10 +2,10 @@
 
 @ mike5-weather | mike | N5
 > こんにちは 。 今日[きょう] は どう です か 。|Hello. How are you today?
-- 元気[げんき] です 。|I'm well.
-= よかった です 。 私[わたし] も 元気[げんき] です 。|I'm glad. I'm well too.
-- 少[すこ]し 疲[つか]れました 。|I'm a little tired.
-= じゃあ 、 ベンチ で 休[やす]みましょう 。|Then let's rest on a bench.
+- 元気[げんき] です 。|I’m well.
+= よかった です 。 私[わたし] も 元気[げんき] です 。|I’m glad. I’m well too.
+- 少[すこ]し 疲[つか]れました 。|I’m a little tired.
+= じゃあ 、 ベンチ で 休[やす]みましょう 。|Then let’s rest on a bench.
 
 @ mike5-drink | mike | N5
 > お茶[ちゃ] と コーヒー と 、 どちら が 好[す]き です か 。|Which do you like better, tea or coffee?
@@ -16,22 +16,22 @@
 
 @ mike5-greet | mike | N5 | do:greet time:morning
 > おはよう ございます ！ 今日[きょう] も 一番[いちばん] の 電車[でんしゃ] を 見[み]ました 。|Good morning! I saw the first train again today.
-- 早[はや]い です ね 。|You're up early.
+- 早[はや]い です ね 。|You’re up early.
 = はい 。 でも 、 昼[ひる] に 寝[ね]ます 。|I am. But I sleep in the afternoon.
 - おはよう ございます 。|Good morning.
-= いい 朝[あさ] です ね 。|It's a nice morning, isn't it?
+= いい 朝[あさ] です ね 。|It’s a nice morning, isn’t it?
 
 @ mike5-sun | mike | N5 | do:sunbathe,nap,sit
-> ここ は 暖[あたた]かい です よ 。 一緒[いっしょ] に 寝[ね]ます か 。|It's warm here. Do you want to nap too?
-- はい 、 寝[ね]ます 。|Yes, I'll have a nap.
+> ここ は 暖[あたた]かい です よ 。 一緒[いっしょ] に 寝[ね]ます か 。|It’s warm here. Do you want to nap too?
+- はい 、 寝[ね]ます 。|Yes, I’ll have a nap.
 = おやすみなさい 。 電車[でんしゃ] の 音[おと] で 起[お]きます 。|Sleep well. The sound of the train will wake us up.
-- いいえ 、 大丈夫[だいじょうぶ] です 。|No, I'm all right, thanks.
-= じゃあ 、 私[わたし] は あと 五分[ごふん] 寝[ね]ます 。|Then I'll sleep for five more minutes.
+- いいえ 、 大丈夫[だいじょうぶ] です 。|No, I’m all right, thanks.
+= じゃあ 、 私[わたし] は あと 五分[ごふん] 寝[ね]ます 。|Then I’ll sleep for five more minutes.
 
 @ mike5-tea | mike | N5 | knows:tea
-> あなた は お茶[ちゃ] が 好[す]き です ね 。 今日[きょう] も 飲[の]みました か 。|You like tea, don't you? Have you had some today?
+> あなた は お茶[ちゃ] が 好[す]き です ね 。 今日[きょう] も 飲[の]みました か 。|You like tea, don’t you? Have you had some today?
 - はい 、 飲[の]みました 。|Yes, I have.
-= いい 日[ひ] です ね 。|Then it's a good day.
+= いい 日[ひ] です ね 。|Then it’s a good day.
 - いいえ 、 まだ です 。|No, not yet.
 = 売店[ばいてん] に あります よ 。 ゆっくり 飲[の]んで ください 。|They have some at the kiosk. Take your time over it.
 
@@ -39,43 +39,43 @@
 > 今日[きょう] は 電話[でんわ] が 二十回[にじゅっかい] ありました 。|I had twenty phone calls today.
 - 大変[たいへん] です ね 。|That sounds hard.
 = はい 。 でも 、 二回[にかい] は 母[はは] でした 。|It was. But two of them were my mother.
-- 少[すこ]し 休[やす]みましょう 。|Let's take a little break.
-= いい です ね 。 コーヒー を 飲[の]みます 。|Good idea. I'll have a coffee.
+- 少[すこ]し 休[やす]みましょう 。|Let’s take a little break.
+= いい です ね 。 コーヒー を 飲[の]みます 。|Good idea. I’ll have a coffee.
 
 @ penda5-coffee | penda | N5 | do:drink,vend
 > この コーヒー は 冷[つめ]たい です 。|This coffee is cold.
 - アイスコーヒー です か 。|Is it iced coffee?
-= いいえ 。 朝[あさ] の コーヒー です 。|No. It's this morning's coffee.
-- 新[あたら]しい コーヒー を 買[か]いましょう 。|Let's buy a new one.
-= そう です ね 。 でも 、 これ も 好[す]き です 。|You're right. But I like this one too.
+= いいえ 。 朝[あさ] の コーヒー です 。|No. It’s this morning’s coffee.
+- 新[あたら]しい コーヒー を 買[か]いましょう 。|Let’s buy a new one.
+= そう です ね 。 でも 、 これ も 好[す]き です 。|You’re right. But I like this one too.
 
 @ penda5-bird | penda | N5
-> 私[わたし] は 鳥[とり] です が 、 電車[でんしゃ] で 帰[かえ]ります 。|I'm a bird, but I go home by train.
+> 私[わたし] は 鳥[とり] です が 、 電車[でんしゃ] で 帰[かえ]ります 。|I’m a bird, but I go home by train.
 - 電車[でんしゃ] は 便利[べんり] です ね 。|Trains are handy.
-= はい 。 とても 速[はや]い です 。 座[すわ]る こと も できます 。|Yes. They're very fast. And you can sit down.
+= はい 。 とても 速[はや]い です 。 座[すわ]る こと も できます 。|Yes. They’re very fast. And you can sit down.
 - 泳[およ]ぎます か 。|Do you swim?
-= 日曜日[にちようび] に 泳[およ]ぎます 。 とても 速[はや]い です よ 。|On Sundays. I'm very fast, you know.
+= 日曜日[にちようび] に 泳[およ]ぎます 。 とても 速[はや]い です よ 。|On Sundays. I’m very fast, you know.
 
 @ penda5-board | penda | N5 | do:board,watch,wait
-> 次[つぎ] の 電車[でんしゃ] は 何時[なんじ] です か 。 眼鏡[めがね] が ありません 。|What time's the next train? I don't have my glasses.
-- 眼鏡[めがね] は 顔[かお] に あります よ 。|They're on your face.
+> 次[つぎ] の 電車[でんしゃ] は 何時[なんじ] です か 。 眼鏡[めがね] が ありません 。|What time’s the next train? I don’t have my glasses.
+- 眼鏡[めがね] は 顔[かお] に あります よ 。|They’re on your face.
 = あ … ありました 。 ありがとう ございます 。|Oh… there they are. Thank you.
-- もうすぐ です よ 。|It'll be here soon.
-= よかった 。 ゆっくり 待[ま]ちます 。|Good. I'll take my time and wait.
+- もうすぐ です よ 。|It’ll be here soon.
+= よかった 。 ゆっくり 待[ま]ちます 。|Good. I’ll take my time and wait.
 
 @ ponkotsu5-number | ponkotsu | N5
-> ピッ 。 あなた は 今日[きょう] 、 百人[ひゃくにん] 目[め] の お客[きゃく]さん です 。|Beep. You're my hundredth visitor today.
+> ピッ 。 あなた は 今日[きょう] 、 百人[ひゃくにん] 目[め] の お客[きゃく]さん です 。|Beep. You’re my hundredth visitor today.
 - すごい です ね 。|Wow!
 = はい 。 でも 、 昨日[きのう] も 一昨日[おととい] も 、 みんな 百人[ひゃくにん] 目[め] でした 。|Yes. But yesterday and the day before, everyone was my hundredth.
 - 本当[ほんとう] です か 。|Really?
 = ピッ … すみません 。 三人[さんにん] 目[め] でした 。|Beep… Sorry. You were the third.
 
 @ ponkotsu5-ticket | ponkotsu | N5 | do:tickets,greet,stand
-> ピッ 、 ピッ 、 プー 。 あ 、 この 音[おと] は 違[ちが]います 。|Beep, beep, parp. Oh, that's the wrong sound.
-- いい 音[おと] です ね 。|It's a nice sound.
+> ピッ 、 ピッ 、 プー 。 あ 、 この 音[おと] は 違[ちが]います 。|Beep, beep, parp. Oh, that’s the wrong sound.
+- いい 音[おと] です ね 。|It’s a nice sound.
 = 本当[ほんとう] です か 。 じゃあ 、 もう 一度[いちど] 。 プー 。|Really? Then once more. Parp.
 - 大丈夫[だいじょうぶ] です か 。|Are you all right?
-= 大丈夫[だいじょうぶ] です 。 昨日[きのう] は 犬[いぬ] の 声[こえ] でした 。|I'm fine. Yesterday it was a dog barking.
+= 大丈夫[だいじょうぶ] です 。 昨日[きのう] は 犬[いぬ] の 声[こえ] でした 。|I’m fine. Yesterday it was a dog barking.
 
 @ ponkotsu5-eat | ponkotsu | N5
 > 人[ひと] は ご飯[はん] を 食[た]べます 。 私[わたし] は 電気[でんき] を 食[た]べます 。|People eat meals. I eat electricity.
@@ -85,73 +85,73 @@
 = 水[みず] は だめ です 。 雨[あめ] も だめ です 。|Not water. And not rain.
 
 @ ponkotsu5-charge | ponkotsu | N5 | do:charge
-> … ピッ 。 はい 、 起[お]きて います 。 寝[ね]て いません 。|…Beep. Yes, I'm awake. I wasn't asleep.
-- 寝[ね]て いました ね 。|You were asleep, weren't you?
+> … ピッ 。 はい 、 起[お]きて います 。 寝[ね]て いません 。|…Beep. Yes, I’m awake. I wasn’t asleep.
+- 寝[ね]て いました ね 。|You were asleep, weren’t you?
 = はい 。 電車[でんしゃ] の 夢[ゆめ] を 見[み]ました 。|Yes. I dreamt about trains.
-- ごめんなさい 。 寝[ね]て ください 。|I'm sorry. Go back to sleep.
+- ごめんなさい 。 寝[ね]て ください 。|I’m sorry. Go back to sleep.
 = ありがとう ございます 。 おやすみ 、 ピッ 。|Thank you. Good night. Beep.
 
 @ maimai5-express | maimai | N5
-> 急行[きゅうこう] は きれい です … 。 速[はや]い です … 。|The express is beautiful… It's so fast…
+> 急行[きゅうこう] は きれい です … 。 速[はや]い です … 。|The express is beautiful… It’s so fast…
 - 各駅[かくえき] も いい です よ 。|The local is nice too.|local
-= そう です ね 。 各駅[かくえき] と も 、 友[とも]だち に なります 。|That's true. I'll make friends with the local, too.
+= そう です ね 。 各駅[かくえき] と も 、 友[とも]だち に なります 。|That’s true. I’ll make friends with the local, too.
 - 私[わたし] も 急行[きゅうこう] が 好[す]き です 。|I like the express too.|express
-= 本当[ほんとう] です か 。 じゃあ 、 私[わたし]たち は 友[とも]だち です 。|Really? Then we're friends.
+= 本当[ほんとう] です か 。 じゃあ 、 私[わたし]たち は 友[とも]だち です 。|Really? Then we’re friends.
 
 @ maimai5-slow | maimai | N5
 > 昨日[きのう] 、 あの ベンチ から 来[き]ました 。|Yesterday, I set off from that bench.
-- 近[ちか]い です ね 。|That's close by.
-= いいえ 、 遠[とお]い です 。 途中[とちゅう] で 花[はな] を 見[み]ました 。|No, it's far. I looked at some flowers on the way.
+- 近[ちか]い です ね 。|That’s close by.
+= いいえ 、 遠[とお]い です 。 途中[とちゅう] で 花[はな] を 見[み]ました 。|No, it’s far. I looked at some flowers on the way.
 - お疲[つか]れさま でした 。|You must be tired.
 = ありがとう 。 速[はや]かった です よ 。|Thank you. I was quick!
 
 @ maimai5-rain | maimai | N5
 > 雨[あめ] は 好[す]き です か 。|Do you like rain?
 - はい 、 好[す]き です 。|Yes, I do.|rain
-= 私[わたし] も です 。 雨[あめ] の 日[ひ] は 速[はや]い です 。 少[すこ]し だけ 。|Me too. I'm fast on rainy days. Just a little.
+= 私[わたし] も です 。 雨[あめ] の 日[ひ] は 速[はや]い です 。 少[すこ]し だけ 。|Me too. I’m fast on rainy days. Just a little.
 - いいえ 、 あまり 。|No, not really.
-= じゃあ 、 雨[あめ] の 日[ひ] は 私[わたし] が かさ に なります 。|Then on rainy days, I'll be your umbrella.
+= じゃあ 、 雨[あめ] の 日[ひ] は 私[わたし] が かさ に なります 。|Then on rainy days, I’ll be your umbrella.
 
 @ maimai5-wait | maimai | N5 | do:wait,watch,board
-> 急行[きゅうこう] が 来[き]ます 。 うれしい です 。|The express is coming. I'm so happy.
+> 急行[きゅうこう] が 来[き]ます 。 うれしい です 。|The express is coming. I’m so happy.
 - 何時[なんじ] に 来[き]ます か 。|What time does it come?
-= 分[わ]かりません 。 でも 、 来[き]ます 。|I don't know. But it'll come.
-- よかった です ね 。|That's great.
-= はい 。 朝[あさ] から 待[ま]って います 。|Yes. I've been waiting since the morning.
+= 分[わ]かりません 。 でも 、 来[き]ます 。|I don’t know. But it’ll come.
+- よかった です ね 。|That’s great.
+= はい 。 朝[あさ] から 待[ま]って います 。|Yes. I’ve been waiting since the morning.
 
 @ mimi5-shop | mimi | N5 | do:serve,tidy,cook
 > いらっしゃい ！ 何[なに] に します か 。|Welcome! What would you like?
 - おにぎり を 一[ひと]つ ください 。|One rice ball, please.|savoury
-= はい 、 どうぞ ！ 今日[きょう] の おにぎり は 大[おお]きい です よ 。|Here you are! Today's rice balls are big ones.
+= はい 、 どうぞ ！ 今日[きょう] の おにぎり は 大[おお]きい です よ 。|Here you are! Today’s rice balls are big ones.
 - 甘[あま]い もの は あります か 。|Do you have anything sweet?|sweet
 = あります よ ！ メロンパン と 、 プリン と 、 アイス と …|We do! Melon bread, and pudding, and ice cream, and…
 
 @ mimi5-hear | mimi | N5
-> あ 、 聞[き]こえます 。 電車[でんしゃ] が 来[き]ます よ 。|Oh, I can hear it. There's a train coming.
-- 私[わたし] は 聞[き]こえません 。|I can't hear it.
+> あ 、 聞[き]こえます 。 電車[でんしゃ] が 来[き]ます よ 。|Oh, I can hear it. There’s a train coming.
+- 私[わたし] は 聞[き]こえません 。|I can’t hear it.
 = あと 三分[さんぷん] です 。 私[わたし] の 耳[みみ] は 時計[とけい] です 。|Three more minutes. My ears are as good as a clock.
 - 本当[ほんとう] です か 。|Really?
-= 本当[ほんとう] です よ 。 あ 、 人[ひと] の おなか の 音[おと] も 聞[き]こえます 。|Really. Oh, and I can hear people's tummies too.
+= 本当[ほんとう] です よ 。 あ 、 人[ひと] の おなか の 音[おと] も 聞[き]こえます 。|Really. Oh, and I can hear people’s tummies too.
 
 @ mimi5-off | mimi | N5 | do:sit,stand,walk,eat,drink,stroll,tree
-> 仕事[しごと] は 終[お]わり です ！ これから 何[なに] を します か 。|I've finished work! What are you doing now?
-- 家[いえ] に 帰[かえ]ります 。|I'm going home.
+> 仕事[しごと] は 終[お]わり です ！ これから 何[なに] を します か 。|I’ve finished work! What are you doing now?
+- 家[いえ] に 帰[かえ]ります 。|I’m going home.
 = 気[き] を つけて 。 また 明日[あした] ！|Take care. See you tomorrow!
-- 日本語[にほんご] を 勉強[べんきょう] します 。|I'm going to study Japanese.
+- 日本語[にほんご] を 勉強[べんきょう] します 。|I’m going to study Japanese.
 = えらい ！ 明日[あした] 、 新[あたら]しい 言葉[ことば] を 一[ひと]つ 教[おし]えて ください 。|Good for you! Teach me one new word tomorrow.
 
 @ mimi5-heard | mimi | N5 | knows:coffee
-> 聞[き]きました よ 。 あなた は コーヒー が 好[す]き です ね 。|I heard about you. You like coffee, don't you?
+> 聞[き]きました よ 。 あなた は コーヒー が 好[す]き です ね 。|I heard about you. You like coffee, don’t you?
 - はい 。 誰[だれ] が 言[い]いました か 。|Yes. Who told you?
 = 誰[だれ] も 言[い]って いません 。 耳[みみ] が 長[なが]い です から 。|Nobody. I just have long ears.
 - はい 、 毎日[まいにち] 飲[の]みます 。|Yes, I drink it every day.
-= じゃあ 、 明日[あした] も 熱[あつ]い コーヒー を 作[つく]ります ね 。|Then I'll make hot coffee tomorrow too.
+= じゃあ 、 明日[あした] も 熱[あつ]い コーヒー を 作[つく]ります ね 。|Then I’ll make hot coffee tomorrow too.
 
 @ kumada5-snack | kumada | N5
-> おなか が すきました 。 あなた は ？|I'm hungry. How about you?
+> おなか が すきました 。 あなた は ？|I’m hungry. How about you?
 - 私[わたし] も です 。|Me too.
-= じゃあ 、 肉[にく]まん を 食[た]べましょう 。 半分[はんぶん] どうぞ 。|Then let's have a steamed bun. Here, take half.
-- さっき 食[た]べました 。|I've just eaten.
+= じゃあ 、 肉[にく]まん を 食[た]べましょう 。 半分[はんぶん] どうぞ 。|Then let’s have a steamed bun. Here, take half.
+- さっき 食[た]べました 。|I’ve just eaten.
 = 何[なに] を 食[た]べました か 。 聞[き]きたい です 。|What did you have? I want to hear about it.
 
 @ kumada5-knit | kumada | N5 | do:knit,sit
@@ -163,23 +163,23 @@
 
 @ kumada5-shop | kumada | N5 | do:serve,tidy,cook
 > いらっしゃいませ 。 ゆっくり 見[み]て ください 。|Hello. Take your time looking.
-- 一番[いちばん] おいしい もの は 何[なん] です か 。|What's the tastiest thing?
-= 難[むずか]しい です ね … 。 全部[ぜんぶ] です 。|That's a hard one… All of it.
+- 一番[いちばん] おいしい もの は 何[なん] です か 。|What’s the tastiest thing?
+= 難[むずか]しい です ね … 。 全部[ぜんぶ] です 。|That’s a hard one… All of it.
 - 肉[にく]まん を ください 。|A steamed bun, please.|savoury
-= はい 。 とても 熱[あつ]い です よ 。 気[き] を つけて ください 。|Here you go. It's very hot, so be careful.
+= はい 。 とても 熱[あつ]い です よ 。 気[き] を つけて ください 。|Here you go. It’s very hot, so be careful.
 
 @ kumada5-blue | kumada | N5 | knows:blue
 > あなた の 好[す]き な 青[あお] で 、 小[ちい]さい 帽子[ぼうし] を 作[つく]りました 。|I made a little hat in blue, your favourite.
-- かわいい ！ ありがとう ございます 。|It's so cute! Thank you.
-= たまご の 帽子[ぼうし] です 。 あなた の は 、 今[いま] 作[つく]って います 。|It's a hat for an egg. I'm making yours now.
+- かわいい ！ ありがとう ございます 。|It’s so cute! Thank you.
+= たまご の 帽子[ぼうし] です 。 あなた の は 、 今[いま] 作[つく]って います 。|It’s a hat for an egg. I’m making yours now.
 - 誰[だれ] の 帽子[ぼうし] です か 。|Whose hat is it?
-= ポンコツさん の アンテナ の 帽子[ぼうし] です 。 寒[さむ]い です から 。|It's for Ponkotsu's antenna. It gets cold.
+= ポンコツさん の アンテナ の 帽子[ぼうし] です 。 寒[さむ]い です から 。|It’s for Ponkotsu’s antenna. It gets cold.
 
 @ kumada5-night | kumada | N5 | time:evening,night
-> 夜[よる] の 駅[えき] は 静[しず]か です ね 。|The station's quiet at night, isn't it?
+> 夜[よる] の 駅[えき] は 静[しず]か です ね 。|The station’s quiet at night, isn’t it?
 - はい 、 好[す]き です 。|Yes, I like it.|night
 = 私[わたし] も です 。 星[ほし] も 見[み]えます よ 。|So do I. You can see the stars too.
-- 少[すこ]し 寒[さむ]い です 。|It's a little cold.
+- 少[すこ]し 寒[さむ]い です 。|It’s a little cold.
 = じゃあ 、 温[あたた]かい お茶[ちゃ] を どうぞ 。|Then have some hot tea.
 
 @ akari5-drive | akari | N5
@@ -187,172 +187,172 @@
 - おめでとう ございます ！|Congratulations!
 = ありがとう ！ あと 三[さん]センチ でした 。|Thank you! I was three centimetres off.
 - 電車[でんしゃ] は 難[むずか]しい です か 。|Is it hard to drive a train?
-= はい 。 でも 、 毎日[まいにち] 楽[たの]しい です 。|Yes. But it's fun every day.
+= はい 。 でも 、 毎日[まいにち] 楽[たの]しい です 。|Yes. But it’s fun every day.
 
 @ akari5-morning | akari | N5 | time:morning
-> おはよう … ございます … 。 朝[あさ] は 苦手[にがて] です … 。|Good… morning… I'm not good at mornings…
+> おはよう … ございます … 。 朝[あさ] は 苦手[にがて] です … 。|Good… morning… I’m not good at mornings…
 - 何時[なんじ] に 起[お]きました か 。|What time did you get up?
-= 四時[よじ] です 。 時計[とけい] は 三[みっ]つ あります 。|Four o'clock. I have three alarm clocks.
+= 四時[よじ] です 。 時計[とけい] は 三[みっ]つ あります 。|Four o’clock. I have three alarm clocks.
 - コーヒー は どう です か 。|How about a coffee?
-= ありがとう 。 もう 二[ふた]つ 飲[の]みました 。|Thanks. I've already had two.
+= ありがとう 。 もう 二[ふた]つ 飲[の]みました 。|Thanks. I’ve already had two.
 
 @ akari5-sea | akari | N5
 > 休[やす]み の 日[ひ] は 、 海[うみ] と 山[やま] と 、 どちら に 行[い]きたい です か 。|On a day off, would you rather go to the sea or the mountains?
-- 海[うみ] に 行[い]きたい です 。|I'd like to go to the sea.|sea
+- 海[うみ] に 行[い]きたい です 。|I’d like to go to the sea.|sea
 = いい です ね 。 うみねこ 行[い]き の 電車[でんしゃ] に 乗[の]って ください 。|Lovely. Take the train for Umineko.
-- 山[やま] に 行[い]きたい です 。|I'd like to go to the mountains.|mountain
+- 山[やま] に 行[い]きたい です 。|I’d like to go to the mountains.|mountain
 = いい です ね 。 こもれび 行[い]き の 電車[でんしゃ] に 乗[の]って ください 。|Lovely. Take the train for Komorebi.
 
 @ sato5-morning | sato | N5 | time:morning
 > おはよう ございます 。 今日[きょう] は 月曜日[げつようび] です か 。|Good morning. Is it Monday today?
-- 分[わ]かりません 。 まだ 眠[ねむ]い です 。|I don't know. I'm still sleepy.
-= 僕[ぼく] も です 。 電車[でんしゃ] で 寝[ね]ます 。|Me too. I'll sleep on the train.
-- カレンダー を 見[み]ましょう 。|Let's look at a calendar.
-= あ 、 今日[きょう] は 魚[さかな] の 日[ひ] です 。 いい 日[ひ] です ！|Oh, it's fish day at the diner. It's a good day!
+- 分[わ]かりません 。 まだ 眠[ねむ]い です 。|I don’t know. I’m still sleepy.
+= 僕[ぼく] も です 。 電車[でんしゃ] で 寝[ね]ます 。|Me too. I’ll sleep on the train.
+- カレンダー を 見[み]ましょう 。|Let’s look at a calendar.
+= あ 、 今日[きょう] は 魚[さかな] の 日[ひ] です 。 いい 日[ひ] です ！|Oh, it’s fish day at the diner. It’s a good day!
 
 @ sato5-lunch | sato | N5
 > これ は ナオ が 作[つく]った お弁当[べんとう] です 。|This is a packed lunch that Nao made.
 - おいしそう です ね 。|It looks delicious.
-= はい 。 毎日[まいにち] 違[ちが]います 。 今日[きょう] は 卵[たまご] です 。|It is. It's different every day. Today it's egg.
+= はい 。 毎日[まいにち] 違[ちが]います 。 今日[きょう] は 卵[たまご] です 。|It is. It’s different every day. Today it’s egg.
 - 料理[りょうり] を します か 。|Do you cook?
-= いいえ … 。 お湯[ゆ] は 上手[じょうず] です 。|No… I'm good at boiling water.
+= いいえ … 。 お湯[ゆ] は 上手[じょうず] です 。|No… I’m good at boiling water.
 
 @ sato5-walk | sato | N5
-> 一駅[ひとえき] 歩[ある]きました 。 今日[きょう] は 暖[あたた]かい です から 。|I walked from the next station, since it's warm today.
-- 元気[げんき] です ね 。|You've got a lot of energy.
+> 一駅[ひとえき] 歩[ある]きました 。 今日[きょう] は 暖[あたた]かい です から 。|I walked from the next station, since it’s warm today.
+- 元気[げんき] です ね 。|You’ve got a lot of energy.
 = いいえ 、 足[あし] が 痛[いた]い です 。|No, my feet hurt.
 - 私[わたし] も 歩[ある]く の が 好[す]き です 。|I like walking too.|walking
-= いい です ね 。 町[まち] が よく 見[み]えます 。|It's good, isn't it? You really see the town.
+= いい です ね 。 町[まち] が よく 見[み]えます 。|It’s good, isn’t it? You really see the town.
 
 @ nao5-menu | nao | N5
-> 今日[きょう] は カレー です 。 辛[から]い カレー は 好[す]き です か 。|It's curry today. Do you like it hot?
+> 今日[きょう] は カレー です 。 辛[から]い カレー は 好[す]き です か 。|It’s curry today. Do you like it hot?
 - はい 、 大好[だいす]き です 。|Yes, I love it.|hot
-= じゃあ 、 今度[こんど] 作[つく]ります 。 お水[みず] も あります よ 。|Then I'll make you one next time. There's water too.
+= じゃあ 、 今度[こんど] 作[つく]ります 。 お水[みず] も あります よ 。|Then I’ll make you one next time. There’s water too.
 - いいえ 、 甘[あま]い カレー が いい です 。|No, I prefer it mild.|mild
-= りんご を 入[い]れます 。 おいしい です よ 。|I put apple in it. It's really good.
+= りんご を 入[い]れます 。 おいしい です よ 。|I put apple in it. It’s really good.
 
 @ nao5-front | nao | N5 | do:front,stand,towntalk,garden
-> 少[すこ]し 休[やす]んで います 。 店[みせ] の 中[なか] は 暑[あつ]い です 。|I'm having a little break. It's hot in there.
-- お疲[つか]れさま です 。|You've been working hard.
+> 少[すこ]し 休[やす]んで います 。 店[みせ] の 中[なか] は 暑[あつ]い です 。|I’m having a little break. It’s hot in there.
+- お疲[つか]れさま です 。|You’ve been working hard.
 = ありがとう 。 外[そと] の 風[かぜ] は いい です ね 。|Thanks. The breeze is nice out here.
 - いい におい です ね 。|Something smells good.
-= みそ汁[しる] です 。 毎日[まいにち] 、 朝[あさ] から 作[つく]ります 。|That's miso soup. I start on it every morning.
+= みそ汁[しる] です 。 毎日[まいにち] 、 朝[あさ] から 作[つく]ります 。|That’s miso soup. I start on it every morning.
 
 @ nao5-fish | nao | N5
 > 駅長[えきちょう]さん は 毎日[まいにち] 来[き]ます 。 何[なに] を 食[た]べる でしょう か 。|Mike comes in every day. What do you think they eat?
 - 魚[さかな] です か 。|Is it fish?
-= はい 、 正解[せいかい] です 。 いつも 焼[や]き魚[ざかな] です 。|Yes, that's right. It's always grilled fish.
+= はい 、 正解[せいかい] です 。 いつも 焼[や]き魚[ざかな] です 。|Yes, that’s right. It’s always grilled fish.
 - サラダ です か 。|Is it salad?
 = 一度[いちど] 出[だ]しました 。 下[した] で 寝[ね]て いました 。|I tried that once. Mike fell asleep under it.
 
 @ haruko5-flower | haruko | N5
-> この 花[はな] 、 きれい でしょう 。 毎朝[まいあさ] 、 水[みず] を あげます 。|Aren't these flowers pretty? I water them every morning.
+> この 花[はな] 、 きれい でしょう 。 毎朝[まいあさ] 、 水[みず] を あげます 。|Aren’t these flowers pretty? I water them every morning.
 - はい 、 とても きれい です 。|Yes, very pretty.
 = ありがとう 。 花[はな] も 喜[よろこ]んで います 。|Thank you. The flowers are pleased too.
 - 何[なん] の 花[はな] です か 。|What kind of flowers are they?
-= 分[わ]かりません 。 でも 、 とても 元気[げんき] です 。|I don't know. But they're doing very well.
+= 分[わ]かりません 。 でも 、 とても 元気[げんき] です 。|I don’t know. But they’re doing very well.
 
 @ haruko5-old | haruko | N5
 > 私[わたし] は 毎日[まいにち] 、 駅[えき] まで 歩[ある]きます 。|I walk to the station every day.
-- 元気[げんき] です ね 。|You're in good shape.
+- 元気[げんき] です ね 。|You’re in good shape.
 = ええ 。 友[とも]だち に 会[あ]いたい です から 。|I am. I like to see my friends, you see.
 - どこ へ 行[い]きます か 。|Where do you go?
-= ここ です よ 。 電車[でんしゃ] に は 乗[の]りません 。|Here. I don't take the train.
+= ここ です よ 。 電車[でんしゃ] に は 乗[の]りません 。|Here. I don’t take the train.
 
 @ haruko5-spring | haruko | N5 | season:spring
-> 春[はる] です ね 。 桜[さくら] を 見[み]ました か 。|It's spring. Have you seen the cherry blossom?
+> 春[はる] です ね 。 桜[さくら] を 見[み]ました か 。|It’s spring. Have you seen the cherry blossom?
 - はい 、 見[み]ました 。|Yes, I have.
-= よかった 。 来年[らいねん] も 見[み]ましょう ね 。|I'm glad. Let's see it next year too.
+= よかった 。 来年[らいねん] も 見[み]ましょう ね 。|I’m glad. Let’s see it next year too.
 - いいえ 、 まだ です 。|No, not yet.
-= じゃあ 、 上[うえ] を 見[み]て 。 ほら 、 ここ に も あります よ 。|Then look up. See, there's some right here.
+= じゃあ 、 上[うえ] を 見[み]て 。 ほら 、 ここ に も あります よ 。|Then look up. See, there’s some right here.
 
 @ haruko5-winter | haruko | N5 | season:winter
-> 寒[さむ]い です ね 。 手[て] は 冷[つめ]たく ありません か 。|It's cold, isn't it? Aren't your hands cold?
-- 大丈夫[だいじょうぶ] です 。|I'm fine.
-= 強[つよ]い です ね 。 私[わたし] は 手袋[てぶくろ] が 二[ふた]つ です 。|You're tough. I'm wearing two pairs of gloves.
+> 寒[さむ]い です ね 。 手[て] は 冷[つめ]たく ありません か 。|It’s cold, isn’t it? Aren’t your hands cold?
+- 大丈夫[だいじょうぶ] です 。|I’m fine.
+= 強[つよ]い です ね 。 私[わたし] は 手袋[てぶくろ] が 二[ふた]つ です 。|You’re tough. I’m wearing two pairs of gloves.
 - 冷[つめ]たい です 。|They are cold.
-= はい 、 みかん 。 あ 、 これ も 冷[つめ]たい です ね 。|Here, have a mandarin. Oh, that's cold as well.
+= はい 、 みかん 。 あ 、 これ も 冷[つめ]たい です ね 。|Here, have a mandarin. Oh, that’s cold as well.
 
 @ haru5-test | haru | N5
-> 明日[あした] 、 テスト です 。 でも 、 本[ほん] が ありません 。|I've got a test tomorrow. But I can't find my book.
+> 明日[あした] 、 テスト です 。 でも 、 本[ほん] が ありません 。|I’ve got a test tomorrow. But I can’t find my book.
 - 家[いえ] に あります か 。|Is it at home?
-= 学校[がっこう] に あります 。 たぶん 。|It's at school. Probably.
+= 学校[がっこう] に あります 。 たぶん 。|It’s at school. Probably.
 - がんばって ください 。|Good luck.
-= ありがとう 。 まず 、 本[ほん] を 探[さが]します 。|Thanks. First, I'll look for the book.
+= ありがとう 。 まず 、 本[ほん] を 探[さが]します 。|Thanks. First, I’ll look for the book.
 
 @ haru5-music | haru | N5 | do:music,phone,sit
-> 今日[きょう] の 音[おと] は 、 海[うみ] です 。 聞[き]きます か 。|Today's sound is the sea. Do you want to listen?
-- はい 、 聞[き]きたい です 。|Yes, I'd like to.
+> 今日[きょう] の 音[おと] は 、 海[うみ] です 。 聞[き]きます か 。|Today’s sound is the sea. Do you want to listen?
+- はい 、 聞[き]きたい です 。|Yes, I’d like to.
 = はい 、 どうぞ 。 あ 、 カモメ も います よ 。|Here you go. Oh, there are seagulls too.
 - どんな 音楽[おんがく] が 好[す]き です か 。|What kind of music do you like?
 = 静[しず]か な 音楽[おんがく] です 。 すぐ 寝[ね]ます けど 。|Quiet music. It sends me straight to sleep, though.
 
 @ haru5-sleep | haru | N5
-> 今日[きょう] 、 時計[とけい] が 鳴[な]りました 。 でも 、 起[お]きません でした 。|My alarm went off today. But I didn't wake up.
-- 私[わたし] も 朝[あさ] は 苦手[にがて] です 。|I'm not good at mornings either.|night
-= 仲間[なかま] です ね 。 昼[ひる] から がんばりましょう 。|Then you're one of us. Let's do our best from noon.
+> 今日[きょう] 、 時計[とけい] が 鳴[な]りました 。 でも 、 起[お]きません でした 。|My alarm went off today. But I didn’t wake up.
+- 私[わたし] も 朝[あさ] は 苦手[にがて] です 。|I’m not good at mornings either.|night
+= 仲間[なかま] です ね 。 昼[ひる] から がんばりましょう 。|Then you’re one of us. Let’s do our best from noon.
 - 早[はや]く 寝[ね]ましょう 。|You should go to bed early.
-= そう です ね 。 明日[あした] から 、 そう します 。|You're right. I'll do that, from tomorrow.
+= そう です ね 。 明日[あした] から 、 そう します 。|You’re right. I’ll do that, from tomorrow.
 
 @ sora5-count | sora | N5
 > ねえ 、 赤[あか]い 電車[でんしゃ] と 青[あお]い 電車[でんしゃ] 、 どっち が 好[す]き ？|Hey, which do you like, the red train or the blue train?
 - 赤[あか]い 電車[でんしゃ] 。|The red train.|express
-= 急行[きゅうこう] だ ね ！ マイマイ と 同[おな]じ ！|That's the express! Same as Maimai!
+= 急行[きゅうこう] だ ね ！ マイマイ と 同[おな]じ ！|That’s the express! Same as Maimai!
 - 青[あお]い 電車[でんしゃ] 。|The blue train.|local
 = ソラ も ！ 全部[ぜんぶ] の 駅[えき] に 止[と]まる から ！|Me too! Because it stops at every station!
 
 @ sora5-play | sora | N5 | do:play,stroll,walk,tree
 > 見[み]て ！ 一[ひと]つ 、 二[ふた]つ 、 三[みっ]つ 、 ジャンプ ！|Watch! One, two, three, jump!
-- 上手[じょうず] です ね ！|You're good at that!
-= えへへ 。 明日[あした] は 四[よっ]つ ！|Hee hee. Tomorrow I'll do four!
+- 上手[じょうず] です ね ！|You’re good at that!
+= えへへ 。 明日[あした] は 四[よっ]つ ！|Hee hee. Tomorrow I’ll do four!
 - 気[き] を つけて ね 。|Be careful.
 = うん ！ 電車[でんしゃ] の 近[ちか]く で は しない よ 。|Yep! I never do it near the trains.
 
 @ sora5-animal | sora | N5
 > ミケ駅長[えきちょう] は 、 猫[ねこ] です か 、 駅長[えきちょう] です か 。|Is Mike a cat, or a stationmaster?
 - 猫[ねこ] です 。|A cat.
-= でも 、 帽子[ぼうし] が ある よ ？|But Mike's got a hat!
+= でも 、 帽子[ぼうし] が ある よ ？|But Mike’s got a hat!
 - 両方[りょうほう] です 。|Both.
-= そう か ！ じゃあ 、 ソラ は 犬[いぬ] と 一年生[いちねんせい] ！|Oh! Then I'm a dog and a first-year!
+= そう か ！ じゃあ 、 ソラ は 犬[いぬ] と 一年生[いちねんせい] ！|Oh! Then I’m a dog and a first-year!
 
 @ penda5-came | penda | N5 | came
 > あの 、 すみません 。 今日[きょう] は 何曜日[なんようび] です か 。|Um, excuse me. What day is it today?
 - カレンダー を 見[み]ましょう か 。|Shall we look at a calendar?
-= お願[ねが]いします 。 私[わたし] の カレンダー は 去年[きょねん] の です 。|Yes, please. Mine is last year's.
+= お願[ねが]いします 。 私[わたし] の カレンダー は 去年[きょねん] の です 。|Yes, please. Mine is last year’s.
 - 休[やす]み の 日[ひ] です か 。|Is it your day off?
 = だと いい です ね … 。 ありがとう ございます 。|I wish it were… Thank you.
 
 @ sora5-came | sora | N5 | came
-> ねえねえ ！ これ 、 あげる ！ きれい な 石[いし] ！|Hey, hey! This is for you! It's a pretty stone!
+> ねえねえ ！ これ 、 あげる ！ きれい な 石[いし] ！|Hey, hey! This is for you! It’s a pretty stone!
 - ありがとう ！|Thank you!
-= 大事[だいじ] に して ね 。 それ は 、 とても いい 石[いし] だ から 。|Take care of it. It's a very good stone.
+= 大事[だいじ] に して ね 。 それ は 、 とても いい 石[いし] だ から 。|Take care of it. It’s a very good stone.
 - どこ に ありました か 。|Where did you find it?
-= あの 木[き] の 下[した] ！ 秘密[ひみつ] だ よ 。|Under that tree! It's a secret.
+= あの 木[き] の 下[した] ！ 秘密[ひみつ] だ よ 。|Under that tree! It’s a secret.
 
 @ mike5-newyear | mike | N5 | date:01-01..01-07
-> あけまして おめでとう ございます 。 今年[ことし] も よろしく お願[ねが]いします 。|Happy New Year. I hope we'll see lots of each other this year.
+> あけまして おめでとう ございます 。 今年[ことし] も よろしく お願[ねが]いします 。|Happy New Year. I hope we’ll see lots of each other this year.
 - あけまして おめでとう ございます ！|Happy New Year!
-= 今年[ことし] も 、 たくさん 電車[でんしゃ] を 見[み]ましょう 。|Let's watch lots of trains this year too.
+= 今年[ことし] も 、 たくさん 電車[でんしゃ] を 見[み]ましょう 。|Let’s watch lots of trains this year too.
 - お正月[しょうがつ] も 仕事[しごと] です か 。|Are you working over New Year?
 = はい 。 でも 、 おもち を 食[た]べました 。 とても 長[なが]かった です 。|Yes. But I had a rice cake. It was very stretchy.
 
 @ ponkotsu5-age | ponkotsu | N5
-> 問題[もんだい] です 。 私[わたし] は 何歳[なんさい] でしょう か 。|Here's a quiz. How old am I?
+> 問題[もんだい] です 。 私[わたし] は 何歳[なんさい] でしょう か 。|Here’s a quiz. How old am I?
 - 五歳[ごさい] です か 。|Are you five?
-= ピッ 。 うれしい です 。 でも 、 もっと 古[ふる]い です 。|Beep. That's kind of you. But I'm older than that.
+= ピッ 。 うれしい です 。 でも 、 もっと 古[ふる]い です 。|Beep. That’s kind of you. But I’m older than that.
 - 百歳[ひゃくさい] です か 。|Are you a hundred?
-= ピッ 。 私[わたし] も 分[わ]かりません 。 誕生日[たんじょうび] は 、 毎日[まいにち] です 。|Beep. I don't know either. Every day's my birthday.
+= ピッ 。 私[わたし] も 分[わ]かりません 。 誕生日[たんじょうび] は 、 毎日[まいにち] です 。|Beep. I don’t know either. Every day’s my birthday.
 
 @ ponkotsu5-left | ponkotsu | N5
 > 右[みぎ] は こちら です 。 … あ 、 左[ひだり] でした 。|This way is right. …Oh, that was left.
 - 私[わたし] も 時々[ときどき] 間違[まちが]えます 。|I get it wrong sometimes too.
-= 本当[ほんとう] です か 。 じゃあ 、 一緒[いっしょ] に 練習[れんしゅう] しましょう 。|Really? Then let's practise together.
+= 本当[ほんとう] です か 。 じゃあ 、 一緒[いっしょ] に 練習[れんしゅう] しましょう 。|Really? Then let’s practise together.
 - 出口[でぐち] は どちら です か 。|Which way is the exit?
 = 前[まえ] です 。 前[まえ] は 間違[まちが]えません 。|Straight ahead. I never get “ahead” wrong.
 
 @ ponkotsu5-morning | ponkotsu | N5 | time:morning
-> おはよう ございます 。 今日[きょう] の 天気[てんき] は … ピッ … カレー です 。|Good morning. Today's weather is… beep… curry.
-- カレー は 天気[てんき] じゃ ありません よ 。|Curry isn't weather.
+> おはよう ございます 。 今日[きょう] の 天気[てんき] は … ピッ … カレー です 。|Good morning. Today’s weather is… beep… curry.
+- カレー は 天気[てんき] じゃ ありません よ 。|Curry isn’t weather.
 = すみません 。 昼[ひる]ご飯[はん] でした 。 天気[てんき] は 、 外[そと] を 見[み]て ください 。|Sorry. That was lunch. For the weather, please look outside.
 - おいしい 天気[てんき] です ね 。|What tasty weather.
 = ピッ 、 ピッ 。 今[いま] の は 、 笑[わら]いました 。|Beep, beep. That was me laughing.
@@ -360,48 +360,111 @@
 @ mike5-number | mike | N5
 > この 駅[えき] に は 、 いす が いくつ ある でしょう か 。|How many seats do you think there are at this station?
 - 三[みっ]つ です か 。|Three?
-= ベンチ は 三[みっ]つ です 。 でも 、 私[わたし] の 場所[ばしょ] は もう 一[ひと]つ あります 。|There are three benches. But I've got one more spot of my own.
-- 分[わ]かりません 。|I don't know.
-= 赤[あか]い 座布団[ざぶとん] を 見[み]て ください 。 あれ が 、 一番[いちばん] いい いす です 。|Look at the red cushion. That's the best seat of all.
+= ベンチ は 三[みっ]つ です 。 でも 、 私[わたし] の 場所[ばしょ] は もう 一[ひと]つ あります 。|There are three benches. But I’ve got one more spot of my own.
+- 分[わ]かりません 。|I don’t know.
+= 赤[あか]い 座布団[ざぶとん] を 見[み]て ください 。 あれ が 、 一番[いちばん] いい いす です 。|Look at the red cushion. That’s the best seat of all.
 
 @ mike5-night | mike | N5 | time:evening,night
 > こんばんは 。 今日[きょう] は 楽[たの]しかった です か 。|Good evening. Did you have a nice day?
 - はい 、 楽[たの]しかった です 。|Yes, I did.
-= よかった です 。 明日[あした] も いい 日[ひ] に なります 。|I'm glad. Tomorrow will be a good day too.
+= よかった です 。 明日[あした] も いい 日[ひ] に なります 。|I’m glad. Tomorrow will be a good day too.
 - 普通[ふつう] の 日[ひ] でした 。|It was an ordinary day.
 = 普通[ふつう] の 日[ひ] 、 私[わたし] は 好[す]き です よ 。|I like ordinary days.
 
 @ maimai5-room | maimai | N5
 > 私[わたし] の 家[いえ] は 小[ちい]さい です 。 部屋[へや] は 一[ひと]つ です 。|My house is small. It has one room.
-- きれい な 家[いえ] です ね 。|It's a beautiful house.
+- きれい な 家[いえ] です ね 。|It’s a beautiful house.
 = ありがとう 。 昨日[きのう] 、 洗[あら]いました 。 雨[あめ] でした から 。|Thank you. I washed it yesterday. It was raining, you see.
 - 友[とも]だち は 来[き]ます か 。|Do friends come round?
-= 来[き]ません 。 入[はい]る こと が できません 。 外[そと] で お茶[ちゃ] を 飲[の]みます 。|No. They can't get in. We have tea outside.
+= 来[き]ません 。 入[はい]る こと が できません 。 外[そと] で お茶[ちゃ] を 飲[の]みます 。|No. They can’t get in. We have tea outside.
 
 @ kumada5-breakfast | kumada | N5
 > 朝[あさ]ご飯[はん] は もう 食[た]べました か 。|Have you had breakfast yet?
 - はい 、 食[た]べました 。|Yes, I have.
-= いい です ね 。 私[わたし] は 二回[にかい] 食[た]べました 。|Good. I've had it twice.
-- いいえ 、 食[た]べません でした 。|No, I didn't have any.
-= じゃあ 、 この みかん を どうぞ 。 甘[あま]い です よ 。|Then have this mandarin. It's nice and sweet.
+= いい です ね 。 私[わたし] は 二回[にかい] 食[た]べました 。|Good. I’ve had it twice.
+- いいえ 、 食[た]べません でした 。|No, I didn’t have any.
+= じゃあ 、 この みかん を どうぞ 。 甘[あま]い です よ 。|Then have this mandarin. It’s nice and sweet.
 
 @ haru5-bag | haru | N5
-> かばん が 重[おも]い です 。 でも 、 本[ほん] は 一冊[いっさつ] だけ です 。|My bag's heavy. But there's only one book in it.
-- 何[なに] が 入[はい]って います か 。|What's in it?
+> かばん が 重[おも]い です 。 でも 、 本[ほん] は 一冊[いっさつ] だけ です 。|My bag’s heavy. But there’s only one book in it.
+- 何[なに] が 入[はい]って います か 。|What’s in it?
 = お菓子[かし] と 、 傘[かさ] と 、 時計[とけい] が 二[ふた]つ 。|Snacks, an umbrella, and two clocks.
 - 辞書[じしょ] です か 。|Is it a dictionary?
-= はい 。 とても 大[おお]きい です 。 枕[まくら] に も なります 。|Yes. It's huge. It makes a good pillow too.
+= はい 。 とても 大[おお]きい です 。 枕[まくら] に も なります 。|Yes. It’s huge. It makes a good pillow too.
 
 @ mimi5-rabbit | mimi | N5
-> 今日[きょう] は 百回[ひゃっかい] 「 いらっしゃい 」 を 言[い]いました ！|I've said “welcome” a hundred times today!
+> 今日[きょう] は 百回[ひゃっかい] 「 いらっしゃい 」 を 言[い]いました ！|I’ve said “welcome” a hundred times today!
 - すごい ！ 疲[つか]れました か 。|Wow! Are you tired?
-= いいえ ！ 百一回[ひゃくいっかい] 目[め] です 。 いらっしゃい ！|No! Here's number a hundred and one. Welcome!
+= いいえ ！ 百一回[ひゃくいっかい] 目[め] です 。 いらっしゃい ！|No! Here’s number a hundred and one. Welcome!
 - 声[こえ] が きれい です ね 。|You have a lovely voice.
-= ありがとう ！ 朝[あさ] 、 歌[うた] を 歌[うた]います から 。|Thank you! It's because I sing in the morning.
+= ありがとう ！ 朝[あさ] 、 歌[うた] を 歌[うた]います から 。|Thank you! It’s because I sing in the morning.
 
 @ haruko5-tea | haruko | N5
-> お茶[ちゃ] を 持[も]って きました 。 一緒[いっしょ] に 飲[の]みません か 。|I've brought some tea. Won't you have some with me?
+> お茶[ちゃ] を 持[も]って きました 。 一緒[いっしょ] に 飲[の]みません か 。|I’ve brought some tea. Won’t you have some with me?
 - はい 、 いただきます 。|Yes, thank you.
-= どうぞ 。 熱[あつ]い です から 、 ゆっくり ね 。|Here you are. It's hot, so take your time.
-- 今[いま] は 大丈夫[だいじょうぶ] です 。|I'm all right for now.
-= じゃあ 、 また 今度[こんど] 。 お茶[ちゃ] は いつも あります よ 。|Another time, then. I've always got tea.
+= どうぞ 。 熱[あつ]い です から 、 ゆっくり ね 。|Here you are. It’s hot, so take your time.
+- 今[いま] は 大丈夫[だいじょうぶ] です 。|I’m all right for now.
+= じゃあ 、 また 今度[こんど] 。 お茶[ちゃ] は いつも あります よ 。|Another time, then. I’ve always got tea.
+
+@ nao5-egg | nao | N5
+> 卵[たまご] を 十個[じゅっこ] 買[か]いました 。 何[なに] を 作[つく]りましょう か 。|I bought ten eggs. What shall I make?
+- 卵焼[たまごや]き が いい です 。|A rolled omelette, please.
+= いい です ね 。 甘[あま]い 卵焼[たまごや]き に します 。|Good idea. I’ll make it a sweet one.
+- ケーキ が いい です 。|A cake, please.
+= ケーキ ！ じゃあ 、 佐藤[さとう]さん も 喜[よろこ]びます 。|A cake! Satō will be happy, too.
+
+@ sato5-umbrella | sato | N5
+> 傘[かさ] を 三本[さんぼん] 持[も]って います 。 全部[ぜんぶ] 会社[かいしゃ] に あります 。|I have three umbrellas. They’re all at the office.
+- 家[いえ] に は ありません か 。|Don’t you have one at home?
+= はい 。 雨[あめ] の 日[ひ] は 、 ナオ の 傘[かさ] で 歩[ある]きます 。|No. On rainy days, I walk under Nao’s.
+- 私[わたし] も 時々[ときどき] 忘[わす]れます 。|I forget mine sometimes, too.
+= よかった 。 私[わたし] だけ じゃ ありません ね 。|Good. It’s not just me, then.
+
+@ akari5-gloves | akari | N5
+> この 手袋[てぶくろ] は 白[しろ]い です 。 毎日[まいにち] 洗[あら]います 。|These gloves are white. I wash them every day.
+- とても きれい です ね 。|They’re very clean.
+= ありがとう 。 でも 、 昨日[きのう] は カレー を 食[た]べました …|Thank you. But yesterday, I had curry…
+- 大変[たいへん] です ね 。|That sounds like hard work.
+= 大丈夫[だいじょうぶ] です 。 洗濯[せんたく] は 好[す]き です 。|It’s all right. I like doing laundry.
+
+@ mimi5-sing | mimi | N5
+> 朝[あさ] 、 駅長[えきちょう]さん の 歌[うた] を 聞[き]きました 。|I heard the stationmaster singing this morning.
+- 上手[じょうず] でした か 。|Was it good?
+= はい ！ でも 、 歌[うた] は 「 魚[さかな] 、 魚[さかな] 、 魚[さかな] 」 だけ です 。|Yes! But the whole song is just “fish, fish, fish”.
+- どんな 歌[うた] です か 。|What kind of song is it?
+= 魚[さかな] の 歌[うた] です 。 とても 長[なが]い です よ 。|It’s a song about fish. It’s very long.
+
+@ sora5-drawing | sora | N5
+> 見[み]て ！ 駅[えき] の 絵[え] を かいた よ ！|Look! I drew a picture of the station!
+- 上手[じょうず] です ね 。 これ は 誰[だれ] です か 。|That’s good. Who’s this?
+= ポンコツ さん ！ 箱[はこ] だ から 、 簡単[かんたん] ！|Ponkotsu! They’re a box, so it’s easy!
+- 私[わたし] も います か 。|Am I in it, too?
+= いる よ ！ ここ 。 一番[いちばん] 大[おお]きい よ ！|Yes! Right here. You’re the biggest one!
+
+@ maimai5-wind | maimai | N5
+> 急行[きゅうこう] の 風[かぜ] は 、 とても 気持[きも]ち が いい です 。|The wind from the express feels wonderful.
+- 寒[さむ]く ない です か 。|Isn’t it cold?
+= 大丈夫[だいじょうぶ] です 。 寒[さむ]い 時[とき] は 、 家[いえ] に 入[はい]ります 。|I’m fine. When I’m cold, I go inside my house.
+- 好[す]き な 風[かぜ] です か 。|Is it your favourite wind?
+= はい 。 毎日[まいにち] 、 少[すこ]し 違[ちが]います よ 。|Yes. It’s a little different every day.
+
+@ maimai5-birthday | maimai | N5
+> 昨日[きのう] は 、 私[わたし] の 誕生日[たんじょうび] でした 。|Yesterday was my birthday.
+- おめでとう ございます ！|Happy birthday!
+= ありがとう 。 ケーキ は 、 明日[あした] 食[た]べます 。 まだ 店[みせ] に いません から 。|Thank you. I’ll have cake tomorrow. I’m not at the shop yet.
+- 何[なに] を しました か 。|What did you do?
+= 朝[あさ] から 夜[よる] まで 、 電車[でんしゃ] を 見[み]ました 。 最高[さいこう] でした 。|I watched trains from morning to night. It was the best.
+
+@ maimai5-snail | maimai | N5
+> 見[み]て ください 。 今日[きょう] は ここ まで 来[き]ました 。|Look. I got all the way here today.
+- すごい です ね ！|That’s amazing!
+= ありがとう 。 朝[あさ] は 、 あの 花[はな] の 前[まえ] に いました 。|Thank you. This morning, I was in front of that flower.
+- 明日[あした] は どこ です か 。|Where will you be tomorrow?
+= 明日[あした] は 休[やす]み です 。 たくさん 歩[ある]きました から 。|Tomorrow’s my day off. I’ve walked a lot.
+
+@ ponkotsu5-song | ponkotsu | N5
+> ピッ 、 ピッ 、 ピッ 。 今[いま] の は 、 新[あたら]しい 歌[うた] です 。|Beep, beep, beep. That was my new song.
+- いい 歌[うた] です ね 。|It’s a nice song.
+= ありがとうございます 。 二番[にばん] も あります 。 ピッ 。|Thank you. There’s a second verse, too. Beep.
+- 短[みじか]い です ね 。|It’s short.
+= はい 。 でも 、 百回[ひゃっかい] 歌[うた]います 。|It is. But I’ll sing it a hundred times.

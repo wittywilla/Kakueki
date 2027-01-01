@@ -10,6 +10,7 @@ import { KINDS } from './art.js';
 
 const KIND = { local: 'Local', semi: 'Semi-express', express: 'Express' }, PART = { morning: 'morning', day: 'afternoon', evening: 'evening', night: 'night' };
 const back = { home: 'home', diner: 'in the diner', office: 'in the station office' };
+const roomy = matchMedia('(min-width:1800px) and (min-aspect-ratio:3/1)');
 let lastCame = 0; // when somebody last came over, for as long as the app is open
 
 export function stationPage(page) {
@@ -25,13 +26,13 @@ export function stationPage(page) {
   function draw() {
     const here = scene.here(), m = scene.minute(), d = scene.day(), day = new Date();
     for (const id of WHO) { const r = rows.get(id) || (row(id), rows.get(id)), on = here.includes(id); if (on) { const s = doing(scene.now(id)); if (r.what.textContent !== s) r.what.textContent = s; if (!r.li.isConnected) people.append(r.li); gone.get(id).remove(); } else { if (r.li.isConnected && !r.b.matches(':focus')) r.li.remove(); const g = gone.get(id), s = scene.now(id), text = `${PEOPLE[id].en} is ${s.off === 'train' ? 'away on the train' : back[s.off]}${s.to < 1680 ? `, back ${s.to - m < 12 ? 'very soon' : 'around ' + timeText(Math.round(s.to / 30) * 30)}` : ' until tomorrow'}`; if (g.textContent !== text) g.textContent = text; if (!g.isConnected) away.append(g); } }
-    awayBox.hidden = !away.children.length; const part = partOf(m); when.textContent = `${day.toLocaleDateString('en-GB', { weekday: 'long' })} ${part === 'day' && day.getHours() < 12 ? 'morning' : PART[part]}, ${day.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}`;
+    awayBox.hidden = !away.children.length; if (roomy.matches) awayBox.open = true; const part = partOf(m); when.textContent = `${day.toLocaleDateString('en-GB', { weekday: 'long' })} ${part === 'day' && day.getHours() < 12 ? 'morning' : PART[part]}, ${day.toLocaleTimeString('en-GB', { hour: '2-digit', minute: '2-digit' })}`;
     const next = nextTrains(d, m, 2); fill(trains, next.length ? ['Next trains: ', next.map((T, i) => [i > 0 && ', then ', `${KIND[T.kind]} for ${DEST[T.dir][1]}, ${T.arr <= m ? 'here now' : timeText(T.arr)}`])] : 'The last train has gone. The first one is a little after five.');
     const T = scene.now('maimai'); if (T.onto !== undefined) moment('st-maimai');
   }
 
   // ---- talking ----
-  const list = h('div.st-people', h('h2', 'Who\'s here'), people, awayBox);
+  const list = h('div.st-people', h('h2', 'Who’s here'), people, awayBox);
   function start(id, came = false) {
     if (talking === id) return; if (!talksHere().length) return void fill(visitor, h('p', 'Nobody has anything to say yet. Connect once to get the newest course.')); if (talking) stop(false); calling(null); const seg = scene.hold(id); if (!seg) return; talking = id;
     const ok = talk(desk, { id, now: { ...nowFor(id), seg, do: seg.do }, came, react: scene.react, done: () => stop() }); if (!ok) { stop(); return; } list.hidden = strip.hidden = true; page.classList.add('talking'); requestAnimationFrame(() => scene.see(id)); if (desk.getBoundingClientRect().top > innerHeight * .8) desk.scrollIntoView({ block: 'nearest' });
@@ -53,4 +54,4 @@ export function stationPage(page) {
   const leave = () => { alive = false; scene.stop(); timers.forEach(clearTimeout); clearInterval(clockTick); document.body.classList.remove('at-station'); removeEventListener('hashchange', leave); }; setTimeout(() => addEventListener('hashchange', leave));
 }
 // The way in from the map.
-export const stationLink = () => h('a.tile.st-link', { href: '#/station-life' }, faceOf('mimi'), h('span', h('strong', 'My Station'), h('span', 'See what everyone\'s up to, and stop for a chat')));
+export const stationLink = () => h('a.tile.st-link', { href: '#/station-life' }, faceOf('mimi'), h('span', h('strong', 'My Station'), h('span', 'See what everyone’s up to, and stop for a chat')));

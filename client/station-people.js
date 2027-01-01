@@ -4,12 +4,12 @@ import { animal, staffArt, icon, thing } from './art.js';
 
 // voice is a letter from CAST in cast.js. about is one line for the list, never a spoiler.
 export const PEOPLE = {
-  mike: { ja: 'ミケ', en: 'Mike', voice: 'n', about: 'The stationmaster. Sleeps in the sun when nobody\'s looking' },
+  mike: { ja: 'ミケ', en: 'Mike', voice: 'n', about: 'The stationmaster. Sleeps in the sun when nobody’s looking' },
   penda: { ja: 'ペン田[だ] 係長[かかりちょう]', en: 'Section Chief Penda', short: 'Penda', voice: 'C', about: 'Works in the station office, powered by coffee' },
   ponkotsu: { ja: 'ポンコツ3号[ごう]', en: 'Ponkotsu No. 3', short: 'Ponkotsu', voice: 'P', about: 'A home-made ticket robot. Nearly always beeps correctly' },
   maimai: { ja: 'マイマイ', en: 'Maimai', voice: 'G', about: 'A snail who adores express trains' },
   mimi: { ja: 'ミミ', en: 'Mimi', voice: 'T', about: 'Opens the kiosk, and hears everything' },
-  kumada: { ja: 'クマダ', en: 'Kumada', voice: 'U', about: 'Knits, eats, and keeps the kiosk in the evening' },
+  kumada: { ja: 'くまだ', en: 'Kumada', voice: 'U', about: 'Knits, eats, and keeps the kiosk in the evening' },
   akari: { ja: 'アカリ', en: 'Akari', voice: 'G', about: 'Drives the train that stops everywhere' },
   sato: { ja: '佐藤[さとう]', en: 'Satō', voice: 'B', about: 'Catches the same train every morning. Lives with Nao' },
   nao: { ja: 'ナオ', en: 'Nao', voice: 'U', about: 'Cooks at the diner. Lives with Satō' },
@@ -63,6 +63,6 @@ export function doing(s) {
     case 'wait': return 'waiting for the train'; case 'watch': return 'watching the trains'; case 'sit': return `sitting ${at(s)}`; case 'nap': return `having a nap ${at(s)}`; case 'sleep': return 'fast asleep outside the station'; case 'sunbathe': return 'napping in the sun'; case 'charge': return 'charging up by the ticket gates';
     case 'read': return `reading ${at(s)}`; case 'phone': return `looking at a phone ${at(s)}`; case 'music': return `listening to music ${at(s)}`; case 'order': return 'choosing something at the kiosk'; case 'vend': return 'choosing a drink from the machine'; case 'board': return 'reading the departure board'; case 'greet': return 'saying hello to everyone by the gates';
     case 'tickets': return 'checking tickets at the gates'; case 'point': return 'checking the track is clear'; case 'sweep': return `sweeping up ${at(s)}`; case 'tree': return 'looking up at the tree'; case 'play': return 'playing outside'; case 'garden': return 'watering the flowers'; case 'front': return 'getting some air outside the diner'; case 'towntalk': return 'watching the street go by'; case 'knit': return `knitting ${at(s)}`; case 'stretch': return 'having a good stretch';
-    case 'serve': return 'serving at the kiosk'; case 'tidy': return 'tidying the kiosk shelves'; case 'cook': return 'warming up snacks at the kiosk'; default: return `standing ${at(s)}`;
+    case 'join': return s.en; case 'serve': return 'serving at the kiosk'; case 'tidy': return 'tidying the kiosk shelves'; case 'cook': return 'warming up snacks at the kiosk'; default: return `standing ${at(s)}`;
   }
 }

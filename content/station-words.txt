@@ -1,10 +1,10 @@
-// What words at My Station mean when the course doesn't teach them. word | meaning
+// What words at My Station mean when the course doesn’t teach them. word | meaning
 いつでも|any time
 係長|section chief
 ペン田|Penda, a name
 ペン田さん|Penda, a name
 ピッ|beep
-ポンコツ|Ponkotsu, a name. ポンコツ is an old machine that's falling apart
+ポンコツ|Ponkotsu, a name. ポンコツ is an old machine that’s falling apart
 ポンコツさん|Ponkotsu, a name
 3号|No. 3
 マイマイ|Maimai, a name. It also means snail
@@ -13,8 +13,8 @@
 ミミ|Mimi, a name. It sounds like 耳, ear
 ミミさん|Mimi, a name
 もの|thing
-クマダ|Kumada, a name. クマ is a bear
-クマダさん|Kumada, a name
+くまだ|Kumada, a name. クマ is a bear
+くまださん|Kumada, a name
 すてき|lovely
 けど|but, though
 え|huh? oh?
@@ -37,7 +37,7 @@
 お客さま|passenger, customer (very polite)
 最新型|the latest model
 昭和|the Shōwa era (1926 to 1989)
-よね|…, isn't it?
+よね|…, isn’t it?
 うれしくて|being so happy (うれしい)
 手短|brief
 お話し|a talk (polite)
@@ -49,13 +49,13 @@
 くらい|about, to the point that
 内緒話|a secret, whispered talk
 三駅|three stations
-なら|if it's, in the case of
+なら|if it’s, in the case of
 編み物|knitting
 ところ|a point, a place, being about to
 した|did, had (する)
 かい|worth doing
 つり革|hanging strap on a train
-身内|family, one's own people
+身内|family, one’s own people
 びいき|favouring, being biased towards
 きます|come (来る)
 いいます|be called, say (言う)
@@ -63,7 +63,7 @@
 仲良し|good friends
 ぜいたく|luxury
 ねえねえ|hey, hey
-みよう|let's try (みる)
+みよう|let’s try (みる)
 ワニ|crocodile
 ミケ駅長|Stationmaster Mike
 もん|because, you know (childlike)
@@ -78,11 +78,11 @@
 しれません|might (かもしれない)
 付き合い方|a way of getting along
 おけば|if you leave it that way
-思いきや|you'd think so, but no
+思いきや|you’d think so, but no
 織り込み済み|already taken into account
 適応力|ability to adapt
-いけません|mustn't
-恐れ入りました|I stand corrected, I'm impressed
+いけません|mustn’t
+恐れ入りました|I stand corrected, I’m impressed
 代えがたい|irreplaceable
 終えた|finished (終える)
 安堵|relief
@@ -104,7 +104,7 @@
 さ|-ness (makes an adjective a noun)
 引け目|feeling inferior
 誇って|being proud of (誇る)
-当たるまい|surely won't be struck
+当たるまい|surely won’t be struck
 安定感|a feeling of steadiness
 定年後|after retirement
 悠々自適|living free from worry
@@ -160,11 +160,11 @@
 向く|to face
 もとより|from the start
 備わって|being equipped with (備わる)
-おりません|isn't, don't have (humble)
+おりません|isn’t, don’t have (humble)
 なめて|licking (なめる)
 みた|tried (みる)
 鉄|iron
-急がば|if you're in a hurry (old form)
+急がば|if you’re in a hurry (old form)
 道連れ|travelling companion
 噛みしめさせて|let me savour
 渦|spiral
@@ -182,7 +182,7 @@
 観察日記|nature diary
 きょう|today
 うごいて|moving (動く)
-いない|isn't
+いない|isn’t
 全力疾走|flat-out sprint
 さなか|in the middle of
 はっぱ|leaf
@@ -204,7 +204,7 @@
 聞き下手|a bad listener
 だったら|if it were
 看板倒れ|all sign and no substance
-相づち|little words that show you're listening
+相づち|little words that show you’re listening
 る|is …ing (short for いる)
 ありがと|thanks
 長話|a long chat
@@ -219,13 +219,13 @@
 付け根|base, where it joins
 むずむず|tingling
 気象台|weather station
-的中率|how often you're right
+的中率|how often you’re right
 七割|seventy per cent
 寝癖|bed hair, a shape from sleeping
 アンテナ|antenna
 張り合って|competing (張り合う)
 限って|of all times, only when
-腹八分目|stopping when you're eighty per cent full
+腹八分目|stopping when you’re eighty per cent full
 八分目|eighty per cent
 いまだ|still, even now
 額縁|picture frame
@@ -249,15 +249,15 @@
 蒸し器|steamer
 もがな|言わずもがな: it goes without saying
 肉まん|steamed pork bun
-し|and what's more
+し|and what’s more
 ほしければ|if you want (ほしい)
 なんて|such a thing as
-聞き捨て|聞き捨てならない: I can't let that pass
+聞き捨て|聞き捨てならない: I can’t let that pass
 刺激的|exciting
 切り替えた|switched (切り替える)
 乗り心地|how comfortable a ride is
 断然|by far
-運転席|driver's seat
+運転席|driver’s seat
 夜明け|dawn
 格別|something special
 数分|a few minutes
@@ -312,7 +312,7 @@
 寸分|the tiniest bit
 違わず|without differing
 ネジ|screw
-年相応|right for one's age
+年相応|right for one’s age
 緩む|to come loose
 髪型|hairstyle
 付す|不問に付す: to let something pass without comment
@@ -347,7 +347,7 @@
 良い|good
 言いよう|way of putting it
 一途|single-minded
-名乗ろう|I'll call myself (名乗る)
+名乗ろう|I’ll call myself (名乗る)
 みる|to try, to see
 もぐもぐ|nom nom, munching
 えー|what?
@@ -374,12 +374,12 @@
 気に入って|liking (気に入る)
 新年|New Year
 お慶び|congratulations (formal, written)
-年賀状|New Year's card
+年賀状|New Year’s card
 文面|wording of a letter
-抜けません|won't come out (抜ける)
+抜けません|won’t come out (抜ける)
 計|plan
-元旦|the morning of New Year's Day
-元日|New Year's Day
+元旦|the morning of New Year’s Day
+元日|New Year’s Day
 徹底的|thorough
 おきました|did ahead of time (おく)
 布石|a move that prepares for later
@@ -448,7 +448,7 @@
 初|first ever
 多すぎない|not too much
 噂話|gossip
-言っちゃ|言っちゃいけない: mustn't say
+言っちゃ|言っちゃいけない: mustn’t say
 自慢|pride, boasting
 へへ|hee hee
 金庫|safe, strongbox
@@ -484,16 +484,16 @@
 きました|came (来る)
 在宅勤務|working from home
 なれる|can become (なる)
-かからない|doesn't cost, doesn't take (かかる)
+かからない|doesn’t cost, doesn’t take (かかる)
 記念日|anniversary
-いきましょう|let's go
+いきましょう|let’s go
 名案|great idea
 閉店間際|just before closing
 だらだら|lazing around
 隠し味|secret ingredient
 余り物|leftovers
 着地|landing
-飲み残し|what's left in the cup
+飲み残し|what’s left in the cup
 念|念のため: just to be sure
 長居|staying too long
 推理小説|mystery novel
@@ -528,7 +528,7 @@
 初日の出|first sunrise of the year
 見届ける|to see through to the end
 何より|more than anything
-お年玉|New Year's gift of money for children
+お年玉|New Year’s gift of money for children
 同感|I agree
 三十本|thirty (long things)
 四十本|forty (long things)
@@ -554,7 +554,7 @@
 パチン|click
 葉っぱ|leaf
 殻|shell
-間に合わなかったら|if you're not in time
+間に合わなかったら|if you’re not in time
 一番前|the very front
 特等席|the best seat
 水たまり|puddle
@@ -572,14 +572,14 @@
 おいて|do it ahead of time (おく)
 おっ|ooh
 冒険|adventure
-納豆クリームパン|fermented soybean and cream bun, one of Mimi's inventions
+納豆クリームパン|fermented soybean and cream bun, one of Mimi’s inventions
 跳ねちゃった|jumped without meaning to (跳ねる)
 五枚|five (flat things)
 カバー|cover
 お好き|liked (polite)
 激辛カレー|extremely hot curry
 放って|leaving alone (放る)
-おけない|can't leave
+おけない|can’t leave
 車内アナウンス|announcement on the train
 お昼前|just before lunch
 お気に入り|favourite
@@ -604,15 +604,15 @@
 抜こう|going to pull out (抜く)
 おとなりさん|the neighbour
 大冒険|great adventure
-懐|inside one's coat
+懐|inside one’s coat
 カイロ|hand warmer
 装備|equipment
-んじゃ|isn't it that
+んじゃ|isn’t it that
 途中駅|a station along the way
 なんか|somehow, something
 スタンプ|sticker in a chat
 テスト前|before a test
-眠っちゃ|眠っちゃだめ: mustn't fall asleep
+眠っちゃ|眠っちゃだめ: mustn’t fall asleep
 ハンドル|steering wheel
 ぐにゃっ|with a wiggle
 抜けた|came out (抜ける)
@@ -659,7 +659,7 @@
 振り返します|wave back (振り返す)
 左側|left side
 トンネル|tunnel
-降りたくなかった|didn't want to get off (降りる)
+降りたくなかった|didn’t want to get off (降りる)
 五杯|five glasses
 におい|smell
 シチュー|stew
@@ -687,17 +687,17 @@
 各駅|every station, the local train
 かさ|umbrella
 えらい|good for you
-すきました|おなかがすきました: I'm hungry
+すきました|おなかがすきました: I’m hungry
 たまご|egg
 三センチ|three centimetres
 こもれび|Komorebi, a stop in the hills. It means sunlight through leaves
 お水|water
 がんばって|good luck, do your best
 カモメ|seagull
-がんばりましょう|let's do our best
+がんばりましょう|let’s do our best
 ジャンプ|jump
 えへへ|hee hee
-だと|if it's so, that it is
+だと|if it’s so, that it is
 おもち|rice cake
 いくつ|how many
 百歳|a hundred years old
@@ -705,3 +705,7 @@
 百一回|a hundred and one times
 五歳|five years old
 枕|pillow
+十個|ten (small things)
+卵焼き|rolled omelette
+かいた|drew, from かく
+二番|second verse

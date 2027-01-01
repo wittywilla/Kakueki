@@ -5,34 +5,34 @@
 - 見[み]つかりました か 。|Did you find it?
 = はい 。 隣[となり] の 駅[えき] で 、 鳥[とり] が 寝[ね]て いました 。|Yes. At the next station, with a bird asleep in it.
 - 大変[たいへん] でした ね 。|That must have been awful.
-= ええ 。 帽子[ぼうし] が ない と 、 ただ の 猫[ねこ] だ と 思[おも]われます 。|It was. Without the hat, people think I'm just a cat.
+= ええ 。 帽子[ぼうし] が ない と 、 ただ の 猫[ねこ] だ と 思[おも]われます 。|It was. Without the hat, people think I’m just a cat.
 
 @ mike4-lost | mike | N4 | do:sweep,stroll,walk
 > 掃除[そうじ] を して いたら 、 手袋[てぶくろ] が 片方[かたほう] だけ 落[お]ちて いました 。|I was sweeping, and I found a glove. Just the one.
 - 誰[だれ] の でしょう ね 。|I wonder whose it is.
-= 小[ちい]さい ので 、 ソラさん の か も しれません 。 預[あず]かって おきます 。|It's small, so it might be Sora's. I'll look after it.
+= 小[ちい]さい ので 、 ソラさん の か も しれません 。 預[あず]かって おきます 。|It’s small, so it might be Sora’s. I’ll look after it.
 - 持[も]ち主[ぬし] が 見[み]つかる と いい です ね 。|I hope you find the owner.
-= はい 。 もう 片方[かたほう] も 、 きっと 寂[さび]しい と 思[おも]います 。|Me too. I'm sure the other one is lonely.
+= はい 。 もう 片方[かたほう] も 、 きっと 寂[さび]しい と 思[おも]います 。|Me too. I’m sure the other one is lonely.
 
 @ mike4-point | mike | N4 | do:point,greet,watch
-> 右[みぎ] よし 、 左[ひだり] よし ！ 声[こえ] を 出[だ]す と 、 忘[わす]れません 。|Right, clear! Left, clear! If I say it out loud, I don't forget.
+> 右[みぎ] よし 、 左[ひだり] よし ！ 声[こえ] を 出[だ]す と 、 忘[わす]れません 。|Right, clear! Left, clear! If I say it out loud, I don’t forget.
 - やって みて も いい です か 。|May I try?
-= どうぞ ！ 家[いえ] を 出[で]る 時[とき] に も 便利[べんり] です よ 。 鍵[かぎ] よし ！|Go ahead! It's handy when you leave home too. Keys, check!
-- かっこいい です ね 。|That's cool.
+= どうぞ ！ 家[いえ] を 出[で]る 時[とき] に も 便利[べんり] です よ 。 鍵[かぎ] よし ！|Go ahead! It’s handy when you leave home too. Keys, check!
+- かっこいい です ね 。|That’s cool.
 = ありがとう ございます 。 しっぽ も 一緒[いっしょ] に 動[うご]いて しまいます けど 。|Thank you. My tail joins in, though.
 
 @ mike4-nap | mike | N4
 > 昼寝[ひるね] を する なら 、 どこ が いい と 思[おも]います か 。|If you were going to take a nap, where would you take it?
 - 電車[でんしゃ] の 中[なか] です 。|On a train.
-= いい です ね 。 でも 、 終点[しゅうてん] まで 行[い]って しまいます よ 。|Nice. But you'll end up at the last stop.
+= いい です ね 。 でも 、 終点[しゅうてん] まで 行[い]って しまいます よ 。|Nice. But you’ll end up at the last stop.
 - 窓[まど] の 近[ちか]く が いい です 。|By a window.
-= 分[わ]かって います ね 。 午後[ごご] 二時[にじ] の 窓[まど] が 一番[いちばん] です 。|You know what you're talking about. A window at two in the afternoon is the best.
+= 分[わ]かって います ね 。 午後[ごご] 二時[にじ] の 窓[まど] が 一番[いちばん] です 。|You know what you’re talking about. A window at two in the afternoon is the best.
 
 @ penda4-typing | penda | N4
 > 書類[しょるい] を 作[つく]って いたら 、 全部[ぜんぶ] 消[き]えて しまいました 。|I was writing a document, and it all disappeared.
 - もう 一度[いちど] 作[つく]る んです か 。|Do you have to write it again?
 = はい 。 でも 、 二回[にかい] 目[め] の 方[ほう] が 短[みじか]く なりました 。 いい こと です 。|Yes. But it came out shorter the second time, which is a good thing.
-- それ は 悲[かな]しい です ね 。|That's sad.
+- それ は 悲[かな]しい です ね 。|That’s sad.
 = そう 言[い]って くれて 、 ありがとう 。 少[すこ]し 楽[らく] に なりました 。|Thank you for saying so. I feel a little better.
 
 @ penda4-fly | penda | N4
@@ -44,273 +44,273 @@
 
 @ penda4-home | penda | N4 | time:evening,night
 > 今日[きょう] は 早[はや]く 帰[かえ]ろう と 思[おも]って いた んです が 、 もう こんな 時間[じかん] です 。|I meant to go home early today, but look at the time.
-- お疲[つか]れさま でした 。 ゆっくり 休[やす]んで ください 。|You've worked hard. Have a good rest.
-= ありがとう ございます 。 お風呂[ふろ] に 氷[こおり] を 入[い]れる つもり です 。|Thank you. I'm planning to put ice in my bath.
+- お疲[つか]れさま でした 。 ゆっくり 休[やす]んで ください 。|You’ve worked hard. Have a good rest.
+= ありがとう ございます 。 お風呂[ふろ] に 氷[こおり] を 入[い]れる つもり です 。|Thank you. I’m planning to put ice in my bath.
 - 明日[あした] は 早[はや]く 帰[かえ]れる と いい です ね 。|I hope you can go home early tomorrow.
-= そう です ね 。 明日[あした] の 私[わたし] に 頼[たの]んで みます 。|So do I. I'll ask tomorrow's me.
+= そう です ね 。 明日[あした] の 私[わたし] に 頼[たの]んで みます 。|So do I. I’ll ask tomorrow’s me.
 
 @ penda4-pen | penda | N4 | do:read,sit,stand,drink
-> この ペン は 、 父[ちち] に もらいました 。 二十年[にじゅうねん] 使[つか]って います 。|My father gave me this pen. I've used it for twenty years.
+> この ペン は 、 父[ちち] に もらいました 。 二十年[にじゅうねん] 使[つか]って います 。|My father gave me this pen. I’ve used it for twenty years.
 - 大切[たいせつ] な ペン です ね 。|It must be precious to you.
 = はい 。 これ で 書[か]く と 、 いやな 書類[しょるい] も 少[すこ]し いい 字[じ] に なります 。|It is. Even a dull document looks a little better written with it.
 - まだ 書[か]けます か 。|Does it still write?
 = 書[か]けます 。 寒[さむ]い 日[ひ] は 、 手[て] で 温[あたた]めて から 使[つか]います 。|It does. On cold days, I warm it up in my hands first.
 
 @ ponkotsu4-manual | ponkotsu | N4
-> ピッ 。 私[わたし] の 説明書[せつめいしょ] が なくなって しまいました 。|Beep. I've lost my instruction manual.
+> ピッ 。 私[わたし] の 説明書[せつめいしょ] が なくなって しまいました 。|Beep. I’ve lost my instruction manual.
 - 探[さが]す の を 手伝[てつだ]いましょう か 。|Shall I help you look for it?
 = ありがとう ございます 。 探[さが]し方[かた] は 、 説明書[せつめいしょ] に 書[か]いて あります 。|Thank you. How to look for it is explained in the manual.
 - なくて も 大丈夫[だいじょうぶ] そう です よ 。|You seem fine without it.
-= 本当[ほんとう] です ね ！ もう 三十年[さんじゅうねん] 、 読[よ]んで いません 。|You're right! I haven't read it for thirty years.
+= 本当[ほんとう] です ね ！ もう 三十年[さんじゅうねん] 、 読[よ]んで いません 。|You’re right! I haven’t read it for thirty years.
 
 @ ponkotsu4-joke | ponkotsu | N4
-> 新[あたら]しい 冗談[じょうだん] を 覚[おぼ]えました 。 聞[き]いて くれます か 。|I've learnt a new joke. Will you listen to it?
-- はい 、 聞[き]かせて ください 。|Yes, let's hear it.
+> 新[あたら]しい 冗談[じょうだん] を 覚[おぼ]えました 。 聞[き]いて くれます か 。|I’ve learnt a new joke. Will you listen to it?
+- はい 、 聞[き]かせて ください 。|Yes, let’s hear it.
 = 切符[きっぷ] が 一枚[いちまい] 、 切符[きっぷ] が 二枚[にまい] … 終[お]わり です 。 どう でした か 。|One ticket, two tickets… The end. How was it?
 - 短[みじか]い の を お願[ねが]いします 。|A short one, please.
 = ピッ 。|Beep.
 
 @ ponkotsu4-rain | ponkotsu | N4
-> 雨[あめ] が 降[ふ]りそう です 。 アンテナ が かゆい です から 。|I think it's going to rain. My antenna's itching.
-- 便利[べんり] です ね 。|That's useful.
+> 雨[あめ] が 降[ふ]りそう です 。 アンテナ が かゆい です から 。|I think it’s going to rain. My antenna’s itching.
+- 便利[べんり] です ね 。|That’s useful.
 = はい 。 でも 、 昨日[きのう] は 晴[は]れて いた のに 、 かゆかった です 。|Yes. But it was itching yesterday too, and that was a sunny day.
 - 傘[かさ] を 持[も]って きました 。|I brought an umbrella.
-= 準備[じゅんび] が いい です ね 。 百点[ひゃくてん] です 。|You're well prepared. I give you a hundred points.
+= 準備[じゅんび] が いい です ね 。 百点[ひゃくてん] です 。|You’re well prepared. I give you a hundred points.
 
 @ ponkotsu4-board | ponkotsu | N4 | do:tickets,board,greet,stand
-> お客[きゃく]さま 、 三番線[さんばんせん] へ どうぞ 。 … あ 、 この 駅[えき] に 三番線[さんばんせん] は ありません 。|This way to platform three, please. …Oh, this station doesn't have a platform three.
-- 行[い]って みたかった です 。|I'd have liked to see it.
-= いつか 作[つく]りましょう 。 私[わたし] が 線[せん] を 引[ひ]きます 。|Let's build one some day. I'll draw the line.
-- 一番線[いちばんせん] は どこ です か 。|Where's platform one?
+> お客[きゃく]さま 、 三番線[さんばんせん] へ どうぞ 。 … あ 、 この 駅[えき] に 三番線[さんばんせん] は ありません 。|This way to platform three, please. …Oh, this station doesn’t have a platform three.
+- 行[い]って みたかった です 。|I’d have liked to see it.
+= いつか 作[つく]りましょう 。 私[わたし] が 線[せん] を 引[ひ]きます 。|Let’s build one some day. I’ll draw the line.
+- 一番線[いちばんせん] は どこ です か 。|Where’s platform one?
 = ここ です 。 一番[いちばん] いい 駅[えき] の 、 一番線[いちばんせん] です 。|Right here. Platform one of the number one station.
 
 @ maimai4-house | maimai | N4
 > 家[いえ] を 持[も]って 旅行[りょこう] する の は … とても 便利[べんり] です 。|Travelling with your house… is very handy.
-- 重[おも]く ありません か 。|Isn't it heavy?
+- 重[おも]く ありません か 。|Isn’t it heavy?
 = 重[おも]い です 。 だから 、 家具[かぐ] は いす 一[ひと]つ だけ に しました 。|It is. So I only have one piece of furniture, a chair.
-- ホテル が いらない んです ね 。|So you don't need a hotel.
-= はい 。 でも 、 朝[あさ]ご飯[はん] は 付[つ]いて いません 。|No. But breakfast isn't included.
+- ホテル が いらない んです ね 。|So you don’t need a hotel.
+= はい 。 でも 、 朝[あさ]ご飯[はん] は 付[つ]いて いません 。|No. But breakfast isn’t included.
 
 @ maimai4-missed | maimai | N4
-> 昨日[きのう] 、 急行[きゅうこう] に 乗[の]れません でした 。 あと 三十[さんじゅっ]センチ でした 。|I didn't catch the express yesterday. I was thirty centimetres away.
+> 昨日[きのう] 、 急行[きゅうこう] に 乗[の]れません でした 。 あと 三十[さんじゅっ]センチ でした 。|I didn’t catch the express yesterday. I was thirty centimetres away.
 - 残念[ざんねん] でした ね 。|What a shame.
 = いいえ 。 近[ちか]く で 見[み]られて 、 うれしかった です 。|Not at all. I was happy to see it so close up.
-- 次[つぎ] は 、 きっと 乗[の]れます よ 。|I'm sure you'll catch the next one.
-= はい 。 もう 並[なら]んで います 。 明日[あした] の 急行[きゅうこう] に 。|Yes. I'm already in the queue. For tomorrow's.
+- 次[つぎ] は 、 きっと 乗[の]れます よ 。|I’m sure you’ll catch the next one.
+= はい 。 もう 並[なら]んで います 。 明日[あした] の 急行[きゅうこう] に 。|Yes. I’m already in the queue. For tomorrow’s.
 
 @ maimai4-cabbage | maimai | N4 | do:eat,sit,order
 > 白菜[はくさい] は 、 半分[はんぶん] は 食[た]べて 、 半分[はんぶん] は 布団[ふとん] に します 。|With a cabbage leaf, I eat half, and use half as a blanket.
-- いい 考[かんが]え です ね 。|That's a good idea.
-= でも 、 夜[よる] に おなか が すく と 、 朝[あさ] は 寒[さむ]い です 。|But if I get hungry in the night, I'm cold in the morning.
+- いい 考[かんが]え です ね 。|That’s a good idea.
+= でも 、 夜[よる] に おなか が すく と 、 朝[あさ] は 寒[さむ]い です 。|But if I get hungry in the night, I’m cold in the morning.
 - おいしそう です 。|It looks tasty.
-= 一口[ひとくち] どうぞ 。 私[わたし] は 一時間[いちじかん] ぐらい かかります から 。|Have a bite. It'll take me about an hour.
+= 一口[ひとくち] どうぞ 。 私[わたし] は 一時間[いちじかん] ぐらい かかります から 。|Have a bite. It’ll take me about an hour.
 
 @ maimai4-express | maimai | N4 | knows:express
 > あなた も 急行[きゅうこう] が 好[す]き だ と 聞[き]きました 。 どこ が 好[す]き です か 。|I heard you like the express too. What do you like about it?
-- 赤[あか]い ところ です 。|That it's red.
-= 分[わ]かります 。 夕[ゆう]日[ひ] が 走[はし]って いる みたい です 。|I know what you mean. It's like a sunset going past.
-- 速[はや]い ところ です 。|That it's fast.
+- 赤[あか]い ところ です 。|That it’s red.
+= 分[わ]かります 。 夕[ゆう]日[ひ] が 走[はし]って いる みたい です 。|I know what you mean. It’s like a sunset going past.
+- 速[はや]い ところ です 。|That it’s fast.
 = 私[わたし] も です 。 風[かぜ] で 、 少[すこ]し 動[うご]いて しまいます 。|Me too. The wind moves me along a little.
 
 @ mimi4-secret | mimi | N4
-> ねえ 、 知[し]って います か 。 クマダさん は 、 誰[だれ]か の 誕生日[たんじょうび] に 帽子[ぼうし] を 編[あ]んで いる そう です よ 。|Hey, have you heard? Kumada's knitting a hat for someone's birthday, apparently.
+> ねえ 、 知[し]って います か 。 くまださん は 、 誰[だれ]か の 誕生日[たんじょうび] に 帽子[ぼうし] を 編[あ]んで いる そう です よ 。|Hey, have you heard? Kumada’s knitting a hat for someone’s birthday, apparently.
 - 誰[だれ] の 誕生日[たんじょうび] です か 。|Whose birthday?
-= それ は 秘密[ひみつ] です 。 … 私[わたし] の か も しれません 。|That's a secret. …It might be mine.
-- 秘密[ひみつ] じゃ ない んです か 。|Isn't that a secret?
-= あ ！ 今[いま] の は 聞[き]かなかった こと に して ください 。|Oh! Please pretend you didn't hear that.
+= それ は 秘密[ひみつ] です 。 … 私[わたし] の か も しれません 。|That’s a secret. …It might be mine.
+- 秘密[ひみつ] じゃ ない んです か 。|Isn’t that a secret?
+= あ ！ 今[いま] の は 聞[き]かなかった こと に して ください 。|Oh! Please pretend you didn’t hear that.
 
 @ mimi4-new | mimi | N4 | do:serve,tidy,cook
-> 新[あたら]しい おにぎり を 作[つく]った んです 。 食[た]べて みません か 。|I've made a new rice ball. Would you like to try it?
-- 何[なに] が 入[はい]って います か 。|What's in it?
-= 梅[うめ]干[ぼ]し と チーズ です 。 変[へん] です が 、 おいしい んです 。|Pickled plum and cheese. It's odd, but it's good.
+> 新[あたら]しい おにぎり を 作[つく]った んです 。 食[た]べて みません か 。|I’ve made a new rice ball. Would you like to try it?
+- 何[なに] が 入[はい]って います か 。|What’s in it?
+= 梅[うめ]干[ぼ]し と チーズ です 。 変[へん] です が 、 おいしい んです 。|Pickled plum and cheese. It’s odd, but it’s good.
 - はい 、 いただきます 。|Yes, thank you.
 = やった ！ 感想[かんそう] は 正直[しょうじき] に 言[い]って ください ね 。|Yay! Tell me honestly what you think.
 
 @ mimi4-quiet | mimi | N4 | time:day
-> 昼[ひる] すぎ は 静[しず]か です ね 。 掃除[そうじ] の 音[おと] まで 聞[き]こえます 。|It's so quiet after lunch. I can even hear the sweeping.
+> 昼[ひる] すぎ は 静[しず]か です ね 。 掃除[そうじ] の 音[おと] まで 聞[き]こえます 。|It’s so quiet after lunch. I can even hear the sweeping.
 - 静[しず]か な 時間[じかん] は 好[す]き です か 。|Do you like quiet times?
 = 五分[ごふん] だけ なら 好[す]き です 。 そのあと は 、 話[はな]したく なります 。|For five minutes, yes. Then I want to talk.
-- お客[きゃく]さん が 少[すく]ない です ね 。|There aren't many customers.
+- お客[きゃく]さん が 少[すく]ない です ね 。|There aren’t many customers.
 = 今[いま] なら 、 一番[いちばん] いい メロンパン を 選[えら]べます よ 。|So you can have your pick of the melon bread.
 
 @ mimi4-sweet | mimi | N4 | knows:sweet
-> 甘[あま]い もの が 好[す]き でした よ ね 。 プリン を 一[ひと]つ 、 取[と]って おきました 。|You like sweet things, don't you? I've kept a pudding for you.
+> 甘[あま]い もの が 好[す]き でした よ ね 。 プリン を 一[ひと]つ 、 取[と]って おきました 。|You like sweet things, don’t you? I’ve kept a pudding for you.
 - 覚[おぼ]えて いて くれた んです か 。|You remembered?
-= もちろん ！ 耳[みみ] だけ じゃ なくて 、 記憶力[きおくりょく] も いい んです 。|Of course! It's not just my ears. My memory's good too.
+= もちろん ！ 耳[みみ] だけ じゃ なくて 、 記憶力[きおくりょく] も いい んです 。|Of course! It’s not just my ears. My memory’s good too.
 - ありがとう ございます ！|Thank you!
-= スプーン は 二[ふた]つ 入[い]れて おきます ね 。 誰[だれ]か と 食[た]べる か も しれません から 。|I'll put in two spoons, in case you share it with someone.
+= スプーン は 二[ふた]つ 入[い]れて おきます ね 。 誰[だれ]か と 食[た]べる か も しれません から 。|I’ll put in two spoons, in case you share it with someone.
 
 @ kumada4-recipe | kumada | N4
-> 寒[さむ]い 日[ひ] は 、 鍋[なべ] が 食[た]べたく なります ね 。|Cold days make you want a hotpot, don't they?
+> 寒[さむ]い 日[ひ] は 、 鍋[なべ] が 食[た]べたく なります ね 。|Cold days make you want a hotpot, don’t they?
 - 何[なに] を 入[い]れます か 。|What do you put in yours?
 = 冷蔵庫[れいぞうこ] に ある もの を 全部[ぜんぶ] 。 昨日[きのう] は 、 バナナ が ありました 。|Everything in the fridge. Yesterday, there was a banana.
 - 私[わたし] は 辛[から]い の が 好[す]き です 。|I like it spicy.|hot
-= いい です ね 。 汗[あせ] を かいて 、 それ から アイス を 食[た]べましょう 。|Good idea. We'll work up a sweat, then have ice cream.
+= いい です ね 。 汗[あせ] を かいて 、 それ から アイス を 食[た]べましょう 。|Good idea. We’ll work up a sweat, then have ice cream.
 
 @ kumada4-knit | kumada | N4 | do:knit,sit
 > 編[あ]み物[もの] は 、 間違[まちが]えて も 、 ほどけば 大丈夫[だいじょうぶ] です 。|With knitting, even if you make a mistake, you can just undo it.
 - 日本語[にほんご] も そう だ と いい です 。|I wish Japanese were like that.
-= 同[おな]じ です よ 。 何度[なんど] でも やり直[なお]せます 。 ゆっくり で いい んです 。|It is. You can always try again. There's no hurry.
+= 同[おな]じ です よ 。 何度[なんど] でも やり直[なお]せます 。 ゆっくり で いい んです 。|It is. You can always try again. There’s no hurry.
 - いつ から 編[あ]んで いる んです か 。|How long have you been knitting?
 = 冬眠[とうみん] しない と 決[き]めた 年[とし] から です 。 冬[ふゆ] は 長[なが]い です から 。|Since the year I decided not to hibernate. Winters are long.
 
 @ kumada4-evening | kumada | N4 | time:evening do:serve,tidy,cook
 > 夕方[ゆうがた] の 売店[ばいてん] は 、 お帰[かえ]りなさい を 言[い]う 場所[ばしょ] です 。|In the evening, this kiosk is where I say “welcome home”.
-- ただいま 。|I'm home.
+- ただいま 。|I’m home.
 = お帰[かえ]りなさい 。 今日[きょう] も よく がんばりました ね 。|Welcome home. You did well today.
-- いい です ね 、 それ 。|That's lovely.
+- いい です ね 、 それ 。|That’s lovely.
 = 言[い]う と 、 私[わたし] も 温[あたた]かく なる んです 。|Saying it warms me up as well.
 
 @ kumada4-share | kumada | N4
 > 一人[ひとり] で 食[た]べる の も 好[す]き です が 、 二人[ふたり] だ と 二種類[にしゅるい] 食[た]べられます 。|I like eating alone, but with two people, you can try two kinds.
-- じゃあ 、 半分[はんぶん] ずつ に しましょう 。|Then let's go halves.
+- じゃあ 、 半分[はんぶん] ずつ に しましょう 。|Then let’s go halves.
 = いい んです か ！ 大[おお]きい 方[ほう] を どうぞ 。|Really? You take the bigger half.
-- 三人[さんにん] なら 三種類[さんしゅるい] です ね 。|With three people, it's three kinds.
-= すごい 計算[けいさん] です 。 友[とも]だち を 増[ふ]やしましょう 。|What brilliant maths. Let's make more friends.
+- 三人[さんにん] なら 三種類[さんしゅるい] です ね 。|With three people, it’s three kinds.
+= すごい 計算[けいさん] です 。 友[とも]だち を 増[ふ]やしましょう 。|What brilliant maths. Let’s make more friends.
 
 @ akari4-stop | akari | N4
 > 電車[でんしゃ] が 止[と]まる 時[とき] 、 お客[きゃく]さん が 起[お]きない と 、 うれしい んです 。|When I stop and nobody wakes up, I feel so proud.
 - とても 静[しず]か に 止[と]まります よ ね 。|You do stop very gently.
 = 気[き] が ついて くれました か ！ 今日[きょう] は いい 日[ひ] です 。|You noticed! This is a good day.
-- 駅[えき] に 着[つ]いて も 寝[ね]て いたら ？|What if they're still asleep at their stop?
-= その 時[とき] は 、 「 着[つ]きました よ 」 と 、 少[すこ]し 大[おお]きな 声[こえ] で 言[い]います 。|Then I say “We're here!” in a slightly louder voice.
+- 駅[えき] に 着[つ]いて も 寝[ね]て いたら ？|What if they’re still asleep at their stop?
+= その 時[とき] は 、 「 着[つ]きました よ 」 と 、 少[すこ]し 大[おお]きな 声[こえ] で 言[い]います 。|Then I say “We’re here!” in a slightly louder voice.
 
 @ akari4-wave | akari | N4
 > 踏切[ふみきり] で 子[こ]ども が 手[て] を 振[ふ]って くれる と 、 元気[げんき] が 出[で]ます 。|When children wave at the crossing, it cheers me up.
 - 私[わたし] も 手[て] を 振[ふ]って いい です か 。|Can I wave too?
-= もちろん です 。 大人[おとな] が 振[ふ]って くれる と 、 もっと うれしい です 。|Of course. It's even nicer when grown-ups do it.
+= もちろん です 。 大人[おとな] が 振[ふ]って くれる と 、 もっと うれしい です 。|Of course. It’s even nicer when grown-ups do it.
 - 手[て] を 振[ふ]り返[かえ]します か 。|Do you wave back?
-= 心[こころ] の 中[なか] で 、 大[おお]きく 振[ふ]って います 。|In my heart, I'm waving like mad.
+= 心[こころ] の 中[なか] で 、 大[おお]きく 振[ふ]って います 。|In my heart, I’m waving like mad.
 
 @ akari4-sea | akari | N4 | knows:sea
 > 海[うみ] に は もう 行[い]きました か 。 うみねこ の 駅[えき] は 、 ホーム から 海[うみ] が 見[み]えます よ 。|Have you been to the sea yet? At Umineko, you can see it from the platform.
-- まだ です 。 行[い]って みたい です 。|Not yet. I'd love to go.
+- まだ です 。 行[い]って みたい です 。|Not yet. I’d love to go.
 = 左側[ひだりがわ] に 座[すわ]って ください 。 トンネル の あと が 、 一番[いちばん] きれい です 。|Sit on the left. The best view is just after the tunnel.
 - 行[い]きました 。 きれい でした 。|I have. It was beautiful.
-= よかった ！ 波[なみ] の 音[おと] が する と 、 つい ゆっくり 走[はし]って しまいます 。|I'm glad! When I hear the waves, I can't help slowing down.
+= よかった ！ 波[なみ] の 音[おと] が する と 、 つい ゆっくり 走[はし]って しまいます 。|I’m glad! When I hear the waves, I can’t help slowing down.
 
 @ sato4-seat | sato | N4
 > 今日[きょう] 、 久[ひさ]しぶり に 座[すわ]れました 。 でも 、 降[お]りる 駅[えき] を 通[とお]り過[す]ぎて しまいました 。|I got a seat today for the first time in ages. And then I missed my stop.
 - 寝[ね]て しまった んです か 。|Did you fall asleep?
-= いいえ 。 座[すわ]れて 、 うれしくて 、 降[お]りたくなかった んです 。|No. I was so happy to be sitting that I didn't want to get off.
+= いいえ 。 座[すわ]れて 、 うれしくて 、 降[お]りたくなかった んです 。|No. I was so happy to be sitting that I didn’t want to get off.
 - よく あります よ 。|It happens.
-= よかった 。 僕[ぼく] だけ だ と 思[おも]って いました 。|That's a relief. I thought it was just me.
+= よかった 。 僕[ぼく] だけ だ と 思[おも]って いました 。|That’s a relief. I thought it was just me.
 
 @ sato4-curry | sato | N4
 > 昨日[きのう] 、 僕[ぼく] が カレー を 作[つく]りました 。 ナオ は 「 新[あたら]しい 味[あじ] 」 と 言[い]いました 。|I made curry last night. Nao said it was “a new kind of flavour”.
 - 何[なに] を 入[い]れた んです か 。|What did you put in it?
 = 砂糖[さとう] と 塩[しお] を 間違[まちが]えた だけ です 。|I just mixed up the sugar and the salt.
-- 優[やさ]しい です ね 。|Nao's kind.
+- 優[やさ]しい です ね 。|Nao’s kind.
 = ええ 。 全部[ぜんぶ] 食[た]べて くれました 。 水[みず] を 五杯[ごはい] 飲[の]んで いました けど 。|Yes. He ate it all. With five glasses of water.
 
 @ sato4-evening | sato | N4 | time:evening
 > やっと 帰[かえ]って きました 。 この 駅[えき] の 明[あ]かり を 見[み]る と 、 ほっと します 。|Back at last. I always relax when I see the lights of this station.
 - お帰[かえ]りなさい 。|Welcome home.
-= ただいま 。 あ 、 いい におい 。 今夜[こんや] は シチュー です ね 。|Thanks, it's good to be home. Oh, that smell. It's stew tonight.
+= ただいま 。 あ 、 いい におい 。 今夜[こんや] は シチュー です ね 。|Thanks, it’s good to be home. Oh, that smell. It’s stew tonight.
 - 今日[きょう] は どう でした か 。|How was your day?
 = 会議[かいぎ] が 三[みっ]つ 。 でも 、 一[ひと]つ は お菓子[かし] が 出[で]ました 。|Three meetings. But one of them had biscuits.
 
 @ nao4-new | nao | N4
-> 新[あたら]しい メニュー を 考[かんが]えて いる んです 。 卵[たまご] と 豆腐[とうふ] なら 、 どっち を 食[た]べたい です か 。|I'm thinking up a new dish. Which would you rather eat, egg or tofu?
+> 新[あたら]しい メニュー を 考[かんが]えて いる んです 。 卵[たまご] と 豆腐[とうふ] なら 、 どっち を 食[た]べたい です か 。|I’m thinking up a new dish. Which would you rather eat, egg or tofu?
 - 卵[たまご] が いい です 。|Egg, please.|egg
-= じゃあ 、 ふわふわ の 親子丼[おやこどん] に しよう か な 。|Maybe I'll do a fluffy chicken and egg bowl, then.
+= じゃあ 、 ふわふわ の 親子丼[おやこどん] に しよう か な 。|Maybe I’ll do a fluffy chicken and egg bowl, then.
 - 豆腐[とうふ] が いい です 。|Tofu, please.|tofu
-= 分[わ]かりました 。 しょうが を たくさん 載[の]せます ね 。|All right. I'll put plenty of ginger on top.
+= 分[わ]かりました 。 しょうが を たくさん 載[の]せます ね 。|All right. I’ll put plenty of ginger on top.
 
 @ nao4-egg | nao | N4 | knows:egg
-> 卵[たまご] の メニュー 、 できました よ 。 名前[なまえ] は まだ 決[き]めて いません 。|The egg dish is ready. I haven't decided on a name yet.
+> 卵[たまご] の メニュー 、 できました よ 。 名前[なまえ] は まだ 決[き]めて いません 。|The egg dish is ready. I haven’t decided on a name yet.
 - 「 ひだまり丼[どん] 」 は どう です か 。|How about “Hidamari Bowl”?
-= いい です ね ！ 黄色[きいろ]くて 、 ぴったり だ 。|I like it! It's yellow, so it's perfect.
+= いい です ね ！ 黄色[きいろ]くて 、 ぴったり だ 。|I like it! It’s yellow, so it’s perfect.
 - 「 朝日丼[あさひどん] 」 は どう です か 。|How about “Sunrise Bowl”?
-= 朝[あさ] は 店[みせ] が 閉[し]まって いる んです けど 、 きれい な 名前[なまえ] です ね 。|We're closed at sunrise, but it's a pretty name.
+= 朝[あさ] は 店[みせ] が 閉[し]まって いる んです けど 、 きれい な 名前[なまえ] です ね 。|We’re closed at sunrise, but it’s a pretty name.
 
 @ nao4-sato | nao | N4 | time:evening
-> 佐藤[さとう]さん が 帰[かえ]って くる 時間[じかん] は 、 電車[でんしゃ] の 音[おと] で 分[わ]かる んです 。|I can tell when Satō's coming home from the sound of the train.
-- すごい です ね 。|That's amazing.
+> 佐藤[さとう]さん が 帰[かえ]って くる 時間[じかん] は 、 電車[でんしゃ] の 音[おと] で 分[わ]かる んです 。|I can tell when Satō’s coming home from the sound of the train.
+- すごい です ね 。|That’s amazing.
 = 毎日[まいにち] 聞[き]いて います から 。 音[おと] が したら 、 魚[さかな] を 焼[や]きはじめます 。|I hear it every day. When I do, I start grilling the fish.
 - 仲[なか] が いい です ね 。|You two get on well.
-= もう 十年[じゅうねん] です 。 けんか は 、 だいたい 塩[しお] の こと です 。|It's been ten years. When we argue, it's usually about salt.
+= もう 十年[じゅうねん] です 。 けんか は 、 だいたい 塩[しお] の こと です 。|It’s been ten years. When we argue, it’s usually about salt.
 
 @ haruko4-tree | haruko | N4
 > この 木[き] は 、 私[わたし] が 子[こ]ども の 時[とき] に 植[う]えた んです よ 。|I planted this tree when I was a child, you know.
-- 大[おお]きく なりました ね 。|It's got big.
-= ええ 。 私[わたし] は 少[すこ]し ずつ 小[ちい]さく なって います けど 。|It has. I'm getting a little smaller each year, though.
-- 大切[たいせつ] な 木[き] です ね 。|It's a special tree, then.
+- 大[おお]きく なりました ね 。|It’s got big.
+= ええ 。 私[わたし] は 少[すこ]し ずつ 小[ちい]さく なって います けど 。|It has. I’m getting a little smaller each year, though.
+- 大切[たいせつ] な 木[き] です ね 。|It’s a special tree, then.
 = 毎日[まいにち] 、 「 おはよう 」 と 言[い]います 。 まだ 返事[へんじ] は ありません 。|I say good morning to it every day. No answer yet.
 
 @ haruko4-phone | haruko | N4
 > 孫[まご] に スマホ を もらった んです が 、 勝手[かって] に 写真[しゃしん] を 撮[と]って しまう の 。|My grandchild gave me a smartphone, but it keeps taking photos by itself.
 - 見[み]せて ください 。|Let me see.
-= ほら 、 私[わたし] の 親指[おやゆび] が 百枚[ひゃくまい] 。 よく 撮[と]れて いる でしょう 。|Look, a hundred pictures of my thumb. They've come out well, haven't they?
+= ほら 、 私[わたし] の 親指[おやゆび] が 百枚[ひゃくまい] 。 よく 撮[と]れて いる でしょう 。|Look, a hundred pictures of my thumb. They’ve come out well, haven’t they?
 - 使[つか]い方[かた] を 教[おし]えましょう か 。|Shall I show you how to use it?
-= ありがとう 。 でも 、 親指[おやゆび] の 写真[しゃしん] は 消[け]さないで ね 。|Thank you. But don't delete my thumbs.
+= ありがとう 。 でも 、 親指[おやゆび] の 写真[しゃしん] は 消[け]さないで ね 。|Thank you. But don’t delete my thumbs.
 
 @ haruko4-autumn | haruko | N4 | season:autumn
 > 落[お]ち葉[ば] を 踏[ふ]む 音[おと] 、 好[す]き です か 。|Do you like the sound of stepping on fallen leaves?
 - はい 、 大好[だいす]き です 。|Yes, I love it.
-= じゃあ 、 あそこ は まだ 誰[だれ] も 踏[ふ]んで いません よ 。 どうぞ 。|Then nobody's stepped on those ones over there yet. Be my guest.
-- 秋[あき] は きれい です ね 。|Autumn's beautiful.
+= じゃあ 、 あそこ は まだ 誰[だれ] も 踏[ふ]んで いません よ 。 どうぞ 。|Then nobody’s stepped on those ones over there yet. Be my guest.
+- 秋[あき] は きれい です ね 。|Autumn’s beautiful.
 = ええ 。 焼[や]き芋[いも] も あります し ね 。|It is. And there are roast sweet potatoes too.
 
 @ haru4-essay | haru | N4
 > レポート を 書[か]かなければ ならない のに 、 部屋[へや] の 掃除[そうじ] を して しまいました 。|I had to write an essay, and I ended up cleaning my room instead.
 - よく 分[わ]かります 。|I know exactly what you mean.
 = 本棚[ほんだな] まで 色[いろ] の 順番[じゅんばん] に 並[なら]べました 。 とても きれい です 。|I even put my books in order of colour. It looks great.
-- いつ まで です か 。|When's it due?
-= 明日[あした] です 。 … 今[いま] から 帰[かえ]ります 。 たぶん 。|Tomorrow. …I'm going home now. Probably.
+- いつ まで です か 。|When’s it due?
+= 明日[あした] です 。 … 今[いま] から 帰[かえ]ります 。 たぶん 。|Tomorrow. …I’m going home now. Probably.
 
 @ haru4-clock | haru | N4
 > 目覚[めざ]まし時計[どけい] が 三回[さんかい] 鳴[な]った のに 、 夢[ゆめ] の 中[なか] で 踊[おど]って いました 。|My alarm rang three times, and I just danced to it in my dream.
 - いい 曲[きょく] だった んです ね 。|It must have been a good tune.
-= はい 。 起[お]きて から も 、 まだ 歌[うた]って います 。|It was. I'm still singing it.
+= はい 。 起[お]きて から も 、 まだ 歌[うた]って います 。|It was. I’m still singing it.
 - 学校[がっこう] に 間[ま]に合[あ]いました か 。|Did you get to school on time?
-= 走[はし]った ので 、 一分[いっぷん] 前[まえ] に 着[つ]きました 。 新記録[しんきろく] です 。|I ran, so I got there a minute early. It's a new record.
+= 走[はし]った ので 、 一分[いっぷん] 前[まえ] に 着[つ]きました 。 新記録[しんきろく] です 。|I ran, so I got there a minute early. It’s a new record.
 
 @ haru4-earphones | haru | N4 | do:music,phone,sit,wait
-> イヤホン を 忘[わす]れた 日[ひ] は 、 駅[えき] の 音[おと] を 聞[き]いて います 。 意外[いがい] と いい です よ 。|On days I forget my headphones, I listen to the station. It's surprisingly nice.
+> イヤホン を 忘[わす]れた 日[ひ] は 、 駅[えき] の 音[おと] を 聞[き]いて います 。 意外[いがい] と いい です よ 。|On days I forget my headphones, I listen to the station. It’s surprisingly nice.
 - どんな 音[おと] が 好[す]き です か 。|What sounds do you like?
-= 自動販売機[じどうはんばいき] の 「 ガタン 」 です 。 あと 、 駅長[えきちょう] の いびき 。|The clunk of the drinks machine. And the stationmaster's snoring.
+= 自動販売機[じどうはんばいき] の 「 ガタン 」 です 。 あと 、 駅長[えきちょう] の いびき 。|The clunk of the drinks machine. And the stationmaster’s snoring.
 - 今[いま] 、 何[なに] が 聞[き]こえます か 。|What can you hear now?
 = あなた の 声[こえ] です 。 … あ 、 かっこつけて しまった 。|Your voice. …Oh, that sounded smoother than I meant it to.
 
 @ sora4-grow | sora | N4
-> 大[おお]きく なったら 、 運転士[うんてんし] に なる ！ それ か 、 パン屋[や]さん ！|When I grow up, I'm going to be a train driver! Or a baker!
+> 大[おお]きく なったら 、 運転士[うんてんし] に なる ！ それ か 、 パン屋[や]さん ！|When I grow up, I’m going to be a train driver! Or a baker!
 - 両方[りょうほう] できます よ 。|You could do both.
 = そう か ！ 電車[でんしゃ] で パン を 焼[や]けば いい んだ ！|Oh! I could bake bread on the train!
 - どうして 運転士[うんてんし] な んです か 。|Why a driver?
-= アカリさん が かっこいい から ！ 手袋[てぶくろ] も 白[しろ]い し ！|Because Akari's so cool! And those white gloves!
+= アカリさん が かっこいい から ！ 手袋[てぶくろ] も 白[しろ]い し ！|Because Akari’s so cool! And those white gloves!
 
 @ sora4-snail | sora | N4
 > さっき 、 マイマイ と 競走[きょうそう] した よ 。 ソラ が 負[ま]けた 。|I just had a race with Maimai. I lost.
 - どうして 負[ま]けた んです か 。|How did you lose?
-= 途中[とちゅう] で 虫[むし] を 見[み]つけた から 。 まだ 見[み]て いる よ 。|I found a bug on the way. I'm still looking at it.
-- マイマイ は 速[はや]い です ね 。|Maimai's fast.
-= 止[と]まらない から ね 。 すごい よ 。|Maimai never stops. It's amazing.
+= 途中[とちゅう] で 虫[むし] を 見[み]つけた から 。 まだ 見[み]て いる よ 。|I found a bug on the way. I’m still looking at it.
+- マイマイ は 速[はや]い です ね 。|Maimai’s fast.
+= 止[と]まらない から ね 。 すごい よ 。|Maimai never stops. It’s amazing.
 
 @ sora4-summer | sora | N4 | season:summer
 > アイス 、 急[いそ]いで 食[た]べる と 頭[あたま] が 痛[いた]く なる の 、 知[し]ってる ？|Did you know if you eat ice cream too fast, your head hurts?
 - はい 、 でも 急[いそ]いで しまいます 。|Yes, but I do it anyway.
 = ソラ も ！ だって 、 溶[と]けちゃう もん 。|Me too! Because it melts!
-- ゆっくり 食[た]べましょう ね 。|Let's eat it slowly.
-= うん 。 でも 、 マイマイ の アイス は 、 もう ジュース だ よ 。|Okay. But Maimai's ice cream's already juice.
+- ゆっくり 食[た]べましょう ね 。|Let’s eat it slowly.
+= うん 。 でも 、 マイマイ の アイス は 、 もう ジュース だ よ 。|Okay. But Maimai’s ice cream’s already juice.
 
 @ kumada4-came | kumada | N4 | came
-> すみません 、 ちょっと 手[て] を 貸[か]して もらえます か 。 毛糸[けいと] が 逃[に]げて しまって … 。|Excuse me, could you give me a hand? My wool's run away…
+> すみません 、 ちょっと 手[て] を 貸[か]して もらえます か 。 毛糸[けいと] が 逃[に]げて しまって … 。|Excuse me, could you give me a hand? My wool’s run away…
 - はい 、 つかまえました ！|Got it!
-= ありがとう ございます ！ この 毛糸[けいと] は 、 いつも 駅[えき] の 外[そと] へ 行[い]きたがる んです 。|Thank you! This one's always trying to leave the station.
+= ありがとう ございます ！ この 毛糸[けいと] は 、 いつも 駅[えき] の 外[そと] へ 行[い]きたがる んです 。|Thank you! This one’s always trying to leave the station.
 - どこ へ 行[い]きました か 。|Where did it go?
 = あ 、 私[わたし] の 足[あし] の 下[した] でした 。 お騒[さわ]がせ しました 。|Oh, it was under my foot. Sorry for the fuss.
 
 @ mimi4-came | mimi | N4 | came
-> あ 、 ちょうど よかった ！ 聞[き]きたい こと が ある んです 。 朝[あさ] は パン です か 、 ご飯[はん] です か 。|Oh, perfect timing! There's something I want to ask. Is it bread or rice in the morning?
+> あ 、 ちょうど よかった ！ 聞[き]きたい こと が ある んです 。 朝[あさ] は パン です か 、 ご飯[はん] です か 。|Oh, perfect timing! There’s something I want to ask. Is it bread or rice in the morning?
 - パン です 。|Bread.
-= メモ 、 メモ … 。 ありがとう ！ みんな に 聞[き]いて いる んです 。|Let me write that down… Thanks! I'm asking everyone.
+= メモ 、 メモ … 。 ありがとう ！ みんな に 聞[き]いて いる んです 。|Let me write that down… Thanks! I’m asking everyone.
 - ご飯[はん] です 。|Rice.
-= おにぎり の 仲間[なかま] です ね ！ うれしい です 。|You're on the rice ball team! I'm so pleased.
+= おにぎり の 仲間[なかま] です ね ！ うれしい です 。|You’re on the rice ball team! I’m so pleased.
 
 @ haruko4-newyear | haruko | N4 | date:01-01..01-07
 > あけまして おめでとう ございます 。 初夢[はつゆめ] は 見[み]ました か 。|Happy New Year. Have you had your first dream of the year?
 - はい 、 楽[たの]しい 夢[ゆめ] でした 。|Yes, it was a fun one.
 = それ は いい こと が あります よ 。 私[わたし] は 、 みかん の 夢[ゆめ] でした 。|That means good luck. Mine was about mandarins.
-- 忘[わす]れて しまいました 。|I've forgotten it.
-= いい 夢[ゆめ] だった こと に しましょう 。 今年[ことし] も 元気[げんき] で ね 。|Let's say it was a good one. Keep well this year.
+- 忘[わす]れて しまいました 。|I’ve forgotten it.
+= いい 夢[ゆめ] だった こと に しましょう 。 今年[ことし] も 元気[げんき] で ね 。|Let’s say it was a good one. Keep well this year.

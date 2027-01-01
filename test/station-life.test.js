@@ -1,7 +1,7 @@
 // A day at My Station has to make sense: nobody in two places, nobody vanishing, and nobody getting on a train that isn't there.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { dayPlan, whereIs, rejoin, segAt, trainDoors, dayKey, clock, seasonOf, DOORS, TRAIN, WHO, START, END, SPOTS } from '../client/station-life.js';
+import { dayPlan, whereIs, rejoin, segAt, trainDoors, dayKey, clock, seasonOf, DOORS, TRAIN, WHO, START, END, SPOTS, PLACES } from '../client/station-life.js';
 
 const DAYS = Array.from({ length: +process.env.DAYS || 120 }, (_, i) => { const d = new Date(2027, 0, 1 + i * 3, 12); return dayKey(d); }), near = (a, b) => Math.hypot(a.x - b.x, a.y - b.y) < 1.5;
 const each = f => { for (const key of DAYS) { const day = dayPlan(key); for (const id of WHO) f(day, id, day.people[id], `${key} ${id}`); } };
@@ -23,11 +23,11 @@ test('nobody vanishes: people only come and go through a door or a train', () =>
 }));
 test('nobody stands on anybody else', () => {
   let bad = 0, looked = 0;
-  for (const key of DAYS.slice(0, 30)) { const day = dayPlan(key); for (let m = START; m < END; m += 1.37) { const here = WHO.map(id => whereIs(day, id, m)).filter(s => !s.off && s.do !== 'walk'); looked++; for (let i = 0; i < here.length; i++) for (let k = i + 1; k < here.length; k++) if (Math.abs(here[i].x - here[k].x) < 30 && Math.abs(here[i].y - here[k].y) < 12) bad++; } }
+  for (const key of DAYS.slice(0, 30)) { const day = dayPlan(key); for (let m = START; m < END; m += 1.37) { const here = WHO.map(id => whereIs(day, id, m)).filter(s => !s.off && s.do !== 'walk'); looked++; for (let i = 0; i < here.length; i++) for (let k = i + 1; k < here.length; k++) if (Math.abs(here[i].x - here[k].x) < 54) bad++; } }
   assert.ok(bad / looked < .002, `${bad} times in ${looked}`);
 });
 test('a chat takes two, at the same time and side by side', () => each((day, id, segs, at) => {
-  for (const s of segs.filter(s => s.do === 'chat')) { const o = segAt(day.people[s.with], (s.from + s.to) / 2); assert.equal(o.do, 'chat', at); assert.equal(o.with, id, at); assert.ok(Math.abs(o.x - s.x) < 60, at); }
+  for (const s of segs.filter(s => s.do === 'chat')) { const o = segAt(day.people[s.with], (s.from + s.to) / 2); assert.equal(o.do, 'chat', at); assert.equal(o.with, id, at); assert.ok(Math.abs(o.x - s.x) < 66, at); }
 }));
 test('the same day always comes out the same, and another day comes out different', () => {
   const a = JSON.stringify(dayPlan('2027-05-10')); for (let i = 1; i < 9; i++) dayPlan(`2027-06-0${i}`); assert.equal(JSON.stringify(dayPlan('2027-05-10')), a); assert.notEqual(JSON.stringify(dayPlan('2027-05-11').people.mimi), JSON.stringify(dayPlan('2027-05-10').people.mimi));
@@ -50,4 +50,10 @@ test('someone who stopped to talk gets back to their day by the same doors', () 
   } } assert.ok(n > 500);
 });
 test('the small hours belong to the night before', () => { assert.equal(dayKey(new Date(2027, 0, 2, 3, 59)), '2027-01-01'); assert.equal(dayKey(new Date(2027, 0, 2, 4, 0)), '2027-01-02'); assert.equal(clock(new Date(2027, 0, 2, 1, 30)), 1530); assert.equal(seasonOf('2027-01-02'), 'winter'); assert.equal(seasonOf('2027-10-02'), 'autumn'); });
-test('every place is inside the picture', () => { for (const s of Object.values(SPOTS).flat()) assert.ok(s.x > 20 && s.x < 1980 && s.y > 315 && s.y < 385); });
+test('every place is inside the picture', () => { for (const s of Object.values(SPOTS).flat()) assert.ok(s.x > 20 && s.x < 2380 && s.y > 315 && s.y < 385); });
+test('decorations have room of their own, and an activity brings people to it without upsetting the day', () => {
+  for (const p of PLACES) { assert.ok(p.x - p.w / 2 > 0 && p.x + p.w / 2 < 2400, p.id); if (!['street', 'platform'].includes(p.kind)) continue; for (const d of [...Object.values(DOORS), ...[1, -1].flatMap(w => trainDoors(w).map(x => ({ x })))]) assert.ok(Math.abs(d.x - p.x) > 40, `${p.id} blocks a door`); }
+  assert.equal(new Set(PLACES.map(p => p.id)).size, PLACES.length); const noodles = { id: 'noodles', place: 'event', from: 660, to: 1260, en: 'having noodles' }; let came = 0;
+  for (const key of DAYS.slice(0, 20)) { const day = dayPlan(key, [noodles]), plain = dayPlan(key); assert.ok(!Object.values(plain.people).flat().some(s => s.do === 'join')); for (const id of WHO) { const l = day.people[id]; l.slice(1).forEach((s, i) => { if (!s.off && !l[i].off) assert.ok(near(end(l[i]), s), `${key} ${id} jumped`); }); for (const s of l) if (s.do === 'join') { came++; assert.ok(s.from >= 660 && s.to <= 1260.01 && s.en, key); } } }
+  assert.ok(came / 20 > 4, `only ${came / 20} a day`);
+});

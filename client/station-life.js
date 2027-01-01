@@ -5,22 +5,32 @@
 //   whereIs(day, 'mimi', 745)               what Mimi is doing at 12:25: { do, at, x, y, … }, or { off: 'train' } when they're away
 //   rejoin(day, 'mimi', { x, y }, 747)      how someone who stopped to talk gets back to their day
 //
-// Times are minutes since midnight, so a day runs from 240 to 1680. Places are in the units of the picture, 2000 across.
-export const WIDTH = 2000, START = 240, END = 1680;
+// Times are minutes since midnight, so a day runs from 240 to 1680. Places are in the units of the picture, 2400 across.
+export const WIDTH = 2400, START = 240, END = 1680;
 
 // ---- the place ----
 // Where someone can stand or sit: [across, down, what it's called]. Further down is nearer to you.
 const S = (at, ...list) => list.map(([x, y]) => ({ x, y, at }));
 export const SPOTS = {
-  bench: S('bench', [1322, 332], [1372, 332], [1422, 332], [1622, 332], [1672, 332]), townbench: S('townbench', [610, 334], [662, 334]),
-  table: S('table', [1262, 346], [1216, 362]), order: S('kiosk', [1090, 348]), counter: S('counter', [1142, 322]), vending: S('vending', [1532, 338]),
-  platform: S('platform', [1456, 352], [1500, 366], [1560, 364], [1584, 348], [1712, 350], [1760, 366], [1810, 348], [1860, 364], [1900, 346], [1400, 368], [1350, 370]),
-  edge: S('platform', [1770, 340], [1842, 338], [1486, 340]), gates: S('gates', [836, 348], [900, 366], [744, 376]), booth: S('gates', [960, 334]), board: S('board', [1040, 342]),
-  tree: S('tree', [536, 350], [724, 352]), street: S('street', [250, 352], [330, 366], [480, 364], [770, 366]), dinerfront: S('dinerfront', [352, 344]), garden: S('garden', [212, 342], [64, 346]), plug: S('plug', [1010, 336]), cushion: S('cushion', [792, 338]),
+  bench: S('bench', [1470, 332], [1532, 332], [1743, 332], [1807, 332]), townbench: S('townbench', [608, 334], [670, 334]),
+  table: S('table', [1268, 346], [1208, 362]), order: S('kiosk', [1080, 348]), counter: S('counter', [1142, 322]), vending: S('vending', [1326, 342]),
+  platform: S('platform', [1596, 352], [1870, 352], [2128, 350], [2190, 358]),
+  edge: S('platform', [1662, 340], [1934, 340], [2064, 340]), gates: S('gates', [838, 350], [900, 362]), booth: S('gates', [960, 334]), board: S('board', [1020, 344]),
+  tree: S('tree', [544, 350], [734, 352]), street: S('street', [264, 352], [480, 358]), dinerfront: S('dinerfront', [376, 344]), garden: S('garden', [202, 342]), plug: S('plug', [1010, 336]), cushion: S('cushion', [786, 338]),
 };
 export const DOORS = { home: { x: 138, y: 326 }, diner: { x: 418, y: 326 }, office: { x: 764, y: 326 } };
+// Where decorations can stand, clear of everybody's spots and every door. x is the middle and y the bottom edge (for the sky, the top), and w is the most they can be across.
+export const PLACES = [
+  { id: 'street-1', kind: 'street', x: 320, y: 352, w: 56 }, { id: 'street-2', kind: 'street', x: 60, y: 352, w: 56 }, { id: 'wall-1', kind: 'wall', x: 352, y: 240, w: 60 }, { id: 'wall-2', kind: 'wall', x: 985, y: 262, w: 44 },
+  { id: 'counter-1', kind: 'counter', x: 1106, y: 302, w: 28 }, { id: 'sky-1', kind: 'sky', x: 1335, y: 156, w: 60 }, { id: 'sky-2', kind: 'sky', x: 1640, y: 156, w: 60 }, { id: 'sky-3', kind: 'sky', x: 1900, y: 156, w: 60 },
+  { id: 'platform-1', kind: 'platform', x: 2000, y: 330, w: 50 }, { id: 'platform-2', kind: 'platform', x: 2255, y: 330, w: 60 }, { id: 'event', kind: 'platform', x: 2340, y: 336, w: 110 },
+];
+// Something extra that people can join, such as a noodle counter or a small concert: { id, place, from, to, en }. Its place is one of PLACES, from and to are minutes of the day, and en finishes "Mimi is …".
+// Two or three people at a time stand by it. Give the list to dayPlan, and whoever has time drops in.
+const BESIDE = { 'street-1': [264, 376], event: [2252, 2190] };
+
 // Trains are 670 long and stop here. The doors swap ends with the way the train is going.
-export const TRAIN = { x: 1275, w: 670, y: 310 }, trainDoors = dir => (dir > 0 ? [158, 443] : [227, 512]).map(d => TRAIN.x + d);
+export const TRAIN = { x: 1440, w: 670, y: 310 }, trainDoors = dir => (dir > 0 ? [158, 443] : [227, 512]).map(d => TRAIN.x + d);
 
 // ---- chance that's the same every time ----
 export function dice(text) { let a = 2166136261; for (const c of text) a = Math.imul(a ^ c.charCodeAt(0), 16777619); return () => { a = a + 0x6D2B79F5 | 0; let t = Math.imul(a ^ a >>> 15, 1 | a); t = t + Math.imul(t ^ t >>> 7, 61 | t) ^ t; return ((t ^ t >>> 14) >>> 0) / 4294967296; }; }
@@ -88,15 +98,15 @@ function routine(id, r, off, season) {
 }
 
 const far = (a, b) => Math.hypot(a.x - b.x, (a.y - b.y) * 1.5), walkTime = (id, a, b) => (far(a, b) > 1 ? Math.max(.012, far(a, b) / SPEED[id] / 60) : 0);
-const ROOM = 40; // how much space someone takes up
+const ROOM = 57; // how much space someone takes up, so that every face can be seen and tapped
 
 // ---- a whole day ----
 // Everyone is moved on in turn, always whoever is free first, so each choice can see where the others already are.
 const kept = new Map();
-export function dayPlan(key) {
-  if (kept.has(key)) return kept.get(key); if (kept.size > 60) kept.clear();
+export function dayPlan(date, extras = []) {
+  const key = date, name = date + JSON.stringify(extras); if (kept.has(name)) return kept.get(name); if (kept.size > 60) kept.clear();
   const season = seasonOf(key), off = [0, 6].includes(weekday(key)) || /-(01-0[1-3]|12-(29|3[01]))$/.test(key), trains = timetable(key).map(t => ({ ...t, got: 0, board: 0 })), people = {}; let booked = [];
-  const free = (p, from, to, me) => !booked.some(b => b.id !== me && b.from < to && b.to > from && Math.abs(b.x - p.x) < ROOM && Math.abs(b.y - p.y) < 13);
+  const free = (p, from, to, me) => !booked.some(b => b.id !== me && b.from < to && b.to > from && Math.abs(b.x - p.x) < ROOM);
   const all = WHO.map(id => {
     const r = dice(`${id} ${key}`), { from, plan, like } = routine(id, r, off, season), q = { id, r, plan, like, segs: [], free: START, next: [], met: {} };
     Object.assign(q, from === 'away' ? { x: trainDoors(1)[0], y: TRAIN.y } : DOORS[from] || SPOTS[from][0]); people[id] = q; return q;
@@ -142,16 +152,22 @@ export function dayPlan(key) {
   // A chat with somebody who's only sitting or standing about. They stop what they're doing when the other one arrives.
   function chat(q, t, until) {
     const list = all.filter(p => p !== q && p.segs.length).map(p => [p, p.segs.at(-1)]).filter(([p, s]) => QUIET.has(s.do) && s.from <= t && s.to > t + 1.5 && p.id !== 'maimai' && Math.abs(s.x - q.x) < 700 && t - (q.met[p.id] ?? -99) > 35);
-    for (const [p, s] of list.sort(() => q.r() - .5)) for (const side of q.r() < .5 ? [-48, 48] : [48, -48]) {
+    for (const [p, s] of list.sort(() => q.r() - .5)) for (const side of q.r() < .5 ? [-60, 60] : [60, -60]) {
       const to = { x: s.x + side, y: Math.max(342, s.y + 2), at: s.at }, w = t + walkTime(q.id, q, to); if (w > s.to - .6 || !free(to, w, w + 4, q.id)) continue;
       const end = Math.min(until, w + between(q.r, 1.2, 4), (p.plan[0]?.at ?? END) + .5); if (end < w + .6) continue;
       if (!free(s, s.from, end, p.id)) continue; const b = booked.findLast(b => b.id === p.id && b.x === s.x && b.from === s.from); walk(q, to, t); stay(q, 'chat', w, end, { with: p.id });
       q.met[p.id] = p.met[q.id] = t; s.to = w; if (b) b.to = w; Object.assign(p, { free: w }); stay(p, 'chat', w, end, { with: q.id, was: s.do, food: s.food }); return true;
     } return false;
   }
+  // Activities somebody has put out. Each person goes once in a while, never twice in a row.
+  const joining = (q, t) => extras.filter(x => BESIDE[x.place] && t > x.from && t < x.to - 5 && q.id !== 'maimai' && t - (q.joined ?? -99) > 60).map(x => [{ join: x }, 4]);
+  function join(q, x, t, until) {
+    const s = BESIDE[x.place].map(n => ({ x: n, y: 352, at: x.place })).find(s => { const w = t + walkTime(q.id, q, s); return w + 3 < Math.min(until, x.to) && free(s, w, w + 8, q.id); }); q.joined = t; if (!s) return linger(q, t, Math.min(until, t + 1));
+    t = walk(q, s, t); stay(q, 'join', t, Math.min(until, x.to, t + between(q.r, 3, 8)), { en: x.en });
+  }
   function idle(q, t, until) {
     if (until - t < .4) return linger(q, t, until);
-    const todo = q.next.shift(); let what = todo?.do || (q.id !== 'maimai' && q.r() < .17 && chat(q, t, until) ? null : weighted(q.r, q.like(t))); if (!what) return;
+    const todo = q.next.shift(); let what = todo?.do || (q.id !== 'maimai' && q.r() < .17 && chat(q, t, until) ? null : weighted(q.r, [...q.like(t), ...joining(q, t)])); if (!what) return; if (what.join) return join(q, what.join, t, until);
     if (what === 'buy') { const s = SPOTS.order[0], w = t + walkTime(q.id, q, s); if (until - t < 6 || (q.ate && t - q.ate < 50)) what = 'sit'; else if (!open(w)) what = 'vend'; else if (!free(s, w, w + 1, q.id)) return linger(q, t, Math.min(until, t + .8)); else what = 'order'; }
     const food = todo?.food || (what === 'order' ? snack(q.id, q.r, season, t) : what === 'vend' ? one(q.r, ['ocha', 'coffee', 'mizu']) : undefined), [places, a, b] = DO[what]; let ms = between(q.r, a, b);
     const s = spot(q, q.id === 'maimai' ? ['edge', 'platform'] : places, t, ms); if (!s || walkTime(q.id, q, s) > until - t - .3) return linger(q, t, Math.min(until, t + between(q.r, .6, 1.6)));
@@ -163,7 +179,7 @@ export function dayPlan(key) {
     const o = q.plan[0], t = q.free; if (o && t >= o.at - .01) { q.plan.shift(); q.next = []; if (o.stay) settle(q, o); else if (o.go === 'train') ride(q, o); else leave(q, o); } else idle(q, t, o ? o.at : END);
   }
   for (const q of all) { const last = q.segs.at(-1); if (last.to > END) last.to = END; }
-  const day = { key, season, off, trains: trains.map(({ got, board, ...t }) => t), people: Object.fromEntries(all.map(q => [q.id, q.segs])) }; kept.set(key, day); return day;
+  const day = { key, season, off, trains: trains.map(({ got, board, ...t }) => t), people: Object.fromEntries(all.map(q => [q.id, q.segs])) }; kept.set(name, day); return day;
 }
 
 // ---- asking about a moment ----
