@@ -43,7 +43,7 @@ export function tapWord(info) {
   speak(info.word);
 }
 export function reader(id) {
-  const j = S.content.journeys.find(x => x.id === id); if (!j) return void (go('#/library'));
+  const j = S.content.journeys.find(x => x.id === id); if (!j) return void (go('#/library')); here({ title: j.en });
   document.body.classList.add('playing'); let live = true, scene = j.scenes[j.order[0]], at = 0, right = 0, asked = 0, showEn = false;
   const stage = h('main.stage.tale', { tabindex: -1 }), log = h('div.story'), foot = h('footer.foot'), quit = () => { live = false; hush(); removeEventListener('hashchange', quit); removeEventListener('keydown', key); document.body.classList.remove('playing'); };
   setTimeout(() => live && addEventListener('hashchange', quit)); add(stage, h('header.title', h('h1', { lang: 'ja' }, j.title), h('p.muted', `${j.en} · ${j.place}`)), log);

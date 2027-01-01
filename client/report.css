@@ -25,3 +25,4 @@
 /* On the owner's page. */
 .reports [data-new]{box-shadow:inset 4px 0 0 var(--go)}.rp-count{margin:0;color:var(--soft)}.rp-fresh{margin-right:8px;color:var(--go)}.rp-said{list-style:none;margin:10px 0 0;padding:0;display:grid;gap:12px}.rp-said p{margin:4px 0}.rp-pic img{display:block;max-width:min(100%,420px);max-height:300px;border-radius:10px;border:1px solid var(--edge)}.rp-replied{margin:0;padding:8px 12px;border-radius:10px;background:var(--fill,transparent);white-space:pre-wrap}
 .rp-sum{margin:0;text-align:center;font-size:.9rem;color:var(--soft)}.rp-sum b{color:var(--ink,inherit)}
+@media(max-width:559.98px){.kk-report.lean{min-width:44px}.kk-report.lean>span:last-child{display:none}}

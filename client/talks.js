@@ -1,4 +1,5 @@
 // Conversations at stops: listen first, then read along, then take your part, then hear how it changes with other people. The radio uses the same listening, question and script screens.
+import { here } from './where.js';
 import { h, add, fill, go, S, $app, api, card, known, record, shuffle, jp, speak, hush, silent, toast, unsaved, dayId, sayBtn, helpAt, setting, engine, PARTICLES, pace } from './core.js';
 import { arena } from './games.js';
 import { parseTokens, plain, hasJapanese } from './text.js';
@@ -117,7 +118,7 @@ export const taskFor = (t, l, times, typing) => { let m = Math.min(3, [0, 1, 2, 
 
 export function playTalk(id) {
   const t = spoken().talks.find(x => x.id === id); if (!t) return void go('#/library/talks');
-  const g = arena(t.en, '#/library/talks'), scene = room(t), times = heard(id); g.score(t.level); let asked = 0, smooth = 0;
+  const g = arena(t.en, '#/library/talks'), scene = room(t), times = heard(id); here({ title: t.en, level: t.level }); g.score(t.level); let asked = 0, smooth = 0;
   const cast = [...new Set(t.lines.map(l => l.who))].filter(w => w !== 'ミケ');
   const intro = () => { fill(g.stage, h('div.q.talkintro', scene.el, h('h1', either(t.title, false)), h('p.cue', canDo(t, 'By the end, you can')), h('p.muted', 'With ', cast.map((w, i) => [i > 0 && ', ', ja(w), ` (${nameOf(t, w)})`])))); fill(g.foot, silent() ? [h('p.muted', 'There\'s no sound right now, so you\'ll read this one.'), h('button.btn.main.wide', { onclick: read }, 'Start')] : h('div.stack', h('button.btn.main.wide', { onclick: hear }, 'Listen first'), h('button.btn.quiet.wide', { onclick: read }, 'I\'d rather read'))); g.foot.querySelector('.main').focus({ preventScroll: true }); };
   const hear = () => listen(g, t, { scene, title: 'Just listen', cue: either(t.ask[0].q), button: 'I can answer that', done: () => quiz(g, t, { again: back => listen(g, t, { scene, title: 'Listen again', cue: either(t.ask[0].q), button: 'Back to the question', done: back }), done: read }) });

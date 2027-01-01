@@ -1,4 +1,5 @@
 // Reads the manga, from two panels to sixteen: ink drawings, speech bubbles, and Japanese that can be tapped.
+import { here } from './where.js';
 import { easyEnough, h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
 import { plain, parseTokens } from './text.js';
 import { MANGA, SFX } from './manga-data.js';
@@ -21,7 +22,7 @@ export function mangaTiles() {
 }
 const tiles = (l, all) => all.length > 0 && h('section', h('h2', l), h('div.mtiles', all.map(m => { const art = h('span.mthumb'); art.innerHTML = draw(m.panels.at(-1), true); return h('a.mtile', { href: '#/manga/' + m.id }, art, h('strong', { lang: 'ja' }, plain(m.title)), h('span', m.en), h('small', m.pick ? `${Object.keys(S.data.scenes?.[m.id] || {}).length} of ${m.pick.options.length} endings` : (isRead(m) ? 'Read · ' : '') + words4(m))); })));
 export function readManga(id) {
-  const m = all().find(x => x.id === id), app = $app(); if (!m) return void go('#/library/manga');
+  const m = all().find(x => x.id === id), app = $app(); if (!m) return void go('#/library/manga'); here({ title: m.en, level: m.level });
   const like = MANGA.filter(x => x.level === m.level && !x.long === !m.long), mode = helpAt(like.indexOf(m), like.length), queue = [];
   const words = new Map(); let en = false, up = !['N5', 'N4'].includes(m.level); try { const v = localStorage.getItem('kk-tate'); if (v) up = v === '1'; } catch {}
   document.body.classList.add('playing'); const quit = () => { run = 0; hush(); document.body.classList.remove('playing'); removeEventListener('hashchange', quit); }; setTimeout(() => location.hash === '#/manga/' + id && addEventListener('hashchange', quit));

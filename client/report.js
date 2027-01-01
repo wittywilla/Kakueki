@@ -55,11 +55,11 @@ let words = null; const needWords = async () => { try { words ??= await (await f
 // ---- the button ----
 const ICON = '<svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4h14a2.500 2.500 0 0 1 2.500 2.500v8A2.500 2.500 0 0 1 19 17h-6l-5 4v-4H5a2.500 2.500 0 0 1-2.500-2.500v-8A2.500 2.500 0 0 1 5 4z" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"/><path d="M12 7.500v3.500" stroke="currentColor" stroke-width="2.400" stroke-linecap="round"/><circle cx="12" cy="13.800" r="1.350" fill="currentColor"/></svg>';
 const pic = () => { const s = h('span.rp-ic', { 'aria-hidden': 'true' }); s.innerHTML = ICON; return s; };
-const button = (kind, sheet) => h('button.kk-report.' + kind, { type: 'button', title: kind === 'foot' ? null : 'Report a problem', 'aria-label': kind === 'foot' ? null : 'Report a problem', 'aria-haspopup': 'dialog', onclick: e => { e.stopPropagation(); reportIssue({ sheet }); } }, pic(), kind === 'bar' ? h('span', { 'aria-hidden': 'true' }, 'Report') : kind === 'foot' && 'Report a problem');
+const button = (kind, sheet) => h('button.kk-report.' + kind, { type: 'button', title: kind === 'foot' ? null : 'Report a problem', 'aria-label': kind === 'foot' ? null : 'Report a problem', 'aria-haspopup': 'dialog', onclick: e => { e.stopPropagation(); reportIssue({ sheet }); } }, pic(), kind.startsWith('bar') ? h('span', { 'aria-hidden': 'true' }, 'Report') : kind === 'foot' && 'Report a problem');
 const HEADS = 'header.phead,header.top', CARD = 'dialog.sheet:not(.pinbox):not(.rp)';
 export function place1() {
   const app = $app(); if (!app) return;
-  for (const head of app.querySelectorAll(HEADS)) if (!head.querySelector('.kk-report')) { const top = head.classList.contains('top'), b = button(top ? 'bar' : 'play'), last = head.lastElementChild; top && last ? last.before(b) : head.append(b); }
+  for (const head of app.querySelectorAll(HEADS)) if (!head.querySelector('.kk-report')) { const top = head.classList.contains('top'), b = button(top ? 'bar' + (location.pathname.endsWith('server.html') ? '.lean' : '') : 'play'), last = head.lastElementChild; top && last ? last.before(b) : head.append(b); }
   // A screen without a bar at the top, such as signing in or a test's results, has it at the end of the page.
   const main = app.querySelector('main'), has = app.querySelector('.kk-report:not(.foot)'), foot = app.querySelector('.kk-report.foot'); if (main && !has && !foot && !app.querySelector('.boot')) main.append(button('foot')); else if (has && foot) foot.remove();
   // A card about one word or stroke can be wrong too. Forms aren't cards.
