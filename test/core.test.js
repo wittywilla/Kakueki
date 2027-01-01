@@ -63,6 +63,11 @@ test('server end to end', async t => {
   assert.equal((await call('POST', '/api/buy', { id: 'kabuto' })).status, 400); assert.equal((await call('POST', '/api/buy', { id: 'scarf' })).body.settings.hat, 'scarf');
   const many = Array.from({ length: 20 }, (_, i) => ({ id: 'g' + i, item: content.items[i].id, skill: 'recognise', rating: 3, ts: Date.now() })); const g1 = (await call('POST', '/api/reviews', { reviews: many, day: at(0), zone: 0 })).body.wallet; assert.deepEqual(g1.goals, [at(0)]);
   assert.equal((await fetch(base + '/..%2fserver%2findex.js')).status, 404); assert.equal((await fetch(base + '/%2e%2e/package.json')).status, 404);
+  // A gap in a list is skipped, and a name every object has isn't taken for one of ours.
+  const gap = await call('POST', '/api/reviews', { reviews: [null, { id: 'after-gap', item, skill: 'produce', rating: 3, ts }, 5, null] }); assert.deepEqual([gap.status, gap.body.cards.length], [200, 1]);
+  for (const level of ['constructor', '__proto__', 'toString']) { assert.equal((await call('GET', '/api/exam?level=' + level)).status, 404); assert.equal((await call('POST', '/api/exam', { level, ids: ['x'] })).status, 404); }
+  const odd = [null, [null], 5, 'constructor', '__proto__', {}, [5, 'constructor', {}]], KEYS = { reviews: ['reviews', 'day', 'zone'], known: ['items', 'of'], tap: ['day'], writing: ['rows', 'day'], scenes: ['id', 'ending', 'day'], buy: ['id'], settings: ['constructor', 'theme', 'toString'], journeys: ['id', 'score', 'total'], exam: ['level', 'ids', 'answers', 'seconds'], report: ['text', 'kind', 'logs'] };
+  for (const [p, keys] of Object.entries(KEYS)) for (const k of keys) for (const v of odd) { const base = { exam: { level: 'N5', ids: [content.exams.N5[0].id] }, scenes: { id: content.spoken.talks[0].id, ending: 'done' }, journeys: { id: 'mike' } }[p], x = await call('POST', '/api/' + p, { ...base, [k]: v }); assert.ok(x.status < 500, `${p} with ${k}: ${JSON.stringify(v)} answered ${x.status}`); }
   await call('POST', '/api/logout', {}); assert.equal((await call('GET', '/api/state')).status, 401);
   assert.equal((await call('POST', '/api/login', as('test', 'wrong-password'))).status, 401);
   assert.equal((await call('POST', '/api/login', as('TEST', 'long-enough-1'))).status, 200);

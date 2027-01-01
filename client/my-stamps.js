@@ -10,7 +10,7 @@ export const PLACES = [ // [section, a letter for its tab, name, what it’s for
   ['station', '家', 'My Station', 'From the characters who live at your station.'], ['places', '国', 'Around Japan', 'For getting to know Japan, one place at a time.'], ['express', '急', 'Timed challenges', 'For races against yourself.'], ['daily', '日', 'Daily life', 'For turning up, and for everything you meet on the way.'], ['days', '祝', 'Special days', 'For studying on days that only come once a year. They’re back every year, so you can’t miss one for good.'], ['own', '我', 'This server', 'Made by the owner of this server.'],
 ];
 export const have = id => S.data.stamps?.[id];
-const shown = s => !s.needs || have(s.id) || (s.needs === 'graded' ? S.data.gradedInfo : S.data.express);
+const shown = s => !s.needs || have(s.id) || (s.needs === 'graded' ? S.data.gradedInfo : S.data.express && S.settings?.express !== false);
 export const allStamps = () => [...catalogue(S.content).filter(shown), ...(S.data.ownStamps?.list || []).map(s => ({ ...s, group: s.server || 'This server' }))];
 export const placeOf = s => (isOwnId(s.id) ? 'own' : s.section);
 export const find = id => allStamps().find(s => s.id === id);

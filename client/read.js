@@ -5,6 +5,7 @@ import { questTiles, stampPic } from './scenes.js';
 import { howEarned } from './stamps.js';
 import { mangaTiles } from './manga.js';
 import { mike } from './mascot.js';
+import { everyone } from './react.js';
 import { talkShelves, talkTotal } from './talks.js';
 import { radioShelves } from './radio.js';
 import { newsShelves } from './news.js';
@@ -58,7 +59,7 @@ export function reader(id) {
     const box = h('div.ask', h('p.cue', s.ask)), bs = (judged ? [...s.choices].sort(() => Math.random() - .5) : s.choices).map(c => { const b = h('button.opt', { onclick: () => {
       bs.forEach(x => (x.disabled = true)); b.classList.add(c.grade === 'oops' ? 'no' : 'ok'); if (judged && c.grade === 'good') right++;
       const best = s.choices.find(x => x.grade === 'good'); if (hasJapanese(c.jp)) speak(plain(c.jp), along(b));
-      if (judged || c.note) add(box, h('div.react', { role: 'status' }, mike(c.grade === 'good' ? 'cheer' : c.grade === 'okay' ? 'think' : 'oops', 64), h('div', h('strong', c.grade === 'good' ? 'ばっちり！' : c.grade === 'okay' ? 'That works, but…' : [h('span', { lang: 'ja' }, 'おしい！'), ' Not quite']), c.note && h('p', c.note), c.grade !== 'good' && hasJapanese(best.jp) && h('p', 'More natural: ', jp(best.jp)))));
+      if (judged || c.note) add(box, h('div.react', { role: 'status' }, mike(c.grade === 'good' ? 'cheer' : c.grade === 'okay' ? 'think' : 'oops', 64), h('div', h('strong', c.grade === 'good' ? 'ばっちり！' : c.grade === 'okay' ? 'That works, but…' : [h('span', { lang: 'ja' }, 'おしい！'), ' Not quite']), c.note && h('p', c.note), c.grade !== 'good' && hasJapanese(best.jp) && h('p', 'More natural: ', jp(best.jp))))), everyone(box, c.grade === 'good' ? 'right' : 'almost');
       const on = () => { scene = j.scenes[c.go]; at = 0; next(); }; fill(foot, h('button.btn.main.wide', { onclick: on }, 'Continue')); box.scrollIntoView({ block: 'end' });
     } }, h('span', hasJapanese(c.jp) ? jp(c.jp) : c.jp, hasJapanese(c.jp) && h('span.tr', c.en))); return b; });
     add(box, h('div.opts', bs)); fill(foot, ); reveal(box);

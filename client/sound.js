@@ -46,6 +46,15 @@ export const FX = {
   pass: (c, o, t) => { hiss(c, o, t, .75, { freq: 1300, slide: 420, peak: .09, attack: .25 }); [0, .1, .32, .42].forEach(d => tone(c, o, t + .1 + d, 210, .07, { peak: .07, slide: 150 })); soft(c, o, t + .2, other('pass', [784, 880, 698]), .5, .12); },
   arrived: tune('arrived', [[[523, 0, .4], [659, .16, .4], [587, .32, .4], [784, .52, 1]], [[587, 0, .4], [494, .16, .4], [659, .34, .4], [740, .52, 1]], [[659, 0, .4], [784, .18, .4], [698, .36, .4], [880, .56, 1]]]),
   terminus: tune('terminus', [[[392, 0, .4], [523, .17, .4], [659, .34, .5], [587, .6, .4], [698, .77, .4], [880, .94, .5], [784, 1.25, .5], [1047, 1.5, 1.4]], [[440, 0, .4], [554, .17, .4], [494, .34, .5], [659, .6, .4], [740, .77, .4], [659, .94, .5], [831, 1.25, .5], [880, 1.5, 1.4]]], .07),
+  // Express challenges. The countdown is two soft taps and a send-off, and each train arrives with its own tune, a little grander each time.
+  xtick: (c, o, t) => soft(c, o, t, other('xtick', [392, 415, 370]), .22, .12),
+  xgo: (c, o, t) => { hiss(c, o, t, .7, { freq: 420, slide: 1000, peak: .07, attack: .3 }); other('xgo', [[523, 784], [587, 880], [494, 740]]).forEach((f, i) => soft(c, o, t + i * .11, f, .4, .15)); },
+  xswitch: (c, o, t) => other('xswitch', [[659, 523], [587, 494], [698, 587]]).forEach((f, i) => soft(c, o, t + i * .16, f, .4, .11)),
+  xpass: (c, o, t) => { hiss(c, o, t, .5, { freq: 500, slide: 1300, peak: .06, attack: .2 }); other('xpass', [[587, 740, 988], [523, 659, 880], [659, 831, 1047]]).forEach((f, i) => soft(c, o, t + i * .08, f, .35, .12)); },
+  xrapid: tune('xrapid', [[[523, 0, .35], [659, .15, .35], [784, .3, .9]], [[587, 0, .35], [740, .15, .35], [880, .3, .9]]], .05),
+  xexpress: tune('xexpress', [[[523, 0, .3], [659, .13, .3], [784, .26, .35], [659, .42, .3], [1047, .58, 1]], [[494, 0, .3], [622, .13, .3], [740, .26, .35], [622, .42, .3], [988, .58, 1]]], .06),
+  xlimited: tune('xlimited', [[[440, 0, .3], [554, .12, .3], [659, .24, .3], [880, .36, .45], [740, .6, .3], [831, .74, .3], [880, .9, 1.1]], [[392, 0, .3], [494, .12, .3], [587, .24, .3], [784, .36, .45], [659, .6, .3], [740, .74, .3], [784, .9, 1.1]]], .07),
+  xbullet: tune('xbullet', [[[523, 0, .3], [659, .11, .3], [784, .22, .3], [1047, .33, .5], [880, .62, .3], [988, .75, .3], [1047, .88, .3], [1319, 1.05, .6], [1047, 1.35, .5], [1568, 1.6, 1.3]], [[440, 0, .3], [554, .11, .3], [659, .22, .3], [880, .33, .5], [740, .62, .3], [831, .75, .3], [880, .88, .3], [1109, 1.05, .6], [880, 1.35, .5], [1319, 1.6, 1.3]]], .07),
   door: (c, o, t) => { hiss(c, o, t, .5, { freq: 700, slide: 1600, peak: .12 }); [659, 880, 740, 988].forEach((f, i) => bell(c, o, t + .1 + i * .2, f, .7)); },
   beep: (c, o, t) => tone(c, o, t, 1760, .1, { type: 'triangle', peak: .22 }),
   drop: (c, o, t) => { tone(c, o, t, 190, .14, { peak: .4, slide: 90 }); hiss(c, o, t, .07, { freq: 2400, peak: .1 }); },
@@ -105,7 +114,7 @@ export function sfx(name) {
   FX[name](ctx, out, now + .01);
 }
 // For lessons: says how long to wait before speaking, and never starts over a spoken line.
-const LASTS = { good: 520, run1: 560, run2: 600, run3: 800, saved: 700, miss: 700, depart: 850, pass: 800, arrived: 1500, terminus: 2700 };
+const LASTS = { good: 520, run1: 560, run2: 600, run3: 800, saved: 700, miss: 700, depart: 850, pass: 800, arrived: 1500, terminus: 2700, xrapid: 1200, xexpress: 1600, xlimited: 2000, xbullet: 2900 };
 export const cue = name => { if (talking || !effectsOn()) return 0; sfx(name); return LASTS[name] || 0; };
 export function ambience(name) {
   if (bg) { const { g, nodes, timer } = bg; bg = null; clearInterval(timer); g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { nodes.forEach(n => { try { n.stop(); } catch {} }); g.disconnect(); }, 1500); }

@@ -199,7 +199,7 @@ export async function speak(text, opt = {}) {
 const once = new Set(), tell = t => { if (!once.has(t)) { once.add(t); toast(t); } };
 async function speakNow(text, opt) {
   if (!vox.voices.length) { tell(S.user?.inside ? 'This copy of Kakueki doesn\'t have its voice.' : S.user?.owner ? `${S.user.desktop ? 'Kakueki\'s voice isn\'t here yet' : 'The voice isn\'t on your server yet'}. You can add it in Settings.` : 'The voice isn\'t on this server yet. Its owner can add it.'); return false; }
-  if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
+  if (!/[\p{L}\p{N}]/u.test(text)) return true; /* "…" is a silence, not a missing line */ if (text.length > 400) return false; const r = await speakVox(text, { rate: 1, ...opt }); if (r !== 'failed') return r;
   tell(navigator.onLine || S.user?.inside ? 'This line can\'t be read aloud yet.' : 'You\'re offline. Only lines you\'ve heard before can be read aloud.'); return false;
 }
 export const hush = () => { reading?.end(); stopPlayer?.(false); };

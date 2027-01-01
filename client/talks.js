@@ -11,6 +11,7 @@ import { closeTo } from './near.js';
 import { toKana, toHira } from './kana.js';
 import { canTalk, sayThis } from './speak.js';
 import { tapWord } from './read.js';
+import { react, everyone, feeling } from './react.js';
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 export const spoken = () => S.content.spoken || { talks: [], radio: [], people: {}, words: {} }; // a course kept from an older version has none
 export const canDo = (t, lead = 'You can') => `${lead} ${t.goal}.`;
@@ -32,7 +33,7 @@ export async function finished(id) { try { const r = await send('scenes', { id, 
 export function room(t) {
   const art = html('art', ''), cat = h('div.cat', mike('happy', 84)), el = h('div.set.talkset', { 'aria-hidden': 'true' }, art, cat), first = t.lines.find(l => l.who !== 'ミケ')?.who; let shown;
   const show = who => { const face = spoken().people[who]?.face, npc = face === 'speaker' || face === 'mike' ? null : face; if (shown === who) return; shown = who; art.innerHTML = frame(t.scene, { weather: 'sun', place: {}, npc: npc || undefined }); el.classList.toggle('alone', !npc); };
-  show(first); return { el, who: who => { if (who !== 'ミケ') show(who); el.dataset.talk = who === 'ミケ' ? 'mike' : who ? 'npc' : ''; } };
+  show(first); return { el, who: (who, l) => { if (who !== 'ミケ') show(who); el.dataset.talk = who === 'ミケ' ? 'mike' : who ? 'npc' : ''; if (l) react(who === 'ミケ' ? cat : art, feeling(l.en, l.feel)); } };
 }
 // Plays every line in turn. Words stay hidden until they're asked for, or until a line turns out to have no recording.
 export function listen(g, t, { scene, title, cue, done, button, auto = true }) {
@@ -44,7 +45,7 @@ export function listen(g, t, { scene, title, cue, done, button, auto = true }) {
   async function start() {
     const me = ++run; hush(); playing = true; if (over) { over = false; at = 0; }
     while (at < t.lines.length) {
-      draw(); const l = t.lines[at], ok = await speak(plain(l.jp), { role: roleOf(l.who), el: text.querySelector('.sentence'), mode }); if (me !== run || !g.live) return;
+      draw(); scene.who(t.lines[at].who, t.lines[at]); const l = t.lines[at], ok = await speak(plain(l.jp), { role: roleOf(l.who), el: text.querySelector('.sentence'), mode }); if (me !== run || !g.live) return;
       if (!ok) { words = true; draw(); await wait(1200 + plain(l.jp).length * 150); if (me !== run) return; } at++; await wait(pace()[0] < .7 ? 650 : 400); if (me !== run) return;
     }
     playing = false; over = true; at = 0; draw(); tell.textContent = 'That\'s the end.'; next.classList.add('main');
@@ -52,8 +53,8 @@ export function listen(g, t, { scene, title, cue, done, button, auto = true }) {
   const next = h('button.btn.wide', { onclick: () => { run++; hush(); done(); } }, button); g.foot.className = 'foot'; g.keys = null;
   fill(g.stage, h('div.q.listenq', h('h1.qtitle', title), scene.el, track, who, text, cue && h('p.cue.lcue', cue), h('div.row.lrowbtns', play, back, see), tell)); fill(g.foot, next); draw(); play.focus({ preventScroll: true }); if (auto) start();
 }
-// A foot with a verdict in it, like the lessons have.
-export function verdict(g, cls, title, text, buttons) { g.foot.className = 'foot ' + cls; fill(g.foot, h('div.peek', mike(cls === 'ok' ? 'cheer' : 'think', 64)), h('div.verdict' + (cls === 'near' ? '.nearly' : ''), { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', title), h('p', text)), h('div.row', buttons)); g.foot.querySelector('.btn.main')?.focus({ preventScroll: true }); }
+// A foot with a verdict in it, like the lessons have. Whoever is in the picture is pleased too, or nods you on.
+export function verdict(g, cls, title, text, buttons) { g.foot.className = 'foot ' + cls; fill(g.foot, h('div.peek', mike(cls === 'ok' ? 'cheer' : 'think', 64)), h('div.verdict' + (cls === 'near' ? '.nearly' : ''), { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', title), h('p', text)), h('div.row', buttons)); everyone([g.foot, g.stage], cls === 'ok' ? 'right' : 'almost'); g.foot.querySelector('.btn.main')?.focus({ preventScroll: true }); }
 const ja = s => h('span', { lang: 'ja' }, s);
 // Choices with one right answer. A first miss is only crossed out, so there's always a second go.
 export function choose(g, body, options, { draw, right, again, miss = 'That\'s not what was said.' }) {
@@ -129,7 +130,7 @@ export function playTalk(id) {
       const l = t.lines[i]; if (!l) return others(); g.foot.className = 'foot'; g.keys = null;
       if (l.who === 'ミケ') return turn(l, i && !told.has(i - 1) ? null : t.lines[i - 1]);
       if (t.lines[i + 1]?.who === 'ミケ') { told.add(i); i++; return turn(t.lines[i], l); }
-      scene.who(l.who); fill(g.stage, h('div.q.turnq', h('h1.qtitle', 'Your turn is coming'), scene.el, bubble(l), h('p.muted', l.en))); fill(g.foot, h('button.btn.main.wide', { onclick: () => { i++; step(); } }, 'Next')); g.foot.firstChild.focus({ preventScroll: true }); say(l);
+      scene.who(l.who, l); fill(g.stage, h('div.q.turnq', h('h1.qtitle', 'Your turn is coming'), scene.el, bubble(l), h('p.muted', l.en))); fill(g.foot, h('button.btn.main.wide', { onclick: () => { i++; step(); } }, 'Next')); g.foot.firstChild.focus({ preventScroll: true }); say(l);
     };
     const on = () => { i++; step(); };
     const aloud = l => canTalk() && h('button.btn', { onclick: () => { hush(); g.foot.className = 'foot'; sayThis({ text: plain(l.jp), src: l.jp, kana: parseTokens(l.jp).map(k => k.kana).join(''), en: l.en }, { stage: g.stage, foot: g.foot, alive: () => g.live, next: on, rest: on }); } }, 'Say it aloud');
@@ -139,7 +140,7 @@ export function playTalk(id) {
       if (cls === 'ok') sfx('good'); speak(plain(l.jp), line ? { el: line, mode: modeFor(t) } : undefined); verdict(g, cls, title, text, [aloud(l), h('button.btn.main', { onclick: on }, 'Continue')]);
     };
     function turn(l, before) {
-      const kind = taskFor(t, l, times, setting('typing')); asked++; scene.who(before ? before.who : 'ミケ');
+      const kind = taskFor(t, l, times, setting('typing')); asked++; scene.who(before ? before.who : 'ミケ', before);
       const body = h('div.q.turnq', h('h1.qtitle', ['Your turn. What do you say?', 'Your turn. Put it together.', 'Your turn. Type it.', 'Your turn. Say it your own way.'][kind]), scene.el, before && bubble(before), h('p.cue', l.en)); if (before) g.after(() => say(before), 60);
       const first = title => { smooth++; return title; };
       if (kind === 0) { choose(g, body, [{ ...l, ok: true }, ...l.wrong], { draw: o => J(o.jp, false), right: one => good(l, one ? first(ja('ばっちり！')) : 'That\'s it', one ? 'Just what someone would say.' : 'That one fits.') }); g.stage.querySelector('.opt')?.focus({ preventScroll: true }); return; }
