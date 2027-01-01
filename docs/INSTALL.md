@@ -253,7 +253,11 @@ How to set one:
 
 ## 9. Add natural voices and speech recognition
 
-Both are optional. Without them, Kakueki uses the Japanese voice built into each device, and you can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
+**Kakueki's own voice** reads the whole course aloud and sounds the same on every device. The first time the owner opens the map, there's a **Get the voice** button. Press it once, and the server downloads the recording from GitHub, checks it, and keeps it in the data folder. It's also in **Settings > Voice** and on the server page. This works in Docker too.
+
+If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki.
+
+**Extra voices and speech recognition** are optional. Extra voices let you choose who's speaking, and can say lines you've added to the lessons yourself. Speech recognition checks what you say in Echo. Without it, you can still record yourself and compare by ear. They run on the server computer, and every device connected to it can use them. These steps don't cover Docker, which needs the engines run separately, as the [server guide](SERVER.md#natural-voices-and-speech-recognition) explains.
 
 From the [releases page](https://github.com/wittywilla/Kakueki/releases), download the **voices** file for the server computer's system and the **speech** file, which is the same for every system. The voices take about 2.1 GB once unpacked, and speech recognition about 0.6 GB.
 

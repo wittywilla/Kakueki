@@ -72,7 +72,7 @@ It doesn't store recordings of your voice.
 
 ## What leaves the server
 
-Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update or installs one. The optional voices run on the server, or wherever the owner points them.
+Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. The optional extra voices run on the server, or wherever the owner points them.
 
 ## Found a security problem?
 
