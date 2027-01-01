@@ -113,6 +113,21 @@ Reviews can pile up after a break. Do as many as you feel like: the rest will wa
 
 To have fewer or more, change **Settings > Reviews > How much do you want to remember?**
 
+## My Station
+
+Open **My Station** from the map to see what everyone in town is doing. Trains come and go, people eat, nap, knit and chat, and the time of day and the season are the same as yours.
+
+- **Tap someone** to stop for a short chat at your level, or choose them from **Who's here** under the picture. Tap any word for its meaning. **English** shows the translation.
+- **New to Japanese?** Choose that under **Level**. The chats are very short, with the sounds in English letters and the English shown from the start.
+- **Japanese only** turns off English on this page, at any level. Tap a word and choose 英語で見る if you get stuck.
+- **Nobody minds what you answer.** There are no wrong answers and no scores. People may remember something you told them.
+- **Now and then, someone says hello first.** Chat, choose **Not now**, or just leave it.
+- At the end of a chat, you can add its new words to your reviews.
+
+Nobody gets hungry, sad or cross while you're away. What people remember about you stays on that device.
+
+The lines haven't been recorded yet, so for now everyone here talks in text only.
+
 ## Reading
 
 <img src="images/story.webp" width="260" align="right" alt="A story about a hungry bear, with furigana above the kanji and underlined words">

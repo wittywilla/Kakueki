@@ -1,0 +1,505 @@
+// My Station, for people who are new to Japanese. One short line, one short answer, and nothing to get wrong. The format is explained in docs/CONTENT.md.
+
+@ mike0-first | mike | NEW | first
+> こんにちは 。 ミケ です 。|Hello. I’m Mike.
+- こんにちは 。|Hello.
+= ようこそ ！ どうぞ 、 ゆっくり 。|Welcome! Take your time.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 ようこそ ！|Nice to meet you. Welcome!
+
+@ mike0-cat | mike | NEW
+> 猫[ねこ] です 。 駅長[えきちょう] です 。|I’m a cat. I’m the stationmaster.
+- 猫[ねこ] ？|A cat?
+= はい 、 猫[ねこ] です 。|Yes, a cat.
+- すごい です ね 。|That’s amazing.
+= ありがとう 。|Thank you.
+
+@ mike0-tea | mike | NEW
+> お茶[ちゃ] 、 どうぞ 。|Here, have some tea.
+- ありがとう ございます 。|Thank you very much.
+= どういたしまして 。|You’re welcome.
+- 今[いま] は 大丈夫[だいじょうぶ] です 。|I’m all right for now.
+= はい 。 また 今度[こんど] 。|All right. Another time.
+
+@ mike0-sleep | mike | NEW
+> 眠[ねむ]い です 。 おやすみなさい 。|I’m sleepy. Good night.
+- おやすみなさい 。|Good night.
+= … 。 … 。 あ 、 電車[でんしゃ] ！|… … Oh, a train!
+- あ 、 電車[でんしゃ] ！|Oh, a train!
+= はい ！ 起[お]きました ！|Yes! I’m awake!
+
+@ mike0-count | mike | NEW
+> 一[いち] 、 二[に] 、 三[さん] 。 はい 、 大丈夫[だいじょうぶ] です 。|One, two, three. Good, all safe.
+- 一[いち] 、 二[に] 、 三[さん] ！|One, two, three!
+= 上手[じょうず] です ね ！|Well done!
+- ありがとう 、 ミケさん 。|Thank you, Mike.
+= はい 。 仕事[しごと] です 。|Of course. It’s my job.
+
+@ mike0-train | mike | NEW
+> 電車[でんしゃ] は 好[す]き です か 。|Do you like trains?
+- はい 、 好[す]き です 。|Yes, I do.
+= 私[わたし] も です 。 毎日[まいにち] 見[み]ます 。|So do I. I watch them every day.
+- 少[すこ]し 好[す]き です 。|A little.
+= 少[すこ]し ？ いい です ね 。|A little? That’s good.
+
+@ penda0-first | penda | NEW | first
+> どうも 。 ペン田[だ] です 。|Hello there. I’m Penda.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 よろしく お願[ねが]いします 。|Nice to meet you. I look forward to getting to know you.
+- こんにちは 、 ペン田[だ]さん 。|Hello, Penda.
+= どうも 、 どうも 。|Hello, hello.
+
+@ penda0-coffee | penda | NEW
+> コーヒー 、 コーヒー … 。|Coffee, coffee…
+- コーヒー が 好[す]き です か 。|Do you like coffee?
+= はい 、 大好[だいす]き です ！|Yes, I love it!
+- はい 、 どうぞ 。|Here you are.
+= ありがとう ございます ！|Thank you very much!
+
+@ penda0-busy | penda | NEW
+> 忙[いそが]しい 、 忙[いそが]しい 。|Busy, busy.
+- お疲[つか]れさま です 。|You’re working hard.
+= ありがとう 。 少[すこ]し 休[やす]みます 。|Thank you. I’ll have a little rest.
+- 大丈夫[だいじょうぶ] です か 。|Are you all right?
+= はい 、 元気[げんき] です 。|Yes, I’m fine.
+
+@ penda0-glasses | penda | NEW
+> 眼鏡[めがね] は どこ です か 。|Where are my glasses?
+- 顔[かお] です 。|On your face.
+= あ 。 ありました 。|Oh. Found them.
+- ここ です 。|Right here.
+= あ 。 ありがとう ございます 。|Oh. Thank you very much.
+
+@ penda0-fish | penda | NEW
+> 魚[さかな] が 好[す]き です 。|I like fish.
+- 私[わたし] も 好[す]き です 。|I like it too.
+= いい です ね ！|Great!
+- 私[わたし] は 肉[にく] が 好[す]き です 。|I like meat.
+= 肉[にく] も いい です ね 。|Meat’s good too.
+
+@ penda0-phone | penda | NEW
+> もしもし 、 ペン田[だ] です 。 … あれ 。 バナナ です 。|Hello, Penda speaking. …Huh. It’s a banana.
+- おいしい です か 。|Is it good?
+= はい 。 おいしい 電話[でんわ] です 。|Yes. It’s a delicious phone.
+- もしもし ？|Hello?
+= あ 、 もしもし ！|Oh, hello!
+
+@ ponkotsu0-first | ponkotsu | NEW | first
+> ピッ 。 こんにちは 。 ポンコツ です 。|Beep. Hello. I’m Ponkotsu.
+- こんにちは 。|Hello.
+= ピッ 、 ピッ 。 うれしい です 。|Beep, beep. I’m happy.
+- ロボット です か 。|Are you a robot?
+= はい 、 ロボット です 。 ピッ 。|Yes, I’m a robot. Beep.
+
+@ ponkotsu0-ticket | ponkotsu | NEW
+> 切符[きっぷ] 、 お願[ねが]いします 。 ピッ 。|Ticket, please. Beep.
+- はい 、 どうぞ 。|Here you are.
+= ありがとう ございます 。 ピッ 。|Thank you very much. Beep.
+- ありません 。|I don’t have one.
+= 大丈夫[だいじょうぶ] です 。 はい 、 どうぞ 。 ピッ 。|That’s all right. Here, have this one. Beep.
+
+@ ponkotsu0-error | ponkotsu | NEW
+> ピッ … 。 あ 、 大丈夫[だいじょうぶ] です 。|Beep… Oh, I’m fine.
+- 本当[ほんとう] ？|Really?
+= 本当[ほんとう] です 。 ピッ 。|Really. Beep.
+- よかった です 。|I’m glad.
+= はい 。 ありがとう ございます 。 ピッ 。|Yes. Thank you very much. Beep.
+
+@ ponkotsu0-time | ponkotsu | NEW
+> 今[いま] 、 何時[なんじ] です か 。 ピッ 。|What time is it now? Beep.
+- 分[わ]かりません 。|I don’t know.
+= 私[わたし] も 分[わ]かりません 。 ピッ 。|I don’t know either. Beep.
+- 時計[とけい] は あそこ です 。|The clock’s over there.
+= あ 、 ありがとう ございます 。 ピッ 。|Oh, thank you very much. Beep.
+
+@ ponkotsu0-hello | ponkotsu | NEW
+> おはよう ございます 。 こんにちは 。 こんばんは 。 ピッ 。|Good morning. Hello. Good evening. Beep.
+- こんにちは 。|Hello.
+= こんにちは 。 ピッ 。|Hello. Beep.
+- 上手[じょうず] です ね 。|You’re good at that.
+= ありがとう ございます 。 練習[れんしゅう] です 。|Thank you very much. It’s practice.
+
+@ ponkotsu0-name | ponkotsu | NEW
+> 名前[なまえ] は ポンコツ です 。 三番[さんばん] です 。 ピッ 。|My name is Ponkotsu. I’m number three. Beep.
+- 一番[いちばん] は どこ です か 。|Where’s number one?
+= 駅長室[えきちょうしつ] の 時計[とけい] です 。 ピッ 。|It’s the clock in the office. Beep.
+- いい 名前[なまえ] です ね 。|That’s a nice name.
+= ありがとう ございます 。 ピッ 。|Thank you very much. Beep.
+
+@ maimai0-first | maimai | NEW | first
+> マイマイ です 。 電車[でんしゃ] が 好[す]き です 。|I’m Maimai. I like trains.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 急行[きゅうこう] は 速[はや]い です よ 。|Nice to meet you. Express trains are fast, you know.
+- 私[わたし] も 好[す]き です 。|I like them too.
+= うれしい です ！|That makes me happy!
+
+@ maimai0-wait | maimai | NEW
+> 待[ま]って ください ！|Please wait!
+- はい 。 ゆっくり 、 どうぞ 。|Of course. Take your time.
+= ありがとう 。 今[いま] 、 行[い]きます 。|Thank you. I’m coming.
+- 大丈夫[だいじょうぶ] です よ 。|It’s all right.
+= よかった です 。|That’s good.
+
+@ maimai0-fast | maimai | NEW
+> 急行[きゅうこう] です ！ 速[はや]い です ！|It’s an express! It’s fast!
+- 速[はや]い です ね ！|It is fast!
+= はい ！ 大好[だいす]き です ！|Yes! I love it!
+- すごい です ね 。|Amazing.
+= すごい です ！|Amazing!
+
+@ maimai0-leaf | maimai | NEW
+> 野菜[やさい] は おいしい です 。|Vegetables are delicious.
+- はい 、 おいしい です 。|Yes, they are.
+= 毎日[まいにち] 食[た]べます 。|I eat them every day.
+- 何[なに] が 好[す]き です か 。|Which do you like?
+= 白菜[はくさい] です 。|Chinese cabbage.
+
+@ maimai0-hat | maimai | NEW
+> 見[み]て ください 。 帽子[ぼうし] です 。|Look. A hat.
+- かわいい です ね 。|It’s cute.
+= ありがとう ！|Thank you!
+- いい です ね 。|Very nice.
+= 大切[たいせつ] な 帽子[ぼうし] です 。|This hat is special to me.
+
+@ maimai0-home | maimai | NEW
+> 家[いえ] は ここ です 。|This is my house, right here.
+- かわいい 家[いえ] です ね 。|It’s a cute house.
+= ありがとう 。 毎日[まいにち] 一緒[いっしょ] です 。|Thank you. We’re together every day.
+- 小[ちい]さい です ね 。|It’s small.
+= はい 。 小[ちい]さい です 。 でも 、 好[す]き です 。|Yes, it’s small. But I like it.
+
+@ mimi0-first | mimi | NEW | first
+> こんにちは ！ ミミ です 。|Hi! I’m Mimi.
+- はじめまして 。|Nice to meet you.
+= はじめまして ！ 売店[ばいてん] の ミミ です 。|Nice to meet you! I’m Mimi from the kiosk.
+- こんにちは 、 ミミさん 。|Hi, Mimi.
+= こんにちは ！ また 来[き]て ください ね 。|Hi! Come again any time.
+
+@ mimi0-shop | mimi | NEW | do:serve,tidy,cook
+> いらっしゃいませ ！|Welcome!
+- おにぎり を ください 。|A rice ball, please.
+= はい 、 どうぞ ！|Here you are!
+- 水[みず] を ください 。|Some water, please.
+= はい 、 水[みず] です 。 どうぞ ！|Right, one water. Here you are!
+
+@ mimi0-rice | mimi | NEW
+> おにぎり は 好[す]き です か 。|Do you like rice balls?
+- はい 、 好[す]き です 。|Yes, I do.
+= 私[わたし] も 好[す]き です ！|So do I!
+- 分[わ]かりません 。|I don’t know.
+= じゃあ 、 今度[こんど] 食[た]べて ください ね 。|Then try one next time.
+
+@ mimi0-town | mimi | NEW
+> この 町[まち] は 好[す]き です か 。|Do you like this town?
+- はい 、 好[す]き です 。|Yes, I do.
+= うれしい です ！|I’m so happy!
+- はい 、 とても 。|Yes, very much.
+= ありがとう ございます ！|Thank you very much!
+
+@ mimi0-weather | mimi | NEW | time:morning,day
+> いい 天気[てんき] です ね 。|It’s lovely weather, isn’t it?
+- そう です ね 。|It is, isn’t it?
+= 外[そと] は いい です ね 。|It’s nice to be outside.
+- はい 、 とても 。|Yes, very.
+= ね ！|Isn’t it!
+
+@ mimi0-news | mimi | NEW
+> ねえねえ 、 聞[き]いて ください ！ 今日[きょう] 、 メロンパン が あります ！|Hey, listen! We’ve got melon bread today!
+- わあ 、 いい です ね ！|Oh, great!
+= ね ！ とても おいしい です よ 。|I know! It’s really good.
+- メロン です か 。|Is it melon?
+= いいえ 、 パン です 。|No, it’s bread.
+
+@ kumada0-first | kumada | NEW | first
+> こんにちは 。 くまだ です 。|Hello. I’m Kumada.
+- よろしく お願[ねが]いします 。|Good to meet you too.
+= うん 。 よろしく ね 。|Yep. Good to meet you.
+- はじめまして 、 くまださん 。|Nice to meet you, Kumada.
+= はじめまして 。 お菓子[かし] 、 どうぞ 。|Nice to meet you. Have a snack.
+
+@ kumada0-hungry | kumada | NEW
+> おなか が すきました 。|I’m hungry.
+- 私[わたし] も です 。|Me too.
+= じゃあ 、 一緒[いっしょ] に 食[た]べましょう 。|Then let’s eat together.
+- おにぎり 、 どうぞ 。|Here, have a rice ball.
+= わあ 、 ありがとう ！|Oh, thank you!
+
+@ kumada0-knit | kumada | NEW
+> 見[み]て 。 マフラー です 。|Look. It’s a scarf.
+- すごい です ね 。|Wow.
+= ありがとう 。 明日[あした] 、 終[お]わります 。|Thank you. I’ll finish it tomorrow.
+- きれい です ね 。|It’s pretty.
+= うれしい です 。|I’m happy you think so.
+
+@ kumada0-sweet | kumada | NEW
+> 甘[あま]い もの は 好[す]き です か 。|Do you like sweet things?
+- はい 、 大好[だいす]き です 。|Yes, I love them.
+= 同[おな]じ です ね ！|Same here!
+- 少[すこ]し 好[す]き です 。|A little.
+= じゃあ 、 少[すこ]し どうぞ 。|Then have a little.
+
+@ kumada0-slow | kumada | NEW
+> 今日[きょう] は 、 ゆっくり です 。|I’m taking it easy today.
+- いい です ね 。|Sounds nice.
+= はい 。 とても いい です 。|Yes. It’s very nice.
+- 私[わたし] も です 。|Me too.
+= じゃあ 、 一緒[いっしょ] に 、 ゆっくり 。|Then let’s take it easy together.
+
+@ kumada0-winter | kumada | NEW
+> お茶[ちゃ] と お菓子[かし] 、 どちら が いい です か 。|Tea or a snack, which would you like?
+- お茶[ちゃ] を ください 。|Tea, please.
+= はい 、 どうぞ 。 熱[あつ]い です よ 。|Here you are. It’s hot.
+- お菓子[かし] を ください 。|A snack, please.
+= はい 、 どうぞ 。 甘[あま]い です よ 。|Here you are. It’s sweet.
+
+@ akari0-first | akari | NEW | first
+> こんにちは 。 アカリ です 。 運転士[うんてんし] です 。|Hello. I’m Akari. I’m a train driver.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 よろしく お願[ねが]いします 。|Nice to meet you. I look forward to seeing you around.
+- すごい です ね ！|That’s amazing!
+= ありがとう ございます 。|Thank you very much.
+
+@ akari0-practice | akari | NEW
+> 次[つぎ] は 、 かくえき 、 かくえき 。 … 練習[れんしゅう] です 。|The next stop is Kakueki, Kakueki. …I’m just practising.
+- 上手[じょうず] です ね 。|You’re good at it.
+= ありがとう ございます 。 うれしい です 。|Thank you very much. I’m happy to hear that.
+- もう 一度[いちど] 、 お願[ねが]いします 。|One more time, please.
+= 次[つぎ] は 、 かくえき 、 かくえき ！|The next stop is Kakueki, Kakueki!
+
+@ akari0-break | akari | NEW
+> 今[いま] 、 休[やす]み です 。|I’m on my break.
+- お疲[つか]れさま です 。|You’ve been working hard.
+= ありがとう ございます 。|Thank you very much.
+- ゆっくり 休[やす]んで ください 。|Have a good rest.
+= はい 、 そう します 。|Thank you, I will.
+
+@ akari0-where | akari | NEW
+> 今日[きょう] は どこ へ 行[い]きます か 。|Where are you going today?
+- ここ です 。|Here.
+= いい です ね 。 いい 駅[えき] です 。|Good choice. It’s a nice station.
+- 分[わ]かりません 。|I don’t know.
+= いい です ね 。 ゆっくり 、 どうぞ 。|That’s nice too. Take your time.
+
+@ akari0-wave | akari | NEW
+> 子[こ]ども が 電車[でんしゃ] に 「 バイバイ 」 と 言[い]いました 。|A child said “bye-bye” to my train.
+- かわいい です ね 。|That’s sweet.
+= はい 。 私[わたし] も 「 バイバイ 」 と 言[い]いました 。|Yes. I said “bye-bye” too.
+- よかった です ね 。|How nice for you.
+= はい 、 とても 。|Yes, very.
+
+@ akari0-hello | akari | NEW
+> お疲[つか]れさま です 。 今日[きょう] は どう です か 。|Hello again. How’s your day?
+- 元気[げんき] です 。|I’m good.
+= よかった です 。 私[わたし] も 元気[げんき] です 。|I’m glad. So am I.
+- 少[すこ]し 疲[つか]れました 。|I’m a little tired.
+= じゃあ 、 一緒[いっしょ] に 休[やす]みましょう 。|Then let’s have a rest together.
+
+@ sato0-first | sato | NEW | first
+> どうも 、 佐藤[さとう] です 。|Hello, I’m Satō.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 よろしく お願[ねが]いします 。|Nice to meet you. I hope we’ll see more of each other.
+- お仕事[しごと] は 何[なん] です か 。|What do you do?
+= 会社員[かいしゃいん] です 。|I work in an office.
+
+@ sato0-train | sato | NEW | do:wait,watch,board
+> 電車[でんしゃ] は まだ です か 。|Is the train still not here?
+- まだ です 。|Not yet.
+= そう です か 。 ありがとう ございます 。|I see. Thank you very much.
+- もう すぐ です 。|It’ll be here soon.
+= よかった 。|That’s good.
+
+@ sato0-coffee | sato | NEW
+> 朝[あさ] は 、 いつも コーヒー です 。|It’s always coffee for me in the morning.
+- 私[わたし] も です 。|Me too.
+= 同[おな]じ です ね 。|We’re the same.
+- 私[わたし] は お茶[ちゃ] です 。|I have tea.
+= お茶[ちゃ] も いい です ね 。|Tea’s good too.
+
+@ sato0-curry | sato | NEW
+> ナオ の カレー は おいしい です 。|Nao’s curry is delicious.
+- いい です ね 。|Sounds good.
+= はい 。 毎日[まいにち] 食[た]べたい です 。|It is. I’d like to eat it every day.
+- ナオさん ？|Nao?
+= 私[わたし] の パートナー です 。|My partner.
+
+@ sato0-tie | sato | NEW
+> ネクタイ 、 大丈夫[だいじょうぶ] です か 。|Is my tie all right?
+- はい 、 大丈夫[だいじょうぶ] です 。|Yes, it’s fine.
+= よかった 。 ありがとう ございます 。|That’s good. Thank you very much.
+- いい ネクタイ です ね 。|That’s a nice tie.
+= ありがとう ございます 。 プレゼント です 。|Thank you very much. It was a present.
+
+@ sato0-rest | sato | NEW
+> 明日[あした] は 休[やす]み です か 。|Do you have tomorrow off?
+- はい 、 休[やす]み です 。|Yes, I do.
+= いい です ね ！|Lucky you!
+- いいえ 、 仕事[しごと] です 。|No, I’m working.
+= お疲[つか]れさま です 。|Good luck with it.
+
+@ nao0-first | nao | NEW | first
+> ナオ です 。 食堂[しょくどう] の 人[ひと] です 。|I’m Nao. I work at the diner.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 また 来[き]て ください ね 。|Nice to meet you. Do come and see us.
+- 食堂[しょくどう] は どこ です か 。|Where’s the diner?
+= あそこ です 。 近[ちか]い です よ 。|Over there. It’s close by.
+
+@ nao0-eat | nao | NEW
+> もう 食[た]べました か 。|Have you eaten yet?
+- はい 、 食[た]べました 。|Yes, I have.
+= よかった です 。|I’m glad.
+- いいえ 、 まだ です 。|No, not yet.
+= じゃあ 、 おにぎり 、 どうぞ 。|Then here, have a rice ball.
+
+@ nao0-soup | nao | NEW
+> 新[あたら]しい スープ です 。 どう です か 。|This is a new soup. What do you think?
+- おいしい です ！|It’s delicious!
+= ありがとう ございます ！|Thank you very much!
+- 熱[あつ]い です ！|It’s hot!
+= あ 、 ゆっくり 、 ゆっくり 。|Oh, slowly, slowly.
+
+@ nao0-spicy | nao | NEW
+> 辛[から]い もの は 好[す]き です か 。|Do you like spicy food?
+- はい 、 好[す]き です 。|Yes, I do.
+= じゃあ 、 カレー です ね 。|Then it’s curry for you.
+- いいえ 、 あまり 。|No, not really.
+= じゃあ 、 スープ です ね 。|Then it’s soup for you.
+
+@ nao0-sato | nao | NEW
+> 佐藤[さとう] は 、 たくさん 食[た]べます 。|Satō eats a lot.
+- いい です ね 。|That’s nice.
+= はい 、 うれしい です 。|Yes, it makes me happy.
+- 何[なに] が 好[す]き です か 。|What does he like?
+= カレー です 。 毎日[まいにち] カレー です 。|Curry. It’s curry every day.
+
+@ nao0-cook | nao | NEW
+> 料理[りょうり] は 楽[たの]しい です 。|Cooking is fun.
+- 私[わたし] も 好[す]き です 。|I like it too.
+= いい です ね 。 今度[こんど] 、 一緒[いっしょ] に 。|Great. Let’s cook together sometime.
+- 難[むずか]しい です ！|It’s hard!
+= 大丈夫[だいじょうぶ] 。 卵[たまご] は 簡単[かんたん] です よ 。|Don’t worry. Eggs are easy.
+
+@ haruko0-first | haruko | NEW | first
+> はるこ です 。 本[ほん] と 電車[でんしゃ] が 好[す]き です 。|I’m Haruko. I like books and trains.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 よろしく お願[ねが]いします 。|Nice to meet you. I hope we’ll be friends.
+- 私[わたし] も 好[す]き です 。|I like them too.
+= 本当[ほんとう] です か 。 うれしい です 。|Really? I’m glad.
+
+@ haruko0-book | haruko | NEW
+> この 本[ほん] は おもしろい です 。|This book is good.
+- 何[なん] の 本[ほん] です か 。|What’s it about?
+= 秘密[ひみつ] です 。|It’s a secret.
+- 読[よ]みたい です 。|I’d like to read it.
+= はい 。 明日[あした] 、 どうぞ 。|All right. You can have it tomorrow.
+
+@ haruko0-tree | haruko | NEW
+> あの 木[き] は 、 私[わたし] の 友[とも]だち です 。|That tree is a friend of mine.
+- こんにちは 、 木[き]さん 。|Hello, tree.
+= いい です ね 。 木[き] も うれしい です 。|Lovely. The tree’s happy too.
+- 大[おお]きい です ね 。|It’s big.
+= はい 。 とても 大[おお]きい です 。|Yes. It’s very big.
+
+@ haruko0-photo | haruko | NEW
+> 写真[しゃしん] は 好[す]き です か 。|Do you like taking photos?
+- はい 、 好[す]き です 。|Yes, I do.
+= 私[わたし] も です 。 電車[でんしゃ] の 写真[しゃしん] です 。|Me too. I take photos of trains.
+- いいえ 、 あまり 。|No, not really.
+= じゃあ 、 一緒[いっしょ] に 電車[でんしゃ] を 見[み]ましょう 。|Then let’s just watch the trains together.
+
+@ haruko0-ice | haruko | NEW
+> アイス が 好[す]き です 。 冬[ふゆ] も 食[た]べます 。|I like ice cream. I eat it in winter too.
+- 寒[さむ]い です よ ！|But it’s cold!
+= はい 、 寒[さむ]い です 。 でも 、 おいしい です 。|Yes, it’s cold. But it’s delicious.
+- 私[わたし] も です 。|Me too.
+= 友[とも]だち です ね 。|Then we’re friends.
+
+@ haruko0-flower | haruko | NEW
+> 花[はな] の 名前[なまえ] は 、 長[なが]い です 。|Flowers have such long names.
+- この 花[はな] は 何[なん] です か 。|What’s this flower?
+= 今[いま] 、 本[ほん] を 見[み]ます 。 … 長[なが]い です 。|I’ll look in my book. …It’s long.
+- きれい です ね 。|They’re pretty.
+= はい 。 名前[なまえ] も きれい です 。|Yes. Their names are pretty too.
+
+@ haru0-first | haru | NEW | first
+> あ 、 こんにちは 。 ハル です 。|Oh, hello. I’m Haru.
+- はじめまして 。|Nice to meet you.
+= はじめまして 。 学生[がくせい] です 。|Nice to meet you. I’m a student.
+- 音楽[おんがく] です か 。|Is that music?
+= はい 。 音楽[おんがく] が 好[す]き です 。|Yes. I like music.
+
+@ haru0-song | haru | NEW
+> この 歌[うた] が 好[す]き です 。|I love this song.
+- いい 歌[うた] です ね 。|It’s a good song.
+= はい 、 とても 。|Yes, it really is.
+- 何[なん] の 歌[うた] です か 。|What’s it about?
+= 猫[ねこ] の 歌[うた] です 。|It’s about a cat.
+
+@ haru0-homework | haru | NEW
+> 宿題[しゅくだい] は まだ です 。|I haven’t done my homework yet.
+- 大丈夫[だいじょうぶ] です か 。|Are you all right?
+= はい 。 … たぶん 。|Yes. …Probably.
+- 私[わたし] も です 。|Me neither.
+= じゃあ 、 一緒[いっしょ] に 。|Then let’s do it together.
+
+@ haru0-phone | haru | NEW
+> スマホ は どこ です か 。 … あ 、 ここ です 。|Where’s my phone? …Oh, here it is.
+- よかった です ね 。|That’s good.
+= はい 、 よかった です 。|Yes, it is.
+- 手[て] です ね 。|It’s in your hand.
+= はい … 手[て] です 。|Yes… it’s in my hand.
+
+@ haru0-morning | haru | NEW | time:morning
+> おはよう … ございます 。 眠[ねむ]い です 。|Good… morning. I’m sleepy.
+- おはよう ございます 。|Good morning.
+= はい … おはよう ございます 。|Yes… good morning.
+- 私[わたし] も 眠[ねむ]い です 。|I’m sleepy too.
+= 朝[あさ] です ね … 。|That’s mornings for you…
+
+@ haru0-lunch | haru | NEW
+> お昼[ひる] は パン です 。 夜[よる] も パン です 。|Bread for lunch. Bread for dinner too.
+- パン が 好[す]き です か 。|Do you like bread?
+= はい 、 大好[だいす]き です 。|Yes, I love it.
+- 野菜[やさい] も どうぞ 。|Have some vegetables too.
+= はい … 明日[あした] 。|All right… tomorrow.
+
+@ sora0-first | sora | NEW | first
+> ソラ です ！ 七歳[ななさい] です ！|I’m Sora! I’m seven!
+- はじめまして 、 ソラさん 。|Nice to meet you, Sora.
+= はじめまして ！|Nice to meet you!
+- こんにちは 。|Hello.
+= こんにちは ！|Hello!
+
+@ sora0-train | sora | NEW
+> 電車[でんしゃ] 、 来[く]る ？|Is a train coming?
+- うん 、 来[く]る よ 。|Yes, it’s coming.
+= わあ ！|Yay!
+- まだ だ よ 。|Not yet.
+= じゃあ 、 待[ま]つ ！|Then I’ll wait!
+
+@ sora0-red | sora | NEW
+> 赤[あか]い 電車[でんしゃ] 、 見[み]た ？|Did you see the red train?
+- うん 、 見[み]た 。|Yes, I did.
+= いい な ！|Lucky you!
+- まだ 。|Not yet.
+= 急行[きゅうこう] だ よ ！ 速[はや]い よ ！|It’s the express! It’s fast!
+
+@ sora0-name | sora | NEW
+> ねえ 、 名前[なまえ] は ？|Hey, what’s your name?
+- 秘密[ひみつ] ！|It’s a secret!
+= えー ！|Aww!
+- ミケ です 。|I’m Mike.
+= えー ！ ミケ は 猫[ねこ] だ よ ！|What? Mike’s a cat!
+
+@ sora0-look | sora | NEW
+> 見[み]て ！ 一[いち] 、 二[に] 、 三[さん] ！|Watch! One, two, three!
+- すごい ！|Wow!
+= もう 一度[いちど] ！|One more time!
+- 上手[じょうず] だ ね 。|You’re good at that.
+= うん ！ 毎日[まいにち] する よ ！|Yep! I do it every day!
+
+@ sora0-animal | sora | NEW
+> ねえ 、 犬[いぬ] と 猫[ねこ] 、 どっち が 好[す]き ？|Hey, which do you like, dogs or cats?
+- 犬[いぬ] ！|Dogs!
+= やった ！ ソラ も 犬[いぬ] だ よ ！|Yay! I’m a dog too!
+- 猫[ねこ] ！|Cats!
+= ミケ だ ね ！|That’s Mike!

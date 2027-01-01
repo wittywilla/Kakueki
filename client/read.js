@@ -34,9 +34,9 @@ export function libraryPage(page, tab = 'stories') {
 }
 export function tapWord(info) {
   const id = info.item?.id, c = id && card(id);
-  const close = sheet(info.word, h('div.big' + (info.word.length > 6 ? '.long' : ''), { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), sayBtn(info.word), info.grammar && h('p.note', info.grammar.body),
+  const close = sheet(info.word, h('div.big' + (info.word.length > 6 ? '.long' : ''), { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), !info.quiet && sayBtn(info.word), info.grammar && h('p.note', info.grammar.body),
     id ? (c ? h('p.muted', known(id) ? 'You\'ve learned this word.' : 'This word is already in your reviews.') : h('button.btn.main.wide', { onclick: () => { record([{ item: id, skill: 'recognise', rating: 1, source: 'story' }]); toast(`${info.word} is now in your reviews.`); close(); } }, 'Add to my reviews')) : !info.grammar && h('p.muted', 'This one\'s just for the story. No need to learn it yet.'));
-  speak(info.word);
+  if (!info.quiet) speak(info.word);
 }
 export function reader(id) {
   const j = S.content.journeys.find(x => x.id === id); if (!j) return void (go('#/library'));

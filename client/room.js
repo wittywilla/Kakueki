@@ -4,11 +4,10 @@ import { THINGS, thingOf } from './things.js';
 import { roomScene, loadArt, picture, calm } from './room-scene.js';
 import { RAILS, LOOKS, START, STEP, railOf, railsFor, boxOf, nearest, findRoom, inRoom, move, putAway, repair, wrong } from './room-rules.js';
 import { owns, gifts, thingSheet, collectPage, ruby, mixed, fresh } from './collect.js';
-import { roomSound } from './room-sound.js';
 import { ROOMS, roomOf } from './house.js';
 import { wordSheet, walkCard, huntCard, walksIn, planSheet } from './house-guide.js';
 import { wardrobePage } from './wardrobe.js';
-import { effectsOn } from './sound.js';
+import { sfx } from './sound.js';
 
 // ---- saving ----
 // Kept on this device first, then sent. It belongs to the progress it was made with, so nothing from before a reset comes back. What couldn't be sent waits here, and the newest arrangement wins wherever it was made.
@@ -31,7 +30,7 @@ export function roomPage(page, part, sub) {
   page.classList.add('roompage'); document.body.classList.add('at-room'); sendRooms();
   const saved = roomAt('room') || START; let things = repair(saved.things, owns), look = { ...saved.look }, deco = false, room = roomOf(part) ? part : 'tatami', card = null, names = false, hand = null, undo = [], group = 'floor', timer = 0, alive = true, was = null;
   const said = h('p.rm-said', { role: 'status' }), now = h('p.rm-now'), bar = h('div.rm-bar'), tray = h('div.rm-tray', { hidden: true });
-  const scene = roomScene({ onThing: id => (deco ? null : card?.answer ? card.answer(id) : open(id)), onFixed: id => (deco ? null : card?.answer ? card.answer(id) : wordSheet(room, id)), onMike: () => { scene.react(['love', 'cheer', 'surprised', 'laugh'][Math.random() * 4 | 0]); if (effectsOn()) roomSound('purr'); }, onSay: t => { now.textContent = `Mike: ${t}`; } });
+  const scene = roomScene({ onThing: id => (deco ? null : card?.answer ? card.answer(id) : open(id)), onFixed: id => (deco ? null : card?.answer ? card.answer(id) : wordSheet(room, id)), onMike: () => { scene.react(['love', 'cheer', 'surprised', 'laugh'][Math.random() * 4 | 0]); sfx('purr'); }, onSay: t => { now.textContent = `Mike: ${t}`; } });
   const list = h('ul.rm-list'), box = h('details.rm-here', h('summary', 'Everything in this room'), list), doors = h('nav.rm-doors', { 'aria-label': 'Rooms' }), guide = h('div.rm-guide'), about = h('p.rm-about');
   add(page, h('div.rm-head', h('h1', 'My Room'), now), doors, scene.el, about, said, guide, bar, tray, box);
 
@@ -51,7 +50,7 @@ export function roomPage(page, part, sub) {
   // ---- just being there ----
   function open(id) {
     const x = thingOf(id), act = { sit: 'Ask Mike to sit here', nap: 'Tell Mike it\'s warm', eat: 'Call Mike for a snack', warm: 'Tell Mike it\'s warm', watch: 'Show Mike', play: 'Ask Mike to play' }[x.does];
-    thingSheet(x, { acts: [close => act && things.some(s => s[0] === id) && h('button.btn.wide', { type: 'button', onclick: () => { close(); if (scene.go(id)) { scene.look(scene.doing().x); if (x.sound) roomSound(x.sound); } } }, act), close => h('button.btn.wide', { type: 'button', onclick: () => { close(); decorate(true); pick(id); } }, 'Move it')] });
+    thingSheet(x, { acts: [close => act && things.some(s => s[0] === id) && h('button.btn.wide', { type: 'button', onclick: () => { close(); if (scene.go(id)) { scene.look(scene.doing().x); if (x.sound) sfx(x.sound); } } }, act), close => h('button.btn.wide', { type: 'button', onclick: () => { close(); decorate(true); pick(id); } }, 'Move it')] });
   }
   function tools() {
     fill(bar, deco ? [h('button.btn.main', { type: 'button', onclick: () => decorate(false) }, 'Done'), h('button.btn', { type: 'button', disabled: !undo.length && !hand, 'aria-keyshortcuts': 'Control+Z', onclick: back }, hand ? 'Put it back' : 'Undo'), hand && things.some(s => s[0] === hand.id) && h('button.btn', { type: 'button', onclick: away }, 'Put away')]
@@ -65,7 +64,7 @@ export function roomPage(page, part, sub) {
   // Every rail it could go on glows, where there's room.
   function marks() { const t = thingOf(hand.id), rest = things.filter(s => s[0] !== hand.id); fill(scene.mark, railsFor(t, rest, room).map(r => h('i', { class: 'rm-mark' + (r.id === hand.spot[1] ? ' on' : ''), style: `left:${r.x0}px;width:${r.x1 - r.x0}px;top:${r.hang ? r.y - 5 : r.y - 7}px` }))); }
   function put(spot) { const was0 = hand.from.find(s => s[0] === hand.id), near = was0 && railOf(was0[1], hand.from)?.in === room, next = move(near ? hand.from : putAway(hand.from, hand.id), spot); if (!next) return false; things = next; hand.spot = spot; draw(); marks(); scene.node(hand.id)?.classList.add('held'); return true; }
-  function drop(keep) { if (!hand) return; const { id, from } = hand, after = things; scene.node(id)?.classList.remove('held'); hand = null; fill(scene.mark); things = from; const same = JSON.stringify(from) === JSON.stringify(after); if (keep && !same) change(after, `${thingOf(id).name} is ${where(after.find(s => s[0] === id))}.`.replace(' is ,', ' is in place,')); else { draw(); tools(); drawTray(); said.textContent = ''; } if (keep && !same && effectsOn()) roomSound('pop'); }
+  function drop(keep) { if (!hand) return; const { id, from } = hand, after = things; scene.node(id)?.classList.remove('held'); hand = null; fill(scene.mark); things = from; const same = JSON.stringify(from) === JSON.stringify(after); if (keep && !same) change(after, `${thingOf(id).name} is ${where(after.find(s => s[0] === id))}.`.replace(' is ,', ' is in place,')); else { draw(); tools(); drawTray(); said.textContent = ''; } if (keep && !same) sfx('put-down'); }
   function away() { const id = hand.id, from = hand.from; hand = null; fill(scene.mark); things = from; change(putAway(from, id), `${thingOf(id).name} is back in the cupboard.`); }
   // The best place for a point in the room: the rail that's closest to it, and the nearest free spot along that.
   function aim(x, y) { const t = thingOf(hand.id), rest = hand.from.filter(s => s[0] !== hand.id), far = r => Math.abs(r.y - y) + Math.max(0, r.x0 - x, x - r.x1) * 1.2; for (const r of railsFor(t, rest, room).sort((a, b) => far(a) - far(b)).slice(0, 4)) { const q = nearest(hand.id, r.id, x, rest); if (q !== null && Math.abs(q - x) < 420 && put([hand.id, r.id, q])) return true; } return false; }

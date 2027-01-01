@@ -4,10 +4,10 @@ import { readFileSync, existsSync, mkdirSync } from 'node:fs';
 import { join } from 'node:path';
 import { QUESTS } from '../client/quests.js';
 import { MANGA } from '../client/manga-data.js';
+import { STATION_SCENES } from '../client/stamp-station.js';
 
 // Everything progress can be attached to: items, plus j: for stories and quests, s: for manga and animated quests.
 export const allIds = c => [...c.items.map(i => i.id), ...c.journeys.map(j => 'j:' + j.id), ...QUESTS.map(q => 's:' + q.id), ...MANGA.map(m => 's:' + m.id), ...spokenIds(c).map(id => 's:' + id)];
-// Conversations, radio episodes and newspaper articles. A copy of the course kept from an older version has none.
 // The little that saving progress needs to know about a course.
 export const slim = (c, moves, at = new Map(c.items.map((i, n) => [i.id, n]))) => ({
   rooms: { kinds: c.journeys.map(j => j.kind), stations: c.stations.map(s => [s.line, s.items.map(i => at.get(i))]), quests: QUESTS.map(q => q.id), talks: spokenIds(c) }, // what My Room counts. Stops name their words by number, which is much shorter
@@ -15,7 +15,8 @@ export const slim = (c, moves, at = new Map(c.items.map((i, n) => [i.id, n]))) =
   endings: { ...Object.fromEntries(MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']])), ...Object.fromEntries(spokenIds(c).map(id => [id, ['done']])), ...Object.fromEntries(QUESTS.map(q => [q.id, Object.keys(q.endings)])) },
   examInfo: Object.fromEntries(Object.entries(c.exams).map(([l, qs]) => [l, qs.reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
 });
-export const spokenIds = c => [...(c.spoken?.talks || []), ...(c.spoken?.radio || []), ...(c.spoken?.news || []), ...(c.spoken?.briefs || [])].map(t => t.id);
+// Conversations, radio episodes, newspaper articles and the special moments at My Station. A copy of the course kept from an older version has none.
+export const spokenIds = c => [...(c.spoken?.talks || []), ...(c.spoken?.radio || []), ...(c.spoken?.news || []), ...(c.spoken?.briefs || [])].map(t => t.id).concat(c.spoken?.station?.length ? STATION_SCENES : []);
 export const nameOf = i => i.word || i.phrase || i.char || i.title;
 
 // content/moves.txt: "old id -> new id" carries progress over, "old id -> -" retires something on purpose.

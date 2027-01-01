@@ -5,14 +5,13 @@ import { ROOMS, WALKS, roomOf } from './house.js';
 import { thingOf } from './things.js';
 import { ruby, mixed } from './collect.js';
 import { closeUp, MATS } from './room-scene.js';
-import { roomSound } from './room-sound.js';
-import { effectsOn } from './sound.js';
+import { effectsOn, sfx } from './sound.js';
 
 const say = ([ja, en]) => h('div.example', h('p', ruby(ja)), h('p.muted', en), sayBtn(plain(ja), 'Play the sentence'));
 // What something is called, how it's used, and a sentence with it.
 export function wordSheet(room, id) {
   const f = roomOf(room).fixed.find(f => f.id === id), pic = closeUp(room, f.box);
-  sheet(f.name, h('div.cl-one', pic, h('h2.cl-name', ruby(f.ja), sayBtn(plain(f.ja), `Hear ${f.name} in Japanese`)), h('p.cl-en', f.name), h('p', mixed(f.note)), say(f.ex), f.sound && h('div.cl-acts', h('button.btn.wide', { type: 'button', onclick: () => roomSound(f.sound) }, 'Hear what it sounds like'))));
+  sheet(f.name, h('div.cl-one', pic, h('h2.cl-name', ruby(f.ja), sayBtn(plain(f.ja), `Hear ${f.name} in Japanese`)), h('p.cl-en', f.name), h('p', mixed(f.note)), say(f.ex), f.sound && h('div.cl-acts', h('button.btn.wide', { type: 'button', onclick: () => sfx(f.sound) }, 'Hear what it sounds like'))));
 }
 
 // A walk: one step at a time, with a ring round what it's about. Gives back the card.
@@ -36,7 +35,7 @@ export function huntCard(room, things, { show, done }) {
     fill(box, h('p.rm-count', `Find it: ${total - todo.length} of ${total}`), h('h2.cl-name', ruby(it.ja), sayBtn(plain(it.ja), 'Hear the word')), note, h('details', h('summary', 'Choose from a list instead'), h('div.rm-bar', picks.map(x => h('button.btn', { type: 'button', onclick: () => answer(x.id) }, x.name)))), step); box.step = step; if (effectsOn()) speak(plain(it.ja)); if (focus) box.focus({ preventScroll: true });
   };
   function right(shown) { found = true; show(it.id); fill(note, h('strong', shown ? 'Here it is: ' : 'That\'s it: '), it.name, '. ', mixed(it.note)); box.querySelector('details').hidden = true; fill(box.step, h('button.btn.main', { type: 'button', onclick: () => next(true) }, todo.length ? 'Next' : 'Finish')); box.step.firstChild.focus({ preventScroll: true }); }
-  function answer(id) { if (found || !it) return; if (id === it.id) { if (effectsOn()) roomSound('ding'); return right(false); } const x = all.find(x => x.id === id); if (x) fill(note, 'That\'s ', ruby(x.ja), `, ${x.name.toLowerCase()}. Have another look.`); }
+  function answer(id) { if (found || !it) return; if (id === it.id) { sfx('ding'); return right(false); } const x = all.find(x => x.id === id); if (x) fill(note, 'That\'s ', ruby(x.ja), `, ${x.name.toLowerCase()}. Have another look.`); }
   box.answer = answer; next(); return box;
 }
 export const walksIn = room => WALKS.filter(w => w.room === room);

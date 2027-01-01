@@ -1,6 +1,6 @@
 // What can be put up at My Station: the drawings, the things to do there, and the sheet for choosing. My Station owns the places and the picture; it passes its PLACES in.
 // An arrangement is saved like a room, under the place "station", with things as [id, place, 0].
-import { h, fill, S, sheet } from './core.js';
+import { h, fill, jp, S, sheet } from './core.js';
 import { P, R, C, E, p, r, c, e, ln, tx, many, at, ring, steam, sakura, leaf, INK } from './room-draw.js';
 import { GOODS } from './goods.js';
 const RED = '#D9483B', GOLD = '#F2C14E', WOOD = '#B97B4A', WOOD2 = '#96603A', IRON = '#55585E', PAPER = '#FFFBEF';
@@ -43,7 +43,7 @@ export async function decorateStation(places, done) {
   draw(); close = sheet('Decorate the station', box); return close;
 }
 // Everything My Station's page needs: what to pass to its picture, and the button. The page is drawn again once the sheet closes, if anything moved.
-export function stationDecor(places) {
+export function stationDecor(places, ja) {
   const room = S.data.rooms?.find(r => r.place === 'station') || null;
-  return { things: stationThings(room), extras: stationExtras(room), button: h('button.btn', { type: 'button', onclick: async () => { let moved = false; await decorateStation(places, () => { moved = true; }); document.querySelector('#sheet-root dialog')?.addEventListener('close', () => moved && dispatchEvent(new Event('hashchange'))); } }, 'Decorate the station') };
+  return { things: stationThings(room), extras: stationExtras(room), button: h('button.btn', { type: 'button', onclick: async () => { let moved = false; await decorateStation(places, () => { moved = true; }); document.querySelector('#sheet-root dialog')?.addEventListener('close', () => moved && dispatchEvent(new Event('hashchange'))); } }, ja ? jp('駅[えき]を 飾[かざ]る') : 'Decorate the station') };
 }

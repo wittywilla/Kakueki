@@ -7,7 +7,7 @@ import { howEarned, reached, LOOKS } from './room-rules.js';
 import { loadArt, seasonNow } from './room-scene.js';
 import { goodPic, WEAR } from './good-pic.js';
 import { beep } from './card-more.js';
-import { roomSound } from './room-sound.js';
+import { sfx } from './sound.js';
 import { syncPill } from './card.js';
 
 export const owns = id => { const x = thingOf(id) || SHOP.find(s => s.id === id); return !!x && (x.price === 0 || S.data.wallet.owned.includes(id)); };
@@ -39,7 +39,7 @@ export function thingSheet(x, { acts = [], after } = {}) {
   const draw = () => {
     const mine = owns(x.id), need = (x.price || 0) - S.data.wallet.points, pic = goodPic(x, 'cl-big', true), wear = mine && WORN.includes(x.type), on = wear && (S.settings[x.type] || FIRST[x.type]) === x.id, use = LOOKS.includes(x.type) && mine;
     fill(box, pic, h('h2.cl-name', ruby(x.ja), sayBtn(said(x.ja), `Hear ${x.name} in Japanese`)), h('p.cl-en', x.name, x.rare && h('span.cl-rare', 'Rare')), h('p', mixed(x.note)), x.ex && h('div.example', h('p', ruby(x.ex[0])), h('p.muted', x.ex[1]), sayBtn(said(x.ex[0]), 'Play the sentence')),
-      h('div.cl-acts', x.type === 'beep' && h('button.btn.wide', { type: 'button', onclick: () => beep(x.id) }, 'Hear it'), wear && (on ? h('p.look', WEAR.includes(x.type) ? 'Mike\'s wearing it.' : 'In use.') : h('button.btn.main.wide', { type: 'button', onclick: async e => { e.currentTarget.disabled = true; await buy(x); draw(); box.querySelector('.btn')?.focus(); after?.(x); } }, WEAR.includes(x.type) ? 'Put it on Mike' : 'Use this')), use && h('a.btn.main.wide', { href: '#/room', onclick: () => close() }, 'Choose it in My Room'), x.sound && x.type !== 'beep' && mine && h('button.btn.wide', { type: 'button', onclick: () => { roomSound(x.sound); pic.classList.remove('ring'); void pic.offsetWidth; pic.classList.add('ring'); } }, 'Hear what it sounds like'), acts.map(f => f(() => close(), mine)),
+      h('div.cl-acts', x.type === 'beep' && h('button.btn.wide', { type: 'button', onclick: () => beep(x.id) }, 'Hear it'), wear && (on ? h('p.look', WEAR.includes(x.type) ? 'Mike\'s wearing it.' : 'In use.') : h('button.btn.main.wide', { type: 'button', onclick: async e => { e.currentTarget.disabled = true; await buy(x); draw(); box.querySelector('.btn')?.focus(); after?.(x); } }, WEAR.includes(x.type) ? 'Put it on Mike' : 'Use this')), use && h('a.btn.main.wide', { href: '#/room', onclick: () => close() }, 'Choose it in My Room'), x.sound && x.type !== 'beep' && mine && h('button.btn.wide', { type: 'button', onclick: () => { sfx(x.sound); pic.classList.remove('ring'); void pic.offsetWidth; pic.classList.add('ring'); } }, 'Hear what it sounds like'), acts.map(f => f(() => close(), mine)),
         mine ? null : x.price > 0 ? (need > 0 ? h('p.look', `${short(x.price)} pt. You need ${short(need)} more, which is about ${short(Math.ceil(need / EARN.answer))} answers. It'll always be here.`) : [h('p.look', `You have ${short(S.data.wallet.points)} points.`), h('button.btn.main.wide', { type: 'button', 'data-lock-hint': 'spend', onclick: async e => { e.currentTarget.disabled = true; await buy(x); draw(); box.querySelector('.btn')?.focus(); after?.(x); } }, `Get it for ${short(x.price)} pt`)]) : h('p.look', costLine(x), '. There\'s no time limit.')));
   };
   loadArt(thingOf(x.id)?.w ? [x.id] : []).catch(() => {}).then(() => { draw(); close = sheet(x.name, box); fresh.delete(x.id); }); return box;

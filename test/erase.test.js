@@ -118,7 +118,7 @@ test('with parental controls, the PIN is needed as well as the password', async 
 });
 // Sounds, looks, and what's been asked about already.
 // The tables are the ones in docs/STAMPS.md, for as long as stamps are on a branch of their own.
-const DEVICE = ['kk-voices', 'kk-mute', 'kk-sfx', 'kk-clock', 'kk-untimed', 'kk-hearing', 'kk-hearing-no', 'kk-hearing-asked', 'kk-keys', 'kk-ime', 'kk-tate', 'kk-scenery', 'kk-tutor', 'kk-motion-note', 'kk-stamp-draft', 'kk-sv-'];
+const DEVICE = ['kk-voices', 'kk-mute', 'kk-sfx', 'kk-clock', 'kk-untimed', 'kk-hearing', 'kk-hearing-no', 'kk-hearing-asked', 'kk-keys', 'kk-ime', 'kk-tate', 'kk-scenery', 'kk-tutor', 'kk-motion-note', 'kk-stamp-draft', 'kk-sv-', 'kk-only-ja', 'kk-ride-level'];
 const STAMPS = `CREATE TABLE IF NOT EXISTS stamps(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, stamp TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID;
   CREATE TABLE IF NOT EXISTS stamp_designs(id TEXT PRIMARY KEY, stamp TEXT NOT NULL, created INTEGER NOT NULL, updated INTEGER NOT NULL) WITHOUT ROWID; CREATE TABLE IF NOT EXISTS stamp_pictures(id TEXT PRIMARY KEY, png BLOB NOT NULL, ts INTEGER NOT NULL);`;
 test('stamps go with a reset and a deletion, with the pictures nobody else has', async t => {
