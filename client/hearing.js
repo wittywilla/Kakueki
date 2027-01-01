@@ -3,10 +3,11 @@ import { h, fill, api, S } from './core.js';
 const BOX = 'kakueki-listening', where = f => `/api/listening/${f.name}?v=${f.sha256.slice(0, 12)}`, mb = b => Math.round(b / 1e6) + ' MB';
 let info = null, worker = null, waking = null, next = 1, broken = false; const waiting = new Map(), flag = on => { try { on === undefined || localStorage.setItem('kk-hearing', on ? '1' : '0'); return localStorage.getItem('kk-hearing'); } catch { return null; } };
 // The model needs about half a gigabyte of memory while it runs, so the smallest phones keep the lighter check.
-const able = () => 'caches' in self && typeof Worker === 'function' && typeof WebAssembly === 'object' && !(navigator.deviceMemory < 3);
+const inside = () => !!S.user?.inside, able = () => (inside() || 'caches' in self) && typeof Worker === 'function' && typeof WebAssembly === 'object' && !(navigator.deviceMemory < 3);
 export const askListening = async () => (info = await api('listening'));
-async function held() { if (!info?.files.length) return null; const box = await caches.open(BOX), all = await Promise.all(info.files.map(f => box.match(where(f)))); return all.every(Boolean) ? all : null; }
-export async function hearingState() { if (!able()) return 'unable'; if (broken) return 'broken'; try { await askListening(); } catch { return 'unknown'; } if (await held()) return 'here'; return info.ready ? 'offered' : info.available && S.user?.owner ? 'owner' : 'none'; }
+// The app that carries everything has the files beside it, so there's nothing to download and no second copy.
+async function held() { if (!info?.files.length) return null; if (inside()) { const all = await Promise.all(info.files.map(f => fetch('/listening/' + f.name))); return all.every(r => r.ok) ? all : null; } const box = await caches.open(BOX), all = await Promise.all(info.files.map(f => box.match(where(f)))); return all.every(Boolean) ? all : null; }
+export async function hearingState() { if (!able()) return 'unable'; if (broken) return 'broken'; try { await askListening(); } catch { return 'unknown'; } if (inside()) return info.files.length ? 'here' : 'none'; if (await held()) return 'here'; return info.ready ? 'offered' : info.available && S.user?.owner ? 'owner' : 'none'; }
 // Keeps the files. tell(done, total) follows along. Every byte is checked before anything is saved.
 async function keep(tell, signal) {
   const box = await caches.open(BOX), total = info.files.reduce((n, f) => n + f.bytes, 0); let done = 0; navigator.storage?.persist?.().catch(() => {});
@@ -23,7 +24,7 @@ export async function forget() { worker?.terminate(); worker = waking = null; aw
 const ask = (m, move = []) => new Promise((ok, no) => { const id = next++; waiting.set(id, { ok, no }); worker.postMessage({ ...m, id }, move); });
 // Starts the model if its files are here. Gives back false when they aren't, or when this device can't run it.
 export function wake() {
-  if (broken || !able() || flag() !== '1') return Promise.resolve(false);
+  if (broken || !able() || (inside() ? flag() === '0' : flag() !== '1')) return Promise.resolve(false);
   return waking ??= (async () => {
     if (!info) await askListening().catch(() => {}); const got = await held(); if (!got) return false; const parts = await Promise.all(got.map(r => r.arrayBuffer())), runtime = parts.pop(), model = parts.length > 1 ? await new Blob(parts).arrayBuffer() : parts[0]; // the runtime is always last, and a big model may come in pieces
     worker = new Worker('/hearing-worker.js', { type: 'module' }); worker.onmessage = ({ data: m }) => { const w = waiting.get(m.id); waiting.delete(m.id); if (m.error) w?.no(new Error(m.error)); else w?.ok('result' in m ? m.result : true); };
@@ -47,9 +48,9 @@ export function hearingBox({ onReady, short = false } = {}) {
   }
   async function show() {
     const s = await hearingState();
-    if (s === 'here') { if (flag() === null) flag(true); return flag() === '1' ? put(h('p', h('strong', 'Kakueki can hear every sound you make.'), ' It shows you which one to fix. Your voice never leaves this device.'), !short && btn(`Remove it (${size()})`, async () => { await forget(); show(); }, '.quiet')) : put(btn('Turn it on', () => { flag(true); show(); })); }
+    if (s === 'here') { if (flag() === null) flag(true); const off = () => { worker?.terminate(); worker = waking = null; flag(false); show(); }; return flag() === '1' ? put(h('p', h('strong', 'Kakueki can hear every sound you make.'), ' It shows you which one to fix. Your voice never leaves this device.'), !short && (inside() ? btn('Turn it off', off, '.quiet') : btn(`Remove it (${size()})`, async () => { await forget(); show(); }, '.quiet'))) : put(btn('Turn it on', () => { flag(true); show(); })); }
     if (s === 'offered' || s === 'owner') return put(h('p', h('strong', 'Want Kakueki to hear every sound?'), ' It can then show you which one to fix. ', h('small', `One download of ${size()}, kept on this device. Your voice never leaves it.`)), btn(`Add it (${size()})`, get));
-    if (short) return box.remove(); put(h('p.muted', s === 'none' ? 'Sound-by-sound listening isn\'t on this server yet. Its owner can add it.' : s === 'unknown' ? 'This needs a connection to your server.' : 'This device can\'t run sound-by-sound listening, so Kakueki uses a simpler check.'));
+    if (short) return box.remove(); put(h('p.muted', s === 'none' && inside() ? 'This copy of Kakueki doesn\'t have sound-by-sound listening, so it uses a simpler check.' : s === 'none' ? 'Sound-by-sound listening isn\'t on this server yet. Its owner can add it.' : s === 'unknown' && !inside() ? 'This needs a connection to your server.' : 'This device can\'t run sound-by-sound listening, so Kakueki uses a simpler check.'));
   }
   setTimeout(show); return box;
 }

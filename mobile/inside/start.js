@@ -1,9 +1,23 @@
-// Answers the app's requests inside the page. This first version only hands out the course; the rest follows.
-const real = globalThis.fetch.bind(globalThis), about = real('/local/about.json').then(r => r.json()), json = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'Content-Type': 'application/json' } });
-globalThis.fetch = async (input, init) => {
-  const url = new URL(input instanceof Request ? input.url : input, location.href); if (url.origin !== new URL(location.href).origin) return real(input, init);
-  if (url.pathname === '/api/status') return json({ user: { name: '', inside: true }, needsSetup: false, signup: false, version: (await about).version });
-  if (url.pathname === '/api/content') return real('/local/content.json');
-  if (url.pathname.startsWith('/strokes/')) return real('/local' + url.pathname);
-  return url.pathname.startsWith('/api/') ? json({ error: 'This part isn\'t ready yet.' }, 501) : real(input, init);
+// Stands in for a Kakueki server inside the page: the app asks as usual, and everything is answered from this device. Loaded before app.js.
+import { createStore } from './store.js';
+import { createStudy, Fail } from './study.js';
+import { createVoice } from './voice.js';
+const real = globalThis.fetch.bind(globalThis), here = new URL(location.href), file = async f => { const r = await real('/local/' + f); if (!r.ok) throw new Error(`${f} answered ${r.status}`); return r.json(); };
+const json = (x, status = 200) => new Response(JSON.stringify(x), { status, headers: { 'Content-Type': 'application/json' } }), line = createVoice('/voice.bin', real); let starting = null;
+const study = () => starting ??= Promise.all([file('course.json'), file('about.json')]).then(([course, about]) => createStudy({ course, about, file, store: createStore() })).catch(e => { starting = null; throw e; });
+// Asks the system not to clear progress when space runs low.
+try { navigator.storage?.persist?.().catch(() => {}); } catch {}
+
+async function say(q) {
+  const text = q.get('text') || '', kana = q.get('kana') || ''; if (!text || text.length > 400 || kana.length > 60 || !/^[ァ-ヶー'\/、]*$/.test(kana)) throw new Fail(400, 'Nothing to read out.');
+  const b = await line(text, kana, q.get('role')); if (!b) throw new Fail(404, 'There\'s no recording of this yet.'); return new Response(b, { headers: { 'Content-Type': 'audio/mpeg' } });
+}
+const sorry = e => (e?.name === 'VersionError' ? 'Your progress was saved by a newer version of Kakueki. Update the app to open it.' : e?.name === 'QuotaExceededError' ? 'There isn\'t enough free space on this device to save that. Make some room, then try again.' : 'Something went wrong on this device. Close Kakueki and open it again.');
+globalThis.fetch = async (input, init = {}) => {
+  const url = new URL(input instanceof Request ? input.url : input, here); if (url.protocol !== here.protocol || url.host !== here.host) return real(input, init);
+  if (/^\/strokes\/\w+\.json$/.test(url.pathname)) return real('/local' + url.pathname); if (!url.pathname.startsWith('/api/')) return real(input, init);
+  try {
+    const name = url.pathname.slice(5); if (name === 'content') return real('/local/content.json'); if (name === 'tts') return await say(url.searchParams);
+    return json(await (await study())(init.method || 'GET', name, init.body ? JSON.parse(init.body) : {}, url));
+  } catch (e) { if (!e.status) console.error(e); return json({ error: e.status ? e.message : sorry(e), inside: true }, e.status || 500); }
 };
