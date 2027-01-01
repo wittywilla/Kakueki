@@ -2,6 +2,8 @@
 
 Kakueki has two parts. The **server** runs on one computer and keeps your progress. The **app** is the server's web page, which you install from the browser on each device.
 
+Only studying on one computer? The [desktop app](DESKTOP.md) has both parts inside and needs no set-up.
+
 1. [Start the server](#1-start-the-server)
 2. [Create your account](#2-create-your-account)
 3. [Connect your other devices](#3-connect-your-other-devices)
