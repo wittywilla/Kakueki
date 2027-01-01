@@ -7,6 +7,7 @@ import { howEarned } from './stamps.js';
 import { stampPic } from './scenes.js';
 import { makeClock, clockFace, clockText, timeWords } from './clock.js';
 import { sfx } from './sound.js';
+import { here as spot } from './where.js';
 import { LEVELS, SECTION, TYPE, seg, rich, talk, playScript } from './exam.js';
 
 const LENGTH = { short: 'Short test', full: 'Full test' }, HOW = 'A, B and C would pass: C only just, B comfortably, and A with lots to spare. D is close, and E means this level needs more time.', ALL = 'ALL', nameOf = l => (l === ALL ? 'Overall test' : l + ' graded test');
@@ -87,7 +88,9 @@ function run(level, s) {
   // A timed test's clock never stops, and the server has the last word on it. Without one, time only counts while the page is open, and isn't shown.
   const live$ = h('p.vh', { role: 'status' }), timed = timer === 'on' && s.clock !== null, face = timed ? clockFace(h) : null, total = makeClock({ used: s.spent * 1000, gap: 5000 }), clock = !timed ? null : makeClock({ limit: s.limit * 1000, used: (s.limit - s.clock) * 1000, gap: Infinity, onTick: (_, left) => face.show(left ? clockText(left) : 'Time\'s up'), onEnd: () => timeUp(true), say: (t, left) => { live$.textContent = t; if (left <= 300000) sfx('time-soon'); } });
   const body = () => bodyOf(level, { ...s, answers: ans, read: [...read], at: i, spent: Math.floor(total.used() / 1000), timer }), note = () => { try { const { level: _, id, ...rest } = body(); localStorage.setItem(key(id), JSON.stringify(rest)); } catch {} };
-  const untimed = why => { if (timer !== 'on') return; timer = 'over'; clock?.stop(); face?.el.remove(); if (why) toast(why); };
+  // For problem reports: which question is open, and whether a clock is running that can't be stopped. Never the answer.
+  const mark = () => spot({ area: 'test', title: all ? `Overall test, round ${s.round}` : nameOf(level), level: all ? qs[i].id.slice(0, 2).toUpperCase() : level, id: qs[i].id, type: qs[i].type, step: i + 1, of: qs.length, runs: timer === 'on' });
+  const untimed = why => { if (timer !== 'on') return; timer = 'over'; mark(); clock?.stop(); face?.el.remove(); if (why) toast(why); };
   const save = () => { note(); if (sending) return void (again = true); sending = api('graded/save', body()).then(r => { if (!live || timer !== 'on') return; if (r.timer === 'over') untimed('Time had run out, so this test carries on without the clock.'); else if (r.clock !== null && Math.abs(clock.left() - r.clock * 1000) > 3000) clock.set((s.limit - r.clock) * 1000); }).catch(e => { if (e.status === 410 && live) { stop(); drop(s.id); toast(e.message); go('#/graded/' + level); } }).finally(() => { sending = null; if (again && live) { again = false; save(); } }); };
   const count = h('button.btn.quiet.gcount', { type: 'button', onclick: () => overview() }), stage = h('main.stage', { tabindex: -1 }), foot = h('footer.foot');
   const away = () => { if (document.hidden) { total.hold('away'); hush(); playing++; save(); } else { total.release('away'); if (timer === 'on') save(); } };
@@ -123,7 +126,7 @@ function run(level, s) {
     laying = false;
   }, relay = () => { if (!laying && live) lay(true); }; addEventListener('resize', relay);
   const draw = () => {
-    playing++; hush(); const me = playing, q = qs[i], prev = qs[i - 1], written = q.script && (q.written || read.has(q.id)), hidden = q.spokenOptions && !written; count.textContent = `${i + 1} / ${qs.length}`; count.setAttribute('aria-label', `Question ${i + 1} of ${qs.length}. Show all questions`);
+    mark(); playing++; hush(); const me = playing, q = qs[i], prev = qs[i - 1], written = q.script && (q.written || read.has(q.id)), hidden = q.spokenOptions && !written; count.textContent = `${i + 1} / ${qs.length}`; count.setAttribute('aria-label', `Question ${i + 1} of ${qs.length}. Show all questions`);
     const bs = q.options.map((t, n) => h('button.opt', { type: 'button', 'aria-pressed': String(ans[q.id] === n), onclick: () => { if (ans[q.id] !== n) sfx('write'); /* the same for every answer, so it gives nothing away */ ans[q.id] = n; bs.forEach((b, j) => b.setAttribute('aria-pressed', String(j === n))); save(); } }, h('span.key', n + 1), hidden ? `Option ${n + 1}` : rich(t)));
     const text = () => { read.add(q.id); save(); draw(); }, play = q.script && !q.written && h('div.row.hear', h('button.btn', { type: 'button', onclick: async () => { if (muted()) return toast('Sound is off. Turn it on in Settings, or read it instead.'); const id = ++playing; if (await playScript(q, () => live && id === playing) === false && live && id === playing && !written) text(); } }, 'Play audio'), !written && h('button.btn.quiet', { type: 'button', onclick: text }, 'Read it instead'));
     const title = h('h1.qtitle', { tabindex: -1 }, written ? q.type === 'utterance' ? 'What do you say?' : q.type === 'quick-response' ? 'Choose the best reply' : 'Read it and answer' : TYPE[q.type] || 'Choose the best answer');
