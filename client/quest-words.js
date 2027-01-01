@@ -4,4 +4,5 @@ export const QUEST_WORDS = {
 };
 // Amounts and times in figures, such as 85円 or 10時15分.
 const UNIT = { 円: ' yen', 分: ' minutes', 時: ' o\'clock' };
-export const wordHelp = t => { if (QUEST_WORDS[t]) return QUEST_WORDS[t]; const m = t.match(/^(\d+)(円|分|時)(?:(\d+)分|(半))?$/); return m ? (m[2] === '時' && (m[3] || m[4]) ? `${m[1]}:${m[4] ? '30' : m[3].padStart(2, '0')}` : m[1] + UNIT[m[2]]) : undefined; };
+import { FOOD_WORDS } from './food-words.js';
+export const wordHelp = t => { if (QUEST_WORDS[t] || FOOD_WORDS[t]) return QUEST_WORDS[t] || FOOD_WORDS[t]; const m = t.match(/^(\d+)(円|分|時)(?:(\d+)分|(半))?$/); return m ? (m[2] === '時' && (m[3] || m[4]) ? `${m[1]}:${m[4] ? '30' : m[3].padStart(2, '0')}` : m[1] + UNIT[m[2]]) : undefined; };
