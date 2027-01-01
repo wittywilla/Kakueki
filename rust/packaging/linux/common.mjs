@@ -67,7 +67,7 @@ ${a.about.map(p => `    <p>${xml(p)}</p>`).join('\n')}
 ${a.pictures.map(([f, t], i) => `    <screenshot${i ? '' : ' type="default"'}>\n      <image>https://raw.githubusercontent.com/wittywilla/Kakueki/v0.1.1-alpha/docs/images/${f}.webp</image>\n      <caption>${xml(t)}</caption>\n    </screenshot>`).join('\n')}
   </screenshots>
   <branding>
-    <color type="primary" scheme_preference="light">#8fd3f0</color>
+    <color type="primary" scheme_preference="light">${a.sky}</color>
     <color type="primary" scheme_preference="dark">#1b4b73</color>
   </branding>
   <content_rating type="oars-1.1"/>

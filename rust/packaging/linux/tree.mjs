@@ -14,9 +14,13 @@ const put = (path, text, mode = 0o644) => { const f = join(usr, path); mkdirSync
 put(`bin/${a.crate}`, readFileSync(resolve(o.program)), 0o755);
 for (const [from, to] of Object.entries(a.resources)) { const src = join(a.dir, from), dest = join(usr, 'lib', a.product, to); if (!existsSync(src)) throw new Error(`${src} is missing. Build the course first (npm run course).`); mkdirSync(dirname(dest), { recursive: true }); cpSync(src, dest, { recursive: true }); }
 put(`share/applications/${a.id}.desktop`, desktopEntry(a)); put(`share/metainfo/${a.id}.metainfo.xml`, metainfo(a));
-// Lite's own icons, if it has a set, or else the same ones.
-const own = join(a.dir, 'icons/linux'), icons = existsSync(own) ? own : join(root, 'desktop/build/linux');
-for (const f of readdirSync(icons).filter(f => /^(\d+)x\1\.png$/.test(f))) put(`share/icons/hicolor/${f.slice(0, -4)}/apps/${a.id}.png`, readFileSync(join(icons, f)));
+// Kakueki has a folder with every size. Lite has the files Tauri wants, and the small sizes are inside its Windows icon.
+const icon = (size, png) => { if (png.readUInt32BE(0) !== 0x89504e47 || png.readUInt32BE(16) !== size) throw new Error(`${a.product}'s ${size} icon isn't a picture of that size.`); put(`share/icons/hicolor/${size}x${size}/apps/${a.id}.png`, png); };
+if (a.name === 'kakueki') { const from = join(root, 'desktop/build/linux'); for (const f of readdirSync(from).filter(f => /^(\d+)x\1\.png$/.test(f))) icon(parseInt(f), readFileSync(join(from, f))); }
+else {
+  const ico = readFileSync(join(a.dir, 'icons/icon.ico')); for (let i = 0; i < ico.readUInt16LE(4); i++) { const e = 6 + 16 * i, at = ico.readUInt32LE(e + 12); icon(ico[e] || 256, ico.subarray(at, at + ico.readUInt32LE(e + 8))); }
+  icon(128, readFileSync(join(a.dir, 'icons/128x128.png')));
+}
 
 const doc = `share/doc/${a.crate}`; for (const f of ['LICENSE', 'LICENSE-CONTENT', 'CREDITS.md']) put(`${doc}/${f}`, readFileSync(join(root, f)));
 if (a.name === 'kakueki') put(`${doc}/LICENSE-onnxruntime`, readFileSync(join(root, 'third_party/onnxruntime/LICENSE')));

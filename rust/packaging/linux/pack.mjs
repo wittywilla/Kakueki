@@ -148,7 +148,7 @@ license: ${a.licence}
 website: ${SITE}
 source-code: ${REPO}
 issues: ${REPO}/issues
-icon: files/usr/share/icons/hicolor/512x512/apps/${a.id}.png
+icon: files/usr/share/icons/hicolor/256x256/apps/${a.id}.png
 grade: ${version.includes('-') ? 'devel' : 'stable'}
 confinement: strict
 compression: xz
