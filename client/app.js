@@ -25,6 +25,7 @@ import { reportIssue } from './report.js';
 import { serverPage } from './server.js';
 import { auth, accountButtons } from './account.js';
 import { tour } from './tour.js';
+import { todayCard } from './today.js';
 
 const TABS = [['', '路', 'Map'], ['games', '遊', 'Games'], ['library', '読', 'Read'], ['tests', '試', 'Tests'], ['progress', '録', 'Progress']];
 let line = null;
@@ -54,7 +55,7 @@ function home() {
   };
   const picker = h('nav.lines', { 'aria-label': 'Lines' }, Object.keys(LINES).map(id => h('button', { 'data-line': id, 'aria-pressed': String(id === line), onclick: e => { line = id; picker.querySelectorAll('button').forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); drawMap(); const n = nextStop(id); if (n) { const s = mkSign(n); signEl.replaceWith(s); signEl = s; } saveSettings({ line: id }); } }, id === 'KANA' ? 'Kana' : LINES[id].name.replace(' Line', ''))));
   const mkSign = s => sign(s, h('button.btn.main.wide', { onclick: () => startLesson(s.id) }, stationState(s).n ? 'Continue lesson' : 'Start lesson')); let signEl = next ? mkSign(next) : h('div');
-  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('div.greeting', h('section.hello', cat, h('div', bubble, tap)), ride(S.content.stations.filter(s => stationState(s).done).length)), courseNotice(), voiceNotice(), goalRing(), board, !kanaDone && !S.cards.size && h('a.btn.wide', { href: '#/placement' }, 'I already know some Japanese'), signEl), h('div.right', picker, map));
+  drawMap(); add(page, h('h1.vh', 'Map'), h('div.left', h('div.greeting', h('section.hello', cat, h('div', bubble, tap)), ride(S.content.stations.filter(s => stationState(s).done).length)), courseNotice(), voiceNotice(), S.cards.size > 0 && todayCard(), goalRing(), board, !kanaDone && !S.cards.size && h('a.btn.wide', { href: '#/placement' }, 'I already know some Japanese'), signEl), h('div.right', picker, map));
   add(page, h('div.homefoot', donateLine(), plateLine('#/settings/ai')));
 }
 function station(id) {
