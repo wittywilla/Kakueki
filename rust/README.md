@@ -4,28 +4,57 @@ This folder is where Kakueki moves from Node and Electron to Rust. It shows the 
 
 ## Where it stands
 
-GitHub built it and tried its window on six kinds of computer on 1 January 2027 ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53187284130)):
+The course parser, downloads, the owner's page and the voice programs (stages A to D below) are now joined with the desktop app. On 1 January 2027 that passed on one Mac with an M-series chip: all the Rust tests, 106 tests that mostly compare it with Node, and every window test. **GitHub hasn't run the joined version yet.**
 
-| System | Window test | Download | Problems found |
-|---|---|---|---|
-| Mac, M-series | passed | 7.8 MB `.dmg` | none |
-| Mac, Intel | passed | still being built when this was written | none so far |
-| Windows x64 | passed | 7.0 MB installer | no microphone on that machine, so recording wasn't tested |
-| Windows ARM | passed | 6.7 MB installer | the same |
-| Linux x64 | passed, with one failure | 8.1 MB `.deb`, 133.5 MB `.AppImage` | the page couldn't save a file; no shared memory |
-| Linux ARM | passed, with one failure | 8.1 MB `.deb`, 128.8 MB `.AppImage` | the same |
+The last version GitHub ran was the desktop app before the joining ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53197234331)):
 
-"Passed" covers the first screen, an account, a saved answer, three window sizes, links, no commands for the page, one copy at a time, and everything still there after a restart. That run played no sound, because it was given no voice.
+| System | Result |
+|---|---|
+| Mac, M-series and Intel | everything passed, including the finished apps and a real question box |
+| Linux x64 and ARM | the window tests, a real question box and the AppImage passed. On a clean Ubuntu 22.04 the `.deb` took the Electron version's place, but couldn't record |
+| Windows x64 and ARM | failed: the server started, but never answered |
 
-Since then, and **not yet run on Windows or Linux**:
+Both failures have a fix that GitHub still has to try:
 
-- Saving a file on Linux should work. The app was refusing the link, so "save your recovery code as a file" would have done nothing.
-- The window test now fails if anything doesn't work. It also records from a pretend microphone, plays an MP3, and checks that slowed sound keeps its pitch.
+- **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn. It can't be tried on a Mac.
+- **Recording on a clean Linux:** WebKitGTK needs `gstreamer1.0-plugins-bad`, which the package now asks for.
+
+Not tried anywhere yet: the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
 
 Still to solve on Linux:
 
 - **The portable app is as big as Electron's**, because an AppImage has to carry WebKitGTK and GStreamer. A plain `.tar.gz` that uses the system's own WebKitGTK would be about 8 MB, but that has to be installed first.
 - **The listening model can't share memory**, so it uses one processor core. On the Mac that made it three times slower. Running the model in Rust would avoid it.
+
+## The desktop app
+
+It does what `docs/DESKTOP.md` says the Electron app does, with the same words and the same file names: an installed and a portable version, the menus, another Kakueki server, the window's place and size, and the same questions when something is wrong.
+
+**Its name and its folder.** It's called Kakueki, and its id is `app.kakueki.desktop`, the same as before, so a Mac sees a new version of the same app. Its data goes in a folder named after the id, which is never the Electron app's folder, `Kakueki`:
+
+| | This app | The Electron app |
+|---|---|---|
+| Mac | `~/Library/Application Support/app.kakueki.desktop` | `~/Library/Application Support/Kakueki` |
+| Windows | `%APPDATA%\app.kakueki.desktop` | `%APPDATA%\Kakueki` |
+| Linux | `~/.local/share/app.kakueki.desktop` | `~/.config/Kakueki` |
+| Portable | `Kakueki Data`, next to the app | the same folder |
+
+**Moving from Electron.** The first time it opens with no progress of its own, it looks for the old folder. It copies everything in `data` to a new place, checks the copy for damage, and only then uses it. The old folder is only read, and a test compares every file before and after. If the old app is open, it asks for it to be closed first. Accounts, passwords, progress and the voice come over. People sign in once more, because sign-ins belong to the old browser engine. Settings kept by the page itself, and the listening model, are fetched or chosen again.
+
+A portable folder is used where it is. Before the first start with it, a copy called `before-the-new-app.db` goes with the other backups.
+
+**Installing over Electron.** The Windows installer (not tried yet) and the `.deb` take the old app away and leave its folder of progress. On a Mac, the new app replaces the old one in Applications.
+
+**Restarting.** Restart and Restore on the owner's page work in the app. A new server opens only when the old one has closed its files, because two with the same progress open could damage it. Connections hold the server loosely, so a request that never finishes arriving can't keep the old one alive.
+
+**In a Flatpak or Snap** the app can't see Downloads, so it asks where a file should go, through the system's own box. A Flatpak that may read `~/.config/Kakueki` can bring the Electron app's progress over. In a Snap, someone would have to download a backup from the old app, put it in `data/backups` in the new app's folder, and restore it on the owner's page. None of this has been tried yet.
+
+**What differs from Electron:**
+
+- A portable copy on a Mac keeps its progress beside it, but WebKit keeps the sign-in in `~/Library/WebKit`. On another Mac you sign in again.
+- Windows needs WebView2. The installer fetches it if it's missing. The portable version can't, so it says what's needed and offers Microsoft's page.
+- The server is part of the app, not a program beside it. If it can't open its files, the app says so and leaves them as they are.
+- The right-click menu is the system's own.
 
 ## Measured on one Mac
 
@@ -56,16 +85,16 @@ Neither has the voice in it. The trial's server does less than Node's, which hel
 ### 1. Microphone
 
 - **Mac: works, with a pretend microphone.** `getUserMedia`, `MediaRecorder` (it gives AAC in MP4) and the live level all work. The app allows the microphone and refuses the camera. "Say this" accepted the right word six times out of six and turned down a different word. **Not tested:** a real voice, and the question macOS asks the first time, which needs a person. The text for that question is in `app/Info.plist`.
-- **Windows: not tested.** The GitHub machines had no microphone, so `getUserMedia` answered `NotFoundError`. The next run uses Chromium's pretend one.
-- **Linux: allowed, with a pretend microphone.** On Ubuntu 22.04, x64 and ARM, WebKitGTK has media streams and the app gets a sound track. It works only because the app [turns them on](https://webkitgtk.org/reference/webkit2gtk/2.42.4/property.Settings.enable-media-stream.html) and answers the permission question itself, which Tauri doesn't do. **Not tested:** hearing and recording, a real microphone, and other kinds of Linux. [People have reported](https://github.com/tauri-apps/tauri/discussions/8426) packages built without media streams.
+- **Windows: works, with a pretend microphone.** It hears and records, as WebM with Opus. **Not tested:** a real microphone, and the question Windows may ask.
+- **Linux: works, with a pretend microphone.** On Ubuntu 22.04, x64 and ARM, WebKitGTK hears and records, as AAC in MP4. It works only because the app [turns them on](https://webkitgtk.org/reference/webkit2gtk/2.42.4/property.Settings.enable-media-stream.html) and answers the permission question itself, which Tauri doesn't do. **Not tested:** a real microphone, and other kinds of Linux. [People have reported](https://github.com/tauri-apps/tauri/discussions/8426) packages built without media streams.
 
 **The way round, if it's needed:** record in Rust with `cpal` and send the sound to the page over the local server. It would take roughly 150–250 lines of Rust (choose a device, convert to 16 kHz mono, start, stop, send the level), a small change in `client/ear.js` to take sound from there, a Linux-only permission switch in the app, and tests with real devices. The grading needs no change: it already works on plain 16 kHz samples.
 
 ### 2. The voice
 
 - **Mac: works.** MP3 clips play at 0.6, 0.75, 1 and 1.15 times the speed and the pitch stays put (329–334 Hz, 334 Hz as recorded). With pitch correction turned off on purpose it falls to 199 Hz, so the test can tell. Parts of a clip can be asked for (206). A clip starts after 24–50 ms, against about 1 ms in Electron, and the very first after 194 ms against 78 ms. One start took a second, with pitch correction off, which Kakueki never does.
-- **Windows: not tested.**
-- **Linux: not tested.** WebKitGTK plays sound through GStreamer. MP3 needs `gstreamer1.0-plugins-good` (`mpg123`) or `gstreamer1.0-libav`; changing speed without changing pitch needs `scaletempo`, in `plugins-good`; sound out needs `gstreamer1.0-pulseaudio`, `gstreamer1.0-alsa` or PipeWire's plugin; recording may need `plugins-bad`. The `.deb` asks for base and good. An AppImage has to carry them, and that, with WebKitGTK, makes it about 130 MB.
+- **Windows: works.** An MP3 plays, and slowed sound keeps its pitch.
+- **Linux: works**, with the same test, and a pretend loudspeaker. WebKitGTK plays sound through GStreamer. MP3 needs `gstreamer1.0-plugins-good` (`mpg123`) or `gstreamer1.0-libav`; changing speed without changing pitch needs `scaletempo`, in `plugins-good`; sound out needs `gstreamer1.0-pulseaudio`, `gstreamer1.0-alsa` or PipeWire's plugin; recording may need `plugins-bad`. The `.deb` asks for base and good. An AppImage has to carry them, and that, with WebKitGTK, makes it about 130 MB.
 
 ### 3. Japanese text and pictures
 
@@ -86,8 +115,8 @@ Neither has the voice in it. The trial's server does less than Node's, which hel
 ### 6. Size, and running without installing
 
 - **Mac: partly.** The app runs from anywhere and progress can sit beside it, but WebKit always keeps its own data (the sign-in and the offline copy) in `~/Library/WebKit`. On another Mac you would sign in again.
-- **Windows: the installer builds, and nobody has run it.** Web data sits beside the progress, as the window test shows, so a portable copy should be possible. It needs WebView2. [Microsoft says](https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution) it comes with Windows 11 and is on most Windows 10 computers, but not all. The trial's installer downloads it if it's missing. A portable copy can't, so it must say what's needed, or carry a fixed version (well over 100 MB).
-- **Linux: both files build, and nobody has installed them.** The AppImage is portable but about 130 MB. The `.deb` needs WebKitGTK 4.1, so Ubuntu 22.04 or Debian 12 at the oldest.
+- **Windows:** the portable version is one file with everything in it. The first time, it unpacks its pages into `Kakueki Data`. It needs WebView2. [Microsoft says](https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution) it comes with Windows 11 and is on most Windows 10 computers, but not all. The installer downloads it if it's missing. The portable copy says what's needed.
+- **Linux:** the AppImage is portable but about 130 MB. The `.deb` needs WebKitGTK 4.1, so Ubuntu 22.04 or Debian 12 at the oldest.
 
 ### 7. The rest of the server
 
@@ -97,7 +126,7 @@ What's left is under "What comes next".
 
 ## What comes next
 
-Each row can have its own branch. Rows A to E can all be done at the same time, because each owns its files. The slots are already there: `server/src/lib.rs` passes any request it doesn't know to `admin.rs`, `downloads.rs` and `engines.rs`, and `Server::teach` swaps the course while it runs.
+A to D are done and joined. `server/src/lib.rs` passes any request it doesn't know to `admin.rs` and `downloads.rs`, and `Server::teach` swaps the course while it runs.
 
 | | Stage | Owns | Risky parts |
 |---|---|---|---|
@@ -110,19 +139,25 @@ Each row can have its own branch. Rows A to E can all be done at the same time, 
 | G | One program file for servers, and updates | a new crate, `program/` | Needs B and C. Node swaps its own source files; a program has to be replaced whole, and checked first. |
 | H | Node's own tests, all of them, against the Rust server | `test/` | Needs everything. Then `server/` and `desktop/` can go. |
 
-Rules that keep them apart: each stage adds its own `test/<stage>.test.js`, using `test/pair.mjs`. Only `mod` lines, `Cargo.toml` and `Cargo.lock` are shared, and those are easy to merge. Anything else needed in `lib.rs`, `study.rs`, `learn.rs` or `accounts.rs` goes through whoever owns the main branch of this work.
+Left over from A to D, and not connected yet:
+
+- The course is still made by `tools/course.mjs`. `course/` gives the same bytes, and stage F connects it, along with moving the progress of renamed items.
+- Opening Kakueki to the home network, and the link for phones: the code is in `home.rs`, and stage G uses it. The owner's page says nothing about them until then.
+- Updates from the owner's page.
 
 ## How it's built
 
 - `server/` is a library with no window in it. `Server::answer` takes a request and gives a response, and `http.rs` is a thin layer that puts it on a port. Phones or a plain server program could use the same library.
-- `app/` is the window.
+- `app/` is the window. `rules.rs` has its decisions, `carry.rs` the move from Electron, `ask.rs` its questions and `menu.rs` its menu.
+- `program/` is Kakueki for servers, in one file. It has the owner's page, downloads and voice programs. Hosting settings and updates ([UPDATES.md](UPDATES.md)) are still to come.
+- `pack/` puts the pages and the course inside a program, for `program/` and the portable Windows app.
 - `tools/course.mjs` **is JavaScript.** It reads the course with the code Node uses and writes it to one JSON file at build time. No JavaScript from `server/` is in the app. This is a shortcut: lessons can't be changed in the app until the parser is moved.
 
 **A random local port, not an address of our own.** The page is at `http://127.0.0.1:2xxxx`, like the Electron app, and the port is remembered because the browser keeps its data by address. Sign-in cookies, the offline copy and isolation all work there without changing the client. An address like `kakueki://` would hide the port from other programs on the computer, but cookies and service workers aren't dependable there in WebKit, and each system treats it differently. Other programs can reach the port, as they can today, and still have to sign in.
 
 **Safety.** The page can't use any of the app's commands, and the tests try seven. Links open in the browser, other pages can't load inside the window, only the microphone is allowed, and a second start shows the first window.
 
-**Licences.** All 428 crates in the lock file, for every system, allow use in an MPL-2.0 project: MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar. A release would have to list them.
+**Licences.** All 481 crates in the lock file, for every system, allow use in an MPL-2.0 project: MIT, Apache-2.0, BSD, ISC, Zlib, Unicode-3.0, MPL-2.0 and similar. A release would have to list them.
 
 ## Build and run it
 
@@ -131,19 +166,24 @@ You need Rust 1.95, Node 24 and, on Linux, the packages named in `.github/workfl
 ```bash
 npm ci
 npm run course
-npm run tauri -- build --bundles app
+npm run build
 ```
 
-On a Mac the app is then in `target/release/bundle/macos`. It's called Kakueki Trial and keeps its own data, apart from a real Kakueki. It has no voice in it. To run only the server: `cargo run --example serve`.
+The finished files are then in `dist`, with the names people know. To run only the server: `cargo run -p kakueki-program`.
+
+**Be careful on a computer where you use Kakueki.** A finished app opens your real progress. Test builds never do: they need a folder of their own.
 
 The tests:
 
 ```bash
 cargo test
-node --test test/compare.test.js
-cargo build --release -p kakueki-trial --features drive,tauri/custom-protocol --target-dir target/drive
-node test/smoke.mjs --app target/drive/release/kakueki-trial
+cargo build -p kakueki-server -p kakueki-course --examples && cargo build -p kakueki-program && node --test test/*.test.js
+cargo build --release -p kakueki --features drive,tauri/custom-protocol --target-dir target/drive
+node test/smoke.mjs --app target/drive/release/kakueki
+node test/inside.mjs --app target/drive/release/kakueki
 ```
+
+`smoke.mjs` is a first visit. `inside.mjs` tries the menus, another server, restarting and restoring from the owner's page, moving from Electron, and things going wrong. On GitHub, `packaged.mjs` also opens the finished files as people get them, and `clean-linux.sh` installs the `.deb` over the released Electron version on a clean Ubuntu and Debian.
 
 `test/deep.mjs` measures the voice, "Say this", the listening model and the screens, and `test/measure.mjs` measures start time and memory on a Mac. The `drive` feature is a way in for tests: it's muted, uses a pretend microphone, and is never in the real app.
 
@@ -151,10 +191,8 @@ node test/smoke.mjs --app target/drive/release/kakueki-trial
 
 Nothing outside this folder was changed. A real move would need:
 
-- `client/speak.js`: the advice for a blocked microphone looks for `Electron/` in the browser's name, so a Tauri app gets the advice for browsers. `status` already says `desktop: true`, which is a better sign.
+- `docs/DESKTOP.md`: the folders above, smaller downloads, WebView2 on Windows, no AppImage advice about Chromium's sandbox, and moving from the older version. "How it works", "Build it yourself" and the signing secrets need rewriting.
+- The README and the release workflow, when Electron goes. Until then, the version in `rust/Cargo.toml` has to match `package.json`, and the build stops if it doesn't.
 - `client/`: hide the server page's links when the server hasn't got those routes yet.
-- `server/index.js`: two small bugs in Node today. `POST /api/reviews` answers 500 if the list has a `null` in it, and `POST /api/exam` does for the level `constructor`. Rust skips the first and answers 404 to the second.
-- `docs/DESKTOP.md`, the README and the release workflow, when Electron goes.
-- Moving people over: the Rust app opens a copy of a 0.1.1 data folder with progress intact, and Node can open it afterwards. Nobody has yet written the part that finds the Electron app's folder. They'd have to sign in once more.
 
-Not in the trial: connecting to another Kakueki server, the Electron app's menus, backups, updates and the server page.
+`client/speak.js` and two small bugs in the Node server are being fixed on another branch.

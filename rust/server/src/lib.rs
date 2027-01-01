@@ -2,14 +2,19 @@
 //! `Server::answer` takes a request and gives a response. It knows nothing about sockets or windows, so an app, a server
 //! program or a phone can share it. `http::serve` puts it on a local port.
 pub mod accounts;
-mod admin;
+pub mod admin;
+mod backups;
+pub mod beat;
 pub mod course;
 pub mod db;
 mod downloads;
-mod engines;
+pub mod engines;
+pub mod fetch;
 pub mod fsrs;
+pub mod home;
 pub mod http;
 mod learn;
+pub mod log;
 mod study;
 pub mod voice;
 
@@ -17,7 +22,8 @@ use accounts::{digest, hex, random};
 use course::Content;
 use rusqlite::{Connection, params};
 use serde_json::{Map, Value, json};
-use std::{fs, path::{Path, PathBuf}, sync::{Arc, Mutex, MutexGuard, RwLock}, time::{SystemTime, UNIX_EPOCH}};
+use tokio::sync::watch;
+use std::{fs, path::{Path, PathBuf}, sync::{Arc, Mutex, MutexGuard, RwLock, OnceLock}, time::{SystemTime, UNIX_EPOCH}};
 
 pub type AnyError = Box<dyn std::error::Error + Send + Sync>;
 /// 'wasm-unsafe-eval' lets the speech model run. It doesn't allow any other kind of eval.
@@ -33,7 +39,7 @@ pub(crate) fn text(v: &Value, k: &str) -> String { match &v[k] { Value::String(s
 /// A refusal, with words for the person.
 #[derive(Debug)] pub struct Fail { pub status: u16, pub say: String }
 impl Fail { pub fn new(status: u16, say: impl Into<String>) -> Self { Fail { status, say: say.into() } } }
-impl From<rusqlite::Error> for Fail { fn from(e: rusqlite::Error) -> Self { eprintln!("{e}"); Fail::new(500, "Something went wrong on the server. Its log will have the details.") } }
+impl From<rusqlite::Error> for Fail { fn from(e: rusqlite::Error) -> Self { log::error(e); Fail::new(500, "Something went wrong on the server. Its log will have the details.") } }
 
 /// Where everything is.
 pub struct Config { pub client: PathBuf, pub course: PathBuf, pub strokes: PathBuf, pub data: PathBuf, /** More places to look for the voice and the listening model. */ pub voice: Vec<PathBuf>, pub desktop: bool, /** Lets the page share memory between threads. Only a measurement turns it off. */ pub isolated: bool }
@@ -46,21 +52,28 @@ impl Response {
     fn with(mut self, k: &'static str, v: impl Into<String>) -> Self { self.headers.push((k, v.into())); self }
 }
 
-pub struct Server { conf: Config, content: RwLock<Arc<Content>>, voice: Option<voice::Voice>, db: Mutex<Connection>, secret: String, tries: accounts::Tries }
+pub struct Server { conf: Config, content: RwLock<Arc<Content>>, downloads: Arc<downloads::Downloads>, programs: OnceLock<engines::Voices>, db: Mutex<Connection>, tries: accounts::Tries, admin: admin::Admin, pub(crate) stopped: tokio::sync::Notify, /** Goes last, once everything above is closed. */ end: watch::Sender<()> }
+/// Ends when a server is completely gone.
+pub struct Gone(watch::Receiver<()>);
+impl Gone { pub fn yet(&self) -> bool { self.0.has_changed().is_err() } pub async fn wait(mut self) { while self.0.changed().await.is_ok() {} } }
 #[derive(Clone)] pub(crate) struct User { id: i64, name: String, settings: Map<String, Value> }
-/// A request that nothing in `route` knows. Each area (admin, downloads, engines) looks at it in turn.
-#[allow(dead_code)] // until the areas are filled in
+/// A request that nothing in `route` knows. Each area (admin, downloads) looks at it in turn.
 pub(crate) struct Ask<'a> { pub r: &'a Request, /** Like "GET /api/status". */ pub key: String, pub query: &'a str, /** Whoever is signed in. */ pub user: &'a User, /** Their session, for things that need the password again. */ pub token: &'a str }
 
 impl Server {
     pub fn open(conf: Config) -> Result<Server, AnyError> {
-        let content = Content::load(&conf.course, &conf.strokes)?; let db = db::open(&conf.data)?;
-        let saved = db::one(&db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from));
-        let secret = match saved { Some(s) => s, None => { let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; v } };
-        let dirs: Vec<_> = [conf.data.join("recordings")].into_iter().chain(conf.voice.iter().cloned()).collect(); let voice = voice::Voice::find(&dirs, &content.rules.voice.file);
-        Ok(Server { conf, content: RwLock::new(Arc::new(content)), voice, db: Mutex::new(db), secret, tries: Default::default() })
+        let content = Content::load(&conf.course, &conf.strokes)?; backups::begin(&conf.data)?; let db = db::open(&conf.data)?; salts(&db)?; // now, so every backup has it
+        let downloads = downloads::Downloads::open(&conf.data, &conf.voice);
+        Ok(Server { conf, content: RwLock::new(Arc::new(content)), downloads, db: Mutex::new(db), tries: Default::default(), admin: Default::default(), stopped: Default::default(), programs: OnceLock::new(), end: watch::channel(()).0 })
     }
-    pub fn voice_clips(&self) -> usize { self.voice.as_ref().map_or(0, |v| v.clips()) }
+    /// Ends `http::serve`, after the answers being made now. Whoever started it decides whether to open the server again.
+    pub fn stop(&self) { self.stopped.notify_one(); }
+    /// For knowing when this server has closed its files and stopped its voice programs. Only then can another one open the same folder.
+    pub fn gone(&self) -> Gone { Gone(self.end.subscribe()) }
+    /// Gives the server its voice programs, from `engines::set_up`. Only the first time counts.
+    pub fn with_programs(&self, v: engines::Voices) { let _ = self.programs.set(v); }
+    pub(crate) fn programs(&self) -> &engines::Voices { self.programs.get_or_init(|| engines::Voices::none(&self.conf.data)) }
+    pub fn voice_clips(&self) -> usize { self.downloads.voice().map_or(0, |v| v.clips()) }
     pub fn items(&self) -> usize { self.content().items.len() }
     /// The course as it is now. Hold on to one copy for a whole answer, because `teach` can change it at any time.
     pub(crate) fn content(&self) -> Arc<Content> { self.content.read().unwrap_or_else(|e| e.into_inner()).clone() }
@@ -79,7 +92,7 @@ impl Server {
     }
 
     fn api(&self, r: &Request, path: &str, query: &str) -> Result<Response, (Fail, bool)> {
-        let token = self.token(r); let user = match &token { Some(t) => self.user(t).map_err(|e| (e, false))?, None => None };
+        let _in = self.admin.gate.enter(); let token = self.token(r); let user = match &token { Some(t) => self.user(t).map_err(|e| (e, false))?, None => None };
         let open = matches!((r.method.as_str(), path), ("GET", "/api/status") | ("POST", "/api/signup" | "/api/salt" | "/api/recover" | "/api/login" | "/api/logout"));
         if user.is_none() && !open { return Err((Fail::new(401, "Please sign in first."), false)); }
         self.route(r, path, query, token, user).map(|a| if a.headers.iter().any(|h| h.0 == "cache-control") { a } else { a.with("cache-control", "no-store") }).map_err(|e| (e, true))
@@ -97,8 +110,8 @@ impl Server {
             }
             ("POST", "/api/signup") => { let id = self.sign_up(&body(r)?)?; self.sign_in(id, r.port) }
             ("POST", "/api/salt") => {
-                let b = body(r)?; let name = name_of(&b); let u = db::one(&self.db(), "SELECT salt FROM users WHERE name=?", [&name])?;
-                ok(json!({ "salt": u.and_then(|u| u["salt"].as_str().map(String::from)).unwrap_or_else(|| accounts::made_up_salt(&self.secret, &name)) }))
+                let b = body(r)?; let name = name_of(&b); let db = self.db(); let secret = salts(&db)?; let u = db::one(&db, "SELECT salt FROM users WHERE name=?", [&name])?;
+                ok(json!({ "salt": u.and_then(|u| u["salt"].as_str().map(String::from)).unwrap_or_else(|| accounts::made_up_salt(&secret, &name)) }))
             }
             ("POST", "/api/login") => {
                 let b = body(r)?; accounts::need(&b, &["key"])?; let name = name_of(&b); let limits = accounts::Tries::sign_in(&r.from, &name); self.tries.start(&limits)?;
@@ -135,27 +148,24 @@ impl Server {
             ("GET", "/api/exam") => ok(self.questions(&q("level"))?),
             ("POST", "/api/exam") => ok(self.mark(who()?, &body(r)?)?),
             ("GET", "/api/export") => Ok(Response::json(200, &self.export(who()?)?).with("content-disposition", "attachment; filename=\"kakueki-export.json\"")),
-            ("GET", "/api/voices") => ok(json!({ "voices": if self.voice.is_some() { json!([{ "id": 0, "name": "Kakueki's own voice", "credit": c.rules.credits, "recorded": true }]) } else { json!([]) }, "listen": false })),
-            ("GET", "/api/tts") => self.say(&q("text"), &q("kana"), &q("role"), &r.range),
-            ("GET", "/api/listening") => {
-                let l = &c.rules.listening; let files: Vec<_> = l.files.iter().map(|f| json!({ "name": f.name, "bytes": f.bytes, "sha256": f.sha256 })).collect();
-                ok(json!({ "ready": l.files.iter().all(|f| self.listening(&f.name).is_some()), "available": true, "busy": false, "bytes": l.files.iter().map(|f| f.bytes).sum::<u64>(), "version": l.version, "files": files, "done": 0, "error": null }))
+            (_, "/api/voices" | "/api/tts" | "/api/listen") => {
+                let read = |t: &str, k: &str, w: &str| self.downloads.clip(t, k, w, &c.rules.cast);
+                self.programs().speech.answer(r, path, query, &engines::Recorded { ready: self.downloads.voice().is_some(), credits: &c.rules.credits, read: &read }).unwrap_or_else(|| Err(Fail::new(404, "Not found.")))
             }
+            ("GET", "/api/listening") => ok(self.downloads.listening_status()),
             ("GET", p) if p.starts_with("/api/listening/") => {
-                let (f, bytes) = self.listening(&p[15..]).ok_or_else(|| Fail::new(404, "That isn't on this server yet."))?;
+                let (f, bytes) = self.downloads.listening(&p[15..]).ok_or_else(|| Fail::new(404, "That isn't on this server yet."))?;
                 Ok(Response { status: 200, headers: vec![("content-type", "application/octet-stream".into()), ("content-length", bytes.to_string()), ("cache-control", "private, no-store".into())], body: Body::File(f) })
             }
             _ => {
                 let a = Ask { r, key: format!("{} {path}", r.method), query, user: who()?, token: token.as_deref().unwrap_or("") };
-                for area in [admin::route, downloads::route, engines::route] { if let Some(done) = area(self, &a)? { return Ok(done); } } Err(Fail::new(404, "Not found."))
+                for area in [admin::route, downloads::route] { if let Some(done) = area(self, &a)? { return Ok(done); } } Err(Fail::new(404, "Not found."))
             }
         }
     }
 
     // ---- Accounts
     fn users(&self) -> Result<i64, Fail> { Ok(db::count(&self.db(), "SELECT count(*) FROM users", [])?) }
-    /// The owner's choice on the server page, which the Node server keeps in server.json.
-    fn can_join(&self) -> bool { fs::read(self.conf.data.join("server.json")).ok().and_then(|b| serde_json::from_slice::<Value>(&b).ok()).is_some_and(|v| v["signup"] == true) }
     fn token(&self, r: &Request) -> Option<String> {
         let name = format!("kakueki_{}=", r.port); let t = r.cookie.split(';').find_map(|c| c.trim_start().strip_prefix(&name))?;
         let t = t.get(..64)?; t.bytes().all(|b| matches!(b, b'0'..=b'9' | b'a'..=b'f')).then(|| digest(t))
@@ -196,19 +206,6 @@ impl Server {
         })?; self.tries.clear(&limits); Ok(u)
     }
 
-    // ---- Sound
-    fn say(&self, line: &str, kana: &str, role: &str, range: &str) -> Result<Response, Fail> {
-        let wide = |s: &str| s.encode_utf16().count(); let notation = |c: char| matches!(c, 'ァ'..='ヶ' | 'ー' | '\'' | '/' | '、');
-        if line.is_empty() || wide(line) > 400 || wide(kana) > 60 || !kana.chars().all(notation) { return Err(Fail::new(400, "Nothing to read out.")); }
-        let v = self.voice.as_ref().ok_or_else(|| Fail::new(503, "The voice engine isn't responding."))?;
-        let clip = v.read(line, kana, role, &self.content().rules.cast).ok_or_else(|| Fail::new(404, "There's no recording of this yet."))?;
-        let a = part(clip, range); Ok(if a.status == 416 { a } else { a.with("cache-control", "private, max-age=2592000") })
-    }
-    fn listening(&self, name: &str) -> Option<(PathBuf, u64)> {
-        let c = self.content(); let f = c.rules.listening.files.iter().find(|f| f.name == name)?;
-        [self.conf.data.join("listening")].into_iter().chain(self.conf.voice.iter().map(|d| d.join("listening"))).map(|d| d.join(&f.name)).find(|p| fs::metadata(p).is_ok_and(|m| m.len() == f.bytes)).map(|p| (p, f.bytes))
-    }
-
     // ---- The page's own files
     fn page(&self, r: &Request, path: &str) -> Result<Response, (Fail, bool)> {
         let no = |s, t: &str| (Fail::new(s, t), false); if r.method != "GET" && r.method != "HEAD" { return Err(no(405, "Not allowed.")); }
@@ -227,6 +224,11 @@ impl Server {
     }
 }
 
+/// What made-up salts come from. It's in the database, so restoring a backup brings back its own.
+fn salts(db: &Connection) -> rusqlite::Result<String> {
+    if let Some(s) = db::one(db, "SELECT value FROM secrets WHERE name='salts'", [])?.and_then(|r| r["value"].as_str().map(String::from)) { return Ok(s); }
+    let v = hex(&random::<32>()); db.execute("INSERT INTO secrets VALUES('salts',?)", [&v])?; Ok(v)
+}
 fn name_of(b: &Value) -> String { text(b, "name").trim().chars().take(40).collect() }
 fn cookie(port: u16, v: &str, age: i64) -> String { format!("kakueki_{port}={v}; HttpOnly; SameSite=Lax; Path=/; Max-Age={age}") }
 fn body(r: &Request) -> Result<Value, Fail> {

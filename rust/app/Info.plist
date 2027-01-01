@@ -4,8 +4,12 @@
 <dict>
 	<key>NSMicrophoneUsageDescription</key>
 	<string>Say this listens while you speak, and tells you how clear you were. Your voice stays on this computer.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Kakueki uses your network only to open another Kakueki server that you choose.</string>
 	<key>NSAppTransportSecurity</key>
 	<dict>
+		<key>NSAllowsArbitraryLoadsInWebContent</key>
+		<true/>
 		<key>NSAllowsLocalNetworking</key>
 		<true/>
 	</dict>

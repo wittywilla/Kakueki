@@ -1,17 +1,17 @@
 //! The course, as made by tools/course.mjs, and the progress sums from server/progress.js.
 use crate::fsrs::{DAY, recall};
 use flate2::read::GzDecoder;
-use serde::Deserialize;
+use serde::{Deserialize, de::IgnoredAny};
 use serde_json::{Map, Value, json};
 use std::{collections::{HashMap, HashSet}, fs::{self, File}, io::Read, path::Path};
 
 pub const LEVELS: [&str; 5] = ["N5", "N4", "N3", "N2", "N1"];
 #[derive(Deserialize)] pub struct Item { pub id: String, pub kind: String, #[serde(default)] pub level: String, #[serde(default)] pub script: String, #[serde(default)] pub char: String }
-#[derive(Deserialize)] struct Course { items: Vec<Item>, reference: HashMap<String, HashMap<String, f64>>, complete: HashMap<String, HashMap<String, Value>>, course: Release, journeys: Vec<Story> }
+#[derive(Deserialize)] struct Course { items: Vec<Item>, reference: HashMap<String, HashMap<String, f64>>, complete: HashMap<String, HashMap<String, Value>>, course: Release, journeys: Vec<Story>, #[serde(default)] stations: Vec<IgnoredAny> }
 #[derive(Deserialize)] struct Story { id: String }
 /// Something in the shop. `days` ones are earned, not bought.
 #[derive(Deserialize)] pub struct Thing { pub id: String, #[serde(rename = "type")] pub kind: String, pub price: Option<i64>, pub days: Option<i64> }
-#[derive(Deserialize)] struct Release { version: i64 }
+#[derive(Deserialize)] struct Release { version: i64, #[serde(default)] versions: Vec<Value> }
 #[derive(Deserialize)] pub struct Milestone { pub days: i64, pub points: i64, pub gift: Option<String> }
 #[derive(Deserialize)] pub struct Earn { pub answer: i64, pub tap: i64, pub journey: i64, pub exam: i64, pub ending: i64 }
 #[derive(Deserialize)] pub struct Part { pub name: String, pub bytes: u64, pub sha256: String }
@@ -20,7 +20,7 @@ pub const LEVELS: [&str; 5] = ["N5", "N4", "N3", "N2", "N1"];
 #[derive(Deserialize)] #[serde(rename_all = "camelCase")]
 pub struct Rules { pub version: String, pub etag: String, pub moves: HashMap<String, String>, pub exam_info: Value, pub earn: Earn, pub milestones: Vec<Milestone>, pub goal: i64, pub goal_points: i64, pub cast: Vec<String>, pub credits: String, pub listening: Listening, pub voice: VoiceFile, pub shop: Vec<Thing>, /** With their answers, so they never leave the server whole. */ pub exams: HashMap<String, Vec<Value>>, /** The endings each scene can have. */ pub endings: HashMap<String, Vec<String>> }
 
-pub struct Content { pub gz: Vec<u8>, pub items: Vec<Item>, pub ids: HashSet<String>, pub writable: HashSet<String>, pub journeys: HashSet<String>, pub version: i64, pub rules: Rules, reference: HashMap<String, HashMap<String, f64>>, complete: HashMap<String, HashMap<String, Value>>, groups: HashMap<String, Vec<usize>>, strokes: Option<Value> }
+pub struct Content { pub gz: Vec<u8>, pub items: Vec<Item>, pub ids: HashSet<String>, pub writable: HashSet<String>, pub journeys: HashSet<String>, pub version: i64, /** For the owner: the newest release, and how much is in it. */ pub about: Value, pub rules: Rules, reference: HashMap<String, HashMap<String, f64>>, complete: HashMap<String, HashMap<String, Value>>, groups: HashMap<String, Vec<usize>>, strokes: Option<Value> }
 
 /// One remembered answer: how strong it is, when it was last seen, and how it went.
 pub struct Seen { pub item: String, pub produce: bool, pub s: f64, pub last: f64, pub rating: i64 }
@@ -32,7 +32,8 @@ impl Content {
         let mut groups: HashMap<String, Vec<usize>> = HashMap::new();
         for (n, i) in c.items.iter().enumerate() { groups.entry(if i.kind == "kana" { i.script.clone() } else { format!("{}/{}", i.level, i.kind) }).or_default().push(n); }
         let strokes = fs::read(strokes).ok().and_then(|b| serde_json::from_slice(&b).ok());
-        Ok(Content { gz, writable: c.items.iter().filter(|i| matches!(i.kind.as_str(), "kana" | "kanji")).map(|i| i.id.clone()).collect(), ids: c.items.iter().map(|i| i.id.clone()).collect(), journeys: c.journeys.into_iter().map(|j| j.id).collect(), items: c.items, version: c.course.version, rules, reference: c.reference, complete: c.complete, groups, strokes })
+        let mut about = c.course.versions.last().cloned().unwrap_or_else(|| json!({})); for (k, v) in [("error", Value::Null), ("items", c.items.len().into()), ("stops", c.stations.len().into()), ("stories", c.journeys.len().into())] { about[k] = v; }
+        Ok(Content { gz, about, writable: c.items.iter().filter(|i| matches!(i.kind.as_str(), "kana" | "kanji")).map(|i| i.id.clone()).collect(), ids: c.items.iter().map(|i| i.id.clone()).collect(), journeys: c.journeys.into_iter().map(|j| j.id).collect(), items: c.items, version: c.course.version, rules, reference: c.reference, complete: c.complete, groups, strokes })
     }
     /// The strokes for one set of characters, or None if the stroke data isn't here.
     pub fn strokes(&self, set: &str) -> Option<Value> {

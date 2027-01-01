@@ -7,7 +7,7 @@ use serde_json::{Map, Value, json};
 fn int(v: &Value) -> i64 { v.as_f64().filter(|n| n.abs() < 2_147_483_648.0).map_or(0, |n| n as i64) }
 fn round(n: f64) -> i64 { (n + 0.5).floor() as i64 }
 /// Now, as 2027-01-31T09:30:00.000Z.
-fn iso(ms: i64) -> String {
+pub(crate) fn iso(ms: i64) -> String {
     let (day, t) = (ms.div_euclid(DAY), ms.rem_euclid(DAY)); let z = day + 719468; let (era, doe) = (z.div_euclid(146097), z.rem_euclid(146097)); let yoe = (doe - doe / 1460 + doe / 36524 - doe / 146096) / 365; let doy = doe - (365 * yoe + yoe / 4 - yoe / 100); let mp = (5 * doy + 2) / 153;
     let (d, m) = (doy - (153 * mp + 2) / 5 + 1, if mp < 10 { mp + 3 } else { mp - 9 }); format!("{:04}-{m:02}-{d:02}T{:02}:{:02}:{:02}.{:03}Z", yoe + era * 400 + i64::from(m <= 2), t / 3_600_000, t / 60_000 % 60, t / 1000 % 60, t % 1000)
 }
