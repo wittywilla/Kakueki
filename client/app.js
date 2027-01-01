@@ -35,7 +35,7 @@ import { serverPage } from './server.js';
 import { auth, accountButtons } from './account.js';
 import { insidePanel, ISSUES } from './inside.js';
 import { tour } from './tour.js';
-import { todayCard } from './today.js';
+import { todayCard, lineNow } from './today.js';
 import { japaneseFont } from './fonts.js';
 japaneseFont();
 
@@ -52,7 +52,7 @@ function sign(st, action, kicker) {
   return h('section.sign', { 'data-line': st.line }, h('div.sign-main', kicker && h('p.sign-kicker', kicker), h('p.sign-jp', { lang: 'ja' }, st.jp), h('p', `${st.romaji} · ${st.name}`)), h('div.sign-band', h('span.num', h('small', st.line === 'KANA' ? 'KN' : st.line), String(i + 1).padStart(2, '0'))), h('div.sign-nb', a ? h('a', { href: '#/station/' + a.id, lang: 'ja', 'aria-label': 'Previous stop: ' + a.name }, '‹ ' + a.jp) : h('span'), b ? h('a', { href: '#/station/' + b.id, lang: 'ja', 'aria-label': 'Next stop: ' + b.name }, b.jp + ' ›') : h('span')), action);
 }
 function home() {
-  const kanaDone = S.data.progress.other.hiragana.learned; line ??= setting('line') || (kanaDone ? setting('level') : 'KANA'); if (!LINES[line]) line = 'N5';
+  line ??= lineNow();
   const page = shell('', 'home'), due = dueCards().length, next = nextStop(line) || nextStop('N5'), js = S.content.journeys, st = js.filter(j => !S.data.journeys[j.id]);
   const story = st.filter(j => j.kind === 'story').sort((a, b) => rank(a) - rank(b))[0], quest = st.filter(j => j.kind === 'quest').sort((a, b) => a.level - b.level)[0];
   const hr = new Date().getHours(), greet = hr < 5 ? ['ねむい…', "It's late. Just a quick one tonight?", 'sleepy'] : hr < 11 ? ['おはよう！', 'Good morning.', 'wave'] : hr < 18 ? ['こんにちは！', 'Good to see you.', 'wave'] : hr < 23 ? ['こんばんは！', 'Good evening.', 'happy'] : ['そろそろねるよ', 'Nearly bedtime.', 'sleepy'];
