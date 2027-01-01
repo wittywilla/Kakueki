@@ -1,7 +1,7 @@
 // The server's control room: a page of its own at /server.html, with its own frame. The menu is a line map, and every stop on it shows how that part is doing.
 import { h, add, fill, api, S, sheet } from './core.js';
 import { mike } from './mascot.js';
-import { icon, docs, guide, note, signal } from './server-ui.js';
+import { icon, docs, guide, note, plural, signal } from './server-ui.js';
 import { coming, corner, nook, outside, pic, wear } from './server-art.js';
 import { roomPath } from './server.js';
 import { check, status, worst } from './server-status.js';
@@ -47,13 +47,13 @@ function frame() {
     h('div.side', nav, nook()), main, h('div.thumb', h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: everything }, icon('menu'), h('span.vh', 'Menu. You\'re on: '), here1), h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: find }, icon('search'), h('span', 'Search'))));
 }
 const stops = () => { const { parts, todo } = X.d ? check(X, () => {}) : { parts: [], todo: [] }; return pages().map(p => {
-  const mine = parts.filter(x => x.page === p.id), tone = away ? 'wait' : p.id === 'status' ? worst(todo.map(t => t.tone)) : worst([...mine, ...todo.filter(t => t.page === p.id)].map(x => x.tone)), says = !X.d || away ? '' : p.id === 'status' ? (todo.length ? `${todo.length} to look at` : 'All working') : mine.map(x => x.says.split(', last ')[0]).join(', ');
+  const mine = parts.filter(x => x.page === p.id), tone = away ? 'wait' : p.id === 'status' ? worst(todo.map(t => t.tone)) : worst([...mine, ...todo.filter(t => t.page === p.id)].map(x => x.tone)), says = !X.d || away ? '' : p.id === 'status' ? (todo.length ? `${plural(todo.length, 'thing')} to check` : 'All working') : mine.map(x => x.says.split(', last ')[0]).join(', ');
   return h('li', h('a', { href: '#/' + p.id, 'aria-current': p.id === now ? 'page' : null }, signal(X.d ? tone : 'wait'), pic(p.id), h('span', h('strong', p.name), says && h('small', says))));
 }); };
 function drawFrame() {
   const on = nav.contains(document.activeElement) && document.activeElement.getAttribute('href'); fill(nav, h('ol', stops())); if (on) nav.querySelector(`[href="${on}"]`)?.focus();
   place.textContent = S.user.desktop ? '' : X.d?.name || X.d?.net.name || location.host; if (X.d) line.set(X.d.users);
-  const todo = X.d && !away ? check(X, () => {}).todo : [], tone = away ? 'bad' : !X.d ? 'wait' : worst(todo.map(t => t.tone)); fill(chip, h('span.sig', { 'data-tone': tone, 'aria-hidden': 'true' }), away ? 'Not answering' : !X.d ? 'Checking' : todo.length ? `Running, ${todo.length} to look at` : 'Running');
+  const todo = X.d && !away ? check(X, () => {}).todo : [], tone = away ? 'bad' : !X.d ? 'wait' : worst(todo.map(t => t.tone)); fill(chip, h('span.sig', { 'data-tone': tone, 'aria-hidden': 'true' }), away ? 'Not answering' : !X.d ? 'Checking' : todo.length ? `Running, ${plural(todo.length, 'thing')} to check` : 'Running');
   here1.textContent = pages().find(p => p.id === now)?.name || '';
 }
 // The voice and the network take longer to ask about, so their signals come on when they're ready.
