@@ -37,6 +37,7 @@ export function createLessons(dataDir, official) {
   }
   return {
     dir,
+    original: () => official, // the course without the owner's changes to it
     list() {
       const b = bases(), own = new Set(edited());
       return [...new Set([...readdirSync(official), 'moves.txt'])].filter(f => EDITABLE.test(f)).sort((x, y) => x.localeCompare(y, 'en', { numeric: true })).map(f => ({ file: f, edited: own.has(f), updated: own.has(f) && !!b[f] && b[f] !== hash(read(join(official, f)) ?? '') }));
