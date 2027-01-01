@@ -7,14 +7,14 @@ import { animal } from './art.js';
 import { react } from './react.js';
 import { colourTrain, FRIENDS } from './train.js';
 import { many, r, p, c, e, ln, P, R, INK } from './room-draw.js';
-import { THINGS, thingOf } from './things.js';
+import { THINGS, thingOf, hangs } from './things.js';
 import { WIDE, TALL, RAILS, railOf, boxOf, depth, inRoom } from './room-rules.js';
 import { roomOf } from './house.js';
 import ART from './house-art.js';
 
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // ---- pictures, a file for each theme ----
-const FILES = { first: () => import('./room-art-first.js'), home: () => import('./room-art-home.js'), food: () => import('./room-art-food.js') };
+const FILES = { first: () => import('./room-art-first.js'), home: () => import('./room-art-home.js'), food: () => import('./room-art-food.js'), year: () => import('./room-art-year.js'), green: () => import('./room-art-green.js'), play: () => import('./room-art-play.js') };
 const files = new Map(), art = new Map();
 export async function loadArt(ids) {
   const need = new Set(ids.filter(id => !art.has(id)).map(id => thingOf(id)?.art || 'first'));
@@ -23,7 +23,7 @@ export async function loadArt(ids) {
 export const drawn = id => art.get(id) || '';
 // One thing as a small picture, for lists. Hanging things are drawn from the top down.
 export function picture(id, cls = 'rm-pic') {
-  const t = thingOf(id), up = t.at?.some(k => ['scroll', 'wall', 'eave'].includes(k)), m = 8, s = h('span.' + cls, { 'aria-hidden': 'true' });
+  const t = thingOf(id), up = hangs(t), m = 8, s = h('span.' + cls, { 'aria-hidden': 'true' });
   s.innerHTML = `<svg viewBox="${-t.w / 2 - m} ${up ? -m : -t.h - m} ${t.w + m * 2} ${t.h + m * 2}" stroke-linecap="round">${drawn(id)}</svg>`; return s; // only ever our own drawings
 }
 
@@ -113,7 +113,7 @@ export function roomScene({ onThing, onMike, onSay, onFixed, now = () => new Dat
     const fresh = room !== where; enter(where); const list = inRoom(all, where); things = list; for (const key of ['mats', 'walls', 'doors', 'garden', 'view']) world.dataset[key] = look[key] || '';
     const keep = new Set(list.map(s => s[0])); for (const [id, el] of nodes) if (!keep.has(id)) { el.remove(); nodes.delete(id); }
     const lights = []; for (const s of list) { const t = thingOf(s[0]), q = railOf(s[1], list); if (!q) continue; let el = nodes.get(s[0]);
-      if (!el || el.dataset.bare && drawn(s[0])) { el?.remove(); el = h('button.rm-thing', { type: 'button', tabindex: -1, 'data-id': s[0], 'data-bare': drawn(s[0]) ? null : 1, onclick: () => onThing?.(s[0]) }); const m = 12, top = q.hang ? -m : -t.h - m; el.style.cssText = `width:${t.w + m * 2}px;height:${t.h + m * 2}px;left:${-t.w / 2 - m}px;top:${top}px`; el.innerHTML = `<svg viewBox="${-t.w / 2 - m} ${top} ${t.w + m * 2} ${t.h + m * 2}" focusable="false">${q.hang || q.kind === 'shelf' ? '' : `<ellipse class="rm-shade" cx="0" cy="-1" rx="${t.w * .52}" ry="${Math.min(9, 3 + t.w * .04)}"/>`}${drawn(s[0])}</svg>`; nodes.set(s[0], el); goods.append(el); }
+      if (!el || el.dataset.bare && drawn(s[0]) || el.dataset.hang !== String(!!q.hang)) { el?.remove(); el = h('button.rm-thing', { type: 'button', tabindex: -1, 'data-id': s[0], 'data-bare': drawn(s[0]) ? null : 1, 'data-hang': String(!!q.hang), onclick: () => onThing?.(s[0]) }); const m = 12, top = q.hang ? -m : -t.h - m; el.style.cssText = `width:${t.w + m * 2}px;height:${t.h + m * 2}px;left:${-t.w / 2 - m}px;top:${top}px`; el.innerHTML = `<svg viewBox="${-t.w / 2 - m} ${top} ${t.w + m * 2} ${t.h + m * 2}" focusable="false">${q.hang || q.kind === 'shelf' ? '' : `<ellipse class="rm-shade" cx="0" cy="-1" rx="${t.w * .52}" ry="${Math.min(9, 3 + t.w * .04)}"/>`}<g transform="translate(0 ${q.hang && !hangs(t) ? t.h : !q.hang && hangs(t) ? -t.h : 0})">${drawn(s[0])}</g></svg>`; nodes.set(s[0], el); goods.append(el); }
       place(el, s[2], q.y); el.style.zIndex = Math.round(depth(q) * 10); el.classList.toggle('outside', ['garden', 'eave'].includes(q.kind)); if (t.lit) lights.push([s[2] + t.lit[0], q.y + t.lit[1], t.lit[2]]); }
     glow.replaceChildren(...[ART[room]?.light || [700, 150, 620], ...lights].map(([x, y, n], i) => h('i', { class: i ? '' : 'big', style: `left:${x - n}px;top:${y - n * (i ? 1 : .6)}px;width:${n * 2}px;height:${n * (i ? 2 : 1.5)}px` }))); settle(); if (!names.hidden) label(true); if (fresh) { size(); tick(); }
   }
