@@ -21,6 +21,7 @@ import android.widget.FrameLayout
 import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.ProgressBar
+import android.widget.TextView
 import android.widget.Toast
 import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
@@ -49,8 +50,10 @@ class MainActivity : ComponentActivity() {
     private lateinit var top: View
     private lateinit var bottom: View
     private var web: WebView? = null
+    private var station: StationPage? = null
     private var waiting: View? = null
     private var choosing = false
+    private var stepsBack = false
     private var above = Color.BLACK // the colours behind the system bars
     private var below = Color.BLACK
     private var look: (() -> Unit)? = null
@@ -63,9 +66,23 @@ class MainActivity : ComponentActivity() {
     /** What to show when nobody has asked for anything else. Null means it's time to choose. */
     private val home get() = server ?: Server.inside.takeIf { FULL }
 
+    // These stay on this device. A backup brings back the copy of the progress without them, and that's how we know it's new here.
+    var settled: Boolean
+        get() = saved.getBoolean("settled", false)
+        set(value) = saved.edit { putBoolean("settled", value) }
+
+    /** Counts first, in case bringing progress back is what makes Android close the app. */
+    fun tryReturning(): Boolean {
+        val tries = saved.getInt("tries", 0)
+        saved.edit(commit = true) { putInt("tries", tries + 1) }
+        return tries < 5
+    }
+
     private val back = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() {
-            if (choosing) home?.let(::open) else web?.goBack()
+            if (!stepsBack) moveTaskToBack(true) // what Android 12 and later do by themselves. Closing now would cut off the copy that onStop makes.
+            else if (choosing) home?.let(::open)
+            else web?.goBack()
             steps()
         }
     }
@@ -132,6 +149,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onStop() {
         super.onStop()
+        station?.keepCopy()
         CookieManager.getInstance().flush() // so a sign-in lasts even if Android closes the app straight away
     }
 
@@ -156,7 +174,7 @@ class MainActivity : ComponentActivity() {
             val band = FrameLayout(this).apply { setBackgroundColor(getColor(R.color.night)); addView(button, FrameLayout.LayoutParams(WRAP_CONTENT, WRAP_CONTENT, Gravity.CENTER)) }
             content.addView(band, LinearLayout.LayoutParams(MATCH_PARENT, WRAP_CONTENT))
         }
-        show(StationPage(this, next).web)
+        show(StationPage(this, next).also { station = it }.web)
         val dp = resources.displayMetrics.density
         waiting = LinearLayout(this).apply {
             orientation = LinearLayout.VERTICAL
@@ -190,6 +208,7 @@ class MainActivity : ComponentActivity() {
         look = null
         web?.destroy()
         web = null
+        station = null
     }
 
     /** The page is there, so the train can go. */
@@ -198,8 +217,24 @@ class MainActivity : ComponentActivity() {
         waiting = null
     }
 
+    /** Says what the train is waiting for. */
+    fun waitFor(text: Int) {
+        (waiting as? LinearLayout)?.addView(TextView(this).apply {
+            setText(text)
+            textSize = 18f
+            gravity = Gravity.CENTER
+            setTextColor(Color.WHITE)
+            val edge = (24 * resources.displayMetrics.density).toInt()
+            setPadding(edge, edge, edge, edge)
+            accessibilityLiveRegion = View.ACCESSIBILITY_LIVE_REGION_POLITE
+        })
+    }
+
     /** Whether the back button has anywhere to go inside the app. */
-    fun steps(can: Boolean = if (choosing) back.isEnabled else web?.canGoBack() == true) { back.isEnabled = can }
+    fun steps(can: Boolean = if (choosing) stepsBack else web?.canGoBack() == true) {
+        stepsBack = can
+        back.isEnabled = can || Build.VERSION.SDK_INT < 31
+    }
 
     private fun isDark(colour: Int) = ColorUtils.calculateLuminance(colour) <= 0.4
 

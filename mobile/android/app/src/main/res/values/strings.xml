@@ -6,5 +6,7 @@
     <string name="saved">Saved.</string>
     <string name="not_saved">That didn\'t download. Check your connection to the server and try again.</string>
     <string name="not_kept">That didn\'t save. Check that there\'s enough space, or choose somewhere else.</string>
+    <string name="returning">Bringing back your progress…</string>
+    <string name="not_back">We couldn\'t bring back your progress from the backup.</string>
     <string name="no_app">There\'s no app on this device that can open that.</string>
 </resources>

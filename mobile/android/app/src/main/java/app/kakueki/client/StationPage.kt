@@ -22,6 +22,7 @@ import android.webkit.WebResourceResponse
 import android.webkit.WebView
 import android.webkit.WebViewClient
 import org.json.JSONArray
+import java.io.File
 import java.io.IOException
 import java.io.OutputStream
 import java.net.HttpURLConnection
@@ -46,7 +47,10 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1"
             blockNetworkLoads = inside != null
         }
-        if (mayKeep(server)) addJavascriptInterface(Files(), "KakuekiFiles")
+        if (mayKeep(server)) {
+            addJavascriptInterface(Files(), "KakuekiFiles")
+            addJavascriptInterface(Copies(), "KakuekiKeeper")
+        }
         CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
         webViewClient = Travel()
         webChromeClient = Asks()
@@ -59,7 +63,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     private fun leave(why: String? = null) {
         if (left) return
         left = true
-        web.post { app.choose(why) } // not now: the web view is still in the middle of calling us
+        web.post { keepCopy { app.choose(why) } } // not now: the web view is still in the middle of calling us
     }
 
     private fun settle() {
@@ -83,6 +87,47 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     private inner class Files {
         @JavascriptInterface
         fun save(name: String, text: String) { web.post { if (!left && server.owns(web.url)) app.keep(name, text) } }
+    }
+
+    // The copy for Android's backup. Saving it starts when the person leaves, and bringing it back happens once, on a device that has just been given one.
+    private val keeper = Keeper(File(app.filesDir, "backup"), File(app.filesDir, "copy"))
+    private val returning = inside != null && keeper.exists && !app.settled
+    private var saving = false
+    private var then: (() -> Unit)? = null
+    private var arrived = false
+    private var asked = false
+
+    /** Makes a new copy if anything has changed since the last one. `next` always runs, and waits a few seconds at most. */
+    fun keepCopy(next: () -> Unit = {}) {
+        val data = File(app.dataDir, "app_webview/Default/IndexedDB/https_kakueki.invalid_0.indexeddb.leveldb").listFiles().orEmpty().filter { it.extension in listOf("log", "ldb") }.maxOfOrNull { it.lastModified() }
+        if (inside == null || returning || !arrived || (data != null && !keeper.olderThan(data))) return next()
+        then = next
+        web.postDelayed(::carryOn, 5000)
+        if (!saving) { saving = true; keeper.begin(); web.evaluateJavascript(Keeper.SAVE, null) }
+    }
+
+    private fun carryOn() { then?.also { then = null }?.invoke() }
+
+    private inner class Copies {
+        @JavascriptInterface
+        fun put(piece: String) = keeper.put(piece)
+
+        @JavascriptInterface
+        fun done(whole: Boolean) { if (keeper.done(whole)) app.settled = true; web.post { saving = false; carryOn() } }
+
+        @JavascriptInterface
+        fun next() = keeper.next()
+
+        @JavascriptInterface
+        fun back(ok: Boolean) { web.post { if (!left && returning) returned(ok) } }
+    }
+
+    // Starts the page again from nothing, because it has already begun to welcome somebody new.
+    private fun returned(ok: Boolean) {
+        if (!ok) { keeper.setAside(); app.say(R.string.not_back) }
+        app.settled = true
+        left = true
+        app.open(server)
     }
 
     private inner class Travel : WebViewClient() {
@@ -114,8 +159,13 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             if (!server.owns(url)) view.stopLoading()
         }
 
-        override fun onPageCommitVisible(view: WebView, url: String) { app.arrived(); colours() }
-        override fun onPageFinished(view: WebView, url: String) { view.postDelayed(::colours, 600) }
+        override fun onPageCommitVisible(view: WebView, url: String) { if (!returning) { arrived = true; app.arrived() }; colours() }
+        override fun onPageFinished(view: WebView, url: String) {
+            view.postDelayed(::colours, 600)
+            if (!returning || asked) return
+            asked = true
+            if (app.tryReturning()) { app.waitFor(R.string.returning); view.evaluateJavascript(Keeper.BRING_BACK, null) } else view.post { returned(false) }
+        }
         override fun doUpdateVisitedHistory(view: WebView, url: String, again: Boolean) { app.steps(); view.postDelayed(::settle, 350) }
 
         override fun onReceivedError(view: WebView, request: WebResourceRequest, error: WebResourceError) {
