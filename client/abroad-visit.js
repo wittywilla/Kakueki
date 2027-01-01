@@ -26,7 +26,7 @@ quest('v-disaster', '震', '地震[じしん] と 台風[たいふう]', 'Earthq
       ['The street outside is already flooded. What does it suggest?', [['建物[たてもの] の 上[うえ] の 階[かい] に 行[い]く', 'Go to an upper floor'], ['車[くるま] で 駅[えき] へ 行[い]く', 'Drive to the station'], ['地下[ちか] に 行[い]く', 'Go to the basement']], '上の階に移動 is moving upstairs. Water fills basements first.'])),
 }),
 quest('v-understand', '？', '分[わ]からない とき', 'When you don\'t understand', 'Nobody follows everything. Here\'s what to do about it.', {
-  again: part('N5', 'street', 'shiba', 'Ask somebody to say it again', 'You asked a passer-by for the post office. They answered very fast.', 'Asked for it again, slowly', ['ask', 'say', 'tick'], ['三回目で分かった', 'Third time lucky', 'happy', 'They slowed down, you listened, and the post office was right there.'],
+  again: part('N5', 'street', 'shiba', 'Ask somebody to say it again', 'You asked a passer-by for the post office. They answered very fast.', 'Asked for it again, slowly', ['ask', 'say:？', 'tick'], ['三回目で分かった', 'Third time lucky', 'happy', 'They slowed down, you listened, and the post office was right there.'],
     say('通りすがりの人', 'この 道[みち] を まっすぐ 行[い]って=行く、二[ふた]つ目[め] の 信号[しんごう] を 右[みぎ] です。', 'Go straight along here, and turn right at the second traffic light.'),
     ask('That was quick. What do you say?', yes('すみません、もう 一度[いちど] お願[ねが]いします=願う。', 'Sorry, once more, please.'), yes('もう 少[すこ]し ゆっくり 話[はな]して=話す ください。', 'A little more slowly, please.'), no('うるさい です。', 'You\'re noisy.', 'うるさい is a complaint about noise. Try もう一度お願いします.')),
     say('通りすがりの人', 'まっすぐ。 二[ふた]つ目[め] の 信号[しんごう]。 右[みぎ]。', 'Straight on. Second light. Right.'),
@@ -38,7 +38,7 @@ quest('v-understand', '？', '分[わ]からない とき', 'When you don\'t und
     say('係の人', 'はい、どうぞ。 他[ほか] に 分[わ]からない=分かる こと は あります=ある か。', 'Here you are. Is there anything else you\'re unsure about?'),
     gap('There\'s a word on the memo you don\'t know.', 'これ は どういう ＿＿ です か。', ['意味[いみ]', '天気[てんき]', '色[いろ]'], 'What does this mean?|意味 is meaning. Point at the word as you ask.'),
     say('係の人', '「持[も]ち物[もの]」 は、持[も]って=持つ くる=来る 物[もの] です。', '持ち物 means things to bring with you.')),
-  plain: part('N3', 'hall', 'bear', 'Ask for simple Japanese', 'The person at the desk is speaking very formally, and you\'re losing the thread.', 'Asked for easier words, and got them', ['say', 'heart', 'bear'], ['やさしい日本語', 'Same meaning, kinder words', 'love', 'They didn\'t mind at all. They\'d had training in it.'],
+  plain: part('N3', 'hall', 'bear', 'Ask for simple Japanese', 'The person at the desk is speaking very formally, and you\'re losing the thread.', 'Asked for easier words, and got them', ['say:？', 'heart', 'bear'], ['やさしい日本語', 'Same meaning, kinder words', 'love', 'They didn\'t mind at all. They\'d had training in it.'],
     say('係の人', 'こちら の 書類[しょるい] に ご記入[きにゅう] の うえ、ご提出[ていしゅつ] ください。', 'Please complete this document and submit it.'),
     ask('What do you say?', yes('すみません、やさしい 日本語[にほんご] で お願[ねが]いします=願う。', 'Sorry, in simple Japanese, please.'), yes('「ご記入[きにゅう]」 は 何[なん] です か。', 'What does ご記入 mean?'), no('英語[えいご] で 話[はな]して=話す。', 'Speak English.', 'Without ください it sounds like an order. 英語の分かる方はいますか asks the same thing kindly.')),
     say('係の人', 'この 紙[かみ] に 名前[なまえ] を 書[か]いて=書く、私[わたし] に 出[だ]して=出す ください。', 'Write your name on this paper, and give it to me.'),

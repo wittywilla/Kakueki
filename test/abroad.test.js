@@ -36,7 +36,7 @@ test('phrases have a reading in kana, and notes explain their kanji', () => {
   assert.equal(bare.join('\n'), '');
 });
 test('every fact has an official source, and a day it was checked', () => {
-  const official = /(\.go\.jp|\.lg\.jp|\.metro\.tokyo\.jp|(pref|city|vill|town)\.[a-z.-]+\.jp|www\.jnto\.go\.jp|www\.japan\.travel|www\.gotokyo\.org|kyoto\.travel|www\.jp-bank\.japanpost\.jp|www\.post\.japanpost\.jp|www\.houterasu\.or\.jp|www\.nenkin\.go\.jp|www\.ur-net\.go\.jp|telljp\.com|www\.since2011\.net|www\.jaf\.or\.jp)$/;
+  const official = /(\.go\.jp|\.lg\.jp|\.metro\.tokyo\.jp|(pref|city|vill|town)\.[a-z.-]+\.jp|www\.jnto\.go\.jp|www\.japan\.travel|www\.gotokyo\.org|kyoto\.travel|www\.jp-bank\.japanpost\.jp|www\.kokusen\.go\.jp|soudanplus\.jp|www\.post\.japanpost\.jp|www\.houterasu\.or\.jp|www\.nenkin\.go\.jp|www\.ur-net\.go\.jp|telljp\.com|www\.since2011\.net|www\.jaf\.or\.jp)$/;
   for (const t of TOPICS) assert.ok(FACTS[t.id]?.length, `${t.id} has no facts`);
   for (const [id, list] of Object.entries(FACTS)) { assert.ok(topic(id), id); for (const [say, key, differs] of list) { assert.ok(SOURCES[key], `${id}: no source called ${key}`); assert.match(say, /[.?!]$/, say); if (differs) assert.doesNotMatch(differs, /\.$|^by /, differs); } }
   const used = new Set(Object.values(FACTS).flat().map(f => f[1]));
@@ -64,7 +64,7 @@ test('each part of a quest opens on its own, and every word in it can be tapped'
     for (let i = 0; i < 60; i++) { const ask = (f, r) => async (...a) => { asked++; f?.(...a); return r(...a); }, s = { ...abroadPlayer({ read, id: q.id, see }), theme: k, pick, chance: p => Math.random() < p, shuffle: a => [...a].sort(() => Math.random() - .5), vary: (_, l) => pick(l), say: async (w, t) => { read(t, q.id); see(t); }, choose: ask(null, (x, os) => pick(os).v), blank: ask((x, t, os, a) => see(t.replace('＿＿', a)), () => true), form: ask(o => { assert.equal(o.facts[0], MADE_UP); for (const [ja, , os] of o.rows) { see(ja); os.forEach(see); } }, () => true), number: ask(o => see(o.line[1]), () => true) }; for (const f of ['letter', 'steps']) { const g = s[f]; s[f] = async o => { asked++; return g(o); }; } assert.equal(await q.play(s), k); }
     assert.ok(asked / 60 >= 1, `${q.id}/${k} asks nothing`);
   } }
-  assert.equal([...missing].join(' '), '', 'words with no meaning: add them to client/abroad-words.js');
+  assert.equal([...missing].join(' '), '', 'add these to client/abroad-words.js: ' + [...missing].join(' '));
   for (const [w, en] of Object.entries(ABROAD_WORDS)) assert.ok(hasJapanese(w) && en, w);
 });
 test('no practice form or call takes real details', () => { for (const f of ['client/abroad-tools.js', 'client/abroad-kit.js', 'client/abroad.js', 'client/abroad-path.js']) assert.ok(!/type: '(?!button|search)[a-z]+'|h\('textarea/.test(text(f)), f); });

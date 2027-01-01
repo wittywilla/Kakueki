@@ -181,7 +181,7 @@ Wi-Fiはありますか|わいふぁいはありますか|Wi-Fiが使えます�
 盲導犬と一緒です|もうどうけんといっしょです|目の代わりになる犬がいます|I have a guide dog with me|you say|Other working dogs are 補助犬 (ほじょけん).
 座れる所はありますか|すわれるところはありますか|いすがありますか|Is there somewhere I can sit?|you say|You don't have to explain why.
 # Travelling with children|子ども連れ|kodomozure
-ベビーカーで入れますか|べびーかーではいれますか|ベビーカーがありますが、入ってもいいですか|Can we come in with a pushchair?|you say|ベビーカー is a pushchair, not a pram for dolls or a baby car.
+ベビーカーで入れますか|べびーかーではいれますか|ベビーカーがありますが、入ってもいいですか|Can we come in with a pushchair?|you say|It sounds like "baby car", but it means a pushchair.
 子ども用のいすはありますか|こどもようのいすはありますか|小さい子のいすがありますか|Do you have a high chair?|you say|Ask for 取り皿 (とりざら), small plates for sharing, at the same time.
 おむつを替える所はありますか|おむつをかえるところはありますか|赤ちゃんのおむつを替えたいです|Is there somewhere to change a nappy?|you say|Look for a baby on the toilet sign. Plenty are in men's toilets too.
 授乳室はどこですか|じゅにゅうしつはどこですか|赤ちゃんにミルクをあげる部屋はどこですか|Where's the nursing room?|you say|Department stores usually have a good one, with hot water for formula.
