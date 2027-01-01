@@ -26,7 +26,7 @@ test('memory model behaves', () => {
   let crammed = review(null, 3, 0); const s0 = crammed.s; for (let i = 1; i < 4; i++) crammed = review(crammed, 3, i * 1000); assert.ok(crammed.s < s0 * 1.6);
 });
 test('course content is consistent', () => {
-  assert.equal(content.byId.size, content.items.length, 'ids are unique');
+  assert.equal(content.byId.size, content.items.length + content.places.length, 'ids are unique');
   const placed = content.stations.flatMap(s => s.items); assert.equal(new Set(placed).size, placed.length); assert.equal(placed.length, content.items.length);
   for (const s of content.stations) { assert.deepEqual([...s.lessons.flat()].sort(), [...s.items].sort()); assert.ok(s.lessons.every(l => l.length && l.length <= 12), s.id); }
   for (const i of content.items) {

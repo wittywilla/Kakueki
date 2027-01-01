@@ -72,7 +72,7 @@ export async function loadAll() {
 }
 function useContent(c) {
   if (S.content === c) return;
-  S.content = c; S.items = new Map(c.items.map(i => [i.id, i])); S.byWord = new Map();
+  S.content = c; S.items = new Map([...c.items, ...(c.places || [])].map(i => [i.id, i])); S.byWord = new Map();
   for (const i of c.items) if (i.kind === 'vocab') for (const w of [i.word, i.kana]) if (!S.byWord.has(w)) S.byWord.set(w, i);
 }
 function useState(d) {

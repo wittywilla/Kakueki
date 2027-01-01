@@ -29,11 +29,14 @@ These licenses don't cover trademark rights in the Kakueki (各駅) name, its lo
 
 ## Work by other people
 
-The train recording, the KanjiVG stroke data, the Noto Sans JP font and `client/ort.js` are included. The others aren't in this repository, but may be offered as separate downloads with a release. Each one keeps its own license.
+The train recording, the map of Japan, the KanjiVG stroke data, the Noto Sans JP font and `client/ort.js` are included. The others aren't in this repository, but may be offered as separate downloads with a release. Each one keeps its own license.
 
 | What | Used for | License |
 |---|---|---|
 | [Train on the Chūō line](https://commons.wikimedia.org/wiki/File:Sound_of_a_MoHa_201_series_electric_multiple_unit_train_on_the_Ch%C5%AB%C5%8D_Main_Line_(Ochanomizu%E2%80%93Yotsuya),_Tokyo,_Japan_-_20101010.ogg), recorded by Toshinori baba in 2010 | The sound of a moving train, in `client/sounds/`. Three short parts, with no announcements or melodies. | Public domain. Where that isn't possible, the author allows any use, with no conditions. |
+| 国土数値情報（行政区域データ）, 2026 edition, by the Ministry of Land, Infrastructure, Transport and Tourism of Japan ([page](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html)) | The outlines on the map of Japan, in `client/japan-map.js`. We simplified them and moved some islands closer. | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) |
+| [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/) | The shape of Lake Biwa, in `client/japan-map.js` | Public domain |
+| [Wiktionary](https://en.wiktionary.org/) contributors | Pitch accents of place names, in `content/places-pitch.txt`. Each names the dictionary that Wiktionary cites. | [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/) |
 | [KanjiVG](https://kanjivg.tagaini.net), © Ulrich Apel | Stroke order in writing practice. Kakueki uses the stroke paths extracted from its files. | [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/) |
 | [Noto Sans JP](https://fonts.google.com/noto/specimen/Noto+Sans+JP), © 2014-2021 Adobe | Japanese letters on computers that have none. Kakueki includes a smaller copy with the characters it needs, in `client/fonts/`, with its license. | [SIL OFL 1.1](https://openfontlicense.org) |
 | [VOICEVOX Engine](https://github.com/VOICEVOX/voicevox_engine) | Made Kakueki's recorded voice (VOICEVOX:四国めたん, VOICEVOX:玄野武宏, VOICEVOX:春日部つむぎ, VOICEVOX:雀松朱司, VOICEVOX:麒ヶ島宗麟, VOICEVOX:東北イタコ and VOICEVOX:九州そら). Also runs the extra voices (optional). | LGPL v3, or a separate license from its author. Each voice also has its own terms, which ask for a credit such as "VOICEVOX:ずんだもん". See the [engine and voice terms](https://github.com/VOICEVOX/voicevox_vvm/blob/main/TERMS.txt). |

@@ -15,6 +15,7 @@ import { sayable, sayThis } from './speak.js';
 import { gapThen, lit, sentencesFor, unknown, met, isMate, setMates } from './sentences.js';
 import { explain, pickForm, alike } from './drills.js';
 import { plan, ready, shown, answered as noteAnswer, canNow } from './lesson.js';
+import { teachPlace } from './geo-ask.js';
 
 const pool = (item, f) => S.content.items.filter(i => i.kind === item.kind && i.id !== item.id && f(i));
 export { clash, sameSentence };
@@ -94,6 +95,7 @@ export const question = (item, skill = 'recognise', { type } = {}) => pickForm(i
 
 // ---- teaching cards ----
 export function teach(item) {
+  if (item.kind === 'place') return teachPlace(item);
   const c = h('div.teach');
   if (item.kind === 'vocab' || item.kind === 'phrase') {
     add(c, h('p.kicker', item.kind === 'phrase' ? item.register : card(item.id) ? 'Word' : 'New word'), h('div.big' + (face(item).length > 7 ? '.long' : ''), wordFace(item)), h('p.cue', item.en), sayBtn(say(item)));
@@ -186,7 +188,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
         if (answered || bs[i].disabled) return;
         if (!o.ok && bs.length > 2 && again(false)) { bs[i].disabled = true; bs[i].classList.add('near'); bs[i].append(h('span.mark', { 'aria-hidden': 'true' }, '△')); nudge(false, tip(o)); const on = bs.find(b => !b.disabled); on.focus({ preventScroll: true }); requestAnimationFrame(() => bs.at(-1).scrollIntoView({ block: 'nearest' })); return; }
         bs.forEach((b, j) => { b.disabled = true; if (q.options[j].ok) { b.classList.add('ok'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '✓')); } }); if (!o.ok) { bs[i].classList.add('no'); bs[i].append(h('span.mark', { 'aria-hidden': 'true' }, '✗')); } if (o.note) q.extra = o.note; finish(!!o.ok, { given: o }); } }, h('span.key', { 'aria-hidden': 'true' }, i + 1), h('span', o.node)));
-      add(body, h('div.opts' + (q.grid ? '.grid' : '') + (q.chips ? '.chips2' : ''), bs)); fill(foot, );
+      add(body, q.lay ? q.lay(bs) : h('div.opts' + (q.grid ? '.grid' : '') + (q.chips ? '.chips2' : ''), bs)); fill(foot, );
       onKey = e => { const n = +e.key; if (n >= 1 && n <= bs.length) bs[n - 1].click(); };
     } else if (q.accept || q.ime) {
       const input = h('input.type', { type: 'text', autocomplete: 'off', autocapitalize: 'none', spellcheck: 'false', lang: q.ime ? 'ja' : 'en', 'aria-label': q.title, placeholder: q.ime ? 'Type romaji or kana' : 'romaji' });
