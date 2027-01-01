@@ -14,6 +14,8 @@ pub fn pick_port(saved: Option<u64>) -> io::Result<(TcpListener, u16, bool)> {
     for _ in 0..200 { let p = 20000 + u16::from_le_bytes(kakueki_server::accounts::random::<2>()) % 10000; if Some(p) != saved && let Ok(l) = take(p) { return Ok((l, p, saved.is_some())); } }
     Err(io::Error::other("No free port was found."))
 }
+/// A little text file the page made, like the recovery code. WebKitGTK asks about it as if it were a new page, before it's saved.
+pub fn is_note(u: &Url) -> bool { cfg!(target_os = "linux") && u.as_str().starts_with("data:text/plain") }
 /// "code.txt", then "code 2.txt", so nothing is ever replaced.
 pub fn free_name(dir: &Path, name: &Path) -> PathBuf {
     let (stem, ext) = (name.file_stem().unwrap_or_default().to_string_lossy(), name.extension().map(|e| format!(".{}", e.to_string_lossy())).unwrap_or_default());
@@ -24,6 +26,7 @@ pub fn free_name(dir: &Path, name: &Path) -> PathBuf {
 mod tests {
     use super::*;
     #[test] fn links() { for (u, yes) in [("https://github.com/x", true), ("http://example.org", false), ("file:///etc/hosts", false), ("smb://x/y", false)] { assert_eq!(opens_outside(&Url::parse(u).unwrap()), yes, "{u}"); } }
+    #[test] fn notes() { let is = |u: &str| is_note(&Url::parse(u).unwrap()); assert_eq!(is("data:text/plain;charset=utf-8,hello"), cfg!(target_os = "linux")); for u in ["data:text/html,hello", "https://example.org/data:text/plain"] { assert!(!is(u)); } }
     #[test] fn microphone_only() { assert!(may_ask(PermissionKind::Microphone)); for k in [PermissionKind::Camera, PermissionKind::DisplayCapture, PermissionKind::Notifications, PermissionKind::Geolocation, PermissionKind::Other] { assert!(!may_ask(k)); } }
     #[test] fn ports() {
         let (l, p, guest) = pick_port(None).unwrap(); assert!((20000..30000).contains(&p) && !guest);

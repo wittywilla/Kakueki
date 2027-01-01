@@ -1,18 +1,31 @@
-# Kakueki in Rust: a trial
+# Kakueki in Rust
 
-This folder is a small test of one question: can a Rust app replace the Electron desktop app? It shows the same screens as always (`client/`, unchanged) in the web engine that comes with the system, using [Tauri 2](https://v2.tauri.app), and answers them from a small server written in Rust. It isn't released, and the Electron app in `desktop/` stays until a Rust app passes every test it does.
+This folder is where Kakueki moves from Node and Electron to Rust. It shows the same screens as always (`client/`, unchanged) in the web engine that comes with the system, using [Tauri 2](https://v2.tauri.app), and answers them from a server written in Rust. It began as a trial to see if that works. It does, and the move is decided. Nothing here is released yet: `server/` and `desktop/` stay until this matches them.
 
-## The answer
+## Where it stands
 
-**Go, with conditions.** On a Mac everything tried here works, the download is about 16 times smaller, it starts in about half the time and it uses about a quarter less memory. Nothing has been run on Windows or Linux yet, and Linux has the biggest open question, the microphone.
+GitHub built it and tried its window on six kinds of computer on 1 January 2027 ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53187284130)):
 
-Conditions before Electron goes:
+| System | Window test | Download | Problems found |
+|---|---|---|---|
+| Mac, M-series | passed | 7.8 MB `.dmg` | none |
+| Mac, Intel | passed | still being built when this was written | none so far |
+| Windows x64 | passed | 7.0 MB installer | no microphone on that machine, so recording wasn't tested |
+| Windows ARM | passed | 6.7 MB installer | the same |
+| Linux x64 | passed, with one failure | 8.1 MB `.deb`, 133.5 MB `.AppImage` | the page couldn't save a file; no shared memory |
+| Linux ARM | passed, with one failure | 8.1 MB `.deb`, 128.8 MB `.AppImage` | the same |
 
-1. The `rust-trial` workflow passes on Windows and Linux, x64 and ARM.
-2. A person tries "Say this" with a real microphone on a Mac, on Windows and on two kinds of Linux (Ubuntu and Fedora, say). If Linux fails, recording moves into Rust (see below) or Linux stays on Electron.
-3. The rest of the server is moved over, and Node's own tests pass against it.
+"Passed" covers the first screen, an account, a saved answer, three window sizes, links, no commands for the page, one copy at a time, and everything still there after a restart. That run played no sound, because it was given no voice.
 
-Moving the server to Rust is the large part of the work. The window is the small part.
+Since then, and **not yet run on Windows or Linux**:
+
+- Saving a file on Linux should work. The app was refusing the link, so "save your recovery code as a file" would have done nothing.
+- The window test now fails if anything doesn't work. It also records from a pretend microphone, plays an MP3, and checks that slowed sound keeps its pitch.
+
+Still to solve on Linux:
+
+- **The portable app is as big as Electron's**, because an AppImage has to carry WebKitGTK and GStreamer. A plain `.tar.gz` that uses the system's own WebKitGTK would be about 8 MB, but that has to be installed first.
+- **The listening model can't share memory**, so it uses one processor core. On the Mac that made it three times slower. Running the model in Rust would avoid it.
 
 ## Measured on one Mac
 
@@ -38,65 +51,66 @@ Neither has the voice in it. The trial's server does less than Node's, which hel
 
 ## The seven questions
 
-"Works" means it ran here. **Not tested** means just that: what follows it comes from documentation, not from a run.
+"Works" means it ran. **Not tested** means just that: what follows it comes from documentation, not from a run.
 
 ### 1. Microphone
 
 - **Mac: works, with a pretend microphone.** `getUserMedia`, `MediaRecorder` (it gives AAC in MP4) and the live level all work. The app allows the microphone and refuses the camera. "Say this" accepted the right word six times out of six and turned down a different word. **Not tested:** a real voice, and the question macOS asks the first time, which needs a person. The text for that question is in `app/Info.plist`.
-- **Windows: not tested.** WebView2 is Chromium, and Tauri passes its permission question to the same code in the app.
-- **Linux: not tested, and the biggest doubt.** WebKitGTK [keeps media streams off unless an app turns them on](https://webkitgtk.org/reference/webkit2gtk/2.42.4/property.Settings.enable-media-stream.html), and Tauri doesn't. The trial turns them on and answers the permission question itself. [People have reported](https://github.com/tauri-apps/tauri/discussions/8426) Linux packages of WebKitGTK built without this at all. If so, no setting helps.
+- **Windows: not tested.** The GitHub machines had no microphone, so `getUserMedia` answered `NotFoundError`. The next run uses Chromium's pretend one.
+- **Linux: allowed, with a pretend microphone.** On Ubuntu 22.04, x64 and ARM, WebKitGTK has media streams and the app gets a sound track. It works only because the app [turns them on](https://webkitgtk.org/reference/webkit2gtk/2.42.4/property.Settings.enable-media-stream.html) and answers the permission question itself, which Tauri doesn't do. **Not tested:** hearing and recording, a real microphone, and other kinds of Linux. [People have reported](https://github.com/tauri-apps/tauri/discussions/8426) packages built without media streams.
 
-**If it fails on Linux:** record in Rust with `cpal` and send the sound to the page over the local server. This wasn't built, because the Mac didn't need it. It would take roughly 150–250 lines of Rust (choose a device, convert to 16 kHz mono, start, stop, send the level), a small change in `client/ear.js` to take sound from there, a Linux-only permission switch in the app, and tests with real devices. The grading needs no change: it already works on plain 16 kHz samples.
+**The way round, if it's needed:** record in Rust with `cpal` and send the sound to the page over the local server. It would take roughly 150–250 lines of Rust (choose a device, convert to 16 kHz mono, start, stop, send the level), a small change in `client/ear.js` to take sound from there, a Linux-only permission switch in the app, and tests with real devices. The grading needs no change: it already works on plain 16 kHz samples.
 
 ### 2. The voice
 
 - **Mac: works.** MP3 clips play at 0.6, 0.75, 1 and 1.15 times the speed and the pitch stays put (329–334 Hz, 334 Hz as recorded). With pitch correction turned off on purpose it falls to 199 Hz, so the test can tell. Parts of a clip can be asked for (206). A clip starts after 24–50 ms, against about 1 ms in Electron, and the very first after 194 ms against 78 ms. One start took a second, with pitch correction off, which Kakueki never does.
 - **Windows: not tested.**
-- **Linux: not tested.** WebKitGTK plays sound through GStreamer. MP3 needs `gstreamer1.0-plugins-good` (`mpg123`) or `gstreamer1.0-libav`; changing speed without changing pitch needs `scaletempo`, in `plugins-good`; sound out needs `gstreamer1.0-pulseaudio`, `gstreamer1.0-alsa` or PipeWire's plugin; recording may need `plugins-bad`. The `.deb` asks for base and good. An AppImage has to carry them, which [Tauri says](https://v2.tauri.app/distribute/appimage/) takes it from a few MB to over 70 MB and is only fully supported when built on Ubuntu. So most of the size advantage may be lost there.
+- **Linux: not tested.** WebKitGTK plays sound through GStreamer. MP3 needs `gstreamer1.0-plugins-good` (`mpg123`) or `gstreamer1.0-libav`; changing speed without changing pitch needs `scaletempo`, in `plugins-good`; sound out needs `gstreamer1.0-pulseaudio`, `gstreamer1.0-alsa` or PipeWire's plugin; recording may need `plugins-bad`. The `.deb` asks for base and good. An AppImage has to carry them, and that, with WebKitGTK, makes it about 130 MB.
 
 ### 3. Japanese text and pictures
 
 - **Mac: works.** Nine screens at three sizes, down to 380 × 560: nothing cut off, readings above the kanji, manga panels, bubbles and outlined sound words drawn properly, the built-in font loads and draws, animations run at 60 frames a second. The pictures were looked at, not only measured.
-- **Windows, Linux: not tested.**
+- **Windows, Linux:** three screen sizes had nothing cut off, and Japanese letters can be drawn. Windows uses its own font. The Linux machines had none and used the built-in one. **Not tested:** readings, manga and animations.
 
 ### 4. The sound-by-sound listening model
 
 - **Mac: works both ways.** See the table. Sharing memory needs cross-origin isolation, which the Rust server turns on with the same headers as Node. WebKit accepts it at a `127.0.0.1` address.
-- **Windows, Linux: not tested.** If WebKitGTK doesn't share memory, expect it to be about three times slower, as it was here.
+- **Windows:** shares memory. Speed not tested.
+- **Linux:** WebKitGTK gives the page isolation but no `SharedArrayBuffer`, so expect about three times slower. Speed not tested.
 
 ### 5. Progress after a restart
 
 - **Mac: works.** After closing and opening: same address, still signed in, progress, `localStorage` and a 2 MB IndexedDB entry all there.
-- **Windows, Linux: not tested.** The workflow checks it.
+- **Windows, Linux: works**, with the same test.
 
 ### 6. Size, and running without installing
 
 - **Mac: partly.** The app runs from anywhere and progress can sit beside it, but WebKit always keeps its own data (the sign-in and the offline copy) in `~/Library/WebKit`. On another Mac you would sign in again.
-- **Windows: not tested.** Tauri lets an app choose the folder for web data, so a portable copy should be possible. It needs WebView2. [Microsoft says](https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution) it comes with Windows 11 and is on most Windows 10 computers, but not all. The trial's installer downloads it if it's missing. A portable copy can't, so it must say what's needed, or carry a fixed version (well over 100 MB).
-- **Linux: not tested.** An AppImage is portable, with the size problem above. The `.deb` needs WebKitGTK 4.1, so Ubuntu 22.04 or Debian 12 at the oldest.
+- **Windows: the installer builds, and nobody has run it.** Web data sits beside the progress, as the window test shows, so a portable copy should be possible. It needs WebView2. [Microsoft says](https://learn.microsoft.com/microsoft-edge/webview2/concepts/distribution) it comes with Windows 11 and is on most Windows 10 computers, but not all. The trial's installer downloads it if it's missing. A portable copy can't, so it must say what's needed, or carry a fixed version (well over 100 MB).
+- **Linux: both files build, and nobody has installed them.** The AppImage is portable but about 130 MB. The `.deb` needs WebKitGTK 4.1, so Ubuntu 22.04 or Debian 12 at the oldest.
 
 ### 7. The rest of the server
 
 Done here: status, sign-up, sign-in and out, recovery and new passwords, state, content, settings, reviews, writing, tap, "I already know this", stories, scenes, the shop, practice tests, export, voices, tts, the listening files, stroke data and the client's own files. A test sends 176 requests to Node and to Rust and compares the answers, then opens each one's data folder with the other.
 
-In this order, with the risky parts marked:
+What's left is under "What comes next".
 
-| Step | Routes | Notes |
-|---|---|---|
-| 1 | `known`, `journeys`, `export`, `report` | Small, one table each. |
-| 2 | `scenes`, `buy` | Lists of quests, manga and shop items live in client JavaScript, so the build step has to hand them over. |
-| 3 | `exam` (get, post) | Marking must match exactly. Compare every question with Node. |
-| 4 | `recover`, `password`, `recovery-code` | **Risky:** a mistake locks people out. Same tests as sign-in. |
-| 5 | Course changes: renamed items, newspaper, `content` with a server's own edits | **Risky:** renames touch saved progress. Also the last good course, when a new one is broken. |
-| 6 | Downloads: voice, listening, extras | Resume, checks, disk full. Needs HTTPS, so choose the TLS crate with care for licence and size. |
-| 7 | `listen` and other voice engines | Passes sound on to programs at home. |
-| 8 | Admin: people, settings, log, reports | About 90 dense lines, many small routes. |
-| 9 | Admin: backup and restore | **Risky:** it replaces the database while the app runs. |
-| 10 | Lesson editor | **The hardest.** It needs the course parser (`content.js`, `course.js`, `lessons.js`, `talks.js`) in Rust, or JavaScript kept for it. |
-| 11 | Finding the server at home, `kakueki.local` | Network code for each system, and the firewall question on Windows. |
-| 12 | Updates | **Risky, and a new design:** Node swaps its own source files. A Rust program has to be replaced whole, which needs signed downloads. |
+## What comes next
 
-People who run Kakueki on a server with plain Node or Docker use steps 5–12 most. The desktop app can leave Electron after step 6, if the lesson editor and server page can wait there. Two servers in two languages shouldn't live side by side for long, so decide early whether the Node server goes too.
+Each row can have its own branch. Rows A to E can all be done at the same time, because each owns its files. The slots are already there: `server/src/lib.rs` passes any request it doesn't know to `admin.rs`, `downloads.rs` and `engines.rs`, and `Server::teach` swaps the course while it runs.
+
+| | Stage | Owns | Risky parts |
+|---|---|---|---|
+| A | The course parser: text files to the same JSON Node makes, byte for byte | a new crate, `course/` | The largest piece. It includes talks, news, briefs, tests, and the checks that stop a broken lesson. |
+| B | Downloads: the voice, the listening model, the extras | `server/src/downloads.rs`, `fetch.rs`, `voice.rs` | Carrying on after a break, checksums, a full disk. Brings in HTTPS, so mind its licence and size. |
+| C | The owner's page: people, reset codes, settings, log, reports, backup and restore | `server/src/admin.rs`, `backups.rs` | Restore replaces the database while it's in use. |
+| D | Voice programs and "Say this" on the server; finding Kakueki at home | `server/src/engines.rs`, `beat.rs`, `home.rs` | Starting other programs, and the network code for each system. |
+| E | The desktop app: everything in `docs/DESKTOP.md` | `app/`, the workflow | Carrying over people's progress from the Electron app without touching the original. Listening in Rust for Linux. |
+| F | The lesson editor and changing lessons while it runs | `server/src/lessons.rs` | Needs A and C. Renamed items move saved progress. |
+| G | One program file for servers, and updates | a new crate, `program/` | Needs B and C. Node swaps its own source files; a program has to be replaced whole, and checked first. |
+| H | Node's own tests, all of them, against the Rust server | `test/` | Needs everything. Then `server/` and `desktop/` can go. |
+
+Rules that keep them apart: each stage adds its own `test/<stage>.test.js`, using `test/pair.mjs`. Only `mod` lines, `Cargo.toml` and `Cargo.lock` are shared, and those are easy to merge. Anything else needed in `lib.rs`, `study.rs`, `learn.rs` or `accounts.rs` goes through whoever owns the main branch of this work.
 
 ## How it's built
 
@@ -139,7 +153,7 @@ Nothing outside this folder was changed. A real move would need:
 
 - `client/speak.js`: the advice for a blocked microphone looks for `Electron/` in the browser's name, so a Tauri app gets the advice for browsers. `status` already says `desktop: true`, which is a better sign.
 - `client/`: hide the server page's links when the server hasn't got those routes yet.
-- `server/index.js`: `POST /api/reviews` answers 500 if the list has a `null` in it. Rust skips it. This is a small bug in Node today.
+- `server/index.js`: two small bugs in Node today. `POST /api/reviews` answers 500 if the list has a `null` in it, and `POST /api/exam` does for the level `constructor`. Rust skips the first and answers 404 to the second.
 - `docs/DESKTOP.md`, the README and the release workflow, when Electron goes.
 - Moving people over: the Rust app opens a copy of a 0.1.1 data folder with progress intact, and Node can open it afterwards. Nobody has yet written the part that finds the Electron app's folder. They'd have to sign in once more.
 

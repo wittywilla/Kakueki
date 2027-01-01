@@ -4,7 +4,7 @@
 mod rules;
 
 use kakueki_server::{AnyError, Config, Server, http};
-use rules::{may_ask, opens_outside, pick_port};
+use rules::{is_note, may_ask, opens_outside, pick_port};
 use serde_json::{Value, json};
 use std::{fs, path::{Path, PathBuf}, sync::Arc};
 use tauri::{AppHandle, Manager, Url, WebviewUrl, WebviewWindowBuilder, WindowEvent, async_runtime, webview::{DownloadEvent, NewWindowResponse, PageLoadEvent, PermissionResponse}};
@@ -42,7 +42,7 @@ fn window(app: &AppHandle, home: &Path, notes: PathBuf, url: Url) -> Result<(), 
     let (own, own2, place) = (url.origin(), url.origin(), read(&notes)["window"].clone()); let size = |k: &str, usual: f64| place[k].as_f64().unwrap_or(usual);
     let b = WebviewWindowBuilder::new(app, MAIN, WebviewUrl::External(url)).title("Kakueki").inner_size(size("width", 1240.0), size("height", 880.0)).min_inner_size(380.0, 560.0).prevent_overflow().visible(false)
         // Every page is kept on Kakueki's own address.
-        .on_navigation(move |u| { let stay = u.origin() == own; if !stay { outside(u); } stay })
+        .on_navigation(move |u| { let stay = u.origin() == own || is_note(u); if !stay { outside(u); } stay })
         .on_new_window(move |u, _| { if u.origin() != own2 { outside(&u); } NewWindowResponse::Deny })
         .on_permission_request(|_, kind| { let yes = may_ask(kind); #[cfg(feature = "drive")] drive::note("asked", &format!("{kind} {yes}")); if yes { PermissionResponse::Allow } else { PermissionResponse::Deny } })
         .on_download(|w, e| { if let DownloadEvent::Requested { destination, .. } = e && let (Some(name), Ok(dir)) = (destination.file_name().map(|n| n.to_owned()), downloads(w.app_handle())) { *destination = rules::free_name(&dir, Path::new(&name)); } true })
