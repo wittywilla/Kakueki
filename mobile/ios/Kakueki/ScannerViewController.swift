@@ -4,7 +4,7 @@ import UIKit
 /// Reads the code on the server's Connect page. Nothing is recorded.
 final class ScannerViewController: UIViewController, AVCaptureMetadataOutputObjectsDelegate {
     private let session = AVCaptureSession()
-    private var preview: AVCaptureVideoPreviewLayer?, turning: AVCaptureDevice.RotationCoordinator?
+    private var preview: AVCaptureVideoPreviewLayer?, turning: Any?
     private var done: CheckedContinuation<String?, Never>?
 
     static func scan(from screen: UIViewController) async -> String? {
@@ -35,7 +35,7 @@ final class ScannerViewController: UIViewController, AVCaptureMetadataOutputObje
             layer.videoGravity = .resizeAspectFill
             view.layer.addSublayer(layer)
             preview = layer
-            turning = AVCaptureDevice.RotationCoordinator(device: camera, previewLayer: layer)
+            if #available(iOS 17, *) { turning = AVCaptureDevice.RotationCoordinator(device: camera, previewLayer: layer) }
         }
 
         let words = UILabel()
@@ -68,7 +68,12 @@ final class ScannerViewController: UIViewController, AVCaptureMetadataOutputObje
     override func viewDidLayoutSubviews() {
         super.viewDidLayoutSubviews()
         preview?.frame = view.bounds
-        if let connection = preview?.connection, let angle = turning?.videoRotationAngleForHorizonLevelPreview, connection.isVideoRotationAngleSupported(angle) { connection.videoRotationAngle = angle }
+        guard let connection = preview?.connection else { return }
+        if #available(iOS 17, *) {
+            if let angle = (turning as? AVCaptureDevice.RotationCoordinator)?.videoRotationAngleForHorizonLevelPreview, connection.isVideoRotationAngleSupported(angle) { connection.videoRotationAngle = angle }
+        } else if let way = view.window?.windowScene?.interfaceOrientation, let turned = AVCaptureVideoOrientation(rawValue: way.rawValue), connection.isVideoOrientationSupported {
+            connection.videoOrientation = turned
+        }
     }
 
     override func viewDidAppear(_ animated: Bool) {

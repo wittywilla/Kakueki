@@ -42,7 +42,7 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         #endif
         web = WKWebView(frame: .zero, configuration: settings)
         #if DEBUG
-        web.isInspectable = true
+        if #available(iOS 16.4, *) { web.isInspectable = true }
         #endif
         web.navigationDelegate = self
         web.uiDelegate = self
@@ -91,7 +91,7 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         if url.scheme == "kakueki-app" { root?.chooseServer(); return .cancel }
         if url.scheme == "data" { return action.shouldPerformDownload ? .download : .cancel } // "Save as a file", for the recovery code
         if server.owns(url) { return action.shouldPerformDownload ? .download : .allow }
-        if server.isDemo, url.host() == server.url.host() { root?.chooseServer(); return .cancel } // the demo's own way out
+        if server.isDemo, url.host == server.url.host { root?.chooseServer(); return .cancel } // the demo's own way out
         if action.targetFrame?.isMainFrame != false, action.navigationType == .linkActivated { browse(url) }
         return .cancel
     }
@@ -189,10 +189,10 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     /// A new folder for one file. The name can't lead anywhere else.
     static func place(_ name: String) -> URL {
-        let folder = FileManager.default.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory)
+        let folder = FileManager.default.temporaryDirectory.folder(UUID().uuidString)
         try? FileManager.default.createDirectory(at: folder, withIntermediateDirectories: true)
         let clean = String((name.split(whereSeparator: { "/\\:\0".contains($0) }).last ?? "").drop { $0 == "." }.suffix(80))
-        return folder.appending(path: clean.isEmpty ? "Kakueki" : clean, directoryHint: .notDirectory)
+        return folder.file(clean.isEmpty ? "Kakueki" : clean)
     }
 
     func webView(_ webView: WKWebView, navigationAction: WKNavigationAction, didBecome download: WKDownload) { download.delegate = self }

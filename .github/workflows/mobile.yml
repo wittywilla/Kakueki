@@ -98,3 +98,31 @@ jobs:
           name: kakueki-ios
           path: mobile/build/out/*.zip
           if-no-files-found: error
+  # The apps go back to iOS 15. This is the oldest iOS that GitHub's machines come with, and Apple's own test tools need iOS 17.
+  ios-oldest:
+    runs-on: macos-15
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@949feb2413d6458794dcd2491c4babbbce0c15c1 # v7
+        with:
+          node-version: 24
+          package-manager-cache: false
+      - run: node mobile/tools/pack.mjs --no-voice
+      - name: Test both on the oldest iPhone and iPad simulators
+        working-directory: mobile
+        run: |
+          export DEVELOPER_DIR="$(ls -d /Applications/Xcode_26*.app | sort -V | tail -1)/Contents/Developer"
+          for scheme in Kakueki KakuekiLite; do
+            xcodebuild build-for-testing -project ios/Kakueki.xcodeproj -scheme $scheme -destination 'generic/platform=iOS Simulator' -derivedDataPath build/dd-$scheme -quiet
+          done
+          xcrun simctl list devices available --json > build/devices.json
+          for like in '^iPhone' '^iPad'; do
+            found=$(jq -r --arg like "$like" '[.devices | to_entries[] | (.key | capture("iOS-(?<a>[0-9]+)-(?<b>[0-9]+)$")? | [(.a | tonumber), (.b | tonumber)]) as $v | .value[] | select(.name | test($like)) | {v: $v, udid, name}] | sort_by(.v)[0] | .udid + " iOS " + (.v | join(".")) + ", " + .name' build/devices.json)
+            for scheme in Kakueki KakuekiLite; do
+              echo "=== $scheme on ${found#* }"
+              xcodebuild test-without-building -project ios/Kakueki.xcodeproj -scheme $scheme -destination "id=${found%% *}" -derivedDataPath build/dd-$scheme -parallel-testing-enabled NO
+            done
+          done

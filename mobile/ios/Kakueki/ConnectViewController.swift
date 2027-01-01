@@ -6,7 +6,7 @@ import WebKit
 final class ConnectViewController: UIViewController, WKNavigationDelegate, WKScriptMessageHandlerWithReply {
     private let server: Server?, why: String?
     private var web: WKWebView!
-    private let folder = Bundle.main.resourceURL!.appending(path: "shared", directoryHint: .isDirectory)
+    private let folder = Bundle.main.resourceURL!.folder("shared")
 
     init(server: Server?, why: String?) { self.server = server; self.why = why; super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("not used") }
@@ -27,7 +27,7 @@ final class ConnectViewController: UIViewController, WKNavigationDelegate, WKScr
 
     override func viewDidLoad() {
         super.viewDidLoad()
-        web.loadFileURL(folder.appending(path: "index.html"), allowingReadAccessTo: folder)
+        web.loadFileURL(folder.file("index.html"), allowingReadAccessTo: folder)
     }
 
     // Nothing but our own page ever loads here.

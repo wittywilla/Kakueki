@@ -7,7 +7,7 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
     // The same as CSP and TYPES in server/index.js. A test compares them.
     nonisolated static let policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
     nonisolated static let types = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "svg": "image/svg+xml", "png": "image/png", "woff2": "font/woff2", "txt": "text/plain; charset=utf-8", "mp3": "audio/mpeg", "webmanifest": "application/manifest+json", "json": "application/json", "wasm": "application/wasm"]
-    nonisolated static let folder = Bundle.main.resourceURL!.appending(path: "inside", directoryHint: .isDirectory)
+    nonisolated static let folder = Bundle.main.resourceURL!.folder("inside")
     private let folder: URL, piece: Int
     private var running: [ObjectIdentifier: Task<Void, Never>] = [:]
 
@@ -36,11 +36,11 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
     func webView(_ webView: WKWebView, stop task: WKURLSchemeTask) { running.removeValue(forKey: ObjectIdentifier(task))?.cancel() }
 
     /// WebKit leaves a new site's storage out of the device's backups for the first week. Here that's the person's only copy of their progress, so it goes in from the start.
-    nonisolated static func backUp(_ library: URL = .libraryDirectory) async {
-        let sites = library.appending(path: "WebKit"), all = FileManager.default.enumerator(at: sites, includingPropertiesForKeys: [.isExcludedFromBackupKey])
+    nonisolated static func backUp(_ library: URL = .library) async {
+        let sites = library.file("WebKit"), all = FileManager.default.enumerator(at: sites, includingPropertiesForKeys: [.isExcludedFromBackupKey])
         while var place = all?.nextObject() as? URL {
             guard (try? place.resourceValues(forKeys: [.isExcludedFromBackupKey]))?.isExcludedFromBackup == true,
-                  let origin = try? Data(contentsOf: place.appending(path: "origin")), origin.range(of: Data(scheme.utf8)) != nil else { continue }
+                  let origin = try? Data(contentsOf: place.file("origin")), origin.range(of: Data(scheme.utf8)) != nil else { continue }
             var back = URLResourceValues()
             back.isExcludedFromBackup = false
             try? place.setResourceValues(back)
@@ -59,7 +59,7 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
             return Answer(response: HTTPURLResponse(url: url, statusCode: status, httpVersion: "HTTP/1.1", headerFields: always.merging(more) { $1 })!, file: method == "HEAD" ? nil : file, length: length)
         }
         guard ["GET", "HEAD"].contains(method) else { return say(405, ["Allow": "GET, HEAD"]) }
-        guard let place = path(url).map({ folder.appending(path: $0, directoryHint: .notDirectory) }), (try? place.resourceValues(forKeys: [.isRegularFileKey]))?.isRegularFile == true,
+        guard let place = path(url).map({ folder.file($0) }), (try? place.resourceValues(forKeys: [.isRegularFileKey]))?.isRegularFile == true,
               let file = try? FileHandle(forReadingFrom: place), let size = try? file.seekToEnd() else { return say(404) }
         var headers = ["Content-Type": types[place.pathExtension] ?? "application/octet-stream", "Accept-Ranges": "bytes"]
         if place.pathExtension == "html" { headers["Content-Security-Policy"] = policy }
@@ -79,8 +79,8 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
 
     /// Where a file is inside the folder. Nil for anywhere else.
     nonisolated static func path(_ url: URL) -> String? {
-        guard url.scheme == scheme, url.host() == "app", url.port == nil else { return nil }
-        let path = url.path(percentEncoded: false), parts = path.split(separator: "/", omittingEmptySubsequences: false).dropFirst()
+        guard url.scheme == scheme, url.host == "app", url.port == nil else { return nil }
+        let path = url.wholePath, parts = path.split(separator: "/", omittingEmptySubsequences: false).dropFirst()
         if path.isEmpty || path == "/" { return "index.html" }
         return path.contains("\0") || path.contains("\\") || parts.contains { ["", ".", ".."].contains($0) } ? nil : parts.joined(separator: "/")
     }
@@ -89,10 +89,10 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
 
     /// The bytes that a Range header asks for. As in HTTP, one that makes no sense, or asks for several parts, gets the whole file.
     nonisolated static func part(_ header: String?, of size: Int) -> Part {
-        guard let match = header?.wholeMatch(of: /bytes=(\d*)-(\d*)/), !(match.1.isEmpty && match.2.isEmpty) else { return .all }
-        let first = Int(match.1) ?? .max, last = Int(match.2) ?? .max
-        if match.1.isEmpty { return last == 0 || size == 0 ? .none : .some(max(0, size - last)..<size) }
-        if !match.2.isEmpty, last < first { return .all }
+        guard let header, header.range(of: "^bytes=([0-9]+-[0-9]*|-[0-9]+)$", options: .regularExpression) != nil else { return .all }
+        let ends = header.dropFirst(6).split(separator: "-", omittingEmptySubsequences: false), first = Int(ends[0]) ?? .max, last = Int(ends[1]) ?? .max
+        if ends[0].isEmpty { return last == 0 || size == 0 ? .none : .some(max(0, size - last)..<size) }
+        if !ends[1].isEmpty, last < first { return .all }
         return first >= size ? .none : .some(first..<min(last, size - 1) + 1)
     }
 }
