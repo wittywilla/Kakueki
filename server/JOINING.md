@@ -32,7 +32,7 @@ Errors are `{ "error": "text for the person" }` with a 4xx or 5xx status. A POST
 
 **`GET /api/join/kept?id=`** (signed in): that backup, as an export. 404 if it's gone or someone else's.
 
-**`POST /api/join/ticket`** (signed in, body `{}`): `{ ticket }`, 64 characters of 0-9 and a-f. It works once, for two minutes. It's kept in memory only, as a hash, at most five for each account.
+**`POST /api/join/ticket`** (signed in, body `{}`, or `{ to: 'leave' }` or `{ to: 'change' }` on the way out): `{ ticket }`, 64 characters of 0-9 and a-f. It works once, for two minutes. It's kept in memory only, as a hash, at most five for each account.
 
 **`POST /api/join/arrive`** (open): `{ ticket }`. Signs in like `/api/login` and answers `{ ok: true, name }`, or 401.
 
@@ -93,7 +93,7 @@ The pages can't reach another address, so the app carries their requests. It say
 
 - In: `{ url, method, path, body, cookie }`. Out: `{ status, url, body, cookie }` or `{ failed }`.
 - `url` must follow the address rule: https anywhere, http only at home.
-- `method` and `path` must be one of: `GET /api/status`, `POST /api/salt`, `POST /api/login`, `POST /api/signup`, `POST /api/recover`, `POST /api/logout`, `GET /api/export`, `GET /api/join`, `POST /api/join`, `POST /api/join/ticket`, `POST /api/join/arrive`.
+- `method` and `path` must be one of: `GET /api/status`, `POST /api/salt`, `POST /api/login`, `POST /api/signup`, `POST /api/recover`, `POST /api/logout`, `GET /api/export`, `GET /api/join`, `POST /api/join`, `POST /api/join/ticket`, `POST /api/join/arrive`, `GET /api/controls`, `POST /api/controls/on`, `POST /api/controls/open`, `POST /api/controls/stricter`.
 - `cookie` is the `kakueki_…=…` part of the sign-in, and the only cookie sent. Keep none.
 - Don't follow redirects. `url` in the answer is where one points, or the server's address.
 - At most 40 MB each way and 120 seconds.
@@ -117,6 +117,15 @@ Phones also answer `{ what: 'can' }` with `{ camera }`, and `{ what: 'scan' }` w
 | `kakueki-app:left` | the device's pages | Forget the server. Show nothing new. |
 
 Ignore a ticket that isn't 64 characters of 0-9 and a-f. It may be missing, and the page then explains what can still be done.
+
+## Parental controls
+
+`server/PARENTAL.md` has the whole of it. For connecting and disconnecting:
+
+- On a device with controls, both need the PIN. So does a ticket with `to`, for an account with controls. Arriving with that ticket counts as having given the PIN.
+- `combine` never needs a PIN, so copying progress works for a child. `replace` does.
+- Controls are never in an export. Settings that are locked stay as they are, whatever the file says.
+- When connecting, the device and the account end up with everything that's locked on either side.
 
 ## When something goes wrong
 

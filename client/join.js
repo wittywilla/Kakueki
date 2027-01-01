@@ -5,6 +5,7 @@ import { h, fill, $app, api, S, flush, loadAll, go, toast, uid, saveSettings, se
 import { field, val, form, strong, fresher, showCode } from './account.js';
 import { passwordKey, codeKey } from './secret.js';
 import { sync } from './write.js';
+import { askFirst, codeScreen, controls, meet as share, openTheirs, pinField, theirs } from './parental.js';
 import { mike } from './mascot.js';
 const { plan, read, worst, say } = globalThis.KakuekiAddress, PLACE = 'kk-server', ABLE = / KakuekiJoin\/1/;
 
@@ -51,7 +52,7 @@ const LESSONS = [['server', 'The server\'s version (recommended)', 'The lessons 
 // from: 'setup' or 'settings'. Resolves to null if they change their mind. If it works, the app leaves for the server and this never resolves.
 export function join({ from = 'settings' } = {}) {
   return new Promise(resolve => {
-    let live = true, back = null, sending = false, ask, server, local, found, retry = null;
+    let live = true, back = null, sending = false, ask, server, local, found, family, retry = null;
     const end = () => { if (!live) return; live = false; removeEventListener('hashchange', end); removeEventListener('keydown', key); resolve(null); };
     const key = e => { if (e.key === 'Escape' && !sending && !document.querySelector('dialog[open]')) { e.preventDefault(); (back || end)(); } };
     addEventListener('hashchange', end); addEventListener('keydown', key);
@@ -81,13 +82,17 @@ export function join({ from = 'settings' } = {}) {
     const forgot = () => show(signIn, 'think', 'Back on track', 'Use your recovery code, or a reset code from the owner of this server.', form('Set new password', async () => { const name = val('nm').trim(), pw = val('pw'); strong(pw, name); const code = await codeKey(val('cd')), f = await fresher(pw); await ask('recover', { name, code, ...f.send }); if (live) { back = null; showCode(f.code, () => compare().catch(oops)); } }, nameField(), field('cd', 'Recovery or reset code', { autocomplete: 'off', autocapitalize: 'characters', spellcheck: 'false', maxlength: 40 }), newPw('New password')), row('Go back', signIn));
     // Something failed between two screens. The sign-in is still good, so the same step can be tried again.
     const oops = e => show(meet, 'think', 'That didn\'t work', e.message, h('div.panel.form', h('p', 'Nothing has changed on this device.'), row('Try again', () => compare().catch(oops), '.main')), row('Go back', meet));
-    async function compare() { await settled(); [found, local] = await Promise.all([ask('join'), api('join')]); if (live) decide(); }
+    async function compare() {
+      await settled(); [found, local, family] = await Promise.all([ask('join'), api('join'), theirs(ask)]); if (!live) return; if (!family.on || family.key) return decide();
+      // The account has parental controls. Whoever connects a device to it needs its PIN, and the device then keeps the same controls.
+      const f = pinField('PIN'); show(meet, 'conductor', 'A grown-up\'s turn', `This account on ${there()} has parental controls. Enter its PIN to connect.`, form('Continue', async () => { family = await openTheirs(ask, family, f.value); if (live) decide(); }, f.el), row('Go back', meet)); f.input.focus({ preventScroll: true });
+    }
     const there = () => server.name || 'the server', There = () => server.name || 'The server';
     const tell = m => (any(m) ? [h('dd', n(m.words, 'word or character studied', 'words and characters studied')), h('dd', n(m.answers, 'question answered', 'questions answered')), m.last && h('dd.muted', 'Last studied ' + day(m.last))] : h('dd', 'No progress yet'));
     function decide() {
       const c = found.course, diff = changes(c), a = any(local.mine), b = any(found.mine), lessons = diff && c.original && picker('Which version of the lessons do you want?', 'lessons', LESSONS);
       const how = a && b && picker('Which progress do you want to use?', 'how', [['combine', 'Merge both (recommended)', `Adds this device's progress to your progress on ${there()}. If you studied a word on both, we keep the one you know better.`], ['replace', 'Only this device\'s progress', `Replaces your progress on ${there()}. We back that up first, so you can restore it later.`], ['server', `Only the progress on ${there()}`, 'Nothing is copied from this device.']]);
-      const next = h('ul.jn-list', a && !b && h('li', `Your progress is copied from this device to ${there()}.`), h('li', `From then on, new progress is saved on ${there()}.`), a && h('li', 'This device also keeps its progress as it is today. It isn\'t updated while you\'re connected.'), h('li', server.url.startsWith('https:') ? 'You can still study offline. Your answers are saved to the server when you\'re back online.' : `You need to be able to reach ${there()} whenever you open Kakueki.`), h('li', 'You can disconnect at any time in Settings, and copy your progress back to this device.'));
+      const next = h('ul.jn-list', a && !b && h('li', `Your progress is copied from this device to ${there()}.`), h('li', `From then on, new progress is saved on ${there()}.`), a && h('li', 'This device also keeps its progress as it is today. It isn\'t updated while you\'re connected.'), h('li', server.url.startsWith('https:') ? 'You can still study offline. Your answers are saved to the server when you\'re back online.' : `You need to be able to reach ${there()} whenever you open Kakueki.`), h('li', 'You can disconnect at any time in Settings, and copy your progress back to this device.'), (family.on || controls()) && h('li', `Parental controls are on here and on ${there()}. Anything that's locked on one is locked on both.`));
       show(() => { ask('logout', {}).catch(() => {}); meet(); }, 'happy', a && b ? 'You have progress in two places' : 'Ready to connect', null, h('div.panel.form', who(`Kakueki ${found.version}`), h('dl.jn-two', h('div', h('dt', 'On this device'), tell(local.mine)), h('div', h('dt', `On ${there()}`), tell(found.mine))), how?.box),
         diff && h('div.panel.form', h('h2', `${There()} has customized lessons`), h('p', 'Its owner changed the course. Here\'s what\'s different:'), diff, lessons ? lessons.box : h('p', 'You\'ll get the owner\'s version.'), h('small', 'Your progress is kept even for lessons this server doesn\'t have.')),
         h('div.panel.form', h('h2', 'When you connect'), next), row('Connect', () => send(how ? how.value : a ? 'combine' : 'server', lessons ? lessons.value : 'server'), '.main'), row('Go back', () => back()));
@@ -98,6 +103,7 @@ export function join({ from = 'settings' } = {}) {
         // The same number is used for every try, so a server that heard us the first time doesn't do it again.
         retry ??= { id: uid() + uid(), how, lessons }; if (how !== 'server') { await settled(); retry.file ??= JSON.stringify(await api('export')); await ask('join', { id: retry.id, how, lessons, file: retry.file }); }
         else if (found.course.original) await ask('join', { id: retry.id, how: 'combine', lessons, file: EMPTY });
+        const { code } = await share(ask, family); if (code) { await new Promise(next => { const page = h('main.auth.join'); fill($app(), page); codeScreen(page, code, next); }); screen('conductor', 'Connecting…', 'This usually takes a few seconds.'); }
         const { ticket } = await ask('join/ticket', {}); ask('logout', {}).catch(() => {}); sending = false; open(ticket);
       } catch (e) {
         sending = false; const again = () => send(how, lessons);
@@ -115,13 +121,15 @@ const EMPTY = JSON.stringify({ app: 'Kakueki', format: 1, settings: {}, cards: [
 
 // #/connect, and the way back from a server: #/connect/leave/<ticket> and #/connect/change/<ticket>.
 export async function connectPage(what, ticket) {
-  if (!canJoin()) return go('#/settings'); if (what !== 'leave' && what !== 'change') { if (await join({ from: 'settings' }) === null && /^#\/connect/.test(location.hash)) go('#/settings'); return; }
+  if (!canJoin()) return go('#/settings'); if (what !== 'leave' && what !== 'change') { if (!await askFirst('server')) return /^#\/connect/.test(location.hash) && go('#/settings'); if (await join({ from: 'settings' }) === null && /^#\/connect/.test(location.hash)) go('#/settings'); return; }
   const at = place(), change = what === 'change', name = at?.name || (at ? short(at.url) : 'the server'), hash = '#/connect/' + what, here = () => location.hash === hash, ask = at && talk(at.url); history.replaceState(null, '', hash); // the ticket doesn't stay in the address
-  const stay = row('Stay connected', () => (at ? leaveFor('open', { url: at.url }) : go('#/'))), id = uid() + uid(); let back = null, why = '';
-  const gone = async () => { ask?.('logout', {}).catch(() => {}); remember(null); leaveFor('left'); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); if (change) go('#/connect'); else { go('#/'); toast('Disconnected. Your progress is now saved on this device.'); } };
+  const stay = row('Stay connected', () => (at ? leaveFor('open', { url: at.url }) : go('#/'))), id = uid() + uid(); let back = null, why = '', fam = { on: false };
+  const gone = async () => { ask?.('logout', {}).catch(() => {}); remember(null); leaveFor('left'); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); if (change) go('#/connect'); else if (fam.on && !controls()) go('#/parents/left'); else { go('#/'); toast('Disconnected. Your progress is now saved on this device.'); } };
   const bring = async () => { await settled(); back ??= JSON.stringify(await ask('export')); await api('join', { id, how: 'combine', file: back }); };
   screen('think', 'Just a moment…', 'Checking your progress.'); let mine = null;
-  try { if (!ask || !/^[0-9a-f]{64}$/.test(ticket || '')) throw new Error('Choose "Stay connected", then try again from Settings.'); await ask('join/arrive', { ticket }); mine = (await ask('join')).mine; } catch (e) { why = e.message; } if (!here()) return;
+  try { if (!ask || !/^[0-9a-f]{64}$/.test(ticket || '')) throw new Error('Choose "Stay connected", then try again from Settings.'); await ask('join/arrive', { ticket }); mine = (await ask('join')).mine; fam = await theirs(ask); } catch (e) { why = e.message; } if (!here()) return;
+  // The PIN was given on the server's own page, and the ticket says so. Otherwise this device asks for its own.
+  if (!(fam.on && fam.open > 0) && !await askFirst('server')) return screen('wave', 'Ask a grown-up', 'Disconnecting from the server needs the parental controls PIN.', stay); if (!here()) return;
   const title = change ? 'Change server' : `Disconnect from ${name}?`, keep = h('p', `Your account and your progress on ${name} aren't deleted. You can connect again later.`), old = at?.on ? `the progress it had on ${day(at.on)}, when you connected` : 'the progress it had before you connected';
   if (!mine) return screen('think', title, null, h('div.panel.form', h('p', h('strong', `We can't copy your progress from ${name} right now.`)), h('p', why), h('p', `If you disconnect anyway, this device goes back to ${old}. Anything newer stays on ${name}.`), keep, form('Disconnect without copying', gone)), stay);
   const choice = picker(`Copy your progress from ${name} to this device?`, 'bring', [['yes', 'Yes, copy it (recommended)', `Adds ${n(mine.words, 'word or character', 'words and characters')} and ${n(mine.answers, 'answer', 'answers')} to what's saved on this device. Nothing is counted twice.`], ['no', 'No, don\'t copy it', `This device goes back to ${old}.`]]);
@@ -139,25 +147,26 @@ export async function arrive() {
 // Backups are made before progress is merged, replaced or restored. They're kept on whichever side this page belongs to.
 const WHEN = { combine: 'Before merging', replace: 'Before replacing' };
 function backups(list, where) {
-  const put = (k, at) => async e => { const b = e.currentTarget; if (!confirm(`Restore the backup from ${at}? It replaces your current progress on ${where}. We'll back that up first, so you can undo this.`)) return; b.disabled = true; try { await settled(); await api('join', { id: uid() + uid(), how: 'replace', file: JSON.stringify(await api('join/kept?id=' + encodeURIComponent(k.id))) }); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); go('#/'); toast('Backup restored.'); } catch (x) { b.disabled = false; toast(x.message); } };
-  return list.length > 0 && h('details', h('summary', 'Progress backups'), h('p.muted', `Made automatically before your progress on ${where} was merged or replaced. We keep the last three.`), h('ul.jn-copies', list.map(k => { const at = new Date(k.ts).toLocaleString('en', { dateStyle: 'medium', timeStyle: 'short' }); return h('li', h('span', h('strong', at), h('br'), h('small', WHEN[k.how])), h('button.btn', { type: 'button', 'aria-label': `Restore the backup from ${at}`, onclick: put(k, at) }, 'Restore')); })));
+  const put = (k, at) => async e => { const b = e.currentTarget; if (!confirm(`Restore the backup from ${at}? It replaces your current progress on ${where}. We'll back that up first, so you can undo this.`)) return; if (!await askFirst('restore')) return; b.disabled = true; try { await settled(); await api('join', { id: uid() + uid(), how: 'replace', file: JSON.stringify(await api('join/kept?id=' + encodeURIComponent(k.id))) }); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); go('#/'); toast('Backup restored.'); } catch (x) { b.disabled = false; toast(x.message); } };
+  return list.length > 0 && h('details', h('summary', 'Progress backups'), h('p.muted', `Made automatically before your progress on ${where} was merged or replaced. We keep the last three.`), h('ul.jn-copies', list.map(k => { const at = new Date(k.ts).toLocaleString('en', { dateStyle: 'medium', timeStyle: 'short' }); return h('li', h('span', h('strong', at), h('br'), h('small', WHEN[k.how])), h('button.btn', { type: 'button', 'data-lock-hint': 'restore', 'aria-label': `Restore the backup from ${at}`, onclick: put(k, at) }, 'Restore')); })));
 }
 // The part of Settings about servers: on this device before connecting, and on the server afterwards.
 export function connectPanel() {
   const inside = S.user.inside || S.user.desktop, more = h('div.form'), name = h('strong', location.host), version = h('small'), inApp = ABLE.test(navigator.userAgent), phone = / KakuekiClient\//.test(navigator.userAgent); if (!(inside ? canJoin() : inApp || phone)) return null;
-  const body = inside ? [h('p', 'Your progress is saved on this device. If you connect to a Kakueki server, it\'s saved there instead, and you can use it on all your devices.'), h('a.btn', { href: '#/connect' }, 'Connect to a server'), h('small', 'We\'ll offer to copy your progress to the server. You can disconnect at any time.')]
+  const body = inside ? [h('p', 'Your progress is saved on this device. If you connect to a Kakueki server, it\'s saved there instead, and you can use it on all your devices.'), h('a.btn', { href: '#/connect', 'data-lock': 'server' }, 'Connect to a server'), h('small', 'We\'ll offer to copy your progress to the server. You can disconnect at any time.')]
     : [h('p.jn-at', 'Connected to ', name, h('br'), version), h('p', 'Your progress is saved on this server.'), h('p.muted', isSecureContext ? 'You can still study offline. Your answers are saved to the server when you\'re back online. Tests, and lines you haven\'t heard yet, need a connection.' : 'You need to be able to reach the server when you open Kakueki. If you lose the connection while you\'re studying, your answers wait on this device until it\'s back.'),
       h('p.muted', 'If the owner changes the lessons, you\'ll see the new version the next time you open Kakueki. You keep your progress, even for lessons they remove.'), more,
-      inApp ? [h('button.btn', { type: 'button', onclick: e => away(e.currentTarget, 'change') }, 'Change server'), h('button.btn', { type: 'button', onclick: e => away(e.currentTarget, 'leave') }, 'Disconnect'), h('small', 'Before you disconnect, you can copy your progress to this device.')] : h('a.btn', { href: 'kakueki-app:server' }, 'Change server')];
+      inApp ? [h('button.btn', { type: 'button', 'data-lock': 'server', onclick: e => away(e.currentTarget, 'change') }, 'Change server'), h('button.btn', { type: 'button', 'data-lock': 'server', onclick: e => away(e.currentTarget, 'leave') }, 'Disconnect'), h('small', 'Before you disconnect, you can copy your progress to this device.')] : h('a.btn', { href: 'kakueki-app:server' }, 'Change server')];
   if (inside || inApp) api('join').then(j => { if (!inside) { if (j.name) name.textContent = j.name; version.textContent = (j.name ? location.host + ', ' : '') + 'Kakueki ' + j.version; } fill(more, j.course && !inside && lessons(j.course), backups(j.kept, inside ? 'this device' : j.name || 'this server')); }).catch(() => {});
   return h('div.panel.form', h('h2', inside ? 'Connect to a server' : 'Server'), body, inside && more);
 }
+const locky = p => { p.box.dataset.lock = 'level'; return p; };
 function lessons(c) {
   const diff = changes(c); if (!diff) return null;
-  const pick = c.original && picker('Which version of the lessons do you want?', 'lessons', LESSONS, setting('lessons') === 'original' ? 'original' : 'server'); pick?.box.addEventListener('change', async () => { await saveSettings({ lessons: pick.value }); S.content = null; try { await loadAll(); dispatchEvent(new Event('kk-line')); toast(pick.value === 'original' ? 'You now have the original lessons.' : 'You now have the server\'s lessons.'); } catch (e) { toast(e.message); } });
+  const pick = c.original && locky(picker('Which version of the lessons do you want?', 'lessons', LESSONS, setting('lessons') === 'original' ? 'original' : 'server')); pick?.box.addEventListener('change', async () => { await saveSettings({ lessons: pick.value }); S.content = null; try { await loadAll(); dispatchEvent(new Event('kk-line')); toast(pick.value === 'original' ? 'You now have the original lessons.' : 'You now have the server\'s lessons.'); } catch (e) { toast(e.message); } });
   return [h('h3', 'This server\'s customized lessons'), diff, pick?.box];
 }
 async function away(b, to) {
-  b.disabled = true; let ticket = ''; try { await settled(); ticket = (await api('join/ticket', {})).ticket; } catch (e) { if (e.status || !/fetch|load|network/i.test(e.message)) { b.disabled = false; return toast(e.message); } } // without a connection, the next screen explains
+  b.disabled = true; let ticket = ''; try { await settled(); ticket = (await api('join/ticket', { to })).ticket; } catch (e) { if (e.status || !/fetch|load|network/i.test(e.message)) { b.disabled = false; return toast(e.message); } } // without a connection, the next screen explains
   leaveFor('inside', { to, ...(ticket && { ticket }) }); b.disabled = false;
 }

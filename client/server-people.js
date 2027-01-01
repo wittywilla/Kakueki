@@ -2,6 +2,7 @@
 import { h, fill, api, S, sheet, toast, copyText } from './core.js';
 import { mike } from './mascot.js';
 import { qrPicture } from './qr.js';
+import { family } from './server-family.js';
 import { act, ask, call, copyBtn, day, empty, face, near, panel, plural, toggle, when } from './server-ui.js';
 
 export const signup = (d, again) => toggle('sv-signup', 'Let people create accounts', d.envSignup ? 'Always on, because this server was started with the ALLOW_SIGNUP setting.' : d.signup ? 'Anyone who can open this server can join. Turn it off once everyone\'s in.' : 'Nobody new can join until you turn this on.', d.signup, async on => { await call('settings', { signup: on }); toast(on ? 'New accounts are open.' : 'New accounts are closed.'); await again(); }, { disabled: d.envSignup });
@@ -20,8 +21,8 @@ export async function people(d, again) {
     if (!await ask(`Remove ${u.name}?`, null, `Remove ${u.name}`, { danger: true, type: u.name, points: [[0, `Their account, progress and settings are deleted${u.last ? `. They last studied on ${day(u.last)}` : ''}.`], [0, 'They\'re signed out everywhere, straight away.'], [1, 'Kakueki makes a backup first. Restoring it brings them back, but it takes everyone else back to that moment too.']] })) return;
     await call('user', { id: u.id, do: 'remove' }); toast(`${u.name} was removed.`); again();
   };
-  const who = u => [face(u), h('span.svwho', h('strong', u.name, u.owner && h('span.svtag', u.name === S.user.name ? 'You, the owner' : 'Owner')), h('small', `Joined ${day(u.created)}`)), h('span.svlast', h('small', 'Last studied'), near(u.last))];
-  return [h('div.svcols', h('section.panel.form', { id: 'sv-list' }, h('h2', plural(d.users.length, 'person', 'people')), h('ul.svpeople', d.users.map(u => h('li', u.owner ? h('div.svperson', who(u)) : h('details', { id: 'sv-u' + u.id }, h('summary.svperson', who(u)), h('div.svopen', h('div', h('p', `${u.name} can't sign in?`), act('Help them back in', reset(u))), h('div.svaway', h('p', 'Not using Kakueki any more?'), act(`Remove ${u.name}`, remove(u), '.svredline'))))))), d.users.length === 1 && !desk && h('p.muted', 'It\'s just you so far. Everyone you invite gets their own account and their own progress.'),
+  const who = u => [face(u), h('span.svwho', h('strong', u.name, u.owner && h('span.svtag', u.name === S.user.name ? 'You, the owner' : 'Owner'), u.controls && h('span.svtag', 'Parental controls')), h('small', `Joined ${day(u.created)}`)), h('span.svlast', h('small', 'Last studied'), near(u.last))];
+  return [h('div.svcols', h('section.panel.form', { id: 'sv-list' }, h('h2', plural(d.users.length, 'person', 'people')), h('ul.svpeople', d.users.map(u => h('li', u.owner ? [h('div.svperson', who(u)), h('div.svopen', family(u, again))] : h('details', { id: 'sv-u' + u.id }, h('summary.svperson', who(u)), h('div.svopen', h('div', h('p', `${u.name} can't sign in?`), act('Help them back in', reset(u))), family(u, again), h('div.svaway', h('p', 'Not using Kakueki any more?'), act(`Remove ${u.name}`, remove(u), '.svredline'))))))), d.users.length === 1 && !desk && h('p.muted', 'It\'s just you so far. Everyone you invite gets their own account and their own progress.'),
     !desk && h('small', 'You can see when people last studied, but not what they studied or how it went.')), invite || panel('New accounts', signup(d, again)))];
 }
 

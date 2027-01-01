@@ -8,7 +8,7 @@ const HOUR = 3600000, digest = t => createHash('sha256').update('ticket:' + t).d
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
 const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', exams: 'id,level,ts,seconds,result' };
 
-export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn }) {
+export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn, controls }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
   const tickets = new Map(), tries = new Map();
   const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); return r; };
@@ -26,16 +26,16 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
     routes: {
       'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, mine: sum(rowsOf(user.id)), course: { ...course(), original: original() }, kept: kept(user.id) }),
       // how: "combine" keeps the best of both. "replace" puts the app's progress in place of what's here. Everything happens in one go, or nothing does.
-      'POST /api/join': ({ user, body }) => {
+      'POST /api/join': ({ user, body, token }) => {
         const { id, how } = body; if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how) || typeof body.file !== 'string') throw new Fail(400, DAMAGED);
         const done = () => ({ ok: true, mine: sum(rowsOf(user.id)) }); if (sql('SELECT 1 FROM joins WHERE user=? AND id=?').get(user.id, id)) return { ...done(), again: true }; // sent twice, because the first answer got lost
-        busy(user.id); const got = readBackup(body.file, (_, code) => new Fail(400, WHY[code] || DAMAGED));
+        if (how === 'replace') controls.need(user, token, 'restore'); busy(user.id); const got = readBackup(body.file, (_, code) => new Fail(400, WHY[code] || DAMAGED));
         tx(() => {
           const was = rowsOf(user.id), any = some(was), rows = combine(how === 'replace' ? nothing() : was, got, { moves: moves() }), set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings);
           sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null);
           for (const old of kept(user.id).slice(KEEP)) sql('UPDATE joins SET before=NULL WHERE user=? AND id=?').run(user.id, old.id);
           if (how === 'replace') for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id);
-          save(user.id, rows, how === 'replace' ? nothing() : was); const next = settle(set, got.settings, rows.wallet, how === 'replace'); if (body.lessons === 'original' && original()) next.lessons = 'original'; else if (body.lessons === 'server') delete next.lessons;
+          save(user.id, rows, how === 'replace' ? nothing() : was); let next = settle(set, got.settings, rows.wallet, how === 'replace'); if (body.lessons === 'original' && original()) next.lessons = 'original'; else if (body.lessons === 'server') delete next.lessons; next = controls.keep(user, token, set, next);
           sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id);
         });
         return done();
@@ -46,13 +46,14 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
         res.setHeader('Content-Disposition', 'attachment; filename="kakueki-before-joining.json"'); return JSON.parse(r.before);
       },
       // The app signs in on its own pages, then opens the server's. A ticket takes the sign-in across: it works once, and for two minutes.
-      'POST /api/join/ticket': ({ user }) => {
+      'POST /api/join/ticket': ({ user, body, token }) => {
+        if (body.to) controls.need(user, token, 'server'); // on the way out, which needs the PIN where there is one
         const now = Date.now(); let mine = 0; for (const [k, t] of tickets) if (t.until < now || (t.user === user.id && ++mine >= 5)) tickets.delete(k);
-        const ticket = randomBytes(32).toString('hex'); tickets.set(digest(ticket), { user: user.id, until: now + TICKET }); return { ticket };
+        const ticket = randomBytes(32).toString('hex'); tickets.set(digest(ticket), { user: user.id, until: now + TICKET, free: !!body.to }); return { ticket };
       },
       'POST /api/join/arrive': ({ body, res }) => {
         const k = digest(String(body.ticket || '')), t = tickets.get(k); tickets.delete(k); const u = t && t.until >= Date.now() && sql('SELECT name FROM users WHERE id=?').get(t.user);
-        if (!u) throw new Fail(401, 'That sign-in has run out. Sign in with your name and password instead.'); signIn(t.user, res); return { ok: true, name: u.name };
+        if (!u) throw new Fail(401, 'That sign-in has run out. Sign in with your name and password instead.'); const at = signIn(t.user, res); if (t.free) controls.allow(t.user, at); return { ok: true, name: u.name };
       },
     },
   };

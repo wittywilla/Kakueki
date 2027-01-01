@@ -7,7 +7,7 @@ import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog, scrub } from './log.js';
 
 const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, extras, held = [], envSignup, github, secure = false, address = () => null }) {
+export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, refresh, course, voice, recordings, listening, extras, held = [], controls, envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
@@ -29,7 +29,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
         channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, name: conf.name, original: conf.original, secure,
         course: course(), lessons: lessons.list(), backups: backups.list(), log: recentLog(150), voices: null,
         reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
-        users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0 })),
+        users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0, controls: controls.summary(u.id) })),
       };
     },
     'GET /api/admin/voice': async () => ({ voices: (await voice.list()).filter(v => !v.recorded).length, recorded: recordings.status(), extras: extras.status(), held, speech: await voice.hears(), setUp: voice.setUp }),
@@ -68,6 +68,10 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
       return { code: await accounts.giveReset(u.id) };
     },
   };
+  // Parental controls for anyone here, the owner too: with their password they can always put a forgotten PIN right.
+  locked['POST /api/admin/controls'] = ({ body }) => { const u = sql('SELECT id FROM users WHERE id=?').get(+body.id || 0); if (!u) throw new Fail(404, 'No such account.'); return controls.owner(u.id, body); };
+  // On an account with controls, the rest of this page needs the PIN as well.
+  const FREELY = new Set(['GET /api/admin', 'GET /api/admin/nearby', 'GET /api/admin/voice', 'POST /api/admin/unlock', 'POST /api/admin/controls']);
   const addReport = ({ user, body }) => {
     const text = String(body.text || '').trim().slice(0, 4000), logs = String(body.logs || '').slice(0, 8000), kind = KINDS.includes(body.kind) ? body.kind : 'problem'; if (text.length < 5) throw new Fail(400, 'Tell us a little about what happened.');
     if (sql('SELECT count(*) n FROM reports WHERE user=? AND ts>?').get(user.id, Date.now() - 86400000).n >= 20) throw new Fail(429, 'That\'s a lot of reports for one day. Try again tomorrow.');
@@ -80,7 +84,7 @@ export function createAdmin({ root, dataDir, db, sql, Fail, accounts, lessons, r
     host: asked => (process.env.KAKUEKI_DESKTOP === '1' ? '127.0.0.1' : conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
     greet: async () => { if (process.env.KAKUEKI_DESKTOP === '1' || process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
     handler(key, user, token) {
-      const fn = open[key] || locked[key]; if (!fn) return null; if (!isOwner(user)) throw new Fail(403, 'Only the server\'s owner can do that.');
+      const fn = open[key] || locked[key]; if (!fn) return null; if (!isOwner(user)) throw new Fail(403, 'Only the server\'s owner can do that.'); if (!FREELY.has(key)) controls.need(user, token, 'server');
       if (locked[key] && !((unlocked.get(token) || 0) > Date.now())) throw new Fail(423, 'Enter your password to make changes.'); return fn;
     },
   };
