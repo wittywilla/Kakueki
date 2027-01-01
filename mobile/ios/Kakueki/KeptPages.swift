@@ -13,36 +13,36 @@ final class KeptPages: NSObject, WKURLSchemeHandler {
         window.fetch = (what, how) => ask((typeof what === 'string' && kept(what)) || what, how); })()
         """
     private let server: Server
-    private let folder = URL.applicationSupportDirectory.appending(path: "kept", directoryHint: .isDirectory)
-    private var mark: URL { folder.appending(path: "server.txt") }
+    private let folder = URL.support.folder("kept")
+    private var mark: URL { folder.file("server.txt") }
 
     init(server: Server) { self.server = server }
 
     /// The start page, with its scripts and styles coming from the copy. Nil if there's no copy of this server.
     func page() -> String? {
-        guard (try? String(contentsOf: mark, encoding: .utf8)) == server.url.absoluteString, let html = try? String(contentsOf: folder.appending(path: "index.html"), encoding: .utf8) else { return nil }
-        return html.replacing("href=\"/", with: "href=\"\(Self.scheme)://files/").replacing("src=\"/", with: "src=\"\(Self.scheme)://files/").replacing("<head>", with: "<head><script>\(Self.helper)</script>", maxReplacements: 1)
+        guard (try? String(contentsOf: mark, encoding: .utf8)) == server.url.absoluteString, let html = try? String(contentsOf: folder.file("index.html"), encoding: .utf8) else { return nil }
+        return html.replacingOccurrences(of: "href=\"/", with: "href=\"\(Self.scheme)://files/").replacingOccurrences(of: "src=\"/", with: "src=\"\(Self.scheme)://files/").replacingOccurrences(of: "<head>", with: "<head><script>\(Self.helper)</script>")
     }
 
     /// Fetches the files again if the web app has changed, or once a day. The list is the one its service worker uses.
     func refresh() async {
-        let session = URLSession(configuration: .ephemeral), old = try? String(contentsOf: folder.appending(path: "sw.js"), encoding: .utf8)
+        let session = URLSession(configuration: .ephemeral), old = try? String(contentsOf: folder.file("sw.js"), encoding: .utf8)
         defer { session.finishTasksAndInvalidate() }
-        guard let worker = await Self.get(server.url.appending(path: "sw.js"), session).map({ String(decoding: $0, as: UTF8.self) }) else { return }
+        guard let worker = await Self.get(server.url.file("sw.js"), session).map({ String(decoding: $0, as: UTF8.self) }) else { return }
         let age = (try? mark.resourceValues(forKeys: [.contentModificationDateKey]).contentModificationDate).map { -$0.timeIntervalSinceNow } ?? .infinity
         if old == worker, age < 86_400, page() != nil { return }
         let paths = Self.files(in: worker)
         guard !paths.isEmpty else { return }
 
-        let manager = FileManager.default, fresh = manager.temporaryDirectory.appending(path: UUID().uuidString, directoryHint: .isDirectory), home = server.url
+        let manager = FileManager.default, fresh = manager.temporaryDirectory.folder(UUID().uuidString), home = server.url
         defer { try? manager.removeItem(at: fresh) }
         do {
             try manager.createDirectory(at: fresh, withIntermediateDirectories: true)
             let whole = await withTaskGroup(of: Bool.self) { group in
                 for path in paths {
                     group.addTask {
-                        let file = fresh.appending(path: path.isEmpty ? "index.html" : path)
-                        guard let data = await Self.get(path.isEmpty ? home : home.appending(path: path), session) else { return false }
+                        let file = fresh.file(path.isEmpty ? "index.html" : path)
+                        guard let data = await Self.get(path.isEmpty ? home : home.file(path), session) else { return false }
                         try? FileManager.default.createDirectory(at: file.deletingLastPathComponent(), withIntermediateDirectories: true)
                         return (try? data.write(to: file)) != nil
                     }
@@ -50,9 +50,9 @@ final class KeptPages: NSObject, WKURLSchemeHandler {
                 return await group.allSatisfy { $0 }
             }
             guard whole else { return } // never keep half a version
-            try worker.write(to: fresh.appending(path: "sw.js"), atomically: true, encoding: .utf8)
-            try server.url.absoluteString.write(to: fresh.appending(path: "server.txt"), atomically: true, encoding: .utf8)
-            try manager.createDirectory(at: .applicationSupportDirectory, withIntermediateDirectories: true)
+            try worker.write(to: fresh.file("sw.js"), atomically: true, encoding: .utf8)
+            try server.url.absoluteString.write(to: fresh.file("server.txt"), atomically: true, encoding: .utf8)
+            try manager.createDirectory(at: .support, withIntermediateDirectories: true)
             try? manager.removeItem(at: folder)
             try manager.moveItem(at: fresh, to: folder)
             var place = folder, out = URLResourceValues()
@@ -73,7 +73,7 @@ final class KeptPages: NSObject, WKURLSchemeHandler {
     }
 
     func webView(_ webView: WKWebView, start task: WKURLSchemeTask) {
-        guard let url = task.request.url, !url.path().contains(".."), let data = try? Data(contentsOf: folder.appending(path: url.path(percentEncoded: false))) else {
+        guard let url = task.request.url, !url.wholePath.contains(".."), let data = try? Data(contentsOf: folder.file(url.wholePath)) else {
             return task.didFailWithError(URLError(.fileDoesNotExist))
         }
         let headers = ["Content-Type": Self.types[url.pathExtension] ?? "application/octet-stream", "Access-Control-Allow-Origin": "*"]
