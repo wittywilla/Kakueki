@@ -1,8 +1,8 @@
-// Tries a test build of Kakueki Lite for real: node rust/lite/test/window.mjs --app <program> [--shots <folder>] [--part connect|home|safety|demo] [--demo]
-// Every server here is a temporary one on this computer. --demo also opens the real demo, which needs the internet.
+// Tries a test build of Kakueki Lite for real: node rust/lite/test/window.mjs --app <program> [--shots <folder>] [--part connect|home|say|safety|demo] [--demo] [--voice <kakueki-voice-….bin>]
+// Every server here is a temporary one on this computer. --demo also opens the real demo, which needs the internet. --voice tries "Say this" with the recorded voice.
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
-import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
+import { constants, copyFileSync, existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync } from 'node:fs';
 import { createServer } from 'node:http';
 import { createServer as secure } from 'node:https';
 import { networkInterfaces, tmpdir } from 'node:os';
@@ -11,7 +11,7 @@ import { parseArgs } from 'node:util';
 import { PW } from '../../test/drive.mjs';
 import { freePort, kakueki, launch, until, wait } from './app.mjs';
 
-const { values: o } = parseArgs({ options: { app: { type: 'string' }, shots: { type: 'string' }, part: { type: 'string' }, demo: { type: 'boolean' } } }), exe = resolve(o.app), top = mkdtempSync(join(tmpdir(), 'kakueki-lite-')); if (o.shots) mkdirSync(o.shots, { recursive: true });
+const { values: o } = parseArgs({ options: { app: { type: 'string' }, shots: { type: 'string' }, part: { type: 'string' }, demo: { type: 'boolean' }, voice: { type: 'string' } } }), exe = resolve(o.app), top = mkdtempSync(join(tmpdir(), 'kakueki-lite-')); if (o.shots) mkdirSync(o.shots, { recursive: true });
 const failed = [], clean = [], apps = [], STATUS = JSON.stringify({ user: null, needsSetup: false, signup: false }), here = `location.href`, OURS = /^(kakueki-lite:\/\/localhost|http:\/\/kakueki-lite\.localhost)\//;
 const open = async home => { const a = await launch(exe, home); apps.push(a); return a; }, folder = n => { const d = join(top, n); mkdirSync(d); return d; }, notes = home => JSON.parse(readFileSync(join(home, 'lite.json'), 'utf8')), shot = (a, n) => o.shots && a.shot(join(o.shots, n + '.png'));
 const at = (a, url, ms) => until(url, async () => (await a.js(here)).startsWith(url), ms), opened = async a => (await a.notes()).filter(n => n.startsWith('opened')).map(n => n.slice(7));
@@ -55,6 +55,16 @@ const parts = {
     const port = await freePort(), home = folder('home'), s = await kakueki(folder('home-data'), port, ip); clean.push(() => s.stop()); const a = await open(home); await a.see('needs a Kakueki server'); await a.connect(`${ip}:${port}`); await a.see('Found it!', 20000); await a.see('you\'ll need https'); await a.click('Open Kakueki'); await at(a, `http://${ip}:${port}/`); await a.see('Create account');
     const can = await a.js(`({secure:isSecureContext,mic:!!navigator.mediaDevices?.getUserMedia,offline:'serviceWorker' in navigator&&isSecureContext})`); assert.equal(can.secure, false); ok(`a server on the home network opens over http (microphone there: ${can.mic && can.secure ? 'yes' : 'no'}, offline study: ${can.offline ? 'yes' : 'no'})`); await a.close();
     const b = await open(home); await at(b, `http://${ip}:${port}/`); await b.see('Create account'); ok('and again after a restart'); await b.close();
+  },
+
+  // "Say this" listens to a recorded line in place of a person. The right words should pass, and others shouldn't.
+  async say(ok) {
+    if (!o.voice) return; const home = folder('say'), data = folder('say-data'), port = await freePort(), spec = JSON.parse(readFileSync(new URL('../../../server/voice-file.json', import.meta.url), 'utf8')); mkdirSync(join(data, 'recordings')); copyFileSync(resolve(o.voice), join(data, 'recordings', spec.file), constants.COPYFILE_FICLONE);
+    const s = await kakueki(data, port); clean.push(() => s.stop()); const a = await open(home); await a.see('needs a Kakueki server'); await a.connect(`localhost:${port}`); await a.click('Open Kakueki'); await a.see('Create account', 20000); await a.type('nm', 'Smoke'); await a.type('pw', PW); await a.click('Create account'); await a.see('Your recovery code'); await a.js(`document.getElementById('rc-ok').click()`); await a.click('Continue'); await a.see('Mike');
+    const clip = t => `'/api/tts?voice=0&text='+encodeURIComponent(${t})`, line = await a.js(`(async()=>{const {S}=await import('/core.js'),{lineFor}=await import('/speak.js');for(const i of S.content.items.filter(i=>i.kind==='vocab'&&i.level==='N5')){const l=lineFor(i);if(l&&l.kana.length>4&&(await fetch(${clip('l.text')})).ok)return l}})()`); assert.ok(line, 'no recorded line was found');
+    const say = async words => { await a.js(`(async()=>{const c=window.__c??=new AudioContext();await c.resume();const b=await c.decodeAudioData(await(await fetch(${clip(JSON.stringify(words))})).arrayBuffer());MediaDevices.prototype.getUserMedia=async()=>{const d=c.createMediaStreamDestination(),s=c.createBufferSource();s.buffer=b;s.connect(d);s.start(c.currentTime+.9);return d.stream};const {sayThis}=await import('/speak.js'),{fill,$app,h}=await import('/core.js'),s=h('div.stage'),f=h('div.foot');fill($app(),h('div.player',{},h('div'),s,f));sayThis(${JSON.stringify(line)},{stage:s,foot:f,alive:()=>true,next(){},rest(){}});return 1})()`); await wait(300); await a.click('Say it');
+      return a.js(`(async()=>{for(let i=0;i<300;i++){await new Promise(r=>setTimeout(r,80));const v=document.querySelector('.verdict strong');if(v)return v.textContent+' / '+document.querySelector('.verdict p')?.textContent;const m=document.querySelector('.saymsg')?.textContent;if(/couldn|blocked|No micro/.test(m))return m}return 'no verdict'})()`); };
+    const right = await say(line.text), wrong = await say('いいえ'); await shot(a, 'say'); console.log(`    ${line.text}: ${right}\n    いいえ instead: ${wrong}`); assert.match(right, / \/ /); assert.notEqual(right, wrong); ok('"Say this" hears, grades and answers'); await a.close();
   },
 
   async safety(ok) {
