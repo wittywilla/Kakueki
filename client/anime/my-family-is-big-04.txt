@@ -54,7 +54,7 @@ mitsu 130 by=walk in=1.4
 * wait 1.2
 [xn5bquietroom wide] Inside. A big room with one low table. Nobody's talking. There's only a clock.
 * noise none
-mitsu 60 plain k=.86 feet=slippers
+mitsu 60 plain k=.86 feet=socks
 + xn5blongtable 190 172 62
 * sound clock-tick
 * wait 1
@@ -67,8 +67,8 @@ mitsu 60 plain k=.86 feet=slippers
 % どうして ？ | Why?
 [xn5bquietroom wide] Pon comes around the corner, bareheaded. There are no long ears. There are two small round ones.
 * noise none
-mitsu 60 plain k=.86 feet=slippers
-pon 230 happy k=.86 feet=slippers
+mitsu 60 plain k=.86 feet=socks
+pon 230 happy k=.86 feet=socks
 * wait .8
 pon shock
 * sound record-scratch
@@ -82,22 +82,22 @@ mitsu happy
 * wait 1
 [xn5bquietroom mid] Pon stands very still. He looks sad.
 * noise none
-mitsu 92 plain
-pon 250 sad
+mitsu 92 plain feet=socks
+pon 250 sad feet=socks
 ?> ポン | … どうして 、 来[き]ました=来る か 。 | ...{どうして Why} did (you) {来ました come}? | みつ
 - right | 話[はな]したい=話す です から 。 | {から Because} (I) {話したい want to talk}.
 - near | 話[はな]しました=話す から 。 | {から Because} (we) {話しました talked}. | … 話[はな]しました=話す か ？ 今[いま] 、 来[き]ました=来る よ 。 | ...Did (we) {話しました talk}? (You) {来ました came} {今 just now}, {よ you know}.
 - wrong | おにぎり を 、 ください 。 | A {おにぎり rice ball}, {ください please}. | ごめん なさい ！ もう 、 食[た]べました=食べる ！ | {ごめん+なさい Sorry}! (I) {もう already} {食べました ate} (it)!
 [xn5bquietroom wide missed=1] Pon looks for something to give back. All he can find is a leaf.
-pon 230 sad k=.86 feet=slippers
-mitsu 60 sweat k=.86 feet=slippers
+pon 230 sad k=.86 feet=socks
+mitsu 60 sweat k=.86 feet=socks
 + xn5bleaf 176 176 56
 ポン> … 葉[は]っぱ は 、 あります=ある 。 | ...(I) do {あります have} a {葉っぱ leaf}.
 * wait .8
 [xn5bquietroom wide] Mitsu sits down at the table. After a moment, Pon sits down, too.
 * noise none
-mitsu 90 plain pose=seiza feet=slippers
-pon 236 plain pose=seiza feet=slippers
+mitsu 90 plain pose=seiza feet=socks
+pon 236 plain pose=seiza feet=socks
 + xn5blongtable 166 172 76
 みつ> お父[とう]さん と 、 お母[かあ]さん は ？ | What about (your) {お父さん dad} {と and} {お母さん mom}?
 ポン> お母[かあ]さん は 、 遠[とお]い 町[まち] に います=いる 。 日曜日[にちようび] に 、 電話[でんわ] を します=する 。 | {お母さん Mom} {います is} in a {遠い faraway} {町 town}. (She) {電話+します calls} on {日曜日 Sundays}.
@@ -108,15 +108,15 @@ pon 236 plain pose=seiza feet=slippers
 [xn5bquietbed wide] A door stands open. In the next room, somebody big and round is fast asleep with a quilt pulled right up over their head.
 * noise none
 ponpapa 262 sleepy pose=lie k=.8 g=185
-mitsu 50 plain k=.86 feet=slippers
+mitsu 50 plain k=.86 feet=socks
 + xn5bquilt 236 176 100
 * wait 1.2
 ポン> 朝[あさ] は 、 寝[ね]ます=寝る 。 だから 、 静[しず]か に します=する 。 | (He) {寝ます sleeps} in the {朝 morning}. {だから So} (I) {します keep} {静か quiet}. | off
 * wait 1.2
 [xn5bquietroom mid] Pon whispers. He's very good at whispering.
 * noise none
-mitsu 92 sad
-pon 250 plain
+mitsu 92 sad feet=socks
+pon 250 plain feet=socks
 ポン> 一人[ひとり] で 、 食[た]べます=食べる 。 一人[ひとり] で 、 「 いただきます 」 。 | (At home), (I) {食べます eat} {一人 alone}. {一人#2 Alone}, "{いただきます Let's eat}."
 * wait 1
 pon happy
@@ -126,8 +126,8 @@ mitsu shock
 * wait 1.4
 [xn5bquietroom wide] Pon points at the wall. Through it, very faintly, come eight rabbits, all talking at once.
 * noise crowd
-mitsu 90 puzzled pose=seiza feet=slippers
-pon 236 happy down,out pose=seiza feet=slippers
+mitsu 90 puzzled pose=seiza feet=socks
+pon 236 happy down,out pose=seiza feet=socks
 + xn5blongtable 166 172 76
 * wait 1.6
 ポン> 朝[あさ] 、 聞[き]こえます=聞こえる 。 「 まだ です か ！ 」 「 いただきます ！ 」 | {朝 In the morning}, (I) {聞こえます can hear} (it). "{まだ Not yet}?!" "{いただきます Let's eat}!"
@@ -136,8 +136,8 @@ mitsu laugh
 * wait .8
 [xn5bquietroom mid] Pon leans closer, suddenly worried.
 * noise none
-mitsu 92 happy
-pon 250 sweat
+mitsu 92 happy feet=socks
+pon 250 sweat feet=socks
 ?> ポン | … みんな に 、 言[い]います=言う か 。 | ...Will (you) {言います tell} {みんな everybody}? | みつ
 - right | いいえ 、 言[い]いません=言う 。 秘密[ひみつ] です 。 | {いいえ No}, (I) {言いません won't tell}. (It) {です is} a {秘密 secret}.
 - near | いいえ 、 言[い]いませんでした=言う 。 | {いいえ No}, (I) {言いませんでした didn't tell}. | 昨日[きのう] の こと じゃ ない です 。 明日[あした] は ？ | (It) {じゃ+ない+です isn't} {こと about} {昨日 yesterday}. What about {明日 tomorrow}?
@@ -146,8 +146,8 @@ pon 250 sweat
 ^ 「 言[い]いません 」 は 、 これ から の こと です 。
 [xn5bquietroom mid] They both go "shh", and then they both laugh, as quietly as they can.
 * noise none
-mitsu 92 happy
-pon 250 happy
+mitsu 92 happy feet=socks
+pon 250 happy feet=socks
 みつ> しーっ 。 | {しーっ Shh}.
 ポン> しーっ 。 | {しーっ Shh}.
 * wait 1
@@ -158,8 +158,8 @@ pon laugh
 ^ 秘密[ひみつ] の 時[とき] は 、 「 言[い]いません 」 です よ 。
 [xn5bquietroom mid] Pon has put his hat back on and pulled it down over his eyes. Mitsu lifts the edge of it.
 * noise none
-mitsu 92 sweat
-pon 250 cry hat=ears
+mitsu 92 sweat feet=socks
+pon 250 cry hat=ears feet=socks
 みつ> ごめん なさい ！ 言[い]いません=言う ！ 秘密[ひみつ] です ！ | {ごめん+なさい Sorry}! (I) {言いません won't tell}! (It) {です is} a {秘密 secret}!
 * wait .8
 pon happy
@@ -175,8 +175,8 @@ pon 236 happy up,down k=.86
 * wait 1
 [xn5bdining wide time=evening] At home. Grandma is folding towels, one for everybody. Mitsu counts them without meaning to.
 * noise home
-baba 256 happy pose=seiza feet=slippers
-mitsu 50 plain feet=slippers
+baba 256 happy pose=seiza feet=socks
+mitsu 50 plain feet=socks
 + xn5btowels 156 176 110
 みつ> … 八[やっ]つ 、 九[ここの]つ … 。 | ...{八つ eight}, {九つ nine}... | think
 * wait .8
@@ -205,8 +205,8 @@ jiro 250 sweat
 みつ> ちがいます=違う 。 となり の うち の 、 ポン くん です ！ | {ちがいます Wrong}. (He) {です is} {ポン Pon}, from the {うち house} {となり next door}! | think
 &= next | 一人[ひとり] 、 いません=いる | One Missing
 [xn5bdining wide] The long table, and one rice ball left on the plate. Mitsu and Grandma look at it.
-mitsu 60 sad pose=seiza feet=slippers
-baba 270 sad pose=seiza feet=slippers
+mitsu 60 sad pose=seiza feet=socks
+baba 270 sad pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri1 170 154 110
 みつ> 今日[きょう] は 、 静[しず]か です … 。 | (It) {です is} {静か quiet} {今日 today}...

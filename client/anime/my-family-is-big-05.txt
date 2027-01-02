@@ -42,11 +42,11 @@
 % 静[しず]か な 朝[あさ] | A Quiet Morning
 [xn5bdining wide] Breakfast. The rabbits are all at the long table, and nobody's talking. Between Jiro and Yotsuba there's an empty place.
 * noise none
-mitsu 36 sad pose=seiza k=.8 feet=slippers
-papa 92 plain pose=seiza k=.8 feet=slippers
-jiro 146 sad pose=seiza k=.8 feet=slippers
-yotsuba 240 sad pose=seiza k=.8 feet=slippers
-baba 300 plain pose=seiza k=.8 feet=slippers
+mitsu 36 sad pose=seiza k=.8 feet=socks
+papa 92 plain pose=seiza k=.8 feet=socks
+jiro 146 sad pose=seiza k=.8 feet=socks
+yotsuba 240 sad pose=seiza k=.8 feet=socks
+baba 300 plain pose=seiza k=.8 feet=socks
 + xn5blongtable 170 168 110
 + xn5bnigiri1 194 154 84
 * sound clock-tick
@@ -211,8 +211,8 @@ pon cry
 &= before | となり の うち | The House Next Door
 [xn5bquietroom mid] Mitsu and Pon in the quiet room.
 * noise none
-mitsu 92 happy
-pon 250 sweat
+mitsu 92 happy feet=socks
+pon 250 sweat feet=socks
 ポン> … みんな に 、 言[い]います=言う か 。 | ...Will (you) {言います tell} {みんな everybody}?
 みつ> いいえ 。 秘密[ひみつ] です 。 | {いいえ No}. (It) {です is} a {秘密 secret}.
 &= next | 六[ろく] | Six

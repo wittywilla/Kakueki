@@ -82,16 +82,16 @@ yui happy
 % 窓[まど] | The Window
 [xn5bmomoroom wide] Momo's room, across the street. Through the window there are two houses. Momo stands to one side.
 * noise home
-momo 290 plain hat=sun
-yui 60 puzzled
-kai 110 puzzled
+momo 290 plain hat=sun feet=socks
+yui 60 puzzled feet=socks
+kai 110 puzzled feet=socks
 もも> わたし は 、 毎日[まいにち] 、 ここ から 、 見[み]て=見る いました=いる 。 | {わたし I} {見て+いました was looking} {から from} {ここ here} {毎日 every day}.
 もも> 右[みぎ] の うち に 、 女[おんな] の 子[こ] が 、 います=いる 。 | {います There's} {女+の#2+子 a girl} in the {うち house} on the {右 right}.
 * wait .8
 [xn5bmomoroom mid] Yui goes and stands right where Momo was standing. She looks out. There's a yellow ball beside the house on the right.
 * noise home
-yui 170 puzzled back=1 g=262
-momo 54 plain hat=sun g=262
+yui 170 puzzled back=1 g=262 feet=socks
+momo 54 plain hat=sun g=262 feet=socks
 * wait 1.6
 ?> もも | … 右[みぎ] の うち は 、 だれ の うち です か 。 | ...{だれ+の#2 Whose} {うち#2 house} {です is} the {うち house} on the {右 right}? | ゆい
 - right | わたし の うち です ！ | (It) {です is} {わたし+の my} {うち house}!
@@ -101,8 +101,8 @@ momo 54 plain hat=sun g=262
 ^ ゆい さん は 、 自分[じぶん] の うち を 忘[わす]れて いました 。
 [xn5bmomoroom mid] Yui turns around slowly. Ren's mouth is open.
 * noise none
-yui 92 shock g=256
-kai 250 shock g=256
+yui 92 shock g=256 feet=socks
+kai 250 shock g=256 feet=socks
 ゆい> … わたし の 、 手紙[てがみ] です か 。 | ...{です Is} (it) {わたし+の my} {手紙 letter}?
 * wait 1.2
 れん> … 簡単[かんたん] です ね 。 | ...{簡単 Easy}, huh?
@@ -132,8 +132,8 @@ yui sweat
 * wait 3
 [xn5bmomoroom mid] Yui has read it twice. Momo is hiding under her hat.
 * noise home
-yui 92 cry g=256
-momo 250 sad hat=sun g=256
+yui 92 cry g=256 feet=socks
+momo 250 sad hat=sun g=256 feet=socks
 ゆい> はじめて です 。 わたし に 、 手紙[てがみ] … 。 | (It) {です is} {はじめて the first time}. A {手紙 letter} {に for} {わたし me}...
 * wait 1
 yui laugh

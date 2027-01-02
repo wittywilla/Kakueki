@@ -42,8 +42,8 @@
 % 一[ひと]つ 、 多[おお]い | One Too Many
 [xn5bdining wide] The long table, before breakfast. Ten rice balls in a row. Mitsu points at each of them.
 * noise home
-mitsu 50 puzzled pose=seiza feet=slippers
-baba 270 happy pose=seiza feet=slippers
+mitsu 50 puzzled pose=seiza feet=socks
+baba 270 happy pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri10 160 154 84
 * wait .6
@@ -63,12 +63,12 @@ mitsu puzzled
 % 朝[あさ]ご飯[はん] | Breakfast
 [xn5bdining wide] Breakfast. Everybody talks at once. Somebody small, in a red hat, is eating between Jiro and Yotsuba.
 * noise crowd
-mitsu 36 plain pose=seiza k=.8 feet=slippers
-papa 92 happy pose=seiza k=.8 feet=slippers
-jiro 146 happy pose=seiza k=.8 feet=slippers
-pon 192 happy pose=seiza hat=ears feet=slippers
-yotsuba 234 laugh pose=seiza k=.8 feet=slippers
-mama 290 happy pose=seiza k=.8 feet=slippers
+mitsu 36 plain pose=seiza k=.8 feet=socks
+papa 92 happy pose=seiza k=.8 feet=socks
+jiro 146 happy pose=seiza k=.8 feet=socks
+pon 192 happy pose=seiza hat=ears feet=socks
+yotsuba 234 laugh pose=seiza k=.8 feet=socks
+mama 290 happy pose=seiza k=.8 feet=socks
 + xn5blongtable 170 168 110
 + xn5bnigiri3 104 158 70
 * sound munch
@@ -78,8 +78,8 @@ mama 290 happy pose=seiza k=.8 feet=slippers
 * wait .6
 [xn5bdining mid] Grandma leans over to Mitsu with the plate.
 * noise crowd
-mitsu 92 plain
-baba 250 happy
+mitsu 92 plain feet=socks
+baba 250 happy feet=socks
 + xn5blongtable 170 190 120
 + xn5bnigiri3 171 172 96
 ?> おばあさん | みつ 、 おにぎり は 、 いくつ 、 ほしい です か 。 | {みつ Mitsu}, {いくつ how many} {おにぎり rice balls} do (you) {ほしい want}? | みつ
@@ -87,21 +87,21 @@ baba 250 happy
 - near | 一人[ひとり] 、 ください 。 | {一人 One person}, {ください please}. | 一人[ひとり] ？ … だれ が いい です か 。 | {一人 One person}? ...{だれ Who} would (you) {いい like}?
 - wrong | 一[ひと]つ 、 どうぞ 。 | {一つ One}, {どうぞ here you are}. | わたし に です か ？ … みつ の です よ 。 | {に For} {わたし me}? ...(It) {です#2 is} {みつ+の Mitsu's}, {よ you know}.
 [xn5bdining wide missed=1] Grandma puts one rice ball in front of Mitsu, and pats it, in case there's any doubt.
-mitsu 60 sweat pose=seiza feet=slippers
-baba 250 happy pose=seiza feet=slippers
+mitsu 60 sweat pose=seiza feet=socks
+baba 250 happy pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri1 100 156 110
 おばあさん> 一[ひと]つ です ね 。 はい 、 どうぞ 。 | {一つ One}, {ね right}? {はい+どうぞ Here you are}.
 * wait .6
 [xn5bdining mid] Mitsu looks along the table, and starts counting heads.
 * noise crowd
-mitsu 92 puzzled
-jiro 250 happy
+mitsu 92 puzzled feet=socks
+jiro 250 happy feet=socks
 みつ> 一人[ひとり] 、 二人[ふたり] 、 三人[さんにん] … 。 | {一人 One}, {二人 two}, {三人 three}... | think
-jiro 290 by=run in=.6
+jiro 290 by=run in=.6 feet=socks
 mitsu dizzy
 みつ> 八人[はちにん] ？ | {八人 Eight}? | think
-yotsuba 200 laugh from=right by=run in=.6
+yotsuba 200 laugh from=right by=run in=.6 feet=socks
 みつ> … 十人[じゅうにん] ？ | ...{十人 Ten}? | think
 * mark count
 yotsuba offR by=run in=.6
@@ -111,8 +111,8 @@ yotsuba offR by=run in=.6
 % 赤[あか]い 帽子[ぼうし] | The Red Hat
 [xn5bdining wide] The others have run off to get ready for school and work. Two are left at the table: Mitsu, and somebody in a red hat, who's very busy.
 * noise home
-mitsu 60 plain pose=seiza feet=slippers
-pon 236 happy pose=seiza hat=ears feet=slippers
+mitsu 60 plain pose=seiza feet=socks
+pon 236 happy pose=seiza hat=ears feet=socks
 + xn5blongtable 170 168 100
 + xn5bnoplate 150 156 60
 * sound munch
@@ -124,8 +124,8 @@ pon shock
 * wait 1.4
 [xn5bdining mid] They stare at each other. Nobody chews.
 * noise none
-mitsu 92 shock
-pon 250 sweat hat=ears
+mitsu 92 shock feet=socks
+pon 250 sweat hat=ears feet=socks
 みつ> … だれ です か 。 | ...{だれ Who} {です are} (you)?
 * wait .8
 ポン> … うさぎ です 。 | ...(I) {です am} a {うさぎ rabbit}.
@@ -145,8 +145,8 @@ pon plain
 ^ 今[いま] の こと は 「 いい です 」 、 昨日[きのう] の こと は 「 よかった です 」 。
 [xn5bdining mid] The one in the red hat goes pink with pleasure.
 * noise home
-mitsu 92 happy
-pon 250 love hat=ears
+mitsu 92 happy feet=socks
+pon 250 love hat=ears feet=socks
 ポン> ありがとう ！ お母[かあ]さん の 帽子[ぼうし] です ！ | {ありがとう Thank you}! (It) {です is} {お母さん+の Mom's} {帽子 hat}!
 * wait .8
 mitsu puzzled
@@ -155,8 +155,8 @@ mitsu puzzled
 ^ 「 どう です か 」 の 答[こた]え は 、 「 いい です 」 です 。
 [xn5bdining mid] The one in the red hat puts both hands up to it, in case it falls off.
 * noise home
-mitsu 92 sweat
-pon 250 cry up,up hat=ears
+mitsu 92 sweat feet=socks
+pon 250 cry up,up hat=ears feet=socks
 ポン> うさぎ です ！ うさぎ です よ ！ | (I) {です am} a {うさぎ rabbit}! A {うさぎ#2 rabbit}, {よ you know}!
 * wait .6
 mitsu happy
@@ -169,22 +169,22 @@ pon happy
 % ごちそうさま | Thank You for the Food
 [xn5bdining wide] The one in the red hat stands up, bows to the empty plate, and runs.
 * noise home
-mitsu 60 plain pose=seiza feet=slippers
-pon 230 happy pose=bow hat=ears feet=slippers
+mitsu 60 plain pose=seiza feet=socks
+pon 230 happy pose=bow hat=ears feet=socks
 + xn5blongtable 150 168 76
 + xn5bnoplate 140 156 50
 ポン> ごちそうさま でした=です ！ | {ごちそうさま Thank you for the food}!
-pon 230 happy pose=none
+pon 230 happy pose=none feet=socks
 pon offR by=run in=1
 * sound door-slide
 * wait .6
 mitsu shock
 みつ> あっ ！ 名前[なまえ] は … ！ | {あっ Oh}! (Your) {名前 name}...!
 * wait 1
-[xn5bdining mid] Grandma comes to clear the table. Mitsu points at the door.
+[xn5bdining mid] Grandma comes to clear the table. Mitsu points to where he was sitting.
 * noise home
-mitsu 92 shock down,out
-baba 250 happy
+mitsu 92 shock down,out feet=socks
+baba 250 happy feet=socks
 みつ> おばあさん ！ 今[いま] 、 だれか 、 いました=いる ！ | {おばあさん Grandma}! {だれか Somebody} {いました was here} {今 just now}!
 baba plain
 * wait .6
@@ -204,9 +204,9 @@ mitsu 120 puzzled k=.86 feet=slippers
 みつ> … トイレ の 中[なか] は 、 だれ でした=です か 。 | ...{だれ Who} {でした was} {中 in} the {トイレ toilet}?
 &= next | 写真[しゃしん] | The Photo
 [xn5bdining wide] Dad sets up a camera on three legs. Everybody squeezes together.
-papa 270 happy k=.86 feet=slippers
-mitsu 60 plain k=.86 feet=slippers
-goma 116 happy k=.86 feet=slippers
+papa 270 happy k=.86 feet=socks
+mitsu 60 plain k=.86 feet=socks
+goma 116 happy k=.86 feet=socks
 + xn5btimer 196 112 126
 お父さん> 写真[しゃしん] を 、 撮[と]ります=撮る よ ！ | (I) {撮ります will take} a {写真 photo}!
 ? おにぎり は 、 いくつ ありました=ある か 。 | 十[とお] | 九[ここの]つ | 八[やっ]つ

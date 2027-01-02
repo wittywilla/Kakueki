@@ -121,26 +121,26 @@ nur 310 love k=.72
 + xn5bchair 286 176 100 back
 maimai 60 proud k=.8
 * wait 1.4
-goro 150 shock k=.8 from=right by=walk in=1.4
+goro 150 shock k=.8 from=right by=walk in=1.4 feet=socks
 ごろう> わたし の いす ！ | {わたし+の My} {いす chair}!
 * wait .6
 マイマイ> はい 。 休[やす]み の 日[ひ] は 、 お客[きゃく]さん の いす です 。 | {はい Yes}. On {休み+日 days off}, (it) {です is} a {お客さん guest}'s {いす chair}.
 [xn5bshellroom mid] Dr. Priya and Fumi look around them.
 * noise home
-priya 92 happy
-fumi 250 happy
+priya 92 happy feet=socks
+fumi 250 happy feet=socks
 プリヤ先生> 時計[とけい] も 、 あります=ある 。 | {あります There's} a {時計 clock}, {も too}.
 ふみ> 絵[え] も 。 … ゆっくり 、 見[み]ます=見る 。 | The {絵 picture}, {も too}. ...(I) {見ます will look} (at it) {ゆっくり slowly}.
 [xn5bshellroom wide] Everybody's in the round room. Gorō is standing. Dr. Priya is sitting in the red chair.
 * noise crowd
 maimai 30 happy k=.56
-fumi 84 happy k=.66
-mateo 128 happy k=.66
-shibao 170 happy k=.66
-nur 210 happy k=.66
-goro 252 happy k=.66
+fumi 84 happy k=.66 feet=socks
+mateo 128 happy k=.66 feet=socks
+shibao 170 happy k=.66 feet=socks
+nur 210 happy k=.66 feet=socks
+goro 252 happy k=.66 feet=socks
 + xn5bchair 304 178 90 back
-priya 304 puzzled k=.66 pose=sit
+priya 304 puzzled k=.66 pose=sit feet=socks
 * wait .8
 プリヤ先生> … 休[やす]み は 、 何[なに] を します=する か 。 | ...{何 What} do (we) {します do} on a {休み day off}?
 * wait 1
@@ -154,7 +154,7 @@ goro puzzled
 [xn5bshellroom mid] Everybody looks at Maimai. Nur asks for all of them.
 * noise home
 maimai 92 happy
-nur 250 puzzled
+nur 250 puzzled feet=socks
 ?> ヌル | 今日[きょう] は 、 何[なに] を しましょう=する か 。 | {何 What} shall (we) {しましょう do} {今日 today}? | マイマイ
 - right | 何[なに] も しません=する 。 | (We) {しません won't do} {何+も anything}.
 - near | 何[なに] か します=する 。 | (We) {します will do} {何+か something}. | 何[なに] か ？ … 何[なに] です か ！ | {何+か Something}? ...{何#2 What} {です is} (it)?!
@@ -164,13 +164,13 @@ nur 250 puzzled
 [xn5bshellroom wide] Nobody does anything. It's hard for the first minute, and then it isn't.
 * noise home
 maimai 24 sleepy k=.5
-fumi 78 happy k=.62 pose=seiza
-mateo 142 sleepy k=.62 pose=floor face=1
-nur 178 happy k=.62 pose=seiza face=1
-shibao 202 sleepy k=.62 pose=floor face=-1
-goro 246 sleepy k=.62 pose=floor face=-1
+fumi 78 happy k=.62 pose=seiza feet=socks
+mateo 142 sleepy k=.62 pose=floor face=1 feet=socks
+nur 178 happy k=.62 pose=seiza face=1 feet=socks
+shibao 202 sleepy k=.62 pose=floor face=-1 feet=socks
+goro 246 sleepy k=.62 pose=floor face=-1 feet=socks
 + xn5bchair 314 178 86 back
-priya 314 sleepy k=.62 pose=sit
+priya 314 sleepy k=.62 pose=sit feet=socks
 * sound clock-tick
 * wait 2.4
 ヌル> … いい です ね 。 | ...(This) {です is} {いい nice}, huh?
@@ -180,12 +180,12 @@ priya 314 sleepy k=.62 pose=sit
 [xn5bshellroom wide] They're all sitting on the floor, out of breath. Maimai is still at the edge of the room.
 * noise home
 maimai 24 laugh k=.5
-shibao 104 dizzy k=.62 pose=floor face=1
-mateo 148 tired k=.62 pose=floor face=1
-goro 192 tired k=.62 pose=floor face=1
-nur 218 dizzy k=.62 pose=seiza face=1
-priya 240 dizzy k=.62 pose=floor face=-1
-fumi 314 laugh k=.62 pose=seiza
+shibao 104 dizzy k=.62 pose=floor face=1 feet=socks
+mateo 148 tired k=.62 pose=floor face=1 feet=socks
+goro 192 tired k=.62 pose=floor face=1 feet=socks
+nur 218 dizzy k=.62 pose=seiza face=1 feet=socks
+priya 240 dizzy k=.62 pose=floor face=-1 feet=socks
+fumi 314 laugh k=.62 pose=seiza feet=socks
 * wait 1
 マテオ> … 休[やす]みましょう=休む … 。 | ...{休みましょう Let's rest}...
 * wait 1.2

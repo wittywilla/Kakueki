@@ -45,39 +45,39 @@
 % みんな います=いる か | Is Everybody Here?
 [xn5bdining wide] Sunday. Dad has put a camera on three legs, and he's very proud of it.
 * noise home
-papa 262 proud k=.86 feet=slippers
-mama 50 happy k=.86 feet=slippers
-mitsu 110 plain k=.86 feet=slippers
+papa 262 proud k=.86 feet=socks
+mama 50 happy k=.86 feet=socks
+mitsu 110 plain k=.86 feet=socks
 + xn5btimer 196 112 126
 お父さん> 家族[かぞく] の 写真[しゃしん] を 、 撮[と]ります=撮る よ ！ | (I) {撮ります will take} a {家族 family} {写真 photo}!
 * wait .6
 * sound running
 [xn5bdining wide] Everybody runs in from everywhere and squeezes up.
 * noise crowd
-jiji 20 happy k=.62 feet=slippers
-baba 55 happy k=.62 feet=slippers
-mama 90 happy k=.62 feet=slippers
-ichiko 124 proud k=.62 feet=slippers
-jiro 156 angry k=.62 feet=slippers
-mitsu 186 plain k=.62 feet=slippers
-yotsuba 244 laugh from=right by=run in=.8 k=.62 feet=slippers
-goma 214 laugh from=right by=run in=1 k=.62 feet=slippers
+jiji 20 happy k=.62 feet=socks
+baba 55 happy k=.62 feet=socks
+mama 90 happy k=.62 feet=socks
+ichiko 124 proud k=.62 feet=socks
+jiro 156 angry k=.62 feet=socks
+mitsu 186 plain k=.62 feet=socks
+yotsuba 244 laugh from=right by=run in=.8 k=.62 feet=socks
+goma 214 laugh from=right by=run in=1 k=.62 feet=socks
 いちこ> もう ！ じろう 、 大[おお]きい です ！ | {もう Oh, come on}! {じろう Jiro}, (you) {です are} {大きい big}!
 じろう> 大[おお]きく=大きい ない です ！ | (I) {ない+です am not} {大きく big}!
 * titles
 [xn5bdining mid] Mom looks around the room, over everybody's ears.
 * noise crowd
-mitsu 92 plain
-mama 250 puzzled k=1.3
+mitsu 92 plain feet=socks
+mama 250 puzzled k=1.3 feet=socks
 ?> お母さん | みつ 、 みんな 、 います=いる か 。 | {みつ Mitsu}, {います is} {みんな everybody} here? | みつ
 - right | はい 、 みんな 、 います=いる 。 | {はい Yes}, {みんな everybody} {います is here}.
 - near | はい 、 みんな 、 あります=ある 。 | {はい Yes}, (we) {あります have} {みんな everybody}. | 「 あります=ある 」 ？ わたし たち は 、 おにぎり じゃ ない です よ 。 | "{あります Have}"? {わたし+たち We} {じゃ+ない+です are not} {おにぎり rice balls}, {よ you know}.
 - wrong | いいえ 、 だれ も 、 いません=いる 。 | {いいえ No}, {だれ+も nobody} {いません is here}. | えっ ？ では 、 お母[かあ]さん は 、 だれ です か ！ | {えっ Huh}? {では Then} {だれ who} {です is} {お母さん Mom}?!
 [xn5bdining wide missed=1] Mom counts the ears herself, and divides by two.
-mama 70 dizzy k=.86 feet=slippers
-yotsuba 150 laugh k=.86 feet=slippers
-goma 200 laugh k=.86 feet=slippers
-mitsu 250 sweat k=.86 feet=slippers
+mama 70 dizzy k=.86 feet=socks
+yotsuba 150 laugh k=.86 feet=socks
+goma 200 laugh k=.86 feet=socks
+mitsu 250 sweat k=.86 feet=socks
 * wait .8
 お母さん> 耳[みみ] が 、 たくさん … 。 | {たくさん A lot of} {耳 ears}...
 * wait .6
@@ -85,14 +85,14 @@ mitsu 250 sweat k=.86 feet=slippers
 [xn5bdining wide] Four of the family squeeze together and smile. Dad presses the button. A red light blinks. He runs to join them.
 * noise none
 + xn5btimer 210 112 126
-mama 22 happy k=.72 feet=slippers
-ichiko 58 proud k=.72 feet=slippers
-mitsu 92 happy k=.72 feet=slippers
-goma 120 laugh k=.72 feet=slippers
-papa 270 happy k=.72 feet=slippers
+mama 22 happy k=.72 feet=socks
+ichiko 58 proud k=.72 feet=socks
+mitsu 92 happy k=.72 feet=socks
+goma 120 laugh k=.72 feet=socks
+papa 270 happy k=.72 feet=socks
 * sound clock-tick
 * wait .5
-papa 158 shock by=run in=1
+papa 158 shock by=run in=1 feet=socks
 * sound clock-tick
 * wait .5
 お父さん> はい 、 チーズ ！ | Say {チーズ cheese}!
@@ -107,8 +107,8 @@ papa 158 shock by=run in=1
 * wait 1.4
 [xn5bdining mid] Mitsu and Dad look at the photo together.
 * noise home
-mitsu 92 shock down,hold hold=xn5bfamilyphoto,r,52
-papa 250 happy k=1.3
+mitsu 92 shock down,hold hold=xn5bfamilyphoto,r,52 feet=socks
+papa 250 happy k=1.3 feet=socks
 ?> お父さん | いい 写真[しゃしん] です ね 。 何人[なんにん] 、 います=いる か 。 | A {いい good} {写真 photo}, {ね right}? {何人 How many people} {います are there}? | みつ
 - right | 十人[じゅうにん] 、 います=いる 。 | {います There are} {十人 ten people}.
 - near | 十[とお] 、 います=いる 。 | {います There are} {十 ten} (things). | 十[とお] ？ おにぎり です か 。 人[ひと] です よ 。 | {十 Ten}? {おにぎり Rice balls}? (They) {です#2 are} {人 people}, {よ you know}.
@@ -117,8 +117,8 @@ papa 250 happy k=1.3
 ^ 写真[しゃしん] は 、 うそ を 言[い]いません 。
 [xn5bdining mid] Dad stops smiling. He looks at the photo again.
 * noise home
-mitsu 92 plain down,hold hold=xn5bfamilyphoto,r,52
-papa 250 sweat k=1.3
+mitsu 92 plain down,hold hold=xn5bfamilyphoto,r,52 feet=socks
+papa 250 sweat k=1.3 feet=socks
 * wait 1
 お父さん> … カメラ が 、 古[ふる]い です ね 。 | ...The {カメラ camera} {です is} {古い old}, {ね you know}.
 * sound cricket
@@ -128,8 +128,8 @@ mitsu puzzled
 ^ もう 一度[いちど] 、 見[み]て ください 。 赤[あか]い 帽子[ぼうし] の 子[こ] が います 。
 [xn5bdining mid] Dad answers very fast, and doesn't look at the photo at all.
 * noise home
-mitsu 92 puzzled down,hold hold=xn5bfamilyphoto,r,52
-papa 250 sweat k=1.3
+mitsu 92 puzzled down,hold hold=xn5bfamilyphoto,r,52 feet=socks
+papa 250 sweat k=1.3 feet=socks
 お父さん> 九人[きゅうにん] です 。 はい 、 終[お]わり ！ | {九人 Nine people}. {はい All right}, {終わり the end}!
 * wait .6
 mitsu angry
@@ -159,8 +159,8 @@ yotsuba 250 sweat
 * wait .6
 [xn5bdining wide] Grandpa is asleep at the table, sitting up. Mitsu puts the photo down in front of him.
 * noise home
-jiji 230 sleepy pose=seiza feet=slippers
-mitsu 120 angry pose=seiza feet=slippers
+jiji 230 sleepy pose=seiza feet=socks
+mitsu 120 angry pose=seiza feet=socks
 + xn5blongtable 176 172 62
 + xn5bfamilyphoto 176 154 30
 みつ> おじいさん 。 友達[ともだち] です か 。 | {おじいさん Grandpa}. {です Is} (this your) {友達 friend}?
@@ -184,7 +184,7 @@ mitsu shock
 &= before | おにぎり が 十[とお] | Ten Rice Balls
 [xn5bdining wide] The empty plate, and Mitsu alone at the long table.
 * noise home
-mitsu 60 puzzled pose=seiza feet=slippers
+mitsu 60 puzzled pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnoplate 150 156 60
 みつ> 赤[あか]い 帽子[ぼうし] の 子[こ] が 、 いました=いる 。 | {いました There was} a {子 kid} in a {赤い red} {帽子 hat}.

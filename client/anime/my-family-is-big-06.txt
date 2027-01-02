@@ -47,11 +47,11 @@
 % 十一人[じゅういちにん] | Eleven People
 [xn5bdining wide] A Sunday morning. Pon is at the long table, with his round ears showing. Next to him sits his dad, who's round, sleepy and very polite.
 * noise crowd
-mitsu 36 happy pose=seiza k=.8 feet=slippers
-jiro 92 happy pose=seiza k=.8 feet=slippers
-pon 150 happy feet=slippers
-ponpapa 218 sweat pose=seiza k=.8 feet=slippers
-baba 296 happy pose=seiza k=.8 feet=slippers
+mitsu 36 happy pose=seiza k=.8 feet=socks
+jiro 92 happy pose=seiza k=.8 feet=socks
+pon 150 happy feet=socks
+ponpapa 218 sweat pose=seiza k=.8 feet=socks
+baba 296 happy pose=seiza k=.8 feet=socks
 + xn5blongtable 170 168 110
 + xn5bnigiri11 166 154 66
 ポンのお父さん> おはよう ございます 。 … 家族[かぞく] が 、 多[おお]い です ね 。 | {おはよう+ございます Good morning}. ...(Your) {家族 family} {です is} {多い big}, {ね isn't it}?
@@ -60,7 +60,7 @@ baba 296 happy pose=seiza k=.8 feet=slippers
 * wait .6
 [xn5bdining mid] Pon's dad turns to Mitsu. He lowers his voice.
 * noise crowd
-mitsu 92 happy
+mitsu 92 happy feet=socks
 ponpapa 250 plain
 ?> ポンのお父さん | 息子[むすこ] は 、 毎日[まいにち] 、 ここ へ 、 来[き]ました=来る か 。 | Did (my) {息子 son} {来ました come} {ここ here} {毎日 every day}? | みつ
 - right | はい 、 毎日[まいにち] 、 来[き]ました=来る 。 | {はい Yes}, (he) {来ました came} {毎日 every day}.
@@ -68,13 +68,13 @@ ponpapa 250 plain
 - wrong | 息子[むすこ] さん は 、 だれ です か 。 | {だれ Who} {です is} (your) {息子 son}? | … ポン です 。 そこ です 。 | ...{ポン Pon}. {そこ There}.
 [xn5bdining mid missed=1] Pon waves from across the table with a rice ball.
 * noise crowd
-pon 92 laugh up,down
+pon 92 laugh up,down feet=socks
 ponpapa 250 sweat
 ポン> 毎日[まいにち] です ！ 七時[しちじ] に ！ | {毎日 Every day}! At {七時 seven o'clock}!
 * wait .6
 [xn5bdining mid] Pon's dad puts his head down. His shoulders shake.
 * noise none
-mitsu 92 plain
+mitsu 92 plain feet=socks
 ponpapa 250 cry
 * wait 1
 ポンのお父さん> … 一人[ひとり] じゃ なかった=ない です ね 。 | ...(He) {じゃ+なかった+です wasn't} {一人 alone}.
@@ -141,8 +141,8 @@ pon cry
 % 一日目[いちにちめ] から | From the First Day
 [xn5bdining wide] Grandma is alone at the long table, making rice balls. Mitsu stands beside her.
 * noise home
-mitsu 60 plain feet=slippers
-baba 262 happy pose=seiza feet=slippers
+mitsu 60 plain feet=socks
+baba 262 happy pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri9 160 154 80
 みつ> おばあさん 。 いつ から 、 知[し]って=知る いました=いる か 。 | {おばあさん Grandma}. {から Since} {いつ when} have (you) {知って+いました known}?
@@ -194,9 +194,9 @@ baba 306 happy k=.66
 &= next | いただきます | Let's Eat
 [xn5bdining wide] The long table, and somebody small in a red hat.
 * noise crowd
-mitsu 60 happy pose=seiza feet=slippers
-pon 170 proud hat=ears feet=slippers
-baba 270 happy pose=seiza feet=slippers
+mitsu 60 happy pose=seiza feet=socks
+pon 170 proud hat=ears feet=socks
+baba 270 happy pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri10 166 154 70
 ポン> わたし は 、 うさぎ です 。 | {わたし I} {です am} a {うさぎ rabbit}.

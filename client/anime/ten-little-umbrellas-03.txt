@@ -191,8 +191,8 @@ nozomi shock
 のぞみ> … あっ 。 | ...{あっ Oh}.
 [room wide cut=wipe time=evening] That evening, in Kuroda's home. He opens his black umbrella for his small daughter, and there's a white cat inside. Kuroda is frozen.
 * noise none
-boss 250 shock out,down hold=xn5bheldcat,l,62
-hina 84 puzzled k=.9
+boss 250 shock out,down hold=xn5bheldcat,l,62 feet=socks
+hina 84 puzzled k=.9 feet=socks
 * wait 1.6
 * mark swap
 黒田> … 猫[ねこ] です ね 。 | ...(It) {です is} a {猫 cat}.

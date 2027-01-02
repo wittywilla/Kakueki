@@ -62,7 +62,7 @@ goma 226 plain k=.62 feet=slippers
 みつ> いちこ 、 じろう 、 わたし 、 よつば 、 ごま 。 | {いちこ Ichiko}, {じろう Jiro}, {わたし me}, {よつば Yotsuba}, {ごま Goma}. | think
 [xn5bdining wide] A long low table with a mountain of rice balls. Grandma is making one more.
 * noise home
-baba 240 happy pose=seiza feet=slippers
+baba 240 happy pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri9 130 154 90
 * wait .6
@@ -131,7 +131,7 @@ goma 226 plain k=.62 feet=slippers
 みつ> ここ に 、 八人[はちにん] 。 | {ここ Here}, {八人 eight people}. | think
 [xn5bdining wide] Grandma, at the table, waves at somebody.
 * noise home
-baba 240 happy down,up pose=seiza feet=slippers
+baba 240 happy down,up pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri9 130 154 90
 みつ> 台所[だいどころ] に 、 おばあさん 。 九人[きゅうにん] 。 | In the {台所 kitchen}, {おばあさん Grandma}. {九人 Nine people}. | think
@@ -240,8 +240,8 @@ jiro 50 angry k=.86 feet=slippers
 * wait 1
 [xn5bdining wide] Grandma is smiling at the rice balls. She puts down one more. Now there are ten.
 * noise home
-baba 250 happy pose=seiza feet=slippers
-mitsu 50 puzzled pose=seiza feet=slippers
+baba 250 happy pose=seiza feet=socks
+mitsu 50 puzzled pose=seiza feet=socks
 + xn5blongtable 170 168 100
 + xn5bnigiri10 150 154 84
 みつ> おばあさん 。 トイレ に 、 だれか … 。 | {おばあさん Grandma}. {だれか Somebody} in the {トイレ toilet}...
@@ -252,9 +252,9 @@ mitsu sweat
 * wait 1
 &= next | おにぎり が 十[とお] | Ten Rice Balls
 [xn5bdining wide] Breakfast. Between Jiro and Grandma sits somebody small, in a red hat.
-jiro 80 happy pose=seiza feet=slippers
-pon 180 happy pose=seiza hat=ears feet=slippers
-baba 270 happy pose=seiza feet=slippers
+jiro 80 happy pose=seiza feet=socks
+pon 180 happy pose=seiza hat=ears feet=socks
+baba 270 happy pose=seiza feet=socks
 + xn5blongtable 170 168 100
 みつ> 一人[ひとり] 、 二人[ふたり] … 十人[じゅうにん] ？ | {一人 One}, {二人 two}... {十人 ten}? | think
 ? みつ の 家族[かぞく] は 、 何人[なんにん] です か 。 | 九人[きゅうにん] | 八人[はちにん] | 十人[じゅうにん]
