@@ -108,7 +108,7 @@ mimi happy hold,hold hold=sketchbook,both,80
 mei 196 love hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
 メイ> いい なあ ！ じゃ 、 見[み]せて=見せる ！ 見[み]ながら=見る 、 食[た]べた=食べる 気持[きも]ち に なる ！ | Lucky! Then hold it up! I'll look at it and feel as if I'd eaten! | write
 * wait .5
-[station wide time=evening weather=rain] Mimi holds the rice ball up high.
+[station wide time=evening weather=rain] Mimi holds the rice ball up.
 mimi 170 happy down,up hold=onigiri,r,60 wear=scarf
 * sound pop
 * wait .8
@@ -163,7 +163,7 @@ mimi sad ears=down
 * wait .8
 [station wide time=night weather=rain] Ken comes up to Mimi with an emergency lamp. Mimi is already reaching for their sketchbook.
 * noise wind
-mimi 110 sad hold,down hold=sketchbook,l,70 wear=scarf
+mimi 110 sad hold,down hold=sketchbook,l,54 wear=scarf
 ken 250 plain down,hold hold=n4lamp,r,70 from=right by=walk wear=uniform hat=rail
 ケン> え ？ 字[じ] を 書[か]く ん です か ？ こんな に 暗[くら]い のに ？ | Huh? You're going to write something? When it's this dark?
 * wait .5
