@@ -12,7 +12,7 @@ import { stampPic } from './scenes.js';
 import { mike } from './mascot.js';
 import { frame } from './art.js';
 import { moreLinks, keepEmergencies } from './abroad-links.js';
-import { onlyJa, setOnly, loadJa, inJa, READY } from './abroad-only.js';
+import { onlyJa, setOnly, loadJa, inJa, onlySwitch, READY } from './japanese-only.js';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
 export const day = d => { const [y, m, n] = d.split('-').map(Number); return `${n} ${MONTHS[m - 1]} ${y}`; };
 export const stopOf = t => S.content.stations.find(s => s.line === t.stop[0] && s.name === t.stop[1]);
@@ -48,7 +48,7 @@ function topicPage(page, t) {
   const ready = t.quest && READY.includes(t.quest.id), only = ready && onlyJa(), T = inJa(only);
   if (only) loadJa().then(() => { const a = page.querySelector('.vscenes'); if (a) a.replaceWith(scenes()); });
   const scenes = () => h('section.vscenes', h('h2', T('Try it')), h('p.muted', T('Nothing here is real, so mistakes cost nothing.')), t.id === 'emergency' && h('p.vreal', h('strong', 'Please never call 119 or 110 to practise.'), ' Someone may be waiting for real help. Practise here as often as you like.'),
-    ready && h('button.onlyja', { type: 'button', role: 'switch', 'aria-checked': String(only), onclick: () => { setOnly(!only); page.replaceChildren(); topicPage(page, t); page.querySelector('.onlyja').focus(); } }, h('i', { 'aria-hidden': 'true' }), h('span', h('b', { lang: 'ja' }, '日本語だけ'), h('small', 'Japanese only'))),
+    ready && onlySwitch(only, () => { setOnly(!only); page.replaceChildren(); topicPage(page, t); page.querySelector('.onlyja').focus(); }),
     h('div.tiles', Object.entries(t.quest.parts).sort(([, a], [, b]) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)).map(([k, p]) => h('a.tile.vtry', { href: `#/play/${t.quest.id}/${k}` }, have[k] ? stampPic(t.quest.id, k) : place(p), h('span', h('strong', T(p.about)), h('small', T(LEVEL[p.level] || p.level), have[k] && (only ? ' · ✓' : ' · ✓ Stamp found')))))));
   const phrase = i => h('li', h('div.lrow', h('p.vsay', h('span', { lang: 'ja' }, i.phrase), i.kana !== i.phrase && h('span.reading', { lang: 'ja' }, i.kana)), sayBtn(i.phrase)), h('p', h('strong', i.en), h('small.vreg', i.register)), h('p.muted', i.note));
   add(page, h('a.backlink', { href: '#/abroad' }, 'All topics'), numbers(t.id === 'emergency'), h('header.vhead', h('p.vjp', ruby(t)), h('h1', t.en), h('p.lead', t.about), h('p.muted', `${[...t.for].map(k => WHO[k]).join(' · ')} · ${levels(t)}`)),

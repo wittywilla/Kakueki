@@ -9,7 +9,7 @@ export const form = (s, prompt, facts, rows) => s.form({ prompt, facts: [MADE_UP
 export function quest(id, icon, title, en, place, parts) {
   const keys = Object.keys(parts), first = parts[keys[0]];
   return { id, icon, title, en, place, scene: first.room, level: Math.min(...keys.map(k => 6 - (+parts[k].level[1] || 5))), home: '#/abroad/' + id.slice(2), parts, endings: Object.fromEntries(keys.map(k => [k, parts[k].end])),
-    async play(s) { const keys = Object.keys(parts), k = parts[s.theme] ? s.theme : keys.length > 1 ? s.vary(id, keys) : keys[0], p = parts[k]; await s.setup(p.scene, p.room, p.npc); await p.play(s); return k; } };
+    async play(s) { const keys = Object.keys(parts), k = parts[s.theme] ? s.theme : keys.length > 1 ? s.vary(id, keys) : keys[0], p = parts[k]; await s.setup(p.scene, p.room, p.npc, p.level); await p.play(s); return k; } };
 }
 
 // Adds parts from another file: { 'v-hotel': { first: part(…) } }.

@@ -1,0 +1,34 @@
+// The five series from Studio Norikoshi. docs/STORIES.md explains the format.
+// To add a theme song, save it as client/anime/themes/<the name after @ theme>.mp3. Up to 90 seconds plays.
+## my-first-local-train | N5 | はじめて の 各駅[かくえき] | My First Local Train
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme my-first-local-train
+@ season 1 12 | 終点[しゅうてん] まで | To the Last Stop
+@ season 2 12 | 帰[かえ]り道[みち] | The Way Back
+@ season 3 12 | ハル の 本[ほん] | Haru's Own Book
+@ about Haru has never taken a train alone. Now there's an old stamp book to fill, a cat who keeps stealing it, and somebody waiting at the last stop.
+## the-next-platform-over | N4 | となり の ホーム | The Next Platform Over
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-next-platform-over
+@ season 1 12 | 線路[せんろ] の 向[む]こう | Across the Tracks
+@ season 2 12 | だれ も いない ホーム | The Empty Platform
+@ season 3 12 | 同[おな]じ ホーム | The Same Side
+@ about Two strangers wave across the tracks each morning. One of them can hear everything, and knows the other has a secret.
+## five-minutes-to-the-last-train | N3 | 終電[しゅうでん] まで あと 五分[ごふん] | Five Minutes to the Last Train
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme five-minutes-to-the-last-train
+@ season 1 13 | 十秒[じゅうびょう] | Ten Seconds
+@ season 2 13 | 一駅[ひとえき] 先[さき] | One Stop Away
+@ about Each night somebody has five minutes to say one thing. And each night, a bear pours a second cup of coffee for a man who never comes.
+## section-chief-penda-works-late | N2 | ペン田[だ] 係長[かかりちょう] の 残業[ざんぎょう] | Section Chief Penda Works Late
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme section-chief-penda-works-late
+@ season 1 13 | 赤[あか]い 字[じ] | Red Ink
+@ season 2 13 | 三月[さんがつ] 三十一日[さんじゅういちにち] | 31 March
+@ about Penda runs Lost Property and has never once left on time. Then a letter comes back, eleven years late.
+## the-moonlit-timetable | N1 | 月下[げっか] の 時刻表[じこくひょう] | The Moonlit Timetable
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-moonlit-timetable
+@ season 1 13 | 紙[かみ] の 上[うえ] の 線[せん] | The Line on the Paper
+@ season 2 13 | 乗客[じょうきゃく] たち | The Passengers
+@ about In an old timetable there's a train drawn by hand, in red, with no number. Officially, it never ran.

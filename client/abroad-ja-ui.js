@@ -32,6 +32,11 @@ How you earned it: |もらった わけ：
 Go again|もう 一度[いちど]
 Back to this topic|この テーマに 戻[もど]る
 Stamps|スタンプ
+Back to side quests|一覧[いちらん]に 戻[もど]る
+Effects|効果音[こうかおん]
+Show the words|文字[もじ]を 見[み]る
+Pay|払[はら]う
+That's enough. You can pay now.|もう 足[た]りて います。払[はら]えますよ。
 Not found yet|まだ 見[み]つかって いません
 Try it|やって みよう
 Nothing here is real, so mistakes cost nothing.|全部[ぜんぶ] 練習[れんしゅう]です。間違[まちが]えても 大丈夫[だいじょうぶ]です。
