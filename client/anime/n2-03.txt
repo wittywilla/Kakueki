@@ -92,7 +92,7 @@ penda 288 plain hip,hip
 ペン田> 最初[さいしょ] の 一[ひと]つ は 、 五年前[ごねんまえ] だ 。 | The {最初 first} one came {五年前 five years ago}.
 ken plain
 * wait .6
-青木> … 係長[かかりちょう] 。 これ 、 全部[ぜんぶ] 、 同[おな]じ サイズ です 。 二十五[にじゅうご] センチ 。 | ...{係長 Chief}. They're {全部 all} {同じ the same} {大きさ size}. {二十五 Twenty-five} {センチ centimeters}.
+青木> … 係長[かかりちょう] 。 これ 、 全部[ぜんぶ] 、 同[おな]じ サイズ です 。 二十五[にじゅうご] センチ 。 | ...{係長 Chief}. They're {全部 all} {同じ the same} {サイズ size}. {二十五 Twenty-five} {センチ centimeters}.
 [tabletop close time=evening] The bottom of one shoe. It's perfectly clean, with a small label tied to the laces.
 + n2sole 176 100 180
 * sound sparkle
@@ -163,7 +163,7 @@ mei 92 happy front,front hold=n2shoebag,both,90
 ken 250 puzzled
 * sound paper
 * mark mei
-メイ> 右[みぎ] だけ 、 家[いえ] に 十個[じゅっこ] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | I've got {十足 ten} {右 right} shoes at {家 home}. I've {一度+も never} {履いて worn} any of them. It seems {もったいなくて such a waste} to {捨てられなくて throw them out}.
+メイ> 右[みぎ] だけ 、 家[いえ] に 十個[じゅっこ] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | I've got {十個 ten} {右 right} shoes at {家 home}. I've {一度+も never} {履いて worn} any of them. It seems {もったいなくて such a waste} to {捨てられなくて throw them out}.
 * wait .6
 メイ> どこ か に 、 逆[ぎゃく] の 人[ひと] が いない=いる か な 、 って 。 | I keep wondering if there's {人 somebody} {どこ+か out there} who's {逆 the other way round}.
 * react ken surprised
