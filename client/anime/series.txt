@@ -127,11 +127,6 @@
 @ theme the-appraisers-eye
 @ season 1 8 | 七[なな]つ の 茶碗[ちゃわん] | Seven Bowls
 @ about Is it real? He can tell in three seconds. Whether the owner wants to know takes longer. And then somebody brings in a fake that he knows too well.
-## the-piano-in-the-station | N2 | 待合室[まちあいしつ] の ピアノ | The Piano in the Station
-@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
-@ theme the-piano-in-the-station
-@ season 1 8 | また 明日[あした] | See You Tomorrow
-@ about One piano in a small station, and many players. They all know the same tune, and every one of them stops one note before the end.
 ## snow-day-sun-day | N5 | ゆき の 日[ひ] 、 はれ の 日[ひ] | Snow Day, Sun Day
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme snow-day-sun-day
