@@ -80,6 +80,12 @@ add('n4board3', cork(`<g transform="translate(-4 -12)">${page(creases)}</g>` + p
 // One small round cake with a strawberry on top, and a white box with a handle and a name tag.
 add('n4cake', o(0, 24, 40, 8, W, 2.4) + p('M-26 22V-2q26-12 52 0V22q-26 10-52 0z', '#FFF4DF') + p('M-26 8q26 10 52 0', 'none', 5, '#F7A9B8') + o(0, -3, 26, 7, '#FFFDF6', 1.8) + [-17, 17].map(x => o(x, -5, 5, 3.6, W, 1.4)).join('') + p('M-6-8q-2-12 6-12t6 12q-6 7-12 0z', '#E4434B', 1.8) + p('M-5-19l5 3l5-3l-2-4h-6z', '#5DAA55', 1.4), [42, 32], [0, 20, 76, 0]);
 add('n4cakebox', p('M-34-8L-26-22H26L34-8z', '#FFFDF6') + p('M-10-22v-9q10-7 20 0v9', 'none', 3) + b(-34, -8, 68, 38, W, 2, 2.4) + p('M-34 9H34', 'none', 4, '#F7A9B8') + b(-15, -3, 30, 17, '#FFF4DF', 1, 1.6) + say(0, 10, 11, 'メイ', INK), [36, 34]);
+// The same cake with its one candle lit, blown out, and with a slice eaten; and the open box it came in.
+const cake = SET_PROPS.n4cake, CAKE = [0, 20, 76, 0], candle = b(11, -29, 5, 24, '#8FC7E8', 1, 1.6) + L('M11-21l5-4M11-13l5-4', 1.4, W) + L('M13.500-29v-4', 1.6);
+add('n4cakelit', cake + candle + p('M13.500-46q7 8 0 13q-7-5 0-13z', '#FFC94D', 1.6) + p('M13.500-40q3 4 0 6q-3-2 0-6z', '#FFF3C4', 0, 'none'), [42, 46], CAKE);
+add('n4cakeout', cake + candle + L('M13.500-36q-5-4 0-8t0-8', 1.6, '#A9A4B5'), [42, 52], CAKE);
+add('n4cakecut', cake + p('M0-3L27-3V22L0 21z', '#FFE9B8', 2) + L('M1 9H26', 4, '#F7A9B8') + p('M0 21L27 22L9 28z', W, 1.6) + p('M0-3L9 4V28L0 21z', '#F3D493', 2) + L('M20 25L37 16M35 20l7-4M33 16l7-4', 2, '#8C8B92'), [44, 32], CAKE);
+add('n4cakeopen', p('M-40-12L-34-44H34L40-12z', '#FFFDF6') + p('M-34-37H34', 'none', 3, '#F7A9B8') + b(-40, -12, 80, 30, '#E9DFCB', 1, 2.4) + `<g transform="translate(0 -5) scale(.82)">${cake}</g>` + b(-40, 14, 80, 22, W, 2, 2.4) + b(-17, 17, 34, 16, '#FFF4DF', 1, 1.6) + say(0, 29.500, 11, 'メイ', INK), [44, 46]);
 add('n4lamp', p('M-9-20q9-16 18 0', 'none', 2.6) + b(-11, -22, 22, 9, '#3E4A57', 3, 2) + b(-9, -13, 18, 26, '#FFF3A6', 2, 2) + p('M-3-13v26M3-13v26', 'none', 1.2) + b(-12, 13, 24, 10, '#3E4A57', 3, 2), [14, 32], [0, -30, 46, 0]);
 
 // ---------- Episode 12: the sign ----------
@@ -107,8 +113,8 @@ const steps = (to, tint) => all(tint) + b(-60, -60, 460, 78, '#4F7FA0', 0, 2.4) 
   + L('M28 152L92 30M312 152L248 30', 6) + L('M28 152L92 30M312 152L248 30', 2.6, '#F4C24D') + [[28, 152], [60, 91], [312, 152], [280, 91]].map(([x, y]) => L(`M${x} ${y}v-26`, 3)).join('') + L('M28 126L92 12M312 126L248 12', 5) + L('M28 126L92 12M312 126L248 12', 2, '#DCE3EA') + b(122, -2, 96, 26, W, 2, 2.2) + flat(123.200, 15, 93.600, 7.500, to === '２' ? '#3FA37A' : '#F08C2E') + say(170, 12, 12, `${to}番線へ`, INK);
 SET_PLACES.n4stairs1 = wide => wide ? steps('２', '#D9DEE2') + floor('#CFC9BE') : near(steps('２', '#D9DEE2')); SET_PLACES.n4stairs2 = wide => wide ? steps('１', '#E6DFD2') + floor('#CFC9BE') : near(steps('１', '#E6DFD2'));
 
-// The top of the footbridge: one long window over the tracks, with a handrail under it.
-const bridge = () => all('#D9DEE2') + b(-60, -60, 460, 82, '#4F7FA0', 0, 2.4) + b(-50, 30, 440, 82, '#DDF0F7', 0, 3) + p('M-50 112V92q60-26 130-12t140-4t170 8v28z', '#9CCB8B', 1.6) + L('M-50 104H390M-50 110H390', 1.6, '#8C8B92') + [60, 170, 280].map(x => b(x - 4, 30, 8, 82, '#F4F1EA', 0, 2)).join('') + L('M-60 126H400', 6) + L('M-60 126H400', 2.6, '#F4C24D');
+// The top of the footbridge: one long glass window over the tracks, shut, with glints, with a handrail under it.
+const bridge = () => all('#D9DEE2') + b(-60, -60, 460, 82, '#4F7FA0', 0, 2.4) + b(-50, 30, 440, 82, '#DDF0F7', 0, 3) + p('M-50 112V92q60-26 130-12t140-4t170 8v28z', '#9CCB8B', 1.6) + L('M-50 104H390M-50 110H390', 1.6, '#8C8B92') + [60, 170, 280].map(x => b(x - 4, 30, 8, 82, '#F4F1EA', 0, 2)).join('') + `<g opacity=".75">${[78, 188, 298, -32].map(x => L(`M${x} 64l22-24M${x + 8} 72l30-32`, 3, W)).join('')}</g>` + L('M-60 126H400', 6) + L('M-60 126H400', 2.6, '#F4C24D');
 SET_PLACES.n4bridge = wide => wide ? bridge() + floor('#CFC9BE') : near(bridge());
 // A school hallway: a wide window on the schoolyard, and the door to Mimi's old classroom.
 const hall = () => all('#F3EAD7') + b(20, 26, 168, 62, '#CFEAF5', 1, 2.4) + p('M20 70q50-16 90-6t78-4V88H20z', '#9CCB8B', 1.6) + L('M62 26V88M104 26V88M146 26V88M20 57H188', 2.4, '#F8F4EA') + L('M20 26H188V88H20z', 2.4) + b(-60, 104, 460, 46, '#D9C7A3', 0, 2) + b(226, 34, 66, 116, '#C98B52', 1, 2.6) + b(234, 44, 50, 42, '#E6F3F7', 1, 2) + L('M259 44V86', 2) + b(232, 98, 5, 14, '#5B4630', 1, 1.4) + b(236, 12, 46, 17, W, 1, 2) + say(259, 25, 11, '3年1組', INK);

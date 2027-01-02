@@ -32,18 +32,17 @@
 @ word 笑[わら]われる | to be laughed at
 @ word 聞[き]こえたい | (not a real word) "want to be audible"
 @ word 息[いき] | breath
-@ word 短[みじか]く | short, shorter
 @ word 放送[ほうそう] | an announcement, a broadcast
 @ word 静[しず]か | quiet
 @ word いた | was, were (people and animals)
 @ word います | there is, is (people and animals)
 @ word だれか | somebody
 @ word 一番線[いちばんせん] | platform 1, track 1
-@ word やめられない | can't stop
 @ word 三百[さんびゃく] | three hundred
+@ word 嫌[きら]い | disliking, hating
 @ word 久[ひさ]しぶり | for the first time in a long while
 % 夜[よる] の ステージ | The Night Stage
-[platform wide time=night] Late at night. Ken stands on the empty platform, holding a microphone as if it were a stage.
+[platform wide time=night] Another night, a few days later. Ken stands on the empty platform, holding a microphone as if it were a stage.
 * noise crickets
 ken 170 proud hip,hold hold=mic,r,70 wear=uniform hat=rail
 * wait .8
@@ -61,6 +60,7 @@ ken sweat down,hold
 [station wide time=night] On the other side, Mimi hides behind a drinks machine. Their ears stick out above it.
 mimi 150 plain
 + vending 150 132 124
+ミミ> 今日[きょう] は 、 仕事[しごと] で 、 遅[おそ]く=遅い なった=なる 。 … あ 、 また だ 。 | {今日 Today}, (I) {なった got} (home) {遅く late} because of {仕事 work}. ...{あ Oh}, (there he goes) {また again}. | think
 ミミ> まいります=まいる と 、 まいりました=まいる 。 … なるほど 。 | "{まいります Coming up}" and "{まいりました give up}". ...{なるほど Makes sense}. | think
 ミミ> 全然[ぜんぜん] 、 おもしろくない=おもしろい 。 | {全然+おもしろくない Not funny at all}. | think
 * titles
@@ -85,7 +85,7 @@ ken 170 shock hip,hold hold=n4canmikan,r,90 wear=uniform hat=rail
 * react ken surprised
 * sound boing
 ケン> だ 、 だれか います=いる か ！ | I-{います is} {だれか somebody} there?!
-[station wide time=night] Mimi comes out from behind the drinks machine. Ken has run all the way over, still holding his notebook.
+[station wide time=night] Mimi comes out from behind the drinks machine. Ken has run all the way over, and is now hugging a yellow notebook.
 * noise platform
 + vending 60 132 124
 mimi 130 sweat
@@ -96,12 +96,11 @@ ken sad
 ?> ケン | お客様[きゃくさま] は 、 どう 思[おも]います=思う か 。 | {どう What} do {お客様 you} {思います think}? | ミミ
 - right | きっと 、 だれか が 笑[わら]って=笑う くれます=くれる 。 | {だれか Somebody} will {きっと surely} {笑って+くれます laugh}.
 - near | きっと 、 みんな に 笑[わら]われます=笑う 。 | {みんな Everybody} will {きっと surely} {笑われます laugh at} (you). | えっ … 笑[わら]われる=笑う ん です か … 。 | {えっ Oh}... (they) will {笑われる laugh at} (me)...?
-- wrong | やめた=やめる 方[ほう] が いい です 。 | (It) {です is} {いい better} to {やめた stop}. | … そう です よ ね 。 駅員[えきいん] です から ね 。 | ...{そう+です+よ+ね Right}. After all, (I) {です#2 am} {駅員 station staff}.
+- wrong | わたし は 、 冗談[じょうだん] が 嫌[きら]い です 。 | {わたし I} {嫌い don't like} {冗談 jokes}. | … でも 、 さっき 、 笑[わら]って=笑う いました=いる よ ね 。 | ...{でも But} (you) {笑って+いました were laughing} {さっき a moment ago}, right?
 % 静[しず]か な 時間[じかん] | The Quiet Time
-[platform mid time=night cut=fade] Ken sits down on bench seven. His shoulders drop.
+[station mid time=night cut=fade] Ken sits down on a bench. His shoulders drop.
 * noise crickets
 + bench 176 196 170 back
-+ n4seven 247 152 128 back
 ken 176 plain pose=sit wear=uniform hat=rail face=-1
 * wait .8
 ken sad
@@ -111,18 +110,16 @@ mimi 170 plain
 ミミ> 静[しず]か じゃない です よ 。 | (It) {じゃない+です isn't} {静か quiet}, you know. | whisper
 ミミ> 人[ひと] は 、 笑[わら]う 前[まえ] に 、 小[ちい]さく 息[いき] を 吸[す]います=吸う 。 その 音[おと] が 、 します=する 。 | {前 Before} {人 people} {笑う laugh}, (they) {吸います take} a {小さく small} {息 breath}. (You) can hear {その that} {音 sound}. | whisper
 * wait .6
-[platform mid time=night] Ken stares.
+[station mid time=night] Ken stares.
 + bench 176 196 170 back
-+ n4seven 247 152 128 back
 ken 176 puzzled pose=sit wear=uniform hat=rail face=-1
 ケン> … 聞[き]こえる ん です か 。 そんな 音[おと] が 。 | ...(You) {聞こえる can hear}...? {そんな Such} a {音 sound}?
 [station close time=night] Mimi points up at their own ears.
 mimi C sweat up,down ears=up
 ミミ> … 耳[みみ] が 、 いい ので 。 | ...(My) {耳 ears} are {いい good}, {ので so}... | whisper
 * wait .6
-[platform mid time=night] Ken looks at the ears for a while.
+[station mid time=night] Ken looks at the ears for a while.
 + bench 176 196 170 back
-+ n4seven 247 152 128 back
 ken 176 plain pose=sit wear=uniform hat=rail face=-1
 * wait 1
 ケン> … 見[み]れば=見る 、 わかります=わかる 。 | ...(I) {わかります can tell} by {見れば looking}.
@@ -134,13 +131,12 @@ mimi C laugh ears=up
 [platform mid time=night] Ken's mouth falls open.
 * noise platform
 + bench 176 196 170 back
-+ n4seven 247 152 128 back
 ken 176 shock pose=sit wear=uniform hat=rail face=-1
 ケン> えっ 、 どれ が ？ | {えっ Huh}, {どれ which one}?
 * wait 1
 % 本番[ほんばん] | The Real Thing
 [station wide time=dawn cut=wipe] The next morning. Ken stands stiffly with a microphone. A child and Mimi are waiting on the platform.
-* clock 8:09
+* clock 8:11
 * noise platform
 kid 120 yawn
 mimi 195 plain hold=bag,l
@@ -186,11 +182,12 @@ mei 180 laugh hold,hold hold=memo,both wear=overcoat hat=sun
 [station wide time=dawn] Ken frowns and looks hard across the tracks. Mimi is beside him.
 * noise platform
 mimi 110 plain hold=bag,l
+kid 40 puzzled
 ken 240 puzzled lean=6 wear=uniform hat=rail
-?> ケン | あの 人[ひと] 、 何[なん] と 書[か]いて=書く います=いる か 。 よく 見[み]えない=見える ん です 。 | {何 What} has {あの that} {人 person} {書いて+います written}? (I) {見えない can't see} (it) {よく well}. | ミミ
-- right | 「 また 聞[き]きたい=聞く 」 と 書[か]いて=書く います=いる 。 | (She) has {書いて+います written}, "(I) {聞きたい want to hear} (it) {また again}."
-- near | 「 また 聞[き]こえたい=聞こえる 」 と 書[か]いて=書く います=いる 。 | (She) has {書いて+います written}, "(I) {聞こえたい want to be heard} {また again}." | 聞[き]こえたい=聞こえる ？ … わたし の 声[こえ] 、 小[ちい]さい です か ？ | {聞こえたい Wants to be heard}? ...{です Is} {わたし my} {声 voice} {小さい small}?
-- wrong | 「 おなか が すいた=すく 」 と 書[か]いて=書く います=いる 。 | (She) has {書いて+います written}, "(I) am {おなか+すいた hungry}." | え 、 わたし の 冗談[じょうだん] の 後[あと] で ？ | {え Huh}, {後 after} {わたし my} {冗談 joke}?
+?> ケン | あの 人[ひと] の 紙[かみ] 、 何[なん] と 書[か]いて=書く あります=ある か 。 よく 見[み]えない=見える ん です 。 | {何 What} is {書いて+あります written} on {あの that} {人 person's} {紙 paper}? (I) {見えない can't see} (it) {よく well}. | ミミ
+- right | 「 また 聞[き]きたい=聞く 」 と 書[か]いて=書く あります=ある 。 | (It) {書いて+あります says}, "(I) {聞きたい want to hear} (it) {また again}."
+- near | 「 また 聞[き]こえたい=聞こえる 」 と 書[か]いて=書く あります=ある 。 | (It) {書いて+あります says}, "(I) {聞こえたい want to be heard} {また again}." | 聞[き]こえたい=聞こえる ？ … わたし の 声[こえ] 、 小[ちい]さい です か ？ | {聞こえたい Wants to be heard}? ...{です Is} {わたし my} {声 voice} {小さい small}?
+- wrong | 「 おなか が すいた=すく 」 と 書[か]いて=書く あります=ある 。 | (It) {書いて+あります says}, "(I) am {おなか+すいた hungry}." | え 、 わたし の 冗談[じょうだん] の 後[あと] で ？ | {え Huh}, {後 after} {わたし my} {冗談 joke}?
 &= before
 [gate wide time=night] Mimi stands by the ticket gate at night with their ears up, listening.
 * noise crickets
@@ -202,7 +199,7 @@ mimi 200 shock ears=up hold=bag,l
 [station close time=dawn] Ken's eyes fill with tears.
 ken C cry wear=uniform hat=rail
 * wait .6
-ken love
+ken happy
 ケン> 一人[ひとり] 、 笑[わら]って=笑う くれました=くれる 。 | {一人 One person} {笑って+くれました laughed for me}.
 ケン> … 一人[ひとり] で 、 十分[じゅうぶん] です 。 | ...{一人 One} {です is} {十分 plenty}.
 [station wide time=dawn] Ken bows deeply toward the platform across the tracks.
@@ -213,12 +210,12 @@ ken 170 plain pose=bow wear=uniform hat=rail
 mei 180 happy pray,pray wear=overcoat hat=sun
 * react mei clap
 * wait 1.2
-&= oops | ご注文[ちゅうもん] の みかん | The Mandarin You Ordered | 聞きたい is "I want to hear", and it would have made Ken's whole year. He's having a good morning anyway, and so is Mei.
-^ 「 また 聞[き]きたい 」 と 伝[つた]えれば 、 ケン は とても 喜[よろこ]びました 。 でも 、 メイ は もう 一度[いちど] 笑[わら]いました 。 だから 、 大丈夫[だいじょうぶ] です 。
+&= oops | ご注文[ちゅうもん] の みかん | The Mandarin You Ordered | 笑ってくれる is "laugh for me", 笑われる is "get laughed at", and 聞きたい is "I want to hear". Mei laughed once more anyway, so it's a good morning.
+^ 「 笑[わら]って くれる 」 は 、 うれしい こと です 。 「 笑[わら]われる 」 は 、 嫌[いや] な こと です 。 「 聞[き]きたい 」 は 、 自分[じぶん] が 聞[き]く とき に 使[つか]います 。 メイ は 、 もう 一度[いちど] 笑[わら]いました 。 だから 、 大丈夫[だいじょうぶ] です 。
 [station wide time=dawn missed=1] Ken opens his notebook and shows it to Mimi.
 mimi 110 plain hold=bag,l
 ken 240 sweat hold,down hold=n4jokes,l,72 wear=uniform hat=rail
-ケン> やめた=やめる 方[ほう] が いい です よ ね 。 でも 、 あと 三百[さんびゃく] 、 あります=ある 。 | (It) {です is} {いい better} to {やめた stop}, right? {でも But} (I) {あります have} {三百 three hundred} {あと more}.
+ケン> 冗談[じょうだん] が 嫌[きら]い な お客様[きゃくさま] … 。 でも 、 あと 三百[さんびゃく] 、 あります=ある 。 | A {お客様 passenger} (who) {嫌い doesn't like} {冗談 jokes}... {でも But} (I) {あります have} {三百 three hundred} {あと more}.
 mimi shock
 * react mimi surprised
 [platform wide time=dawn missed=2] Ken has run over to Mei. He's holding out an orange on top of a can.
@@ -284,7 +281,7 @@ mimi shock
 ? ミミ は 、 どうして だれか が 笑[わら]う と わかりました=わかる か 。 | 笑[わら]う 前[まえ] に 、 息[いき] を 吸[す]う 音[おと] が 聞[き]こえた=聞こえる から です 。 | メイ の 顔[かお] が 見[み]えた=見える から です 。 | ケン が 教[おし]えた=教える から です 。
 = joke | Mimi told Ken the night before: just before they laugh, people take a tiny breath. | How did Mimi know that somebody was about to laugh?
 ^ ミミ は 、 前[まえ] の 夜[よる] に 、 「 人[ひと] は 、 笑[わら]う 前[まえ] に 、 小[ちい]さく 息[いき] を 吸[す]います 」 と 言[い]いました 。 その 音[おと] が 聞[き]こえました 。
-? ミミ が 笑[わら]った=笑う の は 、 ケン が 何[なん] と 言[い]った=言う とき です か 。 | 「 見[み]れば=見る 、 わかります=わかる 」 です 。 | 「 わたし も 、 まいりました=まいる 」 です 。 | 「 だれか います=いる か 」 です 。
+? ミミ が 大[おお]きい 声[こえ] で 笑[わら]った=笑う の は 、 ケン が 何[なん] と 言[い]った=言う とき です か 。 | 「 見[み]れば=見る 、 わかります=わかる 」 です 。 | 「 わたし も 、 まいりました=まいる 」 です 。 | 「 だれか います=いる か 」 です 。
 = | Mimi said "I have good ears", with those ears on their head, and Ken said "I can see that." He wasn't even trying to be funny. | Which of Ken's lines made Mimi burst out laughing?
 ^ ミミ が 長[なが]い 耳[みみ] を 見[み]せて 、 「 耳[みみ] が いい 」 と 言[い]いました 。 ケン は 、 「 見[み]れば わかります 」 と 答[こた]えました 。 冗談[じょうだん] では ありません でした が 、 一番[いちばん] おもしろかった です 。
 ? メイ は 、 どうして 最後[さいご] に 泣[な]いて=泣く いました=いる か 。 | 長[なが]い 間[あいだ] 、 本当[ほんとう] に 笑[わら]って=笑う いなかった=いる から です 。 | ケン の 冗談[じょうだん] が 嫌[いや] だった から です 。 | 帽子[ぼうし] が なくなった=なくなる から です 。

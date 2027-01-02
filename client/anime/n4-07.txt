@@ -11,7 +11,6 @@
 @ word 遠回[とおまわ]り | the long way around
 @ word 歩[ある]いて | on foot, walking
 @ word 五分[ごふん] | five minutes
-@ word 四分[よんぷん] | four minutes
 @ word 四分間[よんぷんかん] | for four minutes
 @ word お腹[なか] | stomach
 @ word 宿題[しゅくだい] | homework
@@ -28,6 +27,7 @@
 @ word だけ | only
 @ word 貸[か]して | lending
 @ word 普通[ふつう] | usually, normal
+@ word 怒[おこ]って | angry
 @ word 放送[ほうそう] | an announcement
 @ word 三年生[さんねんせい] | third grade, a third grader
 @ word いた | was, were (people and animals)
@@ -78,19 +78,19 @@ kid C angry k=3.1 g=391
 [station wide time=dawn] Mimi watches from the other end of the platform. Ken is scratching his head.
 mimi 110 puzzled hold=bag,l
 ken 240 puzzled head,down wear=uniform hat=rail
-ケン> ソラ さん の 学校[がっこう] は 、 歩[ある]いて=歩く 五分[ごふん] です よ 。 | {ソラ Sora's} {学校 school} {です is} {五分 five minutes} {歩いて on foot}.
+ケン> ソラ さん の 家[いえ] から 学校[がっこう] まで は 、 歩[ある]いて=歩く 五分[ごふん] です よ 。 | {から From} {ソラ Sora's} {家 home} {まで to} {学校 school} {です is} {五分 five minutes} {歩いて on foot}.
 * wait .4
 ケン> 駅[えき] に 来[く]る と 、 二十分[にじゅっぷん] かかります=かかる 。 どうして でしょう 。 | If (they) {来る come} to the {駅 station}, (it) {かかります takes} {二十分 twenty minutes}. {でしょう I wonder} {どうして why}.
 * wait .6
 ミミ> … 聞[き]いて=聞く みよう=みる 。 | ...(I) will {聞いて+みよう try asking}. | think
 mimi proud
-ミミ> わたし 、 この 前[まえ] 、 初[はじ]めて=初めて 質問[しつもん] が できた=できる から 。 | {から Because} {わたし I} {できた managed} a {質問 question} for the {初めて first time} {この+前 the other day}. | think
+ミミ> わたし 、 この 前[まえ] 、 メイ さん に 、 質問[しつもん] が できた=できる から 。 | {から Because} {わたし I} {できた managed} a {質問 question} to {メイ Mei} {この+前 the other day}. | think
 % 四分間[よんぷんかん] | Four Minutes
 [station wide time=dawn cut=wipe] Mimi walks up to the bench where Sora is sitting.
 * clock 8:08
 + bench 220 156 120 back
 kid 220 sad ear,ear pose=sit
-mimi 110 happy hold=bag,l from=left by=walk
+mimi 110 puzzled hold=bag,l from=left by=walk
 ミミ> あの … 。 | {あの Um}... | whisper
 * wait .4
 kid angry
@@ -101,7 +101,7 @@ mimi C plain ears=up
 * sound heartbeat
 * wait .6
 ミミ> … 息[いき] が 、 とても 速[はや]い 。 | ...(Their) {息 breathing} is {とても very} {速い fast}. | think
-ミミ> 質問[しつもん] は 、 今[いま] 、 音[おと] と 同[おな]じ だ 。 | {今 Right now}, a {質問 question} {だ is} the {同じ same} as {音 noise}. | think
+ミミ> 今[いま] は 、 質問[しつもん] も 、 うるさい 音[おと] と 同[おな]じ だ 。 | {今 Right now}, {も even} a {質問 question} {だ is} the {同じ same} as {うるさい loud} {音 noise}. | think
 * wait .8
 [station wide time=dawn] Mimi sits down on the bench next to Sora, and says nothing at all.
 + bench 190 156 140 back
@@ -121,25 +121,27 @@ kid plain down,down
 ken 170 proud down,hold hold=mic,r,70 from=right by=walk wear=uniform hat=rail
 ケン> 元気[げんき] が ない とき は 、 冗談[じょうだん] です ！ 大[おお]きい 声[こえ] で … | {とき When} (you) {ない have no} {元気 energy}, (the answer) {です is} a {冗談 joke}! In a {大きい loud} {声 voice}...
 [station wide time=dawn] Mimi jumps up with their hands out to stop Ken.
++ bench 50 156 110 back
+kid 50 puzzled ear,ear pose=sit
 mimi 130 shock out,out
 ken 260 shock down,hold hold=mic,r,70 wear=uniform hat=rail
 * sound record-scratch
 ?> ケン | お客様[きゃくさま] ？ ソラ さん の ため に 、 何[なに] を したら=する いい です か 。 | {お客様 Excuse me}? {何 What} {いい should} (I) {したら do} {ため for} {ソラ Sora}? | ミミ
 - right | 静[しず]か に して=する あげて=あげる ください 。 | {ください Please} be {静か+して quiet} {あげて for their sake}.
-- near | 静[しず]か に させて=する ください 。 | {ください Please} {させて make} (them) be {静か quiet}. | え ？ ソラ さん は 、 もう 静[しず]か です よ ？ | {え Huh}? {ソラ Sora} {です is} {もう already} {静か quiet}.
-- wrong | もっと 、 にぎやか に して=する ください 。 | {ください Please} {して make} (it) {もっと+にぎやか livelier}. | はい ！ … え 、 本当[ほんとう] に いい ん です か ？ | {はい Yes}! ...{え Wait}, {です is} (that) {本当 really} {いい OK}?
+- near | ソラ さん を 静[しず]か に させて=する ください 。 | {ください Please} {させて make} {ソラ Sora} be {静か quiet}. | え ？ ソラ さん は 、 もう 静[しず]か です よ ？ | {え Huh}? {ソラ Sora} {です is} {もう already} {静か quiet}.
+- wrong | もっと 、 にぎやか に して=する ください 。 | {ください Please} {して make} (it) {もっと+にぎやか livelier}. | はい ！ … あ 、 ソラ さん が 、 怒[おこ]って=怒る います=いる ね 。 静[しず]か に します=する 。 | {はい Yes}! ...{あ Oh}, {ソラ Sora} is {怒って+います angry}, right. (I) will be {静か+します quiet}.
 * wait .4
 ken plain
 ケン> … わかりました=わかる 。 やって=やる みます=みる 。 | ...(I) {わかりました understand}. (I) will {やって+みます try}. | whisper
 % しーっ | Shh
-[platform wide time=dawn] Ken holds up a sign for Mei. He has one hand over his mouth.
+[station wide time=dawn] Ken holds up a sign for Mei, across the tracks. He has one hand over his mouth.
 * clock 8:09
 * noise none
-mei 250 puzzled wear=overcoat hat=sun
-ken 110 smug hold,mouth hold=memo,l wear=uniform hat=rail
-ケン> しーっ 。 四分間[よんぷんかん] 、 お願[ねが]い します=する 。 | {しーっ Shh}. {四分間 For four minutes}, {お願い+します please}. | whisper
+ken 170 smug hold,mouth hold=memo,l wear=uniform hat=rail
+ケン> しーっ 。 四分間[よんぷんかん] 、 お願[ねが]い します=する 。 | {しーっ Shh}. {四分間 For four minutes}, {お願い+します please}. | write
 * wait .5
-mei smug pat,mouth
+[platform wide time=dawn] Across the tracks, Mei puts a hand over her mouth and nods.
+mei 180 smug pat,mouth wear=overcoat hat=sun
 メイ> … はい 。 | ...{はい Yes}. | whisper
 * wait .6
 [station wide time=dawn] Mimi holds out a red hat to Sora on the bench. It has a flap for one ear.
@@ -232,7 +234,7 @@ mimi 152 plain pose=sit
 * wait .6
 ソラ> 家[いえ] は 、 音[おと] が いっぱい 。 学校[がっこう] も 、 音[おと] が いっぱい 。 | {家 Home} is {いっぱい full} of {音 noise}. {学校 School} is {いっぱい#2 full} of {音#2 noise}, {も too}.
 * wait .4
-ソラ> ここ だけ 、 電車[でんしゃ] が 来[く]る 前[まえ] 、 四分[よんぷん] 、 静[しず]か な の 。 | {だけ Only} {ここ here} is {静か quiet}, for {四分 four minutes} {前 before} the {電車 train} {来る comes}.
+ソラ> ここ だけ 、 電車[でんしゃ] が 来[く]る 前[まえ] の 四分間[よんぷんかん] 、 静[しず]か な ん だ 。 | {だけ Only} {ここ here}, (it) {だ is} {静か quiet} for the {四分間 four minutes} {前 before} the {電車 train} {来る comes}.
 * wait .8
 [station close time=dawn] Mimi listens.
 mimi C happy
@@ -276,15 +278,15 @@ mimi 170 sad ears=down k=.8 g=190
 * wait .8
 [station close] Mimi, today.
 mimi C sad
-ミミ> わたし は 、 聞[き]いて=聞く しまった=しまう 。 | {わたし I} {聞いて+しまった ended up hearing} (it). | think
-? ソラ は 、 どうして 駅[えき] に 来[き]ます=くる か 。 | 四分間[よんぷんかん] 、 静[しず]か だ から です 。 | 学校[がっこう] が 駅[えき] の 中[なか] に ある から です 。 | ケン の 冗談[じょうだん] が 好[す]き だ から です 。
-= quiet | 電車が来る前、四分、静かなの。Home and school are both full of noise. | Why does Sora come to the station?
+ミミ> わたし に は 、 聞[き]こえて=聞こえる しまった=しまう 。 | {わたし I} {聞こえて+しまった couldn't help hearing}. | think
+? ソラ は 、 どうして 駅[えき] に 来[き]ます=くる か 。 | 四分間[よんぷんかん] 、 静[しず]か だ から です 。 | 駅[えき] を 通[とお]る と 、 学校[がっこう] に 早[はや]く 着[つ]く から です 。 | ケン の 冗談[じょうだん] が 好[す]き だ から です 。
+= quiet | 電車が来る前の四分間、静かなんだ。Home and school are both full of noise. | Why does Sora come to the station?
 ^ ソラ の 家[いえ] も 学校[がっこう] も 、 音[おと] が いっぱい です 。 でも 、 駅[えき] は 、 電車[でんしゃ] が 来[く]る 前[まえ] の 四分間[よんぷんかん] 、 静[しず]か です 。
-? ミミ が した=する こと の 中[なか] で 、 何[なに] が ソラ を 一番[いちばん] 助[たす]けました=助ける か 。 | 何[なに] も 聞[き]かないで=聞く 、 隣[となり] に いた こと です 。 | 大[おお]きい 声[こえ] で 話[はな]した=話す こと です 。 | 学校[がっこう] に 電話[でんわ] した=する こと です 。
+? ミミ が した=する こと の 中[なか] で 、 何[なに] が ソラ を 一番[いちばん] 助[たす]けました=助ける か 。 | 何[なに] も 聞[き]かないで=聞く 、 隣[となり] に いた こと です 。 | 「 どう した の ？ 」 と 、 やさしく 聞[き]いた=聞く こと です 。 | 学校[がっこう] に 電話[でんわ] した=する こと です 。
 = | Everybody else asked what was wrong. Mimi sat down and said nothing, and that's when Sora began to talk. | What did Mimi do that helped Sora the most?
 ^ みんな は 、 ソラ に たくさん 質問[しつもん] しました 。 ミミ は 、 何[なに] も 聞[き]かないで 、 隣[となり] に 座[すわ]りました 。 だから 、 ソラ は 自分[じぶん] から 話[はなし] を 始[はじ]めました 。
 ? ミミ は 、 どうして 最後[さいご] に 泣[な]いた=泣く の です か 。 | ソラ が 、 ミミ の 気持[きも]ち を わかって=わかる くれた=くれる から です 。 | ソラ に 帽子[ぼうし] を 取[と]られた=取る から です 。 | 電車[でんしゃ] に 乗[の]れなかった=乗る から です 。
 = noisy | When people found out what Mimi can hear, they left. Sora only thought about what it must be like: それは、うるさいね。 | Why did Mimi cry at the end?
 ^ 今[いま] まで 、 ミミ の 耳[みみ] の こと を 知[し]った 人[ひと] は 、 離[はな]れて いきました 。 でも 、 ソラ は 「 それ は 、 うるさい ね 」 と 言[い]って 、 ミミ の 気持[きも]ち を 考[かんが]えて くれました 。
-~ 静かにする is "be quiet". Add あげる and it's a kindness: 静かにしてあげる, "be quiet for somebody". Add させる and it's an order: 静かにさせる, "make somebody be quiet".
-^ 「 静[しず]か に する 」 に 「 あげる 」 を つける と 、 人[ひと] の ため に する と いう 意味[いみ] に なります 。 「 させる 」 を つける と 、 ほか の 人[ひと] に それ を して もらう 、 強[つよ]い 言葉[ことば] に なります 。
+~ 静かにする is "be quiet". 静かにしてあげる is a kindness: "be quiet for somebody". ソラさんを静かにさせる is an order: "make Sora be quiet". Say who it is, because 〜させてください by itself can also be "please let me".
+^ 「 静[しず]か に して あげる 」 は 、 人[ひと] の ため に 静[しず]か に する 、 と いう 意味[いみ] です 。 「 ソラ さん を 静[しず]か に させる 」 は 、 ソラ さん に 「 静[しず]か に しなさい 」 と 言[い]う 、 強[つよ]い 言葉[ことば] です 。
