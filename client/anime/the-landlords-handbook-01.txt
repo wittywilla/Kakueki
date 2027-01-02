@@ -53,6 +53,7 @@
 @ word 峰岸[みねぎし]さん | Minegishi (with さん)
 @ word 二百六号室[にひゃくろくごうしつ] | room 206
 @ word 鍋[なべ] | a pot; hot pot, the meal cooked in it
+@ word ち | (stammering)
 [xn2landing mid] A door marked 203. Minegishi stands outside it with a huge, steaming pot. Kubota, who has just opened up, stares at it.
 * noise rain
 minegishi 92 happy hold=xn2potfull,both
@@ -299,7 +300,7 @@ kubota 222 sweat cross feet=slippers
 toyama 290 smug cross feet=slippers
 * sound drum-roll
 ナオ> 値上[ねあ]げ 、 反対[はんたい] ！ | No to the rent rise!
-峰岸> ち=散る 、 違[ちが]います=違う ！ 上[あ]げません=上げる ！ 絶対[ぜったい] に 上[あ]げません=上げる ！ | N-no! I won't raise it! I'll never raise it!
+峰岸> ち 、 違[ちが]います=違う ！ 上[あ]げません=上げる ！ 絶対[ぜったい] に 上[あ]げません=上げる ！ | N-no! I won't raise it! I'll never raise it!
 toyama happy
 遠山> うん 。 最初[さいしょ] から 、 そう 言[い]えば=言う いい 。 | There. You could have said so to begin with.
 &= always

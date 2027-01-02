@@ -38,6 +38,9 @@
 @ word ヒント | a hint
 @ word マッサージ | a massage
 @ word いす | a chair
+@ word す | (stammering)
+@ word 次回[じかい] | next time
+@ word 替[か]えさせて | to (be allowed to) change, polite
 [xn2dealroom wide] A meeting room high above the city. Katsuragi and Marubashi face each other over a long table. The clock on the wall is ticking.
 * noise none
 katsuragi 90 plain
@@ -60,11 +63,20 @@ marubashi C sweat
 * sound ding
 * titles
 % 黙[だま]る 技術[ぎじゅつ] | The Art of Saying Nothing
-[xn2dealroom wide cut=wipe] The deal is done. Manabe, who has been holding their breath for ten minutes, lets it out.
+[xn2dealroom mid cut=wipe] Marubashi puts her papers together. Then she turns round and bows.
+katsuragi 92 plain
+marubashi 248 tired hold=papers,both
+丸橋> 葛城[かつらぎ]さん に は 、 本当[ほんとう] に 勝[か]てません=勝つ ねえ 。 … 次回[じかい] から は 、 担当[たんとう] を 替[か]えさせて いただきます 。 | I really can't win against you, can I? ...From next time, we'll be putting somebody else on this.
+葛城> それ は 、 残念[ざんねん] です 。 | I'm sorry to hear it.
+marubashi smug
+丸橋> 手[て]ごわい です よ 、 今度[こんど] の 人[ひと] は 。 楽[たの]しみ に して いて=いる ください 。 | The next one's tough. You've got something to look forward to.
+* sound door-close
+* wait .5
+[xn2dealroom wide] The deal is done. Manabe, who has been holding their breath for ten minutes, lets it out.
 manabe 250 happy up,up
 katsuragi 90 plain
 + xn2dealtable 170 176 100
-真鍋> す=する 、 すごい ！ 葛城[かつらぎ]さん 、 一言[ひとこと] も 言[い]わず=言う に 、 一割引[いちわりび]き です よ ！ | A-amazing! Ten percent off, and you didn't say a word!
+真鍋> す 、 すごい ！ 葛城[かつらぎ]さん 、 一言[ひとこと] も 言[い]わず=言う に 、 一割引[いちわりび]き です よ ！ | A-amazing! Ten percent off, and you didn't say a word!
 葛城> 人[ひと] は ね 、 沈黙[ちんもく] に 耐[た]えられない=耐える ん だ 。 黙[だま]って いれば=いる 、 向[む]こう から 話[はな]し出[だ]す 。 | People can't bear silence, you see. Say nothing, and the other side will start talking.
 [xn2dealroom mid] Manabe is trying to remember every word.
 katsuragi 92 smug
@@ -155,6 +167,24 @@ shizuka 276 smug from=right by=walk feet=slippers
 kanna offR by=run
 * wait .6
 % 静香[しずか]さん の ヒント | Shizuka Drops a Hint
+[xn2stuffroom mid] Shizuka puts on an apron, ready to make dinner.
+* noise none
+katsuragi 92 tired
+shizuka 248 plain wear=apron
+静香> 晩[ばん]ご飯[はん] 、 カレー と お鍋[なべ]=鍋 、 どっち が いい ？ | Curry or hot pot for dinner?
+葛城> どちら でも いい よ 。 | Either's fine with me.
+静香> 「 どちら でも 」 は 、 答[こた]え=答える に なって いない=いる わ 。 | "Either" isn't an answer.
+葛城> じゃあ 、 きみ の 食[た]べたい=食べる ほう で 。 | Then whichever one you'd like.
+* sound clock-tick
+* wait 1.2
+katsuragi sweat
+葛城> … 両方[りょうほう] 、 ぼく が 作[つく]ります=作る 。 | ...I'll make both.
+* sound rimshot
+shizuka sad
+静香> ねえ 。 たまに は 、 「 嫌[いや] だ 」 って 言[い]って も いい の よ 。 | You know, you're allowed to say no once in a while.
+葛城> 嫌[いや] じゃ ない から 。 … 本当[ほんとう] に 。 | But I don't mind. ...Honestly.
+静香> … そういう ところ よ 。 | ...That's just what I mean.
+* wait 1
 [xn2stuffroom mid] Later, when the house is quiet. Katsuragi sinks into the massage chair. Shizuka shuts her laptop just a little too quickly.
 * clock 22:00
 katsuragi 130 tired

@@ -301,7 +301,9 @@
   "Manabe": "manabe",
   "Shizuka": "shizuka",
   "Kanna": "kanna",
-  "Marubashi": "marubashi"
+  "Marubashi": "marubashi",
+  "papers": "papers",
+  "apron": "apron"
  },
  "the-last-public-bath": {
   "roof": "xn2bathfront",
@@ -331,6 +333,10 @@
   "Nagi": "nagi",
   "Tomizawa": "tomizawa",
   "Madoka": "madoka",
-  "Kofi": "kofi"
+  "Kofi": "kofi",
+  "flowers": "xn2bunch",
+  "bunch": "xn2bunch",
+  "bunch of flowers": "xn2bunch",
+  "Yamane": "yamane"
  }
 }

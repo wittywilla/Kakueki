@@ -12,6 +12,7 @@ N2, step 12. **This page gives away the ending.** The rules are in [ANIME.md](..
 | **Nagi**, 20, her grandchild, works the desk | To take the bath over | They've applied for a job in the city, to please her | Being told no | Asks |
 | **Tomizawa**, retired carpenter | To come twice a day | His house has been silent since he was left alone in it | Saying he's lonely | Mends the roof |
 | **Madoka**, night taxi driver | A hot bath at four in the afternoon, before work | She's been offered a day job | Giving up the night | Brings passengers |
+| **Yamane**, runs the flower shop | To keep bringing flowers | Her brother is the boiler man | Giving him away | Tells Nagi |
 | **Kofi**, programmer, nine years in the town | To be a regular, not a guest | They have the wrong idea of what the tags mean | Being polite forever | Scrubs the floor |
 
 **Who number seven is:** the boiler man, Yamane's brother, who has come in by the back after closing for forty years, and whom nobody but Yuge has ever seen. He turned his own tag over because he can't lift the wood any more. He wasn't saying "close". He was saying "I'm the one who's had enough". In episode 7 the regulars learn to light the boiler.
@@ -28,7 +29,7 @@ N2, step 12. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Episodes:** 1 A Notice · 2 The Taxi in the Afternoon · 3 The Roof · 4 What Kofi Thought · 5 No Hot Water · 6 An Interview in the City · 7 The Seventh Tag · 8 Enough
 
-**Voices:** Yuge G, Nagi A, Tomizawa J, Madoka I, Kofi R (ready-made: kofi).
+**Voices:** Yuge G, Yamane D, Nagi A, Tomizawa J, Madoka I, Kofi R (ready-made: kofi).
 
 **Looks** (copy these lines into every episode):
 
@@ -36,5 +37,6 @@ N2, step 12. **This page gives away the ending.** The rules are in [ANIME.md](..
 @ person yuge hair=bun,white skin=3 looks=feminine age=older body=broad top=blouse,purple legs=pants,gray shoes=brown
 @ person nagi hair=pixie,black skin=3 looks=either top=tee,blue legs=pants,beige shoes=white
 @ person tomizawa hair=crop,gray skin=4 looks=masculine age=older beard=stubble top=shirt,brown legs=pants,navy shoes=brown
+@ person yamane hair=curly,gray skin=2 looks=feminine age=older body=broad glasses=round top=cardigan,pink legs=pants,green shoes=brown
 @ person madoka hair=ponytail,brown skin=2 looks=feminine top=jacket,navy,white legs=pants,black shoes=black
 ```

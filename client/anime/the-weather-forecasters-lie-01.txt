@@ -11,6 +11,8 @@
 @ cast 雨宮 amamiya A Amamiya
 @ cast 風見 kazami Z Kazami
 @ cast 日野 hino W Hino
+@ cast レオ leo Y Leo
+@ cast ゆず yuzu E Yuzu
 @ cast 岡崎 okazaki G Okazaki
 @ word 嘘[うそ] | a lie
 @ word 雨宮[あまみや]さん | Amamiya (with さん)
@@ -38,6 +40,11 @@
 @ word 判[はん] | a stamp, a seal
 @ word 局[きょく] | a (TV) station
 @ word 大工[だいく] | a carpenter
+@ word ほ | (stammering)
+@ word 八十本[はちじゅっぽん] | eighty (phone calls)
+@ word スポンサー | a sponsor
+@ word 切[き]れちゃった | hung up, got cut off
+@ word よかった | was good, I'm glad
 [xn2studiosun wide] A small TV studio. On the weather map there are two bright suns. Amamiya waits in front of it, and Kazami stands at the side.
 * noise none
 amamiya 110 plain
@@ -56,7 +63,7 @@ amamiya C plain
 * wait .6
 * titles
 % 三十年[さんじゅうねん] の 信用[しんよう] | Thirty Years of Trust
-[xn2studiorain wide cut=wipe] On the map, there are two big rain clouds now. Amamiya bows to the camera. Kazami has dropped their papers.
+[xn2studiorain wide cut=wipe] On the map, there are two big rain clouds now. Amamiya bows to the camera. Kazami can't believe their ears.
 amamiya 110 plain
 kazami 276 shock
 雨宮> 川[かわ] の 近[ちか]く は 、 特[とく] に 強[つよ]く=強い 降[ふ]る 恐[おそ]れ が あります=ある 。 川[かわ] に は 、 近[ちか]づかないで ください 。 | There's a danger of especially heavy rain near the river. Please stay away from it.
@@ -100,7 +107,7 @@ hino C plain
 日野> … その 話[はなし] 、 まだ だれ に も 言[い]わないで 。 会社[かいしゃ] の 信用[しんよう] に かかわる から 。 | ...Don't tell anybody that yet. The station's reputation depends on it.
 * sound heartbeat
 * wait 1
-[xn2studio wide] Much later, the studio is dark and quiet. Kazami has spread the numbers out in front of them, and is going through them for the third time.
+[xn2studio wide] Much later, the studio is dark and quiet. Kazami is going through a thick stack of papers for the third time.
 * clock 21:30
 * noise none
 kazami 120 puzzled hold=papers,both
@@ -119,6 +126,11 @@ kazami C tired
 leo 90 puzzled umb,down hold=umbrella,l
 yuzu 180 sweat umb,down hold=umbrella,l
 kazami 290 sad
+レオ> ねえ 、 これ 、 いつ 降[ふ]る の ？ | Hey, when's it supposed to start?
+ゆず> もう すぐ でしょ 。 雨宮[あまみや]さん が 言[い]った=言う ん だ もん 。 | Any minute now. Amamiya said so.
+レオ> でも 、 雲[くも] が 一[ひと]つ も ない よ 。 | But there isn't a single cloud.
+ゆず> 雲[くも] も 、 遅[おく]れて=遅れる 来[く]る ん じゃ ない ？ | Maybe the clouds are running late.
+* sound rimshot
 * wait 1
 leo offL by=walk
 * wait .6
@@ -155,6 +167,22 @@ okazaki tired
 風見> ありがとう ございます 。 必[かなら]ず 、 理由[りゆう] を 調[しら]べて=調べる きます 。 | Thank you. I'll find out why it happened. I promise.
 岡崎> 理由[りゆう] … ？ 天気[てんき] が 外[はず]れる の に 、 理由[りゆう] なんて ある の ？ | Why...? Since when does a wrong forecast need a reason?
 * wait .8
+[office mid] Back at the office. Hino is on the phone, bowing to somebody who can't see her. Kazami is holding a boxed lunch.
+* noise none
+* sound phone-ring
+kazami 92 sad hold=bento,both
+hino 248 sweat down,ear hold=phone,r
+日野> はい 、 申[もう]し訳[わけ] ございません 。 … はい 、 青[あお]い 空[そら] は 、 こちら から も 、 よく 見[み]えて=見える おります 。 | Yes, we're terribly sorry. ...Yes, we can see the blue sky very well from here, too.
+* wait .5
+hino tired down,down
+日野> 朝[あさ] から 、 苦情[くじょう] の 電話[でんわ] が 八十本[はちじゅっぽん] 。 … でも ね 、 一番[いちばん] 怒[おこ]る はず の 人[ひと] が 、 怒[おこ]って=怒る いない=いる の 。 | Eighty calls since this morning, all complaints. ...But the one person who ought to be the angriest isn't angry at all.
+風見> だれ です か 。 | Who's that?
+日野> 観覧席[かんらんせき] を 作[つく]った=作る 会社[かいしゃ] の 社長[しゃちょう] 。 うち の 、 一番[いちばん] 大[おお]きい スポンサー よ 。 | The head of the company that built the stand. He's our biggest sponsor.
+日野> さっき 、 「 中止[ちゅうし] で よかった=よい 」 って 。 それ だけ 言[い]って 、 切[き]れちゃった 。 | He called just now and said, "I'm glad it's off." That was all, and then he hung up.
+kazami puzzled
+風見> … よかった ？ | ...Glad?
+* sound heartbeat
+* wait .8
 % 夕方[ゆうがた] の 川[かわ] | The River at Dusk
 [xn2riverdusk wide cut=fade] Sunset. The lanterns are still up, and there's nobody about. Under the empty stand, somebody is looking up at the beams.
 * clock 17:30
@@ -169,10 +197,10 @@ kazami 70 puzzled from=left by=walk
 [xn2riverdusk mid] Amamiya turns round. They don't look surprised. They look like somebody who has slept well at last.
 kazami 92 puzzled
 amamiya 248 happy
-雨宮> この 音[おと] 、 聞[き]こえた=聞こえる か 。 父[ちち] が 大工[だいく] だった もの で ね 。 いい 木[き] は 、 もっと 高[たか]い 音[おと] が する 。 | Did you hear that sound? My father was a carpenter, you see. Good timber rings higher than that.
+雨宮> やあ 。 この 音[おと] 、 聞[き]こえた=聞こえる か 。 父[ちち] が 大工[だいく] だった もの で ね 。 いい 木[き] は 、 もっと 高[たか]い 音[おと] が する 。 | Ah, hello. Did you hear that sound? My father was a carpenter, you see. Good timber rings higher than that.
 風見> 木[き] の 話[はなし] を 聞[き]き=聞く に 来[き]た=来る ん じゃ ありません 。 | I didn't come here to talk about wood.
 雨宮> いや 、 木[き] の 話[はなし] な ん だ よ 。 | Ah, but it IS about wood.
-雨宮> やあ 。 … 見[み]て=見る ごらん 。 いい 眺[なが]め=眺める だ 。 今日[きょう] は 、 だれ も 座[すわ]って=座る いない=いる 。 | Ah, hello. ...Look at that. What a lovely sight. There's nobody sitting here today.
+雨宮> 見[み]て=見る ごらん 。 いい 眺[なが]め=眺める だ 。 今日[きょう] は 、 だれ も 座[すわ]って=座る いない=いる 。 | Just look at that. What a lovely sight. There's nobody sitting here today.
 風見> … だれ も いない=いる の が 、 いい ん です か 。 | ...You're glad that nobody's here?
 amamiya plain
 雨宮> 五百人[ごひゃくにん] 、 座[すわ]る はず だった 。 | There would have been five hundred of them.

@@ -41,6 +41,7 @@
 @ word いってきます | I'm off (and I'll be back)
 @ word おじゃまします | said when you enter somebody's home
 @ word ごめんください | hello? is anyone home?
+@ word す | (stammering)
 [xn2lakebed wide time=dawn] The bottom of a drained lake, at dawn. Old stone walls, a gatepost, and stone steps leading up to the hills. Not one house.
 * noise wind
 * wait 1.2
@@ -102,7 +103,7 @@ mio shock
 rikukun 248 smug cross
 mio 100 sweat
 リク> 玄関[げんかん] は 、 あっち 。 壁[かべ] から 入[はい]る なんて 、 失礼[しつれい] だ よ 。 | The front door's over there. It's rude to come in through the wall.
-永瀬> す=する 、 すみません 。 | S-sorry.
+永瀬> す 、 すみません 。 | S-sorry.
 * wait .6
 [xn2lakebed wide] Nagase has gone all the way round to the doorstep, and knocks on nothing at all.
 + xn2housea 140 196 104 back

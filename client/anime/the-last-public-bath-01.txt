@@ -7,8 +7,10 @@
 @ person yuge hair=bun,white skin=3 looks=feminine age=older body=broad top=blouse,purple legs=pants,gray shoes=brown
 @ person nagi hair=pixie,black skin=3 looks=either top=tee,blue legs=pants,beige shoes=white
 @ person tomizawa hair=crop,gray skin=4 looks=masculine age=older beard=stubble top=shirt,brown legs=pants,navy shoes=brown
+@ person yamane hair=curly,gray skin=2 looks=feminine age=older body=broad glasses=round top=cardigan,pink legs=pants,green shoes=brown
 @ person madoka hair=ponytail,brown skin=2 looks=feminine top=jacket,navy,white legs=pants,black shoes=black
 @ cast 弓削 yuge G Yuge
+@ cast 山根 yamane D Yamane
 @ cast ナギ nagi A Nagi
 @ cast 富沢 tomizawa J Tomizawa
 @ cast まどか madoka I Madoka
@@ -55,6 +57,11 @@
 @ word 掛[か]かって | hanging
 @ word 当[あ]たり前[まえ] | only natural, of course
 @ word 煙突[えんとつ] | a chimney
+@ word 売[う]れ残[のこ]り | something that didn't sell
+@ word だけど | but, about...
+@ word 山根[やまね]さん | Yamane (with さん)
+@ word あげなくちゃ | have to give
+@ word なくなれば | if it's gone
 [xn2bathfront wide] An old public bath at the end of the afternoon, with a tiled roof, a tall chimney and a blue curtain. Nagi comes out and hangs up the last of it.
 * noise birds
 nagi 76 plain
@@ -112,6 +119,25 @@ kofi happy
 * sound rimshot
 madoka offL by=walk
 kofi offR by=walk
+* wait .6
+[xn2bathlobby mid] Yamane, from the flower shop, comes in with a bunch of flowers, and sets about tidying up the lobby as if it were her own.
+yuge 92 happy
+yamane 248 happy from=right by=walk hold=xn2bunch,both
+山根> はい 、 今日[きょう] の 花[はな] 。 うち の 店[みせ] の 、 売[う]れ残[のこ]り よ 。 | Here are today's flowers. They're just what didn't sell at my shop.
+弓削> いつも 、 悪[わる]い わ ねえ 。 … 売[う]れ残[のこ]り に して は 、 ずいぶん 新[あたら]しい こと 。 | You always do this. ...They look awfully fresh for something that didn't sell.
+yamane sweat
+山根> そういう こと は 、 言[い]わない=言う の 。 | You're not supposed to say that.
+* sound rimshot
+* wait .5
+yamane plain
+山根> ねえ 、 弓削[ゆげ]さん 。 外[そと] の お知[し]らせ だけど 。 … あの 人[ひと] に は 、 もう 話[はな]した=話す の ？ | Listen, Yuge. About that notice. ...Have you told HIM yet?
+yuge plain
+弓削> 山根[やまね]さん 。 お湯[ゆ] が 、 冷[さ]める わ よ 。 | Yamane. Your bath's getting cold.
+* wait .6
+ナギ> … お湯[ゆ] は 、 冷[さ]めない=冷める けど 。 あの 人[ひと] って ？ | ...The water doesn't get cold here. And who's "him"? | off
+弓削> さあ 、 お花[はな]=花 、 お花[はな]=花 ！ お水[みず] を あげなくちゃ ！ | Well now, flowers, flowers! They need water!
+* sound pour
+* sound rimshot
 * wait .6
 % 壁[かべ] の 向[む]こう | Over the Wall
 [xn2baths wide] The baths. Steam rises in front of two paintings of Mount Fuji. A white wall runs down the middle, and stops short of the ceiling. There are only voices.
@@ -181,9 +207,17 @@ yuge 250 plain
 弓削> みんな 、 やさしい から ねえ 。 言[い]いにくい=言う ん でしょう 。 | They're all so kind. I expect it's hard for them to say it.
 ナギ> 言[い]いにくい=言う ん じゃ なくて 、 言[い]いたくない=言う ん だ と 思[おも]う よ 。 | I don't think it's hard for them. I think they don't want to.
 弓削> だから と いって 、 いつまで も 続[つづ]けられる=続ける わけ じゃ ない の 。 屋根[やね] も 、 煙突[えんとつ] も 、 私[わたし] も 、 もう 古[ふる]い ん だ から 。 | Even so, I can't keep it going forever. The roof's old, the chimney's old, and so am I.
+nagi happy
 ナギ> おばあちゃん は 、 屋根[やね] より は 丈夫[じょうぶ] だ よ 。 | You're in better shape than the roof, Grandma.
 弓削> まあ 。 比[くら]べる 相手[あいて] が 悪[わる]い わ 。 | Well, that's not saying much.
 * sound rimshot
+弓削> それ より 、 あんた の 会社[かいしゃ] の 面接[めんせつ] 、 いつ だった かしら 。 | Never mind that. When's that job interview of yours in the city?
+nagi sweat
+ナギ> … 来月[らいげつ] 。 別[べつ] に 、 急[いそ]いで=急ぐ いない=いる けど 。 | ...Next month. I'm not in any hurry, though.
+弓削> ここ が なくなれば 、 あんた も 、 安心[あんしん] して 町[まち] を 出[で]られる=出る わ ね 。 | With this place gone, you can leave town without having to worry.
+nagi sad
+ナギ> … そう 言[い]う と 思[おも]った=思う 。 | ...I knew you'd say that.
+* wait .8
 [xn2bathlobbynight mid] Yuge says it lightly, with her back half turned.
 nagi 92 puzzled
 yuge 248 plain

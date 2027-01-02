@@ -19,6 +19,8 @@ N2, step 9. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **How it isn't what we expect:** we wait for a scandal about money. It's about what a trusted person may do with trust.
 
+**Hint in episode 1:** the head of the company that built the stand rings to say he's glad it was called off. He knows about the bolts, too.
+
 **Running jokes:** Amamiya never carries an umbrella, and people look to see. Kazami's forecasts for the office ("a low-pressure area is approaching: it's the director").
 
 **Shape:** Season 1 (1 to 8). 2, the three letters. 4, Okazaki's bill. 5, the storm. 7, the stand is taken down. 8, on the air.
@@ -31,7 +33,7 @@ N2, step 9. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **Episodes:** 1 Zero Percent · 2 Received · 3 The Sponsor · 4 Three Hundred Lunches · 5 The Real Storm · 6 Who Signed? · 7 One Bolt at a Time · 8 On the Air
 
-**Voices:** Amamiya A, Kazami Z, Hino W, Okazaki G.
+**Voices:** Amamiya A, Kazami Z, Hino W, Leo Y (ready-made: leo), Yuzu E (ready-made: yuzu), Okazaki G.
 
 **Looks** (copy these lines into every episode):
 

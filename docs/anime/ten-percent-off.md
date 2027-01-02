@@ -17,6 +17,8 @@ N2, step 11. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **How it isn't what we expect:** it isn't about a henpecked husband. Everybody in the family is good at this. He says yes because he thinks he owes them, and what they want is for him to argue.
 
+**Hint in episode 1:** Marubashi says the next person will be tougher, before we go home and meet her.
+
 **Running jokes:** the clock in the meeting room. The living room gets one more thing in every episode. He always raises his own price. "Whose limit?"
 
 **Shape:** Season 1 (1 to 8). One deal a week at work and one at home, with the same technique used in both. 4, he says no for the first time, to the wrong person. 7, the contract. 8, the family meeting: what does everybody really want?
