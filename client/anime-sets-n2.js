@@ -1,11 +1,12 @@
 // Props for Section Chief Penda Works Late, in the same form as anime-sets.js. Their names start with n2. All original.
 import { K, W, G, M, p, o, b } from './manga-props.js';
-import { SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
+import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = '#2A2433', more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D8323C', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', NAVY = '#33477A', BLUE = '#3F8FC4';
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
+for (const n of ['n2shoebag']) SET_HOLDS[n] = 'level';
 
 // ---------- Forms, and more forms ----------
 const sheet = title => b(-30, -40, 60, 80, W, 1, 2.2) + say(0, -28, 8, title) + many(5, i => b(-24, -22 + i * 9, 48, 9, 'none', 0, 1) + L(`M-20 ${-17.5 + i * 9}h${[28, 22, 32, 18, 26][i]}`, 1.4, M)) + b(12, 26, 12, 11, 'none', 0, 1) + say(18, 34, 5, '印', M) + say(-10, 34, 4.5, '作成者 ペン田', M);

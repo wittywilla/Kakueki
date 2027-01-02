@@ -82,6 +82,8 @@ For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ea
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 
+Held things keep clear of the face, shoulders and body by themselves, whatever the pose and whichever way somebody faces. With the arms down, a book or a bag hangs at the side and a cup is held out level. To show a thing to somebody, raise the arm: `down,hold hold=photo,r`. To hug it to the chest, use `both`. A new drawing that isn't held the right way can say how in its own file: `SET_HOLDS.name = 'level'` for food and drinks, `'hang'` for anything with a handle, `'flat'` for anything like a book, and `'long'` for poles.
+
 ### Scenes (anime)
 
 After the view: `time=` day, dawn, evening or night · `weather=` none, rain, snow, petals or wind · `cut=` cut, fade, wipe or iris · `missed=1` shows the scene only if the first `?>` question was left wrong, and `got=1` only if it wasn't.
@@ -117,7 +119,7 @@ In an anime, much of the sound takes care of itself:
 - Every place has a quiet background of its own. `* noise` chooses another one, which lasts until the next `* noise` or until the story moves to a different kind of place. `* noise none` is for a silence that means something.
 - `* react`, and picking up, putting down, sitting, jumping or changing clothes, each have a small, soft sound. If you put a `* sound` right next to one of these, yours plays instead.
 
-So write `* sound` for what only your scene has: a door, a stamp, a cup, a train coming in. Everything gets quieter by itself while somebody speaks.
+So write `* sound` for what only your scene has: a door, a stamp, a cup, a train coming in. Everything gets quieter by itself while somebody speaks. How loud footsteps, backgrounds, reactions and handled things are is set once for every episode, in `LEVELS` in `client/anime-sound.js`.
 
 Use sounds by name: `* sound page-turn` once, or `* noise rain` in the background. The full list is in `client/story-names.js`. A name whose sound isn't in the app yet stays silent.
 

@@ -5,7 +5,8 @@ const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', BLUE = '#2C4E86', PINK = '#F5A3B8';
-export const SET_PROPS = {}, SET_GRIPS = {}, SET_DIMS = {}, SET_PLACES = {};
+// SET_HOLDS says how a thing is held, when its shape doesn't make that plain: 'level' has to stay upright (food, drinks), 'hang' hangs from a handle, 'flat' is like a book, 'long' is held across the body.
+export const SET_PROPS = {}, SET_GRIPS = {}, SET_DIMS = {}, SET_PLACES = {}, SET_HOLDS = {};
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
 
 // ---------- Paper things ----------
@@ -16,7 +17,7 @@ const spread = (left, right) => p('M0 50q-32-10-88-3v6q56-7 88 4q32-11 88-4v-6q-
 const sea = ring(-43, -4, 27, '#6D86A8', `<path d="M-60 2q5-5 9 0t9 0t9 0t8 0M-58 9q5-5 9 0t9 0t9 0t6 0M-52-4l4-12h12l4 12z" stroke-width="1.800"/>`), label = (x, s) => say(x, -36, 8.5, s, '#7A5A3C');
 add('pawold', spread(say(-43, -6, 11, 'えきの', '#7A5A3C') + say(-43, 10, 11, 'スタンプ', '#7A5A3C') + L('M-66 18h46', 1.2, '#7A5A3C'), label(42, '公園前') + paw(42, 6, 1.25, '#A58A70')), [90, 60]);
 add('pawpage', spread(say(-43, -6, 11, 'えきの', '#7A5A3C') + say(-43, 10, 11, 'スタンプ', '#7A5A3C') + L('M-66 18h46', 1.2, '#7A5A3C'), label(42, '公園前') + paw(25, 8, 1, '#A58A70', -6) + paw(59, 8, 1, INK, 5)), [90, 60]);
-add('lastpage', spread(label(-43, '港町') + sea, label(42, '終点') + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + say(42, 6, 9.5, '待っています', '#101014')), [90, 60]);
+add('lastpage', spread('', label(42, '終点') + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + say(42, 6, 9.5, '待っています', '#101014')), [90, 60]);
 // Open, in both hands: we see the covers, and the tops of the pages.
 add('openbook', p('M-34-24q18-5 34 1q16-6 34-1l-2 8h-64z', '#F6E7C8', 1.8) + p('M0-18q-18-6-37-2v40q19-4 37 2q18-6 37-2v-40q-19-4-37 2z', '#A4473F', 2.6) + L('M0-18v40', 2, '#7E332F') + o(18, 1, 9, 9, '#F6E7C8', 1.4) + paw(18, 1, .48, '#A4473F') + b(-28, -9, 18, 9, '#F6E7C8', 1, 1), [38, 27], [0, 20, 78, 0]);
 // Closed, in the hand: a worn red cover with a stamp on it.
