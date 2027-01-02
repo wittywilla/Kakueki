@@ -47,4 +47,5 @@ export const ANIME = [
   { id: 'a-right-1', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 1, title: '左[ひだり] だけ', en: 'Just the Left One', mins: 5, file: 'wheres-my-right-01.txt', star: ['shoe', 'kuro'], bg: 'xn5cshelf' },
   { id: 'a-right-2', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 2, title: '雨[あめ] が 入[はい]ります', en: 'Rain Gets In', mins: 5, file: 'wheres-my-right-02.txt', star: ['shoe', 'kuro'], bg: 'xn5cgutter' },
   { id: 'a-right-3', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 3, title: 'カラス の 家[いえ]', en: 'The Crow\'s Collection', mins: 5, file: 'wheres-my-right-03.txt', star: ['shoe', 'kuro'], bg: 'xn5crooftop' },
+  { id: 'a-right-4', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 4, title: '左[ひだり] だけ の 家[いえ]', en: 'Only Lefts', mins: 5, file: 'wheres-my-right-04.txt', star: ['shoe', 'asa'], bg: 'xn5clefts' },
 ];
