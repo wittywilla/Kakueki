@@ -217,7 +217,7 @@ mei cry
 [station wide time=night] Tadokoro holds the flashlight up high. The beam of light reaches across the dark platform.
 * clock 23:59
 + n3dark 170 100 200
-+ n3beam 176 92 100
++ n3beam 212 90 86
 attendant 140 happy down,hold wear=uniform hold=n3torchoff,r,80,48 face=1
 boss 66 sweat down,out face=1
 田所> もう すぐ 、 電気[でんき] が つく そう です ！ | {そう They say} the {電気 lights} {つく will come on} {もう+すぐ soon}!

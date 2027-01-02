@@ -190,7 +190,7 @@ Tell them about the shrimp allergy first.|えびを 食[た]べると、体[か�
 Put the food first: えびアレルギー, 卵アレルギー.|食[た]べ物[もの]の 名前[なまえ]を 先[さき]に 言[い]います。「えびアレルギー」「卵[たまご]アレルギー」です。
 Book dinner for a mixed group|食[た]べられない ものが 違[ちが]う 六人[ろくにん]で、食事[しょくじ]を 予約[よやく]する
 Asked hard questions before booking dinner|予約[よやく]の 前[まえ]に、大事[だいじ]な ことを 確[たし]かめた
-You're reservation dinner for six. One friend has a walnut allergy. Another eats no meat or fish.|六人[ろくにん]の 夕食[ゆうしょく]を 予約[よやく]します。一人[ひとり]は くるみの アレルギーが あります。もう 一人[ひとり]は 肉[にく]も 魚[さかな]も 食[た]べません。
+You're booking dinner for six. One friend has a walnut allergy. Another eats no meat or fish.|六人[ろくにん]の 夕食[ゆうしょく]を 予約[よやく]します。一人[ひとり]は くるみの アレルギーが あります。もう 一人[ひとり]は 肉[にく]も 魚[さかな]も 食[た]べません。
 In the end you found a restaurant that never has walnuts in the kitchen. Everyone ordered dessert.|結局[けっきょく]、厨房[ちゅうぼう]に くるみを 置[お]かない 店[みせ]が 見[み]つかりました。デザートまで 全員[ぜんいん]で 楽[たの]しみました。
 Tell them about both friends.|二人[ふたり]の 友達[ともだち]の ことを 伝[つた]えて ください。
 好き嫌い is a matter of taste. An allergy has to be called an allergy.|「好[す]き嫌[きら]い」は 味[あじ]の 好[この]みの 話[はなし]です。アレルギーは、はっきり「アレルギー」と 言[い]う 必要[ひつよう]が あります。

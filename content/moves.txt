@@ -3,3 +3,4 @@
 //   g:N3:〜っけ -> g:N4:〜っけ      a grammar point changes level
 //   v:テレックス:てれっくす -> -     retired on purpose
 // "npm run course -- check" lists what needs a line here and suggests it. Keep old lines: they still help people who restore a backup.
+p:TK:飲み行かない -> p:TK:ご飯行かない

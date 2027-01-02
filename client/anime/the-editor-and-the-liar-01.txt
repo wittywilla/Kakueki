@@ -1,0 +1,261 @@
+# a-n2-editor-1 | N2 | 「 私[わたし] 」 が いない | There's No "I"
+@ kind anime
+@ series the-editor-and-the-liar 1
+@ subtitles off
+@ about Everybody's crying over The Lighthouse Child, the true story of a childhood by the sea. Then its author tries the seawater and is amazed to find that it's salty. His editor begins to wonder whose childhood it was.
+@ stamp square double #2F5577 #B3352B | 灯台の子 | A TRUE STORY? | book 50 46 104; pencil 74 66 48 ink=2
+@ person ayase hair=lowbun,black skin=2 looks=feminine glasses=square top=shirt,teal legs=pants,charcoal shoes=black
+@ person mayama hair=thinning,gray skin=3 looks=masculine beard=moustache top=cardigan,beige,white legs=pants,brown shoes=brown
+@ person emoto hair=spiky,brown skin=3 looks=either top=blazer,orange,white legs=pants,navy shoes=white
+@ cast 綾瀬 ayase P Ayase
+@ cast 真山 mayama K Mayama
+@ cast 江本 emoto A Emoto
+@ cast 読者 priya Q The reader
+@ cast 浜 - D Hama
+@ word 嘘[うそ]つき | a liar
+@ word 綾瀬[あやせ]さん | Ayase (with さん)
+@ word 真山[まやま]さん | Mayama (with さん)
+@ word 江本[えもと]さん | Emoto (with さん)
+@ word 灯台[とうだい] | a lighthouse
+@ word 自伝[じでん] | a memoir, one's own life story
+@ word 帯[おび] | the paper band around a book
+@ word 塩辛[しおから]い | salty
+@ word 八十万部[はちじゅうまんぶ] | 800,000 copies
+@ word 触[さわ]らないで | don't touch
+@ word 子[こ]ども | a child
+@ word 表紙[ひょうし] | a book's cover
+@ word しょっぱい | salty (everyday word)
+@ word ころ | the time when
+@ word 団地[だんち] | an apartment block, a housing estate
+@ word 四階[よんかい] | the fourth floor
+@ word 飲[の]まないで | don't drink
+@ word はは | ha ha
+@ word 八十万人[はちじゅうまんにん] | 800,000 people
+@ word 作[つく]り話[ばなし] | a made-up story
+@ word におい | a smell
+@ word 痛[いた]み | pain, a hurt
+@ word 聞[き]かれません | am not asked
+@ word お書[か]き | writing (of somebody respected)
+@ word おっしゃいました | said (respectful)
+@ word 思[おも]い出[だ]せたら | if you can remember
+@ word いなくなった | disappeared, went away
+@ word 思[おも]い始[はじ]めました | began to think
+@ word 撮[と]られたくない | doesn't want to be photographed
+@ word うれしい | happy, glad
+@ word 言[い]わないで | don't say
+@ word だまされた | was deceived, was fooled
+@ word きません | doesn't come (出てきません: doesn't appear)
+@ word こない | doesn't come (出てこない: doesn't appear)
+@ word いない | (somebody) is not here
+@ word サイン会[かい] | a book signing
+[xn2editroom wide] A publisher's office full of books. Emoto, from sales, is holding one up over their head like a trophy. Ayase goes on working without looking up.
+emoto 90 laugh from=left by=run reach,down hold=xn2memoir,l
+ayase 236 plain hold=pen,r
+江本> 綾瀬[あやせ]さん ！ 出[で]ました=出る ！ 八十万部[はちじゅうまんぶ] です ！ | {綾瀬さん Ayase}! (The number is) {出ました out}! {八十万部 Eight hundred thousand copies}!
+* sound applause
+綾瀬> 机[つくえ] の 紙[かみ] に 触[さわ]らないで ください 。 順番[じゅんばん] が あります=ある 。 | {触らないで+ください Please don't touch} the {紙 papers} on the {机 desk}. There {あります is} an {順番 order} (to them).
+* wait .5
+[tabletop close] The book. On its blue cover there's a white lighthouse. The yellow band says: "A moving memoir! 800,000 copies!"
++ xn2memoir 170 106 170
+* mark cover
+江本> 『 灯台[とうだい] の 子[こ] 』 。 海[うみ] の そば で 育[そだ]った=育つ 子[こ]ども の 、 本当[ほんとう] の 話[はなし] ！ 私[わたし] 、 三回[さんかい] も 泣[な]きました=泣く ！ | "{灯台 The Lighthouse} {子 Child}." The {本当 true} {話 story} of a {子ども child} who {育った grew up} {そば by} the {海 sea}! {私 I} {泣きました cried} {三回+も three whole times}! | off
+綾瀬> どこ で です か 。 | {どこ Where}? | off
+江本> … 表紙[ひょうし] と 、 帯[おび] と 、 売[う]り上[あ]げ で 。 | ...At the {表紙 cover}, the {帯 band}, and the {売り上げ sales figures}. | off
+* sound rimshot
+* titles
+% しょっぱい 海[うみ] | The Salty Sea
+[library wide cut=wipe] A book signing in a library. Mayama has a pen in his hand, and next to him there's a mountain of books. A reader comes up to him with shining eyes.
+* noise none
++ xn2bookpile 60 168 70
+mayama 150 happy hold=pen,l
+priya 262 happy from=right by=walk
+読者> 何度[なんど] も 読[よ]みました=読む ！ 灯台[とうだい] の 冬[ふゆ] は 、 本当[ほんとう] に 寒[さむ]かった=寒い ん でしょう ね 。 | (I) have {読みました read} (it) {何度+も again and again}! {冬 Winter} at the {灯台 lighthouse} {でしょう must} have been {本当 really} {寒かった cold}.
+真山> ええ 。 とても 、 寒[さむ]かった=寒い そう です 。 | {ええ Yes}. (It) was {とても very} {寒かった cold}, {そう+です apparently}.
+priya puzzled
+読者> … 寒[さむ]かった=寒い 「 そう です 」 ？ | ..."{寒かった Was cold}, {そう+です apparently}"?
+* wait .5
+[library mid] Emoto shoots in from the side and plants themselves between the two of them.
+mayama 92 plain
+emoto 248 sweat from=right by=run
+江本> そう ！ そう です よ ね ！ 寒[さむ]かった=寒い です よ ね ！ はい 、 次[つぎ] の 方[かた] 、 どうぞ ！ | {そう Right}! {そう#2 That} {です is} right, isn't it! (It) {寒かった was cold}, wasn't it! {はい OK}, {次 next} {方 person}, {どうぞ please}!
+* sound rimshot
+真山> … 私[わたし] 、 何[なに] か 変[へん] な こと を 言[い]いました=言う か 。 | ...Did {私 I} {言いました say} {何+か something} {変 odd}?
+江本> いいえ 。 ただ 、 今日[きょう] は 、 もう 何[なに]も 言[い]わないで ください 。 | {いいえ No}. {ただ Just} {言わないで+ください please don't say} {何も anything} {もう more} {今日 today}.
+* wait .6
+[xn2lighthouse wide cut=wipe] The seaside, on a fine day. They've come to take the author's picture in front of a lighthouse. Mayama stands very stiffly in his cardigan.
+* noise waves
+mayama 90 sweat
+ayase 196 plain
+emoto 290 happy hold=camera,r
+江本> 真山[まやま]さん 、 もっと 懐[なつ]かしそう=懐かしい に ！ 子[こ]ども の ころ を 思[おも]い出[だ]して=思い出す ！ | {真山さん Mayama}, (look) {もっと more} {懐かしそう nostalgic}! {思い出して Think back to} (your) {子ども+ころ childhood}!
+真山> 子[こ]ども の ころ 、 です か 。 … 団地[だんち] の 四階[よんかい] でした が 。 | (My) {子ども+ころ childhood}? ...(That) {でした was} the {四階 fourth floor} of an {団地 apartment block}, {が though}.
+* sound camera-shutter
+江本> え ？ 風[かぜ] で 、 よく 聞[き]こえません=聞こえる ！ | {え What}? (I) {聞こえません can't hear} (you) {よく well} in the {風 wind}!
+* wait .6
+[xn2lighthouse mid] Mayama has gone down to the water by himself. He has just, very carefully, tasted it.
+* sound splash
+mayama 92 plain mouth,down
+ayase 248 puzzled
+* wait 1
+mayama shock down,down
+真山> … わあ 。 | ...{わあ Wow}.
+* wait .6
+mayama happy
+* mark salty
+?> 真山 | 綾瀬[あやせ]さん 。 海[うみ] って 、 本当[ほんとう] に 塩辛[しおから]い ん です ねえ 。 | {綾瀬さん Ayase}. The {海 sea} {本当 really} {です is} {塩辛い salty}, isn't it? | 綾瀬
+- right | … 毎朝[まいあさ] 、 泳[およ]いで=泳ぐ いらっしゃった=いらっしゃる の で は 、 ありません か 。 | ...Didn't (you) {泳いで+いらっしゃった swim} (in it) {毎朝 every morning}?
+- near | 今日[きょう] は 、 特[とく] に 塩辛[しおから]い です か 。 | {です Is} (it) {特 especially} {塩辛い salty} {今日 today}? | さあ 、 どう でしょう 。 ほか の 日[ひ] を 知[し]らない もの です から 。 | {さあ Hmm}, {どう+でしょう who knows}? (I) {知らない don't know} (it) on {ほか any other} {日 day}, you see.
+- wrong | ええ 。 体[からだ] に 悪[わる]い です から 、 飲[の]まないで ください ね 。 | {ええ Yes}. (It) {です is} {悪い bad} for the {体 body}, so {飲まないで+ください please don't drink} (it). | はい 。 ああ 、 でも 、 いい 経験[けいけん] でした 。 | {はい OK}. {ああ Oh}, {でも but} (it) {でした was} a {いい good} {経験 experience}.
+* wait .8
+[xn2lighthouse close] Mayama looks out over the water. He doesn't look guilty. He looks like a man on holiday.
+mayama C happy
+真山> あの 人[ひと] の 言[い]った=言う 通[とお]り だ 。 … 光[ひか]って=光る いる 。 | (It) {だ is} {通り just as} {あの that} {人 person} {言った said}. ...(It's) {光って+いる shining}.
+* wait .8
+[xn2lighthouse close] Ayase has stopped writing in the middle of a word.
+ayase C puzzled
+綾瀬> あの 人[ひと] … ？ | {あの That} {人 person}...? | think
+* sound heartbeat
+* wait .8
+% 三百[さんびゃく] ページ | Three Hundred Pages
+[xn2editroom wide cut=wipe] The office again. Emoto is jumping for joy. Ayase isn't.
+* noise none
+* sound door-close
+ayase 70 plain
+emoto 240 laugh up,up
+綾瀬> 江本[えもと]さん 。 真山[まやま]さん が 海[うみ] を 見[み]た=見る の は 、 今日[きょう] が 初[はじ]めて かもしれません 。 | {江本さん Emoto}. {今日 Today} {かもしれません may} have been the {初めて first time} that {真山さん Mayama} {見た saw} the {海 sea}.
+江本> はは 、 まさか ！ だって 、 灯台[とうだい] の 子[こ] です よ ？ | {はは Ha ha}, {まさか no way}! {だって After all}, (he) {です is} the {灯台 Lighthouse} {子 Child}, you know?
+綾瀬> 団地[だんち] の 四階[よんかい] の 子[こ] だ そう です 。 | The {団地 Apartment Block} {四階 Fourth Floor} {子 Child}, {そう+です apparently}.
+* sound record-scratch
+emoto shock
+江本> … それ 、 八十万人[はちじゅうまんにん] に 言[い]えます=言う か 。 | ...Can (we) {言えます say} {それ that} to {八十万人 800,000 people}?
+* wait .6
+[xn2editroom mid] Emoto has turned pale. They're counting on their fingers.
+ayase 92 plain
+emoto 248 sweat
+江本> 来週[らいしゅう] は テレビ です 。 映画[えいが] の 話[はなし] も 来[き]て=来る います=いる 。 もし これ が 、 作[つく]り話[ばなし] だったら … 。 | {来週 Next week} {です is} {テレビ TV}. {話 Talk} of a {映画 movie} has {来て+います come} (in), {も too}. {もし If} {これ this} {だったら is} a {作り話 made-up story}...
+綾瀬> 作[つく]り話[ばなし] だ と は 、 思[おも]いません=思う 。 | (I) {思いません don't think} (it) {だ is} a {作り話 made-up story}.
+江本> えっ 、 どうして です か 。 | {えっ What}? {どうして Why}?
+* mark there
+綾瀬> 灯台[とうだい] の 油[あぶら] の におい 。 冬[ふゆ] の 手[て] の 痛[いた]み 。 … あれ は 、 そこ に いた=いる 人[ひと] に しか 、 わかりません 。 | The {におい smell} of the {灯台 lighthouse} {油 oil}. The {痛み pain} in (your) {手 hands} in {冬 winter}. ...{しか Only} {人 somebody} who {いた was} {そこ there} could know {あれ that}.
+* wait .5
+ayase puzzled
+綾瀬> ただ 、 真山[まやま]さん が 、 そこ に いなかった=いる だけ です 。 | {ただ Only}, {真山さん Mayama} {いなかった wasn't} {そこ there}.
+* sound heartbeat
+* wait .8
+[xn2editroom wide time=night] Late at night. Ayase is alone among the towers of paper, going through the book line by line.
+* clock 23:10
+ayase 170 tired hold=xn2memoir,l
+* sound clock-tick
+綾瀬> 「 朝[あさ] 、 海[うみ] で 泳[およ]いだ=泳ぐ 」 … 。 「 父[ちち] は 、 灯[ひ] を 見[み]て=見る いた=いる 」 … 。 | "{泳いだ Swam} in the {海 sea} in the {朝 morning}"... "{父 Father} {見て+いた was watching} the {灯 light}"...
+* sound page-turn
+* wait .5
+綾瀬> おかしい 。 何[なに] か が 、 足[た]りない=足りる 。 | (That's) {おかしい odd}. {何+か Something} {足りない is missing}.
+* sound page-turn
+綾瀬> サイン会[かい] でも 、 「 寒[さむ]かった=寒い そう です 」 と 言[い]って いた=いる … 。 まるで 、 だれ か に 聞[き]いた=聞く か の よう に 。 | At the {サイン会 signing}, too, (he) {言って+いた said}, "{寒かった Was cold}, {そう+です apparently}"... {まるで As though} {聞いた heard} from {だれ+か somebody}.
+* wait .6
+綾瀬> だれ が 、 寒[さむ]かった=寒い の ？ だれ が 、 泳[およ]いだ=泳ぐ の ？ | {だれ Who} {寒かった was cold}? {だれ#2 Who} {泳いだ swam}?
+* sound page-turn
+* wait .5
+[tabletop close] A page of the book. Somebody has gone over it, looking for one particular word. In the corner, in red: "I?"
++ xn2nopage 170 106 166
+* mark page
+* wait 1.5
+綾瀬> … 三百[さんびゃく] ページ 、 全部[ぜんぶ] … 。 一度[いちど] も 、 ない 。 | ...{三百 Three hundred} {ページ pages}, {全部 all of them}... (It) {ない isn't there}. {一度+も Not once}. | off
+* sound thump
+* wait .8
+?? 本[ほん] の 中[なか] に 、 一度[いちど] も 出[で]て=出る こない=くる 言葉[ことば] は 何[なん] です か 。 | 「 私[わたし] 」 と いう 言葉[ことば] です 。 | 「 海[うみ] 」 と いう 言葉[ことば] です 。 | 「 父[ちち] 」 と いう 言葉[ことば] です 。
+= page | 「朝、海で泳いだ。」 Who swam? 父 tells you it's the storyteller's own father, but the storyteller never says who they are. English would have to. Japanese doesn't, and nobody had noticed. | Which word never appears in the book?
+^ 日本語[にほんご] で は 、 だれ の こと か を 言[い]わなくて も 、 文[ぶん] が できます 。 読[よ]む 人[ひと] は 「 書[か]いた 人[ひと] の こと だ 」 と 思[おも]い込[こ]んで いました 。
+% 嘘[うそ]つき は だれ ？ | Who's the Liar?
+[cafe wide cut=wipe] A quiet café, the next morning. Mayama sits with a fork and a slice of cake. Ayase sits down opposite him, a little harder than she meant to.
+* noise cafe
++ table 170 170 90
++ cake 110 158 34
+mayama 80 happy pose=sit hold=fork,r
+ayase 262 plain pose=sit
+* sound put-down
+綾瀬> 真山[まやま]さん 。 はっきり うかがいます=伺う 。 これ は 、 真山[まやま]さん の 人生[じんせい] で は 、 ありません ね 。 | {真山さん Mayama}. (I) will {うかがいます ask} (you) {はっきり plainly}. {これ This} {ありません isn't} {真山さん#2 your} {人生 life}, is it?
+真山> ええ 。 違[ちが]います=違う 。 | {ええ Right}. (It) {違います isn't}.
+* sound record-scratch
+* wait 1
+[cafe mid] He says it as if she'd asked him the time. Ayase had prepared for everything except that.
+mayama 92 plain
+ayase 248 shock
+綾瀬> ええ 、 って … ！ それ なら 、 どうして 、 今[いま] まで 黙[だま]って … ！ | "{ええ Right}"...! {それ+なら Then} {どうして why} did (you) {黙って keep quiet} {今+まで until now}...!
+真山> 聞[き]かれません でした から 。 | {から Because} (I) {聞かれません+でした wasn't asked}.
+* sound rimshot
+* wait .6
+ayase angry
+綾瀬> 八十万人[はちじゅうまんにん] が 、 だまされた=だます ん です よ ！ | {八十万人 Eight hundred thousand people} {だまされた were deceived}!
+mayama sad
+真山> … だまされた=だます 。 | ...{だまされた Deceived}.
+* wait .8
+[cafe mid] Mayama puts down his fork. He isn't angry. He picks his words one at a time.
+mayama 92 plain
+ayase 248 angry
+* mark subject
+?> 真山 | 綾瀬[あやせ]さん 。 これ は 私[わたし] の 話[はなし] だ と 、 一度[いちど] でも 、 申[もう]し上[あ]げた=申し上げる でしょう か 。 | {綾瀬さん Ayase}. Did (I) {一度+でも ever once} {申し上げた tell} (you) that {これ this} {だ was} {私 my} {話 story}? | 綾瀬
+- right | … いいえ 。 「 私[わたし] 」 と いう 言葉[ことば] さえ 、 一度[いちど] も 出[で]て=出る きません=くる 。 | ...{いいえ No}. {さえ Even} the {言葉 word} "{私 I}" {一度+も+出て+きません never once appears}.
+- near | 帯[おび] に 、 「 自伝[じでん] 」 と 書[か]いて=書く ある じゃ ありません か 。 | On the {帯 band}, (it) {書いて+ある says} "{自伝 memoir}," doesn't (it)? | その 帯[おび] を お書[か]き に なった=なる の は 、 綾瀬[あやせ]さん です 。 | {綾瀬さん You}, Ayase, {です are} the one who {お書き+なった wrote} {その that} {帯 band}.
+- wrong | はい 、 おっしゃいました 。 | {はい Yes}, (you) {おっしゃいました said so}. | いつ 、 でしょう か 。 … 思[おも]い出[だ]せたら 、 教[おし]えて=教える ください 。 | {いつ When} {でしょう was} (that)? ...If (you) {思い出せたら can remember}, {教えて+ください please say}.
+&= good | 書[か]いて=書く いない=いる こと | What Isn't Written | She went looking for his lie and found her own guess. 「私」という言葉さえ is the whole case, in one line.
+^ 真山[まやま]さん は 、 嘘[うそ] を ついて いません 。 「 私[わたし] 」 が ない 文[ぶん] を 読[よ]んで 、 綾瀬[あやせ]さん が 、 「 真山[まやま]さん の 話[はなし] だ 」 と 決[き]めて しまった の です 。
+[cafe mid] Ayase looks at him for a long time before she says anything.
+mayama 92 plain
+ayase 248 sad
+* sound paper
+綾瀬> … 嘘[うそ]つき は 、 私[わたし] でした か 。 | ...So the {嘘つき liar} {でした was} {私 me}.
+真山> いいえ 。 だれ も 、 聞[き]かなかった=聞く だけ です 。 私[わたし] も 、 言[い]う べき でした 。 | {いいえ No}. {だれ+も+聞かなかった Nobody asked}, {だけ that's all}. {私 I} {べき should} have {言う said} (so), {も#2 too}.
+&= oops | 帯[おび] の 二文字[にもじ] | Two Characters on the Band | She remembers him saying it. He never did. What she remembers is her own advertisement.
+^ 「 自伝[じでん] 」 と 書[か]いた の は 、 真山[まやま]さん で は なく 、 綾瀬[あやせ]さん でした 。 自分[じぶん] の 思[おも]い込[こ]み を 、 相手[あいて] の 言葉[ことば] だ と 覚[おぼ]えて いた の です 。
+[xn2editroom wide] Ayase has turned the office upside down. There's paper all over the floor, and Emoto doesn't dare to come in.
+ayase 130 tired hold=papers,both
+emoto 290 sweat
+綾瀬> ない 。 メール に も 、 手紙[てがみ] に も 。 … 一度[いちど] も 、 言[い]って いない=いる 。 | {ない Not here}. Not in the {メール emails}, not in the {手紙 letters}. ...(He) {一度+言って+いない never once said} (it).
+江本> … 綾瀬[あやせ]さん 、 紙[かみ] の 順番[じゅんばん] が … 。 | ...{綾瀬さん Ayase}, the {順番 order} of the {紙 papers}...
+* sound sad-sting
+&= always
+% 読者[どくしゃ] から の 手紙[てがみ] | A Letter from a Reader
+[xn2editroom wide cut=fade] That afternoon. Emoto comes in with a single white letter, holding it by the corner as if it might go off.
+* clock 16:20
+* noise none
+ayase 90 tired
+emoto 270 sweat from=right by=walk hold=letter,l
+江本> 綾瀬[あやせ]さん 。 読者[どくしゃ] から の 手紙[てがみ] な ん です けど … 。 読[よ]んだ=読む ほう が いい と 思[おも]います=思う 。 | {綾瀬さん Ayase}. A {手紙 letter} from a {読者 reader}... (I) {思います think} {読んだ reading} (it) would be {ほう+いい better}.
+綾瀬> 感想[かんそう] なら 、 あちら の 箱[はこ] に … 。 | {なら If} (it) is a {感想 comment}, the {箱 box} {あちら over there}...
+江本> 感想[かんそう] じゃ ありません 。 | (It) {じゃ+ありません isn't} a {感想 comment}.
+* sound paper
+* wait .6
+[tabletop close] The letter, in an old person's beautiful handwriting. "I read The Lighthouse Child. That is my story. Just one thing is wrong."
+* noise none
++ xn2readerletter 170 106 166
+* mark letter
+浜> 「 『 灯台[とうだい] の 子[こ] 』 を 、 読[よ]みました=読む 。 驚[おどろ]きました=驚く 。 あれ は 、 私[わたし] の 話[はなし] です 」 。 | "(I) {読みました read} {灯台 The Lighthouse} {子 Child}. (I) {驚きました was astonished}. {あれ That} {です is} {私 my} {話 story}." | off
+* sound heartbeat
+* wait .6
+浜> 「 怒[おこ]って=怒る いる わけ で は ありません 。 ただ 、 一[ひと]つ だけ 、 違[ちが]って=違う いる ところ が あります=ある 」 。 | "It {ありません isn't} that (I) am {怒って+いる angry}. {ただ Only}, there {あります is} {一つ+だけ just one} {ところ part} that {違って+いる#2 is wrong}." | off
+* wait .6
+浜> 「 父[ちち] が いなくなった 日[ひ] は 、 雨[あめ] で は ありません 。 雪[ゆき] でした 」 。 | "The {日 day} {父 Father} {いなくなった disappeared}, (it) {ありません wasn't} {雨 rain}. (It) {でした was} {雪 snow}." | off
+* wait 1.5
+[xn2editroom close] Ayase reads the last line again. And then once more.
+ayase C shock
+綾瀬> … 「 なぜ 、 知[し]って=知る いる の です か 。 だれ に も 、 話[はな]した=話す こと が ない のに 」 。 | ..."{なぜ How} do (you) {知って+いる know}? {のに When} (I) have {話した+ない never told} {だれ anybody}."
+* sound heartbeat
+* wait 1.5
+&= next | 読者[どくしゃ] から の 手紙[てがみ] | A Letter from a Reader
+[xn2editroom mid] Emoto has the book open and their nose almost touching it. There are tears in their eyes.
+emoto 170 sad hold=book,both
+* wait .6
+江本> … 綾瀬[あやせ]さん 。 これ 、 いい 話[はなし] です ねえ 。 | ...{綾瀬さん Ayase}. {これ This} {です is} a {いい good} {話 story}, isn't it?
+綾瀬> 今[いま] まで 、 読[よ]んで=読む いなかった=いる ん です か ！ | (You) {読んで+いなかった hadn't read} (it) {今+まで until now}?! | off
+? 綾瀬[あやせ]さん は 、 真山[まやま]さん の 、 どんな 言葉[ことば] で 、 おかしい と 思[おも]い始[はじ]めました か 。 | 海[うみ] が 塩辛[しおから]い こと に 、 驚[おどろ]いた=驚く 言葉[ことば] です 。 | 写真[しゃしん] を 撮[と]られたくない と いう 言葉[ことば] です 。 | 本[ほん] が 売[う]れて=売る 、 うれしい と いう 言葉[ことば] です 。
+= salty | The child in the book swam every morning. Somebody who did that wouldn't be surprised by the taste. | What did Mayama say that first made Ayase suspicious?
+^ 本[ほん] の 中[なか] の 子[こ]ども は 、 毎朝[まいあさ] 、 海[うみ] で 泳[およ]いで いました 。 その 人[ひと] が 、 海[うみ] の 味[あじ] に 驚[おどろ]く はず が ありません 。
+? 綾瀬[あやせ]さん は 、 なぜ 「 作[つく]り話[ばなし] で は ない 」 と 考[かんが]えました=考える か 。 | そこ に いた=いる 人[ひと] しか 知[し]らない こと が 、 書[か]いて=書く ある から です 。 | 真山[まやま]さん が 、 本当[ほんとう] の 話[はなし] だ と 言[い]った=言う から です 。 | たくさん の 人[ひと] が 読[よ]んで=読む 、 泣[な]いた=泣く から です 。
+= there | The smell of the oil, the hurt in your hands. It's true. It's just true about somebody else. | Why did Ayase think that the story wasn't made up?
+^ 灯台[とうだい] の 油[あぶら] の におい や 、 冬[ふゆ] の 手[て] の 痛[いた]み は 、 経験[けいけん] した 人[ひと] で なければ 書[か]けません 。 だから 、 本当[ほんとう] に いた だれ か の 話[はなし] だ と 考[かんが]えた の です 。
+? 手紙[てがみ] を 書[か]いた=書く 人[ひと] は 、 何[なに] を 知[し]りたい=知る の です か 。 | だれ に も 話[はな]した=話す こと の ない 話[はなし] を 、 なぜ 知[し]って=知る いる の か です 。 | 本[ほん] が 売[う]れた=売る お金[かね] を 、 いつ もらえる=もらう の か です 。 | 灯台[とうだい] が 、 今[いま] も 海[うみ] の そば に ある の か です 。
+= letter | She isn't angry, and she isn't asking for anything. She has one correction and one very good question. | What does the person who wrote the letter want to know?
+^ 手紙[てがみ] の 人[ひと] は 、 「 怒[おこ]って いる わけ で は ない 」 と 書[か]いて いました 。 でも 、 自分[じぶん] の 秘密[ひみつ] が 、 なぜ 本[ほん] に なって いる の か 、 わからない の です 。
+~ 〜さえ is "even". 〜通りだ is "just as". And when a Japanese sentence doesn't say who, it's fair to ask.
+^ 「 私[わたし] 」 「 あなた 」 が ない 文[ぶん] は 、 日本語[にほんご] で は ふつう です 。 わからない とき は 、 「 どなた の こと です か 」 と 聞[き]いて も 、 失礼[しつれい] で は ありません 。
