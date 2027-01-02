@@ -18,6 +18,7 @@
 @ word ポンコツ | Ponkotsu, the robot at the gate. It means "piece of junk"
 @ word 友[とも]だち | a friend
 @ word 四回目[よんかいめ] | the fourth time
+@ word 門[もん] | a gate
 @ word 三回[さんかい] | three times
 @ word 一時間[いちじかん] | one hour
 @ word ごめん | sorry, to a friend
@@ -67,7 +68,7 @@ mike proud
 + n5class 170 186 100
 haru 170 sweat feet=slippers g=176
 mike 262 proud g=172
-box> おはよう ございます 、 先生[せんせい] ！ | {おはよう Good morning}, {先生 teacher}!
+box> 先生[せんせい] 、 おはよう ございます ！ | {おはよう Good morning}, {先生 teacher}!
 haru shock
 ミケ> こちら は 、 ハル 先生[せんせい] です 。 | {こちら This is} your {先生 teacher}, {ハル Haru}.
 * camera in to=haru zoom=1.6 in=0
@@ -95,7 +96,7 @@ haru shock
 + n5hands 170 186 100
 haru 170 shock feet=slippers g=176
 mike 262 plain g=172
-box> わたし も ！ わたし も ！ | {わたし Me} {も neither}! {わたし#2 Me} {も#2 neither}!
+box> わたし も ！ わたし も ！ | {わたし Me} {も too}! {わたし#2 Me} {も#2 too}!
 * wait 1
 haru plain
 * camera in to=haru zoom=1.5 in=1
@@ -127,7 +128,7 @@ box> わあ ！ | {わあ Wow}!
 + n5boardnear 170 93 116 back
 kid 198 puzzled
 haru 72 happy
-?> りく | でも 、 駅[えき] で 、 分[わ]かりません=分かる 。 どう します=する か 。 | {でも But} {どう what} if I {分かりません get lost} {駅 at the station}? What do I do? | ハル
+?> りく | でも 、 駅[えき] で 、 電車[でんしゃ] が 分[わ]かりません=分かる 。 どう します=する か 。 | {でも But} what if I {分かりません don't know} which {電車 train} {駅 at the station}? {どう What} do I do? | ハル
 - right | 駅[えき] の 人[ひと] に 聞[き]いて=聞く ください 。 | Ask someone who works at the station.
 - near | 駅[えき] の 人[ひと] を 聞[き]いて=聞く ください 。 | Listen to someone who works at the station. | 駅[えき] の 人[ひと] 「 を 」 ？ 音楽[おんがく] です か 。 | Listen to them? {です Are} they {音楽 music}?
 - wrong | 全部[ぜんぶ] の 電車[でんしゃ] に 乗[の]って=乗る ください 。 | Get on all the trains. | 全部[ぜんぶ] ！ ？ … 分[わ]かりました=分かる ！ | {全部 All of them}?! ...{分かりました Okay}!
@@ -156,10 +157,10 @@ mike sweat
 [n5hall mid cut=fade] Haru and Ms. Mori talk in the corridor. Her hands are in front of her, and she looks at the floor.
 haru 92 sad
 mei 250 sad front,front wear=overcoat
-ハル> すみません でした=です 。 わたし は 、 先生[せんせい] じゃない=だ です 。 | {すみません I'm so sorry}. {でした I'm} {じゃない not} a {先生 teacher}.
+ハル> すみません でした=です 。 わたし は 、 先生[せんせい] じゃない=だ です 。 | {すみません+でした I'm so sorry}. {わたし I'm} {じゃない not} a {先生 teacher}.
 もり> いいえ … 。 わたし は 、 一時間[いちじかん] 、 学校[がっこう] の 前[まえ] に いました=いる 。 | {いいえ No}, {わたし I}... I was {前 outside} {学校 the school} for {一時間 an hour}.
 haru puzzled
-もり> 怖[こわ]かった=怖い です 。 三回[さんかい] 、 帰[かえ]りました=帰る 。 | I {怖かった was scared}. I {帰りました turned back} {三回 three times}.
+もり> 怖[こわ]かった=怖い です 。 三回[さんかい] 、 門[もん] から 帰[かえ]りました=帰る 。 | I {怖かった was scared}. I {帰りました turned back} {から from} the {門 gate} {三回 three times}.
 * camera in to=haru zoom=1.5 in=0
 haru shock
 * wait .5
@@ -175,6 +176,7 @@ mei happy
 * react mei nod
 [class wide] Ms. Mori stands at the blackboard. The children's hands are all up.
 + n5hands 170 186 100
++ n5board 170 73 105 back
 mei 170 happy wear=overcoat feet=slippers g=176
 もり> おはよう ございます 。 もり です ！ | {おはよう Good morning}. {です I'm} {もり Ms. Mori}!
 &= before

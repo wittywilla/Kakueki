@@ -33,7 +33,7 @@ page(2, '図書館前', 'book', neat(-44, -20, 'しずかに！', 10) + rough(-4
 
 const THIRD = rough(-44, -20, 'コロッケ', 13) + rough(-44, -4, 'ひとつ！', 13) + neat(-44, 22, 'はんぶんこ', 10.5);
 page(3, '市場', 'fish', THIRD, false);
-const FOURTH = rough(-44, -22, 'もういちど！', 10) + neat(-44, -4, 'もういいです', 9.5) + rough(-44, 20, 'もういちど！！', 9.5);
+const FOURTH = rough(-44, -22, 'もういちど！', 10) + neat(-44, -4, 'もういい！', 9.5) + rough(-44, 20, 'もういちど！！', 9.5);
 page('4old', '川', 'boat', FOURTH, false);
 page(4, '川', 'boat', FOURTH);
 // The fat from a stall's tray, still on the stamp when Haru used it.
@@ -147,7 +147,7 @@ add('n5eyesother', [-12, 12].map(x => o(x, 0, 8, 8, '#8FE3C0', 0) + o(x, 0, 2.4,
 // Episode 7: everybody's eyes in the dark, and the cat nobody knows, with a little bag round its neck.
 add('n5eyesmaimai', L('M-9 30q-2-14-4-24M9 30q2-14 4-24', 4, '#3A3658') + [-14, 14].map(x => o(x, 0, 8, 8, W, 0) + o(x + 1, 1, 3.4, 3.8, '#17152A', 0)).join(''), [24, 32]);
 add('n5eyesponko', o(-15, 0, 9, 9, '#FFF3C4', 0) + o(15, -2, 13, 13, '#FFF3C4', 0) + o(-14, 1, 4, 4, '#17152A', 0) + o(16, -1, 5, 5, '#17152A', 0) + flat(-13, 34, 26, 14, '#2D5F5A') + L('M-7 41h14', 2, '#9FF0C8'), [30, 50]);
-const catbody = p('M-18 30q-6-22 6-30h22q14 10 8 30z', '#4B4B5E', 2.6) + p('M17 24q16 2 14-14q-1-8-7-6', 'none', 7.5) + L('M17 24q16 2 14-14q-1-8-7-6', 4, '#4B4B5E') + p('M-18-6L-20-28l12 7q8-3 16 0l12-7l-2 22q-2 12-18 12t-18-12z', '#4B4B5E', 2.6) + o(-8, -8, 4, 4.5, '#8FE3C0', 1.6) + o(8, -8, 4, 4.5, '#8FE3C0', 1.6) + o(-8, -8, 1.2, 3.5, K, 0) + o(8, -8, 1.2, 3.5, K, 0) + p('M-2-2h4l-2 2z', '#F2A0A8', 1) + L('M-26-2l8-1M-26 3l8-2M26-2l-8-1M26 3l-8-2', 1.2) + L('M-14 7q14 7 28 0', 3, '#C4506A') + b(-6, 10, 13, 10, '#C4506A', 2, 1.8) + L('M-6 14h13', 1.4) + L('M-8 30v-6M8 30v-6', 1.8);
+const catbody = p('M-18 30q-6-22 6-30h22q14 10 8 30z', '#4B4B5E', 2.6) + p('M17 24q16 2 14-14q-1-8-7-6', 'none', 7.5) + L('M17 24q16 2 14-14q-1-8-7-6', 4, '#4B4B5E') + p('M-18-6L-20-28l12 7q8-3 16 0l12-7l-2 22q-2 12-18 12t-18-12z', '#4B4B5E', 2.6) + o(-8, -8, 4, 4.5, '#8FE3C0', 1.6) + o(8, -8, 4, 4.5, '#8FE3C0', 1.6) + o(-8, -8, 1.2, 3.5, K, 0) + o(8, -8, 1.2, 3.5, K, 0) + p('M-2-2h4l-2 2z', '#F2A0A8', 1) + L('M-26-2l8-1M-26 3l8-2M26-2l-8-1M26 3l-8-2', 1.2) + L('M-14 7q14 7 28 0', 3, '#C4506A') + b(-11, 11, 22, 16, '#D9363E', 3, 2.2) + L('M-11 17h22M-1 15v5', 1.8) + L('M-8 30v-6M8 30v-6', 1.8);
 add('n5othercat', catbody, [32, 32]);
 const SEVENTH = rough(-44, -22, 'こわくない！', 10) + neat(-44, -2, 'うそ！', 13) + rough(-44, 20, 'こわい…', 12);
 page('7old', 'トンネル', 'tunnel', SEVENTH, false); page(7, 'トンネル', 'tunnel', SEVENTH);
@@ -174,12 +174,12 @@ const bear = (y, s, size = 14, c = '#5B3E2C') => say(8, y, size, s, c);
 add('n5notemei', noted(bear(-24, 'メイさん', 17) + bear(4, 'すっぱい りんご', 15) + bear(30, '二つ', 17)), [98, 58]);
 add('n5noteharu', noted(bear(-24, 'ハルさん', 17) + bear(4, 'あまい りんご', 15) + bear(30, '一つ', 17)), [98, 58]);
 add('n5notestamp', noted(bear(-24, 'スタンプの はこ', 15) + bear(4, '大きい 木の 下', 15) + bear(32, '（わすれない！）', 13, '#C4506A')), [98, 58]);
-add('n5notekenzo', noted(bear(-34, 'きのう', 11, '#8C7A6C') + bear(-12, 'けんぞうさん', 17) + bear(12, 'りんご 三つ', 15) + bear(36, 'ねこが きました', 14)), [98, 58]);
+add('n5notekenzo', noted(bear(-34, '水曜日', 11, '#8C7A6C') + bear(-12, 'けんぞうさん', 17) + bear(12, 'りんご 三つ', 15) + bear(36, 'ねこが きました', 14)), [98, 58]);
 // Episode 9: a railroad made of sand, shells, and the sea in a phone.
 const NINTH = neat(-44, -18, '海！！', 16) + rough(-44, 14, 'しょっぱい！', 11);
 page('9old', '海', 'shell', NINTH, false); page(9, '海', 'shell', NINTH);
 last(9, haru(-43, -8, 'けんぞうさんは、', 9) + haru(-43, 10, 'どこですか。', 11)); last('9b', haru(-43, -30, 'けんぞうさんは、', 8) + haru(-43, -18, 'どこですか。', 8.5) + fresh(-43, 8, '終点', 16) + fresh(-43, 29, 'です。', 13));
-const shell = (x, y, k = 1, turn = 0, c = '#F7C6B8') => at(x, y, k, p('M0 15q-22-6-20-24q8-9 20-9t20 9q2 18-20 24z', c, 2.6) + L('M0 14V-16M0 14l-10-27M0 14l10-27', 1.8, '#D98A7C') + p('M-5 13h10l2 6h-14z', c, 2.2), turn);
+const shell = (x, y, k = 1, turn = 0, c = '#F7C6B8') => at(x, y, k, p('M15-19q-13 1-22 9q-13 6-12 17q3 12 17 10q12-2 14-14q4-9 3-22z', c, 2.6) + p('M-15 5q5-9 13-4q5 6-2 12q-9 3-11-8z', '#FFE9E1', 2) + L('M-7-10q11 1 19 13M1-15q7 2 13 9M8-18q3 1 6 4', 1.8, '#D98A7C'), turn);
 add('n5shell', shell(0, 0), [22, 21], [0, 14, 44, 0]);
 const sandy = '#E3BE7C', wet = '#C99C58', hut = (x, y, k) => at(x, y, k, p('M-15 0v-16h30v16z', sandy, 2.4) + p('M-20-15l20-14l20 14z', wet, 2.4) + p('M-4 0v-8h8v8z', wet, 1.6));
 add('n5sandline', L('M-132 12H84', 9, wet) + L('M-132 8H84M-132 16H84', 1.8, '#8F6A38') + many(18, i => L(`M${-126 + i * 12} 5v14`, 1.8, '#8F6A38')) + hut(-112, 2, 1) + hut(-46, 2, 1) + hut(20, 2, 1) + hut(74, 2, 1.25) + at(-14, 8, 1, p('M-22 0v-13q0-3 3-3h38q3 0 3 3v13z', sandy, 2.4) + b(-16, -12, 8, 6, wet, 1, 1.4) + b(-4, -12, 8, 6, wet, 1, 1.4) + b(8, -12, 8, 6, wet, 1, 1.4)), [138, 34]);
@@ -188,7 +188,7 @@ add('n5shelltable', p('M-60 0h120l8 12h-136z', '#DDAA70', 2.6) + shell(0, -18, 1
 add('n5sandmap', p('M-140-40q40-14 130-8t150 0v96h-280z', '#F3DDA8', 0) + L('M-128 34q60-40 120-14t104-30', 7, wet) + L('M-128 34q60-40 120-14t104-30', 2, '#8F6A38') + [[-128, 34], [-96, 17], [-62, 9], [-28, 15], [4, 24], [36, 19], [66, 5], [94, -9]].map(([x, y]) => o(x, y, 7, 7, '#FFF6E2', 2.4)).join('') + shell(96, -28, .7), [142, 50]);
 SET_PLACES.n5sandtop = () => flat(-60, -260, 460, 480, '#F3DDA8') + many(24, i => o(-30 + (i * 67) % 400, 6 + (i * 43) % 190, 1.2, 1.2, '#CBA868', 0)) + p('M-60-10q60 24 130 8t130 6t200-10V-260H-60z', '#8FCBDD', 2) + L('M-60 6q60 24 130 8t130 6t200-10', 3, W);
 // Episode 10: a long iron bridge over a valley, the small station on its far side, and an express that doesn't stop.
-const TENTH = neat(-44, -20, '下、見て！', 12) + rough(-44, 2, '見ません！！', 11) + neat(-44, 24, '目、あけて！', 11);
+const TENTH = neat(-44, -20, '下、見て！', 12) + rough(-44, 2, '見ない！！', 11) + neat(-44, 24, '目、あけて！', 11);
 page('10old', '橋', 'bridge', TENTH, false); page(10, '橋', 'bridge', TENTH);
 last(10, fresh(-43, -4, 'あと', 15) + fresh(-43, 18, '二つです。', 14)); last('10b', fresh(-43, -30, 'あと', 10) + fresh(-43, -16, '二つです。', 10) + haru(-43, 8, '待っていて', 11.5) + haru(-43, 26, 'ください。', 11.5));
 const iron = '#B5604C', truss = (x, y, n, w, h, lw) => L(`M${x} ${y}h${n * w}M${x + w / 2} ${y - h}h${(n - 1) * w}` + many(n, i => `M${x + i * w} ${y}l${w / 2} ${-h}l${w / 2} ${h}`), lw + 2.6) + L(`M${x} ${y}h${n * w}M${x + w / 2} ${y - h}h${(n - 1) * w}` + many(n, i => `M${x + i * w} ${y}l${w / 2} ${-h}l${w / 2} ${h}`), lw, iron);
@@ -227,3 +227,10 @@ add('n5house', cottage(false), [110, 124]); add('n5houseopen', p('M-34 0h44l34 2
 SET_PLACES.n5startrain = wide => SET_PLACES.n5tunneltrain(wide).replaceAll('#23203A', '#2B3166').replace(line('76 74l26-30'), many(14, i => o(68 + (i * 31) % 206, 42 + (i * 17) % 36, 1.3, 1.3, '#FFF6D8', 0)));
 // The last page, close: the empty ring, and the words in it.
 add('n5waiting', p('M-120-62h240v124h-240z', '#F6E7C8', 2.8) + say(0, -42, 13, '終点', BROWN) + `<circle cy="8" r="44" fill="none" stroke="#C9AE82" stroke-width="2.4" stroke-dasharray="6 6"/>` + fresh(0, 14, '待っています', 13), [122, 64]);
+// After the tutor review: the other bank of the river, snow in the air, a second train, and a cat on its way out.
+SET_PLACES.n5riverfar = wide => `<g transform="translate(340 0) scale(-1 1)">${SET_PLACES.n5river(wide)}</g>`;
+add('n5snowlump', p('M-24 4q-4-14 10-15q6-10 18-5q14-4 17 8q9 8-3 14q-10 8-20 4q-16 4-22-6z', '#FFFFFF', 2.4) + [[-32, 10], [30, 14], [-20, -18], [26, -16]].map(([x, y]) => o(x, y, 3, 3, '#FFFFFF', 1.6)).join(''), [38, 24]);
+add('n5seatrain', b(-34, -15, 68, 20, '#F4F2EC', 4, 2.4) + flat(-32, -1, 64, 4, '#2F7FB8') + b(-28, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(-12, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(4, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(20, -11, 8, 13, '#CDEBF7', 1, 1.6), [36, 18]);
+add('n5windowtail', b(-50, -41, 50, 80, '#F2A877', 0, 2.4) + b(0, -41, 50, 80, '#F2A877', 0, 2.4) + b(-50, -41, 16, 80, '#FFF6E2', 0, 2.4) + p('M8 39q-2-22 12-26q14-2 10-14', 'none', 9) + L('M8 39q-2-22 12-26q14-2 10-14', 5, '#4B4B5E') + L('M-58 40H58', 4), [60, 46]);
+// Haru's brown coat with the collar showing, for when somebody else has the scarf. It lies over the coat and scarf, with its zero at the feet.
+add('n5collar', p('M-17-101q17 7 34 0l2 10v25q-18 6-37 0v-24z', '#C98A5A', 0) + p('M-15-101q15 8 30 0l4 10l-13 11l-6-9l-6 9l-13-11z', '#B5733F', 2.4) + L('M0-88v24', 1.9) + o(4, -76, 1.4, 1.4, '#FFF6EC', 1.2) + o(4, -68, 1.4, 1.4, '#FFF6EC', 1.2), [30, 110]);

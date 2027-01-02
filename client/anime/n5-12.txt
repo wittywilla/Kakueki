@@ -31,8 +31,10 @@ haru sad
 * wait 1.2
 * titles
 % 海[うみ] は 、 どちら です か | Which Way to the Sea?
-[n5snow wide cut=wipe] Yuki-no-hara, a ten-minute stop. Haru stands in the snow. Mio comes running, very small and very worried.
+[n5snow wide cut=wipe] Yuki-no-hara, a ten-minute stop. Haru stands in the snow by the yellow train. Far off there's a blue one. Mio comes running, very small and very worried.
 * noise wind
++ n5localfar 20 128 290 back
++ n5seatrain 300 120 120 back
 haru 90 plain wear=scarf
 hina 250 shock wear=parka from=right by=run in=1
 みお> すみません ！ | {すみません Excuse me}!
@@ -40,6 +42,8 @@ hina 250 shock wear=parka from=right by=run in=1
 haru shock
 ハル> … わたし … ？ | ...{わたし Me}...?
 [n5snow mid] Mio looks up at Haru with wet eyes.
++ n5localfar 10 142 330 back
++ n5seatrain 296 136 150 back
 haru 100 shock wear=scarf
 hina 244 cry wear=parka
 みお> 海[うみ] の 駅[えき] に 、 行[い]きたい=行く です 。 お母[かあ]さん が 、 待[ま]っています=待つ 。 | I {行きたい want to go} to {海 the sea} {駅 station}. My mom's {待っています waiting}.
@@ -49,15 +53,17 @@ haru sad
 * wait 1.2
 haru plain
 * wait .6
-haru proud
+haru happy
 * mark ask
 ハル> … 大丈夫[だいじょうぶ] です 。 わたし に 、 聞[き]いて=聞く ください 。 | ...{大丈夫 It's okay}. You can {聞いて ask} {わたし me}.
 hina plain
 ?> みお | この 電車[でんしゃ] は 、 海[うみ] に 行[い]きますか=行く 。 | Does {この this} {電車 train} go to {海 the sea}? | ハル
 - right | いいえ 、 行[い]きません=行く 。 あの 電車[でんしゃ] です 。 | No, it doesn't. It's that train.
 - near | いいえ 、 行[い]きません=行く 。 あれ の 電車[でんしゃ] です 。 | No, it doesn't. It's that one's train. | あれ の … ？ 「 あの 電車[でんしゃ] 」 、 です か 。 | "{あれ That one's}"...? Do you mean "{あの that} {電車 train}"?
-- wrong | はい 、 行[い]きます=行く 。 | Yes, it does. | … 本当[ほんとう] です か 。 あの … 次[つぎ] は 、 「 終点[しゅうてん] 」 と あります=ある 。 | ...{本当 Really}? {あの Um}... It {あります says} {次 the next} stop {です is} {終点 the last one}.
+- wrong | はい 、 行[い]きます=行く 。 | Yes, it does. | … 本当[ほんとう] です か 。 でも 、 次[つぎ] は 、 「 終点[しゅうてん] 」 です よ 。 | ...{本当 Really}? {でも But} {次 the next} stop {です is} {終点 the last one}.
 [n5snow wide cut=fade] Mio waves from far off, smiling. Haru waves back.
++ n5localfar 20 128 290 back
++ n5seatrain 300 120 120 back
 * noise wind
 haru 92 happy wear=scarf down,wave
 hina 262 happy wear=parka wave,down
@@ -88,9 +94,9 @@ haru 90 shock wear=scarf from=left by=walk in=1.6
 * wait 1.8
 ハル> わあ … 。 | {わあ Wow}...
 * wait 1
-[n5starstop mid] The conductor comes up to Haru and touches the brim of the cap.
+[n5starstop mid] The conductor comes up to Haru and lifts a hand to the cap.
 haru 100 happy wear=scarf
-boss 240 happy hold,down wear=uniform hat=rail
+boss 240 happy head,down wear=uniform hat=rail
 車掌> お客[きゃく] さん 。 ここ が 、 終点[しゅうてん] です 。 | {ここ This} {です is} {終点 the end of the line}.
 boss puzzled down,down
 ?> 車掌 | 今日[きょう] は 、 誰[だれ] と 来[き]ました=来る か 。 | {誰 Who} did you {来ました come} with {今日 today}? | ハル
@@ -117,22 +123,27 @@ mike happy
 ミケ> はい 。 一人[ひとり] で 。 | {はい Yes}. {一人 By yourself}.
 * wait 1
 &= good | 一人[ひとり] で 来[き]ました=来る | I Came by Myself | あの goes with a noun: あの電車. あれ stands alone. And 一人で is "by myself", which Haru can say now.
-^ 「 あの 」 の 後[あと] に は 、 いつも 名前[なまえ] が あります=ある 。 「 あの 電車[でんしゃ] 」 。 「 あれ 」 の 後[あと] は 、 「 です 」 です 。
-[n5starstop wide cut=fade] The conductor bows to Haru, and Haru bows back.
+^ 「 あの 」 の 後[あと] に は 、 いつも 物[もの] の 名前[なまえ] が あります=ある 。 「 あの 電車[でんしゃ] 」 。 「 あれ 」 の 後[あと] に は 、 ありません=ある 。
+[n5starstop wide cut=fade] The conductor bows to Haru, and Haru bows back. Then they both stand up straight.
 * noise crickets
 boss 254 happy wear=uniform hat=rail pose=bow
 haru 76 happy wear=scarf pose=bow
-車掌> … 最初[さいしょ] の 日[ひ] も 、 見[み]ました=見る 。 公園前[こうえんまえ] で 、 三回[さんかい] 、 帰[かえ]りました=帰る ね 。 | ...I {見ました saw} you on the {最初 first} {日 day}, {も too}. At {公園前 Kōen-mae}. You {帰りました turned back} {三回 three times}.
+* wait 1
+boss pose=none
+haru pose=none
+車掌> … 公園前[こうえんまえ] で も 、 見[み]ました=見る 。 三回[さんかい] 、 帰[かえ]りました=帰る ね 。 | ...I {見ました saw} you at {公園前 Kōen-mae}, {も too}. You {帰りました turned back} {三回 three times}.
 haru shock
 車掌> 今日[きょう] は 、 終点[しゅうてん] です 。 | And {今日 today}, {終点 the last stop}.
 haru laugh
 * wait .8
 &= oops | 猫[ねこ] は 、 どこ です か | Where's the Cat? | この is for what's here, and あの is for what's over there. And one person is 一人. Cats only count if they came.
 ^ 「 この 電車[でんしゃ] 」 は 、 ここ の 電車[でんしゃ] です 。 「 あの 電車[でんしゃ] 」 は 、 向[む]こう の 電車[でんしゃ] です 。
-[n5snow wide missed=1 cut=fade] The conductor points the other way, and Haru bows to Mio.
+[n5snow wide missed=1 cut=fade] The conductor points at the blue train, and Haru bows to Mio.
 * noise wind
-boss 276 plain point,down wear=uniform hat=rail
-hina 176 happy wear=parka
++ n5localfar 20 128 290 back
++ n5seatrain 300 120 120 back
+boss 176 plain down,point wear=uniform hat=rail
+hina 250 happy wear=parka
 haru 70 sweat wear=scarf pose=bow
 車掌> 海[うみ] は 、 あの 電車[でんしゃ] です 。 | For {海 the sea}, {です it's} {あの that} {電車 train}.
 ハル> すみません ！ | {すみません I'm so sorry}!
@@ -141,7 +152,7 @@ haru 70 sweat wear=scarf pose=bow
 * noise crickets
 boss 210 puzzled wear=uniform hat=rail
 haru 90 shock wear=scarf
-+ n5othercat 300 176 90
++ n5othercat 300 160 80
 * sound cat-meow
 * wait .8
 車掌> … ああ 。 いました=いる ね 。 | ...{ああ Ah}. So there is.
@@ -165,14 +176,14 @@ box> ニャー 。 | {ニャー Meow}.
 [n5stars wide] Haru stands in front of the door of the small house, and lifts one hand.
 * noise crickets
 + n5house 250 158 92 back
-haru 184 plain wear=scarf down,up g=188
+haru 222 plain wear=scarf down,up back=1 k=.8 g=172
 * wait 1.4
 * sound knock
 * noise none
 * wait 1.6
 けんぞう> はい 。 | {はい Yes}? | off
 * wait .8
-haru shock down,down
+haru shock down,down back=0
 けんぞう> … どなた です か 。 | ...{どなた Who} {です is it}? | off
 * wait 1
 ハル> わ … わたし は … 。 | I... {わたし I'm}...
@@ -183,6 +194,7 @@ jii 238 plain g=164 k=.8
 haru 110 shock wear=scarf g=188
 * wait 2
 [n5stars mid] Kenzō looks at the long scarf round Haru's neck.
++ n5houseopen 262 168 150 back
 haru 96 shock wear=scarf
 jii 244 puzzled
 * wait 1.4
@@ -216,7 +228,7 @@ haru shock
 ? みお は 、 どこ に 行[い]きたかった=行く です か 。 | 海[うみ] の 駅[えき] です 。 | 雪[ゆき] の 駅[えき] です 。 | 終点[しゅうてん] です 。
 = ask | Mio's mother was waiting at the sea station, so Mio asked Haru the way. | Where did Mio want to go?
 ^ みお の お母[かあ]さん は 、 海[うみ] の 駅[えき] で 待[ま]っていました=待つ 。
-? ハル は 、 どうして 、 「 わたし に ！ 」 と 言[い]いました=言う か 。 | 初[はじ]めて 、 誰[だれ] か が ハル に 聞[き]いた=聞く から 。 | みお が 、 電車[でんしゃ] を 止[と]めた=止める から 。 | ミケ が 、 来[き]た=来る から 。
+? ハル は 、 どうして 、 「 わたし に ！ 」 と 言[い]いました=言う か 。 | 初[はじ]めて 、 誰[だれ] か が ハル に 聞[き]きました=聞く から 。 | みお が 、 電車[でんしゃ] を 止[と]めました=止める から 。 | ミケ が 、 来[き]ました=来る から 。
 = helped | Haru always asked Mike everything. This time somebody asked Haru. | Why did Haru say "Me!"?
 ^ いつも は 、 ハル が ミケ に 聞[き]きます=聞く 。 今日[きょう] は 、 みお が ハル に 聞[き]きました=聞く 。
 ? けんぞう は 、 何[なに] を 見[み]ました=見る か 。 | おばあちゃん の マフラー です 。 | ミケ の かばん です 。 | 赤[あか]い りんご です 。

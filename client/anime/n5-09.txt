@@ -21,6 +21,22 @@
 @ word ニャー | meow
 @ word しょっぱい | salty
 @ word 昨日[きのう] | yesterday
+[room wide] Grandma and Haru sit at the low table. On it there's a red apple.
++ lowtable 170 198 84
++ apple 170 158 60
+gran 92 happy pose=seiza
+haru 248 plain pose=seiza
+ハル> この りんご は 、 けんぞう さん から です 。 | {この This} {りんご apple's} {から from} {けんぞう Kenzō}.
+gran shock
+* wait 2
+gran plain
+おばあちゃん> … 甘[あま]い です か 。 | ...{です Is it} {甘い sweet}?
+haru happy
+ハル> はい 。 とても 。 | {はい Yes}. {とても Very}.
+* wait 1
+gran happy
+おばあちゃん> … そう です か 。 | ...{そう I see}.
+* wait .8
 [beach wide] The beach, with nobody else about. Haru and Mike look out at the sea.
 * noise waves
 haru 116 happy from=left by=walk in=1.3
@@ -40,7 +56,7 @@ haru happy down,hold hold=phone,r
 gran 170 sleepy ear,down hold=phone,l
 * wait 2
 gran plain
-おばあちゃん> … 変[か]わりません=変わる ね 。 | ...It {変わりません hasn't changed}.
+おばあちゃん> … 同[おな]じ 音[おと] です ね 。 | ...{です It's} the {同じ same} {音 sound}.
 * titles
 % ここ まで | As Far As Here
 [beach mid] Haru, holding the phone, tilts their head. Mike looks up.
@@ -80,9 +96,10 @@ haru laugh
 ハル> 先生[せんせい] じゃない=だ です よ 、 りく さん ！ | {です I'm} {じゃない not} a {先生 teacher}, {りく Riku}!
 kid laugh
 りく> わたし の 電車[でんしゃ] です 。 乗[の]って=乗る ください ！ | {です It's} {わたし my} {電車 train}. All {乗って aboard}!
-[beach mid] Riku holds up a hand like a conductor. Haru plays along.
-kid 250 proud down,wave
-haru 100 happy
+[beach wide] Riku stands by the sand railroad and holds up a hand like a conductor. Haru plays along.
++ n5sandline 204 194 76
+kid 300 proud wave,down
+haru 84 happy
 * sound pop
 ?> りく | お客[きゃく] さん 、 どこ まで 行[い]きますか=行く 。 | {どこ Where} {まで to}, {お客 dear passenger}? | ハル
 - right | 終点[しゅうてん] まで 、 行[い]きます=行く 。 | I'm going to the last stop.
@@ -94,7 +111,7 @@ haru 100 happy
 * wait 1
 りく> ここ が 、 海[うみ] です 。 ここ まで です 。 | {ここ This} {です is} {海 the sea}. It only goes {まで this far}. | off
 ハル> … 次[つぎ] の 駅[えき] は ？ | ...What about {次 the next} {駅 station}? | off
-りく> まだ 、 ありません=ある 。 … 作[つく]りますか=作る 。 | There {ありません isn't one} {まだ yet}. ...Shall we make it? | off
+りく> まだ 、 ありません=ある 。 … 作[つく]りましょう=作る か 。 | There {ありません isn't one} {まだ yet}. ...{作りましょう Shall we make} it? | off
 * wait 1
 [beach mid cut=fade] Mike looks at Haru. Behind them is the sea.
 mike 90 plain
@@ -131,22 +148,7 @@ mike sweat
 + apple 268 118 130
 ハル> … りんご ！ ？ | ...An {りんご apple}?! | off
 * wait .8
-[room wide] Grandma and Haru sit at the low table. On it there's a red apple.
-+ lowtable 170 198 84
-+ apple 170 158 60
-gran 92 happy pose=seiza
-haru 248 plain pose=seiza
-ハル> この りんご は 、 けんぞう さん から です 。 | {この This} {りんご apple's} {から from} {けんぞう Kenzō}.
-gran shock
-* wait 2
-gran plain
-おばあちゃん> … 甘[あま]い です か 。 | ...{です Is it} {甘い sweet}?
-haru happy
-ハル> はい 。 とても 。 | {はい Yes}. {とても Very}.
-* wait 1
-gran happy
-おばあちゃん> … そう です か 。 | ...{そう I see}.
-&= good | まで 、 と から | To and From | まで is "as far as" and から is "from": 終点まで行きます. And たい goes after the ます form: 行きます becomes 行きたいです.
+&= good | まで 、 と から | To and From | まで is "as far as" and から is "from": 終点まで行きます. And たい takes the place of ます: 行きます becomes 行きたいです.
 ^ 「 まで 」 は 、 終[お]わり の 所[ところ] です 。 「 から 」 は 、 始[はじ]まり の 所[ところ] です 。 「 行[い]きます=行く 」 は 「 行[い]きたい=行く です 」 に なります 。
 [beach wide cut=fade] Haru and Riku kneel in the sand. The sand railroad has grown, and a shell marks its end.
 * noise waves
@@ -182,8 +184,9 @@ haru tired
 * wait 1.2
 ハル> 「 海[うみ] ！ ！ 」 「 しょっぱい ！ 」 … 。 | "{海 The sea}!!" "{しょっぱい Salty}!"... | off
 ミケ> … 飲[の]みました=飲む ね 。 | ...Somebody {飲みました drank it}. | off
-[room wide time=evening cut=fade] That evening. Grandma kneels at the low table. In front of her lies a pink shell. Something has just gone out of the window.
+[room wide time=evening cut=fade] That evening. Grandma kneels at the low table. In front of her lies a pink shell. A gray tail is just going out of the open window.
 * noise crickets
++ n5windowtail 263 66 100 back
 + lowtable 190 198 84
 + n5shell 190 160 70
 gran 92 shock pose=seiza

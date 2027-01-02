@@ -119,7 +119,7 @@ haru 92 shock
 ?> ポンコツ3号 | どう します=する か 。 | {どう What} should I do? | ハル
 - right | ライト を つけて=つける ください ！ | Turn the lights on, please!
 - near | ライト を 開[あ]けて=開ける ください ！ | Open the lights, please! | 開[あ]けて=開ける … ？ ライト は 、 ドア じゃない=だ です よ 。 | {開けて Open}...? {ライト A light} {じゃない isn't} {ドア a door}, {よ you know}.
-- wrong | ライト を 消[け]して=消す ください ！ | Turn the lights off, please! | 消[け]します=消す 。 ピー 。 … 今[いま] も 、 暗[くら]い です 。 | {消します Turning off}. {ピー Beep}. ...{です It's} {暗い dark} already.
+- wrong | ライト を 消[け]して=消す ください ！ | Turn the lights off, please! | 消[け]します=消す 。 ピー 。 … 今[いま] も 、 暗[くら]い です 。 | {消します Turning off}. {ピー Beep}. ...{です It's} {今+も still} {暗い dark}.
 [n5dark close] The two biggest eyes begin to shine, brighter and brighter.
 + n5eyesponko 170 84 190
 ポンコツ3号> ピー … 。 三[さん] 、 二[に] 、 一[いち] … ！ | {ピー Beep}... {三 Three}, {二 two}, {一 one}...! | off
@@ -127,11 +127,11 @@ haru 92 shock
 * wait .6
 [n5tunneltrain wide cut=cut] For one moment there's light. Haru, Mike, Maimai and Ponkotsu stand frozen. At the end of the seats sits a small gray cat with green eyes, and a red bag round its neck.
 * sound camera-shutter
-+ n5othercat 312 166 90
-haru 36 shock
-mike 98 shock
++ n5othercat 306 128 100
+haru 52 shock
+mike 104 shock
 maimai 172 shock
-ponkotsu 236 proud lcd=！
+ponkotsu 232 proud lcd=！
 * wait 2
 [n5dark close cut=cut] Black again.
 * sound slide-down
@@ -197,7 +197,7 @@ mike 240 love
 ミケ> … 友[とも]だち から です 。 | ...{です It's} {から from} a {友だち friend}.
 * wait .8
 &= oops | 暗[くら]い 、 暗[くら]い | So, So Dark | つけます is "turn on" and 消します is "turn off". And さようなら usually comes at the end.
-^ 「 つけます=つける 」 は 明[あか]るく なります 。 「 消[け]します=消す 」 は 暗[くら]く なります 。 「 さようなら 」 は 、 帰[かえ]る 時[とき] に 言[い]います=言う 。
+^ ライト を つけます=つける 。 明[あか]るい です 。 ライト を 消[け]します=消す 。 暗[くら]い です 。 「 さようなら 」 は 、 帰[かえ]る 時[とき] に 言[い]います=言う 。
 [n5dark close missed=1 cut=fade] Black. Not even one eye can be seen.
 * noise train
 ポンコツ3号> ライト を 、 消[け]しました=消す 。 | I {消しました turned off} the {ライト lights}. | off
@@ -219,7 +219,7 @@ mike sweat
 [n5deep wide cut=wipe] A small station inside the tunnel, with brick walls and two yellow lights. Haru presses the stamp down at a wooden desk.
 * noise platform
 + stampdesk 172 194 100
-haru 84 happy front,front
+haru 112 happy down,hold hold=stamp,r
 mike 262 plain
 * sound stamp-thud
 ! ポン
@@ -248,10 +248,11 @@ haru 130 sleepy pose=bed
 box> いいえ 。 みんな の 猫[ねこ] です 。 | {いいえ No}. {です It's} {みんな everyone's} {猫 cat}. | write
 * wait 1.2
 &= next | くまだ さん の りんご | Apples for a Bear
-[mountain wide] A mountain in the fall. Kumada, a big bear, stands beside Haru with an apple in one hand.
+[n5orchard wide] An apple orchard in the fall. Kumada, a big bear, stands beside Haru with an apple in one hand.
 * noise birds
++ n5basket 306 184 90
 haru 90 happy
-kumada 240 happy hold=apple,r
+kumada 236 happy hold=apple,r
 くまだ> はじめまして 。 くまだ です 。 | {はじめまして Nice to meet you}. {です I'm} {くまだ Kumada}.
 ハル> はじめまして 。 ハル です 。 | {はじめまして Nice to meet you}. {です I'm} {ハル Haru}.
 * wait .8
@@ -260,12 +261,12 @@ kumada puzzled
 haru puzzled
 ? 電車[でんしゃ] に 、 猫[ねこ] は 何匹[なんびき] いました=いる か 。 | 二匹[にひき] です 。 | 一匹[いっぴき] です 。 | 三匹[さんびき] です 。
 = cats | There was Mike, and the gray cat with the red bag. Maimai is an animal too, but a snail isn't a cat. | How many cats were on the train?
-^ ミケ と 、 かばん の ある 猫[ねこ] です 。 二匹[にひき] です 。 マイマイ は 、 猫[ねこ] じゃない=だ です 。
+^ ミケ と 、 もう 一匹[いっぴき] です 。 二匹[にひき] です 。 マイマイ は 、 猫[ねこ] じゃない=だ です 。
 ? ミケ は 、 どうして 「 人[ひと] は 、 一人[ひとり] です 」 と 言[い]いました=言う か 。 | ミケ は 、 猫[ねこ] です から 。 | ハル が いません=いる から 。 | みんな が 人[ひと] です から 。
 = count | People are 一人, 二人. Small animals are 一匹, 二匹. Machines are 一台, 二台. Only Haru is a person. | Why did Mike say there's only one person?
 ^ 人[ひと] は 「 一人[ひとり] 」 、 猫[ねこ] は 「 一匹[いっぴき] 」 、 機械[きかい] は 「 一台[いちだい] 」 です 。 人[ひと] は 、 ハル だけ です 。
 ? 猫[ねこ] の 首[くび] に 、 何[なに] が ありました=ある か 。 | かばん です 。 | 切符[きっぷ] です 。 | ライト です 。
 = bag | When the light came on for a moment, there was a small red bag. What could a cat carry in it? | What was round the cat's neck?
-^ ライト が ついた 時[とき] 、 ハル は 、 赤[あか]い かばん を 見[み]ました=見る 。
+^ ライト が つきました=つく 。 ハル は 、 赤[あか]い かばん を 見[み]ました=見る 。
 ~ Counting changes with the thing: 一人 for people, 一匹 for small animals, 一台 for machines. つけてください is "please turn it on".
 ^ 人[ひと] は 一人[ひとり] 、 二人[ふたり] 。 猫[ねこ] は 一匹[いっぴき] 、 二匹[にひき] 。 機械[きかい] は 一台[いちだい] 、 二台[にだい] です 。

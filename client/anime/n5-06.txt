@@ -65,35 +65,35 @@ haru proud
 + n5sand 170 100 230
 * sound tap
 * wait 1.2
-[n5ashiyu wide] Haru sits with both feet in the hot water. Mike is curled up on a flat stone beside the bath, asleep already. Ponkotsu waits behind the bath.
-+ n5stone 288 184 100 back
-+ n5pool 112 172 90
+[n5ashiyu wide] Haru sits with both feet in the hot water. Mike is curled up on a flat stone beside the bath, asleep already. Ponkotsu stands between them, well away from the water.
++ n5stone 302 188 100 back
++ n5pool 84 172 90
 haru 56 happy pose=sit g=175
-mike 288 sleepy pose=curl g=178
-ponkotsu 178 plain lcd=… g=168
-ハル> あ … 気持[きも]ち が いい です 。 | {あ Ah}... That {気持ち feels} {いい good}.
+mike 302 sleepy pose=curl g=182
+ponkotsu 230 plain lcd=… g=186 k=1
+ハル> ああ … 気持[きも]ち が いい です 。 | {ああ Ahh}... That {気持ち feels} {いい good}.
 * wait 1.4
 haru plain
 * wait 1
 haru puzzled
-ハル> … 今[いま] 、 何分[なんぷん] です か 。 | ...{何分 How many minutes} {です is} that?
+ハル> … もう 、 何分[なんぷん] です か 。 | ...{何分 How many minutes} {です is} that {もう now}?
 はな> 一分[いっぷん] です 。 | {一分 One minute}. | off
 haru shock
 * wait .8
-ハル> 本[ほん] を 、 見[み]たい=見る です 。 スタンプ は 、 あと … 。 | I just {見たい want to check} {本 the book}. {あと How many} {スタンプ stamps} {です are}...
+ハル> 本[ほん] を 、 見[み]たい=見る です 。 スタンプ は 、 あと … 。 | I just {見たい want to check} {本 the book}. {スタンプ Stamps} {あと left}...
 haru plain pose=stand g=170
 * sound pop
 はな> あ ！ 休[やす]んで=休む いません=いる ね ！ | {あ Ah}! You're {いません not} {休んで resting}! | off
 [tabletop close] Somebody turns the hourglass over. All the sand is back at the top.
 + n5sand 170 100 230
 * sound record-scratch
-はな> もう 一度[いちど] 、 十分[じゅっぷん] です ！ | {十分 Ten minutes}, {一度 from the beginning}! | off
+はな> もう 一度[いちど] 、 十分[じゅっぷん] です ！ | {十分 Ten minutes}, {もう+一度 from the beginning}! | off
 [n5ashiyu wide] Haru sits down again with a sigh. A beep comes from Ponkotsu, who has one arm stretched out.
-+ n5stone 288 184 100 back
-+ n5pool 112 172 90
++ n5stone 302 188 100 back
++ n5pool 84 172 90
 haru 56 sad pose=sit g=175
-mike 288 sleepy pose=curl g=178
-ponkotsu 178 proud down,out lcd=ピー g=168
+mike 302 sleepy pose=curl g=182
+ponkotsu 230 proud out,down lcd=ピー g=186 k=1
 * sound robot-beep
 ポンコツ3号> ピー ！ お客[きゃく] さん 、 切符[きっぷ] を ！ | {ピー Beep}! {お客 Your} {切符 ticket}, please!
 haru shock
@@ -101,7 +101,7 @@ haru shock
 [tabletop close cut=cut] The hourglass is turned over once more.
 + n5sand 170 100 230
 * sound record-scratch
-はな> もう 一度[いちど] ！ | {一度 From the beginning}! | off
+はな> もう 一度[いちど] ！ | {もう+一度 From the beginning}! | off
 [n5ashiyu mid cut=fade] Ponkotsu's eyes look down. Haru looks up at the robot.
 haru 92 plain
 ponkotsu 244 sad
@@ -140,8 +140,8 @@ ponkotsu 176 love lcd=ゆ
 - right | いいえ 、 入[はい]らない=入る で ください 。 | No, please don't get in.
 - near | いいえ 、 入[はい]る で ください 。 | No, please do gets in. | 入[はい]る … ？ 入[はい]らない … ？ | {入る Get in}...? {入らない Don't get in}...?
 - wrong | はい 、 入[はい]って=入る ください 。 | Yes, please get in. | ピー ！ ありがとう ございます ！ | {ピー Beep}! {ありがとう Thank you} very much!
-[n5ashiyu mid] Haru holds up both hands in front of Ponkotsu.
-haru 104 shock stop,stop
+[n5ashiyu mid] Haru holds up a hand in front of Ponkotsu.
+haru 104 shock stop,down
 ponkotsu 250 shock
 はな> あ ！ 機械[きかい] は 、 お湯[ゆ] に 入[はい]りません=入る よ ！ | {あ Oh}! {機械 Machines} {入りません don't go in} {お湯 hot water}! | off
 ponkotsu sad
@@ -151,11 +151,11 @@ haru sad down,down
 [n5ashiyu wide] Mike stands beside the flat stone at the edge of the bath, and pats it with one paw.
 + n5pool 112 152 82 back
 + n5stone 288 184 100 back
-haru 46 puzzled
-mike 222 happy down,pat
-ponkotsu 140 sad lcd=…
+haru 40 puzzled
+mike 240 happy down,pat
+ponkotsu 134 sad lcd=…
 * mark stone
-ミケ> この 石[いし] は 、 とても 暖[あたた]かい です 。 どうぞ 。 | {この This} {石 stone} {です is} {とても really} {暖かい warm}. {どうぞ Go ahead}.
+ミケ> この 石[いし] は 、 とても 温[あたた]かい です 。 どうぞ 。 | {この This} {石 stone} {です is} {とても really} {温かい warm}. {どうぞ Go ahead}.
 * wait .8
 ポンコツ3号> … ここ は 、 ミケ さん の 所[ところ] です 。 | ...But {ここ this} {です is} your {所 spot}.
 mike proud
@@ -171,7 +171,7 @@ ponkotsu 288 happy lcd=… g=176
 * wait 1.6
 ポンコツ3号> … ハル さん 。 | ...{ハル Haru}.
 ハル> はい 。 | {はい Yes}?
-ポンコツ3号> 今[いま] 、 わたし は 、 何[なに] も しません=する 。 | {わたし I'm} doing {何 nothing} {今 right now}.
+ポンコツ3号> 今[いま] 、 わたし は 、 何[なに] も して=する いません=いる 。 | {わたし I'm} {して+いません doing} {何+も nothing} {今 right now}.
 haru laugh
 ハル> 上手[じょうず] です 。 | You're {上手 good at it}.
 ponkotsu sleepy lcd=zzz
@@ -194,7 +194,7 @@ mike sleepy
 ハル> 「 けんぞう さん です か 。 」 | "{です Are you} {けんぞう Kenzō}?" | write
 * wait .8
 &= good | 何[なに] も しない 日[ひ] | A Day for Nothing | 何も with ません means "nothing": 何もしません. And 入らないでください asks somebody not to get in. Ponkotsu stayed dry, and learned to rest.
-^ 「 何[なに] も しません=する 」 は 、 全部[ぜんぶ] しません=する 、 です 。 「 入[はい]らない=入る で ください 」 は 、 入[はい]る こと が だめ です 。
+^ 「 何[なに] も しません=する 」 は 、 仕事[しごと] も 勉強[べんきょう] も しません=する 、 です 。 「 入[はい]らない=入る で ください 」 は 、 入[はい]って=入る は いけません 、 です 。
 [street wide time=evening cut=fade] Evening in the hot spring town. Haru and Mike walk beside Ponkotsu, whose screen shows a little heart.
 * noise crickets
 haru 60 happy
@@ -206,7 +206,7 @@ haru laugh
 ハル> ミケ さん 、 仕事[しごと] は … ？ | {ミケ Mike}, what about {仕事 your job}...?
 * wait .8
 &= oops | 忙[いそが]しい 休[やす]み | A Busy Day Off | 仕事をします is "I work", and 入ってください is "please get in". Robots do exactly what you say.
-^ 「 仕事[しごと] を します=する 」 は 、 休[やす]みません=休む 、 です 。 「 入[はい]って=入る ください 」 と 言[い]う と 、 ロボット は 入[はい]ります=入る 。
+^ 「 仕事[しごと] を します=する 」 は 、 休[やす]みません=休む 、 です 。 「 入[はい]って=入る ください 」 と 言[い]いました=言う から 、 ロボット は 入[はい]りました=入る 。
 [n5ashiyu wide missed=1 cut=fade] Ponkotsu stands beside the foot bath with both arms out to block the way. Hana waits to go in, with a ticket.
 * noise none
 + n5pool 112 152 82 back
@@ -214,7 +214,7 @@ haru laugh
 ponkotsu 92 proud out,out lcd=ピー
 hana 226 sweat wear=yukata down,hold hold=ticket,r
 * sound robot-beep
-ポンコツ3号> ピー 。 切符[きっぷ] を 、 ありがとう ございます ！ | {ピー Beep}. {ありがとう Thank you} for your {切符 ticket}!
+ポンコツ3号> ピー 。 切符[きっぷ] 、 ありがとう ございます ！ | {ピー Beep}. {ありがとう Thank you} for your {切符 ticket}!
 はな> … わたし の 店[みせ] です … 。 | ...But {です this is} {わたし my} {店 place}...
 [n5ashiyu wide missed=2 cut=fade] Ponkotsu sways beside the foot bath, and every letter on the screen is the same. Haru waves both arms.
 * noise none
@@ -249,7 +249,7 @@ ponkotsu sad
 * noise crickets
 + n5futon 112 188 104 back
 haru 268 plain pose=seiza hold=openbook,both
-ハル> 今日[きょう] は 、 寝[ね]ません=寝る ！ | {今日 Tonight} I'm {寝ません not going to sleep}!
+ハル> 今晩[こんばん] は 、 寝[ね]ません=寝る ！ | {今晩 Tonight} I'm {寝ません not going to sleep}!
 * wait 1
 haru tired
 * wait 1
@@ -280,8 +280,8 @@ box> はい 。 おやすみなさい 。 | {はい Yes}. {おやすみなさい
 ? ポンコツ は 、 どうして 今日[きょう] 休[やす]み です か 。 | 駅[えき] に 、 新[あたら]しい 機械[きかい] が 来[き]ました=来る から 。 | お腹[なか] が 痛[いた]い です から 。 | 温泉[おんせん] で 仕事[しごと] が あります=ある から 。
 = machine | A new machine has come to the station, and Ponkotsu doesn't know what will happen tomorrow. | Why does Ponkotsu have the day off?
 ^ 駅[えき] に 新[あたら]しい 機械[きかい] が 来[き]ました=来る 。 だから 、 ポンコツ は 休[やす]み です 。 明日[あした] は 、 分[わ]かりません=分かる 。
-? ミケ は 、 ポンコツ に 何[なに] を あげました=あげる か 。 | 暖[あたた]かい 所[ところ] です 。 | 新[あたら]しい 機械[きかい] です 。 | 冷[つめ]たい 水[みず] です 。
+? ミケ は 、 ポンコツ に 何[なに] を あげました=あげる か 。 | 温[あたた]かい 所[ところ] です 。 | 新[あたら]しい 機械[きかい] です 。 | 冷[つめ]たい 水[みず] です 。
 = stone | Ponkotsu couldn't get into the water, so Mike gave up the warm stone: 今日は、ポンコツさんの所です. | What did Mike give Ponkotsu?
-^ ミケ は 、 暖[あたた]かい 石[いし] の 上[うえ] に いました=いる 。 でも 、 「 今日[きょう] は 、 ポンコツ さん の 所[ところ] です 」 と 言[い]いました=言う 。
+^ ミケ は 、 温[あたた]かい 石[いし] の 上[うえ] に いました=いる 。 でも 、 「 今日[きょう] は 、 ポンコツ さん の 所[ところ] です 」 と 言[い]いました=言う 。
 ~ 何も goes with a "not" word: 何もしません is "I don't do anything". それから is "and then": 休んでください。それから、スタンプです。
-^ 「 何[なに] も 」 の 後[あと] は 、 いつも 「 ません 」 です 。 「 それから 」 は 、 次[つぎ] の こと を 言[い]います=言う 。
+^ 「 何[なに] も 」 の 後[あと] は 、 「 ません 」 か 「 ない 」 です 。 「 それから 」 は 、 次[つぎ] の こと を 言[い]います=言う 。

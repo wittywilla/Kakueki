@@ -16,7 +16,7 @@
 @ word 男[おとこ]の子[こ] | a boy
 @ word 五十年前[ごじゅうねんまえ] | fifty years ago
 @ word 五分[ごふん] | five minutes
-@ word 三回[さんかい] | three times
+@ word 三回目[さんかいめ] | the third time
 @ word 一回[いっかい] | once, one time
 @ word 十二回[じゅうにかい] | twelve times
 @ word 毎週[まいしゅう] | every week
@@ -74,7 +74,7 @@ mike sweat
 * wait .8
 ミケ> … 水[みず] が 、 嫌[きら]い です 。 | ...I {嫌い hate} {水 water}.
 * mark fish
-船長> 川[かわ] に 、 魚[さかな] が たくさん いますよ=いる 。 | {いますよ There are} {たくさん lots of} {魚 fish} in the {川 river}, you know. | off
+船長> 川[かわ] に 、 魚[さかな] が たくさん います=いる よ 。 | {います There are} {たくさん lots of} {魚 fish} in the {川 river}, {よ you know}. | off
 mike shock
 * react mike surprised
 * wait 1
@@ -110,7 +110,7 @@ boss 262 happy g=184 hat=sun
 ミケ> 五分[ごふん] … 。 長[なが]い です … 。 | {五分 Five minutes}... {です That's} {長い so long}...
 * wait .6
 * sound splash
-+ fish 128 52 56 id=jump
++ fish 213 64 38 id=jump
 haru shock
 ハル> あ ！ 魚[さかな] です ！ | {あ Oh}! A {魚 fish}!
 mike shock
@@ -122,7 +122,7 @@ mike shock
 mike love
 * wait .6
 ミケ> … 魚[さかな] … ！ | ...A {魚 fish}...!
-[n5river wide cut=wipe] The other bank. There's another old desk here, with a sign on it. Haru runs up to it. Far away, across the river, is the first desk.
+[n5riverfar wide cut=wipe] The other bank. There's another old desk here, with a sign on it. Haru runs up to it. Far away, across the river, is the first desk.
 * noise birds
 + n5farover 236 110 90 back
 + n5over 170 196 92 back
@@ -169,9 +169,9 @@ boss 262 happy g=184 hat=sun
 mike 74 laugh up,up g=154
 haru 170 dizzy g=189
 boss 262 laugh g=184 hat=sun
-ミケ> もう 一度[いちど] ！ もう 一度[いちど] ！ | {一度 One more time}! {一度#2 One more time}!
-ハル> 三回[さんかい] … 。 もう 、 三回[さんかい] です … 。 | {三回 Three times}... {です That's} {三回#2 three times} {もう now}...
-[n5river mid cut=wipe] On the other bank. Haru stares at the sign with narrow eyes. The writing is big and crooked.
+ミケ> もう 一度[いちど] ！ もう 一度[いちど] ！ | {もう+一度 One more time}! {もう#2+一度#2 One more time}!
+ハル> 三回目[さんかいめ] … 。 もう 、 三回目[さんかいめ] です … 。 | {三回目 The third time}... {です That's} {三回目#2 the third time} {もう now}...
+[n5riverfar mid cut=wipe] On the other bank. Haru stares at the sign with narrow eyes. The writing is big and crooked.
 * noise birds
 + n5over 232 218 120
 haru 96 puzzled chin,down
@@ -184,9 +184,9 @@ haru plain hold=openbook,both
 + n5page4old 170 100 155
 * wait 1.6
 * mark writing
-ハル> 「 もう 一度[いちど] ！ 」 「 もう いい です 」 「 もう 一度[いちど] ！ ！ 」 … 。 | "{一度 One more time}!" "{です That's} {いい enough}." "{一度#2 One more time}!!"... | off
+ハル> 「 もう 一度[いちど] ！ 」 「 もう いい ！ 」 「 もう 一度[いちど] ！ ！ 」 … 。 | "{もう+一度 One more time}!" "{もう#2+いい That's enough}!" "{もう#3+一度#2 One more time}!!"... | off
 ハル> 同[おな]じ 字[じ] です ！ | {です It's} {同じ the same} {字 writing}! | off
-[n5river mid] Haru shows the open book to the captain. The captain bends down to look, and laughs.
+[n5riverfar mid] Haru shows the open book to the captain. The captain bends down to look, and laughs.
 haru 96 shock hold=openbook,both
 boss 250 plain hat=sun
 + n5vestbig 250 180 140
@@ -205,9 +205,9 @@ haru shock
 ハル> だから … 「 むこう 」 … ！ | {だから So that's why}... "{むこう over there}"...!
 boss laugh
 * wait .5
-?> 船長 | さあ 、 もう 一度[いちど] 、 乗[の]ります=乗る か 。 | {さあ Well then}, {一度 one more ride}? | ハル
-- right | スタンプ は 、 どこ に あります=ある か 。 | Where is the stamp?
-- near | スタンプ は 、 どこ に います=いる か 。 | Where does the stamp live? | スタンプ は 、 歩[ある]きません=歩く よ ！ | {スタンプ Stamps} {歩きません don't walk around}, {よ you know}!
+?> 船長 | さあ 、 もう 一度[いちど] 、 乗[の]ります=乗る か 。 | {さあ Well then}, {もう+一度 one more} ride? | ハル
+- right | いいえ 。 スタンプ は 、 どこ に あります=ある か 。 | No. Where is the stamp?
+- near | いいえ 。 スタンプ は 、 どこ に います=いる か 。 | No. Where does the stamp live? | スタンプ は 、 歩[ある]きません=歩く よ ！ | {スタンプ Stamps} {歩きません don't walk around}, {よ you know}!
 - wrong | はい 、 もう 一度[いちど] 、 乗[の]ります=乗る 。 | Yes, one more ride. | はい ！ 喜[よろこ]んで ！ | {はい Of course}! {喜んで With pleasure}!
 [n5shore wide cut=cut] The captain points at the boat. Mike is in it, sitting on a wooden box.
 + n5box 262 166 120
@@ -251,7 +251,7 @@ boss 262 happy g=184 hat=sun
 haru laugh
 * wait .8
 &= oops | もっと 船[ふね] ！ | More Boat! | へ is for where you're going, so 海へ means "to the sea". はい means yes, and the captain was very happy to hear it.
-^ 「 海[うみ] へ 」 は 、 海[うみ] に 行[い]く 、 です 。 「 はい 」 と 言[い]う と 、 もう 一度[いちど] 乗[の]ります=乗る 。 でも 、 楽[たの]しい 一日[いちにち] でした=です 。
+^ 「 海[うみ] へ 」 の 「 へ 」 は 、 行[い]く 所[ところ] です 。 「 はい 」 と 言[い]いました=言う から 、 もう 一度[いちど] 乗[の]りました=乗る 。 でも 、 楽[たの]しい 一日[いちにち] でした=です 。
 [n5sea wide missed=1 cut=fade] The boat is on the open sea, with water all around and no land. Haru grips their head. Mike and the captain look happy.
 * noise waves
 + n5vest 74 105 92
@@ -259,7 +259,7 @@ haru laugh
 + n5vestbig 262 103 100
 + n5pole 291 100 100
 + n5boat 170 176 118
-haru 74 shock head,head g=184
+haru 74 shock head,down g=184
 mike 166 love g=154
 boss 262 proud g=184 hat=sun
 船長> 海[うみ] です ！ | {海 The sea}!
@@ -276,7 +276,7 @@ mike 74 laugh g=154
 haru 170 dizzy g=184
 boss 262 laugh g=184 hat=sun
 船長> 十二回[じゅうにかい] です ！ | That makes {十二回 twelve}!
-ミケ> もう 一度[いちど] ！ | {一度 One more time}!
+ミケ> もう 一度[いちど] ！ | {もう+一度 One more time}!
 ハル> もう … いい です … 。 | {です That's}... {いい enough}...
 &= always
 % 誰[だれ] です か | Who Are You?
@@ -327,7 +327,7 @@ haru 130 sleepy pose=bed
 &= next | ハル 先生[せんせい] | Haru Is a Teacher Today
 [class wide] A classroom. Haru stands at the front by the blackboard, and doesn't know why.
 haru 170 sweat
-box> おはよう ございます 、 先生[せんせい] ！ | {おはよう Good morning}, {先生 teacher}!
+box> 先生[せんせい] 、 おはよう ございます ！ | {おはよう Good morning}, {先生 teacher}!
 haru shock
 ハル> … 先生[せんせい] ？ | ...{先生 Teacher}?
 ? ミケ は 、 どうして 船[ふね] に 乗[の]りました=乗る か 。 | 川[かわ] に 魚[さかな] が います=いる から 。 | 水[みず] が 好[す]き です から 。 | 橋[はし] が あります=ある から 。
@@ -340,4 +340,4 @@ haru shock
 = boat | It was in the box that Mike sat on, so they had it with them on every ride. | Where was the stamp?
 ^ スタンプ は 、 船[ふね] の 中[なか] の 箱[はこ] に ありました=ある 。 ミケ は 、 その 上[うえ] に いました=いる 。
 ~ あります is for things, and います is for people and animals: スタンプがあります, but 魚がいます. もう一度 is "one more time", and もういいです is "that's enough".
-^ 物[もの] は 「 スタンプ が あります=ある 」 、 動物[どうぶつ] は 「 魚[さかな] が います=いる 」 と 言[い]います=言う 。 「 もう 一度[いちど] 」 は 続[つづ]けます=続ける 。 「 もう いい です 」 は 終[お]わり です 。
+^ 物[もの] は 「 スタンプ が あります=ある 」 、 動物[どうぶつ] は 「 魚[さかな] が います=いる 」 と 言[い]います=言う 。 「 もう 一度[いちど] 」 は 、 また します=する 。 「 もう いい です 」 は 、 もう しません=する 。
