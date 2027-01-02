@@ -7,13 +7,12 @@
 @ cast チュン - G Chun
 @ cast ピコ - U Piko
 @ cast ハル haru B Haru
+@ word いた | was there
 @ word とり | a bird
 @ word はなび | fireworks
 @ word おもい | heavy
 @ word さいご | the end
 @ word いない | not here
-@ word となり | next to
-@ word うえ | on top
 @ word す | the start of something
 @ word すき | I like it, I like you
 @ word すずしい | cool, nice and fresh
@@ -23,7 +22,7 @@
 @ word さむい | cold, of the weather
 @ word あつい | hot
 @ word なに | what
-@ word いも | a sweet potato
+@ word いも | a potato; here, a roasted sweet potato
 @ word おいしい | delicious
 @ word きれい | beautiful
 @ word はい | yes
@@ -48,9 +47,9 @@
 * wait .6
 [park wide] Haru sits down on the grass, right under the wire, with a hot sweet potato.
 + x0fallpark 170 192 100 back
-+ x0wire 170 60 100
-+ x0birda 130 58 90
-+ x0birdb 214 58 90
++ x0wire 170 44 100
++ x0birda 130 42 90
++ x0birdb 214 42 90
 haru 170 love pose=floor front,front hold=x0potato,both
 ハル> すき ！ ！ | {すき I LIKE IT}!! | shout
 * wait .4
@@ -61,9 +60,9 @@ haru 170 love pose=floor front,front hold=x0potato,both
 % すき ！ | I Like It!
 [park wide] Haru takes a bite, and beams. Up on the wire, two sparrows stare down at Haru with their beaks open.
 + x0fallpark 170 192 100 back
-+ x0wire 170 60 100
-+ x0birdaup 130 58 90
-+ x0birdbup 214 58 90
++ x0wire 170 44 100
++ x0birdaup 130 42 90
++ x0birdbup 214 42 90
 haru 170 love pose=floor front,front hold=x0potato,both
 ハル> いも 、 すき ！ | {すき I like} {いも sweet potatoes}!
 * sound munch
@@ -120,7 +119,7 @@ haru 170 laugh up,down hold=x0potato,r pose=floor
 チュン> は … はなび ！ ！ | F... {はなび fireworks}!! | off
 * wait .4
 &= good | すき ！ | I Like It! | Put any word in front of すき: いも、すき. あき、すき. That's how Haru does it, and it's how everybody does it.
-^ いも が すき です 。 あき が すき です 。
+^ いも 、 すき 。 あき 、 すき 。
 [park wide] Haru puts a piece of sweet potato down on the grass for the birds. They eat from both ends, and meet in the middle.
 + x0fallpark 170 192 100 back
 haru 290 happy
@@ -131,7 +130,7 @@ haru 290 happy
 ピコ> いも 、 すき ！ | {すき I like} {いも sweet potato}! | off
 チュン> … すき … ！ | ...{すき I like}... it! | off
 &= oops | … いいえ … | ...No... | It's fine not to like something. But Chun loves sweet potatoes, and had to watch Piko eat a whole one.
-^ ほんとう は 、 いも が すき です 。
+^ 「 いいえ … 」 … チュン は 、 いも 、 すき です 。
 [park wide] Piko eats a piece of sweet potato alone, very politely. Chun watches every single crumb.
 + x0fallpark 170 192 100 back
 + x0potatobit 200 192 110
@@ -142,7 +141,7 @@ haru 290 happy
 * wait .5
 &= always
 % … また ね … | ...See You...
-[park wide time=evening weather=wind cut=iris] Evening. The last leaf falls from the tree. Piko looks toward the south for a long time.
+[park wide time=evening weather=wind cut=iris] Evening. The last leaf has fallen from the tree in the middle. Piko looks toward the south for a long time.
 * noise wind
 + x0fallpark 170 192 100 back
 + x0baretree 170 192 110 back
@@ -172,12 +171,12 @@ haru 290 happy
 チュン> … さむい … | ...{さむい I'm cold}... | off
 ? あき は 、 どう です か 。 | すずしい | あつい | おもい
 = cool | すずしい is pleasantly cool, after a long hot summer. | What's fall like? | Cool | Hot | Heavy
-^ なつ は あつい です 。 あき は すずしい です 。
+^ あき は すずしい です 。
 ? いも が すき です 。 何[なん] と 言[い]います=言う か 。 | いも 、 すき ！ | いも 、 どこ ？ | いも 、 ない ！
 = easy | Say what it is, and add すき. | You like sweet potatoes. What do you say? | I like sweet potatoes! | Where are the sweet potatoes? | The sweet potatoes are gone!
-^ 「 いも 、 すき ！ 」 と 言[い]います 。
-? さいご に 、 ピコ は どこ に いました=いる か 。 | いない | チュン の となり | き の うえ
-= leaf | いない: not there. Will Piko come back? | Where was Piko in the end? | Not there | Next to Chun | On top of the tree
-^ ピコ は いません 。 はね が ひとつ ありました=ある 。
+^ 「 いも 、 すき ！ 」
+? 「 ピコ ？ 」 … ピコ は 、 いました=いる か 。 | いない | いた | すき
+= leaf | いない: not there. Will Piko come back? | "Piko?" Was Piko still there? | Not there | There | I like it
+^ ピコ … いない 。
 ~ あき is fall and すずしい is cool. いも、すき！ is how friends talk. The full sentence is いもがすきです。
 ^ 「 すき です 。 」 は 、 ていねい です 。

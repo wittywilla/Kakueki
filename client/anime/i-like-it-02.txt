@@ -9,10 +9,6 @@
 @ word さくら | cherry blossom
 @ word くだもの | fruit
 @ word ゆき | snow
-@ word おおきかった | was big, was loud
-@ word ねて | asleep
-@ word いた | was there
-@ word いなかった | wasn't there
 @ word すずしい | cool
 @ word す | the start of something
 @ word すき | I like it, I like you
@@ -35,9 +31,11 @@
 % なつ | Summer
 [park wide] Summer. It's so hot that even the wire hangs lower. The sparrows are a little closer together, and both of them pant.
 * noise cicadas
-+ x0wire 170 110 100
-+ x0birda 90 110 110
-+ x0birdb 264 110 110
++ x0hotsun 150 46 80 back
++ x0shimmer 170 160 110 back
++ x0wirehot 170 104 100
++ x0birdahot 90 110 110
++ x0birdbhot 264 110 110
 ピコ> … あつい 、 ね 。 | ...{あつい It's hot}, {ね isn't it}? | off
 チュン> … あつい 、 ね 。 | ...{あつい It's hot}, {ね isn't it}? | off
 * mark hot
@@ -58,8 +56,8 @@
 % すいか ！ | Watermelon!
 [park wide] The two sparrows sit on a slice of watermelon, and eat. They've never been this close. It's all very sticky.
 + watermelon 170 170 150
-+ x0birdaglad 130 128 90
-+ x0birdbglad 214 128 90
++ x0birdaglad 130 137 90
++ x0birdbglad 214 137 90
 * sound munch
 ピコ> おいしい ！ | {おいしい Delicious}! | off
 チュン> おいしい 、 ね ！ | {おいしい Delicious}, {ね isn't it}! | off
@@ -79,17 +77,18 @@
 - wrong | … いいえ 。 | ...Nothing. | … はい … | ...{はい All right}...
 &= before
 [park wide weather=petals time=evening] One evening in spring. Chun said it, and nobody was there. Almost nobody.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdashy 90 108 110
 + x0birdb 300 108 110
 チュン> す … すごい さくら ！ | In... {すごい incredible} {さくら cherry blossom}! | off
 * wait .5
 &= good | すいか 。 | Watermelon. | すいか is a watermelon. あつい、ね。 "It's hot, isn't it?" is how half of all summer conversations begin.
-^ なつ は 、 「 あつい 、 ね 。 」 と 言[い]います=言う 。
+^ 「 あつい 、 ね 。 」 「 あつい 、 ね 。 」
 [park wide] Piko picks the seed off Chun's beak, very carefully. Nobody breathes.
 + x0wire 170 110 100
 + x0birdashy 130 108 150
-+ x0seed 168 82 100
++ x0seed 177 84 100
 + x0birdbshy 212 108 150
 * sound pop
 * sound heartbeat
@@ -97,7 +96,7 @@
 * wait .5
 チュン> … あ … あつい … | ...I... {あつい it's hot}... | off
 &= oops | … いいえ 。 | ...Nothing. | いいえ can mean "it's nothing". It was something, though. Chun found out in front of a puddle, that evening.
-^ チュン は 、 種[たね] と いっしょ に 一日[いちにち] すごしました=すごす 。
+^ 「 … いいえ 。 」 … すいか です よ 。
 [park wide time=evening] Chun looks into a puddle. The seed is still there. Piko, on the wire, can't stop shaking with laughter.
 + x0flood 100 192 50
 + x0birda 100 188 110
@@ -146,12 +145,12 @@
 チュン> … す … す … | ...I... I... | off
 ? なつ の くだもの は 、 なに です か 。 | すいか | さくら | ゆき
 = melon | すいか, watermelon. People eat it cold, on the porch, with a pinch of salt. | What's a summer fruit? | Watermelon | Cherry blossom | Snow
-^ すいか です 。 つめたい すいか は おいしい です 。
+^ すいか です 。 すいか 、 おいしい 。
 ? あつい 日[ひ] です 。 何[なん] と 言[い]います=言う か 。 | あつい 、 ね 。 | おやすみ 。 | いただきます 。
 = hot | ね on the end asks for a nod: "isn't it?" Everybody will nod. | It's a hot day. What do you say? | It's hot, isn't it? | Good night. | Let's eat.
 ^ 「 あつい 、 ね 。 」 「 あつい 、 ね 。 」
-? ピコ は 、 どうして 聞[き]こえません=聞こえる でした か 。 | はなび が おおきかった から 。 | ねて いた から 。 | いなかった から 。
-= nearly | はなび are fireworks. はな is a flower, and び comes from ひ, fire. | Why couldn't Piko hear it? | The fireworks were too loud. | Piko was asleep. | Piko wasn't there.
-^ はなび の おと が 、 とても おおきかった です 。
+? 「 す … き … 」 。 そこ に 、 なに が きました=来る か 。 | はなび | すいか | さくら
+= nearly | はなび are fireworks. はな is a flower, and び comes from ひ, fire. | "I... like..." What came just then? | Fireworks | Watermelon | Cherry blossom
+^ はなび です 。 … す … すごい はなび ！
 ~ なつ is summer, すいか is a watermelon and はなび are fireworks. Two seasons left.
 ^ はる 、 なつ … つぎ は あき です 。

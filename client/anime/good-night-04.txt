@@ -10,13 +10,17 @@
 @ cast オオキ jii C Oki
 @ cast ミミ mimi G Mimi
 @ cast マイマイ maimai T Maimai
+@ word とけい | a clock
+@ word ベンチ | a bench
+@ word おちゃ | tea
+@ word ねて | asleep
+@ word いる | is there
+@ word こわい | scared
+@ word よる | night
 @ word ミ | the start of ミケ
 @ word でんき | a light, a lamp
 @ word おは | the start of おはよう
 @ word こん | the start of こんにちは
-@ word ねて | asleep
-@ word いた | was there
-@ word こわかった | was scared
 @ word おはよう | good morning
 @ word おやすみ | good night
 @ word こんにちは | hello
@@ -35,11 +39,11 @@
 @ word すき | I like it, I like you
 @ word みかん | a little orange
 @ word あさ | morning
-@ word よる | night
-@ word おつかれさま | you worked hard, thank you for today
+@ word おつかれさま | good work, thank you for today
 % しー … | Shh...
 [platform wide time=dawn] The sun comes up. Mike waited all night for Nini, and is fast asleep in the middle of the platform. Nini comes running.
 * noise birds
++ x0clocksix 262 48 64 back
 mike 200 sleepy pose=loaf
 + x0kittencap -30 192 92 id=n
 * move n 110 192 in=1.4
@@ -50,36 +54,39 @@ mike 200 sleepy pose=loaf
 * wait .5
 [platform wide time=dawn] Nini sits down next to the lamp, and looks up. The lamp goes out. It's bright enough now.
 * noise birds
-+ x0lampon 200 192 120 id=l
-+ x0kittencap 140 192 92
++ x0lampon 176 192 120 id=l
++ x0clocksix 262 48 64 back
++ bench 256 160 90 back
++ x0kittencap 116 192 92
 ニニ> おはよう 、 でんき 。 | {おはよう Good morning}, {でんき lamp}. | off
 * wait .4
 * hide l
-+ x0lampoff 200 192 120
++ x0lampasleep 176 192 120
 * sound switch-off
+ニニ> おはよう 、 とけい 。 おはよう 、 ベンチ 。 | {おはよう Good morning}, {とけい clock}. {おはよう#2 Good morning}, {ベンチ bench}. | off
 ニニ> おはよう 、 えき 。 | {おはよう Good morning}, {えき station}. | off
 * mark lamp
 * wait .5
 % おはよう ！ | Good Morning!
 [platform wide] The first people are coming. Old Oki stops in front of Mike, with a stern look. Nini stands in the way.
 * noise platform
-mike 250 sleepy pose=loaf
-+ x0kittencap 180 192 92
-jii 80 plain wear=overcoat hat=flat from=left by=walk in=1.5
+mike 66 sleepy pose=loaf
++ x0kittencapup 142 192 92
+jii 230 plain wear=overcoat hat=flat from=right by=walk in=1.5
 ?> オオキ | おは … | Good mor... | ニニ | off
-- right | しー … ！ | {しー Shh}...!
-- near | おはよう ！ | {おはよう Good morning}! | … ねこ … おは … | ...{ねこ The cat}... Good mor...
+- right | しー … 。 おはよう 。 | {しー Shh}... {おはよう Good morning}.
+- near | おはよう ！ | {おはよう Good morning}! | … しー … 。 ねこ … 。 … おは … | ...{しー Shh}... {ねこ The cat}... Good mor...
 - near | みかん ！ | {みかん An orange}! | みかん ？ … はい 、 どうぞ 。 … おは … | {みかん An orange}? ...{どうぞ Here you are}. ...Good mor...
 jii happy
 オオキ> … しー … 。 | ...{しー Shh}... | whisper
 * wait .4
 [platform wide] Oki puts a little orange down next to Mike, and goes away on tiptoe. It's hard to do with a stern face.
 * noise platform
-mike 220 sleepy pose=loaf
-+ x0mikan 166 192 100
-jii 90 happy wear=overcoat hat=flat
+mike 90 sleepy pose=loaf
++ x0mikan 156 192 100
+jii 226 happy wear=overcoat hat=flat
 * sound put-down
-jii offL by=walk in=2.2
+jii offR by=walk in=2.2
 * mark orange
 * wait .4
 % みんな | Everybody
@@ -87,20 +94,22 @@ jii offL by=walk in=2.2
 * noise platform
 mike 170 sleepy pose=loaf
 + x0mikan 120 192 80
-mimi 50 love from=left by=walk in=1.2
+mimi 46 happy from=left by=walk in=1.2
 haru 290 happy wear=blanket from=right by=walk in=1.4
 ミミ> … おはよう 。 | ...{おはよう Good morning}. | whisper
-ハル> … ありがとう 。 | ...{ありがとう Thank you}. | whisper
+ハル> … ありがとう 。 … おちゃ 、 どうぞ 。 | ...{ありがとう Thank you}. ...{どうぞ Have} {おちゃ some tea}. | whisper
++ x0teacup 232 192 90
+* sound put-down
 haru pose=none wear=none
 * sound cloth
 * mark whisper
 * wait .5
 [platform wide] Mimi looks at Mike, asleep under the blanket. There are presents all around: an orange, an apple, a fish and a cup of tea.
 * noise platform
-mike 170 sleepy pose=loaf g=184
-+ x0blanket 176 192 110
-+ x0mikan 84 192 80
-+ x0apple 114 192 80
+mike 170 sleepy pose=loaf
++ x0blanketlow 172 196 90
++ x0mikan 78 194 76
++ x0apple 108 194 76
 mimi 36 happy
 + x0fishplate 262 192 90
 + x0teacup 306 192 90
@@ -108,7 +117,7 @@ mimi 36 happy
 * mark presents
 * wait .8
 ?> ミミ | ミケ 、 だいじょうぶ ？ | Is {ミケ Mike} {だいじょうぶ all right}? | ニニ | off
-- right | だいじょうぶ 。 おつかれさま 。 | Yes. Mike {おつかれさま worked hard}.
+- right | だいじょうぶ 。 ミケ 、 おつかれさま 。 | {だいじょうぶ Mike's fine}. {おつかれさま Good work}, {ミケ Mike}.
 - near | ねこ ！ | {ねこ A cat}! | はい 、 ねこ 。 … だいじょうぶ ？ | {はい Yes}, it's {ねこ a cat}. ...{だいじょうぶ All right}?
 - wrong | いいえ ！ おはよう ！ ！ | {いいえ No}! {おはよう GOOD MORNING}!! | あっ … ！ | {あっ Oh}...!
 &= before
@@ -117,27 +126,33 @@ mimi 36 happy
 mike 170 shock
 ミケ> … ニニ ！ ？ | ...{ニニ NINI}?!
 * wait .5
-&= good | おつかれさま 。 | You Worked Hard. | おはよう until about ten, こんにちは by day, こんばんは in the evening and おやすみ at the very end. That's a whole day.
-^ おはよう 、 こんにちは 、 こんばんは 、 おやすみ 。 一日[いちにち] です 。
+&= good | おつかれさま 。 | Good Work, Mike. | おはよう until about ten, こんにちは by day, こんばんは in the evening and おやすみ at the very end. That's a whole day.
+^ おはよう 。 こんにちは 。 こんばんは 。 おやすみ 。
 [platform wide] Everybody stands around Mike, and waits without a sound. Even the clock seems to tick more quietly.
 * noise none
-+ x0clockmorning 204 54 60 back
-mimi 60 happy
-haru 280 happy
-mike 170 sleepy pose=loaf g=184
-+ x0blanket 176 192 110
-+ x0kittencap 234 192 80
++ x0clockmorning 214 46 70 back
+mimi 40 happy
+haru 306 happy
+mike 160 sleepy pose=loaf
++ x0blanketlow 162 196 90
++ x0mikan 78 194 76
++ x0apple 102 194 76
++ x0kittencap 244 192 84
 * sound clock-tick
 * wait .7
 * sound purr
 * wait .6
 &= oops | おはよう ！ ！ | GOOD MORNING!! | Nini has one loud word more than before. Mike turned over once, and went on sleeping.
-^ ミケ は 、 起[お]きません=起きる でした 。 とても つかれて いました=疲れる 。
-[platform wide] Everybody holds their breath. Mike opens one eye. Then closes it again. Everybody breathes out.
+^ 「 おはよう ！ 」 … 「 … おやすみ … 」
+[platform wide] Everybody holds their breath. Mike opens both eyes. Then they fall shut again. Everybody breathes out.
 * noise none
-mimi 60 shock
-haru 280 shock
-mike 170 plain pose=loaf
+mimi 40 shock
+haru 306 shock
+mike 160 plain pose=loaf
++ x0blanketlow 162 196 90
++ x0mikan 78 194 76
++ x0apple 102 194 76
++ x0fishplate 244 194 80
 * wait .8
 mike sleepy
 * wait .4
@@ -146,17 +161,22 @@ haru happy
 ミケ> … おやすみ … | ...{おやすみ Good night}...
 &= always
 % こんにちは ！ | Hello!
-[platform wide cut=iris] It's past noon. Mike wakes up at last, and yawns. All around stand Mimi, Haru, Maimai and Nini.
+[platform wide cut=iris] It's past noon. Mike wakes up at last, and yawns. Around Mike are an orange, an apple, a fish, a cup of tea, Mimi, Haru and Nini.
 * noise birds
-mimi 44 happy
-haru 290 happy
++ x0clocknoon 222 46 66 back
+mimi 36 happy
+haru 308 happy
++ x0kittencap 92 192 84
 mike 166 yawn
-maimai 226 happy
-+ x0kittencap 104 192 84
++ x0mikan 122 196 70
++ x0apple 212 196 74
++ x0fishplate 244 197 70
++ x0teacup 274 196 74
 * wait .5
 mike plain
 * wait .5
 mike shock
+ミケ> … みかん … ！ ？ | ...{みかん An orange}...?!
 * mark wake
 * wait .4
 [platform wide] Mike gets up, straightens a cap, and clears their throat. This is what Mike has been practicing for.
@@ -170,29 +190,30 @@ mike 170 proud
 * sound sparkle
 * mark hello
 * wait .5
-[platform wide] Everybody waves and laughs. Maimai has only just said "good morning".
+[platform wide] Everybody waves and laughs. Then Maimai arrives, and has only just got to "good morning".
 * noise platform
-mimi 40 laugh wave,down
-mike 112 laugh
-haru 188 laugh up,up
-maimai 268 happy
-+ x0kittenglad 152 192 84
++ x0clocknoon 284 46 62 back
+mimi 48 laugh down,wave k=.94
++ x0kittencap 98 192 84
+mike 150 laugh
+haru 214 laugh wave,down k=.94
 ミミ> こんにちは ！ | {こんにちは Hello}!
 ハル> こんにちは ！ | {こんにちは Hello}!
 ニニ> こんにちは ！ | {こんにちは Hello}! | off
-* wait .6
+maimai 300 happy k=.7 from=right by=slide in=1.4
+* wait .3
 マイマイ> … おはよう … 。 | ...{おはよう Good morning}...
 * sound laugh
 * mark everybody
 * wait .6
-[platform wide time=night cut=fade] And then it's night again. The lamps, the clock and the bench are asleep. Two small caps hang side by side.
+[platform wide time=night cut=fade] And then it's night again. The lamps, the clock and the bench are asleep. Two caps lie side by side on the bench, a big one and a small one.
 * noise crickets
 + bench 110 160 100 back
-+ x0clockmidnight 250 66 80 back
 + x0dimb 170 192 100
-+ x0lampoff 300 192 100
-+ x0cap 90 148 70
-+ x0cap 130 148 50
++ x0lampasleep 296 192 100
++ x0stars 170 100 100
++ x0clockmidnight 226 60 64
++ x0railcaps 108 150 90
 * wait .8
 box> おやすみ 、 ミケ 。 | {おやすみ Good night}, {ミケ Mike}.
 * wait 1
@@ -201,16 +222,16 @@ box> おやすみ 、 ミケ 。 | {おやすみ Good night}, {ミケ Mike}.
 * noise birds
 mike 130 happy wave,down
 + x0kittencap 212 192 96
-ミケ> おつかれさま ！ また ね ！ | {おつかれさま You worked hard}! {また+ね See you}!
+ミケ> おつかれさま ！ また ね ！ | {おつかれさま Good work}! {また+ね See you}!
 ニニ> また ね ！ | {また+ね See you}! | off
 ? あさ の 六時[ろくじ] です 。 何[なん] と 言[い]います=言う か 。 | おはよう 。 | こんばんは 。 | おやすみ 。
-= lamp | おはよう is for the morning, and おはようございます for people you don't know. | It's six in the morning. What do you say? | Good morning. | Good evening. | Good night.
-^ 「 おはよう 。 」 と 言[い]います 。
+= lamp | おはよう is for the morning, and おはようございます when you're being polite: to a teacher, a boss or a stranger. | It's six in the morning. What do you say? | Good morning. | Good evening. | Good night.
+^ 「 おはよう 。 」
 ? だれ が 、 ミケ に みかん を あげました=あげる か 。 | オオキ | ハル | マイマイ
 = orange | Oki, the customer who said いいえ to everything. People change. | Who gave Mike an orange? | Oki | Haru | Maimai
-^ オオキ さん です 。 やさしい ひと です 。
-? みんな は 、 どうして 「 しー 」 と 言[い]いました=言う か 。 | ミケ が ねて いた から 。 | よる だった から 。 | こわかった から 。
-= asleep | Mike had waited for Nini all night. おつかれさま！ | Why did everybody say "shh"? | Mike was asleep. | It was night. | They were scared.
-^ ミケ は 、 ひとばん まちました=待つ 。
+^ オオキ さん です 。
+? みんな は 、 どうして 「 しー 」 と 言[い]いました=言う か 。 | ミケ が ねて いる から 。 | よる だ から 。 | こわい から 。
+= asleep | Mike had waited for Nini all night. おつかれさま！ | Why did everybody say "shh"? | Mike is asleep. | It's night. | They're scared.
+^ しー … 。 ミケ が 、 ねて いる 。
 ~ That's the last episode, and you can say hello, yes, no, please, thank you, sorry, where, what, who, ten numbers and eight colors. You're ready for N5. おつかれさま！
-^ つぎ は N5 です 。 おつかれさま でした ！
+^ おつかれさま ！ また ね ！

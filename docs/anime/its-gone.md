@@ -23,7 +23,9 @@ One morning in the life of Yamada, who is late for work. The glasses are on Yama
 
 **Facts**
 - It's all one morning, and it ends the same evening.
-- Yamada walks to the station in slippers. Mike wears the shoes at the end.
+- Yamada walks to the station in slippers with rabbits on them. Mike sits in the shoes at the end.
+- On a Japanese calendar, Sundays are red.
+- Maimai goes into the shell at the first thunder. That's how the house is found.
 
 **Japanese to check**, since no native speaker has read it
 - めがね 、 どこ ？ without は, as people say it to themselves.

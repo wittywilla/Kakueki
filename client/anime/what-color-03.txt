@@ -30,8 +30,9 @@
 haru 60 happy from=left by=walk in=1.3
 ハル> みどり ！ | {みどり Green}!
 * wait .5
-haru love
-ハル> … きれい ！ | ...{きれい Beautiful}!
+* sound sparkle
++ x0gleam 290 66 110
+ハル> … みどり 、 きれい ！ | ...{みどり Green}... {きれい beautiful}!
 * wait .4
 % ピンク ！ ？ | Pink?!
 [museum wide] One round eye opens in the green picture. Then, slowly, Iro turns pink from nose to tail.
@@ -70,7 +71,7 @@ haru offL by=walk in=1.5
 * wait .6
 [museum wide cut=fade] Evening. Everybody has gone home. Iro is lying on the floor, still pink. Sakai kneels down.
 + x0champink 216 192 90
-clerk 100 puzzled pose=kneel wear=uniform
+clerk 100 puzzled pose=kneel wear=suit
 サカイ> イロ … だいじょうぶ ？ | {イロ Iro}... {だいじょうぶ Are you all right}?
 * wait .4
 イロ> … ピンク … | ...{ピンク Pink}... | off
@@ -85,14 +86,14 @@ clerk happy
 [museum wide] The night before. All the lights were out, and Iro glowed yellow for Sakai.
 + x0darkglow 170 192 132
 + x0chamyellow 210 192 90
-clerk 112 happy pose=floor wear=uniform
+clerk 112 happy pose=floor wear=suit
 サカイ> … きいろ ！ | ...{きいろ Yellow}!
 * wait .5
-&= good | ありがとう 。 | Thank You. | きれい means "beautiful". When somebody says it to you, ありがとう is all you need.
+&= good | ありがとう 。 | Thank You. | きれい means "beautiful". When somebody says it to you, ありがとう is a good answer. Many people also wave it away with いえいえ, to be modest.
 ^ 「 きれい ！ 」 「 ありがとう 。 」 
 [museum wide] Iro stands up tall, as pink as can be. Sakai laughs out loud.
 + x0champink 216 192 100
-clerk 90 laugh wear=uniform
+clerk 90 laugh wear=suit
 * sound applause
 サカイ> きれい ！ | {きれい Beautiful}!
 イロ> ピンク ！ | {ピンク Pink}! | off
@@ -101,7 +102,7 @@ clerk 90 laugh wear=uniform
 [museum wide] Iro hides behind a cup. It's far too small, and there's pink on both sides of it. Sakai smiles.
 + x0champink 216 192 90
 + x0teacup 222 192 90
-clerk 90 happy wear=uniform
+clerk 90 happy wear=suit
 サカイ> … きれい 。 | ...{きれい Beautiful}.
 * wait .5
 イロ> … ありがとう 。 | ...{ありがとう Thank you}. | off
@@ -109,7 +110,7 @@ clerk 90 happy wear=uniform
 % … あか ？ | ...Red?
 [museum wide cut=iris] Sakai says good night and puts on a smart cap. Iro looks at it for a long time.
 + x0champink 226 192 90
-clerk 90 happy hat=rail wear=uniform
+clerk 90 happy hat=rail wear=suit
 * wait .5
 イロ> … きれい ！ | ...{きれい Beautiful}! | off
 * wait .5
@@ -118,7 +119,7 @@ clerk shock
 * wait .5
 [museum wide] Sakai has turned away, with both hands on a very red face. Iro turns around once, delighted.
 + x0champink 226 192 90
-clerk 90 love cheek,cheek hat=rail wear=uniform
+clerk 90 happy cheek,cheek hat=rail wear=suit
 + x0redface 90 65 100
 * sound sparkle
 イロ> サカイ さん 、 なにいろ ？ | {サカイ Sakai}, {なにいろ what color are you}? | off

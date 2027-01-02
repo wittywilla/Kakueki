@@ -98,14 +98,18 @@ add('x0bush', p('M-46 0q-14-16 0-28q-2-22 20-22q10-18 30-10q22-6 26 14q20 6 14 2
 add('x0ball', o(0, -14, 14, 13.5, '#F6A23C', 2.4) + L('M-14-14q14 8 28 0M0-27v26', 1.6), [15, 28]);
 add('x0spill', b(-44, -9, 46, 9, '#5B8DBB', 2, 2.4) + L('M-44-3h46', 1.2) + at(-22, -9, 1, b(-20, -10, 40, 10, '#E8604C', 2, 2.4) + L('M-20-4h40', 1.2), -6) + at(30, -13, 1, p('M-8-12q-22 2-22 12t22 12z', '#9AA3AD', 2.4) + b(-10, -15, 5, 30, '#7C858F', 2, 2), 0), [48, 26]);
 add('x0cap', p('M-22 2q-2-16 14-19q20-3 28 9q4 6-2 10q-20 6-40 0z', '#8B7B52', 2.4) + p('M8 2q12-6 20 0q2 5-6 6q-10 1-14-6z', '#6E6140', 2.2) + L('M-4-16q8 6 8 18', 1.4), [29, 19], [0, -2, 90, 0]);
-add('x0kittencap', kbody + kface(glad, 'M-4-25q4 6 8 0z') + p('M-14-43q2-12 14-12t14 12q-14-5-28 0z', '#3E6FB0', 2.2) + p('M-14-43q14-5 28 0v4q-14-5-28 0z', '#E8604C', 1.8) + o(0, -48, 2.4, 2.4, '#FFD968', 1.2), [28, 56]);
+const kcap = p('M-14-43q2-12 14-12t14 12q-14-5-28 0z', '#3E6FB0', 2.2) + p('M-14-43q14-5 28 0v4q-14-5-28 0z', '#E8604C', 1.8) + o(0, -48, 2.4, 2.4, '#FFD968', 1.2);
+add('x0kittencap', kbody + kface(glad, 'M-4-25q4 6 8 0z') + kcap, [28, 56]);
+add('x0kittencapup', kbody + kface(open) + kcap, [28, 56]);
+add('x0kittencapsleep', p('M-24-2q-4-16 12-20q22-5 32 8q5 10-4 14q-20 3-40-2z', GRAY, 2.4) + L('M4-21v6M10-20v6M16-17v5', 2, TABBY) + p('M20-3q-14 6-32 1q-2-5 4-5q14 4 26-2z', GRAY, 2) + `<g transform="translate(-14 15) scale(.9)">${kface(shut) + kcap}</g>`, [36, 37]);
 add('x0twobowls', [-24, 24].map(x => p(`M${x - 17}-13h34q-2 13-10 13h-14q-8 0-10-13z`, x < 0 ? '#E8604C' : '#8FB3D9', 2.2) + o(x, -13, 17, 4, W, 2) + p(`M${x - 10}-14q10-9 20 0z`, '#FFF6E2', 1.6)).join(''), [42, 22]);
 add('x0onebowl', p('M-17-13h34q-2 13-10 13h-14q-8 0-10-13z', '#E8604C', 2.2) + o(0, -13, 17, 4, W, 2) + p('M-10-14q10-9 20 0z', '#FFF6E2', 1.6), [18, 22]);
 
 // ---------- Here You Are, Thank You ----------
 const APPLE = '#E5483F', LEAF = '#7CBB6C', SOIL = '#8E6234', BARK = '#A9784A';
 const apple = (x, y, k = 1) => at(x, y, k, p('M0-17q-5-5-11-1q-7 6-2 16q5 8 13 4q8 4 13-4q5-10-2-16q-6-4-11 1z', APPLE, 2.2 / k) + L('M0-17q0-5 3-8', 1.8 / k) + p('M2-21q5-6 10-2q-4 5-10 2z', LEAF, 1.4 / k) + o(-7, -10, 2, 3.4, '#FF9A8E', 0));
-add('x0apple', apple(0, 0), [16, 27], [0, 2, 95, 0]);
+const heartApple = (x, y, k = 1) => apple(x, y, k) + at(x, y, k, p('M3-13q-3-4-5 0q0 3 5 6q5-3 5-6q-2-4-5 0z', '#FFE38A', 1.2)); // one small heart, so that it's clearly the same apple
+add('x0apple', heartApple(0, 0), [16, 27], [0, 2, 95, 0]);
 // The same apple, cut up so that everybody has a piece.
 // Cut the way it's often done in Japan: a wedge with the peel left on as two rabbit ears.
 const slice = (x, y, k = 1) => at(x, y, k, p('M-15 0q-2-13 12-16q16-2 20 12q0 5-5 5h-22q-4 0-5-1z', '#FFF3CF', 2) + p('M-12-9q4-7 12-7q10 0 14 7l-10-2l6 9l-12-9q-5 0-10 2z', APPLE, 1.6) + o(-9, -4, 1.2, 1.6, K, 0));
@@ -119,11 +123,18 @@ add('x0flood', p('M-150 0q20-12 70-8q40-8 80-1q50-8 90 2q40-3 60 7z', '#9BD4EE',
 const tree = (fruit, k = 1) => at(0, 0, k, p('M-10 0q5-20 3-62h15q-2 40 4 62z', BARK, 2.6) + L('M-1-20v-24M5-30v-18', 1.5) + p('M-52-66q-16-22 6-38q-2-26 26-28q20-18 42 0q28-2 28 24q20 14 6 38q-10 18-34 10q-20 14-38 2q-24 8-36-8z', LEAF, 2.8) + L('M-28-84q8 7 15 0M8-104q8 7 15 0M14-78q8 7 15 0M-14-112q7 6 13 0', 1.8, '#4F8F47') + fruit);
 add('x0sapling', tree('', .5), [34, 76]);
 add('x0appletree', tree(''), [66, 150]);
-add('x0appletreeone', tree(apple(-26, -74, .9)), [66, 150]);
+add('x0appletreeone', tree(heartApple(-26, -74, .9)), [66, 150]);
 add('x0can', p('M-16-22h28v22h-28z', '#8FB3D9', 2.4) + p('M12-12l16-12l4 5l-20 16z', '#8FB3D9', 2.2) + L('M26-28l10 9', 3) + L('M-12-22q12-14 22 0M-16-18q-12 2-10 10q2 6 10 4', 3), [34, 31], [-20, 3, 85, 0]);
-add('x0glove', p('M-12 0v-16q0-5 4-5t4 5v-5q1-5 5-4t4 5v5q1-4 5-3t3 5v13z', '#E8604C', 2.2) + b(-13, -4, 26, 7, '#FFF6E2', 2, 2) + p('M-12-8q-8-3-9-8q3-5 9 1z', '#E8604C', 2), [20, 27], [0, 0, 90, 0]);
+add('x0glove', p('M-12 0v-16q0-5 4-5t4 5v-5q1-5 5-4t4 5v5q1-4 5-3t3 5v13z', '#D5DAE0', 2.2) + b(-13, -4, 26, 7, '#8FB3D9', 2, 2) + p('M-12-8q-8-3-9-8q3-5 9 1z', '#D5DAE0', 2), [20, 27], [0, 0, 90, 0]);
 // More for Here You Are, Thank You: a hat that somebody sat on, an empty pudding cup, a thirsty plant and a present.
-add('x0hatflat', o(0, -5, 40, 6, '#FFD968', 2.4) + p('M-20-7q2-9 20-8q18-1 20 8q-20 5-40 0z', '#F2C14E', 2.2) + L('M-14-10l8 3M4-13l6 5M14-9l-5 2', 1.6) + L('M-20-7q20 5 40 0', 3, '#E8604C'), [41, 17]);
+add('x0hatflat', o(0, -5, 40, 6, '#F3DDA4', 2.4) + p('M-20-7q2-9 20-8q18-1 20 8q-20 5-40 0z', '#F3DDA4', 2.2) + L('M-14-10l8 3M4-13l6 5M14-9l-5 2', 1.6) + L('M-20-7q20 5 40 0', 3.6), [41, 17], [34, -5, 78, 0]);
+// Water on its way from a can: straight down from a spout at y=-100, or in a small arc from a can that stands on the ground.
+const drops = (...d) => d.map(([x, y]) => p(`M${x} ${y - 8}q5 7 0 9q-5-2 0-9z`, '#6DB8E0', 1.4)).join('');
+add('x0stream', L('M-4-100q-3 40-5 66M0-100q0 44 1 76M4-100q4 40 7 62', 3, '#6DB8E0') + drops([-7, -18], [2, -8], [12, -22], [-14, -4], [15, -4]), [20, 102]);
+add('x0arcwater', L('M0-16q18-16 34 8M0-13q16-12 28 12', 3, '#6DB8E0') + drops([38, 0], [30, 2], [43, -6]), [2, 30]);
+// Night outside a museum, and light catching on something beautiful.
+add('x0nightpane', b(-27, -96, 54, 96, '#C49A5A', 2, 2.6) + b(-21, -90, 42, 84, '#27305C', 1, 2) + o(7, -68, 8, 8, '#FFE9A8', 1.6) + L('M0-90v84M-21-48h42', 2, '#C49A5A') + [[-11, -76], [-8, -32], [10, -24]].map(([x, y]) => o(x, y, 1.4, 1.4, W, 0)).join(''), [28, 98]);
+add('x0gleam', [[0, -12, 12], [26, -30, 8], [-22, -32, 7]].map(([x, y, r]) => p(`M${x} ${y - r}q1.500 ${r - 1.5} ${r} ${r}q${1.5 - r} 1.500-${r} ${r}q-1.500-${r - 1.5}-${r}-${r}q${r - 1.5}-1.500 ${r}-${r}z`, '#FFE38A', 1.6)).join(''), [34, 42]);
 add('x0puddingcup', p('M-14-16h28l-5 16h-18z', '#DCE6EE', 2.2) + o(0, -16, 14, 3.4, W, 2) + L('M4-18l12-14', 3) + L('M4-18l12-14', 1.2, '#DCE6EE'), [18, 34]);
 add('x0sproutdry', p('M-24 0q3-12 24-12t24 12z', '#C79A63', 2.2) + L('M-12-5l5 3M4-7l6 4M-2-9v5', 1.3) + L('M0-11q-2-12 8-13', 2.6, '#8FA35A') + p('M8-24q-4 8-2 14q7-4 2-14zM8-24q9 1 12 9q-8 2-12-9z', '#B9BF6A', 1.8), [25, 27]);
 add('x0canbow', SET_PROPS.x0can + p('M0-36l-12-7v13zM0-36l12-7v13z', '#F39CA6', 2) + o(0, -36, 3, 3, '#F39CA6', 1.8), [34, 46], [-20, 3, 85, 0]);
@@ -231,13 +242,22 @@ add('x0bag', handle + sack, [34, 56], [0, -51, 90, 0]);
 add('x0bagtail', catTail + handle + sack, [46, 62], [0, -51, 90, 0]);
 add('x0bagpeek', handle + p('M-21-30v-19l7 6h13l7-6v19z', W, 2.2) + p('M-21-49l7 6l-6 6z', '#F0A04B', 1.2) + p('M6-49l-7 6l6 6z', '#3B3346', 1.2) + o(-13, -39, 1.8, 2.6, K, 0) + o(-2, -39, 1.8, 2.6, K, 0) + o(-7.5, -36, 1.4, 1, '#E8604C', 0) + sack, [34, 56], [0, -51, 90, 0]);
 add('x0birdhouse', L('M0 0v-70', 7) + L('M0 0v-70', 3, '#C49A5A') + b(-20, -104, 40, 36, '#F3C774', 2, 2.4) + p('M-27-102L0-126l27 24z', '#E5483F', 2.4) + o(0, -90, 7.5, 7.5, '#3B3346', 2) + L('M0-76v5', 3), [28, 127]);
+// Things the viewer should see before Yamada does: glasses on top of a head (placed by their middle), a snail that has gone indoors,
+// a page of the calendar with Sunday in red, a pair of black shoes, and a bag with nothing in it.
+add('x0tears', [[-21, 0], [-19, 12], [21, -3], [23, 9]].map(([x, y]) => p(`M${x} ${y - 9}q6 8 0 11q-6-3 0-11z`, '#8ED3F0', 1.6)).join(''), [28, 14]);
+add('x0specs', o(-10, 0, 7.8, 7.8, '#CFEAF6', 2.8) + o(10, 0, 7.8, 7.8, '#CFEAF6', 2.8) + L('M-2.400 0h4.800', 2.8) + L('M-13 2l4-5M7 2l4-5', 1.8, W), [20, 10]);
+add('x0snailin', p('M-36 0q-8-3-2-8h74q12 2 8 8z', '#BFE08A', 2.4) + o(2, -42, 37, 37, '#F29A55', 2.8) + p('M6-42q6-7 12 1t-9 15t-25-11t14-26t33 20', 'none', 3, '#B8622A') + p('M-38-34q0-18 15-20q14 2 13 20q-1 17-14 18q-13-2-14-18z', '#3B2A2E', 2.6) + o(-29, -36, 5.5, 6, W, 1.8) + o(-17, -36, 5.5, 6, W, 1.8) + o(-30, -35, 2.4, 2.8, K, 0) + o(-18, -35, 2.4, 2.8, K, 0) + `<g transform="translate(6 -78) rotate(10)">${p('M-20 2q2-14 20-14t20 14q-20-5-40 0z', '#26406E', 2.2) + p('M-20 2q20-5 40 0v5q-20-5-40 0z', '#D2485A', 2) + o(0, -5, 2.6, 2.6, '#FFD15C', 1.2)}</g>` + b(10, -20, 32, 14, '#D2485A', 2, 2) + say(26, -9, 10, '急行', W), [48, 96]);
+add('x0sunday', b(-27, -66, 54, 66, W, 2, 2.6) + b(-27, -66, 54, 13, '#E5483F', 2, 2.4) + o(-14, -66, 2.5, 3.5, '#8E97A6', 1.6) + o(14, -66, 2.5, 3.5, '#8E97A6', 1.6) + b(-11, -47, 22, 29, 'none', 0, 4.4).replace(/stroke="[^"]*"/, 'stroke="#E5483F"') + L('M-11-32.500h22', 4.4, '#E5483F') + say(0, -5, 8.5, 'にちようび', '#E5483F'), [29, 71]);
+const bigShoe = p('M-17 0q-5-3-3-12q3-15 17-15t18 15q3 9-3 12z', '#2E2A3A', 2.6) + p('M-9-19q9-7 18 0q0 7-9 7t-9-7z', '#4A4560', 1.8) + L('M-6-17l12 4M6-17l-12 4', 1.5, W) + L('M-15-4h30', 1.6, '#6C6779');
+add('x0blackshoes', at(-19, 0, 1, bigShoe) + at(19, 0, 1, bigShoe), [41, 29]);
+add('x0bagopen', p('M-28-34l-8-15h72l-8 15z', '#6E5238', 2.4) + p('M-26-36l-4-10h60l-4 10z', '#3B2A22', 1.8) + sack.replace('M-30-20h60', 'M-30-16h60'), [38, 51], [0, -47, 90, 0]);
 
 // ---------- I, I, I Like It ----------
 // Two sparrows on a wire, side view. They puff up as it gets colder. The wire is at y=0.
 add('x0wire', p('M-250-2Q0 8 250-2', 'none', 2.6), [250, 10]);
-const sparrow = ({ eye = 'open', k = 1, blush = 0, up = 0, flip = 1 }) => `<g transform="scale(${flip} 1)">` + p(`M-14-9l-20 7l3 6l20-5z`, '#8A5A3C', 2) + o(0, -14 * k, 15 * k, 14 * k, '#F4EBDD', 2.4) + p(`M${-13 * k}-${20 * k}q4-${16 * k} ${18 * k}-${14 * k}q${10 * k} 2 ${9 * k} ${12 * k}q-${12 * k}-4-${15 * k} 4q-4 8-${12 * k}-2z`, '#B9784A', 2) + (up ? p('M-6-16q-16-6-20-22q16 0 26 14z', '#8A5A3C', 2) : p('M-12-15q4 12 16 7q-2-10-16-7z', '#8A5A3C', 2))
-  + p(`M${14 * k}-${19 * k}l7 3l-7 3z`, '#4A3B33', 1.6) + o(2 * k, -13 * k, 2.4, 2, '#6B4A36', 0) + (eye === 'open' ? o(8 * k, -17.5 * k, 2, 2.6, K, 0) + o(8.7 * k, -18.6 * k, .7, .7, W, 0) : eye === 'glad' ? L(`M${5 * k}-${17 * k}q3-4 6 0`, 1.8) : L(`M${5 * k}-${17.5 * k}q3 2.5 6 0`, 1.8)) + (blush ? o(9 * k, -13 * k, 3.4, 1.9, '#F39CA6', 0) : '') + L('M-3 0v4M4 0v4', 1.8) + '</g>';
-for (const [n, flip] of [['x0birda', 1], ['x0birdb', -1]]) for (const [m, a] of Object.entries({ '': {}, glad: { eye: 'glad' }, shy: { eye: 'shut', blush: 1 }, up: { up: 1 }, round: { k: 1.3 }, roundshy: { k: 1.3, eye: 'glad', blush: 1 }, roundsleep: { k: 1.3, eye: 'shut' } })) add(n + m, sparrow({ ...a, flip }), [36, 40]);
+const sparrow = ({ eye = 'open', k = 1, blush = 0, up = 0, flip = 1, tuft = 0, pant = 0, cap = '#B9784A', wing = '#8A5A3C', belly = '#F4EBDD' }) => `<g transform="scale(${flip} 1)">` + (tuft ? p(`M${4 * k}-${31 * k}q-1-9-10-11q2 5 2 7q-5-2-8 0q4 3 6 8z`, cap, 1.8) : '') + p(`M-14-9l-20 7l3 6l20-5z`, wing, 2) + o(0, -14 * k, 15 * k, 14 * k, belly, 2.4) + p(`M${-13 * k}-${20 * k}q4-${16 * k} ${18 * k}-${14 * k}q${10 * k} 2 ${9 * k} ${12 * k}q-${12 * k}-4-${15 * k} 4q-4 8-${12 * k}-2z`, cap, 2) + (up ? p('M-6-16q-16-6-20-22q16 0 26 14z', wing, 2) : p('M-12-15q4 12 16 7q-2-10-16-7z', wing, 2))
+  + (pant ? p(`M${14 * k}-${20 * k}l8-2l-7 5zM${14 * k}-${15.5 * k}l7 3l-8 1z`, '#4A3B33', 1.5) + p('M-4-33q6 8 0 11q-6-3 0-11z', '#8ED3F0', 1.4) : p(`M${14 * k}-${19 * k}l7 3l-7 3z`, '#4A3B33', 1.6)) + o(2 * k, -13 * k, 2.4, 2, '#6B4A36', 0) + (eye === 'open' ? o(8 * k, -17.5 * k, 2, 2.6, K, 0) + o(8.7 * k, -18.6 * k, .7, .7, W, 0) : eye === 'glad' ? L(`M${5 * k}-${17 * k}q3-4 6 0`, 1.8) : L(`M${5 * k}-${17.5 * k}q3 2.5 6 0`, 1.8)) + (blush ? o(9 * k, -13 * k, 3.4, 1.9, '#F39CA6', 0) : '') + L('M-3 0v4M4 0v4', 1.8) + '</g>';
+for (const [n, flip, look] of [['x0birda', 1, {}], ['x0birdb', -1, { tuft: 1 }], ['x0birdc', 1, { k: .85, cap: '#6F89A8', wing: '#4D637F', belly: '#F7F0C8' }], ['x0birdd', -1, { k: .85, tuft: 1, cap: '#4A4F5C', wing: '#363A46', belly: '#FFFFFF' }]]) for (const [m, a] of Object.entries({ '': {}, glad: { eye: 'glad' }, shy: { eye: 'shut', blush: 1 }, up: { up: 1 }, round: { k: 1.3 }, roundshy: { k: 1.3, eye: 'glad', blush: 1 }, roundsleep: { k: 1.3, eye: 'shut' }, hot: { pant: 1 } })) if (n < 'x0birdc' || !/round|hot/.test(m)) add(n + m, sparrow({ ...look, ...a, flip }), [36, 46]); // Piko has a tuft of feathers on top; another pair is blue and black
 // What the year brings: blossom, red leaves, bare branches, a seed, a firework, a sweet potato, a feather and a very long scarf.
 const crown = (a, c) => p('M-10 0q5-20 3-62h15q-2 40 4 62z', BARK, 2.6) + L('M-1-20v-24M5-30v-18', 1.5) + p('M-52-66q-16-22 6-38q-2-26 26-28q20-18 42 0q28-2 28 24q20 14 6 38q-10 18-34 10q-20 14-38 2q-24 8-36-8z', a, 2.8) + [[-34, -88], [-12, -112], [14, -84], [28, -104], [-4, -80], [-24, -68], [8, -124]].map(([x, y]) => o(x, y, 4.5, 3.6, c, 0)).join('');
 add('x0cherry', crown('#F8CFDA', '#FFF3F6'), [66, 140]);
@@ -246,19 +266,37 @@ add('x0baretree', p('M-9 0q5-24 3-60h13q-2 36 4 60z', BARK, 2.6) + L('M-2-58q-6-
 add('x0seed', p('M-3-2q3-7 6 0q-1 5-3 5t-3-5z', '#2A2433', 1.2), [5, 9]);
 add('x0petalhat', p('M-7-1q7-9 14 0q-7 5-14 0z', '#F8CFDA', 1.6), [9, 8]);
 add('x0firework', [...Array(16)].map((_, i) => { const a = i * Math.PI / 8, c = ['#FFD04A', '#F6A5B8', '#8FD0EE'][i % 3], r = i % 2 ? 40 : 54; return L(`M${(Math.cos(a) * 14).toFixed(1)} ${(Math.sin(a) * 14).toFixed(1)}L${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}`, 3.4, c) + o(Math.cos(a) * (r + 7), Math.sin(a) * (r + 7), 2.6, 2.6, c, 0); }).join(''), [66, 66]);
-const potato = p('M-24-2q-2-14 14-15q26-3 34 8q-4 12-26 12q-18 0-22-5z', '#8E3F63', 2.3) + p('M10-16q12 0 14 7q-4 9-15 9q5-8 1-16z', '#FFD76B', 2);
-add('x0potato', potato + L('M2-24q-4-5 0-10M12-24q-4-5 0-10', 1.6, '#9AA3AD'), [27, 36], [0, -4, 90, 0]);
+const potato = p('M-15 0q-7-12-1-24h32q6 12-1 24q-15 7-30 0z', '#8E3F63', 2.3) + p('M-16-24q-1-13 6-17q4 4 8 0q5-5 10 1q9 4 8 16q-16 7-32 0z', '#FFD76B', 2.2) + L('M-7-31q3-3 6-1M4-29q3-2 5 0', 1.4, '#D9A93A');
+add('x0potato', potato + L('M-5-49q-4-5 0-10M7-49q-4-5 0-10', 1.6, '#9AA3AD'), [20, 62], [0, -8, 90, 0]);
 add('x0potatobit', p('M-12 0q-2-10 8-11q14-2 16 5q-2 7-12 7z', '#FFD76B', 2) + p('M-12 0q-2-10 8-11', 'none', 3, '#8E3F63'), [15, 13]);
-add('x0feather', p('M-16-2q10-12 32-10q-8 14-28 12z', '#B9784A', 1.8) + L('M-20 2L8-8', 1.5), [22, 14]);
 const WOOL = '#E5483F';
-add('x0birdbscarf', p('M8-10q20-2 34 6t30 2', 'none', 9) + p('M8-10q20-2 34 6t30 2', 'none', 5.4, WOOL) + sparrow({ k: 1.15, flip: -1, eye: 'glad', blush: 1 }) + p('M-13-11q12 7 25 1l2 7q-14 7-28-1z', WOOL, 2), [76, 38]);
-add('x0scarfbirds', at(-20, 0, 1, sparrow({ k: 1.3, eye: 'glad', blush: 1 })) + at(20, 0, 1, sparrow({ k: 1.3, eye: 'glad', blush: 1, flip: -1 })) + p('M-38-13q16 9 38 5q22 4 38-5l2 8q-18 10-40 6q-22 4-40-6z', WOOL, 2.2) + p('M-4-6l-4 20h11l3-19z', WOOL, 2) + L('M-6 14v5M-2 14v5M2 14v5', 1.6), [58, 46]);
+add('x0feather', p('M-20 1q4-15 22-17q16-2 24 6q-5 3-8 2q-3 6-7 4q-4 5-9 3q-10 6-22 2z', '#FFFDF6', 2) + L('M-31 5q20-8 46-15', 2) + L('M-9-3l2-7M-1-6l3-6M7-8l4-4M-6-3l7 3M3-6l6 3', 1.2, '#B9A58C'), [33, 18]);
+add('x0wirehot', p('M-250-16Q0 20 250-16', 'none', 2.6), [250, 18]);
+add('x0hotsun', [...Array(12)].map((_, i) => { const a = i * Math.PI / 6; return L(`M${(Math.cos(a) * 32).toFixed(1)} ${(Math.sin(a) * 32).toFixed(1)}L${(Math.cos(a) * (i % 2 ? 42 : 50)).toFixed(1)} ${(Math.sin(a) * (i % 2 ? 42 : 50)).toFixed(1)}`, 4, '#F6923E'); }).join('') + o(0, 0, 26, 26, '#FFE38A', 2.6), [52, 52]);
+add('x0shimmer', [-90, -30, 30, 90].map(x => L(`M${x} 0q-8-9 0-18t0-18`, 2.4, '#F6A96B')).join(''), [100, 38]);
+add('x0heart', p('M0 0q-15-9-13-18q3-8 13 0q10-8 13 0q2 9-13 18z', '#E8604C', 2), [15, 24]);
+add('x0scarfgap', at(-31, 0, 1, sparrow({ k: 1.3 })) + at(31, 0, 1, sparrow({ k: 1.3, flip: -1, tuft: 1 })) + p('M-48-13q14 9 30 5q18 9 36 0q16 4 30-5l2 8q-16 11-33 6q-17 9-34 0q-17 5-33-6z', WOOL, 2.2) + p('M-5-2l-4 20h11l3-19z', WOOL, 2), [68, 60]);
+add('x0birdbscarf', p('M8-10q20-2 34 6t30 2', 'none', 9) + p('M8-10q20-2 34 6t30 2', 'none', 5.4, WOOL) + sparrow({ k: 1.15, flip: -1, eye: 'glad', blush: 1, tuft: 1 }) + p('M-13-11q12 7 25 1l2 7q-14 7-28-1z', WOOL, 2), [76, 50]);
+add('x0scarfbirds', at(-20, 0, 1, sparrow({ k: 1.3, eye: 'glad', blush: 1 })) + at(20, 0, 1, sparrow({ k: 1.3, eye: 'glad', blush: 1, flip: -1, tuft: 1 })) + p('M-38-13q16 9 38 5q22 4 38-5l2 8q-18 10-40 6q-22 4-40-6z', WOOL, 2.2) + p('M-4-6l-4 20h11l3-19z', WOOL, 2) + L('M-6 14v5M-2 14v5M2 14v5', 1.6), [58, 60]);
 
 // ---------- Good Night, Station ----------
 // Lamps and a machine that can be lit or dark, and a dimness that gets deeper with every light that goes out.
-const lampPost = lit => (lit ? `<path d="M-14-112l-34 112h96l-34-112z" fill="#FFE38A" opacity=".3"/>` : '') + L('M0 0v-112', 5) + L('M0-2v-110', 2, '#7E8798') + b(-8, -5, 16, 5, '#7E8798', 1, 2) + p('M-15-112h30l-6-14h-18z', lit ? '#FFD04A' : '#6C6779', 2.2) + L('M-10-127h20', 3);
+const lampPost = (lit, face = '') => (lit ? `<path d="M-14-112l-34 112h96l-34-112z" fill="#FFE38A" opacity=".3"/>` : '') + L('M0 0v-112', 5) + L('M0-2v-110', 2, '#7E8798') + b(-8, -5, 16, 5, '#7E8798', 1, 2) + p('M-15-112h30l-6-14h-18z', lit ? '#FFD04A' : '#6C6779', 2.2) + L('M-10-127h20', 3) + face;
 add('x0lampon', lampPost(1), [49, 129]);
 add('x0lampoff', lampPost(0), [17, 129]);
+// The shy lamp has a small face under its hat: worried while it's on, and asleep once it dares.
+add('x0lampshy', lampPost(1, o(-5, -117.5, 1.5, 2, K, 0) + o(5, -117.5, 1.5, 2, K, 0) + L('M-8-122l4-1M8-122l-4-1M-3-113.500q3-2.500 6 0', 1.2) + L('M-24-122q-3 3 0 6M-29-123q-4 4 0 8M24-122q3 3 0 6M29-123q4 4 0 8', 1.6)), [49, 129]);
+add('x0lampasleep', lampPost(0, L('M-7-118q2 2 4 0M3-118q2 2 4 0M-2-114q2 1.500 4 0', 1.4, W)), [17, 129]);
+// A sky full of stars. Its middle is the middle of the picture, and it leaves room for the sign on the platform.
+add('x0stars', [[-124, -76], [-126, -50], [-124, -26], [-98, -80], [-60, -78], [-20, -79], [4, -62], [18, -38], [26, -80], [46, -56], [60, -72], [96, -78], [118, -62], [122, -40], [120, -80], [-96, -26], [-58, -28], [-10, -30]].map(([x, y], i) => (i % 3 ? o(x, y, 1.7, 1.7, '#FFF3C4', 0) : at(x, y, i % 2 ? .6 : .85, p('M0-9l2.6 6l6.4.6l-4.8 4.2l1.4 6.2l-5.6-3.2l-5.6 3.2l1.4-6.2l-4.8-4.2l6.4-.6z', '#FFE38A', 1.2)))).join(''), [142, 90]);
+// Somebody rides home on the end of a blanket.
+add('x0blanketride', p('M-66-4q22-8 44 0t46-2q22-3 34 4q-4 8-26 7h-76q-20 0-22-9z', '#F3A9A0', 2.4) + L('M-50-4v6M-20-2v6M36-5v8', 1.5, '#C97B74') + at(14, -2, .95, kbody + kface(glad, 'M-4-25q4 6 8 0z') + kcap), [68, 58]);
+add('x0blankettrail', p('M-66-4q22-8 44 0t46-2q22-3 34-12l8 8q-6 18-34 15h-76q-20 0-22-9z', '#F3A9A0', 2.4) + L('M-50-4v6M-20-2v6M36-5v8', 1.5, '#C97B74'), [68, 18]);
+add('x0blanketlow', p('M-52 2q-5-18 8-23q20-5 44-2t44 2q13 5 8 23q-14 4-28 0t-24 1t-24-1t-28 0z', '#F3A9A0', 2.4) + L('M-34-20q-4 9-3 20M-2-21q-2 9 0 20M32-20q4 9 3 20', 1.6, '#C97B74'), [55, 25]);
+// The street after closing time: every front has its shutter down.
+add('x0shutters', [-128, -43, 43, 128].map(x => b(x - 41, -94, 82, 94, '#AEB6C2', 1, 2.6) + L([...Array(8)].map((_, i) => `M${x - 39}-${12 + i * 10}h78`).join(''), 1.2, '#7E8798') + b(x - 8, -7, 16, 4, '#5B6473', 1, 1.4)).join(''), [170, 96]);
+const railCap = k => at(0, 0, k, p('M-20-6q-2-16 20-17q22 1 20 17q-20-5-40 0z', '#3E6FB0', 2.4) + p('M-20-6q20-5 40 0v5q-20-5-40 0z', '#E8604C', 2) + o(0, -13, 3.4, 3.4, '#FFD968', 1.4) + p('M-15 0q15-7 30 0q-15 7-30 0z', '#2A3A5C', 2));
+add('x0railcaps', at(-20, 0, 1, railCap(1)) + at(28, 0, 1, railCap(.7)), [44, 26]);
 const machine = (lit, face) => b(-24, -92, 48, 88, lit ? '#4C9FCB' : '#3E5870', 4, 2.6) + b(-18, -85, 36, 42, lit ? '#FFF6D8' : '#4A4F5C', 2, 2) + [-10, 0, 10].map(x => b(x - 3.5, -81, 7, 13, lit ? '#E5483F' : '#6C6779', 2, 1.4) + b(x - 3.5, -62, 7, 13, lit ? '#5FAE6B' : '#6C6779', 2, 1.4)).join('') + b(-15, -22, 30, 11, '#2A2433', 2, 2) + L('M-18-4v4M18-4v4', 4) + face;
 add('x0vendon', machine(1, o(-8, -36, 2, 2.6, K, 0) + o(8, -36, 2, 2.6, K, 0) + L('M-4-31q4 3 8 0', 1.7)), [26, 94]);
 add('x0vendoff', machine(0, L('M-11-35q3 2.5 6 0M5-35q3 2.5 6 0', 1.8, '#C9CED8')), [26, 94]);
@@ -267,7 +305,7 @@ add('x0blanket', p('M-40 0q-4-24 10-28q30-8 60 0q14 6 10 28q-14 5-26 0t-28 1t-26
 add('x0star', p('M0-9l2.6 6l6.4.6l-4.8 4.2l1.4 6.2l-5.6-3.2l-5.6 3.2l1.4-6.2l-4.8-4.2l6.4-.6z', '#FFE38A', 1.4), [10, 10]);
 
 // A wall clock for the times the stories need: the hour hand is the short one.
-for (const [n, h, m] of [['midnight', 0, 30], ['morning', 9, 0], ['noon', 12, 20]]) { const at = (deg, r) => `${(r * Math.sin(deg * Math.PI / 180)).toFixed(1)} ${(-r * Math.cos(deg * Math.PI / 180)).toFixed(1)}`; add('x0clock' + n, o(0, 0, 40, 40, W, 3) + L('M0-33v5M0 33v-5M33 0h-5M-33 0h5', 2.4) + L(`M0 0L${at(h * 30 + m / 2, 17)}`, 4.4) + L(`M0 0L${at(m * 6, 27)}`, 3) + o(0, 0, 3, 3, K, 0), [42, 42]); }
+for (const [n, h, m] of [['late', 0, 5], ['midnight', 0, 30], ['six', 6, 0], ['morning', 9, 0], ['noon', 12, 20]]) { const at = (deg, r) => `${(r * Math.sin(deg * Math.PI / 180)).toFixed(1)} ${(-r * Math.cos(deg * Math.PI / 180)).toFixed(1)}`; add('x0clock' + n, o(0, 0, 40, 40, W, 3) + L('M0-33v5M0 33v-5M33 0h-5M-33 0h5', 2.4) + L(`M0 0L${at(h * 30 + m / 2, 17)}`, 4.4) + L(`M0 0L${at(m * 6, 27)}`, 3) + o(0, 0, 3, 3, K, 0), [42, 42]); }
 // A face that has gone red. Put it over the middle of somebody's head.
 add('x0redface', '<ellipse cx="0" cy="0" rx="27" ry="17" fill="#E8362E" opacity=".42"/>', [28, 18]);
 // The park in fall and in winter, as a backdrop: the ground begins at y=-40.

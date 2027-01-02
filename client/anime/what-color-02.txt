@@ -27,9 +27,10 @@
 @ word よる | night
 % しろ | White
 [museum wide] The next night. Sakai shines a flashlight on a white picture. A white chameleon is holding its breath.
++ x0nightpane 318 124 92 back
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 back
-clerk 70 plain hold=x0flashlight,r wear=uniform
+clerk 70 plain hold=x0flashlight,r wear=suit
 サカイ> … しろ 。 | ...{しろ White}.
 * wait .4
 clerk puzzled
@@ -44,7 +45,7 @@ clerk plain
 % くろ ！ ！ | Black!!
 [museum wide] The lights go out, and so does the flashlight. Everything is black. There's only one round eye.
 * sound switch-off
-clerk 90 cry wear=uniform
+clerk 90 cry wear=suit
 + x0dark 170 192 100
 + x0chameyes 230 140 100
 * wait .7
@@ -57,13 +58,13 @@ clerk 90 cry wear=uniform
 - right | くろ 。 | {くろ Black}.
 - near | しろ 。 | {しろ White}. | しろ ？ … いいえ … なにいろ ？ | {しろ White}? ...{いいえ No}... {なにいろ What color}?
 - near | こんばんは 。 | {こんばんは Good evening}. | だ 、 だれ ！ ？ … なにいろ ？ | {だれ W-who's that}?! ...{なにいろ What color}?
-サカイ> だれ か … | {だれ+か Somebody}... | off
+サカイ> … だれ ？ | ...{だれ Who's there}? | off
 * wait .5
 [museum wide] Something begins to shine in the dark. The chameleon has turned yellow, and it's glowing. Sakai is sitting on the floor.
 + x0darkglow 170 192 132
 + x0chamyellow 220 192 90
 * sound sparkle
-clerk 112 cry pose=floor wear=uniform
+clerk 112 cry pose=floor wear=suit
 * wait .6
 clerk plain
 サカイ> … きいろ … | ...{きいろ Yellow}...
@@ -73,22 +74,26 @@ clerk plain
 [museum wide] The chameleon walks slowly up to Sakai, still shining. Sakai wipes away a tear.
 + x0darkglow 170 192 132
 + x0chamyellow 260 192 90 id=cham
-clerk 112 sad pose=floor wear=uniform
+clerk 112 sad pose=floor wear=suit
 * move cham 190 192 in=1.6
 * wait .5
 イロ> … だいじょうぶ ？ | ...{だいじょうぶ Are you all right}? | off
 clerk happy
 サカイ> … はい 。 だいじょうぶ 。 | ...{はい Yes}. {だいじょうぶ I'm all right}.
 * wait .4
+イロ> … イロ 。 | ...{イロ Iro}. | off
+clerk plain
+* wait .4
 ?> サカイ | なまえ 、 なに ？ | {なに What's} {なまえ your name}? | イロ | off
 - right | イロ 。 | {イロ Iro}.
 - near | きいろ 。 | {きいろ Yellow}. | きいろ ？ … なまえ は ？ | {きいろ Yellow}? ...And {なまえ your name}?
-- wrong | だれ も いない よ 。 | {だれ+も+いない Nobody's here}. | … いる よ 。 | ...Yes, {いる you are}.
+- wrong | いない よ 。 | {いない Not here}. | … いる よ 。 | ...Yes, {いる you are}.
 &= before
 [museum wide] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
++ x0nightpane 318 124 92 back
 + x0wallyellow 216 192 100 back
 + x0chamred 216 140 90
-clerk 80 shock wear=uniform
+clerk 80 shock wear=suit
 イロ> はくしょん ！ | {はくしょん Achoo}! | off
 サカイ> だれ ！ ？ | {だれ Who's there}?!
 &= good | イロ ！ | Iro! | いろ means "color", and it's the chameleon's name, too. So きいろ sounds a little like "Yellow Iro"!
@@ -96,7 +101,7 @@ clerk 80 shock wear=uniform
 [museum wide] Sakai and the yellow chameleon sit side by side on the floor, in a small circle of light.
 + x0darkglow 170 192 132
 + x0chamyellow 216 192 90
-clerk 112 laugh pose=floor wear=uniform
+clerk 112 laugh pose=floor wear=suit
 サカイ> イロ ！ … きいろ ！ | {イロ Iro}! ...{きいろ Ki-iro}!
 イロ> はい ！ | {はい Yes}! | off
 * sound laugh
@@ -105,7 +110,7 @@ clerk 112 laugh pose=floor wear=uniform
 [museum wide] The chameleon has closed its eye to hide. It's still glowing. Sakai can't help smiling.
 + x0darkglow 170 192 132
 + x0hideyellow 210 192 90
-clerk 112 laugh pose=floor wear=uniform
+clerk 112 laugh pose=floor wear=suit
 サカイ> … きいろ 。 | ...{きいろ Yellow}.
 * wait .6
 イロ> … はい 。 | ...{はい Yes}. | off
@@ -118,11 +123,12 @@ clerk 112 laugh pose=floor wear=uniform
 + x0chameyes 170 140 90
 * wait 1
 [museum wide] Sakai has brought two cups. One is for the chameleon. It turns as green as the tea.
-clerk 90 happy down,hold hold=x0teacup,r wear=uniform
+clerk 90 happy down,hold hold=x0teacup,r wear=suit
 + x0teacup 176 192 90
 + x0chamgreen 250 192 90
 サカイ> どうぞ 。 | {どうぞ Here you are}.
 イロ> … みどり ！ | ...{みどり Green}! | off
+サカイ> はい 。 みどり ！ | {はい Yes}. {みどり Green}!
 * mark tea
 * wait .8
 &= next | ピンク ！ ？ | Pink?!
@@ -137,7 +143,7 @@ clerk 90 happy down,hold hold=x0teacup,r wear=uniform
 ? ゆき は 、 なにいろ です か 。 | しろ | くろ | みどり
 = | しろ is white, like snow. | What color is snow? | White | Black | Green
 ^ ゆき は しろ です 。
-? カメレオン の なまえ は 、 なに です か 。 | イロ | サカイ | クロ
+? カメレオン の なまえ は 、 何[なん] です か 。 | イロ | サカイ | クロ
 = | いろ means "color". It's a good name for a chameleon. | What's the chameleon's name? | Iro | Sakai | Kuro
 ^ 「 イロ 」 です 。 いい なまえ です 。
 ~ くろ is black, しろ is white and みどり is green. いろ means color, and it's hiding inside きいろ and なにいろ.

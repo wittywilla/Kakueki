@@ -34,3 +34,5 @@ Two sparrows on a wire, and one short word. Each season Chun gets as far as す 
 - わたし も 、 すいか 。 as a loving joke.
 - あつい 、 ね 。 is written with a pause here, so that ね can be tapped. People say it in one breath.
 - いも 、 すき ！ without が.
+
+**How to tell them apart:** Piko has a tuft of feathers on top of the head, and Chun doesn't. The pair at the very end are other birds: a blue one and a black one. Chun and Piko share the scarf between them.

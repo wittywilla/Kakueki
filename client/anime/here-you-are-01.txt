@@ -19,7 +19,7 @@
 @ word ポンコツ | Ponkotsu, for short
 @ word いち | one
 % りんご | An Apple
-[park wide] A sunny path in the park. Mimi has one big red apple, and is just about to bite into it. Haru is sitting on the grass, holding an empty stomach.
+[park wide] A sunny path in the park. Mimi has one big red apple with a little yellow heart on it, and is just about to bite into it. Haru is sitting on the grass, holding an empty stomach.
 * noise birds
 mimi 232 happy down,front hold=x0apple,r
 haru 84 sad belly,down pose=floor
@@ -79,12 +79,12 @@ mimi 236 sad belly,down pose=sit
 ! グー
 ponkotsu 80 happy down,front hold=x0apple,r lcd=りんご from=left by=slide in=1.5
 * wait .5
-ponkotsu 150 proud by=slide in=.8
+ponkotsu 130 proud by=slide in=.8 lcd=★
 ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 mimi shock pose=none
 * wait .5
 ミミ> … りんご ？ | ...{りんご An apple}?
-* camera in to=mimi zoom=1.5 in=.8
+* camera in to=ponkotsu zoom=1.5 in=.8
 * sound sparkle
 ミミ> … これ … ！ | ...{これ This} is...!
 * mark home
@@ -95,20 +95,20 @@ mimi shock pose=none
 - near | こんにちは ！ | {こんにちは Hello}! | こんにちは 。 … どうぞ ！ | {こんにちは Hello}. ...{どうぞ Here you are}!
 - wrong | いいえ 、 どうぞ ！ | {いいえ No}, {どうぞ you have it}! | いいえ 、 どうぞ ！ | {いいえ No}, {どうぞ YOU have it}!
 &= good | ありがとう ！ | Thank You! | どうぞ is for giving: "here you are". ありがとう is for getting. One apple, and it went all the way around.
-^ 「 どうぞ 。 」 「 ありがとう 。 」 りんご は 、 ミミ に 帰[かえ]りました 。
+^ 「 どうぞ 。 」 「 ありがとう 。 」 りんご は … ミミ ！
 [park wide] Mimi has cut the apple into little rabbits, one for everybody. Haru, Penda and Ponkotsu lean in to look.
-haru 40 love
-mimi 200 proud
-penda 124 love front,front hold=x0slices,both,70
-ponkotsu 292 happy lcd=OK
+haru 34 happy
+mimi 112 proud front,front hold=x0slices,both,70
+penda 212 love k=.85
+ponkotsu 306 happy lcd=OK k=.9
 ミミ> みんな 、 どうぞ ！ | {どうぞ Here you are}, {みんな everybody}!
 ハル> ありがとう ！ | {ありがとう Thank you}!
 * sound munch
 * wait .6
 &= oops | いいえ 、 どうぞ ！ | No, You Have It! | It's kind to say いいえ、どうぞ, "no, you have it". But somebody has to say ありがとう in the end.
-^ 「 いいえ 、 どうぞ 。 」 「 いいえ 、 どうぞ 。 」 … だれ が 食[た]べますか=食べる 。
+^ 「 いいえ 、 どうぞ 。 」 「 いいえ 、 どうぞ 。 」 … いただきます ！
 [park wide] The apple lies on the grass between Mimi and Ponkotsu. They both point at it. Haru can't take any more.
-+ x0apple 142 192 110
++ x0apple 142 192 110 id=a
 mimi 216 angry point,down
 ponkotsu 64 happy lcd=どうぞ
 ミミ> どうぞ ！ | {どうぞ Here you are}!
@@ -116,13 +116,16 @@ ponkotsu 64 happy lcd=どうぞ
 ミミ> どうぞ ！ ！ | {どうぞ HERE YOU ARE}!! | shout
 haru 296 tired from=right by=walk in=.9
 ハル> … いただきます 。 | ...{いただきます I'll have it}, then.
+* hide a
+haru eat down,front hold=x0apple,r
 * sound munch
 mimi shock
 &= always
 % … りんご … ？ | ...An Apple...?
-[park wide time=evening cut=iris] Evening. Maimai finally arrives, out of breath. Everybody has gone. There's only an empty plate on the grass.
+[park wide time=evening cut=iris] Evening. Maimai finally arrives, out of breath. Everybody has gone. There's only a plate on the grass, with one small brown seed.
 * noise crickets
 + x0plate 220 192 120
++ x0seed 220 188 170
 maimai 90 happy from=left by=slide in=2.4
 マイマイ> りんご … ！ | {りんご An apple}...!
 * wait .7
@@ -132,26 +135,30 @@ maimai sad
 マイマイ> … りんご … | ...{りんご Apple}...
 * mark late
 * wait .6
-[park wide time=evening] There was one small brown seed left. Maimai pushes some earth over it, very gently.
-+ x0mound 220 192 90
+[park wide time=evening] Maimai puts the seed in the ground, and pushes some earth over it, very gently.
++ x0seed 220 170 200 id=seed
 maimai 130 plain
+* move seed 220 190 in=.8
+* wait .3
+* hide seed
++ x0mound 220 192 90
 * sound put-down
 マイマイ> … どうぞ 。 | ...{どうぞ Here you are}.
 * wait 1
 &= next | すみません ！ | Excuse Me!
-[street wide] Kumada walks down the street. Something red has just fallen out of a coat pocket.
-kumada 230 happy wear=overcoat
+[street wide] Kumada walks down the street. A glove has just fallen out of a coat pocket.
+kumada 230 happy wear=overcoat gloves=l
 + x0glove 120 192 90
 kumada offR by=walk in=1.6
 ミミ> すみません ！ | {すみません Excuse me}! | off
 ? ミミ が りんご を あげます=あげる 。 何[なん] と 言[い]います=言う か 。 | どうぞ 。 | ありがとう 。 | いくつ ？
 = give | The one who gives says どうぞ, "here you are". | You're giving somebody an apple. What do you say? | Here you are. | Thank you. | How many?
-^ あげる 人[ひと] は 「 どうぞ 」 、 もらう 人[ひと] は 「 ありがとう 」 。
-? りんご は 、 さいご に だれ に 帰[かえ]りました=帰る か 。 | ミミ | ハル | ペン田[だ]
+^ 「 どうぞ 。 」 「 ありがとう 。 」
+? りんご は 、 さいご に だれ の ところ に 戻[もど]りました=戻る か 。 | ミミ | ハル | ペン田[だ]
 = home | Mimi, Haru, Penda, Ponkotsu, and back to Mimi. | Who did the apple come back to? | Mimi | Haru | Penda
-^ ミミ 、 ハル 、 ペン田[だ] 、 ポンコツ 、 そして ミミ です 。
+^ ミミ 、 ハル 、 ペン田[だ] 、 ポンコツ … ミミ です 。
 ? だれ が 、 りんご を 食[た]べません=食べる でした か 。 | マイマイ | ハル | ポンコツ
 = late | Poor Maimai. But look what they did with the last seed. | Who got there too late for the apple? | Maimai | Haru | Ponkotsu
-^ マイマイ は 、 おそかった です 。 でも 、 種[たね] が ありました 。
+^ マイマイ です 。 りんご … ない 。
 ~ どうぞ is here you are, and ありがとう is thank you. りんご is an apple.
 ^ 「 どうぞ 」 と 「 ありがとう 」 。 いつも いっしょ です 。

@@ -30,3 +30,5 @@ Everybody is from the main cast, with their own voice: **Mimi** G, **Haru** B, *
 - すみません 。 これ 、 どうぞ 。 for giving back something that was dropped. An adult might say 落としましたよ.
 - みず 、 どうぞ 。 to a plant.
 - The quiz explanations in Japanese.
+
+**Things that come back:** the apple has a small yellow heart on it. Kumada's glove is pale gray with a blue cuff.

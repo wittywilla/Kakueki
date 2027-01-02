@@ -27,6 +27,7 @@
 % はる | Spring
 [park wide weather=petals] Spring. Two sparrows sit on a long wire, as far apart as they can. Neither of them looks at the other.
 * noise birds
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdashy 40 108 110
 + x0birdbshy 300 108 110
@@ -37,6 +38,7 @@
 * mark hello
 * wait .6
 [park wide weather=petals] Chun moves one tiny step to the right. Then another one. Then it takes a deep breath.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birda 40 108 110 id=a
 + x0birdb 300 108 110
@@ -48,6 +50,7 @@
 * wait .6
 % す … | I...
 [park wide weather=petals] Piko looks up. Chun's feathers stand on end. Petals float down between them.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdaup 70 108 120
 + x0birdb 300 108 110
@@ -71,10 +74,11 @@
 * wait .6
 % … さくら … | ...Cherry Blossom...
 [park wide weather=petals] One petal lands right on top of Piko's head. Piko doesn't notice.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birda 70 108 110
 + x0birdb 284 108 130
-+ x0petalhat 278 68 110
++ x0petalhat 276 62 110
 * sound sparkle
 * wait .8
 ?> チュン | … きれい … | ...{きれい Beautiful}... | ピコ | off
@@ -82,7 +86,7 @@
 - near | … なに ？ | ...{なに What is}? | … は 、 はな ！ … きれい ！ | ...{はな Th-the flowers}! ...{きれい Beautiful}!
 - wrong | いいえ 。 | {いいえ No}. | … ！ | ...!
 &= good | きれい ！ | Beautiful! | すごい means "incredible", and Japanese people say it all day long. きれい is "beautiful". Chun didn't mean the flowers.
-^ チュン は 、 はな を 見[み]て いません=いる 。 ピコ を 見[み]て います 。
+^ チュン は 、 はな … ？ いいえ 。 ピコ 、 きれい 。
 [park wide weather=petals] Piko looks at the flowers. Chun looks at Piko, turns pink, and quickly looks at the flowers, too.
 + x0cherry 170 192 110 back
 + x0wire 170 96 100
@@ -92,9 +96,10 @@
 * hide a1
 + x0birdashy 70 94 110
 チュン> … きれい 。 | ...{きれい Beautiful}. | off
-&= oops | … いいえ ？ | ...No? | いいえ is a short word with a long echo. Piko only meant "no, there's nothing on my head".
-^ ピコ は 、 あたま の うえ を 見[み]ました=見る 。
+&= oops | … いいえ ？ | ...No? | いいえ is also how people wave off a compliment. Piko thought Chun meant Piko. And Chun did.
+^ 「 きれい … 」 「 いいえ 。 」 … いいえ 、 きれい です 。
 [park wide weather=petals] Piko looks straight up, and the petal falls off. Chun has pulled in its head until there's no neck left.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdaround 70 108 90
 + x0birdbup 284 108 110
@@ -105,6 +110,7 @@
 % … すき … | ...I Like You...
 [park wide weather=petals time=evening cut=iris] Evening. Piko has flown home. Chun sits alone on the wire, and tells the empty place next to it.
 * noise evening
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birda 90 108 110
 * wait .8
@@ -112,6 +118,7 @@
 * mark word
 * wait 1
 [park wide weather=petals time=evening] Behind Chun, on the other end of the wire, sits Piko again. It had forgotten something.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdb 300 108 110
 + x0birdashy 90 108 110
@@ -130,12 +137,12 @@
 チュン> … す … す … | ...I... I... | off
 ? すばらしい もの を 見[み]ました=見る 。 何[なん] と 言[い]います=言う か 。 | すごい ！ | ごめんなさい 。 | どこ ？
 = tree | すごい！ For cherry blossom, for a goal, for a very large cake. | You see something wonderful. What do you say? | Incredible! | I'm sorry. | Where?
-^ 「 すごい ！ 」 は 、 とても べんり です 。
+^ 「 すごい ！ すごい さくら ！ 」
 ? さくら は 、 いつ です か 。 | はる | なつ | ふゆ
 = tree | はる is spring. In Tokyo, the cherry trees usually bloom at the end of March. | When is cherry blossom? | Spring | Summer | Winter
 ^ さくら は はる です 。
 ? チュン は 、 ほんとう は 何[なん] と 言[い]いたかった=言う です か 。 | すき | すごい | さくら
 = word | すき: "I like it", and "I like you". Two sounds, and so hard to say. | What did Chun really want to say? | I like you | Incredible | Cherry blossom
-^ 「 すき 」 です 。 でも 、 言[い]えません でした 。
+^ 「 す … すき 。 」
 ~ はる is spring, はな is a flower and すごい is incredible. すき is the word of this series. It may take a while.
 ^ 「 はな 、 きれい 、 ね 。 」 「 すごい 、 ね 。 」

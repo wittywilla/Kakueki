@@ -38,7 +38,7 @@ boss 90 shock ear,belly feet=slippers
 ヤマダ> あれ ？ … でんわ … ない ！ | {あれ Huh}? ...{でんわ My phone}... {ない it's gone}!
 * mark phone
 * wait .5
-[street wide] Haru is somewhere else, with a phone, too. Haru stops walking, and thinks very hard.
+[park wide] Haru is in the park, with a phone, too. Haru stops walking, and thinks very hard.
 haru 170 happy ear,down hold=phone,l
 * wait .4
 haru plain
@@ -47,20 +47,27 @@ haru puzzled
 ハル> … え ？ | ...{え What}?
 * wait .5
 % なか ？ した ？ | Inside? Underneath?
-[street wide] Yamada has put the bag down, and talks on the phone while looking all around it. The tail moves politely out of the way.
-+ x0bagtail 226 192 100
-boss 110 sweat ear,down hold=phone,l feet=slippers
+[street wide] Yamada lifts up the bag, still on the phone, and looks at the ground under it.
+boss 130 sweat ear,hold hold=phone,l;x0bagtail,r tilt=14 feet=slippers
 ヤマダ> かばん の した … ない ！ | {した Under} {かばん the bag}... {ない no}!
 * wait .4
+[street wide] Yamada puts the bag down, and looks inside. Two ears come up. Then two eyes.
++ x0bagtail 226 192 110 id=b
+boss 140 sweat ear,down hold=phone,l tilt=16 feet=slippers
 ヤマダ> かばん の なか … | {なか In} {かばん the bag}...
+* hide b
+* sound pop
++ x0bagpeek 226 192 110
 * sound cat-meow
-boss shock
+boss plain
+* wait .5
 ヤマダ> … ねこ 。 | ...{ねこ A cat}.
 * wait .5
 boss puzzled
 * mark bag
 * wait .4
 [street wide] Yamada looks everywhere, with the phone still at one ear.
++ x0bagpeek 256 192 110
 boss 170 puzzled ear,down hold=phone,l feet=slippers
 * wait .5
 ?> ヤマダ | ハル さん … でんわ 、 どこ ？ | {ハル Haru}... {どこ where's} {でんわ my phone}? | ハル | phone
@@ -93,16 +100,16 @@ mike 260 happy
 ヤマダ> めがね … ない ！ | {めがね My glasses}... {ない they're gone}!
 * wait .4
 &= good | あった ！ ありがとう ！ | Found It! Thank You! | もしもし is how you say hello on the phone, and only there. なか is inside, した is underneath.
-^ 電話[でんわ] で は 、 「 もしもし 」 と 言[い]います=言う 。
+^ 「 もしもし ？ 」 「 もしもし ！ 」
 [street wide] Yamada bows deeply to the phone, as people do. The cat in the bag watches.
 + x0bagpeek 246 192 110
-boss 130 happy pose=bow ear,down hold=phone,l feet=slippers
+boss 130 happy pose=bow front,down hold=phone,l feet=slippers
 ヤマダ> ありがとう ！ | {ありがとう Thank you}!
 * wait .4
 ハル> … はい … | ...{はい Sure}... | phone
 * sound cat-meow
 &= oops | … なに ？ | ...What's That? | Yamada hadn't had any coffee yet. Haru decided to come over, and be there in person.
-^ ヤマダ さん は 、 とても つかれて います=疲れる 。
+^ 「 でんわ … なに ？ 」 … でんわ は 、 それ です 。
 [street wide] Haru comes running, and points at the phone in Yamada's hand. Yamada is deeply impressed.
 boss 120 love down,front hold=phone,r feet=slippers
 haru 250 tired point,down face=-1 from=right by=run in=1
@@ -118,6 +125,7 @@ boss plain
 * wait .4
 [street wide] In the middle of the street sits Maimai, looking left and right, and close to tears.
 maimai 170 cry
++ x0tears 130 126 100
 * wait .6
 マイマイ> … いえ … ない … | ...{いえ My house}... {ない is gone}...
 * mark house
@@ -129,12 +137,12 @@ boss 240 puzzled chin,down feet=slippers
 マイマイ> いえ 、 どこ … ？ | {どこ Where's} {いえ my house}...?
 ? 電話[でんわ] です 。 はじめ に 、 何[なん] と 言[い]います=言う か 。 | もしもし ？ | いただきます 。 | おやすみ 。
 = phone | もしもし is only for the phone. Nobody says it face to face. | The phone rings. What do you say first? | Hello? | Let's eat. | Good night.
-^ 「 もしもし ？ 」 と 言[い]います 。
+^ 「 もしもし ？ 」
 ? かばん の なか に 、 なに が いました=いる か 。 | ねこ | でんわ | とり
-= bag | なか is inside. Yamada saw the cat, and wasn't surprised at all. | What was in the bag? | A cat | A phone | A bird
-^ ねこ が いました 。 ミケ です 。
+= bag | なか is inside. Yamada saw the cat, and went on looking for the phone. | What was in the bag? | A cat | A phone | A bird
+^ ねこ です 。 ミケ です 。
 ? でんわ は 、 どこ に ありました=ある か 。 | て の なか | かばん の した | ポケット の なか
 = found | て is a hand. It was there from the first second. | Where was the phone? | In Yamada's hand | Under the bag | In a pocket
-^ ヤマダ さん の て の なか です 。
+^ て の なか です 。 「 それ ！ 」
 ~ なか is inside, and それ is "that", near the person you're talking to. もしもし is hello on the phone.
-^ 「 それ ！ 」 … いちばん はやい 答[こた]え です 。
+^ 「 でんわ 、 どこ ？ 」 「 それ ！ 」

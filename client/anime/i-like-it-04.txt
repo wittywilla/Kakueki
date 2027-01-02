@@ -7,6 +7,7 @@
 @ cast チュン - G Chun
 @ cast ピコ - U Piko
 @ cast ミケ mike n Mike
+@ word ね | isn't it?
 @ word はな | flowers
 @ word しー | shh
 @ word とり | a bird
@@ -71,16 +72,19 @@
 - right | お … おかえり ！ | W... {おかえり welcome home}!
 - near | … さむい ！ | ...{さむい It's cold}! | さむい 、 ね 。 … ただいま 。 | {さむい It's cold}, yes. ...{ただいま I'm home}.
 - near | … こんにちは ？ | ...{こんにちは Hello}? | こんにちは 。 … ただいま 。 | {こんにちは Hello}. ...{ただいま I'm home}.
+ピコ> ただいま ！ | {ただいま I'm home}! | off
+チュン> おかえり ！ おかえり ！ | {おかえり Welcome home}! {おかえり#2 Welcome home}! | off
 * wait .3
 [park wide weather=snow] It's a scarf, and it's very long. Piko puts one end around Chun, and the other end around itself.
 * noise wind
 + x0winterpark 170 192 100 back
 + x0wire 170 110 100
-+ x0scarfbirds 170 108 140
++ x0scarfgap 170 108 130
 ピコ> … どうぞ 。 | ...{どうぞ Here you are}. | off
 * sound cloth
 * wait .6
 チュン> … あたたかい … | ...{あたたかい It's warm}... | off
+ピコ> … あたたかい 、 ね 。 | ...{あたたかい It's warm}, {ね isn't it}? | off
 * mark scarf
 * wait .7
 % す … | I...
@@ -88,7 +92,7 @@
 * noise none
 + x0winterpark 170 192 100 back
 + x0wire 170 110 100
-+ x0scarfbirds 170 108 160
++ x0scarfgap 170 108 150
 * sound heartbeat
 * wait .6
 * sound heartbeat
@@ -119,9 +123,10 @@
 * wait .8
 ピコ> … わたし も 。 | ...{わたし Me}, {も too}. | off
 * sound sparkle
++ x0heart 170 32 110
 * wait .8
 &= oops | … すいか … | ...Watermelon... | Chun panicked. But Piko had been on the wire that evening in spring, and had heard it all.
-^ ピコ は 、 はる から 知[し]って いました=いる 。
+^ 「 わたし も 、 すいか 。 」
 [park wide weather=snow] Chun would like to hide in the scarf. Piko leans over, until their heads touch.
 * noise none
 + x0winterpark 170 192 100 back
@@ -132,6 +137,7 @@
 * wait .5
 チュン> … ！ ！ | ...!! | off
 * sound sparkle
++ x0heart 170 32 110
 &= always
 % すき ！ すき ！ | I Like You! I Like You!
 [park wide weather=petals cut=iris] Spring again. Chun can't stop saying it now. Piko has pulled the scarf over both ears.
@@ -145,11 +151,15 @@
 * mark spring
 * wait .5
 ピコ> … はい 、 はい 。 | ...{はい Yes}, {はい#2 yes}. | off
+* wait .4
+ピコ> … わたし も 。 | ...{わたし Me}, {も too}. | off
 * wait .5
-[park wide weather=petals] On the far end of the wire, a third sparrow has just sat down. It's looking at a fourth one. Its feathers stand on end.
+[park wide weather=petals] Chun and Piko sit in the middle, in one scarf. On the left end of the wire, a small blue bird has just sat down. It's looking at a small black one on the right. Its feathers stand on end.
++ x0cherry 170 192 110 back
 + x0wire 170 110 100
-+ x0birdaup 40 108 110
-+ x0birdbshy 300 108 110
++ x0scarfbirds 170 108 90
++ x0birdcup 40 108 120
++ x0birddshy 300 108 120
 * sound heartbeat
 * wait .7
 box> … す … | ...I...
@@ -162,12 +172,12 @@ mike 170 happy
 ミケ> しー … 。 | {しー Shh}...
 ? ふゆ は 、 どう です か 。 | さむい | あつい | すずしい
 = alone | さむい is for weather. For a cold drink, it's つめたい. | What's winter like? | Cold | Hot | Cool
-^ ふゆ は さむい です 。 でも 、 マフラー は あたたかい です 。
+^ ふゆ は さむい です 。
 ? 「 ただいま 。 」 … 何[なん] と 言[い]います=言う か 。 | おかえり 。 | いただきます 。 | だれ ？
 = scarf | ただいま and おかえり: one comes home, and the other was waiting. | "I'm home." What do you say? | Welcome home. | Let's eat. | Who's there?
-^ 「 おかえり 。 」 と 言[い]います 。
+^ 「 ただいま ！ 」 「 おかえり ！ 」
 ? 「 すき 。 」 … 「 わたし も 。 」 どんな 意味[いみ] です か 。 | わたし も すき です 。 | わたし は さむい です 。 | わたし は とり です 。
 = | も is "too". わたし も: me, too. | "I like you." "Me, too." What does that mean? | I like you, too. | I'm cold. | I'm a bird.
-^ 「 わたし も すき です 。 」
+^ 「 すき 。 」 「 わたし も 、 すき 。 」
 ~ ふゆ is winter, さむい is cold and あたたかい is warm. はる、なつ、あき、ふゆ: you've been through a whole year on one wire.
 ^ はる 、 なつ 、 あき 、 ふゆ 。 ずっと 、 すき 。

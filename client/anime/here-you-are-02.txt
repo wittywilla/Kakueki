@@ -12,11 +12,6 @@
 @ word すみま | the start of すみません
 @ word せん | the end of すみません
 @ word ふん | hmph
-@ word てぶくろ | a glove
-@ word ぼうし | a hat
-@ word こわかった | was scary
-@ word さむかった | was cold
-@ word たのしかった | was fun
 @ word すみません | excuse me, I'm sorry
 @ word これ | this
 @ word なに | what
@@ -24,28 +19,29 @@
 @ word はあ | phew
 @ word だれ | who
 % すみません ！ | Excuse Me!
-[street wide] A cold, bright morning. Kumada walks past in a warm coat. A red glove falls out of the pocket. Mimi sees it.
-* noise evening
-kumada 130 happy wear=overcoat from=left by=walk in=1.6
-mimi 300 plain
+[street wide] A cold, bright morning. Kumada walks past in a warm coat, with only one glove on. The other one falls out of the pocket. Mimi, in a sun hat, sees it.
+* noise wind
+kumada 130 happy wear=overcoat gloves=l from=right by=walk in=1.6
+mimi 300 plain hat=sun
 * sound put-down
-+ x0glove 96 192 90 id=glove
++ x0glove 180 192 90 id=glove
 mimi shock
 kumada offL by=walk in=1.4
-mimi 124 sweat by=run in=.8
+mimi 190 sweat by=run in=.8
 * hide glove
-mimi 124 puzzled down,front hold=x0glove,r
+mimi 190 puzzled down,front hold=x0glove,r
 ミミ> あ ！ すみません ！ | {あ Oh}! {すみません Excuse me}!
 * wait .6
 ミミ> すみません ！ ！ | {すみません EXCUSE ME}!! | shout
+mimi sweat hat=none
++ hat 226 180 70
 mimi offL by=run in=.9
 * sound put-down
-+ hat 160 180 70
 * mark glove
 * wait .5
-[street wide cut=wipe] A hat is lying in the street. Haru picks it up, and looks down the road.
+[street wide cut=wipe] A hat is lying in the street. Haru picks it up, puts it on so as not to lose it, and runs.
 haru 190 puzzled front,front hold=hat,both,70
-haru shock
+haru shock hold=none down,down hat=sun
 ハル> すみません ！ | {すみません Excuse me}!
 haru offL by=run in=.9
 * sound coin-drop
@@ -61,10 +57,10 @@ ponkotsu angry down,front hold=wallet,r,60
 ponkotsu offL by=slide in=.7
 % だれ ！ ？ | Who's There?!
 [street wide cut=wipe] Kumada has heard something. Far behind, three people are running and shouting, one after another.
-kumada 70 plain wear=overcoat
+kumada 70 plain wear=overcoat gloves=l
 * wait .4
 mimi 180 angry down,front hold=x0glove,r k=.7 g=170
-haru 238 angry front,front hold=hat,both,70 k=.66 g=168
+haru 238 angry hat=sun k=.66 g=168
 ponkotsu 300 angry down,front hold=wallet,r,60 k=.62 g=166
 * camera shake
 ミミ> すみません ！ ！ | {すみません EXCUSE ME}!! | shout
@@ -77,7 +73,7 @@ kumada offL by=run in=.7
 * wait .5
 [paving wide cut=wipe] The end of the road. Kumada has nowhere left to run, and turns around, trembling. Mimi has caught up.
 * noise wind
-kumada 80 sweat up,up wear=overcoat
+kumada 80 sweat up,up wear=overcoat gloves=l
 mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
 ミミ> … はあ … はあ … | ...{はあ Phew}... {はあ#2 phew}...
 くまだ> … な 、 なに ？ | ...{なに W-what}?
@@ -86,15 +82,16 @@ mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
 - near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … なに です か ？ | {ありがとう Thank you}? ...{なに What is it}?
 - near | りんご です か ？ | {です+か Is it} {りんご an apple}? | りんご ？ いいえ … なに です か ？ | {りんご An apple}? {いいえ No}... {なに what is it}?
 % あ ！ | Oh!
-[paving wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived with a hat, and Ponkotsu is close behind.
-kumada 46 shock wear=overcoat down,front hold=x0glove,r
+[paving wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived in Mimi's sun hat, and Ponkotsu is close behind.
+kumada 46 shock wear=overcoat gloves=l down,front hold=x0glove,r
 mimi 130 happy
-haru 206 sweat front,front hold=hat,both,70
+haru 206 sweat hat=sun
 ponkotsu 290 happy down,front hold=wallet,r,60 from=right by=slide in=.9
+* mark thanks
 くまだ> あ … ！ ありがとう ！ | {あ Oh}...! {ありがとう Thank you}!
 * sound sparkle
 kumada love
-haru happy
+haru happy up,down
 ハル> ミミ さん 、 これ ！ | {ミミ Mimi}, {これ this} is yours!
 mimi shock
 * wait .5
@@ -109,22 +106,25 @@ maimai 130 plain
 マイマイ> … どうぞ 。 | ...{どうぞ Here you are}.
 * wait .6
 &= good | ありがとう ！ ありがとう ！ | Thank You! Thank You! | すみません calls somebody you don't know: "excuse me!" It can also mean "sorry", and even "thank you".
-^ 「 すみません ！ 」 知[し]らない 人[ひと] を 呼[よ]ぶ とき の 言葉[ことば] です 。
+^ 「 すみません ！ 」 「 はい ？ 」 「 これ 、 どうぞ 。 」
 [paving wide] Everybody has their own things back: Kumada the glove, and Mimi the hat. Haru pats an empty pocket, and Ponkotsu beeps.
-kumada 46 happy wear=overcoat down,front hold=x0glove,r
+kumada 46 happy wear=overcoat gloves=l down,front hold=x0glove,r
 mimi 128 laugh front,front hold=hat,both,70
 haru 206 shock belly,down
 ponkotsu 290 happy down,front hold=wallet,r,60 lcd=どうぞ
 ハル> あ ！ | {あ Oh}!
 ポンコツ3号> すみません 。 どうぞ 。 | {すみません Excuse me}. {どうぞ Here you are}.
-haru love
+ponkotsu down,down hold=none
+haru love down,front hold=wallet,r,60
 ハル> ありがとう ！ | {ありがとう Thank you}!
 &= oops | だれ ！ ？ | Who Are You?! | だれ is "who". It's a strange thing to say to a friend who has run all this way with your hat. ありがとう would be nice.
-^ 「 だれ ！ ？ 」 … ハル は 、 悲[かな]しい です 。 「 ありがとう 」 と 言[い]いましょう=言う 。
-[paving wide] Haru puts on Mimi's sun hat and gives a small, sad wave. Mimi looks closer, and jumps.
-haru 200 sad wave,down hat=sun
+^ 「 だれ ！ ？ 」 … ハル です 。 「 ありがとう 」 です よ 。
+[paving wide] Haru is still wearing Mimi's sun hat. Haru takes it off, and Mimi jumps.
+haru 200 sad hat=sun
 mimi 100 puzzled
 ハル> ハル です … ハル … | {です I'm} {ハル Haru}... {ハル#2 Haru}...
+* wait .4
+haru sad hat=none front,front hold=hat,both,70
 * wait .5
 mimi shock
 ミミ> ハル さん ！ すみません ！ | {ハル Haru}! {すみません I'm so sorry}!
@@ -156,12 +156,12 @@ haru 230 angry cross,cross face=1
 ミミ> ふん ！ | {ふん Hmph}!
 ? 知[し]らない 人[ひと] を 呼[よ]びます=呼ぶ 。 何[なん] と 言[い]います=言う か 。 | すみません ！ | だれ ？ | おやすみ ！
 = glove | Mimi didn't know Kumada's name, so it was すみません！ "Excuse me!" | You want to call to somebody you don't know. What do you say? | Excuse me! | Who? | Good night!
-^ 名前[なまえ] が わかりません 。 「 すみません ！ 」 と 言[い]います 。
-? くまだ は 、 なに を 落[お]としました=落とす か 。 | てぶくろ | りんご | ぼうし
-= glove | てぶくろ, a glove. And then Mimi dropped a hat, and Haru dropped a wallet! | What did Kumada drop? | A glove | An apple | A hat
-^ てぶくろ です 。 ミミ は ぼうし 、 ハル は さいふ を 落[お]としました 。
-? くまだ は 、 どうして 走[はし]りました=走る か 。 | こわかった から 。 | さむかった から 。 | たのしかった から 。
-= chase | Three people were running at Kumada and shouting. Kumada didn't know they only wanted to help. | Why did Kumada run away? | It was scary. | It was cold. | It was fun.
-^ 三人[さんにん] が 大[おお]きい 声[こえ] で 走[はし]って きました 。
+^ 「 すみません ！ 」 「 はい ？ 」
+? 「 すみません ！ ！ 」 … くまだ は 、 何[なん] と 言[い]いました=言う か 。 | だれ ！ ？ | どうぞ ！ | ありがとう ！
+= chase | Three people were running at Kumada and shouting. Kumada didn't know they only wanted to help. | "EXCUSE ME!!" What did Kumada shout back? | Who's there?! | Here you are! | Thank you!
+^ 「 すみません ！ ！ 」 「 だ 、 だれ ！ ？ 」
+? 「 これ 、 どうぞ 。 」 … くまだ は 、 何[なん] と 言[い]いました=言う か 。 | ありがとう ！ | だれ ！ ？ | すみません ！
+= thanks | It was Kumada's own glove. ありがとう ！ | "Here, this is yours." What did Kumada say? | Thank you! | Who's there?! | Excuse me!
+^ 「 これ 、 どうぞ 。 」 「 あ … ！ ありがとう ！ 」
 ~ すみません is excuse me. Say it to call somebody, to get past, or to ask for help.
-^ 「 すみません 」 は 、 とても べんり な 言葉[ことば] です 。
+^ 「 すみません ！ 」 「 すみません … 」 「 すみません 。 」
