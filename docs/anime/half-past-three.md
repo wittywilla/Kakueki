@@ -2,6 +2,8 @@
 
 N5, step 5. **This page gives away every ending.**
 
+Watch: in order
+
 **Title:** the lineup called this *Good Morning, Goodnight* (おはよう、おやすみ). There's a real Japanese picture book with that name, so it was changed. Searched on 2027-01-01 in Japanese and English: nothing found with the new name. Trademarks not searched.
 
 **The question:** Who lives behind the third door, and will all three of them ever be at the front door at once?

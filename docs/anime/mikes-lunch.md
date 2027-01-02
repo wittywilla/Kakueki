@@ -2,6 +2,8 @@
 
 N5, step 2. **This page gives away every ending.**
 
+Watch: in order
+
 **Title:** searched on 2027-01-01 in Japanese and English. Nothing found with either name. Trademarks not searched.
 
 **The question:** Mike buys a fish every day, and doesn't eat it. So whose lunch is it?

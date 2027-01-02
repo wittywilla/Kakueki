@@ -23,7 +23,7 @@ daichi 250 plain feet=slippers hold,hold hold=xn5parcel,both from=right by=walk 
 yone puzzled
 おばあちゃん> 箱[はこ] ？ | A {箱 box}?
 だいち> おばあちゃん の 箱[はこ] です か 。 | {です Is} (it) {おばあちゃん Gran's} {箱 box}?
-おばあちゃん> いいえ 。 だいち の 箱[はこ] です か 。 | {いいえ No}. {です Is} (it) {だいち Daichi's} {箱 box}?
+おばあちゃん> いいえ 。 だいち の 箱[はこ] ？ | {いいえ No}. {だいち+の Daichi's} {箱 box}?
 daichi puzzled
 だいち> いいえ 。 | {いいえ No}.
 [xn5livingam mid] The box sits on the floor between them. It moves.
@@ -182,7 +182,7 @@ daichi shock
 yone laugh
 だいち> … はい 。 人[ひと] です 。 | ...{はい Yes}. (I) {です am} a {人 person}.
 &= oops | 箱[はこ] 、 箱[はこ] 、 箱[はこ] | Box, Box, Box | 電話 is a telephone, 箱 is a box, and ココ is a name. Koko believed every word. So did the paper and pen.
-^ 「 電話[でんわ] 」 は 、 箱[はこ] じゃありません 。 ココ も 、 箱[はこ] じゃありません 。
+^ 「 電話[でんわ] 」 は 、 箱[はこ] じゃありません 。 「 ココ 」 は 、 名前[なまえ] です 。
 [xn5livingam wide] The next morning. There are paper names all over the room, and every one of them says "box". Koko is very proud.
 + lowtable 120 176 90
 + xn5lbox 47 22 100 back

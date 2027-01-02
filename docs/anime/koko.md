@@ -2,6 +2,8 @@
 
 N5, step 1, for somebody who has just learned kana. **This page gives away every ending.**
 
+Watch: in order
+
 **Title:** the lineup called this *What's This?* (これは なに？), a title several real picture books have. Searched on 2027-01-01 in Japanese and English: nothing found with the new name. Trademarks not searched.
 
 **The question:** What did Gen want to say, when all he ever said was "that"?

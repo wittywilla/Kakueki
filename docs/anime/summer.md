@@ -2,6 +2,8 @@
 
 N5, step 20, the last one before N4. **This page gives away every ending.**
 
+Watch: in order
+
 **Title:** the lineup called this *The Last Day of Summer*, a title real films use. Searched on 2027-01-01 in Japanese and English: nothing found with the new name. Close ones: "One More Summer Vacation" and "One More Last Summer With You". Trademarks not searched.
 
 **The question:** Will they finish the list? And what does number ten, 言う ("say it"), mean?
