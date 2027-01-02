@@ -2,6 +2,9 @@
 
 ## Next
 
+- **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
+- When an episode ends, the main button is the next episode. Everything else says what it does.
+- Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
 - The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
 - Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.

@@ -103,6 +103,10 @@ After the view: `time=` day, dawn, evening or night · `weather=` none, rain, sn
 
 Everything a scene's description names has to be in its picture. `test/anime-scenes.test.js` checks this for our own episodes. Somebody who talks while they're out of the picture needs `| off` after the line.
 
+### The order in the library
+
+The library lists series in the order of `ANIME-SERIES.md`. After you add a series there, or change a title or a step, run `node scripts/anime-order.js`. A series' title must be the same in both places, or a test fails.
+
 ### Answers and endings
 
 Add `| write` after who answers if they write it instead of saying it.
