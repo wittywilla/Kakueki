@@ -1,0 +1,223 @@
+# a-n5-tlu-5 | N5 | みんな 、 来[き]ました=来る | Everybody at Once
+@ kind anime
+@ series ten-little-umbrellas 5
+@ subtitles on
+@ about It pours, and the whole town remembers its umbrellas at the same minute. Nozomi has seven umbrellas and no idea whose is whose.
+@ stamp soft dotted #3F7E74 #9B7CC8 | かさ 二本 | 7 → 2 | umbrella 50 50 140
+@ person nozomi hair=bob,dark skin=2 looks=either top=vest,green,white legs=pants,navy shoes=black
+@ cast のぞみ nozomi P Nozomi
+@ cast ミケ mike n Mike
+@ cast ミミ mimi G Mimi
+@ cast ペンダ penda C Penda
+@ cast メイ mei T Mei
+@ cast ハル haru B Haru
+@ cast ケン ken U Ken
+@ word 七本[ななほん] | seven (long things)
+@ word 二本[にほん] | two (long things)
+@ word 一本[いっぽん] | one (long thing)
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 何色[なにいろ] | what color
+@ word 紫[むらさき] | purple
+@ word ピンク | pink
+@ word しましま | stripes
+@ word ニャー | meow
+@ word ありません | there isn't, there aren't
+@ word 何人[なんにん] | how many people
+@ word 一人[ひとり] | one person
+% 雨[あめ] です ！ | It's Raining!
+[xn5bcornerwet wide] Rain on the window. Seven umbrellas in the stand. Nozomi is drinking in the quiet.
+* noise rain
++ xn5bstand7 176 174 96 back
+nozomi 60 happy hat=rail
+mike 300 sleepy
+のぞみ> 今日[きょう] は 、 静[しず]か です ね 。 | It's quiet today, isn't it?
+* wait .6
+* sound thunder
+* camera shake
+* wait .8
+mike plain
+ミケ> … 来[き]ます=来る よ 。 | ...They're coming.
+nozomi puzzled
+のぞみ> だれ が です か 。 | Who is?
+* sound running
+* wait .6
+[xn5bcornerwet wide] The whole town is in the lost and found at once. Everybody's wet, and everybody's talking.
+* noise crowd
+mimi 24 shock from=left by=run in=.6 k=.72
+penda 82 sweat from=left by=run in=.8 k=.72
+mei 140 sweat from=left by=run in=.7 k=.72
+haru 194 happy from=left by=run in=.9 k=.72
+ken 246 puzzled from=left by=run in=1 k=.72
+nozomi 306 shock hat=rail k=.72
+ミミ> わたし の 傘[かさ] ！ | My umbrella!
+ペンダ> わたし の 傘[かさ] ！ | My umbrella!
+メイ> わたし の 傘[かさ] ！ | My umbrella!
+nozomi dizzy
+のぞみ> みんな 、 傘[かさ] です か ！ | Is everybody here for an umbrella?!
+* titles
+% 何色[なにいろ] です か | What Color Is It?
+[xn5bcornerwet mid] Mimi's ears are dripping. She leans in.
+* noise rain
+mimi 92 sweat
+nozomi 250 sweat hat=rail
+?> ミミ | わたし の 傘[かさ] 、 どこ です か ！ | Where's my umbrella?! | のぞみ
+- right | 何色[なにいろ] です か 。 | What color is it?
+- near | 何人[なんにん] です か 。 | How many people are you? | 一人[ひとり] です ！ ミミ は 、 一人[ひとり] です ！ | One! There's only one Mimi!
+- wrong | 傘[かさ] は 、 ありません=ある 。 | There aren't any umbrellas. | えっ 。 … そこ に 、 あります=ある よ ？ | Huh? ...They're right there.
+[xn5bcornerwet wide missed=1] Mimi points at the stand. Mike has already put a paw on the pink one.
+* noise rain
++ xn5bstand7 190 174 90 back
+mimi 60 angry down,out k=.88
+nozomi 300 sweat hat=rail
+mike 130 smug k=.8
+ミケ> ピンク です ね 。 | It's pink, isn't it?
+[xn5bcornerwet wide] Mimi has her pink umbrella, and hops on the spot.
+* noise rain
+mimi 92 laugh down,hold hold=xn5bshutpink,r,90 k=.88
+nozomi 250 happy hat=rail
+ミミ> ピンク です ！ これ です ！ | Pink! This one!
+* mark pink
+mimi offL by=hop in=1
+* wait .4
+のぞみ> 次[つぎ] の 人[ひと] ！ | Next!
+[xn5bcornerwet wide] Penda the penguin looks very serious. The umbrella in their wing has blue stripes.
+* noise rain
+penda 92 proud down,hold hold=xn5bshutstripe,r,90
+nozomi 256 happy hat=rail
+ペンダ> しましま です 。 | It's striped.
+のぞみ> しましま です ね 。 | It's striped.
+penda offL by=walk in=1
+[xn5bcornerwet wide] Mei and Haru both want the same green umbrella. Haru's holding a clear one, and hasn't noticed.
+* noise rain
+mei 80 angry
+haru 206 angry down,hold hold=xn5bshutclear,r,90
++ xn5bshutgreen 138 140 100
+nozomi 296 sweat hat=rail
+メイ> 緑[みどり] は 、 わたし の です 。 | The green one's mine.
+ハル> えっ 。 わたし の です よ 。 | What? It's mine.
+* wait 1
+mike 250 plain from=right by=walk in=1 k=.8
+ミケ> ハル さん の は 、 それ です 。 | Haru, that's yours.
+* wait .6
+[xn5bcornerwet wide] Haru looks down. There's been a clear umbrella in Haru's hand the whole time.
+* noise rain
+mei 80 puzzled hold,down hold=xn5bshutgreen,l,90
+haru 206 shock down,hold hold=xn5bshutclear,r,90
+nozomi 296 puzzled hat=rail
+* wait .8
+ハル> … あっ 。 見[み]えません=見える でした ！ | ...Oh. I couldn't see it!
+* sound rimshot
+* mark clear
+mei laugh
+* wait .8
+% 最後[さいご] の 人[ひと] | The Last One
+[xn5bcornerwet mid] Only Ken is left. Ken looks at the ceiling, thinking hard.
+* noise rain
+ken 92 puzzled
+nozomi 250 plain hat=rail
+のぞみ> 何色[なにいろ] です か 。 | What color is it?
+* wait 1
+ケン> … わかりません=わかる 。 | ...I don't know.
+nozomi shock
+* wait .6
+ken sweat
+ケン> いつも 、 忘[わす]れます=忘れる から 。 | Because I always forget it.
+?> ケン | わたし の は 、 どれ です か 。 | Which one's mine? | のぞみ
+- right | この 紫[むらさき] の 傘[かさ] です 。 | It's this purple umbrella.
+- near | この 傘[かさ] の 紫[むらさき] です 。 | It's this umbrella's purple. | 傘[かさ] の 、 紫[むらさき] ？ 傘[かさ] が 、 ほしい です … 。 | The umbrella's purple? I'd like the umbrella...
+- wrong | 全部[ぜんぶ] 、 どうぞ ！ | Take them all! | 全部[ぜんぶ] ！ 手[て] は 、 二[ふた]つ です よ ！ | All of them! I've only got two hands!
+&= good | 紫[むらさき] の 傘[かさ] | The Purple Umbrella | The word that matters comes last. 紫の傘 is an umbrella that's purple. 傘の紫 is a purple that belongs to an umbrella.
+^ 「 紫[むらさき] の 傘[かさ] 」 は 傘[かさ] です 。 「 傘[かさ] の 紫[むらさき] 」 は 色[いろ] です 。
+[xn5bcornerwet wide] Ken takes the purple umbrella and waves. There's something small lying on the floor behind him.
+* noise rain
+ken 120 happy down,hold hold=xn5bshutpurple,r,90
+nozomi 276 happy hat=rail
+ケン> これ です ！ ありがとう ！ | That's it! Thank you!
+ken offL by=run in=1
++ phone 150 184 34
+* sound pop
+* wait .8
+nozomi shock
+のぞみ> … ケン さん ！ 電話[でんわ] ！ | ...Ken! Your phone!
+* wait .8
+&= oops | 手[て] は 、 二[ふた]つ | Only Two Hands | 紫の傘 is a purple umbrella. Put what it's like first, then の, then the thing. 全部 means every one of them.
+^ 「 紫[むらさき] 」 、 「 の 」 、 「 傘[かさ] 」 です 。
+[xn5bcornerwet wide] Ken is leaving with an umbrella in each hand. Neither of them is purple.
+* noise rain
+ken 110 happy hold,hold hold=xn5bshutred,l,90;xn5bshutthread,r,90
+nozomi 276 shock hat=rail
+ケン> ありがとう ！ | Thank you!
+* wait .6
+のぞみ> ケン さん ！ 紫[むらさき] ！ 紫[むらさき] です ！ | Ken! Purple! It's the purple one!
+ken shock
+* sound record-scratch
+* wait 1
+&= always
+% 二本[にほん] | Two
+[xn5bcornerwet wide] It's quiet again. There are two umbrellas in the stand: a red one, and the white one with the thread.
+* noise rain
++ xn5bstand2 176 174 96 back
+nozomi 60 tired hat=rail
+mike 300 plain
+のぞみ> … 二本[にほん] です 。 | ...Two.
+* wait 1
+nozomi puzzled
+* sound umbrella-open
+* wait .8
+[xn5bfrontnight wide weather=rain] Night. A child is standing under the roof of the station, looking up at the rain, with nothing to hold over their head.
+* noise heavy-rain
+sora 176 sad
+* wait 2
+[xn5bcornerlate mid] Nozomi looks at the white umbrella. Then at the window.
+* noise rain
+nozomi 120 plain hat=rail
++ xn5bshutthread 226 150 120
+* wait 1.8
+nozomi happy
+* wait .8
+[xn5bfrontnight wide weather=rain] The child is walking home under a white umbrella, with red thread around the handle.
+* noise heavy-rain
+sora 120 happy down,hold hold=xn5bopenthread,r,100
+* wait 1
+sora offL by=walk in=2.4
+* wait 1
+[xn5bcorner wide] The next morning. Mike sits in front of the stand. There's only a red umbrella in it.
+* noise birds
++ xn5bstand1 176 174 96 back
+mike 276 puzzled
+nozomi 60 plain hat=rail
+ミケ> のぞみ さん 。 白[しろ]い 傘[かさ] は 、 どこ です か 。 | Nozomi, where's the white umbrella?
+* wait 1.4
+nozomi smug
+* wait .6
+のぞみ> … ニャー 。 | ...Meow.
+* mark meow
+mike shock
+* wait 1
+mike love
+* wait 1.2
+&= before | 一本[いっぽん] 、 多[おお]い です | One Too Many
+[xn5bcorner wide] The white umbrella in the stand, with its red thread.
+* noise birds
++ xn5bstand7 176 174 96 back
+nozomi 52 puzzled hat=rail
+mike 300 plain
+のぞみ> ミケ さん は 、 毎晩[まいばん] 、 傘[かさ] を 出[だ]します=出す 。 | Mike puts an umbrella out every night.
+のぞみ> 今[いま] 、 七本[ななほん] です 。 | Now there are seven.
+&= next | 赤[あか]い 傘[かさ] | The Red Umbrella
+[xn5bcorner wide] The stand, with only the red umbrella left.
++ xn5bstand1 176 174 96 back
+nozomi 290 puzzled hat=rail
+のぞみ> 赤[あか]い 傘[かさ] は … だれ の です か 。 | The red one... whose is it?
+? ミミ の 傘[かさ] は 、 何色[なにいろ] です か 。 | ピンク | 緑[みどり] | 紫[むらさき]
+= pink | ピンクです！これです！ Mimi's is the pink one. | What color is Mimi's umbrella?
+^ ミミ は 、 ピンク の 傘[かさ] を 持[も]って 帰[かえ]りました 。
+? ハル の 傘[かさ] は 、 どこ に ありました=ある か 。 | ハル の 手[て] | ミケ の 前[まえ] | 駅[えき] の 外[そと]
+= clear | It's a clear umbrella, so Haru never noticed it. It was in Haru's own hand. | Where was Haru's umbrella?
+^ ハル は 、 もう 持[も]って いました 。 でも 、 見[み]えません でした 。
+? のぞみ さん は 、 どうして 「 ニャー 」 と 言[い]いました=言う か 。 | 白[しろ]い 傘[かさ] を 出[だ]した=出す から 。 | 猫[ねこ] が 好[す]き だ から 。 | 傘[かさ] を 忘[わす]れた=忘れる から 。
+= meow | It's just what Mike said when Nozomi asked about the thread. This time Nozomi put the umbrella out. | Why did Nozomi say "meow"?
+^ 前[まえ] に 、 ミケ が 「 ニャー 」 と 言[い]いました 。 今日[きょう] は 、 のぞみ さん です 。
+~ 何色 asks for a color, 何人 for how many people, and 何本 for how many long things. Start with 何 and say what you're asking about.
+^ 「 何色[なにいろ] 」 「 何人[なんにん] 」 「 何本[なんぼん] 」 。 みんな 「 何[なに] 」 です 。

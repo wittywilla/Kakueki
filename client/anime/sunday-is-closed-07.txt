@@ -1,0 +1,233 @@
+# a-n5-sic-7 | N5 | 日曜日[にちようび] は 休[やす]み です | Sunday Is Closed
+@ kind anime
+@ series sunday-is-closed 7
+@ subtitles on
+@ about Six people who don't know what to do with a day off have all come to see Maimai. There's a little door in Maimai's shell, and a paper on it.
+@ stamp soft double #D8434E #C98A12 | 日曜日 休み | CLOSED TODAY | snail 50 50 140
+@ cast マイマイ maimai T Maimai
+@ cast ふみ fumi D Fumi
+@ cast ゴロー goro R Goro
+@ cast しばお shibao B Shibao
+@ cast プリヤ先生 priya Q Dr. Priya
+@ cast マテオ mateo S Mateo
+@ cast ヌル nur W Nur
+@ word プリヤ先生[せんせい] | Dr. Priya
+@ word 急行[きゅうこう] | an express
+@ word えっ | huh?
+@ word あっ | oh!
+@ word いらっしゃいませ | welcome (to a shop or a customer)
+@ word はじめて | for the first time
+@ word いす | a chair
+@ word うーん | hmm
+@ word ありません | there isn't, there aren't
+% みんな 、 来[き]ました=来る | Everybody Came
+[park wide] The park, on Sunday morning. Six people are standing on the grass. Each of them has a letter, and none of them knows the others.
+* noise birds
+fumi 30 plain k=.72 down,hold hold=xn5bletter,r,50
+goro 86 plain k=.72 down,hold hold=xn5bletter,r,50
+shibao 142 puzzled k=.72 down,hold hold=xn5bletter,r,50
+priya 198 plain k=.72 down,hold hold=xn5bletter,r,50
+mateo 254 plain k=.72 down,hold hold=xn5bletter,r,50
+nur 310 puzzled k=.72 down,hold hold=xn5bletter,r,50
+ふみ> あの … 手紙[てがみ] を 、 もらいました=もらう 。 | Um... I got a letter.
+shibao shock
+しばお> わたし も です ！ | So did I!
+priya shock
+プリヤ先生> わたし も 。 | Me, too.
+* wait .6
+ヌル> わたし も です ！ はじめて です ！ | So did I! It's my first!
+* wait .6
+[park wide] Maimai comes along the path, as fast as they can go.
+* noise birds
+nur 300 happy k=.72
+mateo 250 happy k=.72
+maimai 96 proud from=left by=slide in=2.4
+マイマイ> いらっしゃいませ ！ | Welcome!
+マイマイ> わたし の うち へ 、 どうぞ ！ | Please come to my house!
+* wait .6
+mateo puzzled
+マテオ> うち は 、 どこ です か 。 | Where is your house?
+* titles
+% 小[ちい]さい ドア | The Little Door
+[park close] Maimai's shell, close up. There's a little door in it, and a paper on the door.
+* noise birds
++ xn5bshellbig 170 104 150
+* sound sparkle
+* wait 1.8
+ゴロー> … ドア が 、 あります=ある 。 | ...There's a door. | off
+[park close] The paper on the little door. It says: Closed Sundays.
+* noise none
++ xn5bsignsun 170 100 170
+* wait 2
+* mark closed
+[park mid] Fumi reads it twice. Her shoulders drop.
+* noise birds
+fumi 92 sad
+maimai 250 happy
++ xn5bshelldoor 282 170 96
+?> ふみ | … 休[やす]み です か 。 | ...Is it closed? | マイマイ
+- right | はい 、 今日[きょう] は 、 休[やす]み です 。 | Yes, today's a day off.
+- near | はい 、 昨日[きのう] は 、 休[やす]み でした=です 。 | Yes, yesterday was a day off. | 昨日[きのう] ？ … 今日[きょう] は 、 どう です か 。 | Yesterday? ...What about today?
+- wrong | いいえ 、 休[やす]み じゃ ない です 。 | No, it isn't closed. | でも 、 紙[かみ] に … 。 | But the paper says...
+[park mid missed=1] Fumi points at the door. Maimai twists around to read their own paper.
+* noise birds
+fumi 92 puzzled down,out
+maimai 250 dizzy
++ xn5bshelldoor 282 170 96
+マイマイ> … あっ 。 はい 、 今日[きょう] は 、 休[やす]み です 。 | ...Oh. Yes, today's a day off.
+* wait .6
+[park wide] Six faces fall, one after the other.
+* noise none
+fumi 30 sad k=.72
+goro 86 sad k=.72
+shibao 142 cry k=.72
+priya 198 tired k=.72
+mateo 254 sad k=.72
+nur 310 sad k=.72
+* sound sad-sting
+* wait .8
+マテオ> 休[やす]み … です か … 。 | It's closed...
+* wait 1
+[park mid] Maimai looks from one to the next, with no idea what's wrong.
+* noise birds
+maimai 170 puzzled
++ xn5bshelldoor 202 170 96
+* wait .8
+マイマイ> はい 、 休[やす]み です ！ だから … 。 | Yes, it's a day off! So...
+maimai love
+マイマイ> みんな で 、 休[やす]みましょう=休む ！ | Let's all take it off together!
+* mark rest
+* wait 1.6
+[park wide] Nobody says anything. Then Shibao's tail starts to wag.
+* noise birds
+fumi 30 shock k=.72
+goro 86 shock k=.72
+shibao 142 laugh k=.72
+priya 198 shock k=.72
+mateo 254 happy k=.72
+nur 310 love k=.72
+しばお> 休[やす]み です ！ | A day off!
+* sound pop
+* wait .8
+% 中[なか] は 、 広[ひろ]い です | It's Roomy Inside
+[xn5bshellroom wide] Inside the shell there's a round room, much bigger than it should be. There's a drawing on the wall, and a clock. On a shelf are a plate and a yellow bucket. Maimai's in there, too. Nobody asks how.
+* noise home
++ xn5bchair 286 176 100 back
+maimai 60 proud k=.8
+* wait 1.4
+goro 150 shock k=.8 from=right by=walk in=1.4
+ゴロー> わたし の いす ！ | My chair!
+* wait .6
+マイマイ> はい 。 休[やす]み の 日[ひ] は 、 お客[きゃく]さん の いす です 。 | Yes. On days off, it's for guests.
+[xn5bshellroom mid] Dr. Priya and Fumi look around them.
+* noise home
+priya 92 happy
+fumi 250 happy
+プリヤ先生> 時計[とけい] も 、 あります=ある 。 | There's the clock, too.
+ふみ> 絵[え] も 。 … ゆっくり 、 見[み]ます=見る 。 | And the picture. ...I'll take my time looking at it.
+[xn5bshellroom wide] Everybody's in the round room. Goro is standing. Dr. Priya is sitting in the red chair.
+* noise crowd
+fumi 50 happy k=.66
+mateo 100 happy k=.66
+shibao 150 happy k=.66
+nur 196 happy k=.66
+goro 240 happy k=.66
++ xn5bchair 296 178 90 back
+priya 296 puzzled k=.66 pose=sit
+* wait .8
+プリヤ先生> … 休[やす]み は 、 何[なに] を します=する か 。 | ...What do we do on a day off?
+* wait 1
+fumi puzzled
+mateo puzzled
+nur puzzled
+goro puzzled
+しばお> うーん … 。 | Hmm...
+* sound clock-tick
+* wait 1
+[xn5bshellroom mid] Everybody looks at Maimai. Nur asks for all of them.
+* noise home
+maimai 92 happy
+nur 250 puzzled
+?> ヌル | 今日[きょう] は 、 何[なに] を しましょう=する か 。 | What shall we do today? | マイマイ
+- right | 何[なに] も しません=する 。 | Nothing at all.
+- near | 何[なに] か します=する 。 | We'll do something. | 何[なに] か ？ … 何[なに] です か ！ | Something? ...What is it?!
+- wrong | みんな で 、 走[はし]りましょう=走る ！ | Let's all go running! | 走[はし]ります=走る か … ！ 中[なか] で ？ | Running...! In here?
+&= good | 何[なに] も しません=する | Nothing at All | 何もしません is "I do nothing at all", and 何かします is "I do something". The first one is harder, and all six of them need the practice.
+^ 「 何[なに] も 」 の 後[あと] は 、 「 しません 」 です 。
+[xn5bshellroom wide] Nobody does anything. It's hard for the first minute, and then it isn't.
+* noise home
+fumi 50 happy k=.66
+mateo 100 sleepy k=.66 pose=sit
+shibao 156 sleepy k=.66 pose=sit
+nur 204 happy k=.66
+goro 250 sleepy k=.66 pose=sit
++ xn5bchair 306 178 90 back
+priya 306 sleepy k=.66 pose=sit
+* sound clock-tick
+* wait 2.4
+ヌル> … いい です ね 。 | ...This is nice.
+* wait 1
+&= oops | 走[はし]りました=走る | They Ran | 何もしません is "I do nothing at all". If you say 走りましょう in a room full of people who can't rest, they'll take you seriously.
+^ 休[やす]み の 日[ひ] は 、 何[なに] も しない 日[ひ] です 。
+[xn5bshellroom wide] They're all sitting on the floor, out of breath.
+* noise home
+shibao 40 dizzy k=.66 pose=sit
+mateo 90 tired k=.66 pose=sit
+goro 142 tired k=.66 pose=sit
+nur 194 dizzy k=.66 pose=sit
+priya 246 dizzy k=.66 pose=sit
+fumi 298 laugh k=.66 pose=sit
+* wait 1
+マテオ> … 休[やす]みましょう=休む … 。 | ...Let's rest...
+* wait 1.2
+&= always
+% 明日[あした] は 、 月曜日[げつようび] | Tomorrow's Monday
+[park wide time=evening] Evening. Six people are sitting on the grass beside one snail. Nobody's in a hurry.
+* noise crickets
+fumi 30 happy k=.62 pose=sit
+goro 72 happy k=.62 pose=sit
+shibao 114 happy k=.62 pose=sit
+priya 156 sleepy k=.62 pose=sit
+maimai 220 sleepy k=.76
+mateo 278 happy k=.62 pose=sit
+nur 318 happy k=.62 pose=sit
+* wait 1.4
+ゴロー> 来週[らいしゅう] も 、 来[く]る=来る ？ | Shall we come next week, too?
+ふみ> 来[き]ます=来る 。 日曜日[にちようび] は 、 休[やす]み です から 。 | I'm coming. Sunday's closed, after all.
+* mark next
+* wait 1.6
+[xn5batmuseum wide cut=wipe] The next morning. Maimai is rushing up to the museum, and it's taking a while.
+* noise birds
+maimai 90 proud from=left by=slide in=3
+マイマイ> 急行[きゅうこう] です ！ 今日[きょう] は 、 開[あ]いて=開く います=いる か ！ | Express! Is it open today?!
+* wait .8
+[xn5batmuseum close] The paper on the museum door.
++ xn5bsignmon 170 100 170
+* wait 2
+マイマイ> … 月曜日[げつようび] … 。 | ...Monday... | off
+* sound rimshot
+* wait 1
+&= before | 土曜日[どようび] の 手紙[てがみ] | Saturday: The Post Office
+[xn5bfrontnight wide] Nur with the first letter of her life, and Maimai, pleased.
+* noise crickets
+maimai 84 happy
+nur 250 love down,hold hold=xn5bletter,r,60
+ヌル> 「 日曜日[にちようび] に 、 来[き]て=来る ください 。 」 | "Please come on Sunday."
+&= next | また 、 日曜日[にちようび] に | See You on Sunday
+[xn5bshellroom wide] The round room, tidy and empty, with a red chair waiting.
+* noise home
++ xn5bchair 250 178 110 back
+* sound clock-tick
+* wait 1
+マイマイ> 日曜日[にちようび] は 、 休[やす]み です 。 … 来[き]て=来る ください ね 。 | We're closed on Sundays. ...So please come. | off
+? マイマイ の うち は 、 日曜日[にちようび] に どう です か 。 | 休[やす]み です 。 でも 、 入[はい]ります=入る 。 | 休[やす]み です 。 だれ も 、 入[はい]りません=入る 。 | 休[やす]み じゃ ない です 。
+= rest | 休み is "closed", and it's also "a rest". Maimai meant the second one: 休みです！だから、みんなで、休みましょう. | What's Maimai's house like on Sunday?
+^ 「 休[やす]み 」 は 、 二[ふた]つ の 意味[いみ] が あります 。 マイマイ の うち は 、 みんな が 休[やす]む うち です 。
+? 紙[かみ] に 、 何[なん] と 書[か]いて=書く あります=ある か 。 | 日曜日[にちようび] は 休[やす]み | 日曜日[にちようび] は パーティー | 月曜日[げつようび] は 休[やす]み
+= closed | It looks just like the paper at every other place Maimai's been this week. | What does the paper on the little door say?
+^ 「 日曜日[にちようび] は 休[やす]み 」 です 。 みんな 、 悲[かな]しい 顔[かお] を しました 。
+? ふみ さん は 、 来週[らいしゅう] の 日曜日[にちようび] 、 どう します=する か 。 | また 、 来[き]ます=来る 。 | もう 、 来[き]ません=来る 。 | 仕事[しごと] を します=する 。
+= next | 来ます。日曜日は、休みですから: "I'm coming. Sunday's closed, after all". | What's Fumi doing next Sunday?
+^ 休[やす]み だから 、 来[き]ます 。 マイマイ の うち へ 、 来[き]ます 。
+~ 休み can be a day off, a closed shop, or a rest. 休みましょう is "let's rest". Add も and しません, and you're doing nothing at all.
+^ 休[やす]み の 日[ひ] は 、 休[やす]んで ください 。
