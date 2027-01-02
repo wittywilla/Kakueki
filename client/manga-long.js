@@ -34,7 +34,7 @@ haru C! happy hold,down hold=paper,l,54
 haru 170 proud pose=walk face=-1
 ハル> 牛乳[ぎゅうにゅう] 、 卵[たまご] 、 パン 。 大丈夫[だいじょうぶ] です 。|Milk, eggs, bread. No problem.
 [shop mid] In the shop, Haru stops in front of the puddings. Everything else is forgotten.
-haru L happy down,reach; clerk R happy; + counter 268 178 86; pudding 262 120 130
+haru L happy down,reach; attendant R happy; + counter 268 178 86; pudding 262 120 130
 ! キラキラ
 店員> 今日[きょう] は 、 プリン が 安[やす]い です よ 。|The puddings are cheap today.
 ハル> プリン ！|Pudding!
@@ -134,7 +134,7 @@ haru C! puzzled down,chin
 haru 250 puzzled pose=crouch face=-1; + desk 110 150 80 back
 ハル> 机[つくえ] の 下[した] に も ありません 。|Not under the desk, either.
 [cafe mid] At the café, the waiter shakes their head.
-clerk R puzzled; haru L sweat; + table 170 190 60 back
+attendant R puzzled; haru L sweat; + table 170 190 60 back
 ハル> すみません 、 鍵[かぎ] は ありません でした か 。|Excuse me, did you find a key?
 店員> いいえ 、 ありません でした 。|No, I'm afraid not.
 [speed wide] Haru runs through the streets.
@@ -187,7 +187,7 @@ haru C! shock head,head
 ! ガーン
 ハル> あ ！|Oh no!
 [shop mid] Haru and Mei pile things on the counter.
-mei L happy; haru 175 happy; clerk 285 happy; + counter 285 178 70
+mei L happy; haru 175 happy; attendant 285 happy; + counter 285 178 70
 メイ> ケーキ と 魚[さかな] を ください 。|A cake and some fish, please.
 [nightroom mid] That night, Haru hides a box behind their back. Mike watches with narrowed eyes.
 haru R sweat back,back; mike L smug
@@ -618,7 +618,7 @@ haru R sweat down,chin; + fridge 90 150 130
 ! ガタガタ
 ハル> また 変[へん] な 音[おと] が する 。 もう 十五年[じゅうごねん] も 使[つか]って=使う いる から なあ 。|It's making that funny noise again. Well, it is fifteen years old.
 [shop mid] At the shop, the clerk shows off a shiny new fridge.
-clerk R happy out,down; haru 120 happy; + fridge 42 150 110 back
+attendant R happy out,down; haru 120 happy; + fridge 42 150 110 back
 店員> こちら は 、 話[はな]しかける だけ で 開[ひら]きます=開く 。|This one opens when you speak to it.
 ハル> へえ 、 便利[べんり] な 時代[じだい] に なった=なる もの です ね 。|Wow. What convenient times we live in.
 [room mid] The new fridge stands in the kitchen. Haru speaks to it proudly.
@@ -810,7 +810,7 @@ haru C! sweat cam,cam hold=camera,c,46
 ! ドキドキ
 ハル> 撮[と]る ん だ … 仕事[しごと] なん だ から …|Take the picture… It's your job…
 [flash mid] The door opens. A worker in a cap looks out, holding a mop.
-clerk R happy hold,down hold=mop,l,80; haru L dizzy
+attendant R happy hold,down hold=mop,l,80; haru L dizzy
 ! プシュー
 作業員> あれ 、 まだ いらした ん です か 。 線路[せんろ] の 点検[てんけん] です よ 。|Oh, still here? We're just checking the track.
 [office mid] The next day, the boss reads the report in silence.

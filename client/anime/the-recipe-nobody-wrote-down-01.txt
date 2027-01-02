@@ -210,9 +210,9 @@ sota shock
 % 白[しろ]い 名残[なごり] | The White Nagori
 [xn2sweetshop wide cut=fade] The next day. Mrs. Hayashi is at the glass case. Sōta brings out a dish with one white sweet on it.
 * clock 15:00
-+ xn2sweetcase 250 168 84
-hayashi 90 happy
-sota 190 sweat from=right by=walk wear=apron hold=xn2nagoriwhite,both
++ xn2sweetcase 284 168 84
+hayashi 66 happy
+sota 152 sweat from=right by=walk wear=apron hold=xn2nagoriwhite,both
 颯太> 祖父[そふ] の と 、 同[おな]じ か どう か は 、 わかりません が … 。 | I can't be sure it's the same as my grandfather's, but...
 * sound munch
 * wait 1.5

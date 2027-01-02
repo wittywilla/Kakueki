@@ -1,0 +1,503 @@
+# a-n1-3 | N1 | 定規[じょうぎ] と 赤鉛筆[あかえんぴつ] | Ruler and Red Pencil
+@ kind anime
+@ series the-moonlit-timetable 3
+@ subtitles off
+@ about Gen teaches Tsukishima to draw a train. Then she looks at the red line again, and sees that whoever drew it wasn't alone.
+@ stamp ticket single #A33A6B #2B3A67 | 定規 と 赤鉛筆 | ONE BREATH | pencil 50 48 120; rails 50 80 80 ink=2
+@ cast 月島 mei T Tsukishima
+@ cast 源 jii C Gen
+@ cast 若い源 haru B Gen, fifty years ago
+@ cast 佐々木 boss U Sasaki
+@ cast ミケ mike n Mike
+@ word 定規[じょうぎ] | a ruler
+@ word 赤鉛筆[あかえんぴつ] | a red pencil
+@ word 火曜[かよう] | Tuesday
+@ word いっぱい | full of
+@ word 段取[だんど]り | arrangements, the order of doing things
+@ word 組[く]む | to put together
+@ word ダイヤ | a train diagram, or timetable
+@ word スジ屋[や] | somebody who draws train diagrams
+@ word 上手[うま]い | skillful
+@ word 傾[かたむ]き | a slope
+@ word 速[はや]さ | speed
+@ word あんた | you, casual
+@ word 楢沢[ならさわ] | Narasawa, a station
+@ word 速[はや]すぎました | was too fast
+@ word 単線[たんせん] | single track
+@ word 上[のぼ]り | an up train, toward the main terminus
+@ word 下[くだ]り | a down train, away from the main terminus
+@ word スジ | a line on a train diagram
+@ word 交[まじ]わって | crossing
+@ word ぶつかります | collide
+@ word 食[く]い違[ちが]い | a discrepancy
+@ word 起[お]きます | happens
+@ word 行[い]き違[ちが]う | to pass each other (of trains)
+@ word 五十年前[ごじゅうねんまえ] | fifty years ago
+@ word 新米[しんまい] | a beginner
+@ word ころ | the time when
+@ word こいつ | this (rough)
+@ word やらかした | did something bad, messed up
+@ word 叱[しか]られました | was scolded
+@ word 書[か]き込[こ]んだ | wrote in
+@ word 二百十四人[にひゃくじゅうよにん] | two hundred and fourteen people
+@ word 一[いち]ミリ | one millimeter
+@ word 柊[ひいらぎ] | Hiiragi (the town at the end of the line)
+@ word 貨物[かもつ] | freight
+@ word ニャー | meow
+@ word 立[た]て | a stand, a holder
+@ word 伏[ふ]せて | face down
+@ word 伏[ふ]せた | laid face down
+@ word 震[ふる]えて | trembling
+@ word 四分間[よんぷんかん] | for four minutes
+@ word しゃべりながら | while talking
+@ word 話[はな]し相手[あいて] | somebody to talk to
+@ word 宿直[しゅくちょく] | night duty
+@ word 判[はん] | a name stamp, used to sign things
+@ word にじんで | smudged, run (of ink)
+@ word 雨漏[あまも]り | a leak in the roof
+@ word 一[ひと]か所[しょ] | one place
+@ word 宿直簿[しゅくちょくぼ] | the night duty book
+@ word 聞[き]かなかった | didn't ask
+@ word しゃべって | talking
+@ word 俺[おれ] | I, casual and often used by men
+@ word 見当[けんとう] | an idea, a guess
+@ word 差[さ]し支[つか]え | an objection, something in the way
+@ word 見当[みあ]たらない | can't be found
+@ word なくした | lost
+@ word 取[と]り調[しら]べ | an interrogation
+@ word 口調[くちょう] | a tone of voice
+@ word いけ | go (after another verb: before you go)
+@ word やつ | a fellow
+@ word 引[ひ]き方[かた] | how to draw (a line)
+@ word 返[かえ]し | giving back
+@ word 出[だ]さない | not bring out
+@ word 返[かえ]しそびれた | never got round to returning
+@ word お父様[とうさま] | father (respectful)
+@ word 震[ふる]え | a tremble
+@ word 推理[すいり] | working something out from clues
+@ word かかわる | to concern, to be a matter of
+@ word 傷[いた]む | to be damaged
+@ word 気付[きづ]かれない | not be noticed
+@ word 起[お]こした | caused
+@ word 後半[こうはん] | the second half
+@ word 引[ひ]き直[なお]した | drew again
+@ word 明[あ]かさない | not reveal
+% 一息[ひといき] | One Breath
+[room mid time=evening] Tsukishima stands just inside an old apartment. Small handwritten notes are stuck all over the wall beside her.
+* clock 18:30
+* noise crickets
++ n1notes 110 96 120 back
+mei 236 plain
+* wait 1.2
+月島> 「 ガス を 止[と]める 。 」 「 薬[くすり] は 朝[あさ] と 夜[よる] 。 」 「 燃[も]える ごみ は 、 火曜[かよう] 。 」 | "Turn off the gas." "Pills, morning and night." "Burnable trash, Tuesday." | think
+* camera in to=mei zoom=2.1 in=0
+mei puzzled
+月島> 壁[かべ] いっぱい に 、 源[げん] さん の 字[じ] 。 どれ も 、 定規[じょうぎ] で 引[ひ]いた=引く よう に まっすぐ だ 。 | The whole wall's in Gen's handwriting. Every letter as straight as if he'd used a ruler. | think
+* wait .8
+[tone close time=evening] One of the notes, close up. It's newer than the others. It has her own name on it, a time, and the word "lines".
+* noise none
++ n1notenew 170 100 230
+* wait 1.4
+月島> … 今日[きょう] の 約束[やくそく] も 、 貼[は]って=貼る ある 。 | ...He's put up today, too. | think
+[room mid time=evening] Gen has come in with a cushion for her.
+* noise crickets
++ n1notes 110 96 120 back
+mei 236 plain
+jii 60 happy
++ cushion 60 188 84
+源> 忘[わす]れる の は 、 仕方[しかた] が ない 。 忘[わす]れて=忘れる も 困[こま]らん=困る よう に 、 段取[だんど]り を 組[く]む 。 ダイヤ と 同[おな]じ さ 。 | I can't help forgetting. So I set things up so that it doesn't matter. Just like a timetable.
+mei happy
+月島> … さすが 、 スジ屋[や] です ね 。 | ...Spoken like a true line man.
+jii laugh
+* wait .8
+源> 褒[ほ]めて=褒める も 、 座布団[ざぶとん] しか 出[で]ない=出る ぞ 。 | Flattery gets you a cushion, and that's all.
+[room wide time=evening] Gen's apartment, in the evening. Two cushions and a low table with a big sheet of paper on it. Gen and Tsukishima kneel on either side, and a cat in a stationmaster's cap has come in from somewhere.
+* clock 18:40
++ cushion 84 184 76 back
++ cushion 254 184 76 back
+jii 84 plain pose=seiza
+mei 254 plain pose=seiza
+mike 318 plain g=186 k=.7
++ lowtable 170 184 104
++ n1sheetflat 170 157 74
+* wait 1.6
+源> まず 、 息[いき] を 吐[は]け=吐く 。 全部[ぜんぶ] だ 。 | First, breathe out. All of it.
+* camera in to=mei zoom=2.1 in=0
+mei puzzled
+月島> … 吐[は]きました=吐く 。 | ...I have.
+* camera in to=jii zoom=2 in=0
+jii proud
+源> そこ で 、 止[と]めろ=止める 。 息[いき] を する と 、 線[せん] が しゃべる 。 | Now hold it. If you breathe, the line starts talking.
+* camera home in=0
+mei sweat
+* sound clock-tick
+* wait 1.4
+[tabletop close time=evening] A sheet of paper with pale station lines ruled across it. A black line slides down it from corner to corner, dead straight.
+* clock none
+* noise none
++ n1sheet 170 100 170
++ n1stroke 400 -60 170 id=line
+* sound paper
+* move line 170 100 in=1.6
+* wait 1
+[room mid time=evening] Tsukishima lets her breath go all at once. Gen bends over the sheet with his arms folded.
+* noise crickets
+mei 250 shock
+jii 92 plain cross
++ desk 170 192 116
++ n1sheetflat 170 187 84
+* wait 1
+mei happy
+月島> 引[ひ]けました=引く 。 | I did it.
+* wait 1
+jii puzzled
+源> 上手[うま]い 。 定規[じょうぎ] みたい に 、 まっすぐ だ 。 | Nicely done. As straight as a ruler.
+* wait .8
+源> だが 、 これ じゃ 列車[れっしゃ] は 走[はし]らん=走る よ 。 | But no train's ever going to run on that.
+mei shock
+* react mei surprised
+[room mid time=evening] Gen points at the top of the sheet. He's enjoying himself now.
+jii 104 happy down,point
+mei 252 puzzled
++ desk 170 192 116
++ n1sheetflat 170 187 84
+源> 傾[かたむ]き が 速[はや]さ だ 。 あんた の 線[せん] だ と 、 楢沢[ならさわ] の 坂[さか] を 、 新幹線[しんかんせん] の 速[はや]さ で 上[のぼ]って いる 。 | The slope is the speed. By your line, this train's climbing Narasawa hill as fast as a bullet train.
+mei sweat
+月島> … 速[はや]すぎました=速すぎる 。 | ...A little too fast, then.
+源> 駅弁[えきべん] も 、 客[きゃく] の 帽子[ぼうし] も 、 みんな 後[うし]ろ に 飛[と]ぶ ぞ 。 | The box lunches, the passengers' hats: everything'd fly to the back.
+* camera in to=mei zoom=2.1 in=0
+mei laugh
+* wait 1.2
+月島> 声[こえ] を 出[だ]して=出す 笑[わら]った=笑う の は 、 いつ 以来[いらい] だろう 。 | When did I last laugh out loud? | think
+[tabletop close time=evening] The sheet again. A second black line climbs up from the bottom, and crosses the first one in the white space between two stations.
+* noise none
++ n1cross 170 100 170
+* sound clock-tick
+* wait 1.6
+[room mid time=evening] Gen points out into the room. He isn't smiling now.
+* noise crickets
+jii 104 plain down,point
+mei 252 plain
++ desk 170 192 116
++ n1sheetflat 170 187 84
+源> この 路線[ろせん] は 、 単線[たんせん] だ 。 線路[せんろ] は 、 一本[いっぽん] しか ない 。 | This line's single track. There's only one pair of rails.
+源> そこ へ 、 上[のぼ]り と 下[くだ]り が 、 両方[りょうほう] から 来[く]る 。 | And here they come, one up, one down, from either end.
+* mark crossing
+?> 源 | 二本[にほん] の スジ が 、 駅[えき] で も ない 所[ところ] で 交[まじ]わって=交わる いる 。 何[なに] が 起[お]きる 。 | Two lines cross where there's no station. What happens? | 月島
+- right | 正面[しょうめん] から ぶつかります 。 行[い]き違[ちが]い は 、 駅[えき] で しか できません=できる 。 | They hit each other head on. Trains can only pass at a station.
+- near | 食[く]い違[ちが]い が 起[お]きます 。 | There'll be a discrepancy. | 食[く]い違[ちが]う の は 、 人[ひと] の 話[はなし] だ 。 列車[れっしゃ] は 、 行[い]き違[ちが]う ん だ 。 | It's people's stories that don't agree. Trains pass each other.
+- wrong | 何[なに] も 起[お]きません=起きる 。 ただ の 線[せん] です から 。 | Nothing. They're only lines. | ただ の 線[せん] 、 か 。 … 五十年前[ごじゅうねんまえ] 、 同[おな]じ こと を 言[い]われた=言う よ 。 | Only lines, eh? ...Somebody told me that fifty years ago.
+jii plain
+* wait 1
+源> 昔[むかし] 、 新米[しんまい] の ころ に な 、 こいつ を やらかした 。 紙[かみ] の 上[うえ] で 、 だ が ね 。 | I did this once myself, back when I was green. Only on paper, mind you.
+mei puzzled
+月島> 叱[しか]られました か 。 | Did they scold you?
+jii sad
+源> いや 。 先輩[せんぱい] が 、 黙[だま]って=黙る 、 乗客[じょうきゃく] の 数[かず] を 書[か]き込[こ]んだ 。 二百十四人[にひゃくじゅうよにん] 。 | No. An older man just wrote in the number of passengers, without a word. Two hundred and fourteen.
+* wait 1.4
+jii plain
+源> 紙[かみ] の 上[うえ] の 一[いち]ミリ が 、 人[ひと] の 命[いのち] だ 。 だから 、 息[いき] を 止[と]める 。 | A millimeter on paper is somebody's life. That's why you hold your breath.
+* camera in to=mei zoom=2.1 in=0
+mei plain
+* wait 1.6
+* camera home in=0
+月島> 源[げん] さん 。 黒[くろ] と 赤[あか] は 、 どう 使[つか]い分[わ]ける ん です か 。 | Gen. How do you choose between black and red?
+jii happy
+源> 黒[くろ] は 、 決[き]まった=決まる 列車[れっしゃ] 。 赤[あか] は 、 まだ 変[か]えられる=変える 列車[れっしゃ] だ 。 | Black's for a train that's settled. Red's for one that can still be changed.
+* mark colors
+mei plain
+* wait 1
+月島> まだ 、 変[か]えられる=変える … 。 | Can still be changed... | think
+* camera in to=mei zoom=1.7 in=0
+mei puzzled
+月島> 源[げん] さん は 、 赤[あか] で 引[ひ]いた=引く こと が ある ん です か 。 | Have you ever drawn one in red?
+* camera in to=jii zoom=2 in=0
+jii plain
+* wait 1.4
+源> … 一度[いちど] だけ 、 な 。 | ...Just the once.
+* camera home in=0
+jii happy down,point
+mei plain
+源> さあ 、 手[て] が 止[と]まって=止まる いる ぞ 。 次[つぎ] は 、 柊[ひいらぎ] 行[い]き の 最終[さいしゅう] だ 。 | Come on, your hand's stopped. Next, the last train to Hiiragi.
+[tabletop close time=evening] A row of small black paw prints runs straight across the finished sheet, from one side to the other.
+* noise none
++ n1pawsheet 170 100 170
+* wait 1.6
+源> … 貨物[かもつ] 列車[れっしゃ] だ な 。 | ...That'll be a freight train. | off
+[room wide time=evening] Mike sits on the table in the middle of the paper, as if nothing had happened.
+jii 76 laugh pose=seiza
+mei 264 laugh pose=seiza
++ lowtable 170 184 104 back
++ n1sheetflat 170 157 74 back
+mike 170 cream g=160 k=.7
+* react jii laugh
+ミケ> ニャー 。 | Meow.
+* wait 1.2
+% しゃべる 線[せん] | The Line That Talks
+[room wide time=night] Later. Gen has dozed off where he sits. Tsukishima gets up quietly and looks at the top of a low bookshelf.
+* clock 20:30
+* noise crickets
++ cushion 84 184 76 back
++ bookshelf 290 126 70 back
++ n1framedown 290 79 62
+jii 84 sleepy pose=seiza
+mei 226 plain
++ lowtable 140 184 80
+* wait 1.4
+mei puzzled
+* wait 1
+[tone close time=night] The back of a photo frame. It's lying on its face.
+* noise none
++ n1frameback 170 100 200
+* wait 1.8
+月島> 写真[しゃしん] 立[た]て が 、 一[ひと]つ だけ 、 伏[ふ]せて=伏せる ある 。 | One photo frame, lying face down. | think
+* mark frame
+* wait 1
+[room wide time=night] She takes her hand back without touching it, and folds a blanket over Gen's shoulders instead.
+* noise crickets
++ cushion 84 184 76 back
++ bookshelf 290 126 70 back
++ n1framedown 290 79 62
+jii 84 sleepy pose=seiza wear=blanket
+mei 170 plain
+* sound cloth
+* wait 1
+月島> 聞[き]かない=聞く 。 伏[ふ]せた=伏せる の は 、 源[げん] さん だ 。 起[お]こす の も 、 源[げん] さん で なければ=ない ならない=なる 。 | I won't ask. Gen's the one who laid it down. It has to be Gen who stands it up. | think
+* wait 1.2
+[library wide time=night cut=fade] The records room, late at night. Under the lamp, Tsukishima has the old diagram on the desk. Mike is asleep.
+* clock 23:10
+* noise none
+mei 190 plain gloves=1
+mike 286 sleepy pose=loaf g=164 k=.95
++ desk 222 166 112
++ diagram 206 150 60
++ lamp 138 140 76
+* wait 1.2
+月島> 源[げん] さん の 手[て] は 、 今[いま] で も 震[ふる]えて=震える いなかった=いる 。 | Even now, Gen's hand didn't shake. | think
+mei puzzled
+月島> 三十[さんじゅう] の 源[げん] さん が 引[ひ]いた=引く 線[せん] が 、 なぜ 震[ふる]えて=震える いる 。 | So why does a line he drew at thirty? | think
+[tabletop close time=night] The red line, very large. Its upper half trembles. Then comes the flat part, with a dark dot at each end of it. Below that, the line is perfectly straight.
++ n1redline 170 100 180
+* wait 2
+* mark half
+月島> … 違[ちが]う 。 震[ふる]えて=震える いる の は 、 上[うえ] だけ だ 。 | ...No. It's only the top half that shakes. | think
+* wait 1
+月島> 四分間[よんぷんかん] の 停車[ていしゃ] から 先[さき] は 、 まっすぐ 。 | After the four-minute stop, it's straight. | think
+* wait 1.2
+[library mid time=night] Tsukishima holds her breath and draws a line with the red pencil. Then she opens her mouth to speak.
+mei 170 plain down,out hold=redpencil,r,110 gloves=1
+* wait .8
+月島> 源[げん] さん 、 何[なに] を して=する いる ん です か 。 | Gen, what are you doing?
+mei shock
+* wait .8
+[tabletop close time=night] Her new line, in red. The moment she spoke, it began to shake in just the same way.
++ n1wobbly 170 100 170
+* sound clock-tick
+* wait 1.6
+月島> しゃべりながら 引[ひ]く と 、 こう なる 。 | This is what happens if you talk while you draw. | think
+* camera in to=170 zoom=1.3 in=2
+月島> あの 晩[ばん] 、 源[げん] さん は 、 だれ か と 話[はな]して=話す いた=いる 。 | That night, Gen was talking to somebody. | think
+?? 月島[つきしま] は 、 赤[あか]い 線[せん] の 震[ふる]え から 何[なに] を 推理[すいり] した=する か 。 | 線[せん] を 引[ひ]いて=引く いる 間[あいだ] 、 そば に 話[はな]し相手[あいて] が いた=いる 。 | 線[せん] を 引[ひ]いた=引く とき 、 源[げん] さん は 病気[びょうき] だった=です 。 | 線[せん] は 、 源[げん] さん で は ない 人[ひと] が 引[ひ]いた=引く 。
+= half | She tried it: speaking makes the line shake. So he can't have been alone in the room. | What did Tsukishima work out from the way the red line shakes?
+^ 自分[じぶん] で 試[ため]した 結果[けっか] 、 話[はな]しながら 引[ひ]く と 線[せん] が 乱[みだ]れる こと が 分[わ]かりました 。 つまり 、 部屋[へや] に は もう 一人[ひとり] いた の です 。
+% もう 一人[ひとり] | Somebody Else
+[library wide] The next morning. Tsukishima reads standing up, among piles of old ledgers.
+* clock 9:40
+* noise birds
+mei 176 plain gloves=1 hold=book,both
++ ledgers 272 150 90
++ ledgers 312 158 90
+* sound page-turn
+* wait 1
+月島> 話[はな]し相手[あいて] が いた=いる の なら 、 どこ か に 、 名前[なまえ] が 残[のこ]って=残る いる 。 | If there was somebody with him, his name will be somewhere. | think
+月島> 宿直[しゅくちょく] の 記録[きろく] 。 夜[よる] の 当番[とうばん] は 、 必[かなら]ず 二人[ふたり] だ 。 | The night duty book. There were always two of them on at night. | think
+[tabletop close] A page of the night duty list, close up. On the line for that night are two red name seals. The left one is Gen's. The right one has been smudged beyond reading.
+* clock none
+* noise none
++ n1roster 170 100 180
+* wait 1.8
+月島> 一人[ひとり] は 、 源[げん] さん 。 もう 一人[ひとり] の 判[はん] は … にじんで=にじむ いて=いる 、 読[よ]めない=読む 。 | One is Gen. The other seal is... blurred. I can't read it. | think
+* wait 1
+月島> 雨漏[あまも]り に して=する は 、 一[ひと]か所[しょ] だけ だ 。 | For a leak in the roof, it's a very small one. | think
+* wait .8
+月島> 紙[かみ] は 、 嘘[うそ] を つかない 。 でも 、 黙[だま]る こと は ある 。 | Paper doesn't lie. But it does keep quiet, sometimes. | think
+* wait 1
+[library mid] Director Sasaki stands in the doorway of the records room. Tsukishima has the night duty book in her hands.
+* noise office
++ doorway 92 250 150 back
+boss 92 plain
+mei 246 shock gloves=1 hold=book,both
+* sound knock
+* wait .8
+佐々木> 宿直簿[しゅくちょくぼ] か 。 ずいぶん 古[ふる]い もの を 読[よ]む ん だ ね 。 | The night duty book? That's going back a long way.
+mei plain
+月島> 判[はん] が 一[ひと]つ 、 にじんで=にじむ いる ん です 。 | One of the seals has been smudged.
+* camera in to=boss zoom=1.8 in=0
+* wait 1.2
+佐々木> … 紙[かみ] は 、 湿気[しっけ] に 弱[よわ]い から ね 。 | ...Well, paper never did like the damp.
+* camera home in=0
+boss plain back=1
+* wait .8
+boss offL by=walk
+* sound footsteps
+* wait .8
+mei puzzled
+月島> 部長[ぶちょう] は 、 どの 判[はん] か と は 、 聞[き]かなかった 。 | He didn't ask me which one. | think
+* wait 1
+[room wide time=evening cut=fade] Evening, at Gen's apartment. The two of them kneel at the low table with two cups of tea between them. Nobody has touched the tea.
+* clock 18:10
+* noise crickets
++ cushion 84 184 76 back
++ cushion 254 184 76 back
+jii 84 plain pose=seiza
+mei 254 plain pose=seiza
++ lowtable 170 184 104
++ tea 136 148 46
++ tea 204 148 46
+* wait 1.6
+源> … その 顔[かお] は 、 何[なに] か 見[み]つけた=見つける 顔[かお] だ な 。 | ...That's the face of somebody who's found something.
+* camera in to=mei zoom=2.1 in=0
+mei plain
+月島> 線[せん] が 、 しゃべって いました=いる 。 | The line was talking.
+* camera in to=jii zoom=2 in=0
+jii shock
+* wait 1.6
+jii sad
+* wait 1
+* camera home in=0
+* mark who
+?> 源 | それ で 。 俺[おれ] が だれ と しゃべって いた=いる か 、 見当[けんとう] は 付[つ]いた=付く の か い 。 | Well? Do you have any idea who I was talking to? | 月島
+- right | いいえ 。 差[さ]し支[つか]え なければ=ない 、 源[げん] さん の 口[くち] から 伺[うかが]いたい=伺う ん です 。 | No. If you don't mind, I'd like to hear it from you.
+- near | 見当[みあ]たりません 。 | It's nowhere to be seen. | 見当[みあ]たらない=見当たる ？ 何[なに] か 、 なくした の か い 。 | Nowhere to be seen? Have you lost something?
+- wrong | 調[しら]べ=調べる は 付[つ]いて=付く います=いる 。 正直[しょうじき] に 話[はな]して=話す ください=下さる 。 | We know everything. You'd better tell the truth. | … 取[と]り調[しら]べ か 。 慣[な]れて=慣れる いる よ 、 そういう の は 。 | ...An interrogation, is it? I've had my share of those.
+jii plain
+* wait 1.4
+&= before
+[lake mid time=evening] Tsukishima holds a phone by the edge of the lake. She looks at it in silence.
+* noise wind
+mei 170 sad wear=overcoat hold=phone,r
+月島> 母[はは] は 、 四分間[よんぷんかん] 、 黙[だま]って=黙る いた=いる 。 それ が 、 答[こた]え=答える だった=です 。 | My mother said nothing for four minutes. That was my answer. | think
+[lake mid time=evening] Gen stands beside her, with a stub of red pencil in his open hand.
+jii 84 plain down,out hat=flat hold=redpencil,r,95
+mei 262 sad wear=overcoat
+源> 線[せん] の 引[ひ]き方[かた] 、 教[おし]えて=教える やろう=やる か 。 | Shall I teach you how to draw a line?
+&= good | 定規[じょうぎ] の 端[はし] | The Other End of the Ruler | 見当が付く is to have an idea, and 見当たらない is for something you've looked for and can't find. 差し支えなければ gives the other person room to say no, and so he didn't.
+^ 「 見当[けんとう] が 付[つ]く 」 は 予想[よそう] できる こと 、 「 見当[みあ]たらない 」 は 探[さが]して も 見[み]つからない こと です 。 「 差[さ]し支[つか]え なければ 」 と 断[ことわ]る 余地[よち] を 残[のこ]した から こそ 、 源[げん] さん は 話[はな]して くれました 。
+[room mid time=evening] Gen sits still for a moment before he speaks.
+* clock none
+* noise crickets
+jii 110 plain
+mei 252 plain
++ desk 170 192 116
+* wait 1
+源> 定規[じょうぎ] は 、 夜[よる] は 鍵[かぎ] の 中[なか] だ 。 だから 、 手[て] で 引[ひ]いて=引く いた=いる 。 そこ へ 、 あの 人[ひと] が 入[はい]って=入る きた=くる 。 | They locked the rulers up at night. So I was drawing it freehand. And then he walked in.
+[n1nightoffice wide time=night cut=fade] Fifty years ago. A young man in a railway uniform bends over a desk under a lamp, with a red pencil. In the doorway stands a man with his back to us.
+* noise none
++ doorway 272 152 84 back
+haru 110 shock wear=uniform hat=rail down,out hold=redpencil,r,50
+boss 262 plain back=1 k=.86 g=158 wear=uniform hat=rail
++ desk 110 176 90
++ lamp 62 150 70
+* wait 1.4
+源> 「 何[なに] を 引[ひ]いて=引く いる 。 」 「 列車[れっしゃ] です 。 」 「 どこ へ 行[い]く 列車[れっしゃ] だ 。 」 | "What are you drawing?" "A train, sir." "A train to where?" | off
+* camera in to=haru zoom=1.8 in=2
+haru sad
+* wait 1
+源> 「 … 迎[むか]え=迎える に 。 」 | "...To fetch somebody." | off
+* camera home in=0
+haru shock
+boss 176 plain back=1 by=walk in=2.4
+* sound footsteps
+* wait 1
+源> その 人[ひと] は 、 黙[だま]って=黙る 、 自分[じぶん] の 定規[じょうぎ] を 出[だ]した=出す 。 そして 、 端[はし] を 押[お]さえて くれた=くれる 。 | He didn't say a word. He took out a ruler of his own. And he held down the other end for me. | off
+* wait 2
+&= oops | 忘[わす]れ物[もの] | Something Left Behind | 見当が付く is to have an idea, and 調べは付いています is what a detective says. 差し支えなければ would have left him room to say no. Luckily, paper can't walk out.
+^ 「 調[しら]べ は 付[つ]いて いる 」 は 、 相手[あいて] を 問[と]い詰[つ]める とき の 言[い]い方[かた] です 。 「 差[さ]し支[つか]え なければ 」 と 添[そ]えて いれば 、 断[ことわ]る 余地[よち] も 、 話[はな]す 余地[よち] も 残[のこ]せました 。
+[room wide time=evening] Gen has got up and turned his back. Tsukishima bows low.
+* clock none
+* noise crickets
+jii 92 plain back=1
+mei 236 sad pose=bow
+* wait 1
+月島> 申[もう]し訳[わけ] ありません=ある 。 仕事[しごと] の 口調[くちょう] に なって=なる いました=いる 。 | I'm so sorry. I was talking as if I were at work.
+* wait 1.4
+jii plain back=0 face=1
+mei sad pose=none
+源> … 腹[はら] が 減[へ]った=減る 。 あんた も 、 食[た]べて=食べる いけ 。 | ...I'm hungry. You'd better stay and eat, too.
+[room mid time=evening] Gen has put two bowls of rice on the table. He isn't quite looking at her.
+jii 96 puzzled
+mei 248 happy
++ desk 170 192 116
++ rice 138 184 56
++ rice 202 184 56
+源> … 一人[ひとり] だけ 、 教[おし]えて=教える おく 。 俺[おれ] に 定規[じょうぎ] を 貸[か]した=貸す やつ が いた=いる 。 それ だけ だ 。 | ...I'll tell you one thing. There was a man who lent me his ruler. That's all.
+mei shock
+* wait 1.2
+&= always
+% 定規[じょうぎ] の 裏[うら] | The Back of the Ruler
+[room mid time=night] Later that evening. Gen holds out an old wooden ruler to Tsukishima.
+* clock 20:45
+* noise crickets
+jii 88 plain down,out hold=ruler,r,66
+mei 262 puzzled
+* wait 1
+源> やる よ 。 もう 、 俺[おれ] が 持[も]って=持つ いて=いる も 仕方[しかた] が ない 。 | It's yours. It's no use to me anymore.
+月島> こんな 大切[たいせつ] な もの を … 。 | But it must be precious to you...
+jii happy
+源> 返[かえ]し そびれた=そびれる だけ さ 。 五十年[ごじゅうねん] 、 な 。 | I just never got round to giving it back. For fifty years.
+* mark giveback
+* camera in to=mei zoom=2.1 in=0
+mei puzzled
+月島> 返[かえ]す ？ … だれ に 、 です か 。 | Giving it back? ...To whom?
+* camera in to=jii zoom=2 in=0
+jii plain
+源> 言[い]えん=言う 。 名前[なまえ] は 出[だ]さない と 、 約束[やくそく] した=する 。 | I can't say. I promised to leave his name out of it.
+* wait 1.6
+[night wide time=night cut=fade] Tsukishima walks home under a street of lit windows. She stops, and takes out the ruler.
+* clock 21:20
+* noise wind
+mei 120 plain wear=overcoat from=left by=walk in=2.4
+* wait .8
+mei puzzled down,out hold=ruler,r,90
+* wait 1
+月島> 五十年[ごじゅうねん] 、 返[かえ]しそびれた=返しそびれる 定規[じょうぎ] 。 五十年[ごじゅうねん] 、 言[い]わなかった=言う 名前[なまえ] 。 | A ruler he never gave back, in fifty years. A name he never spoke, in fifty years. | think
+* wait .8
+mei shock
+* wait .6
+[tone close time=night] The back of the ruler. Three characters have been cut into the wood with a knife. They spell a surname.
+* clock none
+* noise none
++ n1rulerback 170 100 230
+* wait 1.6
+月島> … 佐々木[ささき] 。 | ...Sasaki. | think
+* mark carved
+* wait 1.8
+[office wide time=night] The office at night. The light is off. Sasaki stands at the desk with his back to us, and doesn't move.
++ desk 176 158 62 back
+boss 236 plain back=1
+* noise none
+* wait 2.4
+&= next | 部長[ぶちょう] の 父[ちち] | The Director's Father
+[office mid] Sasaki turns round, and stares at the ruler in Tsukishima's hand.
+* noise office
+boss 246 shock
+mei 92 plain down,out hold=ruler,r,90
+佐々木> … どこ で 、 それ を 。 | ...Where did you get that?
+月島> お父様[とうさま] の もの です ね 。 | It was your father's, wasn't it?
+? 源[げん] さん が 、 線[せん] を 引[ひ]く とき に 息[いき] を 止[と]める 理由[りゆう] は 何[なに] か 。 | わずか な ずれ が 、 人[ひと] の 命[いのち] に かかわる から 。 | 息[いき] が かかる と 、 紙[かみ] が 傷[いた]む から 。 | 上司[じょうし] に 気付[きづ]かれない=気付く よう に する ため 。
+= crossing | 紙の上の一ミリが、人の命だ: on a single track, a line in the wrong place is a collision. | Why does Gen hold his breath when he draws a line?
+^ 「 紙[かみ] の 上[うえ] の 一[いち]ミリ が 、 人[ひと] の 命[いのち] だ 」 と 言[い]って いました 。 単線[たんせん] で は 、 線[せん] の ずれ が 事故[じこ] に 直結[ちょっけつ] します 。
+? 源[げん] さん に よる と 、 赤[あか] で 引[ひ]いた=引く 線[せん] は 何[なに] を 表[あらわ]す か 。 | これ から 変更[へんこう] できる 列車[れっしゃ] 。 | 事故[じこ] を 起[お]こした 列車[れっしゃ] 。 | 廃止[はいし] に なった=なる 列車[れっしゃ] 。
+= colors | 赤は、まだ変えられる列車だ. A train in red isn't settled yet. Keep that in mind. | According to Gen, what does a line drawn in red mean?
+^ 黒[くろ] は 決定[けってい] した 列車[れっしゃ] 、 赤[あか] は まだ 変[か]えられる 列車[れっしゃ] だ と 教[おし]えて くれました 。
+? 伏[ふ]せて=伏せる あった=ある 写真[しゃしん] 立[た]て に ついて=つく 、 月島[つきしま] は どう した=する か 。 | 触[ふ]れず=触れる に 、 尋[たず]ねる こと も しなかった 。 | そっと 起[お]こして=起こす 、 写真[しゃしん] を 見[み]た=見る 。 | だれ の 写真[しゃしん] か 、 源[げん] さん に 尋[たず]ねた=尋ねる 。
+= frame | He's the one who laid it down, so he has to be the one to stand it up. She left it alone. | What did Tsukishima do about the photo frame that was lying face down?
+^ 「 起[お]こす の も 、 源[げん] さん で なければ ならない 」 と 考[かんが]え 、 手[て] を 引[ひ]っ込[こ]めました 。
+? 赤[あか]い 線[せん] の 後半[こうはん] が まっすぐ な の は 、 なぜ か 。 | 途中[とちゅう] から 、 定規[じょうぎ] を 貸[か]して=貸す くれた=くれる 人[ひと] が いた=いる から 。 | 途中[とちゅう] から 、 別[べつ] の 人[ひと] が 引[ひ]いた=引く から 。 | 途中[とちゅう] で 、 源[げん] さん が 引[ひ]き直[なお]した=引き直す から 。
+= giveback | The rulers were locked up, so he began freehand. Then a man came in, and lent him one. | Why is the second half of the red line straight?
+^ 定規[じょうぎ] を 貸[か]した 人[ひと] が いた と 、 源[げん] さん が 認[みと]めて います 。 そこ から 先[さき] は 、 定規[じょうぎ] を 当[あ]てて 引[ひ]いた の です 。
+? 源[げん] さん は 、 なぜ 定規[じょうぎ] の 持[も]ち主[ぬし] の 名前[なまえ] を 言[い]わなかった=言う か 。 | 明[あ]かさない=明かす と 約束[やくそく] した=する から 。 | 名前[なまえ] を 忘[わす]れて=忘れる しまった=しまう から 。 | もともと 知[し]らない=知る 人[ひと] だった=です から 。
+= giveback | 名前は出さないと、約束した. He kept his word for fifty years. The ruler hadn't promised anything. | Why didn't Gen say whose ruler it was?
+^ 五十年[ごじゅうねん] 、 約束[やくそく] を 守[まも]って きました 。 もっとも 、 定規[じょうぎ] の 裏[うら] に は 、 持[も]ち主[ぬし] の 名前[なまえ] が 彫[ほ]って ありました 。
+~ 行き違い is when two trains pass, or when two people miss each other. 食い違い is when accounts don't match. すれ違い is passing by closely, in the street or in life.
+^ 「 行[い]き違[ちが]い 」 は 互[たが]い に 会[あ]えず に 通[とお]り過[す]ぎる こと 、 「 食[く]い違[ちが]い 」 は 話[はなし] や 意見[いけん] が 合[あ]わない こと 、 「 すれ違[ちが]い 」 は 近[ちか]く を 通[とお]り過[す]ぎる こと です 。

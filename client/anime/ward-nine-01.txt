@@ -118,7 +118,7 @@ bando shock
 ishimaru tired
 石丸> … まだ 、 言[い]って いません=いる 。 | ...I hadn't said it yet.
 * wait .6
-[xn2wardroom mid] Uchida again, sitting up in bed. He holds up his own hand, as if it were a naughty child.
+[xn2wardroom mid] Uchida again, sitting up in bed. He holds up his own hand, and frowns at it.
 ishimaru 250 puzzled wear=scrubs
 uchida 104 happy down,up wear=pajamas
 + xn2bed 104 196 124
