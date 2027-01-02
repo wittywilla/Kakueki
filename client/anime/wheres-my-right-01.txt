@@ -144,7 +144,10 @@ shoe happy
 * wait 1
 shoe plain
 * wait .8
-?> 手袋さん | あなた は 、 ここ で 待[ま]ちます=待つ か 。 | Will {あなた you} {待ちます wait} {ここ here}? | ヒダリ
+手袋さん> あなた は 、 ここ で 待[ま]ちます=待つ か 。 | Will {あなた you} {待ちます wait} {ここ here}?
+shoe puzzled
+* wait .6
+?> ヒダリ | … 待[ま]ちます=待つ か 。 | ...Will (I) {待ちます wait}? | ヒダリ
 - right | いいえ 、 待[ま]ちません=待つ 。 探[さが]します=探す ！ | {いいえ No}, (I) {待ちません won't wait}. (I) {探します will search}!
 - near | はい 、 待[ま]ちません=待つ 。 | {はい Yes}, (I) {待ちません won't wait}. | 「 はい 」 ？ 待[ま]ちます=待つ か 、 待[ま]ちません=待つ か 。 | "{はい Yes}"? Will (you) {待ちます wait}, or {待ちません not wait}?
 - wrong | はい 。 寝[ね]ます=寝る 。 | {はい Yes}. (I) {寝ます will sleep}. | はい 。 … おやすみなさい 。 | {はい Okay}. ...{おやすみなさい Good night}.

@@ -207,7 +207,7 @@ add('xn2handbook', notebook(say(5, -16, 7.5, '大家さんの', INK) + say(5, -4
 const rule = (head, ...ls) => p('M-62-46q31-8 62 0q31-8 62 0v88q-31-8-62 0q-31-8-62 0z', '#FFFDF4', 2.8) + L('M0-46v88', 1.8, '#B5AEA1') + say(-31, -20, 11, head[0], RED) + say(-31, -2, 12, head[1], RED) + L('M-50 12h38', 1.4, '#B5AEA1') + ls.map((t, i) => say(31, -26 + i * 15, 10, t, INK)).join('');
 add('xn2rule1', rule(['心得', 'その一'], '雨の日は', '二〇三に', '鍋を', '持って行く', 'こと'), [64, 52]); add('xn2rulelast', rule(['最後の', '心得'], '二〇五から', '家賃が', '来たら', '安心', 'すること'), [64, 52]);
 add('xn2bankbook', p('M-50-36h100v84h-100z', '#FFFDF4', 2.6) + b(-50, -36, 100, 13, '#8FC7B8', 0, 2) + say(0, -26, 9, '家賃（二十五日）', INK) + [['二〇二', 1], ['二〇三', 1], ['二〇四', 1], ['二〇五', 0]].map(([t, k], i) => (k ? '' : flat(-46, -15 + i * 14, 92, 13, '#F9E48C')) + say(-26, -4.500 + i * 14, 9.5, t, INK) + say(22, -4.500 + i * 14, 9.5, '38,000', k ? INK : RED)).join(''), [52, 50]);
-add('xn2protest', b(-3, -14, 6, 62, '#C98B54', 1, 2) + b(-36, -50, 72, 40, W, 2, 2.6) + say(0, -33, 12, '値上げ', RED) + say(0, -18, 12, '反対！', RED), [38, 52], [0, 40, 104, 0]);
+add('xn2protest', b(-3, -14, 6, 62, '#C98B54', 1, 2) + b(-36, -50, 72, 40, W, 2, 2.6) + say(0, -33, 12, '値上げ', RED) + say(0, -18, 12, '反対！', RED), [38, 52], [0, 0, 90, 0]);
 
 // Room 204, which is twice as long as it ought to be: two sinks, two windows, and a beam where a wall used to stand.
 const sinkside = x => b(x, 22, 62, 40, '#BFE0EF', 1, 2.6) + L(`M${x + 31} 22v40`, 2) + b(x - 8, 104, 78, 48, '#D9C39A', 1, 2.6) + b(x - 12, 98, 86, 9, '#C3CBCF', 1, 2.4) + L(`M${x + 30} 98v-16q0-8 10-8v6`, 3, '#8F979B') + L(`M${x + 31} 108v44`, 1.8) + b(x + 48, 84, 18, 14, '#D9827A', 2, 2);
@@ -464,3 +464,5 @@ add('xn2bowlbox', b(-42, -30, 84, 60, '#DDBB84', 1, 2.8) + b(-46, -38, 92, 12, '
 add('xn2boxletter', b(-58, -46, 116, 92, '#FBF6E6', 1, 2.6) + say(0, -24, 11, '静江へ', INK) + say(0, -6, 11.5, '本物では ない。', INK) + say(0, 12, 9.600, 'だが、買ったものの中で', INK) + say(0, 30, 9.600, '一番 気に入っている。', INK), [62, 50]);
 // From the side the flag points the other way, and its words still read left to right.
 N2_TURNED.xn2flag = L('M0 20V-62', 4, WOOD) + p('M0-60h-54q7 17 0 34H0z', '#F9D24A', 2.6) + say(-26, -38, 14, '横断中', INK);
+// A microphone on a stand, as tall as somebody's mouth.
+add('xn2micstand', o(0, -2, 17, 4.5, '#5F5A68', 2.2) + L('M0-3V-84', 3.6, '#5F5A68') + b(-4, -92, 8, 12, '#3A3544', 2, 2) + `<g transform="translate(0 -98)">${p('M-4 8h8l-2 10h-4z', '#3A3544', 1.8) + o(0, 0, 9, 11, '#C9C7CE', 2.4) + L('M-8-4h16M-9 1h18M-3-10v20M4-10v20', 1, '#6B6478')}</g>`, [20, 112]);

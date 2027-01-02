@@ -76,7 +76,7 @@ You also need a Mac with Xcode, because Apple doesn't let people pass apps aroun
 
 **To move to a new device,** or get your progress back, install Kakueki there and choose **Restore my data** in the same place. You see what's in the file first. It replaces the progress and settings on that device.
 
-**From a server to this device:** Kakueki can also restore a file exported from a server. Your points are worked out again, and things you bought in the shop don't come along. It doesn't work the other way: a server can't load an exported file.
+**From a server to this device:** Kakueki can also restore a file exported from a server. Your points are worked out again, and things you bought in the shop don't come along. The other way round, **Load progress** on a server adds what you've learned from an exported file, without your points, stamps or test results.
 
 **In Kakueki Lite,** or when Kakueki is connected to a server, your progress is on the server, so your phone's backup doesn't include it. The server's owner [looks after the backups](SERVER.md#backups).
 

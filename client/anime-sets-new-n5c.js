@@ -380,7 +380,7 @@ add('xn5csneaker', sneakerShape(), [50, 48], [0, -18, 48, 0]);
 // For somebody on the right, who'd otherwise hold it the wrong way around: its toe has to stay a left shoe's toe.
 add('xn5csneakerturn', `<g transform="scale(-1 1)">${sneakerShape()}</g>`, [50, 48], [0, -18, 48, 0]);
 add('xn5csneakertag', sneakerShape(L('M-26-36q-18 4-20 18', 1.6) + b(-64, -20, 36, 22, '#FFFEF8', 2, 2) + say(-46, -5, 9, 'くつ 1')), [57, 27, -9, -20], [0, -18, 60, 0]);
-add('xn5csoleclean', p('M-70 6q-4-30 24-30q20 2 40-2q34-10 56-6q26 6 24 30q-2 26-34 28q-24 0-48-6q-22-2-36 4q-22 4-26-18z', '#FFF9EC', 3) + many(9, i => L(`M${-52 + i * 13} -14l6 14-6 14`, 2, '#E3D9C4')) + b(-14, -10, 34, 20, '#F0A93B', 4, 2) + say(3, 5, 13, '23'), [76, 36], [0, 4, 112, 0]);
+add('xn5csoleclean', p('M-70 6q-4-30 24-30q20 2 40-2q34-10 56-6q26 6 24 30q-2 26-34 28q-24 0-48-6q-22-2-36 4q-22 4-26-18z', '#FFF9EC', 3) + many(9, i => L(`M${-52 + i * 13} -14l6 14-6 14`, 2, '#E3D9C4')) + b(-14, -10, 34, 20, '#F0A93B', 4, 2) + say(3, 5, 13, '23'), [76, 36]);
 // The same one, after a morning of running.
 add('xn5csoledirty', p('M-70 6q-4-30 24-30q20 2 40-2q34-10 56-6q26 6 24 30q-2 26-34 28q-24 0-48-6q-22-2-36 4q-22 4-26-18z', '#B8AFA0', 3) + many(9, i => L(`M${-52 + i * 13} -14l6 14-6 14`, 2, '#9A9082')) + b(-14, -10, 34, 20, '#D9B06A', 4, 2) + say(3, 5, 13, '23') + many(7, i => o(-56 + i * 19, (i % 2 ? 17 : -9) + i % 3 * 3, 6 + i % 3, 3.4, '#8C7A62', 0)) + L('M-60-4l12 9M28-12l14 7M44 14l12-8M-30 20l10-6M-36-13l7 5', 1.8, '#6E6252'), [76, 36]);
 add('xn5cfootlegs', [-44, 44].map((x, i) => `<g transform="translate(${x} 0)">${p('M-20-220H20L16-26H-16z', i ? '#4C5F86' : '#54689A', 3) + p('M-18-26h34q4 10 22 14q10 4 8 14h-64z', '#5A4636', 3)}</g>`).join(''), [94, 220]);

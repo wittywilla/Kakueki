@@ -100,9 +100,10 @@ noa plain mouth,down hold=xn5cwhistle,l,56
 ノア> … ぴっ 。 | ...{ぴっ Peep}. | whisper
 * mark peep
 * wait 1.4
-[xn5cpoolday wide] Silence. Penda stands with the pool behind them, and faces everybody.
+[xn5cpoolday wide] Silence. Penda stands with the pool behind them, and faces everybody. Coach Kai waits beside them, smiling.
 * noise none
-penda 170 sad empty=1 hat=swim g=170
+penda 150 sad empty=1 hat=swim g=170
+kaisen 262 happy g=170 feet=slippers
 + xn5ctownbacks 170 206 100
 * wait 1.6
 ペンダ> … みなさん 。 | ...{みなさん Everybody}.
@@ -118,6 +119,7 @@ penda plain
 penda sweat
 ペンダ> … すみません 。 わたし は 、 全然[ぜんぜん] 、 泳[およ]げません=泳ぐ 。 | ...{すみません I'm sorry}. {わたし I} {泳げません can't swim} {全然 at all}.
 * mark truth
+kaisen shock
 * wait 1.6
 % わたし も です | Me Neither
 [xn5cpoolside wide] Nobody makes a sound. Coach Kai's mouth hangs open. Emi and the president look at each other.
