@@ -15,7 +15,7 @@ export const allowed = body => Object.entries(body).filter(([k, v]) => Object.ha
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
 export function createStudy({ course, about, file, store }) {
-  const content = { ...course, byId: new Map(course.items.map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
+  const content = { ...course, byId: new Map([...course.items, ...(course.places || []).map(id => ({ id, kind: 'place' }))].map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
   const questions = async level => { if (!LEVELS.includes(level) || !Object.keys(course.examInfo[level]).length) throw new Fail(404, 'No questions for that level yet.'); if (!exams.has(level)) exams.set(level, await file(`exams/${level}.json`)); return exams.get(level); };
   // Express challenges need the whole course, which is only read when someone races.
   let whole = null; const full = () => whole ??= file('content.json').then(c => ({ ...c, byId: new Map(c.items.map(i => [i.id, i])) })).catch(e => { whole = null; throw e; });

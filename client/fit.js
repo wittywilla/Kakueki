@@ -1,6 +1,6 @@
 // Question screens never scroll as a whole. They tighten up to suit the screen, and if the words still don't fit, only the long part scrolls, in a box that shows there's more. Manga is the one thing that scrolls freely.
 import { h } from './core.js';
-const LEVELS = 4, LEAST = 84, LONG = '.passage,.q>.sentence,.script[open],.stem,.talkbox,.example,.examples,.detail,.words,.note,.react,.lostgrid,.q>div:not([class]),.opts';
+const LEVELS = 4, LEAST = 84, LONG = '.passage,.q>.sentence,.script[open],.stem,.talkbox,.example,.examples,.detail,.words,.note,.react,.lostgrid,.q>div:not([class]),.opts,:root:not([data-glist=on]) .jboard:not(.still)';
 // The hint is in Japanese when everything else is.
 const ja = () => { try { return localStorage.getItem('kk-only-ja') === '1'; } catch { return false; } };
 const over = s => s.scrollHeight - s.clientHeight;

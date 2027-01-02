@@ -154,6 +154,21 @@ Stops have games of their own too. **Take your time**, at the top of the page, t
 
 Kakueki can also check **each sound** and show you which one to fix, such as a し that came out closer to ひ. Kakueki for phones and tablets has this inside. Everywhere else, it's an optional download of 138 MB for each device. Choose **Get feedback on each sound** the first time you speak, or add it later in **Settings > Speaking**, where you can also remove it. It works offline once it's there, and your voice never leaves your device. It needs about half a gigabyte of free memory, so the smallest phones keep the simpler check. So do iPhones and iPads before iOS 16.4.
 
+### Around Japan
+
+**Games → Around Japan** teaches the map of Japan: the 47 prefectures and their capitals, cities, seas, rivers, mountains, islands and climate.
+
+- **The journey** rides from Hokkaido to Okinawa in short legs. Each one shows you a few prefectures, then asks about them. The map fills in as you go.
+- **Play** has eight games, such as finding a place, fitting its shape, guessing from clues and planning a route. They only use places you've met. Nothing has a time limit, and **Time the quick round** only shows how long you took.
+- **Level:** pick one from new to Japanese up to N1. It changes how questions are worded, how many choices there are, what you're asked about and how long a round is.
+- **Language:** each level starts with its own mix of English, easy Japanese with every reading, and natural Japanese. You can change it for questions and answers separately, even in the middle of a question, with **Language** at the top.
+- **Japanese only** turns off the English on the page and in its games, at any level.
+- **Places as a list** shows the places on a map as a list in words. Everything also works with the keyboard and a screen reader.
+- Places you've met come back in your reviews. They don't count toward a JLPT level.
+- Every place has its own page, such as `#/places/aomori`, so you can bookmark it.
+
+[Where the map and the facts come from](GEOGRAPHY.md)
+
 ## Writing
 
 <img src="images/write.webp" width="260" align="right" alt="Writing practice for the hiragana う, showing where the first stroke goes">

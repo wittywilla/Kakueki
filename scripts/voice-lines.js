@@ -1,6 +1,7 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
+import { hereLine } from '../client/geo-lines.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js';
 import { spokenRounds } from '../client/ride-rounds.js';
 import { voiceKey } from '../server/recordings.js';
@@ -16,6 +17,8 @@ export async function voiceLines(c) {
   if (i.kind === 'kana') { put(i.char, { read: i.char }); put(letter(i.char)); } else if (i.kind === 'kanji') { put(i.kun[0] || i.on[0], {}); }
   else if (i.kind === 'grammar') for (const e of i.examples) marked(e.jp); else { put(i.word || i.phrase, { read: i.kana }); for (const e of i.examples || []) marked(e.jp); }
   }
+  // Around Japan: every name, and the lines heard on the way. The facts are only ever read.
+  for (const p of c.places || []) { put(p.word, { read: p.kana }); if (p.quiet) continue; if (p.type === 'city' || p.type === 'pref') marked(hereLine(p)[0]); }
   for (const j of c.journeys) for (const s of Object.values(j.scenes)) for (const l of s.steps) { if (l.jp) marked(l.jp); for (const o of l.choices || []) marked(o.jp); }
   // Conversations, in each speaker's own voice. Wrong answers are only ever read, so they aren't recorded.
   for (const t of [...(c.spoken?.talks || []), ...(c.spoken?.radio || [])]) { for (const l of t.lines) marked(l.jp, voiceOf(c, l.who)); for (const a of t.also || []) marked(a.jp); for (const a of t.ask) for (const x of [a.q, a.right, ...a.wrong]) if (ja(x) && !/[a-z]{2}/i.test(x)) for (const k of parseTokens(x)) tapped(k); }
