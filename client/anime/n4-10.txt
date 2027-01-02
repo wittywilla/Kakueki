@@ -172,7 +172,7 @@ mei 90 puzzled pose=crouch wear=overcoat hat=sun
 ken 170 proud down,hold hold=mic,r,70 wear=uniform hat=rail
 ケン> もっと 、 大[おお]きい 声[こえ] … 。 わかりました=わかる ！ | A {もっと+大きい louder} {声 voice}... (I) {わかりました understand}!
 * wait .8
-[station wide time=dawn] Ken starts to sing into the microphone. Sora claps both hands over their ears.
+[station wide time=dawn] Ken means to sing quietly, but he has forgotten that he's holding a microphone. Sora claps both hands over their ears.
 * noise platform
 kid 110 shock ear,ear
 ken 240 proud up,hold hold=mic,r,70 wear=uniform hat=rail

@@ -45,6 +45,7 @@
 @ word アルミ缶[かん] | an aluminum can
 @ word 一晩中[ひとばんじゅう] | all night long
 @ word おきます | (do) ahead of time, leave as it is
+@ word 答[こた]えて | answering
 @ word このまま | just like this
 @ word 教[おし]えて | telling, teaching
 % 中[なか] の 紙[かみ] | The Paper Inside
@@ -256,7 +257,7 @@ mei 180 laugh hold,hold hold=n4curry,both,90 wear=overcoat hat=sun
 mimi C plain
 ミミ> 知[し]って=知る いた 。 毎日[まいにち] 、 電話[でんわ] で 言[い]って=言う いる から 。 | (I) {知って+いた knew}. {から Because} (she) {言って+いる says} (it) on the {電話 phone} {毎日 every day}. | think
 mimi happy
-ミミ> でも 、 今日[きょう] は 、 わたし に 教[おし]えて=教える くれた=くれる 。 | {でも But} {今日 today}, (she) {教えて+くれた told} (it) to {わたし me}. | think
+ミミ> でも 、 今日[きょう] は 、 わたし の 質問[しつもん] に 、 答[こた]えて=答える くれた=くれる 。 | {でも But} {今日 today}, (she) {答えて+くれた answered} {わたし my} {質問 question}. | think
 * wait .6
 ミミ> … 全然[ぜんぜん] 、 違[ちが]う 。 | ...{全然 Completely} {違う different}. | think
 * wait 1
@@ -307,7 +308,7 @@ mimi 190 sweat down,hold hold=n4closed,r,84
 = | Mimi thought, 違う。わたしが、聞くの… They meant "listen", but Mei read it as "ask". | What did Mimi mean by 聞くよ?
 ^ ミミ は 、 「 困[こま]ったら 、 話[はなし] を 聞[き]く 」 と 伝[つた]えたかった の です 。 メイ は 、 「 質問[しつもん] する 」 と いう 意味[いみ] だ と 思[おも]いました 。
 ? ミミ は 、 何[なに] が 「 全然[ぜんぜん] 違[ちが]う 」 と 思[おも]いました=思う か 。 | 聞[き]こえた=聞こえる こと と 、 教[おし]えて=教える もらった=もらう こと です 。 | カレー と 、 お弁当[べんとう] です 。 | 古[ふる]い 帽子[ぼうし] と 、 新[あたら]しい 帽子[ぼうし] です 。
-= | Mimi had heard "curry" many times. This time, Mei told Mimi herself what she likes best. | What did Mimi find so completely different?
-^ ミミ は 、 メイ が カレー が 好[す]き だ と 、 前[まえ] から 知[し]って いました 。 電話[でんわ] の 声[こえ] が 聞[き]こえる から です 。 でも 、 今日[きょう] は 、 メイ が ミミ に 教[おし]えて くれました 。
+= | Mimi had heard "curry" many times. This time, Mimi asked, and Mei answered. | What did Mimi find so completely different?
+^ ミミ は 、 メイ が カレー が 好[す]き だ と 、 前[まえ] から 知[し]って いました 。 電話[でんわ] の 声[こえ] が 聞[き]こえる から です 。 でも 、 今日[きょう] は 、 ミミ が 質問[しつもん] して 、 メイ が 教[おし]えて くれました 。
 ~ 聞く is both "to listen" and "to ask", and only the situation tells you which. 聞こえる is different again: it's when sound reaches you, whether you want it to or not.
 ^ 「 聞[き]く 」 は 、 自分[じぶん] で する こと です 。 「 聞[き]こえる 」 は 、 自然[しぜん] に 音[おと] が 耳[みみ] に 入[はい]る こと です 。 「 聞[き]く 」 に は 「 質問[しつもん] する 」 と いう 意味[いみ] も あります 。

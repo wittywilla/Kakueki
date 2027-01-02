@@ -118,10 +118,12 @@ mimi sad
 ミミ> … でも 、 メイ さん に は 。 | ...{でも But} {メイ Mei}... | think
 * wait .8
 % 「 聞[き]こえます 」 | "(I) Can Hear"
-[platform wide time=dawn cut=wipe] Morning. Mei stands on platform two with her hand on her chin.
+[platform wide time=dawn cut=wipe] Morning. Mei sits on bench seven with her hand on her chin.
 * clock 8:08
 * noise platform
-mei 180 puzzled chin,down wear=overcoat hat=sun
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 puzzled chin,down pose=sit wear=overcoat hat=sun face=-1
 * wait .6
 メイ> … ミミ に 、 言[い]おう=言う か な 。 | ...Should (I) {言おう tell} {ミミ Mimi}? | whisper
 * wait .6
@@ -132,8 +134,10 @@ mei sad
 mimi C sad ears=up
 ミミ> また 、 同[おな]じ だ 。 わたし に は 、 先[さき] に 聞[き]こえて=聞こえる しまう 。 | (It) {だ is} the {同じ same} {また again}. {わたし I} {聞こえて+しまう end up hearing} (it) {先 first}. | think
 * wait .8
-[platform wide time=dawn] Mei looks worried. She holds up a sign.
-mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
+[platform wide time=dawn] On bench seven, Mei looks worried. She holds up a sign.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 puzzled hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
 ?> メイ | ミミ ？ 顔[かお] が 、 暗[くら]い よ 。 どう した=する の ？ | {ミミ Mimi}? (Your) {顔 face} is {暗い gloomy}. {どう+した What's wrong}? | ミミ | write
 - right | 昔[むかし] の こと を 、 思[おも]い出[だ]しました=思い出す 。 | (I) {思い出しました remembered} {こと something} from {昔 long ago}.
 - near | 昔[むかし] の こと を 、 忘[わす]れました=忘れる 。 | (I) {忘れました forgot} {こと something} from {昔 long ago}. | え ？ … それ は 、 困[こま]った=困る ね 。 | {え Huh}? ...{それ That} is {困った a problem}, isn't it.
@@ -211,6 +215,8 @@ ken 190 happy down,point wear=uniform hat=rail
 mimi shock
 ken sweat
 * wait .8
+mimi 210 plain by=walk in=1.2
+* wait .6
 &= always
 % 風[かぜ] | The Wind
 [station wide time=dawn weather=wind] A gust of wind takes the ball of paper out of Mimi's hand.

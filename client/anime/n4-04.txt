@@ -38,6 +38,7 @@
 @ word います | there is, is (people and animals)
 @ word だれか | somebody
 @ word 一番線[いちばんせん] | platform 1, track 1
+@ word 笑[わら]った | laughed
 @ word 三百[さんびゃく] | three hundred
 @ word 嫌[きら]い | disliking, hating
 @ word 久[ひさ]しぶり | for the first time in a long while
@@ -210,7 +211,7 @@ ken 170 plain pose=bow wear=uniform hat=rail
 mei 180 happy pray,pray wear=overcoat hat=sun
 * react mei clap
 * wait 1.2
-&= oops | ご注文[ちゅうもん] の みかん | The Mandarin You Ordered | 笑ってくれる is "laugh for me", 笑われる is "get laughed at", and 聞きたい is "I want to hear". Mei laughed once more anyway, so it's a good morning.
+&= oops | もう 一度[いちど] 、 笑[わら]った | One More Laugh | 笑ってくれる is "laugh for me", 笑われる is "get laughed at", and 聞きたい is "I want to hear". Mei laughed once more anyway, so it's a good morning.
 ^ 「 笑[わら]って くれる 」 は 、 うれしい こと です 。 「 笑[わら]われる 」 は 、 嫌[いや] な こと です 。 「 聞[き]きたい 」 は 、 自分[じぶん] が 聞[き]く とき に 使[つか]います 。 メイ は 、 もう 一度[いちど] 笑[わら]いました 。 だから 、 大丈夫[だいじょうぶ] です 。
 [station wide time=dawn missed=1] Ken opens his notebook and shows it to Mimi.
 mimi 110 plain hold=bag,l
@@ -223,7 +224,7 @@ mei 110 puzzled wear=overcoat hat=sun
 ken 240 happy hold,down hold=n4canmikan,l,90 from=right by=run wear=uniform hat=rail
 ケン> どうぞ ！ アルミ缶[かん] の 上[うえ] に ある 、 みかん です ！ | {どうぞ Here you are}! (It) {です is} a {みかん mandarin} {上 on} a {アルミ缶 can}, (man)!
 * wait .8
-[platform wide time=dawn] Mei is laughing so hard that she has to hold on to her hat.
+[platform wide time=dawn] Mei can't stop thinking about the joke. She's laughing so hard that she has to hold on to her hat.
 * noise none
 mei 180 laugh belly,head wear=overcoat hat=sun lean=6
 メイ> あはははは ！ もう 、 やめて=やめる ！ | {あはははは Ahahaha}! {もう Oh}, {やめて stop} (it)!

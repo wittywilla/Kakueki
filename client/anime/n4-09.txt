@@ -22,6 +22,7 @@
 @ word おばけ | a ghost
 @ word うそ | a lie
 @ word つきました | told (a lie)
+@ word さびしくない | not lonely
 @ word 終点[しゅうてん] | the last stop
 @ word 得意[とくい] | good at
 @ word 返事[へんじ] | a reply
@@ -67,7 +68,6 @@ ken happy
 ! シーン
 * wait .5
 [station wide time=dawn] On platform one, a drinks machine has long ears. They're shaking.
-+ vending 170 132 124
 mimi 170 plain
 + vending 170 132 124
 * wait .8
@@ -190,10 +190,10 @@ mike 260 plain face=-1
 ken 270 sweat out,out wear=uniform hat=rail
 ケン> 捨[す]てない=捨てる 。 … 捨[す]てる 。 … 捨[す]てない=捨てる ！ | {捨てない Don't throw away}. ...{捨てる Throw away}. ...{捨てない#2 Don't throw away}!
 * wait .8
-[station wide time=evening missed=2] Sora looks at Mimi's sketchbook, and shakes their head.
+[station wide time=evening missed=2] Sora reads Mimi's new answer, and nods.
 mimi 220 sweat hold,hold hold=sketchbook,both,80
-kid 120 puzzled hip,hip
-ソラ> 「 話[はな]さないで=話す 」 は 、 だめ 。 さびしい よ 。 | "{話さないで Don't talk}" is {だめ no good}. (It) is {さびしい lonely}.
+kid 120 happy hip,hip
+ソラ> 「 話[はな]して=話す ください 」 。 … うん 。 これ なら 、 さびしくない=さびしい 。 | "{ください Please} {話して talk}." ...{うん Yeah}. {これ+なら This one} {さびしくない isn't lonely}.
 * wait .8
 [platform wide time=evening] A cat is asleep right under the notice board. Sora can't reach the pins.
 * noise crickets

@@ -242,13 +242,15 @@ mimi 170 shock
 * wait .6
 ケン> まもなく 、 二番線[にばんせん] に 、 電車[でんしゃ] が まいります=まいる 。 | {まもなく Soon}, a {電車 train} {まいります will arrive} on {二番線 platform two}. | off
 * wait .6
-[platform wide time=dawn] Below, Mei is looking up at the bridge. She has found somebody.
+[platform wide time=dawn] Below, by the notice board, Mei is looking up at the bridge. She has found somebody.
 * noise platform
-mei 180 sad wear=overcoat hat=sun
++ n4board3 110 100 92 back
+mei 240 sad wear=overcoat hat=sun
 * wait 1.4
-[platform wide time=dawn] Mei holds up a sign with both hands.
+[platform wide time=dawn] By the notice board, Mei holds up a sign with both hands.
 * noise none
-mei 180 sad hold,hold hold=n4heard,both,90 wear=overcoat hat=sun
++ n4board3 110 100 92 back
+mei 240 sad hold,hold hold=n4heard,both,90 wear=overcoat hat=sun
 * wait 1.2
 [platform close time=dawn] The sign says: "Could you hear me?"
 + n4heard 170 100 200

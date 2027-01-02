@@ -37,7 +37,6 @@
 @ word 掲示板[けいじばん] | a notice board
 @ word 線路[せんろ] | the tracks
 @ word 橋[はし] | a bridge
-@ word 通[とお]れません | can't go through
 @ word お知[し]らせ | an announcement
 @ word いた | was, were (people and animals)
 @ word ほどけて | undone, untied
