@@ -4,7 +4,7 @@
 @ subtitles on
 @ about Tsutomu has a fever, and Natsumi is at work. Aoi writes three notes, but nobody reads them. There's a telephone on the table.
 @ stamp soft thick #B23A2E #2C4E86 | 三十八度五分 | 38.5 | phone 48 54 120; drops 76 34 46 ink=2
-@ cast なつみ mei T Natsumi
+@ cast なつみ mei O Natsumi
 @ cast つとむ clerk U Tsutomu
 @ cast やまだ jii C Yamada
 @ cast あおい - P Aoi

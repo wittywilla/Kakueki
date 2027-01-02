@@ -4,7 +4,7 @@
 @ subtitles on
 @ about Natsumi bakes. Tsutomu guards a building at night. They share an apartment and only ever meet at the door. Then the bread starts to disappear.
 @ stamp round dotted #B4551E #2C4E86 | 三時半 | 3:30 | bread 50 54 130; moon 74 28 46 ink=2
-@ cast なつみ mei T Natsumi
+@ cast なつみ mei O Natsumi
 @ cast つとむ clerk U Tsutomu
 @ cast やまだ jii C Yamada
 @ word メモ | a note

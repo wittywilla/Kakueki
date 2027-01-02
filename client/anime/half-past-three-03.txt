@@ -4,7 +4,7 @@
 @ subtitles on
 @ about The apartment is very clean, and neither Natsumi nor Tsutomu cleans it. Somebody does, in the only half hour when nobody's home. So they both hide.
 @ stamp wavy single #2C4E86 #6B4796 | 五時から | UNDER THE TABLE | sock 38 50 90; sock 66 54 90 ink=2
-@ cast なつみ mei T Natsumi
+@ cast なつみ mei O Natsumi
 @ cast つとむ clerk U Tsutomu
 @ cast あおい - P Aoi
 @ word メモ | a note

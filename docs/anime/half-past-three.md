@@ -12,7 +12,7 @@ A baker leaves for work at half past three in the morning, as a night guard come
 
 | Who | Figure, voice | Wants | Hides | Is afraid of | Changes |
 | --- | --- | --- | --- | --- | --- |
-| **Natsumi**, baker, "she" | mei, T | Somebody to eat with | She bakes too much because she's lonely. At first even she doesn't know that she eats in her sleep | That the bread is the only reason people like her | Sits down at the table with nothing in her hands |
+| **Natsumi**, baker, "she" | mei, O (changed from T on January 1, before anything was recorded) | Somebody to eat with | She bakes too much because she's lonely. At first even she doesn't know that she eats in her sleep | That the bread is the only reason people like her | Sits down at the table with nothing in her hands |
 | **Tsutomu**, night guard, "he" | clerk, U | To be told "welcome home" | He doesn't like bread, and didn't dare say so | Being a bother | Takes the uniform off at home |
 | **Aoi**, behind the third door, "they" | not seen until episode 8. Voice P | To say good morning out loud | They've drawn the other two every day for a year, through a gap in the door | Front doors. They haven't been out for three years | Goes out, and comes back to two people saying おかえり |
 | **Yamada**, who owns the bakery, "he" | jii, C | To know who all the bread is for | He used to carry bread up to this apartment, to a customer who stopped coming: Aoi | Asking | Asks |
