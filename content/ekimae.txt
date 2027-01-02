@@ -159,7 +159,7 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 履修登録をしたいです|りしゅうとうろくをしたいです|授業を選んで申し込みたいです|I'd like to register for classes|you say|Each term has a short window for it. Put the last day in your calendar.
 必修科目|ひっしゅうかもく|全員が取る授業です|Required subject|on a sign|選択科目 are the ones you choose.
 単位|たんい|授業に合格するともらえます|Credit|on a sign|単位を落とす is to fail a class. You'll hear it a lot in February.
-休講|きゅうこう|今日は授業がありません|Class cancelled|on a sign|補講 is the extra class that makes up for it.
+休講|きゅうこう|今日は授業がありません|Class canceled|on a sign|補講 is the extra class that makes up for it.
 締め切りはいつですか|しめきりはいつですか|いつまでに出しますか|When's the deadline?|you say|必着 on a form means it has to arrive by that day.
 レポートを提出します|れぽーとをていしゅつします|レポートを出します|I'm handing in my essay|you say|レポート is an essay for a class. A graduation thesis is 卒論.
 質問してもよろしいですか|しつもんしてもよろしいですか|質問してもいいですか|May I ask a question?|you say|よろしい is いい in polite clothes. It suits professors.
@@ -192,7 +192,7 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 大人一人です|おとなひとりです|大人が一人入ります|One adult|you say|You pay at the desk, in cash at some baths.
 男湯|おとこゆ|男の人のお風呂です|Men's bath|on a sign|Often a blue curtain, though not always. Read the kanji.
 女湯|おんなゆ|女の人のお風呂です|Women's bath|on a sign|Some baths swap sides from day to day, so look each time.
-貸切のお風呂はありますか|かしきりのおふろはありますか|自分たちだけで入れますか|Do you have a private bath?|you say|More common at hot springs than at neighbourhood baths.
+貸切のお風呂はありますか|かしきりのおふろはありますか|自分たちだけで入れますか|Do you have a private bath?|you say|More common at hot springs than at neighborhood baths.
 タトゥーがあっても大丈夫ですか|たとぅーがあってもだいじょうぶですか|タトゥーがありますが、入れますか|Is it all right if I have a tattoo?|you say|It depends on the place. Asking is normal.
 先に体を洗ってください|さきにからだをあらってください|お湯に入る前に洗います|Please wash first|on a sign|Sit down, wash, rinse everything off, then get in.
 タオルをお湯に入れないでください|たおるをおゆにいれないでください|タオルは外に置いてください|No towels in the bath|on a sign|Most people fold a small one and put it on their head.

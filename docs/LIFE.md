@@ -27,16 +27,16 @@ Lessons say "often" and "in many places" where towns, companies or schools diffe
 
 | What the lessons say | Source | How sure |
 |---|---|---|
-| With no pavement or side strip, people walk on the right. A flashing green light means don't start crossing. Stop and look at level crossings, and never go in once the bell rings. What the signs look like | npa.go.jp, `/koutsuu/kikaku/trafficsafety/traffic_safety_english.pdf` (2011) | Read |
+| With no sidewalk or side strip, people walk on the right. A flashing green light means don't start crossing. Stop and look at level crossings, and never go in once the bell rings. What the signs look like | npa.go.jp, `/koutsuu/kikaku/trafficsafety/traffic_safety_english.pdf` (2011) | Read |
 | Report every accident to 110, and call 119 if anyone is hurt | The same guide | Read |
-| Changing a foreign licence became stricter on 1 October 2025 | Aichi and Gifu police notices, news reports | Search |
+| Changing a foreign license became stricter on 1 October 2025 | Aichi and Gifu police notices, news reports | Search |
 | Cars stop at every level crossing. Passengers can be in trouble when a driver has been drinking | | Not checked |
 
 ## Bicycles, checked 1 January 2027
 
 | What the lessons say | Source | How sure |
 |---|---|---|
-| Fixed fines ("blue tickets") for cyclists of 16 and over since 1 April 2026. Keep left, and ride slowly on pavements where it's allowed | npa.go.jp, `/bureau/traffic/bicycle/portal/` | Read |
+| Fixed fines ("blue tickets") for cyclists of 16 and over since 1 April 2026. Keep left, and ride slowly on sidewalks where it's allowed | npa.go.jp, `/bureau/traffic/bicycle/portal/` | Read |
 | The amounts of the fines | Yokohama city, Kanagawa police and news reports | Search |
 | Registration costs 660 yen in Tokyo | Tokyo's bicycle registration pages | Search |
 | Getting a towed bicycle back: bring ID and the key. About 3,000 yen, in cash | Chūō and Bunkyō ward pages | Read |
@@ -52,13 +52,13 @@ Lessons say "often" and "in many places" where towns, companies or schools diffe
 | If you forget your exam ticket, tell the staff | Universities' exam notices | Search |
 | Exams often start later when trains stop, words people avoid before an exam, sports day, uniforms, job hunting | | Not checked |
 
-## Home and neighbourhood, checked 1 January 2027
+## Home and neighborhood, checked 1 January 2027
 
 | What the lessons say | Source | How sure |
 |---|---|---|
 | In an earthquake: protect your head, get under a sturdy table, don't rush outside. Leave a lift at the nearest floor | jma.go.jp, advice for the earthquake early warning | Read |
 | Extinguisher: pull the pin, aim at the base, squeeze the lever. Leave if the fire reaches the ceiling | tfd.metro.tokyo.lg.jp, `/content/000116096.html` | Read |
-| Three litres of water a person each day | Saitama prefecture, Shinjuku and the farm ministry | Search |
+| Three liters of water a person each day | Saitama prefecture, Shinjuku and the farm ministry | Search |
 | What goes in an emergency bag | | Not checked |
 | Public baths: the order, no towels or hair in the water, no phones. 600 yen for an adult in Tokyo since 1 August 2026 | 1010.or.jp, `/guide/howto` and the prices page | Read |
 | Tattoo rules differ from bath to bath | Travel sites | Search |

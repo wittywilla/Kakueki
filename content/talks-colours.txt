@@ -1,6 +1,6 @@
-// Conversations for the stops "More colours" (N4) and "Colours with a history" (N2). The format is explained in docs/CONTENT.md.
+// Conversations for the stops "More colors" (N4) and "Colors with a history" (N2). The format is explained in docs/CONTENT.md.
 
-@ n4-umbrella | N4/More colours | どんな かさ です か | What does it look like? | describe something you've lost by its color and pattern | station-gate
+@ n4-umbrella | N4/More colors | どんな かさ です か | What does it look like? | describe something you've lost by its color and pattern | station-gate
 ミケ> すみません 、 電車[でんしゃ] に かさ を 忘[わす]れました 。|Excuse me, I left my umbrella on the train.
 駅員> どんな かさ です か 。|What does it look like?
 ミケ> 紺色[こんいろ] で 、 白[しろ]い 水玉[みずたま] 模様[もよう] です 。|It's navy, with white polka dots.
@@ -12,7 +12,7 @@
 ~ Put the color first, then the pattern: 紺色で、白い水玉. で joins the two, the way "and" does.
 = To a friend | 紺色[こんいろ] で 、 水玉[みずたま] の かさ 、 見[み]なかった ？ | Did you see a navy umbrella with polka dots?
 
-@ n2-dye | N2/Colours with a history | あいぞめの みせ | At the indigo dyer's | ask about a craft and choose a color | supa-till
+@ n2-dye | N2/Colors with a history | あいぞめの みせ | At the indigo dyer's | ask about a craft and choose a color | supa-till
 店主> いらっしゃいませ 。 こちら の 布[ぬの] は 、 すべて 藍[あい] で 染[そ]めた もの です 。|Welcome. All the cloth here is dyed with indigo.
 ミケ> きれい です ね 。 染料[せんりょう] は 何[なに] から 作[つく]る んです か 。|It's beautiful. What is the dye made from?
 ! 何[なに] から|何から asks what something is made from.

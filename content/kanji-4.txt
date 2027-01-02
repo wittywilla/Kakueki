@@ -61,7 +61,7 @@
 赤|セキ|あか|red|7
 青|セイ|あお|blue, green|8
 屋|オク|や|roof, shop|9
-色|ショク,シキ|いろ|colour|6
+色|ショク,シキ|いろ|color|6
 走|ソウ|はし|run|7
 洋|ヨウ||ocean, Western style|9
 服|フク||clothes|8
@@ -106,7 +106,7 @@
 洗|セン|あら|wash|9
 泳|エイ|およ|swim|8
 遊|ユウ|あそ|play|12
-働|ドウ|はたら|work, labour|13
+働|ドウ|はたら|work, labor|13
 両|リョウ||both|6
 数|スウ|かず,かぞ|number, count|13
 点|テン||point, dot|9

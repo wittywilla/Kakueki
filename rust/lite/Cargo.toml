@@ -1,0 +1,49 @@
+[package]
+name = "kakueki-lite"
+description = "Kakueki Lite for computers: a small app that opens a Kakueki server"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[features]
+# For tests only. See src/drive.rs.
+drive = ["kakueki-device/pretend", "dep:axum", "dep:objc2", "dep:block2", "dep:objc2-app-kit", "dep:objc2-foundation", "dep:objc2-web-kit"]
+# One program that keeps its data beside itself, for Windows. A Mac's portable copy is marked when it's packed.
+portable = []
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "tokio"], optional = true }
+dirs = "7.0.0"
+getrandom = "0.4.4"
+kakueki-device = { path = "../device" }
+open = "5.4.5"
+rustls = { version = "0.23.49", default-features = false, features = ["ring", "std", "tls12"] }
+serde_json = "1.0.158"
+tauri = { version = "2.13.1", default-features = false, features = ["wry", "compression", "common-controls-v6", "objc-exception"] }
+tauri-plugin-single-instance = "2.5.5"
+tokio = { version = "1.55.1", features = ["net"] }
+ureq = { version = "3.6.1", default-features = false, features = ["rustls-no-provider", "platform-verifier"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.19"
+webkit2gtk = { version = "3.1.0", features = ["v2_38"] }
+
+[target.'cfg(not(target_os = "linux"))'.dependencies]
+rfd = { version = "0.18.0", default-features = false, features = ["common-controls-v6"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39.1"
+windows = { version = "0.62.2", features = ["Win32_Foundation"] }
+windows-core = "0.62.2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = { version = "0.6", optional = true }
+objc2 = { version = "0.6", optional = true }
+objc2-app-kit = { version = "0.3", optional = true, features = ["NSImage", "NSBitmapImageRep", "NSImageRep"] }
+objc2-foundation = { version = "0.3", optional = true }
+objc2-web-kit = { version = "0.3", optional = true }
+
+[build-dependencies]
+tauri-build = { version = "2.8.1", features = [] }
