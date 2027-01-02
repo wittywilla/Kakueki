@@ -21,7 +21,7 @@
 @ word そうた | Sota, a name
 [xn5kfront mid] Monday morning. Chinatsu sits at the wheel of the Number 3 bus, in her cap, and looks at her watch.
 * noise motor
-nagisa 170 solemn wear=uniform hat=driver
+nagisa 170 plain wear=uniform hat=driver
 + xn5kwheel 170 196 100
 ちなつ> … 四秒[よんびょう] 、 遅[おそ]い です ね 。 | ...(It) {です is} {四秒 four seconds} {遅い late}, isn't it?
 * wait .3
@@ -34,18 +34,18 @@ nagisa 170 solemn wear=uniform hat=driver
 * sound bus-door
 * titles
 % 四本[よんほん] の 足[あし] | Four Feet
-[xn5kbus wide cut=wipe] Inside the bus. An orange cat sits on the seat in the middle. Kiku has a basket full of leeks, and Sota has earphones in.
+[xn5kbus wide cut=wipe] Inside the bus. An orange cat sits on the seat next to the pole. Kiku has a basket full of leeks, and Sota has earphones in.
 * noise motor
-+ xn5kcat 164 148 90 id=cat
-tomoe 40 happy pose=sit
-+ xn5kleeks 84 190 90 id=leeks
-minato 236 plain
++ xn5kcat 194 148 90 id=cat
+tomoe 104 happy pose=sit
++ xn5kleeks 40 190 90 id=leeks
+minato 256 plain
 * wait .6
 きく> あら 、 猫[ねこ] だ よ 。 耳[みみ] が 、 小[ちい]さい ね 。 | {あら Oh}, (it) {だ is} a {猫 cat}. (Her) {耳 ears} (are) {小さい small}, aren't they?
 そうた> … はい 。 | ...{はい Yes}.
 きく> 運転手[うんてんしゅ]さん ！ 猫[ねこ] が … | {運転手さん Driver}! A {猫 cat}...
 [xn5kfront mid] Chinatsu drives, and looks straight ahead.
-nagisa 170 solemn wear=uniform hat=driver
+nagisa 170 plain wear=uniform hat=driver
 + xn5kwheel 170 196 100
 ちなつ> すみません 。 今[いま] 、 運転[うんてん] して=する いる ん です 。 | {すみません Sorry}. (I) {して+いる am driving} {今 now}.
 * wait .4
@@ -58,11 +58,11 @@ nagisa 170 solemn wear=uniform hat=driver
 * wait .8
 [xn5kbus wide] The bus is standing. Chinatsu has come to the cat. She's polite, and very serious.
 * noise none
-+ xn5kcat 164 148 90 id=cat
-nagisa 224 solemn wear=uniform hat=driver
-tomoe 40 happy pose=sit
-+ xn5kleeks 84 190 90 id=leeks
-minato 300 puzzled
++ xn5kcat 194 148 90 id=cat
+nagisa 246 plain wear=uniform hat=driver
+tomoe 104 happy pose=sit
++ xn5kleeks 40 190 90 id=leeks
+minato 306 puzzled
 * mark rule
 ちなつ> お客[きゃく]さん 。 すみません 、 動物[どうぶつ] は 、 かご の 中[なか] な ん です 。 | {お客さん Passenger}. {すみません I'm sorry}, {動物 animals} {な+ん+です are} {中+の in} {かご baskets}.
 * wait .6
@@ -81,9 +81,9 @@ nagisa 246 puzzled wear=uniform hat=driver
 % 次[つぎ] 、 止[と]まります | Stopping Next
 [xn5kbus wide cut=wipe] The cat sits in the basket now, and the basket sits on the seat. Sota holds five leeks, and doesn't know why.
 * noise motor
-+ xn5kcatbasket 164 150 100 id=cat
-tomoe 40 love pose=sit
-minato 236 puzzled hold,down hold=xn5kleek,l,100
++ xn5kcatbasket 192 150 100 id=cat
+tomoe 104 love pose=sit
+minato 266 puzzled hold,down hold=xn5kleek,l,100
 * wait .6
 きく> 猫[ねこ] は 、 耳[みみ] が いい ね 。 何[なに] か 、 聞[き]いて=聞く いる よ 。 | {猫 Cats} (have) {いい good} {耳 ears}, don't they? (She) {聞いて+いる is listening to} {何+か something}.
 そうた> … 何[なに] を 聞[き]いて=聞く いる ん です か 。 | ...{何 What} {聞いて+いる+ん+です+か is} (she) {聞いて+いる+ん+です+か listening to}?
@@ -106,11 +106,11 @@ minato 250 puzzled
 ^ 「 んです 」 は 、 説明[せつめい] の 言葉[ことば] です 。 「 猫[ねこ] が 、 降[お]りる んです 」 。
 [xn5khospital wide] The cat walks away from the bus with her tail up. Chinatsu stands at the door and bows.
 + xn5kbus3 232 168 100 back
-nagisa 200 solemn wear=uniform hat=driver pose=bow face=-1
+nagisa 200 gentle wear=uniform hat=driver pose=bow face=-1
 + xn5kcatwalk 92 190 100
 ちなつ> ありがとう ございました 。 | {ありがとう+ございました Thank you very much}.
 * wait .6
-&= oops | ねぎ と 学校[がっこう] | Leeks at School | 猫が降ります means the cat gets off. 猫を降ります means somebody gets off a cat. を is for the thing you get off: バスを降ります.
+&= oops for=2 | ねぎ と 学校[がっこう] | Leeks at School | 猫が降ります means the cat gets off. 猫を降ります means somebody gets off a cat. を is for the thing you get off: バスを降ります.
 ^ 「 バス を 降[お]ります 」 。 「 猫[ねこ] が 降[お]ります 」 。 「 を 」 と 「 が 」 で 、 意味[いみ] が 変[か]わります 。
 [xn5khospital wide] Two passengers stand on the sidewalk: a cat, and Sota with five leeks. The bus drives off.
 + xn5kcat 150 190 100

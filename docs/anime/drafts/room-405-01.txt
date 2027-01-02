@@ -29,6 +29,10 @@
 @ word ほんとう | really, the truth
 @ word もう一回[いっかい] | one more time
 @ word ヒヒーン | Neigh! (a horse)
+@ word 一[ひと]つ目[め] | the first
+@ word 足音[あしおと] | footsteps
+@ word 音羽[おとは] | Otowa, a family name
+@ word こわい | scary, scared
 @ word もも | Momo, a name
 @ word しげる | Shigeru, a name
 @ word ぼたん | Botan, a name
@@ -56,7 +60,7 @@ momo shock
 [xn5rroom mid time=night] Momo opens a yellow notebook and writes in it. The moon is in the window.
 momo 170 proud wear=pajamas hold,out hold=xn5rbook,l,70
 * sound write
-もも> 「 音[おと] 、 一番[いちばん] 。 夜[よる] の 十二時[じゅうにじ] 。 四百五号室[よんひゃくごごうしつ] 。 パカ 、 パカ 。 」 | "{音 Sound}, {一番 number one}. {十二時 Twelve o'clock} {夜+の at night}. {四百五号室 Room 405}. {パカ Clop}, {パカ#2 clop}."
+もも> 「 一[ひと]つ目[め] の 音[おと] 。 夜[よる] の 十二時[じゅうにじ] 。 四百五号室[よんひゃくごごうしつ] 。 パカ 、 パカ 。 」 | "{一つ目+の The first} {音 sound}. {十二時 Twelve o'clock} {夜+の at night}. {四百五号室 Room 405}. {パカ Clop}, {パカ#2 clop}."
 * mark horse
 * titles
 % 四階[よんかい] に 、 馬[うま] ？ | A Horse on the Fourth Floor?
@@ -77,10 +81,10 @@ momo 92 shock wear=sweats
 ぼたん> あれ は ね … 馬[うま] 。 | {あれ That} (is)... a {馬 horse}.
 もも> 馬[うま] ？ ！ | A {馬 horse}?!
 * sound clack
-ぼたん> パカ 、 パカ 。 馬[うま] の 足[あし] の 音[おと] です 。 | {パカ Clop}, {パカ#2 clop}. (It) {です is} the {音 sound} (of) a {馬+の horse's} {足 feet}.
-[xn5rentry wide] Shigeru counts the floors on his fingers. Above Botan's head floats an idea: a brown horse, standing in the lift.
-+ xn5rhorse 288 124 92
-shigeru 112 puzzled wear=work
+ぼたん> パカ 、 パカ 。 馬[うま] の 足音[あしおと] 。 | {パカ Clop}, {パカ#2 clop}. A {馬+の horse's} {足音 footsteps}.
+[xn5rentry wide] Shigeru raises one hand, like somebody with a question. Above Botan's head floats an idea: a brown horse, standing in the lift.
++ xn5rhorse 262 112 76
+shigeru 112 puzzled wear=work up,down
 botan 188 proud up,down
 momo 44 puzzled wear=sweats
 しげる> … 四百五号室[よんひゃくごごうしつ] は 、 四階[よんかい] です よ 。 | ...{四百五号室 Room 405} {です is} (on) the {四階 fourth floor}.
@@ -106,6 +110,7 @@ tsubasa plain
 [xn5rboard1 close] The notice board in the entrance. A new piece of paper hangs there, with a red pin: "There's a horse in Room 405?"
 * sound write
 しげる> 「 四百五号室[よんひゃくごごうしつ] に 、 馬[うま] が います=いる ？ 」 | "{います Is there} a {馬 horse} {に in} {四百五号室 Room 405}?" | off
+しげる> … 音羽[おとは] さん の 馬[うま] … ？ | ...{音羽+の Otowa's} {馬 horse}...? | off
 * wait .8
 * mark board
 % にんじん 、 一本[いっぽん] | One Carrot
@@ -123,7 +128,7 @@ momo 232 plain wear=sweats down,hold hold=xn5rcarrot,r,80
 ?> ぼたん | その にんじん 、 どう する の ？ | {どう What} (are you) {する doing} (with) {その that} {にんじん carrot}? | もも
 - right | 馬[うま] に あげます=あげる 。 | (I'll) {あげます give} (it) {に to} the {馬 horse}.
 - near | 馬[うま] が くれます=くれる 。 | The {馬 horse} {くれます gives} (it to me). | 馬[うま] が ？ ！ … いい 馬[うま] ね ！ | The {馬 horse} (does)?! ...(What a) {いい nice} {馬#2 horse}!
-- near | 馬[うま] に もらいます=もらう 。 | (I) {もらいます get} (it) {に from} the {馬 horse}. | もう もらった=もらう の ？ ！ 私[わたし] も ほしい ！ | (You) {もらった got} (it) {もう already}?! {私 I} {ほしい want} (one), {も too}!
+- near | 馬[うま] に もらいます=もらう 。 | (I) {もらいます get} (it) {に from} the {馬 horse}. | え 、 馬[うま] に 、 もらう の ？ ！ … 馬[うま] は 、 何[なに] を くれる の ？ | {え Huh}, (you) {もらう get} (it) {に from} the {馬 horse}?! ...{何 What} (does) the {馬#2 horse} {くれる give} (you)?
 * wait .4
 botan happy
 ぼたん> やさしい ね 。 … 馬[うま] は 、 何[なん] と 言[い]う か な 。 | (You're) {やさしい kind}. ...(I) {か+な wonder} {何 what} the {馬 horse} {言う says}.
@@ -143,7 +148,7 @@ botan happy
 [xn5rhall mid] Momo and Botan hold their breath. In front of them is the doorbell.
 botan 90 shock
 momo 226 shock wear=sweats
-* wait .6
+もも> … でも 、 ちょっと 、 こわい です 。 | ...{でも But} (I) {です am} {ちょっと a little} {こわい scared}.
 botan puzzled
 ?> ぼたん | … ベル を 押[お]しましょう=押す か 。 | ...{押しましょう+か Shall we press} the {ベル bell}? | もも
 - right | いいえ 。 まだ 、 会[あ]いたくない=会う です 。 | {いいえ No}. (I) {会いたくない don't want to meet} (it) {まだ yet}.
@@ -152,7 +157,7 @@ botan puzzled
 &= good | まだ 、 会[あ]いたくない=会う | Not Ready to Meet It | たい is "want to", and たくない is "don't want to". ましょうか offers to do something, and ましょう says "let's".
 ^ 「 会[あ]いたい 」 は 、 「 はい 」 。 「 会[あ]いたくない 」 は 、 「 いいえ 」 です 。
 [xn5rhall wide] Momo and Botan crouch down at the door of Room 405 and listen. Behind it, a man speaks.
-botan 206 puzzled pose=crouch face=1
+botan 176 puzzled pose=crouch face=1
 momo 304 puzzled wear=sweats pose=crouch face=-1
 * wait .5
 だれか> … もう一回[いっかい] 。 | ...{もう一回 One more time}. | off
@@ -165,8 +170,8 @@ momo shock
 &= oops | ベル を 押[お]しました=押す | They Pressed It | ましょう is "let's", so they really did. When you don't want to do something yet, say まだ and たくない.
 ^ 「 押[お]しましょう 」 は 、 「 一緒[いっしょ] に 押[お]す 」 です 。 まだ 会[あ]いたくない とき は 、 「 いいえ 」 です 。
 [xn5rhall wide] Botan presses the bell with one long finger. Momo stands behind her.
-botan 258 sweat down,out face=1
-momo 178 sweat wear=sweats face=1
+botan 236 sweat down,point face=1
+momo 150 sweat wear=sweats face=1
 * sound doorbell
 * wait 1
 だれか> ヒヒーン ！ ！ | {ヒヒーン Neigh}!! | off
@@ -174,25 +179,28 @@ botan shock
 momo shock
 * react botan surprised
 * react momo surprised
-[xn5rhall wide] The corridor is empty. One slipper is left on the floor, and a door slams.
-+ xn5rslipper 196 184 100
+[xn5rhall wide] The corridor is empty. One brown shoe is left on the floor, and a door slams.
++ xn5rbotanshoe 196 184 100
 * sound running
 * wait .5
 * sound door-close
 * wait .8
+* sound door-open
+だれか> … はい ？ | ...{はい Yes}? | off
+* wait .5
 &= always
 % 朝[あさ] の プレゼント | A Present in the Morning
 [xn5rhall wide cut=fade] The next morning, in front of Room 405. The carrot's gone, and an orange fruit is in its place. Momo picks it up with both hands.
 * noise hall
 momo 212 puzzled wear=sweats
-+ xn5rmikan 262 184 100 id=m
++ xn5rmikan 254 164 60 id=m
 * wait .5
 もも> にんじん が 、 ない ！ | The {にんじん carrot} {ない isn't here}!
 * wait .4
 * hide m
 momo love hold,hold hold=xn5rmikan,both,90
 * sound pick-up
-もも> … みかん ？ 馬[うま] が 、 みかん を くれました=くれる ！ ！ | ...A {みかん mandarin orange}? The {馬 horse} {くれました gave} (me) a {みかん#2 mandarin orange}!! | shout
+もも> … みかん ？ 馬[うま] が 、 みかん を くれた=くれる ！ ！ | ...A {みかん mandarin orange}? The {馬 horse} {くれた gave} (me) a {みかん#2 mandarin orange}!! | shout
 [xn5rentry wide] The whole entrance looks at the small orange fruit in Momo's hands.
 momo 172 proud wear=sweats hold,hold hold=xn5rmikan,both,90
 shigeru 110 shock wear=work

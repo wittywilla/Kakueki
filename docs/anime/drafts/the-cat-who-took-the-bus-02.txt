@@ -31,12 +31,12 @@
 * mark days
 * titles
 % 猫[ねこ] が 、 降[お]りない | The Cat Stays On
-[xn5kbus wide cut=fade] Thursday, twenty minutes earlier. The bus stands at the market. The cat sits in the basket on the middle seat, and doesn't move.
+[xn5kbus wide cut=fade] Thursday, twenty minutes earlier. The bus stands at the market. The cat sits in the basket on the seat, and doesn't move.
 * noise none
-+ xn5kcatbasket 164 150 100
-tomoe 40 puzzled pose=sit
-minato 236 puzzled
-nagisa 300 puzzled wear=uniform hat=driver
++ xn5kcatbasket 192 150 100
+tomoe 104 puzzled pose=sit
+minato 246 puzzled
+nagisa 304 puzzled wear=uniform hat=driver
 ちなつ> 市場[いちば] です 。 … お客[きゃく]さん 、 降[お]りない=降りる ん です か 。 | (This) {です is} the {市場 market}. ...{お客さん Passenger}, {降りない+ん+です+か aren't} (you) {降りない+ん+です+か getting off}?
 * wait .6
 * sound purr
@@ -94,9 +94,9 @@ nagisa 204 puzzled pose=sit wear=uniform hat=driver g=186
 - wrong | うん 。 バス を 、 待[ま]って=待つ いる ん だ よ 。 | {うん Yes}. (She) {待って+いる+ん+だ is waiting for} the {バス bus}. | バス ？ … バス は 、 あそこ です 。 今[いま] 、 降[お]りました=降りる 。 | The {バス bus}? ...The {バス#2 bus} {です is} {あそこ over there}. (She) {降りました got off} (it) just {今 now}.
 &= before
 [xn5kbus wide] On Monday, a cat got on the Number 3. She had no basket, so Kiku lent hers.
-+ xn5kcatbasket 164 150 100
-tomoe 40 love pose=sit
-minato 236 puzzled hold,down hold=xn5kleek,l,100
++ xn5kcatbasket 192 150 100
+tomoe 104 love pose=sit
+minato 266 puzzled hold,down hold=xn5kleek,l,100
 ちなつ> 動物[どうぶつ] は 、 かご の 中[なか] な ん です 。 | {動物 Animals} {な+ん+です are} {中+の in} {かご baskets}. | off
 &= good | 半分[はんぶん] の ベンチ | Half a Bench | 猫のほうが速い compares two things. を marks who you wait for: だれかを待っています.
 ^ 「 だれ か を 待[ま]つ 」 と 「 だれ か が 待[ま]つ 」 は 、 ちがいます 。
@@ -107,7 +107,7 @@ nagisa 204 gentle pose=sit wear=uniform hat=driver g=186
 tomoe 290 gentle
 きく> … 来[く]る と いい ね 。 | ...(I) hope (they) {来る come}.
 * wait .8
-&= oops | バス を 待[ま]って います | Waiting for the Bus | Kiku said that the cat waits for the bus. It sounded silly. Keep it in mind. だれかを待つ is "wait for somebody".
+&= oops for=2 | バス を 待[ま]って います | Waiting for the Bus | Kiku said that the cat waits for the bus. It sounded silly. Keep it in mind. だれかを待つ is "wait for somebody".
 ^ 「 だれ か を 待[ま]つ 」 の 「 を 」 は 、 大切[たいせつ] です 。
 [xn5ksea wide] The cat turns her head and looks at the bus, and then at Chinatsu, and then at the bus again.
 + xn5kbus3 262 168 62 back
@@ -137,7 +137,7 @@ nagisa 226 proud wear=uniform hat=driver
 * wait .5
 * sound cat-meow
 * wait .5
-[xn5ksea wide] Chinatsu runs back to the bus with one hand on her cap. Kiku and Sota hold the door open.
+[xn5ksea wide] Chinatsu runs back to the bus with one hand on her cap. Kiku and Sota wait at the door.
 + xn5kbus3 232 168 100 back
 nagisa 84 shock wear=uniform hat=driver pose=run face=1
 tomoe 190 laugh
@@ -148,12 +148,14 @@ minato 262 sweat
 * sound bus-go
 * wait .6
 [xn5ksea wide time=evening] The same bench in the evening. The cat is gone. An old man stands beside it with a walking stick, and looks at the empty half.
-genzo 244 sad hold,down hold=xn5kcane,l,100
+genzo 244 sad
 + xn5kbench 130 176 130 back
 * noise waves
 * wait 1.6
 &= next | バス は 、 どこ です か | "Where's the Bus?"
-[xn5koffice wide time=evening] Two drivers drink tea in the drivers' office. One of them is laughing so much that she has to put down her cup.
+[xn5koffice wide time=evening] Two drivers sit in the office of the bus company. Sara laughs so much that she can hardly speak.
++ chair 96 190 100 back
++ chair 244 190 100 back
 aisha 96 laugh pose=sit wear=uniform
 nagisa 244 puzzled pose=sit face=-1 wear=uniform
 サラ> 左回[ひだりまわ]り に 、 変[へん] な お客[きゃく]さん が いる ん です 。 | (There) {いる+ん+です is} a {変+な strange} {お客さん passenger} {に on} (the bus) {左回り around to the left}.
