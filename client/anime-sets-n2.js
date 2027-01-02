@@ -1,11 +1,13 @@
 // Props for Section Chief Penda Works Late, in the same form as anime-sets.js. Their names start with n2. All original.
 import { K, W, G, M, p, o, b } from './manga-props.js';
-import { SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
+import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = '#2A2433', more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D8323C', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', NAVY = '#33477A', BLUE = '#3F8FC4';
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
+for (const n of ['n2shoebag']) SET_HOLDS[n] = 'level';
+SET_HOLDS.n2case = 'hang';
 
 // ---------- Forms, and more forms ----------
 const sheet = title => b(-30, -40, 60, 80, W, 1, 2.2) + say(0, -28, 8, title) + many(5, i => b(-24, -22 + i * 9, 48, 9, 'none', 0, 1) + L(`M-20 ${-17.5 + i * 9}h${[28, 22, 32, 18, 26][i]}`, 1.4, M)) + b(12, 26, 12, 11, 'none', 0, 1) + say(18, 34, 5, '印', M) + say(-10, 34, 4.5, '作成者 ペン田', M);
@@ -25,7 +27,7 @@ add('n2case', L('M-9-10v-6q0-4 4-4h10q4 0 4 4v6', 3.4, '#5A3A22') + b(-27, -11, 
 
 // ---------- The blue button ----------
 const button = (x, y, k, thread = '') => `<g transform="translate(${x} ${y}) scale(${k})">` + o(0, 0, 13, 13, BLUE, 2.2) + o(0, 0, 9, 9, '#5FA9DA', 1.2) + [[-3, -3], [3, -3], [-3, 3], [3, 3]].map(([a, c]) => o(a, c, 1.5, 1.5, INK, 0)).join('') + thread + '</g>';
-add('n2button', L('M-9-8Q-34-34-52-20', 1.6, '#8C7358') + `<g transform="rotate(-8 -64 -14)">${b(-88, -28, 48, 30, CREAM, 2, 1.8) + o(-46, -20, 2, 2, INK, 0) + say(-68, -15, 5.2, '青。穴は四つ。') + say(-67, -5, 5.6, '上から二番目')}</g>` + button(0, 0, 1.25, L('M-3-3l6 6M3-3l-6 6M3 3q10 4 8 13', 1.1, '#F4F1EA')), [52, 30]);
+add('n2button', L('M-9-8Q-34-34-52-20', 1.6, '#8C7358') + `<g transform="rotate(-8 -64 -14)">${b(-88, -28, 48, 30, CREAM, 2, 1.8) + o(-46, -20, 2, 2, INK, 0) + say(-67, -15, 4.9, '青。穴は四つ。') + say(-67, -5, 5.6, '上から二番目')}</g>` + button(0, 0, 1.25, L('M-3-3l6 6M3-3l-6 6M3 3q10 4 8 13', 1.1, '#F4F1EA')), [52, 30]);
 const jacket = gap => p('M-15-34l-12 8l-6 44h12l3-24v38h36v-38l3 24h12l-6-44l-12-8l-15 12z', NAVY, 2.4) + p('M-15-34l15 30l15-30l-6-2h-18z', W, 1.8) + p('M-15-34l15 30l-7 1l-12-20zM15-34L0-4l7 1l12-20z', '#42588F', 1.6) + L('M0-4V32', 1.6) + [3, 12, 21].map((y, i) => (i === 1 && gap ? L(`M4 ${y}l3-3M4 ${y - 3}l4 4`, 1.1, '#DCE3F2') : button(5, y, .26))).join('') + L('M-14 16h9M12 24h5', 1.4);
 add('n2jacket', jacket(1), [34, 36], [0, -31, 74, 0]); add('n2jacketok', jacket(0), [34, 36], [0, -31, 74, 0]);
 // A drawer with a small box for each small thing.

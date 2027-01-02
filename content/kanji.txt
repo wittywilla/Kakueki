@@ -63,7 +63,7 @@
 昼|チュウ|ひる|daytime|9
 夜|ヤ|よる,よ|night|8
 行|コウ,ギョウ|い,おこな|go, carry out|6
-来|ライ|く,き|come|7
+来|ライ|く,き,こ|come|7
 食|ショク|た|eat|9
 飲|イン|の|drink|12
 見|ケン|み|see|7
@@ -93,7 +93,7 @@
 山|サン|やま|mountain|3
 川|セン|かわ|river|3
 空|クウ|そら,あ|sky, empty|8
-天|テン||heaven|4
+天|テン||sky, heaven|4
 気|キ,ケ||spirit, air|6
 雨|ウ|あめ|rain|8
 花|カ|はな|flower|7
@@ -106,7 +106,7 @@
 多|タ|おお|many|6
 少|ショウ|すく,すこ|few|4
 # N4
-社|シャ|やしろ|company, shrine|7
+社|シャ||company, shrine|7
 仕|シ|つか|serve, do|5
 事|ジ|こと|matter, thing|8
 員|イン||member|10
@@ -114,10 +114,10 @@
 者|シャ|もの|person (who does something)|8
 病|ビョウ|やまい|illness|10
 院|イン||institution|10
-家|カ,ケ|いえ|house, family|10
+家|カ,ケ|いえ,や|house, family|10
 族|ゾク||family, tribe|11
 兄|ケイ,キョウ|あに|older brother|5
-弟|テイ,ダイ|おとうと|younger brother|7
+弟|ダイ,テイ|おとうと|younger brother|7
 姉|シ|あね|older sister|8
 妹|マイ|いもうと|younger sister|8
 英|エイ||English, excellent|8
@@ -184,9 +184,9 @@
 信|シン||trust|9
 頼|ライ|たの,たよ|rely, request|16
 助|ジョ|たす|help|7
-認|ニン|みと|recognise|14
+認|ニン|みと|recognize|14
 感|カン||feeling|13
-謝|シャ|あやま|apologise, thank|17
+謝|シャ|あやま|apologize, thank|17
 職|ショク||employment|18
 残|ザン|のこ|remain|10
 面|メン|おも|face, surface|9

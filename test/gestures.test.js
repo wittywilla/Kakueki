@@ -6,8 +6,8 @@ import { GESTURES, LEVELS } from '../client/gestures-list.js';
 import { FACTS, GROUPS, SIGNING, LOOKS, MARK_WORDS, THING_WORDS, CARE_WORDS, MAP_WORDS } from '../client/gestures-facts.js';
 import { SIGN_LESSONS } from '../client/gestures-signs.js';
 import { HAND_LESSONS } from '../client/gestures-hands.js';
-import { OK, FORMS, PEOPLE } from '../client/gestures-ok.js';
-import { TELL, COUNT, ANSWER } from '../client/gestures-talk.js';
+import { OK, FORMS, PEOPLE, rightFor, spoken } from '../client/gestures-ok.js';
+import { TELL, COUNT, ANSWER, fingers } from '../client/gestures-talk.js';
 import { gestureHelp } from '../client/gestures-words.js';
 import { MARK_NAMES, mark, POSES, person, bow, nod, CARE, care, MAPS, mapMark, THINGS, thing } from '../client/gestures-art.js';
 import { SHAPES } from '../client/hand-shapes.js';
@@ -35,7 +35,7 @@ test('every picture exists, is drawn whole and has words for anyone who can\'t s
   walk(ALL, '', (o, at) => {
     if (o.m) { n++; assert.ok(MARK_NAMES.includes(o.m), `${at}: ${o.m}`); } if (o.mark && !o.ja) { assert.ok(MARK_NAMES.includes(o.mark), at); }
     if (typeof o.hand === 'string') { n++; assert.ok(SHAPES[o.hand], `${at}: ${o.hand}`); } if (Array.isArray(o.person)) { n++; whole(person(...o.person), at); assert.ok(poses.has(o.person[1]) && LOOKS[o.person[1]], at); }
-    if (typeof o.bow === 'number') { whole(bow(o.bow), at); assert.ok(LOOKS['bow' + o.bow], at); } if (o.nod && typeof o.nod !== 'object') whole(nod(o.nod === true ? 'shiba' : o.nod), at); if (typeof o.care === 'string') assert.ok(CARE_WORDS[o.care], at); if (typeof o.map === 'string') assert.ok(MAP_WORDS[o.map], at); if (typeof o.thing === 'string') assert.ok(THING_WORDS[o.thing], at);
+    if (typeof o.bow === 'number') { whole(bow(o.bow, { kind: o.kind }), at); assert.ok(LOOKS['bow' + o.bow], at); } if (o.nod && typeof o.nod !== 'object') whole(nod(o.nod === true ? 'shiba' : o.nod), at); if (typeof o.care === 'string') assert.ok(CARE_WORDS[o.care], at); if (typeof o.map === 'string') assert.ok(MAP_WORDS[o.map], at); if (typeof o.thing === 'string') assert.ok(THING_WORDS[o.thing], at);
   });
   assert.ok(n > 150, String(n));
 });
@@ -47,14 +47,27 @@ test('lessons: five cards at every level, one right answer each, and something t
   const met = new Set([...Object.values(SIGN_LESSONS), ...Object.values(HAND_LESSONS)].flat().map(c => c.fact)); assert.deepEqual(Object.keys(FACTS).filter(f => !met.has(f)), []);
 });
 test('OK or not: five rounds at every level, and every answer on offer is explained', () => {
-  for (const lv of LEVELS) { const l = OK.filter(x => x.level === lv), three = l.some(x => x.answer === 'some'); assert.equal(l.length, 5, lv); for (const x of l) for (const a of ['fine', 'not', ...(three ? ['some'] : [])]) assert.ok(x.why[a]?.en && x.why[a]?.ja, `${x.id}: ${a}`); assert.ok(new Set(l.map(x => x.answer)).size > 1, `${lv}: not always the same answer`); }
+  for (const lv of LEVELS) { const l = OK.filter(x => x.level === lv), three = l.some(x => x.answer === 'some'); assert.equal(l.length, 5, lv); for (const x of l) for (const a of ['fine', 'not', ...(three ? ['some'] : [])]) if (a !== x.also) assert.ok(x.why[a]?.en && x.why[a]?.ja, `${x.id}: ${a}`); assert.ok(new Set(l.map(x => x.answer)).size > 1, `${lv}: not always the same answer`); }
   assert.equal(new Set(OK.map(x => x.id)).size, OK.length);
 });
 test('a circle is never taught as "safe to eat": on an allergy table it can mean "contains it"', () => {
   for (const x of OK) { const s = JSON.stringify(x.pic); if (/アレルギー/.test(s) && /"m":"maru"/.test(s)) { assert.notEqual(x.answer, 'fine', x.id); assert.ok(x.pic.board?.note || x.answer === 'some', `${x.id}: with no key, nobody can be sure`); } }
 });
 test('What are they telling you: matches and clashes at every level', () => {
-  for (const lv of LEVELS) { const l = TELL.filter(x => x.level === lv); assert.ok(l.length >= 4, lv); assert.ok(l.some(x => x.match) && l.some(x => !x.match), lv); for (const x of l) { assert.ok(x.who && x.line.length === 2 && x.hint && x.why, x.id); assert.equal(!!x.mean, !x.match, x.id); if (x.mean) answers(x.mean, x.id); } }
+  for (const lv of LEVELS) { const l = TELL.filter(x => x.level === lv); assert.ok(l.length >= 4, lv); assert.ok(l.some(x => x.match) && l.some(x => !x.match), lv); for (const x of l) { assert.ok(x.who && x.line.length === 2 && x.hint && x.why, x.id); assert.ok(x.mean, `${x.id}: two buttons alone can be guessed`); answers(x.mean, x.id); } }
+});
+test('with an allergy and nothing certain, the careful answer is never wrong', () => {
+  const on = OK.filter(x => /アレル/.test(JSON.stringify([x.pic, x.scene]))); assert.ok(on.length >= 4); for (const x of on) { assert.ok(rightFor(x).includes('not'), x.id); assert.ok(!rightFor(x).includes('fine'), x.id); }
+});
+test('whoever speaks is the one in the picture, and whoever is on the phone has one', () => {
+  for (const x of [...TELL, ...ANSWER]) { const p = x.pic; if (x.who && (p.person || p.bow || typeof p.nod === 'string')) assert.equal(p.person?.[0] || p.kind || p.nod, x.who.kind, x.id); if (/on the phone|into the phone|Haru calls/.test(x.scene.en)) assert.match(p.person[1], /^phone/, x.id); }
+  for (const f of Object.values(FORMS)) if (/phone/.test(f.scene.en)) assert.match(f.pose, /^phone/); for (const f of Object.values(FORMS)) if (f.pose) assert.ok(POSES.includes(f.pose) && LOOKS[f.pose], f.pose);
+  assert.deepEqual(spoken([{ bow: 15 }, { person: ['bear', 'pray'] }], PEOPLE.clerk), [{ bow: 15, kind: 'redpanda' }, { person: ['redpanda', 'pray'] }]);
+  for (const x of ANSWER) for (const o of x.options) { const who = o.pic.person?.[0] || o.pic.kind || o.pic.nod; if (who) assert.equal(who, 'penguin', `${x.id}: the answer is the learner's own`); }
+});
+test('counting shows the palm all the way, and the fingers that are folded', () => {
+  assert.deepEqual(Array.from({ length: 11 }, (_, n) => fingers(n)), ['spread front', 'in1 own', 'in2 own', 'in3 own', 'in4 own', 'in5 own', 'in4 own', 'in3 own', 'in2 own', 'in1 own', 'spread front']);
+  walk({ COUNT }, '', (o, at) => { if (typeof o.hand === 'string') assert.doesNotMatch(o.hand, /^in\d front/, at); });
 });
 test('Count with me: ten steps, and four questions at every level', () => {
   for (const lv of LEVELS) { const c = COUNT[lv]; assert.equal(c.words.length, 10, lv); assert.equal(c.ask.length, 4, lv); assert.ok(c.aloud.length === 2, lv); c.ask.forEach((x, i) => answers(x.options, `${lv} ${i}`)); }

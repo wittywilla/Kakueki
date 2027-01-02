@@ -44,7 +44,9 @@ const THREE_OPTIONS = ['utterance', 'quick-response'];
 const SPOKEN = ['utterance', 'quick-response', 'gist'];
 const ALLOWED_KEYS = ['id', 'section', 'type', 'stem', 'passage', 'script', 'spokenOptions', 'options', 'answer', 'explain'];
 const BLANK = '（　）';
-const SLOTS = '＿＿ ＿＿ ★ ＿＿';
+// Four slots, one of them the star. The real test puts the star in different places, so it can be any of the four.
+const SLOTS = /[＿★]+(?: [＿★]+){3}/;
+const STARS = ['★ ＿＿ ＿＿ ＿＿', '＿＿ ★ ＿＿ ＿＿', '＿＿ ＿＿ ★ ＿＿', '＿＿ ＿＿ ＿＿ ★'];
 
 const load = (file) =>
   JSON.parse(readFileSync(new URL(`../content/exams/${file}`, import.meta.url), 'utf8'));
@@ -112,12 +114,14 @@ for (const { level, name, file, prefix, full } of PAPERS) {
       if (q.type === 'composition') {
         const parts = q.stem.split(SLOTS);
         assert.equal(parts.length, 2, `${at}: needs the four slots`);
+        const star = STARS.indexOf(q.stem.match(SLOTS)[0]);
+        assert.ok(star >= 0, `${at}: needs four slots with one star`);
         // Exactly one arrangement must appear in the explanation, with the key on the star.
         const explain = squash(q.explain);
         const orders = permutations([0, 1, 2, 3]).filter((order) =>
           explain.includes(squash(parts[0] + order.map((i) => q.options[i]).join('') + parts[1])));
         assert.equal(orders.length, 1, `${at}: explain must hold the full sentence built from the options`);
-        assert.equal(orders[0][2], q.answer, `${at}: key is not the piece on the star`);
+        assert.equal(orders[0][star], q.answer, `${at}: key is not the piece on the star`);
       }
       if (q.section === 'reading') assert.ok(isText(q.passage), `${at}: passage`);
 

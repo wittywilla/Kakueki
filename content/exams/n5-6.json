@@ -229,29 +229,29 @@
       "id": "n5f-l-17",
       "section": "language",
       "type": "context",
-      "stem": "せんたくを して、シャツを まどの そとに（　）。",
+      "stem": "せんたくきで シャツを（　）。",
       "options": [
-        "ほしました",
-        "すいました",
-        "ぬぎました",
-        "よびました"
+        "あらいました",
+        "そうじしました",
+        "みがきました",
+        "あびました"
       ],
       "answer": 0,
-      "explain": "After washing, you hang clothes out to dry: ほします. ぬぎます is to take clothes off."
+      "explain": "You wash clothes with あらいます, and a せんたくき is a washing machine. そうじします is for cleaning a room, みがきます is for teeth or shoes, and あびます is for a shower."
     },
     {
       "id": "n5f-l-18",
       "section": "language",
       "type": "context",
-      "stem": "この みちは（　）から、気を つけて わたって ください。",
+      "stem": "この みちは 車が おおくて、（　）から、気を つけて わたって ください。",
       "options": [
-        "わかいです",
+        "しずかです",
         "あぶないです",
-        "かわいいです",
-        "おいしいです"
+        "べんりです",
+        "つまらないです"
       ],
       "answer": 1,
-      "explain": "気を つけて is \"be careful\", so the road must be dangerous: あぶない. The others describe food, cute things and young people."
+      "explain": "There are lots of cars and you need to be careful (気を つけて), so the road is dangerous: あぶない. With that many cars, it can't be しずか, quiet."
     },
     {
       "id": "n5f-l-19",
@@ -321,7 +321,7 @@
         "まで"
       ],
       "answer": 2,
-      "explain": "だけ means \"only\" with a positive verb. しか means \"only\" too, but the verb has to be negative: 五人しか 来ませんでした."
+      "explain": "だけ means \"only\": just five people came. しか means \"only\" too, but it must have a negative verb: 五人しか 来ませんでした. だけ doesn't need one."
     },
     {
       "id": "n5f-l-24",
@@ -383,15 +383,15 @@
       "id": "n5f-l-28",
       "section": "language",
       "type": "grammar",
-      "stem": "あたまが いたいですか。きょうは はやく（　）ほうが いいですよ。",
+      "stem": "きのうは くすりを（　）、はやく ねました。",
       "options": [
-        "ねたい",
-        "ねます",
-        "ねた",
-        "ねて"
+        "のむ",
+        "のみて",
+        "のんで",
+        "のんだ"
       ],
       "answer": 2,
-      "explain": "To give advice, use the た-form with ほうが いい: ねた ほうが いい. It isn't about the past, even though it looks like it."
+      "explain": "Use the て-form to say one thing and then the next: のんで, ねました. のみます changes to のんで, not のみて."
     },
     {
       "id": "n5f-l-29",
@@ -542,7 +542,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "マリさんは どう しますか。",
-      "passage": "マリさん、おはようございます。\nきょうは 五時に えきで 会う やくそくでしたが、しごとが おそく なります。えきに つくのは 六時ごろです。すみません。\nさむいですから、えきの そとじゃなくて、えきの 中の きっさてんに いて ください。つく まえに、電話を かけます。\n\nダン",
+      "passage": "マリさん、おはようございます。\nきょうは 五時に えきで 会う やくそくでしたが、しごとで おそく なります。えきに つくのは 六時ごろです。すみません。\nさむいですから、えきの そとじゃなくて、えきの 中の きっさてんに いて ください。つく まえに、電話を かけます。\n\nダン",
       "options": [
         "五時に ダンさんに 電話を かけます。",
         "きっさてんで ダンさんを まちます。",
@@ -550,7 +550,7 @@
         "えきの そとで ダンさんを まちます。"
       ],
       "answer": 1,
-      "explain": "ダンさん is going to be late and asks マリさん to wait in the café, because it's cold outside. ダンさん is the one who'll phone."
+      "explain": "ダンさん is going to be late and asks マリさん to wait in the café, because it's cold outside. ダンさん is the one who'll call."
     },
     {
       "id": "n5f-r-02",
@@ -580,7 +580,7 @@
         "きょうかしょを もって、この きょうしつへ いきます。"
       ],
       "answer": 1,
-      "explain": "The class is in the big room on the third floor, and you need a pencil for the essay. They watch the film at school, so nobody goes to the cinema."
+      "explain": "The class is in the big room on the third floor, and you need a pencil for the essay. They watch the movie at school, so nobody goes to the movie theater."
     },
     {
       "id": "n5f-r-04",
@@ -625,7 +625,7 @@
         "４ばんバス"
       ],
       "answer": 0,
-      "explain": "Buses 2 and 4 don't stop at the city hall (しやくしょ). Bus 3 does, but it only runs at the weekend, and today's Monday."
+      "explain": "Buses 2 and 4 don't stop at the city hall (しやくしょ). Bus 3 does, but it only runs on the weekend, and today's Monday."
     },
     {
       "id": "n5f-h-01",
@@ -1033,7 +1033,7 @@
         "ふゆに うまれましたから"
       ],
       "answer": 1,
-      "explain": "It was snowing on the day the dog came home. It is white, but they say いいえ to that. It was born in the autumn, and it doesn't even like snow."
+      "explain": "It was snowing on the day the dog came home. It is white, but they say いいえ to that. It was born in the fall, and it doesn't even like snow."
     },
     {
       "id": "n5f-h-10",
@@ -1125,7 +1125,7 @@
         "れいぞうこ"
       ],
       "answer": 0,
-      "explain": "They haven't got curtains yet, so the room gets bright early. The bed came yesterday, a friend gave them the desk and the fridge was there from the start."
+      "explain": "They don't have curtains yet, so the room gets bright early. The bed came yesterday, a friend gave them the desk and the fridge was there from the start."
     },
     {
       "id": "n5f-h-12",
