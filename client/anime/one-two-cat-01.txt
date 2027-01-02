@@ -28,7 +28,7 @@
 + x0fishplate 160 155 90
 mike 232 love
 gran 306 happy feet=slippers
-おばあさん> さかな です 。 | {です It's} {さかな fish}.
+おばあさん> さかな です 。 | (It) {です is} {さかな fish}.
 mike happy
 ミケ> さかな ！ | {さかな Fish}!
 おばあさん> いくつ ？ | {いくつ How many}?
@@ -81,7 +81,7 @@ gran 304 puzzled feet=slippers
 gran plain chin,down
 おばあさん> ミケ さん … | {ミケ Mike}...
 mike shock
-ミケ> ちがう ！ ちがう ！ | {ちがう It wasn't me}! {ちがう#2 It wasn't me}!
+ミケ> ちがう ！ ちがう ！ | {ちがう Not} (me)! {ちがう#2 Not} (me)!
 * wait .6
 % いち 、 に … | One, Two...
 [kitchen wide cut=wipe] Mike is alone, and counts once more with both eyes half shut. Somebody small and gray is sitting on the first plate.
@@ -113,11 +113,11 @@ mike shock
 + x0fishplate 160 155 90
 mike 224 shock
 gran 292 puzzled down,hold hold=chopsticks,r feet=slippers
-?> おばあさん | ミケ さん 、 これ 、 なに ？ | {ミケ Mike}, {なに what's} {これ this}? | ミケ
-- right | ねこ です ！ | {です It's} {ねこ a cat}!
-- near | いち 、 に 、 さん ！ | {いち One}, {に two}, {さん three}! | さん ？ … これ 、 なに ？ | {さん Three}? ...{なに What's} {これ this}?
-- wrong | さかな です ！ | {です It's} {さかな fish}! | さかな ？ | {さかな Fish}?
-&= good | ねこ です ！ | It's a Cat! | You can count to three now: いち, に, さん. And いくつ？ asks "how many?" The third one was a ねこ, a cat.
+?> おばあさん | ミケ さん 、 これ 、 なに ？ | {ミケ Mike}, {なに what} (is) {これ this}? | ミケ
+- right | ねこ です ！ | (It) {です is} {ねこ a cat}!
+- near | いち 、 に 、 さん ！ | {いち One}, {に two}, {さん three}! | さん ？ … これ 、 なに ？ | {さん Three}? ...{なに What} (is) {これ this}?
+- wrong | さかな です ！ | (It) {です is} {さかな fish}! | さかな ？ | {さかな Fish}?
+&= good | ねこ です ！ | (It) Is a Cat! | You can count to three now: いち, に, さん. And いくつ？ asks "how many?" The third one was a ねこ, a cat.
 ^ いち 、 に … ねこ ！
 [kitchen wide] Grandma laughs. The kitten is eating a fish, and looks delighted.
 + lowtable 104 190 150
@@ -126,11 +126,11 @@ gran 292 puzzled down,hold hold=chopsticks,r feet=slippers
 + x0plate 160 155 90
 mike 224 happy
 gran 304 laugh feet=slippers
-おばあさん> ねこ ！ はい 、 どうぞ ！ | {ねこ A cat}! {どうぞ Here you are}!
+おばあさん> ねこ ！ はい 、 どうぞ ！ | {ねこ A cat}! {はい Yes}, {どうぞ here you are}!
 * sound munch
 * wait .7
 mike love
-&= oops | さかな です … ？ | It's... Fish? | さかな is "fish", and ねこ is "cat". On a plate, it matters.
+&= oops | さかな です … ？ | (It) Is... Fish? | さかな is "fish", and ねこ is "cat". On a plate, it matters.
 ^ さかな … ？ いいえ 、 ねこ です ！
 [kitchen wide] Grandma is standing at the table with her chopsticks. The kitten looks up at her.
 + lowtable 104 190 150

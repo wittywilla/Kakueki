@@ -8,6 +8,7 @@
 @ cast おばあさん gran G Grandma
 @ cast ハル haru B Haru
 @ cast ニニ - P Nini
+@ word 六匹[ろっぴき] | six small animals
 @ word ごはん | a meal, rice
 @ word つぎ | next
 @ word じゅう | ten
@@ -62,7 +63,7 @@ mike 220 shock hold=lantern,r,60
 * mark ears
 * wait .8
 ?> ニニ | … もう いい よ … | ...{もう+いい+よ Ready}... | ミケ
-- right | みつけた ！ | {みつけた Found you}!
+- right | みつけた ！ | {みつけた Found} (you)!
 - near | まあだ だ よ 。 | {まあだ+だ+よ Not yet}. | … もう いい よ … | ...{もう+いい+よ Ready}...
 - near | こんばんは 。 | {こんばんは Good evening}. | … もう いい よ … | ...{もう+いい+よ Ready}...
 mike cry
@@ -85,7 +86,7 @@ mike 238 sweat
 gran 92 shock down,hold hold=bowl,r feet=slippers
 おばあさん> ミケ さん ！ | {ミケ Mike}!
 gran happy
-?> おばあさん | ごはん です よ 。 いくつ ？ | {ごはん Dinner's} ready. {いくつ How many} bowls? | ミケ
+?> おばあさん | ごはん です よ 。 いくつ ？ | (It) {です is} {ごはん dinner}, {よ you know}. {いくつ How many}? | ミケ
 - right | いち 、 に ！ | {いち One}, {に two}!
 - near | ご ！ | {ご Five}! | ご ！ ？ … いくつ ？ | {ご FIVE}?! ...{いくつ How many}?
 - wrong | いち 。 | {いち One}. | いち ？ … はい 。 | {いち One}? ...{はい All right}.
@@ -103,7 +104,7 @@ mike 170 love under=1 g=166
 + lowtable 126 194 130
 + x0twobowls 124 166 110
 gran 290 laugh feet=slippers
-おばあさん> いち 、 に ！ はい 、 どうぞ ！ | {いち One}, {に two}! {どうぞ Here you are}!
+おばあさん> いち 、 に ！ はい 、 どうぞ ！ | {いち One}, {に two}! {はい Yes}, {どうぞ here you are}!
 * sound munch
 * wait .8
 &= oops | いち … ？ | One...? | いち is one. に is two. There was one bowl, and two hungry cats. They managed.
@@ -121,13 +122,13 @@ gran shock
 おばあさん> に ！ ？ | {に TWO}?!
 gran laugh
 &= always
-% なまえ 、 なに ？ | What's Your Name?
+% なまえ 、 なに ？ | What (Is Your) Name?
 [kitchen wide] Grandma looks down at the kitten. Mike counts on one paw, to show how it's done.
 * noise rain
 + x0kitten 176 192 92 id=cat
 mike 240 happy
 gran 92 happy feet=slippers
-おばあさん> なまえ 、 なに ？ | {なに What's} {なまえ your name}?
+おばあさん> なまえ 、 なに ？ | {なに What} (is your) {なまえ name}?
 * wait .7
 ミケ> いち … | {いち One}...
 * wait .8
@@ -139,7 +140,7 @@ gran 92 happy feet=slippers
 mike shock
 * wait .6
 gran laugh
-おばあさん> ニニ ！ いい なまえ ！ | {ニニ Nini}! What a {いい good} {なまえ name}!
+おばあさん> ニニ ！ いい なまえ ！ | {ニニ Nini}! A {いい good} {なまえ name}!
 [platform wide time=dawn cut=iris] Early morning at the station. Mike and Nini sit side by side on the platform. They're both wearing station caps.
 * noise platform
 mike 130 proud

@@ -93,13 +93,13 @@ mike tired
 + x0lampshy 240 192 120
 + x0kittencapup 196 192 92
 mike 80 tired
-でんき> … こわい … | ...{こわい I'm scared}... | off
+でんき> … こわい … | ...(I'm) {こわい scared}... | off
 * mark still
 * wait .4
 mike puzzled
-?> ミケ | でんき … まだ あかるい 。 だいじょうぶ ？ | {でんき Lamp}... you're {まだ still} {あかるい bright}. {だいじょうぶ Are you all right}? | でんき | off
-- right | … くらい … こわい 。 | ...{くらい The dark}... {こわい is scary}.
-- near | … まだ … | ...{まだ Not yet}... | まだ ？ … だいじょうぶ ？ | {まだ Not yet}? ...{だいじょうぶ Are you all right}?
+?> ミケ | でんき … まだ あかるい 。 だいじょうぶ ？ | {でんき Lamp}... {まだ still} {あかるい bright}. (Are you) {だいじょうぶ all right}? | でんき | off
+- right | … くらい … こわい 。 | ...{くらい Dark}... {こわい scary}.
+- near | … まだ … | ...{まだ Not yet}... | まだ ？ … だいじょうぶ ？ | {まだ Not yet}? ...(Are you) {だいじょうぶ all right}?
 - wrong | … おはよう ！ | ...{おはよう Good morning}! | おはよう ！ ？ … まだ ！ | {おはよう Good MORNING}?! ...{まだ Not yet}!
 * wait .4
 [platform wide time=night] Nobody says anything for a while. Mike knows how that feels. Mike sits down next to Nini.
@@ -109,7 +109,7 @@ mike puzzled
 + x0kittencap 200 192 92
 mike 130 happy
 * wait .6
-ミケ> … だいじょうぶ 。 いっしょ 。 | ...{だいじょうぶ It's all right}. We're {いっしょ together}.
+ミケ> … だいじょうぶ 。 いっしょ 。 | ...(It's) {だいじょうぶ all right}. (We're) {いっしょ together}.
 でんき> … いっしょ … | ...{いっしょ Together}... | off
 * sound purr
 * mark here
@@ -126,7 +126,7 @@ mike 80 sad
 ?> ニニ | でんき … もう いい かい ？ | {でんき Lamp}... {もう+いい+かい ready}? | でんき | off
 - right | … もう いい よ 。 | ...{もう+いい+よ Ready}.
 - near | … まあだ だ よ 。 | ...{まあだ+だ+よ Not yet}. | … いち 、 に 、 さん … もう いい かい ？ | ...{いち One}, {に two}, {さん three}... {もう+いい+かい Ready}?
-- near | … こわい … | ...{こわい I'm scared}... | だいじょうぶ 。 … もう いい かい ？ | {だいじょうぶ It's all right}. ...{もう+いい+かい Ready}?
+- near | … こわい … | ...(I'm) {こわい scared}... | だいじょうぶ 。 … もう いい かい ？ | (It's) {だいじょうぶ all right}. ...{もう+いい+かい Ready}?
 * wait .3
 &= before
 [platform wide time=night] A few minutes ago. The station was asleep. One light wasn't.
@@ -166,7 +166,7 @@ mike 80 happy
 + x0lampshy 250 192 120 id=l
 mike 190 happy
 + x0kittencapsleep 110 192 92
-でんき> … こわい … | ...{こわい I'm scared}... | off
+でんき> … こわい … | ...(I'm) {こわい scared}... | off
 ミケ> … いっしょ 。 | ...{いっしょ Together}.
 * sound purr
 * wait .5
@@ -197,7 +197,7 @@ mike 120 shock
 + x0kittencapup 200 192 92
 ! グー
 * wait .6
-ニニ> … だれ ？ | ...{だれ Who's that}? | off
+ニニ> … だれ ？ | ...{だれ Who} (is that)? | off
 * mark snore
 * wait .6
 &= next | おつかれさま | Good Work Today

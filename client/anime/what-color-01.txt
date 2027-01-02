@@ -1,4 +1,4 @@
-# a-what-color-1 | NEW | なにいろ ？ | What Color Is It?
+# a-what-color-1 | NEW | なにいろ ？ | What Color?
 @ kind anime
 @ series what-color 1
 @ subtitles on
@@ -6,6 +6,7 @@
 @ stamp round double #B3352B #0B6291 | なにいろ ？ | あか あお きいろ | x0chamred 50 74 72
 @ cast サカイ clerk C Sakai
 @ cast イロ - G The chameleon
+@ word こ | the start of こんばんは
 @ word まえ | the front
 @ word カメレオン | a chameleon
 @ word ねこ | a cat
@@ -60,10 +61,10 @@ clerk 60 sweat cheek,cheek face=-1
 + x0chamblue 216 140 90
 * wait .4
 clerk 60 puzzled down,down face=1
-?> サカイ | … なにいろ ？ | ...{なにいろ What color is it}? | イロ | off
+?> サカイ | … なにいろ ？ | ...{なにいろ What color} (is it)? | イロ | off
 - right | あお 。 | {あお Blue}.
-- near | あか 。 | {あか Red}. | あか ！ ？ … なにいろ ？ | {あか RED}?! ...{なにいろ What color is it}?
-- wrong | こんばんは 。 | {こんばんは Good evening}. | こんばんは … え ！ ？ | {こんばんは Good evening}... wait, {え what}?!
+- near | あか 。 | {あか Red}. | あか ！ ？ … なにいろ ？ | {あか RED}?! ...{なにいろ What color} (is it)?
+- wrong | こんばんは 。 | {こんばんは Good evening}. | こんばんは … え ！ ？ | {こんばんは Good evening}... {え what}?!
 clerk sweat
 サカイ> … はい 。 あお 。 | ...{はい Yes}. {あお Blue}.
 clerk offL by=walk in=1.4
@@ -102,12 +103,12 @@ clerk plain
 イロ> はくしょん ！ ！ | {はくしょん ACHOO}!! | off
 clerk shock
 * mark sneeze
-サカイ> だれ ！ ？ | {だれ Who's there}?!
+サカイ> だれ ！ ？ | {だれ Who} (is it)?!
 * wait .4
 clerk sweat
 ?> サカイ | … こ 、 こんばんは ？ | ...{こんばんは G-good evening}? | イロ | off
 - right | こんばんは 。 | {こんばんは Good evening}.
-- near | きいろ ！ | {きいろ Yellow}! | きいろ ？ … だれ ！ ？ | {きいろ Yellow}? ...{だれ Who's there}?!
+- near | きいろ ！ | {きいろ Yellow}! | きいろ ？ … だれ ！ ？ | {きいろ Yellow}? ...{だれ Who} (is it)?!
 - wrong | いない よ 。 | {いない Not here}. | いない ？ … だれ ！ ？ | {いない Not here}? ...{だれ WHO}?!
 &= good | こんばんは ！ | Good Evening! | あか is red, あお is blue and きいろ is yellow. And こんばんは is always polite, even from a picture.
 ^ あか 、 あお 、 きいろ 。 つぎ は なにいろ です か 。

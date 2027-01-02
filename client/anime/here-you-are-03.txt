@@ -58,7 +58,7 @@ haru 262 plain
 * sound munch
 mimi eat hold=none down,down
 haru shock
-ハル> プリン ！ ！ | {プリン MY PUDDING}!! | shout
+ハル> プリン ！ ！ | {プリン THE PUDDING}!! | shout
 mimi angry cross,cross
 ミミ> ふん ！ | {ふん Hmph}!
 haru angry cross,cross
@@ -77,10 +77,10 @@ haru dizzy down,down
 penda 306 sweat hold=none down,down by=walk in=.4
 penda sweat pose=bow
 * wait .5
-?> ペン田 | ごめんなさい ！ だいじょうぶ ？ | {ごめんなさい I'm sorry}! {だいじょうぶ Are you all right}? | ハル
-- right | はい 、 だいじょうぶ 。 | {はい Yes}, {だいじょうぶ I'm all right}.
-- near | ありがとう 。 | {ありがとう Thank you}. | ありがとう ？ … だいじょうぶ ？ | {ありがとう Thank you}? ...{だいじょうぶ Are you all right}?
-- near | ふん ！ | {ふん Hmph}! | えっ … だいじょうぶ ？ | {えっ Huh}... {だいじょうぶ Are you all right}?
+?> ペン田 | ごめんなさい ！ だいじょうぶ ？ | {ごめんなさい I'm sorry}! (Are you) {だいじょうぶ all right}? | ハル
+- right | はい 、 だいじょうぶ 。 | {はい Yes}, (I'm) {だいじょうぶ all right}.
+- near | ありがとう 。 | {ありがとう Thank you}. | ありがとう ？ … だいじょうぶ ？ | {ありがとう Thank you}? ...(Are you) {だいじょうぶ all right}?
+- near | ふん ！ | {ふん Hmph}! | えっ … だいじょうぶ ？ | {えっ Huh}... (Are you) {だいじょうぶ all right}?
 penda happy pose=none
 haru plain
 ペン田> … ごめんなさい 。 | ...{ごめんなさい I'm sorry}.
@@ -106,7 +106,7 @@ haru 190 sweat
 mimi 110 plain face=1
 haru 210 plain face=-1
 ?> ハル | … ごめんなさい 。 | ...{ごめんなさい I'm sorry}. | ミミ
-- right | ごめんなさい ！ | {ごめんなさい I'm sorry}, too!
+- right | ごめんなさい ！ | {ごめんなさい I'm sorry}!
 - near | ありがとう … | {ありがとう Thank you}... | … ごめんなさい 。 | ...{ごめんなさい I'm sorry}.
 - wrong | ふん ！ | {ふん Hmph}! | … ごめんなさい … | ...{ごめんなさい I'm sorry}...
 &= before

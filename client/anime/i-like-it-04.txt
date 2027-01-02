@@ -40,7 +40,7 @@
 + x0wire 170 110 100
 + x0birdaround 124 108 120
 + x0feather 226 110 110
-チュン> … さむい … | ...{さむい I'm cold}... | off
+チュン> … さむい … | ...(I'm) {さむい cold}... | off
 * wait .8
 チュン> … す … | ...I... | off
 * mark alone
@@ -51,11 +51,11 @@
 + x0birdaup 140 108 140
 + x0feather 226 110 110
 * noise wind
-チュン> … すき 。 | ...{すき I like you}. | off
+チュン> … すき 。 | ...(I) {すき like} (you). | off
 * wait .5
-チュン> … すき ！ | ...{すき I like you}! | off
+チュン> … すき ！ | ...(I) {すき like} (you)! | off
 * wait .5
-チュン> すき ！ ！ ！ | {すき I LIKE YOU}!!! | off
+チュン> すき ！ ！ ！ | (I) {すき LIKE} (YOU)!!! | off
 * mark practice
 * wait .7
 % ただいま | I'm Home
@@ -70,7 +70,7 @@
 * wait .4
 ?> ピコ | … ただいま 。 | ...{ただいま I'm home}. | チュン | off
 - right | お … おかえり ！ | W... {おかえり welcome home}!
-- near | … さむい ！ | ...{さむい It's cold}! | さむい 、 ね 。 … ただいま 。 | {さむい It's cold}, yes. ...{ただいま I'm home}.
+- near | … さむい ！ | ...(It's) {さむい cold}! | さむい 、 ね 。 … ただいま 。 | (It's) {さむい cold}, {ね right}. ...{ただいま I'm home}.
 - near | … こんにちは ？ | ...{こんにちは Hello}? | こんにちは 。 … ただいま 。 | {こんにちは Hello}. ...{ただいま I'm home}.
 ピコ> ただいま ！ | {ただいま I'm home}! | off
 チュン> おかえり ！ おかえり ！ | {おかえり Welcome home}! {おかえり#2 Welcome home}! | off
@@ -83,8 +83,8 @@
 ピコ> … どうぞ 。 | ...{どうぞ Here you are}. | off
 * sound cloth
 * wait .6
-チュン> … あたたかい … | ...{あたたかい It's warm}... | off
-ピコ> … あたたかい 、 ね 。 | ...{あたたかい It's warm}, {ね isn't it}? | off
+チュン> … あたたかい … | ...(It's) {あたたかい warm}... | off
+ピコ> … あたたかい 、 ね 。 | ...(It's) {あたたかい warm}, {ね isn't it}? | off
 * mark scarf
 * wait .7
 % す … | I...
@@ -100,8 +100,8 @@
 チュン> … す … | ...I... | off
 * wait .6
 ?> ピコ | す … すごい ？ すいか ？ | I... {すごい incredible}? I... {すいか watermelon}? | チュン | off
-- right | … すき 。 | ...{すき I like you}.
-- near | … すずしい ！ | ...{すずしい It's cool}! | さむい よ ！ … す … ？ | {さむい It's FREEZING}! ...I...?
+- right | … すき 。 | ...(I) {すき like} (you).
+- near | … すずしい ！ | ...(It's) {すずしい cool}! | さむい よ ！ … す … ？ | (It's) {さむい COLD}! ...I...?
 - wrong | … すいか 。 | ...{すいか Watermelon}. | … すいか ！ ？ | ...{すいか WATERMELON}?!
 * wait .3
 &= before
@@ -113,7 +113,7 @@
 * noise wind
 チュン> … ピコ ？ | ...{ピコ Piko}? | off
 * wait .5
-&= good | … すき 。 | ...I Like You. | すき. Two sounds, four seasons. わたし も means "me, too", and it's the best answer there is.
+&= good | … すき 。 | ...(I) Like (You). | すき. Two sounds, four seasons. わたし も means "me, too", and it's the best answer there is.
 ^ 「 すき 。 」 「 … わたし も 。 」
 [park wide weather=snow] Piko doesn't move. Then it leans its head against Chun's.
 * noise none
@@ -133,21 +133,21 @@
 + x0wire 170 110 100
 + x0scarfbirds 170 108 180
 * wait .6
-ピコ> … わたし も 、 すいか 。 | ...{わたし I} {すいか watermelon} you, {も too}. | off
+ピコ> … わたし も 、 すいか 。 | ...{わたし Me}, {も too}, {すいか watermelon}. | off
 * wait .5
 チュン> … ！ ！ | ...!! | off
 * sound sparkle
 + x0heart 170 32 110
 &= always
-% すき ！ すき ！ | I Like You! I Like You!
+% すき ！ すき ！ | (I) Like (You)! (I) Like (You)!
 [park wide weather=petals cut=iris] Spring again. Chun can't stop saying it now. Piko has pulled the scarf over both ears.
 * noise birds
 + x0cherry 170 192 110 back
 + x0wire 170 96 100
 + x0birdaglad 140 94 120
 + x0birdbscarf 206 94 120
-チュン> はる 、 すき ！ はな 、 すき ！ | {すき I like} {はる spring}! {すき#2 I like} {はな flowers}! | off
-チュン> いも 、 すき ！ ピコ 、 すき ！ | {すき I like} {いも sweet potatoes}! {すき#2 I like} {ピコ Piko}! | off
+チュン> はる 、 すき ！ はな 、 すき ！ | (I) {すき like} {はる spring}! (I) {すき#2 like} {はな flowers}! | off
+チュン> いも 、 すき ！ ピコ 、 すき ！ | (I) {すき like} {いも sweet potatoes}! (I) {すき#2 like} {ピコ Piko}! | off
 * mark spring
 * wait .5
 ピコ> … はい 、 はい 。 | ...{はい Yes}, {はい#2 yes}. | off

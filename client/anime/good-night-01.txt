@@ -60,7 +60,7 @@ mike 60 happy
 ?> くまだ | また あした 。 | {また+あした See you tomorrow}. | ミケ
 - right | おやすみ 。 | {おやすみ Good night}.
 - near | こんにちは ！ | {こんにちは Hello}! | しー … ！ … また あした 。 | {しー Shh}...! ...{また+あした See you tomorrow}.
-- near | いただきます 。 | {いただきます Let's eat}. | えっ … なに を ？ … また あした 。 | {えっ Huh}... eat {なに what}? ...{また+あした See you tomorrow}.
+- near | いただきます 。 | {いただきます Let's eat}. | えっ … なに を ？ … また あした 。 | {えっ Huh}... {なに what}? ...{また+あした See you tomorrow}.
 kumada happy
 くまだ> おやすみ 。 | {おやすみ Good night}.
 kumada offL by=walk in=2
@@ -106,14 +106,14 @@ mike 108 happy down,pat
 ニニ> … さん 。 | ...{さん Three}. | off
 * mark bench
 * wait .6
-% … だれ ？ | ...Who's That?
+% … だれ ？ | ...Who (Is That)?
 [platform wide time=night] Nini sits in front of a drinks machine. Its lights are still on, and it seems to smile.
 * noise crickets
 + x0dimb 170 192 100
 + x0vendon 230 192 110
 + x0kittencap 130 192 92
 mike 50 puzzled
-ニニ> … だれ ？ | ...{だれ Who's that}? | off
+ニニ> … だれ ？ | ...{だれ Who} (is that)? | off
 * sound vending
 * wait .5
 ?> ニニ | … おやすみ ？ | ...{おやすみ Good night}? | ミケ | off

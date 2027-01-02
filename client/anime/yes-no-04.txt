@@ -22,7 +22,7 @@
 @ word たかい | high
 @ word あぶない | dangerous, "look out!"
 @ word だいじょうぶ | all right, okay
-% これ 、 なに ？ | What's This?
+% これ 、 なに ？ | What (Is) This?
 [shop wide] Morning. Something large is standing in the shop under a cloth. The old man waits beside it, very stiff. Yu walks in.
 * noise birds
 + x0undercloth 170 192 120
@@ -30,7 +30,7 @@ jii 60 sweat
 kid 284 puzzled k=.85 from=right by=walk in=1.4
 ユウ> おはよう … | {おはよう Good morning}...
 オオキ> … おはよう 。 | ...{おはよう Good morning}.
-ユウ> これ 、 なに ？ | {なに What's} {これ this}?
+ユウ> これ 、 なに ？ | {なに What} (is) {これ this}?
 * wait .5
 * sound clock-tick
 * wait .5
@@ -42,7 +42,7 @@ kid 284 shock k=.85
 * sound sparkle
 * mark steps
 * wait .8
-オオキ> はこ … いす … はい 。 | {はこ The box}... {いす the chair}... {はい here}.
+オオキ> はこ … いす … はい 。 | {はこ The box}... {いす the chair}... {はい yes}.
 * camera in to=kid zoom=1.6 in=.8
 kid love
 * wait .8
@@ -50,7 +50,7 @@ kid love
 ?> オオキ | … どうぞ 。 | ...{どうぞ Here you are}. | ユウ
 - right | ありがとう ！ | {ありがとう Thank you}!
 - near | おはよう ！ | {おはよう Good morning}! | おはよう ？ … どうぞ 。 | {おはよう Good morning}? ...{どうぞ Here you are}.
-- near | みかん です か ？ | {です+か Is it} {みかん an orange}? | いいえ 。 … どうぞ 。 | {いいえ No}. ...{どうぞ Here you are}.
+- near | みかん です か ？ | {です Is} (it) {みかん an orange}? | いいえ 。 … どうぞ 。 | {いいえ No}. ...{どうぞ Here you are}.
 jii happy
 * wait .5
 % だめ 。 | No Good.
@@ -61,7 +61,7 @@ kid 212 angry cross,cross k=.85 g=132 tilt=-7
 * sound squeak
 ユウ> だめ 。 | {だめ No good}.
 jii shock
-ユウ> あぶない 。 | {あぶない It isn't safe}.
+ユウ> あぶない 。 | (It's) {あぶない not safe}.
 * wait .5
 jii sad
 オオキ> … はい … | ...{はい Yes}...
@@ -72,7 +72,7 @@ jii sad
 + x0steps 200 192 120 back
 jii 70 happy down,hold hold=hammer,r
 kid 226 puzzled pose=sit k=.85 g=150
-オオキ> だいじょうぶ ？ | {だいじょうぶ Is it all right}?
+オオキ> だいじょうぶ ？ | (Is it) {だいじょうぶ all right}?
 * wait .6
 * sound wood-tap
 kid cry
@@ -88,9 +88,9 @@ kid 226 plain down,down pose=sit k=.85 g=143
 * sound drum-roll
 * camera in to=jii zoom=1.6 in=1
 * wait .6
-?> オオキ | … だいじょうぶ ？ | ...{だいじょうぶ Is it all right}? | ユウ
+?> オオキ | … だいじょうぶ ？ | ...(Is it) {だいじょうぶ all right}? | ユウ
 - right | はい ！ ありがとう ！ | {はい Yes}! {ありがとう Thank you}!
-- near | これ 、 なに ？ | {なに What's} {これ this}? | えっ ？ … だいじょうぶ ？ | {えっ Huh}? ...{だいじょうぶ Is it all right}?
+- near | これ 、 なに ？ | {なに What} (is) {これ this}? | えっ ？ … だいじょうぶ ？ | {えっ Huh}? ...(Is it) {だいじょうぶ all right}?
 - wrong | … いいえ 。 | ...{いいえ No}. | … いいえ … ？ | ...{いいえ No}...?
 &= before
 [shop wide] Yesterday. Yu is falling from a tower behind the counter. The old man runs.
@@ -117,7 +117,7 @@ kid 226 laugh down,up pose=sit k=.85 g=143
 jii 70 proud down,hold hold=hammer,r
 kid 226 shock k=.85 g=22
 * wait .8
-ユウ> … た 、 たかい … | ...{たかい I-it's high}... | off
+ユウ> … た 、 たかい … | ...{たかい H-high}... | off
 オオキ> はい ？ | {はい Yes}?
 ユウ> はい ！ はい ！ はい ！ | {はい Yes}! {はい#2 Yes}! {はい#3 Yes}! | off
 &= always
@@ -129,7 +129,7 @@ haru 262 happy
 * sound doorbell
 ハル> こんにち … | Hel...
 haru shock
-ハル> たかい ！ | You're so {たかい high} up!
+ハル> たかい ！ | (You're) {たかい high}!
 ユウ> はい ！ | {はい Yes}!
 haru laugh
 haru offR by=walk in=1.3
@@ -149,8 +149,8 @@ kid love
 ユウ> はい ！ どうぞ ！ | {はい Yes}! {どうぞ Here you are}!
 * mark orange
 jii happy
-オオキ> ありがとう 。 オオキ です 。 | {ありがとう Thank you}. {です I'm} {オオキ Oki}.
-ユウ> ユウ です ！ | {です I'm} {ユウ Yu}!
+オオキ> ありがとう 。 オオキ です 。 | {ありがとう Thank you}. (I) {です am} {オオキ Oki}.
+ユウ> ユウ です ！ | (I) {です am} {ユウ Yu}!
 * wait .6
 [nightroom wide time=night cut=iris] Night. Oki peels the orange, and takes a bite. He's crying, and he's very happy.
 * noise crickets
@@ -163,7 +163,7 @@ jii 96 happy pose=seiza feet=slippers
 * sound munch
 * wait .6
 jii cry
-オオキ> … おいしい 。 | ...{おいしい It's good}.
+オオキ> … おいしい 。 | ...{おいしい Delicious}.
 * sound char-aww
 * wait .8
 &= next | いち 、 に 、 ねこ | One, Two, Cat

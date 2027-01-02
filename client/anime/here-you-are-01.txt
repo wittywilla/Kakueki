@@ -72,7 +72,7 @@ ponkotsu happy down,front hold=x0apple,r lcd=りんご
 * sound robot-beep
 ポンコツ3号> ありがとう ！ ！ | {ありがとう THANK YOU}!! | shout
 * react penda happy
-% これ … ？ | Is This...?
+% これ … ？ | This...?
 [park wide cut=wipe] The path in the park again. Mimi is on a bench now, and hungry. Ponkotsu rolls up with something red.
 + bench 236 160 100 back
 mimi 236 sad belly,down pose=sit
@@ -86,11 +86,11 @@ mimi shock pose=none
 ミミ> … りんご ？ | ...{りんご An apple}?
 * camera in to=ponkotsu zoom=1.5 in=.8
 * sound sparkle
-ミミ> … これ … ！ | ...{これ This} is...!
+ミミ> … これ … ！ | ...{これ This}...!
 * mark home
 * wait .7
 * camera home in=.4
-?> ポンコツ3号 | りんご です 。 どうぞ ！ | {です It's} {りんご an apple}. {どうぞ Here you are}! | ミミ
+?> ポンコツ3号 | りんご です 。 どうぞ ！ | (It) {です is} {りんご an apple}. {どうぞ Here you are}! | ミミ
 - right | ありがとう ！ | {ありがとう Thank you}!
 - near | こんにちは ！ | {こんにちは Hello}! | こんにちは 。 … どうぞ ！ | {こんにちは Hello}. ...{どうぞ Here you are}!
 - wrong | いいえ 、 どうぞ ！ | {いいえ No}, {どうぞ you have it}! | いいえ 、 どうぞ ！ | {いいえ No}, {どうぞ YOU have it}!
@@ -115,7 +115,7 @@ ponkotsu 64 happy lcd=どうぞ
 ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 ミミ> どうぞ ！ ！ | {どうぞ HERE YOU ARE}!! | shout
 haru 296 tired from=right by=walk in=.9
-ハル> … いただきます 。 | ...{いただきます I'll have it}, then.
+ハル> … いただきます 。 | ...{いただきます I'll have it}.
 * hide a
 haru eat down,front hold=x0apple,r
 * sound munch

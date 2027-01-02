@@ -57,8 +57,8 @@ clerk 90 cry wear=suit
 ?> サカイ | … な 、 なにいろ ？ | ...{なにいろ W-what color}? | イロ | off
 - right | くろ 。 | {くろ Black}.
 - near | しろ 。 | {しろ White}. | しろ ？ … いいえ … なにいろ ？ | {しろ White}? ...{いいえ No}... {なにいろ What color}?
-- near | こんばんは 。 | {こんばんは Good evening}. | だ 、 だれ ！ ？ … なにいろ ？ | {だれ W-who's that}?! ...{なにいろ What color}?
-サカイ> … だれ ？ | ...{だれ Who's there}? | off
+- near | こんばんは 。 | {こんばんは Good evening}. | だ 、 だれ ！ ？ … なにいろ ？ | {だれ W-who} (is that)?! ...{なにいろ What color}?
+サカイ> … だれ ？ | ...{だれ Who} (is it)? | off
 * wait .5
 [museum wide] Something begins to shine in the dark. The chameleon has turned yellow, and it's glowing. Sakai is sitting on the floor.
 + x0darkglow 170 192 132
@@ -70,24 +70,24 @@ clerk plain
 サカイ> … きいろ … | ...{きいろ Yellow}...
 * mark lamp
 * wait .7
-% なまえ 、 なに ？ | What's Your Name?
+% なまえ 、 なに ？ | What (Is Your) Name?
 [museum wide] The chameleon walks slowly up to Sakai, still shining. Sakai wipes away a tear.
 + x0darkglow 170 192 132
 + x0chamyellow 260 192 90 id=cham
 clerk 112 sad pose=floor wear=suit
 * move cham 190 192 in=1.6
 * wait .5
-イロ> … だいじょうぶ ？ | ...{だいじょうぶ Are you all right}? | off
+イロ> … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}? | off
 clerk happy
-サカイ> … はい 。 だいじょうぶ 。 | ...{はい Yes}. {だいじょうぶ I'm all right}.
+サカイ> … はい 。 だいじょうぶ 。 | ...{はい Yes}. (I'm) {だいじょうぶ all right}.
 * wait .4
 イロ> … イロ 。 | ...{イロ Iro}. | off
 clerk plain
 * wait .4
-?> サカイ | なまえ 、 なに ？ | {なに What's} {なまえ your name}? | イロ | off
+?> サカイ | なまえ 、 なに ？ | {なに What} (is your) {なまえ name}? | イロ | off
 - right | イロ 。 | {イロ Iro}.
-- near | きいろ 。 | {きいろ Yellow}. | きいろ ？ … なまえ は ？ | {きいろ Yellow}? ...And {なまえ your name}?
-- wrong | いない よ 。 | {いない Not here}. | … いる よ 。 | ...Yes, {いる you are}.
+- near | きいろ 。 | {きいろ Yellow}. | きいろ ？ … なまえ は ？ | {きいろ Yellow}? ...(Your) {なまえ name}?
+- wrong | いない よ 。 | {いない Not here}. | … いる よ 。 | ...(You) {いる are} (here).
 &= before
 [museum wide] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
 + x0nightpane 318 124 92 back
@@ -95,7 +95,7 @@ clerk plain
 + x0chamred 216 140 90
 clerk 80 shock wear=suit
 イロ> はくしょん ！ | {はくしょん Achoo}! | off
-サカイ> だれ ！ ？ | {だれ Who's there}?!
+サカイ> だれ ！ ？ | {だれ Who} (is it)?!
 &= good | イロ ！ | Iro! | いろ means "color", and it's the chameleon's name, too. So きいろ sounds a little like "Yellow Iro"!
 ^ なまえ は イロ です 。 いま は 、 き ・ イロ です 。
 [museum wide] Sakai and the yellow chameleon sit side by side on the floor, in a small circle of light.
@@ -105,7 +105,7 @@ clerk 112 laugh pose=floor wear=suit
 サカイ> イロ ！ … きいろ ！ | {イロ Iro}! ...{きいろ Ki-iro}!
 イロ> はい ！ | {はい Yes}! | off
 * sound laugh
-&= oops | … いる よ 。 | ...Yes, You Are. | いない is "not here", and いる is "here". Whoever glows in the dark is いる.
+&= oops | … いる よ 。 | ...(You) Are (Here). | いない is "not here", and いる is "here". Whoever glows in the dark is いる.
 ^ 「 いない 」 の はんたい は 「 いる 」 です 。
 [museum wide] The chameleon has closed its eye to hide. It's still glowing. Sakai can't help smiling.
 + x0darkglow 170 192 132

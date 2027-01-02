@@ -34,17 +34,17 @@ boss 170 happy under=1 wear=apron k=.72 g=168
 + x0noodles 104 130 80
 + x0stool 44 192 80 back
 mike 44 love g=158
-イノウエ> はい 、 どうぞ 。 | {どうぞ Here you are}.
+イノウエ> はい 、 どうぞ 。 | {はい Yes}, {どうぞ here you are}.
 ミケ> いただきます ！ | {いただきます Let's eat}!
 * sound slurp
 * wait .7
-?> イノウエ | おいしい ？ | {おいしい Is it good}? | ミケ
+?> イノウエ | おいしい ？ | (Is it) {おいしい good}? | ミケ
 - right | おいしい ！ | {おいしい Delicious}!
-- near | あつい ！ | {あつい It's hot}! | はい 、 あつい 。 … おいしい ？ | {はい Yes}, {あつい it's hot}. ...{おいしい Is it good}?
+- near | あつい ！ | (It's) {あつい hot}! | はい 、 あつい 。 … おいしい ？ | {はい Yes}, (it's) {あつい hot}. ...(Is it) {おいしい good}?
 - wrong | いいえ 。 | {いいえ No}. | えっ … | {えっ Huh}...
 mike laugh g=158
 * mark yum
-% おいしい … なに ？ | "Delicious"... What's That?
+% おいしい … なに ？ | Delicious... What?
 [street wide time=night] Mimi is eating, too. A small squeak comes down the street. It's Ponkotsu, on one squeaky wheel.
 + x0stallback 190 192 100 back
 boss 190 happy under=1 wear=apron k=.72 g=168
@@ -58,7 +58,7 @@ ponkotsu 58 happy from=left by=slide in=2
 * wait .4
 ponkotsu puzzled lcd=？
 * sound robot-beep
-ポンコツ3号> おいしい … なに ？ | "{おいしい Delicious}"... {なに What's} that?
+ポンコツ3号> おいしい … なに ？ | "{おいしい Delicious}"... {なに what}?
 mimi plain
 * mark what
 * wait .6
@@ -77,10 +77,10 @@ ponkotsu puzzled lcd=90C
 ポンコツ3号> … あつい ！ | ...{あつい Hot}!
 * wait .4
 ponkotsu proud
-?> ポンコツ3号 | おいしい … あつい ？ | "{おいしい Delicious}"... is "{あつい hot}"? | イノウエ
-- right | いいえ … おいしい 。 | {いいえ No}... {おいしい It's delicious}.
-- near | どうぞ 。 | {どうぞ Go ahead}. | どうぞ … ？ … おいしい … あつい ？ | "{どうぞ Go ahead}"...? ..."{おいしい Delicious}"... is "{あつい hot}"?
-- near | りんご です 。 | {です It's} {りんご an apple}. | りんご ！ ？ エラー ！ … あつい ？ | {りんご An APPLE}?! {エラー Error}! ...Is it "{あつい hot}"?
+?> ポンコツ3号 | おいしい … あつい ？ | "{おいしい Delicious}"... "{あつい hot}"? | イノウエ
+- right | いいえ … おいしい 。 | {いいえ No}... (It's) {おいしい delicious}.
+- near | どうぞ 。 | {どうぞ Go ahead}. | どうぞ … ？ … おいしい … あつい ？ | "{どうぞ Go ahead}"...? ..."{おいしい Delicious}"... "{あつい hot}"?
+- near | りんご です 。 | (It) {です is} {りんご an apple}. | りんご ！ ？ エラー ！ … あつい ？ | {りんご An APPLE}?! {エラー Error}! ..."{あつい Hot}"?
 ponkotsu puzzled lcd=？
 * wait .5
 &= good | おいしい ！ | Delicious! | おいしい is the best word to know in Japan. Say it with a smile, and the cook will smile, too.
@@ -109,7 +109,7 @@ boss 170 sad under=1 wear=apron k=.72 g=168
 + x0stool 44 192 80 back
 mike 44 happy g=158
 * wait .6
-ミケ> … おいしい 。 ください ！ | ...{おいしい Delicious}. {ください More, please}!
+ミケ> … おいしい 。 ください ！ | ...{おいしい Delicious}. {ください Please}!
 boss laugh
 &= always
 % おいしい … ！ | Delicious...!
@@ -130,7 +130,7 @@ ponkotsu 100 love lcd=42C
 * sound robot-beep
 ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | shout
 * wait .8
-&= next | つめたい ！ | It's Cold!
+&= next | つめたい ！ | Cold!
 [street wide] A hot day. A dish of red shaved ice stands ready. Ponkotsu stares at it.
 + x0stallback 190 192 100 back
 + x0stall 190 192 100

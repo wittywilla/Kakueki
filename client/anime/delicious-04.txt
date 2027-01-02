@@ -48,10 +48,10 @@ ponkotsu 58 plain lcd=90C from=left by=slide in=1.6
 * sound slurp
 * wait .5
 イノウエ> … はあ 。 | ...{はあ Sigh}.
-?> ポンコツ3号 | … おいしい ？ | ...{おいしい Is it delicious}? | イノウエ
-- right | … いいえ … | ...{いいえ Not really}...
-- near | あつい 。 | {あつい It's hot}. | はい 、 あつい 。 … おいしい ？ | {はい Yes}, {あつい it's hot}. ...{おいしい Is it delicious}?
-- near | いただきます 。 | {いただきます Let's eat}. | いただきます ？ … おいしい ？ | "{いただきます Let's eat}"? ...{おいしい Is it delicious}?
+?> ポンコツ3号 | … おいしい ？ | ...(Is it) {おいしい delicious}? | イノウエ
+- right | … いいえ … | ...{いいえ No}...
+- near | あつい 。 | (It's) {あつい hot}. | はい 、 あつい 。 … おいしい ？ | {はい Yes}, (it's) {あつい hot}. ...(Is it) {おいしい delicious}?
+- near | いただきます 。 | {いただきます Let's eat}. | いただきます ？ … おいしい ？ | "{いただきます Let's eat}"? ...(Is it) {おいしい delicious}?
 ponkotsu puzzled lcd=？
 ポンコツ3号> … なに ？ | ...{なに What}?
 * mark alone
@@ -69,7 +69,7 @@ kumada 302 sweat k=.85 from=right by=run in=1.5
 ミミ> ラーメン 、 ください ！ | {ラーメン Ramen}, {ください please}!
 * wait .3
 boss laugh
-イノウエ> はい ！ | {はい Coming}!
+イノウエ> はい ！ | {はい Yes}!
 * sound pour
 [street wide weather=rain time=night] Kumada pushes a fourth bowl over to Inoue, and now everybody eats together. Ponkotsu looks at one bowl, and then the next. They're all exactly the same.
 * noise rain
@@ -122,7 +122,7 @@ boss 190 happy under=1 wear=apron k=.72 g=168
 + x0emptybowl 126 130 90
 mimi 306 happy
 ponkotsu 58 puzzled lcd=…
-イノウエ> ポンコツ さん も 、 いっしょ に 。 | {ポンコツ Ponkotsu}, you {も too}. {いっしょ Together}.
+イノウエ> ポンコツ さん も 、 いっしょ に 。 | {ポンコツ Ponkotsu}, {も too}. {いっしょ Together}.
 * wait .5
 ponkotsu love lcd=5
 ポンコツ3号> … ご ！ ？ | ...{ご Five}?!
@@ -130,7 +130,7 @@ ponkotsu love lcd=5
 ?> イノウエ | どうぞ 。 | {どうぞ Here you are}. | ポンコツ3号
 - right | ありがとう 。 いただきます ！ | {ありがとう Thank you}. {いただきます Let's eat}!
 - near | ごちそうさま ！ | {ごちそうさま Thank you for the meal}! | ごちそうさま ？ … いいえ 、 どうぞ ！ | "{ごちそうさま Thank you for the meal}"? ...{いいえ No}, {どうぞ go ahead}!
-- wrong | まずい 。 | {まずい It's awful}. | えっ ！ ？ | {えっ WHAT}?!
+- wrong | まずい 。 | (It's) {まずい awful}. | えっ ！ ？ | {えっ WHAT}?!
 &= before
 [street wide time=night] The night before. Mike pushed Ponkotsu's own ramen away.
 + x0stallback 190 192 100 back
@@ -139,7 +139,7 @@ ponkotsu love lcd=5
 + x0strangebowl 166 130 90
 mike 48 plain
 ponkotsu 300 sad lcd=エラー
-ミケ> … まずい 。 | ...{まずい It's awful}.
+ミケ> … まずい 。 | ...(It's) {まずい awful}.
 * wait .5
 &= good | いただきます ！ | Let's Eat! | いただきます before, ごちそうさま after, and おいしい in between. いっしょ に makes all three better.
 ^ ひとり より 、 みんな いっしょ が おいしい です 。
@@ -151,7 +151,7 @@ kumada 296 laugh
 * sound applause
 ポンコツ3号> いっしょ に ！ | {いっしょ Together}!
 ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | shout
-&= oops | … まずい 。 | ...It's Awful. | Ponkotsu had only just learned the word, and wanted to use it. Everybody laughed so hard that it was delicious anyway.
+&= oops | … まずい 。 | ...Awful. | Ponkotsu had only just learned the word, and wanted to use it. Everybody laughed so hard that it was delicious anyway.
 ^ 「 まずい 」 は 、 きのう おぼえた 言葉[ことば] です 。
 [street wide time=night] Inoue looks into the empty bowl, badly shaken. Mike laughs until the tears come.
 boss 210 shock front,front hold=x0emptybowl,both wear=apron

@@ -36,8 +36,8 @@
 + x0wirehot 170 104 100
 + x0birdahot 90 110 110
 + x0birdbhot 264 110 110
-ピコ> … あつい 、 ね 。 | ...{あつい It's hot}, {ね isn't it}? | off
-チュン> … あつい 、 ね 。 | ...{あつい It's hot}, {ね isn't it}? | off
+ピコ> … あつい 、 ね 。 | ...(It's) {あつい hot}, {ね isn't it}? | off
+チュン> … あつい 、 ね 。 | ...(It's) {あつい hot}, {ね isn't it}? | off
 * mark hot
 * wait .8
 チュン> … あの … す … | ...{あの Um}... I... | off
@@ -49,10 +49,10 @@
 + watermelon 170 178 90
 * sound heartbeat
 チュン> … す … す … | ...I... I... | off
-?> ピコ | す … なに ？ | You... {なに what}? | チュン | off
+?> ピコ | す … なに ？ | "I"... {なに what}? | チュン | off
 - right | す … すいか ！ | I... {すいか Watermelon}!
 - near | … すごい ！ | ...{すごい Incredible}! | すごい … なに ？ | {すごい Incredible}... {なに what}?
-- near | … あつい ！ | ...{あつい It's hot}! | はい 、 あつい 。 … す … なに ？ | {はい Yes}, {あつい it's hot}. But... you... {なに what}?
+- near | … あつい ！ | ...(It's) {あつい hot}! | はい 、 あつい 。 … す … なに ？ | {はい Yes}, (it's) {あつい hot}. ..."I"... {なに what}?
 % すいか ！ | Watermelon!
 [park wide] The two sparrows sit on a slice of watermelon, and eat. They've never been this close. It's all very sticky.
 + watermelon 170 170 150
@@ -71,17 +71,17 @@
 * wait .8
 ピコ> … あ … | ...{あ Oh}... | off
 * wait .4
-?> チュン | … なに ？ | ...{なに What is it}? | ピコ | off
+?> チュン | … なに ？ | ...{なに What} (is it)? | ピコ | off
 - right | … すいか 。 | ...{すいか Watermelon}.
-- near | … きれい 。 | ...{きれい Beautiful}. | き … きれい ！ ？ … なに ？ | B... {きれい beautiful}?! ...{なに What is}?
-- wrong | … いいえ 。 | ...Nothing. | … はい … | ...{はい All right}...
+- near | … きれい 。 | ...{きれい Beautiful}. | き … きれい ！ ？ … なに ？ | B... {きれい beautiful}?! ...{なに What}?
+- wrong | … いいえ 。 | ...No. | … はい … | ...{はい All right}...
 &= before
 [park wide weather=petals time=evening] One evening in spring. Chun said it, and nobody was there. Almost nobody.
 + x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdashy 90 108 110
 + x0birdb 300 108 110
-チュン> す … すごい さくら ！ | In... {すごい incredible} {さくら cherry blossom}! | off
+チュン> す … すごい さくら ！ | I... {すごい Incredible} {さくら cherry blossom}! | off
 * wait .5
 &= good | すいか 。 | Watermelon. | すいか is a watermelon. あつい、ね。 "It's hot, isn't it?" is how half of all summer conversations begin.
 ^ 「 あつい 、 ね 。 」 「 あつい 、 ね 。 」
@@ -92,10 +92,10 @@
 + x0birdbshy 212 108 150
 * sound pop
 * sound heartbeat
-ピコ> … はい 。 | ...There. | off
+ピコ> … はい 。 | ...Yes. | off
 * wait .5
-チュン> … あ … あつい … | ...I... {あつい it's hot}... | off
-&= oops | … いいえ 。 | ...Nothing. | いいえ can mean "it's nothing". It was something, though. Chun found out in front of a puddle, that evening.
+チュン> … あ … あつい … | ...I... (it's) {あつい hot}... | off
+&= oops | … いいえ 。 | ...No. | いいえ can mean "it's nothing". It was something, though. Chun found out in front of a puddle, that evening.
 ^ 「 … いいえ 。 」 … すいか です よ 。
 [park wide time=evening] Chun looks into a puddle. The seed is still there. Piko, on the wire, can't stop shaking with laughter.
 + x0flood 100 192 50
@@ -104,7 +104,7 @@
 + x0wire 170 90 100
 + x0birdbglad 260 88 110
 * sound char-giggle
-チュン> … す … すいか ！ ？ | ...A... {すいか a WATERMELON} seed?! | off
+チュン> … す … すいか ！ ？ | ...I... {すいか WATERMELON}?! | off
 &= always
 % … はなび … | ...Fireworks...
 [park wide time=night cut=iris] A summer night. The sparrows sit on the wire under the stars. It's quiet. It's perfect.
@@ -135,7 +135,7 @@
 * wait .5
 チュン> … は … はなび ！ ！ | ...F... {はなび FIREWORKS}!! | off
 * wait .5
-&= next | す … すずしい ！ | I... It's Cool!
+&= next | す … すずしい ！ | I... Cool!
 [park wide] Fall. The leaves are red. The sparrows sit closer, and a wind ruffles their feathers.
 + x0fallpark 170 192 100 back
 + x0wire 170 110 100

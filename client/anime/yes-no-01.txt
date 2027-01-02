@@ -31,10 +31,10 @@ jii puzzled
 kid 92 happy k=.85 g=143
 ユウ> はい ！ こんにちは ！ | {はい Yes}! {こんにちは Hello}!
 * react jii surprised
-?> オオキ | … みせ です か ？ | ...{です+か Is this} {みせ a shop}? | ユウ
-- right | はい ！ みせ です ！ | {はい Yes}! {です It's} {みせ a shop}!
-- near | いいえ ！ | {いいえ No}! | いいえ ？ … みせ です か ？ | {いいえ No}? ...{です+か Is this} {みせ a shop}?
-- near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … みせ です か ？ | {ありがとう Thank you}? ...{です+か Is this} {みせ a shop}?
+?> オオキ | … みせ です か ？ | ...{です Is} (this) {みせ a shop}? | ユウ
+- right | はい ！ みせ です ！ | {はい Yes}! (It) {です is} {みせ a shop}!
+- near | いいえ ！ | {いいえ No}! | いいえ ？ … みせ です か ？ | {いいえ No}? ...{です Is} (this) {みせ a shop}?
+- near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … みせ です か ？ | {ありがとう Thank you}? ...{です Is} (this) {みせ a shop}?
 kid proud
 jii plain
 % いいえ 。 | No.
@@ -107,7 +107,7 @@ kid puzzled
 * wait .3
 ?> オオキ | はこ 、 ください 。 | {はこ The box}, {ください please}. | ユウ
 - right | はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}!
-- near | これ ？ みかん です か ？ | {これ This}? {みかん The orange}? | いいえ 。 はこ です 。 | {いいえ No}. {はこ The box}.
+- near | これ ？ みかん です か ？ | {これ This}? {です Is} (it) {みかん the orange}? | いいえ 。 はこ です 。 | {いいえ No}. (It) {です is} {はこ the box}.
 - wrong | いいえ ！ | {いいえ No}! | … いいえ ？ | ...{いいえ No}?
 &= good | はい 、 どうぞ ！ | Yes, Here You Are! | はい is "yes" and いいえ is "no". Point at something and say これ: that's "this". Add ください, and it's yours.
 ^ 「 はい 、 どうぞ ！ 」 … 「 はい 」 です 。

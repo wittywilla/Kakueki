@@ -8,6 +8,7 @@
 @ cast ハル haru B Haru
 @ cast マイマイ maimai T Maimai
 @ cast こねこ - P The kitten
+@ word かくれました | hid
 @ word ま | the first sound of まあだ だ よ
 @ word あした | tomorrow
 @ word つぎ | next
@@ -60,20 +61,20 @@ mike 270 sleepy back=1
 - near | まあだ だ よ ！ | {まあだ+だ+よ Not yet}! | いち 、 に 、 さん … もう いい かい ？ | {いち One}, {に two}, {さん three}... {もう+いい+かい Ready}?
 - near | おはよう ！ | {おはよう Good morning}! | おはよう ？ … もう いい かい ？ | {おはよう Good morning}? ...{もう+いい+かい Ready}?
 haru happy
-% みつけた ！ | Found You!
+% みつけた ！ | Found (You)!
 [park wide cut=wipe] Mike turns around and looks straight at the bush. Haru's head is still sticking out of it.
 haru 90 sweat
 + x0bush 90 196 110
 mike 230 happy
 * sound sparkle
-ミケ> みつけた ！ | {みつけた Found you}!
+ミケ> みつけた ！ | {みつけた Found} (you)!
 haru laugh
 ハル> えっ ！ ？ | {えっ What}?!
 [park wide cut=wipe] Maimai has moved about one step. They're standing in the middle of the grass with both eyes shut.
 maimai 90 sleepy
 mike 230 puzzled from=right by=walk in=1
 * wait .6
-ミケ> … みつけた 。 | ...{みつけた Found you}.
+ミケ> … みつけた 。 | ...{みつけた Found} (you).
 maimai shock
 マイマイ> えっ ！ ？ | {えっ What}?!
 * react mike laugh
@@ -83,24 +84,24 @@ maimai 124 happy
 mike 232 proud
 + x0kittentail 306 152 90 id=tail
 + x0bush 306 192 78
-ミケ> いち 、 に ！ みつけた ！ | {いち One}, {に two}! {みつけた Found you}!
+ミケ> いち 、 に ！ みつけた ！ | {いち One}, {に two}! {みつけた Found} (you)!
 * mark tail
 haru puzzled chin,down
 ハル> いち 、 に … | {いち One}, {に two}...
 * sound rattle
 * wait .6
 haru shock
-?> ハル | … だれ ？ | ...{だれ Who's that}? | ミケ
-- right | みつけた ！ ねこ ！ | {みつけた Found you}! It's {ねこ the cat}!
-- near | いち 、 に ！ | {いち One}, {に two}! | に ？ … だれ ？ | {に Two}? ...{だれ Who's that}?
-- wrong | いち 、 に … はい 。 | {いち One}, {に two}... {はい that's it}. | … はい 。 | ...{はい All right}.
+?> ハル | … だれ ？ | ...{だれ Who} (is that)? | ミケ
+- right | みつけた ！ ねこ ！ | {みつけた Found} (you)! {ねこ A cat}!
+- near | いち 、 に ！ | {いち One}, {に two}! | に ？ … だれ ？ | {に Two}? ...{だれ Who} (is that)?
+- wrong | いち 、 に … はい 。 | {いち One}, {に two}... {はい yes}. | … はい 。 | ...{はい All right}.
 &= before
 [street wide weather=rain time=evening] A rainy evening. Mike has left an umbrella for somebody small and gray.
 + x0kitten 120 192 76
 + umbrella 136 140 120
 ミケ> どうぞ ！ | {どうぞ Here you are}! | off
 * wait .6
-&= good | みつけた ！ ねこ ！ | Found You, Cat! | The one who's looking asks もう いい かい？ The ones who hide answer まあだ だ よ or もう いい よ. And then: みつけた！
+&= good | みつけた ！ ねこ ！ | Found (You)! Cat! | The one who's looking asks もう いい かい？ The ones who hide answer まあだ だ よ or もう いい よ. And then: みつけた！
 ^ 「 もう いい かい ？ 」 「 もう いい よ 。 」 「 みつけた ！ 」
 [park wide] The kitten jumps out of the bush and looks up at Mike, full of joy. Everybody laughs.
 + x0bush 300 192 78
@@ -110,7 +111,7 @@ maimai 124 happy
 mike 206 love
 * sound cat-meow
 ハル> ねこ ！ | {ねこ A cat}!
-ミケ> みつけた ！ | {みつけた Found you}!
+ミケ> みつけた ！ | {みつけた Found} (you)!
 * wait .4
 &= oops | いち 、 に … | One, Two... | もう いい よ means "ready", and みつけた is "found you". The kitten waited very quietly for both.
 ^ ねこ も います ！ 「 みつけた ！ 」
@@ -123,7 +124,7 @@ mike 222 sweat
 * sound rattle
 * wait .8
 mike puzzled
-ミケ> いち 、 に … はい 。 | {いち One}, {に two}... {はい that's it}.
+ミケ> いち 、 に … はい 。 | {いち One}, {に two}... {はい yes}.
 * sound cat-meow
 * wait .5
 haru shock

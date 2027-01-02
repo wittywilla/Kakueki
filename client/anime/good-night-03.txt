@@ -78,7 +78,7 @@ mike 90 happy
 * sound purr
 * mark warm
 * wait .8
-% もう ない ！ ？ | It's Gone?!
+% もう ない ！ ？ | Gone?!
 [platform wide time=night] Haru wakes up. Haru looks at the clock. It's half past midnight.
 * noise crickets
 + x0clockmidnight 272 50 76
@@ -109,12 +109,12 @@ haru 190 shock pose=sit wear=blanket
 * noise crickets
 haru 220 sweat wear=blanket
 mike 100 sad
-?> ハル | でんしゃ 、 もう ない ？ | Is {でんしゃ the train} {もう+ない gone already}? | ミケ
-- right | もう ない 。 | {もう+ない It's gone}.
-- near | まだ 。 | {まだ Not yet}. | まだ ！ ？ … ない … 。 もう ない ？ | {まだ Not yet}?! ...{ない It isn't here}... Is it {もう+ない#2 gone}?
-- near | おやすみ 。 | {おやすみ Good night}. | いいえ 、 でんしゃ … 。 もう ない ？ | {いいえ No}, {でんしゃ the train}... Is it {もう+ない gone}?
+?> ハル | でんしゃ 、 もう ない ？ | (Is) {でんしゃ the train} {もう+ない gone already}? | ミケ
+- right | もう ない 。 | (It's) {もう already} {ない gone}.
+- near | まだ 。 | {まだ Not yet}. | まだ ！ ？ … ない … 。 もう ない ？ | {まだ Not yet}?! ...(It's) {ない not here}... (Is it) {もう+ない#2 gone already}?
+- near | おやすみ 。 | {おやすみ Good night}. | いいえ 、 でんしゃ … 。 もう ない ？ | {いいえ No}, {でんしゃ the train}... (Is it) {もう+ない gone already}?
 haru tired
-ハル> … つかれた … | ...{つかれた I'm so tired}...
+ハル> … つかれた … | ...(I'm) {つかれた tired}...
 * mark tired
 * wait .5
 % おつかれさま | Good Work Today
@@ -129,10 +129,10 @@ kumada down,front hold=papercuphot,r
 haru 170 tired front,front hold=papercuphot,both
 ハル> … おちゃ … 。 ありがとう 。 | ...{おちゃ Tea}... {ありがとう Thank you}.
 * wait .4
-?> ハル | … つかれた … | ...{つかれた I'm so tired}... | くまだ
+?> ハル | … つかれた … | ...(I'm) {つかれた tired}... | くまだ
 - right | おつかれさま 。 | {おつかれさま Good work today}.
-- near | おはよう ！ | {おはよう Good morning}! | おはよう … ？ まだ … 。 つかれた … | {おはよう Good morning}...? {まだ Not yet}... {つかれた I'm so tired}...
-- wrong | わたし も 。 | {わたし Me}, {も too}. | … みんな 、 つかれた ね … | ...We're {みんな all} {つかれた tired}, {ね aren't we}...
+- near | おはよう ！ | {おはよう Good morning}! | おはよう … ？ まだ … 。 つかれた … | {おはよう Good morning}...? {まだ Not yet}... (I'm) {つかれた tired}...
+- wrong | わたし も 。 | {わたし Me}, {も too}. | … みんな 、 つかれた ね … | ...(We're) {みんな all} {つかれた tired}, {ね aren't we}...
 &= before
 [platform wide time=night] A little earlier. Mike and Nini fell asleep under a lamp that was afraid of the dark.
 * noise crickets
@@ -175,7 +175,7 @@ kumada laugh
 + x0blanketride 262 194 96 id=b
 kumada 60 happy
 haru 166 happy wear=blanket
-くまだ> だいじょうぶ 。 いえ 、 ちかい 。 | {だいじょうぶ It's all right}. My {いえ house} is {ちかい close}.
+くまだ> だいじょうぶ 。 いえ 、 ちかい 。 | (It's) {だいじょうぶ all right}. (My) {いえ house} (is) {ちかい close}.
 ハル> … ありがとう 。 | ...{ありがとう Thank you}.
 * wait .4
 kumada -200 by=walk in=2.6 wait=no

@@ -37,10 +37,10 @@ clerk 80 plain from=left by=walk in=1.3 wear=suit
 サカイ> イロ ？ | {イロ Iro}?
 * wait .6
 clerk puzzled
-?> サカイ | イロ … なにいろ ？ | {イロ Iro}... {なにいろ what color} is that? | イロ | off
+?> サカイ | イロ … なにいろ ？ | {イロ Iro}... {なにいろ what color} (is it)? | イロ | off
 - right | … はいいろ 。 | ...{はいいろ Gray}.
 - near | … ピンク 。 | ...{ピンク Pink}. | ピンク ？ いいえ … なにいろ ？ | {ピンク Pink}? {いいえ No}... {なにいろ What color}?
-- near | … いない 。 | ...{いない I'm not here}. | いる よ 。 … なにいろ ？ | Yes, {いる you are}. ...{なにいろ What color}?
+- near | … いない 。 | ...(I'm) {いない not here}. | いる よ 。 … なにいろ ？ | (You) {いる are} (here). ...{なにいろ What color}?
 clerk sad
 サカイ> … はいいろ … | ...{はいいろ Gray}...
 * wait .5
@@ -52,7 +52,7 @@ clerk sad
 * sound sad-sting
 * mark gray
 * wait .6
-% これ 、 なに ？ | What's This?
+% これ 、 なに ？ | What (Is) This?
 [nightroom wide time=night cut=wipe] That night, in the guards' room. Sakai is reading a thick book about chameleons, and suddenly sits up straight.
 + chair 126 192 100 back
 clerk 130 plain pose=sit front,front hold=book,both wear=suit
@@ -86,15 +86,15 @@ haru 76 happy
 * sound heartbeat
 * mark feelings
 * wait .8
-サカイ> イロ の いろ … ！ | {イロ Iro's} own {いろ colors}...! | off
+サカイ> イロ の いろ … ！ | {イロ Iro's} {いろ color}...! | off
 % イロ の え | Iro's Picture
 [museum wide cut=wipe] The next morning. Sakai is hanging an empty white picture on the wall. Iro is still gray, and watches.
 + x0wallwhite 216 192 100 back
 + x0chamgray 250 192 80
 clerk 70 happy up,down wear=suit
-サカイ> はいいろ … 。 イロ 、 どうぞ ！ | {はいいろ Gray}, huh? {イロ Iro}, {どうぞ here you are}!
+サカイ> はいいろ … 。 イロ 、 どうぞ ！ | {はいいろ Gray}... {イロ Iro}, {どうぞ here you are}!
 * wait .5
-イロ> … これ 、 なに ？ | ...{なに What's} {これ this}? | off
+イロ> … これ 、 なに ？ | ...{なに What} (is) {これ this}? | off
 サカイ> イロ の え ！ | {イロ Iro's} {え picture}!
 * sound sparkle
 * wait .4
@@ -107,16 +107,16 @@ clerk 70 smug cross,cross wear=suit
 * sound sparkle
 + x0chamrainbow 216 140 90
 * wait .6
-?> サカイ | これ 、 なにいろ ？ | {なにいろ What color} is {これ this}? | イロ | off
+?> サカイ | これ 、 なにいろ ？ | {なにいろ What color} (is) {これ this}? | イロ | off
 - right | イロ の いろ ！ | {イロ Iro's} {いろ color}!
 - near | … はいいろ 。 | ...{はいいろ Gray}. | はいいろ ？ いいえ … なにいろ ？ | {はいいろ Gray}? {いいえ No}... {なにいろ What color}?
-- wrong | いない よ 。 | {いない I'm not here}. | イロ … なにいろ ？ | {イロ Iro}... {なにいろ what color}?
+- wrong | いない よ 。 | (I'm) {いない not here}. | イロ … なにいろ ？ | {イロ Iro}... {なにいろ what color}?
 &= before
 [museum wide] The evening before. Iro has gone pink, and Sakai's face has gone red.
 + x0champink 226 192 90
 clerk 90 happy cheek,cheek wear=suit
 + x0redface 90 65 100
-イロ> なにいろ ？ | {なにいろ What color are you}? | off
+イロ> なにいろ ？ | {なにいろ What color} (are you)? | off
 サカイ> あ 、 あか ！ | {あか R-red}!
 * wait .5
 &= good | イロ の いろ ！ | Iro's Color! | の joins two words, like 's in English. イロ の いろ is "Iro's color", and イロ の え is "Iro's picture".
@@ -128,14 +128,14 @@ clerk 76 laugh up,up wear=suit
 * sound applause
 サカイ> あか ！ あお ！ きいろ ！ | {あか Red}! {あお Blue}! {きいろ Yellow}!
 イロ> ぜんぶ ！ | {ぜんぶ All of them}! | off
-&= oops | いない よ … | I'm Not Here... | Iro was shy at first, and said いない, "not here". But nobody goes white that loudly.
+&= oops | いない よ … | Not Here... | Iro was shy at first, and said いない, "not here". But nobody goes white that loudly.
 ^ 「 いない よ 。 」 … イロ … いる よ 。
 [museum wide] Iro has gone white, apart from one eye. Sakai waits. Then a little color comes, from the tail on.
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 id=c1 back
 + x0chameyes 216 140 90 id=c2
 clerk 76 happy wear=suit
-サカイ> … だいじょうぶ 。 | ...{だいじょうぶ It's all right}.
+サカイ> … だいじょうぶ 。 | ...(It's) {だいじょうぶ all right}.
 * wait .8
 * hide c1
 * hide c2
@@ -143,7 +143,7 @@ clerk 76 happy wear=suit
 + x0chamrainbow 216 140 90
 サカイ> … きれい ！ | ...{きれい Beautiful}!
 &= always
-% なにいろ ？ | What Color Is It?
+% なにいろ ？ | What Color?
 [museum wide cut=iris] The museum is full again. Haru and Maimai stand in front of Iro's picture. Neither of them can decide.
 + x0wallwhite 226 192 100 back
 + x0chamrainbow 226 140 90
@@ -168,7 +168,7 @@ clerk 70 happy wave,down wear=suit
 + x0chamwhite 258 140 54
 * wait .5
 clerk shock down,down
-サカイ> … だれ ！ ？ | ...{だれ Who's THAT}?!
+サカイ> … だれ ！ ？ | ...{だれ Who} (is THAT)?!
 * mark two
 * wait .6
 &= next | おいしい ！ | Delicious!
@@ -176,7 +176,7 @@ clerk shock down,down
 + lowtable 220 192 120
 + x0noodles 220 145 100
 ponkotsu 70 puzzled lcd=？
-ポンコツ3号> おいしい … なに ？ | "{おいしい Delicious}"... {なに What's} that?
+ポンコツ3号> おいしい … なに ？ | "{おいしい Delicious}"... {なに what}?
 ? 雨[あめ] の そら は 、 なにいろ です か 。 | はいいろ | ピンク | きいろ
 = gray | はいいろ is gray. Listen: はい, いろ! It sounds like "yes, Iro". | What color is a rainy sky? | Gray | Pink | Yellow
 ^ 雨[あめ] の そら は はいいろ です 。

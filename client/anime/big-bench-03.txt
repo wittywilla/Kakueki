@@ -46,7 +46,7 @@
 + x0mouse 80 192 110
 * wait .6
 ネズミ> … ！ ？ | ...?! | off
-ネズミ> ゾウ … ちいさい ！ | {ゾウ The elephant}... {ちいさい is small}! | off
+ネズミ> ゾウ … ちいさい ！ | {ゾウ The elephant}... (is) {ちいさい small}! | off
 * mark small
 * wait .5
 [mountain wide] The elephant goes on to the hill after that. It's as small as an ant. The mouse throws up both arms in alarm.
@@ -56,24 +56,24 @@
 * sound heartbeat
 * mark tiny
 * wait .5
-% だいじょうぶ ？ | Are You All Right?
+% だいじょうぶ ？ | All Right?
 [mountain wide cut=wipe] The mouse runs over the grass as fast as it can. The far elephant turns around, and grows a little.
 + x0elephant 240 150 44 back
 + x0mouse -20 192 90 id=m
 * sound running
 * move m 130 192 in=1.4
-ネズミ> だいじょうぶ ！ ？ | {だいじょうぶ Are you all right}?! | off
+ネズミ> だいじょうぶ ！ ？ | (Are you) {だいじょうぶ all right}?! | off
 * wait .5
 [mountain wide] The mouse has run all the way. The elephant is as big as ever. The mouse looks up, and up.
 + x0elephant 130 192 106
 + x0mouse 276 192 76
 * wait .6
-ネズミ> … おおきい ！ ？ | ...{おおきい It's BIG}?! | off
+ネズミ> … おおきい ！ ？ | ...(It's) {おおきい BIG}?! | off
 * mark big
-?> ゾウ | … だいじょうぶ ？ | ...{だいじょうぶ Are you all right}? | ネズミ | off
-- right | はい 。 … おおきい ！ | {はい Yes}. ...{おおきい You're big}!
-- near | ちいさい ！ | {ちいさい You're small}! | ちいさい ？ … ゾウ ？ … だいじょうぶ ？ | {ちいさい Small}? {ゾウ An elephant}? ...{だいじょうぶ Are you all right}?
-- near | いいえ … | {いいえ No}... | … ここ だ よ 。 だいじょうぶ ？ | ...{だ+よ I'm} right {ここ here}. {だいじょうぶ Are you all right}?
+?> ゾウ | … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}? | ネズミ | off
+- right | はい 。 … おおきい ！ | {はい Yes}. ...(You're) {おおきい big}!
+- near | ちいさい ！ | (You're) {ちいさい small}! | ちいさい ？ … ゾウ ？ … だいじょうぶ ？ | {ちいさい Small}? {ゾウ An elephant}? ...(Are you) {だいじょうぶ all right}?
+- near | いいえ … | {いいえ No}... | … ここ だ よ 。 だいじょうぶ ？ | ...(I) {だ am} {ここ here}. (Are you) {だいじょうぶ all right}?
 * wait .4
 % とおい 、 ちかい | Far, Near
 [mountain wide cut=wipe] The elephant wants to show how it works. It walks all the way back to the far hill, and calls from there.
@@ -108,10 +108,10 @@
 * wait .6
 ネズミ> … おおきい みみ … | ...{おおきい Big} {みみ ears}... | off
 * mark ear
-?> ゾウ | … ちかい 。 だいじょうぶ ？ | ...{ちかい We're close}. {だいじょうぶ Is that all right}? | ネズミ | off
-- right | だいじょうぶ 。 ありがとう 。 | {だいじょうぶ It's fine}. {ありがとう Thank you}.
-- wrong | いいえ … ちかい ！ | {いいえ No}... {ちかい Too close}! | ちかい ？ … はい … | {ちかい Too close}? ...{はい All right}...
-- near | とおい 。 | {とおい It's far}. | とおい ？ … いいえ 、 ちかい 。 だいじょうぶ ？ | {とおい Far}? ...{いいえ No}, {ちかい close}. {だいじょうぶ Is that all right}?
+?> ゾウ | … ちかい 。 だいじょうぶ ？ | ...(We're) {ちかい close}. (Is that) {だいじょうぶ all right}? | ネズミ | off
+- right | だいじょうぶ 。 ありがとう 。 | (It's) {だいじょうぶ fine}. {ありがとう Thank you}.
+- wrong | いいえ … ちかい ！ | {いいえ No}... {ちかい close}! | ちかい ？ … はい … | {ちかい Close}? ...{はい All right}...
+- near | とおい 。 | (It's) {とおい far}. | とおい ？ … いいえ 、 ちかい 。 だいじょうぶ ？ | {とおい Far}? ...{いいえ No}, {ちかい close}. (Is that) {だいじょうぶ all right}?
 &= before
 [mountain wide time=evening] Last night. Two shadows, a big one and a small one, both very long.
 + x0duskbig 60 190 74 back
@@ -128,7 +128,7 @@
 + x0mouseglad 226 192 76
 ゾウ> … ちかい 。 | ...{ちかい Near}. | off
 ネズミ> ちかい 。 | {ちかい Near}. | off
-&= oops | … ちかい ！ | ...Too Close! | The elephant wanted to be polite, and took one step back. Then the mouse was standing in the rain again.
+&= oops | … ちかい ！ | ...Close! | The elephant wanted to be polite, and took one step back. Then the mouse was standing in the rain again.
 ^ 「 ちかい ！ 」 … でも 、 あめ です 。 ちかい ほう が いい です 。
 [mountain wide weather=rain] The elephant has moved away. The mouse is soaking wet. It walks straight back under the ear.
 * noise rain
@@ -145,7 +145,7 @@
 + x0elephant 170 192 106
 * noise birds
 * wait .5
-ゾウ> … どこ ？ | ...{どこ Where are you}? | off
+ゾウ> … どこ ？ | ...{どこ Where} (are you)? | off
 * wait .6
 ゾウ> とおい … ？ | {とおい Far away}...? | off
 * mark where
@@ -162,7 +162,7 @@
 + x0bigbench 170 192 110 back
 + x0cloth 170 132 90
 * wait .7
-ネズミ> … なに ？ | ...{なに What is it}? | off
+ネズミ> … なに ？ | ...{なに What} (is it)? | off
 ? ゾウ は とおい です 。 どう 見[み]えます=見える か 。 | ちいさい | おおきい | おもい
 = small | とおい is far. Far away, big things look small. | The elephant is far away. How does it look? | Small | Big | Heavy
 ^ とおい と 、 ちいさく 見[み]えます 。

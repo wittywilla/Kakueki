@@ -18,8 +18,8 @@ A mouse's bench on a hill breaks under an elephant. They build new ones, too big
 
 | Episode | New words | What happens |
 | --- | --- | --- |
-| 1 It's Big! | おおきい, ちいさい, ここ, いい | The bench breaks, and the mouse sees the sea from the elephant's head |
-| 2 It's Heavy! | おもい, かるい, ながい, みじかい | One bench too high, one too small |
+| 1 Big! | おおきい, ちいさい, ここ, いい | The bench breaks, and the mouse sees the sea from the elephant's head |
+| 2 Heavy! | おもい, かるい, ながい, みじかい | One bench too high, one too small |
 | 3 A Small Elephant | ちかい, とおい | The elephant walks away and shrinks, or so it seems |
 | 4 The Same | たかい, ひくい, おなじ | One bench on top of the other. Then a giraffe asks |
 

@@ -69,13 +69,13 @@ mimi sweat
 penda plain
 * sound record-scratch
 ハル> えっ ！ ？ | {えっ Huh}?!
-?> ハル | ミミ さん 、 それ 、 なに ？ | {ミミ Mimi}, {なに what's} {それ that}? | ミミ
-- right | … みず です 。 | ...{です It's} {みず water}.
-- near | … りんご です 。 | ...{です It's} {りんご an apple}. | りんご ？ … それ 、 なに ？ | {りんご An apple}? ...{なに What's} {それ that}?
-- near | … ありがとう 。 | ...{ありがとう Thank you}. | ありがとう ？ … それ 、 なに ？ | {ありがとう Thank you}? ...{なに What's} {それ that}?
-ミミ> ハル さん 、 それ 、 なに ？ | {ハル Haru}, {なに what's} {それ that}?
+?> ハル | ミミ さん 、 それ 、 なに ？ | {ミミ Mimi}, {なに what} (is) {それ that}? | ミミ
+- right | … みず です 。 | ...(It) {です is} {みず water}.
+- near | … りんご です 。 | ...(It) {です is} {りんご an apple}. | りんご ？ … それ 、 なに ？ | {りんご An apple}? ...{なに What} (is) {それ that}?
+- near | … ありがとう 。 | ...{ありがとう Thank you}. | ありがとう ？ … それ 、 なに ？ | {ありがとう Thank you}? ...{なに What} (is) {それ that}?
+ミミ> ハル さん 、 それ 、 なに ？ | {ハル Haru}, {なに what} (is) {それ that}?
 haru sweat
-ハル> … みず です 。 | ...{です It's} {みず water}.
+ハル> … みず です 。 | ...(It) {です is} {みず water}.
 haru laugh
 mimi laugh
 [park wide time=dawn] The plant. Only its two leaves are still above the water.
@@ -87,7 +87,7 @@ mimi laugh
 ミミ> ごめんなさい ！ ！ | {ごめんなさい I'M SORRY}!! | off
 ハル> ごめんなさい ！ | {ごめんなさい I'm sorry}! | off
 ポンコツ3号> エラー ！ エラー ！ | {エラー Error}! {エラー#2 Error}! | off
-% みず 、 どうぞ 。 | Year After Year
+% みず 、 どうぞ 。 | Have Some Water
 [park wide weather=snow cut=fade] Winter. Snow is falling. The little plant stands under a small yellow umbrella.
 * noise wind
 + x0winterpark 170 192 100 back
@@ -134,9 +134,9 @@ maimai shock
 mimi 300 love
 * mark fall
 * wait .7
-?> ミミ | マイマイ さん 、 りんご 、 どうぞ ！ | {マイマイ Maimai}, the apple's {どうぞ for you}! | マイマイ
+?> ミミ | マイマイ さん 、 りんご 、 どうぞ ！ | {マイマイ Maimai}, {どうぞ have} {りんご an apple}! | マイマイ
 - right | … ありがとう ！ | ...{ありがとう Thank you}!
-- near | … なに ？ | ...{なに What}? | りんご です ！ どうぞ ！ | {です It's} {りんご an apple}! {どうぞ Here you are}!
+- near | … なに ？ | ...{なに What}? | りんご です ！ どうぞ ！ | (It) {です is} {りんご an apple}! {どうぞ Here you are}!
 - wrong | … いいえ 、 どうぞ 。 | ...{いいえ No}, {どうぞ you have it}. | えっ … | {えっ Huh}...
 &= before
 [park wide time=evening] A while ago. Maimai brings water to a plant with two dry leaves.
@@ -194,7 +194,7 @@ maimai proud
 * mark quick
 mimi shock
 haru shock
-ハル> … はやい ！ ？ | ...{はやい That was QUICK}?!
+ハル> … はやい ！ ？ | ...{はやい QUICK}?!
 * react maimai laugh
 [park wide time=dawn] The next morning. There are five little heaps of earth in a row, and a watering can with a bow on it.
 * noise birds
@@ -207,7 +207,7 @@ haru shock
 * wait .6
 マイマイ> … みず 、 どうぞ 。 | ...{どうぞ Have} {みず some water}. | off
 * wait .8
-&= next | なにいろ ？ | What Color Is It?
+&= next | なにいろ ？ | What Color?
 [museum wide] A red wall, or nearly. One round eye opens in the middle of it.
 + x0wallred 170 192 100
 + x0wallredeyes 170 192 100

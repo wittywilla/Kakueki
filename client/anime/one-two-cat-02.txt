@@ -6,6 +6,10 @@
 @ stamp scallop beads #2F7D5B #B3352B | よん ご | ろく | x0duck 30 74 62; x0kittenduck 68 78 66
 @ cast ミケ mike n Mike
 @ cast ハル haru B Haru
+@ word 何羽[なんわ] | how many, of birds
+@ word 五羽[ごわ] | five birds
+@ word 六羽[ろくわ] | six birds
+@ word 四羽[よんわ] | four birds
 @ word はち | eight
 @ word きゅう | nine
 @ word じゅう | ten
@@ -88,7 +92,7 @@ haru proud
 ハル> はい 、 ろく ！ | {はい Yes}, {ろく six}!
 mike sad
 * wait .5
-% これ 、 とり ？ | Is This a Bird?
+% これ 、 とり ？ | This, a Bird?
 [park wide cut=wipe] The five ducks get up and waddle off, one by one. The sixth one doesn't know what to do.
 + x0duck 262 184 72 id=a
 + x0duckb 218 186 72 id=b
@@ -116,10 +120,10 @@ mike sad
 haru 200 puzzled down,front hold=bread,r
 mike 290 puzzled
 * wait .6
-?> ハル | これ 、 とり です か ？ | {です+か Is} {これ this} {とり a bird}? | ミケ
-- right | いいえ 、 ねこ です ！ | {いいえ No}, {です it's} {ねこ a cat}!
-- near | いいえ 、 ご です ！ | {いいえ No}, {です it's} {ご five}! | ご ？ … これ 、 とり です か ？ | {ご Five}? ...{です+か Is} {これ this} {とり a bird}?
-- wrong | はい 、 とり です ！ | {はい Yes}, {です it's} {とり a bird}! | とり … はい 。 | {とり A bird}... {はい All right}.
+?> ハル | これ 、 とり です か ？ | {です Is} {これ this} {とり a bird}? | ミケ
+- right | いいえ 、 ねこ です ！ | {いいえ No}, (it) {です is} {ねこ a cat}!
+- near | いいえ 、 ご です ！ | {いいえ No}, (it) {です is} {ご five}! | ご ？ … これ 、 とり です か ？ | {ご Five}? ...{です Is} {これ this} {とり a bird}?
+- wrong | はい 、 とり です ！ | {はい Yes}, (it) {です is} {とり a bird}! | とり … はい 。 | {とり A bird}... {はい All right}.
 &= before
 [kitchen wide] Yesterday. Mike counts the fish on the low table: one, two... and a kitten on a plate.
 + lowtable 120 190 150
@@ -129,7 +133,7 @@ mike 290 puzzled
 mike 246 shock
 ミケ> いち 、 に 、 ねこ ！ ？ | {いち One}, {に two}, {ねこ CAT}?!
 * wait .4
-&= good | いいえ 、 ねこ です ！ | No, It's a Cat! | Four, five, six is よん, ご, ろく. There really were five とり, birds. Mike was right, and so was Haru, nearly.
+&= good | いいえ 、 ねこ です ！ | No, (It) Is a Cat! | Four, five, six is よん, ご, ろく. There really were five とり, birds. Mike was right, and so was Haru, nearly.
 ^ とり 、 ご 。 ねこ 、 いち 。
 [park wide] The paper beak has come off. The kitten is eating the bread Haru brought, very happily.
 * sound pop
@@ -137,7 +141,7 @@ mike 246 shock
 + bread 140 182 34
 haru 200 laugh
 mike 290 proud
-ハル> ねこ ！ | It's {ねこ a cat}!
+ハル> ねこ ！ | {ねこ A cat}!
 ミケ> とり … ご 。 ねこ … いち ！ | {とり Birds}... {ご five}. {ねこ Cats}... {いち one}!
 * sound munch
 &= oops | がー ！ | Quack! | いいえ is "no". The kitten heard とり, "bird", and did its very best.

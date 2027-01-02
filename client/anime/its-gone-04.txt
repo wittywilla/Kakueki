@@ -1,4 +1,4 @@
-# a-its-gone-4 | NEW | みんな 、 どこ ？ | Where Is Everybody?
+# a-its-gone-4 | NEW | みんな 、 どこ ？ | Everybody... Where?
 @ kind anime
 @ series its-gone 4
 @ subtitles on
@@ -68,7 +68,7 @@ boss 110 tired pose=sit feet=slippers
 * sound cat-meow
 * wait .5
 boss shock
-ヤマダ> … ねこ 、 いた ！ | ...{ねこ A cat}! {いた There you are}!
+ヤマダ> … ねこ 、 いた ！ | ...{ねこ A cat}! {いた Found} (you)!
 * mark peek
 * wait .5
 [platform wide] Mike has climbed out of the bag, and stretches, well rested. Yamada still looks up and down the line. On the pillar behind them hangs a calendar, and today is red.
@@ -79,10 +79,10 @@ boss 110 puzzled pose=sit feet=slippers
 mike 262 yawn
 * wait .5
 mike happy up,up
-?> ヤマダ | ミケ … みんな 、 どこ ？ | {ミケ Mike}... {どこ where is} {みんな everybody}? | ミケ
-- right | きょう 、 にちようび 。 | {きょう Today's} {にちようび Sunday}.
-- near | かばん の なか 。 | {なか In} {かばん the bag}. | なか ？ … いない 。 … どこ ？ | {なか In} the bag? ...{いない No}. ...{どこ Where}?
-- wrong | いない 。 | {いない They're not here}. | … しごと … しごと … | ...{しごと Work}... {しごと#2 work}...
+?> ヤマダ | ミケ … みんな 、 どこ ？ | {ミケ Mike}... {どこ where} (is) {みんな everybody}? | ミケ
+- right | きょう 、 にちようび 。 | {きょう Today} (is) {にちようび Sunday}.
+- near | かばん の なか 。 | {なか In} {かばん the bag}. | なか ？ … いない 。 … どこ ？ | {なか Inside}? ...{いない Not here}. ...{どこ Where}?
+- wrong | いない 。 | (They're) {いない not here}. | … しごと … しごと … | ...{しごと Work}... {しごと#2 work}...
 % にちようび … | Sunday...
 [platform wide] Yamada walks up to the calendar, and looks at it from very close. Today is red. So is Yamada's face.
 + x0sunday 250 160 200 back
@@ -101,15 +101,15 @@ boss shock
 boss 150 dizzy pose=sit belly,down feet=slippers
 mike 250 happy pat,down
 * wait .7
-?> ミケ | にちようび 。 … なに する ？ | It's {にちようび Sunday}. ...{なに What} will you {する do}? | ヤマダ
+?> ミケ | にちようび 。 … なに する ？ | {にちようび Sunday}. ...{なに What} will (you) {する do}? | ヤマダ
 - right | みんな いっしょ ！ | {みんな Everybody} {いっしょ together}!
-- near | しごと … | {しごと Work}... | にちようび ！ … なに する ？ | It's {にちようび SUNDAY}! ...{なに What} will you {する do}?
-- near | めがね … どこ ？ | {どこ Where are}... {めがね my glasses}? | ここ ！ … なに する ？ | {ここ Right there}! ...{なに What} will you {する do}?
+- near | しごと … | {しごと Work}... | にちようび ！ … なに する ？ | {にちようび SUNDAY}! ...{なに What} will (you) {する do}?
+- near | めがね … どこ ？ | {どこ Where}... (are my) {めがね glasses}? | ここ ！ … なに する ？ | {ここ Here}! ...{なに What} will (you) {する do}?
 &= before
 [street wide weather=rain] An hour ago. Thunder rolled, and Maimai found a house, in the last place anybody would look.
 + x0snailin 170 192 120
 * sound sparkle
-ヤマダ> あった ！ | {あった You found it}! | off
+ヤマダ> あった ！ | (You) {あった found} (it)! | off
 * wait .4
 &= good | にちようび ！ | Sunday! | にちようび is Sunday. For things, it's ない and あった. For people and cats, it's いない and いた.
 ^ 「 めがね 、 あった ！ 」 「 ねこ 、 いた ！ 」
@@ -119,7 +119,7 @@ haru 40 happy pose=floor k=.85
 maimai 142 happy k=.8
 mike 206 happy k=.85
 boss 286 laugh hold,down hold=bread,l,58 from=right by=walk in=1.4 feet=slippers
-ヤマダ> みんな 、 いた ！ | {いた There you all are}!
+ヤマダ> みんな 、 いた ！ | {いた Found} (you) {みんな all}!
 ハル> ヤマダ さん ！ | {ヤマダ Yamada}!
 &= oops | … しごと … | ...Work... | いない is "not here", for people and animals. Nobody was at the office, either. Yamada had gone to look.
 ^ みんな … いない 。 きょう は にちようび です 。
@@ -128,16 +128,16 @@ boss 286 laugh hold,down hold=bread,l,58 from=right by=walk in=1.4 feet=slippers
 boss 120 tired feet=slippers
 mike 250 sleepy pose=loaf
 * sound clock-tick
-ヤマダ> … いない … | ...{いない Nobody here}...
+ヤマダ> … いない … | ...{いない Not here}...
 * wait .6
-ヤマダ> … にちようび ！ | ...It's {にちようび Sunday}!
+ヤマダ> … にちようび ！ | ...{にちようび Sunday}!
 &= always
 % … あれ ？ | ...Huh?
 [platform wide time=evening cut=iris] Evening. Yamada comes home from a lovely day, and stops on the platform.
 * noise evening
 boss 130 happy down,hold hold=x0bag,r feet=slippers
 mike 280 happy
-ヤマダ> にちようび 、 いい ね ！ | {にちようび Sundays} are {いい good}, {ね aren't they}!
+ヤマダ> にちようび 、 いい ね ！ | {にちようび Sunday} (is) {いい good}, {ね isn't it}!
 * wait .6
 boss plain
 * wait .4
@@ -147,7 +147,7 @@ boss puzzled
 [platform wide time=evening] A look down. On both feet are slippers, with little rabbits on them. They've been there all day.
 + slippers 170 176 130
 * sound record-scratch
-ヤマダ> … くつ … ない ！ | ...{くつ My shoes}... {ない are gone}! | off
+ヤマダ> … くつ … ない ！ | ...(My) {くつ shoes}... (are) {ない gone}! | off
 * wait .5
 [platform wide time=evening] Mike sits in two large black shoes, and looks the other way.
 mike 170 proud

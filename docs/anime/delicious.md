@@ -17,7 +17,7 @@ Ponkotsu No. 3, a robot, hears the same word from everybody at a noodle stall an
 | Episode | New words | What happens |
 | --- | --- | --- |
 | 1 Delicious! | おいしい, いただきます, あつい | Hot is delicious, so a kettle must be wonderful |
-| 2 It's Cold! | つめたい, からい, みず | Red is delicious, so Kumada gets a lot of red pepper |
+| 2 Cold! | つめたい, からい, みず | Red is delicious, so Kumada gets a lot of red pepper |
 | 3 Ponkotsu's Ramen | あまい, まずい | Everything in one bowl. Mimi is kind, Mike is honest |
 | 4 Together | いっしょ に, ごちそうさま | Five people, the same noodles, one empty bowl for Ponkotsu, and one drop of oil |
 

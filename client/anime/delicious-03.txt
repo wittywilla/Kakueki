@@ -72,10 +72,10 @@ mimi 54 happy
 ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 mimi plain
 * wait .6
-?> ミミ | これ 、 なに ？ | {なに What's} {これ this}? | ポンコツ3号
+?> ミミ | これ 、 なに ？ | {なに What} (is) {これ this}? | ポンコツ3号
 - right | ラーメン ！ | {ラーメン Ramen}!
-- near | ケーキ ！ | {ケーキ Cake}! | あまい … ？ これ 、 なに ？ | {あまい Sweet}...? {なに What's} {これ this}?
-- near | みず ！ | {みず Water}! | みず ？ … いいえ … これ 、 なに ？ | {みず Water}? ...{いいえ No}... {なに What is} {これ this}?
+- near | ケーキ ！ | {ケーキ Cake}! | あまい … ？ これ 、 なに ？ | {あまい Sweet}...? {なに What} (is) {これ this}?
+- near | みず ！ | {みず Water}! | みず ？ … いいえ … これ 、 なに ？ | {みず Water}? ...{いいえ No}... {なに What} (is) {これ this}?
 mimi sweat
 ミミ> … いただきます … | ...{いただきます Let's eat}...
 * sound slurp
@@ -90,7 +90,7 @@ mimi dizzy
 * camera home in=.3
 ミミ> … お … おいしい … | ...D... {おいしい delicious}...
 * wait .5
-% … まずい 。 | ...It's Awful.
+% … まずい 。 | ...Awful.
 [street wide time=night cut=wipe] Ponkotsu spins around and around under the street light, with the word on the screen.
 ponkotsu 170 love up,up lcd=おいしい
 * sound robot-beep
@@ -112,33 +112,33 @@ mike 48 plain point,down g=158
 * move bowl 148 130 in=1.2
 * sound squeak
 * wait .4
-ミケ> … まずい 。 | ...{まずい It's awful}.
+ミケ> … まずい 。 | ...(It's) {まずい awful}.
 * sound sad-sting
 ponkotsu shock
 * mark push
 ?> ポンコツ3号 | … おいしい … ？ | ...{おいしい Delicious}...? | ミケ
-- right | いいえ 、 まずい 。 | {いいえ No}, {まずい it's awful}.
-- near | つめたい 。 | {つめたい It's cold}. | はい 、 つめたい 。 … おいしい ？ | {はい Yes}, {つめたい it's cold}. ...{おいしい Delicious}?
-- wrong | … おいしい 。 | ...{おいしい Delicious}. | ほんとう ？ … どうぞ ！ | {ほんとう Really}? ...{どうぞ Have some more}!
+- right | いいえ 、 まずい 。 | {いいえ No}, (it's) {まずい awful}.
+- near | つめたい 。 | (It's) {つめたい cold}. | はい 、 つめたい 。 … おいしい ？ | {はい Yes}, (it's) {つめたい cold}. ...{おいしい Delicious}?
+- wrong | … おいしい 。 | ...{おいしい Delicious}. | ほんとう ？ … どうぞ ！ | {ほんとう Really}? ...{どうぞ Go ahead}!
 &= before
 [street wide] That afternoon. Kumada found out what Ponkotsu had put in the soup.
 kumada 220 cry cheek,cheek
 ponkotsu 90 sad lcd=ごめん
 * sound sad-sting
 * wait .8
-&= good | いいえ 、 まずい 。 | No, It's Awful. | まずい is a strong word. Cats can say it. People usually say "hmm..." and drink a lot of water.
+&= good | いいえ 、 まずい 。 | No, Awful. | まずい is a strong word. Cats can say it. People usually say "hmm..." and drink a lot of water.
 ^ 「 まずい 」 は 、 つよい 言葉[ことば] です 。 ともだち に だけ 、 言[い]いましょう=言う 。
 [street wide time=night] Ponkotsu's head hangs down. Mike sits down close by, and doesn't go away.
 ponkotsu 180 sad lcd=エラー
 mike 110 plain pat,down
 ポンコツ3号> … ごめんなさい 。 | ...{ごめんなさい I'm sorry}.
 * wait .5
-ミケ> … だいじょうぶ 。 | ...{だいじょうぶ It's okay}.
+ミケ> … だいじょうぶ 。 | ...(It's) {だいじょうぶ okay}.
 * wait .6
 ミケ> … ありがとう 。 | ...{ありがとう Thank you}.
 ponkotsu puzzled lcd=？
 * sound purr
-&= oops | どうぞ ！ | Have Some More! | If you say おいしい, you get more. It's how the word works, all over the world.
+&= oops | どうぞ ！ | Go Ahead! | If you say おいしい, you get more. It's how the word works, all over the world.
 ^ 「 おいしい 」 と 言[い]いました=言う 。 だから 、 もう 一杯[いっぱい] です 。
 [street wide time=night] There are three strange bowls in front of Mike now. Mike looks straight at us.
 + x0stallback 190 192 100 back
@@ -150,9 +150,9 @@ ponkotsu puzzled lcd=？
 + x0stool 48 192 80 back
 mike 48 tired g=158
 * wait 1
-ミケ> … まずい 。 | ...{まずい It's awful}.
+ミケ> … まずい 。 | ...(It's) {まずい awful}.
 &= always
-% … なに ？ | ...What Is It?
+% … なに ？ | ...What?
 [street wide time=night cut=iris] Inoue is back. Ponkotsu stands there with an empty screen. Inoue looks into the bowl, and tries a spoonful.
 * noise crickets
 boss 230 plain front,front hold=x0strangebowl,both wear=apron
@@ -165,7 +165,7 @@ boss dizzy
 boss happy
 イノウエ> … ありがとう 。 | ...{ありがとう Thank you}.
 * wait .5
-ポンコツ3号> … おいしい … なに ？ | ..."{おいしい Delicious}"... {なに What is it}?
+ポンコツ3号> … おいしい … なに ？ | ..."{おいしい Delicious}"... {なに What} (is it)?
 * mark ask
 * wait .6
 boss puzzled

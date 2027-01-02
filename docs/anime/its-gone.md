@@ -14,10 +14,10 @@ One morning in the life of Yamada, who is late for work. The glasses are on Yama
 
 | Episode | New words | What's gone |
 | --- | --- | --- |
-| 1 Where Are My Glasses? | どこ, ない, あった, めがね, うえ, した | The glasses, on top of the head. Then the shoes |
-| 2 Where's My Phone? | でんわ, もしもし, なか, それ | The phone that Yamada is using to ask about it |
-| 3 Where's My House? | いえ, うしろ, まえ | Maimai's house, on Maimai's back |
-| 4 Where Is Everybody? | いない, いた, きょう, にちようび | Everybody. It's Sunday |
+| 1 Glasses... Where? | どこ, ない, あった, めがね, うえ, した | The glasses, on top of the head. Then the shoes |
+| 2 Phone... Where? | でんわ, もしもし, なか, それ | The phone that Yamada is using to ask about it |
+| 3 House... Where? | いえ, うしろ, まえ | Maimai's house, on Maimai's back |
+| 4 Everybody... Where? | いない, いた, きょう, にちようび | Everybody. It's Sunday |
 
 **Running joke:** a cat's tail sticks out of the bag in every episode, and nobody says so.
 

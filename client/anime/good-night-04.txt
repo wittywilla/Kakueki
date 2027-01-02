@@ -76,7 +76,7 @@ jii 230 plain wear=overcoat hat=flat from=right by=walk in=1.5
 ?> オオキ | おは … | Good mor... | ニニ | off
 - right | しー … 。 おはよう 。 | {しー Shh}... {おはよう Good morning}.
 - near | おはよう ！ | {おはよう Good morning}! | … しー … 。 ねこ … 。 … おは … | ...{しー Shh}... {ねこ The cat}... Good mor...
-- near | みかん ！ | {みかん An orange}! | みかん ？ … はい 、 どうぞ 。 … おは … | {みかん An orange}? ...{どうぞ Here you are}. ...Good mor...
+- near | みかん ！ | {みかん An orange}! | みかん ？ … はい 、 どうぞ 。 … おは … | {みかん An orange}? ...{はい Yes}, {どうぞ here you are}. ...Good mor...
 jii happy
 オオキ> … しー … 。 | ...{しー Shh}... | whisper
 * wait .4
@@ -116,9 +116,9 @@ mimi 36 happy
 * sound purr
 * mark presents
 * wait .8
-?> ミミ | ミケ 、 だいじょうぶ ？ | Is {ミケ Mike} {だいじょうぶ all right}? | ニニ | off
-- right | だいじょうぶ 。 ミケ 、 おつかれさま 。 | {だいじょうぶ Mike's fine}. {おつかれさま Good work}, {ミケ Mike}.
-- near | ねこ ！ | {ねこ A cat}! | はい 、 ねこ 。 … だいじょうぶ ？ | {はい Yes}, it's {ねこ a cat}. ...{だいじょうぶ All right}?
+?> ミミ | ミケ 、 だいじょうぶ ？ | (Is) {ミケ Mike} {だいじょうぶ all right}? | ニニ | off
+- right | だいじょうぶ 。 ミケ 、 おつかれさま 。 | {だいじょうぶ All right}. {ミケ Mike}, {おつかれさま good work}.
+- near | ねこ ！ | {ねこ A cat}! | はい 、 ねこ 。 … だいじょうぶ ？ | {はい Yes}, {ねこ a cat}. ...{だいじょうぶ All right}?
 - wrong | いいえ ！ おはよう ！ ！ | {いいえ No}! {おはよう GOOD MORNING}!! | あっ … ！ | {あっ Oh}...!
 &= before
 [platform wide time=night] Last night. The station was dark, and somebody small was missing.
@@ -126,7 +126,7 @@ mimi 36 happy
 mike 170 shock
 ミケ> … ニニ ！ ？ | ...{ニニ NINI}?!
 * wait .5
-&= good | おつかれさま 。 | Good Work, Mike. | おはよう until about ten, こんにちは by day, こんばんは in the evening and おやすみ at the very end. That's a whole day.
+&= good | おつかれさま 。 | Good Work. | おはよう until about ten, こんにちは by day, こんばんは in the evening and おやすみ at the very end. That's a whole day.
 ^ おはよう 。 こんにちは 。 こんばんは 。 おやすみ 。
 [platform wide] Everybody stands around Mike, and waits without a sound. Even the clock seems to tick more quietly.
 * noise none

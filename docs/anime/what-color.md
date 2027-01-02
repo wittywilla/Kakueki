@@ -16,7 +16,7 @@ Iro lives in an art museum and tries to match the pictures, always one too late.
 
 | Episode | New words | What happens |
 | --- | --- | --- |
-| 1 What Color Is It? | なにいろ, あか, あお, きいろ | Iro sneezes, and turns red from the fright |
+| 1 What Color? | なにいろ, あか, あお, きいろ | Iro sneezes, and turns red from the fright |
 | 2 Black... | くろ, しろ, みどり, いろ | The power goes out. Iro glows yellow for Sakai, and tells them a name |
 | 3 Pink?! | ピンク, きれい | Haru says きれい, and Iro can't stop being pink |
 | 4 Iro's Color | はいいろ, ぜんぶ, の | Sakai reads a book, and hangs up an empty picture for Iro |
