@@ -27,6 +27,8 @@ class Sheet {
     const n = Math.round(RATE / f), ring = Array.from({ length: n }, () => this.rand()), from = Math.round(t * RATE); for (let k = 0; k < 2; k++) for (let i = 0; i < n; i++) ring[i] = (ring[i] + ring[(i + 1) % n]) / 2;
     for (let i = 0; i < len * RATE && from + i < this.d.length; i++) { const a = ring[i % n], b = ring[(i + 1) % n]; ring[i % n] = keep * (a * (1 - dull) + b * dull); const x = i / RATE; this.d[from + i] += peak * a * Math.min(1, x / .002) * Math.min(1, (len - x) / .08); } return this;
   }
+  // A soft piano key: a felt hammer, then strings that fade fast at first and slowly after. The high parts go first, and sit a hair sharp, as on a real string.
+  piano(t, f, len = 1.5, peak = .3) { [1, .42, .2, .09, .04].forEach((a, i) => { const k = i + 1, hz = f * k * Math.sqrt(1 + .0004 * k * k); if (hz > 5000) return; this.tone(t, hz, len * .4 / k ** .5, { peak: peak * a * .55, attack: .005 }).tone(t, hz * 1.0006, len / k ** .6, { peak: peak * a * .45, attack: .007 }); }); return this.air(t, .035, 700, { peak: peak * .12, attack: .004 }); }
   drum(t, f, len = .5, peak = .5) { return this.tone(t, f * 1.5, len, { peak, attack: .004, to: f * .85 }).air(t, .05, 420, { peak: peak * .35, attack: .003 }); }
   clap(t, peak = .5) { for (const d of [0, .009, .019]) this.air(t + d, .05, 1250, { peak: peak * (d ? .7 : 1), attack: .002, q: 1.1 }); return this.air(t + .02, .16, 1000, { peak: peak * .35, attack: .004 }); }
   // A small character's voice: a round hum that bends.
@@ -135,6 +137,10 @@ export const KIT = {
   lullaby: sheet(5, s => s.each([294, 392, 494, 440, 392, 330, 294, 392, 440, 494], (f, i) => s.string(i * .42, f, 1.2, { peak: .45, dull: .5, keep: .996 }))),
   'lullaby-new': sheet(3.4, s => s.each([523, 494, 440, 587, 784], (f, i) => s.string(i * .46, f, 1.4, { peak: .45, dull: .5, keep: .996 }))),
   'lullaby-end': sheet(3.6, s => s.each([440, 392, 330, 294, 196], (f, i) => s.string(i * .5, f, 1.5, { peak: .45, dull: .5, keep: .996 }))),
+  // The piano in the station, for the N2 series. The tune stops on the note that leads home, and the end plays that note again and then the last one.
+  'piano-note': sheet(1.8, s => s.piano(0, 440, 1.75, .34)),
+  'piano-tune': sheet(4.98, s => s.each([[440, 0], [523.25, 1], [587.33, 1.5], [523.25, 2], [440, 3], [349.23, 4], [392, 4.5], [440, 5], [466.16, 6], [440, 7], [392, 7.5], [329.63, 8]], ([f, b], i) => s.piano(b * .42, f, i === 11 ? 1.6 : 1.35, .32)).each([[174.61, 0], [261.63, .5], [220, 2], [293.66, 2.5], [174.61, 4], [233.08, 5.5], [196, 6], [293.66, 6.5], [261.63, 8]], ([f, b]) => s.piano(b * .42, f, 1.4, .13))),
+  'piano-end': sheet(3, s => s.piano(0, 329.63, 1.1, .32).piano(0, 261.63, 1, .12).piano(.52, 349.23, 2.4, .34).each([174.61, 220, 261.63], (f, i) => s.piano(.52 + i * .018, f, 2.3, .13))),
   flute: sheet(2, s => s.each([[587, 0, .5], [659, .44, .3], [784, .7, .5], [659, 1.14, .75]], ([f, t, l]) => s.tone(t, f, l, { peak: .2, attack: .07, vib: .008, rate: 5, hold: .6, h2: .1 }).air(t, l, f * 1.5, { peak: .05, attack: .06, q: 3, hold: .6 }))),
   'music-box': sheet(2.5, s => s.each([784, 988, 880, 1175, 988, 1319, 1175], (f, i) => s.box(i * .22, f, 1.05, .19))),
   ding: sheet(1.3, s => s.box(0, 1175, 1.2, .26)),

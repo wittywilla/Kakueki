@@ -10,7 +10,7 @@ export const GROUPS = {
   Characters: 'char-hello char-happy char-surprised char-puzzled char-giggle char-aww char-sleepy char-nod robot-beep cat-meow purr heartbeat laugh applause',
   'Trash and objects': 'trash-burn trash-can trash-bottle trash-plastic trash-paper trash-bag trash-lid rinse crush label-peel box',
   'Comedy and play': 'pop boing whoosh slide-up slide-down drum-roll rimshot sad-sting record-scratch thump crash squeak spin rattle whistle clack wood-tap cricket',
-  Music: 'koto shamisen lullaby lullaby-new lullaby-end flute music-box gong ding tune-platform',
+  Music: 'koto shamisen lullaby lullaby-new lullaby-end piano-tune piano-end piano-note flute music-box gong ding tune-platform',
   Background: 'rain heavy-rain birds wind waves stream crickets cicadas crowd office cafe kitchen festival bus-ride cabin train-ride',
 };
 // Heard so often that each play is a little higher or lower.
