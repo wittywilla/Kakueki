@@ -1,6 +1,7 @@
 // Props and places made for the anime scenes: each one shows something a story says out loud, such as a stamp book with paw prints or a train with its doors open.
 // Drawn like the rest (manga-props.js), but already in colour. All original.
 import { K, W, G, M, p, o, b } from './manga-props.js';
+import { N2_PROPS, N2_GRIPS, N2_DIMS, N2_PLACES } from './anime-sets-new-n2.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
@@ -120,3 +121,4 @@ SET_PLACES.nightfield = wide => wide ? night() : near(night());
 SET_PLACES.cab = () => all('#AEB9C4') + b(46, -20, 248, 124, '#1B2547', 8, 3.4) + many(7, i => { const k = Math.pow(.74, i), x = 74 + (1 - k) * 210, y = 22 + (1 - k) * 34; return `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${(30 * k).toFixed(1)}" height="${(6 * k).toFixed(1)}" rx="2" fill="#FFE9A0"/>`; }) + p('M47 103V96L252 64L293 78V103z', '#55527A', 0) + L('M47 96L252 64', 2, '#FFD15C') + b(6, -60, 26, 260, '#8FA0AE', 0, 2.4) + b(308, -60, 26, 260, '#8FA0AE', 0, 2.4) + L('M46 122H294M46 134H294', 1.4, '#8793A0');
 // A tall window for the library is part of manga-props.js. This is a wide lake behind a dam, in the evening.
 SET_PLACES.lake = wide => all('#F9D5B4') + o(250, 52, 15, 15, '#FFF3C4', 0) + p('M-60 96q50-60 100-26t84-34t90 30t86-20t100 34v60H-60z', '#8A94B8', 2) + p('M-60 110q70-34 130-14t120-10t210 10v40H-60z', '#6E8A86', 2) + flat(-60, 116, 460, 150, '#7FA9C4') + L('M-60 116H400', 2.2) + many(16, i => L(`M${(i * 83) % 340} ${124 + (i * 17) % (wide ? 32 : 70)}h${14 + i % 3 * 8}`, 1.600, '#CDE3EA')) + (wide ? p('M-60 168q60-10 120-4t130-3t210 6v100H-60z', '#C9B48E', 2.4) : '');
+Object.assign(SET_PROPS, N2_PROPS); Object.assign(SET_GRIPS, N2_GRIPS); Object.assign(SET_DIMS, N2_DIMS); Object.assign(SET_PLACES, N2_PLACES);

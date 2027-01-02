@@ -47,7 +47,7 @@ export const brush = (part, s) => {
   if (part.k === 'face') return s.replaceAll(`fill="${M}"`, 'fill="#D9606C"').replaceAll(`stroke="${M}"`, 'stroke="#F2938F"').replaceAll(`"${K}"`, `"${LINE}"`);
   if (part.k === 'hat') return dip(s, HATS[part.name] || BARE_INK); if (part.k === 'glove') return s;
   if (part.k === 'prop' && SET_PROPS[part.name]) return s.replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);
-  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); if (NEW_OUTFITS.has(part.wear) && /^(top|sleeve|leg|fall)$/.test(part.k) && !OVER_OWN[part.wear]?.includes(part.k)) return dip(s, BARE_INK); const own = isMade(part.name) ? {} : LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : isMade(part.name) ? dip(s, BARE_INK) : s;
+  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); if (NEW_OUTFITS.has(part.wear) && /^(top|sleeve|leg|fall)$/.test(part.k) && !OVER_OWN[part.wear]?.includes(part.k)) return dip(s, BARE_INK); const own = isMade(part.name) || part.name === 'shoe' ? {} : LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : isMade(part.name) ? dip(s, BARE_INK) : s;
 };
 // One figure by itself, feet at the origin, in parts that CSS and the player can move.
 const cache = new Map();
