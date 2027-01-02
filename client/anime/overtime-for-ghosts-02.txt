@@ -251,7 +251,7 @@ minoru happy
 実> 今日[きょう] は 、 疲[つか]れない=疲れる な 。 | {今日 Today} (I) am {疲れない not tired}.
 * sound wind-chime
 * wait 1.5
-[xn2lateoffice mid] Kinoshita looks up at the ceiling, as if somebody had taken a heavy bag off his shoulders.
+[xn2lateoffice mid] Kinoshita looks up at the ceiling, as if somebody had taken a heavy weight off his shoulders.
 * noise none
 asahina 92 happy
 kinoshita 248 happy

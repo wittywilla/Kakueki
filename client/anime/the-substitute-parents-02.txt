@@ -138,8 +138,8 @@ hozumi shock
 照子> 先生[せんせい] 、 一人[ひとり] より 二人[ふたり] の ほう が 、 心強[こころづよ]い でしょう ？ | {先生 Sir}, {二人 two} (are) {ほう+が more} {心強い reassuring} {より than} {一人 one}, {でしょう right}? | phone
 * mark both
 * wait 1
-[xn2schoolhall mid] Nishio puts his phone away. His smile has come back, but there's a question in it.
-nishio 92 plain
+[xn2schoolhall mid] Nishio is smiling again, but there's a question in it.
+nishio 92 happy
 hozumi 248 sweat
 ?> 西尾 | では 、 お二人[ふたり]とも 、 照子[てるこ]さん に 頼[たの]まれた=頼む 、 と いう こと で 、 よろしい です ね 。 | {では Then} (it's) {よろしい all right} {と+いう+こと+で to say} {お二人とも both of you} {頼まれた were asked} {に by} {照子さん Teruko}, {ね isn't it}? | 穂積
 - right | はい 。 そういう こと に 、 なりました=なる 。 | {はい Yes}. {そういう+こと+に That's how} (it) {なりました turned out}.
@@ -171,9 +171,9 @@ shibasaki 286 plain
 照子> あらあら 。 私[わたし] より 、 ずっと 字[じ] が 上手[じょうず] だ わ 。 | {あらあら Oh my}. (This) {字 handwriting} {だ is} {ずっと much} {上手 better} {より than} {私 mine}.
 柴崎> 笑[わら]い事[ごと] じゃ ない ぞ 。 | (It) {じゃ+ない isn't} {笑い事 funny}.
 * wait .6
-[xn2wardday mid] Teruko folds the letter in two, very carefully, along the line where it was folded before.
+[xn2wardday mid] Teruko has finished reading. She holds on to the letter.
 hozumi 92 puzzled
-teruko 248 plain
+teruko 248 plain down,hold hold=xn2paperslip,r
 穂積> … いつ 、 気[き]が つかれた=つく ん です か 。 | ...{いつ When} did (you) {気が+つかれた notice}?
 照子> 柴崎[しばさき]さん の お電話[でんわ] の 時[とき] よ 。 … あの 子[こ] 、 何[なん] でも 一人[ひとり] で できる でしょう 。 でも 、 頼[たの]む こと だけ は 、 できない=できる の 。 | {時+よ When} {柴崎さん+の Shibasaki} {お電話 called}. ...{あの+子 That child} {できる can do} {何+でも anything} {一人+で alone}, {でしょう right}? {でも But} {頼む+こと asking} (is) {だけ+は the one thing} (they) {できない can't do}.
 * mark ask
@@ -272,9 +272,9 @@ hozumi 248 plain
 穂積> そろって=そろう なんか 、 いません=いる よ ね ！ | (They) {そろって+いません don't match} {なんか at all}, {ね right}! | off
 * sound rimshot
 * wait 1
-穂積> … これ 、 返[かえ]します=返す か 。 | ...Should (we) {返します return} {これ this}?
-柴崎> ポケット に 、 戻[もど]して=戻す おく 。 … 見[み]なかった=見る こと に する 。 | (I) will {戻して+おく put it back} in the {ポケット pocket}. ...(We) will {こと+に+する say} (we) {見なかった didn't see} (it).
-穂積> … です ね 。 | ...{です+ね Right}.
+穂積> … これ 、 返[かえ]します=返す か 。 | ...Should (we) {返します return} {これ this}? | off
+柴崎> ポケット に 、 戻[もど]して=戻す おく 。 … 見[み]なかった=見る こと に する 。 | (I) will {戻して+おく put it back} in the {ポケット pocket}. ...(We) will {こと+に+する say} (we) {見なかった didn't see} (it). | off
+穂積> … です ね 。 | ...{です+ね Right}. | off
 * wait 1.5
 &= before
 [xn2schoolhall mid] The school corridor, the evening they met.

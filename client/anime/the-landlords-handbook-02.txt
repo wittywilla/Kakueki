@@ -76,7 +76,7 @@ toyama happy
 遠山> … 「 お茶[ちゃ] 」 は 、 聞[き]こえる ん だ よ 。 | ...(I) {聞こえる can hear} "{お茶 tea}".
 * titles
 % 幽霊[ゆうれい] の 家賃[やちん] | A Ghost's Rent
-[xn2flats mid cut=wipe] Tōyama has given up on the broom. She looks at Minegishi over the top of her glasses.
+[xn2flats mid cut=wipe] Tōyama looks at Minegishi over the top of her glasses.
 minegishi 92 plain
 toyama 248 smug
 * mark ghost
@@ -195,9 +195,11 @@ minegishi happy
 * sound rimshot
 &= oops | 冷[さ]めた=冷める お茶[ちゃ] | Cold Tea | She'd told you that not one yen was spent. Nobody saves something for twenty-eight years by accident.
 ^ 「 一円[いちえん] も 使[つか]わなかった 」 と いう 言葉[ことば] は 、 大切[たいせつ] な ヒント でした 。 決[き]める 前[まえ] に 、 「 なぜ 教[おし]えなかった の です か 」 と 聞[き]きたい ところ です 。
-[kitchen mid] Tōyama has gone home without drinking her tea. Nao has come in for a cookie, and looks at the empty place.
-minegishi 92 sad
+[kitchen mid] Nao has come in. There's nobody at the table, only a cup of tea that's still full.
 nao 248 puzzled
++ desk 170 194 120
++ tea 170 172 34
+minegishi 92 sad
 ナオ> 遠山[とおやま]さん 、 お茶[ちゃ] 、 残[のこ]した=残す の ？ … 初[はじ]めて 見[み]た=見る 。 | {遠山さん Tōyama} {残した left} (some) {お茶 tea}? ...(That's) {初めて the first time} (I've) {見た seen} (that).
 峰岸> … うん 。 何[なに] か 、 間違[まちが]えた=間違える みたい 。 | ...{うん Yeah}. {みたい It looks like} (I) {間違えた got} {何+か something} wrong.
 &= always

@@ -74,7 +74,7 @@ kuze 90 shock hold=xn2contractred,both
 * sound heartbeat
 * titles
 % 四月[しがつ] の こと | In April
-[office mid cut=fade] April. Kuze is crossing out a line with a red pen, and looks as happy as somebody icing a cake.
+[office mid cut=fade] April. Kuze is holding up a pen, and looks as happy as somebody icing a cake.
 * clock 16:00
 * noise office
 kuze 92 happy down,hold hold=pen,r
@@ -124,7 +124,7 @@ mayor shock
 * sound rimshot
 * mark mayordid
 * wait 1
-[xn2townwalk mid cut=wipe] The bus stop. Hoshino reads the contract from top to bottom, and then from bottom to top.
+[xn2townwalk mid cut=wipe] Outside the town hall. Hoshino reads the contract from top to bottom, and then from bottom to top.
 kuze 92 sweat
 amara 248 plain wear=station hat=rail hold=xn2contractbus,both
 * clock 12:10
@@ -139,7 +139,7 @@ amara 248 plain wear=station hat=rail hold=xn2contractbus,both
 - near | 町長[ちょうちょう] に とって 、 だ と 思[おも]います=思う 。 | (I) {思います think} (it) {だ is} {に+とって for} the {町長 mayor}. | … では 、 バス は 、 町長[ちょうちょう] が 運転[うんてん] なさる ん です か 。 | ...{では Then} (will) the {町長 mayor} {運転+なさる drive} the {バス bus}?
 - wrong | 細[こま]かい こと は 、 いい じゃ ない です か 。 | {いい+じゃ+ない+です+か Who cares about} the {細かい small} {こと details}? | その 細[こま]かい こと を 、 九年[きゅうねん] 、 して=する きました=くる 。 | (I) have {して+きました been doing} {その those} {細かい small} {こと things} for {九年 nine years}.
 * wait .8
-[xn2townwalk mid] Hoshino looks at the clock. There are four minutes left. She takes a breath.
+[xn2townwalk mid] Hoshino takes a deep breath. There are four minutes left.
 kuze 92 plain down,hold hold=xn2clip1,r
 amara 248 plain wear=station hat=rail
 星野> … 三人[さんにん] を 、 待[ま]つ こと 。 終点[しゅうてん] で 、 寝[ね]て=寝る いる 人[ひと] を 起[お]こす こと 。 | ...{待つ+こと Waiting for} {三人 three people}. {起こす+こと Waking up} the {人 people} {寝て+いる sleeping} {で at} the {終点 last stop}.

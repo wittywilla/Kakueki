@@ -111,6 +111,7 @@ kazami 70 plain from=left by=walk
 風見> … はい 。 | ...{はい Yes}.
 [xn2cityhall mid] Kazami has laid the three letters on the counter. The clerk smiles at all three blue stamps, one after the other.
 + xn2counterfront 262 206 130
++ xn2threeletters 236 158 34
 kazami 92 plain
 xn2clerk 248 happy
 風見> この 手紙[てがみ] の 返事[へんじ] を 、 伺[うかが]い=伺う に 来[き]ました=来る 。 「 受付[うけつけ] 」 の 判子[はんこ] が 、 あります=ある よ ね 。 | (I) {来ました came} {伺い+に to ask about} the {返事 reply} to {この these} {手紙 letters}. There {あります is} a "{受付 received}" {判子 stamp}, {ね right}?
@@ -162,7 +163,7 @@ xn2clerk 248 plain
 * wait .6
 &= oops | 十二番[じゅうにばん] の まま | Still Number Twelve | 取り次がせて means that you'd do it yourself, and また来ます lets them off. 取り次いでいただけないでしょうか keeps the question on the counter.
 ^ 「 また 来[き]ます 」 と 言[い]う と 、 話[はなし] は そこ で 終[お]わって しまいます 。 「 わかる 方[かた] に 、 取[と]り次[つ]いで いただけない でしょう か 」 と 頼[たの]めば 、 先[さき] に 進[すす]みます 。
-[xn2cityhall wide] An hour later. Kazami is still standing there, with number twelve in their hand. Behind his counter, the clerk can't bear it any longer.
+[xn2cityhall wide] An hour later. Kazami is still standing there, holding a numbered ticket. Behind his counter, the clerk has begun to sweat.
 + xn2counterfront 262 160 100
 xn2clerk 262 sweat
 kazami 70 tired down,hold hold=ticket,r
@@ -226,7 +227,7 @@ hino 248 plain
 風見> すみません 。 でも 、 謝[あやま]らない=謝る こと に は 、 始[はじ]められなくて=始める 。 | {すみません Sorry}. {でも But} (I) {始められなくて couldn't begin} {謝らない+こと+に+は without apologizing}.
 日野> … 雨宮[あまみや]さん に 、 似[に]て=似る きた=くる 。 | ...(You) have {きた come} to {似て resemble} {雨宮さん Amamiya}.
 * wait 1.2
-[street wide cut=wipe] The next morning. Blue sky. Nobody in the whole town is carrying an umbrella, and they're rather proud of it.
+[street wide cut=wipe] The next morning, in the shopping street. Everybody's hands are empty, and they're rather proud of it.
 * clock 8:10
 * noise birds
 leo 90 smug
@@ -245,7 +246,7 @@ yuzu 180 shock
 ゆず> … あの 人[ひと] 、 だれ ？ | ...{だれ Who} was {あの that} {人 person}?
 * sound rimshot
 * wait 1
-[office mid] The station. Hino is looking out at the rain, with her back to us. Kazami has come up beside her with the delivery book's page on their phone.
+[office mid] The station. Hino is standing with her back to us. Kazami has come up beside her, holding out a phone.
 * noise rain
 kazami 92 plain down,hold hold=phone,r
 hino 248 plain back=1

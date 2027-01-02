@@ -93,8 +93,9 @@ isamu 248 plain
 - wrong | ええ と … 、 お … 、 お祭[まつ]り=祭り です ！ | {ええ+と Um}... {お a}... {です It's} a {お祭り festival}! | お祭[まつ]り=祭り ！ 戸田[とだ]さん 、 お祭[まつ]り=祭り です って ！ | A {お祭り festival}! {戸田さん Toda}, (it's) a {お祭り#2 festival}, {って she says}!
 * wait .6
 [xn2branch wide] Kobayashi has already stood up. They can't wait to show her everything.
-kobayashi 118 happy
-miura 206 happy
+umeko 44 happy
+kobayashi 128 happy
+miura 210 happy
 isamu 292 happy
 小林> では 、 さっそく ご案内[あんない] します=する 。 うち は 、 船[ふね] の 部品[ぶひん] を 売[う]って=売る いる ん です 。 修理[しゅうり] も します=する よ 。 | {では Then} (I'll) {ご案内+します show (you) around} {さっそく right away}. {うち+は We} {売って+いる sell} {部品 parts} for {船+の boats}. (We) {します#2 do} {修理 repairs}, {も too}.
 三浦> お客[きゃく]さん は 、 多[おお]い ん です か 。 | {です Are} (there) {多い many} {お客さん customers}?
@@ -140,11 +141,11 @@ isamu 248 happy
 岩田> ヤギ は 、 魚[さかな] を 食[た]べません=食べる よ 。 | {ヤギ Goats} {食べません don't eat} {魚 fish}.
 魚屋さん> 知[し]って=知る います=いる 。 だから 、 いつも 、 支店長[してんちょう] が 召[め]し上[あ]がる ん でしょう ？ | (I) {知って+います know}. {だから That's why} the {支店長 branch manager} {いつも always} {召し上がる eat} (it), {でしょう right}?
 isamu laugh
-三浦> … 部長[ぶちょう] は 、 それ で 、 いい ん です か 。 | ...{です Is} {それ+で that} {いい all right} (with) the {部長 boss}?
+三浦> … 部長[ぶちょう] は 、 それ で 、 いい ん です か 。 | ...{です Is} {それ+で that} {いい all right} (with) the {部長 boss}? | off
 岩田> 代[か]わり に 、 大根[だいこん] の 葉[は] を 差[さ]し上[あ]げて=差し上げる います=いる 。 毎朝[まいあさ] 、 とても 熱心[ねっしん] に 、 召[め]し上[あ]がります=召し上がる 。 | {代わり+に In return} (I) {差し上げて+います give} (the boss) {大根+の+葉 radish leaves}. {毎朝 Every morning} (the boss) {召し上がります eats} (them) {とても very} {熱心+に eagerly}.
 岩田> … 部長[ぶちょう] の おかげ で 、 夕飯[ゆうはん] に 困[こま]った=困る こと が ありません 。 | ...{おかげ+で Thanks to} the {部長+の boss}, (I) {こと+が+ありません never} {困った have trouble} {に with} {夕飯 dinner}.
 * wait .5
-[xn2harbor mid] A fisherman has come over to them. He doesn't look at Iwata at all, only at Miura.
+[xn2harbor mid] A fisherman has come over to them. He only has eyes for Miura.
 xn2fisher 92 plain hat=cap
 miura 248 sweat
 * mark harbor
@@ -178,7 +179,7 @@ miura shock
 [xn2harbor close] Iwata isn't smiling any more. But he isn't angry, either.
 isamu C plain
 * mark second
-?> 岩田 | … いい 人[ひと] だった ん です よ 。 本当[ほんとう] に 。 | ...(They) {だった were} a {いい good} {人 person}, {よ you know}. {本当+に Really}. | 三浦
+?> 岩田 | … いい 人[ひと] だった ん です よ 。 本当[ほんとう] に 。 | ...(They) {だった were} a {いい good} {人 person}, {よ you know}. {本当+に Really}. | 三浦 | off
 - right | その 人[ひと] も 、 きっと 、 言[い]いたかった=言う ん だ と 思[おも]います=思う 。 | (I) {思います think} {きっと surely} {その that} {人 person} {言いたかった wanted to say} (it), {も too}.
 - near | いい 人[ひと] な わけ が ありません 。 ひどい 人[ひと] です 。 | {わけ+が+ありません There's no way} (they're) a {いい good} {人 person}. (They) {です are} a {ひどい terrible} {人#2 person}. | そう でしょう か 。 … 言[い]えない 仕事[しごと] も 、 あります=ある から ね 。 | {そう+でしょう+か I wonder}. ...{あります There are} {仕事 jobs} {言えない (you) can't talk about}, {も too}, {ね you know}.
 - wrong | 私[わたし] に は 、 関係[かんけい] が ない 話[はなし] です ね 。 | (That) {です is} a {話 story} {関係+が+ない that has nothing to do} {に with} {私 me}. | … そう です か 。 それ なら 、 いい ん です 。 | ...{そう+です+か I see}. {それ+なら In that case}, (it) {です is} {いい fine}.
@@ -198,7 +199,7 @@ miura sweat
 [xn2harbor close] The goat is looking hard at somebody, from very close up.
 + xn2goatface 170 124 102
 部長さん> … メエ 。 | ...{メエ Meh}. | off
-三浦> … 部長[ぶちょう] 。 そんな 目[め] で 、 見[み]ないで ください 。 | ...{部長 Boss}. {見ないで+ください Please don't look} (at me) {で with} {そんな those} {目 eyes}.
+三浦> … 部長[ぶちょう] 。 そんな 目[め] で 、 見[み]ないで ください 。 | ...{部長 Boss}. {見ないで+ください Please don't look} (at me) {で with} {そんな those} {目 eyes}. | off
 * sound rimshot
 &= always
 % 書類[しょるい] の 棚[たな] | The Cupboard

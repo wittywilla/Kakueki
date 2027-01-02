@@ -55,7 +55,7 @@ emoto 248 sweat
 * wait .6
 [tabletop close] The front of the envelope. The stamp is perfectly straight.
 + xn2letterfront 170 106 166
-綾瀬> … いたずら を する 人[ひと] は 、 切手[きって] を 、 こんな に まっすぐ 貼[は]りません=貼る 。 | ...{人 People} who {する play} {いたずら pranks} {貼りません don't stick} (on) {切手 stamps} {こんな+に this} {まっすぐ straight}.
+綾瀬> … いたずら を する 人[ひと] は 、 切手[きって] を 、 こんな に まっすぐ 貼[は]りません=貼る 。 | ...{人 People} who {する play} {いたずら pranks} {貼りません don't stick} (on) {切手 stamps} {こんな+に this} {まっすぐ straight}. | off
 * mark stamp
 [xn2editroom mid] Emoto stares.
 ayase 92 plain
@@ -89,7 +89,7 @@ ayase tired
 江本> … 何[なに] を 、 確認[かくにん] した=する ん です か 。 | ...{何 What} did (you) {確認+した check}?
 綾瀬> 駅[えき] の 名前[なまえ] 。 魚[さかな] の 旬[しゅん] 。 灯台[とうだい] の 高[たか]さ 。 | The {駅+の station's} {名前 name}. The {旬 season} for the {魚 fish}. The {高さ height} of the {灯台 lighthouse}.
 * wait 1
-[xn2editroom close] Ayase, close up. She isn't angry with Emoto.
+[xn2editroom close] Ayase, close up. She isn't angry.
 ayase C sad
 綾瀬> 灯[ひ] の 油[あぶら] の 値段[ねだん] まで 、 調[しら]べた=調べる の に 。 … 「 だれ の 話[はなし] です か 」 と は 、 聞[き]かなかった=聞く 。 | (I) {調べた checked} {まで even} the {値段 price} of {灯+の lamp} {油 oil}, {の+に and yet}... (I) {聞かなかった never asked} "{だれ+の Whose} {話 story} {です is} (it)?"
 * sound clock-tick
@@ -172,9 +172,9 @@ ayase 248 sweat
 綾瀬> … すみません 。 「 怒[おこ]って=怒る いる わけ で は ない 」 と 、 書[か]いて=書く ありました=ある 。 | ...{すみません Sorry}. (It) {書いて+ありました said}, "(It) {で+は+ない isn't} {わけ that} (I) {いる am} {怒って angry}".
 mayama plain
 * wait .6
-[cafe mid] Ayase puts her finger on the last line of the letter.
+[cafe mid] Ayase is holding the letter. There's one line in it that she doesn't understand.
 mayama 92 sad
-ayase 248 puzzled
+ayase 248 puzzled down,hold hold=letter,r
 綾瀬> 一[ひと]つ だけ 、 わかりません=わかる 。 「 だれ に も 話[はな]した=話す こと が ない 」 と 、 書[か]いて=書く ある ん です 。 | There's {だけ just} {一つ one thing} (I) {わかりません don't understand}. "(I) {こと+が+ない have never} {話した told} {だれ+に+も anybody}", (it) {書いて+ある says}.
 綾瀬> では 、 真山[まやま]さん は 、 だれ から 聞[き]いた=聞く ん です か 。 | {では Then} {だれ+から who} did {真山さん you} {聞いた hear} (it) {だれ+から from}?
 * mark refuse

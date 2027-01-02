@@ -12,7 +12,7 @@
 @ cast 向井 samuel J Mukai
 @ cast 早見 yone Q Hayami
 @ cast 客 papa S The customer
-@ cast 炊飯器 - F The rice cooker
+@ cast 炊飯器 - M The rice cooker
 @ cast ユイ yui F Yui
 @ word 西[にし]さん | Nishi (with さん)
 @ word 向井[むかい]さん | Mukai (with さん)
@@ -59,7 +59,7 @@ botan C angry down,ear hold=xn2handset,r
 * wait .6
 新井> … そして 、 ため息[いき] を ついた 。 はい 。 はい 。 | ...{そして And then} (it) {ため息+を+ついた sighed}. {はい Yes}. {はい#2 Yes}.
 * sound squeak
-[xn2cellar wide] Arai has put the customer on hold. Nishi and Mukai are both staring at her.
+[xn2cellar wide] Arai has put the call on hold. Nishi and Mukai are both staring at her.
 botan 170 plain hold=xn2handset,r
 nishi 60 puzzled
 samuel 280 puzzled
@@ -128,7 +128,7 @@ samuel happy
 向井> ほう 。 足音[あしおと] で 、 わかる よう に なった=なる か 。 | {ほう Oh}. (You) {わかる can tell} {で by} {足音 footsteps} {よう+に+なった now}?
 * wait .5
 % 炊飯器[すいはんき] さん に 代[か]わって ください | May I Speak to the Rice Cooker?
-[xn2callsplit mid] The two of them on the phone again. The customer has one eye on the rice cooker beside him.
+[xn2callsplit mid] The two of them on the phone again. The customer is holding his phone to his ear.
 nishi 82 plain down,ear hold=xn2handset,r
 papa 258 tired down,ear hold=phone,r
 西> お客様[きゃくさま] 。 恐[おそ]れ入[い]ります が 、 炊飯器[すいはんき] に 、 代[か]わって いただけます=いただく か 。 | {お客様 Sir}. (I'm) {恐れ入ります very sorry}, {が but} {代わって+いただけます+か could (you) put} the {炊飯器 rice cooker} (on)?
@@ -153,7 +153,7 @@ nishi puzzled
 西> … 今[いま] 、 「 ピッ 」 って 、 口[くち] で 言[い]いました=言う よ ね 。 | ...{今 Just now} (you) {言いました said} "{ピッ beep}" {で with} (your) {口 mouth}, {よ+ね didn't you}?
 * sound rimshot
 * wait .8
-炊飯器> … ばれた ？ | ...(Have I been) {ばれた found out}? | phone
+ユイ> … ばれた ？ | ...(Have I been) {ばれた found out}? | phone
 [kitchen mid] The customer has gone to look for a pen. Beside the rice cooker stands Yui, who is eight, with his phone against her ear.
 yui 110 sweat down,ear hold=phone,r
 + xn2cooker 236 190 130
@@ -179,8 +179,8 @@ yui 258 sweat down,ear hold=phone,r
 - wrong | 本当[ほんとう] の こと を 、 お父様[とうさま] に お伝[つた]え します=する 。 | (I will) {お伝え+します report} the {本当+の true} {こと facts} {に to} {お父様 your father}. | えっ … 。 ピッ 。 ふた が 、 開[あ]いて います=いる 。 | {えっ What}...? {ピッ Beep}. The {ふた lid} {開いて+います is open}.
 &= good | 自分[じぶん] の 声[こえ] で | In Her Own Voice | 私からは with は means "not from me, at least". It keeps the secret, and leaves the door open for her to tell it.
 ^ 「 私[わたし] から は 、 言[い]いません 」 の 「 は 」 は 、 「 ほか の 人[ひと] は 言[い]う か も しれない 」 と いう 意味[いみ] を 含[ふく]みます 。 西[にし] は 、 ユイ が 自分[じぶん] で 話[はな]せる よう に しました 。
-[kitchen mid] Yui stands in front of her father. He has come back with a pen, and has put his phone down on the table.
-papa 248 puzzled
+[kitchen mid] Yui stands in front of her father. He has come back with a pen in his hand.
+papa 248 puzzled hold=pen,r
 yui 92 sweat
 ユイ> … お父[とう]さん 。 また カレー ？ | ...{お父さん Dad}. {カレー Curry} {また again}?
 * wait 1
@@ -220,7 +220,7 @@ papa happy
 * sound sparkle
 * wait 1
 % 木曜日[もくようび] の 一分[いっぷん] | One Minute of Thursday
-[xn2cellar wide] The next day, a Thursday. The customer has rung back, and Nishi has just put the handset down.
+[xn2cellar wide] The next day, a Thursday. Nishi has just finished a call.
 * clock 14:55
 * noise office
 + desk 190 168 128

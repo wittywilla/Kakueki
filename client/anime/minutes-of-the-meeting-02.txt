@@ -254,8 +254,12 @@ fuyuki 150 sad down,ear hold=phone,r
 * wait 1.2
 井口> … 全部[ぜんぶ] 、 見[み]つけた=見つける の 。 | ...(You) {見つけた found} {全部 all} (of them). | phone
 * wait 1
+[xn2minutescall mid] The screen is split down the middle. Fuyuki is in the dark meeting room on the left. On the right is Iguchi, at home, with the phone at her ear.
+fuyuki 80 sad down,ear hold=phone,r
+iguchi 256 gentle down,ear hold=phone,r wear=knit
+* wait .6
 * mark twoyears
-?> 井口 | 二年間[にねんかん] 、 だれ も 、 気[き]づかなかった=気づく の に 。 | {の+に Though} {だれ+も nobody} {気づかなかった noticed} for {二年間 two years}. | 冬木 | phone
+?> 井口 | 二年間[にねんかん] 、 だれ も 、 気[き]づかなかった=気づく の に 。 | {の+に Though} {だれ+も nobody} {気づかなかった noticed} for {二年間 two years}. | 冬木
 - right | 遅[おそ]く=遅い なりました=なる が 、 確[たし]か に 、 読[よ]みました=読む 。 | {遅く+なりました Late}, {が but} (I) have {確か+に certainly} {読みました read} (them).
 - near | 遅[おそ]く=遅い なりました=なる が 、 確[たし]か に 、 読[よ]まれました=読む 。 | {遅く+なりました Late}, {が but} (they) were {確か+に certainly} {読まれました read}. | … だれ に ？ あなた に 、 でしょう ？ | ...{だれ+に By whom}? {あなた+に By you}, {でしょう right}?
 - wrong | 仕事[しごと] が 、 暇[ひま] だった=だ ん です 。 | {仕事 Work} {だった was} {暇 quiet}. | … そう でしょう ね 。 売[う]れて=売れる いません=いる から 。 | ...{そう+でしょう+ね I suppose so}. {から Because} (nothing) {売れて+いません is selling}.
@@ -290,7 +294,7 @@ fuyuki 248 plain down,ear hold=phone,r
 井口> その 字[じ] 、 社長[しゃちょう] の お母様[かあさま] が 、 お書[か]き に なった=なる の 。 | The {社長+の president's} {お母様 mother} {お書き+に+なった wrote} {その those} {字 characters}. | phone
 * wait 1
 冬木> 井口[いぐち]さん 。 明日[あした] 、 倉庫[そうこ] に 、 伺[うかが]って=伺う も いい です か 。 | {井口さん Iguchi}. {いい+です+か May} (I) {伺って come} to the {倉庫 warehouse} {明日 tomorrow}?
-井口> ええ 。 … ああ 、 でも 、 気[き] を つけて=つける ね 。 入[はい]る とき 、 上[うえ] から 、 こま が 落[お]ちて=落ちる くる から 。 | {ええ Yes}. ...{ああ Oh}, {でも but} {気+を+つけて be careful}. {とき When} (you) {入る come in}, {こま tops} {落ちて+くる will fall} {上+から from above}.
+井口> ええ 。 … ああ 、 でも 、 気[き] を つけて=つける ね 。 入[はい]る とき 、 上[うえ] から 、 こま が 落[お]ちて=落ちる くる から 。 | {ええ Yes}. ...{ああ Oh}, {でも but} {気+を+つけて be careful}. {とき When} (you) {入る come in}, {こま tops} {落ちて+くる will fall} {上+から from above}. | off
 * mark door
 * wait 1.2
 [xn2hallnight wide cut=fade] The dark corridor outside. There's light under the meeting room door. The president has been standing by it for some time, with a hand raised to knock.

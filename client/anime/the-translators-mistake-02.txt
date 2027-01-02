@@ -78,10 +78,10 @@ shirase shock
 ogawara cry
 大河原> お 、 お父[とう]さん … ！ | {お父さん F-Father}...!
 * wait .6
-[xn2reception close] Elda's face is perfectly serious. Only one eyebrow moves, and only Shirase can see it.
+[xn2reception close] Elda's face is perfectly serious. Only one eyebrow moves.
 elda C smug
-大河原> 娘[むすめ] に 、 お父[とう]さん と 呼[よ]ばれた=呼ぶ の は 、 何年[なんねん]ぶり だろう … 。 | (It) {だろう must be} {何年ぶり years} (since I was) {呼ばれた+の called} "{お父さん Dad}" {に by} a {娘 daughter}...
-沢渡> 先週[せんしゅう] です 。 お電話[でんわ] で 。 | (It) {です was} {先週 last week}. {で On} the {お電話 phone}.
+大河原> 娘[むすめ] に 、 お父[とう]さん と 呼[よ]ばれた=呼ぶ の は 、 何年[なんねん]ぶり だろう … 。 | (It) {だろう must be} {何年ぶり years} (since I was) {呼ばれた+の called} "{お父さん Dad}" {に by} a {娘 daughter}... | off
+沢渡> 先週[せんしゅう] です 。 お電話[でんわ] で 。 | (It) {です was} {先週 last week}. {で On} the {お電話 phone}. | off
 白瀬> … 楽[たの]しんで=楽しむ いらっしゃる 。 絶対[ぜったい] に 、 楽[たの]しんで=楽しむ いらっしゃる 。 | ...(She) is {楽しんで+いらっしゃる enjoying} (it). (She) is {絶対+に definitely} {楽しんで+いらっしゃる#2 enjoying} (it). | think
 * wait .8
 [tabletop close] Breakfast. In the middle of the table lies a fish that's as black as a shoe. It's still smoking.

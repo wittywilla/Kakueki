@@ -295,7 +295,7 @@ yuge 170 plain
 + xn2tagsred 170 108 176
 ナギ> … 七人目[ななにんめ] って 、 だれ ？ | ...{だれ Who} is the {七人目 seventh person}? | off
 &= next | 屋根[やね] | The Roof
-[xn2bathlobbyone mid] A drop of water falls on Tomizawa's head. He looks up. Another one falls on his nose.
+[xn2bathlobbyone mid] Something has dripped on Tomizawa's head. He isn't pleased.
 * noise none
 tomizawa 170 angry
 * sound water-drops

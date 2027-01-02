@@ -72,7 +72,7 @@ uryu 248 shock feet=slippers
 * sound rimshot
 * titles
 % 手帳[てちょう] なし で | Without a Notebook
-[xn2appraisal wide cut=wipe] Kujō puts the notebook into his vest pocket, and pats it. Uryū's hands don't know what to do with themselves.
+[xn2appraisal wide cut=wipe] Kujō is perfectly calm. Uryū isn't.
 kujo 90 plain feet=slippers
 uryu 250 sweat feet=slippers
 瓜生> 一冊目[いっさつめ] は 、 先生[せんせい] の お言葉[ことば] です 。 二冊目[にさつめ] は 、 その … 翻訳[ほんやく] で 。 | The {一冊目 first notebook} {です is} {先生+の your} {お言葉 words}. The {二冊目 second} (is), {その um}... the {翻訳 translation}.
@@ -124,7 +124,7 @@ emi 248 happy pose=seiza
 = like | みたい means "like". Nothing untrue was said. She heard what she was hoping to hear. | Did the person who sold the jar tell a lie?
 ^ 「 江戸[えど] 時代[じだい] みたい 」 は 、 江戸[えど] 時代[じだい] の もの に 似[に]て いる と いう 意味[いみ] です 。 本当[ほんとう] に 古[ふる]い と は 、 言[い]って いません 。
 % 聞[き]かれた=聞く ら | If You're Asked
-[xn2appraisal close] The customer has stopped smiling. She's leaning forward over the table, and she means it.
+[xn2appraisal close] The customer has stopped smiling. She's leaning forward, and she means it.
 emi C plain
 客> あの 。 … 本物[ほんもの] です か 。 | {あの Um}. ...{です Is} (it) {本物 real}?
 * sound heartbeat
@@ -187,8 +187,9 @@ uryu 170 shock
 * wait 1.2
 瓜生> … 先生[せんせい] ？ | ...{先生 Sir}?
 * wait 1
-[xn2appraisaldusk wide cut=fade] Evening. Kujō puts the notebook back on the table, open at the last page.
+[xn2appraisaldusk wide cut=fade] Evening. Uryū's notebook is back on the table, between the two of them.
 + xn2lowtable 170 198 100
++ xn2notebook 170 164 44
 kujo 90 plain pose=seiza
 uryu 250 puzzled pose=seiza
 * clock 17:30
@@ -245,8 +246,9 @@ uryu 248 sad pose=seiza
 * wait 1
 &= always
 % 探[さが]しもの | Things to Find
-[xn2appraisal wide cut=fade] The next morning. The room is empty. On the low table lies Uryū's notebook.
+[xn2appraisal wide cut=fade] The next morning. There's nobody else in the room. On the low table lies Uryū's notebook.
 + xn2lowtable 180 198 84
++ xn2notebook 180 168 40
 uryu 60 puzzled from=left by=walk feet=slippers
 * clock 9:00
 * noise birds

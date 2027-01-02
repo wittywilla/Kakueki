@@ -74,7 +74,7 @@ katsuragi 248 sweat
 葛城> ドラム は 、 おばあちゃん だ 。 … 「 いい です ね 」 と は 、 言[い]った=言う が 。 | The {ドラム drums} (were) {おばあちゃん Grandma}. ...{が Though} (I) {言った said} "(They) {です are} {いい nice}".
 * titles
 % 家族[かぞく] 会議[かいぎ] | The Family Meeting
-[xn2stuffroom mid cut=wipe] Shizuka puts on her watch. Katsuragi is still sitting on his feet.
+[xn2stuffroom mid cut=wipe] Shizuka is ready to go to work. Katsuragi isn't.
 * noise none
 shizuka 92 plain
 katsuragi 248 tired
@@ -85,7 +85,7 @@ shizuka smug
 * mark tell
 静香> 外[はず]されなかったら=外す 、 遠慮[えんりょ] は しない=する わ よ 。 | {外されなかったら If (we) aren't taken off} (it), (I) {遠慮+は+しない won't hold back}.
 葛城> … 望[のぞ]む ところ だ 。 | ...(That) {だ is} {望む+ところ just what (I) want}.
-カンナ> 二人[ふたり]とも 、 楽[たの]しそう=楽しい 。 | {二人とも Both (of you)} {楽しそう look happy}.
+カンナ> 二人[ふたり]とも 、 楽[たの]しそう=楽しい 。 | {二人とも Both (of you)} {楽しそう look happy}. | off
 katsuragi sweat
 葛城> 楽[たの]しく=楽しい なんか 、 ない 。 | (I'm) {ない not} {楽しく happy} {なんか at all}.
 * wait .6
@@ -93,7 +93,7 @@ katsuragi sweat
 kanna 92 plain hold=xn2notebook,l
 katsuragi 248 puzzled
 カンナ> 次[つぎ] は 、 お迎[むか]え の こと 。 今日[きょう] の 学童[がくどう] は 、 六時[ろくじ] まで 。 | {次 Next} (is) about {お迎え pickup}. {学童 After-school club} is {まで until} {六時 six o'clock} {今日 today}.
-静香> 今日[きょう] は 、 おばあちゃん が 行[い]って=行く くれる 。 | {おばあちゃん Grandma} will {行って+くれる go for (us)} {今日 today}.
+静香> 今日[きょう] は 、 おばあちゃん が 行[い]って=行く くれる 。 | {おばあちゃん Grandma} will {行って+くれる go for (us)} {今日 today}. | off
 * mark pickup
 カンナ> パパ は 、 来[こ]ない=来る の ？ | {来ない+の Won't} {パパ Dad} {来ない come}?
 katsuragi sweat
@@ -168,7 +168,7 @@ katsuragi 84 plain pose=sit face=1
 * wait 1
 * sound phone-buzz
 * wait 1
-[xn2dealroomdusk close] Shizuka looks at her phone under the table. For the first time today, her face says something.
+[xn2dealroomdusk close] Something has buzzed. For the first time today, Shizuka's face says something.
 shizuka C shock wear=suit
 * mark grandma
 静香> … おばあちゃん 、 腰[こし] が 痛[いた]くて=痛い 、 行[い]けない=行く って 。 | ...{おばあちゃん Grandma} {って says} (her) {腰 back} {痛くて hurts} and (she) {行けない can't go}.
@@ -283,7 +283,7 @@ shizuka smug
 静香> あら 。 一個[いっこ] 、 三千円[さんぜんえん] よ 。 一円[いちえん] も 引[ひ]かない=引く 。 | {あら Oh}? (They're) {三千円 three thousand yen} {一個 each}. (I) {引かない won't take off} {一円+も even one yen}.
 shizuka offR by=walk
 * wait .8
-[xn2stuffroom mid] As soon as Shizuka has gone, Kanna pulls a second folder out of her hoodie. This one is blue.
+[xn2stuffroom mid] The moment the two of them are alone, Kanna pulls a second folder out of her hoodie. This one is blue.
 kanna 92 smug hold=xn2bluebinder,both
 katsuragi 248 puzzled
 * wait 1
@@ -293,7 +293,7 @@ katsuragi 248 puzzled
 * mark blue
 葛城> … 「 ママ 対策[たいさく] 」 … ！ ？ | ..."{対策 How to handle} {ママ Mom}"...?! | off
 * wait 1
-[xn2stuffroom mid] Katsuragi looks at the door. He lowers his voice.
+[xn2stuffroom mid] Katsuragi lowers his voice.
 kanna 92 plain hold=xn2bluebinder,both
 katsuragi 248 sweat
 葛城> … いくら だ 。 | {いくら How much} {だ is} (it)?
@@ -319,7 +319,7 @@ shizuka 248 smug wear=suit
 &= next | 最初[さいしょ] の 数字[すうじ] | The First Number
 [xn2stuffroom mid] Kanna holds out a picture of a dog. It's so big that only the head has fitted on the paper.
 * noise none
-kanna 92 happy
+kanna 92 happy hold=xn2bigdog,both
 katsuragi 248 shock
 カンナ> 先[さき] に 、 数字[すうじ] を 言[い]う ね 。 五十[ごじゅっ]キロ 。 | (I) will {言う say} a {数字 number} {先+に first}. {五十キロ Fifty kilograms}.
 ? 部長[ぶちょう] は 、 なぜ 「 好都合[こうつごう] だ 」 と 言[い]った=言う の です か 。 | 夫婦[ふうふ] なら 、 相手[あいて] の 弱[よわ]い ところ が わかる と 思[おも]った=思う から です 。 | 夫婦[ふうふ] なら 、 会議[かいぎ] が 早[はや]く=早い 終[お]わる と 思[おも]った=思う から です 。 | 枕[まくら] の 値段[ねだん] を 、 もう 知[し]って=知る いた=いる から です 。

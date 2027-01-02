@@ -92,9 +92,9 @@ bando sweat
 * mark list
 * wait 1
 石丸> 坂東[ばんどう]さん と 、 緒方[おがた]さん 。 … お二人[ふたり] だけ 。 | {坂東さん Bandō} {と and} {緒方さん Ogata}. ...{だけ Only} the {お二人 two of you}. | off
-[xn2nurses mid] Bandō puts down his cup without drinking from it.
+[xn2nurses mid] Bandō has a paper cup in his hand. He isn't drinking it.
 ishimaru 92 plain wear=scrubs
-bando 248 plain wear=scrubs
+bando 248 plain wear=scrubs down,hold hold=papercuphot,r
 * mark nurses
 坂東> あの 夜[よる] は ね 、 九百一[きゅうひゃくいち] の 患者[かんじゃ]さん が 急変[きゅうへん] して 、 二人[ふたり] とも 、 朝[あさ] まで そこ を 離[はな]れられなかった=離れる ん だ 。 … もう 、 退院[たいいん] した=する けど ね 。 | {あの That} {夜 night}, the {患者さん patient} in {九百一 901} {急変 took a sudden turn for the worse}, and {二人+とも both of us} {離れられなかった couldn't leave} {そこ there} {まで until} {朝 morning}. ...(They) have {もう already} {退院+した gone home}, {けど+ね though}.
 石丸> では 、 九百八[きゅうひゃくはち] に は … 。 | {では Then} in {九百八 908}...
@@ -231,7 +231,7 @@ ishimaru 176 plain wear=scrubs
 石丸> 「 お心当[こころあ]たり=心当たり の 方[かた] へ 。 どうぞ 、 お持[も]ち ください 。 」 | {へ To} the {方 person} {お心当たり+の who has an idea what this is}. {どうぞ Please} {お持ち+ください take (it)}. | think
 ishimaru offL by=walk
 * wait 1.2
-[xn2nurses wide] The empty desk, the lamp and the envelope. From somewhere in the corridor comes a sound.
+[xn2nurses wide] The empty desk, the lamp and the envelope. From somewhere outside comes a sound.
 * noise none
 + xn2longdesk 170 168 128
 + xn2thanks 236 146 34

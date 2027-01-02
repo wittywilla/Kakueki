@@ -140,7 +140,7 @@ rikukun 248 happy
 永瀬> こんな に きちんと した=する ひげ 、 ある ？ | {ある Are there} {ひげ whiskers} {こんな+に this} {きちんと+した tidy}?
 リク> きちんと した=する 魚[さかな] な ん だ よ 。 | (It) {な is} a {きちんと+した tidy} {魚 fish}.
 * wait .8
-[xn2hillvillage mid] Sugimori has come out of his gate. He looks at the jar for a little too long.
+[xn2hillvillage mid] Sugimori has come out of his house. He looks at the jar for a little too long.
 mio 92 puzzled hold=xn2bristle,r
 sugimori 248 plain from=right by=walk
 杉森> … ほう 。 立派[りっぱ] な ひげ だ 。 | ...{ほう Oh}. (They) {だ are} {立派+な splendid} {ひげ whiskers}.
@@ -220,7 +220,7 @@ numata 248 plain
 mio sad
 * wait 1
 % 倉庫[そうこ] の 中[なか] | Inside the Storeroom
-[xn2damofficenight wide cut=fade] Nearly midnight. Nagase has come back for her phone. The steel door of the storeroom is standing open.
+[xn2damofficenight wide cut=fade] Nearly midnight. Nagase has come back to the office. The steel door of the storeroom is standing open.
 * clock 23:50
 * noise none
 mio 90 puzzled from=left by=walk

@@ -86,7 +86,7 @@ boss sweat
 課長> … ところ で 、 そろそろ 、 布団[ふとん] を 干[ほ]したい=干す ん だ が 。 明日[あした] の 天気[てんき] は ？ | ...{ところ+で By the way}, (I) {干したい would like to air} (my) {布団 futon} {そろそろ soon}. {明日+の Tomorrow's} {天気 weather}?
 長沢> 課長[かちょう] 。 あれ は 、 天気予報[てんきよほう] で は ありません=ある 。 | {課長 Chief}. {あれ That} {で+は+ありません isn't} a {天気予報 weather forecast}.
 % 海[うみ] は 、 晴[は]れ=晴れる | The Sea Is Clear
-[xn2railsshut wide cut=fade] Saturday morning at the crossing. The bar is down. Chika has no school bag today, but she hasn't missed the 7:50. Nagasawa is in ordinary clothes.
+[xn2railsshut wide cut=fade] Saturday morning at the crossing. The bar is down. Chika is in a yellow T-shirt today, and she hasn't missed the 7:50. Nagasawa is in ordinary clothes.
 * clock 7:50
 * noise birds
 + xn2bar 62 146 100 back
@@ -215,8 +215,8 @@ nagasawa 92 plain
 - wrong | そう です ね 。 消[け]しましょう=消す 。 | {そう+です+ね Yes}. {消しましょう Let's delete} (it). | … です よ ね 。 はい 。 消[け]しました=消す 。 | ...{です+よ+ね Right}. {はい Yes}. (I) {消しました deleted} (it).
 &= good | 海[うみ] に 合[あ]う 声[こえ] | A Voice That Suits the Sea | 〜とは思いません says no firmly and kindly. Then Nagasawa gives a reason she can check for herself, and that's worth more than "it's fine".
 ^ 「 変[へん] だ とは 思[おも]いません 」 と はっきり 否定[ひてい] して 、 理由[りゆう] も 伝[つた]えて います 。 「 大丈夫[だいじょうぶ] 」 と だけ 言[い]う より 、 信[しん]じやすい です 。
-[xn2beachstop mid] Chika looks at the phone for a while, and then puts it away in her pocket without deleting anything.
-akari 248 plain wear=summer
+[xn2beachstop mid] Chika is holding her phone. She hasn't deleted anything.
+akari 248 plain wear=summer hold=phone,r down,hold
 nagasawa 92 happy
 * wait .8
 千佳> … じゃあ 、 一応[いちおう] 、 取[と]って=取る おきます=おく 。 一応[いちおう] です よ ！ | ...{じゃあ Then} (I) will {取って+おきます keep} (it), {一応 just in case}. {一応#2 Just in case}, {よ mind you}!
@@ -235,7 +235,7 @@ akari happy
 * wait .8
 &= always
 % 写真[しゃしん] の 外[そと] の 人[ひと] | The Person Outside the Picture
-[xn2beachstop wide] Before the train comes. Chika is beside the name board, pointing at something on the back of it.
+[xn2beachstop wide] A little later. Chika is beside the name board, pointing at something on the back of it.
 * clock 12:30
 * noise waves
 + xn2stopsign 64 132 66 back
@@ -250,7 +250,7 @@ nagasawa 250 plain
 長沢> … 紺色[こんいろ] の 袖[そで] 。 もう 一人[ひとり] 、 いる 。 | ...A {紺色+の navy blue} {袖 sleeve}. There {いる is} {もう+一人 one more person}. | off
 長沢> 写真[しゃしん] を 撮[と]った=撮る 人[ひと] も 入[い]れる と 、 三人[さんにん] です ね 。 | With the {人 person} who {撮った took} the {写真 picture}, (that) {です is} {三人 three people}. | off
 * wait 1.2
-[xn2beachstop close] Chika is smiling at the picture.
+[xn2beachstop close] Chika is smiling.
 akari C happy wear=summer
 * noise waves
 千佳> 何[なに] が 、 そんな に おかしかった=おかしい の かなあ 。 | (I) {かなあ wonder} {何 what} was {そんな+に so} {おかしかった funny}.
