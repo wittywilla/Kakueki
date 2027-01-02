@@ -29,7 +29,7 @@ momo 250 sweat k=.9
 + xn5btree 262 188 104
 ゆい> こんにちは 。 | {こんにちは Hello}.
 * wait 1
-もも> … いません=いる 。 | ...I'm {いません not here}.
+もも> … いません=いる 。 | ...(I) {いません am not here}.
 * sound cricket
 * wait 1
 yui laugh
@@ -37,55 +37,55 @@ yui laugh
 * noise birds
 yui 92 happy g=256 down,hold hold=xn5bstrawhat,r,80
 momo 250 sad g=256
-?> もも | … それ は 、 だれ の 帽子[ぼうし] です か 。 | ...{だれ+の Whose} {帽子 hat} is {それ that}? | ゆい
-- right | もも さん の です 。 | It's {もも Momo}'s.
-- near | もも さん です 。 | It's {もも Momo}. | 帽子[ぼうし] は 、 もも じゃ ない です 。 もも は … わたし です 。 | The {帽子 hat} {じゃ+ない isn't} {もも Momo}. {もも#2 Momo} is... {わたし me}.
-- wrong | わたし の です 。 | It's {わたし+の mine}. | でも … 名前[なまえ] が 、 あります=ある よ 。 | {でも But}... {あります there's} a {名前 name} in it.
+?> もも | … それ は 、 だれ の 帽子[ぼうし] です か 。 | ...{だれ+の Whose} {帽子 hat} {です is} {それ that}? | ゆい
+- right | もも さん の です 。 | (It) {です is} {もも Momo}'s.
+- near | もも さん です 。 | (It) {です is} {もも Momo}. | 帽子[ぼうし] は 、 もも じゃ ない です 。 もも は … わたし です 。 | The {帽子 hat} {じゃ+ない+です isn't} {もも Momo}. {もも#2 Momo}... {です#2 is} {わたし me}.
+- wrong | わたし の です 。 | (It) {です is} {わたし+の mine}. | でも … 名前[なまえ] が 、 あります=ある よ 。 | {でも But}... {あります there's} a {名前 name} (in it).
 [xn5btwo mid missed=1] Yui wishes she could say that again.
 yui 92 sweat g=256 down,hold hold=xn5bstrawhat,r,80
 momo 250 plain g=256
-ゆい> あっ … 。 はい 、 もも さん の です ね 。 | {あっ Oh}... {はい Yes}, it's {もも Momo}'s, isn't it?
+ゆい> あっ … 。 はい 、 もも さん の です ね 。 | {あっ Oh}... {はい Yes}, (it) {です is} {もも Momo}'s, right?
 * wait .6
 [xn5btwo wide] Momo has her hat on again. It's easier to talk from under it.
 * noise birds
 kai 60 happy
 yui 116 happy
 momo 256 happy hat=sun
-れん> この 手紙[てがみ] も 、 もも さん の です か 。 | Is {この this} {手紙 letter} yours, {も too}?
+れん> この 手紙[てがみ] も 、 もも さん の です か 。 | {もも Momo}, {です is} {この this} {手紙 letter} {の yours}, {も too}?
 momo shock hat=sun
 * wait 1
 momo sad hat=sun
-もも> … はい 。 わたし が 、 書[か]きました=書く 。 | ...{はい Yes}. {わたし I} {書きました wrote} it.
+もも> … はい 。 わたし が 、 書[か]きました=書く 。 | ...{はい Yes}. {わたし I} {書きました wrote} (it).
 * titles
 % わたし の 右[みぎ] | My Right
 [xn5btwo mid] Yui holds out the letter.
 * noise birds
 yui 92 plain g=256 down,hold hold=xn5bletter,r,90
 momo 250 sad hat=sun g=256
-ゆい> だれ に です か 。 | {だれ Who}'s it for?
-もも> … 名前[なまえ] が 、 わかりません=わかる 。 | ...{わかりません I don't know} her {名前 name}.
-もも> わたし の うち から 見[み]て=見る 、 右[みぎ] の うち です 。 | The {うち#2 house} on the {右 right}... {見て seen} {から from} {わたし+の my} {うち house}.
+ゆい> だれ に です か 。 | {だれ Who} {です is} (it) {に for}?
+もも> … 名前[なまえ] が 、 わかりません=わかる 。 | ...(I) {わかりません don't know} (her) {名前 name}.
+もも> わたし の うち から 見[み]て=見る 、 右[みぎ] の うち です 。 | (It) {です is} the {うち#2 house} on the {右 right}, {見て seen} {から from} {わたし+の my} {うち house}.
 * mark fromme
 * wait 1
 yui shock
-ゆい> もも さん の 右[みぎ] ！ | {もも Momo}'s {右 right}!
+ゆい> もも さん の 右[みぎ] ！ | {の Your} {右 right}, {もも Momo}!
 [xn5btwo wide] Yui and Ren stare at each other. A whole week of doors goes through their heads.
 * noise birds
 kai 110 shock
 yui 196 shock
-れん> … わたし の 右[みぎ] じゃ ない です 。 | ...It {じゃ+ない isn't} {わたし+の my} {右 right}.
-ゆい> … わたし の 右[みぎ] でも ない です 。 | ...It isn't {わたし+の my} {右 right}, either.
+れん> … わたし の 右[みぎ] じゃ ない です 。 | ...(It) {じゃ+ない+です isn't} {わたし+の my} {右 right}.
+ゆい> … わたし の 右[みぎ] でも ない です 。 | ...(It) {ない+です isn't} {わたし+の my} {右 right}, {でも either}.
 * sound rimshot
 * wait .8
 yui happy
-ゆい> もも さん の うち へ 、 行[い]きましょう=行く ！ | {行きましょう Let's go} to {もも Momo}'s {うち house}!
+ゆい> もも さん の うち へ 、 行[い]きましょう=行く ！ | {行きましょう Let's go} to {の your} {うち house}, {もも Momo}!
 % 窓[まど] | The Window
 [xn5bmomoroom wide] Momo's room, across the street. Through the window there are two houses. Momo stands to one side.
 * noise home
 momo 290 plain hat=sun
 yui 60 puzzled
 kai 110 puzzled
-もも> わたし は 、 毎日[まいにち] 、 ここ から 、 見[み]て=見る いました=いる 。 | {わたし I} was {見て looking} out {から from} {ここ here} {毎日 every day}.
+もも> わたし は 、 毎日[まいにち] 、 ここ から 、 見[み]て=見る いました=いる 。 | {わたし I} {見て+いました was looking} {から from} {ここ here} {毎日 every day}.
 もも> 右[みぎ] の うち に 、 女[おんな] の 子[こ] が 、 います=いる 。 | {います There's} {女+の#2+子 a girl} in the {うち house} on the {右 right}.
 * wait .8
 [xn5bmomoroom mid] Yui goes and stands right where Momo was standing. She looks out. There's a yellow ball beside the house on the right.
@@ -93,19 +93,19 @@ kai 110 puzzled
 yui 170 puzzled back=1 g=262
 momo 54 plain hat=sun g=262
 * wait 1.6
-?> もも | … 右[みぎ] の うち は 、 だれ の うち です か 。 | ...{だれ+の#2 Whose} {うち house} is the one on the {右 right}? | ゆい
-- right | わたし の うち です ！ | It's {わたし+の my} {うち house}!
-- near | あなた の うち です ！ | It's {あなた+の your} {うち house}! | わたし の うち は 、 ここ です よ 。 | {わたし+の My} {うち house} is {ここ this} one.
-- wrong | サムエル さん の うち です 。 | It's Mr. {サムエル Samuel}'s {うち house}. | いいえ … 。 もう 一度[いちど] 、 見[み]て=見る ください 。 | {いいえ No}... {見て+ください Please look} {もう+一度 one more time}.
-&= good | わたし の うち です | My House | They'd knocked at every door but one. わたしのうち: it was hers the whole time.
+?> もも | … 右[みぎ] の うち は 、 だれ の うち です か 。 | ...{だれ+の#2 Whose} {うち#2 house} {です is} the {うち house} on the {右 right}? | ゆい
+- right | わたし の うち です ！ | (It) {です is} {わたし+の my} {うち house}!
+- near | あなた の うち です ！ | (It) {です is} {あなた+の your} {うち house}! | わたし の うち は 、 ここ です よ 。 | {わたし+の My} {うち house} {です is} {ここ here}.
+- wrong | サムエル さん の うち です 。 | (It) {です is} Mr. {サムエル Samuel}'s {うち house}. | いいえ … 。 もう 一度[いちど] 、 見[み]て=見る ください 。 | {いいえ No}... {見て+ください Please look} {もう+一度 one more time}.
+&= good | わたし の うち です | My House | They'd asked all along the street. わたしのうち: it was hers the whole time.
 ^ ゆい さん は 、 自分[じぶん] の うち を 忘[わす]れて いました 。
 [xn5bmomoroom mid] Yui turns around slowly. Ren's mouth is open.
 * noise none
 yui 92 shock g=256
 kai 250 shock g=256
-ゆい> … わたし の 、 手紙[てがみ] です か 。 | ...Is it {わたし+の my} {手紙 letter}?
+ゆい> … わたし の 、 手紙[てがみ] です か 。 | ...{です Is} (it) {わたし+の my} {手紙 letter}?
 * wait 1.2
-れん> … 簡単[かんたん] です ね 。 | ...{簡単 Easy}, isn't it?
+れん> … 簡単[かんたん] です ね 。 | ...{簡単 Easy}, huh?
 * sound rimshot
 * wait .8
 &= oops | だれ も いません=いる | There's Nobody In | わたしのうち is "my house", and あなたのうち is "your house". Yui had to go and knock to be sure.
@@ -114,16 +114,16 @@ kai 250 shock g=256
 * noise birds
 yui 130 plain from=left by=run in=1
 kai 50 puzzled
++ xn5bball 196 186 90
 * sound knock
 * wait 1.4
-ゆい> だれ も 、 いません=いる ！ | There's {だれ+も nobody} in!
+ゆい> だれ も 、 いません=いる ！ | {だれ+も+いません There's nobody in}!
 * wait .8
-れん> … ゆい さん の うち です よ 。 | ...{ゆい Yui}, this is your {うち house}.
-yui shock
-* sound record-scratch
+れん> … ゆい さん の うち です よ 。 | ...(It) {です is} {の your} {うち house}, {ゆい Yui}.
+yui sweat
 * wait 1.2
 &= always
-% はじめて の 手紙[てがみ] | Her First Letter
+% はじめて の 手紙[てがみ] | A First Letter
 [tabletop close] The letter, open at last. There's a small straw hat drawn on it. It says: Please be my friend. Momo.
 * noise none
 * sound paper
@@ -134,7 +134,7 @@ yui shock
 * noise home
 yui 92 cry g=256
 momo 250 sad hat=sun g=256
-ゆい> はじめて です 。 わたし に 、 手紙[てがみ] … 。 | It's {はじめて the first time}. A {手紙 letter} for {わたし me}...
+ゆい> はじめて です 。 わたし に 、 手紙[てがみ] … 。 | (It) {です is} {はじめて the first time}. A {手紙 letter} {に for} {わたし me}...
 * wait 1
 yui laugh
 ゆい> はい ！ | {はい Yes}!
@@ -151,9 +151,9 @@ yui 104 happy k=.8
 momo 156 happy hat=sun k=.8
 kai 206 happy k=.8
 hayato 284 sad wear=work hat=cap pose=bow k=.8
-はやと> ごめん なさい ！ 手紙[てがみ] は 、 わたし が 、 落[お]としました=落とす ！ | {ごめん+なさい I'm sorry}! {わたし I}'m the one who {落としました dropped} the {手紙 letter}!
+はやと> ごめん なさい ！ 手紙[てがみ] は 、 わたし が 、 落[お]としました=落とす ！ | {ごめん+なさい I'm sorry}! {わたし I} {落としました dropped} the {手紙 letter}!
 * wait .6
-サムエルさん> いい です よ 。 わたし も 、 手紙[てがみ] を 、 もらいました=もらう 。 | That's {いい all right}. {わたし I} {もらいました got} a {手紙 letter}, {も too}.
+サムエルさん> いい です よ 。 わたし も 、 手紙[てがみ] を 、 もらいました=もらう 。 | (That) {です is} {いい all right}. {わたし I} {もらいました got} a {手紙 letter}, {も too}.
 hayato shock pose=none
 * wait .8
 [xn5btwo wide] Yui, Momo and Ren stand side by side, all facing the same way. They all point.
@@ -174,7 +174,7 @@ yui 60 shock
 kai 116 shock
 + xn5bletter 176 176 70
 + xn5bstrawhat 250 176 90
-ゆい> 手紙[てがみ] と 帽子[ぼうし] 、 字[じ] が 、 同[おな]じ です ！ | The {手紙 letter} {と and} the {帽子 hat} have {同じ the same} {字 handwriting}!
+ゆい> 手紙[てがみ] と 帽子[ぼうし] 、 字[じ] が 、 同[おな]じ です ！ | The {手紙 letter} {と and} the {帽子 hat}: the {字 handwriting} {です is} {同じ the same}!
 &= next | 左[ひだり] の うち へ | To the House on the Left
 [xn5btwo wide] The next week. The mail carrier runs up with another wet letter. Yui, Momo and Ren can't believe it.
 * noise birds
@@ -182,10 +182,10 @@ yui 40 shock
 momo 92 shock hat=sun
 kai 144 shock
 hayato 262 sweat hold=xn5bletter,l,80 wear=work hat=cap
-はやと> すみません ！ 「 左[ひだり] の うち へ 」 … 。 | {すみません Excuse me}! It says, "To the {うち house} on the {左 left}"...
+はやと> すみません ！ 「 左[ひだり] の うち へ 」 … 。 | {すみません Excuse me}! "To the {うち house} on the {左 left}"...
 ? もも さん の 手紙[てがみ] は 、 だれ に です か 。 | ゆい さん に | れん くん に | サムエル さん に
-= fromme | Momo didn't know her name. She only knew the house on the right, seen from her own window. | Who was Momo's letter for?
-^ もも さん の 窓[まど] から 、 右[みぎ] の うち は 、 ゆい さん の うち です 。
+= fromme | Momo didn't know her name. She only knew the house on the right, seen from her own window. The name the rain washed off was Momo's own. | Who was Momo's letter for?
+^ もも さん の 窓[まど] から 、 右[みぎ] の うち は 、 ゆい さん の うち です 。 消[き]えた 名前[なまえ] は 、 「 もも 」 です 。
 ? 手紙[てがみ] に 、 何[なん] と 書[か]いて=書く ありました=ある か 。 | 友達[ともだち] に なって=なる ください 。 | 帽子[ぼうし] を 見[み]て=見る ください 。 | うち へ 帰[かえ]って=帰る ください 。
 = friend | 友達になってください: please be my friend. | What did the letter say?
 ^ もも さん は 、 友達[ともだち] が ほしかった です 。

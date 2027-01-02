@@ -1,4 +1,4 @@
-# a-n5-mly-3 | N5 | まっすぐ 行[い]って=行く ください | Straight On, Please
+# a-n5-mly-3 | N5 | まっすぐ 行[い]って=行く ください | Please Go Straight
 @ kind anime
 @ series my-left-your-right 3
 @ subtitles on
@@ -31,10 +31,10 @@ kofi 236 dizzy hold,hold hold=xn5bmapdown,both,50
 * wait 1
 yui 40 happy from=left by=walk in=1.8
 kai 96 happy from=left by=walk in=2
-ゆい> すみません 。 右[みぎ] の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where}'s the {うち house} on the {右 right}?
+ゆい> すみません 。 右[みぎ] の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where} {です is} the {うち house} on the {右 right}?
 * wait .6
 kofi shock
-コフィさん> すみません 。 わたし の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where}'s my {うち house}?
+コフィさん> すみません 。 わたし の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where} {です is} {わたし+の my} {うち house}?
 * wait 1.2
 yui puzzled
 kai puzzled
@@ -44,10 +44,10 @@ kai puzzled
 * noise birds
 kofi 240 sad hold,hold hold=xn5bmapdown,both,50
 kai 92 puzzled g=256
-コフィさん> 昨日[きのう] 、 この 町[まち] に 来[き]ました=来る 。 | I {来ました came} to {この this} {町 town} {昨日 yesterday}.
-コフィさん> うち が 、 みんな 、 同[おな]じ です 。 … 一時間[いちじかん] 、 歩[ある]きました=歩く 。 | The {うち houses} are {みんな all} {同じ the same}. ...I've been {歩きました walking} for {一時間 an hour}.
+コフィさん> コフィ です 。 昨日[きのう] 、 この 町[まち] に 来[き]ました=来る 。 | (I) {です am} {コフィ Kofi}. (I) {来ました came} to {この this} {町 town} {昨日 yesterday}.
+コフィさん> うち が 、 みんな 、 同[おな]じ です 。 … 一時間[いちじかん] 、 歩[ある]きました=歩く 。 | The {うち houses} {です are} {みんな all} {同じ the same}. ...(I) {歩きました have been walking} for {一時間 an hour}.
 kai proud
-れん> 大丈夫[だいじょうぶ] です 。 簡単[かんたん] です ！ | {大丈夫 Don't worry}. It's {簡単 easy}!
+れん> 大丈夫[だいじょうぶ] です 。 簡単[かんたん] です ！ | {大丈夫 No problem}. {簡単 Easy}!
 * titles
 % 右[みぎ] 、 右[みぎ] 、 右[みぎ] 、 右[みぎ] | Right, Right, Right, Right
 [xn5bcrossing wide] A corner with a tree. Ren has his back to us. He points the way, very sure of himself. Kofi listens and nods.
@@ -55,18 +55,18 @@ kai proud
 kai 70 proud down,out back=1
 kofi 190 happy
 + xn5btree 300 158 90
-れん> まっすぐ 行[い]って=行く 、 右[みぎ] に 曲[ま]がって=曲がる ください 。 | Go {まっすぐ straight}, then {曲がって turn} {右 right}.
+れん> まっすぐ 行[い]って=行く 、 右[みぎ] に 曲[ま]がって=曲がる ください 。 | {ください Please} {行って go} {まっすぐ straight}, then {曲がって turn} {右 right}.
 + xn5bmigir 104 34 90
 * sound pop
 kofi happy
 コフィさん> まっすぐ 。 右[みぎ] 。 | {まっすぐ Straight}. {右 Right}.
-れん> また 、 右[みぎ] 。 また 、 右[みぎ] 。 また 、 右[みぎ] ！ | {右 Right} {また again}. {右#2 Right} {また#2 again}. And {右#3 right} {また#3 again}!
+れん> また 、 右[みぎ] 。 また 、 右[みぎ] 。 また 、 右[みぎ] ！ | {また Again}, {右 right}. {また#2 Again}, {右#2 right}. {また#3 Again}, {右#3 right}!
 * sound pop
 * wait .3
 * sound pop
 * wait .3
 * sound pop
-コフィさん> はい ！ ありがとう ！ | Got it! {ありがとう Thank you}!
+コフィさん> はい ！ ありがとう ！ | {はい Yes}! {ありがとう Thank you}!
 kofi offR by=walk in=2
 * wait .6
 [xn5bcrossing wide] The same corner with the same tree. Yui and Ren wait, looking the way Kofi went.
@@ -84,7 +84,7 @@ kofi shock
 kai shock
 * wait .8
 yui puzzled
-ゆい> れん くん 。 右[みぎ] 、 右[みぎ] 、 右[みぎ] 、 右[みぎ] は … ここ です 。 | {れん Ren}. {右 Right}, {右#2 right}, {右#3 right}, {右#4 right} is... {ここ here}.
+ゆい> れん くん 。 右[みぎ] 、 右[みぎ] 、 右[みぎ] 、 右[みぎ] は … ここ です 。 | {れん Ren}. {右 Right}, {右#2 right}, {右#3 right}, {右#4 right}... {です is} {ここ here}.
 * mark four
 * sound sad-sting
 * wait .8
@@ -94,22 +94,22 @@ yui puzzled
 + xn5btree 34 196 130 back
 yui 92 plain g=256
 kofi 240 sad
-ゆい> コフィ さん 。 うち の 前[まえ] に 、 何[なに] が 、 あります=ある か 。 | {コフィ Kofi}, {何 what}'s {前 in front} of your {うち house}?
+ゆい> コフィ さん 。 うち の 前[まえ] に 、 何[なに] が 、 あります=ある か 。 | {コフィ Kofi}, {何 what} {あります is there} {前 in front} of (your) {うち house}?
 * wait .8
 kofi puzzled
 * mark tree
-コフィさん> うーん 。 窓[まど] から 、 大[おお]きい 木[き] が 、 見[み]えます=見える 。 | {うーん Hmm}. I {見えます can see} a {大きい big} {木 tree} {から from} my {窓 window}.
+コフィさん> うーん 。 窓[まど] から 、 大[おお]きい 木[き] が 、 見[み]えます=見える 。 | {うーん Hmm}. (I) {見えます can see} a {大きい big} {木 tree} {から from} the {窓 window}.
 yui happy
 * sound sparkle
-?> コフィさん | 木[き] は 、 どこ に あります=ある か 。 | {どこ Where}'s the {木 tree}? | ゆい
-- right | あそこ に あります=ある 。 大[おお]きい です ね 。 | It's {あそこ over there}. It's {大きい big}, isn't it?
-- near | あそこ に います=いる 。 大[おお]きい です ね 。 | It's {あそこ over there}. It's {大きい big}, isn't it? | 「 います=いる 」 ？ 木[き] は 、 歩[ある]きません=歩く よ 。 | います? {木 Trees} don't walk, you know.
-- wrong | 木[き] は 、 ありません=ある 。 | {ありません There's no} {木 tree}. | … 後[うし]ろ の は 、 何[なん] です か 。 | ...Then {何 what}'s that {後ろ behind} you?
+?> コフィさん | 木[き] は 、 どこ に あります=ある か 。 | {どこ Where} {あります is} the {木 tree}? | ゆい
+- right | あそこ に あります=ある 。 大[おお]きい です ね 。 | (It) {あります is} {あそこ over there}. (It) {です is} {大きい big}, right?
+- near | あそこ に います=いる 。 大[おお]きい です ね 。 | (It) {います is} {あそこ over there}. (It) {です is} {大きい big}, right? | 「 います=いる 」 ？ 木[き] は 、 歩[ある]きません=歩く よ 。 | います? {木 Trees} {歩きません don't walk}, you know.
+- wrong | 木[き] は 、 ありません=ある 。 | {ありません There's no} {木 tree}. | … 後[うし]ろ の は 、 何[なん] です か 。 | ...{何 What} {です is} the {の one} {後ろ behind} (you)?
 [xn5bcrossing mid missed=1] Kofi keeps a very careful eye on the tree, in case it walks away.
 kofi 120 puzzled
 + xn5btree 262 210 150
-コフィさん> … 木[き] さん 。 そこ に 、 いて=いる ください 。 | ...{木 Tree}. {ください Please} stay {そこ there}.
-ゆい> 木[き] は 、 「 あります=ある 」 です よ 。 | It's あります for a {木 tree}, you know. | off
+コフィさん> … 木[き] さん 。 そこ に 、 いて=いる ください 。 | ...{木 Tree}. {いて+ください Please stay} {そこ there}.
+ゆい> 木[き] は 、 「 あります=ある 」 です よ 。 | For a {木 tree}, (it) {です is} あります, you know. | off
 * wait 1
 [xn5bcrossing wide] The three of them stand under the big tree, with their backs to it, and look straight ahead.
 * noise wind
@@ -117,7 +117,7 @@ kofi 120 puzzled
 yui 84 plain
 kofi 176 plain
 kai 262 plain
-ゆい> ここ から 、 まっすぐ 、 見[み]て=見る ください 。 | {見て+ください Look} {まっすぐ straight ahead} {から from} {ここ here}.
+ゆい> ここ から 、 まっすぐ 、 見[み]て=見る ください 。 | {ください Please} {見て look} {まっすぐ straight ahead} {から from} {ここ here}.
 * wait 1
 kofi shock
 コフィさん> … あっ 。 | ...{あっ Oh}.
@@ -126,7 +126,7 @@ kofi shock
 * noise wind
 * wait 1.2
 * sound sparkle
-コフィさん> … わたし の うち です 。 | ...That's {わたし+の my} {うち house}. | off
+コフィさん> … わたし の うち です 。 | ...(It) {です is} {わたし+の my} {うち house}. | off
 * wait .8
 [xn5bdoorplain wide] Kofi is at the door of the house with the key in his hand, and then he stops.
 * noise birds
@@ -136,10 +136,10 @@ kofi 296 happy hold=key,l,60
 * wait .8
 kofi sweat
 * wait .6
-?> コフィさん | 明日[あした] は 、 わかりません=わかる 。 何[なに] を 見[み]ましょう=見る か 。 | I {わかりません won't know} it {明日 tomorrow}. {何 What} should I {見ましょう look} for? | ゆい
-- right | 木[き] を 見[み]て=見る ください 。 うち は 、 木[き] の 前[まえ] です 。 | {見て+ください Look} for the {木 tree}. Your {うち house} is {前 in front} of the {木#2 tree}.
-- near | 木[き] を 見[み]て=見る ください 。 うち は 、 木[き] の 上[うえ] です 。 | {見て+ください Look} for the {木 tree}. Your {うち house} is on {上 top} of the {木#2 tree}. | 木[き] の 上[うえ] ！ … 鳥[とり] の うち です ね 。 | On {上 top} of the {木 tree}! ...That's a {鳥 bird}'s {うち house}.
-- wrong | 青[あお]い うち を 見[み]て=見る ください 。 | {見て+ください Look} for the {青い blue} {うち house}. | みんな 、 青[あお]い です よ ！ | They're {みんな all} {青い blue}!
+?> コフィさん | 明日[あした] は 、 わかりません=わかる 。 何[なに] を 見[み]ましょう=見る か 。 | {明日 Tomorrow}, (I) {わかりません won't know}. {何 What} should (I) {見ましょう look for}? | ゆい
+- right | 木[き] を 見[み]て=見る ください 。 うち は 、 木[き] の 前[まえ] です 。 | {ください Please} {見て look for} the {木 tree}. The {うち house} {です is} {前 in front} of the {木#2 tree}.
+- near | 木[き] を 見[み]て=見る ください 。 うち は 、 木[き] の 上[うえ] です 。 | {ください Please} {見て look for} the {木 tree}. The {うち house} {です is} on {上 top} of the {木#2 tree}. | 木[き] の 上[うえ] ！ … 鳥[とり] の うち です ね 。 | On {上 top} of the {木 tree}! ...A {鳥 bird}'s {うち house}, right?
+- wrong | 青[あお]い うち を 見[み]て=見る ください 。 | {ください Please} {見て look for} the {青い blue} {うち house}. | みんな 、 青[あお]い です よ ！ | (They) {です are} {みんな all} {青い blue}!
 &= good | 木[き] の 前[まえ] の うち | The House in Front of the Tree | 木の前 is "in front of the tree". One fixed thing is worth more than ten rights and lefts.
 ^ 右[みぎ] と 左[ひだり] は 、 変[か]わります 。 でも 、 木[き] は 、 いつも そこ に あります 。
 [xn5bdoorplain mid] Kofi points at the tree, then at his own door, then at the tree, like somebody learning a dance.
@@ -151,7 +151,7 @@ kofi laugh
 yui laugh
 * sound sparkle
 * wait 1
-&= oops | 鳥[とり] の うち | A House for a Bird | 木の前 is "in front of the tree", and 木の上 is "on top of the tree". All the roofs here are blue, so the tree's the thing to look for.
+&= oops | 鳥[とり] の うち | A Bird's House | 木の前 is "in front of the tree", and 木の上 is "on top of the tree". All the roofs here are blue, so the tree's the thing to look for.
 ^ うち は 、 木[き] の 前[まえ] です 。 上[うえ] じゃ ない です 。
 [xn5bcrossing wide] Kofi has walked all the way back to the tree, and is looking up into the leaves.
 * noise birds
@@ -159,7 +159,7 @@ yui laugh
 kofi 220 puzzled tilt=-8
 yui 60 sweat
 * wait .8
-コフィさん> … わたし の うち 、 小[ちい]さい です ね 。 | ...{わたし+の My} {うち house} is {小さい small}.
+コフィさん> … わたし の うち 、 小[ちい]さい です ね 。 | ...{わたし+の My} {うち house} {です is} {小さい small}, huh?
 * sound rimshot
 yui shock
 ゆい> コフィ さん ！ 上[うえ] じゃ ない です ！ 前[まえ] です ！ | {コフィ Kofi}! {じゃ+ない Not} on {上 top}! {前 In front}!
@@ -172,25 +172,25 @@ yui 40 happy
 kai 96 happy
 kofi 170 proud
 * sound cloth
-コフィさん> 旗[はた] です ！ これ で 、 わかります=わかる ！ | A {旗 flag}! Now I'll {わかります know} it!
+コフィさん> 旗[はた] です ！ これ で 、 わかります=わかる ！ | A {旗 flag}! {これ+で With this}, (I) {わかります will know}!
 * wait .8
 yui plain
-ゆい> コフィ さん 。 この 手紙[てがみ] は … 。 | {コフィ Kofi}, {この this} {手紙 letter} is...
+ゆい> コフィ さん 。 この 手紙[てがみ] は … 。 | {コフィ Kofi}. {この This} {手紙 letter}...
 kofi happy
-コフィさん> わたし の じゃ ない です 。 わたし は 、 昨日[きのう] 、 来[き]ました=来る から 。 | It {じゃ+ない isn't} {わたし+の mine}. {わたし#2 I} only {来ました came} {昨日 yesterday}.
+コフィさん> わたし の じゃ ない です 。 わたし は 、 昨日[きのう] 、 来[き]ました=来る から 。 | (It) {じゃ+ない+です isn't} {わたし+の mine}, {から because} {わたし#2 I} {来ました came} {昨日 yesterday}.
 * wait .6
 [tabletop close] Kofi's map, the right way up. An orange line goes from a little blue square to a house with a yellow star.
 * noise none
 + xn5bmap 170 100 230
 * mark star
-コフィさん> この 地図[ちず] も 、 わたし の じゃ ない です 。 | {この This} {地図 map} {じゃ+ない isn't} {わたし+の mine}, {も either}. | off
+コフィさん> この 地図[ちず] も 、 わたし の じゃ ない です 。 | {この This} {地図 map} {じゃ+ない+です isn't} {わたし+の mine}, {も either}. | off
 * wait 1.2
 ゆい> … 星[ほし] ？ | ...A {星 star}? | off
 [xn5bflaghouse mid] Kofi holds a hand out flat, about as high as Yui's head. Yui and Ren look at each other.
 * noise birds
 kai 92 puzzled g=256
 kofi 246 happy out,down
-コフィさん> 女[おんな] の 子[こ] が 、 くれました=くれる 。 大[おお]きい 帽子[ぼうし] の 、 女[おんな] の 子[こ] です 。 | {女+の+子 A girl} {くれました gave} it to me. {女#2+の#3+子#2 A girl} in a {大きい big} {帽子 hat}.
+コフィさん> 女[おんな] の 子[こ] が 、 くれました=くれる 。 大[おお]きい 帽子[ぼうし] の 、 女[おんな] の 子[こ] です 。 | {女+の+子 A girl} {くれました gave} (it to me). {女#2+の#3+子#2 A girl} in a {大きい big} {帽子 hat}.
 * wait .8
 kai shock
 れん> 大[おお]きい 帽子[ぼうし] … ？ | A {大きい big} {帽子 hat}...?
@@ -200,15 +200,15 @@ kai shock
 * noise birds
 yui 50 happy
 kai 106 happy
-れん> 赤[あか]い ドア の うち じゃ ない です 。 | It {じゃ+ない isn't} the {うち house} with the {赤い red} {ドア door}.
-ゆい> 手紙[てがみ] は 、 だれ の です か 。 | So {だれ+の whose} {手紙 letter} is it?
-&= next | 後[うし]ろ に だれか います=いる | Somebody Behind You
+れん> 赤[あか]い ドア の うち じゃ ない です 。 | (It) {じゃ+ない+です isn't} the {うち house} with the {赤い red} {ドア door}.
+ゆい> 手紙[てがみ] は 、 だれ の です か 。 | {だれ+の Whose} {です is} the {手紙 letter}?
+&= next | 後[うし]ろ に だれか います=いる | There's Somebody Behind (You)
 [xn5btwo wide] Yui and Ren walk along the street. Behind them a man is tiptoeing. Behind him, there's a girl in a big hat.
 kai 60 plain face=-1
 yui 116 plain face=-1
 daichi 210 sweat face=-1
 momo 286 plain hat=sun face=-1
-ゆい> … れん くん 。 後[うし]ろ … 。 | ...{れん Ren}. {後ろ Behind} us...
+ゆい> … れん くん 。 後[うし]ろ … 。 | ...{れん Ren}. {後ろ Behind} (us)...
 ? 右[みぎ] に 四回[よんかい] 曲[ま]がりました=曲がる 。 どこ に 着[つ]きました=着く か 。 | 同[おな]じ ところ | コフィ さん の うち | 駅[えき]
 = four | Right, right, right, right takes you once around the block, back to where you started. | They turned right four times. Where did they end up?
 ^ 一回[いっかい] 回[まわ]って 、 同[おな]じ ところ に 着[つ]きます 。

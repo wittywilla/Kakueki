@@ -27,7 +27,7 @@ const stand = (list, board, ja) => L('M-70-44h140M-70-8h140', 7) + L('M-70-44h14
 for (const [n, list] of Object.entries({ 10: ROW, 9: ROW.slice(1), 8: ROW.slice(2), 6: ROW.slice(4), 7: [...ROW.slice(4), 'thread'], 3: ['purple', 'red', 'thread'], 2: ['red', 'thread'], 1: ['red'] })) add('xn5bstand' + n, stand(list, n + '本'), [76, 92]);
 add('xn5bstand0', stand([], '0本'), [76, 50]);
 // The last day: ten again, each with a red thread, and a board that says "please take one".
-add('xn5bstandgive', stand(ROW.map(c => (c === 'small' ? 'yellow' : c)), '', 'どうぞ') + ROW.map((c, i) => `<g transform="translate(${-63 + i * 14} -5)">${L('M-4-69h8M-4-72h8', 2, RED)}</g>`).join(''), [76, 92]);
+add('xn5bstandgive', stand(ROW, '', 'どうぞ') + ROW.map((c, i) => `<g transform="translate(${-63 + i * 14} -5)${c === 'small' ? ' scale(.62)' : ''}">${L('M-4-69h8M-4-72h8', 2, RED)}</g>`).join(''), [76, 92]);
 add('xn5bthread', o(0, 0, 9, 11, RED, 2.2) + L('M-8-5q8 4 16 0M-9 0q9 4 18 0M-8 5q8 4 16 0', 1.2, '#8E2530') + L('M7 7q12 4 8 14', 2, RED) + b(-7, -14, 14, 4, WOOD, 1, 1.6) + b(-7, 10, 14, 4, WOOD, 1, 1.6), [26, 36, 4, 4], [0, 8, 90, 0]);
 // A handle close up, with a name on it in a child's writing.
 add('xn5bname', L('M-70 0h96q30 0 30 26t-26 26', 30) + L('M-70 0h96q30 0 30 26t-26 26', 25, '#C98A50') + b(-58, -11, 74, 22, W, 4, 2) + say(-21, 7, 18, 'のぞみ', INK), [88, 62]);
@@ -47,6 +47,7 @@ add('xn5btail', L('M0 0Q20-4 18-24Q16-36 26-40', 14) + L('M0 0Q20-4 18-24Q16-36 
 add('xn5bglasses', o(-22, 0, 17, 16, '#F2FAFD', 4) + o(22, 0, 17, 16, '#F2FAFD', 4) + L('M-5-2q5-5 10 0M-39-3l-9-7M39-3l9-7', 3.6) + L('M-30-7l7 9M14-7l7 9', 2, '#BFDCE8'), [50, 18]);
 add('xn5bflask', b(-9, -40, 18, 40, '#4FA59C', 4, 2.4) + b(-9, -26, 18, 7, '#FFF6E2', 0, 1.4) + b(-7, -50, 14, 11, '#D5DCE3', 3, 2.2), [20, 52, 0, -25], [0, -22, 90, 0]);
 add('xn5bpaws', many(6, i => `<g transform="translate(${-75 + i * 30} ${i % 2 ? 5 : -5}) scale(.5 .3)" fill="#7FB4D4"><ellipse cx="0" cy="6" rx="12" ry="9"/><ellipse cx="-13" cy="-6" rx="4" ry="6"/><ellipse cx="-5" cy="-12" rx="4" ry="6"/><ellipse cx="5" cy="-12" rx="4" ry="6"/><ellipse cx="13" cy="-6" rx="4" ry="6"/></g>`), [90, 12]);
+add('xn5bball', o(0, -9, 9, 9, '#FFC93D', 2.2) + L('M-8-12q8 6 16 0', 1.4), [20, 20]);
 const pot = p('M-15-22h30l-4 22h-22z', '#D9805A', 2.4) + b(-18, -27, 36, 7, '#E89A74', 2, 2.2), bloom = (x, y, c) => many(6, i => `<g transform="translate(${x} ${y}) rotate(${i * 60})">${o(0, -6, 3.600, 5.400, c, 1.6)}</g>`) + o(x, y, 3.600, 3.600, '#F4B53D', 1.6);
 add('xn5bflower', L('M0-27Q3-40 0-54', 3.4) + L('M0-27Q3-40 0-54', 1.6, '#58AE6E') + p('M1-38q10-8 14 0q-8 6-14 0z', '#7CC47F', 1.8) + pot + bloom(0, -58, '#FF9DB4'), [38, 70, 0, -35], [0, -10, 90, 0]);
 
@@ -74,6 +75,8 @@ const paper = (d, more) => b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -39, 2.4, 2
 for (const d of Object.keys(DAYS)) add('xn5bsign' + d, paper(d, d === 'thu'), [76, 92]);
 // The barber takes two days off.
 add('xn5bsigntue', b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -42.5, 2, 2, RED, 1.2) + ruby(0, -18, 14, [DAYS.mon, ['曜', 'よう'], ['日', 'び']]) + ruby(2, 4, 14, [DAYS.tue, ['曜', 'よう'], ['日', 'び'], ['は', '']]) + ruby(0, 36, 19, REST, RED), [76, 92]);
+// The post office has the whole weekend off.
+add('xn5bsignsat', b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -42.5, 2, 2, RED, 1.2) + ruby(0, -18, 14, [DAYS.sat, ['曜', 'よう'], ['日', 'び']]) + ruby(2, 4, 14, [DAYS.sun, ['曜', 'よう'], ['日', 'び'], ['は', '']]) + ruby(0, 36, 19, REST, RED), [76, 92]);
 const shutter = (x, w, c, y = 62) => b(x, y, w, 152 - y, c, 0, 2.6) + many(Math.floor((152 - y) / 11) - 1, i => L(`M${x + 2} ${y + 11 + i * 11}h${w - 4}`, 1.4)), notice = (x, y) => b(x - 11, y - 15, 22, 30, CREAM, 1, 1.8) + L(`M${x - 6} ${y - 6}h12M${x - 6} ${y}h12`, 1.4) + L(`M${x - 7} ${y + 8}h14`, 2.4, RED);
 const building = (wall, roof, sign, name, more) => all('#CFE8F3') + `<g fill="#fff">${o(60, 24, 22, 8, '#fff', 0)}${o(80, 20, 16, 8, '#fff', 0)}</g>` + b(70, 34, 230, 118, wall, 0, 2.8) + b(62, 26, 246, 12, roof, 2, 2.6) + b(110, 41, 150, 25, sign, 3, 2.4) + ruby(185, 61, 13, name, '#fff') + more;
 const SHOPS = {
@@ -95,7 +98,7 @@ add('xn5brod', L('M-8 8L66-64', 3.4, '#8A5A33') + L('M66-64C70-46 69-34 70-14', 
 // The same rod standing straight up, with its line hanging down into the river.
 add('xn5brodup', L('M0 8L20-82', 3.4, '#8A5A33') + L('M20-82Q60-84 72-50T84 26', 1.2), [90, 112, 40, -36]);
 add('xn5bscissors', L('M-3 2L7-24M3 2L-7-24', 3, '#8D96A0') + o(-7, 8, 6, 6, 'none', 2.8) + o(7, 8, 6, 6, 'none', 2.8), [28, 40, 0, -5], [0, 8, 80, 0]);
-add('xn5bclock', o(0, -20, 20, 20, CREAM, 3) + many(12, i => { const a = i * Math.PI / 6; return L(`M${(Math.sin(a) * 15).toFixed(1)} ${(-20 - Math.cos(a) * 15).toFixed(1)}l${(Math.sin(a) * 2).toFixed(1)} ${(-Math.cos(a) * 2).toFixed(1)}`, 1.4); }) + L('M0-20V-31M0-20h8', 2.4) + o(0, -20, 1.8, 1.8, RED, 0), [42, 42, 0, -20], [0, -2, 80, 0]);
+add('xn5bclock', o(0, -20, 20, 20, CREAM, 3) + many(12, i => { const a = i * Math.PI / 6; return L(`M${(Math.sin(a) * 15).toFixed(1)} ${(-20 - Math.cos(a) * 15).toFixed(1)}l${(Math.sin(a) * 2).toFixed(1)} ${(-Math.cos(a) * 2).toFixed(1)}`, 1.4); }) + L('M0-20V-31M0-20V-12', 2.4) + o(0, -20, 1.8, 1.8, RED, 0), [42, 42, 0, -20], [0, -2, 80, 0]);
 add('xn5bhair', p('M-5 0Q-9-12 4-22', 'none', 2.6, INK), [16, 24]);
 add('xn5bwoolhat', p('M-22 10Q-24-20 0-22T22 10z', '#D5503F', 2.6) + b(-25, 6, 50, 12, '#F2C7A0', 5, 2.4) + o(0, -25, 7, 6.500, '#FFF3DC', 2.2), [52, 52, 0, -6], [0, 10, 60, 0]);
 add('xn5bcloth', p('M-18-10Q-6-16 4-10T20-8Q16 4 20 14Q8 10 0 16T-20 12Q-14 0-18-10z', '#F6D98A', 2.4) + L('M-10-4Q0 0 10-4M-10 6Q0 10 10 5', 1.4, '#C9A24E'), [42, 34], [0, 0, 60, 0]);
@@ -133,7 +136,7 @@ for (const [n, c] of [['', RED], ['green', '#4F9A5B'], ['yellow', '#F0BE3C']]) {
   add('xn5bbrush' + n, b(-3, -4, 6, 26, '#DDAA70', 3, 2) + b(-8, -14, 16, 11, '#B9C2CA', 1, 2) + p('M-8-14V-26Q0-32 8-26V-14z', c, 2), [18, 52, 0, -4], [0, 14, 80, 0]);
 }
 add('xn5bdrawnletter', b(-44, -32, 88, 64, '#FFFDF6', 2, 2.4) + o(-14, -4, 12, 12, '#8A5A3A', 2) + p('M-26-6q12 26 24 0q2 22-12 22q-14 0-12-22z', W, 1.8) + o(-18, -6, 1.5, 1.5, K, 0) + o(-10, -6, 1.5, 1.5, K, 0) + p('M20 4q-12-10-5-15q5-2 5 4q0-6 5-4q7 5-5 15z', RED, 1.6) + L('M6 16h26M6 22h18', 1.6, '#7B7480'), [88, 64]);
-const map = b(-50, -36, 100, 72, '#FFFDF6', 2, 2.4) + L('M-36 26V-10H22V-22', 3.4, '#E08A3C') + p('M16-20l6-10l6 10z', '#E08A3C', 1) + b(-43, 20, 14, 12, '#9CC9E8', 1, 1.6) + many(3, i => b(-22 + i * 18, -4, 11, 10, '#F7E8CC', 0, 1.4) + p(`M${-24 + i * 18}-4l7.500-6l7.500 6z`, '#5A8FB8', 1.4)) + p('M33-30l2 5h5l-4 3l2 5l-5-3l-5 3l2-5l-4-3h5z', '#F0BE3C', 1.2);
+const map = b(-50, -36, 100, 72, '#FFFDF6', 2, 2.4) + L('M-36 26V-10H19.5', 3.4, '#E08A3C') + b(-43, 20, 14, 12, '#9CC9E8', 1, 1.6) + many(3, i => b(-22 + i * 18, -4, 11, 10, '#F7E8CC', 0, 1.4) + p(`M${-24 + i * 18}-4l7.500-6l7.500 6z`, '#5A8FB8', 1.4)) + p('M19.500-29l3 7h7l-6 4l2.500 7l-6.500-4l-6.500 4l2.500-7l-6-4h7z', '#F0BE3C', 1.4);
 add('xn5bmap', map, [100, 72]); add('xn5bmapdown', `<g transform="rotate(180)">${map}</g>`, [100, 72]);
 add('xn5bpinkprint', print(0, 4, '#F49AB4').replace('scale(.5)', 'scale(1.4)'), [30, 30]);
 const pinks = (x, y, c) => many(5, i => o(x + 5 * Math.cos(i * 1.257), y + 5 * Math.sin(i * 1.257), 3.6, 3.6, c, 1.4)) + o(x, y, 2.8, 2.8, '#F0BE3C', 1.2);
@@ -147,7 +150,7 @@ const DYE = { red: '#D8434E', orange: '#F08A3C', yellow: '#F4C93E', green: '#5AA
 const jar = (c, k = 1) => `<g transform="scale(${k})">` + p('M-15-34Q-20-30-20-22V-5Q-20 0-14 0H14Q20 0 20-5V-22Q20-30 15-34z', '#F3FAFC', 2.4) + (c ? p('M-17-22Q-8-26 0-22T17-22V-6Q17-3 13-3H-13Q-17-3-17-6z', DYE[c], 1.2) : '') + b(-15, -42, 30, 9, DARKWOOD, 2, 2.2) + L('M-13-17v8', 2.4, '#FFFFFF') + '</g>';
 for (const c of [...Object.keys(DYE), '']) add('xn5bjar' + (c || 'empty'), jar(c), [42, 44, 0, -21], [0, -14, 56, 0]);
 const shelf = (y, list) => b(-40, y, 420, 7, DARKWOOD, 0, 2) + list.map((c, i) => (c ? `<g transform="translate(${22 + i * 42} ${y})">${jar(c, .8)}</g>` : '')).join('');
-const shopWall = (gray, night) => all(night ? '#4A4468' : '#F3E3CC') + shelf(50, ['red', 'orange', 'yellow', 'green', 'sky', 'blue', 'purple', 'pink']) + shelf(100, ['brown', 'black', gray ? 'gray' : '', 'white', 'red', 'yellow', 'green', 'blue']);
+const shopWall = (gray, night) => all(night ? '#4A4468' : '#F3E3CC') + shelf(50, ['red', 'orange', 'yellow', 'green', 'sky', 'blue', 'purple', 'pink']) + shelf(100, ['brown', 'black', gray ? 'gray' : '', 'white', 'red', 'yellow', 'green', 'purple']);
 for (const [n, g] of [['', 0], ['full', 1]]) SET_PLACES['xn5bcolors' + n] = wide => wide ? shopWall(g) + floor('#C99A6B') : near(shopWall(g));
 const dyeFront = all('#4B4B7C') + many(9, i => o(20 + i * 41, 12 + (i * 29) % 44, 1.3, 1.3, '#FFF3C4', 0)) + b(-60, 20, 128, 132, '#6B6488', 0, 2.4) + b(262, 8, 140, 144, '#5E587C', 0, 2.4) + b(84, 46, 160, 106, '#C58F5E', 0, 2.8) + p('M74 48L90 24H238L254 48z', '#7A4F7E', 2.8) + b(116, 14, 96, 36, CREAM, 3, 2.2) + ruby(164, 42, 17, [['色', 'いろ'], ['の', ''], ['店', 'みせ']]) + b(98, 66, 64, 48, '#FFE39A', 2, 2.4) + b(184, 62, 42, 90, '#FFE9B4', 1, 2.6) + L('M205 62v90', 2) + ['red', 'yellow', 'blue'].map((c, i) => `<g transform="translate(${112 + i * 18} 113)">${jar(c, .42)}</g>`).join('');
 SET_PLACES.xn5bcolorfront = wide => wide ? dyeFront + floor('#5A5674') : near(dyeFront);
@@ -191,7 +194,7 @@ SET_PLACES.xn5bdining = wide => wide ? dining + counter + floor('#DDBB82') : nea
 add('xn5bseven', o(0, 0, 20, 20, '#FFFEFA', 2.6) + many(12, i => o(15.5 * Math.sin(i * .5236), -15.5 * Math.cos(i * .5236), 1.1, 1.1, K, 0)) + L('M0 0V-13', 2) + L('M0 0L-4.500 8', 2.8) + o(0, 0, 1.8, 1.8, RED, 0), [42, 42]);
 const nigiri = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">` + p('M0-14Q3-14 5-11L14 3Q15 8 10 8H-10Q-15 8-14 3L-5-11Q-3-14 0-14z', '#FFFEFA', 2) + b(-5, -1, 10, 9, '#2F3A34', 1, 1.2) + '</g>';
 add('xn5blongtable', b(-150, -6, 300, 10, '#C58F5E', 3, 2.6) + L('M-138 4v16M138 4v16', 5), [300, 30]);
-for (const n of [10, 9, 3, 1]) add('xn5bnigiri' + n, p(`M${-n * 12 - 10} 8H${n * 12 + 10}L${n * 12} 15H${-n * 12}z`, '#7FA9C8', 2.2) + many(n, i => nigiri(-(n - 1) * 12 + i * 24, 0)), [n * 24 + 24, 32]);
+for (const n of [11, 10, 9, 3, 1]) add('xn5bnigiri' + n, p(`M${-n * 12 - 10} 8H${n * 12 + 10}L${n * 12} 15H${-n * 12}z`, '#7FA9C8', 2.2) + many(n, i => nigiri(-(n - 1) * 12 + i * 24, 0)), [n * 24 + 24, 32]);
 add('xn5bnoplate', p('M-130 8H130L120 15H-120z', '#7FA9C8', 2.2) + o(-20, 5, 2, 1.6, '#FFFEFA', 1) + o(34, 5, 2, 1.6, '#FFFEFA', 1), [264, 26]);
 add('xn5bleaf', p('M0 16Q-20 4-14-12Q-8-22 0-26Q8-22 14-12Q20 4 0 16z', '#7DB46C', 2.2) + L('M0 22V-18M0 4l-8-7M0 4l8-7M0-6l-6-6M0-6l6-6', 1.5, '#3F7A43'), [32, 50, 0, -2], [0, 18, 60, 0]);
 add('xn5broll', o(0, 0, 18, 16, '#FFFEFA', 2.2) + o(0, 0, 6, 5, '#E3BE8C', 1.8) + p('M17 2V26H33V-6Q26-16 12-11', '#FFFEFA', 2) + L('M21 14h8', 1.2, '#C9C8CC'), [52, 44, 8, 5], [0, 8, 56, 0]);
@@ -225,7 +228,7 @@ add('xn5bshelldoor', shellDoor(0), [34, 44]); add('xn5bshelldooropen', shellDoor
 // Inside the shell: round walls, and everything Maimai has been given this week.
 const shellRoom = all('#F7C58F') + [150, 118, 86].map((r, i) => o(170, 92, r * 1.25, r, ['#FAD3A6', '#FCDFBB', '#FEEBD1'][i], 0)).join('') + L('M-10 150Q-20-30 170-24T350 150', 3, '#E0894B') + `<g transform="translate(66 52) scale(.72)">${SET_PROPS.xn5bdrawing}</g>` + `<g transform="translate(276 46) scale(.62)">${SET_PROPS.xn5bclock}</g>` + b(128, 74, 84, 6, '#B98050', 1, 2.2) + `<g transform="translate(150 62) scale(.5)">${SET_PROPS.xn5bplate}</g>` + `<g transform="translate(194 71) scale(.58)">${SET_PROPS.xn5bbucket}</g>`;
 SET_PLACES.xn5bshellroom = wide => wide ? shellRoom + floor('#E6A566') : near(shellRoom);
-add('xn5binvite', b(-44, -46, 88, 92, '#FFFEFA', 2, 2.4) + ruby(0, -18, 15, [['日', 'にち'], ['曜', 'よう'], ['日', 'び'], ['に']]) + ruby(0, 6, 15, [['来', 'き'], ['て']]) + say(0, 24, 13, 'ください', INK) + `<g transform="translate(24 38) scale(.5)">${o(-8, 0, 9, 8, '#F2934A', 2.4)}${L('M-12 1q3-5 7-1t-3 3', 1.8)}${L('M-18 8H10Q14 8 13 2L11-6M13 2L18-6', 2.6, '#6FA04F')}</g>`, [88, 92]);
+add('xn5binvite', b(-44, -46, 88, 92, '#FFFEFA', 2, 2.4) + ruby(0, -18, 15, [['日', 'にち'], ['曜', 'よう'], ['日', 'び'], ['に']]) + ruby(0, 6, 15, [['来', 'き'], ['て']]) + say(0, 24, 13, 'ください', INK) + `<g transform="translate(24 38) scale(.5)">${o(-8, 0, 9, 8, '#F2934A', 2.4)}${L('M-12 1q3-5 7-1t-3 3', 1.8)}${L('M-18 8H10Q14 8 13 2L11-6M13 2L18-6', 2.6, '#6FA04F')}</g>` + `<g transform="translate(-32 42) scale(.38)">${L('M0 2V-26', 3.6, '#5B6672') + o(0, -32, 8, 8, '#FFE08A', 2.4)}</g>`, [88, 92]);
 // Maimai's shell with its door, as big as the picture.
 add('xn5bshellbig', o(0, 0, 62, 56, '#F2934A', 3) + L('M2-14q-8-5-3-12t19-3t10 23t-27 15t-35-22t21-34t48 3t18 44', 3.6) + `<g transform="translate(0 27) scale(1.100)">${shellDoor(0)}</g>`, [126, 114]);
 add('xn5bletters', [[-16, 6, -14], [14, 5, 10], [-12, -6, 6], [16, -7, -8], [0, 2, -3], [2, -13, 4]].map(([x, y, r]) => `<g transform="translate(${x} ${y}) rotate(${r}) scale(.8)">${SET_PROPS.xn5bletter}</g>`).join(''), [72, 48]);

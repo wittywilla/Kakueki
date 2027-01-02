@@ -29,8 +29,8 @@
 * noise wind
 kai 110 happy
 yui 190 happy down,hold hold=xn5bletter,r,70
-ゆい> 今日[きょう] は 、 風[かぜ] が 、 強[つよ]い です ね 。 | It's {強い windy} {今日 today}, isn't it?
-れん> 大丈夫[だいじょうぶ] です よ 。 | It'll be {大丈夫 fine}.
+ゆい> 今日[きょう] は 、 風[かぜ] が 、 強[つよ]い です ね 。 | The {風 wind} {です is} {強い strong} {今日 today}, right?
+れん> 大丈夫[だいじょうぶ] です よ 。 | (It) {です is} {大丈夫 OK}.
 * wait .6
 [xn5btwo wide] The letter is in the air. Yui and Ren jump as high as they can, and it isn't high enough.
 * noise wind
@@ -50,16 +50,16 @@ yui 190 shock up,up pose=jump
 + xn5bletter 264 52 60
 yui 120 puzzled
 kai 190 shock
-?> れん | 手紙[てがみ] は 、 どこ です か ！ | {どこ Where}'s the {手紙 letter}?! | ゆい
-- right | 木[き] の 上[うえ] に 、 あります=ある 。 | It's at the {上 top} of the {木 tree}.
-- near | 木[き] の 下[した] に 、 あります=ある 。 | It's {下 under} the {木 tree}. | 下[した] ？ … 何[なに] も 、 ありません=ある よ 。 | {下 Under} it? ...There's {何+も nothing} here.
-- wrong | 手紙[てがみ] は 、 白[しろ]い です 。 | The {手紙 letter}'s {白い white}. | はい 。 でも 、 どこ です か ！ | {はい Yes}. {でも But} {どこ where} is it?!
+?> れん | 手紙[てがみ] は 、 どこ です か ！ | {どこ Where} {です is} the {手紙 letter}?! | ゆい
+- right | 木[き] の 上[うえ] に 、 あります=ある 。 | (It) {あります is} at the {上 top} of the {木 tree}.
+- near | 木[き] の 下[した] に 、 あります=ある 。 | (It) {あります is} {下 under} the {木 tree}. | 下[した] ？ … 何[なに] も 、 ありません=ある よ 。 | {下 Under}? ...{何+も+ありません There's nothing}.
+- wrong | 手紙[てがみ] は 、 白[しろ]い です 。 | The {手紙 letter} {です is} {白い white}. | はい 。 でも 、 どこ です か ！ | {はい Yes}. {でも But} {どこ where} {です is} (it)?!
 [xn5btwo wide missed=1] Ren is down on his hands and knees, looking under the tree. The letter flutters, right above him.
 + xn5bbigtree 240 190 146 back
 + xn5bletter 264 52 60
 yui 120 sweat out,down
 kai 200 puzzled pose=crouch
-ゆい> れん くん 。 上[うえ] です 。 上[うえ] ！ | {れん Ren}. It's {上 up}. {上#2 Up}!
+ゆい> れん くん 。 上[うえ] です 。 上[うえ] ！ | {れん Ren}. (It) {です is} {上 up}. {上#2 Up}!
 * wait .6
 [xn5btwo wide] Kofi comes running with the yellow flag from his own house. Daichi comes, too.
 * noise wind
@@ -68,11 +68,11 @@ kofi 232 happy down,out from=right by=run in=1.2
 daichi 140 happy
 + xn5bpole 297 96 90
 * sound running
-コフィさん> この 旗[はた] の 棒[ぼう] は 、 長[なが]い です よ ！ | The {棒 pole} on {この this} {旗 flag}'s nice and {長い long}!
-だいち> わたし は 、 大[おお]きい です よ ！ | And {わたし I}'m nice and {大きい tall}!
+コフィさん> この 旗[はた] の 棒[ぼう] は 、 長[なが]い です よ ！ | {この This} {旗 flag}'s {棒 pole} {です is} {長い long}!
+だいち> わたし は 、 大[おお]きい です よ ！ | {わたし I} {です am} {大きい tall}!
 * mark help
 * wait .6
-% だれ の 右[みぎ] です か | Whose Right Is It?
+% だれ の 右[みぎ] です か | Whose Right?
 [xn5btwo wide] Daichi holds the flag up into the leaves. He can't see a thing. Yui stands in front of him, with her back to us.
 * noise wind
 + xn5bbigtree 250 190 146 back
@@ -80,18 +80,18 @@ daichi 140 happy
 daichi 184 sweat down,up
 + xn5bpole 214 70 84
 yui 92 plain back=1
-だいち> 葉[は]っぱ だけ です 。 見[み]えません=見える ！ | It's all {葉っぱ leaves}. I {見えません can't see}!
+だいち> 葉[は]っぱ だけ です 。 見[み]えません=見える ！ | {だけ Just} {葉っぱ leaves}. (I) {見えません can't see}!
 [xn5btwo mid] Daichi looks down at Yui. They're face to face, and we see Yui from behind. The letter's in the leaves, on our right.
 * noise wind
 yui 92 plain back=1 g=256
 daichi 250 sweat
 + xn5bbigtree 262 250 190 back
 + xn5bletter 318 44 74
-?> だいち | 右[みぎ] です か 、 左[ひだり] です か ！ | Is it to the {右 right}, or to the {左 left}?! | ゆい
-- right | だいち さん の 左[ひだり] です 。 | It's to your {左 left}, {だいち Daichi}.
-- near | わたし の 左[ひだり] です 。 | It's to {わたし+の my} {左 left}. | ゆい さん の 左[ひだり] は 、 わたし の … うーん 、 右[みぎ] です か ？ | Your {左 left} is {わたし+の#2 my}... {うーん hmm}, my {右 right}?
-- wrong | 上[うえ] です ！ | It's {上 up}! | 上[うえ] は 、 わかります=わかる よ ！ 右[みぎ] です か 、 左[ひだり] です か ！ | I {わかります know} it's {上 up}! {右 Right} or {左 left}?!
-&= good | だいち さん の 左[ひだり] | Your Left | Yui and Daichi are face to face, so she said it from where he's standing. Japanese usually says the person's name where English says "your".
+?> だいち | 右[みぎ] です か 、 左[ひだり] です か ！ | {です Is} (it) {右 right}, or {左 left}?! | ゆい
+- right | だいち さん の 左[ひだり] です 。 | {の Your} {左 left}, {だいち Daichi}.
+- near | わたし の 左[ひだり] です 。 | {わたし+の My} {左 left}. | ゆい さん の 左[ひだり] は 、 わたし の … うーん 、 右[みぎ] です か ？ | {ゆい Yui}, {の your} {左 left} {です is} {わたし+の#2 my}... {うーん hmm}, {右 right}?
+- wrong | 上[うえ] です ！ | {上 Up}! | 上[うえ] は 、 わかります=わかる よ ！ 右[みぎ] です か 、 左[ひだり] です か ！ | {上 Up}, (I) {わかります know}! {です Is} (it) {右 right}, or {左 left}?!
+&= good | だいち さん の 左[ひだり] | Your Left, Daichi | Yui and Daichi are face to face, so she said it from where he's standing. Japanese usually says the person's name where English says "your".
 ^ ゆい さん は 、 だいち さん の 場所[ばしょ] から 見[み]ました 。
 [xn5btwo wide] One push with the flag, and the letter comes loose. So does something else.
 * noise wind
@@ -105,7 +105,7 @@ yui 80 happy
 * move mail 318 182 in=1.4 by=drop
 * move hat 256 182 in=1.6 by=drop
 * wait .6
-ゆい> やった ！ | {やった We did it}!
+ゆい> やった ！ | {やった Hooray}!
 &= oops | 右[みぎ] … 左[ひだり] … | Right... Left... | Face to face, your left is the other person's right. Say whose left it is, and nobody has to do the sum.
 ^ 前[まえ] に いる 人[ひと] の 左[ひだり] は 、 わたし の 右[みぎ] です 。
 [xn5btwo wide] Daichi turns the flag to the left, to the right, and all the way around. Then he sneezes, and everything falls down at once.
@@ -121,7 +121,7 @@ yui 80 shock
 * move mail 318 182 in=.8 by=drop
 * move hat 256 182 in=.9 by=drop
 * wait .8
-だいち> … 下[した] です ね 。 | ...It's {下 down} now.
+だいち> … 下[した] です ね 。 | ...(It) {です is} {下 down}, huh?
 &= always
 % 帽子[ぼうし] が 一[ひと]つ | One Hat
 [xn5btwo wide] On the ground there's a letter, and a very big straw hat.
@@ -130,10 +130,10 @@ yui 60 happy
 kai 116 puzzled
 + xn5bletter 166 180 70
 + xn5bstrawhat 222 180 84
-れん> … だれ の 帽子[ぼうし] です か 。 | ...{だれ+の Whose} {帽子 hat} is that?
+れん> … だれ の 帽子[ぼうし] です か 。 | ...{だれ+の Whose} {帽子 hat} {です is} (that)?
 * wait .8
 satsuki 300 plain from=right by=walk in=1
-さつき> わたし の じゃ ない です 。 | It {じゃ+ない isn't} {わたし+の mine}.
+さつき> わたし の じゃ ない です 。 | (It) {じゃ+ない+です isn't} {わたし+の mine}.
 * wait .6
 yui shock
 ゆい> あっ 。 大[おお]きい 帽子[ぼうし] ！ | {あっ Oh}. A {大きい big} {帽子 hat}!
@@ -159,9 +159,9 @@ kai 262 puzzled g=256
 yui 110 puzzled g=256 hold,hold hold=xn5bletter,l,84 hold=xn5bstrawhat,r,70
 kai 262 puzzled g=256
 yui shock
-ゆい> れん くん 。 字[じ] が 、 同[おな]じ です ！ | {れん Ren}. It's {同じ the same} {字 handwriting}!
+ゆい> れん くん 。 字[じ] が 、 同[おな]じ です ！ | {れん Ren}. The {字 handwriting} {です is} {同じ the same}!
 kai shock
-れん> えっ ！ 手紙[てがみ] の 人[ひと] です か ！ | {えっ What}! It's the {人 person} who wrote the {手紙 letter}?!
+れん> えっ ！ 手紙[てがみ] の 人[ひと] です か ！ | {えっ What}! The {人 person} {の from} the {手紙 letter}?!
 * mark same
 * sound sparkle
 * wait 1
@@ -172,18 +172,18 @@ momo 234 shock up,up k=.9
 * wait 1.6
 momo sweat
 * wait 1
-&= before | 後[うし]ろ に だれか います=いる | Somebody Behind You
+&= before | 後[うし]ろ に だれか います=いる | There's Somebody Behind (You)
 [xn5btwo wide] A new flowerpot, with a pink flower standing up straight.
 * noise birds
 + xn5bpot 170 182 120
 yui 60 puzzled
 kai 110 puzzled
-ゆい> だれ が 、 置[お]きました=置く か 。 | {だれ Who} {置きました put} that there?
-れん> … また 、 大[おお]きい 帽子[ぼうし] 。 | ...That {大きい big} {帽子 hat} {また again}.
+ゆい> だれ が 、 置[お]きました=置く か 。 | {だれ Who} {置きました put} (that there)?
+れん> … わかりません=わかる 。 | ...(I) {わかりません don't know}.
 &= next | 右[みぎ] の うち | The House on the Right
 [xn5bmomoroom wide] A room with pink curtains. Through the window there are two houses across the street.
 momo 170 sad
-ゆい> 右[みぎ] の うち は … 。 | The {うち house} on the {右 right} is... | off
+ゆい> 右[みぎ] の うち は … 。 | The {うち house} on the {右 right}... | off
 ? 風[かぜ] で 、 手紙[てがみ] は 、 どこ へ 行[い]きました=行く か 。 | 木[き] の 上[うえ] | 木[き] の 下[した] | うち の 中[なか]
 = | 木の上: the top of the tree. | Where did the wind take the letter?
 ^ 風[かぜ] が 強[つよ]い 日[ひ] でした 。 手紙[てがみ] は 、 木[き] の 上[うえ] へ 行[い]きました 。

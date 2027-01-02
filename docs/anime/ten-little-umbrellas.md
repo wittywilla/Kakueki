@@ -2,6 +2,10 @@
 
 N5, step 3. Season 1: The Red Umbrella, six episodes. **This page gives away the ending.**
 
+Watch: in order
+
+No other series has to come first.
+
 **Title:** checked on January 1, 2027. No anime, manga, book, film or game with this name was found in English or Japanese.
 
 **The question:** Whose is the red umbrella, and why won't Mike say?
@@ -29,9 +33,9 @@ Nozomi has just started at a small station, and the lost and found is theirs to 
 **Facts:** The stand's board always shows the number. · Nozomi's own umbrella is orange. They lend it to anybody from episode 6 on. · Nozomi is "they". Ume is "she". The stationmaster, Kuroda and Shirota are "he". · Ume comes on rainy days because nobody visits her then. She leaves her glasses behind on purpose. · Kuroda's umbrella has a sun inside, painted by his daughter. Shirota's has a cat, painted by his grandchild. · The thread is red, and the umbrella that carries it is white.
 
 **Episodes**
-1. **The Small Yellow One:** the biggest customer wants the smallest umbrella.
-2. **The Lady and the Blue Umbrella:** Ume says no to every umbrella. She isn't looking for an umbrella.
+1. **The Small Yellow Umbrella:** the biggest customer wants the smallest umbrella.
+2. **Ume and the Blue Umbrella:** Ume says no to every umbrella. She isn't looking for an umbrella.
 3. **Two Black Umbrellas:** they're exactly the same, until they're opened.
 4. **One Too Many:** a child brings back an umbrella that the station never lent.
-5. **Everybody at Once:** it rains, and the whole town remembers.
+5. **Everybody Came:** it rains, and the whole town remembers.
 6. **The Red Umbrella:** the last one, and why there are ten again.

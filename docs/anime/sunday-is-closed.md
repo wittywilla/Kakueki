@@ -2,6 +2,10 @@
 
 N5, step 8. Season 1: The Whole Week, seven episodes, one for each day. **This page gives away the ending.**
 
+Watch: in order
+
+No other series has to come first.
+
 **Title:** checked on January 1, 2027. No anime, manga, book, film or game with this name was found in English or Japanese.
 
 **The question:** Maimai puts everything they're given into their shell: a picture, a chair, a plate, a clock. What for?
@@ -26,13 +30,13 @@ Maimai is a snail and an express (急行), in their own opinion. They leave home
 
 **Running jokes:** 急行です！ · Maimai left when it was open. · Something too big goes into the shell with a pop, and a voice from inside says it's roomy. · Maimai can't do anything quickly, and it's always the slow thing that was needed.
 
-**Facts:** Maimai is "they". Fumi, Dr. Priya and Nur are "she". Gorō, Shibao and Mateo are "he". · In the shell, in order: a drawing of Maimai, a red barber's chair, a plate with a fish on it, a clock, a yellow bucket. On Saturday Maimai gives something away instead: Nur's letter. · Fumi and Maimai see the picture together on a Tuesday, between episodes. · Maimai asks everybody about Sunday, and nobody asks why.
+**Facts:** Maimai is "they". Fumi, Dr. Priya and Nur are "she". Gorō, Shibao and Mateo are "he". · In the shell, in order: a drawing of Maimai, a red barber's chair, a plate with a fish on it, a clock, a yellow bucket. On Saturday Maimai gives something away instead: Nur's letter. · Fumi and Maimai see the picture together on the Tuesday after episode 7. · Maimai asks everybody about Sunday, and nobody asks why.
 
 **Episodes**
 1. **Monday: The Museum:** a guard who has never looked at the picture.
 2. **Tuesday: The Barber:** who cuts the barber's hair?
 3. **Wednesday: The Fish Shop:** fishing without a hook.
-4. **Thursday Afternoon: The Clinic:** a doctor who can't rest.
+4. **Thursday Afternoon:** a doctor who can't rest.
 5. **Friday: The Bathhouse:** the man who heats the water.
-6. **Saturday: The Post Office:** six letters, and nowhere to send them.
+6. **Saturday: The Letters:** six letters, and nowhere to send them.
 7. **Sunday:** the paper on the shell.

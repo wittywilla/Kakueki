@@ -24,12 +24,12 @@
 * noise birds
 maimai 84 tired from=left by=slide in=2.4
 * wait .6
-マイマイ> 今週[こんしゅう] は 、 たくさん 、 走[はし]りました=走る 。 | I've done {たくさん a lot of} {走りました running} {今週 this week}.
-マイマイ> お風呂[ふろ] に 、 入[はい]りたい=入る です … 。 | I {入りたい want to take} a {お風呂 bath}...
+マイマイ> 今週[こんしゅう] は 、 たくさん 、 走[はし]りました=走る 。 | (I) {走りました ran} {たくさん a lot} {今週 this week}.
+マイマイ> お風呂[ふろ] に 、 入[はい]りたい=入る です … 。 | (I) {入りたい want to take} a {お風呂 bath}...
 [xn5batbath close] The paper on the door. It says: Closed Fridays.
 + xn5bsignfri 170 100 170
 * wait 1.6
-マイマイ> 金曜日[きんようび] … 。 今日[きょう] です ね … 。 | {金曜日 Friday}... That's {今日 today}... | off
+マイマイ> 金曜日[きんようび] … 。 今日[きょう] です ね … 。 | {金曜日 Friday}... (That) {です is} {今日 today}, huh... | off
 * titles
 % お湯[ゆ] の 人[ひと] | The Hot Water Man
 [xn5batbath wide] A man with a big beard is sitting on a bench outside, looking at his own hands.
@@ -37,20 +37,20 @@ maimai 84 tired from=left by=slide in=2.4
 + bench 262 176 84 back
 mateo 262 sad pose=sit
 maimai 84 tired
-マイマイ> お風呂屋[ふろや] さん です か 。 | Are you the {お風呂屋 bathhouse} man?
-マテオ> はい 。 マテオ です 。 毎日[まいにち] 、 お湯[ゆ] を 沸[わ]かします=沸かす 。 | {はい Yes}. I'm {マテオ Mateo}. I {沸かします heat} {お湯 the water} {毎日 every day}.
-マテオ> でも 、 今日[きょう] は 、 休[やす]み です 。 | {でも But} I'm off {今日 today}.
+マイマイ> お風呂屋[ふろや] さん です か 。 | {です Are} (you) the {お風呂屋 bathhouse keeper}?
+マテオ> はい 。 マテオ です 。 毎日[まいにち] 、 お湯[ゆ] を 沸[わ]かします=沸かす 。 | {はい Yes}. (I) {です am} {マテオ Mateo}. (I) {沸かします heat} {お湯 the water} {毎日 every day}.
+マテオ> でも 、 今日[きょう] は 、 休[やす]み です 。 | {でも But} (I) {です am} {休み off} {今日 today}.
 [xn5batbath mid] Mateo sighs. Maimai comes closer.
 * noise birds
 maimai 92 plain
 mateo 250 tired
-マテオ> 休[やす]み の 日[ひ] は 、 何[なに] を します=する か … 。 | {何 What} do people do on a {休み day off}...?
+マテオ> 休[やす]み の 日[ひ] は 、 何[なに] を します=する か … 。 | {何 What} do (people) {します do} on a {休み+日 day off}...?
 * wait .8
 mateo plain
-?> マテオ | 休[やす]み の 日[ひ] に 、 何[なに] を します=する か 。 | {何 What} do you do on your {休み day off}? | マイマイ
-- right | お風呂[ふろ] に 、 入[はい]ります=入る 。 | I take a {お風呂 bath}.
-- near | お風呂[ふろ] を 、 入[はい]ります=入る 。 | I take a {お風呂 bath}. | お風呂[ふろ] 「 を 」 ？ お風呂[ふろ] 「 に 」 、 です ね 。 | お風呂を? It's お風呂に.
-- wrong | お風呂[ふろ] を 、 食[た]べます=食べる 。 | I {食べます eat} a {お風呂 bath}. | えっ 。 … おいしい です か ？ | {えっ Huh}? ...Is it {おいしい good}?
+?> マテオ | 休[やす]み の 日[ひ] に 、 何[なに] を します=する か 。 | {何 What} do (you) {します do} on a {休み+日 day off}? | マイマイ
+- right | お風呂[ふろ] に 、 入[はい]ります=入る 。 | (I) {入ります take} a {お風呂 bath}.
+- near | お風呂[ふろ] を 、 入[はい]ります=入る 。 | (I) {入ります take} a {お風呂 bath}. | お風呂[ふろ] 「 を 」 ？ お風呂[ふろ] 「 に 」 、 です ね 。 | お風呂を? (It) {です is} お風呂に, right?
+- wrong | お風呂[ふろ] を 、 食[た]べます=食べる 。 | (I) {食べます eat} a {お風呂 bath}. | えっ 。 … おいしい です か ？ | {えっ Huh}? ...{です Is} (it) {おいしい tasty}?
 [xn5batbath mid missed=1] Mateo nods very slowly. He's decided that snails are just different.
 * noise birds
 maimai 92 sweat
@@ -61,16 +61,16 @@ mateo 250 puzzled
 * noise birds
 maimai 92 happy
 mateo 250 plain
-マイマイ> マテオ さん も 、 入[はい]ります=入る か 。 | Do you take baths here, {も too}?
+マイマイ> マテオ さん も 、 入[はい]ります=入る か 。 | {マテオ Mateo}, do (you) {入ります get in}, {も too}?
 mateo shock
 * wait 1
-マテオ> … いいえ 。 お客[きゃく]さん の お風呂[ふろ] です 。 | ...{いいえ No}. It's the {お客さん customers}' {お風呂 bath}.
+マテオ> … いいえ 。 お客[きゃく]さん の お風呂[ふろ] です 。 | ...{いいえ No}. (It) {です is} the {お客さん customers}' {お風呂 bath}.
 mateo sad
-マテオ> わたし は 、 いつも 、 外[そと] です 。 | {わたし I}'m {いつも always} {外 outside}.
+マテオ> わたし は 、 いつも 、 外[そと] です 。 | {わたし I} {です am} {いつも always} {外 outside}.
 * mark outside
 * wait 1
 maimai proud
-マイマイ> じゃあ 、 今日[きょう] は 、 わたし が 沸[わ]かします=沸かす ！ | {じゃあ Then} {わたし I}'ll {沸かします heat} it {今日 today}!
+マイマイ> じゃあ 、 今日[きょう] は 、 わたし が 沸[わ]かします=沸かす ！ | {じゃあ Then} {わたし I} {沸かします will heat} (it) {今日 today}!
 % 五時間[ごじかん] | Five Hours
 [n5river wide] Under a hot sun, Maimai is at the river. There's a small yellow bucket full of water on top of their shell.
 * noise stream
@@ -79,7 +79,7 @@ maimai 84 proud
 + xn5bbucket 60 92 90
 マイマイ> 急行[きゅうこう] です ！ | {急行 Express}!
 * sound whistle
-[n5river wide] One hour later. Maimai hasn't got very far.
+[n5river wide] One hour later. Maimai is going very slowly, so as not to spill a drop, and hasn't got very far.
 * noise stream
 * clock 13:00
 maimai 130 sweat
@@ -95,7 +95,7 @@ maimai 84 tired from=left by=slide in=3
 * wait .6
 マイマイ> … お湯[ゆ] です ！ | ...{お湯 Hot water}!
 mateo shock
-マテオ> えっ ！ 五時間[ごじかん] も ？ | {えっ What}! {五時間 Five hours}?!
+マテオ> えっ ！ 五時間[ごじかん] も ？ | {えっ What}! {五時間+も Five whole hours}?
 * mark hours
 * clock none
 [xn5batbath mid time=evening] Mateo looks into the yellow bucket, a little worried.
@@ -103,7 +103,7 @@ mateo shock
 maimai 92 happy
 mateo 250 sweat
 + xn5bbucket 196 192 130
-マテオ> … でも 、 川[かわ] の 水[みず] は 、 冷[つめ]たい です よ 。 | ...{でも But} {川 river} {水 water}'s {冷たい cold}.
+マテオ> … でも 、 川[かわ] の 水[みず] は 、 冷[つめ]たい です よ 。 | ...{でも But} {川 river} {水 water} {です is} {冷たい cold}, you know.
 * wait .8
 [xn5batbath mid time=evening] Mateo puts one hand in. He stops.
 * noise none
@@ -112,9 +112,9 @@ mateo 250 shock out,down
 + xn5bbucket 196 192 130
 * sound water-drops
 * wait 1.6
-マテオ> … 温[あたた]かい です 。 | ...It's {温かい warm}.
+マテオ> … 温[あたた]かい です 。 | ...(It) {です is} {温かい warm}.
 * wait .8
-マイマイ> 今日[きょう] は 、 とても 、 暑[あつ]い 日[ひ] です から 。 | Well, it's a {とても very} {暑い hot} day.
+マイマイ> 今日[きょう] は 、 とても 、 暑[あつ]い 日[ひ] です から 。 | {から Because} {今日 today} {です is} a {とても very} {暑い hot} {日 day}.
 * mark warm
 mateo laugh
 * react mateo laugh
@@ -125,10 +125,10 @@ mateo laugh
 mateo 250 plain pose=sit
 + xn5btub 224 186 74
 maimai 84 happy
-?> マイマイ | お湯[ゆ] は 、 どう です か 。 | {どう How}'s {お湯 the water}? | マテオ
-- right | ちょうど いい です 。 | It's just {ちょうど right}.
-- wrong | とても 、 寒[さむ]い です 。 | It's {とても very} {寒い cold} out. | 「 寒[さむ]い 」 は 、 天気[てんき] です よ 。 お湯[ゆ] は 、 どう です か 。 | 寒い is for the {天気 weather}. {どう How}'s {お湯 the water}?
-- near | とても 、 長[なが]い です 。 | It's {とても very} {長い long}. | 長[なが]い ？ お湯[ゆ] が ？ | {長い Long}? {お湯 The water}?
+?> マイマイ | お湯[ゆ] は 、 どう です か 。 | {どう How} {です is} {お湯 the water}? | マテオ
+- right | ちょうど いい です 。 | (It) {です is} {ちょうど+いい just right}.
+- wrong | とても 、 寒[さむ]い です 。 | (It) {です is} {とても very} {寒い cold} (out). | 「 寒[さむ]い 」 は 、 天気[てんき] です よ 。 お湯[ゆ] は 、 どう です か 。 | 寒い {です is} (for) the {天気 weather}. {どう How} {です#2 is} {お湯 the water}?
+- near | とても 、 長[なが]い です 。 | (It) {です is} {とても very} {長い long}. | 長[なが]い ？ お湯[ゆ] が ？ | {長い Long}? {お湯 The water}?
 &= good | ちょうど いい です | Just Right | ちょうどいい is "just right". It's the best thing you can say about a bath, and it took Maimai five hours to hear it.
 ^ 熱[あつ]く ない です 。 冷[つめ]たく ない です 。 「 ちょうど いい 」 です 。
 [xn5batbath wide time=evening] Mateo leans back and shuts his eyes.
@@ -139,9 +139,9 @@ mateo 250 happy pose=sit
 maimai 110 love
 マテオ> … ああ … 。 | ...Ahh...
 * wait 1.4
-マテオ> みんな は 、 毎日[まいにち] 、 これ です か 。 いい です ね … 。 | {みんな Everybody} gets {これ this} {毎日 every day}? That's {いい nice}...
+マテオ> みんな は 、 毎日[まいにち] 、 これ です か 。 いい です ね … 。 | {みんな Everybody} (gets) {これ this} {毎日 every day}? (That) {です#2 is} {いい nice}...
 * wait .8
-&= oops | 寒[さむ]い 、 冷[つめ]たい | Two Kinds of Cold | 寒い is for the weather, and 冷たい is for things you touch. Water, hands and ice cream are 冷たい. Winter is 寒い.
+&= oops | 寒[さむ]い 、 冷[つめ]たい | Cold (Weather), Cold (Things) | 寒い is for the weather, and 冷たい is for things you touch. Water, hands and ice cream are 冷たい. Winter is 寒い.
 ^ 冬[ふゆ] は 「 寒[さむ]い 」 です 。 水[みず] は 「 冷[つめ]たい 」 です 。
 [xn5batbath wide time=evening] Maimai puts the end of their foot into the tub, to check.
 * noise crickets
@@ -150,9 +150,9 @@ mateo 250 puzzled pose=sit
 + xn5btub 218 186 74
 maimai 150 shock
 * sound water-drops
-マイマイ> あっ ！ ちょうど いい です ！ | {あっ Oh}! It's just {ちょうど right}!
+マイマイ> あっ ！ ちょうど いい です ！ | {あっ Oh}! (It) {です is} {ちょうど+いい just right}!
 mateo laugh
-マテオ> はい 。 ちょうど いい です ね ！ | {はい Yes}. It is just {ちょうど right}!
+マテオ> はい 。 ちょうど いい です ね ！ | {はい Yes}. (It) {です is} {ちょうど+いい just right}, huh?
 * wait .8
 &= always
 % バケツ | The Bucket
@@ -162,14 +162,14 @@ mateo laugh
 mateo 250 happy pose=sit
 maimai 146 love
 + xn5btub 208 186 84
-マテオ> だれか が 沸[わ]かした=沸かす お風呂[ふろ] は 、 いい です ね 。 | A {お風呂 bath} that {だれか somebody} else {沸かした heated} is {いい nice}, isn't it?
+マテオ> だれか が 沸[わ]かした=沸かす お風呂[ふろ] は 、 いい です ね 。 | A {お風呂 bath} that {だれか somebody} (else) {沸かした heated} {です is} {いい nice}, huh?
 * mark nice
 * wait 1.4
 [xn5batbath mid time=night] Mateo holds out the small yellow bucket.
 * noise crickets
 maimai 92 plain
 mateo 250 happy hold,down hold=xn5bbucket,l,80
-マテオ> これ 、 どうぞ 。 | {どうぞ Here}, take {これ this}.
+マテオ> これ 、 どうぞ 。 | {どうぞ Please} (take) {これ this}.
 maimai love
 * wait .6
 [xn5batbath wide time=night] The bucket is on top of Maimai's shell. And then it isn't.
@@ -182,22 +182,22 @@ mateo 250 shock
 * hide pail
 * sound pop
 * wait 1
-マテオ> … 中[なか] は 、 お風呂[ふろ] です か ？ | ...Is there a {お風呂 bath} {中 in there}?
-マイマイ> いいえ 。 でも 、 広[ひろ]い です 。 | {いいえ No}. {でも But} it's {広い roomy}.
+マテオ> … 中[なか] は 、 お風呂[ふろ] です か ？ | ...{です Is} the {中 inside} a {お風呂 bath}?
+マイマイ> いいえ 。 でも 、 広[ひろ]い です 。 | {いいえ No}. {でも But} (it) {です is} {広い roomy}.
 * wait .8
 マイマイ> マテオ さん 、 日曜日[にちようび] は … 。 | {マテオ Mateo}, on {日曜日 Sunday}...
-&= before | 木曜日[もくようび] の 午後[ごご] | Thursday Afternoon: The Clinic
+&= before | 木曜日[もくようび] の 午後[ごご] | Thursday Afternoon
 [park wide time=evening] Dr. Priya with Maimai, and a round clock on top of Maimai's shell.
 * noise crickets
 + xn5bclock 64 92 90
 maimai 84 love
 priya 250 happy
-マイマイ> 時計[とけい] は 、 うち に 、 置[お]きます=置く ね 。 | I'll keep the {時計 clock} at {うち home}.
-&= next | 土曜日[どようび] の 手紙[てがみ] | Saturday: The Post Office
+マイマイ> 時計[とけい] は 、 うち に 、 置[お]きます=置く ね 。 | (I) {置きます will keep} the {時計 clock} at {うち home}.
+&= next | 土曜日[どようび] の 手紙[てがみ] | Saturday: The Letters
 [xn5batbank wide] The post office, with its doors shut. Maimai has a pile of letters.
 maimai 84 shock
 + xn5bletters 170 176 76
-マイマイ> 手紙[てがみ] が 、 六通[ろくつう] … 。 でも 、 休[やす]み です か ！ | {六通 Six} {手紙 letters}... {でも But} it's {休み closed}?!
+マイマイ> 手紙[てがみ] が 、 六通[ろくつう] … 。 でも 、 休[やす]み です か ！ | {六通 Six} {手紙 letters}... {でも But} {です is} (it) {休み closed}?!
 ? お風呂屋[ふろや] は 、 いつ 休[やす]み です か 。 | 金曜日[きんようび] | 土曜日[どようび] | 木曜日[もくようび]
 = | The paper says 金曜日は休み. Every bathhouse picks its own day. | When is the bathhouse closed?
 ^ ドア の 紙[かみ] に 、 「 金曜日[きんようび] は 休[やす]み 」 と 書[か]いて あります 。

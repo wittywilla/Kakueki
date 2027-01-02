@@ -36,7 +36,7 @@
 @ word 一人[ひとり] | one person; alone
 @ word お客[きゃく]さん | a visitor
 @ word うーん | hmm
-% 静[しず]か です | It's Quiet
+% 静[しず]か です | Quiet
 [xn5bnextdoor wide] The house next door, just like Mitsu's own, except that every curtain's shut. Mitsu is hiding behind nothing much.
 * noise birds
 mitsu 60 puzzled from=left by=walk in=2 k=.86
@@ -60,11 +60,11 @@ mitsu 60 plain k=.86 feet=slippers
 * wait 1
 * sound clock-tick
 * wait 1
-みつ> … 静[しず]か です 。 | ...It's {静か quiet}.
+みつ> … 静[しず]か です 。 | ...(It) {です is} {静か quiet}.
 * mark quiet
 * wait .8
 * titles
-% どうして ？ | Why Are You Here?
+% どうして ？ | Why?
 [xn5bquietroom wide] Pon comes around the corner, bareheaded. There are no long ears. There are two small round ones.
 * noise none
 mitsu 60 plain k=.86 feet=slippers
@@ -73,35 +73,35 @@ pon 230 happy k=.86 feet=slippers
 pon shock
 * sound record-scratch
 * wait 1
-みつ> … 耳[みみ] 。 | ...Your {耳 ears}.
+みつ> … 耳[みみ] 。 | ...(Your) {耳 ears}.
 pon sweat
 * wait .8
-ポン> … うさぎ じゃ ない です 。 | ...I{じゃ+ない 'm not} a {うさぎ rabbit}.
+ポン> … うさぎ じゃ ない です 。 | ...(I) {じゃ+ない+です am not} a {うさぎ rabbit}.
 mitsu happy
-みつ> はい 。 知[し]って=知る います=いる 。 | I {知って+います know}.
+みつ> はい 。 知[し]って=知る います=いる 。 | {はい Yes}. (I) {知って+います know}.
 * wait 1
 [xn5bquietroom mid] Pon stands very still. He looks sad.
 * noise none
 mitsu 92 plain
 pon 250 sad
-?> ポン | … どうして 、 来[き]ました=来る か 。 | ...{どうして Why} did you {来ました come}? | みつ
-- right | 話[はな]したい=話す です から 。 | {から Because} I want to talk.
-- near | 話[はな]しました=話す から 。 | {から Because} we {話しました talked}. | … 話[はな]しました=話す か ？ 今[いま] 、 来[き]ました=来る よ 。 | ...We {話しました talked}? You only just {来ました got here}.
-- wrong | おにぎり を 、 ください 。 | My {おにぎり rice ball}, {ください please}. | ごめん なさい ！ もう 、 食[た]べました=食べる ！ | {ごめん+なさい I'm sorry}! I {食べました ate} it {もう already}!
+?> ポン | … どうして 、 来[き]ました=来る か 。 | ...{どうして Why} did (you) {来ました come}? | みつ
+- right | 話[はな]したい=話す です から 。 | {から Because} (I) {話したい want to talk}.
+- near | 話[はな]しました=話す から 。 | {から Because} (we) {話しました talked}. | … 話[はな]しました=話す か ？ 今[いま] 、 来[き]ました=来る よ 。 | ...Did (we) {話しました talk}? (You) {来ました came} {今 just now}, {よ you know}.
+- wrong | おにぎり を 、 ください 。 | A {おにぎり rice ball}, {ください please}. | ごめん なさい ！ もう 、 食[た]べました=食べる ！ | {ごめん+なさい Sorry}! (I) {もう already} {食べました ate} (it)!
 [xn5bquietroom wide missed=1] Pon looks for something to give back. All he can find is a leaf.
 pon 230 sad k=.86 feet=slippers
 mitsu 60 sweat k=.86 feet=slippers
 + xn5bleaf 176 176 56
-ポン> … 葉[は]っぱ は 、 あります=ある 。 | ...I've got a {葉っぱ leaf}.
+ポン> … 葉[は]っぱ は 、 あります=ある 。 | ...(I) do {あります have} a {葉っぱ leaf}.
 * wait .8
 [xn5bquietroom wide] Mitsu sits down at the table. After a moment, Pon sits down, too.
 * noise none
 mitsu 90 plain pose=seiza feet=slippers
 pon 236 plain pose=seiza feet=slippers
 + xn5blongtable 166 172 76
-みつ> お父[とう]さん と 、 お母[かあ]さん は ？ | Where are your {お母さん mom} {と and} {お父さん dad}?
-ポン> お母[かあ]さん は 、 遠[とお]い 町[まち] に います=いる 。 日曜日[にちようび] に 、 電話[でんわ] を します=する 。 | My {お母さん mom}'s in a {町 town} {遠い far away}. She calls on {日曜日 Sundays}.
-ポン> お父[とう]さん は 、 駅[えき] で 、 働[はたら]いて=働く います=いる 。 夜[よる] の 仕事[しごと] です 。 | My {お父さん dad} {働いて+います works} at the {駅 station}. He works nights.
+みつ> お父[とう]さん と 、 お母[かあ]さん は ？ | What about (your) {お父さん dad} {と and} {お母さん mom}?
+ポン> お母[かあ]さん は 、 遠[とお]い 町[まち] に います=いる 。 日曜日[にちようび] に 、 電話[でんわ] を します=する 。 | {お母さん Mom} {います is} in a {遠い faraway} {町 town}. (She) {電話+します calls} on {日曜日 Sundays}.
+ポン> お父[とう]さん は 、 駅[えき] で 、 働[はたら]いて=働く います=いる 。 夜[よる] の 仕事[しごと] です 。 | {お父さん Dad} {働いて+います works} at the {駅 station}. (It) {です is} {夜 night} {仕事 work}.
 * mark night
 * wait .8
 % 朝[あさ] の 音[おと] | The Sound of Morning
@@ -111,26 +111,26 @@ ponpapa 262 sleepy pose=lie k=.8
 mitsu 50 plain k=.86 feet=slippers
 + xn5bquilt 236 176 100
 * wait 1.2
-ポン> 朝[あさ] は 、 寝[ね]ます=寝る 。 だから 、 静[しず]か に します=する 。 | He sleeps in the mornings. {だから So} I keep {静か quiet}. | off
+ポン> 朝[あさ] は 、 寝[ね]ます=寝る 。 だから 、 静[しず]か に します=する 。 | (He) {寝ます sleeps} in the {朝 morning}. {だから So} (I) {します keep} {静か quiet}. | off
 * wait 1.2
 [xn5bquietroom mid] Pon whispers. He's very good at whispering.
 * noise none
 mitsu 92 sad
 pon 250 plain
-ポン> 一人[ひとり] で 、 食[た]べます=食べる 。 一人[ひとり] で 、 「 いただきます 」 。 | I {食べます eat} {一人 by myself}. I say "{いただきます let's eat}" {一人#2 by myself}.
+ポン> 一人[ひとり] で 、 食[た]べます=食べる 。 一人[ひとり] で 、 「 いただきます 」 。 | (At home), (I) {食べます eat} {一人 alone}. {一人#2 Alone}, "{いただきます Let's eat}."
 * wait 1
 pon happy
-ポン> みつ さん の うち は 、 いつも 、 うるさい です 。 … いい です ね 。 | Your {うち house} is {いつも always} {うるさい noisy}. ...It's {いい nice}.
+ポン> みつ さん の うち は 、 いつも 、 うるさい です 。 … いい です ね 。 | {みつ Mitsu}, (your) {うち house} {です is} {いつも always} {うるさい noisy}. ...(It) {です#2 is} {いい nice}.
 * mark noisy
 mitsu shock
 * wait 1.4
-[xn5bquietroom wide] Pon points at the wall. Through it, very faintly, come nine rabbits, all talking at once.
+[xn5bquietroom wide] Pon points at the wall. Through it, very faintly, come eight rabbits, all talking at once.
 * noise crowd
 mitsu 90 puzzled pose=seiza feet=slippers
 pon 236 happy down,out pose=seiza feet=slippers
 + xn5blongtable 166 172 76
 * wait 1.6
-ポン> 朝[あさ] 、 聞[き]こえます=聞こえる 。 「 まだ です か ！ 」 「 いただきます ！ 」 | I {聞こえます can hear} it {朝 in the morning}. "Aren't you done {まだ yet}?" "{いただきます Let's eat}!"
+ポン> 朝[あさ] 、 聞[き]こえます=聞こえる 。 「 まだ です か ！ 」 「 いただきます ！ 」 | {朝 In the morning}, (I) {聞こえます can hear} (it). "{まだ Not yet}?!" "{いただきます Let's eat}!"
 * wait .8
 mitsu laugh
 * wait .8
@@ -138,11 +138,11 @@ mitsu laugh
 * noise none
 mitsu 92 happy
 pon 250 sweat
-?> ポン | … みんな に 、 言[い]います=言う か 。 | ...Are you going to {言います tell} {みんな everyone}? | みつ
-- right | いいえ 、 言[い]いません=言う 。 秘密[ひみつ] です 。 | {いいえ No}, I won't. It's a {秘密 secret}.
-- near | いいえ 、 言[い]いませんでした=言う 。 | {いいえ No}, I didn't tell them. | 昨日[きのう] の こと じゃ ない です 。 明日[あした] は ？ | I don't mean {昨日 yesterday}. What about {明日 tomorrow}?
-- wrong | はい 、 言[い]います=言う ！ | {はい Yes}, I'll {言います tell} them! | えっ … 。 じゃあ 、 もう 、 行[い]きません=行く … 。 | Oh... {じゃあ Then} I won't come {もう anymore}...
-&= good | 秘密[ひみつ] です | It's a Secret | 言いません is "I won't tell", and 言いませんでした is "I didn't tell". For a secret, the first one matters more.
+?> ポン | … みんな に 、 言[い]います=言う か 。 | ...Will (you) {言います tell} {みんな everybody}? | みつ
+- right | いいえ 、 言[い]いません=言う 。 秘密[ひみつ] です 。 | {いいえ No}, (I) {言いません won't tell}. (It) {です is} a {秘密 secret}.
+- near | いいえ 、 言[い]いませんでした=言う 。 | {いいえ No}, (I) {言いませんでした didn't tell}. | 昨日[きのう] の こと じゃ ない です 。 明日[あした] は ？ | (It) {じゃ+ない+です isn't} {こと about} {昨日 yesterday}. What about {明日 tomorrow}?
+- wrong | はい 、 言[い]います=言う ！ | {はい Yes}, (I) {言います will tell}! | えっ … 。 じゃあ 、 もう 、 行[い]きません=行く … 。 | {えっ Huh}... {じゃあ Then} (I) {行きません won't go} {もう anymore}...
+&= good | 秘密[ひみつ] です | A Secret | 言いません is "I won't tell", and 言いませんでした is "I didn't tell". For a secret, the first one matters more.
 ^ 「 言[い]いません 」 は 、 これ から の こと です 。
 [xn5bquietroom mid] They both go "shh", and then they both laugh, as quietly as they can.
 * noise none
@@ -154,24 +154,24 @@ pon 250 happy
 mitsu laugh
 pon laugh
 * wait .8
-&= oops | 言[い]いません=言う ！ | I Won't Tell! | 言いません is "I won't tell", 言いませんでした is "I didn't tell", and 言います is "I'll tell".
+&= oops | 言[い]いません=言う ！ | Not Telling! | 言いません is "I won't tell", 言いませんでした is "I didn't tell", and 言います is "I'll tell".
 ^ 秘密[ひみつ] の 時[とき] は 、 「 言[い]いません 」 です よ 。
 [xn5bquietroom mid] Pon has put his hat back on and pulled it down over his eyes. Mitsu lifts the edge of it.
 * noise none
 mitsu 92 sweat
 pon 250 cry hat=ears
-みつ> ごめん なさい ！ 言[い]いません=言う ！ 秘密[ひみつ] です ！ | {ごめん+なさい I'm sorry}! I {言いません won't tell}! It's a {秘密 secret}!
+みつ> ごめん なさい ！ 言[い]いません=言う ！ 秘密[ひみつ] です ！ | {ごめん+なさい Sorry}! (I) {言いません won't tell}! (It) {です is} a {秘密 secret}!
 * wait .8
 pon happy
 * wait 1
 &= always
 % 明日[あした] も | Tomorrow, Too
-[xn5bnextdoor wide time=evening] Evening. Mitsu goes home. Pon waves from the front door.
+[xn5bnextdoor wide time=evening] Evening. After a whole day next door, Mitsu goes home. Pon waves from the front door.
 * noise crickets
 mitsu 60 happy down,up k=.86
 pon 236 happy up,down k=.86
 みつ> 明日[あした] も 、 来[き]て=来る ください ！ | {来て+ください Please come} {明日 tomorrow}, {も too}!
-ポン> はい ！ 七時[しちじ] に ！ | I will! At {七時 seven}!
+ポン> はい ！ 七時[しちじ] に ！ | {はい Yes}! At {七時 seven o'clock}!
 * wait 1
 [xn5bdining wide time=evening] At home. Grandma is folding towels, one for everybody. Mitsu counts them without meaning to.
 * noise home
@@ -190,7 +190,7 @@ baba plain
 mitsu 120 puzzled k=.86 feet=slippers
 jiro 60 plain k=.86 feet=slippers
 * wait 1.2
-じろう> … だれ も 、 いません=いる 。 | ...There's {だれ+も nobody} in there.
+じろう> … だれ も 、 いません=いる 。 | ...{だれ+も Nobody} {いません is there}.
 * wait .8
 mitsu sad
 みつ> … ポン くん 。 | ...{ポン Pon}. | think
@@ -201,15 +201,15 @@ mitsu sad
 * noise home
 mitsu 92 shock
 jiro 250 sweat
-じろう> この 子[こ] は … よつば の 友達[ともだち] です 。 | {この This} is... {よつば Yotsuba}'s {友達 friend}.
-みつ> ちがいます=違う 。 となり の うち の 、 ポン くん です ！ | {ちがいます No}, he isn't. He's {ポン Pon}, from {となり next door}!
+じろう> この 子[こ] は … よつば の 友達[ともだち] です 。 | {この This} {子 kid}... {です is} {よつば+の Yotsuba's} {友達 friend}.
+みつ> ちがいます=違う 。 となり の うち の 、 ポン くん です ！ | {ちがいます Wrong}. (He) {です is} {ポン Pon}, from the {うち house} {となり next door}! | think
 &= next | 一人[ひとり] 、 いません=いる | One Missing
 [xn5bdining wide] The long table, and one rice ball left on the plate. Mitsu and Grandma look at it.
 mitsu 60 sad pose=seiza feet=slippers
 baba 270 sad pose=seiza feet=slippers
 + xn5blongtable 170 168 100
 + xn5bnigiri1 170 154 110
-みつ> 今日[きょう] は 、 静[しず]か です … 。 | It's {静か quiet} {今日 today}...
+みつ> 今日[きょう] は 、 静[しず]か です … 。 | (It) {です is} {静か quiet} {今日 today}...
 ? ポン くん の お父[とう]さん は 、 いつ 働[はたら]いて=働く います=いる か 。 | 夜[よる] | 朝[あさ] | 午後[ごご]
 = night | 夜の仕事です: he works nights at the station, so he sleeps in the mornings. | When does Pon's dad work?
 ^ 夜[よる] 、 駅[えき] で 働[はたら]いて います 。 だから 、 朝[あさ] は 寝[ね]ます 。

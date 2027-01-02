@@ -14,44 +14,44 @@
 @ word 髪[かみ] | hair
 @ word 一本[いっぽん] | one (long thing)
 @ word 五時間[ごじかん] | five hours
-% ぴかぴか に して ください | Make It Shiny, Please
+% ぴかぴか に して ください | Please Make (It) Shiny
 [street wide] A morning on the shopping street. Maimai the snail slides past the shops, looking very pleased.
 * noise crowd
 maimai -30 proud
 maimai 140 proud by=slide in=5 wait=no
 * wait .6
-マイマイ> 急行[きゅうこう] です ！ 今日[きょう] は 、 とこや へ 行[い]きます=行く ！ | {急行 Express}! {今日 Today} I'm {行きます going} to the {とこや barber}!
+マイマイ> 急行[きゅうこう] です ！ 今日[きょう] は 、 とこや へ 行[い]きます=行く ！ | {急行 Express}! {今日 Today} (I) {行きます am going} to the {とこや barber}!
 * wait 1.4
 maimai love
-マイマイ> ぴかぴか に して=する ください 。 ぴかぴか ！ | "Make it {ぴかぴか shiny}, {ください please}." {ぴかぴか#2 Shiny}!
+マイマイ> ぴかぴか に して=する ください 。 ぴかぴか ！ | {して+ください Please make} (it) {ぴかぴか shiny}. {ぴかぴか#2 Shiny}!
 [xn5batbarber wide] A barbershop with a red, white and blue pole. Its shutter is down. Maimai arrives and looks up.
 * noise birds
 maimai 76 tired from=left by=slide in=2.6
 * wait .5
 maimai happy
-マイマイ> ぴかぴか に して=する ください ！ | Make it {ぴかぴか shiny}, {ください please}!
+マイマイ> ぴかぴか に して=する ください ！ | {して+ください Please make} (it) {ぴかぴか shiny}!
 * wait 1.6
 [xn5batbarber close] The paper on the shutter. It says: Closed on Mondays and Tuesdays.
 + xn5bsigntue 170 100 170
 * sound boing
 * wait 1.8
-マイマイ> 月曜日[げつようび] と 、 火曜日[かようび] は … 休[やす]み … 。 | {休み Closed}... on {月曜日 Mondays} {と and} {火曜日 Tuesdays}... | off
+マイマイ> 月曜日[げつようび] と 、 火曜日[かようび] は … 休[やす]み … 。 | {月曜日 Mondays} {と and} {火曜日 Tuesdays}... {休み closed}... | off
 * titles
 % 帽子[ぼうし] の 人[ひと] | The Man in the Hat
 [xn5batbarber wide] A big man in an orange shirt and a woolly hat comes around the corner. He sees Maimai and pulls the hat down.
 * noise birds
 maimai 76 sad
 goro 262 plain hat=beanie from=right by=walk in=1.8
-ごろう> あっ 。 すみません 。 今日[きょう] は 、 休[やす]み です 。 | {あっ Oh}. {すみません Sorry}. We're {休み closed} {今日 today}.
+ごろう> あっ 。 すみません 。 今日[きょう] は 、 休[やす]み です 。 | {あっ Oh}. {すみません Sorry}. (We) {です are} {休み closed} {今日 today}.
 maimai plain
-マイマイ> とこや さん です か 。 | Are you the {とこや barber}?
+マイマイ> とこや さん です か 。 | {です Are} (you) the {とこや barber}?
 goro happy
-ごろう> はい 。 ごろう です 。 | I am. I'm Gorō.
+ごろう> はい 。 ごろう です 。 | {はい Yes}. (I) {です am} {ごろう Gorō}.
 マイマイ> 明日[あした] は ？ | How about {明日 tomorrow}?
-ごろう> 明日[あした] は 、 開[あ]いて=開く います=いる 。 九時[くじ] から 、 六時[ろくじ] まで です 。 | We're {開いて+います open} {明日 tomorrow}. {から From} {九時 nine} {まで to} {六時 six}.
+ごろう> 明日[あした] は 、 開[あ]いて=開く います=いる 。 九時[くじ] から 、 六時[ろくじ] まで です 。 | (We) {開いて+います are open} {明日 tomorrow}. {から From} {九時 nine} {まで to} {六時 six}.
 * wait .6
 maimai proud
-マイマイ> じゃあ 、 待[ま]ちます=待つ 。 | {じゃあ Then} I'll {待ちます wait}.
+マイマイ> じゃあ 、 待[ま]ちます=待つ 。 | {じゃあ Then} (I) {待ちます will wait}.
 goro shock
 ごろう> えっ 。 ここ で ？ | {えっ Huh}? {ここ Here}?
 [xn5batbarber mid] The wind blows. Gorō grabs his hat with one hand.
@@ -60,17 +60,17 @@ goro 250 sweat head,down hat=beanie
 * noise wind
 * sound whoosh
 * wait 1.2
-マイマイ> 暑[あつ]い です ね 。 | It's {暑い hot}, isn't it?
-ごろう> はい 、 暑[あつ]い です 。 | {はい Yes}, it is.
+マイマイ> 暑[あつ]い です ね 。 | (It) {です is} {暑い hot}, huh?
+ごろう> はい 、 暑[あつ]い です 。 | {はい Yes}, (it) {です is} {暑い hot}.
 * wait .8
-?> マイマイ | 帽子[ぼうし] を 、 取[と]りません=取る か 。 | Won't you take off your {帽子 hat}? | ごろう
-- right | いいえ 、 取[と]りません=取る 。 | {いいえ No}, I won't.
-- near | いいえ 、 取[と]りました=取る 。 | {いいえ No}, I took it off. | えっ 。 まだ 、 頭[あたま] の 上[うえ] です よ 。 | {えっ Huh}? It's {まだ still} on your {頭 head}.
-- wrong | はい 、 取[と]ります=取る ！ | Sure, I'll {取ります take} it off! | 取[と]って=取る ください ！ | Go ahead!
+?> マイマイ | 帽子[ぼうし] を 、 取[と]りません=取る か 。 | Won't (you) {取りません take off} (your) {帽子 hat}? | ごろう
+- right | いいえ 、 取[と]りません=取る 。 | {いいえ No}, (I) {取りません won't take} (it) off.
+- near | いいえ 、 取[と]りました=取る 。 | {いいえ No}, (I) {取りました took} (it) off. | えっ 。 まだ 、 頭[あたま] の 上[うえ] です よ 。 | {えっ Huh}? (It) {です is} {まだ still} {上 on} (your) {頭 head}.
+- wrong | はい 、 取[と]ります=取る ！ | {はい Yes}, (I) {取ります will take} (it) off! | 取[と]って=取る ください ！ | {取って+ください Please take} (it) off!
 [xn5batbarber mid missed=1] Gorō holds the hat with both hands now. It isn't coming off.
 maimai 92 puzzled
 goro 250 sweat head,head hat=beanie
-ごろう> … 明日[あした] 、 取[と]ります=取る 。 | ...I'll {取ります take} it off {明日 tomorrow}.
+ごろう> … 明日[あした] 、 取[と]ります=取る 。 | ...{明日 Tomorrow}, (I) {取ります will take} (it) off.
 マイマイ> 明日[あした] … 。 | {明日 Tomorrow}...
 [xn5batbarber mid] Maimai waits. Maimai is very good at waiting. Gorō looks left, then right, and gives up.
 * noise birds
@@ -80,8 +80,8 @@ goro 250 sweat head,down hat=beanie
 * wait 2
 * sound clock-tick
 goro sad
-ごろう> … 笑[わら]わないで=笑う ください ね 。 | ...{笑わないで+ください Please don't laugh}.
-マイマイ> 笑[わら]いません=笑う 。 | I {笑いません won't}.
+ごろう> … 笑[わら]わないで=笑う ください ね 。 | ...{笑わないで+ください Please don't laugh}, OK?
+マイマイ> 笑[わら]いません=笑う 。 | (I) {笑いません won't laugh}.
 % ごろう さん の 髪[かみ] | Gorō's Hair
 [xn5batbarber mid] Gorō has taken it off. One long hair stands straight up from the top of his head, like a flower.
 * noise none
@@ -94,19 +94,19 @@ maimai shock
 * wait 1
 ごろう> わたし は 、 毎日[まいにち] 、 みんな の 髪[かみ] を 切[き]ります=切る 。 | {毎日 Every day}, {わたし I} {切ります cut} {みんな everybody}'s {髪 hair}.
 * noise birds
-ごろう> でも 、 だれ も 、 わたし の 髪[かみ] を 切[き]りません=切る 。 | {でも But} {だれ+も nobody} cuts {わたし+の mine}.
+ごろう> でも 、 だれ も 、 わたし の 髪[かみ] を 切[き]りません=切る 。 | {でも But} {だれ+も nobody} {切りません cuts} {わたし+の my} {髪 hair}.
 * wait 1
 * mark nobody
-ごろう> この 一本[いっぽん] が 、 見[み]えません=見える 。 | I {見えません can't see} {この this} {一本 one} hair.
+ごろう> この 一本[いっぽん] が 、 見[み]えません=見える 。 | (I) {見えません can't see} {この this} {一本 one} (hair).
 [xn5batbarber mid] Gorō feels around for the hair with both hands. He misses it every time.
 maimai 92 sad
 goro 250 tired up,up g=292
 + xn5blonghair 250 96 100
 * sound squeak
-ごろう> ここ … ？ いいえ 、 ここ … ？ | Is it {ここ here}...? {いいえ No}, {ここ#2 here}...?
+ごろう> ここ … ？ いいえ 、 ここ … ？ | {ここ Here}...? {いいえ No}, {ここ#2 here}...?
 * wait 1
 maimai proud
-マイマイ> わたし が 、 切[き]ります=切る ！ | {わたし I}'ll {切ります cut} it!
+マイマイ> わたし が 、 切[き]ります=切る ！ | {わたし I} {切ります will cut} (it)!
 goro shock
 * react goro surprised
 [xn5batbarber wide] Gorō sits on a red barber's chair in front of the shop. Maimai is next to him, with a pair of scissors balanced on their shell.
@@ -116,14 +116,14 @@ goro shock
 goro 232 sweat pose=sit
 maimai 106 proud
 + xn5bscissors 92 92 90 id=cut
-ごろう> … はさみ は 、 どう やって 、 持[も]ちます=持つ か 。 | ...{どう+やって How} are you going to {持ちます hold} the {はさみ scissors}?
+ごろう> … はさみ は 、 どう やって 、 持[も]ちます=持つ か 。 | ...{どう+やって How} will (you) {持ちます hold} the {はさみ scissors}?
 * wait 1
 マイマイ> ゆっくり 。 | {ゆっくり Slowly}.
 * wait .8
-?> ごろう | 何時間[なんじかん] 、 かかります=かかる か 。 | How long will it take? | マイマイ
+?> ごろう | 何時間[なんじかん] 、 かかります=かかる か 。 | {何時間 How many hours} will (it) {かかります take}? | マイマイ
 - right | 五時間[ごじかん] です 。 | {五時間 Five hours}.
-- near | 五時[ごじ] です 。 | {五時 Five o'clock}. | 五時[ごじ] ？ 五時[ごじ] まで です か ？ | {五時#2 Five}? {まで Until} {五時 five o'clock}?
-- wrong | 一分[いっぷん] です ！ 急行[きゅうこう] です から ！ | {一分 One minute}! I'm an {急行 express}! | 一分[いっぷん] ！ | {一分 One minute}!
+- near | 五時[ごじ] です 。 | {五時 Five o'clock}. | 五時[ごじ] ？ 五時[ごじ] まで です か ？ | {五時 Five o'clock}? {まで Until} {五時#2 five o'clock}?
+- wrong | 一分[いっぷん] です ！ 急行[きゅうこう] です から ！ | {一分 One minute}! {から Because} (I) {です#2 am} an {急行 express}! | 一分[いっぷん] ！ | {一分 One minute}!
 &= good | 五時間[ごじかん] | Five Hours | 五時 is five o'clock. 五時間 is five hours. 間 is what makes it a length of time.
 ^ 「 五時[ごじ] 」 は 、 時計[とけい] の 時間[じかん] です 。 「 五時間[ごじかん] 」 は 、 長[なが]さ です 。
 [xn5batbarber wide time=evening cut=fade] The sun's going down. Maimai has climbed all the way up the back of the chair, and has just reached Gorō's head. Gorō is fast asleep.
@@ -137,10 +137,10 @@ maimai 272 proud k=.5 g=104 face=-1
 * sound snap
 * hide hair
 * wait .8
-マイマイ> はい 、 終[お]わりました=終わる ！ | There, {終わりました all done}!
+マイマイ> はい 、 終[お]わりました=終わる ！ | {はい There}, (it) {終わりました is done}!
 goro shock
-ごろう> … 何時[なんじ] です か 。 | ...{何時 What time} is it?
-マイマイ> 五時[ごじ] です 。 五時間[ごじかん] でした=です ！ | {五時 Five o'clock}. It took {五時間 five hours}!
+ごろう> … 何時[なんじ] です か 。 | ...{何時 What time} {です is} (it)?
+マイマイ> 五時[ごじ] です 。 五時間[ごじかん] でした=です ！ | {五時 Five o'clock}. (That) {でした was} {五時間 five hours}!
 &= oops | 一分[いっぷん] ？ | One Minute? | 一分 is one minute. For Maimai, one minute is about the time it takes to say "express".
 ^ 一分[いっぷん] は 、 短[みじか]い です 。 マイマイ は 、 ゆっくり です 。
 [xn5batbarber wide cut=wipe] One minute later. Maimai has moved about as far as a coin is wide.
@@ -151,7 +151,7 @@ goro 232 puzzled pose=sit
 + xn5blonghair 222 70 72
 maimai 108 angry
 + xn5bscissors 94 92 90
-ごろう> … 一分[いっぷん] です 。 | ...That's {一分 one minute}.
+ごろう> … 一分[いっぷん] です 。 | ...(That) {です is} {一分 one minute}.
 * wait .8
 マイマイ> まだ です 。 | Not {まだ yet}.
 * wait .6
@@ -162,7 +162,7 @@ maimai 108 angry
 goro 232 sleepy pose=sit
 maimai 128 proud
 * sound snap
-マイマイ> 五時間[ごじかん] と 、 一分[いっぷん] でした=です 。 | That was {五時間 five hours} {と and} {一分 one minute}.
+マイマイ> 五時間[ごじかん] と 、 一分[いっぷん] でした=です 。 | (That) {でした was} {五時間 five hours} {と and} {一分 one minute}.
 * clock none
 &= always
 % いい 髪[かみ] | Good Hair
@@ -173,9 +173,9 @@ goro 250 shock up,down
 * wait 1.4
 goro cry
 ごろう> … ありがとう 。 | ...{ありがとう Thank you}.
-ごろう> 二十年[にじゅうねん] … だれ も 、 切[き]りませんでした=切る 。 | For {二十年 twenty years}... {だれ+も nobody} cut it.
+ごろう> 二十年[にじゅうねん] … だれ も 、 切[き]りませんでした=切る 。 | For {二十年 twenty years}... {だれ+も nobody} {切りませんでした cut} (it).
 maimai love
-マイマイ> いい 髪[かみ] です よ 。 ぴかぴか です 。 | It's {いい good} {髪 hair}. It's {ぴかぴか shiny}.
+マイマイ> いい 髪[かみ] です よ 。 ぴかぴか です 。 | (It) {です is} {いい good} {髪 hair}. (It) {です#2 is} {ぴかぴか shiny}.
 * wait .8
 goro laugh
 * react goro laugh
@@ -188,38 +188,38 @@ goro 52 happy down,hold hold=xn5bcloth,r,70
 + spark 166 110 36
 * sound cloth
 * wait 1
-ごろう> はい 、 ぴかぴか です 。 | There. {ぴかぴか Shiny}.
-ごろう> この 椅子[いす] も 、 どうぞ 。 古[ふる]い です が 、 いい 椅子[いす] です 。 | Take {この this} {椅子 chair}, {も too}. It's {古い old}, but it's a {いい good} {椅子#2 chair}.
+ごろう> はい 、 ぴかぴか です 。 | {はい There}, (it) {です is} {ぴかぴか shiny}.
+ごろう> この 椅子[いす] も 、 どうぞ 。 古[ふる]い です が 、 いい 椅子[いす] です 。 | {どうぞ Please} (take) {この this} {椅子 chair}, {も too}. (It) {です is} {古い old}, {が but} {です#2 is} a {いい good} {椅子#2 chair}.
 maimai shock
-マイマイ> いい です か ！ うち に 、 置[お]きます=置く ！ | May I?! I'll keep it at {うち home}!
+マイマイ> いい です か ！ うち に 、 置[お]きます=置く ！ | {いい OK}?! (I) {置きます will keep} (it) at {うち home}!
 * wait .5
 * move seat 128 150 in=.9 by=arc
 * hide seat
 * sound pop
 * wait 1
 goro shock
-ごろう> … 椅子[いす] は ？ | ...Where's the {椅子 chair}?
+ごろう> … 椅子[いす] は ？ | ...(Where is) the {椅子 chair}?
 maimai smug
-マイマイ> 中[なか] です 。 広[ひろ]い です よ 。 | {中 Inside}. It's {広い roomy}.
+マイマイ> 中[なか] です 。 広[ひろ]い です よ 。 | {中 Inside}. (It) {です#2 is} {広い roomy}, you know.
 * mark shell
 * wait 1
-マイマイ> ごろう さん 、 日曜日[にちようび] は 、 仕事[しごと] です か 。 | Gorō, do you {仕事 work} on {日曜日 Sundays}?
+マイマイ> ごろう さん 、 日曜日[にちようび] は 、 仕事[しごと] です か 。 | {ごろう Gorō}, do (you) {仕事 work} on {日曜日 Sundays}?
 goro puzzled
-ごろう> 日曜日[にちようび] ？ | {日曜日 Sunday}?
+ごろう> 日曜日[にちようび] ？ | {日曜日 Sundays}?
 * wait .8
-マイマイ> … いいえ 、 何[なん] でも ないです=ない 。 | ...{いいえ No}, never mind.
+マイマイ> … いいえ 、 何[なん] でも ないです=ない 。 | ...{いいえ No}, {何+でも+ないです never mind}.
 &= before
 [xn5batmuseum wide] Outside the museum, Maimai puts Fumi's drawing into their shell.
 fumi 250 shock
 maimai 90 smug
 + xn5bdrawing 66 84 50
-マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | It's {広い roomy} {中 inside}.
+マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | The {中 inside} {です is} {広い roomy}, you know.
 &= next | 水曜日[すいようび] の 魚屋[さかなや] | Wednesday: The Fish Shop
 [n5river wide] A dog in a red hoodie sits by the river with a fishing rod. He looks worried.
 + bench 250 178 80 back
 maimai 84 puzzled
 shibao 250 sweat pose=sit hold=xn5brod,l,80
-マイマイ> 魚屋[さかなや] さん 。 魚[さかな] が いません=いる よ 。 | Mr. Fishmonger, there aren't any {魚 fish}.
+マイマイ> 魚屋[さかなや] さん 。 魚[さかな] が いません=いる よ 。 | {魚屋 Mr. Fishmonger}. {いません There aren't} any {魚 fish}, you know.
 ? とこや は 、 何時[なんじ] から 何時[なんじ] まで です か 。 | 九時[くじ] から 六時[ろくじ] まで | 五時[ごじ] から 九時[くじ] まで | 六時[ろくじ] から 九時[くじ] まで
 = | 九時から、六時まで: from nine until six. から comes after the start, and まで after the end. | When is the barbershop open?
 ^ ごろう さん は 「 九時[くじ] から 、 六時[ろくじ] まで 」 と 言[い]いました 。 月曜日[げつようび] と 火曜日[かようび] は 、 休[やす]み です 。

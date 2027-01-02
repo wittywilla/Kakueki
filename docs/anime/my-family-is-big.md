@@ -2,6 +2,10 @@
 
 N5, step 7. Season 1: Number Ten, six episodes. **This page gives away the ending.**
 
+Watch: in order
+
+No other series has to come first.
+
 **Title:** searched on January 1, 2027, in English and Japanese. Nothing with this name was found.
 
 **The question:** Who is number ten?
@@ -40,4 +44,4 @@ Nine rabbits share one house and one toilet. One morning Mitsu, the middle child
 3. **The Photo:** whose friend is that?
 4. **The House Next Door:** why Pon comes.
 5. **One Missing:** the morning he doesn't.
-6. **Number Six:** everybody knew.
+6. **Six:** everybody knew.

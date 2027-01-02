@@ -2,6 +2,10 @@
 
 N5, step 4. Season 1: To the House on the Right, six episodes. **This page gives away the ending.**
 
+Watch: in order
+
+No other series has to come first.
+
 **Title:** changed on January 1, 2027. The plan called it *Left, Right, Left* (みぎ、ひだり、みぎ), but みぎ・ひだり・みぎ is the name of a picture book from 2013. Nothing was found with the new name, in English or Japanese.
 
 **The question:** Who is the letter for?
@@ -31,6 +35,6 @@ Rain has washed the name off a letter. All that's left is "to the house on the r
 1. **Whose Right?:** two children, one letter, two rights.
 2. **The Red Door:** the door was red. Or was it blue?
 3. **Straight On:** they ask the way from somebody even more lost. He has a map that a girl in a big hat gave him. The star on it is Yui's house.
-4. **Somebody Behind You:** everybody's hiding from somebody. Daichi and Mr. Samuel each think they broke the other's flowerpot.
+4. **There's Somebody Behind (You):** everybody's hiding from somebody. Daichi and Mr. Samuel each think they broke the other's flowerpot.
 5. **Up and Down:** the wind takes the letter.
 6. **The House on the Right:** stand where I'm standing.

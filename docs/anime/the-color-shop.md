@@ -2,6 +2,10 @@
 
 N5, step 6. Season 1: Gray, six episodes. **This page gives away the ending.**
 
+Watch: in order
+
+No other series has to come first.
+
 **Title:** searched on January 1, 2027, in English and Japanese. Nothing with this name was found.
 
 **The question:** Why is there no gray in the shop?
@@ -18,7 +22,7 @@ At the end of an alley, a white goat sells colors in jars. Nobody pays money. Th
 | **Kuro** (クロさん), a crow | kuro, U | A little yellow | Nobody's waiting for him at home | Somebody is |
 | **Hoshiro** (ホシロ先生), an owl | hoshiro, D | White | Has mailed a blank page every winter for thirty years | Writes one line |
 
-**The rules of the shop:** A memory isn't taken. You still have it afterward, and now somebody else does too. Gray thinks it's lost until episode 3. · Yagi listens to every memory with his eyes shut. · The shop is only open after dark. · A color on the cat washes off by morning unless they pay for it.
+**The rules of the shop:** A memory isn't taken. You still have it afterward, and now somebody else does too. Gray thinks it's lost until episode 3. · Yagi listens to every memory with his eyes shut. · The shop is only open after dark. · A color on the cat washes off by morning unless they pay for it. Rain washes it off at once.
 
 **What it turns out to be:** Forty years ago Yagi was gray. One winter night a kitten was left at the door, so pale there was hardly any cat there. He gave it his gray, all of it, and that's why he's white and why there's no gray in the shop. The cat who wants to get rid of gray is wearing the best thing he ever had. He never says so. Hoshiro does.
 
@@ -36,6 +40,6 @@ At the end of an alley, a white goat sells colors in jars. Nobody pays money. Th
 1. **The Gray Cat:** I'd like red, please.
 2. **Two Blues:** a penguin wants the sky.
 3. **A Little Yellow:** a crow, and a street light that's out.
-4. **There's Nothing in This Jar:** white, and a photo in a drawer.
+4. **There's Nothing:** white, and a photo in a drawer.
 5. **Gray, Please:** everybody wants the one color they haven't got.
-6. **What Gray Is For.**
+6. **What Kind of Color Is Gray?**

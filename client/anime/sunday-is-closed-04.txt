@@ -1,4 +1,4 @@
-# a-n5-sic-4 | N5 | 木曜日[もくようび] の 午後[ごご] | Thursday Afternoon: The Clinic
+# a-n5-sic-4 | N5 | 木曜日[もくようび] の 午後[ごご] | Thursday Afternoon
 @ kind anime
 @ series sunday-is-closed 4
 @ subtitles on
@@ -15,116 +15,116 @@
 @ word 大丈夫[だいじょうぶ] | all right; okay
 @ word お風呂屋[ふろや] | a public bathhouse
 @ word お大事[だいじ]に | take care; get well soon
-% 足[あし] が 痛[いた]い です | My Foot Hurts
+% 足[あし] が 痛[いた]い です | (My) Foot Hurts
 [xn5batclinic wide] A small clinic. The doors are shut. Maimai the snail is in front of them, with a bandage on their one and only foot.
 * noise birds
 maimai 84 sad
 + xn5bbandage 104 182 62
 * wait 1
-マイマイ> 足[あし] が 、 痛[いた]い です … 。 | My {足 foot} {痛い hurts}...
-マイマイ> 月曜日[げつようび] も 、 火曜日[かようび] も 、 水曜日[すいようび] も 、 走[はし]りました=走る 。 | I {走りました ran} on {月曜日 Monday}, and {火曜日 Tuesday}, and {水曜日 Wednesday}.
+マイマイ> 足[あし] が 、 痛[いた]い です … 。 | (My) {足 foot} {痛い hurts}...
+マイマイ> 月曜日[げつようび] も 、 火曜日[かようび] も 、 水曜日[すいようび] も 、 走[はし]りました=走る 。 | (I) {走りました ran} on {月曜日 Monday}, and {火曜日 Tuesday}, and {水曜日 Wednesday}.
 * wait .6
 maimai puzzled
-マイマイ> 今日[きょう] は 、 木曜日[もくようび] 。 … 木曜日[もくようび] は 、 休[やす]み です か 。 | {今日 Today}'s {木曜日#2 Thursday}. ...Is it {休み closed} on {木曜日 Thursdays}?
+マイマイ> 今日[きょう] は 、 木曜日[もくようび] 。 … 木曜日[もくようび] は 、 休[やす]み です か 。 | {今日 Today} (is) {木曜日 Thursday}. ...{です Is} (it) {休み closed} on {木曜日#2 Thursdays}?
 [xn5batclinic close] The paper on the door. It says: Closed Thursday Afternoons.
 + xn5bsignthu 170 100 170
 * wait 1.6
-マイマイ> 木曜日[もくようび] の … 午後[ごご] … 。 | {木曜日 Thursday}... afternoons... | off
+マイマイ> 木曜日[もくようび] の … 午後[ごご] … 。 | {木曜日 Thursday}... {午後 afternoons}... | off
 [xn5batclinic mid] Maimai turns both eyes up to the sky.
 * clock 12:01
 maimai 120 shock
-マイマイ> 今[いま] 、 何時[なんじ] です か ！ | {何時 What time} is it {今 now}?!
+マイマイ> 今[いま] 、 何時[なんじ] です か ！ | {何時 What time} {です is} (it) {今 now}?!
 * sound clock-strike
 * wait 1.4
 maimai cry
-マイマイ> 十二時[じゅうにじ] … 一分[いっぷん] … 。 | {十二時 Twelve}... oh one...
+マイマイ> 十二時[じゅうにじ] … 一分[いっぷん] … 。 | {十二時 Twelve o'clock}... {一分 one minute} (past)...
 * clock none
 * titles
-% 休[やす]み の 先生[せんせい] | The Doctor's Day Off
+% 休[やす]み の 先生[せんせい] | The Doctor on a Day Off
 [park wide] The park behind the clinic. A doctor with a long braid is looking very carefully at a tree.
 * noise birds
 priya 232 plain face=1
 maimai 76 sad
 + xn5bbandage 96 182 62
-プリヤ先生> 大丈夫[だいじょうぶ] です か 。 どこ が 、 痛[いた]い です か 。 | Are you {大丈夫 all right}? {どこ Where} does it {痛い hurt}?
+プリヤ先生> 大丈夫[だいじょうぶ] です か 。 どこ が 、 痛[いた]い です か 。 | {です Are} (you) {大丈夫 all right}? {どこ Where} does (it) {痛い hurt}?
 maimai shock
-マイマイ> 足[あし] です ！ 足[あし] が 、 痛[いた]い です ！ | My {足 foot}! My {足#2 foot} {痛い hurts}!
+マイマイ> 足[あし] です ！ 足[あし] が 、 痛[いた]い です ！ | (My) {足 foot}! (My) {足#2 foot} {痛い hurts}!
 * wait .8
 priya shock face=-1
 プリヤ先生> えっ 。 | {えっ Huh}?
 * wait .6
-マイマイ> … 木[き] と 、 話[はな]して=話す いました=いる か 。 | ...Were you talking to the {木 tree}?
+マイマイ> … 木[き] と 、 話[はな]して=話す いました=いる か 。 | ...Were (you) {話して+いました talking} to the {木 tree}?
 priya sweat
 プリヤ先生> … はい 。 | ...{はい Yes}.
 [park mid] Dr. Priya bends down to look at Maimai. Her eyes are shining.
 * noise birds
 maimai 92 sad
 priya 250 love
-プリヤ先生> 医者[いしゃ] です 。 足[あし] を 、 見[み]せて=見せる ください ！ | I'm a {医者 doctor}. {見せて+ください Please show me} your {足 foot}!
-マイマイ> でも 、 先生[せんせい] は 、 休[やす]み です 。 | {でも But} you're off today.
+プリヤ先生> 医者[いしゃ] です 。 足[あし] を 、 見[み]せて=見せる ください ！ | (I) {です am} a {医者 doctor}. {見せて+ください Please show} (me your) {足 foot}!
+マイマイ> でも 、 先生[せんせい] は 、 休[やす]み です 。 | {でも But} {先生 Doctor}, (you) {です are} {休み off}.
 priya proud
-プリヤ先生> 大丈夫[だいじょうぶ] です ！ | That's {大丈夫 all right}!
+プリヤ先生> 大丈夫[だいじょうぶ] です ！ | (That) {です is} {大丈夫 all right}!
 * wait .6
 priya plain
-?> プリヤ先生 | いつ から 、 痛[いた]い です か 。 | {いつ How long} has it {痛い hurt}? | マイマイ
-- right | 昨日[きのう] から 、 痛[いた]い です 。 | It's {痛い hurt} {から since} {昨日 yesterday}.
-- near | 昨日[きのう] まで 、 痛[いた]かった=痛い です 。 | It hurt {まで until} {昨日 yesterday}. | まで ？ じゃあ 、 今日[きょう] は 、 大丈夫[だいじょうぶ] です か ？ | {まで Until}? {じゃあ So} it's {大丈夫 all right} {今日 today}?
-- wrong | 明日[あした] から 、 痛[いた]い です 。 | It'll {痛い hurt} {から from} {明日 tomorrow}. | 明日[あした] から ！ すごい です ね ！ | {から From} {明日 tomorrow}! That's amazing!
+?> プリヤ先生 | いつ から 、 痛[いた]い です か 。 | {から Since} {いつ when} has (it) {痛い hurt}? | マイマイ
+- right | 昨日[きのう] から 、 痛[いた]い です 。 | (It) {痛い has hurt} {から since} {昨日 yesterday}.
+- near | 昨日[きのう] まで 、 痛[いた]かった=痛い です 。 | (It) {痛かった hurt} {まで until} {昨日 yesterday}. | まで ？ じゃあ 、 今日[きょう] は 、 大丈夫[だいじょうぶ] です か ？ | {まで Until}? {じゃあ Then} {です are} (you) {大丈夫 all right} {今日 today}?
+- wrong | 明日[あした] から 、 痛[いた]い です 。 | (It) {痛い will hurt} {から from} {明日 tomorrow}. | 明日[あした] から ！ すごい です ね ！ | {から From} {明日 tomorrow}! (That) {です is} {すごい amazing}!
 [park mid missed=1] Dr. Priya writes it all down. Maimai starts counting days on their eyes.
 maimai 92 dizzy
 priya 250 happy down,hold hold=xn5bpad,r,80
-マイマイ> 明日[あした] … 昨日[きのう] … 。 痛[いた]い の は 、 今[いま] です ！ | {明日 Tomorrow}... {昨日 yesterday}... It {痛い hurts} {今 now}!
+マイマイ> 明日[あした] … 昨日[きのう] … 。 痛[いた]い の は 、 今[いま] です ！ | {明日 Tomorrow}... {昨日 yesterday}... (It) {痛い hurts} {今 now}!
 [park wide] Dr. Priya kneels and ties a fresh bandage. Maimai watches.
 * noise birds
 priya 222 happy pose=kneel
 maimai 104 plain
 + xn5bbandage 124 182 70
 * sound cloth
-プリヤ先生> 毎日[まいにち] 、 走[はし]りました=走る ね 。 | You've been {走りました running} {毎日 every day}, haven't you?
+プリヤ先生> 毎日[まいにち] 、 走[はし]りました=走る ね 。 | (You) {走りました ran} {毎日 every day}, right?
 maimai proud
-マイマイ> はい 。 急行[きゅうこう] です から ！ | {はい Yes}. I'm an {急行 express}!
-プリヤ先生> 今日[きょう] は 、 よく 、 休[やす]んで=休む ください 。 | Please get plenty of {休んで+ください rest} {今日 today}.
+マイマイ> はい 。 急行[きゅうこう] です から ！ | {はい Yes}. {から Because} (I) {です am} an {急行 express}!
+プリヤ先生> 今日[きょう] は 、 よく 、 休[やす]んで=休む ください 。 | {休んで+ください Please rest} {よく well} {今日 today}.
 * wait .8
 maimai puzzled
-マイマイ> … どう やって 、 休[やす]みます=休む か 。 | ...{どう+やって How} do you {休みます rest}?
+マイマイ> … どう やって 、 休[やす]みます=休む か 。 | ...{どう+やって How} do (I) {休みます rest}?
 * wait 1
 priya puzzled
 プリヤ先生> … 。 | ...
 * wait 1
-プリヤ先生> … わかりません=わかる 。 | ...{わかりません I don't know}.
+プリヤ先生> … わかりません=わかる 。 | ...(I) {わかりません don't know}.
 * mark rest
 * sound boing
-% 大丈夫[だいじょうぶ] です か | Are You All Right?
+% 大丈夫[だいじょうぶ] です か | Are (You) All Right?
 [park wide] A pigeon lands on the path. Dr. Priya jumps up at once.
 * noise birds
 maimai 80 plain
 + xn5bbandage 100 182 62
 priya 200 shock
 + xn5bpigeon 292 188 90 id=bird
-プリヤ先生> 大丈夫[だいじょうぶ] です か ！ どこ が 、 痛[いた]い です か ！ | Are you {大丈夫 all right}?! {どこ Where} does it {痛い hurt}?!
+プリヤ先生> 大丈夫[だいじょうぶ] です か ！ どこ が 、 痛[いた]い です か ！ | {です Are} (you) {大丈夫 all right}?! {どこ Where} does (it) {痛い hurt}?!
 * sound whoosh
 * wait 1.2
-マイマイ> 先生[せんせい] 。 それ は 、 鳩[はと] です 。 | {先生 Doctor}. {それ That}'s a {鳩 pigeon}.
+マイマイ> 先生[せんせい] 。 それ は 、 鳩[はと] です 。 | {先生 Doctor}. {それ That} {です is} a {鳩 pigeon}.
 priya sweat
-プリヤ先生> 元気[げんき] な 、 鳩[はと] です ね … 。 | It's a healthy {鳩 pigeon}...
+プリヤ先生> 元気[げんき] な 、 鳩[はと] です ね … 。 | (It) {です is} a {元気 healthy} {鳩 pigeon}, huh...
 [park mid] Maimai comes closer and looks up into Dr. Priya's face. There are dark lines under her eyes.
 * noise birds
 maimai 92 plain
 priya 250 tired
 * wait 1.4
-マイマイ> 先生[せんせい] は 、 大丈夫[だいじょうぶ] です か 。 | Are you {大丈夫 all right}, {先生 Doctor}?
+マイマイ> 先生[せんせい] は 、 大丈夫[だいじょうぶ] です か 。 | {先生 Doctor}, {です are} (you) {大丈夫 all right}?
 priya shock
 * wait 1.6
 プリヤ先生> … わたし ？ | ...{わたし Me}?
 priya plain
-プリヤ先生> みんな に 、 聞[き]きます=聞く 。 でも 、 だれ も 、 わたし に 、 聞[き]きません=聞く 。 | I {聞きます ask} {みんな everybody} that. {でも But} {だれ+も nobody} asks {わたし me}.
+プリヤ先生> みんな に 、 聞[き]きます=聞く 。 でも 、 だれ も 、 わたし に 、 聞[き]きません=聞く 。 | (I) {聞きます ask} {みんな everybody}. {でも But} {だれ+も nobody} {聞きません asks} {わたし me}.
 * wait 1
 * mark asked
-?> マイマイ | 先生[せんせい] は 、 どこ が 、 痛[いた]い です か 。 | {どこ Where} does it {痛い hurt}, {先生 Doctor}? | プリヤ先生
-- right | 痛[いた]くない=痛い です 。 でも 、 とても 、 眠[ねむ]い です 。 | It doesn't hurt. {でも But} I'm {とても very} sleepy.
-- near | 痛[いた]くない=痛い です 。 でも 、 とても 、 寒[さむ]い です 。 | It doesn't hurt. {でも But} I'm {とても very} {寒い cold}. | 寒[さむ]い ？ 今日[きょう] は 、 暑[あつ]い です よ 。 | {寒い Cold}? It's {暑い hot} {今日 today}.
-- wrong | 大丈夫[だいじょうぶ] です ！ 次[つぎ] の 人[ひと] 、 どうぞ ！ | I'm {大丈夫 fine}! {次 Next}, {どうぞ please}! | 次[つぎ] … は 、 先生[せんせい] です 。 | {次 Next}... is you, {先生 Doctor}.
-&= good | 眠[ねむ]い です | I'm Sleepy | 眠い is "sleepy", and 寒い is "cold". It took Dr. Priya a long time to say the first one.
+?> マイマイ | 先生[せんせい] は 、 どこ が 、 痛[いた]い です か 。 | {先生 Doctor}, {どこ where} does (it) {痛い hurt}? | プリヤ先生
+- right | 痛[いた]くない=痛い です 。 でも 、 とても 、 眠[ねむ]い です 。 | (It) {痛くない doesn't hurt}. {でも But} (I) {です#2 am} {とても very} {眠い sleepy}.
+- near | 痛[いた]くない=痛い です 。 でも 、 とても 、 寒[さむ]い です 。 | (It) {痛くない doesn't hurt}. {でも But} (I) {です#2 am} {とても very} {寒い cold}. | 寒[さむ]い ？ 今日[きょう] は 、 暑[あつ]い です よ 。 | {寒い Cold}? (It) {です is} {暑い hot} {今日 today}.
+- wrong | 大丈夫[だいじょうぶ] です ！ 次[つぎ] の 人[ひと] 、 どうぞ ！ | (I) {です am} {大丈夫 fine}! {次 Next} {人 person}, {どうぞ please}! | 次[つぎ] … は 、 先生[せんせい] です 。 | {次 Next}... {です is} (you), {先生 Doctor}.
+&= good | 眠[ねむ]い です | (I) Am Sleepy | 眠い is "sleepy", and 寒い is "cold". It took Dr. Priya a long time to say the first one.
 ^ 「 眠[ねむ]い 」 は 、 寝[ね]たい です 。 先生[せんせい] は 、 はじめて 言[い]いました 。
 [park wide] Dr. Priya sits down on a bench for the first time today. Maimai is right beside her.
 + bench 236 176 90 back
@@ -132,14 +132,14 @@ priya 236 tired pose=sit
 maimai 110 happy
 + xn5bbandage 130 182 62
 マイマイ> じゃあ 、 休[やす]みましょう=休む 。 | {じゃあ Then} {休みましょう let's rest}.
-プリヤ先生> … どう します=する か 。 | ...{どう How} do we do it?
-マイマイ> 目[め] を 、 閉[と]じて=閉じる … | {閉じて Close} your {目 eyes}...
+プリヤ先生> … どう します=する か 。 | ...{どう How} do (we) {します do} (it)?
+マイマイ> 目[め] を 、 閉[と]じて=閉じる … | {閉じて Close} (your) {目 eyes}...
 * wait .8
 priya sleepy
 * wait 1
 maimai love
-マイマイ> … 急行[きゅうこう] です ね 。 | ...Now that was an {急行 express}.
-&= oops | 次[つぎ] の 人[ひと] | Next, Please | 大丈夫です is easy to say, even when it isn't quite true. Next time, she could try 眠いです, "I'm sleepy".
+マイマイ> … 急行[きゅうこう] です ね 。 | ...(That) {です is} an {急行 express}, huh?
+&= oops | 次[つぎ] の 人[ひと] | The Next Person | 大丈夫です is easy to say, even when it isn't quite true. Next time, she could try 眠いです, "I'm sleepy".
 ^ 先生[せんせい] は 、 すぐ 「 大丈夫[だいじょうぶ] です 」 と 言[い]います 。 でも 、 眠[ねむ]い です 。
 [park wide] Dr. Priya calls for the next patient. There's nobody there. She's talking to a street lamp.
 + bench 252 176 90 back
@@ -169,12 +169,12 @@ maimai 110 sleepy
 + xn5bbandage 130 182 62
 * wait 1.6
 priya shock
-プリヤ先生> 何時[なんじ] です か ！ | {何時 What time} is it?!
+プリヤ先生> 何時[なんじ] です か ！ | {何時 What time} {です is} (it)?!
 * wait .8
-マイマイ> 六時[ろくじ] です 。 | It's {六時 six}.
-プリヤ先生> … 六[ろく] 時間[じかん] 、 寝[ね]ました=寝る か 。 | ...I {寝ました slept} for {六 six} {時間 hours}?
+マイマイ> 六時[ろくじ] です 。 | (It) {です is} {六時 six o'clock}.
+プリヤ先生> … 五[ご] 時間[じかん] 、 寝[ね]ました=寝る か 。 | ...(I) {寝ました slept} for {五 five} {時間 hours}?
 maimai proud
-マイマイ> はい 。 わたし も です 。 | {はい Yes}. So did {わたし I}.
+マイマイ> はい 。 わたし も です 。 | {はい Yes}. {わたし Me}, {も too}.
 * wait .8
 priya laugh
 * react priya laugh
@@ -183,10 +183,10 @@ priya laugh
 maimai 92 plain
 priya 250 plain front,down hold=xn5bclock,l,50
 * sound clock-tick
-プリヤ先生> わたし は 、 いつも 、 時計[とけい] を 見[み]て=見る います=いる 。 | {わたし I}'m {いつも always} {見て looking} at a {時計 clock}.
+プリヤ先生> わたし は 、 いつも 、 時計[とけい] を 見[み]て=見る います=いる 。 | {わたし I} {いつも always} {見て+います look} at a {時計 clock}.
 * wait .8
 priya happy
-プリヤ先生> これ 、 どうぞ 。 木曜日[もくようび] の 午後[ごご] は 、 いりません=要る 。 | {どうぞ Here}. I {いりません don't need} it on {木曜日 Thursday} afternoons.
+プリヤ先生> これ 、 どうぞ 。 木曜日[もくようび] の 午後[ごご] は 、 いりません=要る 。 | {これ+どうぞ Here you go}. (I) {いりません don't need} (it) on {木曜日 Thursday} {午後 afternoons}.
 maimai shock
 [park wide time=evening] The clock is on top of Maimai's shell. It ticks.
 * noise crickets
@@ -195,36 +195,36 @@ maimai 84 love
 + xn5bbandage 104 182 62
 priya 250 happy
 * sound clock-tick
-マイマイ> うち に 、 置[お]きます=置く ね 。 | I'll keep it at {うち home}.
+マイマイ> うち に 、 置[お]きます=置く ね 。 | (I) {置きます will keep} (it) at {うち home}.
 * wait .5
 * move tick 66 142 in=.6 by=drop
 * hide tick
 * sound pop
 * wait .8
 priya shock
-プリヤ先生> … 大丈夫[だいじょうぶ] です か ？ | ...Are you {大丈夫 all right}?
+プリヤ先生> … 大丈夫[だいじょうぶ] です か ？ | ...{です Are} (you) {大丈夫 all right}?
 maimai smug
-マイマイ> 大丈夫[だいじょうぶ] です 。 中[なか] は 、 広[ひろ]い です 。 | I'm {大丈夫 fine}. It's {広い roomy} {中 inside}.
+マイマイ> 大丈夫[だいじょうぶ] です 。 中[なか] は 、 広[ひろ]い です 。 | (I) {です am} {大丈夫 fine}. The {中 inside} {です#2 is} {広い roomy}.
 * mark shell
 * wait 1
 * sound clock-strike
 * wait 1.2
 マイマイ> 先生[せんせい] 、 日曜日[にちようび] は … 。 | {先生 Doctor}, on {日曜日 Sunday}...
 priya happy
-プリヤ先生> 日曜日[にちようび] ？ 休[やす]み です 。 | {日曜日 Sunday}? I'm off.
+プリヤ先生> 日曜日[にちようび] ？ 休[やす]み です 。 | {日曜日 Sunday}? (I) {です am} {休み off}.
 * wait .8
 maimai love
-マイマイ> … はい 。 休[やす]み です ね 。 | ...{はい Yes}. It's a {休み day off}, isn't it?
+マイマイ> … はい 。 休[やす]み です ね 。 | ...{はい Yes}. (It) {です is} a {休み day off}, right?
 &= before
 [n5river wide time=evening] By the river, a plate that's wider than Maimai has just gone into Maimai's shell.
 maimai 84 smug
 shibao 250 shock
-マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | It's {広い roomy} {中 inside}.
+マイマイ> 中[なか] は 、 広[ひろ]い です よ 。 | The {中 inside} {です is} {広い roomy}, you know.
 &= next | 金曜日[きんようび] の お風呂屋[ふろや] | Friday: The Bathhouse
 [xn5batbath wide] A bathhouse with a tall chimney and its doors shut. A man with a big beard is standing outside.
 maimai 84 tired
 mateo 262 sad
-マイマイ> お風呂[ふろ] も … 休[やす]み です か 。 | The {お風呂 bath}'s {休み closed}, {も too}...?
+マイマイ> お風呂[ふろ] も … 休[やす]み です か 。 | The {お風呂 bath}, {も too}... {です is} (it) {休み closed}?
 ? クリニック は 、 いつ 休[やす]み です か 。 | 木曜日[もくようび] の 午後[ごご] | 木曜日[もくようび] の 朝[あさ] | 毎日[まいにち] の 午後[ごご]
 = | The paper says 木曜日 午後は休み. Maimai got there at 12:01, one minute into the afternoon. | When is the clinic closed?
 ^ 木曜日[もくようび] の 午後[ごご] です 。 マイマイ は 、 十二時[じゅうにじ] 一分[いっぷん] に 来[き]ました 。
