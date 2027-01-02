@@ -194,3 +194,13 @@ const crayon = '#8A5A34';
 const sheetOf = s => b(-40, -30, 80, 60, '#FFFEF8', 1, 2.2) + s;
 add('xn5cdrawbear', sheetOf(o(-11, -17, 5, 5, '#C98F5A', 1.6) + o(11, -17, 5, 5, '#C98F5A', 1.6) + o(0, -6, 15, 14, '#C98F5A', 1.8) + p('M-12 8q12-6 24 0l2 16h-28z', '#E8604C', 1.6) + L('M-8-8q3 3 6 0M2-8q3 3 6 0M-3 3q3-3 6 0', 1.6) + L('M-7-4v9M7-4v9', 3, '#6FB3E0') + o(0, -2, 2, 1.5, INK, 0) + o(-29, -19, 5, 5, '#FFC93C', 1.2)), [42, 32], [0, 20, 90, 0]);
 add('xn5cdrawman', sheetOf(b(-31, -22, 62, 44, '#DFF1FA', 1, 2.4) + o(-4, -7, 9, 9, '#FFE0C8', 1.6) + p('M-13-9q-1-10 9-10t9 10q-9-5-18 0z', '#4A4048', 1.2) + o(-7, -6, 1, 1.3, INK, 0) + o(-1, -6, 1, 1.3, INK, 0) + L('M-7-2q3 3 6 0', 1.3) + p('M-14 21q0-18 10-18t10 18z', '#FFFFFF', 1.6) + L('M-4 4v9', 2.2, '#4A7FC4') + b(8, 7, 18, 11, '#4A4048', 1, 1.4) + b(10, 9, 7, 7, W, 0, .8) + o(21, 12, 2.4, 2.4, '#E8604C', .8)), [42, 32], [0, 20, 90, 0]);
+// Ears cut out of paper and held on with tape, for a robot; and a closed sign that people have left cards around.
+add('xn5cpaperears', [-13, 13].map(x => `<g transform="translate(${x} 0) rotate(${x * .9})">${p('M-7 4q-5-30 0-44q7-9 13 0q5 16 0 44z', '#FFFEF8', 2.2) + p('M-3 0q-3-22 0-34q3-5 6 0q3 12 0 34z', '#F7C5D2', 0) + b(-9, -3, 17, 7, '#F3E3A8', 1, 1.2)}</g>`).join(''), [26, 50]);
+const card = (x, y, r, c, s) => `<g transform="translate(${x} ${y}) rotate(${r})">${b(-10, -8, 20, 16, c, 1, 1.5) + s}</g>`, heart = p('M0 4q-7-5-4-8q3-2 4 1q1-3 4-1q3 3-4 8z', '#E8604C', 0);
+add('xn5cnotes', b(-24, -14, 48, 28, '#FFFDF2', 1, 2.2) + L('M-14-14L0-26 14-14', 1.8) + say(0, 5, 12, 'お休み') + card(-36, -16, -12, '#FFE3A0', heart) + card(36, -18, 9, '#D7ECF7', heart) + card(-36, 12, 7, '#F7D6DE', L('M-5-2h10M-5 2h7', 1.4)) + card(37, 10, -8, '#DDEFCF', heart) + card(-14, 26, -5, '#FFFDF5', L('M-6-2h11M-6 2h8', 1.4)) + card(14, 27, 6, '#FFE3A0', heart), [50, 38]);
+// A light where there shouldn't be one: the window in the lion's door, from outside.
+add('xn5cdoorlight', b(-10, -12, 20, 18, '#FFE27A', 1, 2.2) + L('M0-12V6M-10-3H10', 1.4) + `<g opacity=".28">${o(0, -3, 26, 24, '#FFE27A', 0)}</g>`, [28, 28]);
+// The zoo at night, painted dark by itself, so a lit window can really shine in it.
+const dusk = s => s.replace(/#[0-9A-F]{6}\b/gi, h => '#' + [1, 3, 5].map((i, n) => Math.round(parseInt(h.slice(i, i + 2), 16) * .5 + [31, 42, 107][n] * .5).toString(16).padStart(2, '0')).join(''));
+N5C_PLACES.xn5czoonight = wide => dusk(N5C_PLACES.xn5czoopath(wide));
+add('xn5clookers', onlooker(-34, '#F7A8BC', '#8A5A34', 0) + at(-8, 2, .78, onlooker(0, YELLOW, INK, 0)) + onlooker(22, '#8BB8E8', '#4A4048', 0) + at(46, 2, .74, onlooker(0, '#9CCB86', '#B98050', 0)), [60, 42]);

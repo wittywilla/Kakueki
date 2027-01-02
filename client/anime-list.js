@@ -12,4 +12,5 @@ export const ANIME = [
   { id: 'a-snow-day-4', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 4, title: '傘[かさ]', en: 'The Umbrella', mins: 4, file: 'snow-day-sun-day-04.txt', star: ['kid', 'gran'], bg: 'xn5cyardrainy' },
   { id: 'a-little-zoo-1', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 1, title: '五時[ごじ] です', en: "It's Five O'Clock", mins: 4, file: 'the-little-zoo-next-door-01.txt', star: ['haru', 'kumada'], bg: 'xn5czoogate' },
   { id: 'a-little-zoo-2', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 2, title: '隣[となり] の くま', en: 'The Bear Next Door', mins: 4, file: 'the-little-zoo-next-door-02.txt', star: ['kumada', 'mimi'], bg: 'xn5cflats' },
+  { id: 'a-little-zoo-3', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 3, title: 'うさぎ は お休[やす]み です', en: 'The Rabbit Is Off Today', mins: 4, file: 'the-little-zoo-next-door-03.txt', star: ['mimi', 'ponkotsu'], bg: 'library' },
 ];
