@@ -1,4 +1,4 @@
-# a-n4-12 | N4 | 聞[き]こえて いた の ？ | You Could Hear Me
+# a-n4-12 | N4 | 聞[き]こえて いた の ？ | Could (You) Hear (Me)?
 @ kind anime
 @ series the-next-platform-over 12
 @ subtitles on
@@ -64,40 +64,40 @@ mei 180 plain hold,hold hold=hat,both,80 wear=overcoat
 * wait 1
 [platform close time=dawn] Mei hardly moves her lips.
 mei C plain wear=overcoat
-メイ> … ミミ 。 靴[くつ] の ひも が 、 ほどけて=ほどける いる よ 。 | ...Mimi. Your shoelace is undone. | whisper
+メイ> … ミミ 。 靴[くつ] の ひも が 、 ほどけて=ほどける いる よ 。 | ...{ミミ Mimi}. (Your) {靴+ひも shoelace} is {ほどけて+いる undone}. | whisper
 * wait .8
 [station wide time=dawn] Mimi bends over to look at their shoes.
-mimi 190 puzzled pose=bow wear=scarf
+mimi 190 puzzled pose=bow
 * wait .6
-ミミ> … ひも 、 ない けど 。 | ...But they don't have laces. | think
+ミミ> … ひも 、 ない けど 。 | ...{けど But} (there) are {ない no} {ひも laces}. | think
 mimi shock pose=none ears=up
 * sound record-scratch
 * wait 1
-ミミ> … 今[いま] の は 、 声[こえ] だった 。 看板[かんばん] じゃ 、 なかった=ない 。 | ...That was a voice. It wasn't a sign. | think
+ミミ> … 今[いま] の は 、 声[こえ] だった 。 看板[かんばん] じゃ 、 なかった=ない 。 | ...{今 That} {だった was} a {声 voice}. (It) {じゃ+なかった wasn't} a {看板 sign}. | think
 * titles
 [platform wide time=dawn] Mei's eyes are wide. She tries again.
 mei 180 shock wear=overcoat hat=sun
 * wait .8
-メイ> … もう 一回[いっかい] 。 | ...One more time. | whisper
+メイ> … もう 一回[いっかい] 。 | ...{もう+一回 One more time}. | whisper
 * wait .5
 mei smug
-メイ> … アルミ缶[かん] の 上[うえ] に ある 、 みかん 。 | ...A mandarin on a can, man. | whisper
+メイ> … アルミ缶[かん] の 上[うえ] に ある 、 みかん 。 | ...A {みかん mandarin} {上 on} a {アルミ缶 can}, (man). | whisper
 * wait .6
 [station close time=dawn] Mimi is trying very hard not to laugh.
-mimi C sweat ears=up wear=scarf
+mimi C sweat ears=up
 * wait .8
-ミミ> だめ 。 今[いま] 、 笑[わら]って=笑う は 、 だめ … 。 | No. Don't laugh. Not now... | think
+ミミ> だめ 。 今[いま] 、 笑[わら]って=笑う は 、 だめ … 。 | {だめ No}. (I) {笑って+だめ#2 mustn't laugh} {今 now}... | think
 * sound heartbeat
 * wait .8
 mimi laugh
-ミミ> … ふっ 。 | ...Pfft. | whisper
+ミミ> … ふっ 。 | ...{ふっ Pfft}. | whisper
 mimi shock
 * wait .8
 [platform close time=dawn] Mei almost laughs, too. Then it stops.
 mei C laugh wear=overcoat hat=sun
 * wait .8
 mei sad
-メイ> … やっぱり 。 | ...I knew it. | whisper
+メイ> … やっぱり 。 | ...{やっぱり Knew it}. | whisper
 * wait 1
 % ぜんぶ ？ | Everything?
 [platform wide time=day cut=fade] Mei remembers. She's on bench seven, talking to a sparrow.
@@ -107,77 +107,77 @@ mei sad
 + n4seven 246 128 90 back
 mei 196 happy pose=sit face=-1
 + bird 110 176 50
-メイ> すずめ の 、 部長[ぶちょう] も … ？ | My sparrow boss...? | off
+メイ> すずめ の 、 部長[ぶちょう] も … ？ | The {すずめ sparrow} {部長 boss}, {も too}...? | off
 * wait .8
 [platform wide time=evening] Mei remembers. She's laughing into her phone, with nobody on the other end.
 * noise platform
 mei 180 laugh down,ear hold=phone,r wear=overcoat
-メイ> 電話[でんわ] の 、 練習[れんしゅう] も … ？ | Practicing my phone calls...? | off
+メイ> 電話[でんわ] の 、 練習[れんしゅう] も … ？ | The {電話 phone} {練習 practice}, {も too}...? | off
 * wait .8
 [n4stairs2 wide weather=rain] Mei remembers. She's halfway up the stairs, in the rain.
 * noise rain
 mei 170 sad wear=overcoat hat=sun g=112 k=.65
-メイ> 階段[かいだん] で 、 言[い]った=言う こと も … ？ | What I said on the stairs...? | off
+メイ> 階段[かいだん] で 、 言[い]った=言う こと も … ？ | {こと What} (I) {言った said} on the {階段 stairs}, {も too}...? | off
 * wait .8
 [platform wide time=evening] Mei remembers. She's crying in front of the notice board.
 * noise crickets
 + n4board3 110 100 92 back
 mei 240 cry wear=overcoat hat=sun
-メイ> … ぜんぶ ？ | ...Everything? | off
+メイ> … ぜんぶ ？ | ...{ぜんぶ Everything}? | off
 * sound thump
 * wait 1.2
 [station wide time=dawn cut=wipe] Mimi is sitting on a bench with their ears pressed flat. Sora stands in front of them.
 * clock 8:09
 * noise platform
 + bench 230 156 120 back
-mimi 230 cry ears=down pose=sit wear=scarf face=-1
+mimi 230 cry ears=down pose=sit face=-1
 kid 110 plain
-ソラ> お姉[ねえ]さん 、 ずっと 、 こっち を 見[み]て=見る いる よ 。 | She keeps looking over here.
+ソラ> お姉[ねえ]さん 、 ずっと 、 こっち を 見[み]て=見る いる よ 。 | The {お姉さん young lady} has been {見て+いる looking} {こっち this way} {ずっと all this time}.
 * wait .6
-ミミ> … 全部[ぜんぶ] 、 聞[き]こえて=聞こえる いた=いる 。 でも 、 言[い]わなかった=言う 。 | ...I could hear everything. And I never told her.
+ミミ> … 全部[ぜんぶ] 、 聞[き]こえて=聞こえる いた=いる 。 でも 、 言[い]わなかった=言う 。 | ...(I) {聞こえて+いた could hear} {全部 everything}. {でも But} (I) {言わなかった didn't say} (so).
 * wait .8
 kid sad
-ソラ> … 怒[おこ]って=怒る いる か な 。 | ...Do you think she's mad?
+ソラ> … 怒[おこ]って=怒る いる か な 。 | ...{か+な I wonder} if (she) is {怒って+いる angry}.
 * wait .6
-ミミ> わからない=わかる 。 … 心[こころ] の 中[なか] は 、 聞[き]こえない=聞こえる 。 | I don't know. ...I can't hear what's in her heart.
+ミミ> わからない=わかる 。 … 心[こころ] の 中[なか] は 、 聞[き]こえない=聞こえる 。 | (I) {わからない don't know}. ...(I) {聞こえない can't hear} {中 inside} a {心 heart}.
 * wait 1
 kid plain
-?> ソラ | うさぎ さん 。 … どう する の ？ | Mimi. ...What are you going to do? | ミミ
-- right | 自分[じぶん] で 、 言[い]おう=言う と 思[おも]う 。 | I think I'll tell her myself.
-- near | 自分[じぶん] で 、 言[い]った=言う と 思[おも]う 。 | I think I told her myself. | え ？ いつ ？ … 言[い]って=言う ない と 思[おも]う よ 。 | Huh? When? ...I don't think you did.
-- wrong | だれか に 、 言[い]って=言う もらう 。 | I'll get somebody else to tell her. | だれか って … ケン さん ？ 放送[ほうそう] で ？ | Somebody like... Ken? Over the speakers?
+?> ソラ | うさぎ さん 。 … どう する の ？ | {うさぎ Rabbit}. ...{どう What} will (you) {する do}? | ミミ
+- right | 自分[じぶん] で 、 言[い]おう=言う と 思[おも]う 。 | (I) am {思う thinking} of {言おう telling} (her) {自分 myself}.
+- near | 自分[じぶん] で 、 言[い]った=言う と 思[おも]う 。 | (I) {思う think} (I) {言った said so} {自分 myself}. | え ？ いつ ？ … 言[い]って=言う ない と 思[おも]う よ 。 | {え Huh}? {いつ When}? ...(I) {思う think} (you) {言って+ない didn't}.
+- wrong | だれか に 、 言[い]って=言う もらう 。 | (I) will {もらう get} {だれか somebody} to {言って tell} (her). | だれか って … ケン さん ？ 放送[ほうそう] で ？ | {だれか Somebody}... {ケン Ken}? Over the {放送 speakers}?
 * wait .5
-ソラ> … 急[いそ]いだ=急ぐ 方[ほう] が いい よ 。 | ...You'd better hurry.
+ソラ> … 急[いそ]いだ=急ぐ 方[ほう] が いい よ 。 | ...(You) {方+いい had better} {急いだ hurry}.
 % 二十四[にじゅうよん]段[だん] | Twenty-Four Steps
 [station wide time=dawn] Mimi comes running along platform one. Ken jumps out of the way.
 * clock 8:13
-mimi 120 angry from=left by=run wear=scarf
+mimi 120 angry from=left by=run
 ken 260 shock out,out wear=uniform hat=rail
-?> ケン | お客様[きゃくさま] ！ 急[いそ]いで=急ぐ 、 どこ へ 行[い]く ん です か ！ | Where are you going in such a hurry?! | ミミ
-- right | 向[む]こう の ホーム へ 、 行[い]かなければ=行く なりません=なる ！ | I have to go to the other platform!
-- near | 向[む]こう の ホーム へ 、 行[い]かなくても=行く いい です ！ | I don't have to go to the other platform! | え ？ じゃ 、 どうして 走[はし]って=走る いる ん です か ？ | Huh? Then why are you running?
-- wrong | どこ へ も 、 行[い]きません=行く ！ | I'm not going anywhere! | … それ を 、 走[はし]りながら=走る 、 言[い]います=言う か ？ | ...And you're telling me that while running?
+?> ケン | お客様[きゃくさま] ！ 急[いそ]いで=急ぐ 、 どこ へ 行[い]く ん です か ！ | {お客様 Excuse me}! {どこ Where} {です are} (you) {行く going} {急いで in a hurry}?! | ミミ
+- right | 向[む]こう の ホーム へ 、 行[い]かなければ=行く なりません=なる ！ | (I) {行かなければ+なりません have to go} to {向こう the other} {ホーム platform}!
+- near | 向[む]こう の ホーム へ 、 行[い]かなくても=行く いい です ！ | (I) {行かなくても+いい+です don't have to go} to {向こう the other} {ホーム platform}! | え ？ じゃ 、 どうして 走[はし]って=走る いる ん です か ？ | {え Huh}? {じゃ Then} {どうして why} {です are} (you) {走って+いる running}?
+- wrong | どこ へ も 、 行[い]きません=行く ！ | (I) am {行きません not going} {どこ+へ+も anywhere}! | … それ を 、 走[はし]りながら=走る 、 言[い]います=言う か ？ | ...Do (you) {言います say} {それ that} {走りながら while running}?
 ken proud
-ケン> 走[はし]らないで=走る ください … と 、 いつも は 言[い]います=言う 。 でも 、 今日[きょう] は 、 急[いそ]いで=急ぐ ！ | I usually say "Please don't run." But today? Hurry!
+ケン> 走[はし]らないで=走る ください … と 、 いつも は 言[い]います=言う 。 でも 、 今日[きょう] は 、 急[いそ]いで=急ぐ ！ | "{ください Please} {走らないで don't run}"... (I) {いつも usually} {言います say}. {でも But} {今日 today}, {急いで hurry}!
 * wait .3
 mimi proud
-ミミ> はい ！ | I will!
+ミミ> はい ！ | {はい Yes}!
 * wait .4
 [n4stairs1 wide time=dawn] Mimi climbs the footbridge stairs, breathing hard.
 * noise none
-mimi 170 angry wear=scarf g=188 k=1.05
+mimi 170 angry g=188 k=1.05
 * sound footsteps
 * wait .6
 mimi g=150 k=.91
 * wait .4
 mimi g=132 k=.78
-ミミ> … 十[じゅう] 。 … 十一[じゅういち] 。 | ...Ten. ...Eleven. | whisper
+ミミ> … 十[じゅう] 。 … 十一[じゅういち] 。 | ...{十 Ten}. ...{十一 Eleven}. | whisper
 * wait .4
 mimi g=112 k=.65
-ミミ> … 十二[じゅうに] 。 | ...Twelve. | whisper
+ミミ> … 十二[じゅうに] 。 | ...{十二 Twelve}. | whisper
 * wait .6
 mimi sad
-ミミ> … いつも 、 ここ で 、 止[と]まって=止まる いた=いる 。 | ...This is where I always stopped. | think
+ミミ> … いつも 、 ここ で 、 止[と]まって=止まる いた=いる 。 | ...(I) {いつも always} {止まって+いた stopped} {ここ here}. | think
 * sound heartbeat
 * wait 1
 &= before
@@ -185,41 +185,41 @@ mimi sad
 * noise none
 + n4board3 170 92 170
 * sound heartbeat
-メイ> … ミミ の 看板[かんばん] と 、 同[おな]じ 、 字[じ] 。 | ...It's the same handwriting as Mimi's signs. | off
+メイ> … ミミ の 看板[かんばん] と 、 同[おな]じ 、 字[じ] 。 | ...The {同じ same} {字 handwriting} as {ミミ Mimi's} {看板 signs}. | off
 &= good | 十三段目[じゅうさんだんめ] | The Thirteenth Step | 言おうと思う is "I think I'll say it", and 行かなければなりません is "I have to go". Mimi chose both for themselves. That's how you get past the twelfth step.
 ^ 「 言[い]おう と 思[おも]う 」 は 、 自分[じぶん] で 決[き]めた とき の 言葉[ことば] です 。 「 行[い]かなければ なりません 」 は 、 「 必[かなら]ず 行[い]く 」 と いう 意味[いみ] です 。 ミミ は 、 初[はじ]めて 、 十二[じゅうに]段[だん] より 上[うえ] に 行[い]きました 。
 [n4stairs1 wide time=dawn] Mimi lifts one foot, and puts it on the next step.
-mimi 170 plain wear=scarf g=112 k=.65
+mimi 170 plain g=112 k=.65
 * wait .8
 mimi proud g=106 k=.62
 * sound footsteps
-ミミ> … 十三[じゅうさん] 。 | ...Thirteen. | whisper
+ミミ> … 十三[じゅうさん] 。 | ...{十三 Thirteen}. | whisper
 * wait .6
 mimi g=100 k=.59
 * wait .5
 mimi g=94 k=.56
 * wait .8
-&= oops | まちがえた 数[かず] | Losing Count | 言おうと思う is "I think I'll say it", and 行かなければなりません is "I have to go". The words came out backward, but Mimi's feet knew what they meant.
+&= oops | まちがえた 数[かず] | The Wrong Number | 言おうと思う is "I think I'll say it", and 行かなければなりません is "I have to go". The words came out backward, but Mimi's feet knew what they meant.
 ^ 「 言[い]おう と 思[おも]う 」 は 、 これから する こと です 。 「 言[い]った と 思[おも]う 」 は 、 もう した こと です 。 「 行[い]かなければ なりません 」 は 、 「 必[かなら]ず 行[い]く 」 と いう 意味[いみ] です 。 言葉[ことば] は 間違[まちが]えました が 、 足[あし] は 止[と]まりません でした 。
 [station wide time=dawn missed=1] Ken has a microphone. Sora is hanging on to his arm.
 * noise platform
 ken 200 puzzled down,hold hold=mic,r,70 wear=uniform hat=rail
 kid 130 angry down,out
-ソラ> 放送[ほうそう] は 、 だめ ！ | No announcements!
+ソラ> 放送[ほうそう] は 、 だめ ！ | {だめ No} {放送 announcements}!
 * wait .8
 [station wide time=dawn missed=2] Ken scratches his head.
 * noise platform
 ken 170 puzzled head,down wear=uniform hat=rail
-ケン> … 行[い]かなくても=行く いい 、 と 言[い]いながら=言う 、 行[い]きました=行く ね 。 | ...Well, they said they didn't have to go. And off they went.
+ケン> … 行[い]かなくても=行く いい 、 と 言[い]いながら=言う 、 行[い]きました=行く ね 。 | ...{言いながら While saying} (they) {行かなくても+いい don't have to go}, (they) {行きました went}.
 * wait .8
 [n4stairs1 wide time=dawn] Mimi has lost count of the steps. They start climbing anyway.
 * noise none
-mimi 170 dizzy wear=scarf g=112 k=.65
-ミミ> 十三[じゅうさん] … 十[じゅう] … 十四[じゅうよん] … ？ | Thirteen... ten... fourteen...? | whisper
+mimi 170 dizzy g=112 k=.65
+ミミ> 十三[じゅうさん] … 十[じゅう] … 十四[じゅうよん] … ？ | {十三 Thirteen}... {十 ten}... {十四 fourteen}...? | whisper
 * wait .5
 mimi angry g=106 k=.62
 * sound footsteps
-ミミ> … いい 。 行[い]く ！ | ...Who cares. I'm going!
+ミミ> … いい 。 行[い]く ！ | ...{いい Fine}. (I) am {行く going}!
 * wait .4
 mimi g=98 k=.58
 * wait .8
@@ -228,11 +228,11 @@ mimi g=98 k=.58
 [n4bridge wide time=dawn] The top of the bridge, by the long window. Mimi has made it. They're out of breath.
 * clock 8:15
 * noise platform
-mimi 170 shock wear=scarf
+mimi 170 shock
 * wait 1
-ミミ> … 上[うえ] まで 、 来[き]た=来る ！ | ...I made it to the top!
+ミミ> … 上[うえ] まで 、 来[き]た=来る ！ | ...(I) {来た came} {まで all the way} to the {上 top}!
 * wait .6
-ケン> まもなく 、 二番線[にばんせん] に 、 電車[でんしゃ] が まいります=まいる 。 | The train is now coming in on platform two. | off
+ケン> まもなく 、 二番線[にばんせん] に 、 電車[でんしゃ] が まいります=まいる 。 | {まもなく Soon}, a {電車 train} {まいります will arrive} on {二番線 platform two}. | off
 * wait .6
 [platform wide time=dawn] Below, Mei is looking up at the bridge. She has found somebody.
 * noise platform
@@ -247,15 +247,15 @@ mei 180 sad hold,hold hold=n4heard,both,90 wear=overcoat hat=sun
 * sound heartbeat
 * mark heard
 * wait 1.6
-メイ> 聞[き]こえて=聞こえる いた の ？ | Could you hear me? | write
+メイ> 聞[き]こえて=聞こえる いた の ？ | {聞こえて+いた Could} (you) hear (me)? | write
 * wait 1.4
 [n4bridge mid time=dawn] Mimi can't lie. Their ears have come down.
-mimi 170 sad ears=down wear=scarf
+mimi 170 sad ears=down
 * wait 1.6
 mimi cry
 * wait 1
 [n4bridge wide time=dawn] Mimi nods, and bows their head.
-mimi 170 cry ears=down pose=bow wear=scarf
+mimi 170 cry ears=down pose=bow
 * wait 1.4
 [platform wide time=dawn] A train has pulled in behind Mei. Its doors are open.
 * noise platform
@@ -287,15 +287,15 @@ mei 170 sad hold,hold hold=hat,both,70 pose=sit g=168 k=.9 wear=overcoat face=-1
 [n4bridge mid time=dawn] Mimi stands alone on the bridge. Their ears are up. They're listening as hard as they can.
 * noise none
 * clock none
-mimi 170 shock ears=up wear=scarf
+mimi 170 shock ears=up
 * wait 1.4
 mimi cry
 * mark nothing
-ミミ> メイ さん は 、 何[なに] も 、 言[い]わなかった=言う 。 | Mei didn't say anything. | think
+ミミ> メイ さん は 、 何[なに] も 、 言[い]わなかった=言う 。 | {メイ Mei} {何+も+言わなかった didn't say anything}. | think
 * wait .8
-ミミ> … 初[はじ]めて 、 何[なに] も 、 聞[き]こえない=聞こえる 。 | ...For the first time, I can't hear a thing. | think
+ミミ> … 初[はじ]めて 、 何[なに] も 、 聞[き]こえない=聞こえる 。 | ...For the {初めて first time}, (I) {何+も+聞こえない can't hear anything}. | think
 * wait 2
-&= next | 二番線[にばんせん] に 、 だれ も いない | Platform 2 Is Empty
+&= next | 二番線[にばんせん] に 、 だれ も いない | Nobody on Platform 2
 [platform wide time=dawn] Bench seven, in the morning. There's nobody on it.
 * clock 8:08
 * noise birds
@@ -303,10 +303,10 @@ mimi cry
 + n4seven 246 128 90 back
 * wait 1.2
 [station close time=dawn] Mimi looks across. They take a deep breath.
-mimi C sad wear=scarf
+mimi C sad
 * wait .6
 mimi proud
-ミミ> … 探[さが]す 。 今度[こんど] は 、 聞[き]く 。 | ...I'm going to find her. And this time, I'll ask. | whisper
+ミミ> … 探[さが]す 。 今度[こんど] は 、 聞[き]く 。 | ...(I) will {探す look} for (her). {今度 This time}, (I) will {聞く ask}. | whisper
 ? メイ は 、 どう やって ミミ の 耳[みみ] を テスト しました=する か 。 | 小[ちい]さい 声[こえ] で 話[はな]して=話す 、 ミミ を 見[み]ました=見る 。 | 大[おお]きい 声[こえ] で 名前[なまえ] を 呼[よ]びました=呼ぶ 。 | 紙[かみ] に 質問[しつもん] を 書[か]きました=書く 。
 = | She whispered about a shoelace, and Mimi looked at their shoes. Then she whispered Ken's joke, and Mimi laughed. | How did Mei test Mimi's ears?
 ^ メイ は 、 小[ちい]さい 声[こえ] で 、 「 靴[くつ] の ひも が ほどけて いる よ 」 と 言[い]いました 。 ミミ は 、 靴[くつ] を 見[み]ました 。 それで 、 聞[き]こえて いる と わかりました 。
