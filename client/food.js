@@ -25,6 +25,7 @@ const NAMES = { NEW: ['はじめて', 'New to Japanese'], N5: ['N5', 'Beginner']
 const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
 const onlyJa = () => keep('kk-only-ja') === '1'; // the same switch as in the other activities
 const level = () => { const k = keep('kk-food-level'), mine = setting('level'); return LEVELS.includes(k) ? k : mine === 'N5' && S.cards.size < 30 ? 'NEW' : LEVELS.includes(mine) ? mine : 'N5'; };
+const quiet = el => { el.setAttribute('aria-hidden', 'true'); return el; }; // a picture beside words that already say it
 const roleOf = name => ({ role: Object.hasOwn(VOICE, name) ? VOICE[name] : ROLE[name] });
 
 const SAY = {
@@ -37,17 +38,25 @@ const SAY = {
   real: ['If this is happening right now, don\'t use the app. Call 119.', '今[いま] 本当[ほんとう]に 起[お]きて いるなら 、 アプリを 閉[と]じて 、 119番[ばん]に 電話[でんわ]して ください 。'],
 };
 
+// The frame round every activity is shared and in English, so Japanese only gives its few words in Japanese here.
+function frameJa(g) {
+  const player = g.stage.closest('.player'), put = (el, k, v) => el.getAttribute(k) !== v && el.setAttribute(k, v);
+  const go_ = () => { player.querySelectorAll('.x').forEach(x => put(x, 'aria-label', 'やめる')); player.querySelectorAll('.scroller[aria-label]').forEach(x => put(x, 'aria-label', 'つづきを読む')); };
+  player.classList.add('fdja'); // "More" is changed in food.css: new words in there would make fit.js measure the screen again, and again
+  new MutationObserver(go_).observe(player, { childList: true, subtree: true, attributes: true, attributeFilter: ['aria-label'] }); go_();
+}
+
 // One screen with a picture above, or beside, the words. Gives each activity its tools.
 function table(title) {
   const ja = onlyJa(), lv = level(), g = arena(ja ? plain(title.ja) : title.en, '#/food'); let en = lv === 'NEW' || lv === 'N5';
-  const pic = h('div.fdpic'), panel = h('div.panel.talkbox.fdsay'); fill(g.stage, h('div.scene.fd', pic, panel)); g.stage.classList.add('sceneplay');
+  const pic = h('div.fdpic'), panel = h('div.panel.talkbox.fdsay'); fill(g.stage, h('div.scene.fd', pic, panel)); g.stage.classList.add('sceneplay'); g.foot.classList.add('fdfoot'); if (ja) frameJa(g);
   const tap = info => sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), !ja && h('p.cue', info.en), sayBtn(info.word));
   const J = (src, o = {}) => jp(src, { tap: o.tap === false ? undefined : tap, more: k => { const e = wordHelp(k.surface) || wordHelp(k.lemma); return e && { word: k.surface, kana: k.kana, en: e }; } });
   const t = (x, o) => (typeof x === 'string' ? t({ en: SAY[x][0], ja: SAY[x][1] }, { tap: false }) : ja ? J(x.ja, o) : x.en), say = k => (ja ? plain(SAY[k][1]) : SAY[k][0]);
   const enBtn = h('button.btn.quiet', { 'aria-pressed': String(en), onclick: () => { en = !en; enBtn.setAttribute('aria-pressed', String(en)); panel.querySelectorAll('.tr').forEach(x => (x.hidden = !en)); } }, 'English'); g.stage.parentNode.querySelector('.score').replaceWith(h('div.row.tools', !ja && enBtn));
   const live = v => (g.live ? v : new Promise(() => {})), tr = text => !ja && h('p.tr', { hidden: !en }, text);
   const line = (who, [text, english], o = {}) => h('div.fdline', h('div', who && h('p.who', { lang: 'ja' }, who), h('p.sentence', J(text))), !o.silent && sayBtn(plain(text), ja ? '聞く' : 'Play audio', () => roleOf(who)), tr(english));
-  const head = (mood, ...kids) => h('div.fdhead', h('div.fdmike', mike(mood, 64)), h('div.fdbub', kids));
+  const head = (mood, ...kids) => h('div.fdhead', h('div.fdmike', { 'aria-hidden': 'true' }, mike(mood, 64)), h('div.fdbub', kids));
   const show = (...kids) => { fill(panel, ...kids); panel.scrollTop = 0; const f = panel.querySelector('h1,h2'); if (f) { f.tabIndex = -1; f.focus({ preventScroll: true }); } };
   const next = (k = 'next') => new Promise(ok => fill(g.foot, h('button.btn.main.wide', { onclick: () => ok() }, t(k)))).then(live);
   const draw = code => { const d = h('div.fdart'); d.innerHTML = code; return d; }; // only ever our own drawings
@@ -101,11 +110,12 @@ async function playLabel(k) {
   for (const x of LABELS.filter(l => l.level === lv)) {
     const picked = new Set(), btn = x.words.map((w, i) => h('button.fdword', { type: 'button', 'aria-pressed': 'false', 'aria-label': `${plain(w.w[0])}${ja ? '' : k.en || lv === 'NEW' ? ', ' + w.w[1] : ''}`, onclick: () => { picked.has(i) ? picked.delete(i) : picked.add(i); btn[i].setAttribute('aria-pressed', String(picked.has(i))); sfx('tap'); } }, J(w.w[0], { tap: false }), !ja && lv === 'NEW' && h('small', w.w[1])));
     const row = (a, ...b) => h('tr', h('th', { scope: 'row', lang: 'ja' }, J(a, { tap: false })), h('td', { lang: 'ja' }, b));
-    const label = h('table.fdlabel', h('caption.vh', ja ? '食品表示' : 'Food label'), h('tbody', row('名称[めいしょう]', J(x.kind, { tap: false })), row('原材料名[げんざいりょうめい]', h('div.fdwords', x.words.map((w, i) => (w.out ? null : btn[i])))), row('内容量[ないようりょう]', x.size), row('賞味期限[しょうみきげん]', '枠外下部に記載'), row('製造者[せいぞうしゃ]', J('各駅食品[かくえきしょくひん] 株式会社[かぶしきがいしゃ]', { tap: false }))));
-    fill(pic, h('div.fdpack', h('div.fdfront', draw(dish(x.art)), h('b', { lang: 'ja' }, J(x.name[0], { tap: false })), !ja && h('small', x.name[1])), label, h('div.fdoutside', x.words.map((w, i) => (w.out ? btn[i] : null)))));
+    const label = h('table.fdlabel', h('caption.vh', ja ? '食品表示' : 'Food label'), h('tbody', row('名称[めいしょう]', J(x.kind, { tap: false })), row('原材料名[げんざいりょうめい]', h('div.fdwords', x.words.map((w, i) => (w.out ? null : btn[i])))), row('内容量[ないようりょう]', /[一-龠]/.test(x.size) ? J(x.size, { tap: false }) : x.size), row('賞味期限[しょうみきげん]', J('枠外下部[わくがいかぶ]に 記載[きさい]', { tap: false })), row('製造者[せいぞうしゃ]', J('各駅食品[かくえきしょくひん] 株式会社[かぶしきがいしゃ]', { tap: false }))));
+    pic.parentNode.classList.add('fdlab'); fill(pic, h('div.fdpack', h('div.fdfront', draw(dish(x.art)), h('b', { lang: 'ja' }, J(x.name[0], { tap: false })), !ja && h('small', x.name[1])), label, h('div.fdoutside', x.words.map((w, i) => (w.out ? btn[i] : null)))));
     show(head('think', h('h2', t('find')), h('p', t(x.goal)))); await new Promise(ok => fill(g.foot, h('button.btn.main.wide', { type: 'button', onclick: ok }, t('check')))); await live();
     const stop = x.words.map((w, i) => (w.stop ? i : -1)).filter(i => i >= 0), missed = stop.filter(i => !picked.has(i)), extra = [...picked].filter(i => !x.words[i].stop), all = !missed.length; of++; if (all && !extra.length) right++;
-    btn.forEach((b, i) => { b.disabled = true; b.classList.add(x.words[i].stop ? 'stop' : 'pass'); if (x.words[i].stop && !picked.has(i)) b.classList.add('late'); }); sfx(all ? 'good' : 'near');
+    pic.firstElementChild.classList.add('done'); // on a phone the packet makes room for what you found
+    btn.forEach((b, i) => { b.disabled = true; b.classList.add(x.words[i].stop ? 'found' : 'pass'); if (x.words[i].stop && !picked.has(i)) b.classList.add('missed'); }); sfx(all ? 'good' : 'near');
     const list = (title, ids) => ids.length > 0 && h('section', h('h3', t(title)), h('ul.fdwhy', ids.map(i => h('li', h('b', J(x.words[i].w[0])), !ja && h('small', ` ${x.words[i].w[1]}`), x.words[i].why && h('span', t(x.words[i].why))))));
     show(head(all ? 'proud' : 'happy', h('h2', { role: 'status' }, t(all ? 'allfound' : 'some'))), list('missed', missed), list('found', stop.filter(i => picked.has(i))), list('fine', extra)); await next();
     const r = await choose({ q: x.then.q, opts: x.then.opts }); of++; if (!r.misses) right++; show(head('happy', h('h2', r.o.say ? J(r.o.say[0]) : t(r.o.is)), r.o.say && tr(r.o.say[1]), h('p', t(r.o.why))), fact(x.fact, k)); await next();
@@ -146,7 +156,7 @@ async function finish(k, q, r) {
   const { g, ja, lv, t } = k, end = q.endings[lv], first = !S.data.scenes?.[q.id]?.[lv]; g.quit(); sfx('win');
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [lv]: (S.data.scenes?.[q.id]?.[lv] || 0) + 1 } };
   try { const a = await api('scenes', { id: q.id, ending: lv, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
-  fill(document.getElementById('app'), h('main.page.finish.ending.fdend', { tabindex: -1 }, h('div.stamped', mike(end[2], 130), h('div.slam', stampPic(q.id, lv))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(READ[end[0]] || end[0])), !ja && h('p.lead', end[1]), !ja && h('p', end[3]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, lv) + '.'), h('p', t({ en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}回[かい]の うち 、 ${r.right}回[かい] 、 一度[いちど]で できました 。` })),
+  fill(document.getElementById('app'), h('main.page.finish.ending.fdend', { tabindex: -1 }, h('div.stamped', quiet(mike(end[2], 130)), h('div.slam', stampPic(q.id, lv))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(READ[end[0]] || end[0])), !ja && h('p.lead', end[1]), !ja && h('p', end[3]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, lv) + '.'), h('p', t({ en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}回[かい]の うち 、 ${r.right}回[かい] 、 一度[いちど]で できました 。` })),
     h('p.muted', t(NOTICE)), h('div.stack', h('button.btn.main.wide', { onclick: () => playFood(q.id) }, t('again')), q.id === 'f-help' && h('a.btn.wide', { href: '#/food/guide/help' }, t({ en: 'Calling 119, step by step', ja: '119番[ばん]の かけ方[かた]' })), h('a.btn.wide', { href: '#/food/guide' }, t('guide')), h('a.btn.wide', { href: '#/food' }, t('home')))));
   scrollTo(0, 0); document.querySelector('.fdend').focus({ preventScroll: true });
 }
@@ -167,7 +177,7 @@ function picker(redraw) {
 // ---- Pages ----
 function frontPage(page, back, ja, t, redraw, focus) {
   const box = picker(redraw), card = h('a.tile.fdbigtile', { href: '#/food/card' }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, '証'), h('span', h('strong', t({ en: 'My food card', ja: '食事[しょくじ]カード' })), h('small', t({ en: 'What you can\'t or don\'t eat, in clear Japanese, to show in a restaurant. It stays on this device.', ja: '食[た]べられない ものを 日本語[にほんご]で 見[み]せる カードです 。 この 端末[たんまつ]の 中[なか]だけに あります 。' }))));
-  fill(page, back, h('div.phero', h('div', h('h1', t({ en: 'Food for everyone', ja: 'みんなの 食事[しょくじ]' })), h('p', t({ en: 'Allergies, faith, health or choice: how to say what you need in Japanese, and how to look after other people.', ja: 'アレルギー 、 宗教[しゅうきょう] 、 体[からだ]の こと 、 自分[じぶん]の 考[かんが]え 。 伝[つた]え方[かた]と 、 聞[き]き方[かた]を 学[まな]びましょう 。' }))), mike('wave', 96)), card, box,
+  fill(page, back, h('div.phero', h('div', h('h1', t({ en: 'Food for everyone', ja: 'みんなの 食事[しょくじ]' })), h('p', t({ en: 'Allergies, faith, health or choice: how to say what you need in Japanese, and how to look after other people.', ja: 'アレルギー 、 宗教[しゅうきょう] 、 体[からだ]の こと 、 自分[じぶん]の 考[かんが]え 。 伝[つた]え方[かた]と 、 聞[き]き方[かた]を 学[まな]びましょう 。' }))), quiet(mike('wave', 96))), card, box,
     h('div.tiles.fdtiles', FOOD.map(q => h('a.tile.scene-tile', { href: q.page }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, jp(q.title)), !ja && h('span', q.en), h('small', ja ? jp(q.about.ja) : q.about.en))))), h('p', h('a.btn.wide', { href: '#/food/guide' }, t('guide'))), h('p.muted', t(NOTICE)));
   if (focus >= 0) box.querySelectorAll('button')[focus]?.focus();
 }

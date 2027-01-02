@@ -13,7 +13,7 @@ export const hasCard = () => load().picks.length > 0;
 export const deleteCard = () => { try { localStorage.removeItem(KEY()); } catch {} };
 
 // Every reading always shows here, whatever the person has learned: someone else may be reading it out, and they have to be right.
-const ruby = src => h('span', { lang: 'ja' }, parseTokens(src).map(t => h('span.fdw', t.segs.map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t)))));
+const ruby = src => h('span', { lang: 'ja' }, parseTokens(src).reduce((all, t) => { if (t.punct && !/^[「（]/.test(t.surface) && all.length) all.at(-1).push(t); else all.push([t]); return all; }, []).map(ts => h('span.fdw', ts.flatMap(t => t.segs).map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t))))); // a 。 never starts a line
 const esc = s => s.replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]);
 const rubyText = src => parseTokens(src).map(t => t.segs.map(s => (s.r ? `<ruby>${esc(s.t)}<rt>${esc(s.r)}</rt></ruby>` : esc(s.t))).join('')).join('');
 const UNCHECKED = { en: 'No native speaker has checked this card.', ja: 'この カードの 日本語[にほんご]は 、 まだ ネイティブの 人[ひと]が 確認[かくにん]して いません 。' };
