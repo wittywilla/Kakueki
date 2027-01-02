@@ -6,7 +6,7 @@ import { parseStories } from '../client/story-text.js';
 const DIR = new URL('../client/anime/', import.meta.url), MINE = /^(snow-day-sun-day|the-little-zoo-next-door|can-you-swim|wheres-my-right|one-photo-left)-\d\d\.txt$/;
 // A thing a description can name, and what draws it: a prop, a thing held or worn, a figure, a pose or a place.
 const SHOWN = {
-  'Penda(?!\'s)': 'penda', 'Emi': 'emi', 'Noa(?!\'s)': 'noa', 'Shizu': 'who:Shizu', 'Coach Kai': 'who:Coach#Kai',
+  'Penda(?!\'s)': 'penda xn5cglide xn5cglidejoy', 'whistle': 'xn5cwhistle', 'pink mat': 'xn5cmat xn5cmatbare', 'heap of yellow sand': 'xn5csand', 'Emi': 'emi', 'Noa(?!\'s)': 'noa', 'Shizu': 'who:Shizu', 'Coach Kai': 'who:Coach#Kai',
   'Mr\\. Koga': 'who:Mr.#Koga', 'shadows?': 'xn5cphplatform xn5cshadowmei xn5cdot', 'small child': 'hina', 'yellow line': 'xn5cphplatform xn5chalt',
   'Ms\\. Sumi': 'who:Ms.#Sumi', '(?:small )?red bicycle|small red one': 'xn5cphbicycle xn5credbike xn5cnameplate', 'green bicycle': 'xn5cgreenbike', 'empty platform': 'xn5cphplatform xn5cspread',
   'bags? of bread': 'xn5cbreadbag', 'second kind of bread|roll': 'xn5csweetbun xn5cloaf', 'loaf of bread': 'xn5cloaf xn5cphbread', 'next photo': 'xn5cphbicycle xn5cphplatform',
