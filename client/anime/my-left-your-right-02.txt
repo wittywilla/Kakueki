@@ -221,6 +221,13 @@ momo offL by=run in=2
 * mark pink
 * sound sparkle
 * wait 2
+&= before | だれ の 右[みぎ] です か | Whose Right?
+[xn5btwo wide] Yui faces us and Ren has his back to us. They point in opposite directions.
+* noise birds
+yui 108 happy out,down
+kai 232 happy down,out back=1
+ゆい> 手紙[てがみ] は 、 「 右[みぎ] の うち へ 」 です 。 | The letter says "to the house on the right".
+れん> でも 、 右[みぎ] は 、 二[ふた]つ あります=ある ！ | But there are two rights!
 &= next | まっすぐ 行[い]って=行く ください | Straight On, Please
 [xn5brow wide] A man with a map is standing in front of three houses that look the same.
 kofi 170 dizzy hold,hold hold=xn5bmapdown,both,50

@@ -9,6 +9,7 @@
 @ cast れん kai Y Ren
 @ cast はやと hayato H Hayato
 @ cast サムエルさん samuel J Mr. Samuel
+@ cast さつき satsuki n Satsuki
 @ word サムエルさん | Mr. Samuel
 @ word えっ | huh?
 @ word あっ | oh!

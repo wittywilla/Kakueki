@@ -193,6 +193,13 @@ kofi 246 happy out,down
 kai shock
 れん> 大[おお]きい 帽子[ぼうし] … ？ | A big hat...?
 * wait 1.2
+&= before | 赤[あか]い ドア | The Red Door
+[xn5bdoorhands wide] The red door with three handprints on it. Yui and Ren wave.
+* noise birds
+yui 50 happy
+kai 106 happy
+れん> 赤[あか]い ドア の うち じゃ ない です 。 | It isn't the house with the red door.
+ゆい> 手紙[てがみ] は 、 だれ の です か 。 | So whose letter is it?
 &= next | 後[うし]ろ に だれか います=いる | Somebody Behind You
 [xn5btwo wide] Yui and Ren walk along the street. Behind them a man is tiptoeing. Behind him, there's a girl in a big hat.
 kai 60 plain

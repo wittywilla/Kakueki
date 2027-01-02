@@ -21,6 +21,8 @@
 @ word しーっ | shh!
 @ word 植木鉢[うえきばち] | a flowerpot
 @ word 割[わ]る | to break something
+@ word 地図[ちず] | a map
+@ word 星[ほし] | a star
 @ word 風[かぜ] | the wind
 @ word うーん | hmm
 % 後[うし]ろ | Behind
@@ -207,6 +209,13 @@ momo 290 plain hat=sun from=right by=walk in=1.4
 momo offR by=run in=1.2
 yui puzzled
 * wait 1
+&= before | まっすぐ 行[い]って=行く ください | Straight On, Please
+[xn5bflaghouse wide] The house with the yellow flag. Yui and Ren stand in front of it, thinking.
+* noise wind
+yui 50 puzzled
+kai 106 puzzled
+ゆい> 大[おお]きい 帽子[ぼうし] の 、 女[おんな] の 子[こ] … 。 | A girl in a big hat...
+れん> 地図[ちず] に 、 星[ほし] が あります=ある 。 だれ の うち です か 。 | There's a star on the map. Whose house is it?
 &= next | 上[うえ] と 下[した] | Up and Down
 [xn5btwo wide] A strong wind. The letter flies up over the roofs. Yui and Ren jump, but they can't reach.
 * noise wind
