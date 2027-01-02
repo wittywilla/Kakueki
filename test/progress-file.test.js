@@ -87,3 +87,9 @@ test('the place to start comes along as the first item of a stop, never as a sto
     await a('load/undo', { id: 'start-test-1' }); assert.equal((await state(a)).settings.start, undefined);
   }
 });
+test('what a file brings gives no stamp, until it\'s done here', async t => {
+  const { who } = await open(t), ask = await who('Mina'), stamps = async () => Object.keys((await ask('state')).body.stamps), day = new Date().toISOString().slice(0, 10), ids = [1, 2, 3, 4].map(i => `a-hello-mike-${i}`);
+  const text = JSON.stringify(file({ scenes: Object.fromEntries(ids.map(id => [id, { good: 1 }])), stamps: [{ id: 's:series:hello-mike', ts: 5 }] })); assert.equal((await ask('load', { id: 'stamps-load-1', file: text })).status, 200); assert.ok((await ask('state')).body.scenes[ids[0]]?.good, 'the file was taken in');
+  assert.deepEqual((await stamps()).filter(i => i.startsWith('s:')), []);
+  for (const [i, id] of ids.entries()) { const got = (await ask('scenes', { id, ending: 'good', day })).body.newStamps.map(s => s.id); assert.ok(got.includes('s:' + id), id); assert.equal(got.includes('s:series:hello-mike'), i === 3, 'the rare one waits for all four'); }
+});
