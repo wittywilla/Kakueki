@@ -30,7 +30,7 @@
 :is(.mn,.mnacts) .mark{display:block;color:var(--soft);font-weight:600;font-size:.85rem}.mnacts .btn:has(small){flex-direction:column;gap:0}.mnacts .btn:has(small):disabled{opacity:1}:is(.mn,.mnacts) .mark .jp,:is(.mn,.mnacts) .mark .jp *{color:inherit;font-size:inherit}
 .mntiles{margin-bottom:20px}.mntiles~p{margin:14px 0}.mntiles~p:last-child{margin-top:24px}
 /* Answers break between words, never inside one, and readings on a button or a photo take the color of the words under them. */
-.mn .opt .jp{text-wrap:balance}:is(.mn .opt,.mnacts) .phrase>*{word-break:keep-all;overflow-wrap:break-word;overflow-wrap:anywhere}:is(.player:has(.mn) .foot,.mnend) .btn.main rt,.mnphoto figcaption rt{color:inherit}
+.mn .phrase>span:first-child{white-space:nowrap}.mn .opt .jp{text-wrap:balance}:is(.mn .opt,.mnacts) .phrase>*{word-break:keep-all;overflow-wrap:break-word;overflow-wrap:anywhere}:is(.player:has(.mn) .foot,.mnend) .btn.main rt,.mnphoto figcaption rt{color:inherit}
 /* One answer to a line, whatever the screen: these are sentences, and thin columns cut them to pieces. */
 .stage .mn .opts.opts,.stage[data-fit] .mn .opts.opts{grid-template-columns:minmax(0,1fr)!important}
 .mncalls li{grid-template-columns:10.5em 1fr}.mnlvls{grid-template-columns:repeat(auto-fit,minmax(7em,1fr))}@media(max-width:479px){.mncalls li{grid-template-columns:1fr}.mnlvls{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:359px){.mnlvls,.mnitems{grid-template-columns:repeat(2,minmax(0,1fr))}.mnitems{grid-template-columns:1fr}}

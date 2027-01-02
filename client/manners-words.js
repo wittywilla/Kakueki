@@ -1202,4 +1202,86 @@ SNS|social media
 祝日|public holiday
 カスハラ|customer harassment
 例|example
+いりません|don't need it
+ございました|was; were (polite)
+十二個|twelve (small things)
+十人|ten people
+しか|only (with a negative)
+リボン|ribbon
+紙袋|paper bag
+配ります|hand out
+休み時間|break time
+入れて|putting in
+忙しく|busy
+ホストファミリー|host family
+通されて|being shown in
+お世話|care; help
+味覚|sense of taste
+疑って|doubting
+贈る|give (a gift)
+ビーフジャーキー|beef jerky
+クッキー|cookie
+ソーセージ|sausage
+乾いて|dry; dried
+自分たち|ourselves; yourselves
+郵便|mail
+罰|punishment
+動物検疫|animal quarantine
+カウンター|counter
+食器|tableware
+湯のみ|Japanese tea cup
+五個|five (small things)
+引っ越し祝い|moving gift
+セット|set
+迷信|superstition
+割り切って|taking a practical view
+避けて|avoiding
+役|use; role
+実用的|practical
+刃物|blade; knife
+縁|ties between people
+構いません|it's fine
+死|death
+苦|suffering
+結婚祝い|wedding gift
+六千円|6,000 yen
+三千円|3,000 yen
+遣って|using (care, consideration)
+しまい|end up (doing)
+切り|end; limit
+菓子|sweets
+丁重|polite; courteous
+お気持ち|your thoughtfulness
+頂戴します|receive (humble)
+当院|this hospital
+お品物|item; gift
+お受け|accepting
+感謝して|being grateful
+遠慮する|hold back out of politeness
+重ねて|again; repeatedly
+明言して|saying clearly
+返し|giving back
+国家公務員|national public official
+利害関係者|person with a stake in something
+法令|laws and regulations
+転入者|new resident
+会報|newsletter
+タブー|taboo
+受け止め方|way of taking something
+異なり|differ
+変わって|changing
+櫛|comb
+絶縁|breaking off all ties
+意味する|mean
+江戸時代|Edo period (1603 to 1868)
+求婚|marriage proposal
+ありました|was; there was
+信じて|believing
+断定|firm conclusion
+幅|room; range
+持たせて|giving (something) to
+分けやすい|easy to share
+贈らない|don't give
+ハム|ham
+公務員|public official
 `.trim().split('\n').map(l => l.split('|')));

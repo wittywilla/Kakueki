@@ -45,6 +45,12 @@ export const QUOTED = Object.fromEntries(`先[さき]
 営利[えいり]・非営利[ひえいり]を問[と]わず
 〜と困[こま]るんですが…
 一応[いちおう]
-顔[かお]は勘弁[かんべん]してもらえるかな`.split('\n').map(x => [x.replace(/\[[^\]]+\]/g, ''), x]));
+顔[かお]は勘弁[かんべん]してもらえるかな
+四[し]
+死[し]
+九[く]
+苦[く]
+先日[せんじつ]はありがとうございました
+お返[かえ]し`.split('\n').map(x => [x.replace(/\[[^\]]+\]/g, ''), x]));
 // A whole run of Japanese is looked up at once, so a short phrase is never found inside a longer one.
 export const RUN = /([\u3040-\u30ff\u4e00-\u9fff々〜…]*[\u3040-\u30ff\u4e00-\u9fff][\u3040-\u30ff\u4e00-\u9fff々〜…]*)/;

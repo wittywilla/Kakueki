@@ -70,3 +70,8 @@ test('every help line can be dialed, # and all', async () => {
   const { HELP, telLink } = await import('../client/manners-help.js'), calls = HELP.parts.flatMap(p => p.calls || []); assert.equal(calls.length, 6);
   for (const c of calls) { const u = new URL(telLink(c.no)); assert.equal(u.hash, '', c.no); assert.equal(decodeURIComponent(u.pathname), c.no); }
 });
+test('the gift game covers work, a host family, handing over, returning and what some people avoid, and calls only real laws law', async () => {
+  const mine = DAILY['m-gift'], rules = new Set(mine.map(x => x.rule)); for (const r of ['omiyage', 'handing', 'gifts', 'again', 'return', 'avoid', 'meat', 'hospitalgift']) assert.ok(rules.has(r), r);
+  assert.deepEqual(['omiyage', 'handing', 'again', 'return', 'avoid', 'hospitalgift', 'meat', 'officialgift'].filter(r => RULES[r].kind === 'law'), ['meat', 'officialgift']);
+  for (const r of ['omiyage', 'handing', 'again', 'return', 'avoid']) assert.match(RULES[r].en, /many people|some people|often/i, `${r}: customs differ, so it can't say everyone`);
+});
