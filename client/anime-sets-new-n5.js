@@ -1,5 +1,5 @@
 // Props and places for the new N5 anime series. They join the ones in anime-sets.js, in the same form and already in color. All original.
-import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
+import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
 import { K, W, M, p, o, b } from './manga-props.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
@@ -323,3 +323,4 @@ SET_PLACES.xn5tstreet = wide => wide ? fest5() + floor('#8A8078') + L('M-60 172H
 add('xn5tbase', b(-84, -22, 168, 22, '#B98A50', 1, 2.6) + L('M-84-12h168', 1.4, '#8A5A30') + many(8, i => p(`M${-84 + i * 21}-22h21v8q-10.500 6-21 0z`, i % 2 ? '#FFFDF5' : '#F0604D', 1.6)), [88, 28]);
 add('xn5tcrowd', many(7, i => { const x = -138 + i * 46, h = 44 + i % 3 * 7; return p(`M${x - 21} 0v-${h - 20}q21-16 42 0v${h - 20}z`, ['#3F6EA8', '#C8596A', '#5E8A5A', '#8A6AA8', '#C98A3C'][i % 5], 2.2) + o(x, -h, 14, 15, ['#3A2A26', '#6A4630', '#2A2630', '#A9A6AE'][i % 4], 2.2); }), [170, 74]); // seen from behind
 SET_PLACES.xn5tedge = () => all('#D8B47C') + o(60, 150, 236, 210, '#7A3B22', 4) + o(60, 150, 204, 180, '#FBF1DC', 3) + many(12, i => { const a = -1.35 + i * .17; return o(Math.round(60 + Math.cos(a) * 220), Math.round(150 + Math.sin(a) * 195), 7, 7, '#D9B25A', 2); }) + p('M226 62l-16 12l7 7l-19 15l6 5l-14 15l24-16l-5-5l18-14l-7-7l10-10z', '#3E2316', 1.6);
+Object.assign(SET_HOLDS, { xn5tray: 'level', xn5keytag: 'level' });
