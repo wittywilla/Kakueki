@@ -5,14 +5,14 @@ import { PINS2 } from './life-art2.js';
 const seat = PINS2['lesson-room'].at, up = PINS2['lesson-room'].up;
 const STAND = { k: 'stand', ja: '立[た]つ', en: 'Stand up', at: up, cls: 'hop' }, SIT = { k: 'sit', ja: '座[すわ]る', en: 'Sit down', at: seat }, BOW = { k: 'bow', ja: 'お辞儀[じぎ] する', en: 'Bow', cls: 'deep' }, TALL = { k: 'tall', ja: '背中[せなか] を 伸[の]ばす', en: 'Sit up straight', cls: 'up' };
 const SCHOOLS = { sho: ['小学校[しょうがっこう]', 'Elementary school', '45'], chu: ['中学校[ちゅうがっこう]', 'Junior high school', '50'], kou: ['高校[こうこう]', 'High school', '50'], dai: ['大学[だいがく]', 'University', '90'] };
-// What the duty pupil calls out, as real schools write it in their own handbooks. None of them is "the" way.
+// What the student on duty calls out, as real schools write it in their own handbooks. None of them is "the" way.
 const CALLS = {
   stand: [['stand', '日直', '起立[きりつ] 。', 'Stand up.'], ['bow', '日直', '礼[れい] 。', 'Bow.'], ['sit', '日直', '着席[ちゃくせき] 。', 'Sit down.']],
   ready: [['stand', '日直', '起立[きりつ] 。', 'Stand up.'], ['tall', '日直', '気[き]を つけ=:stand straight 。', 'Stand straight.'], ['bow', '日直', 'お願[ねが]いします 。 礼[れい] 。', '"Please teach us." Bow.'], ['sit', '日直', '着席[ちゃくせき] 。', 'Sit down.']],
   seated: [['tall', '日直', '姿勢[しせい] を 正[ただ]しましょう=正す 。', "Let's sit up straight."], ['bow', '日直', 'これから 国語[こくご] の 勉強[べんきょう] を 始[はじ]めます=始める 。', "We'll now start Japanese."]],
 };
 const easy = lv => lv === 'NEW' || lv === 'N5';
-const calls = (s, k, end) => s.doit({ prompt: end ? L('The bell\'s gone. Do what the duty pupil calls out.', 'チャイム が 鳴[な]りました=鳴る 。 日直[にっちょく]=:pupil on duty の 声[こえ] を 聞[き]いて=聞く ください 。') : L('The bell\'s gone. One pupil a day is on duty and starts the lesson. Do what they call out.', 'チャイム が 鳴[な]りました=鳴る 。 日直[にっちょく]=:pupil on duty の 声[こえ] を 聞[き]いて=聞く 、 同[おな]じ ように しましょう=する 。'), pads: k === 'seated' ? [TALL, BOW] : k === 'ready' ? [STAND, TALL, BOW, SIT] : [STAND, BOW, SIT], seq: CALLS[k],
+const calls = (s, k, end) => s.doit({ prompt: end ? L('The bell rang. Do what the student on duty calls out.', 'チャイム が 鳴[な]りました=鳴る 。 日直[にっちょく]=:student on duty の 声[こえ] を 聞[き]いて=聞く ください 。') : L('The bell rang. One student a day is on duty and starts the lesson. Do what they call out.', 'チャイム が 鳴[な]りました=鳴る 。 日直[にっちょく]=:student on duty の 声[こえ] を 聞[き]いて=聞く 、 同[おな]じ ように しましょう=する 。'), pads: k === 'seated' ? [TALL, BOW] : k === 'ready' ? [STAND, TALL, BOW, SIT] : [STAND, BOW, SIT], seq: CALLS[k],
   hint: L('Everyone giggles, and so do you. Listen once more.', 'みんな 笑[わら]いました=笑う 。 あなた も 笑[わら]いました=笑う 。 もう 一度[いちど] 聞[き]いて=聞く みましょう=みる 。'), good: k === 'seated' ? L('Some schools don\'t stand up at all. The words differ, too, so just follow the others.', '立[た]たない=立つ 学校[がっこう] も あります=ある 。 言葉[ことば] も 学校[がっこう] に よって 違[ちが]います=違う 。') : L('Start and end, many schools do it like this. If you\'re not sure, do what the person in front does.', '始[はじ]め と 終[お]わり に 、 こう する 学校[がっこう] が 多[おお]い です 。') });
 
 // The middle of the lesson at each level: the question, a good answer, two ways to say you don't know, and the group work.

@@ -247,9 +247,9 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 うちは特に何もしません|うちはとくになにもしません|家では何もしないです|We don't do anything in particular|you say|Very common, and nobody will mind.
 写真に話しかけるんです|しゃしんにはなしかけるんです|写真に話をします|I talk to the photo|friends say|There's no single way to remember someone.
 # In the classroom|じゅぎょう|jugyou
-気をつけ|きをつけ|まっすぐ立ってください|Stand straight|duty pupil says|Comes between 起立 and 礼 at some schools. The words vary from school to school.
-礼|れい|お辞儀をしてください|Bow|duty pupil says|A short nod from the waist is enough.
-着席|ちゃくせき|座ってください|Sit down|duty pupil says|Some classes never stand, and greet the teacher from their seats.
+気をつけ|きをつけ|まっすぐ立ってください|Stand straight|student says|Comes between 起立 and 礼 at some schools. The words vary from school to school.
+礼|れい|お辞儀をしてください|Bow|student says|A short nod from the waist is enough.
+着席|ちゃくせき|座ってください|Sit down|student says|Some classes never stand, and greet the teacher from their seats.
 今日の日直は誰ですか|きょうのにっちょくはだれですか|今日の当番は誰ですか|Who's on duty today?|teacher says|The job goes round the class. It might be you.
 分かる人は手を挙げてください|わかるひとはてをあげてください|答えが分かったら手を挙げます|Hands up if you know|teacher says|You say はい when you're called.
 まだ考えています|まだかんがえています|もう少し考えたいです|I'm still thinking|you say|A much better answer than silence.
