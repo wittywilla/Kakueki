@@ -41,6 +41,7 @@ fn main() {
     let (home, portable) = where_to_keep(); let mut made = tauri::generate_context!();
     // One window for each data folder. The installed app keeps its plain id, and every other copy gets one of its own.
     if portable { made.config_mut().identifier = own_id(&home); }
+    #[cfg(feature = "drive")] drive::leash();
     let app = tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|app, _, _| show(app)))
         .on_menu_event(|app, e| menu::chosen(app, e.id().as_ref()))
@@ -65,7 +66,7 @@ fn fingerprint(home: &Path) -> [u8; 16] { let mut k = [0; 16]; for (i, who) in [
 
 fn show(app: &AppHandle) { if let Some(w) = app.get_webview_window(ASKING).or_else(|| app.get_webview_window(MAIN)) { let _ = w.unminimize(); let _ = w.show(); let _ = w.set_focus(); } }
 /// Before there's a window, asking the app to end may not be enough on Windows: it stayed open unseen, and opening it again did nothing.
-fn quit(app: &AppHandle) { if app.webview_windows().is_empty() { end(app, 0) } app.exit(0); }
+fn quit(app: &AppHandle) { if app.webview_windows().is_empty() { end(app, 0) } app.exit(0); #[cfg(windows)] std::thread::spawn(|| { std::thread::sleep(Duration::from_secs(1)); std::process::exit(0) }); }
 fn end(app: &AppHandle, code: i32) -> ! { app.cleanup_before_exit(); std::process::exit(code) }
 
 fn start(app: &AppHandle, home: PathBuf, portable: bool) -> Result<(), AnyError> {
@@ -159,6 +160,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     if saved["full"] == true { let _ = w.maximize(); }
     // WebKitGTK has no microphone until it's told to have one.
     #[cfg(target_os = "linux")] w.with_webview(|v| { use webkit2gtk::{SettingsExt, WebViewExt}; if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_media_stream(true); } #[cfg(feature = "drive")] drive::watch_loads(&v.inner()); v.inner().reload(); })?;
+    #[cfg(windows)] w.with_webview(|v| if let Err(e) = unsafe { edge(&v.controller()) } { eprintln!("{e}"); })?;
     #[cfg(feature = "drive")] drive::start(&w);
     let (w2, app2) = (w.clone(), app.clone());
     w.on_window_event(move |e| match e {
@@ -173,6 +175,11 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
 fn keep_place(w: &tauri::WebviewWindow) {
     let (Ok(size), Ok(at), Ok(s), Ok(full), Ok(false), Ok(false)) = (w.inner_size(), w.outer_position(), w.scale_factor(), w.is_maximized(), w.is_fullscreen(), w.is_minimized()) else { return }; let me = w.state::<App>(); let mut n = me.note("window"); if !n.is_object() { n = json!({}); }
     if !full && size.width > 0 { let (size, at) = (size.to_logical::<f64>(s), at.to_logical::<f64>(s)); for (k, v) in [("x", at.x), ("y", at.y), ("width", size.width), ("height", size.height)] { n[k] = json!(v.round()); } } n["full"] = json!(full); me.remember("window", n);
+}
+/// Edge would offer to go on past a bad certificate. This doesn't.
+#[cfg(windows)] unsafe fn edge(c: &webview2_com::Microsoft::Web::WebView2::Win32::ICoreWebView2Controller) -> windows_core::Result<()> {
+    use webview2_com::{Microsoft::Web::WebView2::Win32::*, ServerCertificateErrorDetectedEventHandler}; use windows_core::Interface; let mut token = 0;
+    unsafe { c.CoreWebView2()?.cast::<ICoreWebView2_14>()?.add_ServerCertificateErrorDetected(&ServerCertificateErrorDetectedEventHandler::create(Box::new(|_, a| { if let Some(a) = a { a.SetAction(COREWEBVIEW2_SERVER_CERTIFICATE_ERROR_ACTION_CANCEL)?; } Ok(()) })), &mut token) }
 }
 fn downloads(app: &AppHandle) -> tauri::Result<PathBuf> { #[cfg(feature = "drive")] { let _ = app; Ok(drive::home()) } #[cfg(not(feature = "drive"))] app.path().download_dir() }
 

@@ -32,6 +32,9 @@ pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>) -> Webvie
     v.connect_load_failed(move |_, e, at, why| { note("load", &format!("{} failed {at} in {e:?}: {why}", began.elapsed().as_millis())); false }); v.connect_web_process_terminated(|_, why| note("load", &format!("the page's process ended: {why:?}")));
 }
 
+/// Closes this copy when its test is gone, however that ended. The test holds the other end of standard input and never writes to it.
+pub fn leash() { if env::var_os("KAKUEKI_TEST_LEASH").is_some() { std::thread::spawn(|| { let _ = std::io::copy(&mut std::io::stdin(), &mut std::io::sink()); std::process::exit(9); }); } }
+
 pub fn start(w: &WebviewWindow) {
     #[cfg(target_os = "macos")] if env::var_os("KAKUEKI_TEST_REAL_MIC").is_none() { w.with_webview(|v| mac::quiet(v.inner())).unwrap(); }
     #[cfg(target_os = "linux")] let pretend = env::var_os("KAKUEKI_TEST_REAL_MIC").is_none();

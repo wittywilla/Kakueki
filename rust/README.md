@@ -4,7 +4,7 @@ This folder is where Kakueki moves from Node and Electron to Rust. It shows the 
 
 ## Where it stands
 
-The course parser, downloads, the owner's page and the voice programs (stages A to D below) are joined with the desktop app, along with permissions and lesson reminders. On 1 January 2027 that passed on two computers: a Mac with an M-series chip, and Fedora 45 x64 on a pretend screen. Both ran all the Rust tests, the comparisons with Node and every window test. Fedora also opened the app from its own `.deb`. **GitHub hasn't run the joined version yet**, and on Windows its window hasn't been seen yet. On a real Windows 11 computer, reached without a desktop, everything builds, the 89 server tests that can run there pass, and the server inside the app answers.
+The course parser, downloads, the owner's page and the voice programs (stages A to D below) are joined with the desktop app, along with permissions and lesson reminders. On 1 January 2027 that passed on two computers: a Mac with an M-series chip, and Fedora 45 x64 on a pretend screen. Both ran all the Rust tests, the comparisons with Node and every window test. Fedora also opened the app from its own `.deb`. **GitHub hasn't run the joined version yet**, but a real Windows 11 computer has: everything builds, and the 89 server tests that can run there and every window test pass. It's reached without a screen, so nobody has looked at it yet.
 
 The last version GitHub ran was the desktop app before the joining ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53197234331)):
 
@@ -17,10 +17,10 @@ The last version GitHub ran was the desktop app before the joining ([the run](ht
 Both failures have a fix. GitHub still has to try them:
 
 - **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn, and on a real Windows computer it answers, also after a restart.
-- **Windows, found since:** if the app stopped before it had a window (no WebView2, or the older Kakueki still open), it stayed open unseen, and opening it again did nothing. Now it ends.
+- **Windows, found since:** if the app stopped before it had a window (no WebView2, or the older Kakueki still open), it stayed open unseen, and opening it again did nothing. Now it ends. A second saved file was also refused without a word, because Edge asks the app about it. Now it's allowed.
 - **Recording on a clean Linux:** WebKitGTK needs `gstreamer1.0-plugins-bad`, which the package now asks for.
 
-Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders on Windows, or on a real Linux desktop, the finished Windows apps' windows, the Windows installer, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
+Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders on Windows, or on a real Linux desktop, how the app looks on a Windows screen, the Windows installer, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
 
 Still to solve on Linux:
 

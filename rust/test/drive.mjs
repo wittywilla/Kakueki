@@ -7,8 +7,11 @@ export const wait = ms => new Promise(r => setTimeout(r, ms));
 // Below the range that systems lend to other programs, so nobody takes it before it's used, and outside the app's own.
 export const freePort = () => new Promise(done => { const port = 10000 + Math.floor(Math.random() * 10000), s = createServer(); s.once('error', () => done(freePort())); s.listen(port, '127.0.0.1', () => s.close(() => done(port))); });
 export async function until(what, fn, ms = 30000) { const end = Date.now() + ms; let last; for (;;) { try { const v = await fn(); if (v) return v; } catch (e) { if (e.final) throw e; last = e; } if (Date.now() > end) throw new Error(`Gave up waiting for ${what}${last ? ': ' + last.message : ''}`); await wait(100); } }
+// However a test ends, what it opened closes too. A test build also notices by itself, for when a test is killed outright.
+const open = new Set(), shutAll = () => { for (const k of open) k.kill('SIGKILL'); }; process.on('exit', shutAll); for (const [s, n] of [['SIGINT', 130], ['SIGTERM', 143], ['SIGHUP', 129]]) process.on(s, () => process.exit(n));
+export const mind = k => { open.add(k); k.once('exit', () => open.delete(k)); return k; };
 export async function launch(exe, home, { voice, env = {}, started } = {}) {
-  const port = await freePort(), kid = spawn(exe, [], { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, KAKUEKI_TEST_HOME: home, KAKUEKI_TEST_DRIVE: port, ...(voice && { KAKUEKI_TEST_VOICE: voice }), ...env } }); let said = '', code = null; started?.(kid);
+  const port = await freePort(), kid = mind(spawn(exe, [], { stdio: ['pipe', 'pipe', 'pipe'], env: { ...process.env, KAKUEKI_TEST_LEASH: '1', KAKUEKI_TEST_HOME: home, KAKUEKI_TEST_DRIVE: port, ...(voice && { KAKUEKI_TEST_VOICE: voice }), ...env } })); let said = '', code = null; started?.(kid);
   for (const s of [kid.stdout, kid.stderr]) s.on('data', d => { said = (said + d).slice(-6000); }); kid.on('exit', (c, sig) => { code = c ?? sig; }); kid.on('error', e => { said += e.message; code = 'error'; });
   const at = `http://127.0.0.1:${port}`, call = async (path, body) => fetch(at + path, { ...(body !== undefined && { method: 'POST', body }), signal: AbortSignal.timeout(130000) });
   const js = async expr => { const r = await call('/js', expr), t = await r.text(); if (!r.ok) throw new Error(t); const a = JSON.parse(t); if ('e' in a) throw new Error(a.e); return a.v; };

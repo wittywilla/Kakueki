@@ -7,8 +7,8 @@ use tauri::{Url, webview::PermissionKind};
 pub const ID: &str = "app.kakueki.desktop";
 pub const FOLDER: &str = "Kakueki Data";
 
-/// Only the microphone. A request for a camera as well is refused as a whole.
-pub fn may_ask(kind: PermissionKind) -> bool { kind == PermissionKind::Microphone }
+/// Only the microphone, and saving more than one file: Edge asks about the second one, and a no loses it without a word. A request for a camera as well is refused as a whole.
+pub fn may_ask(kind: PermissionKind) -> bool { matches!(kind, PermissionKind::Microphone | PermissionKind::AutomaticDownloads) }
 /// Web links open in the person's own browser. Anything else, such as file: or another program's links, is dropped.
 pub fn opens_outside(url: &Url, home: &Url) -> bool { url.scheme() == "https" && url.origin() != home.origin() }
 
