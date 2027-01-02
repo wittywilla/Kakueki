@@ -22,6 +22,14 @@
 @ word 片付[かたづ]けて | putting away, tidying
 @ word 一枚[いちまい] | one (sheet)
 @ word 手紙[てがみ] | a letter
+@ word いそがしかった | was busy
+@ word お店[みせ] | a shop
+@ word つかれた | tired
+@ word つかれて | tired
+@ word はきます | to put on (shoes)
+@ word タイムマシン | a time machine
+@ word 三十一[さんじゅういち] | thirty-one
+@ word 晴[は]れ | sunny weather
 @ word めい | Mei, a name
 @ word うめこ | Umeko, a name
 @ word じゅん | Jun, a name

@@ -22,6 +22,14 @@
 @ word 左[ひだり] | left
 @ word 寒[さむ]い | cold
 @ word 紙[かみ] | paper
+@ word 31 | thirty-one
+@ word あたたかい | warm
+@ word お店[みせ] | a shop
+@ word かぎ | a key
+@ word ペンギン | a penguin
+@ word 三十一[さんじゅういち] | thirty-one
+@ word 帰[かえ]り道[みち] | the way home
+@ word 見[み]て | look
 @ word めい | Mei, a name
 @ word うめこ | Umeko, a name
 @ word じゅん | Jun, a name

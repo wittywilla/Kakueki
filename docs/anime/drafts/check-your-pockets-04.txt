@@ -24,6 +24,14 @@
 @ word 温[あたた]めた | warmed up
 @ word いりません | isn't needed
 @ word 手袋[てぶくろ] | gloves
+@ word あたたかい | warm
+@ word いります | to be needed
+@ word お店[みせ] | a shop
+@ word つかれて | tired
+@ word はじめて | for the first time
+@ word クリーニング | dry cleaning
+@ word ココア | cocoa
+@ word 缶[かん] | a tin, a can
 @ word めい | Mei, a name
 @ word うめこ | Umeko, a name
 @ word じゅん | Jun, a name
@@ -99,7 +107,12 @@ jun gentle
 % 何[なに] か 、 いります か | Do You Need Anything?
 [xn5qtext close] Mei's phone. There's a message from Jun on it: "Do you need anything? You can answer anytime."
 * sound phone-buzz
-?> じゅん | 「 何[なに] か 、 いります=いる か 。 返事[へんじ] は 、 いつ でも いい です 。 」 | "(Do you) {いります+か need} {何+か anything}? {いつ+でも Anytime} {いい+です is fine} (for) a {返事 reply}." | めい
+* wait 1
+[xn5qcall wide] Two pictures again. On the left, Mei looks at her phone under the blanket. On the right, Jun waits in the shop, and looks at his.
+mei 82 tired pose=seiza wear=pajamas hold,down hold=phone,l,70 feet=socks
++ xn5qwrap2 82 190 100
+jun 256 gentle down,hold hold=phone,r,70
+?> じゅん | 「 何[なに] か 、 いります=いる か 。 返事[へんじ] は 、 いつ でも いい です 。 」 | "(Do you) {いります+か need} {何+か anything}? {いつ+でも Anytime} {いい+です is fine} (for) a {返事 reply}." | めい | write
 - right | 「 スープ を ください 。 」 | "{スープ Soup}, {ください please}."
 - near | 「 スープ が ください 。 」 | "{スープ+が Soup}, {ください please}." | 「 スープ が 」 ？ … あ 、 「 スープ を 」 です ね 。 はい ！ | "{スープ+が Soup}"? ...{あ Oh}, (it) {です is} "{スープ+を soup}". {はい Yes}!
 - wrong | 「 スーツ を ください 。 」 | "A {スーツ suit}, {ください please}." | 「 スーツ 」 … ？ … はい 。 僕[ぼく] の が 、 あります=ある 。 | "A {スーツ suit}"...? ...{はい Okay}. (I) {あります have} {僕+の mine}.

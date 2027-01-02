@@ -18,6 +18,13 @@
 @ word ポケット | a pocket
 @ word 手紙[てがみ] | a letter
 @ word 靴[くつ] | shoes, boots
+@ word いま | now
+@ word お店[みせ] | a shop
+@ word つかれました | got tired
+@ word わあああ | aaaah
+@ word 三十一日[さんじゅういちにち] | the thirty-first
+@ word 晴[は]れ | sunny weather
+@ word 来[き]ました | came
 @ word めい | Mei, a name
 @ word うめこ | Umeko, a name
 @ word じゅん | Jun, a name
@@ -63,6 +70,11 @@ mei 276 puzzled
 * wait .4
 [xn5qcounter2 close] A new sheet of paper and a pen lie on the counter.
 * sound put-down
+* wait .8
+[xn5qshop mid] Mei takes the pen. Jun leans on the counter, and can't wait.
+* noise none
+mei 110 puzzled hold,down hold=xn5qpen,l,100
+jun 226 happy
 ?> じゅん | 何[なに] を 聞[き]きます=聞く か 。 書[か]いて=書く ください 。 | {何+を What} (will you) {聞きます+か ask}? {書いて+ください Write} (it), {ください please}. | めい
 - right | 「 あなた は 、 だれ です か 。 」 | "{だれ Who} {です+か are} {あなた you}?"
 - near | 「 わたし は 、 だれ です か 。 」 | "{だれ Who} {です+か am} {わたし I}?" | めい さん は 、 めい さん です よ 。 | {めい Mei} {です is} {めい#2 Mei}.
