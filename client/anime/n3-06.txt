@@ -25,19 +25,21 @@
 @ word なくした | to lose something
 @ word 二歳[にさい] | two years old
 @ word 四歳[よんさい] | four years old
+@ word 片方[かたほう] | one of a pair
+@ word ご存[ぞん]じ | to know, said politely about somebody else
 [station wide time=night] An old couple run onto the platform. Kazuko is in a purple kimono. Kiyoshi is in slippers.
 * clock 23:55
 * noise evening
 tomoe 200 laugh from=left by=run in=1.4
 isamu 96 sweat feet=slippers from=left by=run in=1.9
-和子> 早[はや]く=早い 、 早[はや]く=早い ！ みんな に 見[み]つかる わ ！ | Hurry, hurry! They'll find us!
-清> 待[ま]って=待つ くれ … 。 スリッパ が … 。 | Wait... My slippers...
+和子> 早[はや]く=早い 、 早[はや]く=早い ！ みんな に 見[み]つかる わ ！ | {早く Hurry}, {早く#2 hurry}! They'll {見つかる find us}!
+清> 待[ま]って=待つ くれ … 。 スリッパ が … 。 | {待って+くれ Wait}... My {スリッパ slippers}...
 * wait .6
 [station mid time=night] Kazuko and Kiyoshi look back the way they came.
 tomoe 210 puzzled face=-1
 isamu 110 puzzled face=-1 feet=slippers
-和子> … だれ も 来[こ]ない=来る ？ | ...Nobody's coming?
-清> だれ も 来[こ]ない=来る 。 | Nobody's coming.
+和子> … だれ も 来[こ]ない=来る ？ | ...{だれ+も Nobody}'s {来ない coming}?
+清> だれ も 来[こ]ない=来る 。 | {だれ+も Nobody}'s {来ない coming}.
 tomoe laugh
 isamu laugh
 * sound rimshot
@@ -47,11 +49,11 @@ isamu laugh
 kumada 274 puzzled wear=apron k=.92
 tomoe 118 happy
 isamu 46 happy feet=slippers
-くまだ> だれ から 逃[に]げて=逃げる いる ん だ い ？ | Who are you running from?
-和子> 家族[かぞく] から よ 。 今日[きょう] は 、 結婚[けっこん] して 五十年[ごじゅうねん] の パーティー な の 。 | Our family! Today's our party. We've been married for fifty years.
+くまだ> だれ から 逃[に]げて=逃げる いる ん だ い ？ | {だれ Who} are you {逃げて+いる running} {から from}?
+和子> 家族[かぞく] から よ 。 今日[きょう] は 、 結婚[けっこん] して 五十年[ごじゅうねん] の パーティー な の 。 | Our {家族 family}! {今日 Today}'s our {パーティー party}. We've been {結婚+して married} for {五十年 fifty years}.
 kumada happy
-くまだ> おめでとう 。 だれ の パーティー だ い ？ | Congratulations. Whose party is it?
-清> わたし たち の です 。 | Ours.
+くまだ> おめでとう 。 だれ の パーティー だ い ？ | {おめでとう Congratulations}. {だれ+の Whose} {パーティー party} is it?
+清> わたし たち の です 。 | {わたし+たち+の Ours}.
 * sound record-scratch
 * titles
 % あと 四分[よんぷん] | Four Minutes
@@ -60,45 +62,47 @@ kumada happy
 * noise none
 + n3party 170 60 150 back
 + n3micstand 276 200 110
-息子> それ で は 、 父[ちち] が 小学生[しょうがくせい] だった=です ころ の 話[はなし] から … 。 | So let me begin with my father's days in elementary school... | off
-box> 息子[むすこ] の スピーチ は 、 もう 二時間[にじかん] 続[つづ]いて=続く いた=いる 。 | Their son's speech had been going on for two hours.
-息子> 父[ちち] は 、 静[しず]かな=静か 子[こ] でした=です 。 二歳[にさい] の とき も 、 三歳[さんさい] の とき も 、 四歳[よんさい] の とき も … 。 | My father was a quiet child. He was quiet at two, and at three, and at four... | off
+息子> それ で は 、 父[ちち] が 生[う]まれた=生まれる 日[ひ] の 話[はなし] から … 。 | So let me begin with the {日 day} {父 my father} was {生まれた born}... | off
+box> 息子[むすこ] の スピーチ は 、 もう 二時間[にじかん] 続[つづ]いて=続く いた=いる 。 | Their {息子 son}'s {スピーチ speech} had been {続いて+いた going on} for {二時間 two hours}.
+息子> 父[ちち] は 、 静[しず]かな=静か 子[こ] でした=です 。 二歳[にさい] の とき も 、 三歳[さんさい] の とき も 、 四歳[よんさい] の とき も … 。 | My {父 father} was a {静かな quiet} {子 child}. He was quiet at {二歳 two}, and at {三歳 three}, and at {四歳 four}... | off
 * wait .6
 [station mid time=night] Kazuko holds up two tickets with a big smile.
 * noise evening
 tomoe 110 happy hold,hold hold=n3seatickets,both,56
 isamu 240 happy face=-1 feet=slippers
-和子> だから 、 海[うみ] に 行[い]く こと に した=する の 。 | So we've decided to go to the sea.
-清> 五十年前[ごじゅうねんまえ] に 、 約束[やくそく] した=する ん です 。 この 駅[えき] で 。 | We promised each other, fifty years ago. At this station.
+和子> だから 、 海[うみ] に 行[い]く こと に した=する の 。 | {だから So} we've {こと+に+した decided} to {行く go} to the {海 sea}.
+清> 五十年前[ごじゅうねんまえ] に 、 約束[やくそく] した=する ん です 。 この 駅[えき] で 。 | We {約束+した promised} each other, {五十年前 fifty years ago}. At {この this} {駅 station}.
 * mark promise
 tomoe sad
-和子> でも 、 あの 夜[よる] は 、 終電[しゅうでん] に 間[ま] に 合[あ]わなくて=合う ね 。 | But that night, we missed the last train.
+和子> でも 、 あの 夜[よる] は 、 終電[しゅうでん] に 間[ま] に 合[あ]わなくて=合う ね 。 | {でも But} {あの that} {夜 night}, we {間+に+合わなくて missed} the {終電 last train}.
 isamu sweat
-清> … うん 。 間[ま] に 合[あ]わなかった=合う ね 。 | ...Yes. We missed it.
+清> … うん 。 間[ま] に 合[あ]わなかった=合う ね 。 | ...{うん Yes}. We {間+に+合わなかった missed} it.
 tomoe puzzled
 * wait 1
-和子> それから ずっと 、 「 来年[らいねん] 、 行[い]こう=行く 」 。 五十回[ごじゅっかい] も 聞[き]いた=聞く わ 。 | And ever since, it's been "let's go next year." I've heard that fifty times.
+和子> それから ずっと 、 「 来年[らいねん] 、 行[い]こう=行く 」 。 五十回[ごじゅっかい] も 聞[き]いた=聞く わ 。 | And {それから+ずっと ever since}, it's been "let's {行こう go} {来年 next year}." I've {聞いた heard} that {五十回 fifty times}.
 * sound rimshot
 [station wide time=night] Tadokoro, the station worker, walks up and bows to Kazuko and Kiyoshi.
 * clock 23:56
 tomoe 136 happy
 isamu 64 happy feet=slippers
 attendant 276 plain wear=uniform from=right by=walk in=1 face=-1
-* wait .5
-?> 田所 | お客様[きゃくさま] 、 どちら まで いらっしゃいますか=いらっしゃる 。 | Where are you traveling to, please? | 和子
-- right | 海[うみ] まで 行[い]きます=行く 。 終点[しゅうてん] です 。 | We're going to the sea. It's the last stop.
-- near | 海[うみ] まで いらっしゃいます=いらっしゃる 。 終点[しゅうてん] です 。 | We are graciously going to the sea. It's the last stop. | … ご自分[じぶん] に 、 敬語[けいご] を … ？ | ...Are you using honorifics for yourself?
+attendant pose=bow
+* wait 1
+attendant pose=none
+?> 田所 | お客様[きゃくさま] 、 どちら まで いらっしゃいますか=いらっしゃる 。 | {どちら Where} are you {いらっしゃいますか traveling} to, please? | 和子
+- right | 海[うみ] まで 行[い]きます=行く 。 終点[しゅうてん] です 。 | We're {行きます going} to the {海 sea}. It's the {終点 last stop}.
+- near | 海[うみ] まで いらっしゃいます=いらっしゃる 。 終点[しゅうてん] です 。 | We are {いらっしゃいます graciously going} to the {海 sea}. It's the {終点 last stop}. | … ご自分[じぶん] に 、 敬語[けいご] を … ？ | ...Are you using {敬語 honorifics} for {ご自分 yourself}?
 * wait .6
 attendant sweat
-田所> でも 、 帰[かえ]り の 電車[でんしゃ] は 、 もう ありません=ある よ 。 | But there's no train back tonight.
+田所> でも 、 帰[かえ]り の 電車[でんしゃ] は 、 もう ありません=ある よ 。 | {でも But} {ありません there's no} {電車 train} {帰り back} tonight.
 tomoe laugh
-和子> 大丈夫[だいじょうぶ] 。 海[うみ] の 駅[えき] の 前[まえ] の 旅館[りょかん] を 、 予約[よやく] して=する ある=ある の 。 | That's all right. I've booked us a room at the inn by the station there.
-清> えっ 。 いつ ？ | What? When?
-和子> 先月[せんげつ] 。 | Last month.
+和子> 大丈夫[だいじょうぶ] 。 駅前[えきまえ] の 旅館[りょかん] を 、 予約[よやく] して=する ある=ある の 。 | {大丈夫 That's all right}. I've {予約+して booked} us a room at the {旅館 inn} {駅前 by the station} there.
+清> えっ 。 いつ ？ | {えっ What}? {いつ When}?
+和子> 先月[せんげつ] 。 | {先月 Last month}.
 isamu shock
-田所> ご家族[かぞく] は 、 知[し]って=知る います=いる か 。 | Does your family know?
+田所> ご家族[かぞく] は 、 ご存[ぞん]じ です か 。 | Does your {ご家族 family} {ご存じ know}?
 tomoe happy
-和子> 手紙[てがみ] を 置[お]いて=置く きた=くる わ 。 「 海[うみ] に 行[い]きます=行く 。 ケーキ は 、 食[た]べて=食べる ください 」 。 | I left them a note. "Gone to the sea. Please eat the cake."
+和子> 手紙[てがみ] を 置[お]いて=置く きた=くる わ 。 「 海[うみ] に 行[い]きます=行く 。 ケーキ は 、 食[た]べて=食べる ください 」 。 | I {置いて left} them a {手紙 note}. "Gone to the {海 sea}. {ください Please} {食べて eat} the {ケーキ cake}."
 * sound rimshot
 * wait .6
 ?? 二人[ふたり] は 、 今夜[こんや] どこ へ 行[い]きます=行く か 。 | 海[うみ] へ 行[い]きます=行く 。 | パーティー へ 戻[もど]ります=戻る 。 | 息子[むすこ] の 家[いえ] へ 行[い]きます=行く 。
@@ -112,11 +116,11 @@ tomoe happy
 + papercuphot 190 131 64
 kumada 262 puzzled wear=apron k=1.02
 isamu 100 happy down,point feet=slippers
-清> コーヒー を 二[ふた]つ ください 。 一[ひと]つ は 、 それ で いい です 。 | Two coffees, please. That one will do for one of them.
+清> コーヒー を 二[ふた]つ ください 。 一[ひと]つ は 、 それ で いい です 。 | {二つ Two} {コーヒー coffees}, {ください please}. That one {いい will do} for {一つ one of them}.
 kumada sad stop,down
-くまだ> これ は 売[う]れない=売る ん だ 。 もう 、 お金[かね] を もらって=もらう いる から ね 。 | I can't sell you this one. It's already been paid for.
-清> だれ に ？ | By who?
-くまだ> 五年前[ごねんまえ] の お客[きゃく]さん だ 。 二杯分[にはいぶん] 払[はら]って=払う 、 「 もう 一杯[いっぱい] は 、 戻[もど]ったら=戻る 飲[の]む 」 と 言[い]って=言う ね 。 | A customer, five years ago. He paid for two, and said, "I'll drink the other one when I get back."
+くまだ> これ は 売[う]れない=売る ん だ 。 もう 、 お金[かね] を もらって=もらう いる から ね 。 | I {売れない can't sell} you {これ this one}. It's {もう already} been {お金+を+もらって+いる paid for}.
+清> だれ に ？ | By {だれ who}?
+くまだ> 五年前[ごねんまえ] の お客[きゃく]さん だ 。 二杯分[にはいぶん] 払[はら]って=払う 、 「 もう 一杯[いっぱい] は 、 戻[もど]ったら=戻る 飲[の]む 」 と 言[い]って=言う ね 。 | A {お客さん customer}, {五年前 five years ago}. He {払って paid} for {二杯分 two}, and {言って said}, "I'll {飲む drink} {もう+一杯 the other one} {戻ったら when I get back}."
 * mark paid
 * wait 1
 kumada happy down,down
@@ -125,44 +129,44 @@ kumada happy down,down
 + papercuphot 214 166 120
 kumada 284 happy wear=apron
 isamu 90 puzzled feet=slippers
-くまだ> はい 、 ミルクティー 。 一[ひと]つ 。 | Here. One milk tea.
-清> … 一[ひと]つ です か ？ | ...Just one?
-くまだ> 五十年[ごじゅうねん] 、 半分[はんぶん] ずつ 飲[の]んで=飲む きた=くる 顔[かお] だ 。 | You two look like you've been sharing for fifty years.
+くまだ> はい 、 ミルクティー 。 一[ひと]つ 。 | {はい Here}. {一つ One} {ミルクティー milk tea}.
+清> … 一[ひと]つ です か ？ | ...Just {一つ one}?
+くまだ> 五十年[ごじゅうねん] 、 半分[はんぶん] ずつ 飲[の]んで=飲む きた=くる 顔[かお] だ 。 | You two look like you've been {半分+ずつ+飲んで sharing} for {五十年 fifty years}.
 isamu love
 * wait 1
 [station wide time=night] Kazuko and Kiyoshi sit on the bench. Kiyoshi holds the cup, and looks at his feet.
 + bench 170 166 150 back
-tomoe 210 happy pose=sit face=-1
-isamu 124 sweat hold,down hold=papercuphot,l pose=sit feet=slippers
-清> はい 、 先[さき] に 飲[の]んで=飲む 。 | Here, you go first.
-和子> だめ よ 。 甘[あま]い の は 、 下[した] の ほう でしょう=です 。 いつも 、 そこ を 残[のこ]して=残す くれる の よ ね 。 | Oh, no. The sweet part's at the bottom. You always save it for me, don't you?
+tomoe 226 happy pose=sit face=-1
+isamu 116 sweat down,reach hold=papercuphot,r pose=sit feet=slippers
+清> はい 、 先[さき] に 飲[の]んで=飲む 。 | Here, you go {先+に first}.
+和子> だめ よ 。 甘[あま]い の は 、 下[した] の ほう でしょう=です 。 いつも 、 そこ を 残[のこ]して=残す くれる の よ ね 。 | {だめ Oh, no}. The {甘い sweet} part's at the {下 bottom}. You {いつも always} {残して save} it {くれる for me}, don't you?
 isamu shock
-清> … 気[き] が ついて=つく いた=いる の か 。 | ...You noticed?
-和子> 五十年[ごじゅうねん] 、 ね 。 | For fifty years.
+清> … 気[き] が ついて=つく いた=いる の か 。 | ...You {気+が+ついて+いた noticed}?
+和子> 五十年[ごじゅうねん] 、 ね 。 | For {五十年 fifty years}.
 * wait .8
 isamu sweat
-清> … 和子[かずこ] 。 あの 夜[よる] の こと だ けど 。 | ...Kazuko. About that night.
+清> … 和子[かずこ] 。 あの 夜[よる] の こと だ けど 。 | ...{和子 Kazuko}. {こと About} {あの that} {夜 night}.
 tomoe puzzled
-清> 終電[しゅうでん] に 遅[おく]れた=遅れる とき 、 ぼく は 、 靴[くつ] の ひも を 結[むす]んで=結ぶ いた=いる だろう 。 | When we missed the train, I was tying my shoelace, remember?
-和子> ええ 。 三回[さんかい] も ね 。 | Yes. Three times.
+清> 終電[しゅうでん] に 遅[おく]れた=遅れる とき 、 ぼく は 、 靴[くつ] の ひも を 結[むす]んで=結ぶ いた=いる だろう 。 | {とき When} we {遅れた missed} the {終電 train}, I was {結んで+いた tying} my {靴+の+ひも shoelace}, remember?
+和子> ええ 。 三回[さんかい] も ね 。 | {ええ Yes}. {三回 Three times}.
 isamu shock
 * sound rimshot
 * wait .8
-?> 和子 | どうして 、 三回[さんかい] も 結[むす]んだ=結ぶ の ？ | Why did you tie it three times? | 清
-- right | わざと 、 遅[おく]れた=遅れる ん だ 。 もっと 、 いっしょ に いたかった=いる から 。 | I made us late on purpose. I wanted more time with you.
-- near | うっかり 、 遅[おく]れた=遅れる ん だ 。 もっと 、 いっしょ に いたかった=いる から 。 | I made us late by accident. I wanted more time with you. | うっかり ？ いっしょ に いたかった=いる のに ？ | By accident? When you wanted more time with me?
-- wrong | 君[きみ] の 足[あし] が 、 遅[おそ]かった=遅い から だ 。 | Because you were walking so slowly. | まあ ！ | Well!
+?> 和子 | どうして 、 三回[さんかい] も 結[むす]んだ=結ぶ の ？ | {どうして Why} did you {結んだ tie} it {三回 three times}? | 清
+- right | わざと 、 遅[おく]れた=遅れる ん だ 。 もっと 、 いっしょ に いたかった=いる から 。 | I made us {遅れた late} {わざと on purpose}. I {いたかった wanted} {もっと more} time {いっしょ+に with you}.
+- near | うっかり 、 遅[おく]れた=遅れる ん だ 。 もっと 、 いっしょ に いたかった=いる から 。 | I made us {遅れた late} {うっかり by accident}. I {いたかった wanted} {もっと more} time {いっしょ+に with you}. | うっかり ？ いっしょ に いたかった=いる のに ？ | {うっかり By accident}? {のに When} you {いたかった wanted} more time {いっしょ+に with me}?
+- wrong | 君[きみ] の 足[あし] が 、 遅[おそ]かった=遅い から だ 。 | {から Because} {君 you} were walking so {遅かった slowly}. | まあ ！ | {まあ Well}!
 &= before
 [station wide time=night] Mori, a man in a suit, cries on the platform. Mimi, a rabbit, holds an envelope.
 * noise none
 mimi 104 puzzled hold,hold hold=n3letternew,both,46
 boss 236 cry face=-1
-box> 前回[ぜんかい] 。 森[もり] の 先輩[せんぱい] は 、 砂糖[さとう] 二[ふた]つ の コーヒー を 、 この 駅[えき] で 飲[の]んで=飲む いた=いる 。 | Last time: Mori's older colleague used to drink coffee with two sugars at this station.
+box> 前回[ぜんかい] 。 森[もり] の 先輩[せんぱい] は 、 砂糖[さとう] 二[ふた]つ の コーヒー を 、 この 駅[えき] で 飲[の]んで=飲む いた=いる 。 | {前回 Last time}: {森 Mori}'s {先輩 older colleague} used to {飲んで drink} {コーヒー coffee} with {二つ two} {砂糖 sugars} at {この this} {駅 station}.
 [station wide time=night] Kumada stands at the drinks stand and looks at the second cup of coffee.
 + stall 150 194 100
 + papercuphot 104 131 64
 kumada 176 sad wear=apron k=1.02
-box> くまだ は 、 同[おな]じ コーヒー を 飲[の]む 人[ひと] を 、 待[ま]って=待つ いる 。 | Kumada is waiting for a man who drinks the very same coffee.
+box> くまだ は 、 同[おな]じ コーヒー を 飲[の]む 人[ひと] を 、 待[ま]って=待つ いる 。 | {くまだ Kumada} is {待って+いる waiting} for a {人 man} who {飲む drinks} the {同じ very same} {コーヒー coffee}.
 * wait .6
 &= good | わざと | On Purpose | わざと is "on purpose". うっかり is "by accident". He's been carrying that わざと around for fifty years.
 ^ 「 わざと 」 は 、 そう しよう と 思[おも]って する こと です 。 「 うっかり 」 は 、 気[き]が つかないで して しまう こと です 。 清[きよし] さん は 、 わざと 遅[おく]れました 。
@@ -171,9 +175,9 @@ box> くまだ は 、 同[おな]じ コーヒー を 飲[の]む 人[ひと] �
 tomoe 220 plain face=-1
 isamu 110 sweat feet=slippers
 * wait 1.2
-和子> 知[し]って=知る いた=いる わ 。 | I knew.
+和子> 知[し]って=知る いた=いる わ 。 | I {知って+いた knew}.
 isamu shock
-和子> わたし も 、 わざと 、 ゆっくり 歩[ある]いた=歩く の 。 | I was walking slowly on purpose.
+和子> わたし も 、 わざと 、 ゆっくり 歩[ある]いた=歩く の 。 | I was {歩いた walking} {ゆっくり slowly} {わざと on purpose}.
 * sound sparkle
 isamu love
 tomoe laugh
@@ -184,14 +188,14 @@ tomoe laugh
 tomoe 150 angry
 isamu 50 shock feet=slippers
 tomoe 284 angry by=walk in=1.4 wait=no
-和子> じゃあ 、 一人[ひとり] で 行[い]きます=行く 。 | Then I'll go by myself.
+和子> じゃあ 、 一人[ひとり] で 行[い]きます=行く 。 | {じゃあ Then} I'll {行きます go} {一人+で by myself}.
 isamu 200 sweat by=run in=1.2 feet=slippers
-清> わざと だ ！ わざと 、 遅[おく]れた=遅れる ん だ ！ | It was on purpose! I made us late on purpose!
+清> わざと だ ！ わざと 、 遅[おく]れた=遅れる ん だ ！ | It was {わざと on purpose}! I made us {遅れた late} on purpose!
 tomoe puzzled face=-1
 * wait 1
-清> もっと 、 君[きみ] と いたかった=いる ん だ … 。 | I wanted more time with you...
+清> もっと 、 君[きみ] と いたかった=いる ん だ … 。 | I {いたかった wanted} {もっと more} time {君+と with you}...
 tomoe laugh
-和子> 知[し]って=知る いた=いる わ 。 わたし も 、 わざと 、 ゆっくり 歩[ある]いた=歩く ん だ から 。 | I knew. I was walking slowly on purpose, too.
+和子> 知[し]って=知る いた=いる わ 。 わたし も 、 わざと 、 ゆっくり 歩[ある]いた=歩く ん だ から 。 | I {知って+いた knew}. I was {歩いた walking} {ゆっくり slowly} {わざと on purpose}, {も too}.
 &= always
 [station mid time=night] A phone is ringing in Kazuko's hand. Kiyoshi and Tadokoro look at it.
 * clock 23:58
@@ -201,19 +205,19 @@ isamu 284 shock face=-1 feet=slippers
 tomoe 172 sweat down,hold hold=phone,r
 * sound phone-ring
 * wait .8
-息子> もしもし 、 お母[かあ]さん ？ 今[いま] どこ ？ スピーチ 、 まだ 途中[とちゅう] だ よ ！ | Hello, Mom? Where are you? I'm only halfway through my speech! | phone
+息子> もしもし 、 お母[かあ]さん ？ 今[いま] どこ ？ スピーチ 、 まだ 途中[とちゅう] だ よ ！ | {もしもし Hello}, {お母さん Mom}? {どこ Where} are you? I'm only {途中 halfway} through my {スピーチ speech}! | phone
 tomoe shock
 * wait .8
-和子> … 駅員[えきいん] さん 。 お願[ねが]い 。 | ...Sir? Would you, please? | whisper
+和子> … 駅員[えきいん] さん 。 お願[ねが]い 。 | ...{駅員+さん Sir}? Would you, {お願い please}? | whisper
 [station mid time=night] Tadokoro holds the phone and stares straight ahead.
 attendant 170 sweat cheek,down wear=uniform hold=phone,l,38 face=1
-田所> … はい 、 駅[えき] です 。 いいえ 、 スリッパ の 方[かた] は 、 見[み]て=見る いません=いる 。 | ...Yes, this is the station. No, I haven't seen anybody in slippers.
+田所> … はい 、 駅[えき] です 。 いいえ 、 スリッパ の 方[かた] は 、 見[み]て=見る いません=いる 。 | ...{はい Yes}, this is the {駅 station}. {いいえ No}, I {見て+いません haven't seen} {方 anybody} in {スリッパ slippers}.
 * wait .8
-息子> スリッパ の こと は 、 まだ 言[い]って=言う いません=いる けど 。 | I never said anything about slippers. | phone
+息子> スリッパ の こと は 、 まだ 言[い]って=言う いません=いる けど 。 | I {言って+いません never said} anything about {スリッパ slippers}. | phone
 * sound record-scratch
 attendant shock
 * wait 1
-田所> … 電車[でんしゃ] が 来[き]ました=来る 。 失礼[しつれい] します=する 。 | ...The train's here. Goodbye.
+田所> … 電車[でんしゃ] が 来[き]ました=来る 。 失礼[しつれい] します=する 。 | ...The {電車 train}'s {来ました here}. {失礼+します Goodbye}.
 [station wide time=night] The last train opens its doors. Kazuko is already on board, holding out a hand.
 * clock 23:59
 * sound arrive
@@ -222,22 +226,22 @@ attendant shock
 tomoe 206 happy reach,down face=-1 g=172 k=.8
 isamu 92 happy feet=slippers
 kumada 300 happy wave,down wear=apron face=-1
-くまだ> 気[き] を つけて=つける 。 海[うみ] は 、 寒[さむ]い よ 。 | Take care. It's cold by the sea.
+くまだ> 気[き] を つけて=つける 。 海[うみ] は 、 寒[さむ]い よ 。 | {気+を+つけて Take care}. It's {寒い cold} by the {海 sea}.
 % 十秒[じゅうびょう] | Ten Seconds
 [paving close time=night] One slipper, lying on the ground.
 * clock 0:00
 * noise none
 + n3slipper 170 120 200
-清> あっ 。 スリッパ が … 。 | Oh. My slipper... | off
+清> あっ 。 スリッパ が … 。 | {あっ Oh}. My {スリッパ slipper}... | off
 * wait .8
-[station mid time=night] Kiyoshi and Kazuko stand just inside the open doors, looking down.
-+ lasttrainopen 170 200 130 back
-tomoe 214 puzzled face=-1
-isamu 126 sweat feet=slippers
-和子> また ？ 今度[こんど] は 、 ひも も ない のに 。 | Again? You haven't even got laces this time.
+[station wide time=night] Kiyoshi and Kazuko stand just inside the open doors, looking down.
++ lasttrainopen 170 158 100 back
+tomoe 190 puzzled face=-1 g=172 k=.8
+isamu 148 sweat feet=slippers g=172 k=.8
+和子> また ？ 今度[こんど] は 、 ひも も ない のに 。 | {また Again}? You haven't even got {ひも laces} {今度 this time}.
 * sound rimshot
 * wait 1
-清> … もう 、 いい よ 。 今日[きょう] は 、 遅[おく]れたくない=遅れる 。 | ...Leave it. I don't want to be late today.
+清> … もう 、 いい よ 。 今日[きょう] は 、 遅[おく]れたくない=遅れる 。 | ...{もう+いい Leave it}. I {遅れたくない don't want to be late} {今日 today}.
 tomoe love
 * wait 1.6
 * sound doors
@@ -245,8 +249,8 @@ tomoe love
 [station wide time=night] Kumada waves goodbye. Tadokoro stares straight ahead, with no expression at all.
 kumada 236 happy wave,down wear=apron
 attendant 90 plain wear=uniform
-くまだ> いい の かい ？ うそ を ついて=つく 。 | Are you sure about that? Telling a lie?
-田所> うそ で は ありません=ある 。 スリッパ は 、 一[ひと]つ だけ でした=です 。 | It wasn't a lie. There was only one slipper.
+くまだ> いい の かい ？ うそ を ついて=つく 。 | {いい+の+かい Are you sure} about that? {ついて Telling} a {うそ lie}?
+田所> うそ で は ありません=ある 。 スリッパ は 、 片方[かたほう] だけ でした=です 。 | It wasn't a {うそ lie}. There was {だけ only} {片方 one} {スリッパ slipper}.
 * sound rimshot
 * wait .8
 [beach mid time=dawn cut=fade] Morning. The sun shines over the sea. Kazuko and Kiyoshi stand on the beach, side by side.
@@ -255,34 +259,34 @@ attendant 90 plain wear=uniform
 tomoe 216 happy face=-1
 isamu 124 happy feet=slippers
 * wait 1.4
-清> … きれい だ な 。 | ...It's beautiful.
-和子> ええ 。 … 来年[らいねん] も 、 来[き]ましょう=来る 。 | Yes. ...Let's come again next year.
+清> … きれい だ な 。 | ...It's {きれい beautiful}.
+和子> ええ 。 … 来年[らいねん] も 、 来[き]ましょう=来る 。 | {ええ Yes}. ...{来ましょう Let's come} {も again} {来年 next year}.
 * wait 1.4
 [station wide time=night cut=fade] Back at the station. Tadokoro holds up one slipper. Kumada is wiping the counter next to the second cup of coffee.
 * noise evening
 + stall 150 194 100
 + papercuphot 104 131 64
 kumada 176 happy wear=apron k=1.02
-attendant 303 puzzled hold,down wear=uniform hold=n3slipper,l,46 face=-1
-田所> くまだ さん 。 あの コーヒー の お客[きゃく]さん が 戻[もど]ったら=戻る 、 何[なん] と 言[い]います=言う か 。 | Kumada. When that coffee customer comes back, what will you say?
+attendant 288 puzzled hold,down wear=uniform hold=n3slipper,l,46 face=-1
+田所> くまだ さん 。 あの コーヒー の お客[きゃく]さん が 戻[もど]ったら=戻る 、 何[なん] と 言[い]います=言う か 。 | {くまだ+さん Kumada}. When that {コーヒー coffee} {お客さん customer} {戻ったら comes back}, {何 what} will you {言います say}?
 * camera in to=kumada zoom=2 in=0
 kumada plain
 * wait 1
-くまだ> 「 冷[さ]めた=冷める よ 」 。 | "It's gone cold."
+くまだ> 「 冷[さ]めた=冷める よ 」 。 | "It's {冷めた gone cold}."
 kumada sad
 * wait 1
-くまだ> … それから 、 「 おかえり 」 。 | ...And then, "Welcome back."
+くまだ> … それから 、 「 おかえり 」 。 | ...And {それから then}, "{おかえり Welcome back}."
 * wait 1.6
 [cab mid time=night] The driver is in the cab. The train has stopped at the end of the line.
 * noise none
 mei 170 plain wear=uniform hat=rail
-+ console 170 204 100
-運転士> 終点[しゅうてん] です 。 海[うみ] は 、 右側[みぎがわ] です 。 | This is the last stop. The sea is on your right.
++ n3consoleend 170 204 100
+運転士> 終点[しゅうてん] です 。 海[うみ] は 、 右側[みぎがわ] です 。 | This is the {終点 last stop}. The {海 sea} is {右側 on your right}.
 * wait 1
 * camera in to=mei zoom=1.6 in=2
 mei sad
 * mark sea
-運転士> … いつか 海[うみ] を 見[み]せて=見せる くれる と 、 言[い]った=言う のに ね 。 お父[とう]さん 。 | ...You said you'd show me the sea one day. Didn't you, Dad?
+運転士> … いつか 海[うみ] を 見[み]せて=見せる くれる と 、 言[い]った=言う のに ね 。 お父[とう]さん 。 | ...You {言った said} you'd {見せて show} {くれる me} the {海 sea} {いつか one day}. Didn't you, {お父さん Dad}?
 * wait 2
 &= next | 炊飯器[すいはんき] の けんか | The Quarrel About the Rice Cooker
 [station wide time=night] Haru stands on the platform with a rice cooker in both arms, looking angry.
@@ -290,13 +294,14 @@ mei sad
 * noise evening
 haru 170 angry hold=n3ricecooker,both,90
 * wait .6
-ハル> 勝手[かって] に 、 決[き]めないで=決める よ ！ | Don't decide things without asking me!
+ハル> 勝手[かって] に 、 決[き]めないで=決める よ ！ | {決めないで Don't decide} things {勝手+に without asking me}!
 ? 五十年前[ごじゅうねんまえ] 、 二人[ふたり] は どうして 終電[しゅうでん] に 乗[の]れません=乗る でした=です か 。 | 二人[ふたり] とも 、 わざと 遅[おく]れた=遅れる から です 。 | 電車[でんしゃ] が 来[こ]なかった=来る から です 。 | 切符[きっぷ] を なくした=なくす から です 。
 = promise | He tied his shoelace three times, and she walked slowly. Both of them wanted more time. | Why did they miss the last train fifty years ago?
 ^ 清[きよし] さん は 靴[くつ] の ひも を 三回[さんかい] 結[むす]び 、 和子[かずこ] さん は ゆっくり 歩[ある]きました 。 二人[ふたり] とも 、 もっと いっしょ に いたかった の です 。
-? くまだ は 、 どうして 二[ふた]つ目[め] の コーヒー を 売[う]りません=売る か 。 | もう お金[かね] を もらって=もらう いる から です 。 | 冷[さ]めて=冷める いる から です 。 | 甘[あま]すぎる=甘い から です 。
+? くまだ は 、 どうして 二[ふた]つ目[め] の コーヒー を 売[う]らない=売る の です か 。 | もう お金[かね] を もらって=もらう いる から です 。 | 冷[さ]めて=冷める いる から です 。 | 甘[あま]すぎる=甘い から です 。
 = paid | A customer paid for two cups five years ago, and said he'd drink the second when he got back. | Why won't Kumada sell the second coffee?
 ^ 五年前[ごねんまえ] の お客[きゃく]さん が 、 二杯分[にはいぶん] の お金[かね] を 払[はら]いました 。 だから 、 その 人[ひと] の コーヒー です 。
+~ A fiftieth wedding anniversary has its own name: 金婚式[きんこんしき], a golden wedding.
 ? 運転士[うんてんし] の お父[とう]さん は 、 何[なに] を 約束[やくそく] しました=する か 。 | 海[うみ] を 見[み]せる こと です 。 | コーヒー を 買[か]う こと です 。 | 靴[くつ] を 買[か]う こと です 。
 = sea | 海を見せてくれると言ったのに: "you said you'd show me the sea". The のに at the end means it never happened. | What did the driver's father promise?
 ^ 「 見[み]せて くれる と 言[い]った のに 」 の 「 のに 」 は 、 「 でも 、 まだ 見[み]せて もらって いない 」 と いう 気持[きも]ち です 。
