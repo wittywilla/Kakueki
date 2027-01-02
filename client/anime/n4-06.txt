@@ -261,7 +261,7 @@ mimi 130 shock hold,hold wear=scarf
 * clock 8:10
 * noise rain
 kid 90 plain
-ken 280 happy hip,out from=right by=walk wear=uniform hat=rail
+ken 280 happy hip,hip from=right by=walk wear=uniform hat=rail
 + n4umbrellas 190 148 100
 * sound thump
 ケン> あの 、 忘[わす]れ物[もの] の 傘[かさ] なら 、 百本[ひゃっぽん] あります=ある 。 | Um, if it helps, we've got a hundred umbrellas in lost property.

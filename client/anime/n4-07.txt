@@ -181,7 +181,7 @@ ken 180 sweat mouth,hold hold=mic,r,70 wear=uniform hat=rail
 [station wide] Sora stares at a big bin of lost umbrellas. Ken is very pleased with himself.
 * noise rain
 kid 90 shock
-ken 280 happy hip,out wear=uniform hat=rail
+ken 280 happy hip,hip wear=uniform hat=rail
 + n4umbrellas 190 148 100
 ソラ> 早[はや]く 、 言[い]って=言う よ ー ！ | You could've said so sooner!
 &= good | 静[しず]か な 放送[ほうそう] | The Quietest Announcement | してあげる is "do it for somebody", and させる is "make somebody do it". Mimi asked Ken to do something for Sora, and didn't ask Sora for anything at all.
