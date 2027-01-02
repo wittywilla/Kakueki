@@ -12,6 +12,7 @@ const all = f => `<rect x="-60" y="-260" width="460" height="520" fill="${f}"/>`
 // ---------- Snow Day, Sun Day ----------
 // The garden behind the apartment house, in four seasons. Mr. Kita has the glass door, Ms. Hayashi the window above it, and Sora the one beside hers.
 const SEASON = {
+  late: { sky: '#D5DDE3', ground: '#C9B98F', edge: '#A3946A', hedge: '#7F9468' },
   winter: { sky: '#DCE6F0', ground: '#FAFDFF', edge: '#C9DAE8', hedge: '#8FB08A', snow: 1 }, thaw: { sky: '#D9EEF8', ground: '#C9AE86', edge: '#A98A62', hedge: '#8FB08A', bits: 1 },
   spring: { sky: '#DFF1FA', ground: '#B9DB9B', edge: '#8DBB74', hedge: '#8CC57A', leaf: '#F9C3D2', leaf2: '#FBD9E2' }, summer: { sky: '#BFE6F7', ground: '#A6D283', edge: '#79AE5E', hedge: '#6FAE6B', leaf: '#6FB35F', leaf2: '#8CC57A', sun: 1 },
   rainy: { sky: '#C3D0D9', ground: '#9CC47E', edge: '#73A35C', hedge: '#679F66', leaf: '#5FA057', leaf2: '#7AB46C' },
@@ -64,7 +65,7 @@ add('xn5clid', LID, [31, 9], [0, 2, 80, 0]);
 const sheet = (c, lines) => b(-24, -18, 48, 36, '#FFFDF2', 1, 2.2) + lines.map(([y, w], i) => L(`M-17 ${y}h${w}`, c === INK ? 3 : 2, c)).join('');
 add('xn5cletter', sheet('#8A8AA0', [[-9, 32], [0, 24], [9, 29]]), [26, 20], [0, 14, 80, 0]);
 add('xn5cbrush', sheet(INK, [[-9, 30], [0, 33], [9, 18]]), [26, 20], [0, 14, 80, 0]);
-add('xn5coldletter', b(-24, -18, 48, 36, '#EBD6A8', 1, 2.2) + L('M0-18v36M-24 0h48', .9, '#C4A870') + L('M-17-9h13M5-9h13M-17 8h13M5 8h10', 3, INK), [26, 20], [0, 14, 80, 0]);
+add('xn5coldletter', b(-24, -18, 48, 36, '#EBD6A8', 1, 2.2) + L('M0-18v36M-24 0h48', .9, '#C4A870') + [[-11, 9], [-4, 8], [5, 9], [12, 5]].map(([y, n]) => many(n, i => o(-17.5 + i * 4.3, y + (i * 5) % 3 - 1, 1.3, 1.2, 'none', .9, '#6A5470'))).join(''), [26, 20], [0, 14, 80, 0]);
 add('xn5cseeds', b(-16, -23, 32, 46, '#FFF6DA', 2, 2.2) + flat(-15, -22, 30, 10, GREEN) + say(0, -14, 6.500, 'たね', W) + many(10, i => `<g transform="translate(0 3) rotate(${i * 36})">${o(0, -10, 2.600, 5, YELLOW, 1)}</g>`) + o(0, 3, 5.500, 5.500, '#7A4E2C', 1.4) + say(0, 20, 5.500, 'ひまわり', INK), [18, 24], [0, 18, 80, 0]);
 add('xn5cseed', p('M0-15q10 12 6 22q-6 7-12 0q-4-10 6-22z', '#4A4048', 2) + L('M0-10v17M-3.500-4v11M3.500-4v11', 1.4, '#E9E2D6'), [8, 16], [0, 4, 60, 0]);
 add('xn5cpaperbag', b(-20, -26, 40, 52, '#E9CFA4', 1, 2.2), [21, 27]);
@@ -505,3 +506,9 @@ add('xn5cphback', b(-50, -36, 100, 72, '#FFFEF8', 1, 2.4) + say(0, 8, 22, '24', 
 N5C_PLACES.xn5cfromwindow = wide => { const s = all('#BFE6F7') + o(286, 14, 19, 19, '#FFE08A', 0) + at(70, 26, 1, p('M-22 6q-9-1-7-8q2-6 9-5q3-9 13-8q9 1 10 8q9-2 11 5q1 8-8 8z', '#FFFFFF', 0)) + many(20, i => o(-50 + i * 23, 112 + (i % 2) * 5, 19, 20, '#6FAE66', 2)) + flat(-60, 116, 460, 40, '#6FAE66'); return wide ? s + flat(-60, 153, 460, 110, '#A6D585') + L('M-60 153H400', 2.2) + many(12, i => L(`M${-30 + i * 34} ${168 + (i * 17) % 30}l-3-6M${-30 + i * 34} ${168 + (i * 17) % 30}l3-6`, 1.6, '#6FAE66')) : near(s) + flat(-60, 190, 460, 60, '#A6D585') + L('M-60 190H400', 2); };
 // The meeting, very close: the foot of the sunflower, a plate, and somebody the size of a rice ball.
 add('xn5cmeeting', L('M-58 60Q-54-20-60-120', 15) + L('M-58 60Q-54-20-60-120', 10, DEEP) + leafy(-54, -6, 1, 2.1) + leafy(-58, -52, -1, 2) + at(-58, 62, 2, MOUND) + at(52, 44, 1.5, N5C_PROPS.xn5cdrip), [110, 110]);
+// A box of mikan from Okinawa, open, and the four boxes they came in.
+const mikanFruit = (x, y, r = 7) => o(x, y, r, r * .9, '#F59A32', 1.8) + p(`M${x - 2} ${y - r * .7}q2-2 5-1`, 'none', 1.6, GREEN);
+add('xn5cmikanbox', b(-36, -34, 72, 34, WOOD, 1, 2.4) + p('M-36-34l-12 9M36-34l12 9', 'none', 2.4) + [[-24, -36], [-9, -38], [6, -37], [22, -36], [-16, -44], [0, -46], [15, -44]].map(([x, y]) => mikanFruit(x, y)).join('') + say(0, -11, 13, 'みかん'), [50, 52]);
+add('xn5cfourboxes', [[-26, 0], [26, 0], [-24, -36], [25, -36]].map(([x, y]) => b(x - 25, y - 35, 50, 35, WOOD, 1, 2.4) + flat(x - 4, y - 34, 8, 33, '#F4E3C2')).join(''), [54, 72]);
+// Everybody's handwriting on one table: Mr. Kita's brush, Sora's pencil, and the old one.
+add('xn5cthreeletters', at(-62, -14, 1.3, N5C_PROPS.xn5cbrush) + at(60, -18, 1.3, N5C_PROPS.xn5cletter) + at(0, 38, 1.5, N5C_PROPS.xn5coldletter), [98, 70]);

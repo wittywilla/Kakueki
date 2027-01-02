@@ -31,3 +31,10 @@ Sora is ten, and has just moved north from Okinawa. They've never seen snow. The
 - The small snowman in Sora's freezer is as big as a rice ball. It was made from the last snow in February.
 - Hana's letter says: ゆきだるまさん、今年も ありがとう。また 春に。ひまわりより.
 - Nobody ever says whether the snowman could read.
+- Episode 5: Sora and Mr. Kita meet at the tin at five in the morning, each with a letter. They've both known for months. The small snowman meets the sunflower for one minute, and drips on it.
+- Hana died three years ago. Mr. Kita says so in episode 5, in plain words.
+- Episode 6: four boxes of mandarins from Sora's grandmother in Okinawa look like moving boxes. Sora is staying.
+- Hana's writing is small and round (`xn5coldletter`), Mr. Kita's is thick brush, and Sora's is pencil.
+- The new snowman wears the dry sunflower (`xn5csnowsun`). The small one stands in the garden again.
+- The last letter is from Mr. Kita to Sora, in his own name: また、明日.
+- Ms. Hayashi admits in episode 6 that she looks out every day.

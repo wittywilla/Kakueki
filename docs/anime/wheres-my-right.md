@@ -35,3 +35,5 @@ A red left sneaker wakes up in a box at a bus station's lost property desk. It r
 - Left is red with a white sole and yellow laces. So is Right, but worn and gray at the toe.
 - The race is the town's Sunday run around the lake. In the last scene Asa and Nao run it side by side: one right shoe, one left shoe.
 - Shoes talk to each other, to animals and to lost things. People don't hear them.
+- Episodes 5 and 6: Nao's note was on the shelter wall. Nao's running blade is a foot, not a shoe. Shoes are size 23, and Nao's foot is 20, so Nao wears three pairs of socks, then two, then one.
+- The crow gave its gold bell away (`xn5cgoldbell`). Blue is finally worn.
