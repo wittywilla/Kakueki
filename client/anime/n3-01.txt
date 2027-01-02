@@ -145,9 +145,11 @@ haru 120 plain pose=sit hold=papercup,r face=1 feet=slippers
 ケン> うん 。 | {うん Yeah}.
 * wait 1.8
 ハル> ケン が いない=いる 間[あいだ] 、 カレー が 余[あま]る ね 。 | {間 While} {ケン you} {いない are away}, {カレー curry} {余る will be left over}, {ね huh}?
+* clock none
 * camera in to=ken zoom=2.2 in=0
 ken happy
 ケン> 二人分[ふたりぶん] 作[つく]る から だ よ 。 | (That) {だ is} {から because} (you) {作る make} {二人分 enough for two}.
+* clock 23:57
 * camera in to=haru zoom=2.2 in=0
 haru sad
 * wait 1
@@ -183,9 +185,11 @@ haru 120 laugh pose=sit hold=papercup,r face=1 feet=slippers
 haru plain
 ハル> … うそ 。 | ...{うそ No way}.
 * wait 1.2
+* clock none
 * camera in to=ken zoom=2.2 in=0
 ken plain
 ケン> じゃあ 、 一緒[いっしょ] に 言[い]おう=言う 。 今[いま] 、 一番[いちばん] 言[い]いたい こと 。 せーの … | {じゃあ Then} {言おう let's say} (it) {一緒+に together}. {こと The thing} (we) {一番 most} {言いたい want to say} {今 right now}. {せーの Ready}...
+* clock 23:57
 * camera home in=0
 * wait .8
 ケン> 寂[さび]しい 。 | (I) {寂しい will miss} (you).

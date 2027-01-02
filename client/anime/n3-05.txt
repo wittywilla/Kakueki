@@ -105,9 +105,9 @@ boss happy down,down
 * clock 23:57
 * noise evening
 mimi 92 puzzled
-boss 244 sad face=-1
+boss 226 sad face=-1
 ミミ> どうして 、 そんな に 泣[な]く ん です か 。 | {どうして Why} are (you) {泣く crying} {そんな+に so much}?
-boss sad down,hold hold=n3letterold,r,46
+boss 226 sad down,hold hold=n3letterold,r,46
 森> 実[じつ] は … わたし も 、 持[も]って=持つ いる ん です 。 | {実+は The truth is}... {わたし I} {持って+いる have} (one), {も too}.
 mimi shock
 * wait .6
@@ -134,7 +134,7 @@ box> 五年前[ごねんまえ] 、 森[もり] の 先輩[せんぱい] が 、
 [station mid time=night] Mori holds the old envelope. Mimi looks sad, too.
 * noise evening
 mimi 92 sad
-boss 244 sad down,hold hold=n3letterold,r,46 face=-1
+boss 226 sad down,hold hold=n3letterold,r,46 face=-1
 森> それから 、 だれ か が やめる と 、 思[おも]い出[だ]す ん です 。 また 、 わたし の せい だ と 。 | {それから Ever since}, when {だれ+か somebody} {やめる quits}, (I) {思い出す remember}. That (it) {だ is} {わたし my} {せい fault} {また again}.
 [station mid time=night] Kumada leans over the counter. There's a paper cup of water on it.
 + stand 262 236 110
@@ -199,7 +199,7 @@ boss sad
 mimi 92 sweat
 boss 240 plain hold,hold hold=paper,l,70;redpencil,r,60 face=-1
 * sound page-turn
-森> 「 歌[うた] の 仕事[しごと] を する こと に なりました=なる 」 。 | "(I) {なりました have been given} {仕事 work} {歌 singing}."
+森> 「 歌[うた] の 仕事[しごと] を する こと に なりました=なる 」 。 | "(I) {なりました am going to} {する do} {歌 singing} {仕事 work}."
 ミミ> はい 。 来月[らいげつ] から 、 小[ちい]さい 店[みせ] で 歌[うた]います=歌う 。 | {はい Yes}. {から From} {来月 next month}, (I) {歌います will sing} at a {小さい little} {店 place}.
 * wait .6
 boss angry
@@ -275,7 +275,7 @@ attendant 282 puzzled wear=uniform face=-1
 くまだ> 毛[け] が ある のに 、 わかる の かい 。 | (You) can {わかる tell}, {のに even though} (I) {ある have} {毛 fur}?
 * sound rimshot
 * wait 1
-* camera in to=kumada zoom=2 in=0
+* camera in to=kumada zoom=2.4 in=0
 kumada sad
 くまだ> … 名前[なまえ] を 、 聞[き]く の を 忘[わす]れた=忘れる よ 。 | ...(I) {忘れた forgot} to {聞く ask} (his) {名前 name}.
 * wait 1.6

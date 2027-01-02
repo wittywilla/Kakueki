@@ -62,7 +62,7 @@ ken shock
 * sound rimshot
 * wait .6
 ?> ケン | どうして 、 そんな に 怒[おこ]って=怒る いる の ？ | {どうして Why} {怒って+いる are} (you) {そんな+に so} {怒って+いる angry}? | ハル | phone
-- right | 勝手[かって] に 決[き]められた=決める から 。 | {から Because} (you) {決められた decided} {勝手+に without asking}.
+- right | 勝手[かって] に 決[き]められた=決める から 。 | {から Because} (it) was {決められた decided} {勝手+に without asking} (me).
 - near | 勝手[かって] に 決[き]めて=決める もらった=もらう から 。 | {から Because} (you) {もらった kindly} {決めて decided} {勝手+に without asking}. | えっ 。 じゃあ 、 うれしかった=うれしい の ？ | {えっ Huh}? {じゃあ Then} (you) {うれしかった were glad}?
 * mark decided
 * wait .8
@@ -74,7 +74,7 @@ haru 104 sad cheek,down hold=phone,l,38 face=1
 * noise evening
 ハル> これ 、 二人[ふたり] で 買[か]った=買う ん だ よ 。 いっしょ に 住[す]み始[はじ]めた=住む 日[ひ] に 。 | {二人+で Together}, (we) {買った bought} {これ this}. On the {日 day} (we) {住み始めた started living} {いっしょ+に together}.
 ケン> でも 、 壊[こわ]れて=壊れる いた=いる よ ね ？ | {でも But} (it) {壊れて+いた was broken}, {よ+ね right}? | phone
-ハル> 今日[きょう] 、 友達[ともだち] に 直[なお]して=直す もらった=もらう の 。 ケン が 帰[かえ]って=帰る くる 前[まえ] に と 思[おも]って=思う 。 | (I) had a {友達 friend} {直して+もらった fix} (it) {今日 today}, (to be ready) {前 before} {ケン you} {帰って+くる came home}.
+ハル> 今日[きょう] 、 友達[ともだち] に 直[なお]して=直す もらった=もらう の 。 ケン が 帰[かえ]って=帰る くる 前[まえ] に と 思[おも]って=思う 。 | (I) had a {友達 friend} {直して+もらった fix} (it) {今日 today}, {思って thinking}, "{前 Before} {ケン Ken} {帰って+くる comes home}."
 * mark fixed
 * wait .8
 ケン> … 新[あたら]しい の は 、 とても いい よ 。 ボタン が 、 光[ひか]る ん だ 。 | ...The {新しい+の new one} is {とても really} {いい good}. The {ボタン buttons} {光る light up}. | phone
@@ -118,9 +118,9 @@ haru shock
 くまだ> におい だ よ 。 熊[くま] だ から ね 。 | The {におい smell}. (I) {だ#2 am} a {熊 bear}, {から after all}. | off
 * sound rimshot
 [station wide time=night] Kumada, Haru and Tadokoro each hold a rice ball.
-haru 166 cry hold,down hold=onigiri,l
-kumada 280 happy hold,down wear=apron hold=onigiri,l
-attendant 60 happy hold,down wear=uniform hold=onigiri,l
+haru 182 cry hold,down hold=onigiri,l
+kumada 288 happy hold,down wear=apron hold=onigiri,l
+attendant 82 happy hold,down wear=uniform hold=onigiri,l
 田所> ホーム で 、 ごはん を 炊[た]く の は 、 禁止[きんし] です よ 。 | {炊く Cooking} {ごはん rice} on the {ホーム platform} {です is} {禁止 prohibited}.
 くまだ> 炊[た]いて=炊く いない=いる よ 。 食[た]べて=食べる いる だけ だ 。 | (We) {炊いて+いない aren't cooking}. {だけ Only} {食べて+いる eating}.
 attendant happy

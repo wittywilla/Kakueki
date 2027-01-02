@@ -117,7 +117,7 @@ attendant sad
 くまだ> そう か 。 長[なが]い ね 。 | {そう+か I see}. (That) is {長い long}.
 fumi plain
 * wait 1
-田所> … あの 。 手紙[てがみ] を 出[だ]した=出す の は 、 お客様[きゃくさま] です か 。 | ...{あの Um}. {です Is} {お客様 the customer} the one who {出した sent} the {手紙 letter}?
+田所> … あの 。 手紙[てがみ] を 出[だ]した=出す の は 、 お客様[きゃくさま] です か 。 | ...{あの Um}. {です Are} {お客様 you} the one who {出した sent} the {手紙 letter}?
 水野> そう 。 水野[みずの] よ 。 二十三通[にじゅうさんつう] 、 書[か]いた=書く わ 。 | {そう Right}. {水野 Mizuno}. (I) {書いた wrote} {二十三通 twenty-three letters}.
 attendant shock
 * sound rimshot
@@ -165,7 +165,7 @@ kumada sad
 * clock 23:58
 fumi 96 sweat
 attendant 236 sad wear=uniform pose=bow face=-1
-田所> わかりました=わかる ！ 今夜[こんや] から 、 十秒[じゅうびょう] 、 なくします=なくす ！ | {わかりました Understood}! {今夜+から From tonight}, those {十秒 ten seconds} {なくします are gone}!
+田所> わかりました=わかる ！ 今夜[こんや] から 、 十秒[じゅうびょう] 、 なくします=なくす ！ | {わかりました Understood}! {今夜+から From tonight}, (I) will {なくします get rid of} the {十秒 ten seconds}!
 * wait .6
 fumi shock
 水野> … え 。 なくす の ？ | ...{え Huh}? {なくす Gone}?

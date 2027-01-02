@@ -125,7 +125,7 @@ kumada 284 plain wear=apron
 くまだ> それ は 、 大変[たいへん] だ ね 。 | (That) is {大変 hard}.
 * wait .6
 運転士> … 疲[つか]れて=疲れる います=いる 。 だれ に も 、 言[い]った=言う こと が ない けど 。 | ...(I) {疲れて+います am tired}. (I) {言った+こと+ない have never told} {だれ+に+も anybody}, {けど though}. | off
-運転士> 五年前[ごねんまえ] 、 大事[だいじ] な 試験[しけん] に 合格[ごうかく] した=する ん です 。 でも 、 一番[いちばん] 言[い]いたかった=言う 人[ひと] に 、 言[い]えなくて=言う 。 | {五年前 Five years ago}, (I) {合格+した passed} an {大事 important} {試験 exam}. {でも But} (I) {言えなくて couldn't tell} the {人 person} I {言いたかった wanted to tell} {一番 most}. | off
+運転士> 五年前[ごねんまえ] 、 大事[だいじ] な 試験[しけん] に 合格[ごうかく] した=する ん です 。 でも 、 一番[いちばん] 言[い]いたかった=言う 人[ひと] に 、 言[い]えなくて=言う 。 | {五年前 Five years ago}, (I) {合格+した passed} an {大事 important} {試験 exam}. {でも But} {言えなくて couldn't tell} the {人 person} (I) {言いたかった wanted to tell} {一番 most}. | off
 * wait 1.2
 くまだ> そう か 。 … 話[はな]して=話す くれて=くれる 、 ありがとう 。 | {そう+か I see}. ...{ありがとう Thank you} for {話して+くれて telling} (me).
 * wait 1.2
@@ -141,7 +141,7 @@ kumada C! plain wear=apron
 fumi 76 sad
 attendant 176 shock wear=uniform face=-1
 kumada 280 shock wear=apron face=-1
-box> 前回[ぜんかい] 。 水野[みずの] さん は 、 暖[あたた]かい 夜[よる] に 、 運転士[うんてんし] の 声[こえ] を 聞[き]いて=聞く いた=いる 。 | {前回 Last time}. On {暖かい warm} {夜 nights}, {水野 Ms. Mizuno} {聞いて+いた was hearing} the {運転士 driver's} {声 voice}.
+box> 前回[ぜんかい] 。 水野[みずの] さん は 、 暖[あたた]かい 夜[よる] に 、 運転士[うんてんし] の 声[こえ] を 聞[き]いて=聞く いた=いる 。 | {前回 Last time}. On {暖かい warm} {夜 nights}, {水野 Ms. Mizuno} {聞いて+いた used to hear} the {運転士 driver's} {声 voice}.
 box> ドア を 閉[し]める 前[まえ] に 、 「 お父[とう]さん 」 と 。 | {前 Before} {閉める closing} the {ドア doors}: "{お父さん Dad}."
 [cab mid time=night] The driver is in the cab, looking sad.
 * noise train

@@ -51,7 +51,7 @@ kitsu 46 sweat hold,hold hold=n3cakebox,both,54
 * noise evening
 + n3cake 170 112 170
 ツネ> 今日中[きょうじゅう] に 、 食[た]べなければ=食べる なりません=なる 。 | (It) {食べなければ+なりません has to be eaten} {今日中 today}. | off
-田所> 今日[きょう] は 、 あと 四分[よんぷん] です が 。 | {今日 Today} (has) {あと only} {四分 four minutes} {あと left}, {が though}. | off
+田所> 今日[きょう] は 、 あと 四分[よんぷん] です が 。 | {今日 Today} has {四分 four minutes} {あと left}, {が though}. | off
 * sound clock-tick
 [station wide time=night] Tsune holds the cake box out to Tadokoro and Kumada.
 kitsu 76 happy hold,hold hold=n3cakebox,both,54
@@ -66,7 +66,7 @@ kumada angry
 くまだ> … どうして 、 わたし を 見[み]る ん だ い 。 | ...{どうして Why} {だ are} (you) {見る looking} at {わたし me}?
 * sound rimshot
 * wait .8
-ツネ> お二人[ふたり] の 誕生日[たんじょうび] は 、 いつ です か 。 | When are (your) {誕生日 birthdays}, {お二人 you two}?
+ツネ> お二人[ふたり] の 誕生日[たんじょうび] は 、 いつ です か 。 | {いつ When} {です are} {お二人 your} {誕生日 birthdays}?
 kumada plain
 くまだ> 熊[くま] は 、 冬[ふゆ] に 生[う]まれる=生まれる 。 寝[ね]て=寝る いた=いる から 、 何日[なんにち] か は 知[し]らない=知る 。 | {熊 Bears} {生まれる are born} in {冬 winter}. (We) {寝て+いた were asleep}, {から so} (I) {知らない don't know} {何日+か what day}.
 attendant sweat
@@ -87,7 +87,7 @@ kitsu 84 puzzled
 kitsu sweat
 * wait 1
 ?? ツネ は 、 どうして 困[こま]って=困る います=いる か 。 | ケーキ を いっしょ に 食[た]べる 人[ひと] が いない=いる から です 。 | ケーキ を 落[お]とした=落とす から です 。 | お金[かね] が 足[た]りない=足りる から です 。
-= eaten | だれかに食べてもらいたい: Tsune would like somebody to eat the cake, and there's nobody. | What is Tsune's problem?
+= eaten | だれかに食べてもらいたい: Tsune would like somebody to eat the cake, and there's nobody. | Why is Tsune having a hard time?
 ^ 「 食[た]べて もらいたい 」 は 、 「 だれ か が 食[た]べて くれたら 、 うれしい 」 と いう 意味[いみ] です 。 ツネ は 、 いっしょ に 食[た]べる 人[ひと] を 探[さが]して います 。
 % あと 三分[さんぷん] | Three Minutes Left
 [tabletop close time=night] The cake again, closer. There's a small chocolate plate on it. It says ツネちゃん おめでとう, "Congratulations, Tsune".
@@ -149,7 +149,7 @@ kitsu cry
 * clock 23:58
 * noise evening
 kitsu 100 sad hold,down hold=papercuphot,l
-attendant 244 puzzled down,hold wear=uniform hold=n3cakeslice,r,80 face=-1
+attendant 212 puzzled down,hold wear=uniform hold=n3cakeslice,r,60 face=-1
 ツネ> 仕事[しごと] が 夜[よる] な の で 、 友達[ともだち] と 時間[じかん] が 合[あ]わない=合う ん です 。 | (My) {仕事 work} {な is} at {夜 night}, {の+で so} {友達 friends'} {時間 hours} {合わない don't match} (mine).
 くまだ> 何[なん] の 仕事[しごと] だ い ？ | {何 What kind of} {仕事 work}? | off
 ツネ> ケーキ の 工場[こうじょう] です 。 | A {ケーキ cake} {工場 factory}.
@@ -214,8 +214,8 @@ kitsu 92 puzzled
 * sound doors
 + lasttrainopen 170 158 100 back
 kitsu 96 happy hold,down hold=papercuphot,l
-kumada 286 happy down,hold wear=apron hold=papercuphot,r face=-1
-attendant 216 happy hold,down wear=uniform hold=papercuphot,l
+kumada 272 happy down,hold wear=apron hold=papercuphot,r face=-1
+attendant 204 happy hold,down wear=uniform hold=papercuphot,l
 ツネ> じゃあ 、 その 人[ひと] に も 、 言[い]いましょう=言う 。 聞[き]こえなくて=聞こえる も 。 | {じゃあ Then} {言いましょう let's say} (it) to {その+人 that person}, {も#1 too}. {も#2 Even} if (they) {聞こえなくて can't hear}.
 % 十秒[じゅうびょう] | Ten Seconds
 [station wide time=night] Tsune, Kumada and Tadokoro stand in front of the open doors and hold their cups up high.
@@ -223,8 +223,8 @@ attendant 216 happy hold,down wear=uniform hold=papercuphot,l
 * noise none
 + lasttrainopen 170 158 100 back
 kitsu 64 happy up,down hold=papercuphot,l
-kumada 284 happy down,up wear=apron hold=papercuphot,r face=-1
-attendant 206 happy up,down wear=uniform hold=papercuphot,l
+kumada 270 happy down,up wear=apron hold=papercuphot,r face=-1
+attendant 194 happy up,down wear=uniform hold=papercuphot,l
 * wait .8
 くまだ> 知[し]らない=知る 人[ひと] ！ | {知らない+人 Whoever you are}!
 ツネ> お誕生日[たんじょうび] 、 おめでとう ！ | {おめでとう Happy} {お誕生日 birthday}!

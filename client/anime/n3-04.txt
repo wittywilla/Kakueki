@@ -283,7 +283,7 @@ kumada 176 happy wear=apron k=1.02
 attendant 282 plain wear=uniform face=-1
 くまだ> あの 人[ひと] も 、 ここ で 電話[でんわ] を して=する いた=いる よ 。 五年前[ごねんまえ] の 夜[よる] 。 | {あの That} {人 man} {して+いた made} a {電話 call} {ここ here}, {も too}. One {夜 night}, {五年前 five years ago}.
 田所> だれ に です か 。 | {だれ Who} to?
-* camera in to=kumada zoom=2 in=0
+* camera in to=kumada zoom=2.4 in=0
 kumada sad
 * mark called
 くまだ> 子供[こども] に 。 でも 、 出[で]なかった=出る 。 メッセージ だけ 、 残[のこ]して=残す いた=いる よ 。 | To (his) {子供 child}. {でも But} {出なかった no answer}. (He) {だけ just} {残して+いた left} a {メッセージ message}.
@@ -314,7 +314,7 @@ boss 236 cry face=-1
 = late | She'd been waiting for him to call, so what she means is "you took your time". | What did Yuko mean by 遅いよ?
 ^ ゆうこ さん は 、 お父[とう]さん の 電話[でんわ] を ずっと 待[ま]って いました 。 「 もっと 早[はや]く かけて ほしかった 」 と いう 気持[きも]ち です 。
 ? 五年前[ごねんまえ] の 男[おとこ] の 人[ひと] は 、 子供[こども] に 何[なに] を しました=する か 。 | メッセージ を 残[のこ]しました=残す 。 | 手紙[てがみ] を 書[か]きました=書く 。 | 電話[でんわ] で けんか を しました=する 。
-= called | His child didn't pick up, so he left a message. The driver has kept one for five years, too. | What did the man from five years ago leave for his child?
+= called | His child didn't pick up, so he left a message. The driver has kept one for five years, too. | What did the man from five years ago do for his child?
 ^ 子供[こども] は 電話[でんわ] に 出[で]ません でした 。 それで 、 メッセージ を 残[のこ]しました 。 運転士[うんてんし] も 、 五年前[ごねんまえ] の メッセージ を 消[け]して いません 。
 ~ 番号が違います is "you have the wrong number". 番号を間違えました is what the caller says: "I dialed the wrong number".
 ^ かけた 人[ひと] は 「 番号[ばんごう] を 間違[まちが]えました 」 、 受[う]けた 人[ひと] は 「 番号[ばんごう] が 違[ちが]います 」 と 言[い]います 。

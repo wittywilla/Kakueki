@@ -36,12 +36,12 @@
 * clock 23:55
 * noise none
 + bench 262 162 120 back
-+ n3mikanbag 312 142 62
++ n3mikanbag 312 162 62
 + n3case 158 184 74
 mimi 78 happy hold=guitar,both
 jii 258 sleepy pose=sit face=-1
 * sound lullaby
-+ n3notes 146 54 80 id=notes
++ n3notes 164 50 80 id=notes
 * wait 4.5
 * hide notes
 [station wide time=night] Kumada, the bear, is busy with the kettle at his drink stand. It whistles louder than the guitar.
@@ -54,7 +54,7 @@ kumada 180 plain wear=apron face=-1 k=1.02
 * hide far
 [station wide time=night] Mimi has finished the song. The old man on the bench is still fast asleep.
 + bench 262 162 120 back
-+ n3mikanbag 312 142 62
++ n3mikanbag 312 162 62
 + n3case 158 184 74
 mimi 78 plain hold=guitar,both
 jii 258 sleepy pose=sit face=-1
@@ -110,7 +110,7 @@ kumada plain
 くまだ> … 一人[ひとり] は 、 いる けど ね 。 | ...{いる There is} {一人 one}, {けど though}.
 [station wide time=night] Mimi looks over at the bench. The old man's head is nodding lower and lower.
 + bench 262 162 120 back
-+ n3mikanbag 312 142 62
++ n3mikanbag 312 162 62
 jii 258 sleepy pose=sit face=-1
 mimi 92 angry down,point
 ミミ> あの 人[ひと] は 、 いつも 寝[ね]て=寝る いる ん です 。 わたし が 歌[うた]い始[はじ]める=歌い始める と 、 すぐ に ！ | {あの That} {人 person} {いる is} {いつも always} {寝て asleep}. {すぐ+に Right away}, {と when} {わたし I} {歌い始める start singing}!
@@ -153,7 +153,7 @@ attendant shock
 [station wide time=night] The bench. Next to the sleeping old man is a red net bag, full of mandarin oranges.
 * clock 23:57
 + bench 210 162 120 back
-+ n3mikanbag 268 142 76
++ n3mikanbag 268 162 76
 jii 196 sleepy pose=sit face=-1
 mimi 64 plain down,hold hold=n3mikan,r,84
 * wait 1
@@ -206,7 +206,7 @@ mimi laugh
 * wait .8
 [station wide time=night] Okada stands up from the bench. He looks a little embarrassed.
 + bench 262 162 120 back
-+ n3mikanbag 312 142 62
++ n3mikanbag 312 162 62
 mimi 92 plain
 jii 212 sweat cheek,down face=-1
 岡田> でも 、 一[ひと]つ だけ … 。 あの 歌[うた] の 終[お]わり を 、 まだ 聞[き]いた=聞く こと が ない ん です 。 | {でも But} {だけ just} {一つ one thing}... (I) {まだ+ない still haven't} {聞いた heard} the {終わり end} of {あの that} {歌 song}.
@@ -269,7 +269,7 @@ jii laugh down,down
 mimi 92 happy hold=guitar,both
 jii 272 shock pose=sit face=-1
 * sound lullaby
-+ n3notes 150 50 80 id=notes
++ n3notes 176 46 80 id=notes
 * wait 4.5
 * hide notes
 [station wide time=night] There's no kettle whistling now, and for the first time Kumada really hears the song. He stops pouring, and the tea runs over the top of the paper cup.
@@ -300,7 +300,7 @@ mimi 70 happy hold=guitar,both
 + lasttrainopen 170 158 100 back
 mimi 120 happy hold=guitar,both
 jii 232 cry face=-1
-+ n3notes 176 46 90 id=notes
++ n3notes 174 38 50 id=notes
 * sound lullaby-new
 * wait 3
 * hide notes

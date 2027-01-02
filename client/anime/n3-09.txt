@@ -119,8 +119,8 @@ attendant sad
 [tabletop close time=night] The station log. Every line says the same thing: 定刻, on time.
 + n3log 170 104 190
 田所> 二日目[ふつかめ] は 、 言[い]い出[だ]せなくて=言い出す 。 三日目[みっかめ] から は … もう 、 待[ま]つ よう に なって=なる いました=いる 。 | The {二日目 second day}, (I) {言い出せなくて couldn't bring} (it) {言い出せなくて up}. {三日目+から From the third day}... {なって+いました had} {もう already} {なって+いました started} {待つ waiting}. | off
-?? 田所[たどころ] は 、 どうして 「 定刻[ていこく] 」 と 書[か]いた=書く の です か 。 | 自分[じぶん] で 決[き]めた=決める から です 。 | くまだ に 頼[たの]まれた=頼む から です 。 | 時計[とけい] が 壊[こわ]れて=壊れる いた=いる から です 。
-= decided | だれにも頼まれていません: nobody asked. Tadokoro decided to write it. | Why did Tadokoro write "on time"?
+?? 「 定刻[ていこく] 」 と 書[か]く こと を 、 だれ が 決[き]めました=決める か 。 | 田所[たどころ] です 。 | くまだ です 。 | 本社[ほんしゃ] です 。
+= decided | だれにも頼まれていません: nobody asked. Tadokoro decided to write it. | Who decided to write "on time"?
 ^ 「 頼[たの]まれて いません 」 は 、 「 だれ も 、 わたし に 頼[たの]んで いない 」 と いう 意味[いみ] です 。 田所[たどころ] は 、 自分[じぶん] で 決[き]めて 、 書[か]きました 。
 % あと 三分[さんぷん] | Three Minutes Left
 [station wide time=night] Hoshino looks at the stopwatch. Kumada and Tadokoro look at each other.
@@ -131,7 +131,7 @@ kumada 284 sad wear=apron face=-1
 attendant 54 sad wear=uniform
 星野> くまだ さん も 、 知[し]って=知る いました=いる か 。 | {くまだ Kumada}, {知って+いました did} (you) {知って+いました know}, {も too}?
 kumada sweat
-くまだ> 熊[くま] は 、 細[こま]かい 時間[じかん] が わからない=わかる ん だ 。 冬[ふゆ] は 、 三[さん]か月[げつ] も 眠[ねむ]い から ね 。 | {熊 Bears} {わからない don't understand} {細かい precise} {時間 times}. In {冬 winter}, (I) am {眠い sleepy} for {三か月+も three whole months}, {から+ね you see}.
+くまだ> 熊[くま] は 、 細[こま]かい 時間[じかん] が わからない=わかる ん だ 。 冬[ふゆ] は 、 三[さん]か月[げつ] も 眠[ねむ]い から ね 。 | {熊 Bears} {わからない don't understand} {細かい precise} {時間 times}. In {冬 winter}, (we) are {眠い sleepy} for {三か月+も three whole months}, {から+ね you see}.
 星野> … 知[し]って=知る いた=いる ん です ね 。 | ...(You) {知って+いた knew}, {ね didn't you}?
 * sound rimshot
 kumada sad
@@ -251,7 +251,7 @@ attendant cry
 kumada happy
 * sound sparkle
 * wait .8
-星野> ただし 、 来月[らいげつ] 、 また 来[き]ます=来る 。 その とき まで に 、 だれ を 待[ま]って=待つ いる の か 、 教[おし]えて=教える ください 。 | {ただし However}, (I) {来ます will come} {また again} {来月 next month}. By {その+とき then}, {教えて+ください please tell} (me) {だれ who} (it) is.
+星野> ただし 、 来月[らいげつ] 、 また 来[き]ます=来る 。 その とき まで に 、 だれ を 待[ま]って=待つ いる の か 、 教[おし]えて=教える ください 。 | {ただし However}, (I) {来ます will come} {また again} {来月 next month}. {教えて+ください Please tell} (me) {その+とき+まで+に by then} {だれ who} is {待って+いる being waited for}.
 星野> … それ と 、 ココア を 、 もう 一杯[いっぱい] 。 | ...And {もう+一杯 one more} {ココア hot chocolate}.
 * sound rimshot
 [station mid time=night] Kumada and Tadokoro stand together on the empty platform.

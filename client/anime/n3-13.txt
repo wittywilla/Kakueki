@@ -35,7 +35,7 @@
 * wait .8
 [station wide time=night] Kumada, the bear, and Tadokoro, the station worker, look down at the counter of the drinks stand.
 + stall 250 194 90
-+ n3redtag 196 128 40
++ n3redtag 188 122 40
 + n3present 222 134 36
 + papercuphot 318 135 60
 kumada 274 plain wear=apron k=.92
@@ -69,10 +69,13 @@ kumada shock
 くまだ> … 「 な 」 。 | ..."{な Na}."
 * mark name
 [tabletop close time=night] The tag on the red umbrella, close up. Only な can still be read.
-+ n3redtag 150 130 260
++ n3handle 176 78 130
 * wait 1.6
 [station wide time=night] Mimi, a rabbit, walks in with a guitar. Kumada is staring into space.
 + stall 250 194 90
++ n3redtag 188 122 40
++ n3present 222 134 36
++ papercuphot 318 135 60
 kumada 274 shock wear=apron k=.92
 attendant 126 puzzled wear=uniform face=-1
 mimi 48 happy hold=guitar,both from=left by=walk in=1.6
@@ -184,7 +187,7 @@ kumada 236 cry cheek,down wear=apron face=-1
 [cab mid time=night] Nagi is crying, and smiling.
 mei 170 cry wear=uniform hat=rail
 + console 170 204 100
-運転士> … はい 。 体[からだ] に 悪[わる]い って 、 何度[なんど] も 言[い]った=言う のに 。 | ...{はい Yes}. Even {のに though} (I) {言った said} {何度+も so many times}, "(It) is {悪い bad} for the {体 body}."
+運転士> … はい 。 体[からだ] に 悪[わる]い って 、 何度[なんど] も 言[い]った=言う のに 。 | ...{はい Yes}. {のに Even though} (I) {言った said} {何度+も so many times}, "(It) is {悪い bad} for the {体 body}."
 * wait 1
 &= oops for=2 | だれ も 待[ま]って=待つ いない=いる | Waiting for Nobody | It's hard to say it out loud after five years. 帰ると言ったのに、帰ってこない would've let Kumada in. He waits, and it comes out anyway.
 ^ なぎ は 、 最初[さいしょ] は 本当[ほんとう] の こと を 言[い]えません でした 。 でも 、 くまだ は 、 急[いそ]がせないで 、 静[しず]か に 待[ま]ちました 。

@@ -96,7 +96,7 @@ yamamoto sweat
 山本> … 散歩[さんぽ] に 行[い]く と 言[い]って=言う 、 出[で]て=出る きました=くる 。 | ...(I) {言って said}, "{行く Going} for a {散歩 walk}," and {出て+きました came out}.
 ?> 田所 | どうして 、 試験[しけん] の こと を 言[い]わない=言う ん です か 。 | {どうして Why} {言わない don't} (you) {言わない tell} (them) about the {試験 exam}? | 山本
 - right | また 落[お]ちたら=落ちる 、 恥[は]ずかしい から です 。 | {から Because} {落ちたら failing} {また again} would be {恥ずかしい embarrassing}.
-- near | また 受[う]かったら=受かる 、 恥[は]ずかしい から です 。 | {から Because} {受かったら passing} {また again} would be {恥ずかしい embarrassing}. | 受[う]かったら=受かる 、 いい じゃ ないですか=です 。 | {受かったら Passing} would be {いい good}, {じゃ+ないですか wouldn't it}?
+- near | また 受[う]かったら=受かる 、 恥[は]ずかしい から です 。 | {から Because} {受かったら passing} {また again} would be {恥ずかしい embarrassing}. | 受[う]かったら=受かる 、 いい じゃ ない です か 。 | {受かったら Passing} would be {いい good}, {じゃ+ない wouldn't it}?
 * mark failed
 * wait .8
 yamamoto sad
@@ -201,7 +201,7 @@ yamamoto puzzled face=-1
 山本> 百二十五[ひゃくにじゅうご] です 。 | {百二十五 One hundred twenty-five}.
 * wait .8
 attendant happy
-田所> … 全部[ぜんぶ] 、 できる じゃ ないですか=です 。 | ...(You) {できる can do} {全部 all of it}, {じゃ+ないですか can't you}?
+田所> … 全部[ぜんぶ] 、 できる じゃ ない です か 。 | ...(You) {できる can do} {全部 all of it}, {じゃ+ない can't you}?
 yamamoto shock
 * wait .6
 山本> … あ 。 | ...{あ Oh}.
@@ -246,7 +246,7 @@ attendant 262 sweat wear=uniform face=-1
 * sound clock-tick
 * wait 1
 attendant shock
-田所> … 定刻[ていこく] です 。 日誌[にっし] に も 、 そう 書[か]いて=書く います=いる 。 | ...{定刻 On time}. The {日誌 log} {書いて+います says} {そう so}, {も too}.
+田所> … 定刻[ていこく] です 。 日誌[にっし] に も 、 そう 書[か]いて=書く います=いる 。 | ...{定刻 On time}. (I) {書いて+います write} {そう that} in the {日誌 log}, {も too}.
 田所> 十秒[じゅうびょう] は 、 遅[おく]れ に 入[はい]りません=入る 。 | {十秒 Ten seconds} {入りません doesn't count} as a {遅れ delay}.
 山本> … どうして 、 十秒[じゅうびょう] だ と 知[し]って=知る いる ん です か 。 | ...{どうして How} {知って+いる do} (you) {知って+いる know} (it) {だ is} {十秒 ten seconds}?
 * sound clock-tick

@@ -89,7 +89,7 @@ attendant 276 plain wear=uniform from=right by=walk in=1 face=-1
 attendant pose=bow
 * wait 1
 attendant pose=none
-?> 田所 | お客様[きゃくさま] 、 どちら まで いらっしゃいますか=いらっしゃる 。 | {お客様 Ma'am}, {どちら where} are (you) {いらっしゃいますか traveling} {まで to}? | 和子
+?> 田所 | お客様[きゃくさま] 、 どちら まで いらっしゃいます=いらっしゃる か 。 | {お客様 Ma'am}, {どちら where} are (you) {いらっしゃいます traveling} {まで to}? | 和子
 - right | 海[うみ] まで 行[い]きます=行く 。 終点[しゅうてん] です 。 | (We) are {行きます going} {まで to} the {海 sea}. (It) {です is} the {終点 last stop}.
 - near | 海[うみ] まで いらっしゃいます=いらっしゃる 。 終点[しゅうてん] です 。 | (We) are {いらっしゃいます graciously going} {まで to} the {海 sea}. (It) {です is} the {終点 last stop}. | … ご自分[じぶん] に 、 敬語[けいご] を … ？ | ...{敬語 Honorifics} for {ご自分 yourself}...?
 * wait .6
@@ -237,7 +237,7 @@ kumada 300 happy wave,down wear=apron face=-1
 [station wide time=night] Kiyoshi and Kazuko stand just inside the open doors, looking down.
 + lasttrainopen 170 158 100 back
 tomoe 190 puzzled face=-1 g=172 k=.8
-isamu 148 sweat feet=socks g=172 k=.8
+isamu 148 sweat hold,down feet=socks hold=n3slipper,l,36 g=172 k=.8
 和子> また ？ 今度[こんど] は 、 ひも も ない のに 。 | {また Again}? {今度 This time}, (you) {ない don't even have} {ひも laces}.
 * sound rimshot
 * wait 1
@@ -269,7 +269,7 @@ isamu 124 happy feet=socks
 kumada 176 happy wear=apron k=1.02
 attendant 288 puzzled hold,down wear=uniform hold=n3slipper,l,46 face=-1
 田所> くまだ さん 。 あの コーヒー の お客[きゃく]さん が 戻[もど]ったら=戻る 、 何[なん] と 言[い]います=言う か 。 | {くまだ Kumada}. {戻ったら When} {あの that} {コーヒー coffee} {お客さん customer} {戻ったら comes back}, {何 what} will (you) {言います say}?
-* camera in to=kumada zoom=2 in=0
+* camera in to=kumada zoom=2.4 in=0
 kumada plain
 * wait 1
 くまだ> 「 冷[さ]めた=冷める よ 」 。 | "(It) has {冷めた gone cold}."
