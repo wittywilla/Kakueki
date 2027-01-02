@@ -17,6 +17,7 @@
 @ word 早見[はやみ] | Hayami (a family name)
 @ word 相談室[そうだんしつ] | a help desk, an advice office
 @ word お客様[きゃくさま] | a customer (polite)
+@ word きまり | a rule
 @ word カナリヤ | Kanariya, the company ("canary")
 @ word 炊飯器[すいはんき] | a rice cooker
 @ word やかん | a kettle
@@ -33,7 +34,6 @@
 @ word ご一緒[いっしょ] | together (polite)
 @ word でしょうか | a politer ですか
 @ word お聞[き]き | hearing (polite, with になる)
-@ word 聞[き]き間違[まちが]えて | mishearing
 @ word お取[と]り替[か]え | an exchange (polite)
 @ word 三台目[さんだいめ] | the third (machine)
 @ word 早見[はやみ]さん | Hayami (with さん)
@@ -54,11 +54,14 @@
 @ word 名探偵[めいたんてい] | a great detective
 @ word 三十年[さんじゅうねん] | thirty years
 @ word 試作品[しさくひん] | a test model, a prototype
+@ word おたく | you, your company (to a business)
+@ word とおり | just as, the way that
+@ word 炊[た]けました | (rice) is ready
 [xn2cellar mid] Arai is on the phone. Her voice is as sweet as honey, and her face is furious.
 * noise office
 botan 170 angry down,ear hold=xn2handset,r
 * wait .6
-新井> はい 。 はい 。 お客様[きゃくさま] の おっしゃる とおり=通る です 。 | Yes. Yes. You're absolutely right, sir.
+新井> はい 。 はい 。 お客様[きゃくさま] の おっしゃる とおり です 。 | Yes. Yes. You're absolutely right, sir.
 [tone close] A yellow rubber duck. Every time she has to be polite, it gets squeezed.
 + xn2duck 170 124 230
 * sound squeak
@@ -104,7 +107,7 @@ nishi 248 puzzled
 botan 150 proud point,down
 nishi 250 plain
 * mark rules
-新井> きまり=決まる は 、 三[みっ]つ だけ 。 一[いち] 、 最後[さいご] まで 聞[き]く 。 二[に] 、 「 でも 」 と 言[い]わない=言う 。 | There are only three rules. One, listen to the end. Two, never say "but".
+新井> きまり は 、 三[みっ]つ だけ 。 一[いち] 、 最後[さいご] まで 聞[き]く 。 二[に] 、 「 でも 」 と 言[い]わない=言う 。 | There are only three rules. One, listen to the end. Two, never say "but".
 西> でも … 。 | But...
 * sound record-scratch
 botan smug
@@ -113,7 +116,7 @@ botan smug
 botan plain
 新井> 三[さん] 、 怒[おこ]って=怒る いる 人[ひと] は 、 困[こま]って=困る いる 人[ひと] 。 | Three. An angry person is a person in trouble.
 * wait .8
-% 話[はな]さない=話す 炊飯器[すいはんき] | The Rice Cooker That Won't Talk
+% しゃべらない=しゃべる 炊飯器[すいはんき] | The Rice Cooker That Won't Talk
 [xn2cellar mid] A gray phone on a desk starts ringing. Nishi jumps.
 * clock 13:30
 + desk 92 198 120
@@ -128,15 +131,15 @@ nishi sweat
 * wait .5
 [xn2cellar mid] Nishi holds the handset with both eyes wide open, as if it might bite.
 nishi 170 shock down,ear hold=xn2handset,r
-西> は 、 はい 。 カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] です 。 | Y-yes. Kanariya, customer help desk.
-客> おたく=おる の 炊飯器[すいはんき] が 、 話[はな]さない=話す ん だ ！ | Your rice cooker won't talk! | phone
+西> は 、 はい 。 カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] で ございます 。 | Y-yes. Kanariya, customer help desk.
+客> おたく の 炊飯器[すいはんき] が 、 しゃべらない=しゃべる ん だ ！ | Your rice cooker won't talk! | phone
 nishi puzzled
 西> … はい ？ | ...Sorry?
 * wait .6
 [kitchen mid] A tidy, empty kitchen. A customer, all alone, glares at a rice cooker that says nothing.
 daichi 92 angry down,ear hold=phone,r
 + xn2cooker 250 190 130
-客> 故障[こしょう] だ ！ いつも は 、 「 ご飯[はん] が 炊[た]けました=炊く よ 」 と 言[い]う ん だ 。 昨日[きのう] から 、 黙[だま]った=黙る まま だ ！ | It's broken! It always says "Your rice is ready". It's been silent since yesterday!
+客> 故障[こしょう] だ ！ いつも は 、 「 ご飯[はん] が 炊[た]けました=炊ける よ 」 と 言[い]う ん だ 。 昨日[きのう] から 、 黙[だま]った=黙る まま だ ！ | It's broken! It always says "Your rice is ready". It's been silent since yesterday!
 客> 音[おと] も しない=する の に 、 炊[た]けて いる 。 気味[きみ] が 悪[わる]い ！ | It cooks without making a sound. It's creepy!
 * wait .6
 [xn2cellar mid] Nishi looks at Arai for help. Arai points at the wall, and then squeezes the duck.
@@ -225,7 +228,7 @@ nishi 92 puzzled
 * wait 1
 [xn2cellar close] Nishi takes a deep breath, and puts the red handset to their ear.
 nishi C sweat down,ear hold=xn2handset4,r
-西> … カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] です 。 | ...Kanariya, customer help desk.
+西> … カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] で ございます 。 | ...Kanariya, customer help desk.
 * wait .6
 早見> あら 、 新[あたら]しい 方[かた] ？ 早見[はやみ] です 。 やかん の 音[おと] が 、 また 違[ちが]う の 。 | Oh, somebody new? It's Hayami. My kettle's playing the wrong tune again. | phone
 * wait .6
@@ -249,10 +252,10 @@ yone 262 plain down,ear hold=phone,r
 * mark tune
 ?> 早見 | うち の やかん だけ 、 変[へん] な の かしら 。 | Is it just my kettle that's strange, I wonder? | 西
 - right | よろしければ 、 その 歌[うた] を 、 どこ で お聞[き]き に なった=なる の か 、 教[おし]えて=教える いただけません=いただく か 。 | If you don't mind, could you tell me where you heard that song?
-- near | その 歌[うた] は 、 お客様[きゃくさま] の 聞[き]き間違[まちが]い で は ない でしょうか 。 | Might you perhaps have misheard the song? | … そう 。 四十年[よんじゅうねん] 、 毎朝[まいあさ] 、 聞[き]き間違[まちが]えて いた=いる の かしら 。 | ...I see. Every morning for forty years, was I?
+- near | よろしければ 、 その 歌[うた] を 、 どこ で 伺[うかが]った=伺う の か 、 教[おし]えて=教える いただけません=いただく か 。 | If you don't mind, could you tell me where you humbly heard that song? | 伺[うかが]った=伺う ？ … 私[わたし] が 、 どなた に ？ | "Humbly"? ...Me? From whom?
 - wrong | 新[あたら]しい やかん と 、 お取[と]り替[か]え します=する 。 | We'll exchange it for a new kettle. | いいえ 、 いい の 。 新[あたら]しい の は … もう 、 ある から 。 | No, that's all right. A new one... is what I've got.
-&= good | 最後[さいご] まで 聞[き]く 人[ひと] | Somebody Who Listens | お聞きになった is how you say 聞いた about a customer. Asking where she heard it is rule one: listen to the end.
-^ 「 お聞[き]き に なった 」 は 、 「 聞[き]いた 」 の 尊敬語[そんけいご] です 。 「 よろしければ 」 を 付[つ]ける と 、 相手[あいて] が 断[ことわ]りやすく なり 、 やさしい 聞[き]き方[かた] に なります 。
+&= good | 最後[さいご] まで 聞[き]く 人[ひと] | Somebody Who Listens | お聞きになった is how you say 聞いた about a customer. 伺った is humble, so it's only for yourself. Asking where she heard it is rule one: listen to the end.
+^ 「 お聞[き]き に なった 」 は 、 「 聞[き]いた 」 の 尊敬語[そんけいご] です 。 「 伺[うかが]った 」 は 謙譲語[けんじょうご] な の で 、 自分[じぶん] の こと に 使[つか]います 。 「 よろしければ 」 を 付[つ]ける と 、 相手[あいて] が 断[ことわ]りやすく なり 、 やさしい 聞[き]き方[かた] に なります 。
 [kitchen mid] Hayami looks at the kettle for a while. Her eyes are wet.
 yone 92 sad down,ear hold=phone,r
 + xn2kettle 250 190 130
@@ -319,7 +322,7 @@ botan 170 angry down,ear hold=xn2handset,r
 ? 西[にし] は 、 なぜ 「 声[こえ] と 顔[かお] が 合[あ]って いない=いる 」 と 思[おも]いました=思う か 。 | 声[こえ] は やさしい の に 、 顔[かお] は 怒[おこ]って=怒る いた=いる から です 。 | 声[こえ] は 大[おお]きい の に 、 顔[かお] が 小[ちい]さい から です 。 | 電話[でんわ] の 声[こえ] が 、 男[おとこ] の 人[ひと] だった から です 。
 = rules | On the phone, only the voice gets through. Her face could do what it liked. | Why did Nishi think that Arai's voice and face didn't match?
 ^ 電話[でんわ] で は 、 声[こえ] しか 伝[つた]わりません 。 新井[あらい]さん は 、 やさしい 声[こえ] で 話[はな]し ながら 、 とても 怒[おこ]った 顔[かお] を して いました 。
-? 相談室[そうだんしつ] の 三[みっ]つ 目[め] の きまり=決まる は 、 どういう 意味[いみ] です か 。 | 怒[おこ]る 人[ひと] に は 、 何[なに] か 困[こま]った=困る こと が ある と いう 意味[いみ] です 。 | 怒[おこ]って=怒る いる 人[ひと] の 電話[でんわ] は 、 切[き]って=切る も いい と いう 意味[いみ] です 。 | 困[こま]った=困る とき は 、 怒[おこ]った=怒る ほう が いい と いう 意味[いみ] です 。
+? 相談室[そうだんしつ] の 三[みっ]つ 目[め] の きまり は 、 どういう 意味[いみ] です か 。 | 怒[おこ]る 人[ひと] に は 、 何[なに] か 困[こま]った=困る こと が ある と いう 意味[いみ] です 。 | 怒[おこ]って=怒る いる 人[ひと] の 電話[でんわ] は 、 切[き]って=切る も いい と いう 意味[いみ] です 。 | 困[こま]った=困る とき は 、 怒[おこ]った=怒る ほう が いい と いう 意味[いみ] です 。
 = rules | 怒っている人は、困っている人. Look for the trouble behind the anger, as with the man and his silent rice cooker. | What does the desk's third rule mean?
 ^ 「 怒[おこ]って いる 人[ひと] は 、 困[こま]って いる 人[ひと] 」 と いう の は 、 怒[おこ]り の 後[うし]ろ に ある 、 本当[ほんとう] の 困[こま]りごと を 見[み]つけよう 、 と いう こと です 。
 ? 早見[はやみ]さん は 、 やかん の 何[なに] が 違[ちが]う と 言[い]って いる の です か 。 | お湯[ゆ] が わいた=沸く とき の 歌[うた] です 。 | お湯[ゆ] が わく 速[はや]さ=速い です 。 | やかん の 色[いろ] と 形[かたち] です 。

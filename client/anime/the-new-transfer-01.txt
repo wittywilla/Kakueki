@@ -23,6 +23,7 @@
 @ word 蹴[け]る | to kick
 @ word ようこそ | welcome
 @ word 支店長[してんちょう] | the manager of a branch
+@ word 責任者[せきにんしゃ] | the person in charge
 @ word 経理[けいり] | accounting
 @ word 部長室[ぶちょうしつ] | the department head's office
 @ word メエ | baa, meh (a goat's voice)
@@ -33,6 +34,7 @@
 @ word おきます | to do something now, so that it's ready later
 @ word ついた | noticed, in 気がついた
 @ word 嫌[きら]って | disliking
+@ word 困[こま]らせたかった | wanted to cause somebody trouble
 [office wide time=evening] An office in Tokyo, at the end of the day. Miura stands very straight in front of Kurokawa, her section chief, who stands behind a desk.
 * clock 18:40
 * noise office
@@ -102,9 +104,9 @@ miura puzzled
 * move van 210 190 in=4 wait=no
 小林> ええ 。 この 間[あいだ] なんて 、 岩田[いわた]さん の シャツ を 食[た]べて=食べる しまって=しまう … | Yep. And the other day, the boss ate Iwata's shirt... | off
 三浦> 食[た]べ=食べる … ？ | Ate...? | off
-[shock close] The boss, as she imagines them: an enormous, furious man in a suit.
+[shock close] The boss, as she imagines them: an enormous dark shape in a suit, with furious eyes.
 * sound thunder
-takumi C angry
++ xn2bossdark 170 124 104
 * wait 2
 三浦> … 帰[かえ]りたい=帰る 。 | ...I want to go home. | think
 % 三[みっ]つ の お願[ねが]い | Three Requests
@@ -117,7 +119,7 @@ miura 40 sweat from=left by=walk hold=xn2bagenv,l
 岩田> ようこそ 、 潮見[しおみ] 支店[してん] へ 。 支店長[してんちょう] の 岩田[いわた] です 。 | Welcome to the Shiomi branch. I'm Iwata, the branch manager.
 戸田> 経理[けいり] の 戸田[とだ] です 。 お昼[ひる] は 食[た]べました=食べる か 。 | I'm Toda. I do the accounts. Have you had lunch?
 miura happy
-三浦> 三浦[みうら] です 。 よろしく お願[ねが]い します=する 。 … あの 、 こちら で 一番[いちばん] 偉[えら]い の は 、 支店長[してんちょう] です よ ね ？ | I'm Miura. Nice to meet you. ...Um, the branch manager's in charge here, right?
+三浦> 三浦[みうら] です 。 よろしく お願[ねが]い します=する 。 … あの 、 こちら の 責任者[せきにんしゃ] は 、 支店長[してんちょう] です よ ね ？ | I'm Miura. Nice to meet you. ...Um, the branch manager's in charge here, right?
 * wait 1
 * react isamu surprised
 * camera in to=isamu zoom=1.9 in=0
@@ -134,7 +136,7 @@ miura 92 sweat hold=xn2bagenv,l
 umeko 236 happy
 * wait .6
 三浦> 仕事[しごと] が 好[す]き すぎて=すぎる 、 体[からだ] を … 。 厳[きび]しい 人[ひと] だ 。 | Loves paperwork so much that it's making them ill... They must be so strict. | think
-戸田> 二[ふた]つ 。 戸[と] は 、 必[かなら]ず 閉[し]める こと 。 すぐ 、 どこか へ 行[い]って しまう=行く ので 。 | Two: always shut the door. The boss wanders off.
+戸田> 二[ふた]つ 。 戸[と] は 、 必[かなら]ず 閉[し]める こと 。 すぐ 、 どこか へ 行[い]って しまう ので 。 | Two: always shut the door. The boss wanders off.
 * wait .5
 戸田> 三[みっ]つ 。 これ が 、 一番[いちばん] 大事[だいじ] です 。 最初[さいしょ] の 挨拶[あいさつ] は 、 きちんと する こと 。 | Three, and this matters most: make your first greeting a proper one.
 miura plain
@@ -148,7 +150,7 @@ miura 48 sweat hold=xn2bagenv,l
 ?> 岩田 | 部長[ぶちょう] に 会[あ]ったら=会う 、 まず 、 何[なん] と 言[い]います=言う か 。 | When you meet the boss, what will you say first? | 三浦
 - right | はじめまして 。 本日[ほんじつ] から お世話[せわ] に なります=なる 、 三浦[みうら] と 申[もう]します=申す 。 | How do you do? My name is Miura, and I'm starting here today.
 - near | はじめまして 。 本日[ほんじつ] から お世話[せわ] に なります=なる 、 三浦[みうら] と おっしゃいます=おっしゃる 。 | How do you do? I am the honorable Miura, and I'm starting here today. | おっしゃる ？ ご自分[じぶん] の こと です よ ね ？ | "The honorable"? You do mean yourself, don't you?
-- wrong | できれば=できる 、 部長[ぶちょう] に は お会[あ]い したく=知る ない の です が 。 | If possible, I'd rather not meet the boss at all. | では 、 部長[ぶちょう] の ほう から 来[き]て=来る もらいましょう=もらう 。 すぐ 来[き]ます=来る よ 。 | Then we'll have the boss come to you. It won't take long.
+- wrong | できれば=できる 、 部長[ぶちょう] に は お会[あ]い したく=する ない の です が 。 | If possible, I'd rather not meet the boss at all. | では 、 部長[ぶちょう] の ほう から 来[き]て=来る もらいましょう=もらう 。 すぐ 来[き]ます=来る よ 。 | Then we'll have the boss come to you. It won't take long.
 * react umeko clap
 % 部長室[ぶちょうしつ] | The Boss's Office
 [xn2hill wide cut=wipe] A green slope behind the office, above the sea. There's a small wooden shed, marked "Department Head's Office". Miura and Iwata walk up.
@@ -200,7 +202,7 @@ miura dizzy
 * react miura surprised
 miura laugh
 三浦> 全部[ぜんぶ] 、 本当[ほんとう] の こと でした=です ね ！ | It was all true!
-?? 小林[こばやし] たち は 、 三浦[みうら] に うそ を ついた=つく の です か 。 | いいえ 。 みんな 、 ヤギ の こと を 話[はな]して=話す いた=いる だけ です 。 | はい 。 三浦[みうら] を 困[こま]らせたかった=困る から です 。 | はい 。 部長[ぶちょう] が 怖[こわ]い 人[ひと] だ から です 。
+?? 小林[こばやし] たち は 、 三浦[みうら] に うそ を ついた=つく の です か 。 | いいえ 。 みんな 、 ヤギ の こと を 話[はな]して=話す いた=いる だけ です 。 | はい 。 三浦[みうら] を 困[こま]らせたかった=困らせる から です 。 | はい 。 部長[ぶちょう] が 怖[こわ]い 人[ひと] だ から です 。
 = goat | Everything they said was true. They just never thought to mention that the boss is a goat. | Did Kobayashi and the others lie to Miura?
 ^ みんな の 話[はなし] は 、 全部[ぜんぶ] 本当[ほんとう] でした 。 ただ 、 部長[ぶちょう] が ヤギ だ と いう こと を 、 言[い]い 忘[わす]れて いた だけ です 。
 [xn2hill wide] Iwata and Miura stand on either side of the goat.
@@ -216,7 +218,7 @@ isamu 284 plain
 isamu plain
 * wait .8
 * mark seven
-岩田> 来[き]た=来る の は 、 草[くさ] を 食[た]べる ため に 頼[たの]んだ=頼む 、 この ヤギ だけ でした=です 。 | The only one who came was this goat, which we'd hired to eat the grass.
+岩田> 来[き]た=来る の は 、 草[くさ] を 食[た]べて=食べる もらおう=もらう と 借[か]りた=借りる 、 この ヤギ だけ でした=です 。 | The only one who came was this goat, which we'd borrowed to eat the grass.
 * wait 1.4
 * camera in to=miura zoom=1.9 in=0
 miura sad
@@ -280,8 +282,8 @@ miura 100 sweat
 * wait 1
 miura sad
 三浦> … ありがとう ございます 。 | ...Thank you.
-&= oops | 冷蔵庫[れいぞうこ] の 封筒[ふうとう] | Keep Refrigerated | 申します is for yourself, and おっしゃいます is for other people. With Toda, a lunch is never "only a lunch".
-^ 「 申[もう]します 」 は 自分[じぶん] の こと に 、 「 おっしゃいます 」 は 相手[あいて] の こと に 使[つか]います 。 戸田[とだ]さん に とって 、 「 ただ の お弁当[べんとう] 」 と いう もの は ありません 。
+&= oops | 冷蔵庫[れいぞうこ] の 封筒[ふうとう] | Keep Refrigerated | 申します is for yourself, and おっしゃいます is for other people. 返していただく asks somebody else to give it back, but with 返してさしあげる, you'd be the one giving. With Toda, a lunch is never "only a lunch".
+^ 「 申[もう]します 」 は 自分[じぶん] の こと に 、 「 おっしゃいます 」 は 相手[あいて] の こと に 使[つか]います 。 「 返[かえ]して いただく 」 は 相手[あいて] が 、 「 返[かえ]して さしあげる 」 は 自分[じぶん] が 返[かえ]します 。 戸田[とだ]さん に とって 、 「 ただ の お弁当[べんとう] 」 と いう もの は ありません 。
 [kitchen mid] The office kitchen. In the open fridge, the brown envelope stands between two lunch boxes. Miura looks at it, horrified.
 * noise office
 + xn2fridge 236 216 118 back
@@ -344,13 +346,13 @@ miura puzzled hold=none
 * wait 1
 三浦> だれ も 、 私[わたし] が 来[く]る こと を 知[し]らなかった=知る はず な のに 。 | But nobody was supposed to know I was coming. | think
 * sound door-slide
-[tabletop close] A letter from the back of the drawer, asking for her by name. It's a year old. Where the signature should be, something has taken a big, round bite.
+[tabletop close] A letter from the back of the drawer, asking for her by name. It's dated April 1 of last year. Where the signature should be, something has taken a big, round bite.
 + xn2request 170 100 180
 * sound paper
 * wait 2
 三浦> 「 三浦[みうら]さん を 希望[きぼう] します=する 。 」 … 一年[いちねん] 前[まえ] ？ | "We would like Miura." ...A year ago? | off
 * mark bite
-三浦> だれ が 書[か]いた=書く の 。 名前[なまえ] が … 食[た]べられて=食べる いる=食べる 。 | Who wrote this? The name's been... eaten. | off
+三浦> だれ が 書[か]いた=書く の 。 名前[なまえ] が … 食[た]べられて=食べる いる 。 | Who wrote this? The name's been... eaten. | off
 * wait 1.2
 [xn2branch mid time=night] Miura turns round slowly. At the window, a goat is looking in at her.
 * sound clack
@@ -371,13 +373,13 @@ isamu 200 plain
 ? 小林[こばやし] の 話[はなし] で は 、 三時[さんじ] を 過[す]ぎる と 、 部長[ぶちょう] は どう なります=なる か 。 | 機嫌[きげん] が 悪[わる]く=悪い なります=なる 。 | 眠[ねむ]く=眠い なります=なる 。 | うち へ 帰[かえ]ります=帰る 。
 = mood | 三時までに着かないと、機嫌が悪くなる: after three, the boss gets in a bad mood, and kicks the desk. | What happens to the boss after three o'clock, according to Kobayashi?
 ^ 「 三時[さんじ] まで に 着[つ]かない と 、 機嫌[きげん] が 悪[わる]く なる 」 と 言[い]って いました 。 怒[おこ]る と 、 机[つくえ] を 蹴[け]ります 。
-? 机[つくえ] に 紙[かみ] を 置[お]いて=置く は いけない の は 、 なぜ です か 。 | 部長[ぶちょう] が 食[た]べて=食べる 、 体[からだ] を 壊[こわ]す かもしれない から です 。 | 風[かぜ] で 、 海[うみ] へ 飛[と]んで=飛ぶ しまう=飛ぶ から です 。 | 部長[ぶちょう] が 、 紙[かみ] の 仕事[しごと] を 嫌[きら]って=嫌う いる=嫌う から です 。
+? 机[つくえ] に 紙[かみ] を 置[お]いて=置く は いけない の は 、 なぜ です か 。 | 部長[ぶちょう] が 食[た]べて=食べる 、 体[からだ] を 壊[こわ]す かもしれない から です 。 | 風[かぜ] で 、 海[うみ] へ 飛[と]んで=飛ぶ しまう から です 。 | 部長[ぶちょう] が 、 紙[かみ] の 仕事[しごと] を 嫌[きら]って=嫌う いる から です 。
 = rules | 体を壊しかねない means "could well end up ill". Printed paper isn't good for a goat. | Why mustn't they leave paper on the desks?
 ^ 「 体[からだ] を 壊[こわ]し かねません 」 は 、 「 体[からだ] を 壊[こわ]す 恐[おそ]れ が ある 」 と いう 意味[いみ] です 。 字[じ] が 印刷[いんさつ] された 紙[かみ] は 、 ヤギ の 体[からだ] に よく ありません 。
-? ヤギ が 「 部長[ぶちょう] 」 と 呼[よ]ばれて=呼ぶ いる=呼ぶ の は 、 なぜ です か 。 | 部長[ぶちょう] が 来[く]る はず の 日[ひ] に 、 ヤギ だけ が 来[き]た=来る から です 。 | 本社[ほんしゃ] の 部長[ぶちょう] が 、 ヤギ を くれた=くれる から です 。 | 支店[してん] で 一番[いちばん] 長[なが]く=長い 働[はたら]いて=働く いる=働く から です 。
+? ヤギ が 「 部長[ぶちょう] 」 と 呼[よ]ばれて=呼ぶ いる の は 、 なぜ です か 。 | 部長[ぶちょう] が 来[く]る はず の 日[ひ] に 、 ヤギ だけ が 来[き]た=来る から です 。 | 本社[ほんしゃ] の 部長[ぶちょう] が 、 ヤギ を くれた=くれる から です 。 | 支店[してん] で 一番[いちばん] 長[なが]く=長い 働[はたら]いて=働く いる から です 。
 = seven | They waited with flowers for a person from head office. Only the goat turned up, so it got the job. | Why is the goat called the boss?
 ^ 本社[ほんしゃ] の 人[ひと] を 、 花[はな] を 持[も]って 待[ま]って いました 。 でも 、 その 日[ひ] に 来[き]た の は 、 ヤギ だけ でした 。
-? 最後[さいご] に 、 三浦[みうら] は 何[なに] に 気[き] が ついた=つく の です か 。 | 一年[いちねん] 前[まえ] から 、 だれ か が 自分[じぶん] を 待[ま]って=待つ いた=いる こと です 。 | 支店[してん] が もう 閉[し]まって=閉まる いる=閉まる こと です 。 | 封筒[ふうとう] の 中身[なかみ] が 、 なく なった=なる こと です 。
+? 最後[さいご] に 、 三浦[みうら] は 何[なに] に 気[き] が ついた=つく の です か 。 | 一年[いちねん] 前[まえ] から 、 だれ か が 自分[じぶん] を 待[ま]って=待つ いた=いる こと です 。 | 支店[してん] が もう 閉[し]まって=閉まる いる こと です 。 | 封筒[ふうとう] の 中身[なかみ] が 、 なく なった=なる こと です 。
 = plate | The name plate has faded, and the letter is a year old. Somebody here asked for her long before Tokyo sent her. | What has Miura noticed by the end?
 ^ 名札[なふだ] の 色[いろ] は 変[か]わって いて 、 手紙[てがみ] も 一年[いちねん] 前[まえ] の もの でした 。 本社[ほんしゃ] が 決[き]める 前[まえ] から 、 だれ か が 三浦[みうら] を 希望[きぼう] して いた の です 。
 ~ 〜次第 after a verb means "as soon as": 着き次第, as soon as you arrive. 〜どころか means "far from it, even more than that". 〜かねない is for something bad that could well happen.

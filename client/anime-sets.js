@@ -1,24 +1,28 @@
 // Props and places made for the anime scenes: each one shows something a story says out loud, such as a stamp book with paw prints or a train with its doors open.
 // Drawn like the rest (manga-props.js), but already in colour. All original.
 import { K, W, G, M, p, o, b } from './manga-props.js';
-import { N2_PROPS, N2_GRIPS, N2_DIMS, N2_PLACES } from './anime-sets-new-n2.js';
+import { bent } from './art.js';
+import { N2_TURNED, N2_PROPS, N2_GRIPS, N2_DIMS, N2_PLACES } from './anime-sets-new-n2.js';
 import { N5C_PROPS, N5C_GRIPS, N5C_DIMS, N5C_PLACES } from './anime-sets-new-n5c.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', BLUE = '#2C4E86', PINK = '#F5A3B8';
-export const SET_PROPS = {}, SET_GRIPS = {}, SET_DIMS = {}, SET_PLACES = {};
+// SET_HOLDS says how a thing is held, when its shape doesn't make that plain: 'level' has to stay upright (food, drinks), 'hang' hangs from a handle, 'flat' is like a book, 'long' is a pole, 'umbrella' is an open umbrella.
+// SET_TURNED is for a flag with writing on it: the same flag flying the other way, since writing can't be mirrored.
+export const SET_PROPS = {}, SET_GRIPS = {}, SET_DIMS = {}, SET_PLACES = {}, SET_HOLDS = {}, SET_TURNED = {};
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
 
 // ---------- Paper things ----------
 const paw = (x, y, k, c, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn}) scale(${k})" fill="${c}"><path d="M0-2q8 0 11 8q2 8-5 8q-3 0-6-2q-3 2-6 2q-7 0-5-8q3-8 11-8z"/><ellipse cx="-12" cy="-5" rx="3.800" ry="5.200" transform="rotate(-28 -12 -5)"/><ellipse cx="-4.800" cy="-11.500" rx="3.900" ry="5.600" transform="rotate(-8 -4.800 -11.500)"/><ellipse cx="4.800" cy="-11.500" rx="3.900" ry="5.600" transform="rotate(8 4.800 -11.500)"/><ellipse cx="12" cy="-5" rx="3.800" ry="5.200" transform="rotate(28 12 -5)"/></g>`;
 const ring = (x, y, r, c, inside) => `<g transform="rotate(-8 ${x} ${y})" stroke="${c}" fill="none"><circle cx="${x}" cy="${y}" r="${r}" stroke-width="2.200"/><circle cx="${x}" cy="${y}" r="${r - 4}" stroke-width="1"/>${inside}</g>`;
-// The old stamp book, open. Each half is 80 across, and the spine is in the middle.
+// The old stamp book, open. Each half is 80 across, and the spine is in the middle. Its pages bow, so what's printed on them bows too.
+export const onPage = (x, y, size, s, fill = K, more = '') => bent(x, y, size, s, { drop: 3.5, half: 38, gap: 1.02, fill, more });
 const spread = (left, right) => p('M0 50q-32-10-88-3v6q56-7 88 4q32-11 88-4v-6q-56-7-88 3z', '#8C4A3A', 2.4) + p('M0-48q-30-11-82-4v98q52-7 82 4q30-11 82-4v-98q-52-7-82 4z', '#F6E7C8', 2.8) + L('M0-48v98', 2) + L('M-5-46v92M5-46v92', .8, '#C9AE82') + L('M-76 41q46-6 70 3M76 41q-46-6-70 3', 1, '#C9AE82') + left + right;
-const sea = ring(-43, -4, 27, '#6D86A8', `<path d="M-60 2q5-5 9 0t9 0t9 0t8 0M-58 9q5-5 9 0t9 0t9 0t6 0M-52-4l4-12h12l4 12z" stroke-width="1.800"/>`), label = (x, s) => say(x, -36, 8.5, s, '#7A5A3C');
-add('pawold', spread(say(-43, -6, 11, 'えきの', '#7A5A3C') + say(-43, 10, 11, 'スタンプ', '#7A5A3C') + L('M-66 18h46', 1.2, '#7A5A3C'), label(42, '公園前') + paw(42, 6, 1.25, '#A58A70')), [90, 60]);
-add('pawpage', spread(say(-43, -6, 11, 'えきの', '#7A5A3C') + say(-43, 10, 11, 'スタンプ', '#7A5A3C') + L('M-66 18h46', 1.2, '#7A5A3C'), label(42, '公園前') + paw(25, 8, 1, '#A58A70', -6) + paw(59, 8, 1, INK, 5)), [90, 60]);
-add('lastpage', spread(label(-43, '港町') + sea, label(42, '終点') + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + say(42, 6, 9.5, '待っています', '#101014')), [90, 60]);
+const label = (x, s) => onPage(x, -37, 8.5, s, '#7A5A3C');
+add('pawold', spread(onPage(-43, -6, 11, 'えきの', '#7A5A3C') + onPage(-43, 10, 11, 'スタンプ', '#7A5A3C') + L('M-66 18.500q23-5 46 0', 1.2, '#7A5A3C'), label(42, '公園前') + paw(42, 6, 1.25, '#A58A70')), [90, 60]);
+add('pawpage', spread(onPage(-43, -6, 11, 'えきの', '#7A5A3C') + onPage(-43, 10, 11, 'スタンプ', '#7A5A3C') + L('M-66 18.500q23-5 46 0', 1.2, '#7A5A3C'), label(42, '公園前') + paw(25, 8, 1, '#A58A70', -6) + paw(59, 8, 1, INK, 5)), [90, 60]);
+add('lastpage', spread('', label(42, '終点') + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + onPage(42, -5, 7.6, '待っています', '#101014')), [90, 60]);
 // Open, in both hands: we see the covers, and the tops of the pages.
 add('openbook', p('M-34-24q18-5 34 1q16-6 34-1l-2 8h-64z', '#F6E7C8', 1.8) + p('M0-18q-18-6-37-2v40q19-4 37 2q18-6 37-2v-40q-19-4-37 2z', '#A4473F', 2.6) + L('M0-18v40', 2, '#7E332F') + o(18, 1, 9, 9, '#F6E7C8', 1.4) + paw(18, 1, .48, '#A4473F') + b(-28, -9, 18, 9, '#F6E7C8', 1, 1), [38, 27], [0, 20, 78, 0]);
 // Closed, in the hand: a worn red cover with a stamp on it.
@@ -45,12 +49,12 @@ add('resignback', b(-26, -46, 52, 92, W, 2, 2.4) + L('M-26-36L0-20L26-36', 1.6, 
 // ---------- Small things ----------
 add('papercup', p('M-11-15h22l-3.500 31h-15z', W, 2.4) + p('M-9.800-5h19.600l-1.600 13h-16.400z', '#D9A06B', 1.4) + o(0, -15, 11, 3.4, '#6B4028', 2), [13, 18], [0, 4, 74, 0]);
 add('papercuphot', SET_PROPS.papercup + `<g class="f-steam">${L('M-5-24q-4-5 0-9t0-9M4-24q4-5 0-9t0-9', 1.8, '#FFFFFF')}</g>`, [13, 44], [0, 4, 74, 0]);
-add('inkpad', p('M-21-9l-5-19h42l5 19z', '#3F8FC4', 2.2) + L('M-20-24h30', 1.2, W) + b(-22, -9, 44, 9, '#3F8FC4', 2, 2.2) + b(-18, -12, 36, 6, RED, 2, 1.6), [26, 28]);
+add('inkpad', p('M-31-3l6-9h28l5 9z', '#3F8FC4', 2.2) + p('M-25-5l4-5h21l3 5z', INK, 1.2) + b(-31, -3, 39, 4, '#3F8FC4', 1, 2.2) + p('M11 1l5-8h17l4 8z', '#6FB2DC', 2.2) + L('M18-4h13', 1.2, W), [38, 13]);
 add('hanko', b(-5, -17, 10, 28, '#8C5C3A', 4, 2) + b(-5, 8, 10, 5, RED, 1, 1.6), [6, 16], [0, -6, 90, 0]);
 add('taiyaki', p('M-22 1q3-13 20-14q12 0 20 8l13-9q-4 11 0 23l-13-8q-8 9-20 9q-17-1-20-9z', '#DD9A4E', 2.4) + o(-13, -3, 2, 2, INK, 0) + L('M-5-10q6 8 0 18M3-6q4 2 0 5M9-5q4 2 0 5M4 2q4 2 0 5M-20 4q3 2 6 0M20-6l8-4M20 5l8 4', 1.5, '#8A5426'), [33, 15], [8, 2, 78, 0]);
 add('taiyakibag', many(3, i => `<g transform="translate(${-13 + i * 13} -24) rotate(${-84 + i * 8}) scale(.8)">${SET_PROPS.taiyaki}</g>`) + p('M-25-18l5-4l5 4l5-4l5 4l5-4l5 4l5-4l5 4l5-4l5 4v44h-50z', '#E9CFA4', 2.4) + L('M-25 6h50', 1, '#B99A6A') + say(0, 20, 9, 'たい焼き', '#A4473F'), [27, 46]);
-add('mailbag', L('M-20-16Q0-38 20-16', 4, '#7A4A2C') + p('M-24-16h48l3 32q-27 8-54 0z', '#B98050', 2.4) + p('M-24-16h48l-4 14q-20 7-40 0z', '#CF9A66', 2) + b(-5, -6, 10, 8, '#F4C24D', 1, 1.6) + say(0, 15, 9, '社内便', CREAM), [28, 30]);
-add('envelopebag', p('M-10-40h22v30h-22z', W, 2, K) + say(1, -23, 7, '退', INK) + SET_PROPS.mailbag, [28, 40]);
+add('mailbag', L('M-20-16Q0-38 20-16', 4, '#7A4A2C') + p('M-24-16h48l3 32q-27 8-54 0z', '#B98050', 2.4) + p('M-24-16h48l-4 14q-20 7-40 0z', '#CF9A66', 2) + b(-5, -6, 10, 8, '#F4C24D', 1, 1.6) + bent(0, 15.500, 9, '社内便', { drop: -3, half: 24, fill: CREAM }), [28, 30]);
+add('envelopebag', p('M-10-40h22v30h-22z', W, 2, K) + say(0, -30.500, 7, '退', INK) + SET_PROPS.mailbag, [28, 40]);
 add('tray', b(-40, -4, 80, 16, '#8FA7B5', 2, 2.4) + b(-44, -8, 88, 6, '#A9BFCC', 2, 2) + b(-20, 0, 40, 10, W, 1, 1.4) + say(0, 8, 7.5, '発送'), [46, 12]);
 add('ruler', b(-44, -5, 88, 10, '#F2D27A', 1, 1.8) + many(11, i => L(`M${-40 + i * 8}-5v${i % 5 ? 3.5 : 6}`, 1.1)), [46, 7], [-36, 0, 90, 0]);
 add('redpencil', `<g transform="rotate(-18)">${p('M-26-4h40l11 4l-11 4h-40z', '#D8323C', 2) + p('M14-4l11 4l-11 4z', '#F3D9B0', 1.6) + p('M21-1.500l4 1.500l-4 1.500z', '#D8323C', 1) + b(-30, -4, 5, 8, '#F3D9B0', 0, 1.6)}</g>`, [30, 13], [-10, 0, 64, 0]);
@@ -123,3 +127,7 @@ SET_PLACES.cab = () => all('#AEB9C4') + b(46, -20, 248, 124, '#1B2547', 8, 3.4) 
 SET_PLACES.lake = wide => all('#F9D5B4') + o(250, 52, 15, 15, '#FFF3C4', 0) + p('M-60 96q50-60 100-26t84-34t90 30t86-20t100 34v60H-60z', '#8A94B8', 2) + p('M-60 110q70-34 130-14t120-10t210 10v40H-60z', '#6E8A86', 2) + flat(-60, 116, 460, 150, '#7FA9C4') + L('M-60 116H400', 2.2) + many(16, i => L(`M${(i * 83) % 340} ${124 + (i * 17) % (wide ? 32 : 70)}h${14 + i % 3 * 8}`, 1.600, '#CDE3EA')) + (wide ? p('M-60 168q60-10 120-4t130-3t210 6v100H-60z', '#C9B48E', 2.4) : '');
 Object.assign(SET_PROPS, N2_PROPS); Object.assign(SET_GRIPS, N2_GRIPS); Object.assign(SET_DIMS, N2_DIMS); Object.assign(SET_PLACES, N2_PLACES);
 Object.assign(SET_PROPS, N5C_PROPS); Object.assign(SET_GRIPS, N5C_GRIPS); Object.assign(SET_DIMS, N5C_DIMS); Object.assign(SET_PLACES, N5C_PLACES);
+// How the new N2 things are held: the flag and the broom like a pole, and the bag by its handle.
+Object.assign(SET_HOLDS, { xn2flag: 'long', xn2broom: 'long', xn2bagenv: 'hang' });
+Object.assign(SET_TURNED, N2_TURNED);
+Object.assign(SET_HOLDS, { n2newopen: 'umbrella', n2oldopen: 'umbrella', xn5cyellowup: 'umbrella', xn5cnavyup: 'umbrella', xn5cblackup: 'umbrella', xn5cfishbox: 'level', xn5cfishboxshut: 'level', xn5ctin: 'level', xn5ctinopen: 'level', xn5ctinempty: 'level', xn5cteacup: 'level' });

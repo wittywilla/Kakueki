@@ -78,6 +78,10 @@
 @ word 残[のこ]したい | want to leave, want to keep
 @ word 帰[かえ]りたい | want to go home
 @ word 忘[わす]れられた | forgotten
+@ word しかねます | am not in a position to (polite)
+@ word しかねません | might well do (something bad)
+@ word 今年度[こんねんど] | this business year, April to March
+@ word お見[み]せ | showing (polite)
 [lostoffice wide time=evening] A small office full of shelves and lost umbrellas. Penda, a penguin in a tie, stands dead still in front of the wall clock, with a briefcase in one flipper.
 * clock 17:28
 * noise office
@@ -154,7 +158,7 @@ ponkotsu 50 happy from=left by=slide
 ポンコツ3号> ピッ 。 本日[ほんじつ] の 予測[よそく] 。 係長[かかりちょう] が 定時[ていじ] で 帰[かえ]る 確率[かくりつ] 、 零[れい] パーセント 。 | Beep. Today's forecast. Chance of the Chief leaving on time: zero percent.
 penda angry
 ペン田> 今日[きょう] こそ 、 だ 。 | Today's the day.
-ポンコツ3号> ピッ 。 その 発言[はつげん] 、 今年[ことし] 、 百八十七回目[ひゃくはちじゅうななかいめ] です 。 | Beep. You have said that 187 times this year.
+ポンコツ3号> ピッ 。 その 発言[はつげん] 、 今年度[こんねんど] 、 百八十七回目[ひゃくはちじゅうななかいめ] です 。 | Beep. You have said that 187 times this business year.
 * react ken laugh
 % 十七時[じゅうしちじ] 二十九分[にじゅうきゅうふん] の 落[お]とし物[もの] | Handed In at 17:29
 [lostoffice mid time=evening] Aoki picks up a plain white envelope, reads the three characters on the front, and goes pale.
@@ -227,9 +231,9 @@ maimai proud
 * camera home in=0
 ken plain
 青木> … どの くらい 進[すす]んだ=進む ん です か 。 | ...How far has it got?
-ペン田> 十分[じゅっぷん] で 、 三十[さんじゅっ] センチ だ 。 | Thirty centimetres in ten minutes.
+ペン田> 十分[じゅっぷん] で 、 三十[さんじゅっ] センチ だ 。 | Thirty centimeters in ten minutes.
 青木> 人事部[じんじぶ] まで は ？ | And Personnel is?
-ペン田> あと 十[じゅう] メートル 。 | Another ten metres.
+ペン田> あと 十[じゅう] メートル 。 | Another ten meters.
 * wait 1.4
 青木> では 、 急[いそ]がなくて も … | Then there's no need to hurr...
 * camera in to=maimai zoom=1.7 in=0
@@ -240,7 +244,7 @@ maimai 236 smug
 + envelopebag 296 150 92 id=mail
 * sound cloth
 penda 92 sweat
-ペン田> 一度[いちど] 預[あず]けた=預ける 便[びん] は 、 理由[りゆう] が ない と 返[かえ]して=返す もらえない=もらう 。 青木[あおき] くん 、 頼[たの]む 。 丁寧[ていねい] に な 。 | They won't return anything without a reason. Aoki, it's up to you. Be polite.
+ペン田> 一度[いちど] 預[あず]けた=預ける 物[もの] は 、 理由[りゆう] が ない と 返[かえ]して=返す もらえない=もらう 。 青木[あおき] くん 、 頼[たの]む 。 丁寧[ていねい] に な 。 | They won't return anything without a reason. Aoki, it's up to you. Be polite.
 ken 92 sweat from=left by=walk
 penda offL
 * mark mail
@@ -271,9 +275,9 @@ penda 262 tired
 ken hold=resignation,r
 * sound char-aww
 * wait .6
-[tabletop close time=evening] The front of the envelope, close up: "Letter of resignation". In one corner, very small, there's a date.
+[tabletop close time=evening] The front of the envelope, close up: "Letter of resignation". Down the side, very small, there's a date: February 9, Heisei 28, which is 2016.
 * sound paper
-+ resignation 170 100 200
++ n2letterfront 170 100 200
 * mark date
 * wait 1.6
 [lostoffice wide time=evening] Penda has taken the envelope back and turned it over.
@@ -306,11 +310,11 @@ penda 92 sweat back,down
 boss puzzled
 * wait .8
 ?> 大神 | 今[いま] 、 後[うし]ろ に 何[なに] を 隠[かく]した=隠す 。 | What did you just hide behind your back? | ペン田
-- right | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認[かくにん] して=する いる ところ です 。 | Lost property, sir. We're in the middle of finding out whose it is.
-- near | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認[かくにん] した=する ところ です 。 | Lost property, sir. We've just found out whose it is. | ほう 。 では 、 なぜ まだ ここ に ある 。 | Oh? Then why is it still here?
+- right | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認中[かくにんちゅう] です ので 、 お見[み]せ しかねます 。 | Lost property, sir. We're still finding out whose it is, so I'm afraid I can't show you.
+- near | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認中[かくにんちゅう] です ので 、 お見[み]せ しかねません 。 | Lost property, sir. We're still finding out whose it is, so I might just end up showing you. | ほう 。 では 、 見[み]せて=見せる もらおう=もらう か 。 | Oh? Then let's see it.
 - wrong | 部長[ぶちょう] 宛[あ]て の 書類[しょるい] です 。 | It's a document for you, sir. | では 、 もらおう=もらう か 。 | I'll take it, then.
-&= good | 確認中[かくにんちゅう] | Under Investigation | 〜ているところ is "in the middle of doing", and 〜たところ is "only just done". You were still looking, so Ōgami left it alone.
-^ 「 〜て いる ところ 」 は 何[なに] か を して いる 最中[さいちゅう] 、 「 〜た ところ 」 は 終[お]わった 直後[ちょくご] を 表[あらわ]します 。 まだ 調[しら]べて いる 最中[さいちゅう] だった の で 、 大神[おおがみ] 部長[ぶちょう] は それ 以上[いじょう] 追及[ついきゅう] しません でした 。
+&= good | 確認中[かくにんちゅう] | Under Investigation | 〜かねます is a polite "I'm afraid I can't". 〜かねません looks like its opposite, but means "might well do something bad". You turned him down politely, so Ōgami left it alone.
+^ 「 〜 かねます 」 は 「 できません 」 の 丁寧[ていねい] な 言[い]い方[かた] です 。 「 〜 かねません 」 は 「 〜 する かもしれない 」 と いう 意味[いみ] で 、 悪[わる]い こと に 使[つか]います 。 丁寧[ていねい] に 断[ことわ]った の で 、 大神[おおがみ] 部長[ぶちょう] は それ 以上[いじょう] 追及[ついきゅう] しません でした 。
 [lostoffice mid time=evening] Ōgami looks at Penda for a long moment.
 + doorway 244 250 150 back
 boss 240 plain specs=up
@@ -318,8 +322,8 @@ penda 92 plain
 * wait 2
 大神> … そう か 。 見[み]つかる と いい な 。 | ...I see. I hope you find them.
 * react penda relieved
-&= oops | 老眼鏡[ろうがんきょう] | Reading Glasses | 〜ているところ is "in the middle of doing", and 〜たところ is "only just done". Luckily for everyone, Ōgami never knows where his glasses are.
-^ 「 〜て いる ところ 」 は 何[なに] か を して いる 最中[さいちゅう] 、 「 〜た ところ 」 は 終[お]わった 直後[ちょくご] を 表[あらわ]します 。 幸[さいわ]い 、 大神[おおがみ] 部長[ぶちょう] は いつも 老眼鏡[ろうがんきょう] を 探[さが]して います 。
+&= oops | 老眼鏡[ろうがんきょう] | Reading Glasses | お見せしかねます would have been a polite "I'm afraid I can't show you". 〜かねません means "might well". Luckily for everyone, Ōgami never knows where his glasses are.
+^ 「 お見[み]せ しかねます 」 と 言[い]えば 、 丁寧[ていねい] に 断[ことわ]る こと が できました 。 「 〜 かねません 」 は 「 〜 する かもしれない 」 と いう 意味[いみ] です 。 幸[さいわ]い 、 大神[おおがみ] 部長[ぶちょう] は いつも 老眼鏡[ろうがんきょう] を 探[さが]して います 。
 [lostoffice mid time=evening] Ōgami holds the envelope up to the light, at arm's length. Penda has stopped breathing.
 + doorway 244 250 150 back
 boss 240 puzzled hold,down hold=resignation,l specs=up
@@ -459,5 +463,5 @@ penda 190 tired
 ? 最後[さいご] に 、 青木[あおき] が 気[き]づいて=気づく いる こと は 何[なん] です か 。 | 係長[かかりちょう] が 何[なに] か を 隠[かく]して=隠す いる こと です 。 | 手紙[てがみ] を 書[か]いた=書く の が 部長[ぶちょう] だ と いう こと です 。 | 手紙[てがみ] が 偽物[にせもの] だ と いう こと です 。
 = owner | Aoki saw the date, eleven years ago to the day, and noticed that Penda could read the envelope after all. | What has Aoki noticed by the end?
 ^ 日付[ひづけ] は 、 ちょうど 十一年前[じゅういちねんまえ] の 同[おな]じ 日[ひ] でした 。 そして 、 ペン田[だ] が 本当[ほんとう] は 名前[なまえ] を 読[よ]めて いた こと に も 気[き]づいて います 。
-~ 〜ているところ is in the middle of something, and 〜たところ has only just finished it. 差し上げる is a polite way to give, so never use it for something you want back.
-^ 「 〜て いる ところ 」 は 動作[どうさ] の 最中[さいちゅう] 、 「 〜た ところ 」 は 終[お]わった 直後[ちょくご] です 。 「 差[さ]し上[あ]げる 」 は 「 あげる 」 の 謙譲語[けんじょうご] な の で 、 返[かえ]して ほしい 物[もの] に は 使[つか]えません 。
+~ 〜かねます is a polite "I can't", and 〜かねません is "might well", said of something bad. One small ん turns it around. 差し上げる is a polite way to give, so never use it for something you want back.
+^ 「 〜 かねます 」 は 「 できません 」 の 丁寧[ていねい] な 言[い]い方[かた] 、 「 〜 かねません 」 は 「 悪[わる]い こと を する かもしれない 」 と いう 意味[いみ] です 。 「 差[さ]し上[あ]げる 」 は 「 あげる 」 の 謙譲語[けんじょうご] な の で 、 返[かえ]して ほしい 物[もの] に は 使[つか]えません 。

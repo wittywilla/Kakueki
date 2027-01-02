@@ -27,7 +27,7 @@ export const DRINKS = {
   lemon: D('はちみつ レモン', 'Honey lemon', 140, 'small', ['#FFD84D', '#FFFBE6', '#8A6200'], ['はちみつ', 'lemon'], 'sweet nocaf fruit'),
   sports: D('スポーツ ドリンク', 'Sports drink', 150, 'pet', ['#DCE9F2', '#2F62AE', '#fff'], ['スポーツ', 'wave'], 'sweet nocaf salt'),
   berrymilk: D('いちご ミルク', 'Strawberry milk', 140, 'can', ['#F3A4B5', '#FFF4F5', '#A33B53'], ['いちご', 'berry'], 'sweet milk nocaf'),
-  jelly: D('ゼリー ソーダ', 'Shakeable jelly soda', 140, 'can', ['#7CCBB2', '#F2FFF9', '#1E6650'], ['ゼリー', 'wobble'], 'sweet shake nocaf'),
+  jelly: D('ゼリー ソーダ', 'Shakeable gelatin soda', 140, 'can', ['#7CCBB2', '#F2FFF9', '#1E6650'], ['ゼリー', 'wobble'], 'sweet shake nocaf'),
   yasai: D('野菜[やさい] ジュース', 'Vegetable juice', 130, 'small', ['#D5643A', '#E5F0CF', '#3D6B2A'], ['野菜', 'carrot'], 'juice nocaf'),
 };
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`, c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`, e = (x, y, a, b, f, more = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${more}/>`, p = (d, f, more = '') => `<path d="${d}" fill="${f}" ${more}/>`, ln = (d, s, w = 1.4) => `<path d="${d}" fill="none" stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -42,9 +42,11 @@ const MARK = {
 };
 const SIZE = { can: [27, 46], slim: [25, 54], small: [27, 50], pet: [27, 61] };
 const words = (s, x, top, room, f) => { const a = [...s], z = Math.min(10.5, room / a.length); return a.map((k, i) => { const y = top + z * (i + .86); return k === 'ー' ? `<text x="${x}" y="${y}" font-size="${z}" font-weight="800" text-anchor="middle" fill="${f}" transform="rotate(90 ${x} ${y - z * .36})" font-family="Hiragino Sans,Noto Sans JP,Noto Sans CJK JP,Yu Gothic UI,Meiryo,sans-serif">ー</text>` : `<text x="${x + (/[ァィゥェォッャュョ]/.test(k) ? z * .12 : 0)}" y="${y - (/[ァィゥェォッャュョ]/.test(k) ? z * .1 : 0)}" font-size="${z}" font-weight="800" text-anchor="middle" fill="${f}" font-family="Hiragino Sans,Noto Sans JP,Noto Sans CJK JP,Yu Gothic UI,Meiryo,sans-serif">${k}</text>`; }).join(''); };
-// Stands on 0, 0. o: blank hides the name (for the mystery can), hot gives a bottle its orange cap.
+// The mystery can. Every one is the same plain silver can, so neither its color nor its shape gives the drink away.
+const SILVER = { kind: 'can', look: ['#C3CCD1', '#E6EBED', '#26343B'], mark: ['？', 'drop'], is: [] };
+// Stands on 0, 0. o: blank draws the mystery can instead, hot gives a bottle its orange cap.
 export function drinkArt(id, k = 1, o = {}) {
-  const { kind, look: [body, band, ink], mark: [name, pic], is } = DRINKS[id], [w, hh] = SIZE[kind], a = w / 2, line = 'stroke="#26343B" stroke-width="1.1" stroke-linejoin="round"', label = o.blank ? '？' : name;
+  const { kind, look: [body, band, ink], mark: [name, pic], is } = o.blank ? SILVER : DRINKS[id], [w, hh] = SIZE[kind], a = w / 2, line = 'stroke="#26343B" stroke-width="1.1" stroke-linejoin="round"', label = name;
   const shape = kind === 'can' || kind === 'slim'
     ? p(`M${-a} ${-hh + 6}l3-4h${w - 6}l3 4v${hh - 10}l-3 4h${6 - w}l-3-4z`, body, line) + e(0, -hh + 2.2, a - 3, 1.9, '#D5DCDF', line) + r(-a + .6, -hh + 11, w - 1.2, hh - 18, band) + r(-a + 2.4, -hh + 7, 2.6, hh - 12, '#fff', 1.3, 'opacity=".4"')
     : p(`M-5 ${-hh + 6}h10v4q0 3 ${a - 7} 7q2 2 2 5v${hh - 26}q0 4-4 4h${8 - w}q-4 0-4-4v${26 - hh}q0-3 2-5q${a - 7}-4 ${a - 7}-7z`, body, line) + r(-5.5, -hh, 11, 6.5, o.hot || is.includes('hotcap') ? '#F08A24' : '#F4F7F8', 1.5, line) + r(-a + .6, -hh + 20, w - 1.2, hh - 29, band) + r(-a + 2.4, -hh + 20, 2.4, hh - 26, '#fff', 1.2, 'opacity=".4"');

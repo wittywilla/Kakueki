@@ -131,15 +131,15 @@
       "id": "n2c-l-10",
       "section": "language",
       "type": "orthography",
-      "stem": "年に一度、病院で目の<u>けんさ</u>を受けている。",
+      "stem": "この工場では、時計などの<u>せいみつ</u>な機械を作っている。",
       "options": [
-        "険査",
-        "剣査",
-        "験査",
-        "検査"
+        "清密",
+        "精蜜",
+        "清蜜",
+        "精密"
       ],
       "answer": 3,
-      "explain": "けんさ, a check or a test, is 検査, with the tree radical. 険 is in 危険, 験 is in 試験 and 経験, and all of them are read けん."
+      "explain": "せいみつ, precise and finely made, is 精密. 精 has the rice radical, and 清 has the water radical and means clean. 蜜 looks a lot like 密, but it has an insect at the bottom: it's honey."
     },
     {
       "id": "n2c-l-11",
@@ -349,7 +349,7 @@
         "走ったら、あいにく電車に間に合って、ほっとした。"
       ],
       "answer": 1,
-      "explain": "あいにく means \"unfortunately\", and it's for when things don't fit what someone was hoping for. A good seat is 運よく, just catching a train is なんとか, and starting to clean straight away is さっそく."
+      "explain": "あいにく means \"unfortunately\", and it's for when things don't fit what someone was hoping for. A good seat is 運よく, just catching a train is なんとか, and starting to clean right away is さっそく."
     },
     {
       "id": "n2c-l-26",
@@ -391,7 +391,7 @@
         "をもとに"
       ],
       "answer": 2,
-      "explain": "〜をきっかけに tells you what made someone start or change something. をもとに means you use something as material, like a film made from a true story."
+      "explain": "〜をきっかけに tells you what made someone start or change something. をもとに means you use something as material, like a movie made from a true story."
     },
     {
       "id": "n2c-l-29",
@@ -617,7 +617,7 @@
         "気が済んで"
       ],
       "answer": 2,
-      "explain": "The writer wonders why this sentence was underlined, so they read round it again and again: 気になって. 気が済む means you've done enough and feel satisfied, so you'd stop reading."
+      "explain": "The writer wonders why this sentence was underlined, so they read around it again and again: 気になって. 気が済む means you've done enough and feel satisfied, so you'd stop reading."
     },
     {
       "id": "n2c-l-45",
@@ -662,7 +662,7 @@
         "三月二十日までに、登録証と料金を持って管理室へ行く。"
       ],
       "answer": 3,
-      "explain": "To carry on, you go to the office between 1 and 20 March with your card and a year's fee. Putting the card in the box by the end of the month is for people who are giving up their space."
+      "explain": "To carry on, you go to the office between March 1 and 20 with your card and a year's fee. Putting the card in the box by the end of the month is for people who are giving up their space."
     },
     {
       "id": "n2c-r-02",
@@ -707,7 +707,7 @@
         "どんな質問にも、迷わずに答えを出しているから"
       ],
       "answer": 2,
-      "explain": "You can only say \"we don't know yet\" if you know where the facts stop and the guesses start. People who answer everything straight away are the ones the writer's wary of."
+      "explain": "You can only say \"we don't know yet\" if you know where the facts stop and the guesses start. People who answer everything right away are the ones the writer doesn't quite trust."
     },
     {
       "id": "n2c-r-05",
@@ -758,46 +758,46 @@
       "id": "n2c-r-08",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「恥ずかしかった」とあるが、それはなぜか。",
-      "passage": "四十歳を過ぎて、水泳教室に通い始めた。子どものころから水が怖く、顔をつけることさえできなかった私にとっては、大きな決心だった。\n\n最初の一か月、私は少しも上達しなかった。沈むまいと思えば思うほど、体に力が入り、かえって沈んでしまう。隣のコースでは、小学生たちが楽しそうに泳いでいる。正直に言って、恥ずかしかった。\n\nある日、先生が「今日は泳がなくていいですから、沈んでみましょう」と言った。息を大きく吸って、プールの底に座るのだという。耳を疑ったが、やってみて驚いた。座れないのである。力を抜いて沈もうとすると、体は勝手に浮いてくる。「ほら、水は、あなたを持ち上げようとしているんですよ」と先生は笑った。\n\nその日から、私は水を敵だと思わなくなった。今でも速くは泳げない。それでも、あおむけになって天井を眺めながら浮いていると、仕事で肩に力が入りすぎている自分に気づくことがある。力を入れることだけが努力ではないと、水が教えてくれた。",
+      "stem": "羽ばたいて飛ぶ乗り物が、なかなかうまくいかなかったのはなぜか。",
+      "passage": "押さえるだけで留まり、引けば外れるテープがある。服や靴によく使われているものだ。その仕組みは、植物の実から生まれた。野山を歩いたあと、服についてなかなか取れない実を、ある技術者が顕微鏡で調べてみた。すると、表面のとげの先が小さく曲がっていて、布の糸に引っかかっていたのである。\n\nこのように、生き物の仕組みを技術に生かそうとする研究は、さまざまな分野で進められている。生き物は、長い時間をかけて、環境に合った体を作り上げてきた。そこに学ぼうというわけだ。\n\nただし、形を写しさえすればうまくいくというものではない。昔から、鳥の翼をまねて、羽ばたいて飛ぶ乗り物を作ろうとした人は大勢いた。だが、人を乗せて飛ぶことは、なかなかできなかった。鳥は体が軽く、そのわりに翼を動かす筋肉が強い。人間の体の重さでは、その条件が成り立たないのだ。飛行機が実現したのは、羽ばたくことをまねるのをやめ、翼が空気から受ける力のほうに注目してからのことである。\n\nつまり、生き物に学ぶとは、見た目をそのまま写すことではない。なぜその形で役目を果たせるのか、どのような条件のもとで働いているのか。それを明らかにして、人間の条件に合わせて組み立て直すことなのである。生き物は手本ではあるが、完成した設計図ではない。",
       "options": [
-        "顔を水につけられないことを、子どもに知られたから",
-        "水を怖がっていることを、先生に笑われたから",
-        "子どもたちは泳げるのに、自分は上達しなかったから",
-        "教室に通う大人が、自分一人しかいなかったから"
+        "翼が空気から受ける力が、強すぎたから",
+        "鳥の翼の形を、正確に写せなかったから",
+        "鳥と人間では、体の重さなどの条件が違うから",
+        "鳥を詳しく調べようとする人が、いなかったから"
       ],
       "answer": 2,
-      "explain": "The children in the next lane were swimming happily while the writer still couldn't get anywhere. The teacher laughs later on, but it's a friendly laugh, and it has nothing to do with this."
+      "explain": "Birds are light and have strong flight muscles for their size. People are too heavy for that to work (その条件が成り立たない). So the trouble wasn't a poor copy of the wing. The force of the air on the wings is what made airplanes possible in the end."
     },
     {
       "id": "n2c-r-09",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "先生は、「私」に何をわからせるために「沈んでみましょう」と言ったのか。",
-      "passage": "四十歳を過ぎて、水泳教室に通い始めた。子どものころから水が怖く、顔をつけることさえできなかった私にとっては、大きな決心だった。\n\n最初の一か月、私は少しも上達しなかった。沈むまいと思えば思うほど、体に力が入り、かえって沈んでしまう。隣のコースでは、小学生たちが楽しそうに泳いでいる。正直に言って、恥ずかしかった。\n\nある日、先生が「今日は泳がなくていいですから、沈んでみましょう」と言った。息を大きく吸って、プールの底に座るのだという。耳を疑ったが、やってみて驚いた。座れないのである。力を抜いて沈もうとすると、体は勝手に浮いてくる。「ほら、水は、あなたを持ち上げようとしているんですよ」と先生は笑った。\n\nその日から、私は水を敵だと思わなくなった。今でも速くは泳げない。それでも、あおむけになって天井を眺めながら浮いていると、仕事で肩に力が入りすぎている自分に気づくことがある。力を入れることだけが努力ではないと、水が教えてくれた。",
+      "stem": "「それを明らかにして」とあるが、「それ」は何を指しているか。",
+      "passage": "押さえるだけで留まり、引けば外れるテープがある。服や靴によく使われているものだ。その仕組みは、植物の実から生まれた。野山を歩いたあと、服についてなかなか取れない実を、ある技術者が顕微鏡で調べてみた。すると、表面のとげの先が小さく曲がっていて、布の糸に引っかかっていたのである。\n\nこのように、生き物の仕組みを技術に生かそうとする研究は、さまざまな分野で進められている。生き物は、長い時間をかけて、環境に合った体を作り上げてきた。そこに学ぼうというわけだ。\n\nただし、形を写しさえすればうまくいくというものではない。昔から、鳥の翼をまねて、羽ばたいて飛ぶ乗り物を作ろうとした人は大勢いた。だが、人を乗せて飛ぶことは、なかなかできなかった。鳥は体が軽く、そのわりに翼を動かす筋肉が強い。人間の体の重さでは、その条件が成り立たないのだ。飛行機が実現したのは、羽ばたくことをまねるのをやめ、翼が空気から受ける力のほうに注目してからのことである。\n\nつまり、生き物に学ぶとは、見た目をそのまま写すことではない。なぜその形で役目を果たせるのか、どのような条件のもとで働いているのか。それを明らかにして、人間の条件に合わせて組み立て直すことなのである。生き物は手本ではあるが、完成した設計図ではない。",
       "options": [
-        "泳ぐ前に、水に慣れるべきこと",
-        "力を抜けば、体は自然に浮くこと",
-        "プールの底は、怖くないこと",
-        "息を長く止める力が必要なこと"
+        "生き物の見た目を、そのまま写す方法",
+        "その形が役に立つ理由と、働くための条件",
+        "人を乗せて飛ぶための、乗り物の設計図",
+        "長い時間をかけて、生き物が変わってきたこと"
       ],
       "answer": 1,
-      "explain": "The writer tried to sink and couldn't, because the water kept lifting them up. So the teacher was showing them that you float when you relax."
+      "explain": "それ sums up the two questions just before it: why the shape does its job, and under what conditions it works. Copying the look is what the writer has just said learning from nature is not."
     },
     {
       "id": "n2c-r-10",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "水泳を通して、筆者が学んだことは何か。",
-      "passage": "四十歳を過ぎて、水泳教室に通い始めた。子どものころから水が怖く、顔をつけることさえできなかった私にとっては、大きな決心だった。\n\n最初の一か月、私は少しも上達しなかった。沈むまいと思えば思うほど、体に力が入り、かえって沈んでしまう。隣のコースでは、小学生たちが楽しそうに泳いでいる。正直に言って、恥ずかしかった。\n\nある日、先生が「今日は泳がなくていいですから、沈んでみましょう」と言った。息を大きく吸って、プールの底に座るのだという。耳を疑ったが、やってみて驚いた。座れないのである。力を抜いて沈もうとすると、体は勝手に浮いてくる。「ほら、水は、あなたを持ち上げようとしているんですよ」と先生は笑った。\n\nその日から、私は水を敵だと思わなくなった。今でも速くは泳げない。それでも、あおむけになって天井を眺めながら浮いていると、仕事で肩に力が入りすぎている自分に気づくことがある。力を入れることだけが努力ではないと、水が教えてくれた。",
+      "stem": "筆者の考えに最も近いものはどれか。",
+      "passage": "押さえるだけで留まり、引けば外れるテープがある。服や靴によく使われているものだ。その仕組みは、植物の実から生まれた。野山を歩いたあと、服についてなかなか取れない実を、ある技術者が顕微鏡で調べてみた。すると、表面のとげの先が小さく曲がっていて、布の糸に引っかかっていたのである。\n\nこのように、生き物の仕組みを技術に生かそうとする研究は、さまざまな分野で進められている。生き物は、長い時間をかけて、環境に合った体を作り上げてきた。そこに学ぼうというわけだ。\n\nただし、形を写しさえすればうまくいくというものではない。昔から、鳥の翼をまねて、羽ばたいて飛ぶ乗り物を作ろうとした人は大勢いた。だが、人を乗せて飛ぶことは、なかなかできなかった。鳥は体が軽く、そのわりに翼を動かす筋肉が強い。人間の体の重さでは、その条件が成り立たないのだ。飛行機が実現したのは、羽ばたくことをまねるのをやめ、翼が空気から受ける力のほうに注目してからのことである。\n\nつまり、生き物に学ぶとは、見た目をそのまま写すことではない。なぜその形で役目を果たせるのか、どのような条件のもとで働いているのか。それを明らかにして、人間の条件に合わせて組み立て直すことなのである。生き物は手本ではあるが、完成した設計図ではない。",
       "options": [
-        "苦手なことは、無理をしてまで続けなくてもよい。",
-        "ほかの人と自分を比べると、やる気が出てくる。",
-        "努力を続ければ、だれでも速く泳げるようになる。",
-        "力を抜くことが、うまくいく助けになることもある。"
+        "生き物の体は完成しているので、できるだけ正確に写すべきだ。",
+        "生き物と人間とでは条件が違うので、技術の手本にはならない。",
+        "技術を進めるためには、失敗を恐れずに何度も試すことが大切だ。",
+        "形をまねるだけでなく、その仕組みを理解して生かすべきだ。"
       ],
       "answer": 3,
-      "explain": "The last line says trying hard isn't only about using force. The writer says they still can't swim fast, so it isn't about getting quicker."
+      "explain": "You have to work out how nature's design works and rebuild it for human use. The writer does call living things a model (手本ではある), just not a finished blueprint, so the first two answers each go too far."
     },
     {
       "id": "n2c-r-11",
@@ -833,46 +833,46 @@
       "id": "n2c-r-13",
       "section": "reading",
       "type": "long-passage",
-      "stem": "若い職人たちが、原料の鉄が変わったときに困ったのはなぜか。",
-      "passage": "刃物の町として知られる、ある小さな町を訪れたときのことだ。包丁を作る工場の隅に、古い棚があった。並んでいるのは、売るための製品ではない。刃がすぐに欠けた包丁、重すぎて長く使えない包丁、持つと手が滑る包丁。どれにも小さな札がつけられ、いつ、だれが、どのように作り、なぜうまくいかなかったのかが書かれていた。\n\n「恥ずかしくないのですか」。思わず失礼なことを聞いてしまった私に、工場長は首を振った。「うまくいった包丁は、売れてしまって手元に残りません。うちの技術がどこにあるかと言えば、この棚なんですよ」\n\n三十年ほど前、この工場では、ベテランの職人が一度に何人も引退した。残された若い職人たちは、教わったとおりに作った。だが、原料の鉄が少し変わっただけで、とたんにうまくいかなくなった。なぜその温度で焼くのか、なぜその厚さにするのか。理由を知らなかったために、どこを変えればよいのかわからなかったのだ。引退した職人を訪ねて聞くと、返ってきたのは、成功の秘密ではなく、失敗の話だった。「もっと薄くしてみたこともあったが、すぐに欠けた」「温度を上げたら、硬いだけで折れやすくなった」。正しいやり方は、いくつもの失敗に囲まれた場所に、ようやく見つかったものだったのである。\n\nそれから工場では、失敗した包丁を捨てるのをやめた。札を書くのは、失敗した本人だ。初めのうちは、だれも書きたがらなかったという。そこで工場長は、自分の若いころの失敗を十本並べて見せた。今では、新しく入った人が最初にする仕事は、この棚を一週間かけて見ることだそうだ。\n\n私たちは、成功した人の話を聞きたがる。本屋には、成功の方法を書いた本がいくらでも並んでいる。しかし、そこからわかるのは、その人が通った一本の道だけだ。道の両側に何があるのか、どこで曲がると落ちてしまうのかは、失敗の話を聞かなければわからない。\n\n帰り際、工場長は棚の一番下の段を指さした。何も置かれていない。「ここは、これから失敗する人の場所です」。私には、その空いた段が、若い職人たちへの何より温かい励ましに見えた。",
+      "stem": "「重い荷物になる」とあるが、それはなぜか。",
+      "passage": "人口が増え続けていた時代、町は外へ外へと広がっていった。山を削って住宅地を造り、道路や水道を延ばし、学校を建てる。町が大きくなることは、そのまま町が豊かになることだと考えられていた。\n\nところが、人口が減り始めると、広がった町は重い荷物になる。住む人が半分になっても、道路や水道管の長さは半分にはならない。古くなった設備を直す費用は変わらないのに、それを支える人は減っていく。そこで、住宅や店、病院などを中心部に集め、町を小さくまとめようという計画を立てる自治体が出てきた。\n\n計算の上では、確かに合理的だ。集まって住めば設備の費用は減り、バスの本数も保てる。車を運転できなくなった高齢者も、歩いて用を済ませられるようになる。しかし、計画は思うように進まないことが多い。長年暮らした家を離れるのは、簡単なことではないからだ。そこには畑があり、近所との付き合いがあり、家族の思い出がある。人は、費用だけを考えて住む場所を選んでいるわけではないのである。\n\nでは、どうすればよいのか。手がかりの一つは、時間のかけ方にある。今住んでいる人に移動を求めるのではなく、新しく家を建てる人や次の世代が、中心部を選びやすいようにしておく。家賃の補助や、保育所の整備などがその例だ。これなら、だれにも無理をさせることなく、二十年、三十年とかけて町の形を変えていける。遠回りのようだが、急いだために反対が強まり、計画そのものが止まってしまうことを思えば、かえって近道かもしれない。\n\n町が小さくなることは、しばしば「衰える」ことと同じ意味で語られる。だが、大きすぎる服を今の体に合わせて直すことを、衰えとは呼ばない。問われているのは、小さくなるかどうかではなく、どのように小さくなるかなのである。",
       "options": [
-        "決められた作り方の理由を、知らなかったから",
-        "新しい原料の性質を、だれにも聞けなかったから",
-        "教わった作り方を、守っていなかったから",
-        "ベテランの職人が、何も教えずに辞めたから"
+        "設備を直す費用は変わらないのに、支える人が減るから",
+        "人口に合わせて、道路や水道をさらに延ばす必要があるから",
+        "中心部に人が集まりすぎて、住宅が足りなくなるから",
+        "山を削って造った住宅地が、古くなって危険だから"
       ],
       "answer": 0,
-      "explain": "They did exactly what they'd been taught, but nobody had told them why it was done that way. So when something changed, they didn't know what to adjust."
+      "explain": "Half the people doesn't mean half the pipes. The repair bill stays the same, and there are fewer people to share it. Extending roads and water pipes is what towns did back when they were growing."
     },
     {
       "id": "n2c-r-14",
       "section": "reading",
       "type": "long-passage",
-      "stem": "工場長が、自分の失敗した包丁を並べて見せたのは何のためか。",
-      "passage": "刃物の町として知られる、ある小さな町を訪れたときのことだ。包丁を作る工場の隅に、古い棚があった。並んでいるのは、売るための製品ではない。刃がすぐに欠けた包丁、重すぎて長く使えない包丁、持つと手が滑る包丁。どれにも小さな札がつけられ、いつ、だれが、どのように作り、なぜうまくいかなかったのかが書かれていた。\n\n「恥ずかしくないのですか」。思わず失礼なことを聞いてしまった私に、工場長は首を振った。「うまくいった包丁は、売れてしまって手元に残りません。うちの技術がどこにあるかと言えば、この棚なんですよ」\n\n三十年ほど前、この工場では、ベテランの職人が一度に何人も引退した。残された若い職人たちは、教わったとおりに作った。だが、原料の鉄が少し変わっただけで、とたんにうまくいかなくなった。なぜその温度で焼くのか、なぜその厚さにするのか。理由を知らなかったために、どこを変えればよいのかわからなかったのだ。引退した職人を訪ねて聞くと、返ってきたのは、成功の秘密ではなく、失敗の話だった。「もっと薄くしてみたこともあったが、すぐに欠けた」「温度を上げたら、硬いだけで折れやすくなった」。正しいやり方は、いくつもの失敗に囲まれた場所に、ようやく見つかったものだったのである。\n\nそれから工場では、失敗した包丁を捨てるのをやめた。札を書くのは、失敗した本人だ。初めのうちは、だれも書きたがらなかったという。そこで工場長は、自分の若いころの失敗を十本並べて見せた。今では、新しく入った人が最初にする仕事は、この棚を一週間かけて見ることだそうだ。\n\n私たちは、成功した人の話を聞きたがる。本屋には、成功の方法を書いた本がいくらでも並んでいる。しかし、そこからわかるのは、その人が通った一本の道だけだ。道の両側に何があるのか、どこで曲がると落ちてしまうのかは、失敗の話を聞かなければわからない。\n\n帰り際、工場長は棚の一番下の段を指さした。何も置かれていない。「ここは、これから失敗する人の場所です」。私には、その空いた段が、若い職人たちへの何より温かい励ましに見えた。",
+      "stem": "「これなら」とあるが、「これ」は何を指しているか。",
+      "passage": "人口が増え続けていた時代、町は外へ外へと広がっていった。山を削って住宅地を造り、道路や水道を延ばし、学校を建てる。町が大きくなることは、そのまま町が豊かになることだと考えられていた。\n\nところが、人口が減り始めると、広がった町は重い荷物になる。住む人が半分になっても、道路や水道管の長さは半分にはならない。古くなった設備を直す費用は変わらないのに、それを支える人は減っていく。そこで、住宅や店、病院などを中心部に集め、町を小さくまとめようという計画を立てる自治体が出てきた。\n\n計算の上では、確かに合理的だ。集まって住めば設備の費用は減り、バスの本数も保てる。車を運転できなくなった高齢者も、歩いて用を済ませられるようになる。しかし、計画は思うように進まないことが多い。長年暮らした家を離れるのは、簡単なことではないからだ。そこには畑があり、近所との付き合いがあり、家族の思い出がある。人は、費用だけを考えて住む場所を選んでいるわけではないのである。\n\nでは、どうすればよいのか。手がかりの一つは、時間のかけ方にある。今住んでいる人に移動を求めるのではなく、新しく家を建てる人や次の世代が、中心部を選びやすいようにしておく。家賃の補助や、保育所の整備などがその例だ。これなら、だれにも無理をさせることなく、二十年、三十年とかけて町の形を変えていける。遠回りのようだが、急いだために反対が強まり、計画そのものが止まってしまうことを思えば、かえって近道かもしれない。\n\n町が小さくなることは、しばしば「衰える」ことと同じ意味で語られる。だが、大きすぎる服を今の体に合わせて直すことを、衰えとは呼ばない。問われているのは、小さくなるかどうかではなく、どのように小さくなるかなのである。",
       "options": [
-        "若い職人よりも、自分の技術が高いことを示すため",
-        "失敗した包丁にも、高い値段がつくと教えるため",
-        "ほかの職人も、失敗を隠さずに書けるようにするため",
-        "失敗を繰り返した職人に、反省してもらうため"
+        "設備にかかる費用を減らすために、バスの本数を見直すこと",
+        "今住んでいる人に、中心部へ早く移るように求めること",
+        "これから住む場所を決める人が、中心部を選びやすくすること",
+        "計画に反対する人が増えないうちに、工事を急いで進めること"
       ],
       "answer": 2,
-      "explain": "Nobody wanted to write up their own mistakes, so the manager went first and showed ten. It was to make it easier for everyone else, not to tell anyone off."
+      "explain": "これ is the idea just before it: help with rent and childcare, so that people who are choosing a home anyway will pick the center. Asking current residents to move is exactly what the writer says not to do (求めるのではなく)."
     },
     {
       "id": "n2c-r-15",
       "section": "reading",
       "type": "long-passage",
-      "stem": "この文章で、筆者の考えに最も近いものはどれか。",
-      "passage": "刃物の町として知られる、ある小さな町を訪れたときのことだ。包丁を作る工場の隅に、古い棚があった。並んでいるのは、売るための製品ではない。刃がすぐに欠けた包丁、重すぎて長く使えない包丁、持つと手が滑る包丁。どれにも小さな札がつけられ、いつ、だれが、どのように作り、なぜうまくいかなかったのかが書かれていた。\n\n「恥ずかしくないのですか」。思わず失礼なことを聞いてしまった私に、工場長は首を振った。「うまくいった包丁は、売れてしまって手元に残りません。うちの技術がどこにあるかと言えば、この棚なんですよ」\n\n三十年ほど前、この工場では、ベテランの職人が一度に何人も引退した。残された若い職人たちは、教わったとおりに作った。だが、原料の鉄が少し変わっただけで、とたんにうまくいかなくなった。なぜその温度で焼くのか、なぜその厚さにするのか。理由を知らなかったために、どこを変えればよいのかわからなかったのだ。引退した職人を訪ねて聞くと、返ってきたのは、成功の秘密ではなく、失敗の話だった。「もっと薄くしてみたこともあったが、すぐに欠けた」「温度を上げたら、硬いだけで折れやすくなった」。正しいやり方は、いくつもの失敗に囲まれた場所に、ようやく見つかったものだったのである。\n\nそれから工場では、失敗した包丁を捨てるのをやめた。札を書くのは、失敗した本人だ。初めのうちは、だれも書きたがらなかったという。そこで工場長は、自分の若いころの失敗を十本並べて見せた。今では、新しく入った人が最初にする仕事は、この棚を一週間かけて見ることだそうだ。\n\n私たちは、成功した人の話を聞きたがる。本屋には、成功の方法を書いた本がいくらでも並んでいる。しかし、そこからわかるのは、その人が通った一本の道だけだ。道の両側に何があるのか、どこで曲がると落ちてしまうのかは、失敗の話を聞かなければわからない。\n\n帰り際、工場長は棚の一番下の段を指さした。何も置かれていない。「ここは、これから失敗する人の場所です」。私には、その空いた段が、若い職人たちへの何より温かい励ましに見えた。",
+      "stem": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "人口が増え続けていた時代、町は外へ外へと広がっていった。山を削って住宅地を造り、道路や水道を延ばし、学校を建てる。町が大きくなることは、そのまま町が豊かになることだと考えられていた。\n\nところが、人口が減り始めると、広がった町は重い荷物になる。住む人が半分になっても、道路や水道管の長さは半分にはならない。古くなった設備を直す費用は変わらないのに、それを支える人は減っていく。そこで、住宅や店、病院などを中心部に集め、町を小さくまとめようという計画を立てる自治体が出てきた。\n\n計算の上では、確かに合理的だ。集まって住めば設備の費用は減り、バスの本数も保てる。車を運転できなくなった高齢者も、歩いて用を済ませられるようになる。しかし、計画は思うように進まないことが多い。長年暮らした家を離れるのは、簡単なことではないからだ。そこには畑があり、近所との付き合いがあり、家族の思い出がある。人は、費用だけを考えて住む場所を選んでいるわけではないのである。\n\nでは、どうすればよいのか。手がかりの一つは、時間のかけ方にある。今住んでいる人に移動を求めるのではなく、新しく家を建てる人や次の世代が、中心部を選びやすいようにしておく。家賃の補助や、保育所の整備などがその例だ。これなら、だれにも無理をさせることなく、二十年、三十年とかけて町の形を変えていける。遠回りのようだが、急いだために反対が強まり、計画そのものが止まってしまうことを思えば、かえって近道かもしれない。\n\n町が小さくなることは、しばしば「衰える」ことと同じ意味で語られる。だが、大きすぎる服を今の体に合わせて直すことを、衰えとは呼ばない。問われているのは、小さくなるかどうかではなく、どのように小さくなるかなのである。",
       "options": [
-        "失敗した人を励ますより、失敗を防ぐ方法を考えるべきだ。",
-        "失敗を知ることで、成功の話からは見えないことがわかる。",
-        "ベテランの職人のやり方は、今の時代には合わなくなった。",
-        "成功した人のやり方を、そのまままねするのが一番よい。"
+        "町が小さくなるのを防ぐために、人口を増やすことを急ぐべきだ。",
+        "町を小さくするなら、時間をかけて無理のないように進めるべきだ。",
+        "家を離れたくない人がいる以上、町の形は変えないほうがよい。",
+        "設備の費用を減らすため、全員がすぐに中心部へ移るべきだ。"
       ],
       "answer": 1,
-      "explain": "The writer says a success story only shows you one path, and the failures show you what's on either side of it. Copying success stories is just what they think isn't enough."
+      "explain": "The last line says the question is how a town gets smaller, and the paragraph before it answers that: slowly, over 20 or 30 years, without forcing anybody. The writer doesn't see getting smaller as something to prevent."
     },
     {
       "id": "n2c-r-16",
@@ -902,7 +902,7 @@
         "雨が降って早く返した場合は、料金の一部を返してもらえる。"
       ],
       "answer": 0,
-      "explain": "There aren't many electric bikes, so you have to ring by the day before. You can't book the ordinary ones at all, and there's no refund if it rains."
+      "explain": "There aren't many electric bikes, so you have to call by the day before. You can't book the ordinary ones at all, and there's no refund if it rains."
     },
     {
       "id": "n2c-h-01",
@@ -1080,11 +1080,11 @@
         },
         {
           "voice": "A",
-          "text": "この掃除機、急に吸わなくなってしまって。まだ三年しか使っていないんですが。"
+          "text": "このコードのない掃除機、使い始めるとすぐに止まってしまうんです。まだ三年しか使っていないんですが。"
         },
         {
           "voice": "B",
-          "text": "拝見しますね。ああ、モーターが傷んでいるようです。保証は一年ですので、修理は有料になりまして、一万二千円ほどかかります。"
+          "text": "拝見しますね。ああ、バッテリーが弱っているようです。保証は一年ですので、修理に出しますと、点検も含めて一万二千円ほどかかります。"
         },
         {
           "voice": "A",
@@ -1100,11 +1100,11 @@
         },
         {
           "voice": "B",
-          "text": "でしたら、部品だけお取り寄せして、ご自分で交換されるという方法もございます。それですと四千円で、説明書もお付けします。難しい作業ではありませんよ。"
+          "text": "でしたら、バッテリーだけお取り寄せして、ご自分で交換されるという方法もございます。それですと四千円です。差し込むだけですから、難しくはありませんよ。"
         },
         {
           "voice": "A",
-          "text": "へえ。機械をいじるのは嫌いじゃないので、それでやってみます。"
+          "text": "へえ。それなら私にもできそうですね。そうします。"
         },
         {
           "voice": "B",
@@ -1116,13 +1116,13 @@
         }
       ],
       "options": [
-        "部品を買って自分で直す",
+        "バッテリーを買って自分で替える",
         "直さずにそのまま使う",
         "店に頼んで直してもらう",
         "新しい掃除機に買い替える"
       ],
       "answer": 0,
-      "explain": "The customer's fond of this one and likes tinkering, so they order the part and will fit it themselves. Getting the shop to do it would cost almost as much as a new one."
+      "explain": "The customer's fond of this one, so they order a new battery and will put it in themselves for 4,000 yen. Sending it in for repair would cost almost as much as buying a new one."
     },
     {
       "id": "n2c-h-05",
@@ -1170,7 +1170,7 @@
         "駅から遠くて不便だから"
       ],
       "answer": 2,
-      "explain": "A tall building's gone up right outside, so they need the light on even in the daytime. They hear the neighbour's music now and then, but it doesn't bother them much. It's the new place that's a long way from the station."
+      "explain": "A tall building's gone up right outside, so they need the light on even in the daytime. They hear the neighbor's music now and then, but it doesn't bother them much. It's the new place that's a long way from the station."
     },
     {
       "id": "n2c-h-06",
@@ -1184,7 +1184,7 @@
         },
         {
           "voice": "A",
-          "text": "人前で話すのが苦手だという方は、よく、話す内容を全部覚えようとなさいます。でも、覚えた文を思い出そうとすると、そちらに気を取られて、聞いている人の顔が見えなくなってしまうんですね。大きな声や、身ぶり手ぶりも、もちろんあったほうがいい。ただ、それは慣れれば自然についてきます。まず心がけていただきたいのは、聞き手の反応を見ながら話すことです。首をかしげている人がいたら、言い方を変えてみる。うなずいてくれたら、先へ進む。そうすれば、多少言葉に詰まっても、話はきちんと伝わります。"
+          "text": "人前で話すのが苦手だという方は、よく、話す内容を全部覚えようとなさいます。でも、覚えた文を思い出そうとすると、そちらに気を取られて、聞いている人の顔が見えなくなってしまうんですね。首をかしげている人がいたら、言い方を変えてみる。うなずいてくれたら、先へ進む。それさえできれば、多少言葉に詰まっても、話はきちんと伝わります。大きな声や身ぶり手ぶりも、あるに越したことはありませんが、そちらは慣れれば自然についてきます。では、二人ずつ向かい合って、練習してみましょう。"
         },
         {
           "voice": "N",
@@ -1198,7 +1198,7 @@
         "大きな声ではっきりと話すこと"
       ],
       "answer": 1,
-      "explain": "まず心がけていただきたいのは introduces the main point: watch how people react as you speak. A loud voice and gestures are good too, but they come with practice."
+      "explain": "それさえできれば points back to watching people's faces and changing what you say to match: as long as you can do that, you'll get your message across. A loud voice and gestures are good too, but they come with practice."
     },
     {
       "id": "n2c-h-07",
@@ -1216,19 +1216,27 @@
         },
         {
           "voice": "B",
-          "text": "私は七時半に来て、四時半に帰っているよ。"
+          "text": "私は七時半に来て、四時半に帰っているよ。前は保育園の迎えに間に合わなくて、毎日、駅から走っていたんだ。それがなくなっただけでも、早起きする価値があるよ。"
         },
         {
           "voice": "A",
-          "text": "早いね。電車もすいていて、楽でしょう。"
+          "text": "ああ、それは大きいね。朝の電車も、すいていて楽でしょう。"
         },
         {
           "voice": "B",
-          "text": "それがね、結局座れないから、思ったほどでもないんだ。朝のうちは電話も鳴らないから、集中できるのはありがたいよ。でも、何よりね、保育園の迎えに、余裕を持って行けるようになったんだ。前は毎日、駅から走っていたから。"
+          "text": "それがね、結局座れないから、思ったほどでもないんだ。"
         },
         {
           "voice": "A",
-          "text": "ああ、それは大きいね。夜もゆっくりできそうだし。"
+          "text": "でも、朝のうちは電話も鳴らないし、仕事が進みそうだね。"
+        },
+        {
+          "voice": "B",
+          "text": "うん、静かなのはありがたいよ。まあ、それだけのために七時半に来るかと聞かれたら、来ないと思うけどね。"
+        },
+        {
+          "voice": "A",
+          "text": "夜もゆっくりできるんじゃない？"
         },
         {
           "voice": "B",
@@ -1246,7 +1254,7 @@
         "子どもを余裕を持って迎えに行けること"
       ],
       "answer": 3,
-      "explain": "何より tells you what matters most: no more running to pick up their child. Quiet mornings are a nice extra, but they come second."
+      "explain": "Not having to run to the daycare anymore makes getting up early worth it all by itself (それがなくなっただけでも). Quiet mornings are nice too, but they wouldn't come in at seven thirty just for that."
     },
     {
       "id": "n2c-h-08",
@@ -1286,7 +1294,7 @@
         "夏の厳しい暑さを避けるため"
       ],
       "answer": 2,
-      "explain": "Every town has a festival in August, so they couldn't get enough people to keep the crowds safe. The clear autumn air was a happy extra they only noticed afterwards."
+      "explain": "Every town has a festival in August, so they couldn't get enough people to keep the crowds safe. The clear fall air was a happy extra they only noticed afterward."
     },
     {
       "id": "n2c-h-09",
@@ -1421,7 +1429,7 @@
         "講演会の会場が変わったこと"
       ],
       "answer": 2,
-      "explain": "The talk's an hour late because the speaker's plane is delayed. They only mention refunds for people who can't stay, so it hasn't been cancelled."
+      "explain": "The talk's an hour late because the speaker's plane is delayed. They only mention refunds for people who can't stay, so it hasn't been canceled."
     },
     {
       "id": "n2c-h-13",
@@ -1506,7 +1514,7 @@
       "spokenOptions": true,
       "options": [
         "ええ、急に頼まれて、出てくることになったんです。",
-        "ええ、ゆっくり休んできてくださいね。",
+        "ええ、たまにはゆっくり休んできてくださいね。",
         "ええ、では、明日はお休みなんですね。"
       ],
       "answer": 0,
@@ -1570,7 +1578,7 @@
         "うん、仲がよくてうらやましいね。"
       ],
       "answer": 1,
-      "explain": "口もきかない means they aren't even speaking to each other, so a row makes sense. It has nothing to do with 聞く, to listen."
+      "explain": "口もきかない means they aren't even speaking to each other, so a fight makes sense. It has nothing to do with 聞く, to listen."
     },
     {
       "id": "n2c-h-20",
@@ -1580,17 +1588,17 @@
       "script": [
         {
           "voice": "A",
-          "text": "昨日の食事会、来ればよかったのに。楽しかったよ。"
+          "text": "お忙しいところ、わざわざお越しいただいて、恐縮です。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "そうだね、行ってみて正解だったよ。",
-        "うん、みんなが来てくれて、本当にうれしかったよ。",
-        "行きたかったんだけど、仕事が終わらなくてね。"
+        "いえ、わざとではありませんので、ご安心ください。",
+        "いえ、まだ一度も伺ったことがございません。",
+        "いえいえ、ちょうど近くに用事がありましたから。"
       ],
       "answer": 2,
-      "explain": "来ればよかったのに tells you that you weren't there and they're sorry you missed it. So you give a reason. 正解だった would mean you did go."
+      "explain": "They're thanking you for going out of your way (わざわざ), so you play it down: you were nearby anyway. わざと sounds similar, but it means \"on purpose\", usually for something bad."
     },
     {
       "id": "n2c-h-21",
@@ -1620,17 +1628,17 @@
       "script": [
         {
           "voice": "A",
-          "text": "申し訳ございません。山田はただ今、席を外しておりますが。"
+          "text": "お借りしている本なんですが、もう少しお借りしていてもかまいませんか。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "では、外でお会いしましょう。",
-        "では、後ほどかけ直します。",
-        "では、その席に座らせていただきます。"
+        "ええ、もう少しでお返しできると思います。",
+        "ええ、急ぎませんから、ゆっくり読んでください。",
+        "いえ、まだお貸ししていないはずですよ。"
       ],
       "answer": 1,
-      "explain": "席を外している means Yamada's away from their desk just now, so you say you'll ring back later. It doesn't mean there's a free seat or that Yamada's outside."
+      "explain": "They'd like to hang on to your book for a bit longer, so you tell them there's no rush. お返しできる is what the person who borrowed it would say, and you're the one who lent it."
     },
     {
       "id": "n2c-h-23",
@@ -1715,7 +1723,7 @@
         "ごみを出す時間を決める"
       ],
       "answer": 3,
-      "explain": "The crows come at dawn and get at the bags people put out the night before. So they'll ask everyone to put rubbish out from seven in the morning. The box costs too much, and a heavy net's hard for older people to lift."
+      "explain": "The crows come at dawn and get at the bags people put out the night before. So they'll ask everyone to put trash out from seven in the morning. The box costs too much, and a heavy net's hard for older people to lift."
     },
     {
       "id": "n2c-h-25",
@@ -1836,7 +1844,7 @@
         "森のコース"
       ],
       "answer": 0,
-      "explain": "The first speaker (A) wanted to see the autumn leaves at the temples, but their knee hurts and there are lots of steps. So they'll take the flat path by the river."
+      "explain": "The first speaker (A) wanted to see the fall leaves at the temples, but their knee hurts and there are lots of steps. So they'll take the flat path by the river."
     },
     {
       "id": "n2c-h-27",
@@ -1888,7 +1896,7 @@
         "森のコース"
       ],
       "answer": 2,
-      "explain": "The second speaker (B) likes the sound of the forest, but you have to book three days ahead and they're going tomorrow. So they pick the harbour, where you can eat fresh fish."
+      "explain": "The second speaker (B) likes the sound of the forest, but you have to book three days ahead and they're going tomorrow. So they pick the harbor, where you can eat fresh fish."
     }
   ]
 }

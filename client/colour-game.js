@@ -15,15 +15,15 @@ const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(
 const untimed = () => keep('kk-untimed') === '1' || calm(); // a clock nobody can see running wouldn't be fair
 const onlyJa = () => keep('kk-only-ja') === '1'; // one choice, shared with the other activities that have it
 export const TEXT = {
-  title: ['Colour trains', '色[いろ] の 電車[でんしゃ]'], about: ['Listen for the colour, then catch that train.', '色[いろ] を 聞[き]いて 、 その 電車[でんしゃ] に 乗[の]って ください 。'],
+  title: ['Color trains', '色[いろ] の 電車[でんしゃ]'], about: ['Listen for the color, then catch that train.', '色[いろ] を 聞[き]いて 、 その 電車[でんしゃ] に 乗[の]って ください 。'],
   level: ['Level', 'レベル'], groups: ['What to practise', '練習[れんしゅう] する もの'], start: ['Start', 'はじめる'], onlyBig: ['日本語[にほんご] だけ', '日本語[にほんご] だけ'],
   slow: ['Take your time', 'ゆっくり'], slowAbout: ['The trains wait for you.', '電車[でんしゃ] は 待[ま]って います 。'], slowCalm: ['The trains are waiting, because your device asks for less motion.', '動[うご]き を 減[へ]らす 設定[せってい] な ので 、 電車[でんしゃ] は 待[ま]って います 。'],
-  names: ['Colour names on the signs', '色[いろ] の 名前[なまえ] を 書[か]く'], namesAbout: ['Play without needing to see the colours.', '色[いろ] が 見[み]えなくて も 遊[あそ]べます 。'], off: ['Off', 'なし'], en: ['English', '英語[えいご]'], ja: ['Japanese', 'あり'],
-  book: ['The colours at this level', 'この レベル の 色[いろ]'], vary: ['Shades vary from book to book and screen to screen, so each one is "about this colour".', '色[いろ] は 本[ほん] や 画面[がめん] で 少[すこ]し 違[ちが]います 。 だいたい の 色[いろ] です 。'],
-  catch: ['Catch the right train', '電車[でんしゃ] に 乗[の]って ください'], ear: ['Now by ear only', '聞[き]いて ください'], sign: ['Don\'t trust the sign on the train', '電車[でんしゃ] の 字[じ] は ちがいます'], say: ['Which colour fills the gap?', '＿＿ は 何[なに]色[いろ] です か'],
+  names: ['Color names on the signs', '色[いろ] の 名前[なまえ] を 書[か]く'], namesAbout: ['Play without needing to see the colors.', '色[いろ] が 見[み]えなくて も 遊[あそ]べます 。'], off: ['Off', 'なし'], en: ['English', '英語[えいご]'], ja: ['Japanese', 'あり'],
+  book: ['The colors at this level', 'この レベル の 色[いろ]'], vary: ['Shades vary from book to book and screen to screen, so each one is "about this color".', '色[いろ] は 本[ほん] や 画面[がめん] で 少[すこ]し 違[ちが]います 。 だいたい の 色[いろ] です 。'],
+  catch: ['Catch the right train', '電車[でんしゃ] に 乗[の]って ください'], ear: ['Now by ear only', '聞[き]いて ください'], sign: ['Don\'t trust the sign on the train', '電車[でんしゃ] の 字[じ] は ちがいます'], say: ['Which color fills the gap?', '＿＿ は 何[なに]色[いろ] です か'],
   again: ['Play again', 'もう 一度[いちど] 聞[き]く'], read: ['Read it instead', '字[じ] で 読[よ]む'], next: ['Next train', '次[つぎ] の 電車[でんしゃ]'], end: ['See how you did', '終[お]わり'], quiet: ['No recording for this one yet, so here it is in writing.', 'まだ 音[おと] が ない ので 、 読[よ]んで ください 。'],
   right: ['', '出発[しゅっぱつ] 進行[しんこう] ！'], oops: ['Not that one.', 'これ では ありません 。'], gone: ['That one\'s left. Here it is, and it\'ll come round again.', '電車[でんしゃ] が 出[で]ました 。 また 来[き]ます 。'],
-  replay: ['Play again', 'もう 一度[いちど]'], other: ['Choose other colours', 'ほか の 色[いろ]'], back: ['Back', 'もどる'], done: ['', '終点[しゅうてん] です'], look: ['Worth another look', 'もう 一度[いちど] 見[み]ましょう'],
+  replay: ['Play again', 'もう 一度[いちど]'], other: ['Choose other colors', 'ほか の 色[いろ]'], back: ['Back', 'もどる'], done: ['', '終点[しゅうてん] です'], look: ['Worth another look', 'もう 一度[いちど] 見[み]ましょう'],
 };
 const NAMES = { KANA: ['New to it', 'はじめて'], MIX: ['Mix, N5 to N1', 'いろいろ'] };
 const t = k => { const [en, ja] = TEXT[k]; return onlyJa() ? h('span', { lang: 'ja' }, jp(ja)) : en; }, words = k => (onlyJa() ? plain(TEXT[k][1]) : TEXT[k][0]), both = x => (onlyJa() ? h('span', { lang: 'ja' }, jp(x.ja)) : x.en);
@@ -36,7 +36,7 @@ function choices() {
   return { level, groups: mine.length ? mine : USUAL[level], all: c.groups || {}, names: ['en', 'ja'].includes(c.names) ? c.names : 'off' };
 }
 const save = (c, patch) => { const n = { ...c, ...patch }; keep('kk-colours', JSON.stringify({ level: n.level, names: n.names, groups: n.groupsNow ? { ...c.all, [n.level]: n.groupsNow } : c.all })); };
-function frame() { const g = arena('Colour trains'); if (onlyJa()) { const p = g.stage.parentElement; p.lang = 'ja'; p.querySelector('.x').setAttribute('aria-label', '戻る'); fill(p.querySelector('.gname'), jp(TEXT.title[1])); } return g; }
+function frame() { const g = arena('Color trains'); if (onlyJa()) { const p = g.stage.parentElement; p.lang = 'ja'; p.querySelector('.x').setAttribute('aria-label', '戻る'); fill(p.querySelector('.gname'), jp(TEXT.title[1])); } return g; }
 
 // The page before the game.
 export function colourTrains() {
@@ -92,7 +92,7 @@ function play(c) {
       if (first && !still) return g.after(round, ok ? 1400 : 3200);
       const on = h('button.btn.main.wide', { onclick: round }, t(n >= queue.length ? 'end' : 'next')); fill(g.foot, on); on.focus({ preventScroll: true });
     };
-    fill(g.stage, h('div.q.cplay', h('p.muted.ccount', { 'aria-label': ja ? `${queue.length}の${n}` : `Train ${n} of ${queue.length}` }, `${n} / ${queue.length}`), h('h1.qtitle', t(r.gap ? 'say' : part === 3 && names === 'off' ? 'sign' : part === 1 || silent() ? 'catch' : 'ear')), sentence, note, said, part === 1 || silent() ? null : h('div.row.chear', hear, reader), h('div.lanes' + (still ? '.calm' : ''), lanes), msg)); fill(g.foot); g.stage.scrollTop = 0;
+    fill(g.stage, h('div.q.cplay', h('p.muted.ccount', { 'aria-label': ja ? `${queue.length}問中${n}問目` : `Train ${n} of ${queue.length}` }, `${n} / ${queue.length}`), h('h1.qtitle', t(r.gap ? 'say' : part === 3 && names === 'off' ? 'sign' : part === 1 || silent() ? 'catch' : 'ear')), sentence, note, said, part === 1 || silent() ? null : h('div.row.chear', hear, reader), h('div.lanes' + (still ? '.calm' : ''), lanes), msg)); fill(g.foot); g.stage.scrollTop = 0;
     if (silent() && !first) note.append(ja ? '' : 'There\'s no sound, so read it instead.');
     g.keys = k => lanes[k - 1]?.click(); tell(); if (!still) clock = g.after(() => choose(null), time);
   };
@@ -100,9 +100,9 @@ function play(c) {
 }
 function finish(c, g, list, pts) {
   g.quit(); const more = () => [h('button.btn.main.wide', { onclick: () => play(c) }, t('replay')), h('button.btn.wide', { onclick: colourTrains }, t('other'))];
-  if (!onlyJa()) return summary({ title: `Colour trains: ${pts} points`, jpTitle: 'いろいろ', list, more: more(), back: '#/games' });
+  if (!onlyJa()) return summary({ title: `Color trains: ${pts} points`, jpTitle: 'いろいろ', list, more: more(), back: '#/games' });
   const e = frame(), missed = list.filter(r => r.misses), right = list.filter(r => !r.misses && !r.almost).length; e.score(pts);
-  fill(e.stage, h('div.cset.cend', mike(missed.length ? 'happy' : 'cheer', 110), h('h1.qtitle', { tabindex: -1 }, t('done')), h('p.cue', jp(`${list.length} の 中[なか] で ${right} できました 。`)), missed.length > 0 && h('section.panel', h('h2', t('look')), h('ul.cmiss', missed.map(r => h('li', chip(r.paint.split('+')[0]), h('span', jp(r.ja)))))), h('div.stack', more())));
+  fill(e.stage, h('div.cset.cend', mike(missed.length ? 'happy' : 'cheer', 110), h('h1.qtitle', { tabindex: -1 }, t('done')), h('p.cue', jp(`${list.length}問[もん] 中[ちゅう] ${right}問[もん] できました 。`)), missed.length > 0 && h('section.panel', h('h2', t('look')), h('ul.cmiss', missed.map(r => h('li', chip(r.paint.split('+')[0]), h('span', jp(r.ja)))))), h('div.stack', more())));
   fill(e.foot, h('button.btn.wide', { onclick: () => { e.quit(); go('#/games'); } }, t('back'))); e.stage.querySelector('h1').focus({ preventScroll: true });
 }
 export { GROUPS, PAINT };

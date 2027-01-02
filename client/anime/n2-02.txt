@@ -46,6 +46,7 @@
 @ word 大神[おおがみ] | Ōgami
 @ word 十四[じゅうよん] | fourteen
 @ word 判[はん] | a name stamp, used to sign things
+@ word きのう | yesterday
 [lostoffice wide time=dawn] The next morning. Penda is still at the desk, with heavy eyes. The bowl of tea beside them stopped steaming hours ago.
 * clock 8:55
 * noise office
@@ -106,12 +107,12 @@ ponkotsu proud
 penda angry
 * wait .8
 ペン田> … では 、 最新[さいしん] の 用紙[ようし] を くれ=くれる 。 | ...Then give me a current one.
-ポンコツ3号> ピッ 。 用紙[ようし] の 請求[せいきゅう] に は 、 請求書[せいきゅうしょ] が 必要[ひつよう] です 。 | Beep. To request that form, you need a request form.
+ポンコツ3号> ピッ 。 用紙[ようし] の 請求[せいきゅう] に は 、 用紙[ようし] 請求書[せいきゅうしょ] が 必要[ひつよう] です 。 | Beep. To request that form, you need a request form.
 * sound clock-tick
 * wait .8
 * camera in to=ken zoom=2 in=0
 ken sweat
-青木> … その 請求書[せいきゅうしょ] は 、 どこ に ある ん です か 。 | ...And where do we get the request form?
+青木> … その 用紙[ようし] 請求書[せいきゅうしょ] は 、 どこ に ある ん です か 。 | ...And where do we get the request form?
 [lostoffice mid] Ponkotsu unrolls a wall chart. The arrows between the boxes go round in a circle.
 + n2maze 226 84 118 back
 ponkotsu 72 proud down,point
@@ -149,16 +150,16 @@ ken 74 tired
 ペン田> 定時[ていじ] まで に は 、 何[なん] と か なる 。 | We'll make it by half past five.
 * sound knock
 * react ken surprised
-[lostoffice mid time=evening] An older visitor stands in the doorway holding up a child's navy jacket. The second button is missing.
-+ doorway 92 250 150 back
-gran 92 sad front,front hold=n2jacket,both
-penda 250 plain
-おばあさん> あの 、 すみません 。 こちら に 、 ボタン は 届[とど]いて=届く いない=いる でしょう=だ か 。 青[あお]い の を 、 一[ひと]つ 。 | Excuse me. Has anyone handed in a button? Just one, a blue one.
+[lostoffice mid time=evening] An older visitor stands in the doorway holding up a child's navy jacket by the collar. The second button is missing.
++ doorway 76 250 150 back
+gran 72 sad down,out hold=n2jacket,r
+penda 276 plain
+おばあさん> あの 、 すみません 。 こちら に 、 ボタン は 届[とど]いて=届く いない=いる でしょう=だ か 。 青[あお]い の が 、 一[ひと]つ 。 | Excuse me. Has anyone handed in a button? Just one, a blue one.
 penda happy
 ペン田> ボタン 、 です か 。 いつ 、 落[お]とされました=落とす か 。 | A button. When did you lose it?
-おばあさん> ゆうべ 、 電車[でんしゃ] で 。 明日[あした] の 朝[あさ] 、 孫[まご] が 面接[めんせつ] な ん です 。 中学校[ちゅうがっこう] の 。 | Last night, on the train. My grandchild has an interview tomorrow morning. For junior high.
+おばあさん> きのう の 夕方[ゆうがた] 、 電車[でんしゃ] で 。 明日[あした] の 朝[あさ] 、 孫[まご] が 面接[めんせつ] な ん です 。 中学校[ちゅうがっこう] の 。 | Yesterday evening, on the train. My grandchild has an interview tomorrow morning. For junior high.
 * wait .6
-おばあさん> 今夜[こんや] の うち=うつ に 、 つけて=つける やりたくて=やる 。 | I wanted to sew it back on tonight.
+おばあさん> 今夜[こんや] の うち に 、 つけて=つける やりたくて=やる 。 | I wanted to sew it back on tonight.
 [lostoffice wide time=evening] Penda pulls out a small drawer without having to look for it.
 penda 250 proud
 ken 150 happy
@@ -195,13 +196,13 @@ penda shock
 ペン田> 面接[めんせつ] は 、 明日[あした] だ ぞ 。 | The interview's tomorrow!
 ポンコツ3号> 規則[きそく] です 。 | Those are the rules.
 [lostoffice mid time=evening] The visitor looks down at the jacket. Aoki looks just as worried.
-gran 92 sad front,front hold=n2jacket,both
-ken 240 sweat
+gran 72 sad down,out hold=n2jacket,r
+ken 268 sweat
 * noise none
 * wait .8
 ?> おばあさん | 三日[みっか] も … 。 何[なん] と か 、 ならない=なる かしら 。 | Three days... Isn't there anything you can do? | 青木
 - right | 確認[かくにん] が でき=できる 次第[しだい] 、 すぐ に お返[かえ]し します=する 。 | We'll give it back the moment we've confirmed it's yours.
-- near | 確認[かくにん] が できない=できる うち=うつ に 、 すぐ お返[かえ]し します=する 。 | We'll give it back right away, before we've confirmed it's yours. | 確認[かくにん] しない=する で 、 いい の ？ ほか の 方[かた] の ボタン だったら 、 困[こま]る わ 。 | Without checking? But what if it's somebody else's button?
+- near | 確認[かくにん] が できない=できる うち に 、 すぐ お返[かえ]し します=する 。 | We'll give it back right away, before we've confirmed it's yours. | 確認[かくにん] しない=する で 、 いい の ？ ほか の 方[かた] の ボタン だったら 、 困[こま]る わ 。 | Without checking? But what if it's somebody else's button?
 - wrong | 新[あたら]しい の を 買[か]った=買う ほう が 、 早[はや]い です よ 。 | It'd be quicker to buy a new one. | … そう ね 。 お店[みせ] 、 まだ 開[あ]いて=開く いる かしら 。 | ...I suppose so. I wonder if the shops are still open.
 ken plain
 青木> 五分[ごふん] だけ 、 ください=下さる 。 … 係長[かかりちょう] ！ | Give us five minutes. ...Chief!
@@ -268,7 +269,7 @@ penda sweat
 * wait 1.4
 [lostoffice wide time=evening] By the door, the visitor looks down at the small jacket, and the gap where the button should be.
 + doorway 62 176 100 back
-gran 78 sad front,front hold=n2jacket,both
+gran 78 sad down,out hold=n2jacket,r
 * wait 2
 [lostoffice close time=evening] Penda closes their eyes. When they open them again, they look quite calm.
 penda C sleepy
@@ -283,8 +284,8 @@ penda proud
 ^ ずっと 知[し]りたかった 記録[きろく] を 見[み]る こと も できました 。 それ でも ペン田[だ] は 、 ボタン が 今夜[こんや] の うち に 持[も]ち主[ぬし] へ 戻[もど]る ほう を 選[えら]びました 。
 [lostoffice mid time=evening] The visitor holds the button up against the jacket. It fits exactly.
 * noise office
-gran 100 love front,front hold=n2jacketok,both
-penda 246 happy
+gran 74 love down,out hold=n2jacketok,r
+penda 276 happy
 * sound sparkle
 おばあさん> ありがとう ございます 。 … 何[なに] か 、 お礼[れい] を 。 | Thank you so much. ...I'd like to give you something for it.
 ペン田> 規則[きそく] で 、 いただけません=いただく 。 | It's against the rules, I'm afraid.
@@ -380,7 +381,7 @@ ken 92 puzzled
 * wait 1
 青木> 電車[でんしゃ] の 中[なか] で 見[み]つかった=見つかる 、 と メモ に は あった=ある の に 。 | But the note said it was found on a train.
 * wait .8
-青木> 届[とど]けた=届ける の は 、 うち=うつ の 会社[かいしゃ] の 人[ひと] です 。 | Somebody who works here handed it in.
+青木> 届[とど]けた=届ける の は 、 うち の 会社[かいしゃ] の 人[ひと] です 。 | Somebody who works here handed it in.
 * camera in to=penda zoom=1.9 in=1.5
 penda plain
 ペン田> … この 建物[たてもの] の 、 中[なか] に いる 。 | ...They're in this building. | think

@@ -22,7 +22,7 @@ const spared = name => calm() && (LIBRARY.has(name) ? BUSY.has(LIBRARY.get(name)
 // Nothing sounds before the person has touched the page. Otherwise the browser would save it all up and play it at the first tap.
 let touched = false, later = null;
 const begun = () => touched || !!globalThis.navigator?.userActivation?.hasBeenActive;
-for (const k of ['pointerdown', 'keydown', 'click']) document.addEventListener(k, () => { if (touched) return; touched = true; if (later) { const name = later; later = null; ambience(name); } }, true);
+for (const k of ['pointerdown', 'keydown', 'click']) document.addEventListener(k, () => { if (touched) return; touched = true; if (later) { const was = later; later = null; ambience(...was); } }, true);
 
 const noiseOf = c => { const b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; };
 const env = (c, to, t, peak, attack, len) => { const g = c.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + attack); g.gain.exponentialRampToValueAtTime(.0001, t + len); g.connect(to); return g; };
@@ -136,10 +136,11 @@ const rest = () => { end.gain.cancelScheduledValues(ctx.currentTime); end.gain.s
 // The same sound again within a moment is skipped, and a new recording fades out the one before it.
 // For a tune that's worked out as it goes, such as a guide melody. It passes through the same guard as everything else.
 export const play = f => { if (ready()) f(ctx, out); };
-// soft makes it quieter than usual, for small things that happen all the time, and never louder. pitch is for footsteps: heavier people are lower.
+// soft makes it quieter than usual, for small things that happen all the time, and never louder. more makes it louder after all, in dB, when a page has its own levels. pitch is for footsteps: heavier people are lower.
 const shots = new Set();
-export function sfx(name, { soft = 1, pitch = 1 } = {}) {
-  soft = Math.max(0, Math.min(1, +soft || 0)); if (LIBRARY.has(name)) return void playFile(name, soft);
+export const louder = dB => 10 ** (Math.max(-24, Math.min(18, +dB || 0)) / 20);
+export function sfx(name, { soft = 1, pitch = 1, more = 0 } = {}) {
+  soft = Math.max(0, Math.min(1, +soft || 0)) * louder(more); if (LIBRARY.has(name)) return void playFile(name, soft);
   if (!Object.hasOwn(FX, name) || spared(name) || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
   if (CLIPS[name] && loaded.get(CLIPS[name][0])) { for (const { s, g } of live) { g.gain.setTargetAtTime(0, now, .06); try { s.stop(now + .4); } catch {} } const g = ctx.createGain(); g.connect(out); const s = clip(name, g); live = [{ s, g }]; return; }
   const g = ctx.createGain(); g.gain.value = soft; g.connect(out); shots.add(g); setTimeout(() => { shots.delete(g); g.disconnect(); }, 4500); FX[name](ctx, g, now + .01, pitch);
@@ -177,18 +178,18 @@ globalThis.addEventListener?.('pagehide', () => { if (ctx && end) rest(); });
 // For lessons: says how long to wait before speaking, and never starts over a spoken line.
 const LASTS = { good: 520, run1: 560, run2: 600, run3: 800, saved: 700, miss: 700, depart: 850, pass: 800, arrived: 1500, terminus: 2700, xrapid: 1200, xexpress: 1600, xlimited: 2000, xbullet: 2900 };
 export const cue = name => { if (talking || !effectsOn() || spared(name)) return 0; sfx(name); return LASTS[name] || (LIBRARY.has(name) ? Math.round(Math.min(2, LIBRARY.get(name).secs) * 850) : 0); };
-export function ambience(name) {
+export function ambience(name, more = 0) {
   if (bg) { const { g, nodes, timer } = bg; bg = null; clearInterval(timer); g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { nodes.forEach(n => { try { n.stop(); } catch {} }); g.disconnect(); }, 1500); }
-  later = null; const known = LIBRARY.get(name)?.group === 'Background', b = Object.hasOwn(BEDS, name) && BEDS[name]; if (!b && !known || calm()) return; if (effectsOn() && !begun()) { later = name; return; } if (!ready()) return;
-  if (known) return void around(name);
-  const g = ctx.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(1, ctx.currentTime, 1.2); g.connect(out);
+  later = null; const known = LIBRARY.get(name)?.group === 'Background', b = Object.hasOwn(BEDS, name) && BEDS[name]; if (!b && !known || calm()) return; if (effectsOn() && !begun()) { later = [name, more]; return; } if (!ready()) return;
+  if (known) return void around(name, more);
+  const g = ctx.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(louder(more), ctx.currentTime, 1.2); g.connect(out);
   const real = clip(name, g); if (real) { bg = { g, nodes: [real, name === 'train' && clip('leave', g)].filter(Boolean), timer: 0 }; return; }
   bg = { g, nodes: b.bed(ctx, g), timer: setInterval(() => ctx.state === 'running' && !document.hidden && b.event(ctx, g, ctx.currentTime + .05), b.every * 1000) };
 }
 // A background from the library. The file has a little of its end before its start, and of its start after its end, so it goes round without a gap in every browser.
-function around(name) {
+function around(name, more = 0) {
   const g = ctx.createGain(), me = bg = { g, nodes: [], timer: 0, library: true, at: ctx.currentTime }; g.gain.value = 0; g.connect(even);
-  load(name).wait.then(b => { if (!b || bg !== me) return; const s = ctx.createBufferSource(); s.buffer = b; const at = (files.get(name)?.from || 0) + LEAD; s.loop = true; s.loopStart = at; s.loopEnd = at + LIBRARY.get(name).secs; s.connect(g); s.start(ctx.currentTime, at); me.nodes.push(s); g.gain.setTargetAtTime(LOUD, ctx.currentTime, 1.2); });
+  load(name).wait.then(b => { if (!b || bg !== me) return; const s = ctx.createBufferSource(); s.buffer = b; const at = (files.get(name)?.from || 0) + LEAD; s.loop = true; s.loopStart = at; s.loopEnd = at + LIBRARY.get(name).secs; s.connect(g); s.start(ctx.currentTime, at); me.nodes.push(s); g.gain.setTargetAtTime(LOUD * louder(more), ctx.currentTime, 1.2); });
 }
 // Voices come first: everything else drops quickly when a line starts, and comes back slowly after it.
 document.addEventListener('kk-voice', e => { talking = e.detail; if (low) { low.gain.cancelScheduledValues(ctx.currentTime); low.gain.setTargetAtTime(talking ? UNDER : 1, ctx.currentTime, talking ? .04 : .5); } });

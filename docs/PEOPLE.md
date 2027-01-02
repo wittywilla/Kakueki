@@ -139,13 +139,13 @@ Apart from `swim`, `wear=` works for everybody except `kid`, and the person keep
 |---|---|
 | Home | `pajamas` `sweats` |
 | School | `school` `gakuran` `sailor` `gym` |
-| Work | `suit` `station` `hivis` `scrubs` `chef` |
+| Work | `suit` `station` `hivis` `scrubs` `chef` `police` `waiter` `samue` (an old restaurant or inn) |
 | A hospital stay | `gown` |
 | Festivals | `happi` `kimono` `yukata` |
 | The pool | `swim`, with `hat=swim` and goggles. This one works for `kid` too, and the cap for `penda` |
 | Seasons | `summer` `knit` `parka` `raincoat` `trench` |
 
-New hats: `hat=chef`, `beanie`, `cap`, `hardhat`, `headband` and `swim`.
+New hats: `hat=chef`, `beanie`, `cap`, `kidcap` (a child's orange one), `hardhat`, `headband`, `swim`, `police`, `driver`, `kerchief` (tied at the back, for kitchens) and `wabou` (an old restaurant's round cap). `hat=bare` takes off a clerk's own cap, and `hat=bedhair` is for somebody who has just got up.
 
 ## Showing people well
 

@@ -121,7 +121,7 @@ clerk 80 happy pose=bow wear=suit
 clerk laugh pose=none
 サカイ> … あか ！ | ...{あか Red}!
 * sound sparkle
-&= oops | いない ？ | Not Here? | If nobody was there, who said "not here"? Sakai thought about that all night.
+&= oops for=2 | いない ？ | Not Here? | If nobody was there, who said "not here"? Sakai thought about that all night.
 ^ 「 いない よ 。 」 … だれ ！ ？
 [museum wide] Sakai stares at the yellow picture and sweats. The chameleon is hiding again, apart from one eye.
 + x0nightpane 318 124 92 back

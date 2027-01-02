@@ -65,6 +65,10 @@
 @ word 違反[いはん] | breaking a rule
 @ word 八年間[はちねんかん] | for eight years
 @ word とは | (something like) "..."
+@ word とおり | just as, exactly as
+@ word みなかった | never tried (〜てみる, to try doing)
+@ word ポスト | a mailbox
+@ word 聞[き]かせて | letting (me) hear
 [xn2town wide] A small town's main street on a bright morning. By the crossing, Hamano, the crossing guard, holds up a yellow flag. Kuze walks up, smiling.
 * clock 8:14
 * noise birds
@@ -81,6 +85,7 @@ hamano plain
 [xn2town mid] Hamano's smile has switched off, like a light. Kuze is waiting for the rest of the word.
 hamano 92 plain wear=hivis hat=cap
 kuze 248 puzzled
+* mark stop
 久世> … 「 おは 」 ？ | ..."Good mor..."?
 浜野> 八時[はちじ] 十五分[じゅうごふん] に なりました=なる ので 、 失礼[しつれい] します=する 。 | It's 8:15, so if you'll excuse me.
 * wait .6
@@ -139,7 +144,7 @@ kuze 248 puzzled
 町長> では 、 なぜ 町[まち] が 止[と]まって=止まる いる ！ | Then why has the town ground to a halt?!
 * wait .6
 kuze plain
-久世> … 契約[けいやく] どおり に 働[はたら]いた=働く だけ で 止[と]まる ん だ と したら=知る 、 今[いま] まで 、 何[なに] で 動[うご]いて=動く いた=いる ん でしょう 。 | ...If all it takes to stop a town is people doing what's in their contracts, what's been keeping it going until now?
+久世> … 契約[けいやく] どおり に 働[はたら]いた=働く だけ で 止[と]まる ん だ と したら=する 、 今[いま] まで 、 何[なに] で 動[うご]いて=動く いた=いる ん でしょう 。 | ...If all it takes to stop a town is people doing what's in their contracts, what's been keeping it going until now?
 * mark question
 * wait 1.2
 mayor puzzled
@@ -149,7 +154,7 @@ mayor puzzled
 ^ だれ も 仕事[しごと] を 休[やす]んで いません 。 ただ 、 待[ま]つ 、 謝[あやま]る 、 最後[さいご] まで 挨拶[あいさつ] する など 、 契約書[けいやくしょ] に 書[か]いて いない こと を 、 しなく なった の です 。
 % それ は 、 業務[ぎょうむ] です か | Is That a Work Question?
 [library wide] The town library. Tachikawa, the librarian, stands very straight behind a desk. Kuze comes in quietly.
-* clock 11:30
+* clock 12:00
 * noise none
 + desk 236 168 104
 nur 236 plain
@@ -163,7 +168,7 @@ kuze 60 plain from=left by=walk
 [library mid] Kuze puts both hands together. Tachikawa doesn't look up.
 kuze 92 sweat pray
 nur 248 plain
-久世> 実[じつ] は 、 少[すこ]し 聞[き]かせて=聞く いただきたい=いただく こと が ある ん です が 。 | Actually, there's something I'd like to ask you about.
+久世> 実[じつ] は 、 少[すこ]し 聞[き]かせて=聞かせる いただきたい=いただく こと が ある ん です が 。 | Actually, there's something I'd like to ask you about.
 * mark ask
 ?> 立川 | それ は 、 業務[ぎょうむ] に 関[かん]する ご質問[しつもん] でしょうか 。 | Would that be a question about my work? | 久世
 - right | いいえ 。 役場[やくば] の 人間[にんげん] と して で は なく 、 一人[ひとり] の 町民[ちょうみん] と して 、 伺[うかが]いたい=伺う ん です 。 | No. I'm not asking as somebody from the town hall. I'd like to ask as one person in this town.
@@ -176,23 +181,23 @@ nur 248 plain
 立川> … では 、 昼休[ひるやす]み です から 、 個人[こじん] と して お答[こた]え します=する 。 だれ も 、 怒[おこ]って=怒る いる わけ で は ありません 。 読[よ]んだ=読む だけ です 。 | ...Well, it's my lunch break, so I'll answer as myself. It's not that anybody's angry. We just read something.
 久世> 読[よ]んだ=読む って 、 何[なに] を 。 | Read what?
 * sound paper
-[tabletop close] A contract, with two short lines: when, and where. The last word, "that is all", is marked in yellow.
-+ xn2contract 170 102 150
+[tabletop close] The librarian's own contract, with two short lines: when, and what. The last word, "that is all", is marked in yellow.
++ xn2contractl 170 102 150
 * mark yellow
-立川> 昨日[きのう] 、 働[はたら]いて=働く いる 人[ひと] 全員[ぜんいん] に 、 自分[じぶん] の 契約書[けいやくしょ] の コピー が 届[とど]いた=届く ん です 。 差出人[さしだしにん] の 名前[なまえ] は 、 ありません でした 。 | Yesterday, everybody who works here got a copy of their own contract. There was no sender's name. | off
+立川> 昨日[きのう] 、 働[はたら]いて=働く いる 人[ひと] 全員[ぜんいん] の ポスト に 、 自分[じぶん] の 契約書[けいやくしょ] の コピー が 入[はい]って=入る いた=いる ん です 。 差出人[さしだしにん] の 名前[なまえ] は 、 ありません でした 。 | Yesterday, everybody who works here found a copy of their own contract in the mailbox. There was no sender's name. | off
 久世> 「 以上[いじょう] 」 に 、 黄色[きいろ]い 線[せん] … 。 これ だけ です か 。 | A yellow line on "that is all"... Is that it? | off
 立川> ええ 。 これ だけ です 。 | Yes. That is all. | off
 * wait 1
-[library close] Kuze, reading, with the smile gone from their face.
+[library close] Kuze, thinking back, with the smile gone from their face.
 kuze C plain
-久世> 浜野[はまの]さん の 契約[けいやく] は 、 四十五分[よんじゅうごふん] 。 でも 、 あの 人[ひと] は 、 毎日[まいにち] … 昼[ひる] まで 、 あそこ に 立[た]って=立つ いる 。 | Hamano's contract is for forty-five minutes. But every day, she's standing out there... until noon. | think
+久世> 浜野[はまの]さん の 契約[けいやく] は 、 朝[あさ] の 四十五分[よんじゅうごふん] だけ 。 でも 、 あの 人[ひと] は 、 毎日[まいにち] … 昼[ひる] まで 、 あそこ に 立[た]って=立つ いる 。 | Hamano's contract is only for forty-five minutes in the morning. But every day, she's standing out there... until noon. | think
 kuze sad
-久世> 知[し]って=知る いた=いる はず な の に 、 一度[いちど] も 、 考[かんが]えて=考える みなかった=見る 。 | I must have known that. And I never once thought about it. | think
+久世> 知[し]って=知る いた=いる はず な の に 、 一度[いちど] も 、 考[かんが]えて=考える みなかった=みる 。 | I must have known that. And I never once thought about it. | think
 * sound heartbeat
 * wait 1.2
 % ふつう の 昼休[ひるやす]み | A Perfectly Ordinary Lunch Break
 [xn2town wide] Hoshino and Hamano sit side by side on a bench in the sun, eating rice balls. Kuze comes along the street.
-* clock 12:35
+* clock 13:10
 * noise birds
 + bench 236 190 110 back
 amara 210 happy pose=sit hold=onigiri,r wear=station hat=rail
@@ -205,7 +210,7 @@ kuze 40 puzzled from=left by=walk
 kuze shock
 * wait .8
 久世> え 、 いつも は … ？ | What, so normally...?
-星野> 運転席[うんてんせき] で 、 立[た]った=立つ まま 。 遅[おく]れて=遅れる くる お客[きゃく]さん を 、 待[ま]ち=待つ ながら 。 | On my feet, by the driver's seat. While I waited for people who were running late.
+星野> 運転席[うんてんせき] の 横[よこ] で 、 立[た]った=立つ まま 。 遅[おく]れて=遅れる くる お客[きゃく]さん を 、 待[ま]ち=待つ ながら 。 | On my feet, by the driver's seat. While I waited for people who were running late.
 * wait .6
 kuze sad
 久世> … それ 、 私[わたし] です ね 。 | ...That's me, isn't it?
@@ -245,13 +250,13 @@ kuze 232 sweat
 ?> 町長 | 元[もと] どおり に しろ=する と 命令[めいれい] すれば=する 、 済[す]む 話[はなし] じゃ ない の か 。 | Can't I just order them to go back to normal? Wouldn't that settle it? | 久世
 - right | 命令[めいれい] した=する ところ で 、 元[もと] に は 戻[もど]りません=戻る 。 まず 、 今[いま] まで の お礼[れい] を 言[い]う べき で は ない でしょうか 。 | Even if you order them, it won't go back to how it was. Shouldn't we start by thanking them for everything up to now?
 - near | 命令[めいれい] で 済[す]む なら 、 それ に 越[こ]した こと は ありません が … 。 | If an order would settle it, then of course that would be ideal, but... | 「 越[こ]した こと は ない 」 ？ つまり 、 命令[めいれい] が 一番[いちばん] いい ん だ な ！ | "Ideal"? So you're saying an order is best!
-- wrong | おっしゃる とおり=通る です 。 できる だけ 、 強[つよ]い 言葉[ことば] で お願[ねが]いします 。 | You're absolutely right. Please make it as strong as you can. | よし ！ では 、 「 自分[じぶん] から 進[すす]んで=進む 、 親切[しんせつ] に しろ=する 」 と 命令[めいれい] しよう=する ！ | Good! Then I'll order them to be kind of their own free will!
+- wrong | おっしゃる とおり です 。 できる だけ 、 強[つよ]い 言葉[ことば] で お願[ねが]いします 。 | You're absolutely right. Please make it as strong as you can. | よし ！ では 、 「 自分[じぶん] から 進[すす]んで=進む 、 親切[しんせつ] に しろ=する 」 と 命令[めいれい] しよう=する ！ | Good! Then I'll order them to be kind of their own free will!
 &= good | 最後[さいご] まで 言[い]えなかった お礼[れい] | Almost a Thank-You | 〜たところで means "even if you do, it won't help". 〜べきではないでしょうか is how you tell a boss what to do while seeming to ask.
 ^ 「 命令[めいれい] した ところ で 」 の 後[あと] に は 、 「 意味[いみ] が ない 」 と いう 内容[ないよう] が 来[き]ます 。 「 〜べき で は ない でしょうか 」 は 、 質問[しつもん] の 形[かたち] で 、 目上[めうえ] の 人[ひと] に 意見[いけん] を 言[い]う 表現[ひょうげん] です 。
 [office mid] The mayor stands at a microphone, stiff as a post. Kuze nods at him.
 * clock 16:59
 * noise none
-+ mic 130 172 70
++ xn2micstand 140 200 88
 mayor 92 sweat
 kuze 248 happy
 * wait .6
@@ -270,7 +275,7 @@ mayor shock
 amara 110 plain wear=station hat=rail
 hamano 236 plain wear=hivis hat=cap
 * sound robot-beep
-町長> 命令[めいれい] です ！ 全員[ぜんいん] 、 自分[じぶん] から 進[すす]んで=進む 、 親切[しんせつ] に しなさい=知る ！ | This is an order! Everyone must be kind, of their own free will! | off
+町長> 命令[めいれい] です ！ 全員[ぜんいん] 、 自分[じぶん] から 進[すす]んで=進む 、 親切[しんせつ] に しなさい=する ！ | This is an order! Everyone must be kind, of their own free will! | off
 * wait 1.6
 星野> … 契約[けいやく] に 、 ありました=ある っけ 。 | ...Was that in yours?
 浜野> いいえ 。 | No.
@@ -324,11 +329,11 @@ kuze 170 shock hold=xn2contract,both
 * wait .6
 久世> この 一行[いちぎょう] を 消[け]した=消す の は … 私[わたし] だ 。 | The one who took this line out... was me.
 ? 浜野[はまの]さん が 「 おはようございます 」 を 途中[とちゅう] で やめた=やめる の は 、 なぜ です か 。 | 契約[けいやく] の 時間[じかん] が 、 ちょうど 終[お]わった=終わる から です 。 | 久世[くぜ] に 、 腹[はら] を 立[た]てて=立てる いた=いる から です 。 | 子供[こども] が 、 横断歩道[おうだんほどう] に 入[はい]った=入る から です 。
-= yellow | Her contract says 7:30 to 8:15. At 8:15 exactly, she was off duty, halfway through a word. | Why did Hamano stop in the middle of "good morning"?
+= stop | Her contract says 7:30 to 8:15. At 8:15 exactly, she was off duty, halfway through a word. | Why did Hamano stop in the middle of "good morning"?
 ^ 契約書[けいやくしょ] に は 「 八時[はちじ] 十五分[じゅうごふん] まで 」 と あります 。 八時[はちじ] 十五分[じゅうごふん] に なった ので 、 言葉[ことば] の 途中[とちゅう] でも やめました 。 怒[おこ]って いた わけ で は ありません 。
 ? 立川[たちかわ]さん に よる と 、 みんな が こう なった=なる きっかけ は 何[なん] です か 。 | だれ か から 、 自分[じぶん] の 契約書[けいやくしょ] の コピー が 届[とど]いた=届く こと です 。 | 町長[ちょうちょう] が 、 給料[きゅうりょう] を 下[さ]げた=下げる こと です 。 | みんな で 集[あつ]まって=集まる 、 ストライキ を 決[き]めた=決める こと です 。
 = yellow | A copy of their own contract, no sender, and one yellow line on the last word: that is all. | According to Tachikawa, what started all this?
-^ 前[まえ] の 日[ひ] に 、 差出人[さしだしにん] の 名前[なまえ] が ない 契約書[けいやくしょ] の コピー が 、 全員[ぜんいん] に 届[とど]きました 。 「 以上[いじょう] 」 と いう 言葉[ことば] に だけ 、 黄色[きいろ]い 線[せん] が ありました 。
+^ 前[まえ] の 日[ひ] に 、 差出人[さしだしにん] の 名前[なまえ] が ない 契約書[けいやくしょ] の コピー が 、 全員[ぜんいん] の ポスト に 入[はい]って いました 。 「 以上[いじょう] 」 と いう 言葉[ことば] に だけ 、 黄色[きいろ]い 線[せん] が ありました 。
 ? 久世[くぜ] が 町長[ちょうちょう] に 言[い]った=言う 、 「 今[いま] まで 、 何[なに] で 動[うご]いて=動く いた=いる ん でしょう 」 は 、 何[なに] を 言[い]いたい=言う の です か 。 | 町[まち] は 、 契約[けいやく] に ない 親切[しんせつ] に 支[ささ]えられて=支える いた=いる と いう こと です 。 | 町[まち] の バス が 、 古[ふる]すぎる と いう こと です 。 | 町長[ちょうちょう] の おかげ で 、 うまく いって いた=いる と いう こと です 。
 = question | It sounds like a question, but it's a point. If the contracts alone can't run the town, something else was doing it, and nobody was paying for it. | What is Kuze getting at with "what's been keeping it going until now"?
 ^ 質問[しつもん] の 形[かたち] です が 、 答[こた]え を 聞[き]きたい の で は ありません 。 契約[けいやく] だけ で 止[と]まる なら 、 今[いま] まで は 、 だれ か の 親切[しんせつ] で 動[うご]いて いた はず だ 、 と 言[い]って いる の です 。
