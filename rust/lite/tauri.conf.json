@@ -5,6 +5,7 @@
   "app": { "windows": [], "withGlobalTauri": false, "security": { "capabilities": [] } },
   "bundle": {
     "active": true,
+    "useLocalToolsDir": true,
     "targets": ["app", "dmg", "nsis", "deb", "appimage"],
     "category": "Education",
     "copyright": "Copyright the Kakueki contributors",

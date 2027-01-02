@@ -51,9 +51,9 @@ fn main() {
         .plugin(tauri_plugin_single_instance::init(|app, _, _| show(app)))
         .register_asynchronous_uri_scheme_protocol(SCHEME, |c, r, to| { let app = c.app_handle().clone(); serve(&app, &r, move |a| to.respond(a)); })
         .on_menu_event(|app, e| menu::chosen(app, e.id().as_ref()))
-        .setup(move |app| { if let Err(e) = start(app.handle(), home) { sorry("Kakueki Lite couldn't start", &e.to_string()); app.handle().exit(1); } Ok(()) })
+        .setup(move |app| { if let Err(e) = start(app.handle(), home) { sorry("Kakueki Lite couldn't start", &e.to_string()); end(app.handle(), 1) } Ok(()) })
         .build(made);
-    match app { Ok(app) => app.run(|_, _e| { #[cfg(all(windows, feature = "drive"))] drive::ending(&_e); }), Err(e) => { sorry("Kakueki Lite couldn't start", &e.to_string()); std::process::exit(1) } }
+    match app { Ok(app) => app.run(|_, _| {}), Err(e) => { sorry("Kakueki Lite couldn't start", &e.to_string()); std::process::exit(1) } }
 }
 /// The folder for this copy's data, and if it's one of its own. Only a portable copy that can't keep its data has to ask.
 fn where_to_keep() -> (PathBuf, bool) {
@@ -71,10 +71,14 @@ fn random() -> u128 { let mut b = [0; 16]; getrandom::fill(&mut b).expect("This 
 
 fn show(app: &AppHandle) { if let Some(w) = app.get_webview_window(MAIN) { let _ = w.unminimize(); let _ = w.show(); let _ = w.set_focus(); } }
 
+/// On Windows, Tauri only stops once Windows has asked it to repaint, and with no window that may never come. Lite would stay open unseen, and opening it again would do nothing. So it stops by itself if Tauri hasn't.
+fn quit(app: &AppHandle) { app.exit(0); #[cfg(windows)] thread::spawn(|| { thread::sleep(Duration::from_secs(1)); std::process::exit(0) }); }
+/// For when there's no window yet.
+fn end(app: &AppHandle, code: i32) -> ! { app.cleanup_before_exit(); std::process::exit(code) }
 fn start(app: &AppHandle, home: PathBuf) -> Result<(), AnyError> {
     fs::create_dir_all(&home)?; let _ = fs::remove_dir_all(home.join(WAITING)); let notes = kept(&home);
     if tauri::webview_version().is_err() {
-        if ask(Kind::Error, "Kakueki Lite needs one more part", "This computer doesn't have the web engine that Kakueki shows its pages with. On Windows it's Microsoft's WebView2, which is free. Install it, then open Kakueki Lite again.", if cfg!(windows) { &["Get WebView2", "Quit"] } else { &["Quit"] }) == 0 && cfg!(windows) { browse("https://developer.microsoft.com/microsoft-edge/webview2/"); } app.exit(0); return Ok(());
+        if ask(Kind::Error, "Kakueki Lite needs one more part", "This computer doesn't have the web engine that Kakueki shows its pages with. On Windows it's Microsoft's WebView2, which is free. Install it, then open Kakueki Lite again.", if cfg!(windows) { &["Get WebView2", "Quit"] } else { &["Quit"] }) == 0 && cfg!(windows) { browse("https://developer.microsoft.com/microsoft-edge/webview2/"); } end(app, 0)
     }
     app.manage(App { home, notes: Mutex::new(notes), now: Mutex::new(Now::Connect(None)), key: format!("{:032x}", random()), loads: AtomicU64::new(0), moves: AtomicU64::new(0), no_mic: AtomicBool::new(false), reached: AtomicBool::new(false), again: AtomicU32::new(0), links: Budget::new(), files: Budget::new(), saving: Mutex::default() }); app.manage(Device::new(may::Lite(app.clone())));
     app.set_menu(menu::build(app, false)?)?; window(app)
@@ -224,7 +228,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     let (w2, app2) = (w.clone(), app.clone());
     w.on_window_event(move |e| match e {
         WindowEvent::Moved(_) | WindowEvent::Resized(_) => { let (w, n) = (w2.clone(), app2.state::<App>().moves.fetch_add(1, SeqCst) + 1); thread::spawn(move || { thread::sleep(Duration::from_millis(400)); if w.state::<App>().moves.load(SeqCst) == n { keep_place(&w); } }); }
-        WindowEvent::CloseRequested { .. } => keep_place(&w2), WindowEvent::Destroyed => app2.exit(0), _ => {}
+        WindowEvent::CloseRequested { .. } => keep_place(&w2), WindowEvent::Destroyed => quit(&app2), _ => {}
     });
     Ok(())
 }

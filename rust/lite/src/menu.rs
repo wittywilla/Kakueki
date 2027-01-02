@@ -1,5 +1,5 @@
 //! The menu. What needs a server's page is grey while there isn't one.
-use crate::{App, MAIN, choose, desk, reload, show};
+use crate::{App, MAIN, choose, desk, quit, reload, show};
 use tauri::{AppHandle, Manager, Wry, menu::{AboutMetadataBuilder, Menu, MenuItemBuilder as Item, PredefinedMenuItem as Ready, Submenu, SubmenuBuilder}};
 
 const REPO: &str = "https://github.com/wittywilla/Kakueki";
@@ -24,7 +24,7 @@ pub fn build(app: &AppHandle, open: bool) -> tauri::Result<Menu<Wry>> {
 pub fn chosen(app: &AppHandle, id: &str) {
     let Some(w) = app.get_webview_window(MAIN) else { return }; let go = |hash: &str| if app.state::<App>().open().is_some() { show(app); let _ = w.eval(format!("location.hash='{hash}'")); };
     match id {
-        "settings" => go("#/settings"), "home" => go("#/"), "server" => { show(app); choose(app, None); } "quit" => app.exit(0), "reload" => reload(app), "size-0" => size(app, None), "size-up" => size(app, Some(1)), "size-down" => size(app, Some(-1)), "full" => { let _ = w.set_fullscreen(!w.is_fullscreen().unwrap_or(false)); }
+        "settings" => go("#/settings"), "home" => go("#/"), "server" => { show(app); choose(app, None); } "quit" => quit(app), "reload" => reload(app), "size-0" => size(app, None), "size-up" => size(app, Some(1)), "size-down" => size(app, Some(-1)), "full" => { let _ = w.set_fullscreen(!w.is_fullscreen().unwrap_or(false)); }
         "guide" => desk::browse(&format!("{REPO}/blob/alpha/docs/GUIDE.md")), "connecting" => desk::browse(&format!("{REPO}/blob/alpha/docs/CONNECT.md")), "new" | "full-app" => desk::browse(&format!("{REPO}/releases")), "problems" => desk::browse(&format!("{REPO}/issues")), _ => {}
     }
 }

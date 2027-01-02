@@ -27,12 +27,6 @@ pub fn start(w: &WebviewWindow) {
     async_runtime::spawn(async move { let l = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.unwrap(); axum::serve(l, app).await.unwrap(); });
 }
 
-/// Tauri only stops after Windows asks it to repaint. Over a connection with no screen that never happens, so a test build stops by itself, and says so.
-#[cfg(windows)] pub fn ending(e: &tauri::RunEvent) {
-    static TURNS: AtomicU64 = AtomicU64::new(0);
-    match e { tauri::RunEvent::MainEventsCleared => { TURNS.fetch_add(1, Ordering::Relaxed); } tauri::RunEvent::ExitRequested { .. } => { thread::spawn(|| { thread::sleep(Duration::from_secs(2)); eprintln!("Stopped without Windows' help, after {} repaints.", TURNS.load(Ordering::Relaxed)); std::process::exit(0); }); } _ => {} }
-}
-
 fn eval(w: &WebviewWindow, code: String) -> Result<String, String> { let (tx, rx) = mpsc::channel(); w.eval_with_callback(code, move |s| { let _ = tx.send(s); }).map_err(|e| e.to_string())?; rx.recv_timeout(Duration::from_secs(5)).map_err(|e| e.to_string()) }
 /// Runs an expression in the page, waits for it if it's a promise, and gives back {"v": …} or {"e": …}.
 async fn js(State(w): State<WebviewWindow>, code: Bytes) -> (StatusCode, String) {
