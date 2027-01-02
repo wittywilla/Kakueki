@@ -201,7 +201,7 @@ Your accounts, progress, lesson changes and imported lists are all in one data f
 
 To restore, stop the server, replace the whole data folder with your copy, and start the server.
 
-**Export my data** in the app's settings saves one person's progress as a file to keep. A server can't load that file back in, so it doesn't replace a backup. The [phone and tablet app](MOBILE.md#keep-your-progress-safe) with everything inside is different: there, **Restore my data** brings it back.
+**Export my data** in the app's settings saves one person's progress as a file to keep. **Load progress** can add what they learned to an account again, but not their points, stamps or test results, so it doesn't replace a backup. The [phone and tablet app](MOBILE.md#keep-your-progress-safe) with everything inside is different: there, **Restore my data** brings it back.
 
 ### systemd
 
