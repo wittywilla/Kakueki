@@ -7,6 +7,7 @@ import { foodArt, foodShapes } from './food-stamps.js';
 import { gesturesArt, gesturesShapes } from './gestures-stamps.js';
 import { rideStamps, rideShapes } from './ride-stamps.js';
 import { outingArt, outingShapes } from './outing-stamps.js';
+import { heartArt, heartShapes } from './heart-stamps.js';
 import { vendingArt, vendingShapes } from './vending-stamps.js';
 const P = '#FFFBF0', I = 'currentColor';
 const mode = m => (m === 'ink' ? `fill="${I}"` : m === 'wash' ? `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round"` : m === 'cut' ? `fill="${P}"` : `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"`);
@@ -139,6 +140,7 @@ Object.assign(SHAPE, dailyShapes({ poly, wavy, soft }));
 for (const s of SETS) if (s.stamps) { Object.assign(ART, s.stamps.art({ D, C, E, R, L, T, P, at, tilt, who, pair, heart, star, tick, cross, ask, coin, say, burst, steam, bag, bin, moon, sun })); Object.assign(SHAPE, s.stamps.shapes({ poly, wavy, soft })); }
 Object.assign(ART, rideStamps({ D, C, E, R, L, T, P, at, tilt, who, heart, star, tick, cross, rain, zzz, ask, coin, burst, card, clock, phone, paper, sign, bus, hill, box, waves, brolly })); Object.assign(SHAPE, rideShapes({ wavy, soft, poly }));
 Object.assign(SHAPE, outingShapes({ poly, wavy, soft }));
+Object.assign(ART, heartArt({ D, C, E, R, L, T, P, at, tilt, who, pair, heart, star, note, door, clock, cup, brolly, rain, sun, say, paper, steam, tick })); Object.assign(SHAPE, heartShapes({ poly, wavy, soft }));
 Object.assign(ART, vendingArt({ D, C, E, R, L, T, at, tilt, who, heart, tick, cross, phone, paper, train, cup, brolly, bowl, clock, star, steam, coin, burst, ask, rain }));
 Object.assign(SHAPE, vendingShapes({ poly, wavy, soft }));
 const INKS = ['#B3352B', '#0B6291', '#7A4FB0', '#1F7A4A'], outline = (f, k) => { let d = ''; for (let i = 0; i < 144; i++) { const a = i * Math.PI / 72, r = f(a) * k; d += `${i ? 'L' : 'M'}${(50 + r * Math.sin(a)).toFixed(1)} ${(50 - r * Math.cos(a)).toFixed(1)}`; } return d + 'z'; };
