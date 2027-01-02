@@ -4,6 +4,9 @@ import { parseTokens, plain, hasJapanese } from './text.js';
 import { questTiles, stampPic } from './scenes.js';
 import { howEarned } from './stamps.js';
 import { mangaTiles } from './manga.js';
+import { animePage } from './anime-library.js';
+import { onlyJa } from './anime-ja.js';
+import { W, TABS_JA } from './anime-words.js';
 import { mike } from './mascot.js';
 import { everyone } from './react.js';
 import { talkShelves, talkTotal } from './talks.js';
@@ -24,10 +27,15 @@ export function rank(j) {
   const prev = S.content.journeys.find(x => x.next === j.id && x.kind === j.kind), own = j.level * 1000 + wordsIn(j).length, r = prev && prev !== j ? Math.max(own, rank(prev) + .01) : own; ranks.set(j, r); return r;
 }
 export const helpFor = j => { const like = S.content.journeys.filter(x => x.kind === j.kind && x.level === j.level).sort((a, b) => rank(a) - rank(b)); return helpAt(like.indexOf(j), like.length); };
-export function libraryPage(page, tab = 'stories') {
+const TABS = [['stories', 'Stories'], ['talks', 'Conversations'], ['radio', 'Radio'], ['news', 'Newspaper'], ['manga', 'Manga'], ['anime', 'Anime'], ['quests', 'Side quests'], ['stamps', 'Stamps']];
+const tabsFor = (tab, ja) => h('nav.subtabs', { 'aria-label': 'Library' }, TABS.map(([id, t]) => h('a', { href: '#/library/' + id, 'aria-current': tab === id ? 'page' : null }, ja ? jp(TABS_JA[id]) : t)));
+// The top of the anime page. It's built again when the language changes.
+const animeTop = () => [h('header.phero.awhero', h('div', h('h1', W('title')), h('p.muted', W('intro'))), mike('love', 84)), tabsFor('anime', onlyJa())];
+export function libraryPage(page, tab = 'stories', where) {
+  if (tab === 'anime') return animePage(page, animeTop, where);
   const js = S.content.journeys, stories = js.filter(j => j.kind === 'story').sort((a, b) => rank(a) - rank(b)), quests = js.filter(j => j.kind === 'quest').sort((a, b) => rank(a) - rank(b));
   const cardOf = j => { const r = readable(j); return h('a.book', { href: '#/read/' + j.id, 'data-level': j.level }, h('span.cover', { lang: 'ja', 'aria-hidden': 'true' }, j.kana), h('span', h('strong', { lang: 'ja' }, j.title), h('span', j.en), h('small', j.place), h('span.know', h('i', { style: `width:${r * 100}%` })), h('small', helpFor(j) === 'word' && h('b.lit', 'Words light up'), `You know ${pct(r)} of the words${done(j.id) ? ' · Finished' : ''}`))); };
-  const tabs = h('nav.subtabs', { 'aria-label': 'Library' }, [['stories', 'Stories'], ['talks', 'Conversations'], ['radio', 'Radio'], ['news', 'Newspaper'], ['manga', 'Manga'], ['quests', 'Side quests'], ['stamps', 'Stamps']].map(([id, t]) => h('a', { href: id === 'stamps' ? '#/stamps' : '#/library/' + id, 'aria-current': tab === id ? 'page' : null }, t)));
+  const tabs = tabsFor(tab);
   const intro = { stories: ['車内文庫', 'Stories', 'Read real stories from day one. Stuck on a word? Just tap it.', 'happy', 'Shanai Bunko'], quests: ['途中下車', 'Side quests', 'Hop off the train and get things done in Japanese. Every ending has its own stamp.', 'surprised', 'Tochū Gesha'], manga: ['漫画', 'Manga', 'Silly comics, from two panels to a whole story. Tap any word to look it up, even the sound effects.', 'love', 'Manga'] }[tab] || { talks: ['駅の会話', 'Conversations', `Listen, read, then take your part. You can handle ${talkTotal()[0]} of ${talkTotal()[1]} situations so far.`, 'happy', 'Eki no kaiwa'], radio: ['駅前ラジオ', 'Ekimae Radio', 'Short programmes from a tiny studio by the station. Listen first, and read only when you want to.', 'wave', 'Ekimae Rajio'], news: ['駅前新聞', 'Newspaper', 'Short articles on eight topics, each at every level. Read one, answer a few questions, then say what you think.', 'think', 'Ekimae Shimbun'] }[tab];
   fill(page, h('header.phero', h('div', h('p.kicker', h('span', { lang: 'ja' }, intro[0]), ' ' + intro[4]), h('h1', intro[1]), h('p.muted', intro[2])), mike(intro[3], 104)), tabs,
     tab === 'manga' ? mangaTiles() : tab === 'talks' ? talkShelves() : tab === 'radio' ? radioShelves() : tab === 'news' ? newsShelves() : [tab === 'quests' && h('section', h('h2', 'Animated quests'), h('p.muted', 'Shop, catch trains and see how things turn out. There\'s more than one ending, so go back as often as you like.'), h('div.tiles', questTiles())), tab === 'quests' && h('h2', 'Reading quests'), h('div.books', (tab === 'quests' ? quests : stories).map(cardOf))]);

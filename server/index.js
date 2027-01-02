@@ -24,6 +24,8 @@ import { keepLog } from './log.js';
 import { grade, strip } from './exam.js';
 import * as express from '../client/express-host.js';
 import { MANGA } from '../client/manga-data.js';
+import { ANIME } from '../client/anime-list.js';
+import { rowOf, shape, AT_ONCE, MOST_WATCHED } from '../client/watched-rules.js';
 import { QUESTS } from '../client/quests.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../client/shop.js';
 
@@ -98,7 +100,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       recall: { n: seen.n, ok: seen.ok || 0 },
       reviews: sql('SELECT ts, skill, gap, rating FROM reviews WHERE user=? AND ts>? ORDER BY ts').all(user.id, now - 120 * DAY).map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]),
       journeys: Object.fromEntries(sql('SELECT * FROM journeys WHERE user=?').all(user.id).map(j => [j.id, { best: j.best, total: j.total, times: j.times }])),
-      scenes: scenesOf(user.id), express: express.medals(bestsOf(user.id)), courseError, ...stamps.show(user.id), ...(newStamps.length && { newStamps }),
+      scenes: scenesOf(user.id), watched: shape(watchedOf(user.id)), express: express.medals(bestsOf(user.id)), courseError, ...stamps.show(user.id), ...(newStamps.length && { newStamps }),
       writing: Object.fromEntries(sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id).map(({ item, ...w }) => [item, w])),
       exams: sql('SELECT id,level,ts,seconds,result FROM exams WHERE user=? ORDER BY ts DESC LIMIT 50').all(user.id).map(e => { const r = JSON.parse(e.result); return { id: e.id, level: e.level, ts: e.ts, seconds: e.seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(d => !d.ok).map(d => d.id) }; }),
       examInfo: Object.fromEntries(LEVELS.map(l => [l, (content.exams[l] || []).reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
@@ -108,6 +110,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, stamps, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
+  const watchedOf = id => sql('SELECT id,what,v,ts FROM watched WHERE user=? ORDER BY id,what').all(id).map(r => ({ ...r, v: JSON.parse(r.v) }));
   const examOf = level => (LEVELS.includes(level) ? content.exams[level] : null);
   // Express challenges: the rules are in client/express-rules.js, and what happens at the start and the finish in client/express-host.js.
   const bestRow = r => r && { ...r, splits: JSON.parse(r.splits) }, bestsOf = u => sql('SELECT scope,tier,even,final,par,splits,board,runs,last FROM express WHERE user=? ORDER BY scope').all(u).map(bestRow), runRow = r => r && { ...r, spec: JSON.parse(r.spec), result: JSON.parse(r.result) };
@@ -181,8 +184,17 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       });
       return { wallet: wallet(user.id) };
     },
+    // Marks on anime episodes, and where each was left. The newest choice wins, whichever device it came from. It never gives or takes points, stamps or answers.
+    'POST /api/watched': ({ user, body }) => {
+      const now = Date.now(), rows = (Array.isArray(body.rows) ? body.rows : []).slice(0, AT_ONCE).map(r => rowOf(r, now)).filter(Boolean);
+      tx(() => {
+        for (const r of rows) sql('INSERT INTO watched VALUES(?,?,?,?,?) ON CONFLICT DO UPDATE SET v=excluded.v, ts=excluded.ts WHERE excluded.ts>=watched.ts').run(user.id, r.id, r.what, JSON.stringify(r.v), r.ts);
+        if (sql('SELECT count(*) n FROM watched WHERE user=?').get(user.id).n > MOST_WATCHED) throw new Fail(413, 'That\'s more episodes than Kakueki can keep track of.');
+      });
+      const ids = new Set(rows.map(r => r.id)); return { now, watched: shape(watchedOf(user.id).filter(r => ids.has(r.id))) };
+    },
     'POST /api/scenes': ({ user, body }) => {
-      const q = QUESTS.find(x => x.id === body.id) || (spokenIds(content).includes(body.id) && { id: body.id, endings: { done: 1 } }) || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
+      const q = QUESTS.find(x => x.id === body.id) || (spokenIds(content).includes(body.id) && { id: body.id, endings: { done: 1 } }) || ANIME.filter(a => a.id === body.id).map(a => ({ id: a.id, endings: { good: 1, oops: 1 } }))[0] || MANGA.filter(m => m.id === body.id).map(m => ({ id: m.id, endings: m.pick ? Object.fromEntries(m.pick.options.map(o => [o.end, 1])) : { read: 1 } }))[0]; if (!q || !Object.hasOwn(q.endings, String(body.ending))) throw new Fail(404, 'No such ending.');
       tx(() => {
         sql('INSERT INTO scenes VALUES(?,?,?,1,?) ON CONFLICT DO UPDATE SET times=times+1, last=excluded.last').run(user.id, q.id, String(body.ending), Date.now());
         credit(user.id, `scene:${q.id}:${body.ending}`, EARN.ending); if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); }
@@ -234,7 +246,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     'GET /api/export': ({ user, res }) => {
       res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"');
-      return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id), ...stamps.carry(user.id) };
+      return { exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), watched: watchedOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id), ...stamps.carry(user.id) };
     },
   };
   // Anything that can earn a stamp says so in its answer, so the page can press it into the book there and then.

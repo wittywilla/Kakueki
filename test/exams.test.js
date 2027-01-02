@@ -1,6 +1,6 @@
 import { test } from 'node:test';
 import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs';
+import { readdirSync, readFileSync } from 'node:fs';
 
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
 const MINIMUM = { N5: 40, N4: 36, N3: 28, N2: 28, N1: 28 };
@@ -19,7 +19,7 @@ const ONLY = {
   utterance: ['N5', 'N4', 'N3'],
   'integrated-listening': ['N2', 'N1'],
 };
-// The full-length papers: every type in the order of the real test, with its number of questions.
+// Every paper after the first is full length: every type in the order of the real test, with its number of questions.
 const FULL = {
   N5: { 'kanji-reading': 7, orthography: 5, context: 6, paraphrase: 3, grammar: 9, composition: 4, 'text-grammar': 4,
     'short-passage': 3, 'mid-passage': 2, 'info-search': 1, task: 7, point: 6, utterance: 5, 'quick-response': 6 },
@@ -36,7 +36,9 @@ const FULL = {
 };
 const PAPERS = LEVELS.flatMap((level) => [
   { level, name: `${level} paper 1`, file: `${level.toLowerCase()}.json`, prefix: level.toLowerCase() },
-  { level, name: `${level} paper 2`, file: `${level.toLowerCase()}-2.json`, prefix: `${level.toLowerCase()}b`, full: FULL[level] },
+  ...readdirSync(new URL('../content/exams/', import.meta.url)).map((file) => file.match(/^(n\d)-(\d+)\.json$/))
+    .filter((m) => m && m[1].toUpperCase() === level).sort((a, b) => a[2] - b[2])
+    .map(([file, , n]) => ({ level, name: `${level} paper ${n}`, file, prefix: level.toLowerCase() + String.fromCharCode(96 + Number(n)), full: FULL[level] })),
 ]);
 const THREE_OPTIONS = ['utterance', 'quick-response'];
 const SPOKEN = ['utterance', 'quick-response', 'gist'];

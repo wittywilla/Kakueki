@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { REACTIONS, SETS, choose, feeling, face, readFace } from '../client/react.js';
+import { REACTIONS, SETS, choose, feeling, face, readFace, handsFull } from '../client/react.js';
 import { animal, frame } from '../client/art.js';
 import { sitDown, nextMove } from '../client/riders.js';
 import { parseTalks } from '../server/talks.js';
@@ -39,4 +39,8 @@ test('nobody walks into a place that\'s taken', () => {
   const spots = [47, 132, 217], a = { spot: 0 }, b = { spot: 1 }, kinds = new Set();
   for (let i = 0; i < 400; i++) { const [what, to] = nextMove(a, [a, b], spots); kinds.add(what); if (what === 'walk') assert.equal(to, 2); if (what === 'swap') assert.equal(to, b); } assert.deepEqual([...kinds].sort(), ['look', 'swap', 'walk']);
   b.busy = true; for (let i = 0; i < 200; i++) assert.notEqual(nextMove(a, [a, b], spots)[0], 'swap');
+});
+
+test('nobody waves, claps or cheers with their hands full', () => {
+  for (const k of Object.keys(REACTIONS)) { const full = handsFull(k, true); assert.ok(!REACTIONS[full].paws, k); assert.equal(handsFull(k, false), k); if (!REACTIONS[k].paws) assert.equal(full, k); }
 });

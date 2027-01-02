@@ -4,7 +4,7 @@ import { QUESTS } from './quests.js';
 import { MANGA } from './manga-data.js';
 import { lines as shapes, stampsOf, howEarned } from './stamps.js';
 import { PARTS, HOLDS } from './stamp-parts.js';
-import { arrange } from './stamp-draw.js';
+import { arrange, clashes } from './stamp-draw.js';
 import { picturesFor } from './stamp-topics.js';
 import { PART_WORDS, PART_MEANS, QUEST_WORDS, ENDINGS } from './stamp-words.js';
 import { ANIME_STAMPS } from './stamp-anime.js';
@@ -13,7 +13,7 @@ import { PLACE_STAMPS } from './stamp-places.js';
 import { bare } from './stamp-format.js';
 import { stopKey } from './stamp-rules.js';
 
-const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], LINE = { KANA: ['かな線[せん]', 'Kana Line', '#B02F63'], N5: ['N5線[せん]', 'N5 Line', '#1F7A4A'], N4: ['N4線[せん]', 'N4 Line', '#0B6291'], N3: ['N3線[せん]', 'N3 Line', '#8A5A00'], N2: ['N2線[せん]', 'N2 Line', '#6B4A9E'], N1: ['N1線[せん]', 'N1 Line', '#B3352B'], EK: ['駅前[えきまえ]', 'Ekimae', '#0F6E6E'], TK: ['東京線[とうきょうせん]', 'Tokyo Line', '#34495E'] };
+const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1']; export const LINE = { KANA: ['かな線[せん]', 'Kana Line', '#B02F63'], N5: ['N5線[せん]', 'N5 Line', '#1F7A4A'], N4: ['N4線[せん]', 'N4 Line', '#0B6291'], N3: ['N3線[せん]', 'N3 Line', '#8A5A00'], N2: ['N2線[せん]', 'N2 Line', '#6B4A9E'], N1: ['N1線[せん]', 'N1 Line', '#B3352B'], EK: ['駅前[えきまえ]', 'Ekimae', '#0F6E6E'], TK: ['東京線[とうきょうせん]', 'Tokyo Line', '#34495E'] };
 const INK = ['#B3352B', '#0B6291', '#1F7A4A', '#6B4A9E', '#B02F63', '#C2410C', '#0F6E6E', '#8A5A00', '#2B4A9B', '#7A5212', '#4D7C0F', '#34495E'];
 // Each section has its own family of outlines, so you can tell where a stamp is from before reading it.
 const LOOK = { lines: [['round', 'scallop', 'octagon', 'soft'], ['double', 'rails', 'beads']], talks: [['scallop', 'flower', 'round', 'clover'], ['double', 'single', 'dotted', 'beads']], stories: [['drop', 'soft', 'plum', 'shield'], ['double', 'single', 'beads', 'dashed']], radio: [['clover', 'round', 'wavy'], ['dotted', 'double', 'beads']], news: [['ticket', 'octagon', 'square'], ['double', 'single', 'thick']], manga: [['square', 'sun', 'ticket', 'wavy', 'hexagon', 'round'], ['thick', 'double', 'single', 'dashed']], tests: [['shield', 'hexagon', 'octagon'], ['double', 'beads', 'rails']], daily: [['plum', 'flower', 'sun', 'round'], ['double', 'beads', 'dotted']], days: [['flower', 'plum', 'scallop', 'drop'], ['double', 'beads', 'single']] };
@@ -75,6 +75,10 @@ function build(content) {
   for (const [on, ja, en, pics, story, secret] of DATES) { const [m, d] = on.split('-').map(Number); add({ id: 'day:' + on, section: 'days', group: m < 4 ? 'January to March' : m < 7 ? 'April to June' : m < 10 ? 'July to September' : 'October to December', ja, en, how: `Study on ${d} ${MONTH[m - 1]}, any year`, story, words: said(pics.split(' ')), from: '#/card', ...(secret && { secret: true }), earn: { when: 'date', on }, design: design('day:' + on, 'days', pics.split(' '), { bottom: `${d} ${cap(MONTH[m - 1])}` }) }); }
   for (const s of all) { const finish = FINISH(s); if (finish) { s.design.finish = finish; if (!s.design.drawn) s.design.border = finish === 'shimmer' ? 'stars' : finish === 'gold' ? 'lace' : s.design.border; } }
   for (const s of all) for (const p of s.design.parts || []) if (p.text && !HOLDS.includes(p.part)) delete p.text;
+  // An episode's pictures are placed by its writer. If they run into the words or each other, they're placed again here instead.
+  for (const s of all) if (s.section === 'anime' && s.design.parts?.length && clashes(s.design).length) s.design = { ...s.design, parts: s.design.parts.slice(0, 3).map(({ x, y, size, ...p }) => p) };
+  // A map fills its stamp and has a picture on top of it, so there only the picture has to keep clear of the words.
+  for (const s of all) if (s.section === 'places') for (let i = 0; i < 12 && clashes(s.design, { stack: true }).length; i++) s.design = { ...s.design, parts: s.design.parts.map((p, k) => (k ? { ...p, x: p.x + Math.sign(50 - p.x), y: p.y + Math.sign(50 - p.y), size: p.size - 3 } : p)) };
   for (const s of all) if (s.design.parts?.some(p => p.x === undefined)) s.design = arrange(s.design, shapes.seed(s.id) >>> 5);
   return all;
 }

@@ -1,0 +1,289 @@
+# a-n4-2 | N4 | 乗[の]らなかった=乗る 朝[あさ] | The Morning I Didn't Get On
+@ kind anime
+@ series the-next-platform-over 2
+@ subtitles on
+@ about Mei says she's off to work, but she never gets on the train. So one morning Mimi lets their own train go, and finds out who the funny boss is.
+@ stamp round dotted #0B6291 #A33A6B | 乗らなかった朝 | BENCH 7 | bench 50 58 130; bird 62 34 60 ink=2
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken U Ken
+@ word わざと | on purpose
+@ word 乗[の]らなかった | didn't get on
+@ word 乗[の]りませんでした | didn't get on
+@ word 乗[の]ります | will get on
+@ word ごゆっくり | take your time, enjoy your stay
+@ word 一番線[いちばんせん] | platform 1, track 1
+@ word 二十七分[にじゅうななふん] | twenty-seven minutes past
+@ word 七番[ななばん] | number seven
+@ word チュン | tweet
+@ word 忙[いそが]しかった | was busy
+@ word 楽[たの]しかった | was fun
+@ word ただいま | I'm home
+@ word おかえり | welcome home
+@ word もう一回[いっかい] | one more time
+@ word なくなります | will be gone
+@ word 見[み]えない | can't be seen
+@ word 閉[と]じられない | can't be closed
+@ word いた | was, were (people and animals)
+@ word おもしろい | funny, interesting
+@ word お昼[ひる]ご飯[はん] | lunch
+@ word 遠[とお]く | far away
+% わたし の 番[ばん] | My Turn
+[station wide time=dawn] The train waits with its doors open. Mimi stands in front of it with their bag, and doesn't move.
+* clock 8:12
+* noise platform
++ trainopen 250 160 100 back id=open
+mimi 150 plain hold=bag,l wear=scarf
+box> 一番線[いちばんせん] 、 ドア が 閉[し]まります=閉まる 。 | Platform 1. The doors are closing.
+mimi sweat
+* wait .6
+* sound doors
+* hide open
++ trainshut 250 160 100 back id=train
+* wait .5
+* sound leave
+* move train -460 160 in=2
+* noise none
+ミミ> … 行[い]って=行く しまった=しまう 。 | ...There it goes. | think
+mimi smug
+ミミ> わざと だ けど 。 | I did it on purpose, though. | think
+* titles
+[station wide] A member of the station staff runs up to Mimi.
+* clock none
+* noise platform
+* sound running
+mimi 110 plain hold=bag,l wear=scarf
+ken 225 shock from=right by=run wear=uniform hat=rail
+* react mimi surprised
+ケン> お客様[きゃくさま] ！ 大丈夫[だいじょうぶ] です か ！ | Are you all right?!
+?> ケン | 今[いま] の 電車[でんしゃ] 、 行[い]って=行く しまいました=しまう よ 。 | That train just left without you. | ミミ
+- right | 大丈夫[だいじょうぶ] です 。 次[つぎ] の に 乗[の]ります=乗る 。 | I'm fine. I'll take the next one.
+- near | 大丈夫[だいじょうぶ] です 。 前[まえ] の に 乗[の]ります=乗る 。 | I'm fine. I'll take the one before. | 前[まえ] の ？ もう 遠[とお]く です よ ！ | The one before? It's miles away by now!
+- wrong | 大丈夫[だいじょうぶ] です 。 電車[でんしゃ] は 嫌[きら]い です 。 | I'm fine. I hate trains. | え … ここ 、 駅[えき] です よ ？ | Um... you know this is a station?
+ken happy down,down
+ケン> わかりました=わかる 。 では 、 ごゆっくり ！ | All right. Enjoy your stay!
+* wait .8
+ken sweat head,down
+ケン> … 駅[えき] で 「 ごゆっくり 」 は 、 変[へん] です ね 。 | ...That's an odd thing to say at a station, isn't it?
+mimi puzzled
+* react mimi tilt
+* wait .6
+ken offR by=walk
+[station wide] Mimi hides behind a drinks machine. Their long ears stick out above it.
+mimi 150 smug
++ vending 150 132 124
+* wait .6
+ミミ> これ で 、 だれ に も 見[み]えない=見える 。 | Now nobody can see me. | think
+* react mimi proud
+* wait 1
+% 部長[ぶちょう] は だれ ？ | Who's the Boss?
+[platform wide] Across the tracks, Mei sits on a bench with the number seven on it. She's eating her lunch. A sparrow lands near her feet.
+* noise birds
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 eat pose=sit hold=bento,both,60 face=-1
++ bird -30 60 42 id=boss
+* move boss 104 178 in=1.4 by=arc
+! チュン
+mei happy
+メイ> あっ 、 おはよう ございます 、 部長[ぶちょう] ！ | Oh! Good morning, sir!
+[station close] Mimi's eyes are wide open.
+mimi C shock wear=scarf
+* wait .5
+ミミ> … 部長[ぶちょう] ？ | ...Sir? | think
+[platform wide] Mei leans down to the sparrow. The sparrow hops closer.
+* noise birds
++ bench 196 156 120 back
++ n4seven 246 128 90 back
++ bird 104 178 42 id=boss
+mei 196 plain pose=sit hold=bento,both,60 face=-1 lean=8
+* mark boss
+メイ> 部長[ぶちょう] 、 今日[きょう] の 会議[かいぎ] は 何時[なんじ] から です か 。 | What time's the meeting today, sir?
+* move boss 124 178 in=.5 by=arc
+! チュン チュン
+* wait .5
+mei laugh
+メイ> え ？ お昼[ひる]ご飯[はん] の 後[あと] ？ 部長[ぶちょう] 、 おもしろい です ね ！ | Huh? After lunch? You're so funny, sir!
+* react mei laugh
+[platform mid] The sparrow, very close. It looks extremely serious.
++ bird 170 128 330
+* wait .8
+ミミ> 部長[ぶちょう] は … 鳥[とり] だった 。 | The boss... was a bird. | think
+! チュン
+* wait .5
+[station mid] Mimi almost laughs. Then their face changes.
+mimi 170 laugh wear=scarf
+* react mimi laugh
+* wait 1
+mimi sad
+ミミ> おもしろい 。 でも 、 笑[わら]えない=笑う 。 | It's funny. But I can't laugh. | think
+[platform mid] Mei isn't smiling now. She's holding a form in both hands.
+* noise none
+mei 180 plain hold,hold hold=n4resume,both
+* sound paper
+* wait 1
+[tabletop mid] The form, close up. A pen is moving over it. Nothing is written beside "current job".
++ n4resume 150 100 250
++ pen 236 96 90 id=pen
+ミミ> ペン の 音[おと] が する 。 名前[なまえ] … 住所[じゅうしょ] … | I can hear a pen. Her name... her address... | think
+* move pen 222 140 in=1.2
+* wait .6
+ミミ> … あ 、 止[と]まった=止まる 。 | ...Oh. It stopped. | think
+* wait .6
+[platform mid] Mei lowers the form.
+mei 180 sad hold,hold hold=n4resume,both
+* camera in to=mei zoom=1.3 in=1.5
+* mark blank
+メイ> 「 今[いま] の 仕事[しごと] 」 … 。 何[なん] と 書[か]けば=書く いい の か な 。 | "Current job"... What am I supposed to write? | whisper
+[station close] Mimi presses both ears down with their hands.
+mimi C sad head,head ears=down wear=scarf
+ミミ> 聞[き]かない=聞く 方[ほう] が いい 。 でも 、 わたし の 耳[みみ] は 、 閉[と]じられない=閉じる 。 | I shouldn't be listening. But my ears don't close. | think
+% 見[み]つかった=見つかる ！ | Spotted!
+[platform wide] Mei looks up. Something across the tracks has caught her eye.
+* noise platform
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 130 plain
+* wait .6
+mei puzzled
+* react mei tilt
+メイ> … 耳[みみ] ？ | ...Ears? | whisper
+[station wide] Above the drinks machine, two long ears jump.
+mimi 150 shock
++ vending 150 132 124
+* react mimi surprised
+* sound boing
+* wait .8
+[platform wide] Mei holds up a piece of paper in both hands.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 130 shock hold,hold hold=memo,both
+?> メイ | ミミ ！ 仕事[しごと] は ？ | Mimi! What about work? | ミミ | write
+- right | 今日[きょう] は 休[やす]み です 。 | I'm off today.
+- near | 今日[きょう] は おやすみなさい 。 | Good night for today. | え 、 もう 寝[ね]る の ？ 朝[あさ] だ よ ！ | What, bedtime already? It's morning!
+- wrong | メイ さん は ？ 会社[かいしゃ] は ？ | What about you? What about YOUR work? | … 今日[きょう] は 、 午後[ごご] から 。 | ...I start in the afternoon today.
+&= before
+[platform wide time=day] Mei sits alone on a bench, eating her lunch. The train has gone.
+* noise platform
++ bench 188 156 120 back
+mei 186 eat pose=sit hold=bento,both,60 face=-1
+ミミ> 電車[でんしゃ] は 行[い]った=行く 。 でも 、 メイ さん は 、 乗[の]らなかった=乗る 。 | The train left. But Mei didn't get on. | think
+&= good | 二人[ふたり] の 休[やす]み | Two Days Off | 休みです is "I'm off today", and おやすみなさい is "good night". Nobody had to explain anything, and breakfast for two was very nice.
+^ 「 休[やす]み です 」 は 、 仕事[しごと] が ない と いう 意味[いみ] です 。 「 おやすみなさい 」 は 、 寝[ね]る 前[まえ] の あいさつ です 。 二人[ふたり] は 何[なに] も 説明[せつめい] しないで 、 一緒[いっしょ] に 朝[あさ]ご飯[はん] を 食[た]べました 。
+[platform wide] Mei smiles from ear to ear, and holds up another sign.
+mei 130 laugh hold,hold hold=memo,both
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+メイ> いい な ！ ゆっくり 休[やす]んで=休む ね ！ | Lucky you! Have a good rest! | write
+* react mei hop
+[station wide] Mimi has come out from behind the drinks machine, and is eating a rice ball.
+mimi 200 eat down,bite hold=onigiri,r,60 wear=scarf
++ vending 76 132 124
+* wait 1
+ミミ> ホーム は 違[ちが]う けど 、 一緒[いっしょ] に 朝[あさ]ご飯[はん] を 食[た]べた=食べる 。 | We were on different platforms, but we had breakfast together. | think
+mimi love
+* react mimi love
+* wait 1
+&= oops | 駅[えき] が 好[す]き な お客様[きゃくさま] | The Customer Who Likes Stations | It's easy to say a little too much when you're hiding something. 休みです, "I'm off today", and 次のに乗ります, "I'll take the next one", would have been plenty.
+^ 何[なに] か を 隠[かく]して いる とき は 、 言[い]いすぎて しまう こと が あります 。 「 休[やす]み です 」 と 「 次[つぎ] の に 乗[の]ります 」 だけ で 、 大丈夫[だいじょうぶ] でした 。
+[platform wide missed=2] Mei sits with her back very straight, and holds a pen as if she's working hard.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 sweat pose=sit hold=pen,r face=-1
++ bird 104 178 42 id=boss
+メイ> 部長[ぶちょう] … 今日[きょう] の 仕事[しごと] は 、 午後[ごご] から です よ ね ？ | Sir... we start in the afternoon today, don't we? | whisper
+! チュン ？
+* wait .8
+[station wide missed=1] Ken is back. He's holding out a map with both hands.
+mimi 110 shock wear=scarf
+ken 225 happy hold,hold hold=map,both,130 from=right by=run wear=uniform hat=rail
+ケン> お客様[きゃくさま] ！ バス の 地図[ちず] です ！ 電車[でんしゃ] は 嫌[きら]い です よ ね ！ | Here's a bus map! Since you hate trains!
+mimi sweat
+* react mimi shy
+ミミ> … ありがとう ございます 。 | ...Thank you very much. | whisper
+[station wide] The sparrow has flown across the tracks, and lands by Mimi's feet.
+mimi 200 plain wear=scarf
++ bird 400 40 42 id=boss
+* move boss 130 178 in=1.5 by=arc
+! チュン
+ミミ> … 部長[ぶちょう] 、 すみません でした 。 | ...I'm sorry, sir. | whisper
+mimi pose=bow
+* wait 1.2
+&= always
+% 六時[ろくじ] | Six O'Clock
+[station wide time=evening cut=fade] Evening. A train pulls away behind Mimi, who has just come home from work.
+* clock 18:05
+* noise evening
++ trainshut 210 160 100 back id=train
+mimi 120 tired hold=bag,l wear=scarf
+* sound leave
+* move train -460 160 in=2
+ミミ> 遅刻[ちこく] した=する から 、 とても 忙[いそが]しかった=忙しい 。 | I was late, so I had a very busy day. | think
+* wait .4
+mimi shock
+* react mimi surprised
+ミミ> … あれ ？ | ...Huh? | whisper
+[platform wide time=evening] The bench across the tracks. Mei is still sitting on it. Her lunch box is gone, and so is the sun.
+* noise none
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 tired pose=sit hold=bag,l face=-1
+* wait 1.6
+ミミ> まだ 、 いる 。 朝[あさ] と 同[おな]じ ベンチ に 。 | She's still there. On the same bench as this morning. | think
+* camera in to=mei zoom=1.5 in=2
+ミミ> 朝[あさ] から 、 ずっと 。 | All day long. | think
+[platform wide time=evening] Mei stands up. She straightens her coat and puts the phone to her ear.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 130 plain wear=overcoat
+* sound cloth
+* wait .8
+mei happy down,ear hold=phone,r
+* mark home
+メイ> ただいま ！ うん 、 今日[きょう] も 忙[いそが]しかった=忙しい 。 | I'm home! Yeah, it was another busy day.
+* wait .6
+mei plain down,down
+メイ> … もう 一回[いっかい] 。 | ...One more time. | whisper
+* wait .8
+mei laugh down,ear hold=phone,r
+* camera in to=mei zoom=2 in=1.4
+メイ> ただいま ！ 仕事[しごと] 、 楽[たの]しかった=楽しい よ ！ | I'm home! Work was fun!
+[station close time=evening] Mimi isn't smiling.
+mimi C sad wear=scarf
+ミミ> あれ は 、 電話[でんわ] じゃない 。 | That isn't a phone call. | think
+ミミ> 「 ただいま 」 の 練習[れんしゅう] だ 。 | She's practicing coming home. | think
+[platform wide time=evening] Mei walks away. Only the bench is left.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 130 plain hold=bag,l wear=overcoat
+* sound footsteps
+mei offL by=walk in=2.4
+* wait .6
+[station wide time=evening] Mimi is writing in their sketchbook. They hold it up to the empty platform across the tracks.
+mimi 170 plain hold,hold hold=sketchbook,both wear=scarf
+* sound page-turn
+* wait .8
+mimi sad
+ミミ> おかえり 。 | Welcome home. | write
+* camera in to=mimi zoom=1.4 in=2
+* wait 1.4
+&= next | 七番[ななばん] の ベンチ | Bench Number Seven
+[platform wide] Ken stands beside bench seven with a notice in his hand.
++ bench 176 156 120 back
++ n4seven 226 128 90 back
+ken 70 plain hold,hold hold=paper,both,90 wear=uniform hat=rail
+ケン> この ベンチ は 、 金曜日[きんようび] に なくなります=なくなる 。 | This bench will be gone on Friday.
+[station close] Mimi's ears shoot up.
+mimi C shock ears=up wear=scarf
+ミミ> え ？ | What? | whisper
+? ミミ は 、 どうして 電車[でんしゃ] に 乗[の]りませんでした=乗る か 。 | メイ が 何[なに] を して=する いる か 、 知[し]りたかった=知る から です 。 | 会社[かいしゃ] が 休[やす]み だった から です 。 | ドア が 壊[こわ]れて=壊れる いた から です 。
+= | Mimi let it go on purpose, わざと, to find out what Mei does after her train leaves. The day off was only a story. | Why didn't Mimi get on the train?
+^ ミミ は 、 わざと 乗[の]りません でした 。 メイ が 駅[えき] で 何[なに] を して いる か 、 知[し]りたかった から です 。 仕事[しごと] は 休[やす]み では ありません でした 。
+? メイ の 「 部長[ぶちょう] 」 は 、 だれ でした か 。 | 駅[えき] に 来[く]る 鳥[とり] です 。 | 駅員[えきいん] の ケン です 。 | 電話[でんわ] の 向[む]こう の 人[ひと] です 。
+= boss | She says good morning to a sparrow, and asks it about meetings. There's no funny boss at a company. | Who is Mei's "boss"?
+^ メイ は 、 駅[えき] に 来[く]る 鳥[とり] を 「 部長[ぶちょう] 」 と 呼[よ]んで 、 会議[かいぎ] の 時間[じかん] を 聞[き]いて いました 。
+? メイ は 、 どうして 電話[でんわ] に 「 ただいま 」 と 言[い]いました=言う か 。 | 家[うち] に 帰[かえ]る 前[まえ] に 、 練習[れんしゅう] した=する から です 。 | 家[うち] に もう 着[つ]いた=着く から です 。 | お母[かあ]さん から 電話[でんわ] が 来[き]た=来る から です 。
+= home | She was still on the platform. She said it twice, and smiled more the second time: it was practice for somebody at home. | Why did Mei say "I'm home" to her phone?
+^ メイ は 、 まだ 駅[えき] に いました 。 「 もう 一回[いっかい] 」 と 言[い]って 、 二回目[にかいめ] は もっと 明[あか]るい 声[こえ] で 言[い]いました 。 家[うち] で 言[い]う ため の 練習[れんしゅう] でした 。
+~ 〜てしまう can be an accident, as Ken thinks: 行ってしまいましたよ, "it's gone, I'm afraid". わざと means "on purpose", so Mimi's わざとだけど turns that around. ただいま is said by the person who comes home, and おかえり by the person who's there.
+^ 「 行[い]って しまいました 」 は 、 残念[ざんねん] な とき に よく 使[つか]います 。 「 わざと 」 は 、 自分[じぶん] で 決[き]めて した と いう 意味[いみ] です 。 「 ただいま 」 は 帰[かえ]った 人[ひと] が 言[い]って 、 「 おかえり 」 は 家[うち] に いる 人[ひと] が 言[い]います 。

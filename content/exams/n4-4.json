@@ -1,0 +1,1397 @@
+{
+  "level": "N4",
+  "questions": [
+    {
+      "id": "n4d-l-01",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "父は 車の <u>工場</u>で 働いて います。",
+      "options": [
+        "こじょう",
+        "こうじょう",
+        "くじょう",
+        "こうじょ"
+      ],
+      "answer": 1,
+      "explain": "工場 is こうじょう, a factory. Both halves have a long う, so こじょう and こうじょ each stop too soon."
+    },
+    {
+      "id": "n4d-l-02",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "道が こおって いるので、<u>注意</u>して ください。",
+      "options": [
+        "ちゅうい",
+        "しゅうい",
+        "ちゅい",
+        "ちゅうぎ"
+      ],
+      "answer": 0,
+      "explain": "注意 is ちゅうい, being careful. 注 is also in 注文 (ちゅうもん), an order."
+    },
+    {
+      "id": "n4d-l-03",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "<u>正しい</u> 答えを 一つ えらんで ください。",
+      "options": [
+        "くわしい",
+        "うつくしい",
+        "ただしい",
+        "したしい"
+      ],
+      "answer": 2,
+      "explain": "正しい is ただしい, correct. くわしい, detailed, and したしい, close, end the same way, so look at the start."
+    },
+    {
+      "id": "n4d-l-04",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "雨の 日は <u>自転車</u>に 乗りません。",
+      "options": [
+        "じでんしゃ",
+        "じどうしゃ",
+        "してんしゃ",
+        "じてんしゃ"
+      ],
+      "answer": 3,
+      "explain": "自転車 is じてんしゃ, a bicycle. じどうしゃ is a car, 自動車. Only the middle kanji is different."
+    },
+    {
+      "id": "n4d-l-05",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "<u>遠く</u>に 海が 見えます。",
+      "options": [
+        "ちかく",
+        "ふかく",
+        "とおく",
+        "ひろく"
+      ],
+      "answer": 2,
+      "explain": "遠く is とおく, far away. ちかく is 近く, near. The two kanji share the \"moving\" part on the left, so check the rest."
+    },
+    {
+      "id": "n4d-l-06",
+      "section": "language",
+      "type": "kanji-reading",
+      "stem": "母は <u>洋服</u>を 作るのが 好きです。",
+      "options": [
+        "ようぶく",
+        "わふく",
+        "よふく",
+        "ようふく"
+      ],
+      "answer": 3,
+      "explain": "洋服 is ようふく, Western clothes. Japanese clothes are わふく, written 和服."
+    },
+    {
+      "id": "n4d-l-07",
+      "section": "language",
+      "type": "orthography",
+      "stem": "この パソコンを <u>つかっても</u> いいですか。",
+      "options": [
+        "使っても",
+        "作っても",
+        "便っても",
+        "仕っても"
+      ],
+      "answer": 0,
+      "explain": "つかいます, to use, is 使います. 便 looks almost the same, but it's the one in 便利. 作ります is つくります, to make."
+    },
+    {
+      "id": "n4d-l-08",
+      "section": "language",
+      "type": "orthography",
+      "stem": "うちで 日本語を <u>べんきょう</u>して います。",
+      "options": [
+        "勉弱",
+        "晩強",
+        "勉強",
+        "勉教"
+      ],
+      "answer": 2,
+      "explain": "べんきょう, studying, is 勉強. 弱 means weak, the opposite of 強い. 晩 has the same right side, but it means evening."
+    },
+    {
+      "id": "n4d-l-09",
+      "section": "language",
+      "type": "orthography",
+      "stem": "まどを 開けると、<u>さむい</u>です。",
+      "options": [
+        "寒い",
+        "塞い",
+        "暑い",
+        "冷い"
+      ],
+      "answer": 0,
+      "explain": "さむい, cold weather, is 寒い. 暑い is あつい, hot. 冷 is used in 冷たい, cold to touch."
+    },
+    {
+      "id": "n4d-l-10",
+      "section": "language",
+      "type": "orthography",
+      "stem": "駅で おかしを <u>うって</u> います。",
+      "options": [
+        "売て",
+        "売って",
+        "買って",
+        "読って"
+      ],
+      "answer": 1,
+      "explain": "うります, to sell, is 売ります, and the て-form is 売って. 買って is かって, buying, so the shop and the customer would change places."
+    },
+    {
+      "id": "n4d-l-11",
+      "section": "language",
+      "type": "context",
+      "stem": "きのう おそくまで 起きて いたので、今日は とても（　）。",
+      "options": [
+        "こまかい",
+        "めずらしい",
+        "ねむい",
+        "かなしい"
+      ],
+      "answer": 2,
+      "explain": "After a late night you're sleepy: ねむい. かなしい is sad, and nothing sad has happened."
+    },
+    {
+      "id": "n4d-l-12",
+      "section": "language",
+      "type": "context",
+      "stem": "わたしは 毎朝、起きてから 水を 一ぱい 飲む（　）が あります。",
+      "options": [
+        "けしき",
+        "しゅうかん",
+        "よやく",
+        "こしょう"
+      ],
+      "answer": 1,
+      "explain": "Something you do every day is a habit: しゅうかん. よやく is a booking, such as a table at a restaurant."
+    },
+    {
+      "id": "n4d-l-13",
+      "section": "language",
+      "type": "context",
+      "stem": "駅で さいふを ひろったので、こうばんに（　）。",
+      "options": [
+        "むかえました",
+        "そだてました",
+        "とどけました",
+        "つたえました"
+      ],
+      "answer": 2,
+      "explain": "You hand in something you've found with とどけます. むかえます is for going to meet a person."
+    },
+    {
+      "id": "n4d-l-14",
+      "section": "language",
+      "type": "context",
+      "stem": "友だちに メールを 送ったのに、まだ（　）が 来ません。",
+      "options": [
+        "あいさつ",
+        "へんじ",
+        "しょうかい",
+        "かいわ"
+      ],
+      "answer": 1,
+      "explain": "You sent a message and you're waiting for an answer: へんじ. あいさつ is saying hello, and かいわ is a conversation."
+    },
+    {
+      "id": "n4d-l-15",
+      "section": "language",
+      "type": "context",
+      "stem": "旅行の とき、海の 近くの 旅館に 三日（　）。",
+      "options": [
+        "つきました",
+        "とおりました",
+        "すみました",
+        "とまりました"
+      ],
+      "answer": 3,
+      "explain": "Staying in a hotel or inn for a few nights is とまります. すみます is living somewhere, so it's too long for a trip."
+    },
+    {
+      "id": "n4d-l-16",
+      "section": "language",
+      "type": "context",
+      "stem": "ひもが ほどけないように、（　）むすんで ください。",
+      "options": [
+        "しっかり",
+        "はっきり",
+        "ちっとも",
+        "やっと"
+      ],
+      "answer": 0,
+      "explain": "しっかり むすぶ is to tie something tightly. はっきり is \"clearly\", for things you see, hear or say."
+    },
+    {
+      "id": "n4d-l-17",
+      "section": "language",
+      "type": "context",
+      "stem": "わからない ことを 聞いたら、先生は（　）教えて くれました。",
+      "options": [
+        "ひつように",
+        "きけんに",
+        "じゃまに",
+        "ていねいに"
+      ],
+      "answer": 3,
+      "explain": "ていねいに is \"carefully and politely\". じゃま means being in the way, so it can't describe how a teacher explains."
+    },
+    {
+      "id": "n4d-l-18",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "あした、先生の おたくに <u>うかがいます</u>。",
+      "options": [
+        "行きます",
+        "手紙を 書きます",
+        "電話します",
+        "とまります"
+      ],
+      "answer": 0,
+      "explain": "うかがいます is the humble word for visiting someone. It can also mean to ask or to hear, but with おたくに it's \"go\"."
+    },
+    {
+      "id": "n4d-l-19",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "この 料理は <u>かんたんに</u> 作れます。",
+      "options": [
+        "時間が かかって、むずかしいです",
+        "お金が かかりません",
+        "一人では 作れません",
+        "すぐに できて、むずかしく ありません"
+      ],
+      "answer": 3,
+      "explain": "かんたん is simple, so it isn't hard. It doesn't say anything about the price."
+    },
+    {
+      "id": "n4d-l-20",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "きのうの パーティーで、食べ物が <u>のこりました</u>。",
+      "options": [
+        "少ししか ありませんでした",
+        "ぜんぶは 食べませんでした",
+        "とても おいしかったです",
+        "すぐに なくなりました"
+      ],
+      "answer": 1,
+      "explain": "のこります means some was left at the end, so people didn't eat it all. なくなります is the opposite."
+    },
+    {
+      "id": "n4d-l-21",
+      "section": "language",
+      "type": "paraphrase",
+      "stem": "友だちに、<u>旅行に さそわれました</u>。",
+      "options": [
+        "友だちが 「旅行に 行って くる」と 言いました",
+        "友だちが 「いっしょに 旅行に 行こう」と 言いました",
+        "友だちが 「旅行に 行かないで」と 言いました",
+        "友だちが 「旅行は どうだった」と 聞きました"
+      ],
+      "answer": 1,
+      "explain": "さそいます is to invite, and さそわれました is the passive: you were asked to come. 行って くる is only about your friend going."
+    },
+    {
+      "id": "n4d-l-22",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>あんない</u>",
+      "options": [
+        "会社に おくれると、電話で あんないしました。",
+        "日本に 来る 前に、ひらがなを あんないしました。",
+        "はじめて 来た 友だちに、町を あんないしました。",
+        "先生は 新しい ことばの いみを あんないしました。"
+      ],
+      "answer": 2,
+      "explain": "あんない is showing someone around, or showing them the way. Explaining a word is せつめい, and telling your office something is れんらく."
+    },
+    {
+      "id": "n4d-l-23",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>むかえる</u>",
+      "options": [
+        "図書館に、本を むかえに 行きました。",
+        "駅で、国へ 帰る 友だちを むかえて、さびしかったです。",
+        "くうこうまで、国から 来る 母を むかえに 行きました。",
+        "わすれた かさを、店まで むかえに 行きました。"
+      ],
+      "answer": 2,
+      "explain": "むかえる is meeting a person who's arriving. For things, use とりに 行きます. Seeing someone off when they leave is みおくる."
+    },
+    {
+      "id": "n4d-l-24",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>こまかい</u>",
+      "options": [
+        "字が こまかくて、めがねが ないと 読めません。",
+        "この 部屋は こまかいので、ベッドが 入りません。",
+        "この 道は こまかいので、車は 入れません。",
+        "先月 生まれた 妹は、まだ とても こまかいです。"
+      ],
+      "answer": 0,
+      "explain": "こまかい is for very small details, such as tiny letters. A narrow road is ほそい or せまい, a small room is せまい and a baby is 小さい."
+    },
+    {
+      "id": "n4d-l-25",
+      "section": "language",
+      "type": "usage",
+      "stem": "<u>しょうたい</u>",
+      "options": [
+        "たんじょうびの パーティーに、友だちを しょうたいしました。",
+        "朝 七時に、母が わたしを しょうたいしました。",
+        "店の 人を しょうたいして、水を もらいました。",
+        "かぜを ひいたので、医者を しょうたいしました。"
+      ],
+      "answer": 0,
+      "explain": "しょうたい is inviting a guest to an event. Calling a doctor or a waiter is よびます, and waking someone up is 起こします."
+    },
+    {
+      "id": "n4d-l-26",
+      "section": "language",
+      "type": "grammar",
+      "stem": "日本の 大学に 入る（　）、毎日 勉強して います。",
+      "options": [
+        "ながら",
+        "ほど",
+        "あいだ",
+        "ために"
+      ],
+      "answer": 3,
+      "explain": "ために gives the goal: getting into university is why they study. ながら is for doing two things at once, and it would need 入りながら."
+    },
+    {
+      "id": "n4d-l-27",
+      "section": "language",
+      "type": "grammar",
+      "stem": "春に なる（　）、この 道は 花で いっぱいに なります。",
+      "options": [
+        "まま",
+        "なら",
+        "と",
+        "のに"
+      ],
+      "answer": 2,
+      "explain": "と is for what always happens: every spring, the road fills with flowers. なら is for picking up a topic or giving advice, so it doesn't suit a fact of nature."
+    },
+    {
+      "id": "n4d-l-28",
+      "section": "language",
+      "type": "grammar",
+      "stem": "日本に 来て 一年、やっと 漢字の 新聞が 読める（　）。",
+      "options": [
+        "ことに しました",
+        "ように なりました",
+        "ように しました",
+        "つもりです"
+      ],
+      "answer": 1,
+      "explain": "読める ように なりました says you couldn't read it before, but now you can. ことに しました is for something you decide, and you can't just decide to be able to read."
+    },
+    {
+      "id": "n4d-l-29",
+      "section": "language",
+      "type": "grammar",
+      "stem": "暗く なって（　）から、早く 帰りましょう。",
+      "options": [
+        "おきました",
+        "みました",
+        "あげました",
+        "きました"
+      ],
+      "answer": 3,
+      "explain": "〜て きました shows a change that's been coming on up to now: it's getting dark. おきました is for something you do to get ready."
+    },
+    {
+      "id": "n4d-l-30",
+      "section": "language",
+      "type": "grammar",
+      "stem": "この 店は 安い（　）、おいしいので、いつも こんで います。",
+      "options": [
+        "まで",
+        "し",
+        "ても",
+        "と"
+      ],
+      "answer": 1,
+      "explain": "し adds one reason to another: it's cheap and it's good. ても would need 安くても, \"even if it's cheap\"."
+    },
+    {
+      "id": "n4d-l-31",
+      "section": "language",
+      "type": "grammar",
+      "stem": "この ケーキ、はじめて 作ったんです。ちょっと 食べて（　）ください。",
+      "options": [
+        "くれて",
+        "あって",
+        "なって",
+        "みて"
+      ],
+      "answer": 3,
+      "explain": "食べて みて is \"try it and see\". くれて is for what someone does for you, and it can't join ください: say 食べて ください instead."
+    },
+    {
+      "id": "n4d-l-32",
+      "section": "language",
+      "type": "grammar",
+      "stem": "田中さんは 今日 休みだと 言って いたから、会社に いない（　）です。",
+      "options": [
+        "はず",
+        "こと",
+        "ところ",
+        "ため"
+      ],
+      "answer": 0,
+      "explain": "はず is what you expect for a good reason: Tanaka said so. いない ことです would only name a fact, and it doesn't work as a guess."
+    },
+    {
+      "id": "n4d-l-33",
+      "section": "language",
+      "type": "grammar",
+      "stem": "先生は 何時ごろ 研究室に（　）か。",
+      "options": [
+        "いらっしゃいます",
+        "おります",
+        "いたします",
+        "まいります"
+      ],
+      "answer": 0,
+      "explain": "いらっしゃいます is the respectful word for いる, 行く and 来る. おります is humble, so it's for yourself or your own side."
+    },
+    {
+      "id": "n4d-l-34",
+      "section": "language",
+      "type": "grammar",
+      "stem": "この おてらは 五百年前に（　）。",
+      "options": [
+        "たてて くれました",
+        "たてさせました",
+        "たてられました",
+        "たって あげました"
+      ],
+      "answer": 2,
+      "explain": "The temple didn't build anything, so it takes the passive: たてられました. Use it when it doesn't matter who did it."
+    },
+    {
+      "id": "n4d-l-35",
+      "section": "language",
+      "type": "grammar",
+      "stem": "かさを 持って いった ほうが いいよ。午後から 雨が ふる（　）から。",
+      "options": [
+        "つもりだ",
+        "らしかった",
+        "かもしれない",
+        "ところだった"
+      ],
+      "answer": 2,
+      "explain": "かもしれない is \"might\", and that's a good reason to take an umbrella. ふる ところだった means it was about to rain, but that's in the past."
+    },
+    {
+      "id": "n4d-l-36",
+      "section": "language",
+      "type": "composition",
+      "stem": "母に、もっと ＿＿ ＿＿ ★ ＿＿ います。",
+      "options": [
+        "言われて",
+        "ように",
+        "やさいを",
+        "食べる"
+      ],
+      "answer": 1,
+      "explain": "母に、もっと やさいを 食べる ように 言われて います。 \"My mother tells me to eat more vegetables.\" 〜ように 言われます is \"to be told to do\". ように comes straight after 食べる, so it's on the star."
+    },
+    {
+      "id": "n4d-l-37",
+      "section": "language",
+      "type": "composition",
+      "stem": "この 部屋は、＿＿ ＿＿ ★ ＿＿ くらい、すずしいです。",
+      "options": [
+        "クーラーを",
+        "いい",
+        "夏でも",
+        "使わなくても"
+      ],
+      "answer": 3,
+      "explain": "この 部屋は、 夏でも クーラーを 使わなくても いい くらい、すずしいです。 \"This room's so cool that you don't need the air conditioning even in summer.\" 使わなくても いい stays together, and クーラーを is what you don't use. That puts 使わなくても on the star."
+    },
+    {
+      "id": "n4d-l-38",
+      "section": "language",
+      "type": "composition",
+      "stem": "わたしが ＿＿ ＿＿ ★ ＿＿ 古い おてらが ありました。",
+      "options": [
+        "ころに",
+        "町には",
+        "住んで いた",
+        "子どもの"
+      ],
+      "answer": 2,
+      "explain": "わたしが 子どもの ころに 住んで いた 町には 古い おてらが ありました。 \"There was an old temple in the town where I lived as a child.\" 住んで いた describes 町, so it comes right before 町には, on the star."
+    },
+    {
+      "id": "n4d-l-39",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（１）に 入れる のに いちばん いい ものを えらんで ください。",
+      "passage": "わたしは 道を おぼえるのが とても にがてです。はじめての ばしょへ 行くと、いつも ちがう 道に 入って しまいます。スマホの 地図を 見ても、自分が どちらを むいて いるのか（１）。\n\n先月も、友だちと 会う 店が 見つかりませんでした。三十分も 歩いて、つかれて しまいました。（２）、小さい 店の 前に いた おばあさんが、「どこへ 行くの？」と 声を かけて くれました。わたしが 店の 名前を 言うと、おばあさんは わらって、わたしの うしろを ゆびで さしました。その 店は、わたしの すぐ うしろに（３）。\n\n友だちに その 話を したら、友だちも わらいました。そして、「今度からは、駅で（４）よ」と 言いました。それから、わたしたちは いつも 駅で 会って、いっしょに 店へ 行きます。",
+      "options": [
+        "わかるように なるのです",
+        "わかりたいのです",
+        "わからなく なるのです",
+        "わかって いるのです"
+      ],
+      "answer": 2,
+      "explain": "They get lost even with a map, so they lose track of which way they're facing: わからなく なる. 見ても, \"even if I look\", tells you something bad comes next."
+    },
+    {
+      "id": "n4d-l-40",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（２）に 入れる のに いちばん いい ものを えらんで ください。",
+      "passage": "わたしは 道を おぼえるのが とても にがてです。はじめての ばしょへ 行くと、いつも ちがう 道に 入って しまいます。スマホの 地図を 見ても、自分が どちらを むいて いるのか（１）。\n\n先月も、友だちと 会う 店が 見つかりませんでした。三十分も 歩いて、つかれて しまいました。（２）、小さい 店の 前に いた おばあさんが、「どこへ 行くの？」と 声を かけて くれました。わたしが 店の 名前を 言うと、おばあさんは わらって、わたしの うしろを ゆびで さしました。その 店は、わたしの すぐ うしろに（３）。\n\n友だちに その 話を したら、友だちも わらいました。そして、「今度からは、駅で（４）よ」と 言いました。それから、わたしたちは いつも 駅で 会って、いっしょに 店へ 行きます。",
+      "options": [
+        "または",
+        "すると",
+        "たとえば",
+        "それに"
+      ],
+      "answer": 1,
+      "explain": "すると is \"and just then\": they were worn out, and then an old lady spoke to them. それに adds another point of the same kind, like \"what's more\"."
+    },
+    {
+      "id": "n4d-l-41",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（３）に 入れる のに いちばん いい ものを えらんで ください。",
+      "passage": "わたしは 道を おぼえるのが とても にがてです。はじめての ばしょへ 行くと、いつも ちがう 道に 入って しまいます。スマホの 地図を 見ても、自分が どちらを むいて いるのか（１）。\n\n先月も、友だちと 会う 店が 見つかりませんでした。三十分も 歩いて、つかれて しまいました。（２）、小さい 店の 前に いた おばあさんが、「どこへ 行くの？」と 声を かけて くれました。わたしが 店の 名前を 言うと、おばあさんは わらって、わたしの うしろを ゆびで さしました。その 店は、わたしの すぐ うしろに（３）。\n\n友だちに その 話を したら、友だちも わらいました。そして、「今度からは、駅で（４）よ」と 言いました。それから、わたしたちは いつも 駅で 会って、いっしょに 店へ 行きます。",
+      "options": [
+        "あったのです",
+        "なかったのです",
+        "ありそうです",
+        "あるからです"
+      ],
+      "answer": 0,
+      "explain": "The old lady pointed behind the writer because that's where the shop was. のです explains the surprise. なかったのです would spoil the joke."
+    },
+    {
+      "id": "n4d-l-42",
+      "section": "language",
+      "type": "text-grammar",
+      "stem": "（４）に 入れる のに いちばん いい ものを えらんで ください。",
+      "passage": "わたしは 道を おぼえるのが とても にがてです。はじめての ばしょへ 行くと、いつも ちがう 道に 入って しまいます。スマホの 地図を 見ても、自分が どちらを むいて いるのか（１）。\n\n先月も、友だちと 会う 店が 見つかりませんでした。三十分も 歩いて、つかれて しまいました。（２）、小さい 店の 前に いた おばあさんが、「どこへ 行くの？」と 声を かけて くれました。わたしが 店の 名前を 言うと、おばあさんは わらって、わたしの うしろを ゆびで さしました。その 店は、わたしの すぐ うしろに（３）。\n\n友だちに その 話を したら、友だちも わらいました。そして、「今度からは、駅で（４）よ」と 言いました。それから、わたしたちは いつも 駅で 会って、いっしょに 店へ 行きます。",
+      "options": [
+        "会った",
+        "会うな",
+        "会え",
+        "会おう"
+      ],
+      "answer": 3,
+      "explain": "The friend suggests meeting at the station from now on: 会おう, \"let's meet\". 会え is an order, and 会うな tells someone not to."
+    },
+    {
+      "id": "n4d-r-01",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "山川さんは、この メモを 読んで 何を しますか。",
+      "passage": "山川さん\n\nおつかれさまです。お昼に、南町の 林さんから 電話が ありました。送った 品物の 中に、ちがう 色の シャツが 二まい 入って いたそうです。正しい 色の シャツは、わたしが さっき 送りました。\n山川さんは、林さんに 電話を して、「あしたの 午前中に 着きます」と つたえて ください。まちがえた シャツは、林さんに 持って いて もらって いいです。\n\n北野",
+      "options": [
+        "林さんに、シャツが 着く 時間を 知らせる。",
+        "林さんに、正しい 色の シャツを 送る。",
+        "林さんから、シャツの 色を 聞く。",
+        "林さんの ところへ、ちがう シャツを とりに 行く。"
+      ],
+      "answer": 0,
+      "explain": "北野さん has already sent the right shirts. 山川さん only has to ring 林さん and say they'll arrive tomorrow morning."
+    },
+    {
+      "id": "n4d-r-02",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "「わたし」が 夏に 上着を 持って いるのは どうしてですか。",
+      "passage": "夏に なると、電車の 中は とても すずしいです。外は 暑いので、はじめは 気持ちが いいです。でも、わたしは 毎日 一時間 電車に 乗るので、だんだん 寒く なります。それで、夏でも うすい 上着を かばんに 入れて います。会社の 人は「暑いのに、上着？」と 聞きますが、わたしには とても 大切な ものです。",
+      "options": [
+        "会社の 人に すすめられたから",
+        "朝は 外が すずしいから",
+        "電車の 中で 寒く なるから",
+        "会社の 部屋が 寒いから"
+      ],
+      "answer": 2,
+      "explain": "They're on a cold train for an hour every day. The people at work are only surprised by the jacket, and nobody told them to bring one."
+    },
+    {
+      "id": "n4d-r-03",
+      "section": "reading",
+      "type": "short-passage",
+      "stem": "この 会に ついて、正しい ものは どれですか。",
+      "passage": "本を 読む 会の お知らせ\n\n毎月 さいごの 土曜日に、駅前の きっさてんで、本を 読んだ 人が 集まって 話して います。\n今月の 本は 『海の 近くの 家』です。来る 前に、さいごまで 読んで おいて ください。とちゅうまでしか 読めなくても、もちろん 来て いいですが、本の さいごの 話を するので、読む 楽しみが なくなって しまうかも しれません。\nきっさてんの 飲み物の お金は、一人ずつ はらって ください。",
+      "options": [
+        "本を ぜんぶ 読んで いない 人は 来ては いけない。",
+        "さいごまで 読んで いない 人も 来る ことが できる。",
+        "飲み物の お金は はらわなくても いい。",
+        "みんなで 本を さいごまで 読む。"
+      ],
+      "answer": 1,
+      "explain": "You can come even if you haven't finished: もちろん 来て いいです. It only warns you that they'll talk about the ending. They don't read together at the meeting."
+    },
+    {
+      "id": "n4d-r-04",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "大木さんが はじめに いすを なおしたのは どうしてですか。",
+      "passage": "駅前に「むかしや」と いう 小さい 店が あります。古い いすや つくえを なおして、売って いる 店です。店の 主人の 大木さんは、六十五さいまで 銀行で 働いて いました。\n\n店を 始めたのは、おくさんの ことばが あったからでした。銀行を やめてから、大木さんは 毎日 家で テレビを 見て いました。ある 日、おくさんに「その いす、音が うるさいから なおして」と 言われました。古い いすで、すわると 大きい 音が したのです。大木さんは 本を 読みながら、三日 かけて なおしました。なおした いすを 見て、おくさんは「買った ときより いいね」と 言いました。\n\nそれから、大木さんは きんじょの 人の いすも なおすように なりました。お金は もらいませんでしたが、だんだん 家に 古い いすが 集まって きて、歩く ところも なくなって しまいました。それで、おくさんが「お店を 出したら？」と 言ったのです。\n\n今、店に 来るのは わかい 人が 多いそうです。大木さんは「新しい ものを 買うのは かんたんです。でも、なおして 使うと、もっと 好きに なりますよ」と 話して いました。",
+      "options": [
+        "きんじょの 人に たのまれたから",
+        "店で 売りたかったから",
+        "新しい いすが 高かったから",
+        "おくさんに たのまれたから"
+      ],
+      "answer": 3,
+      "explain": "The chair at home made a loud noise, and the wife said なおして. Mending chairs for the neighbours came later."
+    },
+    {
+      "id": "n4d-r-05",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "大木さんが 店を 出したのは、家が どう なったからですか。",
+      "passage": "駅前に「むかしや」と いう 小さい 店が あります。古い いすや つくえを なおして、売って いる 店です。店の 主人の 大木さんは、六十五さいまで 銀行で 働いて いました。\n\n店を 始めたのは、おくさんの ことばが あったからでした。銀行を やめてから、大木さんは 毎日 家で テレビを 見て いました。ある 日、おくさんに「その いす、音が うるさいから なおして」と 言われました。古い いすで、すわると 大きい 音が したのです。大木さんは 本を 読みながら、三日 かけて なおしました。なおした いすを 見て、おくさんは「買った ときより いいね」と 言いました。\n\nそれから、大木さんは きんじょの 人の いすも なおすように なりました。お金は もらいませんでしたが、だんだん 家に 古い いすが 集まって きて、歩く ところも なくなって しまいました。それで、おくさんが「お店を 出したら？」と 言ったのです。\n\n今、店に 来るのは わかい 人が 多いそうです。大木さんは「新しい ものを 買うのは かんたんです。でも、なおして 使うと、もっと 好きに なりますよ」と 話して いました。",
+      "options": [
+        "お金が なくて、売らなければ ならなく なった。",
+        "古い いすで いっぱいに なった。",
+        "人が たくさん 来て、うるさく なった。",
+        "古く なって、こわれて しまった。"
+      ],
+      "answer": 1,
+      "explain": "So many old chairs had piled up that there was nowhere to walk. That's when the wife suggested a shop."
+    },
+    {
+      "id": "n4d-r-06",
+      "section": "reading",
+      "type": "mid-passage",
+      "stem": "大木さんの 考えと あって いる ものは どれですか。",
+      "passage": "駅前に「むかしや」と いう 小さい 店が あります。古い いすや つくえを なおして、売って いる 店です。店の 主人の 大木さんは、六十五さいまで 銀行で 働いて いました。\n\n店を 始めたのは、おくさんの ことばが あったからでした。銀行を やめてから、大木さんは 毎日 家で テレビを 見て いました。ある 日、おくさんに「その いす、音が うるさいから なおして」と 言われました。古い いすで、すわると 大きい 音が したのです。大木さんは 本を 読みながら、三日 かけて なおしました。なおした いすを 見て、おくさんは「買った ときより いいね」と 言いました。\n\nそれから、大木さんは きんじょの 人の いすも なおすように なりました。お金は もらいませんでしたが、だんだん 家に 古い いすが 集まって きて、歩く ところも なくなって しまいました。それで、おくさんが「お店を 出したら？」と 言ったのです。\n\n今、店に 来るのは わかい 人が 多いそうです。大木さんは「新しい ものを 買うのは かんたんです。でも、なおして 使うと、もっと 好きに なりますよ」と 話して いました。",
+      "options": [
+        "いすを なおすのは、だれにでも かんたんだ。",
+        "古い ものは、なおすより 売った ほうが いい。",
+        "なおして 使うと、ものが もっと 好きに なる。",
+        "わかい 人は、新しい ものを 買った ほうが いい。"
+      ],
+      "answer": 2,
+      "explain": "The last lines give it away: buying new is easy, but mending something makes you love it more. かんたん is about buying, not about mending."
+    },
+    {
+      "id": "n4d-r-07",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "大学生の ハンさんは、今月 十回 ここを 使いたいです。タオルも 毎回 借ります。いちばん 安い 払い方だと、いくらですか。",
+      "passage": "スポーツセンター「みなみ」　ご利用あんない\n\n　　　　　　　　　一回　　　　一か月カード\n大人　　　　　　　五百円　　　四千円\n学生　　　　　　　三百円　　　二千五百円\n六十五さい以上　　三百円　　　二千円\n\n・はじめて 使う 人は、うけつけで 名前と 電話番号を 書いて ください。\n・一か月カードを 作る ときは、しゃしんが 一まい いります。学生は、学生しょうも 見せて ください。\n・タオルは 一まい 百円で 借りられます。カードの 人は ただです。\n・休みは 毎週 火曜日です。",
+      "options": [
+        "二千五百円",
+        "三千円",
+        "三千五百円",
+        "四千円"
+      ],
+      "answer": 0,
+      "explain": "The student card is 2,500 yen for the month, and towels are free with a card. Paying each time would be 300 yen for entry and 100 for a towel, so 4,000 yen for ten visits."
+    },
+    {
+      "id": "n4d-r-08",
+      "section": "reading",
+      "type": "info-search",
+      "stem": "ハンさんが 一か月カードを 作る とき、いる ものは 何ですか。",
+      "passage": "スポーツセンター「みなみ」　ご利用あんない\n\n　　　　　　　　　一回　　　　一か月カード\n大人　　　　　　　五百円　　　四千円\n学生　　　　　　　三百円　　　二千五百円\n六十五さい以上　　三百円　　　二千円\n\n・はじめて 使う 人は、うけつけで 名前と 電話番号を 書いて ください。\n・一か月カードを 作る ときは、しゃしんが 一まい いります。学生は、学生しょうも 見せて ください。\n・タオルは 一まい 百円で 借りられます。カードの 人は ただです。\n・休みは 毎週 火曜日です。",
+      "options": [
+        "しゃしんだけ",
+        "学生しょうだけ",
+        "しゃしんと タオル",
+        "しゃしんと 学生しょう"
+      ],
+      "answer": 3,
+      "explain": "Everyone needs a photo for the card. Students have to show their student card as well: 学生しょうも. The も is the clue."
+    },
+    {
+      "id": "n4d-h-01",
+      "section": "listening",
+      "type": "task",
+      "stem": "この 人は、これから どこへ 行きますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "電話で、二人が話しています。この人は、これからどこへ行きますか。"
+        },
+        {
+          "voice": "A",
+          "text": "もしもし。今、駅に着いたんだけど、雨がすごくて。"
+        },
+        {
+          "voice": "B",
+          "text": "迎えに行こうか。傘も持っていくよ。"
+        },
+        {
+          "voice": "A",
+          "text": "ううん、大丈夫。駅の中の喫茶店で待とうと思ったんだけど、いっぱいなんだ。"
+        },
+        {
+          "voice": "B",
+          "text": "じゃあ、隣の本屋は？九時まであいているよ。"
+        },
+        {
+          "voice": "A",
+          "text": "あ、そうだね。読みたい本もあるし、雨が弱くなるまでそこにいるよ。"
+        },
+        {
+          "voice": "B",
+          "text": "わかった。帰るとき、電話してね。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、これからどこへ行きますか。"
+        }
+      ],
+      "options": [
+        "コンビニ",
+        "家",
+        "きっさてん",
+        "本屋"
+      ],
+      "answer": 3,
+      "explain": "The café is full, so they'll wait in the bookshop until the rain eases off. そこにいるよ points back to the bookshop."
+    },
+    {
+      "id": "n4d-h-02",
+      "section": "listening",
+      "type": "task",
+      "stem": "新しい カメラを 買った 人は、あしたの パーティーで 何を しますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社で、二人が話しています。新しいカメラを買った人は、あしたのパーティーで何をしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "あしたの部長のお別れパーティーだけど、花を渡すのは、だれがするの？"
+        },
+        {
+          "voice": "B",
+          "text": "山本さんにお願いしました。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、はじめのあいさつは？"
+        },
+        {
+          "voice": "B",
+          "text": "それは課長がしてくださいます。あの、写真をとる人がまだ決まっていなくて。"
+        },
+        {
+          "voice": "A",
+          "text": "それなら、私がやるよ。新しいカメラを買ったんだ。"
+        },
+        {
+          "voice": "B",
+          "text": "ありがとうございます。じゃあ、歌は私たちが練習しておきます。"
+        },
+        {
+          "voice": "N",
+          "text": "新しいカメラを買った人は、あしたのパーティーで何をしますか。"
+        }
+      ],
+      "options": [
+        "しゃしんを とる",
+        "うたを うたう",
+        "あいさつを する",
+        "花を わたす"
+      ],
+      "answer": 0,
+      "explain": "Nobody had been chosen to take photos, so they offer: 私がやるよ. The flowers and the speech already have someone."
+    },
+    {
+      "id": "n4d-h-03",
+      "section": "listening",
+      "type": "task",
+      "stem": "この 人は、つぎに いつ 病院へ 来ますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "病院の受付で、二人が話しています。この人は、次にいつ病院へ来ますか。"
+        },
+        {
+          "voice": "A",
+          "text": "次は、一週間後に来てくださいと、先生に言われたんですが。"
+        },
+        {
+          "voice": "B",
+          "text": "はい。今日が五日ですから、十二日ですね。ご予約は何時がよろしいですか。"
+        },
+        {
+          "voice": "A",
+          "text": "あ、十二日は出張なんです。前の日はどうですか。"
+        },
+        {
+          "voice": "B",
+          "text": "十一日は、病院が休みです。十三日の午前中なら、空いていますが。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、その日でお願いします。"
+        },
+        {
+          "voice": "B",
+          "text": "はい。十時でお取りしますね。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、次にいつ病院へ来ますか。"
+        }
+      ],
+      "options": [
+        "五日",
+        "十一日",
+        "十二日",
+        "十三日"
+      ],
+      "answer": 3,
+      "explain": "The 12th is a business trip and the clinic's shut on the 11th. その日 is the 13th, the last day the receptionist offered."
+    },
+    {
+      "id": "n4d-h-04",
+      "section": "listening",
+      "type": "task",
+      "stem": "学生は、作文を どう なおしますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "学校で、先生と学生が話しています。学生は、作文をどう直しますか。"
+        },
+        {
+          "voice": "A",
+          "text": "先生、作文、どうでしたか。"
+        },
+        {
+          "voice": "B",
+          "text": "面白かったですよ。特に、終わり方がいいですね。"
+        },
+        {
+          "voice": "A",
+          "text": "ありがとうございます。短すぎませんか。"
+        },
+        {
+          "voice": "B",
+          "text": "長さはちょうどいいです。ただ、始めのところで、だれの話なのかがわかりにくいんです。「私の祖母は」と、先に書いたらどうですか。"
+        },
+        {
+          "voice": "A",
+          "text": "わかりました。漢字は大丈夫ですか。"
+        },
+        {
+          "voice": "B",
+          "text": "ええ、間違いはありませんでしたよ。"
+        },
+        {
+          "voice": "N",
+          "text": "学生は、作文をどう直しますか。"
+        }
+      ],
+      "options": [
+        "さいごの ところを 書きなおす",
+        "はじめの ところを わかりやすく する",
+        "漢字の まちがいを なおす",
+        "もっと 長く する"
+      ],
+      "answer": 1,
+      "explain": "It isn't clear at the start who the essay is about, so the student will fix that. The ending, the length and the kanji are all fine."
+    },
+    {
+      "id": "n4d-h-05",
+      "section": "listening",
+      "type": "task",
+      "stem": "二人は、いすを いくつ 借りますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "うちで、二人が話しています。二人は、いすをいくつ借りますか。"
+        },
+        {
+          "voice": "A",
+          "text": "あさってのパーティー、いす、足りるかな。"
+        },
+        {
+          "voice": "B",
+          "text": "何人来るんだっけ。"
+        },
+        {
+          "voice": "A",
+          "text": "八人。私たちも入れると、十人だね。"
+        },
+        {
+          "voice": "B",
+          "text": "うちには、いすが四つあるよ。"
+        },
+        {
+          "voice": "A",
+          "text": "ソファに二人座れるから、六人は大丈夫だ。"
+        },
+        {
+          "voice": "B",
+          "text": "じゃあ、残りは隣のうちに借りよう。"
+        },
+        {
+          "voice": "N",
+          "text": "二人は、いすをいくつ借りますか。"
+        }
+      ],
+      "options": [
+        "二つ",
+        "四つ",
+        "六つ",
+        "八つ"
+      ],
+      "answer": 1,
+      "explain": "There'll be ten people. Four chairs and two places on the sofa make six, so they need to borrow four more."
+    },
+    {
+      "id": "n4d-h-06",
+      "section": "listening",
+      "type": "task",
+      "stem": "子どもたちは、この あと すぐ 何を しますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "図書館で、図書館の人が話しています。子どもたちは、このあとすぐ何をしますか。"
+        },
+        {
+          "voice": "A",
+          "text": "皆さん、こんにちは。今日は、図書館の仕事を見てもらいます。はじめに、本を直す部屋を見ます。でも、その前に、荷物を棚に入れましょう。手に何も持たないでくださいね。本を直す部屋を見たあとで、みんなで本を棚に戻す仕事をします。最後に、好きな本を一冊借りて帰ってください。"
+        },
+        {
+          "voice": "N",
+          "text": "子どもたちは、このあとすぐ何をしますか。"
+        }
+      ],
+      "options": [
+        "本を なおす 部屋を 見る",
+        "本を たなに もどす",
+        "好きな 本を 借りる",
+        "にもつを たなに 入れる"
+      ],
+      "answer": 3,
+      "explain": "その前に, \"before that\", changes the order: bags go on the shelf first. Then it's the repair room, putting books back and borrowing one."
+    },
+    {
+      "id": "n4d-h-07",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人は、どうして 今の 部屋に きめましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人は、どうして今の部屋に決めましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "新しい部屋、決まったんだって？"
+        },
+        {
+          "voice": "B",
+          "text": "うん。駅から歩いて二十分だから、ちょっと遠いけどね。"
+        },
+        {
+          "voice": "A",
+          "text": "家賃が安かったの？"
+        },
+        {
+          "voice": "B",
+          "text": "いや、前と同じ。隣が公園でね、朝、鳥の声が聞こえるんだ。それが気に入って。"
+        },
+        {
+          "voice": "A",
+          "text": "いいね。部屋は広い？"
+        },
+        {
+          "voice": "B",
+          "text": "前より少し狭いかな。でも、一人だから十分だよ。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、どうして今の部屋に決めましたか。"
+        }
+      ],
+      "options": [
+        "朝、鳥の 声が 聞こえるから",
+        "前の 部屋より 広いから",
+        "お金が 安いから",
+        "駅から 近いから"
+      ],
+      "answer": 0,
+      "explain": "The park's next door and they can hear birds in the morning: それが 気に入って. It's a long walk from the station and a bit smaller, and the rent hasn't changed."
+    },
+    {
+      "id": "n4d-h-08",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人は、どうして きのう 会社を 休みましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人は、どうして昨日会社を休みましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "昨日、休みだったね。熱でも出たの？"
+        },
+        {
+          "voice": "B",
+          "text": "いえ、私じゃなくて、猫なんです。朝から何も食べなくて。"
+        },
+        {
+          "voice": "A",
+          "text": "えっ、大丈夫？"
+        },
+        {
+          "voice": "B",
+          "text": "病院に連れていったら、ただの食べすぎでした。子どもがおやつをたくさんあげていたんです。"
+        },
+        {
+          "voice": "A",
+          "text": "ああ、よかった。お子さんも安心したでしょう。"
+        },
+        {
+          "voice": "B",
+          "text": "ええ。でも、しばらくおやつはなしです。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、どうして昨日会社を休みましたか。"
+        }
+      ],
+      "options": [
+        "ねつが 出たから",
+        "ねこを 病院へ つれて いったから",
+        "食べすぎて おなかが いたかったから",
+        "子どもが びょうきに なったから"
+      ],
+      "answer": 1,
+      "explain": "The cat wouldn't eat, so they took it to the vet. It turned out that the child had been giving it too many treats."
+    },
+    {
+      "id": "n4d-h-09",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人は、日本へ 来て、何に いちばん おどろきましたか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人は、日本へ来て、何に一番驚きましたか。"
+        },
+        {
+          "voice": "A",
+          "text": "日本に来て、一番驚いたことは何ですか。電車の人の多さですか。"
+        },
+        {
+          "voice": "B",
+          "text": "それは、来る前から聞いていました。だから、驚きませんでした。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、電車が時間どおりに来ることですか。"
+        },
+        {
+          "voice": "B",
+          "text": "それもすごいですが、一番は、小さい子どもが一人で電車に乗って、学校へ行くことです。私の国では、親が送っていきますから。"
+        },
+        {
+          "voice": "A",
+          "text": "ああ、そうなんですか。"
+        },
+        {
+          "voice": "N",
+          "text": "この人は、日本へ来て、何に一番驚きましたか。"
+        }
+      ],
+      "options": [
+        "電車に 人が 多い こと",
+        "親が 子どもを 送って いく こと",
+        "子どもが 一人で 学校へ 行く こと",
+        "電車が 時間どおりに 来る こと"
+      ],
+      "answer": 2,
+      "explain": "Small children going to school alone surprised them most. They'd already heard about the crowded trains, and parents taking children is how it is in their own country."
+    },
+    {
+      "id": "n4d-h-10",
+      "section": "listening",
+      "type": "point",
+      "stem": "あしたの 午後の 天気は、どう なると 言って いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "ラジオで、天気予報を聞いています。あしたの午後の天気は、どうなると言っていますか。"
+        },
+        {
+          "voice": "A",
+          "text": "あしたの天気をお知らせします。今夜降る雨は、あしたの朝早くにはやむでしょう。午前中は雲が多いですが、昼ごろからは晴れて、気温も上がりそうです。ただ、夜になると風が強くなりますので、洗濯物は早めに中に入れてください。"
+        },
+        {
+          "voice": "N",
+          "text": "あしたの午後の天気は、どうなると言っていますか。"
+        }
+      ],
+      "options": [
+        "雨が ふる",
+        "はれる",
+        "ゆきが ふる",
+        "くもる"
+      ],
+      "answer": 1,
+      "explain": "The rain stops early, the morning is cloudy and it's sunny from around midday. Nobody says anything about snow."
+    },
+    {
+      "id": "n4d-h-11",
+      "section": "listening",
+      "type": "point",
+      "stem": "この 人が ピアノを 習いはじめたのは、いつですか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "二人が話しています。この人が、ピアノを習い始めたのは、いつですか。"
+        },
+        {
+          "voice": "A",
+          "text": "ピアノ、上手ですね。子どものときからですか。"
+        },
+        {
+          "voice": "B",
+          "text": "いいえ。子どものときは、兄が習っていて、私は聞いているだけでした。"
+        },
+        {
+          "voice": "A",
+          "text": "じゃあ、学生のときに？"
+        },
+        {
+          "voice": "B",
+          "text": "大学生のときは、時間がなくて。会社に入って三年目に、やっと始めたんです。結婚する少し前です。"
+        },
+        {
+          "voice": "A",
+          "text": "えっ、大人になってからですか。それなのに、そんなに弾けるんですね。"
+        },
+        {
+          "voice": "N",
+          "text": "この人が、ピアノを習い始めたのは、いつですか。"
+        }
+      ],
+      "options": [
+        "大学生の とき",
+        "子どもの とき",
+        "会社に 入ってから",
+        "けっこんしてから"
+      ],
+      "answer": 2,
+      "explain": "They began in their third year at the company, a little before they got married. As a child they only listened to their brother."
+    },
+    {
+      "id": "n4d-h-12",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "会社の 人に コピーきの 使い方を 聞かれました。教えて あげたいです。何と 言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "会社の人に、コピー機の使い方を聞かれました。教えてあげたいです。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "こう すれば いいですよ。",
+        "こう しても いいですか。",
+        "こう しましょうか。"
+      ],
+      "answer": 0,
+      "explain": "〜ば いいですよ tells someone what to do to get it right. しても いいですか asks for permission."
+    },
+    {
+      "id": "n4d-h-13",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "友だちが、寒い 日に うすい ふくを 着て います。しんぱいです。何と 言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "友だちが、寒い日に薄い服を着ています。心配です。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "こんな かっこうで、寒いかな？",
+        "そんな かっこうで、寒く ない？",
+        "どんな かっこうが、寒いの？"
+      ],
+      "answer": 1,
+      "explain": "そんな is for something close to the person you're talking to, and that's your friend's clothes. こんな would be about what you have on."
+    },
+    {
+      "id": "n4d-h-14",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "バスで、前の 人が かさを わすれて、おりようと して います。何と 言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "バスの中で、前の人が傘を忘れて、降りようとしています。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "あの、かさを わすれないで よかったです。",
+        "あの、かさを わすれましょう。",
+        "あの、かさを おわすれですよ。"
+      ],
+      "answer": 2,
+      "explain": "おわすれですよ is a polite way to point out something someone's left behind. わすれましょう would tell them to forget it on purpose."
+    },
+    {
+      "id": "n4d-h-15",
+      "section": "listening",
+      "type": "utterance",
+      "stem": "友だちに 本を かします。来週までに かえして ほしいです。何と 言いますか。",
+      "script": [
+        {
+          "voice": "N",
+          "text": "友だちに本を貸します。来週までに返してほしいです。なんと言いますか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "来週までに かえして くれる？",
+        "来週までに かえすね。",
+        "来週まで かりても いい？"
+      ],
+      "answer": 0,
+      "explain": "〜て くれる？ asks your friend to do it. かえすね and かりても いい are what the person who borrows the book would say."
+    },
+    {
+      "id": "n4d-h-16",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい 返事を えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "あした、うちで晩ご飯を食べない？"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "うん、もう おなかが いっぱいに なったよ。",
+        "ううん、あした 食べなかった。",
+        "いいの？ じゃあ、おじゃまするね。"
+      ],
+      "answer": 2,
+      "explain": "It's an invitation to their place, and いいの？ is a friendly way to say \"are you sure?\". おじゃまする is to visit someone's home."
+    },
+    {
+      "id": "n4d-h-17",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい 返事を えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "すみません、市役所へはどう行けばいいですか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "ええ、行けば いいですね。",
+        "この 道を まっすぐです。",
+        "しやくしょで はたらいて います。"
+      ],
+      "answer": 1,
+      "explain": "どう 行けば いいですか asks for directions. Agreeing that it's good to go doesn't help anyone get there."
+    },
+    {
+      "id": "n4d-h-18",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい 返事を えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "田中さん、結婚するらしいよ。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "うん、けっこんして ください。",
+        "えっ、ほんとう？ 知らなかった。",
+        "いいえ、田中さんじゃ ありません。"
+      ],
+      "answer": 1,
+      "explain": "らしい passes on something you've heard. Surprise is a natural reaction to news like that."
+    },
+    {
+      "id": "n4d-h-19",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい 返事を えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "部長、この書類、見ていただけましたか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "ごめん、まだなんだ。あとで 見るよ。",
+        "いや、見えないと 思うよ。",
+        "うん、いつでも 見せて くれて いいよ。"
+      ],
+      "answer": 0,
+      "explain": "見て いただけましたか politely asks if the boss has looked at it yet. The boss can answer casually."
+    },
+    {
+      "id": "n4d-h-20",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい 返事を えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "昨日は手伝えなくて、ごめんね。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "いいえ、ごちそうさま。",
+        "うん、てつだって あげるね。",
+        "ううん、気に しないで。"
+      ],
+      "answer": 2,
+      "explain": "気に しないで is \"don't worry about it\". ごちそうさま is for after a meal someone's given you."
+    },
+    {
+      "id": "n4d-h-21",
+      "section": "listening",
+      "type": "quick-response",
+      "stem": "いちばん いい 返事を えらんで ください。",
+      "script": [
+        {
+          "voice": "A",
+          "text": "荷物、ここに置いておいてもいいですか。"
+        }
+      ],
+      "spokenOptions": true,
+      "options": [
+        "はい、そこに おいて あります。",
+        "いいえ、もう おきました。",
+        "はい、じゃまに ならなければ。"
+      ],
+      "answer": 2,
+      "explain": "They ask if they can leave their things there. じゃまに ならなければ is \"as long as it isn't in the way\". おいて あります describes things that are already there."
+    }
+  ]
+}

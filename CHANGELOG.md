@@ -6,6 +6,18 @@
 - **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
 - **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
 - A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
+- **A much bigger cast for the stories:** 40 new people, 10 new animals, a small household robot and a talking sneaker, and a way to build more people and animals in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
+- **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
+- When an episode ends, the main button is the next episode. Everything else says what it does.
+- Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
+- In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
+- The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
+- Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.
+- **The konbini and the supa are more than shopping now.** Pay a bill, send a parcel, print a document, heat your lunch, read a label, catch the evening stickers, buy a whole fish, or work a shift yourself.
+- **Pay first:** a small game in both shops about what you may do before the register, and what has to wait until after it, such as blending a smoothie or adding hot water to cup noodles.
+- **Eight new places in side quests:** the laundromat, the ramen shop, the bakery, the hair salon, karaoke, the library, the drugstore and the summer festival. Each has three things to do, from N5 up to N2 or N1.
+- **Sort it out:** a trash game with the real rules of twelve towns. Each one names the official page it came from and the day it was checked.
+- **Around Japan**, a new game: ride from Hokkaido to Okinawa, and learn the prefectures, cities, seas, rivers and mountains on a map that fills in as you go. Pick a level from new to Japanese up to N1, and use English, easy Japanese, natural Japanese, or Japanese only. [How it works](docs/GUIDE.md#around-japan).
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.
 - **Kakueki Lite** is a second, small app for people who have a Kakueki server. It says that it needs one before you type anything. [Which one to get](docs/MOBILE.md).
 - Progress in Kakueki is part of your iPhone, iPad or Android device's own backup, if you have that turned on.
@@ -15,6 +27,10 @@
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
 - The guides start with whether you need a server. Most people don't.
+- **Gentle new sounds for games and lessons**, all public domain, Creative Commons or made for Kakueki. **Calmer sounds** in Settings plays fewer of them. **Who made the sounds** lists everyone.
+- **Two new places to practice:** a karaoke place and a drugstore, each with its own games at every level. Work the song tablet, share the microphone, shop by the signs, read a label and hand in a prescription. The app never listens to you sing.
+- **Common troubles on a trip:** the Japanese words and generic ingredient names to look for, from headaches to athlete's foot. It's a language guide, not medical advice.
+- New phrase lessons: **Karaoke** and **Drugstore**.
 
 ## 0.1.1-alpha
 

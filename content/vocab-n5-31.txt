@@ -1,0 +1,19 @@
+# Signs on the road|バスと でんしゃ|basu to densha
+バス停|バスてい|n|bus stop
+乗り場|のりば|n|place to get on
+路面電車|ろめんでんしゃ|n|tram
+電停|でんてい|n|tram stop
+時刻表|じこくひょう|n|timetable
+行き先|いきさき|n|where it's going, destination
+券売機|けんばいき|n|ticket machine
+整理券|せいりけん|n|numbered ticket for a bus
+運賃箱|うんちんばこ|n|fare box
+お札|おさつ|n|banknote
+百円玉|ひゃくえんだま|n|100-yen coin
+千円札|せんえんさつ|n|1,000-yen note
+優先席|ゆうせんせき|n|priority seat
+車内|しゃない|n|inside a bus or train
+満員|まんいん|n|packed with people
+空車|くうしゃ|n|taxi that's free
+高速バス|こうそくバス|n|long-distance coach
+始発|しはつ|n|first train or bus of the day

@@ -6,8 +6,8 @@ import { plain } from './text.js';
 import { KANA, toKata, normKana } from './kana.js';
 import { mike } from './mascot.js';
 import { sfx } from './sound.js';
-import { colourTrain, FRIENDS } from './train.js';
-import { everyone } from './react.js';
+import { colourTrains } from './colour-game.js';
+import { RIDE_GAMES } from './ride-games.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // "Take your time" turns every clock off. It is remembered on this device.
@@ -29,24 +29,6 @@ export function arena(title, back = '#/games') {
   // A game may set api.keys to use the number keys. Escape always leaves.
   const key = e => { if (document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey) return; if (e.key === 'Escape') { quit(); return go(back); } const n = +e.key; if (n) api.keys?.(n); };
   addEventListener('keydown', key); offs.push(() => removeEventListener('keydown', key)); return api;
-}
-const COLOURS = [['赤い', 'あかい', '#C93A32', 'red'], ['青い', 'あおい', '#1E6FC4', 'blue'], ['緑の', 'みどりの', '#23894F', 'green'], ['黄色い', 'きいろい', '#F0BE2C', 'yellow'], ['白い', 'しろい', '#FFFFFF', 'white'], ['黒い', 'くろい', '#23272B', 'black'], ['茶色の', 'ちゃいろの', '#80512F', 'brown']];
-const colourItem = c => S.content.items.find(i => i.kind === 'vocab' && (i.kana === c[1] || i.kana + 'の' === c[1]) && i.en.includes(c[3]));
-function colourTrains() {
-  const g = arena('Colour trains'), N = 15, list = []; let n = 0, pts = 0;
-  const round = () => {
-    if (n === N) { g.quit(); return summary({ title: `Colour trains: ${pts} points`, jpTitle: 'いろいろ', list, more: [again(colourTrains)], back: '#/games' }); }
-    n++; const phase = n <= 5 || (silent() && n <= 10) ? 1 : n <= 10 ? 2 : 3, set = shuffle(COLOURS).slice(0, 3), goal = pick(set), time = 7500 - n * 230, still = easy() || calm(); let done = false;
-    const text = `${goal[0]}電車に乗ってください。`, msg = h('p.gmsg', { role: 'status' });
-    const paint = (c, label) => { const e = h('span.gtrain', { style: `--t:${time}ms` }), who = shuffle(FRIENDS.slice(0, 5)); e.innerHTML = colourTrain(c[2], { dark: c[3] === 'black', sign: !!label, riders: [who[0], '', who[1], who[2]] }); if (label) e.append(h('b', { lang: 'ja' }, label[1])); return e; };
-    const lanes = set.map((c, i) => { const label = phase === 3 ? pick(COLOURS.filter(x => x !== c)) : null;
-      return h('button.lane', { 'aria-label': `Platform ${i + 1}, ${c[3]} train`, onclick: () => choose(c) }, h('span.pf', i + 1), paint(c, label)); });
-    const choose = c => { if (done) return; done = true; g.stop(t); const ok = c === goal; list.push({ item: { ...(colourItem(goal) || {}), word: goal[1], en: goal[3] }, misses: ok ? 0 : 1 }); const it = colourItem(goal); if (it) noteGame(it.id, 'recognise', ok, 'game');
-      lanes.forEach((l, i) => l.classList.add(set[i] === goal ? 'ok' : 'dim')); if (ok) { pts += 10 * phase; sfx('good'); } everyone(lanes[set.indexOf(goal)], ok ? 'right' : 'wrong'); g.score(pts); msg.textContent = ok ? '✓ 出発進行！' : `✗ ${goal[1]} is ${goal[3]}.`; if (easy()) { const b = h('button.btn.main.wide', { onclick: round }, n === N ? 'See how you did' : 'Next train'); fill(g.foot, b); b.focus({ preventScroll: true }); } else g.after(round, ok ? 900 : 1900); };
-    fill(g.stage, h('div.q', h('h1.qtitle', phase === 1 ? 'Catch the right train' : phase === 2 ? 'Now by ear only' : "Don't trust the sign on the train"), phase === 1 || silent() ? h('p.cue', { lang: 'ja' }, goal[1] + 'でんしゃ') : h('button.btn', { onclick: () => speak(text) }, 'Play again'), h('div.lanes' + (still ? '.calm' : ''), lanes), msg)); fill(g.foot);
-    g.keys = n => lanes[n - 1]?.click(); speak(text); const t = easy() ? 0 : g.after(() => choose(null), time + (phase > 1 ? 1200 : 0));
-  };
-  round();
 }
 const P = [['わたし {は} がくせいです。', 'I am a student.'], ['これ {は} ほんです。', 'This is a book.'], ['みず {を} のみます。', 'I drink water.'], ['ほん {を} よみます。', 'I read a book.'], ['ねこ {が} すきです。', 'I like cats.', ['は']], ['あめ {が} ふっています。', 'It is raining.', ['は']], ['だれ {が} きましたか。', 'Who came?'], ['しちじ {に} おきます。', 'I get up at seven.'], ['がっこう {に} いきます。', 'I go to school.', ['へ']], ['でんしゃ {に} のります。', 'I get on the train.'], ['ともだち {に} あいます。', 'I meet a friend.', ['と']], ['バス {で} いきます。', 'I go by bus.'], ['としょかん {で} べんきょうします。', 'I study at the library.'], ['はし {で} たべます。', 'I eat with chopsticks.'], ['うち {に} いぬがいます。', 'There is a dog at home.', ['は']], ['えき {で} ともだちをまちます。', 'I wait for a friend at the station.'], ['でんしゃ {を} おります。', 'I get off the train.'], ['みぎ {に} まがります。', 'I turn right.', ['へ']], ['にほんご {が} わかります。', 'I understand Japanese.', ['は', 'も']], ['コーヒー {を} ください。', 'Coffee, please.'], ['おんがく {を} ききます。', 'I listen to music.'], ['とうきょう {に} すんでいます。', 'I live in Tokyo.'], ['なに {を} たべますか。', 'What will you eat?'], ['くじ {に} はじまります。', 'It starts at nine.']];
 const WHY = { は: 'は sets the topic: "as for…".', を: 'を marks what the action is done to, or a place you leave or pass through.', が: 'が points out who or what, and goes with 好き, 分かる and question words.', に: 'に pins down a time, a destination, or where something is.', で: 'で marks where an action happens, or the means.' };
@@ -158,12 +140,14 @@ function talkGame(level) {
   fill(g.stage, h('div.q', h('h1.qtitle', 'Say this'), h('p.muted', navigator.mediaDevices ? 'Say each one aloud, and Kakueki tells you how clear it was. Choose a level.' : S.user.inside ? 'This needs a microphone, and this device isn\'t letting Kakueki use one.' : 'This needs a microphone and a secure address (https or localhost).'), !engine().voices.length && h('p.muted', S.user.inside ? 'This needs Kakueki\'s voice, and this copy doesn\'t have it.' : 'This needs Kakueki\'s voice, and it isn\'t on this server yet. Its owner can add it in Settings.'), h('div.opts.grid', names.filter(([id]) => of(id).some(i => lineFor(i))).map(([id, t]) => h('button.opt', { disabled: !engine().voices.length || !navigator.mediaDevices, 'aria-current': id === at ? 'true' : null, onclick: () => begin(id) }, h('span', t))))));
 }
 export const GAMES = [
-  ['colours', 'Colour trains', '色', 'Catch the train in the colour you hear', colourTrains, 'Start here'], ['particles', 'Switch the track', 'は', 'Set the points to the right particle', particles, 'Start here'], ['couple', 'Couple the cars', '連', 'Link words into a sentence', couple, 'Start here'],
+  ['places', 'Around Japan', '国', 'Ride from Hokkaido to Okinawa and learn the map', () => go('#/places'), 'Start here'],
+  ['colours', 'Colour trains', '色', 'Catch the train in the colour you hear, from red to madder', colourTrains, 'Start here'], ['particles', 'Switch the track', 'は', 'Set the points to the right particle', particles, 'Start here'], ['couple', 'Couple the cars', '連', 'Link words into a sentence', couple, 'Start here'],
   ['rush', 'Kana rush', 'あ', 'As many kana as you can', kanaRush, 'Start here'], ['transfer', 'Transfer', '換', 'Match words to meanings', transfer, 'Words'], ['workshop', 'Verb workshop', '工', 'Build verb and adjective forms', workshop, 'Words'], ['brush', 'Writing practice', '筆', 'Kana and kanji, stroke by stroke', () => go('#/write'), 'Start here'],
   ['departures', 'Departures', '発', 'Catch times, platforms and prices', departures, 'Sound natural'], ['pitch', 'Pitch check', '高', 'Pick out the melody of Tokyo speech', pitch, 'Sound natural'], ['echo', 'Say this', '声', 'Speak, and hear how clear you were', () => talkGame(), 'Sound natural'], ['situations', 'Tokyo situations', '街', 'Pick what a local would say', situations, 'Sound natural'],
+  ...RIDE_GAMES,
 ];
 export function gamesPage(page) {
   const groups = [...new Set(GAMES.map(g => g[5]))];
   const slow = h('input', { type: 'checkbox', checked: easy(), onchange: e => { try { localStorage.setItem('kk-untimed', e.target.checked ? '1' : '0'); } catch {} } });
-  fill(page, h('header.phero', h('div', h('h1', 'Games'), h('p.muted', 'Short rounds. If you slip on a word you know, it comes back for review.')), mike('cheer', 104)), h('label.switch.panel', slow, h('span', h('strong', 'Take your time'), h('small', 'Turns the clocks off in Colour trains and Kana rush.'))), silent() && h('p.muted', 'There\'s no sound. Every game still works: the listening ones show their words instead.'), groups.map(t => h('section', h('h2', t), h('div.tiles', GAMES.filter(g => g[5] === t).map(g => h('button.tile', { onclick: () => g[4]() }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, g[2]), h('span', h('strong', g[1]), h('small', g[3]))))))));
+  fill(page, h('header.phero', h('div', h('h1', 'Games'), h('p.muted', 'Short rounds. If you slip on a word you know, it comes back for review.')), mike('cheer', 104)), h('label.switch.panel', slow, h('span', h('strong', 'Take your time'), h('small', 'Turns the clocks off in Colour trains, Kana rush and the Getting around games.'))), silent() && h('p.muted', 'There\'s no sound. Every game still works: the listening ones show their words instead.'), groups.map(t => h('section', h('h2', t), h('div.tiles', GAMES.filter(g => g[5] === t).map(g => h('button.tile', { onclick: () => g[4]() }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, g[2]), h('span', h('strong', g[1]), h('small', g[3]))))))));
 }

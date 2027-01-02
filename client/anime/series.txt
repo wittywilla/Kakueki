@@ -1,0 +1,64 @@
+// The five series from Studio Norikoshi. docs/STORIES.md explains the format.
+// To add a theme song, save it as client/anime/themes/<the name after @ theme>.mp3. Up to 90 seconds plays.
+## my-first-local-train | N5 | はじめて の 各駅[かくえき] | My First Local Train
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme my-first-local-train
+@ season 1 12 | 終点[しゅうてん] まで | To the Last Stop
+@ season 2 12 | 帰[かえ]り道[みち] | The Way Back
+@ season 3 12 | ハル の 本[ほん] | Haru's Own Book
+@ about Haru has never taken a train alone. Now there's an old stamp book to fill, a cat who keeps stealing it, and somebody waiting at the last stop.
+## the-next-platform-over | N4 | となり の ホーム | The Next Platform Over
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-next-platform-over
+@ season 1 12 | 線路[せんろ] の 向[む]こう | Across the Tracks
+@ season 2 12 | だれ も いない ホーム | The Empty Platform
+@ season 3 12 | 同[おな]じ ホーム | The Same Side
+@ about Two strangers wave across the tracks each morning. One of them can hear everything, and knows the other has a secret.
+## five-minutes-to-the-last-train | N3 | 終電[しゅうでん] まで あと 五分[ごふん] | Five Minutes to the Last Train
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme five-minutes-to-the-last-train
+@ season 1 13 | 十秒[じゅうびょう] | Ten Seconds
+@ season 2 13 | 一駅[ひとえき] 先[さき] | One Stop Away
+@ about Each night somebody has five minutes to say one thing. And each night, a bear pours a second cup of coffee for a man who never comes.
+## section-chief-penda-works-late | N2 | ペン田[だ] 係長[かかりちょう] の 残業[ざんぎょう] | Section Chief Penda Works Late
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme section-chief-penda-works-late
+@ season 1 13 | 赤[あか]い 字[じ] | Red Ink
+@ season 2 13 | 三月[さんがつ] 三十一日[さんじゅういちにち] | 31 March
+@ about Penda runs Lost Property and has never once left on time. Then a letter comes back, eleven years late.
+## the-moonlit-timetable | N1 | 月下[げっか] の 時刻表[じこくひょう] | The Moonlit Timetable
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-moonlit-timetable
+@ season 1 13 | 紙[かみ] の 上[うえ] の 線[せん] | The Line on the Paper
+@ season 2 13 | 乗客[じょうきゃく] たち | The Passengers
+@ about In an old timetable there's a train drawn by hand, in red, with no number. Officially, it never ran.
+## hello-mike | NEW | こんにちは 、 ミケ | Hello, Mike
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme hello-mike
+@ season 1 4 | 新聞[しんぶん] の うしろ | Behind the Newspaper
+@ about Mike the station cat says hello to everybody, every day. One person never answers.
+## the-new-transfer | N2 | 異動[いどう] の 季節[きせつ] | The New Transfer
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-new-transfer
+@ season 1 10 | 三[さん]か月[げつ] | Three Months
+@ about Miura is sent from Tokyo to an office with three staff and a goat. She has three months, and an envelope she can't show anyone.
+## the-shopping-street-election | N2 | 商店街[しょうてんがい] 選挙[せんきょ] | The Shopping Street Election
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-shopping-street-election
+@ season 1 8 | 十四軒[じゅうよんけん] の 一票[いっぴょう] | Fourteen Shops, One Vote Each
+@ about A shopping street with fourteen shops holds its first election in thirty years. Somebody puts in a fifteenth vote, for Eguchi, who isn't even standing.
+## the-village-that-moved | N2 | 引[ひ]っ越[こ]した 村[むら] | The Village That Moved
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-village-that-moved
+@ season 1 6 | 一年[いちねん] に 一日[いちにち] | One Day a Year
+@ about A whole village moved up the hill for a dam. One day a year the water drops, and everybody goes home. Each year, the old village is a little tidier than they left it.
+## the-town-that-did-its-job | N2 | 契約[けいやく]どおり の 町[まち] | The Town That Did Its Job
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-town-that-did-its-job
+@ season 1 7 | 以上[いじょう] | That Is All
+@ about One morning, everybody in a small town does exactly what their contract says, and nothing more. Nobody's angry and nobody's on strike. So why has the town stopped working?
+## the-complaints-desk | N2 | お客様[きゃくさま] 相談室[そうだんしつ] の 三人[さんにん] | The Complaints Desk
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-complaints-desk
+@ season 1 10 | 四番[よんばん] の 電話[でんわ] | The Fourth Phone
+@ about Three people in a basement answer the complaints for a company whose kettles sing. Every Thursday at three, somebody rings to say that hers is singing the wrong song.

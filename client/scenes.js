@@ -7,20 +7,32 @@ import { mike } from './mascot.js';
 import { react as act, everyone, feeling } from './react.js';
 import { ROLE } from './cast.js';
 import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
+import { shown, counted } from './psa-topics.js';
 import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
 import { wordHelp } from './quest-words.js';
+import { playMoment } from './psa-moment.js';
+import { psaBreak } from './psa.js';
+import { dailyTools } from './daily-tools.js';
+import { topics } from './daily-talk.js';
+import { DAILY_NAMES } from './daily-words.js';
+import { rideSteps, rideStart, JA } from './ride-play.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { sfx, ambience, effectsOn, setEffects } from './sound.js';
+import { storyCard, money as cash } from './story-card.js';
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : ms));
-const seen = id => S.data.scenes?.[id] || {};
+// Parental controls can hide a topic. Until they're known, the answer is no. The same rule as topicShown() in parental.js.
+topics.shown = t => { const c = S.data?.controls; return !!c && (!c.on || !!c.topics?.includes(t)); };
+const seen = id => { const ends = QUESTS.find(q => q.id === id)?.endings || {}; return Object.fromEntries(Object.entries(S.data.scenes?.[id] || {}).filter(([k]) => ends[k])); };
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
-const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
+const LEVELED = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'];
+const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone', 運転手: 'Driver', 係員: 'Airport staff', 係の人: 'At the desk', 旅行者: 'Another traveller' };
+Object.assign(EN, DAILY_NAMES);
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
-const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
+const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate', bus: 'go-bus', tram: 'go-tram', air: 'go-hall', arrive: 'go-immigration', coach: 'go-coach', taxi: 'go-taxi' }, frameOf = where => START[where] || where + '-room';
 
 export const stampPic = (quest, key, got = true) => html('print' + (got ? '' : '.none'), stampArt(quest, key, got));
-export const questTiles = () => QUESTS.map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
+export const questTiles = () => QUESTS.filter(shown).map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: q.page || '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
 
 // Deals from a shuffled pack that's remembered on this device, so every version turns up before one comes round again.
 function deal(key, list) {
@@ -30,15 +42,19 @@ function deal(key, list) {
   const i = left.shift(); all[key] = [left, i]; try { localStorage.setItem('kk-deck', JSON.stringify(all)); } catch {} return list[i];
 }
 // Ways to pay at a till. "cash" and "cashless" tills only take some of them.
-const PAY = [['cash', '現金[げんきん] で 。', 'Cash'], ['ic', 'IC カード で 。', 'NyaPass'], ['card', 'クレジットカード で 。', 'Credit card'], ['code', 'QR コード で 。', 'Code on your phone']];
+const PAY = [['cash', '現金[げんきん] で 。', 'Cash'], ['ic', 'IC カード で 。', 'IC card'], ['card', 'クレジットカード で 。', 'Credit card'], ['code', 'QR コード で 。', 'Code on your phone']];
 const COINS = [1000, 500, 100, 50, 10, 5];
 
 export function playQuest(id, theme) {
-  const q = QUESTS.find(x => x.id === id); if (!q) return void go('#/library/quests');
+  const q = QUESTS.find(x => x.id === id); if (!q || !shown(q)) return void go('#/library/quests'); if (q.page) return void go(q.page); // some have a page of their own
+
+  const purse = storyCard({ yen: 5000 }), purseNow = text => h('div.storynow', purse.draw(), text && h('p', text)); // pretend money, for this visit only
   const g = arena(q.en, '#/library/quests'), stop = () => ambience(null); g.off(stop);
   // Repeat trips give less help: words light up, then only the line, then nothing, and choices lose their English.
-  const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6), regular = trips >= 4;
-  let right = 0, asked = 0, en = false, crew = null; const view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), where = q.scene;
+  const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6); let regular = trips >= 4, few = false;
+  let right = 0, asked = 0, en = false, crew = null; let ja = false, hard = false; const t = x => (x?.ja ? (ja ? J(x.ja) : x.en) : x), view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), where = q.scene;
+  // From N3 up, questions come in Japanese, and the English button helps.
+  const ask = x => (hard && !ja && x?.ja ? [J(x.ja), h('small.tr', { hidden: !en }, x.en)] : t(x));
   const set = h('div.set'), panel = h('div.panel.talkbox'), root = h('div.scene', set, panel); g.stage.classList.add('sceneplay');
   const cat = h('div.cat'), art = html('art', ''), sky = h('div.weather'); fill(set, art, cat, sky);
   const mood = m => fill(cat, mike(m, 92));
@@ -48,10 +64,10 @@ export function playQuest(id, theme) {
   const tap = info => { const i = info.item, c = i && card(i.id), close = sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), sayBtn(info.word), i && !c && h('button.btn.main.wide', { onclick: () => { record([{ item: i.id, skill: 'recognise', rating: 1, source: 'story' }]); toast(`${info.word} is now in your reviews.`); close(); } }, 'Add to my reviews')); speak(info.word); };
   const voice = (text, o = {}) => speak(text, { el: panel.querySelector('.sentence'), mode, ...o });
   const J = (src, o = {}) => { note(src); return jp(src, { tap: o.tap === false ? undefined : tap, more: t => { const en = wordHelp(t.surface) || MANGA_WORDS[t.surface]; return en && { word: t.surface, kana: t.kana, en }; } }); };
-  const next = (label = 'Next') => new Promise(ok => { const b = h('button.btn.main.wide', { onclick: () => ok() }, label); fill(g.foot, b); b.focus({ preventScroll: true }); });
+  const next = (label = 'Next') => new Promise(ok => { const b = h('button.btn.main.wide', { onclick: () => ok() }, ja && JA[label] ? jp(JA[label]) : label); fill(g.foot, b); b.focus({ preventScroll: true }); });
   const who = (w, kids) => [h('p.who', h('span', { lang: 'ja' }, w), ' ', h('small', EN[w] || '')), ...kids];
   const talking = who => { set.dataset.talk = who === 'ミケ' ? 'mike' : ['アナウンス', '電話'].includes(who) ? 'air' : 'npc'; };
-  const react = (tone, text) => h('div.react', { role: 'status' }, h('div', h('strong', { class: tone === 'good' ? 'good' : tone === 'oops' ? 'bad' : '' }, tone === 'good' ? 'ばっちり！' : tone === 'okay' ? 'That works, but…' : 'Not quite'), text && h('p', text)));
+  const react = (tone, text) => h('div.react', { role: 'status' }, h('div', h('strong', { class: tone === 'good' ? 'good' : tone === 'oops' ? 'bad' : '' }, tone === 'good' ? 'ばっちり！' : ja ? (tone === 'okay' ? 'いいけど…' : 'おしい！') : tone === 'okay' ? 'That works, but…' : 'Not quite'), text && h('p', t(text))));
   const tell = el => { panel.append(el); requestAnimationFrame(() => el.scrollIntoView({ block: 'end', behavior: calm() ? 'auto' : 'smooth' })); };
   const judge = tone => { sfx(tone === 'good' ? 'good' : tone === 'oops' ? 'oops' : 'tap'); mood(tone === 'good' ? 'cheer' : tone === 'okay' ? 'think' : 'oops'); everyone(set, tone === 'good' ? 'right' : tone === 'okay' ? 'almost' : 'wrong'); };
   const s = {
@@ -65,15 +81,17 @@ export function playQuest(id, theme) {
       voice(plain(text), { role: ROLE[who] }); await next(); return live();
     },
     async choose(prompt, options) {
+      if (few && options.length > 2) { const good = options.find(o => o.tone === 'good'), other = pick(options.filter(o => o.tone !== 'good')) || options.find(o => o !== good); options = [good, other]; } // For someone's first weeks: two answers.
       const judged = options.some(o => o.tone !== 'good'); if (judged) asked++; set.dataset.talk = 'mike'; mood('think');
-      const got = await new Promise(ok => { const bs = shuffle(options).map(o => { const b = h('button.opt', { onclick: () => { bs.forEach(x => (x.disabled = true)); b.classList.add(o.tone === 'oops' ? 'no' : 'ok'); ok(o); } }, h('span', J(o.jp, { tap: false }), h('span.tr.keep', { hidden: regular }, o.en))); return b; }); fill(panel, h('p.cue', prompt), h('div.opts', bs)); fill(g.foot); });
+      const got = await new Promise(ok => { const bs = shuffle(options).map(o => { const b = h('button.opt', { onclick: () => { bs.forEach(x => (x.disabled = true)); b.classList.add(o.tone === 'oops' ? 'no' : 'ok'); ok(o); } }, h('span', J(o.jp, { tap: false }), h('span.tr.keep', { hidden: regular || hard }, o.en))); return b; }); fill(panel, h('p.cue', ask(prompt)), h('div.opts', bs)); fill(g.foot); });
       if (judged && got.tone === 'good') right++; judge(got.tone); panel.querySelectorAll('.tr.keep').forEach(x => (x.hidden = false)); if (/[ぁ-ヶ]/.test(got.jp)) voice(plain(got.jp), { el: panel.querySelector('.opt.ok,.opt.no') });
       if (judged || got.note) tell(react(got.tone, got.note)); await next('Continue'); return live(got.v);
     },
     async blank(prompt, text, options, answer, after) {
-      asked++; const [english, why] = after.split('|'), slot = h('span.slot', { lang: 'ja' }, '　'), [a, b] = text.split('＿＿'); mood('think');
-      let again = false; const ok = await new Promise(done => { const bs = shuffle(options).map(o => { const x = h('button.opt', { onclick: () => { if (o !== answer && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); mood('think'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Have another go.')); return; } panel.querySelector('.nearnote')?.remove(); bs.forEach(y => { y.el.disabled = true; if (y.o === answer) y.el.classList.add('ok'); }); if (o !== answer) x.classList.add('no'); fill(slot, jp(answer)); slot.classList.add('filled'); done(o === answer); } }, h('span', J(o, { tap: false }))); return { el: x, o }; }); fill(panel, h('p.cue', prompt), h('p.sentence', a.trim() && J(a), slot, b.trim() && J(b)), h('div.opts.three', bs.map(x => x.el))); fill(g.foot); });
-      if (ok) right++; judge(ok ? 'good' : 'oops'); voice(plain(text.replace('＿＿', answer))); tell(react(ok ? 'good' : 'oops', [english, why].filter(Boolean).join(' '))); await next('Continue'); return live(ok);
+      if (few && options.length > 2) options = [answer, pick(options.filter(o => o !== answer))];
+      asked++; const [english, why] = after.ja ? [ja ? '' : after.en.split('|')[0], ja ? J(after.ja) : after.en.split('|')[1]] : after.split('|'), slot = h('span.slot', { lang: 'ja' }, '　'), [a, b] = text.split('＿＿'); mood('think');
+      let again = false; const ok = await new Promise(done => { const bs = shuffle(options).map(o => { const x = h('button.opt', { onclick: () => { if (o !== answer && !again && bs.length > 2) { again = true; x.disabled = true; x.classList.add('near'); x.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); mood('think'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Have another go.')); return; } panel.querySelector('.nearnote')?.remove(); bs.forEach(y => { y.el.disabled = true; if (y.o === answer) y.el.classList.add('ok'); }); if (o !== answer) x.classList.add('no'); fill(slot, jp(answer)); slot.classList.add('filled'); done(o === answer); } }, h('span', J(o, { tap: false }))); return { el: x, o }; }); fill(panel, h('p.cue', ask(prompt)), h('p.sentence', a.trim() && J(a), slot, b.trim() && J(b)), h('div.opts.three', bs.map(x => x.el))); fill(g.foot); });
+      if (ok) right++; judge(ok ? 'good' : 'oops'); voice(plain(text.replace('＿＿', answer))); tell(react(ok ? 'good' : 'oops', h('span', english, english && ' ', why))); await next('Continue'); return live(ok);
     },
     async act(name, detail) {
       fill(g.foot); set.dataset.talk = '';
@@ -88,7 +106,7 @@ export function playQuest(id, theme) {
         reunite: async () => { sfx('sale'); mood('happy'); fill(panel, h('p.cue', 'The manager calls for her over the speakers…')); await wait(1700); show('supa-found'); sfx('win'); mood('love'); fill(panel, h('p.cue', h('strong', 'Found her!'), ' The little one runs straight into her arms.')); await next('Continue'); show('supa-in'); },
         aisle: async () => { fill(panel, h('p.cue', 'The manager is looking after the child now.')); await wait(1500); show('supa-in'); mood('happy'); },
         leave: async () => { sfx('door'); show(where + '-out', 'open'); mood('wave'); ambience('evening'); await wait(1100); },
-        gate: async () => { sfx('tap'); set.classList.remove('shut'); set.classList.add('open'); fill(panel, h('p.cue', 'You tap your NyaPass. ピッ！')); mood('conductor'); await wait(1100); show('station-platform'); mood('happy'); },
+        gate: async () => { sfx('tap'); set.classList.remove('shut'); set.classList.add('open'); fill(panel, h('p.cue', 'You tap your card. ピッ！'), purseNow()); mood('conductor'); await wait(1100); show('station-platform'); mood('happy'); },
         stop: async () => { fill(panel, h('p.cue', h('span', { lang: 'ja' }, 'ピンポーン！'), ' The gate shuts.')); set.classList.add('shut'); sfx('already'); mood('surprised'); await wait(1000); },
         slot: async () => { set.classList.remove('shut'); fill(panel, h('p.cue', 'You put your ticket in the slot.')); set.classList.add('ticketed'); sfx('lift'); await wait(700); sfx('beep'); set.classList.add('open'); mood('conductor'); await wait(900); },
         platform: async () => { show('station-platform'); mood('happy'); await wait(300); },
@@ -108,16 +126,18 @@ export function playQuest(id, theme) {
         arrive: async () => { ambience('platform'); show('station-arrive', 'going'); sfx('doors'); mood('cheer'); await wait(900); },
       }; await A[name](); return live();
     },
+    // A small trash moment from litter-moments.js, now and then. It isn't scored, and it can be skipped.
+    async trash(id) { set.dataset.talk = 'mike'; await playMoment(id, { panel, foot: g.foot, live, mood, en: () => en }); set.dataset.talk = ''; return live(); },
     going: name => { view.dest = view.stop = plain(name); },
-    async brief(text, npc) { view.npc = npc; show(frameOf(where)); mood('think'); set.dataset.talk = ''; fill(panel, h('p.kicker', 'Your situation'), h('p.brief', text)); await next('I\'m ready'); return live(); },
+    async brief(text, npc) { view.npc = npc; show(frameOf(where)); mood('think'); set.dataset.talk = ''; fill(panel, h('p.kicker', ja ? '今のこと' : 'Your situation'), h('p.brief', t(text))); await next('I\'m ready'); return live(); },
     // Buttons with one right answer. A miss is crossed out and explained, and you go on until you find it. Gives back whether the first try was right.
     async solve(prompt, { line, before, box, list, draw, answer, right: well = '', wrong = '' }) {
       asked++; mood('think'); set.dataset.talk = ''; if (line) talking(line[0]); let ok = true;
       await new Promise(done => {
-        const bs = list.map((o, i) => { const b = h('button', { type: 'button', onclick: () => { panel.querySelector('.nearnote')?.remove(); if (o.v !== answer) { ok = false; b.disabled = true; b.classList.add('near'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); mood('think'); sfx('tap'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not that one.'), ' ' + wrong)); return; } bs.forEach(x => (x.disabled = true)); b.classList.add('ok'); done(); } }); draw(b, o, i); return b; });
-        fill(panel, h('p.cue', prompt), line && h('div.lrow', h('p.sentence', J(line[1])), sayBtn(plain(line[1]), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[line[0]] }))), line && h('p.tr', { hidden: !en }, line[2]), before, box(bs)); panel.scrollTop = 0; fill(g.foot); if (line) voice(plain(line[1]), { role: ROLE[line[0]] });
+        const bs = list.map((o, i) => { const b = h('button', { type: 'button', onclick: () => { panel.querySelector('.nearnote')?.remove(); if (o.v !== answer) { ok = false; b.disabled = true; b.classList.add('near'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); mood('think'); sfx('tap'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ja ? '' : ' Not that one.'), ' ', t(wrong))); return; } bs.forEach(x => (x.disabled = true)); b.classList.add('ok'); done(); } }); draw(b, o, i); return b; });
+        fill(panel, h('p.cue', ask(prompt)), line && h('div.lrow', h('p.sentence', J(line[1])), sayBtn(plain(line[1]), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[line[0]] }))), line && h('p.tr', { hidden: !en }, line[2]), before, box(bs)); panel.scrollTop = 0; fill(g.foot); if (line) voice(plain(line[1]), { role: ROLE[line[0]] });
       });
-      if (ok) right++; judge(ok ? 'good' : 'okay'); panel.querySelectorAll('.tr.keep').forEach(x => (x.hidden = false)); tell(ok ? react('good', well) : h('div.react', { role: 'status' }, h('strong.good', 'That\'s it.'), well && h('p', well))); await next('Continue'); return live(ok);
+      if (ok) right++; judge(ok ? 'good' : 'okay'); panel.querySelectorAll('.tr.keep').forEach(x => (x.hidden = false)); tell(ok ? react('good', well) : h('div.react', { role: 'status' }, h('strong.good', ja ? 'そう、それ！' : 'That\'s it.'), well && h('p', t(well)))); await next('Continue'); return live(ok);
     },
     // A machine's touchscreen.
     screen({ goal, line, keys, answer, price }) {
@@ -154,9 +174,9 @@ export function playQuest(id, theme) {
     // A paper form. The facts are in English, the form is in Japanese, and mistakes can be put right once.
     async form({ prompt, facts, rows }) {
       asked++; mood('think'); set.dataset.talk = 'mike'; const got = rows.map(() => null), lines = rows.map(([ja, english, opts], i) => { const bs = opts.map(o => h('button', { type: 'button', role: 'radio', 'aria-checked': 'false', onclick: () => { got[i] = o; bs.forEach((b, k) => b.setAttribute('aria-checked', String(opts[k] === o))); el.classList.remove('off'); sfx('tap'); check.disabled = got.includes(null); } }, J(o, { tap: false }))), el = h('div.qfield', { role: 'radiogroup', 'aria-label': english }, h('div.flabel', h('span', J(ja)), h('small.tr', { hidden: !en }, english)), h('div.fopts', bs)); return { el, bs }; });
-      const check = h('button.btn.main.wide', { disabled: true }, 'Hand it in'); fill(panel, h('p.cue', prompt), h('ul.qfacts', facts.map(f => h('li', f))), h('div.form-paper', lines.map(l => l.el))); panel.scrollTop = 0; fill(g.foot, check);
-      let first = true; await new Promise(done => { check.onclick = () => { const bad = rows.map((r, i) => (got[i] === r[3] ? -1 : i)).filter(i => i >= 0); panel.querySelector('.nearnote')?.remove(); if (!bad.length) return done(); if (!first) { rows.forEach((r, i) => lines[i].bs.forEach((b, k) => b.setAttribute('aria-checked', String(r[2][k] === r[3])))); return done(); } first = false; bad.forEach(i => lines[i].el.classList.add('off')); mood('think'); sfx('tap'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), bad.length > 1 ? ` ${bad.length} lines need another look.` : ' One line needs another look.'))); }; });
-      lines.forEach(l => { l.el.classList.remove('off'); l.bs.forEach(b => (b.disabled = true)); }); if (first) right++; judge(first ? 'good' : 'okay'); panel.querySelectorAll('.qfield .tr').forEach(x => (x.hidden = false)); tell(first ? react('good', 'All filled in, first time.') : h('div.react', { role: 'status' }, h('strong.good', 'All filled in.'))); await next('Continue'); return live(first);
+      const check = h('button.btn.main.wide', { disabled: true }, ja ? J('これ で いい です', { tap: false }) : 'Hand it in'); fill(panel, h('p.cue', ask(prompt)), h('ul.qfacts', facts.map(f => h('li', ask(f)))), h('div.form-paper', lines.map(l => l.el))); panel.scrollTop = 0; fill(g.foot, check);
+      let first = true; await new Promise(done => { check.onclick = () => { const bad = rows.map((r, i) => (got[i] === r[3] ? -1 : i)).filter(i => i >= 0); panel.querySelector('.nearnote')?.remove(); if (!bad.length) return done(); if (!first) { rows.forEach((r, i) => lines[i].bs.forEach((b, k) => b.setAttribute('aria-checked', String(r[2][k] === r[3])))); return done(); } first = false; bad.forEach(i => lines[i].el.classList.add('off')); mood('think'); sfx('tap'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ja ? '' : bad.length > 1 ? ` ${bad.length} lines need another look.` : ' One line needs another look.'))); }; });
+      lines.forEach(l => { l.el.classList.remove('off'); l.bs.forEach(b => (b.disabled = true)); }); if (first) right++; judge(first ? 'good' : 'okay'); panel.querySelectorAll('.qfield .tr').forEach(x => (x.hidden = false)); tell(first ? react('good', ja ? '' : 'All filled in, first time.') : h('div.react', { role: 'status' }, h('strong.good', ja ? 'できました' : 'All filled in.'))); await next('Continue'); return live(first);
     },
     async shop({ list, shelf, budget, sale }) {
       mood('happy'); const items = [], price = k => (k === sale ? GOODS[k][2] / 2 : GOODS[k][2]), order = shuffle(shelf), total = () => items.reduce((a, k) => a + price(k), 0);
@@ -177,23 +197,23 @@ export function playQuest(id, theme) {
     async bill(w, line, reading, english) { talking(w); fill(panel, who(w, [h('div.lrow', h('p.sentence', J(line)), sayBtn(plain(line), 'Play audio', () => ({ role: ROLE[w] }))), reading && h('p.muted', { lang: 'ja' }, reading), english && h('p.tr', { hidden: !en }, english)])); voice(plain(line), { role: ROLE[w] }); },
     // Coins on a tray, until there's enough. Gives back how much was put in.
     async coins(total, prompt, { extra, label = 'Pay' } = {}) {
-      const tray = [], sum = h('strong'), coins = h('div.tray', { 'aria-label': 'Coin tray' }), got = () => tray.reduce((a, b) => a + b, 0), pay = h('button.btn.main.wide', label), money = (v, on, name) => h('button.money', { 'data-v': v, 'aria-label': name, onclick: on }, String(v));
-      const draw = () => { fill(coins, tray.length ? tray.map((v, i) => money(v, () => { tray.splice(i, 1); sfx('lift'); draw(); }, `Take back ${v} yen`)) : h('span.muted', 'Tap the money to pay')); sum.textContent = `${got()}円 of ${total}円`; pay.disabled = got() < total; };
-      fill(panel, h('p.cue', prompt), extra, coins, h('p', sum), h('div.purse', COINS.map(v => money(v, () => { if (tray.length >= 24) return; if (got() >= total) return toast('That\'s enough. You can pay now.'); tray.push(v); sfx('coin'); draw(); }, `${v} yen`)))); fill(g.foot, pay); draw();
+      const tray = [], sum = h('strong'), coins = h('div.tray', { 'aria-label': 'Coin tray' }), got = () => tray.reduce((a, b) => a + b, 0), pay = h('button.btn.main.wide', t(label)), money = (v, on, name) => h('button.money', { 'data-v': v, 'aria-label': name, onclick: on }, String(v));
+      const draw = () => { fill(coins, tray.length ? tray.map((v, i) => money(v, () => { tray.splice(i, 1); sfx('lift'); draw(); }, `Take back ${v} yen`)) : h('span.muted', t({ en: 'Tap the money to pay', ja: 'お金[かね]を 押[お]してください=押す 。' }))); sum.textContent = ja ? `${got()}円 / ${total}円` : `${got()}円 of ${total}円`; pay.disabled = got() < total; };
+      fill(panel, h('p.cue', ask(prompt)), extra, coins, h('p', sum), h('div.purse', COINS.map(v => money(v, () => { if (tray.length >= 24) return; if (got() >= total) return toast(ja ? 'もう だいじょうぶです。' : 'That\'s enough. You can pay now.'); tray.push(v); sfx('coin'); draw(); }, `${v} yen`)))); fill(g.foot, pay); draw();
       await new Promise(ok => pay.addEventListener('click', ok)); return live(got());
     },
-    // only: 'cash' or 'cashless'. low: the NyaPass turns out to be empty.
+    // only: 'cash' or 'cashless'. low: there isn't enough on the story's card.
     async pay(total, { only, low, who: w = '店員' } = {}) {
       const reading = yen(total), sign = only === 'cash' ? ['現金のみ', 'Cash only'] : only === 'cashless' ? ['キャッシュレス専用', 'No cash at this till'] : null; await s.bill(w, `お会計[かいけい]=:the bill は ${total}円[えん] です 。`, reading); if (sign) panel.prepend(h('p.tillsign', h('b', { lang: 'ja' }, sign[0]), h('span.tr', { hidden: !en }, sign[1])));
-      let how, empty = low;
+      let how; if (low && !only) purse.set(Math.max(10, total - pick([50, 120, 200])));
       for (;;) {
         how = await new Promise(ok => fill(g.foot, h('div.ways', PAY.map(([k, ja, label]) => h('button.btn', { onclick: () => ok(k) }, h('span', { lang: 'ja' }, plain(ja).replace('。', '')), h('small', label)))))); await live();
         fill(g.foot); set.dataset.talk = 'mike'; await Promise.race([voice(plain(PAY.find(x => x[0] === how)[1])), wait(2600)]); await live();
-        const no = only === 'cash' && how !== 'cash' ? ['すみません 、 現金[げんきん] だけ です 。', 'Sorry, cash only.'] : only === 'cashless' && how === 'cash' ? ['すみません 、 この レジ は 現金[げんきん] が 使[つか]えません=使える 。', "Sorry, you can't use cash at this till."] : empty && how === 'ic' ? ['残高[ざんだか]=:balance が 足[た]りません=足りる 。', "There isn't enough on your card."] : null;
-        if (!no) break; if (how === 'ic') empty = false; sfx('already'); mood('surprised'); await s.bill(w, no[0], '', no[1]);
-        if (low && how === 'ic' && !only) { const top = await new Promise(ok => fill(g.foot, h('div.row', h('button.btn', { onclick: () => ok(false) }, 'Pay another way'), h('button.btn.main', { onclick: () => ok(true) }, 'Top up here')))); await live(); if (top) { await s.say('ミケ', 'チャージ を お願[ねが]いします 。', "I'd like to top up, please."); sfx('coin'); await s.bill(w, '1000円[えん] チャージ しました=する 。', '', "I've added 1000 yen."); await next(); await live(); how = 'ic'; break; } empty = true; }
+        const no = only === 'cash' && how !== 'cash' ? ['すみません 、 現金[げんきん] だけ です 。', 'Sorry, cash only.'] : only === 'cashless' && how === 'cash' ? ['すみません 、 この レジ は 現金[げんきん] が 使[つか]えません=使える 。', "Sorry, you can't use cash at this till."] : how === 'ic' && purse.balance < total ? ['残高[ざんだか]=:balance が 足[た]りません=足りる 。', "There isn't enough on your card."] : null;
+        if (!no) break; sfx('already'); mood('surprised'); await s.bill(w, no[0], '', no[1]);
+        if (how === 'ic' && !only) { const top = await new Promise(ok => fill(g.foot, h('div.row', h('button.btn', { onclick: () => ok(false) }, 'Pay another way'), h('button.btn.main', { onclick: () => ok(true) }, 'Top up here')))); await live(); if (top) { await s.say('ミケ', 'チャージ を お願[ねが]いします 。', "I'd like to top up, please."); while (purse.balance < total) { purse.topUp(1000); sfx('coin'); await s.bill(w, '1000円[えん] チャージ しました=する 。', '', "I've added 1000 yen."); panel.append(purseNow()); await next(); await live(); } break; } }
       }
-      if (how !== 'cash') { sfx('tap'); mood('conductor'); fill(panel, h('p.cue', how === 'ic' ? 'ピッ！ Paid with your NyaPass.' : how === 'card' ? 'ピピッ！ You hold your card to the reader.' : 'ピロン！ The clerk scans the code on your phone.'), h('p.muted', 'It\'s only pretend money, so your points are safe.')); await next(); return live('ic'); }
+      if (how !== 'cash') { const before = purse.balance; if (how === 'ic') purse.spend(total); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', how === 'ic' ? 'ピッ！ Paid with your card.' : how === 'card' ? 'ピピッ！ You hold your card to the reader.' : 'ピロン！ The clerk scans the code on your phone.'), how === 'ic' && purseNow(`${cash(before)} − ${cash(total)}`), h('p.muted', 'It\'s only pretend money, so your points are safe.')); await next(); return live('ic'); }
       const back = await s.coins(total, 'Put the money on the tray.', { extra: h('p.muted', { lang: 'ja' }, reading) }) - total; sfx('till');
       if (!back) { mood('proud'); await s.bill(w, 'ちょうど=:exactly です ね 。 ありがとうございます 。', '', 'Exactly right. Thank you.'); tell(h('p.muted', 'The exact amount!')); }
       else { mood('happy'); await s.bill(w, `${back}円[えん] の お返[かえ]し=:change (said by the shop) です 。`, yen(back), `Here's your change: ${back} yen.`); }
@@ -208,10 +228,13 @@ export function playQuest(id, theme) {
       fill(panel, h('div.stub', h('small', { lang: 'ja' }, '東京から'), h('strong', { lang: 'ja' }, `${got}円区間`), h('small', { lang: 'ja' }, '当日限り有効')), h('p.cue', 'The machine prints your ticket.'), paid > got && h('p.muted', `Your change drops into the tray: ${paid - got} yen.`));
       if (got < fare) tell(react('okay', `${name} costs ${fare} yen, so you'll pay the rest when you get out.`)); else if (got > fare) tell(react('okay', `${name} only costs ${fare} yen. This ticket works, but you paid ${got - fare} yen too much.`)); await next(); return live(got);
     },
-    // Tops up the NyaPass. Most machines only take cash for this.
+    // Puts pretend money on the story's card. Most machines only take cash for this. balance: what's on it when the story says so.
+    balance: n => purse.set(n),
+    // Out through the gates at the other end, where the fare comes off.
+    async out(fare) { show('station-exit'); set.classList.add('open'); purse.spend(fare); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', 'You tap out. ピッ！'), purseNow(`The fare was ${cash(fare)}.`)); await next(); return live(); },
     async charge() {
-      mood('think'); const n = await new Promise(ok => { fill(panel, h('p.cue', 'How much would you like to add?'), h('div.lrow', h('p.sentence', J('チャージ する 金額[きんがく]=:amount を 選[えら]んでください=選ぶ 。')), sayBtn('チャージする金額を選んでください。', 'Play audio', () => ({ role: ROLE.アナウンス }))), h('p.tr', { hidden: !en }, 'Please choose the amount to add.'), h('div.fares', [1000, 2000, 3000].map(v => h('button.btn', { onclick: () => ok(v) }, `${v}円`)))); fill(g.foot); voice('チャージする金額を選んでください。', { role: ROLE.アナウンス }); }); await live();
-      sfx('till'); mood('happy'); await s.bill('アナウンス', `${n}円[えん] チャージ しました=する 。`, yen(n), `${n} yen has been added.`); await next(); return live(n);
+      mood('think'); const n = await new Promise(ok => { fill(panel, h('p.cue', 'How much would you like to add?'), h('div.lrow', h('p.sentence', J('チャージ する 金額[きんがく]=:amount を 選[えら]んでください=選ぶ 。')), sayBtn('チャージする金額を選んでください。', 'Play audio', () => ({ role: ROLE.アナウンス }))), h('p.tr', { hidden: !en }, 'Please choose the amount to add.'), h('div.fares', [1000, 2000, 3000].map(v => h('button.btn', { onclick: () => ok(v) }, `${v}円`))), purseNow()); fill(g.foot); voice('チャージする金額を選んでください。', { role: ROLE.アナウンス }); }); await live();
+      sfx('till'); mood('happy'); await s.bill('アナウンス', `${n}円[えん] チャージ しました=する 。`, yen(n), `${n} yen has been added.`); purse.topUp(n); panel.append(purseNow()); await next(); return live(n);
     },
     // One track, three kinds of train. Read the stopping chart, then the sign on each train as it comes in, and get on one that stops.
     async trains({ to, en: name, end, endEn, reach }) {
@@ -236,6 +259,8 @@ export function playQuest(id, theme) {
       fill(panel, h('p.cue', `Platform ${got.track}, the ${got.time}.`), h('p.sentence', J(`${got.track}番線[ばんせん]=:platform number で 待[ま]ちます=待つ 。`))); voice(`${got.track}番線で待ちます。`); await next(); return live(got.track);
     },
   };
+  Object.assign(s, dailyTools({ s, g, set, panel, view, show, live, next, wait, judge, react, tell, voice, J, talking, mood, html, mode, id, title: q.title, english: () => en, help: o => { few = o.few; en = o.english; regular = o.quiet || (!o.english && trips >= 4); enBtn.setAttribute('aria-pressed', String(en)); enBtn.hidden = !!o.only; }, count: ok => { if (ok) right++; else asked++; } }));
+  Object.assign(s, rideSteps({ s, g, set, panel, view, show, live, next, wait, judge, react, tell, voice, J, talking, mood, html, mode, t, ask, english: () => en && !ja, japanese: () => ja, count: ok => { if (ok === undefined) asked++; else if (ok) right++; } }));
   const fly = (from, to, k) => { if (calm() || !from?.animate) return; const a = from.getBoundingClientRect(), b = to.getBoundingClientRect(), el = html('flying', icon(k)); el.style.cssText = `left:${a.left + a.width / 2 - 24}px;top:${a.top + 8}px`; document.body.append(el); el.animate([{ transform: 'none' }, { transform: `translate(${(b.left - a.left) / 2}px,${(b.top - a.top) / 2 - 60}px) scale(1.15)`, offset: .45 }, { transform: `translate(${b.left + b.width / 2 - a.left - a.width / 2}px,${b.top - a.top}px) scale(.5)` }], { duration: 460, easing: 'ease-in' }).onfinish = () => el.remove(); };
   const fxBtn = h('button.btn.quiet', { 'aria-pressed': String(effectsOn()), onclick: e => { if (muted()) return toast('Sound is off for the whole app. You can turn it on in Settings.'); const on = !effectsOn(); setEffects(on); e.currentTarget.setAttribute('aria-pressed', String(on)); if (on) { sfx('tap'); toast('Sound effects on.'); } else toast('Sound effects off.'); } }, 'Effects');
   const enBtn = h('button.btn.quiet', { 'aria-pressed': 'false', onclick: e => { en = !en; e.currentTarget.setAttribute('aria-pressed', String(en)); panel.querySelectorAll('.tr:not(.keep)').forEach(x => { x.hidden = !en || (panel.dataset.hide === '1'); }); } }, 'English');
@@ -245,15 +270,16 @@ export function playQuest(id, theme) {
     // First press starts everything, so nothing makes a sound before the learner is ready.
     show(frameOf(where)); mood('wave'); const n = Object.keys(seen(id)).length;
     fill(panel, h('h1.qtitle', { lang: 'ja' }, jp(q.title)), h('p', q.en, /[?!]$/.test(q.en) ? ' ' : '. ', h('span.muted', q.place)), h('p.muted', `It's a little different every time. ${n ? `You have found ${n} of ${Object.keys(q.endings).length} stamps.` : `There are ${Object.keys(q.endings).length} stamps to find, one for each ending.`}`), regular && h('p.muted', 'You\'re a regular here now, so you won\'t see the English until you\'ve answered.'), effectsOn() && h('p.muted', 'This one has sound effects and some background noise. Tap Effects to turn them off.'));
-    await next('Start'); await live(); const ending = await q.play(s); await live(); finish(ending);
+    if (q.levels) { const set0 = rideStart({ q, theme, panel, jp }); const go = next('Start'); set0.redraw(); await go; const c = set0(); ja = c.ja; hard = LEVELED.indexOf(c.lv) > 2; s.lv = c.lv; en = c.lv === 'NEW' && !ja; enBtn.setAttribute('aria-pressed', String(en)); enBtn.hidden = ja; root.classList.toggle('ja', ja); root.classList.toggle('asks', hard); if (ja) { fill(fxBtn, '効果音'); g.stage.parentNode.querySelector('.gname').replaceChildren(jp(q.title)); } } else await next('Start');
+    await live(); const ending = await q.play(s); await live(); finish(ending);
   })();
   async function finish(end) {
-    const [title, sub, face, text] = q.endings[end], first = !seen(id)[end]; g.quit(); ambience(null); sfx('win');
-    S.data.scenes = { ...S.data.scenes, [id]: { ...seen(id), [end]: (seen(id)[end] || 0) + 1 } };
+    const [title, sub, face, text, textJa] = q.endings[end], J1 = (a, b) => (ja && b ? jp(b) : a), first = !seen(id)[end]; g.quit(); ambience(null); sfx('win');
+    S.data.scenes = { ...S.data.scenes, [id]: { ...S.data.scenes?.[id], [end]: (seen(id)[end] || 0) + 1 } };
     try { const r = await send('scenes', { id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch (e) { unsaved(e); }
     const got = seen(id), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
-    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', { 'data-stamp-shown': `s:${id}:${end}` }, stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`),
-      h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, 'Go again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide', { href: '#/library/quests' }, 'Back to side quests')),
-      h('section', h('h2', `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('a.btn.quiet', { href: '#/stamps/see/' + encodeURIComponent(`s:${id}:${end}`) }, 'See it in your stamp book'), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), h('small', v[1])] : [h('strong', '？？？'), h('small', 'Not found yet')])))))); scrollTo(0, 0);
+    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', { 'data-stamp-shown': `s:${id}:${end}` }, stampPic(id, end))), h('p.kicker', J1(first ? 'New stamp!' : 'You have this stamp already', first ? '新[あたら]しい スタンプ ！' : 'この スタンプ は もう あります 。')), h('h1', { lang: 'ja' }, title), !ja && h('p.lead', sub), !ja && h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', J1(text, textJa)), asked > 0 && h('p.muted', J1(`You got ${right} of ${asked} spot on.`, `${asked} の 中[なか] で 、 ${right} できました 。`)), psaBreak(where === 'station' ? 'station' : 'street'),
+      h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, J1('Go again', JA['Go again'])), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, J1(`Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`, `新[あたら]しい 言葉[ことば] を 復習[ふくしゅう] に 入[い]れる （ ${fresh.length} ）`)), h('a.btn.wide', { href: '#/library/quests' }, J1('Back to side quests', JA['Back to side quests']))),
+      h('section', h('h2', ja ? `スタンプ ${Object.keys(got).length} / ${Object.keys(q.endings).length}` : `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('a.btn.quiet', { href: '#/stamps/see/' + encodeURIComponent(`s:${id}:${end}`) }, J1('See it in your stamp book', 'スタンプ の 本[ほん] で 見[み]る')), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), !ja && h('small', v[1])] : [h('strong', '？？？'), h('small', J1('Not found yet', JA['Not found yet']))])))))); s.ending?.(document.getElementById('app')); scrollTo(0, 0);
   }
 }

@@ -6,7 +6,8 @@ import { drawnArt } from './stamps.js';
 export const SHAPES = { round: 'Round', square: 'Square', soft: 'Cushion', wavy: 'Wavy', scallop: 'Scalloped', flower: 'Flower', clover: 'Clover', hexagon: 'Hexagon', octagon: 'Octagon', ticket: 'Postage stamp', plum: 'Plum blossom', shield: 'Shield', sun: 'Sunburst', drop: 'Petal' };
 export const BORDERS = { double: 'Double line', single: 'Single line', thick: 'Thick line', dotted: 'Dots', dashed: 'Dashes', rails: 'Rails', beads: 'Beads', stars: 'Stars', lace: 'Lace', none: 'No border' };
 // Special inks, from special to rarest. They’re for stamps that took real work, and for the secret ones. Never for luck, and never for a day that can be missed for good.
-export const FINISHES = { silver: 'Silver ink', gold: 'Gold ink', shimmer: 'Shimmering ink' };
+export const FINISHES = { silver: 'Silver ink', gold: 'Gold ink', shimmer: 'Shimmering ink', foil: 'Rainbow foil' };
+export const OUR_FINISHES = ['foil']; // only for a whole anime series, so nothing else ever looks like it
 export const SECTIONS = ['lines', 'quests', 'talks', 'stories', 'radio', 'news', 'manga', 'anime', 'station', 'places', 'tests', 'express', 'daily', 'days', 'own'];
 export const INKS = { '#B3352B': 'Vermilion', '#C2410C': 'Persimmon', '#8A5A00': 'Mustard', '#1F7A4A': 'Pine', '#4D7C0F': 'Matcha', '#0F6E6E': 'Teal', '#0B6291': 'Sea blue', '#2B4A9B': 'Indigo', '#6B4A9E': 'Wisteria', '#B02F63': 'Plum', '#7A5212': 'Chestnut', '#34495E': 'Slate' };
 export const MOST = { parts: 12, ja: 40, kana: 120, en: 60, how: 120, story: 300, words: 8, group: 40, top: 14, bottom: 22, big: 4, held: 3, name: 40, bytes: 6000 };
@@ -28,7 +29,7 @@ export const isStampId = s => typeof s === 'string' && ID.test(s);
 // The design alone. Gives back a tidy copy, or throws with words an owner can act on.
 export function checkDesign(d, { ours = false } = {}) {
   const no = m => { throw new Error(m); }, out = {}; if (!thing(d)) no('The stamp has no design.');
-  const finish = Object.hasOwn(FINISHES, d.finish ?? '') ? { finish: d.finish } : {};
+  const finish = Object.hasOwn(FINISHES, d.finish ?? '') && (ours || !OUR_FINISHES.includes(d.finish)) ? { finish: d.finish } : {};
   if (ours && d.drawn !== undefined) { if (!drawnArt(d.drawn)) no(`There’s no picture called "${d.drawn}".`); return { drawn: d.drawn, ...finish }; }
   Object.assign(out, finish);
   if (!Object.hasOwn(SHAPES, d.shape)) no('Choose one of the shapes.'); out.shape = d.shape; if (!Object.hasOwn(BORDERS, d.border)) no('Choose one of the borders.'); out.border = d.border;
@@ -48,7 +49,7 @@ export function checkDesign(d, { ours = false } = {}) {
 // How a stamp is earned.
 const LEVEL = /^N[1-5]$/, day = s => { const m = /^(?:(\d{4})-)?(\d\d)-(\d\d)$/.exec(s ?? ''); if (!m) return false; const t = new Date(Date.UTC(+(m[1] || 2024), m[2] - 1, +m[3])); return t.getUTCMonth() === m[2] - 1 && t.getUTCDate() === +m[3]; }, name = s => typeof s === 'string' && s.length > 0 && s.length <= 80 && clean(s), count = n => Number.isInteger(n) && n > 0 && n <= 100000;
 const WAYS = {
-  scene: e => name(e.id) && (e.ending === undefined || name(e.ending)) && { id: e.id, ...(e.ending !== undefined && { ending: e.ending }) }, any: e => Array.isArray(e.of) && e.of.length > 0 && e.of.length <= 200 && e.of.every(name) && { of: [...e.of] }, all: e => WAYS.any(e), met: e => WAYS.any(e), story: e => name(e.id) && { id: e.id }, stop: e => name(e.id) && { id: e.id }, line: e => name(e.id) && { id: e.id },
+  scene: e => name(e.id) && (e.ending === undefined || name(e.ending)) && { id: e.id, ...(e.ending !== undefined && { ending: e.ending }) }, any: e => Array.isArray(e.of) && e.of.length > 0 && e.of.length <= 200 && e.of.every(name) && { of: [...e.of] }, all: e => WAYS.any(e), season: e => WAYS.any(e) && count(e.n) && e.n <= 200 && e.of.length <= e.n && { of: [...e.of], n: e.n }, met: e => WAYS.any(e), story: e => name(e.id) && { id: e.id }, stop: e => name(e.id) && { id: e.id }, line: e => name(e.id) && { id: e.id },
   days: e => count(e.n) && { n: e.n }, words: e => count(e.n) && { n: e.n }, date: e => day(e.on) && { on: e.on }, writing: e => ['hiragana', 'katakana'].includes(e.set) && { set: e.set },
   exam: e => LEVEL.test(e.level) && ['done', 'pass'].includes(e.result) && { level: e.level, result: e.result }, graded: e => name(e.level) && ['finish', 'pass', 'top'].includes(e.stamp) && { level: e.level, stamp: e.stamp }, hand: () => ({}),
 };
