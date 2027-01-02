@@ -521,8 +521,8 @@ Now ask them to take one of you.|今度[こんど]は、自分[じぶん]の 写
 もらえますか asks them to do it for you.|「もらえますか」は、相手[あいて]に 何[なに]かを して ほしい 時[とき]に 使[つか]います。
 They hand back your phone.|その 人[ひと]が 携帯電話[けいたいでんわ]を 返[かえ]して くれました。
 Read a notice at a temple|お寺[てら]の お知[し]らせを 読[よ]む
-Read the notice at the temple gate|お寺[てら]の 門[もん]の お知[し]らせを 読[よ]んだ
-There's a long notice beside the gate.|門[もん]の 横[よこ]に 長[なが]い お知[し]らせが あります。
+Read a long notice at a temple|お寺[てら]の 長[なが]い お知[し]らせを 読[よ]んだ
+There's a long notice beside the main hall.|本堂[ほんどう]の 横[よこ]に 長[なが]い お知[し]らせが あります。
 You came back on Wednesday morning. You had the whole garden to yourself.|水曜日[すいようび]の 朝[あさ]に もう 一度[いちど] 来[き]ました。庭[にわ]には あなただけでした。
 When can't you visit?|入[はい]れないのは いつですか。
 お休みとさせていただきます is a humble way to say closed.|「お休[やす]みと させて いただきます」は、「休[やす]みます」の へりくだった 言[い]い方[かた]です。

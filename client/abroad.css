@@ -22,3 +22,5 @@
 @media(min-width:680px){.pathopts{grid-template-columns:1fr 1fr}}
 @media(min-width:1100px){.abroad .vfacts{grid-template-columns:1fr 1fr;align-items:start}.vphrases ul{columns:2;column-gap:32px}.vphrases li{break-inside:avoid}.pathopts{grid-template-columns:repeat(4,1fr)}.home .pathopts{grid-template-columns:1fr 1fr}}
 @media(max-width:359.98px){.tile.vtry{gap:10px;padding:12px}.vtry .vplace{width:88px}.vtry .print{width:64px}}
+/* Readings on the answers in a form stay clear of the button's edge. */
+.form-paper .fopts button:has(rt){padding-top:12px}.form-paper .flabel{margin-bottom:5px}
