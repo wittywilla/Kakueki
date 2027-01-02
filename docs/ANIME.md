@@ -51,7 +51,7 @@ Haru's grandmother has an old stamp book. It has room for the stamps of twelve s
 
 **Running jokes:** when a question is awkward, Mike says ニャー and pretends to be an ordinary cat. Maimai asks whether each train is an express. Ponkotsu beeps wrongly in a new way. Haru says 一人で, and Mike counts one cat.
 
-**Shape:** Season 1, out to the last stop (1 to 12). It ends as Kenzō opens the door and Haru doesn't know what to say. Season 2, the way back (13 to 24): bringing the two together, who remember two different arguments. Season 3, Haru's own book (25 to 36): a new line, a new traveller who keeps turning back at the gate, and the cap.
+**Shape:** Season 1, out to the last stop (1 to 12). It ends as Kenzō opens the door and Haru doesn't know what to say. Season 2, the way back (13 to 24): bringing the two together, who remember two different arguments. Season 3, Haru's own book (25 to 36): a new line, a new traveler who keeps turning back at the gate, and the cap.
 
 **Facts:** The line has twelve stops. 1 Kōen-mae, 2 Toshokan-mae, 3 Ichiba, 4 Kawa, 5 Gakkō-mae, 6 Onsen, 7 Tonneru, 8 Ringo-yama, 9 Umi, 10 Hashi, 11 Yuki-no-hara, 12 Hoshimidai. · Haru gave up on Monday, Tuesday and Wednesday, and left on a Thursday. · The stamp at Kōen-mae is a cat's paw. · Cats ride free. · The last page says 待っています, in new ink. · The old book is fifty years old. · Maimai's sign says 急行. · Haru calls their grandmother おばあちゃん. Her name isn't heard until episode 11.
 
@@ -71,7 +71,7 @@ Every morning they wait on opposite platforms for trains going opposite ways. Th
 | --- | --- | --- | --- | --- |
 | **Mimi**, a rabbit who mends hats | One friend who knows about the ears | That they hear everything | Every friend left when they found out | Learns to ask instead of listen |
 | **Mei** | To be seen as fine | She lost her job. She talks to nobody on a phone that isn't on | Her mother's pity | Says it aloud, first to Mimi |
-| **Ken**, station staff | To be a comedian | He practises at night to an empty platform | Silence after a joke | Gets one real laugh, then more |
+| **Ken**, station staff | To be a comedian | He practices at night to an empty platform | Silence after a joke | Gets one real laugh, then more |
 | **Sora**, a schoolchild | Four minutes of quiet | Why they take the long way to school | Being asked about it | Is the first to shout across |
 | **Mei's mother** | To be told the truth | She's known since the first week | Saying so | Comes to the station |
 
@@ -81,7 +81,7 @@ Every morning they wait on opposite platforms for trains going opposite ways. Th
 
 **Facts:** Mimi waits on platform 1, for the 8:12. Mei is on platform 2, for the 8:16 to the city. · They've had four minutes each weekday since the hat blew off. · Mei is "she". · Mei says she works at a company, and that her boss is funny. · There's no voice at the other end of Mei's phone. Mimi knows from episode 1, and hasn't said so. · On the morning in episode 1, Mei doesn't get on. She eats her packed lunch at 8:20. · That morning Mimi misses the 8:12 too, without meaning to. In episode 2 they let it go on purpose. · Mimi carries a sketchbook.
 
-**Episodes:** 1 The Person on the Phone · 2 The Morning (I) Didn't Get On · 3 Bench Number Seven · 4 Ken's Joke · 5 The Hat on the Other Side · 6 Rain on One Platform · 7 Sora's Long Way Round · 8 What Mimi Heard in Third Grade · 9 A Sign Nobody Wrote · 10 Mei's Birthday Cake for One · 11 Typhoon, with no trains · 12 You Could Hear Me · 13 Platform 2 Is Empty · 14 Lost Property · 15 Asking People · 16 The Mother · 17 Ken's Empty Theatre · 18 A Hat for Somebody's Head · 19 Sora Shouts · 20 Wrong Town, part one · 21 Part two · 22 The Interview · 23 The Phone Rings · 24 The Stairs · 25 The Same Bench · 26 Too Close to Talk · 27 Earmuffs · 28 Hats Mended Here · 29 The First Customer · 30 Ken's Real Theatre · 31 Mimi Says No · 32 Mei's First Day · 33 Two Different Trains · 34 The Station Will Close · 35 The Last 8:12 · 36 The Next Platform Over
+**Episodes:** 1 The Person on the Phone · 2 The Morning (I) Didn't Get On · 3 Bench Number Seven · 4 Ken's Joke · 5 The Hat on the Other Side · 6 Rain on One Platform · 7 Sora's Long Way Round · 8 What Mimi Heard in Third Grade · 9 A Sign Nobody Wrote · 10 Mei's Birthday Cake for One · 11 Typhoon, with no trains · 12 You Could Hear Me · 13 Platform 2 Is Empty · 14 Lost Property · 15 Asking People · 16 The Mother · 17 Ken's Empty Theater · 18 A Hat for Somebody's Head · 19 Sora Shouts · 20 Wrong Town, part one · 21 Part two · 22 The Interview · 23 The Phone Rings · 24 The Stairs · 25 The Same Bench · 26 Too Close to Talk · 27 Earmuffs · 28 Hats Mended Here · 29 The First Customer · 30 Ken's Real Theater · 31 Mimi Says No · 32 Mei's First Day · 33 Two Different Trains · 34 The Station Will Close · 35 The Last 8:12 · 36 The Next Platform Over
 
 ---
 

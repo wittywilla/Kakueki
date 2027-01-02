@@ -2,7 +2,7 @@
 欠航|けっこう|vs|cancellation of a flight or ferry
 払い戻し|はらいもどし|n|a refund of a fare
 振替|ふりかえ|n|switching to another service
-取り消し|とりけし|n|cancelling, taking back
+取り消し|とりけし|n|canceling, taking back
 悪天候|あくてんこう|n|bad weather
 大雪|おおゆき|n|heavy snow
 通行止め|つうこうどめ|n|road closed to traffic

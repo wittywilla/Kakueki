@@ -1,0 +1,19 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Kakueki Lite",
+  "identifier": "app.kakueki.client",
+  "app": { "windows": [], "withGlobalTauri": false, "security": { "capabilities": [] } },
+  "bundle": {
+    "active": true,
+    "useLocalToolsDir": true,
+    "targets": ["app", "dmg", "nsis", "deb", "appimage"],
+    "category": "Education",
+    "copyright": "Copyright the Kakueki contributors",
+    "shortDescription": "Opens your Kakueki server in a window of its own",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "resources": { "../../LICENSE": "LICENSE", "../../LICENSE-CONTENT": "LICENSE-CONTENT", "../../CREDITS.md": "CREDITS.md" },
+    "macOS": { "minimumSystemVersion": "13.0", "signingIdentity": "-", "entitlements": "Entitlements.plist" },
+    "windows": { "webviewInstallMode": { "type": "downloadBootstrapper" }, "nsis": { "installMode": "currentUser" } },
+    "linux": { "deb": { "depends": ["gstreamer1.0-plugins-base", "gstreamer1.0-plugins-good", "gstreamer1.0-pulseaudio", "xdg-utils"] }, "appimage": { "bundleMediaFramework": true } }
+  }
+}

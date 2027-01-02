@@ -1,14 +1,14 @@
-# More colours|いろいろな いろ|iroiro na iro
-黄色|きいろ|n|yellow (the colour)
+# More colors|いろいろな いろ|iroiro na iro
+黄色|きいろ|n|yellow (the color)
 紫|むらさき|n|purple
-灰色|はいいろ|n|grey
-オレンジ|オレンジ|n|orange (the colour)
+灰色|はいいろ|n|gray
+オレンジ|オレンジ|n|orange (the color)
 水色|みずいろ|n|light blue
 紺色|こんいろ|n|navy blue
 黄緑|きみどり|n|yellow-green
 ベージュ|ベージュ|n|beige
-金色|きんいろ|n|gold (the colour)
-銀色|ぎんいろ|n|silver (the colour)
+金色|きんいろ|n|gold (the color)
+銀色|ぎんいろ|n|silver (the color)
 真っ赤|まっか|adj-na|bright red, red all over
 真っ青|まっさお|adj-na|vivid blue; deathly pale
 真っ白|まっしろ|adj-na|pure white, snow-white
