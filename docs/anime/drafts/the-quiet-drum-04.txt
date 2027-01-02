@@ -112,7 +112,7 @@ hina 282 sweat g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5ts
 たける> うるさい ね ！ | (It's) {うるさい noisy}! | shout
 ひびき> … こわい 。 | ...(I'm) {こわい scared}.
 たける> え ？ ！ 何[なに] ？ ！ | {え Huh}?! {何 What}?! | shout
-[xn5tstreet wide] In front of the stage, everybody talks and laughs, and looks the other way. Fujita calls to them. Dad waves at Hibiki.
+[xn5tstreet wide] In the crowded street, everybody talks and laughs, and looks the other way. Fujita calls to them. Dad waves at Hibiki.
 + xn5tcrowdfront 170 206 100
 fumi 250 sweat g=180 up,down
 kofi 74 happy g=192 up,up back=1

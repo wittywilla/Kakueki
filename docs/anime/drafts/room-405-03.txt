@@ -1,0 +1,205 @@
+# a-room-405-3 | N5 | 十一足[じゅういっそく] の 靴[くつ] | Eleven Pairs of Shoes
+@ kind anime
+@ series room-405 3
+@ subtitles on
+@ about Ten people are running around in Room 405, and there's one name on the door. Then something breaks, and somebody screams.
+@ stamp hexagon double #6A3A2A #7A2E5A | 十一足 | TWENTY-TWO FEET | door 42 54 120; star 82 34 44 ink=2
+@ cast もも momo E Momo
+@ cast しげる shigeru C Shigeru
+@ cast ぼたん botan V Botan
+@ cast つばさ tsubasa B Tsubasa
+@ cast 音羽 takumi S Otowa
+@ word 四百五号室[よんひゃくごごうしつ] | Room 405
+@ word 音羽[おとは] | Otowa, a family name
+@ word 十一足[じゅういっそく] | eleven pairs (of shoes)
+@ word 足音[あしおと] | footsteps
+@ word します | there is (a sound)
+@ word 押[お]したくない | don't want to press
+@ word 押[お]しましょうか | shall I press it?
+@ word もらう | to get, to be given
+@ word くれる | to give (to me)
+@ word たこ | an octopus
+@ word けが | an injury
+@ word もも | Momo, a name
+@ word しげる | Shigeru, a name
+@ word ぼたん | Botan, a name
+@ word つばさ | Tsubasa, a name
+[xn5rroom wide time=night] Monday night, in Room 305. Momo sits on her futon and looks up. It sounds like ten people running.
+* noise none
++ futon 176 190 100 back
+momo 176 shock pose=seiza wear=pajamas
+* sound running
+* wait .6
+もも> … 馬[うま] が 、 十[じゅう] ？ ！ | ...{十 Ten} {馬 horses}?!
+* sound running
+* wait .5
+momo puzzled
+もも> … 馬[うま] じゃない 。 人[ひと] の 足音[あしおと] です ！ | ...(It) {じゃない isn't} a {馬 horse}. (It) {です is} {人+の people's} {足音 footsteps}!
+* titles
+% 名前[なまえ] は 、 一[ひと]つ | One Name
+[xn5rhall wide cut=fade] The fourth floor. Botan has come out of Room 404, and Momo has run up the stairs with her notebook. Shigeru comes in his pajamas.
+* noise hall
+botan 118 angry
+momo 40 proud wear=pajamas down,hold hold=xn5rbook,r,70
+shigeru 196 tired wear=pajamas
+ぼたん> 聞[き]いて=聞く ください ！ 十人[じゅうにん] の 足音[あしおと] が します=する ！ | Please {聞いて+ください listen}! {します There are} {十人+の ten people's} {足音 footsteps}!
+* sound running
+* wait .5
+shigeru shock
+しげる> … 十人[じゅうにん] ですか … 。 | ...{十人 Ten people}...?
+[xn5rplate close] The door of Room 405. There's one name on it: Otowa.
+* wait .8
+* mark door
+もも> … 名前[なまえ] は 、 一[ひと]つ です 。 「 音羽[おとは] 」 。 | ...(There) {です is} {一つ one} {名前 name}. "{音羽 Otowa}." | off
+しげる> はい 。 音羽[おとは] さん は 、 一人[ひとり] です 。 | {はい Yes}. {音羽 Otowa} {です is} {一人 one person}. | off
+ぼたん> じゃあ 、 あと の 九人[きゅうにん] は 、 だれ ？ ！ | {じゃあ Then} {だれ who} (are) {あと+の the other} {九人 nine}?! | off
+* sound lift-ding
+[xn5rhall wide] The lift opens, and Tsubasa rolls out. There's a box on his knees.
+tsubasa 58 happy from=left by=slide in=.9 hold,hold hold=box,both,70
+botan 168 puzzled
+shigeru 236 puzzled wear=pajamas
+momo 304 puzzled wear=pajamas
+つばさ> こんばんは 。 四百五号室[よんひゃくごごうしつ] の 荷物[にもつ] だ よ 。 | {こんばんは Good evening}. (It) {だ is} {四百五号室+の Room 405's} {荷物 parcel}.
+ぼたん> 荷物[にもつ] ？ 音羽[おとは] さん は 、 何[なに] を もらいました=もらう か ！ | A {荷物 parcel}? {何 What} did {音羽 Otowa} {もらいました get}?!
+* mark shoes
+?> しげる | つばさ さん 。 前[まえ] の 荷物[にもつ] は 、 何[なん] でした=です か 。 | {つばさ Tsubasa}. {何 What} {でした were} the {荷物 parcels} {前+の before}? | つばさ
+- right | 靴[くつ] でした=です 。 十一足[じゅういっそく] です 。 | (They) {でした were} {靴 shoes}. (It) {です is} {十一足 eleven pairs}.
+- near | 靴[くつ] でした=です 。 十一人[じゅういちにん] です 。 | (They) {でした were} {靴 shoes}. (It) {です is} {十一人 eleven people}. | 十一人[じゅういちにん] ？ ！ 箱[はこ] の 中[なか] に ？ ！ | {十一人 Eleven people}?! {中+に In} the {箱+の boxes}?!
+- wrong | 馬[うま] でした=です 。 小[ちい]さい 馬[うま] です 。 | (It) {でした was} a {馬 horse}. (It) {です is} a {小さい small} {馬#2 horse}. | 小[ちい]さい 馬[うま] ？ ！ 名前[なまえ] は ？ ！ | A {小さい small} {馬 horse}?! (And its) {名前 name}?!
+% 足[あし] が 二十二[にじゅうに] | Twenty-Two Feet
+[xn5rhall mid] Botan grabs her cheeks. Tsubasa smiles over the box.
+botan 226 shock cheek,cheek
+tsubasa 100 happy hold,hold hold=box,both,70
+ぼたん> 一人[ひとり] で 、 十一足[じゅういっそく] ？ ！ 足[あし] が 、 二十二[にじゅうに] ！ | {十一足 Eleven pairs} {一人+で for one person}?! {二十二 Twenty-two} {足 feet}!
+もも> … たこ ？ | ...An {たこ octopus}? | off
+ぼたん> たこ ！ ！ | An {たこ octopus}!!
+* wait .4
+もも> … でも 、 たこ の 足[あし] は 、 八[やっ]つ です 。 | ...{でも But} {たこ+の an octopus's} {足 legs} {です are} {八つ eight}. | off
+* react botan surprised
+[xn5rhall mid] Shigeru leans over to Tsubasa.
+shigeru 226 puzzled wear=pajamas
+tsubasa 100 plain hold,hold hold=box,both,70
+しげる> … どうして 、 言[い]いませんでした=言う か 。 | ...{どうして Why} didn't (you) {言いませんでした say} (so)?
+* wait .5
+つばさ> … だれ も 、 聞[き]かなかった=聞く から 。 | ...{から Because} {だれ+も nobody} {聞かなかった asked}.
+* wait .7
+[xn5rhall wide] The running stops. For a moment, the corridor is completely quiet. Then something breaks.
+tsubasa 58 plain hold,hold hold=box,both,70
+botan 168 plain
+shigeru 236 plain wear=pajamas
+momo 304 plain wear=pajamas
+* noise none
+* wait 1
+* sound crash
+! ガシャーン
+* react momo surprised
+botan shock
+shigeru shock
+tsubasa shock
+* wait .5
+* mark scream
+音羽> わあああ ！ ！ | {わあああ Aaaah}!! | off
+* wait 1
+もも> … 音羽[おとは] さん ？ ！ | ...{音羽 Otowa}?!
+[xn5rhall mid] Shigeru holds his finger out to the bell. The finger shakes.
+momo 92 puzzled wear=pajamas
+shigeru 226 sweat wear=pajamas down,point
+しげる> … 夜[よる] の 十一時[じゅういちじ] です 。 ベル は … 、 押[お]したくない=押す です 。 | ...(It) {です is} {十一時 eleven o'clock} {夜+の at night}. (I) {押したくない+です don't want to press} the {ベル bell}...
+もも> でも 、 けが を した=する かも ！ | {でも But} {かも maybe} (he) {けが+を+した got hurt}!
+?> もも | しげる さん 。 わたし が 、 押[お]しましょう=押す か 。 | {しげる Shigeru}. {押しましょう+か Shall} {わたし I} {押しましょう+か press} (it)? | しげる
+- right | … はい 、 お願[ねが]いします=お願いする 。 私[わたし] は 、 押[お]したくない=押す です 。 | ...{はい Yes}, {お願いします please}. {私 I} {押したくない+です don't want to press} (it).
+- near | … はい 、 お願[ねが]いします=お願いする 。 私[わたし] は 、 押[お]したい=押す です 。 | ...{はい Yes}, {お願いします please}. {私 I} {押したい+です want to press} (it). | え ？ 押[お]したい=押す ？ … じゃあ 、 どうぞ 。 | {え Huh}? (You) {押したい want to press} (it)? ...{じゃあ Then} {どうぞ go ahead}.
+- wrong | いいえ 、 靴[くつ] は 、 いりません=いる 。 | {いいえ No}, (I) {いりません don't need} {靴 shoes}. | 靴[くつ] ？ … 今[いま] は 、 ベル です 。 | {靴 Shoes}? ...{今 Now} (it) {です is} the {ベル bell}.
+&= before
+[xn5rhall wide] Last time, it rained in Room 405, and only there. One small bean rolled out from under the door.
+shigeru 212 sweat hold,down hold=umbrella,l,80
+botan 84 puzzled down,hold hold=xn5rbucket,l,90
+momo 304 plain wear=pajamas down,hold hold=xn5rbean,r,90
+もも> 豆[まめ] を 、 もらいました=もらう 。 | (I) {もらいました got} a {豆 bean}.
+&= good | わたし が 、 押[お]す ！ | I'll Press It! | ましょうか offers help, and お願いします takes the offer. 押したくない is "don't want to press".
+^ 「 押[お]しましょう か 」 の 後[あと] は 、 「 お願[ねが]いします 」 です 。
+[xn5rhall mid] Momo walks past everybody, straight to the door. Shigeru steps back.
+momo 226 proud wear=pajamas
+shigeru 104 sweat wear=pajamas
+しげる> … もも ちゃん 、 ありがとう 。 | ...{もも Momo}, {ありがとう thank you}.
+もも> わたし も 、 こわい です 。 でも 、 知[し]りたい=知る です ！ | {わたし I} {です am} {こわい scared}, {も too}. {でも But} (I) {知りたい+です want to know}!
+* wait .4
+&= oops | 電気[でんき] です ね | That's the Light | 押したい is "want to press", and 押したくない is "don't want to press". Shigeru was very polite, and got the finger.
+^ 「 押[お]したい 」 は 、 押[お]す 。 「 押[お]したくない 」 は 、 押[お]さない 。
+[xn5rhall wide] Shigeru closes his eyes and presses the first button that his finger finds.
++ xn5rswitch 203 98 100 back
+shigeru 148 sweat wear=pajamas down,point
+botan 62 plain
+momo 284 plain wear=pajamas
+* sound switch-off
+* wait .5
+[xn5rhall wide time=night] All the lights in the corridor go out.
++ xn5rswitch 203 98 100 back
+shigeru 148 shock wear=pajamas down,point
+botan 62 shock
+momo 284 puzzled wear=pajamas
+* wait .8
+もも> … しげる さん 。 それ は 、 電気[でんき] です 。 | ...{しげる Shigeru}. {それ That} {です is} the {電気 light}.
+しげる> … はい 。 電気[でんき] です ね 。 | ...{はい Yes}. (It) {です is} the {電気 light}, isn't it?
+* sound switch-on
+* wait .4
+&= always
+% ピンポーン | Ding-Dong
+[xn5rplate close] Momo's finger presses the bell of Room 405.
++ xn5rfinger 282 122 100
+* noise none
+* sound doorbell
+* wait 1.2
+もも> … すみません ！ けが は 、 ありません=ある か ！ | ...{すみません Excuse me}! {ありません+か Aren't} (there any) {けが injuries}?! | off
+* wait .8
+* sound door-open
+[xn5rhall mid] Otowa stands at the door with a shoe on each hand, and a friendly face. There isn't anybody behind him.
+takumi 232 happy wear=knit hold,hold hold=xn5rshoe,l,140;xn5rshoe,r,140
+momo 70 shock wear=pajamas
+* wait .5
+音羽> … はい 。 こんばんは 。 | ...{はい Yes}? {こんばんは Good evening}.
+* wait .6
+もも> … 靴[くつ] が 、 手[て] に ！ | ...{靴 Shoes} {に on} (your) {手 hands}!
+[xn5rhall wide] Everybody stares at Otowa. He looks at each of them, and then at his shoes.
+takumi 268 puzzled wear=knit hold,hold hold=xn5rshoe,l,140;xn5rshoe,r,140
+momo 182 puzzled wear=pajamas
+shigeru 122 sweat wear=pajamas
+botan 50 shock
+しげる> あの 、 今[いま] 、 「 わあああ 」 と … 。 けが は … ？ | {あの Um}, just {今 now}, "{わあああ aaaah}"... (Any) {けが injuries}...?
+音羽> けが ？ … ああ 、 これ です か ？ | {けが Injuries}? ...{ああ Oh}, {です is} (it) {これ this}?
+* wait .5
+takumi shock
+音羽> わあああ ！ ！ | {わあああ Aaaah}!! | shout
+* react momo surprised
+* react shigeru surprised
+* react botan surprised
+* wait .5
+takumi happy
+音羽> … 仕事[しごと] です 。 | ...(It) {です is} (my) {仕事 job}.
+* wait .8
+[xn5rhall mid] Otowa bends down a little to Momo. He's still smiling.
+takumi 232 happy wear=knit lean=-6 hold,hold hold=xn5rshoe,l,140;xn5rshoe,r,140
+momo 70 puzzled wear=pajamas
+音羽> … あ 。 にんじん を くれました=くれる ね 。 ありがとう 。 | ...{あ Oh}. (You) {くれました gave} (me) the {にんじん carrot}, didn't you? {ありがとう Thank you}.
+* wait 1
+momo shock
+もも> … 馬[うま] さん ？ ！ | ...{馬+さん Mr. Horse}?!
+* wait .8
+&= next | 一人[ひとり] で できない 音[おと] | The Sound He Can't Make
+[xn5rstudio wide] Otowa's room has a shelf full of shoes, wooden bowls and a big screen. Everybody stands in the middle with their mouths open.
+takumi 296 happy wear=knit feet=slippers
+momo 240 shock feet=slippers
+shigeru 156 shock feet=slippers
+botan 88 shock feet=slippers
+音羽> どうぞ 。 うるさい 部屋[へや] です が … 。 | {どうぞ Come in}. (It) {です is} a {うるさい noisy} {部屋 room}, {が but}...
+? 四百五号室[よんひゃくごごうしつ] に 、 何人[なんにん] います=いる か 。 | 一人[ひとり] だけ です 。 | 十人[じゅうにん] です 。 | 十一人[じゅういちにん] です 。
+= door | There was one name on the door, and there's one man behind it. The ten people were only a sound. | How many people are in Room 405?
+^ 名前[なまえ] は 「 音羽[おとは] 」 、 一[ひと]つ だけ でした 。
+? つばさ さん は 、 どうして 靴[くつ] の こと を 言[い]いませんでした=言う か 。 | だれ も 聞[き]かなかった=聞く から です 。 | 靴[くつ] が 、 きらい だ から です 。 | 何[なに] も 知[し]らなかった=知る から です 。
+= shoes | He knew all about the eleven pairs. Nobody ever asked him. | Why didn't Tsubasa say anything about the shoes?
+^ つばさ さん は 、 「 だれ も 、 聞[き]かなかった から 」 と 言[い]いました 。
+? 「 わあああ 」 は 、 何[なん] でした=です か 。 | 音羽[おとは] さん の 仕事[しごと] でした=です 。 | けが を した=する 人[ひと] の 声[こえ] でした=です 。 | 馬[うま] の 声[こえ] でした=です 。
+= scream | Nobody was hurt. He did it again at the door, and said that it was his job. | What was the scream?
+^ 音羽[おとは] さん は 、 「 仕事[しごと] です 」 と 言[い]いました 。
+~ 一人 counts people, and 一足 counts pairs of shoes. 押したくない is "don't want to press". 押しましょうか is "shall I press it?"
+^ 「 十一人[じゅういちにん] 」 は 人[ひと] 、 「 十一足[じゅういっそく] 」 は 靴[くつ] です 。

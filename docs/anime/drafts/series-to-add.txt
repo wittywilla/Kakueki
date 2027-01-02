@@ -25,3 +25,9 @@
 @ watch in order
 @ season 1 8 | 聞[き]く 人[ひと] | The One Who Listens
 @ about The biggest drum in the festival goes to the quietest child in town. Hibiki is scared of everybody looking. But Hibiki can hear things that nobody else can.
+## room-405 | N5 | 四百五号室[よんひゃくごごうしつ] の 音[おと] | The Sounds of Room 405
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme room-405
+@ watch in order
+@ season 1 8 | 馬[うま] が います | There's a Horse
+@ about A horse at midnight. Rain on a clear night. Ten people running, and one name on the door. Everybody in the building knows who lives in Room 405, and everybody's wrong.

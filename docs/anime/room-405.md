@@ -30,8 +30,8 @@ Watch: in order
 
 1. **A Horse in the Building.** パカ、パカ at midnight. Botan says it's a horse, and by breakfast everybody believes it. Momo leaves a carrot at the door. In the morning, the carrot's gone, and there's a mandarin orange.
 2. **Rain on the Fourth Floor.** It rains in Room 405, and nowhere else. Shigeru goes up with an umbrella and a bucket. Something small and hard rolls out under the door: a bean.
-3. **Eleven Pairs of Shoes.** Footsteps of ten people, and one man on the nameplate. Then glass breaks, and somebody screams. They ring the bell at last, and the door opens.
-4. **The Sound He Can't Make.** Otowa shows them everything. There's one sound left that he can't make alone: somebody coming home. The whole building makes it for him.
+3. **Eleven Pairs of Shoes.** Footsteps of ten people, and one name on the door. Tsubasa brings the twelfth box. Then something breaks, and somebody screams. Momo rings the bell at last, and the door opens. Oops: Shigeru presses the light switch.
+4. **The Sound He Can't Make.** Otowa shows them everything. There's one sound left that he can't make alone: somebody coming home. The whole building makes it for him, and the small red shoes in the twelfth box fit Momo. Oops: she spills the beans.
 5. **Quiet, Please.** Now everybody wants to help, and it's never been so loud.
 6. **The Wall.** Who knocked on the wall in the first week?
 7. **Momo's Night.** The sounds of the old house, for somebody who can't sleep.
@@ -48,3 +48,16 @@ Watch: in order
 - **How they talk:** Momo says です and ます to Botan, Shigeru and Otowa, and so do the grown-ups to each other. Shigeru and Botan are plain with Momo. Tsubasa and Momo are plain with each other.
 
 **Grammar of this step:** あげる, くれる and もらう; たくない; ましょうか. Everything before it may be used too.
+- **The shoes:** eleven pairs came before episode 3. The twelfth, small and red, comes in episode 3 and is opened in episode 4.
+- **Beans on a tray** are a real way to make rain, and slower ones make the sea.
+
+**Lines nobody has checked yet**
+
+- Ep. 1: 馬に、もらったの？
+- Ep. 2: 今、手が豆で…！ (meant to be cut short: his hands are full of beans)
+- Ep. 3: 足が、二十二！ and あとの九人は、だれ？！
+- Ep. 3: 靴が、手に！
+- Ep. 4: 映画の馬は、音がありません。私が、音をあげます。
+- Ep. 4: ここで、初めてもらった物です。
+- Ep. 4: 手では、だめでした。
+- Whether shoes worn on the hands are believable as the sound of ten people, and not only of one.
