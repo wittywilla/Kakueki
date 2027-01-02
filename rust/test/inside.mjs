@@ -53,7 +53,9 @@ const parts = {
     await signUp(a); await a.choose('settings'); await until('Settings', async () => await a.js('location.hash') === '#/settings'); await a.js('(window.__here=1)'); await a.choose('reload'); await until('a new page', async () => await a.js(`window.__here===undefined&&document.readyState==='complete'`)); ok('Settings and Reload work from the menu');
     // A restart from inside: the same address, and the person is still signed in. Other programs can't take the port in between.
     const port = +new URL(await a.js('location.origin')).port; for (let i = 0; i < 3; i++) { await a.restart(); assert.ok(!await isFree(port)); await until('the server again', () => a.js(`fetch('/api/state').then(r=>r.json()).then(s=>s.user?.name==='Smoke')`).catch(() => false)); } ok('its server can restart');
-    await a.size(900, 640); await until('the size to be kept', () => notes(home).window?.width === 900); await a.close(); a = await launch(exe, home); await until('the size', async () => Math.abs(await a.js('innerWidth') - 900) < 3); await a.close(); ok('the window size is remembered');
+    await a.close();
+    // Several starts, because a small mistake adds up. The menu takes two lines in the narrow one.
+    for (const [w, h] of [[900, 640], [380, 640]]) { const home = join(dir, 'size-' + w), seen = []; for (let i = 0; i < 3; i++) { a = await launch(exe, home); if (!i) await a.size(w, h); await wait(900); seen.push(await a.js('innerWidth+"x"+innerHeight')); await a.close(); } assert.ok(seen.every(s => s === seen[0]), `it changes each time: ${seen}`); ok(`the window opens at the size it was closed at (${seen[0]})`); }
   },
   // What our own pages may ask about this computer. Everything the system would say or show is pretend.
   async device() {
