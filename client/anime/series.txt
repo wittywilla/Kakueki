@@ -32,3 +32,8 @@
 @ season 1 13 | 紙[かみ] の 上[うえ] の 線[せん] | The Line on the Paper
 @ season 2 13 | 乗客[じょうきゃく] たち | The Passengers
 @ about In an old timetable there's a train drawn by hand, in red, with no number. Officially, it never ran.
+## half-past-three | N5 | 三時半[さんじはん] の 玄関[げんかん] | Half Past Three
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme half-past-three
+@ season 1 8 | 三[みっ]つ目[め] の ドア | The Third Door
+@ about A baker leaves for work as a night guard comes home. They share an apartment, and three minutes a day. So who's eating the bread?

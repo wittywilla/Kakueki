@@ -1,0 +1,313 @@
+# a-half-past-three-2 | N5 | 三[みっ]つ目[め] の ドア | The Third Door
+@ kind anime
+@ series half-past-three 2
+@ subtitles on
+@ about Somebody lives behind the third door. They won't come out and they won't talk, but they'll knock: once for yes, twice for no.
+@ stamp soft dashed #6B4796 #B4551E | コン、コン | KNOCK, KNOCK | door 50 52 130; note 76 34 50 ink=2
+@ cast なつみ mei T Natsumi
+@ cast つとむ clerk U Tsutomu
+@ cast ドア - P The door
+@ word メモ | a note
+@ word コン | one knock
+@ word コン、コン | two knocks
+@ word コンコン | knock, knock
+@ word いっぱい | full
+@ word えっ | what?!
+@ word 三[みっ]つ目[め] | the third
+@ word お化[ば]け | a ghost
+@ word 毛布[もうふ] | a blanket
+@ word 一年[いちねん] | one year
+@ word 二年[にねん] | two years
+@ word 三年[さんねん] | three years
+@ word 何年[なんねん] | how many years
+@ word 三時[さんじ] | three o'clock
+@ word 九時[くじ] | nine o'clock
+@ word いってらっしゃい | have a good day (to somebody going out)
+@ word おかえりなさい | welcome home
+@ word いってきます | I'm off (when you go out)
+@ word ただいま | I'm home
+@ word あおい | Aoi, a name
+@ word よかった | phew, that's good
+@ word 歩[ある]きます | walks
+@ word いない | isn't there
+@ word 三人目[さんにんめ] | the third person
+@ word ごめんなさい | I'm sorry
+[xn5dining wide] Sunday evening. Natsumi and Tsutomu stand in front of the door with no name. There's light under it.
+* noise none
++ xn5table 330 192 100 back
++ xn5glow 170 152 100 back
+mei 110 sweat down,up wear=apron feet=slippers
+clerk 246 sweat wear=uniform feet=slippers
+* sound knock
+なつみ> こんばんは 。 だれ か 、 います=いる か 。 | Good evening. Is anybody there?
+* wait 1
+mei plain down,down
+ドア> … いません=いる 。 | ...No.
+なつみ> そう です か 。 | Oh, I see.
+* react mei bow
+* wait .6
+つとむ> なつみ さん ！ います=いる よ ！ | Natsumi! Somebody IS there!
+* sound record-scratch
+mei shock
+* react mei surprised
+なつみ> あ ！ | Oh!
+[xn5dining mid] Natsumi goes closer to the door in the middle. Tsutomu takes out a small notebook, like a guard with a report to write.
+mei 112 plain wear=apron
+clerk 246 plain wear=uniform hold=memo,l
+なつみ> だれ です か 。 お化[ば]け です か 。 | Who is it? Are you a ghost?
+* wait 1
+つとむ> お名前[なまえ] は ？ | May I have your name?
+* wait 1.2
+* sound switch-off
+mei sweat
+なつみ> … ごめんなさい 。 | ...I'm sorry.
+* titles
+% コン は 「 はい 」 | One Knock Is Yes
+[xn5dining wide cut=fade] Tuesday, twenty to four in the morning. Tsutomu is home from work. He sits up very straight in front of the door, on the floor.
+* noise none
+* clock 3:40
++ xn5table 330 192 100 back
+clerk 262 plain wear=uniform feet=slippers from=right by=walk in=1
+* wait .4
+clerk 244 plain pose=seiza
+つとむ> こんばんは 。 わたし は 、 つとむ です 。 | Good evening. I'm Tsutomu.
+つとむ> 仕事[しごと] は 、 夜[よる] です 。 好[す]き な 食[た]べ物[もの] は 、 ご飯[はん] です 。 | I work at night. My favorite food is rice.
+* wait 1.4
+clerk puzzled
+つとむ> … 「 はい 」 は 、 コン です 。 「 いいえ 」 は 、 コン 、 コン です 。 | ...One knock is yes. Two knocks is no.
+* mark knocks
+* wait 1.5
+* sound knock
+! コン
+clerk shock
+* react clerk surprised
+[xn5dining mid] Tsutomu leans in, close to the door. He's whispering, so as not to wake Natsumi.
+* clock 3:42
+clerk 236 plain wear=uniform face=-1
+つとむ> お化[ば]け です か 。 | Are you a ghost? | whisper
+* wait .7
+* sound knock
+! コン、コン
+clerk happy
+* react clerk relieved
+つとむ> よかった … 。 | Phew... | whisper
+clerk plain
+つとむ> パン は 、 好[す]き です か 。 | Do you like bread? | whisper
+* sound knock
+! コン！
+clerk happy
+つとむ> この 家[いえ] の 人[ひと] です か 。 | Do you live here? | whisper
+* wait .8
+* sound knock
+! コン
+* light night in=.4
+clerk plain
+* wait 1
+[tabletop close] Now there's a note on the floor, in thin violet letters.
++ xn5noteask 170 100 190 turn=-3
+* sound paper
+ドア> 「 なつみ さん は 、 何時[なんじ] に 起[お]きます=起きる か 。 」 | "What time does Natsumi get up?" | write
+* wait .5
+[xn5entry wide] Wednesday, half past three, by the clock. Natsumi is on her way out. Tsutomu comes in from the dark, in a hurry.
+* clock none
+* noise crickets
+mei 240 happy wear=apron
+* sound door-open
+clerk 104 happy wear=uniform from=left by=run
+なつみ> おはようございます 。 | Good morning.
+つとむ> なつみ さん ！ コン です ！ コン 、 コン です ！ | Natsumi! It knocks! It knocks twice!
+mei puzzled
+なつみ> … お化[ば]け です か ？ | ...So it IS a ghost?
+?> なつみ | ドア の 人[ひと] は 、 お化[ば]け です か 。 | Is the one behind the door a ghost? | つとむ
+- right | いいえ 、 お化[ば]け じゃ ありません 。 | No, it isn't a ghost.
+- near | いいえ 、 お化[ば]け が いません=いる 。 | No, the ghost isn't there. | お化[ば]け が 、 いません=いる ？ お化[ば]け は 、 どこ です か ！ | The ghost isn't there? Then where IS it?!
+- wrong | はい 、 お化[ば]け です 。 | Yes, it's a ghost. | わあ ！ お化[ば]け は 、 パン が 好[す]き です か 。 | Wow! Do ghosts like bread?
+clerk plain
+つとむ> それから 、 メモ です 。 ドア の 人[ひと] の メモ です 。 | And there's a note. It's from the one behind the door.
+?> つとむ | 何時[なんじ] に 起[お]きます=起きる か 。 | What time do you get up? | なつみ
+- right | 三時[さんじ] に 起[お]きます=起きる 。 | I get up at three.
+- near | 三時[さんじ] を 起[お]きます=起きる 。 | I get three o'clock up. | 三時[さんじ] 「 を 」 ？ 三時[さんじ] は 、 寝[ね]て=寝る います=いる か 。 | You get three o'clock up? Is it asleep?
+- wrong | 九時[くじ] に 起[お]きます=起きる 。 | I get up at nine. | 九時[くじ] ？ はい 、 メモ を 書[か]きます=書く 。 | Nine? All right, I'll write that down.
+mei happy
+* sound clock-tick
+なつみ> あ ！ 仕事[しごと] ！ | Oh! Work!
+mei offL by=run
+* sound door-close
+% だれ の 家[いえ] ？ | Whose Home?
+[xn5dining wide cut=wipe] Wednesday evening. Natsumi sits on the floor in front of the door, with a piece of bread in her hands.
+* noise none
+* clock 19:00
++ xn5table 330 192 100 back
++ xn5glow 170 152 100 back
+mei 96 happy wear=apron feet=slippers pose=seiza hold,hold hold=xn5bun,r
+なつみ> パン です よ 。 | I've got bread.
+* sound knock
+! コン！
+mei laugh
+* sound char-giggle
+mei plain
+なつみ> ここ に 、 何年[なんねん] います=いる か 。 一年[いちねん] ？ | How many years have you lived here? One?
+* wait .5
+* sound knock
+! コン、コン
+なつみ> 二年[にねん] ？ | Two?
+* sound knock
+! コン、コン
+mei puzzled
+[xn5dining close] Natsumi, close up, counting the knocks.
+mei C plain wear=apron
+* wait .5
+* sound knock
+! コン
+mei plain
+* wait .8
+* sound knock
+! コン
+* wait .8
+* sound knock
+! コン
+* mark years
+mei shock
+なつみ> 三年[さんねん] … ！ | Three years...!
+[xn5entry wide] Thursday, half past three, by the clock. The two of them stand still, one on each side of it.
+* clock none
+* noise crickets
+mei 240 plain wear=apron
+clerk 104 plain wear=uniform
+なつみ> つとむ さん は 、 ここ に 何年[なんねん] います=いる か 。 | How long have you been here, Tsutomu?
+つとむ> 二年[にねん] です 。 なつみ さん は ？ | Two years. And you?
+なつみ> 一年[いちねん] です 。 ドア の 人[ひと] は … 三年[さんねん] です 。 | One year. And the one behind the door... three.
+* sound heartbeat
+* wait 1.2
+clerk shock
+* react clerk surprised
+つとむ> じゃあ 、 ここ は … ドア の 人[ひと] の 家[いえ] です ！ | Then this is... THEIR home!
+[xn5entry wide] They both look down. In front of the shoe cupboard there's a pair of gray shoes, with a spider's web on them.
+mei 214 sweat wear=apron face=1
+clerk 96 sweat wear=uniform face=1
+なつみ> この 靴[くつ] は 、 つとむ さん の 靴[くつ] です か 。 | Are these your shoes, Tsutomu?
+つとむ> いいえ 。 わたし の 靴[くつ] は 、 これ です 。 | No. These are mine.
+* mark shoes
+* wait 1.2
+mei sad
+なつみ> … どこ に も 、 行[い]きません=行く ね 。 | ...They don't go anywhere, do they?
+&= good | あつい お茶[ちゃ] | Hot Tea | You told them it isn't a ghost, and when Natsumi gets up. Use に for the time something happens: 三時に起きます.
+^ 「 お化[ば]け じゃ ありません 」 は 「 いいえ 」 です 。 時間[じかん] に は 「 に 」 です 。 三時[さんじ] に 起[お]きます 。
+[xn5dining wide] Friday, three in the morning. Natsumi has just got up, and is still in her yukata. On the table there's a cup of tea, hot enough to steam, with a violet note.
+* noise none
+* clock 3:00
++ xn5table 200 196 100
++ tea 190 120 62
++ xn5slipc 226 129 120
+mei 92 sleepy wear=yukata feet=slippers from=left by=walk in=1.6
+* wait .5
+mei puzzled
+なつみ> お茶[ちゃ] … ？ | Tea...?
+* wait .8
+ドア> 「 熱[あつ]い です 。 」 | "It's hot." | write
+mei love
+なつみ> … ありがとうございます 。 | ...Thank you.
+* sound knock
+! コン
+&= oops | 毛布[もうふ] が 歩[ある]きます | The Walking Blanket | お化けじゃありません means "it isn't a ghost", and 三時に起きます is "I get up at three". One small mix-up, and the night got busy.
+^ 「 お化[ば]け じゃ ありません 」 は 「 いいえ 」 です 。 「 三時[さんじ] に 起[お]きます 」 は 、 朝[あさ] の 三時[さんじ] です 。
+[xn5dining wide missed=1] Thursday evening. Natsumi holds out a piece of bread to the door. She made it in the shape of a ghost.
+* noise none
+* clock 19:00
++ xn5table 330 192 100 back
++ xn5glow 170 152 100 back
+mei 104 happy wear=apron feet=slippers hold=xn5ghostbun,r down,out
+なつみ> お化[ば]け さん 、 お化[ば]け の パン です 。 | Ghost, this is ghost bread.
+* wait .6
+* sound knock
+! コン、コン！！
+mei shock
+* sound paper
+ドア> 「 お化[ば]け じゃ ありません ！ 」 | "I'm NOT a ghost!" | write
+[xn5dining wide time=night missed=2] Friday, three in the morning. A blanket in two odd socks is tiptoeing past the table. It thinks that everybody's asleep until nine.
+* noise none
+* clock 3:00
++ xn5table 200 196 100
++ xn5blanket 120 194 100 id=who
+* move who 196 194 in=1.6
+mei 46 yawn wear=yukata feet=slippers from=left by=walk in=1
+* wait .5
+mei shock
+なつみ> わあ ！ | Aah!
+ドア> わあ ！ | Aah! | off
+* sound running
+* move who 420 194 in=.7
+* wait .6
+* sound door-close
+なつみ> … 毛布[もうふ] が 、 歩[ある]きます=歩く … 。 | ...The blanket... walks...
+&= always
+% 三人目[さんにんめ] の 名前[なまえ] | The Third Name
+[xn5entry wide cut=wipe] The next Tuesday, half past three, by the clock. There's a violet note on the wall, under it.
+* clock none
+* noise crickets
++ xn5notehome 172 104 84
+mei 262 plain wear=apron
+* sound door-open
+clerk 84 tired wear=uniform from=left by=walk in=1.2
+なつみ> つとむ さん 、 メモ です … 。 | Tsutomu, there's a note...
+clerk plain
+* camera in to=172 zoom=2.2 in=1
+ドア> 「 いってらっしゃい 。 おかえりなさい 。 」 | "Have a good day. Welcome home." | write
+* wait .8
+* camera home in=0
+mei sad
+clerk cry
+* wait 1
+つとむ> … ただいま 。 | ...I'm home.
+* wait .6
+mei happy
+なつみ> いってきます ！ | I'm off!
+* sound sparkle
+[xn5dining wide] Twenty to four. Tsutomu stands in front of the door, and bows to it. There's light under the door.
+* noise none
+* clock 3:40
++ xn5table 330 192 100 back
++ xn5glow 170 152 100 back
+clerk 246 plain wear=uniform feet=slippers
+* react clerk bow
+つとむ> お名前[なまえ] は 、 あおい さん です か 。 | Is your name Aoi?
+* wait 1.2
+* sound knock
+! コン
+clerk happy
+つとむ> おやすみなさい 、 あおい さん 。 | Good night, Aoi.
+* wait 1
+ドア> … おやすみ 、 なさい 。 | ...Good... night.
+clerk shock
+* react clerk surprised
+* wait 1
+&= next | だれ も いない 三十分[さんじゅっぷん] | The Empty Half Hour
+[xn5under mid] Five in the evening, and nobody's home. Under the table, a flashlight comes on.
+* clock 17:00
+clerk 236 sweat wear=uniform hold,hold hold=xn5torch,l,70
+つとむ> … 静[しず]か に 。 | ...Quiet. | whisper
+* sound switch-on
+なつみ> つとむ さん ？ ！ | Tsutomu?! | off
+clerk shock
+&= before
+[xn5dining wide] Natsumi and Tsutomu share an apartment, and so does somebody else. The door in the middle has no name on it.
+* noise none
++ xn5table 170 196 100
++ xn5plate 170 125 100
+mei 56 puzzled wear=apron feet=slippers
+clerk 284 puzzled wear=uniform feet=slippers
+なつみ> パン を 食[た]べました=食べる か 。 | Did you eat the bread?
+つとむ> いいえ 。 | No.
+* wait .6
+なつみ> じゃあ … だれ ？ | Then... who did?
+? 「 コン 、 コン 」 は 、 何[なん] です か 。 | いいえ | はい | こんばんは
+= knocks | Tsutomu said that one knock is yes, and two knocks is no. | What do two knocks mean?
+^ 「 はい 」 は コン 、 「 いいえ 」 は コン 、 コン です 。
+? この 家[いえ] は 、 だれ が 一番[いちばん] 長[なが]い です か 。 | ドア の 人[ひと] | つとむ さん | なつみ さん
+= years | Natsumi has been here one year, and Tsutomu two. The door knocked three times. | Who has lived here the longest?
+^ なつみ さん は 一年[いちねん] 、 つとむ さん は 二年[にねん] 、 ドア の 人[ひと] は 三年[さんねん] です 。
+? あの 靴[くつ] は 、 だれ の 靴[くつ] です か 。 | あおい さん の 靴[くつ] | つとむ さん の 靴[くつ] | なつみ さん の 靴[くつ]
+= shoes | They aren't Tsutomu's or Natsumi's. The web on them means that nobody has worn them for a long time. | Whose shoes are those?
+^ つとむ さん の 靴[くつ] じゃ ありません 。 なつみ さん の 靴[くつ] じゃ ありません 。 あおい さん は 、 外[そと] に 行[い]きません 。
+~ Say いいえ、〜じゃありません when something isn't so. Use に for the time something happens (三時に), and ask "what time?" with 何時.
+^ 「 はい 、 〜 です 」 。 「 いいえ 、 〜 じゃ ありません 」 。 時間[じかん] は 「 三時[さんじ] に 」 です 。

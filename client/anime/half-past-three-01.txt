@@ -1,0 +1,350 @@
+# a-half-past-three-1 | N5 | パン が ありません | The Bread Is Gone
+@ kind anime
+@ series half-past-three 1
+@ subtitles on
+@ about Natsumi bakes. Tsutomu guards a building at night. They share an apartment and only ever meet at the door. Then the bread starts to disappear.
+@ stamp round dotted #B4551E #2C4E86 | 三時半 | 3:30 | bread 50 54 130; moon 74 28 46 ink=2
+@ cast なつみ mei T Natsumi
+@ cast つとむ clerk U Tsutomu
+@ cast やまだ jii C Yamada
+@ word メモ | a note
+@ word 二時[にじ] | two o'clock
+@ word 二時間[にじかん] | two hours
+@ word 三時半[さんじはん] | half past three
+@ word 三分[さんぷん] | three minutes
+@ word いっぱい | full
+@ word えっ | what?!
+@ word 食[た]べません | don't eat
+@ word 三[みっ]つ目[め] | the third
+@ word むにゃ | a mumble from somebody asleep
+@ word コンコン | knock, knock
+[xn5entry wide] Half past three in the morning, by the clock on the wall. Natsumi, in an apron, is about to leave. Tsutomu, a guard in uniform, comes in from the dark.
+* noise crickets
+mei 250 happy wear=apron
+* wait .6
+* sound door-open
+clerk 110 tired wear=uniform from=left by=walk in=1.4
+なつみ> おはようございます 。 | Good morning.
+clerk happy
+つとむ> おやすみなさい 。 | Good night.
+* react clerk bow
+mei offL by=walk in=1.5
+* sound door-close
+[xn5entry wide cut=wipe] The next night. The clock says half past three again. Natsumi goes out with a yawn, and Tsutomu comes in.
+mei 236 yawn wear=apron
+clerk 104 plain wear=uniform from=left by=walk in=1
+mei happy
+なつみ> おはようございます 。 | Good morning.
+clerk yawn
+つとむ> おやすみなさい 。 | Good night.
+mei offL by=walk in=1.2
+* sound door-close
+[xn5entry wide cut=wipe] The night after that. This time Tsutomu has been shopping, and carries a bag. They both stop.
+mei 236 plain wear=apron
+clerk 104 plain wear=uniform hold=bag,r from=left by=walk in=1
+* wait .8
+なつみ> あの … | Um...
+つとむ> はい ？ | Yes?
+* wait 1.2
+* camera in to=mei zoom=1.9 in=0
+mei sweat
+なつみ> … おはようございます 。 | ...Good morning.
+* camera home in=0
+clerk sweat
+つとむ> … おやすみなさい 。 | ...Good night.
+mei offL by=run
+* sound door-close
+* camera in to=clerk zoom=1.8 in=1
+つとむ> ここ は 、 わたし の 家[いえ] です 。 なつみ さん の 家[いえ] です 。 | This is my home. It's Natsumi's home, too. | think
+つとむ> でも 、 毎日[まいにち] 、 三分[さんぷん] です 。 | But every day, we get three minutes. | think
+* titles
+% パン と メモ | Bread and a Note
+[xn5dining wide cut=fade] Seven in the evening. The dining room has three bedroom doors, and two of them have a name on them. Natsumi puts a plate of bread on the table.
+* noise none
+* clock 19:00
++ xn5table 170 196 100
+mei 250 happy wear=apron feet=slippers from=right by=walk in=1.2
+* sound put-down
++ xn5bread1 150 125 100 id=plate
+なつみ> わたし の パン です 。 | This is bread I made.
+mei hold=pen,r
+* sound write
+* wait .8
++ xn5slip 205 129 120 id=memo
+なつみ> 「 パン です 。 どうぞ 。 」 | "It's bread. Help yourself." | write
+mei love hold=none
+* wait .5
+[xn5dining wide] Twenty to four in the morning. Tsutomu comes to the table in slippers. On the plate there's nothing but crumbs.
+* clock 3:40
++ xn5table 170 196 100
++ xn5plate 150 125 100
++ xn5slip 205 129 120
+clerk 246 tired wear=uniform feet=slippers from=right by=walk in=1.4
+* wait .6
+clerk puzzled
+つとむ> 「 パン です 。 」 | "It's bread." | think
+* camera in to=150 zoom=2 in=.8
+* wait 1
+* camera home in=0
+clerk shock
+* sound char-surprised
+つとむ> … パン は 、 どこ です か 。 | ...Where's the bread?
+[xn5dining mid] Tsutomu looks left, then right, like a guard on duty. There's nobody else there.
+clerk 170 plain wear=uniform face=1
+* wait .8
+clerk face=-1
+* wait .8
+clerk puzzled face=1
+つとむ> ここ に は 、 わたし だけ です 。 | I'm the only one here.
+[tabletop close] The plate, close up, with Tsutomu's own note beside it in neat blue letters.
++ xn5plate 92 104 190
++ xn5noteb 240 98 150 turn=4
+* sound write
+つとむ> 「 パン が ありません 。 」 | "There's no bread." | write
+* wait .5
+[xn5dining wide] The next evening. Natsumi reads the note, and jumps for joy.
+* clock 19:00
++ xn5table 170 196 100
++ xn5plate 150 125 100
+mei 250 plain wear=apron feet=slippers hold=memo,r
+なつみ> 「 パン が ありません 。 」 | "There's no bread."
+mei love
+* react mei hop
+* sound sparkle
+なつみ> 全部[ぜんぶ] 、 食[た]べました=食べる ！ | He ate it all!
+mei happy
+なつみ> じゃあ 、 今日[きょう] は 三[みっ]つ です ！ | Then today, he gets three!
+[xn5dining wide cut=wipe] Twenty to four again. A plate of crumbs, and a tired Tsutomu, who sits down with a pen and writes.
+* clock 3:40
++ xn5stool 246 196 100 back
++ xn5table 170 196 100
++ xn5plate 130 125 100
+clerk 250 puzzled wear=uniform feet=slippers pose=sit hold=pen,r
+* sound write
+つとむ> 「 パン が 三[みっ]つ 、 ありません 。 」 | "Three pieces of bread are missing." | write
+[xn5bakery wide cut=wipe] Before dawn at the bakery. Yamada, the owner, is baking. Natsumi carries a big tray of bread past the oven.
+* clock 4:30
+* noise kitchen
++ xn5worktop 130 198 88
+jii 96 plain wear=apron
+mei 270 happy wear=apron hold=xn5tray,both
+やまだ> なつみ さん 。 パン は いくつ です か 。 | Natsumi, how many is that?
+なつみ> 十[とお] です 。 家[いえ] の パン です 。 | Ten. They're for home.
+jii shock
+* react jii surprised
+やまだ> 十[とお] ？ ！ 何人[なんにん] の 家[いえ] です か 。 | Ten?! How many people live there?
+mei proud
+なつみ> 二人[ふたり] です ！ | Two!
+* sound record-scratch
+* wait 1
+* camera in to=mei zoom=1.9 in=0
++ xn5crumbs 257 62 90
+mei plain
+* mark full
+なつみ> でも 、 わたし は 朝[あさ]ご飯[はん] を 食[た]べません 。 毎朝[まいあさ] 、 お腹[なか] が いっぱい です 。 | I don't eat breakfast, though. I'm full every morning.
+* camera in to=jii zoom=1.9 in=0
+jii puzzled
+やまだ> … 毎朝[まいあさ] ？ | ...Every morning?
+% 夜[よる] の 二時[にじ] | Two in the Morning
+[xn5dining wide time=night cut=fade] Friday, two in the morning. The lights are off. Three pieces of bread sit on the table, and Tsutomu sits behind it with a flashlight. It's his night off, but he's put on his uniform all the same.
+* noise none
+* clock 2:00
++ xn5stool 262 196 100 back
++ xn5table 170 196 100
++ xn5bread3 130 124 100 id=three
+clerk 262 smug wear=uniform feet=slippers pose=sit hold,hold hold=xn5torch,l,80
+* sound clock-tick
+つとむ> 今日[きょう] 、 仕事[しごと] は 休[やす]み です 。 | I'm off work tonight. | whisper
+つとむ> でも 、 わたし は ここ に います=いる 。 | But here I am. | whisper
+* wait .8
+* sound squeak
+! ギー
+clerk shock
+* wait .8
+* noise none
+* sound heartbeat
+mei 62 sleepy out,out pose=walk wear=yukata feet=slippers from=left by=slide in=3
+* wait .6
+[xn5dining mid time=night] Natsumi stands there in a yukata with both arms out in front of her. Her eyes are shut.
+mei 100 sleepy out,out pose=walk wear=yukata
+clerk 250 shock wear=uniform
+つとむ> … なつみ さん ？ | ...Natsumi? | whisper
+* wait 1
+* camera in to=mei zoom=1.5 in=1
+なつみ> … むにゃ 。 | ...Mmnya.
+* sound char-sleepy
+clerk puzzled
+* camera home in=0
+つとむ> … 寝[ね]て=寝る います=いる 。 | ...She's asleep. | whisper
+[xn5dining wide time=night] Fast asleep, Natsumi takes a piece of bread off the plate and eats it.
++ xn5stool 262 196 100 back
++ xn5table 170 196 100
++ xn5bread3 150 124 100 id=three
+mei 92 sleepy wear=yukata feet=slippers
+clerk 262 shock wear=uniform feet=slippers pose=sit
+* wait .6
+mei down,out
+* wait .6
+* hide three
++ xn5bread2 150 124 100
+mei eat hold=xn5bun,r down,bite
+* mark eats
+* sound munch
+* wait 1
+なつみ> おいしい … 。 | Yum...
+clerk sweat
+* wait .5
+mei sleepy down,down hold=none
+?> なつみ | 今[いま] 、 何時[なんじ] です か 。 | What time is it? | つとむ
+- right | 二時[にじ] です 。 | It's two o'clock.
+- near | 二時間[にじかん] です 。 | It's two hours. | 二時間[にじかん] … ？ 何時[なんじ] です か 。 | Two hours...? So what time is it?
+- wrong | 三時半[さんじはん] です 。 | It's half past three. | 三時半[さんじはん] ！ 仕事[しごと] です ！ | Half past three! Time for work!
+mei offL by=walk in=2
+* sound door-close
+clerk tired
+* wait 1
+つとむ> … なつみ さん が 、 パン を … ！ | ...So it's Natsumi who... the bread...! | think
+% 三時半[さんじはん] | Half Past Three
+[xn5entry wide] Half past three, by the clock. Natsumi is ready for work, in an apron, wide awake. There are crumbs on her cheek. Tsutomu is waiting for her at the door.
+* clock none
+* noise crickets
+mei 240 happy wear=apron
++ xn5crumbs 226 64 90
+clerk 104 sweat wear=uniform
+なつみ> おはようございます ！ | Good morning!
+* camera in to=mei zoom=2.3 in=.6
+* wait 1
+* camera home in=0
+?> なつみ | つとむ さん 、 パン は おいしい です か 。 | Tsutomu, is the bread good? | つとむ
+- right | なつみ さん が 食[た]べました=食べる 。 | You ate it, Natsumi.
+- near | なつみ さん を 食[た]べました=食べる 。 | I ate you, Natsumi. | わたし を … 食[た]べました=食べる か ？ ！ | You ate... me?!
+- wrong | はい 。 わたし が 食[た]べました=食べる 。 | Yes. I ate it. | わあ ！ じゃあ 、 明日[あした] は 百[ひゃく] です ！ | Yay! Then tomorrow, I'll make a hundred!
+&= good | 朝[あさ]ご飯[はん] と 晩[ばん]ご飯[はん] | Breakfast and Supper | You told Natsumi the time, and who ate the bread. が marks who did it. を marks what they ate.
+^ 「 が 」 の 前[まえ] は 、 食[た]べた 人[ひと] です 。 「 を 」 の 前[まえ] は 、 食[た]べ物[もの] です 。 なつみ さん が 、 パン を 食[た]べました 。
+[xn5entry mid] Natsumi stares at Tsutomu, with crumbs on her cheek. Then she feels them with her hand, and starts to laugh.
+mei 240 shock wear=apron
++ xn5crumbs 222 111 120 id=crumbs
+clerk 96 sweat wear=uniform
+なつみ> わたし が ？ ！ | I did?!
+つとむ> はい 。 二時[にじ] に 、 ここ で 。 | Yes. At two o'clock, right here.
+mei plain cheek,down
+* wait .8
+* hide crumbs
+mei laugh down,down
+* react mei laugh
+* sound char-giggle
+なつみ> ああ ！ 毎朝[まいあさ] 、 お腹[なか] が いっぱい です ！ | Oh! So that's why I'm full every morning!
+[xn5dining wide] For the first time, the two of them sit at the table together, with a piece of bread each.
+* noise none
+* clock 3:33
++ xn5stool 84 196 100 back
++ xn5stool 256 196 100 back
++ xn5table 170 196 100
++ tea 122 120 56
++ tea 222 120 56
+mei 84 happy wear=apron feet=slippers pose=sit hold,hold hold=xn5bun,r
+clerk 256 happy wear=uniform feet=slippers pose=sit hold,hold hold=xn5bun,l
+なつみ> わたし の 朝[あさ]ご飯[はん] です 。 | This is my breakfast.
+つとむ> わたし の 晩[ばん]ご飯[はん] です 。 | And this is my supper.
+* wait .5
+mei love
+なつみ> いただきます ！ | Let's eat!
+* sound munch
+* wait 1
+&= oops | 百[ひゃく] の パン | A Hundred Pieces of Bread | 三時半 is half past three, and が marks who did it. Tsutomu was being kind. Kindness has now filled the whole room.
+^ 「 わたし が 食[た]べました 」 は 、 食[た]べた 人[ひと] が 「 わたし 」 です 。 つとむ さん は 親切[しんせつ] です が 、 パン は 百[ひゃく] に なりました 。
+[xn5bakery wide missed=1] At the bakery, later that morning. Yamada stands by the oven with a list, looking baffled. Natsumi has no idea why.
+* noise kitchen
++ xn5worktop 130 198 88
+jii 96 puzzled wear=apron hold=slip,r
+mei 262 plain wear=apron
+やまだ> なつみ さん 、 二時[にじ] に 来[き]ました=来る ね 。 | Natsumi, you came in at two o'clock.
+mei shock
+なつみ> えっ ？ わたし が ？ | Huh? I did?
+やまだ> はい 。 パン を 作[つく]りました=作る 。 とても 、 静[しず]か でした=です 。 | You did. You made bread. You were very quiet.
+[xn5dining wide] Saturday. Nobody has work. There's a hill of bread on the table, almost up to the ceiling. Tsutomu stares at it. Natsumi is delighted.
+* noise none
+* clock none
++ xn5table 170 196 100
++ xn5hill 170 128 74
+mei 300 love wear=apron feet=slippers
+clerk 42 shock wear=uniform feet=slippers
+なつみ> どうぞ ！ | Help yourself!
+* wait 1.2
+clerk cry
+つとむ> … いただきます 。 | ...Thank you for the food.
+&= always
+% 三[みっ]つ目[め] の メモ | The Third Note
+[xn5dining wide cut=wipe] Sunday evening, and nobody has work. Natsumi and Tsutomu stand on each side of the empty table, thinking hard.
+* noise none
+* clock none
++ xn5table 170 196 100
+mei 64 puzzled wear=apron feet=slippers
+clerk 276 puzzled wear=uniform feet=slippers
+つとむ> 金曜日[きんようび] 、 パン は 三[みっ]つ でした=です 。 | On Friday, there were three pieces of bread.
+つとむ> なつみ さん は 、 一[ひと]つ 、 食[た]べました=食べる 。 | You ate one, Natsumi.
+* wait .8
+* mark two
+なつみ> … じゃあ 、 二[ふた]つ は ？ | ...Then what about the other two?
+* wait 1
+clerk sweat
+つとむ> わたし は 、 食[た]べません 。 わたし は … ご飯[はん] が 好[す]き です 。 | I don't eat bread. I... like rice.
+mei shock
+* react mei surprised
+なつみ> えっ ！ | What?!
+* sound paper
++ xn5slipc 170 156 120 back id=third
+* move third 170 166 in=.8 wait=no
+* wait 1
+[tabletop close] The third note, close up. It's in thin violet handwriting that neither of them knows.
++ xn5notec 170 98 190 turn=-4
+* mark violet
+box> いつ も 、 おいしい です 。 | It's always delicious. | write
+* wait .6
+[xn5dining mid] Natsumi holds the note. She and Tsutomu look at each other.
+mei 100 plain wear=apron hold=xn5slipc,r
+clerk 246 plain wear=uniform
+なつみ> つとむ さん の メモ です か 。 | Is this your note, Tsutomu?
+つとむ> いいえ 。 なつみ さん の メモ です か 。 | No. Is it yours, Natsumi?
+mei sweat
+なつみ> … いいえ 。 | ...No.
+[xn5dining wide] Very slowly, they both turn to the door in the middle. It's the only one of the three without a name.
++ xn5table 170 196 100
+mei 48 sweat wear=apron feet=slippers face=-1
+clerk 292 sweat wear=uniform feet=slippers face=1
+* wait .6
+mei face=1
+clerk face=-1
+* noise wind
+* wait 1
+なつみ> あの 部屋[へや] は 、 つとむ さん の 部屋[へや] です ね ？ | That's your room, isn't it, Tsutomu?
+つとむ> いいえ 。 なつみ さん の 部屋[へや] です … ね ？ | No. It's yours, Natsumi... isn't it?
+* wait 1.4
+* sound switch-on
++ xn5glow 170 152 100 back
+mei shock
+clerk shock
+* wait 2
+&= next | 三[みっ]つ目[め] の ドア | The Third Door
+[xn5dining wide] Natsumi knocks on the door in the middle. Tsutomu holds his flashlight, and his breath.
++ xn5table 330 192 100 back
++ xn5glow 170 152 100 back
+mei 110 sweat down,up wear=apron feet=slippers
+clerk 282 shock wear=uniform feet=slippers hold=xn5torch,l,90
+* sound knock
+なつみ> コンコン 。 だれ か 、 います=いる か 。 | Knock, knock. Is anybody there?
+* wait 1.4
+box> … いません=いる 。 | ...No.
+* react mei surprised
+mei shock
+? だれ が パン を 食[た]べました=食べる か 。 二時[にじ] です 。 | なつみ さん | つとむ さん | やまだ さん
+= eats | Tsutomu waited in the dark, and saw Natsumi walk in asleep and eat one. | Who ate the bread at two in the morning?
+^ つとむ さん は 、 夜[よる] の 二時[にじ] に 見[み]ました 。 なつみ さん は 、 寝[ね]て いました 。
+? なつみ さん は 、 どうして 朝[あさ]ご飯[はん] を 食[た]べません か 。 | お腹[なか] が いっぱい です から 。 | パン が ありません から 。 | ご飯[はん] が 好[す]き です から 。
+= full | Natsumi says 毎朝、お腹がいっぱいです, "I'm full every morning". She's been eating in her sleep. | Why doesn't Natsumi eat breakfast?
+^ 毎朝[まいあさ] 、 お腹[なか] が いっぱい です 。 夜[よる] 、 パン を 食[た]べました から 。
+? パン は 三[みっ]つ でした=です 。 なつみ さん は 一[ひと]つ 、 食[た]べました=食べる 。 二[ふた]つ は 、 だれ が 食[た]べました=食べる か 。 | 三[みっ]つ目[め] の メモ の 人[ひと] | つとむ さん | なつみ さん
+= violet | Tsutomu doesn't eat bread. The third note, in violet, says it's always delicious, and neither of them wrote it. | There were three, and Natsumi ate one. Who ate the other two?
+^ つとむ さん は 、 パン を 食[た]べません 。 三[みっ]つ目[め] の メモ は 、 なつみ さん の メモ でも 、 つとむ さん の メモ でも ありません 。
+~ が marks who does something, and を marks what it's done to. For the time, count with 時: 二時 is two o'clock, 三時半 is half past three. 二時間 is two hours.
+^ だれ が 、 何[なに] を 、 食[た]べました か 。 時間[じかん] は 、 「 二時[にじ] 」 、 「 三時半[さんじはん] 」 です 。 「 二時間[にじかん] 」 は 、 長[なが]さ です 。
