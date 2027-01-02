@@ -156,7 +156,7 @@ export const readable = text => h('span', String(text).split(/((?:[「『（] ?)
 // The same as plain text, for the answer line and the voice: no readings, and no spaces except in the English.
 export const unmarked = text => String(text).replace(/\[[ぁ-ゖー]+\]/g, '').replace(/([^\x00-\x7F]) (?=[^\x00-\x7F])/g, '$1');
 // Everyday situations in Tokyo, with a reason beside every choice. They're written in real Tokyo speech, so they start with N4.
-export function situation(items) { const s = tight() || !items.some(i => /^N[1-4]$/.test(i.level)) ? null : pick(S.content.situations || []); if (!s) return null; const [say, , because] = s.options.find(o => o[1]), right = unmarked(say); return { kind: 'situation', title: s.ask, prompt: () => h('div', h('p.scene-text', readable(s.scene))), options: shuffle(s.options).map(o => ({ node: readable(o[0]), ok: !!o[1], text: o[2] })), answer: right, after: hasJapanese(right.slice(0, 1)) ? right : null, extra: because, why: g => [g?.text && !g.ok ? g.text : '', because] }; }
+export function situation(items) { const s = tight() || !items.some(i => /^N[1-4]$/.test(i.level)) ? null : pick(S.content.situations || []); if (!s) return null; const [say, , because] = s.options.find(o => o[1]), right = unmarked(say); return { kind: 'situation', look: 'scene', title: s.ask, prompt: () => h('div', h('p.scene-text', readable(s.scene))), options: shuffle(s.options).map(o => ({ node: readable(o[0]), ok: !!o[1], text: o[2] })), answer: right, after: hasJapanese(right.slice(0, 1)) ? right : null, extra: because, why: g => [g?.text && !g.ok ? g.text : '', because] }; }
 
 // ---- which exercise suits this item now ----
 // 0: brand new or just missed. 1: still settling. 2: firm. 3: strong.
