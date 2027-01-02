@@ -201,13 +201,14 @@ mori plain
 - near | はい 、 少[すこ]し 、 速[はや]く 。 | {はい Yes}, {少し a little} {速く fast}. | … ノア の 「 少[すこ]し 」 は 、 とても 速[はや]い です 。 | ...{ノア+の Your} "{少し a little}" {です is} {とても very} {速い fast}.
 - wrong | はい 。 また 、 いちばん に なります=なる 。 | {はい Yes}. (I) {なります will be} {いちばん number one} {また again}. | … ノア 。 新聞[しんぶん] の 顔[かお] です よ 。 | ...{ノア Noa}. (That) {です is} the {新聞 newspaper} {顔 face}.
 &= before
-[xn5cpoolin mid] Noa has gone under the water, all the way up to her eyes. Penda stands in front of her.
+[xn5cpoolin wide] The pool, just before the class. Noa stands with the water up to her waist, and Penda is in front of her. They both look toward the door.
 * noise none
-penda 110 shock empty=1 hat=swim
-noa 268 shock wear=swim hat=swim g=303
-+ xn5cwater 170 226 100
+penda 110 shock down,down empty=1 hat=swim
+noa 226 love out,down wear=swim hat=swim
++ xn5cwater 170 196 100
 * wait .6
 森コーチ> … ノア ？ | ...{ノア Noa}? | off
+noa shock
 * wait .8
 &= good | ゆっくり | Slowly | ゆっくり、泳ぎたいです: she wants to swim, and she wants to do it slowly. Nobody timed her, and she smiled all the way across.
 ^ ノア さん は 、 ゆっくり 泳[およ]ぎました 。 誰[だれ] も 、 時間[じかん] を 見[み]ません でした 。
