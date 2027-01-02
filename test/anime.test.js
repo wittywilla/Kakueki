@@ -13,7 +13,7 @@ test('the list and the episode files agree', () => {
   for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && (s.level === m.level || m.id === 'a-new-1' && s.level === 'N5')), a.id); assert.ok(a.star.length <= 2); }
 });
 test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
-  for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && t.figure), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
+  for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && m.cast[t.who]), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
 });
 test('an ending that depends on one answer says which one', t => {
   // These say it. For the others it's a note to whoever writes them, until they do.

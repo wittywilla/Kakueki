@@ -1,0 +1,193 @@
+# a-delicious-3 | NEW | ポンコツ の ラーメン | Ponkotsu's Ramen
+@ kind anime
+@ series delicious 3
+@ subtitles on
+@ about Hot, cold and spicy are all delicious. So Ponkotsu puts them all in one bowl.
+@ stamp flower rails #A33A6B #8A6414 | ポンコツ の | ラーメン | x0strangebowl 50 80 100
+@ cast イノウエ boss U Inoue
+@ cast ミミ mimi G Mimi
+@ cast ミケ mike n Mike
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word ポンコツ | Ponkotsu, for short
+@ word みず | water
+@ word ほんとう | the truth, really
+@ word あした | tomorrow
+@ word はあ | a sigh
+@ word はんたい | the opposite
+@ word いっしょ | together
+@ word おいしい | delicious
+@ word あつい | hot
+@ word つめたい | cold, to touch or to taste
+@ word からい | spicy
+@ word あまい | sweet
+@ word だいじょうぶ | all right, okay
+@ word まずい | it tastes bad
+@ word ラーメン | ramen, noodles in soup
+@ word これ | this
+@ word なに | what
+@ word どうぞ | here you are
+@ word いただきます | what you say before you eat
+@ word ごめんなさい | I'm sorry
+@ word ありがとう | thank you
+@ word いいえ | no
+@ word ケーキ | a cake
+@ word アイス | ice cream
+% あつい 、 つめたい 、 からい 、 あまい | Hot, Cold, Spicy, Sweet
+[street wide time=night] Inoue is out. Ponkotsu stands behind the stall with a wide smile, and drops one thing after another into a bowl.
+* noise crickets
++ x0stallback 170 192 100 back
+ponkotsu 170 proud under=1 k=.72 g=156
++ x0stall 170 192 100
++ x0noren 170 192 100
++ x0noodles 116 130 90 id=bowl
+ポンコツ3号> あつい ！ | {あつい Hot}!
++ icecream 200 60 60 id=ice
+* move ice 120 116 in=.4
+ポンコツ3号> つめたい ！ | {つめたい Cold}!
+* sound splash
+* hide ice
++ x0pepper 190 64 90 id=pep
+* move pep 118 112 in=.4
+ポンコツ3号> からい ！ | {からい Spicy}!
+* sound splash
+* hide pep
++ cake 200 62 60 id=cake
+* move cake 120 116 in=.4
+ポンコツ3号> あまい ！ | {あまい Sweet}!
+* sound splash
+* hide cake
+* hide bowl
++ x0strangebowl 116 130 90
+* sound robot-beep
+* mark cook
+* wait .5
+% いただきます … | Let's Eat...
+[street wide time=night] Mimi comes to the stall. Ponkotsu puts the bowl in front of Mimi, and waits. And watches.
++ x0stallback 190 192 100 back
+ponkotsu 190 happy under=1 k=.72 g=156
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0strangebowl 130 130 90
+mimi 54 happy
+ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
+mimi plain
+* wait .6
+?> ミミ | これ 、 なに ？ | {なに What} (is) {これ this}? | ポンコツ3号
+- right | ラーメン ！ | {ラーメン Ramen}!
+- near | ケーキ ！ | {ケーキ Cake}! | あまい … ？ これ 、 なに ？ | {あまい Sweet}...? {なに What} (is) {これ this}?
+- near | みず ！ | {みず Water}! | みず ？ … いいえ … これ 、 なに ？ | {みず Water}? ...{いいえ No}... {なに What} (is) {これ this}?
+mimi sweat
+ミミ> … いただきます … | ...{いただきます Let's eat}...
+* sound slurp
+* wait .8
+* camera in to=mimi zoom=1.6 in=.8
+mimi shock
+* sound slide-down
+* wait .7
+mimi dizzy
+ミミ> … あまい … からい … つめたい … | ...{あまい Sweet}... {からい spicy}... {つめたい cold}...
+* mark taste
+* camera home in=.3
+ミミ> … お … おいしい … | ...D... {おいしい delicious}...
+* wait .5
+% … まずい 。 | ...Awful.
+[street wide time=night cut=wipe] Ponkotsu spins around and around under the street light, with the word on the screen.
+ponkotsu 170 love up,up lcd=おいしい
+* sound robot-beep
+ポンコツ3号> おいしい ！ おいしい ！ | {おいしい Delicious}! {おいしい#2 Delicious}!
+* wait .5
+[street wide time=night] Mike comes to the stall, has one lick, and very slowly pushes the bowl away.
++ x0stallback 190 192 100 back
+ponkotsu 190 love under=1 k=.72 g=156 lcd=おいしい
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0strangebowl 124 130 90 id=bowl
++ x0stool 48 192 80 back
+mike 48 happy g=158
+ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
+* wait .6
+mike plain g=158
+* wait .8
+mike 48 plain point,down g=158
+* move bowl 148 130 in=1.2
+* sound squeak
+* wait .4
+ミケ> … まずい 。 | ...(It's) {まずい awful}.
+* sound sad-sting
+ponkotsu shock
+* mark push
+?> ポンコツ3号 | … おいしい … ？ | ...{おいしい Delicious}...? | ミケ
+- right | いいえ 、 まずい 。 | {いいえ No}, (it's) {まずい awful}.
+- near | つめたい 。 | (It's) {つめたい cold}. | はい 、 つめたい 。 … おいしい ？ | {はい Yes}, (it's) {つめたい cold}. ...{おいしい Delicious}?
+- wrong | … おいしい 。 | ...{おいしい Delicious}. | ほんとう ？ … どうぞ ！ | {ほんとう Really}? ...{どうぞ Go ahead}!
+&= before
+[street wide] That afternoon. Kumada found out what Ponkotsu had put in the soup.
+kumada 220 cry cheek,cheek
+ponkotsu 90 sad lcd=ごめん
+* sound sad-sting
+* wait .8
+&= good | いいえ 、 まずい 。 | No, Awful. | まずい is a strong word. Cats can say it. People usually say "hmm..." and drink a lot of water.
+^ 「 まずい 」 は 、 つよい 言葉[ことば] です 。 ともだち に だけ 、 言[い]いましょう=言う 。
+[street wide time=night] Ponkotsu's head hangs down. Mike sits down close by, and doesn't go away.
+ponkotsu 180 sad lcd=エラー
+mike 110 plain pat,down
+ポンコツ3号> … ごめんなさい 。 | ...{ごめんなさい I'm sorry}.
+* wait .5
+ミケ> … だいじょうぶ 。 | ...(It's) {だいじょうぶ okay}.
+* wait .6
+ミケ> … ありがとう 。 | ...{ありがとう Thank you}.
+ponkotsu puzzled lcd=？
+* sound purr
+&= oops | どうぞ ！ | Go Ahead! | If you say おいしい, you get more. It's how the word works, all over the world.
+^ 「 おいしい 」 と 言[い]いました=言う 。 だから 、 もう 一杯[いっぱい] です 。
+[street wide time=night] There are three strange bowls in front of Mike now. Mike looks straight at us.
++ x0stallback 190 192 100 back
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0strangebowl 124 130 90
++ x0strangebowl 184 130 90
++ x0strangebowl 244 130 90
++ x0stool 48 192 80 back
+mike 48 tired g=158
+* wait 1
+ミケ> … まずい 。 | ...(It's) {まずい awful}.
+&= always
+% … なに ？ | ...What?
+[street wide time=night cut=iris] Inoue is back. Ponkotsu stands there with an empty screen. Inoue looks into the bowl, and tries a spoonful.
+* noise crickets
+boss 230 plain front,front hold=x0strangebowl,both,70 wear=apron
+ponkotsu 80 sad lcd=…
+* wait .5
+boss eat
+* sound slurp
+boss dizzy
+* wait .7
+boss happy
+イノウエ> … ありがとう 。 | ...{ありがとう Thank you}.
+* wait .5
+ポンコツ3号> … おいしい … なに ？ | ..."{おいしい Delicious}"... {なに What} (is it)?
+* mark ask
+* wait .6
+boss puzzled
+イノウエ> … あした 。 | ...{あした Tomorrow}.
+&= next | いっしょ に | Together
+[street wide weather=rain time=night] Rain. Inoue stands alone at the stall with one bowl, and doesn't smile.
++ x0stallback 190 192 100 back
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0noodles 130 130 90
+boss 54 plain wear=apron
+* sound slurp
+* wait .5
+イノウエ> … はあ 。 | ...{はあ Sigh}.
+? ケーキ は 、 どう です か 。 | あまい | からい | あつい
+= cook | あまい is sweet. Cake is sweet, and it doesn't belong in noodle soup. | What's cake like? | Sweet | Spicy | Hot
+^ ケーキ は あまい です 。
+? 「 おいしい 」 の はんたい は 、 なに です か 。 | まずい | あまい | あつい
+= push | まずい is the opposite of おいしい. Be careful with it! | What's the opposite of "delicious"? | It tastes bad | Sweet | Hot
+^ 「 まずい 」 です 。
+? だれ が 、 ほんとう の こと を 言[い]いました=言う か 。 | ミケ | ミミ | だれ も
+= push | Mimi was kind, and Mike was honest. Mike stayed, though, and that was kind, too. | Who told the truth? | Mike | Mimi | Nobody
+^ ミケ です 。 でも 、 ミケ は かえりません でした 。
+~ あまい is sweet, and まずい is awful. If you don't like something, ちょっと… with a small smile says enough.
+^ やさしい 言[い]いかた は 、 「 ちょっと … 」 です 。

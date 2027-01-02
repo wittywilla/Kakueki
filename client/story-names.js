@@ -45,6 +45,15 @@ export const PROPS = w(`
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
   x0news x0newssnow x0newslap x0quilt x0lapquilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
+  x0counter x0counterback x0crate x0cratebits x0stool x0stoolbits x0steps x0stepsquilt x0stepswonky x0rule x0rulefold x0saw x0coins x0coinhill x0tower x0closed x0cushions x0undercloth x0stepstall x0ball x0spill x0cap x0kittencap x0twobowls x0onebowl
+  x0apple x0slices x0slice x0mound x0sprout x0sprouthat x0flood x0sapling x0appletree x0appletreeone x0can x0glove x0hatflat x0puddingcup x0sproutdry x0canbow
+  x0wallred x0hidered x0chamred x0wallblue x0hideblue x0chamblue x0wallyellow x0hideyellow x0chamyellow x0wallgreen x0hidegreen x0chamgreen x0wallwhite x0hidewhite x0chamwhite x0wallblack x0hideblack x0chamblack x0wallpink x0hidepink x0champink x0wallorange x0hideorange x0chamorange x0chameyes x0wallredeyes x0chamgray x0chamrainbow x0dark x0darkglow x0flashlight x0teacup x0teacold x0alarm
+  x0bare x0barehigh x0stallback x0stall x0noren x0noodles x0emptybowl x0hotnoodles x0strangebowl x0ice x0oilcan x0pepper x0clocklate x0tears x0kittencapup x0kittencapsleep x0blankettrail x0blanketlow x0clocksix x0specs x0snailin x0sunday x0blackshoes x0bagopen x0birdahot x0birdbhot x0wirehot x0hotsun x0shimmer x0heart x0scarfgap x0lampshy x0lampasleep x0stars x0blanketride x0shutters x0railcaps x0birdc x0birdcglad x0birdcshy x0birdcup x0birdd x0birddglad x0birddshy x0birddup x0stream x0arcwater x0nightpane x0gleam x0drop x0pitcher
+  x0elephantsit x0elephantsitglad x0elephantsitsleep x0elephantsitout x0noonbig x0noonsmall x0duskbig x0dusksmall x0shadowtall x0elephant x0elephantglad x0elephantsad x0elephantout x0elephantsleep x0elephantears x0mouse x0mouseglad x0mousecross x0mousesleep x0mouseout x0bench x0benchbent x0benchbroken x0smallbench x0bigbench x0stick x0log x0elephantlog x0mousestick x0shadowbig x0shadowsmall x0cloth x0giraffelegs x0sea x0bag x0bagtail x0bagpeek x0birdhouse
+  x0lampon x0lampoff x0vendon x0vendoff x0blanket x0star x0dima x0dimb x0dimc
+  x0cherry x0clockmidnight x0clockmorning x0clocknoon x0redface x0fallpark x0winterpark x0elephantshade x0mousealarm x0redtree x0baretree x0seed x0petalhat x0firework x0potato x0potatobit x0feather x0birdbscarf x0scarfbirds
+  x0wire x0birda x0birdaglad x0birdashy x0birdaup x0birdaround x0birdaroundshy x0birdaroundsleep x0birdb x0birdbglad x0birdbshy x0birdbup x0birdbround x0birdbroundshy x0birdbroundsleep
+  x0kitten x0kittenglad x0kittensad x0kittensleep x0kittenpeek x0kittentail x0plate x0fishplate x0duck x0duckb x0kittenduck x0bush
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
   n3ringing n3number n3phonetable
@@ -64,6 +73,7 @@ export const HELD = w(`
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
   x0mikan x0scarf x0folded x0foldquilt
+  x0crate x0stool x0rulefold x0saw x0cap x0apple x0slice x0can x0glove x0flashlight x0teacup x0noodles x0emptybowl x0hotnoodles x0strangebowl x0ice x0oilcan x0bag x0bagtail x0bagpeek x0potato x0blanket
   n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number
   n5pad n5fishbook n5croquette n5half n5coins
   n4resume n4radio n4paint n4mic n4wet n4canmikan n4jokes n4torn n4needle n4bookback n4curry n4mother n4closed n4yellow n4flaps n4hear n4creased n4ball n4heard n4cake n4cakelit n4cakeout n4cakecut n4lamp
