@@ -39,6 +39,7 @@ export const LINES = {
   N5: { name: 'N5 Line', jp: 'N5線', about: 'First words and sentences' }, N4: { name: 'N4 Line', jp: 'N4線', about: 'Everyday conversation' },
   N3: { name: 'N3 Line', jp: 'N3線', about: 'Opinions and feelings' }, N2: { name: 'N2 Line', jp: 'N2線', about: 'News and work' }, N1: { name: 'N1 Line', jp: 'N1線', about: 'Full nuance' },
   EK: { name: 'Ekimae', jp: '駅前', about: 'Daily life around the station' }, TK: { name: 'Tokyo Line', jp: '東京線', about: 'How people really talk' },
+  VI: { name: 'Travel Line', jp: '旅線', about: 'What to say on a trip' }, LV: { name: 'Living Line', jp: '暮らし線', about: 'Settling in and everyday paperwork' },
 };
 export const S = { user: null, settings: {}, cards: new Map(), items: new Map(), content: null, data: null, byWord: new Map() };
 export const setting = k => S.settings[k] ?? { furigana: 'smart', romaji: false, goal: 10, retention: 0.9, level: 'N5', voice: '', rate: 0.75, kanjiKana: false, theme: 'auto', follow: 'fade', typing: 'advanced', speaking: 'on', course: 1, courseAsked: 0 }[k];

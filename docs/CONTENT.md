@@ -39,6 +39,29 @@ Writing about LGBTQ+ people? Read [INCLUSION.md](INCLUSION.md) first.
 
 Everything must be original writing. The JLPT publishes no official lists, so choose items commonly taught at each level. Run `npm test` to check it.
 
+## Visiting and living in Japan
+
+Each topic has three parts, and a test checks that all of them are there.
+
+| Part | Where it lives |
+|---|---|
+| The topic: who it's for, its levels and what it goes with | `client/abroad-topics.js` |
+| About ten phrases, as one stop | `content/visiting.txt` or `content/living.txt` |
+| Scenes to practise | `client/abroad-help.js`, `abroad-visit.js`, `abroad-trip.js`, `abroad-settle.js` and `abroad-life.js`, written with the helpers in `client/abroad-kit.js`. More levels of the same topics are in the files ending in `-more.js` |
+| Japanese only | `client/japanese-only.js` and the `client/abroad-ja-….js` files |
+| Facts | `client/abroad-facts.js` |
+
+- **Facts need an official source**, such as a ministry, a city or a public service, and the day you read it. Say when a rule differs by city or person. Change the date only after you've read the page again.
+- **Forms are always filled in for somebody made up.** Never ask for anyone's own details.
+- **Words the course doesn't teach** need a short meaning in `client/abroad-words.js`. The test lists any that are missing.
+- **Names of shops, towns and companies are made up.** Public offices and public phone lines use their real names.
+- **Every topic has a scene at every level**, from newcomers (`NEW`) to N1. Each is a different situation, not the same one with harder words.
+- **Japanese only** replaces the English around a scene with simple Japanese. In the `abroad-ja-….js` files, each line is `English|日本語[にほんご]`, and the English must match the scene exactly. If you change a line of English, change it there too. The test lists any that are missing. Hints mustn't give the answer away.
+- **From N3 up, questions come in Japanese**, and the English button shows what they mean. Getting around and these topics share this, in `client/japanese-only.js`. Japanese can sit beside the English, as `{ en, ja }`, or in the `abroad-ja-….js` files.
+- **Safety facts stay readable in the person's own language**, even with Japanese only on.
+- **The place must fit the scene.** A city office, a station desk and a tax office are separate drawings in `client/abroad-art.js`.
+- Paths only suggest. Nothing may be hidden or locked because of one.
+
 ## Conversations and Ekimae Radio
 
 Lines that start with `//` are comments. Japanese is written as in the grammar file: spaces between words, and `漢字[かんじ]` furigana on every kanji. Any file called `talks-something.txt` is loaded.

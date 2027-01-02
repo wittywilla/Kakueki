@@ -11,7 +11,7 @@ import { TIERS, LINE_TIMES } from '../express-rules.js';
 import { rowOf, shape, AT_ONCE, MOST_WATCHED } from '../watched-rules.js';
 const DAY = 86400000;
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
-const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number' };
+const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number', path: 'string' };
 export const allowed = body => Object.entries(body).filter(([k, v]) => Object.hasOwn(KNOWN, k) && KNOWN[k] === typeof v && String(v).length < 200);
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.

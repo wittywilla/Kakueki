@@ -1,3 +1,4 @@
+import { ABROAD_WORDS } from './abroad-words.js';
 import { DAILY_WORDS } from './daily-words.js';
 import { WORDS } from './psa-sets.js';
 import { OUTING_WORDS } from './outing-words.js';
@@ -11,4 +12,4 @@ import { RIDE_WORDS } from './ride-words.js';
 import { MANNERS_WORDS } from './manners-words.js';
 import { FOOD_WORDS } from './food-words.js';
 import { vendingWord } from './vending-words.js';
-export const wordHelp = t => { if (QUEST_WORDS[t] || MANNERS_WORDS[t] || DAILY_WORDS[t] || WORDS[t] || FOOD_WORDS[t] || RIDE_WORDS[t] || OUTING_WORDS[t] || vendingWord(t)) return QUEST_WORDS[t] || MANNERS_WORDS[t] || DAILY_WORDS[t] || WORDS[t] || FOOD_WORDS[t] || RIDE_WORDS[t] || OUTING_WORDS[t] || vendingWord(t); const m = t.match(/^(\d+)(円|分|時|番)(?:(\d+)分|(半))?$/); return m ? (m[2] === '時' && (m[3] || m[4]) ? `${m[1]}:${m[4] ? '30' : m[3].padStart(2, '0')}` : m[2] === '番' ? `number ${m[1]}` : m[1] + UNIT[m[2]]) : undefined; };
+export const wordHelp = t => { if (QUEST_WORDS[t] || ABROAD_WORDS[t] || MANNERS_WORDS[t] || DAILY_WORDS[t] || WORDS[t] || FOOD_WORDS[t] || RIDE_WORDS[t] || OUTING_WORDS[t] || vendingWord(t)) return QUEST_WORDS[t] || ABROAD_WORDS[t] || MANNERS_WORDS[t] || DAILY_WORDS[t] || WORDS[t] || FOOD_WORDS[t] || RIDE_WORDS[t] || OUTING_WORDS[t] || vendingWord(t); const m = t.match(/^(\d+)(円|分|時|番)(?:(\d+)分|(半))?$/); return m ? (m[2] === '時' && (m[3] || m[4]) ? `${m[1]}:${m[4] ? '30' : m[3].padStart(2, '0')}` : m[2] === '番' ? `number ${m[1]}` : m[1] + UNIT[m[2]]) : undefined; };

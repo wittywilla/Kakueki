@@ -6,6 +6,9 @@
 - **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
 - When an episode ends, the main button is the next episode. Everything else says what it does.
 - Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
+- **Visiting and living in Japan:** 41 topics, from check-in desks, allergies and earthquakes to leases, pay slips and My Number. Each has phrases to learn, scenes to practise, and facts from official sources with the day they were checked. Every topic has a scene at every level, from newcomers to N1, and a switch for Japanese only. There are 271 new stamps.
+- **What brings you to Japanese?** Say if you're visiting, moving, already living there, or here for the joy of it, and Kakueki suggests what to try next. You can skip it and change it in **Settings**. Nothing is ever hidden or locked.
+- Japan's emergency numbers, 119 and 110, are at the top of every page about visiting or living there.
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
 - The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
 - Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.

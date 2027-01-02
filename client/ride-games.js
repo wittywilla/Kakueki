@@ -9,7 +9,8 @@ import { sfx } from './sound.js';
 import { wordHelp } from './quest-words.js';
 import { gear, thing, SPOT } from './ride-art.js';
 import { LEVELS } from './ride-rules.js';
-import { levelPicker, myLevel, onlyJapanese, JA } from './ride-play.js';
+import { levelPicker, myLevel } from './ride-play.js';
+import { onlyJa, inJa } from './japanese-only.js';
 import { ROUNDS } from './ride-rounds.js';
 import { arena } from './games.js';
 
@@ -20,9 +21,9 @@ const tapWord = info => sheet(info.word, h('div.big', { lang: 'ja' }, info.word,
 const J = (src, tap) => jp(src, { tap: tap === false ? undefined : tapWord, more: t => { const en = wordHelp(t.surface); return en && { word: t.surface, kana: t.kana, en }; } });
 
 function start(id) {
-  const game = ROUNDS[id], g = arena(game.en); let ja = onlyJapanese();
+  const game = ROUNDS[id], g = arena(game.en); let ja = onlyJa();
   const levels = Object.fromEntries(LEVELS.map((k, i) => [k, game.levels[i]])), play = h('button.btn.main.wide', { onclick: () => { const { lv, ja } = box.choice(); g.quit(); run(id, lv, ja); } });
-  const title = h('h1.qtitle', { tabindex: -1 }), box = levelPicker(levels, myLevel(), (x, only) => { ja = only; fill(play, ja ? J(JA.Start, false) : 'Start'); fill(title, h('span', { lang: 'ja' }, J(game.jp, false)), !ja && [h('br'), h('small', game.en)]); return ja ? J(x.ja) : x.en; });
+  const title = h('h1.qtitle', { tabindex: -1 }), box = levelPicker(levels, myLevel(), (x, only) => { ja = only; fill(play, inJa(ja)('Start')); fill(title, h('span', { lang: 'ja' }, J(game.jp, false)), !ja && [h('br'), h('small', game.en)]); return ja ? J(x.ja) : x.en; });
   fill(g.stage, h('div.q.scene', h('div.panel.talkbox', title, box))); fill(g.foot, play); title.focus({ preventScroll: true });
 }
 
