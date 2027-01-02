@@ -17,6 +17,9 @@ const SHOWN = {
   'train(?! to| has gone|\'s train)': 'train trainopen trainshut lasttrain lasttrainopen lasttrainwindow carriage trainplan cab', 'doorway': 'doorway', 'door(?!way|s)': 'doorway shutdoor lostoffice', 'doors': 'trainopen trainshut lasttrain lasttrainopen lasttrainwindow', 'window': 'library oldline oldlineopen carriage window', 'shelves': 'lostoffice library', 'track(?!s)|rails': 'track oldline oldlineopen', 'gate': 'gate', 'lake': 'lake', 'beach|sea': 'beach', 'park': 'park carriage', 'platform': 'station platform trainopen lasttrain cab', 'corridor': 'corridor', 'library': 'library', 'carriage': 'carriage oldcarriage',
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'attendant', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
+// Drawn in anime-sets-zero.js, for people new to Japanese.
+const ZERO = { newspaper: 'x0news x0newssnow x0newslap', quilt: 'x0quilt x0quiltsnow x0folded x0foldquilt', orange: 'x0mikan n3mikan n3mikanbag n3casemikan n3notes', 'snow cat': 'x0snowcat', moon: 'x0moon', bird: 'bird', tea: 'tea', scarf: 'x0scarf x0scarfon x0folded', 'Yamada': 'boss', bear: 'kumada', 'piece of paper|sign': 'x0sign', 'child(?!\'s)': 'kid', 'coat': 'overcoat', 'cups?': 'tea' };
+for (const [word, by] of Object.entries(ZERO)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
 // Drawn for the N3 series (anime-sets-n3.js).
 for (const [word, more] of Object.entries({ 'umbrellas?': 'n3redumbrella n3redheld n3rackone n3racksignone n3handle n3rack n3racksign n3sign', 'piece of paper|sign': 'n3sign n3signdown n3racksign n3racksignone n3number', 'tea': 'papercup papercuphot', 'briefcase|bag': 'n3mikanbag', 'phone': 'n3ringing n3phonetable' })) SHOWN[word] += ' ' + more;
 // Drawn in anime-sets-n5.js.
@@ -34,8 +37,8 @@ const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) 
   for (const p of x.prop || []) all.add(p[0]); for (const w of x.who || []) { all.add(w[0]); q(w[3]); } for (const t of x.steps) { if (t.t === 'prop') all.add(t.prop[0]); if (t.t === 'fig') { all.add(t.name); q(t.q); } if (t.t === 'weather') all.add(t.name); } return all; };
 export function missing(x) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(SHOWN)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n))) out.push(m[0]); } return out; }
 
-for (const f of fs.readdirSync(DIR).filter(f => /^n\d.*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
-  const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 10);
+for (const f of fs.readdirSync(DIR).filter(f => /^(n\d|hello-mike-).*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
+  const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 7);
   assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
 });
 test('the check notices a thing that was left out', () => assert.deepEqual(missing({ alt: 'Haru sits at a low table.', bg: 'room', who: [['haru', 170, 'plain', {}]], steps: [] }), ['low table']));
