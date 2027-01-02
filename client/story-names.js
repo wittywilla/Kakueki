@@ -9,7 +9,7 @@ export const POSES = w('stand walk run crouch sit seiza bow jump floor dogeza kn
 export const ARMS = w('down hip up wave out hold front cam ear cheek chin head belly back point reach mouth bite pat stop umb low keys cross pray shrug type up-l up-r hold-l hold-r glass-l glass-r glass');
 export const WEAR = w('work coat apron yukata scarf blanket overcoat uniform').concat(NEW_WEAR), HATS = w('sun flat rail news ears').concat(NEW_HATS);
 export const VIEWS = w('wide mid close');
-export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield n4store');
+export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield n4store h4autumn');
 BACKGROUNDS.push(...w('n5longago n5river n5midriver'));
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
 // Sounds made from recordings in the shared sound library. Loops play in the background, with * noise.
@@ -43,7 +43,7 @@ export const PROPS = w(`
   n5page2 n5thinkl n5thinkr n5pad n5fishbook n5books n5lunch n5quiet n5bigplant
   n5page3 n5page3oil n5page4 n5last3 n5last4 n5croquette n5half n5halves n5coins n5rock n5paper n5stall n5oilystamp n5kids n5boat n5farboat n5over n5farover n5box n5boxopen n5eyes
   n4seven n4resume n4marks n4poster n4wet n4paint n4stripes n4radio
-  h3curtain h2copier h2copierjam h2copiernote h2rota h2note h2meds h4front h4oldcup
+  h3curtain h2copier h2copierjam h2copiernote h2rota h2note h2meds h4front h4oldcup h2floor h1flower h1droop h3shut h3shutday h3calendar h1phonering h4plate h4platelast h4slice
 `);
 export const HELD = w(`
   box key mop phone umbrella cake camera clock photo pudding onigiri jug bill paper blank book club fork spoon bag suitcase plant lantern daruma bonsai trash bird crow roomba scales robot sign

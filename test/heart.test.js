@@ -46,3 +46,7 @@ test('every word people say in the lessons can be tapped', async () => {
 test('parental controls leave the support page alone', () => {
   assert.match(readFileSync(new URL('../client/heart.js', import.meta.url), 'utf8'), /h\('div\.httalk', \{ 'data-lock': '' \}\)/);
 });
+
+test('the page of people to talk to opens for somebody who isn\'t signed in, or can\'t reach their account', () => {
+  const app = file('app.js'); assert.match(app, /!st\.user\) return needsTalk\(\) \? talkAlone\(\) : auth\(/); assert.match(app, /catch \(e\) \{ if \(needsTalk\(\)\) return talkAlone\(\);/);
+});

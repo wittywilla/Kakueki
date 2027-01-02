@@ -173,7 +173,7 @@ Two separate stories, at two levels, about people on a hard stretch and the peop
 
 **Half a Beat Late** (N4): Hana was always half a beat late at morning exercises. After she dies, Yui learns from Aoki to stop cheering Matsuno up and to sit with him. Hana was never slow: Matsuno mixes up left and right, so she looked first and made the same mistake with her. They were friends for fifty years, and Matsuno thinks she has no right to grieve like family. At the end Yui does it too.
 
-**Paper Jam** (N2): Nishimura is back after three months' leave for burnout. Everybody is so careful that there's a rota for talking to them. Nishimura asks for half of their work back, and fixes the copier the way people need to be treated: don't pull, wait a little, tap gently.
+**Paper Jam** (N2): Nishimura is back after three months' leave for burnout. Everybody is so careful that they take turns talking to them, from a list. Nishimura asks for half of their work back, and fixes the copier the way people need to be treated: don't pull, wait a little, tap gently.
 
 **Facts:** Matsuno and Hana were friends for fifty years, and not family. Both are "she". · Matsuno always lifts her left hand when Aoki calls for the right. People in the picture face us, so that's the hand on the right of the picture. · Yui brings apples. · Aoki's sister died some years ago. · Nishimura, Aikawa, Tanabe and Yui are "they". · Nishimura goes home at two, and still takes medicine at lunch. · Miura piled on the work, and says so.
 

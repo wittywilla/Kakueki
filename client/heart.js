@@ -23,7 +23,7 @@ const SAY = {
   site: ['公式[こうしき]サイト', 'Official site'], chat: ['チャット', 'Chat'], read: ['確認[かくにん]した 日[ひ]', 'Checked'], change: ['時間[じかん]は 変[か]わる ことが あります 。 新[あたら]しい 時間[じかん]は 、 公式[こうしき]サイトで 見[み]られます 。', 'Hours can change. Each official site has the latest.'],
   offline: ['この ページは 、 インターネットが なくても 読[よ]めます 。 サイトと チャットには 、 インターネットが 必要[ひつよう]です 。', 'This page works without a connection. The sites and chats need one.'],
   start: ['始[はじ]める', 'Start'], skip: ['今日[きょう]は やめる', 'Skip it'], skipNote: ['やめても 、 何[なに]も 減[へ]りません 。 記録[きろく]も 残[のこ]りません 。', 'Skipping costs nothing and isn\'t recorded.'], rules: ['本当[ほんとう]の ことと 出典[しゅってん]', 'The facts, and where they come from'], quests: ['サイドクエスト', 'Side quests'], back: ['心[こころ]の 話[はなし]', 'How are you, really?'],
-  stories: ['漫画[まんが]と アニメ', 'Manga and anime'], done: ['終[お]わりました', 'Finished'], other: ['英語[えいご]でも 読[よ]む', 'Show in English'], close: ['閉[と]じる', 'Close'], heads: ['読[よ]む 前[まえ]に', 'Before you start'],
+  stories: ['漫画[まんが]と アニメ', 'Manga and anime'], done: ['終[お]わりました', 'Finished'], other: ['英語[えいご]でも 読[よ]む', 'Show in English'], close: ['閉[と]じる', 'Close'], open: ['アプリを 開[ひら]く', 'Open Kakueki'], heads: ['読[よ]む 前[まえ]に', 'Before you start'],
 };
 const T = (k, ja = onlyJa()) => text(Array.isArray(k) ? k : SAY[k], ja), s = (k, ja = onlyJa()) => str(Array.isArray(k) ? k : SAY[k], ja);
 
@@ -45,6 +45,8 @@ function talkBody() {
   draw(); return box;
 }
 export const talkPage = page => fill(page, h('a.backlink', { href: '#/heart' }, T('back')), h('h1', T('talk')), talkBody());
+// The same page with nothing else around it, for somebody who isn't signed in, or whose account can't be reached.
+export const talkAlone = () => { fill($app(), h('main.page', { tabindex: -1 }, h('a.backlink', { href: '/' }, T('open')), h('h1', T('talk')), talkBody())); document.title = s('talk') + ' · Kakueki'; };
 // The same list over whatever is open, so nobody loses their place.
 export const talkSheet = () => { sheet(s('talk'), h('h2', T('talk')), talkBody()); const b = document.querySelector('#sheet-root .sheet-in')?.lastChild; if (b) fill(b, T('close')); document.querySelector('#sheet-root dialog')?.classList.add('htsheet'); };
 export const talkBtn = (cls = '.quiet') => h('button.btn.httalkbtn' + cls, { type: 'button', onclick: talkSheet }, T('talk'));

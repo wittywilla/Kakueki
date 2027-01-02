@@ -7,7 +7,7 @@ import { playStory } from './litter.js';
 import { foodPage } from './food.js';
 import { gesturesPage, playGestures } from './gestures.js';
 import { outingPage, playOuting } from './outing.js';
-import { heartPage, playHeart, talkPage, withHeads } from './heart.js';
+import { heartPage, playHeart, talkAlone, talkPage, withHeads } from './heart.js';
 import { vendingPage, playVending } from './vending.js';
 import { writePage } from './write.js';
 import { h, add, fill, S, $app, api, loadAll, LINES, card, known, dueCards, flush, setting, saveSettings, speak, toast, wordFace, face, sheet, pct, now, hush, engine, findVoices, muted, setMuted, PACES } from './core.js';
@@ -140,10 +140,11 @@ function route() {
 }
 // The tab title says where you are, which screen readers announce on every move.
 const nameTab = () => { const t = document.querySelector('#app h1, #app .gname')?.textContent.trim(); document.title = t && location.hash.length > 2 ? `${t} · Kakueki` : 'Kakueki'; };
+const needsTalk = () => /^#\/heart\/talk\b/.test(location.hash); // the one page that opens for anybody
 async function boot() {
   try { let st; try { st = await api('status'); } catch (e) { if (e.status) throw e; }
-    if (st && !st.user) return auth(st, boot); await loadAll(); findVoices(); await flush(); flushExpress(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/welcome'); route(); }
-  catch (e) { fill($app(), h('main.auth', mike('sleepy', 150), h('h1', e.data?.inside ? 'Kakueki couldn\'t start' : 'No connection'), h('p', e.status ? e.message : 'Kakueki can\'t reach its server. Is it running?'), h('button.btn.main', { onclick: boot }, 'Try again'))); }
+    if (st && !st.user) return needsTalk() ? talkAlone() : auth(st, boot); await loadAll(); findVoices(); await flush(); flushExpress(); if (!S.settings.tour && !S.cards.size && location.hash.length < 3) history.replaceState(null, '', '#/welcome'); route(); }
+  catch (e) { if (needsTalk()) return talkAlone(); fill($app(), h('main.auth', mike('sleepy', 150), h('h1', e.data?.inside ? 'Kakueki couldn\'t start' : 'No connection'), h('p', e.status ? e.message : 'Kakueki can\'t reach its server. Is it running?'), h('button.btn.main', { onclick: boot }, 'Try again'))); }
 }
 addEventListener('hashchange', () => { document.querySelector('#sheet-root dialog')?.close(); route(); }); addEventListener('kk-line', () => (line = null));
 addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); if (a && a.getAttribute('href') === location.hash && !e.defaultPrevented) { e.preventDefault(); dispatchEvent(new HashChangeEvent('hashchange')); } });
