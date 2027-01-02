@@ -7,7 +7,7 @@
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
-@ cast マイマイ maimai G Maimai
+@ cast マイマイ maimai T Maimai
 @ cast 大神 boss U Ōgami
 @ word ご参考[さんこう] | for your information
 @ word 差出人[さしだしにん] | the sender
