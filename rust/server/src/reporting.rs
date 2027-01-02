@@ -176,8 +176,8 @@ impl Words {
         for (why, l) in lists("en")? { for w in l.iter().filter_map(|w| w.as_str()) { for e in &ENDS[..if why == "swear" { 6 } else { 2 }] { let w = format!("{w}{e}"); if !en.contains_key(&w) { en.insert(w.clone(), why.clone()); order.push((w, why.clone())); } } stars.push((w.to_string(), why.clone())); } }
         for p in v["private"].as_array().ok_or("kind-words.json has no private")? { let s = |i: usize| p[i].as_str().unwrap_or(""); add(s(0), s(1), s(2), "")?; }
         let beside = |t: &str| t.split(' ').map(|p| v["sets"][p].as_str().unwrap_or(p)).collect::<String>();
-        for (why, l) in lists("ja")? { for w in l { let s = |i: usize| w[i].as_str().unwrap_or(""); add(&why, &format!("{}({}){}", if s(1).is_empty() { "()".into() } else { format!("(^|[^{}])", beside(s(1))) }, s(0), if s(2).is_empty() { "()".into() } else { format!("($|[^{}])", beside(s(2))) }), "", s(0))?; } }
-        for (why, l) in lists("jaAlone")? { add(&why, &format!(r"((?:^|[\n。!?])[\s]*)((?:{})[ーっッ]*)([\s。!]*(?:$|[\n。!?]))", list(&l.into())), "", "")?; }
+        for (why, l) in lists("ja")? { for w in l { let s = |i: usize| w[i].as_str().unwrap_or(""); add(&why, &format!("{}((?:{})+){}", if s(1).is_empty() { "()".into() } else { format!("(^|[^{}])", beside(s(1))) }, s(0), if s(2).is_empty() { "()".into() } else { format!("($|[^{}])", beside(s(2))) }), "", s(0))?; } }
+        for (why, l) in lists("jaAlone")? { add(&why, &format!(r"((?:^|[\n。!?])[\s]*)((?:{})+[ーっッ]*)([\s。!]*(?:$|[\n。!?]))", list(&l.into())), "", "")?; }
         for (why, l) in lists("enPhrases")? { for parts in l { let p: Vec<_> = parts.as_array().into_iter().flatten().map(|p| format!("(?:{})", list(p))).collect(); add(&why, &format!("(^|[^a-z'])({})($|[^a-z'])", p.join(" +")), "", "")?; } }
         let wide = v["wide"].as_object().ok_or("kind-words.json has no wide")?.iter().map(|(k, x)| (k.clone(), js(x))).collect();
         Ok(Words { long: order.into_iter().filter(|(w, _)| w.len() > 3).map(|(w, why)| (squeeze(&w), why)).collect(), en, stars, patterns, wide })
