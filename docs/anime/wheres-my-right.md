@@ -1,5 +1,7 @@
 # Where's My Right? (わたしの 右は どこ？)
 
+Watch: in order
+
 N5, step 13. Season 1 has 6 episodes. **This page gives away the ending.** The lineup first called it *The Lost Left Shoe*, but there's already a picture book called *The Lost Shoe*, about one shoe parted from the other.
 
 **The question:** Why is one shoe worn out, and the other brand new?
@@ -22,7 +24,7 @@ A red left sneaker wakes up in a box at a bus station's lost property desk. It r
 
 **Running jokes:** Everybody thinks Left is trash, a toy or a plant pot. Left and right as directions: Left can only remember one of them. It counts itself as 半分.
 
-**Shape:** 1 One Shoe · 2 Rain Gets In · 3 The Crow's Collection · 4 Only Lefts · 5 There You Are · 6 Two Make One
+**Shape:** 1 One Shoe · 2 Rain Got In · 3 The Crow's Collection · 4 Only Lefts · 5 There You Are · 6 Two Make One
 
 **Facts**
 - Other voices: the old glove D, Mina Q, the old man K, the driver B, Boot Z, Nao's mother D, Blue (アオ) S, Pink (モモ) F, the blade (ハネ) H.
@@ -35,5 +37,5 @@ A red left sneaker wakes up in a box at a bus station's lost property desk. It r
 - Left is red with a white sole and yellow laces. So is Right, but worn and gray at the toe.
 - The race is the town's Sunday run around the lake. In the last scene Asa and Nao run it side by side: one right shoe, one left shoe.
 - Shoes talk to each other, to animals and to lost things. People don't hear them.
-- Episodes 5 and 6: Nao's note was on the shelter wall. Nao's running blade is a foot, not a shoe. Shoes are size 23, and Nao's foot is 20, so Nao wears three pairs of socks, then two, then one.
+- Episodes 5 and 6: Nao's note is on the shelter wall, and the same note is on Asa's. It has a drawing of Nao and a phone number (000-123-4567, which isn't real). Nao's running blade is a foot, not a shoe. Shoes are size 23, and Nao's foot is 20, so Nao wears three pairs of socks, then two, then one.
 - The crow gave its gold bell away (`xn5cgoldbell`). Blue is finally worn.

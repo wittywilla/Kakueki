@@ -46,7 +46,7 @@
 @ word ついて | on (a light)
 @ word つけて | turning on (a light)
 @ word ぴっ | (the sound of a short whistle)
-[xn5clobbyday wide] August 30th, just before two. Emi and the president of the company have come to watch. Penda's feathers are standing on end.
+[xn5clobbyday wide] August 30th, just before two. Emi and the president of the company are here, too. Penda's feathers are standing on end.
 * noise crowd
 * clock 13:50
 penda 66 shock empty=1

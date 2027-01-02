@@ -1,5 +1,7 @@
 # Snow Day, Sun Day (ゆきの日、はれの日)
 
+Watch: in order
+
 N5, step 9. Season 1 has 6 episodes: one year in one garden. **This page gives away the ending.**
 
 **The question:** Who's answering the snowman's letters?
@@ -17,7 +19,7 @@ Sora is ten, and has just moved north from Okinawa. They've never seen snow. The
 
 **The turns:** 1 The answer comes in winter. 2 The one person who loves flowers says she hates sunflowers, because they block her view. 3 The snowman is alive and well, next to the ice cream. 4 The umbrella over the seedling belongs to the grumpiest person in the building. 5 The two who never meet, meet, for one minute in August. 6 There's one more letter under the lining of the tin, and nobody alive wrote it.
 
-**Running jokes:** Sora is cold, always, and wears more each time. Ms. Hayashi denies looking out of the window, and then describes exactly what she saw. Mr. Kita says 知りません, and then knows. The ice cream and the snowman share a shelf.
+**Running jokes:** Sora is always cold. Ms. Hayashi denies looking out of the window, and then describes exactly what she saw. Mr. Kita says 知りません, and then knows. The ice cream and the snowman share a shelf.
 
 **Shape:** 1 First Snow (January) · 2 Where's the Sunflower? (February) · 3 The Snowman's New Home (April) · 4 The Umbrella (June) · 5 A Meeting (August) · 6 Snow Day, Sun Day (December)
 
@@ -32,7 +34,7 @@ Sora is ten, and has just moved north from Okinawa. They've never seen snow. The
 - Hana's letter says: ゆきだるまさん、今年も ありがとう。また 春に。ひまわりより.
 - Nobody ever says whether the snowman could read.
 - Episode 5: Sora and Mr. Kita meet at the tin at five in the morning, each with a letter. They've both known for months. The small snowman meets the sunflower for one minute, and drips on it.
-- Hana died three years ago. Mr. Kita says so in episode 5, in plain words.
+- Hana died three years ago. Mr. Kita says so in episode 5: 亡くなりました. Ms. Hayashi came down to the garden in June and August, but hasn't been out in the snow for three years.
 - Episode 6: four boxes of mandarins from Sora's grandmother in Okinawa look like moving boxes. Sora is staying.
 - Hana's writing is small and round (`xn5coldletter`), Mr. Kita's is thick brush, and Sora's is pencil.
 - The new snowman wears the dry sunflower (`xn5csnowsun`). The small one stands in the garden again.

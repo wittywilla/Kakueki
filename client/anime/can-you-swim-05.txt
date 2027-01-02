@@ -65,7 +65,7 @@ penda sweat
 * wait 1
 * titles
 % 四十秒[よんじゅうびょう] | Forty Seconds
-[xn5cunder wide] Under the water, Noa sits on the bottom with her cheeks full of air. Next to her are two big orange feet.
+[xn5cunder wide] Under the water, Noa sits on the bottom with her cheeks full of air. Next to her are two big coral feet.
 * noise none
 noa 196 sweat pose=crouch wear=swim hat=swim g=190
 + xn5cpendafeet 92 196 120
