@@ -57,7 +57,7 @@ export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, co
   const run = { reset, delete: remove };
 
   return {
-    tables, reset, remove, has, scrub,
+    tables, reset, remove, has, scrub, pictures,
     // Progress made before a reset is refused, whatever its date says. An app that doesn't send an era at all is fine until the first reset.
     check(user, body) { const now = sql('SELECT era, era_at FROM users WHERE id=?').get(user.id); if (body.era === undefined ? now.era_at !== null : body.era !== (now.era || '')) throw Object.assign(new Fail(409, 'Your progress was reset or put back to an earlier point, so what this page was saving is out of date. Reload Kakueki to carry on.'), { more: { reset: true } }); },
     waiting: () => sql("SELECT e.user, u.name, e.what, e.ts FROM erasures e JOIN users u ON u.id=e.user WHERE e.status='waiting' ORDER BY e.ts").all().map(r => ({ ...r, has: has(r.user) })),

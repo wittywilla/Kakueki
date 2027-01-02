@@ -79,6 +79,13 @@ test('a family\'s devices keep syncing after a replacement and a reset, and the 
   const none = await alike(a.there, a.local, b.local); assert.deepEqual([none.reviews, none.cards, none.wallet, none.stamps], [[], [], [], {}]); assert.deepEqual(await now(), held, 'a reset isn\'t a way around them'); await carryOn(30, 2, 'reset');
   const next = stampFor(hub, [kid], 120, 'A fresh start'); await a.sync(); await b.sync(); for (const d of [a, b]) assert.deepEqual(await d.local('stamps/picture', { id: next.pic.id }), next.pic, 'and new stamps still come with their pictures');
 });
+test('after a reset, no stamp stays behind on a device that had something waiting, or a picture on one that followed', async t => {
+  for (const how of ['server', 'add']) {
+    const { hub } = await family(t), a = await device(t, hub), b = await device(t, hub, true), w = words(hub.app), kid = hub.app.db.prepare("SELECT id FROM users WHERE name='Kid'").get().id; await a.study(w.slice(0, 5)); await a.join(); await b.join(); const g = stampFor(hub, [kid], 70, 'Well done'); g.drop(); await a.sync(); await b.sync(); for (const d of [a, b]) { assert.ok((await all(d.local)).stamps[g.stamp.id]); assert.ok(d.app.stamps.hasPicture(g.pic.id)); }
+    await a.study([w[20]]); assert.ok((await a.there('erase', { what: 'reset', mode: 'self', key: K('Kid') })).done); assert.equal((await b.sync()).told, 'reset'); assert.equal((await a.sync()).apart, 'reset'); await choose(a.local, a.there, how); await a.sync(); await b.sync();
+    const got = await alike(a.there, a.local, b.local); assert.equal(got.reviews.length, how === 'add' ? 1 : 0); assert.ok(!got.stamps[g.stamp.id]); for (const d of [hub, a, b]) assert.ok(!d.app.stamps.hasPicture(g.pic.id), how);
+  }
+});
 test('deleting a child\'s account takes everything of theirs, with their controls and stamp pictures, and nobody else\'s', async t => {
   const { hub, tell, owner } = await family(t), a = await device(t, hub), w = words(hub.app), db = hub.app.db, id = n => db.prepare('SELECT id FROM users WHERE name=?').get(n)?.id, kid = id('Kid'), boss = id('Owner'); await a.study(w.slice(0, 4)); await a.join(); await tell('on', ON); await owner('controls/on', MINE);
   const only = stampFor(hub, [kid], 80, 'Only theirs'), both = stampFor(hub, [kid, boss], 90, 'For both'), kept = stampFor(hub, [kid], 100, 'Still offered'); only.drop(); both.drop(); await a.sync(); const has = s => !!db.prepare('SELECT 1 FROM stamp_pictures WHERE id=?').get(s.pic.id); assert.deepEqual([only, both, kept].map(has), [true, true, true]); assert.ok(a.app.stamps.hasPicture(only.pic.id), 'it reached the device');

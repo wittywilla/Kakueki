@@ -5,7 +5,7 @@ import { EXAM, event, left, newId, out, replace, take, wanted } from './follow.j
 import { pack } from './content.js';
 
 // inner: what sync.js already knows how to do with rows. keepCopy(user, id, how) backs up what's here. restore(user, id) puts a backup back.
-export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {}, mineOf, keptOf, keepCopy, putBack, stamps, exams }) {
+export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {}, pictures = () => () => {}, mineOf, keptOf, keepCopy, putBack, stamps, exams }) {
   db.exec(`CREATE TABLE IF NOT EXISTS outbox(n INTEGER PRIMARY KEY, user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, event TEXT NOT NULL);
     CREATE TABLE IF NOT EXISTS following(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, key TEXT NOT NULL, value TEXT NOT NULL, PRIMARY KEY(user, key)) WITHOUT ROWID;`);
   const get = (u, k) => { const r = sql('SELECT value FROM following WHERE user=? AND key=?').get(u, k); return r ? JSON.parse(r.value) : null; }, set = (u, k, v) => (v === null ? sql('DELETE FROM following WHERE user=? AND key=?').run(u, k) : sql('INSERT OR REPLACE INTO following VALUES(?,?,?)').run(u, k, JSON.stringify(v)));
@@ -48,8 +48,8 @@ export function createDesk({ db, sql, tx, Fail, inner, controls, scrub = () => {
         controls.link(user, token, get(user.id, 'link'), body.link); // following the same server is free
         if (body.rev !== undefined && body.rev !== inner.seqNow()) throw new Fail(409, 'Something was saved on this device meanwhile.'); const u = user.id, any = some(u); if (body.keep === 'wipe') sql('UPDATE joins SET before=NULL WHERE user=?').run(u);
         // A new server's book takes the place of this one: the server was given these stamps when the two were merged. After a reset, nothing stays.
-        const swap = body.keep === 'wipe' || (body.link?.url && (body.link.url !== get(u, 'link')?.url || body.link.user !== get(u, 'link')?.user) && body.pages.at(-1)?.counts?.stamps !== undefined);
-        const r = inner.bulk(u, () => replace(device(u, swap), { ...body, keep: any && !['skip', 'wipe'].includes(body.keep), id: body.id || newId() })); if (any && body.keep !== 'skip') inner.renew(u, body.keep === 'wipe' ? 'reset' : 'replaced'); return r; // phones that sync with this computer follow it
+        const swap = body.keep === 'wipe' || ((body.book || (body.link?.url && (body.link.url !== get(u, 'link')?.url || body.link.user !== get(u, 'link')?.user))) && body.pages.at(-1)?.counts?.stamps !== undefined);
+        const unused = swap ? pictures(u) : () => {}, r = inner.bulk(u, () => replace(device(u, swap), { ...body, keep: any && !['skip', 'wipe'].includes(body.keep), id: body.id || newId() })); unused(); if (any && body.keep !== 'skip') inner.renew(u, body.keep === 'wipe' ? 'reset' : 'replaced'); return r; // phones that sync with this computer follow it
       }); if (body.keep === 'wipe') scrub(); return done; },
       'POST /api/sync/use': ({ user, body }) => tx(() => { const u = user.id; stay(get(u, 'link')); set(u, 'served', body.tag ? { content: body.content } : null); set(u, 'link', { ...get(u, 'link'), using: body.tag || '' }); courses.delete(u); return { ok: true }; }),
       // Pictures of stamps that this device hasn't fetched yet.

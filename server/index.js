@@ -130,7 +130,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     course: user => { summary(); const { etag } = courseOf(user); return etag === told.plain ? '' : etag; }, courseFor: user => { const c = courseOf(user); return { course: slim(c, moves), content: c.json }; },
     line: async b => { const text = String(b.text || ''), kana = String(b.kana || ''); if (!text || text.length > 400 || kana.length > 60 || !KANA.test(kana)) throw new Fail(400, 'Nothing to read out.'); const said = await voice.speak({ text, kana, role: b.role, voice: 0, speed: 1 }).catch(() => { throw new Fail(404, 'There\'s no recording of this yet.'); }); return { type: said.type, data: said.body.toString('base64') }; },
   });
-  const desk = desktop && admin ? createDesk({ db, sql, tx, Fail, inner: sync, controls, scrub: () => erase.scrub(), mineOf: joining.mineOf, keptOf: joining.kept, keepCopy: joining.keepCopy, putBack: joining.putBack, stamps, exams: () => content.exams }) : null;
+  const desk = desktop && admin ? createDesk({ db, sql, tx, Fail, inner: sync, controls, scrub: () => erase.scrub(), pictures: u => erase.pictures(u), mineOf: joining.mineOf, keptOf: joining.kept, keepCopy: joining.keepCopy, putBack: joining.putBack, stamps, exams: () => content.exams }) : null;
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const examOf = (level, user) => (LEVELS.includes(level) ? courseOf(user).exams[level] : null);
   // Express challenges: the rules are in client/express-rules.js, and what happens at the start and the finish in client/express-host.js.

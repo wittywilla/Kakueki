@@ -92,7 +92,7 @@ export function createStudy({ course, about, file, store }) {
   // Puts another book into this one. Nothing is ever lost, and the earlier date stays.
   const paste = (d, b, got) => { for (const r of combineStamps(d.rows('stamps'), got.stamps)) if (d.get('stamps', r.id)?.ts !== r.ts) d.put('stamps', { ...r, stamp: r.stamp || (b.known.has(r.id) ? copyOf(b.known.get(r.id)) : null) }); for (const [id, png] of got.pictures) d.put('stampPictures', { id, png }); };
   // Takes the server's copy of everything. A new server's book takes the place of this one: the server was given these stamps when the two were merged. After a reset, nothing stays.
-  const knows = a => a?.counts?.stamps !== undefined, clean = (d, { link, pages, keep }) => { if (keep === 'wipe' || (link?.url && (link.url !== d.link?.url || link.user !== d.link?.user) && knows(pages.at(-1)))) d.clear(['stamps', 'stampPictures']); };
+  const knows = a => a?.counts?.stamps !== undefined, clean = (d, { link, pages, keep, book }) => { if (keep === 'wipe' || ((book || (link?.url && (link.url !== d.link?.url || link.user !== d.link?.user))) && knows(pages.at(-1)))) d.clear(['stamps', 'stampPictures']); };
   const ready = () => started ??= book().then(b => store.write(async d => {
     if (d.link?.using) follow(await d.more('served')); if (!d.settings) d.set('settings', { course: course.version }); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); }
     if (d.count && !d.rows('met').length) for (const r of await d.answers()) meet(d, r.item, r.ts); newly = press(d, b); // from before the app had stamps like these

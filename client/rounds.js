@@ -5,10 +5,10 @@ const PAGES = 400, TRIES = 4, newId = () => [...crypto.getRandomValues(new Uint8
 export async function pull(ask, copy) { const pages = []; let since = 0; do { const a = await ask('sync', { copy, now: Date.now(), events: [], pull: { since, touched: [] } }); pages.push(a); since = a.seq; } while (pages.at(-1).more && pages.length < PAGES); return pages; }
 // Puts the server's copy on this device. Anything saved here while it was on its way is never lost: before() runs again first.
 // keep: 'backup', 'skip' for a repair, or 'wipe' after a reset, when no old copies should stay either.
-async function fetchAll(local, ask, { copy, link, keep = 'backup', id, before }) {
+async function fetchAll(local, ask, { copy, link, keep = 'backup', id, before, book }) {
   for (let n = 1; ; n++) {
     const { rev } = await local('sync'); if (before) copy = await before(n) || copy; const pages = await pull(ask, copy);
-    try { return await local('sync/take', { rev, link, pages, keep, id }); } catch (e) { if (e.status !== 409 || n >= TRIES) throw e; }
+    try { return await local('sync/take', { rev, link, pages, keep, id, book }); } catch (e) { if (e.status !== 409 || n >= TRIES) throw e; }
   }
 }
 // The server's customized lessons, if it has any. Without them everything still syncs, so a failure here waits for next time.
@@ -40,12 +40,13 @@ export async function round(local, ask) {
 // seen: the server's `copy` when they chose. If it was reset or replaced since, nothing is changed, and they look again.
 // link: the server, when it's new. which: 'original' or 'server', for the lessons. Gives back { id }, which names the backup on each side.
 export async function choose(local, ask, how, { key, link, id = newId(), which, file, seen } = {}) {
-  let copy = seen ?? (await ask('join')).copy, r;
+  // Every stamp stays, whichever copy is kept. But after a reset, taking the server's copy takes its book too, or the old stamps would be left here.
+  const book = (await local('sync')).link?.why === 'reset'; let copy = seen ?? (await ask('join')).copy, r;
   if (how === 'add') {
     await local('sync/link', { link: { copy, since: 0, state: 'ok', why: null } });
     for (let n = 0; n < PAGES; n++) { const { body } = await local('sync/out', {}); if (!body.events.length) break; await local('sync/in', { answer: await ask('sync', { ...body, pull: null }) }); }
-    r = await fetchAll(local, ask, { copy, id });
-  } else r = await fetchAll(local, ask, { copy, link, id, before: async n => {
+    r = await fetchAll(local, ask, { copy, id, book });
+  } else r = await fetchAll(local, ask, { copy, link, id, book: book && how === 'server', before: async n => {
     if (how === 'server') { if (which === 'original') copy = (await ask('join', { id, how: 'combine', copy, lessons: which, file: file || EMPTY })).copy; return copy; }
     // A second try only adds what was saved meanwhile. The same id is used when the first answer got lost, so nothing is done twice.
     const at = n === 1 ? id : newId(); return copy = (await ask('join', { id: at, how: how === 'device' && n === 1 ? 'replace' : 'combine', copy, lessons: which, file: JSON.stringify(await local('export')), ...(key && { key }) })).copy;
