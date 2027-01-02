@@ -41,7 +41,7 @@ export const addPicture = (id, png) => { pictures.set(id, 'data:image/png;base64
 export function print(s, { got = true, big = false } = {}) {
   const el = h('span.press' + (got ? '' : '.empty'), { 'aria-hidden': 'true', 'data-picture': s.design.picture?.id }), draw = () => { el.innerHTML = drawStamp(s.design, { got, secret: hidden(s) && !got, key: s.id, picture: pictureOf, big, ours: !isOwnId(s.id) }); }; el.redraw = draw; draw(); return el;
 }
-export const date = ts => new Date(ts).toLocaleDateString('en-GB', { day: 'numeric', month: 'long', year: 'numeric' });
+export const date = ts => new Date(ts).toLocaleDateString('en-US', { day: 'numeric', month: 'long', year: 'numeric' });
 export const bookName = ja => S.settings.bookName || (ja ? (S.user.name ? `${S.user.name}の スタンプ 帳[ちょう]` : '私[わたし]の スタンプ 帳[ちょう]') : S.user.name ? `${S.user.name}’s stamp book` : 'My stamp book');
 // The way in from the map and the IC card.
 export function bookLink() {
