@@ -202,7 +202,7 @@ This is てくる in reverse: something is moving away from you, or on into the 
 - 雨[あめ] が 降[ふ]り そう だ から 、 傘[かさ] を {持[も]って} いきます 。|It looks like rain, so I'll take an umbrella.|持[も]ち,持[も]った,持[も]つ
 @ てほしい|Want someone to…
 たい is for what I want to do, and てほしい is for what I want someone else to do. Mark that person with に. It can sound demanding if you say it straight to them, so soften it with んですが.
-- 母[はは] に {元気[げんき] に なって} ほしい です 。|I want my mum to get better.|元気[げんき] に なり,元気[げんき] に なる,元気[げんき] に なった
+- 母[はは] に {元気[げんき] に なって} ほしい です 。|I want my mom to get better.|元気[げんき] に なり,元気[げんき] に なる,元気[げんき] に なった
 - 友達[ともだち] {に} この 本[ほん] を 読[よ]んで ほしい です 。|I want my friend to read this book.|を,で,へ
 @ ていただけませんか|Would you mind …ing?
 This is a very polite way to ask, politer than てくれませんか or てくださいませんか. Word for word it's "could I not have you do this for me?". Use it with teachers, strangers and customers.
@@ -295,7 +295,7 @@ This のに says what something's for, or what it takes to do it. You'll see it 
 @ 間・間に|While, during
 間 covers the whole time, and 間に is for something that happens at some point during it. So if it goes on and on, use 間. If it happens once, use 間に.
 - 夏休[なつやす]み の {間[あいだ]} 、 ずっと 国[くに] に いました 。|I was back home in my country for the whole summer break.|間[あいだ] を,間[あいだ] が,間[あいだ] へ
-- 母[はは] が 寝[ね]て {いる 間[あいだ] に} 、 部屋[へや] を 掃除[そうじ] しました 。|I cleaned the room while my mum was asleep.|いる 間[あいだ] を,い 間[あいだ] に,いて 間[あいだ] に
+- 母[はは] が 寝[ね]て {いる 間[あいだ] に} 、 部屋[へや] を 掃除[そうじ] しました 。|I cleaned the room while my mom was asleep.|いる 間[あいだ] を,い 間[あいだ] に,いて 間[あいだ] に
 @ まま|Just as it is, with … still …
 Something stays as it was, often when it should have been changed: 電気をつけたまま寝る, "fall asleep with the light on". Verbs are usually in the た-form, and nouns need の.
 - テレビ を {つけた} まま 寝[ね]て しまいました 。|I fell asleep with the TV on.|つけて,つけ,つけよう
@@ -310,7 +310,7 @@ Take the ます off a verb and add 終わる if you've got to the end of it, or 
 - 三時間[さんじかん] {歩[ある]き} 続[つづ]けました 。|I walked for three hours without stopping.|歩[ある]く,歩[ある]か,歩[ある]いた
 @ causative passive|Be made to do…
 Someone made you do it, and you didn't want to: 食べる becomes 食べさせられる. Most う-verbs have a shorter version that people use more: 飲む becomes 飲まされる. Verbs ending in す keep the long one: 話させられる.
-- 子供[こども] の とき 、 母[はは] に 野菜[やさい] を {食[た]べさせられました} 。|My mum used to make me eat vegetables when I was little.|食[た]べさせれました,食[た]べられさせました,食[た]べらせました
+- 子供[こども] の とき 、 母[はは] に 野菜[やさい] を {食[た]べさせられました} 。|My mom used to make me eat vegetables when I was little.|食[た]べさせれました,食[た]べられさせました,食[た]べらせました
 - 友達[ともだち] に 一時間[いちじかん] も {待[ま]たされました} 。|My friend kept me waiting for a whole hour.|待[ま]たしられました,待[ま]ちされました,待[ま]てられました
 @ させてください|Please let me…
 This asks if you can do something yourself. させていただけませんか is politer. Be careful: with てください on its own, you're asking the other person to do it.
@@ -444,7 +444,7 @@ This is a formal "if" that you'll see in rules, notices and emergency instructio
 You say the word twice to admit it's true before you get to the "but": 高いことは高いが, "it's expensive, I'll give you that, but…". な-adjectives keep their な before こと.
 - この 店[みせ] は 高[たか]い {こと は} 高[たか]い です が 、 とても おいしい です 。|It is expensive here, I'll admit, but the food's really good.|の に,ため は,ほど は
 - 漢字[かんじ] は 読[よ]める こと は {読[よ]めます} が 、 書[か]けません 。|I can read kanji all right, but I can't write them.|読[よ]めて,読[よ]めなくて,読[よ]め
-@ relative clauses|The cake my mum made, the person who…
+@ relative clauses|The cake my mom made, the person who…
 In Japanese the whole description goes in front of the noun, in the plain form, and you don't need a word for "that" or "who". Inside it, は turns into が or の: 母が作ったケーキ and 母の作ったケーキ are both fine.
-- これ は 母[はは] が {作[つく]った} ケーキ です 。|This is a cake my mum made.|作[つく]って,作[つく]りました の,作[つく]った の
+- これ は 母[はは] が {作[つく]った} ケーキ です 。|This is a cake my mom made.|作[つく]って,作[つく]りました の,作[つく]った の
 - 眼鏡[めがね] を {かけて いる} 人[ひと] は 誰[だれ] です か 。|Who's the person with the glasses on?|かけて いて,かけて います の,かけて いる の

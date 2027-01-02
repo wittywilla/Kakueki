@@ -186,6 +186,8 @@ Left over from A to D, and not connected yet:
 - `app/` is the window. `rules.rs` has its decisions, `carry.rs` the move from Electron, `may.rs` what its pages may ask, `ask.rs` its questions and `menu.rs` its menu.
 - `program/` is Kakueki for servers, in one file. It has the owner's page, downloads and voice programs. Hosting settings and updates ([UPDATES.md](UPDATES.md)) are still to come.
 - `pack/` puts the pages and the course inside a program, for `program/` and the portable Windows app.
+- `lite/` is [Kakueki Lite](lite/README.md), a small window for someone's Kakueki server. It uses nothing from `server/` or `app/`.
+- `device/` has permissions and lesson reminders, for both desktop apps.
 - `tools/course.mjs` **is JavaScript.** It reads the course with the code Node uses and writes it to one JSON file at build time. No JavaScript from `server/` is in the app. This is a shortcut: lessons can't be changed in the app until the parser is moved.
 
 **A random local port, not an address of our own.** The page is at `http://127.0.0.1:2xxxx`, like the Electron app, and the port is remembered because the browser keeps its data by address. Sign-in cookies, the offline copy and isolation all work there without changing the client. An address like `kakueki://` would hide the port from other programs on the computer, but cookies and service workers aren't dependable there in WebKit, and each system treats it differently. Other programs can reach the port, as they can today, and still have to sign in.

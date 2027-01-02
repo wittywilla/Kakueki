@@ -193,7 +193,7 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
     }
 
     @Test func eachPageKnowsWhereItIs() async throws {
-        for (server, end) in [(Server.inside, "KakuekiInside/1"), (Server("https://kakueki.example.com/")!, "KakuekiClient/1")] {
+        for (server, end) in [(Server.inside, "KakuekiInside/1 KakuekiJoin/1"), (Server("https://kakueki.example.com/")!, "KakuekiClient/1")] {
             let agent = try await station(server).evaluateJavaScript("navigator.userAgent") as? String
             #expect(agent?.hasSuffix(" KakuekiApp/\(StationViewController.version) (apple) \(end)") == true, "\(agent ?? "")")
         }
