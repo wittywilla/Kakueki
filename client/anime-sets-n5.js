@@ -20,6 +20,7 @@ const MARKS = { // what's in the middle of each station's stamp, about 24 across
   bath: 'M-11 2q11 5 22 0q-1 7-11 7t-11-7zM-6-2q-3-4 0-8M0-2q-3-4 0-8M6-2q-3-4 0-8',
   tunnel: 'M-11 8V0q0-9 11-9t11 9v8zM-6 8V2q0-6 6-6t6 6v6M-4 8l4-8 4 8M-3 5h6',
   apple: 'M0-5q-4-4-8-2q-5 3-2 9q3 8 7 7q3-1 3-1t3 1q4 1 7-7q3-6-2-9q-4-2-8 2zM0-5q0-4 3-6M3-8q5-3 6 0q-3 3-6 0',
+  shell: 'M0 8q-12-4-11-14q5-4 11-4t11 4q1 10-11 14zM0 8v-17M0 8l-6-15M0 8l6-15M-3 8h6v3h-6z',
   boat: 'M-11 1h22l-4 6h-14zM0 1v-11l8 8h-8M-12 10q3-3 6 0t6 0t6 0t6 0',
 };
 const mark = (x, y, r, c, kind, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn})" stroke="${c}" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="${r}" stroke-width="2"/><circle r="${r - 3}" stroke-width=".8"/><path transform="scale(${r / 17})" d="${MARKS[kind]}" stroke-width="1.700"/></g>`;
@@ -171,3 +172,15 @@ add('n5notemei', noted(bear(-24, 'メイさん', 17) + bear(4, 'すっぱい り
 add('n5noteharu', noted(bear(-24, 'ハルさん', 17) + bear(4, 'あまい りんご', 15) + bear(30, '一つ', 17)), [98, 58]);
 add('n5notestamp', noted(bear(-24, 'スタンプの はこ', 15) + bear(4, '大きい 木の 下', 15) + bear(32, '（わすれない！）', 13, '#C4506A')), [98, 58]);
 add('n5notekenzo', noted(bear(-34, 'きのう', 11, '#8C7A6C') + bear(-12, 'けんぞうさん', 17) + bear(12, 'りんご 三つ', 15) + bear(36, 'ねこが きました', 14)), [98, 58]);
+// Episode 9: a railroad made of sand, shells, and the sea in a phone.
+const NINTH = neat(-44, -18, '海！！', 16) + rough(-44, 14, 'しょっぱい！', 11);
+page('9old', '海', 'shell', NINTH, false); page(9, '海', 'shell', NINTH);
+last(9, haru(-43, -8, 'けんぞうさんは、', 9) + haru(-43, 10, 'どこですか。', 11)); last('9b', haru(-43, -30, 'けんぞうさんは、', 8) + haru(-43, -18, 'どこですか。', 8.5) + fresh(-43, 8, '終点', 16) + fresh(-43, 29, 'です。', 13));
+const shell = (x, y, k = 1, turn = 0, c = '#F7C6B8') => at(x, y, k, p('M0 15q-22-6-20-24q8-9 20-9t20 9q2 18-20 24z', c, 2.6) + L('M0 14V-16M0 14l-10-27M0 14l10-27', 1.8, '#D98A7C') + p('M-5 13h10l2 6h-14z', c, 2.2), turn);
+add('n5shell', shell(0, 0), [22, 21], [0, 14, 44, 0]);
+const sandy = '#E3BE7C', wet = '#C99C58', hut = (x, y, k) => at(x, y, k, p('M-15 0v-16h30v16z', sandy, 2.4) + p('M-20-15l20-14l20 14z', wet, 2.4) + p('M-4 0v-8h8v8z', wet, 1.6));
+add('n5sandline', L('M-132 12H84', 9, wet) + L('M-132 8H84M-132 16H84', 1.8, '#8F6A38') + many(18, i => L(`M${-126 + i * 12} 5v14`, 1.8, '#8F6A38')) + hut(-112, 2, 1) + hut(-46, 2, 1) + hut(20, 2, 1) + hut(74, 2, 1.25) + at(-14, 8, 1, p('M-22 0v-13q0-3 3-3h38q3 0 3 3v13z', sandy, 2.4) + b(-16, -12, 8, 6, wet, 1, 1.4) + b(-4, -12, 8, 6, wet, 1, 1.4) + b(8, -12, 8, 6, wet, 1, 1.4)), [138, 34]);
+add('n5shelltable', p('M-60 0h120l8 12h-136z', '#DDAA70', 2.6) + shell(0, -18, 1.1, -10), [68, 40]);
+// The whole line in the sand, seen from above: eight small stations, the sea, and then nothing.
+add('n5sandmap', p('M-140-40q40-14 130-8t150 0v96h-280z', '#F3DDA8', 0) + L('M-128 34q60-40 120-14t104-30', 7, wet) + L('M-128 34q60-40 120-14t104-30', 2, '#8F6A38') + [[-128, 34], [-96, 17], [-62, 9], [-28, 15], [4, 24], [36, 19], [66, 5], [94, -9]].map(([x, y]) => o(x, y, 7, 7, '#FFF6E2', 2.4)).join('') + shell(96, -28, .7), [142, 50]);
+SET_PLACES.n5sandtop = () => flat(-60, -260, 460, 480, '#F3DDA8') + many(24, i => o(-30 + (i * 67) % 400, 6 + (i * 43) % 190, 1.2, 1.2, '#CBA868', 0)) + p('M-60-10q60 24 130 8t130 6t200-10V-260H-60z', '#8FCBDD', 2) + L('M-60 6q60 24 130 8t130 6t200-10', 3, W);
