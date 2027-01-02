@@ -46,9 +46,9 @@ export const setting = k => S.settings[k] ?? { furigana: 'smart', romaji: false,
 export const cardKey = (item, skill) => item + '\n' + skill;
 export const card = (item, skill = 'recognise') => S.cards.get(cardKey(item, skill));
 export const known = id => { const c = card(id); return !!c && c.rating > 1; };
+export const era = () => S.data?.era || '', ours = r => (r.era || '') === era();
 
 // Which stretch of progress this is. A reset starts a new one, and nothing made before it is ever sent again (server/ERASING.md).
-export const era = () => S.data?.era || '', ours = r => (r.era || '') === era();
 // Parental controls: when something needs the PIN, this asks for it and tries once more. parental.js sets it.
 let onLocked = null; export const whenLocked = fn => { onLocked = fn; };
 export async function api(path, body, asked) {

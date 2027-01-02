@@ -6,6 +6,7 @@ import { CAST } from '../client/cast.js';
 import { REACTIONS } from '../client/react.js';
 import { loadNews } from './news.js';
 import { loadBriefs } from './briefs.js';
+import { loadStation, stationWords } from './station.js';
 const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'], FACES = ['mike', 'shiba', 'rabbit', 'bear', 'tanuki', 'penguin', 'redpanda', 'speaker'], YOU = 'ミケ';
 const cut = s => s.split('|').map(x => x.trim());
 // Kanji without a reading, or a stray bracket, in the file's own writing.
@@ -107,7 +108,7 @@ export function parseTalks(text, { kind = 'talk', people, file = '' }) {
 }
 // Everything the app needs: { talks, radio, news, people, words }. Folders without these files simply have none.
 export function loadTalks(dir, items, own = []) {
-  const read = f => (existsSync(join(dir, f)) ? readFileSync(join(dir, f), 'utf8') : ''), people = parsePeople(read('talk-people.txt')), words = { ...parseWords(read('talk-words.txt')), ...parseWords(read('news-words.txt'), 'news-words.txt'), ...parseWords(read('brief-words.txt'), 'brief-words.txt') }, vocab = new Map();
+  const read = f => (existsSync(join(dir, f)) ? readFileSync(join(dir, f), 'utf8') : ''), people = parsePeople(read('talk-people.txt')), words = { ...parseWords(read('talk-words.txt')), ...parseWords(read('news-words.txt'), 'news-words.txt'), ...parseWords(read('brief-words.txt'), 'brief-words.txt'), ...parseWords(stationWords(dir), 'station-words.txt') }, vocab = new Map();
   for (const i of items) if (i.kind === 'vocab' || i.kind === 'phrase') for (const w of new Set([i.word || i.phrase, i.kana])) vocab.set(w, [...(vocab.get(w) || []), { kana: i.kana, pos: i.pos || '' }]);
   const memo = new Map(), J = s => link(s, vocab, words, memo), Q = s => (hasJapanese(s) && !/[a-z]{2}/i.test(s) ? J(s) : s), files = re => readdirSync(dir).filter(f => re.test(f)).sort((a, b) => b.localeCompare(a)), seen = new Set();
   const all = (re, kind, more = []) => [...files(re).flatMap(f => parseTalks(read(f), { kind, people, file: f })), ...more].map(t => {
@@ -116,5 +117,5 @@ export function loadTalks(dir, items, own = []) {
   });
   const news = loadNews(dir, { people, J, Q }); for (const t of news) { if (seen.has(t.id)) throw new Error(`${t.id} is used twice`); seen.add(t.id); }
   const briefs = loadBriefs(dir, { J }); for (const t of briefs) { if (seen.has(t.id)) throw new Error(`${t.id} is used twice`); seen.add(t.id); }
-  return { briefs, news, talks: all(/^talks-.*\.txt$/, 'talk', own), radio: all(/^radio.*\.txt$/, 'radio'), people, words };
+  return { station: loadStation(dir, { J }), briefs, news, talks: all(/^talks-.*\.txt$/, 'talk', own), radio: all(/^radio.*\.txt$/, 'radio'), people, words };
 }

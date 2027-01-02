@@ -1,0 +1,295 @@
+// My Station, N2. Every answer is a good answer. The format is explained in docs/CONTENT.md.
+
+@ mike2-delay | mike | N2
+> 遅延[ちえん] の お詫[わ]び を する たび に 、 待[ま]って くださる 方[かた] の 優[やさ]しさ に 救[すく]われて います 。|Every time I apologize for a delay, I’m saved by how kind people are about waiting.
+- 怒[おこ]る 人[ひと] も いる でしょう 。|Some people must get angry.
+= ええ 。 でも 、 怒[おこ]って いる 方[かた] ほど 、 急[いそ]ぐ 理由[りゆう] が ある もの です 。 まず 伺[うかが]う こと に して います 。|They do. But the angrier someone is, the better their reason for hurrying tends to be. So I start by listening.
+- 安全[あんぜん] の ため なら 仕方[しかた] が ない です よ 。|It can’t be helped if it’s for safety.
+= そう 言[い]って いただける と 、 しっぽ まで 軽[かる]く なります 。|When you put it like that, even my tail feels lighter.
+
+@ mike2-lostbox | mike | N2
+> 忘[わす]れ物[もの]取扱所[とりあつかいじょ] に は 、 持[も]ち主[ぬし] の 想像[そうぞう] が つかない 物[もの] も 届[とど]きます 。|Some of what reaches our lost property office makes you wonder who on earth it belongs to.
+- たとえば 、 どんな 物[もの] です か 。|Such as?
+= 左足[ひだりあし] だけ の 長靴[ながぐつ] です 。 どう やって 帰[かえ]った の か 、 今[いま] でも 気[き] に なって います 。|A single left wellington boot. I still wonder how they got home.
+- ちゃんと 返[かえ]って いく と いい です ね 。|I hope everything finds its way back.
+= 傘[かさ] は あきらめられがち です が 、 ぬいぐるみ は 必[かなら]ず 迎[むか]え が 来[き]ます よ 。|People tend to give up on umbrellas, but someone always comes for a soft toy.
+
+@ mike2-sweep | mike | N2 | do:sweep,stroll,walk
+> 掃[は]いて も 掃[は]いて も 落[お]ちて くる ので 、 最近[さいきん] は 木[き] と 勝負[しょうぶ] して いる 気分[きぶん] です 。|However much I sweep, more keeps falling. Lately, it feels like a contest with the tree.
+- 勝[か]てそう です か 。|Do you think you can win?
+= 相手[あいて] は 樹齢[じゅれい] 七十年[ななじゅうねん] です から ね 。 引[ひ]き分[わ]け に 持[も]ち込[こ]めれば 上出来[じょうでき] です 。|My opponent is seventy years old. I’d be doing well to hold it to a draw.
+- 少[すこ]し 残[のこ]して おく の も 風情[ふぜい] が あります よ 。|Leaving a few has its charm.
+= なるほど 。 では 、 ここ は 「 展示[てんじ] 」 と いう こと に しましょう 。|I see. Then let’s call this bit “the exhibition”.
+
+@ mike2-local | mike | N2
+> 各駅停車[かくえきていしゃ] は 遅[おそ]い と 言[い]われます が 、 実[じつ] は 一番[いちばん] 働[はたら]き者[もの] な んです よ 。|People say the local is slow, but it’s the hardest worker of them all.
+- 止[と]まる 数[かず] が 多[おお]い です から ね 。|It does make the most stops.
+= 止[と]まる と いう こと は 、 待[ま]って いる 人[ひと] が いる と いう こと です 。 無駄[むだ] な 駅[えき] は 一[ひと]つ も ありません 。|Every stop means somebody’s waiting there. There’s no such thing as a pointless station.
+- 勉強[べんきょう] も 同[おな]じ か も しれません 。|Maybe studying is the same.
+= そう です とも 。 一駅[ひとえき] ずつ 進[すす]めば 、 必[かなら]ず 着[つ]きます 。|It certainly is. One station at a time, and you’re sure to get there.
+
+@ penda2-boss | penda | N2
+> 上司[じょうし] と 部下[ぶか] の 間[あいだ] に 挟[はさ]まれて いる と 、 サンドイッチ の 具[ぐ] の 気持[きも]ち が 分[わ]かります 。|Squeezed between my boss and my team, I know how a sandwich filling feels.
+- でも 、 具[ぐ] が ない と ただ の パン です よ 。|But without the filling, it’s just bread.
+= … すみません 、 今[いま] の 、 名刺[めいし] の 裏[うら] に 印刷[いんさつ] して も よろしい でしょう か 。|…Excuse me, may I have that printed on the back of my business card?
+- 板[いた]挟[ばさ]み は つらい です よね 。|Being caught in the middle is tough.
+= ええ 。 せめて マスタード くらい は 、 効[き]いて いたい もの です 。|It is. I’d like to think I add a bit of mustard, at least.
+
+@ penda2-overtime | penda | N2 | time:evening,night
+> 残業[ざんぎょう] を 減[へ]らせ と いう 通知[つうち] を 作[つく]る ため に 、 残業[ざんぎょう] して いました 。|I’ve been working overtime on a notice telling everyone to cut down on overtime.
+- 本末転倒[ほんまつてんとう] です ね 。|Isn’t that rather self-defeating?
+= おっしゃる とおり です 。 続[つづ]き は 明日[あした] に します 。 通知[つうち] に も そう 書[か]きました し 。|You’re quite right. I’ll finish it tomorrow. That’s what the notice says to do, after all.
+- もう 帰[かえ]りましょう 。|Time to go home.
+= はい 。 電気[でんき] を 消[け]す 瞬間[しゅんかん] だけ は 、 世界[せかい] で 一番[いちばん] 偉[えら]く なった 気[き] が します 。|Yes. The moment I switch off the lights, I feel like the most important person in the world.
+
+@ penda2-plant | penda | N2
+> 机[つくえ] の 観葉植物[かんようしょくぶつ] に 、 誰[だれ]か が こっそり 水[みず] を やって くれて いる よう な んです 。|It seems someone’s been secretly watering the plant on my desk.
+- 心当[こころあ]たり は ある んです か 。|Any idea who?
+= さあ … 。 ただ 、 床[ゆか] に ネジ が 一本[いっぽん] 落[お]ちて いました 。 ありがたい こと です 。|Hmm… I did find a screw on the floor, though. I’m very grateful.
+- 優[やさ]しい 職場[しょくば] です ね 。|It sounds like a kind place to work.
+= ええ 。 疲[つか]れて は います が 、 辞[や]めたい と 思[おも]った こと は 、 案外[あんがい] ない んです よ 。|It is. I may be tired, but I’ve honestly never wanted to leave.
+
+@ penda2-walk | penda | N2
+> 健康診断[けんこうしんだん] で 「 もっと 歩[ある]く よう に 」 と 言[い]われまして 。 足[あし] の 長[なが]さ も 考慮[こうりょ] して ほしい もの です 。|At my check-up, they told me to walk more. I do wish they’d take the length of my legs into account.
+- 歩数[ほすう] なら 負[ま]けない の では ？|Surely you’d win on number of steps?
+= そこ に 気[き] が つく と は 。 確[たし]か に 昨日[きのう] だけ で 三万歩[さんまんぽ] でした 。 進[すす]んだ の は 二[に]キロ です が 。|How clever of you to notice. I did thirty thousand yesterday alone. It was only two kilometers, mind you.
+- 一緒[いっしょ] に 歩[ある]きましょう か 。|Shall we walk together?
+= ぜひ 。 ホーム の 端[はし] まで なら 、 仕事[しごと] の 範囲内[はんいない] です 。|Please. As far as the end of the platform counts as work.
+
+@ ponkotsu2-repair | ponkotsu | N2
+> 部品[ぶひん] の 製造[せいぞう] が 終了[しゅうりょう] した そう で 、 膝[ひざ] は 急須[きゅうす] の ふた で 代用[だいよう] して います 。|They’ve stopped making my parts, so my knee is now the lid of a teapot.
+- 不便[ふべん] は ありません か 。|Does it cause any trouble?
+= まったく 。 むしろ 、 曲[ま]げる と ほのか に お茶[ちゃ] の 香[かお]り が します 。|None at all. In fact, when I bend it, there’s a faint smell of tea.
+- 直[なお]しながら 使[つか]う の は 、 すてき な こと です 。|Mending things and going on using them is a lovely thing to do.
+= ありがとう ございます 。 継[つ]ぎはぎ の 数[かず] だけ 、 誰[だれ]か が 直[なお]して くれた と いう こと です ね 。|Thank you. For every patch, there was someone who mended me.
+
+@ ponkotsu2-ai | ponkotsu | N2
+> 最近[さいきん] の 機械[きかい] は 何[なん] でも 知[し]って いる そう です ね 。 私[わたし] は 、 知[し]らない こと を 堂々[どうどう] と 言[い]える の が 強[つよ]み です 。|I hear machines know everything these days. My strength is that I can say “I don’t know” with confidence.
+- それ は 大事[だいじ] な 能力[のうりょく] です よ 。|That’s an important skill.
+= では 、 何[なに] か 聞[き]いて みて ください 。 … 知[し]りません ！ いかが でした か 。|Then ask me something. …I don’t know! How was that?
+- 私[わたし] も 見習[みなら]いたい です 。|I should learn from you.
+= 簡単[かんたん] です 。 胸[むね] を 張[は]って 、 「 分[わ]かりません 、 教[おし]えて ください 」 と 。 ピッ 。|It’s easy. Chest out, and say, “I don’t know. Please teach me.” Beep.
+
+@ ponkotsu2-night | ponkotsu | N2 | do:charge,stand,tickets time:night
+> 夜間[やかん] は 省電力[しょうでんりょく]モード の ため 、 冗談[じょうだん] の 質[しつ] が 低下[ていか] する おそれ が あります 。|At night I’m in power-saving mode, so the quality of my jokes may deteriorate.
+- 昼間[ひるま] と の 差[さ] が 分[わ]かりません 。|I can’t tell the difference from the daytime.
+= 高[たか]く 安定[あんてい] して いる 、 と いう 意味[いみ] だ と 受[う]け取[と]って おきます 。|I shall take that to mean they’re consistently good.
+- ゆっくり 充電[じゅうでん] して ください 。|Have a good long charge.
+= 恐[おそ]れ入[い]ります 。 夢[ゆめ] の 中[なか] で も 、 切符[きっぷ] は 拝見[はいけん] します 。|Much obliged. I’ll still be checking tickets in my dreams.
+
+@ ponkotsu2-count | ponkotsu | N2
+> 本日[ほんじつ] の 「 行[い]って きます 」 は 八十二回[はちじゅうにかい] 、 「 ただいま 」 は 七十九回[ななじゅうきゅうかい] です 。 あと 三名[さんめい] 、 お待[ま]ち して います 。|Today I’ve counted eighty-two “I’m off”s and seventy-nine “I’m home”s. I’m still waiting for three people.
+- 全員[ぜんいん] 帰[かえ]って くる まで 、 待[ま]って いる んです か 。|Do you wait until everyone’s back?
+= 命令[めいれい] された わけ で は ありません 。 なんとなく 、 回路[かいろ] が 落[お]ち着[つ]かない だけ です 。|Nobody ordered me to. It’s just that my circuits don’t settle otherwise.
+- じゃあ 、 私[わたし] も 。 「 ただいま 」 。|Then let me add one. I’m home.
+= お帰[かえ]りなさい 。 … 八十回[はちじゅっかい] 目[め] です 。 きり が いい です ね 。|Welcome home. …That makes eighty. A nice round number.
+
+@ maimai2-view | maimai | N2
+> 急行[きゅうこう] の 窓[まど] から は 、 景色[けしき] が 流[なが]れて 見[み]える そう です ね 。 私[わたし] に は 、 想像[そうぞう] も つかない 世界[せかい] です 。|They say the scenery flows past the windows of an express. It’s a world I can hardly imagine.
+- マイマイさん の 景色[けしき] は 、 どんな 感[かん]じ です か 。|What’s the view like for you?
+= 一日[いちにち] かけて 、 影[かげ] が タイル を 三枚[さんまい] 渡[わた]って いきます 。 ぜいたく でしょう 。|Over a day, the shadows cross three tiles. Isn’t that luxurious?
+- 速[はや]い と 、 見[み]落[お]とす もの も 多[おお]い です よ 。|You miss a lot when you go fast.
+= それ でも 、 一度[いちど] は 見[み]落[お]として みたい んです 。|Even so, just once, I’d like to know what it is to miss things.
+
+@ maimai2-letter | maimai | N2
+> 急行[きゅうこう] の 車掌[しゃしょう]さん に 、 手紙[てがみ] を 書[か]いて いる んです 。 書[か]き始[はじ]めた の は 春[はる] です 。|I’m writing a letter to the conductor of the express. I started it in spring.
+- どこ まで 書[か]けました か 。|How far have you got?
+= 「 拝啓[はいけい] 」 まで です 。 季節[きせつ] の 挨拶[あいさつ] を 考[かんが]えて いる うち に 、 季節[きせつ] が 変[か]わって しまう んです 。|As far as “Dear Sir or Madam”. While I’m thinking of a seasonal greeting, the season changes.
+- 気持[きも]ち は きっと 伝[つた]わります よ 。|I’m sure your feelings will get through.
+= そう だ と いい です 。 切手[きって] だけ は 、 もう 貼[は]って あります 。|I hope so. The stamp’s already on, at least.
+
+@ maimai2-onboard | maimai | N2 | do:wait,watch,board
+> ドア が 開[ひら]いて から 閉[し]まる まで 、 四十八秒[よんじゅうはちびょう] 。 私[わたし] に は 、 人生[じんせい] の よう に 長[なが]く 、 短[みじか]い 時間[じかん] です 。|Forty-eight seconds from when the doors open until they close. To me it’s as long, and as short, as a lifetime.
+- 駅員[えきいん]さん に 頼[たの]めば 、 待[ま]って くれます よ 。|They’d wait if you asked the staff.
+= 実[じつ] は 、 ミケさん が いつも 少[すこ]し だけ ゆっくり 笛[ふえ] を 吹[ふ]いて くれる んです 。 気[き] づかない ふり を して います 。|Actually, Mike always blows the whistle a little slowly. I pretend not to notice.
+- 手[て] に 汗[あせ] を 握[にぎ]ります ね 。|It’s nail-biting stuff.
+= 握[にぎ]る 手[て] は ありません が 、 気持[きも]ち は まったく 同[おな]じ です 。|I’ve no nails to bite, but I feel exactly the same.
+
+@ maimai2-home | maimai | N2
+> 「 帰[かえ]る 場所[ばしょ] が ある から 遠[とお]く へ 行[い]ける 」 と いいます よね 。 私[わたし] は 、 持[も]ち歩[ある]いて いる だけ です が 。|They say you can go far because you have a home to return to. In my case, I just carry mine with me.
+- いつでも 帰[かえ]れて 、 いい です ね 。|It must be nice to go home whenever you like.
+= ええ 。 ただ 、 「 家[いえ] に 忘[わす]れ物[もの] を した 」 と いう 言[い]い訳[わけ] だけ は 使[つか]えません 。|It is. But I can never use the excuse that I left something at home.
+- 少[すこ]し うらやましい です 。|I’m a little envious.
+= では 、 いつか 遊[あそ]び に 来[き]て ください 。 玄関先[げんかんさき] まで です けど 。|Then do come and visit some day. Only as far as the front door, though.
+
+@ mimi2-trend | mimi | N2
+> 新[あたら]しい おにぎり 、 具[ぐ] を 何[なに] に する か で 、 三日[みっか] も 迷[まよ]って る んだ よ ね 。|I’ve been going back and forth for three days over what to put in our new rice ball.
+- 鮭[さけ] は どう です か 。|How about salmon?
+= やっぱり 鮭[さけ] か な 。 定番[ていばん] に は 、 定番[ていばん] に なる だけ の 理由[りゆう] が ある もん ね 。|Maybe salmon after all. Favorites are favorites for a reason.
+- カレー は どう です か 。|How about curry?
+= それ 、 ナオさん に 相談[そうだん] して みる ！ 食堂[しょくどう] と 一緒[いっしょ] に 作[つく]れたら 、 面白[おもしろ]い か も 。|I’ll ask Nao about that! It could be fun to make one together with the diner.
+
+@ mimi2-complaint | mimi | N2 | do:serve,tidy,cook
+> さっき 、 「 あんパン の あん が 多[おお]すぎる 」 って 苦情[くじょう] が 来[き]た の 。 人生[じんせい] 初[はつ] だ よ 。|Someone just complained that there’s too much filling in the sweet bean buns. That’s a first in my life.
+- どう 対応[たいおう] した んです か 。|What did you do?
+= 謝[あやま]って 、 次[つぎ] から は 多[おお]すぎない の を 選[えら]んで 渡[わた]す こと に した 。 好[この]み は 人[ひと] それぞれ だ から ね 。|I said sorry, and from now on I’ll pick one that isn’t so full. Everyone likes different things.
+- 私[わたし] は 多[おお]い 方[ほう] が いい です 。|I like them full.
+= そう 言[い]う と 思[おも]って 、 一番[いちばん] 重[おも]い の を 取[と]って ある 。 はい 。|I thought you’d say that, so I’ve kept the heaviest one. Here.
+
+@ mimi2-promise | mimi | N2
+> 噂[うわさ]話[ばなし] は 好[す]き だ けど 、 言[い]っちゃ いけない こと は 絶対[ぜったい] に 言[い]わない 。 それ だけ は 自慢[じまん] できる 。|I love gossip, but I never repeat what shouldn’t be repeated. That’s one thing I can be proud of.
+- どう やって 見分[みわ]ける んです か 。|How do you tell the difference?
+= 本人[ほんにん] が 笑[わら]って 話[はな]せる か どうか 。 笑[わら]えない 話[はなし] は 、 本人[ほんにん] が 話[はな]す まで 待[ま]つ もの だ から 。|Whether the person could laugh about it themselves. If not, it’s theirs to tell, and I wait until they do.
+- 信頼[しんらい] される わけ です ね 。|No wonder people trust you.
+= へへ 。 だから この 長[なが]い 耳[みみ] 、 半分[はんぶん] は 金庫[きんこ] な んだ よ 。|Hee hee. That’s why half of these long ears is a safe.
+
+@ mimi2-off | mimi | N2 | do:sit,stand,walk,eat,drink,stroll,tree
+> 仕事[しごと] が 終[お]わった 途端[とたん] に 、 おなか が 鳴[な]る んだ よ ね 。 体[からだ] って 正直[しょうじき] 。|The moment I finish work, my tummy rumbles. Bodies don’t lie.
+- お昼[ひる] は まだ な んです か 。|Haven’t you had lunch?
+= 食[た]べた よ 。 二回[にかい] 。 でも 、 「 仕事上[しごとあ]がり の 一口[ひとくち] 」 は 別腹[べつばら] でしょ ？|I have. Twice. But there’s always room for an after-work bite, isn’t there?
+- お疲[つか]れさま 。 今日[きょう] は 忙[いそが]しかった です か 。|Well done today. Was it busy?
+= 雨[あめ] の 予報[よほう] だった から 、 傘[かさ] と 肉[にく]まん が 飛[と]ぶ よう に 売[う]れた 。 晴[は]れた けど ね 。|They’d forecast rain, so umbrellas and steamed buns flew off the shelves. Then it stayed sunny.
+
+@ kumada2-season | kumada | N2
+> 旬[しゅん] の もの を 食[た]べる と 、 カレンダー を 見[み]なくて も 季節[きせつ] が 分[わ]かります 。 舌[した] が 覚[おぼ]えて いる んです ね 。|When you eat what’s in season, you can tell the time of year without a calendar. Your tongue remembers.
+- 一番[いちばん] 好[す]き な 季節[きせつ] は いつ です か 。|What’s your favorite season?
+= 秋[あき] … と 言[い]いたい ところ です が 、 正直[しょうじき] 、 目[め] の 前[まえ] に ある 季節[きせつ] に 弱[よわ]い です 。|I’d like to say autumn… but honestly, I fall for whichever one’s on my plate.
+- ぜいたく な カレンダー です ね 。|That’s a luxurious calendar.
+= ええ 。 ただ 、 めくる たび に 体重[たいじゅう] も 増[ふ]える の が 難点[なんてん] です 。|It is. The one drawback is that I put on weight with every page.
+
+@ kumada2-undo | kumada | N2 | do:knit,sit
+> 三日[みっか] かけて 編[あ]んだ 袖[そで] を 、 今[いま] ほどいた ところ です 。 左[ひだり] が 二本[にほん] できて しまって 。|I’ve just undone a sleeve that took me three days. I’d made two left ones.
+- もったいない … ！|What a waste!
+= いえ 、 毛糸[けいと] は 減[へ]って いません から 。 編[あ]む 楽[たの]しみ が 、 もう 一回分[いっかいぶん] 増[ふ]えた だけ です 。|Not at all. I still have all the wool. I’ve just gained another go at knitting it.
+- 左腕[ひだりうで] が 二本[にほん] ある 人[ひと] に あげれば … 。|You could give it to someone with two left arms…
+= 実[じつ] は 、 ポンコツさん に 聞[き]いて みました 。 「 検討[けんとう] します 」 と の こと です 。|I did ask Ponkotsu, actually. The answer was “I will consider it.”
+
+@ kumada2-kind | kumada | N2 | time:evening,night
+> 遅[おそ]い 時間[じかん] に 一人[ひとり] で 来[く]る お客[きゃく]さん に は 、 つい お茶[ちゃ] を 多[おお]め に 注[つ]いで しまいます 。|When someone comes by alone late in the evening, I can’t help pouring a little extra tea.
+- その 一杯[いっぱい] に 救[すく]われる 人[ひと] も いる と 思[おも]います 。|I think that cup of tea means a lot to some people.
+= だ と いい んです が 。 昔[むかし] 、 私[わたし] も ここ で 、 黙[だま]って 一杯[いっぱい] もらった こと が ある んです 。|I hope so. Long ago, someone here gave me a cup too, without a word.
+- 私[わたし] も 一杯[いっぱい] いただけます か 。|May I have a cup as well?
+= もちろん 。 熱[あつ]い ので 、 話[はな]しながら ゆっくり どうぞ 。|Of course. It’s hot, so take your time, and let’s talk.
+
+@ kumada2-buffet | kumada | N2
+> 食[た]べ放題[ほうだい] の 店[みせ] から 、 「 いつも ありがとう ございます 」 と 、 少[すこ]し 震[ふる]える 声[こえ] で 言[い]われました 。|At the all-you-can-eat place, they said “thank you for coming so often” with a slight tremble in their voice.
+- 何[なん]皿[さら] 食[た]べた んです か 。|How many plates did you have?
+= 数[かぞ]えない の が 礼儀[れいぎ] か と 思[おも]いまして 。 お互[たが]い の ため に 。|I felt it was more polite not to count. For everyone’s sake.
+- 遠慮[えんりょ] は した んです か 。|Did you hold back at all?
+= もちろん 。 デザート の 列[れつ] で は 、 二回[にかい] ほど 順番[じゅんばん] を 譲[ゆず]りました 。|Of course. I let people go ahead of me twice in the dessert line.
+
+@ akari2-brake | akari | N2
+> 雨[あめ] の 日[ひ] は レール が 滑[すべ]る ので 、 早[はや]め に ブレーキ を かける んです 。 人付[ひとづ]き合[あ]い と 似[に]て います よね 。|The rails get slippery when it rains, so I brake early. It’s a bit like dealing with people.
+- 急[きゅう] に 止[と]まる と 、 みんな よろけます から ね 。|If you stop suddenly, everyone stumbles.
+= そう な んです 。 止[と]まる なら 早[はや]め に 、 そっと 。 言[い]いにくい こと も 、 そう 伝[つた]える よう に して います 。|Exactly. Early and gently. I try to say difficult things that way too.
+- 深[ふか]い です ね 。|That’s deep.
+= 格好[かっこう] つけました 。 この 前[まえ] 、 寝坊[ねぼう] を 伝[つた]える とき は 、 急[きゅう]ブレーキ でした 。|I was showing off. The other day I overslept, and telling them was a full emergency stop.
+
+@ akari2-uniform | akari | N2
+> 初[はじ]めて この 制服[せいふく] に 袖[そで] を 通[とお]した 日[ひ] 、 鏡[かがみ] の 前[まえ] から しばらく 動[うご]けません でした 。|The first day I put on this uniform, I couldn’t move from the mirror for a while.
+- うれしかった んです ね 。|You must have been so happy.
+= ええ 。 「 やっと 会[あ]えた ね 」 って 。 おかげ で 、 初日[しょにち] から 遅刻[ちこく] しそう に なりました けど 。|I was. I thought, “There you are at last.” And then I nearly turned up late on my very first day.
+- とても よく 似合[にあ]って います 。|It really suits you.
+= ありがとう ございます 。 帽子[ぼうし] の 角度[かくど] に だけ は 、 うるさい んです よ 。|Thank you. I’m very particular about the angle of the hat.
+
+@ akari2-dad | akari | N2
+> 父[ちち] が 先日[せんじつ] 、 初[はじ]めて 私[わたし] の 電車[でんしゃ] に 乗[の]り に 来[き]て くれた んです 。|The other day, my dad came to ride my train for the first time.
+- 何[なに] か 言[い]って いました か 。|Did he say anything?
+= 「 うち の 娘[むすめ] が 運転[うんてん] して まして 」 って 、 隣[となり] の 人[ひと] に 。 聞[き]こえて ない と 思[おも]って いる んです よ 。|“That’s my daughter driving,” he told the person next to him. He thinks I didn’t hear.
+- 緊張[きんちょう] しました か 。|Were you nervous?
+= 試験[しけん] より も 。 でも 、 人生[じんせい] で 一番[いちばん] 静[しず]か に 止[と]まれました 。|More than in my exam. But it was the smoothest stop of my life.
+
+@ sato2-boss | sato | N2
+> 思[おも]い切[き]って 、 部長[ぶちょう] に パートナー の こと を 話[はな]した んです 。 「 で 、 昼[ひる]飯[めし] どう する ？ 」 で 終[お]わりました 。|I finally plucked up the courage to tell my boss about my partner. All I got was, “Right, so what shall we do for lunch?”
+- あっさり して いて 、 いい です ね 。|That’s nice and low-key.
+= 三年[さんねん] 悩[なや]んだ の に 、 三秒[さんびょう] でした 。 拍子抜[ひょうしぬ]け した けど 、 うれしかった な 。|I’d worried for three years, and it took three seconds. It was an anticlimax, but it made me happy.
+- よかった です ね 。 お昼[ひる] は 何[なに] に した んです か 。|I’m so glad. What did you have for lunch?
+= ひだまり に 行[い]きました 。 ナオ が 緊張[きんちょう] して 、 味噌汁[みそしる] を 三杯[さんばい] も 出[だ]して きました 。|We went to Hidamari. Nao got so nervous that he served up three bowls of miso soup.
+
+@ sato2-remote | sato | N2
+> 在宅勤務[ざいたくきんむ] の 日[ひ] も 、 つい この 駅[えき] まで 来[き]て しまう んです 。 体[からだ] が 勝手[かって] に 。|Even on days I work from home, I end up coming to this station. My body does it on its own.
+- 習慣[しゅうかん] って 怖[こわ]い です ね 。|Habits are powerful.
+= でも 、 改札[かいさつ] で 引[ひ]き返[かえ]す だけ で 、 仕事[しごと] に 行[い]った 気[き] に なれる んです よ 。|But turning around at the gates is enough to feel like I’ve gone to work.
+- 散歩[さんぽ] だ と 思[おも]えば いい んです よ 。|Just think of it as a walk.
+= なるほど 、 交通費[こうつうひ] も かからない し 。 前向[まえむ]き に 検討[けんとう] … いや 、 採用[さいよう] します 。|I see, and there’s no fare to pay. I’ll give it due consider… No, I’ll take it on.
+
+@ sato2-anniversary | sato | N2 | time:evening
+> 今日[きょう] は 何[なに]か の 記念日[きねんび] だった 気[き] が する んです が 、 思[おも]い出[だ]せなくて … 。|I have a feeling today’s some kind of anniversary, but I can’t remember which…
+- 聞[き]いて しまった 方[ほう] が 早[はや]い か も しれません 。|It might be quicker just to ask.
+= 去年[きょねん] は それ で 、 「 洗濯機[せんたくき] が 来[き]た 日[ひ] 」 でした 。 油断[ゆだん] できません 。|I did that last year, and it was the day the washing machine arrived. You can never be too careful.
+- とりあえず 、 花[はな] を 買[か]って いきましょう 。|Just to be safe, buy some flowers.
+= 名案[めいあん] です 。 何[なん] でも ない 日[ひ] だったら 、 それ は それ で 喜[よろこ]ぶ と 思[おも]います し 。|Brilliant. And if it’s just an ordinary day, I think he’d like them all the more.
+
+@ nao2-regular | nao | N2
+> 閉店間際[へいてんまぎわ] に 来[く]る 人[ひと] に は 、 「 まだ 大丈夫[だいじょうぶ] です か 」 って 聞[き]かれる んです 。 その 顔[かお] を 見[み]たら 、 断[ことわ]れません よ 。|People who come just before closing always ask, “Is it still all right?” One look at their face, and I can’t say no.
+- ナオさん 自身[じしん] は 、 休[やす]めて います か 。|Are you getting enough rest yourself?
+= 佐藤[さとう]さん に も 同[おな]じ こと を 言[い]われました 。 週[しゅう] に 一度[いちど] は 、 二人[ふたり] で だらだら する 日[ひ] に して います 。|Satō asks me the same thing. Once a week, we have a day of doing nothing together.
+- そういう 店[みせ] が ある と 、 ほっと します 。|It’s a comfort to know there’s a place like that.
+= 明[あ]かり を つけて おく の も 、 料理[りょうり] の うち か な と 思[おも]って 。|I think of leaving the light on as part of the cooking.
+
+@ nao2-secret | nao | N2
+> うち の カレー の 隠[かく]し味[あじ] 、 知[し]りたい です か 。 実[じつ] は 、 毎日[まいにち] 違[ちが]う んです 。|Would you like to know the secret ingredient in my curry? The truth is, it’s different every day.
+- それ で よく 同[おな]じ 味[あじ] に なります ね 。|How do you get it to taste the same?
+= 余[あま]り物[もの] を 入[い]れて いる だけ な んです が 、 なぜ か 同[おな]じ 味[あじ] に 着地[ちゃくち] する んです よ 。 長年[ながねん] の 謎[なぞ] です 。|I just put in leftovers, and somehow it always lands on the same taste. It’s been a mystery for years.
+- 今日[きょう] は 何[なに] を 入[い]れました か 。|What’s in it today?
+= コーヒー を 少[すこ]し 。 ペン田[だ]さん の 飲[の]み残[のこ]し じゃ ない です よ 。 念[ねん] の ため 。|A little coffee. Not what Penda left in the cup, just so we’re clear.
+
+@ haruko2-change | haruko | N2
+> 終点[しゅうてん] まで 乗[の]る 楽[たの]しみ は 、 目的[もくてき] が ない こと に 尽[つ]きる と 思[おも]う んです 。|For me, the joy of riding to the end of the line is simply that there’s no reason to go.
+- 着[つ]いたら 、 何[なに] を する んです か 。|What do you do when you get there?
+= 駅[えき] の 周[まわ]り を 一周[いっしゅう] して 、 一番[いちばん] 立派[りっぱ] な 木[き] を 決[き]めて 、 帰[かえ]って きます 。|I walk once around the station, decide which tree is the finest, and come home.
+- 忙[いそが]しい 人[ひと] ほど 、 必要[ひつよう] かも しれません ね 。|The busier you are, the more you might need that.
+= ええ 。 ペン田[だ]さん に も 、 一度[いちど] 勧[すす]めて みました 。 会議[かいぎ] が 入[はい]った そう です 。|Yes. I suggested it to Penda once. Apparently a meeting came up.
+
+@ haruko2-read | haruko | N2 | do:read,sit,drink
+> この 推理小説[すいりしょうせつ] 、 三回[さんかい] 目[め] な んです けど 、 犯人[はんにん] が 分[わ]かって いて も 面白[おもしろ]い んです 。|This is my third time through this mystery, and it’s good even when you know who did it.
+- 何[なに] が 面白[おもしろ]い んです か 。|What’s good about it?
+= 二回目[にかいめ] から は 、 犯人[はんにん] の 演技[えんぎ] を 楽[たの]しめる んです 。 なかなか 上手[じょうず] です よ 。|From the second time on, you can enjoy the culprit’s acting. They’re rather good.
+- 犯人[はんにん] は 誰[だれ] です か 。|Who did it?
+= それ は 言[い]えません 。 貸[か]します から 、 ぜひ 自分[じぶん] で 。|I can’t tell you that. I’ll lend it to you, so do find out for yourself.
+
+@ haruko2-summer | haruko | N2 | season:summer
+> 暑[あつ]い 日[ひ] は 、 この 木[き] の 下[した] が 一番[いちばん] です 。 日陰[ひかげ] は 涼[すず]しい し 、 電車[でんしゃ] も よく 見[み]えます から 。|On hot days, there’s nowhere better than under this tree. It’s cool in the shade, and there’s a good view of the trains.
+- 風[かぜ] も 通[とお]ります ね 。|There’s a breeze, too.
+= そう な んです 。 せっかく な ので 、 本[ほん] は 怖[こわ]い 話[はなし] に しました 。|There is. And to make the most of it, I’ve brought a scary story.
+- 水分[すいぶん] は 取[と]って います か 。|Are you drinking enough?
+= はい 、 麦茶[むぎちゃ] を 持[も]って きました 。 あなた も 、 のど が 渇[かわ]く 前[まえ] に 飲[の]んで ください ね 。|Yes, I’ve brought barley tea. You should drink before you get thirsty too.
+
+@ haru2-interview | haru | N2
+> 面接[めんせつ] の 練習[れんしゅう] で 「 長所[ちょうしょ] は 」 って 聞[き]かれて 、 「 どこ でも 寝[ね]られます 」 って 答[こた]えちゃった 。|In interview practice they asked what my strengths were, and I said, “I can sleep anywhere.”
+- 環境[かんきょう] へ の 適応力[てきおうりょく] が 高[たか]い 、 と 言[い]い換[か]えたら ？|You could call it being highly adaptable.
+= うわ 、 大人[おとな] の 言葉[ことば] だ 。 それ 、 もらって いい ？|Wow, that’s how adults talk. Can I have that?
+- 正直[しょうじき] で いい と 思[おも]う 。|I like how honest it is.
+= 先生[せんせい] に も 笑[わら]われた 。 でも 、 覚[おぼ]えて は もらえた と 思[おも]う んだ よね 。|My teacher laughed too. But at least I think I’ll be remembered.
+
+@ haru2-sound | haru | N2 | do:music,phone,sit,wait
+> 発車[はっしゃ]メロディー って 、 聞[き]く だけ で その 駅[えき] の 匂[にお]い まで 思[おも]い出[だ]さない ？|Doesn’t just hearing a station’s departure tune bring back even the smell of the place?
+- 音[おと] と 記憶[きおく] は つながって いる から ね 。|Sound and memory are connected.
+= ここ の は 、 焼[や]き魚[ざかな] と 、 朝[あさ] の 眠[ねむ]さ 。 悪[わる]く ない 組[く]み合[あ]わせ だ と 思[おも]う 。|This one’s grilled fish and feeling sleepy in the morning. Not a bad combination, I think.
+- 自分[じぶん] で 作[つく]る なら 、 どんな 曲[きょく] に する ？|If you wrote one, what would it be like?
+= 乗[の]り遅[おく]れた 人[ひと] が 、 「 まあ いい か 」 って 思[おも]える やつ 。|One that makes people who’ve just missed the train think, “Oh well, never mind.”
+
+@ sora2-adult | sora | N2
+> 大人[おとな] って 、 「 また 今度[こんど] 」 って 言[い]う けど 、 今度[こんど] って 何曜日[なんようび] ？|Grown-ups always say “another time”. What day is another time?
+- … 耳[みみ] が 痛[いた]い です 。|…That’s hit home.
+= 痛[いた]い の ？ 大丈夫[だいじょうぶ] ？ 絆創膏[ばんそうこう] 、 ある よ 。 電車[でんしゃ] の やつ 。|Does it hurt? Are you okay? I’ve got a bandage. It’s got trains on.
+- じゃあ 、 今[いま] 遊[あそ]ぼう か 。|How about we play right now, then?
+= やった ！ じゃあ 、 影[かげ]踏[ふ]み ！ ミケ駅長[えきちょう] の 影[かげ] は 、 帽子[ぼうし] も 入[い]れて いい よ ！|Yay! Shadow tag! And if you step on Mike’s shadow, the hat counts too!
+
+@ sora2-diary | sora | N2
+> 絵日記[えにっき] に 、 「 今日[きょう] は 何[なに] も なかった 」 って 書[か]いたら 、 先生[せんせい] が 花[はな]丸[まる] くれた 。|I wrote “nothing happened today” in my picture diary, and my teacher gave me a gold star.
+- 絵[え] は 何[なに] を 描[か]いた の ？|What did you draw?
+= 何[なに] も なかった 空[そら] 。 青[あお] だけ で 、 クレヨン が 半分[はんぶん] に なった 。|A sky with nothing in it. It was all blue, and it used up half my crayon.
+- 何[なに] も ない 日[ひ] って 、 いい 日[ひ] だ よね 。|A day when nothing happens is a good day, isn’t it?
+= うん 。 でも 明日[あした] は 、 恐竜[きょうりゅう] が 来[く]る 予定[よてい] 。|Yeah. But tomorrow there’s a dinosaur coming.
+
+@ akari2-came | akari | N2 | came
+> すみません 、 急[きゅう] に 。 今[いま] の アナウンス 、 噛[か]んだ の 、 分[わ]かりました か 。|Sorry to spring this on you, but could you tell I stumbled over that announcement just now?
+- 全然[ぜんぜん] 気[き] づきません でした 。|I didn’t notice at all.
+= よかった … ！ 次[つぎ] は 、 もう 少[すこ]し ゆっくり 言[い]って みます 。|Thank goodness…! I’ll try saying it a little more slowly next time.
+- 少[すこ]し だけ 。 でも 、 和[なご]みました 。|A little. But it made me smile.
+= そう 言[い]って もらえる と 、 気[き] が 楽[らく] に なります 。|It’s a relief to hear you say that.
+
+@ penda2-came | penda | N2 | came
+> 突然[とつぜん] すみません 。 五分[ごふん] だけ 、 「 誰[だれ]か と 打[う]ち合[あ]わせ中[ちゅう] 」 に 見[み]える よう 、 隣[となり] に いて いただけません か 。|Sorry to bother you. Could you stand next to me for five minutes, so it looks as if I’m in a meeting?
+- 喜[よろこ]んで 。 議題[ぎだい] は 何[なに] に しましょう か 。|With pleasure. What’s on the agenda?
+= 「 空[そら] の 青[あお]さ に ついて 」 で お願[ねが]いします 。 … 異議[いぎ] なし 、 です ね 。|“The blueness of the sky”, please. …No objections, I take it.
+- お疲[つか]れ な んです ね 。|You must be worn out.
+= ええ 。 ですが 、 この 会議[かいぎ] だけ は 延長[えんちょう] したい くらい です 。|I am. But this is the one meeting I wouldn’t mind running over.
+
+@ mike2-newyear | mike | N2 | date:01-01..01-07
+> 旧年中[きゅうねんちゅう] は お世話[せわ] に なりました 。 本年[ほんねん] も 安全[あんぜん] 第一[だいいち] 、 昼寝[ひるね] 第二[だいに] で まいります 。|Thank you for all your kindness last year. This year too, it’s safety first and naps second.
+- 今年[ことし] の 抱負[ほうふ] は 何[なん] です か 。|What’s your New Year’s resolution?
+= 初日[はつひ]の出[で] を 見届[みとど]ける こと 、 でした 。 来年[らいねん] こそ 、 起[お]きて います 。|It was to see in the first sunrise. Next year, I really will stay awake.
+- こちらこそ 、 よろしく お願[ねが]いします 。|And the same to you.
+= 皆[みな]さん の 「 行[い]って きます 」 を 聞[き]ける の が 、 何[なに]より の お年玉[としだま] です 。|Hearing everyone say “I’m off” is the best New Year’s gift I could ask for.

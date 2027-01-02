@@ -16,7 +16,7 @@ async function device(t, hub, name = 'Cat') {
   d.sync = () => round(local, d.ask); d.join = how => choose(local, d.ask, how, { key: K(name), link: { url: hub.at, user: name, cookie: there.cookie, auto: true } });
   d.study = (ids, o = {}) => local('reviews', { reviews: ids.map(item => ({ id: o.id || rnd(), item, skill: 'recognise', rating: o.rating || 3, ts: o.ts || Date.now(), source: 'lesson' })), day: dayOf(o.ts || Date.now()), zone }); return d;
 }
-const look = async ask => { const e = await ask('export'), sort = (l, f) => l.map(x => JSON.stringify(Object.entries(x).sort())).sort(); return { settings: Object.fromEntries(Object.entries(e.settings).sort()), scenes: e.scenes, ...Object.fromEntries(['cards', 'reviews', 'journeys', 'exams', 'writing', 'wallet', 'express'].map(n => [n, sort(e[n])])) }; };
+const look = async ask => { const e = await ask('export'), sort = (l, f) => l.map(x => JSON.stringify(Object.entries(x).sort())).sort(); return { settings: Object.fromEntries(Object.entries(e.settings).sort()), scenes: e.scenes, ...Object.fromEntries(['cards', 'reviews', 'journeys', 'exams', 'writing', 'wallet', 'express', 'rooms'].map(n => [n, sort(e[n])])) }; };
 const same = async (hub, ...ds) => { const want = await look(hub); for (const d of ds) { assert.deepEqual(await look(d.local), want); assert.equal((await d.local('sync')).waiting, 0); } return want; };
 const words = app => app.content.items.filter(i => i.kind === 'vocab').map(i => i.id), points = async ask => (await ask('state')).wallet.points;
 
@@ -49,6 +49,19 @@ test('points spent twice while apart never go below nothing, and the newest sett
   const hub = await open(t), a = await device(t, hub), b = await device(t, hub), w = words(hub.app); await a.study(w.slice(0, 90)); await a.join('combine'); await b.join('combine'); const had = await points(a.local); assert.equal(await points(b.local), had); const { SHOP } = await import('../client/shop.js'), things = SHOP.filter(x => x.price > had / 2 && x.price <= had && !x.days).slice(0, 2); assert.equal(things.length, 2);
   await a.local('buy', { id: things[0].id }); await b.local('buy', { id: things[1].id }); await a.local('settings', { theme: 'dark' }); await new Promise(r => setTimeout(r, 5)); await b.local('settings', { theme: 'light' }); await b.sync(); await a.sync(); await b.sync(); await same(a.there, a, b);
   const s = await a.local('state'); assert.equal(s.wallet.points, 0); for (const x of things) assert.ok(s.wallet.owned.includes(x.id)); assert.equal(s.settings.theme, 'light', 'chosen last, though it came first');
+});
+test('My Room on two devices: the newest arrangement stays, things bought and earned reach both, and nothing is placed that nobody owns', async t => {
+  const hub = await open(t), a = await device(t, hub), b = await device(t, hub), w = words(hub.app), put = (d, things, more) => d.local('room', { place: 'room', name: '', look: {}, things, ts: Date.now(), ...more }), room = async ask => (await ask('state')).rooms.find(r => r.place === 'room'), wait = () => new Promise(r => setTimeout(r, 5));
+  await a.study(w.slice(0, 120)); await a.join('combine'); await b.join('combine'); a.off = b.off = true; const { THINGS } = await import('../client/things.js');
+  // Bought on one while offline and put in the room, and then the other is arranged later.
+  const bought = THINGS.find(x => x.type === 'room' && x.at.includes('shelf') && x.price > 0 && x.price <= 60); await a.local('buy', { id: bought.id }); assert.equal((await a.local('state')).settings.room, undefined, 'only what\'s worn goes in the settings'); await put(a, [[bought.id, 'shelf3', 420]]); await wait(); await put(b, [['chabudai', 'mid', 700]], { name: 'Newest' });
+  b.off = false; await b.sync(); a.off = false; await a.sync(); await b.sync(); await same(a.there, a, b); assert.equal((await room(a.local)).name, 'Newest', 'though the older one arrived last'); assert.ok((await b.local('state')).wallet.owned.includes(bought.id));
+  // Something earned offline can be worn and placed at once, and the server works it out for itself.
+  await a.study(hub.app.content.stations[0].items); const gift = { id: 'kippu' }; await a.local('gifts', {}); assert.ok((await a.local('state')).wallet.owned.includes(gift.id), 'the first stop earns it'); await put(a, [[gift.id, 'wall', 1260], ['kinbyobu', 'back', 400]]); await a.sync(); await b.sync(); const s = await same(a.there, a, b); assert.deepEqual((await room(b.local)).things, [[gift.id, 'wall', 1260]]); assert.equal(s.wallet.filter(r => r.includes(`gift:${gift.id}"`)).length, 1); assert.equal((await a.local('sync')).link.lost || 0, 0, 'nothing was refused');
+  // A clock that's years ahead can't hold on to the room for ever.
+  const { copy } = await a.there('join'), now = Date.now(); await a.there('sync', { copy, now, pull: null, events: [{ id: 'room-from-2040', kind: 'room', at: now + 4e11, zone: 0, body: { place: 'room', name: 'Future', look: {}, things: [], ts: now + 4e11 } }] }); await wait(); await b.sync(); await put(b, [], { name: 'After', ts: Date.now() + 1 }); await b.sync(); assert.equal((await room(a.there)).name, 'After');
+  // A reset empties it all, on every device.
+  await a.sync(); await a.local('erase', { what: 'reset', mode: 'self', key: K('Me') }); assert.deepEqual((await a.local('state')).rooms, []);
 });
 test('each choice of copy, its undo, and an old device that comes back afterwards', async t => {
   const hub = await open(t), a = await device(t, hub), b = await device(t, hub), w = words(hub.app), key = K('Cat'); await a.join('combine'); await b.join('combine'); await a.study(w.slice(0, 3)); await a.sync(); await b.sync(); const shared = await same(a.there, a, b);

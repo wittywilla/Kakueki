@@ -5,17 +5,17 @@ export const JOIN = 1, BIGGEST = 32e6, KEEP = 3;
 const HOUR = 3600000;
 // What went wrong, in words for someone who never saw a file: their app made it.
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
-const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', watched: 'id,what,v,ts', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', exams: 'id,level,ts,seconds,result' };
+const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', watched: 'id,what,v,ts', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', rooms: 'place,name,look,things,ts', exams: 'id,level,ts,seconds,result' };
 
-export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, controls, lessonsOf, sync, stamps, loading, left = () => {} }) {
+export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, controls, lessonsOf, sync, stamps, loading, rooms, left = () => {} }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
   const tries = new Map();
-  const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); r.watched = r.watched.map(w => ({ ...w, v: JSON.parse(w.v) })); r.express = r.express.map(x => ({ ...x, splits: JSON.parse(x.splits) })); r.brought = loading.marks(u); return r; };
+  const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); r.watched = r.watched.map(w => ({ ...w, v: JSON.parse(w.v) })); r.express = r.express.map(x => ({ ...x, splits: JSON.parse(x.splits) })); r.brought = loading.marks(u); for (const x of r.rooms) { x.look = JSON.parse(x.look); x.things = JSON.parse(x.things); } return r; };
   const save = (u, rows, was) => {
     for (const [n, c] of Object.entries(COLUMNS)) {
       // Only what's new or different is written, so joining a second time writes nothing.
       const had = new Set(was[n]), put = rows[n].filter(r => !had.has(r)); if (!put.length) continue; const cols = n === 'exams' ? c.slice(3) : c, keys = cols.split(',');
-      const q = db.prepare(`INSERT ${n === 'exams' ? '' : 'OR REPLACE '}INTO ${n}(user,${cols}) VALUES(?${',?'.repeat(keys.length)})`); for (const r of put) q.run(u, ...keys.map(k => ((k === 'result' && typeof r[k] !== 'string') || k === 'v' || k === 'splits' ? JSON.stringify(r[k]) : r[k])));
+      const q = db.prepare(`INSERT ${n === 'exams' ? '' : 'OR REPLACE '}INTO ${n}(user,${cols}) VALUES(?${',?'.repeat(keys.length)})`); for (const r of put) q.run(u, ...keys.map(k => ((k === 'result' && typeof r[k] !== 'string') || ['v', 'splits', 'look', 'things'].includes(k) ? JSON.stringify(r[k]) : r[k])));
     }
   };
   const kept = u => sql('SELECT id, ts, how FROM joins WHERE user=? AND before IS NOT NULL ORDER BY ts DESC').all(u);
@@ -26,7 +26,7 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
   function swapIn(user, got, id, how, lessons, token) {
     const swap = how !== 'combine', was = rowsOf(user.id), any = some(was), from = swap ? nothing() : was, rows = combine(from, got, { moves: moves() }), set = JSON.parse(user.settings);
     sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null); trim(user.id);
-    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); stamps.take(user.id, got.stamps, { moves: moves(), why: DAMAGED }); loading.setMarks(user.id, rows.brought); }); let next = settle(set, got.settings, rows.wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons; next = controls.keep(user, token, set, next); // what's locked keeps the value it had
+    sync().bulk(user.id, () => { if (swap) for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id); save(user.id, rows, from); stamps.take(user.id, got.stamps, { moves: moves(), why: DAMAGED }); loading.setMarks(user.id, rows.brought); rooms.grant(user.id); rooms.check(user.id); }); let next = settle(set, got.settings, rowsOf(user.id).wallet, swap); if (lessons === 'original' && original()) next.lessons = 'original'; else if (lessons === 'server') delete next.lessons; next = controls.keep(user, token, set, next); // what's locked keeps the value it had
     sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id); if (swap && any) sync().renew(user.id, 'replaced'); if (swap) left(user.id);
   }
   return {

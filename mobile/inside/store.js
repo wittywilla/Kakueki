@@ -1,6 +1,6 @@
 // Everything the learner has done, in IndexedDB. One record a card, an answer and so on, so years of study stay quick to save.
 // Requests take turns, and each has one transaction, so an answer is either saved whole or not at all. Nobody is told "saved" before it is.
-const NAME = 'kakueki-inside', VERSION = 6, KEYS = { cards: ['item', 'skill'], reviews: 'id', journeys: 'id', scenes: ['id', 'ending'], watched: ['id', 'what'], writing: 'item', wallet: 'key', exams: 'id', express: 'scope', runs: 'id', out: 'n', met: 'item', stamps: 'id', stampPictures: 'id' }, ALL = ['about', ...Object.keys(KEYS)];
+const NAME = 'kakueki-inside', VERSION = 8, KEYS = { cards: ['item', 'skill'], reviews: 'id', journeys: 'id', scenes: ['id', 'ending'], watched: ['id', 'what'], writing: 'item', wallet: 'key', exams: 'id', express: 'scope', rooms: 'place', runs: 'id', out: 'n', met: 'item', stamps: 'id', stampPictures: 'id' }, ALL = ['about', ...Object.keys(KEYS)];
 export const TABLES = Object.keys(KEYS), SYNCED = TABLES.filter(t => !['runs', 'out', 'met', 'stamps', 'stampPictures'].includes(t));
 const ask = r => new Promise((yes, no) => { r.onsuccess = () => yes(r.result); r.onerror = () => no(r.error); });
 const keyOf = (table, row) => [KEYS[table]].flat().map(k => row[k]).join('\n'), nameOf = (table, row) => (table === 'exams' ? [row.level, row.ts, row.seconds].join('\n') : keyOf(table, row)); // a test's id is only for this device

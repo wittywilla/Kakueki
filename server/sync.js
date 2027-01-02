@@ -6,10 +6,10 @@ const PAGE = 20000, EVENTS = 500, TOUCHED = 20000, MINUTE = 60000, START = Date.
 // Each progress table, what names a row in it, and what's sent. The id of a test differs on each side, so a test goes by when it was.
 export const TRACKED = {
   cards: ['item,skill', 'item,skill,s,d,last,due,reps,lapses,rating'], reviews: ['id', 'id,item,skill,rating,ts,gap,source'], journeys: ['id', 'id,best,total,times,last'], scenes: ['id,ending', 'id,ending,times,last'],
-  writing: ['item', 'item,stage,clean,tries,ts'], wallet: ['key', 'key,amount,ts'], express: ['scope', 'scope,tier,even,final,par,splits,board,runs,last'], exams: ['level,ts,seconds', 'level,ts,seconds,result'],
+  writing: ['item', 'item,stage,clean,tries,ts'], wallet: ['key', 'key,amount,ts'], express: ['scope', 'scope,tier,even,final,par,splits,board,runs,last'], rooms: ['place', 'place,name,look,things,ts'], exams: ['level,ts,seconds', 'level,ts,seconds,result'],
   stamps: ['id', 'id,ts,stamp'], watched: ['id,what', 'id,what,v,ts'], brought: ['mark', 'mark'],
 };
-const open = { express: r => ({ ...r, splits: JSON.parse(r.splits) }), exams: r => ({ ...r, result: JSON.parse(r.result) }), watched: r => ({ ...r, v: JSON.parse(r.v) }), stamps: r => ({ ...r, stamp: r.stamp && JSON.parse(r.stamp) }) };
+const open = { rooms: r => ({ ...r, look: JSON.parse(r.look), things: JSON.parse(r.things) }), express: r => ({ ...r, splits: JSON.parse(r.splits) }), exams: r => ({ ...r, result: JSON.parse(r.result) }), watched: r => ({ ...r, v: JSON.parse(r.v) }), stamps: r => ({ ...r, stamp: r.stamp && JSON.parse(r.stamp) }) };
 
 const jobs = [...Object.entries(TRACKED).map(([t, [k]]) => [t, t, 'user', p => k.split(',').map(c => p + c).join('||char(10)||')]), ['users', 'settings', 'id', () => "''"]];
 // Triggers note every change, whichever route made it. Deleting first, because "OR REPLACE" here would give way to an "OR IGNORE" in the statement that set it off.
@@ -36,7 +36,7 @@ function watch(db) {
 }
 
 // run(user, kind, body, at): the ordinary route, told when it really happened. restored: the database has just come from a backup.
-export function createSync({ db, sql, tx, Fail, run, version, name, course, courseFor, line, stamps, restored, controls }) {
+export function createSync({ db, sql, tx, Fail, run, version, name, course, courseFor, line, stamps, rooms, restored, controls }) {
   watch(db); if (restored) sql("DELETE FROM secrets WHERE name='mark'").run(); sql("INSERT OR IGNORE INTO secrets VALUES('mark',?)").run(randomBytes(8).toString('hex'));
   const mark = sql("SELECT value FROM secrets WHERE name='mark'").get().value, fresh = id => sql('SELECT * FROM users WHERE id=?').get(id), seqNow = () => sql('SELECT n FROM sync_seq').get().n, tries = new Map();
   const copyOf = u => `${u.era || ''}.${mark}`, keyed = Object.fromEntries(Object.entries(TRACKED).map(([t, [k, cols]]) => [t, `SELECT ${cols} FROM ${t} WHERE user=? AND ${k.split(',').map(c => c + '=?').join(' AND ')}`]));
@@ -79,6 +79,7 @@ export function createSync({ db, sql, tx, Fail, run, version, name, course, cour
           user = fresh(user.id); const mine = copyOf(user), behind = pull && pull.since > seqNow();
           if (copy !== mine || behind) { const other = behind || copy.split('.')[1] !== mark; throw Object.assign(new Fail(409, other ? 'The server went back to an earlier backup.' : user.era_why === 'reset' ? 'Your progress on the server was reset.' : 'Your progress on the server was replaced.'), { more: { reset: true, why: other ? 'restored' : user.era_why || 'replaced', at: other ? null : user.era_at, copy: mine } }); }
           const done = [], refused = []; for (const e of events) { const why = shapes(e) ? apply(user.id, e, now, shift, token) : 'bad'; if (why) refused.push({ id: String(e?.id || '').slice(0, 64), why }); else done.push(e.id); }
+          if (events.length || pull) rooms.grant(user.id); // and its things for My Room, before the answer's rows are looked up
           if (events.length || pull?.since === 0) stamps.settle(user.id); // what was done offline earns its stamps here
           if (events.length) { const n = counts(user.id); if (Object.keys(MOST).some(t => n[t] > MOST[t])) throw new Fail(413, 'There\'s more progress than this server can take in, so nothing was synced.'); }
           const got = pull && look(user.id, pull.since, pull.touched), made = got && !got.more && own(user.id, pull.own);

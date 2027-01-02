@@ -6,6 +6,7 @@ import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/
 import { spokenRounds } from '../client/ride-rounds.js';
 import { vendingLines } from './vending-lines.js';
 import { voiceKey } from '../server/recordings.js'; import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js';
+import { PEOPLE } from '../client/station-people.js'; import { linesOf } from '../client/station-pick.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export { toKata } from '../server/say.js'; import { toKata } from '../server/say.js';
 export async function voiceLines(c) {
@@ -29,6 +30,8 @@ export async function voiceLines(c) {
   // The newspaper, read out by whoever wrote each article.
   for (const t of c.spoken?.news || []) { for (const l of t.lines) marked(l.jp, voiceOf(c, t.by)); for (const x of [t.talk, ...t.talk.say]) marked(x.jp); for (const x of [t.title, ...t.heads.map(x => x.jp), ...(t.chart ? [t.chart.jp, ...t.chart.rows.map(r => r.jp)] : []), ...t.ask.flatMap(a => [a.q, a.right, ...a.wrong])]) for (const k of parseTokens(x)) tapped(k); }
   for (const t of c.spoken?.briefs || []) for (const l of t.lines) marked(l.jp, voiceOf(c, 'アオイ'));
+  // Everyone at My Station, each in their own voice. What the learner says back is in the usual one.
+  for (const t of c.spoken?.station || []) for (const s of t.steps) { for (const l of linesOf({ steps: [s] })) for (const k of parseTokens(l.jp)) if (!k.punct && c.spoken.words[k.surface]) put(k.surface, { read: k.segs.map(x => x.r ?? x.t).join('') }); if (!s.pick) marked(s.jp, PEOPLE[t.who].voice); for (const o of s.pick || []) { marked(o.jp); for (const r of o.reply || []) marked(r.jp, PEOPLE[t.who].voice); } }
   for (const m of MANGA) { const all = [...m.panels, ...(m.pick?.options || m.pick || []).flatMap?.(o => o.panels || []) || []]; for (const p of all) for (const l of p.say || []) marked(l[2], ROLE[l[1]]); for (const o of m.pick?.options || (Array.isArray(m.pick) ? m.pick : [])) if (o.jp) marked(o.jp); }
   // Anime, each part in the voice its cast list gives. Answers are spoken as well, and so are the replies to them.
   for (const a of ANIME) { const m = parseStories(readFileSync(new URL('../client/anime/' + a.file, import.meta.url), 'utf8')).stories[0], voice = who => { const v = m.cast?.[who]?.voice; return !who ? 'P' : v === '-' || !v ? 'n' : v; }; if (m.next) marked('次回[じかい] 、 「 ' + m.next.jp + ' 」 。', 'P'); for (const q of m.asks) for (const o of q.o) marked(o, 'P'); /* quiz answers, read out when they're tapped */ for (const x of [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])]) for (const t of x.steps) if ((t.t === 'say' || t.t === 'talk') && t.how !== 'write') { marked(t.jp, voice(t.who)); for (const o of t.options || []) { if (t.asHow !== 'write') marked(o.jp, voice(t.as)); if (o.back) marked(o.back.jp, voice(t.who)); } } }

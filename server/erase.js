@@ -1,7 +1,7 @@
 // Resetting someone's progress and deleting their account: what belongs to a person, who may erase it, and making sure it's really gone.
 // server/ERASING.md describes every route and table exactly, and the Rust server follows the same page.
 import { randomBytes } from 'node:crypto';
-import { SHOP } from '../client/shop.js';
+import { SHOP, WORN } from '../client/shop.js';
 
 export const MODES = ['self', 'ask', 'off'], WHAT = ['reset', 'delete'], CONF = { reset: 'resetProgress', delete: 'deleteAccount' };
 export const newEra = () => randomBytes(8).toString('hex');
@@ -46,7 +46,7 @@ export function createErase({ db, sql, tx, Fail, accounts, controls, isOwner, co
       if (there('changes')) sql('DELETE FROM changes WHERE user=?').run(user.id); // emptying the others made notes of what was in them. Saving the settings below makes the first new one
       sql('UPDATE joins SET before=NULL WHERE user=?').run(user.id); // the ids stay, so a late retry can't copy anything in again
       sql("DELETE FROM erasures WHERE user=? AND what='reset'").run(user.id);
-      const set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings); for (const k of PLACES) delete set[k]; for (const k of ['hat', 'design']) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k];
+      const set = JSON.parse(sql('SELECT settings FROM users WHERE id=?').get(user.id).settings); for (const k of PLACES) delete set[k]; for (const k of WORN) if (set[k] && !SHOP.some(x => x.type === k && x.id === set[k] && x.price === 0)) delete set[k];
       sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(set), user.id); renew(user.id, 'reset');
     });
     unlinked(user); scrub(); return { era: sql('SELECT era FROM users WHERE id=?').get(user.id).era };

@@ -1,6 +1,6 @@
 // Conversations at stops and Ekimae Radio: the files, the parser, and what the screens ask of a learner.
 import { test } from 'node:test'; import assert from 'node:assert/strict';
-import { readFileSync } from 'node:fs'; import { loadContent } from '../server/content.js'; import { parseTalks, parsePeople, parseWords, dictionaryForm } from '../server/talks.js'; import { spokenIds } from '../server/course.js';
+import { readFileSync } from 'node:fs'; import { loadContent } from '../server/content.js'; import { parseTalks, parsePeople, parseWords, dictionaryForm } from '../server/talks.js'; import { spokenIds } from '../server/course.js'; import { STATION_SCENES } from '../client/stamp-station.js';
 import { CAST } from '../client/cast.js'; import { parseTokens, plain, hasJapanese } from '../client/text.js'; import { FRAMES, frame } from '../client/art.js'; import { voiceKey } from '../server/recordings.js';
 globalThis.document ??= { createElement: () => ({}), body: {}, addEventListener() {}, documentElement: { dataset: {} }, querySelector: () => null }; globalThis.addEventListener ??= () => {}; globalThis.Audio ??= class {}; globalThis.localStorage ??= { getItem: () => null, setItem() {} }; globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.MutationObserver ??= class { observe() {} takeRecords() {} }; globalThis.ResizeObserver ??= class { observe() {} };
 const { tiles, fine, keysIn, taskFor } = await import('../client/talks.js');
@@ -13,7 +13,7 @@ test('there is a conversation for every stop from N5 to N1', () => {
   assert.deepEqual(talks.filter(t => !stops.has(t.stop)).map(t => t.id), []);
   for (const s of c.stations.filter(s => LEVELS.includes(s.line))) assert.equal(talks.filter(t => t.stop === `${s.line}/${s.name}`).length, 1, s.name);
   assert.deepEqual(LEVELS.filter(l => radio.filter(t => t.level === l).length < (l > 'N3' ? 6 : 8)), []);
-  assert.equal(new Set(spokenIds(c)).size, all.length + c.spoken.news.length + c.spoken.briefs.length); assert.deepEqual(spokenIds({}), []);
+  assert.equal(new Set(spokenIds(c)).size, all.length + c.spoken.news.length + c.spoken.briefs.length + STATION_SCENES.length); assert.deepEqual(spokenIds({}), []);
 });
 test('every speaker has a voice, and no two people in one conversation share it', () => {
   const clash = []; for (const t of all) { const v = [...new Set(t.lines.map(l => l.who))].map(w => { assert.ok(CAST[people[w].voice], w); return people[w].voice; }); if (new Set(v).size < v.length) clash.push(t.id); } assert.deepEqual(clash, []);

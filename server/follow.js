@@ -3,7 +3,7 @@
 // link and setLink(l). events(), setEvent(e), dropEvent(e) and touched(events). row(tab, key), put(tab, row), drop(tab, key), clear(), counts(). backup(id, how) copies what's here first.
 const MOST = 500, ROOM = 3e6, TOUCHED = 20000;
 export const EXAM = r => `${r.level}\n${r.ts}\n${r.seconds}`;
-export const KEY = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, writing: r => r.item, wallet: r => r.key, express: r => r.scope, exams: EXAM, stamps: r => r.id, watched: r => r.id + '\n' + r.what, brought: r => r.mark, settings: () => '' };
+export const KEY = { cards: r => r.item + '\n' + r.skill, reviews: r => r.id, journeys: r => r.id, scenes: r => r.id + '\n' + r.ending, writing: r => r.item, wallet: r => r.key, express: r => r.scope, rooms: r => r.place, exams: EXAM, stamps: r => r.id, watched: r => r.id + '\n' + r.what, brought: r => r.mark, settings: () => '' };
 // The pictures these stamps need that aren't here yet.
 export const wanted = (stamps, has) => [...new Set(stamps.map(s => s?.design?.picture?.id).filter(Boolean))].filter(id => !has(id));
 export const newId = () => [...globalThis.crypto.getRandomValues(new Uint8Array(12))].map(b => b.toString(16).padStart(2, '0')).join('');

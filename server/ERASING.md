@@ -8,7 +8,7 @@ What belongs to a person, who may erase it, and the routes and storage behind bo
 
 | Table | What it holds | Reset | Delete |
 |---|---|---|---|
-| users | name, password hash, salt, recovery and reset code hashes, settings, era | Row stays. `settings` loses `start` and `line`, and a `hat` or `design` that isn't free. New `era` and `era_at`, and `era_why` is `reset`. | Row deleted |
+| users | name, password hash, salt, recovery and reset code hashes, settings, era | Row stays. `settings` loses `start` and `line`, and anything Mike or the card wears (`WORN` in `client/shop.js`) that isn't free. New `era` and `era_at`, and `era_why` is `reset`. | Row deleted |
 | sessions | sign-ins, as hashes | Stay | Deleted |
 | cards | memory of each word and character | Deleted | Deleted |
 | reviews | every answer | Deleted | Deleted |
@@ -20,6 +20,7 @@ What belongs to a person, who may erase it, and the routes and storage behind bo
 | writing | writing practice | Deleted | Deleted |
 | wallet | study days, goals, gifts, purchases. Points and streaks come from here. | Deleted | Deleted |
 | exams | practice tests | Deleted | Deleted |
+| rooms | how My Room and My Station are arranged. What they own is in `wallet`. | Deleted | Deleted |
 | express | records in Express challenges, and places on the leaderboard | Deleted | Deleted |
 | express_runs | races that have started or finished | Deleted | Deleted |
 | changes | which rows changed, for syncing. Its keys say what was studied. | Deleted after all the others, because deleting those adds to it. Then `settings` is saved, which puts in the one row devices need. | Deleted |
@@ -45,7 +46,7 @@ Any other table with a `user` column is emptied by both. A new table needs `user
 
 **In `backups/`:** whole copies of the database. Nothing is taken out of them. `auto-…` are the daily ones: the newest 7 are kept while daily backups are on. All others stay until the owner deletes them: `manual-`, `before-update-`, `before-restore-`, `before-removal-`, `before-return-`, `before-course-change-`. Restoring one brings the person's data back, and so does bringing back just that person (`server/bringback.js`), which gives them a new `era`, so a device that hasn't heard can't add anything from before.
 
-**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>`, `kk-today-<name>`, `kk-later-<name>` and `kk-express-<name>` (not sent yet), `kk-ghosts-<name>` (your own best races, to run against), `kk-reports-<name>` (problem reports, waiting and sent), `kk-lesson-notes-<name>` (which changes to lessons you've read about), `kk-watched-<name>` and the older `kk-anime` (anime marks, not sent yet), `kk-food-card-<name>` (the card that says what you can't eat), `kk-psa-<name>` (which public notices you've finished), `kk-deck`, the database `kakueki-stamps` (pictures on stamps, fetched again when they're needed), and `kk-content` (the course, from older versions). The device that did it clears them. `kk-draft:<name>:<file>` (a lesson being written, not published yet) isn't progress, so only deleting the account clears it. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared. Everything else there is about the device, and listed as `DEVICE` in `test/erase.test.js`, which fails for a new one until it's in either list.
+**In each browser or app:** `localStorage` has `kk-state` (a copy for studying offline), `kk-queue-<name>`, `kk-writing-<name>`, `kk-today-<name>`, `kk-later-<name>`, `kk-express-<name>` and `kk-rooms-<name>` (not sent yet), `kk-ghosts-<name>` (your own best races, to run against), `kk-station-<name>` (who you've met at My Station, and what you've talked about), `kk-reports-<name>` (problem reports, waiting and sent), `kk-lesson-notes-<name>` (which changes to lessons you've read about), `kk-watched-<name>` and the older `kk-anime` (anime marks, not sent yet), `kk-food-card-<name>` (the card that says what you can't eat), `kk-psa-<name>` (which public notices you've finished), `kk-deck`, the database `kakueki-stamps` (pictures on stamps, fetched again when they're needed), and `kk-content` (the course, from older versions). The device that did it clears them. `kk-draft:<name>:<file>` (a lesson being written, not published yet) isn't progress, so only deleting the account clears it. Another device loses `kk-state` the next time it opens, and its unsent answers can never be sent. They stay in that browser until its data is cleared. Everything else there is about the device, and listed as `DEVICE` in `test/erase.test.js`, which fails for a new one until it's in either list.
 
 **In the app with everything inside:** every store in `KEYS` in `mobile/inside/store.js` is emptied by both. In `about`, a reset keeps `settings`, `course` and `controls`, and deleting keeps `course`. Everything else there goes: backups, the connection to a server, its lessons and its recordings.
 

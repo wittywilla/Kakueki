@@ -23,7 +23,7 @@ Requests are carried as in `JOINING.md`.
 `{ id, kind, at, zone, body }`
 
 - `id`: 8 to 64 of `A-Z a-z 0-9 _ -`, made once on the device.
-- `kind`: the name of the route that saves it: `reviews`, `known`, `tap`, `writing`, `scenes`, `journeys`, `exam`, `buy`, `settings`, `express/finish`, `watched`.
+- `kind`: the name of the route that saves it: `reviews`, `known`, `tap`, `writing`, `scenes`, `journeys`, `exam`, `buy`, `room`, `settings`, `express/finish`, `watched`.
 - `at`: when it happened, by the device's clock. `zone`: `getTimezoneOffset()`, a whole number from -900 to 900.
 - `body`: what that route takes. Any `day` in it is ignored: the server works the day out from `at` and `zone`.
 - A device writes the event in the same transaction as the progress itself, so there's never one without the other.
@@ -74,7 +74,10 @@ Items, stories and endings this server doesn't know are kept if they look right 
 | `exam` | Marked again here if this server has all the questions. Otherwise `body.result` is checked like an export and kept. One with the same level, time and seconds is skipped. |
 | `express/finish` | `body.run` is the race as it was drawn: `{ scope, questions, input, pace }`. The server decides the result itself. Without the lesson it's refused as `bad`, and the answers are still saved. A race run on a device never gets a place on the leaderboard. |
 | `buy` | Nothing if it's owned already. Otherwise it costs its price, or whatever points are left if that's less. It's never refused for points. |
+| `room` | The arrangement of one place, with only what the person owns. The newest wins, by the time of the event. |
 | `settings` | For each setting, the newest `at` wins (`setting_times(user, key, ts)`). What parental controls lock is left out, unless the PIN was just given. |
+
+Something earned (`earn` in `client/things.js`) that's put on or placed is counted again first, so it's there when it's needed. After the events, and before the answer's rows are looked up, everything earned for My Room is given: one wallet row `gift:<id>` each, worth 0. `POST /api/join` does the same after the rows are saved. Doing it twice changes nothing.
 
 Streak rewards and the daily goal are worked out after each event, from everything that's saved. Two devices with 10 answers each on the same day make a goal of 20 together, once.
 
