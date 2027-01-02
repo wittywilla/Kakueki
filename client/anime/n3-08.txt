@@ -142,7 +142,7 @@ yamamoto puzzled
 + n3notebook 170 104 190
 * sound page-turn
 田所> … これ は ？ | ...{これ This one}? | off
-山本> この 字[じ] だけ は 、 きれい に=きれい 書[か]ける ん です 。 六十年[ろくじゅうねん] 、 練習[れんしゅう] した=する ので 。 | {この This} {字 word} {だけ alone}, (I) {書ける can write} {きれい+に beautifully}. {ので Because} (I) {練習+した practiced} for {六十年 sixty years}. | off
+山本> この 字[じ] だけ は 、 きれい に 書[か]ける ん です 。 六十年[ろくじゅうねん] 、 練習[れんしゅう] した=する ので 。 | {この This} {字 word} {だけ alone}, (I) {書ける can write} {きれい+に beautifully}. {ので Because} (I) {練習+した practiced} for {六十年 sixty years}. | off
 山本> 仕事[しごと] へ 行[い]く とき 、 いつも 高校[こうこう] の 前[まえ] を 通[とお]って=通る いました=いる 。 いい なあ 、 と 思[おも]って=思う ね 。 | {行く+とき Going} to {仕事 work}, (I) {いつも always} {通って+いました passed} {前 in front of} a {高校 high school}. "{いい+なあ How nice}," (I) {思って thought}, {ね you know}. | off
 * wait 1.4
 [station wide time=night] Kumada and Tadokoro both look at Yamamoto. Yamamoto looks from one to the other.
