@@ -58,7 +58,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 16 | The Quiet Drum | しずかな たいこ | A shy child is given the biggest drum in the festival. |
 | 17 | The Sounds of Room 405 | 四百五ごうしつの おと | A new neighbor is never seen, only heard. The whole building has a theory. |
 | 18 | The Cat Who Took the Bus | バスに のった ねこ | A driver notices that the same cat gets off somewhere new each day. |
-| 19 | Yesterday's Me | きのうの わたし | Mei finds notes from herself that she doesn't remember writing. |
+| 19 | Check Your Pockets | ポケットを 見てください | Mei finds notes from herself that she doesn't remember writing, and each one knows what today is like. |
 | 20 | One More Day of Summer | 夏休み、あと一日 | Four friends have one day to finish everything on their list, and one of them has something to say. (Was *The Last Day of Summer*, a title real films already use.) |
 
 ## N4

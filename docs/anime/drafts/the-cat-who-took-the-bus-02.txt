@@ -19,6 +19,8 @@
 @ word 首輪[くびわ] | a collar
 @ word 楽[たの]しい | fun
 @ word 八分[はちふん] | eight minutes
+@ word います | is there (people and animals)
+@ word 四秒[よんびょう] | four seconds
 @ word みどり | green
 @ word かご | a basket
 @ word 名前[なまえ] | a name
@@ -33,7 +35,7 @@
 ちなつ> … 木曜日[もくようび] は 、 どこ です か 。 | ...{どこ+です+か Where is} (it) on {木曜日 Thursday}? | off
 * titles
 % 猫[ねこ] が 、 降[お]りない | The Cat Stays On
-[xn5kbus wide cut=fade] Thursday morning. The bus stands at the market. The cat sits in the basket on the seat, and doesn't move.
+[xn5kbus wide cut=fade] Thursday morning. The bus isn't moving. The cat sits in the basket on the seat, and doesn't move.
 * noise none
 + xn5kcatbasket 192 150 100
 tomoe 104 puzzled pose=sit
@@ -58,7 +60,7 @@ nagisa 170 sweat wear=uniform hat=driver
 + xn5kbus3 290 192 92
 * sound bus-door
 * wait 1
-[xn5ksea mid] The driver of the other bus, Sara, waves, and comes over. Chinatsu thinks about her passenger.
+[xn5ksea mid] The other driver, Sara, waves, and comes over. Chinatsu thinks about her passenger.
 aisha 96 happy wear=uniform up,down
 nagisa 240 puzzled wear=uniform hat=driver
 サラ> ちなつ さん ！ 右回[みぎまわ]り は 、 どう です か ！ | {ちなつ Chinatsu}! {どう+です+か How is} (it) {右回り around to the right}?!
@@ -70,7 +72,7 @@ nagisa 240 puzzled wear=uniform hat=driver
 * sound bus-go
 * wait .5
 % 十分[じゅっぷん] | Ten Minutes
-[xn5ksea wide] The other bus has gone. Now the cat jumps out, and walks toward a bench. Chinatsu follows with long, quiet steps.
+[xn5ksea wide] Sara has driven off. Now the cat jumps out, and walks toward a bench. Chinatsu follows with long, quiet steps.
 * noise waves
 + xn5kbench 170 176 130 back
 + xn5kcatwalk 214 190 90
@@ -84,9 +86,10 @@ nagisa 294 sweat wear=uniform hat=driver pose=walk face=-1
 * wait 1.4
 ちなつ> … ここ 、 いい です か 。 | ...{です+か Is} (it) {いい okay} (to sit) {ここ here}? | off
 * sound cat-meow
-[xn5ksea wide] Chinatsu sits down on the right half. The cat looks at her for a moment, and moves over by exactly one cat.
+[xn5ksea wide] Chinatsu sits down on the right half. The cat looks at her for a moment, and moves over by exactly one cat. Kiku has come, too.
 + xn5kbench 170 176 130 back
 nagisa 204 puzzled pose=sit wear=uniform hat=driver g=186
+tomoe 290 plain
 + xn5kcat 118 148 90
 * wait .8
 * mark bench
@@ -106,7 +109,7 @@ minato 266 puzzled hold,down hold=xn5kleek,l,100
 ちなつ> 動物[どうぶつ] は 、 かご の 中[なか] に お願[ねが]いします=お願いする 。 | {動物 Animals} {かご+の+中+に in a basket}, {お願いします please}. | off
 &= good | 半分[はんぶん] の ベンチ | Half a Bench | 右回りのほうが楽しい compares two things. を marks who you wait for: だれかを待っています.
 ^ 「 だれ か を 待[ま]つ 」 と 「 だれ か が 待[ま]つ 」 は 、 ちがいます 。
-[xn5ksea wide] Kiku has come, too. She stands behind the bench and looks where the cat looks. There's nobody.
+[xn5ksea wide] Kiku stands next to the bench, and looks where the cat looks. There's nobody.
 + xn5kbench 170 176 130 back
 nagisa 204 gentle pose=sit wear=uniform hat=driver g=186
 + xn5kcat 118 148 90
@@ -159,7 +162,7 @@ genzo 284 sad
 * noise waves
 * wait 1.6
 &= next | バス は 、 どこ です か | "Where's the Bus?"
-[xn5koffice wide time=evening] Two drivers sit in an office with a map on the wall. Sara smiles, and shakes her head about something.
+[xn5koffice wide time=evening] Two drivers sit in an office with a map on the wall. Sara smiles about something.
 + chair 96 190 100 back
 + chair 244 190 100 back
 aisha 96 happy pose=sit wear=uniform

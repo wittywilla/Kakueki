@@ -22,12 +22,12 @@
 @ word じゅん | Jun, a name
 [xn5qroomsnow wide time=day] Tuesday morning. Big soft flakes of snow fall outside Mei's window.
 * noise none
-mei 206 happy wear=parka
+mei 206 happy wear=parka feet=socks
 めい> わあ 、 雪[ゆき] ！ | {わあ Wow}, {雪 snow}!
 * wait .5
-[xn5qcloset mid] Mei looks at the boots in the closet. A piece of paper sticks out of the left one.
+[xn5qcloset2 mid] Mei looks at the boots in the closet. A piece of paper sticks out of the left one.
 * noise none
-mei 232 puzzled wear=parka
+mei 232 puzzled wear=parka feet=socks
 めい> … 見[み]た=見る ほう が いい ？ 見[み]ない=見る ほう が いい ？ | ...{ほう+が+いい Should} (I) {見た look}? {ほう+が+いい#2 Should} (I) {見ない not look}?
 * wait .5
 mei sweat wear=parka
@@ -37,14 +37,16 @@ mei sweat wear=parka
 * mark note
 めい> 「 雪[ゆき] です ね ！ ゆっくり 歩[ある]いた=歩く ほう が いい です 。 わたし より 。 」 | "(It) {です is} {雪 snow}, isn't it! (You) {ほう+が+いい+です should} {歩いた walk} {ゆっくり slowly}. {より From} {わたし me}." | off
 * wait .5
-[xn5qcloset mid] Mei holds the paper next to the boot, and stares at it.
-mei 232 shock wear=parka hold,down hold=xn5qnote,l,90
+[xn5qcloset3 mid] Mei holds the paper next to the boot, and stares at it.
+mei 232 shock wear=parka hold,down hold=xn5qnote,l,90 feet=socks
 めい> どうして 、 分[わ]かる の ？ ！ | {どうして Why} (do you) {分かる know}?!
 * sound sparkle
 * titles
 % 手紙[てがみ] の 返事[へんじ] | An Answer to a Letter
-[xn5qstreetsnow wide cut=wipe] The street is white. Mei walks to work very, very slowly in her boots. She looks annoyed about it.
+[xn5qsteps close cut=wipe] Two boots in the snow. They take one small, careful step, and then one more.
 * noise none
+* wait 1
+[xn5qstreetsnow mid] The street is white. Mei walks to work very, very slowly. She looks annoyed about it.
 mei 170 angry wear=parka from=left by=walk in=2.4
 * wait 1
 めい> … ゆっくり 、 歩[ある]いて=歩く います=いる よ 。 | ...(I) {歩いて+います am walking} {ゆっくり slowly}, okay?
@@ -68,16 +70,14 @@ mei 276 puzzled
 * wait .6
 [xn5qshop wide] Evening. Mei has put her letter in the pocket of her own coat. The coat hangs by the door, all alone.
 * noise none
-+ xn5qmycoat 262 150 100 back
 mei 196 plain
 jun 110 happy
 じゅん> 今夜[こんや] 、 コート を 見[み]て=見る いましょう=いる 。 だれ か が 、 来[き]ます=来る 。 | {今夜 Tonight}, {見て+いましょう let's watch} the {コート coat}. {だれ+か Somebody} {来ます will come}.
 めい> … わたし が 、 来[く]る の ？ | ...Will {わたし I} {来る come}?
 * wait .5
 % 暗[くら]い お店[みせ] | The Dark Shop
-[xn5qshopdark wide time=night cut=fade] Nine at night. The shop is dark. Jun and Mei sit on the floor behind the counter. The coat hangs by the door.
+[xn5qshopdark wide time=night cut=fade] Nine at night. The shop is dark. Jun and Mei sit on the floor. The coat hangs by the door.
 * noise none
-+ xn5qmycoat 262 150 100 back
 jun 84 sweat pose=seiza
 mei 150 plain pose=seiza
 * sound clock-tick
@@ -85,7 +85,7 @@ mei 150 plain pose=seiza
 じゅん> … めい さん 。 いま 、 何[なに] か 、 いました=いる か 。 | ...{めい Mei}. {いました+か Was} (there) {何+か something} {いま just now}?
 めい> あれ は 、 コート です 。 | {あれ That} {です is} a {コート coat}.
 じゅん> … あれ は ？ | ...(And) {あれ that}?
-めい> あれ も 、 コート です 。 ここ は 、 コート の お店[みせ] です 。 | {あれ That} {です is} a {コート coat}, {も too}. {ここ This} {です#2 is} a {コート+の#2 coat} {お店 shop}.
+めい> あれ も 、 コート です 。 ここ は 、 コート の お店[みせ] です 。 | {あれ That} {です is} a {コート coat}, {も too}. {ここ This} {です#2 is} a {コート#2+の coat} {お店 shop}.
 * wait .5
 * sound door-open
 * wait .6
@@ -101,7 +101,7 @@ mei 190 shock
 - wrong | はい 。 つけた=つける ほう が いい です 。 | {はい Yes}. (You) {ほう+が+いい+です should} {つけた turn} (it) {つけた on}. | はい ！ いま 、 つけます=つける ！ | {はい Yes}! (I'll) {つけます turn} (it) {つけます on} {いま now}!
 &= before
 [xn5qroom mid time=dawn] On a cold morning, Mei found a piece of paper in her coat. It was in her own handwriting, and she hadn't written it.
-mei 170 puzzled wear=parka hold,down hold=xn5qnote,l,90
+mei 170 puzzled wear=parka hold,down hold=xn5qnote,l,90 feet=socks
 めい> … わたし の 字[じ] だ 。 | ...(This) {だ is} {わたし+の my} {字 handwriting}.
 &= good | 静[しず]か な 手[て] | A Quiet Hand | つけないほうがいい: it's better not to. In the dark, they could watch the hand, and the hand didn't know.
 ^ 「 つけない ほう が いい 」 は 、 「 つけないで ください 」 より やさしい 言葉[ことば] です 。
@@ -114,11 +114,10 @@ mei 170 puzzled wear=parka hold,down hold=xn5qnote,l,90
 &= oops for=2 | 三人[さんにん] の 「 わあああ 」 | Three People Screaming | つけたほうがいい: it's better to turn it on. It was good advice for everybody's nerves, but only after the first second.
 ^ 「 つけた ほう が いい 」 は 、 「 つけて ください 」 より やさしい 言葉[ことば] です 。
 [xn5qshop wide] The light is on. Jun, Mei and Umeko stand there with their mouths wide open, and scream at each other.
-+ xn5qmycoat 300 150 100 back
 * sound switch-on
-jun 70 shock up,up
-mei 150 shock up,up
-umeko 240 shock wear=samue up,up
+jun 56 shock up,up
+mei 124 shock up,up
+umeko 194 shock wear=samue up,up
 じゅん> わあああ ！ ！ | {わあああ Aaaah}!! | shout
 うめこ> わあああ ！ ！ … じゅん くん ！ ？ | {わあああ Aaaah}!! ...{じゅん Jun}!?
 * wait .5
@@ -148,7 +147,7 @@ jun 292 shock
 &= next | 三十一日[さんじゅういちにち] | The Thirty-First
 [xn5qroom mid time=night] Night. Mei is tired. She opens the red tin of cocoa, and looks into it. Then she closes her eyes.
 * noise none
-mei 170 puzzled hold,hold hold=xn5qtin,both,110
+mei 170 puzzled hold,hold hold=xn5qtin,both,110 feet=socks
 * sound pop
 * wait .5
 mei dizzy

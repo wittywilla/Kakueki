@@ -50,8 +50,8 @@ umeko puzzled wear=samue
 * mark backs
 うめこ> ポケット は 、 中[なか] を 見[み]る 。 紙[かみ] は 、 裏[うら] を 見[み]る 。 | (With) {ポケット pockets}, (you) {見る look} {中+を inside}. (With) {紙 paper}, (you) {見る#2 look at} the {裏 back}. | off
 めい> … 「 三十一[さんじゅういち] 」 … 。 カレンダー です ！ | ..."{三十一 Thirty-one}"... (It) {です is} a {カレンダー calendar}! | off
-[xn5qshop mid] Jun counts on his fingers. Mei leans over the counter.
-jun 100 puzzled up,down
+[xn5qshop mid] Jun thinks hard, with one hand on his head. Mei waits.
+jun 100 puzzled head,down
 mei 236 puzzled
 ?> じゅん | 今[いま] は 、 十一月[じゅういちがつ] です 。 … これ は 、 今月[こんげつ] の カレンダー です か 。 | (It) {です is} {十一月 November} {今 now}. ...{です+か Is} {これ this} {今月+の this month's} {カレンダー calendar}? | めい
 - right | いいえ 。 十一月[じゅういちがつ] は 、 三十日[さんじゅうにち] まで です 。 | {いいえ No}. {十一月 November} {です is} {まで until} the {三十日 thirtieth}.
@@ -81,7 +81,7 @@ mei 276 sweat
 * mark three
 うめこ> コート 。 靴[くつ] 。 ココア 。 … めい さん は 、 いつ 使[つか]う の ？ | The {コート coat}. The {靴 boots}. The {ココア cocoa}. ...{めい Mei}, {いつ when} (do you) {使う use} (them)? | off
 * wait 1
-[xn5qshop mid] Jun holds one boot in both hands, and looks into it as if it were a telescope.
+[xn5qshop mid] Jun holds one boot in both hands, and stares at it.
 jun 100 puzzled hold,hold hold=xn5qboot,both,100
 mei 236 shock
 ?> じゅん | どうして 、 靴[くつ] の 紙[かみ] は 、 雪[ゆき] が 分[わ]かりました=分かる か 。 | {どうして How} did the {紙 paper} {靴+の in the boot} {分かりました+か know} (about) the {雪 snow}? | めい
@@ -96,15 +96,15 @@ jun 292 shock
 うめこ> それ は 、 私[わたし] じゃない よ 。 私[わたし] は 、 字[じ] が 、 もっと きれい 。 | {それ That} {じゃない wasn't} {私 me}. {私+は#2 My} {字 handwriting} (is) {もっと more} {きれい beautiful}.
 &= good | 雪[ゆき] の 日[ひ] だけ | Only on Snowy Days | だけ is the whole answer. Nobody knew the future. The note only waited in the right place.
 ^ 「 雪[ゆき] の 日[ひ] だけ 」 は 、 ほか の 日[ひ] は はかない 、 です 。
-[xn5qshop mid] Jun puts the boot down very slowly. His eyes are wet.
+[xn5qshop mid] Jun has put the boot down. His eyes are wet.
 jun 100 cry
 mei 236 happy
 じゅん> … タイムマシン より 、 いい です 。 | ...(It) {いい+です is better} {より than} a {タイムマシン time machine}.
 * wait .6
 &= oops for=2 | 天気[てんき] が できる 人[ひと] | The One Who Does the Weather | ができる is for what you can do. 天気ができる sounds as if she makes it. Jun put up a sign.
 ^ 「 … が できる 」 は 、 自分[じぶん] で する こと です 。
-[xn5qweather wide] There's a new sign on the counter that says, "Mei's Weather." Jun points at it with both arms. Mei hides her face.
-mei 236 dizzy cheek,cheek
+[xn5qweather wide] There's a new sign on the counter that says, "Mei's Weather." Jun holds out both arms to it. Mei hides her face.
+mei 256 dizzy cheek,cheek
 jun 92 proud out,out
 じゅん> めい さん ！ 明日[あした] は 、 晴[は]れ を ください ！ | {めい Mei}! {明日 Tomorrow}, {晴れ sunshine}, {ください please}!
 * wait .5
@@ -119,7 +119,7 @@ mei shock
 * noise birds
 + xn5qcoatflat 84 184 100
 + xn5qboots 262 186 90
-mei 176 happy pose=seiza hold,hold hold=pen,r,80
+mei 176 happy pose=seiza hold,hold hold=pen,r,80 feet=socks
 * mark spring
 * sound write
 めい> 三月[さんがつ] 三十一日[さんじゅういちにち] 。 冬[ふゆ] の 物[もの] を 、 片付[かたづ]けて=片付ける いました=いる 。 | {三月 March} {三十一日 31st}. (I) {片付けて+いました was putting away} the {冬+の winter} {物 things}. | off
@@ -128,7 +128,8 @@ mei 176 happy pose=seiza hold,hold hold=pen,r,80
 * wait .5
 [xn5qspring mid] Mei drops a note into a boot, and laughs about it.
 * noise birds
-mei 170 laugh hold,down hold=xn5qnote,l,90
+mei 190 laugh hold,down hold=xn5qnote,l,90 feet=socks
++ xn5qboots 66 200 112
 めい> とても 元気[げんき] な 日[ひ] でした=です 。 … だから 、 すぐ 忘[わす]れました=忘れる 。 | (It) {でした was} a {とても very} {元気+な good} {日 day}. ...{だから So} (I) {忘れました forgot} {すぐ right away}. | off
 * wait .6
 [xn5qshop mid] Back in the shop. Umeko has stopped folding. Mei turns the tin in her hands.
@@ -151,7 +152,7 @@ mei 236 plain hold,hold hold=xn5qtin,both,90
 [xn5qbedam wide time=dawn] A gray Monday morning. An alarm clock rings next to a futon. Only the top of Mei's head can be seen.
 * noise none
 + xn5qbed 170 190 100
-+ alarm 250 186 90
++ alarm 286 186 46
 * sound phone-buzz
 * wait .8
 めい> … 今日[きょう] は 、 だめ 。 | ...{今日 Today} (is) {だめ no good}. | off

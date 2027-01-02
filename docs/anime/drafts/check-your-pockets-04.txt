@@ -27,13 +27,13 @@
 [xn5qbedam wide time=dawn] A gray Monday morning. The curtain is still shut. Mei sits on the futon with her feet under the cover, and looks at the alarm clock.
 * noise none
 + xn5qbed2 170 190 100
-mei 150 tired pose=seiza wear=pajamas
-+ alarm 262 186 90
+mei 150 tired pose=seiza wear=pajamas feet=socks
++ alarm 286 186 46
 * wait .8
 めい> … 起[お]きた=起きる 。 でも 、 立[た]つ こと が … できない=できる 。 | ...(I) {起きた woke up}. {でも But} (I) {できない can't} {立つ+こと stand up}.
 * wait .8
 [xn5qbedam mid time=dawn] She takes the thick gray blanket, and pulls it over her shoulders. Something makes a small sound.
-mei 170 sad wear=pajamas
+mei 170 sad wear=pajamas feet=socks
 + xn5qwrap 170 200 135
 * sound paper
 * wait .6
@@ -46,7 +46,7 @@ mei puzzled
 めい> 「 お店[みせ] に 、 電話[でんわ] が できます=できる か 。 」 | "{できます+か Can} (you do) a {電話 phone call} {に to} the {お店 shop}?" | off
 * wait .8
 [xn5qbedam mid time=dawn] Mei looks at the note for a long time.
-mei 170 plain wear=pajamas
+mei 170 plain wear=pajamas feet=socks
 + xn5qwrap 170 200 135
 めい> … できる 。 … 電話[でんわ] だけ 。 | ...(I) {できる can}. ...{だけ Only} the {電話 phone call}.
 * titles
@@ -54,7 +54,8 @@ mei 170 plain wear=pajamas
 [xn5qcall wide] Two pictures side by side. On the left, Mei sits under the blanket with her phone. On the right, Umeko stands in the shop with an old telephone.
 * sound phone-ring
 * wait .6
-mei 82 tired pose=seiza wear=pajamas ear,down hold=phone,l,70
+mei 82 tired pose=seiza wear=pajamas ear,down hold=phone,l,70 feet=socks
++ xn5qwrap2 82 190 100
 umeko 256 plain wear=samue ear,down hold=xn5oldphone,l,70
 うめこ> はい 、 クリーニング です 。 | {はい Yes}, (this) {です is} the {クリーニング dry cleaner's}.
 めい> … めい です 。 | ...(It) {です is} {めい Mei}.
@@ -99,14 +100,14 @@ jun gentle
 [xn5qspring wide] The last day of March was a good day. Mei wrote letters to herself, and put them in her winter things. Four have turned up. There was one more.
 + xn5qcoatflat 84 184 100
 + xn5qboots 262 186 90
-mei 176 happy pose=seiza hold,hold hold=pen,r,80
+mei 176 happy pose=seiza hold,hold hold=pen,r,80 feet=socks
 めい> とても 元気[げんき] な 日[ひ] でした=です 。 | (It) {でした was} a {とても very} {元気+な good} {日 day}. | off
-&= good | 紙[かみ] の 裏[うら] の スープ | The Recipe on the Back | をください asks for what you need. Jun had never made soup before. He wrote the recipe on his hand.
+&= good | はじめて の スープ | His First Soup | をください asks for what you need: スープをください. Jun had never made soup before.
 ^ 「 … を ください 」 は 、 お店[みせ] でも 、 友[とも]だち にも 言[い]えます 。
 [xn5qkitchen mid] Jun stands over a steaming pot with a spoon, and tastes it. He's surprised at himself.
 * noise kitchen
 + xn5qpot 96 200 130
-jun 200 happy hold,down hold=xn5qspoon,l,100
+jun 200 happy hold,down hold=xn5qspoon,l,100 feet=socks
 じゅん> … スープ が 、 できました=できる ！ | ...The {スープ soup} {できました is done}!
 * wait .5
 &= oops for=2 | 黒[くろ]い スーツ と スープ | A Black Suit, and Soup | スープ and スーツ are one letter apart, and very different to eat. Jun brought what she asked for, and then he thought about it.
@@ -123,7 +124,8 @@ jun 200 puzzled hold,down hold=xn5qsuit,l,90
 jun 150 gentle
 * sound put-down
 * wait .6
-jun to=-60 by=walk in=1.6
+[xn5qdoor wide time=evening] Only the pot is left in front of the door.
++ xn5qpotcloth 232 190 100
 * wait 1.4
 * sound phone-buzz
 [xn5qn5 close] The note on the pot, in a boy's crooked handwriting: "It's soup. You should warm it up. I don't need an answer. From Jun."
@@ -133,7 +135,7 @@ jun to=-60 by=walk in=1.6
 * wait .8
 [xn5qroom wide time=night] Night. Mei sits at the low table with the blanket around her, and a bowl of soup in front of her. She eats slowly.
 * noise none
-mei 170 gentle pose=seiza wear=pajamas
+mei 170 gentle pose=seiza wear=pajamas feet=socks
 + xn5qwrap2 170 190 100
 + lowtable 236 190 90
 + xn5qbowl 236 162 90
@@ -145,7 +147,7 @@ mei happy
 めい> … でも 、 あたたかい 。 | ...{でも But} (it) {あたたかい is warm}.
 * wait 1.2
 % 木曜日[もくようび] | Thursday
-[xn5qshop wide cut=wipe] Thursday morning. The door opens. Umeko irons, and Jun hangs up a coat. Neither of them makes a fuss.
+[xn5qshopopen wide cut=wipe] Thursday morning. The door opens. Umeko irons, and Jun hangs up a coat. Neither of them makes a fuss.
 * sound door-open
 umeko 64 plain wear=samue
 jun 150 happy
@@ -159,9 +161,9 @@ mei 280 plain wear=parka from=right by=walk in=1.2
 めい> 「 今日[きょう] は 、 寒[さむ]い です ね 。 … 」 | "(It) {寒い+です is cold} {今日 today}, isn't it?..." | off
 * wait .6
 [xn5qshop wide] Kofi takes his coat from Mei, and reads the tag on it. He laughs out loud, and takes two gloves out of his pocket.
-kofi 250 laugh wear=suit hold,down hold=xn5qgloves,l,100
-mei 130 happy
-umeko 52 happy wear=samue
+kofi 250 laugh wear=suit hold,hold hold=xn5qgloves,l,90;xn5qcoatf,r,90
+mei 116 happy
+umeko 46 happy wear=samue
 コフィ> 「 手袋[てぶくろ] を 持[も]った=持つ ほう が いい です 。 」 … はい 、 今日[きょう] は 、 あります=ある ！ | "(You) {ほう+が+いい+です should} {持った take} {手袋 gloves}." ...{はい Yes}, (I) {あります have} (them) {今日 today}!
 * wait .5
 コフィ> ありがとう 。 これ は 、 だれ が 書[か]きました=書く か 。 | {ありがとう Thank you}. {だれ+が Who} {書きました+か wrote} {これ this}?

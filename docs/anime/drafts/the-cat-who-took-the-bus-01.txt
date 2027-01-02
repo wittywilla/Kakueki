@@ -140,7 +140,7 @@ minato 226 shock hold,down hold=xn5kleek,l,100
 + xn5kcat 92 190 100
 * wait .6
 きく> おはよう ！ 今日[きょう] は 、 かご の 中[なか] に 何[なに] も ない よ 。 | {おはよう Good morning}! {今日 Today}, (there) {ない isn't} {何+も anything} {中+に in} the {かご basket}. | off
-[xn5kbus wide] Kiku holds up an empty basket. Sota has put his phone away. Chinatsu looks at the cat on the seat.
+[xn5kbus wide] Kiku holds up an empty basket. Sota is listening. Chinatsu looks at the cat on the seat.
 * noise none
 tomoe 84 happy hold,down hold=xn5kbasket,l,90
 + xn5kcat 194 148 90

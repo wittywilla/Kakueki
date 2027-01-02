@@ -26,7 +26,7 @@
 @ word ちなつ | Chinatsu, a name
 @ word きく | Kiku, a name
 @ word そうた | Sota, a name
-[xn5koffice wide time=evening] Thursday evening, in an office with a map on the wall. Sara smiles, and shakes her head about something. Chinatsu listens.
+[xn5koffice wide time=evening] Thursday evening, in an office with a map on the wall. Sara smiles about something. Chinatsu listens.
 * noise office
 + chair 96 190 100 back
 + chair 244 190 100 back

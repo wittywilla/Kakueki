@@ -22,6 +22,9 @@
 @ word うち | home
 @ word ねぎ | a leek
 @ word ちがう | wrong, different
+@ word 十一分[じゅういっぷん] | eleven minutes
+@ word 十八分[じゅうはっぷん] | eighteen minutes; the 18th minute
+@ word 運転手[うんてんしゅ]さん | a driver
 @ word 橋[はし] | a bridge
 @ word 痛[いた]くて | hurts, and so
 @ word どちら | which (of two); also a polite "where"
@@ -56,7 +59,7 @@ minato 254 sweat
 きく> バス 、 今日[きょう] は 、 海[うみ] だ よ 。 一緒[いっしょ] に 行[い]こう=行く 。 | {バス Bus}, (it) {だ is} the {海 sea} {今日 today}. {行こう Let's go} {一緒+に together}.
 * sound cat-meow
 * wait .5
-[xn5kpass close] The bridge after the hospital. Two buses pass each other, and for one second, they're side by side. In one window, there's the cat. In the other one, there's Matsumoto.
+[xn5kpass close] The bridge over the river. Two buses pass each other, and for one second, they're side by side. In one window, there's the cat. In the other one, there's Matsumoto.
 * noise motor
 * wait .6
 松本> … バス ！ ！ | ...{バス Bus}!! | off
