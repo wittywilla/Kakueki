@@ -4,7 +4,7 @@ const q = (id, place, title, en, icon, endings, about) => ({ id, place, page: `#
 export const OUTINGS = [
   q('k-desk', 'karaoke', '部屋[へや]に 入[はい]るまで', 'A room, please', '室', {
     friends: ['みんなで 出発[しゅっぱつ]', 'All aboard the song room', 'cheer', 'Everyone found the right door. Nobody sang to strangers.'],
-    solo: ['ひとり、 満員[まんいん]', 'A full house of one', 'proud', 'No queue, no requests, and the applause is excellent.'],
+    solo: ['ひとり、 満員[まんいん]', 'A full house of one', 'proud', 'No waiting, no requests, and the applause is excellent.'],
     booked: ['予約[よやく]どおり', 'Right on time', 'conductor', 'You called, you came, and the room was waiting.'],
   }, ['受付[うけつけ]から 部屋[へや]まで 、 一人[ひとり]で できますか 。', 'From the front desk to your room: how many, how long, and what to drink.']),
   q('k-remote', 'karaoke', 'リモコンを 使[つか]おう', 'Run the karaoke remote', '操', {
@@ -33,7 +33,7 @@ export const OUTINGS = [
     packed: ['荷物[にもつ]の 確認[かくにん]', 'Checked before packing', 'proud', 'You looked it up before you flew. Customs will be a short chat.'],
   }, ['ドラッグストア 、 薬局[やっきょく] 、 病院[びょういん] 。 何[なに]が 違[ちが]いますか 。', 'Drugstore, pharmacy or clinic: what each one does, and when to call for help.']),
   q('y-shelf', 'drugstore', '棚[たな]で 見[み]つけよう', 'Find it on the shelf', '棚', {
-    found: ['全部[ぜんぶ] 見[み]つけた', 'Found the lot', 'cheer', 'You read the signs like a local.'],
+    found: ['全部[ぜんぶ] 見[み]つけた', 'Found everything', 'cheer', 'You read the signs like a local.'],
     helped: ['聞[き]いて よかった', 'Glad you asked', 'happy', 'One question saved you ten minutes of shelves.'],
   }, ['買[か]い物[もの]の メモを 見[み]て 、 棚[たな]から 探[さが]します 。', 'A shopping list, the signs over the aisles, and shelves of everyday things.']),
   q('y-look', 'drugstore', '何[なに]を 探[さが]す ？', 'What to look for', '探', {
