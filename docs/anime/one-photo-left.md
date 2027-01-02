@@ -19,7 +19,7 @@ Mei has moved back to the town where she spent one year as a small child. She wo
 
 **The clue anyone can find:** every photo is taken from a meter off the ground. Nobody's face is in them because she couldn't reach. In episode 1, Mei has to crouch to match the first one, and doesn't think about it.
 
-**The turns:** 1 The shoes in the photo belong to somebody who says "You're late." 2 The baker's honest customer was "this tall". 3 The red bicycle has a name on it, rubbed away but for メ. 4 The empty platform isn't empty: there's a small shadow next to a tall one. 5 Mei sits down on the ground, sees what the photos see, and knows. 6 The last photo is taken by the one person who was always behind it.
+**The turns:** 1 The shoes in the photo belong to somebody who says "You're late." 2 The baker's honest customer was "this tall". 3 The red bicycle has a name on it, rubbed away but for メ. 4 The empty platform isn't empty: there's a small shadow next to a tall one. 5 Mei sits down on the ground, sees what the photos see, and knows. 6 The last photo is taken by somebody a meter tall, so everyone has to sit down.
 
 **Running jokes:** Grandpa says 知りません, badly. Yū has never once got the machine to work the first time. The same dog, or its grandchild, is in every photo. Everybody gives Mei bread.
 
@@ -36,3 +36,8 @@ Mei has moved back to the town where she spent one year as a small child. She wo
 - Mei is "she" and 26. She works for a company, from home. Grandpa is alive and well, and lives up the hill.
 - Mei's mother is fine, and lives abroad.
 - The photo numbers used: 1 the shoes (bakery), 7 the bread, 12 the bicycle, 18 the platform, 23 rain on a window.
+- Grandpa said 知りません once in each of episodes 1 to 5. In episode 6 it's Mei who says it.
+- Mei was four, and was measured on the post in April, August and December (`xn5cpostmarks`). Little Mei is `@ person komei`, voice M, and has the camera in both hands.
+- Yū opened the back of the camera for a second. It left a stripe of light in photo 24, which everybody likes.
+- The child from the train is Meg (メグ, `hina`, voice M), four, and Ms. Sumi's granddaughter. She comes every Sunday at five, and has the red bicycle now.
+- Photo 24: Koga, Ōta, Mei, Grandpa, the dog, Yū and Ms. Sumi, all sitting on the platform (`xn5cphframe` in front of them).

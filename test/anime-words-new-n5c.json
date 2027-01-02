@@ -9,12 +9,13 @@
     "door": "xn5czoopath xn5czoonight xn5cstaff xn5cstaffrain xn5cdoorrain xn5clionroom", "rain": "xn5cstaffrain xn5cdoorrain", "umbrella": "xn5craingirl xn5craingirleat xn5credumbrella", "map": "xn5czoomap", "suitcase": "xn5cleoback", "low table": "xn5clowtable", "mane": "xn5cleowave xn5cmane", "doors": "xn5cflats", "cardboard boxes": "xn5cboxes", "bear": "xn5cdrawbear", "rabbit": "xn5czoopath", "finger": "kid boss"
   },
   "one-photo-left": {
+    "camera": "xn5clegs xn5cfilmcam xn5ccounter xn5cphplatform",
     "table": "tabletop xn5clowroom",
     "dog": "xn5cphplatform xn5cphbread xn5cphbicycle xn5cphshoes xn5cphrain xn5cdog xn5cdogback",
-    "post": "xn5cgramproom xn5cpostmarks",
+    "post": "xn5cpostnow xn5cgramproom xn5cpostmarks",
     "boots": "xn5cbabyboots",
     "photo": "xn5cphotoshop xn5cspread xn5cphshoes xn5cphbread xn5cphbicycle xn5cphplatform xn5cphrain xn5cbakerfeet", "Mei": "mei komei",
-    "Grandpa": "jii xn5clowroom",
+    "Grandpa": "xn5cpostnow jii xn5clowroom",
     "glass": "xn5clowroom",
     "window": "xn5cgramproom xn5clowroom xn5cphrain xn5ccounter xn5cmeiroom xn5cphrain", "counter": "xn5cphotoshop xn5cbakery xn5cbakeryfloor",
     "platform": "xn5cspread xn5cphplatform xn5chalt xn5chaltfive xn5chaltnoon xn5chaltlow", "sign": "xn5cphplatform", "train": "xn5ctrain xn5ctrainopen", "doors": "xn5ctrainopen", "clock": "xn5chalt xn5chaltfive xn5chaltnoon", "track": "xn5chalt xn5chaltfive", "uniform": "station", "child": "hina", "rain": "xn5cgramproom xn5clowroom xn5cspread xn5cphrain", "apron": "xn5cphshoes xn5cbakerfeet", "bag": "xn5cbreadbag", "desk": "xn5cmeiroom", "bicycle": "xn5credbike xn5cgreenbike xn5cphbicycle xn5cspread xn5cnameplate", "wheels": "xn5cbikeshop xn5cphbicycle", "basket": "xn5cgreenbike", "shadows?": "xn5cphplatform xn5cshadowmei xn5cdot"
