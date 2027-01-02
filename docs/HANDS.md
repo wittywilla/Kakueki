@@ -13,11 +13,12 @@ tell('ring front', ja);                                      // what it shows, i
 
 - `tone` is a skin tone from 0 to 4. Use `toneFor()` so every tone gets its turn. Two people need two: `hand('promise front', { tone: 1, tone2: 3 })`.
 - `sleeve` is a colour from 0 to 4. `held` is the colour of what's in the hands. `flip: true` mirrors the picture, which turns a right hand into a left one.
+- Every hand has a thin light edge, `RIM`, so it stays clear on dark backgrounds. It can't be seen on light ones. Lines are darker on the two deepest skin tones.
 - A movement never starts by itself, and it stops after four rounds. With reduced motion on, only the numbered steps are shown.
 
 ## Names
 
-"front" is what someone facing the person sees, "own" is what the person sees of their own hand, and "back" is the back of the hand.
+"front" is what someone facing the person sees, "own" is what the person sees of their own hand, and "back" is the back of the hand. The backs of fists are seen from a little above, so the knuckles show.
 
 | Name | What it is |
 |---|---|
