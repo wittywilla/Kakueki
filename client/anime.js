@@ -3,7 +3,7 @@ import { stampSpot } from './press.js';
 import { h, fill, go, S, $app, send, card, record, known, jp, speak, hush, sayBtn, sheet as openSheet, toast, dayId, shuffle, muted, silent, speedBtn, pace } from './core.js';
 import { choose, placeIn, putPlace, sendNow } from './watched.js';
 import { takeStart } from './anime-library.js';
-import { endScreen } from './anime-end.js';
+import { endScreen } from './anime-end.js'; import { studioLogo } from './anime-studio.js'; import { featured, creditPages, readings } from './anime-credits.js';
 import { plain, parseTokens } from './text.js';
 import { parseStories, litTogether } from './story-text.js';
 import { ANIME } from './anime-list.js';
@@ -40,6 +40,11 @@ export function titleCard(series, people) {
   const cast = [...new Set(Object.values(people || {}).map(c => c.figure).filter(Boolean))], k = cast.length > 6 ? .46 : .52, parade = h('div.tvparade', { 'aria-hidden': 'true' }), long = Math.max(8, plain(series.title).length);
   parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${cast.length === 1 ? 170 : 42 + i * 222 / Math.max(1, cast.length - 1)} 196) scale(${k})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join(''));
   return [parade, h('div', h('h1', { lang: 'ja', style: `--f:${Math.min(6, 62 / long).toFixed(2)}` }, jp(series.title)), h('small.tv-en', series.en))];
+}
+// The train of the end credits: everybody has a window of their own.
+export function creditTrain(people) {
+  const n = people.length, w = Math.min(64, 300 / n), x0 = 170 - n * w / 2, k = Math.min(.5, w / 110);
+  return `<rect x="-60" y="-60" width="460" height="320" fill="#26325C"/><g fill="#FFF6E2"><circle cx="30" cy="22" r="1.400"/><circle cx="120" cy="12" r="1"/><circle cx="222" cy="26" r="1.400"/><circle cx="312" cy="14" r="1.100"/></g><path d="M-60 178H400V260H-60Z" fill="#1B2447"/><path d="M-60 183H400" stroke="#FFC95C" stroke-width="2.500"/><g class="tvtrain"><rect x="${x0 - 14}" y="128" width="${n * w + 28}" height="50" rx="13" fill="#F9AE57" stroke="#4A353B" stroke-width="2.500"/><path d="M${x0 - 13} 166H${x0 + n * w + 13}V167Q${x0 + n * w + 13} 177 ${x0 + n * w + 3} 177H${x0 - 3}Q${x0 - 13} 177 ${x0 - 13} 167Z" fill="#FFF6E2"/>${people.map((p, i) => { const cx = x0 + (i + .5) * w; if (!p.figure) return `<rect x="${cx - w / 2 + 3}" y="133" width="${w - 6}" height="31" rx="6" fill="#7FB2D6" stroke="#4A353B" stroke-width="2"/><text x="${cx}" y="155" font-size="17" font-weight="800" text-anchor="middle" fill="#1B2447" style="font-family:inherit">${[...p.ja][0]}</text>`; const f = fig1(p.figure, 0, 'happy', { face: 1 }, 'wide'), b = headOf(f), size = Math.min(k, 27 / (b.bottom - b.top)); return `<clipPath id="tvw${i}"><rect x="${cx - w / 2 + 3}" y="133" width="${w - 6}" height="31" rx="6"/></clipPath><rect x="${cx - w / 2 + 3}" y="133" width="${w - 6}" height="31" rx="6" fill="#FFE6A3"/><g clip-path="url(#tvw${i})"><g class="tvhop" style="--n:${i}"><g transform="translate(${cx - ((b.left + b.right) / 2 - f.at) * size} ${163 - (b.bottom - f.g) * size}) scale(${size})">${drawn(f)}</g></g></g><rect x="${cx - w / 2 + 3}" y="133" width="${w - 6}" height="31" rx="6" fill="none" stroke="#4A353B" stroke-width="2"/>`; }).join('')}</g>`;
 }
 export function mouths(src) {
   const out = []; for (const t of parseTokens(src)) { if (t.punct) { if (/[、。！？!?…]/.test(t.surface)) out.push('-'); continue; }
@@ -213,7 +218,7 @@ export async function watchAnime(id) {
   // ---------- Switching on, the studio and the title ----------
   async function titles(me, studio) {
     const skip = h('button.tvskip', { type: 'button', onclick: () => { skipped = true; } }, T('skip')); let skipped = false, over = false; const until = async ms => { for (let t = 0; t < ms && !skipped && !over && me === token; t += 80) await wait(80); }, show = (...x) => fill(cardBox, ...x, skip);
-    if (studio) { cardBox.className = 'tvcard c-studio'; show(h('div', h('span.tvlogo', { 'aria-hidden': 'true' }), h('p', { lang: 'ja' }, jp(series.studio.jp)), h('small.tv-en', series.studio.en + ' presents'))); await until(2000); fill(cardBox); cardBox.className = 'tvcard'; return; }
+    if (studio) { const logo = studioLogo(series); cardBox.className = 'tvcard c-studio'; show(logo.box); logo.sounds(() => me === token && !skipped); await until(still() ? 2200 : logo.ms); fill(cardBox); cardBox.className = 'tvcard'; return; }
     onScreen(''); // the clock would stand on somebody's feet
     caption(null); // so would the last line, under the title
     if (me === token) {
@@ -222,6 +227,13 @@ export async function watchAnime(id) {
     if (me === token) { cardBox.className = 'tvcard c-episode'; skipped = false; show(h('div', h('small', T('episode', m.number ?? a.n)), h('h2', { lang: 'ja' }, jp(m.title)), h('small.tv-en', m.en))); await until(2600); }
     if (song) { song.onended = null; song.pause(); } fill(cardBox); cardBox.className = 'tvcard'; if (me === token) onScreen(clock);
   }
+  // The people of the episode ride past in a train while their names go by.
+  async function credits(me) {
+    const people = featured(m, reel.filter(x => !x.recap && !x.ahead)); if (!people.length) return; let skipped = false; const skip = h('button.btn', { type: 'button', onclick: () => { skipped = true; } }, T('skipcredits')), ride = h('div.tvparade.tvride', { 'aria-hidden': 'true' }), box = h('div.tvrolls');
+    ride.innerHTML = svg(creditTrain(people)); caption(null); onScreen(''); cardBox.className = 'tvcard c-credits'; fill(cardBox, ride, box); fill(sub, h('div.row.tvskipbar', skip)); describe(...pair('credits')); sfx('jingle');
+    for (const p of creditPages(m, people, a.id, readings(m, reel), screen.clientWidth < 380, screen.clientWidth < 250)) { fill(box, p.el); for (let t = 0; t < p.ms && !skipped && me === token; t += 80) await wait(80); if (skipped || me !== token) break; }
+    if (me === token) fill(sub);
+  }
   async function power(from) {
     if (on) return; on = true; done = false; start.hidden = true; lamp.rename('off'); tv.classList.add('tv-lit'); describe(`${series.en}. ${m.en}.`, `${series.title} 。 ${m.title} 。`); const me = ++token; playing = true; showPlay(); wake();
     if (series.theme && !song) { song = new Audio(`/anime/themes/${series.theme}.mp3`); song.volume = .8; if (!muted()) song.play().then(() => song.pause(), () => {}); } // started by the tap, which phones insist on
@@ -229,7 +241,7 @@ export async function watchAnime(id) {
   }
   function off() { pause(); song?.pause(); on = false; done = false; replay = null; osd.textContent = ''; resumeB(); fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; tv.classList.remove('tv-lit'); screen.classList.add('off'); start.hidden = false; lamp.rename('on'); describe(...pair('isoff')); }
   // ---------- Ponkotsu's quiz show: what happened, and why ----------
-  const ends = m.asks.filter(x => !x.now); let wrong = 0;
+  const ends = m.asks.filter(x => !x.now); let wrong = 0, credited = false;
   const host = (lcd, mood, arms = 'hip up') => { const f = fig1('ponkotsu', 170, mood, { face: 1, a: arms, lcd }, 'wide'); world.innerHTML = svg(room('stage', true) + `<g transform="translate(170 192)"><g class="tvpose">${drawn(f)}</g></g>`); world.className = 'tvworld'; shown = -1; light(); weather(); describe(...pair('host')); };
   // The answer you tap is read out in Ponkotsu's voice, just after the buzzer. Moving on stops it.
   let telling; const quietNow = () => { clearTimeout(telling); hush(); }, tellIt = (t, b) => { quietNow(); telling = setTimeout(() => { if (b.isConnected && location.hash === here) speak(plain(t), { role: 'P', quiet: true }); }, 450); };
@@ -242,6 +254,7 @@ export async function watchAnime(id) {
   }
   function again(mark, back) { const s = reel.findIndex(x => x.steps.some(t => t.t === 'mark' && t.id === mark)); if (s < 0) return back(); const steps = reel[s].steps, i = steps.findIndex(t => t.t === 'mark' && t.id === mark); let k = i, n = 0; while (k < steps.length && n < 2) { if (spoken(steps[k])) { if (steps[k].t === 'talk') break; n++; } k++; } const whole = reel; jump(s, i); reel = whole; replay = { s, i: k, back }; play(); }
   async function finish() {
+    const me = token; if (!credited) { credited = true; fill(sub); await credits(me); if (me !== token || !on || location.hash !== here) return; }
     const end = endOf(), e = m.endings?.find(x => x.end === end), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10); done = true; sfx(end === 'oops' ? 'melody' : 'win');
     cardBox.className = 'tvcard c-ending c-' + end; fill(cardBox, h('div', h('span.tvstamp', { lang: 'ja' }, end === 'oops' ? '珍' : '良'), h('h2', { lang: 'ja' }, jp(e?.jp || m.title)), h('small', T(end === 'good' || end === 'oops' ? end : 'end'), h('span.tv-en', `: ${e?.en || m.en}`))));
     const other = m.endings && !seen(a)[end === 'good' ? 'oops' : 'good'], rewatch = (s, i) => { fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; done = false; jump(s, i); play(); }, firstAsk = base.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).find(x => x[2].t === 'talk');
