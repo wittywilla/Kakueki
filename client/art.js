@@ -6,6 +6,13 @@ const e = (x, y, a, b, f, more = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" 
 const p = (d, f = 'none', more = '') => `<path d="${d}" fill="${f}" ${more}/>`;
 const ln = (d, s, w = 2) => p(d, 'none', `stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
 const t = (x, y, s, f, size = 14, more = '') => `<text x="${x}" y="${y}" fill="${f}" font-size="${size}" font-weight="600" text-anchor="middle" font-family="Hiragino Sans,Noto Sans JP,Yu Gothic UI,sans-serif" ${more}>${s}</text>`;
+// Words painted on something curved, such as the arch over a gate. Each letter sits on the curve and tilts with it.
+// x, y: where the baseline is in the middle. drop: how much lower the sign is at its ends than in the middle (negative for one that sags). half: from the middle to an end. gap: room between letters, in letters.
+// For a straight sign that hangs at an angle, turn the sign and its words together in one <g> instead.
+export const bent = (x, y, size, words, { drop, half, gap = 1.06, fill = '#2A2433', more = '', font = 'Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif' }) => {
+  const all = [...words], wide = c => /[ -~｡-ﾟ]/.test(c) ? .58 : 1, total = all.reduce((n, c) => n + wide(c), 0) * size * gap; let at = -total / 2; const n2 = v => +v.toFixed(2);
+  return `<g fill="${fill}" font-size="${size}" font-weight="700" text-anchor="middle" font-family="${font}" ${more}>${all.map(c => { const w = wide(c) * size * gap, d = at + w / 2; at += w; return `<text transform="translate(${n2(x + d)} ${n2(y + drop * (d / half) ** 2)}) rotate(${n2(Math.atan(2 * drop * d / half ** 2) * 180 / Math.PI)})">${c}</text>`; }).join('')}</g>`;
+};
 const bottle = (body, cap, label) => r(19, 5, 10, 6, cap, 2) + p('M18 11h12l3 8v20a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4V19z', body) + r(15, 23, 18, 11, label);
 const veg = (x, col, rot) => `<g transform="rotate(${rot} ${x} 26)">${p(`M${x - 5} 16h10l-4 27q-1 2-2 0z`, col)}${p(`M${x} 16q-7-9-4-11q3 1 4 6q1-6 4-6q3 3-4 11z`, '#4FA05A')}</g>`;
 const ICON = {
