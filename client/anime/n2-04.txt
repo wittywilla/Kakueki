@@ -3,7 +3,7 @@
 @ series section-chief-penda-works-late 4
 @ subtitles off
 @ about A memo arrives with no name on it and a lot of polite words in it. Penda thinks it's wonderful news. Ponkotsu can translate office language into plain Japanese, and nobody has asked it to yet.
-@ stamp hexagon thick #2B3A67 #B3352B | ご参考まで | PLAIN WORDS, PLEASE | robot 36 46 110; papers 70 54 70 ink=2
+@ stamp hexagon thick #2B3A67 #B3352B | ご参考まで | PLAIN WORDS, PLEASE | robot 34 45 135; paper 70 43 125 ink=2 text=？
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
@@ -62,12 +62,12 @@
 ken 20 happy from=left by=walk
 ken 60 plain
 * wait .6
-青木> … 何[なん] だ 、 これ 。 | ...What's this?
+青木> … 何[なん] だ 、 これ 。 | ...{何+だ What's} {これ this}?
 * sound door-open
-penda 292 sleepy from=right by=walk hold=bag,l
-ペン田> おはよう 。 何[なん] だ 、 それ は 。 | Morning. What's that?
+penda 292 sleepy from=right by=walk hold=n2case,l
+ペン田> おはよう 。 何[なん] だ 、 それ は 。 | {おはよう Morning}. {何 What's} {それ that}?
 ken puzzled
-青木> 机[つくえ] に 、 置[お]いて=置く ありました=ある 。 差出人[さしだしにん] の 名前[なまえ] が 、 ありません=ある 。 | It was on the desk. There's no name to say who it's from.
+青木> 机[つくえ] に 、 置[お]いて=置く ありました=ある 。 差出人[さしだしにん] の 名前[なまえ] が 、 ありません=ある 。 | It was on {机 the desk}. There's {ありません no} {名前 name} to say {差出人 who it's from}.
 * wait .6
 * titles
 % ご参考[さんこう] まで | For Your Information
@@ -75,24 +75,24 @@ ken puzzled
 + n2fyi 170 100 150
 * sound paper
 * mark memo
-青木> 「 ご参考[さんこう] まで 」 。 … 「 遺失物係[いしつぶつがかり] に つきまして=つく は 、 発展的[はってんてき] 解消[かいしょう] を 含[ふく]め=含める 、 体制[たいせい] を 見直[みなお]す 運[はこ]び と なりました=なる 」 。 | "For your information." ..."With regard to Lost Property, it has come about that the structure will be reviewed, up to and including a progressive dissolution." | off
+青木> 「 ご参考[さんこう] まで 」 。 … 「 遺失物係[いしつぶつがかり] に つきまして=つく は 、 発展的[はってんてき] 解消[かいしょう] を 含[ふく]め=含める 、 体制[たいせい] を 見直[みなお]す 運[はこ]び と なりました=なる 」 。 | "{ご参考+まで For your information}." ..."{に+つきまして+は With regard to} {遺失物係 Lost Property}, it has {運び+と+なりました come about} that {体制 the structure} will be {見直す reviewed}, {含め up to and including} a {発展的 progressive} {解消 dissolution}." | off
 [lostoffice mid] Penda and Aoki on either side of the sheet. Penda's eyebrows are slowly rising.
 * noise office
 ken 92 puzzled hold=paper,both
 penda 246 plain
-ペン田> … 今[いま] 、 「 発展[はってん] 」 と 言[い]った=言う か 。 | ...Did you just say "progress"?
-青木> 言[い]いました=言う けど … 。 | I did, but...
+ペン田> … 今[いま] 、 「 発展[はってん] 」 と 言[い]った=言う か 。 | ...Did you {今 just} {言った say} "{発展 progress}"?
+青木> 言[い]いました=言う けど … 。 | {言いました I did}, {けど but}...
 * wait .6
 penda love
 * sound sparkle
-ペン田> ついに 、 来[き]た=来る か 。 十四年[じゅうよねん] 、 待[ま]った=待つ かい が あった=ある 。 | So it's finally come. Fourteen years, and it was worth the wait.
+ペン田> ついに 、 来[き]た=来る か 。 十四年[じゅうよねん] 、 待[ま]った=待つ かい が あった=ある 。 | So it's {ついに finally} {来た come}. {十四年 Fourteen years}, and it was {かい+が+あった worth} {待った the wait}.
 ken sweat
-青木> あの 、 係長[かかりちょう] 。 「 解消[かいしょう] 」 が 、 ついて=つく います=いる 。 | Um, Chief. There's a "dissolution" on the end.
+青木> あの 、 係長[かかりちょう] 。 「 解消[かいしょう] 」 が 、 ついて=つく います=いる 。 | {あの Um}, {係長 Chief}. There's a "{解消 dissolution}" on the end.
 penda proud
-ペン田> 悩[なや]み が 解消[かいしょう] する 。 いい こと じゃ ない=ある か 。 | It dissolves our troubles. What's wrong with that?
-ペン田> それに 、 ここ を 見[み]ろ=見る 。 「 見直[みなお]す 」 と ある 。 やっと 、 私[わたし]たち は 見直[みなお]された=見直す ん だ 。 | And look here. It says "review". They've finally seen us in a better light.
+ペン田> 悩[なや]み が 解消[かいしょう] する 。 いい こと じゃ ない=ある か 。 | It {解消 dissolves} our {悩み troubles}. What's wrong with that?
+ペン田> それに 、 ここ を 見[み]ろ=見る 。 「 見直[みなお]す 」 と ある 。 やっと 、 私[わたし]たち は 見直[みなお]された=見直す ん だ 。 | {それに And} {見ろ look} {ここ here}. It says "{見直す review}". They've {やっと finally} {見直された seen} {私たち us} in a better light.
 ken puzzled
-青木> その 「 見直[みなお]す 」 です か ね … 。 | I'm not sure it's that kind of review...
+青木> その 「 見直[みなお]す 」 です か ね … 。 | I'm not sure it's {その that} kind of {見直す review}...
 * wait .6
 [lostoffice wide cut=fade] Penda holds a ruler up against the bare wall. They've already worked out where the sun will come in.
 * clock 9:15
@@ -100,80 +100,80 @@ penda 236 happy face=1 down,out hold=ruler,r
 ken 84 sweat
 + n2window 300 88 90 back id=dream
 * sound kettle
-ペン田> まず は 、 窓[まど] だ 。 ここ に 、 窓[まど] を つけて=つける もらう 。 | First, a window. We'll have one put in right here.
-青木> ここ 、 地下[ちか] です よ 。 | We're in the basement.
+ペン田> まず は 、 窓[まど] だ 。 ここ に 、 窓[まど] を つけて=つける もらう 。 | {まず First}, {窓 a window}. We'll {つけて+もらう have one put in} right {ここ here}.
+青木> ここ 、 地下[ちか] です よ 。 | We're in {地下 the basement}.
 * wait .8
 * hide dream
 * sound pop
 penda puzzled
-ペン田> … では 、 窓[まど] の 絵[え] を 。 | ...Then a picture of a window.
+ペン田> … では 、 窓[まど] の 絵[え] を 。 | ...{では Then} {絵 a picture} of {窓 a window}.
 * wait .6
 ken plain
-青木> 係長[かかりちょう] 。 一度[いちど] 、 ちゃんと 調[しら]べた=調べる ほう が いい と 思[おも]います=思う 。 | Chief, I think we ought to look into this properly first.
+青木> 係長[かかりちょう] 。 一度[いちど] 、 ちゃんと 調[しら]べた=調べる ほう が いい と 思[おも]います=思う 。 | {係長 Chief}, I {思います think} we {ほう+が+いい ought to} {調べた look into} this {ちゃんと properly} {一度 first}.
 % 翻訳[ほんやく] 機能[きのう] | The Translator
 [lostoffice mid] Ponkotsu rolls in between them, its eye already lit.
 ken 62 plain
 penda 284 plain
 ponkotsu 172 proud from=left by=slide
 * sound robot-beep
-ポンコツ3号> ピッ 。 社内[しゃない] 文書[ぶんしょ] の 翻訳[ほんやく] 機能[きのう] が 、 あります=ある 。 | Beep. I have a function for translating company documents.
-青木> 何[なん] 語[ご] から 、 何[なん] 語[ご] に ？ | From what language into what?
+ポンコツ3号> ピッ 。 社内[しゃない] 文書[ぶんしょ] の 翻訳[ほんやく] 機能[きのう] が 、 あります=ある 。 | {ピッ Beep}. I {あります have} {機能 a function} for {翻訳 translating} {社内 company} {文書 documents}.
+青木> 何[なん] 語[ご] から 、 何[なん] 語[ご] に ？ | {から From} {何+語 what language} {に into} what?
 * wait .5
 ponkotsu happy
-ポンコツ3号> 丁寧[ていねい] な 日本語[にほんご] から 、 本当[ほんとう] の 日本語[にほんご] に 、 です 。 | From polite Japanese into real Japanese.
+ポンコツ3号> 丁寧[ていねい] な 日本語[にほんご] から 、 本当[ほんとう] の 日本語[にほんご] に 、 です 。 | {から From} {丁寧 polite} {日本語 Japanese} {に into} {本当 real} Japanese.
 * react ken surprised
 [tabletop close] A strip of paper with polite words on the left and short ones on the right.
 + n2slip 170 96 160
 * sound paper
 * wait .8
 * mark slip
-ポンコツ3号> 「 前向[まえむ]き に 検討[けんとう] します=する 」 は 、 「 やりません=やる 」 。 | "We'll give it positive consideration" means "We won't do it." | off
-ポンコツ3号> 「 一度[いちど] 、 持[も]ち帰[かえ]ります=持ち帰る 」 は 、 「 忘[わす]れます=忘れる 」 です 。 | "Let me take that back to the office" means "I'm going to forget this." | off
+ポンコツ3号> 「 前向[まえむ]き に 検討[けんとう] します=する 」 は 、 「 やりません=やる 」 。 | "We'll give it {前向き+に positive} {検討+します consideration}" means "We {やりません won't do it}." | off
+ポンコツ3号> 「 一度[いちど] 、 持[も]ち帰[かえ]ります=持ち帰る 」 は 、 「 忘[わす]れます=忘れる 」 です 。 | "Let me {持ち帰ります take that back} to the office" means "I'm going to {忘れます forget} this." | off
 [lostoffice mid] Aoki is impressed. Penda has gone rather quiet.
 ken 62 puzzled
 penda 284 sweat
 ponkotsu 172 proud
-青木> じゃあ 、 「 善処[ぜんしょ] します=する 」 は ？ | Then what about "We'll deal with it as appropriate"?
-ポンコツ3号> 「 今[いま] 、 初[はじ]めて 聞[き]きました=聞く 」 です 。 | "This is the first I've heard of it."
+青木> じゃあ 、 「 善処[ぜんしょ] します=する 」 は ？ | {じゃあ Then} what about "We'll {善処+します deal with it as appropriate}"?
+ポンコツ3号> 「 今[いま] 、 初[はじ]めて 聞[き]きました=聞く 」 です 。 | "This is {初めて the first} I've {聞きました heard} of it."
 ken laugh
-青木> すごい 。 全部[ぜんぶ] 、 合[あ]って=合う います=いる 。 | Wow. Those are all correct.
-ペン田> … 待[ま]て=待つ 。 窓[まど] の 件[けん] は 、 八年前[はちねんまえ] から 「 前向[まえむ]き に 検討[けんとう] 」 されて=する いる ぞ 。 | ...Wait. They've been giving my window "positive consideration" for eight years.
+青木> すごい 。 全部[ぜんぶ] 、 合[あ]って=合う います=いる 。 | {すごい Wow}. Those are {全部 all} {合って+います correct}.
+ペン田> … 待[ま]て=待つ 。 窓[まど] の 件[けん] は 、 八年前[はちねんまえ] から 「 前向[まえむ]き に 検討[けんとう] 」 されて=する いる ぞ 。 | ...{待て Wait}. They've been giving my {窓 window} "{前向き+に positive} {検討 consideration}" {八年前+から for eight years}.
 * sound record-scratch
 * wait 1
 ken sweat
-青木> … その 紙[かみ] 、 翻訳[ほんやく] して=する もらいましょう=もらう 。 | ...Let's have it translate that sheet.
+青木> … その 紙[かみ] 、 翻訳[ほんやく] して=する もらいましょう=もらう 。 | ...Let's {翻訳+して+もらいましょう have it translate} {その that} {紙 sheet}.
 * wait .5
 ponkotsu puzzled
-ポンコツ3号> ピッ 。 読[よ]み取[と]り中[ちゅう] 。 … 読[よ]み取[と]り中[ちゅう] 。 | Beep. Reading. ...Still reading.
+ポンコツ3号> ピッ 。 読[よ]み取[と]り中[ちゅう] 。 … 読[よ]み取[と]り中[ちゅう] 。 | {ピッ Beep}. {読み取り中 Reading}. ...Still reading.
 * sound clock-tick
 * wait 1.2
 ponkotsu sad
-ポンコツ3号> … この 翻訳[ほんやく] は 、 おすすめ しません=する 。 | ...I don't recommend this translation.
+ポンコツ3号> … この 翻訳[ほんやく] は 、 おすすめ しません=する 。 | ...I {おすすめ+しません don't recommend} {この this} {翻訳 translation}.
 * wait 1
 [lostoffice mid cut=fade] Before anybody can ask why, Ōgami looks in through the doorway.
 + doorway 92 250 150 back
 boss 92 sweat specs=up
 ken 250 plain
 * sound knock
-大神> … 例[れい] の 紙[かみ] は 、 もう 読[よ]んだ=読む かね 。 | ...That sheet of paper. Have you read it yet?
-青木> 部長[ぶちょう] 。 はい 、 たった 今[いま] 。 | Oh, sir. Yes, just now.
+大神> … 例[れい] の 紙[かみ] は 、 もう 読[よ]んだ=読む かね 。 | ...That {紙 sheet of paper}. Have you {読んだ read} it {もう yet}?
+青木> 部長[ぶちょう] 。 はい 、 たった 今[いま] 。 | Oh, {部長 sir}. {はい Yes}, {たった+今 just now}.
 * wait .6
 * camera in to=boss zoom=1.6 in=.8
-?> 大神 | そう か 。 … 何[なに]か 、 わからない=わかる ところ でも あった=ある かね 。 | I see. ...Was there anything in it that wasn't clear? | 青木
-- right | 恐[おそ]れ入[い]ります=恐れ入る が 、 「 発展的[はってんてき] 解消[かいしょう] 」 と は 、 具体的[ぐたいてき] に どう いう こと でしょうか 。 | I'm sorry to ask, but what does "progressive dissolution" mean, exactly?
-- near | 恐[おそ]れ入[い]ります=恐れ入る が 、 「 発展的[はってんてき] 解消[かいしょう] 」 の 意味[いみ] は 、 部長[ぶちょう] も おわかり でしょうか 。 | I'm sorry to ask, but do you understand what "progressive dissolution" means, sir? | … 私[わたし] の 国語[こくご] の 力[ちから] を 、 心配[しんぱい] して=する いる の か 。 | ...Are you worried about my reading ability?
-- wrong | いいえ 。 いい お知[し]らせ で 、 係長[かかりちょう] が とても 喜[よろこ]んで=喜ぶ います=いる 。 | No, sir. It's good news, and the chief's delighted. | … 喜[よろこ]んで=喜ぶ 、 いる 。 そう か … 。 それ は … 困[こま]った=困る な 。 | ...Delighted. I see... Oh dear. That's... Oh dear.
+?> 大神 | そう か 。 … 何[なに]か 、 わからない=わかる ところ でも あった=ある かね 。 | {そう+か I see}. ...Was there {何か anything} in it that {わからない wasn't clear}? | 青木
+- right | 恐[おそ]れ入[い]ります=恐れ入る が 、 「 発展的[はってんてき] 解消[かいしょう] 」 と は 、 具体的[ぐたいてき] に どう いう こと でしょうか 。 | {恐れ入ります+が I'm sorry to ask, but} {どう+いう+こと what} does "{発展的 progressive} {解消 dissolution}" mean, {具体的+に exactly}?
+- near | 恐[おそ]れ入[い]ります=恐れ入る が 、 「 発展的[はってんてき] 解消[かいしょう] 」 の 意味[いみ] は 、 部長[ぶちょう] も おわかり でしょうか 。 | {恐れ入ります+が I'm sorry to ask, but} do you {おわかり understand} what "{発展的 progressive} {解消 dissolution}" {意味 means}, {部長 sir}? | … 私[わたし] の 国語[こくご] の 力[ちから] を 、 心配[しんぱい] して=する いる の か 。 | ...Are you {心配+して+いる worried} about {私+の my} {国語 reading} {力 ability}?
+- wrong | いいえ 。 いい お知[し]らせ で 、 係長[かかりちょう] が とても 喜[よろこ]んで=喜ぶ います=いる 。 | {いいえ No}, sir. It's {いい good} {お知らせ news}, and {係長 the chief's} {喜んで+います delighted}. | … 喜[よろこ]んで=喜ぶ 、 いる 。 そう か … 。 それ は … 困[こま]った=困る な 。 | ...{喜んで+いる Delighted}. {そう+か I see}... {困った Oh dear}. {それ That's}... Oh dear.
 [lostoffice mid] Ōgami opens his mouth, closes it again, and looks at the floor.
 + doorway 92 250 150 back
 boss 92 sad specs=up
 ken 250 puzzled
 * wait 1
-大神> … それ は 、 私[わたし] の 口[くち] から は 、 言[い]いかねる=言う 。 | ...That's something I can't quite bring myself to say.
+大神> … それ は 、 私[わたし] の 口[くち] から は 、 言[い]いかねる=言う 。 | ...{それ That's} something I {言いかねる can't quite bring myself to say}.
 * mark kaneru
 * wait .8
-大神> 金曜[きんよう] の 説明会[せつめいかい] に 、 来[き]て=来る くれれば=くれる よかった=いい ん だ が 。 | If only you'd come to the meeting on Friday.
+大神> 金曜[きんよう] の 説明会[せつめいかい] に 、 来[き]て=来る くれれば=くれる よかった=いい ん だ が 。 | If only you'd {来て+くれれば come} to {説明会 the meeting} on {金曜 Friday}.
 ken shock
-青木> 説明会[せつめいかい] ？ | What meeting?
+青木> 説明会[せつめいかい] ？ | What {説明会 meeting}?
 * wait .6
 boss offL by=walk
 * sound footsteps
@@ -183,29 +183,29 @@ boss offL by=walk
 * noise office
 maimai 176 happy from=right by=slide in=4
 * wait .6
-マイマイ> 急行便[きゅうこうびん] でーす=です 。 | Express deliveryyy!
+マイマイ> 急行便[きゅうこうびん] でーす=です 。 | {急行便 Express} deliveryyy!
 ken 72 shock from=left by=run
-青木> マイマイ さん ！ それ 、 いつ 出[で]た=出る 手紙[てがみ] です か 。 | Maimai! When was that letter sent?
+青木> マイマイ さん ！ それ 、 いつ 出[で]た=出る 手紙[てがみ] です か 。 | {マイマイ Maimai}! {いつ When} was {それ that} {手紙 letter} {出た sent}?
 * wait .8
 maimai proud
-マイマイ> 水曜[すいよう] です 。 今回[こんかい] は 、 飛[と]ばしました=飛ばす よ 。 | Wednesday. I really flew this time.
+マイマイ> 水曜[すいよう] です 。 今回[こんかい] は 、 飛[と]ばしました=飛ばす よ 。 | {水曜 Wednesday}. I really {飛ばしました flew} {今回 this time}.
 [tabletop close] The invitation, close up. There's a date on it, and the date is last Friday.
 + n2invite 170 100 150
 * sound paper
 * wait .8
 * mark invite
-青木> 「 説明会[せつめいかい] の ご案内[あんない] 。 二月[にがつ] 十二日[じゅうににち] 、 十五時[じゅうごじ] 。 遺失物係[いしつぶつがかり] の 今後[こんご] に ついて=つく 」 … 。 | "Invitation to an explanatory meeting. February 12, 3 p.m. Regarding the future of Lost Property"... | off
+青木> 「 説明会[せつめいかい] の ご案内[あんない] 。 二月[にがつ] 十二日[じゅうににち] 、 十五時[じゅうごじ] 。 遺失物係[いしつぶつがかり] の 今後[こんご] に ついて=つく 」 … 。 | "{ご案内 Invitation} to {説明会 an explanatory meeting}. {二月 February} {十二日 12}, {十五時 3 p.m}. {に+ついて Regarding} {今後 the future} of {遺失物係 Lost Property}"... | off
 [corridor mid] Aoki looks at the sheet, and then at Maimai, who is waiting to be thanked.
 ken 92 sweat hold=paper,both
 maimai 250 happy
-青木> … 今日[きょう] は 、 十五日[じゅうごにち] です 。 | ...Today's the fifteenth.
+青木> … 今日[きょう] は 、 十五日[じゅうごにち] です 。 | ...{今日 Today's} {十五日 the fifteenth}.
 * wait 1
 maimai puzzled
-マイマイ> では 、 三日前[みっかまえ] なら 、 間[ま]に合[あ]って=間に合う いました=いる ね 。 | Then three days ago, I'd have been on time.
+マイマイ> では 、 三日前[みっかまえ] なら 、 間[ま]に合[あ]って=間に合う いました=いる ね 。 | {では Then} {三日前 three days ago}, I'd have been {間に合って on time}.
 * sound rimshot
 * wait .8
 maimai sad
-マイマイ> … 会議室[かいぎしつ] に 、 まだ 明[あ]かり が ついて=つく いました=いる 。 部長[ぶちょう] が お一人[ひとり] で 、 いす を 三[みっ]つ 、 並[なら]べて=並べる 。 | ...The light was still on in the meeting room when I went by. He was in there on his own. He'd put out three chairs.
+マイマイ> … 会議室[かいぎしつ] に 、 まだ 明[あ]かり が ついて=つく いました=いる 。 部長[ぶちょう] が お一人[ひとり] で 、 いす を 三[みっ]つ 、 並[なら]べて=並べる 。 | ...{明かり The light} was {まだ still} on in {会議室 the meeting room} when I went by. {部長 He} was in there {お一人+で on his own}. He'd {並べて put out} {三つ three} {いす chairs}.
 * wait 1.2
 ?? ペン田[だ] たち は 、 なぜ 説明会[せつめいかい] に 行[い]きません=行く でした か 。 | 案内[あんない] が 、 まだ 届[とど]いて=届く いなかった=いる から です 。 | 行[い]きたくなかった=行く から です 。 | 部長[ぶちょう] が 、 会議[かいぎ] を 中止[ちゅうし] した=する から です 。
 = invite | The invitation left on Wednesday for a meeting on Friday. It arrived on Monday, by express. | Why didn't Penda and Aoki go to the meeting?
@@ -215,24 +215,24 @@ maimai sad
 * noise office
 + desk 280 170 90
 + teabowl 280 146 26
-penda 176 puzzled
+penda 176 puzzled hip,hip
 ken 110 sad
 ponkotsu 40 sad face=-1
 * sound pour
-青木> 部長[ぶちょう] 、 いす を 三[みっ]つ 並[なら]べて=並べる 、 待[ま]って=待つ いた=いる そう です 。 | I hear he put out three chairs and waited.
-ペン田> 三[みっ]つ ？ | Three?
-青木> 係長[かかりちょう] と 、 私[わたし] と 、 ポンコツ の 分[ぶん] です 。 | One for you, one for me, and one for Ponkotsu.
+青木> 部長[ぶちょう] 、 いす を 三[みっ]つ 並[なら]べて=並べる 、 待[ま]って=待つ いた=いる そう です 。 | {そう I hear} {部長 he} {並べて put out} {三つ three} {いす chairs} and {待って+いた waited}.
+ペン田> 三[みっ]つ ？ | {三つ Three}?
+青木> 係長[かかりちょう] と 、 私[わたし] と 、 ポンコツ の 分[ぶん] です 。 | One for {係長 you}, one for {私 me}, and one for {ポンコツ Ponkotsu}.
 * wait .6
-ポンコツ3号> … 私[わたし] は 、 座[すわ]れません=座る 。 | ...I can't sit down.
+ポンコツ3号> … 私[わたし] は 、 座[すわ]れません=座る 。 | ...{私 I} {座れません can't sit down}.
 * wait 1
-penda plain
-ペン田> … ポンコツ 。 いい から 、 訳[やく]せ=訳す 。 | Ponkotsu. It's all right. Translate it.
+penda plain hip,hip
+ペン田> … ポンコツ 。 いい から 、 訳[やく]せ=訳す 。 | {ポンコツ Ponkotsu}. It's {いい all right}. {訳せ Translate} it.
 * wait 1
 ponkotsu sad
-ポンコツ3号> … 「 悲[かな]しい 翻訳[ほんやく] 」 です 。 よろしい です か 。 | ...It's a sad translation. Are you sure?
+ポンコツ3号> … 「 悲[かな]しい 翻訳[ほんやく] 」 です 。 よろしい です か 。 | ...It's a {悲しい sad} {翻訳 translation}. Are you {よろしい sure}?
 * wait .6
-penda proud
-ペン田> 私[わたし] は 、 忘[わす]れ物[もの] の 係長[かかりちょう] だ 。 悲[かな]しい 物[もの] に は 、 慣[な]れて=慣れる いる 。 | I'm the chief of Lost Property. I'm used to sad things.
+penda proud hip,hip
+ペン田> 私[わたし] は 、 忘[わす]れ物[もの] の 係長[かかりちょう] だ 。 悲[かな]しい 物[もの] に は 、 慣[な]れて=慣れる いる 。 | {私 I'm} {係長 the chief} of {忘れ物 Lost Property}. I'm {慣れて+いる used to} {悲しい sad} {物 things}.
 * wait .8
 * sound robot-beep
 [tabletop close] The strip of paper. On the left is the long, polite word. On the right are four short letters.
@@ -241,43 +241,43 @@ penda proud
 * sound paper
 * wait 2
 * mark sad
-ポンコツ3号> 三月[さんがつ] 三十一日[さんじゅういちにち] で 、 なくなります=なくなる 。 | It'll be gone on March 31. | off
+ポンコツ3号> 三月[さんがつ] 三十一日[さんじゅういちにち] で 、 なくなります=なくなる 。 | It'll be {なくなります gone} on {三月 March} {三十一日 31}. | off
 * wait 1.6
 [lostoffice close] Penda looks at it for a long time. Their face hardly changes.
 * noise none
 * sound clock-tick
 penda C plain
 * wait 2
-ペン田> … なるほど 。 短[みじか]い な 。 | ...I see. Nice and short.
-青木> ポンコツ … 。 ほか の 意味[いみ] は 、 ない=ある の ？ | Ponkotsu... Couldn't it mean something else? | off
-ポンコツ3号> … 三回[さんかい] 、 確[たし]かめました=確かめる 。 | ...I checked three times. | off
+ペン田> … なるほど 。 短[みじか]い な 。 | ...{なるほど I see}. Nice and {短い short}.
+青木> ポンコツ … 。 ほか の 意味[いみ] は 、 ない=ある の ？ | {ポンコツ Ponkotsu}... Couldn't it {意味 mean} {ほか something else}? | off
+ポンコツ3号> … 三回[さんかい] 、 確[たし]かめました=確かめる 。 | ...I {確かめました checked} {三回 three times}. | off
 * wait 1.2
 [lostoffice wide cut=fade time=evening] Evening. Penda stands looking at the stand full of umbrellas. Nobody has touched the tea.
 * clock 17:10
 + desk 290 170 90
 + teabowl 290 146 26
-penda 84 plain face=1
+penda 84 plain hip,hip face=1
 ken 236 sad from=right by=walk
-青木> 係長[かかりちょう] 。 お茶[ちゃ] 、 冷[さ]めました=冷める よ 。 | Chief. Your tea's gone cold.
-ペン田> … いつも の こと だ 。 | ...It always does.
+青木> 係長[かかりちょう] 。 お茶[ちゃ] 、 冷[さ]めました=冷める よ 。 | {係長 Chief}. Your {お茶 tea's} {冷めました gone cold}.
+ペン田> … いつも の こと だ 。 | ...It {いつも always} does.
 * wait .8
-ペン田> ちょうど いい 。 これ で 、 やっと 定時[ていじ] で 帰[かえ]れる=帰る 。 | It's just as well. I'll finally be able to leave on time.
+ペン田> ちょうど いい 。 これ で 、 やっと 定時[ていじ] で 帰[かえ]れる=帰る 。 | It's {ちょうど+いい just as well}. I'll {やっと finally} be {帰れる able to leave} {定時+で on time}.
 * wait 1
 * wait .6
 [lostoffice mid time=evening] Penda and Aoki, with the umbrellas between them.
 penda 240 sad
 ken 92 sad
 * camera in to=penda zoom=1.6 in=1
-?> ペン田 | 三百十二本[さんびゃくじゅうにほん] 。 … こいつら は 、 どう なる ん だろう な 。 | Three hundred and twelve of them. ...I wonder what'll become of this lot. | 青木
-- right | 全部[ぜんぶ] 返[かえ]さない=返す こと に は 、 終[お]われません=終わる よ 。 | We can't finish until every one of them has gone home.
-- near | 全部[ぜんぶ] 返[かえ]す まで も なく=ない 、 終[お]われます=終わる よ 。 | We can finish without needing to return them all. | … 返[かえ]す まで も ない=ある 、 か 。 そう か 。 | ...No need to return them. I see.
-- wrong | 次[つぎ] の 係[かかり] の こと を 、 考[かんが]えましょう=考える 。 | Let's think about which section we'll go to next. | … もう 、 次[つぎ] の 話[はなし] か 。 早[はや]い な 。 | ...On to the next thing already. That was quick.
+?> ペン田 | 三百十二本[さんびゃくじゅうにほん] 。 … こいつら は 、 どう なる ん だろう な 。 | {三百十二本 Three hundred and twelve} of them. ...I wonder {どう+なる what'll become} of {こいつら this lot}. | 青木
+- right | 全部[ぜんぶ] 返[かえ]さない=返す こと に は 、 終[お]われません=終わる よ 。 | We {終われません can't finish} {こと+に+は until} {全部 every one} of them has gone home.
+- near | 全部[ぜんぶ] 返[かえ]す まで も なく=ない 、 終[お]われます=終わる よ 。 | We {終われます can finish} {まで+も+なく without needing to} {返す return} them {全部 all}. | … 返[かえ]す まで も ない=ある 、 か 。 そう か 。 | ...{まで+も+ない No need to} {返す return} them. {そう+か I see}.
+- wrong | 次[つぎ] の 係[かかり] の こと を 、 考[かんが]えましょう=考える 。 | {考えましょう Let's think} about which {係 section} we'll go to {次 next}. | … もう 、 次[つぎ] の 話[はなし] か 。 早[はや]い な 。 | ...On to {次 the next thing} {もう already}. That was {早い quick}.
 &= before
 [station mid time=evening] The man in the cardigan, remembering.
 * noise none
 jii 250 plain
 ken 92 plain
-青木> 封筒[ふうとう] を 入[い]れた=入れる あと 、 深[ふか]く=深い 、 頭[あたま] を 下[さ]げて=下げる いた=いる … 。 | They put the envelope in, and then they bowed. Very deeply...
+青木> 封筒[ふうとう] を 入[い]れた=入れる あと 、 深[ふか]く=深い 、 頭[あたま] を 下[さ]げて=下げる いた=いる … 。 | They {入れた put} {封筒 the envelope} in, and {あと then} they {頭+を+下げて+いた bowed}. Very {深く deeply}...
 * wait .6
 [corridor wide time=evening] Ōgami in the corridor with a sheet of paper, looking for the glasses on his own head.
 * noise none
@@ -289,24 +289,24 @@ boss 190 puzzled chin,down hold=paper,r specs=up
 penda 240 shock
 ken 92 proud
 * wait .8
-ペン田> … 一本[いっぽん] 残[のこ]らず=残る 、 か 。 | ...Every last one?
-青木> 一本[いっぽん] 残[のこ]らず=残る 、 です 。 | Every last one.
+ペン田> … 一本[いっぽん] 残[のこ]らず=残る 、 か 。 | ...{一本+残らず Every last one}?
+青木> 一本[いっぽん] 残[のこ]らず=残る 、 です 。 | {一本+残らず Every last one}.
 * wait .5
 penda proud
 * sound sparkle
-ペン田> 残業[ざんぎょう] に なる ぞ 。 | That'll mean overtime.
+ペン田> 残業[ざんぎょう] に なる ぞ 。 | That'll mean {残業 overtime}.
 ken laugh
-青木> 知[し]って=知る ます 。 | I know.
+青木> 知[し]って=知る ます 。 | I {知って+ます know}.
 &= oops | 引[ひ]っ越[こ]し=引っ越す 先[さき] | Somewhere for Them to Go | 〜ないことには means nothing can happen until this does. 〜までもなく means there's no need to. Penda heard "leave them behind" and started making other plans.
 ^ 「 〜 ない こと に は 」 は 「 まず それ を しなければ 、 始[はじ]まらない 」 、 「 〜 まで も なく 」 は 「 する 必要[ひつよう] が ない 」 と いう 意味[いみ] です 。
 [lostoffice wide time=evening] Penda is trying to carry every umbrella home at once. Two of them have opened.
 penda 150 sweat front,front hold=n2umbrellas,both
 ken 270 shock
 * sound umbrella-open
-ペン田> うち に 、 全部[ぜんぶ] 入[はい]る だろう か 。 | I wonder if they'll all fit in my apartment.
+ペン田> うち に 、 全部[ぜんぶ] 入[はい]る だろう か 。 | I {だろう+か wonder} if they'll {全部 all} {入る fit in} {うち my apartment}.
 * wait .6
 ken sweat
-青木> 入[はい]りません=入る ！ … 返[かえ]しましょう=返す 。 持[も]ち主[ぬし] に 、 全部[ぜんぶ] 。 | They won't! ...Let's give them back. To their owners, all of them.
+青木> 入[はい]りません=入る ！ … 返[かえ]しましょう=返す 。 持[も]ち主[ぬし] に 、 全部[ぜんぶ] 。 | {入りません They won't}! ...{返しましょう Let's give them back}. {に To} {持ち主 their owners}, {全部 all of them}.
 * wait .6
 penda shock
 ペン田> … その 手[て] が あった=ある か 。 | ...Why didn't I think of that?
@@ -317,14 +317,14 @@ penda shock
 * mark board
 + n2board 192 96 104 back
 ken 34 happy
-penda 300 proud
+penda 300 proud hip,hip
 ponkotsu 106 plain from=left by=slide
 * sound robot-beep
-ポンコツ3号> ピッ 。 一日[いちにち] に 七本[ななほん] と 、 少[すこ]し 、 返[かえ]す 必要[ひつよう] が あります=ある 。 | Beep. You need to return seven umbrellas a day, and a bit.
-青木> 「 少[すこ]し 」 って 、 何[なん] です か 。 | What's "a bit"?
+ポンコツ3号> ピッ 。 一日[いちにち] に 七本[ななほん] と 、 少[すこ]し 、 返[かえ]す 必要[ひつよう] が あります=ある 。 | {ピッ Beep}. You {必要+が+あります need} to {返す return} {七本 seven umbrellas} {一日+に a day}, and {少し a bit}.
+青木> 「 少[すこ]し 」 って 、 何[なん] です か 。 | {何 What's} "{少し a bit}"?
 * wait .6
 ponkotsu proud
-ポンコツ3号> 折[お]りたたみ傘[がさ] です 。 | A folding umbrella.
+ポンコツ3号> 折[お]りたたみ傘[がさ] です 。 | {折りたたみ傘 A folding umbrella}.
 * sound rimshot
 * react ken laugh
 * wait 1
@@ -332,12 +332,12 @@ ponkotsu proud
 ponkotsu 240 sad
 ken 92 happy
 * wait .6
-ポンコツ3号> … 質問[しつもん] が あります=ある 。 | ...I have a question.
+ポンコツ3号> … 質問[しつもん] が あります=ある 。 | ...I {あります have} {質問 a question}.
 ken plain
-ポンコツ3号> 機械[きかい] も 、 発展的[はってんてき] に 、 解消[かいしょう] されます=する か 。 | Do machines get progressively dissolved as well?
+ポンコツ3号> 機械[きかい] も 、 発展的[はってんてき] に 、 解消[かいしょう] されます=する か 。 | Do {機械 machines} get {発展的+に progressively} {解消+されます dissolved} {も as well}?
 * wait 1.4
 ken sad
-青木> … しない=する よ 。 翻訳[ほんやく] なし で 、 言[い]うよ=言う 。 | ...No. And I'm saying that straight, with no translation.
+青木> … しない=する よ 。 翻訳[ほんやく] なし で 、 言[い]うよ=言う 。 | ...{しない No}. And I'm {言うよ saying} that straight, {なし+で with no} {翻訳 translation}.
 * react ponkotsu relieved
 * wait 1.2
 [office mid time=night cut=fade] One more office, upstairs. Ōgami sits at his desk in the light of a lamp. It's covered in paper balls.
@@ -353,7 +353,7 @@ boss 200 tired specs=up
 + n2ball 170 180 46
 * sound paper
 * wait 1.6
-大神> … 「 発展的[はってんてき] 」 なんて 、 だれ が 考[かんが]えた=考える ん だ 。 | ..."Progressive." Who comes up with these words?
+大神> … 「 発展的[はってんてき] 」 なんて 、 だれ が 考[かんが]えた=考える ん だ 。 | ..."{発展的 Progressive}." {だれ Who} {考えた comes up with} these words?
 * wait 1
 [tabletop close time=night] One of the paper balls, smoothed out flat. It's written by hand, and it's very short. Something red lies beside it.
 + n2draft 160 98 140
@@ -361,9 +361,9 @@ boss 200 tired specs=up
 * sound page-turn
 * wait 1
 * mark draft
-大神> 「 ペン田[だ] 君[きみ] へ 。 すまない 。 三月[さんがつ] で 、 係[かかり] が なくなる 。 止[と]められなかった=止める 」 。 | "Dear Penda. I'm sorry. Your section will be gone in March. I couldn't stop it." | off
+大神> 「 ペン田[だ] 君[きみ] へ 。 すまない 。 三月[さんがつ] で 、 係[かかり] が なくなる 。 止[と]められなかった=止める 」 。 | "Dear {ペン田 Penda}. {すまない I'm sorry}. Your {係 section} will be {なくなる gone} in {三月 March}. I {止められなかった couldn't stop} it." | off
 * wait 1.4
-大神> … たった 四行[よんぎょう] が 、 どうして 言[い]えん=言う 。 | ...Four short lines. Why can't I just say them? | off
+大神> … たった 四行[よんぎょう] が 、 どうして 言[い]えん=言う 。 | ...{四行 Four} short lines. {どうして Why} can't I just say them? | off
 * wait 2
 &= next | ポンコツ 、 更新[こうしん] される=する | Ponkotsu Is Updated
 [lostoffice mid] Something tall stands under a white sheet. Penda and Aoki look at it, and then around the room.
@@ -371,8 +371,8 @@ boss 200 tired specs=up
 + n2covered 170 150 110
 ken 60 puzzled
 penda 300 puzzled
-青木> 「 最新[さいしん] の システム 」 … ？ | "The latest system"...?
-ペン田> ポンコツ は 、 どこ へ 行[い]った=行く 。 | Where's Ponkotsu?
+青木> 「 最新[さいしん] の システム 」 … ？ | "The {最新 latest} {システム system}"...?
+ペン田> ポンコツ は 、 どこ へ 行[い]った=行く 。 | {どこ Where's} {ポンコツ Ponkotsu}?
 ? ペン田[だ] は 、 初[はじ]め 、 紙[かみ] の 内容[ないよう] を どう 思[おも]いました=思う か 。 | 係[かかり] に とって=とる 、 いい 知[し]らせ だ と 思[おも]いました=思う 。 | 係[かかり] が なくなる と 、 すぐ に わかりました 。 | だれか の いたずら だ と 思[おも]いました=思う 。
 = memo | Penda heard 発展, "progress", and stopped listening. They even measured the wall for a window. | What did Penda think of the sheet at first?
 ^ 「 発展[はってん] 」 と いう 言葉[ことば] だけ を 聞[き]いて 、 よく なる 話[はなし] だ と 思[おも]い込[こ]みました 。 窓[まど] まで つける つもり でした 。

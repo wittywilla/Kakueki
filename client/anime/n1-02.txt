@@ -266,7 +266,7 @@ jii plain
 源> … 湖[みずうみ] まで 、 バス が 出[で]て=出る いる 。 一日[いちにち] に 、 三本[さんぼん] だ 。 | ...{出て+いる There's} a {バス bus} {まで to} the {湖 lake}. {三本 Three} {一日 a day}.
 % 湖[みずうみ] | The Lake
 [lake wide] A wide, still lake among low hills. Beside a bus stop with almost nothing on its timetable, Gen and Tsukishima look at the water.
-* clock 15:40
+* clock 16:05
 * noise wind
 + n1busstop 306 168 96 back
 mei 84 plain wear=overcoat

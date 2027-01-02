@@ -42,7 +42,7 @@ export const TROUBLES = [
     [sleepy, ['十二歳[じゅうにさい] 未満[みまん]の 子供[こども]には、ジヒドロコデインの 入[はい]った 薬[くすり]を 使[つか]いません。', 'Medicine with dihydrocodeine isn\'t for children under 12.'], ['ヨードの アレルギーが ある 人[ひと]は、ポビドンヨードを 使[つか]いません。', 'Don\'t use povidone-iodine if you\'re allergic to iodine.'], ['せき止[ど]めは、買[か]う 時[とき]に 年齢[ねんれい]などを 聞[き]かれる ことが あります。', 'You may be asked your age and a few other things when you buy cough medicine.']],
     ['飲[の]み込[こ]めないほど 痛[いた]い 時[とき]、せきが 長[なが]く 続[つづ]く 時[とき]、ぜんそくの 人[ひと]は、医者[いしゃ]に 行[い]きます。息[いき]が 苦[くる]しい 時[とき]は 119です。', 'See a doctor if it hurts badly to swallow, if the cough drags on, or if you have asthma. Trouble breathing: call 119.'], ['text']),
   x('allergy', ['花粉症[かふんしょう]・鼻水[はなみず]', 'Hay fever and allergies'], ['花粉症[かふんしょう]で、鼻水[はなみず]が 止[と]まりません。', 'I have hay fever, and my nose won\'t stop running.'],
-    [['アレルギー用[よう] 薬[くすり]', 'Allergy medicine'], ['鼻炎用[びえんよう]', 'For a runny or blocked nose'], ['鼻[はな]づまり', 'Blocked nose']],
+    [['アレルギー用薬[ようやく]', 'Allergy medicine'], ['鼻炎用[びえんよう]', 'For a runny or blocked nose'], ['鼻[はな]づまり', 'Blocked nose']],
     [['フェキソフェナジン', 'Fexofenadine'], ['ロラタジン', 'Loratadine'], ['セチリジン', 'Cetirizine'], ['ジフェンヒドラミン', 'Diphenhydramine']],
     [sleepy, urine],
     ['高[たか]い 熱[ねつ]も ある 時[とき]や、五日[いつか]ぐらいで よく ならない 時[とき]は、医者[いしゃ]に 行[い]きます。', 'See a doctor if you have a high fever as well, or if it\'s no better after five days or so.'], ['text']),

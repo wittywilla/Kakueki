@@ -37,7 +37,7 @@ const OPEN = {
   N2: g => [[`天気[てんき] が 怪[あや]しい=:uncertain です ね 。 ${stop(g)} まで 、 無事[ぶじ]に=:safely 着[つ]ける=着く と いい んです が 。`, `The weather doesn't look good. I hope we get to ${g[2]} all right.`]],
   N1: g => [[`今度[こんど] こそ 、 ${stop(g)} まで 無事[ぶじ]に=:safely たどり着[つ]きたい=:want to make it です ね 。`, `This time I'd really like us to make it to ${g[2]}.`]],
 };
-const HELD = { card: { NEW: ['カード が あります 。', 'I have a card.'], N5: ['カード を 持[も]って=持つ います 。', 'I have my card.'], N3: ['カード の 残高[ざんだか]=:balance は 、 まだ ある はず です 。', 'There should still be money on the card.'] }, cash: { N5: ['今日[きょう] は 、 お金[かね] で 払[はら]います=払う 。', "We'll pay with money today."], N3: ['小銭[こぜに]=:small change も 用意[ようい] して=する おきました=:did in advance 。', 'I got some small change ready, too.'] } };
+const HELD = { card: { NEW: ['カード が あります 。', 'I have a card.'], N5: ['カード を 持[も]って=持つ います 。', 'I have my card.'], N3: ['カード の 残高[ざんだか]=:balance は 、 まだ ある はず です 。', 'There should still be money on the card.'] }, cash: { N5: ['今日[きょう] は 、 お金[かね] で 払[はら]います=払う 。', "We'll pay in cash today."], N3: ['小銭[こぜに]=:small change も 用意[ようい] して=する おきました=:did in advance 。', 'I got some small change ready, too.'] } };
 
 const bus = {
   id: 'a-bus', title: 'バスで 行[い]こう', en: 'Get on the bus', place: 'Five kinds of bus, and a different story at each level', scene: 'bus', icon: '運', level: 1,

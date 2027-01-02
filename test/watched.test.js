@@ -2,7 +2,7 @@
 import './lesson-kit.js';
 import test from 'node:test'; import assert from 'node:assert/strict'; import { readFileSync } from 'node:fs'; import { createHash } from 'node:crypto';
 const kept = new Map(); globalThis.localStorage = { getItem: k => kept.get(k) ?? null, setItem: (k, v) => kept.set(k, String(v)), removeItem: k => kept.delete(k) }; globalThis.dispatchEvent ??= () => true;
-const { S } = await import('../client/core.js'), W = await import('../client/watched.js'), shelf = await import('../client/anime-shelf.js'), { ANIME } = await import('../client/anime-list.js'), { ORDER } = await import('../client/anime-order.js'), { rowOf, placeOf } = await import('../client/watched-rules.js'), { createApp } = await import('../server/index.js');
+const { S } = await import('../client/core.js'), W = await import('../client/watched.js'), shelf = await import('../client/anime-shelf.js'), { ANIME } = await import('../client/anime-list.js'), { ORDER, WATCH } = await import('../client/anime-order.js'), { rowOf, placeOf } = await import('../client/watched-rules.js'), { createApp } = await import('../server/index.js');
 const K = s => createHash('sha256').update(s).digest('hex'), nap = () => new Promise(r => setTimeout(r, 30)), spot = { s: 2, i: 1, far: 2, pct: 40, answers: { 0: true } };
 // A server, and devices that each have their own storage and can lose their connection. The page's code runs for one of them at a time.
 async function home(t) {
@@ -43,7 +43,7 @@ test('places kept on one device move to the account, and a reset leaves nothing 
   a.off = true; await a.use(false); W.mark(['a-n4-1'], true); await a.leave(); kept.clear(); for (const [k, v] of a.disk) kept.set(k, v); S.data = { ...structuredClone(a.state), watched: {}, scenes: {}, era: 'new-era' }; assert.equal(W.stateOf('a-n4-1'), 'new'); assert.equal(W.stateOf('a-n5-1'), 'new');
 });
 test('every series has its step, and the order is the plan\'s', async () => {
-  const { orderFrom } = await import('../scripts/anime-order.js'); assert.deepEqual(ORDER, orderFrom(), 'run: node scripts/anime-order.js'); assert.deepEqual(Object.values(ORDER).map(x => x.length), [10, 20, 20, 20, 20, 20]);
+  const { orderFrom, watchFrom } = await import('../scripts/anime-order.js'); assert.deepEqual(WATCH, watchFrom(), '@ watch or @ after changed in client/anime/series.txt. Run: node scripts/anime-order.js'); assert.deepEqual(ORDER, orderFrom(), 'run: node scripts/anime-order.js'); assert.deepEqual(Object.values(ORDER).map(x => x.length), [10, 20, 20, 20, 20, 20]);
   for (const a of ANIME) assert.ok(shelf.standing(a), `${a.show} isn't in docs/ANIME-SERIES.md. If its title changed, change it there too, then run: node scripts/anime-order.js`);
   for (const l of shelf.LEVELS) { const steps = shelf.seriesIn(l).filter(s => s.level === l).map(s => s.at.step); assert.deepEqual(steps, [...steps].sort((a, b) => a - b)); } assert.deepEqual([1, 5, 6, 11, 16, 20].map(step => shelf.hardness({ step, of: 20 })), ['easy', 'easy', 'medium', 'tricky', 'hard', 'hard']);
 });
@@ -54,10 +54,20 @@ test('the big card offers what somebody would want next', () => {
   have({ [x1.id]: seen(5), [x2.id]: seen(6) }); assert.deepEqual(up(), [x4.id, 'nextep'], 'a gap in the numbers'); have({ [x1.id]: seen(5), [x2.id]: seen(6), [x4.id]: seen(7) }); assert.deepEqual(up(), [m1.id, 'nextseries']); have({}, { [x1.id]: { good: 1 } }); assert.deepEqual(up(), [x2.id, 'nextep'], 'finished before there were marks');
   have(Object.fromEntries(list.map(a => [a.id, seen(3)]))); assert.equal(up(), null);
 });
+test('episodes are offered in order, in any order, or after another series', t => {
+  t.after(() => { for (const k in WATCH) delete WATCH[k]; }); const ep = (series, n, level = 'N5') => ({ id: `${series}-${n}`, level, series, show: series, n }), list = [ep('whats-this', 0, 'NEW'), ...[1, 2, 3, 4].map(n => ep('whats-this', n)), ep('mikes-lunch', 1), ep('mikes-lunch', 2)], [w0, w1, w2, w3, w4, m1, m2] = list;
+  const have = (...ids) => { kept.clear(); S.user = { name: 'x' }; S.data = { now: 1, scenes: {}, wallet: {}, watched: Object.fromEntries(ids.map((a, i) => [a.id, { seen: [true, i + 1] }])) }; }, is = x => x && [x.a.id, x.why || x.series?.id || null], next = (l = 'N5') => is(shelf.nextOf(shelf.seriesOf('whats-this', list), l, list)), soon = a => is(shelf.tooSoon(a, list)), up = () => is(shelf.upNext('N5', list));
+  have(); assert.deepEqual(next(), [w1.id, 'starthere']); assert.deepEqual(next('NEW'), [w0.id, 'starthere'], 'newcomers begin with the introduction'); assert.equal(soon(w1), null, 'nobody has to see the introduction'); assert.equal(soon(w0), null); assert.deepEqual(soon(w3), [w1.id, null]);
+  have(w1); assert.deepEqual(next(), [w2.id, 'nextep']); assert.equal(soon(w2), null); assert.deepEqual(soon(w4), [w2.id, null]);
+  have(w3); assert.deepEqual(next(), [w4.id, 'nextep'], 'going on from where somebody chose to start'); assert.deepEqual(up(), next(), 'the big card and the page agree'); assert.equal(soon(w4), null, 'said once, not at every episode');
+  have(w3, w4); assert.deepEqual(next(), [w1.id, 'missed']); assert.deepEqual(up(), next()); have(w1, w2, w3, w4); assert.deepEqual(next(), [w1.id, 'again']); assert.deepEqual(up(), [m1.id, 'nextseries']);
+  WATCH['whats-this'] = { any: true }; have(); assert.equal(soon(w3), null); have(w3, w4); assert.deepEqual(next(), [w1.id, 'another']); assert.deepEqual(up(), next());
+  WATCH['whats-this'] = { after: 'mikes-lunch' }; have(); assert.deepEqual(up(), [m1.id, 'starthere'], 'the earlier series first'); assert.deepEqual(soon(w1), [m1.id, 'mikes-lunch']); have(m1); assert.deepEqual(soon(w1), [m2.id, 'mikes-lunch']); have(m1, m2); assert.equal(soon(w1), null); have(w1); assert.equal(soon(w2), null, 'already begun');
+});
 test('the library and the end screen can be in Japanese only, with readings', async () => {
   const { WORDS, TABS_JA } = await import('../client/anime-words.js'), { parseTokens, hasKanji } = await import('../client/text.js'); for (const [k, v] of [...Object.entries(WORDS), ...Object.entries(TABS_JA).map(([k, v]) => [k, [k, v]])]) for (const pair of typeof v === 'function' ? [v(1, 'テスト', 'テスト'), v(3, 'テスト', 'テスト')] : [v]) { assert.ok(pair[1] && (pair[0] || k === 'about'), k); for (const x of parseTokens(pair[1])) for (const g of x.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${k}: ${g.t}`); }
   // Every word a page asks for is there.
-  for (const f of ['anime-library.js', 'anime-end.js', 'read.js']) for (const [, k] of readFileSync(new URL('../client/' + f, import.meta.url), 'utf8').matchAll(/\b[WPB]\('(\w+)'/g)) assert.ok(k in WORDS, `${f}: ${k}`);
+  for (const f of ['anime-library.js', 'anime-end.js', 'anime.js', 'read.js']) for (const [, k] of readFileSync(new URL('../client/' + f, import.meta.url), 'utf8').matchAll(/\b[WPB]\('(\w+)'/g)) assert.ok(k in WORDS, `${f}: ${k}`);
 });
 test('the player\'s own state can\'t be caught by another page\'s style, and a fade that\'s interrupted is taken away', () => {
   const text = f => readFileSync(new URL('../client/' + f, import.meta.url), 'utf8'); assert.doesNotMatch(text('ride.css'), /(^|[^\w])(?<!button)\.onlyja/, 'body.onlyja is the whole page in Japanese only'); const js = text('anime.js');

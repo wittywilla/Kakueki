@@ -510,7 +510,6 @@ boss 236 plain back=1
 boss 256 shock
 mei 76 plain down,out hold=ruler,r,48
 佐々木> … どこ で 、 それ を 。 | ...{どこ Where} (did you get) {それ that}?
-月島> お父様[とうさま] の もの です ね 。 | (It) {です is} {お父様 your father's}, {ね isn't it}?
 ? 源[げん] さん が 、 線[せん] を 引[ひ]く とき に 息[いき] を 止[と]める 理由[りゆう] は 何[なに] か 。 | わずか な ずれ が 、 人[ひと] の 命[いのち] に かかわる から 。 | 息[いき] が かかる と 、 紙[かみ] が 傷[いた]む から 。 | 上司[じょうし] に 気付[きづ]かれない=気付く よう に する ため 。
 = crossing | 紙の上の一ミリが、人の命だ: on a single track, a line in the wrong place is a collision. | Why does Gen hold his breath when he draws a line?
 ^ 「 紙[かみ] の 上[うえ] の 一[いち]ミリ が 、 人[ひと] の 命[いのち] だ 」 と 言[い]って いました 。 単線[たんせん] で は 、 線[せん] の ずれ が 事故[じこ] に 直結[ちょっけつ] します 。
