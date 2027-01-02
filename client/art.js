@@ -1,5 +1,6 @@
 // Flat drawings for the animated side quests. All original.
 import { lifeFrames } from './life-art.js';
+import { PINS2 } from './life-art2.js';
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`;
 const c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`;
 const e = (x, y, a, b, f, more = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" ry="${b}" fill="${f}" ${more}/>`;
@@ -88,7 +89,7 @@ export const KINDS = { local: ['#3F6E8C', '各停'], semi: ['#2E7D4F', '準急']
 const train = (dest = '', kind = '') => { const [q, name] = KINDS[kind] || ['#3E8E5A']; return r(-10, 36, 420, 122, '#EEF1F2', 14) + r(-10, 112, 420, 14, q) + r(-10, 128, 420, 4, q) + [18, 262].map(x => r(x, 66, 100, 38, '#5E7C8B', 5) + r(x + 6, 71, 40, 28, '#A9CBD8', 3)).join('') + r(110, 42, 160, 25, '#14181A', 3) + (name ? r(113, 45, 52, 19, q, 2) + t(139, 60.5, name, '#fff', 17) + t(217, 60.5, dest, '#FFC163', 17) : t(190, 60.5, dest, '#FFC163', 17)) + r(148, 72, 84, 86, '#FFF3D1') + `<g class="gl">${r(148, 72, 42, 86, '#D5DBDE', 0, 'stroke="#9AA6AD" stroke-width="2"') + r(156, 80, 26, 34, '#A9CBD8', 3)}</g><g class="gr">${r(190, 72, 42, 86, '#D5DBDE', 0, 'stroke="#9AA6AD" stroke-width="2"') + r(198, 80, 26, 34, '#A9CBD8', 3)}</g>`; };
 const edge = r(0, 170, 400, 70, '#C9CDD0') + r(0, 178, 400, 9, '#F2C14E') + Array.from({ length: 40 }, (_, i) => c(5 + i * 10, 182.5, 1.6, '#C99A2E')).join('');
 const strip = i => `<g transform="translate(${i * 400} 0)">${[[10, 50, 60], [84, 34, 40], [150, 66, 54], [230, 44, 70], [320, 58, 50]].map(([x, h, w], k) => r(x, 122 - h, w, h, ['#A3BFCC', '#C9B7A0', '#9DB7A0', '#B3BCCB', '#C7A99B'][k], 2) + [0, 1, 2].map(q => r(x + 6 + q * 13, 130 - h, 7, 9, '#FFF6D6', 1)).join('')).join('') + [[72, 12], [215, 14], [306, 11]].map(([x, q]) => c(x, 114, q, '#74A878')).join('') + r(0, 122, 400, 10, '#86AC7E')}</g>`;
-const gates = (o, left, right) => sky(o.weather, 60) + r(0, 40, 400, 140, '#E9E4D8') + r(0, 40, 400, 30, '#28405E') + t(78, 61, left, '#fff', 14) + t(222, 61, right, '#fff', 14) + [30, 84].map(x => r(x, 90, 42, 76, '#5E7C8B', 4) + r(x + 6, 97, 30, 26, '#BDE4F4', 2)).join('') + r(0, 176, 400, 64, '#C9C3B4') + staff(o, 349, 100, .9) + r(310, 138, 78, 42, '#8C7B63', 4) + [150, 212, 274].map(x => r(x, 128, 18, 58, '#4A5A66', 4) + r(x + 2, 131, 14, 9, '#55B8E0', 3)).join('') + `<g class="flap">${r(168, 146, 22, 9, '#F2A33A', 2) + r(190, 146, 22, 9, '#F2A33A', 2)}</g>` + `<g class="stub">${r(174, 120, 13, 8, '#F5B8A0', 1, 'stroke="#A85A3A" stroke-width="1"')}</g><g class="no">${c(190, 112, 12, '#D9483B') + r(182, 109.5, 16, 5, '#fff', 1)}</g>`;
+const gates = (o, left, right) => sky(o.weather, 60) + r(0, 40, 400, 140, '#E9E4D8') + r(0, 40, 400, 30, '#28405E') + t(78, 61, left, '#fff', 14) + t(222, 61, right, '#fff', 14) + [30, 84].map(x => r(x, 90, 42, 76, '#5E7C8B', 4) + r(x + 6, 97, 30, 26, '#BDE4F4', 2)).join('') + r(0, 176, 400, 64, '#C9C3B4') + staff(o, 349, 122, .74) + r(310, 150, 78, 34, '#8C7B63', 4) + [150, 212, 274].map(x => r(x, 128, 18, 58, '#4A5A66', 4) + r(x + 2, 131, 14, 9, '#55B8E0', 3)).join('') + `<g class="flap">${r(168, 146, 22, 9, '#F2A33A', 2) + r(190, 146, 22, 9, '#F2A33A', 2)}</g>` + `<g class="stub">${r(174, 120, 13, 8, '#F5B8A0', 1, 'stroke="#A85A3A" stroke-width="1"')}</g><g class="no">${c(190, 112, 12, '#D9483B') + r(182, 109.5, 16, 5, '#fff', 1)}</g>`;
 // Rooms: a wall with a sign, whoever's there, and a counter if there is one.
 const kinds = { bear: '#7A5238', shiba: '#B87B34', rabbit: '#CFC4BE', tanuki: '#8A6A4C', penguin: '#F2A33A', redpanda: '#5A2C1E' };
 const room = ({ wall, floor, band, name, npc, desk, hat, x = 285 }, props = '') => r(0, 0, 400, 176, wall) + (name ? r(0, 34, 400, 26, band) + t(200, 53, name, '#fff', 15) : '') + props + r(0, 172, 400, 68, floor) + r(0, 170, 400, 4, '#00000018')
@@ -142,8 +143,13 @@ export const FRAMES = {
 };
 Object.assign(FRAMES, lifeFrames({ r, c, e, p, ln, t, room, sky, town, BACK, cap, plant, animal, windowAt }));
 // The part of each picture that has to stay in view, as [top, height]. It always fits, whatever the shape of the screen, and the scenery runs on past the edges to fill the rest.
-export const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+export const SAFE = { till: [22, 146], 'station-gate': [38, 154], 'station-exit': [38, 154], 'gate-in': [34, 212], 'gate-out': [34, 212], 'vending-room': [32, 184], 'topup-room': [30, 184], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+for (const k of Object.keys(PINS2)) SAFE[k] = [28, 206];
 const wider = svg => svg.replace(/<rect x="0" y="(-?[\d.]+)" width="400" height="([\d.]+)"/g, (_, y, h) => { const top = +y <= 0 ? -300 : +y, end = +y + +h >= 240 ? 540 : +y + +h; return `<rect x="-1500" y="${top}" width="3400" height="${end - top}"`; }).replace(/d="M0 ([\d.]+)h400/g, 'd="M-1500 $1h3400');
-export const frame = (name, o) => { const [y, h] = SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other; return `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(FRAMES[name](o))}</svg>`; };
+export const crop = name => SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other;
+const boxed = (name, code) => { const [y, h] = crop(name); return code && `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(code)}</svg>`; };
+export const frame = (name, o) => boxed(name, FRAMES[name](o));
+// The same drawing in two parts: what's behind Mike, and what's in front. A drawing marks the place with <!--front-->.
+export const layers = (name, o) => { const [back, front = ''] = FRAMES[name](o).split('<!--front-->'); return [boxed(name, back), boxed(name, front)]; };
 // For the drawings in other files, such as ride-art.js.
 export const draw = { r, c, e, p, ln, t, sky, town, back, strip, cap, room, windowAt, plant, platformBase, edge };

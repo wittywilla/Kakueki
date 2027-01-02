@@ -3,15 +3,20 @@
 // order: tap the steps in order. walk: follow spoken directions. roadsigns and spaces: pick the right picture.
 import { h, fill } from './core.js';
 import { storyReader } from './story-card.js';
+import { L } from './life-say.js';
+import { PINS } from './life-art.js';
 import { AT, bikeSpace, grid, roadSign } from './life-signs.js';
 const html = (k, x) => { const e = h('span.' + k); e.innerHTML = x; return e; }, TURN = { l: 3, s: 0, r: 1 }, GO = [[0, -1], [1, 0], [0, 1], [-1, 0]];
-export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, live, mood, sfx, show, english, count, talk, wait, hear, speaker, t }) => ({
+export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, live, mood, sfx, show, stand, set, drawing, english, count, talk, wait, hear, speaker, t }) => ({
   place: (name, npc) => { if (npc) show.npc(npc); show(name); mood('happy'); },
+  drawing,
+  // Walk Mike to another spot in the drawing: [x, y, width].
+  async stroll(at, ms = 900) { stand(at); await wait(ms); return live(); },
   // Hold the story's card to a reader. It shows `idle` first. Then `fare` comes off the card, and it shows `after`, or what's left.
   // ok: false is a tap that doesn't go through. Gives back whether it did.
   async tapCard({ prompt, idle = ['カード を タッチ して ください 。', 'Please tap your card.'], after, fare = 0, ok = true }) {
-    mood('happy'); talk(''); const said = passed => after || (passed ? [`残高[ざんだか] ${purse.balance}円[えん]`, `${purse.balance} yen left`] : ['残高[ざんだか] が 足[た]りません 。', "There isn't enough on the card."]), two = ([ja, en], show) => h('span', h('span', J(ja, { tap: false })), h('small.tr', { hidden: !show }, en));
-    const r = storyReader({ card: purse, idle: () => two(idle, english()), after: passed => two(said(passed), true), fare, ok, onBeep: passed => { sfx(passed ? 'tap' : 'already'); mood(passed ? 'conductor' : 'surprised'); } });
+    mood(PINS[set.dataset.frame]?.flip ? 'conductor' : 'happy'); talk(''); set.classList.remove('shut'); { const at = PINS[set.dataset.frame]; if (at?.past) stand(at.at); } const said = passed => after || (passed ? [`残高[ざんだか] ${purse.balance}円[えん]`, `${purse.balance} yen left`] : ['残高[ざんだか] が 足[た]りません 。', "There isn't enough on the card."]), two = ([ja, en], show) => h('span', h('span', J(ja, { tap: false })), h('small.tr', { hidden: !show }, en));
+    const r = storyReader({ card: purse, idle: () => two(idle, english()), after: passed => two(said(passed), true), fare, ok, onBeep: passed => { sfx(passed ? 'tap' : 'already'); mood(passed ? 'conductor' : 'surprised'); const past = PINS[set.dataset.frame]?.past; if (past) { set.classList.toggle('shut', !passed); if (passed) stand(past); } } });
     fill(panel, h('p.cue', t(prompt)), r.el); panel.scrollTop = 0; const b = h('button.btn.main.wide', { onclick: r.press }, t({ en: 'Tap the card', ja: 'タッチ する' })); fill(g.foot, b); b.focus({ preventScroll: true });
     const passed = await r.done; await wait(500); await next('Continue'); return live(passed);
   },
@@ -38,6 +43,27 @@ export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, liv
       fill(panel, h('p.cue', t(prompt)), done, why, box); panel.scrollTop = 0; fill(g.foot);
     });
     why.remove(); if (!slips) count.right(); judge(slips ? 'okay' : 'good'); panel.querySelectorAll('.stepsdone .tr').forEach(x => (x.hidden = false)); tell(slips ? h('div.react', { role: 'status' }, h('strong.good', t({ en: 'All in order.', ja: '順番[じゅんばん] に できました 。' })), note && h('p', t(note))) : react('good', note || { en: 'In order, first time.', ja: '一回[いっかい] で できました 。' })); await next('Continue'); return live(slips);
+  },
+  // Do it with your own hands: press what comes next, and Mike does it too. Nothing is timed, and a wrong press only brings a hint.
+  // pads: [{ k, ja, en, fx, face, cls, hint }]. seq: what to press, in order, as [k] or [k, who, ja, en] when somebody calls it out first.
+  // hint is why it isn't time for that one yet. beats: true shows how far you are. Gives back how many slips there were.
+  async doit({ prompt, pads, seq, good, hint, beats = true }) {
+    count.asked(); mood('happy'); let at = 0, slips = 0, missed = false; const by = new Map(pads.map(p => [p.k, p])), why = h('p.sortwhy', { role: 'status' }), dots = h('p.beats', { role: 'img' }), call = h('div.callout');
+    const cat = set.querySelector('.cat'), pose = async p => { cat.classList.remove('bow', 'deep', 'up', 'sit', 'hop'); void cat.offsetWidth; mood(p.face || 'happy'); if (p.cls) { cat.classList.add(p.cls); } if (p.at) stand(p.at); if (p.fx) sfx(p.fx); };
+    const draw = () => { dots.hidden = !beats; fill(dots, seq.map((x, i) => h('i', { class: i < at ? 'on' : i === at ? 'now' : '' }))); dots.setAttribute('aria-label', `${at} / ${seq.length}`); const [, who, ja, en] = seq[at] || []; if (ja) { fill(call, h('div.lrow', h('p.sentence', J(ja)), speaker(ja, who)), h('small.tr', { hidden: !english() }, en)); hear(ja, who); } else fill(call); };
+    await new Promise(end => {
+      const bs = pads.map(p => h('button.dopad', { type: 'button', onclick: () => { if (at >= seq.length) return; const want = seq[at][0]; if (p.k !== want) { if (!missed) slips++; missed = true; sfx('tap'); mood('surprised'); fill(why, h('strong', { lang: 'ja' }, 'おしい！'), ' ', t(p.hint || hint)); return; } missed = false; fill(why); pose(p); at++; draw(); if (at === seq.length) { bs.forEach(b => (b.disabled = true)); wait(600).then(end); } } }, h('b', J(p.ja, { tap: false })), h('small.tr', { hidden: !english() }, p.en)));
+      fill(panel, h('p.cue', t(prompt)), call, dots, why, h('div.dopads', bs)); panel.scrollTop = 0; fill(g.foot); draw();
+    });
+    talk(''); call.remove(); why.remove(); cat.classList.remove('bow', 'deep', 'up', 'hop'); if (!slips) count.right(); judge(slips ? 'okay' : 'good'); if (slips) mood('happy'); tell(slips ? h('div.react', { role: 'status' }, h('strong.good', t(L('You got there.', 'できました 。'))), ' ', h('p', t(good))) : react('good', good)); await next('Continue'); return live(slips);
+  },
+  // Pictures with one right answer. list: [{ v, pic, ja, en, note }].
+  pics({ prompt, list, answer, right }) {
+    return s.solve(prompt, { answer, right, wrong: L('Look again. What\'s written, and what shape is it?', 'もう 一度[いちど] 見[み]て ください 。'), list: s.shuffle(list), box: bs => h('div.picks', bs), draw: (b, o) => { b.className = 'pick'; b.append(html('pic', o.pic), h('span', J(o.ja, { tap: false })), h('small.tr', { hidden: !english() }, o.en)); } });
+  },
+  // Where the facts came from: links to each place's own site. list: [[name, English, address]].
+  async official(list) {
+    mood('happy'); talk(''); fill(panel, h('p.cue', t(L('Everything about these places came from their own websites, in our words.', 'この 話[はなし] は 、 それぞれ の 公式[こうしき] サイト を 読[よ]んで=読む 書[か]きました=書く 。'))), h('ul.official', list.map(([ja, en, url]) => h('li', h('a', { href: url, target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, J(ja, { tap: false })), h('small.tr', { hidden: !english() }, en), h('small.site', new URL(url).hostname))))), h('p.muted', t(L('Read on 1 January 2027. Dates change, so check before you go. The pictures aren\'t of these places, and they have no connection with Kakueki.', '2027年[ねん] 一月一日[いちがつついたち] に 読[よ]みました=読む 。 日[ひ] は 変[か]わる こと が あります=ある 。 絵[え] は 、 本物[ほんもの] の 場所[ばしょ] で は ありません 。')))); panel.scrollTop = 0; await next('Continue'); return live();
   },
   // A walk through town by ear. turns is a list of l, s and r, and lines says each one. Gives back how many turns went wrong.
   async walk({ prompt, who, turns, lines }) {

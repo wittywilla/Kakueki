@@ -6,7 +6,8 @@ import { plain, parseTokens } from './text.js';
 import { mike } from './mascot.js';
 import { ROLE } from './cast.js';
 import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
-import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
+import { icon, frame, layers, crop, thing, streets, STAFF_KINDS } from './art.js';
+import { PINS } from './life-art.js';
 import { wordHelp } from './quest-words.js';
 import { rideSteps, rideStart, JA } from './ride-play.js';
 import { MANGA_WORDS } from './manga-words.js';
@@ -18,7 +19,7 @@ const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : m
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
 const LEVELED = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'];
-const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone', 運転手: 'Driver', 係員: 'Airport staff', 係の人: 'At the desk', 旅行者: 'Another traveller', 係の人: 'Attendant', 担任の先生: 'Your teacher', 教授: 'Professor', 先輩: 'An older student', 面接官: 'Interviewer', 配達員: 'Delivery driver' };
+const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone', 運転手: 'Driver', 係員: 'Airport staff', 係の人: 'At the desk', 旅行者: 'Another traveller', 係の人: 'Attendant', 担任の先生: 'Your teacher', 教授: 'Professor', 先輩: 'An older student', 面接官: 'Interviewer', 配達員: 'Delivery driver', お坊さん: 'The priest', 日直: 'Today\'s duty pupil', コーチ: 'The coach' };
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate', bus: 'go-bus', tram: 'go-tram', air: 'go-hall', arrive: 'go-immigration', coach: 'go-coach', taxi: 'go-taxi' }, frameOf = where => START[where] || where + '-room';
 
@@ -48,9 +49,11 @@ export function playQuest(id, theme) {
   const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6), regular = trips >= 4;
   let right = 0, asked = 0, en = false, crew = null; let ja = false, hard = false; const t = x => (x?.ja ? (ja ? J(x.ja) : x.en) : x), view = { weather: 'sun', place: {}, staff: pick(STAFF_KINDS) }, words = new Map(), where = q.scene;
   const set = h('div.set'), panel = h('div.panel.talkbox'), root = h('div.scene', set, panel); g.stage.classList.add('sceneplay');
-  const cat = h('div.cat'), art = html('art', ''), sky = h('div.weather'); fill(set, art, cat, sky);
+  const cat = h('div.cat'), art = html('art', ''), fore = html('art.fore', ''), sky = h('div.weather'); fill(set, art, cat, fore, sky);
   const mood = m => fill(cat, mike(m, 92));
-  const show = (name, cls = '') => { art.innerHTML = frame(name, view); set.className = 'set ' + cls; set.dataset.frame = name; };
+  const show = (name, cls = '') => { [art.innerHTML, fore.innerHTML] = layers(name, view); set.className = 'set ' + cls; set.dataset.frame = name; stand(PINS[name]?.at, PINS[name]?.w); cat.className = PINS[name]?.flip ? 'cat flip' : 'cat'; };
+  // Some drawings say exactly where Mike's feet are, in the drawing's own units, so Mike is in the same spot on every screen.
+  const stand = (at, w) => { const c = crop(set.dataset.frame); if (at) { set.dataset.pin = ''; for (const [k, v] of Object.entries({ x: at[0], y: at[1], w: at[2] || w || 76, h: c[1], mid: c[0] + c[1] / 2 })) set.style.setProperty('--' + k, v); } else delete set.dataset.pin; };
   const live = v => (g.live ? v : new Promise(() => {})); // Leaving the quest simply stops the script here.
   const note = src => { for (const k of parseTokens(src)) if (!k.punct && !k.gloss) { const v = S.byWord.get(k.lemma); if (v) words.set(v.id, v); } };
   const tap = info => { const i = info.item, c = i && card(i.id), close = sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), sayBtn(info.word), i && !c && h('button.btn.main.wide', { onclick: () => { record([{ item: i.id, skill: 'recognise', rating: 1, source: 'story' }]); toast(`${info.word} is now in your reviews.`); close(); } }, 'Add to my reviews')); speak(info.word); };
@@ -217,9 +220,9 @@ export function playQuest(id, theme) {
     // Puts pretend money on the story's card. Most machines only take cash for this. balance: what's on it when the story says so.
     balance: n => purse.set(n),
     // Out through the gates at the other end, where the fare comes off.
-    async out(fare) { show('station-exit'); set.classList.add('open'); purse.spend(fare); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', 'You tap out. ピッ！'), purseNow(`The fare was ${cash(fare)}.`)); await next(); return live(); },
+    async out(fare) { show('gate-out'); purse.spend(fare); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', t({ en: 'You tap out. ピッ！', ja: 'タッチ して 、 外[そと] へ 出[で]ます=出る 。 ピッ ！' })), purseNow(t({ en: `The fare was ${cash(fare)}.`, ja: `電車[でんしゃ] は ${fare}円[えん] でした 。` }))); await wait(500); stand(PINS['gate-out'].past); await next(); return live(); },
     async charge() {
-      mood('think'); const n = await new Promise(ok => { fill(panel, h('p.cue', 'How much would you like to add?'), h('div.lrow', h('p.sentence', J('チャージ する 金額[きんがく]=:amount を 選[えら]んでください=選ぶ 。')), sayBtn('チャージする金額を選んでください。', 'Play audio', () => ({ role: ROLE.アナウンス }))), h('p.tr', { hidden: !en }, 'Please choose the amount to add.'), h('div.fares', [1000, 2000, 3000].map(v => h('button.btn', { onclick: () => ok(v) }, `${v}円`))), purseNow()); fill(g.foot); voice('チャージする金額を選んでください。', { role: ROLE.アナウンス }); }); await live();
+      show('topup-room'); mood('conductor'); const n = await new Promise(ok => { fill(panel, h('p.cue', t({ en: 'How much would you like to add?', ja: 'いくら 入[い]れます=入れる か 。' })), h('div.lrow', h('p.sentence', J('チャージ する 金額[きんがく]=:amount を 選[えら]んでください=選ぶ 。')), sayBtn('チャージする金額を選んでください。', 'Play audio', () => ({ role: ROLE.アナウンス }))), h('p.tr', { hidden: !en }, 'Please choose the amount to add.'), h('div.fares', [1000, 2000, 3000].map(v => h('button.btn', { onclick: () => ok(v) }, `${v}円`))), purseNow()); fill(g.foot); voice('チャージする金額を選んでください。', { role: ROLE.アナウンス }); }); await live();
       sfx('till'); mood('happy'); await s.bill('アナウンス', `${n}円[えん] チャージ しました=する 。`, yen(n), `${n} yen has been added.`); purse.topUp(n); panel.append(purseNow()); await next(); return live(n);
     },
     // One track, three kinds of train. Read the stopping chart, then the sign on each train as it comes in, and get on one that stops.
@@ -245,7 +248,7 @@ export function playQuest(id, theme) {
       fill(panel, h('p.cue', `Platform ${got.track}, the ${got.time}.`), h('p.sentence', J(`${got.track}番線[ばんせん]=:platform number で 待[ま]ちます=待つ 。`))); voice(`${got.track}番線で待ちます。`); await next(); return live(got.track);
     },
   };
-  Object.assign(s, lifeTools(s, { t, purse, panel, g, J, tell, react, judge, next, live, mood, sfx, wait, show: Object.assign(name => show(name), { npc: k => { view.npc = k; } }), english: () => en && !ja, count: { asked: () => asked++, right: () => right++ }, talk: w => { set.dataset.talk = w; }, hear: (ja, who) => { talking(who); voice(plain(ja), { role: ROLE[who] }); }, speaker: (ja, who) => sayBtn(plain(ja), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[who] })) }));
+  Object.assign(s, lifeTools(s, { t, purse, stand, set, drawing: k => frame(k, { weather: 'sun', place: {} }), panel, g, J, tell, react, judge, next, live, mood, sfx, wait, show: Object.assign(name => show(name), { npc: k => { view.npc = k; } }), english: () => en && !ja, count: { asked: () => asked++, right: () => right++ }, talk: w => { set.dataset.talk = w; }, hear: (ja, who) => { talking(who); voice(plain(ja), { role: ROLE[who] }); }, speaker: (ja, who) => sayBtn(plain(ja), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[who] })) }));
   Object.assign(s, rideSteps({ s, g, set, panel, view, show, live, next, wait, judge, react, tell, voice, J, talking, mood, html, mode, t, english: () => en && !ja, japanese: () => ja, count: ok => { if (ok === undefined) asked++; else if (ok) right++; } }));
   const fly = (from, to, k) => { if (calm() || !from?.animate) return; const a = from.getBoundingClientRect(), b = to.getBoundingClientRect(), el = html('flying', icon(k)); el.style.cssText = `left:${a.left + a.width / 2 - 24}px;top:${a.top + 8}px`; document.body.append(el); el.animate([{ transform: 'none' }, { transform: `translate(${(b.left - a.left) / 2}px,${(b.top - a.top) / 2 - 60}px) scale(1.15)`, offset: .45 }, { transform: `translate(${b.left + b.width / 2 - a.left - a.width / 2}px,${b.top - a.top}px) scale(.5)` }], { duration: 460, easing: 'ease-in' }).onfinish = () => el.remove(); };
   const fxBtn = h('button.btn.quiet', { 'aria-pressed': String(effectsOn()), onclick: e => { if (muted()) return toast('Sound is off for the whole app. You can turn it on in Settings.'); const on = !effectsOn(); setEffects(on); e.currentTarget.setAttribute('aria-pressed', String(on)); if (on) { sfx('tap'); toast('Sound effects on.'); } else toast('Sound effects off.'); } }, 'Effects');

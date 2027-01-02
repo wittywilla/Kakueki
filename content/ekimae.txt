@@ -224,3 +224,58 @@ ICカードは使えますか|あいしーかーどはつかえますか|カー�
 コインロッカーはどこですか|こいんろっかーはどこですか|荷物を入れる所はどこですか|Where are the coin lockers?|you say|The big ones fill up first.
 荷物をトランクに入れてください|にもつをとらんくにいれてください|大きい荷物は下に入れます|Please put my bag in the luggage space|you say|Keep valuables and power banks with you.
 運休|うんきゅう|バスや電車が走らない|Not running|on a sign|For planes and ferries, it's 欠航.
+# Shrines and temples|じんじゃと おてら|jinja to otera
+ここは神社ですか、お寺ですか|ここはじんじゃですかおてらですか|神社とお寺、どちらですか|Is this a shrine or a temple?|you say|A torii gate usually means a shrine. Not always, so asking is fine.
+お参りの仕方を教えてください|おまいりのしかたをおしえてください|どうやってお参りしますか|Please show me how people pay their respects here|you say|Customs differ from place to place, and there's often a sign.
+見ているだけでもいいですか|みているだけでもいいですか|お参りしなくてもいいですか|Is it all right if I just watch?|you say|It is. Stand a little to one side.
+二礼二拍手一礼|にれいにはくしゅいちれい|二回お辞儀、二回手をたたく、一回お辞儀|Two bows, two claps, one bow|on a sign|What many shrines suggest. A few have their own way, such as four claps.
+手水舎|てみずや|手を洗う所|The place to rinse your hands|on a sign|You'll also hear ちょうずや. Some are closed or have no ladles.
+土足厳禁|どそくげんきん|靴を脱いでください|No shoes inside|on a sign|Look for a shelf or a bag for your shoes.
+参拝時間|さんぱいじかん|お参りできる時間|Visiting hours|on a sign|Many temples close around four or five.
+御朱印をお願いします|ごしゅいんをおねがいします|御朱印を書いてください|Could I have the temple or shrine seal, please?|you say|Visit first, then ask. It's a record of a visit, so bring a proper book for it.
+鐘をついてもいいですか|かねをついてもいいですか|鐘を鳴らしてもいいですか|May I ring the bell?|you say|Always ask. Many bells tell the time for the whole neighbourhood.
+お線香をあげる|おせんこうをあげる|お線香に火をつけて立てる|To offer incense|you read|How many sticks, and whether they stand or lie, depends on the temple.
+# Remembering at home|うちの おまいり|uchi no omairi
+神棚|かみだな|家の中の小さい神社|A household Shinto shelf|you read|Usually up high. Plenty of homes don't have one.
+仏壇|ぶつだん|家族が亡くなった人に手を合わせる所|A household Buddhist altar|you read|Some are large and gold, and some fit on a bookshelf.
+手を合わせてもいいですか|てをあわせてもいいですか|お参りしてもいいですか|May I pay my respects?|you say|Ask the family first, and only if you'd like to.
+うちのやり方でいいですよ|うちのやりかたでいいですよ|この家と同じようにしてください|Just do it the way we do|family say|Each home has its own way, so watch and follow.
+お供えしてください|おそなえしてください|仏壇に置いてください|Please put this on the altar|you say|Said as you hand sweets or fruit to the family.
+お盆には帰りますか|おぼんにはかえりますか|お盆に家に帰りますか|Are you going home for Obon?|friends say|Mid-August in most places, and July in some.
+迎え火|むかえび|帰ってくる家族のための火|A small fire to welcome the family's dead|you read|Lit at the start of Obon in some homes. Many flats use a lantern.
+お墓参り|おはかまいり|お墓に行くこと|Visiting the family grave|you read|Often around the equinoxes and Obon.
+うちは特に何もしません|うちはとくになにもしません|家では何もしないです|We don't do anything in particular|you say|Very common, and nobody will mind.
+写真に話しかけるんです|しゃしんにはなしかけるんです|写真に話をします|I talk to the photo|friends say|There's no single way to remember someone.
+# In the classroom|じゅぎょう|jugyou
+気をつけ|きをつけ|まっすぐ立ってください|Stand straight|duty pupil says|Comes between 起立 and 礼 at some schools. The words vary from school to school.
+礼|れい|お辞儀をしてください|Bow|duty pupil says|A short nod from the waist is enough.
+着席|ちゃくせき|座ってください|Sit down|duty pupil says|Some classes never stand, and greet the teacher from their seats.
+今日の日直は誰ですか|きょうのにっちょくはだれですか|今日の当番は誰ですか|Who's on duty today?|teacher says|The job goes round the class. It might be you.
+分かる人は手を挙げてください|わかるひとはてをあげてください|答えが分かったら手を挙げます|Hands up if you know|teacher says|You say はい when you're called.
+まだ考えています|まだかんがえています|もう少し考えたいです|I'm still thinking|you say|A much better answer than silence.
+もう一度説明してもらえますか|もういちどせつめいしてもらえますか|もう一回教えてください|Could you explain that again?|you say|Someone else was hoping you'd ask.
+後ろに回してください|うしろにまわしてください|後ろの人に渡してください|Pass it back, please|teacher says|Take one handout, and give the rest to the person behind.
+補講|ほこう|休みになった授業の代わりの授業|A make-up class|on a sign|At university. It replaces a class that was 休講, called off.
+出席はどうやって取りますか|しゅっせきはどうやってとりますか|来たことをどうやって伝えますか|How is attendance taken?|you say|A card, a code, a slip of paper or not at all. Each teacher decides.
+# School clubs|ぶかつ|bukatsu
+見学してもいいですか|けんがくしてもいいですか|見てもいいですか|May I come and watch?|you say|You can watch as many clubs as you like.
+仮入部|かりにゅうぶ|少しの間だけ入ってみる|A trial period in a club|on a sign|Have a go first, and decide later.
+初心者でも大丈夫ですか|しょしんしゃでもだいじょうぶですか|初めてでもいいですか|Are beginners welcome?|you say|The answer's nearly always yes.
+よろしくお願いします|よろしくおねがいします|これからどうぞよろしく|I'm looking forward to being part of this|you say|Your name first, then this, then a small bow.
+もう一本|もういっぽん|もう一回やろう|One more!|teammates say|本 counts serves, shots and runs as well as bottles.
+ドンマイ|どんまい|大丈夫、気にしないで|Never mind!|teammates say|From "don't mind". It's for when someone misses.
+お疲れさまでした|おつかれさまでした|今日も頑張りましたね|Well done today|you say|To older students and coaches, at the end.
+少し休ませてください|すこしやすませてください|少し休みたいです|Please let me rest for a bit|you say|Say it as soon as you feel unwell. Nobody should play on.
+水を飲んできます|みずをのんできます|水を飲んで、戻ります|I'm going to get some water|you say|Any time. You don't need to wait for a break.
+今日は休みます|きょうはやすみます|今日は行きません|I won't be there today|you say|A short message is enough.
+# Days for a visit|おまいりの ひ|omairi no hi
+初詣|はつもうで|新年に初めて神社やお寺へ行く|The first visit of the year|you read|A shrine or a temple, whichever you like. Any day early in January is fine.
+福は内|ふくはうち|いいことが家に来るように|Good luck, come in!|people call out|Said at Setsubun in February, while throwing beans.
+お彼岸|おひがん|春分と秋分のころの七日間|The week around each equinox|you read|Many families visit graves. The equinoxes are public holidays.
+花まつり|はなまつり|お釈迦様の誕生日のお祝い|The flower festival, for the Buddha's birthday|on a sign|At temples on 8 April. It isn't a day off.
+七五三|しちごさん|三歳、五歳、七歳のお祝い|A celebration for children of 3, 5 and 7|you read|Around 15 November, though families go whenever suits them.
+お宮参り|おみやまいり|赤ちゃんの初めてのお参り|A baby's first shrine visit|you read|About a month after the birth. The baby's health comes first.
+合格祈願|ごうかくきがん|試験に受かりますように|A prayer to pass an exam|on a sign|You'll see it on charms and plaques in January.
+厄年|やくどし|気をつけたほうがいいと言われる年|An "unlucky" age|you read|An old custom. Some people mark it, and some never think about it.
+除夜の鐘|じょやのかね|大晦日の夜の鐘|The New Year's Eve bell|you read|Traditionally 108 strokes, at temples.
+どんなお祭りですか|どんなおまつりですか|お祭りについて教えてください|What kind of festival is it?|you say|People love being asked about their own.
