@@ -42,6 +42,8 @@
 @ word おじゃまします | said when you enter somebody's home
 @ word ごめんください | hello? is anyone home?
 @ word す | (stammering)
+@ word 切[き]れた | got cut off
+@ word 沼田[ぬまた]さん | Numata (with さん)
 [xn2lakebed wide time=dawn] The bottom of a drained lake, at dawn. Old stone walls, a gatepost, and stone steps leading up to the hills. Not one house.
 * noise wind
 * wait 1.2
@@ -95,7 +97,7 @@ mio 112 plain by=walk
 * wait .6
 fumi shock
 * sound record-scratch
-久田> ちょっと ！ あなた 、 今[いま] … 壁[かべ] を 通[とお]った=通る わ よ 。 | Hold on! Did you just... walk through the wall?
+久田> ちょっと ！ あなた 、 今[いま] … 壁[かべ] を 通[とお]り抜[ぬ]けた=通る わ よ 。 | Hold on! Did you just... walk through the wall?
 mio shock
 永瀬> えっ 。 | What?
 * wait .8
@@ -129,7 +131,7 @@ fumi 248 proud out
 - right | おじゃまします 。 明[あか]るくて=明るい 、 いい お宅[たく] です ね 。 | Thank you. What a lovely, bright house.
 - near | おじゃまします 。 風通[かぜとお]し が 、 よすぎる くらい です ね 。 | Thank you. It's almost too airy, isn't it? | そう な の よ 。 昔[むかし] から 、 すきま風[かぜ] が ひどくて=ひどい 。 … あなた 、 今[いま] 、 笑[わら]った=笑う ？ | I know. It's always been so drafty. ...Were you laughing just now?
 - wrong | あの 、 ここ 、 外[そと] です よ ね ？ | Um, this is outdoors, isn't it? | … お帰[かえ]り は 、 あちら です 。 あ 、 玄関[げんかん] から ね 。 | ...The way out is over there. By the front door, please.
-?? 永瀬[ながせ] は 、 なぜ 「 失礼[しつれい] だ 」 と 言[い]われました=言う か 。 | 玄関[げんかん] で は なく 、 壁[かべ] が あった=ある 所[ところ] から 入[はい]った=入る から です 。 | お土産[みやげ] を 持[も]って=持つ こなかった=来る から です 。 | 名前[なまえ] を 言[い]わなかった=言う から です 。
+?? 永瀬[ながせ]さん は 、 なぜ 「 失礼[しつれい] だ 」 と 言[い]われました=言う か 。 | 玄関[げんかん] で は なく 、 壁[かべ] が あった=ある 所[ところ] から 入[はい]った=入る から です 。 | お土産[みやげ] を 持[も]って=持つ こなかった=来る から です 。 | 名前[なまえ] を 言[い]わなかった=言う から です 。
 = house | There's nothing there now but a line of stones. To the people who lived there, it's still a wall. | Why was Nagase told that she was being rude?
 ^ 今[いま] は 、 石[いし] が 並[なら]んで いる だけ です 。 でも 、 住[す]んで いた 人[ひと] に とって は 、 そこ は 今[いま] でも 壁[かべ] です 。
 [xn2lakebed mid] Hisada gives Nagase a tour. She points at a patch of mud as if it were a brand-new kitchen.
@@ -143,7 +145,7 @@ fumi 248 proud down,point
 fumi shock down,stop
 久田> あ 、 開[あ]けない=開ける で ！ 今[いま] 、 散[ち]らかって=散らかる いる から ！ | Oh, don't open it! It's a mess in there!
 mio dizzy
-永瀬> 開[あ]ける 、 と 言[い]われて=言う も … 。 | Open what, exactly...? | think
+永瀬> 開[あ]ける も 何[なに]も … 。 | Open what, exactly...? | think
 * wait .8
 % 言[い]わせて=言う もらえない | If I Could Just Say
 [xn2lakebed mid] Nagase sits on the ground at a low table, and takes a deep breath. Hisada sits opposite her.
@@ -159,7 +161,7 @@ fumi 256 happy pose=seiza hold=kettle,r
 * wait .6
 [xn2lakebed mid] Riku leans in from the side, holding a rice ball out to Nagase.
 mio 92 sweat
-rikukun 240 happy from=right by=hop hold=onigiri,r
+rikukun 240 happy down,reach from=right by=hop hold=onigiri,r
 永瀬> 実[じつ] は 、 来年[らいねん] から … 。 | To tell you the truth, from next year...
 リク> はい 、 おにぎり 。 中[なか] は 、 魚[さかな] 。 … この 湖[みずうみ] の じゃ ない よ 。 | Here, a rice ball. There's fish in it. ...Not from this lake.
 永瀬> … いただきます 。 | ...Thank you.
@@ -219,7 +221,6 @@ sugimori 248 plain
 mio 92 sweat
 sugimori 248 plain
 * wait .6
-sugimori happy
 杉森> … いい 話[はなし] で は ない 、 と いう 顔[かお] だ 。 | ...From your face, it isn't good news.
 永瀬> … すみません 。 | ...I'm sorry.
 杉森> いや 。 黙[だま]って 帰[かえ]った=帰る 人[ひと] も いた=いる から な 。 | No. Others have gone home without saying anything.
@@ -236,7 +237,7 @@ rikukun 262 happy
 &= always
 % 四時[よじ] の サイレン | The Four O'Clock Siren
 [xn2lakebed wide] Everybody's outside now. Nagase unfolds the notice, and the three of them gather in front of her.
-* clock 15:55
+* clock 16:00
 * noise wind
 mio 46 sweat hold=xn2dry,both
 fumi 160 happy
@@ -248,16 +249,14 @@ rikukun 288 happy
 mio dizzy
 永瀬> … 今[いま] ！ ？ | ...Now?!
 * wait .8
-[xn2lakebed wide time=evening cut=fade] Late afternoon. A siren on a pole starts to wail. Hisada, Sugimori and Riku stop talking.
-* clock 16:00
+[xn2lakebed wide time=evening cut=fade] The siren on its pole is wailing. It wails once a day, at four. Hisada, Sugimori and Riku stop talking.
 * noise wind
 + xn2siren 30 190 110
 fumi 100 plain
 sugimori 168 plain
 rikukun 226 sad
-* sound ferry-horn
 * wait 1.2
-久田> あら 、 もう 時間[じかん] 。 … お鍋[なべ]=鍋 の ふた 、 閉[し]めた=閉める かしら 。 | Oh, is it time already? ...Did I put the lid back on the pot?
+久田> あら 、 もう 時間[じかん] 。 … お鍋[なべ]=鍋 の ふた 、 した=する かしら 。 | Oh, is it time already? ...Did I put the lid back on the pot?
 リク> おばあちゃん 、 お鍋[なべ]=鍋 、 ない よ 。 | There isn't a pot.
 久田> 気持[きも]ち の 問題[もんだい] よ 。 | It's the thought that counts.
 * wait .8
@@ -283,7 +282,7 @@ mio C sad
 mio 120 plain down,ear hold=phone,r
 * sound phone-ring
 * wait 1
-永瀬> 所長[しょちょう] 、 出[で]ない=出る な 。 もう 、 帰[かえ]った=帰る きり か 。 | He isn't answering. I suppose he went home, and that was that.
+永瀬> 所長[しょちょう] 、 出[で]ない=出る な 。 朝[あさ] 、 電話[でんわ] が 切[き]れた きり だ 。 | He isn't answering. Not a word since we got cut off this morning.
 * wait .8
 mio puzzled
 永瀬> … ん ？ | ...Hm?
@@ -313,16 +312,16 @@ mio C shock down,ear hold=phone,r
 rikukun 170 proud down,point
 * wait .5
 リク> 手[て] が 一本[いっぽん] しか ない 、 大[おお]きい 魚[さかな] な ん だ よ 。 | It's a big fish, and it's only got one arm.
-? 沼田[ぬまた] の 「 当分[とうぶん] の 間[あいだ] 」 は 、 ここ で は どんな 意味[いみ] です か 。 | 「 もう 、 ずっと 」 と いう 意味[いみ] です 。 | 「 来年[らいねん] だけ 」 と いう 意味[いみ] です 。 | 「 四時[よじ] まで 」 と いう 意味[いみ] です 。
+? 沼田[ぬまた]さん の 「 当分[とうぶん] の 間[あいだ] 」 は 、 ここ で は どんな 意味[いみ] です か 。 | 「 もう 、 ずっと 」 と いう 意味[いみ] です 。 | 「 来年[らいねん] だけ 」 と いう 意味[いみ] です 。 | 「 四時[よじ] まで 」 と いう 意味[いみ] です 。
 = notice | The words mean "for the time being", but Nagase hears what's behind them, and he hangs up instead of saying no. | What does Numata's "for the time being" mean here?
 ^ 言葉[ことば] の 上[うえ] で は 「 しばらく 」 です が 、 終[お]わり が いつ か 言[い]いません 。 永瀬[ながせ] が 「 ずっと です よ ね 」 と 聞[き]く と 、 電話[でんわ] は 切[き]れて しまいました 。
 ? 杉森[すぎもり]さん に よる と 、 昔[むかし] の 村[むら] は どう なって います=いる か 。 | 水[みず] の 中[なか] な の に 、 少[すこ]し ずつ きれい に なって います=いる 。 | 毎年[まいとし] 、 少[すこ]し ずつ 崩[くず]れて=崩れる います=いる 。 | 四十年[よんじゅうねん] 前[まえ] と 、 何[なに] も 変[か]わって=変わる いません=いる 。
 = steps | 古くなるどころか、きれいになりつつある: far from getting older, it's gradually getting tidier. | According to Sugimori, what's happening to the old village?
 ^ 「 〜どころか 」 は 、 予想[よそう] と 反対[はんたい] だ と 言[い]う とき に 使[つか]います 。 「 〜つつ ある 」 は 、 今[いま] 変[か]わって いる 途中[とちゅう] だ と いう 意味[いみ] です 。
-? 杉森[すぎもり]さん が 「 知[し]らない こと に して いる 」 と 言[い]った=言う の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 何[なに] か 気[き]づいて いる が 、 言[い]いたくない=言う から です 。 | 本当[ほんとう] に 、 何[なに] も 知[し]らない から です 。 | 永瀬[ながせ] の 名前[なまえ] を 忘[わす]れた=忘れる から です 。
+? 杉森[すぎもり]さん が 「 知[し]らない こと に して いる 」 と 言[い]った=言う の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 何[なに] か 気[き]づいて いる が 、 言[い]いたくない=言う から です 。 | 本当[ほんとう] に 、 何[なに] も 知[し]らない から です 。 | 永瀬[ながせ]さん の 名前[なまえ] を 忘[わす]れた=忘れる から です 。
 = steps | 知らない is "I don't know". 知らないことにしている is "I act as if I don't". He has an idea, and would rather leave it alone. | Why do you think Sugimori said he's "decided not to know"?
 ^ 「 知[し]らない 」 と 「 知[し]らない こと に して いる 」 は 、 違[ちが]います 。 後[あと] の ほう は 、 本当[ほんとう] は 何[なに] か 知[し]って いる 、 または 、 気[き]づいて いる とき の 言葉[ことば] です 。
-? 帰[かえ]る とき 、 みんな が 「 いってきます 」 と 言[い]った=言う の は 、 なぜ です か 。 | 今[いま] でも 、 ここ が 自分[じぶん] の 家[いえ] だ と 思[おも]って=思う いる から です 。 | これから 、 旅行[りょこう] に 行[い]く から です 。 | 永瀬[ながせ] に 、 道[みち] を 聞[き]かれた=聞く から です 。
+? 帰[かえ]る とき 、 みんな が 「 いってきます 」 と 言[い]った=言う の は 、 なぜ です か 。 | 今[いま] でも 、 ここ が 自分[じぶん] の 家[いえ] だ と 思[おも]って=思う いる から です 。 | これから 、 旅行[りょこう] に 行[い]く から です 。 | 永瀬[ながせ]さん に 、 道[みち] を 聞[き]かれた=聞く から です 。
 = leaving | You say いってきます when you leave your own home and mean to come back. | Why did everyone say いってきます when they left?
 ^ 「 いってきます 」 は 、 自分[じぶん] の 家[いえ] を 出[で]る とき の 挨拶[あいさつ] です 。 「 また 帰[かえ]って くる 」 と いう 気持[きも]ち が 入[はい]って います 。
 ~ 〜どころか says the truth is the opposite of what you'd expect. 〜つつある is a change under way. 〜かねます is a very polite "I can't". 〜たところで is "even if I did, it wouldn't help". And 〜ことにしている can be a quiet way to say "I know, but don't ask".

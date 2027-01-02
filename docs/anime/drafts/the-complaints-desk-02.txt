@@ -45,6 +45,9 @@
 @ word 賢[かしこ]すぎ | too clever
 @ word 子[こ]ども | a child
 @ word 足音[あしおと] | footsteps
+@ word つきました | (ため息をつきました) let out (a sigh)
+@ word ふた | a lid
+@ word とおり | just as, exactly what
 [xn2cellar mid] Arai holds a handset to her ear. Her face is furious, and her voice is like silk.
 * clock 10:20
 * noise office
@@ -57,7 +60,7 @@ botan C angry down,ear hold=xn2handset,r
 botan 170 plain hold=xn2handset,r
 nishi 60 puzzled
 samuel 280 puzzled
-新井> 向井[むかい]さん 。 うち の 炊飯器[すいはんき] 、 ため息[いき] なんて つきました=尽きる っけ 。 | Mukai. Do our rice cookers sigh?
+新井> 向井[むかい]さん 。 うち の 炊飯器[すいはんき] 、 ため息[いき] なんて つきました っけ 。 | Mukai. Do our rice cookers sigh?
 向井> つく わけ が ない だろう 。 … 歌[うた]う だけ だ 。 | Of course they don't. ...They only sing.
 * sound rimshot
 * titles
@@ -83,7 +86,7 @@ papa 258 angry down,ear hold=phone,r
 - wrong | 失礼[しつれい] です が 、 カレー は 、 週[しゅう] に 何回[なんかい] です か 。 | Excuse me for asking, but how many times a week DO you have curry? | … 五回[ごかい] です 。 それ が 、 何[なに] か ？ | ...Five. And what of it?
 * wait .6
 papa plain
-客> ほか に は … 、 「 電話[でんわ] は 、 あと に しません=知る か 」 と か 。 | Well... things like, "Couldn't the phone wait till later?"
+客> ほか に は … 、 「 電話[でんわ] は 、 あと に しません=する か 」 と か 。 | Well... things like, "Couldn't the phone wait till later?"
 nishi puzzled
 西> … 電話[でんわ] は 、 あと に 。 | ..."Couldn't the phone wait?"
 [kitchen mid] The customer's kitchen. The rice cooker, with its two little eyes, seems to be looking at him.
@@ -98,7 +101,7 @@ papa 92 sweat down,ear hold=phone,r
 nishi 92 puzzled hold=xn2handset,r
 samuel 248 plain
 西> 向井[むかい]さん 。 炊飯器[すいはんき] が 言[い]える=言う 言葉[ことば] は 、 いくつ です か 。 | Mukai, how many things can our rice cookers say?
-向井> 三[みっ]つ だ 。 「 ご飯[はん] が 炊[た]けました=炊く 」 「 ふた=降る が 開[あ]いて います=いる 」 。 それ から … 。 | Three. "The rice is ready." "The lid is open." And...
+向井> 三[みっ]つ だ 。 「 ご飯[はん] が 炊[た]けました=炊く 」 「 ふた が 開[あ]いて います=いる 」 。 それ から … 。 | Three. "The rice is ready." "The lid is open." And...
 samuel sad
 向井> 「 お疲[つか]れさま でした 」 。 私[わたし] が 、 入[い]れた=入れる 。 | "You've had a long day." I put that one in.
 * wait .8
@@ -169,7 +172,7 @@ yui 258 sweat down,ear hold=phone,r
 ?> ユイ | … お父[とう]さん に 、 言[い]う ？ | ...Are you going to tell Dad? | 西
 - right | 私[わたし] から は 、 言[い]いません=言う 。 ユイさん の 声[こえ] で 、 言[い]って みません か 。 | He won't hear it from me. Would you like to try telling him in your own voice?
 - near | 私[わたし] から は 、 言[い]いません=言う 。 でも 、 うそ は よくない です よ 。 | He won't hear it from me. But it isn't good to lie, you know. | … ほら 。 大人[おとな] は 、 すぐ 「 でも 」 って 言[い]う 。 | ...See? Grown-ups always say "but".
-- wrong | 本当[ほんとう] の こと を 、 お父様[とうさま] に お伝[つた]え します=する 。 | I shall inform your father of the truth. | えっ … 。 ピッ 。 ふた=降る が 、 開[あ]いて います=いる 。 | What...? Beep. The lid is open.
+- wrong | 本当[ほんとう] の こと を 、 お父様[とうさま] に お伝[つた]え します=する 。 | I shall inform your father of the truth. | えっ … 。 ピッ 。 ふた が 、 開[あ]いて います=いる 。 | What...? Beep. The lid is open.
 &= good | 自分[じぶん] の 声[こえ] で | In Her Own Voice | 私からは with は means "not from me, at least". It keeps the secret, and leaves the door open for her to tell it.
 ^ 「 私[わたし] から は 、 言[い]いません 」 の 「 は 」 は 、 「 ほか の 人[ひと] は 言[い]う か も しれない 」 と いう 意味[いみ] を 含[ふく]みます 。 西[にし] は 、 ユイ が 自分[じぶん] で 話[はな]せる よう に しました 。
 [kitchen mid] Yui stands in front of her father. He has come back with a pen, and has put his phone down on the table.
@@ -182,7 +185,7 @@ papa shock
 * wait .8
 papa laugh
 客> なんだ … 。 炊飯器[すいはんき] に 、 怒[おこ]られて=怒る いた=いる ん じゃ なかった=ない の か 。 | So it wasn't the rice cooker telling me off...
-&= oops | ふた=降る が 開[あ]いて います=いる | The Lid Is Open | She asked you something in her own voice, and a でも or an お伝えします sent her straight back behind the rice cooker.
+&= oops | ふた が 開[あ]いて います=いる | The Lid Is Open | She asked you something in her own voice, and a でも or an お伝えします sent her straight back behind the rice cooker.
 ^ ユイ は 、 初[はじ]めて 自分[じぶん] の 声[こえ] で 話[はな]しました 。 「 うそ は よくない 」 と 言[い]う 前[まえ] に 、 まず 、 安心[あんしん] させて あげたい ところ でした 。
 [kitchen mid] The customer is back. He stares at the rice cooker, and the rice cooker says nothing. Behind it, a side ponytail is showing.
 papa 92 puzzled down,ear hold=phone,r
@@ -265,8 +268,8 @@ samuel C sad
 [xn2cellar mid] Arai is on the phone. Her hand is squeezing nothing at all, and her voice has begun to shake.
 * noise office
 botan 170 sweat down,ear hold=xn2handset,r
-新井> … お客様[きゃくさま] の 、 おっしゃる 、 とおり=通る 、 で … 。 で … 。 で も … ！ | ...You're absolutely... right, sir... b... b... but...!
-? お客[きゃく]さん の 炊飯器[すいはんき] が 、 本当[ほんとう] に 言[い]える=言う 言葉[ことば] は 、 どれ です か 。 | 「 お疲[つか]れさま でした 」 です 。 | 「 また カレー です か 」 です 。 | 「 電話[でんわ] は 、 あと に しません=知る か 」 です 。
+新井> … お客様[きゃくさま] の 、 おっしゃる 、 とおり 、 で … 。 で … 。 で も … ！ | ...You're absolutely... right, sir... b... b... but...!
+? お客[きゃく]さん の 炊飯器[すいはんき] が 、 本当[ほんとう] に 言[い]える=言う 言葉[ことば] は 、 どれ です か 。 | 「 お疲[つか]れさま でした 」 です 。 | 「 また カレー です か 」 です 。 | 「 電話[でんわ] は 、 あと に しません=する か 」 です 。
 = curry | There are only three, and that's the one Mukai put in himself. The others came from somebody small. | Which of these can the customer's rice cooker really say?
 ^ 炊飯器[すいはんき] が 言[い]える の は 、 「 ご飯[はん] が 炊[た]けました 」 「 ふた が 開[あ]いて います 」 「 お疲[つか]れさま でした 」 の 三[みっ]つ です 。 ほか は 、 ユイ の 言葉[ことば] でした 。
 ? 西[にし] は 、 なぜ 人[ひと] が 話[はな]して=話す いる と 気[き]づきました か 。 | 「 ピッ 」 と いう 音[おと] が 、 機械[きかい] の 音[おと] で は なかった=ない から です 。 | 炊飯器[すいはんき] が 、 歌[うた] を 歌[うた]わなかった=歌う から です 。 | お客[きゃく]さん が 、 先[さき] に 教[おし]えて=教える くれた=くれる から です 。

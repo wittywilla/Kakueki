@@ -41,6 +41,7 @@
 @ word 自転車屋[じてんしゃや]さん | a bicycle shop (with さん)
 @ word 古[ふる]すぎて | being too old
 @ word つなぐ | to join together
+@ word 配線[はいせん] | wiring
 [xn2railsshut mid] A small railroad crossing on a bright morning. The bar is down and the red lights are on. Nobody is about yet.
 * noise birds
 + xn2bar 62 158 130
@@ -69,14 +70,14 @@ akari puzzled
 * noise birds
 nagasawa 130 plain from=right by=walk wear=hivis hat=hardhat
 * wait .5
-長沢> 設備[せつび] に 、 異常[いじょう] は なし 。 線[せん] も 、 機械[きかい] も 、 まったく 正常[せいじょう] だ 。 | No fault in the equipment. The wires, the machine, everything's perfectly normal.
+長沢> 設備[せつび] に 、 異常[いじょう] は なし 。 配線[はいせん] も 、 機械[きかい] も 、 まったく 正常[せいじょう] だ 。 | No fault in the equipment. The wires, the machine, everything's perfectly normal.
 akari 262 happy from=right by=run
 千佳> 鉄道[てつどう] の 方[かた] です か ！ あの 声[こえ] 、 また しゃべりました=しゃべる よ 。 | Are you from the railroad? That voice has been talking again!
 [xn2rails mid] Chika is very excited. Nagasawa isn't.
 nagasawa 92 plain wear=hivis hat=hardhat
 akari 248 happy up,up
 長沢> 「 また 」 と いう こと は 、 昨日[きのう] も です か 。 | "Again"? So it did this yesterday, too?
-千佳> 昨日[きのう] は 「 お忘[わす]れ物[もの]=忘れ物 の ない よう 」 。 そう したら=知る 、 私[わたし] 、 お弁当[べんとう] を 忘[わす]れて=忘れる いた=いる ん です ！ | Yesterday it was "Please make sure you have all your belongings". And I'd forgotten my lunch!
+千佳> 昨日[きのう] は 「 お忘[わす]れ物[もの]=忘れ物 の ない よう 」 。 そう したら=する 、 私[わたし] 、 お弁当[べんとう] を 忘[わす]れて=忘れる いた=いる ん です ！ | Yesterday it was "Please make sure you have all your belongings". And I'd forgotten my lunch!
 千佳> 先週[せんしゅう] は 「 足元[あしもと] に ご注意[ちゅうい] ください 」 。 その 日[ひ] 、 校長先生[こうちょうせんせい] が 階段[かいだん] で 転[ころ]びました=転ぶ 。 | And last week it was "Please watch your step". That very day, our principal fell down the stairs.
 nagasawa puzzled
 長沢> けが は 、 なかった=ない ん です か 。 | Was anybody hurt?
@@ -87,6 +88,7 @@ akari smug
 * wait .5
 [xn2rails wide] The crossing and the morning sky, without one cloud in it.
 * wait 1
+* mark rain
 長沢> … 降[ふ]る わけ が ありません 。 | ...It can't possibly rain. | off
 * sound rimshot
 * wait .6
@@ -144,6 +146,7 @@ nomura smug
 野村> 膝[ひざ] が 、 痛[いた]い ん だ 。 雨[あめ] の 前[まえ] は 、 必[かなら]ず ね 。 | My knee hurts. It always does, before rain.
 * sound cloth
 * wait .5
+nomura smug down,hold hold=xn2umbshut,r
 野村> 持[も]って=持つ いき=行く なさい 。 返[かえ]す の は 、 いつ でも いい から 。 | Here, take one. Bring it back whenever you like.
 長沢> いえ 、 けっこう です 。 この 空[そら] で 、 降[ふ]る はず が ありません から 。 | No, thank you. With a sky like this, it can't rain.
 * wait 1
@@ -168,7 +171,7 @@ akari 226 happy umb,down hold=umbrella,l
 千佳> 明日[あした] は 、 何[なん] て 言[い]う ん でしょう ね 。 | I wonder what it'll say tomorrow.
 長沢> 明日[あした] は 、 もう 言[い]いません=言う 。 私[わたし] が 直[なお]します=直す から 。 | It won't say anything tomorrow. I'm going to fix it.
 akari puzzled
-千佳> 直[なお]す … ？ だって 、 どこ も 壊[こわ]れて=壊れる いない=いる ん でしょう ？ | Fix it...? But you said nothing was broken.
+千佳> 直[なお]す … ？ だって 、 どこ も 壊[こわ]れて=壊れる いない=いる ん でしょう ？ | Fix it...? But nothing's broken, is it?
 * wait .8
 nagasawa puzzled
 長沢> … それ は 、 そう です が 。 | ...Well, no. It isn't.
@@ -183,7 +186,7 @@ nagasawa 130 plain wear=blanket
 * sound switch-on
 声> 本日[ほんじつ] は 。 傘[かさ] を 。 お持[も]ち ください 。 | Today. An umbrella. Please take with you. | off
 * wait .4
-長沢> … おかしい 。 一[ひと]つ の 文[ぶん] な の に 、 声[こえ] の 高[たか]さ が 、 少[すこ]し ずつ 違[ちが]う 。 | ...That's odd. It's one sentence, but the pitch is a little different each time.
+長沢> … おかしい 。 一[ひと]つ の 文[ぶん] な の に 、 声[こえ] の 高[たか]さ が 、 少[すこ]し ずつ 違[ちが]う 。 | ...That's odd. It's one sentence, but the pitch shifts a little from one part to the next.
 [tabletop close] The recording as a picture of its sound. It falls into three pieces, and the noise behind each of them is different.
 + xn2soundwave 170 112 170
 * mark wave
@@ -230,8 +233,8 @@ boss sweat
 ^ 「 承知[しょうち] しました 」 と 言[い]う と 、 話[はなし] は そこ で 終[お]わって しまいます 。 まだ 知[し]りたい こと が ある とき は 、 「 〜 させて いただけません か 」 が 使[つか]えます 。
 [xn2rails wide] The next morning. The bell rings, the train has gone, and nothing else is said. Chika and Nomura both look up at the loudspeaker, waiting.
 * noise birds
-akari 150 sad
-nomura 250 sad
+akari 150 puzzled
+nomura 250 puzzled
 nagasawa 60 sweat wear=hivis hat=hardhat
 * wait 1.5
 長沢> … やはり 、 もう 一度[いちど] 、 つけます=つける 。 | ...I think I'll switch it back on after all.
@@ -265,7 +268,7 @@ nagasawa C shock wear=hivis hat=hardhat
 nagasawa puzzled
 長沢> … いや 、 ある 。 「 長沢[ながさわ] 」 は 、 この 線[せん] の 駅名[えきめい] だ 。 | ...No. There is. Nagasawa's the name of a stop on this line.
 * wait 1
-[xn2railsnight wide] The light in the bicycle shop goes out. Nagasawa turns to look.
+[xn2railsdark wide] The light in the bicycle shop has just gone out. Nagasawa turns to look.
 * sound switch-off
 nagasawa 150 puzzled back=1 wear=hivis hat=hardhat
 * wait 1.5
@@ -274,9 +277,9 @@ nagasawa 150 puzzled back=1 wear=hivis hat=hardhat
 * noise birds
 akari 170 sweat down,hold hold=phone,r
 * wait .6
-千佳> 私[わたし] 、 あの 声[こえ] を 、 前[まえ] に も 聞[き]いた=聞く こと が ある 気[き] が する ん です 。 | I've got a feeling I've heard that voice somewhere before.
+千佳> 私[わたし] 、 あの 声[こえ] を 、 どこ か 別[べつ] の 場所[ばしょ] でも 聞[き]いた=聞く こと が ある 気[き] が する ん です 。 | I've got a feeling I've heard that voice somewhere else, too.
 ? 「 降[ふ]る わけ が ありません 」 と 言[い]った=言う とき 、 長沢[ながさわ]さん は どう 思[おも]って=思う いました=いる か 。 | 絶対[ぜったい] に 雨[あめ] は 降[ふ]らない=降る と 思[おも]って=思う いました=いる 。 | たぶん 雨[あめ] が 降[ふ]る だろう と 思[おも]って=思う いました=いる 。 | 雨[あめ] が 降[ふ]る 理由[りゆう] を 知[し]りたい=知る と 思[おも]って=思う いました=いる 。
-= machine | 〜わけがない is "there's no way". By four o'clock, they were wet through. | What did Nagasawa think when they said 降るわけがありません?
+= rain | 〜わけがない is "there's no way". By four o'clock, they were wet through. | What did Nagasawa think when they said 降るわけがありません?
 ^ 「 〜 わけ が ない 」 は 、 「 絶対[ぜったい] に 〜 ない 」 と 強[つよ]く 思[おも]う とき に 使[つか]います 。 空[そら] が 青[あお]かった ので 、 長沢[ながさわ]さん は 傘[かさ] も 断[ことわ]りました 。
 ? 課長[かちょう] が 放送[ほうそう] を 止[と]めたい=止める の は 、 なぜ です か 。 | 苦情[くじょう] が 来[く]る と 、 困[こま]る から です 。 | 電車[でんしゃ] の 時間[じかん] が 、 遅[おく]れて=遅れる いる から です 。 | 雨[あめ] の 予報[よほう] が 、 外[はず]れた=外れる から です 。
 = chief | No complaint had come, only three thank-you notes. He was worried about one that didn't exist yet. | Why did the section chief want the announcement switched off?

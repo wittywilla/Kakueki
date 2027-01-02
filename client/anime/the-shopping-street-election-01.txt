@@ -29,15 +29,16 @@
 @ word 立候補[りっこうほ] | standing for election
 @ word コロッケ | a croquette
 @ word お豆腐[とうふ] | tofu
-@ word 一個[いっこ] | one (small thing)
+@ word 一丁[いっちょう] | one block (of tofu)
 @ word 試供品[しきょうひん] | a free sample
 @ word 目覚[めざ]まし時計[どけい] | an alarm clock
 @ word 街灯[がいとう] | a street light
-@ word ずれない | not to drift, to stay exact
+@ word 狂[くる]わない | (of a clock) never goes wrong, keeps perfect time
 @ word 限[かぎ]って | (に限って) only when; of all times
 @ word 限[かぎ]ります | (に限ります) is limited to
 @ word やさしく | kindly, nicely
 @ word ころ | the time when
+@ word 万年筆[まんねんひつ] | a fountain pen
 @ word 美容室[びようしつ] | a hair salon
 @ word ひばり通[どお]り | Hibari Street
 @ word 三十年[さんじゅうねん] | thirty years
@@ -68,11 +69,11 @@
 * noise none
 + xn2tally 170 100 150
 * wait 1
-江口> 花井[はない]さん 、 四票[よんひょう] 。 大森[おおもり]さん 、 四票[よんひょう] 。 ルミさん と 柴田[しばた]さん が 、 三票[さんびょう] ずつ 。 | Hanai, four votes. Ōmori, four. Rumi and Shibata, three each. | off
-花井> 合[あ]わせて 、 十四票[じゅうよんひょう] 。 店[みせ] は 十四軒[じゅうよんけん] 。 ちょうど です ね 。 | Fourteen in all. Fourteen shops. That's everybody. | off
+江口> 大森[おおもり]さん 、 四票[よんひょう] 。 花井[はない]さん 、 四票[よんひょう] 。 柴田[しばた]さん と ルミさん が 、 三票[さんびょう] ずつ 。 | Ōmori, four votes. Hanai, four. Shibata and Rumi, three each. | off
+花井> 合[あ]わせて 、 十四票[じゅうよんひょう] 。 店[みせ] は 十四軒[じゅうよんけん] 。 ちょうど ね 。 | Fourteen in all. Fourteen shops. That's everybody. | off
 * wait .8
 [xn2meeting mid] Eguchi gives the empty ballot box one last shake. Something rustles inside.
-jun 170 happy hold=xn2ballotbox,both
+jun 170 happy hold=xn2ballotbox,both wear=apron
 * wait .6
 * sound rattle
 jun puzzled
@@ -101,8 +102,8 @@ jun 92 plain from=left by=walk hold=xn2ballotbox,both wear=apron
 江口> そして 、 この 四人[よにん] は … とても 、 仲[なか] が 悪[わる]い 。 | And those four... really don't get along. | off
 * wait .8
 [xn2arcade mid] Hanai and Ōmori, both in aprons, are arguing nose to nose.
-tomoe 92 angry wear=apron
-omori 248 angry wear=apron
+tomoe 116 angry wear=apron face=1
+omori 224 angry wear=apron face=-1
 * sound thump
 花井> ポスター の 順番[じゅんばん] は 、 店[みせ] の 古[ふる]い 順[じゅん] に 決[き]まって=決まる います=いる ！ | The posters go in order of age. The oldest shop comes first!
 大森> ばか を 言[い]え=言う ！ 声[こえ] の 大[おお]きい 順[じゅん] だ ！ | Nonsense! It goes by who has the loudest voice!
@@ -121,10 +122,12 @@ genzo 290 angry from=right by=walk
 jun 170 sweat hold=xn2ballotbox,both wear=apron
 江口> ポスター の 順番[じゅんばん] を めぐって 、 もう 一時間[いちじかん] 。 | They've been fighting over the order of the posters for an hour. | think
 * wait .6
+* mark why
 江口> 私[わたし] は 、 春[はる] に 帰[かえ]って=帰る きた ばかり だ 。 だれ と も 、 けんか して いない=いる 。 … だから 、 選挙[せんきょ] の 委員[いいん] に された=する 。 | I only came back in spring. I haven't fallen out with anyone. ...So they made me run the election. | think
 * wait .8
 * camera in to=jun zoom=1.6 in=0
 jun plain
+* mark order
 江口> あの ！ 名前[なまえ] の 、 あいうえお 順[じゅん] で ！ | Excuse me! How about by name, in alphabetical order?
 [xn2arcade wide] All four of them turn and stare at the same moment. Silence.
 tomoe 50 plain wear=apron
@@ -137,7 +140,7 @@ genzo 276 plain
 大森> … なるほど 。 | ...Huh.
 花井> … いい でしょう 。 | ...That will do.
 * react tomoe nod
-柴田> 委員[いいん] は 、 かしこい な 。 | Clever, this one.
+柴田> 今度[こんど] の 委員[いいん] は 、 かしこい な 。 | Clever, this one.
 % コロッケ | Croquettes
 [xn2arcade mid] Ōmori comes up close to Eguchi, looks left, looks right, and holds out a plate of hot croquettes.
 * clock 13:20
@@ -170,7 +173,7 @@ tomoe 248 happy from=right by=walk wear=apron hold=xn2tofu,both
 * wait .5
 花井> これ 、 余[あま]った=余る お豆腐[とうふ] 。 捨[す]てる より は 、 いい でしょう ？ | Some leftover tofu. Better than throwing it out, isn't it?
 江口> さっき 、 「 売[う]り切[き]れ 」 と 書[か]いて=書く ありました=ある けど 。 | A minute ago your sign said "sold out".
-花井> … 最後[さいご] の 一個[いっこ] は 、 いつも 余[あま]る の 。 | ...The last one's always left over.
+花井> … 最後[さいご] の 一丁[いっちょう] は 、 いつも 余[あま]る の 。 | ...The last one's always left over.
 [xn2arcade mid] Ten minutes later. Now it's Rumi, with a jar of hair wax.
 jun 92 sweat wear=apron
 satsuki 248 smug from=right by=walk hold=xn2hairwax,both
@@ -182,11 +185,11 @@ satsuki 248 smug from=right by=walk hold=xn2hairwax,both
 jun 92 sweat wear=apron
 genzo 248 proud from=right by=walk hold=xn2alarm,both
 * sound bike-bell
-柴田> 目覚[めざ]まし時計[どけい] だ 。 正確[せいかく] だ ぞ 。 一日[いちにち] に 、 一秒[いちびょう] も ずれない 。 | An alarm clock. It's accurate, too. Doesn't lose a second in a day.
+柴田> 目覚[めざ]まし時計[どけい] だ 。 正確[せいかく] だ ぞ 。 一日[いちにち] に 、 一秒[いちびょう] も 狂[くる]わない 。 | An alarm clock. It's accurate, too. Doesn't lose a second in a day.
 江口> 今[いま] 、 鳴[な]って=鳴る います=いる けど … 。 | It's ringing now, though...
 柴田> … 起[お]きろ=起きる と いう こと だ 。 | ...It's telling you to wake up.
 jun dizzy
-江口> 選挙[せんきょ] に 限[かぎ]って 、 みんな 、 やさしく なる 。 | Funny how everyone turns nice when there's an election. | think
+江口> 選挙[せんきょ] の とき に 限[かぎ]って 、 みんな 、 やさしく なる 。 | Funny how everyone turns nice when there's an election. | think
 % 投票[とうひょう] の 練習[れんしゅう] | A Practice Vote
 [xn2meeting wide cut=wipe] An upstairs meeting room with three clocks, each showing a different time. Eguchi stands by the ballot box. Hanai, Shibata and Rumi wait their turn.
 * clock 16:00
@@ -194,9 +197,9 @@ jun dizzy
 + desk 110 168 56
 + xn2ballotbox 110 150 66
 jun 46 plain wear=apron feet=slippers
-tomoe 176 happy wear=apron feet=slippers
-genzo 238 plain feet=slippers
-satsuki 298 happy feet=slippers
+tomoe 150 happy wear=apron feet=slippers
+genzo 204 plain feet=slippers
+satsuki 256 happy feet=slippers
 江口> では 、 投票[とうひょう] の 練習[れんしゅう] を 始[はじ]めます=始める 。 本番[ほんばん] は 、 日曜日[にちようび] です 。 | Right, let's practice voting. The real one is on Sunday.
 柴田> 待[ま]て=待つ 。 今[いま] は 、 三時[さんじ] 五十八分[ごじゅうはちふん] だ 。 | Wait. It's 3:58.
 ルミ> うち の 時計[とけい] は 、 四時[よじ] 二分[にふん] です けど 。 | My clock says 4:02.
@@ -217,23 +220,23 @@ jun 92 plain wear=apron
 花井> あの ね 、 江口[えぐち]さん 。 向[む]かい の 帽子屋[ぼうしや]さん 、 先月[せんげつ] 九十[きゅうじゅう] に なった=なる の 。 もう 投票[とうひょう] は できない=できる の か って 、 心配[しんぱい] して いて=いる 。 | You know, Eguchi, the hatter across the street turned ninety last month, and is worried they can't vote any more.
 * wait .6
 * mark who
-?> 花井 | 投票[とうひょう] できる の は 、 どんな 人[ひと] です か 。 | Who's allowed to vote? | 江口
+?> 花井 | 投票[とうひょう] できる の は 、 どんな 人[ひと] な の ？ | Who's allowed to vote? | 江口
 - right | 年齢[ねんれい] を 問[と]わず 、 店[みせ] を 持[も]って=持つ いる 方[かた] なら 、 どなた でも できます=できる 。 | Anyone who has a shop here, whatever their age.
 - near | 年齢[ねんれい] に よって は 、 店[みせ] を 持[も]って=持つ いる 方[かた] でも 、 できない=できる 場合[ばあい] が あります=ある 。 | Depending on your age, you might not be able to, even if you have a shop. | まあ … 。 では 、 九十[きゅうじゅう] で は だめ な の ね ？ | Oh... So ninety's too old?
-- wrong | 私[わたし] より 若[わか]い 方[かた] に 限[かぎ]ります 。 | Only people who are younger than me. | あら 。 では 、 投票[とうひょう] する 人[ひと] は 、 だれ も いません=いる ね 。 | Goodness. Then nobody here can vote at all.
+- wrong | 私[わたし] より 若[わか]い 方[かた] に 限[かぎ]ります 。 | Only people who are younger than me. | あら 。 では 、 投票[とうひょう] する 人[ひと] は 、 だれ も いない=いる わ ね 。 | Goodness. Then nobody here can vote at all.
 * react tomoe happy
 ?? 江口[えぐち] が 選挙[せんきょ] の 委員[いいん] に なった=なる の は 、 なぜ です か 。 | 帰[かえ]って=帰る きた ばかり で 、 だれ と も けんか して いない=いる から です 。 | 商店街[しょうてんがい] に 、 一番[いちばん] 長[なが]く=長い いる から です 。 | 会長[かいちょう] に なりたい=なる と 、 自分[じぶん] で 言[い]った=言う から です 。
-= posters | Everybody else has been fighting for years. Eguchi only came back in spring, so they haven't had time to fall out with anyone. | Why was Eguchi chosen to run the election?
+= why | Everybody else has been fighting for years. Eguchi only came back in spring, so they haven't had time to fall out with anyone. | Why was Eguchi chosen to run the election?
 ^ ほか の 人[ひと] たち は 、 長[なが]い 間[あいだ] けんか を して います 。 江口[えぐち] は 春[はる] に 帰[かえ]って きた ばかり な の で 、 だれ と も けんか を して いません 。
 [xn2meeting mid] Hanai and Shibata, remembering the good old days. Eguchi listens, one eyebrow up.
 jun 60 plain wear=apron
 tomoe 176 happy wear=apron
 genzo 280 happy
 花井> 前[まえ] の 会長[かいちょう] の ころ は 、 楽[らく] だった わ 。 何[なに] も しなくて も 、 うまく いって いた=いる の 。 | It was easy under the old president. Nobody did a thing, and it all just worked.
-江口> 街灯[がいとう] の 修理[しゅうり] は 、 だれ が して いた=いる ん です か 。 | Who got the street lights mended?
-柴田> いつの間[ま]にか 、 直[なお]って=直る いた=いる 。 | They'd be working again before you noticed.
+江口> 街灯[がいとう] の 修理[しゅうり] は 、 だれ が して いた=いる ん です か 。 | Who got the street lights fixed?
+柴田> いつの間[ま]にか 、 直[なお]って=直る いた=いる 。 | They'd be working again before anybody noticed.
 江口> お祭[まつ]り=祭り の お金[かね] は 。 | And the money for the festival?
-花井> いつの間[ま]にか 、 集[あつ]まって=集まる いた=いる わ ね 。 | It was all there before you noticed.
+花井> いつの間[ま]にか 、 集[あつ]まって=集まる いた=いる わ ね 。 | It was all there before anybody noticed.
 jun puzzled
 * camera in to=jun zoom=1.7 in=.8
 江口> いつの間[ま]にか … ？ | Before you noticed...? | think
@@ -250,7 +253,7 @@ genzo 298 angry feet=slippers
 * sound stamp-thud
 大森> おれ の 字[じ] は 、 でかい から な 。 すぐ わかる ぞ 。 | My handwriting's nice and big. You'll know it right away.
 花井> 秘密[ひみつ] 投票[とうひょう] です よ ！ | It's supposed to be a secret ballot!
-ルミ> 十二年[じゅうにねん] 前[まえ] の 、 夏祭[なつまつ]り の カレー も そう でした=です ね 。 声[こえ] が 大[おお]きい だけ で 。 | Just like the curry at the summer festival twelve years ago. All noise.
+ルミ> 十二年[じゅうにねん] 前[まえ] の 、 夏祭[なつまつ]り の カレー も そう だった と 聞[き]きました=聞く けど 。 声[こえ] が 大[おお]きい だけ で 。 | Just like the curry at the summer festival twelve years ago, from what I hear. All noise.
 genzo shock
 tomoe shock
 * sound gong
@@ -296,7 +299,7 @@ jun 170 dizzy wear=apron
 jun 170 puzzled hold=xn2ballotbox,both wear=apron
 * sound rattle
 * wait .6
-江口> やはり 、 もう 一票[いっぴょう] ある 。 | There really is one more.
+江口> やっぱり 、 もう 一票[いっぴょう] ある 。 | There really is one more.
 * wait .8
 [tone close] The whiteboard again. Under the four names there's a new line, in red: a question mark, and one vote.
 + xn2tally15 170 100 150
@@ -325,10 +328,10 @@ jun plain
 [xn2meeting close time=evening] Eguchi, alone, staring at the slip.
 jun C shock wear=apron
 * sound heartbeat
-江口> 私[わたし] ？ いや 、 私[わたし] は 、 立候補[りっこうほ] して いない=いる 。 | Me? But I'm not even standing.
+江口> 私[わたし] ？ いや 、 私[わたし] は 、 立候補[りっこうほ] して いない=いる 。 | Me? But I'm not even running.
 * wait 1
 jun plain
-江口> この 字[じ] … 。 古[ふる]い ペン だ 。 インク が 、 昔[むかし] の もの だ 。 | And this writing... It's an old pen. They don't make this ink any more.
+江口> この 字[じ] … 。 万年筆[まんねんひつ] だ 。 こんな インク は 、 もう 売[う]って=売る いない=いる 。 | And this writing... A fountain pen. They don't sell ink like this any more.
 * wait 1.2
 [xn2arcade wide time=night cut=fade] Night. Every shop is shut. Eguchi stands outside the one with the green sign: Eguchi Stationery.
 * clock none
@@ -349,7 +352,7 @@ omori 170 sweat wear=apron
 * wait .6
 大森> あの 日[ひ] 、 カレー に 何[なに] が 入[はい]って いた=いる の か 。 … 知[し]って=知る いる の は 、 おれ だけ だ 。 | What was in the curry that day? ...I'm the only one who knows.
 ? ポスター の 順番[じゅんばん] は 、 結局[けっきょく] どう 決[き]めました=決める か 。 | 名前[なまえ] の あいうえお 順[じゅん] に しました=する 。 | 店[みせ] の 古[ふる]い 順[じゅん] に しました=する 。 | 声[こえ] の 大[おお]きい 順[じゅん] に しました=する 。
-= posters | Oldest first, loudest first, newest first... Eguchi's answer, by name, was the only one that didn't favor anybody. | How did they decide the order of the posters in the end?
+= order | Oldest first, loudest first, newest first... Eguchi's answer, by name, was the only one that didn't favor anybody. | How did they decide the order of the posters in the end?
 ^ みんな 、 自分[じぶん] が 先[さき] に なる 順番[じゅんばん] を 言[い]いました 。 江口[えぐち] の 「 あいうえお 順[じゅん] 」 だけ が 、 だれ の 味方[みかた] も して いません 。
 ? 九十歳[きゅうじゅっさい] の 帽子屋[ぼうしや]さん は 、 投票[とうひょう] できます=できる か 。 | はい 。 店[みせ] を 持[も]って=持つ いれば=いる 、 できます=できる 。 | いいえ 。 年[とし] を 取[と]りすぎて=取る います=いる 。 | いいえ 。 立候補[りっこうほ] して いない=いる から です 。
 = who | 年齢を問わず: age makes no difference. What matters is having a shop. | Can the ninety-year-old hatter vote?

@@ -58,7 +58,8 @@
 @ word よかった | was good, would have been good
 @ word 描[か]く | to draw
 @ word できない | cannot do
-[xn2schoolgate wide] The gate of an elementary school in the early evening. Shibasaki stands there with a sheet of paper, looking at the building as if it owed him money. Hozumi walks up, checking the time.
+@ word おきます | (〜ておく) do now, for later
+[xn2schoolgate wide time=evening] The gate of an elementary school in the early evening. Shibasaki stands there with a sheet of paper, looking at the building as if it owed him money. Hozumi walks up, checking the time.
 * clock 18:28
 * noise birds
 shibasaki 90 puzzled hold=xn2paperslip,r
@@ -127,13 +128,18 @@ ritsu 248 plain hold=book,both
 - near | じゃあ 、 どっち に 、 いて=いる ほしい ？ | Then which of us would you like to stay? | … そういう の 、 聞[き]かれて=聞く も 、 困[こま]る 。 | ...I don't know what to say when people ask me that.
 - wrong | そう ？ 助[たす]かる 。 明日[あした] 、 朝[あさ] 早[はや]い ん だ 。 | Really? That's a help. I've got an early start tomorrow. | … うん 。 バス 、 遅[おく]れたら=遅れる 、 困[こま]る もん ね 。 | ...Yeah. We can't have the bus being late.
 * wait .6
-[xn2schoolhall close] Ritsu says nothing. But they're smiling.
+[xn2schoolhall close got=1] Ritsu says nothing. But they're smiling.
 ritsu C happy
 律> … ふうん 。 | ...Huh.
+[xn2schoolhall close missed=1] Ritsu nods at their own shoes.
+ritsu C plain
+律> … うん 。 | ...Okay.
 * wait .8
-[xn2meetclass mid cut=wipe] The two of them have found the right seat, and squeezed themselves onto two chairs made for children. Their knees are somewhere near their ears.
-hozumi 92 plain
-shibasaki 248 tired
+[xn2meetclass wide cut=wipe] The two of them have found the right seat, and squeezed themselves onto two chairs made for children. Their knees are somewhere near their ears.
++ chair 100 176 48 back
++ chair 240 176 48 back
+hozumi 104 plain pose=sit face=1
+shibasaki 236 tired pose=sit face=-1
 穂積> 律[りつ]さん の こと 、 よく ご存[ぞん]じ な ん です か 。 | Do you know Ritsu well?
 柴崎> 染[し]み の こと なら な 。 カレー 、 絵[え]の具[ぐ] 、 それ から 、 牛乳[ぎゅうにゅう] 。 | Only the stains. Curry, paint, and milk.
 穂積> 私[わたし] は 、 席[せき] なら 。 一番[いちばん] 前[まえ] の 、 左側[ひだりがわ] 。 雨[あめ] の 日[ひ] は 、 窓[まど] に 絵[え] を 描[か]く ん です 。 | Only the seat, in my case. Right at the front, on the left. When it rains, they draw pictures on the window.
@@ -163,6 +169,7 @@ mateo 284 sweat
 [xn2meetclass mid] The teacher's eyes travel along the rows, and stop. Hozumi realizes, too late, that she's looked up.
 nishio 92 happy
 hozumi 248 sweat
+* mark cant
 西尾> 穂積[ほづみ]さん は 、 お時間[じかん]=時間 の ほう は 、 いかが です か 。 | Hozumi, how are you placed for time?
 穂積> えっ 。 まあ 、 夜[よる] は 空[あ]いて います=いる から 、 できない=できる こと は ない です けど 、 でも 、 私[わたし] は ただ の … 。 | Me? Well, I'm free in the evenings, so it isn't that I can't, but I'm only a...
 nishio laugh
@@ -172,7 +179,7 @@ hozumi shock
 穂積> え ？ | What?
 * wait .8
 ?? 穂積[ほづみ]さん は 、 なぜ 会長[かいちょう] に なって しまった の です か 。 | 「 できない=できる こと は ない 」 が 、 「 できる 」 と 受[う]け取[と]られた=受け取る から です 。 | 自分[じぶん] から 手[て] を 上[あ]げて=上げる 、 やりたい=やる と 言[い]った=言う から です 。 | ほか の 保護者[ほごしゃ] が 、 穂積[ほづみ]さん を 選[えら]んだ=選ぶ から です 。
-= usedto | 〜ないことはない is "it isn't that I can't". She was on her way to "but", and nobody let her get there. | How did Hozumi end up as chair?
+= cant | 〜ないことはない is "it isn't that I can't". She was on her way to "but", and nobody let her get there. | How did Hozumi end up as chair?
 ^ 「 できない こと は ない 」 は 、 「 できる けれど 、 あまり やりたくない 」 と いう 気持[きも]ち の 言葉[ことば] です 。 でも 、 先生[せんせい] は 、 「 できる 」 の ところ だけ を 聞[き]きました 。
 [xn2meetclass wide] Everybody's clapping with relief. Shibasaki, in the back row, is laughing for the first time in months.
 aisha 60 laugh
@@ -190,11 +197,11 @@ shibasaki 248 sweat
 ?> 西尾 | 柴崎[しばさき]さん 、 いかが でしょう 。 お力[ちから]=力 を 貸[か]して=貸す いただけたら 、 ありがたい の です が 。 | Shibasaki, what do you say? We'd be so grateful if you could lend us a hand. | 柴崎
 - right | おれ は 、 代理[だいり] だ 。 引[ひ]き受[う]ける か どうか は 、 律[りつ] に 聞[き]いて=聞く から に する 。 | I'm only standing in. Before I say yes or no, I'm going to ask Ritsu.
 - near | おれ で よければ … 、 いや 、 よく は ない ん だ が 。 | If I'm good enough... I mean, I'm not. | 「 よければ 」 、 いただきました ！ もう 一声[ひとこえ] ！ | I heard "if I'm good enough"! Just a little further!
-- wrong | まあ 、 考[かんが]えて=考える おきます=起きる 。 | Well, I'll give it some thought. | 前向[まえむ]き な お返事[へんじ] 、 ありがとう ございます ！ 決[き]まり=決まる です ！ | Thank you for such a positive answer! That's settled, then!
+- wrong | まあ 、 考[かんが]えて=考える おきます 。 | Well, I'll give it some thought. | 前向[まえむ]き な お返事[へんじ] 、 ありがとう ございます ！ 決[き]まり=決まる です ！ | Thank you for such a positive answer! That's settled, then!
 &= good | 律[りつ] の 返事[へんじ] | Ritsu's Answer | All evening, grown-ups have been asking each other. He's the first to remember whose evening it is.
 ^ 柴崎[しばさき]さん は 、 「 はい 」 と も 「 いいえ 」 と も 言[い]わず に 、 律[りつ]さん に 聞[き]く こと に しました 。 自分[じぶん] は 代理[だいり] だ から 、 本人[ほんにん] の 気持[きも]ち が 大切[たいせつ] だ と 考[かんが]えた の です 。
 [xn2schoolhall mid] Out in the corridor, Shibasaki has bent down until he's looking Ritsu straight in the eye.
-shibasaki 92 plain
+shibasaki 92 plain pose=crouch
 ritsu 248 sweat hold=book,both
 柴崎> … と いう わけ だ 。 どう する 。 おまえ が 嫌[いや] なら 、 断[ことわ]る 。 | ...So that's how it is. What do you think? If you don't want me to, I'll say no.
 * wait .8
@@ -214,7 +221,7 @@ ritsu 248 sad hold=book,both
 * sound rimshot
 &= always
 % 四月九日[しがつここのか] | April Ninth
-[xn2meetclassdone wide cut=fade] The classroom is empty. On the blackboard, in yellow chalk, it now says: "Chair: Hozumi. Vice-chair: Shibasaki." The two of them stand side by side and look at it.
+[xn2meetclassdone wide time=night cut=fade] The classroom is empty. On the blackboard, in yellow chalk, it now says: "Chair: Hozumi. Vice-chair: Shibasaki." The two of them stand side by side and look at it.
 * clock 20:50
 * noise none
 hozumi 60 tired
@@ -223,22 +230,22 @@ shibasaki 280 tired
 柴崎> ああ 。 黙[だま]って いれば=いる 九時[くじ] に は 終[お]わる 、 と 。 | Yes. Keep quiet, and it'll be over by nine.
 * wait .5
 * sound phone-buzz
-[xn2meetclassdone mid] Shibasaki holds his phone well away from him, and squints at it.
+[xn2meetclassdone mid time=night] Shibasaki holds his phone well away from him, and squints at it.
 hozumi 92 plain
 shibasaki 248 puzzled reach,down hold=phone,l
-照子> 柴崎[しばさき]さん ？ 今日[きょう] は 、 悪[わる]かった=悪い わ ねえ 。 一人[ひとり] で 、 退屈[たいくつ] だった でしょう 。 | Shibasaki? I'm so grateful for today. It must have been dull for you, all by yourself. | off
+照子> 柴崎[しばさき]さん ？ 今日[きょう] は 、 悪[わる]かった=悪い わ ねえ 。 一人[ひとり] で 、 退屈[たいくつ] だった でしょう 。 | Shibasaki? Sorry to put you to all that trouble today. It must have been dull, all by yourself. | phone
 柴崎> 一人[ひとり] ？ いや 、 穂積[ほづみ]さん も 一緒[いっしょ] だ 。 あんた が 、 手紙[てがみ] で 頼[たの]んだ=頼む ん だろう 。 | By myself? No, Hozumi's here, too. You wrote and asked her.
 * wait 1
-照子> … 穂積[ほづみ]さん って 、 どなた ？ | ...Who's Hozumi? | off
+照子> … 穂積[ほづみ]さん って 、 どなた ？ | ...Who's Hozumi? | phone
 * sound record-scratch
 hozumi shock
 * wait 1
-[xn2meetclassdone close] Hozumi is thinking about that writing. Big, round, careful. The writing of somebody who sits up straight to do it.
+[xn2meetclassdone close time=night] Hozumi is thinking about that writing. Big, round, careful. The writing of somebody who sits up straight to do it.
 hozumi C shock
 穂積> … じゃあ 、 これ を 書[か]いた=書く の は … 。 | ...Then the person who wrote this...
 * sound heartbeat
 * wait 1
-[xn2meetclassdone wide] On their way out, Shibasaki stops at the back wall, where the children's essays hang. He's forgotten that he was in a hurry.
+[xn2meetclassdone wide time=night] On their way out, Shibasaki stops at the back wall, where the children's essays hang. He's forgotten that he was in a hurry.
 shibasaki 220 puzzled
 hozumi 110 puzzled
 柴崎> おい 。 ちょっと 、 これ を 見[み]て=見る みろ=見る 。 | Hey. Come and take a look at this.

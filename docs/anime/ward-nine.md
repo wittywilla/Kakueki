@@ -16,7 +16,7 @@ One night shift in each episode, on the ninth floor of an ordinary hospital. The
 | **Uchida**, 907 | For next door to be all right | He isn't pressing it by mistake | Going home to a quiet house | Learns Fukami's name |
 | **Kasai**, who cleans at night | Not to get anybody in trouble | It was them | Having broken a rule | Opens the letter |
 
-**What really happened:** It was Kasai, the night cleaner. Cleaners aren't to sit with patients. Every nurse was with an emergency in 901 that night. Kasai heard Fukami, put down the mop, and stayed for five hours. Bandō found them at six, and said nothing. He wrote "nothing to report", so that nobody would be punished for it.
+**What really happened:** It was Kasai, the night cleaner. Cleaners aren't to sit with patients. Every nurse was with an emergency in 901 that night. Kasai heard Fukami, put down the mop, and stayed for five hours. Bandō found them at six, and said nothing. He put the emergency in 901 in the log, as he had to. For 908 he wrote "nothing to report", and left the name blank, so that nobody would be punished for it.
 
 **How it isn't what we expect:** it's a hospital at night, and nothing is ever frightening. The mystery is a kindness, and the cover-up is one too.
 
@@ -24,7 +24,7 @@ One night shift in each episode, on the ninth floor of an ordinary hospital. The
 
 **Shape:** Season 1 (1 to 8). Each episode is one night. 7, the night of March 3, told from the corridor. 8, the letter arrives.
 
-**Facts:** The night shift runs from 16:30 to 9:00, with rounds every two hours. · Two nurses are on the ward at night. · The diary (日誌) is about the ward. How a patient is goes in their own chart (カルテ), and Ishimaru always writes it there. · Ishimaru and Kasai are "they", Bandō and Uchida are "he", Fukami is "she". · What Fukami is in hospital for is never said. She gets better slowly. Nobody dies in season 1. · Nurses don't accept presents.
+**Facts:** The night shift runs from 16:30 to 9:00, with rounds every two hours. · Two nurses are on the ward at night. · The log (日誌) is about the ward. How a patient is goes in their own chart (カルテ), and Ishimaru always writes it there. · Ishimaru and Kasai are "they", Bandō and Uchida are "he", Fukami is "she". · What Fukami is in hospital for is never said. She gets better slowly. Nobody dies in season 1. · Nurses don't accept presents.
 
 **Level:** short lines, and the picture shows what's meant. From N2 and late N3: 〜かねます, 〜ておく, 〜うちに, 〜わけがない, 何でもない, and what people say instead of "help".
 

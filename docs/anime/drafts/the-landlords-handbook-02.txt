@@ -53,7 +53,7 @@ toyama 248 sweat hold=xn2broom,r
 遠山> 二百五[にひゃくご] ？ さあ 、 最近[さいきん] 、 耳[みみ] が 遠[とお]くて=遠い ね 。 | 205? Sorry, my hearing isn't what it was.
 * wait .6
 minegishi tired
-峰岸> … お茶[ちゃ] に しません=知る か 。 | ...Would you like some tea?
+峰岸> … お茶[ちゃ] に しません=する か 。 | ...Would you like some tea?
 toyama happy
 遠山> いい ね 。 いただく よ 。 | How nice. I'd love some.
 * sound rimshot
@@ -68,7 +68,7 @@ toyama 248 smug
 ?> 遠山 | ない 部屋[へや] から 家賃[やちん] が 来[く]る なんて 、 幽霊[ゆうれい] の 仕業[しわざ] じゃ ない の ？ | Rent from a room that isn't there? Sounds like the work of a ghost to me. | 峰岸
 - right | 幽霊[ゆうれい] なら 、 毎月[まいつき] きちんと 払[はら]う と は 思[おも]えません=思う 。 | I can't see a ghost paying on time every month.
 - near | 幽霊[ゆうれい] なら 、 家賃[やちん] を 払[はら]わない=払う と は 限[かぎ]りません 。 | It doesn't necessarily follow that a ghost wouldn't pay rent. | ほら ね 。 じゃあ 、 幽霊[ゆうれい] かもしれない よ 。 | There you are, then. So it might be a ghost.
-- wrong | ゆ 、 幽霊[ゆうれい] が 出[で]る ん です か ！ ？ | Th-there's a ghost?! | 出[で]る と したら=知る 、 あんた の 部屋[へや] だ ね 。 | If there is one, I expect it's in your room.
+- wrong | ゆ 、 幽霊[ゆうれい] が 出[で]る ん です か ！ ？ | Th-there's a ghost?! | 出[で]る と したら=する 、 あんた の 部屋[へや] だ ね 。 | If there is one, I expect it's in your room.
 * wait .6
 [xn2flats wide] Nao jumps down the last three stairs at once.
 minegishi 110 plain

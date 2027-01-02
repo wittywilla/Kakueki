@@ -55,7 +55,7 @@
 [xn2appraisal wide] A quiet room with paper windows and a shelf of old pots. A customer is leaning forward with shining eyes. Kujō, the appraiser, is holding a small bowl up to the light.
 * noise none
 + xn2lowdesk 170 198 100
-kujo 90 plain reach,down hold=teabowl,l
+kujo 90 plain hold=teabowl,both
 kofi 250 happy
 * sound clock-tick
 * wait 1
@@ -82,10 +82,10 @@ kujo 92 plain
 uryu 248 shock
 瓜生> 偽物[にせもの] ！ ？ では 、 どうして 、 そう おっしゃらなかった=おっしゃる ん です か ！ | A fake?! Then why didn't you tell them?!
 九条> しいっ 。 声[こえ] が 大[おお]きい 。 棚[たな] の 皆[みな]さん に 、 聞[き]こえる 。 | Shh. Not so loud. The others on the shelf will hear you.
-* sound rimshot
+* mark first
 九条> あの 人[ひと] は 、 「 本物[ほんもの] です か 」 と 、 一度[いちど] でも 聞[き]いた=聞く か ね 。 | Did that person ask me even once whether it was real?
 uryu puzzled
-瓜生> … いいえ 。 「 祖父[そふ] の 思[おも]い出[で] の 品[しな] です 」 と だけ 。 | ...No. Only said that it was something to remember their grandfather by.
+瓜生> … いいえ 。 「 祖父[そふ] の 思[おも]い出[で] の 品[しな] です 」 と だけ 。 | ...No. They only said it was something to remember their grandfather by.
 九条> だろう 。 それ は 、 本物[ほんもの] だ 。 | There you are. And THAT was real.
 * wait .8
 [xn2appraisal close] Kujō looks over the top of his glasses.
@@ -111,7 +111,6 @@ taku 280 plain from=right by=walk hold=phone,r
 静江> 拓[たく] 。 お値段[ねだん]=値段 の お話[はなし] は 、 けっこう です 。 | Taku. There's no need to talk about the price.
 拓> けっこう って … 、 その ため に 来[き]た=来る ん じゃ ない の ？ | No need...? I thought that was why we'd come.
 静江> あら 、 そう だった かしら 。 | Oh? Was it?
-* sound rimshot
 * wait .6
 % 器[うつわ] の 裏[うら] | The Underside of the Bowl
 [tabletop close] A black tea bowl on the table. A thin line of gold runs down one side, where somebody once mended it.
@@ -143,12 +142,12 @@ taku 280 sweat down,ear hold=phone,r
 taku offR by=walk
 * sound door-slide
 * wait .8
-[xn2appraisal mid] Shizue folds her hands in her lap. She's smiling, and her eyes are on Kujō's face.
+[xn2appraisal mid] Shizue folds her hands. She's smiling, and her eyes are on Kujō's face.
 kujo 92 sweat
 shizue 248 happy
 * mark wish
 ?> 静江 | 孫[まご] も 、 亡[な]くなった=亡くなる 主人[しゅじん] も 、 本物[ほんもの] だ と 申[もう]して=申す おりました 。 … 先生[せんせい] も 、 そう おっしゃって=おっしゃる くださいます わ よ ね 。 | My grandson says it's real, and so did my late husband. ...And I'm sure that you'll tell me the same, won't you? | 九条
-- right | 奥様[おくさま] ご自身[じしん] は 、 どう お思[おも]い=思い に なります=なる か 。 | And what do you think yourself?
+- right | 奥様[おくさま] ご自身[じしん] は 、 どう お思[おも]い=思う に なります=なる か 。 | And what do you think yourself?
 - near | 詳[くわ]しく 調[しら]べて=調べる みない=見る こと に は 、 何[なん] と も 。 | I couldn't say until I've examined it more closely. | お調[しら]べ に ならなくて=なる も 、 もう 、 お顔[かお]=顔 に 書[か]いて=書く あります=ある よ 。 | There's no need to examine it. It's written all over your face.
 - wrong | はい 。 間違[まちが]いなく 、 本物[ほんもの] です 。 | Yes. Without a doubt, it's real. | … そう です か 。 先生[せんせい] は 、 お優[やさ]しい=優しい 方[かた] です の ね 。 | ...I see. What a kind man you are.
 * wait .8
@@ -174,17 +173,17 @@ taku 248 plain
 ?> 拓 | で 、 正直[しょうじき] な ところ 、 どう な ん です か 。 本物[ほんもの] です か 、 偽物[にせもの] です か 。 | So, honestly, which is it? Is it real or is it a fake? | 瓜生
 - right | それ は 、 おばあ様[さま] と ご一緒[いっしょ] に 、 先生[せんせい] から お聞[き]き に なった=なる ほう が いい と 思[おも]います=思う 。 | I think that's something you should hear from Mr. Kujō, together with your grandmother.
 - near | 専門的[せんもんてき] な こと です ので 、 ちょっと … 。 | It's rather a technical matter, so... | だから 、 専門[せんもん] の 人[ひと] に 聞[き]いてる ん です けど 。 | That's why I'm asking an expert.
-- wrong | ここ だけ の 話[はなし] 、 偽物[にせもの] らしい です よ 。 | Just between you and me, I think it's a fake. | … えっ 。 じゃあ 、 じいちゃん は 、 ずっと 、 だまされて … ？ | ...What? You mean Grandpa was being fooled, all that time...?
+- wrong | ここ だけ の 話[はなし] 、 偽物[にせもの] らしい です よ 。 | Just between you and me, apparently it's a fake. | … えっ 。 じゃあ 、 じいちゃん は 、 ずっと 、 だまされて … ？ | ...What? You mean Grandpa was being fooled, all that time...?
 &= good | 一緒[いっしょ] に 聞[き]く | Hearing It Together | It's true that they don't know, and it's also true that it isn't theirs to tell. おばあ様とご一緒に says both.
 ^ 瓜生[うりゅう]さん は 、 嘘[うそ] を つかず に 、 答[こた]える の を 断[ことわ]りました 。 大切[たいせつ] な 話[はなし] は 、 一番[いちばん] 関係[かんけい] の 深[ふか]い 人[ひと] が 、 一緒[いっしょ] に 聞[き]く べき だ と 考[かんが]えた の です 。
 [xn2appraisal wide] Back in the room. Taku sits down next to his grandmother, and for once he has nothing in his hands.
++ xn2lowdesk 170 198 100
 shizue 180 happy
 taku 270 sweat
 kujo 60 plain
 拓> … ばあちゃん 。 あの さ 、 屋根[やね] の こと な ん だ けど 。 | ...Grandma. Listen, it's about your roof.
 静江> ああ 、 雨漏[あまも]り ？ あれ は ね 、 音[おと] が いい の よ 。 | Oh, the leak? I rather like the sound of it, you know.
 拓> ばあちゃん ！ | Grandma!
-* sound rimshot
 &= oops | ここ だけ の 話[はなし] | Just Between You and Me | ここだけの話 never stays there. And it was said before the person it mattered to had been asked.
 ^ 「 ここ だけ の 話[はなし] 」 と 言[い]って 、 瓜生[うりゅう]さん は 、 先生[せんせい] も まだ 言[い]って いない こと を 話[はな]して しまいました 。 本当[ほんとう] の こと でも 、 言[い]う 時[とき] と 相手[あいて] が 大切[たいせつ] です 。
 [xn2oldhall mid] Shizue is standing behind Taku. Nobody knows how long she's been there.
@@ -197,7 +196,7 @@ shizue 248 plain
 % 箱[はこ] の 底[そこ] | The Bottom of the Box
 [xn2appraisal mid cut=fade] They're all sitting down together. Shizue is holding up a letter, folded small.
 * noise none
-shizue 248 happy reach,down hold=letter,l
+shizue 248 happy down,hold hold=letter,r
 kujo 92 plain
 静江> 主人[しゅじん] が 亡[な]くなった=亡くなる 後[あと] 、 箱[はこ] の 底[そこ] から 、 出[で]て=出る きました の 。 もう 、 二十年[にじゅうねん] に なります=なる 。 | After my husband died, this turned up at the bottom of the box. It must be twenty years now.
 * sound paper
@@ -206,7 +205,7 @@ kujo 92 plain
 + xn2boxletter 170 104 166
 * mark letter
 * wait 1.5
-拓> … じいちゃん も 、 知[し]ってた ん だ 。 | ...So Grandpa knew, too. | off
+拓> … 偽物[にせもの] ？ … じいちゃん 、 知[し]ってた ん だ 。 | ...A fake? ...And Grandpa knew. | off
 静江> ええ 。 ですから 、 本物[ほんもの] か どうか を 、 伺[うかが]い=伺う に 来[き]た=来る の で は ない ん です 。 | Yes. So you see, I didn't come to ask you whether it's real. | off
 [xn2appraisal mid] Shizue sits up very straight and looks Kujō in the eye.
 kujo 92 sweat
@@ -222,7 +221,7 @@ shizue 248 plain
 * clock 18:00
 + xn2lowdesk 170 198 100
 kujo 90 tired
-uryu 250 puzzled reach,down hold=xn2notebook,l
+uryu 250 puzzled down,hold hold=xn2notebook,r
 瓜生> 先生[せんせい] 。 裏[うら] の 印[しるし] を ご覧[らん] に なって から 、 様子[ようす] が おかしい です よ 。 だれ の 印[しるし] な ん です か 。 | Sir, you haven't been yourself since you saw that mark on the underside. Whose is it?
 * sound clock-tick
 * wait 1.2
@@ -244,7 +243,7 @@ uryu 248 shock
 * wait .6
 九条> 「 先生[せんせい] は 、 『 個性的[こせいてき] です ね 』 と おっしゃった=おっしゃる 。 本心[ほんしん] ： ひどい 」 … 。 よく 、 わかって いる じゃ ない か 。 | "Mr. Kujō said, 'It has a character all its own.' What he meant: dreadful."... You're getting quite good at this.
 ? 九条[くじょう]先生[せんせい] は 、 最初[さいしょ] の お客[きゃく]さん に 、 なぜ 偽物[にせもの] だ と 言[い]いません=言う でした か 。 | お客[きゃく]さん が 、 一度[いちど] も 聞[き]かなかった=聞く から です 。 | 偽物[にせもの] か どうか 、 自信[じしん] が なかった=ない から です 。 | 高[たか]い お金[かね] で 、 買[か]いたかった=買う から です 。
-= bowl | 「本物ですか」と、一度でも聞いたかね. He answers what people ask, and he'd noticed what they didn't. | Why didn't Kujō tell the first customer that it was a fake?
+= first | 「本物ですか」と、一度でも聞いたかね. He answers what people ask, and he'd noticed what they didn't. | Why didn't Kujō tell the first customer that it was a fake?
 ^ お客[きゃく]さん に とって 大切[たいせつ] な の は 、 お祖父[じい]さん の 思[おも]い出[で] でした 。 本物[ほんもの] か どうか は 、 聞[き]いて いません 。 九条[くじょう]先生[せんせい] は 、 それ に 気[き]がついて いました 。
 ? 静江[しずえ]さん は 、 何[なに] の ため に 来[き]ました=来る か 。 | 茶碗[ちゃわん] を 作[つく]った=作る 人[ひと] に 、 お礼[れい] を 言[い]う ため です 。 | 茶碗[ちゃわん] を 売[う]って=売る 、 屋根[やね] を 直[なお]す ため です 。 | 茶碗[ちゃわん] が 本物[ほんもの] か どうか 、 調[しら]べて=調べる もらう ため です 。
 = letter | The roof was Taku's plan. She'd had her answer for twenty years, and only wanted a name. | What had Shizue come for?

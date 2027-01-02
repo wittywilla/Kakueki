@@ -44,6 +44,7 @@
 @ word 守[まも]って | protect, and...
 @ word ヤギ | a goat
 @ word 夕飯[ゆうはん] | dinner
+@ word おきます | (〜ておく) do now, for later
 [xn2branch wide] Morning at the office by the sea. Miura comes in, and finds Iwata alone at the window with his back to her.
 * clock 8:50
 * noise waves
@@ -58,7 +59,7 @@ miura shock
 [xn2branch mid] Iwata turns round. He's smiling, the same as yesterday.
 miura 92 sweat
 isamu 248 happy
-岩田> さて 、 お茶[ちゃ] に しましょう=知る か 。 | Well now. Shall we have some tea?
+岩田> さて 、 お茶[ちゃ] に しましょう=する か 。 | Well now. Shall we have some tea?
 * wait .8
 三浦> … え ？ それ だけ ？ | ...Huh? Is that it? | think
 * titles
@@ -123,7 +124,7 @@ miura 50 puzzled
 部長さん> メエ 。 | Meh. | off
 * wait .6
 三浦> … みんな 、 部長[ぶちょう] に 挨拶[あいさつ] して います=いる ね 。 | ...Everybody's saying hello to the boss.
-岩田> ええ 。 私[わたし] に は 、 だれ も しません=知る 。 | Yes. Nobody ever says hello to me.
+岩田> ええ 。 私[わたし] に は 、 だれ も しません=する 。 | Yes. Nobody ever says hello to me.
 * sound rimshot
 [xn2harbor mid] The fish seller is holding out a fish to Iwata. Or rather, past Iwata.
 botan 92 happy hold=fish,r
@@ -147,7 +148,7 @@ shigeru happy
 * wait .8
 miura sad
 三浦> … そう です か 。 | ...I see.
-?? 三浦[みうら] は 、 なぜ うれしそう=嬉しい に しない=する の です か 。 | 支店[してん] を 閉[し]める か どうか 、 報告[ほうこく] しなければ=知る ならない=なる から です 。 | 漁師[りょうし]さん が 、 名前[なまえ] を 忘[わす]れて=忘れる しまった から です 。 | 夜中[よなか] に 、 船[ふね] を 直[なお]しに 行[い]きたくない=行く から です 。
+?? 三浦[みうら] は 、 なぜ うれしそう=嬉しい に しない=する の です か 。 | 支店[してん] を 閉[し]める か どうか 、 報告[ほうこく] しなければ=する ならない=なる から です 。 | 漁師[りょうし]さん が 、 名前[なまえ] を 忘[わす]れて=忘れる しまった から です 。 | 夜中[よなか] に 、 船[ふね] を 直[なお]しに 行[い]きたくない=行く から です 。
 = harbor | The fisherman thinks he's paying the branch a compliment. She's the one who has to decide whether it stays. | Why doesn't Miura look pleased?
 ^ 漁師[りょうし]さん は 、 支店[してん] が 必要[ひつよう] だ と 話[はな]して います 。 でも 、 三浦[みうら] は 、 その 支店[してん] を 閉[し]める べき か どうか 、 書[か]かなければ なりません 。
 % みなと 支店[してん] | The Harbor Branch
@@ -201,7 +202,7 @@ miura 240 sweat
 miura 60 plain
 isamu 220 happy
 * sound keys
-岩田> これ を 、 渡[わた]して=渡す おきます=起きる 。 | I'd like you to have this.
+岩田> これ を 、 渡[わた]して=渡す おきます 。 | I'd like you to have this.
 [tabletop close time=evening] A small gold key on a wooden tag. The tag says "papers".
 + xn2cupkey 180 104 190
 * mark key

@@ -15,7 +15,7 @@ N2, step 12. **This page gives away the ending.** The rules are in [ANIME.md](..
 | **Yamane**, runs the flower shop | To keep bringing flowers | Her brother is the boiler man | Giving him away | Tells Nagi |
 | **Kofi**, programmer, nine years in the town | To be a regular, not a guest | They have the wrong idea of what the tags mean | Being polite forever | Scrubs the floor |
 
-**Who number seven is:** the boiler man, Yamane's brother, who has come in by the back after closing for forty years, and whom nobody but Yuge has ever seen. He turned his own tag over because he can't lift the wood any more. He wasn't saying "close". He was saying "I'm the one who's had enough". In episode 7 the regulars learn to light the boiler.
+**Who number seven is:** the boiler man, Yamane's brother, who has come in by the back after closing for forty years, and whom nobody but Yuge has ever seen. (Tonight, for the first time, he came in by the front, as a customer. That's why his shoes are in number seven, which is always empty.) The Tsukimi is an old bath that was rebuilt with a lobby, so the high desk stands in the lobby; regulars still call it the bandai. He turned his own tag over because he can't lift the wood any more. He wasn't saying "close". He was saying "I'm the one who's had enough". In episode 7 the regulars learn to light the boiler.
 
 **How it isn't what we expect:** we wait for the bath to be saved by a festival or a big crowd. It's saved, for now, by a timetable: who lights the fire on which day.
 

@@ -62,6 +62,7 @@
 @ word 山根[やまね]さん | Yamane (with さん)
 @ word あげなくちゃ | have to give
 @ word なくなれば | if it's gone
+@ word ふん | hmph
 [xn2bathfront wide] An old public bath at the end of the afternoon, with a tiled roof, a tall chimney and a blue curtain. Nagi comes out and hangs up the last of it.
 * noise birds
 nagi 76 plain
@@ -97,15 +98,16 @@ nagi 284 sweat
 [xn2bathlobby mid] Tomizawa looks at the tags, then at the ceiling, then at anything else at all.
 yuge 92 plain
 tomizawa 248 sweat hold=xn2washtub,both
-富沢> ふん=降る 。 別[べつ] に 、 おれ は 困[こま]らない=困る ぞ 。 家[いえ] に も 、 風呂[ふろ] くらい ある ん だ 。 | Hmph. It makes no difference to me. I've got a bath at home, you know.
-弓削> そう でしょう とも 。 … 四百[よんひゃく]八十[はちじゅう]円[えん] 。 | Of course you have. ...That'll be 480 yen.
+富沢> ふん 。 別[べつ] に 、 おれ は 困[こま]らない=困る ぞ 。 家[いえ] に も 、 風呂[ふろ] くらい ある ん だ 。 | Hmph. It makes no difference to me. I've got a bath at home, you know.
+弓削> そう でしょう とも 。 … 四百[よんひゃく]八十[はちじゅう]円[えん] 。 | I'm sure you do. ...That'll be 480 yen.
 * sound coin-drop
 tomizawa offR by=walk
 * wait .6
 [xn2bathlobby mid] Madoka comes in, in her taxi driver's jacket. Right behind her is Kofi, with a very straight back.
 madoka 92 happy from=left by=walk
 kofi 248 plain from=right by=walk
-まどか> 読[よ]みました=読む よ 、 外[そと] の 紙[かみ] 。 私[わたし] は 賛成[さんせい] です 。 弓削[ゆげ]さん も 、 そろそろ 休[やす]まない=休む と 。 | I read the notice outside. I'm all for it. It's high time you had a rest, Yuge.
+* mark paying
+まどか> 読[よ]みました=読む よ 、 外[そと] の 紙[かみ] 。 私[わたし] は 賛成[さんせい] です 。 弓削[ゆげ]さん も 、 そろそろ 休[やす]まない=休む と 。 | I read the notice outside. I'm all for it. It's about time you got some rest, Yuge.
 まどか> ただ … 今日[きょう] は もう 、 来[き]ちゃった し 。 入[はい]って いきます=行く ね 。 | Only... I'm here now, so I'll just go in.
 * sound coin-drop
 コフィ> 私[わたし] も 、 反対[はんたい] する わけ で は ありません 。 九年間[きゅうねんかん] 、 毎日[まいにち] 来[き]て=来る いる だけ です から 。 | I'm not against it, either. I've only been coming every day for nine years.
@@ -116,13 +118,12 @@ kofi shock
 kofi happy
 コフィ> … 今日[きょう] の お湯[ゆ] は 、 いつも より 、 熱[あつ]く=熱い 感[かん]じる と 思[おも]います=思う 。 | ...I think the water's going to feel warmer than usual today.
 * sound coin-drop
-* sound rimshot
 madoka offL by=walk
 kofi offR by=walk
 * wait .6
 [xn2bathlobby mid] Yamane, from the flower shop, comes in with a bunch of flowers, and sets about tidying up the lobby as if it were her own.
 yuge 92 happy
-yamane 248 happy from=right by=walk hold=xn2bunch,both
+yamane 248 happy from=right by=walk down,hold hold=xn2bunch,r
 山根> はい 、 今日[きょう] の 花[はな] 。 うち の 店[みせ] の 、 売[う]れ残[のこ]り よ 。 | Here are today's flowers. They're just what didn't sell at my shop.
 弓削> いつも 、 悪[わる]い わ ねえ 。 … 売[う]れ残[のこ]り に して は 、 ずいぶん 新[あたら]しい こと 。 | You always do this. ...They look awfully fresh for something that didn't sell.
 yamane sweat
@@ -179,7 +180,7 @@ madoka offR by=run
 tomizawa 236 happy hold=xn2milk,r
 nagi 110 plain hold=mop,l
 富沢> ぷはあ 。 … なあ 、 ナギ 。 | Aaah. ...Hey, Nagi.
-[xn2bathlobby mid] Tomizawa turns the empty bottle round in his hands. He isn't looking at Nagi.
+[xn2bathlobby mid] Tomizawa turns the empty bottle around in his hands. He isn't looking at Nagi.
 nagi 92 plain
 tomizawa 248 plain hold=xn2milk,r
 * mark lonely
@@ -210,8 +211,7 @@ yuge 250 plain
 nagi happy
 ナギ> おばあちゃん は 、 屋根[やね] より は 丈夫[じょうぶ] だ よ 。 | You're in better shape than the roof, Grandma.
 弓削> まあ 。 比[くら]べる 相手[あいて] が 悪[わる]い わ 。 | Well, that's not saying much.
-* sound rimshot
-弓削> それ より 、 あんた の 会社[かいしゃ] の 面接[めんせつ] 、 いつ だった かしら 。 | Never mind that. When's that job interview of yours in the city?
+弓削> それ より 、 あんた 、 就職[しゅうしょく] の 面接[めんせつ] 、 いつ だった かしら 。 | Never mind that. When's that job interview of yours in the city?
 nagi sweat
 ナギ> … 来月[らいげつ] 。 別[べつ] に 、 急[いそ]いで=急ぐ いない=いる けど 。 | ...Next month. I'm not in any hurry, though.
 弓削> ここ が なくなれば 、 あんた も 、 安心[あんしん] して 町[まち] を 出[で]られる=出る わ ね 。 | With this place gone, you can leave town without having to worry.
@@ -227,7 +227,7 @@ yuge 248 plain
 - near | 私[わたし] は 、 みんな が 決[き]めた=決める こと なら 、 いい と 思[おも]う 。 | If it's what everybody decides, then I'm fine with it. | みんな 、 ね 。 … その 「 みんな 」 に 、 私[わたし] も 入[はい]って いる の かしら 。 | Everybody, hm? ...I wonder if "everybody" includes me.
 - wrong | うん 。 もう 、 やめた=やめる ほう が いい と 思[おも]う 。 | Yes. I think you should stop. | … そう 。 あんた が 、 そう 言[い]う なら 。 | ...I see. If that's what you say.
 &= good | おばあちゃん の 札[ふだ] | Grandma's Tag | みんなじゃなくて、おばあちゃんは hands the question back to the one person who's been hiding behind it.
-^ 弓削[ゆげ]さん は 、 自分[じぶん] で は なく 、 ほか の 人[ひと] に 決[き]めて もらおう と して いました 。 「 どう したい=する の 」 は 、 相手[あいて] の 本当[ほんとう] の 気持[きも]ち を 聞[き]く 質問[しつもん] です 。
+^ 弓削[ゆげ]さん は 、 自分[じぶん] で は なく 、 ほか の 人[ひと] に 決[き]めて もらおう と して いました 。 「 どう したい の 」 は 、 相手[あいて] の 本当[ほんとう] の 気持[きも]ち を 聞[き]く 質問[しつもん] です 。
 [xn2bathlobbynight mid] Yuge is quiet for a long time. Then she reaches up and touches one of the tags with a fingertip.
 nagi 92 plain
 yuge 248 sad up,down
@@ -235,7 +235,7 @@ yuge 248 sad up,down
 弓削> … この 札[ふだ] ね 、 私[わたし] の 分[ぶん] も ある の よ 。 | ...There's one here for me, too, you know.
 ナギ> 知[し]って=知る る 。 ずっと 、 表[おもて] の まま だ ね 。 | I know. It hasn't been turned either.
 yuge happy
-弓削> … そう な の よ 。 困[こま]った=困る わ ねえ 。 | ...No, it hasn't. What a nuisance.
+弓削> … そう な の よ 。 困[こま]った=困る わ ねえ 。 | ...No, it hasn't. Now that's a problem.
 &= oops | 裏返[うらがえ]せない 札[ふだ] | The Tag She Can't Turn | She didn't want an answer. She wanted to be asked. おばあちゃんは、どうしたいの was the way in.
 ^ 「 もう やめて も いい わ よ ね 」 は 、 「 やめないで 」 と 言[い]って ほしい 気持[きも]ち を 隠[かく]して いました 。 こういう とき は 、 すぐ に 答[こた]えず に 、 聞[き]き返[かえ]す ほう が いい です 。
 [xn2bathlobbynight mid] Yuge has her hand on one of the tags. She's had it there for some time.
@@ -256,6 +256,7 @@ nagi 170 tired
 + xn2lockers 170 110 180
 * mark locker
 * wait 1
+ナギ> 七番[ななばん] は 、 いつも 空[あ]いて いる のに 。 | Number seven's always empty. | off
 ナギ> 七番[ななばん] の 鍵[かぎ] が 、 ない 。 … と いう こと は 、 靴[くつ] が まだ 、 中[なか] に ある 。 | The key to number seven's gone. ...Which means there are still shoes in there. | off
 * sound heartbeat
 * wait 1
@@ -282,7 +283,7 @@ madoka 170 puzzled cross
 = tags | As long as even one is left, she won't let the water go. One red tag doesn't shut anything yet. | What's the rule that Yuge made?
 ^ 「 一枚[いちまい] でも 残[のこ]って いる うち は 、 湯[ゆ] は 落[お]とさない 」 と 言[い]って いました 。 「 湯[ゆ] を 落[お]とす 」 は 、 お風呂[ふろ] の お湯[ゆ] を 流[なが]して 、 終[お]わり に する こと です 。
 ? まどかさん と コフィさん は 、 銭湯[せんとう] が なくなる こと を 、 どう 思[おも]って=思う いる よう です か 。 | 口[くち] で は 反対[はんたい] して いない=いる が 、 本当[ほんとう] は 残念[ざんねん] な よう です 。 | 心[こころ] から 賛成[さんせい] して いて=いる 、 早[はや]く やめて ほしい よう です 。 | ほか の 銭湯[せんとう] を 、 もう 見[み]つけた=見つける よう です 。
-= decide | "I'm all for it," says Madoka, and pays. Kofi has "only" been coming every day for nine years. | How do Madoka and Kofi seem to feel about the bath closing?
+= paying | "I'm all for it," says Madoka, and pays. Kofi has "only" been coming every day for nine years. | How do Madoka and Kofi seem to feel about the bath closing?
 ^ 二人[ふたり] とも 、 「 賛成[さんせい] 」 「 反対[はんたい] する わけ で は ない 」 と 言[い]いながら 、 お金[かね] を 払[はら]って 入[はい]って いきました 。 言葉[ことば] と 行動[こうどう] が 違[ちが]います 。
 ? 七番[ななばん] の 鍵[かぎ] が ない こと から 、 何[なに] が わかります か 。 | だれ か が 、 まだ 中[なか] に いる と いう こと です 。 | だれ か が 、 靴[くつ] を 忘[わす]れて=忘れる 、 はだし で 帰[かえ]った=帰る と いう こと です 。 | 七番[ななばん] の 下駄箱[げたばこ] が 、 壊[こわ]れて=壊れる いる と いう こと です 。
 = locker | You take the key with you while your shoes are inside. And then somebody poured out a tub of water. | What does the missing key to number seven tell you?
