@@ -35,5 +35,5 @@ Before switching, the server makes a backup, then starts the new version by itse
 
 1. On a feature branch, set the version in `package.json`, such as `0.1.1-alpha`, and add its section to `CHANGELOG.md`. Open a pull request to `testing`.
 2. Promote `testing` to `nightly`, then `nightly` to `alpha`, waiting for the checks each time.
-3. Draft a pre-release on `alpha` with the tag `v0.1.1-alpha`, and attach the downloads.
+3. Draft a pre-release on `alpha` with the tag `v0.1.1-alpha`, and attach the downloads. Start from the [release notes template](RELEASE-NOTES.md), which has the terms of every recorded voice.
 4. Look it over, then publish it. Published version tags can't be moved or deleted.
