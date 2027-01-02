@@ -9,10 +9,13 @@
 .clane{border-radius:12px 12px 0 0}.clane.ok .pf{left:5px;padding-inline:6px}
 /* With names on, the sign takes the room it needs and the train stands below it, so neither covers the other. */
 .clane:has(.cname){height:auto;padding:7px 8px 94px 62px}.cname{position:relative;z-index:2;display:block;width:fit-content;max-width:100%;padding:1px 10px;border-radius:6px;background:#15181D;color:#FFE2A6;font-weight:700;line-height:1.5}.cname rt{color:inherit}.clane:has(.cname) .gtrain{height:84px;max-height:none}.calm .clane:has(.cname) .gtrain{height:auto}
+/* A lane with a sign has 70px of padding, which its own width leaves out, so its train is measured from what's left. */
+.calm .clane:has(.cname) .gtrain svg{width:min(calc(100*var(--cqw,1cqw) + 4px),270px)}
 .cmsg{text-align:center}.cverdict{justify-content:center;display:flex;flex-wrap:wrap;gap:6px 12px;align-items:center;margin:0}.cmsg p{margin-block:4px}.crow{justify-content:center;display:flex;gap:12px;align-items:center}.crow .say{flex:none}.cend{text-align:center;justify-items:center}.cend .panel,.cend .stack{width:min(100%,520px)}
 /* fit.js sets data-fit from 0 to 4 as a page runs out of room, and the lanes get lower. Trains get smaller with them, so they're never cut off. */
 .stage:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .calm .clane .gtrain svg{width:min(calc(100*var(--cqw,1cqw) - 66px),270px)}.stage:is([data-fit="3"],[data-fit="4"]) .calm .clane .gtrain svg{width:min(calc(100*var(--cqw,1cqw) - 66px),236px)}
 .stage:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .clane:has(.cname){height:auto;padding-bottom:76px}.stage:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .clane:has(.cname) .gtrain{height:66px}.stage:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .calm .clane:has(.cname) .gtrain{height:auto}
+.stage:is([data-fit="2"],[data-fit="3"],[data-fit="4"]) .calm .clane:has(.cname) .gtrain svg{width:min(calc(100*var(--cqw,1cqw) + 4px),250px)}
 @media(max-width:379.98px){.cname{padding-inline:7px;font-size:.88rem}}
 @media(min-width:1100px) and (min-height:1000px){.stage:is([data-fit="0"],[data-fit="1"]) .calm .clane{height:168px}.stage:is([data-fit="0"],[data-fit="1"]) .calm .clane:has(.cname){height:auto;padding-bottom:138px}.stage:is([data-fit="0"],[data-fit="1"]) .calm .clane .gtrain{max-height:none}.stage:is([data-fit="0"],[data-fit="1"]) .calm .clane .gtrain svg{width:500px}.calm .clane .gtrain{left:0;right:0}.calm .clane .gtrain svg{margin-inline:auto}}
 /* A phone held sideways: the sign stands beside the train. */
