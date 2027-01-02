@@ -29,7 +29,7 @@
 + xn5cboxes 30 190 80 back
 kid 150 sleepy pose=seiza feet=slippers
 * wait 1.4
-ソラ> … 静[しず]か です ね 。 | ...It's so quiet.
+ソラ> … 静[しず]か です ね 。 | ...It's so {静か quiet}.
 kid puzzled
 * wait .6
 kid 205 puzzled by=walk pose=none feet=slippers
@@ -37,7 +37,7 @@ kid 205 puzzled by=walk pose=none feet=slippers
 * camera in to=kid zoom=1.9 in=0
 kid shock
 * wait 1.2
-ソラ> 白[しろ]い … 。 外[そと] が 、 全部[ぜんぶ] 白[しろ]い です ！ | It's white... Everything outside is white!
+ソラ> 白[しろ]い … 。 外[そと] が 、 全部[ぜんぶ] 白[しろ]い です ！ | It's {白い white}... {全部 Everything} {外 outside} is {白い#2 white}!
 * camera home in=0
 * sound footsteps
 kid offL love by=run
@@ -46,30 +46,30 @@ kid offL love by=run
 [xn5cyardwinter wide weather=snow] A garden deep in snow, behind a small apartment house. Sora runs out with both arms in the air, and stops dead.
 * noise wind
 kid 120 love up,up from=left by=run
-ソラ> 雪[ゆき] です ！ | It's snow!
+ソラ> 雪[ゆき] です ！ | It's {雪 snow}!
 * wait .5
 kid shock down,down
 * react kid surprised
-ソラ> 冷[つめ]たい ！ | It's cold!
+ソラ> 冷[つめ]たい ！ | It's {冷たい cold}!
 * wait .5
 jii 262 plain wear=overcoat hat=ears hold=xn5cscoop,r from=right by=walk in=1.8
-北さん> 雪[ゆき] です から 。 | Well, it's snow.
+北さん> 雪[ゆき] です から 。 | Well, it's {雪 snow}.
 * camera in to=kid zoom=1.7 in=0
 kid happy
-ソラ> おはようございます ！ ソラ です 。 昨日[きのう] 、 ここ に 来[き]ました=来る ！ | Good morning! I'm Sora. I moved here yesterday!
+ソラ> おはようございます ！ ソラ です 。 昨日[きのう] 、 ここ に 来[き]ました=来る ！ | {おはようございます Good morning}! I'm {ソラ Sora}. I moved here {昨日 yesterday}!
 * camera in to=jii zoom=1.7 in=0
-北さん> … 北[きた] です 。 | ...Kita.
+北さん> … 北[きた] です 。 | ...{北 Kita}.
 * wait .8
 * camera home in=0
-ソラ> 北[きた]さん 。 この 雪[ゆき] は 、 誰[だれ] の 雪[ゆき] です か 。 | Mr. Kita, whose snow is this?
+ソラ> 北[きた]さん 。 この 雪[ゆき] は 、 誰[だれ] の 雪[ゆき] です か 。 | {北さん Mr. Kita}, {誰 whose} {雪 snow} is {この this}?
 jii puzzled
 * wait 1
-北さん> … わたし の 雪[ゆき] です 。 | ...It's mine.
+北さん> … わたし の 雪[ゆき] です 。 | ...It's {わたし mine}.
 * camera in to=jii zoom=1.5 in=.8
-?> 北さん | 雪[ゆき] は 、 初[はじ]めて です か 。 | Is this your first time seeing snow? | ソラ
-- right | はい 。 沖縄[おきなわ] から 来[き]ました=来る 。 初[はじ]めて です 。 | Yes. I'm from Okinawa. It's my first time.
-- near | はい 、 一番[いちばん] です ！ | Yes, I'm number one! | 一番[いちばん] ？ 何[なん]の 一番[いちばん] です か 。 | Number one? Number one at what?
-- wrong | いいえ 。 毎日[まいにち] 見[み]ます=見る 。 | No, I see it every day. | 毎日[まいにち] ？ じゃあ 、 とても 上手[じょうず] です ね 。 | Every day? Then you must be very good with it.
+?> 北さん | 雪[ゆき] は 、 初[はじ]めて です か 。 | Is this your {初めて first time} seeing {雪 snow}? | ソラ
+- right | はい 。 沖縄[おきなわ] から 来[き]ました=来る 。 初[はじ]めて です 。 | {はい Yes}. I'm {から from} {沖縄 Okinawa}. It's my {初めて first time}.
+- near | はい 、 一番[いちばん] です ！ | {はい Yes}, I'm {一番 number one}! | 一番[いちばん] ？ 何[なん]の 一番[いちばん] です か 。 | {一番 Number one}? {一番#2 Number one} at {何の what}?
+- wrong | いいえ 。 毎日[まいにち] 見[み]ます=見る 。 | {いいえ No}, I {見ます see} it {毎日 every day}. | 毎日[まいにち] ？ じゃあ 、 とても 上手[じょうず] です ね 。 | {毎日 Every day}? {じゃあ Then} you must be {とても very} {上手 good} with it.
 * camera home in=0
 jii plain
 * wait .6
@@ -83,8 +83,8 @@ jii 176 plain hat=none by=walk in=.8
 kid shock hat=ears
 * wait .7
 kid love
-北さん> … 耳[みみ] が 赤[あか]い です よ 。 | ...Your ears are red.
-ソラ> ありがとうございます ！ | Thank you!
+北さん> … 耳[みみ] が 赤[あか]い です よ 。 | ...Your {耳 ears} are {赤い red}.
+ソラ> ありがとうございます ！ | {ありがとうございます Thank you}!
 % 友達[ともだち] | A Friend
 [xn5csnowclose close] Close to the ground. One ball of snow, and then another on top of it.
 * noise wind
@@ -103,51 +103,51 @@ kid love
 + xn5csnowballs 170 190 100 back id=body
 kid 82 puzzled hat=ears
 jii 262 plain wear=overcoat
-ソラ> 目[め] が ありません=ある 。 | It hasn't got any eyes.
+ソラ> 目[め] が ありません=ある 。 | It hasn't got any {目 eyes}.
 * sound pick
 * hide body
 + xn5csnoweyes 170 190 100 back
 jii proud
-北さん> 黒[くろ]い ボタン です 。 | Black buttons.
-ソラ> 鼻[はな] も ありません=ある 。 | It hasn't got a nose, either.
+北さん> 黒[くろ]い ボタン です 。 | {黒い Black} {ボタン buttons}.
+ソラ> 鼻[はな] も ありません=ある 。 | It hasn't got a {鼻 nose}, {も either}.
 * wait .6
 jii 262 proud hold=xn5ccarrot,l
 * react kid surprised
 kid shock
 * wait .9
-ソラ> … いつも 、 ポケット に 野菜[やさい] が ありますか=ある 。 | ...Do you always have vegetables in your pocket?
-北さん> 冬[ふゆ] は 、 いつも あります=ある 。 | In winter, always.
+ソラ> … いつも 、 ポケット に 野菜[やさい] が ありますか=ある 。 | ...Do you {いつも always} have {野菜 vegetables} in your {ポケット pocket}?
+北さん> 冬[ふゆ] は 、 いつも あります=ある 。 | In {冬 winter}, {いつも always}.
 [xn5cyardwinter wide] A snowman with a red bucket on its head stands between Sora and Mr. Kita.
 * noise wind
 + xn5csnowman 170 190 100 back
 kid 82 puzzled hat=ears
 jii 262 plain wear=overcoat
 * wait .8
-ソラ> これ は 、 何[なん] です か 。 | What is it?
-北さん> 雪[ゆき]だるま です 。 | It's a snowman.
+ソラ> これ は 、 何[なん] です か 。 | {何 What} is it?
+北さん> 雪[ゆき]だるま です 。 | It's a {雪だるま snowman}.
 kid happy
-ソラ> 人[ひと] です か 。 | Is it a person?
+ソラ> 人[ひと] です か 。 | Is it a {人 person}?
 jii puzzled
 * wait 1
-北さん> … 大[おお]きい 雪[ゆき] です 。 | ...It's a lot of snow.
+北さん> … 大[おお]きい 雪[ゆき] です 。 | ...It's a lot of {雪 snow}.
 kid love out,down
-ソラ> 友達[ともだち] です ！ この 町[まち] で 、 初[はじ]めて の 友達[ともだち] です ！ | It's my friend! My first friend in this town!
+ソラ> 友達[ともだち] です ！ この 町[まち] で 、 初[はじ]めて の 友達[ともだち] です ！ | It's my {友達 friend}! My {初めて first} {友達#2 friend} in {この this} {町 town}!
 * react kid hop
 * camera in to=jii zoom=1.8 in=0
 jii plain
 * wait 1.2
 * camera home in=0
-ソラ> 明日[あした] も 、 一緒[いっしょ]に 遊[あそ]びます=遊ぶ ！ | We'll play together tomorrow, too!
-北さん> … 明日[あした] は 、 晴[は]れます=晴れる よ 。 | ...It's going to be sunny tomorrow.
-ソラ> 晴[は]れ ！ 大好[だいす]き です ！ | Sunny! I love sunny days!
+ソラ> 明日[あした] も 、 一緒[いっしょ]に 遊[あそ]びます=遊ぶ ！ | We'll {遊びます play} {一緒に together} {明日 tomorrow}, {も too}!
+北さん> … 明日[あした] は 、 晴[は]れます=晴れる よ 。 | ...It's going to be {晴れます sunny} {明日 tomorrow}.
+ソラ> 晴[は]れ ！ 大好[だいす]き です ！ | {晴れ Sunny}! I {大好き love} sunny days!
 jii sad
 * mark sunny
 * camera in to=jii zoom=1.8 in=0
-北さん> … 晴[は]れ の 日[ひ] 、 雪[ゆき]だるま は いません=いる 。 | ...There are no snowmen on sunny days.
+北さん> … 晴[は]れ の 日[ひ] 、 雪[ゆき]だるま は いません=いる 。 | ...There are {いません no} {雪だるま snowmen} on {晴れ sunny} {日 days}.
 * camera in to=kid zoom=2 in=0
 kid puzzled
 * wait .9
-ソラ> どこ へ 行[い]きます=行く か 。 | Where do they go?
+ソラ> どこ へ 行[い]きます=行く か 。 | {どこ Where} do they {行きます go}?
 * camera home in=0
 jii plain
 * wait 1.4
@@ -160,10 +160,10 @@ kid shock
 + xn5cboxes 50 190 90 back
 kid 200 sad hat=ears feet=slippers
 * wait 1.2
-ソラ> 雪[ゆき]だるま は 、 晴[は]れ の 日[ひ] を 知[し]りません=知る 。 | The snowman doesn't know what a sunny day is. | think
+ソラ> 雪[ゆき]だるま は 、 晴[は]れ の 日[ひ] を 知[し]りません=知る 。 | The {雪だるま snowman} {知りません doesn't know} what a {晴れ sunny} {日 day} is. | think
 * wait .6
 kid puzzled
-ソラ> … 誰[だれ]か 、 教[おし]えて=教える ください=くださる 。 | ...Somebody should tell them. | think
+ソラ> … 誰[だれ]か 、 教[おし]えて=教える ください=くださる 。 | ...{誰か Somebody} should {教えて tell} them. | think
 * wait .6
 kid proud
 * sound sparkle
@@ -174,23 +174,23 @@ kid proud
 kid 160 sweat hat=ears hold=xn5cletter,r,70
 * sound door-slide
 jii 268 plain wear=overcoat from=right by=walk in=1.4
-ソラ> 北[きた]さん 。 箱[はこ] が ありますか=ある 。 小[ちい]さい 箱[はこ] です 。 | Mr. Kita, do you have a box? A small one.
-?> 北さん | 何[なに]か 書[か]きました=書く か 。 | Have you written something? | ソラ
-- right | いいえ 、 何[なに]も 。 | No, nothing.
-- near | はい 、 何[なに]か 。 | Yes, something. | 何[なに]か ？ それ は 何[なん] です か 。 | Something? What is it?
-- wrong | はい 。 雪[ゆき]だるま の 手紙[てがみ] です 。 | Yes. It's the snowman's letter. | へえ 。 雪[ゆき]だるま は 、 字[じ] が 上手[じょうず] です ね 。 | I see. Nice handwriting, for a snowman.
+ソラ> 北[きた]さん 。 箱[はこ] が ありますか=ある 。 小[ちい]さい 箱[はこ] です 。 | {北さん Mr. Kita}, {ありますか do you have} a {箱 box}? A {小さい small} one.
+?> 北さん | 何[なに]か 書[か]きました=書く か 。 | Have you written {何か something}? | ソラ
+- right | いいえ 、 何[なに]も 。 | {いいえ No}, {何も nothing}.
+- near | はい 、 何[なに]か 。 | {はい Yes}, {何か something}. | 何[なに]か ？ それ は 何[なん] です か 。 | {何か Something}? {何 What} is {それ it}?
+- wrong | はい 。 雪[ゆき]だるま の 手紙[てがみ] です 。 | {はい Yes}. It's the snowman's {手紙 letter}. | へえ 。 雪[ゆき]だるま は 、 字[じ] が 上手[じょうず] です ね 。 | I see. Nice {字 handwriting}, for a {雪だるま snowman}.
 &= good | 誰[だれ] も 知[し]りません=知る | Nobody Knows | 何も means "nothing", and 何か means "something". Sora kept the secret. Probably.
 ^ 「 何[なに]も 」 は ゼロ です 。 「 何[なに]か 」 は 、 ある けれど 、 名前[なまえ] を 言[い]わない とき の 言葉[ことば] です 。
 [xn5cyardwinter wide time=evening] Mr. Kita holds out a round blue tin with a sunflower on its lid, and looks away.
 * noise evening
 kid 110 happy hat=ears
 jii 216 plain wear=overcoat hold=xn5ctin,l
-北さん> 箱[はこ] は ありません=ある 。 缶[かん] が あります=ある 。 | I don't have a box. I have a tin.
-ソラ> わあ 、 きれい な 花[はな] です ね ！ | Wow, what a pretty flower!
+北さん> 箱[はこ] は ありません=ある 。 缶[かん] が あります=ある 。 | I {ありません don't have} a {箱 box}. I {あります have} a {缶 tin}.
+ソラ> わあ 、 きれい な 花[はな] です ね ！ | {わあ Wow}, what a {きれい pretty} {花 flower}!
 * camera in to=jii zoom=1.6 in=0
 jii sad
 * wait 1.3
-北さん> … 古[ふる]い 缶[かん] です 。 | ...It's an old tin.
+北さん> … 古[ふる]い 缶[かん] です 。 | ...It's an {古い old} {缶 tin}.
 [xn5cyardwinter wide time=night] Later. Sora pats the snow flat beside the snowman, looks left and right, and tiptoes away.
 * noise evening
 + xn5csnowman 130 190 100 back
@@ -203,7 +203,7 @@ kid sweat face=1 pose=none
 * wait .5
 kid sweat face=-1
 * wait .5
-ソラ> … 誰[だれ] も 、 見[み]て=見る いません=いる 。 | ...Nobody's looking. | whisper
+ソラ> … 誰[だれ] も 、 見[み]て=見る いません=いる 。 | ...{いません Nobody's} looking. | whisper
 kid offR by=walk in=1.4
 * wait .5
 &= oops | 雪[ゆき]だるま さん へ | Dear Snowman | 毎日 is "every day", and 手紙 is a letter. Mr. Kita now has some questions, and he's going to ask the snowman.
@@ -215,26 +215,26 @@ kid 270 sweat hat=ears
 jii 176 plain wear=overcoat hold=xn5ctin,l face=-1
 * wait .6
 jii plain pose=bow
-北さん> 雪[ゆき]だるま さん 。 | Excuse me, snowman.
+北さん> 雪[ゆき]だるま さん 。 | Excuse me, {雪だるま snowman}.
 * wait 1.2
 jii plain pose=none
-北さん> この 缶[かん] を 、 どうぞ 。 | Here, have this tin.
+北さん> この 缶[かん] を 、 どうぞ 。 | {どうぞ Here}, have {この this} {缶 tin}.
 * wait 1.4
 * camera in to=jii zoom=1.5 in=0
 jii puzzled
 北さん> … 静[しず]か な 人[ひと] です ね 。 | ...Not very talkative.
 * camera in to=kid zoom=1.7 in=0
 kid sweat
-ソラ> は 、 はい 。 いつも 、 静[しず]か です 。 | Y-yes. They're always quiet.
+ソラ> は 、 はい 。 いつも 、 静[しず]か です 。 | Y-yes. They're {いつも always} {静か quiet}.
 * camera home in=0
 jii proud
-北さん> いい 友達[ともだち] です 。 | That's a good friend to have.
+北さん> いい 友達[ともだち] です 。 | That's a {いい good} {友達 friend} to have.
 &= always
 [xn5csnowclose close time=night] The round blue tin in the snow, with a letter in it. The lid closes, and snow falls on top.
 * noise evening
 + xn5ctinopen 170 104 230 id=tin
 * wait .8
-ゆきだるま> はれ の ひ は 、 どんな ひ です か 。 ゆきだるま より 。 | What's a sunny day like? From, the snowman. | write
+ゆきだるま> はれ の ひ は 、 どんな ひ です か 。 ゆきだるま より 。 | {どんな What's} a sunny day like? From, the {ゆきだるま snowman}. | write
 * hide tin
 + xn5ctin 170 104 230
 * sound thump
@@ -248,35 +248,35 @@ kid 190 happy hat=ears hold=xn5ctinempty,r,70
 jii 292 plain wear=overcoat
 * wait .7
 kid sad
-ソラ> … ない 。 | ...Nothing.
-北さん> 何[なに] が ありません=ある か 。 | What isn't there?
+ソラ> … ない 。 | ...{ない Nothing}.
+北さん> 何[なに] が ありません=ある か 。 | {何 What} {ありません isn't} there?
 kid sweat
-ソラ> 何[なに]も ！ | Nothing!
+ソラ> 何[なに]も ！ | {何も Nothing}!
 [xn5cyardwinter wide time=evening cut=wipe] The day after that, in the evening. Sora is asleep on their feet, next to the snowman, with the tin in their arms.
 * noise evening
 + xn5csnowman 120 184 100 back
 kid 190 sleepy hat=ears hold=xn5ctin,both,80
 * wait .8
 jii 292 plain wear=overcoat from=right by=walk in=1.2
-北さん> 家[いえ] に 帰[かえ]りましょう=帰る 。 | Let's get you home.
+北さん> 家[いえ] に 帰[かえ]りましょう=帰る 。 | Let's get you {家 home}.
 kid tired
-ソラ> … でも 、 友達[ともだち] が 、 一人[ひとり] です 。 | ...But my friend will be all alone.
+ソラ> … でも 、 友達[ともだち] が 、 一人[ひとり] です 。 | ...{でも But} my {友達 friend} will be all {一人 alone}.
 * camera in to=jii zoom=1.7 in=0
 jii sad
 * wait 1.5
-北さん> … はい 。 そう です ね 。 | ...Yes. I suppose so.
+北さん> … はい 。 そう です ね 。 | ...{はい Yes}. I suppose {そう so}.
 [xn5cyardthaw wide cut=wipe] Three days later. Bright sun. The snow is nearly gone, and where the snowman stood there's a wet heap with a bucket in it. Sora comes out.
 * noise birds
 + xn5cmelted 120 176 100
-box> 三日後[みっかご] 。 | Three days later.
+box> 三日後[みっかご] 。 | {三日後 Three days later}.
 kid 222 happy hat=ears from=right by=walk in=1.6
-ソラ> おはよう 、 雪[ゆき]だるま … | Good morning, snowman...
+ソラ> おはよう 、 雪[ゆき]だるま … | {おはよう Good morning}, {雪だるま snowman}...
 kid shock
 * wait 1.2
 * camera in to=kid zoom=2 in=0
 kid sad
 * wait 1
-ソラ> … いい 天気[てんき] です ね 。 | ...Lovely weather.
+ソラ> … いい 天気[てんき] です ね 。 | ...{いい Lovely} {天気 weather}.
 * camera home in=0
 * wait .8
 kid 176 sad by=walk pose=crouch
@@ -288,24 +288,24 @@ kid plain pose=none hold=xn5ctin,r,70
 kid puzzled hold=xn5cbrush,r,80
 * mark answer
 * wait .6
-ソラ> … 手紙[てがみ] が あります=ある 。 | ...There's a letter in it.
+ソラ> … 手紙[てがみ] が あります=ある 。 | ...{あります There's} a {手紙 letter} in it.
 [xn5csoil close] The letter, close up. The writing is thick and black, made with a brush.
 * noise birds
 + xn5cbrush 170 104 300
-ひまわり> あつい ひ です 。 でも 、 わたし は 好[す]き です 。 ひまわり より 。 | It's hot. But I like it. From, Sunflower. | write
+ひまわり> あつい ひ です 。 でも 、 わたし は 好[す]き です 。 ひまわり より 。 | It's {あつい hot}. {でも But} {わたし I} {好き like} it. From, {ひまわり Sunflower}. | write
 * wait .4
 [xn5cyardthaw mid] Mr. Kita is standing behind Sora with a cup of tea. Sora holds up the letter.
 * noise birds
 jii 246 plain wear=overcoat hold=tea,l
 kid 110 shock down,up hat=ears hold=xn5cbrush,r,80
-ソラ> 北[きた]さん ！ ひまわり は 、 いつ 咲[さ]きます=咲く か 。 | Mr. Kita! When do sunflowers bloom?
+ソラ> 北[きた]さん ！ ひまわり は 、 いつ 咲[さ]きます=咲く か 。 | {北さん Mr. Kita}! {いつ When} do {ひまわり sunflowers} {咲きます bloom}?
 jii plain
-北さん> 夏[なつ] です 。 八月[はちがつ] 。 | In summer. August.
+北さん> 夏[なつ] です 。 八月[はちがつ] 。 | In {夏 summer}. {八月 August}.
 kid puzzled
-ソラ> 今[いま] は ？ | And what month is it now?
+ソラ> 今[いま] は ？ | And what month is it {今 now}?
 * camera in to=jii zoom=1.6 in=0
 * wait 1.2
-北さん> … 一月[いちがつ] です 。 | ...January.
+北さん> … 一月[いちがつ] です 。 | ...{一月 January}.
 [xn5cyardthaw wide] Sora and Mr. Kita both look at the letter. In the window upstairs, somebody is watching, and then isn't.
 * noise birds
 + xn5cpeek 286 26 90 id=peek
@@ -313,7 +313,7 @@ kid puzzled
 kid 152 puzzled hat=ears hold=xn5cbrush,r,80
 jii 226 plain wear=overcoat hold=tea,l
 * wait 1.3
-ソラ> じゃあ … 誰[だれ] です か 。 | Then... who wrote this?
+ソラ> じゃあ … 誰[だれ] です か 。 | {じゃあ Then}... {誰 who} wrote this?
 * wait .7
 * sound cloth
 * hide peek
@@ -324,10 +324,10 @@ jii 226 plain wear=overcoat hold=tea,l
 * noise wind
 + xn5cmini 160 190 90
 kid 90 proud hat=ears
-ソラ> 雪[ゆき] が 少[すく]ない です から 、 小[ちい]さい です 。 | There wasn't much snow, so they're small.
+ソラ> 雪[ゆき] が 少[すく]ない です から 、 小[ちい]さい です 。 | There wasn't much {雪 snow}, so they're {小さい small}.
 * sound door-slide
 jii 276 puzzled wear=overcoat from=right by=walk in=1
-北さん> … 大[おお]きい 雪[ゆき] じゃありません=だ ね 。 | ...That is not a lot of snow.
+北さん> … 大[おお]きい 雪[ゆき] じゃありません=だ ね 。 | ...That is {じゃありません not} a lot of {雪 snow}.
 ? 「 晴[は]れ の 日[ひ] 、 雪[ゆき]だるま は いません=いる 。 」 どうして です か 。 | 暖[あたた]かい 日[ひ] 、 雪[ゆき] は 水[みず] に なる から です 。 | 雪[ゆき]だるま は 、 沖縄[おきなわ] へ 行[い]く から です 。 | 北[きた]さん が 、 雪[ゆき]だるま を 嫌[きら]い だから です 。
 = sunny | Mr. Kita only says that they aren't there. What he means is that snow melts in the sun. | Mr. Kita said there are no snowmen on sunny days. Why not?
 ^ 暖[あたた]かい 日[ひ] 、 雪[ゆき] は 水[みず] に なります 。 北[きた]さん は 、 それ を 言[い]いません でした 。

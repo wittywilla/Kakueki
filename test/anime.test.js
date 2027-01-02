@@ -60,6 +60,6 @@ test('English can be marked to light up with the Japanese, and a mistake is expl
   const t = line(said("{です I'm} the {駅 station} {猫 cat}. {駅#2 Station}!")); assert.equal(t.en, "I'm the station cat. Station!"); assert.deepEqual(t.at, [["I'm", [3]], [' the '], ['station', [0]], [' '], ['cat', [2]], ['. '], ['Station', [5]], ['!']]);
   assert.equal(line(said("I'm the station cat.")).at, undefined); assert.deepEqual(line(said('{猫+です A cat}.')).at[0], ['A cat', [2, 3]]);
   assert.match(why('{犬 A dog}.'), /isn't a word in this line/); assert.match(why('{猫#2 A cat}.'), /isn't a word/); assert.match(why('{猫 A cat.'), /needs its own/); assert.match(why('{猫} A cat.'), /needs a Japanese word/);
-  const WAITING = ['snow-day', 'little-zoo', 'one-photo']; // finished before marks existed. Take a series off this list once its English is marked.
+  const WAITING = []; // finished before marks existed. Take a series off this list once its English is marked.
   for (const a of ANIME.filter(a => ['NEW', 'N5'].includes(a.level) && !WAITING.some(w => a.id.startsWith(`a-${w}-`)))) { const all = lines(load(a).stories[0]), marked = all.filter(t => t.at); assert.ok(marked.length > all.length * .6, `${a.id}: ${marked.length} of ${all.length} lines are marked`); for (const t of marked) assert.equal(t.at.map(x => x[0]).join(''), t.en, a.id); }
 });
