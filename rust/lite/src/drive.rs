@@ -15,8 +15,8 @@ pub fn answer(buttons: usize) -> usize { let mut a = ANSWERS.lock().unwrap(); if
 const SILENCE: &str = "(()=>{const c=AudioNode.prototype.connect;AudioNode.prototype.connect=function(to,...r){if(to instanceof AudioDestinationNode&&!(to.context instanceof OfflineAudioContext)){const g=to.context.__quiet??=(()=>{const g=to.context.createGain();g.gain.value=0;c.call(g,to);return g})();return c.call(this,g,...r)}return c.call(this,to,...r)};const p=HTMLMediaElement.prototype.play;HTMLMediaElement.prototype.play=function(){if(!this.__measured)this.muted=true;return p.call(this)}})()";
 pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>) -> WebviewWindowBuilder<'a, Wry, tauri::AppHandle> {
     let b = b.initialization_script(SILENCE);
-    // Windows uses Chromium's own pretend microphone, a yes to its question, and silence. The first switch is what wry sets by itself.
-    #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --use-fake-device-for-media-stream --use-fake-ui-for-media-stream");
+    // Windows uses Chromium's own pretend microphone, a yes to its question, and silence. It draws without the graphics card, so a test can't upset it. The first switch is what wry sets by itself.
+    #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --disable-gpu --use-fake-device-for-media-stream --use-fake-ui-for-media-stream");
     b
 }
 pub fn start(w: &WebviewWindow) {

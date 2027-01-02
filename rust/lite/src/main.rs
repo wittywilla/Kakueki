@@ -32,10 +32,13 @@ enum Now { Connect(Option<&'static str>), Open(Server) }
 struct App { home: PathBuf, notes: Mutex<Value>, now: Mutex<Now>, /** Proves that a question comes from the connect screen. */ key: String, loads: AtomicU64, moves: AtomicU64, /** The person said no to the microphone, this time. */ no_mic: AtomicBool, /** If the server that's open has answered. */ reached: AtomicBool, /** Times a server has asked about the microphone after a no. */ again: AtomicU32, links: Mutex<Budget>, files: Mutex<Budget>, saving: Mutex<HashMap<String, PathBuf>> }
 impl App {
     fn note(&self, k: &str) -> Value { self.notes.lock().unwrap()[k].clone() }
-    fn remember(&self, k: &str, v: Value) { let mut n = self.notes.lock().unwrap(); if v.is_null() { n.as_object_mut().unwrap().remove(k); } else { n[k] = v; } let (f, new) = (self.home.join("lite.json"), self.home.join("lite.json.new")); if fs::write(&new, format!("{n:#}")).is_ok() { let _ = fs::rename(new, f); } }
+    fn remember(&self, k: &str, v: Value) { let mut n = self.notes.lock().unwrap(); if v.is_null() { n.as_object_mut().unwrap().remove(k); } else { n[k] = v; } keep(&self.home, &n); }
     fn open(&self) -> Option<Server> { if let Now::Open(s) = &*self.now.lock().unwrap() { Some(s.clone()) } else { None } }
     fn saved(&self) -> Option<Server> { self.note("server").as_str().and_then(Server::of) }
 }
+/// Settings are written beside the old ones first, so a computer that stops halfway still has one good copy.
+fn keep(home: &Path, notes: &Value) { let (f, new) = (home.join("lite.json"), home.join("lite.json.new")); if fs::write(&new, format!("{notes:#}")).is_ok() { let _ = fs::rename(new, f); } }
+fn kept(home: &Path) -> Value { fs::read(home.join("lite.json")).ok().and_then(|b| serde_json::from_slice(&b).ok()).filter(Value::is_object).unwrap_or_else(|| json!({})) }
 /// So that a page can't bury the person in browser tabs or files: five at once, then one every five seconds.
 struct Budget { left: f64, at: Instant }
 impl Budget { fn new() -> Mutex<Self> { Mutex::new(Self { left: 5.0, at: Instant::now() }) } fn take(&mut self) -> bool { self.left = (self.left + self.at.elapsed().as_secs_f64() / 5.0).min(5.0); self.at = Instant::now(); let ok = self.left >= 1.0; if ok { self.left -= 1.0; } ok } }
@@ -69,7 +72,7 @@ fn random() -> u128 { let mut b = [0; 16]; getrandom::fill(&mut b).expect("This 
 fn show(app: &AppHandle) { if let Some(w) = app.get_webview_window(MAIN) { let _ = w.unminimize(); let _ = w.show(); let _ = w.set_focus(); } }
 
 fn start(app: &AppHandle, home: PathBuf) -> Result<(), AnyError> {
-    fs::create_dir_all(&home)?; let _ = fs::remove_dir_all(home.join(WAITING)); let notes = fs::read(home.join("lite.json")).ok().and_then(|b| serde_json::from_slice(&b).ok()).filter(Value::is_object).unwrap_or_else(|| json!({}));
+    fs::create_dir_all(&home)?; let _ = fs::remove_dir_all(home.join(WAITING)); let notes = kept(&home);
     if tauri::webview_version().is_err() {
         if ask(Kind::Error, "Kakueki Lite needs one more part", "This computer doesn't have the web engine that Kakueki shows its pages with. On Windows it's Microsoft's WebView2, which is free. Install it, then open Kakueki Lite again.", if cfg!(windows) { &["Get WebView2", "Quit"] } else { &["Quit"] }) == 0 && cfg!(windows) { browse("https://developer.microsoft.com/microsoft-edge/webview2/"); } app.exit(0); return Ok(());
     }
@@ -193,12 +196,17 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     let mut screens: Vec<_> = app.primary_monitor()?.into_iter().collect(); screens.extend(app.available_monitors()?);
     let areas: Vec<_> = screens.iter().map(|m| { let (r, s) = (m.work_area(), m.scale_factor()); Area { x: r.position.x as f64 / s, y: r.position.y as f64 / s, w: r.size.width as f64 / s, h: r.size.height as f64 / s } }).collect(); let p = desk::place(&saved, &areas);
     let first = Url::parse(OURS)?.join(if old.is_some() { "wait.html" } else { "" })?; let first = if cfg!(windows) { Url::parse(&format!("{SCHEME}://localhost{}", first.path()))? } else { first }; let old = Mutex::new(old);
+    // Windows' web engine can stop while it's starting, and then nothing ever says so. The window isn't there yet, so without this nobody would see anything at all.
+    #[cfg(windows)] static UP: AtomicBool = AtomicBool::new(false); #[cfg(windows)] thread::spawn(|| loop {
+        thread::sleep(Duration::from_secs(60)); if UP.load(SeqCst) { return; }
+        match ask(Kind::Error, "Kakueki Lite can't open its window", "Microsoft's WebView2, which Kakueki shows its pages with, hasn't started. Try restarting your computer. If that doesn't help, install WebView2 again. It's free.", &["Get WebView2", "Keep waiting", "Quit"]) { 0 => browse("https://developer.microsoft.com/microsoft-edge/webview2/"), 1 => continue, _ => {} } std::process::exit(1)
+    });
     let w = WebviewWindowBuilder::new(app, MAIN, WebviewUrl::CustomProtocol(first)).title("Kakueki Lite").inner_size(p.size.0, p.size.1).min_inner_size(p.least.0, p.least.1).prevent_overflow().visible(false).background_color(Color(23, 25, 48, 255)).disable_drag_drop_handler()
         .initialization_script(format!("if(!location.href.startsWith({OURS:?})&&!location.href.startsWith({:?})){{{}}}", server::DEMO, kakueki_device::SCRIPT)).on_navigation(move |u| may_go(&a, u))
         .on_new_window(move |u, _| { if b.state::<App>().open().is_some_and(|s| s.owns(&u)) { if let Some(w) = b.get_webview_window(MAIN) { thread::spawn(move || w.navigate(u)); } } else { outside(&b, &u); } NewWindowResponse::Deny })
         .on_permission_request(move |_, kind| { let r = may_listen(&c, kind); #[cfg(feature = "drive")] drive::note("permission", &format!("{kind} {r}")); r })
         .on_download(move |_, e| save(&d, e))
-        .on_page_load(move |w, e| if e.event() == PageLoadEvent::Finished { let app = w.app_handle(); let _ = w.show(); menu::zoom(app); if let Some(s) = old.lock().unwrap().take() { let a = app.clone(); thread::spawn(move || { let b = a.clone(); let _ = a.run_on_main_thread(move || open(&b, s)); }); } else { watch(app); } });
+        .on_page_load(move |w, e| if e.event() == PageLoadEvent::Finished { #[cfg(windows)] UP.store(true, SeqCst); let app = w.app_handle(); let _ = w.show(); menu::zoom(app); if let Some(s) = old.lock().unwrap().take() { let a = app.clone(); thread::spawn(move || { let b = a.clone(); let _ = a.run_on_main_thread(move || open(&b, s)); }); } else { watch(app); } });
     #[cfg(windows)] let w = w.zoom_hotkeys_enabled(true);
     // A Mac keeps web data in the person's Library, by app. Elsewhere it goes beside the settings. A portable copy on a Mac gets a part of its own there.
     #[cfg(not(target_os = "macos"))] let w = w.data_directory(me.home.join("web"));
@@ -244,5 +252,9 @@ mod tests {
     use super::*;
     #[test] fn the_shared_page_gets_its_bridge() { let p = with_bridge(include_str!("../../../mobile/shared/index.html"), "k1"); let at = |t: &str| p.find(t).unwrap_or_else(|| panic!("{t} is gone from mobile/shared/index.html")); assert!(at("content=\"k1\"") < at("address.js") && at("address.js") < at("desktop.js") && at("desktop.js") < at("\"connect.js")); }
     #[test] fn files() { for (n, yes) in [("kakueki-recovery-code.txt", true), ("kakueki-export.json", true), ("kakueki-2027-01-01.DB", true), ("run.command", false), ("a.txt.exe", false), ("txt", false), ("x.html", false)] { assert_eq!(is_ours(n), yes, "{n}"); } }
+    #[test] fn settings() {
+        let d = std::env::temp_dir().join(format!("kk-lite-settings-{}", std::process::id())); fs::create_dir_all(&d).unwrap(); assert_eq!(kept(&d), json!({})); for zoom in 1..4 { let n = json!({ "server": "http://localhost:4649/", "zoom": zoom, "name": "各駅" }); keep(&d, &n); assert_eq!(kept(&d), n); }
+        fs::write(d.join("lite.json"), "{\"zoom\":").unwrap(); assert_eq!(kept(&d), json!({}), "a damaged file is like a new start"); keep(&d, &json!({ "zoom": 1 })); assert_eq!(kept(&d)["zoom"], 1); assert!(!d.join("lite.json.new").exists()); fs::remove_dir_all(d).unwrap();
+    }
     #[test] fn a_budget() { let b = Budget::new(); assert_eq!((0..50).filter(|_| b.lock().unwrap().take()).count(), 5); b.lock().unwrap().at = Instant::now() - Duration::from_secs(6); assert!(b.lock().unwrap().take() && !b.lock().unwrap().take()); }
 }
