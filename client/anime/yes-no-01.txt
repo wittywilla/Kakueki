@@ -1,0 +1,194 @@
+# a-yes-no-1 | NEW | はい ！ いいえ ！ | Yes! No!
+@ kind anime
+@ series yes-no 1
+@ subtitles on
+@ about A very small shopkeeper has something for everybody. A very tall customer says no to all of it.
+@ stamp ticket double #2F7D5B #B3352B | はい | いいえ | x0counter 50 76 46; kid 50 46 60 mood=happy
+@ cast ユウ kid P Yu
+@ cast オオキ jii C Oki
+@ cast おばあさん gran G Grandma
+@ word みせ | a shop
+@ word だるま | a daruma doll, for luck
+@ word みかん | a small orange
+@ word いす | a chair, a stool
+@ word はこ | a box
+@ word ください | please, when you'd like to have something
+% はい ！ | Yes!
+[shop wide] A small shop with a long counter. Nobody is behind it. A tall old man in a coat walks in and looks around.
+* noise birds
++ x0counter 112 192 100
+* sound doorbell
+jii 262 plain wear=overcoat hat=flat from=right by=walk in=1.8
+* wait .6
+オオキ> こんにちは 。 | {こんにちは Hello}.
+* wait .8
+ユウ> はい ！ | {はい Yes}! | off
+jii shock
+* wait .5
+jii puzzled
+オオキ> … こんにちは ？ | ...{こんにちは Hello}?
+* sound pop
+kid 92 happy k=.85 g=143
+ユウ> はい ！ こんにちは ！ | {はい Yes}! {こんにちは Hello}!
+* react jii surprised
+?> オオキ | … みせ です か ？ | ...{です Is} (this) {みせ a shop}? | ユウ
+- right | はい ！ みせ です ！ | {はい Yes}! (It) {です is} {みせ a shop}!
+- near | いいえ ！ | {いいえ No}! | いいえ ？ … みせ です か ？ | {いいえ No}? ...{です Is} (this) {みせ a shop}?
+- near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … みせ です か ？ | {ありがとう Thank you}? ...{です Is} (this) {みせ a shop}?
+kid proud
+jii plain
+% いいえ 。 | No.
+[shop wide cut=wipe] Yu puts a small orange on the counter. The old man looks down at it.
++ x0counter 112 192 100
+kid 92 happy k=.85 g=143
+jii 262 plain wear=overcoat hat=flat
+* sound put-down
++ x0mikan 164 87 110 id=mikan
+ユウ> みかん ？ これ ？ | {みかん An orange}? {これ This}?
+* wait .8
+オオキ> いいえ 。 | {いいえ No}.
+kid puzzled
+* wait .4
+* hide mikan
+kid happy
+* sound kettle
++ kettle 160 62 80 id=kettle
+ユウ> これ ？ | {これ This}?
+* wait .5
+オオキ> いいえ 。 | {いいえ No}.
+kid sweat
+* hide kettle
+* sound boing
++ daruma 164 70 90 id=daruma
+ユウ> だるま ？ これ ！ ？ | {だるま A daruma doll}? {これ This}?!
+オオキ> いいえ 。 | {いいえ No}.
+* hide daruma
+[shop wide cut=wipe] The counter is covered with things: a rocket, a little tree and a snowman. Yu is out of breath.
++ x0counter 112 192 100
++ bonsai 142 62 75
++ snowman 184 44 75
++ rocket 42 50 48
+* sound thump
+kid 92 sweat k=.85 g=143
+jii 272 angry cross,cross wear=overcoat hat=flat
+* wait .6
+ユウ> これ ？ これ ？ これ ！ ？ | {これ This}? {これ#2 This}? {これ#3 THIS}?! | shout
+* sound clock-tick
+* wait 1
+オオキ> いいえ 。 いいえ 。 いいえ 。 | {いいえ No}. {いいえ#2 No}. {いいえ#3 No}.
+kid cry
+* camera in to=kid zoom=1.6 in=.8
+ユウ> いいえ … | {いいえ No}...
+* wait .6
+% これ ください 。 | This, Please.
+[shop wide] The old man leans over the counter and points down. He's pointing at something behind it.
++ x0counter 112 192 100
+kid 92 plain k=.85 g=143
+jii 240 plain point,down wear=overcoat hat=flat
+オオキ> … これ 。 | ...{これ This}.
+kid puzzled
+ユウ> これ ？ | {これ This}?
+オオキ> はい 。 | {はい Yes}.
+* sound sparkle
+kid shock
+ユウ> はい ！ ？ | {はい YES}?!
+[shop wide cut=wipe] The other side of the counter. Yu is standing on a wooden box. The old man looks around the end of the counter, and points at the box.
++ x0counterback 218 192 100 back
++ x0crate 250 192 112 back
+jii 58 plain wear=overcoat hat=flat
+kid 250 shock k=.85 g=143
+* sound wood-tap
+* mark box
+* wait .8
+jii plain down,point
+オオキ> これ 、 ください 。 | {これ This}, {ください please}.
+kid puzzled
+ユウ> はこ ？ | {はこ The box}?
+* wait .3
+?> オオキ | はこ 、 ください 。 | {はこ The box}, {ください please}. | ユウ
+- right | はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}!
+- near | これ ？ みかん です か ？ | {これ This}? {です Is} (it) {みかん the orange}? | いいえ 。 はこ です 。 | {いいえ No}. (It) {です is} {はこ the box}.
+- wrong | いいえ ！ | {いいえ No}! | … いいえ ？ | ...{いいえ No}?
+&= good | はい 、 どうぞ ！ | Yes, Here You Are! | はい is "yes" and いいえ is "no". Point at something and say これ: that's "this". Add ください, and it's yours.
+^ 「 はい 、 どうぞ ！ 」 … 「 はい 」 です 。
+[shop wide] The old man holds the wooden box. Yu jumps for joy, then sinks down behind the counter.
++ x0counter 112 192 100
+jii 262 plain hold,hold hold=x0crate,both,80 wear=overcoat hat=flat
+kid 92 laugh up,up k=.85 g=143
+ユウ> ありがとう ！ | {ありがとう Thank you}!
+* wait .5
+* sound slide-down
+kid shock down,down g=189
+* wait 1
+オオキ> … ？ | ...?
+&= oops | いいえ ！ いいえ ！ | No! No! | いいえ is "no". Now it was Yu's turn to say it, and nobody in the shop could stop. はい is "yes".
+^ ユウ は 「 いいえ ！ 」 オオキ さん も 「 いいえ 。 」
+[shop wide] The old man and Yu glare at each other over the counter.
++ x0counter 112 192 100
+jii 250 angry wear=overcoat hat=flat
+kid 92 angry k=.85 g=143
+ユウ> いいえ ！ | {いいえ No}!
+オオキ> いいえ 。 | {いいえ No}.
+ユウ> いいえ ！ ！ ！ | {いいえ NO}!!! | shout
+* sound crash
+* camera shake
+kid shock g=189
+* wait 1
+jii shock
+* wait .6
+jii plain
+オオキ> … これ 、 ください 。 | ...{これ This}, {ください please}.
+ユウ> … はい 。 | ...{はい Yes}. | off
+&= always
+% … はい ？ | ...Yes?
+[shop wide time=evening cut=iris] Evening. Grandma comes in with a basket. There's nobody behind the counter, or so it seems.
+* noise evening
++ x0counter 112 192 100
+* sound doorbell
+gran 256 happy down,hold hold=basket,r from=right by=walk in=1.8
+おばあさん> こんにちは 。 | {こんにちは Hello}.
+* wait .8
+gran puzzled
+ユウ> はい ！ | {はい Yes}! | off
+* wait .5
+* react gran surprised
+gran shock
+ユウ> はい ！ はい ！ | {はい Yes}! {はい#2 Yes}! | off
+[shop wide time=evening cut=wipe] The other side of the counter. The box is gone. Yu is jumping up and down, and still can't see over the top.
++ x0counterback 218 192 100 back
+gran 40 puzzled down,hold hold=basket,r
+kid 226 sweat up,up k=.85 g=189
+* react kid hop
+* wait .6
+* react kid hop
+ユウ> はい ！ こんにちは ！ | {はい Yes}! {こんにちは Hello}!
+* wait .8
+[nightroom wide time=night cut=iris] Late at night. The old man sits with the wooden box in front of him. He's holding a saw.
+* noise crickets
++ x0crate 196 192 110
++ chair 92 192 100 back
+jii 96 plain down,front hold=x0saw,r pose=sit feet=slippers
+* wait 1
+* mark saw
+jii happy
+オオキ> … はい 。 | ...{はい Yes}.
+* sound wood-tap
+* wait .8
+&= next | いす 、 ください ！ | A Chair, Please!
+[shop wide] The next day. Yu stands behind the counter again. The old man walks in.
++ x0counter 112 192 100
+kid 92 proud k=.85 g=143
+ユウ> こんにちは ！ | {こんにちは Hello}!
+jii 300 plain wear=overcoat hat=flat from=right by=walk in=1.4
+オオキ> いいえ 。 | {いいえ No}.
+? 「 みせ です か ？ 」 … 何[なん] と 言[い]います=言う か 。 | はい ！ | こんばんは ！ | おはよう ！
+= | It really was a shop, so Yu said はい, "yes". | "Is this a shop?" It is! What do you say? | Yes! | Good evening! | Good morning!
+^ 「 みせ です か ？ 」 「 はい ！ 」
+? みかん も 、 だるま も … オオキ さん は 、 何[なん] と 言[い]いました=言う か 。 | いいえ 。 | はい 。 | ありがとう 。
+= | The orange, the kettle, the daruma doll: いいえ, いいえ, いいえ. It means "no". | An orange, a daruma doll... what did the old man say? | No. | Yes. | Thank you.
+^ 「 みかん ？ 」 「 いいえ 。 」 「 だるま ？ 」 「 いいえ 。 」
+? オオキ さん は 、 何[なに] を 買[か]いました=買う か 。 | はこ | みかん | だるま
+= box | The one thing he wanted was はこ, the box under Yu's feet. Why? He isn't saying. | What did the old man take home? | The box | The orange | The daruma doll
+^ 「 はこ 、 ください 。 」 「 はい 、 どうぞ ！ 」
+~ はい is yes, いいえ is no, and これ is this. これ、ください is "this, please".
+^ 「 これ 、 ください 。 」 「 はい 、 どうぞ ！ 」

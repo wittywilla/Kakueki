@@ -51,7 +51,7 @@
 十|じゅう|num|ten
 百|ひゃく|num|hundred
 千|せん|num|thousand
-万|まん|num|ten thousand
+万|まん|num|ten thousand, as a unit for counting
 円|えん|ctr|yen
 いくら|いくら|pn|how much (price)
 いくつ|いくつ|pn|how many
@@ -77,12 +77,12 @@
 駅|えき|n|station
 店|みせ|n|shop
 喫茶店|きっさてん|n|coffee shop
-食堂|しょくどう|n|canteen, cafeteria
+食堂|しょくどう|n|cafeteria, diner
 公園|こうえん|n|park
 デパート|デパート|n|department store
-映画館|えいがかん|n|cinema
+映画館|えいがかん|n|movie theater
 交番|こうばん|n|police box
-トイレ|トイレ|n|toilet
+トイレ|トイレ|n|restroom, toilet
 大使館|たいしかん|n|embassy
 # At home|うち|uchi
 家|いえ|n|house, home
@@ -93,7 +93,7 @@
 門|もん|n|gate
 窓|まど|n|window
 ドア|ドア|n|door
-戸|と|n|sliding door
+戸|と|n|door (Japanese-style, often sliding)
 電気|でんき|n|electricity; light
 冷蔵庫|れいぞうこ|n|refrigerator
 お風呂|おふろ|n|bath
@@ -105,7 +105,7 @@
 花瓶|かびん|n|vase
 箱|はこ|n|box
 階段|かいだん|n|stairs
-アパート|アパート|n|flat (in a small block)
+アパート|アパート|n|apartment (in a small building)
 # Where things are|うえ・した|ue, shita
 上|うえ|n|above, on top
 下|した|n|below, under
@@ -169,8 +169,8 @@
 毎週|まいしゅう|n|every week
 毎年|まいとし|n|every year
 誕生日|たんじょうび|n|birthday
-休み|やすみ|n|rest; holiday
-夏休み|なつやすみ|n|summer holiday
+休み|やすみ|n|day off; break; vacation
+夏休み|なつやすみ|n|summer vacation
 # Every day|まいにち|mainichi
 起きる|おきる|v1|to get up
 寝る|ねる|v1|to sleep, go to bed
@@ -213,7 +213,7 @@
 コーヒー|コーヒー|n|coffee
 牛乳|ぎゅうにゅう|n|milk
 お酒|おさけ|n|alcohol, sake
-お菓子|おかし|n|sweets, snacks
+お菓子|おかし|n|candy, snacks
 料理|りょうり|vs|cooking; dish
 # At the table|いただきます|itadakimasu
 砂糖|さとう|n|sugar
@@ -257,7 +257,7 @@
 古い|ふるい|adj-i|old (things)
 もっと|もっと|adv|more
 全部|ぜんぶ|n|all, everything
-八百屋|やおや|n|greengrocer
+八百屋|やおや|n|produce shop
 # Describing things|どんな|donna
 いい|いい|adj-i|good
 悪い|わるい|adj-i|bad
@@ -330,7 +330,7 @@
 犬|いぬ|n|dog
 猫|ねこ|n|cat
 # Getting around|でんしゃ|densha
-電車|でんしゃ|n|electric train
+電車|でんしゃ|n|train
 車|くるま|n|car
 自転車|じてんしゃ|n|bicycle
 自動車|じどうしゃ|n|car (formal)
@@ -341,7 +341,7 @@
 切符|きっぷ|n|ticket
 道|みち|n|road, way
 橋|はし|n|bridge
-交差点|こうさてん|n|crossroads
+交差点|こうさてん|n|intersection
 地図|ちず|n|map
 旅行|りょこう|vs|travel, trip
 乗る|のる|v5|to get on, ride
@@ -375,12 +375,12 @@
 言う|いう|v5|to say
 教える|おしえる|v1|to teach, tell
 習う|ならう|v5|to learn (from someone)
-覚える|おぼえる|v1|to memorise
+覚える|おぼえる|v1|to memorize
 忘れる|わすれる|v1|to forget
 分かる|わかる|v5|to understand
 知る|しる|v5|to find out, get to know
-留学生|りゅうがくせい|n|overseas student
-生徒|せいと|n|pupil
+留学生|りゅうがくせい|n|international student
+生徒|せいと|n|student (at school)
 作文|さくぶん|n|composition, essay
 # Body and health|からだ|karada
 体|からだ|n|body
@@ -403,23 +403,23 @@
 痛い|いたい|adj-i|painful
 死ぬ|しぬ|v5|to die
 疲れる|つかれる|v1|to get tired
-# Clothes and colours|ふく・いろ|fuku, iro
+# Clothes and colors|ふく・いろ|fuku, iro
 服|ふく|n|clothes
 シャツ|シャツ|n|shirt
-セーター|セーター|n|jumper, sweater
+セーター|セーター|n|sweater
 上着|うわぎ|n|jacket
 コート|コート|n|coat
-ズボン|ズボン|n|trousers
+ズボン|ズボン|n|pants
 スカート|スカート|n|skirt
 靴|くつ|n|shoes
 靴下|くつした|n|socks
 帽子|ぼうし|n|hat
 眼鏡|めがね|n|glasses
-着る|きる|v1|to wear (upper body)
+着る|きる|v1|to wear (top or whole body)
 履く|はく|v5|to wear (lower body, shoes)
 かぶる|かぶる|v5|to wear (on head)
 脱ぐ|ぬぐ|v5|to take off (clothes)
-色|いろ|n|colour
+色|いろ|n|color
 白い|しろい|adj-i|white
 黒い|くろい|adj-i|black
 赤い|あかい|adj-i|red
@@ -454,7 +454,7 @@
 鳥|とり|n|bird
 動物|どうぶつ|n|animal
 # Free time|しゅみ|shumi
-映画|えいが|n|film
+映画|えいが|n|movie
 音楽|おんがく|n|music
 歌|うた|n|song
 歌う|うたう|v5|to sing

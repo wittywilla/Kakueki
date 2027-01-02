@@ -1,0 +1,238 @@
+# a-room-405-4 | N5 | 一人[ひとり] で できない 音[おと] | The Sound He Can't Make
+@ kind anime
+@ series room-405 4
+@ subtitles on
+@ about Otowa can make a horse, the rain and ten people running. There's one sound he can't make alone.
+@ stamp round double #2B3A78 #7A2E5A | おかえり | HOME, AT LAST | door 42 54 120; heart 82 36 42 ink=2
+@ cast もも momo E Momo
+@ cast しげる shigeru C Shigeru
+@ cast ぼたん botan V Botan
+@ cast つばさ tsubasa B Tsubasa
+@ cast 音羽 takumi S Otowa
+@ word 四百五号室[よんひゃくごごうしつ] | Room 405
+@ word 音羽[おとは] | Otowa, a family name
+@ word 豆[まめ] | a bean
+@ word あげる | to give (to somebody)
+@ word くれる | to give (to me)
+@ word もらう | to get, to be given
+@ word 作[つく]りましょうか | shall we make it?
+@ word できない | can't do
+@ word おかえり | Welcome home
+@ word ただいま | I'm home
+@ word 聞[き]こえる | can be heard
+@ word もう一回[いっかい] | one more time
+@ word パカ | clip-clop
+@ word にんじん | a carrot
+@ word 足音[あしおと] | footsteps
+@ word 八人[はちにん] | eight people
+@ word かぎ | a key
+@ word 十二足目[じゅうにそくめ] | the twelfth pair
+@ word 子[こ]ども | a child
+@ word はきましょう | let's put on (shoes)
+@ word はきました | put on (shoes)
+@ word みなさん | everybody
+@ word ガシャーン | crash!
+@ word 十回[じゅっかい] | ten times
+@ word 畑[はたけ] | a field
+@ word 昼[ひる] | the daytime
+@ word もも | Momo, a name
+@ word しげる | Shigeru, a name
+@ word ぼたん | Botan, a name
+@ word つばさ | Tsubasa, a name
+[xn5rstudio wide] Sunday afternoon, in Room 405. There's a shelf full of shoes, there are wooden bowls, and there's a horse on the screen. Everybody stands there with their mouths open.
+* noise none
+takumi 300 happy wear=knit feet=slippers
+momo 248 shock feet=slippers
+shigeru 160 shock feet=slippers
+botan 102 shock feet=slippers
+tsubasa 42 shock feet=slippers
+音羽> どうぞ 。 うるさい 部屋[へや] です が … 。 | {どうぞ Come in}. (It) {です is} a {うるさい noisy} {部屋 room}, {が but}...
+* wait .4
+もも> … 馬[うま] は 、 どこ です か 。 | ...{どこ Where} {です is} the {馬 horse}?
+[xn5rstudio mid] Otowa picks up two wooden bowls and looks at Momo.
+takumi 232 happy wear=knit feet=slippers hold,hold hold=xn5rbowlh,l,110;xn5rbowlh,r,110
+momo 66 puzzled feet=slippers
+音羽> … ここ です 。 | ...(It) {です is} {ここ here}.
+* sound clack
+* wait .15
+* sound clack
+* wait .15
+* sound clack
+* wait .15
+* sound clack
+momo shock
+* wait .6
+もも> … パカ 、 パカ … 。 | ...{パカ Clop}, {パカ#2 clop}...
+しげる> … 十人[じゅうにん] の 足音[あしおと] は ？ | ...(And) the {十人+の ten people's} {足音 footsteps}? | off
+音羽> 一人[ひとり] で 、 十回[じゅっかい] 、 作[つく]りました=作る 。 | (I) {作りました made} (them) {一人+で alone}, {十回 ten times}.
+しげる> ガシャーン は ？ | (And the) {ガシャーン crash}? | off
+音羽> お皿[さら] です 。 | (It) {です is} a {お皿 plate}.
+* mark bowls
+* titles
+% 音[おと] の 仕事[しごと] | A Job Full of Sounds
+[xn5rstudio wide] Otowa shows them the screen, and says sorry first. Shigeru thinks hard.
+takumi 232 sweat wear=knit feet=slippers
+momo 290 puzzled feet=slippers
+shigeru 124 puzzled feet=slippers
+tsubasa 50 happy feet=slippers
+音羽> 夜[よる] 、 うるさかった=うるさい です ね 。 すみません 。 | (It) {うるさかった+です was noisy} {夜 at night}, wasn't it? (I'm) {すみません sorry}.
+音羽> 昼[ひる] は 、 外[そと] が うるさい です 。 だから 、 夜[よる] 、 作[つく]ります=作る 。 | {外 Outside} {です is} {うるさい noisy} {昼 in the daytime}. {だから So} (I) {作ります make} (them) {夜 at night}.
+takumi happy up,down
+音羽> 映画[えいが] の 馬[うま] に は 、 音[おと] が ありません=ある 。 私[わたし] が 、 作[つく]ります=作る 。 | The {馬 horse} {映画+の in the film} {ありません doesn't have} a {音 sound}. {私 I} {作ります make} (it).
+しげる> … じゃあ 、 馬[うま] は 、 いません=いる ね 。 | ...{じゃあ Then} (there) {いません isn't} a {馬 horse}, is there?
+momo sad
+もも> … 馬[うま] は 、 いない=いる … 。 | ...(There) {いない isn't} a {馬 horse}...
+* wait .7
+[xn5rstudio mid] Momo isn't smiling now. Otowa has taken a small glass from the shelf: the top of her carrot, with new leaves.
+momo 84 sad feet=slippers
+takumi 236 plain wear=knit hold,down hold=xn5rsprout,l,110
+音羽> この にんじん 、 とても うれしかった=うれしい です 。 | (I) {うれしかった+です was} {とても very} {うれしかった+です happy} (about) {この this} {にんじん carrot}.
+momo puzzled
+?> 音羽 | だれ が 、 くれました=くれる か 。 | {だれ Who} {くれました gave} (it to me)? | もも
+- right | わたし が 、 あげました=あげる 。 馬[うま] に 。 | {わたし I} {あげました gave} (it). {に To} the {馬 horse}.
+- near | わたし が 、 くれました=くれる 。 馬[うま] に 。 | {わたし I} {くれました gave} (it to me). {に To} the {馬 horse}. | はい 、 私[わたし] に くれました=くれる 。 もも さん は 、 「 あげました=あげる 」 です ね 。 | {はい Yes}, (you) {くれました gave} (it) {に to} {私 me}. (For you), {もも Momo}, (it) {です is} "{あげました gave}".
+- wrong | 馬[うま] が 、 くれました=くれる 。 | The {馬 horse} {くれました gave} (it to me). | 馬[うま] が ？ … どこ に いました=いる か ！ | The {馬 horse}? ...{どこ+に Where} {いました was} (it)?!
+[xn5rstudio mid] Otowa laughs. Momo looks at the green leaves, and then at him.
+takumi 236 laugh wear=knit hold,down hold=xn5rsprout,l,110
+momo 84 plain feet=slippers
+音羽> ここ で 、 初[はじ]めて もらった=もらう プレゼント です 。 | (It) {です is} the {初めて first} {プレゼント present} (I) {もらった got} {ここ+で here}.
+momo happy
+もも> … じゃあ 、 馬[うま] は 、 音羽[おとは] さん です ね 。 | ...{じゃあ Then} the {馬 horse} {です is} {音羽 Otowa}, isn't it?
+* wait .5
+% 雨[あめ] を 作[つく]る | Making Rain
+[xn5rstudio wide] Botan looks at everything twice. Otowa gives Momo a wooden tray full of brown beans, and the microphone stands between them.
+botan 54 puzzled feet=slippers
++ xn5rmic 190 190 100 back
+momo 130 proud feet=slippers hold,hold hold=xn5rtrayh,both,100
+takumi 256 happy wear=knit feet=slippers
+音羽> 次[つぎ] は 、 雨[あめ] です 。 もも さん 、 作[つく]りましょう=作る 。 | {次 Next} {です is} {雨 rain}. {もも Momo}, {作りましょう let's make} (it).
+?> 音羽 | 雨[あめ] は 、 何[なに] で 作[つく]ります=作る か 。 | {何 What} do (I) {作ります make} the {雨 rain} {で with}? | もも
+- right | 豆[まめ] で 作[つく]ります=作る 。 | (You) {作ります make} (it) {で with} {豆 beans}.
+- wrong | 豆[まめ] を 作[つく]ります=作る 。 | (You) {作ります make} {豆 beans}. | 豆[まめ] を ？ ！ 畑[はたけ] は 、 ありません=ある よ 。 | {豆 Beans}?! (I) {ありません don't have} a {畑 field}.
+- near | 水[みず] で 作[つく]ります=作る 。 | (You) {作ります make} (it) {で with} {水 water}. | 水[みず] ？ ！ だめ 、 だめ 。 下[した] は 、 もも さん の 部屋[へや] です 。 | {水 Water}?! {だめ No}, {だめ#2 no}. {下 Below} {です is} {もも+さん+の Momo's} {部屋 room}.
+&= before
+[xn5ropen mid] On Monday night, somebody screamed in Room 405. Otowa opened the door with a shoe on each hand.
+takumi 222 happy wear=knit hold,hold hold=xn5rshoe,l,110;xn5rshoe,r,110
+momo 52 shock wear=pajamas
+音羽> … 仕事[しごと] です 。 | ...(It) {です is} (my) {仕事 job}.
+&= good | いい 雨[あめ] | Good Rain | で after a thing says what you use: 豆で作ります, "make it with beans". を says what you make: 雨を作ります.
+^ 「 豆[まめ] で 、 雨[あめ] を 作[つく]ります 」 。 「 で 」 は 、 使[つか]う 物[もの] の 後[あと] です 。
+[xn5rstudio mid] Momo moves the tray slowly, and the beans roll. Otowa listens, and smiles.
++ xn5rmic 170 250 130 back
+momo 90 happy hold,hold hold=xn5rtrayh,both,100
+takumi 250 happy wear=knit
+* sound rattle
+* noise rain
+* wait 1.4
+* noise none
+音羽> … いい 雨[あめ] です ね 。 | ...(It) {です is} {いい good} {雨 rain}, isn't it?
+もも> … わたし の 雨[あめ] ！ | ...{わたし+の My} {雨 rain}!
+&= oops for=2 | たくさん の 雨[あめ] | A Lot of Rain | 豆を作ります is a farmer's job. で says what you use, so 豆で作ります is "make it with beans".
+^ 「 豆[まめ] を 作[つく]ります 」 は 、 畑[はたけ] の 仕事[しごと] です 。
+[xn5rstudio wide] There are beans all over the floor, and nobody dares to move.
+momo 130 shock feet=slippers up,up
+botan 54 shock feet=slippers
+takumi 256 shock wear=knit feet=slippers
++ xn5rspill 170 196 100
+* sound rattle
+* wait 1
+もも> … ごめんなさい 。 | ...(I'm) {ごめんなさい sorry}.
+takumi laugh
+音羽> … ここ は 、 畑[はたけ] です ね ！ | ...{ここ This} {です is} a {畑 field}, isn't it?!
+* wait .5
+&= always
+% 十二足目[じゅうにそくめ] の 靴[くつ] | The Twelfth Pair
+[xn5rstudio2 mid] There's a different picture on the screen now: a small house at night, and one light. Otowa isn't smiling anymore.
+* noise none
+takumi 232 sad wear=knit
+momo 100 puzzled
+音羽> … でも 、 この 音[おと] は 、 一人[ひとり] で は できません=できる 。 | ...{でも But} (I) {できません can't do} {この this} {音 sound} {一人+で+は alone}.
+もも> … 何[なん] の 音[おと] です か ？ | {何+の What} {音 sound} {です is} (it)?
+* mark house
+音羽> だれ か が 、 家[いえ] に 帰[かえ]る 音[おと] です 。 | (It) {です is} the {音 sound} (of) {だれ+か somebody} {家+に+帰る coming home}.
+[xn5rfilm close] The film on the screen. A house in the dark, with a yellow door. It has no sound at all.
+* wait 1.4
+音羽> ドア の 音[おと] は 、 できます=できる 。 足音[あしおと] も 、 できます=できる 。 でも … 。 | (I) {できます can do} the {ドア+の door's} {音 sound}. (I) {できます#2 can do} the {足音 footsteps}, {も too}. {でも But}... | off
+[xn5rstudio2 mid] Otowa looks at the screen, and not at the others.
+takumi 170 sad wear=knit
+* wait .5
+音羽> 子[こ]ども の 時[とき] 、 家[いえ] に 、 八人[はちにん] いました=いる 。 毎日[まいにち] 、 うるさかった=うるさい です 。 | {時 When} (I was) a {子ども+の child}, (there) {いました were} {八人 eight people} {に in} (my) {家 house}. (It) {うるさかった+です was noisy} {毎日 every day}.
+* wait .4
+音羽> … 今[いま] は 、 とても 静[しず]か です 。 | ...{今 Now} (it) {です is} {とても very} {静か quiet}.
+* wait 1
+[xn5rstudio2 wide] Nobody says anything. Then everybody starts at once. Shigeru takes out his keys.
+takumi 306 shock wear=knit feet=slippers
+shigeru 222 happy feet=slippers down,hold hold=xn5rkeys,r,90
+botan 158 happy feet=slippers
+momo 100 happy feet=slippers
+tsubasa 42 happy feet=slippers
+しげる> … かぎ の 音[おと] は 、 私[わたし] が 作[つく]りましょう=作る か 。 | ...{作りましょう+か Shall} {私 I} {作りましょう+か make} the {かぎ+の key's} {音 sound}?
+ぼたん> 私[わたし] は 、 料理[りょうり] の 音[おと] ！ 毎日[まいにち] 、 隣[となり] で 作[つく]って=作る います=いる 。 | {私 I} (take) the {料理+の cooking} {音 sound}! (I) {作って+います make} (it) {隣+で next door} {毎日 every day}.
+[xn5rstudio2 mid] Otowa has opened the box from Monday, and gives Momo a pair of small red shoes. Tsubasa looks at them.
+tsubasa 90 happy
+momo 220 love hold,hold hold=xn5rkidshoes,both,110
+* mark shoes
+つばさ> あ 、 十二足目[じゅうにそくめ] 。 … 小[ちい]さい ね 。 | {あ Oh}, the {十二足目 twelfth pair}. ...(They're) {小さい small}, aren't they?
+音羽> 子[こ]ども の 足音[あしおと] も 、 ほしかった=ほしい です 。 … でも 、 手[て] では 、 だめ でした=です 。 | (I) {ほしかった+です wanted} {子ども+の a child's} {足音 footsteps}, {も too}. ...{でも But} {手+では with} (my) {手+では hands}, (it) {でした was} {だめ no good}. | off
+もも> … わたし が 、 はきましょう=はく か ！ | ...{はきましょう+か Shall} {わたし I} {はきましょう+か put} (them) {はきましょう+か on}?!
+% おかえり | Welcome Home
+[xn5rstudio2 wide] Everybody has a place. Shigeru has the keys, Botan has a pot, and Momo wears the new red ones on her feet. Otowa raises his hand.
++ xn5rmic 22 190 100
+shigeru 62 happy feet=slippers down,hold hold=xn5rkeys,r,90
+tsubasa 126 happy feet=slippers
+botan 196 happy feet=slippers hold,hold hold=xn5tpot,both,80
+momo 248 happy
++ xn5rkidson 248 191 100
+takumi 300 happy wear=knit feet=slippers wave,down
+* noise none
+* wait .6
+音羽> … どうぞ 。 | ...{どうぞ Go ahead}.
+[xn5rfilm2 close] The film again. Somebody comes home, and the yellow door opens. This time, there are sounds.
+* wait .5
+* sound keys
+* wait .6
+* sound door-open
+* wait .5
+* sound dishes
+* wait .4
+* sound running
+* wait .5
+もも> おかえり ！ ！ | {おかえり Welcome home}!! | off
+しげる> おかえり 。 | {おかえり Welcome home}. | off
+ぼたん> おかえり ！ ご飯[はん] です よ ！ | {おかえり Welcome home}! (It) {です is} {ご飯 dinner}! | off
+つばさ> おかえり 。 | {おかえり Welcome home}. | off
+* wait .8
+[xn5rstudio2 close] Otowa stands alone at the microphone. He has forgotten that it's his turn.
+takumi 170 gentle wear=knit
++ xn5rmic 92 250 150
+* wait 1.4
+音羽> … ただいま 。 | ...(I'm) {ただいま home}.
+* wait 1
+[xn5rboard5 close] The notice board, on Monday morning. There's a clean sheet of paper. It says, "Otowa is in Room 405."
+* noise hall
+* sound write
+* wait 1.2
+ぼたん> … 私[わたし] は 、 知[し]って=知る いました=いる 。 | ...{私 I} {知って+いました knew} (it). | off
+しげる> … はい 、 はい 。 | ...{はい Yes}, {はい#2 yes}. | off
+* wait .5
+&= next | 静[しず]か に して ください | Quiet, Please
+[xn5rhall wide] Everybody is in the corridor, with pots and keys. Otowa holds his ears.
+takumi 290 dizzy wear=knit ear,ear
+momo 222 laugh down,hold hold=xn5tpot,r,60
+botan 166 laugh hold,hold hold=xn5tpot,both,70
+shigeru 102 laugh hold,down hold=xn5rkeys,l,90
+tsubasa 40 laugh
+* sound thump
+* sound dishes
+音羽> … みなさん 。 静[しず]か に して=する ください 。 | ...{みなさん Everybody}. Please {静か+に+して+ください be quiet}.
+? 音羽[おとは] さん の 仕事[しごと] は 、 何[なん] です か 。 | 映画[えいが] の 音[おと] を 作[つく]ります=作る 。 | 靴[くつ] を 売[う]ります=売る 。 | 馬[うま] と 映画[えいが] に 出[で]ます=出る 。
+= bowls | The horse, the rain and the running people were all for films. | What is Otowa's job?
+^ 映画[えいが] の 馬[うま] に は 、 音[おと] が ありません 。 音羽[おとは] さん が 、 音[おと] を 作[つく]ります 。
+? どの 音[おと] が 、 一人[ひとり] で できません=できる か 。 | 家[いえ] に 帰[かえ]る 音[おと] です 。 | 馬[うま] の 音[おと] です 。 | 雨[あめ] の 音[おと] です 。
+= house | A horse needs two bowls, and rain needs beans. Coming home needs somebody who's there. | Which sound can't he make alone?
+^ 家[いえ] に だれ か が いて 、 「 おかえり 」 と 言[い]います 。
+? 小[ちい]さい 靴[くつ] は 、 だれ が はきました=はく か 。 | もも が はきました=はく 。 | 音羽[おとは] さん が はきました=はく 。 | つばさ さん が はきました=はく 。
+= shoes | Otowa bought them for a child's footsteps, and his hands were no good for that. They fit Momo. | Who put on the small shoes?
+^ 子[こ]ども の 足音[あしおと] は 、 もも が 作[つく]りました 。
+~ 豆で says what you use. あげる is giving away, くれる is giving to me, and もらう is getting. ただいま and おかえり go together.
+^ 「 ただいま 」 と 言[い]います 。 「 おかえり 」 と 聞[き]こえます 。

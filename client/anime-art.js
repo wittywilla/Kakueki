@@ -1,9 +1,11 @@
 // Anime in colour: the same figures, props and places as the manga (manga-art.js), painted, and with scenery that moves by itself.
 // The drawing is ink on paper; this file only decides which paint goes on which part. All original.
 import { painted, figure, propArt, backdrop, TONES, HEART } from './manga-art.js';
+import { isMade, NEW_WEAR, OVER_OWN } from './anime-people.js';
 import { SET_PROPS, SET_PLACES } from './anime-sets.js';
 const K = '#1B1B1F', W = '#FFFEFA', G = '#C9C8CC', M = '#8C8B92', DOTS = 'url(#dots)', DENSE = 'url(#dense)', CHECK = 'url(#check)', NIGHT = '#33323A';
-const LINE = '#2A2433', SKIN = '#FFE6D2';
+// White clothes are a cool white, so that evening light never makes them look like skin.
+const LINE = '#2A2433', SKIN = '#FFE6D2', CLOTH = '#EDF3FF';
 // A paint pot: what paper, light grey, mid grey, dots, dense dots, check and solid black turn into. Lines stay ink unless `M` is given.
 const pot = (w, g = w, d = g, dd = d, k = LINE, m = '#8A7F92') => ({ [W]: w, [G]: g, [DOTS]: d, [DENSE]: dd, [CHECK]: dd, [K]: k, [M]: m });
 const dip = (s, c) => s.replace(/(fill|stroke)="([^"]+)"/g, (all, what, v) => (what === 'stroke' && v === K ? `stroke="${LINE}"` : c[v] ? `${what}="${c[v]}"` : all));
@@ -12,10 +14,11 @@ const shape = (s, start, fill) => s.replace(new RegExp(`(<path d="${start.replac
 const shapes = (s, list) => list.reduce((a, [d, fill]) => shape(a, d, fill), s);
 const LOOK = {
   haru: { skin: pot(SKIN), hair: pot(W, G, G, G, '#3A3350'), top: pot('#FFD15C'), sleeve: pot('#FFD15C'), leg: pot('#6E93C4', '#6E93C4', '#6E93C4'), shoe: pot(W, W, W, W, '#E8604C') },
-  mei: { skin: pot('#FFDDC6'), hair: pot('#A4563F'), top: pot('#FFF6EC', W, W, W, '#E4536A'), sleeve: pot('#FFF6EC'), leg: pot('#FFDDC6'), fall: pot('#2F8F8A'), shoe: pot(W, W, W, W, '#8A3F55') },
+  mei: { skin: pot('#FFDDC6'), hair: pot('#A4563F'), top: pot(CLOTH, W, W, W, '#E4536A'), sleeve: pot(CLOTH), leg: pot('#FFDDC6'), fall: pot('#2F8F8A'), shoe: pot(W, W, W, W, '#8A3F55') },
   ken: { skin: pot('#C98D63'), hair: pot('#F2674A', G, G, G, '#3B2A2A'), top: pot('#FFFEFA', G, G, 'url(#ck)'), sleeve: pot(W, G, G, 'url(#ck)'), leg: pot('#8C7BB8', '#8C7BB8'), shoe: pot(W, W, W, W, '#4A4152') },
   boss: { skin: pot('#FBD9BE'), hair: pot('#A9A6B2', '#A9A6B2'), top: pot(W, G, '#56648C', '#56648C', '#D2485A'), sleeve: pot('#56648C', G, G, '#56648C'), leg: pot('#56648C', G, G, '#56648C'), shoe: pot(W, W, W, W, '#3B3346') },
-  clerk: { skin: pot(SKIN), hair: pot('#FFD15C', G, G, G, '#2C4E86'), top: pot(W, '#3FA37A', '#3FA37A'), sleeve: pot(W), leg: pot('#55607C', '#55607C'), shoe: pot(W, W, W, W, '#3B3346') },
+  clerk: { skin: pot(SKIN), hair: pot('#FFD15C', '#5A4438', G, G, '#2C4E86'), top: pot(CLOTH, '#3FA37A', '#3FA37A'), sleeve: pot(CLOTH), leg: pot('#55607C', '#55607C'), shoe: pot(W, W, W, W, '#3B3346') },
+  attendant: { skin: pot('#F3C9A5'), hair: pot('#E8604C', G, G, '#7B4B35', '#2C4E86'), top: pot(CLOTH, '#3FA37A', '#3FA37A'), sleeve: pot(CLOTH), leg: pot('#55607C', '#55607C'), shoe: pot(W, W, W, W, '#3B3346') },
   gran: { skin: pot('#FFE0C8'), hair: pot('#E6E1EC', '#E6E1EC'), top: pot('#FFF9EE', G, '#C59AD6'), sleeve: pot('#C59AD6', G, '#C59AD6'), leg: pot('#FFE0C8'), fall: pot('#8D6AA8', '#8D6AA8'), shoe: pot(W, W, W, W, '#6A4A5E') },
   jii: { skin: pot('#F7D2B2'), hair: pot('#F0EDF2', '#F0EDF2'), top: pot(W, '#8FA860', '#8FA860'), sleeve: pot('#8FA860', '#8FA860'), leg: pot('#A98462', G, '#A98462'), shoe: pot(W, W, W, W, '#5B4636') },
   kid: { skin: pot(SKIN), hair: pot('#5E4338', G, G, '#5E4338', '#5E4338'), top: pot('#8BD0E8'), sleeve: pot('#8BD0E8'), leg: pot('#E8604C'), shoe: pot(W, W, W, W, '#3B3346') },
@@ -26,8 +29,8 @@ const LOOK = {
   maimai: { skin: pot('#BFE08A'), shell: pot('#F29A55', G, '#F29A55', G, '#B8622A'), cap: pot('#FFD15C', G, G, '#26406E', '#D2485A'), sign: pot(W, W, W, W, '#D2485A') },
   mike: { fleece: { ...pot('#FFFBF5', G, '#F9AE57', G, '#66525B', '#F39CA6') }, cap: pot(W, G, G, '#3E6FB0'), band: pot('#E9575A'), peak: pot(W, G, G, G, '#34456B'), collar: pot(W, G, G, G, '#3E8FC4'), badge: pot('#FFCB4D') }, // the app's own Mike (mascot.js)
 };
-const HATS = { sun: pot('#F6E0B0', '#3B3346'), flat: pot('#8C7A5A', G, '#8C7A5A'), rail: pot('#F4C24D', G, G, '#26324F'), news: pot('#F4F1EA'), ears: pot(W, G, '#E8604C') };
-const WEAR = { overcoat: { top: pot('#FFF6EC', '#6C8FBF'), sleeve: pot('#6C8FBF', '#6C8FBF'), fall: pot('#6C8FBF', '#6C8FBF') }, uniform: { top: pot('#F4C24D', G, G, '#33415F'), sleeve: pot('#33415F', G, G, '#33415F'), leg: pot('#33415F', G, G, '#33415F') }, work: { top: pot('#FFFFFF', G, G, G, '#3F6EA8'), sleeve: pot('#FFFFFF') }, coat: { top: pot('#FFFFFF', '#9CC9E8', G, G, '#3F6EA8'), sleeve: pot('#FFFFFF'), fall: pot('#FFFFFF') }, apron: { top: null, fall: pot('#F0806C', '#F0806C') }, yukata: { top: pot('#FFF6EC', G, '#5B7CC0', G, '#E8604C'), sleeve: pot('#5B7CC0', G, '#5B7CC0'), fall: pot('#5B7CC0', G, '#5B7CC0') }, scarf: { top: pot('#FFF6EC', '#C98A5A', '#E8604C'), sleeve: pot('#C98A5A', '#C98A5A'), fall: pot('#C98A5A', '#C98A5A') }, blanket: { top: pot(W, G, G, 'url(#ck2)'), sleeve: pot(W, G, G, 'url(#ck2)'), fall: pot(W, G, G, 'url(#ck2)') } };
+const HATS = { sun: pot('#F6E0B0', '#3B3346'), flat: pot('#8C7A5A', G, '#8C7A5A'), rail: pot('#F4C24D', G, G, '#26324F'), news: pot('#F4F1EA'), ears: pot(W, G, '#E8604C'), oneear: pot(W, G, '#E8604C') };
+const WEAR = { overcoat: { top: pot(CLOTH, '#6C8FBF'), sleeve: pot('#6C8FBF', '#6C8FBF'), fall: pot('#6C8FBF', '#6C8FBF') }, uniform: { top: pot('#F4C24D', G, G, '#33415F'), sleeve: pot('#33415F', G, G, '#33415F'), leg: pot('#33415F', G, G, '#33415F') }, work: { top: pot(CLOTH, G, G, G, '#3F6EA8'), sleeve: pot(CLOTH) }, coat: { top: pot(CLOTH, '#9CC9E8', G, G, '#3F6EA8'), sleeve: pot(CLOTH), fall: pot(CLOTH) }, apron: { top: null, fall: pot('#F0806C', '#F0806C') }, yukata: { top: pot('#FFF6EC', G, '#5B7CC0', G, '#E8604C'), sleeve: pot('#5B7CC0', G, '#5B7CC0'), fall: pot('#5B7CC0', G, '#5B7CC0') }, scarf: { top: pot('#FFF6EC', '#C98A5A', '#E8604C'), sleeve: pot('#C98A5A', '#C98A5A'), fall: pot('#C98A5A', '#C98A5A') }, blanket: { top: pot(W, G, G, 'url(#ck2)'), sleeve: pot(W, G, G, 'url(#ck2)'), fall: pot(W, G, G, 'url(#ck2)') } };
 // Props: each has its own colours, and anything without an entry gets a warm, neutral set.
 const THINGS = {
   umbrella: pot('#FF8F7A', G, G, '#F0604E'), phone: pot('#3B4A66', '#A6DDF0', G, G), table: pot('#E2B07A'), desk: pot('#D9A873'), counter: pot('#F3D6A6', '#F6F1E4', '#E39A63'), chair: pot('#D08F5C'), bench: pot('#6FA8C9', '#5E93B5', '#6FA8C9', '#4F7F9E'), fridge: pot('#DDF0F2'), fridgeopen: pot('#EAF7F8', '#FFF3C9'), cake: pot('#FFF6EC', '#FFD9B8', '#F5A3A0', G, '#E4455A'), onigiri: pot('#FFFFFF', G, G, G, '#2F4A3B'), ticket: pot('#FFD3C0', '#F6A98D', '#F6A98D'), train: pot('#F4F6F8', '#9ED3E6', '#E8604C', '#E8604C', '#E8604C'),
@@ -38,12 +41,14 @@ const THINGS = {
 // Parts that share an ink with something else in the same drawing: [how the outline begins, its paint].
 const WHOLE = { tree: [['M-13-1q7-6', '#9C6B46']], plant: [['M-15-26h30', '#D9805A']], wilt: [['M-15-26h30', '#D9805A']] };
 const PLAIN = pot('#FFF3DF', '#E3C79F', '#F0CFA0', '#C98F5A'), clean = { ...pot(W), [K]: '#3B3346' };
+// Clothes and people from anime-people.js bring their own paint, so only their ink changes.
+const BARE_INK = {}, NEW_OUTFITS = new Set(NEW_WEAR);
 export const brush = (part, s) => {
   if (part.k === 'weary') return s.replaceAll(`"${M}"`, '"#9A8CA8"').replaceAll(`"${K}"`, `"${LINE}"`);
   if (part.k === 'face') return s.replaceAll(`fill="${M}"`, 'fill="#D9606C"').replaceAll(`stroke="${M}"`, 'stroke="#F2938F"').replaceAll(`"${K}"`, `"${LINE}"`);
-  if (part.k === 'hat') return dip(s, HATS[part.name]); if (part.k === 'glove') return s;
+  if (part.k === 'hat') return dip(s, HATS[part.name] || BARE_INK); if (part.k === 'glove') return s;
   if (part.k === 'prop' && SET_PROPS[part.name]) return s.replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);
-  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); const own = LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : s;
+  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); if (NEW_OUTFITS.has(part.wear) && /^(top|sleeve|leg|fall)$/.test(part.k) && !OVER_OWN[part.wear]?.includes(part.k)) return dip(s, BARE_INK); const own = isMade(part.name) || part.name === 'shoe' ? {} : LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : isMade(part.name) ? dip(s, BARE_INK) : s;
 };
 // One figure by itself, feet at the origin, in parts that CSS and the player can move.
 const cache = new Map();
@@ -73,7 +78,11 @@ const LAND = {
   // Glass shows the hour: blue by day, orange at dusk, and a moon at night where the cloud was.
   library: (s, time) => shape(s, 'M146 112V34', { night: '#2E3468', evening: '#F7C48D' }[time] || '#CDEBF7').replace(/<g transform="translate\(168 62\)[^>]*>.*?<\/g>/, g => (time === 'night' ? `<circle cx="180" cy="32" r="7" fill="#FFF3C4"/>` : g)),
 };
+// The park with yellow and orange trees, and leaves on the grass.
+const LEAF = (x, y, t, c) => `<path transform="translate(${x} ${y}) rotate(${t})" d="M-5 0q5-6 10 0q-5 6-10 0z" fill="${c}" stroke="${LINE}" stroke-width=".8"/>`;
+const autumn = s => { let n = 0; return s.replace(/(d="M-32-38q-15-3[^"]*" fill=")[^"]*/g, (_, d) => d + (n++ < 2 ? '#F0BE54' : '#E58A4E')); }, leaves = [[24, 176, 10], [58, 190, -30], [92, 172, 40], [126, 186, -12], [212, 174, 24], [248, 190, -40], [286, 172, 8], [318, 186, 34]].map(([x, y, t], i) => LEAF(x, y, t, i % 2 ? '#E58A4E' : '#F0BE54')).join('');
 export const place = (name, wide, time) => {
+  if (name === 'h4autumn') return autumn(place('park', wide, time)) + (wide ? leaves : '');
   if (SET_PLACES[name]) return backdrop(name, wide).replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);
   let art = dip(backdrop(name, wide), WALL[name] || PLAIN); if (LAND[name]) art = shape(LAND[name](art, time, wide), CLOUD, '#FFFFFF');
   return (DARK[name] ? art.replaceAll(NIGHT, DARK[name]) : art).replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);

@@ -5,8 +5,9 @@ import { createHash } from 'node:crypto';
 import { KANA, KANA_ROWS } from '../client/kana.js';
 import { segments, hasKanji } from '../client/text.js';
 import { readRelease, readMoves, arrivals } from './course.js';
-import { loadTalks } from './talks.js';
+import { loadTalks, parsePeople, parseTalks } from './talks.js';
 import { loadPlaces } from './places.js';
+import { addOwn, loadOwn } from './own.js';
 
 let DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
@@ -118,6 +119,21 @@ export function parseJourneys(text) {
 const spread = (list, n) => Array.from({ length: n }, (_, i) => list.slice(Math.floor(i * list.length / n), Math.floor((i + 1) * list.length / n)));
 
 export const CONTENT = DIR;
+// What an owner has on top of the course, written by lessons.js into the folder it builds. The built-in course has no such file.
+const readLayer = dir => { const f = join(dir, 'layer.json'); return existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : {}; };
+// A stop keeps the id it has in the built-in course, whatever an owner added before it or called it. It's the same stop by name, or else where most of its items went.
+function keepIds(stations, was) {
+  const left = new Map(was.map(s => [s.id, s])), name = s => `${s.line}/${s.name}`, got = new Map(), take = (s, w) => { got.set(s, w.id); left.delete(w.id); };
+  for (const s of stations) { const w = [...left.values()].find(w => w.key === name(s)); if (w) take(s, w); }
+  for (const s of stations) if (!got.has(s)) { const has = new Set(s.items), n = w => w.items.filter(i => has.has(i)).length, w = [...left.values()].filter(w => w.key.startsWith(s.line + '/')).sort((a, b) => n(b) - n(a))[0]; if (w && n(w) * 2 >= w.items.length) take(s, w); }
+  const more = {}; for (const s of stations) s.id = got.get(s) || `${s.line}-x${(more[s.line] = (more[s.line] || 0) + 1)}`;
+}
+// Takes what an owner switched off out of sight. The words stay in the course, so whoever has started them keeps them.
+function switchOff({ off = [], without = [] }, { stations, journeys, spoken }) {
+  const shut = new Set(without), at = new Set(), away = []; for (let i = stations.length; i--;) if (off.includes(stations[i].id)) { at.add(`${stations[i].line}/${stations[i].name}`); stations.splice(i, 1); }
+  for (let i = journeys.length; i--;) if (shut.has('j:' + journeys[i].id)) { away.push('j:' + journeys[i].id); journeys.splice(i, 1); } for (const j of journeys) if (shut.has('j:' + j.next)) j.next = null;
+  for (const k of ['talks', 'radio', 'news', 'briefs']) if (spoken[k]) spoken[k] = spoken[k].filter(t => { const gone = shut.has('s:' + t.id) || (k !== 'radio' && k !== 'news' && at.has(t.stop)); if (gone) away.push('s:' + t.id); return !gone; }); return away;
+}
 export function loadContent(dataDir, dir = CONTENT) {
   DIR = dir;
   const items = [...KANA], stations = [], complete = {};
@@ -162,20 +178,24 @@ export function loadContent(dataDir, dir = CONTENT) {
   }
   // An entry for a word that isn't in the course is left unused, so renaming or removing a word never stops the course loading.
   const ex = examples(); for (const i of items) if (i.kind === 'vocab' && ex.has(i.id)) { const { examples, note } = ex.get(i.id); if (examples.length) i.examples = examples; if (note) i.note = note; }
-  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK']])
+  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK'], ['visiting.txt', 'VI'], ['living.txt', 'LV']])
     phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
   for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
+  const layer = readLayer(DIR); if (layer.stops) keepIds(stations, layer.stops);
+  const builtIn = [...stations], people = existsSync(join(DIR, 'talk-people.txt')) ? parsePeople(readFileSync(join(DIR, 'talk-people.txt'), 'utf8')) : {}, own = loadOwn(DIR, { people, read: { examples: parseExamples, talks: parseTalks, journeys: parseJourneys } }), { kept, held } = addOwn(own.good, { items, stations, spread }); for (const s of stations) if (s.own && layer.credits?.[s.own]) s.credit = layer.credits[s.own];
 
-  const journeys = readdirSync(DIR).filter(f => /^journeys.*\.txt$/.test(f)).sort().flatMap(f => parseJourneys(readFileSync(join(DIR, f), 'utf8')));
+  const journeys = readdirSync(DIR).filter(f => /^journeys.*\.txt$/.test(f)).sort().flatMap(f => parseJourneys(readFileSync(join(DIR, f), 'utf8'))); journeys.push(...kept.flatMap(o => o.journeys)); const spoken = loadTalks(DIR, items, kept.flatMap(o => o.talks)), away = switchOff(layer, { stations, journeys, spoken });
   const pitch = lines('pitch.txt').filter(l => !l.startsWith('#')).map(l => { const [word, kana, accent, en] = l.split('|'); return { word, kana, accent: +accent, en }; });
   const situations = JSON.parse(readFileSync(join(DIR, 'situations.json'), 'utf8'));
   const exams = {};
-  for (const l of LEVELS) { const fs = readdirSync(join(DIR, 'exams')).filter(f => new RegExp(`^${l}(-\\d+)?\\.json$`, 'i').test(f)).sort(byNumber); if (fs.length) exams[l] = fs.flatMap((f, i) => JSON.parse(readFileSync(join(DIR, 'exams', f), 'utf8')).questions.map(q => ({ ...q, paper: i + 1 }))); }
+  for (const l of LEVELS) { const fs = readdirSync(join(DIR, 'exams')).filter(f => new RegExp(`^${l}(-\\d+)?\\.json$`, 'i').test(f)).sort(byNumber); if (fs.length) exams[l] = fs.flatMap(f => { const n = +(/-(\d+)/.exec(f)?.[1] || 1); return JSON.parse(readFileSync(join(DIR, 'exams', f), 'utf8')).questions.map(q => ({ ...q, paper: n < 3 ? n : 0 })); }); } // n5.json and n5-2.json are the practice papers. The rest only go into graded tests.
 
   // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
-  const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, own = new Set(items.filter(i => i.imported).map(i => i.id));
-  for (const [id, v] of arrivals(stations, release, readMoves(DIR), version + 1)) if (v > 1 && !own.has(id)) since[id] = v;
-  return pack({ items, stations, places: loadPlaces(DIR), spoken: loadTalks(DIR, items), journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
+  const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, brought = new Set(items.filter(i => i.imported).map(i => i.id));
+  for (const [id, v] of arrivals(builtIn, release, readMoves(DIR), version + 1)) if (v > 1 && !brought.has(id)) since[id] = v;
+  const all = pack({ items, stations, places: loadPlaces(DIR), spoken, journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since }, ...(layer.notices?.length && { notices: layer.notices }), ...(layer.said && Object.keys(layer.said).length && { said: layer.said }) }, exams);
+  Object.defineProperty(all, 'away', { value: away }); // stories and conversations that are switched off. They still exist, so nobody's progress counts as lost
+  return Object.defineProperty(all, 'held', { value: [...own.held, ...held] }); // own lessons that were left out, and why. Hidden, so it's never sent or saved with the course
 }
 export function pack(publicData, exams) {
   const json = JSON.stringify(publicData);

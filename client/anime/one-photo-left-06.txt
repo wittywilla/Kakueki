@@ -1,0 +1,363 @@
+# a-one-photo-6 | N5 | 二十四枚目[にじゅうよんまいめ] | Number Twenty-Four
+@ kind anime
+@ series one-photo-left 6
+@ subtitles on
+@ about There's one photo left, and Mei wants everybody in it. But somebody opened the back of the camera, and somebody else would rather stay three steps behind.
+@ stamp round double #C77B3E #2F8F8A | 二十四枚目 | みんなの 顔 | xn5cfilmcam 50 62 92
+@ person yu hair=mop,brown skin=2 looks=either top=cardigan,green,white legs=jeans,navy shoes=white glasses=round
+@ person ota hair=thinning,gray skin=3 looks=masculine body=round top=shirt,white legs=pants,charcoal shoes=brown beard=moustache
+@ person sumi hair=bun,silver skin=4 looks=feminine age=older top=overalls,navy,yellow shoes=charcoal
+@ person koga hair=side,gray skin=2 looks=masculine age=older glasses=square shoes=black
+@ cast メイ mei T Mei
+@ cast おじいさん jii C Grandpa
+@ cast ユウ yu A Yū
+@ cast 太田さん ota R Mr. Ōta
+@ cast スミさん sumi G Ms. Sumi
+@ cast 古賀さん koga J Mr. Koga
+@ cast メグ hina M Meg
+@ cast 男の人 - S A delivery driver
+@ word 二十四枚目[にじゅうよんまいめ] | the twenty-fourth (photo)
+@ word 一秒[いちびょう] | one second
+@ word 二十二年[にじゅうにねん] | twenty-two years
+@ word 一回[いっかい] | once
+@ word 四歳[よんさい] | four years old
+@ word 二十六歳[にじゅうろくさい] | twenty-six years old
+@ word メグ | Meg (a name)
+@ word メ | me (the katakana)
+@ word スミ | Sumi (a name)
+@ word 孫[まご] | a grandchild
+@ word おじいちゃん | Grandpa
+@ word うしろ | behind, the back
+@ word みなさん | everybody
+@ word 指[ゆび] | a finger
+@ word 光[ひかり] | light
+@ word お店[みせ] | a shop
+@ word フィルム | film
+@ word 疲[つか]れて | tired
+@ word 壊[こわ]れて | broken
+@ word あと | more, left
+@ word 怒[おこ]って | angry
+@ word 座[すわ]って | sit down
+[xn5cphotoshop mid] The photo shop. Mei has the camera in her hands. Yū has gone as white as paper.
+* noise office
+yu 264 sweat
++ xn5cshopcounter 278 188 100
+mei 84 happy hold,hold hold=xn5cfilmcam,both,66
+* wait .5
+メイ> 日曜日[にちようび] の 五時[ごじ] に 、 最後[さいご] の 一枚[いちまい] を 撮[と]ります=撮る 。 | On {日曜日 Sunday} at {五時 five}, (I) {撮ります will take} the {最後 last} {一枚 one}.
+yu cry
+ユウ> すみません ！ カメラ の うしろ を 、 開[あ]けました=開ける ！ | {すみません Sorry}! (I) {開けました opened} the {うしろ back} of the {カメラ camera}!
+mei shock
+* sound record-scratch
+* mark confess
+* wait .9
+ユウ> … 一秒[いちびょう] だけ 。 でも 、 最後[さいご] の 写真[しゃしん] は 、 だめ です 。 たぶん 。 | ...{だけ Only} {一秒 one second}. {でも But} the {最後 last} {写真 photo} {です is} {だめ no good}. {たぶん Probably}.
+* wait 1
+mei plain
+メイ> … ユウ さん は 、 正直[しょうじき] です ね 。 | ...{ユウ Yū}, (you) {です are} {正直 honest}.
+yu puzzled
+ユウ> 怒[おこ]って いません=いる か 。 | {いません Aren't} (you) {怒って angry}?
+mei smug
+メイ> 怒[おこ]って います=いる 。 … 少[すこ]し だけ 。 | (I) {います am} {怒って angry}. ...{だけ Just} {少し a little}.
+* wait .8
+mei happy
+メイ> でも 、 撮[と]りましょう=撮る 。 | {でも But} {撮りましょう let's take} (it).
+yu love
+* wait .9
+* titles
+% みなさん ！ | Everybody!
+[street wide] The street of small shops. Mei stands in the middle of it and takes a very, very deep breath.
+* noise crowd
+mei 170 sweat
+* wait .9
+mei shock mouth,mouth
+メイ> みなさん ！！ こんにちは ！！ | {みなさん EVERYBODY}!! {こんにちは HELLO}!! | shout
+* mark shout
+* wait .4
+ota 284 shock wear=apron from=right by=run in=1
+* wait .3
+sumi 62 puzzled from=left by=walk in=1.4
+* wait .6
+mei sweat down,down
+メイ> … あ 、 あの 、 写真[しゃしん] を 撮[と]ります=撮る 。 … 一緒[いっしょ] に 、 お願[ねが]いします=お願いする ！ | ...{あ U}-{あの Um}, (I) {撮ります will take} a {写真 photo}. ...{一緒 Together}, {お願いします please}!
+ota love
+太田さん> わたし も 、 です か ！ | {わたし Me}, {も too}?
+sumi happy
+スミさん> … 二十二年[にじゅうにねん] 、 待[ま]ちました=待つ よ 。 | ...(I) {待ちました waited} {二十二年 twenty-two years}.
+mei shock
+メイ> スミ さん は 、 知[し]って=知る いました=いる か ！ | {さん Ms.} {スミ Sumi}, (you) {知って+いました knew}?
+sumi smug
+スミさん> 名前[なまえ] を 、 聞[き]きました=聞く から 。 | {から Because} (I) {聞きました asked} (your) {名前 name}.
+* mark knew
+mei laugh
+* wait .8
+mei happy
+?> 太田さん | いつ 、 どこ で 、 撮[と]ります=撮る か 。 | {いつ When} and {どこ where} will (you) {撮ります take} (it)? | メイ
+- right | 日曜日[にちようび] の 五時[ごじ] に 、 駅[えき] で 撮[と]ります=撮る 。 | (I) {撮ります will take} (it) at the {駅 station}, on {日曜日 Sunday} at {五時 five}.
+- near | 日曜日[にちようび] に 、 駅[えき] で 撮[と]ります=撮る 。 | (I) {撮ります will take} (it) at the {駅 station} on {日曜日 Sunday}. | 何時[なんじ] です か 。 朝[あさ] は 、 パン を 作[つく]ります=作る よ 。 | {何時 What time}? In the {朝 morning}, (I) {作ります make} {パン bread}.
+- wrong | 明日[あした] 、 お店[みせ] で 撮[と]ります=撮る 。 | (I) {撮ります will take} (it) {明日 tomorrow} at the {お店 shop}. | えっ 。 お店[みせ] は 、 小[ちい]さい です よ 。 日曜日[にちようび] の 五時[ごじ] に 、 駅[えき] で 、 どう です か 。 | {えっ Huh}? The {お店 shop} {です is} {小さい small}. {どう How about} the {駅 station}, at {五時 five} on {日曜日 Sunday}?
+% 五時[ごじ] | Five O'Clock
+[xn5chaltfive wide time=evening] Sunday evening. The clock says five. Mr. Koga stands very straight. Mr. Ōta has brought a large bag of bread.
+* noise evening
++ xn5cbreadbag 226 196 90
+ota 276 happy wear=apron
+koga 54 proud wear=station hat=rail
+mei 158 puzzled from=left by=walk in=1.3
+* wait .4
+太田さん> みなさん の パン です ！ 今日[きょう] は 、 塩[しお] が 少[すく]ない です よ 。 | (This) {です is} {パン bread} for {みなさん everybody}! {今日 Today}, there {です#2 is} {少ない not much} {塩 salt}.
+mei sad
+メイ> … おじいちゃん が 、 いません=いる ね 。 | ...{おじいちゃん Grandpa} {いません isn't here}.
+* wait .4
+koga plain
+古賀さん> いいえ 。 いつも の 所[ところ] に 、 います=いる よ 。 | {いいえ No}. (He) {います is} in (his) {いつも usual} {所 place}.
+* mark usual
+mei shock
+* wait .9
+[xn5chaltfive wide time=evening] Grandpa stands a long way behind Mei, at the edge of the platform. He's looking at his shoes.
+* noise evening
+jii 296 sad k=.78 g=184
+mei 104 puzzled
+* wait .8
+メイ> おじいちゃん 。 こっち です よ 。 | {おじいちゃん Grandpa}. {こっち Over here}.
+jii sweat
+おじいさん> … わたし は 、 うしろ で いい よ 。 | ...{わたし I} am {いい fine} {うしろ in the back}.
+mei sad
+おじいさん> いつも 、 うしろ だ 。 あの 時[とき] も 、 今[いま] も 。 | (I) {だ am} {いつも always} {うしろ in the back}. {あの+時 Back then}, and {今 now}, {も#2 too}.
+* wait 1.2
+mei happy down,reach
+メイ> 今日[きょう] は 、 隣[となり] です 。 | {今日 Today}, (you) {です are} {隣 beside} (me).
+* mark nextto
+[xn5chaltfive mid time=evening] Grandpa stands right next to Mei.
+* noise evening
+mei 100 happy
+jii 210 sad
+* wait .5
+* sound sparkle
+jii cry
+* wait 1.3
+[xn5chaltfive wide time=evening] The train is in, and its doors slide open. A small child jumps down onto the platform, right between Ms. Sumi and Mei.
+* noise evening
++ xn5ctrainopen 180 146 100 back
+sumi 286 happy
+mei 64 happy
+* sound doors
+hina 178 love up,up from=right by=hop in=1
+メグ> こんにちは ！！ メグ です ！！ 四歳[よんさい] です ！！ | {こんにちは HELLO}!! (I) {です am} {メグ MEG}!! (I) {です#2 am} {四歳 FOUR}!! | shout
+mei shock
+* mark meg
+* wait .8
+スミさん> わたし の 孫[まご] です 。 毎週[まいしゅう] 、 来[き]ます=来る 。 | (She) {です is} {わたし my} {孫 granddaughter}. (She) {来ます comes} {毎週 every week}.
+* wait .5
+mei puzzled
+メイ> … メグ ちゃん 。 … あっ 、 メ ！ | ...{メグ Meg}. ...{あっ Oh}, {メ メ}!
+sumi laugh
+* wait 1.1
+[xn5chaltfive mid time=evening] Mr. Koga looks at the clock, and then at the camera in Mei's hands. Meg can't stop looking at it either.
+* noise evening
+koga 262 puzzled wear=station hat=rail
+mei 92 plain hold,hold hold=xn5cfilmcam,both,66
+hina 180 love
+* wait .8
+古賀さん> あと 、 一枚[いちまい] です ね 。 メイ さん も 、 写真[しゃしん] に 入[はい]ります=入る ね ？ | {一枚 One} (photo) {あと left}. {メイ Mei}, (you) {入ります will be in} the {写真 photo}, {も too}, {ね right}?
+mei shock
+* wait .8
+?> 古賀さん | じゃあ 、 誰[だれ] が 撮[と]ります=撮る か 。 | {じゃあ Then} {誰 who} {撮ります will take} (it)? | メイ
+- right | メグ ちゃん に 、 お願[ねが]いします=お願いする 。 | (I) {お願いします will ask} {メグ Meg}.
+- near | わたし が 、 撮[と]ります=撮る 。 | {わたし I} {撮ります will take} (it). | でも 、 メイ さん が 、 写真[しゃしん] に いません=いる よ 。 | {でも But} {メイ Mei}, (you) {いません won't be} in the {写真 photo}.
+- wrong | 犬[いぬ] に 、 お願[ねが]いします=お願いする 。 | (I) {お願いします will ask} the {犬 dog}. | 犬[いぬ] は … 。 手[て] が 、 ありません=ある よ 。 | The {犬 dog}... (It) {ありません has no} {手 hands}.
+&= before
+[xn5cgramproom wide] Grandpa's house. Mei stands in front of an old window. Grandpa sits on the floor and looks up at her.
+* noise birds
+mei 196 happy feet=slippers
+jii 62 happy pose=seiza feet=socks
+* wait .4
+メイ> あと 、 一枚[いちまい] 。 みんな で 、 撮[と]りましょう=撮る 。 | {一枚 One} (photo) {あと left}. {撮りましょう Let's take} (it) with {みんな everybody}.
+* wait .6
+[xn5cphotoshop mid] Yū opens their mouth, and then thinks better of it.
+* noise rain
+yu 170 sweat
+* wait .4
+ユウ> あの 、 メイ さん 。 ごめんなさい 。 実[じつ] は … 。 | {あの Um}, {メイ Mei}. {ごめんなさい I'm sorry}. {実+は Actually}...
+* wait .6
+&= good | メグ ちゃん に | Asking Meg | に marks the one you're asking. Mei needed somebody who wasn't in the photo, and the best photographer in town was always about that tall.
+^ 「 メグ ちゃん に お願[ねが]いします 」 。 メグ ちゃん は 、 昔[むかし] の メイ さん と 同[おな]じ 高[たか]さ です 。
+[xn5chaltfive wide time=evening] Mei crouches down and holds the camera out to Meg. They're exactly as tall as each other now.
+* noise evening
+mei 112 happy pose=crouch hold,hold hold=xn5cfilmcam,both,66
+hina 218 shock
+* wait .8
+メイ> ここ を 、 押[お]して=押す ください=くださる 。 | {ください Please} {押して press} {ここ here}.
+hina love up,up
+* wait 1
+&= oops for=2 | 犬[いぬ] の 仕事[しごと] | The Dog's Job | 犬に is "to the dog". The dog was honored. It doesn't have hands, but it was honored.
+^ 犬[いぬ] は 、 手[て] が ありません 。 でも 、 とても 嬉[うれ]しかった です 。
+[xn5chaltfive wide time=evening] The brown dog sits behind the camera on the platform. Meg and Mei look at it. It yawns.
+* noise evening
++ xn5cdog 176 190 105
++ xn5cfilmcam 216 184 60
+mei 72 sweat
+hina 276 laugh
+* wait 1
+メグ> 犬[いぬ] は 、 だめ ！ メグ が 、 撮[と]る ！ | The {犬 dog} is {だめ no good}! {メグ Meg} {撮る will take} (it)!
+* wait 1
+&= always
+% 最後[さいご] の 一枚[いちまい] | The Last One
+[xn5clegs wide time=evening] What Meg sees through the camera: six pairs of legs.
+* noise evening
+* wait 1.6
+メグ> … 顔[かお] が 、 ない ！ | ...{ない There are no} {顔 faces}! | off
+* mark nofaces
+* wait 1.4
+[xn5chaltfive mid time=evening] Mei and Grandpa look at each other. Then Mei starts to laugh.
+* noise evening
+mei 104 shock
+jii 232 shock
+* wait .8
+mei laugh
+jii happy
+* wait .8
+mei happy up,down
+メイ> みなさん ！ 座[すわ]って=座る ください=くださる ！ | {みなさん Everybody}! {ください Please} {座って sit down}!
+* mark sit
+* wait 1
+[xn5chaltfive wide time=evening] Everybody sits down on the platform in a row: Mr. Koga, Mr. Ōta, Mei, Grandpa, Yū and Ms. Sumi. The dog sits down, too.
+* noise evening
++ xn5cdog 170 212 60
+koga 32 proud pose=seiza wear=station hat=rail k=.78
+* wait .2
+ota 87 happy pose=seiza wear=apron k=.78
+* wait .15
+mei 142 happy pose=seiza k=.78
+* wait .25
+jii 196 sweat pose=seiza k=.78
+* wait .1
+yu 252 smug pose=seiza k=.78
+* wait .2
+sumi 308 plain pose=seiza face=-1 k=.78
+* sound cloth
+* wait .8
+古賀さん> … 駅[えき] で 、 下[した] に 座[すわ]りました=座る 。 初[はじ]めて です 。 | ...(I) {座りました sat} {下 on the ground} at the {駅 station}. (It) {です is} the {初めて first time}.
+* wait .5
+メグ> はい 、 チーズ ！！ | {はい+チーズ Say cheese}!! | off
+* noise none
+* wait .7
+* sound camera-shutter
+* mark click
+* wait 1.6
+% 自転車[じてんしゃ] | The Bicycle
+[xn5chaltfive wide time=evening] Ms. Sumi has brought the small red bicycle. Mei looks at the name on it, and then at Meg.
+* noise evening
++ xn5credbike 176 194 105
+sumi 290 plain
+mei 104 plain
+hina 234 puzzled
+* wait .7
+スミさん> メイ さん の 自転車[じてんしゃ] です 。 直[なお]しました=直す よ 。 | {メイ Your} {自転車 bicycle}. (I) {直しました fixed} (it).
+mei happy
+メイ> … ありがとう ございます 。 でも 、 わたし は 、 もう 大[おお]きい です 。 | ...{ありがとう+ございます Thank you}. {でも But} {わたし I} {です am} {もう already} {大きい big}.
+* wait .6
+メイ> メグ ちゃん 。 この 「 メ 」 は 、 メグ ちゃん の 「 メ 」 です 。 | {メグ Meg}. {この This} {メ メ} {です is} {メグ#2 Meg's} {メ#2 メ}.
+hina shock
+* mark gift
+* wait .8
+hina love up,up
+sumi cry
+* wait 1.2
+[street wide time=evening] Meg wobbles along on the red bicycle. Three steps behind her, Ms. Sumi is running with both hands out.
+* noise wind
++ xn5credbike 214 192 105 id=ride
+hina 206 laugh pose=sit face=1 g=172 hat=hardhat
+sumi 76 happy reach,reach pose=run face=1 from=left by=run in=1.2
+* wait .4
+メグ> あ 、 あ 、 あ … 楽[たの]しい ！ | {あ Ah}, {あ#2 ah}, {あ#3 ah}... {楽しい Fun}!
+* wait .3
+* move ride 420 192 in=2.6
+hina 412 love by=slide in=2.6 wait=no
+sumi 190 love reach,reach pose=run face=1 by=run in=2.2
+* mark behindagain
+* wait 1
+% 顔[かお] が あります=ある | There Are Faces
+[xn5cphotoshop wide] The photo shop, two days later. Yū switches on the big machine and holds their head. It hums, and doesn't cough once.
+* noise office
+yu 236 sweat head,head
+mei 90 puzzled
+* wait .8
+* sound ding
+yu shock down,down
+ユウ> … 動[うご]きました=動く 。 一回[いっかい] で ！ | ...(It) {動きました worked}. In {一回 one try}!
+mei love
+* mark firsttime
+* wait .9
+ユウ> … 写真[しゃしん] は 、 白[しろ]い です か 。 | ...{です Is} the {写真 photo} {白い white}?
+mei plain hold=xn5cphback,both,56
+* wait 1
+mei shock
+* wait 1
+[xn5chaltfive wide time=evening] Photo number twenty-four. Everybody is in it, and everybody has a face, even the dog. There's a bright stripe of light down one side, and a thumb in the corner.
+* noise none
+koga 38 proud pose=seiza wear=station hat=rail k=.66
+ota 85 laugh pose=seiza wear=apron k=.66
+mei 132 laugh pose=seiza k=.66
+jii 179 love pose=seiza k=.66
+yu 226 happy pose=seiza k=.66
+sumi 273 happy pose=seiza face=-1 k=.66
++ xn5cdog 156 194 42
++ xn5cphframe 170 100 100
+* wait 1.8
+ユウ> … 顔[かお] が 、 あります=ある ！ | ...{あります There are} {顔 faces}! | off
+* mark faces
+* wait .9
+メイ> メグ ちゃん の 指[ゆび] も 、 あります=ある ね 。 | {メグ Meg's} {指 finger} {あります is there}, {も too}. | off
+* wait .7
+メイ> この 光[ひかり] は 、 何[なん] です か 。 | {何 What} {です is} {この this} {光 light}? | off
+* wait .9
+ユウ> … 一秒[いちびょう] です 。 すみません 。 | ...(That) {です is} the {一秒 one second}. {すみません Sorry}. | off
+* wait .9
+メイ> … きれい です 。 | ...(It) {です is} {きれい beautiful}. | off
+* mark light
+* wait 1.8
+[xn5cmeiroom wide] Mei's room. There's a loaf of bread on the desk. The doorbell rings, and Mei jumps up, smiling.
+* noise birds
++ xn5cloaf 92 104 46 back
+mei 176 plain feet=slippers
+* wait .5
+* sound doors
+mei happy
+男の人> お荷物[にもつ] です 。 | {お荷物 A package}. | off
+メイ> こんにちは ！ いい 天気[てんき] です ね ！ パン を 、 どうぞ ！ | {こんにちは Hello}! {いい Nice} {天気 weather}, {ね isn't it}? {どうぞ Please} (have) some {パン bread}!
+* mark delivery
+* wait 1
+男の人> … え 。 … いい です か ？ | ...{え Huh}? ...{です Is} (it) {いい OK}? | off
+mei laugh
+* wait 1.4
+&= next | あと 、 一本[いっぽん] | One More Line
+[tabletop close] The post at Grandpa's house, close up. A long way above the three old lines, there's a new one.
+* noise none
++ xn5cpostnow 170 102 105
+* wait 1.2
+おじいさん> メイ 、 二十六歳[にじゅうろくさい] 。 … 大[おお]きく=大きい なった=なる ね 。 | {メイ Mei}, {二十六歳 twenty-six years old}. ...(You) {大きく+なった got big}, {ね didn't you}? | off
+* wait 1.2
+[xn5cgramproomnow mid] Mei and Grandpa stand by the post. Mei holds out the old camera to Grandpa.
+* noise rain
+jii 92 puzzled
+mei 240 happy hold,down hold=xn5cfilmcam,l
+* wait .7
+おじいさん> … この フィルム は 、 何枚[なんまい] ？ | ...{この This} {フィルム film}, {何枚 how many} (photos)?
+mei smug
+メイ> … 知[し]らない=知る 。 | ...{知らない No idea}.
+jii shock
+* wait .8
+jii laugh
+* mark noidea
+* wait 1.6
+? どうして 、 みんな は 、 駅[えき] で 座[すわ]りました=座る か 。 | メグ ちゃん の カメラ に 、 顔[かお] が 入[はい]る から 。 | みんな 、 疲[つか]れて いました=いる から 。 | 電車[でんしゃ] を 待[ま]って=待つ いました=いる から 。
+= sit | Twenty-two years ago, nobody thought of it. All they had to do was sit down. | Why did everybody sit down?
+^ メグ ちゃん は 、 小[ちい]さい です 。 みんな が 座[すわ]る と 、 同[おな]じ 高[たか]さ に なります 。
+? 写真[しゃしん] の 光[ひかり] は 、 何[なん] です か 。 | ユウ さん が 、 カメラ を 開[あ]けた=開ける 一秒[いちびょう] です 。 | 駅[えき] の 電気[でんき] です 。 | メグ ちゃん の 指[ゆび] です 。
+= light | Light gets in when you open a camera with film in it. Yū was sure it had ruined the photo. It got the best corner. | What is the stripe of light?
+^ カメラ の うしろ を 開[あ]ける と 、 フィルム に 光[ひかり] が 入[はい]ります 。
+? メイ さん は 、 どうして メグ ちゃん に 自転車[じてんしゃ] を あげました=あげる か 。 | メグ ちゃん の 名前[なまえ] も 、 「 メ 」 から 始[はじ]まる から 。 | 自転車[じてんしゃ] が 、 壊[こわ]れて いました=いる から 。 | スミ さん が 、 新[あたら]しい 自転車[じてんしゃ] を 買[か]った=買う から 。
+= gift | In episode 3, Mei's first guess at the name was "Meg". She was wrong, and then she was right. | Why did Mei give Meg the bicycle?
+^ 「 メ 」 は 、 メイ さん の 「 メ 」 でした=だ 。 今[いま] は 、 メグ ちゃん の 「 メ 」 です 。
+~ あと 一枚 is "one more" or "one left", depending on which way you're looking. Grandpa said it in episode 1. He meant both.
+^ 「 あと 一枚[いちまい] あります 」 も 、 「 あと 一枚[いちまい] お願[ねが]いします 」 も 、 いい です ね 。

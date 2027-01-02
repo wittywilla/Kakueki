@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { existsSync, readFileSync, readdirSync } from 'node:fs'; import { dirname, join, resolve } from 'node:path'; import { fileURLToPath } from 'node:url';
-const root = join(dirname(fileURLToPath(import.meta.url)), '..'), files = ['README.md', 'CHANGELOG.md', 'CREDITS.md', ...readdirSync(join(root, 'docs')).filter(f => f.endsWith('.md')).map(f => 'docs/' + f)];
+const root = join(dirname(fileURLToPath(import.meta.url)), '..'), files = ['README.md', 'CHANGELOG.md', 'CREDITS.md', 'LICENSE-VOICES.md', ...readdirSync(join(root, 'docs')).filter(f => f.endsWith('.md')).map(f => 'docs/' + f)];
 const slug = t => t.replace(/<[^>]+>/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/\s/g, '-'), bare = s => s.replace(/```[\s\S]*?```/g, '');
 test('every link and picture in the documentation leads somewhere', () => {
   const bad = [];

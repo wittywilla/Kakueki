@@ -1,5 +1,7 @@
 // Unlimited writing practice. Help fades for each character as it is repeated, and the last stage is marked strictly.
-import { h, fill, go, S, api, card, shuffle, pick, now, dayId, toast, sayBtn, say } from './core.js';
+import { toHira } from './kana.js';
+import { here } from './where.js';
+import { h, fill, go, S, era, ours, api, card, shuffle, pick, now, dayId, toast, sayBtn, say } from './core.js';
 import { arena } from './games.js';
 import { pathPoints, resample, judge, mark, explain, explainAll, advance, describe, choicesFor, extraGoes, PLACE, RETEACH, STAGES, MASTERED, BOX } from './strokes.js';
 import { mike } from './mascot.js';
@@ -10,7 +12,7 @@ const inSet = set => S.content.items.filter(i => (i.kind === 'kana' ? i.script :
 
 // ---- Progress, kept on the device until the server has it ----
 const key = () => 'kk-writing-' + (S.user?.name || '').toLowerCase();
-const waiting = () => { try { return JSON.parse(localStorage.getItem(key())) || {}; } catch { return {}; } };
+const waiting = () => { try { return Object.fromEntries(Object.entries(JSON.parse(localStorage.getItem(key())) || {}).filter(([, r]) => ours(r))); } catch { return {}; } };
 const keep = w => { try { localStorage.setItem(key(), JSON.stringify(w)); } catch {} };
 const state = id => waiting()[id] || S.data.writing?.[id] || { stage: 0, clean: 0, tries: 0 };
 const mastered = id => { const s = state(id); return s.stage === 3 && s.clean >= MASTERED; };
@@ -20,9 +22,9 @@ export async function sync() {
   try {
     const r = await api('writing', { rows, day: dayId() }), left = waiting(); S.data.writing ??= {};
     for (const { item, ...s } of rows) { S.data.writing[item] = s; if (left[item]?.ts === s.ts) delete left[item]; } keep(left); S.data.wallet = r.wallet;
-  } catch (e) { if (e.status) toast(e.message); } finally { busy = false; }
+  } catch (e) { if (e.status && !e.data?.reset) toast(e.message); } finally { busy = false; }
 }
-const save = (id, s) => { keep({ ...waiting(), [id]: { ...s, ts: now() } }); sync(); };
+const save = (id, s) => { keep({ ...waiting(), [id]: { ...s, ts: now(), era: era() } }); sync(); };
 addEventListener('online', () => S.user && sync());
 
 // ---- Choosing what to write ----
@@ -31,10 +33,10 @@ const badge = id => (mastered(id) ? 4 : state(id).tries ? state(id).stage : -1);
 const BADGE = { '-1': 'new', 0: STAGES[0], 1: STAGES[1], 2: STAGES[2], 3: STAGES[3], 4: 'mastered' };
 const seg = (label, options, k, redraw) => h('fieldset.seg', h('legend', label), h('div', options.map(([v, t]) => h('button', { type: 'button', 'aria-pressed': String(choice[k] === v), onclick: () => { choice[k] = v; redraw(); } }, t))));
 export async function writePage(page) {
-  sync(); const box = h('div'), head = h('header.phero', h('div', h('h1', 'Writing practice'), h('p.muted', 'Practise as much as you like. Mike will guide your hand at first, then let you go it alone.')), mike('happy', 104));
+  sync(); const box = h('div'), head = h('header.phero', h('div', h('h1', 'Writing practice'), h('p.muted', 'Practice as much as you like. Mike will guide your hand at first, then let you go it alone.')), mike('happy', 104));
   fill(page, h('a.backlink', { href: '#/games' }, 'Games'), head, box);
   const draw = async () => {
-    let data; try { data = await load(choice.set); } catch { return fill(box, h('p.panel', S.user.inside ? 'The stroke order couldn\'t be opened. Close Kakueki and open it again.' : 'You need to be online the first time you practise writing. Try again once you\'re connected.')); }
+    let data; try { data = await load(choice.set); } catch { return fill(box, h('p.panel', S.user.inside ? 'The stroke order couldn\'t be opened. Close Kakueki and open it again.' : 'You need to be online the first time you practice writing. Try again once you\'re connected.')); }
     if (!data) return fill(box, h('div.panel', h('h2', 'One more thing to install'), h('p', 'To check your writing, Kakueki needs to know each character\'s stroke order. That comes from KanjiVG, which is free. The README shows you how to add it.')));
     const all = inSet(choice.set).filter(i => data.strokes[i.char]), pool = choice.which === 'mine' ? all.filter(i => card(i.id)) : all, n = all.filter(i => mastered(i.id)).length;
     fill(box, h('div.panel.form', seg('Characters', SETS.map(([v, t]) => [v, t]), 'set', draw), seg('Include', [['all', 'All of them'], ['mine', 'Only ones I\'ve learned']], 'which', draw), seg('How to answer', [['draw', 'Draw'], ['tap', 'Pick the next stroke']], 'how', draw), choice.how === 'tap' ? h('p.muted', 'No drawing needed. You\'ll learn the stroke order by picking each stroke in turn. This doesn\'t count towards writing from memory.') : seg('Help', [['fade', 'Less as I get better'], ['strict', 'None. Be strict!']], 'help', draw),
@@ -65,7 +67,7 @@ const begin = (pool, data) => (choice.how === 'tap' ? pickStrokes : practise)(po
 function pickStrokes(pool, data) {
   const g = arena('Stroke order', '#/write'), next = rotation(pool, () => false); let done = 0; g.score('0');
   const round = item => {
-    if (!g.live) return;
+    if (!g.live) return; here({ item: `${item.id} ${item.char}`, step: done + 1 });
     const paths = data.strokes[item.char], model = paths.map(d => resample(pathPoints(d))); let i = 0, slips = 0;
     const guide = s('g'), pad = s('svg', { viewBox: `0 0 ${BOX} ${BOX}`, class: 'pad', role: 'img' }, s('path', { class: 'cross', d: 'M54.5,0V109M0,54.5H109' }), guide);
     const msg = h('div.verdict', { role: 'status' }), count = h('p.muted'), opts = h('div.strokepick'), foot = h('div.row', sayBtn(say(item)));
@@ -92,7 +94,7 @@ function practise(pool, data) {
   // Characters that need a few more goes, and which of their strokes to show. They come back after two others if you move on.
   const extra = new Map(), failed = new Map(), next = () => { since++; const due = [...extra.keys()].find(x => x !== last); return since > 2 && due ? due : turn(); }; let last;
   const round = (item, forced) => {
-    if (!g.live) return; const drill = extra.get(item); if (drill) since = 0; last = item;
+    if (!g.live) return; here({ item: `${item.id} ${item.char}`, step: done + 1, open: !extra.get(item) }); const drill = extra.get(item); if (drill) since = 0; last = item;
     const st = state(item.id), stage = drill ? (drill.left > 1 ? 1 : Math.max(1, Math.min(2, st.stage))) : strict ? 3 : forced ?? st.stage, paths = data.strokes[item.char], model = paths.map(d => resample(pathPoints(d))), kanji = item.kind === 'kanji';
     const drawn = []; const misses = new Map(), weak = new Set(); let slips = 0, cur = null, over = false, ink;
     const guide = s('g'), layer = s('g'), pad = s('svg', { viewBox: `0 0 ${BOX} ${BOX}`, class: 'pad', role: 'img', 'aria-label': stage === 3 ? 'Blank writing square' : `Writing square for ${item.char}` }, s('path', { class: 'cross', d: 'M54.5,0V109M0,54.5H109' }), guide, layer);
@@ -141,7 +143,7 @@ function practise(pool, data) {
     pad.addEventListener('pointerdown', e => { if (over || cur || (e.pointerType === 'mouse' && e.button)) return; e.preventDefault(); try { pad.setPointerCapture(e.pointerId); } catch {} cur = [at(e)]; layer.append(ink = stroke(cur)); });
     pad.addEventListener('pointermove', e => { if (!cur) return; for (const x of e.getCoalescedEvents?.().length ? e.getCoalescedEvents() : [e]) cur.push(at(x)); ink.setAttribute('d', line(cur)); });
     pad.addEventListener('pointerup', end); pad.addEventListener('pointercancel', () => { if (cur) { cur = null; ink.remove(); } });
-    const clue = kanji ? h('p.muted', { lang: 'ja' }, [...item.kun, ...item.on].slice(0, 4).join('、')) : h('p.muted', `${item.script}, ${item.row} row`);
+    const clue = kanji ? h('p.muted', { lang: 'ja' }, [...item.kun, ...item.on].slice(0, 4).map(toHira).join('、')) : h('p.muted', `${item.script}, ${item.row} row`);
     if (stage === 3) fill(foot, h('button.btn.quiet', { onclick: () => { if (over) return; drawn.pop(); layer.lastChild?.remove(); status(); } }, 'Undo'), !strict && h('button.btn.quiet', { onclick: () => round(item, 1) }, 'Show me'), h('button.btn.main', { onclick: check }, 'Check'));
     else fill(foot, sayBtn(say(item)), h('span.muted', 'Draw on the square'));
     fill(g.stage, h('div.q', h('p.kicker', drill ? `Extra practice, ${drill.left} to go` : STAGES[stage]), h('h1.qtitle', kanji ? `Write "${item.en}"` : `Write "${item.romaji}"`), clue, pad, count)); fill(g.foot, msg, foot); help(); status();

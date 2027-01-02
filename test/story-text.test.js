@@ -1,6 +1,6 @@
 // The script format behind manga and anime: what it accepts, what it says when something's wrong, and that nothing in a file can do harm.
 import test from 'node:test'; import { readFileSync } from 'node:fs'; import assert from 'node:assert/strict';
-import { parseStories, parseManga } from '../client/story-text.js'; import * as N from '../client/story-names.js'; import { NAMES } from '../client/manga-art.js';
+import { parseStories, parseManga, endingOf, deciderOf } from '../client/story-text.js'; import { parseTokens, hasKanji } from '../client/text.js'; import * as N from '../client/story-names.js'; import { NAMES, propArt } from '../client/manga-art.js';
 const EPISODE = `# rainy-day | N5 | 雨[あめ]の 日[ひ] | A Rainy Day
 @ kind anime
 @ series my-first-local-train 2
@@ -51,6 +51,10 @@ test('a series has a studio and a place for its song', () => {
   const r = parseStories('## night-train | N3 | 夜[よる]の 電車[でんしゃ] | The Night Train\n@ studio スタジオ | Studio\n@ theme night-train\n@ about A story.'); assert.deepEqual(r.problems, []);
   assert.equal(r.series[0].theme, 'night-train'); assert.equal(r.series[0].studio.en, 'Studio'); assert.equal(r.stories.length, 0);
 });
+test('a series says how it\'s watched, and what comes before it', () => {
+  const two = (a, b = '') => `## day-train | N5 | 電車[でんしゃ] | The Day Train\n${a}\n## night-train | N5 | 電車[でんしゃ] | The Night Train\n${b}`, r = parseStories(two('@ after night-train', '@ watch any order')); assert.deepEqual(r.problems, []); assert.equal(r.series[0].after, 'night-train', 'it can be further down'); assert.equal(r.series[0].watch, undefined); assert.equal(r.series[1].watch, 'any order');
+  bad(two('@ watch backwards'), 2, /in order" or "any order/); bad(two('@ watch'), 2, /any order/); bad(two('@ after night-trian'), 2, /no series called "night-trian".*night-train/); bad(two('@ after'), 2, /needs the name/); bad(two('@ after day-train'), 2, /after itself/); bad(two('@ after night-train', '@ after day-train'), 2, /each wait for the other/); bad('# one | N5 | 雨[あめ] | Rain\n@ after night-train', 2, /isn't a setting for a story/);
+});
 
 test('a choice leads to its own scenes', () => {
   const r = parseStories(`# pick | N5 | 道[みち] | The Road\n@ kind anime\n[street wide] A road.\nharu C happy\nハル> どっち？ | Which way?\n&? Which way?\n& 右[みぎ] | Right | right | You went right.\n[park wide] A park.\nharu C happy\nハル> 公園[こうえん]だ。 | A park.\n& 左[ひだり] | Left | left | You went left.\n[shop wide] A shop.\nharu C happy\nハル> 店[みせ]だ。 | A shop.`);
@@ -81,6 +85,19 @@ test('answers can be right, nearly right or wrong, and lead to two endings', () 
   const wrong = (a, b, n, like) => { assert.ok(TALK.includes(a)); bad(TALK.replace(a, b), n, like); };
   wrong('- right', '- rigt', 7, /Did you mean "right"/); wrong('- right', '- wrong', 7, /needs a reply/); wrong(' | はい、 海[うみ]。 | Right, the sea.', '', 9, /What does ポンコツ3号 say/); wrong('- near', 'ハル> はい。 | Yes.\n- near', 9, /straight under a question/);
   wrong('&= oops | 海[うみ] | At the sea | Not the park.\n', '', 1, /needs both endings/); assert.ok(parseStories(TALK.slice(0, TALK.indexOf('&='))).problems.some(p => /needs endings/.test(p.message)));
+});
+
+test('an oops ending can name the one question that leads to it', () => {
+  const ask = (q, wrong = 'wrong') => `?> ポンコツ3号 | どこへ？ | Where to (${q})? | ハル\n- right | 公園[こうえん]へ。 | To the park.\n- ${wrong} | 海[うみ]へ。 | To the sea. | はい、 海[うみ]。 | Right, the sea.\n`;
+  const make = (oops, second, more = '') => TALK.slice(0, TALK.indexOf('?>')) + ask(1) + ask(2, second) + `&= good | 公園[こうえん] | The park | Yes.\n[park wide] The park.\nharu L happy\n&= ${oops} | 海[うみ] | The sea | No.\n[beach wide${more}] The sea.\nharu L happy\n` + TALK.slice(TALK.indexOf('\n? ') + 1);
+  const load = (...a) => { const r = parseStories(make(...a)); assert.deepEqual(r.problems, []); return [r.stories[0], r.warnings]; };
+  // Named: only that question counts, and the way back leads to it.
+  for (const n of [1, 2]) { const [m, warnings] = load('oops for=' + n), other = 3 - n; assert.deepEqual(warnings, []); assert.equal(m.endings[1].for, n); assert.equal(endingOf(m, { [n]: false, [other]: true }), 'oops'); assert.equal(endingOf(m, { [n]: true, [other]: false }), 'good'); for (const a of [{}, { 1: false }, { 2: false }]) assert.equal(deciderOf(m, a), n); }
+  // Not named: any wrong answer counts, as before, and the checker warns, unless the scenes say whose they are or only one question can go wrong.
+  const [m, warnings] = load('oops'); assert.equal(warnings.length, 1); assert.match(warnings[0].message, /for=2/); assert.equal(make('oops').split('\n')[warnings[0].line - 1].slice(0, 7), '&= oops'); assert.equal(endingOf(m, { 1: false, 2: true }), 'oops'); assert.equal(endingOf(m, { 1: true, 2: true }), 'good'); assert.equal(deciderOf(m, { 1: true, 2: false }), 2); assert.equal(deciderOf(m, { 1: true, 2: true }), 1);
+  assert.deepEqual(load('oops', 'wrong', ' missed=1')[1], []); const [near, none] = load('oops', 'near'); assert.deepEqual(none, []); assert.equal(deciderOf(near, {}), 1);
+  for (const [oops, like, second] of [['oops for=3', /between 1 and 2/], ['oops for=2', /no answer marked wrong/, 'near'], ['oops fro=2', /can't go here/]]) assert.ok(parseStories(make(oops, second)).problems.some(p => like.test(p.message)), oops);
+  assert.ok(parseStories(make('oops').replace('&= good', '&= good for=1')).problems.some(p => /Only the oops ending/.test(p.message)));
 });
 
 test('mistakes are explained, with the line they are on', () => {
@@ -118,8 +135,21 @@ test('line endings and comments make no difference', () => {
   const plain = parseStories(EPISODE).stories; assert.deepEqual(parseStories(EPISODE.replace(/\n/g, '\r\n')).stories, plain); assert.deepEqual(parseStories(EPISODE.replace(/\n/g, '\n// a note to myself\n')).stories, plain);
 });
 
+test('a clock can be told the time, and a wrong time is explained', () => {
+  const scene = more => `# a | N5 | 時計[とけい] | A clock\n[room wide] x\n+ ${more}\nbox> 夜[よる]|Night\n? いつ です か 。 | 夜[よる] 。 | 朝[あさ] 。 | 昼[ひる] 。\n`, face = n => propArt(n);
+  for (const t of ['clock', 'clock@3:00', 'clock@9:40', 'clock@23:55']) { assert.deepEqual(parseManga(scene(`${t} 170 50 45 back`))[0].panels[0].prop, [[t, 170, 50, 45, { back: 1 }]]); assert.ok(face(t)); }
+  assert.notEqual(face('clock@3:00'), face('clock@9:40')); assert.equal(face('clock@10:10'), face('clock')); assert.equal(face('clock@15:00'), face('clock@3:00')); assert.equal(face('clock@25:00'), undefined);
+  for (const t of ['clock@25:00', 'clock@3:60', 'clock@', 'clock@now', 'cup@3:00']) assert.throws(() => parseManga(scene(`${t} 170 50`)), /Line 3/);
+});
+
 test('our own manga stop the app if one has a mistake', () => assert.throws(() => parseManga('# a | N5 | あ | A\n[room wide] x\nharu Q happy'), /Line 3/));
 
 test('the example in the guide works', () => {
   const doc = readFileSync(new URL('../docs/STORIES.md', import.meta.url), 'utf8'), r = parseStories(/```\n([\s\S]*?)```/.exec(doc)[1]); assert.deepEqual(r.problems, []); assert.equal(r.stories[0].endings.length, 2); assert.equal(r.stories[0].asks.length, 1);
+});
+test('〇 takes a reading, as in 二〇三, and needs one', () => {
+  const [t] = parseTokens('二〇三[にまるさん]'); assert.deepEqual([t.segs, t.surface, t.kana, t.punct], [[{ t: '二〇三', r: 'にまるさん' }], '二〇三', 'にまるさん', false]);
+  assert.equal(hasKanji('〇'), true); assert.equal(hasKanji('○'), false);
+  assert.deepEqual(parseStories(swap('ハル> 雨[あめ]ですね', 'ハル> 二〇三[にまるさん]ですね')).problems, []);
+  bad(swap('ハル> 雨[あめ]ですね', 'ハル> 二〇三ですね'), lineOf('ハル> 雨'), /二〇三 needs its reading/);
 });

@@ -24,13 +24,14 @@ export const level = () => { const k = keep('kk-vending-level'), mine = setting(
 export const easyAt = lv => ['NEW', 'N5', 'N4'].includes(lv);
 
 export const SAY = {
-  start: P('Start', '始[はじ]める'), next: P('Next', '次[つぎ] へ'), yes: P('That\'s right.', 'そうです ね 。'), near: P('Not quite. Have another go.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'), check: P('Check', '確認[かくにん] する'),
+  start: P('Start', '始[はじ]める'), next: P('Next', '次[つぎ] へ'), yes: P('That\'s right.', '正解[せいかい] です 。'), near: P('Not quite. Try again.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'), check: P('Check', '確認[かくにん] する'),
   again: P('Play again', 'もう 一度[いちど]'), home: P('All vending machine games', '自動販売機[じどうはんばいき] の ページ へ'), facts: P('Facts and sources', '豆知識[まめちしき] と 出典[しゅってん]'), source: P('Source', '出典[しゅってん]'), good: P('Good to know', '豆知識[まめちしき]'),
   earned: P('New stamp!', '新[あたら]しい スタンプ ！'), had: P('You have this stamp already', 'この スタンプ は もう あります'), hear: P('Hear it again', 'もう 一度[いちど] 聞[き]く'), what: P('What do you say?', '何[なん] と 言[い]います か 。'),
-  purse: P('Your purse', '財布[さいふ]'), empty: P('Your purse is empty.', '財布[さいふ] は 空[から] です 。'), look: P('Look closer', 'よく 見[み]る'), press: P('Press buttons', 'ボタン を 押[お]す'), card: P('Card', 'カード'),
-  paying: P('How you can pay here', 'この 機械[きかい] の 払[はら]い方[かた]'), marks: P('Payment signs', '払[はら]い方[かた] の 表示[ひょうじ]'), drinks: P('The drinks', '飲[の]み物[もの]'), code: P('QR code sticker', 'QRコード の シール'), logos: P('These marks are made up. Real machines show each company\'s own logo, so look for the one that\'s on your card or in your app.', 'この マーク は 、 本物[ほんもの] で は ありません 。 本物[ほんもの] の 機械[きかい] で は 、 自分[じぶん] の カード や アプリ と 同[おな]じ マーク を 探[さが]しましょう=探す 。'),
+  purse: P('Your wallet', '財布[さいふ]'), empty: P('Your wallet is empty.', '財布[さいふ] は 空[から] です 。'), look: P('Look closer', 'よく 見[み]る'), press: P('Press buttons', 'ボタン を 押[お]す'), card: P('Card', 'カード'),
+  paying: P('How you can pay here', 'この 機械[きかい] の 払[はら]い方[かた]'), marks: P('Payment signs', '払[はら]い方[かた] の 表示[ひょうじ]'), drinks: P('The drinks', '飲[の]み物[もの]'), code: P('Sticker with a payment code', 'コード の シール'), logos: P('These marks are made up. Real machines show each company\'s own logo, so look for the one that\'s on your card or in your app.', 'この マーク は 、 本物[ほんもの] で は ありません 。 本物[ほんもの] の 機械[きかい] で は 、 自分[じぶん] の カード や アプリ と 同[おな]じ マーク を 探[さが]しましょう=探す 。'),
+  prices: P('These prices are made up, and lower than at most real machines today.', '値段[ねだん] は 、 本当[ほんとう] の もの で は ありません 。 今[いま] は 、 もっと 高[たか]い 機械[きかい] が 多[おお]い です 。'),
   cold: P('Cold', 'つめたい'), hot: P('Hot', 'あったかい'), out: P('Sold out', '売[う]り切[き]れ'), soon: P('Not ready yet', '準備中[じゅんびちゅう]'),
-  reader: P('Card reader', 'IC カード を タッチ する 所[ところ]'), lever: P('Coin return lever', '返却[へんきゃく] レバー'), flap: P('Drink flap', '取[と]り出[だ]し口[ぐち]'), tray: P('Change tray', 'つり銭[せん] の 口[くち]'), address: P('Address sticker', '住所[じゅうしょ] の シール'), contact: P('Contact sticker', 'お問[と]い合[あ]わせ の シール'),
+  reader: P('Card reader', 'IC カード を タッチ する 所[ところ]'), lever: P('Coin return lever', '返却[へんきゃく] レバー'), flap: P('Drink flap', '取[と]り出[だ]し口[ぐち]'), tray: P('Change tray', 'おつり口[ぐち]'), address: P('Address sticker', '住所[じゅうしょ] の シール'), contact: P('Contact sticker', 'お問[と]い合[あ]わせ の シール'),
 };
 // What the machine does, in words. Shown to everyone and read out by screen readers.
 const NOW = {
@@ -76,7 +77,7 @@ export function table(title, home = '#/vending') {
 // In a game the source is only described, such as "a drink maker's FAQ". Its name and link are on the facts page (page: true).
 export function factCard(id, { ja, J, easy, page = false }) {
   const x = FACTS[id], from = sourceKind(x.src), day = h('span', ja ? h('span', { lang: 'ja' }, `確認 ${x.on}`) : `Checked ${x.on}`);
-  return h('aside.vmfact', { 'aria-label': ja ? plain(SAY.good.ja) : SAY.good.en }, h('p.vmkind', h('b', ja ? J(SAY.good.ja, { tap: false }) : SAY.good.en)), h('p', ja ? J(easy ? x.ja : x.full || x.ja) : x.en), h('p.vmsrc', page ? h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, x.src[0])) : h('span', ja ? J(from.ja, { tap: false }) : `Source: ${from.en}`), ' · ', day));
+  return h('aside.vmfact', { 'aria-label': ja ? plain(SAY.good.ja) : SAY.good.en }, h('p.vmkind', h('b', ja ? J(SAY.good.ja, { tap: false }) : SAY.good.en)), h('p', ja ? J(easy ? x.ja : x.full || x.ja) : x.en), h('p.vmsrc', page ? [x.src, ...(x.also || [])].map((s, i) => [i > 0 && ' · ', h('a', { href: s[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, s[0]))]) : h('span', ja ? J(from.ja, { tap: false }) : `Source: ${from.en}`), ' · ', day));
 }
 // Answers as buttons. One that isn't right says why, and the rest are still there to try. Gives back { o, missed }.
 // opts: [{ t: [ja, en], ok, note, art }]. both: the English is shown too, whatever the English button says.
@@ -106,7 +107,7 @@ export function useMachine(k, m, { purse = [], card = null, items = [], on = () 
   const label = s => (s.id ? [name(s.id), say(s.hot ? 'hot' : 'cold'), ja ? `${s.price}円` : `${s.price} yen`, s.state && say(s.state)] : [ja ? '空いている所' : 'Empty', say(s.hot ? 'hot' : 'cold')]).filter(Boolean).join(ja ? '、' : ', ');
   const slots = m.slots.map((s, i) => h('button.vmhit', { type: 'button', style: at(slotSpot(i)), onclick: () => push(i) }));
   const part = (id, name, fn) => h('button.vmhit', { type: 'button', 'data-part': id, style: at(SPOT[id]), 'aria-label': say(name), onclick: () => !off && fn() });
-  const best = () => cards.find(c => !c.kind) || cards.find(c => c.kind === 'ic') || wallet[0];
+  const best = () => cards.find(c => !c.kind) || cards.find(c => c.kind === 'ic') || cards[0];
   const parts = [m.reader ? part('reader', 'reader', () => touch(best())) : m.ways.length > 0 && part('reader', m.ways.includes('scan') ? 'code' : 'marks', () => look()), m.cash && part('lever', 'lever', lever), part('address', 'address', () => read('address')), part('contact', 'contact', () => read('contact')), part('marks', 'marks', () => look()), part('flap', 'flap', takeDrink), m.cash && part('tray', 'tray', takeChange)].filter(Boolean);
   const glass = h('span.vmglass', { 'aria-hidden': 'true' }); glass.innerHTML = '<svg viewBox="0 0 24 24" width="22" height="22"><circle cx="10" cy="10" r="6.500" fill="none" stroke="currentColor" stroke-width="2.8"/><path d="M15 15l6 6" stroke="currentColor" stroke-width="3.4" stroke-linecap="round"/></svg>';
   const lookBtn = h('button.btn.vmlook', { type: 'button', onclick: () => look() }, glass, h('span', t('look')));
@@ -116,7 +117,7 @@ export function useMachine(k, m, { purse = [], card = null, items = [], on = () 
     pic.innerHTML = machineSvg(m, { ...art, ...stickers }); if (drop && !calm()) pic.querySelector('.vm-drop')?.classList.add('go');
     slots.forEach((b, i) => b.setAttribute('aria-label', label(m.slots[i])));
     const groups = new Map(); for (const c of purse) { const id = c.n + (c.fresh ? 'f' : ''); groups.set(id, [...(groups.get(id) || []), c]); } const had = purseBox.contains(document.activeElement) && document.activeElement.dataset.id;
-    fill(purseBox, [...groups].sort((a, b) => b[1][0].n - a[1][0].n).map(([id, cs]) => { const { n, fresh } = cs[0], what = ja ? `${fresh ? '新しい' : ''}${n}円、${cs.length}${n >= 1000 ? '枚' : '個'}` : `${fresh ? 'New ' : ''}${n.toLocaleString('en')} yen, ${cs.length} left`; const b = h('button.vmmoney', { type: 'button', 'data-id': id, 'aria-label': what, onclick: () => !off && put(cs[0]) }); b.innerHTML = coinPic(n, 40); b.append(h('span', h('b', `${n}円`), h('small', `×${cs.length}`), fresh && h('small', ja ? '新しい' : 'new'))); return b; }),
+    fill(purseBox, [...groups].sort((a, b) => b[1][0].n - a[1][0].n).map(([id, cs]) => { const { n, fresh } = cs[0], what = ja ? `${fresh ? '新しい' : ''}${n}円、${cs.length}枚` : `${fresh ? 'New ' : ''}${n.toLocaleString('en')} yen, ${cs.length} left`; const b = h('button.vmmoney', { type: 'button', 'data-id': id, 'aria-label': what, onclick: () => !off && put(cs[0]) }); b.innerHTML = coinPic(n, 40); b.append(h('span', h('b', `${n}円`), h('small', `×${cs.length}`), fresh && h('small', ja ? '新しい' : 'new'))); return b; }),
       cards.map((c, i) => { const id = i || !card ? c.kind : 'card', tag = c.kind ? TAG[c.kind] : SAY.card, left = c.balance < Infinity; return h('button.vmmoney', { type: 'button', 'data-id': id, 'aria-label': say(tag) + (left ? (ja ? `、${c.balance}円` : `, ${c.balance} yen on it`) : ''), onclick: () => !off && pay(c) }, itemPic(c), h('span', left && h('b', `${c.balance}円`), h('small', t(tag, { tap: false })))); }), !purse.length && !cards.length && h('p.muted', t('empty')));
     if (had) (purseBox.querySelector(`[data-id="${had}"]`) || purseBox.querySelector('button'))?.focus({ preventScroll: true });
   }
@@ -140,7 +141,7 @@ export function useMachine(k, m, { purse = [], card = null, items = [], on = () 
   function glance(s) { return [draw(drinkSvg(s.id, { hot: s.hot })), h('span', J(DRINKS[s.id].name[0], { tap: false }), !ja && h('small', DRINKS[s.id].name[1])), h('span.vmtemp', { 'data-hot': s.hot ? '1' : null, lang: 'ja' }, s.hot ? 'あったかい' : 'つめたい'), h('strong', { lang: 'ja' }, s.state ? (s.state === 'out' ? '売切' : '準備中') : `${s.price}円`)]; }
   // Everything on the front, big enough to read: first how you can pay, then the drinks.
   function look() {
-    sheet(say('look'), h('div.vmlookin', h('h2', t('paying')), draw(panelSvg(m, { ...art, ...stickers }), '.vmpanel'), signList(k, m), h('p.muted', t('logos')), h('h2', t('drinks')), h('div.vmshelf', m.slots.map((s, i) => s.id && h('button.vmpickone', { type: 'button', 'data-i': i, onclick: () => closer(i) }, ...glance(s))))));
+    sheet(say('look'), h('div.vmlookin', h('h2', t('paying')), draw(panelSvg(m, { ...art, ...stickers }), '.vmpanel'), signList(k, m), h('p.muted', t('logos')), h('h2', t('drinks')), h('p.muted', t('prices')), h('div.vmshelf', m.slots.map((s, i) => s.id && h('button.vmpickone', { type: 'button', 'data-i': i, onclick: () => closer(i) }, ...glance(s))))));
     on({ type: 'signs', m, purse, card, hands });
   }
   function read(which) {

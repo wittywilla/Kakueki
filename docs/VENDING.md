@@ -23,8 +23,8 @@ m.insert(100); m.insert(10); m.press(0);   // { ok: true, id: 'mizu', change: []
 m.takeDrink(); m.lever(); m.takeChange();
 ```
 
-- `slots` has up to 12 places, four to a row. `state` is `'out'` (売切) or `'soon'` (準備中). Drinks are in `client/vending-goods.js`.
-- `pay` is what it takes: `{ coins, bills, ways, down }`. See below. `box` is the coins it has for change. With too few, the つり銭切れ lamp comes on.
+- `slots` has up to 12 places, four to a row. `state` is `'out'` (<ruby>売切<rt>うりきれ</rt></ruby>) or `'soon'` (<ruby>準備中<rt>じゅんびちゅう</rt></ruby>). Drinks are in `client/vending-goods.js`.
+- `pay` is what it takes: `{ coins, bills, ways, down }`. See below. `box` is the coins it has for change. With too few, the <ruby>つり銭切れ<rt>つりせんぎれ</rt></ruby> lamp comes on.
 - When something can't be done, the answer is `{ ok: false, why }`. The reasons are in `NOW` in `client/vending-kit.js`, with words for each.
 - It has no drawing and no clock in it, so it can be tested on its own.
 
@@ -39,7 +39,7 @@ makeMachine({ slots, pay: { coins: false, bills: '', ways: ['tap', 'qr'] } }) //
 ```
 
 - `bills` is `'both'`, `'old'` (not the 2024 ones) or `''` (no slot). `down: true` is a reader that's switched off, with a note on it.
-- `ways`: `ic` transit cards, `emoney` other e-money, `tap` contactless credit cards, `chip` cards you insert, `qr` show your code, `scan` scan the sticker, `app` the maker's own app.
+- `ways`: `ic` transit cards, `emoney` other e-money, `tap` contactless credit cards, `chip` cards you insert (only on ticket machines; drink machines read cards by touch), `qr` show your code, `scan` scan the sticker, `app` the maker's own app.
 - Common mixes have names: `mix('coins')` and so on, from `MIX` in `client/vending-pay.js`. `signsOf()` there gives the signs in words. `payItem('credit')` in `client/vending-card.js` makes something to pay with.
 - All the marks are our own. Never draw or name a real company's.
 

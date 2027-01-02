@@ -18,7 +18,7 @@ Both can be installed at once. This page is the agreement between their parts. C
 ```
 index.html, app.js, ...    client/, at the same paths a server uses
 local/                     the stand-in for the server, and the course it serves
-voice.bin                  the recorded voice, about 380 MB (server/voice-file.json)
+voice.bin                  the recorded voice, about 850 MB (server/voice-file.json)
 listening/sounds.onnx      about 123 MB (server/listening.json)
 listening/runtime.wasm     about 15 MB
 files.json                 { "version", "voice": true|false, "files": [{ "path", "bytes" }] }
@@ -39,7 +39,7 @@ Big files are downloaded from the addresses in those two JSON files, checked aga
 
 `start` also answers `edition: "full"` or `"lite"`, and in `full`, `inside: true`. In `full` the screen says a server is optional and has a **Study on this device** button, which sends `{ what: "inside" }`. The app then forgets the server and opens the bundle. If a saved server can't be reached, `full` offers the same button.
 
-Progress on the device and progress on a server are separate. The screens say so before anyone switches.
+This screen opens a server's own pages, where progress is separate from the device's. The full app's own pages can also connect to a server and sync with it, without leaving the device: `server/JOINING.md` and `server/SYNCING.md`.
 
 ## The stand-in server (`local/`)
 

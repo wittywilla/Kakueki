@@ -1,6 +1,6 @@
 // Symbols and gestures: what ○, × and △ mean in Japan, what people's hands are saying, and games to practice both.
 // Everything the app says is a pair, { en, ja }, so it can all be in Japanese at every level. Nothing is timed, and nothing here ever asks for the camera.
-import { h, fill, S, api, setting, jp, speak, sheet, sayBtn, shuffle, unsaved, dayId, silent } from './core.js';
+import { h, fill, S, setting, jp, speak, sheet, sayBtn, shuffle, unsaved, dayId, silent, send } from './core.js';
 import { arena } from './games.js';
 import { plain, parseTokens } from './text.js';
 import { mike } from './mascot.js';
@@ -11,13 +11,13 @@ import { stampPic } from './scenes.js';
 import { howEarned } from './stamps.js';
 import { wordHelp } from './quest-words.js';
 import { gestureHelp } from './gestures-words.js';
-import { handMove, tell, toneFor } from './hands.js';
+import { handMove, tell, toneFor, secondTone } from './hands.js';
 import { mark, care, mapMark, thing, person, bow, nod } from './gestures-art.js';
 import { FACTS, GROUPS, SIGNING, LOOKS, MARK_WORDS, THING_WORDS, CARE_WORDS, MAP_WORDS } from './gestures-facts.js';
 import { SIGN_LESSONS } from './gestures-signs.js';
 import { HAND_LESSONS } from './gestures-hands.js';
-import { OK, FORMS, PEOPLE } from './gestures-ok.js';
-import { TELL, COUNT, ANSWER } from './gestures-talk.js';
+import { OK, FORMS, PEOPLE, rightFor, spoken } from './gestures-ok.js';
+import { TELL, COUNT, ANSWER, fingers } from './gestures-talk.js';
 import { GESTURES, LEVELS } from './gestures-list.js';
 
 const NAMES = { NEW: ['はじめて', 'New to Japanese'], N5: ['N5', 'Beginner'], N4: ['N4', 'Upper beginner'], N3: ['N3', 'Intermediate'], N2: ['N2', 'Upper intermediate'], N1: ['N1', 'Advanced'] };
@@ -26,18 +26,19 @@ const keep = (k, v) => { try { if (v === undefined) return localStorage.getItem(
 const onlyJa = () => keep('kk-only-ja') === '1';
 const level = () => { const k = keep('kk-gestures-level'), mine = setting('level'); return LEVELS.includes(k) ? k : mine === 'N5' && S.cards.size < 30 ? 'NEW' : LEVELS.includes(mine) ? mine : 'N5'; };
 export const easyAt = lv => ['NEW', 'N5', 'N4'].includes(lv);
+const yes = lv => (lv === 'NEW' ? 'yesEasy' : 'yes');
 
 // What the app itself says.
 export const SAY = {
-  start: ['Start', '始[はじ]める'], next: ['Next', '次[つぎ]へ'], near: ['Not quite. Have another go.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'], yes: ['That\'s right.', 'そうです ね 。'], tried: ['tried', '選[えら]びました'],
-  source: ['Source', '出典[しゅってん]'], again: ['Go again', 'もう 一度[いちど]'], home: ['Back to Symbols and gestures', '記号[きごう]と 身[み]ぶりの ページへ'], earned: ['New stamp!', '新[あたら]しい スタンプ ！'], had: ['You have this stamp already', 'この スタンプは もう あります'],
+  start: ['Start', '始[はじ]める'], next: ['Next', '次[つぎ]へ'], near: ['Not quite. Try again.', 'もう 一度[いちど] 、 考[かんが]えて みましょう 。'], yes: ['That\'s right.', '正解[せいかい] です 。'], yesEasy: ['That\'s right.', 'はい 、 そう です 。'], tried: ['tried', '選[えら]びました'],
+  source: ['Source', '出典[しゅってん]'], again: ['Go again', 'もう 一度[いちど]'], home: ['Back to Symbols and gestures', '記号[きごう]と 身[み]ぶりの ページへ'], earned: ['New stamp!', '新[あたら]しい スタンプ ！'], had: ['You have this stamp already', 'この スタンプは もう 持[も]って います'],
   guide: ['Every symbol and gesture, and where it comes from', '記号[きごう]と 身[み]ぶりの 一覧[いちらん]と 出典[しゅってん]'], check: ['Check', '確[たし]かめる'], say: ['Say it', '言[い]って みましょう'], lessons: ['Lessons', 'レッスン'], games: ['Games', 'ゲーム'],
   // OK or not?
   isok: ['Is it OK?', '大丈夫[だいじょうぶ]ですか 。'], fine: ['OK', '大丈夫[だいじょうぶ]'], not: ['Not OK', 'だめ'], some: ['It depends', '場合[ばあい]による'],
   // What are they telling you?
-  match: ['Do the words and the gesture go together?', '言葉[ことば]と 身[み]ぶりは 合[あ]って いますか 。'], same: ['They go together', '合[あ]って いる'], clash: ['They don\'t match', '合[あ]って いない'], mean: ['So what do they really mean?', 'では 、 本当[ほんとう]は 何[なに]を 伝[つた]えたい ですか 。'],
+  match: ['Do the words and the gesture go together?', '言葉[ことば]と 身[み]ぶりは 合[あ]って いますか 。'], same: ['They go together', '合[あ]って いる'], clash: ['They don\'t match', '合[あ]って いない'], mean: ['So what do they really mean?', 'では 、 本当[ほんとう]は 何[なに]を 伝[つた]えて いますか 。'],
   // Count with me
-  fold: ['Fold the next finger', '次[つぎ]の 指[ゆび]を 曲[ま]げる'], open: ['Open the next finger', '次[つぎ]の 指[ゆび]を 開[ひら]く'], along: ['Hold up your own hand and count aloud. Your camera isn\'t used.', '自分[じぶん]の 手[て]も 出[だ]して 、 声[こえ]に 出[だ]して 数[かぞ]えましょう 。 カメラは 使[つか]いません 。'], many: ['How many is this?', 'いくつ ですか 。'], stroke: ['Add one', '一[ひと]つ 足[た]す'],
+  fold: ['Fold the next finger', '次[つぎ]の 指[ゆび]を 曲[ま]げる'], open: ['Open the next finger', '次[つぎ]の 指[ゆび]を 開[ひら]く'], along: ['Hold up your own hand and count aloud. Your camera isn\'t used.', '自分[じぶん]の 手[て]も 出[だ]して 、 声[こえ]に 出[だ]して 数[かぞ]えましょう 。 カメラは 使[つか]いません 。'], many: ['How many is this?', 'いくつ ですか 。'], stroke: ['Add a stroke', '線[せん]を 一本[いっぽん] 書[か]く'],
   reply: ['Which gesture will you use?', 'どの 身[み]ぶりで 答[こた]えますか 。'], answers: ['Your answers', '答[こた]え'], fill: ['Fill in the form for them. Press a box to change its mark.', '代[か]わりに 書[か]いて ください 。 四角[しかく]を 押[お]すと 、 しるしが 変[か]わります 。'], blank: ['empty', '空欄[くうらん]'],
 };
 
@@ -80,18 +81,19 @@ function japanese(...boxes) {
 const art = (code, words, cls = '') => { const d = h('div.gsart' + cls, { 'aria-hidden': 'true' }); d.innerHTML = code; return [d, words && h('p.vh', words)]; }; // only ever our own drawings
 // Sounds come from the library everyone shares (sound.js). A gesture that makes a sound of its own has that one, and the rest have the ordinary chime. They're never the only sign of anything.
 const SOUNDS = { peace: 'camera-shutter', pray: 'char-happy', bow: 'char-nod', quiet: 'char-nod' }, soundOf = p => SOUNDS[p?.person ? p.person[1] : p?.hand?.split(' ')[0]] || (p?.nod || p?.bow ? 'char-nod' : 'right');
-const DRAW = { mark: k => mark(k), care, map: mapMark, thing, person: k => person(...k), bow: d => bow(d, { kind: d === 30 ? 'shiba' : 'bear' }), nod: k => nod(k === true ? 'shiba' : k) }, WORDS = { mark: MARK_WORDS, care: CARE_WORDS, map: MAP_WORDS, thing: THING_WORDS };
+const DRAW = { mark: k => mark(k), care, map: mapMark, thing, person: k => person(...k), bow: (d, o) => bow(d, { kind: o.kind }), nod: k => nod(k === true ? 'shiba' : k) }, WORDS = { mark: MARK_WORDS, care: CARE_WORDS, map: MAP_WORDS, thing: THING_WORDS };
 export const wordsFor = (kind, v) => (WORDS[kind] ? WORDS[kind][v] : LOOKS[kind === 'person' ? v[1] : kind === 'bow' ? 'bow' + v : 'nod']);
-// Somebody's hand keeps its skin tone for as long as the app is open. A picture of two people has two.
-const TONES = new WeakMap(), tones = o => { if (!TONES.has(o)) { const tone = o.tone ?? toneFor(); TONES.set(o, { tone, tone2: (tone + 2) % 5 }); } return TONES.get(o); };
+const TONES = new WeakMap(), tones = o => { if (!TONES.has(o)) { const tone = o.tone ?? toneFor(); TONES.set(o, { tone, tone2: secondTone(o.hand, tone) }); } return TONES.get(o); };
 // A table with several cells needs the whole width. Two of anything smaller sit side by side.
 const wide = o => o.board && !(o.board.rows.length === 1 && o.board.rows[0].length === 1);
 function picture(x, { ja, t, say, J, still }) {
-  const list = Array.isArray(x) ? x : [x], pair = s => ({ en: s.en, ja: s.ja });
+  // Hands side by side belong to one person, unless each has been given a tone of its own.
+  const list = Array.isArray(x) ? x : [x], first = list.find(o => o.hand && o.tone === undefined); for (const o of list) if (first && o.hand && o.tone === undefined && o !== first && !TONES.has(o)) { const { tone } = tones(first); TONES.set(o, { tone, tone2: secondTone(o.hand, tone) }); }
+  const pair = s => ({ en: s.en, ja: s.ja });
   return h('div.gspics', { class: 'gspics n' + list.length + (list.some(wide) ? ' hasboard' : list.length === 2 ? ' pair' : '') }, list.map(o => {
     if (o.board) return board(o.board, { ja, t, say, J });
     if (o.hand) return still ? art(handStill(o), ja ? J(tell(o.hand, true), { tap: false }) : tell(o.hand), '.gshand') : h('div.gshand', handMove(o.hand, { ja, ...tones(o), words: s => (ja && /[ぁ-ん]/.test(s) ? jp(s) : s) }));
-    const [kind, v] = Object.entries(o).find(([k]) => DRAW[k]), w = wordsFor(kind, v); return h('div.gsfig', { class: 'gsfig gs-' + kind }, art(DRAW[kind](v), t(pair(w), { tap: false })));
+    const [kind, v] = Object.entries(o).find(([k]) => DRAW[k]), w = wordsFor(kind, v); return h('div.gsfig', { class: 'gsfig gs-' + kind }, art(DRAW[kind](v, o), t(pair(w), { tap: false })));
   }));
 }
 const handStill = o => { const f = handMove(o.hand, tones(o)), b = f.querySelector('.handframe') || f.querySelector('.handbig'); return b.innerHTML; };
@@ -108,11 +110,11 @@ function source(f, ja) { return h('p.gssrc', h('a', { href: f.src[1], target: '_
 const LESSONS = { signs: SIGN_LESSONS, hands: HAND_LESSONS }, lesson = kind => async k => {
   const { lv, ja, t, J, show, head, next, look, ask, line, voice } = k, list = LESSONS[kind][lv]; let right = 0;
   for (const c of list) {
-    const f = FACTS[c.fact]; look(c.pic || f.pic); show(head('happy', h('h2', t(f.title, { tap: false }))), ja ? h('p', J(easyAt(lv) ? f.ja : f.full || f.ja)) : h('p', f.en), c.line && line(c.who, c.line), source(f, ja)); if (c.line) k.aloud(c.who, c.line); await next();
+    const f = FACTS[c.fact]; look(c.pic || spoken(f.pic, c.who)); show(head('happy', h('h2', t(f.title, { tap: false }))), ja ? h('p', J(easyAt(lv) ? f.ja : f.full || f.ja)) : h('p', f.en), c.line && line(c.who, c.line), source(f, ja)); if (c.line) k.aloud(c.who, c.line); await next();
     if (c.at) look(c.at); const a = await ask(c.q, c.options); if (a.first) right++;
-    show(head('cheer', h('h2', t('yes')), h('p', { role: 'status' }, t(c.why)))); await next();
+    show(head('cheer', h('h2', t(yes(lv))), h('p', { role: 'status' }, t(c.why)))); await next();
   }
-  if (kind === 'hands') { show(head('wave', h('h2', t(SIGNING.title)), h('p', t(SIGNING)))); fill(k.pic, picture({ hand: 'spread front' }, k)); await next(); const say = list.find(c => c.aloud); if (say) { look(say.pic || FACTS[say.fact].pic); await voice(...say.line); } }
+  if (kind === 'hands') { show(head('wave', h('h2', t(SIGNING.title)), h('p', t(SIGNING)))); fill(k.pic, picture({ hand: 'spread front' }, k)); await next(); const say = list.find(c => c.aloud); if (say) { look(say.pic || spoken(FACTS[say.fact].pic, say.who)); await voice(...say.line); } }
   return { end: lv, right, of: list.length };
 };
 
@@ -122,8 +124,8 @@ async function playOk(k) {
   const three = list.some(x => x.answer === 'some');
   for (const x of list) {
     look(x.pic); if (x.line) aloud(x.who, x.line);
-    const a = await ask(x.q || { en: SAY.isok[0], ja: SAY.isok[1] }, ['fine', 'not', ...(three ? ['some'] : [])].map(o => ({ t: { en: SAY[o][0], ja: SAY[o][1] }, ok: o === x.answer, note: x.why[o] })), { order: false, three: true, before: [story(x.scene), x.line && line(x.who, x.line)].filter(Boolean) });
-    if (a.first) right++; show(head('cheer', h('h2', t('yes')), h('p', { role: 'status' }, t(x.why[x.answer]))), x.line && line(x.who, x.line)); await next();
+    const a = await ask(x.q || { en: SAY.isok[0], ja: SAY.isok[1] }, ['fine', 'not', ...(three ? ['some'] : [])].map(o => ({ t: { en: SAY[o][0], ja: SAY[o][1] }, ok: rightFor(x).includes(o), note: x.why[o] })), { order: false, three: true, before: [story(x.scene), x.line && line(x.who, x.line)].filter(Boolean) });
+    if (a.first) right++; show(head('cheer', h('h2', t(yes(lv))), h('p', { role: 'status' }, t(x.why[x.answer]))), x.line && line(x.who, x.line)); await next();
   }
   return { end: lv, right, of: list.length };
 }
@@ -134,18 +136,16 @@ async function playTell(k) {
   for (const x of list) {
     look(x.pic); const said = () => [story(x.scene), line(x.who, x.line)]; aloud(x.who, x.line);
     const a = await ask({ en: SAY.match[0], ja: SAY.match[1] }, [['same', true], ['clash', false]].map(([o, v]) => ({ t: { en: SAY[o][0], ja: SAY[o][1] }, ok: v === x.match, note: x.hint })), { order: false, before: said() });
-    let first = a.first; if (x.mean) { const b = await ask({ en: SAY.mean[0], ja: SAY.mean[1] }, x.mean, { before: [line(x.who, x.line)] }); first = first && b.first; }
-    if (first) right++; show(head('proud', h('h2', t('yes')), h('p', { role: 'status' }, t(x.why))), line(x.who, x.line)); await next();
+    let first = a.first; { const b = await ask({ en: SAY.mean[0], ja: SAY.mean[1] }, x.mean, { before: [line(x.who, x.line)] }); first = first && b.first; }
+    if (first) right++; show(head('proud', h('h2', t(yes(lv))), h('p', { role: 'status' }, t(x.why))), line(x.who, x.line)); await next();
   }
   return { end: lv, right, of: list.length };
 }
 
 // ---- Count with me ----
-// Counting on one hand the way many people in Japan do: fold from the thumb for one to five, then open from the little finger for six to ten.
-export const fingers = n => (n === 0 || n === 10 ? 'spread front' : n <= 5 ? `in${n} front` : `in${10 - n} front`);
 async function playCount(k) {
   const { lv, ja, t, J, g, show, head, next, look, ask, aloud, story, voice, live } = k, c = COUNT[lv]; let right = 0;
-  show(head('wave', h('h2', t(c.title)), h('p', t(c.about))), !c.tally && h('p.gssoft', t('along'))); if (c.tally) fill(k.pic, tally(0, k)); else look({ hand: fingers(0) }); await next('start');
+  show(head('wave', h('h2', t(c.title)), h('p', t(c.about))), !c.tally && h('p.gssoft', t('along'))); if (c.tally) fill(k.pic, tally(0, k)); else look({ hand: fingers(0), tone: 2 }); await next('start');
   await new Promise(done => { let n = 0; const top = c.words.length;
     const step = () => { const w = n && c.words[n - 1]; if (c.tally) fill(k.pic, tally(n, k)); else look({ hand: fingers(n), tone: 2 }); show(head(n === top ? 'cheer' : 'happy', h('h2', n ? [J(w[0]), !ja && h('span.tr', { hidden: !k.en }, w[1])] : t(c.title)), n ? h('p.gsbig', { 'aria-hidden': 'true' }, String(c.numbers ? c.numbers[n - 1] : n)) : h('p', t(c.tally ? c.about : 'along')))); if (n) aloud(null, w);
       fill(g.foot, h('button.btn.main.wide', { onclick: () => { if (n === top) return done(); n++; sfx('tap'); step(); } }, t(n === top ? 'next' : c.tally ? 'stroke' : n >= 5 ? 'open' : 'fold'))); g.foot.querySelector('button').focus({ preventScroll: true }); }; step(); });
@@ -153,7 +153,7 @@ async function playCount(k) {
   for (const x of shuffle(c.ask)) {
     if (x.tally !== undefined) fill(k.pic, tally(x.tally, k)); else look(x.pic); if (x.line && !x.quiet) aloud(x.who, x.line);
     const a = await ask(x.q || { en: SAY.many[0], ja: SAY.many[1] }, x.options, { before: [x.scene && story(x.scene), x.line && k.line(x.who, x.line)].filter(Boolean) }); if (a.first) right++;
-    show(head('cheer', h('h2', t('yes')), h('p', { role: 'status' }, t(x.why)))); if (a.o.say) aloud(null, a.o.say); await next();
+    show(head('cheer', h('h2', t(yes(lv))), h('p', { role: 'status' }, t(x.why)))); if (a.o.say) aloud(null, a.o.say); await next();
   }
   await voice(...c.aloud); return { end: lv, right, of: c.ask.length };
 }
@@ -170,7 +170,7 @@ async function playAnswer(k) {
   for (const [i, x] of list.entries()) {
     look(x.pic); if (x.line) aloud(x.who, x.line);
     const a = await ask({ en: SAY.reply[0], ja: SAY.reply[1] }, x.options, { before: [story(x.scene), x.line && line(x.who, x.line)].filter(Boolean) }); if (a.first) right++;
-    look(a.o.pic); show(head('cheer', h('h2', t('yes')), h('p', { role: 'status' }, t(x.why))), line(null, x.say)); aloud(null, x.say); await next(); if (i === list.length - 1) await voice(...x.say);
+    look(a.o.pic); show(head('cheer', h('h2', t(yes(lv))), h('p', { role: 'status' }, t(x.why))), line(null, x.say)); aloud(null, x.say); await next(); if (i === list.length - 1) await voice(...x.say);
   }
   return { end: lv, right, of: list.length };
 }
@@ -178,7 +178,7 @@ async function playAnswer(k) {
 // ---- Circle or cross? Filling in a form for someone ----
 async function playForm(k) {
   const { lv, ja, t, say, J, g, show, head, next, line, live, aloud } = k, f = FORMS[lv], who = PEOPLE[f.who]; let right = 0;
-  fill(k.pic, h('div.gspics.n1', h('div.gsfig.gs-person', art(person(who.kind, 'rest'), t(who.look, { tap: false })))));
+  fill(k.pic, h('div.gspics.n1', h('div.gsfig.gs-person', art(person(who.kind, f.pose || 'rest'), [t(who.look, { tap: false }), ' ', f.pose && t(LOOKS[f.pose], { tap: false })]))));
   show(head('happy', h('h2', t(f.title)), h('p', t(f.scene))), ...f.lines.map(l => line(who, l))); aloud(who, f.lines[0]); await next();
   const put = f.rows.map(() => 0), fixed = new Set(), sheetEl = h('div.gsform'), marks = f.marks;
   const word = m => (m ? say(MARK_WORDS[m]) : say('blank'));
@@ -190,7 +190,7 @@ async function playForm(k) {
   await new Promise(done => { let tries = 0; const main = note => { show(head(note ? 'think' : 'happy', h('h2', t('fill')), note), ...f.lines.map(l => line(who, l)));
     fill(g.foot, h('button.btn.main.wide', { onclick: () => { const wrong = f.rows.map((r, i) => (marks[put[i]] === r.mark ? -1 : i)).filter(i => i >= 0); if (!wrong.length) { sfx('right'); return done(); } if (!tries) right = f.rows.length - wrong.length; tries++; f.rows.forEach((r, i) => wrong.includes(i) || fixed.add(i)); sfx('nearly'); draw();
       main(h('div.nearnote', { role: 'status' }, h('p', h('strong', t('near'))), wrong.slice(0, 2).map(i => h('p', h('b', J(f.rows[i].ja, { tap: false })), ' ', t(f.rows[i].why))))); } }, t('check'))); if (!note && !tries) right = f.rows.length; }; main(); });
-  await live(); sheetEl.querySelectorAll('button').forEach(b => (b.disabled = true)); show(head('cheer', h('h2', t('yes')), h('p', { role: 'status' }, t(f.why))), line(who, f.thanks)); aloud(who, f.thanks); await next();
+  await live(); sheetEl.querySelectorAll('button').forEach(b => (b.disabled = true)); show(head('cheer', h('h2', t(yes(lv))), h('p', { role: 'status' }, t(f.why))), line(who, f.thanks)); aloud(who, f.thanks); await next();
   return { end: lv, right, of: f.rows.length };
 }
 
@@ -199,9 +199,9 @@ const PLAY = { 'g-signs': lesson('signs'), 'g-hands': lesson('hands'), 'g-ok': p
 async function finish(k, q, r) {
   const { g, ja, t } = k, end = q.endings[r.end], first = !S.data.scenes?.[q.id]?.[r.end]; g.quit(); sfx('finished');
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [r.end]: (S.data.scenes?.[q.id]?.[r.end] || 0) + 1 } };
-  try { const a = await api('scenes', { id: q.id, ending: r.end, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
-  const count = { en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}問[もん]の うち 、 ${r.right}問[もん] 、 一度[いちど]で わかりました 。` };
-  fill(document.getElementById('app'), h('main.page.finish.ending.gsend', { tabindex: -1 }, h('div.stamped', mike(end[2], 130), h('div.slam', stampPic(q.id, r.end))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(end[0])), !ja && h('p.lead', end[1]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, r.end) + '.'), h('p', t(count)),
+  try { const a = await send('scenes', { id: q.id, ending: r.end, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch (e) { unsaved(e); }
+  const count = { en: `You got ${r.right} of ${r.of} on the first try.`, ja: `${r.of}問[もん]の うち 、 ${r.right}問[もん] 、 一度[いちど]で わかりました 。` };
+  fill(document.getElementById('app'), h('main.page.finish.ending.gsend', { tabindex: -1 }, h('div.stamped', mike(end[2], 130), h('div.slam', { 'data-stamp-shown': `s:${q.id}:${r.end}` }, stampPic(q.id, r.end))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(end[0])), !ja && h('p.lead', end[1]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, r.end) + '.'), h('p', t(count)),
     h('div.stack', h('button.btn.main.wide', { onclick: () => playGestures(q.id) }, t('again')), h('a.btn.wide', { href: '#/gestures/guide' }, t('guide')), h('a.btn.wide', { href: '#/gestures' }, t('home')))));
   scrollTo(0, 0); document.querySelector('.gsend').focus({ preventScroll: true });
 }
@@ -229,7 +229,7 @@ export function gesturesPage(page, tab) {
     if (tab === 'guide') { fill(page, h('a.backlink', { href: '#/gestures' }, t('home')), h('h1', t('guide')), box, h('aside.gsdeaf', h('h2', t(SIGNING.title)), h('p', t(SIGNING)), source(SIGNING, ja)),
       Object.entries(GROUPS).map(([id, v]) => h('section.gsgroup', h('h2', t(v)), h('div.gscards', Object.values(FACTS).filter(f => f.group === id).map(f => h('article.gscard', picture(f.pic, { ja, t, say, J, still: !f.moves }), h('h3', t(f.title)), !ja && h('p.gsja', { lang: 'ja' }, J(f.title.ja)), h('p', ja ? J(easyAt(lv) ? f.ja : f.full || f.ja) : f.en), source(f, ja))))))); }
     else { const tile = q => h('a.tile.scene-tile', { href: q.page }, h('span.roundel', { 'aria-hidden': 'true', lang: 'ja' }, q.icon), h('span', h('strong', { lang: 'ja' }, jp(q.title)), !ja && h('span', q.en), h('small', ja ? J(q.about.ja) : q.about.en)));
-      fill(page, h('a.backlink', { href: '#/library/quests' }, t({ en: 'Side quests', ja: '寄[よ]り道[みち]' })), h('div.phero', h('div', h('h1', t({ en: 'Symbols and gestures', ja: '記号[きごう]と 身[み]ぶり' })), h('p', t({ en: 'A circle means yes, and a tick might not. Learn what the marks and hands around you are saying.', ja: 'まると ばつ 、 手[て]の 動[うご]き 。 町[まち]の しるしと 身[み]ぶりの 意味[いみ]が わかります 。' }))), mike('wave', 96)), box,
+      fill(page, h('a.backlink', { href: '#/library/quests' }, t({ en: 'Side quests', ja: '寄[よ]り道[みち]' })), h('div.phero', h('div', h('h1', t({ en: 'Symbols and gestures', ja: '記号[きごう]と 身[み]ぶり' })), h('p', t({ en: 'A circle means yes, and a check mark might not. Learn what the marks and hands around you are saying.', ja: 'まると ばつ 、 手[て]の 動[うご]き 。 町[まち]の しるしと 身[み]ぶりの 意味[いみ]が わかります 。' }))), mike('wave', 96)), box,
         h('h2', t('lessons')), h('div.tiles.gstiles', GESTURES.filter(q => q.lesson).map(tile)), h('h2', t('games')), h('div.tiles.gstiles', GESTURES.filter(q => !q.lesson).map(tile)), h('p', h('a.btn.wide', { href: '#/gestures/guide' }, t('guide')))); }
     if (focus >= 0) box.querySelectorAll('button')[focus]?.focus();
   }; draw();

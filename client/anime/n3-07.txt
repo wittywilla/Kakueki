@@ -1,0 +1,292 @@
+# a-n3-7 | N3 | 炊飯器[すいはんき] の けんか | The Quarrel About the Rice Cooker
+@ kind anime
+@ series five-minutes-to-the-last-train 7
+@ subtitles first
+@ about Haru and Ken are having a fight on the phone about a rice cooker. It isn't about the rice cooker.
+@ stamp square thick #B3352B #0B6291 | 炊飯器のけんか | 23:55 | bowl 50 56 130; steam 50 26 60 ink=2
+@ person yamamoto hair=thinning,gray skin=2 looks=masculine age=older glasses=round top=cardigan,brown legs=pants,charcoal shoes=black
+@ cast くまだ kumada C Kumada
+@ cast ハル haru B Haru
+@ cast ケン ken U Ken
+@ cast 田所 attendant P Tadokoro
+@ cast 運転士 mei T The driver
+@ word いっしょ | together
+@ word 前回[ぜんかい] | last time
+@ word 五年前[ごねんまえ] | five years ago
+@ word あした | tomorrow
+@ word 四分[よんぷん] | four minutes
+@ word ごはん | cooked rice, or a meal
+@ word におい | a smell
+@ word きたい | to want to come
+@ word すごく | very, really
+@ word 二人分[ふたりぶん] | enough for two people
+@ word 帰[かえ]って | to go or come home
+@ word 返[かえ]して | to give something back
+@ word 四十日[よんじゅうにち] | forty days
+@ word 十九時間[じゅうきゅうじかん] | nineteen hours
+@ word 反対側[はんたいがわ] | the other side
+[station wide time=night] Haru stands on the platform with a phone to one ear. A big rice cooker sits on the bench.
+* clock 23:55
+* noise evening
++ bench 246 166 130 back
++ n3ricecooker 246 136 80
+haru 110 angry cheek,down hold=phone,l,38 face=1
+* wait .6
+ハル> 捨[す]てる ？ 今[いま] 、 捨[す]てる って 言[い]った=言う ？ | {捨てる Throw} (it) {捨てる out}? {言った Did} (you) {今 just} {言った say} "{捨てる#2 throw out}"?
+ケン> だから 、 新[あたら]しい の を 買[か]った=買う から 、 古[ふる]い の は … 。 | {だから Like I said}, (I) {買った bought} a {新しい+の new one}, {から so} the {古い+の#2 old one}... | phone
+haru shock
+ハル> 勝手[かって] に 、 決[き]めないで=決める よ ！ | {決めないで Don't decide} {勝手+に without asking}!
+* sound sad-sting
+[station wide time=night] Kumada, the bear, and Tadokoro, the station worker, stand at the drinks stand, listening.
++ stall 200 194 100
+kumada 226 puzzled wear=apron k=1.02
+attendant 60 puzzled wear=uniform
+田所> 何[なん] の けんか です か 。 | {何 What} {です is} the {けんか fight} about? | whisper
+くまだ> 炊飯器[すいはんき] だ ね 。 | (It) {だ is} a {炊飯器 rice cooker}. | whisper
+田所> … どうして 、 駅[えき] に 炊飯器[すいはんき] が … 。 | ...{どうして Why} a {炊飯器 rice cooker}, in a {駅 station}... | whisper
+* sound record-scratch
+* titles
+% あと 四分[よんぷん] | Four Minutes Left
+[room wide time=night cut=fade] Ken sits on a moving box in an almost empty room, wrapped in a blanket. There's a small, shiny rice cooker on the floor, with a phone leaning on it.
+* clock 23:56
+* noise wind
++ box 114 178 90 back
+ken 120 sweat wear=blanket pose=sit
++ n3cookersmall 236 176 100
++ phone 270 178 40
+ケン> ハル 、 怒[おこ]って=怒る る の ？ | {ハル Haru}, {怒って+る are} (you) {怒って+る angry}?
+ハル> 怒[おこ]って=怒る ない 。 | (I) {怒って+ない am not angry}. | phone
+ケン> 怒[おこ]って=怒る る 声[こえ] だ よ 。 | (That) {だ is} an {怒って+る angry} {声 voice}.
+ハル> … 怒[おこ]って=怒る る よ ！ | ...(I) {怒って+る AM angry}! | phone
+ken shock
+* sound rimshot
+* wait .6
+?> ケン | どうして 、 そんな に 怒[おこ]って=怒る いる の ？ | {どうして Why} {怒って+いる are} (you) {そんな+に so} {怒って+いる angry}? | ハル | phone
+- right | 勝手[かって] に 決[き]められた=決める から 。 | {から Because} (it) was {決められた decided} {勝手+に without asking} (me).
+- near | 勝手[かって] に 決[き]めて=決める もらった=もらう から 。 | {から Because} (you) {もらった kindly} {決めて decided} {勝手+に without asking}. | えっ 。 じゃあ 、 うれしかった=うれしい の ？ | {えっ Huh}? {じゃあ Then} (you) {うれしかった were glad}?
+* mark decided
+* wait .8
+ken sad
+[station mid time=night] Haru looks down at the old rice cooker.
++ bench 244 196 160 back
++ n3ricecooker 244 150 120
+haru 104 sad cheek,down hold=phone,l,38 face=1
+* noise evening
+ハル> これ 、 二人[ふたり] で 買[か]った=買う ん だ よ 。 いっしょ に 住[す]み始[はじ]めた=住む 日[ひ] に 。 | {二人+で Together}, (we) {買った bought} {これ this}. On the {日 day} (we) {住み始めた started living} {いっしょ+に together}.
+ケン> でも 、 壊[こわ]れて=壊れる いた=いる よ ね ？ | {でも But} (it) {壊れて+いた was broken}, {よ+ね right}? | phone
+ハル> 今日[きょう] 、 友達[ともだち] に 直[なお]して=直す もらった=もらう の 。 ケン が 帰[かえ]って=帰る くる 前[まえ] に と 思[おも]って=思う 。 | (I) had a {友達 friend} {直して+もらった fix} (it) {今日 today}, {思って thinking}, "{前 Before} {ケン Ken} {帰って+くる comes home}."
+* mark fixed
+* wait .8
+ケン> … 新[あたら]しい の は 、 とても いい よ 。 ボタン が 、 光[ひか]る ん だ 。 | ...The {新しい+の new one} is {とても really} {いい good}. The {ボタン buttons} {光る light up}. | phone
+haru angry
+ハル> ボタン の 話[はなし] は 、 して=する ない ！ | (I) {話+して+ない am not talking} about {ボタン buttons}!
+* wait .8
+* wait .6
+ハル> … もう 、 いい 。 | ...{もう+いい Forget it}.
+* sound beep
+[station wide time=night] Haru sits down on the bench with the rice cooker on their knees. Kumada walks over with a cup.
++ bench 130 166 150 back
+haru 130 sad hold,hold hold=n3ricecooker,both,60 pose=sit
+kumada 276 happy hold,down wear=apron hold=papercuphot,l from=right by=walk in=1.2 face=-1
+ハル> これ で 初[はじ]めて ごはん を 炊[た]いた=炊く 日[ひ] 、 ケン は 、 水[みず] を 忘[わす]れた=忘れる ん です 。 | The {日 day} (we) {炊いた cooked} {ごはん rice} in {これ this} for the {初めて first time}, {ケン Ken} {忘れた forgot} the {水 water}.
+くまだ> … どう なった=なる ん だ い ？ | ...{どう What} {なった happened}?
+haru happy
+ハル> 石[いし] に なりました=なる 。 二人[ふたり] で 、 全部[ぜんぶ] 食[た]べました=食べる 。 | (It) {なりました turned} to {石 stone}. {二人+で Together}, (we) {食べました ate} {全部 all of it}.
+* sound rimshot
+kumada laugh
+* wait .8
+haru sad
+kumada happy
+ハル> … 冷[つめ]たい=冷たい 水[みず] を ください 。 頭[あたま] を 冷[ひ]やしたい=冷やす ん です 。 | ...{冷たい Cold} {水 water}, {ください please}. (I) {冷やしたい want to cool} (my) {頭 head}.
+くまだ> はい 、 熱[あつ]い お茶[ちゃ] 。 | {はい Here}. {熱い Hot} {お茶 tea}.
+haru puzzled
+くまだ> その 中[なか] の ごはん に 、 合[あ]う よ 。 | (It) {合う goes well} with the {ごはん rice} {中 in there}.
+haru shock
+ハル> … ごはん ？ | ...{ごはん Rice}?
+?? ハル は 、 どうして 炊飯器[すいはんき] を 持[も]って=持つ います=いる か 。 | 友達[ともだち] に 直[なお]して=直す もらった=もらう から です 。 | ケン に 送[おく]る から です 。 | 駅[えき] で 売[う]る から です 。
+= fixed | 友達に直してもらった: "I had a friend fix it". Haru's on the way home from the friend's place. | Why is Haru carrying a rice cooker?
+^ 炊飯器[すいはんき] は 壊[こわ]れて いました 。 ハル は 今日[きょう] 、 友達[ともだち] に 直[なお]して もらいました 。 今[いま] 、 家[いえ] に 帰[かえ]る ところ です 。
+% あと 三分[さんぷん] | Three Minutes Left
+[tabletop close time=night] The rice cooker is open. It's full of steaming white rice.
+* clock 23:57
+* noise evening
++ n3cookeropen 170 120 190
+* sound steam
+* wait 1
+ハル> … 直[なお]った=直る か どう か 、 試[ため]して=試す くれた=くれる ん だ 。 | ...(They) {試して tested} {か+どう+か whether} (it) {直った was fixed}. | off
+ハル> どうして 、 わかった=わかる ん です か 。 | {どうして How} {わかった did} (you) {わかった know}? | off
+くまだ> におい だ よ 。 熊[くま] だ から ね 。 | The {におい smell}. (I) {だ#2 am} a {熊 bear}, {から after all}. | off
+* sound rimshot
+[station wide time=night] Kumada, Haru and Tadokoro each hold a rice ball.
+haru 182 cry hold,down hold=onigiri,l
+kumada 288 happy hold,down wear=apron hold=onigiri,l
+attendant 82 happy hold,down wear=uniform hold=onigiri,l
+田所> ホーム で 、 ごはん を 炊[た]く の は 、 禁止[きんし] です よ 。 | {炊く Cooking} {ごはん rice} on the {ホーム platform} {です is} {禁止 prohibited}.
+くまだ> 炊[た]いて=炊く いない=いる よ 。 食[た]べて=食べる いる だけ だ 。 | (We) {炊いて+いない aren't cooking}. {だけ Only} {食べて+いる eating}.
+attendant happy
+田所> … なら 、 いい です 。 | ...{なら Then} (it) {です is} {いい fine}.
+* wait .8
+ハル> … ケン は 、 いつも 、 ごはん を 炊[た]きすぎる=炊く ん です 。 | ...{ケン Ken} {いつも always} {炊きすぎる cooks too much} {ごはん rice}.
+ハル> 最近[さいきん] 、 うち の ごはん は 、 余[あま]らない=余る 。 | {最近 Lately}, there is {余らない no leftover} {ごはん rice} at {うち home}.
+haru sad
+* wait .8
+くまだ> あと 、 何日[なんにち] だ い ？ | {あと+何日 How many more days}?
+ハル> 四十日[よんじゅうにち] です 。 | {四十日 Forty days}.
+くまだ> 数[かぞ]えて=数える いる ん だ ね 。 | (You) {数えて+いる are counting}, {ね huh}?
+haru sweat
+ハル> 数[かぞ]えて=数える いません=いる 。 … 四十日[よんじゅうにち] と 、 十九時間[じゅうきゅうじかん] です 。 | (I) {数えて+いません am not counting}. ...{四十日 Forty days} and {十九時間 nineteen hours}.
+* sound rimshot
+* wait .8
+[room wide time=night] Ken sits alone with a small bowl of rice. The phone is on the floor, and it isn't ringing.
+* noise wind
++ box 114 178 90 back
+ken 120 sad hold,hold wear=blanket hold=rice,both,44 pose=sit
++ n3cookersmall 236 176 100
++ phone 270 178 40
+ケン> … おいしい 。 | ...{おいしい Delicious}.
+* wait 1
+ケン> … 一人[ひとり] だ と 、 あまり おいしくない=おいしい 。 | ...(It) {おいしくない isn't} {あまり very} {おいしくない good} {一人 alone}.
+* wait .8
+[station wide time=night] Kumada looks at Haru. Haru still has half a rice ball.
+* noise evening
+haru 110 sad hold,down hold=onigiri,l
+kumada 250 plain wear=apron face=-1
+?> くまだ | 本当[ほんとう] は 、 何[なに] が 言[い]いたい=言う ん だ い ？ | {何 What} {言いたい do} (you) {本当 really} {言いたい want to say}? | ハル
+- right | ケン に 、 帰[かえ]って=帰る きて=くる ほしい です 。 | (I) {ほしい want} {ケン Ken} to {帰って+きて come home}.
+- near | ケン に 、 帰[かえ]って=帰る きたい=くる です 。 | (I) want to {帰って+きたい come home} to {ケン Ken}. | 帰[かえ]って=帰る くる の は 、 だれ だ い ？ | {だれ Who} {だ is} {帰って+くる coming home}?
+- wrong | 炊飯器[すいはんき] を 、 返[かえ]して=返す ほしい です 。 | (I) {ほしい want} the {炊飯器 rice cooker} {返して back}. | … 持[も]って=持つ いる じゃ ない か 。 | ...(You) {持って+いる have} (it), {じゃ+ない don't you}?
+&= before
+[station wide time=night] An old man and an old woman in a purple kimono stand on the platform, laughing.
+* noise none
+tomoe 210 laugh face=-1
+isamu 110 laugh feet=slippers
+box> 前回[ぜんかい] 。 くまだ が 毎晩[まいばん] 置[お]く コーヒー は 、 五年前[ごねんまえ] の お客[きゃく]さん が お金[かね] を 払[はら]った=払う もの だった=です 。 | {前回 Last time}. The {コーヒー coffee} {くまだ Kumada} {置く sets out} {毎晩 every night} {だった was} {お金+を+払った paid for} by a {お客さん customer} {五年前 five years ago}.
+[cab mid time=night] The driver sits in the cab, looking sad.
+* noise train
+mei 170 sad wear=uniform hat=rail
++ console 170 204 100
+box> 「 戻[もど]ったら=戻る 飲[の]む 」 と 言[い]って=言う 、 まだ 戻[もど]らない=戻る 。 | (He) {言って said} "(I) {飲む will drink} that {戻ったら after getting back}," and {まだ+戻らない still isn't back}.
+* wait .6
+&= good | 帰[かえ]って きて ほしい | Come Home | 帰ってきてほしい is for what you want somebody else to do. 帰ってきたい is for what you want to do yourself.
+^ 「 ～て ほしい 」 は 、 相手[あいて] に して もらいたい とき に 使[つか]います 。 ハル は 、 やっと 、 本当[ほんとう] の 気持[きも]ち を 言[い]いました 。
+[station mid time=night] Kumada looks at the phone in Haru's hand. Haru isn't angry anymore.
+* clock 23:58
+kumada 262 happy wear=apron face=-1
+haru 100 sweat hold,down hold=phone,l,48
+くまだ> それ は 、 わたし に 言[い]う こと かい ？ | Is {それ that} something to {言う say} to {わたし me}?
+* wait .8
+haru sad cheek,down hold=phone,l,48
+kumada happy down,down hold=none
+* sound phone-ring
+ハル> … ケン ？ … 早[はや]く=早い 、 帰[かえ]って=帰る きて=くる ほしい 。 | ...{ケン Ken}? ...(I) {ほしい want} (you) to {帰って+きて come home} {早く soon}.
+&= oops for=2 | 返[かえ]して ほしい | Give It Back | 返してほしい is "I want it back". 帰ってきてほしい is "I want you back". Two words that sound alike, and Haru said the safe one.
+^ 「 返[かえ]す 」 は もの 、 「 帰[かえ]る 」 は 人[ひと] に 使[つか]います 。 ハル は 、 恥[は]ずかしくて 、 炊飯器[すいはんき] の 話[はなし] を して しまいました 。
+[station mid time=night] Haru shouts into the phone. Kumada holds his head.
+* clock 23:58
+kumada 262 dizzy head,head wear=apron face=-1
+haru 100 angry cheek,down hold=phone,l,48
+* sound phone-ring
+ハル> ケン ！ 炊飯器[すいはんき] を 、 返[かえ]して=返す ほしい ！ | {ケン Ken}! (I) {ほしい want} the {炊飯器 rice cooker} {返して back}!
+ケン> … ハル が 、 持[も]って=持つ いる よ ね ？ | ...{ハル You} {持って+いる have} (it), {よ+ね right}? | phone
+haru sweat
+* wait 1
+ハル> … じゃあ 、 ケン を 、 返[かえ]して=返す ほしい 。 | ...{じゃあ Then} (I) {ほしい want} {ケン Ken} {返して back}.
+&= always
+[room wide time=night] Ken is holding the small rice cooker in both arms. The phone is on the floor.
+* clock 23:58
+* noise wind
++ box 114 178 90 back
+ken 120 sad hold,hold wear=blanket hold=n3cookersmall,both,90 pose=sit
++ phone 236 182 40
+ケン> … 新[あたら]しい の は 、 すごく 小[ちい]さい ん だ 。 | ...The {新しい+の new one} is {すごく really} {小さい small}.
+* wait .6
+ケン> 一人分[ひとりぶん] しか 、 炊[た]けない=炊く 。 三[さん]か月[げつ] だけ だ から 。 | (It) {しか only} {炊けない cooks} {一人分 enough for one}. {から Because} (it) {だ is} {だけ only} {三か月 three months}.
+* mark small
+[station close time=night] Haru listens with wide eyes.
+haru C! shock cheek,down hold=phone,l,48
+* noise evening
+ケン> 二人分[ふたりぶん] の は 、 うち に ある でしょう=です 。 だから 、 大[おお]きい の は 買[か]わなかった=買う 。 | There {ある is} one {二人分 for two} at {うち home}, {でしょう right}? {だから That's why} (I) {買わなかった didn't buy} a {大きい+の#2 big one}. | phone
+haru cry
+* sound sparkle
+* wait 1
+ケン> でも 、 うち の は 壊[こわ]れて=壊れる いた=いる から 、 いっしょ に 新[あたら]しい の を 選[えら]ぼう=選ぶ と … 。 | {でも But} the one at {うち home} {壊れて+いた was broken}, {から so} (I thought) {選ぼう let's pick out} a {新しい+の#2 new one} {いっしょ+に together}... | phone
+haru puzzled
+ハル> … それ を 、 先[さき] に 言[い]って=言う よ ！ | ...{言って Say} {それ that} {先+に first}!
+ケン> 言[い]う 前[まえ] に 、 切[き]った=切る よ ね ！ | (You) {切った hung up} {前+に before} (I) {言う could say so}! | phone
+* sound rimshot
+haru laugh
+* wait .8
+ケン> 帰[かえ]ったら=帰る 、 二人[ふたり] で 炊[た]こう=炊く 。 | {帰ったら When} (I) {帰ったら get home}, {炊こう let's cook} {二人+で together}. | phone
+ハル> うん 。 … 水[みず] は 、 入[い]れて=入れる ね 。 | {うん Yeah}. ...{入れて Put} {水 water} {入れて in}, {ね OK}?
+[station wide time=night] The last train opens its doors. Haru has the rice cooker in both arms, and is smiling.
+* clock 23:59
+* sound arrive
+* sound doors
++ lasttrainopen 170 158 100 back
+haru 100 happy hold,hold hold=n3ricecooker,both,90
+attendant 292 happy wear=uniform face=-1
+田所> … 今日[きょう] は 、 スリッパ で は ありません=ある ね 。 | ...(Those) {ありません aren't} {スリッパ slippers} {今日 today}, {ね are they}?
+haru proud
+ハル> はい 。 今日[きょう] は 、 靴[くつ] です 。 | {はい Right}. {今日 Today}, (they) {です are} {靴 shoes}.
+* sound rimshot
+* wait .6
+% 十秒[じゅうびょう] | Ten Seconds
+[station wide time=night] Haru stays on the platform by the open doors, holding the rice cooker, and looks toward the front of the train.
+* clock 0:00
+* noise none
++ lasttrainopen 170 158 100 back
+haru 100 puzzled hold,hold hold=n3ricecooker,both,90 face=1
+attendant 284 plain wear=uniform face=-1
+ハル> 駅員[えきいん] さん 。 運転士[うんてんし] さん は 、 いつも あの ベンチ を 見[み]て=見る います=いる ね 。 | {駅員+さん Attendant}, the {運転士+さん driver} {見て+います is} {いつも always} {見て+います looking at} {あの that} {ベンチ bench}, {ね huh}?
+attendant shock
+* wait .8
+田所> … 信号[しんごう] を 見[み]て=見る いる ん です 。 | ...(They) {見て+いる are looking at} the {信号 signal}.
+ハル> 信号[しんごう] は 、 反対側[はんたいがわ] です よ 。 | The {信号 signal} {です is} on the {反対側 other side}.
+attendant sweat
+* sound record-scratch
+* mark bench
+* wait 1.2
+* sound doors
+* sound leave
+[station wide time=night] An empty bench under the lights. Kumada and Tadokoro stand on each side of it.
+* clock none
+* noise evening
++ bench 170 170 130 back
+kumada 276 puzzled wear=apron face=-1
+attendant 62 sweat wear=uniform
+くまだ> あの ベンチ に は 、 昔[むかし] 、 よく 座[すわ]って=座る いた=いる 人[ひと] が いる よ 。 | There {いる is} {人 somebody} who {よく often} {座って+いた sat} on {あの that} {ベンチ bench} {昔 years ago}.
+田所> … コーヒー の 、 あの 人[ひと] です か 。 | ...{あの That} {人 person}, with the {コーヒー coffee}?
+kumada sad
+* wait 1
+くまだ> 運転士[うんてんし] さん は 、 いったい 、 だれ を 見[み]て=見る いる ん だろう=だ ね 。 | {だろう I wonder} {だれ who} {いったい on earth} the {運転士+さん driver} {見て+いる is looking at}.
+* wait 1.6
+[cab mid time=night] The driver's cab, with the dark line ahead.
+* noise train
+mei 170 plain wear=uniform hat=rail
++ console 170 204 100
+* wait 1
+運転士> … 今夜[こんや] も 、 いなかった=いる 。 | ...(He) {いなかった wasn't there} {今夜 tonight}, {も either}.
+* camera in to=mei zoom=1.6 in=2
+mei sad
+運転士> 三番[さんばん] の ベンチ 。 「 いつも ここ で 待[ま]って=待つ いる よ 」 って 、 言[い]った=言う のに 。 | {三番+の+ベンチ Bench three}. "(I) {いつも always} {待って+いる wait} {ここ+で here}," (you) {言った said}, {のに though}.
+* wait 2
+&= next | あした は 試験[しけん] | Exam Tomorrow
+[station wide time=night] An old man in a black school uniform sits on the bench with a notebook, fast asleep.
+* clock 23:55
+* noise evening
++ bench 170 166 150 back
+yamamoto 170 sleepy hold,down wear=gakuran hold=n3textbook,l,48 pose=sit
+attendant 290 puzzled wear=uniform face=-1
+田所> … 新[あたら]しい 駅員[えきいん] さん です か 。 | ...{です Are} (you) a {新しい new} {駅員+さん station attendant}?
+? ケン は 、 どうして 小[ちい]さい 炊飯器[すいはんき] を 買[か]いました=買う か 。 | 三[さん]か月[げつ] だけ 使[つか]う から です 。 | お金[かね] が なかった=ない から です 。 | ごはん が 嫌[きら]い だ から です 。
+= small | It's for one person, for three months. The one for two is waiting at home. | Why did Ken buy a small rice cooker?
+^ ケン は 三[さん]か月[げつ] だけ 、 一人[ひとり] で 住[す]みます 。 二人分[ふたりぶん] の 炊飯器[すいはんき] は 、 うち に ある から 、 小[ちい]さい の を 買[か]いました 。
+? ハル が 怒[おこ]った=怒る の は 、 どうして です か 。 | ケン が 、 一人[ひとり] で 決[き]めた=決める から です 。 | ごはん が 、 まずかった=まずい から です 。 | 終電[しゅうでん] に 、 遅[おく]れた=遅れる から です 。
+= decided | 勝手に決められた, with the passive, means somebody else decided it and Haru wasn't happy about it. | Why did Haru get angry?
+^ 「 勝手[かって] に 決[き]められた 」 は 、 「 ケン が 、 ハル に 聞[き]かない で 決[き]めた 。 それ が いや だった 」 と いう 意味[いみ] です 。
+~ 決めてもらった says somebody decided it for you and you're glad. 決められた says they decided it and you aren't.
+? 運転士[うんてんし] は 、 いつも 何[なに] を 見[み]て=見る います=いる か 。 | ベンチ です 。 | 信号[しんごう] です 。 | 時計[とけい] です 。
+= bench | Tadokoro says it's the signal, but the signal's on the other side. The driver looks at bench three. | What does the driver always look at?
+^ 田所[たどころ] は 「 信号[しんごう] 」 と 言[い]いました が 、 信号[しんごう] は 反対[はんたい] です 。 運転士[うんてんし] は 、 三番[さんばん] の ベンチ を 見[み]て います 。
+~ 帰ってきてほしい is about what you want another person to do. 帰ってきたい is about yourself. Mix them up and somebody has to ask who's coming home.
+^ 「 ～て ほしい 」 は 相手[あいて] の こと 、 「 ～たい 」 は 自分[じぶん] の こと です 。

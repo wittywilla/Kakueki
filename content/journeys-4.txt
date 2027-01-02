@@ -1,88 +1,85 @@
 // Side quests for daily life. The format is described at the top of journeys.txt.
-@ q-post | quest | こづつみを おくる | こづつみを おくる | Post a parcel | 2 | Post office, Koenji |
+@ q-post | quest | こづつみを おくる | こづつみを おくる | Mail a package | 2 | Post office, Koenji |
 :start
-> Send a parcel to a friend in Osaka.|
+> Send a package to a friend in Osaka.|
 局員> 次[つぎ] の 方[かた] 、 どうぞ 。|Next, please!
-? Put your parcel on the counter.
+? Put your package on the counter.
 * これ を 大阪[おおさか] まで 送[おく]りたい=送る ん=:(explaining) です が=:but 。|I'd like to send this to Osaka.|inside|good|〜んですが trails off and leaves the next move to them. It's the most natural way to start at a counter.
 * これ を 大阪[おおさか] に 送[おく]って=送る 。|Send this to Osaka.|inside|okay|The て-form on its own is for friends and family. To a stranger, it sounds bossy.
-* 大阪[おおさか] へ 行[い]きたい=行く です 。|I want to go to Osaka.|inside|oops|行きたい means you want to go. But it's the parcel that's travelling: 送りたい.
+* 大阪[おおさか] へ 行[い]きたい=行く です 。|I want to go to Osaka.|inside|oops|行きたい means you want to go. But it's the package that's traveling: 送りたい.
 :inside
 局員> 中[なか] は 何[なん]=何 です か 。|What's inside?
-? It's sweets and a book.
-* お菓子[かし] と 本[ほん] です 。|Some sweets and a book.|speed|good|Just list them with と. They ask everyone this.
-* 大丈夫[だいじょうぶ] です 。|It's fine.|speed|oops|大丈夫です doesn't answer "what?". They need to know what's inside for the label.
-:speed
-局員> 速達[そくたつ]=:express post に します=する か 。 明日[あした] 着[つ]きます=着く 。|Would you like to send it express? It'd get there tomorrow.
-? You're in no hurry.
-* 普通[ふつう] で お願[ねが]いします 。|Just standard, please.|time|good|Your choice + でお願いします works for almost anything you're offered.
-* いいえ 。|No.|time|okay|Clear enough, but a bare いいえ sounds curt. It's smoother to say what you do want.
-* はい 、 お願[ねが]いします 。|Yes, please.|time|oops|You've just paid extra for express.
+? It's candy and a book.
+* お菓子[かし] と 本[ほん] です 。|Some candy and a book.|time|good|Just list them with と. They ask everyone this.
+* 大丈夫[だいじょうぶ] です 。|It's fine.|time|oops|大丈夫です doesn't answer "what?". They need to know what's inside for the label.
 :time
-局員> 何時[なんじ] ごろ=:around が いい です か 。|What time of day would suit?
+局員> 明日[あした] 着[つ]きます=着く 。 何時[なんじ] ごろ=:around が よろしい です か 。|It'll get there tomorrow. What time of day works best?
 ? Your friend's at work in the daytime.
-* 夜[よる] に お願[ねが]いします 。|The evening, please.|stamp|good|
-* 昼[ひる] に お願[ねが]いします 。|The daytime, please.|stamp|oops|昼 is the daytime, when your friend's at work. The evening is 夜.
+* 夜[よる] に お願[ねが]いします 。|In the evening, please.|stamp|good|に marks the time you want. They'll show you a list of time slots to choose from.
+* 昼[ひる] に お願[ねが]いします 。|In the daytime, please.|stamp|oops|昼 is the daytime, when your friend's at work. The evening is 夜.
+* はい 、 お願[ねが]いします 。|Yes, please.|stamp|okay|They asked what time, so yes isn't an answer yet.
+// Tokyo to Osaka, the smallest size, from October 1, 2026. Checked in January 2027.
 :stamp
-局員> 九百円[きゅうひゃくえん]=:900 yen です 。 ほか に 何[なに]か あります=ある か 。|That's 900 yen. Anything else?
+局員> 千九十円[せんきゅうじゅうえん]=:1,090 yen です 。 ほか に 何[なに]か あります=ある か 。|That's 1,090 yen. Anything else?
 ? You need stamps for two postcards.
 * 葉書[はがき] の 切手[きって] を 二枚[にまい]=:two (flat things) ください=:please 。|Two postcard stamps, please.|end|good|Flat things like stamps are counted with 枚, and the number comes after を.
 * 葉書[はがき] の 切手[きって] を 二[ふた]つ ください=:please 。|Two stamps for postcards, please.|end|okay|They'll all understand 二つ. 二枚 just sounds more natural.
 :end
 局員> はい 、 どうぞ 。 ありがとう ございました=:(polite past) 。|Here you go. Thank you!
-@ q-izakaya | quest | いざかやで かんぱい | いざかやで かんぱい | Izakaya with friends | 2 | Izakaya, Koenji, Friday night |
+@ q-izakaya | quest | みんなで かんぱい | みんなで かんぱい | Dinner with friends | 2 | Restaurant, Koenji, Friday night |
 :start
 > Get a table, order, and raise your glass at just the right moment.|
-店員> いらっしゃいませ=:welcome ！ 何名様[なんめいさま]=:how many people (polite) です か 。|Hello! How many of you are there?
+店員> いらっしゃいませ=:welcome ！ 何名様[なんめいさま]=:how many people (polite) です か 。|Hello! How many in your party?
 ? There are four of you.
 * 四人[よにん] です 。|Four of us.|drink|good|People are counted with 人, and 四人 is read よにん.
-* 四名様[よんめいさま]=:four guests (polite) です 。|We are four honoured guests.|drink|okay|様 is for the staff to use about you. If you say it about your own group, it sounds rather grand.
+* 四名様[よんめいさま]=:four guests (polite) です 。|We are four honored guests.|drink|okay|様 is for the staff to use about you. If you say it about your own group, it sounds a little grand.
 * 四[よっ]つ です 。|Four items.|drink|oops|四つ is for counting things.
 :drink
-店員> お飲[の]み物[もの]=:drink (polite) は 何[なに] に しましょう=する か 。|What can I get you to drink?
-? They're all looking at you.
-* とりあえず 、 ビール を 四[よっ]つ お願[ねが]いします 。|Four beers to start with, please.|cheers|good|A great many evenings begin with とりあえず, "for now". 四つ is fine for drinks.
-* 私[わたし] は お茶[ちゃ] で 。|Tea for me, please.|cheers|good|で picks out what you're having. Nobody minds if you don't drink.
-* ビール を くれ=:gimme (rough) 。|Gimme a beer.|cheers|oops|くれ is rough. The staff hear it from drunks.
+店員> お飲[の]み物[もの]=:drink (polite) は 何[なに] に なさいます=なさる か 。|What can I get you to drink?
+? They're all looking at you. Nobody's drinking alcohol tonight.
+* とりあえず 、 ウーロン茶[ちゃ]=:oolong tea を 四[よっ]つ お願[ねが]いします 。|Four oolong teas to start with, please.|cheers|good|A lot of dinners begin with とりあえず, "for now": drinks first, then the food. 四つ is fine for drinks.
+* お酒[さけ] は 飲[の]めない=飲む ので=:because 、 私[わたし] は ジュース で 。|I don't drink, so juice for me, please.|cheers|good|お酒は飲めないので is all the reason anyone needs, at any dinner. で picks out what you're having.
+* お茶[ちゃ] を くれ=:gimme (rough) 。|Gimme some tea.|cheers|oops|くれ is rough, and ruder still to someone who's serving you.
 :cheers
 友達> みんな 、 飲[の]み物[もの] ある ？ せーの=:ready, set …|Everyone got a drink? OK, ready…
 ? Up go the glasses.
 * 乾杯[かんぱい] ！|Cheers!|food|good|Don't take a sip until you've said it.
-* いただきます ！|Bon appétit!|food|okay|いただきます is what you say before you eat. For the first drink together, it's 乾杯.
+* いただきます ！|Let's eat!|food|okay|いただきます is what you say before you eat. When you raise your glasses together, it's 乾杯. Tea and juice count, too.
 :food
-友達> 何[なに] 食[た]べる ？ 食[た]べられない=食べる もの=:thing ある ？|What shall we get? Is there anything you can't eat?
-? You're not keen on raw fish.
-* 生[なま] の 魚[さかな] は ちょっと … 。|I'm not that keen on raw fish…|call|good|Stop after ちょっと. Leaving it unfinished says "not for me" without knocking anyone else's taste.
+友達> 何[なに] 食[た]べる ？ 食[た]べられない=食べる もの=:thing ある ？|What should we get? Is there anything you can't eat?
+? You don't like raw fish much.
+* 生[なま] の 魚[さかな] は ちょっと … 。|Raw fish isn't really my thing…|call|good|Stop after ちょっと. Leaving it unfinished says "not for me" without knocking anyone else's taste.
 * 生[なま] の 魚[さかな] は 嫌[きら]い ！|I hate raw fish!|call|okay|Fine with close friends, but 嫌い is strong. It'll fall flat if someone was just about to order some.
 :call
 > You're ready to order, but there's no one around.|
 ? What do you do?
 * すいません=すみません ！|Excuse me!|bill|good|It's normal to call out. すいません is how people really say すみません.
-* Wait quietly until someone comes.|Wait quietly|bill|oops|Nobody's coming. In an izakaya, the staff wait for you to call them or press the button.
+* Wait quietly until someone comes.|Wait quietly|bill|oops|Nobody's coming. At a busy place like this, the staff wait for you to call them or press the button.
 :bill
-店員> お会計[かいけい]=:the bill は 一緒[いっしょ]=:together で いい です か 。|Is it all right to put it on one bill?
+> Two hours and a lot of food later, you ask for the check.|
+店員> お会計[かいけい]=:the check は ご一緒[いっしょ]=:together (polite) で よろしい です か 。|Will that be all on one check?
 ? You're going to split it later.
-* はい 、 一緒[いっしょ]=:together で お願[ねが]いします 。|Yes, all together, please.|end|good|Friends usually pay in one go, then settle up outside.
+* はい 、 一緒[いっしょ]=:together で お願[ねが]いします 。|Yes, all together, please.|end|good|Friends usually pay in one go, then split it outside.
 * 別々[べつべつ]=:separate で お願[ねが]いします 。|Separately, please.|end|okay|Perfectly polite. But if you're a big group on a busy night, a lot of places can't do it.
 :end
 友達> 一人[ひとり] 三千円[さんぜんえん]=:3,000 yen ね 。 あー=:ah 、 楽[たの]しかった=楽しい ！|That's 3,000 yen each. Ahh, that was fun!
 @ q-karaoke | quest | カラオケに いこう | カラオケに いこう | Karaoke night | 2 | Karaoke, Shibuya |
 :start
-> You've got two hours, three friends and one microphone.|
+> You have two hours, two friends and one microphone.|
 店員> 何名様[なんめいさま]=:how many people (polite) で 、 何時間[なんじかん]=:how many hours です か 。|How many of you, and for how long?
 ? There are three of you, and you'd like two hours.
 * 三人[さんにん] で 、 二時間[にじかん]=:two hours お願[ねが]いします 。|Three of us, for two hours, please.|first|good|三人で is "as a group of three".
-* 二人[ふたり] で 、 三時間[さんじかん]=:three hours お願[ねが]いします 。|Two of us, for three hours, please.|first|oops|You've got the numbers the wrong way round. 人 is for people, 時間 is for hours.
+* 二人[ふたり] で 、 三時間[さんじかん]=:three hours お願[ねが]いします 。|Two of us, for three hours, please.|first|oops|You have the numbers backward. 人 is for people, 時間 is for hours.
 :first
 友達> 誰[だれ] から 歌[うた]う ？|Who's going first?
 ? You'd rather it wasn't you.
 * 先[さき]に=:first, ahead 歌[うた]って=歌う いい よ 。|You can go first if you like.|song|good|〜ていいよ is a friendly "go ahead", so you sound generous, not shy.
-* 私[わたし] は 歌[うた]いません=歌う 。|I shall not sing.|song|okay|Among friends, a formal ません sounds cold, as if you're refusing the whole evening.
+* 私[わたし] は 歌[うた]いません=歌う 。|I will not sing.|song|okay|Among friends, a formal ません sounds cold, like you're refusing the whole evening.
 :song
 友達> 次[つぎ] の 歌[うた] 、 もう 入[い]れた=入れる ？|Have you put your next one in yet?
 ? You haven't.
 * まだ ！ ちょっと 待[ま]って=待つ 。|Not yet! Give me a second.|praise|good|もう asks if you've done it already. まだ says "not yet".
-* もう ！|Honestly!|praise|oops|On its own, もう！ sounds like "oh, for goodness' sake!" What you want is まだ.
+* もう ！|Honestly!|praise|oops|On its own, もう！ sounds like "oh, come on!" What you want is まだ.
 :praise
 > Your friend sings with a lot of feeling and very few of the right notes.|
 ? What do you say?
@@ -91,7 +88,7 @@
 * 下手[へた] だ ね 。|You're terrible at this.|phone|oops|Only for a very old friend, and only if you're singing next.
 :phone
 > The phone on the wall rings.|
-店員> あと=:remaining, another 十分[じゅっぷん]=:ten minutes です 。 どう しましょう=する か 。|You've got ten minutes left. What would you like to do?
+店員> あと=:remaining, another 十分[じゅっぷん]=:ten minutes です 。 どう しましょう=する か 。|You have ten minutes left. What would you like to do?
 ? What do you say?
 * あと=:remaining, another 三十分[さんじゅっぷん]=:thirty minutes お願[ねが]いします 。|Another half an hour, please.|end|good|あと + a length of time is "that much more".
 * もう 出[で]ます=出る 。|We're just leaving.|end|good|もう with ます is "now", as in "we're off now".
@@ -104,20 +101,21 @@
 ? It is.
 * はい 。 どう したら=する いい です か 。|Yes. What do I do?|towel|good|どうしたらいいですか asks someone to show you the ropes. People love to help with this one.
 * うん=:yeah 、 初[はじ]めて 。|Yep, first time.|towel|okay|うん is for friends. Chiyo's older than you, and you've only just met.
+// The top price for adults in Tokyo since August 1, 2026. Checked in January 2027.
 :towel
-千代> 五百五十円[ごひゃくごじゅうえん]=:550 yen です 。 タオル=:towel は あります=ある か 。|That's 550 yen. Have you got a towel?
-? You haven't.
+千代> 六百円[ろっぴゃくえん]=:600 yen です 。 タオル=:towel は あります=ある か 。|That's 600 yen. Do you have a towel?
+? You don't.
 * タオル=:towel を 貸[か]して=貸す ください=:please 。|Could you lend me a towel, please?|wash|good|貸す is to lend and 借りる is to borrow. You're asking Chiyo to do the lending.
 * タオル=:towel を 借[か]りて=借りる ください=:please 。|Could you borrow a towel, please?|wash|oops|That asks Chiyo to borrow one. You need 貸してください.
 :wash
-> You're in the bathing room. There's a stool, a tap and a big steaming bath.|
+> You're in the bathing room. There's a stool, a faucet and a big steaming bath.|
 ? What do you do first?
-* 体[からだ] を 洗[あら]います=洗う 。|Have a wash.|small|good|Everyone shares the water, so you get in clean and rinsed.
+* 体[からだ] を 洗[あら]います=洗う 。|Wash yourself.|small|good|Everyone shares the water, so you get in clean and rinsed.
 * お風呂[ふろ] に 入[はい]ります=入る 。|Get in the bath.|small|oops|Every head turns. Wash first: 先に体を洗います.
 :small
-お客さん> タオル=:towel は お湯[ゆ] の 中[なか] に 入[い]れないで=入れる ね 。|Don't let your towel go in the water, will you?
+お客さん> タオル=:towel は お湯[ゆ] の 中[なか] に 入[い]れないで=入れる ね 。|Don't let your towel go in the water, OK?
 ? Where do you put your little towel?
-* 頭[あたま] の 上[うえ]|On your head|hot|good|Fold it up and pop it on your head, and it'll stay out of the water.
+* 頭[あたま] の 上[うえ]|On your head|hot|good|Fold it up and put it on your head, and it'll stay out of the water.
 * お湯[ゆ] の 中[なか]|In the water|hot|oops|入れないで is "don't put it in".
 :hot
 お客さん> 熱[あつ]い でしょう=:surely; right? 。|Hot, isn't it?
@@ -127,61 +125,61 @@
 :end
 千代> どう でした か 。|How was it?
 ? You feel wonderful.
-* いい お湯[ゆ] でした 。|That was a lovely bath.|bye|good|It's what everyone says after a good bath. It'll make her day.
+* いい お湯[ゆ] でした 。|That was a wonderful bath.|bye|good|It's what everyone says after a good bath. It'll make her day.
 * おいしかった=おいしい です 。|It was delicious.|bye|oops|おいしい is for food and drink. For a bath, it's いいお湯でした.
 :bye
 千代> また 来[き]て=来る ください=:please 。 ボス=:Boss (the cat) も 待[ま]って=待つ います=いる よ 。|Come back soon! Boss will be waiting for you, too.
 @ q-ward | quest | 引っ越しの届け | ひっこしの とどけ | Register your new address | 3 | Suginami Ward Office |
 :start
 > You've just moved here from another city. Time to make it official.|
-案内の人> おはよう=:good morning ございます 。 今日[きょう] は どう されました=する か 。|Good morning. How can I help you today?
+案内の人> おはよう=:good morning ございます 。 今日[きょう] は どの ような=:what kind of ご用件[ようけん]=:business (polite) です か 。|Good morning. What brings you here today?
 ? Say why you're here.
 * 引[ひ]っ越[こ]して=引っ越す 来[き]た=来る ので=:because 、 住所[じゅうしょ] の 手続[てつづ]き を したい=する ん=:(explaining) です が=:but 。|I've just moved here, and I need to register my address.|ticket|good|ので gives your reason softly, and んですが leaves it to them to guide you.
-* 引[ひ]っ越[こ]しました=引っ越す 。|I've moved house.|ticket|okay|True, but they still have to ask what you need.
-* 住所[じゅうしょ] を 変[か]えろ=変える 。|Change my address. Now.|ticket|oops|変えろ is a bare command, the sort you hear in films.
+* 引[ひ]っ越[こ]しました=引っ越す 。|I've moved.|ticket|okay|True, but they still have to ask what you need.
+* 住所[じゅうしょ] を 変[か]えろ=変える 。|Change my address. Now.|ticket|oops|変えろ is a bare command, the sort you hear in movies.
 :ticket
 案内の人> 転入届[てんにゅうとどけ]=:moving-in notification です ね 。 番号[ばんごう] の 紙[かみ] を 取[と]って=取る 、 三番[さんばん]=:number three の 前[まえ] で 待[ま]って=待つ ください=:please 。|Ah, you need to register a move. Take a number, please, and wait by window three.
 ? What do you do first?
 * 番号[ばんごう] の 紙[かみ] を 取[と]る 。|Take a number.|card|good|The て-form puts things in order: first 取って, then 待って.
-* 三番[さんばん]=:number three の 人[ひと] に 話[はな]す 。|Speak to the person at window three.|card|oops|Nobody's going to call you if you haven't got a number. 取って comes first.
+* 三番[さんばん]=:number three の 人[ひと] に 話[はな]す 。|Speak to the person at window three.|card|oops|Nobody's going to call you if you don't have a number. 取って comes first.
 :card
-窓口の人> 本人確認[ほんにんかくにん]=:proof of identity が できる もの=:thing は あります=ある か 。|Have you got any proof of identity?
-? You've got your residence card.
+窓口の人> 本人確認[ほんにんかくにん]=:proof of identity が できる もの=:thing は あります=ある か 。|Do you have any proof of identity?
+? You have your residence card.
 * 在留[ざいりゅう]カード=:residence card で いい です か 。|Is a residence card all right?|when|good|〜でいいですか checks that something will do. It's useful at any counter.
 * はい 、 本人[ほんにん]=:the person in question です 。|Yes, it's really me.|when|okay|They believe you. But they still need to see a card.
 :when
 窓口の人> いつ 引[ひ]っ越[こ]されました=引っ越す か 。|And when did you move?
 ? It was last Monday.
 * 先週[せんしゅう] の 月曜日[げつようび] です 。|Last Monday.|wait|good|引っ越されました is honorific, because it's about you. A plain です is all you need.
-* 先週[せんしゅう] の 月曜日[げつようび] に 引[ひ]っ越[こ]されました=引っ越す 。|I graciously moved last Monday.|wait|oops|Echo their verb, and you're honouring yourself. When it's about you, say 引っ越しました.
+* 先週[せんしゅう] の 月曜日[げつようび] に 引[ひ]っ越[こ]されました=引っ越す 。|I graciously moved last Monday.|wait|oops|Echo their verb, and you're honoring yourself. When it's about you, say 引っ越しました.
 :wait
-窓口の人> お名前[なまえ]=名前 を お呼[よ]び=呼ぶ します=する ので=:because 、 座[すわ]って=座る お待[ま]ち=待つ ください=:please 。|Please take a seat, and we'll call your name.
-> Forty minutes later, they call your name.|
+窓口の人> 番号[ばんごう] で お呼[よ]び=呼ぶ します=する ので=:because 、 座[すわ]って=座る お待[ま]ち=待つ ください=:please 。|Please take a seat, and we'll call your number.
+> Forty minutes later, they call your number.|
 ? What do you say?
 * はい ！|Here!|end|good|One clear はい as you stand up will do it.
-* ちょっと 待[ま]って=待つ 。|Hang on.|end|oops|They'll move on to the next person. And a casual 待って doesn't suit a counter anyway.
+* ちょっと 待[ま]って=待つ 。|Wait a sec.|end|oops|They'll move on to the next person. And a casual 待って doesn't suit a counter anyway.
 :end
-窓口の人> これ で 終[お]わり です 。 お疲[つか]れ様[さま]=:thanks for your hard work でした 。|That's you all done. Thanks for waiting.
+窓口の人> これ で 終[お]わり です 。 お疲[つか]れ様[さま]=:thanks for your hard work でした 。|You're all done. Thanks for waiting.
 @ q-salon | quest | 髪を切る | かみを きる | Get a haircut | 3 | Hair salon, Shimokitazawa |
 :start
 > Come out with the haircut you wanted.|
-美容師> こんにちは 。 お名前[なまえ]=名前 を お願[ねが]いします 。|Hello! Can I take your name?
-? You've booked for three o'clock.
-* 三時[さんじ]=:three o'clock に 予約[よやく] した=する リー=:Lee (a name) です 。|It's Lee. I've got a three o'clock booking.|style|good|You can put a whole phrase in front of a name: 三時に予約した + リー.
-* リー=:Lee (a name) さん=:Mr or Ms です 。|I'm the honourable Lee.|style|oops|さん is for other people. Never use it about yourself.
+美容師> こんにちは 。 お名前[なまえ]=名前 を お願[ねが]いします 。|Hello! Can I get your name?
+? You have a three o'clock appointment.
+* 三時[さんじ]=:three o'clock に 予約[よやく] した=する リー=:Lee (a name) です 。|It's Lee. I have a three o'clock appointment.|style|good|You can put a whole phrase in front of a name: 三時に予約した + リー.
+* リー=:Lee (a name) さん=:Mr or Ms です 。|I'm the honorable Lee.|style|oops|さん is for other people. Never use it about yourself.
 :style
 美容師> 今日[きょう] は どう しましょう=する か 。|So, what are we doing today?
 ? You just want a little off.
-* 二[に]センチ=:two centimetres ぐらい=:about 切[き]って=切る ください=:please 。|About two centimetres off, please.|front|good|If you want to play it safe, give them a number.
+* 二[に]センチ=:two centimeters ぐらい=:about 切[き]って=切る ください=:please 。|About two centimeters off, please.|front|good|If you want to play it safe, give them a number.
 * 短[みじか]く=短い して=する ください=:please 。|Can you cut it short?|front|okay|Good grammar, but you've left it to the stylist to decide how short.
 * 髪[かみ] を 切[き]りました=切る 。|I cut my hair.|front|oops|That says it's already done. To ask for it, say 切ってください.
 :front
-美容師> 前髪[まえがみ]=:fringe, bangs は どう します=する か 。|And what about your fringe?
+美容師> 前髪[まえがみ]=:bangs は どう します=する か 。|And what about your bangs?
 ? You want it left alone.
 * このまま=:just as it is で お願[ねが]いします 。|Leave it as it is, please.|itch|good|このまま is "just as it is now".
 * 大丈夫[だいじょうぶ] です 。|It's fine.|itch|okay|Fine to cut it, or fine to leave it? 大丈夫 isn't clear, and here it really matters.
 :itch
-> You're lying back, having your hair washed.|
+> You're lying back, getting your hair washed.|
 美容師> かゆい 所[ところ] は ありません=ある か 。|Are you itchy anywhere?
 ? They ask everybody this.
 * 大丈夫[だいじょうぶ] です 。|No, I'm fine.|mirror|good|This time, 大丈夫 is perfect. They always ask, and that's what everyone always says.
@@ -191,27 +189,27 @@
 ? You look in the mirror.
 * いい 感[かん]じ です 。 ありがとう ございます 。|I love it. Thank you!|end|good|感じ picks up the stylist's own word. いい感じ is relaxed and warm.
 * もう 少[すこ]し 短[みじか]く=短い できます=できる か 。|Could you go a little shorter?|end|good|できますか just asks if it's possible, so it never sounds like a complaint.
-* まあまあ です 。|It's all right, I suppose.|end|oops|まあまあ sounds a bit disappointed. The stylist will worry about it all day.
+* まあまあ です 。|It's all right, I guess.|end|oops|まあまあ sounds a bit disappointed. The stylist will worry about it all day.
 :end
-美容師> お疲[つか]れ様[さま]=:thanks for your hard work でした 。 とても いい です よ 。|There, all done. It really suits you.
+美容師> お疲[つか]れ様[さま]=:thanks for your hard work でした 。 とても お似合[にあ]い=:a good match です よ 。|There, all done. It looks great on you.
 @ q-doctor | quest | 病院へ行く | びょういんへ いく | See a doctor | 3 | Clinic, Ogikubo |
 :start
-> You've got a sore throat and a temperature. Go and get some medicine.|
-受付の人> こんにちは 。 初[はじ]めて です か 。|Hello. Have you been here before?
-? You haven't. You hand over your proof of health insurance.
-* はい 、 初[はじ]めて です 。 これ を お願[ねが]いします 。|No, it's my first time. Here's my card.|fever|good|You can say これをお願いします whenever you hand something over.
+> You have a sore throat and a fever. Go and get some medicine.|
+受付の人> こんにちは 。 初[はじ]めて です か 。|Hello. Is this your first visit?
+? It is. You hand over your proof of health insurance.
+* はい 、 初[はじ]めて です 。 これ を お願[ねが]いします 。|Yes, it's my first time. Here's my card.|fever|good|You can say これをお願いします whenever you hand something over.
 * はい 、 初[はじ]めまして=:how do you do 。|Yes, how do you do?|fever|oops|初めまして is for meeting people. "For the first time" is 初めて.
 :fever
-受付の人> 熱[ねつ] は あります=ある か 。|Have you got a temperature?
+受付の人> 熱[ねつ] は あります=ある か 。|Do you have a fever?
 ? It's 38.2.
 * はい 、 三十八度二分[さんじゅうはちどにぶ]=:38.2 degrees です 。|Yes, it's 38.2.|doctor|good|For the decimal, say 分, read ぶ: さんじゅうはちど にぶ.
-* はい 、 とても 暑[あつ]い です 。|Yes, it's boiling out.|doctor|oops|暑い is for hot weather. If you've got a temperature, it's 熱があります.
+* はい 、 とても 暑[あつ]い です 。|Yes, it's really hot out.|doctor|oops|暑い is for hot weather. If you have a fever, it's 熱があります.
 :doctor
 医者> 今日[きょう] は どう しました=する か 。|So, what's the trouble?
 ? Your throat's been sore since yesterday.
 * 昨日[きのう] から 喉[のど] が 痛[いた]い ん=:(explaining) です 。|I've had a sore throat since yesterday.|eat|good|んです fits because you're explaining why you've come.
-* 喉[のど] が 悪[わる]い です 。|I've got a bad throat.|eat|okay|They'll understand, but 悪い sounds like something you've had for years. If it hurts, it's 痛い.
-* 昨日[きのう] まで 喉[のど] が 痛[いた]かった=痛い です 。|I had a sore throat until yesterday.|eat|oops|まで is "until", so it sounds as if you're better now. から is "since".
+* 喉[のど] が 悪[わる]い です 。|I have a bad throat.|eat|okay|They'll understand, but 悪い sounds like something you've had for years. If it hurts, it's 痛い.
+* 昨日[きのう] まで 喉[のど] が 痛[いた]かった=痛い です 。|I had a sore throat until yesterday.|eat|oops|まで is "until", so it sounds like you're better now. から is "since".
 :eat
 医者> ご飯[はん] は 食[た]べられます=食べる か 。|Are you managing to eat?
 ? Only a little.
@@ -223,27 +221,27 @@
 * ご飯[はん] の 後[あと]|After meals|end|good|In Japanese you 飲む medicine, even when it's a tablet.
 * ご飯[はん] の 前[まえ]|Before meals|end|oops|後 is after, 前 is before.
 :end
-医者> お大事[だいじ]に=:take care, get well 。|Look after yourself.
+医者> お大事[だいじ]に=:take care, get well 。|Take care of yourself.
 ? What do you say on your way out?
 * ありがとう ございました=:(polite past) 。|Thank you, doctor.|bye|good|It's in the past tense because the thing you're thankful for is over.
-* お大事[だいじ]に=:take care, get well 。|Get well soon.|bye|oops|You've just told the doctor to get well. It's only said to the person who's ill.
+* お大事[だいじ]に=:take care, get well 。|Get well soon.|bye|oops|You've just told the doctor to get well. It's only said to the person who's sick.
 :bye
 受付の人> お大事[だいじ]に=:take care, get well 。|Get well soon.
-@ q-redeliver | quest | 不在票が入っていた | ふざいひょうが はいって いた | The parcel you missed | 3 | Your flat, Asagaya |
+@ q-redeliver | quest | 不在票が入っていた | ふざいひょうが はいって いた | The package you missed | 3 | Your apartment, Asagaya |
 :start
-> You've missed a delivery, and there's a slip in your letterbox. Ring the driver.|
+> You've missed a delivery, and there's a slip in your mailbox. Call the driver.|
 運転手> はい 、 配達[はいたつ]=:delivery 担当[たんとう]=:person in charge の 山田[やまだ]=:Yamada (a name) です 。|Hello, Yamada here, the driver.
 ? Say why you're calling.
-* 不在票[ふざいひょう]=:missed-delivery slip が 入[はい]って=入る いた=いる ん=:(explaining) です が=:but 。|Hi, I've had a missed-delivery slip.|number|good|You don't have to ask for anything. んですが tells the driver the rest.
-* 荷物[にもつ] は どこ です か 。|Where's my parcel?|number|okay|Fair enough, but as an opening line it sounds like an accusation.
+* 不在票[ふざいひょう]=:missed-delivery slip が 入[はい]って=入る いた=いる ん=:(explaining) です が=:but 。|Hi, I got a missed-delivery slip.|number|good|You don't have to ask for anything. んですが tells the driver the rest.
+* 荷物[にもつ] は どこ です か 。|Where's my package?|number|okay|Fair enough, but as an opening line it sounds like an accusation.
 * もしもし 、 元気[げんき] ？|Hey, how's it going?|number|oops|元気？ is for friends. The driver's wondering who on earth you are.
 :number
-運転手> すみません 。 紙[かみ] の 番号[ばんごう] を お願[ねが]いします 。|Sorry I missed you. Could you give me the number on the slip?
+運転手> すみません 。 不在票[ふざいひょう]=:missed-delivery slip の 番号[ばんごう] を お願[ねが]いします 。|Sorry I missed you. Could you give me the number on the slip?
 ? It ends in 037.
 * ゼロ 、 三[さん] 、 七[なな] です 。|Zero, three, seven.|today|good|Read long numbers one digit at a time.
-* 三十七[さんじゅうなな]=:thirty-seven です 。|Thirty-seven.|today|oops|The zero's gone missing, and your parcel might be next.
+* 三十七[さんじゅうなな]=:thirty-seven です 。|Thirty-seven.|today|oops|The zero's gone missing, and your package might be next.
 :today
-運転手> 今日[きょう] の 夜[よる] で いい です か 。|Is tonight any good?
+運転手> 今日[きょう] の 夜[よる] で いい です か 。|Does tonight work for you?
 ? You're out tonight.
 * 今日[きょう] は ちょっと … 。 明日[あした] の 夜[よる] は どう です か 。|Tonight's a bit tricky… How about tomorrow night?|slot|good|A soft no, then another suggestion. It'll get you through any appointment.
 * いいえ 。|No.|slot|okay|Clear enough, but now the driver has to guess when you're free.
@@ -254,10 +252,10 @@
 * 七時[しちじ] に 来[き]て=来る ください=:please ね 。|Come at seven, please.|door|okay|The driver said some time between seven and nine, not seven on the dot.
 :door
 > The next evening, the doorbell rings.|
-運転手> お荷物[にもつ]=:parcel (polite) です 。 ここ に サイン を お願[ねが]いします 。|Parcel for you! Could you sign here?
+運転手> お荷物[にもつ]=:package (polite) です 。 ここ に サイン を お願[ねが]いします 。|Package for you! Could you sign here?
 ? What do you say?
 * はい 。 ありがとう ございます 。|Sure. Thanks!|end|good|Here, サイン is a signature.
-* えっ=:what? 、 サイン ？ 私[わたし] は 有名[ゆうめい] じゃない=:is not です よ 。|What, my autograph? But I'm not famous.|end|okay|サイン can be an autograph too, so the joke works. But the driver's got forty more parcels to deliver.
+* えっ=:what? 、 サイン ？ 私[わたし] は 有名[ゆうめい] じゃない=:is not です よ 。|What, my autograph? But I'm not famous.|end|okay|サイン can be an autograph too, so the joke works. But the driver has forty more packages to deliver.
 :end
 運転手> ありがとう ございました=:(polite past) ！|Thank you!
 @ q-phone | quest | 携帯を落とした | けいたいを おとした | The lost phone | 3 | Police box, Shinjuku |
@@ -265,9 +263,9 @@
 > You've lost your phone. Luckily, there's a police box right here.|
 警官> どう しました=する か 。|What's the matter?
 ? Tell the officer.
-* 携帯電話[けいたいでんわ]=:mobile phone を 落[お]として=落とす しまった=:to end up (doing) ん=:(explaining) です が=:but … 。|I think I've dropped my phone somewhere…|where|good|〜てしまった adds "and I wish I hadn't".
-* 携帯電話[けいたいでんわ]=:mobile phone が 落[お]ちました=落ちる 。|A phone fell.|where|okay|落ちる is what the phone did. 落とす is what you did, so that's the one for losing things.
-* 携帯電話[けいたいでんわ]=:mobile phone を 捨[す]てました=捨てる 。|I threw my phone away.|where|oops|捨てる is to throw something away on purpose.
+* 携帯電話[けいたいでんわ]=:cell phone を 落[お]として=落とす しまった=:to end up (doing) ん=:(explaining) です が=:but … 。|I think I've dropped my phone somewhere…|where|good|〜てしまった adds "and I wish I hadn't".
+* 携帯電話[けいたいでんわ]=:cell phone が 落[お]ちました=落ちる 。|A phone fell.|where|okay|落ちる is what the phone did. 落とす is what you did, so that's the one for losing things.
+* 携帯電話[けいたいでんわ]=:cell phone を 捨[す]てました=捨てる 。|I threw my phone away.|where|oops|捨てる is to throw something away on purpose.
 :where
 警官> どこ で 落[お]とした=落とす か=:whether 分[わ]かります=分かる か 。|Any idea where you dropped it?
 ? Probably somewhere between the station and here.
@@ -281,34 +279,34 @@
 :what
 警官> どんな 電話[でんわ] です か 。|What does it look like?
 ? It's black, with a cat sticker on the back.
-* 黒[くろ]くて=黒い 、 後[うし]ろ に 猫[ねこ] の シール=:sticker が 貼[は]って=貼る あります=ある 。|It's black, with a cat sticker on the back.|contact|good|くて joins the two descriptions. 貼ってある tells them that somebody has put a sticker there.
+* 黒[くろ]くて=黒い 、 裏[うら] に 猫[ねこ] の シール=:sticker が 貼[は]って=貼る あります=ある 。|It's black, with a cat sticker on the back.|contact|good|くて joins the two descriptions. 貼ってある tells them that somebody has put a sticker there.
 * 黒[くろ]い と 猫[ねこ] です 。|It's a black and a cat.|contact|oops|と joins nouns. To join on an adjective, use くて.
 :contact
-警官> 見[み]つかったら=見つかる 、 電話[でんわ] します=する 。 ここ に 番号[ばんごう] を 書[か]いて=書く ください=:please 。|If it turns up, I'll give you a ring. Could you write your number here?
-? Hang on a second…
+警官> 見[み]つかったら=見つかる 、 電話[でんわ] します=する 。 ここ に 番号[ばんごう] を 書[か]いて=書く ください=:please 。|If it turns up, I'll give you a call. Could you write your number here?
+? Wait a second…
 * あの=:um 、 その 電話[でんわ] を 無[な]くした=無くす ん=:(explaining) です … 。|Um, that's the phone I've lost…|end|good|あの is a gentle way in when you need to point something out.
-* はい 、 分[わ]かりました=分かる 。|Yes, of course.|end|okay|Very polite. But which phone's going to ring?
+* はい 、 分[わ]かりました=分かる 。|Yes, of course.|end|okay|Very polite. But which phone is going to ring?
 :end
-警官> … あ 。 そう です ね 。|…Oh. Good point.
+警官> … あ 。 そう です ね 。|…Oh. Right, of course.
 > 女[おんな] の 人[ひと] が 入[はい]って=入る 来[き]ました=来る 。 手[て] に 、 猫[ねこ] の シール=:sticker の 電話[でんわ] を 持[も]って=持つ います=いる 。|A woman came in. In her hand was a phone with a cat sticker on it.
 女の人> すみません 、 これ 、 拾[ひろ]った=拾う ん=:(explaining) です けど=:but 。|Excuse me, I've just found this.
 ? It's yours!
 * 私[わたし] の です ！ 本当[ほんとう] に ありがとう ございます 。|That's mine! Thank you so, so much!|bye|good|本当に turns an everyday thank-you into a heartfelt one.
-* どうも 。|Cheers.|bye|okay|Fine when someone holds a door for you. This deserves a bit more.
+* どうも 。|Thanks.|bye|okay|Fine when someone holds a door for you. This deserves a bit more.
 :bye
 警官> よかった=いい です ね 。|Well, there you go!
-@ q-return | quest | 返品したい | へんぴんしたい | Take it back to the shop | 3 | Electronics shop, Ikebukuro |
+@ q-return | quest | 返品したい | へんぴんしたい | Take it back to the store | 3 | Electronics shop, Ikebukuro |
 :start
 > You bought a kettle yesterday, and it doesn't work.|
 ? You find someone who works there.
-* すみません 、 昨日[きのう] 買[か]った=買う もの=:thing が 壊[こわ]れて=壊れる いた=いる ん=:(explaining) です が=:but … 。|Excuse me, I bought this yesterday, and it turns out it's broken…|receipt|good|It says what's wrong and stops there. They'll apologise and take it from here.
+* すみません 、 昨日[きのう] 買[か]った=買う もの=:thing が 壊[こわ]れて=壊れる いた=いる ん=:(explaining) です が=:but … 。|Excuse me, I bought this yesterday, and it turns out it's broken…|receipt|good|It says what's wrong and stops there. They'll apologize and take it from here.
 * これ 、 壊[こわ]れてる=壊れる よ ！|This thing's broken!|receipt|okay|True, but why start a fight? You'll get better service if you stay calm.
 * これ を 壊[こわ]しました=壊す 。|I broke this.|receipt|oops|壊す is to break something. If it broke all by itself, it's 壊れる.
 :receipt
-店員> 申[もう]し訳[わけ]ございません 。 レシート=:receipt は お持[も]ち=持つ です か 。|I'm so sorry about that. Have you got the receipt?
-? You have.
+店員> 申[もう]し訳[わけ]ございません 。 レシート=:receipt は お持[も]ち=持つ です か 。|I'm so sorry about that. Do you have the receipt?
+? You do.
 * はい 、 これ です 。|Yes, here you go.|use|good|
-* はい 、 お持[も]ち=持つ です 。|Yes, I do graciously have it.|use|oops|お持ちです is for honouring somebody else. When it's you, say 持っています or これです.
+* はい 、 お持[も]ち=持つ です 。|Yes, I do graciously have it.|use|oops|お持ちです is for honoring somebody else. When it's you, say 持っています or これです.
 :use
 店員> もう お使[つか]い=使う に なりました=なる か 。|Have you used it at all?
 ? You've tried it once.
@@ -318,47 +316,47 @@
 店員> 交換[こうかん] と 返金[へんきん]=:refund 、 どちら が よろしい です か 。|Would you prefer an exchange or a refund?
 ? You want your money back.
 * 返金[へんきん]=:refund で お願[ねが]いします 。|A refund, please.|card|good|返 is "give back", as in 返す, and 金 is money.
-* 交換[こうかん] で お願[ねが]いします 。|An exchange, please.|card|oops|交換 is an exchange, so you're going home with another kettle.
-* どちらでも=:either one いい です 。|I don't mind.|card|okay|Easygoing, but they'll probably go for the exchange.
+* 交換[こうかん] で お願[ねが]いします 。|An exchange, please.|card|oops|交換 is an exchange, and that would send you home with another kettle. To get your money back, it's 返金.
+* どちらでも=:either one いい です 。|Either one is fine.|card|okay|Easygoing, but they may well go for the exchange. If you want your money back, say 返金.
 :card
 店員> カード に お金[かね] が 戻[もど]る まで 、 一週間[いっしゅうかん] ぐらい=:about かかります=:to take (time) 。 よろしい です か 。|It'll take about a week for the money to go back onto your card. Is that all right?
 ? That's fine with you.
 * はい 、 大丈夫[だいじょうぶ] です 。|Yes, that's fine.|end|good|
 * はい 、 よろしい です 。|Yes, you may.|end|oops|よろしいですか is a polite question. But answer with よろしい, and you sound like a king giving his permission.
 :end
-店員> 本当[ほんとう] に 申[もう]し訳[わけ]ございません でした 。|Again, we're terribly sorry.
-@ q-flat | quest | 部屋を見に行く | へやを みに いく | View a flat | 4 | Estate agent, Nakano |
+店員> 本当[ほんとう] に 申[もう]し訳[わけ]ございません でした 。|Again, we're very sorry.
+@ q-flat | quest | 部屋を見に行く | へやを みに いく | Look at an apartment | 4 | Real estate agent, Nakano |
 :start
-> Find a flat, ask the right questions, and don't sign too soon.|
-不動産屋> どんな お部屋[へや]=部屋 を 探[さが]して=探す います=いる か 。|What sort of place are you looking for?
+> Find an apartment, ask the right questions, and don't sign too soon.|
+不動産屋> どんな お部屋[へや]=部屋 を お探[さが]し=探す です か 。|What sort of place are you looking for?
 ? Near a station, for up to 70,000 yen.
 * 駅[えき] から 近[ちか]くて=近い 、 七万円[ななまんえん]=:70,000 yen 以下[いか] の 部屋[へや] を 探[さが]して=探す います=いる 。|I'm looking for somewhere near a station, for 70,000 yen or less.|view|good|All your conditions stack up in front of 部屋, so the agent gets everything in one go.
-* 安[やす]い 部屋[へや] 。|Cheap flat.|view|okay|They'll understand, but a noun on its own sounds abrupt. And "cheap" means something different to everyone.
+* 安[やす]い 部屋[へや] 。|Cheap apartment.|view|okay|They'll understand, but a noun on its own sounds abrupt. And "cheap" means something different to everyone.
 :view
-不動産屋> こちら です 。 駅[えき] から 歩[ある]いて=歩く 八分[はっぷん]=:eight minutes 、 三十年[さんじゅうねん]=:thirty years 前[まえ] の 建物[たてもの] です 。|Here we are. It's eight minutes' walk from the station, and the building's thirty years old.
+不動産屋> こちら です 。 駅[えき] から 歩[ある]いて=歩く 八分[はっぷん]=:eight minutes 、 築[ちく]三十年[さんじゅうねん]=:built thirty years ago です 。|Here we are. It's an eight-minute walk from the station, and the building's thirty years old.
 ? What have you found out?
-* Eight minutes from the station, thirty years old|Eight minutes, thirty years|noise|good|分 is for minutes, and 年 is for years.
-* Thirty minutes from the station, eight years old|Thirty minutes, eight years|noise|oops|八分 is how long the walk takes. 三十年前 is when it was built.
+* Eight minutes from the station, thirty years old|Eight minutes, thirty years|noise|good|分 is for minutes, and 年 is for years. 築 tells you a building's age.
+* Thirty minutes from the station, eight years old|Thirty minutes, eight years|noise|oops|八分 is how long the walk takes. 築三十年 is how old the building is.
 :noise
 > The window looks straight out over the railway line.|
 ? Ask about the noise.
 * 夜[よる] は 静[しず]か です か 。 電車[でんしゃ] の 音[おと] が 少[すこ]し 気[き]になる ん=:(explaining) です が=:but 。|Is it quiet at night? I'm a little worried about the trains.|money|good|気になる is "it's on my mind". You're bringing up the problem without running the place down.
 * うるさい 部屋[へや] です ね 。|It's noisy, isn't it?|money|oops|That kills the conversation, and you still don't know what it's like at night.
 :money
-不動産屋> 夜中[よなか]=:middle of the night は 電車[でんしゃ] が ない ので=:because 、 静[しず]か です 。 敷金[しききん]=:deposit は 一[いっ]か月分[げつぶん]=:one month's worth 、 礼金[れいきん]=:key money は ありません=ある 。|There are no trains in the small hours, so it's quiet. It's one month's deposit, and there's no key money.
+不動産屋> 夜中[よなか]=:middle of the night は 電車[でんしゃ] が ない ので=:because 、 静[しず]か です 。 敷金[しききん]=:deposit は 一[いっ]か月分[げつぶん]=:one month's worth 、 礼金[れいきん]=:key money は ありません=ある 。|There are no trains in the middle of the night, so it's quiet. It's one month's deposit, and there's no key money.
 ? What do you have to pay?
 * One month's deposit, which you may get back|Deposit only|price|good|敷金 is a deposit. 礼金 is a gift to the landlord, and you'll never see it again.
-* One month's key money, which you won't get back|Key money only|price|oops|It's the other way round. 敷金 is the one you may get back, and there's no 礼金 here.
+* One month's key money, which you won't get back|Key money only|price|oops|It's the other way around. 敷金 is the one you may get back, and there's no 礼金 here.
 :price
 ? You'd like it to be a bit cheaper.
-* お家賃[やちん]=:rent の 相談[そうだん] は できます=できる か 。|Is there any room for manoeuvre on the rent?|decide|good|相談 makes it a friendly chat instead of haggling. It's the word the agents use, too.
+* お家賃[やちん]=:rent の 相談[そうだん] は できます=できる か 。|Is there any flexibility on the rent?|decide|good|相談 makes it a friendly chat instead of haggling. It's the word the agents use, too.
 * もっと 安[やす]く=安い して=する 。|Knock some money off.|decide|oops|It's a blunt order, and landlords can choose their tenants.
 :decide
 不動産屋> 大家[おおや]さん=:landlord に 聞[き]いて=聞く みます=:to try (doing) 。 この お部屋[へや]=部屋 は 人気[にんき]=:popularity が あります=ある が=:but 、 どう しましょう=する か 。|I'll have a word with the landlord. There's a lot of interest in this one, though. What would you like to do?
 ? What do you say?
 * 一日[いちにち]=:one day 考[かんが]えて=考える も いい です か 。|Could I have a day to think it over?|wait|good|Setting yourself a clear deadline shows you're serious.
 * 考[かんが]えて=考える おきます=:to do in advance, leave 。|I'll think about it.|wait|okay|If you don't say when, it often sounds like a polite no. The agent may offer it to someone else.
-* ここ に 決[き]めます=決める 。|I'll take it!|sign|good|に marks the thing you've settled on.
+* ここ に 決[き]めます=決める 。|I'll take it!|sign|okay|に marks the thing you've settled on. But the agent hasn't asked the landlord about the rent yet, so you're deciding too soon.
 :wait
 不動産屋> 分[わ]かりました=分かる 。 お電話[でんわ]=電話 を お待[ま]ち=待つ して=する います=いる 。|Of course. I'll wait to hear from you.
 -> end
@@ -373,7 +371,7 @@
 部長> 今日[きょう] から 一緒[いっしょ]に 働[はたら]く リー=:Lee (a name) さん=:Mr or Ms です 。 一言[ひとこと]=:a few words お願[ねが]いします 。|This is Lee, who's joining us today. Would you like to say a few words?
 ? Everyone's looking at you.
 * リー=:Lee (a name) です 。 今日[きょう] から お世話[せわ]になります=:I'll be in your care 。 よろしく=よろしい お願[ねが]いします 。|Hello, I'm Lee, and I'm starting today. I'm looking forward to working with you all.|help|good|Your name, お世話になります, よろしくお願いします. Short and standard is just right.
-* リー=:Lee (a name) さん=:Mr or Ms です 。 よろしく=よろしい 。|I'm the honourable Lee. Hi.|help|oops|Don't use さん about yourself. And よろしく on its own is too casual for your first morning.
+* リー=:Lee (a name) さん=:Mr or Ms です 。 よろしく=よろしい 。|I'm the honorable Lee. Hi.|help|oops|Don't use さん about yourself. And よろしく on its own is too casual for your first morning.
 :help
 先輩> 分[わ]からない=分かる こと=:thing, fact が あったら=ある 、 何[なん]でも=:anything 聞[き]いて=聞く ください=:please ね 。|If there's anything you're not sure about, just ask.
 ? What do you say?
@@ -383,15 +381,15 @@
 部長> この 資料[しりょう] 、 三時[さんじ]=:three o'clock まで に できます=できる か 。|Could you get this done by three?
 ? You can do that.
 * はい 、 分[わ]かりました=分かる 。|Yes, of course.|phone|good|承知しました is a step more formal, and just as safe.
-* 了解[りょうかい]=:roger, got it ！|Gotcha!|phone|okay|Fine when you're messaging colleagues. For your boss, it's too breezy.
+* 了解[りょうかい]=:roger, got it ！|Gotcha!|phone|okay|Fine when you're messaging coworkers. For your boss, it's too breezy.
 * なるほど 。|How interesting.|phone|oops|That comments on the request without saying yes. Your boss still doesn't know if you'll do it.
 :phone
 > The phone rings. It's for Tanaka, who isn't at their desk.|
 お客さん> 田中[たなか]=:Tanaka (a name) さん=:Mr or Ms は いらっしゃいます=いらっしゃる か 。|Hello, could I speak to Tanaka, please?
 ? The caller's from another company.
 * すみません 、 田中[たなか]=:Tanaka (a name) は 今[いま] 席[せき] に おりません=おる 。|I'm sorry, Tanaka's away from the desk at the moment.|late|good|When you talk to outsiders, your colleagues lose their さん and get humble verbs like おりません.
-* 田中[たなか]=:Tanaka (a name) さん=:Mr or Ms は 今[いま] いません=いる 。|Tanaka's not here right now.|late|okay|Clear, but you're honouring your own side in front of a client. Drop the さん.
-* 田中[たなか]=:Tanaka (a name) さん=:Mr or Ms は 今[いま] いらっしゃいません=いらっしゃる 。|The esteemed Tanaka is not in.|late|oops|Honorific verbs raise up whoever they're about. When that's your own colleague and you're talking to a client, it's the wrong way round.
+* 田中[たなか]=:Tanaka (a name) さん=:Mr or Ms は 今[いま] いません=いる 。|Tanaka's not here right now.|late|okay|Clear, but you're honoring your own side in front of a client. Drop the さん.
+* 田中[たなか]=:Tanaka (a name) さん=:Mr or Ms は 今[いま] いらっしゃいません=いらっしゃる 。|The esteemed Tanaka is not in.|late|oops|Honorific verbs raise up whoever they're about. When that's your own colleague and you're talking to a client, it's the wrong way around.
 :late
 > It's ten to three, and you're not finished.|
 ? What do you do?

@@ -1,0 +1,196 @@
+# a-what-color-4 | NEW | イロ の いろ | Iro's Color
+@ kind anime
+@ series what-color 4
+@ subtitles on
+@ about Sakai reads a book about chameleons, and finds out why Iro could never stay hidden.
+@ stamp flower double #A33A6B #0B6291 | イロ の いろ | IRO'S COLOR | x0chamrainbow 50 76 70
+@ cast サカイ clerk C Sakai
+@ cast イロ - G Iro
+@ cast ハル haru B Haru
+@ cast マイマイ maimai T Maimai
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word しろ | white
+@ word くろ | black
+@ word おいしい | delicious
+@ word なにいろ | what color
+@ word いろ | a color
+@ word イロ | Iro, the chameleon's name
+@ word はいいろ | gray
+@ word あか | red
+@ word あお | blue
+@ word きいろ | yellow
+@ word みどり | green
+@ word ピンク | pink
+@ word きれい | beautiful
+@ word これ | this
+@ word なに | what
+@ word え | a picture
+@ word いない | not here
+@ word だいじょうぶ | all right, okay
+@ word ぜんぶ | all of them
+@ word そら | the sky
+% はいいろ | Gray
+[museum wide] A gray morning. The big pictures have gone to another museum. Iro sits where they used to be, gray all over.
+* noise rain
++ x0chamgray 220 192 100
+clerk 80 plain from=left by=walk in=1.3 wear=suit
+サカイ> イロ ？ | {イロ Iro}?
+* wait .6
+clerk puzzled
+?> サカイ | イロ … なにいろ ？ | {イロ Iro}... {なにいろ what color} (is it)? | イロ | off
+- right | … はいいろ 。 | ...{はいいろ Gray}.
+- near | … ピンク 。 | ...{ピンク Pink}. | ピンク ？ いいえ … なにいろ ？ | {ピンク Pink}? {いいえ No}... {なにいろ What color}?
+- near | … いない 。 | ...(I'm) {いない not here}. | いる よ 。 … なにいろ ？ | (You) {いる are} (here). ...{なにいろ What color}?
+clerk sad
+サカイ> … はいいろ … | ...{はいいろ Gray}...
+* wait .5
+[museum wide] Iro looks up at the empty space, and then at the floor.
+* noise rain
++ x0chamgray 170 192 100
+* wait .6
+イロ> あか … ？ あお … ？ | {あか Red}...? {あお Blue}...? | off
+* sound sad-sting
+* mark gray
+* wait .6
+% これ 、 なに ？ | What (Is) This?
+[nightroom wide time=night cut=wipe] That night, in the guards' room. Sakai is reading a thick book about chameleons, and suddenly sits up straight.
++ chair 126 192 100 back
+clerk 130 plain pose=sit front,front hold=book,both wear=suit
++ x0chamgreen 149 152 26
+* sound page-turn
+* wait .6
+サカイ> … あか … ピンク … | ...{あか Red}... {ピンク pink}...
+* sound page-turn
+* wait .5
+clerk shock
+サカイ> … あ ！ ！ | ...{あ OH}!! | shout
+* mark book
+* wait .4
+[museum wide cut=fade] Sakai remembers. Iro turned red from a fright, in front of a yellow picture.
++ x0bare 299 133 100 back
++ x0wallyellow 216 192 100 back
++ x0chamred 216 140 90
+clerk 76 shock wear=suit
+* sound boing
+* camera shake
+* wait .8
+[museum wide cut=fade] Iro turned yellow to be kind, when Sakai was crying in the dark.
++ x0darkglow 170 192 132
++ x0chamyellow 220 192 90
+clerk 112 cry pose=floor wear=suit
+* sound sparkle
+* wait .8
+[museum wide cut=fade] And Iro turned pink with joy, because Sakai said "beautiful". The colors Iro couldn't stop were never about the pictures.
++ x0champink 226 192 90
+clerk 90 happy wear=suit
+* sound heartbeat
+* mark feelings
+* wait .8
+サカイ> イロ の いろ … ！ | {イロ Iro's} {いろ color}...! | off
+% イロ の え | Iro's Picture
+[museum wide cut=wipe] The next morning. Sakai is hanging an empty white picture on the wall. Iro is still gray, and watches.
++ x0bare 299 133 100 back
++ x0wallwhite 216 192 100 back
++ x0chamgray 250 192 80
+clerk 70 happy up,down wear=suit
+サカイ> はいいろ … 。 イロ 、 どうぞ ！ | {はいいろ Gray}... {イロ Iro}, {どうぞ here you are}!
+* wait .5
+イロ> … これ 、 なに ？ | ...{なに What} (is) {これ this}? | off
+サカイ> イロ の え ！ | {イロ Iro's} {え picture}!
+* sound sparkle
+* wait .4
+[museum wide] Iro climbs into the white picture. Then all the colors come at once. Sakai moves away, and folds both arms, pretending not to know.
++ x0bare 299 133 100 back
++ x0wallwhite 216 192 100 back
++ x0chamgray 216 140 90 id=g
+clerk 70 smug cross,cross wear=suit
+* wait .7
+* hide g
+* sound sparkle
++ x0chamrainbow 216 140 90
+* wait .6
+?> サカイ | これ 、 なにいろ ？ | {なにいろ What color} (is) {これ this}? | イロ | off
+- right | イロ の いろ ！ | {イロ Iro's} {いろ color}!
+- near | … はいいろ 。 | ...{はいいろ Gray}. | はいいろ ？ いいえ … なにいろ ？ | {はいいろ Gray}? {いいえ No}... {なにいろ What color}?
+- wrong | いない よ 。 | (I'm) {いない not here}. | イロ … なにいろ ？ | {イロ Iro}... {なにいろ what color}?
+&= before
+[museum wide] The evening before. Iro has gone pink, and Sakai's face has gone red.
++ x0champink 226 192 90
+clerk 90 happy cheek,cheek hat=rail wear=suit
++ x0redface 90 65 100
+イロ> なにいろ ？ | {なにいろ What color} (are you)? | off
+サカイ> あ 、 あか ！ | {あか R-red}!
+* wait .5
+&= good | イロ の いろ ！ | Iro's Color! | の joins two words, like 's in English. イロ の いろ is "Iro's color", and イロ の え is "Iro's picture".
+^ 「 イロ の いろ 」 。 イロ だけ の 、 いろ です 。
+[museum wide] Iro is every color at once. Sakai throws both hands into the air.
++ x0bare 299 133 100 back
++ x0wallwhite 216 192 100 back
++ x0chamrainbow 216 140 90
+clerk 76 laugh up,up wear=suit
+* sound applause
+サカイ> あか ！ あお ！ きいろ ！ | {あか Red}! {あお Blue}! {きいろ Yellow}!
+イロ> ぜんぶ ！ | {ぜんぶ All of them}! | off
+&= oops | いない よ … | Not Here... | Iro was shy at first, and said いない, "not here". But nobody goes white that loudly.
+^ 「 いない よ 。 」 … イロ … いる よ 。
+[museum wide] Iro has gone white, apart from one eye. Sakai waits. Then a little color comes, from the tail on.
++ x0bare 299 133 100 back
++ x0wallwhite 216 192 100 back
++ x0hidewhite 216 140 90 id=c1 back
++ x0chameyes 216 140 90 id=c2
+clerk 76 happy wear=suit
+サカイ> … だいじょうぶ 。 | ...(It's) {だいじょうぶ all right}.
+* wait .8
+* hide c1
+* hide c2
+* sound sparkle
++ x0chamrainbow 216 140 90
+サカイ> … きれい ！ | ...{きれい Beautiful}!
+&= always
+% なにいろ ？ | What Color?
+[museum wide cut=iris] The museum is full again. Haru and Maimai stand in front of Iro's picture. Neither of them can decide.
++ x0bare 299 133 100 back
++ x0wallwhite 226 192 100 back
++ x0chamrainbow 226 140 90
+haru 134 puzzled chin,down
+maimai 54 plain k=.75
+ハル> あお ？ … みどり ？ | {あお Blue}? ...{みどり Green}?
+マイマイ> … ピンク … ？ | ...{ピンク Pink}...?
+* wait .5
+haru happy
++ x0gleam 292 66 110
+ハル> … きれい ！ | ...{きれい Beautiful}!
+* mark guess
+* wait .6
+[museum wide] Evening. Sakai says good night to the picture. Then a second chameleon looks out of it. It's rather shy.
++ x0bare 299 133 100 back
++ x0wallwhite 216 192 100 back
++ x0chamrainbow 196 140 74
+clerk 70 happy wave,down wear=suit
+サカイ> おやすみ 、 イロ 。 | {おやすみ Good night}, {イロ Iro}.
+イロ> おやすみ 。 | {おやすみ Good night}. | off
+* wait .4
+* sound pop
++ x0chamwhite 258 140 54
+* wait .5
+clerk shock down,down
+サカイ> … だれ ！ ？ | ...{だれ Who} (is THAT)?!
+* mark two
+* wait .6
+&= next | おいしい ！ | Delicious!
+[kitchen wide] Ponkotsu stands in front of some noodles. The screen shows one big question mark.
++ lowtable 220 192 120
++ x0noodles 220 145 100
+ponkotsu 70 puzzled lcd=？
+ポンコツ3号> おいしい … なに ？ | "{おいしい Delicious}"... {なに what}?
+? 雨[あめ] の そら は 、 なにいろ です か 。 | はいいろ | ピンク | きいろ
+= gray | はいいろ is gray. Listen: はい, いろ! It sounds like "yes, Iro". | What color is a rainy sky? | Gray | Pink | Yellow
+^ 雨[あめ] の そら は はいいろ です 。
+? 「 きれい ！ 」 … イロ は 、 なにいろ です か 。 | ピンク | はいいろ | くろ
+= feelings | In episode 3, somebody said きれい, and Iro went pink. | "Beautiful!" What color did Iro turn in episode 3? | Pink | Gray | Black
+^ 「 きれい ！ 」 … ピンク です 。
+? 白[しろ]い 絵[え] は 、 だれ の です か 。 | イロ の え | ハル の え | サカイ の え
+= | イロ の え: Iro's picture. Put の after a name, and you have 's. | Whose is the white picture? | Iro's picture | Haru's picture | Sakai's picture
+^ 「 イロ の え 」 です 。
+~ It's true: chameleons mostly change color with how they feel, to warm up, and to talk to each other. It isn't to match what's behind them.
+^ カメレオン は 、 気持[きも]ち で いろ が かわります 。

@@ -1,0 +1,195 @@
+# a-yes-no-3 | NEW | あぶない ！ | Look Out!
+@ kind anime
+@ series yes-no 3
+@ subtitles on
+@ about No box and no chair. Yu stands on everything else, all at once.
+@ stamp sun beads #B3352B #0B6291 | あぶない | だいじょうぶ | x0tower 50 80 88
+@ cast ユウ kid P Yu
+@ cast オオキ jii C Oki
+@ cast おばあさん gran G Grandma
+@ word あぶない | dangerous, "look out!"
+@ word だいじょうぶ | all right, okay
+@ word みかん | a small orange
+@ word なに | what
+@ word はこ | a box
+@ word だいじょう | the start of だいじょうぶ
+@ word ともだち | a friend
+@ word ボール | a ball
+@ word いす | a chair, a stool
+@ word みせ | a shop
+@ word だめ | no good, not allowed
+@ word ください | please, when you'd like to have something
+% だいじょうぶ ！ | All Right!
+[shop wide] Morning. Yu is standing much too high above the counter, with both arms out. Grandma comes in with a basket.
+* noise birds
++ x0counter 112 192 100
+kid 92 sweat out,out k=.85 g=124
+* sound doorbell
+gran 256 happy down,hold hold=basket,r from=right by=walk in=1.6
+おばあさん> おはよう 、 ユウ さん 。 | {おはよう Good morning}, {ユウ Yu}.
+* sound squeak
+kid shock tilt=10
+gran shock
+おばあさん> あぶない ！ | {あぶない Look out}!
+* wait .4
+kid sweat tilt=-6
+* wait .4
+kid proud tilt=0
+ユウ> だいじょうぶ ！ | (I'm) {だいじょうぶ all right}!
+* wait .4
+gran puzzled
+?> おばあさん | … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}? | ユウ
+- right | はい 、 だいじょうぶ ！ | {はい Yes}, (I'm) {だいじょうぶ all right}!
+- near | ありがとう ！ | {ありがとう Thank you}! | ありがとう ？ … だいじょうぶ ？ | {ありがとう Thank you}? ...(Are you) {だいじょうぶ all right}?
+- near | みかん です ！ | (It) {です is} {みかん an orange}! | みかん ？ … だいじょうぶ ？ | {みかん An orange}? ...(Are you) {だいじょうぶ all right}?
+gran sweat
+[shop wide cut=wipe] The other side of the counter. Yu is standing on a ball. The ball is on a pot, and the pot is on two books.
+* sound wood-tap
++ x0counterback 218 192 100 back
++ x0tower 256 192 100 back
+gran 40 sweat down,hold hold=basket,r
+kid 256 sweat out,out k=.85 g=125
+* mark tower
+* wait .8
+おばあさん> … あぶない … | ...(That's) {あぶない not safe}...
+ユウ> だいじょうぶ 、 だいじょうぶ ！ | (I'm) {だいじょうぶ fine}, (I'm) {だいじょうぶ#2 fine}!
+* sound squeak
+* wait .5
+% みかん 、 ください 。 | An Orange, Please.
+[shop wide] Grandma points at an orange. It's at the far end of the counter, a long way from Yu.
++ x0counter 112 192 100
++ x0mikan 190 87 110 id=mikan
+kid 70 happy out,out k=.85 g=124
+gran 262 sweat point,hold hold=basket,r
+おばあさん> みかん 、 ください 。 | {みかん An orange}, {ください please}.
+ユウ> はい ！ | {はい Yes}!
+* sound squeak
+kid 84 sweat down,front tilt=14
+* wait .5
+gran shock
+おばあさん> あぶない ！ | {あぶない Look out}!
+kid 96 sweat tilt=24
+ユウ> だいじょう … | All ri...
+* sound squeak
+* wait .5
+[shop wide cut=wipe] The old man has just come in. He's behind Grandma, and sees Yu leaning, high above the counter.
++ x0counter 112 192 100
+kid 100 shock up,up k=.85 g=124 tilt=30
+gran 232 shock down,hold hold=basket,r
+jii 306 plain wear=overcoat hat=flat
+* sound doorbell
+* camera in to=jii zoom=1.7 in=.4
+jii shock
+オオキ> あぶない ！ ！ ！ | {あぶない LOOK OUT}!!! | shout
+* camera home in=.2
+jii 190 shock front,front by=run in=.5
+% だいじょうぶ ？ | All Right?
+[flash wide] A big flash. Nobody can see a thing.
+* sound crash
+* camera shake
+! ドーン
+* wait .9
+[shop wide] The ball rolls away across the floor. The old man is sitting on the floor, and Yu has landed safely right next to him. Grandma holds her breath.
+* sound spin
++ x0counterback 170 192 100 back
++ x0spill 300 192 90 back
++ x0cap 52 192 80
++ x0ball 60 194 90 id=ball
+* move ball 380 194 in=2
+jii 130 dizzy pose=floor wear=overcoat
+kid 214 shock pose=floor k=.85
+gran 308 shock down,hold hold=basket,r
+* wait 1
+jii shock
+オオキ> … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}?
+kid puzzled
+* wait .6
+?> オオキ | だいじょうぶ ？ だいじょうぶ ？ ！ | (Are you) {だいじょうぶ all right}? (Are you) {だいじょうぶ#2 all right}?! | ユウ
+- right | はい 、 だいじょうぶ ！ | {はい Yes}, (I'm) {だいじょうぶ all right}!
+- near | こんにちは 。 | {こんにちは Hello}. | こんにちは ？ … だいじょうぶ ？ | {こんにちは Hello}? ...(Are you) {だいじょうぶ all right}?
+- wrong | いいえ ！ | {いいえ No}! | いいえ ！ ？ | {いいえ NO}?!
+&= before
+[nightroom wide time=night] Last night. The old man looks at the pieces of the box and the stool, and shakes his head.
++ x0cratebits 196 192 100
++ x0stoolbits 290 192 100
++ chair 92 192 100 back
+jii 96 sad pose=sit feet=slippers
+オオキ> … だめ 。 | ...{だめ No good}.
+* sound clack
+* wait .5
+&= good | はい 、 だいじょうぶ ！ | Yes, All Right! | あぶない！ means "look out!". だいじょうぶ？ asks "are you all right?", and the answer is the same word: だいじょうぶ.
+^ 「 あぶない ！ 」 「 だいじょうぶ ？ 」 「 だいじょうぶ ！ 」
+[shop wide] The old man lets out a long breath. For the first time, Yu sees him smile.
++ x0counterback 170 192 100 back
++ x0spill 300 192 90 back
++ x0cap 52 192 80
+jii 130 happy pose=floor wear=overcoat
+kid 214 happy pose=floor k=.85
+gran 308 happy down,hold hold=basket,r
+オオキ> … はい 。 | ...{はい Yes}.
+* react kid surprised
+kid laugh
+ユウ> ありがとう ！ | {ありがとう Thank you}!
+&= oops | いいえ ！ だいじょうぶ です ！ | No! All Right! | いいえ is "no", so everybody thought Yu was hurt. だいじょうぶ means "I'm all right".
+^ 「 いいえ 」 … ？ いいえ 、 だいじょうぶ です 。
+[shop wide] Yu sits on a mountain of cushions. Grandma and the old man have brought every one they could find.
++ x0cushions 170 192 140
+kid 170 puzzled pose=sit k=.85 g=134
+jii 60 sweat down,down wear=overcoat
+gran 284 sweat down,down
+おばあさん> だいじょうぶ ？ ！ | (Are you) {だいじょうぶ all right}?!
+オオキ> だいじょうぶ ？ ！ | (Are you) {だいじょうぶ all right}?!
+* wait .5
+kid sweat
+ユウ> … はい 。 だいじょうぶ です … | ...{はい Yes}. (I) {です am} {だいじょうぶ all right}...
+&= always
+% だめ ！ | No Good!
+[shop wide cut=wipe] A minute later, when there are only two of them in the shop. The old man looks at the books and the pot on the floor. Now he's angry.
+* sound cloth
++ x0counterback 170 192 100 back
++ x0spill 186 192 100
+jii 92 angry cross,cross hat=flat wear=overcoat
+kid 272 sad k=.85
+* wait .6
+オオキ> だめ ！ だめ ！ だめ ！ | {だめ No good}! {だめ#2 No good}! {だめ#3 NO GOOD}! | shout
+kid cry
+jii offL by=walk in=1.2
+* sound door-close
+* wait 1
+ユウ> … ？ | ...?
+[shop wide time=evening cut=iris] Evening. A wooden sign says the shop is closed. Yu sits alone on the floor.
+* noise evening
++ x0closed 92 150 130
+kid 230 sad pose=floor k=.85
+* mark closed
+ユウ> … こんにちは … | ...{こんにちは Hello}...
+* wait 1
+[street wide time=night cut=iris] Night. An empty street. Somewhere, somebody is using a hammer.
+* noise crickets
+* sound wood-tap
+* wait .7
+* sound wood-tap
+! トン
+* wait .5
+* sound wood-tap
+! トン
+* wait .5
+オオキ> … だめ 。 | ...{だめ No good}. | off
+* sound wood-tap
+* wait .8
+&= next | はい ！ | Yes!
+[shop wide] The next morning. Something large is standing in the middle of the shop, under a cloth.
++ x0undercloth 170 192 120
+kid 284 puzzled k=.85
+ユウ> これ 、 なに ？ | {なに What} (is) {これ this}?
+? ともだち が あぶない です 。 何[なん] と 言[い]います=言う か 。 | あぶない ！ | おはよう ！ | ください ！
+= tower | Grandma saw Yu wobble, and shouted あぶない！ It means "look out!" | Somebody's about to fall. What do you shout? | Look out! | Good morning! | Please!
+^ 「 あぶない ！ 」 「 あぶない ！ ！ 」
+? 「 だいじょうぶ ？ 」 … 何[なん] と 言[い]います=言う か 。 | はい 、 だいじょうぶ 。 | いいえ 、 みかん 。 | これ 、 ください 。
+= | だいじょうぶ？ with a question mark asks. Say it back calmly, and it answers. | "Are you all right?" You are! What do you say? | Yes, I'm all right. | No, orange. | This, please.
+^ 「 だいじょうぶ ？ 」 「 はい 、 だいじょうぶ 。 」
+? ユウ は 、 何[なに] の 上[うえ] に いました=いる か 。 | ボール | いす | はこ
+= tower | A ball, on a pot, on two books. あぶない！ | What was Yu standing on this time? | A ball | A chair | A box
+^ ボール です 。 あぶない ！
+~ あぶない！ is look out! だいじょうぶ？ is are you all right? だいじょうぶ！ is I'm all right! And だめ is "no, don't" or "no good".
+^ 「 あぶない ！ 」 「 だいじょうぶ ？ 」 「 だいじょうぶ 。 」

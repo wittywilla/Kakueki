@@ -1,4 +1,4 @@
-# The anime lineup: 110 series
+# The anime lineup: 111 series
 
 Twenty series for each level, and ten for people who are new to Japanese. Within a level they go from easiest to hardest: number 1 is for somebody who has just arrived at that level, and number 20 leads into the next one. The rules for episodes are in [ANIME.md](ANIME.md), and the script format is in [STORIES.md](STORIES.md).
 
@@ -28,23 +28,23 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 1 | Hello, Mike | こんにちは、ミケ | Mike greets everybody at the station, and one person never answers. |
 | 2 | Yes! No! | はい！いいえ！ | A tiny shopkeeper, a very fussy customer, and only two words. |
 | 3 | One, Two, Cat | いち、に、ねこ | Mike counts things. The number is never right, and there's always a reason. |
-| 4 | Please and Thank You | どうぞ、ありがとう | One apple is passed on, and on, and on, until it comes home. |
-| 5 | What Color Is It? | なにいろ？ | A chameleon can't hide, because everybody keeps guessing. |
+| 4 | Here You Are, Thank You | どうぞ、ありがとう | One apple is passed on, and on, and on, until it comes home. |
+| 5 | What Color Is It? | なにいろ？ | A chameleon tries to hide in a museum, but its feelings keep changing its color. |
 | 6 | Delicious! | おいしい！ | Ponkotsu can't eat, but wants to know what the word means. |
-| 7 | Big and Small | おおきい、ちいさい | An elephant and a mouse share a bench. |
-| 8 | Where Is It? | どこ？ | Everybody's looking for something that the viewer can see. |
-| 9 | I Like It | すき | Two shy animals learn one word, and need a whole season to say it. |
+| 7 | Big Bench, Small Bench | おおきいベンチ、ちいさいベンチ | An elephant and a mouse share a bench. |
+| 8 | Huh? It's Gone! | あれ？ない！ | Everybody's looking for something that the viewer can see. |
+| 9 | I, I, I Like It | す、す、すき | Two shy animals learn one word, and need a whole season to say it. |
 | 10 | Good Night, Station | おやすみ、えき | The station goes to sleep, one light at a time. |
 
 ## N5
 
 | Step | Series | Japanese | What it's about |
 | --- | --- | --- | --- |
-| 1 | What's This? | これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. |
+| 1 | What's This, Koko? | ココ、これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. (Was *What's This?*, a title real works already use.) |
 | 2 | Mike's Lunch | ミケの ひるごはん | Mike wants one fish. Each day, something stands between them and lunch. |
 | 3 | Ten Little Umbrellas | かさが 十本 | Ten lost umbrellas at a station, each with an owner to find. |
-| 4 | Left, Right, Left | みぎ、ひだり、みぎ | Two children deliver one letter on a street where every house looks the same. |
-| 5 | Good Morning, Goodnight | おはよう、おやすみ | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. |
+| 4 | My Left, Your Right | わたしの左、あなたの右 | Two children deliver one letter on a street where every house looks the same. (It was *Left, Right, Left*, but a picture book from 2013 has the Japanese name.) |
+| 5 | Half Past Three | 三時半の 玄関 | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. (Was *Good Morning, Goodnight*, a title real works already use.) |
 | 6 | The Color Shop | いろの みせ | A shop sells colors. A gray cat comes in to buy one. |
 | 7 | My Family Is Big | 大きい かぞく | Nine rabbits, one bathroom. |
 | 8 | Sunday Is Closed | 日よう日は 休みです | Maimai arrives everywhere on the day it's closed. |
@@ -52,14 +52,14 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 10 | My First Local Train | はじめての 各駅 | Haru, an old stamp book and twelve stations. *Episodes 0 and 1 are made.* |
 | 11 | The Little Zoo Next Door | となりの 小さい どうぶつえん | The animals go home at five, like everybody else, and live in the flats next door. |
 | 12 | Can You Swim? | およげますか | A penguin who can't swim joins a beginners' class and tells nobody. |
-| 13 | The Lost Left Shoe | 左の くつ | A left shoe looks for its right one across a whole town. |
-| 14 | Grandpa's Camera | おじいさんの カメラ | Each photo in an old camera leads Mei to a place in town, and to somebody there. |
-| 15 | Two Bento | おべんとうが 二つ | Somebody leaves a second bento on Haru's desk each day. |
+| 13 | Where's My Right? | わたしの 右は どこ？ | A left shoe looks for its right one across a whole town. *Was The Lost Left Shoe: The Lost Shoe is a picture book.* |
+| 14 | One Photo Left | あと 一枚 | Each photo in an old camera leads Mei to a place in town, and to somebody there. *Was Grandpa's Camera: a short film has that name, and there's a picture book called おじいちゃんの カメラ.* |
+| 15 | The Bento on My Desk | 机の 上の おべんとう | Somebody leaves an old lunchbox on a new worker's desk each day, with somebody's name on it. (Was *Two Bento*, which is a real picture book's title.) |
 | 16 | The Quiet Drum | しずかな たいこ | A shy child is given the biggest drum in the festival. |
-| 17 | Room 203 | 二〇三ごうしつ | A new neighbor is never seen, only heard. The whole building has a theory. |
+| 17 | The Sounds of Room 405 | 四百五ごうしつの おと | A new neighbor is never seen, only heard. The whole building has a theory. |
 | 18 | The Cat Who Took the Bus | バスに のった ねこ | A driver notices that the same cat gets off somewhere new each day. |
-| 19 | Yesterday's Me | きのうの わたし | Mei finds notes from herself that she doesn't remember writing. |
-| 20 | The Last Day of Summer | 夏の さいごの日 | Four friends have one day to finish everything on their list. |
+| 19 | Check Your Pockets | ポケットを 見てください | Mei finds notes from herself that she doesn't remember writing, and each one knows what today is like. |
+| 20 | One More Day of Summer | 夏休み、あと一日 | Four friends have one day to finish everything on their list, and one of them has something to say. (Was *The Last Day of Summer*, a title real films already use.) |
 
 ## N4
 
@@ -85,6 +85,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 18 | The Island Ferry | 島の 船 | Two boats a day. Everybody on the island has a reason to stay or to leave. |
 | 19 | Who Ate the Cake? | ケーキを 食べたのは だれ？ | Six people, one fridge, and a mystery told six ways. |
 | 20 | The Year We Were Sixteen | 十六歳の 一年 | A class fills a time capsule, and one member asks to be left out of it. |
+| 21 | One Stop at a Time | 一駅ずつ | Two separate stories about people having a hard time, and the people sitting next to them. The second is N3. |
 
 ## N3
 
@@ -116,7 +117,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | Step | Series | Japanese | What it's about |
 | --- | --- | --- | --- |
 | 1 | The New Transfer | 異動の 季節 | A Tokyo planner is sent to a branch office with three staff and a goat. |
-| 2 | The Complaints Desk | お客様相談室 | Every complaint is really about something else. |
+| 2 | The Complaints Desk | お客様相談室の 三人 | Every complaint is really about something else. |
 | 3 | The Landlord's Handbook | 大家さんの 心得 | Somebody of twenty-four inherits a block of flats, and everybody in it. |
 | 4 | Ward Nine | 九階の ナースステーション | One night shift, and the small kindnesses nobody writes in the log. |
 | 5 | The Shopping Street Election | 商店街 選挙 | A tiny election with four candidates and very long memories. |
@@ -132,9 +133,9 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 15 | The Village That Moved | 引っ越した 村 | A whole village moved for a dam. Once a year, the water drops. |
 | 16 | The Substitute Parents | 親の 代理 | Two strangers attend a school meeting as somebody's parents, and get elected to the committee. |
 | 17 | Minutes of the Meeting | 議事録 | A company's decline, told only through who takes the notes. |
-| 18 | The Piano in the Station | 駅ピアノ | One piano, many players, and a tune nobody will finish. |
-| 19 | The Appraiser | 鑑定人の 目 | Is it real? The harder question is whether the owner wants to know. |
-| 20 | The Silent Strike | 静かな ストライキ | One morning, everybody in a town does exactly what their contract says. |
+| 18 | The Piano in the Station | 待合室の ピアノ | One piano, many players, and a tune nobody will finish. |
+| 19 | The Appraiser's Eye | 鑑定人の 目 | Is it real? The harder question is whether the owner wants to know. |
+| 20 | The Town That Did Its Job | 契約どおりの 町 | *Was The Silent Strike: a 2026 thriller is called Silent Strike.* One morning, everybody in a town does exactly what their contract says. |
 
 ## N1
 

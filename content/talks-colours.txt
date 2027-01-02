@@ -1,27 +1,27 @@
-// Conversations for the stops "More colours" (N4) and "Colours with a history" (N2). The format is explained in docs/CONTENT.md.
+// Conversations for the stops "More colors" (N4) and "Colors with a history" (N2). The format is explained in docs/CONTENT.md.
 
-@ n4-umbrella | N4/More colours | どんな かさ です か | What does it look like? | describe something you've lost by its colour and pattern | station-gate
+@ n4-umbrella | N4/More colors | どんな かさ です か | What does it look like? | describe something you've lost by its color and pattern | station-gate
 ミケ> すみません 、 電車[でんしゃ] に かさ を 忘[わす]れました 。|Excuse me, I left my umbrella on the train.
 駅員> どんな かさ です か 。|What does it look like?
-ミケ> 紺色[こんいろ] で 、 白[しろ]い 水玉[みずたま] の 模様[もよう] が あります 。|It's navy, with white polka dots.
+ミケ> 紺色[こんいろ] で 、 白[しろ]い 水玉[みずたま] 模様[もよう] です 。|It's navy, with white polka dots.
 駅員> 紺色[こんいろ] の かさ は 三本[さんぼん] あります 。 これ です か 。|We have three navy umbrellas. Is it this one?
 ミケ> いいえ 、 それ は しま模様[もよう] です ね 。|No, that one has stripes.
 駅員> では 、 この 小[ちい]さい の です か 。 猫[ねこ] の 耳[みみ] が ついて います が …|Then is it this little one? It has cat ears on it, though…
 ミケ> はい 、 それ が 私[わたし] の かさ です 。|Yes, that's my umbrella.
 ? What does Mike's umbrella look like? | Navy with white dots | White with navy stripes | Plain navy
-~ Put the colour first, then the pattern: 紺色で、白い水玉. で joins the two, the way "and" does.
+~ Put the color first, then the pattern: 紺色で、白い水玉. で joins the two, the way "and" does.
 = To a friend | 紺色[こんいろ] で 、 水玉[みずたま] の かさ 、 見[み]なかった ？ | Did you see a navy umbrella with polka dots?
 
-@ n2-dye | N2/Colours with a history | あいぞめの みせ | At the indigo dyer's | ask about a craft and choose a colour | supa-till
+@ n2-dye | N2/Colors with a history | あいぞめの みせ | At the indigo dyer's | ask about a craft and choose a color | supa-till
 店主> いらっしゃいませ 。 こちら の 布[ぬの] は 、 すべて 藍[あい] で 染[そ]めた もの です 。|Welcome. All the cloth here is dyed with indigo.
 ミケ> きれい です ね 。 染料[せんりょう] は 何[なに] から 作[つく]る んです か 。|It's beautiful. What is the dye made from?
 ! 何[なに] から|何から asks what something is made from.
 ! 染料[せんりょう]|染料 is dye, which soaks into cloth.
 店主> 藍[あい] と いう 植物[しょくぶつ] の 葉[は] です 。 染[そ]める 回数[かいすう] で 、 色合[いろあ]い が 変[か]わります 。|The leaves of a plant called ai. The shade changes with the number of times you dye it.
-ミケ> では 、 この 淡[あわ]い 色[いろ] は 、 回数[かいすう] が 少[すく]ない と いう こと です か 。|So this pale colour means it was dyed fewer times?
+ミケ> では 、 この 淡[あわ]い 色[いろ] は 、 回数[かいすう] が 少[すく]ない と いう こと です か 。|So this pale color means it was dyed fewer times?
 ! と いう こと です か|…ということですか checks that you've understood.
 ! 淡[あわ]い|淡い is pale, in a soft and pleasant way.
-店主> その とおり です 。 こちら の 鮮[あざ]やか な 藍色[あいいろ] は 、 十回[じゅっかい] 以上[いじょう] 染[そ]めて います 。|That's right. This vivid indigo was dyed more than ten times.
+店主> その とおり です 。 こちら の 濃[こ]い 藍色[あいいろ] は 、 十回[じゅっかい] 以上[いじょう] 染[そ]めて います 。|That's right. This deep indigo was dyed more than ten times.
 ミケ> では 、 藍色[あいいろ] の 方[ほう] を いただけます か 。|Then could I have the indigo one?
 ! いただけます か|…をいただけますか is a polite way to buy something.
 ! 方[ほう]|…の方 picks one of two.

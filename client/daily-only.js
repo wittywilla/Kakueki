@@ -279,6 +279,7 @@ When will you put it out? | いつ出[だ]しますか。
 Next morning. Your bag is out on time, and the net is over it. | 次[つぎ]の朝[あさ]です。時間[じかん]どおりに出[だ]して、ネットもかけました。
 Next day, one bag is still there. It's yours, with a sticker on it. | 次[つぎ]の日[ひ]、袋[ふくろ]が一[ひと]つ残[のこ]っています。シールが貼[は]られた、自分[じぶん]の袋[ふくろ]です。
 What does the sticker say went wrong? | シールには何[なん]と書[か]いてありますか。
+Now {}. The same trash, with different rules. | 今度[こんど]は{1}です。同[おな]じごみでも、ルールが違[ちが]います。
 Now {}, in {}. The same trash, with different rules. | 今度[こんど]は{1}です。同[おな]じごみでも、ルールが違[ちが]います。
 So what about {} in {}? | この町[まち]では、これはどうしますか。
 A new month, and a new calendar in your mailbox. | 新[あたら]しい月[つき]です。ごみのカレンダーが届[とど]きました。
@@ -296,7 +297,7 @@ Say what you need. | 用件[ようけん]を言[い]いましょう。
 The chair is 80 cm tall. Measure it. | いすの高[たか]さは80センチです。測[はか]りましょう。
 Which day are they coming? Today is ringed. | いつ取[と]りに来[き]ますか。丸[まる]が付[つ]いているのが今日[きょう]です。
 Write down the booking number. | 受付番号[うけつけばんごう]を書[か]きましょう。
-The fee is paid with a sticker from the konbini. | 料金[りょうきん]はコンビニでシールを買[か]って払[はら]います。
+The fee is paid with a sticker, and this konbini sells them. | 料金[りょうきん]は、シールを買[か]って払[はら]います。このコンビニで売[う]っています。
 Fill in the sticker. | シールに書[か]きましょう。
 The {}, early in the morning. The sticker's on, where the crew can see it. | {1}日[にち]の朝早[あさはや]く、見[み]えるところにシールを貼[は]りました。
 One leg wobbles. | 脚[あし]が一本[いっぽん]ぐらぐらしています。
@@ -316,9 +317,11 @@ The spray can comes first. Kamikatsu does it differently. | 最初[さいしょ]
 Next door there's a shop where nothing has a price. {} | 隣[となり]に、値段[ねだん]のない店[みせ]があります。要[い]らない物[もの]を置[お]いて、ほしい物[もの]をもらいます。
 There's a teapot with a fish on it. | 魚[さかな]の絵[え]のティーポットがあります。
 Fukuoka, winter 2027. A letter from the city: something is about to change. | 2027年[ねん]の冬[ふゆ]、福岡[ふくおか]です。市[し]からルールが変[か]わるという手紙[てがみ]が来[き]ました。
+Fukuoka, winter 2027. A letter from the city: the rule for plastic has changed. | 2027年[ねん]の冬[ふゆ]、福岡[ふくおか]です。市[し]からプラスチックのルールが変[か]わったという手紙[てがみ]が来[き]ました。
 Old Mrs. Usagi is standing outside {} | うさぎのおばあさんが同[おな]じ手紙[てがみ]を持[も]って、読[よ]みにくそうにしています。
 Put it in words that are easy to follow. | 分[わ]かりやすい言葉[ことば]で説明[せつめい]しましょう。
 It won't come clean. | 洗[あら]っても汚[よご]れが落[お]ちません。
+Help her sort it by the new rules. | 新[あたら]しいルールで一緒[いっしょ]に分[わ]けましょう。
 February. Help her sort it by the new rules. | 二月[にがつ]です。新[あたら]しいルールで一緒[いっしょ]に分[わ]けましょう。
 Until January 31, 2027, {} | 福岡市[ふくおかし]では、2027年[ねん]1月[がつ]31日[にち]まで、プラスチックは燃[も]えるごみです。2月[がつ]1日[ついたち]から、別[べつ]の袋[ふくろ]に入[い]れます。（2027年[ねん]1月[がつ]1日[ついたち]に市[し]のページで確認[かくにん]）
 Since February 1, 2027, {} | 福岡市[ふくおかし]では、2027年[ねん]2月[がつ]1日[ついたち]から、プラスチックを別[べつ]の袋[ふくろ]に入[い]れます。その前[まえ]は燃[も]えるごみでした。（2027年[ねん]1月[がつ]1日[ついたち]に市[し]のページで確認[かくにん]）
@@ -455,7 +458,8 @@ Add {} new word to my reviews | 新[あたら]しい言葉[ことば]を復習[�
 Add {} new words to my reviews | 新[あたら]しい言葉[ことば]{1}個[こ]を復習[ふくしゅう]に入[い]れる
 Stamps: {} of {} | スタンプ：{1} / {2}
 Not found yet | まだ見[み]つけていません
-Have another go. | もう一度[いちど]どうぞ。
+Try again. | もう一度[いちど]どうぞ。
+Try again. | もう一度[いちど]どうぞ。
 One more, at your level. | 最後[さいご]に、もう一問[いちもん]。
 One more, at your level: {} | 最後[さいご]に、もう一問[いちもん]。
 That's {} yen. | {1}円[えん]です。

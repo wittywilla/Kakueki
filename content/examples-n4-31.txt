@@ -1,9 +1,9 @@
 # Tickets and seats
 @ 乗車券|じょうしゃけん
-- {乗車券[じょうしゃけん]} と 特急券[とっきゅうけん] が 必要[ひつよう] です 。|You need a basic ticket and an express ticket.
-! On an express, you often hold two tickets: this one for the distance, and another for the speed.
+- {乗車券[じょうしゃけん]} と 特急券[とっきゅうけん] が 必要[ひつよう] です 。|You need a basic ticket and a limited express ticket.
+! On a limited express, you usually hold two tickets: this one for the distance, and another for the speed.
 @ 特急券|とっきゅうけん
-- {特急券[とっきゅうけん]} は どこ で 買[か]えます か 。|Where can I buy an express ticket?
+- {特急券[とっきゅうけん]} は どこ で 買[か]えます か 。|Where can I buy a limited express ticket?
 @ 定期券|ていきけん
 - 駅[えき] で {定期券[ていきけん]} を 落[お]として しまいました 。|I dropped my commuter pass at the station.
 @ 一日券|いちにちけん
@@ -18,16 +18,16 @@
 @ 通路|つうろ
 - {通路[つうろ]} に 荷物[にもつ] を 置[お]かないで ください 。|Please don't leave bags in the aisle.
 @ 通路側|つうろがわ
-- {通路側[つうろがわ]} の 方[ほう] が 、 立[た]ちやすい です 。|It's easier to get up from an aisle seat.
+- {通路側[つうろがわ]} の 方[ほう] が 、 出[で]やすい です 。|It's easier to get out from an aisle seat.
 @ 号車|ごうしゃ
 - 私[わたし]たち の 席[せき] は 五[ご]{号車[ごうしゃ]} です 。|Our seats are in car five.
 @ つり革|つりかわ
-- 危[あぶ]ない ので 、 {つり革[かわ]} を 持[も]って ください 。|Please hold on to a strap, for safety.
+- 危[あぶ]ない ので 、 {つり革[かわ]} に つかまって ください 。|Please hold on to a strap, for safety.
 @ シートベルト|シートベルト
 - {シートベルト} を 締[し]めて ください 。|Please fasten your seat belt.
 ! 締める is the verb for belts and ties. する works too.
 @ トランク|トランク
-- 大[おお]きい 荷物[にもつ] は {トランク} に 入[い]れます 。|Big bags go in the boot.
+- 大[おお]きい 荷物[にもつ] は {トランク} に 入[い]れます 。|Big bags go in the trunk.
 @ 乗り換え|のりかえ
 - 東京[とうきょう]駅[えき] で {乗[の]り換[か]え} が あります 。|There's a change at Tokyo Station.
 @ 方面|ほうめん

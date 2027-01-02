@@ -36,9 +36,9 @@ Places are ordinary course items with ids like `pl:aomori`, so they're saved and
 
 ## The map
 
-The outlines come from 国土数値情報（行政区域データ）, 2026 edition, by the Ministry of Land, Infrastructure, Transport and Tourism of Japan, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [ministry's page](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html) was read on January 1, 2027. We simplified the outlines and moved two groups of islands closer. The ministry didn't make or approve this map.
+The outlines come from <ruby>国土数値情報<rt>こくどすうちじょうほう</rt></ruby>（<ruby>行政区域<rt>ぎょうせいくいき</rt></ruby>データ）, 2026 edition, by the Ministry of Land, Infrastructure, Transport and Tourism of Japan, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [ministry's page](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html) was read on January 1, 2027. We simplified the outlines and moved two groups of islands closer. The ministry didn't make or approve this map.
 
-The rivers and lakes come from 地球地図日本 (Global Map Japan), version 2, by the Geospatial Information Authority of Japan. Its [page](https://www.gsi.go.jp/kankyochiri/gm_jpn.html) says the Authority's [content terms](https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html) apply. Those are the Public Data License 1.0, whose [text](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0) allows use under CC BY 4.0. All three pages were read on January 1, 2027. The Authority didn't make or approve this map. Most pieces of river in the data have no name, so `scripts/japan-water.js` follows the water from spring to sea through places each river is known to pass. A test checks that every river stays inside its own prefectures and reaches the sea. The ministry's own river data (W05) is for non-commercial use only, so we don't use it.
+The rivers and lakes come from <ruby>地球地図日本<rt>ちきゅうちずにほん</rt></ruby> (Global Map Japan), version 2, by the Geospatial Information Authority of Japan. Its [page](https://www.gsi.go.jp/kankyochiri/gm_jpn.html) says the Authority's [content terms](https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html) apply. Those are the Public Data License 1.0, whose [text](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0) allows use under CC BY 4.0. All three pages were read on January 1, 2027. The Authority didn't make or approve this map. Most pieces of river in the data have no name, so `scripts/japan-water.js` follows the water from spring to sea through places each river is known to pass. A test checks that every river stays inside its own prefectures and reaches the sea. The ministry's own river data (W05) is for non-commercial use only, so we don't use it.
 
 To make it again, unpack both downloads in folders of their own, and run:
 
@@ -51,7 +51,7 @@ node scripts/japan-water.js <folder with riverl_jpn and inwatera_jpn> client/jap
 
 - The data counts the Northern Territories as part of Hokkaido, so they have Hokkaido's color. They have no label and no question.
 - Takeshima and the Senkaku Islands are smaller than the limit for drawing any island, so they aren't drawn.
-- 日本海 is called that, its official name in Japan, where another fact needs it. It's never a question.
+- <ruby>日本海<rt>にほんかい</rt></ruby> is called that, its official name in Japan, where another fact needs it. It's never a question.
 
 ## Sources
 
@@ -62,7 +62,7 @@ Checked on January 1, 2027. "Page read" means the page or table itself was opene
 | `unesco` | World Heritage sites, from the Agency for Cultural Affairs' list | <https://www.bunka.go.jp/seisaku/bunkazai/shokai/sekai_isan/ichiran/index.html> | Page read |
 | `meti` | National traditional crafts. The list at KOGEI JAPAN, and its page for most of them | <https://kogeijapan.com/locale/ja_JP/> | Page read |
 | `bunka` | National treasures and special sites | <https://online.bunka.go.jp/> | Search summary only |
-| `bunka-folk` | Important intangible folk properties | <https://ja.wikipedia.org/wiki/重要無形民俗文化財> | Page read |
+| `bunka-folk` | Important intangible folk properties | <https://ja.wikipedia.org/wiki/%E9%87%8D%E8%A6%81%E7%84%A1%E5%BD%A2%E6%B0%91%E4%BF%97%E6%96%87%E5%8C%96%E8%B2%A1> | Page read |
 | `bunka-nature` | Natural monuments and places of beauty | <https://online.bunka.go.jp/> | Search summary only |
 | `bunka-town` | Preserved districts of old buildings | <https://www.bunka.go.jp/seisaku/bunkazai/shokai/hozonchiku/> | Search summary only |
 | `maff-fruit` | Fruit harvests, 2025 | <https://www.e-stat.go.jp/stat-search/files?page=1&layout=datalist&lid=000001498229> | Page read |
@@ -133,7 +133,7 @@ Checked on January 1, 2027. "Page read" means the page or table itself was opene
 
 **Worth checking every year**, because first place could change: sweet potatoes in Kagoshima, and oysters in Hiroshima after a poor 2025. Rice in Niigata, cucumbers in Miyazaki and watermelons in Kumamoto are close races, so those clues don't claim first place.
 
-Names, readings and the points on the map were checked against the [Gazetteer of Japan](https://www.gsi.go.jp/common/000238259.pdf) and the survey's place finder. 桜島, 奄美大島 and 仙台平野 weren't found there. The notes on kanji are from general knowledge.
+Names, readings and the points on the map were checked against the [Gazetteer of Japan](https://www.gsi.go.jp/common/000238259.pdf) and the survey's place finder. <ruby>桜島<rt>さくらじま</rt></ruby>, <ruby>奄美大島<rt>あまみおおしま</rt></ruby> and <ruby>仙台平野<rt>せんだいへいや</rt></ruby> weren't found there. The notes on kanji are from general knowledge.
 
 ## Pitch accents
 

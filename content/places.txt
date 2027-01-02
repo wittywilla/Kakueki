@@ -6,7 +6,7 @@
 # regions
 @ r-hokkaido | region | 北海道地方 | ほっかいどうちほう | Hokkaido region | 1 | 142.8,43.4
 @ r-tohoku | region | 東北地方 | とうほくちほう | Tohoku region | 2,3,4,5,6,7 | 140.6,39
-~ It means "east-north". Japanese puts east and west first.
+~ It means "east-north". Old names put east or west first. The compass direction is the other way around: 北東[ほくとう].
 @ r-kanto | region | 関東地方 | かんとうちほう | Kanto region | 8,9,10,11,12,13,14 | 139.7,36
 @ r-chubu | region | 中部地方 | ちゅうぶちほう | Chubu region | 15,16,17,18,19,20,21,22,23 | 137.7,36
 ~ It means "the middle part", and that's just where it is.
@@ -24,7 +24,7 @@
 - 梅雨[つゆ] が はっきり しない ところ です 。 夏[なつ] は あまり 暑[あつ]く ないです 。 | 梅雨[つゆ] が はっきりせず 、 夏[なつ] も 比較的[ひかくてき] 涼[すず]しい 地域[ちいき] です 。 | It has no clear rainy season, and summers are fairly cool. | jma-rain
 - 知床[しれとこ] の 自然[しぜん] は 世界遺産[せかいいさん] です 。 冬[ふゆ] 、 海[うみ] に 氷[こおり] が 来[き]ます 。 | 世界自然遺産[せかいしぜんいさん] の 知床[しれとこ] が あり 、 冬[ふゆ] には 流氷[りゅうひょう] が やって来[き]ます 。 | Its Shiretoko area is a World Natural Heritage site, and sea ice drifts in each winter. | unesco
 - 牛[うし] が たくさん います 。 牛乳[ぎゅうにゅう] を たくさん 作[つく]ります 。 | 酪農[らくのう] が 盛[さか]んで 、 生乳[せいにゅう] の 生産量[せいさんりょう] が 全国[ぜんこく]一[いち] です 。 | It's dairy country, and produces more milk than anywhere else in Japan. | maff-milk
-- 日本[にほん] で いちばん 北[きた] に あって 、 いちばん 広[ひろ]い です 。 | 日本[にほん] の 最北端[さいほくたん] に あり 、 都道府県[とどうふけん] の 中[なか] で 面積[めんせき] が 最大[さいだい] です 。 | It's the furthest north, and the largest of them all. | gsi-area
+- 日本[にほん] で いちばん 北[きた] に あって 、 いちばん 広[ひろ]い です 。 | 日本[にほん] の 最北端[さいほくたん] に あり 、 都道府県[とどうふけん] の 中[なか] で 面積[めんせき] が 最大[さいだい] です 。 | It's the farthest north, and the largest of them all. | gsi-area
 @ aomori | pref | 青森県 | あおもりけん | Aomori | 2 | 140.74,40.82 | capital=aomori-city
 - 三内丸山遺跡[さんないまるやまいせき] が あります 。 とても 古[ふる]い 村[むら] の あと です 。 | 縄文時代[じょうもんじだい] の 大[おお]きな 集落[しゅうらく] の 跡[あと] 、 三内丸山遺跡[さんないまるやまいせき] が あります 。 | The remains of a large Jomon village, Sannai-Maruyama, are here. | unesco
 - 本州[ほんしゅう] の いちばん 北[きた] に あります 。 | 本州[ほんしゅう] の 最北端[さいほくたん] に 位置[いち]します 。 | It's at the northern tip of Honshu. | gsi-ends
@@ -41,7 +41,7 @@
 - 夏[なつ] に 、 大[おお]きい 七夕[たなばた] の 祭[まつ]り が あります 。 | 八月[はちがつ] の 七夕[たなばた]まつり で は 、 色[いろ]とりどり の 大[おお]きな 飾[かざ]り が 商店街[しょうてんがい] を 彩[いろど]ります 。 | In August, huge paper streamers hang over the shopping streets for the star festival. | sendai
 - 東北地方[とうほくちほう] で いちばん 人[ひと] が 多[おお]い です 。 | 東北地方[とうほくちほう] で 最[もっと]も 人口[じんこう] の 多[おお]い 県[けん] です 。 | It has more people than any other prefecture in Tohoku. | stat-pop
 @ akita | pref | 秋田県 | あきたけん | Akita | 5 | 140.4,39.7 | capital=akita-city
-- 日本[にほん] で いちばん 深[ふか]い 湖[みずうみ] が あります 。 | 水深[すいしん] 423 メートル 、 日本[にほん]一[いち] 深[ふか]い 湖[みずうみ] が あります 。 | The deepest lake in Japan is here: 423 metres. | gsi-lake
+- 日本[にほん] で いちばん 深[ふか]い 湖[みずうみ] が あります 。 | 水深[すいしん] 423 メートル 、 日本[にほん]一[いち] 深[ふか]い 湖[みずうみ] が あります 。 | The deepest lake in Japan is here: 423 meters. | gsi-lake
 - 夏[なつ] の 「 竿燈[かんとう] 」 祭[まつ]り で は 、 明[あ]かり が たくさん ついた 長[なが]い 棒[ぼう] を 、 手[て] や 頭[あたま] に のせます 。 | 夏[なつ] の 竿燈[かんとう]まつり で は 、 提灯[ちょうちん] を 連[つら]ねた 長[なが]い 竿[さお] を 手[て] や 額[ひたい] で 支[ささ]えます 。 | At its summer festival, people balance tall poles hung with dozens of lanterns. | bunka-folk
 - 「 きりたんぽ 」 の なべ が 有名[ゆうめい] です 。 お米[こめ] で 作[つく]ります 。 | つぶした ご飯[はん] を 棒[ぼう] に 巻[ま]いて 焼[や]く 「 きりたんぽ 」 の 鍋[なべ] が 郷土料理[きょうどりょうり] です 。 | Its hotpot has kiritanpo: mashed rice toasted around a stick. | maff-food
 - 冬[ふゆ] 、 「 なまはげ 」 が 家[いえ] に 来[き]ます 。 こわい 顔[かお] の 神様[かみさま] です 。 | 大[おお]みそか の 夜[よる] 、 鬼[おに] の ような 面[めん] を つけた 「 なまはげ 」 が 家々[いえいえ] を 回[まわ]ります 。 | On New Year's Eve, namahage in fearsome masks go from house to house. | bunka-folk
@@ -79,7 +79,7 @@
 - 川越[かわごえ] に 、 古[ふる]くて 黒[くろ]い 家[いえ] が 並[なら]んで います 。 | 川越[かわごえ] に は 、 黒[くろ]い 蔵造[くらづく]り の 町並[まちな]み が 残[のこ]って います 。 | Rows of old black storehouses still stand in Kawagoe. | bunka-town
 - 東京[とうきょう] の すぐ 北[きた] です 。 海[うみ] は ありません 。 | 東京都[とうきょうと] の 北[きた] に 接[せっ]する 内陸県[ないりくけん] です 。 | It's just north of Tokyo, and has no coast. | map
 @ chiba | pref | 千葉県 | ちばけん | Chiba | 12 | 140.2,35.5 | capital=chiba-city
-- 高[たか]い 山[やま] が ありません 。 いちばん 高[たか]い 山[やま] は 408 メートル です 。 | 最高峰[さいこうほう] でも 標高[ひょうこう] 408 メートル で 、 500 メートル を 超[こ]える 山[やま] が ない 唯一[ゆいいつ] の 都道府県[とどうふけん] です 。 | Its highest point is only 408 metres. Every other prefecture has a mountain over 500. | gsi-peak
+- 高[たか]い 山[やま] が ありません 。 いちばん 高[たか]い 山[やま] は 408 メートル です 。 | 最高峰[さいこうほう] でも 標高[ひょうこう] 408 メートル で 、 500 メートル を 超[こ]える 山[やま] が ない 唯一[ゆいいつ] の 都道府県[とどうふけん] です 。 | Its highest point is only 408 meters. Every other prefecture has a mountain over 500. | gsi-peak
 - 半島[はんとう] が あります 。 太平洋[たいへいよう] と 東京湾[とうきょうわん] の 間[あいだ] です 。 | 太平洋[たいへいよう] と 東京湾[とうきょうわん] に 挟[はさ]まれた 半島[はんとう] が 大部分[だいぶぶん] を 占[し]めます 。 | Most of it is a peninsula between the Pacific and Tokyo Bay. | map
 - 落花生[らっかせい]（ ピーナッツ ） で 有名[ゆうめい] です 。 | 落花生[らっかせい] の 収穫量[しゅうかくりょう] が 全国[ぜんこく]一[いち] です 。 | It grows more peanuts than anywhere else in Japan. | maff-bean
 - 成田[なりた] に 大[おお]きな 空港[くうこう] が あります 。 | 国際線[こくさいせん] の 多[おお]い 成田空港[なりたくうこう] が あります 。 | Narita Airport is here. | mlit-air
@@ -97,13 +97,13 @@
 - 横浜[よこはま] の 港[みなと] が 有名[ゆうめい] です 。 東京[とうきょう] の すぐ 南[みなみ] です 。 | 東京都[とうきょうと] の 南[みなみ] に 接[せっ]し 、 港町[みなとまち] 横浜[よこはま] が あります 。 | It's just south of Tokyo, and has the port of Yokohama. | map
 @ niigata | pref | 新潟県 | にいがたけん | Niigata | 15 | 138.9,37.4 | capital=niigata-city
 ~ 新 is usually しん or あたら(しい). In place names it's often にい.
-- 佐渡[さど] に 、 昔[むかし] 金[きん] を とった 山[やま] が あります 。 世界遺産[せかいいさん] です 。 | 2024 年[ねん] に 、 佐渡島[さど] の 金山[きんざん] が 世界文化遺産[せかいぶんかいさん] に なりました 。 | The old gold mines on Sado Island became a World Heritage site in 2024. | unesco
+- 佐渡[さど] に 、 昔[むかし] 金[きん] を とった 山[やま] が あります 。 世界遺産[せかいいさん] です 。 | 2024 年[ねん] に 、 佐渡[さど] の 金山[きんざん] が 世界文化遺産[せかいぶんかいさん] に なりました 。 | The old gold mines on Sado Island became a World Heritage site in 2024. | unesco
 - 冬[ふゆ] 、 雪[ゆき] が とても たくさん 降[ふ]ります 。 | 山沿[やまぞ]い を 中心[ちゅうしん] に 、 日本[にほん] でも 有数[ゆうすう] の 豪雪地帯[ごうせつちたい] です 。 | Some of the heaviest snow in Japan falls on its mountains. | jma-snow
 - 日本[にほん] で いちばん 長[なが]い 川[かわ] が 、 ここ で 海[うみ] に 出[で]ます 。 | 日本[にほん]一[いち] 長[なが]い 川[かわ] が 、 ここ で 海[うみ] に 注[そそ]ぎます 。 | The longest river in Japan reaches the sea here. | mlit-river
 - お米[こめ] で とても 有名[ゆうめい] です 。 | 米[こめ] の 収穫量[しゅうかくりょう] が 、 全国[ぜんこく] でも 特[とく]に 多[おお]い 県[けん] です 。 | It's one of Japan's top rice-growing prefectures. | maff-rice
 @ toyama | pref | 富山県 | とやまけん | Toyama | 16 | 137.2,36.65 | capital=toyama-city
 - 高岡[たかおか] で 、 銅[どう] の もの を 作[つく]ります 。 お寺[てら] の 鐘[かね] も 作[つく]ります 。 | 高岡[たかおか] は 、 梵鐘[ぼんしょう] など の 銅器[どうき] の 産地[さんち] です 。 | Takaoka makes copperware, including temple bells. | meti
-- 日本[にほん] で いちばん 高[たか]い ダム が あります 。 186 メートル です 。 | 高[たか]さ 186 メートル 、 日本[にほん]一[いち] 高[たか]い 黒部[くろべ]ダム が あります 。 | Kurobe Dam, the tallest in Japan at 186 metres, is here. | dam
+- 日本[にほん] で いちばん 高[たか]い ダム が あります 。 186 メートル です 。 | 高[たか]さ 186 メートル 、 日本[にほん]一[いち] 高[たか]い 黒部[くろべ]ダム が あります 。 | Kurobe Dam, the tallest in Japan at 186 meters, is here. | dam
 - 「 ますずし 」 が 有名[ゆうめい] です 。 ます は 魚[さかな] です 。 | 笹[ささ] で 包[つつ]んだ 「 ますずし 」 が 名物[めいぶつ] です 。 | Its specialty is masuzushi: trout sushi wrapped in bamboo leaves. | maff-food
 - 春[はる] 、 海[うみ] で 「 ほたるいか 」 が 光[ひか]ります 。 | 春[はる] に は 、 青白[あおじろ]く 光[ひか]る ほたるいか が 湾[わん] に 集[あつ]まります 。 | In spring, glowing firefly squid fill its bay. | bunka-nature
 @ ishikawa | pref | 石川県 | いしかわけん | Ishikawa | 17 | 136.75,36.8 | capital=kanazawa
@@ -161,7 +161,7 @@
 - 千年[せんねん] 以上[いじょう] 、 日本[にほん] の 都[みやこ] でした 。 | 794 年[ねん] から 千年[せんねん] 以上[いじょう] 、 都[みやこ] が 置[お]かれて いました 。 | It was the capital for over a thousand years, from 794. | kyoto
 @ osaka | pref | 大阪府 | おおさかふ | Osaka | 27 | 135.5,34.6 | capital=osaka-city
 - 二番目[にばんめ] に 小[ちい]さい です 。 でも 、 人[ひと] は とても 多[おお]い です 。 | 面積[めんせき] は 全国[ぜんこく] で 二番目[にばんめ] に 小[ちい]さい です が 、 人口[じんこう] は 三番目[さんばんめ] に 多[おお]い です 。 | It's the second smallest, but has the third most people. | gsi-area
-- 堺[さかい] で 、 包丁[ほうちょう] を 作[つく]ります 。 とても 有名[ゆうめい] です 。 | 堺[さかい] の 包丁[ほうちょう] は 、 国[くに] の 伝統的工芸品[でんとうてきこうげいひん] です 。 | Kitchen knives from Sakai are one of Japan's recognised traditional crafts. | meti
+- 堺[さかい] で 、 包丁[ほうちょう] を 作[つく]ります 。 とても 有名[ゆうめい] です 。 | 堺[さかい] の 包丁[ほうちょう] は 、 国[くに] の 伝統的工芸品[でんとうてきこうげいひん] です 。 | Kitchen knives from Sakai are one of Japan's recognized traditional crafts. | meti
 - とても 大[おお]きな 、 昔[むかし] の お墓[はか] が あります 。 世界遺産[せかいいさん] です 。 | 国内[こくない] 最大[さいだい] の 古墳[こふん] を 含[ふく]む 百舌鳥[もず]・古市古墳群[ふるいちこふんぐん] が 世界文化遺産[せかいぶんかいさん] です 。 | The largest ancient burial mound in Japan is here, part of a World Heritage site. | unesco
 - たこ焼[や]き で 有名[ゆうめい] です 。 2025 年[ねん] に 万博[ばんぱく] が ありました 。 | たこ焼[や]き で 知[し]られ 、 2025 年[ねん] に は 万博[ばんぱく] が 開[ひら]かれました 。 | It's famous for takoyaki, and hosted the World Expo in 2025. | expo
 @ hyogo | pref | 兵庫県 | ひょうごけん | Hyogo | 28 | 134.8,35.05 | capital=kobe
@@ -181,7 +181,7 @@
 - みかん を たくさん 作[つく]ります 。 | みかん の 収穫量[しゅうかくりょう] が 全国[ぜんこく]一[いち] です 。 | It grows more mikan oranges than anywhere else in Japan. | maff-fruit
 - 梅[うめ]干[ぼ]し で とても 有名[ゆうめい] です 。 | 梅[うめ] の 収穫量[しゅうかくりょう] が 全国[ぜんこく]一[いち] で 、 梅干[うめぼ]し も 有名[ゆうめい] です 。 | It grows the most ume in Japan, and is famous for pickling them. | maff-fruit
 @ tottori | pref | 鳥取県 | とっとりけん | Tottori | 31 | 133.85,35.35 | capital=tottori-city
-~ 鳥 is とり and 取 is と(る) or とり. Say とり and とり together quickly, and you get とっとり.
+~ 鳥 is とり and 取 is と(る) or とり. A way to remember it: say とり and とり together quickly, and you get とっとり.
 - 青[あお]い 模様[もよう] の 布[ぬの] を 作[つく]ります 。 「 弓浜絣[ゆみはまがすり] 」 です 。 | 藍[あい]染[ぞ]め の 綿織物[めんおりもの]「 弓浜絣[ゆみはまがすり] 」 が 伝統工芸[でんとうこうげい] です 。 | Its craft is Yumihama-gasuri, a cotton cloth with indigo patterns. | meti
 - 梨[なし] で 有名[ゆうめい] です 。 | 梨[なし] の 産地[さんち] と して 知[し]られて います 。 | It's known for its pears. | maff-fruit
 - 人[ひと] が いちばん 少[すく]ない です 。 | 都道府県[とどうふけん] の 中[なか] で 、 人口[じんこう] が 最[もっと]も 少[すく]ない です 。 | It has the fewest people of all 47. | stat-pop
@@ -269,7 +269,7 @@
 - 「 紅型[びんがた] 」 と いう 、 明[あか]るい 色[いろ] の 布[ぬの] を 作[つく]ります 。 | 鮮[あざ]やか な 色[いろ] で 模様[もよう] を 染[そ]める 「 紅型[びんがた] 」 が 伝統工芸[でんとうこうげい] です 。 | Its craft is bingata, brightly dyed cloth. | meti
 - さとうきび を 作[つく]ります 。 砂糖[さとう] に なります 。 | さとうきび の 産地[さんち] と して 知[し]られて います 。 | It's known for sugar cane. | maff-cane
 - 首里城[しゅりじょう] の あと など 、 昔[むかし] の お城[しろ] の あと は 世界遺産[せかいいさん] です 。 | 琉球王国[りゅうきゅうおうこく] の 城[しろ] の 跡[あと] など が 、 世界文化遺産[せかいぶんかいさん] です 。 | The castle ruins of the Ryukyu Kingdom are a World Heritage site. | unesco
-- 県庁[けんちょう] が 日本[にほん] で いちばん 南[みなみ] に あります 。 冬[ふゆ] も 暖[あたた]かい です 。 | 県庁[けんちょう] が 日本[にほん] で 最[もっと]も 南[みなみ] に あり 、 冬[ふゆ] でも 暖[あたた]かい です 。 | Its capital is further south than any other, and even winter is warm. | jma-temp
+- 県庁[けんちょう] が 日本[にほん] で いちばん 南[みなみ] に あります 。 冬[ふゆ] も 暖[あたた]かい です 。 | 県庁[けんちょう] が 日本[にほん] で 最[もっと]も 南[みなみ] に あり 、 冬[ふゆ] でも 暖[あたた]かい です 。 | Its capital is farther south than any other, and even winter is warm. | jma-temp
 
 # capitals
 @ sapporo | city | 札幌市 | さっぽろし | Sapporo | 1 | 141.354,43.062 | capital
@@ -350,7 +350,7 @@
 @ shimonoseki | city | 下関市 | しものせきし | Shimonoseki | 35 | 130.941,33.958
 - 本州[ほんしゅう] の いちばん 西[にし] の 市[し] です 。 「 ふぐ 」 と いう 魚[さかな] が 有名[ゆうめい] です 。 | 本州[ほんしゅう] の 西[にし]の端[はし] に あり 、 ふぐ で 知[し]られて います 。 | At the western tip of Honshu, and known for pufferfish. | gsi-ends
 @ kitakyushu | city | 北九州市 | きたきゅうしゅうし | Kitakyushu | 40 | 130.875,33.883
-- 九州[きゅうしゅう] の いちばん 北[きた] の 大[おお]きな 町[まち] です 。 | 九州[きゅうしゅう] の 北[きた]の端[はし] に ある 大都市[だいとし] です 。 | A big city at the northern tip of Kyushu. | map
+- 昔[むかし] の 大[おお]きな 鉄[てつ] の 工場[こうじょう] が 世界遺産[せかいいさん] です 。 海[うみ] の すぐ 向[む]こう は 本州[ほんしゅう] です 。 | 古[ふる]い 製鉄所[せいてつじょ] が 世界文化遺産[せかいぶんかいさん] で 、 海峡[かいきょう] の 向[む]こう は 本州[ほんしゅう] です 。 | Its old steelworks are a World Heritage site, and Honshu is just across the strait. | unesco
 @ sasebo | city | 佐世保市 | させぼし | Sasebo | 42 | 129.715,33.18
 - 近[ちか]く の 海[うみ] に 、 200 より 多[おお]い 島[しま] が あります 。 | 200 余[あま]り の 島[しま] が 集[あつ]まる 九十九島[くじゅうくしま] が あります 。 | More than 200 islands crowd the sea beside it. | city
 @ beppu | city | 別府市 | べっぷし | Beppu | 44 | 131.491,33.285
@@ -382,7 +382,7 @@
 @ tokyo-wan | bay | 東京湾 | とうきょうわん | Tokyo Bay | 12,13,14 | 139.83,35.47
 - 千葉[ちば] と 神奈川[かながわ] の 間[あいだ] の 湾[わん] です 。 | 房総半島[ぼうそうはんとう] と 三浦半島[みうらはんとう] に 囲[かこ]まれた 湾[わん] です 。 | The bay between Chiba and Kanagawa. | map
 @ suruga-wan | bay | 駿河湾 | するがわん | Suruga Bay | 22 | 138.55,34.85
-- 日本[にほん] で いちばん 深[ふか]い 湾[わん] です 。 富士山[ふじさん] が 見[み]えます 。 | 水深[すいしん] 約[やく] 2500 メートル 、 日本[にほん]一[いち] 深[ふか]い 湾[わん] で 、 富士山[ふじさん] も 望[のぞ]めます 。 | Japan's deepest bay, about 2,500 metres down, in view of Mount Fuji. | suruga
+- 日本[にほん] で いちばん 深[ふか]い 湾[わん] です 。 富士山[ふじさん] が 見[み]えます 。 | 水深[すいしん] 約[やく] 2500 メートル 、 日本[にほん]一[いち] 深[ふか]い 湾[わん] で 、 富士山[ふじさん] も 望[のぞ]めます 。 | Japan's deepest bay, about 2,500 meters down, in view of Mount Fuji. | suruga
 @ ise-wan | bay | 伊勢湾 | いせわん | Ise Bay | 23,24 | 136.72,34.8
 - 愛知[あいち] と 三重[みえ] の 間[あいだ] の 湾[わん] です 。 | 愛知[あいち] と 三重[みえ] に 囲[かこ]まれた 湾[わん] です 。 | The bay between Aichi and Mie. | map
 @ osaka-wan | bay | 大阪湾 | おおさかわん | Osaka Bay | 27,28 | 135.2,34.53
@@ -423,7 +423,7 @@
 @ towada-ko | lake | 十和田湖 | とわだこ | Lake Towada | 2,5 | 140.88,40.46 | draw=towada
 - 青森[あおもり] と 秋田[あきた] の 間[あいだ] に あります 。 火山[かざん] が 作[つく]りました 。 | 青森[あおもり] と 秋田[あきた] の 境[さかい] に ある 、 火山[かざん] の 活動[かつどう] で できた 湖[みずうみ] です 。 | A volcanic lake on the border of Aomori and Akita. | env-park
 @ tazawa-ko | lake | 田沢湖 | たざわこ | Lake Tazawa | 5 | 140.66,39.72 | draw=tazawa
-- 日本[にほん] で いちばん 深[ふか]い です 。 423 メートル です 。 | 水深[すいしん] 423 メートル 、 日本[にほん]一[いち] 深[ふか]い 湖[みずうみ] です 。 | Japan's deepest lake, at 423 metres. | gsi-lake
+- 日本[にほん] で いちばん 深[ふか]い です 。 423 メートル です 。 | 水深[すいしん] 423 メートル 、 日本[にほん]一[いち] 深[ふか]い 湖[みずうみ] です 。 | Japan's deepest lake, at 423 meters. | gsi-lake
 @ inawashiro-ko | lake | 猪苗代湖 | いなわしろこ | Lake Inawashiro | 7 | 140.09,37.48 | draw=inawashiro
 - 福島[ふくしま] の 真[ま]ん中[なか] の 、 大[おお]きな 湖[みずうみ] です 。 | 福島[ふくしま] の 中央部[ちゅうおうぶ] に ある 、 日本[にほん] で 四番目[よんばんめ] に 大[おお]きい 湖[みずうみ] です 。 | Japan's fourth largest lake, in the middle of Fukushima. | gsi-lake
 @ kasumigaura | lake | 霞ヶ浦 | かすみがうら | Lake Kasumigaura | 8 | 140.38,36.04 | draw=kasumigaura
@@ -435,25 +435,25 @@
 
 # mountains
 @ daisetsuzan | mountain | 大雪山 | たいせつざん | Mount Taisetsu | 1 | 142.854,43.664
-- 北海道[ほっかいどう] の 真[ま]ん中[なか] の 山[やま] です 。 いちばん 高[たか]い ところ は 2291 メートル です 。 | 北海道[ほっかいどう] の 中央[ちゅうおう] に 連[つら]なる 山々[やまやま] で 、 最高峰[さいこうほう] は 2291 メートル です 。 | A group of peaks in the middle of Hokkaido, up to 2,291 metres. | gsi-peak
+- 北海道[ほっかいどう] の 真[ま]ん中[なか] の 山[やま] です 。 いちばん 高[たか]い ところ は 2291 メートル です 。 | 北海道[ほっかいどう] の 中央[ちゅうおう] に 連[つら]なる 山々[やまやま] で 、 最高峰[さいこうほう] は 2291 メートル です 。 | A group of peaks in the middle of Hokkaido, up to 2,291 meters. | gsi-peak
 ~ The mountain's name is たいせつざん on official maps, and the national park's is だいせつざん. You'll hear both.
 @ chokaisan | mountain | 鳥海山 | ちょうかいさん | Mount Chokai | 5,6 | 140.049,39.099
-- 山形[やまがた] と 秋田[あきた] の 間[あいだ] の 、 海[うみ] に 近[ちか]い 山[やま] です 。 | 山形[やまがた] と 秋田[あきた] の 県境[けんきょう] に 立[た]つ 、 日本海[にほんかい] に 近[ちか]い 火山[かざん] です 。 | A volcano near the sea, on the border of Yamagata and Akita. | gsi-peak
+- 山形[やまがた] と 秋田[あきた] の 間[あいだ] の 、 海[うみ] に 近[ちか]い 山[やま] です 。 | 山形[やまがた] と 秋田[あきた] の 県境[けんざかい] に 立[た]つ 、 日本海[にほんかい] に 近[ちか]い 火山[かざん] です 。 | A volcano near the sea, on the border of Yamagata and Akita. | gsi-peak
 @ ou | mountain | 奥羽山脈 | おううさんみゃく | Ou Mountains | 2,3,4,5,6,7 | 140.8,39.3 | range
 - 東北[とうほく] の 真[ま]ん中[なか] を 、 北[きた] から 南[みなみ] へ 長[なが]く 続[つづ]きます 。 | 東北地方[とうほくちほう] の 中央[ちゅうおう] を 南北[なんぼく] に 貫[つらぬ]く 、 日本[にほん]一[いち] 長[なが]い 山脈[さんみゃく] です 。 | Japan's longest mountain range, down the middle of Tohoku. | ou
 @ tateyama | mountain | 立山 | たてやま | Mount Tateyama | 16 | 137.62,36.573
-- 富山[とやま] の 高[たか]い 山[やま] です 。 春[はる] に も 雪[ゆき] の 壁[かべ] が あります 。 | 富山[とやま] の 3015 メートル の 山[やま] で 、 春[はる] に は 雪[ゆき] の 壁[かべ] の 間[あいだ] を 歩[ある]けます 。 | A 3,015 metre mountain in Toyama. In spring you can walk between walls of snow. | gsi-peak
+- 富山[とやま] の 高[たか]い 山[やま] です 。 春[はる] に も 雪[ゆき] の 壁[かべ] が あります 。 | 富山[とやま] の 3015 メートル の 山[やま] で 、 春[はる] に は 雪[ゆき] の 壁[かべ] の 間[あいだ] を 歩[ある]けます 。 | A 3,015 meter mountain in Toyama. In spring you can walk between walls of snow. | gsi-peak
 @ hida | mountain | 飛騨山脈 | ひださんみゃく | Hida Mountains (Northern Alps) | 15,16,20,21 | 137.65,36.3 | range
-- 「 北[きた]アルプス 」 と も 言[い]います 。 3000 メートル より 高[たか]い 山[やま] が あります 。 | 「 北[きた]アルプス 」 と も 呼[よ]ばれ 、 3000 メートル 級[きゅう] の 山[やま] が 並[なら]びます 。 | Also called the Northern Alps, with peaks over 3,000 metres. | gsi-peak
+- 「 北[きた]アルプス 」 と も 言[い]います 。 3000 メートル より 高[たか]い 山[やま] が あります 。 | 「 北[きた]アルプス 」 と も 呼[よ]ばれ 、 3000 メートル 級[きゅう] の 山[やま] が 並[なら]びます 。 | Also called the Northern Alps, with peaks over 3,000 meters. | gsi-peak
 @ asamayama | mountain | 浅間山 | あさまやま | Mount Asama | 10,20 | 138.523,36.406
-- 群馬[ぐんま] と 長野[ながの] の 間[あいだ] の 火山[かざん] です 。 | 群馬[ぐんま] と 長野[ながの] の 県境[けんきょう] に ある 活火山[かつかざん] です 。 | An active volcano on the border of Gunma and Nagano. | jma-volcano
+- 群馬[ぐんま] と 長野[ながの] の 間[あいだ] の 火山[かざん] です 。 | 群馬[ぐんま] と 長野[ながの] の 県境[けんざかい] に ある 活火山[かつかざん] です 。 | An active volcano on the border of Gunma and Nagano. | jma-volcano
 @ fujisan | mountain | 富士山 | ふじさん | Mount Fuji | 19,22 | 138.727,35.361
-- 日本[にほん] で いちばん 高[たか]い 山[やま] です 。 3776 メートル です 。 | 標高[ひょうこう] 3776 メートル 、 日本[にほん]一[いち] 高[たか]い 山[やま] です 。 | At 3,776 metres, the highest mountain in Japan. | gsi-peak
+- 日本[にほん] で いちばん 高[たか]い 山[やま] です 。 3776 メートル です 。 | 標高[ひょうこう] 3776 メートル 、 日本[にほん]一[いち] 高[たか]い 山[やま] です 。 | At 3,776 meters, the highest mountain in Japan. | gsi-peak
 @ daisen | mountain | 大山 | だいせん | Mount Daisen | 31 | 133.546,35.371
 ~ 大山 is おおやま in Kanagawa, but だいせん in Tottori. Around here, 山 is often せん.
 - 中国地方[ちゅうごくちほう] で いちばん 高[たか]い 山[やま] です 。 | 中国地方[ちゅうごくちほう] の 最高峰[さいこうほう] です 。 | The highest mountain in the Chugoku region. | gsi-peak
 @ ishizuchisan | mountain | 石鎚山 | いしづちさん | Mount Ishizuchi | 38 | 133.115,33.768
-- 四国[しこく] で いちばん 高[たか]い 山[やま] です 。 1982 メートル です 。 | 標高[ひょうこう] 1982 メートル 、 四国[しこく] の 最高峰[さいこうほう] です 。 | At 1,982 metres, the highest mountain in Shikoku. | gsi-peak
+- 四国[しこく] で いちばん 高[たか]い 山[やま] です 。 1982 メートル です 。 | 標高[ひょうこう] 1982 メートル 、 四国[しこく] の 最高峰[さいこうほう] です 。 | At 1,982 meters, the highest mountain in Shikoku. | gsi-peak
 @ asosan | mountain | 阿蘇山 | あそさん | Mount Aso | 43 | 131.104,32.884
 - 熊本[くまもと] の 大[おお]きな 火山[かざん] です 。 中[なか] に 町[まち] も あります 。 | 世界[せかい] でも 有数[ゆうすう] の 大[おお]きさ の カルデラ の 中[なか] に 、 人[ひと] が 暮[く]らして います 。 | A volcano in Kumamoto. Towns and rail lines fit inside its huge crater basin. | gsi-peak
 @ sakurajima | mountain | 桜島 | さくらじま | Sakurajima | 46 | 130.657,31.585
@@ -523,9 +523,9 @@
 # climate
 @ c-hokkaido | climate | 北海道の気候 | ほっかいどうのきこう | Hokkaido climate | 1 | 142.8,43.4
 - 冬[ふゆ] は とても 寒[さむ]く 、 梅雨[つゆ] は はっきり しません 。 | 冬[ふゆ] の 寒[さむ]さ が 厳[きび]しく 、 梅雨[つゆ] が はっきり しません 。 | Very cold winters, and no clear rainy season. | jma-climate
-@ c-japansea | climate | 日本海側の気候 | にほんかいがわのきこう | Japan Sea side climate | 5,6,15,16,17,18,31,32 | 138.2,37.3
+@ c-japansea | climate | 日本海側の気候 | にほんかいがわのきこう | Sea of Japan coast climate | 5,6,15,16,17,18,31,32 | 138.2,37.3
 - 冬[ふゆ] に 雪[ゆき] が たくさん 降[ふ]ります 。 | 冬[ふゆ] は 北西[ほくせい] の 季節風[きせつふう] の 影響[えいきょう] で 、 雪[ゆき] が 多[おお]く 降[ふ]ります 。 | Winter winds from the north-west bring a lot of snow. | jma-climate
-@ c-pacific | climate | 太平洋側の気候 | たいへいようがわのきこう | Pacific side climate | 8,12,13,14,22,23,24,39,45 | 139.9,35.4
+@ c-pacific | climate | 太平洋側の気候 | たいへいようがわのきこう | Pacific coast climate | 8,12,13,14,22,23,24,39,45 | 139.9,35.4
 - 夏[なつ] は 雨[あめ] が 多[おお]い です 。 冬[ふゆ] は 晴[は]れ の 日[ひ] が 多[おお]い です 。 | 夏[なつ] は 雨[あめ] が 多[おお]く 蒸[む]し暑[あつ]く 、 冬[ふゆ] は 乾燥[かんそう]した 晴[は]れ の 日[ひ] が 続[つづ]きます 。 | Hot, rainy summers, and dry winters with plenty of sun. | jma-climate
 @ c-inland | climate | 内陸の気候 | ないりくのきこう | Inland climate | 19,20 | 138.1,36.1
 - 海[うみ] から 遠[とお]い です 。 夏[なつ] と 冬[ふゆ] の 気温[きおん] が とても ちがいます 。 | 海[うみ] から 離[はな]れて いて 、 夏[なつ] と 冬[ふゆ] 、 昼[ひる] と 夜[よる] の 気温[きおん] の 差[さ] が 大[おお]きい です 。 | Far from the sea, with a big gap between summer and winter, and between day and night. | jma-climate

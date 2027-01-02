@@ -95,7 +95,7 @@ export const OUTING_WORDS = {
   "場": "the mood in the room",
   "回して": "keeping going (from 回す)",
   "ないでしょ": "haven't, have you",
-  "あと": "left, more",
+  "あと": "left, more", "一杯ずつ": "one drink each", "聞くだけ": "just listening", "それでしたら": "in that case (polite)", "ご説明しますね": "I'll explain (polite)", "十分ほどで": "in about ten minutes", "戻ります": "will be back (from 戻る)", "スポーツ用": "for sports",
   "お会計": "the bill, paying",
   "終わりの": "of the end",
   "お時間": "time, politely",

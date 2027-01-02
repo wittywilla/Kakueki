@@ -37,19 +37,11 @@ If you connect either app to a server, the rest of this page applies while you'r
 
 This is how it works on a server, and in the desktop app. Your device turns your password into a **key**, and sends only the key.
 
-```mermaid
-sequenceDiagram
-    participant You
-    participant Device as Your device
-    participant Server
-    You->>Device: Name and password
-    Device->>Server: Name
-    Server-->>Device: Salt (random, not secret)
-    Note over Device: Password + salt, mixed<br/>600,000 times, makes a key
-    Device->>Server: Name and key
-    Note over Server: Hashes the key again and<br/>compares it with what's stored
-    Server-->>Device: Signed in
-```
+1. You type your name and password.
+2. Your device sends only the name. The server answers with that account's **salt**: some random characters that aren't secret.
+3. Your device mixes the password with the salt 600,000 times. What comes out is the key.
+4. Your device sends the name and the key.
+5. The server hashes the key again and compares it with what's stored. If they match, you're in.
 
 | Step | How |
 |---|---|
@@ -74,7 +66,10 @@ Using either one lets you choose a new password on your device. It also signs ou
 
 - 10 wrong tries a minute from one address.
 - 20 wrong tries in 15 minutes for one account, wherever they come from.
+- Resetting your progress or deleting your account asks for your password again. Wrong tries there count towards the same limits.
 - A wrong name and a wrong password get the same answer, so sign-in doesn't reveal who has an account.
+
+**Parental controls** have a PIN of their own. It's kept like a password: only a slow, salted hash, never the PIN. After four wrong ones, each costs a longer wait. A short PIN can still be worked out by someone who can read the server's or computer's files. [For parents](PARENTS.md).
 
 ## What the server can see
 
@@ -82,9 +77,11 @@ Kakueki isn't end-to-end encrypted. The server reads your progress to plan your 
 
 - your name, your settings, and when you joined,
 - your answers, writing progress, stories, test results and points,
-- any issue reports you send.
+- any problem reports you send to its owner, with your name. [What's in one](GUIDE.md#report-a-problem).
 
 It doesn't store recordings of your voice.
+
+You can [reset your progress or delete your account](GUIDE.md#start-again-or-delete-your-account) in Settings, unless the owner has turned that off. What you erase is taken out of the database file itself, not just hidden. Backups made earlier still have it, until they're replaced or the owner deletes them.
 
 ## What this can't protect against
 
@@ -103,10 +100,10 @@ It doesn't store recordings of your voice.
 
 ## What leaves the server
 
-Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. If the owner adds sound-by-sound listening, that comes from Hugging Face and jsDelivr. The optional extra voices run on the server, or wherever the owner points them.
+Kakueki has no tracking, analytics or ads. It contacts GitHub only when the owner checks for an update, installs one, or downloads the voice. A problem report leaves the server only if the owner sends it on, or has turned on **Pass technical reports on by themselves**. It then becomes public, without the person's name. If the owner adds sound-by-sound listening, that comes from Hugging Face and jsDelivr. The optional extra voices run on the server, or wherever the owner points them.
 
 ## Found a security problem?
 
-Please don't put the details in a public issue. [Open an issue](https://github.com/wittywilla/Kakueki/issues/new) that says only that you've found a security problem, and we'll arrange a private way to talk.
+**Never put it in a public issue, and don't use the Report button for it.** Reports can become public. [Open an issue](https://github.com/wittywilla/Kakueki/issues/new) that says only that you've found a security problem, and we'll arrange a private way to talk.
 
 The code is in [`client/secret.js`](../client/secret.js), [`client/account.js`](../client/account.js) and [`server/accounts.js`](../server/accounts.js). Its tests are in [`test/accounts.test.js`](../test/accounts.test.js).

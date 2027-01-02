@@ -1,11 +1,11 @@
-# Colour trains
+# Color trains
 
-You hear a colour and catch the right train. The newcomer level is a short, easy game. N5 to N1 add words, shades and longer lines. This page is for anyone who changes it.
+You hear a color and catch the right train. The newcomer level is a short, easy game. N5 to N1 add words, shades and longer lines. This page is for anyone who changes it.
 
 | File | What's in it |
 |---|---|
 | `client/colour-data.js` | Every word, line, expression and shade, and how a round is put together |
-| `client/colour-eye.js` | How different two colours look, also with colour blindness |
+| `client/colour-eye.js` | How different two colors look, also with color blindness |
 | `client/colour-game.js`, `client/colours.css` | The screens |
 | `test/colours.test.js` | Readings, shades that are too alike, and playing by name alone |
 
@@ -15,13 +15,13 @@ Every pair of trains in a round is measured with CIEDE2000, where about 1 is the
 
 Two trains never meet by chance if one word could fit both, such as 水色 and 薄い青. That's the last part of each entry in `PAINT`.
 
-Nobody needs to see colour. Names can go on the signs, in English or Japanese, and screen readers always hear them.
+Nobody needs to see color. Names can go on the signs, in English or Japanese, and screen readers always hear them.
 
-## Traditional colours
+## Traditional colors
 
-Shades vary from book to book, so the app says "about this colour". Ours start from the JIS values below. Some are moved a little so they can be told apart. Checked on 1 January 2027.
+Shades vary from book to book, so the app says "about this color". Ours start from the JIS values below. Some are moved a little so they can be told apart. Checked on 1 January 2027.
 
-| Name | Ours | [JIS common colour names](https://ja.wikipedia.org/wiki/JIS慣用色名), as listed on Wikipedia | Where the name comes from |
+| Name | Ours | [JIS common color names](https://ja.wikipedia.org/wiki/JIS慣用色名), as listed on Wikipedia | Where the name comes from |
 |---|---|---|---|
 | 抹茶色 | `#B3B872` | 2GY 7.5/4, `#BDBF92` | Powdered green tea. Read from the word itself: we found no page that explains it |
 | 桜色 | `#FBD6E2` | 10RP 9/2.5, `#FFDBED` | [Cherry petals](https://ja.wikipedia.org/wiki/桜色) |

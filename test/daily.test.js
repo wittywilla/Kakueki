@@ -1,4 +1,5 @@
 import test from 'node:test';
+import { readFileSync } from 'node:fs';
 import assert from 'node:assert/strict';
 import { TOWNS, ITEMS, CHECKED } from '../client/trash-rules.js';
 import { PAIRS, TRASH, thing, boxes, month } from '../client/daily-trash.js';
@@ -21,7 +22,8 @@ test('trash: the boxes on offer always include the right one', () => { for (cons
 test('trash: a pair of towns has all its things in both, and at least two go somewhere different', () => { for (const [a, b, keys] of PAIRS) { for (const k of keys) assert.ok(TOWNS[a].items[k] && TOWNS[b].items[k], `${a}, ${b}: ${k}`); const bare = (t, k) => TOWNS[t].kinds[TOWNS[t].items[k][0]][1].split(',')[0]; assert.ok(keys.slice(0, 2).every(k => bare(a, k) !== bare(b, k)), `${a}, ${b}`); } assert.equal(new Set(PAIRS.flatMap(p => p.slice(0, 2))).size >= 8, true); });
 test('trash: what a town says about holes and crushing stays the way its own page has it', () => {
   for (const k of ['hiroshima', 'setagaya', 'yokohama', 'nagoya', 'sapporo']) assert.match(TOWNS[k].items.spray[1], /don't make a hole|not to make a hole/, k); assert.match(TOWNS.kamikatsu.items.spray[1], /then make a hole/);
-  for (const k of ['sapporo', 'kamikatsu', 'yokohama', 'sendai']) assert.match(TOWNS[k].items.can[1], /on't crush/, k);
+  for (const k of ['sapporo', 'yokohama', 'sendai', 'kyoto']) assert.match(TOWNS[k].items.can[1], /on't crush/, k);
+  assert.doesNotMatch(TOWNS.kamikatsu.items.can[1], /crush/, 'Kamikatsu\'s pages say nothing about it'); assert.doesNotMatch(readFileSync('client/daily-trash.js', 'utf8'), /pay for the truck/, 'some city bags carry no fee');
 });
 test('trash: the calendar is a real month, and the second Tuesday really is the second Tuesday', () => { for (let i = 0; i < 200; i++) { const c = month(s); assert.equal(new Date(Date.UTC(2027, c.m - 1, 1)).getUTCDay(), c.first); for (let n = 1; n <= 4; n++) for (let w = 0; w < 7; w++) { const d = c.nth(n, w); assert.equal(new Date(Date.UTC(2027, c.m - 1, d)).getUTCDay(), w); assert.equal(Math.ceil(d / 7), n); } } });
 test('daily: every ending of every visit has a stamp of its own', () => {

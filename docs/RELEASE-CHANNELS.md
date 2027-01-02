@@ -17,7 +17,7 @@ Kakueki uses the same channels as WittyMediaServer. Work moves one way: **testin
 
 ## What an app gets
 
-The apps don't follow a channel and never update themselves. Each numbered release has its own downloads on the [releases page](https://github.com/wittywilla/Kakueki/releases), and you install the new one over the old one. Here's how on [a computer](DESKTOP.md#4-update), and on [a phone or tablet](MOBILE.md#update).
+The apps don't follow a channel and never update themselves. Each numbered release has its own downloads on [Kakueki's downloads page](DOWNLOAD.md), and you install the new one over the old one. Here's how on [a computer](DESKTOP.md#4-update), and on [a phone or tablet](MOBILE.md#update).
 
 An app that's connected to a server shows that server's version of the course.
 
@@ -35,5 +35,5 @@ Before switching, the server makes a backup, then starts the new version by itse
 
 1. On a feature branch, set the version in `package.json`, such as `0.1.1-alpha`, and add its section to `CHANGELOG.md`. Open a pull request to `testing`.
 2. Promote `testing` to `nightly`, then `nightly` to `alpha`, waiting for the checks each time.
-3. Draft a pre-release on `alpha` with the tag `v0.1.1-alpha`, and attach the downloads.
+3. Draft a pre-release on `alpha` with the tag `v0.1.1-alpha`, and attach the downloads. Start from the [release notes template](RELEASE-NOTES.md), which has the terms of every recorded voice.
 4. Look it over, then publish it. Published version tags can't be moved or deleted.

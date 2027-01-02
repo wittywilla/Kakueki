@@ -1,14 +1,14 @@
 # Connecting your devices
 
-**This is for people who run a [Kakueki server](INSTALL.md).** If you only want to study on your phone, tablet or computer, get [the app with everything inside](INSTALL.md#do-you-need-a-server). It doesn't need any of this.
+**This is for people who run a [Kakueki server](INSTALL.md).** If you only want to study on your phone, tablet or computer, get [the app with everything inside](INSTALL.md#do-you-need-a-server). It doesn't need any of this. On an iPhone or iPad, start with [the iPhone and iPad guide](IPHONE.md), which brings you back here when you need it.
 
 A server starts out private: only the computer it runs on can open it. This guide shows how to use it on your phone, tablet and other computers, at home and away.
 
-**The server page can fill in your addresses for you.** Open **Settings > Manage this server > Connect** on the server computer.
+**The server page can fill in your addresses for you.** Open **Settings > Manage this server > Devices** on the server computer.
 
 ## The quickest way: scan a code
 
-1. On the server computer, open **Settings > Manage this server > Connect**.
+1. On the server computer, open **Settings > Manage this server > Devices**.
 2. Choose **Let my home network in**. Kakueki asks for your password, then restarts.
 3. Point your phone's camera at the code that appears, or choose **Scan the code** in [Kakueki or Kakueki Lite](MOBILE.md#connect-to-a-server). The phone must be on the same Wi-Fi.
 
@@ -212,7 +212,7 @@ A new NetBird network lets all of your devices reach each other. You can narrow 
 
 1. **[Create a network](https://docs.zerotier.com/start/)** in ZeroTier Central and copy its Network ID.
 2. **[Install ZeroTier](https://www.zerotier.com/download/)** on the server computer and each device, and join with that ID.
-3. **Let them in.** In Central, open the network's **Member Devices** and authorize each one. Check that you recognise it first.
+3. **Let them in.** In Central, open the network's **Member Devices** and authorize each one. Check that you recognize it first.
 4. **Add https.** Follow [Https at home](#https-at-home), and add the server computer's ZeroTier address to the first line of the `Caddyfile`.
 5. **Open it** on each device, at `https://` followed by the ZeroTier address.
 
@@ -276,8 +276,4 @@ kakueki.example.com {
 
 ## If it doesn't work
 
-- **The page doesn't open:** check that Kakueki and Caddy are both running and the server computer is awake. At home, check that both devices are on the same Wi-Fi, and not a guest network.
-- **The name isn't found:** use the address with numbers. Some phones and networks don't support `.local` names.
-- **There's a certificate warning:** the device doesn't trust `root.crt` yet, or the address isn't on the first line of your `Caddyfile`. On an iPhone, check that you turned it on in **Certificate Trust Settings**.
-- **You sign in and it asks again:** `SECURE_COOKIE=1` is on, but you opened an `http://` address. Use the `https://` one.
-- **Caddy says the address is already in use:** another program is using port 443. Close it, or stop the other web server.
+Look for what you see in [Fix a problem](TROUBLESHOOTING.md#connecting-to-a-server). [Https and certificates](TROUBLESHOOTING.md#https-and-certificates) have a part of their own.

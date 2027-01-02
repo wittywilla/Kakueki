@@ -7,10 +7,10 @@ export const GROUPS = {
   Home: 'doorbell knock door-slide door-open door-close keys phone-ring phone-buzz clock-tick clock-strike cloth umbrella-open',
   'Town, school and shrine': 'school-bell crossing crosswalk footsteps running temple-bell shrine-bell clap-twice offering taiko festival-flute fireworks wind-chime bamboo thunder',
   Vehicles: 'bus-go bus-door bus-button tram-bell bike-bell car-pass plane cabin-ding ferry-horn train-pass train-brake train-toy',
-  Characters: 'char-hello char-happy char-surprised char-puzzled char-giggle char-aww char-sleepy char-nod robot-beep cat-meow purr heartbeat laugh applause',
+  Characters: 'char-hello char-happy char-surprised char-puzzled char-giggle char-aww char-sleepy char-nod robot-beep cat-meow purr heartbeat laugh applause stomach-growl wing-flaps',
   'Trash and objects': 'trash-burn trash-can trash-bottle trash-plastic trash-paper trash-bag trash-lid rinse crush label-peel box',
   'Comedy and play': 'pop boing whoosh slide-up slide-down drum-roll rimshot sad-sting record-scratch thump crash squeak spin rattle whistle clack wood-tap cricket',
-  Music: 'koto shamisen flute music-box gong ding tune-platform',
+  Music: 'koto shamisen lullaby lullaby-new lullaby-end piano-tune piano-end piano-note flute music-box gong ding tune-platform',
   Background: 'rain heavy-rain birds wind waves stream crickets cicadas crowd office cafe kitchen festival bus-ride cabin train-ride',
 };
 // Heard so often that each play is a little higher or lower.

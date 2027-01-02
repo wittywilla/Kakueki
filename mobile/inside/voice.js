@@ -17,5 +17,7 @@ export function createVoice(url, get) {
     const hi = parseInt(key.slice(0, 8), 16), lo = parseInt(key.slice(8), 16); let a = 0, b = n - 1;
     while (a <= b) { const m = (a + b) >> 1, x = index.getUint32(m * 12) - hi || index.getUint32(m * 12 + 4) - lo; if (!x) return [at[m], at[m + 1] - 1]; if (x < 0) a = m + 1; else b = m - 1; } return null;
   }
-  return async function line(text, kana, who) { const v = await ready(), t = text + (kana ? '|' + kana : ''), got = (Object.hasOwn(CAST, who || '') && find(v, voiceKey(t, who))) || find(v, voiceKey(t)); return got ? range(...got) : null; };
+  const where = (v, t, who) => (Object.hasOwn(CAST, who || '') && find(v, voiceKey(t, who))) || find(v, voiceKey(t));
+  async function line(text, kana, who) { const v = await ready(), got = where(v, text + (kana ? '|' + kana : ''), who); return got ? range(...got) : null; }
+  return Object.assign(line, { has: async () => { const v = await ready(); return (text, who) => !!where(v, text, who); } });
 }

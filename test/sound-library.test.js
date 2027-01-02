@@ -15,8 +15,8 @@ test('everything the app plays by name exists', async () => {
   const { FX, BEDS } = await import('../client/sound.js'); for (const f of readdirSync(new URL('client/', root)).filter(f => f.endsWith('.js') && f !== 'sound.js')) { const js = text('client/' + f); for (const [, n] of js.matchAll(/\b(?:sfx|cue)\('([\w-]+)'/g)) assert.ok(FX[n] || names.includes(n), `${f}: ${n}`); for (const [, n] of js.matchAll(/\bambience\('([\w-]+)'/g)) assert.ok(BEDS[n] || SOUNDS.some(s => s.name === n && s.group === 'Background'), `${f}: ${n}`); }
 });
 test('nothing else makes sound its own way, so everything passes the ceiling', () => {
-  // core.js and speak.js play and record voices, and an anime can have a theme song.
-  const MAY = new Set(['sound.js', 'core.js', 'speak.js', 'anime.js']); for (const f of readdirSync(new URL('client/', root), { recursive: true }).map(String).filter(f => f.endsWith('.js') && !MAY.has(f))) assert.ok(!/AudioContext|new Audio\b|createElement\('audio'/.test(text('client/' + f)), f + ' plays sound without sound.js');
+  // core.js and speak.js play and record voices, and an anime can have a theme song. hold.js only pauses what's already playing, and lets it go on. maker-voice.js plays an owner's own recordings of their lesson.
+  const MAY = new Set(['sound.js', 'core.js', 'speak.js', 'anime.js', 'hold.js', 'maker-voice.js']); for (const f of readdirSync(new URL('client/', root), { recursive: true }).map(String).filter(f => f.endsWith('.js') && !MAY.has(f))) assert.ok(!/AudioContext|new Audio\b|createElement\('audio'/.test(text('client/' + f)), f + ' plays sound without sound.js');
 });
 test('an unknown name, and anything before the first touch, is silent', async () => {
   let made = 0, asked = 0; const C = globalThis.AudioContext, F = globalThis.fetch; globalThis.AudioContext = class { constructor() { made++; throw Error('a sound was started'); } }; globalThis.fetch = async () => { asked++; throw Error('off'); };

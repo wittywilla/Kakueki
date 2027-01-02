@@ -68,7 +68,7 @@ class Inside(private val open: (String) -> InputStream) {
         const val CSP = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
         val TYPES = mapOf(
             "html" to "text/html; charset=utf-8", "js" to "text/javascript; charset=utf-8", "css" to "text/css; charset=utf-8", "svg" to "image/svg+xml", "png" to "image/png", "woff2" to "font/woff2",
-            "txt" to "text/plain; charset=utf-8", "mp3" to "audio/mpeg", "webmanifest" to "application/manifest+json", "json" to "application/json", "wasm" to "application/wasm",
+            "txt" to "text/plain; charset=utf-8", "mp3" to "audio/mpeg", "webmanifest" to "application/manifest+json", "json" to "application/json; charset=utf-8", "wasm" to "application/wasm",
         )
 
         private fun nothing(): InputStream = ByteArray(0).inputStream()

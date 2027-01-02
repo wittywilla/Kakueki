@@ -1,4 +1,7 @@
 // Flat drawings for the animated side quests. All original.
+import { lifeFrames } from './life-art.js';
+import { PINS2 } from './life-art2.js';
+import { abroadRooms } from './abroad-art.js';
 import { bothArms } from './arms.js';
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`;
 const c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`;
@@ -6,6 +9,13 @@ const e = (x, y, a, b, f, more = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" 
 const p = (d, f = 'none', more = '') => `<path d="${d}" fill="${f}" ${more}/>`;
 const ln = (d, s, w = 2) => p(d, 'none', `stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
 const t = (x, y, s, f, size = 14, more = '') => `<text x="${x}" y="${y}" fill="${f}" font-size="${size}" font-weight="600" text-anchor="middle" font-family="Hiragino Sans,Noto Sans JP,Yu Gothic UI,sans-serif" ${more}>${s}</text>`;
+// Words painted on something curved, such as the arch over a gate. Each letter sits on the curve and tilts with it.
+// x, y: where the baseline is in the middle. drop: how much lower the sign is at its ends than in the middle (negative for one that sags). half: from the middle to an end. gap: room between letters, in letters.
+// For a straight sign that hangs at an angle, turn the sign and its words together in one <g> instead.
+export const bent = (x, y, size, words, { drop, half, gap = 1.06, fill = '#2A2433', more = '', font = 'Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif' }) => {
+  const all = [...words], wide = c => /[ -~｡-ﾟ]/.test(c) ? .58 : 1, total = all.reduce((n, c) => n + wide(c), 0) * size * gap; let at = -total / 2; const n2 = v => +v.toFixed(2);
+  return `<g fill="${fill}" font-size="${size}" font-weight="700" text-anchor="middle" font-family="${font}" ${more}>${all.map(c => { const w = wide(c) * size * gap, d = at + w / 2; at += w; return `<text transform="translate(${n2(x + d)} ${n2(y + drop * (d / half) ** 2)}) rotate(${n2(Math.atan(2 * drop * d / half ** 2) * 180 / Math.PI)})">${c}</text>`; }).join('')}</g>`;
+};
 const bottle = (body, cap, label) => r(19, 5, 10, 6, cap, 2) + p('M18 11h12l3 8v20a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4V19z', body) + r(15, 23, 18, 11, label);
 const veg = (x, col, rot) => `<g transform="rotate(${rot} ${x} 26)">${p(`M${x - 5} 16h10l-4 27q-1 2-2 0z`, col)}${p(`M${x} 16q-7-9-4-11q3 1 4 6q1-6 4-6q3 3-4 11z`, '#4FA05A')}</g>`;
 const ICON = {
@@ -71,10 +81,12 @@ const FACES = { penda: '-9 -7 9 -7 2.6 - 37,-36 #57447D', ponkotsu: '-11 -14 12 
 export const STAFF_KINDS = [...Object.keys(STAFF), 'tanuki'];
 export const crew = (kind, feet = true) => alive(STAFF[kind](feet), kind, FACES[kind]); // one of them alone, around 0,0
 const staff = (o, x, y, k, feet) => (STAFF[o.staff] ? `<g transform="translate(${x} ${y}) scale(${k})"><g class="npc" id="npc">${alive(STAFF[o.staff](feet), o.staff, FACES[o.staff])}</g></g>` : animal('tanuki', x, y, k, 'npc', feet && '#8A6A4C', `<g transform="translate(13 -27) rotate(28)">${p('M0 0q-10-10 0-22q10 12 0 22z', '#6FAF5A') + ln('M0 2v-18', '#4B8A3C', 1.500)}</g>`, feet && 'down'));
+// One member of staff on their own, for My Station.
+export const staffArt = kind => staff({ staff: kind }, 0, 0, 1, true).replace(' id="npc"', '');
 const thrice = code => [-400, 0, 400].map(x => `<g transform="translate(${x} 0)">${code}</g>`).join('');
 const cloud = (x, y, k = 1, colour = '#fff') => `<g transform="translate(${x} ${y}) scale(${k})">${e(0, 0, 24, 10, colour) + e(-10, -6, 12, 9, colour) + e(9, -8, 14, 11, colour)}</g>`;
-const SKY = { sun: ['#BDE4F4', '#EAF7FB'], rain: ['#8FA3B1', '#C2CDD4'], evening: ['#F5B183', '#FCE3C0'] };
-const sky = (w, h = 150) => `<defs><linearGradient id="sk-${w}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${SKY[w][0]}"/><stop offset="1" stop-color="${SKY[w][1]}"/></linearGradient></defs>${r(0, 0, 400, h, `url(#sk-${w})`)}<g class="drift">${w === 'rain' ? cloud(70, 34, 1, '#7F929F') + cloud(330, 26, .8, '#7F929F') : cloud(70, 34) + cloud(330, 26, .8)}</g>` + (w === 'evening' ? c(26, 78, 20, '#F7824A') : '');
+const SKY = { sun: ['#BDE4F4', '#EAF7FB'], rain: ['#8FA3B1', '#C2CDD4'], evening: ['#F5B183', '#FCE3C0'], night: ['#1B2748', '#3A4870'] };
+const sky = (w, h = 150) => `<defs><linearGradient id="sk-${w}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${SKY[w][0]}"/><stop offset="1" stop-color="${SKY[w][1]}"/></linearGradient></defs>${r(0, 0, 400, h, `url(#sk-${w})`)}${w === 'night' ? c(52, 50, 13, '#FFF3C4') + [20, 96, 150, 214, 262, 318, 372].map((x, i) => c(x, 24 + i * 23 % 50, 1.3, '#FFF3C4')).join('') : `<g class="drift">${w === 'rain' ? cloud(70, 34, 1, '#7F929F') + cloud(330, 26, .8, '#7F929F') : cloud(70, 34) + cloud(330, 26, .8)}</g>`}` + (w === 'evening' ? c(26, 78, 20, '#F7824A') : '');
 const town = (y, a = '#A9C1CE', b = '#93AFBF') => thrice([[0, 40], [46, 62], [92, 34], [140, 52], [196, 70], [244, 38], [292, 58], [344, 44]].map(([x, h], i) => r(x, y - h, 44, h, i % 2 ? a : b, 2) + [0, 1, 2].map(k => r(x + 7 + k * 12, y - h + 9, 6, 8, '#FFF3C4', 1, 'opacity=".75"')).join('')).join(''));
 // What's behind a shop or a platform: the city, the sea, the hills or an airport.
 const BACK = {
@@ -114,13 +126,13 @@ const THING = {
 export const thing = (k, colour) => `<svg viewBox="0 0 48 48" aria-hidden="true">${THING[k](colour)}</svg>`;
 // The street map: one road, two corners. You're at the bottom.
 export const streets = lights => `<svg viewBox="0 0 320 220" aria-hidden="true">${r(0, 0, 320, 220, '#DCEBD3') + [[8, 8, 126, 40], [186, 8, 126, 40], [8, 92, 126, 40], [186, 92, 126, 40], [8, 176, 126, 38], [186, 176, 126, 38]].map(([x, y, w, h], i) => r(x, y, w, h, ['#F3E3CC', '#E3DCEB', '#D5E4EE'][i % 3], 5) + r(x + 8, y + 8, 30, h - 16, '#FFFFFF90', 3) + r(x + 46, y + 8, 22, h - 16, '#FFFFFF90', 3)).join('') + r(142, 0, 36, 220, '#FFFFFF') + r(0, 54, 320, 32, '#FFFFFF') + r(0, 138, 320, 32, '#FFFFFF') + ln('M160 6v44M160 92v42M160 176v14', '#C9CFD3', 2) + (lights ? [138, 54].map(y => r(180, y - 14, 26, 11, '#2E3A43', 5) + c(186, y - 8.5, 3, '#4BB37A') + c(193, y - 8.5, 3, '#F2C14E') + c(200, y - 8.5, 3, '#D9483B')).join('') : '') + c(160, 203, 10, '#2F7FC1', 'stroke="#fff" stroke-width="3"') + p('M160 184l7 9h-14z', '#2F7FC1')}</svg>`;
-// The lost child in the supa: a puppy in a yellow school cap with a red school bag, and a mum whose hat is the clue.
+// The lost child in the supa: a puppy in a yellow school cap with a red school bag, and a mom whose hat is the clue.
 const pup = '#E0A050', cream = '#FFF4E2', CAP = { red: '#D9483B', blue: '#2F6FB5', white: '#FFFFFF' };
 const kid = (x, y, k, sad) => `<g transform="translate(${x} ${y}) scale(${k})"><g class="npc">${e(0, 60, 30, 5, '#00000026') + e(-10, 57, 9, 5, '#B87B34') + e(10, 57, 9, 5, '#B87B34') + r(-28, 22, 56, 32, '#C4402F', 9) + p('M-21 58q-2-38 21-38t21 38z', '#5FA8D3') + ln('M-13 27v22M13 27v22', '#C4402F', 4)
   + (sad ? p('M-19 32q-10-10-6-22q8 2 14 16zM19 32q10-10 6-22q-8 2-14 16z', pup) : p('M-19 34q-18-6-20-22q9-2 24 14zM19 34q18-6 20-22q-9-2-24 14z', pup)) + p('M-26-10l-8 16l16-6zM26-10l8 16l-16-6z', '#C98A3C') + e(0, -4, 27, 24, pup) + e(0, 6, 14, 10, cream) + e(0, 1, 3.2, 2.2, FACE)
   + (sad ? ln('M-16-7q5-5 11 0M16-7q-5-5-11 0M-17-14l8-4M17-14l-8-4', FACE, 2.4) + p('M-7 14q7-9 14 0q-7 5-14 0z', '#8C3A3A') : ln('M-15-5q5-6 10 0M15-5q-5-6-10 0', FACE, 2.6) + p('M-7 6h14q-1 9-7 9t-7-9z', '#8C3A3A')) + e(-18, 4, 4.5, 3, '#F08A8A', 'opacity=".75"') + e(18, 4, 4.5, 3, '#F08A8A', 'opacity=".75"')
   + (sad ? [-12, 12].map((a, i) => `<g class="tear t${i}">${p(`M${a} -3q6 9 0 12q-6-3 0-12z`, '#4FB3E8', 'stroke="#FFFFFF" stroke-width="1.2"')}</g>`).join('') : '') + p('M-23-17q2-19 23-19t23 19z', '#FFD23F') + p('M-28-16q28-9 56 0l-3 5q-25-7-50 0z', '#F0B818')}</g></g>`;
-const mum = (x, y, k, hat, arms = 'reach down') => `<g transform="translate(${x} ${y}) scale(${k})"><g class="npc">${e(0, 60, 30, 5, '#00000026') + e(-10, 57, 9, 5, '#B87B34') + e(10, 57, 9, 5, '#B87B34') + bothArms('shiba', arms, pup)[0] + p('M-26 58q-2-44 26-44t26 44z', '#7A5A9E') + p('M-24-8l-8 18l16-7zM24-8l8 18l-16-7z', '#C98A3C') + e(0, -4, 27, 24, pup) + e(0, 6, 13, 9, cream) + e(0, 2, 3.2, 2.2, FACE) + ln('M-4 8q2 3 4 0q2 3 4 0', FACE, 1.6) + `<g style="${pace()}">${eyes(c(-10, -5, 3, FACE) + c(10, -5, 3, FACE))}</g>`}${hat ? p('M-20-16q-1-24 20-24t20 24z', CAP[hat], `stroke="${FACE}" stroke-width="2"`) + p('M-38-13q38-13 76 0q-38 9-76 0z', CAP[hat], `stroke="${FACE}" stroke-width="2"`) : t(0, -32, '？', FACE, 26)}</g></g>`;
+const mom = (x, y, k, hat, arms = 'reach down') => `<g transform="translate(${x} ${y}) scale(${k})"><g class="npc">${e(0, 60, 30, 5, '#00000026') + e(-10, 57, 9, 5, '#B87B34') + e(10, 57, 9, 5, '#B87B34') + bothArms('shiba', arms, pup)[0] + p('M-26 58q-2-44 26-44t26 44z', '#7A5A9E') + p('M-24-8l-8 18l16-7zM24-8l8 18l-16-7z', '#C98A3C') + e(0, -4, 27, 24, pup) + e(0, 6, 13, 9, cream) + e(0, 2, 3.2, 2.2, FACE) + ln('M-4 8q2 3 4 0q2 3 4 0', FACE, 1.6) + `<g style="${pace()}">${eyes(c(-10, -5, 3, FACE) + c(10, -5, 3, FACE))}</g>`}${hat ? p('M-20-16q-1-24 20-24t20 24z', CAP[hat], `stroke="${FACE}" stroke-width="2"`) + p('M-38-13q38-13 76 0q-38 9-76 0z', CAP[hat], `stroke="${FACE}" stroke-width="2"`) : t(0, -32, '？', FACE, 26)}</g></g>`;
 const aside = (o, ...rest) => FRAMES['supa-in'](o) + r(0, 0, 400, 180, '#FFF8EA', 0, 'opacity=".72"') + rest.join('');
 const shout = (x, y, w, s, side) => `<g class="sob">${p(`M${x + side * 12} ${y + 12}l${side * 14} 14l${side * 2}-16z`, '#FFFFFF', `stroke="${FACE}" stroke-width="2.5" stroke-linejoin="round"`) + r(x - w / 2, y - 17, w, 34, '#FFFFFF', 17, `stroke="${FACE}" stroke-width="2.5"`) + p(`M${x + side * 11} ${y + 8}l${side * 12} 8l${side * 3}-9z`, '#FFFFFF') + t(x, y + 7, s, FACE, 19)}</g>`;
 const heart = (x, y, k) => `<g class="puff"><path transform="translate(${x} ${y}) scale(${k})" d="M0 8q-14-9-9-17q6-6 9 2q3-8 9-2q5 8-9 17z" fill="#E8516A"/></g>`;
@@ -141,8 +153,8 @@ export const FRAMES = {
   'konbini-in': () => shelves(['#F2C14E', '#E8776A', '#8CC084', '#7FA9C4', '#F7B8C4', '#B79AC8'], '#EFF5F3', '#DDE3E2'), 'supa-in': () => shelves(['#8CC084', '#EE8434', '#D9483B', '#A9D27A', '#F2C14E', '#D9974A'], '#F8F1E3', '#E4DAC6'),
   'konbini-till': o => counter(o.clerk || 'shiba', '#EFF5F3', o.place?.band || '#2F9A63', r(0, 121, 400, 12, '#C3CED1') + microwave + goods(140, 74, ['#F2C14E', '#7FA9C4', '#E8776A', '#8CC084', '#B79AC8', '#EE8434']) + r(134, 74, 86, 4, '#9AA8AF', 1) + goods(140, 104, ['#8CC084', '#E8776A', '#F7B8C4', '#F2C14E', '#7FA9C4', '#8CC084']) + r(134, 104, 86, 4, '#9AA8AF', 1), 'ミケマート') + warmed,
   'supa-lost': o => aside(o, c(236, 130, 84, '#FFE9A8'), kid(236, 142, 1.3, true), shout(136, 66, 104, 'えーん！', 1), shout(346, 84, 92, 'ママ…', -1)),
-  'supa-help': o => aside(o, kid(196, 168, .88, true), e(318, 205, 36, 5, '#00000026'), animal('bear', 318, 132, 1.25, 'boss', '#7A5238', '', 'reach down'), c(196, 110, 4, '#FFFFFF', `stroke="${FACE}" stroke-width="2"`), c(190, 101, 6, '#FFFFFF', `stroke="${FACE}" stroke-width="2"`), e(170, 64, 62, 36, '#FFFFFF', `stroke="${FACE}" stroke-width="2.5"`), mum(170, 64, .46, o.hat, 'down')),
-  'supa-found': o => aside(o, c(258, 140, 86, '#FFE9A8'), mum(296, 134, 1.3, o.hat), kid(214, 156, 1.05, false), heart(252, 66, 1.3), heart(174, 88, 1), heart(352, 78, 1)),
+  'supa-help': o => aside(o, kid(196, 168, .88, true), e(318, 205, 36, 5, '#00000026'), animal('bear', 318, 132, 1.25, 'boss', '#7A5238', '', 'reach down'), c(196, 110, 4, '#FFFFFF', `stroke="${FACE}" stroke-width="2"`), c(190, 101, 6, '#FFFFFF', `stroke="${FACE}" stroke-width="2"`), e(170, 64, 62, 36, '#FFFFFF', `stroke="${FACE}" stroke-width="2.5"`), mom(170, 64, .46, o.hat, 'down')),
+  'supa-found': o => aside(o, c(258, 140, 86, '#FFE9A8'), mom(296, 134, 1.3, o.hat), kid(214, 156, 1.05, false), heart(252, 66, 1.3), heart(174, 88, 1), heart(352, 78, 1)),
   'supa-till': o => counter(o.clerk || 'bear', '#F8F1E3', o.place?.band || '#C4402F', r(24, 58, 78, 62, '#FFFFFF', 4, 'stroke="#D8CDB6" stroke-width="2"') + t(63, 84, '本日の', '#C4402F', 14) + t(63, 109, '特売', '#C4402F', 22) + r(0, 125, 400, 8, '#D9CDB4'), o.place?.name?.replace('スーパー ', '') || 'まるやま'),
   'station-till': () => counter('rabbit', '#EBDFC8', '#28405E', r(0, 121, 400, 12, '#D8CDB6') + [30, 82, 134].map(x => r(x, 92, 44, 28, '#C4402F', 3) + r(x + 4, 96, 36, 12, '#FFF4DC', 2) + t(x + 22, 106, '弁当', '#8A2A1F', 10) + r(x, 62, 44, 28, '#3D6F5B', 3) + r(x + 4, 66, 36, 12, '#FFF4DC', 2) + t(x + 22, 76, '弁当', '#2F4A3B', 10)).join(''), '駅弁'),
   'station-gate': o => gates(o, 'きっぷうりば', '改札口'), 'station-exit': o => gates(o, '精算機', '出口'),
@@ -150,10 +162,17 @@ export const FRAMES = {
   'train-in': o => r(0, 0, 400, 240, '#EFEBE1') + `<svg x="24" y="34" width="352" height="98" viewBox="24 34 352 98">${sky(o.weather, 140)}<g class="scroll">${strip(0) + strip(1)}</g></svg>` + r(196, 34, 8, 98, '#B9C0C2') + r(24, 34, 352, 98, 'none', 8, 'stroke="#B9C0C2" stroke-width="7"') + ln('M0 20h400', '#B9C0C2', 5) + [50, 110, 170, 230, 290, 350].map(x => `<g class="strap" style="transform-origin:${x}px 20px">${ln(`M${x} 20v14`, '#8F9AA0', 2) + c(x, 41, 7, 'none', 'stroke="#8F9AA0" stroke-width="5"') + c(x, 41, 7, 'none', 'stroke="#fff" stroke-width="3"')}</g>`).join('') + (o.rack ? ln('M236 30h62M240 30v-8M294 30v-8', '#8F9AA0', 3) + r(250, 8, 34, 20, '#C4402F', 4) + ln('M260 8q7-8 14 0', '#8A2A1F', 3) : '') + r(0, 140, 400, 44, '#4E8A72', 6) + r(0, 180, 400, 22, '#3D6F5B') + r(0, 202, 400, 38, '#B9B3A6') + (o.who ? animal(o.who, 268, 134, .95, 'npc') : ''),
   'station-arrive': o => platformBase(o) + r(0, 158, 400, 14, '#6E6A66') + `<g class="leaving">${train(o.dest, o.kind)}</g>` + edge + r(118, 84, 164, 48, '#FFFFFF', 4, 'stroke="#28405E" stroke-width="2"') + r(118, 116, 164, 8, '#3E8E5A') + t(200, 108, o.stop || o.dest || '', '#1D2B33', 20) + r(196, 132, 8, 46, '#6B7C88'),
 };
+Object.assign(FRAMES, abroadRooms({ room, r, c, t, p, ln, windowAt, plant, shelf3, who: (x, y, k, npc) => animal(npc, x, y, k, 'npc', kinds[npc]) }));
+Object.assign(FRAMES, lifeFrames({ r, c, e, p, ln, t, room, sky, town, BACK, cap, plant, animal, windowAt, kinds }));
 // The part of each picture that has to stay in view, as [top, height]. It always fits, whatever the shape of the screen, and the scenery runs on past the edges to fill the rest.
-export const SAFE = { till: [22, 146], 'station-gate': [40, 152], 'station-exit': [40, 152], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+export const SAFE = { till: [22, 146], 'station-gate': [40, 152], 'station-exit': [40, 152], 'gate-in': [34, 212], 'gate-out': [34, 212], 'vending-room': [32, 184], 'topup-room': [30, 184], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+for (const k of Object.keys(PINS2)) SAFE[k] = [28, 206];
 const wider = svg => svg.replace(/<rect x="0" y="(-?[\d.]+)" width="400" height="([\d.]+)"/g, (_, y, h) => { const top = +y <= 0 ? -300 : +y, end = +y + +h >= 240 ? 540 : +y + +h; return `<rect x="-1500" y="${top}" width="3400" height="${end - top}"`; }).replace(/d="M0 ([\d.]+)h400/g, 'd="M-1500 $1h3400');
-export const frame = (name, o) => { const [y, h] = SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other; return `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(FRAMES[name](o))}</svg>`; };
+export const crop = name => SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other;
+const boxed = (name, code) => { const [y, h] = crop(name); return code && `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(code)}</svg>`; };
+export const frame = (name, o) => boxed(name, FRAMES[name](o));
+// The same drawing in two parts: what's behind Mike, and what's in front. A drawing marks the place with <!--front-->.
+export const layers = (name, o) => { const [back, front = ''] = FRAMES[name](o).split('<!--front-->'); return [boxed(name, back), boxed(name, front)]; };
 // For the drawings in other files, such as daily-art.js.
 export const brush = { r, c, e, p, ln, t, room, sky, town, BACK, plant, windowAt, animal, counter, goods, shelves, cap, shelf3 };
 // For the drawings in other files, such as ride-art.js.

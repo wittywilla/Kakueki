@@ -38,6 +38,8 @@ const VIEWS = {
   N2: r => [hills('d-far', 150, 20, r, 400) + row(r, 90, (x, r) => block(x, 44 + r() * 36 | 0, 84 + r() * 70 | 0, 'd-t1')), ground + row(r, 120, (x, r) => (r() < .7 ? block(x, 52 + r() * 30 | 0, 60 + r() * 60 | 0, r() < .5 ? 'd-w1' : 'd-w2') : tree(x, 1 + r() * .3)))],
   N1: r => [peak(300, 480, 176) + peak(760, 620, 190) + peak(1270, 520, 160) + hills('d-hill', 150, 30, r), hills('d-near', 178, 16, r, 160) + gate(820, 1.3) + row(r, 90, (x, r) => (Math.abs(x - 820) < 70 ? '' : pine(x, .8 + r() * .7)))],
   EK: r => [hills('d-far', 140, 24, r, 400) + row(r, 130, (x, r) => block(x, 56 + r() * 30 | 0, 76 + r() * 40 | 0, 'd-t1')), ground + row(r, 84, (x, r) => (r() < .75 ? shop(x, 1 + r() * .2, any(r, ['d-r1', 'd-r2', 'd-r3'])) : tree(x, .9 + r() * .3, 'd-pink')))],
+  VI: r => [`<rect class="d-sea" y="136" width="${W}" height="64"/>` + peak(430, 520, 168) + boat(820, 150) + boat(1380, 146) + hills('d-hill', 164, 26, r, 400), hills('d-near', 180, 12, r, 160) + gate(560, 1.1) + row(r, 120, (x, r) => (Math.abs(x - 560) < 70 ? '' : r() < .4 ? shop(x, 1, any(r, ['d-r1', 'd-r2', 'd-r3'])) : tree(x, .9 + r() * .4, 'd-pink')))],
+  LV: r => [hills('d-far', 128, 30, r, 400) + row(r, 210, (x, r) => block(x, 60 + r() * 30 | 0, 70 + r() * 44 | 0, 'd-t1')) + hills('d-hill', 158, 20, r), hills('d-near', 182, 10, r, 160) + row(r, 92, (x, r) => (r() < .45 ? home(x, r) : r() < .45 ? block(x, 62, 74 + r() * 26 | 0, 'd-w1') : r() < .5 ? pole(x) : tree(x, .8 + r() * .4)))],
   TK: r => [hills('d-far', 156, 16, r, 400) + mast(1010) + row(r, 80, (x, r) => (Math.abs(x - 1010) < 60 ? '' : block(x, 44 + r() * 40 | 0, 96 + r() * 78 | 0, 'd-t1'))), ground + row(r, 110, (x, r) => (r() < .75 ? (Math.abs(x - 1010) < 75 ? (r(), r(), r(), '') : block(x, 56 + r() * 34 | 0, 64 + r() * 70 | 0, r() < .5 ? 'd-w1' : 'd-w2')) : tree(x, 1.1 + r() * .3, 'd-pink')))],
 };
 let n = 0; const made = new Map();
@@ -58,11 +60,20 @@ const draw = (tag, markup) => { const e = h(tag); e.innerHTML = markup; return e
 // The cat train at the platform, with its doors open and people moving about. A tap shuts the doors, everyone hurries to a seat, and off it goes and comes back round.
 export function catTrain(stops) {
   const f = Math.min(stops, FRIENDS.length), words = f ? `${f} ${f === 1 ? 'friend' : 'friends'} on board` : 'Finish a stop and a friend gets on';
-  const b = h('button.dio-train', { type: 'button', 'aria-label': `The cat train. ${words}. Send it off`, title: words, onclick: async () => {
-    if (b.classList.contains('off')) return; b.classList.add('off'); if (!calm()) { sfx('doors'); await riders.board(); if (!b.isConnected) return; b.classList.add('away'); }
-    sfx('leave'); if (!calm()) { await b.animate([{ transform: 'none' }, { transform: 'translateX(130%)' }], { duration: 2200, easing: 'cubic-bezier(.6,0,.9,.6)' }).finished.catch(() => {}); await b.animate([{ transform: 'translateX(-160%)' }, { transform: 'none' }], { duration: 2200, easing: 'cubic-bezier(.1,.5,.3,1)' }).finished.catch(() => {}); }
-    b.classList.remove('off', 'away'); riders.start();
-  } }, draw('span.one', train(f, 1)), draw('span.two', train(f, 2))), riders = atPlatform(b); riders.start(); return b;
+  const b = h('button.dio-train', { type: 'button', 'aria-label': `The cat train. ${words}. Send it off`, title: words, onclick: () => go() }, draw('span.one', train(f, 1)), draw('span.two', train(f, 2))), riders = atPlatform(b);
+  const roll = (from, to, duration, easing) => b.animate([{ transform: from }, { transform: to }], { duration, easing, fill: 'forwards' }), wait = ms => new Promise(ok => setTimeout(ok, ms));
+  // self: it left by itself. Then it's slow and silent, and stays away for a moment.
+  async function go(self) {
+    if (b.classList.contains('off')) return; b.classList.add('off'); if (!calm()) { if (!self) sfx('doors'); await riders.board(); if (!b.isConnected) return; b.classList.add('away'); } if (!self) sfx('leave');
+    if (!calm()) {
+      b.classList.toggle('slow', !!self); const ms = self ? 9000 : 2200, out = roll('none', 'translateX(130%)', ms, self ? 'cubic-bezier(.5,0,.85,.7)' : 'cubic-bezier(.6,0,.9,.6)'); await out.finished.catch(() => {}); if (self) await wait(3000 + Math.random() * 6000); if (!b.isConnected) return;
+      const back = roll('translateX(calc(-100*var(--cqw,1cqw) - 20%))', 'none', ms, self ? 'cubic-bezier(.15,.3,.5,1)' : 'cubic-bezier(.1,.5,.3,1)'); out.cancel(); await back.finished.catch(() => {}); back.cancel();
+    }
+    b.classList.remove('off', 'away', 'slow'); riders.start();
+  }
+  // Every so often it leaves without being asked, unless nobody can see it, someone is on it with the keyboard, or they'd rather things kept still.
+  const later = () => setTimeout(() => { if (!b.isConnected) return; if (!calm() && !document.hidden && !b.closest('.asleep') && !b.matches(':hover, :focus-visible')) go(true); later(); }, 40000 + Math.random() * 80000);
+  later().unref?.(); riders.start(); return b;
 }
 // A friend lives at every stop. The same one as on the map.
 export const friendAt = i => FRIENDS[i % (FRIENDS.length - 1)];

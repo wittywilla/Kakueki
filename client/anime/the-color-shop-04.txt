@@ -1,0 +1,208 @@
+# a-n5-tcs-4 | N5 | 何[なに] も ありません=ある | There's Nothing
+@ kind anime
+@ series the-color-shop 4
+@ subtitles on
+@ about An owl wants white, and the white jar looks empty. So did every letter the owl has sent for thirty years.
+@ stamp soft double #7B8AA0 #3A3648 | 白 | WHITE | paper 50 50 120
+@ cast はいいろ haiiro I Gray
+@ cast ヤギさん yagi J Yagi
+@ cast ホシロ先生 hoshiro D Hoshiro
+@ cast ケロ kero Y Kero
+@ word ヤギさん | Yagi (a goat)
+@ word ヤギ | a goat; Yagi
+@ word はいいろ | Gray
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 思[おも]い出[で] | a memory
+@ word 灰色[はいいろ] | gray
+@ word では | well then
+@ word びん | a jar; a bottle
+@ word ホシロ先生[せんせい] | Hoshiro
+@ word 三十年[さんじゅうねん] | thirty years
+@ word 四十年前[よんじゅうねんまえ] | forty years ago
+@ word 雪[ゆき] | snow
+@ word 空[から] | empty
+@ word 初[はじ]めて | for the first time
+@ word 三十一[さんじゅういち] | thirty-one
+@ word むずかしい | difficult
+@ word ホシロ | Hoshiro
+@ word うーん | hmm
+@ word 引[ひ]き出[だ]し | a drawer
+@ word ポスト | a mailbox
+% 雪[ゆき] | Snow
+[xn5bsnow wide] The first snow. The street is gone, and the roofs are gone. An owl in round glasses comes walking through the white.
+* noise wind
+hoshiro 30 happy from=left by=walk in=2
+hoshiro 180 by=walk in=3
+* wait .6
+ホシロ先生> 白[しろ]い です ね 。 とても 、 いい 白[しろ] です 。 | (It) {です is} {白い white}, isn't it? (It) {です#2 is} a {とても very} {いい good} {白 white}.
+* wait .8
+[xn5bcolors wide] In the shop. The owl stands in front of the goat, and the cat hurries over.
+* noise home
+haiiro 60 happy
+yagi 282 happy
+hoshiro 172 happy
+ホシロ先生> 白[しろ] を 、 ください 。 | {白 White}, {ください please}.
+はいいろ> はい 、 白[しろ] です ね ！ | {はい Yes}, {白 white}, right!
+* wait .6
+* titles
+% 空[から] の びん | An Empty Jar
+[xn5bcolors mid] The cat holds up the white jar and looks into it, first with one eye, then with the other.
+* noise home
+haiiro 128 puzzled hold,down hold=xn5bjarwhite,l,90
+hoshiro 250 happy
+* wait .8
+はいいろ> … この びん 、 空[から] です か 。 | ...{です Is} {この this} {びん jar} {空 empty}?
+* wait .6
+?> ホシロ先生 | びん の 中[なか] に 、 何[なに] が 、 あります=ある か 。 | {何 What} {あります is} {中 in} the {びん jar}? | はいいろ
+- right | 白[しろ] が 、 あります=ある 。 | {あります There's} {白 white}.
+- near | 白[しろ] が 、 ありました=ある 。 | {ありました There was} {白 white}. | 「 ありました=ある 」 ？ 今[いま] は 、 どこ に あります=ある か ？ | "{ありました There was}"? {どこ Where} {あります is} (it) {今 now}?
+- wrong | 何[なに] も 、 ありません=ある 。 | {何+も+ありません There's nothing}. | よく 、 見[み]て=見る ください 。 | {見て+ください Please look} {よく carefully}.
+[xn5bcolors close missed=1] The white jar, close up. It isn't empty. It's full to the brim with white.
++ xn5bjarwhite 170 126 190
+* sound sparkle
+* wait 1.2
+はいいろ> … あっ 。 白[しろ] です 。 | ...{あっ Oh}. (It) {です is} {白 white}. | off
+* wait .6
+[xn5bcolors wide] The goat shuts his eyes. The owl thinks for a moment, and laughs.
+* noise home
+haiiro 60 plain
+yagi 282 happy
+hoshiro 172 happy
+ヤギさん> 白[しろ]い 思[おも]い出[で] を 、 話[はな]して=話す ください 。 | {話して+ください Please tell} (me) a {白い white} {思い出 memory}.
+ホシロ先生> 友達[ともだち] が 、 遠[とお]い 町[まち] へ 、 行[い]きました=行く 。 | (My) {友達 friend} {行きました went} to a {遠い faraway} {町 town}.
+ホシロ先生> 手紙[てがみ] を 書[か]きたかった=書く です … 。 でも 、 言葉[ことば] が 、 ありませんでした=ある 。 | (I) {書きたかった wanted to write} a {手紙 letter}... {でも But} {ありませんでした there were no} {言葉 words}.
+% 三十年[さんじゅうねん] | Thirty Years
+[tabletop close] A sheet of paper and a pen on a table. The paper is white. There isn't one word on it.
+* noise none
++ xn5bblank 170 100 200
+* wait 1
+ホシロ先生> だから 、 白[しろ]い 紙[かみ] を 、 ポスト に 入[い]れました=入れる 。 | {だから So} (I) {入れました put} {白い white} {紙 paper} in the {ポスト mailbox}. | off
+* wait 1.2
+[xn5bcolors mid] The cat stares at the owl.
+* noise home
+haiiro 92 shock
+hoshiro 250 happy
+はいいろ> えっ 。 白[しろ]い 紙[かみ] ？ 何[なに] も 、 書[か]きませんでした=書く か ？ | {えっ What}? {白い White} {紙 paper}? (You) {書きませんでした didn't write} {何+も anything}?
+ホシロ先生> はい 。 | {はい Right}.
+* wait .6
+はいいろ> … 友達[ともだち] は 、 何[なん] と … ？ | ...{何 What} did (your) {友達 friend}...?
+hoshiro love
+ホシロ先生> 手紙[てがみ] が 、 来[き]ました=来る 。 白[しろ]い 紙[かみ] でした=です 。 | A {手紙 letter} {来ました came}. (It) {でした was} {白い white} {紙 paper}.
+* mark white
+* wait 1.2
+haiiro laugh
+ホシロ先生> 毎年[まいとし] 、 出[だ]します=出す 。 もう 、 三十年[さんじゅうねん] です 。 | {毎年 Every year}, (we) {出します mail} (one). {三十年 Thirty years} {もう already}.
+* wait 1.4
+[xn5bsnow wide] Snow falls and falls. Then, very quietly, the owl says the other half of it.
+* noise wind
+hoshiro 170 plain
+* wait .8
+ホシロ先生> … 今年[ことし] は 、 手紙[てがみ] が 、 まだ 、 来[き]ません=来る 。 | ...{今年 This year}, the {手紙 letter} {来ません hasn't come} {まだ yet}.
+* mark notyet
+* wait 1.8
+[xn5bcolors mid] The cat puts a sheet of paper in front of the owl. And waits.
+* noise home
+haiiro 92 plain down,hold hold=xn5bsheet,r,70
+hoshiro 250 sad
+* sound paper
+* wait .6
+?> ホシロ先生 | … 何[なん] と 、 書[か]きます=書く か 。 | ...{何 What} do (I) {書きます write}? | はいいろ
+- right | 「 元気[げんき] です か 」 と 、 書[か]いて=書く ください 。 | {書いて+ください Please write} "{元気 How} {です are} you?"
+- near | 「 元気[げんき] です か 」 と 、 読[よ]んで=読む ください 。 | {読んで+ください Please read} "{元気 How} {です are} you?" | 読[よ]む=読む ？ 紙[かみ] は 、 まだ 、 白[しろ]い です よ 。 | {読む Read}? The {紙 paper} {です is} {まだ still} {白い white}.
+- wrong | 何[なに] も 、 書[か]かないで=書く ください 。 | {書かないで+ください Please don't write} {何+も anything}. | 三十一[さんじゅういち] … 。 | {三十一 Thirty-one}...
+&= good | 元気[げんき] です か | How Are You? | 元気ですか is "how are you?". Three words from anybody else. Thirty years' worth from an owl.
+^ 「 元気[げんき] です か 」 は 、 短[みじか]い です 。 でも 、 うれしい 言葉[ことば] です 。
+[xn5bcolors mid] The owl looks down at the paper and writes, very slowly.
+* noise none
+haiiro 92 happy
+hoshiro 250 sweat g=232 hold=xn5bwriting,both,80
+* sound write
+* wait 1.4
+ホシロ先生> 元気[げんき] … です … か … 。 むずかしい です ね 。 | {元気 How}... {です are}... you... (It) {です#2 is} {むずかしい hard}, isn't it?
+* wait .8
+hoshiro happy
+* wait .8
+&= oops for=2 | まだ 、 白[しろ]い です | Still White | 何も、書かないでください is "please don't write anything". That would make thirty-one blank pages. 「元気ですか」と書いてください is "please write 'How are you?'".
+^ 白[しろ]い 紙[かみ] が 、 三十年[さんじゅうねん] です 。 今年[ことし] は 、 言葉[ことば] を 書[か]きます 。
+[xn5bcolors wide] The owl, the cat and the goat all stare at the white paper on the floor. Nobody moves.
+* noise none
+haiiro 60 sweat
+hoshiro 172 puzzled
+yagi 282 puzzled
++ xn5bsheet 116 184 46
+* sound clock-tick
+* wait 1.6
+* sound clock-tick
+* wait 1
+ヤギさん> … 「 元気[げんき] です か 」 は 、 どう です か 。 | ...{どう How about} "{元気 How} {です are} you?"
+hoshiro shock
+ホシロ先生> それ です ！ | {それ That} {です is} (it)!
+* sound write
+* wait 1
+&= always
+% 灰色[はいいろ] の 写真[しゃしん] | A Gray Photo
+[xn5bcolors wide] The cat looks everywhere for something to put the letter in, and finds something else.
+* noise home
+haiiro 110 plain
+* sound rattle
+* wait 1
+haiiro shock
+* wait .8
+[tabletop close] An old photo. It's a young goat with a little beard, in a brown jacket. And the goat is gray.
+* noise none
++ xn5bgoatphoto 170 100 170
+* wait 2
+はいいろ> … だれ です か 。 | ...{だれ Who} {です is} (this)? | off
+[xn5bcolors mid] The goat takes the photo out of the cat's paw, gently, and puts it away.
+* noise home
+haiiro 92 puzzled
+yagi 250 sad hold,down hold=xn5bgoatphoto,l,46
+* wait 1
+ヤギさん> … 雪[ゆき] です ね 。 | ...(It) {です is} {雪 snow}, isn't it?
+yagi 250 sad down,down hold=none
+* sound paper
+* wait 1.4
+[xn5bsnow wide] Outside. The cat walks the owl home. Their footprints go along behind them, side by side.
+* noise wind
++ xn5bfootprints 80 184 120
+haiiro 160 plain
+hoshiro 246 happy
+ホシロ先生> 白[しろ] は 、 もう 、 いりません=要る 。 | (I) {いりません don't need} {白 white} {もう anymore}.
+はいいろ> 先生[せんせい] 。 灰色[はいいろ] の ヤギ を 、 知[し]って=知る います=いる か 。 | {先生 Teacher}, do (you) {知って+います know} a {灰色 gray} {ヤギ goat}?
+* wait .8
+hoshiro puzzled
+ホシロ先生> 灰色[はいいろ] の ？ はい 。 もちろん です 。 | A {灰色 gray} (one)? {はい Yes}. {もちろん Of course}.
+* wait .6
+[xn5bsnow mid] The owl says it as if everybody knew. Snow settles on the cat's ears.
+* noise wind
+haiiro 92 shock
+hoshiro 250 plain
+ホシロ先生> 四十年前[よんじゅうねんまえ] 、 ヤギ さん は 、 灰色[はいいろ] でした=です 。 | {四十年前 Forty years ago}, {ヤギ Yagi} {でした was} {灰色 gray}.
+* mark goat
+* sound heartbeat
+* wait 2
+&= before | 黄色[きいろ] を 少[すこ]し | A Little Yellow
+[xn5bdarkalley wide] The bright lamp on the corner, and the cat under it, going over what the crow said.
+* noise evening
++ xn5bposton 206 158 96 back
+haiiro 110 puzzled
+はいいろ> 黒[くろ] は 、 夜[よる] の 色[いろ] 。 黄色[きいろ] は 、 窓[まど] の 色[いろ] 。 | {黒 Black}: the {色 color} of {夜 night}. {黄色 Yellow}: the {色#2 color} of a {窓 window}.
+はいいろ> 灰色[はいいろ] は 、 何[なん] の 色[いろ] です か 。 | {何 What} {です is} {灰色 gray} the {色 color} of?
+&= next | 灰色[はいいろ] を ください | Gray, Please
+[xn5bcolors wide] A small green frog is in the shop, soaking wet.
+kero 166 happy
+haiiro 60 shock
+yagi 276 sad
+ケロ> 灰色[はいいろ] を 、 ください ！ | {灰色 Gray}, {ください please}!
+? 三十年[さんじゅうねん] 、 ホシロ 先生[せんせい] は 、 手紙[てがみ] に 何[なに] を 書[か]きました=書く か 。 | 何[なに] も 書[か]きませんでした=書く 。 | 「 元気[げんき] です か 」 | 雪[ゆき] の 話[はなし]
+= white | Every winter for thirty years, two friends sent each other a blank sheet of paper. | What did Hoshiro write in those letters for thirty years?
+^ 白[しろ]い 紙[かみ] だけ でした 。 友達[ともだち] の 手紙[てがみ] も 、 白[しろ]い 紙[かみ] でした 。
+? 今年[ことし] 、 友達[ともだち] の 手紙[てがみ] は 、 来[き]ました=来る か 。 | まだ 来[き]ません=来る 。 | はい 、 来[き]ました=来る 。 | もう 来[き]ません=来る 。
+= notyet | まだ、来ません: it hasn't come yet. That isn't the same as もう、来ません, "it won't come anymore". | Has the friend's letter come this year?
+^ 「 まだ 」 です 。 だから 、 ホシロ 先生[せんせい] は 、 言葉[ことば] を 書[か]きました 。
+? 写真[しゃしん] の 灰色[はいいろ] の ヤギ は 、 だれ です か 。 | ヤギ さん | ホシロ 先生[せんせい] の 友達[ともだち] | 知[し]らない=知る 人[ひと]
+= goat | 四十年前、ヤギさんは、灰色でした. He's white now. So where did his gray go? | Who's the gray goat in the photo?
+^ 四十年前[よんじゅうねんまえ] の ヤギ さん です 。 今[いま] は 、 白[しろ]い です 。
+~ 何も with a negative is "nothing": 何もありません (there's nothing), 何も書きませんでした (I didn't write anything).
+^ 「 何[なに] も 」 の 後[あと] は 、 いつも 「 ない 」 の 形[かたち] です 。

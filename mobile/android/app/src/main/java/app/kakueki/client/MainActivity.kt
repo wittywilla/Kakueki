@@ -27,7 +27,6 @@ import androidx.activity.ComponentActivity
 import androidx.activity.OnBackPressedCallback
 import androidx.activity.SystemBarStyle
 import androidx.activity.enableEdgeToEdge
-import androidx.activity.result.contract.ActivityResultContracts.RequestPermission
 import androidx.activity.result.contract.ActivityResultContracts.StartActivityForResult
 import androidx.core.content.edit
 import androidx.core.graphics.ColorUtils
@@ -78,6 +77,9 @@ class MainActivity : ComponentActivity() {
         return tries < 5
     }
 
+    val permits = Permits(this) { saved }
+    val isInFront get() = inFront
+
     private val back = object : OnBackPressedCallback(false) {
         override fun handleOnBackPressed() {
             if (!stepsBack) moveTaskToBack(true) // what Android 12 and later do by themselves. Closing now would cut off the copy that onStop makes.
@@ -89,10 +91,8 @@ class MainActivity : ComponentActivity() {
 
     // Answers from other screens. Each is asked for by one page at a time.
     private var onScan: ((String) -> Unit)? = null
-    private var onListen: ((Boolean) -> Unit)? = null
     private var onResult: ((Int, Intent?) -> Unit)? = null
     private val scanner = registerForActivityResult(ScanContract()) { onScan?.invoke(it.contents.orEmpty()); onScan = null }
-    private val listener = registerForActivityResult(RequestPermission()) { onListen?.invoke(it); onListen = null }
     private val asker = registerForActivityResult(StartActivityForResult()) { r -> onResult?.also { onResult = null }?.invoke(r.resultCode, r.data) }
 
     // The text waits in a file, because Android may close us while the person is choosing where to put it.
@@ -131,6 +131,7 @@ class MainActivity : ComponentActivity() {
             WindowInsetsCompat.CONSUMED
         }
         onBackPressedDispatcher.addCallback(this, back)
+        Reminders.schedule(this) // they're gone if the app was force-stopped
         val here = home
         // When Android brings us back after closing us, the shortcut that started us is old news.
         if (here != null && (intent.action != CHANGE || savedInstanceState != null)) open(here) else choose()
@@ -147,8 +148,26 @@ class MainActivity : ComponentActivity() {
         look?.let { root.postDelayed(it, 350) }
     }
 
+    // The connection to a server from away lasts only while the app is on the screen.
+    override fun onStart() {
+        super.onStart()
+        Remote.open(applicationContext)
+    }
+
+    override fun onResume() {
+        super.onResume()
+        inFront = true
+        Reminders.hush(this)
+    }
+
+    override fun onPause() {
+        inFront = false
+        super.onPause()
+    }
+
     override fun onStop() {
         super.onStop()
+        Remote.close(applicationContext)
         station?.keepCopy()
         CookieManager.getInstance().flush() // so a sign-in lasts even if Android closes the app straight away
     }
@@ -159,6 +178,7 @@ class MainActivity : ComponentActivity() {
     }
 
     fun open(next: Server) {
+        if (home?.url != next.url) Reminders.set(this, null) // they belong to the page that set them, and it sets them again when it's back
         server = next.takeIf { it !== Server.inside }
         choosing = false
         clear()
@@ -260,15 +280,21 @@ class MainActivity : ComponentActivity() {
         runCatching { startActivity(Intent(Intent.ACTION_VIEW, url.toUri()).addCategory(Intent.CATEGORY_BROWSABLE)) }.onFailure { say(R.string.no_app) }
     }
 
-    fun scan(done: (String) -> Unit) {
+    fun scan(quiet: Boolean = false, done: (String) -> Unit) = allow(Permits.CAMERA_, R.string.no_camera.takeIf { !quiet }) { yes ->
+        if (!yes) return@allow done("")
         onScan = done
         scanner.launch(ScanOptions().setCaptureActivity(ScanActivity::class.java).setDesiredBarcodeFormats(ScanOptions.QR_CODE).setBeepEnabled(false).setOrientationLocked(false).setPrompt(getString(R.string.scan)))
     }
 
-    fun listen(done: (Boolean) -> Unit) {
-        if (checkSelfPermission(android.Manifest.permission.RECORD_AUDIO) == PackageManager.PERMISSION_GRANTED) return done(true)
-        onListen = done
-        listener.launch(android.Manifest.permission.RECORD_AUDIO)
+    fun listen(quiet: Boolean, done: (Boolean) -> Unit) = allow(Permits.MICROPHONE, R.string.no_microphone.takeIf { !quiet }, done)
+
+    /** Asks if Android still lets us. If it doesn't, `text` says what to do about it. */
+    private fun allow(name: String, text: Int?, done: (Boolean) -> Unit) {
+        val before = permits.state(name)
+        permits.ask(name) { now ->
+            if (before == "denied" && now == "denied" && text != null) permits.explain(text, name)
+            done(now == "granted")
+        }
     }
 
     /** False if no app can answer. */
@@ -295,5 +321,11 @@ class MainActivity : ComponentActivity() {
         web.setOnTouchListener { v, e -> if (e.action == MotionEvent.ACTION_UP) v.postDelayed(look, 350); false }
     }
 
-    private companion object { const val CHANGE = "app.kakueki.client.CHANGE_SERVER" }
+    companion object {
+        private const val CHANGE = "app.kakueki.client.CHANGE_SERVER"
+
+        /** A reminder isn't needed while Kakueki is on the screen. */
+        var inFront = false
+            private set
+    }
 }

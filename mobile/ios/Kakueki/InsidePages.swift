@@ -6,7 +6,7 @@ final class InsidePages: NSObject, WKURLSchemeHandler {
     nonisolated static let scheme = "kakueki-inside"
     // The same as CSP and TYPES in server/index.js. A test compares them.
     nonisolated static let policy = "default-src 'self'; script-src 'self' 'wasm-unsafe-eval'; style-src 'self' 'unsafe-inline'; img-src 'self' data:; media-src 'self' blob:; frame-ancestors 'none'; base-uri 'none'; form-action 'self'"
-    nonisolated static let types = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "svg": "image/svg+xml", "png": "image/png", "woff2": "font/woff2", "txt": "text/plain; charset=utf-8", "mp3": "audio/mpeg", "webmanifest": "application/manifest+json", "json": "application/json", "wasm": "application/wasm"]
+    nonisolated static let types = ["html": "text/html; charset=utf-8", "js": "text/javascript; charset=utf-8", "css": "text/css; charset=utf-8", "svg": "image/svg+xml", "png": "image/png", "woff2": "font/woff2", "txt": "text/plain; charset=utf-8", "mp3": "audio/mpeg", "webmanifest": "application/manifest+json", "json": "application/json; charset=utf-8", "wasm": "application/wasm"]
     nonisolated static let folder = Bundle.main.resourceURL!.folder("inside")
     private let folder: URL, piece: Int
     private var running: [ObjectIdentifier: Task<Void, Never>] = [:]
