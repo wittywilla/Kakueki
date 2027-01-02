@@ -4,12 +4,13 @@
 @ subtitles off
 @ about Nishi is scared of telephones, so of course they've been sent to answer them. In a basement with three people and four phones, somebody rings every Thursday at three to say that her kettle sings the wrong tune.
 @ stamp flower single #2F7A80 #B3352B | お客様相談室 | LISTEN TO THE END | phone 50 52 130; kettle 78 40 48 ink=2
-@ cast 西 haru B Nishi
-@ cast 新井 mei T Arai
-@ cast 向井 jii C Mukai
-@ cast 早見 gran G Hayami
-@ cast 客 boss U A customer
-@ cast 別の客 - P Another customer
+@ person nishi hair=curly,dark skin=4 looks=masculine top=sweater,yellow legs=jeans,navy shoes=white
+@ cast 西 nishi H Nishi
+@ cast 新井 botan V Arai
+@ cast 向井 samuel J Mukai
+@ cast 早見 yone Q Hayami
+@ cast 客 daichi K A customer
+@ cast 別の客 - R Another customer
 @ word 西[にし]さん | Nishi (with さん)
 @ word 新井[あらい]さん | Arai (with さん)
 @ word 向井[むかい]さん | Mukai (with さん)
@@ -55,7 +56,7 @@
 @ word 試作品[しさくひん] | a test model, a prototype
 [xn2cellar mid] Arai is on the phone. Her voice is as sweet as honey, and her face is furious.
 * noise office
-mei 170 angry down,ear hold=xn2handset,r
+botan 170 angry down,ear hold=xn2handset,r
 * wait .6
 新井> はい 。 はい 。 お客様[きゃくさま] の おっしゃる とおり=通る です 。 | Yes. Yes. You're absolutely right, sir.
 [tone close] A yellow rubber duck. Every time she has to be polite, it gets squeezed.
@@ -65,8 +66,8 @@ mei 170 angry down,ear hold=xn2handset,r
 * sound squeak
 * wait .5
 [xn2cellar wide] Nishi, holding a box of their things, has just come in, and stopped. They don't dare to move.
-haru 60 shock hold=box,both
-mei 236 angry down,ear hold=xn2handset,r
+nishi 60 shock hold=box,both
+botan 236 angry down,ear hold=xn2handset,r
 * wait .8
 西> … 声[こえ] と 顔[かお] が 、 合[あ]って いない=いる 。 | ...Her voice and her face don't match. | think
 * sound squeak
@@ -81,8 +82,8 @@ mei 236 angry down,ear hold=xn2handset,r
 + xn2tel 158 148 62
 + xn2tel 204 148 62
 + xn2tel4 252 148 62
-haru 40 sweat
-mei 296 happy
+nishi 40 sweat
+botan 296 happy
 新井> 西[にし]さん です ね 。 新井[あらい] です 。 電話[でんわ] は 、 好[す]き です か 。 | You must be Nishi. I'm Arai. Do you like phones?
 西> … 苦手[にがて] です 。 | ...I'm not good with them.
 新井> よかった 。 好[す]き な 人[ひと] は 、 三日[みっか] で やめる から 。 | Good. The ones who like them quit in three days.
@@ -91,25 +92,25 @@ mei 296 happy
 西> 苦情[くじょう] の 電話[でんわ] ばかり 、 です か 。 | Is it all complaints?
 新井> ほめる ため に 電話[でんわ] する 人[ひと] は 、 めった に いない=いる でしょう ？ | Well, people hardly ever ring up to say something nice, do they?
 * wait .6
-[xn2cellar mid] Mukai, an older man with a mustache, points at the strip of window near the ceiling. Two pairs of feet are going by.
-jii 92 plain down,point
-haru 248 puzzled
+[xn2cellar mid] Mukai, an older man with a white beard, points at the strip of window near the ceiling. Two pairs of feet are going by.
+samuel 92 plain down,point
+nishi 248 puzzled
 * sound footsteps
 向井> あれ は 、 社長[しゃちょう] の 靴[くつ] 。 急[いそ]いで=急ぐ いる な 。 | Those are the president's shoes. In a hurry, I see.
 西> 靴[くつ] で 、 わかる ん です か 。 | You can tell from the shoes?
 向井> ここ から は 、 靴[くつ] しか 見[み]えない=見える から な 。 | Shoes are all you can see from here.
 * wait .8
 [xn2cellar wide] Arai stands beside three rules on the wall, and points to them like a teacher.
-mei 150 proud point,down
-haru 250 plain
+botan 150 proud point,down
+nishi 250 plain
 * mark rules
 新井> きまり=決まる は 、 三[みっ]つ だけ 。 一[いち] 、 最後[さいご] まで 聞[き]く 。 二[に] 、 「 でも 」 と 言[い]わない=言う 。 | There are only three rules. One, listen to the end. Two, never say "but".
 西> でも … 。 | But...
 * sound record-scratch
-mei smug
+botan smug
 新井> ほら 。 | See?
 * wait .6
-mei plain
+botan plain
 新井> 三[さん] 、 怒[おこ]って=怒る いる 人[ひと] は 、 困[こま]って=困る いる 人[ひと] 。 | Three. An angry person is a person in trouble.
 * wait .8
 % 話[はな]さない=話す 炊飯器[すいはんき] | The Rice Cooker That Won't Talk
@@ -117,34 +118,34 @@ mei plain
 * clock 13:30
 + desk 92 198 120
 + xn2telring 92 187 110
-haru 232 shock
+nishi 232 shock
 * sound phone-ring
 * wait .8
 新井> 西[にし]さん 、 どうぞ 。 | All yours, Nishi. | off
-haru sweat
+nishi sweat
 西> い 、 今[いま] です か ！ ？ | N-now?!
 * sound phone-ring
 * wait .5
 [xn2cellar mid] Nishi holds the handset with both eyes wide open, as if it might bite.
-haru 170 shock down,ear hold=xn2handset,r
+nishi 170 shock down,ear hold=xn2handset,r
 西> は 、 はい 。 カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] です 。 | Y-yes. Kanariya, customer help desk.
 客> おたく=おる の 炊飯器[すいはんき] が 、 話[はな]さない=話す ん だ ！ | Your rice cooker won't talk! | phone
-haru puzzled
+nishi puzzled
 西> … はい ？ | ...Sorry?
 * wait .6
 [kitchen mid] A tidy, empty kitchen. A customer, all alone, glares at a rice cooker that says nothing.
-boss 92 angry down,ear hold=phone,r
+daichi 92 angry down,ear hold=phone,r
 + xn2cooker 250 190 130
 客> 故障[こしょう] だ ！ いつも は 、 「 ご飯[はん] が 炊[た]けました=炊く よ 」 と 言[い]う ん だ 。 昨日[きのう] から 、 黙[だま]った=黙る まま だ ！ | It's broken! It always says "Your rice is ready". It's been silent since yesterday!
 客> 音[おと] も しない=する の に 、 炊[た]けて いる 。 気味[きみ] が 悪[わる]い ！ | It cooks without making a sound. It's creepy!
 * wait .6
 [xn2cellar mid] Nishi looks at Arai for help. Arai points at the wall, and then squeezes the duck.
-haru 92 sweat down,ear hold=xn2handset,r
-mei 248 plain point,hold hold=xn2duck,r
+nishi 92 sweat down,ear hold=xn2handset,r
+botan 248 plain point,hold hold=xn2duck,r
 * sound squeak
 [xn2callsplit mid] The screen is split down the middle: Nishi in the basement on the left, and the customer in his kitchen on the right.
-haru 84 sweat down,ear hold=xn2handset,r
-boss 262 angry down,ear hold=phone,r
+nishi 84 sweat down,ear hold=xn2handset,r
+daichi 262 angry down,ear hold=phone,r
 * mark cooker
 ?> 客 | すぐ に 、 新[あたら]しい の を 送[おく]れ=送る ！ | Send me a new one, right now! | 西
 - right | ご心配[しんぱい] を おかけ しました=する 。 音[おと] の ボタン を 、 ご一緒[いっしょ] に 確[たし]かめて=確かめる も よろしい でしょうか 。 | I'm sorry for the worry. Could we check the sound button together?
@@ -152,20 +153,20 @@ boss 262 angry down,ear hold=phone,r
 - wrong | 炊[た]けて いる なら 、 問題[もんだい] ありません ね 。 | If it's cooking, then there isn't a problem, is there? | 問題[もんだい] が ない なら 、 電話[でんわ] なんか しない=する ！ | If there wasn't a problem, I wouldn't be calling!
 * wait .5
 [kitchen mid] The customer peers at the rice cooker, and presses a button. Then he goes very still.
-boss 92 puzzled down,ear hold=phone,r
+daichi 92 puzzled down,ear hold=phone,r
 + xn2cooker 250 190 130
 * sound beep
 * wait .5
 * sound melody
 * wait .8
-boss plain
+daichi plain
 客> … しゃべった=しゃべる 。 | ...It spoke.
 * wait 1
-boss sad
+daichi sad
 客> … 家[いえ] で 、 話[はな]しかけて=話しかける くれる の は 、 これ だけ な ん だ 。 | ...It's the only thing in this house that talks to me.
 * wait 1.5
 [xn2cellar mid] Nishi lowers the handset. They look at it as if for the first time.
-haru 170 sad hold=xn2handset,r
+nishi 170 sad hold=xn2handset,r
 西> … 困[こま]って=困る いる 人[ひと] だった 。 | ...He was a person in trouble. | think
 * wait 1
 ?? お客[きゃく]さん が 怒[おこ]って=怒る いた=いる の は 、 本当[ほんとう] は なぜ です か 。 | 家[いえ] で 話[はな]しかけて=話しかける くれる もの が 、 黙[だま]って しまった から です 。 | ご飯[はん] が 、 まったく 炊[た]けなかった から です 。 | 西[にし] の 声[こえ] が 、 小[ちい]さかった=小さい から です 。
@@ -174,19 +175,19 @@ haru 170 sad hold=xn2handset,r
 [xn2cellar mid] Nishi is on the phone again. This time they're standing up straight, and nodding.
 * clock 14:10
 * sound phone-ring
-haru 170 plain down,ear hold=xn2handset,r
+nishi 170 plain down,ear hold=xn2handset,r
 別の客> トースター が 歌[うた]う と 、 犬[いぬ] も 一緒[いっしょ] に 歌[うた]う ん だ 。 | When the toaster sings, my dog sings along. | phone
 西> … それ は 、 お困[こま]り です ね 。 | ...That must be difficult.
 別の客> いや 、 上手[じょうず] な ん だ 。 もっと 長[なが]い 歌[うた] は 、 ない の か 。 | No, he's good. Haven't you got a longer song? | phone
-* react haru laugh
+* react nishi laugh
 * wait .8
 [xn2cellar wide] Arai sets the rubber duck down on the long desk. Nishi and Mukai lean in to look at it.
 * clock 14:30
 + desk 190 168 128
 + xn2duck 190 148 70
-haru 60 puzzled
-mei 140 plain
-jii 290 happy
+nishi 60 puzzled
+botan 140 plain
+samuel 290 happy
 西> その あひる は 、 何[なん] です か 。 | What's the duck for?
 新井> 私[わたし] の 「 でも 」 を 、 代[か]わり に 食[た]べて=食べる くれる の 。 一日[いちにち] に 、 三十回[さんじゅっかい] くらい 。 | It eats all my "buts" for me. About thirty a day.
 * sound squeak
@@ -201,9 +202,9 @@ jii 290 happy
 [xn2cellar wide] Mukai and Arai both look up at the same moment, and stop what they're doing. Nishi looks from one to the other.
 * clock 14:59
 * noise none
-haru 60 puzzled
-jii 200 plain
-mei 276 plain
+nishi 60 puzzled
+samuel 200 plain
+botan 276 plain
 向井> 新井[あらい]さん 。 そろそろ だ 。 | Arai. It's nearly time.
 新井> … 今日[きょう] は 、 木曜日[もくようび] でした ね 。 | ...It's Thursday, isn't it?
 * sound clock-tick
@@ -217,19 +218,19 @@ mei 276 plain
 * sound phone-ring
 * wait .8
 [xn2cellar mid] Arai has the duck in her hand, but she isn't squeezing it. Her face is pale.
-mei 248 sad down,hold hold=xn2duck,r
-haru 92 puzzled
+botan 248 sad down,hold hold=xn2duck,r
+nishi 92 puzzled
 西> 出[で]ない=出る ん です か 。 | Aren't you going to answer it?
 新井> … 西[にし]さん 。 この 方[かた] だけ は 、 怒[おこ]って=怒る いない=いる の 。 だから 、 一番[いちばん] 難[むずか]しい 。 | ...Nishi. This is the only one who isn't angry. That's what makes her the hardest.
 * wait 1
 [xn2cellar close] Nishi takes a deep breath, and puts the red handset to their ear.
-haru C sweat down,ear hold=xn2handset4,r
+nishi C sweat down,ear hold=xn2handset4,r
 西> … カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] です 。 | ...Kanariya, customer help desk.
 * wait .6
 早見> あら 、 新[あたら]しい 方[かた] ？ 早見[はやみ] です 。 やかん の 音[おと] が 、 また 違[ちが]う の 。 | Oh, somebody new? It's Hayami. My kettle's playing the wrong tune again. | phone
 * wait .6
 [kitchen mid] A sunny kitchen. Hayami stands by a blue kettle, holding her phone to her ear.
-gran 92 plain down,ear hold=phone,r
+yone 92 plain down,ear hold=phone,r
 + xn2kettle 250 190 130
 早見> 買[か]った=買う の は 、 先月[せんげつ] です 。 とても いい やかん よ 。 でも 、 歌[うた] が 違[ちが]う の 。 | I bought it last month. It's a very nice kettle. But it's the wrong song.
 早見> 正[ただ]しい の は 、 こう 。 | It ought to go like this.
@@ -237,14 +238,14 @@ gran 92 plain down,ear hold=phone,r
 * sound music-box
 * wait 2.5
 [xn2cellar mid] Nishi listens, and writes nothing down. Mukai has his back to them, and doesn't turn round.
-haru 92 plain down,ear hold=xn2handset4,r
-jii 262 plain back=1
+nishi 92 plain down,ear hold=xn2handset4,r
+samuel 262 plain back=1
 * wait .6
 西> … きれい な 歌[うた] です ね 。 | ...It's a beautiful song.
 早見> でしょう ？ でも 、 だれ も 知[し]らない と 言[い]う の 。 | Isn't it? But everybody says they've never heard of it. | phone
 [xn2callsplit mid] The screen is split down the middle: Nishi on the left, and Hayami on the right.
-haru 84 plain down,ear hold=xn2handset4,r
-gran 262 plain down,ear hold=phone,r
+nishi 84 plain down,ear hold=xn2handset4,r
+yone 262 plain down,ear hold=phone,r
 * mark tune
 ?> 早見 | うち の やかん だけ 、 変[へん] な の かしら 。 | Is it just my kettle that's strange, I wonder? | 西
 - right | よろしければ 、 その 歌[うた] を 、 どこ で お聞[き]き に なった=なる の か 、 教[おし]えて=教える いただけません=いただく か 。 | If you don't mind, could you tell me where you heard that song?
@@ -253,17 +254,17 @@ gran 262 plain down,ear hold=phone,r
 &= good | 最後[さいご] まで 聞[き]く 人[ひと] | Somebody Who Listens | お聞きになった is how you say 聞いた about a customer. Asking where she heard it is rule one: listen to the end.
 ^ 「 お聞[き]き に なった 」 は 、 「 聞[き]いた 」 の 尊敬語[そんけいご] です 。 「 よろしければ 」 を 付[つ]ける と 、 相手[あいて] が 断[ことわ]りやすく なり 、 やさしい 聞[き]き方[かた] に なります 。
 [kitchen mid] Hayami looks at the kettle for a while. Her eyes are wet.
-gran 92 sad down,ear hold=phone,r
+yone 92 sad down,ear hold=phone,r
 + xn2kettle 250 190 130
 * wait .8
 早見> … 主人[しゅじん] が 、 昔[むかし] 、 うち に 持[も]って=持つ 帰[かえ]った=帰る やかん よ 。 | ...From a kettle that my husband brought home, a long time ago.
 * wait .6
-gran happy
+yone happy
 早見> そんな こと 、 聞[き]いて=聞く くれた=くれる の は 、 あなた が 初[はじ]めて 。 | You're the first person who's ever asked me that.
 &= oops | 三台目[さんだいめ] の やかん | A Third Kettle | She never said that it was broken. A new kettle can't fix it. お聞きになったのですか, "where did you hear it?", would have got a different answer.
 ^ 早見[はやみ]さん は 、 「 壊[こわ]れて いる 」 と は 言[い]って いません 。 「 どこ で お聞[き]き に なった の です か 」 と 聞[き]けば 、 本当[ほんとう] の 話[はなし] が 聞[き]けた はず です 。
 [kitchen mid] Three blue kettles stand in a row in Hayami's kitchen. Hayami looks at them, and sighs.
-gran 60 tired
+yone 60 tired
 + xn2kettle 150 190 90
 + xn2kettle 220 190 90
 + xn2kettle 290 190 90
@@ -277,17 +278,17 @@ gran 60 tired
 * clock 18:00
 * noise none
 + desk 236 168 100
-haru 92 happy
-jii 236 plain back=1
+nishi 92 happy
+samuel 236 plain back=1
 + xn2tune 120 20 60
 * sound music-box
 * wait 2
-jii shock
+samuel shock
 * sound crash
 * wait .6
 [xn2cellar mid time=evening] Mukai has turned round. He's staring at Nishi as if he'd seen a ghost.
-haru 92 puzzled
-jii 248 shock
+nishi 92 puzzled
+samuel 248 shock
 向井> … その 歌[うた] 。 どこ で 聞[き]いた=聞く 。 | ...That song. Where did you hear it?
 西> 早見[はやみ]さん です 。 四番[よんばん] の 電話[でんわ] の 。 | From Hayami. The one on phone four.
 * mark song
@@ -295,14 +296,14 @@ jii 248 shock
 向井> そんな はず は ない 。 | That can't be.
 * wait .8
 [xn2cellar close time=evening] Mukai, his eyes very far away.
-jii C sad
+samuel C sad
 * sound heartbeat
 向井> それ は 、 一九八四年[せんきゅうひゃくはちじゅうよねん] に 、 私[わたし] が 作[つく]った=作る 歌[うた] だ 。 | I wrote that song. In 1984.
 向井> 試作品[しさくひん] は 、 世界[せかい] に 一台[いちだい] 。 一度[いちど] も 、 売[う]って=売る いない=いる 。 | There was one test model in the whole world. It was never sold.
 * wait 1
 [xn2cellar mid time=evening] Nishi takes a step closer. Mukai looks down at his own hands.
-haru 92 puzzled
-jii 248 sad
+nishi 92 puzzled
+samuel 248 sad
 西> その 一台[いちだい] は 、 今[いま] 、 どこ に … ？ | Where is it now, that one...?
 * wait 1.2
 向井> … 盗[ぬす]まれた=盗む 。 | ...It was stolen.
@@ -310,9 +311,9 @@ jii 248 sad
 * sound music-box
 * wait 2.5
 &= next | ため息[いき] を つく 炊飯器[すいはんき] | A Rice Cooker That Sighs
-[xn2cellar mid] Arai holds a handset away from her ear. Her face is furious, and her voice is like silk.
+[xn2cellar mid] Arai holds a handset to her ear. Her face is furious, and her voice is like silk.
 * noise office
-mei 170 angry down,ear hold=xn2handset,r
+botan 170 angry down,ear hold=xn2handset,r
 * wait .6
 新井> 炊飯器[すいはんき] が 、 「 また カレー です か 」 と 言[い]った=言う の です ね 。 | I see. So your rice cooker said "Curry again?".
 ? 西[にし] は 、 なぜ 「 声[こえ] と 顔[かお] が 合[あ]って いない=いる 」 と 思[おも]いました=思う か 。 | 声[こえ] は やさしい の に 、 顔[かお] は 怒[おこ]って=怒る いた=いる から です 。 | 声[こえ] は 大[おお]きい の に 、 顔[かお] が 小[ちい]さい から です 。 | 電話[でんわ] の 声[こえ] が 、 男[おとこ] の 人[ひと] だった から です 。

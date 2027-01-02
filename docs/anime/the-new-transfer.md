@@ -27,7 +27,14 @@ Miura plans things in Tokyo. One evening she's given a transfer order and a seal
 
 **Facts:** The branch is in Shiomi, two hours by local train from the nearest city. · It has three staff, and the goat, whose tag says 部長. · The goat's shed is marked 部長室. · The goat eats at noon, and wants a walk at three. · Three rules on the wall: no paper on desks, shut the door, say hello to the boss. · Miura is "she". Iwata, Toda and Kurokawa are "he", "she" and "he". Kobayashi is "they". · Miura has three months, from April 1. · The name plate on her desk was already faded. · The request is dated a year before. The name on it is gone. · Kurokawa told Miura that nobody at the branch knew she was coming.
 
-**Voices:** Miura T · Kobayashi B · Iwata C · Toda G · Kurokawa U · the goat P.
+**Voices:** Miura O · Kobayashi H · Iwata K · Toda G · Kurokawa S · the goat P.
+
+**Looks** (copy these lines into every episode): Miura is `miura`, Kobayashi is `kobayashi`, Iwata is `isamu`, Toda is `umeko`, Kurokawa is `takumi`.
+
+```
+@ person miura hair=lowbun,black skin=2 looks=feminine top=blazer,navy,white legs=pants,charcoal shoes=black
+@ person kobayashi hair=mop,brown skin=4 looks=masculine top=overalls,blue,yellow shoes=olive
+```
 
 **Level:** somebody who has just finished N3. Lines are short, and nearly everything said is in the picture. From N2: 〜次第, 〜はともかく, 〜どころか, 〜に限って, 〜わけがない, 〜かねない, 〜ざるを得ない, one at a time, each in a scene that shows what it means.
 

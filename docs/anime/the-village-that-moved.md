@@ -26,7 +26,15 @@ Nagase is new at the dam office. She's been sent down with a notice: from next y
 
 **Facts:** The day is the first Sunday in November, when the dam is inspected. The siren goes at four, and everybody is up the steps by then. · The dam is forty years old. · Houses are marked with their own foundation stones. You come in by the front door. · When people leave, they say 行ってきます, never さようなら. · Sugimori is "he", Hisada and Nagase are "she", Numata is "he", Riku is "they". · Nobody swims, and nobody goes down alone.
 
-**Voices:** Nagase T · Hisada G · Sugimori C · Riku P · Numata U.
+**Voices:** Nagase W · Hisada D · Sugimori K · Riku F · Numata R.
+
+**Looks** (copy these lines into every episode): Nagase is `mio`, Hisada is `fumi`, Sugimori is `sugimori`, Riku is `rikukun`, Numata is `numata`.
+
+```
+@ person sugimori hair=thinning,white skin=2 looks=masculine age=older beard=moustache top=vest,brown,white legs=pants,olive shoes=brown
+@ person rikukun hair=spiky,black skin=3 looks=either age=child top=tee,orange legs=shorts,navy shoes=white
+@ person numata hair=side,gray skin=2 looks=masculine glasses=square top=suit,charcoal,white legs=pants,charcoal shoes=black
+```
 
 **Level:** people interrupt, and mean more than they say. From N2: 〜どころか, 〜つつある, 〜かねる, 〜ものの, 〜とされている, 〜ないことはない, 〜きり, 〜次第, 当分の間.
 

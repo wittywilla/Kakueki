@@ -25,7 +25,13 @@ Nishi has been sent to the customer desk at Kanariya, a small company that makes
 
 **Facts:** The company is Kanariya. Everything it makes plays a tune. · The desk is in the basement: Nishi "they", Arai "she", Mukai "he". · Hayami rings on Thursdays at three, on the fourth phone. She is "she". · Mukai retires next March. · The test kettle was made in 1984, and there was only one. · There are three rules: listen to the end, never say でも, and an angry person is a person in trouble.
 
-**Voices:** Nishi B · Arai T · Mukai C · Hayami G · the man with the rice cooker U · other callers P.
+**Voices:** Nishi H · Arai V · Mukai J · Hayami Q · the man with the rice cooker K · other callers R.
+
+**Looks** (copy these lines into every episode): Nishi is `nishi`, Arai is `botan`, Mukai is `samuel`, Hayami is `yone`, A customer is `daichi`.
+
+```
+@ person nishi hair=curly,dark skin=4 looks=masculine top=sweater,yellow legs=jeans,navy shoes=white
+```
 
 **Level:** short lines, and the picture shows what's meant. From N2: 〜ばかりに, 〜つもりはない, 〜ということは, 〜はずがない, 〜っぱなし, 〜に限る, polite telephone Japanese.
 

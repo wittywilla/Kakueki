@@ -27,7 +27,13 @@ Hibari Street has had the same president for thirty years. He's retired, and for
 
 **Facts:** The street is Hibari Street. It has fourteen shops, and each has one vote. · The election is on the last Sunday of the month. · The practice vote was 4, 4, 3, 3, and one for Eguchi. · Koga was president for thirty years, and was never opposed. · Hanai, Ōmori, Rumi and Shibata are "she", "he", "she" and "he". Eguchi is "they". · Eguchi came back in spring. Their mother ran the shop. · Rumi has been here for eleven years. · The curry trouble was at the summer festival twelve years ago.
 
-**Voices:** Eguchi B · Hanai G · Ōmori U · Rumi T · Shibata C · announcements P.
+**Voices:** Eguchi A · Hanai G · Ōmori C · Rumi n · Shibata J · announcements P.
+
+**Looks** (copy these lines into every episode): Eguchi is `jun`, Hanai is `tomoe`, Ōmori is `omori`, Rumi is `satsuki`, Shibata is `genzo`.
+
+```
+@ person omori hair=crop,black skin=3 looks=masculine body=broad top=tee,white legs=pants,navy shoes=white
+```
 
 **Level:** lines are still short, but now several people talk at once. From N2: 〜をめぐって, 〜わけにはいかない, 〜を問わず, 〜に限って, 〜以上は, 〜ばかりか, 〜ものか.
 

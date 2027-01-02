@@ -14,11 +14,11 @@
   "notice": "xn2rules",
   "sheet of paper": "xn2order",
   "sea": "xn2stop xn2coast xn2hill xn2branch",
-  "Miura": "mei",
-  "Kobayashi": "haru",
-  "Iwata": "jii",
-  "Toda": "gran",
-  "Kurokawa": "boss",
+  "Miura": "miura",
+  "Kobayashi": "kobayashi",
+  "Iwata": "isamu",
+  "Toda": "umeko",
+  "Kurokawa": "takumi",
   "station": "xn2stop",
   "plate": "xn2plate"
  },
@@ -39,11 +39,11 @@
   "gate": "xn2arcade",
   "sign": "xn2arcade",
   "stationery shop": "xn2arcade",
-  "Eguchi": "ken",
-  "Hanai": "gran",
-  "Ōmori": "boss",
-  "Rumi": "mei",
-  "Shibata": "jii"
+  "Eguchi": "jun",
+  "Hanai": "tomoe",
+  "Ōmori": "ōmori",
+  "Rumi": "satsuki",
+  "Shibata": "genzo"
  },
  "the-village-that-moved": {
   "notice": "xn2dry",
@@ -59,11 +59,11 @@
   "name post": "xn2housea",
   "doorstep": "xn2housea xn2houseb",
   "siren": "xn2siren",
-  "Nagase": "mei",
-  "Hisada": "gran",
-  "Sugimori": "jii",
-  "Riku": "kid",
-  "Numata": "boss"
+  "Nagase": "mio",
+  "Hisada": "fumi",
+  "Sugimori": "sugimori",
+  "Riku": "riku",
+  "Numata": "numata"
  },
  "the-town-that-did-its-job": {
   "crossing": "xn2town",
@@ -81,12 +81,12 @@
   "flower bed": "xn2square",
   "station": "xn2square",
   "bench": "bench",
-  "Kuze": "ken",
-  "mayor": "boss",
-  "Hoshino": "clerk",
-  "Hamano": "gran",
-  "Tachikawa": "mei",
-  "Ogawa": "jii"
+  "Kuze": "kuze",
+  "mayor": "mayor",
+  "Hoshino": "amara",
+  "Hamano": "hamano",
+  "Tachikawa": "nur",
+  "Ogawa": "ogawa"
  },
  "the-complaints-desk": {
   "duck": "xn2duck",
@@ -102,10 +102,10 @@
   "rice cooker": "xn2cooker",
   "kettle": "xn2kettle",
   "kettles": "xn2kettle",
-  "Nishi": "haru",
-  "Arai": "mei",
-  "Mukai": "jii",
-  "Hayami": "gran",
-  "customer": "boss"
+  "Nishi": "nishi",
+  "Arai": "botan",
+  "Mukai": "samuel",
+  "Hayami": "yone",
+  "customer": "daichi"
  }
 }

@@ -7,7 +7,7 @@ const down = (x, y, size, s, fill = K) => [...s].map((c, i) => say(x, y + i * si
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', GRASS = '#A9D08A', SEA = '#5FB3D4';
 export const N2_PROPS = {}, N2_GRIPS = {}, N2_DIMS = {}, N2_PLACES = {};
-const add = (name, art, [w, h], grip) => { N2_PROPS[name] = art; N2_DIMS[name] = [w, h]; if (grip) N2_GRIPS[name] = grip; };
+const add = (name, art, size, grip) => { N2_PROPS[name] = art; N2_DIMS[name] = size; if (grip) N2_GRIPS[name] = grip; };
 const all = f => `<rect x="-60" y="-260" width="460" height="520" fill="${f}"/>`, near = f => `<g transform="translate(-59.500 -6) scale(1.350)">${f}</g>`, floor = (f, line = 152) => flat(-60, line, 460, 110, f) + L(`M-60 ${line}H400`, 2.4);
 
 // ---------- The New Transfer ----------
@@ -79,7 +79,7 @@ const meet = () => all('#F3E6CC') + flat(-60, 112, 460, 42, '#CDA873') + L('M-60
   + [[294, 30, -30], [322, 62, 55], [288, 84, 10]].map(([x, y, a]) => o(x, y, 13, 13, CREAM, 2.2) + `<g transform="rotate(${a} ${x} ${y})">${L(`M${x} ${y}v-9M${x} ${y}h6`, 1.8)}</g>`).join('');
 N2_PLACES.xn2meeting = wide => wide ? meet() + floor('#C9CF9C') + L('M-60 176H400M50 152L20 208M170 152V208M290 152L320 208', 1.4, '#8E9A62') : near(meet());
 // A homemade ballot box, shut and with its lid off. The slip says "Eguchi".
-add('xn2ballotbox', b(-34, -44, 68, 56, '#DDB983', 1, 2.6) + b(-37, -50, 74, 11, '#CFA66C', 1, 2.4) + b(-14, -47, 28, 4.5, INK, 1, 0) + b(-25, -28, 50, 20, W, 1, 1.8) + say(0, -13, 12, '投票箱', INK), [40, 52]);
+add('xn2ballotbox', b(-34, -44, 68, 56, '#DDB983', 1, 2.6) + b(-37, -50, 74, 11, '#CFA66C', 1, 2.4) + b(-14, -47, 28, 4.5, INK, 1, 0) + b(-25, -28, 50, 20, W, 1, 1.8) + say(0, -13, 12, '投票箱', INK), [38, 33, 0, -19]);
 const slip = n => b(-46, -30, 92, 60, W, 1, 2.6) + say(0, -15, 9, '会長にしたい人', '#6B6478') + L('M-34-9h68', 1.2, '#B5AEA1') + say(0, 17, 24, n, INK);
 add('xn2vote', slip('江 口'), [48, 32]); add('xn2votes', [[-26, 6, -14, '花井'], [22, 2, 9, '大森'], [-4, -10, -3, 'ルミ']].map(([x, y, a, n]) => `<g transform="translate(${x} ${y}) rotate(${a}) scale(.5)">${slip(n)}</g>`).join(''), [54, 32]);
 // The count, in the five-stroke marks people use. Four, four, three, three, and one that nobody expected.

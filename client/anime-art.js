@@ -1,6 +1,7 @@
 // Anime in colour: the same figures, props and places as the manga (manga-art.js), painted, and with scenery that moves by itself.
 // The drawing is ink on paper; this file only decides which paint goes on which part. All original.
 import { painted, figure, propArt, backdrop, TONES, HEART } from './manga-art.js';
+import { isMade, NEW_WEAR, OVER_OWN } from './anime-people.js';
 import { SET_PROPS, SET_PLACES } from './anime-sets.js';
 const K = '#1B1B1F', W = '#FFFEFA', G = '#C9C8CC', M = '#8C8B92', DOTS = 'url(#dots)', DENSE = 'url(#dense)', CHECK = 'url(#check)', NIGHT = '#33323A';
 const LINE = '#2A2433', SKIN = '#FFE6D2';
@@ -38,12 +39,14 @@ const THINGS = {
 // Parts that share an ink with something else in the same drawing: [how the outline begins, its paint].
 const WHOLE = { tree: [['M-13-1q7-6', '#9C6B46']], plant: [['M-15-26h30', '#D9805A']], wilt: [['M-15-26h30', '#D9805A']] };
 const PLAIN = pot('#FFF3DF', '#E3C79F', '#F0CFA0', '#C98F5A'), clean = { ...pot(W), [K]: '#3B3346' };
+// Clothes and people from anime-people.js bring their own paint, so only their ink changes.
+const BARE_INK = {}, NEW_OUTFITS = new Set(NEW_WEAR);
 export const brush = (part, s) => {
   if (part.k === 'weary') return s.replaceAll(`"${M}"`, '"#9A8CA8"').replaceAll(`"${K}"`, `"${LINE}"`);
   if (part.k === 'face') return s.replaceAll(`fill="${M}"`, 'fill="#D9606C"').replaceAll(`stroke="${M}"`, 'stroke="#F2938F"').replaceAll(`"${K}"`, `"${LINE}"`);
-  if (part.k === 'hat') return dip(s, HATS[part.name]); if (part.k === 'glove') return s;
+  if (part.k === 'hat') return dip(s, HATS[part.name] || BARE_INK); if (part.k === 'glove') return s;
   if (part.k === 'prop' && SET_PROPS[part.name]) return s.replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);
-  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); const own = LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : s;
+  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); if (NEW_OUTFITS.has(part.wear) && /^(top|sleeve|leg|fall)$/.test(part.k) && !OVER_OWN[part.wear]?.includes(part.k)) return dip(s, BARE_INK); const own = isMade(part.name) ? {} : LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : isMade(part.name) ? dip(s, BARE_INK) : s;
 };
 // One figure by itself, feet at the origin, in parts that CSS and the player can move.
 const cache = new Map();
@@ -67,7 +70,7 @@ const CLOUD = 'M-30 9q-11-1', EARTH = '#EBD9B4', VERMILION = '#E5573F', SUNNY = 
 const LAND = {
   park: s => shapes(s, [['M112 208Q150', EARTH], ['M-6 0q3-24', '#A67B58']]),
   beach: s => shapes(s, [['M-10 210V', '#F7E3B0'], ['M28 184l3-6', '#F29A7A'], ['M282 176q6-9', '#FFD3C0']]).replace(/(<ellipse cx="\d+" cy="30" rx="15" ry="15" fill=")[^"]*/, `$1${SUNNY}`),
-  mountain: (s, time, wide) => (wide ? `<rect x="-60" y="151" width="460" height="120" fill="#BFDDA4"/>` : '') + shapes(s, [['M24 128L150', '#93B59B'], ['M136 46q14-12', '#FFFFFF'], ['M146 208q26-22', EARTH]]).replace('<path d="M-10 128L52', '<rect x="-12" y="127" width="460" height="25" fill="#B5D59A"/>$&'), // grass behind the dips in the front hill
+  mountain: (s, time, wide) => (wide ? `<rect x="-60" y="151" width="460" height="120" fill="#BFDDA4"/>` : '') + shapes(s, [['M24 128L150', '#93B59B'], ['M136 46q14-12', '#FFFFFF'], ['M146 208q26-22', EARTH]]).replace('<path ', '<rect x="-12" y="127" width="460" height="25" fill="#B5D59A"/>$&'), // grass behind the dips in the front hill
   shrine: s => boxAt(boxAt(shapes(s, [['M-13-49h26', '#C9CDD2'], ['M45 162L50', VERMILION], ['M273 162l5', VERMILION], ['M59 14h3', '#BF4030'], ['M26 12h288', VERMILION]]), 34, 28, VERMILION), 140, 92, '#6B4A38'), // a dim hall behind the rope
   class: s => boxAt(s, 50, 40, '#3F6B57'),
   // Glass shows the hour: blue by day, orange at dusk, and a moon at night where the cloud was.

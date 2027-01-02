@@ -27,7 +27,16 @@ Kuze looks after contracts at the town hall. The bus leaves on the dot, with som
 
 **Facts:** The town is Minase. It has one bus, one library and one crossing guard. · The first day is a Monday in June. · The bus leaves at 8:20, 12:20 and 16:20. The crossing guard works from 7:30 to 8:15. The library closes at 17:00. · The line was taken out in April. · Kuze and Ogawa's dog are "they" and "it". The mayor and Ogawa are "he". Hoshino, Hamano and Tachikawa are "she". · Nobody does anything unsafe: Hamano always finishes the crossing.
 
-**Voices:** Kuze B · the mayor U · Hoshino P · Hamano G · Tachikawa T · Ogawa C.
+**Voices:** Kuze A · the mayor C · Hoshino D · Hamano G · Tachikawa W · Ogawa J.
+
+**Looks** (copy these lines into every episode): Kuze is `kuze`, The mayor is `mayor`, Hoshino is `amara`, Hamano is `hamano`, Tachikawa is `nur`, Ogawa is `ogawa`.
+
+```
+@ person kuze hair=fluffy,chestnut skin=2 looks=either glasses=round top=shirt,sky legs=pants,beige shoes=brown
+@ person mayor hair=slick,gray skin=3 looks=masculine age=older body=round beard=moustache top=suit,navy,white legs=pants,navy shoes=black
+@ person hamano hair=pixie,white skin=3 looks=feminine age=older top=blouse,pink legs=pants,gray shoes=white
+@ person ogawa hair=bald,gray skin=4 looks=masculine age=older top=jacket,olive,white legs=pants,brown shoes=charcoal
+```
 
 **Level:** natural speed, and close to N1. What people say isn't what they mean. From N2: 〜ざるを得ない, 〜にすぎない, 〜限り, 〜にもかかわらず, 〜からといって, 〜たところで, 〜ようがない, 〜に越したことはない, 〜てからというもの, 〜次第, 〜わけではない.
 
