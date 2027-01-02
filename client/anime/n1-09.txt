@@ -4,8 +4,10 @@
 @ subtitles off
 @ about Home is forty minutes away by train. It's taken Tsukishima two years.
 @ stamp soft single #7A5230 #3F5E7A | 電話 を 切った 母 | FOUR MINUTES | house 50 52 100; phone 78 32 40 ink=2
+@ person haha hair=bob,gray skin=2 looks=feminine age=older top=cardigan,purple legs=longskirt,charcoal shoes=brown
+@ person chiisai hair=bob,dark skin=2 looks=feminine age=child top=sweater,cream legs=skirt,charcoal shoes=brown
 @ cast 月島 mei T Tsukishima
-@ cast 母 gran G Tsukishima's mother
+@ cast 母 haha G Tsukishima's mother
 @ cast 源 jii C Gen
 @ cast ミケ mike n Mike
 @ word 切[き]らない | not hang up
@@ -24,7 +26,8 @@
 @ word 一本道[いっぽんみち] | a single straight road
 @ word 削[けず]って | planing, shaving down
 @ word 削[けず]った | planed, shaved down
-@ word 引[ひ]っ掛[か]かる | to catch on something
+@ word 引[ひ]っ掛[か]かった | got stuck
+@ word なくなる | to disappear
 @ word おかわり | a second helping
 @ word そらした | turned away, dodged
 @ word たい焼[や]き | a fish-shaped cake
@@ -89,9 +92,9 @@ mei sad
 月島> お母[かあ]さん 。 切[き]らないで=切る 。 | Mom. Don't hang up.
 母> … 切[き]らない わ よ 。 | ...I'm not going to hang up. | phone
 mei plain
-月島> 明日[あした] 、 帰[かえ]って=帰る も いい 。 | Can I come home tomorrow?
+月島> 明日[あした] 、 帰[かえ]って=帰る も いい ？ | Can I come home tomorrow?
 * wait 2
-[night mid] She waits. Her eyes have gone to the corner of the screen, where the seconds are.
+[night mid] She waits, and counts under her breath.
 * clock none
 * noise wind
 mei 170 plain wear=overcoat ear,down hold=phone,l
@@ -168,30 +171,30 @@ mei shock
 * wait 1.4
 [n1fronthalf mid time=evening] Her mother stands in front of the half-open door. She's smaller than Tsukishima remembered.
 * noise crickets
-gran 246 plain
+haha 246 plain
 mei 92 sad wear=overcoat
 * wait 1.6
-?> 母 | … 二年[にねん] も 、 どう した=する の 。 道[みち] でも 、 忘[わす]れた=忘れる の 。 | ...Two years. What happened? Did you forget the way? | 月島
+?> 母 | … 二年[にねん] も 、 どう した=する の 。 道[みち] でも 、 忘[わす]れた=忘れる の ？ | ...Two years. What happened? Did you forget the way? | 月島
 - right | 連絡[れんらく] も せず に いた=いる から 、 敷居[しきい] が 高[たか]くて=高い 。 | I hadn't been in touch, so I didn't feel I could just turn up.
 - near | うち=家 の 段差[だんさ] が 、 高[たか]くて=高い 。 | The step up to our house was so high. | 段差[だんさ] ？ 低[ひく]い わ よ 、 うち=家 は 。 あなた 、 まだ 二十代[にじゅうだい] でしょう 。 | The step? It's a low one. And you're still in your twenties.
 - wrong | うん 。 忘[わす]れた=忘れる 。 | Yes. I forgot it. | … 一本道[いっぽんみち] よ 、 駅[えき] から 。 | ...It's one straight road from the station.
-gran plain
+haha plain
 * mark threshold
 * wait 1
-gran happy
-母> … 入[はい]りなさい=入る 。 敷居[しきい] なら 、 削[けず]って おいた=おく から 。 | ...Come in. As for the doorsill, I've had it planed down.
+haha happy
+母> … 入[はい]りなさい=入る 。 敷居[しきい] なら 、 削[けず]って おいた=おく から 。 | ...Come in. As for the doorsill, I planed it down.
 mei shock
 * wait .8
-月島> 削[けず]った の 。 戸[と] は 、 引[ひ]っ掛[か]かる まま な のに ？ | You had it planed? But the door still sticks.
-gran smug
-母> あれ は 、 いい の 。 | That's meant to.
+月島> 削[けず]った の ？ 戸[と] は 、 引[ひ]っ掛[か]かった まま な のに 。 | You planed it? But the door still sticks.
+haha smug
+母> あれ は 、 いい の 。 | That one's supposed to.
 * wait 1.6
 [kitchen wide time=evening] The kitchen. On the table are two bowls of chestnut rice. Mike has sat down where there isn't a bowl.
 * clock 17:30
 * noise none
 + chair 84 160 62 back
 + chair 262 160 62 back
-gran 92 happy pose=sit g=196
+haha 92 happy pose=sit g=196
 mei 252 plain pose=sit g=196
 + table 172 164 110
 + n1kuri 142 147 30
@@ -204,20 +207,20 @@ mei eat
 * wait 1.6
 母> 会社[かいしゃ] は 、 どう な の 。 | How's the office?
 mei plain
-月島> もう すぐ 、 閉[し]まる の 。 今[いま] は 、 昔[むかし] の 列車[れっしゃ] の 記録[きろく] を 、 調[しら]べて=調べる いる 。 | It's closing soon. I'm looking into the records of an old train.
+月島> 事務所[じむしょ] は 、 もう すぐ なくなる の 。 今[いま] は 、 昔[むかし] の 列車[れっしゃ] の 記録[きろく] を 、 調[しら]べてる=調べる 。 | It's closing soon. I'm looking into the records of an old train.
 * wait .8
-gran plain
+haha plain
 [kitchen mid time=evening] Her mother's chopsticks have stopped. Tsukishima pretends not to have seen.
 * clock none
 * noise none
-gran 92 plain down,out hold=chopsticks,r
+haha 92 plain down,out hold=chopsticks,r
 mei 250 plain
 + desk 170 192 116
 + n1kuri 196 178 36
 * wait 1
 月島> 走[はし]らなかった=走る こと に なって=なる いる 、 列車[れっしゃ] 。 | A train that's supposed never to have run.
 * wait 1.6
-gran happy
+haha happy
 母> … おかわり は 。 | ...Second helping?
 mei sad
 月島> 話[はなし] を 、 そらした 。 | She's changed the subject. | think
@@ -225,29 +228,29 @@ mei sad
 * wait 1.2
 [kitchen mid time=evening] Tsukishima puts one fish-shaped cake on the table, between them.
 * noise none
-gran 92 puzzled
+haha 92 puzzled
 mei 250 plain
 + desk 170 192 116
 + taiyaki 170 180 46
 * sound paper
-月島> お母[かあ]さん は 、 たい焼[や]き 、 どっち から 食[た]べる 。 | Which end do you start a taiyaki from, Mom?
+月島> お母[かあ]さん は 、 たい焼[や]き 、 どっち から 食[た]べる ？ | Which end do you start a taiyaki from, Mom?
 母> なあに 、 急[きゅう] に 。 | Where did that come from?
 月島> 聞[き]いた=聞く こと が なかった=ない から 。 | I'd never asked.
 * wait 1
 [kitchen close time=evening] Her mother looks at the cake, and her face becomes softer.
 * noise none
-gran 170 happy
+haha 170 happy
 母> … 真[ま]ん中[なか] から 。 | ...From the middle.
 月島> 真[ま]ん中[なか] ？ | The middle? | off
 母> 一[ひと]つ を 、 二人[ふたり] で 食[た]べた=食べる から 。 割[わ]って 、 口[くち] に 入[い]れたら 、 もう 真[ま]ん中[なか] よ 。 | There was one between two of us. Break it and put it in your mouth, and you're at the middle already.
 [kitchen mid time=evening] The cake is still whole. Neither of them has touched it.
 * noise none
-gran 92 happy
+haha 92 happy
 mei 250 plain
 + desk 170 192 116
 + taiyaki 170 180 46
 月島> … だれ と 。 | ...Who with?
-gran plain
+haha plain
 * wait 2
 母> お茶[ちゃ] 、 いれる わ ね 。 | I'll make some tea.
 * wait 1
@@ -279,16 +282,16 @@ mei 130 puzzled hold=book,both
 [room mid time=night] Her mother has come in with two cups of tea. Tsukishima puts the old school photograph on the table.
 * clock 20:30
 * noise crickets
-gran 92 plain
+haha 92 plain
 mei 250 plain
 + desk 170 192 116
 + n1schoolphoto 178 173 36
 + tea 122 178 30
 + tea 228 178 30
 * wait 1.2
-gran shock
+haha shock
 * wait 2
-gran plain
+haha plain
 母> … こんな もの 、 どこ に あった=ある の 。 | ...Where on earth did you find this?
 月島> 学校[がっこう] の 、 十一[じゅういち] 番目[ばんめ] の 箱[はこ] 。 一[ひと]つ だけ 、 名前[なまえ] が なかった=ない 。 | In the school's eleventh box. It was the only one without a name.
 * wait 1.4
@@ -296,7 +299,7 @@ gran plain
 - right | 根掘[ねほ]り葉掘[はほ]り 聞[き]く つもり は ない の 。 ただ 、 この 子[こ] の 名前[なまえ] が 、 知[し]りたくて 。 | I don't mean to dig it all up. I only want to know this girl's name.
 - near | 根[ね]こそぎ 聞[き]く つもり は ない の 。 ただ 、 この 子[こ] の 名前[なまえ] が 、 知[し]りたくて 。 | I don't mean to pull it all out by the roots. I only want to know this girl's name. | 根[ね]こそぎ って 、 あなた … 庭[にわ] の 草[くさ]むしり じゃ ない ん だ から 。 | By the roots? I'm not a flower bed, you know.
 - wrong | 全部[ぜんぶ] 、 白状[はくじょう] して=する 。 | Confess everything. | … 取[と]り調[しら]べ な の 。 カツ丼[どん] も 、 出[で]ない=出る のに ？ | ...Is this an interrogation? You haven't even bought me a pork cutlet bowl.
-gran plain
+haha plain
 * wait 1.6
 &= before
 [room mid time=evening] Gen and Tsukishima at his table. She's holding a fish-shaped cake, and has stopped eating.
@@ -304,7 +307,7 @@ gran plain
 jii 92 plain
 mei 236 sad down,out hold=taiyaki,r
 + desk 170 192 116
-源> あんた の おふくろさん は 、 どっち から 食[た]べる 。 | Which end does your mother start from?
+源> あんた の おふくろさん は 、 どっち から 食[た]べる ？ | Which end does your mother start from?
 月島> … 知[し]りません=知る 。 | ...I don't know.
 [tone close time=night] The back of an old photograph, with a few words in pencil.
 * noise none
@@ -315,7 +318,7 @@ mei 236 sad down,out hold=taiyaki,r
 [room mid time=night] Her mother points to the photograph, to the very end of the back row.
 * clock none
 * noise crickets
-gran 92 sad down,point
+haha 92 sad down,point
 mei 250 plain
 + desk 170 192 116
 + n1schoolphoto 178 173 36
@@ -323,17 +326,17 @@ mei 250 plain
 母> … フミ 。 私[わたし] よ 、 その 子[こ] 。 | ...Fumi. That's me, that girl.
 mei shock
 * wait 1.6
-&= oops | 草[くさ]むしり | Weeding | 根掘り葉掘り is asking about every last root and leaf. 根こそぎ is pulling something out, roots and all: good for weeds, and hard on mothers. It did make her laugh, though.
-^ 「 根掘[ねほ]り葉掘[はほ]り 」 は 、 細[こま]かい ところ まで しつこく 聞[き]く こと 、 「 根[ね]こそぎ 」 は 、 残[のこ]らず 取[と]り去[さ]る こと です 。 言[い]い間違[まちが]い でも 、 お母[かあ]さん の 気持[きも]ち は 、 少[すこ]し ほぐれました 。
+&= oops | カツ丼[どん] | The Pork Cutlet Bowl | 白状して is what a detective says to a suspect, and カツ丼 is what TV detectives feed them. One small question would have been enough. It did make her laugh, though.
+^ 「 白状[はくじょう] する 」 は 、 隠[かく]して いた 罪[つみ] を 打[う]ち明[あ]ける こと で 、 取[と]り調[しら]べ の よう に 聞[き]こえます 。 「 根掘[ねほ]り葉掘[はほ]り 聞[き]く つもり は ない 」 と 前置[まえお]き して 、 一[ひと]つ だけ 尋[たず]ねれば 十分[じゅうぶん] でした 。
 [room mid time=night] Her mother laughs in spite of herself. Then she looks at the photograph.
 * clock none
 * noise crickets
-gran 92 laugh
+haha 92 laugh
 mei 250 sweat
 + desk 170 192 116
 + n1schoolphoto 178 173 36
 * wait 1.4
-gran sad
+haha sad
 母> … そういう ところ=所 、 おばあちゃん に 似[に]た=似る の ね 。 | ...You get that from your grandmother.
 * wait 1
 母> フミ 。 この 子[こ] は 、 フミ よ 。 … 私[わたし] 。 | Fumi. This girl's Fumi. ...She's me.
@@ -342,11 +345,11 @@ mei shock
 &= always
 [room mid time=night] The two of them sit with the photograph between them. Her mother's voice has changed: it's somehow younger.
 * noise crickets
-gran 92 plain
+haha 92 plain
 mei 250 plain
 + desk 170 192 116
 + n1schoolphoto 178 173 36
-母> 文[ふみ] ばかり 読[よ]んで=読む いる から 、 フミ 。 村[むら] で は 、 だれ も 、 千鶴[ちづる] なんて 呼[よ]ばなかった 。 | I was forever reading, so they called me Fumi, from the old word for writing. Nobody in the village ever called me Chizuru.
+母> 本[ほん] ばかり 読[よ]んで=読む いる から 、 フミ 。 「 文[ふみ] 」 と 書[か]いて=書く 、 フミ 。 村[むら] で は 、 だれ も 、 千鶴[ちづる] なんて 呼[よ]ばなかった 。 | I was forever reading, so they called me Fumi, from the old word for writing. Nobody in the village ever called me Chizuru.
 * mark fumi
 * wait 1.2
 mei happy
@@ -354,7 +357,7 @@ mei happy
 * wait 1.2
 ?? 母[はは] が 村[むら] で 「 フミ 」 と 呼[よ]ばれて=呼ぶ いた=いる の は なぜ か 。 | いつも 、 本[ほん] ばかり 読[よ]んで=読む いた=いる から 。 | 手紙[てがみ] を 、 人[ひと] に 届[とど]けて=届ける いた=いる から 。 | 本名[ほんみょう] が 、 フミ だった=です から 。
 = fumi | 文 is an old word for writing, and for letters. She read all the time, so it stuck. Her real name is Chizuru. | Why was Tsukishima's mother called Fumi in the village?
-^ 「 文[ふみ] 」 は 、 書物[しょもつ] や 手紙[てがみ] を 表[あらわ]す 古[ふる]い 言葉[ことば] です 。 本名[ほんみょう] は 千鶴[ちづる] です が 、 読書[どくしょ] 好[す]き だった ので 、 あだ名[な] が 付[つ]きました 。
+^ 「 文[ふみ] 」 は 、 書物[しょもつ] や 手紙[てがみ] を 表[あらわ]す 古[ふる]い 言葉[ことば] です 。 本名[ほんみょう] は 千鶴[ちづる] です が 、 読書好[どくしょず]き だった ので 、 あだ名[な] が 付[つ]きました 。
 % 四分[よんぷん] | Four Minutes
 [tone close time=night] The photograph, very close. At the end of the back row, a small girl is looking away from the camera.
 * noise none
@@ -366,17 +369,17 @@ mei happy
 * wait 2
 [n1tophouse wide cut=fade] The topmost house in the village, fifty years ago. Its door stands half open. A small girl with a book in her hand is in front of it.
 * noise birds
-mei 128 plain g=184 k=.62 hold=book,both,44
+chiisai 128 plain g=184 hold=book,both
 * wait 1.6
 母> 写真機[しゃしんき] は 、 うち=家 に しか なかった=ない 。 撮[と]る の は 、 いつも 母[はは] 。 だから 母[はは] は 、 どの 写真[しゃしん] に も いない=いる の 。 | We had the only camera in the village. My mother took all the pictures. So she isn't in a single one of them. | off
 * wait 1.2
-mei angry
+chiisai angry
 母> それ が 、 いや だった=です 。 「 フミ 、 笑[わら]って=笑う 」 って 言[い]われて=言う も 、 笑[わら]わなかった 。 | I hated that. "Smile, Fumi," she said. And I wouldn't. | off
 * mark nosmile
 * wait 1.6
 [room mid time=night] Tsukishima looks at the photograph between them, and then at her mother.
 * noise crickets
-gran 92 sad
+haha 92 sad
 mei 250 sad
 + desk 170 192 116
 + n1schoolphoto 178 173 36
@@ -391,19 +394,19 @@ mei shock
 * noise crickets
 + cushion 126 184 70 back
 + cushion 60 184 70 back
-gran 60 plain pose=seiza
+haha 60 plain pose=seiza
 mei 126 plain pose=seiza face=-1
 + lowtable 216 186 92
-+ tea 190 146 26
-+ tea 238 146 26
++ n1coldtea 190 146 26
++ n1coldtea 238 146 26
 mike 306 sleepy pose=loaf g=188 k=.7
 * wait 1.2
 月島> この 前[まえ] の 電話[でんわ] … 四分[よんぷん] 、 黙[だま]って=黙る いた=いる よ ね 。 | When I called that time... you didn't say anything for four minutes.
-gran happy
-母> 数[かぞ]えて=数える いた=いる の 。 … いやあ ね 、 そういう ところ=所 は 、 私[わたし] に 似[に]て=似る 。 | You were counting? ...Oh dear. That's from me.
+haha happy
+母> 数[かぞ]えて=数える いた=いる の ？ … いやあ ね 、 そういう ところ=所 は 、 私[わたし] に 似[に]て=似る 。 | You were counting? ...Oh dear. That's from me.
 * wait 1
-gran plain
-母> 黙[だま]って=黙る いた=いる ん じゃ ない の 。 歩[ある]いて=歩く いた=いる の よ 。 | I wasn't just sitting there saying nothing. I was walking.
+haha plain
+母> 黙[だま]って=黙る いた=いる ん じゃ ない の 。 頭[あたま] の 中[なか] で 、 歩[ある]いて=歩く いた=いる の よ 。 | I wasn't just sitting there saying nothing. I was walking, in my head.
 * mark walking
 mei puzzled
 * wait 1.2
@@ -441,7 +444,7 @@ mei puzzled
 * clock none
 * noise crickets
 + clock 236 46 40 back
-gran 130 plain back=1
+haha 130 plain back=1
 * wait 2
 月島> 母[はは] も 、 起[お]きて=起きる いた=いる 。 | My mother was awake, too. | think
 * mark awake
@@ -449,38 +452,38 @@ gran 130 plain back=1
 [n1front wide time=dawn cut=fade] Early morning, outside the front door. Her mother is holding out a packed lunch. Tsukishima has her coat on.
 * clock 6:40
 * noise birds
-gran 92 happy g=184 down,out hold=bento,r
+haha 92 happy g=184 down,out hold=bento,r
 mei 268 happy wear=overcoat
 * wait 1
-母> 残[のこ]り の 栗[くり] ご飯[はん] 。 お昼[ひる] 、 ちゃんと 食[た]べなさい=食べる よ 。 | The rest of the chestnut rice. Mind you eat your lunch.
+母> 残[のこ]り の 栗[くり] ご飯[はん] 。 お昼[ひる] 、 ちゃんと 食[た]べなさい=食べる よ 。 | The rest of the chestnut rice. Make sure you eat your lunch.
 月島> 食[た]べない=食べる と 、 怒[おこ]る 人[ひと] が 、 会社[かいしゃ] に も いる の 。 … 窓[まど] の 外[そと] に 。 | There's somebody at work who scolds me when I don't, too. ...Outside the window.
 * wait 1
 [n1front mid time=dawn] Tsukishima looks back at the door.
 * clock none
 * noise birds
 mei 92 plain wear=overcoat
-gran 250 plain
+haha 250 plain
 月島> この 戸[と] 、 直[なお]そう か 。 … 道具[どうぐ] 、 持[も]って=持つ きた=くる の 。 | Shall I fix this door? ...I brought some tools.
-gran happy
-母> だめ 。 直[なお]したら 、 だれ が 帰[かえ]った=帰る か 、 分[わ]からなく なる でしょう 。 | No. If it's fixed, how would I know who's come home?
+haha happy
+母> だめ 。 直[なお]したら 、 だれ が 帰[かえ]って=帰る きた=くる か 、 分[わ]からなく なる でしょう 。 | No. If it's fixed, how would I know who's come home?
 mei shock
 * wait 1
-母> ほか の 人[ひと] は 、 一度[いちど] で 開[あ]けよう と する の 。 あなた は 、 半分[はんぶん] で 、 待[ま]つ 。 | Anyone else tries to get it open in one go. You stop halfway, and wait.
+母> ほか の 人[ひと] は 、 一度[いちど] で 開[あ]けよう と する の 。 あなた は 、 半分[はんぶん] で 、 待[ま]つ 。 | Anyone else tries to get it open in one push. You stop halfway, and wait.
 * mark halfway
 mei sad
 * wait 2
-月島> … また 、 来[く]る 。 来月[らいげつ] 。 | ...I'll come again. Next month.
+月島> … また 、 帰[かえ]って=帰る くる 。 来月[らいげつ] 。 | ...I'll come home again. Next month.
 * wait 1.2
 [n1front wide time=dawn] Tsukishima has started down the road with Mike behind her. Her mother calls out from the door.
 * noise birds
-gran 92 plain g=184
+haha 92 plain g=184
 mei 290 plain wear=overcoat face=1
 mike 246 plain g=188 k=.7
 * wait 1
 母> … その 、 窓[まど] の 外[そと] の 人[ひと] 。 | ...That person outside the window.
 mei plain face=-1
 * wait 1.4
-母> 源[げん] さん 、 って いう ん じゃ ない 。 | His name isn't Gen, is it?
+母> 源[げん] さん 、 って いう ん じゃ ない ？ | His name isn't Gen, is it?
 mei shock
 * wait 2.6
 &= next | 源[げん] さん が 二度[にど] 言[い]った=言う こと | What Gen Said Twice
@@ -499,7 +502,7 @@ mei 250 puzzled gloves=1
 ? 電話[でんわ] の 四分間[よんぷんかん] に ついて=つく 、 母[はは] は どう 説明[せつめい] した=する か 。 | 心[こころ] の 中[なか] で 、 家[いえ] から 駅[えき] まで 歩[ある]いて=歩く いた=いる 。 | 電話[でんわ] を 持[も]った=持つ まま 、 駅[えき] へ 歩[ある]いて=歩く 行[い]った=行く 。 | 何[なん] と 答[こた]える か 、 四分間[よんぷんかん] 考[かんが]えて=考える いた=いる 。
 = fourminutes | It was four minutes from the topmost house to the station. She walked it again in her mind, and couldn't speak until she arrived. | How did Tsukishima's mother explain the four minutes on the phone?
 ^ 村[むら] の 名前[なまえ] を 聞[き]いて 、 昔[むかし] の 道[みち] を 、 心[こころ] の 中[なか] で 歩[ある]いて いた の です 。 実際[じっさい] に 歩[ある]いた わけ で は ありません 。
-? 母[はは] が 、 玄関[げんかん] の 戸[と] を 直[なお]さない の は なぜ か 。 | 娘[むすめ] が 帰[かえ]った=帰る こと が 、 音[おと] で 分[わ]かる から 。 | 直[なお]す お金[かね] が 、 もったいない から 。 | 泥棒[どろぼう] が 入[はい]る の を 、 防[ふせ]ぎたい から 。
+? 母[はは] が 、 玄関[げんかん] の 戸[と] を 直[なお]さない の は なぜ か 。 | 娘[むすめ] が 帰[かえ]って=帰る きた=くる こと が 、 音[おと] で 分[わ]かる から 。 | 直[なお]す お金[かね] が 、 もったいない から 。 | 泥棒[どろぼう] が 入[はい]る の を 、 防[ふせ]ぎたい から 。
 = halfway | Other people push. Her daughter stops halfway, and waits. That's how she could say "welcome home" without looking. | Why won't Tsukishima's mother have the front door fixed?
 ^ 半分[はんぶん] で 待[ま]つ の は 、 娘[むすめ] だけ です 。 だから 、 顔[かお] を 見[み]なく て も 「 おかえり 」 と 言[い]えました 。
 ~ 敷居が高い is when you feel you can't easily go somewhere because you've let those people down. Plenty of people now use it for a shop that looks too expensive, too, though for that ハードルが高い is safer.

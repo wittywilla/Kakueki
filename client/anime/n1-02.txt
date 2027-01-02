@@ -4,11 +4,12 @@
 @ subtitles off
 @ about A train that never ran stood still for four minutes at a station that isn't there. Tsukishima goes to see what's there now, with the only man who remembers.
 @ stamp round dotted #2B3A67 #A33A6B | 四分間 | 11.4 km | signal 50 50 116; rails 80 34 40 ink=2
+@ person haha hair=bob,gray skin=2 looks=feminine age=older top=cardigan,purple legs=longskirt,charcoal shoes=brown
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki
 @ cast 業者 ken B The disposal worker
-@ cast 母 gran G Tsukishima's mother
+@ cast 母 haha G Tsukishima's mother
 @ cast ミケ mike n Mike
 @ word 四分間[よんぷんかん] | for four minutes
 @ word 澄子[すみこ] | Sumiko, a name

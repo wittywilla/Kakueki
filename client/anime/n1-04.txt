@@ -44,11 +44,11 @@
 @ word 判[はん] | a name stamp, used to sign things
 @ word 沈[しず]める | to sink (something)
 @ word 言[い]わん | don't say (older, casual)
-@ word 触[ふ]れん | doesn't touch on
 @ word くそ | damn (くそが付くほど: painfully)
 @ word まじめ | serious
 @ word 一[いち]ミリ | one millimeter
 @ word 曲[ま]がった | bent, crooked
+@ word 許[ゆる]さん | won't stand for (older, casual)
 @ word 引[ひ]けた | was drawn
 @ word 背負[せお]う | to carry on one's back
 @ word その後[ご] | after that
@@ -99,7 +99,7 @@
 @ word 起[お]こした | caused
 @ word 左右[さゆう] | left and right; (する) to sway, to decide
 @ word 名声[めいせい] | fame
-@ word 褒美[ほうび] | a reward
+@ word 誓[ちか]う | to swear, to vow
 @ word 十一箱[じゅういっぱこ] | eleven boxes
 % 持[も]ち主[ぬし] | The Owner
 [office wide] The director's office, in the morning. The old ruler lies on the desk between Tsukishima and Sasaki. Neither of them is touching it.
@@ -127,7 +127,7 @@ boss sweat
 + n1rulerchip 170 100 220
 * wait 1.2
 佐々木> … 端[はし] が 、 欠[か]けて いる だろう 。 | ...There's a corner missing, isn't there? | off
-佐々木> 七[なな]つ の とき 、 刀[かたな] の つもり で 、 柱[はしら] に 切[き]りかかった 。 | I was seven. It was a sword, and I was fighting a pillar. | off
+佐々木> 八[やっ]つ の とき 、 刀[かたな] の つもり で 、 柱[はしら] に 切[き]りかかった 。 | I was eight. It was a sword, and I was fighting a pillar. | off
 [office mid] Sasaki has picked up the ruler, and holds it in front of him like a very small sword. Tsukishima tries not to smile.
 * noise office
 boss 180 plain down,out hold=ruler,r,48
@@ -224,7 +224,7 @@ mei puzzled
 [n1lineday wide cut=fade] The big window by the old track. Gen sits on the sill with a paper bag of fish-shaped cakes beside him. Mike sits at the other end.
 * clock 15:00
 * noise birds
-jii 110 plain pose=sit g=150 k=.72 hat=flat
+jii 110 plain pose=sit g=170 k=.72 hat=flat
 mike 246 happy g=150 k=.62
 + taiyakibag 166 138 44
 * wait 1
@@ -242,13 +242,13 @@ jii 170 puzzled hat=flat
 * wait 1
 jii laugh
 * wait .8
-源> … なるほど 。 定規[じょうぎ] の 話[はなし] なら 、 約束[やくそく] に は 触[ふ]れん な 。 | ...I see. Well, if it's only the ruler, I'm not breaking my word.
+源> … なるほど 。 定規[じょうぎ] の 話[はなし] なら 、 約束[やくそく] を 破[やぶ]った=破る こと に は ならん な 。 | ...I see. Well, if it's only the ruler, I'm not breaking my word.
 jii happy
-源> あれ は な 、 くそ が 付[つ]く ほど まじめ な 定規[じょうぎ] だった=です 。 一[いち]ミリ だって 、 曲[ま]がった こと が 嫌[きら]い で ね 。 | That was one painfully serious ruler. It couldn't stand anything a millimeter out of true.
+源> あれ は な 、 くそ が 付[つ]く ほど まじめ な 定規[じょうぎ] だった=です 。 一[いち]ミリ たりとも 、 曲[ま]がった こと は 許[ゆる]さん 定規[じょうぎ] で ね 。 | That was one painfully serious ruler. It wouldn't stand for anything even a millimeter out of true.
 * mark rulertalk
 * camera in to=jii zoom=1.7 in=2
 jii plain
-源> その 定規[じょうぎ] が 、 曲[ま]げた=曲げる ん だ 。 あの 晩[ばん] 、 一度[いちど] だけ 。 | And it bent. One night. Just the once.
+源> その 定規[じょうぎ] が 、 筋[すじ] を 曲[ま]げた=曲げる ん だ 。 あの 晩[ばん] 、 一度[いちど] だけ 。 | And that ruler bent its own rule. One night. Just the once.
 * wait 1.6
 [n1nightoffice mid time=night cut=fade] The timetable office, fifty years ago. Two men stand over the desk with their backs to us. Between them lies a ruler.
 * clock none
@@ -276,7 +276,7 @@ mei plain
 * wait 1.2
 [n1lineday wide] Gen holds out a fish-shaped cake. Mike watches it very closely.
 * noise birds
-jii 110 happy pose=sit g=150 k=.72 hat=flat down,out hold=taiyaki,r
+jii 110 happy pose=sit g=170 k=.72 hat=flat down,out hold=taiyaki,r
 mike 196 happy g=150 k=.62
 + taiyakibag 60 138 44
 月島> その 定規[じょうぎ] は 、 その後[ご] 、 どう なりました=なる か 。 | What became of the ruler, after that? | off
@@ -292,8 +292,8 @@ jii sad
 mike happy
 * wait 1.2
 ?? 源[げん] さん が 、 「 定規[じょうぎ] の 話[はなし] 」 と して=する なら 話[はな]した=話す の は 、 なぜ か 。 | 持[も]ち主[ぬし] の 名[な] を 明[あ]かさない=明かす と いう 約束[やくそく] を 、 破[やぶ]らず に 済[す]む から 。 | 持[も]ち主[ぬし] の 名前[なまえ] を 、 本当[ほんとう] に 忘[わす]れて=忘れる いた=いる から 。 | 定規[じょうぎ] の 作[つく]り方[かた] に 、 詳[くわ]しかった から 。
-= rulertalk | 定規の話なら、約束には触れんな. He never says a name. He only says what the ruler did. | Why would Gen talk about it as long as they only talked about the ruler?
-^ 「 約束[やくそく] に は 触[ふ]れない 」 と 言[い]って います 。 名前[なまえ] を 出[だ]さず に 、 定規[じょうぎ] に たとえて 、 持[も]ち主[ぬし] の 人柄[ひとがら] を 伝[つた]えた の です 。
+= rulertalk | 定規の話なら、約束を破ったことにはならんな. He never says a name. He only says what the ruler did. | Why would Gen talk about it as long as they only talked about the ruler?
+^ 「 約束[やくそく] を 破[やぶ]った こと に は ならない 」 と 言[い]って います 。 名前[なまえ] を 出[だ]さず に 、 定規[じょうぎ] に たとえて 、 持[も]ち主[ぬし] の 人柄[ひとがら] を 伝[つた]えた の です 。
 % 満月[まんげつ] の 晩[ばん] | Nights of the Full Moon
 [office wide time=evening cut=fade] The office in the evening. Everybody else has gone home. Sasaki sits alone behind his desk. Tsukishima stands in front of it with the file.
 * clock 19:40
@@ -304,7 +304,7 @@ mei 84 plain down,out hold=paper,r
 * wait 1.4
 佐々木> … 見[み]つけた=見つける ん だ ね 。 その 署名[しょめい] を 。 | ...You've found it, then. The signature.
 mei plain
-月島> まず ご相談[そうだん] する つもり で 、 参[まい]りました=参る 。 | I said I'd come to you first.
+月島> まず ご相談[そうだん] する つもり で 、 参[まい]りました=参る 。 | I wanted to come to you first.
 * camera in to=boss zoom=1.8 in=0
 boss sad
 * wait 1
@@ -314,7 +314,7 @@ boss sad
 mei 92 sad
 boss 246 tired
 + desk 246 192 92
-佐々木> 父[ちち] は 、 言[い]い訳[わけ] を しなかった 。 家[いえ] で も 、 一言[ひとこと] も 。 だから 、 子供[こども] は 、 その とおり だ と 思[おも]う 。 | He never made excuses. Not even at home, not a word. So a child thinks: then it must be true.
+佐々木> 父[ちち] は 、 言[い]い訳[わけ] を しなかった 。 家[いえ] で も 、 一言[ひとこと] たりとも 。 だから 、 子供[こども] は 、 その とおり だ と 思[おも]う 。 | He never made excuses. Not even at home, not a word. So a child thinks: then it must be true.
 * wait .8
 mei plain
 月島> … 弁解[べんかい] しない=する の は 、 認[みと]めた こと と は 違[ちが]います=違う 。 | ...Not defending himself isn't the same as admitting it.
@@ -386,7 +386,7 @@ boss 256 shock
 mei 76 plain down,out hold=ruler,r,48
 佐々木> … どこ で 、 それ を 。 | ...Where did you get that?
 &= good | 見送[みおく]る 人[ひと] | The Man Who Saw It Off | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より takes one word away and offers a better one. It was a word he'd needed for fifty years.
-^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] の 死[し] を 惜[お]しむ 言葉[ことば] です 。 「 … と いう より 」 で 、 後悔[こうかい] を 別[べつ] の 見方[みかた] に 置[お]き換[か]えました 。
+^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] が 亡[な]くなった とき 、 遺族[いぞく] に かける 言葉[ことば] です 。 「 … と いう より 」 で 、 後悔[こうかい] を 別[べつ] の 見方[みかた] に 置[お]き換[か]えました 。
 [office mid time=evening] Sasaki turns his face away, toward the window blind.
 * clock none
 * noise wind
@@ -402,7 +402,7 @@ boss plain back=0
 + n1grave 170 176 130
 + taiyaki 170 166 34
 * wait 2
-[office mid time=evening] Tsukishima looks at the ceiling.
+[office mid time=evening] Tsukishima looks away.
 * noise wind
 mei 92 smug
 boss 246 puzzled
@@ -412,7 +412,7 @@ boss 246 puzzled
 boss laugh
 * wait 1.6
 &= oops | 水[みず] を 一杯[いっぱい] | A Glass of Water | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より would have offered him a better word. He found one himself, with a glass of water in front of him.
-^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] の 死[し] を 惜[お]しむ 言葉[ことば] です 。 「 後悔[こうかい] と いう より 」 と 言[い]い換[か]える 手[て] も ありました 。
+^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] が 亡[な]くなった とき 、 遺族[いぞく] に かける 言葉[ことば] です 。 「 後悔[こうかい] と いう より 」 と 言[い]い換[か]える 手[て] も ありました 。
 [office mid time=evening] Tsukishima covers her mouth. Sasaki puts a glass of water on the desk in front of her.
 * clock none
 * noise wind
@@ -427,11 +427,10 @@ boss 246 plain
 * wait 1.4
 boss shock
 * wait 1
-[office mid time=evening] Sasaki looks at the glass of water, and then slowly at the clock on the wall.
+[office mid time=evening] Sasaki looks at the glass of water, and then slowly away from it.
 boss 200 puzzled
 + glass 262 182 90
 + desk 250 192 90
-+ clock 290 52 60 back
 * wait 1
 佐々木> … そう か 。 父[ちち] は 、 待[ま]って=待つ いた=いる の か 。 | ...I see. He was waiting for it.
 * wait 1.6
@@ -515,8 +514,8 @@ mei 150 puzzled gloves=1 down,out hold=n1stone,r
 ? 佐々木[ささき] の 父[ちち] に は 、 どんな 癖[くせ] が あった=ある か 。 | 満月[まんげつ] の 晩[ばん] の 同[おな]じ 時刻[じこく] に 、 必[かなら]ず 起[お]きた=起きる 。 | 毎晩[まいばん] 、 定規[じょうぎ] を 持[も]って=持つ 家[いえ] の 中[なか] を 歩[ある]いた 。 | 眠[ねむ]れない=眠る 夜[よる] は 、 息子[むすこ] を 起[お]こした 。
 = habit | On nights with a full moon he was up at 0:13, looking at the clock. | What odd habit did Sasaki's father have?
 ^ 満月[まんげつ] の 晩[ばん] の 零時十三分[れいじじゅうさんぷん] 、 つまり 赤[あか]い 列車[れっしゃ] が 通[とお]る 時刻[じこく] に 、 いつも 起[お]きて いました 。
-? 「 名誉[めいよ] に 関[かか]わる 」 に 最[もっと]も 近[ちか]い 意味[いみ] は どれ か 。 | 評判[ひょうばん] を 左右[さゆう] する 。 | 名声[めいせい] を 求[もと]める 。 | 褒美[ほうび] を 与[あた]える 。
+? 「 名誉[めいよ] に 関[かか]わる 」 に 最[もっと]も 近[ちか]い 意味[いみ] は どれ か 。 | 評判[ひょうばん] を 左右[さゆう] する 。 | 名声[めいせい] を 求[もと]める 。 | 名誉[めいよ] に かけて=かける 誓[ちか]う 。
 = honor | Something that touches on a person's good name can raise it or ruin it. 名誉にかけて is different: that's a vow. | Which is closest in meaning to 名誉に関わる?
 ^ 「 名誉[めいよ] に 関[かか]わる 」 は 、 評判[ひょうばん] に 影響[えいきょう] する と いう 意味[いみ] です 。 「 名誉[めいよ] に かけて 」 は 、 強[つよ]い 誓[ちか]い を 表[あらわ]します 。
-~ 言い訳 and 弁解 are both explanations of a fault, but 言い訳 sounds like an excuse, and 弁解 like somebody trying to be understood. 釈明 is the formal one you hear in the news.
-^ 「 言[い]い訳[わけ] 」 は 責任[せきにん] を 逃[のが]れる 印象[いんしょう] が 強[つよ]く 、 「 弁解[べんかい] 」 は 事情[じじょう] を 分[わ]かって もらおう と する 言葉[ことば] です 。 「 釈明[しゃくめい] 」 は 公[おおやけ] の 場[ば] で よく 使[つか]います 。
+~ 言い訳 and 弁解 both mean explaining away a fault: 言い訳 is the everyday word, and 弁解 the stiffer one. 釈明 is laying out the facts to clear up a misunderstanding. It's the formal one you hear in the news.
+^ 「 言[い]い訳[わけ] 」 も 「 弁解[べんかい] 」 も 、 自分[じぶん] の 落[お]ち度[ど] を 言[い]い繕[つくろ]う こと で 、 「 弁解[べんかい] 」 の ほう が 硬[かた]い 言葉[ことば] です 。 「 釈明[しゃくめい] 」 は 、 誤解[ごかい] を 解[と]く ため に 事情[じじょう] を 説明[せつめい] する こと で 、 公[おおやけ] の 場[ば] で よく 使[つか]います 。

@@ -24,12 +24,14 @@
 @ word 乗務員[じょうむいん] | the crew
 @ word かばう | to shield somebody from blame
 @ word かくまう | to hide somebody
-@ word おらん | isn't here (rough)
+@ word おらん | isn't here (older, casual)
 @ word 飛[と]んだ | flew
 @ word 疲[つか]れとる | are tired
 @ word 無断[むだん] | without permission
 @ word 走[はし]らせた | ran (a train)
 @ word 俺[おれ] | I, casual and often used by men
+@ word いざ | (used in ならいざ知らず)
+@ word 知[し]らず | いざ知らず: it might be different for, but
 @ word 連中[れんちゅう] | the lot of them
 @ word 踏切番[ふみきりばん] | a crossing keeper
 @ word 消[け]さず | without turning off
@@ -41,7 +43,6 @@
 @ word 水野[みずの] | Mizuno (a name)
 @ word 澄子[すみこ] | Sumiko, a name
 @ word 呼[よ]び間違[まちが]える | to call by the wrong name
-@ word 点呼[てんこ] | a roll call
 @ word 様[さま] | Mr., Ms. (formal)
 @ word ご一緒[いっしょ] | together (polite)
 @ word 作造[さくぞう] | Sakuzo (a name)
@@ -71,16 +72,16 @@
 @ word 所在[しょざい] | whereabouts
 @ word このたび | on this occasion
 @ word 五十八[ごじゅうはち] | fifty-eight
-@ word 見[み]とらん | haven't seen
+@ word 見[み]とらん | aren't looking at (older, casual)
 @ word 言[い]えて | being able to say
-@ word すまん | sorry (rough)
+@ word すまん | sorry (older, casual)
 @ word でんぷん糊[のり] | starch paste
 @ word 和紙[わし] | Japanese paper
 @ word はがせる | can be peeled off
 @ word 備考[びこう] | remarks
 @ word 外出[がいしゅつ] | being out
 @ word 糊[のり] | paste
-@ word 急[いそ]がん | not in a hurry (rough)
+@ word 急[いそ]がん | not in a hurry (older, casual)
 @ word 待[ま]った | waited
 @ word たい焼[や]き | a fish-shaped cake
 @ word できん | can't
@@ -97,6 +98,7 @@
 @ word 読[よ]み間違[まちが]えた | misread
 @ word 五十年[ごじゅうねん]ぶり | for the first time in fifty years
 @ word 切[き]り口[くち] | a cut edge
+@ word 点呼[てんこ] | a roll call
 % 切[き]り口[くち] | The Cut Edge
 [n1lineday mid] The big window by the old track. Gen has brought Tsukishima an old page. He holds it in both hands, and looks at the floor.
 * clock 14:00
@@ -134,15 +136,17 @@ mei 250 plain gloves=1
 * wait 1
 月島> 記録[きろく] を 切[き]り取[と]る の は 、 紙[かみ] に 嘘[うそ] を つかせる こと です 。 | Cutting out a record is making the paper tell a lie.
 jii plain
+* camera in to=jii zoom=1.8 in=0
 * wait 1.2
 源> 嘘[うそ] は 、 つかせとらん 。 黙[だま]らせた ん だ 。 | I never made it lie. I made it keep quiet.
 * wait .8
 mei angry
+* camera in to=mei zoom=1.8 in=0
 月島> 同[おな]じ こと です 。 … 少[すく]なく とも 、 探[さが]す 人間[にんげん] に とって=とる は 。 | It's the same thing. ...To whoever has to look for it, at any rate.
 * wait 1.6
 [n1lineday wide] Gen sits down on the sill. Mike comes and sits beside him.
 * noise birds
-jii 110 sad pose=sit g=150 k=.72
+jii 110 sad pose=sit g=170 k=.72
 mike 250 plain from=right by=walk in=1.4 g=150 k=.62
 * wait .8
 源> 次[つぎ] の 日[ひ] に 、 監査[かんさ] が 入[はい]る と 聞[き]いて=聞く な 。 慌[あわ]てて=慌てる 、 前[まえ] の 晩[ばん] に 切[き]った=切る 。 | I'd heard there was going to be an inspection. So I cut it out in a hurry, the night before.
@@ -158,12 +162,13 @@ mei 250 puzzled gloves=1
 - near | 乗務員[じょうむいん] を 、 かくまう ため だった=です ん です ね 。 | So you were hiding the crew. | かくまう ？ いや 、 うち=家 の 押[お]し入[い]れ に 、 車掌[しゃしょう] は おらん よ 。 | Hiding them? No, I've no conductors in my closet.
 - wrong | 首[くび] が 、 飛[と]んだ ん です か 。 どちら へ 。 | The heads rolled? Where to? | … あんた 、 疲[つか]れとる な 。 | ...You're tired, aren't you?
 jii plain
+* camera in to=jii zoom=1.8 in=0
 * wait 1.2
-源> 無断[むだん] で 走[はし]らせた 列車[れっしゃ] だ 。 俺[おれ] 一人[ひとり] なら 、 どう なった=なる って いい 。 だが 、 乗[の]って=乗る くれた=くれる 連中[れんちゅう] に は 、 家族[かぞく] が いた=いる 。 | We ran that train without permission. They could've done what they liked with me. But the crew who came along had families.
+源> 無断[むだん] で 走[はし]らせた 列車[れっしゃ] だ 。 俺[おれ] 一人[ひとり] なら いざ 知[し]らず 、 話[はなし] に 乗[の]って=乗る くれた=くれる 連中[れんちゅう] に は 、 家族[かぞく] が いた=いる 。 | We ran that train without permission. If it had only been me, fine. But the ones who went along with it had families.
 * wait 1
 [library mid] Tsukishima has picked up her pencil.
 * noise birds
-mei 150 plain gloves=1 down,hold hold=pen,r
+mei 150 plain gloves=1 down,hold hold=n1pencil,r,52
 月島> … 何人[なんにん] 、 いらした ん です か 。 | ...How many of them were there?
 [n1lineday mid] Gen counts them off, looking up at the ceiling.
 * noise birds
@@ -172,8 +177,10 @@ mei 250 plain gloves=1
 源> 運転士[うんてんし] に 、 車掌[しゃしょう] に 、 踏切番[ふみきりばん] 。 それ から 、 駅[えき] の 明[あ]かり を 、 消[け]さず に いて=いる くれた=くれる 人[ひと] が 一人[ひとり] 。 | The driver, the conductor, the crossing keeper. And one who just happened not to turn off the station lights.
 月島> その方々[かたがた] の お名前[なまえ] は 。 | And their names?
 jii happy
+* camera in to=jii zoom=1.8 in=0
 源> 忘[わす]れた=忘れる 。 | I forget.
 * wait 1
+* camera home in=0
 mei smug
 * wait 1.2
 % 点呼[てんこ] | Roll Call
@@ -198,11 +205,11 @@ mei 112 plain gloves=1 hold=n1crewlist,both,44
 [n1village wide time=night cut=fade] The village station, fifty years ago, under a full moon. The conductor stands on the short platform with a list in his hand. A path climbs the hill behind him, to one lit window.
 * clock none
 * noise crickets
-clerk 134 plain wear=uniform hat=rail hold=n1crewlist,both,34
+clerk 134 plain wear=uniform hat=rail hold=paper,both
 * wait 2
-車掌> 点呼[てんこ] を 取[と]ります=取る 。 … 谷[たに] トメ 様[さま] 。 | I'll now call the roll. ...Ms. Tome Tani.
+車掌> お名前[なまえ] を 、 お呼[よ]び=呼ぶ します=する 。 … 谷[たに] トメ 様[さま] 。 | I'll now call your names. ...Ms. Tome Tani.
 * wait 1
-車掌> 小沢[おざわ] ヨシオ 様[さま] 。 … はい 、 ラジオ も 、 ご一緒[いっしょ] です ね 。 | Mr. Yoshio Ozawa. ...Yes, and his radio, I see.
+車掌> 小沢[おざわ] ヨシオ 様[さま] 。 … はい 、 ラジオ も 、 ご一緒[いっしょ] です ね 。 | Yoshio Ozawa. ...Yes, and his radio, I see.
 [n1village mid time=night] The conductor waits for an answer, and then makes a tick with a red pencil.
 * noise crickets
 clerk 128 plain wear=uniform hat=rail down,out hold=redpencil,r,60
@@ -238,7 +245,7 @@ jii plain
 * wait 1.6
 [n1lineday wide] Gen has moved over on the sill. There's a little color in his face again.
 * noise birds
-jii 104 plain pose=sit g=150 k=.72
+jii 104 plain pose=sit g=170 k=.72
 mike 250 plain g=150 k=.62
 源> トメ さん は な 、 渡[わた]し舟[ぶね] の 婆[ばあ]さん だ 。 船賃[ふなちん] を 、 大根[だいこん] で 受[う]け取[と]った=受け取る 。 | Tome ran the ferry. She took her fares in radishes.
 月島> 大根[だいこん] で … 。 | In radishes... | off
@@ -247,7 +254,7 @@ jii happy
 * wait .8
 [library mid] Tsukishima can't help it: she's writing that down.
 * noise birds
-mei 150 happy gloves=1 down,out hold=pen,r
+mei 150 happy gloves=1 down,out hold=n1pencil,r,52
 月島> 帰[かえ]り=帰る の 分[ぶん] を 、 先[さき] に 食[た]べて=食べる しまった=しまう 人[ひと] は 。 | And what if you'd eaten your way home?
 源> 泳[およ]いだ 。 | You swam. | off
 mei laugh
@@ -264,7 +271,7 @@ jii sad
 * noise none
 + n1crewlist 154 -92 420
 * wait 1.6
-月島> 五行目[ごぎょうめ] 。 染[し]み で 、 名前[なまえ] が 読[よ]めない=読む 。 その 下[した] に 、 「 外一名[ほかいちめい] 」 。 | The fifth line. The name's under a stain. And after it, "and one other." | think
+月島> 五行目[ごぎょうめ] 。 染[し]み で 、 名前[なまえ] が 読[よ]めない=読む 。 その 後[うし]ろ に 、 「 外一名[ほかいちめい] 」 。 | The fifth line. The name's under a stain. And after it, "and one other." | think
 * mark other
 * wait 1
 [library mid] Tsukishima works it out, drawing in the air. Mike watches her.
@@ -277,7 +284,7 @@ mike 290 plain g=196 k=1.1
 mei shock
 月島> なのに 、 印[しるし] は 、 一[ひと]つ しか ない 。 | But there's only one tick. | think
 * wait 1.6
-?? 五行目[ごぎょうめ] の 記録[きろく] から 、 どんな こと が 考[かんが]えられる=考える か 。 | 二人[ふたり] の うち=家 、 乗[の]った=乗る の は 一人[ひとり] だけ だった=です 。 | 二人[ふたり] と も 、 列車[れっしゃ] に 間[ま]に合[あ]って 乗[の]った=乗る 。 | 車掌[しゃしょう] が 、 一人[ひとり] を 二回[にかい] 数[かぞ]えて=数える しまった=しまう 。
+?? 五行目[ごぎょうめ] の 記録[きろく] から 、 どんな こと が 考[かんが]えられる=考える か 。 | 二人[ふたり] の うち=内 、 乗[の]った=乗る の は 一人[ひとり] だけ だった=です 。 | 二人[ふたり] と も 、 列車[れっしゃ] に 間[ま]に合[あ]って 乗[の]った=乗る 。 | 車掌[しゃしょう] が 、 一人[ひとり] を 二回[にかい] 数[かぞ]えて=数える しまった=しまう 。
 = other | 外一名 after a name means one more person, so the line is for two. It only has one tick. | What does the fifth line of the list suggest?
 ^ 「 外一名[ほかいちめい] 」 は 、 名前[なまえ] の ある 人[ひと] の ほか に もう 一人[ひとり] 、 と いう 意味[いみ] です 。 二人[ふたり] 分[ぶん] の 行[ぎょう] に 、 印[しるし] が 一[ひと]つ しか ありません でした 。
 % 本来[ほんらい] の 場所[ばしょ] | Where It Belongs
@@ -292,7 +299,7 @@ mei 130 plain gloves=1
 月島> 戻[もど]せば 、 源[げん] さん の した=する こと が 、 記録[きろく] に 残[のこ]る 。 | If I put it back, what Gen did goes on record. | think
 月島> 戻[もど]さなければ 、 この 五行[ごぎょう] は 、 また 五十年[ごじゅうねん] 、 黙[だま]る 。 | If I don't, these five lines keep quiet for another fifty years. | think
 * wait 1
-[library mid] Mike sits on the desk beside the page, with one paw on the corner of it. Tsukishima bends down to them.
+[library mid] Mike sits on the desk beside the page. Tsukishima bends down to them.
 * clock none
 mei 112 puzzled gloves=1
 + desk 236 206 120
@@ -319,7 +326,7 @@ mei shock
 月島> … よろしい ん です か 。 源[げん] さん の お名前[なまえ] に 、 傷[きず] が つきます 。 | ...Are you sure? It'll hurt your good name.
 mei puzzled
 jii happy
-源> 八十[はちじゅう] だ ぞ 。 傷[きず] の 一[ひと]つ や 二[ふた]つ 、 模様[もよう] の うち=家 だ 。 | I'm eighty. At my age, a scar or two is just part of the pattern.
+源> 八十[はちじゅう] だ ぞ 。 傷[きず] の 一[ひと]つ や 二[ふた]つ 、 模様[もよう] の うち=内 だ 。 | I'm eighty. At my age, a scar or two is just part of the pattern.
 * wait 1.2
 jii plain
 mei sad
@@ -424,12 +431,13 @@ mei shock
 源> 明日[あした] 、 三[みっ]つ 、 買[か]って=買う くる 。 | I'll buy three of them tomorrow.
 * mark three
 * wait 1.2
-[library mid time=night] Tsukishima is alone. She lifts the page a little, so that the light of the lamp comes through it from behind.
+[library mid time=night] Tsukishima is alone with the open ledger. The lamp behind it shines through the mended page.
 * clock 21:30
 * noise none
-mei 112 plain gloves=1 hold=n1crewlist,both,40
+mei 96 plain gloves=1
++ lamp 268 170 84
 + desk 236 206 120
-+ lamp 262 180 76
++ n1ledgerfixed 214 172 66
 * wait 1.2
 mei puzzled
 * wait .8
@@ -456,7 +464,7 @@ mei plain
 &= next | たい焼[や]き 三[みっ]つ | Taiyaki for Three
 [n1lineday wide] Gen has set out three fish-shaped cakes in a row on the sill. There's nobody else there but Mike.
 * noise birds
-jii 92 happy pose=sit g=150 k=.72 hat=flat
+jii 92 happy pose=sit g=170 k=.72 hat=flat
 + taiyaki 150 144 34
 + taiyaki 186 144 34
 + taiyaki 222 144 34

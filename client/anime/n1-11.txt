@@ -7,9 +7,10 @@
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki
-@ cast 監視員 clerk B The dam keeper
+@ cast 監視員 daichi K The dam keeper
 @ cast ミケ mike n Mike
 @ word 切[き]られる | to be hung up on
+@ word 待[ま]てず | (待つ) without being able to wait
 @ word 外回[そとまわ]り | going out on errands for work
 @ word 空欄[くうらん] | a blank on a form
 @ word お書[か]き | (お書きになる) write (polite)
@@ -17,11 +18,10 @@
 @ word 補助員[ほじょいん] | an assistant
 @ word 知[し]りました | found out
 @ word 立入[たちいり] | going in
-@ word いただいて | having received (humble)
-@ word 差[さ]し上[あ]げて | giving (humble)
+@ word 差[さ]し上[あ]げられません | (差し上げる) to give, humble
 @ word 有効[ゆうこう] | valid
 @ word 三週間[さんしゅうかん] | three weeks
-@ word 戻[もど]します | put back
+@ word 戻[もど]し始[はじ]めます | will start putting back
 @ word 沈[しず]まなかった | didn't sink
 @ word 鳴[な]ります | rings
 @ word 判[はん] | a name stamp, used to sign things
@@ -48,20 +48,22 @@
 @ word 鳴[な]らして | ringing
 @ word 休[やす]んで | resting
 @ word おいで | come! (kind)
-@ word 残[のこ]っとった | was left (rough)
+@ word 残[のこ]っとった | was left (older, casual)
 @ word ほとぼり | the fuss after something has happened
 @ word 冷[さ]めて | (ほとぼりが冷めて) dying down
 @ word あんた | you, casual
 @ word 盗[ぬす]んで | stealing
-@ word 見[み]とらん | haven't seen
+@ word 見[み]とらん | aren't looking at (older, casual)
 @ word 本職[ほんしょく] | one's real job
 @ word 言[い]わんで | (言わんでいい) no need to say
 @ word 言[い]える | can say
 @ word 言[い]え | say it! (an order)
 @ word 動[うご]き出[だ]した | began to move
 @ word 親父[おやじ]さん | somebody's father
-@ word 引[ひ]いとる | has gone down (rough)
+@ word 引[ひ]いとる | has gone down (older, casual)
+@ word 戻[もど]し始[はじ]める | to start putting back
 @ word ご案内[あんない] | showing somebody the way
+@ word 切[き]り取[と]った | cut out
 @ word 名簿[めいぼ] | a list of names
 @ word つかせる | (嘘をつかせる) to make somebody lie
 @ word 下[お]りて | coming down
@@ -85,7 +87,7 @@
 * noise wind
 mei 90 shock g=184 wear=overcoat ear,down hold=phone,l
 * wait 1.6
-月島> 部長[ぶちょう] 。 … 水[みず] が 、 引[ひ]いて=引く います=いる 。 | Director. ...The water's going down.
+月島> 部長[ぶちょう] 。 … 水[みず] が 、 引[ひ]いて=引く います=いる 。 | Director. ...The water's gone down.
 佐々木> … 今[いま] 、 何[なん] と 言[い]った=言う 。 | ...What did you just say? | phone
 月島> ダム の 点検[てんけん] だ そう です 。 湖[みずうみ] の 底[そこ] に 、 階段[かいだん] が 見[み]えます=見える 。 | They're inspecting the dam. I can see steps on the bottom of the lake.
 * wait 1.6
@@ -95,6 +97,8 @@ mei puzzled
 * wait .8
 mei plain
 月島> … 切[き]れた=切れる 。 最近[さいきん] 、 よく 切[き]られる 。 | ...He hung up. People keep hanging up on me. | think
+* wait .8
+月島> 始発[しはつ] の バス を 待[ま]てず に 、 タクシー で 来[き]た=来る 私[わたし] も 、 私[わたし] だ が 。 | Though I'm the one who couldn't wait for the first bus, and came by taxi. | think
 * wait 1.2
 [n1lowlake wide cut=fade] Two hours later. Director Sasaki has got off the first bus. He's in his suit, and he's very out of breath.
 * clock 9:10
@@ -124,24 +128,26 @@ mei tired
 * wait 1.2
 [n1lowlake wide] A man in work clothes is standing in the way, beside a notice on a post. He's polite, and he isn't moving.
 * noise birds
-+ sign 226 156 50
-clerk 276 plain g=184 wear=work
++ n1noentry 222 150 70
+daichi 276 plain g=184 k=.84 wear=hivis hat=hardhat
 mei 96 plain g=184 wear=overcoat
 * wait 1
 ?> 監視員 | 申[もう]し訳[わけ] ありません=ある 。 ここ から 先[さき] は 、 関係者[かんけいしゃ] 以外[いがい] 、 立入[たちいり] 禁止[きんし] です 。 | I'm sorry. Only people with business here can go any further. | 月島
-- right | 鉄道[てつどう] の 資料[しりょう] 調査[ちょうさ] で 参[まい]りました=参る 。 許可[きょか] は 、 いただいて おります=おる 。 | We're here to do research for the railway. We've been given permission.
-- near | 鉄道[てつどう] の 資料[しりょう] 調査[ちょうさ] で 参[まい]りました=参る 。 許可[きょか] は 、 差[さ]し上[あ]げて おります=おる 。 | We're here to do research for the railway. We've given you permission. | … 私[わたし] が 、 許可[きょか] を いただく 側[がわ] でした=です か 。 失礼[しつれい] しました=する 。 | ...So I'm the one who needed permission? I do beg your pardon.
+- right | 鉄道[てつどう] の 資料[しりょう] 調査[ちょうさ] で 参[まい]りました=参る 。 立入[たちいり] の 許可[きょか] を 、 いただけません=いただく か 。 | We're here to do research for the railway. Could you give us permission to go in?
+- near | 鉄道[てつどう] の 資料[しりょう] 調査[ちょうさ] で 参[まい]りました=参る 。 立入[たちいり] の 許可[きょか] を 、 差[さ]し上[あ]げられません か 。 | We're here to do research for the railway. Could we give you permission to go in? | … 許可[きょか] を 出[だ]す の は 、 こちら です が 。 | ...I believe I'm the one who gives it.
 - wrong | 五十年[ごじゅうねん] 前[まえ] の 切符[きっぷ] なら 、 持[も]って=持つ います=いる 。 | I do have a ticket. It's fifty years old. | … この 駅[えき] の 、 です か 。 有効[ゆうこう] 期限[きげん] が 、 少[すこ]し … 。 | ...For this station? I'm afraid it may have expired a little.
 * wait 1
 * mark permission
-監視員> 十年[じゅうねん] に 一度[いちど] の 点検[てんけん] で 、 三週間[さんしゅうかん] だけ 水[みず] を 下[さ]げて=下げる います=いる 。 次[つぎ] の 満月[まんげつ] の 翌日[よくじつ] に は 、 元[もと] に 戻[もど]します 。 | It's an inspection we do once every ten years. We keep the water down for just three weeks. The day after the next full moon, we'll fill it again.
+監視員> … 駅[えき] まで なら 、 どうぞ 。 | ...As far as the station, then. Go ahead.
+* wait 1
+監視員> 十年[じゅうねん] に 一度[いちど] の 点検[てんけん] で 、 三週間[さんしゅうかん] だけ 水[みず] を 下[さ]げて=下げる います=いる 。 次[つぎ] の 満月[まんげつ] の 翌日[よくじつ] から 、 水[みず] を 戻[もど]し始[はじ]めます 。 | It's an inspection we do once every ten years. We keep the water down for just three weeks. The day after the next full moon, we'll start filling it again.
 mei shock
 * wait .8
 月島> … 満月[まんげつ] の 、 翌日[よくじつ] 。 | ...The day after the full moon. | think
 * wait 1.2
 [n1bellbank wide] The keeper points to an old bell that hangs under a little roof on the bank. A rope hangs down from it.
 * noise birds
-clerk 176 happy g=184 wear=work down,point
+daichi 176 happy g=184 k=.84 wear=hivis hat=hardhat down,point
 mei 92 puzzled g=184 wear=overcoat
 監視員> 村[むら] の もの で 、 沈[しず]まなかった の は 、 この 鐘[かね] だけ です 。 学校[がっこう] の 鐘[かね] だった=です そう で 。 | This bell's the only thing from the village that didn't go under. They say it was the school's.
 mei plain
@@ -166,7 +172,7 @@ boss 226 plain g=150 k=.82
 * noise wind
 boss 190 sad
 * wait 1.4
-佐々木> 閉[し]める の は 、 判[はん] 一[ひと]つ で 済[す]む 。 … 父[ちち] は 、 そう 言[い]って=言う いた=いる 。 家[いえ] で は 、 一度[いちど] も 、 笑[わら]わず に な 。 | "All it takes to close one is a stamp." ...That's what my father used to say. He never once smiled as he said it.
+佐々木> 閉[し]める の は 、 判[はん] 一[ひと]つ で 済[す]む 。 … 父[ちち] は 、 そう 言[い]って=言う いた=いる 。 家[いえ] で は 、 一度[いちど] も 、 笑[わら]わず に な 。 | "All it takes to close one is a stamp." ...That's what my father used to say. At home he never smiled, not once.
 * wait 1
 boss sad pose=bow
 * wait 3
@@ -217,13 +223,13 @@ mei 130 plain wear=overcoat down,hold hold=phone,r
 * sound phone-buzz
 mei puzzled
 * wait .8
-月島> 「 栗[くり] が 、 まだ あります=ある 。 」 | "There are still some chestnuts left."
+月島> 「 栗[くり] 、 まだ ある わ よ 。 」 | "There are still some chestnuts left."
 mei laugh
 月島> … ほら 、 また 、 米[こめ] で 返事[へんじ] を する 。 | ...There she goes again. Answering in rice.
 * mark chestnuts
 * wait 1.4
 % 明[あ]かり | The Light
-[n1lowstation wide cut=fade] Back at the platform. Mike sits at the foot of the path, very pleased. There's something rusty beside them.
+[n1lowstation wide cut=fade] Back at the platform. Mike sits at the end of the platform, very pleased. There's something rusty beside them.
 * clock 10:30
 * noise wind
 mike 126 proud g=150 k=.7
@@ -251,18 +257,20 @@ mei 150 sad wear=overcoat gloves=1 down,out hold=n1lantern,r
 * mark reached
 * wait 2
 ?? ランプ が 見[み]つかった=見つかる 場所[ばしょ] から 、 どんな こと が 分[わ]かる か 。 | 坂[さか] を 下[お]りて きた=くる 人[ひと] は 、 駅[えき] まで たどり着[つ]いて いた=いる 。 | 坂[さか] を 下[お]りて きた=くる 人[ひと] は 、 途中[とちゅう] で 引[ひ]き返[かえ]した 。 | ランプ は 、 車掌[しゃしょう] が 駅[えき] に 忘[わす]れた=忘れる もの だった=です 。
-= reached | It was lying at the foot of the path, beside the platform. So the person with the light got to the station, after the train had gone. | What does the place where the lantern was found tell us?
+= reached | It was lying right beside the platform. So the person with the light got to the station, after the train had gone. | What does the place where the lantern was found tell us?
 ^ ランプ は 、 坂[さか] の 途中[とちゅう] で は なく 、 駅[えき] の すぐ 横[よこ] に ありました 。 その 人[ひと] は 、 列車[れっしゃ] が 出[で]た あと で 、 駅[えき] に 着[つ]いた の です 。
 [n1lowstation mid] Sasaki comes closer. Tsukishima turns the lantern over, and wipes the bottom of it with her glove.
 * noise wind
 boss 250 plain
 mei 92 puzzled wear=overcoat gloves=1 down,hold hold=n1lantern,r
-佐々木> 昔[むかし] の 人[ひと] は 、 道具[どうぐ] に 、 名前[なまえ] を 彫[ほ]った 。 … 作造[さくぞう] さん なら 、 「 水野[みずの] 」 だ な 。 | In those days, people scratched their names on things. ...If it was Sakuzo's, it'll say "Mizuno".
+佐々木> 昔[むかし] の 人[ひと] は 、 道具[どうぐ] に 、 名前[なまえ] を 彫[ほ]った 。 … 底[そこ] を 、 見[み]て=見る みなさい 。 | In those days, people cut their names into their tools. ...Look underneath.
+* wait .8
+月島> 作造[さくぞう] さん の もの なら 、 「 水野[みずの] 」 の はず だ 。 | If it was Sakuzo's, it'll say "Mizuno". | think
 * sound cloth
 * wait 1.6
 [tone close] The bottom of the lantern. Under the rust, there's one character.
 * noise none
-+ n1lanternname 170 100 190
++ n1lanternrust 170 100 190
 * wait 3
 [n1lowstation mid] Tsukishima has stopped wiping. She doesn't say anything.
 * noise wind
@@ -273,7 +281,7 @@ mei 92 shock wear=overcoat gloves=1 down,hold hold=n1lantern,r
 * wait 1.4
 mei sad
 月島> … 「 原[はら] 」 。 | ..."Hara."
-佐々木> … 聞[き]かない=聞く 名前[なまえ] だ な 。 | ...I don't know that name.
+佐々木> … 知[し]らない=知る 名前[なまえ] だ な 。 | ...I don't know that name.
 月島> … 私[わたし] は 、 知[し]って=知る います=いる 。 | ...I do.
 * mark hara
 * wait 1.6
@@ -287,15 +295,15 @@ mei sad
 [n1linedusk wide time=evening cut=fade] Evening. Gen and Tsukishima sit on the sill of the big window. Mike's asleep between them.
 * clock 17:30
 * noise crickets
-jii 100 happy pose=sit g=150 k=.72 hat=flat
-mei 226 plain pose=sit g=150 k=.72
+jii 100 happy pose=sit g=170 k=.72 hat=flat
+mei 226 plain pose=sit g=170 k=.72
 mike 164 sleepy pose=loaf g=150 k=.62
 * wait 1.4
 源> それで 。 駅[えき] は 、 まだ 、 あった=ある か 。 | So? Was the station still there?
 mei happy
 月島> はい 。 線路[せんろ] も 、 まっすぐ でした=です 。 | Yes. And the track's still straight.
 * wait .8
-[n1linedusk mid time=evening] Gen can't speak for a moment. Tsukishima looks the other way for him.
+[n1linedusk mid time=evening] Gen can't speak for a moment. Tsukishima waits without a word.
 * clock none
 * noise crickets
 jii 92 cry hat=flat
@@ -308,8 +316,8 @@ jii laugh
 mei plain
 月島> それ から 、 学校[がっこう] の 鐘[かね] も 、 残[のこ]って=残る いました=いる 。 | And the school bell's still there, too.
 jii happy
-源> あの 鐘[かね] か 。 霧[きり] が 出[で]る と 、 先生[せんせい] が 鳴[な]らす ん だ 。 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | That bell! When there was fog, the teacher used to ring it. Three, then a rest, then one.
-月島> どういう 意味[いみ] です か 。 | What did it mean?
+源> あの 鐘[かね] か 。 霧[きり] が 出[で]る と 、 先生[せんせい] が 鳴[な]らす ん だ 。 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | That bell! When the fog comes down, the teacher rings it. Three, then a rest, then one.
+月島> どういう 意味[いみ] です か 。 | What does it mean?
 源> 「 帰[かえ]って=帰る おいで 」 だ 。 | "Come home."
 * mark bellcode
 * wait 1.6
@@ -357,7 +365,7 @@ mei 256 sad
 jii 92 plain hat=flat
 mei 256 plain
 源> 水[みず] は 、 いつ まで 、 引[ひ]いとる ん だ 。 | How long will the water stay down?
-月島> 三週間[さんしゅうかん] です 。 … 次[つぎ] の 満月[まんげつ] の 、 翌日[よくじつ] に は 、 戻[もど]る そう です 。 | Three weeks. ...They say it'll be back the day after the next full moon.
+月島> 三週間[さんしゅうかん] です 。 … 次[つぎ] の 満月[まんげつ] の 、 翌日[よくじつ] から 、 戻[もど]し始[はじ]める そう です 。 | Three weeks. ...They say they'll start filling it again the day after the next full moon.
 jii shock
 * wait 2
 mei puzzled
@@ -374,7 +382,7 @@ mei 112 sad gloves=1 down,out hold=brush,r,50
 + n1lantern 206 168 40
 + lamp 288 180 66
 * wait 1.4
-月島> 切[き]って=切る しまった=しまう 名簿[めいぼ] 。 列車[れっしゃ] の こと 。 母[はは] の こと 。 そして 、 これ 。 | The list he cut out. The train. My mother. And now this. | think
+月島> 源[げん] さん が 切[き]り取[と]った 名簿[めいぼ] 。 列車[れっしゃ] の こと 。 母[はは] の こと 。 そして 、 これ 。 | The list he cut out. The train. My mother. And now this. | think
 * wait 1
 月島> 源[げん] さん は 、 五十年[ごじゅうねん] 、 作造[さくぞう] さん に 謝[あやま]って=謝る きた=くる 。 … 人[ひと] が 、 違[ちが]う 。 | For fifty years, Gen has been saying sorry to Sakuzo. ...And it's the wrong person. | think
 * mark wrongperson
@@ -423,5 +431,5 @@ jii 84 plain hat=flat wear=overcoat down,out hold=redpencil,r,40
 ? 源[げん] さん が 「 日曜[にちよう] じゃ 早[はや]い 」 と 言[い]った=言う の は なぜ か 。 | 満月[まんげつ] の 夜[よる] に 、 駅[えき] へ 行[い]く つもり だ から 。 | 日曜[にちよう] の 朝[あさ] は 、 起[お]きられない=起きる から 。 | 水[みず] が もっと 下[さ]がる の を 、 待[ま]ちたい=待つ から 。
 = tooearly | The red note says it: the full moon, 0:13, the station. He doesn't want to see where the station was. He wants to be there when the train comes. | Why did Gen say that Sunday was too early?
 ^ 赤[あか]い 字[じ] の メモ に は 、 満月[まんげつ] と 零時[れいじ] 十三分[じゅうさんぷん] 、 そして 駅[えき] 、 と ありました 。 列車[れっしゃ] が 来[く]る 時刻[じこく] に 、 駅[えき] に いたい の です 。
-~ いただく is for what you receive from somebody above you, and 差し上げる for what you give them. So 許可をいただく is to be given permission. Say 許可を差し上げる, and suddenly you're the one in charge.
+~ いただく is for what you receive from somebody above you, and 差し上げる for what you give them. So 許可をいただけませんか asks for permission. Say 許可を差し上げられませんか, and suddenly you're the one in charge.
 ^ 「 いただく 」 は もらう こと 、 「 差[さ]し上[あ]げる 」 は あげる こと の 、 へりくだった 言[い]い方[かた] です 。 反対[はんたい] に 使[つか]う と 、 立場[たちば] が 入[い]れ替[か]わって しまいます 。

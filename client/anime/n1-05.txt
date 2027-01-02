@@ -57,10 +57,12 @@
 @ word 採取[さいしゅ] | collecting a sample
 @ word 判[はん] | a name stamp, used to sign things
 @ word 切[き]れ端[はし] | a scrap
+@ word 背比[せいくら]べ | comparing heights, back to back
 @ word 二十三[にじゅうさん] | twenty-three
 @ word 十一[じゅういち] | eleven
 @ word 乗務[じょうむ] | being on duty on a train
 @ word 挟[はさ]まって | being tucked between
+@ word 合[あ]いすぎる | to match too well
 @ word キヨ | Kiyo, a name
 @ word 竹[たけ] | Take (a name: bamboo)
 @ word 梅[うめ] | Ume (a name: plum)
@@ -130,7 +132,7 @@ mei puzzled
 * wait 1.2
 [library mid] Tsukishima stands with her pencil in the air, and doesn't know what to write.
 * noise birds
-mei 150 puzzled gloves=1 down,out hold=pen,r
+mei 150 puzzled gloves=1 down,out hold=n1pencil,r,52
 + n1crateopen 256 206 110
 月島> 品名[ひんめい] 、 石[いし] 。 数量[すうりょう] 、 一[いち] 。 状態[じょうたい] 、 良好[りょうこう] 。 | Name: stone. Number: one. Condition: good.
 * wait 1.4
@@ -160,7 +162,7 @@ mei plain
 * wait 1.6
 月島> 六[ろく] の 箱[はこ] 。 空[から] の 瓶[びん] 。 … 空[から] ？ | Box six. An empty jar. ...Empty? | think
 * wait 1
-[library mid] Tsukishima holds a note close to her eyes. Then she very carefully takes her hand away from the lid of the jar.
+[library mid] Tsukishima reads a note. The jar stands on the desk, and she keeps well away from it.
 * noise birds
 mei 130 shock gloves=1 hold=paper,both
 + desk 244 206 90
@@ -181,7 +183,7 @@ mei 226 shock gloves=1
 mei plain
 佐々木> 物置[ものおき] を 壊[こわ]せば 、 この 箱[はこ] の 置[お]き場[ば] が ない 。 会社[かいしゃ] で 預[あず]かる に は 、 名目[めいもく] が 要[い]る 。 | Once the shed comes down, there's nowhere to put these. For the company to hold them, we'd need grounds.
 * wait .8
-[library mid] Sasaki clears his throat, and looks at the ceiling. Tsukishima waits with her papers in her hand.
+[library mid] Sasaki clears his throat, and looks away. Tsukishima waits with her papers in her hand.
 * noise birds
 boss 92 plain
 mei 250 puzzled gloves=1 hold=paper,both
@@ -247,7 +249,7 @@ mei sad
 [n1lineday wide cut=fade] The big window by the old track. Gen sits on the sill. In front of him are seven small things in a row. Mike sits at the end, as if they were the eighth.
 * clock 15:20
 * noise birds
-jii 84 plain pose=sit g=150 k=.72 hat=flat
+jii 84 plain pose=sit g=170 k=.72 hat=flat
 + n1finds 182 149 110
 mike 276 proud g=150 k=.62
 * wait 1.4
@@ -257,7 +259,7 @@ jii happy
 源> 石[いし] は 、 ヨシオ だ 。 七回[ななかい] は 、 嘘[うそ] だ 。 六回[ろっかい] しか とばなかった 。 | The stone's Yoshio's. And seven's a lie. It only ever did six.
 [library mid] Tsukishima writes it down so quickly that her pencil squeaks.
 * noise birds
-mei 150 happy gloves=1 down,out hold=pen,r
+mei 150 happy gloves=1 down,out hold=n1pencil,r,52
 * wait .6
 月島> 「 本人[ほんにん] の 申告[しんこく] 、 七回[ななかい] 。 目撃者[もくげきしゃ] に よれば=よる 、 六回[ろっかい] 。 」 | "Seven, according to the owner. Six, according to a witness."
 * wait .6
@@ -277,7 +279,7 @@ jii happy
 源> で 、 あんた なら 、 何[なに] を 入[い]れる 。 | So what would you put in it?
 [library mid] Tsukishima lowers her pencil. Nobody has asked her anything like that for a long time.
 * noise birds
-mei 150 shock gloves=1 down,hold hold=pen,r
+mei 150 shock gloves=1 down,hold hold=n1pencil,r,52
 * wait 1.2
 mei plain
 月島> … 玄関[げんかん] の 音[おと] を 。 | ...The sound of our front door.
@@ -314,7 +316,7 @@ mei 110 plain gloves=1 pose=seiza
 + n1crate 210 190 84
 mike 290 plain g=186 k=.7
 * wait 1.4
-月島> 八[はち] の 箱[はこ] 、 カーテン の 切[き]れ端[はし] 。 九[きゅう] の 箱[はこ] 、 井戸[いど] の 水[みず] の はず が 、 蒸発[じょうはつ] 。 十[じゅう] の 箱[はこ] 、 柱[はしら] … 背[せ] の 高[たか]さ の 傷[きず] が 、 二十三[にじゅうさん] 。 | Box eight, a scrap of curtain. Box nine, water from the well. Evaporated. Box ten, a piece of a pillar... with twenty-three marks where somebody's height was measured. | think
+月島> 八[はち] の 箱[はこ] 、 カーテン の 切[き]れ端[はし] 。 九[きゅう] の 箱[はこ] 、 井戸[いど] の 水[みず] の はず が 、 蒸発[じょうはつ] 。 十[じゅう] の 箱[はこ] 、 柱[はしら] … 背比[せいくら]べ の 傷[きず] が 、 二十三[にじゅうさん] 。 | Box eight, a scrap of curtain. Box nine, water from the well. Evaporated. Box ten, a piece of a pillar... with twenty-three marks where somebody's height was measured. | think
 * wait 1
 mei puzzled
 月島> 十一[じゅういち] 。 … この 箱[はこ] だけ 、 名前[なまえ] が ない 。 | Eleven. ...This is the only one without a name on it. | think
@@ -339,9 +341,10 @@ mei 112 puzzled gloves=1 down,out hold=n1schoolphoto,r,30
 月島> 箱[はこ] は 、 十一[じゅういち] 。 子供[こども] も 、 十一人[じゅういちにん] 。 … では 、 数[かず] は 合[あ]う 。 | Eleven boxes. Eleven children. ...So the numbers match. | think
 * wait 1.2
 mei shock
-月島> … 合[あ]わない=合う 。 | ...No. They don't. | think
+月島> … いや 。 合[あ]いすぎる 。 | ...No. They match too well. | think
 * camera in to=mei zoom=2 in=0
 月島> 写[うつ]って=写る いない=いる 人[ひと] が 、 一人[ひとり] いる 。 | There's somebody who isn't in it. | think
+* mark nophoto
 * wait 1
 * camera home in=0
 [n1linedusk mid time=evening] Gen has come to the open window. Tsukishima holds the photograph out to him.
@@ -383,10 +386,10 @@ mei puzzled
 ^ 「 腑[ふ] に 落[お]ちない 」 は 納得[なっとく] できない こと 、 「 腑抜[ふぬ]け 」 は 意気地[いくじ] の ない こと です 。 「 腑[ふ] に 落[お]ちない の は 、 撮影者[さつえいしゃ] です 」 と 言[い]えば 、 すぐ に 伝[つた]わりました 。
 [n1linedusk wide time=evening] Tsukishima and Gen sit side by side on the sill of the open window, with a fish-shaped cake each. Mike has the biggest.
 * noise crickets
-jii 92 happy pose=sit g=150 k=.72 hat=flat down,out hold=taiyaki,r
-mei 176 eat pose=sit g=150 k=.72 down,out hold=taiyaki,r
+jii 92 happy pose=sit g=170 k=.72 hat=flat down,out hold=taiyaki,r
+mei 176 eat pose=sit g=170 k=.72 down,out hold=taiyaki,r
 mike 262 cream g=150 k=.62
-+ taiyaki 228 146 26
++ taiyaki 226 142 46
 * sound paper
 * wait 1.4
 月島> … おいしい です 。 | ...It's good.
@@ -439,7 +442,7 @@ mei plain
 &= next | 満[み]ちて いく=行く 月[つき] | Waxing
 [n1linedusk wide time=evening] Evening. Outside the open window, a tape recorder, a camera and an alarm clock stand in a row beside the track. Tsukishima folds her arms.
 * noise crickets
-mei 164 proud cross pose=sit g=150 k=.72
+mei 164 proud cross pose=sit g=170 k=.72
 + n1recorder 224 148 40
 + alarm 262 146 30
 + camera 104 146 36
@@ -448,14 +451,14 @@ mei 164 proud cross pose=sit g=150 k=.72
 ? 月島[つきしま] が 最初[さいしょ] に 書[か]いた=書く 目録[もくろく] に 、 満足[まんぞく] できなかった=できる の は なぜ か 。 | 物[もの] に こめられた 意味[いみ] が 、 何[なに] も 伝[つた]わらない=伝わる から 。 | 石[いし] の 数[かず] を 、 数[かぞ]え間違[まちが]えて いた=いる から 。 | 字[じ] が 乱[みだ]れて いて=いる 、 読[よ]みにくかった から 。
 = listing | 石、一、良好: every word is right, and none of it is about the stone. | Why wasn't Tsukishima happy with the first line of her list?
 ^ 正確[せいかく] に 書[か]いて も 「 何[なに] も 書[か]いて いない の と 同[おな]じ 」 だ と 感[かん]じて います 。 石[いし] に まつわる 出来事[できごと] が 、 抜[ぬ]けて いた から です 。
-? 空[から] の 瓶[びん] の 蓋[ふた] を 、 月島[つきしま] が 開[あ]けなかった の は なぜ か 。 | 中[なか] に 村[むら] の 朝[あさ] の 空気[くうき] が 入[はい]って=入る いる から 。 | 蓋[ふた] が さびて いて=いる 、 開[あ]かなかった から 。 | 割[わ]れて=割れる いて=いる 、 危[あぶ]なかった から 。
+? 空[から] の 瓶[びん] の 蓋[ふた] を 、 月島[つきしま] が 開[あ]けなかった の は なぜ か 。 | 中[なか] に 、 その 子[こ] の 家[いえ] の 朝[あさ] の 空気[くうき] が 入[はい]って=入る いる から 。 | 蓋[ふた] が さびて いて=いる 、 開[あ]かなかった から 。 | 割[わ]れて=割れる いて=いる 、 危[あぶ]なかった から 。
 = jar | 「うちの朝の空気。ぜったいにあけないでください。」 It isn't empty. It's the last of that morning. | Why didn't Tsukishima open the empty jar?
 ^ 「 うち の 朝[あさ] の 空気[くうき] 」 と 書[か]いて ありました 。 開[あ]けて しまえば 、 二度[にど] と 戻[もど]らない もの です 。
 ? 佐々木[ささき] は 、 何[なに] を 求[もと]めて 月島[つきしま] に 見解[けんかい] を 聞[き]いた=聞く か 。 | 箱[はこ] を 会社[かいしゃ] で 預[あず]かる ため の 、 もっとも な 理由[りゆう] 。 | 箱[はこ] を 早[はや]く 処分[しょぶん] する ため の 、 手続[てつづ]き の 方法[ほうほう] 。 | 箱[はこ] を 隠[かく]して=隠す いた=いる 父[ちち] へ の 、 謝罪[しゃざい] の 言葉[ことば] 。
 = grounds | 名目が要る. He wanted to keep them, too, but he needed a reason that could be stamped. | What did Sasaki want when he asked for Tsukishima's view?
 ^ 「 会社[かいしゃ] で 預[あず]かる に は 、 名目[めいもく] が 要[い]る 」 と 言[い]って います 。 残[のこ]したい 気持[きも]ち は 、 佐々木[ささき] も 同[おな]じ だった の です 。
 ? 写真[しゃしん] に ついて=つく 、 月島[つきしま] が おかしい と 思[おも]った=思う の は どんな 点[てん] か 。 | 全員[ぜんいん] が 写[うつ]って=写る いる の に 、 撮[と]った=撮る 人[ひと] が 分[わ]からない=分かる 点[てん] 。 | 子供[こども] の 数[かず] が 、 箱[はこ] の 数[かず] より 一人[ひとり] 少[すく]ない 点[てん] 。 | 先生[せんせい] が 、 写真[しゃしん] に 写[うつ]って=写る いない=いる 点[てん] 。
-= noname | Eleven children and the teacher are all in the picture. So somebody else was holding the camera. | What did Tsukishima find strange about the photograph?
+= nophoto | Eleven children and the teacher are all in the picture. So somebody else was holding the camera. | What did Tsukishima find strange about the photograph?
 ^ 子供[こども] 十一人[じゅういちにん] と 先生[せんせい] が 、 そろって 写[うつ]って いました 。 つまり 、 村[むら] に は もう 一人[ひとり] 、 シャッター を 切[き]った 人[ひと] が いた の です 。
 ~ 懐かしい is the warm feeling of meeting something again. 恋しい is missing somebody you want to be with. 惜しい is being sorry to lose something, or so close to winning it.
 ^ 「 懐[なつ]かしい 」 は 再[ふたた]び 出会[であ]って 温[あたた]かく 感[かん]じる こと 、 「 恋[こい]しい 」 は 離[はな]れた 人[ひと] や 場所[ばしょ] を 求[もと]める こと 、 「 惜[お]しい 」 は 失[うしな]う の が 残念[ざんねん] だ と いう 気持[きも]ち です 。

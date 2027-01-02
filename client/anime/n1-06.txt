@@ -24,7 +24,7 @@
 @ word 出[だ]せん | can't pay out
 @ word お好[この]み焼[や]き | okonomiyaki, a savory pancake
 @ word おきなさい | (て+) get it done
-@ word 抱[かか]えて | carrying in one's arms
+@ word 粉[こな] | flour, powder
 @ word ならず | without (ご覧にならず: without looking)
 @ word お分[わ]かり | know, understand (polite)
 @ word 予測[よそく] | a forecast
@@ -65,7 +65,7 @@
 @ word 六百十八回[ろっぴゃくじゅうはっかい] | 618 times
 @ word 曇[くも]り | cloudy
 @ word 数[かぞ]えた | counted
-@ word 見[み]とらん | haven't seen
+@ word 見[み]とらん | aren't looking at (older, casual)
 @ word スジ | a line on a train diagram
 @ word 待[ま]たんで | without waiting
 @ word 居合[いあ]わせた | happened to be there
@@ -75,7 +75,7 @@
 @ word 切[き]り口[くち] | a cut edge
 @ word 乗務[じょうむ] | being on duty on a train
 @ word 日誌[にっし] | a daily log
-@ word すまん | sorry (rough)
+@ word すまん | sorry (older, casual)
 @ word 四分間[よんぷんかん] | for four minutes
 @ word 止[と]まり | stopping
 @ word 自慢[じまん] | boasting
@@ -125,7 +125,7 @@ boss plain
 jii 96 puzzled hat=flat
 mei 234 plain down,out hold=n1flour,r,60
 * wait 1
-源> そんな に 抱[かか]えて 、 何[なに] を 揚[あ]げる ん だ い 。 | That's a lot of flour. What are you frying?
+源> 粉[こな] なんか 持[も]って=持つ 、 何[なに] を 揚[あ]げる ん だ い 。 | Flour? What are you frying?
 mei happy
 月島> 線路[せんろ] です 。 | The track.
 * wait 1
@@ -146,7 +146,7 @@ jii happy
 + camera 92 138 34
 + n1recorder 128 145 34
 + alarm 158 142 26
-mei 206 plain pose=sit g=150 k=.72
+mei 206 plain pose=sit g=170 k=.72
 mike 258 sleepy pose=loaf g=150 k=.62
 * wait 1.6
 月島> 満月[まんげつ] まで 、 あと 四日[よっか] 。 今夜[こんや] 、 列車[れっしゃ] は 来[こ]ない=来る 。 … 来[こ]ない=来る こと を 、 確[たし]かめる 夜[よる] だ 。 | Four days to the full moon. There's no train tonight. ...Tonight's for making sure there isn't. | think
@@ -192,7 +192,7 @@ mei sad
 + camera 92 138 34
 + n1recorder 128 145 34
 + alarm 158 142 26
-mei 206 plain pose=sit g=150 k=.72 wear=overcoat
+mei 206 plain pose=sit g=170 k=.72 wear=overcoat
 mike 258 plain g=150 k=.62
 * wait 1
 mike offR by=walk in=1.6
@@ -205,7 +205,7 @@ mei puzzled
 * noise none
 + n1clock013 170 100 210
 * wait 3
-[n1linewax wide time=night] The empty track under the moon. Nothing moves, not even the grass.
+[n1linewax wide time=night] The track under the moon. Only the robot stands there, and nothing moves, not even the grass.
 * clock 0:13
 * noise none
 ponkotsu 250 plain g=150 k=.6
@@ -241,6 +241,7 @@ mei shock
 + n1recorder 170 100 230
 * wait 2.6
 月島> 切[き]れて いない=いる 。 テープ は 、 回[まわ]って=回る いる 。 音[おと] だけ が 、 ない 。 | It hasn't cut out. The tape's running. It's only the sound that's gone. | think
+月島> 満月[まんげつ] で も ない 夜[よる] に 。 | And the moon isn't even full. | think
 * wait 2
 [library mid] Tsukishima stares at the recorder with a stopwatch in her hand. Her lips move as she counts.
 * clock none
@@ -253,7 +254,7 @@ mei plain
 * wait 1
 月島> 三分[さんぷん] 、 五十九[ごじゅうきゅう] … 四分[よんぷん] 。 ちょうど 、 四分[よんぷん] 。 | Three fifty-nine... four minutes. Exactly four minutes. | think
 * mark silence
-?? 録音[ろくおん] に は 、 どんな おかしな 点[てん] が あった=ある か 。 | 虫[むし] の 声[こえ] が 、 ちょうど 四分間[よんぷんかん] だけ 消[き]えて=消える いた=いる 。 | 列車[れっしゃ] の 走[はし]る 音[おと] が 、 四分間[よんぷんかん] だけ 入[はい]って=入る いた=いる 。 | 機械[きかい] が 止[と]まり 、 四分間[よんぷんかん] 分[ぶん] の テープ が 切[き]れて いた=いる 。
+?? 録音[ろくおん] に は 、 どんな おかしな 点[てん] が あった=ある か 。 | 虫[むし] の 声[こえ] が 、 ちょうど 四分間[よんぷんかん] だけ 消[き]えて=消える いた=いる 。 | 列車[れっしゃ] の 走[はし]る 音[おと] が 、 四分間[よんぷんかん] だけ 入[はい]って=入る いた=いる 。 | 機械[きかい] が 止[と]まり 、 四分間[よんぷんかん] 、 何[なに] も 録音[ろくおん] されて=する いなかった=いる 。
 = silence | The tape never stopped. Only the crickets did, for exactly four minutes. | What was strange about the recording?
 ^ テープ は 回[まわ]り続[つづ]けて いた の に 、 虫[むし] の 声[こえ] だけ が 四分間[よんぷんかん] 、 聞[き]こえなく なって いました 。
 [library wide] Gen looks in at the open door. Tsukishima waves him to the recorder. Ponkotsu stands against the shelves.
@@ -381,7 +382,7 @@ mei 218 plain down,out hold=n1loanform,r,46
 mei happy
 月島> 三日間[みっかかん] 、 ありがとう ございました=ございます 。 | Thank you for your three days.
 * wait 1.4
-ポンコツ3号> … 次[つぎ] の 満月[まんげつ] に も 、 待[ま]って=待つ いて=いる よろしい です か 。 | ...At the next full moon, may I wait again?
+ポンコツ3号> … 次[つぎ] の 満月[まんげつ] に も 、 待[ま]って=待つ いて=いる も よろしい です か 。 | ...At the next full moon, may I wait again?
 mei shock
 * wait 1
 mei happy
@@ -391,9 +392,9 @@ mei happy
 [n1linewax wide time=night cut=fade] The next night. Gen and Tsukishima sit on the sill of the open window, with Mike between them. The moon is a little rounder.
 * clock 23:30
 * noise crickets
-jii 104 plain pose=sit g=150 k=.72 hat=flat
+jii 104 plain pose=sit g=170 k=.72 hat=flat
 mike 168 plain g=150 k=.62
-mei 228 plain pose=sit g=150 k=.72 wear=overcoat face=-1
+mei 228 plain pose=sit g=170 k=.72 wear=overcoat face=-1
 * wait 1.4
 月島> 源[げん] さん は 、 ご覧[らん] に なった=なる こと が ある ん です か 。 あの 列車[れっしゃ] を 。 | Have you ever seen it, Gen? That train?
 * wait 1.6
@@ -403,7 +404,7 @@ mei 228 plain pose=sit g=150 k=.72 wear=overcoat face=-1
 + n1moonbook 170 100 200
 * sound page-turn
 * wait 1.2
-源> 六百十八回[ろっぴゃくじゅうはっかい] 。 この 五十年[ごじゅうねん] の 、 満月[まんげつ] の 数[かず] だ 。 曇[くも]り の 日[ひ] も 、 数[かぞ]えた 。 | Six hundred and eighteen. That's how many full moons there've been in fifty years. I counted the cloudy ones, too. | off
+源> 六百十八回[ろっぴゃくじゅうはっかい] 。 この 五十年[ごじゅうねん] の 、 満月[まんげつ] の 数[かず] だ 。 曇[くも]り の 晩[ばん] も 、 数[かぞ]えた 。 | Six hundred and eighteen. That's how many full moons there've been in fifty years. I counted the cloudy ones, too. | off
 * mark moons
 * wait 1.2
 [n1linewax mid time=night] Gen looks down the track, to where it bends out of sight.
@@ -434,7 +435,7 @@ mei 244 sad wear=overcoat
 jii happy
 源> ああ 。 茶[ちゃ] でも 、 飲[の]む か 。 | It is. How about some tea?
 * wait 1
-[tone close time=night] In the palm of her white glove is an old ticket with a hole punched in it.
+[tone close time=night] An old ticket, close up, with a hole punched in it.
 * noise none
 + oldticket 170 100 200
 * wait 1.4
@@ -446,9 +447,9 @@ jii happy
 + n1crewlist 170 100 190
 月島> この 切[き]り口[くち] … 乗務[じょうむ] 日誌[にっし] から 消[き]えた=消える 、 あの 一枚[いちまい] 。 | This edge... It's the page that went missing from the crew records. | off
 源> … すまん 。 切[き]った=切る の は 、 俺[おれ] だ 。 | ...I'm sorry. I'm the one who cut it out. | off
-? 月島[つきしま] は 「 待[ま]つ 」 と いう こと を 、 どう 説明[せつめい] した=する か 。 | 何[なん] も 起[お]きない=起きる 時間[じかん] を 、 何[なん] か が 起[お]きる 時間[じかん] と して=する 過[す]ごす こと 。 | 何[なん] か が 起[お]きる まで 、 時間[じかん] を 忘[わす]れて=忘れる 眠[ねむ]る こと 。 | 起[お]きた=起きる こと を 、 後[あと] から 何度[なんど] も 思[おも]い出[だ]す こと 。
+? 月島[つきしま] は 「 待[ま]つ 」 と いう こと を 、 どう 説明[せつめい] した=する か 。 | 何[なに] も 起[お]きない=起きる 時間[じかん] を 、 何[なに] か が 起[お]きる 時間[じかん] と して=する 過[す]ごす こと 。 | 何[なに] か が 起[お]きる まで 、 時間[じかん] を 忘[わす]れて=忘れる 眠[ねむ]る こと 。 | 起[お]きた=起きる こと を 、 後[あと] から 何度[なんど] も 思[おも]い出[だ]す こと 。
 = waiting | Ponkotsu thought it sounded like a malfunction. By the next morning, it knew better. | How did Tsukishima explain "waiting"?
-^ 「 何[なん] も 起[お]きない 時間[じかん] を 、 何[なん] か が 起[お]きる 時間[じかん] と して 、 過[す]ごす こと 」 と 答[こた]えて います 。
+^ 「 何[なに] も 起[お]きない 時間[じかん] を 、 何[なに] か が 起[お]きる 時間[じかん] と して 、 過[す]ごす こと 」 と 答[こた]えて います 。
 ? ロボット の 記録[きろく] が 四分間[よんぷんかん] ない の は 、 なぜ か 。 | 本人[ほんにん] に よれば=よる 、 その 間[あいだ] 、 待[ま]って=待つ いた=いる から 。 | 本人[ほんにん] に よれば=よる 、 電池[でんち] が 切[き]れて いた=いる から 。 | 本人[ほんにん] に よれば=よる 、 記録[きろく] を 消[け]した=消す から 。
 = robot | 「いいえ。…待っていました。」 It asked her what waiting was, and then it did it. | Why are there four minutes missing from Ponkotsu's records?
 ^ 故障[こしょう] か と 聞[き]かれ 、 「 いいえ 。 待[ま]って いました 」 と 答[こた]えました 。 「 待[ま]つ 」 と いう 処理[しょり] を 、 覚[おぼ]えた の かもしれません 。
