@@ -40,7 +40,7 @@
 @ word 軽[かる]い | light (not heavy)
 @ word 毎朝[まいあさ] | every morning
 % 七番[ななばん] の 箱[はこ] | The Box on Number Seven
-[platform wide time=dawn] Very early. An older woman in a blue suit has put a white cake box down on bench seven.
+[platform wide time=dawn] Very early. An older woman with glasses has put a white cake box down on bench seven.
 * clock 6:40
 * noise birds
 + bench 196 156 120 back
@@ -197,7 +197,7 @@ mei hold=n4cakeout,both,56
 mei plain hold=n4cakecut,both,56
 メイ> … お母[かあ]さん の ケーキ と 、 同[おな]じ 味[あじ] 。 | ...The {同じ same} {味 taste} as {お母さん Mom's} {ケーキ cake}. | whisper
 * wait 1.2
-[gate wide time=evening cut=wipe] Later that evening, at the ticket gate. Mei has gone home. The older woman is waiting.
+[gate wide time=evening cut=wipe] Later that evening, at the ticket gate. The older woman has come back, and is waiting.
 * clock 18:40
 * noise crowd
 mom 240 plain wear=overcoat

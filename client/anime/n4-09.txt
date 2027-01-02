@@ -119,7 +119,7 @@ mei 220 plain hold,down hold=pen,l,70 wear=overcoat hat=sun
 [platform close time=day] A yellow note is pinned under the page now.
 + n4board2 170 92 170
 * wait 1.6
-[station wide time=evening cut=wipe] Evening. Mimi has just gotten off the train, and stops on platform one. Sora is sitting on the bench.
+[station wide time=evening cut=wipe] Evening. Mimi is on the way home, and stops on platform one. Sora is sitting on the bench.
 * clock 18:05
 * noise platform
 + bench 90 156 120 back

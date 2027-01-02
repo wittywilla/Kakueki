@@ -26,6 +26,7 @@
 @ word いっぱい | full of, lots of
 @ word だけ | only
 @ word 貸[か]して | lending
+@ word やさしく | gently, kindly
 @ word 普通[ふつう] | usually, normal
 @ word 怒[おこ]って | angry
 @ word 放送[ほうそう] | an announcement
@@ -134,7 +135,7 @@ ken 260 shock down,hold hold=mic,r,70 wear=uniform hat=rail
 ken plain
 ケン> … わかりました=わかる 。 やって=やる みます=みる 。 | ...(I) {わかりました understand}. (I) will {やって+みます try}. | whisper
 % しーっ | Shh
-[station wide time=dawn] Ken holds up a sign for Mei, across the tracks. He has one hand over his mouth.
+[station wide time=dawn] Ken holds up a sign, facing the tracks. He has one hand over his mouth.
 * clock 8:09
 * noise none
 ken 170 smug hold,mouth hold=memo,l wear=uniform hat=rail
@@ -282,7 +283,7 @@ mimi C sad
 ? ソラ は 、 どうして 駅[えき] に 来[き]ます=くる か 。 | 四分間[よんぷんかん] 、 静[しず]か だ から です 。 | 駅[えき] を 通[とお]る と 、 学校[がっこう] に 早[はや]く 着[つ]く から です 。 | ケン の 冗談[じょうだん] が 好[す]き だ から です 。
 = quiet | 電車が来る前の四分間、静かなんだ。Home and school are both full of noise. | Why does Sora come to the station?
 ^ ソラ の 家[いえ] も 学校[がっこう] も 、 音[おと] が いっぱい です 。 でも 、 駅[えき] は 、 電車[でんしゃ] が 来[く]る 前[まえ] の 四分間[よんぷんかん] 、 静[しず]か です 。
-? ミミ が した=する こと の 中[なか] で 、 何[なに] が ソラ を 一番[いちばん] 助[たす]けました=助ける か 。 | 何[なに] も 聞[き]かないで=聞く 、 隣[となり] に いた こと です 。 | 「 どう した の ？ 」 と 、 やさしく 聞[き]いた=聞く こと です 。 | 学校[がっこう] に 電話[でんわ] した=する こと です 。
+? ミミ が した=する こと の 中[なか] で 、 何[なに] が ソラ を 一番[いちばん] 助[たす]けました=助ける か 。 | 何[なに] も 聞[き]かないで=聞く 、 隣[となり] に いた こと です 。 | 「 どう した=する の ？ 」 と 、 やさしく=やさしい 聞[き]いた=聞く こと です 。 | 学校[がっこう] に 電話[でんわ] した=する こと です 。
 = | Everybody else asked what was wrong. Mimi sat down and said nothing, and that's when Sora began to talk. | What did Mimi do that helped Sora the most?
 ^ みんな は 、 ソラ に たくさん 質問[しつもん] しました 。 ミミ は 、 何[なに] も 聞[き]かないで 、 隣[となり] に 座[すわ]りました 。 だから 、 ソラ は 自分[じぶん] から 話[はなし] を 始[はじ]めました 。
 ? ミミ は 、 どうして 最後[さいご] に 泣[な]いた=泣く の です か 。 | ソラ が 、 ミミ の 気持[きも]ち を わかって=わかる くれた=くれる から です 。 | ソラ に 帽子[ぼうし] を 取[と]られた=取る から です 。 | 電車[でんしゃ] に 乗[の]れなかった=乗る から です 。

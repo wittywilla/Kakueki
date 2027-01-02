@@ -43,6 +43,7 @@
 @ word 中[なか] | in the middle of
 @ word 悪[わる]い | bad, wrong
 @ word ちゃん | (after a friend's name)
+@ word さびしく | lonely
 @ word 秘密[ひみつ] | a secret
 @ word わざと | on purpose
 @ word 教室[きょうしつ] | a classroom
@@ -222,7 +223,7 @@ mimi 130 shock down,hold
 ミミ> あっ … ！ | {あっ Oh}...!
 * sound train-pass
 * wait .8
-[platform wide weather=wind] The paper lands at the far end of platform two, a long way from bench seven, and slowly opens up. Nobody sees it.
+[platform wide weather=wind] The paper lands at the far, empty end of platform two, and slowly opens up. Nobody sees it.
 * clock none
 * noise wind
 + n4creased 200 168 60 id=page

@@ -44,6 +44,7 @@
 @ word やって | doing
 @ word アルミ缶[かん] | an aluminum can
 @ word 一晩中[ひとばんじゅう] | all night long
+@ word おきます | (do) ahead of time, leave as it is
 @ word このまま | just like this
 @ word 教[おし]えて | telling, teaching
 % 中[なか] の 紙[かみ] | The Paper Inside
