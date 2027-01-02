@@ -18,7 +18,7 @@ Both can be installed at once. This page is the agreement between their parts. C
 ```
 index.html, app.js, ...    client/, at the same paths a server uses
 local/                     the stand-in for the server, and the course it serves
-voice.bin                  the recorded voice, about 840 MB (server/voice-file.json)
+voice.bin                  the recorded voice, about 850 MB (server/voice-file.json)
 listening/sounds.onnx      about 123 MB (server/listening.json)
 listening/runtime.wasm     about 15 MB
 files.json                 { "version", "voice": true|false, "files": [{ "path", "bytes" }] }

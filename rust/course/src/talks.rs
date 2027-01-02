@@ -117,7 +117,7 @@ fn news(text: &str, file: &str, people: &Bag<Map>) -> Res<Vec<Map>> {
 
 /// Every stop has an id that stays the same as long as its name does.
 fn brief_id(level: &str, stop: &str) -> String {
-    let mut s = format!("b-{level}-{stop}").to_lowercase(); for (a, b) in [("取り・引き", "tori-hiki"), ("見・打ち", "mi-uchi"), ("込む", "komu"), ("再・未・不・非・無", "not"), ("的・性・化", "teki")] { s = s.replacen(a, b, 1); }
+    let mut s = format!("b-{level}-{stop}").to_lowercase(); for (a, b) in [("colors with", "colours with"), ("取り・引き", "tori-hiki"), ("見・打ち", "mi-uchi"), ("込む", "komu"), ("再・未・不・非・無", "not"), ("的・性・化", "teki")] { s = s.replacen(a, b, 1); }
     let mut out = String::new(); for c in s.chars() { if matches!(c, 'a'..='z' | '0'..='9') { out.push(c); } else if !out.ends_with('-') { out.push('-'); } } if out.ends_with('-') { out.pop(); } out
 }
 fn briefs(text: &str, file: &str, level: &str) -> Res<Vec<Map>> {

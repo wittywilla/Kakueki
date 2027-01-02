@@ -7,7 +7,9 @@ import { REFERENCE } from '../../server/content.js';
 import { TOPICS } from '../../server/news.js';
 import { CAST, CREDITS } from '../../client/cast.js';
 import { KANA, KANA_ROWS } from '../../client/kana.js';
+import { ANIME } from '../../client/anime-list.js';
 import { MANGA } from '../../client/manga-data.js';
+import { STATION_SCENES } from '../../client/stamp-station.js';
 import { QUESTS } from '../../client/quests.js';
 import { EARN, GOAL, GOAL_POINTS, MILESTONES, SHOP } from '../../client/shop.js';
 
@@ -19,6 +21,7 @@ export function courseData() {
   const d = {
     version: read('package.json').version, kana: KANA, rows: KANA_ROWS, reference: REFERENCE, topics: TOPICS, han: han(),
     manga: MANGA.map(m => [m.id, m.pick ? m.pick.options.map(o => o.end) : ['read']]), quests: QUESTS.map(q => [q.id, Object.keys(q.endings)]),
+    anime: ANIME.map(a => [a.id, ['good', 'oops']]), station: STATION_SCENES,
     shop: SHOP.map(({ id, type, price, days }) => ({ id, type, price, days })), earn: EARN, milestones: MILESTONES, goal: GOAL, goalPoints: GOAL_POINTS,
     cast: Object.keys(CAST), credits: CREDITS, listening: read('server/listening.json'), voice: read('server/voice-file.json'),
   };

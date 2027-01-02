@@ -104,7 +104,7 @@ test('practice papers stay as they were, and newer files only feed graded tests'
 });
 test('a database from before graded tests upgrades, with its results as they were', async t => {
   const dir = mkdtempSync(join(tmpdir(), 'kk-graded-')); t.after(() => rmSync(dir, { recursive: true, force: true })); const one = await serve(t, dir), a = await one.as('one'), qs = (await a.get('exam?level=N5')).body.questions; await a.post('exam', { level: 'N5', ids: qs.map(q => q.id), answers: {}, seconds: 5 }); const was = (await a.get('state')).body; one.stop();
-  const db = new DatabaseSync(join(dir, 'kakueki.db')); db.exec('DROP TABLE sittings'); db.close(); const two = await serve(t, dir), b = await two.as('one'), now = (await b.get('state')).body; assert.deepEqual([now.exams, now.wallet], [was.exams, was.wallet]); assert.equal((await b.post('graded/start', { level: 'N5', length: 'short' })).status, 200);
+  const db = new DatabaseSync(join(dir, 'kakueki.db')); db.exec('DROP TABLE sittings'); db.close(); const two = await serve(t, dir), b = await two.as('one'), now = (await b.get('state')).body; assert.deepEqual([now.exams, now.wallet], [was.exams, was.wallet]); assert.equal((await b.post('graded/start', { level: 'N5', length: 'short' })).status, 200); two.stop(); /* Windows can't delete a file that's open */
 });
 test('a timed test runs on the server\'s clock, and only a real one is rewarded', () => {
   const qs = content.exams.N5, of = by(qs), items = draw('N5', 'short', qs), T = 1e12, sec = secondsFor('N5', items, qs), make = b => begin({ length: 'short', ...b }, { id: 'x', level: 'N5', now: T, items, was: null, seconds: sec }), good = Object.fromEntries(items.map(x => [x.id, x.order.indexOf(of.get(x.id).answer)])), none = { points: 0, bonus: 0 };

@@ -20,7 +20,7 @@ For Mac, Windows and Linux. You need about 1 GB of free space.
 2. **Open it.** Your computer will ask whether you trust it, because Kakueki doesn't have a paid certificate yet. [Here's what to press](DESKTOP.md#2-open-it-the-first-time).
 3. **Choose a name and a password.** They stay on this computer.
 4. **Keep the recovery code it shows you.** It's the only way back in if you forget your password.
-5. **Press Get the voice** on the map. It's a 840 MB download. After that, you don't need the internet.
+5. **Press Get the voice** on the map. It's an 850 MB download. After that, you don't need the internet.
 
 Now follow [your first lesson](GUIDE.md#4-do-your-first-lesson).
 

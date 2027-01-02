@@ -7,11 +7,11 @@ impl Temp { fn new(name: &str) -> Temp { let d = env::temp_dir().join(format!("k
 impl Drop for Temp { fn drop(&mut self) { let _ = fs::remove_dir_all(&self.0); } }
 /// The smallest folder that loads.
 fn tiny(name: &str) -> Temp {
-    let t = Temp::new(name); for (f, s) in [("vocab-n5.txt", "# Food|食べ物|tabemono\n食べる|たべる|v1|eat\n水|みず|n|water\n"), ("ekimae.txt", "# At the station|駅|eki\n右側通行|みぎがわつうこう|右を歩いてください|Keep right|sign|\n"), ("tokyo.txt", ""), ("pitch.txt", "雨|あめ|1|rain\n"), ("situations.json", "[]"), ("talk-people.txt", "ミケ | Mike | B | mike\n"), ("course.lock.txt", "v:食べる:たべる\t1\tN5/Food\nv:水:みず\t1\tN5/Food\n")] { t.put(f, s); } t
+    let t = Temp::new(name); for (f, s) in [("vocab-n5.txt", "# Food|食べ物|tabemono\n食べる|たべる|v1|eat\n水|みず|n|water\n"), ("ekimae.txt", "# At the station|駅|eki\n右側通行|みぎがわつうこう|右を歩いてください|Keep right|sign|\n"), ("tokyo.txt", ""), ("visiting.txt", ""), ("living.txt", ""), ("pitch.txt", "雨|あめ|1|rain\n"), ("situations.json", "[]"), ("talk-people.txt", "ミケ | Mike | B | mike\n"), ("course.lock.txt", "v:食べる:たべる\t1\tN5/Food\nv:水:みず\t1\tN5/Food\n")] { t.put(f, s); } t
 }
 
 #[test] fn the_shipped_course_is_sound_and_nobody_loses_progress() {
-    let c = kakueki_course::open(&content(), None).unwrap(); assert!(c.changes().lost.is_empty()); assert!(c.json.starts_with("{\"items\":[") && c.rules().contains(&c.etag.replace('"', "\\\"")));
+    let c = kakueki_course::open(&content(), None).unwrap(); let gone: Vec<_> = c.changes().lost.iter().map(|l| l.id.clone()).collect(); assert!(gone.is_empty(), "{} lost: {:?}", gone.len(), &gone[..gone.len().min(40)]); assert!(c.json.starts_with("{\"items\":[") && c.rules().contains(&c.etag.replace('"', "\\\"")));
     let report = kakueki_course::check(&content(), None); assert!(report.sound() && report.course.is_some_and(|d| d.etag == c.etag));
 }
 #[test] fn an_edit_is_checked_and_compared() {

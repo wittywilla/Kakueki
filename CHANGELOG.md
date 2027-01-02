@@ -28,6 +28,8 @@
 - **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
 - **Words on signs, books and labels follow their shape** in the drawings, and nobody's hand floats beside what they're holding.
 - Fixed: a story could stop if the browser never said that a voice clip had finished.
+- Fixed: the listen buttons on stamps were silent. Every stamp's name and words are recorded now.
+- The cat train on the map leaves by itself now and then, and comes back a little later. It stays put if you've asked for less motion.
 - **New logos for Studio Norikoshi**, the made-up studio behind Kakueki's anime, and **end credits** that list the characters as if they were the real cast. They play after the story, and you can skip them.
 - **See how the sentence fits together:** in an anime with English subtitles, the part of the English that goes with what's being said lights up with the Japanese. *Hello, Mike* and *My First Local Train* have it so far.
 - In an anime's quiz, the answer you tap is read out loud.

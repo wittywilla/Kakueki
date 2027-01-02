@@ -13,6 +13,7 @@
 //! ```
 mod data;
 mod js;
+mod places;
 mod talks;
 mod text;
 mod upkeep;
@@ -34,7 +35,7 @@ pub struct Course {
     pub json: String,
     /// Changes whenever `json` does. It has its quotation marks.
     pub etag: String,
-    items: Vec<Map>, stations: Vec<Station>, stories: Stories, spoken: Vec<String>, exams: Map, moves: Bag<String>, lock: Bag<f64>,
+    items: Vec<Map>, places: Vec<Map>, stations: Vec<Station>, stories: Stories, spoken: Vec<String>, exams: Map, moves: Bag<String>, lock: Bag<f64>,
 }
 /// What `check` found.
 pub struct Report {
@@ -99,10 +100,10 @@ impl Course {
         }
         // An entry for a word that isn't in the course is left unused, so renaming or removing a word never stops the course loading.
         let extra = words::examples(&d)?; for i in items.iter_mut().filter(|i| i.text("kind") == Some("vocab")) { if let Some(e) = extra.get(&i.say("id")) { if !e.examples.is_empty() { i.set("examples", e.examples.clone()); } if !e.note.is_empty() { i.set("note", e.note.as_str()); } } }
-        for (file, line) in [("ekimae.txt", "EK"), ("tokyo.txt", "TK")] { for (n, g) in words::phrases(&d, file, line)?.into_iter().enumerate() { stations.push(stop(line, n, (&g.name, g.jp, g.romaji), ids(&g.items), None)); items.extend(g.items); } }
+        for (file, line) in [("ekimae.txt", "EK"), ("tokyo.txt", "TK"), ("visiting.txt", "VI"), ("living.txt", "LV")] { for (n, g) in words::phrases(&d, file, line)?.into_iter().enumerate() { stations.push(stop(line, n, (&g.name, g.jp, g.romaji), ids(&g.items), None)); items.extend(g.items); } }
 
         let mut stories = Stories::default(); let mut files: Vec<_> = d.names.iter().filter(|f| f.len() >= 12 && f.starts_with("journeys") && f.ends_with(".txt") && js::one_line(f)).collect(); files.sort_by(|a, b| js::by_unit(a, b)); for f in files { words::stories(&d.read(f)?, &mut stories)?; }
-        let pitch = words::pitch(&d)?; let situations = Json::parse(&d.read("situations.json")?)?; let exams = exams(dir)?;
+        let pitch = words::pitch(&d)?; let situations = Json::parse(&d.read("situations.json")?)?; let exams = exams(dir)?; let places = places::load(&d)?;
         // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
         let release = upkeep::release(dir)?; let own: HashSet<String> = items.iter().filter(|i| i.on("imported")).map(|i| i.say("id")).collect();
         let next = match &release.version { Some(Json::Num(n)) => Json::Num(n + 1.0), Some(Json::Str(s)) => Json::Str(format!("{s}1")), Some(Json::Null) => Json::Num(1.0), Some(Json::Bool(b)) => Json::Num(if *b { 2.0 } else { 1.0 }), _ => Json::Num(f64::NAN) };
@@ -111,10 +112,10 @@ impl Course {
 
         let mut json = String::with_capacity(8 << 20); let mut part = |k: &str, write: &dyn Fn(&mut String)| { json.push(if json.is_empty() { '{' } else { ',' }); json.push_str(&format!("\"{k}\":")); write(&mut json); };
         let list = |l: &[Map], out: &mut String| { out.push('['); for (n, i) in l.iter().enumerate() { if n > 0 { out.push(','); } i.write(out); } out.push(']'); };
-        part("items", &|o| list(&items, o)); part("stations", &|o| list(&stations.iter().map(Station::map).collect::<Vec<_>>(), o)); part("spoken", &|o| spoken.write(o)); part("journeys", &|o| list(&stories.maps(), o)); part("pitch", &|o| pitch.write(o)); part("situations", &|o| situations.write(o));
+        part("items", &|o| list(&items, o)); part("stations", &|o| list(&stations.iter().map(Station::map).collect::<Vec<_>>(), o)); part("places", &|o| list(&places, o)); part("spoken", &|o| spoken.write(o)); part("journeys", &|o| list(&stories.maps(), o)); part("pitch", &|o| pitch.write(o)); part("situations", &|o| situations.write(o));
         part("reference", &|o| DATA.part("reference").write(o)); part("complete", &|o| complete.write(o)); part("course", &|o| about.write(o)); json.push('}');
         let etag = format!("\"{}\"", Sha1::digest(json.as_bytes()).iter().map(|b| format!("{b:02x}")).collect::<String>());
-        Ok(Course { json, etag, items, stations, stories, spoken: spoken_ids, exams, moves, lock: release.lock })
+        Ok(Course { json, etag, items, places, stations, stories, spoken: spoken_ids, exams, moves, lock: release.lock })
     }
     /// Mistakes that would break the app, in words for the owner.
     pub fn problems(&self) -> Vec<String> { upkeep::problems(self) }
@@ -122,8 +123,8 @@ impl Course {
     pub fn changes(&self) -> Changes { upkeep::compare(&self.ids(), self.lock.keys(), &self.moves) }
     /// The same, against another course.
     pub fn changes_from(&self, old: &Course) -> Changes { let then = old.ids(); let mut once = HashSet::new(); upkeep::compare(&self.ids(), then.iter().map(String::as_str).filter(|id| once.insert(*id)), &self.moves) }
-    /// Everything progress can be attached to: items, then j: for stories, and s: for quests, manga and everything spoken.
-    pub fn ids(&self) -> Vec<String> { let s = |id: &String| format!("s:{id}"); self.items.iter().map(|i| i.say("id")).chain(self.stories.list.iter().map(|j| format!("j:{}", j.id()))).chain(DATA.quests.iter().chain(&DATA.manga).map(|(id, _)| s(id))).chain(self.spoken.iter().map(s)).collect() }
+    /// Everything progress can be attached to: items and places, then j: for stories, and s: for quests, manga, anime and everything spoken.
+    pub fn ids(&self) -> Vec<String> { let s = |id: &String| format!("s:{id}"); self.items.iter().chain(&self.places).map(|i| i.say("id")).chain(self.stories.list.iter().map(|j| format!("j:{}", j.id()))).chain(DATA.quests.iter().chain(&DATA.manga).chain(&DATA.anime).map(|(id, _)| s(id))).chain(self.spoken.iter().chain(&DATA.station).map(s)).collect() }
     /// Renamed items, old id to new. "-" means it was retired on purpose.
     pub fn moves(&self) -> impl Iterator<Item = (&str, &str)> { self.moves.list.iter().map(|(a, b)| (a.as_str(), b.as_str())) }
     /// What the server needs and the app never downloads whole, such as the answers to practice tests. It's the JSON that rust/tools/course.mjs calls rules.json.
@@ -133,7 +134,7 @@ impl Course {
             let mut papers = BTreeMap::<u32, Map>::new(); for q in self.exams.items(l).iter().filter_map(Json::map) { let Some(Json::Num(n)) = q.get("paper") else { continue }; let p = papers.entry(*n as u32).or_default(); let k = q.say("section"); let n = if let Some(Json::Num(n)) = p.get(&k) { *n } else { 0.0 }; p.set(k, n + 1.0); }
             let mut m = Map::default(); for (n, p) in papers { m.set(n.to_string(), p); } info.set(l, m);
         }
-        let mut ends = Bag::default(); let done = || Json::List(vec!["done".into()]); for (id, e) in DATA.manga.iter().cloned().chain(self.spoken.iter().map(|id| (id.clone(), done()))).chain(DATA.quests.iter().cloned()) { ends.set(id, e); }
+        let mut ends = Bag::default(); let done = || Json::List(vec!["done".into()]); for (id, e) in DATA.anime.iter().chain(&DATA.manga).cloned().chain(self.spoken.iter().chain(&DATA.station).map(|id| (id.clone(), done()))).chain(DATA.quests.iter().cloned()) { ends.set(id, e); }
         let mut moves = Bag::default(); for (a, b) in &self.moves.list { moves.set(a.as_str(), b.clone()); } let mut m = Map::default().with("version", of("version")).with("etag", self.etag.as_str()).with("moves", moves).with("examInfo", info).with("exams", self.exams.clone()).with("endings", ends);
         for k in ["shop", "earn", "milestones", "goal", "goalPoints", "cast", "credits", "listening", "voice"] { m = m.with(k, of(k)); } let mut out = String::new(); m.write(&mut out); out
     }

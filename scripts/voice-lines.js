@@ -4,6 +4,7 @@ import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS,
 import { hereLine, officeLine } from '../client/geo-lines.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js'; import { heartLines } from './heart-lines.js';
 import { spokenRounds } from '../client/ride-rounds.js';
+import { catalogue } from '../client/stamp-list.js'; import { bare } from '../client/stamp-format.js';
 import { vendingLines } from './vending-lines.js';
 import { voiceKey } from '../server/recordings.js'; import { ANIME } from '../client/anime-list.js'; import { parseStories } from '../client/story-text.js';
 import { PEOPLE } from '../client/station-people.js'; import { linesOf } from '../client/station-pick.js';
@@ -53,6 +54,8 @@ export async function voiceLines(c) {
   const track = /^const P = (\[.*\]);$/m.exec(readFileSync(new URL('../client/games.js', import.meta.url), 'utf8')); if (!track) throw new Error('No sentences found for Switch the track'); for (const [t] of new Function('return ' + track[1])()) { const x = t.replace(/[{}]/g, ''); put(x, { read: x.replace(/ /g, '') }); }
   for (let p = 1; p <= 14; p++) { put(`${p}番線`); put(`${p}番線で待ちます。`); }
   for (const [src] of LINES_ON_BOARD) marked(src); for (const st of c.stations) put(nextStopText(st.jp));
+  // The stamp book reads out every stamp's name, and the words in its picture.
+  for (const s of catalogue(c)) for (const [x, kana] of [[s.ja, s.kana], ...(s.words || []).map(([w]) => [w])]) if (ja(x)) put(bare(x), { src: x, read: kana || (/\[/.test(x) ? parseTokens(x).filter(t => !t.punct).map(t => t.segs.map(g => g.r ?? g.t).join('')).join('') : undefined) });
   // Every form the verb workshop can ask for
   for (const v of c.items.filter(i => i.kind === 'vocab' && (['v1', 'v5', 'vk', 'adj-i', 'adj-na'].includes(i.pos) || (i.pos === 'vs' && i.kana.endsWith('する'))))) for (const x of Object.values(formsFor(v))) put(x, { read: x });
   return lines;

@@ -99,7 +99,7 @@ test('answers that come in late are put in their place', () => {
   const r = (id, ts, rating = 3) => ({ id, item: 'v', skill: 'recognise', rating, ts, gap: null, source: '' }), known = { s: 20, d: 5, last: 50 * DAY, due: 70 * DAY, reps: 1, lapses: 0, rating: 3 }, x = rework(known, [], [r('a', 40 * DAY, 1)], .9); assert.deepEqual([x.card.s, x.card.reps, x.card.lapses, x.card.last], [20, 2, 1, 50 * DAY], 'marked as known later, so its memory stays');
 });
 test('the examples every server must agree on', async () => {
-  const { now, examples } = JSON.parse(readFileSync(new URL('syncing.json', import.meta.url), 'utf8')), sort = v => (Array.isArray(v) ? v.map(sort).sort((a, b) => (JSON.stringify(a) < JSON.stringify(b) ? -1 : 1)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).sort().map(([k, x]) => [k, sort(x)])) : v);
+  const { now, examples } = JSON.parse(readFileSync(new URL('syncing.json', import.meta.url), 'utf8')), /* Each version of Node rounds the last digit its own way. */ sort = v => (typeof v === 'number' ? Number(v.toPrecision(12)) : Array.isArray(v) ? v.map(sort).sort((a, b) => (JSON.stringify(a) < JSON.stringify(b) ? -1 : 1)) : v && typeof v === 'object' ? Object.fromEntries(Object.entries(v).sort().map(([k, x]) => [k, sort(x)])) : v);
   for (const x of examples) { const got = await runExample({ now, ...x }); assert.deepEqual(got.refused, x.refused, x.name); assert.deepEqual(sort(got.rows), sort(x.rows), x.name); }
 });
 test('a reset on the server empties every device, and nothing brings it back', async t => {
@@ -107,7 +107,7 @@ test('a reset on the server empties every device, and nothing brings it back', a
   await choose(a.local, a.ask, 'server'); assert.ok((await a.local('sync')).kept.length, 'there\'s a backup to get rid of'); await c.study([w[40]], { id: 'not-sent-yet' }); await a.study([w[41]], { id: 'not-sent-either' });
   // What Settings does on the connected device: the server first, and then this device.
   assert.equal((await a.ask('erase', { what: 'reset', mode: 'self', key })).done, true); await follow(a.local, a.ask); const none = await same(a.there, a); assert.deepEqual([none.cards, none.reviews, none.wallet], [[], [], []]); assert.deepEqual((await a.local('sync')).kept, [], 'no old copies here');
-  const { readdirSync } = await import('node:fs'), dir = a.app.db.prepare('PRAGMA database_list').get().file.replace(/[^/]+$/, ''); for (const f of readdirSync(dir).filter(f => /\.db/.test(f))) assert.ok(!readFileSync(join(dir, f)).includes('zebra-crossing'), f);
+  const { readdirSync } = await import('node:fs'), dir = a.app.db.prepare('PRAGMA database_list').get().file.replace(/[^/\\]+$/, ''); for (const f of readdirSync(dir).filter(f => /\.db/.test(f))) assert.ok(!readFileSync(join(dir, f)).includes('zebra-crossing'), f);
   // One with nothing waiting follows. One with something waiting asks, and sends nothing until then.
   assert.equal((await b.sync()).told, 'reset'); await same(a.there, a, b); assert.deepEqual((await b.local('sync')).kept, []); assert.equal((await c.sync()).apart, 'reset'); assert.deepEqual(await c.sync(), { changed: false }); await same(a.there, a, b); assert.equal(await points(a.there), 0);
   await choose(c.local, c.ask, 'server'); await same(a.there, a, b, c); await a.study([w[2]]); await a.sync(); await b.sync(); await c.sync(); assert.equal((await same(a.there, a, b, c)).reviews.length, 1, 'and it all works again');
