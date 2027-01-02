@@ -524,7 +524,7 @@
 = To a friend | めっちゃ うまく なって ない ？ びっくり した 。 | You've gotten so good! I'm amazed.
 
 @ n1-speechdraft | N1/Literary adverbs: degree | さぞ おつかれでしょう | You must be tired | use formal adverbs in a speech or letter | office-room
-部長> 挨拶状[あいさつじょう] の 下書[したが]き を 頼[たの]む 。 長旅[ながたび] の お客様[きゃくさま] へ の 礼状[れいじょう] だ 。|Draft me a letter, would you? It's to thank a guest who travelled a long way.
+部長> 挨拶状[あいさつじょう] の 下書[したが]き を 頼[たの]む 。 長旅[ながたび] の お客様[きゃくさま] へ の 礼状[れいじょう] だ 。|Draft me a letter, would you? It's to thank a guest who traveled a long way.
 ミケ> 「 さぞ お疲[つか]れ の こと と 存[ぞん]じます 」 で 始[はじ]めて は いかが でしょう か 。|How about beginning, "You must surely be tired"?
 ! さぞ|さぞ imagines how strongly someone else feels.
 ! 存[ぞん]じます|存じます is a humble "I think".

@@ -9,7 +9,7 @@
 - **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
 - A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
 - **Take your progress from the demo with you.** Save it as a file in the demo on kakueki.app, then load it into a server, the full app, or the demo in another browser. You see what it adds first, nothing you have is replaced, and you can undo it. Points, stamps and test results stay where you earned them.
-- **Connect the full app to a server whenever you like**, and take your progress along. You choose whether to combine the two or keep one, and a copy of what was there stays for a while.
+- **Connect to a server whenever you like.** To take your progress along, choose **Export my data** in the app and **Load progress** on the server. It brings what you've learned. Points, stamps and test results stay where you earned them.
 - **Anime.** Short animated series for every level, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
 - **A careful second look at everything.** An AI playing a very strict Japanese tutor read the lessons, practice tests, manga, anime and most of the games. Hundreds of lines are now more natural, answers that could be argued with are gone, and stories no longer contradict themselves. It isn't a check by a native speaker, and those are still very welcome.
 - **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
@@ -25,7 +25,7 @@
 - **See which order to watch an anime in.** A series that tells one story shows its episodes as numbered stops on a line, with “Start here” or “Watch next” on the right one. Series you can watch in any order say so, and so does a series that comes after another one. If you jump ahead, the television tells you and lets you play it anyway.
 - When an episode ends, the main button is the next episode. Everything else says what it does.
 - Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
-- **Visiting and living in Japan:** 41 topics, from check-in desks, allergies and earthquakes to leases, pay slips and My Number. Each has phrases to learn, scenes to practise, and facts from official sources with the day they were checked. Every topic has a scene at every level, from newcomers to N1, and a switch for Japanese only. There are 271 new stamps.
+- **Visiting and living in Japan:** 41 topics, from check-in desks, allergies and earthquakes to leases, pay slips and My Number. Each has phrases to learn, scenes to practice, and facts from official sources with the day they were checked. Every topic has a scene at every level, from newcomers to N1, and a switch for Japanese only. There are 271 new stamps.
 - **What brings you to Japanese?** Say if you're visiting, moving, already living there, or here for the joy of it, and Kakueki suggests what to try next. You can skip it and change it in **Settings**. Nothing is ever hidden or locked.
 - Japan's emergency numbers, 119 and 110, are at the top of every page about visiting or living there.
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
@@ -75,7 +75,7 @@ The first version for people to try.
 - Mike's cat train: it waits on the home screen, picks up a friend for each stop you finish, and pulls in after every lesson. Tap it to send it off.
 - Tapping in for the day now takes you to your card, so you can hold it to the reader yourself.
 - Kana, and short words like 木 and 目, are recorded again so they sound clear instead of breathy. Words that start with は or へ, such as はち and へいき, are no longer read as "wa" or "e".
-- Lessons on LGBTQ+ life in today's Japanese: new stops at N4 (Being yourself) and N2 (Equal rights), with conversations, newspaper articles and a radio interview. Meet Akari, a train driver who's trans, very funny, and never more than ten centimetres out. What we follow, and who we learned it from, is in [docs/INCLUSION.md](docs/INCLUSION.md).
+- Lessons on LGBTQ+ life in today's Japanese: new stops at N4 (Being yourself) and N2 (Equal rights), with conversations, newspaper articles and a radio interview. Meet Akari, a train driver who's trans, very funny, and never more than ten centimeters out. What we follow, and who we learned it from, is in [docs/INCLUSION.md](docs/INCLUSION.md).
 - Real train sounds in the animated quests, recorded on Tokyo's Chūō line. The **Effects** switch turns them off.
 - **Connect** on the server page: let your home network in, then scan a code with your phone. Devices at home can also use the name `kakueki.local`.
 - Step-by-step guides for https at home and for using Kakueki away from home, on the server page and in the docs.
@@ -89,19 +89,19 @@ The first version for people to try.
 - Your card leans toward the mouse as you move over it, on the card page and in the shop.
 - A builder's plate in Settings, on the map, on the server page and at sign-in says that Kakueki is built with heavy use of AI.
 - **Say this** can hear every sound you make and show you which one to fix. It's an optional download of 138 MB for each device, and your voice never leaves it.
-- New trains in Colour trains, with doors, windows and friends on board.
+- New trains in Color trains, with doors, windows and friends on board.
 - One natural voice for the whole course, the same on every device. The owner adds it with one button. The device's own voice is no longer used.
 - The konbini counter is redrawn, with your lunch in the microwave while it heats, and the clerk says every price and all your change.
 - Seven voices for the people you meet, so the clerk, the station staff and Mike no longer sound alike. Background sounds drop while someone's speaking.
 - Trips by train, to the konbini and to the supa are different every time: more places and people, cash-only and cashless tills, paper tickets, top-ups, and gates that won't open. Some lessons lead straight into one.
-- Eleven new side quests. Six everyday places: the police box, the konbini's copy machine, a diner, the post office, a clinic with a pharmacy, and the ward office. Thirty conversations with your boss and coworkers, friends and neighbours. A trip with Mike Maps, our own pretend maps app, with routes, missed trains, delays and street signs. And a guide to manners on trains, around town, at the table and as a guest.
+- Eleven new side quests. Six everyday places: the police box, the konbini's copy machine, a diner, the post office, a clinic with a pharmacy, and the ward office. Thirty conversations with your boss and coworkers, friends and neighbors. A trip with Mike Maps, our own pretend maps app, with routes, missed trains, delays and street signs. And a guide to manners on trains, around town, at the table and as a guest.
 - Four station mascots, each with their own jokes.
 - A train game: local, semi-express or express? Read the stopping chart and the sign on the train before you get on.
 - The highlight that follows the voice now covers the furigana too, in light and dark, and long lines wrap properly in Firefox.
 - **Say this**: speak aloud in every lesson, from kana to N1, and hear at once how clear you were. On the website's demo too, where the microphone used to be blocked. It's graded on your own device, shows your melody beside Kakueki's, and replaces Echo in the games.
 - The "Built with heavy use of AI" plate on the map now opens Settings at the full notice, not at the top.
 - Every side quest ending has its own ink stamp, 118 in all with the reading quests, and the picture shows how you earned it. Find them in the stamp book.
-- The lost child in the supa is drawn now: tears, a worried manager, and a hug at the end. The mum's hat is shown, too.
+- The lost child in the supa is drawn now: tears, a worried manager, and a hug at the end. The mom's hat is shown, too.
 - Every manga speech bubble has its own sound button, and every word can be tapped.
 - Writing practice checks where each stroke sits. A stroke that keeps going wrong is shown again, and you get a few extra goes.
 - Typing at every level, from copying a short word to writing whole sentences.
@@ -111,7 +111,7 @@ The first version for people to try.
 - Lessons start by telling you what you'll be able to say, and end with you saying it.
 - Gentle sounds as you set off, pass the halfway stop and arrive, and a little tune that builds when you get several right in a row. Misses have soft, friendly sounds.
 - 206 conversations you take part in, from saying hello to N1 negotiations.
-- Ekimae Radio, 36 programmes to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
+- Ekimae Radio, 36 programs to listen to, and Ekimae Shimbun, a town newspaper with 40 articles and 136 sets of news in brief.
 - 110 new manga, 150 in all and 30 at every level, with every character redrawn.
 - On 32:9 screens, the scenery on each side now moves slowly: clouds, trees, petals, a balloon, and fireflies after dark. It rests during lessons, and you can turn it off in Settings.
 - Advice to work with a tutor as well from N2 up, and a plain note that no native speaker has checked the lessons yet.

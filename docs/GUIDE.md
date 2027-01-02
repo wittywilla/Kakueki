@@ -71,7 +71,7 @@ Once you've done a lesson, **Today** on the map plans a short trip for you: some
 
 1. Choose **5, 10 or 20 minutes**.
 2. Choose **Start today's trip**. It takes you from one part to the next.
-3. **Practise tricky ones** goes over the words you keep missing.
+3. **Practice tricky ones** goes over the words you keep missing.
 
 You can leave at any point, and do things in any order you like. Twenty answers reaches the daily goal. That's about five minutes.
 
@@ -120,14 +120,14 @@ To have fewer or more, change **Settings > Reviews > How much do you want to rem
 Open **Read** for:
 
 - **Stories** you read a line at a time, sometimes choosing what happens. Each one shows how many of its words you know.
-- **Conversations**, from ordering at a café to apologising to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
-- **Ekimae Radio**, short programmes from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
+- **Conversations**, from ordering at a café to apologizing to a client. Listen first, then read, then take your part. You choose your lines at N5, and say them your own way by N1. Each one ends with how you'd put it to a friend, a coworker or your boss. They're on their stops' pages too, next to other places to **meet these words again**.
+- **Ekimae Radio**, short programs from a tiny studio by the station. Listen, answer two or three questions, then read the script if you like.
 - **Ekimae Shimbun**, a newspaper with articles on eight topics at every level. Read one or have it read to you, answer a few questions, then say what you think. **In brief** has short items for every stop from N3 up, made from that stop's own words.
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps. A series that tells one story shows its episodes as stops on a line, with the next one marked. If you can watch a series in any order, it says so. Nothing is locked, so you can always jump around.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
 - **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
-- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practise with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
+- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practice with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
@@ -153,9 +153,9 @@ If you use a server, its owner can make stamps too. They have a part of the book
 
 ## Games
 
-| Game | What you practise |
+| Game | What you practice |
 |---|---|
-| 色 **Color trains** | Catching the train in the colour you hear |
+| 色 **Color trains** | Catching the train in the color you hear |
 | は **Switch the track** | Picking the right particle |
 | 連 **Couple the cars** | Putting a sentence in order |
 | あ **Kana rush** | Reading kana quickly |

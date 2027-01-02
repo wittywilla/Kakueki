@@ -32,8 +32,8 @@
 - せっかく の 誘[さそ]い だった けど 、 用事[ようじ] が あって {断[ことわ]った} 。|It was kind of them to ask, but I had something on, so I said no.
 - お金[かね] を 貸[か]して と 頼[たの]まれた が 、 はっきり {断[ことわ]った} 。|I was asked to lend some money, but I refused point-blank.
 @ 謝る|あやまる
-- 悪[わる]い と 思[おも]って いる なら 、 早[はや]く 彼女[かのじょ] に {謝[あやま]った} ほう が いい よ 。|If you feel bad about it, you should apologise to her soon.
-! The person you apologise to takes に. What you did takes を or のことを.
+- 悪[わる]い と 思[おも]って いる なら 、 早[はや]く 彼女[かのじょ] に {謝[あやま]った} ほう が いい よ 。|If you feel bad about it, you should apologize to her soon.
+! The person you apologize to takes に. What you did takes を or のことを.
 @ 許す|ゆるす
 - 今回[こんかい] だけ は {許[ゆる]す} けど 、 次[つぎ] は ない から ね 。|I'll forgive you this once, but there won't be a next time.
 - 父[ちち] は 娘[むすめ] の 留学[りゅうがく] を なかなか {許[ゆる]さなかった} 。|It took her father a long time to let her study abroad.
@@ -189,7 +189,7 @@
 ! It's the feeling of being squeezed or short of breath. A sharp pain or an ache is 痛い.
 @ 面倒|めんどう
 - 料理[りょうり] は 好[す]き だ けど 、 後片付[あとかたづ]け が {面倒[めんどう]} な ん だ よね 。|I like cooking, but the cleaning up's such a hassle.
-- 旅行[りょこう] の 間[あいだ] 、 隣[となり] の 人[ひと] が 猫[ねこ] の {面倒[めんどう]} を 見[み]て くれた 。|My neighbour looked after the cat while I was away.
+- 旅行[りょこう] の 間[あいだ] 、 隣[となり] の 人[ひと] が 猫[ねこ] の {面倒[めんどう]} を 見[み]て くれた 。|My neighbor looked after the cat while I was away.
 ! 面倒を見る means to look after someone, and there's nothing grumpy about it.
 @ 不安|ふあん
 - 一人[ひとり] で 海外[かいがい] に 行[い]く の は 、 ちょっと {不安[ふあん]} です 。|I'm a bit anxious about going abroad on my own.
@@ -212,7 +212,7 @@
 - 値段[ねだん] は 高[たか]かった けど 、 味[あじ] に は {満足[まんぞく]} した 。|It wasn't cheap, but I was very happy with the food.
 - 今[いま] の 生活[せいかつ] に {満足[まんぞく]} して いる ので 、 引[ひ]っ越[こ]す つもり は ない 。|I'm satisfied with my life as it is, so I don't plan to move.
 @ 慌てる|あわてる
-- 財布[さいふ] が ない こと に 気[き]づいて 、 {慌[あわ]てて} 店[みせ] に 戻[もど]った 。|I realised I didn't have my wallet and rushed back to the shop in a panic.
+- 財布[さいふ] が ない こと に 気[き]づいて 、 {慌[あわ]てて} 店[みせ] に 戻[もど]った 。|I realized I didn't have my wallet and rushed back to the shop in a panic.
 - まだ 時間[じかん] が ある から 、 {慌[あわ]てなくて} いい よ 。|There's still time, so don't get in a fluster.
 @ 落ち着く|おちつく
 - {落[お]ち着[つ]いて} 。 ゆっくり 話[はな]して くれれば いい から 。|Calm down. Just tell me slowly.
@@ -276,7 +276,7 @@
 ! At the start of a sentence, 確か without に means "if I remember rightly", so you're not completely sure.
 @ 当然|とうぜん
 - あんな こと を 言[い]われたら 、 怒[おこ]る の は {当然[とうぜん]} だ よ 。|Of course you're angry. Anyone would be after hearing that.
-- 人[ひと] の 物[もの] を 壊[こわ]したら 、 謝[あやま]る の が {当然[とうぜん]} だ 。|If you break somebody's things, of course you should apologise.
+- 人[ひと] の 物[もの] を 壊[こわ]したら 、 謝[あやま]る の が {当然[とうぜん]} だ 。|If you break somebody's things, of course you should apologize.
 @ 激しい|はげしい
 - 夜[よる] に なって 、 雨[あめ] が {激[はげ]しく} なった 。|The rain got much heavier after dark.
 - 食後[しょくご] すぐ に {激[はげ]しい} 運動[うんどう] を する の は よく ない 。|It isn't good to do hard exercise straight after eating.
@@ -372,7 +372,7 @@
 @ 問い合わせる|といあわせる
 - 落[お]とした 財布[さいふ] が 届[とど]いて いない か 、 駅[えき] に {問[と]い合[あ]わせた} 。|I got in touch with the station to ask if my lost wallet had been handed in.
 @ 組み合わせる|くみあわせる
-- この スカート は 、 どんな 色[いろ] と も {組[く]み合[あ]わせ}やすい 。|This skirt's easy to combine with any colour.
+- この スカート は 、 どんな 色[いろ] と も {組[く]み合[あ]わせ}やすい 。|This skirt's easy to combine with any color.
 @ 積み上げる|つみあげる
 - 机[つくえ] の 上[うえ] に 、 本[ほん] が 山[やま] の よう に {積[つ]み上[あ]げて} ある 。|There's a great heap of books piled up on the desk.
 @ 読み上げる|よみあげる
@@ -382,7 +382,7 @@
 - ホテル の 予約[よやく] を {取[と]り消[け]したい} ん です が 。|I'd like to cancel my hotel reservation, please.
 - さっき の 言葉[ことば] は {取[と]り消[け]します} 。 すみません でした 。|I take back what I said just now. I'm sorry.
 @ 引き返す|ひきかえす
-- 忘[わす]れ物[もの] に 気[き]づいて 、 駅[えき] から 家[いえ] に {引[ひ]き返[かえ]した} 。|I realised I'd left something behind and turned back home from the station.
+- 忘[わす]れ物[もの] に 気[き]づいて 、 駅[えき] から 家[いえ] に {引[ひ]き返[かえ]した} 。|I realized I'd left something behind and turned back home from the station.
 @ 乗り越える|のりこえる
 - つらい 時期[じき] を 、 家族[かぞく] と 一緒[いっしょ] に {乗[の]り越[こ]えた} 。|My family and I got through the hard times together.
 - この 忙[いそが]しさ を {乗[の]り越[こ]えれば} 、 夏休[なつやす]み だ 。|Once we get over this busy patch, it's summer break.
@@ -390,7 +390,7 @@
 - 展望台[てんぼうだい] から は 、 町[まち] 全体[ぜんたい] が {見渡[みわた]せる} 。|You can see right across the town from the viewing platform.
 @ 見慣れる|みなれる
 - 新[あたら]しい 髪型[かみがた] は 、 まだ {見慣[みな]れない} なあ 。|I'm still not used to seeing you with that haircut.
-! You'll mostly meet it before a noun: 見慣れた景色 is a familiar view, and 見慣れない人 is someone you don't recognise.
+! You'll mostly meet it before a noun: 見慣れた景色 is a familiar view, and 見慣れない人 is someone you don't recognize.
 @ 聞き取る|ききとる
 - 電話[でんわ] の 声[こえ] が 小[ちい]さくて 、 よく {聞[き]き取[と]れなかった} 。|The voice on the phone was so quiet that I couldn't really make it out.
 ! It's about catching the sounds, not the meaning. You'll mostly meet it as 聞き取れる or 聞き取れない.
@@ -945,7 +945,7 @@
 ! 意思 is what you want or intend, common in legal and official talk. Strength of will is 意志.
 @ 決心|けっしん
 - 会社[かいしゃ] を 辞[や]めて 留学[りゅうがく] しよう と {決心[けっしん]} した 。|I've made up my mind to leave my job and study abroad.
-! 決心 happens in one person's heart. A meeting or an organisation makes a 決定.
+! 決心 happens in one person's heart. A meeting or an organization makes a 決定.
 @ 決定|けってい
 - 大会[たいかい] の 日程[にってい] が {決定[けってい]} しました ので 、 お知[し]らせ します 。|The dates of the tournament have been decided, and we'd like to share them with you.
 @ 迷い|まよい
@@ -1608,7 +1608,7 @@
 - {旅費[りょひ]} を 節約[せつやく] する ため に 、 夜行[やこう] バス で 行[い]った 。|I went by overnight bus to keep the cost of the trip down.
 @ 満室|まんしつ
 - 連休中[れんきゅうちゅう] は 、 どの ホテル も {満室[まんしつ]} だった 。|Every hotel was fully booked over the long weekend.
-! 満室 is for rooms only. A full restaurant, train or theatre is 満席.
+! 満室 is for rooms only. A full restaurant, train or theater is 満席.
 # Study and knowledge
 @ 学習|がくしゅう
 - この アプリ は 、 {学習[がくしゅう]} の 記録[きろく] が グラフ で 見[み]られます 。|This app lets you see a graph of your learning so far.
@@ -1677,7 +1677,7 @@
 - 部長[ぶちょう] に {伝言[でんごん]} を お願[ねが]い できます か 。|Could I leave a message for the department head?
 ! It's a message passed on by someone else. A text or chat message is メッセージ.
 @ 通じる|つうじる
-- 旅行中[りょこうちゅう] 、 私[わたし] の 英語[えいご] は ちゃんと {通[つう]じた} 。|People understood my English just fine when I was travelling.
+- 旅行中[りょこうちゅう] 、 私[わたし] の 英語[えいご] は ちゃんと {通[つう]じた} 。|People understood my English just fine when I was traveling.
 - 山[やま] の 中[なか] で は 、 電話[でんわ] が {通[つう]じない} 。|You can't get a phone signal up in the mountains.
 @ 命令|めいれい
 - 兄[あに] は いつも 私[わたし] に {命令[めいれい]} する 。|My brother's always ordering me around.
@@ -1725,7 +1725,7 @@
 @ 新人|しんじん
 - {新人[しんじん]} の ころ は 、 電話[でんわ] に 出[で]る の も 怖[こわ]かった 。|When I was new, I was scared even to answer the phone.
 @ 名刺|めいし
-- {名刺[めいし]} を 忘[わす]れて 、 お客様[きゃくさま] に 謝[あやま]った 。|I'd forgotten my business cards and had to apologise to the client.
+- {名刺[めいし]} を 忘[わす]れて 、 お客様[きゃくさま] に 謝[あやま]った 。|I'd forgotten my business cards and had to apologize to the client.
 @ 書類|しょるい
 - この {書類[しょるい]} に 、 お名前[なまえ] と ご住所[じゅうしょ] を 書[か]いて ください 。|Please write your name and address on this form.
 @ 契約書|けいやくしょ
@@ -1760,7 +1760,7 @@
 @ 選挙|せんきょ
 - 日曜日[にちようび] は {選挙[せんきょ]} だ から 、 朝[あさ] の うち に 行[い]って くる 。|It's the election on Sunday, so I'll go and vote in the morning.
 @ 投票|とうひょう
-- 一番[いちばん] 好[す]きな 写真[しゃしん] に {投票[とうひょう]} して ください 。|Please vote for your favourite photo.
+- 一番[いちばん] 好[す]きな 写真[しゃしん] に {投票[とうひょう]} して ください 。|Please vote for your favorite photo.
 @ 禁止|きんし
 - 館内[かんない] で の 写真[しゃしん] 撮影[さつえい] は {禁止[きんし]} されて います 。|Photography is not allowed inside the building.
 - 父[ちち] は 医者[いしゃ] に 、 お酒[さけ] を {禁止[きんし]} されて いる 。|The doctor's told Dad he isn't allowed to drink.
@@ -1916,7 +1916,7 @@
 @ 先端|せんたん
 - この 島[しま] の {先端[せんたん]} に は 、 古[ふる]い 灯台[とうだい] が ある 。|There's an old lighthouse on the tip of the island.
 @ 中央|ちゅうおう
-- 広場[ひろば] の {中央[ちゅうおう]} に 、 大[おお]きな 時計[とけい] が ある 。|There's a big clock in the centre of the square.
+- 広場[ひろば] の {中央[ちゅうおう]} に 、 大[おお]きな 時計[とけい] が ある 。|There's a big clock in the center of the square.
 @ 地域|ちいき
 - この {地域[ちいき]} で は 、 ごみ は 朝[あさ] 八時[はちじ] まで に 出[だ]します 。|In this area, you put your trash out by eight in the morning.
 @ 地方|ちほう
@@ -1953,7 +1953,7 @@
 @ 柄|がら
 - この {柄[がら]} 、 カーテン に は ちょっと 派手[はで] じゃ ない ？|Isn't this pattern a bit loud for curtains?
 @ 地味|じみ
-- 面接[めんせつ] だ から 、 {地味[じみ]}な 色[いろ] の ネクタイ に した 。|It was an interview, so I went for a tie in a quiet colour.
+- 面接[めんせつ] だ から 、 {地味[じみ]}な 色[いろ] の ネクタイ に した 。|It was an interview, so I went for a tie in a quiet color.
 ! It can hint at "dull", so take care with it as a comment on someone's clothes. シンプル is a safer compliment.
 @ 派手|はで
 - この ネクタイ 、 会社[かいしゃ] に は ちょっと {派手[はで]} かな 。|Is this tie a bit too loud for work?
@@ -1984,7 +1984,7 @@
 ! When a shopkeeper says サービスです, you're getting it free.
 @ サイン|サイン
 - こちら に {サイン} を お願[ねが]いします 。|Could you sign here, please?
-- 好[す]きな 歌手[かしゅ] に {サイン} を もらった 。|I got my favourite singer's autograph.
+- 好[す]きな 歌手[かしゅ] に {サイン} を もらった 。|I got my favorite singer's autograph.
 ! A sign on a wall or a road isn't サイン. That's 看板 or 標識.
 @ カンニング|カンニング
 - 試験中[しけんちゅう] に {カンニング} を した 学生[がくせい] が 、 外[そと] に 出[だ]された 。|A student who cheated in the exam was sent out.
@@ -2013,9 +2013,9 @@
 - 電車[でんしゃ] の 中[なか] で 電話[でんわ] する の は 、 {マナー} が 悪[わる]い 。|It's bad manners to talk on the phone on a train.
 @ アンケート|アンケート
 - お帰[かえ]り の 前[まえ] に 、 {アンケート} に ご協力[きょうりょく] ください 。|Please take a moment to fill in our questionnaire before you leave.
-! It comes from French, not English, so don't expect English speakers to recognise it.
+! It comes from French, not English, so don't expect English speakers to recognize it.
 @ キャンセル|キャンセル
-- 熱[ねつ] が 出[で]た ので 、 美容院[びよういん] の 予約[よやく] を {キャンセル} した 。|I had a fever, so I cancelled my appointment at the salon.
+- 熱[ねつ] が 出[で]た ので 、 美容院[びよういん] の 予約[よやく] を {キャンセル} した 。|I had a fever, so I canceled my appointment at the salon.
 @ スケジュール|スケジュール
 - 来月[らいげつ] の {スケジュール} を 見[み]て 、 また 連絡[れんらく] する ね 。|I'll look at my schedule for next month and get back to you.
 @ グループ|グループ

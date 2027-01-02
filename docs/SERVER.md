@@ -144,7 +144,7 @@ To pass one on to the people who make Kakueki, choose **Post to GitHub**:
 3. Read the box at the bottom. It's exactly what will be posted.
 4. Choose **Open GitHub**. Nothing is public until you press GitHub's own button.
 
-The reporter's name is never included. Kakueki also hides network addresses, email addresses, keys and home folder names, but it can't recognise everything, so do check.
+The reporter's name is never included. Kakueki also hides network addresses, email addresses, keys and home folder names, but it can't recognize everything, so do check.
 
 ## Log
 

@@ -21,9 +21,9 @@
 受付 | Reception | T | rabbit
 郵便局員 | Post office clerk | T | rabbit
 お巡りさん | Police officer | U | bear
-隣の人 | Your neighbour | G | rabbit
+隣の人 | Your neighbor | G | rabbit
 大家さん | Your landlord | C | tanuki
-お母さん | Mum | G | rabbit
+お母さん | Mom | G | rabbit
 おばあさん | Grandmother | G | rabbit
 子供 | Child | T | rabbit
 後輩 | Your junior | T | shiba
