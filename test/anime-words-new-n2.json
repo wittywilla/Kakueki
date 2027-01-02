@@ -515,13 +515,17 @@
     "blazer": "rin",
     "notice": "xn2pianonotice",
     "notebook": "xn2notebook xn2pianobook",
-    "book": "book",
+    "book": "book xn2hidebook xn2hidebooklow",
     "keys": "xn2piano",
     "suit": "misaki",
     "gray suit": "misaki",
     "Yūki": "yūki",
     "Rin": "rin",
     "Misaki": "misaki",
-    "Noa": "noa"
+    "Noa": "noa",
+    "list": "xn2fivelist",
+    "finger": "xn2fivelist",
+    "train": "xn2fivelist",
+    "child": "xn2fivelist"
   }
 }

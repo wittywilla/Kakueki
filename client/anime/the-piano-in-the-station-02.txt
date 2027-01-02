@@ -114,12 +114,12 @@ yuki 248 puzzled wear=station
 noa C sad mouth,mouth
 + xn2hidebook 170 170 150
 * mark angry
-?> ノア | … 怒[おこ]って=怒る る ？ | Are (you) {怒って+る mad}? | 結城
+?> ノア | … 怒[おこ]って=怒る る ？ | Are (you) {怒って+る mad}? | 結城 | off
 - right | 怒[おこ]って=怒る ない よ 。 続[つづ]き が 聞[き]けて=聞く 、 うれしかった=うれしい ん だ 。 | (I'm) {怒って+ない not mad}. (I) {うれしかった was happy} (I) {聞けて got to hear} the {続き rest}.
 - near | 怒[おこ]って=怒る ない よ 。 でも 、 なんで 、 あんな 時間[じかん] に 弾[ひ]いた=弾く の ？ | (I'm) {怒って+ない not mad}. {でも But} {なんで why} did (you) {弾いた play} {に at} {あんな+時間 a time like that}? | … ほら 。 「 なんで 」 って 言[い]った=言う 。 「 なんで 」 は 、 怒[おこ]って=怒る る 人[ひと] の 言葉[ことば] だ よ 。 | ...{ほら See}? (You) {言った said} "{なんで why}". "{なんで#2 Why}" {だ is} a {言葉 word} for {人 people} (who are) {怒って+る mad}.
 - wrong | 怒[おこ]らない=怒る から 、 正直[しょうじき] に 言[い]い=言う なさい 。 | (I) {怒らない won't get mad}, {から so} {言い+なさい tell} (me) {正直+に honestly}. | … それ 、 ママ が 、 怒[おこ]る 前[まえ] に 、 いつも 言[い]う 。 | ...{ママ Mom} {いつも always} {言う says} {それ that} {前+に before} (she) {怒る gets mad}.
 * wait .6
-[xn2pianoroom mid] Noa has put the book away. She's pointing across the room.
+[xn2pianoroom mid] Noa has come out of hiding. She's pointing across the room.
 + xn2piano 170 204 128 back
 noa 92 plain down,point
 yuki 248 plain wear=station
@@ -203,7 +203,7 @@ rin C sad mouth,mouth
 misaki 92 happy wear=knit
 yuki 248 happy wear=station
 三崎> 階段[かいだん] … でした=です か 。 … 階段[かいだん] だけ の こと でした=です か 。 | (It) {でした was} the {階段 stairs}? ...(It) {でした#2 was} {だけ+の only} the {階段#2 stairs}?
-凛> ね 、 会[あ]い=会う に 行[い]って=行く も 、 いい ？ | {ね Hey}, {行って+も+いい may (I) go} {会い+に to see} (her)?
+凛> ね 、 会[あ]い=会う に 行[い]って=行く も 、 いい ？ | {ね Hey}, {行って+も+いい may (I) go} {会い+に to see} (her)? | off
 * wait .6
 [xn2pianoroom mid] Noa opens her mouth to answer, and shuts it again.
 + xn2piano 170 204 128 back
@@ -223,7 +223,7 @@ misaki 50 plain wear=knit feet=slippers
 yuki 300 happy wear=station
 * sound piano-tune
 * wait 5
-[xn2pianoroom close] Rin has stopped. Noa isn't reaching for the keys.
+[xn2pianoroom close] It has gone quiet. Noa looks as if she's in trouble.
 noa C sweat
 * wait 1
 ノア> … だめ 。 | ...{だめ No}.
@@ -261,7 +261,7 @@ noa 92 happy up,up
 yuki 248 shock wear=station
 ノア> 「 まだ 」 なら 、 だいじょうぶ 。 じゃあ 、 六人[ろくにん] だ ね 。 | {なら If} (it's) "{まだ yet}", (that's) {だいじょうぶ okay}. {じゃあ Then} (it) {だ is} {六人 six}.
 * wait .6
-[xn2pianoroom wide] When they've all gone, Yūki sits down on the stool, back to us, and presses one key with one finger.
+[xn2pianoroom wide] When they've all gone, Yūki sits down on the stool, back to us, and presses a single key.
 + xn2piano 170 152 100 back
 + xn2stool 170 194 100 back
 yuki 170 plain pose=sit back=1 wear=station

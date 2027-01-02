@@ -685,7 +685,7 @@ add('xn2camcable', p('M0 16Q4-14 22-22Q36-26 38-8L40 14', 'none', 7, INK) + p('M
 // The same dark lake on a night with no moon and no stars.
 N2_PLACES.xn2lakecloudy = wide => { const c = dark().replaceAll('#E8ECF8', '#1E2A4A').replace('#1E2A4A', '#262E48') + [[-10, 2, 1], [110, -8, 1.2], [236, 4, 1.1], [330, -6, 1]].map(([x, y, k]) => `<g transform="translate(${x} ${y}) scale(${k})" opacity=".95">${p('M-60 12q-4-16 16-16q8-16 30-10q16-12 34 2q26-4 26 12q18 4 12 12z', '#3A4362', 0, 'none')}</g>`).join(''); return wide ? c : near(c); };
 // A net for a very large fish, or a very large director.
-add('xn2bignet', L('M0 46L0-8', 5, '#B98F5E') + o(0, -40, 34, 32, 'rgba(255,255,255,.35)', 4) + L('M-24-60L24-18M-32-44L10-10M-10-70L32-32M24-62L-22-16M32-46L-8-10M10-71L-31-34', 1.6, '#6F8F98') , [36, 61, 0, -13], [0, 30, 84, 0]);
+add('xn2bignet', L('M0 46L0-8', 5, '#B98F5E') + o(0, -40, 34, 32, 'rgba(255,255,255,.35)', 4) + L('M-24-60L24-18M-32-44L10-10M-10-70L32-32M24-62L-22-16M32-46L-8-10M10-71L-31-34', 1.6, '#6F8F98') , [36, 61, 0, -13], [0, 30, 76, 24]);
 // A school shirt on a hanger. One of its cuffs is green.
 add('xn2greencuff', L('M0-44q6-6 0-10q-6 0-5 5M0-44L-24-32M0-44L24-32', 2.4, '#8E98A6') + p('M-8-38L-30-28L-40 14l13 4l8-26V36h38V-8l8 26l13-4L30-28L8-38L0-30z', '#FFFFFF', 2.6) + p('M-40 14l13 4l2-9l-13-4z', '#3FA063', 2) + L('M0-30V36', 1.6) + o(4, -12, 1.5, 1.5, INK, 0) + o(4, 4, 1.5, 1.5, INK, 0) + o(4, 20, 1.5, 1.5, INK, 0), [44, 48]);
 // The meeting room with eight chairs, in winter. And the green book, open on the table, with a pen on it.
