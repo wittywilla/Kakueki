@@ -136,6 +136,7 @@ mike 220 love
 kumada 88 sleepy pose=sit wear=overcoat hat=flat
 mike 200 shock
 haru 285 shock
+* sound char-sleepy
 クマ> ぐう … | Zzz...
 * wait .8
 mike angry
@@ -185,6 +186,7 @@ kumada 150 sleepy wear=overcoat hat=flat g=153 k=.78
 mike 262 happy
 * wait 1
 mike puzzled
+* sound char-sleepy
 クマ> ぐう … | Zzz...
 * wait 1
 mike laugh

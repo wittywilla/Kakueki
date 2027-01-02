@@ -44,6 +44,7 @@ haru offL by=run
 [gate wide cut=wipe] Wednesday. Haru looks round the edge of the picture, sees the gate, and leaves again.
 mike 292 puzzled
 haru 40 sweat hold=stampbook,r from=left by=slide in=.7
+* sound pop
 * wait .5
 haru offL by=slide in=.4
 [gate mid cut=wipe] Thursday. Haru stands in front of the gate. Mike the station cat is sitting right in the way, in a station cap.
@@ -62,7 +63,6 @@ mike proud
 * titles
 % おばあちゃん の 本[ほん] | Grandma's Book
 [room wide time=evening cut=fade] Last Sunday evening. Haru and Grandma sit at a low table. Grandma holds out a small old book.
-* noise none
 gran 92 happy pose=seiza hold=stampbook,both
 haru 248 plain pose=seiza
 + lowtable 170 198 84
@@ -83,6 +83,7 @@ gran plain
 * camera home in=0
 gran happy
 * wait 1
+* sound pour
 おばあちゃん> お茶[ちゃ] 、 飲[の]みます=飲む か 。 | Would you like some tea?
 haru puzzled
 * wait .8
@@ -109,11 +110,13 @@ ponkotsu 178 happy
 haru 50 shock
 mike 264 happy hold=stampbook,both,55,90
 * wait .5
+* sound tap
 mike offR by=run in=1.2
 ハル> ミケ さん ！ わたし の 本[ほん] ！ | Mike! My book!
 * sound robot-beep
 ポンコツ3号> ピー 。 猫[ねこ] は 、 無料[むりょう] です 。 | Beep. Cats ride free.
 haru 84 angry by=run
+* sound already
 ポンコツ3号> ピー ！ 人[ひと] は 、 無料[むりょう] じゃありません 。 | Beep! People do not.
 * camera in to=ponkotsu zoom=1.5 in=.6
 ?> ポンコツ3号 | どこ へ 行[い]きます=行く か 。 | Where are you going? | ハル
@@ -170,6 +173,7 @@ haru plain
 ハル> いいえ 。 各駅停車[かくえきていしゃ] です 。 | No, it's a local.
 * wait 1
 maimai cry
+* sound char-aww
 マイマイ> また です か ！ | Not again!
 ミケ> 毎日[まいにち] です 。 | Every day.
 [carriage mid] Haru has the book back and opens it at the first page. Mike glances at it, then tucks both paws out of sight.
@@ -243,6 +247,7 @@ haru 78 puzzled hold=stampbook,r
 mike 268 plain
 ハル> スタンプ が ありません=ある 。 | There's no stamp.
 haru sad
+* sound char-aww
 ハル> インク だけ です 。 | Just ink.
 * camera in to=mike zoom=1.5 in=0
 mike plain
@@ -251,10 +256,10 @@ mike tired
 * react mike sleepy
 ミケ> … はあ 。 | ...Sigh.
 [park mid] Mike sits on the desk, looks left, looks right, and presses one paw on the ink pad.
-* noise none
 + desk 186 168 96 back
 mike 140 sweat point g=178 k=1.2
 + inkpad 200 172 110
+* sound drum-roll
 * wait 1.4
 mike proud
 * sound stamp-thud
@@ -262,6 +267,7 @@ mike proud
 * wait .8
 [tabletop close] The first page again. Now there are two paw prints on it, one old and one new. They're exactly the same shape.
 + pawpage 170 100 155
+* sound sparkle
 * wait 2
 [park mid] Haru stares at the page, then at Mike, then at the page again.
 * noise birds
@@ -274,6 +280,7 @@ mike 240 plain
 mike plain
 * wait 1.2
 ハル> ミケ さん は 、 何歳[なんさい] です か 。 | How old are you?
+* sound cricket
 * wait 2.2
 * mark meow
 ミケ> … ニャー 。 | ...Meow.
@@ -295,6 +302,7 @@ haru puzzled
 * noise none
 + lastpage 170 92 150
 * wait .8
+* sound write
 box> 待[ま]って=待つ います=いる 。 | I'm waiting. | write
 * wait .6
 [park mid] Haru stares at the page. Mike isn't smiling any more.

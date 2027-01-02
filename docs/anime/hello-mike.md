@@ -12,7 +12,7 @@ Mike the station cat says hello to everybody on the platform, and everybody says
 | **The bear** (クマ), "they" | kumada, U, in a blue overcoat and a flat cap | To catch a train, last autumn | That they're a bear, and asleep | Wakes up, and gives back every greeting at once |
 | **Grandma**, **Haru**, **Ponkotsu**, **Maimai** | themselves: G, B, P, T | | | They teach Mike the words, by using them |
 | **Yamada** (ヤマダ), an office worker, episode 2 | boss, C | To go home | | |
-| **Yu** (ユウ), a child, episode 3 | kid, T | To give somebody an orange | | |
+| **Yu** (ユウ), a child, episode 3 | kid, P | To give somebody an orange | | |
 
 The bear is not Kumada, who has a name, a job and another voice.
 

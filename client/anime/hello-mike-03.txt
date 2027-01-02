@@ -7,7 +7,7 @@
 @ cast ミケ mike n Mike
 @ cast ハル haru B Haru
 @ cast おばあさん gran G Grandma
-@ cast ユウ kid T Yu
+@ cast ユウ kid P Yu
 @ cast クマ kumada U Bear
 @ word クマ | bear
 @ word さむい | cold
@@ -181,7 +181,7 @@ haru laugh
 * hide orange
 * sound cloth
 * wait .8
-* sound pop
+* sound munch
 + x0peel 214 165 90
 * mark orange
 クマ> … ありがとう … | ...Thank you... | off

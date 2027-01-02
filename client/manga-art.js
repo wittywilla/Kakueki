@@ -6,6 +6,7 @@ import { PROPS, GRIPS, DIMS, BGS } from './manga-props.js';
 import { STAFF, STAFF_HEAD } from './manga-staff.js';
 import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
 import './anime-sets-zero.js';
+import './anime-sets-n3.js';
 const K = '#1B1B1F', W = '#FFFEFA', G = '#C9C8CC', M = '#8C8B92', DOTS = 'url(#dots)', DENSE = 'url(#dense)';
 // Anime draws these same people in colour, in parts that can move on their own. For manga `paint` is null, and every drawing is plain ink.
 let paint = null;
@@ -158,6 +159,10 @@ function hull(pts) {
 // A point part of the way down a leg (0 at the hip, 1 at the foot).
 const along = ([ax, ay, kx, ky, fx, fy], t) => t < .5 ? [ax + (kx - ax) * t * 2, ay + (ky - ay) * t * 2] : [kx + (fx - kx) * (t * 2 - 1), ky + (fy - ky) * (t * 2 - 1)];
 const ring = (x, y, r) => Array.from({ length: 16 }, (_, i) => [x + r * Math.cos(i * .3927), y + r * Math.sin(i * .3927)]);
+// How a thing is carried by somebody who's walking or running. The arm that carries it stays nearly still and the other one swings.
+// flat: held against the side or the chest. hang: straight down from the hand. over: an umbrella. rest: in front of the body, upright, as for a cup or a phone.
+const FLAT = new Set('box cake photo paper blank book map scroll sketchbook stampbook openbook basket papers shogi calculator cakebox classphoto oldphoto scales clock sign showcase trophy gift'.split(' ')), HANG = new Set('bag suitcase trash lantern kettle pan shoes club mop guitar dumbbell robot'.split(' '));
+const carried = n => (FLAT.has(n) ? 'flat' : HANG.has(n) ? 'hang' : n === 'umbrella' ? 'over' : 'rest');
 // The bones of a figure: where the hips, knees, feet, shoulders, elbows and hands are. Upper-body points are given in the
 // upper body's own frame (it leans about the hips); `world` turns them into figure units.
 function rig(q, mirror) {
@@ -168,7 +173,7 @@ function rig(q, mirror) {
   const holds = (!q.hold ? [] : typeof q.hold[0] === 'string' ? [q.hold] : q.hold).map(([n, s, size, rot]) => { const [ax, ay, ds, dr] = GRIP[n] || [0, 0, 100, 0], k = (size || ds) / 100, [w, h, cx = 0, cy = 0] = DIM[n] || [20, 20], two = s === 'both' || s === 'c'; return { n, i: two ? 2 : (s === 'r') === (mirror > 0) ? 1 : 0, k, rot: two ? 0 : rot ?? dr, ax: two ? cx : ax, ay: two ? cy : ay, w: w * k, h: h * k }; });
   // Something carried in both hands sits at the chest, clear of the chin, with a hand on each side of it.
   const two = holds.find(v => v.i === 2), goal = i => { const s = i ? 1 : -1, n = names[i], g = ARM[n] || (v => v.length === 2 && v.every(Number.isFinite) ? v : ARM.down)(n.split(',').map(Number)); if (side && n === 'reach') { const v = turn(37, -11 + 19 * Math.min(1, Math.max(0, lean) / 48), -lean); return [SX * s + v[0], -90 + v[1]]; } return n === 'cross' ? [g[0] * s, i ? -71 : -78] : side && names[0] === names[1] && /^(cheek|head)$/.test(n) ? [i ? 19 : 9, i ? -114 : -110] : side && SIDEARM[n] ? [SX * s + SIDEARM[n][0], SIDEARM[n][1]] : side && ARM[n] ? [SX * s + Math.abs(g[0] - 16) * .9, g[1]] : [g[0] * s, g[1]]; };
-  if (two) { const y = Math.min(-58, Math.max(-86, (goal(0)[1] + goal(1)[1]) / 2, -99 + two.h)), wide = two.w > 30; two.at = [side ? 12 : 0, y]; two.grip = wide ? [30, y + Math.min(two.h, 16)] : [Math.max(7, two.w + 1), y + Math.min(3, two.h * .3)]; }
+  if (two) { const y = Math.min(-58, Math.max(-86, q.step !== undefined && !q.a ? -74 : (goal(0)[1] + goal(1)[1]) / 2, -99 + two.h)), wide = two.w > 30; two.at = [side ? 12 : 0, y]; two.grip = wide ? [30, y + Math.min(two.h, 16)] : [Math.max(7, two.w + 1), y + Math.min(3, two.h * .3)]; }
   const limb = (i, to) => {
     const s = i ? 1 : -1, n = names[i], sy = n === 'shrug' ? -93 : -90, sx = SX * s;
     const t = to ? to : two ? [two.at[0] + two.grip[0] * s, two.grip[1]] : P.arms && (!q.a || n === 'down') ? local(P.arms[i]) : goal(i);
@@ -178,6 +183,19 @@ function rig(q, mirror) {
   // Someone holding a guitar by the neck brings the other hand over its body to the strings.
   const gt = !two && holds.find(v => v.n === 'guitar' && v.i < 2), j = gt && 1 - gt.i;
   if (gt && !holds.some(v => v.i === j) && /^(low|down|belly|front|hold|hip|keys)$/.test(names[j])) { const a = arms[gt.i], [dx, dy] = turn(-60 * gt.k, 3 * gt.k, gt.rot); arms[j] = limb(j, [a.x + (gt.i ? dx : -dx), a.y + dy]); }
+  // On the move, whatever is held is carried properly instead of swinging with the arm.
+  if (q.step !== undefined && /^(walk|run)$/.test(q.pose) && !q.a) {
+    const beat = Math.cos(q.step * 12.566), sway = Math.cos(q.step * 6.283), run = q.pose === 'run', lift = beat * (run ? 1.2 : .5);
+    for (const v of holds) {
+      const how = carried(v.n), i = v.i, up = i ? 1 : -1; if (i === 2) continue;
+      if (how === 'flat') {
+        const k = Math.min(1, 21 / v.w, 24 / v.h), y = (i ? -71 : -70) + lift; v.k *= k; [, , v.ax = 0, v.ay = 0] = DIM[v.n] || []; v.rot = 4 * up; v.flat = 1;
+        v.at = [i ? 15 : 3, y]; if (i) v.slim = .68; arms[i] = limb(i, i ? [19, y + 8] : [9, y + Math.min(v.h * k, 20) - 1]);
+      } else if (how === 'hang') { arms[i] = limb(i, [(i ? 5 : -5) + sway * (i ? 3 : -3), -53 + lift]); v.rot = (-lean + sway * (run ? 7 : 4)) * up; v.low = 1; }
+      else if (how === 'over') { arms[i] = limb(i, [17, -76 + lift]); v.rot = (-lean - (run ? 4 : 9)) * up; }
+      else { arms[i] = limb(i, [25, -76 + lift]); v.rot += -lean * up; }
+    }
+  }
   const legs = [0, 1].map(i => { const s = i ? 1 : -1, ax = HX * s + hx, ay = -50 + hy, f = (P.feet || [[-9, 0], [9, 0]])[i]; return [ax, ay, ...(P.knees ? [...P.knees[i], ...f] : side ? fold(ax, ay, f[0], f[1], 25.5, 1) : joint(ax, ay, f[0], f[1], 25.5, c => c[0] * (P.knee || s)))]; });
   return { P, side, hx, hy, lean, names, holds, two, arms, legs, world };
 }
@@ -257,7 +275,7 @@ const NAPE = { haru: K, mei: DENSE, ken: W, boss: G, clerk: K, gran: G, jii: nul
 const backHead = name => (NAPE[name] ? p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', W) + p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', NAPE[name]) + p('M-10 18v5M0 19v5M10 18v5', 'none', LW * .6) : '');
 function person(name, mood, q, mirror) {
   const R = rig(q, mirror), { P, side, hx, hy, lean, arms, legs, holds } = R, base = CAST[name] || CAST.haru, adult = name !== 'kid', fit = { ...base, ...(adult && WEAR[q.wear] ? WEAR[q.wear](base, mirror) : {}) };
-  const held = holds.map(v => { const at = v.i === 2 ? R.two.at : [arms[v.i].x, arms[v.i].y], text = PROP[v.n].includes('<text'), flip = text ? (mirror < 0 ? -1 : 1) : v.i === 0 ? -1 : 1, back = text && flip !== (v.i === 0 ? -1 : 1) ? -1 : 1; return [v.i, `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${v.rot * back}) scale(${v.k}) translate(${-v.ax * back} ${-v.ay})">${tint({ k: 'prop', name: v.n }, PROP[v.n])}</g>`, v.n === 'umbrella' && v.i !== 2]; });
+  const held = holds.map(v => { const at = v.at || (v.i === 2 ? R.two.at : [arms[v.i].x, arms[v.i].y]), text = PROP[v.n].includes('<text'), flip = text ? (mirror < 0 ? -1 : 1) : v.i === 0 ? -1 : 1, back = text && flip !== (v.i === 0 ? -1 : 1) ? -1 : 1; return [v.i, `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${r1(v.rot * back)}) scale(${v.slim ? `${(v.k * v.slim).toFixed(3)} ${v.k.toFixed(3)}` : v.k}) translate(${-v.ax * back} ${-v.ay})">${tint({ k: 'prop', name: v.n }, PROP[v.n])}</g>`, v.n === 'umbrella' && v.i !== 2]; });
   const wearing = { name, wear: adult && WEAR[q.wear] ? q.wear : '' }, dye = (k, s) => tint({ k, ...wearing }, s), fur = s => base.fur ? s.replaceAll(W, base.fur) : s;
   const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; return [dye('sleeve', tube(`M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), fit.sleevew || 9, fit.sleeve || W)) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), dye(q.gloves === 1 || q.gloves === (i ? 'r' : 'l') ? 'glove' : 'skin', fur(hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a, holds.some(v => v.i === i && v.n === 'glass'))))]; };
   // A spill on a sleeve (`stain=1`) goes on the arm that is raised higher.
@@ -266,6 +284,8 @@ function person(name, mood, q, mirror) {
   const inFront = ([sleeve, item, fist]) => (/data-big="1"/.test(item) ? item + sleeve : sleeve + item) + fist;
   const inHands = side && q.a && /^(cheek|head)$/.test(arms[0].n) && arms[0].n === arms[1].n;
   const behind = side ? [0, 1].filter(i => i === 1 || q.a && !inHands && /^(ear|head)$/.test(arms[i].n)) : [0, 1].filter(i => q.a && arms[i].n === 'back'), front = P.tuck ? [] : [0, 1].filter(i => !behind.includes(i));
+  const hugged = side ? behind.filter(i => holds.some(v => v.flat && v.i === i)) : []; // held to the chest by the far arm: the thing and the hand are in front
+  const beyond = side ? behind.filter(i => i === 1 && holds.some(v => v.low && v.i === i)) : []; // hanging from the far hand: behind the legs too
   const under = held.filter(v => v[2]).map(v => v[1]).join(''), both = held.filter(v => v[0] === 2).map(v => v[1]).join('');
   const leg = i => {
     const [ax, ay, kx, ky] = legs[i], w = fit.legw || 11, f = foot(legs[i], w, side, P.toes?.[i], i ? 1 : -1, P.flat), slip = q.feet === 'slippers';
@@ -283,8 +303,8 @@ function person(name, mood, q, mirror) {
   const hat = HAT[q.hat] ? tint({ k: 'hat', name: q.hat }, HAT[q.hat]()) : '';
   const head = q.back && !own ? `<g transform="translate(0 -124)">${part('f-head', dye('skin', ear(-25) + ear(25) + o(0, 0, 25, 25)) + dye('hair', backHead(name)) + hat)}</g>` : `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${part('f-head', `${skull}<g transform="translate(${look * (name === 'mei' ? 2 : 4.5)} 4)">${P.face ? "" : specs}${features}${lids}${EXTRA[name]?.() || ''}</g>${hat}`)}</g>`;
   const coat = dye('top', q.back ? inked(TORSO, fit.sleeve || W) + p('M-8-95q8 4 16 0M0-62v14', 'none', LW * .7) : fit.top()), dress = side || P.tuck ? `<g transform="scale(${P.tuck ? .6 : .82} 1)">${coat}</g>` : coat;
-  const upper = `<g transform="translate(${hx} ${hy}) rotate(${lean} 0 -50)">${paint ? '<g class="f-body">' : ''}${behind.map(i => inFront(arm(i))).join('')}${dye('skin', fur(b(-5, -102, 10, 9)))}${dress}${dye('top', fit.neck?.() || '')}${under}${head}${front.filter(i => arm(i)[1]).map(i => inFront(arm(i))).join('')}${front.filter(i => !arm(i)[1]).map(i => arm(i)[0]).join('')}${both}${front.filter(i => !arm(i)[1]).map(i => arm(i)[2]).join('')}${inHands ? arm(1)[2] : ''}${paint ? '</g>' : ''}</g>`;
-  return `<g transform="${P.flat ? 'translate(-61 -17) rotate(90) ' : ''}">${side ? leg(1) + leg(0) : leg(0) + leg(1)}${lower}${upper}</g>`;
+  const upper = `<g transform="translate(${hx} ${hy}) rotate(${lean} 0 -50)">${paint ? '<g class="f-body">' : ''}${behind.filter(i => !beyond.includes(i)).map(i => (hugged.includes(i) ? arm(i)[0] : inFront(arm(i)))).join('')}${dye('skin', fur(b(-5, -102, 10, 9)))}${dress}${hugged.map(i => arm(i)[1] + arm(i)[2]).join('')}${dye('top', fit.neck?.() || '')}${under}${head}${front.filter(i => arm(i)[1]).map(i => inFront(arm(i))).join('')}${front.filter(i => !arm(i)[1]).map(i => arm(i)[0]).join('')}${both}${front.filter(i => !arm(i)[1]).map(i => arm(i)[2]).join('')}${inHands ? arm(1)[2] : ''}${paint ? '</g>' : ''}</g>`;
+  return `<g transform="${P.flat ? 'translate(-61 -17) rotate(90) ' : ''}">${beyond.length ? `<g transform="translate(${hx} ${hy}) rotate(${lean} 0 -50)">${beyond.map(i => inFront(arm(i))).join('')}</g>` : ''}${side ? leg(1) + leg(0) : leg(0) + leg(1)}${lower}${upper}</g>`;
 }
 
 // ---------- Mike, drawn from the mascot's own shapes (a 200 by 200 box, feet at 100,195) ----------
@@ -327,15 +347,19 @@ const C_POSE = {
   // Curled up asleep, nose to tail.
   curl: { head: [66, 152, .78, -10], back: () => o(108, 160, 66, 36) + `<path d="M120 126Q160 128 172 156Q150 150 138 152Q124 142 120 126z" fill="${DOTS}"/>` + p('M84 131Q108 120 136 128', 'none', LW * .6, M), front: () => ctail('M166 176Q140 200 92 191', 'M106 194.500Q98 194 90 191') },
   walk: { head: [130, 112, .8, 0], back: ({ step } = {}) => { const leg = (x, d, x2, t) => { if (step === undefined) return cleg(d, x2, 189); const a = (step + t) * 6.283, f = x + 15 * Math.cos(a), y = 188 - 9 * Math.max(0, -Math.sin(a)); return cleg(`M${x} 164Q${r1((x + f) / 2)} 178 ${r1(f)} ${r1(y)}`, r1(f + 2), r1(y + 1)); }; return ctail('M46 142Q26 130 28 104Q29 94 37 92', 'M28 104Q29 94 37 92') + leg(108, 'M108 164Q105 178 100 188', 102, .5) + leg(68, 'M68 164Q74 178 79 188', 82, 0) + CBODY + leg(118, 'M118 164Q123 178 128 188', 131, 0) + leg(56, 'M56 164Q51 178 46 188', 48, .5); } },
+  // A gallop: both front paws, then both back ones, with the tail streaming behind.
+  run: { head: [134, 104, .8, 0], back: ({ step = 0 } = {}) => { const up = r1(-6 * Math.abs(Math.sin(step * 6.283))), leg = (x, t, way) => { const a = (step + t) * 6.283, f = x + 27 * Math.cos(a), y = 188 - 20 * Math.max(0, -Math.sin(a)); return cleg(`M${x} ${160 + up}Q${r1((x + f) / 2 + way * 5)} ${r1((160 + y) / 2)} ${r1(f)} ${r1(y)}`, r1(f + 3), r1(y + 1)); }, body = s => `<g transform="translate(0 ${up})">${s}</g>`; return body(ctail('M46 142Q24 138 10 122Q4 115 2 108', 'M10 122Q4 115 2 108')) + leg(110, .12, 1) + leg(66, .62, -1) + body(CBODY) + leg(118, 0, 1) + leg(56, .5, -1); } },
   // A leap, front paws reaching and the tail streaming behind.
   jump: { head: [120, 66, .8, -8], back: () => `<g transform="translate(0 -42) rotate(-20 88 150)">${ctail('M46 140Q28 128 18 108Q15 101 16 94', 'M18 108Q15 101 16 94') + cleg('M112 158Q134 158 150 150', 154, 149) + cleg('M62 164Q48 178 34 184', 30, 186) + CBODY + cleg('M118 166Q140 172 156 166', 160, 165) + cleg('M54 164Q38 172 22 172', 18, 173)}</g>` },
   // The long stretch after a nap: chest to the floor, tail end in the air.
   stretch: { head: [148, 146, .8, 6], back: () => ctail('M50 122Q34 106 40 82Q43 72 51 72', 'M40 82Q43 72 51 72') + cleg('M72 150Q77 172 79 188', 82, 189) + cleg('M118 174Q140 184 160 187', 166, 188) + `<g transform="translate(0 10)">${p('M38 124Q38 100 62 100Q82 100 98 122L136 148Q150 164 134 174H110Q66 172 46 148Q38 138 38 124z', W) + `<path d="M64 100.500Q82 101 97 121L110 130Q96 142 80 132Q66 120 64 100.500z" fill="${DOTS}"/><path d="M39 126Q38 110 48 103.500Q58 116 50 134Q42 134 39 126z" fill="${K}"/>`}</g>` + cleg('M56 150Q54 172 53 188', 56, 189) + cleg('M124 178Q142 190 164 190', 170, 191) },
 };
 const cpose = q => C_POSE[q.pose];
+// A cat on all fours carries things in the mouth, hanging a little in front so that the legs are free.
+const bitten = (q, x, y) => { const [n, , size] = typeof q.hold[0] === 'string' ? q.hold : q.hold[0], [w, h, cx = 0, cy = 0] = DIM[n] || [20, 20], turned = h > w * 1.15, k = Math.min((size || GRIP[n]?.[2] || 100) / 100 / CS, 34 / Math.max(w, h)); return `<g transform="translate(${r1(x + 16)} ${r1(y + 14 + (turned ? w : h) * k)}) rotate(${turned ? 96 : 6}) scale(${k.toFixed(3)}) translate(${-cx} ${-cy})">${tint({ k: 'prop', name: n }, PROP[n])}</g>`; };
 function cat(mood, q, mirror = 1) {
   const keep = LW; LW = LW / CS; const P = cpose(q); let out;
-  if (P) { const [x, y, k, tilt] = P.head; out = fleece(P.back(q)) + `<g transform="translate(${x} ${y}) rotate(${tilt}) scale(${k * mirror} ${k}) translate(-100 -100)">${part('f-head', chead(mood))}</g>` + (P.front ? fleece(P.front(q)) : ''); }
+  if (P) { const [x, y, k, tilt] = P.head; out = fleece(P.back(q)) + (q.hold && /^(walk|run)$/.test(q.pose) ? bitten(q, x, y) : '') + `<g transform="translate(${x} ${y}) rotate(${tilt}) scale(${k * mirror} ${k}) translate(-100 -100)">${part('f-head', chead(mood))}</g>` + (P.front ? fleece(P.front(q)) : ''); }
   else {
     const arms = (q.a ? q.a.split(' ') : []).flatMap(a => C_SET[a] || [a]).filter(a => C_ARM[a]), back = arms.filter(a => /^up|point/.test(a)), front = arms.filter(a => !back.includes(a));
     const limb = a => part(a.endsWith('l') ? 'f-arm-l' : 'f-arm-r', fleece(tube(C_ARM[a][0], 16) + (a === 'point' ? tube('M170 150L190 141', 6) : '')));

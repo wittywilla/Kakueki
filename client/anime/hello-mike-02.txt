@@ -132,7 +132,6 @@ mike 200 love by=walk
 boss 130 shock
 mike 262 happy
 ヤマダ> おはよう ！ おはよう ！ | Good morning! Good morning! | shout
-* sound running
 boss offL by=run in=.8
 mike puzzled
 * wait .7

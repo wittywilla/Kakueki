@@ -18,8 +18,10 @@ const SHOWN = {
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
 // Drawn in anime-sets-zero.js, for people new to Japanese.
-const ZERO = { newspaper: 'x0news x0newssnow x0newslap', quilt: 'x0quilt x0quiltsnow x0folded x0foldquilt', orange: 'x0mikan', 'snow cat': 'x0snowcat', moon: 'x0moon', bird: 'bird', tea: 'tea', scarf: 'x0scarf x0scarfon x0folded', 'Yamada': 'boss', bear: 'kumada', 'piece of paper|sign': 'x0sign', 'child': 'kid', 'coat': 'overcoat', 'cups?': 'tea', 'umbrella': 'umbrella' };
+const ZERO = { newspaper: 'x0news x0newssnow x0newslap', quilt: 'x0quilt x0quiltsnow x0folded x0foldquilt', orange: 'x0mikan n3mikan n3mikanbag n3casemikan n3notes', 'snow cat': 'x0snowcat', moon: 'x0moon', bird: 'bird', tea: 'tea', scarf: 'x0scarf x0scarfon x0folded', 'Yamada': 'boss', bear: 'kumada', 'piece of paper|sign': 'x0sign', 'child': 'kid', 'coat': 'overcoat', 'cups?': 'tea' };
 for (const [word, by] of Object.entries(ZERO)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
+// Drawn for the N3 series (anime-sets-n3.js).
+for (const [word, more] of Object.entries({ 'umbrellas?': 'n3redumbrella n3redheld n3rackone n3racksignone n3handle n3rack n3racksign n3sign', 'piece of paper|sign': 'n3sign n3signdown n3racksign n3racksignone n3number', 'tea': 'papercup papercuphot', 'briefcase|bag': 'n3mikanbag', 'phone': 'n3ringing n3phonetable' })) SHOWN[word] += ' ' + more;
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
 const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) return; for (const v of [].concat(o.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'feet', 'pose']) if (o[k]) all.add(o[k]); if (o.gloves) all.add('gloves'); };
