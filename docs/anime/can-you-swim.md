@@ -34,3 +34,7 @@ Penda is a penguin, and can't swim. At work they've said so many times that they
 - Kai has put his whistle away (episode 2). Penda told him that Penda was the one who's scared of it.
 - Episode 4 ends with a woman's voice (I) at the pool door: ノア？ It's Noa's old coach.
 - The island: three trees, and nobody there.
+- Noa's old coach is 森コーチ (Coach Mori, "she", voice I, red tracksuit). She can't swim either, and joins the class. Noa has her whistle now, and blows it very softly (ぴっ).
+- Penda did three meters at most before the day. On the day they float on their back, feet first, and take eleven minutes: the slowest in the pool's history. Emi, the president and a good part of the town can't swim either.
+- The class goes on in fall and winter, with thirty new pupils. Kai lost his voice on the day.
+- Shizu gets to the island with all five of them, with Kai and Mori in the boat. She'd left her light on so that she could see her window from there (`xn5cfromisland`).
