@@ -74,7 +74,7 @@ async function route() {
   // Any other address belongs to the learning app. The desktop app's own menu uses them too.
   const p = location.hash ? pages().find(x => x.id === tab) : pages()[0]; if (!p) return void location.replace(PAGES.some(x => x.id === tab) ? '#/status' : '/' + location.hash);
   const me = ++turn, arg = rest.join('/'); let mine = true; now = p.id; X.draw = null; drawFrame(); document.querySelector('#sheet-root dialog')?.close();
-  const page = h('div.page', { 'data-page': p.id }), body = h('div.body'), about = (S.user.desktop && p.desk) || p.about; if (p.about) add(page, h('header.head', { 'data-page': p.id }, corner(p.id), h('div', h('h1', p.name), h('p', about)), p.main && (!p.main[2] || !S.user.desktop) && h('a.btn.main', { href: '#/' + p.main[0] }, p.main[1]))); add(page, body);
+  const page = h('div.page', { 'data-page': p.id }), body = h('div.body'), about = (S.user.desktop && p.desk) || p.about; if (p.about) add(page, h('header.head', { 'data-page': p.id }, corner(p.id), h('div', h('h1', p.name), h('p', about)), p.main && (!p.main[2] || !S.user.desktop) && !(p.id === 'stamps' && arg) && h('a.btn.main', { href: '#/' + p.main[0] }, p.main[1]))); add(page, body);
   document.title = `${p.name} – ${named()}`; main.setAttribute('aria-busy', 'true');
   const put = () => { if (me === turn && mine) { mine = false; fill(main, page, line.el); scrollTo(0, 0); } }, wait = setTimeout(() => { fill(body, h('div.load', h('p.vh', { role: 'status' }, 'Loading'), coming(), h('i'), h('i'), h('i'))); put(); }, 300), slow = setTimeout(() => me === turn && add(body, h('p.muted', { role: 'status' }, 'This is taking longer than usual. The server may be busy, so give it a moment.')), 6000);
   const again = async () => {

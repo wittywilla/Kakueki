@@ -89,3 +89,5 @@ body.making :is(.room,.page,.body){display:block;padding:0;max-width:none}:is(.m
 /* What changed between two versions: a solid line under what's new, and a broken line around what was taken out. */
 :is(.mk-pair,.mk-diff,.mk-key) ins{text-decoration:underline;text-decoration-thickness:3px;text-underline-offset:4px;font-weight:700}:is(.mk-pair,.mk-diff,.mk-key) del{text-decoration:none;border:2px dashed currentColor;border-radius:6px;padding:0 3px;-webkit-box-decoration-break:clone;box-decoration-break:clone}.mk-side li{line-height:1.7}.mk-key{display:flex;gap:18px;justify-content:center;align-items:center;font-size:.9rem;margin:8px 0}
 :is(.mk-more,.mk-wordin details)>summary{gap:0}
+/* On the server's page a panel has no padding of its own, and its guide link waits until the lesson is closed. */
+.room .mk-group{padding:0 20px}.room .mk-group[open]{padding-bottom:16px}@media(max-width:39.99em){.room .mk-group{padding-inline:16px}}body.making .guide{display:none}
