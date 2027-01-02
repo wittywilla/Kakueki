@@ -205,8 +205,9 @@ add('xn5snoodle', p('M-12-3q6-9 14-4q10-3 10 4q-2 8-12 6q-10 3-12-6z', '#FFFFFF'
 add('xn5stub', p('M-20-18h40l-5 18h-30z', '#7FC0D8', 2.4) + o(0, -18, 20, 4.5, '#E6F6FA', 2), [21, 23]);
 add('xn5sbottle', p('M-5-26h10v5q6 3 6 9v12h-22v-12q0-6 6-9z', '#D8F0F6', 2) + b(-4, -30, 8, 5, '#F2A33C', 1, 1.6) + b(-11, -12, 22, 7, '#8CC8E0', 0, 1.4), [12, 31]);
 // The long steps, and the top of them: roofs, two tall buildings, and a piece of sea as wide as a thumb.
-const steps5 = () => all('#BFE3F2') + p('M-60 60q60-50 130-20t120-20t220 30v160H-60z', '#8FC47E', 2) + many(12, i => b(120 - i * 9, 20 + i * 12, 90 + i * 18, 13, i % 2 ? '#CFC8BC' : '#DAD4C8', 0, 1.8)) + L('M108 20L2 152M222 20L328 152', 3, '#8C9AA4') + b(20, 62, 62, 20, '#3F7FB0', 2, 2.2) + L('M51 82v74', 4, '#8C9AA4') + say(51, 76, 11, '海見坂', '#FFFFFF');
-SET_PLACES.xn5ssteps = wide => wide ? steps5() + floor('#C9C2B4') + L('M-60 172H400', 1, '#A9A196') : near(steps5());
+const steps5 = (sign = 1) => all('#BFE3F2') + p('M-60 60q60-50 130-20t120-20t220 30v160H-60z', '#8FC47E', 2) + many(12, i => b(120 - i * 9, 20 + i * 12, 90 + i * 18, 13, i % 2 ? '#CFC8BC' : '#DAD4C8', 0, 1.8)) + L('M108 20L2 152M222 20L328 152', 3, '#8C9AA4') + (sign ? b(20, 62, 62, 20, '#3F7FB0', 2, 2.2) + L('M51 82v74', 4, '#8C9AA4') + say(51, 76, 11, '海見坂', '#FFFFFF') : '');
+SET_PLACES.xn5ssteps = wide => wide ? steps5() + floor('#C9C2B4') + L('M-60 172H400', 1, '#A9A196') : near(steps5(0));
+SET_PLACES.xn5shalfway = () => steps5(0) + floor('#CFC8BC') + L('M-60 163H400M-60 178H400M-60 192H400', 1.8);
 const town5 = () => all('#A9DCF2') + o(292, 22, 15, 15, '#FFE58A', 2) + p('M20 30q10-14 26-6q14-10 24 4q12 2 8 10H16q-6-4 4-8z', '#FFFFFF', 1.8) + flat(-60, 92, 460, 60, '#9CCB8A') + b(150, 78, 26, 15, '#2F7FC0', 0, 1.6) + L('M152 82h9M163 86h10', 1.4, '#CFEAF8')
   + many(11, i => b(-50 + i * 41, 106 + (i * 7) % 12, 34, 40, ['#F4E2C0', '#F0CDB8', '#DCE6E8', '#F6EBCB'][i % 4], 1, 1.8) + p(`M${-54 + i * 41} ${107 + (i * 7) % 12}l21-13l21 13z`, ['#C4705A', '#6C88A8', '#8C9460', '#B98050'][i % 4], 1.8)) + b(104, 28, 46, 120, '#E6E0D4', 1, 2.4) + b(176, 36, 50, 112, '#D4DCE2', 1, 2.4) + many(18, i => b(110 + (i % 3) * 13, 36 + Math.floor(i / 3) * 16, 8, 9, '#8CB4CC', 0, 1.2)) + many(18, i => b(182 + (i % 3) * 14, 44 + Math.floor(i / 3) * 15, 9, 8, '#8CB4CC', 0, 1.2)) + L('M-60 140H400', 3.4, '#6B7480') + many(16, i => L(`M${-56 + i * 30} 128v24`, 3, '#6B7480')) + L('M-60 128H400', 3.4, '#6B7480');
 SET_PLACES.xn5stop = wide => wide ? town5() + floor('#CFC8BC') + L('M-60 172H400M40 152l-20 50M170 152v50M300 152l20 50', 1, '#A9A196') : near(town5());
@@ -218,7 +219,11 @@ add('xn5struck', b(-70, -66, 92, 54, '#F4F6F8', 3, 2.8) + say(-24, -35, 13, 'ひ
 const stripes = many(5, i => L(`M${-20 + i * 10}-38q${-6 + i * 3} 18 0 36`, 3, '#2F6B3A'));
 add('xn5smelon', o(0, -20, 27, 21, '#5FAE5A', 2.6) + stripes + L('M0-41q2-6 8-6', 2.4, '#7A5A38'), [28, 48]);
 add('xn5smelonopen', p('M-34-2q-12-26 8-36l12 10l-4 9l9 6l-6 7l6 6z', '#5FAE5A', 2.6) + p('M-24-30l10 8l-4 9l9 6l-6 5q-16-4-9-28z', '#F0584E', 1.6) + p('M34-2q12-26-8-36l-12 10l4 9l-9 6l6 7l-6 6z', '#5FAE5A', 2.6) + p('M24-30l-10 8l4 9l-9 6l6 5q16-4 9-28z', '#F0584E', 1.6) + [[-20, -18], [-17, -9], [20, -18], [17, -9]].map(([x, y]) => o(x, y, 1.4, 2, K, 0)).join(''), [44, 40]);
-add('xn5sstick', L('M0 10V-62', 6.4) + L('M0 9V-61', 3, '#D9B07A'), [5, 64], [0, 4, 100, 0]);
+const pole = turn => `<g transform="rotate(${turn})">${L('M0 10V-62', 6.4) + L('M0 9V-61', 3, '#D9B07A')}</g>`; // held across the body, clear of the face
+add('xn5sstick', pole(62), [56, 32], [0, 0, 100, 0]);
+add('xn5sstickdown', pole(112), [58, 26], [0, 0, 100, 0]);
+add('xn5sphback', b(-8, -16, 16, 32, '#33415F', 4, 2) + o(-3, -10, 2.2, 2.2, '#8C9AA4', 1), [9, 17], [0, 8, 100, 0]);
+add('xn5sblank', p('M0-16q-14-7-30-3v36q16-4 30 3z', '#FFFFFF', 2.2) + p('M0-16q14-7 30-3v36q-16-4-30 3z', '#FFFFFF', 2.2), [32, 22], [0, 14, 100, 0]);
 add('xn5sblind', b(-29, -7, 58, 14, '#F4F1EA', 4, 2.2) + L('M-22-1h44', 1, '#B9B4A8'), [30, 8]);
 add('xn5sbucket', p('M-15-24h30l-4 24h-22z', '#F0A03C', 2.4) + o(0, -24, 15, 3.6, '#B8701E', 2), [17, 28]);
 

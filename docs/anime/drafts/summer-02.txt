@@ -46,80 +46,80 @@
 + xn5sbottle 200 190 90
 akarisummer 50 happy
 rikusummer 112 plain hold,down hold=xn5sbottle,l
-yuzusummer 246 plain hold,hold hold=book,r,70
+yuzusummer 246 plain hold,down hold=book,l,70
 leosummer 308 happy
-りく> 流[なが]しそうめん は 、 竹[たけ] で する よ ね 。 | You're supposed to use {竹 bamboo} for this, right?
+りく> 流[なが]しそうめん は 、 竹[たけ] で する よ ね 。 | (You) {する do} a {流しそうめん noodle slide} with {竹 bamboo}, right?
 akarisummer proud
-あかり> 竹[たけ] は 、 ない 。 でも 、 ペットボトル が ある ！ | We {ない don't have} {竹 bamboo}. {でも But} {ある we've got} {ペットボトル plastic bottles}!
+あかり> 竹[たけ] は 、 ない 。 でも 、 ペットボトル が ある ！ | {ない There isn't} (any) {竹 bamboo}. {でも But} {ある there are} {ペットボトル plastic bottles}!
 leosummer puzzled
-レオ> これ 、 全部[ぜんぶ] 飲[の]んだ=飲む の ？ | Did you {飲んだ drink} {全部 all} of {これ these}?
+レオ> これ 、 全部[ぜんぶ] 飲[の]んだ=飲む の ？ | Did (you) {飲んだ drink} {これ these} {全部 all}?
 rikusummer tired
-りく> … うん 。 お腹[なか] が 、 まだ 冷[つめ]たい 。 | ...{うん Yeah}. My stomach's {まだ still} {冷たい cold}.
+りく> … うん 。 お腹[なか] が 、 まだ 冷[つめ]たい 。 | ...{うん Yeah}. (My) {お腹 stomach} (is) {まだ still} {冷たい cold}.
 yuzusummer puzzled
 ゆず> 水[みず] は 、 どこ から 来[く]る ？ | {どこ Where} does the {水 water} {来る come} {から from}?
-あかり> あそこ ！ 公園[こうえん] の 水[みず] ！ | {あそこ Over there}! The {公園 park} tap!
+あかり> あそこ ！ 公園[こうえん] の 水[みず] ！ | {あそこ Over there}! The {公園 park} {水 water}!
 りく> そうめん は ？ | And the {そうめん noodles}?
 akarisummer sweat
-あかり> … お母[かあ]さん が 、 作[つく]った=作る 。 | ...My {お母さん mom} {作った made} them.
+あかり> … お母[かあ]さん が 、 作[つく]った=作る 。 | ...(My) {お母さん mom} {作った made} (them).
 [park mid] Leo holds up a bottle, and looks at it very closely.
 leosummer 96 plain down,up hold=xn5sbottle,r,120
 rikusummer 250 plain
-?> レオ | ペットボトル は 、 何本[なんぼん] ある ？ | {何本 How many} {ペットボトル bottles} {ある have} we got? | りく
+?> レオ | ペットボトル は 、 何本[なんぼん] ある ？ | {何本 How many} {ペットボトル plastic bottles} {ある are there}? | りく
 - right | 十二本[じゅうにほん] ある 。 | {ある There are} {十二本 twelve}.
 - near | 十二枚[じゅうにまい] ある 。 | {ある There are} {十二枚 twelve sheets}. | 枚[まい] ？ … 紙[かみ] じゃない よ 。 | {枚 Sheets}? ...They {じゃない aren't} {紙 paper}.
 - wrong | 十二人[じゅうににん] いる 。 | {いる There are} {十二人 twelve people}. | えっ ？ ！ … みんな 、 とても 静[しず]か だ ね 。 | {えっ What}?! ...They're {とても very} {静か quiet}.
 * wait .4
 [park wide cut=wipe] The slide is ready. It's long, it's crooked, and it's made of bottles. Everybody cheers.
 * clock 10:40
-+ xn5sslide 170 192 100
-akarisummer 24 love up,up
++ xn5sslide 176 192 80
+akarisummer 44 love up,up
 rikusummer 96 happy
 leosummer 240 happy
 yuzusummer 306 happy
 * sound sparkle
 * react akarisummer cheer
 * wait .8
-あかり> できた=できる ！ | We {できた did it}!
-ゆず> … ちょっと 、 曲[ま]がって=曲がる いる 。 | ...It's {ちょっと a bit} {曲がって+いる crooked}.
-あかり> いい の ！ | It's {いい fine}!
+あかり> できた=できる ！ | (We) {できた did} (it)!
+ゆず> … ちょっと 、 曲[ま]がって=曲がる いる 。 | ...(It) {いる is} {ちょっと a bit} {曲がって crooked}.
+あかり> いい の ！ | (It's) {いい fine}!
 rikusummer happy
-りく> 一番[いちばん] 、 いい 場所[ばしょ] は 、 真[ま]ん中[なか] ！ | {一番 The best} {場所 spot} is {真ん中 the middle}!
-レオ> わたし は 、 一番[いちばん] 下[した] 。 | {わたし I'll} take {一番 the very} {下 bottom}.
-りく> 下[した] ？ 下[した] は 、 何[なに] も 来[こ]ない=来る よ 。 | The {下 bottom}? {何+も Nothing} ever {来ない gets that far}.
-レオ> そう ？ | You think so?
+りく> 一番[いちばん] 、 いい 場所[ばしょ] は 、 真[ま]ん中[なか] ！ | {一番 The best} {場所 place} (is) the {真ん中 middle}!
+レオ> わたし は 、 一番[いちばん] 下[した] 。 | {わたし I} (am at) {一番 the very} {下 bottom}.
+りく> 下[した] ？ 下[した] は 、 何[なに] も 来[こ]ない=来る よ 。 | The {下 bottom}? {何+も Nothing} {来ない comes} to the {下#2 bottom}.
+レオ> そう ？ | (You think) {そう so}?
 * titles
 % 速[はや]い ！ | Too Fast!
 [park wide] Akari stands at the top with the noodles. Riku is in the middle with his chopsticks ready, and Leo is at the bottom with a bowl.
 * clock none
-+ xn5sslide 160 192 90
-+ xn5stub 264 194 90
-+ xn5snoodle 62 92 110 id=n
-akarisummer 18 happy
-rikusummer 176 proud down,up hold=chopsticks,r
++ xn5sslide 188 192 80
++ xn5stub 284 194 84
++ xn5snoodle 102 102 100 id=n
+akarisummer 52 happy
+rikusummer 184 proud down,up hold=chopsticks,r
 leosummer 312 happy hold,down hold=bowl,l
-あかり> 行[い]く よ ！ … はい ！ | {行く Here it comes}! ...{はい Go}!
+あかり> 行[い]く よ ！ … はい ！ | {行く Here it goes}! ...{はい There}!
 * sound splash
-* move n 256 158 in=.5
+* move n 268 160 in=.5
 * hide n
 * sound whoosh
 * wait .4
 rikusummer puzzled
-りく> … 今[いま] 、 何[なに] か 、 行[い]った=行く ？ | ...Did {何+か something} just {行った go} by?
+りく> … 今[いま] 、 何[なに] か 、 行[い]った=行く ？ | ...Did {何+か something} {行った go} (by) {今 just now}?
 leosummer eat
 * sound slurp
 * wait .8
 leosummer happy
 レオ> おいしい ！ | {おいしい Yum}!
 [park wide] Again. Riku stares at the slide, and doesn't blink.
-+ xn5sslide 160 192 90
-+ xn5stub 264 194 90
-+ xn5snoodle 62 92 110 id=n
-akarisummer 18 happy
-rikusummer 176 angry down,up hold=chopsticks,r
++ xn5sslide 188 192 80
++ xn5stub 284 194 84
++ xn5snoodle 102 102 100 id=n
+akarisummer 52 happy
+rikusummer 184 angry down,up hold=chopsticks,r
 leosummer 312 happy hold,down hold=bowl,l
 あかり> もう 一度[いちど] ！ | {もう+一度 One more time}!
 * sound splash
-* move n 256 158 in=.4
+* move n 268 160 in=.4
 * hide n
 * sound whoosh
 rikusummer shock
@@ -128,61 +128,61 @@ leosummer eat
 * sound slurp
 * wait .6
 leosummer happy
-レオ> これ も 、 おいしい ！ | {これ This} one's {おいしい good}, {も too}!
+レオ> これ も 、 おいしい ！ | {これ This} (is) {おいしい good}, {も too}!
 rikusummer cry
-りく> わたし は 、 まだ 、 何[なに] も 食[た]べて=食べる いない=いる ！ | I {食べて+いない haven't had} a {何+も single one} {まだ yet}!
+りく> わたし は 、 まだ 、 何[なに] も 食[た]べて=食べる いない=いる ！ | {わたし I} {食べて+いない haven't eaten} {何+も anything} {まだ yet}!
 * mark none
 * wait .6
 % 水[みず] と 、 そうめん | Water and Noodles
 [park mid] Yuzu has been watching the water, and has shut the book.
 yuzusummer 246 plain hold=book,r,70
 akarisummer 90 puzzled
-ゆず> 水[みず] が 、 強[つよ]すぎる 。 | The water's {強すぎる too strong}.
+ゆず> 水[みず] が 、 強[つよ]すぎる 。 | The {水 water} (is) {強すぎる too strong}.
 akarisummer puzzled
-あかり> だから 、 速[はや]い の ？ | Is that why they're {だから so} {速い fast}?
+あかり> だから 、 速[はや]い の ？ | (Is) {だから that why} (it's) {速い fast}?
 ゆず> うん 。 | {うん Yeah}.
-?> ゆず | 水[みず] は 、 どう した=する ほう が いい ？ | So what should we do about the {水 water}? | あかり
-- right | 弱[よわ]く=弱い した=する ほう が いい 。 | We should turn it {弱く down}.
-- near | 強[つよ]く=強い した=する ほう が いい 。 | We should turn it {強く up}. | もっと ？ ！ … そうめん が 、 空[そら] に 行[い]く よ 。 | Even more?! ...The {そうめん noodles} will end up in the {空 sky}.
-- wrong | 水[みず] を 飲[の]んだ=飲む ほう が いい 。 | We should {飲んだ drink} the {水 water}. | のど が かわいた=かわく の ？ … いい けど 。 | Are you {のど+が+かわいた thirsty}? ...Well, {いい okay}.
+?> ゆず | 水[みず] は 、 どう した=する ほう が いい ？ | {どう+した+ほう+が+いい What should (we) do} about the {水 water}? | あかり
+- right | 弱[よわ]く=弱い した=する ほう が いい 。 | (We) {した+ほう+が+いい should make} (it) {弱く weaker}.
+- near | 強[つよ]く=強い した=する ほう が いい 。 | (We) {した+ほう+が+いい should make} (it) {強く stronger}. | もっと ？ ！ … そうめん が 、 空[そら] に 行[い]く よ 。 | {もっと More}?! ...The {そうめん noodles} will {行く go} into the {空 sky}.
+- wrong | 水[みず] を 飲[の]んだ=飲む ほう が いい 。 | (We) {飲んだ+ほう+が+いい should drink} the {水 water}. | のど が かわいた=かわく の ？ … いい けど 。 | {のど+が+かわいた Are (you) thirsty}? ...(It's) {いい fine}, {けど but}...
 &= before
 [park mid] The list has ten things on it, and they have one day. The last one is "Say it", and nobody knows who wrote it.
 yuzusummer 240 puzzled
 leosummer 90 puzzled
-レオ> 「 言[い]う 」 ？ … 何[なに] を ？ | "{言う Say} it"? ...Say {何 what}?
+レオ> 「 言[い]う 」 ？ … 何[なに] を ？ | "{言う Say}"? ...(Say) {何 what}?
 &= good | ゆっくり 、 ゆっくり | Nice and Slow | 〜たほうがいい gives advice: 弱くしたほうがいい, "we'd better turn it down". 本 counts long things, such as bottles.
 ^ 「 〜 た ほう が いい 」 は 、 アドバイス です 。 ペットボトル は 、 「 一本[いっぽん] 、 二本[にほん] 」 です 。
 [park wide] The noodles drift down the slide, nice and slow. Riku has his chopsticks ready.
-+ xn5sslide 160 192 90
-+ xn5stub 264 194 90
-+ xn5snoodle 62 92 110 id=n
-akarisummer 18 happy
-rikusummer 176 love down,hold hold=chopsticks,r
++ xn5sslide 188 192 80
++ xn5stub 284 194 84
++ xn5snoodle 102 102 100 id=n
+akarisummer 52 happy
+rikusummer 184 love down,hold hold=chopsticks,r
 leosummer 312 plain hold,down hold=bowl,l
 * noise stream
-* move n 150 122 in=1.6
+* move n 168 136 in=1.6
 * hide n
 rikusummer eat down,bite hold=chopsticks,r
 * sound slurp
-りく> … 冷[つめ]たい ！ おいしい ！ | ...It's {冷たい cold}! It's so {おいしい good}!
+りく> … 冷[つめ]たい ！ おいしい ！ | ...(It's) {冷たい cold}! (It's) {おいしい good}!
 leosummer sad
-レオ> … 来[こ]ない=来る 。 | ...{来ない Nothing's coming}.
+レオ> … 来[こ]ない=来る 。 | ...(They) {来ない aren't coming}.
 akarisummer laugh
 &= oops | 空[そら] の そうめん | Noodles in the Sky | 〜たほうがいい gives advice. Somebody turned the water the wrong way, and lunch left the ground.
 ^ 「 〜 た ほう が いい 」 は 、 アドバイス です 。 水[みず] は 、 弱[よわ]く した ほう が いい です 。
 [park wide] The water roars. A bundle of noodles flies off the slide in a high curve, and lands on Riku's head.
 + xn5sslide 130 192 80
 + xn5snoodle 40 104 110 id=n
-rikusummer 276 plain
-akarisummer 190 shock
+rikusummer 302 plain
+akarisummer 236 shock
 * sound splash
-* move n 276 26 in=.9 by=arc
+* move n 302 26 in=.9 by=arc
 * sound thump
 rikusummer shock
 * wait .8
-りく> … どこ に 行[い]った=行く ？ | ...{どこ Where} did they {行った go}?
+りく> … どこ に 行[い]った=行く ？ | ...{どこ Where} did (they) {行った go}?
 akarisummer laugh
-あかり> りく ！ 頭[あたま] の 上[うえ] ！ | {りく Riku}! They're {上 on} your {頭 head}!
+あかり> りく ！ 頭[あたま] の 上[うえ] ！ | {りく Riku}! On {上 top} of (your) {頭 head}!
 * sound char-giggle
 &= always
 % 電話[でんわ] | The Phone
@@ -191,43 +191,43 @@ akarisummer laugh
 * noise birds
 rikusummer 60 happy pose=floor
 leosummer 130 happy pose=floor
-yuzusummer 206 plain pose=floor
-akarisummer 296 plain
-レオ> もう 、 食[た]べられない=食べられる … 。 | I {食べられない can't eat} {もう another} bite...
+yuzusummer 200 plain pose=floor
+akarisummer 300 plain
+レオ> もう 、 食[た]べられない=食べられる … 。 | (I) {食べられない can't eat} {もう anymore}...
 りく> わたし も … 。 | {わたし Me} {も neither}...
 yuzusummer happy
-ゆず> りく は 、 二十[にじゅう] 食[た]べた=食べる 。 | You {食べた had} {二十 twenty}, {りく Riku}.
+ゆず> りく は 、 二十[にじゅう] 食[た]べた=食べる 。 | {りく Riku} {食べた ate} {二十 twenty}.
 rikusummer shock
-りく> 見[み]て=見る いた=いる の ？ | You {見て+いた were counting}?
+りく> 見[み]て=見る いた=いる の ？ | (You) {いた were} {見て watching}?
 * wait .4
 * sound phone-buzz
 * wait .6
-akarisummer sweat ear,down hold=phone,l
+akarisummer sweat ear,down hold=xn5sphback,l,70
 [park mid] Akari has her back to the others, and speaks quietly into the phone.
 * clock none
 * noise none
-akarisummer 200 plain hold,down hold=phone,l,90 ear,down
-あかり> … うん 、 お母[かあ]さん 。 … ううん 。 まだ 、 言[い]って=言う いない=いる 。 | ...{うん Yeah}, {お母さん Mom}. ...{ううん No}. I {言って+いない haven't told} them {まだ yet}. | whisper
+akarisummer 200 plain hold,down hold=xn5sphback,l,90 ear,down
+あかり> … うん 、 お母[かあ]さん 。 … ううん 。 まだ 、 言[い]って=言う いない=いる 。 | ...{うん Yeah}, {お母さん Mom}. ...{ううん No}. (I) {言って+いない haven't said} (it) {まだ yet}. | whisper
 * mark yet
 * wait .8
 akarisummer sad ear,down
-あかり> … うん 。 今日[きょう] 、 言[い]う 。 | ...{うん Yeah}. I'll {言う tell} them {今日 today}. | whisper
+あかり> … うん 。 今日[きょう] 、 言[い]う 。 | ...{うん Yeah}. (I'll) {言う say} (it) {今日 today}. | whisper
 * wait .8
-あかり> … みんな 、 楽[たの]しい 顔[かお] だ から 。 | ...It's just, {みんな they all} {顔 look} so {楽しい happy}. | whisper
+あかり> … みんな 、 楽[たの]しい 顔[かお] だ から 。 | ...{から Because} {みんな everybody} (has) {楽しい happy} {顔 faces}. | whisper
 * wait 1.2
 [park wide] Akari comes back with a big smile. Yuzu has stopped reading.
 rikusummer 60 happy pose=floor
 leosummer 130 sleepy pose=floor
-yuzusummer 206 puzzled pose=floor
-akarisummer 290 plain
-akarisummer 262 happy by=run in=.6
-あかり> 二番[にばん] 、 終[お]わり ！ 三番[さんばん] は 、 海[うみ] ！ | {二番 Number two}, {終わり done}! {三番 Number three} is {海 the sea}!
+yuzusummer 196 puzzled pose=floor
+akarisummer 302 plain
+akarisummer 302 happy
+あかり> 二番[にばん] 、 終[お]わり ！ 三番[さんばん] は 、 海[うみ] ！ | {二番 Number two}, {終わり done}! {三番 Number three} (is) {海 the sea}!
 rikusummer shock
-りく> 海[うみ] ？ ！ ここ から 、 二時間[にじかん] だ よ ！ | {海 The sea}?! {だ That's} {二時間 two hours} {から from} {ここ here}!
+りく> 海[うみ] ？ ！ ここ から 、 二時間[にじかん] だ よ ！ | {海 The sea}?! (It) {だ is} {二時間 two hours} {から from} {ここ here}!
 akarisummer proud
-あかり> まだ 、 お昼[ひる] 前[まえ] だ よ ！ | It isn't even {お昼 noon} {まだ yet}!
+あかり> まだ 、 お昼[ひる] 前[まえ] だ よ ！ | (It) {だ is} {まだ still} {前 before} {お昼 noon}!
 leosummer plain
-レオ> … 海[うみ] で 、 何[なに] を 食[た]べる ？ | ...{何 What are} we {食べる eating} at {海 the sea}?
+レオ> … 海[うみ] で 、 何[なに] を 食[た]べる ？ | ...{何 What} will (we) {食べる eat} at {海 the sea}?
 yuzusummer plain
 ゆず> … 。 | ...
 * mark yuzu
@@ -237,9 +237,9 @@ yuzusummer plain
 * noise none
 rikusummer 250 shock
 akarisummer 90 happy up,down
-りく> … これ 、 何段[なんだん] ある ？ | ...{何段 How many steps} is that?
+りく> … これ 、 何段[なんだん] ある ？ | ...{何段 How many steps} {ある are there}?
 ? りく は 、 はじめ に 、 そうめん を いくつ 食[た]べました=食べる か 。 | 何[なに] も 食[た]べません=食べる でした=です 。 | 一[ひと]つ 食[た]べました=食べる 。 | 全部[ぜんぶ] 食[た]べました=食べる 。
-= none | The water was too strong, so the noodles shot past. Leo, at the bottom, ate the lot. | At first, how many noodles did Riku get?
+= none | The water was too strong, so the noodles shot past. Leo, at the bottom, ate them all. | At first, how many noodles did Riku get?
 ^ 水[みず] が 強[つよ]かった です から 、 そうめん は 速[はや]かった です 。 レオ が 、 全部[ぜんぶ] 食[た]べました 。
 ? あかり は 、 電話[でんわ] で 何[なん] と 言[い]いました=言う か 。 | 「 まだ 言[い]って=言う いない=いる 」 。 | 「 もう 言[い]った=言う 」 。 | 「 もう 食[た]べた=食べる 」 。
 = yet | まだ言っていない, "I haven't told them yet". There's something she has to say today. Who do you think wrote number ten? | What did Akari say on the phone?

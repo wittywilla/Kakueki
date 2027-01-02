@@ -39,29 +39,29 @@ mike 60 shock down,hold hold=xn5mpack,r,120
 * wait .8
 ミケ> … 一[いち] 、 二[に] 、 三[さん] 、 四[よん] 。 | ...{一 One}, {二 two}, {三 three}, {四 four}.
 mike sad
-ミケ> 全部[ぜんぶ] 、 あります=ある … 。 | They're {全部 all} here...
+ミケ> 全部[ぜんぶ] 、 あります=ある … 。 | (They) {あります are} {全部 all} (here)...
 * mark four
 * wait .6
-ミケ> ハイイロ さん ！ | Haiiro!
+ミケ> ハイイロ さん ！ | {ハイイロ Haiiro}!
 haiiro 300 plain from=right by=walk in=1.4
-ハイイロ> こんにちは 、 ミケ さん 。 | {こんにちは Hello}, Mike.
-ミケ> 昨日[きのう] の 魚[さかな] は ？ | What about {昨日+の yesterday's} {魚 fish}?
-ハイイロ> … ここ です 。 | ...{です It's} {ここ here}.
+ハイイロ> こんにちは 、 ミケ さん 。 | {こんにちは Hello}, {ミケ Mike}.
+ミケ> 昨日[きのう] の 魚[さかな] は ？ | {昨日+の Yesterday's} {魚 fish}?
+ハイイロ> … ここ です 。 | ...(It) {です is} {ここ here}.
 ミケ> 月曜日[げつようび] の 魚[さかな] は ？ | And {月曜日+の Monday's} {魚 fish}?
 haiiro sweat
-ハイイロ> … それ も 、 ここ です 。 | ...{です That's} {ここ here}, {も too}.
+ハイイロ> … それ も 、 ここ です 。 | ...{それ That} {です is} {ここ here}, {も too}.
 * titles
 % もう 、 食[た]べました=食べる | I've Already Eaten
 [xn5mharbor mid] Mike holds one of the packets up. The gray cat looks at the sea.
 mike 100 sad down,hold hold=xn5mpack,r,130
 haiiro 250 plain
-ミケ> 魚[さかな] は 、 嫌[きら]い です か 。 | {嫌い Don't you like} {魚 fish}?
-ハイイロ> いいえ 。 大好[だいす]き です 。 | I do. I {大好き love} fish.
-ミケ> じゃあ 、 どうして 食[た]べません=食べる か 。 | {じゃあ Then} {どうして why} don't you eat it?
+ミケ> 魚[さかな] は 、 嫌[きら]い です か 。 | {嫌い+です+か Do (you) dislike} {魚 fish}?
+ハイイロ> いいえ 。 大好[だいす]き です 。 | {いいえ No}. (I) {大好き love} (it).
+ミケ> じゃあ 、 どうして 食[た]べません=食べる か 。 | {じゃあ Then} {どうして why} don't (you) {食べません eat} (it)?
 * wait .6
-ハイイロ> … わたし は 、 もう 食[た]べました=食べる 。 | ...{わたし I've} {もう already} {食べました eaten}.
+ハイイロ> … わたし は 、 もう 食[た]べました=食べる 。 | ...{わたし I} {食べました ate} {もう already}.
 mike puzzled
-ミケ> 何[なに] を 食[た]べました=食べる か 。 | {何 What} {食べました+か did you eat}?
+ミケ> 何[なに] を 食[た]べました=食べる か 。 | {何 What} did (you) {食べました eat}?
 * wait .8
 haiiro sweat
 ハイイロ> … 海[うみ] … 。 | ...{海 The sea}...
@@ -71,10 +71,10 @@ haiiro sweat
 [xn5mharbor mid] The gray cat turns around. Now Mike is the one who looks at the sea.
 haiiro 240 puzzled
 mike 100 plain down,hold hold=xn5mpack,r,130
-?> ハイイロ | ミケ さん は 、 昼[ひる]ごはん を 食[た]べました=食べる か 。 | Have you {食べました had} {昼ごはん lunch}, Mike? | ミケ
+?> ハイイロ | ミケ さん は 、 昼[ひる]ごはん を 食[た]べました=食べる か 。 | {ミケ Mike}, did (you) {食べました eat} {昼ごはん lunch}? | ミケ
 - right | … いいえ 。 まだ です 。 | ...{いいえ No}. {まだ Not yet}.
-- near | … いいえ 。 もう です 。 | ...{いいえ No}. {もう Already}. | 「 いいえ 」 、 「 もう 」 ？ … どっち です か 。 | "{いいえ No}"? "{もう Already}"? ...{どっち Which} {です is} it?
-- wrong | … はい 。 海[うみ] を 食[た]べました=食べる 。 | ...{はい Yes}. I {食べました ate} {海 the sea}. | 海[うみ] は 、 わたし が 食[た]べました=食べる よ 。 | {わたし I'm} the one who {食べました ate} {海 the sea}.
+- near | … いいえ 。 もう です 。 | ...{いいえ No}. {もう Already}. | 「 いいえ 」 、 「 もう 」 ？ … どっち です か 。 | "{いいえ No}," "{もう already}"? ...{どっち Which} {です is} (it)?
+- wrong | … はい 。 海[うみ] を 食[た]べました=食べる 。 | ...{はい Yes}. (I) {食べました ate} {海 the sea}. | 海[うみ] は 、 わたし が 食[た]べました=食べる よ 。 | {わたし I} {食べました ate} {海 the sea}.
 * sound purr
 * wait .4
 * sound purr
@@ -91,31 +91,31 @@ haiiro laugh
 mike 110 plain
 haiiro 200 plain
 + xn5mcap 154 184 110
-ミケ> これ は 、 駅[えき] の 帽子[ぼうし] です ね 。 | {です This is} a {駅 station} {帽子 cap}, isn't {これ it}?
+ミケ> これ は 、 駅[えき] の 帽子[ぼうし] です ね 。 | {これ This} {です is} a {駅 station} {帽子 cap}, isn't it?
 ハイイロ> はい 。 わたし は 、 駅[えき] の 猫[ねこ] でした=です 。 | {はい Yes}. {わたし I} {でした was} the {駅 station} {猫 cat}.
 * mark station
 mike shock
-ミケ> えっ ！ わたし も です ！ | {えっ What}! {わたし+も So am I}!
+ミケ> えっ ！ わたし も です ！ | {えっ What}! {わたし I} {です am}, {も too}!
 haiiro happy
-ハイイロ> 知[し]って=知る います=いる 。 毎日[まいにち] 、 声[こえ] を 聞[き]きます=聞く 。 | {知って+います I know}. I hear your {声 voice} {毎日 every day}.
-ハイイロ> 「 こんにちは ！ 」 … 大[おお]きい 声[こえ] です ね 。 | "{こんにちは Hello}!" ...{です You're} loud, you know.
+ハイイロ> 知[し]って=知る います=いる 。 毎日[まいにち] 、 声[こえ] を 聞[き]きます=聞く 。 | (I) {知って+います know}. (I) {聞きます hear} (your) {声 voice} {毎日 every day}.
+ハイイロ> 「 こんにちは ！ 」 … 大[おお]きい 声[こえ] です ね 。 | "{こんにちは Hello}!" ...(It) {です is} a {大きい loud} {声 voice}.
 mike love
 [xn5mharbor mid] The gray cat looks at the old blue cap for a while.
 + xn5mcap 168 176 130
 haiiro 240 plain
 mike 96 happy
 * wait .6
-ハイイロ> 駅[えき] の ベンチ は 、 まだ 、 あります=ある か 。 | {あります Is} the {駅 station} {ベンチ bench} {まだ still} there?
-ミケ> はい 、 あります=ある 。 いい ベンチ です 。 | {はい Yes}, {です it is}. It's a {いい good} {ベンチ bench}.
-ハイイロ> … そう です か 。 | ...I see.
+ハイイロ> 駅[えき] の ベンチ は 、 まだ 、 あります=ある か 。 | {あります Is} the {駅 station} {ベンチ bench} {まだ still} (there)?
+ミケ> はい 、 あります=ある 。 いい ベンチ です 。 | {はい Yes}, (it) {あります is}. (It) {です is} a {いい good} {ベンチ bench}.
+ハイイロ> … そう です か 。 | ...{そう+です+か I see}.
 * wait .8
 mike puzzled
-ミケ> ハイイロ さん は 、 どうして ここ に います=いる か 。 | {どうして Why} do you live {ここ here}, Haiiro?
+ミケ> ハイイロ さん は 、 どうして ここ に います=いる か 。 | {ハイイロ Haiiro}, {どうして why} {います are} (you) {ここ here}?
 haiiro happy
-ハイイロ> 海[うみ] が 、 好[す]き です 。 とても 静[しず]か です 。 | I {好き+です like} {海 the sea}. {です#2 It's} {とても very} {静か quiet}.
+ハイイロ> 海[うみ] が 、 好[す]き です 。 とても 静[しず]か です 。 | (I) {好き like} {海 the sea}. (It) {です#2 is} {とても very} {静か quiet}.
 * wait .6
 haiiro sad
-ハイイロ> … 昼[ひる] は 、 ちょっと さびしい です 。 | ...{昼 At noon}, {です it's} {ちょっと a little} {さびしい lonely}.
+ハイイロ> … 昼[ひる] は 、 ちょっと さびしい です 。 | ...At {昼 noon} (it) {です is} {ちょっと a little} {さびしい lonely}.
 * mark lonely
 * wait .8
 * wait .8
@@ -123,20 +123,20 @@ haiiro sad
 + xn5mpack 176 186 130
 haiiro 240 plain hold,down
 mike 100 plain
-ハイイロ> 駅[えき] の 仕事[しごと] は 、 大変[たいへん] です 。 だから 、 ミケ さん が 食[た]べて=食べる ください 。 | The station{です 's} {大変 hard} {仕事 work}. {だから So} please, you {食べて+ください eat} it.
-ミケ> だめ です 。 ハイイロ さん が 食[た]べて=食べる ください 。 | {だめ No}. You {食べて+ください eat} it, please.
-ハイイロ> ミケ さん が ！ | You!
-ミケ> ハイイロ さん が ！ | No, you!
+ハイイロ> 駅[えき] の 仕事[しごと] は 、 大変[たいへん] です 。 だから 、 ミケ さん が 食[た]べて=食べる ください 。 | {駅 Station} {仕事 work} {です is} {大変 hard}. {だから So} {ミケ Mike}, {ください please} {食べて eat} (it).
+ミケ> だめ です 。 ハイイロ さん が 食[た]べて=食べる ください 。 | (That) {です is} {だめ no good}. {ハイイロ Haiiro}, {ください please} {食べて eat} (it).
+ハイイロ> ミケ さん が ！ | {ミケ Mike}!
+ミケ> ハイイロ さん が ！ | {ハイイロ Haiiro}!
 * wait .5
-?> ハイイロ | … じゃあ 、 どう します=する か 。 | ...{じゃあ So} what should we {します do}? | ミケ
-- right | 半分[はんぶん] 、 食[た]べましょう=食べる 。 | Let's each {食べましょう eat} {半分 half}.
-- near | 半分[はんぶん] 、 食[た]べました=食べる 。 | We {食べました ate} {半分 half}. | もう ？ … 魚[さかな] は 、 ここ です よ 。 | {もう Already}? ...The {魚 fish} {です is} {ここ right here}.
-- wrong | クロ さん が 食[た]べましょう=食べる 。 | Let's have Kuro {食べましょう eat} it. | クロ さん ？ … あ 。 あそこ に 、 鳥[とり] が います=いる 。 | Kuro? ...{あ Oh}. {います There's} a {鳥 bird} {あそこ over there}.
+?> ハイイロ | … じゃあ 、 どう します=する か 。 | ...{じゃあ Then} {どう what} will (we) {します do}? | ミケ
+- right | 半分[はんぶん] 、 食[た]べましょう=食べる 。 | {食べましょう Let's eat} {半分 half} (each).
+- near | 半分[はんぶん] 、 食[た]べました=食べる 。 | (We) {食べました ate} {半分 half} (each). | もう ？ … 魚[さかな] は 、 ここ です よ 。 | {もう Already}? ...The {魚 fish} {です is} {ここ here}.
+- wrong | クロ さん が 食[た]べましょう=食べる 。 | {クロ Kuro}, {食べましょう let's eat}. | クロ さん ？ … あ 。 あそこ に 、 鳥[とり] が います=いる 。 | {クロ Kuro}? ...{あ Oh}. {います There is} a {鳥 bird} {あそこ over there}.
 &= before
 [xn5mharbor mid] Mike said, "I've already eaten." So did somebody else, when Mike was gone.
 haiiro 180 sad
 + xn5mpack 236 176 120
-ハイイロ> … わたし も 、 もう 食[た]べました=食べる よ 。 | ...{わたし I've} {もう already} {食べました eaten}, {も too}.
+ハイイロ> … わたし も 、 もう 食[た]べました=食べる よ 。 | ...{わたし I} {食べました ate} {もう already}, {も too}.
 &= good | 二人[ふたり] で 、 半分[はんぶん] | Half Each | ましょう means "let's": 食べましょう, "let's eat". まだです is "not yet", and もう食べました is "I've already eaten".
 ^ 「 〜 ましょう 」 は 、 「 一緒[いっしょ] に 」 です 。 「 まだ です 」 は 、 これから です 。
 [xn5mharbor wide] Each cat holds half a fish. They look at each other, and take a bite at the same moment.
@@ -148,7 +148,7 @@ haiiro 204 happy hold,down hold=xn5mfishhalf,l,130
 * sound munch
 * wait .6
 mike cry
-ミケ> … おいしい … ！ | ...It's so {おいしい good}...!
+ミケ> … おいしい … ！ | ...(It's) {おいしい good}...!
 &= oops | 三人[さんにん] で 、 半分[はんぶん] ？ | Half for Three? | ましょう means "let's": 食べましょう, "let's eat". 食べました is already over.
 ^ 「 食[た]べましょう 」 は 、 これから です 。 「 食[た]べました 」 は 、 もう おわり です 。
 [xn5mharbor wide] Kuro has landed right between the two cats. Each of them holds half a fish, and Kuro looks from one half to the other.
@@ -157,8 +157,8 @@ mike 70 puzzled down,hold hold=xn5mfishhalf,r,130
 kuro 160 happy
 haiiro 250 puzzled hold,down hold=xn5mfishhalf,l,130
 * sound cloth
-クロ> わたし も 、 半分[はんぶん] ください ！ | {半分 Half} for {わたし+も me, too}, {ください please}!
-ハイイロ> 半分[はんぶん] は 、 二[ふた]つ です よ 。 | There {です are} only {二つ two} halves, you know.
+クロ> わたし も 、 半分[はんぶん] ください ！ | {半分 Half} for {わたし me}, {も too}, {ください please}!
+ハイイロ> 半分[はんぶん] は 、 二[ふた]つ です よ 。 | {半分 Halves} {です are} {二つ two}.
 &= always
 % 明日[あした] も | Tomorrow, Too
 [xn5mharbor wide cut=fade] Later. Emi has come with a big pot, and everybody has a bowl.
@@ -170,10 +170,10 @@ mike 166 love down,hold hold=xn5mbowl,r,100
 kuro 224 happy hold,down hold=xn5mbowl,l,100
 haiiro 290 happy
 * sound kettle
-エミ> あの 魚[さかな] は 、 もう だめ です 。 古[ふる]い です 。 | {あの That} {魚 fish} {です is} {だめ no good} {もう anymore}. {です#2 It's} {古い old}.
-エミ> これ は 、 新[あたら]しい 魚[さかな] の スープ です 。 どうぞ ！ | {です This is} {スープ soup} with {新しい fresh} {魚 fish}. {どうぞ Here you are}!
-クロ> おいしい です ！ | {です It's} {おいしい delicious}!
-ハイイロ> … 温[あたた]かい です ね 。 | ...{です It's} {温かい nice and warm}.
+エミ> あの 魚[さかな] は 、 もう だめ です 。 古[ふる]い です 。 | {あの That} {魚 fish} {です is} {だめ no good} {もう anymore}. (It) {です#2 is} {古い old}.
+エミ> これ は 、 新[あたら]しい 魚[さかな] の スープ です 。 どうぞ ！ | {これ This} {です is} {スープ soup} of {新しい fresh} {魚 fish}. {どうぞ Here you are}!
+クロ> おいしい です ！ | (It) {です is} {おいしい delicious}!
+ハイイロ> … 温[あたた]かい です ね 。 | ...(It) {です is} {温かい warm}.
 * mark warm
 * wait .8
 [xn5mharbor mid] The gray cat puts the old blue cap on Mike's head. It's much too big.
@@ -186,7 +186,7 @@ mike happy
 * wait .8
 * noise none
 * sound arrive
-ハイイロ> … ミケ さん 。 駅[えき] の 仕事[しごと] は ？ | ...Mike. What about your {仕事 job} at the {駅 station}?
+ハイイロ> … ミケ さん 。 駅[えき] の 仕事[しごと] は ？ | ...{ミケ Mike}. The {駅 station} {仕事 work}?
 mike shock
 * mark job
 * wait .8

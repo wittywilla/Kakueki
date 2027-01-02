@@ -29,7 +29,7 @@
 @ word 五十年[ごじゅうねん] | fifty years
 @ word うれしい | happy, glad
 @ word おいしくない | doesn't taste good
-% わたし の 名前[なまえ] | My Own Name
+% わたし の 名前[なまえ] | My Name
 [xn5office wide] Noon. Aoki holds a green lunchbox. Kuroda and Nishimura come closer.
 * clock 12:00
 * noise office
@@ -38,20 +38,20 @@ aoki 96 puzzled hold,hold hold=xn5obaoki,both
 goro 186 love
 kuroda 262 plain
 * sound school-bell
-西村> 青木[あおき] さん の です ！ おめでとう ございます ！ | {です It's} yours, {青木 Aoki}! {おめでとう Congratulations}!
-青木> でも 、 わたし は 、 この 学校[がっこう] じゃありません=です 。 | {でも But} {わたし I} didn't go to {この this} {学校 school}.
-西村> 中[なか] は 、 何[なん] です か ！ 見[み]て=見る も いい です か ！ | {何 What's} {中 inside}? {見て+も+いい Can I look}?
+西村> 青木[あおき] さん の です ！ おめでとう ございます ！ | (It) {です is} {青木 Aoki's}! {おめでとう+ございます Congratulations}!
+青木> でも 、 わたし は 、 この 学校[がっこう] じゃありません=です 。 | {でも But} {わたし I} {じゃありません am not} (from) {この this} {学校 school}.
+西村> 中[なか] は 、 何[なん] です か ！ 見[み]て=見る も いい です か ！ | {何 What} {です is} {中 inside}? {見て+も+いい May (I) look}?
 kuroda puzzled
-黒田> … じゃあ 、 どうして 名前[なまえ] が あります=ある か 。 | ...{じゃあ Then} {どうして why} {あります is} your {名前 name} on it?
+黒田> … じゃあ 、 どうして 名前[なまえ] が あります=ある か 。 | ...{じゃあ Then} {どうして why} {あります is there} a {名前 name} (on it)?
 * wait .8
 [tabletop close] The green lid, close up. The letters are round and careful. It isn't a child's writing.
 + xn5obaoki 170 140 320
-青木> この 字[じ] … 。 | {この This} {字 writing}... | off
+青木> この 字[じ] … 。 | {この This} {字 handwriting}... | off
 * wait .8
 [tabletop close] The first note, close up. It's the same round, careful hand.
 + xn5obnote 170 98 160
 * sound paper
-青木> メモ の 字[じ] です 。 … 花江[はなえ] さん の 字[じ] です ！ | {です It's} the {字 writing} from the {メモ note}. ...{です#2 It's} {花江 Hanae's}! | off
+青木> メモ の 字[じ] です 。 … 花江[はなえ] さん の 字[じ] です ！ | (It) {です is} the {字 handwriting} from the {メモ note}. ...(It) {です#2 is} {花江 Hanae's} {字#2 handwriting}! | off
 * mark hand
 * wait .8
 [tabletop close] The green lunchbox, open. There are four golden brown pockets of sweet tofu with rice in them.
@@ -59,16 +59,16 @@ kuroda puzzled
 * sound box
 * wait .8
 青木> … いなりずし 。 | ...{いなりずし Sweet tofu rice}. | off
-西村> おいしい です よ ね ！ わたし も 好[す]き です ！ | {です That's} so {おいしい good}! {わたし I} {好き love} it, {も too}! | off
+西村> おいしい です よ ね ！ わたし も 好[す]き です ！ | (It) {です is} {おいしい good}, isn't it! {わたし I} {好き like} (it), {も too}! | off
 * wait .8
 [xn5office mid] Aoki looks up. Kuroda waits with her arms crossed.
 aoki 90 shock
 kuroda 240 puzzled cross,cross
-青木> おばあちゃん の いなりずし が 好[す]き です 。 … でも 、 一人[ひとり] に だけ 話[はな]しました=話す 。 | I {好き love} my {おばあちゃん grandma's}. ...{でも But} I've {だけ only} ever {話しました told} {一人 one person} here.
-?> 黒田 | だれ に 話[はな]しました=話す か 。 | {だれ Who} did you tell? | 青木
-- right | 掃除[そうじ] の 人[ひと] に 話[はな]しました=話す 。 | I {話しました told} the {掃除+の+人 cleaner}.
-- near | 掃除[そうじ] の 人[ひと] が 話[はな]しました=話す 。 | The {掃除+の+人 cleaner} {話しました told} somebody. | その 人[ひと] が ？ … だれ に です か 。 | She did? ...{だれ Who} did she tell?
-- wrong | 掃除[そうじ] を しました=する 。 | I {しました did} some {掃除 cleaning}. | … 掃除[そうじ] の 話[はなし] じゃありません=です よ 。 | ...We {じゃありません aren't} talking about {掃除 cleaning}.
+青木> おばあちゃん の いなりずし が 好[す]き です 。 … でも 、 一人[ひとり] に だけ 話[はな]しました=話す 。 | (I) {好き like} (my) {おばあちゃん grandma's} {いなりずし sweet tofu rice}. ...{でも But} (I) {話しました told} {だけ only} {一人 one person}.
+?> 黒田 | だれ に 話[はな]しました=話す か 。 | {だれ Who} did (you) {話しました tell}? | 青木
+- right | 掃除[そうじ] の 人[ひと] に 話[はな]しました=話す 。 | (I) {話しました told} the {掃除+の+人 cleaner}.
+- near | 掃除[そうじ] の 人[ひと] が 話[はな]しました=話す 。 | The {掃除+の+人 cleaner} {話しました told} (somebody). | その 人[ひと] が ？ … だれ に です か 。 | {その That} {人 person} (did)? ...{だれ Who} {です was} (it) to?
+- wrong | 掃除[そうじ] を しました=する 。 | (I) {しました did} (the) {掃除 cleaning}. | … 掃除[そうじ] の 話[はなし] じゃありません=です よ 。 | ...(It) {じゃありません isn't} {話 talk} about {掃除 cleaning}.
 * wait .5
 * titles
 % 名前[なまえ] | A Name
@@ -77,18 +77,18 @@ kuroda 240 puzzled cross,cross
 aoki 96 plain
 goro 186 shock
 kuroda 270 plain
-西村> じゃあ 、 花江[はなえ] さん は … 掃除[そうじ] の 人[ひと] です か ！ | {じゃあ So} {花江 Hanae} {です is}... the {掃除+の+人 cleaner}?!
+西村> じゃあ 、 花江[はなえ] さん は … 掃除[そうじ] の 人[ひと] です か ！ | {じゃあ Then} {花江 Hanae} {です is}... the {掃除+の+人 cleaner}?!
 * wait .6
 aoki puzzled
-青木> 掃除[そうじ] の 人[ひと] の お名前[なまえ] は ？ | What's the cleaner's {お名前 name}?
+青木> 掃除[そうじ] の 人[ひと] の お名前[なまえ] は ？ | The {掃除+の+人 cleaner's} {お名前 name}?
 * wait 1.2
 goro sad
-西村> … 分[わ]かりません=分かる 。 | ...I {分かりません don't know}.
+西村> … 分[わ]かりません=分かる 。 | ...(I) {分かりません don't know}.
 kuroda sad
-黒田> わたし も … 知[し]りません=知る 。 | {わたし I} {知りません don't know} it, {も either}.
+黒田> わたし も … 知[し]りません=知る 。 | {わたし I} {知りません don't know}, {も either}.
 * wait .8
-西村> 毎日[まいにち] 、 「 こんにちは 」 と 言[い]います=言う 。 でも … 。 | We {言います say} {こんにちは hello} {毎日 every day}. {でも But}...
-青木> だれ も 、 聞[き]きません=聞く でした=です 。 | None of us {聞きません+でした ever asked}.
+西村> 毎日[まいにち] 、 「 こんにちは 」 と 言[い]います=言う 。 でも … 。 | (We) {言います say} "{こんにちは Hello}" {毎日 every day}. {でも But}...
+青木> だれ も 、 聞[き]きません=聞く でした=です 。 | {だれ+も Nobody} {聞きません+でした asked}.
 * mark asked
 * wait 1.4
 [xn5stairs wide time=evening cut=fade] Evening. The cleaner sits alone on the stairs, next to her blue bucket. She takes out one rice ball.
@@ -103,35 +103,35 @@ aoki 60 plain from=left by=walk in=1.4
 hanae happy
 花江> こんばんは 。 | {こんばんは Good evening}.
 * wait .6
-青木> … 晩[ばん] ご飯[はん] は 、 それ だけ です か 。 | ...{です Is} {それ that} all you're having for {ご飯 dinner}?
+青木> … 晩[ばん] ご飯[はん] は 、 それ だけ です か 。 | ...{です Is} {それ that} {だけ all} (your) {晩+ご飯 dinner}?
 * wait 1
 hanae laugh
 * react hanae laugh
 花江> … はい 。 これ だけ です 。 | ...{はい Yes}. {だけ Just} {これ this}.
-青木> ここ に 座[すわ]って=座る も いい です か 。 | {座って+も+いい Can I sit} {ここ here}?
+青木> ここ に 座[すわ]って=座る も いい です か 。 | {座って+も+いい May (I) sit} {ここ here}?
 hanae happy
 花江> どうぞ 。 | {どうぞ Please}.
 [xn5stairs mid time=evening] Aoki holds out the green lunchbox with both hands.
 * clock none
 aoki 90 plain hold,hold hold=xn5obaoki,both
 hanae 246 plain
-青木> あの … お名前[なまえ] は ？ | {あの Um}... what's {お名前 your name}?
+青木> あの … お名前[なまえ] は ？ | {あの Um}... {お名前 your name}?
 * wait 1.4
 hanae shock
 * wait .8
-花江> … 花江[はなえ] です 。 | ...{花江 Hanae}.
+花江> … 花江[はなえ] です 。 | ...(I) {です am} {花江 Hanae}.
 * mark name
 * wait .8
 hanae happy
-花江> 五十年[ごじゅうねん] 、 ここ で 働[はたら]いて=働く います=いる 。 | {働いて+います I've worked} {ここ here} for {五十年 fifty years}.
-花江> 会社[かいしゃ] の 人[ひと] は 、 だれ も 聞[き]きません=聞く でした=です 。 | {だれ+も Nobody} from the {会社 company} {聞きません+でした ever asked}.
+花江> 五十年[ごじゅうねん] 、 ここ で 働[はたら]いて=働く います=いる 。 | (I) {働いて+います have worked} {ここ here} for {五十年 fifty years}.
+花江> 会社[かいしゃ] の 人[ひと] は 、 だれ も 聞[き]きません=聞く でした=です 。 | {だれ+も Nobody} at the {会社 company} {聞きません+でした asked}.
 * wait .8
 * wait .5
-青木> あの 、 これ … とても 、 うれしい です 。 | {あの Um}, {これ this}... It made me {とても really} {うれしい happy}.
-?> 花江 | 青木[あおき] さん 、 だれ と 食[た]べたい=食べる です か 。 | {だれ Who} would you like to eat {と with}, {青木 Aoki}? | 青木
-- right | 花江[はなえ] さん と 食[た]べたい=食べる です 。 | I'd like to eat {と with} you, {花江 Hanae}.
-- near | 花江[はなえ] さん を 食[た]べたい=食べる です 。 | I'd like to eat you, {花江 Hanae}. | わたし を ？ ！ … いなりずし の ほう が 、 おいしい です よ 。 | {わたし Me}?! ...The tofu rice would taste {ほう better}.
-- wrong | 一人[ひとり] で 食[た]べたい=食べる です 。 | I'd like to eat {一人+で alone}. | … メモ を 、 読[よ]みました=読む か 。 | ...Did you {読みました read} my {メモ note}?
+青木> あの 、 これ … とても 、 うれしい です 。 | {あの Um}, {これ this}... (I) {です am} {とても very} {うれしい happy}.
+?> 花江 | 青木[あおき] さん 、 だれ と 食[た]べたい=食べる です か 。 | {青木 Aoki}, {だれ who} do (you) {食べたい want to eat} {と with}? | 青木
+- right | 花江[はなえ] さん と 食[た]べたい=食べる です 。 | (I) {食べたい want to eat} {と with} {花江 Hanae}.
+- near | 花江[はなえ] さん を 食[た]べたい=食べる です 。 | (I) {食べたい want to eat} {花江 Hanae}. | わたし を ？ ！ … いなりずし の ほう が 、 おいしい です よ 。 | {わたし Me}?! ...{いなりずし Sweet tofu rice} {です is} {ほう+が+おいしい tastier}.
+- wrong | 一人[ひとり] で 食[た]べたい=食べる です 。 | (I) {食べたい want to eat} {一人+で alone}. | … メモ を 、 読[よ]みました=読む か 。 | ...Did (you) {読みました read} the {メモ note}?
 &= before
 [xn5officepm wide] The president remembered the woman who made the school lunches. She was called Hanae.
 aoki 110 puzzled
@@ -145,7 +145,7 @@ aoki 110 happy pose=sit g=186 hold,hold
 hanae 220 eat pose=sit g=186 hold,bite hold=chopsticks,r
 * sound munch
 * wait 1
-青木> おいしい です 。 おばあちゃん の いなりずし です 。 | {です It's} {おいしい good}. It tastes like my {おばあちゃん grandma's}.
+青木> おいしい です 。 おばあちゃん の いなりずし です 。 | (It) {です is} {おいしい good}. (It) {です#2 is} (my) {おばあちゃん grandma's} {いなりずし sweet tofu rice}.
 hanae happy
 花江> よかった=いい 。 | {よかった I'm glad}.
 &= oops | わたし は 、 おいしくない です | I Don't Taste Good | と is "with", and を marks what you eat. Hanae laughed so much that she nearly dropped her dinner.
@@ -154,8 +154,8 @@ hanae happy
 + xn5bucket 310 170 120
 hanae 220 laugh belly,belly
 aoki 110 sweat pose=bow
-青木> すみません ！ すみません ！ | {すみません I'm sorry}! I'm so {すみません#2 sorry}!
-花江> いい です よ 。 … ああ 、 お腹[なか] が 痛[いた]い 。 | {です It's} {いい fine}. ...{ああ Oh}, my {お腹 stomach} {痛い hurts}.
+青木> すみません ！ すみません ！ | {すみません I'm sorry}! {すみません#2 I'm sorry}!
+花江> いい です よ 。 … ああ 、 お腹[なか] が 痛[いた]い 。 | (It) {です is} {いい fine}. ...{ああ Oh}, (my) {お腹 stomach} {痛い hurts}.
 * sound char-giggle
 &= always
 % 大[おお]きい 子供[こども] | Big Children
@@ -163,14 +163,14 @@ aoki 110 sweat pose=bow
 * noise crickets
 hanae 236 plain pose=sit g=186
 aoki 120 plain pose=sit g=186
-青木> どうして 、 お弁当[べんとう] を 作[つく]りました=作る か 。 | {どうして Why} did you {作りました make} the {お弁当 lunches}?
-花江> 青木[あおき] さん は 、 毎日[まいにち] 、 一人[ひとり] で おにぎり を 食[た]べて=食べる いました=いる から 。 | {から Because} you {食べて+いました were eating} a {おにぎり rice ball} {一人+で all alone}, {毎日 every day}.
+青木> どうして 、 お弁当[べんとう] を 作[つく]りました=作る か 。 | {どうして Why} did (you) {作りました make} the {お弁当 lunches}?
+花江> 青木[あおき] さん は 、 毎日[まいにち] 、 一人[ひとり] で おにぎり を 食[た]べて=食べる いました=いる から 。 | {から Because} {青木 Aoki}, (you) {食べて+いました were eating} {おにぎり rice balls} {一人+で alone} {毎日 every day}.
 * wait .8
-花江> わたし は 、 ここ で 給食[きゅうしょく] を 作[つく]って=作る いました=いる 。 | {わたし I} {作って+いました used to make} the {給食 school lunches} {ここ here}.
-花江> 学校[がっこう] は 、 もう ありません=ある 。 子供[こども] も 、 いません=いる 。 | The school's gone. So are the {子供 children}.
+花江> わたし は 、 ここ で 給食[きゅうしょく] を 作[つく]って=作る いました=いる 。 | {わたし I} {作って+いました was making} the {給食 school lunches} {ここ here}.
+花江> 学校[がっこう] は 、 もう ありません=ある 。 子供[こども] も 、 いません=いる 。 | The {学校 school} {ありません isn't here} {もう anymore}. The {子供 children} {いません aren't here}, {も either}.
 * wait 1
 hanae happy
-花江> でも 、 大[おお]きい 子供[こども] が 、 一人[ひとり] で 食[た]べて=食べる います=いる 。 | {でも But} there are {大きい big} {子供 children}, {食べて+います eating} {一人+で all alone}.
+花江> でも 、 大[おお]きい 子供[こども] が 、 一人[ひとり] で 食[た]べて=食べる います=いる 。 | {でも But} {大きい big} {子供 children} {います are} {食べて eating} {一人+で alone}.
 aoki cry
 * mark big
 * wait 1
@@ -182,12 +182,12 @@ goro 30 love from=left by=run in=1.2
 * sound running
 黒田> 花江[はなえ] さん ！ | {花江 Hanae}!
 hanae happy
-花江> 黒田[くろだ] さん 。 大[おお]きく=大きい なりました=なる ね 。 | {黒田 Kuroda}. Haven't you {大きく+なりました grown}.
+花江> 黒田[くろだ] さん 。 大[おお]きく=大きい なりました=なる ね 。 | {黒田 Kuroda}. (You) {大きく+なりました have gotten big}.
 kuroda cry
-黒田> 毎日[まいにち] 、 会[あ]って=会う いました=いる 。 でも 、 分[わ]かりません=分かる でした=です 。 | I've {会って+いました seen you} {毎日 every day}. And I {分かりません+でした never knew}.
-花江> わたし も 、 言[い]いません=言う でした=です から 。 | Well, {わたし I} {言いません+でした never told} you.
+黒田> 毎日[まいにち] 、 会[あ]って=会う いました=いる 。 でも 、 分[わ]かりません=分かる でした=です 。 | (We) {会って+いました were meeting} {毎日 every day}. {でも But} (I) {分かりません+でした didn't know}.
+花江> わたし も 、 言[い]いません=言う でした=です から 。 | {から Because} {わたし I} {言いません+でした didn't say} (it), {も either}.
 * wait .8
-花江> 西村[にしむら] さん 。 梅干[うめぼ]し は 、 食[た]べました=食べる か 。 | {西村 Nishimura}. {食べました+か Did you eat} your {梅干し plum}?
+花江> 西村[にしむら] さん 。 梅干[うめぼ]し は 、 食[た]べました=食べる か 。 | {西村 Nishimura}. Did (you) {食べました eat} the {梅干し pickled plum}?
 goro sweat
 西村> … 。 | ...
 aoki laugh
@@ -196,11 +196,11 @@ aoki laugh
 * noise none
 * sound switch-on
 * wait 1
-青木> … こんな に ！ | ...So many! | off
+青木> … こんな に ！ | ...{こんな+に So many}! | off
 西村> これ は 、 みんな の お弁当箱[べんとうばこ] です か ！ | {です Are} {これ these} {みんな everybody's} {お弁当箱 lunchboxes}?! | off
-花江> はい 。 みんな 、 ここ に 忘[わす]れました=忘れる 。 | They {みんな all} {忘れました left} them {ここ here}. | off
+花江> はい 。 みんな 、 ここ に 忘[わす]れました=忘れる 。 | {はい Yes}. {みんな Everybody} {忘れました left} (them) {ここ here}. | off
 * wait .6
-花江> 青木[あおき] さん 。 あした は 、 だれ と 食[た]べます=食べる か 。 | {青木 Aoki}. {だれ Who} will you {食べます eat} {と with} tomorrow? | off
+花江> 青木[あおき] さん 。 あした は 、 だれ と 食[た]べます=食べる か 。 | {青木 Aoki}. {だれ Who} will (you) {食べます eat} {と with} {あした tomorrow}? | off
 * mark boxes
 * wait 1.6
 &= next | 三[みっ]つ の お弁当[べんとう] | Three Lunches
@@ -211,7 +211,7 @@ aoki laugh
 + xn5obsakura 200 146 80
 + xn5obgoro 234 146 80
 aoki 90 sweat
-青木> 三[みっ]つ ？ ！ … お昼[ひる] は 、 一時間[いちじかん] です よ ！ | {三つ Three}?! ...I only get {一時間 an hour} for {お昼 lunch}!
+青木> 三[みっ]つ ？ ！ … お昼[ひる] は 、 一時間[いちじかん] です よ ！ | {三つ Three}?! ...{お昼 Lunch} {です is} {一時間 one hour}!
 ? お弁当[べんとう] を 作[つく]った=作る 人[ひと] は 、 だれ です か 。 | 花江[はなえ] さん です 。 | 社長[しゃちょう] です 。 | 青木[あおき] さん の おばあちゃん です 。
 = name | Hanae is the cleaner now. She used to make the school lunches, in this same building. | Who made the lunches?
 ^ 掃除[そうじ] の 人[ひと] の 名前[なまえ] は 、 花江[はなえ] さん です 。 前[まえ] は 、 給食[きゅうしょく] の 人[ひと] でした 。

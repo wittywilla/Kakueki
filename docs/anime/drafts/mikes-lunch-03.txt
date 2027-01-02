@@ -33,16 +33,16 @@
 emi 236 puzzled
 mike 100 sad g=176 down,hold hold=wallet,r,120
 * wait .5
-ミケ> … お金[かね] が 、 ありません=ある 。 | ...I {ありません don't have} {お金 any money}.
+ミケ> … お金[かね] が 、 ありません=ある 。 | ...(I) {ありません don't have} (any) {お金 money}.
 エミ> あら 。 | Oh, dear.
 * wait .5
 mike plain down,down hold=none
-ミケ> エミ さん 。 わたし は 、 ここ で 働[はたら]きます=働く ！ | Emi. {わたし I'll} {働きます work} {ここ here}!
+ミケ> エミ さん 。 わたし は 、 ここ で 働[はたら]きます=働く ！ | {エミ Emi}. {わたし I} will {働きます work} {ここ here}!
 emi shock
-エミ> ミケ さん が ？ | You, Mike?
-ミケ> はい 。 魚[さかな] を 、 一匹[いっぴき] ください 。 | {はい Yes}. And then, {一匹 one} {魚 fish}, {ください please}.
+エミ> ミケ さん が ？ | {ミケ Mike} (will)?
+ミケ> はい 。 魚[さかな] を 、 一匹[いっぴき] ください 。 | {はい Yes}. {一匹 One} {魚 fish}, {ください please}.
 emi laugh
-エミ> いい です よ ！ じゃあ 、 今日[きょう] は 、 魚[さかな]屋[や] さん です ね 。 | {いい All right}! {じゃあ Then} {今日+は today}, you work at the {魚屋 fish shop}.
+エミ> いい です よ ！ じゃあ 、 今日[きょう] は 、 魚[さかな]屋[や] さん です ね 。 | (It) {です is} {いい fine}! {じゃあ Then} {今日 today} (you) {です#2 are} the {魚屋 fish seller}.
 * titles
 % いらっしゃいませ ！ | Welcome!
 [xn5mshop wide] Mike wears a small apron, and stands on the wooden box. There are six fish on the counter.
@@ -50,17 +50,17 @@ emi 200 happy under=1
 + xn5mcounter6 200 168 100 back
 + xn5mcrate 76 192 100
 mike 76 proud g=166 wear=apron down,wave
-エミ> 魚[さかな] は 、 六匹[ろっぴき] です 。 | There {です are} {六匹 six} {魚 fish}.
+エミ> 魚[さかな] は 、 六匹[ろっぴき] です 。 | The {魚 fish} {です are} {六匹 six}.
 ミケ> はい ！ 六匹[ろっぴき] ！ | {はい Yes}! {六匹 Six}!
 * wait .4
-エミ> お客[きゃく]さん に 、 「 いらっしゃいませ 」 と 言[い]います=言う 。 | We {言います say} "{いらっしゃいませ irasshaimase}" to {お客さん customers}.
+エミ> お客[きゃく]さん に 、 「 いらっしゃいませ 」 と 言[い]います=言う 。 | To {お客さん customers} (we) {言います say} "{いらっしゃいませ irasshaimase}."
 mike puzzled
 ミケ> いらっしゃ … にゃ ？ | Irassha... nya?
 emi laugh
 エミ> 「 いらっしゃいませ 」 。 | "{いらっしゃいませ Irasshaimase}."
 mike proud
 ミケ> いらっしゃいませ にゃ ！ | {いらっしゃいませ Irasshaimase}-nya!
-エミ> … はい 。 とても 、 いい です 。 | ...{はい Yes}. {です That's} {とても very} {いい good}.
+エミ> … はい 。 とても 、 いい です 。 | ...{はい Yes}. (It) {です is} {とても very} {いい good}.
 mike love
 * sound ding
 [xn5mshop wide] The man in glasses is back. He looks at the cat in the apron for a long time.
@@ -69,21 +69,21 @@ emi 200 happy under=1
 + xn5mcrate 76 192 100
 mike 76 happy g=166 wear=apron
 shigeru 308 puzzled
-しげる> … 猫[ねこ] です か 。 | ...{です Is} that a {猫 cat}?
-ミケ> いいえ 。 魚[さかな]屋[や] です 。 | {いいえ No}. I work here.
+しげる> … 猫[ねこ] です か 。 | ...{です Is} (it) a {猫 cat}?
+ミケ> いいえ 。 魚[さかな]屋[や] です 。 | {いいえ No}. (I) {です am} the {魚屋 fish seller}.
 * mark fishmonger
-しげる> 猫[ねこ] の 魚[さかな]屋[や] … 。 | A {猫 cat} who sells fish...
+しげる> 猫[ねこ] の 魚[さかな]屋[や] … 。 | A {猫 cat} {魚屋 fish seller}...
 * wait .4
-?> しげる | おいしい 魚[さかな] は 、 どれ です か 。 | {どれ Which} {魚 fish} {です is} the {おいしい good} one? | ミケ
-- right | 全部[ぜんぶ] 、 おいしい です 。 | {です They're} {全部 all} {おいしい good}.
-- near | 全部[ぜんぶ] 、 おいしかった=おいしい です 。 | They {おいしかった were} {全部 all} good. | 「 おいしかった=おいしい 」 ？ … もう 、 食[た]べました=食べる か ！ | "{おいしかった Were}"? ...Have you {もう already} {食べました eaten} them?!
-- wrong | わたし が 、 おいしい です 。 | {わたし I'm} the {おいしい good} one. | 猫[ねこ] は 、 食[た]べません=食べる よ ！ | I {食べません don't eat} cats!
+?> しげる | おいしい 魚[さかな] は 、 どれ です か 。 | {どれ Which one} {です is} the {おいしい good} {魚 fish}? | ミケ
+- right | 全部[ぜんぶ] 、 おいしい です 。 | {全部 All} (of them) {です are} {おいしい good}.
+- near | 全部[ぜんぶ] 、 おいしかった=おいしい です 。 | {全部 All} (of them) {おいしかった were good}. | 「 おいしかった=おいしい 」 ？ … もう 、 食[た]べました=食べる か ！ | "{おいしかった Were good}"? ...Did (you) {食べました eat} (them) {もう already}?!
+- wrong | わたし が 、 おいしい です 。 | {わたし I} {です am} {おいしい good}. | 猫[ねこ] は 、 食[た]べません=食べる よ ！ | (I) {食べません don't eat} {猫 cats}!
 * wait .3
 shigeru happy
-しげる> じゃあ 、 五匹[ごひき] ください 。 いくら です か 。 | {じゃあ Then} {五匹 five}, {ください please}. {いくら How much} {です is} that?
+しげる> じゃあ 、 五匹[ごひき] ください 。 いくら です か 。 | {じゃあ Then} {五匹 five}, {ください please}. {いくら How much} {です is} (it)?
 mike shock
-ミケ> 五匹[ごひき] … 。 五百円[ごひゃくえん] です … 。 | {五匹 Five}... {です That's} {五百円 500 yen}...
-しげる> はい 、 どうぞ 。 また 明日[あした] ！ | {どうぞ Here you are}. See you {明日 tomorrow}!
+ミケ> 五匹[ごひき] … 。 五百円[ごひゃくえん] です … 。 | {五匹 Five}... (It) {です is} {五百円 500 yen}...
+しげる> はい 、 どうぞ 。 また 明日[あした] ！ | {はい Yes}, {どうぞ here you are}. {また+明日 See you tomorrow}!
 * sound coin-drop
 * hide six
 + xn5mcounter1 200 168 100 back
@@ -96,9 +96,9 @@ emi 250 happy under=1
 + xn5mcounter1 250 232 130 back
 mike 110 sweat g=176 wear=apron hold,hold hold=xn5mtag,c,150
 ミケ> あと 、 一匹[いっぴき] … 。 | {一匹 One} {あと left}...
-エミ> ここ は 、 一時[いちじ] まで です よ 。 | We're open {一時+まで until one}.
+エミ> ここ は 、 一時[いちじ] まで です よ 。 | {ここ This place} {です is} (open) {まで until} {一時 one o'clock}.
 ミケ> 今[いま] 、 何時[なんじ] です か 。 | {何時 What time} {です is} it {今 now}?
-エミ> 十二時[じゅうにじ] 五十分[ごじゅっぷん] です 。 | {です It's} {十二時+五十分 ten to one}.
+エミ> 十二時[じゅうにじ] 五十分[ごじゅっぷん] です 。 | (It) {です is} {十二時 twelve} {五十分 fifty}.
 mike dizzy
 * sound heartbeat
 * wait .6
@@ -109,7 +109,7 @@ emi 200 plain under=1
 mike 76 shock g=166 wear=apron
 kuro 306 proud hold,down hold=xn5mcoin,l,130 from=right by=hop in=.8
 * sound cloth
-クロ> 百円[ひゃくえん] です ！ 今日[きょう] は 、 あります=ある ！ | {百円 100 yen}! {今日+は Today}, {あります I've got} it!
+クロ> 百円[ひゃくえん] です ！ 今日[きょう] は 、 あります=ある ！ | (It) {です is} {百円 100 yen}! {今日 Today} (I) {あります have} (it)!
 * mark coin
 * wait .6
 ミケ> … い … いらっしゃいませ … 。 | ...W-{いらっしゃいませ welcome}...
@@ -117,25 +117,25 @@ kuro 306 proud hold,down hold=xn5mcoin,l,130 from=right by=hop in=.8
 mike 120 sweat g=176 wear=apron down,cheek
 emi 196 plain
 kuro 284 proud
-ミケ> クロ さん 。 今日[きょう] の 魚[さかな] は 、 とても 小[ちい]さい です 。 | Kuro. {今日+の Today's} {魚 fish} {です is} {とても very} {小さい small}.
-クロ> 小[ちい]さい 魚[さかな] 、 好[す]き です ！ | I {好き+です like} {小さい small} {魚 fish}!
-ミケ> … とても 、 高[たか]い です 。 | ...{です It's} {とても very} {高い expensive}.
+ミケ> クロ さん 。 今日[きょう] の 魚[さかな] は 、 とても 小[ちい]さい です 。 | {クロ Kuro}. {今日+の Today's} {魚 fish} {です is} {とても very} {小さい small}.
+クロ> 小[ちい]さい 魚[さかな] 、 好[す]き です ！ | (I) {好き like} {小さい small} {魚 fish}!
+ミケ> … とても 、 高[たか]い です 。 | ...(It) {です is} {とても very} {高い expensive}.
 emi puzzled
-エミ> 百円[ひゃくえん] です よ 。 | {です It's} {百円 100 yen}.
-ミケ> … とても 、 魚[さかな] です 。 | ...{です It's} {とても very}... fishy.
+エミ> 百円[ひゃくえん] です よ 。 | (It) {です is} {百円 100 yen}.
+ミケ> … とても 、 魚[さかな] です 。 | ...(It) {です is} {とても very} {魚 fish}.
 kuro puzzled
-クロ> … 魚[さかな] です よ ね 。 | ...Well, {です it's} a {魚 fish}.
+クロ> … 魚[さかな] です よ ね 。 | ...(It) {です is} a {魚 fish}, isn't it?
 * sound char-giggle
-?> クロ | ミケ さん 。 わたし は 、 何[なに] を 買[か]います=買う か 。 | Mike. {何 What} am {わたし I} going to {買います buy}? | ミケ
-- right | … 魚[さかな] を 買[か]います=買う 。 | ...You're going to {買います buy} a {魚 fish}.
-- near | … 魚[さかな] が 買[か]います=買う 。 | ...The {魚 fish} is going to {買います buy} it. | 魚[さかな] が ？ … 魚[さかな] は 、 お金[かね] が ありません=ある 。 | The {魚 fish}? ...{魚#2 Fish} {ありません don't have} {お金 any money}.
-- wrong | … 何[なに] も 買[か]いません=買う ！ | ...You aren't going to buy {何+も anything}! | ミケ さん 、 魚[さかな]屋[や] です よ ね ？ | You do work here, don't you?
+?> クロ | ミケ さん 。 わたし は 、 何[なに] を 買[か]います=買う か 。 | {ミケ Mike}. {何 What} will {わたし I} {買います buy}? | ミケ
+- right | … 魚[さかな] を 買[か]います=買う 。 | ...(You) will {買います buy} a {魚 fish}.
+- near | … 魚[さかな] が 買[か]います=買う 。 | ...The {魚 fish} will {買います buy} (it). | 魚[さかな] が ？ … 魚[さかな] は 、 お金[かね] が ありません=ある 。 | The {魚 fish} (will)? ...{魚#2 Fish} {ありません don't have} {お金 money}.
+- wrong | … 何[なに] も 買[か]いません=買う ！ | ...(You) {買いません won't buy} {何+も anything}! | ミケ さん 、 魚[さかな]屋[や] です よ ね ？ | {ミケ Mike}, (you) {です are} the {魚屋 fish seller}, right?
 &= before
 [xn5mharbor wide] Mike left a fish by the old boat. A gray cat came out, and Kuro saw everything.
 + xn5mboatup 244 190 100 back
 kuro 46 shock
 haiiro 200 plain
-ハイイロ> … また 、 魚[さかな] です か 。 | ...{魚 Fish} {また again}?
+ハイイロ> … また 、 魚[さかな] です か 。 | ...{です Is} (it) {魚 fish} {また again}?
 &= good | クロ の 百円[ひゃくえん] | Kuro's Coin | を goes with what you buy: 魚を買います. With い-adjectives, "was" is かった: おいしかった, "it was good".
 ^ 買[か]う 物[もの] は 、 「 を 」 です 。 「 おいしい 」 は 今[いま] 、 「 おいしかった 」 は 前[まえ] です 。
 [xn5mshop wide] Kuro holds the fish out to Mike with one wing.
@@ -144,9 +144,9 @@ emi 200 love under=1
 + xn5mcrate 76 192 100
 mike 76 shock g=166 wear=apron
 kuro 250 happy hold,down hold=xn5mfish,l,130
-クロ> はい 、 どうぞ 。 お友達[ともだち] に 。 | {どうぞ Here you are}. It's for your {お友達 friend}.
+クロ> はい 、 どうぞ 。 お友達[ともだち] に 。 | {はい Yes}, {どうぞ here you are}. For (your) {お友達 friend}.
 mike cry
-ミケ> … クロ さん … ！ | ...Kuro...!
+ミケ> … クロ さん … ！ | ...{クロ Kuro}...!
 &= oops | 魚[さかな] は 、 買[か]いません=買う | The Fish Isn't Buying | を goes with what you buy: 魚を買います. With い-adjectives, "was" is かった: おいしかった, "it was good".
 ^ 買[か]う 人[ひと] は 、 「 が 」 です 。 買[か]う 物[もの] は 、 「 を 」 です 。
 [xn5mshop wide] Kuro has put the coin in front of the fish, and waits. Mike and Emi wait, too.
@@ -157,10 +157,10 @@ emi 200 puzzled under=1
 mike 76 puzzled g=166 wear=apron
 kuro 306 plain
 * wait 1
-クロ> … 買[か]いません=買う ね 。 | ...It isn't {買いません buying} anything.
+クロ> … 買[か]いません=買う ね 。 | ...(It) {買いません won't buy} (it).
 * wait .5
 kuro happy
-クロ> じゃあ 、 わたし が 買[か]います=買う 。 … はい 、 お友達[ともだち] に 。 | {じゃあ Then} {わたし I'll} {買います buy} it. ...Here, it's for your {お友達 friend}.
+クロ> じゃあ 、 わたし が 買[か]います=買う 。 … はい 、 お友達[ともだち] に 。 | {じゃあ Then} {わたし I} will {買います buy} (it). ...{はい Here}, for (your) {お友達 friend}.
 &= always
 % お腹[なか] が いっぱい | I'm Full
 [xn5mharbor wide cut=wipe] Past one. The gray cat sits by the old boat, in an old blue cap. Mike has brought the fish.
@@ -169,22 +169,22 @@ kuro happy
 haiiro 210 plain
 + xn5mcap 210 128 90
 mike 110 happy down,hold hold=xn5mpack,r,120 from=left by=walk in=1.4
-ミケ> ハイイロ さん 、 昼[ひる]ごはん です ！ | Haiiro, {です it's} {昼ごはん lunch}!
-ハイイロ> ありがとう 。 今日[きょう] は 、 遅[おそ]い です ね 。 | {ありがとう Thank you}. {です You're} {遅い late} {今日+は today}.
+ミケ> ハイイロ さん 、 昼[ひる]ごはん です ！ | {ハイイロ Haiiro}, (it) {です is} {昼ごはん lunch}!
+ハイイロ> ありがとう 。 今日[きょう] は 、 遅[おそ]い です ね 。 | {ありがとう Thank you}. (You) {です are} {遅い late} {今日 today}.
 mike proud
-ミケ> 仕事[しごと] でした=です ！ 魚[さかな]屋[や] です 。 | {でした I was} at {仕事 work}! At the {魚屋 fish shop}.
-ハイイロ> 猫[ねこ] の 魚[さかな]屋[や] … 。 いい です ね 。 | A {猫 cat} at a {魚屋 fish shop}... {です That's} {いい nice}.
-ハイイロ> ミケ さん は ？ 昼[ひる]ごはん は ？ | And you, Mike? What about your {昼ごはん lunch}?
+ミケ> 仕事[しごと] でした=です ！ 魚[さかな]屋[や] です 。 | (It) {でした was} {仕事 work}! (I) {です am} the {魚屋 fish seller}.
+ハイイロ> 猫[ねこ] の 魚[さかな]屋[や] … 。 いい です ね 。 | A {猫 cat} {魚屋 fish seller}... (That) {です is} {いい nice}.
+ハイイロ> ミケ さん は ？ 昼[ひる]ごはん は ？ | And {ミケ Mike}? (Your) {昼ごはん lunch}?
 mike happy
-ミケ> わたし は 、 もう 食[た]べました=食べる 。 | {わたし I've} {もう already} {食べました eaten}.
+ミケ> わたし は 、 もう 食[た]べました=食べる 。 | {わたし I} {食べました ate} {もう already}.
 * mark ate
 * wait .8
 haiiro puzzled
-ハイイロ> … そう です か 。 | ...I see.
+ハイイロ> … そう です か 。 | ...{そう+です+か I see}.
 * sound purr
 * wait .6
 mike sweat
-ミケ> … 海[うみ] の 音[おと] です 。 | ...{です That's} the sound of {海 the sea}.
+ミケ> … 海[うみ] の 音[おと] です 。 | ...(It) {です is} the {音 sound} of {海 the sea}.
 mike offL by=run in=1
 * wait .8
 [xn5mharbor mid] The gray cat is alone with the packet, and doesn't open it.
@@ -193,7 +193,7 @@ haiiro 180 sad
 + xn5mcap 180 72 120
 + xn5mpack 236 176 120
 * wait .8
-ハイイロ> … わたし も 、 もう 食[た]べました=食べる よ 。 | ...{わたし I've} {もう already} {食べました eaten}, {も too}.
+ハイイロ> … わたし も 、 もう 食[た]べました=食べる よ 。 | ...{わたし I} {食べました ate} {もう already}, {も too}.
 * mark me
 * sound purr
 * wait 1.4
@@ -206,7 +206,7 @@ haiiro 180 sad
 + xn5mpack 174 186 100
 + xn5mpack 216 186 100
 mike 40 shock
-ミケ> … 全部[ぜんぶ] 、 あります=ある 。 | ...They're {全部 all} here.
+ミケ> … 全部[ぜんぶ] 、 あります=ある 。 | ...(They) {あります are} {全部 all} (here).
 ? ミケ は 、 どうして 働[はたら]きます=働く か 。 | お金[かね] が ありません=ある から 。 | 猫[ねこ] が 好[す]き です から 。 | クロ が 働[はたら]きます=働く から 。
 = fishmonger | The purse was empty. So Mike worked for a fish. | Why does Mike work at the shop?
 ^ お金[かね] が ありません 。 でも 、 魚[さかな] が 一匹[いっぴき] ほしい です 。 だから 、 働[はたら]きます 。

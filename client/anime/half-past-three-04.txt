@@ -43,7 +43,7 @@ clerk 296 dizzy wear=blanket feet=slippers from=right by=walk in=1.8
 * camera shake
 * wait .5
 clerk tired
-つとむ> 仕事[しごと] … 。 五時[ごじ] に 、 仕事[しごと] … 。 | {仕事 Work}... I have {仕事#2 work} at {五時 five}...
+つとむ> 仕事[しごと] … 。 五時[ごじ] に 、 仕事[しごと] … 。 | {仕事 Work}... At {五時 five o'clock}, {仕事#2 work}...
 * sound robot-beep
 ! ピピピ
 [tabletop close] A thermometer, close up.
@@ -57,8 +57,8 @@ clerk tired
 + xn5glow 170 152 100 back
 + xn5table 170 196 100
 clerk 278 dizzy wear=blanket feet=slippers pose=sit
-つとむ> 頭[あたま] が 痛[いた]い です … 。 | My {頭 head} {痛い hurts}...
-つとむ> 寒[さむ]い です … 。 なつみ さん … 。 | {です I'm} {寒い cold}... {なつみ Natsumi}... | whisper
+つとむ> 頭[あたま] が 痛[いた]い です … 。 | (My) {頭 head} {痛い hurts}...
+つとむ> 寒[さむ]い です … 。 なつみ さん … 。 | (I) {です am} {寒い cold}... {なつみ Natsumi}... | whisper
 clerk sleepy
 * sound thump
 ! バタン
@@ -89,9 +89,9 @@ clerk 278 sleepy wear=blanket feet=slippers pose=sit
 * wait .6
 [tabletop close] One note, close up, in thin violet letters that shake a little.
 + xn5noteok 170 100 190 turn=-4
-あおい> 「 大丈夫[だいじょうぶ] です か 。 」 | "{です Are} you {大丈夫 all right}?" | write
+あおい> 「 大丈夫[だいじょうぶ] です か 。 」 | "{です Are} (you) {大丈夫 all right}?" | write
 * wait .8
-あおい> … 読[よ]みません=読む ね 。 | ...He isn't reading them. | off
+あおい> … 読[よ]みません=読む ね 。 | ...(Tsutomu) {読みません doesn't read} (them). | off
 [xn5dining wide] The door in the middle stays where it is. Then, very slowly, a violet blanket in two odd socks comes up to the table.
 * clock 15:50
 * noise none
@@ -107,13 +107,13 @@ clerk 278 sleepy wear=blanket feet=slippers pose=sit
 * sound squeak
 * move who 48 194 in=3
 * wait .8
-あおい> … 熱[あつ]い です 。 とても 熱[あつ]い です 。 | ...{です He's} {熱い hot}. {です#2 He's} {とても very} {熱い#2 hot}.
+あおい> … 熱[あつ]い です 。 とても 熱[あつ]い です 。 | ...(It) {です is} {熱い hot}. (It) {です#2 is} {とても very} {熱い#2 hot}.
 * wait .6
-あおい> なつみ さん の 仕事[しごと] は 、 パン屋[や] … 。 | {なつみ Natsumi} works at the {パン屋 bakery}...
+あおい> なつみ さん の 仕事[しごと] は 、 パン屋[や] … 。 | {なつみ Natsumi's} {仕事 work}... the {パン屋 bakery}...
 * wait .8
 * hide tel
 * sound beep
-あおい> … 電話[でんわ] は 、 こわい です 。 | ...Telephones {です are} {こわい scary}. | whisper
+あおい> … 電話[でんわ] は 、 こわい です 。 | ...{電話 Telephones} {です are} {こわい scary}. | whisper
 * sound heartbeat
 * wait 1
 % もしもし | Hello?
@@ -126,16 +126,16 @@ jii 110 plain wear=apron
 ! リリリ
 * wait .8
 jii happy hold=phone,r down,ear
-やまだ> はい 、 やまだ の パン屋[や] です 。 | {はい Hello}, Yamada{です 's} {パン屋 bakery}.
+やまだ> はい 、 やまだ の パン屋[や] です 。 | {はい Hello}, (this) {です is} {やまだ Yamada's} {パン屋 bakery}.
 * wait 1.6
 jii puzzled
 やまだ> … もしもし ？ | ...{もしもし Hello}?
 あおい> … あの 。 | ...{あの Um}. | phone
-やまだ> はい 。 どう しました=する か 。 | {はい Yes}? What's the matter?
-?> やまだ | つとむ さん ？ つとむ さん が 、 どう しました=する か 。 | {つとむ Tsutomu}? What about {つとむ#2 Tsutomu}? | あおい | phone
-- right | つとむ さん は 、 病気[びょうき] です 。 | {つとむ Tsutomu} {です is} {病気 ill}.
-- near | つとむ さん は 、 病院[びょういん] です 。 | {つとむ Tsutomu} {です is} a {病院 hospital}. | 病院[びょういん] ？ 病院[びょういん] に います=いる か 。 病気[びょうき] です か 。 | The {病院 hospital}? {です Is} he in the {病院#2 hospital}, or {います is} he {病気 ill}?
-- wrong | つとむ さん は 、 元気[げんき] です 。 | {つとむ Tsutomu} {です is} very {元気 well}. | 元気[げんき] ！ いい です ね ！ パン を 食[た]べます=食べる か 。 | {元気 Well}! How {いい nice}! Does he want some {パン bread}?
+やまだ> はい 。 どう しました=する か 。 | {はい Yes}. {どう+しました+か What's the matter}?
+?> やまだ | つとむ さん ？ つとむ さん が 、 どう しました=する か 。 | {つとむ Tsutomu}? {どう What} {しました happened} to {つとむ#2 Tsutomu}? | あおい | phone
+- right | つとむ さん は 、 病気[びょうき] です 。 | {つとむ Tsutomu} {です is} {病気 sick}.
+- near | つとむ さん は 、 病院[びょういん] です 。 | {つとむ Tsutomu} {です is} a {病院 hospital}. | 病院[びょういん] ？ 病院[びょういん] に います=いる か 。 病気[びょうき] です か 。 | A {病院 hospital}? {います Is} (he) in the {病院#2 hospital}? {です Is} (he) {病気 sick}?
+- wrong | つとむ さん は 、 元気[げんき] です 。 | {つとむ Tsutomu} {です is} {元気 well}. | 元気[げんき] ！ いい です ね ！ パン を 食[た]べます=食べる か 。 | {元気 Well}! (That) {です is} {いい good}! Will (he) {食べます eat} (some) {パン bread}?
 jii plain
 * wait .4
 [xn5dining wide] The violet blanket holds the telephone with both hands, somewhere inside. Tsutomu is asleep at the table.
@@ -150,21 +150,21 @@ clerk 278 sleepy wear=blanket feet=slippers pose=sit
 + xn5slipc 196 170 100
 + xn5blanket 48 194 100
 + phone 66 96 42
-やまだ> 熱[ねつ] は 、 あります=ある か 。 | Does he {あります have} a {熱 fever}? | phone
-あおい> … はい 。 とても 、 高[たか]い です 。 | ...{はい Yes}. {です It's} {とても very} {高い high}.
+やまだ> 熱[ねつ] は 、 あります=ある か 。 | {あります Is there} a {熱 fever}? | phone
+あおい> … はい 。 とても 、 高[たか]い です 。 | ...{はい Yes}. (It) {です is} {とても very} {高い high}.
 * wait .5
 [xn5bakery wide] The bakery. Yamada has a pencil in one hand now, and the telephone in the other.
 * noise kitchen
 + xn5worktop 130 198 88
 jii 110 plain wear=apron hold=phone,r;redpencil,l down,ear
-?> やまだ | 熱[ねつ] は 、 何度[なんど] です か 。 | How high {です is} the {熱 fever}? | あおい | phone
-- right | 三十八度[さんじゅうはちど] です 。 | {です It's} {三十八度 thirty-eight degrees}.
-- near | 三十八分[さんじゅうはっぷん] です 。 | {です It's} {三十八分 thirty-eight minutes}. | 「 分[ふん] 」 は 、 時間[じかん] です 。 何度[なんど] です か 。 | Minutes {です are} for {時間 time}. {何度 How many degrees}?
-- wrong | 八十三度[はちじゅうさんど] です 。 | {です It's} {八十三度 eighty-three} degrees. | 八十三度[はちじゅうさんど] ？ ！ お茶[ちゃ] です か ！ | {八十三度 Eighty-three}?! {です Is} he a pot of {お茶 tea}?!
+?> やまだ | 熱[ねつ] は 、 何度[なんど] です か 。 | {何度 How many degrees} {です is} the {熱 fever}? | あおい | phone
+- right | 三十八度[さんじゅうはちど] です 。 | (It) {です is} {三十八度 thirty-eight degrees}.
+- near | 三十八分[さんじゅうはっぷん] です 。 | (It) {です is} {三十八分 thirty-eight minutes}. | 「 分[ふん] 」 は 、 時間[じかん] です 。 何度[なんど] です か 。 | "{分 Minutes}" {です are} {時間 time}. {何度 How many degrees} {です#2 is} (it)?
+- wrong | 八十三度[はちじゅうさんど] です 。 | (It) {です is} {八十三度 eighty-three degrees}. | 八十三度[はちじゅうさんど] ？ ！ お茶[ちゃ] です か ！ | {八十三度 Eighty-three degrees}?! {です Is} (it) {お茶 tea}?!
 * wait .5
-やまだ> 分[わ]かりました=分かる 。 なつみ さん が 、 帰[かえ]ります=帰る 。 | {分かりました I understand}. {なつみ Natsumi's} on her way {帰ります home}.
+やまだ> 分[わ]かりました=分かる 。 なつみ さん が 、 帰[かえ]ります=帰る 。 | {分かりました I understand}. {なつみ Natsumi} will {帰ります go home}.
 あおい> … ありがとう 、 ございます 。 | ...Thank... you. | phone
-やまだ> お名前[なまえ] は ？ | And {お名前 your name}?
+やまだ> お名前[なまえ] は ？ | {お名前 Your name}?
 * wait .6
 * sound beep
 * wait .5
@@ -177,12 +177,12 @@ jii 110 plain wear=apron hold=phone,r;redpencil,l down,ear
 + xn5worktop 130 198 88
 jii 110 happy wear=apron hold=phone,r down,ear
 mei 250 sweat wear=apron
-なつみ> やまだ さん 、 だれ です か 。 | Mr. {やまだ Yamada}, {だれ who} {です is} it?
-やまだ> 小[ちい]さい 声[こえ] です 。 でも 、 とても いい 電話[でんわ] です 。 | {です It's} a {小さい small} {声 voice}. {でも But} {です#2 it's} a {とても very} {いい good} {電話 call}.
+なつみ> やまだ さん 、 だれ です か 。 | {やまだ Yamada}, {だれ who} {です is} (it)?
+やまだ> 小[ちい]さい 声[こえ] です 。 でも 、 とても いい 電話[でんわ] です 。 | (It) {です is} a {小さい small} {声 voice}. {でも But} (it) {です#2 is} a {とても very} {いい good} {電話 call}.
 * wait .4
 mei offR by=run
 * sound running
-&= oops | 大[おお]きい 氷[こおり] | A Lot of Ice | 病気 is ill, 病院 is a hospital and 元気 is well. 38 is 三十八, and 83 is 八十三. Help came anyway, and there was plenty of it.
+&= oops | 大[おお]きい 氷[こおり] | A Lot of Ice | 病気 is sick, 病院 is a hospital and 元気 is well. 38 is 三十八, and 83 is 八十三. Help came anyway, and there was plenty of it.
 ^ 「 病気[びょうき] 」 、 「 病院[びょういん] 」 、 「 元気[げんき] 」 は 、 ちがいます 。 三十八[さんじゅうはち] と 八十三[はちじゅうさん] も 、 ちがいます 。
 [xn5bakery wide missed=1] The bakery, a moment later. Yamada has filled a big tray with bread, and looks very pleased.
 * clock 15:56
@@ -190,8 +190,8 @@ mei offR by=run
 + xn5worktop 130 198 88
 mei 262 puzzled wear=apron
 jii 110 happy wear=apron hold=xn5tray,both
-やまだ> なつみ さん 、 つとむ さん は 元気[げんき] です ！ パン を どうぞ ！ | {なつみ Natsumi}, {つとむ Tsutomu} {です is} very {元気 well}! Take him some {パン bread}!
-なつみ> … えっ ？ 声[こえ] は 、 元気[げんき] でした=です か 。 | ...{えっ What}? Did the {声 voice} sound {元気 well}?
+やまだ> なつみ さん 、 つとむ さん は 元気[げんき] です ！ パン を どうぞ ！ | {なつみ Natsumi}, {つとむ Tsutomu} {です is} {元気 well}! {どうぞ Here}, (take) {パン bread}!
+なつみ> … えっ ？ 声[こえ] は 、 元気[げんき] でした=です か 。 | ...{えっ What}? {でした Was} the {声 voice} {元気 well}?
 jii puzzled
 やまだ> … いいえ 。 | ...{いいえ No}.
 mei shock
@@ -202,8 +202,8 @@ jii 110 sweat wear=apron
 + xn5worktop 130 198 88
 + xn5ice 132 138 84
 mei 270 shock wear=apron
-やまだ> 八十三度[はちじゅうさんど] です ！ 氷[こおり] です ！ | {八十三度 Eighty-three} degrees! {氷 Ice}!
-なつみ> … お茶[ちゃ] です か ？ | ...{です Is} this about {お茶 tea}?
+やまだ> 八十三度[はちじゅうさんど] です ！ 氷[こおり] です ！ | (It) {です is} {八十三度 eighty-three degrees}! {氷 Ice}!
+なつみ> … お茶[ちゃ] です か ？ | ...{です Is} (it) {お茶 tea}?
 &= always
 % だれ の 電話[でんわ] ？ | Who Called?
 [xn5dining wide cut=wipe] Early evening. Natsumi runs in, and puts a pot of rice porridge on the table. Tsutomu is awake, under his blanket.
@@ -217,24 +217,24 @@ mei 270 shock wear=apron
 + xn5slipc 196 170 100
 clerk 278 tired wear=blanket feet=slippers pose=sit
 mei 60 sweat wear=apron feet=slippers from=left by=run
-なつみ> ただいま ！ つとむ さん 、 大丈夫[だいじょうぶ] です か 。 | {ただいま I'm home}! {つとむ Tsutomu}, {です are} you {大丈夫 all right}?
+なつみ> ただいま ！ つとむ さん 、 大丈夫[だいじょうぶ] です か 。 | {ただいま I'm home}! {つとむ Tsutomu}, {です are} (you) {大丈夫 all right}?
 mei plain
 * sound put-down
 + xn5okayu 206 120 84
-なつみ> おかゆ です 。 … パン じゃ ありません 。 | {です It's} {おかゆ rice porridge}. ...It {じゃ+ありません isn't} {パン bread}.
+なつみ> おかゆ です 。 … パン じゃ ありません 。 | (It) {です is} {おかゆ rice porridge}. ...(It) {じゃ+ありません isn't} {パン bread}.
 clerk love
 つとむ> ご飯[はん] … ！ | {ご飯 Rice}...!
-なつみ> 熱[あつ]い です よ 。 | {です It's} {熱い hot}, be careful.
-つとむ> … おいしい です 。 とても 、 おいしい です 。 | ...{です It's} {おいしい good}. {です#2 It's} {とても really} {おいしい#2 good}.
+なつみ> 熱[あつ]い です よ 。 | (It) {です is} {熱い hot}!
+つとむ> … おいしい です 。 とても 、 おいしい です 。 | ...(It) {です is} {おいしい good}. (It) {です#2 is} {とても very} {おいしい#2 good}.
 * wait .8
 [xn5dining mid] Tsutomu looks up at Natsumi, puzzled, from under the blanket.
 mei 92 happy wear=apron
 clerk 250 puzzled wear=blanket
-つとむ> なつみ さん 、 どうして 、 ここ に います=いる か 。 仕事[しごと] は ？ | {なつみ Natsumi}, {どうして why} {います are} you {ここ here}? What about {仕事 work}?
+つとむ> なつみ さん 、 どうして 、 ここ に います=いる か 。 仕事[しごと] は ？ | {なつみ Natsumi}, {どうして why} {います are} (you) {ここ here}? And {仕事 work}?
 mei plain
-なつみ> 電話[でんわ] です 。 つとむ さん の 電話[でんわ] … ？ | There was a {電話 call}. Wasn't it you?
+なつみ> 電話[でんわ] です 。 つとむ さん の 電話[でんわ] … ？ | A {電話 call}. {つとむ Tsutomu's} {電話#2 call}...?
 clerk shock
-つとむ> いいえ 。 わたし は 、 寝[ね]て=寝る いました=いる 。 | {いいえ No}. {わたし I} {寝て+いました was asleep}.
+つとむ> いいえ 。 わたし は 、 寝[ね]て=寝る いました=いる 。 | {いいえ No}. {わたし I} {いました was} {寝て asleep}.
 * wait 1
 [xn5dining wide] They both turn to the door in the middle. On the floor there are three notes that nobody has read.
 + xn5table 330 192 100 back
@@ -246,7 +246,7 @@ mei 70 shock wear=apron feet=slippers face=1
 clerk 272 shock wear=blanket feet=slippers face=-1
 * wait 1
 mei cry
-なつみ> あおい さん … 電話[でんわ] を 、 しました=する か 。 | {あおい Aoi}... {しました did} you make a {電話 phone} call?
+なつみ> あおい さん … 電話[でんわ] を 、 しました=する か 。 | {あおい Aoi}... did (you) {しました make} the {電話 phone} call?
 * wait 1.2
 * sound knock
 ! コン
@@ -263,14 +263,14 @@ clerk cry
 + xn5worktop 130 198 88
 jii 110 plain wear=apron hold=phone,r
 * wait .8
-やまだ> なつみ さん 、 つとむ さん … 三人[さんにん] の 家[いえ] です ね 。 | {なつみ Natsumi}, {つとむ Tsutomu}... So {です it's} a {家 home} for {三人 three}.
+やまだ> なつみ さん 、 つとむ さん … 三人[さんにん] の 家[いえ] です ね 。 | {なつみ Natsumi}, {つとむ Tsutomu}... (It) {です is} a {家 home} for {三人 three people}, isn't it?
 * wait .8
 jii puzzled
-やまだ> 小[ちい]さい 声[こえ] … 。 「 あの 」 … 。 | That {小さい small} {声 voice}... "{あの Um}"...
+やまだ> 小[ちい]さい 声[こえ] … 。 「 あの 」 … 。 | A {小さい small} {声 voice}... "{あの Um}"...
 * wait 1
 jii shock
 * react jii surprised
-やまだ> … チョコパン の 、 あおい さん ？ ！ | ...{あおい Aoi}, with the {チョコパン chocolate bread}?!
+やまだ> … チョコパン の 、 あおい さん ？ ！ | ...{あおい Aoi}, of the {チョコパン chocolate bread}?!
 * mark choco
 * wait 1
 &= next | だれ か の 絵[え] | Somebody's Drawing
@@ -278,8 +278,8 @@ jii shock
 * clock none
 + xn5sketch 150 100 160
 + redpencil 280 120 110
-あおい> だめ です ！ 見[み]ません=見る ！ | {だめ No}! {見ません Don't look}! | off
-なつみ> えっ ？ … これ は 、 わたし ？ | {えっ What}? ...Is {これ this} {わたし me}? | off
+あおい> だめ です ！ 見[み]ません=見る ！ | {だめ No}! (You) {見ません don't look}! | off
+なつみ> えっ ？ … これ は 、 わたし ？ | {えっ What}? ...{これ This}... {わたし me}? | off
 &= before
 [xn5dining wide] Three people live here. One of them cleans, cooks and writes notes, and is never seen.
 * noise none
@@ -289,9 +289,9 @@ jii shock
 mei 46 happy wear=apron feet=slippers
 clerk 296 happy wear=uniform feet=slippers
 なつみ> あおい さん の カレー は 、 おいしい です 。 | {あおい Aoi's} {カレー curry} {です is} {おいしい delicious}.
-つとむ> でも 、 からい です 。 | {でも But} {です it's} {からい hot}.
-なつみ> あおい さん は 、 いつも メモ です ね 。 | {です It's} always notes with {あおい Aoi}, isn't it?
-つとむ> はい 。 話[はな]しません=話す 。 | {はい Yes}. They {話しません don't talk}.
+つとむ> でも 、 からい です 。 | {でも But} (it) {です is} {からい spicy}.
+なつみ> あおい さん は 、 いつも メモ です ね 。 | {あおい Aoi} {です is} {いつも always} {メモ notes}, right?
+つとむ> はい 。 話[はな]しません=話す 。 | {はい Yes}. (They) {話しません don't talk}.
 ? あおい さん は 、 メモ を 三[みっ]つ 書[か]きました=書く 。 つとむ さん は 、 読[よ]みました=読む か 。 | いいえ 、 寝[ね]て=寝る いました=いる 。 | はい 、 三[みっ]つ 読[よ]みました=読む 。 | はい 、 一[ひと]つ 読[よ]みました=読む 。
 = notes | Tsutomu was asleep at the table, and the notes stayed on the floor. That's why Aoi had to call. | Aoi wrote three notes. Did Tsutomu read them?
 ^ つとむ さん は 、 寝[ね]て いました 。 だから 、 あおい さん は 電話[でんわ] を しました 。

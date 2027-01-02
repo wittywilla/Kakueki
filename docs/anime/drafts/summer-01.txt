@@ -42,28 +42,28 @@ rikusummer 150 yawn
 yuzusummer 220 sleepy
 leosummer 290 yawn
 * wait .6
-あかり> 遅[おそ]い ！ 三時間[さんじかん] 、 待[ま]った=待つ よ ！ | You're {遅い late}! I've {待った been waiting} for {三時間 three hours}!
+あかり> 遅[おそ]い ！ 三時間[さんじかん] 、 待[ま]った=待つ よ ！ | (You're) {遅い late}! (I) {待った waited} {三時間 three hours}!
 rikusummer sweat
-りく> ごめん 。 寝[ね]て=寝る いた=いる 。 | {ごめん Sorry}. I {寝て+いた was asleep}.
+りく> ごめん 。 寝[ね]て=寝る いた=いる 。 | {ごめん Sorry}. (I) {いた was} {寝て asleep}.
 leosummer sweat
 レオ> わたし も 。 | {わたし Me}, {も too}.
 yuzusummer puzzled
 ゆず> … 日[ひ]の出[で] は 、 何時[なんじ] だった=だ ？ | ...{何時 What time} {だった was} the {日の出 sunrise}?
 akarisummer angry out,down
-あかり> 五時[ごじ] 十二分[じゅうにふん] ！ もう 、 終[お]わった=終わる よ ！ | {十二分 Twelve past} {五時 five}! It's {終わった over}!
+あかり> 五時[ごじ] 十二分[じゅうにふん] ！ もう 、 終[お]わった=終わる よ ！ | {五時 Five} {十二分 twelve}! (It) is {もう already} {終わった over}!
 leosummer puzzled
-レオ> 太陽[たいよう] は 、 早[はや]い ね 。 | {太陽 The sun} gets up {早い early}.
+レオ> 太陽[たいよう] は 、 早[はや]い ね 。 | {太陽 The sun} (is) {早い early}.
 * sound sad-sting
 * wait .6
 [park mid] Akari takes a piece of paper out, and holds it up in front of her.
 * clock none
 akarisummer 170 angry down,hold hold=xn5spage,r,150
 * sound paper
-あかり> 今日[きょう] は 、 八月三十一日[はちがつさんじゅういちにち] 。 夏休[なつやす]み は 、 あと 一日[いちにち] ！ | It's {八月三十一日 August 31}. We've got {一日 one day} of {夏休み vacation} {あと left}!
+あかり> 今日[きょう] は 、 八月三十一日[はちがつさんじゅういちにち] 。 夏休[なつやす]み は 、 あと 一日[いちにち] ！ | {今日 Today} (is) {八月三十一日 August 31}. {夏休み Summer vacation} (has) {一日 one day} {あと left}!
 [tabletop close] The list, close up. There are ten things to do in the summer vacation, and nothing has a ring around it.
 + xn5slist0 170 100 124
-あかり> 十個[じゅっこ] の 中[なか] で 、 いくつ した=する ？ | {いくつ How many} of the {十個 ten} have we {した done}? | off
-レオ> 流[なが]しそうめん は ？ | What about the {流しそうめん noodle slide}? | off
+あかり> 十個[じゅっこ] の 中[なか] で 、 いくつ した=する ？ | {いくつ How many} of the {十個 ten} did (we) {した do}? | off
+レオ> 流[なが]しそうめん は ？ | The {流しそうめん noodle slide}? | off
 りく> まだ 。 | {まだ Not yet}. | off
 レオ> スイカ は ？ | The {スイカ watermelon}? | off
 りく> まだ 。 | {まだ Not yet}. | off
@@ -76,37 +76,37 @@ akarisummer 50 angry
 rikusummer 150 sweat
 yuzusummer 220 sweat
 leosummer 290 sweat
-りく> 七月[しちがつ] は 、 雨[あめ] だった=だ から … 。 | Well, it {雨 rained} in {七月 July}...
+りく> 七月[しちがつ] は 、 雨[あめ] だった=だ から … 。 | {から Because} {七月 July} {だった was} {雨 rainy}...
 yuzusummer plain
-ゆず> 八月[はちがつ] は 、 暑[あつ]かった=暑い から 。 | And it was {暑かった hot} in {八月 August}.
+ゆず> 八月[はちがつ] は 、 暑[あつ]かった=暑い から 。 | {から Because} {八月 August} {暑かった was hot}.
 leosummer smug
-レオ> 昨日[きのう] は 、 眠[ねむ]かった=眠い から 。 | And {昨日 yesterday}, I was {眠かった sleepy}.
+レオ> 昨日[きのう] は 、 眠[ねむ]かった=眠い から 。 | {から Because} {昨日 yesterday} (I) {眠かった was sleepy}.
 akarisummer shock
 * wait .6
 akarisummer proud up,down
 * react akarisummer hop
-あかり> じゃあ 、 今日[きょう] 、 全部[ぜんぶ] する ！ | {じゃあ Then} we're {する doing} them {全部 all} {今日 today}!
+あかり> じゃあ 、 今日[きょう] 、 全部[ぜんぶ] する ！ | {じゃあ Then} (we'll) {する do} (them) {全部 all} {今日 today}!
 rikusummer shock
 yuzusummer shock
 leosummer shock
 * react rikusummer surprised
-りく> 十個[じゅっこ] ？ ！ | All {十個 ten}?!
+りく> 十個[じゅっこ] ？ ！ | {十個 Ten}?!
 yuzusummer plain
-ゆず> 一[ひと]つ 、 一時間[いちじかん] 。 … 十時間[じゅうじかん] 。 | {一時間 An hour} each. ...That's {十時間 ten hours}.
+ゆず> 一[ひと]つ 、 一時間[いちじかん] 。 … 十時間[じゅうじかん] 。 | {一つ One} (is) {一時間 one hour}. ...{十時間 Ten hours}.
 akarisummer happy
-あかり> ほら 、 できる ！ | {ほら See}? We {できる can do} it!
+あかり> ほら 、 できる ！ | {ほら See}? (We) {できる can do} (it)!
 * titles
 % 太陽[たいよう] は 、 もう 上[うえ] だ | The Sun's Already Up
 [park mid] Akari points at the first line of the list. Riku scratches his head.
 * clock 8:00
 akarisummer 96 plain hold,down hold=xn5spage,l,150
 rikusummer 244 sweat
-?> あかり | りく は 、 日[ひ]の出[で] を 見[み]た=見る ？ | Did you {見た see} the {日の出 sunrise}, {りく Riku}? | りく
-- right | ううん 、 まだ 見[み]て=見る いない=いる 。 | {ううん No}, I {まだ still} {見て+いない haven't seen} it.
-- near | ううん 、 もう 見[み]て=見る いない=いる 。 | {ううん No}, I'm {見て+いない not watching} it {もう anymore}. | もう ？ … じゃあ 、 前[まえ] は 、 見[み]て=見る いた=いる の ？ | {もう Anymore}? ...{じゃあ So} you {見て+いた were watching} it {前 before}?
-- wrong | うん 、 今[いま] 、 見[み]て=見る いる 。 | {うん Yeah}, {見て+いる I'm watching} it {今 now}. | 今[いま] ？ ！ 太陽[たいよう] は 、 もう あそこ だ よ ！ | {今 Now}?! {太陽 The sun's} {もう all the way} {あそこ up there}!
+?> あかり | りく は 、 日[ひ]の出[で] を 見[み]た=見る ？ | {りく Riku}, did (you) {見た see} the {日の出 sunrise}? | りく
+- right | ううん 、 まだ 見[み]て=見る いない=いる 。 | {ううん No}, (I) {見て+いない haven't seen} (it) {まだ yet}.
+- near | ううん 、 もう 見[み]て=見る いない=いる 。 | {ううん No}, (I) {いない am not} {見て watching} (it) {もう anymore}. | もう ？ … じゃあ 、 前[まえ] は 、 見[み]て=見る いた=いる の ？ | {もう Anymore}? ...{じゃあ Then} {いた were} (you) {見て watching} (it) {前 before}?
+- wrong | うん 、 今[いま] 、 見[み]て=見る いる 。 | {うん Yeah}, (I) {いる am} {見て watching} (it) {今 now}. | 今[いま] ？ ！ 太陽[たいよう] は 、 もう あそこ だ よ ！ | {今 Now}?! {太陽 The sun} {だ is} {もう already} {あそこ over there}!
 akarisummer sad
-あかり> … 明日[あした] は 、 だめ 。 明日[あした] は 、 夏休[なつやす]み じゃない 。 | ...{明日 Tomorrow's} {だめ no good}. {明日#2 Tomorrow} {じゃない isn't} {夏休み summer vacation}.
+あかり> … 明日[あした] は 、 だめ 。 明日[あした] は 、 夏休[なつやす]み じゃない 。 | ...{明日 Tomorrow} (is) {だめ no good}. {明日#2 Tomorrow} {じゃない isn't} {夏休み summer vacation}.
 * mark tomorrow
 * wait .8
 [park wide] Nobody speaks. Then Yuzu looks up from a book.
@@ -115,19 +115,19 @@ rikusummer 130 sad
 leosummer 290 sad
 yuzusummer 216 plain hold,hold hold=book,r,70
 * wait .8
-ゆず> … 太陽[たいよう] は 、 今[いま] 、 どこ か で 出[で]て=出る いる よ 。 | ...{太陽 The sun's} {出て+いる coming up} {どこ+か+で somewhere} {今 right now}.
+ゆず> … 太陽[たいよう] は 、 今[いま] 、 どこ か で 出[で]て=出る いる よ 。 | ...{太陽 The sun} {いる is} {出て coming up} {どこ+か somewhere} {今 now}.
 akarisummer puzzled
 あかり> え ？ | {え Huh}?
-ゆず> ここ は 、 八時[はちじ] 。 でも 、 バンコク は 、 六時[ろくじ] 。 | It's {八時 eight} {ここ here}. {でも But} in {バンコク Bangkok}, it's {六時 six}.
+ゆず> ここ は 、 八時[はちじ] 。 でも 、 バンコク は 、 六時[ろくじ] 。 | {ここ Here}, (it's) {八時 eight o'clock}. {でも But} {バンコク Bangkok} (is) {六時 six o'clock}.
 * wait .8
 rikusummer shock
 * react rikusummer surprised
-りく> … お姉[ねえ]ちゃん ！ | ...My {お姉ちゃん sister}!
+りく> … お姉[ねえ]ちゃん ！ | ...(My) {お姉ちゃん big sister}!
 leosummer puzzled
-レオ> お姉[ねえ]ちゃん は 、 太陽[たいよう] じゃない よ 。 | Your {お姉ちゃん sister} {じゃない isn't} {太陽 the sun}.
+レオ> お姉[ねえ]ちゃん は 、 太陽[たいよう] じゃない よ 。 | (Your) {お姉ちゃん big sister} {じゃない isn't} {太陽 the sun}.
 rikusummer proud
-りく> お姉[ねえ]ちゃん は 、 バンコク に いる ！ | My sister{いる 's} in {バンコク Bangkok}!
-ゆず> 電話[でんわ] を して=する ！ | {電話 Call} her!
+りく> お姉[ねえ]ちゃん は 、 バンコク に いる ！ | (My) {お姉ちゃん big sister} {いる is} in {バンコク Bangkok}!
+ゆず> 電話[でんわ] を して=する ！ | {電話+を+して Call} (her)!
 akarisummer love
 * sound sparkle
 % もしもし 、 バンコク ？ | Hello, Bangkok?
@@ -138,16 +138,16 @@ akarisummer 60 happy
 yuzusummer 280 happy
 * sound phone-ring
 * wait 1.2
-なお> … もしもし … 。 今[いま] 、 六時[ろくじ] だ よ … 。 | ...{もしもし Hello}...? {だ It's} {六時 six} in the morning... | phone
+なお> … もしもし … 。 今[いま] 、 六時[ろくじ] だ よ … 。 | ...{もしもし Hello}... (It) {だ is} {六時 six o'clock} {今 now}... | phone
 rikusummer sweat
-りく> お姉[ねえ]ちゃん 、 お願[ねが]い ！ 日[ひ]の出[で] が 見[み]たい=見る ！ | {お願い Please}, {お姉ちゃん Nao}! We {見たい want to see} the {日の出 sunrise}!
-あかり> おはよう ございます ！ あかり です ！ | {おはよう+ございます Good morning}! {です It's} {あかり Akari}!
+りく> お姉[ねえ]ちゃん 、 お願[ねが]い ！ 日[ひ]の出[で] が 見[み]たい=見る ！ | {お姉ちゃん Big sister}, {お願い please}! (We) {見たい want to see} the {日の出 sunrise}!
+あかり> おはよう ございます ！ あかり です ！ | {おはよう+ございます Good morning}! (I) {です am} {あかり Akari}!
 なお> … 日[ひ]の出[で] ？ | ...The {日の出 sunrise}? | phone
-なお> いい けど 、 どう する ？ | {いい All right}, {けど but} {どう+する what do I do}? | phone
-?> りく | お姉[ねえ]ちゃん に 、 何[なん] と 言[い]う ？ | {何 What} do I {言う say} to her? | あかり
+なお> いい けど 、 どう する ？ | (It's) {いい fine}, {けど but} {どう what} do (I) {する do}? | phone
+?> りく | お姉[ねえ]ちゃん に 、 何[なん] と 言[い]う ？ | {何 What} do (I) {言う say} to (my) {お姉ちゃん big sister}? | あかり
 - right | 窓[まど] を 開[あ]けて=開ける 、 外[そと] を 見[み]せて=見せる ！ | {開けて Open} the {窓 window}, and {見せて show us} {外 outside}!
-- near | 窓[まど] を 閉[し]めて=閉める 、 外[そと] を 見[み]せて=見せる ！ | {閉めて Close} the {窓 window}, and {見せて show us} {外 outside}! | 閉[し]める の ？ … カーテン しか 見[み]えない=見える よ 。 | {閉める Close} it? ...{しか All} you'll see is the {カーテン curtain}.
-- wrong | もう 少[すこ]し 寝[ね]て=寝る いて=いる ！ | {寝て Sleep} {もう+少し a little} longer! | 寝[ね]る の ？ ！ … お姉[ねえ]ちゃん 、 寝[ね]ないで=寝る ！ | {寝る Sleep}?! ...{お姉ちゃん Nao}, {寝ないで don't go to sleep}!
+- near | 窓[まど] を 閉[し]めて=閉める 、 外[そと] を 見[み]せて=見せる ！ | {閉めて Close} the {窓 window}, and {見せて show us} {外 outside}! | 閉[し]める の ？ … カーテン しか 見[み]えない=見える よ 。 | {閉める Close} (it)? ...(You) {見えない can see} {しか only} the {カーテン curtain}.
+- wrong | もう 少[すこ]し 寝[ね]て=寝る いて=いる ！ | {寝て+いて Stay asleep} {もう+少し a little longer}! | 寝[ね]る の ？ ！ … お姉[ねえ]ちゃん 、 寝[ね]ないで=寝る ！ | {寝る Sleep}?! ...{お姉ちゃん Big sister}, {寝ないで don't go to sleep}!
 &= good | バンコク の 日[ひ]の出[で] | Sunrise in Bangkok | まだ means "still, not yet", and もう means "already". The sun was already up here, but not everywhere.
 ^ 「 まだ 見[み]て いない 」 は 、 これから 見[み]ます 。 「 もう 見[み]た 」 は 、 終[お]わりました 。
 [tabletop close] The phone, close up. Behind the towers of a faraway city, the sky is pink and gold, and the sun is just coming up.
@@ -156,7 +156,7 @@ rikusummer sweat
 * wait 1.6
 あかり> … わあ 。 | ...{わあ Wow}. | off
 * wait .8
-ゆず> きれい … 。 | It's {きれい beautiful}... | off
+ゆず> きれい … 。 | (It's) {きれい beautiful}... | off
 レオ> おはよう 、 太陽[たいよう] ！ | {おはよう Good morning}, {太陽 sun}! | off
 * wait .8
 &= oops | 壁[かべ] の 日[ひ]の出[で] | Sunrise on a Wall | まだ means "still, not yet", and もう means "already". Nao was still half asleep, and opened the wrong window.
@@ -164,10 +164,10 @@ rikusummer sweat
 [tabletop close] The phone, close up. There's a brick wall on it, very near, with a little golden light in one corner.
 + xn5swall 170 100 170
 * wait 1.2
-りく> … お姉[ねえ]ちゃん 。 これ は 、 壁[かべ] だ よ 。 | ...{お姉ちゃん Nao}. {だ That's} a {壁 wall}. | off
-なお> 右[みぎ] を 見[み]て=見る 。 ちょっと 、 明[あか]るい でしょう ？ | {見て Look} on {右 the right}. See, it's {ちょっと a bit} {明るい bright}? | phone
+りく> … お姉[ねえ]ちゃん 。 これ は 、 壁[かべ] だ よ 。 | ...{お姉ちゃん Big sister}. {これ This} {だ is} a {壁 wall}. | off
+なお> 右[みぎ] を 見[み]て=見る 。 ちょっと 、 明[あか]るい でしょう ？ | {見て Look} to {右 the right}. (It's) {ちょっと a bit} {明るい bright}, {でしょう right}? | phone
 * wait .8
-あかり> … 見[み]えた=見える ！ 日[ひ]の出[で] ！ | ...I {見えた saw} it! The {日の出 sunrise}! | off
+あかり> … 見[み]えた=見える ！ 日[ひ]の出[で] ！ | ...(I) {見えた can see} (it)! The {日の出 sunrise}! | off
 &= always
 % 十番[じゅうばん] | Number Ten
 [tabletop close cut=wipe] The list. There's a red ring around number one.
@@ -176,9 +176,9 @@ rikusummer sweat
 * sound write
 あかり> 一番[いちばん] 、 終[お]わり ！ | {一番 Number one}, {終わり done}! | off
 * wait .6
-ゆず> … ねえ 。 十番[じゅうばん] は 、 何[なに] ？ | ...{ねえ Hey}. {何 What's} {十番 number ten}? | off
+ゆず> … ねえ 。 十番[じゅうばん] は 、 何[なに] ？ | ...{ねえ Hey}. {何 What} (is) {十番 number ten}? | off
 * wait .6
-レオ> 「 言[い]う 」 ？ … 何[なに] を ？ | "{言う Say} it"? ...Say {何 what}? | off
+レオ> 「 言[い]う 」 ？ … 何[なに] を ？ | "{言う Say}"? ...(Say) {何 what}? | off
 * mark ten
 * wait 1
 [park wide] They all look at each other. Akari looks at the ground.
@@ -187,9 +187,9 @@ akarisummer 50 plain hold=xn5spage,r,110
 rikusummer 140 puzzled
 yuzusummer 214 puzzled
 leosummer 290 puzzled
-りく> だれ が 書[か]いた=書く ？ わたし じゃない よ 。 | {だれ Who} {書いた wrote} that? It {じゃない wasn't} {わたし me}.
-レオ> わたし も 、 書[か]いて=書く いない=いる 。 | {わたし I} {書いて+いない didn't write} it, {も either}.
-りく> 緑[みどり] の ペン … 。 あかり の ペン は 、 緑[みどり] だ よ ね 。 | A {緑 green} {ペン pen}... {あかり Akari}, isn't yours {緑#2 green}?
+りく> だれ が 書[か]いた=書く ？ わたし じゃない よ 。 | {だれ Who} {書いた wrote} (it)? (It) {じゃない isn't} {わたし me}.
+レオ> わたし も 、 書[か]いて=書く いない=いる 。 | {わたし I} {書いて+いない didn't write} (it), {も either}.
+りく> 緑[みどり] の ペン … 。 あかり の ペン は 、 緑[みどり] だ よ ね 。 | A {緑 green} {ペン pen}... {あかり Akari's} {ペン#2 pen} {だ is} {緑#2 green}, right?
 * wait .8
 akarisummer sweat
 * wait .6
@@ -207,7 +207,7 @@ yuzusummer plain
 + xn5sslide 190 192 90
 + xn5snoodle 276 150 120
 leosummer 312 shock
-レオ> 速[はや]い ！ 速[はや]い よ ！ | It's too {速い fast}! It's too {速い#2 fast}!
+レオ> 速[はや]い ！ 速[はや]い よ ！ | (It's) {速い fast}! (It's) {速い#2 fast}!
 ? 四人[よにん] は 、 夏休[なつやす]み の 十個[じゅっこ] を 、 いくつ しました=する か 。 今日[きょう] の 朝[あさ] の こと です 。 | ゼロ です 。 | 一[ひと]つ です 。 | 十個[じゅっこ] です 。
 = zero | Yuzu says ゼロ. It rained, it was hot, and Leo was sleepy. That's why they have to do it all today. | This morning, how many of the ten had they done?
 ^ 七月[しちがつ] は 雨[あめ] で 、 八月[はちがつ] は 暑[あつ]かった です 。 だから 、 ゼロ です 。

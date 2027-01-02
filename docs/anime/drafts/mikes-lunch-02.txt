@@ -32,16 +32,16 @@
 mike 90 happy down,hold hold=xn5mpack,r,120 from=left by=walk in=1.4
 kuro 210 smug from=right by=hop in=.8
 * sound cloth
-クロ> ミケ さん ！ こんにちは ！ | Mike! {こんにちは Hello}!
+クロ> ミケ さん ！ こんにちは ！ | {ミケ Mike}! {こんにちは Hello}!
 mike shock
 * wait .4
 mike sweat down,up hold=book,r,110
 ミケ> … こんにちは 。 | ...{こんにちは Hello}.
-クロ> それ は 、 何[なん] です か 。 | {何 What's} {それ that}?
-ミケ> … 本[ほん] です 。 | ...{です It's} a {本 book}.
+クロ> それ は 、 何[なん] です か 。 | {何 What} {です is} {それ that}?
+ミケ> … 本[ほん] です 。 | ...(It) {です is} a {本 book}.
 kuro puzzled
-クロ> 本[ほん] … 。 魚[さかな] の におい です ね 。 | A {本 book}... It {におい smells like} {魚 fish}.
-ミケ> … 魚[さかな] の 本[ほん] です 。 | ...{です It's} a {本 book} about {魚 fish}.
+クロ> 本[ほん] … 。 魚[さかな] の におい です ね 。 | A {本 book}... (It) {です is} the {におい smell} of {魚 fish}, isn't it?
+ミケ> … 魚[さかな] の 本[ほん] です 。 | ...(It) {です is} a {本 book} about {魚 fish}.
 * mark book
 * sound char-giggle
 * wait .6
@@ -50,46 +50,46 @@ kuro puzzled
 [xn5mharbor mid] Kuro walks around Mike with narrow eyes. Mike turns, too, and keeps the book in front.
 mike 200 sweat hold,down hold=book,l,120
 kuro 80 smug
-クロ> だれ の 本[ほん] です か 。 | {だれ+の Whose} {本 book} {です is} it?
-ミケ> わたし の 本[ほん] です 。 | {です It's} {わたし+の my} {本 book}.
-クロ> じゃあ 、 猫[ねこ] の 本[ほん] です ね 。 | {じゃあ Then} {です it's} a {猫+の cat's} {本 book}.
-ミケ> … はい 。 猫[ねこ] の 、 魚[さかな] の 本[ほん] です 。 | ...{はい Yes}. {です It's} a {猫+の cat's} {本 book} about {魚 fish}.
+クロ> だれ の 本[ほん] です か 。 | {だれ+の Whose} {本 book} {です is} (it)?
+ミケ> わたし の 本[ほん] です 。 | (It) {です is} {わたし+の my} {本 book}.
+クロ> じゃあ 、 猫[ねこ] の 本[ほん] です ね 。 | {じゃあ Then} (it) {です is} a {猫+の cat's} {本 book}, right?
+ミケ> … はい 。 猫[ねこ] の 、 魚[さかな] の 本[ほん] です 。 | ...{はい Yes}. (It) {です is} a {猫+の cat's} {本 book} about {魚 fish}.
 kuro puzzled
 クロ> 猫[ねこ] の 、 魚[さかな] の 、 本[ほん] … 。 | A {猫+の cat's}... {魚 fish}... {本 book}...
 kuro smug
-クロ> おもしろい です か 。 | {です Is} it {おもしろい interesting}?
-ミケ> はい 。 とても 、 おもしろい です 。 | {はい Yes}. {です It's} {とても very} {おもしろい interesting}.
-クロ> じゃあ 、 読[よ]んで=読む ください ！ | {じゃあ Then} {読んで+ください read it to me}!
+クロ> おもしろい です か 。 | {です Is} (it) {おもしろい interesting}?
+ミケ> はい 。 とても 、 おもしろい です 。 | {はい Yes}. (It) {です is} {とても very} {おもしろい interesting}.
+クロ> じゃあ 、 読[よ]んで=読む ください ！ | {じゃあ Then} {ください please} {読んで read} (it)!
 mike shock
 * wait .6
-ミケ> … 魚[さかな] が … います=いる 。 | ...{います There's}... a {魚 fish}.
+ミケ> … 魚[さかな] が … います=いる 。 | ...{います There is}... a {魚 fish}.
 クロ> はい 。 | {はい Yes}?
 ミケ> … おわり 。 | ...{おわり The end}.
 * mark end
 kuro shock
-クロ> みじかい です ね ！ | {です That's} {みじかい short}!
+クロ> みじかい です ね ！ | (It) {です is} {みじかい short}!
 * react kuro surprised
 [xn5mharbor wide] There's a wooden box on the sea wall. Mike is behind it, with two ears over the top. Kuro looks at the box.
 * noise waves
 mike 210 sweat
 + xn5mcrate 210 192 150
 kuro 100 smug
-クロ> … 箱[はこ] さん 、 こんにちは 。 | ...{こんにちは Hello}, {箱 box}.
+クロ> … 箱[はこ] さん 、 こんにちは 。 | ...{箱 Box}, {こんにちは hello}.
 ミケ> … こんにちは 。 | ...{こんにちは Hello}.
 クロ> あなた は 、 箱[はこ] です か 。 | {です Are} {あなた you} a {箱 box}?
-ミケ> はい 。 箱[はこ] です 。 | {はい Yes}. {です I'm} a {箱 box}.
+ミケ> はい 。 箱[はこ] です 。 | {はい Yes}. (I) {です am} a {箱 box}.
 * wait .6
 kuro laugh
-クロ> 箱[はこ] は 、 「 こんにちは 」 と 言[い]いません=言う ！ | {箱 Boxes} don't say {こんにちは hello}!
+クロ> 箱[はこ] は 、 「 こんにちは 」 と 言[い]いません=言う ！ | {箱 Boxes} {言いません don't say} "{こんにちは Hello}"!
 mike shock
 * react kuro laugh
 [xn5mharbor mid] The smell is very strong now. Kuro's beak is almost in the book.
 mike 210 sweat hold,down hold=book,l,120
 kuro 110 smug
-?> クロ | ミケ さん 、 どこ に 行[い]きます=行く か 。 | {どこ Where} are you {行きます going}, Mike? | ミケ
-- right | 海[うみ] に 行[い]きます=行く 。 | I'm {行きます going} to {海 the sea}.
-- near | 海[うみ] で 行[い]きます=行く 。 | I'm {行きます going} by {海 sea}. | 海[うみ] で ？ … ミケ さん は 、 船[ふね] です か 。 | By {海 sea}? ...{です Are} you a {船 boat}?
-- wrong | 本[ほん] に 行[い]きます=行く 。 | I'm {行きます going} into the {本 book}. | 本[ほん] の 中[なか] に ？ ！ … わたし も 行[い]きます=行く ！ | Into the {本 book}?! ...{わたし I'm} coming, {も too}!
+?> クロ | ミケ さん 、 どこ に 行[い]きます=行く か 。 | {ミケ Mike}, {どこ where} will (you) {行きます go}? | ミケ
+- right | 海[うみ] に 行[い]きます=行く 。 | (I) will {行きます go} to {海 the sea}.
+- near | 海[うみ] で 行[い]きます=行く 。 | (I) will {行きます go} by {海 sea}. | 海[うみ] で ？ … ミケ さん は 、 船[ふね] です か 。 | By {海 sea}? ...{です Are} (you) a {船 boat}, {ミケ Mike}?
+- wrong | 本[ほん] に 行[い]きます=行く 。 | (I) will {行きます go} to the {本 book}. | 本[ほん] の 中[なか] に ？ ！ … わたし も 行[い]きます=行く ！ | {中 Inside} the {本 book}?! ...{わたし I} will {行きます go}, {も too}!
 * wait .5
 % 待[ま]って=待つ ！ | Wait!
 [xn5mharbor wide] Mike runs. Kuro hops after, and a fish tail sticks out behind the book.
@@ -99,35 +99,35 @@ mike 250 by=run in=1.2
 kuro 40 happy from=left by=hop in=.8
 kuro 180 by=hop in=.8
 * sound whoosh
-クロ> 本[ほん] に 、 しっぽ が あります=ある よ ！ | Your {本 book} {あります has} a {しっぽ tail}!
-ミケ> ありません=ある ！ | No, {ありません it doesn't}!
-クロ> あります=ある ！ | Yes, it does!
+クロ> 本[ほん] に 、 しっぽ が あります=ある よ ！ | The {本 book} {あります has} a {しっぽ tail}!
+ミケ> ありません=ある ！ | (It) {ありません doesn't}!
+クロ> あります=ある ！ | (It) {あります does}!
 * wait .4
 mike tired
 * wait .6
-ミケ> … はい 。 あります=ある 。 | ...{はい Yes}. It does.
+ミケ> … はい 。 あります=ある 。 | ...{はい Yes}. (It) {あります does}.
 * mark tail
 [xn5mharbor mid] Mike sits down with the packet. Kuro comes and stands close by.
 mike 190 sad hold,down hold=xn5mpack,l,130
 kuro 80 plain
-クロ> 魚[さかな] です ね 。 | So {です it's} a {魚 fish}.
-ミケ> … 魚[さかな] です 。 | ...{です It's} a {魚 fish}.
+クロ> 魚[さかな] です ね 。 | (It) {です is} a {魚 fish}, right?
+ミケ> … 魚[さかな] です 。 | ...(It) {です is} a {魚 fish}.
 * wait .6
-?> クロ | じゃあ 、 だれ が 食[た]べます=食べる か 。 | {じゃあ So} {だれ who's} going to {食べます eat} it? | ミケ
-- right | … 友達[ともだち] が 食[た]べます=食べる 。 | ...A friend's going to {食べます eat} it.
-- near | … 友達[ともだち] を 食[た]べます=食べる 。 | ...I'm going to {食べます eat} a {友達 friend}. | 友達[ともだち] を ？ ！ … わたし は 、 おいしくない です よ ！ | A {友達 friend}?! ...{わたし I} {おいしくない don't taste good}!
-- wrong | … 本[ほん] が 食[た]べます=食べる 。 | ...The book's going to {食べます eat} it. | 本[ほん] が ？ ！ … こわい 本[ほん] です ね 。 | The {本 book}?! ...What a {こわい scary} {本#2 book}.
+?> クロ | じゃあ 、 だれ が 食[た]べます=食べる か 。 | {じゃあ Then} {だれ who} will {食べます eat} (it)? | ミケ
+- right | … 友達[ともだち] が 食[た]べます=食べる 。 | ...A {友達 friend} will {食べます eat} (it).
+- near | … 友達[ともだち] を 食[た]べます=食べる 。 | ...(I) will {食べます eat} a {友達 friend}. | 友達[ともだち] を ？ ！ … わたし は 、 おいしくない です よ ！ | A {友達 friend}?! ...{わたし I} {おいしくない+です am not tasty}!
+- wrong | … 本[ほん] が 食[た]べます=食べる 。 | ...The {本 book} will {食べます eat} (it). | 本[ほん] が ？ ！ … こわい 本[ほん] です ね 。 | The {本 book}?! ...(It) {です is} a {こわい scary} {本#2 book}.
 &= before
 [xn5mharbor mid] Mike bought one fish, and didn't eat it. Kuro wants to know why.
 mike 190 plain down,hold hold=xn5mpack,r,130
 kuro 80 puzzled
-クロ> … だれ の 昼[ひる]ごはん です か 。 | ...{だれ+の Whose} {昼ごはん lunch} {です is} it?
+クロ> … だれ の 昼[ひる]ごはん です か 。 | ...{だれ+の Whose} {昼ごはん lunch} {です is} (it)?
 &= good | しずか な クロ | A Quiet Crow | が marks who does it: 友達が食べます, "a friend's going to eat it". を marks what gets eaten. に says where you're going.
 ^ 「 友達[ともだち] が 食[た]べます 」 。 食[た]べる 人[ひと] は 、 「 が 」 です 。 食[た]べ物[もの] は 、 「 を 」 です 。
 [xn5mharbor wide] Kuro holds both wings over a closed beak, and steps aside for Mike.
 mike 120 happy down,hold hold=xn5mpack,r,120
 kuro 240 happy mouth,mouth
-ミケ> しー … です よ 。 | {しー Shh}... all right?
+ミケ> しー … です よ 。 | {しー Shh}... {です+よ all right}?
 kuro down,down
 クロ> … はい 。 しー 。 | ...{はい Yes}. {しー Shh}.
 &= oops | おいしくない クロ | Not a Tasty Crow | が marks who does it, and を marks what gets eaten. 友達を食べます is a very different lunch.
@@ -136,8 +136,8 @@ kuro down,down
 mike 90 puzzled down,hold hold=xn5mpack,r,120
 kuro 270 shock
 + xn5mcrate 270 192 130
-クロ> わたし は 、 おいしくない です ！ | {わたし I} {おいしくない don't taste good}!
-ミケ> … 知[し]って=知る います=いる 。 | ...{知って+います I know}.
+クロ> わたし は 、 おいしくない です ！ | {わたし I} {おいしくない+です am not tasty}!
+ミケ> … 知[し]って=知る います=いる 。 | ...(I) {知って+います know}.
 &= always
 % 船[ふね] の 下[した] | Under the Boat
 [xn5mharbor wide cut=wipe] The end of the sea wall. An old boat lies upside down. Mike puts the packet in front of it.
@@ -147,10 +147,10 @@ mike 110 happy down,hold hold=xn5mpack,r,120 from=left by=walk in=1.4
 * wait .5
 mike down,down hold=none
 + xn5mpack 176 186 110
-ミケ> … こんにちは 。 昼[ひる]ごはん です 。 | ...{こんにちは Hello}. {です It's} {昼ごはん lunch}.
+ミケ> … こんにちは 。 昼[ひる]ごはん です 。 | ...{こんにちは Hello}. (It) {です is} {昼ごはん lunch}.
 * wait 1.2
 ミケ> 今日[きょう] の 魚[さかな] は 、 小[ちい]さい です 。 | {今日+の Today's} {魚 fish} {です is} {小さい small}.
-ミケ> でも 、 とても おいしい です 。 どうぞ 。 | {でも But} {です it's} {とても very} {おいしい good}. {どうぞ Here you are}.
+ミケ> でも 、 とても おいしい です 。 どうぞ 。 | {でも But} (it) {です is} {とても very} {おいしい good}. {どうぞ Here you are}.
 mike offL by=walk in=1.6
 * wait .8
 [xn5mharbor wide] Kuro watches from the left. A gray cat comes slowly out from behind the boat.
@@ -165,10 +165,10 @@ kuro shock
 * wait .8
 haiiro 200 plain
 * wait .6
-ハイイロ> … ミケ さん 、 ありがとう 。 | ...{ありがとう Thank you}, Mike.
+ハイイロ> … ミケ さん 、 ありがとう 。 | ...{ミケ Mike}, {ありがとう thank you}.
 * wait .8
 haiiro sad
-ハイイロ> … また 、 魚[さかな] です か 。 | ...{魚 Fish} {また again}?
+ハイイロ> … また 、 魚[さかな] です か 。 | ...{です Is} (it) {魚 fish} {また again}?
 * mark again
 * wait 1.4
 &= next | 魚[さかな]屋[や] の ミケ | Mike Gets a Job

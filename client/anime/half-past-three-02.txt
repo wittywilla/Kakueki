@@ -42,11 +42,11 @@ clerk 246 sweat wear=uniform feet=slippers
 なつみ> こんばんは 。 だれ か 、 います=いる か 。 | {こんばんは Good evening}. {います Is} {だれ+か anybody} there?
 * wait 1
 mei plain down,down
-ドア> … いません=いる 。 | ...No.
-なつみ> そう です か 。 | Oh, I see.
+ドア> … いません=いる 。 | ...(Nobody) {いません is} here.
+なつみ> そう です か 。 | {そう+です+か Oh, I see}.
 * react mei bow
 * wait .6
-つとむ> なつみ さん ！ います=いる よ ！ | {なつみ Natsumi}! Somebody {います IS} there!
+つとむ> なつみ さん ！ います=いる よ ！ | {なつみ Natsumi}! (Somebody) {います is} (there)!
 * sound record-scratch
 mei shock
 * react mei surprised
@@ -54,9 +54,9 @@ mei shock
 [xn5dining mid] Natsumi goes closer to the door in the middle. Tsutomu takes out a small notebook, like a guard with a report to write.
 mei 112 plain wear=apron
 clerk 246 plain wear=uniform hold,down hold=xn5notepad,l,110
-なつみ> だれ です か 。 お化[ば]け です か 。 | {だれ Who} {です is} it? {です#2 Are} you a {お化け ghost}?
+なつみ> だれ です か 。 お化[ば]け です か 。 | {だれ Who} {です is} (it)? {です#2 Is} (it) a {お化け ghost}?
 * wait 1
-つとむ> お名前[なまえ] は ？ | May I have {お名前 your name}?
+つとむ> お名前[なまえ] は ？ | {お名前 Your name}?
 * wait 1.2
 * sound switch-off
 mei sweat
@@ -70,8 +70,8 @@ mei sweat
 clerk 262 plain wear=uniform feet=slippers from=right by=walk in=1
 * wait .4
 clerk 244 plain pose=seiza
-つとむ> こんばんは 。 わたし は 、 つとむ です 。 | {こんばんは Good evening}. {わたし I'm} {つとむ Tsutomu}.
-つとむ> 仕事[しごと] は 、 夜[よる] です 。 好[す]き な 食[た]べ物[もの] は 、 ご飯[はん] です 。 | I {仕事 work} {夜 at night}. My favorite {食べ物 food} {です is} {ご飯 rice}.
+つとむ> こんばんは 。 わたし は 、 つとむ です 。 | {こんばんは Good evening}. {わたし I} {です am} {つとむ Tsutomu}.
+つとむ> 仕事[しごと] は 、 夜[よる] です 。 好[す]き な 食[た]べ物[もの] は 、 ご飯[はん] です 。 | {仕事 Work} {です is} {夜 at night}. (My) {好き favorite} {食べ物 food} {です#2 is} {ご飯 rice}.
 * wait 1.4
 clerk puzzled
 つとむ> … 「 はい 」 は 、 コン です 。 「 いいえ 」 は 、 コン 、 コン です 。 | ...One {コン knock} {です is} {はい yes}. Two knocks {です#2 is} {いいえ no}.
@@ -84,7 +84,7 @@ clerk shock
 [xn5dining mid] Tsutomu leans in, close to the door. He's whispering, so as not to wake Natsumi.
 * clock 3:42
 clerk 236 plain wear=uniform face=-1
-つとむ> お化[ば]け です か 。 | {です Are} you a {お化け ghost}? | whisper
+つとむ> お化[ば]け です か 。 | {です Is} (it) a {お化け ghost}? | whisper
 * wait .7
 * sound knock
 ! コン、コン
@@ -92,11 +92,11 @@ clerk happy
 * react clerk relieved
 つとむ> よかった … 。 | Phew... | whisper
 clerk plain
-つとむ> パン は 、 好[す]き です か 。 | Do you {好き like} {パン bread}? | whisper
+つとむ> パン は 、 好[す]き です か 。 | Do (you) {好き like} {パン bread}? | whisper
 * sound knock
 ! コン！
 clerk happy
-つとむ> この 家[いえ] の 人[ひと] です か 。 | Do you live here? | whisper
+つとむ> この 家[いえ] の 人[ひと] です か 。 | {です Are} (you) a {人 person} from {この this} {家 home}? | whisper
 * wait .8
 * sound knock
 ! コン
@@ -115,19 +115,19 @@ mei 240 happy wear=apron
 * sound door-open
 clerk 104 happy wear=uniform from=left by=run
 なつみ> おはようございます 。 | {おはようございます Good morning}.
-つとむ> なつみ さん ！ コン です ！ コン 、 コン です ！ | {なつみ Natsumi}! It knocks! It knocks twice!
+つとむ> なつみ さん ！ コン です ！ コン 、 コン です ！ | {なつみ Natsumi}! {コン Knock}! {コン#2 Knock}, {コン#3 knock}!
 mei puzzled
-なつみ> … お化[ば]け です か ？ | ...So {です it IS} a {お化け ghost}?
-?> なつみ | ドア の 人[ひと] は 、 お化[ば]け です か 。 | {です Is} the one behind the {ドア door} a {お化け ghost}? | つとむ
-- right | いいえ 、 お化[ば]け じゃ ありません 。 | {いいえ No}, it {じゃ+ありません isn't} a {お化け ghost}.
-- near | いいえ 、 お化[ば]け が いません=いる 。 | {いいえ No}, the {お化け ghost} {いません isn't} there. | お化[ば]け が 、 いません=いる ？ お化[ば]け は 、 どこ です か ！ | The {お化け ghost} {いません isn't} there? Then {どこ where} {です IS} it?!
-- wrong | はい 、 お化[ば]け です 。 | {はい Yes}, {です it's} a {お化け ghost}. | わあ ！ お化[ば]け は 、 パン が 好[す]き です か 。 | {わあ Wow}! Do {お化け ghosts} {好き like} {パン bread}?
+なつみ> … お化[ば]け です か ？ | ...{です Is} (it) a {お化け ghost}?
+?> なつみ | ドア の 人[ひと] は 、 お化[ば]け です か 。 | {です Is} the {人 person} behind the {ドア door} a {お化け ghost}? | つとむ
+- right | いいえ 、 お化[ば]け じゃ ありません 。 | {いいえ No}, (it) {じゃ+ありません isn't} a {お化け ghost}.
+- near | いいえ 、 お化[ば]け が いません=いる 。 | {いいえ No}, the {お化け ghost} {いません isn't there}. | お化[ば]け が 、 いません=いる ？ お化[ば]け は 、 どこ です か ！ | The {お化け ghost} {いません isn't there}? {どこ Where} {です is} the {お化け#2 ghost}?!
+- wrong | はい 、 お化[ば]け です 。 | {はい Yes}, (it) {です is} a {お化け ghost}. | わあ ！ お化[ば]け は 、 パン が 好[す]き です か 。 | {わあ Wow}! Does the {お化け ghost} {好き like} {パン bread}?
 clerk plain
-つとむ> それから 、 メモ です 。 ドア の 人[ひと] の メモ です 。 | And {です there's} a {メモ note}. {です#2 It's} from the one behind the {ドア door}.
-?> つとむ | 何時[なんじ] に 起[お]きます=起きる か 。 | {何時 What time} do you {起きます get up}? | なつみ
-- right | 三時[さんじ] に 起[お]きます=起きる 。 | I {起きます get up} at {三時 three}.
-- near | 三時[さんじ] を 起[お]きます=起きる 。 | I get {三時 three o'clock} up. | 三時[さんじ] 「 を 」 ？ 三時[さんじ] は 、 寝[ね]て=寝る います=いる か 。 | You get {三時 three o'clock} up? Is it {寝て+います asleep}?
-- wrong | 九時[くじ] に 起[お]きます=起きる 。 | I {起きます get up} at {九時 nine}. | 九時[くじ] ？ はい 、 メモ を 書[か]きます=書く 。 | {九時 Nine}? {はい All right}, I'll {書きます write} that down.
+つとむ> それから 、 メモ です 。 ドア の 人[ひと] の メモ です 。 | {それから And}, a {メモ note}. (It) {です#2 is} a {メモ#2 note} from the {人 person} behind the {ドア door}.
+?> つとむ | 何時[なんじ] に 起[お]きます=起きる か 。 | {何時 What time} do (you) {起きます get up}? | なつみ
+- right | 三時[さんじ] に 起[お]きます=起きる 。 | (I) {起きます get up} at {三時 three o'clock}.
+- near | 三時[さんじ] を 起[お]きます=起きる 。 | (I) {起きます get} {三時 three o'clock} up. | 三時[さんじ] 「 を 」 ？ 三時[さんじ] は 、 寝[ね]て=寝る います=いる か 。 | {三時 Three o'clock} "up"? {います Is} {三時#2 three o'clock} {寝て asleep}?
+- wrong | 九時[くじ] に 起[お]きます=起きる 。 | (I) {起きます get up} at {九時 nine o'clock}. | 九時[くじ] ？ はい 、 メモ を 書[か]きます=書く 。 | {九時 Nine o'clock}? {はい All right}, (I)'ll {書きます write} a {メモ note}.
 mei happy
 * sound clock-tick
 なつみ> あ ！ 仕事[しごと] ！ | {あ Oh}! {仕事 Work}!
@@ -140,17 +140,17 @@ mei offL by=run
 + xn5table 330 192 100 back
 + xn5glow 170 152 100 back
 mei 96 happy wear=apron feet=slippers pose=seiza hold,hold hold=xn5bun,r
-なつみ> パン です よ 。 | I've got {パン bread}.
+なつみ> パン です よ 。 | (It) {です is} {パン bread}!
 * sound knock
 ! コン！
 mei laugh
 * sound char-giggle
 mei plain
-なつみ> ここ に 、 何年[なんねん] います=いる か 。 一年[いちねん] ？ | {何年 How many years} have you lived {ここ here}? One?
+なつみ> ここ に 、 何年[なんねん] います=いる か 。 一年[いちねん] ？ | {何年 How many years} (have you been) {ここ here}? {一年 One year}?
 * wait .5
 * sound knock
 ! コン、コン
-なつみ> 二年[にねん] ？ | Two?
+なつみ> 二年[にねん] ？ | {二年 Two years}?
 * sound knock
 ! コン、コン
 mei puzzled
@@ -174,23 +174,23 @@ mei shock
 * noise crickets
 mei 240 plain wear=apron
 clerk 104 plain wear=uniform
-なつみ> つとむ さん は 、 ここ に 何年[なんねん] います=いる か 。 | How long have you been {ここ here}, {つとむ Tsutomu}?
-つとむ> 二年[にねん] です 。 なつみ さん は ？ | {二年 Two years}. And you?
-なつみ> 一年[いちねん] です 。 ドア の 人[ひと] は … 三年[さんねん] です 。 | {一年 One year}. And the one behind the {ドア door}... three.
+なつみ> つとむ さん は 、 ここ に 何年[なんねん] います=いる か 。 | {つとむ Tsutomu}, {何年 how many years} (have you been) {ここ here}?
+つとむ> 二年[にねん] です 。 なつみ さん は ？ | {二年 Two years}. And {なつみ Natsumi}?
+なつみ> 一年[いちねん] です 。 ドア の 人[ひと] は … 三年[さんねん] です 。 | {一年 One year}. The {人 person} behind the {ドア door}... {三年 three years}.
 * sound heartbeat
 * wait 1.2
 clerk shock
 * react clerk surprised
-つとむ> じゃあ 、 ここ は … ドア の 人[ひと] の 家[いえ] です ！ | {じゃあ Then} {です this is}... THEIR {家 home}!
+つとむ> じゃあ 、 ここ は … ドア の 人[ひと] の 家[いえ] です ！ | {じゃあ Then} {ここ this} {です is}... the {家 home} of the {人 person} behind the {ドア door}!
 [xn5entry wide] They both look down. In front of the shoe cupboard there's a pair of gray shoes, with a spider's web on them.
 mei 214 sweat wear=apron face=1
 clerk 96 sweat wear=uniform face=1
-なつみ> この 靴[くつ] は 、 つとむ さん の 靴[くつ] です か 。 | {です Are} {この these} your {靴 shoes}, {つとむ Tsutomu}?
-つとむ> いいえ 。 わたし の 靴[くつ] は 、 これ です 。 | {いいえ No}. {これ These} {です are} {わたし+の mine}.
+なつみ> この 靴[くつ] は 、 つとむ さん の 靴[くつ] です か 。 | {です Are} {この these} {靴 shoes} {つとむ Tsutomu's} {靴#2 shoes}?
+つとむ> いいえ 。 わたし の 靴[くつ] は 、 これ です 。 | {いいえ No}. {わたし+の My} {靴 shoes} {です are} {これ these}.
 * mark shoes
 * wait 1.2
 mei sad
-なつみ> … どこ に も 、 行[い]きません=行く ね 。 | ...They {行きません don't go} anywhere, do they?
+なつみ> … どこ に も 、 行[い]きません=行く ね 。 | ...(They) {行きません don't go} {どこ+に+も anywhere}, right?
 &= good | あつい お茶[ちゃ] | Hot Tea | You told them it isn't a ghost, and when Natsumi gets up. Use に for the time something happens: 三時に起きます.
 ^ 「 お化[ば]け じゃ ありません 」 は 「 いいえ 」 です 。 時間[じかん] に は 「 に 」 です 。 三時[さんじ] に 起[お]きます 。
 [xn5dining wide] Friday, three in the morning. Natsumi has just got up, and is still in her yukata. On the table there's a cup of tea, hot enough to steam, with a violet note.
@@ -204,7 +204,7 @@ mei 92 sleepy wear=yukata feet=slippers from=left by=walk in=1.6
 mei puzzled
 なつみ> お茶[ちゃ] … ？ | {お茶 Tea}...?
 * wait .8
-ドア> 「 熱[あつ]い です 。 」 | "{です It's} {熱い hot}." | write
+ドア> 「 熱[あつ]い です 。 」 | "(It) {です is} {熱い hot}." | write
 mei love
 なつみ> … ありがとうございます 。 | ...{ありがとうございます Thank you}.
 * sound knock
@@ -217,13 +217,13 @@ mei love
 + xn5table 330 192 100 back
 + xn5glow 170 152 100 back
 mei 104 happy wear=apron feet=slippers hold=xn5ghostbun,r down,out
-なつみ> お化[ば]け さん 、 お化[ば]け の パン です 。 | {お化け Ghost}, {です this is} {お化け#2 ghost} {パン bread}.
+なつみ> お化[ば]け さん 、 お化[ば]け の パン です 。 | {お化け Ghost}, (it) {です is} {お化け#2 ghost} {パン bread}.
 * wait .6
 * sound knock
 ! コン、コン！！
 mei shock
 * sound paper
-ドア> 「 お化[ば]け じゃ ありません ！ 」 | "{じゃ+ありません I'm NOT} a {お化け ghost}!" | write
+ドア> 「 お化[ば]け じゃ ありません ！ 」 | "(I) {じゃ+ありません am not} a {お化け ghost}!" | write
 [xn5dining wide time=night missed=2] Friday, three in the morning. A blanket in two odd socks is tiptoeing past the table. It thinks that everybody's asleep until nine.
 * noise none
 * clock 3:00
@@ -239,7 +239,7 @@ mei shock
 * move who 420 194 in=.7
 * wait .6
 * sound door-close
-なつみ> … 毛布[もうふ] が 、 歩[ある]きます=歩く … 。 | ...The {毛布 blanket}... {歩きます walks}...
+なつみ> … 毛布[もうふ] が 、 歩[ある]きます=歩く … 。 | ...The {毛布 blanket} {歩きます walks}...
 &= always
 % 三人目[さんにんめ] の 名前[なまえ] | The Third Name
 [xn5entry wide cut=wipe] The next Tuesday, half past three, by the clock. There's a violet note on the wall, under it.
@@ -249,7 +249,7 @@ mei shock
 mei 262 plain wear=apron
 * sound door-open
 clerk 84 tired wear=uniform from=left by=walk in=1.2
-なつみ> つとむ さん 、 メモ です … 。 | {つとむ Tsutomu}, {です there's} a {メモ note}...
+なつみ> つとむ さん 、 メモ です … 。 | {つとむ Tsutomu}, (it) {です is} a {メモ note}...
 clerk plain
 * camera in to=172 zoom=2.2 in=1
 ドア> 「 いってらっしゃい 。 おかえりなさい 。 」 | "{いってらっしゃい Have a good day}. {おかえりなさい Welcome home}." | write
@@ -296,10 +296,10 @@ clerk shock
 + xn5plate 170 125 100
 mei 56 puzzled wear=apron feet=slippers
 clerk 284 puzzled wear=uniform feet=slippers
-なつみ> パン を 食[た]べました=食べる か 。 | {食べました+か Did you eat} the {パン bread}?
+なつみ> パン を 食[た]べました=食べる か 。 | Did (you) {食べました eat} the {パン bread}?
 つとむ> いいえ 。 | {いいえ No}.
 * wait .6
-なつみ> じゃあ … だれ ？ | {じゃあ Then}... {だれ who} did?
+なつみ> じゃあ … だれ ？ | {じゃあ Then}... {だれ who}?
 ? 「 コン 、 コン 」 は 、 何[なん] です か 。 | いいえ | はい | こんばんは
 = knocks | Tsutomu said that one knock is yes, and two knocks is no. | What do two knocks mean?
 ^ 「 はい 」 は コン 、 「 いいえ 」 は コン 、 コン です 。

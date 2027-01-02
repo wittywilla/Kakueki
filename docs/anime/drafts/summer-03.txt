@@ -31,7 +31,7 @@
 @ word ううん | no, in a friendly way
 @ word じゃない | isn't
 @ word 引[ひ]っ越[こ]し | moving house
-[park wide] Noon, and very hot. Riku has a coin purse in one hand, and turns it upside down over the other. Three coins fall out.
+[park wide] Noon, and very hot. Riku holds up a small brown wallet. There's very little in it.
 * clock 12:10
 * noise cicadas
 rikusummer 110 sweat hold,hold hold=wallet,r
@@ -39,27 +39,27 @@ akarisummer 50 puzzled
 yuzusummer 220 plain
 leosummer 290 tired
 * sound coin-drop
-りく> 全部[ぜんぶ] で 、 六百四十円[ろっぴゃくよんじゅうえん] 。 | That's {六百四十円 640 yen} {全部 altogether}.
+りく> 全部[ぜんぶ] で 、 六百四十円[ろっぴゃくよんじゅうえん] 。 | {全部+で In all}, {六百四十円 640 yen}.
 akarisummer sad
-あかり> 海[うみ] まで 、 いくら ？ | {いくら How much} is it {まで to} {海 the sea}?
+あかり> 海[うみ] まで 、 いくら ？ | {いくら How much} (is it) {まで to} {海 the sea}?
 yuzusummer plain
-ゆず> 一人[ひとり] 、 千二百円[せんにひゃくえん] 。 | {千二百円 1,200 yen} {一人 each}.
+ゆず> 一人[ひとり] 、 千二百円[せんにひゃくえん] 。 | {一人 One person}, {千二百円 1,200 yen}.
 * sound sad-sting
 leosummer happy
-レオ> じゃあ 、 一人[ひとり] の 、 半分[はんぶん] だけ 行[い]く ！ | {じゃあ Then} {半分 half} of {だけ one} of us can {行く go}!
+レオ> じゃあ 、 一人[ひとり] の 、 半分[はんぶん] だけ 行[い]く ！ | {じゃあ Then} {だけ only} {半分 half} of {一人 one person} will {行く go}!
 rikusummer puzzled
 りく> … どっち の 半分[はんぶん] ？ | ...{どっち Which} {半分 half}?
 yuzusummer plain
-ゆず> 歩[ある]いて=歩く 、 八時間[はちじかん] 。 | It's {八時間 eight hours} {歩いて on foot}.
+ゆず> 歩[ある]いて=歩く 、 八時間[はちじかん] 。 | {歩いて On foot}, {八時間 eight hours}.
 akarisummer sad
-あかり> … 海[うみ] は 、 遠[とお]い ね 。 | ...The sea's so {遠い far away}.
+あかり> … 海[うみ] は 、 遠[とお]い ね 。 | ...{海 The sea} (is) {遠い far}.
 * wait .8
-[xn5ssteps wide cut=wipe] A flight of stone steps goes up between the trees. At the bottom there's an old blue sign. Yuzu stands in front of it, and doesn't move.
+[xn5ssteps wide cut=wipe] A flight of stone steps goes up between green hills. At the bottom there's an old blue sign. Yuzu stands in front of it, and doesn't move.
 yuzusummer 122 plain
 akarisummer 206 tired from=right by=walk in=1.2
 rikusummer 282 tired from=right by=walk in=1.4
 * wait .5
-ゆず> … ねえ 。 この 道[みち] の 名前[なまえ] 、 見[み]て=見る 。 | ...{ねえ Hey}. {見て Look at} the {名前 name} of {この this} {道 street}.
+ゆず> … ねえ 。 この 道[みち] の 名前[なまえ] 、 見[み]て=見る 。 | ...{ねえ Hey}. {見て Look at} {この this} {道 street's} {名前 name}.
 * camera in to=52 zoom=1.6 in=.8
 ゆず> 「 海見坂[うみみざか] 」 。 | "{海見坂 Sea View Slope}."
 * mark sign
@@ -67,11 +67,11 @@ rikusummer 282 tired from=right by=walk in=1.4
 * camera home in=.5
 akarisummer love
 * react akarisummer surprised
-あかり> 海[うみ] が 見[み]える ？ ！ | You {見える can see} {海 the sea}?!
+あかり> 海[うみ] が 見[み]える ？ ！ | (You) {見える can see} {海 the sea}?!
 rikusummer shock
-りく> 毎日[まいにち] 、 ここ を 通[とお]って=通る いる けど … 。 | {けど But} we {通って+いる walk past} {ここ here} {毎日 every day}...
-ゆず> だれ も 、 上[うえ] に 行[い]かない=行く 。 | {だれ+も Nobody} {行かない ever goes} {上 up}.
-りく> どうして ？ | {どうして Why not}?
+りく> 毎日[まいにち] 、 ここ を 通[とお]って=通る いる けど … 。 | (We) {通って+いる go through} {ここ here} {毎日 every day}, {けど but}...
+ゆず> だれ も 、 上[うえ] に 行[い]かない=行く 。 | {だれ+も Nobody} {行かない goes} {上 up}.
+りく> どうして ？ | {どうして Why}?
 ゆず> 三百段[さんびゃくだん] 、 ある から 。 | {から Because} {ある there are} {三百段 three hundred steps}.
 rikusummer dizzy
 * titles
@@ -79,13 +79,13 @@ rikusummer dizzy
 [xn5ssteps mid] Akari is already on the first step. Riku looks up at all the others.
 akarisummer 90 happy
 rikusummer 250 sweat
-?> あかり | りく 、 海[うみ] まで 、 どう やって=やる 行[い]く ？ | {りく Riku}, {どう+やって how} are we {行く getting} {まで to} {海 the sea}? | りく
-- right | … 歩[ある]いて=歩く 行[い]く 。 | ...We're {歩いて walking}.
-- near | … 歩[ある]いて=歩く 来[く]る 。 | ...It's {来る coming} here {歩いて on foot}. | 海[うみ] が ？ ！ … 足[あし] 、 ない よ ！ | {海 The sea} is?! ...It doesn't have any {足 feet}!
-- wrong | … 海[うみ] で 行[い]く 。 | ...We're {行く going} by {海 sea}. | 船[ふね] ？ … ここ は 、 坂[さか] だ よ 。 | By {船 boat}? ...This {だ is} a {坂 hill}.
+?> あかり | りく 、 海[うみ] まで 、 どう やって=やる 行[い]く ？ | {りく Riku}, {どう+やって how} are (we) {行く getting} {まで to} {海 the sea}? | りく
+- right | … 歩[ある]いて=歩く 行[い]く 。 | ...(We'll) {行く go} {歩いて on foot}.
+- near | … 歩[ある]いて=歩く 来[く]る 。 | ...(It'll) {来る come} {歩いて on foot}. | 海[うみ] が ？ ！ … 足[あし] 、 ない よ ！ | {海 The sea} (will)?! ...{ない There aren't} (any) {足 feet}!
+- wrong | … 海[うみ] で 行[い]く 。 | ...(We'll) {行く go} by {海 sea}. | 船[ふね] ？ … ここ は 、 坂[さか] だ よ 。 | A {船 boat}? ...{ここ This} {だ is} a {坂 hill}.
 akarisummer proud up,down
 あかり> 行[い]こう=行く ！ | {行こう Let's go}!
-[xn5ssteps wide] Halfway up, with just as many steps still to go. Leo counts out loud.
+[xn5shalfway wide] Halfway up, with just as many steps still to go. Leo counts out loud.
 * noise wind
 akarisummer 250 happy
 yuzusummer 200 tired
@@ -94,30 +94,30 @@ rikusummer 50 dizzy
 レオ> 百一[ひゃくいち] 、 百二[ひゃくに] 、 百三[ひゃくさん] … 。 | {百一 A hundred and one}, {百二 a hundred and two}, {百三 a hundred and three}...
 りく> レオ … 今[いま] 、 何時[なんじ] ？ | {レオ Leo}... {何時 what time} is it?
 leosummer puzzled
-レオ> 十二時[じゅうにじ] 四十分[よんじゅっぷん] 。 … あ 。 いくつ だった=だ ？ | {十二時 Twelve} {四十分 forty}. ...{あ Oh}. What {だった was} I on?
+レオ> 十二時[じゅうにじ] 四十分[よんじゅっぷん] 。 … あ 。 いくつ だった=だ ？ | {十二時 Twelve} {四十分 forty}. ...{あ Oh}. {いくつ What number} {だった was} (it)?
 * wait .6
 leosummer sweat
 レオ> … 一[いち] 、 二[に] 、 三[さん] … 。 | ...{一 One}, {二 two}, {三 three}...
 rikusummer cry
 * react rikusummer worried
-% 海[うみ] は 、 どこ ？ | Where's the Sea?
+% 海[うみ] は 、 どこ ？ | Where Is the Sea?
 [xn5stop wide cut=fade] The top. There's a railing, a wide view over the town, and two tall buildings in the middle of it. All four of them are out of breath.
 * clock 12:55
 * noise wind
 akarisummer 60 love from=left by=run in=.8
 leosummer 130 tired from=left by=walk in=1
-yuzusummer 262 tired from=left by=walk in=1.2
-rikusummer 316 dizzy from=left by=walk in=1.4
-あかり> 着[つ]いた=着く ！ 海[うみ] は ？ | We {着いた made it}! Where's {海 the sea}?
+yuzusummer 252 tired from=left by=walk in=1.2
+rikusummer 306 dizzy from=left by=walk in=1.4
+あかり> 着[つ]いた=着く ！ 海[うみ] は ？ | (We) {着いた made it}! {海 The sea}?
 りく> … 水[みず] … 水[みず] … 。 | ...{水 Water}... {水#2 water}...
 * wait 1
 akarisummer puzzled
-あかり> … 海[うみ] は ？ | ...Where is it?
+あかり> … 海[うみ] は ？ | ...{海 The sea}?
 * wait .8
 leosummer sad
-レオ> ビル しか 、 ない 。 | There's {しか nothing but} {ビル buildings}.
-りく> この 道[みち] の 名前[なまえ] は 、 古[ふる]い から … 。 | Well, it's an {古い old} {名前 name}...
-りく> 昔[むかし] は 、 ビル が なかった=ない 。 | There {なかった weren't} any {ビル buildings} {昔 back then}.
+レオ> ビル しか 、 ない 。 | {ない There's} {しか nothing but} {ビル buildings}.
+りく> この 道[みち] の 名前[なまえ] は 、 古[ふる]い から … 。 | {から Because} {この this} {道 street's} {名前 name} (is) {古い old}...
+りく> 昔[むかし] は 、 ビル が なかった=ない 。 | {昔 Long ago}, {なかった there weren't} (any) {ビル buildings}.
 akarisummer sad
 * sound char-aww
 * wait 1
@@ -125,50 +125,50 @@ akarisummer sad
 yuzusummer 240 plain
 rikusummer 90 tired
 * wait .6
-ゆず> … 見[み]えた=見える 。 | ...{見えた I see} it.
+ゆず> … 見[み]えた=見える 。 | ...(I) {見えた can see} (it).
 rikusummer shock
-?> りく | えっ ？ ！ 海[うみ] は 、 どこ ？ | {えっ What}?! {どこ Where's} {海 the sea}? | ゆず
-- right | ビル と ビル の 間[あいだ] 。 | {間 Between} the two {ビル buildings}.
-- near | ビル と ビル の 上[うえ] 。 | {上 Above} the two {ビル buildings}. | 上[うえ] ？ … それ は 、 空[そら] だ よ 。 | {上 Above} them? ...{だ That's} the {空 sky}.
-- wrong | ビル の 中[なか] 。 | {中 Inside} the {ビル building}. | 中[なか] ？ ！ … みんな 、 泳[およ]いで=泳ぐ いる の ？ | {中 Inside}?! ...So is {みんな everybody} {泳いで+いる swimming}?
+?> りく | えっ ？ ！ 海[うみ] は 、 どこ ？ | {えっ What}?! {どこ Where} (is) {海 the sea}? | ゆず
+- right | ビル と ビル の 間[あいだ] 。 | {間 Between} {ビル building} and {ビル#2 building}.
+- near | ビル と ビル の 上[うえ] 。 | {上 Above} {ビル building} and {ビル#2 building}. | 上[うえ] ？ … それ は 、 空[そら] だ よ 。 | {上 Above}? ...{それ That} {だ is} the {空 sky}.
+- wrong | ビル の 中[なか] 。 | {中 Inside} the {ビル building}. | 中[なか] ？ ！ … みんな 、 泳[およ]いで=泳ぐ いる の ？ | {中 Inside}?! ...{いる Is} {みんな everybody} {泳いで swimming}?
 &= before
 [park mid] Akari said something into the phone that the others weren't supposed to hear. Yuzu heard it.
-akarisummer 200 sad ear,down hold=phone,l,90
-あかり> … まだ 、 言[い]って=言う いない=いる 。 | ...I {言って+いない haven't told} them {まだ yet}. | whisper
+akarisummer 200 sad ear,down hold=xn5sphback,l,90
+あかり> … まだ 、 言[い]って=言う いない=いる 。 | ...(I) {言って+いない haven't said} (it) {まだ yet}. | whisper
 &= good | ビル と ビル の 間[あいだ] | Between Two Buildings | AとBの間 is "between A and B". Three centimeters of sea is still the sea.
 ^ 「 ビル と ビル の 間[あいだ] 」 に 、 海[うみ] が あります 。 小[ちい]さい です が 、 海[うみ] です 。
 [xn5ssea close] Between two tall buildings there's a bright blue strip of sea, with one tiny sail on it.
 * sound sparkle
 * noise waves
 * wait 1.6
-あかり> 青[あお]い … ！ | It's so {青い blue}...! | off
+あかり> 青[あお]い … ！ | (It's) {青い blue}...! | off
 レオ> 三[さん]センチ ！ | {三センチ Three centimeters}! | off
-りく> … 海[うみ] だ 。 | ...{だ It's} {海 the sea}. | off
+りく> … 海[うみ] だ 。 | ...(It) {だ is} {海 the sea}. | off
 * wait 1
 &= oops | 青[あお]い 屋根[やね] | The Blue Roof | AとBの間 is "between A and B". Above them is only the sky, so it took the others a while to find it.
 ^ 「 間[あいだ] 」 は 、 二[ふた]つ の 物[もの] の 中[なか] です 。 「 上[うえ] 」 は 、 空[そら] です 。
-[xn5stop wide] Akari, Riku and Leo stand in a row, and wave at the wrong side of the town. Yuzu stands behind them.
+[xn5stop wide] Akari, Riku and Leo stand in a row, and wave at the wrong side of the town. Yuzu stands a little way off.
 akarisummer 50 love up,up
 rikusummer 120 love up,up
 leosummer 190 love up,up
 yuzusummer 290 plain
-あかり> 海[うみ] ！ 青[あお]い ！ | {海 The sea}! It's so {青い blue}!
+あかり> 海[うみ] ！ 青[あお]い ！ | {海 The sea}! (It's) {青い blue}!
 * wait .8
-ゆず> … それ は 、 屋根[やね] 。 | ...That's a {屋根 roof}.
+ゆず> … それ は 、 屋根[やね] 。 | ...{それ That} (is) a {屋根 roof}.
 * wait .6
 rikusummer sweat
-ゆず> こっち 。 | {こっち Over here}.
+ゆず> こっち 。 | {こっち This way}.
 &= always
 % 来年[らいねん] も | Next Year, Too
-[xn5stop wide cut=fade] A little later. They all lean on the railing, and nobody wants to leave.
+[xn5stop wide cut=fade] A little later. They all stand by the railing, and nobody wants to leave.
 * noise waves
 akarisummer 60 plain
 rikusummer 130 happy
 yuzusummer 250 happy
 leosummer 310 happy
-あかり> … ここ 、 好[す]き 。 | ...I {好き like} it {ここ here}.
-りく> うん 。 来年[らいねん] も 、 来[こ]よう=来る 。 | {うん Yeah}. {来よう Let's come} {も again} {来年 next year}.
-レオ> 来年[らいねん] は 、 お弁当[べんとう] も ！ | And {来年 next year}, we'll bring {お弁当 lunch}!
+あかり> … ここ 、 好[す]き 。 | ...(I) {好き like} (it) {ここ here}.
+りく> うん 。 来年[らいねん] も 、 来[こ]よう=来る 。 | {うん Yeah}. {来よう Let's come} {来年 next year}, {も too}.
+レオ> 来年[らいねん] は 、 お弁当[べんとう] も ！ | {来年 Next year}, {お弁当 lunch}, {も too}!
 * wait .8
 akarisummer sad
 * wait .6
@@ -182,7 +182,7 @@ akarisummer puzzled
 あかり> 何[なに] ？ | {何 What}?
 * wait .8
 yuzusummer happy
-ゆず> … 何[なん] でも ない 。 きれい だ ね 。 | ...{何+でも+ない Nothing}. {だ It's} {きれい pretty}, isn't it?
+ゆず> … 何[なん] でも ない 。 きれい だ ね 。 | ...{何+でも+ない Nothing}. (It) {だ is} {きれい beautiful}.
 [xn5slane wide cut=wipe] On the way down, Leo has fallen behind. There's a truck in front of one of the houses, and Leo stops to look at it.
 * clock 13:40
 * noise cicadas
@@ -190,13 +190,13 @@ yuzusummer happy
 leosummer 60 puzzled from=left by=walk in=1.4
 * wait .8
 レオ> … 引[ひ]っ越[こ]し の トラック ？ | ...A {引っ越し moving} {トラック truck}?
-レオ> だれ が 、 引[ひ]っ越[こ]す ？ | {だれ Who's} {引っ越す moving}?
+レオ> だれ が 、 引[ひ]っ越[こ]す ？ | {だれ Who} (is) {引っ越す moving}?
 * wait .8
 leosummer shock
 * noise none
 * react leosummer surprised
 * wait .6
-レオ> … ここ … あかり の 家[いえ] だ 。 | ...This {だ is}... {あかり Akari's} {家 house}.
+レオ> … ここ … あかり の 家[いえ] だ 。 | ...{ここ This}... {だ is} {あかり Akari's} {家 house}.
 * mark truck
 * sound heartbeat
 * wait 1.6
@@ -204,9 +204,9 @@ leosummer shock
 [park wide] Akari stands in the park with a cloth over her eyes and a stick in her hands.
 * noise none
 + xn5smelon 250 190 100
-akarisummer 120 happy hold,hold hold=xn5sstick,both,90,38
+akarisummer 120 happy hold,hold hold=xn5sstick,both
 + xn5sblind 124 63 76
-あかり> … みんな ？ … どこ ？ | ...{みんな Everybody}? ...{どこ Where} are you?
+あかり> … みんな ？ … どこ ？ | ...{みんな Everybody}? ...{どこ Where} (are you)?
 ? どうして 、 電車[でんしゃ] で 海[うみ] に 行[い]きません=行く か 。 | お金[かね] が ない から 。 | 電車[でんしゃ] が ない から 。 | 海[うみ] が 嫌[きら]い だ から 。
 = sign | They've got 640 yen, and it's 1,200 yen each. But this street was named for the view. | Why don't they take the train to the sea?
 ^ 一人[ひとり] 、 千二百円[せんにひゃくえん] です 。 でも 、 全部[ぜんぶ] で 六百四十円[ろっぴゃくよんじゅうえん] しか ありません 。
