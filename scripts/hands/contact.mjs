@@ -1,0 +1,7 @@
+// Contact sheets of the hands as the app draws them, in light and dark. Usage: node scripts/hands/contact.mjs folder
+import { writeFileSync } from 'node:fs';
+globalThis.document ??= { documentElement: { dataset: {} }, createElement: () => ({}), addEventListener() {}, getElementById: () => null }; globalThis.addEventListener ??= () => {}; globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.localStorage ??= { getItem: () => null, setItem() {} };
+globalThis.Audio ??= class { addEventListener() {} }; globalThis.location ??= { hash: '' };
+const { hand, HANDS, stepsOf } = await import('../../client/hands.js'), dir = process.argv[2];
+const all = HANDS.flatMap(k => Array.from({ length: stepsOf(k) }, (_, i) => [k, i])), per = 15;
+for (let n = 0; n * per < all.length; n++) for (const [mode, bg, ink] of [['light', '#FFF8EC', '#33242A'], ['dark', '#3A3350', '#FFF6E6']]) writeFileSync(`${dir}/hands-${n + 1}-${mode}.html`, `<body style="margin:0;background:${bg};color:${ink};font:600 17px sans-serif;display:grid;grid-template-columns:repeat(5,400px)"><style>svg{width:360px;height:380px}figure{margin:10px 0;text-align:center}</style>` + all.slice(n * per, n * per + per).map(([k, step], i) => `<figure>${hand(k, { step, tone: i + n, tone2: k.startsWith('promise') ? i + n + 2 : undefined, sleeve: i })}<figcaption>${k}${stepsOf(k) > 1 ? ', step ' + (step + 1) : ''}</figcaption></figure>`).join(''));
