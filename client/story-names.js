@@ -2,11 +2,12 @@
 // docs/STORIES.md describes them. test/story-text.test.js checks that each one can really be drawn or played.
 const w = s => s.trim().split(/\s+/);
 export const LEVELS = w('NEW N5 N4 N3 N2 N1');
-export const FIGURES = w('haru mei mike ken gran jii kid clerk boss mimi kumada penda ponkotsu maimai');
+import { PEOPLE, ANIMALS, NEW_WEAR, NEW_HATS } from './anime-people.js';
+export const FIGURES = w('haru mei mike ken gran jii kid clerk boss mimi kumada penda ponkotsu maimai').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
 export const MOODS = w('happy eat proud shock angry sad sweat dizzy smug sleepy puzzled plain cry laugh love tired yawn cream');
 export const POSES = w('stand walk run crouch sit seiza bow jump floor dogeza kneel ride fly fall lie bed loaf curl stretch');
 export const ARMS = w('down hip up wave out hold front cam ear cheek chin head belly back point reach mouth bite pat stop umb low keys cross pray shrug type up-l up-r hold-l hold-r glass-l glass-r glass');
-export const WEAR = w('work coat apron yukata scarf blanket overcoat uniform'), HATS = w('sun flat rail news ears');
+export const WEAR = w('work coat apron yukata scarf blanket overcoat uniform').concat(NEW_WEAR), HATS = w('sun flat rail news ears').concat(NEW_HATS);
 export const VIEWS = w('wide mid close');
 export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield');
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
