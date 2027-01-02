@@ -9,7 +9,7 @@
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast 大神 boss U Ōgami
-@ cast 若手[わかて] youngogami - Young Ōgami
+@ cast 若手 youngogami - Young Ōgami
 @ word 十一年[じゅういちねん] | eleven years
 @ word ポンコツ | Ponkotsu (an old, worn-out machine)
 @ word 却下[きゃっか] | rejected
