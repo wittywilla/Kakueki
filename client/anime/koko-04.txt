@@ -48,6 +48,7 @@ yone 90 shock
 yone sad
 おばあちゃん> げん さん の … ロボット 。 | {げん Gen's}... {ロボット robot}.
 * wait 1
+daichi 262 puzzled down,down hold=none
 mame 170 happy from=right by=run in=.8
 ココ> はい ！ げん さん の ロボット です ！ | {はい Yes}! {です I'm} {げん Gen's} {ロボット robot}!
 * wait .6
@@ -167,7 +168,7 @@ mame 250 sleepy
 げん> … ありがとう 。 | ...{ありがとう Thank you}. | off
 * mark thanks
 * wait 1.5
-げん> それ です 。 「 あれ 」 は 、 それ です 。 | {です That's} {それ#2 it}. {です#2 That's} what "{それ that}" was. | off
+げん> それ です 。 「 あれ 」 は 、 それ です 。 | {です That's} {それ it}. {です#2 That's} what "{それ#2 that}" was. | off
 * wait 1
 げん> よね 、 ありがとう 。 | {ありがとう Thank you}, {よね Yone}. | off
 * wait 1.6

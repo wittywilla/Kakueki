@@ -34,7 +34,7 @@ daichi tired
 * clock 14:55
 + lowtable 120 176 90
 yone 50 plain feet=slippers
-+ chair 300 176 60 id=c
++ chair 300 164 60 id=c
 mame 262 happy hold,down face=-1
 * sound squeak
 * move c 250 176 in=.8

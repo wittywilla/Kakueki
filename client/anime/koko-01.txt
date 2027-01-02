@@ -241,8 +241,8 @@ mame proud
 * noise none
 yone 60 happy feet=slippers down,out
 daichi 288 puzzled feet=slippers face=1
-mame 180 happy hold=umbrella,r,60
-おばあちゃん> あれ ！ あれ です ！ | {あれ#2 That}! {あれ That one}!
+mame 180 happy down,up hold=umbrella,r,60
+おばあちゃん> あれ ！ あれ です ！ | {あれ That}! {あれ#2 That one}!
 だいち> … どれ ？ | ...{どれ Which one}?
 ? 箱[はこ] の 中[なか] は 、 だれ です か 。 | ココ です 。 | げん さん です 。 | 時計[とけい] です 。
 = photo | The robot in the box has no name at first. Gran says ここ, "here", and it says わたしは、ココです, "I'm Koko". | Who was in the box?

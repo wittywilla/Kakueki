@@ -174,8 +174,8 @@ mame 250 plain
 ^ 「 だれ 」 は 、 人[ひと] です 。 「 何[なに] 」 は 、 物[もの] です 。 ココ は 人[ひと] じゃありません が 、 友達[ともだち] です 。
 [xn5living wide] Hina kneels at the low table, and Koko stands at the other end. They're drawing, each with a pencil. Gran brings tea.
 + lowtable 170 180 90
-+ blank 138 166 50
-+ blank 200 166 50
++ blank 138 154 34
++ blank 200 154 34
 hina 90 happy pose=seiza feet=slippers down,hold hold=redpencil,r,90
 mame 246 happy hold,down hold=redpencil,l,90
 yone 312 happy feet=slippers hold=xn5redcup,l
