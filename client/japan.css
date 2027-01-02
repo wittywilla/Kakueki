@@ -1,5 +1,5 @@
 /* The map of Japan and the geography games. Colours follow the theme. Nothing is told by colour alone: names, marks and patterns say it too. */
-:root{--j-sea:#D3ECF8;--j-glow:#EAF7FD;--j-wave:#A9D3E8;--j-line:#fff;--j-coast:#7A6A78;--j-water:#4E9CC9;--j-hokkaido:#F7C3BC;--j-tohoku:#F9D3A2;--j-kanto:#F4E49B;--j-chubu:#C5E5B3;--j-kansai:#AEDFD3;--j-chugoku:#BBD1F3;--j-shikoku:#D2C4EE;--j-kyushu:#F3C4DE;--j-ink:#2A2430}
+:root{--j-sea:#D3ECF8;--j-glow:#EAF7FD;--j-wave:#A9D3E8;--j-line:#fff;--j-coast:#7A6A78;--j-water:#2C78AB;--j-hokkaido:#F7C3BC;--j-tohoku:#F9D3A2;--j-kanto:#F4E49B;--j-chubu:#C5E5B3;--j-kansai:#AEDFD3;--j-chugoku:#BBD1F3;--j-shikoku:#D2C4EE;--j-kyushu:#F3C4DE;--j-ink:#2A2430}
 @media (prefers-color-scheme:dark){:root:not([data-theme=light]){--j-sea:#1B2A4C;--j-glow:#24385F;--j-wave:#3A5688;--j-line:#1A2138;--j-coast:#C9C2DA;--j-water:#7CC4EC;--j-hokkaido:#9A5B57;--j-tohoku:#94693A;--j-kanto:#857735;--j-chubu:#527F46;--j-kansai:#3D7B70;--j-chugoku:#4B689C;--j-shikoku:#6A5A97;--j-kyushu:#8C5278;--j-ink:#F3EFF6}}
 :root[data-theme=dark]{--j-sea:#1B2A4C;--j-glow:#24385F;--j-wave:#3A5688;--j-line:#1A2138;--j-coast:#C9C2DA;--j-water:#7CC4EC;--j-hokkaido:#9A5B57;--j-tohoku:#94693A;--j-kanto:#857735;--j-chubu:#527F46;--j-kansai:#3D7B70;--j-chugoku:#4B689C;--j-shikoku:#6A5A97;--j-kyushu:#8C5278;--j-ink:#F3EFF6}
 .jmap{display:block;width:100%;height:100%;background:var(--j-sea);border-radius:inherit}
@@ -7,9 +7,9 @@
 .jglow{fill:var(--j-glow);stroke:var(--j-glow);stroke-width:14;stroke-linejoin:round}.jwave{fill:none;stroke:var(--j-wave);stroke-width:2;stroke-linecap:round}
 .jland{stroke:var(--j-coast);stroke-width:1.1;stroke-linejoin:round}
 .r-hokkaido{fill:var(--j-hokkaido)}.r-tohoku{fill:var(--j-tohoku)}.r-kanto{fill:var(--j-kanto)}.r-chubu{fill:var(--j-chubu)}.r-kansai{fill:var(--j-kansai)}.r-chugoku{fill:var(--j-chugoku)}.r-shikoku{fill:var(--j-shikoku)}.r-kyushu{fill:var(--j-kyushu)}
-.jborder{fill:none;stroke:var(--j-line);stroke-width:1.6;stroke-linejoin:round}.jedge{fill:none;stroke:var(--j-coast);stroke-width:1.8;stroke-linejoin:round}
-.jriver{fill:none;stroke:var(--j-water);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.jlake{fill:var(--j-water);stroke:var(--j-water);stroke-width:.6}
-.jframe{fill:none;stroke:var(--j-wave);stroke-width:2;stroke-dasharray:1 7;stroke-linecap:round}.jwindow{fill:var(--j-sea);stroke:var(--j-coast);stroke-width:1.5}
+.jborder{fill:none;stroke:var(--j-line);stroke-width:1.6;stroke-linejoin:round}.jedge{fill:none;stroke:var(--j-ink);stroke-width:2.5;stroke-linejoin:round}
+.jriver{fill:none;stroke:var(--j-water);stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}.jlake{fill:var(--j-water);stroke:var(--j-ink);stroke-width:1.1;stroke-linejoin:round}
+.jframe{fill:none;stroke:var(--j-wave);stroke-width:2;stroke-dasharray:1 7;stroke-linecap:round}.jisles{fill:none;stroke:var(--j-coast);stroke-width:2.5;stroke-dasharray:9 6;stroke-linecap:round}.jaway{fill:none;stroke:var(--j-coast);stroke-width:3.5;stroke-linecap:round;stroke-linejoin:round}.jtext{fill:var(--j-ink);font:700 44px system-ui,sans-serif;paint-order:stroke;stroke:var(--j-sea);stroke-width:7;stroke-linejoin:round}@media(min-width:600px){.jtext{font-size:32px}}.jwindow{fill:var(--j-sea);stroke:var(--j-coast);stroke-width:1.5}
 .jhill{fill:#7E9B78;stroke:var(--j-coast);stroke-width:1}.jsnow{fill:#fff}
 .jshape{display:block;width:100%;height:100%}.jshape path{fill:var(--go);stroke:var(--j-coast);stroke-width:1;vector-effect:non-scaling-stroke;stroke-linejoin:round}
 /* One language shows at a time: gq for questions, ga for answers. */
@@ -55,3 +55,13 @@
 .stage .q:is(.geo,.gshape) .jboard:not(.still){height:56vh;height:56dvh;min-height:176px}.stage .q.geo .jboard.still{height:25vh;height:25dvh;min-height:80px}.q.gshape .gpiecebox{position:absolute;left:0;top:56px;width:112px;display:grid;gap:4px;justify-items:center}.q.gshape .gpiecebox .btn{padding-inline:6px;font-size:.9rem}.q.gshape .gpiecebox>div:last-child{text-align:center}.q.gshape .jboard,.q.gshape .gmsg{margin-left:118px;width:auto;max-width:calc(100% - 118px)}.q:is(.geo,.gshape) .qtitle>span:last-child{max-width:100%;min-width:0}.gnext{display:none}.stage .q.geo .gask:empty{display:none}}
 [data-glist=on] .stage .q:is(.geo,.gshape) .jboard:not(.still,.jhome){height:auto!important;min-height:0;max-height:none;flex:none}
 @media(max-height:479.98px) and (min-width:560px){.stage .q.gshape .gmsg{font-size:.95rem;line-height:1.35;min-height:0;margin-top:4px}}
+/* Japanese only, and the levels. The page holds both languages, so the switch works at any moment. */
+[data-gonly=on] .ge,:root:not([data-gonly=on]) .gj{display:none!important}
+.glvls{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,104px),1fr));gap:8px;margin:10px 0}.glvls button{display:grid;justify-items:center;align-content:center;gap:1px;min-height:58px;padding:6px 4px;border:2px solid var(--rim);border-radius:12px;background:var(--panel);color:var(--ink);line-height:1.3;text-align:center}.glvls b{font-size:1.1rem}.glvls small{font-size:.9rem;color:var(--soft)}.glvls [aria-pressed=true]{border-color:var(--go);box-shadow:inset 0 0 0 2px var(--go)}.glvls [aria-pressed=true] b::before{content:"✓ "}
+.glangs .switch{margin:0 0 12px}.gfar{margin:8px 4px 0;font-size:.95rem}.gnear{display:flex;flex-wrap:wrap;gap:8px;margin:8px 0}
+.tile .gj:last-child,.tile .gj span:last-child{display:inline}.tile .gj .gword:last-child{display:inline-block}
+.gnear .btn{border:2px solid var(--rim);background:var(--panel);color:var(--ink);min-height:48px}.gplace{padding:16px}
+.btn.primary ruby rt{color:inherit}.sheet-in .switch{text-align:left}
+@media(max-height:479.98px) and (min-width:560px){.stage .q.geo .gclues{font-size:1rem;line-height:1.6;gap:0}.stage .q.geo .gclues+.btn,.stage .q.geo .gask>[role=status]+.btn{min-height:44px;padding-block:4px;margin:0}.stage .q.geo:has(.gclues)>.opts{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}.stage .q.geo:has(.gclues)>.opts:not(:has(>:nth-child(5))){grid-template-columns:repeat(4,minmax(0,1fr))}.stage .q.geo:has(.gclues)>.opts .opt{padding-inline:6px}}
+.stage[data-fit="4"] .q:is(.geo,.gshape) .gmsg{font-size:.95rem;line-height:1.5;min-height:0;margin:4px 0 0}
+@media(max-height:479.98px) and (min-width:560px){.stage .q .gmsg~.opts.grid{width:100%;max-width:none;grid-template-columns:repeat(auto-fit,minmax(104px,1fr));gap:8px}.stage .q .gmsg~.opts.grid .opt{padding-inline:6px}}

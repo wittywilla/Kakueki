@@ -27,14 +27,24 @@ This is for developers and anyone adding places. Learners can read [Around Japan
 
 Places are ordinary course items with ids like `pl:aomori`, so they're saved and come back for review like words. They don't belong to a stop, and don't count toward a JLPT level.
 
+## Levels and Japanese only
+
+- `LEVEL` in `client/geo-lines.js` sets what each level gets: languages, round length, number of choices and clues, kinds of question, and how long a route is. `ASKED` holds the wording of every kind of question, once per level. A new kind of question needs all six.
+- Words on the page go through `W(en, ja)` or `say(en, ja)` in `client/geo-ask.js`. Always give both, with a reading for every kanji, so **Japanese only** has nothing left in English.
+- The facts about a place have an easy and a natural Japanese version, not one per level.
+- Every place has a page at `#/places/<id>`, such as `#/places/aomori`.
+
 ## The map
 
-The outlines come from 国土数値情報（行政区域データ）, 2026 edition, by the Ministry of Land, Infrastructure, Transport and Tourism of Japan, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [ministry's page](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html) was read on January 1, 2027. We simplified the outlines and moved two groups of islands closer. The ministry didn't make or approve this map. Lake Biwa is from [Natural Earth](https://www.naturalearthdata.com/about/terms-of-use/), which is in the public domain. The rivers and other lakes are drawn by hand.
+The outlines come from 国土数値情報（行政区域データ）, 2026 edition, by the Ministry of Land, Infrastructure, Transport and Tourism of Japan, under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). The [ministry's page](https://nlftp.mlit.go.jp/ksj/gml/datalist/KsjTmplt-N03-2026.html) was read on January 1, 2027. We simplified the outlines and moved two groups of islands closer. The ministry didn't make or approve this map.
+
+The rivers and lakes come from 地球地図日本 (Global Map Japan), version 2, by the Geospatial Information Authority of Japan. Its [page](https://www.gsi.go.jp/kankyochiri/gm_jpn.html) says the Authority's [content terms](https://www.gsi.go.jp/kikakuchousei/kikakuchousei40182.html) apply. Those are the Public Data License 1.0, whose [text](https://www.digital.go.jp/resources/open_data/public_data_license_v1.0) allows use under CC BY 4.0. All three pages were read on January 1, 2027. The Authority didn't make or approve this map. Most pieces of river in the data have no name, so `scripts/japan-water.js` follows the water from spring to sea through places each river is known to pass. A test checks that every river stays inside its own prefectures and reaches the sea. The ministry's own river data (W05) is for non-commercial use only, so we don't use it.
 
 To make it again, unpack both downloads in folders of their own, and run:
 
 ```bash
-node --max-old-space-size=6000 scripts/japan-map.js <ministry folder> <Natural Earth lakes, without .shp> client/japan-map.js
+node --max-old-space-size=6000 scripts/japan-map.js <ministry folder> client/japan-map.js
+node scripts/japan-water.js <folder with riverl_jpn and inwatera_jpn> client/japan-water.js
 ```
 
 **Disputed places.** The map follows the ministry's data, and the games stay away from the subject.

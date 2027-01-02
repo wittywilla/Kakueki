@@ -1,22 +1,34 @@
 // Questions about places in Japan: the map board, the cards that teach a place, and every kind of question. Lessons, games and reviews all use these.
 // Every question holds all three languages at once and the page shows one, so the language can be changed in the middle of a question.
-import { h, S, card, shuffle, pick, jp, sayBtn, speak, silent, sheet, speaker } from './core.js';
-import { hasKanji, segments } from './text.js';
-import { marked } from './geo-lines.js';
-import { VIEWS, hasCoast, inView, japan, nameSpot, neighbours, regionOf, silhouette } from './japan-art.js';
+import { h, S, card, shuffle, pick, jp, sayBtn, speak, setting, silent, sheet, speaker } from './core.js';
+import { hasKanji, plain, segments } from './text.js';
+import { ASKED, LEVEL, LEVELS, marked } from './geo-lines.js';
+import { REGION, VIEWS, hasCoast, inView, japan, nameSpot, neighbours, regionOf, silhouette } from './japan-art.js';
 import { toSheet } from './japan-sheet.js';
 import { LAKE, RIVER } from './japan-water.js';
 
 // ---- language ----
 const KEY = 'kk-places', LANGS = ['en', 'easy', 'ja'], root = document.documentElement;
 const keep = () => { try { return JSON.parse(localStorage.getItem(KEY)) || {}; } catch { return {}; } };
-export const prefs = () => ({ q: 'en', a: 'en', list: false, timed: false, ...keep() });
+// The level and the Japanese-only switch have the same names as in the other activities, so they're only chosen once.
+const store = (k, v) => { try { if (v === undefined) return localStorage.getItem(k); localStorage.setItem(k, v); } catch { return null; } };
+export const onlyJa = () => store('kk-only-ja') === '1';
+export const level = () => { const k = store('kk-ride-level'), mine = setting('level'); return LEVELS.includes(k) ? k : mine === 'N5' && S.cards.size < 30 ? 'NEW' : LEVELS.includes(mine) ? mine : 'N5'; };
+export const my = () => LEVEL[level()];
+export const setOnlyJa = on => { store('kk-only-ja', on ? '1' : '0'); show(); };
+export const setLevel = k => { store('kk-ride-level', k); setPrefs({ q: LEVEL[k].q, a: LEVEL[k].a }); };
+export const prefs = () => ({ q: my().q, a: my().a, list: false, timed: false, ...keep() });
 export function setPrefs(patch) { const p = { ...prefs(), ...patch }; try { localStorage.setItem(KEY, JSON.stringify(p)); } catch { /* it still works until the page closes */ } show(p); }
-const show = (p = prefs()) => { root.dataset.gq = LANGS.includes(p.q) ? p.q : 'en'; root.dataset.ga = LANGS.includes(p.a) ? p.a : 'en'; root.dataset.glist = p.list ? 'on' : 'off'; };
-show();
+export const show = (p = prefs()) => { const ja = onlyJa(), is = l => (ja && l === 'en' || !LANGS.includes(l) ? ja ? 'easy' : 'en' : l); root.dataset.gonly = ja ? 'on' : 'off'; root.dataset.gq = is(p.q); root.dataset.ga = is(p.a); root.dataset.glist = p.list ? 'on' : 'off'; };
+try { show(); } catch { /* the settings haven't arrived yet: every question and page does this again */ }
 // Japanese with every reading showing, whatever the reading settings are.
 const easy = src => { const w = h('span.jp', { lang: 'ja' }); for (const t of src.split(' ')) { w.append(h('span.gword', segments(t).map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t))), h('wbr')); } return w; };
 const three = (at, en, soft, ja = soft) => [h(`span.${at}.g-en`, en), h(`span.${at}.g-easy`, easy(soft)), h(`span.${at}.g-ja`, jp(ja))];
+// What the app itself says, in English or, with Japanese only, in easy Japanese. Both are there, so the switch works at any moment.
+export const W = (en, ja) => [h('span.ge', en), h('span.gj', ja ? easy(ja) : '')];
+export const say = (en, ja) => (onlyJa() ? plain(ja).replace(/ /g, '') : en); // for labels that can only be text
+// A question the way this level asks it.
+const asked = (k, en, x, y) => { const s = ASKED[k][LEVELS.indexOf(level())](x, y); return Q(en, s); };
 export const Q = (...x) => three('gq', ...x), A = (...x) => three('ga', ...x);
 
 // ---- places ----
@@ -45,6 +57,14 @@ export function describe(p, view, others = []) {
   const pts = others.length > 1 ? others.map(o => spotOf(o)) : [boxOf(view).slice(0, 2), [boxOf(view)[0] + boxOf(view)[2], boxOf(view)[1] + boxOf(view)[3]]], xs = pts.map(q => q[0]), ys = pts.map(q => q[1]), [x, y] = spotOf(p), at = (v, a) => (v - Math.min(...a)) / (Math.max(...a) - Math.min(...a) || 1);
   if (p.type === 'pref') { const n = numOf(p), by = neighbours(n).map(k => others.findIndex(o => numOf(o) === k) + 1).filter(Boolean); return `${cap(n === 47 ? 'islands far to the south-west' : n === 1 ? 'the big island at the top' : 'in the ' + WAY[third(at(y, ys))][third(at(x, xs))])}, ${hasCoast(n) ? 'by the sea' : 'no coast'}${by.length ? `, next to number${by.length > 1 ? 's' : ''} ${by.length > 1 ? by.slice(0, -1).join(', ') + ' and ' + by.at(-1) : by[0]}` : ''}`; }
   const r = regionsOf(p), names = r.slice(0, 2).map(k => REGION_EN[k]); return p.type === 'region' || !r.length ? cap(compass(p)) : `In ${names.join(' and ')}, towards the ${compass(p)}`;
+}
+const WAYJA = [['北西[ほくせい]', '北[きた]', '北東[ほくとう]'], ['西[にし]', '真[ま]ん中[なか]', '東[ひがし]'], ['南西[なんせい]', '南[みなみ]', '南東[なんとう]']];
+const inJa = way => (way === 'far south-west' ? 'ずっと 南西[なんせい]' : WAYJA[WAY.findIndex(r => r.includes(way))][WAY.find(r => r.includes(way)).indexOf(way)]);
+// The same in Japanese.
+export function describeJa(p, view, others = []) {
+  if (p.type !== 'pref') { const r = regionsOf(p), names = r.slice(0, 2).map(k => marked(places('region').find(x => x.in.includes(REGION[k][0])))); return p.type === 'region' || !r.length ? `${inJa(compass(p))} の ほう` : `${names.join(' と ')} 、 ${inJa(compass(p))} の ほう`; }
+  const n = numOf(p), en = describe(p, view, others), way = /^In the (\S+),/.exec(en)?.[1], by = neighbours(n).map(k => others.findIndex(o => numOf(o) === k) + 1).filter(Boolean);
+  return `${n === 47 ? 'ずっと 南西[なんせい] の 島[しま]' : n === 1 ? 'いちばん 上[うえ] の 大[おお]きい 島[しま]' : inJa(way) + ' の ほう'} 、 海[うみ] が ${hasCoast(n) ? 'あります' : 'ありません'}${by.length ? ` 、 ${by.map(k => k + ' 番[ばん]').join(' と ')} の となり` : ''}`;
 }
 const cap = s => s[0].toUpperCase() + s.slice(1);
 const REGION_EN = { hokkaido: 'Hokkaido', tohoku: 'Tohoku', kanto: 'Kanto', chubu: 'Chubu', kansai: 'Kansai', chugoku: 'Chugoku', shikoku: 'Shikoku', kyushu: 'Kyushu and Okinawa' };
@@ -88,14 +108,16 @@ export function board(view, list, { paint = () => '', over = '' } = {}) {
 }
 
 // ---- cards that teach a place ----
+const KINDJA = { region: '地方[ちほう]', pref: '都道府県[とどうふけん]', city: 'まち', sea: '海[うみ]', strait: '海峡[かいきょう]', bay: '湾[わん]', river: '川[かわ]', lake: '湖[みずうみ]', mountain: '山[やま]', plain: '平野[へいや]', island: '島[しま]', peninsula: '半島[はんとう]', climate: '気候[きこう]' };
+const reads = p => `「 ${p.word} 」 の 読[よ]み方[かた] は 「 ${p.kana} 」 です 。`;
 const clueQ = c => Q(c[2], c[0], c[1]);
 const list = ns => ns.map(prefOf).filter(Boolean);
 export function teachPlace(p) {
-  const cap1 = S.items.get(p.capital), c = h('div.teach.placecard', h('p.kicker', `${card(p.id) ? '' : 'New '}${kindName(p)}`.replace(/^./, x => x.toUpperCase())), mapOf(p, { say: `${p.en} on the map. ${describe(p, viewOf(p))}.` }), h('div.big.long', h('span.jp', { lang: 'ja' }, p.word), hasKanji(p.word) && h('span.reading', { lang: 'ja' }, p.kana)), h('p.cue', p.en), sayBtn(p.word));
+  const cap1 = S.items.get(p.capital), c = h('div.teach.placecard', h('p.kicker', W(`${card(p.id) ? '' : 'New '}${kindName(p)}`.replace(/^./, x => x.toUpperCase()), KINDJA[p.type])), mapOf(p, { say: say(`${p.en} on the map. ${describe(p, viewOf(p))}.`, `地図[ちず] の ${marked(p)} 。 ${describeJa(p, viewOf(p))} 。`) }), h('div.big.long', h('span.jp', { lang: 'ja' }, p.word), hasKanji(p.word) && h('span.reading', { lang: 'ja' }, p.kana)), h('p.cue', W(p.en, '')), sayBtn(p.word));
   if (cap1) c.append(h('p.gfact', Q(numOf(p) === 13 ? 'Government office: ' : 'Capital: ', `${OFFICE(numOf(p))} の ある まち： `), h('b', nameQ(cap1)))); // where the prefecture's office is
   if (p.type === 'region') c.append(h('p.gfact', Q(list(p.in).map(x => x.en).join(', '), list(p.in).map(marked).join(' 、 '))));
   if (p.type === 'city' && p.capital) c.append(h('p.gfact', Q(p.in[0] === 13 ? 'Tokyo\'s government office is here.' : `The capital of ${prefOf(p.in[0]).en}.`, `${marked(prefOf(p.in[0]))} の ${OFFICE(p.in[0])} が あります 。`)));
-  for (const x of p.clues.slice(-2).reverse()) c.append(h('p.gfact', clueQ(x))); if (p.note) c.append(h('p.note', p.note)); return c;
+  for (const x of p.clues.slice(-2).reverse()) c.append(h('p.gfact', clueQ(x))); if (p.note) c.append(h('p.note', W(p.note, reads(p)))); return c;
 }
 const OFFICE = n => (n === 1 ? '道庁[どうちょう]' : n === 13 ? '都庁[とちょう]' : n === 26 || n === 27 ? '府庁[ふちょう]' : '県庁[けんちょう]');
 
@@ -106,14 +128,15 @@ export function others(p, n, ok = () => true) {
   const near = new Set(p.type === 'pref' ? neighbours(numOf(p)) : []), r = regionsOf(p), rank = o => (met(o) ? 0 : 4) + (o.in.some(k => near.has(k)) ? 0 : regionsOf(o).some(k => r.includes(k)) ? 1 : 2);
   return shuffle(places(p.type)).filter(o => o !== p && !same(o, p) && ok(o)).sort((a, b) => rank(a) - rank(b)).slice(0, n);
 }
-const langs = () => h('button.glang', { type: 'button', onclick: langSheet }, h('span', { 'aria-hidden': 'true' }, '文A'), ' Language');
-const PICKS = [['en', 'English'], ['easy', 'Easy Japanese (やさしい日本語)'], ['ja', 'Japanese']];
-export function langPicks() { const p = prefs(), one = (k, t) => h('label.field', h('strong', t), h('select', { onchange: e => setPrefs({ [k]: e.target.value }) }, PICKS.map(([v, l]) => h('option', { value: v, selected: p[k] === v }, l)))); return [one('q', 'Questions in'), one('a', 'Answers in'), h('label.switch', h('input', { type: 'checkbox', checked: p.list, onchange: e => setPrefs({ list: e.target.checked }) }), h('span', h('strong', 'Places as a list'), h('small', 'Shows the places on a map as a list in words, not as numbers on the map.')))]; }
-function langSheet() { sheet('Language', h('h2', 'Language'), h('p.muted', 'Change it whenever you like. The question stays where it is.'), langPicks()); }
+const langs = () => { show(); return h('button.glang', { type: 'button', onclick: langSheet }, h('span', { 'aria-hidden': 'true' }, '文A'), ' ', W('Language', 'ことば')); };
+const PICKS = [['en', 'English'], ['easy', 'Easy Japanese (やさしい日本語)', 'やさしい日本語'], ['ja', 'Japanese', 'ふつうの日本語']];
+export function langPicks(redraw) { const p = prefs(), one = (k, t) => h('label.field', h('strong', W(...t)), h('select', { onchange: e => setPrefs({ [k]: e.target.value }) }, PICKS.filter(([v]) => v !== 'en' || !onlyJa()).map(([v, l, j]) => h('option', { value: v, selected: root.dataset['g' + k] === v }, onlyJa() ? j : l)))); return [h('label.switch', h('input', { type: 'checkbox', checked: onlyJa(), onchange: e => { setOnlyJa(e.target.checked); redraw?.(); } }), h('span', h('strong', h('span', { lang: 'ja' }, '日本語だけ'), W(' Japanese only', '')), h('small', W('Turns off all the English here and in the games.', '英語[えいご] を 全部[ぜんぶ] 消[け]します 。')))), one('q', ['Questions in', '質問[しつもん]']), one('a', ['Answers in', '答[こた]え']), h('label.switch', h('input', { type: 'checkbox', checked: p.list, onchange: e => setPrefs({ list: e.target.checked }) }), h('span', h('strong', W('Places as a list', '場所[ばしょ] を リスト で')), h('small', W('Shows the places on a map as a list in words, not as numbers on the map.', '地図[ちず] の 番号[ばんごう] の 代[か]わり に 、 ことば で 見[み]せます 。'))))]; }
+function langSheet() { const box = h('div'), draw = () => box.replaceChildren(...langPicks(draw)); draw(); sheet(say('Language', 'ことば'), h('h2', W('Language', 'ことば')), h('p.muted', W('Change it whenever you like. The question stays where it is.', 'いつでも 変[か]えられます 。 問題[もんだい] は そのまま です 。')), box); document.querySelector('#sheet-root .btn.wide:last-child')?.replaceChildren(...W('Close', '閉[と]じる')); }
 const ask = (...kids) => () => h('div.gask', langs(), ...kids);
 const wrong = (p, say) => g => { const o = g?.item; return [o && o !== p ? say?.(o) || `That's ${both(o)}.` : '', p.note || (p.clues.length ? p.clues.at(-1)[2] : `${both(p)}.`)]; };
+const wrongJa = p => g => { const o = g?.item; return [o && o !== p ? `それ は ${marked(o)} です 。` : '', p.note ? reads(p) : p.clues.length ? p.clues.at(-1)[0] : `${marked(p)} です 。`]; };
 const opts = (p, n, node = nameA, ok) => shuffle([p, ...others(p, n, ok)]).map(o => ({ node: node(o), ok: o === p, item: o }));
-const base = (p, x) => ({ item: p, look: 'geo', skill: 'recognise', answer: both(p), after: p.word, why: wrong(p), ...x });
+const base = (p, x) => ({ item: p, look: 'geo', skill: 'recognise', answer: both(p), answerJa: marked(p), after: p.word, why: wrong(p), whyJa: wrongJa(p), ...x }), few = () => my().choices - 1;
 // Which places share a map for "where is it?". Hokkaido is on its own, so it joins Tohoku.
 const mapView = p => (p.type === 'pref' ? (numOf(p) < 8 ? 'north' : regionOf(numOf(p))) : 'all');
 export const findView = (p, set) => (['pref', 'region', 'sea', 'climate'].includes(p.type) ? mapView(p) : around(set));
@@ -122,16 +145,16 @@ export const onMap = p => (p.type === 'pref' ? places('pref').filter(o => mapVie
 export const G = {
   placeFind(p) {
     const set = onMap(p), view = findView(p, set), b = board(view, set); if (set.length < 3) return null;
-    return base(p, { title: Q(whereIs(p), `${marked(p)} は どこ です か 。`, `${marked(p)} は どこ に あります か 。`), prompt: ask(), options: set.map(o => ({ node: [h('span.jsay', describe(o, view, set)), h('b.jname', o.en)], ok: o === p, item: o })), lay: b.lay });
+    return base(p, { title: asked('find', whereIs(p), marked(p)), prompt: ask(), options: set.map(o => ({ node: [h('span.jsay', W(describe(o, view, set), describeJa(o, view, set))), h('b.jname', W(o.en, marked(o)))], ok: o === p, item: o })), lay: b.lay });
   },
-  placeName: p => base(p, { title: Q(`Which ${kindName(p) === 'metropolis' ? 'prefecture' : p.type === 'city' ? 'city' : kindName(p)} is this?`, 'ここ は どこ です か 。', 'しるし の ところ は どこ です か 。'), prompt: ask(mapOf(p, { say: `A map. The place is marked. ${describe(p, viewOf(p))}.` })), options: opts(p, 3), grid: true }),
-  placeClue(p, n = Math.random() * p.clues.length | 0) { const c = p.clues[n]; return c && base(p, { title: Q(`Which ${KINDS[p.type]} is it?`, 'どこ の こと です か 。'), prompt: ask(h('p.gclue', clueQ(c))), options: opts(p, 3), grid: true, extra: c[2] }); },
-  placeRead(p) { const w = misread(p); return hasKanji(p.word) && w.length > 2 ? base(p, { title: Q('How do you read this name?', 'どう 読[よ]みます か 。', '読[よ]み方[かた] は どれ です か 。'), prompt: ask(h('div.big.long', { lang: 'ja' }, p.word), h('p.muted', p.en)), options: shuffle([p.kana, ...w.slice(0, 3)]).map(k => ({ node: h('span.jp', { lang: 'ja' }, k), ok: k === p.kana, t: k })), grid: [p.kana, ...w.slice(0, 3)].every(k => k.length < 7), why: () => ['That isn\'t how this one is read.', p.note || `${p.word} is ${p.kana}.`] }) : null; },
+  placeName: p => base(p, { title: asked('name', `Which ${kindName(p) === 'metropolis' ? 'prefecture' : p.type === 'city' ? 'city' : kindName(p)} is this?`), prompt: ask(mapOf(p, { say: say(`A map. The place is marked. ${describe(p, viewOf(p))}.`, `地図[ちず] に しるし が あります 。 ${describeJa(p, viewOf(p))} 。`) })), options: opts(p, few()), grid: true }),
+  placeClue(p, n = Math.random() * p.clues.length | 0) { const c = p.clues[n]; return c && base(p, { title: asked('clue', `Which ${KINDS[p.type]} is it?`), prompt: ask(h('p.gclue', clueQ(c))), options: opts(p, few()), grid: true, extra: c[2], extraJa: c[0] }); },
+  placeRead(p) { const w = misread(p); return hasKanji(p.word) && w.length > 2 ? base(p, { title: asked('read', 'How do you read this name?'), prompt: ask(h('div.big.long', { lang: 'ja' }, p.word), h('p.muted', W(p.en, ''))), options: shuffle([p.kana, ...w.slice(0, few())]).map(k => ({ node: h('span.jp', { lang: 'ja' }, k), ok: k === p.kana, t: k })), grid: [p.kana, ...w.slice(0, few())].every(k => k.length < 7), why: () => ['That isn\'t how this one is read.', p.note || `${p.word} is ${p.kana}.`], whyJa: () => ['その 読[よ]み方[かた] では ありません 。', reads(p)] }) : null; },
   // From one language to the other, whichever way round the answers are.
-  placeMean: p => base(p, { title: Q('Which name is the same place?', '同[おな]じ ところ は どれ です か 。'), prompt: ask(h('div.big.long', h('span.ga.g-en', { lang: 'ja' }, p.word), h('span.ga.g-easy', p.en), h('span.ga.g-ja', p.en))), options: opts(p, 3), grid: true }),
-  placeHear: p => (silent() ? null : base(p, { title: Q('Which place did you hear?', 'どこ と 言[い]いました か 。', 'どの 地名[ちめい] が 聞[き]こえました か 。'), prompt: ask(h('button.listen', { type: 'button', 'aria-label': 'Play again', onclick: () => speak(p.word) }, speaker())), auto: p.word, options: opts(p, 3, nameA, o => o.kana !== p.kana), grid: true, reveal: true })),
-  placeCapital(p) { const c = S.items.get(p.capital); if (!c || numOf(p) === 13 || c.en.startsWith(p.en)) return null; const o = ['sapporo', 'sendai', 'kobe', 'nagoya', 'yokohama', 'matsue', 'takamatsu', 'matsuyama', 'mito', 'utsunomiya', 'maebashi', 'kofu', 'kanazawa', 'tsu', 'otsu', 'naha', 'morioka'].map(k => S.items.get('pl:' + k)).filter(x => x && x !== c), near = shuffle(o).sort((a, b) => Math.abs(a.in[0] - c.in[0]) - Math.abs(b.in[0] - c.in[0])).slice(0, 3); return base(p, { title: Q(`What's the capital of ${p.en}?`, `${marked(p)} の ${OFFICE(numOf(p))} は どこ に あります か 。`), prompt: ask(mapOf(p)), options: shuffle([c, ...near]).map(x => ({ node: nameA(x), ok: x === c, item: x })), grid: true, answer: both(c), after: c.word, why: g => [g?.item && g.item !== c ? `${g.item.en} is the capital of ${prefOf(g.item.in[0]).en}.` : '', `The capital of ${p.en} is ${both(c)}.`] }); },
-  placeNear(p) { if (p.type !== 'pref' || !neighbours(numOf(p)).length) return null; const ns = neighbours(numOf(p)), a = prefOf(pick(ns)), far = shuffle(places('pref')).filter(o => o !== p && !ns.includes(numOf(o))).sort((x, y) => near2(x, p) - near2(y, p)).slice(0, 3); return base(p, { title: Q(`Which one shares a border with ${p.en}?`, `${marked(p)} の となり は どこ です か 。`, `${marked(p)} と 接[せっ]して いる の は どこ です か 。`), prompt: ask(mapOf(p)), options: shuffle([a, ...far]).map(o => ({ node: nameA(o), ok: o === a, item: o })), grid: true, answer: both(a), after: a.word, why: g => [g?.item && g.item !== a ? `${g.item.en} doesn't touch ${p.en}.` : '', `${p.en} touches ${ns.map(n => prefOf(n).en).join(', ')}.`] }); },
+  placeMean: p => base(p, { title: asked('mean', 'Which name is the same place?'), prompt: ask(h('div.big.long', h('span.ga.g-en', { lang: 'ja' }, p.word), h('span.ga.g-easy', W(p.en, p.kana)), h('span.ga.g-ja', W(p.en, p.kana)))), options: opts(p, few()), grid: true }),
+  placeHear: p => (silent() ? null : base(p, { title: asked('hear', 'Which place did you hear?'), prompt: ask(h('button.listen', { type: 'button', 'aria-label': 'Play again', onclick: () => speak(p.word) }, speaker())), auto: p.word, options: opts(p, few(), nameA, o => o.kana !== p.kana), grid: true, reveal: true })),
+  placeCapital(p) { const c = S.items.get(p.capital); if (!c || numOf(p) === 13 || c.en.startsWith(p.en)) return null; const o = ['sapporo', 'sendai', 'kobe', 'nagoya', 'yokohama', 'matsue', 'takamatsu', 'matsuyama', 'mito', 'utsunomiya', 'maebashi', 'kofu', 'kanazawa', 'tsu', 'otsu', 'naha', 'morioka'].map(k => S.items.get('pl:' + k)).filter(x => x && x !== c), near = shuffle(o).sort((a, b) => Math.abs(a.in[0] - c.in[0]) - Math.abs(b.in[0] - c.in[0])).slice(0, few()); return base(p, { title: asked('capital', `What's the capital of ${p.en}?`, marked(p), OFFICE(numOf(p))), prompt: ask(mapOf(p)), options: shuffle([c, ...near]).map(x => ({ node: nameA(x), ok: x === c, item: x })), grid: true, answer: both(c), answerJa: marked(c), whyJa: g => [g?.item && g.item !== c ? `${marked(g.item)} は 、 ${marked(prefOf(g.item.in[0]))} の まち です 。` : '', `${marked(p)} の ${OFFICE(numOf(p))} は 、 ${marked(c)} に あります 。`], after: c.word, why: g => [g?.item && g.item !== c ? `${g.item.en} is the capital of ${prefOf(g.item.in[0]).en}.` : '', `The capital of ${p.en} is ${both(c)}.`] }); },
+  placeNear(p) { if (p.type !== 'pref' || !neighbours(numOf(p)).length) return null; const ns = neighbours(numOf(p)), a = prefOf(pick(ns)), far = shuffle(places('pref')).filter(o => o !== p && !ns.includes(numOf(o))).sort((x, y) => near2(x, p) - near2(y, p)).slice(0, few()); return base(p, { title: asked('near', `Which one shares a border with ${p.en}?`, marked(p)), prompt: ask(mapOf(p)), options: shuffle([a, ...far]).map(o => ({ node: nameA(o), ok: o === a, item: o })), grid: true, answer: both(a), answerJa: marked(a), whyJa: g => [g?.item && g.item !== a ? `${marked(g.item)} は 、 ${marked(p)} の となり では ありません 。` : '', `${marked(p)} の となり は 、 ${ns.map(n => marked(prefOf(n))).join(' と ')} です 。`], after: a.word, why: g => [g?.item && g.item !== a ? `${g.item.en} doesn't touch ${p.en}.` : '', `${p.en} touches ${ns.map(n => prefOf(n).en).join(', ')}.`] }); },
 };
 const near2 = (a, b) => (met(a) ? 0 : 200) + Math.hypot(...spotOf(a).map((v, i) => v - spotOf(b)[i]));
 // Readings that look possible but aren't right: the other ways to say 山, 島 and 川, then other places that end the same way.
@@ -142,5 +165,5 @@ export function misread(p) {
   const tail = p.kana.slice(-2), like = o => (o.kana.slice(-2) === tail ? 0 : 3) + Math.abs(o.kana.length - p.kana.length); return [...new Set([...shuffle(out).slice(0, 2), ...shuffle(places(p.type)).filter(o => o !== p && hasKanji(o.word)).sort((a, b) => like(a) - like(b)).map(o => o.kana)])].filter(k => k !== p.kana);
 }
 // For the lesson player: how often each kind of question suits this place. s is how well it's known, 0 to 3.
-export const placeForms = (p, s) => [[alone(p) || s > 0 ? 4 : 2, 'placeFind'], [4, 'placeName'], [p.clues.length ? 2 + s : 0, 'placeClue'], [p.type === 'climate' ? 0 : 1 + s, 'placeRead'], [s > 1 ? .5 : 2, 'placeMean'], [silent() ? 0 : 2, 'placeHear'], [p.type === 'pref' ? s : 0, 'placeCapital'], [p.type === 'pref' ? s : 0, 'placeNear']].filter(x => x[0] > 0).map(([w, k]) => [w, k, () => G[k](p)]);
-export { marked, VIEWS, regionOf, neighbours, silhouette, spotOf, clueQ, ask };
+export const placeForms = (p, s) => [[alone(p) || s > 0 ? 4 : 2, 'placeFind'], [4, 'placeName'], [p.clues.length ? 2 + s : 0, 'placeClue'], [p.type === 'climate' ? 0 : 1 + s, 'placeRead'], [onlyJa() ? 0 : s > 1 ? .5 : 2, 'placeMean'], [silent() ? 0 : 2, 'placeHear'], [p.type === 'pref' ? s : 0, 'placeCapital'], [p.type === 'pref' ? s : 0, 'placeNear']].filter(x => x[0] > 0).map(([w, k]) => [w, k, () => G[k](p)]);
+export { ASKED, LEVEL, LEVELS, asked, marked, VIEWS, regionOf, neighbours, silhouette, spotOf, clueQ, ask };

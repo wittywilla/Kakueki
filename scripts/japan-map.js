@@ -1,5 +1,5 @@
 // Makes client/japan-map.js, the map of Japan, from open data. It isn't needed to run Kakueki, only to make the map again.
-//   node scripts/japan-map.js <N03-20260101_prefecture> <ne_10m_lakes> client/japan-map.js     (paths without .shp)
+//   node scripts/japan-map.js <N03-20260101_prefecture> client/japan-map.js     (paths without .shp)
 // The files are only ever read as numbers and short names. docs/GEOGRAPHY.md says where they come from, and under which licenses.
 import { closeSync, fstatSync, openSync, readFileSync, readSync, writeFileSync } from 'node:fs';
 import { pathToFileURL } from 'node:url';
@@ -9,9 +9,9 @@ const RAD = Math.PI / 180;
 // Islands smaller than this many square kilometres are left out, unless they're in KEEP.
 const LEAST = 14, KEEP = [[127.3, 26.37], [123.0, 24.45], [142.19, 27.09], [142.16, 26.65], [139.5, 34.37], [139.28, 34.38], [139.15, 34.2], [139.6, 33.88], [128.43, 27.03], [130.43, 30.84]];
 
-const names = f => { const b = readFileSync(f + '.dbf'), n = b.readUInt32LE(4), at = b.readUInt16LE(8), row = b.readUInt16LE(10), cols = []; let o = 32, p = 1; for (; b[o] !== 13; o += 32) { cols.push([b.toString('latin1', o, o + 11).replace(/\0.*/, ''), p, b[o + 16]]); p += b[o + 16]; } return { n, get: (i, k) => { const c = cols.find(c => c[0] === k), s = at + i * row + c[1]; return b.toString('utf8', s, s + c[2]).trim(); } }; };
+export const names = f => { const b = readFileSync(f + '.dbf'), n = b.readUInt32LE(4), at = b.readUInt16LE(8), row = b.readUInt16LE(10), cols = []; let o = 32, p = 1; for (; b[o] !== 13; o += 32) { cols.push([b.toString('latin1', o, o + 11).replace(/\0.*/, ''), p, b[o + 16]]); p += b[o + 16]; } return { n, get: (i, k) => { const c = cols.find(c => c[0] === k), s = at + i * row + c[1]; return b.toString('utf8', s, s + c[2]).trim(); } }; };
 // Every part of every shape, one at a time: f(row number, Float64Array of lon, lat…).
-function parts(file, f) {
+export function parts(file, f) {
   const fd = openSync(file + '.shp', 'r'), size = fstatSync(fd).size, head = Buffer.alloc(8);
   for (let at = 100, i = 0; at < size; i++) {
     readSync(fd, head, 0, 8, at); const len = head.readInt32BE(4) * 2, b = Buffer.alloc(len); readSync(fd, b, 0, len, at + 8); at += 8 + len; if (b.readInt32LE(0) === 0) continue;
@@ -32,7 +32,7 @@ export function simplify(pts, least, min = 2) {
   return pts.filter((_, i) => !gone[i]);
 }
 
-export function build(prefFile, lakeFile, riverFile) {
+export function build(prefFile) {
   // 1. Every piece of land worth drawing, with its corners snapped to about 10 m so that neighbours share them.
   const rows = names(prefFile), rings = [];
   parts(prefFile, (i, c) => {
@@ -64,9 +64,7 @@ export function build(prefFile, lakeFile, riverFile) {
   // Borders that shrank to a dot are dropped, and the rest are numbered again.
   const kept = arcs.filter(a => a.out.length > 1), num = new Map(kept.map((a, i) => [a, i])), lines = r => r.line.filter(a => num.has(arcs[a < 0 ? ~a : a])).map(a => (a < 0 ? ~num.get(arcs[~a]) : num.get(arcs[a])));
   const land = [...prefs].sort((a, b) => a[0] - b[0]).map(([p, rs]) => { const list = rs.sort((a, b) => b.size - a.size).map(r => ({ frame: r.frame, line: lines(r) })).filter(r => r.line.length); return { p, rings: list, at: middle(outline(kept, list[0].line)) }; });
-  // 4. Lake Biwa. The other lakes and the rivers are drawn by hand in client/japan-water.js.
-  const db = names(lakeFile), to = FRAMES[0].to; let biwa; parts(lakeFile, (i, c) => { if (c[0] > 135.5 && c[0] < 136.5 && c[1] > 34.8 && c[1] < 35.7) { const pts = []; for (let k = 0; k < c.length; k += 2) pts.push(to(c[k], c[k + 1])); biwa = tidy(pts, .12, 6); } });
-  return { arcs: kept, land, biwa, skipped };
+  return { arcs: kept, land, skipped };
 }
 const outline = (arcs, line) => line.flatMap(a => (a < 0 ? [...arcs[~a].out].reverse() : arcs[a].out).slice(1));
 // The spot with the most room around it, for a name.
@@ -77,15 +75,14 @@ function middle(p) {
   return best;
 }
 // Each line is its first point, then the steps from one point to the next, all in tenths.
-const pack = pts => pts.map((p, i) => (i ? [p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]] : p).join(',')).join(' ');
+export const pack = pts => pts.map((p, i) => (i ? [p[0] - pts[i - 1][0], p[1] - pts[i - 1][1]] : p).join(',')).join(' ');
 if (import.meta.url === pathToFileURL(process.argv[1]).href) {
-  const [pref, lakes, out] = process.argv.slice(2), m = build(pref, lakes);
+  const [pref, out] = process.argv.slice(2), m = build(pref);
   writeFileSync(out, `// The shapes of Japan. Made by scripts/japan-map.js, so change that rather than this.
-// From "National Land Numerical Information (Administrative Areas, 2026)" by MLIT, Japan, CC BY 4.0, simplified for Kakueki. Lake Biwa is from Natural Earth, public domain. CC BY-SA 4.0 as part of Kakueki.
+// From "National Land Numerical Information (Administrative Areas, 2026)" by MLIT, Japan, CC BY 4.0, simplified for Kakueki. CC BY-SA 4.0 as part of Kakueki.
 // ARCS: [the two prefectures on either side, or 0 for the coast, the line]. A border is kept once, so neighbours always fit. Numbers are tenths of a unit on the sheet in japan-sheet.js.
 export const ARCS = [\n${m.arcs.map(a => `[${a.nb ? `[${a.nb}]` : 0},'${pack(a.out)}']`).join(',\n')}\n];
 // LAND: each prefecture by its official number: where its name goes [x, y, room around it], then its pieces, biggest first. A piece is a list of lines; ~n runs backwards.
-export const LAND = {\n${m.land.map(l => `${l.p}:{at:[${l.at}],in:${JSON.stringify(l.rings.map(r => r.frame[0]).join(''))},rings:${JSON.stringify(l.rings.map(r => r.line))}}`).join(',\n')}\n};
-export const BIWA = '${pack(m.biwa)}';\n`);
+export const LAND = {\n${m.land.map(l => `${l.p}:{at:[${l.at}],in:${JSON.stringify(l.rings.map(r => r.frame[0]).join(''))},rings:${JSON.stringify(l.rings.map(r => r.line))}}`).join(',\n')}\n};\n`);
   console.log(m.arcs.length, 'lines,', m.arcs.reduce((n, a) => n + a.out.length, 0), 'points,', m.land.length, 'prefectures. Left out, in km²:', m.skipped.filter(s => s[3] >= 10).map(s => s.join('/')).join(' '));
 }

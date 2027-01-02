@@ -160,9 +160,12 @@ Kakueki can also check **each sound** and show you which one to fix, such as a ã
 
 - **The journey** rides from Hokkaido to Okinawa in short legs. Each one shows you a few prefectures, then asks about them. The map fills in as you go.
 - **Play** has eight games, such as finding a place, fitting its shape, guessing from clues and planning a route. They only use places you've met. Nothing has a time limit, and **Time the quick round** only shows how long you took.
-- **Language:** choose English, easy Japanese with every reading, or Japanese at your level. Questions and answers are separate, and **Language** at the top of a question changes them without losing your place.
+- **Level:** pick one from new to Japanese up to N1. It changes how questions are worded, how many choices there are, what you're asked about and how long a round is.
+- **Language:** each level starts with its own mix of English, easy Japanese with every reading, and natural Japanese. You can change it for questions and answers separately, even in the middle of a question, with **Language** at the top.
+- **Japanese only** turns off the English on the page and in its games, at any level.
 - **Places as a list** shows the places on a map as a list in words. Everything also works with the keyboard and a screen reader.
 - Places you've met come back in your reviews. They don't count toward a JLPT level.
+- Every place has its own page, such as `#/places/aomori`, so you can bookmark it.
 
 [Where the map and the facts come from](GEOGRAPHY.md)
 

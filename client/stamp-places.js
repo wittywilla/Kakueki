@@ -4,13 +4,13 @@ import { REGION, pieces } from './japan-art.js';
 const f1 = n => +n.toFixed(1), area = p => { let a = 0; for (let i = 0, j = p.length - 1; i < p.length; j = i++) a += p[j][0] * p[i][1] - p[i][0] * p[j][1]; return Math.abs(a / 2); };
 // Outlines made to fit a stamp: 26 across or down, whichever is longer, around their own middle. Small islands far from the rest are left out, and so are Tokyo's, which are too far down for the rest to be seen.
 function outline(ns) {
-  const rings = ns.flatMap(n => { const own = pieces(n), big = area(own[0].pts); return own.filter((r, i) => !i || (n !== 13 && r.frame === own[0].frame && area(r.pts) > big * .02)); }).map(r => r.pts), all = rings.flat(), xs = all.map(p => p[0]), ys = all.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), k = 26 / Math.max(x1 - x0, y1 - y0);
+  const rings = ns.flatMap(n => { const own = pieces(n), big = area(own[0].pts); return own.filter((r, i) => !i || (![13, 47].includes(n) && r.frame === own[0].frame && area(r.pts) > big * .02)); }).map(r => r.pts), all = rings.flat(), xs = all.map(p => p[0]), ys = all.map(p => p[1]), x0 = Math.min(...xs), x1 = Math.max(...xs), y0 = Math.min(...ys), y1 = Math.max(...ys), k = 26 / Math.max(x1 - x0, y1 - y0);
   const d = rings.map(r => { let last; return 'M' + r.map(([x, y]) => `${f1((x - (x0 + x1) / 2) * k)} ${f1((y - (y0 + y1) / 2) * k)}`).filter(s => s !== last && (last = s)).join('L') + 'z'; }).join('');
   return `<path d="${d}" fill="var(--stamp-paper,#FFFBF0)" stroke="currentColor" stroke-width="1.1" stroke-linejoin="round"/><path d="${d}" fill="currentColor" fill-opacity=".2"/>`;
 }
 const two = n => String(n).padStart(2, '0');
 // number | id | name | English | pictures | the word under it | its reading | what it means
-const LIST = `1|hokkaido|北海道[ほっかいどう]|Hokkaido|snow glass|牛乳|ぎゅうにゅう|milk
+const LIST = `1|hokkaido|北海道[ほっかいどう]|Hokkaido|snow|雪|ゆき|snow
 2|aomori|青森県[あおもりけん]|Aomori|apple|りんご||apple
 3|iwate|岩手県[いわてけん]|Iwate|kettle|鉄器|てっき|ironware
 4|miyagi|宮城県[みやぎけん]|Miyagi|wishes|七夕|たなばた|the Star Festival
