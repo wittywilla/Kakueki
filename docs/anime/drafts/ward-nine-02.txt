@@ -1,0 +1,295 @@
+# a-n2-ward-2 | N2 | 三月[さんがつ] 三日[みっか] の 夜[よる] | The Night of March 3
+@ kind anime
+@ series ward-nine 2
+@ subtitles off
+@ about Ishimaru has a letter to deliver, and no name to deliver it to. On the night of March 3 every nurse was somewhere else. So who sat in room 908 until morning?
+@ stamp round double #2B5C8A #9A5B0C | 九百八号室 | WHO WAS IT? | envelope 50 42 84; moon 50 68 50 ink=2
+@ person ishimaru hair=ponytail,brown skin=3 looks=feminine top=tee,teal legs=pants,teal shoes=white
+@ person bando hair=short,gray skin=4 looks=masculine body=broad beard=stubble top=tee,navy legs=pants,navy shoes=white
+@ person uchida hair=thinning,gray skin=2 looks=masculine age=older top=shirt,sky legs=pants,sky shoes=brown
+@ person fukami hair=lowbun,silver skin=3 looks=feminine age=older top=cardigan,pink,white legs=pants,beige shoes=pink
+@ person kasai hair=crop,black skin=5 looks=either glasses=round top=overalls,olive,gray legs=pants,olive shoes=black
+@ cast 石丸 ishimaru Z Ishimaru
+@ cast 坂東 bando S Bandō
+@ cast 内田 uchida J Uchida
+@ cast 深見 fukami Q Fukami
+@ cast 笠井 kasai A Kasai
+@ word 石丸[いしまる]さん | Ishimaru (with さん)
+@ word 坂東[ばんどう]さん | Bandō (with さん)
+@ word 内田[うちだ]さん | Uchida (with さん)
+@ word 深見[ふかみ]さん | Fukami (with さん)
+@ word 緒方[おがた]さん | Ogata (with さん)
+@ word 九百一[きゅうひゃくいち] | 901
+@ word 九百八[きゅうひゃくはち] | 908
+@ word 九百八号室[きゅうひゃくはちごうしつ] | room 908
+@ word 急変[きゅうへん] | a sudden turn for the worse
+@ word 異常[いじょう] | something wrong, a problem
+@ word なし | none
+@ word 三月[さんがつ] | March
+@ word 三日[みっか] | the third (of the month)
+@ word キュッ | squeak
+@ word 看護師[かんごし]さん | a nurse (with さん)
+@ word だなんて | to say such a thing as
+@ word ココア | cocoa
+@ word 患者[かんじゃ]さん | a patient (with さん)
+@ word おいで | (行っておいで) off you go
+@ word よすぎ | too good
+@ word 足音[あしおと] | footsteps
+@ word おばけ | a ghost
+@ word 車輪[しゃりん] | a wheel
+@ word 車[くるま]いす | a wheelchair
+@ word お疲[つか]れさま | (a greeting between people at work)
+@ word かさかさ | dry and rough
+@ word コーン | corn
+@ word 五時間[ごじかん] | five hours
+@ word お医者[いしゃ]さん | a doctor (with さん)
+@ word 見回[みまわ]り | rounds, walking round to check
+@ word ふかず | without wiping
+@ word ふいて | wiping
+@ word おきます | (〜ておく) get it done, for later
+@ word 九階[きゅうかい] | the ninth floor
+@ word ついた | (車輪のついた) fitted with
+@ word 九百一号室[きゅうひゃくいちごうしつ] | room 901
+@ word 余[あま]って | left over, one too many
+@ word かもしれない | maybe, it might be
+[xn2nursesday close] Ishimaru holds up an envelope, and looks at it as if it might tell them something.
+* clock 16:40
+* noise none
+ishimaru C puzzled wear=scrubs
+石丸> 三月[さんがつ] 三日[みっか] の 夜[よる] の 、 看護師[かんごし]さん へ 。 | {へ To} the {看護師さん nurse} of the {夜 night} of {三月 March} {三日 3}. | think
+* wait .8
+石丸> … だれ 、 です か 。 | ...{だれ Who} {です is} (it)?
+* sound page-turn
+* wait 1
+* titles
+% いなかった=いる 看護師[かんごし] | The Nurse Who Wasn't There
+[xn2nurses wide cut=fade] The nurses' station that night. Ishimaru stands behind the long desk, with the envelope in front of them. Bandō has a paper cup.
+* clock 22:00
+ishimaru 120 plain wear=scrubs
+bando 284 plain wear=scrubs hold=papercuphot,r
++ xn2longdesk 170 168 128
++ xn2thanks 186 146 34
+坂東> ココア の ボタン を 押[お]したら=押す 、 お茶[ちゃ] だった 。 | (I) {押したら pressed} the {ココア cocoa} {ボタン button}, and (it) {だった was} {お茶 tea}.
+石丸> 昨日[きのう] は 、 コーン スープ でした=です ね 。 | {昨日 Yesterday} (it) {でした was} {コーン corn} {スープ soup}, {ね wasn't it}?
+坂東> もう 、 何[なに] が 出[で]て=出る も 、 驚[おどろ]かない=驚く よ 。 | {何+が+出て+も Whatever comes out}, (I)'m {驚かない not surprised} {もう any more}.
+* wait .5
+石丸> 坂東[ばんどう]さん 。 三月[さんがつ] 三日[みっか] の 夜[よる] は 、 だれ が いました=いる っけ 。 | {坂東さん Bandō}, {だれ who} {いました was} (here) on the {夜 night} of {三月 March} {三日 3}, again?
+bando sweat
+坂東> … さあ 。 表[ひょう] を 見[み]れば=見る 、 わかる よ 。 | ...{さあ Well}. {見れば If you look at} the {表 list}, (you)'ll {わかる know}.
+* sound page-turn
+[tabletop close] The list for that night. Two nurses, Bandō and Ogata, and one doctor. That's everybody.
++ xn2duty 170 106 160
+* mark list
+* wait 1
+石丸> 坂東[ばんどう]さん と 、 緒方[おがた]さん 。 … お二人[ふたり] だけ 。 | {坂東さん Bandō} {と and} {緒方さん Ogata}. ...{だけ Only} the {お二人 two of you}. | off
+[xn2nurses mid] Bandō puts down his cup without drinking from it.
+ishimaru 92 plain wear=scrubs
+bando 248 plain wear=scrubs
+* mark nurses
+坂東> あの 夜[よる] は ね 、 九百一[きゅうひゃくいち] の 患者[かんじゃ]さん が 急変[きゅうへん] して 、 二人[ふたり] とも 、 朝[あさ] まで そこ に いた=いる ん だ 。 | {あの That} {夜 night}, the {患者さん patient} in {九百一 901} {急変 took a sudden turn for the worse}, and {二人+とも both of us} {いた were} {そこ there} {まで until} {朝 morning}.
+石丸> では 、 九百八[きゅうひゃくはち] に は … 。 | {では Then} in {九百八 908}...
+坂東> 看護師[かんごし] は 、 だれ も 行[い]ける=行く はず が なかった=ない 。 | {だれ+も No} {看護師 nurse} {はず+が+なかった could possibly have} {行ける gone}.
+* wait .8
+[xn2nurses mid] Ishimaru leans in a little. Bandō has become very interested in the lamp.
+ishimaru 92 puzzled wear=scrubs
+bando 248 sweat wear=scrubs face=1
+?> 坂東 | だから 、 私[わたし] は 、 入[はい]って いない=いる よ 。 | {だから So} {私 I} {いない didn't} {入って go in}. | 石丸
+- right | では 、 入[はい]った=入る 人[ひと] を 、 見[み]ました=見る か 。 | {では Then} did (you) {見ました see} the {人 person} who {入った went in}?
+- near | では 、 深見[ふかみ]さん の 夢[ゆめ] だった=だ ん でしょう か 。 | {では Then} {でしょう do you think} (it) {だった was} {深見さん+の Fukami's} {夢 dream}? | 夢[ゆめ] で は ない よ 。 … あ 。 いや 、 たぶん ね 。 | (It) {で+は+ない isn't} a {夢 dream}. ...{あ Oh}. {いや No}, {たぶん probably}.
+- wrong | わかりました=わかる 。 手紙[てがみ] は 、 捨[す]てましょう=捨てる 。 | (I) {わかりました understand}. {捨てましょう Let's throw away} the {手紙 letter}. | それ は だめ だ ！ … いや 、 その 、 大事[だいじ] な 手紙[てがみ] だろう 。 | (You) {だめ can't} do {それ that}! ...{いや No}, {その um}, (it) {だろう must be} an {大事 important} {手紙 letter}.
+* wait .6
+[xn2nurses7 mid] The light for room 907 comes on. Bandō looks happier than anybody has ever been to hear that bell.
+* sound doorbell
+ishimaru 184 puzzled wear=scrubs
+bando 284 happy wear=scrubs
+坂東> ほら 、 呼[よ]んで=呼ぶ いる ！ 行[い]って=行く おいで ！ | {ほら Look}, (he) {いる is} {呼んで calling}! {行って+おいで Off you go}!
+石丸> … 助[たす]かった=助かる 、 って 顔[かお] して います=いる よ 。 | ...(You) have a {助かった "saved"} {って kind of} {顔 look}, (you) know.
+* wait .6
+% 壁[かべ] の 向[む]こう の 音[おと] | A Sound Through the Wall
+[xn2wardroom mid] Uchida is sitting up in bed with the call button, and doesn't pretend to be surprised.
+* clock 22:20
+ishimaru 226 happy wear=scrubs
+uchida 104 happy down,hold wear=pajamas hold=xn2callbutton,r
++ xn2bed 104 196 124
+石丸> 内田[うちだ]さん 。 指[ゆび] は 、 治[なお]った=治る はず で は ？ | {内田さん Uchida}. Wasn't (your) {指 finger} {はず supposed to} {治った be better}?
+内田> 今日[きょう] の は 、 本当[ほんとう] に 用事[ようじ] だ 。 … 手紙[てがみ] の 話[はなし] 、 聞[き]こえた=聞こえる よ 。 | {今日 Today}, (I) {本当+に really} do have {用事 something to say}. ...(I) {聞こえた heard} {話 about} the {手紙 letter}.
+ishimaru sweat
+石丸> … 耳[みみ] 、 よすぎ ます 。 | ...(Your) {耳 ears} are {よすぎ too good}.
+* wait .6
+uchida plain
+内田> あの 夜[よる] も 、 起[お]きて=起きる いた=いる 。 一時[いちじ] ごろ 、 廊下[ろうか] を 、 何[なに] か が 通[とお]った=通る ん だ 。 | (I) {いた was} {起きて awake} {あの that} {夜 night} {も too}. {ごろ Around} {一時 one o'clock}, {何+か something} {通った passed along} the {廊下 corridor}.
+石丸> 何[なに] か 、 と いう と ？ | {何+か Something}, {と+いう+と meaning}?
+* mark squeak
+内田> キュッ 、 キュッ 、 と いう 音[おと] だ 。 足音[あしおと] じゃ ない 。 | A {音 sound} {と+いう like} {キュッ squeak}, {キュッ#2 squeak}. (It) {じゃ+ない wasn't} {足音 footsteps}.
+* sound squeak
+* wait .4
+* sound squeak
+* wait .8
+[xn2wardroom close] Uchida closes his eyes, listening to that night again.
+uchida C sleepy wear=pajamas
+内田> それ が 、 隣[となり] の 前[まえ] で 止[と]まった=止まる 。 … そして 、 朝[あさ] の 六時[ろくじ] まで 、 動[うご]かなかった=動く 。 | {それ It} {止まった stopped} {前+で outside} {隣 next door}. ...{そして And} (it) {動かなかった didn't move} {まで until} {六時 six} in the {朝 morning}.
+* wait 1
+[xn2wardroom mid] Ishimaru has gone a little pale.
+ishimaru 226 shock wear=scrubs
+uchida 104 plain wear=pajamas
++ xn2bed 104 196 124
+石丸> … そう いう 話[はなし] は 、 夜[よる] の 病院[びょういん] で は 、 ちょっと … 。 | ...{そう+いう That kind of} {話 story}, in a {病院 hospital} at {夜 night}, {ちょっと well}...
+石丸> 五時間[ごじかん] も 、 部屋[へや] の 前[まえ] に … 何[なに] か が 、 いた=いる 。 | {何+か Something} {いた was} {前+に outside} the {部屋 room}... for {五時間 five hours}.
+uchida laugh
+内田> おばけ は 、 車輪[しゃりん] なんて 使[つか]わない=使う よ 。 | {おばけ Ghosts} {使わない don't use} {車輪 wheels}.
+ishimaru puzzled
+石丸> 車輪[しゃりん] … 。 | {車輪 Wheels}...
+* wait .8
+[xn2wardhall wide] The long corridor. Ishimaru pushes on, deep in thought. Behind them, at the far end, somebody with a mop and a yellow bucket is coming the other way.
+ishimaru 250 puzzled from=right by=walk wear=scrubs hold=xn2torch,l
+kasai 60 plain
++ xn2mopcart 100 176 62
+笠井> お疲[つか]れさま です 。 | {お疲れさま+です Good evening}.
+石丸> あ 、 お疲[つか]れさま です 。 | {あ Oh}, {お疲れさま+です good evening}.
+* wait .6
+ishimaru 320 plain by=walk
+石丸> … 車輪[しゃりん] 。 車[くるま]いす ？ ベッド ？ | ...{車輪 Wheels}. A {車いす wheelchair}? A {ベッド bed}? | think
+* wait .8
+% もう いい ん です | All Right Now
+[xn2wardroom mid] Fukami is in bed with a book. She sees the envelope in Ishimaru's hand, and her smile slips.
+* clock 23:10
+ishimaru 226 sad down,hold wear=scrubs hold=xn2thanks,r
+fukami 104 happy
++ xn2bed 104 196 124
+石丸> すみません 。 まだ 、 見[み]つかりません=見つかる 。 | {すみません I'm sorry}. (I) {まだ still} {見つかりません haven't found} (them).
+fukami plain
+深見> いい の よ 。 夢[ゆめ] だった=だ の かもしれない 。 | {いい+の+よ Never mind}. {かもしれない Maybe} (it) {だった was} a {夢 dream}.
+* wait .6
+* mark trouble
+?> 深見 | こんな こと で 、 皆[みな]さん に ご迷惑[めいわく] を おかけ して … 。 もう 、 いい ん です よ 。 | To cause {皆さん everybody} {ご迷惑 trouble} over {こんな+こと something like this}... {もう+いい+ん+です Never mind now}. | 石丸
+- right | 迷惑[めいわく] だなんて 。 私[わたし] も 、 その 人[ひと] に 会[あ]いたい=会う ん です 。 | {迷惑 Trouble}? {だなんて Not at all}. {私 I} {会いたい want to meet} {その that} {人 person} {も too}.
+- near | いいえ 。 仕事[しごと] です から 、 気[き] に しないで=する ください 。 | {いいえ No}. (It) {です is} (my) {仕事 job}, so {ください please} {気+に+しないで don't worry about} (it). | … そう です ね 。 お仕事[しごと] 、 増[ふ]やして=増やす しまって 。 | ...{そう+です+ね Yes}. And (I) {しまって went and} {増やして added to} (your) {お仕事 work}.
+- wrong | そう です か 。 では 、 お返[かえ]し します=する 。 | {そう+です+か I see}. {では Then} (I) will {お返し+します return} (it). | … ええ 。 … すみません でした=です 。 | ...{ええ Yes}. ...(I) {でした was} {すみません sorry to ask}.
+&= good | 私[わたし] も 、 会[あ]いたい=会う | I Want to Meet Them, Too | 〜だなんて pushes a word away: "trouble", of all things! Then Ishimaru gives a reason of their own, so it isn't a favor any more.
+^ 「 迷惑[めいわく] だなんて 」 は 、 「 迷惑[めいわく] だ と 思[おも]わないで ください 」 と いう 気持[きも]ち です 。 「 私[わたし] も 会[あ]いたい 」 と 言[い]う と 、 深見[ふかみ]さん だけ の お願[ねが]い で は なく なります 。
+[xn2wardroom mid] Fukami has put her book down. She looks at her own right hand.
+ishimaru 226 happy wear=scrubs pose=sit
+fukami 104 plain
++ xn2bed 104 196 124
+深見> … 一[ひと]つ だけ 、 覚[おぼ]えて=覚える いる の 。 | ...(I) {いる do} {覚えて remember} {だけ just} {一つ one thing}.
+* wait .6
+深見> 少[すこ]し 、 かさかさ した=する 手[て] 。 … 毎日[まいにち] 、 水[みず] を 使[つか]う 人[ひと] の 手[て] だ と 、 思[おも]った=思う わ 。 | A {少し slightly} {かさかさ+した rough} {手 hand}. ...(I) {思った thought}, (this) {だ is} the {手#2 hand} of a {人 person} who {使う uses} {水 water} {毎日 every day}.
+&= oops | いらない=いる 一言[ひとこと] | One Word Too Few | もう、いいんです isn't "I don't want it". She's stepping back so that nobody has to go to any trouble. 仕事ですから agrees that it's trouble.
+^ 「 もう 、 いい ん です 」 は 、 「 本当[ほんとう] は お願[ねが]いしたい が 、 迷惑[めいわく] を かけたくない 」 と いう 気持[きも]ち です 。 「 仕事[しごと] です から 」 と 答[こた]える と 、 「 負担[ふたん] です 」 と 聞[き]こえる こと が あります 。
+[xn2wardroom mid] Ishimaru has come back in, a little out of breath.
+ishimaru 226 sweat wear=scrubs
+fukami 104 puzzled
++ xn2bed 104 196 124
+石丸> あの 。 私[わたし] が 、 会[あ]いたい=会う ん です 。 その 人[ひと] に 。 | {あの Um}. {私 I} {会いたい want to meet} (them). {その That} {人 person}.
+* wait .8
+fukami happy
+深見> … まあ 。 じゃあ 、 二人[ふたり] で 待[ま]ちましょう=待つ か 。 | ...{まあ Oh my}. {じゃあ Then} {待ちましょう shall we wait} {二人+で together}?
+&= always
+% とは 限[かぎ]らない=限る | Not Necessarily
+[xn2nurses wide cut=fade] The nurses' station. Ishimaru has lined up three notes on the long desk. Bandō is trying to leave, and can't.
+* clock 2:00
+ishimaru 120 plain wear=scrubs
+bando 284 sweat wear=scrubs
++ xn2longdesk 170 168 128
++ xn2thanks 186 146 34
+石丸> 一時[いちじ] から 六時[ろくじ] まで 、 五時間[ごじかん] 。 お医者[いしゃ]さん に も 、 聞[き]きました=聞く 。 違[ちが]う そう です 。 | {から From} {一時 one} {まで to} {六時 six}: {五時間 five hours}. (I) {聞きました asked} the {お医者さん doctor} {も too}. {違う Not them}, {そう+です apparently}.
+石丸> つまり 、 あの 夜[よる] 、 ここ に は 、 だれ も いなかった=いる こと に なります=なる 。 | {つまり In other words}, {なります it would mean} that {だれ+も+いなかった there was nobody} {ここ here} {あの that} {夜 night}.
+* wait .8
+[xn2nurses mid] Bandō rubs his neck. He talks to the paper cup, not to Ishimaru.
+ishimaru 92 puzzled wear=scrubs
+bando 248 tired wear=scrubs hold=papercuphot,r
+* mark hint
+坂東> … 石丸[いしまる]さん 。 病院[びょういん] で 働[はたら]いて=働く いる 人[ひと] は 、 看護師[かんごし] と 医者[いしゃ] とは 限[かぎ]らない=限る よ 。 | ...{石丸さん Ishimaru}. The {人 people} who {働いて+いる work} in a {病院 hospital} {とは+限らない aren't necessarily} {看護師 nurses} {と and} {医者 doctors}.
+ishimaru shock
+石丸> … え ？ | ...{え What}?
+bando plain
+坂東> 私[わたし] は 、 何[なに]も 言[い]って いない=いる 。 … 見回[みまわ]り に 行[い]って=行く くる 。 | {私 I} {何も+言って+いない haven't said anything}. ...(I)'m {行って+くる going} on (my) {見回り rounds}.
+bando offR by=walk
+* wait 1
+?? 内田[うちだ]さん が 聞[き]いた=聞く 「 キュッ 、 キュッ 」 は 、 何[なん] の 音[おと] だ と 考[かんが]えられます=考える か 。 | 廊下[ろうか] で 使[つか]う 、 車輪[しゃりん] の ついた=つく 道具[どうぐ] の 音[おと] です 。 | 新[あたら]しい 靴[くつ] で 、 走[はし]る 音[おと] です 。 | 隣[となり] の 部屋[へや] の 、 窓[まど] が 開[あ]く 音[おと] です 。
+= squeak | Not footsteps, and it stopped outside 908 for five hours. You've already seen something with wheels go by tonight. | What do you think the squeak was?
+^ 「 足音[あしおと] じゃ ない 」 、 そして 「 おばけ は 車輪[しゃりん] なんて 使[つか]わない 」 と 、 内田[うちだ]さん は 言[い]いました 。 今夜[こんや] も 、 廊下[ろうか] を 、 車輪[しゃりん] の ついた 物[もの] が 通[とお]りました 。
+[xn2nurses wide] Ishimaru writes something on a slip of paper, and leaves it under the envelope. Then they go, too. Nobody's at the desk.
+* clock 4:00
+ishimaru 176 plain wear=scrubs
++ xn2longdesk 170 168 128
++ xn2thanks 236 146 34
+* sound write
+石丸> 「 お心当[こころあ]たり=心当たり の 方[かた] へ 。 どうぞ 、 お持[も]ち ください 。 」 | {へ To} the {方 person} {お心当たり+の who has an idea what this is}. {どうぞ Please} {お持ち+ください take (it)}. | think
+ishimaru offL by=walk
+* wait 1.2
+[xn2nurses wide] The empty desk, the lamp and the envelope. From somewhere in the corridor comes a sound.
+* noise none
++ xn2longdesk 170 168 128
++ xn2thanks 236 146 34
+* wait 1
+* sound squeak
+* wait .7
+* sound squeak
+* wait 1.5
+[xn2wardhall wide] The corridor. Bandō holds out a paper cup to the person with the mop. He's looking the other way, as if the cup had nothing to do with him.
+* clock 4:20
+bando 120 plain wear=scrubs hold=papercuphot,r
+kasai 226 puzzled
++ xn2mopcart 282 176 62
+坂東> お疲[つか]れさま 。 … お茶[ちゃ] が 、 一[ひと]つ 余[あま]って いる ん だ 。 | {お疲れさま Good evening}. ...(I) {いる have} {一つ one} {お茶 tea} {余って too many}.
+笠井> … いつも 、 余[あま]ります=余る ね 。 | ...(You) {いつも always} {余ります have one too many}, {ね don't you}?
+bando happy
+坂東> あの 機械[きかい] は 、 言[い]う こと を 聞[き]かない=聞く から ね 。 | {から Because} {あの that} {機械 machine} {聞かない doesn't listen}.
+* wait .8
+bando plain
+坂東> … 机[つくえ] の 上[うえ] に 、 手紙[てがみ] が ある よ 。 | ...{ある There is} a {手紙 letter} {上+に on} the {机 desk}.
+kasai sad
+* wait 1.2
+笠井> … 手紙[てがみ] は 、 看護師[かんごし]さん へ 、 でしょう ？ | ...The {手紙 letter} is {へ for} a {看護師さん nurse}, {でしょう isn't it}?
+* wait .8
+笠井> … 机[つくえ] は 、 ふいて おきます 。 | ...(I)'ll {ふいて+おきます wipe} the {机 desk}.
+* sound squeak
+* wait 1.5
+[xn2nursesday wide cut=fade] Morning. Ishimaru and Bandō stand at the long desk, looking at the envelope.
+* clock 6:10
+* noise birds
+ishimaru 110 puzzled wear=scrubs
+bando 284 plain wear=scrubs
++ xn2longdesk 170 168 128
++ xn2thanks 236 146 34
+石丸> … だれ も 、 持[も]って=持つ いきません=行く でした 。 | ...{だれ+も Nobody} {持って+いきません+でした took} (it).
+* wait .6
+[xn2nursesday mid] Ishimaru bends over the desk, and stops.
+ishimaru 92 shock wear=scrubs
+bando 248 plain wear=scrubs
+石丸> 坂東[ばんどう]さん 。 机[つくえ] が … きれい に なって=なる います=いる 。 封筒[ふうとう] の 下[した] だけ 、 ふかず に 。 | {坂東さん Bandō}. The {机 desk} {なって+います has become}... {きれい clean}. {だけ Only} {下 under} the {封筒 envelope} {ふかず+に hasn't been wiped}.
+* wait 1
+bando happy
+坂東> … 触[さわ]れなかった=触る ん だ ね 。 | ...(They) {触れなかった couldn't touch} (it).
+* sound heartbeat
+* wait .8
+石丸> え ？ 今[いま] 、 「 だれ が 」 触[さわ]れなかった=触る って … 。 | {え What}? {今 Just now}, {だれ "who"} {触れなかった couldn't touch} (it)...?
+bando sweat
+坂東> … 九階[きゅうかい] 、 異常[いじょう] なし 。 帰[かえ]ろう=帰る 。 | ...{九階 Ninth floor}, {異常+なし nothing to report}. {帰ろう Let's go home}.
+* wait 1.2
+&= before
+[xn2wardday mid] Fukami, in bed by the bright window, holds out an envelope.
+* noise none
+fukami 104 plain down,reach hold=xn2thanks,r
++ xn2bed 104 196 124
+深見> 暗[くら]くて=暗い 、 顔[かお] も 見[み]えなかった=見える の 。 でも 、 朝[あさ] まで 、 ずっと 手[て] を 握[にぎ]って=握る いて=いる くださった=くださる の 。 | (It) was {暗くて dark}, and (I) {見えなかった couldn't see} (their) {顔 face}. {でも But} (they) {握って+いて+くださった held} (my) {手 hand} {ずっと the whole time}, {まで until} {朝 morning}.
+[tabletop close] The log for that night. Next to "on duty", there's nothing.
++ xn2diarymarch 170 116 200
+坂東> あの 夜[よる] 、 看護師[かんごし] は だれ も 、 九百八[きゅうひゃくはち] に 入[はい]って いない=いる 。 | {だれ+も No} {看護師 nurse} {入って+いない went into} {九百八 908} {あの that} {夜 night}. | off
+&= next | とても 静[しず]か な 誕生日[たんじょうび] | A Very Quiet Birthday
+[xn2nurses mid] Ishimaru has a small cake behind their back, and a finger to their lips.
+ishimaru 170 happy wear=scrubs
+石丸> しっ 。 … 今夜[こんや] だけ は 、 絶対[ぜったい] に 、 静[しず]か に 。 | {しっ Shh}. ...{今夜+だけ+は Tonight of all nights}, {絶対+に absolutely} {静か+に quiet}.
+* sound doorbell
+? 三月[さんがつ] 三日[みっか] の 夜[よる] 、 看護師[かんごし] は どこ に いました=いる か 。 | 二人[ふたり] とも 、 九百一号室[きゅうひゃくいちごうしつ] に いました=いる 。 | 二人[ふたり] とも 、 九百八号室[きゅうひゃくはちごうしつ] に いました=いる 。 | 一人[ひとり] は 、 家[いえ] に 帰[かえ]って=帰る いました=いる 。
+= nurses | Both of them were with the patient in 901 until morning. So it can't have been a nurse. | Where were the nurses on the night of March 3?
+^ 「 二人[ふたり] とも 、 朝[あさ] まで そこ に いた 」 と 、 坂東[ばんどう]さん が 言[い]いました 。 「 そこ 」 は 、 九百一号室[きゅうひゃくいちごうしつ] です 。
+? 「 看護師[かんごし] と 医者[いしゃ] とは 限[かぎ]らない=限る 」 と いう の は 、 どういう 意味[いみ] です か 。 | ほか の 仕事[しごと] の 人[ひと] も いる 、 と いう 意味[いみ] です 。 | 看護師[かんごし] と 医者[いしゃ] だけ が いる 、 と いう 意味[いみ] です 。 | 看護師[かんごし] も 医者[いしゃ] も 、 足[た]りない=足りる と いう 意味[いみ] です 。
+= hint | 〜とは限らない is "not necessarily". Bandō can't say a name, so he tells them where to look. | What does Bandō's hint mean?
+^ 「 〜 とは 限[かぎ]らない 」 は 、 「 いつも そう だ と は 言[い]えない 」 と いう 意味[いみ] です 。 坂東[ばんどう]さん は 、 名前[なまえ] を 言[い]わず に 、 ヒント を くれました 。
+? 深見[ふかみ]さん が 「 もう 、 いい ん です 」 と 言[い]った=言う の は 、 なぜ です か 。 | 皆[みな]さん に 、 迷惑[めいわく] を かけたくない=かける から です 。 | その 人[ひと] に 、 もう 会[あ]った=会う から です 。 | 手紙[てがみ] の 内容[ないよう] が 、 間違[まちが]って=間違う いた=いる から です 。
+= trouble | She'd rather do without than be a bother. That's Fukami all over. | Why did Fukami say that it was all right now?
+^ 「 こんな こと で 、 ご迷惑[めいわく] を おかけ して 」 と 、 先[さき] に 謝[あやま]って います 。 あきらめた の で は なく 、 遠慮[えんりょ] して いる の です 。
+~ 〜とは限らない: not necessarily. 〜はずがない: it can't be. 〜だなんて pushes a word away. And when an envelope hasn't moved but the desk around it is clean, somebody has been there.
+^ 「 はず が ない 」 は 、 理由[りゆう] が あって 、 「 絶対[ぜったい] に ない 」 と 思[おも]う とき に 使[つか]います 。 「 とは 限[かぎ]らない 」 は 、 「 そう で は ない こと も ある 」 です 。

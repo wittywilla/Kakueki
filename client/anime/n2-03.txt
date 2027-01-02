@@ -88,7 +88,7 @@ ken puzzled
 ken 50 puzzled
 penda 288 plain hip,hip
 * wait 1.2
-青木> 左[ひだり] が 十[とお] 。 右[みぎ] は 、 ゼロ 。 | {十足 Ten} {左 left} shoes. And {ゼロ not a single} {右 right} one.
+青木> 左[ひだり] が 十[とお] 。 右[みぎ] は 、 ゼロ 。 | {十 Ten} {左 left} shoes. And {ゼロ not a single} {右 right} one.
 ペン田> 最初[さいしょ] の 一[ひと]つ は 、 五年前[ごねんまえ] だ 。 | The {最初 first} one came {五年前 five years ago}.
 ken plain
 * wait .6

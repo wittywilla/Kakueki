@@ -26,6 +26,7 @@ My First Local Train also has an **episode 0**, for somebody who knows no Japane
 8. **The same troupe plays in every series.** Studio Norikoshi has a small company of actors, so Haru in one series isn't Haru in another. Only Mike is always the station cat, and no series ever explains it. How much Mike talks is set for each series: all day long in one, a single line that may not have been heard in another. Don't "correct" it. Hello, Mike and My First Local Train share a station and most of their cast, but they're separate tellings: what happens in one hasn't happened in the other.
 9. People are "they" in English unless the story says otherwise.
 10. Before you finish, add new facts to that series' list below.
+11. **Say how the series is watched,** with `@ watch in order` or `@ watch any order` in `client/anime/series.txt`. All the series so far are in order. Even where each episode is a small story of its own, as in *Five Minutes to the Last Train*, every one adds a clue.
 
 ---
 
