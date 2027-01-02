@@ -44,6 +44,7 @@
 @ word 上下[じょうげ] | top and bottom, which way up
 @ word 受付日[うけつけび] | the date something was received
 @ word 留守[るす] | being away
+@ word なりすぎて | becoming too (much)
 [corridor wide time=night] The corridor outside Lost Property. Maimai is about three meters away, and coming as fast as possible.
 * clock 20:10
 * noise none

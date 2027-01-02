@@ -53,6 +53,9 @@
 @ word 知[し]らせ | news, a notice
 @ word 運[はこ]び | a stage reached (〜運びとなりました, it has been arranged that)
 @ word 飛[と]ばしました | went at full speed
+@ word 返却[へんきゃく] | giving something back
+@ word 申請書[しんせいしょ] | an application form
+@ word まとめて | all together
 [lostoffice wide time=dawn] Monday morning. Aoki is first in. One sheet of paper lies in the middle of the desk, perfectly straight.
 * clock 8:40
 * noise office

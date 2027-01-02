@@ -44,6 +44,7 @@
 @ word 泣[な]き顔[がお] | a crying face
 @ word ころ | the time when
 @ word 三十二通[さんじゅうにつう] | thirty-two letters
+@ word 念[ねん] | care (念のため: just in case)
 [lostoffice wide time=night] The same night. Aoki and Penda stand a long way apart, and neither of them knows where to look.
 * clock 21:40
 * noise none

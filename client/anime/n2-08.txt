@@ -54,6 +54,7 @@
 @ word 確認中[かくにんちゅう] | being checked
 @ word いくらでも | as many as you like
 @ word 言[い]いかけて | starting to say
+@ word わからない | can't tell
 [lostoffice wide] The shelves have been pushed back to make room. A paper banner hangs on the wall: "Year-End Party". Penda is straightening chairs that are already straight.
 * clock 16:30
 * noise office

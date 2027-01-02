@@ -357,7 +357,7 @@ add('xn5cgloveone', `<g transform="scale(-1 1)">${p('M-17 0q-4-20-3-30q-11-4-13-
 // A red left sneaker that isn't awake, for people to hold, and the underside of it.
 const sneaker = '#E2503F', sneakerShape = (mark = '') => p('M-32 0Q-35-22-32-40Q-30-45-24-43Q-10-38 2-43Q8-44 9-39Q12-25 24-19Q41-15 42 0z', sneaker, 2.8) + p('M24-19Q41-15 42 0H22Q18-12 24-19z', '#FFF9EC', 2) + p('M-35-1H42q5 1 4 6t-6 5H-32q-5 0-5-5t2-6z', '#FFF9EC', 2.6) + L('M12-29l8-4M15-23l8-5', 3.4) + L('M12-29l8-4M15-23l8-5', 1.6, '#FFF9EC') + mark;
 add('xn5csneaker', sneakerShape(), [50, 48], [0, -18, 48, 0]);
-add('xn5csneakertag', sneakerShape(L('M-26-36q-18 4-20 18', 1.6) + b(-64, -20, 36, 22, '#FFFEF8', 2, 2) + say(-46, -5, 9, 'くつ 1')), [66, 48], [0, -18, 60, 0]);
+add('xn5csneakertag', sneakerShape(L('M-26-36q-18 4-20 18', 1.6) + b(-64, -20, 36, 22, '#FFFEF8', 2, 2) + say(-46, -5, 9, 'くつ 1')), [66, 48], [0, -15, 60, 0]);
 add('xn5csoleclean', p('M-70 6q-4-30 24-30q20 2 40-2q34-10 56-6q26 6 24 30q-2 26-34 28q-24 0-48-6q-22-2-36 4q-22 4-26-18z', '#FFF9EC', 3) + many(9, i => L(`M${-52 + i * 13} -14l6 14-6 14`, 2, '#E3D9C4')) + b(-14, -10, 34, 20, '#F0A93B', 4, 2) + say(3, 5, 13, '23'), [76, 36]);
 add('xn5cfootlegs', [-44, 44].map((x, i) => `<g transform="translate(${x} 0)">${p('M-20-220H20L16-26H-16z', i ? '#4C5F86' : '#54689A', 3) + p('M-18-26h34q4 10 22 14q10 4 8 14h-64z', '#5A4636', 3)}</g>`).join(''), [94, 220]);
 add('xn5cpotflower', L('M0-34q-3-24 2-42', 3, '#5E9A55') + p('M1-50q-16 0-18-12q14-2 18 12zM1-44q14-2 18-14q-14-2-18 14z', '#7DB56E', 1.8) + many(6, i => o(2 + 9 * Math.cos(i * 1.047), -82 + 9 * Math.sin(i * 1.047), 6, 6, '#FFE08A', 1.6)) + o(2, -82, 5.5, 5.5, '#E8A03C', 1.6), [22, 98]);
