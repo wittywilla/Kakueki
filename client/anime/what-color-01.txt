@@ -1,0 +1,159 @@
+# a-what-color-1 | NEW | なにいろ ？ | What Color Is It?
+@ kind anime
+@ series what-color 1
+@ subtitles on
+@ about A chameleon hides in a museum at night. It's always one picture too late.
+@ stamp round double #B3352B #0B6291 | なにいろ ？ | あか あお きいろ | x0chamred 50 74 72
+@ cast サカイ clerk C Sakai
+@ cast イロ kid G The chameleon
+@ word まえ | the front
+@ word カメレオン | a chameleon
+@ word ねこ | a cat
+@ word なにいろ | what color
+@ word あか | red
+@ word あお | blue
+@ word きいろ | yellow
+@ word だれ | who
+@ word いない | not here
+@ word こんばんは | good evening
+@ word え | huh?
+@ word は | the start of a sneeze
+@ word はくしょん | achoo!
+@ word くろ | black
+@ word トマト | a tomato
+@ word うみ | the sea
+@ word レモン | a lemon
+% あか | Red
+[museum wide time=evening] A museum, after everybody has gone home. Sakai, the night guard, looks at a big red picture.
++ x0wallred 216 192 100 back
++ x0hidered 216 140 90 back
+clerk 70 plain
+サカイ> … あか 。 | ...Red.
+* wait .5
+clerk happy
+サカイ> はい 。 あか 。 | Yes. Red.
+clerk offL by=walk in=1.6
+* wait .4
+[museum wide time=evening] The same red picture. In the middle of it, one round eye opens.
++ x0wallred 170 192 100 back
++ x0hidered 170 140 90 back
+* wait .8
+* sound pop
++ x0chameyes 170 140 90
+* mark eye
+* wait 1
+% あお ！ ？ | Blue?!
+[museum wide time=evening cut=wipe] The next picture is blue. A red chameleon is sitting right in front of it, perfectly still. Sakai comes in.
++ x0wallblue 216 192 100 back
++ x0chamred 216 140 90 id=cham
+clerk 60 plain from=left by=walk in=1.3
+サカイ> … あお 。 | ...Blue.
+* wait .6
+clerk shock
+サカイ> … あか ！ ？ | ...RED?!
+clerk 60 sweat back=1
+* wait .5
+* hide cham
+* sound pop
++ x0chamblue 216 140 90
+* wait .4
+clerk 60 puzzled back=0
+?> サカイ | … なにいろ ？ | ...What color is it? | イロ | off
+- right | あお 。 | Blue.
+- near | あか 。 | Red. | あか ！ ？ … なにいろ ？ | RED?! ...What color is it?
+- wrong | こんばんは 。 | Good evening. | こんばんは … え ！ ？ | Good evening... wait, what?!
+clerk sweat
+サカイ> … はい 。 あお 。 | ...Yes. Blue.
+clerk offL by=walk in=1.4
+% きいろ … | Yellow...
+[museum wide time=evening cut=wipe] A yellow picture. The chameleon runs up to it, still blue. It tries red. Then it tries yellow.
++ x0wallyellow 200 192 100 back
++ x0chamblue -40 140 90 id=c1
+* sound running
+* move c1 200 140 in=1
+* wait .4
+* hide c1
+* sound pop
++ x0chamred 200 140 90 id=c2
+* wait .6
+* hide c2
+* sound pop
++ x0chamyellow 200 140 90 id=c3
+* wait .6
+* hide c3
++ x0hideyellow 200 140 90
+* mark yellow
+* wait .5
+[museum wide time=evening] Sakai comes very close to the yellow picture. There's nothing to see at all. Then something sneezes.
++ x0wallyellow 216 192 100 back
++ x0hideyellow 216 140 90 id=hid back
+clerk 84 puzzled
+サカイ> … きいろ … | ...Yellow...
+* wait .7
+イロ> … は … は … | ...Ah... ah... | off
+clerk plain
+* hide hid
+* camera shake
++ x0chamred 216 140 90
+イロ> はくしょん ！ ！ | ACHOO!! | off
+clerk shock
+* mark sneeze
+?> サカイ | だれ ！ ？ | Who's there?! | イロ | off
+- right | こんばんは 。 | Good evening.
+- near | きいろ ！ | Yellow! | きいろ ？ … だれ ！ ？ | Yellow? ...Who's there?!
+- wrong | だれ も いない よ 。 | Nobody's here. | いない ？ … だれ ！ ？ | Nobody? ...WHO?!
+&= good | こんばんは ！ | Good Evening! | あか is red, あお is blue and きいろ is yellow. And こんばんは is always polite, even from a picture.
+^ あか 、 あお 、 きいろ 。 つぎ は なにいろ です か 。
+[museum wide time=evening] The chameleon sits in front of the yellow picture, as red as can be. Sakai bows to it.
++ x0wallyellow 216 192 100 back
++ x0chamred 216 140 90
+clerk 80 happy pose=bow
+サカイ> こんばんは 。 | Good evening.
+clerk laugh pose=none
+サカイ> … あか ！ | ...Red!
+* sound sparkle
+&= oops | だれ も いない ？ | Nobody? | If nobody was there, who said "nobody's here"? Sakai thought about that all night.
+^ 「 だれ も いない よ 。 」 … だれ が 言[い]いました=言う か 。
+[museum wide time=evening] Sakai stares at the yellow picture and sweats. The chameleon is hiding again, apart from one eye.
++ x0wallyellow 216 192 100 back
++ x0hideyellow 216 140 90 back
++ x0chameyes 216 140 90
+clerk 80 sweat
+サカイ> … きいろ 。 はい 。 きいろ 。 | ...Yellow. Yes. Yellow.
+clerk offL by=run in=.8
+* wait .4
+&= always
+% … いない … | ...Not Here...
+[museum wide time=evening cut=iris] Later that night. Sakai goes around all the pictures again, and finds nobody.
++ x0wallred 86 192 84 back
++ x0wallblue 254 192 84 back
+clerk 60 puzzled
+サカイ> あか … いない 。 | Red... not here.
+clerk 230 puzzled by=walk in=1.6
+サカイ> あお … いない 。 | Blue... not here.
+* wait .5
+[museum wide time=evening] Sakai turns to go home. The chameleon is on Sakai's back, fast asleep.
+clerk 170 plain back=1
++ x0chamblue 172 132 54
+* sound char-sleepy
+* mark back
+* wait 1.2
+サカイ> … いない 。 | ...Not here.
+* wait .8
+&= next | くろ … | Black...
+[museum wide time=night] Every light in the museum has gone out. Only one round eye is left.
++ x0dark 170 192 100
++ x0chameyes 170 140 110
+* wait .5
+サカイ> なにいろ ！ ？ | What color?! | off
+? トマト は 、 なにいろ です か 。 | あか | あお | きいろ
+= | あか is red, like a tomato. | What color is a tomato? | Red | Blue | Yellow
+^ トマト は あか です 。
+? うみ は 、 なにいろ です か 。 | あお | あか | きいろ
+= | あお is blue, like the sea. | What color is the sea? | Blue | Red | Yellow
+^ うみ は あお です 。
+? きいろ の 絵[え] の まえ に 、 だれ が いました=いる か 。 | カメレオン | ねこ | だれ も いない
+= sneeze | Something in the yellow picture sneezed, and turned bright red. | Who was in front of the yellow picture? | A chameleon | A cat | Nobody
+^ カメレオン です 。 はくしょん ！
+~ なにいろ？ asks "what color?" So far you have あか, red, あお, blue, and きいろ, yellow.
+^ 「 なにいろ ？ 」 「 あか ！ 」

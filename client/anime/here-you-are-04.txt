@@ -191,7 +191,7 @@ haru shock
 マイマイ> … みず 、 どうぞ 。 | ...Have some water. | off
 * wait .8
 &= next | なにいろ ？ | What Color Is It?
-[paving wide] A red wall, or nearly. Two round eyes open in the middle of it.
+[paving wide] A red wall, or nearly. One round eye opens in the middle of it.
 + x0wallred 170 192 100
 + x0wallredeyes 170 192 100
 * wait .5

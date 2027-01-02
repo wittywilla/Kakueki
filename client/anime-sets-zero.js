@@ -141,3 +141,13 @@ for (const [name, c] of Object.entries(COLORS)) {
 }
 add('x0chameyes', chamEye(), [46, 52]);
 add('x0wallredeyes', `<g transform="translate(0 -62)">${chamBody(COLORS.red, 'rgba(42,36,51,.22)', 1.6) + chamEye()}</g>`, [60, 118]);
+COLORS.gray = '#AEB2BA';
+add('x0chamgray', chamBody(COLORS.gray, K, 2.4) + chamEye(-.4) + L('M36-27q6-4 11 0', 1.8), [60, 56]);
+// Every color at once: stripes that stay inside the body, because they're drawn in its own shape.
+add('x0chamrainbow', chamBody(COLORS.pink, K, 2.4) + [['#E5483F', -25, 20], ['#F6923E', -15, 25], ['#FFD04A', -5, 27], ['#5FAE6B', 5, 24], ['#4C86C6', 14, 20]].map(([c, x, h]) => `<path d="M${x}-9q-3-${h / 2} 2-${h}" fill="none" stroke="${c}" stroke-width="8" stroke-linecap="round"/>`).join('') + chamEye() + L('M36-29q6 4 11-2', 1.8), [60, 56]);
+// A power cut. x0dark covers everything; x0darkglow leaves a round pool of warm light around y=-60.
+const blackout = hole => `<path fill-rule="evenodd" d="M-320-420H320V160H-320z${hole}" fill="#15131C"/>`;
+add('x0dark', blackout(''), [320, 420]);
+add('x0darkglow', `<circle cx="0" cy="-60" r="100" fill="#FFD04A" opacity=".28"/>` + blackout('M-100-60a100 100 0 1 0 200 0a100 100 0 1 0-200 0z'), [320, 420]);
+add('x0flashlight', b(-22, -12, 26, 12, '#4A4F5C', 3, 2.2) + p('M4-14l12-5v26l-12-5z', '#8FB3D9', 2.2) + L('M16-18v24', 3, '#FFE38A') + L('M-12-12v-3h7v3', 2), [24, 21], [-12, -6, 0, 0]);
+add('x0teacup', p('M-12-18h24q0 14-6 18h-12q-6-4-6-18z', '#6F9E8A', 2.2) + o(0, -18, 12, 3.2, '#B9D27A', 2) + L('M-4-26q-3-4 0-7M4-26q-3-4 0-7', 1.5, '#9AA3AD'), [14, 36], [0, 0, 90, 0]);

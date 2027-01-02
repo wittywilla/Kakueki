@@ -52,3 +52,8 @@
 @ theme here-you-are
 @ season 1 4 | 一[ひと]つ の りんご | One Apple
 @ about One apple is passed on, and on, and on, until it comes home. Maimai gets there just too late, and does the kindest thing of all.
+## what-color | NEW | なにいろ ？ | What Color Is It?
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme what-color
+@ season 1 4 | イロ と サカイ | Iro and Sakai
+@ about A chameleon tries to hide in a museum at night. A guard is afraid of the dark. Neither of them is very good at it.

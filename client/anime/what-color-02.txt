@@ -1,0 +1,144 @@
+# a-what-color-2 | NEW | くろ … | Black...
+@ kind anime
+@ series what-color 2
+@ subtitles on
+@ about The lights go out. For once, nobody can see what color anybody is.
+@ stamp square dashed #3A3644 #8A6414 | くろ | しろ きいろ | x0chamyellow 50 74 72
+@ cast サカイ clerk C Sakai
+@ cast イロ kid G Iro
+@ word いない | not here
+@ word カメレオン | a chameleon
+@ word クロ | Kuro, a name that means black
+@ word はくしょん | achoo!
+@ word なにいろ | what color
+@ word くろ | black
+@ word しろ | white
+@ word きいろ | yellow
+@ word あか | red
+@ word だれ | who
+@ word いろ | a color
+@ word イロ | Iro, the chameleon's name
+@ word なまえ | a name
+@ word なに | what
+@ word こんばんは | good evening
+@ word みどり | green
+@ word だいじょうぶ | all right, okay
+@ word ゆき | snow
+@ word よる | night
+% しろ | White
+[museum wide time=evening] The next night. Sakai shines a flashlight on a white picture. A white chameleon is holding its breath.
++ x0wallwhite 216 192 100 back
++ x0hidewhite 216 140 90 back
+clerk 70 plain hold=x0flashlight,r
+サカイ> … しろ 。 | ...White.
+* wait .4
+clerk puzzled
+サカイ> … しろ ？ | ...White?
+* wait .6
+* sound pop
++ x0chameyes 216 140 90
+clerk plain
+* sound thunder
+* camera shake
+* wait .4
+% くろ ！ ！ | Black!!
+[museum wide time=night] The lights go out, and so does the flashlight. Everything is black. There's only one round eye.
+* sound switch-off
+clerk 90 cry
++ x0dark 170 192 100
++ x0chameyes 230 140 100
+* wait .7
+サカイ> … くろ 。 | ...Black. | off
+* wait .7
+サカイ> … くろ ！ ！ | ...BLACK!! | off
+* sound heartbeat
+* mark dark
+?> サカイ | … な 、 なにいろ ？ | ...W-what color? | イロ | off
+- right | くろ 。 | Black.
+- near | しろ 。 | White. | しろ ？ … いいえ … なにいろ ？ | White? ...No... What color?
+- near | こんばんは 。 | Good evening. | だ 、 だれ ！ ？ … なにいろ ？ | W-who's that?! ...What color?
+サカイ> だれ か … | Somebody... | off
+* wait .5
+[museum wide time=night] Something begins to shine in the dark. The chameleon has turned yellow, and it's glowing. Sakai is sitting on the floor.
++ x0darkglow 156 192 100
++ x0chamyellow 210 192 90
+* sound sparkle
+clerk 100 cry pose=sit
+* wait .6
+clerk plain
+サカイ> … きいろ … | ...Yellow...
+* mark lamp
+* wait .7
+% なまえ 、 なに ？ | What's Your Name?
+[museum wide time=night] The chameleon walks slowly up to Sakai, still shining. Sakai wipes away a tear.
++ x0darkglow 150 192 120
++ x0chamyellow 260 192 90 id=cham
+clerk 80 sad pose=sit
+* move cham 190 192 in=1.6
+* wait .5
+イロ> … だいじょうぶ ？ | ...Are you all right? | off
+clerk happy
+サカイ> … はい 。 だいじょうぶ 。 | ...Yes. I'm all right.
+* wait .4
+?> サカイ | なまえ 、 なに ？ | What's your name? | イロ | off
+- right | イロ 。 | Iro.
+- near | きいろ 。 | Yellow. | きいろ ？ … なまえ は ？ | Yellow? ...And your name?
+- wrong | だれ も いない よ 。 | Nobody's here. | … いる よ 。 | ...Yes, you are.
+&= before
+[museum wide time=evening] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
++ x0wallyellow 216 192 100 back
++ x0chamred 216 140 90
+clerk 80 shock
+イロ> はくしょん ！ | Achoo! | off
+サカイ> だれ ！ ？ | Who's there?!
+&= good | イロ ！ | Iro! | いろ means "color", and it's the chameleon's name, too. So きいろ sounds a little like "Yellow Iro"!
+^ なまえ は イロ です 。 いま は 、 き ・ イロ です 。
+[museum wide time=night] Sakai and the yellow chameleon sit side by side on the floor, in a small circle of light.
++ x0darkglow 158 192 120
++ x0chamyellow 216 192 90
+clerk 100 laugh pose=sit
+サカイ> イロ ！ … きいろ ！ | Iro! ...Ki-iro!
+イロ> はい ！ | Yes! | off
+* sound laugh
+&= oops | … いる よ 。 | ...Yes, You Are. | いない is "not here", and いる is "here". Whoever glows in the dark is いる.
+^ 「 いない 」 の はんたい は 「 いる 」 です 。
+[museum wide time=night] The chameleon has closed its eye to hide. It's still glowing. Sakai can't help smiling.
++ x0darkglow 150 192 120
++ x0hideyellow 210 192 90
+clerk 90 laugh pose=sit
+サカイ> … きいろ 。 | ...Yellow.
+* wait .6
+イロ> … はい 。 | ...Yes. | off
+&= always
+% … みどり ？ | ...Green?
+[museum wide time=evening cut=iris] The lights come back on. Sakai has gone to fetch something. The chameleon is white again, and very pleased.
+* sound switch-on
++ x0wallwhite 170 192 100 back
++ x0hidewhite 170 140 90 back
++ x0chameyes 170 140 90
+* wait 1
+[museum wide time=evening] Sakai has brought two cups. One is for the chameleon. It turns as green as the tea.
+clerk 90 happy hold=x0teacup,r
++ x0teacup 176 192 90
++ x0chamgreen 250 192 90
+サカイ> どうぞ 。 | Here you are.
+イロ> … みどり ！ | ...Green! | off
+* mark tea
+* wait .8
+&= next | ピンク ！ ？ | Pink?!
+[museum wide] Morning. A green picture, with something very pink in front of it.
++ x0wallgreen 170 192 100 back
++ x0champink 170 140 90
+* wait .6
+イロ> … ！ | ...! | off
+? よる は 、 なにいろ です か 。 | くろ | しろ | あか
+= dark | くろ is black, like the night. | What color is the night? | Black | White | Red
+^ よる は くろ です 。
+? ゆき は 、 なにいろ です か 。 | しろ | くろ | みどり
+= | しろ is white, like snow. | What color is snow? | White | Black | Green
+^ ゆき は しろ です 。
+? カメレオン の なまえ は 、 なに です か 。 | イロ | サカイ | クロ
+= | いろ means "color". It's a good name for a chameleon. | What's the chameleon's name? | Iro | Sakai | Kuro
+^ 「 イロ 」 です 。 いい なまえ です 。
+~ くろ is black, しろ is white and みどり is green. いろ means color, and it's hiding inside きいろ and なにいろ.
+^ 「 なに 」 と 「 いろ 」 で 、 「 なにいろ 」 です 。

@@ -1,0 +1,143 @@
+# a-what-color-3 | NEW | ピンク ！ ？ | Pink?!
+@ kind anime
+@ series what-color 3
+@ subtitles on
+@ about Somebody says a nice word to Iro. Now Iro is pink, and can't stop.
+@ stamp flower dotted #A33A6B #2F7D5B | きれい ！ | ピンク | x0champink 50 76 66
+@ cast サカイ clerk C Sakai
+@ cast イロ kid G Iro
+@ cast ハル haru B Haru
+@ word いろ | a color
+@ word なにいろ | what color
+@ word ピンク | pink
+@ word きれい | beautiful
+@ word みどり | green
+@ word あか | red
+@ word きいろ | yellow
+@ word あお | blue
+@ word くろ | black
+@ word これ | this
+@ word イロ | Iro, the chameleon's name
+@ word だいじょうぶ | all right, okay
+@ word ありがとう | thank you
+@ word え | huh?
+@ word もり | a forest
+@ word さくら | cherry blossom
+% みどり | Green
+[museum wide] Morning. The museum is open. Iro sits in front of a green picture, perfectly green. Haru comes to look at it.
++ x0wallgreen 216 192 100 back
++ x0hidegreen 216 140 90 back
+haru 60 happy from=left by=walk in=1.3
+ハル> みどり ！ | Green!
+* wait .5
+haru love
+ハル> … きれい ！ | ...Beautiful!
+* wait .4
+% ピンク ！ ？ | Pink?!
+[museum wide] One round eye opens in the green picture. Then, slowly, Iro turns pink from nose to tail.
++ x0wallgreen 170 192 100 back
++ x0chamgreen 170 140 90 id=c1
+* wait .8
+* hide c1
+* sound pop
++ x0champink 170 140 90
+* mark pink
+* wait 1
+[museum wide] Haru leans in to look at the picture. There's a pink chameleon in the middle of all that green.
++ x0wallgreen 216 192 100 back
++ x0champink 216 140 90
+haru 76 shock
+* wait .4
+?> ハル | え … なにいろ ？ | Huh... What color is it? | イロ | off
+- right | … ピンク 。 | ...Pink.
+- near | … みどり 。 | ...Green. | みどり ？ … なにいろ ？ | Green? ...What color?
+- near | … くろ 。 | ...Black. | くろ ！ ？ … なにいろ ？ | BLACK?! ...What color?
+haru laugh
+ハル> ピンク ！ きれい ！ | Pink! Beautiful!
+* sound heartbeat
+haru offL by=walk in=1.5
+% きれい … | Beautiful...
+[museum wide cut=wipe] Iro runs from picture to picture. Blue, red: it doesn't help. Iro stays pink.
++ x0wallblue 86 192 84 back
++ x0wallred 254 192 84 back
++ x0champink 86 148 76 id=c1
+* wait .6
+* sound running
+* move c1 254 148 in=.9
+* wait .6
+イロ> ピンク … ！ | Pink...! | off
+* mark still
+* wait .6
+[museum wide time=evening cut=fade] Evening. Everybody has gone home. Iro is lying on the floor, still pink. Sakai kneels down.
++ x0champink 216 192 90
+clerk 100 puzzled pose=kneel
+サカイ> イロ … だいじょうぶ ？ | Iro... Are you all right?
+* wait .4
+イロ> … ピンク … | ...Pink... | off
+clerk plain
+* wait .5
+clerk happy
+?> サカイ | ピンク 、 きれい ！ | Pink is beautiful! | イロ | off
+- right | … ありがとう 。 | ...Thank you.
+- near | … ピンク ？ | ...Pink? | はい 、 ピンク 。 きれい ！ | Yes, pink. Beautiful!
+- wrong | いいえ ！ | No! | いいえ ？ … きれい 。 | No? ...It IS beautiful.
+&= before
+[museum wide time=night] The night before. All the lights were out, and Iro glowed yellow for Sakai.
++ x0darkglow 156 192 100
++ x0chamyellow 210 192 90
+clerk 100 happy pose=sit
+サカイ> … きいろ ！ | ...Yellow!
+* wait .5
+&= good | ありがとう 。 | Thank You. | きれい means "beautiful". When somebody says it to you, ありがとう is all you need.
+^ 「 きれい ！ 」 「 ありがとう 。 」 
+[museum wide time=evening] Iro stands up tall, as pink as can be. Sakai claps.
++ x0champink 216 192 100
+clerk 90 laugh
+* sound applause
+サカイ> きれい ！ | Beautiful!
+イロ> ピンク ！ | Pink! | off
+&= oops | いいえ ！ | No! | It can be hard to believe a nice word. Sakai said it again, and again, until Iro did.
+^ 「 きれい 。 」 「 いいえ 。 」 「 きれい 。 」 「 … ありがとう 。 」
+[museum wide time=evening] Iro hides behind a cup. It's far too small, and there's pink on both sides of it. Sakai smiles.
++ x0champink 216 192 90
++ x0teacup 222 192 90
+clerk 90 happy
+サカイ> … きれい 。 | ...Beautiful.
+* wait .5
+イロ> … ありがとう 。 | ...Thank you. | off
+&= always
+% … あか ？ | ...Red?
+[museum wide time=evening cut=iris] Sakai says good night and puts on a cap. Iro looks at it for a long time.
++ x0champink 226 192 90
+clerk 90 happy hat=rail
+* wait .5
+イロ> … きれい ！ | ...Beautiful! | off
+* wait .5
+clerk shock
+* sound heartbeat
+* wait .5
+[museum wide time=evening] Sakai has turned away, with both hands on a very red face. Iro turns around once, delighted.
++ x0champink 226 192 90
+clerk 90 love cheek,cheek
+* sound sparkle
+イロ> サカイ さん 、 なにいろ ？ | Sakai, what color are you? | off
+* wait .6
+サカイ> … あ 、 あか ！ | ...R-red!
+* mark red
+* wait .6
+&= next | イロ の いろ | Iro's Color
+[museum wide] Morning. In front of a wall with no picture, Iro is gray all over.
++ x0chamgray 170 192 110
+* wait .8
+サカイ> イロ … ？ | Iro...? | off
+? さくら は 、 なにいろ です か 。 | ピンク | みどり | くろ
+= pink | ピンク is pink. It's an English word that moved to Japan. | What color is cherry blossom? | Pink | Green | Black
+^ さくら は ピンク です 。
+? もり は 、 なにいろ です か 。 | みどり | ピンク | あか
+= | みどり is green, like a forest. | What color is a forest? | Green | Pink | Red
+^ もり は みどり です 。
+? 「 きれい ！ 」 … 何[なん] と 言[い]います=言う か 。 | ありがとう ！ | ごめんなさい 。 | だれ ！ ？
+= still | Haru said きれい to Iro, and Iro went pink with joy. | "Beautiful!" What do you say? | Thank you! | I'm sorry. | Who's there?!
+^ 「 ありがとう ！ 」 と 言[い]いましょう 。
+~ きれい means beautiful. It also means clean, so you can say it about a picture, a person or a kitchen.
+^ 絵[え] も 、 部屋[へや] も 、 「 きれい 」 です 。
