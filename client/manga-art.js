@@ -346,7 +346,7 @@ const KIT = peopleKit({ crossed, p, o, b, inked, lw: () => LW, color: () => !!pa
 const SIZE = { kid: .74, jii: .95, kumada: 1.06, mimi: .9 };
 // Things worn on the head, so they move with it. A newspaper counts, when it's raining.
 // A warm hat with flaps over the ears: the cap, and one flap with its string. -1 is the side away from where the face is turned.
-const EARCAP = () => inked('M-25-27q25-13 50 0l-1 14q-24-11-48 0z', DOTS), earflap = s => inked(`M${s * 17}-20L${s * 29}-19L${s * 31} 6Q${s * 26} 11 ${s * 21} 7z`, DOTS, LW * .9) + p(`M${s * 26} 9q${s * 2} 5 ${s * -1} 10`, 'none', LW * .7);
+const EARCAP = () => inked('M-25-27q25-13 50 0l-1 14q-24-11-48 0z', DOTS), earflap = s => inked(`M${s * 22}-21L${s * 30}-20L${s * 34.5} 6Q${s * 30} 11 ${s * 25} 7.500z`, DOTS, LW * .9) + p(`M${s * 30} 9q${s * 2} 5 ${s * -1} 10`, 'none', LW * .7);
 const HAT = {
   sun: () => o(0, -17, 33, 6.5, W, LW) + p('M-18-18q0-21 18-21t18 21q-18 5-36 0z', W) + p('M-18.500-21q18.500 5 37 0v5q-18.500 5-37 0z', G, LW * .6),
   flat: () => inked('M-27-7q-2-21 25-22q24-1 29 17q-1 3-6 3q-22-6-48 2z', DOTS) + p('M0-29q12 3 21 20', 'none', LW * .6),
