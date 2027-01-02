@@ -1,7 +1,12 @@
 # Changelog
 
-## Next
+## 0.2.0-alpha
 
+- **Anime.** Short animated series for every level, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
+- **A careful second look at everything.** An AI playing a very strict Japanese tutor read the lessons, practice tests, manga, anime and most of the games. Hundreds of lines are now more natural, answers that could be argued with are gone, and stories no longer contradict themselves. It isn't a check by a native speaker, and those are still very welcome.
+- **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
+- **Words on signs, books and labels follow their shape** in the drawings, and nobody's hand floats beside what they're holding.
+- Fixed: a story could stop if the browser never said that a voice clip had finished.
 - **New logos for Studio Norikoshi**, the made-up studio behind Kakueki's anime, and **end credits** that list the characters as if they were the real cast. They play after the story, and you can skip them.
 - **See how the sentence fits together:** in an anime with English subtitles, the part of the English that goes with what's being said lights up with the Japanese. *Hello, Mike* and *My First Local Train* have it so far.
 - In an anime's quiz, the answer you tap is read out loud.
