@@ -281,7 +281,7 @@ mei 92 plain wear=overcoat
 * clock 0:16
 * noise crickets
 clerk 250 plain wear=uniform hat=rail down,hold hold=stopwatch,r
-mei 92 shock wear=overcoat down,hold hold=ticket,r
+mei 92 shock wear=overcoat down,hold hold=oldticket,r
 * wait 1.2
 * mark ask
 ?> 車掌 | … 三分[さんぷん] 、 経[た]ちました 。 指令[しれい] に より 、 発車[はっしゃ] いたします=いたす 。 | ...{三分 Three minutes} {経ちました have passed}. {より By} {指令 order}, (we) {発車+いたします will depart}. | 月島
@@ -405,7 +405,7 @@ mei happy
 月島> … 今日[きょう] は 、 米[こめ] の 話[はなし] じゃ ない 。 | ...{今日 Today}, (it) {じゃ+ない isn't} about {米 rice}. | think
 * mark sparekey
 * wait 1.4
-[n1barelib mid] Tsukishima holds out the key to the empty room. Director Sasaki doesn't take it.
+[n1barelib mid cut=fade] A week later. Tsukishima holds out the key to the empty room, as she has every morning. Director Sasaki still doesn't take it.
 * noise reading
 boss 250 plain
 mei 92 plain down,out hold=key,r,50
@@ -427,7 +427,7 @@ mei shock
 * mark losttrains
 佐々木> 係員[かかりいん] は 、 一名[いちめい] 。 それ と 、 補助員[ほじょいん] が 、 一匹[いっぴき] 。 … 異存[いぞん] は 。 | {係員 Staff}, {一名 one}. {それ+と And} {一匹 one} {補助員 assistant} (with paws). ...{異存 Objections}? | off
 * wait 1
-[n1lineday wide] Tsukishima is at the window with her white gloves on. Gen's on the sill with her. He holds out the last cake.
+[n1lineday wide cut=fade] That afternoon. Tsukishima is at the window with her white gloves on. Gen's on the sill with her. He holds out a fresh cake.
 * clock 14:00
 * noise birds
 mei 236 happy gloves=1 pose=sit g=170 k=.72

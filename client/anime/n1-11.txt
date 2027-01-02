@@ -2,7 +2,7 @@
 @ kind anime
 @ series the-moonlit-timetable 11
 @ subtitles off
-@ about The dam is being inspected, and the lake goes down. For three weeks, you can walk to the station.
+@ about The dam is being inspected, and the lake goes down. For a few more days, you can walk to the station.
 @ stamp ticket single #3F6F8A #7A4E30 | 水 が 引いた 日 | STILL STRAIGHT | rails 50 50 104; sun 78 30 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
@@ -20,6 +20,7 @@
 @ word 立入[たちいり] | going in
 @ word 差[さ]し上[あ]げられません | (差し上げる) to give, humble
 @ word 有効[ゆうこう] | valid
+@ word 大点検[だいてんけん] | full inspection
 @ word 三週間[さんしゅうかん] | three weeks
 @ word 戻[もど]し始[はじ]めます | will start putting back
 @ word 沈[しず]まなかった | didn't sink
@@ -82,7 +83,7 @@
 @ word 持[も]ち帰[かえ]った | took home
 @ word 口止[くちど]め | being told to keep quiet
 % 現[あらわ]れた=現れる 村[むら] | The Village That Appeared
-[n1lowlake wide time=dawn cut=fade] The lake, early in the morning. The water has gone down. Where it was there's dried mud, and stone steps, and a rusted track. Tsukishima has a phone at her ear.
+[n1lowlake wide time=dawn cut=fade] The lake, early in the morning. The water has gone down. Where it was there's dried mud, and stone steps, and a rusted track. She'd heard it was going down. She hadn't expected steps. Tsukishima has a phone at her ear.
 * clock 6:50
 * noise wind
 mei 90 shock g=184 wear=overcoat ear,down hold=phone,l
@@ -126,7 +127,7 @@ boss 268 puzzled
 mei tired
 月島> 私[わたし] も 、 今[いま] 、 知[し]りました 。 | {私 I} {知りました learned} (that) {今 just now}, {も too}.
 * wait 1.2
-[n1lowlake wide] A man in work clothes is standing in the way, beside a notice on a post. He's polite, and he isn't moving.
+[n1lowlake wide] A man in work clothes is standing in the way, beside a notice on a post. The water went down two weeks ago, and nobody's been let past since. He's polite, and he isn't moving.
 * noise birds
 + n1noentry 222 150 70
 daichi 276 plain g=184 k=.84 wear=hivis hat=hardhat
@@ -140,7 +141,7 @@ mei 96 plain g=184 wear=overcoat
 * mark permission
 監視員> … 駅[えき] まで なら 、 どうぞ 。 | ...{まで As far as} the {駅 station}, {どうぞ go ahead}.
 * wait 1
-監視員> 十年[じゅうねん] に 一度[いちど] の 点検[てんけん] で 、 三週間[さんしゅうかん] だけ 水[みず] を 下[さ]げて=下げる います=いる 。 次[つぎ] の 満月[まんげつ] の 翌日[よくじつ] から 、 水[みず] を 戻[もど]し始[はじ]めます 。 | For a {十年+一度 once-in-ten-years} {点検 inspection}, (we) {下げて+います are lowering} the {水#1 water} for {だけ just} {三週間 three weeks}. The {翌日 day after} the {次 next} {満月 full moon}, we {戻し始めます start returning} the {水#2 water}.
+監視員> ダム が できて=できる 初[はじ]めて の 大点検[だいてんけん] で 、 三週間[さんしゅうかん] だけ 水[みず] を 下[さ]げて=下げる います=いる 。 次[つぎ] の 満月[まんげつ] の 翌日[よくじつ] から 、 水[みず] を 戻[もど]し始[はじ]めます 。 | For the {初めて first} {大点検 full inspection} since the {ダム dam} {できて was built}, (we) {下げて+います are lowering} the {水#1 water} for {だけ just} {三週間 three weeks}. The {翌日 day after} the {次 next} {満月 full moon}, we {戻し始めます start returning} the {水#2 water}.
 mei shock
 * wait .8
 月島> … 満月[まんげつ] の 、 翌日[よくじつ] 。 | ...The {翌日 day after} the {満月 full moon}. | think
@@ -293,7 +294,7 @@ mei sad
 * wait 2.8
 % 言[い]えない=言う こと | What Can't Be Said
 [n1linedusk wide time=evening cut=fade] Evening. Gen and Tsukishima sit on the sill of the big window. Mike's asleep between them.
-* clock 17:30
+* clock 16:20
 * noise crickets
 jii 100 happy pose=sit g=170 k=.72 hat=flat
 mei 226 plain pose=sit g=170 k=.72
@@ -365,7 +366,7 @@ mei 256 sad
 jii 92 plain hat=flat
 mei 256 plain
 源> 水[みず] は 、 いつ まで 、 引[ひ]いとる ん だ 。 | {いつ+まで How long} will the {水 water} {引いとる be down}?
-月島> 三週間[さんしゅうかん] です 。 … 次[つぎ] の 満月[まんげつ] の 、 翌日[よくじつ] から 、 戻[もど]し始[はじ]める そう です 。 | {三週間 Three weeks}. ...{そう They say} (it) {戻し始める starts returning} the {翌日 day after} the {次 next} {満月 full moon}.
+月島> 次[つぎ] の 満月[まんげつ] まで です 。 … 翌日[よくじつ] から 、 戻[もど]し始[はじ]める そう です 。 | {まで Until} the {次 next} {満月 full moon}. ...{そう They say} (they) {戻し始める start returning} (it) {から from} the {翌日 day after}.
 jii shock
 * wait 2
 mei puzzled

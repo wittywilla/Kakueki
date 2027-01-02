@@ -366,7 +366,7 @@ jii plain
 * noise crickets
 + n1boxes 224 184 116
 mei 62 plain wear=overcoat
-月島> 「 いつか 、 取[と]り=取る に 来[く]る 人[ひと] が いる 。 」 そう 言[い]い残[のこ]した 人[ひと] が 、 五十年[ごじゅうねん] 、 守[まも]って いた=いる 箱[はこ] 。 | "{いつか Someday}, {人#1 somebody} {来る will come} to {取り get} (them)." The {人#2 man} who {言い残した left} {そう those words} {守って+いた guarded} these {箱 boxes} for {五十年 fifty years}. | think
+月島> 「 いつか 、 取[と]り=取る に 来[く]る 人[ひと] が いる 。 」 そう 言[い]い残[のこ]した 人[ひと] が 、 死[し]ぬ まで 、 守[まも]って いた=いる 箱[はこ] 。 | "{いつか Someday}, {人#1 somebody} {来る will come} to {取り get} (them)." The {人#2 man} who {言い残した left} {そう those words} {守って+いた guarded} these {箱 boxes} {まで until} (he) {死ぬ died}. | think
 [tone close time=night] The label on one of the boxes, in the handwriting of a child.
 * noise none
 + n1boxlabel 170 100 220

@@ -221,7 +221,7 @@ mei 112 plain gloves=1
 * wait 1.2
 月島> 人[ひと] の 記憶[きおく] が 食[く]い違[ちが]う なら 、 紙[かみ] に 聞[き]く 。 | {なら If} {人 people}'s {記憶 memories} {食い違う don't match}, (I) {聞く ask} the {紙 paper}. | think
 * wait 1
-[tabletop close time=evening] One line of the ledger, close up. Under the four there's a three, in red.
+[tabletop close time=evening] The back of the mended page, close up. Under the four there's a three, in red.
 * clock none
 * noise none
 + n1stoplog 170 100 196

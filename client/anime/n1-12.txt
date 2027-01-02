@@ -176,7 +176,7 @@ boss plain
 * wait 1
 % 霧[きり] | Fog
 [n1fogbank wide cut=fade] The bank, late in the afternoon. The fog's so thick that the bell under its little roof is only a shape. The keeper comes running.
-* clock 17:20
+* clock 16:40
 * noise wind
 mei 60 sweat g=184 wear=overcoat
 boss 122 sweat g=184
@@ -216,7 +216,7 @@ mei shock
 月島> 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | {三つ Three} {鳴らして rings}, {休んで a rest}, then {一つ one}. | think
 * wait 1.2
 [n1fogbank wide] Tsukishima stands under the bell with the rope in her hand. Sasaki stands by.
-* clock 17:31
+* clock 16:51
 * noise wind
 mei 216 proud g=190 k=.8 wear=overcoat down,out
 boss 110 plain g=190 k=.8
@@ -316,7 +316,7 @@ mei 92 cry wear=overcoat
 * wait 1.8
 &= always
 [n1fogbank wide cut=fade] They've sat down by the bell. Gen has a blanket round him. The keeper has brought him something hot to drink.
-* clock 18:10
+* clock 17:20
 * noise wind
 jii 92 plain g=184 pose=sit wear=blanket hold=tea,both
 mei 168 plain g=184 pose=sit wear=overcoat
@@ -448,8 +448,8 @@ mei 210 plain g=150 k=.82 wear=overcoat
 = remarks | She'd written "none" under "Remarks". After those two months, she could have filled every box in the room. | Why did Tsukishima think that "Remarks: none" was a lie?
 ^ 棚[たな] も 机[つくえ] も 空[から] に なりました が 、 ここ で 起[お]きた こと は 、 備考[びこう] 欄[らん] に 書[か]ききれない ほど ありました 。
 ? 源[げん] さん は 、 鐘[かね] の 音[おと] を 聞[き]いて=聞く 、 どう 思[おも]った=思う か 。 | 学校[がっこう] の 先生[せんせい] が 、 呼[よ]んで=呼ぶ いる と 思[おも]った=思う 。 | 列車[れっしゃ] が 、 もう すぐ 来[く]る と 思[おも]った=思う 。 | 寺[てら] の 鐘[かね] が 、 鳴[な]って いる と 思[おも]った=思う 。
-= teacher | The bell took him back to being a boy in the fog. It didn't matter: he came home. | What did Gen think when he heard the bell?
-^ 「 先生[せんせい] が 、 鳴[な]らしとる 」 と 言[い]って います 。 子供[こども] の ころ の 合図[あいず] を 、 体[からだ] が 覚[おぼ]えて いた の です 。
+= teacher | The bell took him back a very long way. It didn't matter: he came home. | What did Gen think when he heard the bell?
+^ 「 先生[せんせい] が 、 鳴[な]らしとる 」 と 言[い]って います 。 昔[むかし] の 合図[あいず] を 、 体[からだ] が 覚[おぼ]えて いた の です 。
 ? 源[げん] さん が 、 いちばん 上[うえ] の 家[いえ] の こと を 「 忘[わす]れた=忘れる 」 と 言[い]った=言う の は 、 本当[ほんとう] は どういう こと だった=です か 。 | 覚[おぼ]えて=覚える いた=いる が 、 口[くち] に 出[だ]せなかった 。 | 完全[かんぜん] に 忘[わす]れて=忘れる しまって=仕舞う いた=いる 。 | 初[はじ]め から 、 何[なに] も 知[し]らなかった=知る 。
 = forgot | In the second episode, he told her that he'd forgotten who lived there. He hadn't. Some things you forget, and some things you only can't say. | What was the truth about Gen and the topmost house?
 ^ 「 忘[わす]れとらん かった 。 言[い]えなかった だけ だ 」 と 打[う]ち明[あ]けました 。

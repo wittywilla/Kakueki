@@ -138,6 +138,9 @@ mei 110 puzzled wear=overcoat
 mike 244 proud g=190 k=1.1
 月島> … 経費[けいひ] は 、 出[で]ません=出る よ 。 | ...{出ません No} {経費 expenses} {出ません will be paid}, you know.
 ミケ> ニャー 。 | {ニャー Meow}.
+* wait .8
+mei plain
+月島> 今夜[こんや] は 、 満月[まんげつ] です ね 。 … 観測[かんそく] は 、 お休[やす]み に します=する 。 | {今夜 Tonight} {です is} the {満月 full moon}, {ね isn't it}? ...(I) {お休み+します will take the night off} from {観測 observation}.
 * wait 1
 % 敷居[しきい] | The Threshold
 [n1front wide time=evening cut=fade] A house with an old sliding door, in the evening sun. Tsukishima stands outside it with her bag. She hasn't touched the door.

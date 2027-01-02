@@ -41,6 +41,7 @@
 @ word 四分[よんぷん] | four minutes
 @ word 俺[おれ] | I, casual and often used by men
 @ word 入[はい]れん | can't go in
+@ word 決[き]まり | rule
 @ word 昨夜[さくや] | last night
 @ word 零時十三分[れいじじゅうさんぷん] | thirteen past midnight
 @ word 十七分[じゅうななふん] | seventeen minutes past
@@ -95,7 +96,7 @@ mei 256 plain
 佐々木> 「 録音機[ろくおんき] 、 一台[いちだい] 。 写真機[しゃしんき] 、 一台[いちだい] 。 観測[かんそく] 補助員[ほじょいん] 、 一台[いちだい] 。 」 … 一台[いちだい] ？ | "{録音機 Tape recorder}, {一台#1 one}. {写真機 Camera}, {一台#2 one}. {観測 Observation} {補助員 assistant}, {一台#3 one unit}." ...{一台#4 One unit}?
 mei happy
 月島> 遺失物係[いしつぶつがかり] から 、 三日間[みっかかん] 、 借[か]りました=借りる 。 | (I) {借りました borrowed} (it) {から from} {遺失物係 Lost Property} {三日間 for three days}.
-[office wide] An old yellow robot rolls in from the right, looking very sure of itself.
+[office wide] An old yellow robot, here since yesterday, rolls in from the right, looking very sure of itself.
 mei 64 happy
 boss 168 shock
 ponkotsu 276 plain from=right by=slide in=1.4
@@ -265,7 +266,7 @@ jii 62 plain hat=flat
 mei 166 happy down,wave
 ponkotsu 282 plain
 * wait 1
-源> 俺[おれ] は 、 部屋[へや] に は 入[はい]れん よ 。 約束[やくそく] だろう 。 | {俺 I} {入れん can't go in} the {部屋 room}. (It) is a {約束 promise}, {だろう right}?
+源> 俺[おれ] は 、 部屋[へや] に は 入[はい]れん よ 。 決[き]まり だろう 。 | {俺 I} {入れん can't go in} the {部屋 room}. (It) is the {決まり rule}, {だろう right}?
 mei sweat
 月島> … では 、 そこ で 、 聞[き]いて=聞く いて=いる ください=下さる 。 | ...{では Then} {ください please} {聞いて+いて listen} from {そこ there}.
 * wait .8
@@ -389,7 +390,7 @@ mei happy
 月島> ぜひ 。 | {ぜひ Please do}.
 * sound robot-beep
 * wait 1.2
-[n1linewax wide time=night cut=fade] The next night. Gen and Tsukishima sit on the sill of the open window, with Mike between them. The moon is a little rounder.
+[n1linewax wide time=night cut=fade] That same night. Gen and Tsukishima sit on the sill of the open window, with Mike between them. The moon is a little rounder.
 * clock 23:30
 * noise crickets
 jii 104 plain pose=sit g=170 k=.72 hat=flat

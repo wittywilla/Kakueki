@@ -65,7 +65,7 @@ add('n1pencil', SET_PROPS.redpencil.replace('#D8323C', '#E3B23C').replaceAll('#D
 // The fish-shaped cake stall: the drinks stall with another sign.
 add('n1fishstall', SET_PROPS.stall.replaceAll('おのみもの', 'たい焼き'), SET_DIMS.stall);
 // A country bus stop: a round sign, and a timetable with three buses on it.
-add('n1busstop', b(-15, -8, 30, 8, '#B5AEA1', 2, 2.4) + L('M0-8V-96', 6) + L('M0-8V-96', 2.6, '#C3CDD6') + o(0, -108, 19, 19, '#F4F6F8', 2.4) + flat(-18, -113, 36, 10, '#3F6EA8') + say(0, -105, 8, '湖畔', W) + b(-17, -84, 34, 42, CREAM, 1, 2) + say(0, -75, 6, '時刻表', INK) + L('M-15-71h30', 1, M) + [[-62, '9 05'], [-54, '12 30'], [-46, '16 00']].map(([y, t]) => say(0, y, 6, t, INK)).join(''), [22, 128]);
+add('n1busstop', b(-15, -8, 30, 8, '#B5AEA1', 2, 2.4) + L('M0-8V-96', 6) + L('M0-8V-96', 2.6, '#C3CDD6') + o(0, -108, 19, 19, '#F4F6F8', 2.4) + flat(-18, -113, 36, 10, '#3F6EA8') + say(0, -105, 8, '湖畔', W) + b(-17, -84, 34, 42, CREAM, 1, 2) + say(0, -75, 6, '時刻表', INK) + L('M-15-71h30', 1, M) + [[-62, '9 05'], [-54, '16 00'], [-46, '17 20']].map(([y, t]) => say(0, y, 6, t, INK)).join(''), [22, 128]);
 
 // A kitchen clock at thirteen minutes past midnight.
 add('n1clock013', o(0, 0, 30, 30, '#F4EEE0', 3) + many(12, i => `<path d="M0-26v5" stroke="${K}" stroke-width="2" transform="rotate(${i * 30})"/>`) + `<path d="M0 3V-14" stroke="${K}" stroke-width="3.600" stroke-linecap="round" transform="rotate(6.5)"/><path d="M0 4V-21" stroke="${K}" stroke-width="2.400" stroke-linecap="round" transform="rotate(78)"/>` + o(0, 0, 2.6, 2.6, K, 0), [32, 32]);
