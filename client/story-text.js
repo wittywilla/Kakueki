@@ -1,6 +1,8 @@
 // Reads the plain-text script behind every manga and anime. docs/STORIES.md describes the format line by line.
 // A script is data, never code: each name must be on a list in story-names.js, each number has a range, and words are only ever shown as text.
 // Works in the browser and in Node, and needs nothing else. Problems come back as a list of { line, message } instead of stopping at the first.
+import { CAST, suits } from './cast.js';
+import { PEOPLE, ANIMALS, lookOf } from './anime-people.js';
 import { LEVELS, FIGURES, MOODS, POSES, ARMS, WEAR, HATS, VIEWS, BACKGROUNDS, TIMES, WEATHER, CUTS, SOUNDS, NOISES, CAMERA, WAYS, PATHS, HOW, REACTIONS, STAMP_SHAPES, STAMP_BORDERS, WHO, PROPS, HELD, MAX } from './story-names.js';
 const ID = /^(?!constructor$)[a-z0-9][a-z0-9-]{0,47}$/, NUM = /^-?(\d+\.?\d*|\.\d+)$/, KANJI = /[\u3400-\u9FFF々〆]/, KANA = /^[ぁ-ゖァ-ヺーゝゞヽヾ・ー]+$/, SHORT = /^[\p{L}\p{N}！？!?…★♥♪ー〜]{1,4}$/u;
 const PLACE = { R: 248, L: 92, C: 170, 'C!': 176 }, OFF = { offL: 'left', offR: 'right' }, SFX_AT = [[6, 9, -9, 1.9], [60, 10, 8, 1.9], [8, 12, -6, 2], [58, 8, 10, 2]];
@@ -13,6 +15,9 @@ function near(word, list) {
 class Oops extends Error {}
 const no = m => { throw new Oops(m); };
 const from = (set, what, v) => (sets[set].has(v) ? v : no(`"${v.slice(0, 40)}" isn't a ${what} we know.${near(v, sets[set])}`));
+// People a script builds for itself, for the story being read. Each name stands for a whole look, which is what the drawings understand.
+let built = {};
+const who_ = v => (Object.hasOwn(built, v) ? built[v] : from('FIGURES', 'character', v)), called = f => Object.keys(built).find(k => built[k] === f) || f;
 const number = (v, what, lo, hi) => { if (!NUM.test(v)) no(`${what} should be a number, but it says "${String(v).slice(0, 30)}".`); const n = +v; if (n < lo || n > hi) no(`${what} should be between ${lo} and ${hi}, but it's ${v}.`); return n; };
 const text = (s, what, max) => { s = (s || '').trim(); if (!s) no(`${what} is missing.`); if (s.length > max) no(`${what} is too long: ${s.length} characters, and the most is ${max}.`); return s; };
 // Japanese, with a reading on every kanji: 駅[えき] へ 行[い]きます=行く 。
@@ -29,10 +34,10 @@ const KEYS = { under: v => number(v, 'under', 0, 1), ears: v => (['down', 'up'].
 const arm = v => { for (const a of v.includes(',') && v.split(',').every(x => NUM.test(x)) && v.split(',').length === 4 ? [] : v.split(',')) if (!sets.ARMS.has(a) && !NUM.test(a)) no(`"${a.slice(0, 30)}" isn't something an arm can do.${near(a, ARMS)}`); return v.replace(/,/g, ' '); };
 // name place mood [arms] [key=value …]. In an anime everything after the name is optional once somebody is on the stage.
 function figure(src, anime) {
-  const [name, ...rest] = src.trim().split(/\s+/), q = {}, out = { move: {} }; from('FIGURES', 'character', name); const cat = name === 'mike'; let place, mood;
+  const [word, ...rest] = src.trim().split(/\s+/), q = {}, out = { move: {} }, name = who_(word), cat = name === 'mike'; let place, mood;
   if (rest[0] in OFF && anime) { out.move.off = OFF[rest.shift()]; }
-  else if (rest.length && (rest[0] in PLACE || NUM.test(rest[0]))) place = rest.shift(); else if (!anime) no(`Where is ${name}? After the name comes R, L, C, C! or a number from 0 to 340.`);
-  if (rest.length && !rest[0].includes('=') && (!anime || sets.MOODS.has(rest[0]))) mood = from('MOODS', 'mood', rest.shift()); else if (!anime) no(`How does ${name} feel? After the place comes a mood, such as happy.`);
+  else if (rest.length && (rest[0] in PLACE || NUM.test(rest[0]))) place = rest.shift(); else if (!anime) no(`Where is ${word}? After the name comes R, L, C, C! or a number from 0 to 340.`);
+  if (rest.length && !rest[0].includes('=') && (!anime || sets.MOODS.has(rest[0]))) mood = from('MOODS', 'mood', rest.shift()); else if (!anime) no(`How does ${word} feel? After the place comes a mood, such as happy.`);
   const x = place === undefined ? undefined : PLACE[place] ?? number(place, 'The place', -200, 540);
   if (place === 'C!') Object.assign(q, cat || ['penda', 'ponkotsu', 'maimai'].includes(name) ? { cam: 'close' } : { k: 1.8, g: 324 });
   for (const [k, v] of pairs(rest)) {
@@ -70,8 +75,8 @@ function action(src) {
     case 'light': only('in'); return time({ t: 'light', time: from('TIMES', 'time of day', one()) });
     case 'weather': only(); return { t: 'weather', name: from('WEATHER', 'kind of weather', one()) };
     case 'mark': only(); return { t: 'mark', id: ID.test(one()) ? flags[0] : no('A mark is a short name in small letters, such as lost-ticket.') };
-    case 'react': only(); count(2); return { t: 'react', who: from('FIGURES', 'character', flags[0] || ''), name: from('REACTIONS', 'reaction', flags[1] || '') };
-    case 'camera': { only('to', 'zoom', 'by', 'in', 'wait'); const move = from('CAMERA', 'camera move', one()); if (q.to !== undefined && !sets.FIGURES.has(q.to) && !NUM.test(q.to)) no(`The camera can go to a character or a number, not "${q.to.slice(0, 30)}".`); return time({ t: 'camera', move, ...(q.to !== undefined && { to: NUM.test(q.to) ? number(q.to, 'to', -100, 440) : q.to }), ...(q.zoom !== undefined && { zoom: number(q.zoom, 'zoom', 1, 4) }), ...(q.by !== undefined && { by: number(q.by, 'by', 0, 200) }) }); }
+    case 'react': only(); count(2); return { t: 'react', who: who_(flags[0] || ''), name: from('REACTIONS', 'reaction', flags[1] || '') };
+    case 'camera': { only('to', 'zoom', 'by', 'in', 'wait'); const move = from('CAMERA', 'camera move', one()); if (q.to !== undefined && Object.hasOwn(built, q.to)) q.to = built[q.to]; else if (q.to !== undefined && !sets.FIGURES.has(q.to) && !NUM.test(q.to)) no(`The camera can go to a character or a number, not "${q.to.slice(0, 30)}".`); return time({ t: 'camera', move, ...(q.to !== undefined && { to: NUM.test(q.to) ? number(q.to, 'to', -100, 440) : q.to }), ...(q.zoom !== undefined && { zoom: number(q.zoom, 'zoom', 1, 4) }), ...(q.by !== undefined && { by: number(q.by, 'by', 0, 200) }) }); }
     case 'move': { only('in', 'by', 'turn', 'wait'); count(4); const [id, x, y, size] = flags; if (!ID.test(id || '') || y === undefined) no('* move needs the name of a thing, then across and down.'); return time({ t: 'move', id, x: number(x, 'How far across', -900, 1240), y: number(y, 'How far down', -500, 700), ...(size && { size: number(size, 'The size', 1, 1200) }), ...(q.turn !== undefined && { turn: number(q.turn, 'turn', -1080, 1080) }), ...(q.by && { by: from('PATHS', 'way for a thing to move', q.by) }) }); }
     case 'titles': only(); count(0); return { t: 'titles' };
     case 'clock': only(); return { t: 'clock', time: /^(none|([01]?\d|2[0-4]):[0-5]\d)$/.test(one()) ? flags[0] : no('* clock shows a time such as 23:55, or none to take it away.') };
@@ -110,7 +115,7 @@ export function parseStories(src) {
   const step = s => { const n = (p.steps ||= []); if (n.length >= MAX.steps) no(`A scene can have up to ${MAX.steps} things happen in it. Start a new one.`); n.push(s); };
   const need = what => { if (!m) no(`${what} has to come after a title. A story starts with a line like: # my-story | N5 | 雨[あめ] | Rain`); }, scene = what => { need(what); if (!p) no(`${what} has to be inside a scene. Start one with a line such as [room wide] Haru comes in.`); };
   const head = (body, kind) => {
-    wrap(); const f = fields(body); if (f.length !== 4) no(`A title has four parts with | between them: name, level, Japanese title, English title. This one has ${f.length}.`); const [id, level, title, en] = f;
+    wrap(); built = {}; const f = fields(body); if (f.length !== 4) no(`A title has four parts with | between them: name, level, Japanese title, English title. This one has ${f.length}.`); const [id, level, title, en] = f;
     if (!ID.test(id)) no(`"${id.slice(0, 50)}" can't be the name of a story. Use small letters, numbers and hyphens, such as rainy-day.`); if (ids.has(id)) no(`There are two stories called "${id}". Each one needs its own name.`); if (stories.length + series.length >= MAX.stories) no(`A file can have up to ${MAX.stories} stories.`);
     from('LEVELS', 'level', level); japanese(title, 'The Japanese title', MAX.title); text(en, 'The English title', MAX.title); ids.add(id);
     if (kind === 'series') series.push(m = { id, level, title, en, kind, scenes: [], line: at }); else stories.push(m = { id, level, title, en, kind: 'manga', long: 1, panels: [], asks: [], line: at });
@@ -121,14 +126,15 @@ export function parseStories(src) {
     const both = (k, a, b) => { const [x, y] = fields(val); m[k] = { jp: japanese(x, a, MAX.title), en: text(y, b, MAX.title) }; };
     if (key === 'kind' && !shown) { if (val !== 'anime' && val !== 'manga') no('@ kind is manga or anime.'); m.kind = val; if (val === 'anime') { m.scenes = []; delete m.panels; delete m.long; } }
     else if (key === 'series' && !shown) { const [id, n] = val.split(/\s+/); if (!ID.test(id || '')) no('@ series needs the name of the series, then the episode number.'); m.series = id; m.number = number(n ?? '', 'The episode number', 0, 999); }
-    else if (key === 'cast') { const [n, fig, voice, ...en] = val.split(/\s+/); if (!n || !fig || !voice || !en.length) no('@ cast needs four things: the name used in the script, a character, a voice and the English name.'); if (Object.keys(m.cast ||= {}).length >= MAX.cast) no(`A story can have up to ${MAX.cast} people.`); if (n.length > 20 || /[>|<&"]/.test(n) || ['__proto__', 'constructor', 'box'].includes(n)) no(`"${n.slice(0, 30)}" can't be used as a name.`); if (!/^([nBTUCGP]|-)$/.test(voice)) no('A voice is one of n, B, T, U, C, G and P, or - for nobody.'); m.cast[n] = { ...(fig !== '-' && { figure: from('FIGURES', 'character', fig) }), voice, en: text(en.join(' '), 'The English name', 40) }; }
+    else if (key === 'cast') { const [n, fig, voice, ...en] = val.split(/\s+/); if (!n || !fig || !voice || !en.length) no('@ cast needs four things: the name used in the script, a character, a voice and the English name.'); if (Object.keys(m.cast ||= {}).length >= MAX.cast) no(`A story can have up to ${MAX.cast} people.`); if (n.length > 20 || /[>|<&"]/.test(n) || ['__proto__', 'constructor', 'box'].includes(n)) no(`"${n.slice(0, 30)}" can't be used as a name.`); if (voice !== '-' && !Object.hasOwn(CAST, voice)) no(`A voice is one of ${Object.keys(CAST).join(', ')}, or - for nobody. docs/VOICES.md says how each one sounds.`); const figure = fig === '-' ? undefined : who_(fig), fits = figure && suits(figure); if (voice !== '-' && figure && (Object.hasOwn(PEOPLE, figure) || Object.hasOwn(ANIMALS, figure) || figure !== fig) && !fits.includes(voice)) no(fits.length === 1 ? `${fig} always has the voice ${fits[0]}.` : `The voice ${voice} doesn't suit how ${fig} looks. Try ${fits.join(', ')}.`); m.cast[n] = { ...(figure && { figure }), voice, en: text(en.join(' '), 'The English name', 40) }; }
+    else if (key === 'person') { const [n, ...parts] = val.split(/\s+/); if (!/^[a-z][a-z0-9]{1,19}$/.test(n)) no('@ person starts with a short name in small letters, such as: @ person yui hair=bob,brown skin=2 looks=feminine'); if (sets.FIGURES.has(n)) no(`There's already a character called ${n}. Pick another name.`); if (Object.hasOwn(built, n)) no(`${n} is here twice.`); if (Object.keys(built).length >= MAX.cast) no(`A story can have up to ${MAX.cast} people.`); let f; try { f = lookOf(parts); } catch (e) { no(e.message); } if (Object.values(built).includes(f)) no(`${n} looks exactly like somebody else in this story. Change something, such as the hair or the clothes.`); built[n] = f; }
     else if (key === 'word') { const [w, e] = fields(val), g = /^(\S+)$/.exec(w || ''); if (!g) no('@ word needs one Japanese word with its reading, then | and what it means.'); japanese(w, 'The word', 40); if (Object.keys(m.words ||= {}).length >= MAX.words) no(`A story can explain up to ${MAX.words} words.`); const s = w.replace(/\[[^\]]*\]/g, ''); if (s !== '__proto__') m.words[s] = text(e, 'The meaning', 120); }
     else if (key === 'subtitles' && !shown) m.subtitles = ['on', 'first', 'off'].includes(val) ? val : no('@ subtitles is on, first or off.');
     else if (key === 'stamp' && !shown) m.stamp = stamp(val);
     else if (key === 'season' && shown) { const [a, jp, en, st] = fields(val), [n, count] = a.split(/\s+/); (m.seasons ||= []).push({ n: number(n || '', 'The season', 1, 99), count: number(count || '', 'How many episodes it has', 1, 99), jp: japanese(jp, 'The name of the season', MAX.title), en: text(en, 'The English name', MAX.title) }); if (st) no('@ season has three parts.'); }
     else if (key === 'about') m.about = text(val, 'The description', MAX.english); else if (key === 'by') m.by = text(val, 'The name', 80);
     else if (key === 'studio' && shown) both('studio', 'The studio\'s Japanese name', 'The studio\'s English name'); else if (key === 'theme' && shown) m.theme = ID.test(val) ? val : no('@ theme is the name of a song, in small letters, such as my-first-theme.');
-    else no(`"@ ${key.slice(0, 30)}" isn't a setting for a ${shown ? 'series' : 'story'}.${near(key, shown ? ['studio', 'theme', 'season', 'about', 'cast', 'by', 'word'] : ['kind', 'series', 'cast', 'word', 'subtitles', 'stamp', 'about', 'by'])}`);
+    else no(`"@ ${key.slice(0, 30)}" isn't a setting for a ${shown ? 'series' : 'story'}.${near(key, shown ? ['studio', 'theme', 'season', 'about', 'cast', 'by', 'word'] : ['kind', 'series', 'person', 'cast', 'word', 'subtitles', 'stamp', 'about', 'by'])}`);
   };
   const start = line => {
     need('A scene'); close(); ask = null; const g = /^\[([^\]]*)\]\s*(.*)$/.exec(line); if (!g) no('A scene looks like this: [room wide] Haru comes in.'); const [bg, cam, ...rest] = g[1].trim().split(/\s+/), o = {};
@@ -180,7 +186,7 @@ export function parseStories(src) {
         for (const part of line.split(';').reduce((a, s) => (/^\w+,/.test(s) ? [...a.slice(0, -1), a.at(-1) + ';' + s] : [...a, s]), [])) {
           const s = part.trim(); if (!s) continue;
           if (s[0] === '+' || things) { things = true; const v = prop(s.replace(/^\+\s*/, '')); if (p.prop.length >= MAX.props) no(`A scene can have up to ${MAX.props} things in it.`); if (began) step({ t: 'prop', prop: v }); else p.prop.push(v); }
-          else { const f = figure(s, anime()); if (!anime()) { if (p.who.length >= MAX.figures) no(`A panel can have up to ${MAX.figures} characters.`); p.who.push([f.name, f.x, f.mood, f.q]); } else { const here = p.who.some(v => v[0] === f.name) || p.steps.some(v => v.t === 'fig' && v.name === f.name); if (!here && (f.x === undefined || !f.mood)) no(`${f.name} isn't in this scene yet, so say where they are and how they feel, such as: ${f.name} R happy`); if (!began && !f.move.from && !here) { if (p.who.length >= MAX.figures) no(`A scene can have up to ${MAX.figures} characters.`); p.who.push([f.name, f.x, f.mood, f.q]); } else step({ t: 'fig', name: f.name, ...(f.x !== undefined && { x: f.x }), ...(f.mood && { mood: f.mood }), q: f.q, ...f.move }); } }
+          else { const f = figure(s, anime()); if (!anime()) { if (p.who.length >= MAX.figures) no(`A panel can have up to ${MAX.figures} characters.`); p.who.push([f.name, f.x, f.mood, f.q]); } else { const here = p.who.some(v => v[0] === f.name) || p.steps.some(v => v.t === 'fig' && v.name === f.name); if (!here && (f.x === undefined || !f.mood)) no(`${called(f.name)} isn't in this scene yet, so say where they are and how they feel, such as: ${f.name} R happy`); if (!began && !f.move.from && !here) { if (p.who.length >= MAX.figures) no(`A scene can have up to ${MAX.figures} characters.`); p.who.push([f.name, f.x, f.mood, f.q]); } else step({ t: 'fig', name: f.name, ...(f.x !== undefined && { x: f.x }), ...(f.mood && { mood: f.mood }), q: f.q, ...f.move }); } }
         }
         prop_ = things;
       }
