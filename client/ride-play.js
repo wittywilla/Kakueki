@@ -85,7 +85,7 @@ export function rideSteps({ s, g, set, panel, view, show, live, next, wait, judg
     // Something printed: a notice, a board, a ticket. Read it, then pick what's true. board: rows of [text, English], the first one a heading.
     async notice({ rows, prompt, options, answer, good, wrong, led }) {
       const paper = h(led ? 'div.notice.ledlook' : 'div.notice', rows.map(([ja, en], i) => h(i ? 'p' : 'strong', J(ja), h('small.tr', { hidden: !english() }, en))));
-      return s.solve(prompt, { before: paper, answer, right: good, wrong: wrong || { en: 'Have another look.', ja: 'もう 一度[いちど] 、 読[よ]んでください=読む 。' }, list: options.map(([ja, en, v]) => ({ ja, en, v })), box: bs => h('div.opts', bs), draw: (b, o) => { b.className = 'opt'; b.append(h('span', J(o.ja, { tap: false }), h('small.tr.keep', { hidden: !english() }, o.en))); } });
+      return s.solve(prompt, { before: paper, answer, right: good, wrong: wrong || { en: 'Take another look.', ja: 'もう 一度[いちど] 、 読[よ]んでください=読む 。' }, list: options.map(([ja, en, v]) => ({ ja, en, v })), box: bs => h('div.opts', bs), draw: (b, o) => { b.className = 'opt'; b.append(h('span', J(o.ja, { tap: false }), h('small.tr.keep', { hidden: !english() }, o.en))); } });
     },
   };
 }

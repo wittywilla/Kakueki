@@ -16,9 +16,10 @@ Go through customs|税関[ぜいかん]を 通[とお]る
 Cleared customs|税関[ぜいかん]を 通[とお]った
 You've got your bag. There's one last desk.|かばんを 受[う]け取[と]りました。あと 一[ひと]つ、行[い]く 所[ところ]が あります。
 The doors slide open. Everything smells faintly of soy sauce.|ドアが 開[あ]きました。少[すこ]し しょうゆの においが します。
+Fine for ordinary medicine, up to a month's supply. Some need permission before you fly.|ふつうの 薬[くすり]で、一[いっ]か月分[げつぶん]までなら 大丈夫[だいじょうぶ]です。日本[にほん]に 来[く]る 前[まえ]に 許可[きょか]が いる 薬[くすり]も あります。
 You have clothes, and medicine you take every day.|持[も]って いるのは、服[ふく]と、毎日[まいにち] 飲[の]む 薬[くすり]です。
 いただきます is for meals.|「いただきます」は 食[た]べる 前[まえ]に 言[い]います。
-You only have cookies.|かばんに あるのは、ビスケットだけです。
+You only have cookies.|かばんに あるのは、お菓子[かし]だけです。
 They asked about meat and fruit. いいえ will do.|肉[にく]と 果物[くだもの]の 質問[しつもん]です。「いいえ」で いいです。
 There's half a ham sandwich from the plane in your bag.|飛行機[ひこうき]で もらった ハムの サンドイッチが、半分[はんぶん] かばんに 残[のこ]って います。
 Meat can't come in, even in a sandwich. Say so now and it's simple. Hiding it isn't.|サンドイッチの 中[なか]の 肉[にく]も、持[も]って 入[はい]れません。今[いま] 言[い]えば 簡単[かんたん]です。隠[かく]すと 大変[たいへん]な ことに なります。
@@ -107,7 +108,7 @@ Sounds lovely.|それは うれしいですね。
 Use a hot spring bath|温泉[おんせん]に 入[はい]る
 Washed first, then soaked|体[からだ]を 洗[あら]ってから お湯[ゆ]に 入[はい]った
 You've found the baths. You have a small towel and a slight sense of panic.|お風呂[ふろ]を 見[み]つけました。小[ちい]さい タオルを 持[も]って、少[すこ]し どきどき して います。
-You stayed until your fingers went wrinkly.|指[ゆび]が しわしわに なるまで 入[はい]って いました。
+You stayed until your fingers got wrinkly.|指[ゆび]が しわしわに なるまで 入[はい]って いました。
 There's a small tattoo on your shoulder. What do you ask at the desk?|肩[かた]に 小[ちい]さい タトゥーが あります。受付[うけつけ]で 何[なん]と 聞[き]きますか。
 They'll say yes without knowing why you asked. Mention the tattoo.|どうして 聞[き]いたのか 分[わ]からないまま、「はい」と 言[い]われて しまいます。タトゥーの ことを 話[はな]しましょう。
 What's the order?|どの 順番[じゅんばん]ですか。
@@ -129,21 +130,21 @@ Find the right curtain|どちらの のれん？
 Picked the right curtain|正[ただ]しい のれんを 選[えら]んだ
 Your inn has a hot spring bath. In front of you are two curtains and very little English.|宿[やど]に 温泉[おんせん]が あります。前[まえ]に のれんが 二[ふた]つ あります。英語[えいご]は ほとんど ありません。
 Even your toes are happy.|足[あし]の 指[ゆび]まで うれしいです。
-You're going to the men's bath. Which curtain?|お父[とう]さんや おじいさんの お風呂[ふろ]に 行[い]きます。どちらですか。
+You're going to the men's bath. Which curtain?|おとこの 人[ひと]の お風呂[ふろ]に 行[い]きます。どちらですか。
 女 is the women's side. The men's side is 男.|「女[おんな]」は 女[おんな]の 人[ひと]の お風呂[ふろ]です。
 Which locker is yours? Type the number.|あなたの ロッカーは 何番[なんばん]ですか。番号[ばんごう]を 押[お]して ください。
 ななばん is number 7.|「ななばん」は ７です。
-You're thirsty after your bath. There are two jugs.|お風呂[ふろ]の 後[あと]で、冷[つめ]たい 物[もの]が 飲[の]みたいです。入[い]れ物[もの]が 二[ふた]つ あります。
+You're thirsty after your bath. There are two pitchers.|お風呂[ふろ]の 後[あと]で、冷[つめ]たい 物[もの]が 飲[の]みたいです。入[い]れ物[もの]が 二[ふた]つ あります。
 お湯 is hot water, for baths and for tea. Cold water is 水.|「お湯[ゆ]」は 熱[あつ]いです。お風呂[ふろ]や お茶[ちゃ]に 使[つか]います。冷[つめ]たいのは「水[みず]」です。
 You feel wonderful.|とても いい 気分[きぶん]です。
 ただいま is for when you get home. Try 最高です.|「ただいま」は 家[いえ]に 帰[かえ]った 時[とき]の 言葉[ことば]です。「最高[さいこう]です」と 言[い]いましょう。
-You're going to the women's bath. Which curtain?|お母[かあ]さんや おばあさんの お風呂[ふろ]に 行[い]きます。どちらですか。
+You're going to the women's bath. Which curtain?|おんなの 人[ひと]の お風呂[ふろ]に 行[い]きます。どちらですか。
 男 is the men's side. Look at the bottom of the character: 力, like a strong arm.|「男[おとこ]」は 男[おとこ]の 人[ひと]の お風呂[ふろ]です。漢字[かんじ]の 下[した]に「力[ちから]」が あります。
 Call the inn about a late arrival|遅[おく]れる ことを、電話[でんわ]で 宿[やど]に 伝[つた]える
 Told the inn about a late arrival|遅[おく]れる ことを 宿[やど]に 伝[つた]えた
 A landslide has closed the road, and you're sitting in a bus that isn't moving. You call the inn.|土砂崩[どしゃくず]れで 道[みち]が 通[とお]れなく なり、バスが 止[と]まって います。宿[やど]に 電話[でんわ]します。
 There were two of them, under a cloth, with a note that said "Welcome".|布[ぬの]の 下[した]に 二[ふた]つ ありました。「ようこそ」と 書[か]いた メモも ありました。
-Say who you are and why you're ringing. Your name is Lee.|あなたの 名前[なまえ]は リーです。名前[なまえ]と、電話[でんわ]した わけを 言[い]いましょう。
+Say who you are and why you're calling. Your name is Lee.|あなたの 名前[なまえ]は リーです。名前[なまえ]と、電話[でんわ]した わけを 言[い]いましょう。
 It does the job, but it's rather bare. Mention the reservation so they can find you.|通[つう]じますが、少[すこ]し 短[みじか]すぎます。予約[よやく]の ことを 言[い]うと、すぐ 調[しら]べて もらえます。
 様 and いらっしゃる are for other people. For yourself, say リーと申します.|「様[さま]」や「いらっしゃる」は ほかの 人[ひと]に 使[つか]います。自分[じぶん]の ことは「リーと 申[もう]します」と 言[い]います。
 You won't make it by eight. What about dinner?|八時[はちじ]には 間[ま]に 合[あ]いません。夕食[ゆうしょく]は どう しますか。
@@ -155,7 +156,7 @@ Found the exception in the small print|細[こま]かい 字[じ]の 中[なか]
 You're due at an inn in the mountains tonight. Heavy snow has stopped every train. You look for the small print.|今夜[こんや]は 山[やま]の 宿[やど]に 泊[と]まる 予定[よてい]です。ところが 大雪[おおゆき]で、電車[でんしゃ]が 全部[ぜんぶ] 止[と]まりました。細[こま]かい 字[じ]の 決[き]まりを 読[よ]みます。
 The inn wrote back within the hour. They've kept you a room for cherry blossom season.|一時間[いちじかん]も しない うちに 返事[へんじ]が 来[き]ました。桜[さくら]の 季節[きせつ]に 部屋[へや]を 取[と]って おいて くれるそうです。
 The trains have stopped, and you let them know today. What do you owe?|電車[でんしゃ]が 止[と]まり、今日[きょう]の うちに 宿[やど]へ 連絡[れんらく]しました。いくら 払[はら]いますか。
-この限りではない means "the rule above doesn't apply". 責めに帰さない means it isn't your fault.|「この 限[かぎ]りでは ない」は、上[うえ]の 決[き]まりが 当[あ]てはまらない、という 意味[いみ]です。「責[せ]めに 帰[き]さない」は、その 人[ひと]の せいでは ない、という 意味[いみ]です。
+この限りではない means "the rule above doesn't apply". 責めに帰することのできない means it can't be blamed on the guest. Not every inn has this line.|「この 限[かぎ]りでは ない」は、上[うえ]の 決[き]まりが 当[あ]てはまらない、という 意味[いみ]です。「責[せ]めに 帰[き]する ことの できない」は、その 人[ひと]の せいでは ない、という 意味[いみ]です。この 決[き]まりが ない 宿[やど]も あります。
 Nothing|払[はら]わなくて いい
 Half the price|料金[りょうきん]の 半分[はんぶん]
 The full price|料金[りょうきん]の 全部[ぜんぶ]
@@ -168,7 +169,7 @@ You'd love to go another time.|いつか また 行[い]きたいです。
 Paying your way|お金[かね]の 払[はら]い方[かた]
 Cash, cards, and a pocket full of coins.|現金[げんきん]、カード、ポケットいっぱいの 小銭[こぜに]。
 Pay when it's cash only|現金[げんきん]だけの 店[みせ]で 払[はら]う
-Sorted out a cash-only lunch|現金[げんきん]だけの 店[みせ]で 昼[ひる]ご飯[はん]を 払[はら]った
+Sorted out a cash-only lunch|現金[げんきん]だけの 店[みせ]で 昼[ひる]ご飯代[はんだい]を 払[はら]った
 Lunch was wonderful. You take out your card.|おいしい 昼[ひる]ご飯[はん]でした。カードを 出[だ]します。
 You paid with exact change. The owner was delighted. So were you.|最後[さいご]は ちょうどの お金[かね]で 払[はら]いました。お店[みせ]の 人[ひと]も あなたも うれしそうです。
 Ask before you hand it over.|渡[わた]す 前[まえ]に 聞[き]きましょう。
@@ -203,7 +204,7 @@ A hundred is 百. This one says 五.|１００は「百[ひゃく]」です。�
 You have a 500 yen coin ready.|手[て]に ５００円[えん]の お金[かね]を 持[も]って います。
 カード is a card. Coins and bills are 現金.|「カード」は お金[かね]では ありません。お札[さつ]や 小銭[こぜに]は「現金[げんきん]」です。
 Pay separately, or not|別々[べつべつ]に 払[はら]う？ 一緒[いっしょ]に 払[はら]う？
-Paid for a friend's lunch|友達[ともだち]の 昼[ひる]ご飯[はん]も 払[はら]った
+Paid for a friend's lunch|友達[ともだち]の 昼[ひる]ご飯代[はんだい]も 払[はら]った
 You've had lunch with your friend Haru. The bill is on its way.|友達[ともだち]の ハルと 昼[ひる]ご飯[はん]を 食[た]べました。これから お金[かね]を 払[はら]います。
 Haru paid you back the next morning, and brought you a melon bun.|次[つぎ]の 日[ひ]の 朝[あさ]、ハルは お金[かね]を 返[かえ]して くれました。メロンパンも くれました。
 You each want to pay for your own.|自分[じぶん]の 食[た]べた 物[もの]は 自分[じぶん]で 払[はら]いたいです。
@@ -234,8 +235,8 @@ Ask for plenty of small bills.|小[ちい]さい 額[がく]の お札[さつ]�
 〜め means "on the … side". 濃いめ is for strong coffee.|「多[おお]め」は 普通[ふつう]より 少[すこ]し 多[おお]い こと、「早[はや]め」は 少[すこ]し 早[はや]い ことです。「濃[こ]いめ」は コーヒーや お茶[ちゃ]に 使[つか]います。
 A question about your card|カードに ついての 問[と]い合[あ]わせ
 Cleared up a large payment|大[おお]きな 支払[しはら]いの 説明[せつめい]を した
-You're halfway through your trip when a letter from your card company arrives at the hotel.|旅行[りょこう]の 途中[とちゅう]、カード会社[がいしゃ]からの 手紙[てがみ]が ホテルに 届[とど]きました。
-The person on the phone went quiet, then asked which flavour.|電話[でんわ]の 向[む]こうの 人[ひと]は 少[すこ]し 黙[だま]って、それから「何味[なにあじ]ですか」と 聞[き]きました。
+You live in Japan, and you're just back from a weekend at a hot spring. There's a letter from your card company.|日本[にほん]に 住[す]んで います。週末[しゅうまつ]に 温泉[おんせん]へ 行[い]って、帰[かえ]って きました。カード会社[がいしゃ]から 手紙[てがみ]が 届[とど]いて います。
+The person on the phone went quiet, then asked which flavor.|電話[でんわ]の 向[む]こうの 人[ひと]は 少[すこ]し 黙[だま]って、それから「何味[なにあじ]ですか」と 聞[き]きました。
 What has happened to your card?|カードは どう なりましたか。
 一時的に停止 is a pause. 否定できない only says it's possible, not that it happened.|「一時的[いちじてき]に 停止[ていし]」は、しばらくの 間[あいだ]だけ 止[と]める ことです。「否定[ひてい]できない」は、そう かもしれない、と いうだけで、本当[ほんとう]に 起[お]きたとは 言[い]って いません。
 It's been paused for now|しばらくの 間[あいだ]、使[つか]えなく なった
@@ -336,7 +337,7 @@ Travel without the bag|荷物[にもつ]を 持[も]たずに 旅行[りょこ�
 Send it ahead, or leave it behind.|先[さき]に 送[おく]るか、どこかに 預[あず]けるか。
 Send your suitcase ahead|スーツケースを 先[さき]に 送[おく]る
 Sent a suitcase to the next hotel|次[つぎ]の ホテルに スーツケースを 送[おく]った
-You're going from Tokyo to Kyoto by three temples and a mountain. The suitcase isn't excited.|東京[とうきょう]から 京都[きょうと]へ 行[い]きます。途中[とちゅう]で お寺[てら]を 三[みっ]つ 見[み]て、山[やま]にも 登[のぼ]ります。スーツケースは 行[い]きたくなさそうです。
+You're going from Tokyo to Kyoto, with stops at three temples and a mountain. You take your suitcase to the hotel's front desk.|東京[とうきょう]から 京都[きょうと]へ 行[い]きます。途中[とちゅう]で お寺[てら]を 三[みっ]つ 見[み]て、山[やま]にも 登[のぼ]ります。スーツケースを ホテルの フロントへ 持[も]って 行[い]きました。
 It'll be waiting in Kyoto, well rested.|京都[きょうと]で 待[ま]って います。ゆっくり 休[やす]んだ 顔[かお]で。
 〜たいです says what you want to do.|「〜たいです」は、したい ことを 言[い]う 時[とき]に 使[つか]います。
 Fill in the label for Robin.|ロビンの 代[か]わりに、荷物[にもつ]の 紙[かみ]を 書[か]きましょう。
@@ -457,8 +458,8 @@ You're back at your hotel, and your neck is cold. Your scarf must be at the plac
 They'd put it around the lucky cat by the register, so neither of them would be cold.|レジの そばの 招[まね]き猫[ねこ]に 巻[ま]いて ありました。猫[ねこ]も マフラーも 寒[さむ]くないように、です。
 Say why you're ringing.|どうして 電話[でんわ]したのか 言[い]いましょう。
 食べる is to eat. Leaving something behind is 忘れる.|「食[た]べる」は 口[くち]に 入[い]れる ことです。物[もの]を 置[お]いて きた 時[とき]は「忘[わす]れる」です。
-You were next to the window.|席[せき]の すぐ 横[よこ]に 窓[まど]が ありました。
-隣 is right next to something. 窓の中 would put you inside the glass.|「隣[となり]」は すぐ 横[よこ]です。「窓[まど]の 中[なか]」だと、ガラスの 中[なか]に 座[すわ]った ことに なります。
+You were by the window.|席[せき]の 近[ちか]くに 窓[まど]が ありました。
+そば is close to something. 窓の中 would put you inside the glass.|「そば」は 近[ちか]くの ことです。「窓[まど]の 中[なか]」だと、ガラスの 中[なか]に 座[すわ]った ことに なります。
 You'd like to go and get it.|自分[じぶん]で お店[みせ]に 行[い]きたいです。
 捨てる is to throw away. Your neck would like a word.|「捨[す]てる」は、ごみに する ことです。首[くび]が 寒[さむ]いままですよ。
 What time do they close this evening? Type the hour.|今夜[こんや]は 何時[なんじ]まで 開[あ]いて いますか。数字[すうじ]を 押[お]して ください。
@@ -478,7 +479,7 @@ With the police|警察[けいさつ]
 Still at the center|まだ センター
 In the trash|ごみ箱[ばこ]
 Your friend could go instead. Ask if that's OK.|友達[ともだち]が 代[か]わりに 行[い]けます。それで いいか 聞[き]きましょう。
-伺う is humble, so it's right for somebody on your side. いらっしゃる would be for somebody on theirs.|「伺[うかが]う」は へりくだった 言葉[ことば]なので、自分[じぶん]の 側[がわ]の 人[ひと]に 使[つか]います。「いらっしゃる」は 相手[あいて]の 側[がわ]の 人[ひと]に 使[つか]います。
+伺う is humble, so it's right for somebody on your side. いらっしゃる would be for somebody on theirs. Your friend usually needs a signed note from you, a copy of your ID and their own ID. Ask what to bring.|「伺[うかが]う」は へりくだった 言葉[ことば]なので、自分[じぶん]の 側[がわ]の 人[ひと]に 使[つか]います。「いらっしゃる」は 相手[あいて]の 側[がわ]の 人[ひと]に 使[つか]います。代[か]わりの 人[ひと]には、たいてい、あなたが 名前[なまえ]を 書[か]いた 委任状[いにんじょう]と、あなたの 身分証[みぶんしょう]の コピーと、その 人[ひと]の 身分証[みぶんしょう]が 必要[ひつよう]です。何[なに]が いるか 聞[き]いて おきましょう。
 And the other earphone?|もう 片方[かたほう]の イヤホンは？
 It's clear, but it gives them a job to do. 見つかりましたら asks only for news.|通[つう]じますが、相手[あいて]の 仕事[しごと]を 増[ふ]やす 言[い]い方[かた]です。「見[み]つかりましたら」なら、見[み]つかった 時[とき]の 連絡[れんらく]だけを 頼[たの]めます。
 差し上げる is to give. They'd have to find it first.|「差[さ]し上[あ]げる」は「あげる」の 丁寧[ていねい]な 言葉[ことば]です。まだ 見[み]つかって いませんよ。
@@ -504,9 +505,9 @@ Seeing the sights|いろいろな 所[ところ]を 見[み]に 行[い]こう
 Tickets, photos and closing time.|切符[きっぷ]と 写真[しゃしん]と 閉[し]まる 時間[じかん]。
 Buy tickets|入場券[にゅうじょうけん]を 買[か]う
 Bought tickets to a castle|お城[しろ]の 入場券[にゅうじょうけん]を 買[か]った
-You're at the ticket window of a castle, with a friend and their child.|友達[ともだち]と その 子供[こども]と 一緒[いっしょ]に、お城[しろ]の 切符売[きっぷう]り場[ば]に います。
+You're at the ticket window of a castle, with a friend and their child.|友達[ともだち]と その 子[こ]どもと 一緒[いっしょ]に、お城[しろ]の 切符売[きっぷう]り場[ば]に います。
 You can see the sea, the station, and your own hotel.|海[うみ]も 駅[えき]も 見[み]えます。自分[じぶん]の ホテルも 見[み]えます。
-Two adults and a child.|大人[おとな]は あなたと 友達[ともだち]、子供[こども]は 一人[ひとり]です。
+Two adults and a child.|大人[おとな]は あなたと 友達[ともだち]、子[こ]どもは 一人[ひとり]です。
 枚 counts tickets, because tickets are flat.|切符[きっぷ]は 薄[うす]い 物[もの]なので、「枚[まい]」で 数[かぞ]えます。
 What's the total?|全部[ぜんぶ]で いくらですか。
 千四百円 is 1400 yen.|「千四百円[せんよんひゃくえん]」は １４００円[えん]です。
@@ -582,7 +583,7 @@ Small courtesies|小[ちい]さな 心遣[こころづか]い
 Got through a busy day politely|忙[いそが]しい 一日[いちにち]を 丁寧[ていねい]に 過[す]ごした
 A day of trains, doors and very full sidewalks.|電車[でんしゃ]と ドアと、人[ひと]が いっぱいの 道[みち]の 一日[いちにち]です。
 Three smiles, two bows, one free tangerine.|笑顔[えがお]が 三[みっ]つ、おじぎが 二回[にかい]、もらった みかんが 一[ひと]つ。
-Someone with a stick gets on, and you're sitting.|つえを 持[も]った 人[ひと]が 乗[の]って きました。あなたは 座[すわ]って います。
+Someone with a cane gets on, and you're sitting.|つえを 持[も]った 人[ひと]が 乗[の]って きました。あなたは 座[すわ]って います。
 ないで makes it a no. Drop it: 座ってください.|「ないで」が あると、「だめ」という 意味[いみ]に なります。取[と]って、「座[すわ]って ください」と 言[い]いましょう。
 It's your stop, and the train is packed.|次[つぎ]が あなたの 駅[えき]です。電車[でんしゃ]は 人[ひと]で いっぱいです。
 One word, and a path opens.|ひとこと 言[い]えば、みんなが 道[みち]を 空[あ]けて くれます。
@@ -625,7 +626,7 @@ There were six of them. Nobody has ever found a polite way to refuse six pears.|
 You can't, but you don't want to hurt her feelings.|泊[と]まれません。でも、おばあさんを がっかり させたく ありません。
 It's clear, but it lands hard. Begin with thanks, give a reason, and let the sentence trail off.|はっきり して いますが、強[つよ]く 聞[き]こえます。まず お礼[れい]、次[つぎ]に わけを 言[い]って、最後[さいご]は 言[い]い切[き]らずに 終[お]わりましょう。
 This invites her to stay, and it's her own house.|それでは、おばあさんに「泊[と]まって ください」と 言[い]う ことに なります。ここは おばあさんの 家[いえ]です。
-Show that you're sorry to miss it.|誘[さそ]いを 受[う]けられなくて 残[のこ]り惜[お]しい 気持[きも]ちを 伝[つた]えましょう。
+Show that you're sorry to miss it.|誘[さそ]いを 受[う]けられなくて 残念[ざんねん]な 気持[きも]ちを 伝[つた]えましょう。
 せっかく…のに says it's a shame to let someone's kindness go to waste.|「せっかく…のに」は、相手[あいて]の 親切[しんせつ]を 生[い]かせなくて 残念[ざんねん]だ、という 気持[きも]ちを 表[あらわ]します。
 She's already put them in a bag.|もう 袋[ふくろ]に 入[い]れて くれて あります。
 差し上げる is to give. You're receiving, so it's いただく.|「差[さ]し上[あ]げる」は 相手[あいて]に あげる ことです。もらうのは あなたなので「いただく」です。
@@ -658,7 +659,7 @@ A typhoon is coming|台風[たいふう]が 来[く]る
 Changed plans for a typhoon|台風[たいふう]で 予定[よてい]を 変[か]えた
 Tomorrow was going to be a day trip. The sky has other ideas.|明日[あした]は 遠[とお]くへ 遊[あそ]びに 行[い]く 予定[よてい]でした。でも、空[そら]は 違[ちが]う 考[かんが]えのようです。
 Cards in the lobby, noodles from the shop, wind at the window.|ロビーで トランプ、お店[みせ]の カップ麺[めん]、窓[まど]には 風[かぜ]の 音[おと]。
-Ask how long for.|また 電車[でんしゃ]に 乗[の]れるのは いつでしょう。聞[き]きましょう。
+Ask when they'll run again.|また 電車[でんしゃ]に 乗[の]れるのは いつでしょう。聞[き]きましょう。
 いつから is since when, or from when.|「いつから」は、始[はじ]まる 時[とき]を 聞[き]く 言葉[ことば]です。
 Your reservation ends tomorrow morning.|部屋[へや]の 予約[よやく]は、明日[あした]の 朝[あさ]までです。
 Not in a typhoon. Waves can reach much further than you'd think.|台風[たいふう]の 時[とき]は やめましょう。波[なみ]は、思[おも]ったより ずっと 遠[とお]くまで 来[き]ます。
@@ -669,7 +670,7 @@ It's see-through, so you can watch the rain trying to get you.|向[む]こうが
 When will you need an umbrella?|いつ 傘[かさ]を 使[つか]いますか。
 雨 is rain. The four little marks inside it look like raindrops.|「雨[あめ]」の 漢字[かんじ]の 中[なか]に、点[てん]が 四[よっ]つ あります。空[そら]から 落[お]ちる 水[みず]みたいです。
 How warm will it be? Type the number.|何度[なんど]に なりますか。数字[すうじ]を 押[お]して ください。
-じゅうはちど is 18 degrees. ど is "degrees".|「じゅうはちど」は １８度[ど]です。「ど」は 暑[あつ]さや 寒[さむ]さの 数字[すうじ]に つけます。
+はちど is 8 degrees Celsius. ど is "degrees".|「はちど」は ８度[ど]です。「ど」は 暑[あつ]さや 寒[さむ]さの 数字[すうじ]に つけます。
 You need something for the rain.|雨[あめ]です。ぬれたくないです。何[なに]を 借[か]りますか。
 靴 is shoes. An umbrella is 傘.|「靴[くつ]」は 足[あし]に 履[は]きます。雨[あめ]の 日[ひ]は「傘[かさ]」です。
 鍵 is a key. An umbrella is 傘.|「鍵[かぎ]」は ドアを 開[あ]けます。雨[あめ]の 日[ひ]は「傘[かさ]」です。
@@ -730,7 +731,7 @@ Rode the train with a ramp|スロープを 使[つか]って 電車[でんしゃ
 You use a wheelchair, and you're taking a local train.|あなたは 車[くるま]いすを 使[つか]って います。これから 電車[でんしゃ]に 乗[の]ります。
 Same ramp, different station, same big wave.|同[おな]じ スロープ、違[ちが]う 駅[えき]。駅[えき]の 人[ひと]は 同[おな]じように 大[おお]きく 手[て]を 振[ふ]って くれました。
 お願いします turns any noun into a polite request.|「お願[ねが]いします」は、ほしい 物[もの]や して ほしい ことの 後[あと]に つける、丁寧[ていねい]な 言葉[ことば]です。
-You're going to Aoba, and changing trains once.|青葉[あおば]へ 行[い]きます。途中[とちゅう]で 一回[いっかい]、電車[でんしゃ]を 換[か]えます。
+You're going to Aoba, and changing trains once.|青葉[あおば]へ 行[い]きます。途中[とちゅう]で 一回[いっかい]、別[べつ]の 電車[でんしゃ]に 乗[の]ります。
 Mention the change, so someone is waiting there too.|乗[の]り換[か]えの ことも 言[い]いましょう。その 駅[えき]でも 待[ま]って いて くれます。
 Ask about the elevator.|エレベーターの ことを 聞[き]きましょう。
 ある is for things. いる is for people and animals.|「ある」は 物[もの]に、「いる」は 人[ひと]や 動物[どうぶつ]に 使[つか]います。
@@ -821,54 +822,54 @@ They suggest a live video from the top, with the curator. You like the idea.|学
 差し支えない means it causes no problem. 見当もつかない is to have no idea.|「差[さ]し支[つか]えない」は、問題[もんだい]が ない、という 意味[いみ]です。「見当[けんとう]も つかない」は、全然[ぜんぜん] 分[わ]からない、という 意味[いみ]です。
 Is there anything you'd like to add?|ほかに 伝[つた]えたい ことは ありますか。
 It would solve the problem, but not the tower's. Ask for something that can be done on the day.|問題[もんだい]は なくなりますが、塔[とう]も なくなります。その 日[ひ]に できる ことを 頼[たの]みましょう。
-Out with little ones|小[ちい]さい 子供[こども]と 出[で]かける
+Out with little ones|小[ちい]さい 子[こ]どもと 出[で]かける
 Snacks, naps and the occasional panic.|おやつと 昼寝[ひるね]と、時々[ときどき] 大慌[おおあわ]て。
-Lunch with a toddler|小[ちい]さい 子供[こども]と 昼[ひる]ご飯[はん]
-Had lunch with a three-year-old|三歳[さんさい]の 子供[こども]と 昼[ひる]ご飯[はん]を 食[た]べた
-One adult, one three-year-old, one stroller. Everybody's hungry.|大人[おとな]が 一人[ひとり]、三歳[さんさい]の 子供[こども]が 一人[ひとり]、ベビーカーが 一台[いちだい]。みんな おなかが すいて います。
+Lunch with a toddler|小[ちい]さい 子[こ]どもと 昼[ひる]ご飯[はん]
+Had lunch with a three-year-old|三歳[さんさい]の 子[こ]どもと 昼[ひる]ご飯[はん]を 食[た]べた
+One adult, one three-year-old, one stroller. Everybody's hungry.|大人[おとな]が 一人[ひとり]、三歳[さんさい]の 子[こ]どもが 一人[ひとり]、ベビーカーが 一台[いちだい]。みんな おなかが すいて います。
 Most of it went in. The owner gave them a paper crane.|だいたい 口[くち]に 入[はい]りました。お店[みせ]の 人[ひと]が 折[お]り鶴[づる]を くれました。
 Ask at the door.|入口[いりぐち]で 聞[き]きましょう。
 で marks how you're coming in.|どんな やり方[かた]で 入[はい]るか、「で」で 表[あらわ]します。
 What else would help?|ほかに 何[なに]が あると いいですか。
-You've already got one. お皿 is a plate.|子供[こども]は もう いますよ。食[た]べ物[もの]を のせるのは「お皿[さら]」です。
+You've already got one. お皿 is a plate.|子[こ]どもは もう いますよ。食[た]べ物[もの]を のせるのは「お皿[さら]」です。
 Three.|去年[きょねん]は 二歳[にさい]でした。
 歳 counts years of age.|「歳[さい]」は 年[とし]を 数[かぞ]える 言葉[ことば]です。
-Your child has wandered off|子供[こども]が いなく なった
+Your child has wandered off|子[こ]どもが いなく なった
 Found a small explorer|小[ちい]さい 探検家[たんけんか]を 見[み]つけた
 You looked at a hat for four seconds.|帽子[ぼうし]を 見[み]て いたのは、四秒[よんびょう]だけです。
 Of course they were. They'd made friends with a robot.|やっぱり。ロボットと 友達[ともだち]に なって いました。
 Tell the nearest member of staff.|近[ちか]くの お店[みせ]の 人[ひと]に 言[い]いましょう。
-迷子 is a lost child. They'll know what to do at once.|「迷子[まいご]」は、親[おや]と はぐれた 子供[こども]の ことです。お店[みせ]の 人[ひと]は すぐに 動[うご]いて くれます。
+迷子 is a lost child. They'll know what to do at once.|「迷子[まいご]」は、親[おや]と はぐれた 子[こ]どもの ことです。お店[みせ]の 人[ひと]は すぐに 動[うご]いて くれます。
 A yellow shirt and blue pants.|シャツは バナナの 色[いろ]、ズボンは 晴[は]れた 空[そら]の 色[いろ]です。
 A good start. Add what's yellow, and the pants.|いい 始[はじ]め方[かた]です。何[なに]が 黄色[きいろ]か、ズボンは 何色[なにいろ]かも 言[い]いましょう。
 An hour at the playground|公園[こうえん]の 一時間[いちじかん]
 Found a restroom just in time|ぎりぎりで トイレを 見[み]つけた
-Your three-year-old has found the swings. Then they remember something urgent.|三歳[さんさい]の 子供[こども]が ブランコを 見[み]つけました。でも、急[きゅう]に 大変[たいへん]な ことを 思[おも]い出[だ]しました。
+Your three-year-old has found the swings. Then they remember something urgent.|三歳[さんさい]の 子[こ]どもが ブランコを 見[み]つけました。でも、急[きゅう]に 大変[たいへん]な ことを 思[おも]い出[だ]しました。
 They were asleep before you reached the gate.|公園[こうえん]を 出[で]る 前[まえ]に、もう 寝[ね]て いました。
-It's an emergency, of the small kind.|子供[こども]が「おしっこ！」と 言[い]って います。急[いそ]いで！
+It's an emergency, of the small kind.|子[こ]どもが「おしっこ！」と 言[い]って います。急[いそ]いで！
 テレビ is a television. Quick, try トイレ!|「テレビ」は 見[み]る 物[もの]です。早[はや]く「トイレ」と 言[い]いましょう！
 There's a baby to change as well. Which sign helps?|赤[あか]ちゃんも 泣[な]いて います。お尻[しり]が ぬれて いるようです。どの 案内[あんない]を 見[み]ますか。
 自動販売機 sells drinks. おむつ is a diaper.|「自動販売機[じどうはんばいき]」は 飲[の]み物[もの]を 売[う]る 機械[きかい]です。赤[あか]ちゃんの「おむつ」は ありません。
 駐車場 is for cars. おむつ is a diaper.|「駐車場[ちゅうしゃじょう]」は 車[くるま]を 止[と]める 所[ところ]です。赤[あか]ちゃんの「おむつ」は 換[か]えられません。
-Everyone's happy again. Your child runs back to the swings. What do they shout?|みんな 元気[げんき]に なりました。子供[こども]は また ブランコへ 走[はし]って 行[い]きます。何[なん]と 言[い]って いますか。
+Everyone's happy again. Your child runs back to the swings. What do they shout?|みんな 元気[げんき]に なりました。子[こ]どもは また ブランコへ 走[はし]って 行[い]きます。何[なん]と 言[い]って いますか。
 もういい means they're finished. They've hardly started.|「もう いい」は、終[お]わりたい 時[とき]に 言[い]います。まだ 遊[あそ]びたいですね。
-Time to go. What does your child say?|帰[かえ]る 時間[じかん]です。子供[こども]は 何[なん]と 言[い]いますか。
+Time to go. What does your child say?|帰[かえ]る 時間[じかん]です。子[こ]どもは 何[なん]と 言[い]いますか。
 はじめまして is for meeting someone for the first time.|「はじめまして」は 初[はじ]めて 会[あ]った 時[とき]に 言[い]います。
 Whose shovel is it?|この シャベルは だれの？
 Made peace in the sandbox|砂場[すなば]で 仲良[なかよ]く なれた
-Your child is digging happily in the sandbox. The shovel isn't theirs, and here comes the other parent.|子供[こども]が 砂場[すなば]で 楽[たの]しそうに 掘[ほ]って います。でも、その シャベルは うちの では ありません。ほかの 子[こ]の 親[おや]が 来[き]ました。
+Your child is digging happily in the sandbox. The shovel isn't theirs, and here comes the other parent.|子[こ]どもが 砂場[すなば]で 楽[たの]しそうに 掘[ほ]って います。でも、その シャベルは うちの では ありません。ほかの 子[こ]の 親[おや]が 来[き]ました。
 They had no words in common, and one bucket. It was plenty.|同[おな]じ 言葉[ことば]は 話[はな]せません。バケツは 一[ひと]つ。それで 十分[じゅうぶん]でした。
 So it is.|本当[ほんとう]です。その 子[こ]の シャベルです。
 Nobody's offering! 勝手に使う is to use something without asking.|だれも 買[か]いたいとは 言[い]って いませんよ。「勝手[かって]に 使[つか]う」は、聞[き]かないで 使[つか]う ことです。
-Teach your child the magic word.|子供[こども]に 魔法[まほう]の 言葉[ことば]を 教[おし]えましょう。
-Children say 貸して for "can I have a turn?" The answer is usually いいよ.|子供[こども]は、使[つか]いたい 時[とき]に「貸[か]して」と 言[い]います。返事[へんじ]は たいてい「いいよ」です。
-Your child knows about five words.|あなたの 子供[こども]が 知[し]って いる 日本語[にほんご]は、五[いつ]つぐらいです。
+Teach your child the magic word.|子[こ]どもに 魔法[まほう]の 言葉[ことば]を 教[おし]えましょう。
+Children say 貸して for "can I have a turn?" The answer is usually いいよ.|子[こ]どもは、使[つか]いたい 時[とき]に「貸[か]して」と 言[い]います。返事[へんじ]は たいてい「いいよ」です。
+Your child knows about five words.|あなたの 子[こ]どもが 知[し]って いる 日本語[にほんご]は、五[いつ]つぐらいです。
 日本語しか means "nothing but Japanese". You want 少ししか, "only a little".|「日本語[にほんご]しか」だと、ほかの 言葉[ことば]は 分[わ]からない、という 意味[いみ]に なります。ここでは「少[すこ]ししか」です。
 Read the playroom rules|遊[あそ]び場[ば]の 決[き]まりを 読[よ]む
 Followed the playroom rules, in new socks|新[あたら]しい 靴下[くつした]で 遊[あそ]び場[ば]の 決[き]まりを 守[まも]った
-It's raining, and the department store has an indoor playroom. Your child is already pulling off their sandals.|外[そと]は 雨[あめ]です。百貨店[ひゃっかてん]の 中[なか]に 子供[こども]の 遊[あそ]び場[ば]が あります。あなたの 子供[こども]は、もう サンダルを 脱[ぬ]いで います。
+It's raining, and the department store has an indoor playroom. Your child is already pulling off their sandals.|外[そと]は 雨[あめ]です。百貨店[ひゃっかてん]の 中[なか]に 子[こ]どもの 遊[あそ]び場[ば]が あります。あなたの 子[こ]どもは、もう サンダルを 脱[ぬ]いで います。
 They have ears. The two dads at the next table bought the same ones.|耳[みみ]が ついて います。隣[となり]の テーブルの 二人[ふたり]の お父[とう]さんも、同[おな]じ 物[もの]を 買[か]って いました。
-Your child is barefoot. What do they need?|子供[こども]は はだしです。何[なに]が 必要[ひつよう]ですか。
+Your child is barefoot. What do they need?|子[こ]どもは はだしです。何[なに]が 必要[ひつよう]ですか。
 着用 is a formal word for wearing something.|「着用[ちゃくよう]」は、着[き]る、履[は]く などの 改[あらた]まった 言[い]い方[かた]です。
 You stay for two and a half hours. How much extra do you pay?|二時間半[にじかんはん] いました。追加[ついか]で いくら 払[はら]いますか。
 三十分ごとに is "for every 30 minutes". You went over by one of them.|「三十分[さんじゅっぷん]ごとに」は、三十分[さんじゅっぷん]に 一回[いっかい]ずつ、という 意味[いみ]です。一回分[いっかいぶん] 過[す]ぎました。
@@ -878,9 +879,9 @@ There were no socks in your bag. Ask the staff.|かばんに 靴下[くつした
 お忘れになる is respectful, so it sounds as if the staff forgot theirs.|「お忘[わす]れに なる」は 相手[あいて]を 高[たか]める 言葉[ことば]です。お店[みせ]の 人[ひと]が 忘[わす]れたように 聞[き]こえます。
 Two hours go by fast. Ask them to warn you.|二時間[にじかん]は すぐに 過[す]ぎます。終[お]わりが 近[ちか]く なったら 教[おし]えて もらいましょう。
 声をかける is to speak to someone. 手を抜く is to cut corners, and 口を出す is to interfere.|「声[こえ]を かける」は、話[はな]しかける ことです。「手[て]を 抜[ぬ]く」は、ちゃんと やらない こと、「口[くち]を 出[だ]す」は、関係[かんけい]の ない 人[ひと]が 意見[いけん]を 言[い]う ことです。
-Leave a child with the hotel|ホテルに 子供[こども]を 預[あず]ける
+Leave a child with the hotel|ホテルに 子[こ]どもを 預[あず]ける
 Helped two mothers with a childcare form|二人[ふたり]の お母[かあ]さんの 書類[しょるい]を 手伝[てつだ]った
-Your friends Aoi and Mika are going to a concert, and the hotel's playroom will look after their child, Nao. They ask you to help with the forms.|友達[ともだち]の アオイと ミカが コンサートに 行[い]きます。その 間[あいだ]、二人[ふたり]の 子供[こども]の ナオは ホテルの 託児室[たくじしつ]に います。書類[しょるい]を 手伝[てつだ]って ほしいと 頼[たの]まれました。
+Your friends Aoi and Mika are going to a concert, and the hotel's playroom will look after their child, Nao. They ask you to help with the forms.|友達[ともだち]の アオイと ミカが コンサートに 行[い]きます。その 間[あいだ]、二人[ふたり]の 子[こ]どもの ナオは ホテルの 託児室[たくじしつ]に います。書類[しょるい]を 手伝[てつだ]って ほしいと 頼[たの]まれました。
 The staff say that Nao slept like a log. Nao says they were only pretending.|ナオは ぐっすり 寝[ね]て いたと、係[かかり]の 人[ひと]は 言[い]います。寝[ね]た ふりだったと、ナオは 言[い]います。
 Nao's grandfather turns up to collect them. He isn't on the form. What happens?|ナオの おじいさんが 迎[むか]えに 来[き]ました。でも、書類[しょるい]に 名前[なまえ]が ありません。どう なりますか。
 たとえご親族であっても: even if they're family. It's strict, and it keeps Nao safe.|「たとえ ご親族[しんぞく]で あっても」は、家族[かぞく]や 親戚[しんせき]でも、という 意味[いみ]です。厳[きび]しいですが、ナオの 安全[あんぜん]の ためです。

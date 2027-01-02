@@ -13,10 +13,10 @@ const tucked = pose => solve({ ...pose, thumb: [6, 34, 30, 40, 35] }, ['thumb'],
 // The OK ring. Thumb and index finger meet pad to pad, and every joint on the way round is about as far from the middle as the others, so it reads as a circle. The other three fan out, so each has a tip of its own.
 const loop = h => [h.joints.index[0], h.joints.index[1], h.joints.index[2], mid(h.joints.index[3], h.joints.thumb[3]), h.joints.thumb[2], h.joints.thumb[1]];
 const facing = l => { const n = l.reduce((t, p, i) => add(t, cross(p, l[(i + 1) % l.length])), [0, 0, 0]), u = unit(n); return u[0] < 0 ? u.map(v => -v) : u; };
-const ring = () => solve({ index: [44, 56, 30, 3], middle: [32, 20, 10, 3], ring: [6, 12, 6, -4], pinky: [-20, 10, 5, -12], thumb: [46, 50, 50, 22, 26] }, ['thumb', 'index'], h => { const f = h.frames.index[2], l = loop(h), n = facing(l), c = l.reduce((t, p) => add(t, p, 1 / l.length), [0, 0, 0]), q = l.map(p => Math.sqrt(far(p, c))), m = q.reduce((a, b) => a + b) / q.length;
+const ring = () => solve({ index: [44, 56, 30, 3], middle: [28, 18, 8, 3], ring: [2, 10, 6, -4], pinky: [-22, 9, 5, -12], thumb: [46, 50, 50, 22, 26] }, ['thumb', 'index'], h => { const f = h.frames.index[2], l = loop(h), n = facing(l), c = l.reduce((t, p) => add(t, p, 1 / l.length), [0, 0, 0]), q = l.map(p => Math.sqrt(far(p, c))), m = q.reduce((a, b) => a + b) / q.length;
   return (Math.sqrt(far(h.joints.thumb[3], h.joints.index[3])) - 1.76) ** 2 * 12 + (1 + dot(h.frames.thumb[2].pad, f.pad)) * .8 + q.reduce((t, v) => t + (v - m) ** 2, 0) * 2 + l.reduce((t, p) => t + dot(sub(p, c), n) ** 2, 0) * .5; });
 // How far to walk round the hand to see the ring open and the palm with all three other fingers. Straight through the ring, the fingers hide one another.
-const OPEN = 55;
+const OPEN = 68;
 const open1 = { index: [3, 4, 2, 7], middle: [2, 4, 2, 1], ring: [3, 5, 2, -7], pinky: [5, 7, 3, -16] };
 
 
@@ -45,7 +45,7 @@ const box = (c, half, moves, round = .06) => ({ c: spin(c, moves), axes: [[1, 0,
 
 // A drawing is one scene, or several: one for each step of a movement.
 export const SHOTS = {
-  'ring front': () => [one('ring', [['y', OPEN]])], 'ring own': () => [one('ring', [['y', OPEN + 180]])], 'money front': () => [one('ring', [['x', 30]], { turn: UP })],
+  'ring front': () => [{ ...one('ring', [['y', OPEN]]), plainPalm: true }], 'ring own': () => [one('ring', [['y', OPEN + 180]])], 'money front': () => [{ ...one('ring', [['x', 22]], { turn: UP }), plainPalm: true }],
   'flat front': () => [one('flat')], 'flat back': () => [one('flat', [BACK])], 'spread front': () => [one('spread')], 'spread back': () => [one('spread', [BACK])],
   'fist front': () => [one('fist')], 'fist back': () => [one('fist', HIGH)], 'peace front': () => [one('peace')], 'peace back': () => [one('peace', HIGH)], 'pinky front': () => [one('pinky')], 'pinky back': () => [one('pinky', HIGH)],
   'show1 front': () => [one('point')], 'show2 front': () => [one('two')], 'show3 front': () => [one('three')], 'show4 front': () => [one('four')], 'show1 back': () => [one('point', HIGH)],

@@ -10,6 +10,7 @@ Someone near you has suddenly become ill. You call 119. This is only practice, a
 Someone is ill. What do you need?|具合[ぐあい]が 悪[わる]い 人[ひと]が います。何[なに]が 必要[ひつよう]ですか。
 救急 is medical help. 火事 is a fire. The same number covers both.|「救急[きゅうきゅう]」は 病気[びょうき]や けがの 時[とき]、「火事[かじ]」は 火[ひ]が 出[で]た 時[とき]です。番号[ばんごう]は 同[おな]じです。
 You're visiting, and you don't know the address.|旅行中[りょこうちゅう]で、住所[じゅうしょ]が 分[わ]かりません。
+Read out a name if you can: the station, a shop, a sign.|駅[えき]や 店[みせ]の 名前[なまえ]、看板[かんばん]の 字[じ]を 読[よ]んで 伝[つた]えましょう。
 They need somewhere an ambulance can find. A building, a shop or a crossing all work.|救急車[きゅうきゅうしゃ]が 探[さが]せる 場所[ばしょ]が 必要[ひつよう]です。建物[たてもの]、店[みせ]、交差点[こうさてん]の 名前[なまえ]で 大丈夫[だいじょうぶ]です。
 Tell them: chest pain.|胸[むね]の 痛[いた]みを 伝[つた]えて ください。
 胸 is the chest.|「胸[むね]」は 首[くび]と おなかの 間[あいだ]です。
@@ -20,7 +21,7 @@ They look in their twenties.|二十代[にじゅうだい]に 見[み]えます�
 You've told them. What next?|伝[つた]えました。次[つぎ]は どう しますか。
 Don't hang up first. They may have more questions, or tell you how to help.|先[さき]に 電話[でんわ]を 切[き]らないで ください。まだ 質問[しつもん]が あるかも しれません。助[たす]け方[かた]も 教[おし]えて くれます。
 Tell them: trouble breathing.|息[いき]が できなくて つらい ことを 伝[つた]えて ください。
-息が苦しい means it's hard to breathe.|「息[いき]が 苦[くる]しい」は、うまく 息[いき]が できない ことです。
+息が苦しい is to have trouble breathing. 苦しそう is how it looks to you.|「息[いき]が 苦[くる]しい」は、うまく 息[いき]が できない ことです。「苦[くる]しそう」は、見[み]て そう 思[おも]う ことです。
 Tell them: a hit to the head, and they can't move.|頭[あたま]に 何[なに]かが 当[あ]たって、動[うご]けない ことを 伝[つた]えて ください。
 頭 is the head.|「頭[あたま]」は 首[くび]の 上[うえ]です。帽子[ぼうし]を かぶる 所[ところ]です。
 Call 119 about a fire|１１９番[ひゃくじゅうきゅうばん]で 火事[かじ]を 知[し]らせる
@@ -129,7 +130,7 @@ You don't know.|あなたは 知[し]りません。
 A guess could be dangerous here. Say you don't know, or ask them.|ここで 適当[てきとう]に 答[こた]えると 危険[きけん]です。「分[わ]かりません」と 言[い]うか、本人[ほんにん]に 聞[き]きましょう。
 The ambulance hasn't moved yet. Why not?|救急車[きゅうきゅうしゃ]が まだ 動[うご]きません。どうしてですか。
 受け入れ先 is a place that can take the patient. They're still finding one.|「受[う]け入[い]れ先[さき]」は、患者[かんじゃ]を 診[み]て くれる 病院[びょういん]の ことです。今[いま] 探[さが]して いる ところです。
-The ambulance is free. 受け入れ先 is a place that can take the patient.|救急車[きゅうきゅうしゃ]は 無料[むりょう]です。「受[う]け入[い]れ先[さき]」は、患者[かんじゃ]を 診[み]て くれる 病院[びょういん]の ことです。
+The ambulance ride is free. The hospital isn't. 受け入れ先 is a place that can take the patient.|救急車[きゅうきゅうしゃ]に 乗[の]るのは 無料[むりょう]です。病院[びょういん]では お金[かね]が かかります。「受[う]け入[い]れ先[さき]」は、患者[かんじゃ]を 診[み]て くれる 病院[びょういん]の ことです。
 Read the fire station's first-aid guide|消防署[しょうぼうしょ]の 応急手当[おうきゅうてあて]の 手引[てび]きを 読[よ]む
 Read a first-aid guide to the end|応急手当[おうきゅうてあて]の 手引[てび]きを 最後[さいご]まで 読[よ]んだ
 The guide kept saying the same thing: if you aren't sure, start.|手引[てび]きに 繰[く]り返[かえ]し 書[か]いて あったのは、迷[まよ]ったら 始[はじ]める、と いう ことでした。

@@ -8,7 +8,7 @@ import { j } from './outing-talk.js';
 
 const san = who => `${who}さん`;
 const OOPS = { // what happens when it was somebody else's song
-  jump: who => [`${san(who)} の 番[ばん]を 飛[と]ばして しまいました 。 「 割[わ]り込[こ]み 予約[よやく] 」は みんなに 聞[き]いてから 使[つか]います 。 順番[じゅんばん]は 元[もと]に 戻[もど]しました 。`, 'That pushed in front of somebody. "Play next" is for when everyone has said yes. We\'ve put your song at the back instead.'],
+  jump: who => [`${san(who)} の 番[ばん]を 飛[と]ばして しまいました 。 「 割[わ]り込[こ]み 予約[よやく] 」は みんなに 聞[き]いてから 使[つか]います 。 あなたの 歌[うた]は 、 最後[さいご]に 入[い]れ直[なお]しました 。`, 'That cut in front of somebody. "Play next" is for when everyone has said yes. We\'ve put your song at the back instead.'],
   stop: who => [`${san(who)} が まだ 歌[うた]って いました 。 人[ひと]の 歌[うた]は 、 途中[とちゅう]で 止[と]めません 。 もう 一度[いちど] 最初[さいしょ]から 流[なが]します 。`, 'They were still singing. We don\'t stop other people\'s songs halfway. It\'s starting again from the top.'],
   drop: who => [`それは ${san(who)} の 歌[うた]です 。 勝手[かって]に 取[と]り消[け]さないで 、 まず 聞[き]きましょう 。 元[もと]に 戻[もど]しました 。`, 'That was somebody else\'s song. Ask before you cancel it. We\'ve put it back.'],
 };

@@ -47,7 +47,7 @@ test('the emergency numbers are right, and on every page', () => {
   assert.deepEqual(NUMBERS.map(n => n.slice(0, 2)), [['119', 'Fire or ambulance'], ['110', 'Police'], ['118', 'Coast guard']]);
   assert.deepEqual(NUMBERS.map(n => n[3]), ['ひゃくじゅうきゅうばん', 'ひゃくとおばん', 'ひゃくじゅうはちばん']);
   assert.deepEqual([...levelsOf(topic('emergency'))].sort(), ['N1', 'N2', 'N3', 'N4', 'N5', 'NEW'], 'emergencies have something for everyone');
-  const page = text('client/abroad.js'); assert.match(page, /never call 119 or 110 to practise/); for (const f of ['browse', 'topicPage', 'pathPage']) assert.ok(page.split(`function ${f}(`)[1].split('\nfunction ')[0].includes('numbers('), f);
+  const page = text('client/abroad.js'); assert.match(page, /never call 119 or 110 to practice/); for (const f of ['browse', 'topicPage', 'pathPage']) assert.ok(page.split(`function ${f}(`)[1].split('\nfunction ')[0].includes('numbers('), f);
   assert.ok(!/tel:/.test(page), 'a tap would make a real call');
 });
 test('paths only suggest: each leads to real topics, and nothing is ever locked', () => {

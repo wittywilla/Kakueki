@@ -7,15 +7,15 @@ Called about a job|仕事[しごと]の ことで 電話[でんわ]を かけた
 There's a sign in a bakery window: staff wanted. You call the number.|パン屋[や]の 窓[まど]に「スタッフ 募集[ぼしゅう]」と 書[か]いて あります。電話[でんわ]を かけます。
 You did a small dance in the street. A dog watched.|道[みち]で 少[すこ]し 踊[おど]って しまいました。犬[いぬ]が 見[み]て いました。
 Say why you're calling.|どうして 電話[でんわ]したのか、言[い]いましょう。
-求人 is an advert for staff: seeking people.|「求人[きゅうじん]」は、働[はたら]く 人[ひと]を 探[さが]して いると いう お知[し]らせです。
+求人 is an ad for staff: seeking people.|「求人[きゅうじん]」は、働[はたら]く 人[ひと]を 探[さが]して いると いう お知[し]らせです。
 You're free three days a week.|一週間[いっしゅうかん]に 三日[みっか]、時間[じかん]が あります。
 週に三日 is three days a week. 三日前 is three days ago.|「週[しゅう]に 三日[みっか]」は 一週間[いっしゅうかん]の 中[なか]の 三日[みっか]です。「三日[みっか] 前[まえ]」は おとといの 前[まえ]の 日[ひ]です。
 They're allowed to ask this one.|これは、お店[みせ]が 聞[き]いても いい 質問[しつもん]です。
-Fill in a CV|履歴書[りれきしょ]を 書[か]く
-Filled in a Japanese CV|日本[にほん]の 履歴書[りれきしょ]を 書[か]いた
-A Japanese CV has a lot of little boxes. You have a pen, a biscuit, and an hour.|日本[にほん]の 履歴書[りれきしょ]には、小[ちい]さい 欄[らん]が たくさん あります。ペンと ビスケットを 用意[ようい]しました。時間[じかん]は 一時間[いちじかん] あります。
-It took three goes and one broken biscuit.|三回[さんかい] 書[か]き直[なお]して、ビスケットが 一枚[いちまい] 割[わ]れました。
-Fill in the CV for Dana.|ダナの 履歴書[りれきしょ]を 書[か]いて ください。
+Fill out a résumé|履歴書[りれきしょ]を 書[か]く
+Filled out a Japanese résumé|日本[にほん]の 履歴書[りれきしょ]を 書[か]いた
+A Japanese résumé has a lot of little boxes. You have a pen, a cookie, and an hour.|日本[にほん]の 履歴書[りれきしょ]には、小[ちい]さい 欄[らん]が たくさん あります。ペンと ビスケットを 用意[ようい]しました。時間[じかん]は 一時間[いちじかん] あります。
+It took three tries and one broken cookie.|三回[さんかい] 書[か]き直[なお]して、ビスケットが 一枚[いちまい] 割[わ]れました。
+Fill out the résumé for Dana.|ダナの 履歴書[りれきしょ]を 書[か]いて ください。
 Dana finished university in March 2024|ダナは ２０２４年[ねん] ３月[がつ]に 大学[だいがく]を 出[で]ました
 Worked at a café for two years|カフェで 二年[にねん] 働[はたら]きました
 Passed JLPT N3|日本語[にほんご]能力[のうりょく]試験[しけん]の N3に 受[う]かりました
@@ -43,12 +43,12 @@ You kept it about the job. Someone at the table gave you a small nod.|仕事[し
 None of that is about the job. Any of these is fine.|どれも 仕事[しごと]とは 関係[かんけい]の ない ことです。どの 答[こた]えでも 大丈夫[だいじょうぶ]です。
 Afterwards, you'd like some advice about it.|面接[めんせつ]の 後[あと]、だれかに 話[はな]して、どう すれば いいか 聞[き]きたいです。
 They can ask the company to put its interviews right.|ハローワークは、面接[めんせつ]の やり方[かた]を 直[なお]すように 会社[かいしゃ]に 言[い]って くれます。
-Read a job advert properly|求人[きゅうじん]広告[こうこく]を よく 読[よ]む
+Read a job ad properly|求人[きゅうじん]広告[こうこく]を よく 読[よ]む
 Spotted a job that was too good to be true|うますぎる 仕事[しごと]の 話[はなし]に 気[き]が ついた
-Two adverts. One of them is a bit too good.|広告[こうこく]が 二[ふた]つ あります。一[ひと]つは、少[すこ]し うますぎる 話[はなし]です。
+Two ads. One of them is a bit too good.|広告[こうこく]が 二[ふた]つ あります。一[ひと]つは、少[すこ]し うますぎる 話[はなし]です。
 You chose the bakery. Early mornings, warm bread, real contract.|パン屋[や]を 選[えら]びました。朝[あさ]は 早[はや]いですが、パンは 温[あたた]かく、契約[けいやく]も きちんと して います。
 What's wrong here?|どこが おかしいですか。
-Huge pay for passing on parcels, and a photo of your ID by message. People have been arrested for jobs like this.|荷物[にもつ]を 送[おく]るだけなのに、お金[かね]が 高[たか]すぎます。それに、身分証[みぶんしょう]の 写真[しゃしん]を メッセージで 送[おく]らせます。このような 仕事[しごと]を して、逮捕[たいほ]された 人[ひと]も います。
+Huge pay for passing on packages, and a photo of your ID by message. People have been arrested for jobs like this.|荷物[にもつ]を 送[おく]るだけなのに、お金[かね]が 高[たか]すぎます。それに、身分証[みぶんしょう]の 写真[しゃしん]を メッセージで 送[おく]らせます。このような 仕事[しごと]を して、逮捕[たいほ]された 人[ひと]も います。
 Almost everything. It looks like a way into crime|ほとんど 全部[ぜんぶ]。犯罪[はんざい]に 使[つか]われそうだ
 Only the pay is a bit low|給料[きゅうりょう]が 少[すこ]し 安[やす]いだけ
 Nothing. It's a good job|何[なに]も おかしくない。いい 仕事[しごと]だ
@@ -103,7 +103,7 @@ Contracts and pay|契約[けいやく]と 給料[きゅうりょう]
 Read it slowly. It's yours.|ゆっくり 読[よ]みましょう。あなたの 契約[けいやく]です。
 Check your job offer|仕事[しごと]の 条件[じょうけん]を 確[たし]かめる
 Checked the terms of a new job|新[あたら]しい 仕事[しごと]の 条件[じょうけん]を 確[たし]かめた
-You got the job. They hand you a sheet headed 労働条件通知書.|仕事[しごと]が 決[き]まりました。「労働[ろうどう] 条件[じょうけん] 通知書[つうちしょ]」と 書[か]かれた 紙[かみ]を 渡[わた]されました。
+You got the job. They hand you a sheet titled 労働条件通知書.|仕事[しごと]が 決[き]まりました。「労働[ろうどう] 条件[じょうけん] 通知書[つうちしょ]」と 書[か]かれた 紙[かみ]を 渡[わた]されました。
 You checked anyway. That's what it's for.|それでも 確[たし]かめました。そのための 紙[かみ]です。
 Is your pay lower in the first three months?|最初[さいしょ]の 三[さん]か月[げつ]は、給料[きゅうりょう]が 安[やす]いですか。
 同じ条件 is the same conditions. You're paid for a trial period, like any other work.|「同[おな]じ 条件[じょうけん]」と 書[か]いて あります。試用[しよう]期間[きかん]でも、ほかの 仕事[しごと]と 同[おな]じように 給料[きゅうりょう]が 出[で]ます。
@@ -116,8 +116,8 @@ Yes, sometimes|はい、時々[ときどき]
 Never|絶対[ぜったい]に ない
 Only on the 25th|２５日[にじゅうごにち]だけ
 What else would you like to know?|ほかに、どんな ことを 聞[き]きたいですか。
-Read your first pay slip|初[はじ]めての 給与[きゅうよ]明細[めいさい]を 読[よ]む
-Read every line of a pay slip|給与[きゅうよ]明細[めいさい]を 一行[いちぎょう]ずつ 読[よ]んだ
+Read your first pay stub|初[はじ]めての 給与[きゅうよ]明細[めいさい]を 読[よ]む
+Read every line of a pay stub|給与[きゅうよ]明細[めいさい]を 一行[いちぎょう]ずつ 読[よ]んだ
 Payday! The number is smaller than you expected.|給料日[きゅうりょうび]です！ 思[おも]って いたより、数字[すうじ]が 小[ちい]さいです。
 Some of it is your pension. Hello, future you.|一部[いちぶ]は 年金[ねんきん]に 行[い]きました。未来[みらい]の 自分[じぶん]、こんにちは。
 How much lands in your account?|口座[こうざ]に 入[はい]るのは いくらですか。
@@ -127,11 +127,11 @@ How much lands in your account?|口座[こうざ]に 入[はい]るのは いく
 200,000 yen|２００，０００円[えん]
 Which line is for your old age?|年[とし]を 取[と]った 時[とき]の ための お金[かね]は、どの 行[ぎょう]ですか。
 年金 is pension. The figures here are made up.|「年金[ねんきん]」は、年[とし]を 取[と]ってから もらう お金[かね]です。ここの 数字[すうじ]は 作[つく]った ものです。
-Next month there's a line you don't recognise. Ask.|次[つぎ]の 月[つき]、知[し]らない 行[ぎょう]が ありました。お金[かね]が 少[すく]なく なって います。聞[き]いて みましょう。
+Next month there's a line you don't recognize. Ask.|次[つぎ]の 月[つき]、知[し]らない 行[ぎょう]が ありました。お金[かね]が 少[すく]なく なって います。聞[き]いて みましょう。
 引かれる is to be taken off.|「引[ひ]かれる」は、給料[きゅうりょう]から 取[と]られて 少[すく]なく なることです。
 The overtime isn't there|残業代[ざんぎょうだい]が ない
 Asked about missing overtime pay|入[はい]って いない 残業代[ざんぎょうだい]に ついて 聞[き]いた
-You worked ten extra hours last month. Your pay slip says zero.|先月[せんげつ]は １０時間[じゅうじかん] 多[おお]く 働[はたら]きました。でも、給与[きゅうよ]明細[めいさい]では ゼロです。
+You worked ten extra hours last month. Your pay stub says zero.|先月[せんげつ]は １０時間[じゅうじかん] 多[おお]く 働[はたら]きました。でも、給与[きゅうよ]明細[めいさい]では ゼロです。
 It was a mistake, and your notes made it easy to fix.|会社[かいしゃ]の 間違[まちが]いでした。メモが あったので、すぐ 直[なお]して もらえました。
 Start softly.|やわらかく 話[はな]し始[はじ]めましょう。
 確認したいことがある lets everyone save face.|「確認[かくにん]したい ことが ある」と 言[い]えば、だれも 責[せ]めないで 話[はな]せます。
@@ -152,8 +152,8 @@ Your friend at work is smiling about it. What do you say?|会社[かいしゃ]�
 That's for leaving. いいですね is a friendly "that's nice".|「さようなら」は 帰[かえ]る 時[とき]の 言葉[ことば]です。うれしい 人[ひと]には「いいですね」と 言[い]います。
 What are your hours?|何時[なんじ]から 何時[なんじ]まで？
 Learned the hours of a new job|新[あたら]しい 仕事[しごと]の 時間[じかん]を 覚[おぼ]えた
-It's your first morning. Your manager shows you a small timetable.|最初[さいしょ]の 朝[あさ]です。部長[ぶちょう]が 小[ちい]さい 時間表[じかんひょう]を 見[み]せて くれました。
-You've found the kettle, the clock, and the good biscuits. You'll be fine.|お湯[ゆ]、時計[とけい]、おいしい ビスケット。どこに あるか、もう 分[わ]かります。大丈夫[だいじょうぶ]です。
+It's your first morning. Your manager shows you a small schedule.|最初[さいしょ]の 朝[あさ]です。部長[ぶちょう]が 小[ちい]さい 時間表[じかんひょう]を 見[み]せて くれました。
+You've found the kettle, the clock, and the good cookies. You'll be fine.|お湯[ゆ]、時計[とけい]、おいしい ビスケット。どこに あるか、もう 分[わ]かります。大丈夫[だいじょうぶ]です。
 Say it back, to be sure.|もう 一度[いちど] 言[い]って、確[たし]かめましょう。
 から is from, and まで is until. ね at the end asks "have I got that right?"|「から」は 始[はじ]まり、「まで」は 終[お]わりです。最後[さいご]の「ね」は「これで いいですか」と いう 気持[きも]ちです。
 When does the lunch break finish?|昼休[ひるやす]みは 何時[なんじ]に 終[お]わりますか。
@@ -166,8 +166,8 @@ The sea is an hour away, and the forecast for Friday is perfect. You have paid l
 You brought back a bag of crackers for the office. They were gone in four minutes.|会社[かいしゃ]に おせんべいを 買[か]って 帰[かえ]りました。四分[よんぷん]で なくなりました。
 Ask your manager.|部長[ぶちょう]に 頼[たの]みましょう。
 有給 is short for 有給休暇, paid leave. 取る is to take it.|「有給[ゆうきゅう]」は「有給[ゆうきゅう] 休暇[きゅうか]」の ことで、給料[きゅうりょう]が 出[で]る 休[やす]みです。休[やす]みは「取[と]る」と 言[い]います。
-Fill in the form for Dana.|ダナの 紙[かみ]に 書[か]いて ください。
-Dana wants Friday 11 June off|ダナは ６月[ろくがつ] １１日[じゅういちにち]、金曜日[きんようび]に 休[やす]みたいです
+Fill out the form for Dana.|ダナの 紙[かみ]に 書[か]いて ください。
+Dana wants Friday, June 11 off|ダナは ６月[ろくがつ] １１日[じゅういちにち]、金曜日[きんようび]に 休[やす]みたいです
 It's for the whole day|朝[あさ]から 夕方[ゆうがた]まで 休[やす]みます
 Dana would rather keep the reason private|理由[りゆう]は 詳[くわ]しく 書[か]きたく ないです
 A colleague asks what you're doing on Friday. You don't have to say.|仲間[なかま]が、金曜日[きんようび]に 何[なに]を するか 聞[き]いて います。言[い]わなくても いいです。
@@ -183,13 +183,13 @@ No. This is the last one|いいえ。今回[こんかい]で 終[お]わる
 They'd like to change your hours. What does the contract say comes first?|会社[かいしゃ]が 勤務[きんむ] 時間[じかん]を 変[か]えたいそうです。契約[けいやく]では、まず 何[なに]を しますか。
 あらかじめ is beforehand, and 協議 is discussing something together.|「あらかじめ」は 前[まえ]もって、「協議[きょうぎ]」は 一緒[いっしょ]に 話[はな]し合[あ]うことです。
 Talking it over, in writing|書面[しょめん]で 話[はな]し合[あ]う
-A new timetable on the wall|新[あたら]しい 時間表[じかんひょう]を 壁[かべ]に 貼[は]る
+A new schedule on the wall|新[あたら]しい 時間表[じかんひょう]を 壁[かべ]に 貼[は]る
 Thirty days without work|三十日間[さんじゅうにちかん] 仕事[しごと]を 休[やす]みに する
 In Article 7, what does 「これに代わる手当」 stand in for?|第七条[だいななじょう]の「これに 代[か]わる 手当[てあて]」の「これ」は 何[なん]ですか。
 これ points back to the notice. Even with notice, a dismissal still needs to be fair, so get advice if it ever happens.|「これ」は、前[まえ]に 出[で]て きた「予告[よこく]」を 指[さ]します。予告[よこく]が あっても、それだけで 正[ただ]しい 解雇[かいこ]に なる わけでは ありません。もし そう なったら、相談[そうだん]しましょう。
 The thirty days' notice|三十日前[さんじゅうにちまえ]の 知[し]らせ
-Your travel costs|交通費[こうつうひ]
-Your summer holiday|夏休[なつやす]み
+Your commuting costs|交通費[こうつうひ]
+Your summer vacation|夏休[なつやす]み
 Before you sign, you'd like to understand Article 5 better.|署名[しょめい]する 前[まえ]に、第五条[だいごじょう]を もっと よく 知[し]りたいです。
 You may get a smile instead of an answer. Ask how they decide.|笑顔[えがお]だけで、答[こた]えは 返[かえ]って こないかも しれません。どう やって 決[き]めるのかを 聞[き]きましょう。
 Around the office|職場[しょくば]で
@@ -200,14 +200,14 @@ Your first week. Everybody seems to know what to say.|最初[さいしょ]の �
 Somebody asked YOU where the stapler was.|ホチキスは どこかと、今度[こんど]は あなたが 聞[き]かれました。
 You arrive in the morning.|朝[あさ]、会社[かいしゃ]に 着[つ]きました。
 That one is for bedtime.|それは 寝[ね]る 前[まえ]の あいさつです。
-You pass someone in the corridor at two.|午後[ごご] 二時[にじ]、廊下[ろうか]で 仲間[なかま]に 会[あ]いました。
+You pass someone in the hallway at two.|午後[ごご] 二時[にじ]、廊下[ろうか]で 仲間[なかま]に 会[あ]いました。
 Fine for visitors. Between colleagues, it's usually お疲れ様です.|お客様[きゃくさま]には それで いいです。仲間[なかま]には、ふつう「お疲[つか]れ様[さま]です」と 言[い]います。
 It's six. You're done, and others are still working.|六時[ろくじ]です。あなたの 仕事[しごと]は 終[お]わりましたが、ほかの 人[ひと]は まだ 働[はたら]いて います。
 Literally "I'm being rude by leaving first". Nobody thinks you are.|もとは「先[さき]に 帰[かえ]って、すみません」と いう 気持[きも]ちの 言葉[ことば]です。だれも 悪[わる]く 思[おも]いません。
 Up to you.|行[い]っても 行[い]かなくても、いいです。
 Call in sick|病気[びょうき]で 休[やす]むと 電話[でんわ]する
 Called in sick and went back to bed|休[やす]むと 電話[でんわ]して、もう 一度[いちど] 寝[ね]た
-It's seven in the morning. Your head is full of wool.|朝[あさ]の 七時[しちじ]です。頭[あたま]が ぼんやり して います。
+It's seven in the morning. Your head is full of cotton.|朝[あさ]の 七時[しちじ]です。頭[あたま]が ぼんやり して います。
 You slept until four. Work went on without you, as it does.|四時[よじ]まで 寝[ね]ました。あなたが いなくても、仕事[しごと]は ちゃんと 進[すす]みました。
 Say who you are and what's wrong.|名前[なまえ]と、どこが 悪[わる]いかを 言[い]いましょう。
 休ませていただけますか asks them to let you rest. It's the standard line.|「休[やす]ませて いただけますか」は、休[やす]んでも いいか 丁寧[ていねい]に 聞[き]く 言[い]い方[かた]です。よく 使[つか]います。
@@ -223,7 +223,7 @@ An answer about the documents by Friday|金曜日[きんようび]までに 資�
 A new set of documents|新[あたら]しい 資料[しりょう]
 To cancel the meeting|会議[かいぎ]の 中止[ちゅうし]
 "その後いかがでしょうか" is a gentle way to say…|「その 後[ご] いかがでしょうか」を やさしく 言[い]い換[か]えると、どれですか。
-It's a nudge, wrapped in cotton wool.|返事[へんじ]を 急[いそ]いで ほしい 気持[きも]ちを、やわらかく 包[つつ]んだ 言[い]い方[かた]です。
+It's a nudge, wrapped in something soft.|返事[へんじ]を 急[いそ]いで ほしい 気持[きも]ちを、やわらかく 包[つつ]んだ 言[い]い方[かた]です。
 We haven't heard from you|まだ お返事[へんじ]を もらって いません
 How's your health?|体[からだ]の 調子[ちょうし]は どうですか
 Goodbye for now|では また 今度[こんど]
@@ -236,14 +236,14 @@ You chose a chair by the window. So did a large plant.|窓[まど]の 近[ちか
 You ask a colleague. Which floor is it on?|仲間[なかま]に 聞[き]きました。何階[なんがい]ですか。
 It was さんがい: floor 3. さん is three, and がい (or かい) counts floors.|「さんがい」は ３階[さんがい]です。「さん」は ３です。「がい」や「かい」で、建物[たてもの]の 階[かい]を 数[かぞ]えます。
 Three doors on the third floor. Which one do you want?|三階[さんがい]に ドアが 三[みっ]つ あります。みんなで 話[はな]す 部屋[へや]は どれですか。
-おてあらい is the toilet. Good to know, for later.|「お手洗[てあら]い」は トイレです。後[あと]で 使[つか]うかも しれませんね。
+おてあらい is the restroom. Good to know, for later.|「お手洗[てあら]い」は トイレです。後[あと]で 使[つか]うかも しれませんね。
 ひじょうぐち is the emergency exit. The meeting is in the かいぎしつ.|「非常口[ひじょうぐち]」は、危[あぶ]ない 時[とき]に 逃[に]げる ドアです。会議[かいぎ]は「会議室[かいぎしつ]」です。
 You open the door. Everyone looks up.|ドアを 開[あ]けました。みんなが あなたを 見[み]ました。
 That's for after eating. しつれいします is what people say as they come into a room.|それは 食[た]べた 後[あと]の 言葉[ことば]です。部屋[へや]に 入[はい]る 時[とき]は「失礼[しつれい]します」と 言[い]います。
 Lunch with a colleague|仲間[なかま]と 昼[ひる]ご飯[はん]
 Had lunch with someone from work|会社[かいしゃ]の 仲間[なかま]と 昼[ひる]ご飯[はん]を 食[た]べた
 It's twelve o'clock. Somebody from the next desk is holding a lunch box and smiling at you.|十二時[じゅうにじ]です。隣[となり]の 席[せき]の 人[ひと]が、お弁当[べんとう]を 持[も]って にこにこして います。
-You swapped a bit of omelette for a biscuit from home. You both think you won.|卵焼[たまごや]きと 国[くに]の ビスケットを 交換[こうかん]しました。二人[ふたり]とも、得[とく]を したと 思[おも]って います。
+You swapped a bit of omelet for a cookie from home. You both think you won.|卵焼[たまごや]きと 国[くに]の ビスケットを 交換[こうかん]しました。二人[ふたり]とも、得[とく]を したと 思[おも]って います。
 You'd love to.|とても うれしいです。
 That turns them down. 食べましょう is "let's eat".|それでは 断[ことわ]ることに なります。一緒[いっしょ]に 食[た]べたい 時[とき]は「食[た]べましょう」です。
 Tell them about your lunch.|あなたの お昼[ひる]の 話[はなし]を しましょう。
@@ -254,7 +254,7 @@ Own up to a mistake|失敗[しっぱい]を 正直[しょうじき]に 話[は�
 Owned up to a mistake at work|仕事[しごと]の 失敗[しっぱい]を 正直[しょうじき]に 話[はな]した
 You've sent a customer last year's price list. You noticed eleven minutes later.|お客様[きゃくさま]に 去年[きょねん]の 料金表[りょうきんひょう]を 送[おく]って しまいました。気[き]が ついたのは 十一分[じゅういっぷん] 後[ご]です。
 Your manager once sent a shopping list to forty customers. You feel much better.|部長[ぶちょう]は 前[まえ]に、買[か]い物[もの]の メモを お客様[きゃくさま] 四十人[よんじゅうにん]に 送[おく]ったそうです。気持[きも]ちが ずっと 楽[らく]に なりました。
-Go to your manager straight away.|すぐに 部長[ぶちょう]の 所[ところ]へ 行[い]きましょう。
+Go to your manager right away.|すぐに 部長[ぶちょう]の 所[ところ]へ 行[い]きましょう。
 報告 is telling the people who need to know. Early is always better.|「報告[ほうこく]」は、知[し]る 必要[ひつよう]が ある 人[ひと]に 伝[つた]えることです。早[はや]いほど いいです。
 Say what went wrong.|何[なに]を 間違[まちが]えたか 言[い]いましょう。
 They'll worry about what it is. Say what happened, in one sentence.|何[なに]が あったのか、心配[しんぱい]させて しまいます。起[お]きた ことを 一[ひと]つの 文[ぶん]で 言[い]いましょう。
@@ -264,7 +264,7 @@ What do you do now?|これから どう しますか。
 Say sorry, put it right, check it, and then make sure it can't happen again.|謝[あやま]って、直[なお]して、確[たし]かめます。それから、同[おな]じ ことが 起[お]きないように します。
 Somewhere to talk at work|職場[しょくば]の 相談[そうだん]できる 所[ところ]
 Found out who to talk to at work|職場[しょくば]で だれに 相談[そうだん]できるか 分[わ]かった
-There's a new notice by the lifts. A customer has been shouting at your teammate every week, and you think of them at once.|エレベーターの そばに 新[あたら]しい お知[し]らせが あります。同[おな]じ チームの 人[ひと]が、毎週[まいしゅう] お客様[きゃくさま]に どなられて います。その 人[ひと]の ことを すぐに 思[おも]い出[だ]しました。
+There's a new notice by the elevators. A customer has been shouting at your teammate every week, and you think of them at once.|エレベーターの そばに 新[あたら]しい お知[し]らせが あります。同[おな]じ チームの 人[ひと]が、毎週[まいしゅう] お客様[きゃくさま]に どなられて います。その 人[ひと]の ことを すぐに 思[おも]い出[だ]しました。
 The room had two soft chairs and a box of tissues. Nobody was in a hurry.|部屋[へや]には、やわらかい 椅子[いす]が 二[ふた]つと、ティッシュの 箱[はこ]が ありました。だれも 急[いそ]いで いませんでした。
 It's your teammate who's being shouted at, not you. Can you go?|どなられて いるのは、あなたでは なくて 仲間[なかま]です。あなたが 行[い]っても いいですか。
 周りの方 is the people around someone. It's kind to ask your teammate first, though.|「周[まわ]りの 方[かた]」は、その 人[ひと]の 近[ちか]くに いる 人[ひと]の ことです。でも、先[さき]に 本人[ほんにん]に 聞[き]くと 親切[しんせつ]です。
@@ -272,7 +272,7 @@ Yes, people who've noticed something can go too|はい。気[き]が ついた �
 No, only the person affected|いいえ。困[こま]って いる 本人[ほんにん]だけ
 Only if you're a manager|部長[ぶちょう]や 課長[かちょう]だけ
 The person shouting is a customer. Does that count?|どなって いるのは お客様[きゃくさま]です。それでも 相談[そうだん]できますか。
-お客様からの迷惑行為 is abusive behaviour from customers. Employers have to protect staff from it.|「お客様[きゃくさま]からの 迷惑[めいわく] 行為[こうい]」は、お客様[きゃくさま]が どなったり、ひどい ことを したりする ことです。会社[かいしゃ]は、働[はたら]く 人[ひと]を それから 守[まも]らなければ なりません。
+お客様からの迷惑行為 is abusive behavior from customers. Employers have to protect staff from it.|「お客様[きゃくさま]からの 迷惑[めいわく] 行為[こうい]」は、お客様[きゃくさま]が どなったり、ひどい ことを したりする ことです。会社[かいしゃ]は、働[はたら]く 人[ひと]を それから 守[まも]らなければ なりません。
 Yes, the notice says so|はい。お知[し]らせに 書[か]いて ある
 No, only staff count|いいえ。会社[かいしゃ]の 人[ひと]の ことだけ
 Only if they come every day|毎日[まいにち] 来[く]る お客様[きゃくさま]の ことだけ
@@ -298,7 +298,7 @@ The first sentence is the hardest.|最初[さいしょ]の ひとことが 一�
 Any answer is a good one.|どの 答[こた]えでも いいです。
 What do you need to know before you start?|話[はなし]を 始[はじ]める 前[まえ]に、何[なに]を 知[し]りたいですか。
 A seller at the door|家[いえ]に 来[き]た 販売員[はんばいいん]
-Cancelled a doorstep contract|家[いえ]に 来[き]た 人[ひと]と 結[むす]んだ 契約[けいやく]を 取[と]り消[け]した
+Canceled a door-to-door contract|家[いえ]に 来[き]た 人[ひと]と 結[むす]んだ 契約[けいやく]を 取[と]り消[け]した
 A very friendly person is at your door with a very expensive water filter.|とても 感[かん]じの いい 人[ひと]が、とても 高[たか]い 浄水器[じょうすいき]を 持[も]って 玄関[げんかん]に 来[き]ました。
 The filter went back. The tap water is fine.|浄水器[じょうすいき]は 返[かえ]しました。水道[すいどう]の 水[みず]で 十分[じゅうぶん]です。
 What would you say?|あなたなら 何[なん]と 言[い]いますか。
@@ -308,7 +308,7 @@ You signed on Monday the 1st and got the papers that day. What's the last day to
 Monday the 8th|８日[ようか]の 月曜日[げつようび]
 Tuesday the 9th|９日[ここのか]の 火曜日[かようび]
 Friday the 5th|５日[いつか]の 金曜日[きんようび]
-Which way of cancelling does it suggest?|どのような 方法[ほうほう]で 取[と]り消[け]すように 書[か]いて ありますか。
+Which way of canceling does it suggest?|どのような 方法[ほうほう]で 取[と]り消[け]すように 書[か]いて ありますか。
 記録が残る方法 is a way that leaves a record. Keep a copy too.|「記録[きろく]が 残[のこ]る 方法[ほうほう]」は、後[あと]で 証拠[しょうこ]に なる 方法[ほうほう]です。コピーも 取[と]って おきましょう。
 In writing, so there's a record|記録[きろく]が 残[のこ]るように、書[か]いて 送[おく]る
 By shouting through the door|ドアの 向[む]こうから 大声[おおごえ]で 言[い]う
@@ -355,7 +355,7 @@ Who is 乙?|「乙[おつ]」は だれですか。
 You|あなた
 The company|会社[かいしゃ]
 A lawyer|弁護士[べんごし]
-The company rings to ask how it's going. Nothing says you have to answer today.|会社[かいしゃ]から、どう なって いるか 電話[でんわ]が ありました。今日[きょう] 答[こた]えなければ ならないとは、どこにも 書[か]いて ありません。
+The company calls to ask how it's going. Nothing says you have to answer today.|会社[かいしゃ]から、どう なって いるか 電話[でんわ]が ありました。今日[きょう] 答[こた]えなければ ならないとは、どこにも 書[か]いて ありません。
 You can, but once it's signed it's hard to undo. Ask for time first.|送[おく]っても かまいません。ただ、署名[しょめい]すると、後[あと]で 取[と]り消[け]すのは 難[むずか]しいです。まず 時間[じかん]を もらいましょう。
 You'd like someone who knows the law to see it.|法律[ほうりつ]に 詳[くわ]しい 人[ひと]に 見[み]て ほしいです。
 Houterasu explains the law and where to get help, in ten languages.|法[ほう]テラスは、法律[ほうりつ]の ことや、どこで 助[たす]けて もらえるかを、十[じゅう]の 言語[げんご]で 教[おし]えて くれます。
@@ -399,7 +399,7 @@ Show the clerk.|銀行[ぎんこう]の 人[ひと]に 紙[かみ]を 見[み]�
 入る is to go in, so 入りません is "it doesn't fit".|「入[はい]る」は 中[なか]に 行[い]くことです。「入[はい]りません」は、場所[ばしょ]が 足[た]りないと いう 意味[いみ]です。
 You'd rather have your whole name.|短[みじか]く しないで、名前[なまえ]を そのまま 書[か]きたいです。
 You can leave it there if you want. You can also ask: 全部書きたいです.|それで よければ、終[お]わりに しても いいです。「全部[ぜんぶ] 書[か]きたいです」と 頼[たの]んでも いいです。
-Fill in the form for Alexandra.|アレクサンドラの 紙[かみ]に 書[か]いて ください。
+Fill out the form for Alexandra.|アレクサンドラの 紙[かみ]に 書[か]いて ください。
 Full name: Alexandra Josephine Winterbottom|全部[ぜんぶ]の 名前[なまえ]は Alexandra Josephine Winterbottom（アレクサンドラ・ジョセフィン・ウィンターボトム）です
 Alexandra is the first name|アレクサンドラは、家族[かぞく]の 名前[なまえ]では なく、自分[じぶん]の 名前[なまえ]です
 The bank wants it in katakana|銀行[ぎんこう]には カタカナで 書[か]きます
@@ -407,7 +407,7 @@ A poster at the city office|市役所[しやくしょ]の ポスター
 Read a poster about fair treatment|公平[こうへい]に ついての ポスターを 読[よ]んだ
 You're waiting for your number. There's a poster on the wall, and for once it's about you.|番号[ばんごう]が 呼[よ]ばれるのを 待[ま]って います。壁[かべ]に ポスターが あります。珍[めずら]しく、自分[じぶん]の ような 人[ひと]に 向[む]けた ポスターです。
 You took a photo of the number. You may never need it. It's good to have.|番号[ばんごう]を 写真[しゃしん]に 撮[と]りました。使[つか]わないかも しれませんが、あると 安心[あんしん]です。
-A flat was "suddenly taken" when they heard your accent. Is it worth calling about?|話[はな]し方[かた]を 聞[き]いた とたん、部屋[へや]は「もう 決[き]まりました」と 言[い]われました。電話[でんわ]で 相談[そうだん]しても いいですか。
+An apartment was "suddenly taken" when they heard your accent. Is it worth calling about?|話[はな]し方[かた]を 聞[き]いた とたん、部屋[へや]は「もう 決[き]まりました」と 言[い]われました。電話[でんわ]で 相談[そうだん]しても いいですか。
 入居を断られる is being refused as a tenant. You don't have to be certain before you ask.|「入居[にゅうきょ]を 断[ことわ]られる」は、部屋[へや]を 貸[か]して もらえないことです。差別[さべつ]か どうか はっきり しなくても、聞[き]いて みて いいです。
 Yes. Being turned down for a home is on the poster|はい。部屋[へや]を 断[ことわ]られた ことも ポスターに ある
 No. It has to be a shop|いいえ。店[みせ]の ことだけ
@@ -415,7 +415,7 @@ No. It has to be violent|いいえ。暴力[ぼうりょく]が あった 時[�
 When can you call the hotline?|外国語[がいこくご]の 相談[そうだん]ダイヤルは いつ 使[つか]えますか。
 平日 is weekdays.|「平日[へいじつ]」は、土曜日[どようび]や 日曜日[にちようび]では ない 日[ひ]です。
 Monday to Friday|月曜日[げつようび]から 金曜日[きんようび]まで
-Only at weekends|土曜日[どようび]と 日曜日[にちようび]だけ
+Only on weekends|土曜日[どようび]と 日曜日[にちようび]だけ
 Day and night|昼[ひる]も 夜[よる]も
 Someone is threatening you right now. What does the poster say?|今[いま]、だれかに 脅[おど]されて います。ポスターでは どう するように 書[か]いて ありますか。
 ためらわず is without hesitating. The hotline is for advice, and 110 is for danger.|「ためらわず」は、迷[まよ]わないで すぐに、と いう 意味[いみ]です。相談[そうだん]ダイヤルは 話[はなし]を 聞[き]いて もらう 所[ところ]、１１０番[ひゃくとおばん]は 危[あぶ]ない 時[とき]の 番号[ばんごう]です。
@@ -447,10 +447,10 @@ Living as yourself|自分[じぶん]らしく 暮[く]らす
 Say as much or as little as you like.|話[はな]したい 分[ぶん]だけ、話[はな]しましょう。
 A home for two|二人[ふたり]の 家[いえ]
 Found a home for two|二人[ふたり]の 家[いえ]を 見[み]つけた
-You and your partner Ren are looking for a flat together.|パートナーの レンと 一緒[いっしょ]に、二人[ふたり]で 住[す]む 部屋[へや]を 探[さが]して います。
+You and your partner Ren are looking for an apartment together.|パートナーの レンと 一緒[いっしょ]に、二人[ふたり]で 住[す]む 部屋[へや]を 探[さが]して います。
 One with a cat on it, one with a frog. You argued about who got the frog.|一[ひと]つには 猫[ねこ]、もう 一[ひと]つには カエルが ついて います。どちらが カエルを もらうかで、少[すこ]し けんかを しました。
 You decide how much to say.|どこまで 話[はな]すかは、あなたが 決[き]めます。
-Check the advert.|部屋[へや]の お知[し]らせを 確[たし]かめましょう。
+Check the listing.|部屋[へや]の お知[し]らせを 確[たし]かめましょう。
 二人入居可 means two people may live there. Couples, friends and siblings all look for it.|「二人[ふたり] 入居可[にゅうきょか]」は、二人[ふたり]で 住[す]んでも いいと いう 意味[いみ]です。カップルも、友達[ともだち]も、きょうだいも、この 言葉[ことば]を 探[さが]します。
 Register a partnership|パートナーシップの 宣誓[せんせい]を する
 Registered a partnership|パートナーシップの 宣誓[せんせい]を した
@@ -470,7 +470,7 @@ You have a question.|一[ひと]つ 聞[き]きたい ことが あります。
 Ask to be called by your name|自分[じぶん]の 名前[なまえ]で 呼[よ]んで もらう
 Was called by the right name|正[ただ]しい 名前[なまえ]で 呼[よ]ばれた
 The waiting room is full. The name on your card isn't the one you use.|待合室[まちあいしつ]は 人[ひと]で いっぱいです。カードに ある 名前[なまえ]は、あなたが いつも 使[つか]って いる 名前[なまえ]では ありません。
-A small word, in an ordinary room. You stood up straight away.|いつもの 部屋[へや]で、短[みじか]い 言葉[ことば]が 聞[き]こえました。あなたは すぐに 立[た]ち上[あ]がりました。
+A small word, in an ordinary room. You stood up right away.|いつもの 部屋[へや]で、短[みじか]い 言葉[ことば]が 聞[き]こえました。あなたは すぐに 立[た]ち上[あ]がりました。
 At reception, quietly.|受付[うけつけ]で、小[ちい]さい 声[こえ]で 頼[たの]みます。
 You can write it down and point, if you'd rather not say it aloud.|声[こえ]に 出[だ]したくない 時[とき]は、紙[かみ]に 書[か]いて 指[ゆび]で さしても いいです。
 Whatever feels right.|自分[じぶん]が 楽[らく]な ほうを 選[えら]んで ください。
@@ -484,11 +484,11 @@ There are more people coming. How many?|これから まだ 人[ひと]が 来[�
 It was はちにん: 8 more people. はち is eight, and にん counts people.|「はちにん」は ８人[はちにん]です。「はち」は ８です。「にん」で 人[ひと]を 数[かぞ]えます。
 Ren has just arrived. You two are a couple. How do you introduce Ren?|レンが 来[き]ました。二人[ふたり]は カップルです。レンを みんなに 紹介[しょうかい]しましょう。
 せんせい is a teacher. パートナー is a partner, for anybody. Just the name is fine too.|「先生[せんせい]」は 教[おし]える 人[ひと]です。「パートナー」は、だれでも 使[つか]える 言葉[ことば]です。名前[なまえ]だけでも いいです。
-What did you do at the weekend?|週末[しゅうまつ]の 話[はなし]
+What did you do over the weekend?|週末[しゅうまつ]の 話[はなし]
 Talked about the weekend, your way|週末[しゅうまつ]の ことを、自分[じぶん]の 言葉[ことば]で 話[はな]した
 It's Monday morning, by the kettle. A colleague you like is asking about your weekend.|月曜日[げつようび]の 朝[あさ]、お湯[ゆ]を 待[ま]って います。仲[なか]の いい 人[ひと]が、週末[しゅうまつ]の ことを 聞[き]いて います。
 Your colleague is going to see it, too. With a husband who cries at everything.|その 人[ひと]も 見[み]に 行[い]くそうです。何[なに]を 見[み]ても 泣[な]く 夫[おっと]と 一緒[いっしょ]に。
-You and Ren went to the cinema.|レンと 映画館[えいがかん]に 行[い]きました。
+You and Ren went to the movies.|レンと 映画館[えいがかん]に 行[い]きました。
 見る is to see or watch. と is "with" here.|「見[み]る」は 目[め]で することです。ここの「と」は「一緒[いっしょ]に」と いう 意味[いみ]です。
 Say as much as you like. All of these are right.|言[い]いたい ことだけ 言[い]いましょう。全部[ぜんぶ] 正[ただ]しいです。
 And who else may know?|ほかの 人[ひと]にも 話[はな]して いいですか。
@@ -533,7 +533,7 @@ And if you can't wait that long?|そんなに 待[ま]てない 時[とき]は�
 The numbers are on the topic page, including one in English. If a life is in danger, call 119.|番号[ばんごう]は、この テーマの ページに あります。英語[えいご]で 話[はな]せる 番号[ばんごう]も あります。命[いのち]が 危[あぶ]ない 時[とき]は、１１９番[ひゃくじゅうきゅうばん]に 電話[でんわ]して ください。
 Say you're tired|元気[げんき]では ないと 言[い]う
 Said "I'm tired" out loud|「疲[つか]れました」と 声[こえ]に 出[だ]して 言[い]った
-Your neighbour has put the kettle on. They look at your face, and pull out a chair.|隣[となり]の 人[ひと]が お湯[ゆ]を わかして います。あなたの 顔[かお]を 見[み]て、椅子[いす]を 出[だ]して くれました。
+Your neighbor has put the kettle on. They look at your face, and pull out a chair.|隣[となり]の 人[ひと]が お湯[ゆ]を わかして います。あなたの 顔[かお]を 見[み]て、椅子[いす]を 出[だ]して くれました。
 You didn't say much. You didn't need to.|あまり 話[はな]しませんでした。話[はな]さなくても 大丈夫[だいじょうぶ]でした。
 You're worn out today.|今日[きょう]は 元気[げんき]が ありません。
 You can say that if it's easier. つかれました is fine to say, too.|そう 言[い]う ほうが 楽[らく]なら、それでも いいです。「疲[つか]れました」と 言[い]っても いいです。
@@ -560,7 +560,7 @@ You'd like an interpreter. When do you ask?|通訳[つうやく]を お願[ね�
 When you book|予約[よやく]を する 時[とき]
 When you arrive|着[つ]いた 時[とき]
 The day after|次[つぎ]の 日[ひ]
-It's your flatmate you're thinking about. Can you go instead?|心配[しんぱい]なのは、一緒[いっしょ]に 住[す]んで いる 友達[ともだち]の ことです。代[か]わりに 相談[そうだん]できますか。
+It's your roommate you're thinking about. Can you go instead?|心配[しんぱい]なのは、一緒[いっしょ]に 住[す]んで いる 友達[ともだち]の ことです。代[か]わりに 相談[そうだん]できますか。
 ご友人からのご相談も is "from friends, too".|「ご友人[ゆうじん]からの ご相談[そうだん]も」と 書[か]いて あります。友達[ともだち]でも いいのです。
 Yes, friends can come and talk|はい。友達[ともだち]も 相談[そうだん]できる
 No, they have to come themselves|いいえ。本人[ほんにん]が 来[こ]なければ ならない
@@ -589,7 +589,7 @@ At the end of the month|月末[げつまつ]に
 You don't have to write back. If you wanted to, one line would do.|返事[へんじ]は しなくても いいです。もし したく なったら、一行[いちぎょう]で 十分[じゅうぶん]です。
 School, from the parent's side|保護者[ほごしゃ]から 見[み]た 学校[がっこう]
 Forms, lunch boxes and an astonishing number of bags.|書類[しょるい]、お弁当[べんとう]、そして びっくりするほど たくさんの 袋[ふくろ]。
-Enrol your child|子供[こども]の 入学[にゅうがく]の 手続[てつづ]きを する
+Enroll your child|子供[こども]の 入学[にゅうがく]の 手続[てつづ]きを する
 Enrolled a child at school|子供[こども]の 入学[にゅうがく]の 手続[てつづ]きを した
 Your daughter Mina is seven. School starts in two weeks.|娘[むすめ]の ミナは 七歳[ななさい]です。学校[がっこう]は 二週間[にしゅうかん] 後[ご]に 始[はじ]まります。
 It's bigger than she is. She refuses to take it off.|ランドセルは ミナより 大[おお]きいです。でも、絶対[ぜったい]に 下[お]ろしません。
@@ -597,13 +597,13 @@ At the city office.|市役所[しやくしょ]で。
 入れる is to put someone or something in.|「入[い]れる」は、人[ひと]や 物[もの]を 中[なか]に 行[い]かせることです。
 Mina knows hello and "cat".|ミナが 知[し]って いるのは「こんにちは」と「ねこ」だけです。
 Tell them how little she knows, and they can plan some help.|どのくらい 分[わ]からないかを 言[い]うと、学校[がっこう]は 手伝[てつだ]いを 考[かんが]える ことが できます。
-Fill in the form for Mina.|ミナの 紙[かみ]に 書[か]いて ください。
+Fill out the form for Mina.|ミナの 紙[かみ]に 書[か]いて ください。
 Mina is seven|ミナは 七歳[ななさい]です
 Allergic to egg|卵[たまご]を 食[た]べると 具合[ぐあい]が 悪[わる]く なります
 Speaks English at home|家[いえ]では 英語[えいご]を 話[はな]します
-Your child is ill|子供[こども]が 病気[びょうき]に なった
+Your child is sick|子供[こども]が 病気[びょうき]に なった
 Called the school about a sick day|学校[がっこう]に 休[やす]むと 電話[でんわ]した
-It's half past seven. Mina has a temperature and a great interest in cartoons.|七時半[しちじはん]です。ミナは 熱[ねつ]が あります。でも、アニメは とても 見[み]たいようです。
+It's seven thirty. Mina has a fever and a great interest in cartoons.|七時半[しちじはん]です。ミナは 熱[ねつ]が あります。でも、アニメは とても 見[み]たいようです。
 By noon she was well enough to complain about the soup.|昼[ひる]には、スープに 文句[もんく]を 言[い]うほど 元気[げんき]に なりました。
 Say who you are.|あなたが だれか 言[い]いましょう。
 組 is the class. 保護者 works for any parent or guardian. 母 and 父 are common too.|「組[くみ]」は クラスです。「保護者[ほごしゃ]」は、子供[こども]を 育[そだ]てて いる 人[ひと]なら だれでも 使[つか]えます。「母[はは]」や「父[ちち]」も よく 使[つか]います。
@@ -612,7 +612,7 @@ They'll ask why. Put the reason first.|どうしてか 聞[き]かれます。�
 Anything else?|ほかに 何[なに]か 言[い]いますか。
 A letter from school|学校[がっこう]からの 手紙[てがみ]
 Read a letter home from school|学校[がっこう]からの 手紙[てがみ]を 読[よ]んだ
-It came home at the bottom of the satchel, under half a banana.|手紙[てがみ]は ランドセルの 底[そこ]、半分[はんぶん] 食[た]べた バナナの 下[した]に ありました。
+It came home at the bottom of the school backpack, under half a banana.|手紙[てがみ]は ランドセルの 底[そこ]、半分[はんぶん] 食[た]べた バナナの 下[した]に ありました。
 And on the hat, the bag, the towel and, for some reason, the banana.|帽子[ぼうし]にも、かばんにも、タオルにも 書[か]きました。なぜか、バナナにも。
 What do you need to do first?|最初[さいしょ]に 何[なに]を しなければ なりませんか。
 同意書 is a consent form, and its date comes before the trip.|「同意書[どういしょ]」は、いいですと 伝[つた]える 紙[かみ]です。出[だ]す 日[ひ]は 遠足[えんそく]より 前[まえ]です。
@@ -620,7 +620,7 @@ Hand in the consent form by the 8th|八日[ようか]までに 同意書[どう�
 Make lunch on the 8th|八日[ようか]に お弁当[べんとう]を 作[つく]る
 Go to school on the 15th yourself|十五日[じゅうごにち]に 自分[じぶん]も 学校[がっこう]へ 行[い]く
 It's raining on the 15th. What happens?|十五日[じゅうごにち]は 雨[あめ]です。どう なりますか。
-中止 is cancelled, and 通常授業 is ordinary lessons. Pack the lunch anyway?|「中止[ちゅうし]」は、やめることです。「通常[つうじょう] 授業[じゅぎょう]」は、いつもの 授業[じゅぎょう]です。それでも、お弁当[べんとう]は 作[つく]りますか。
+中止 is canceled, and 通常授業 is ordinary lessons. Pack the lunch anyway?|「中止[ちゅうし]」は、やめることです。「通常[つうじょう] 授業[じゅぎょう]」は、いつもの 授業[じゅぎょう]です。それでも、お弁当[べんとう]は 作[つく]りますか。
 There are normal lessons|いつもの 授業[じゅぎょう]が ある
 The trip goes ahead|遠足[えんそく]に 行[い]く
 School is closed|学校[がっこう]は 休[やす]みに なる
@@ -650,7 +650,7 @@ Mina drew them one. It has six legs and a very kind face.|ミナは 先生[せ�
 Mina draws all day.|ミナは いつも クレヨンと 紙[かみ]を 持[も]って います。
 絵を描く is to draw or paint a picture.|「絵[え]を 描[か]く」は、ペンや クレヨンで 絵[え]を 作[つく]ることです。
 Mina is allergic to egg.|ミナは 卵[たまご]を 食[た]べると 病気[びょうき]に なります。
-That sounds like a fussy eater. Say アレルギー, so they know it matters.|それだと、ただ 嫌[きら]いなだけに 聞[き]こえます。「アレルギー」と 言[い]うと、大切[たいせつ]な ことだと 分[わ]かります。
+That sounds like a picky eater. Say アレルギー, so they know it matters.|それだと、ただ 嫌[きら]いなだけに 聞[き]こえます。「アレルギー」と 言[い]うと、大切[たいせつ]な ことだと 分[わ]かります。
 Who will collect her?|学校[がっこう]が 終[お]わったら、だれが ミナと 帰[かえ]りますか。
 Lucky you. They want to know who's coming: 迎えに来ます.|ゆっくり 寝[ね]られて いいですね。でも、聞[き]かれたのは だれが 来[く]るかです。「迎[むか]えに 来[き]ます」と 言[い]います。
 Read between the lines of a school letter|学校[がっこう]の 手紙[てがみ]の 本当[ほんとう]の 意味[いみ]を 読[よ]み取[と]る
@@ -675,9 +675,9 @@ Write a complaint|苦情[くじょう]を 書[か]く
 You work evenings, but you'd like to help a little. What do you write?|夜[よる]は 仕事[しごと]ですが、少[すこ]しは 手伝[てつだ]いたいです。何[なん]と 書[か]きますか。
 Clear, but a bit sharp on paper. 見送らせていただきたく is a soft "not this year".|はっきり して いますが、手紙[てがみ]では 少[すこ]し きつく 見[み]えます。「見送[みおく]らせて いただきたく」なら、「今年[ことし]は できません」と やわらかく 伝[つた]わります。
 A baby on the way|赤[あか]ちゃんが 来[く]る
-Handbooks, check-ups and very small socks.|手帳[てちょう]、健診[けんしん]、そして とても 小[ちい]さい 靴下[くつした]。
+Handbooks, checkups and very small socks.|手帳[てちょう]、健診[けんしん]、そして とても 小[ちい]さい 靴下[くつした]。
 Get the handbook|母子[ぼし] 手帳[てちょう]を もらう
-Collected the mother and child handbook|母子[ぼし] 手帳[てちょう]を もらった
+Picked up the mother and child handbook|母子[ぼし] 手帳[てちょう]を もらった
 The doctor has confirmed it. You're at the city office with a slightly silly grin.|病院[びょういん]で はっきり 分[わ]かりました。今[いま]、市役所[しやくしょ]に います。うれしくて、つい 笑[わら]って しまいます。
 The first page is for names. You have eleven ideas.|最初[さいしょ]の ページには 名前[なまえ]を 書[か]きます。考[かんが]えた 名前[なまえ]は、もう 十一[じゅういち] あります。
 Tell them.|手帳[てちょう]が 必要[ひつよう]な 理由[りゆう]を 伝[つた]えましょう。
@@ -685,10 +685,10 @@ It's for your records and the baby's, and clinics will ask for it.|自分[じぶ
 The tenth of May.|５月[がつ] １０日[とおか]です。
 That would be quite a surprise. 五月 is the month, 五か月 is a length of time.|それは びっくりです。「五月[ごがつ]」は 月[つき]の 名前[なまえ]、「五[ご]か月[げつ]」は 時間[じかん]の 長[なが]さです。
 What would you like to ask?|何[なに]を 聞[き]きたいですか。
-At a check-up|健診[けんしん]で
+At a checkup|健診[けんしん]で
 Heard a heartbeat|赤[あか]ちゃんの 心臓[しんぞう]の 音[おと]を 聞[き]いた
 A dark room, cold gel, and a very small, very fast heartbeat.|暗[くら]い 部屋[へや]、冷[つめ]たい ジェル、そして とても 小[ちい]さくて 速[はや]い 心臓[しんぞう]の 音[おと]。
-You recorded it. You've played it to everyone, including the postman.|その 音[おと]を 録音[ろくおん]しました。みんなに 聞[き]かせました。郵便[ゆうびん]の 人[ひと]にも。
+You recorded it. You've played it to everyone, including the mail carrier.|その 音[おと]を 録音[ろくおん]しました。みんなに 聞[き]かせました。郵便[ゆうびん]の 人[ひと]にも。
 You feel sick in the mornings.|朝[あさ]、吐[は]きそうに なって つらいです。
 つわり isn't only for mornings, whatever English says.|「つわり」は、妊娠[にんしん]して 気持[きも]ちが 悪[わる]く なることです。朝[あさ]だけとは 限[かぎ]りません。
 No bleeding.|血[ち]は 出[で]て いません。
@@ -717,13 +717,13 @@ It was よんひゃく: 400 yen. よん is four, ひゃく is a hundred.|「よ�
 You can't choose, so you take all three pairs.|一[ひと]つに 決[き]められません。三足[さんぞく] 全部[ぜんぶ] 買[か]います。
 They're for a friend who's just had a baby.|友達[ともだち]の 家[いえ]に 赤[あか]ちゃんが 生[う]まれました。その 子[こ]に 買[か]います。
 They'd be a bit tight. 友達の赤ちゃん is "a friend's baby".|あなたには 小[ちい]さすぎます。友達[ともだち]の 家[いえ]の 子[こ]なら「友達[ともだち]の 赤[あか]ちゃん」と 言[い]います。
-Tell the neighbours|隣[となり]の 人[ひと]に 知[し]らせる
-Told the neighbours about a baby|赤[あか]ちゃんの ことを 隣[となり]の 人[ひと]に 知[し]らせた
-The baby is due next month. The walls in your building are thin, so you're knocking next door with a box of biscuits.|来月[らいげつ]、家族[かぞく]が 一人[ひとり] 増[ふ]えます。この 建物[たてもの]は 壁[かべ]が 薄[うす]いです。ビスケットの 箱[はこ]を 持[も]って、隣[となり]の ドアを ノックします。
-Your neighbour raised three, and has a theory about bananas.|隣[となり]の 人[ひと]は、三人[さんにん] 育[そだ]てました。バナナに ついて、自分[じぶん]の 考[かんが]えが あるそうです。
+Tell the neighbors|隣[となり]の 人[ひと]に 知[し]らせる
+Told the neighbors about a baby|赤[あか]ちゃんの ことを 隣[となり]の 人[ひと]に 知[し]らせた
+The baby is due next month. The walls in your building are thin, so you're knocking next door with a box of cookies.|来月[らいげつ]、家族[かぞく]が 一人[ひとり] 増[ふ]えます。この 建物[たてもの]は 壁[かべ]が 薄[うす]いです。ビスケットの 箱[はこ]を 持[も]って、隣[となり]の ドアを ノックします。
+Your neighbor raised three, and has a theory about bananas.|隣[となり]の 人[ひと]は、三人[さんにん] 育[そだ]てました。バナナに ついて、自分[じぶん]の 考[かんが]えが あるそうです。
 Start with the news.|まず、うれしい お知[し]らせを 伝[つた]えましょう。
 生まれる is to be born.|「生[う]まれる」は、赤[あか]ちゃんが この 世界[せかい]に 出[で]て くることです。
-And the reason for the biscuits…|ビスケットを 持[も]って きた 理由[りゆう]は…
+And the reason for the cookies…|ビスケットを 持[も]って きた 理由[りゆう]は…
 That asks them to be quiet. You're saying the baby might not be: うるさいかもしれません.|それは、静[しず]かに して ほしい 時[とき]の 言葉[ことば]です。今[いま]は、自分[じぶん]の 家[いえ]が「うるさいかも しれません」と 伝[つた]えます。
 Register a birth|出生届[しゅっしょうとどけ]を 出[だ]す
 Registered a birth|出生届[しゅっしょうとどけ]を 出[だ]した
@@ -741,24 +741,24 @@ Apply for a new handbook|新[あたら]しい 手帳[てちょう]を 申[もう
 Come back in a year|一年[いちねん] 後[ご]に また 来[く]る
 Fill in part of the form for Rosa.|ローザの 届[とど]けの 一部[いちぶ]を 書[か]いて ください。
 The baby is called Rosa|赤[あか]ちゃんの 名前[なまえ]は ローザです
-Born on 3 April at 5 in the morning|４月[がつ] ３日[みっか]の 朝[あさ] ５時[じ]に 生[う]まれました
+Born on April 3 at 5 in the morning|４月[がつ] ３日[みっか]の 朝[あさ] ５時[じ]に 生[う]まれました
 Rosa's parent is filling in the form|ローザの 親[おや]が 書[か]いて います
 Before you tiptoe out…|静[しず]かに 帰[かえ]る 前[まえ]に、もう 一[ひと]つ。
-A letter from the nursery|保育園[ほいくえん]の 手紙[てがみ]
-Understood a nursery place letter|保育園[ほいくえん]に 入[はい]れるか どうかの 手紙[てがみ]を 理解[りかい]した
-Seven nurseries on the form, and now one envelope. You open it standing up.|申込書[もうしこみしょ]には 保育園[ほいくえん]を 七[なな]つ 書[か]きました。届[とど]いた 封筒[ふうとう]は 一[ひと]つです。立[た]った まま 開[あ]けました。
+A letter about daycare|保育園[ほいくえん]の 手紙[てがみ]
+Understood a daycare acceptance letter|保育園[ほいくえん]に 入[はい]れるか どうかの 手紙[てがみ]を 理解[りかい]した
+Seven daycares on the form, and now one envelope. You open it standing up.|申込書[もうしこみしょ]には 保育園[ほいくえん]を 七[なな]つ 書[か]きました。届[とど]いた 封筒[ふうとう]は 一[ひと]つです。立[た]った まま 開[あ]けました。
 There's a list of things to label. It includes each individual sock.|名前[なまえ]を 書[か]く 物[もの]の リストが あります。靴下[くつした]も、片方[かたほう]ずつ 書[か]くそうです。
-Did you get a place?|保育園[ほいくえん]に 入[はい]れますか。
+Did you get a spot?|保育園[ほいくえん]に 入[はい]れますか。
 承諾 is acceptance. A letter saying 不承諾 or 保留 would mean "not this time".|「承諾[しょうだく]」は、受[う]け入[い]れると いう 意味[いみ]です。「不承諾[ふしょうだく]」や「保留[ほりゅう]」なら、今回[こんかい]は 入[はい]れないと いう ことです。
 Yes, at your third choice|はい。三番目[さんばんめ]に 希望[きぼう]した 所[ところ]に
 No, not this year|いいえ。今年[ことし]は 入[はい]れない
 Yes, at your first choice|はい。一番[いちばん] 希望[きぼう]した 所[ところ]に
-You're back at work on 1 April, full time. Why might that be a problem?|四月[しがつ] 一日[ついたち]から、朝[あさ]から 夕方[ゆうがた]までの 仕事[しごと]に 戻[もど]ります。何[なに]が 困[こま]りそうですか。
+You're back at work on April 1, full time. Why might that be a problem?|四月[しがつ] 一日[ついたち]から、朝[あさ]から 夕方[ゆうがた]までの 仕事[しごと]に 戻[もど]ります。何[なに]が 困[こま]りそうですか。
 慣らし保育 is a gentle start: short days at first, then longer ones.|「慣[な]らし保育[ほいく]」は、少[すこ]しずつ 慣[な]れる ための 期間[きかん]です。最初[さいしょ]は 短[みじか]く、だんだん 長[なが]く なります。
 The first couple of weeks are short, settling-in days|最初[さいしょ]の 二週間[にしゅうかん]ぐらいは、預[あず]かって もらえる 時間[じかん]が 短[みじか]い
-The nursery opens in May|保育園[ほいくえん]が 始[はじ]まるのは 五月[ごがつ]
-The nursery is closed on weekdays|平日[へいじつ]は 保育園[ほいくえん]が 休[やす]み
-You post the withdrawal form on 20 February. Is it in time?|辞退届[じたいとどけ]を 二月[にがつ] 二十日[はつか]に ポストに 入[い]れました。間[ま]に 合[あ]いますか。
+The daycare opens in May|保育園[ほいくえん]が 始[はじ]まるのは 五月[ごがつ]
+The daycare is closed on weekdays|平日[へいじつ]は 保育園[ほいくえん]が 休[やす]み
+You mail the withdrawal form on February 20. Is it in time?|辞退届[じたいとどけ]を 二月[にがつ] 二十日[はつか]に ポストに 入[い]れました。間[ま]に 合[あ]いますか。
 必着 is "must arrive by". For the postmark, they'd write 消印有効.|「必着[ひっちゃく]」は、その 日[ひ]までに 必[かなら]ず 届[とど]くように、と いう 意味[いみ]です。郵便局[ゆうびんきょく]の はんこの 日[ひ]で いい 時[とき]は「消印[けしいん] 有効[ゆうこう]」と 書[か]きます。
 Probably not. It has to arrive by then|たぶん 間[ま]に 合[あ]わない。その 日[ひ]までに 届[とど]かなければ ならない
 Yes, the postmark counts|間[ま]に 合[あ]う。出[だ]した 日[ひ]で 決[き]まる
@@ -768,11 +768,11 @@ If you turn it down, will you go to the top of the list?|辞退[じたい]する
 No, it gives you no priority|いいえ。優先[ゆうせん]は されない
 Yes, you'll be first|はい。一番[いちばん]に なる
 Yes, but only for your first choice|はい。でも 第一[だいいち] 希望[きぼう]の 所[ところ]だけ
-You phone the office. What do you ask?|市役所[しやくしょ]に 電話[でんわ]します。何[なに]を 聞[き]きますか。
+You call the office. What do you ask?|市役所[しやくしょ]に 電話[でんわ]します。何[なに]を 聞[き]きますか。
 Behind the wheel|車[くるま]を 運転[うんてん]する
-The indicators are on the other side.|ウインカーが、反対側[はんたいがわ]に あります。
-Switch your licence|外国[がいこく]の 免許[めんきょ]を 日本[にほん]の 免許[めんきょ]に する
-Applied to switch a driving licence|日本[にほん]の 免許[めんきょ]に する 手続[てつづ]きを した
+The turn signals are on the other side.|ウインカーが、反対側[はんたいがわ]に あります。
+Switch your license|外国[がいこく]の 免許[めんきょ]を 日本[にほん]の 免許[めんきょ]に する
+Applied to switch a driver's license|日本[にほん]の 免許[めんきょ]に する 手続[てつづ]きを した
 You've booked, and you have a folder of papers.|予約[よやく]を して、書類[しょるい]を 全部[ぜんぶ] 持[も]って きました。
 The officer checked twice, and looked faintly impressed.|係[かかり]の 人[ひと]は 二回[にかい] 確[たし]かめて、少[すこ]し 感心[かんしん]したようでした。
 At the counter.|窓口[まどぐち]で。
@@ -780,7 +780,7 @@ At the counter.|窓口[まどぐち]で。
 You were there for six years.|その 国[くに]に 六年[ろくねん] いました。
 Early, but they're asking about the country. 年 is for years.|早起[はやお]きですね。でも、聞[き]かれたのは 国[くに]に いた 長[なが]さです。「年[ねん]」を 使[つか]いましょう。
 What do you hand over?|何[なに]を 渡[わた]しますか。
-Lovely holiday, but stamps in a passport are what they need.|楽[たの]しそうな 写真[しゃしん]ですね。でも、必要[ひつよう]なのは パスポートの スタンプです。
+Nice vacation, but stamps in a passport are what they need.|楽[たの]しそうな 写真[しゃしん]ですね。でも、必要[ひつよう]なのは パスポートの スタンプです。
 Know your road signs|道[みち]の 標識[ひょうしき]を 覚[おぼ]える
 Read the road signs|道[みち]の 標識[ひょうしき]を 読[よ]んだ
 You're in the practice car. The examiner says nothing and holds a clipboard.|練習[れんしゅう]の 車[くるま]に 乗[の]って います。教官[きょうかん]は 何[なに]も 言[い]わないで、紙[かみ]に 書[か]いて います。
@@ -794,22 +794,22 @@ A white bar on a red circle.|赤[あか]い 丸[まる]に、白[しろ]い 横[
 進入禁止 is no entry. 駐車禁止 is no parking.|「進入[しんにゅう] 禁止[きんし]」は、入[はい]っては いけないことです。「駐車[ちゅうしゃ] 禁止[きんし]」は、車[くるま]を 止[と]めて おいては いけないことです。
 Three signs on the way|道[みち]で 見[み]る ものが 三[みっ]つ
 Helped a driver with the signs|標識[ひょうしき]を 見[み]て、運転[うんてん]する 友達[ともだち]を 手伝[てつだ]った
-A friend is driving, and you're beside them with a map and a bag of crisps. You're in charge of signs.|友達[ともだち]が 運転[うんてん]して います。あなたは 隣[となり]で、地図[ちず]と ポテトチップスを 持[も]って います。標識[ひょうしき]を 見[み]るのは あなたです。
-You got there, and most of the crisps did, too.|無事[ぶじ]に 着[つ]きました。ポテトチップスも、まだ 残[のこ]って います。
+A friend is driving, and you're beside them with a map and a bag of chips. You're in charge of signs.|友達[ともだち]が 運転[うんてん]して います。あなたは 隣[となり]で、地図[ちず]と ポテトチップスを 持[も]って います。標識[ひょうしき]を 見[み]るのは あなたです。
+You got there, and most of the chips did, too.|無事[ぶじ]に 着[つ]きました。ポテトチップスも、まだ 残[のこ]って います。
 There's a red triangle ahead. What does it say?|前[まえ]に 赤[あか]い 三角[さんかく]が あります。何[なん]と 書[か]いて ありますか。
 That would be exciting. The red triangle says とまれ: stop.|それは 大変[たいへん]です。赤[あか]い 三角[さんかく]は「止[と]まれ」です。
-Crisps later. The red triangle says とまれ: stop.|食[た]べるのは 後[あと]です。赤[あか]い 三角[さんかく]は「止[と]まれ」です。
+Chips later. The red triangle says とまれ: stop.|食[た]べるのは 後[あと]です。赤[あか]い 三角[さんかく]は「止[と]まれ」です。
 Your friend can't see the number on the round sign. A voice in the car reads it out.|友達[ともだち]は 丸[まる]い 標識[ひょうしき]の 数字[すうじ]が 見[み]えません。車[くるま]の 声[こえ]が 読[よ]みます。いくつですか。
-It was よんじゅっキロ: 40 kilometres an hour. That's the speed limit on this road.|「よんじゅっキロ」は ４０キロです。この 道[みち]では、それより 速[はや]く 走[はし]っては いけません。
+It was よんじゅっキロ: 40 kilometers an hour. That's the speed limit on this road.|「よんじゅっキロ」は ４０キロです。この 道[みち]では、それより 速[はや]く 走[はし]っては いけません。
 The sea is on the left. What do you tell your friend?|海[うみ]は ← です。友達[ともだち]に 何[なん]と 言[い]いますか。
 みぎ is right. Left is ひだり.|「右[みぎ]」は → です。← は「左[ひだり]」です。
 うえ is up, and this car doesn't fly. Left is ひだり.|「上[うえ]」は 空[そら]の ほうです。この 車[くるま]は 飛[と]びません。← は「左[ひだり]」です。
-Pick up a hire car|借[か]りる 車[くるま]を 取[と]りに 行[い]く
-Picked up a hire car|車[くるま]を 借[か]りた
-You've landed, and you've booked a car. The desk has a bowl of sweets and a wall of keys.|空港[くうこう]に 着[つ]きました。車[くるま]は 予約[よやく]して あります。カウンターには あめが あって、壁[かべ]には かぎが たくさん あります。
+Pick up a rental car|借[か]りる 車[くるま]を 取[と]りに 行[い]く
+Picked up a rental car|車[くるま]を 借[か]りた
+You've landed, and you've booked a car. The desk has a bowl of candy and a wall of keys.|空港[くうこう]に 着[つ]きました。車[くるま]は 予約[よやく]して あります。カウンターには あめが あって、壁[かべ]には かぎが たくさん あります。
 It looks like a lemon with windows. You love it already.|窓[まど]の ある レモンのような 車[くるま]です。もう 大好[だいす]きに なりました。
 You checked at home that yours is the 1949 Geneva kind.|あなたの 国際[こくさい] 免許証[めんきょしょう]は、１９４９年[ねん]の ジュネーブ条約[じょうやく]の ものです。来[く]る 前[まえ]に 確[たし]かめました。
-That's for the sweets. どうぞ goes with handing something over.|それは あめを もらう 時[とき]の 言葉[ことば]です。物[もの]を 渡[わた]す 時[とき]は「どうぞ」です。
+That's for the candy. どうぞ goes with handing something over.|それは あめを もらう 時[とき]の 言葉[ことば]です。物[もの]を 渡[わた]す 時[とき]は「どうぞ」です。
 There are two of you, and the roads are narrow.|乗[の]るのは 二人[ふたり]です。道[みち]は 狭[せま]いです。
 That works, if you enjoy narrow lanes with your mirrors folded in.|それでも 借[か]りられます。でも、狭[せま]い 道[みち]では ミラーを たたまないと 通[とお]れないかも しれません。
 When do you have to bring it back?|車[くるま]は いつ 返[かえ]しますか。聞[き]きましょう。
@@ -817,42 +817,42 @@ When do you have to bring it back?|車[くるま]は いつ 返[かえ]します
 Listen for the time.|何時[なんじ]か、よく 聞[き]いて ください。
 It was ろくじ: by 6 o'clock tomorrow.|「ろくじ」は ６時[ろくじ]です。明日[あした]の ６時[ろくじ]より 遅[おそ]く ならないように 返[かえ]します。
 Fill up the car|車[くるま]に ガソリンを 入[い]れる
-Filled up at a petrol station|ガソリンスタンドで ガソリンを 入[い]れた
-The needle is near the bottom. Ahead is a petrol station with a person waving you in with both arms.|ガソリンが もう 少[すこ]しで なくなります。前[まえ]に ガソリンスタンドが あります。店[みせ]の 人[ひと]が、両手[りょうて]で「こちらへ」と 呼[よ]んで います。
+Filled up at a gas station|ガソリンスタンドで ガソリンを 入[い]れた
+The needle is near the bottom. Ahead is a gas station with a person waving you in with both arms.|ガソリンが もう 少[すこ]しで なくなります。前[まえ]に ガソリンスタンドが あります。店[みせ]の 人[ひと]が、両手[りょうて]で「こちらへ」と 呼[よ]んで います。
 They wiped the windows, stopped the traffic for you, and bowed until you were out of sight.|店[みせ]の 人[ひと]は 窓[まど]を きれいに して、道[みち]に 出[で]る 時[とき]に ほかの 車[くるま]を 止[と]めて くれました。車[くるま]が 見[み]えなく なるまで、頭[あたま]を 下[さ]げて いました。
 The label inside the fuel cap says レギュラー.|ガソリンを 入[い]れる ところの ふたに「レギュラー」と 書[か]いて あります。
-軽油 is diesel. It sounds like "light oil", but it isn't for a small petrol car. Check the label.|「軽油[けいゆ]」は、トラックなどに よく 使[つか]う、別[べつ]の 燃料[ねんりょう]です。「軽[かる]い」と いう 字[じ]ですが、ガソリンでは ありません。ふたの 文字[もじ]を 確[たし]かめましょう。
+軽油 is diesel. It sounds like "light oil", but it isn't for a small gas car. Check the label.|「軽油[けいゆ]」は、トラックなどに よく 使[つか]う、別[べつ]の 燃料[ねんりょう]です。「軽[かる]い」と いう 字[じ]ですが、ガソリンでは ありません。ふたの 文字[もじ]を 確[たし]かめましょう。
 There are quite a few insects on them.|窓[まど]に 虫[むし]が たくさん ついて います。
 お願いします accepts an offer of help.|「お願[ねが]いします」は、手伝[てつだ]って もらう 時[とき]の 返事[へんじ]です。
 Either is fine.|どちらでも いいです。
-Plan your licence switch|免許[めんきょ]の 切替[きりかえ]の 準備[じゅんび]を する
-Planned a licence switch|免許[めんきょ]の 切替[きりかえ]の 準備[じゅんび]を した
-You've asked the licence centre how to switch a foreign licence. They've sent a page, and it has footnotes.|外国[がいこく]の 免許[めんきょ]の 切[き]り替[か]え方[かた]を センターに 聞[き]きました。届[とど]いた 案内[あんない]には、注意書[ちゅういが]きも ついて います。
+Plan your license switch|免許[めんきょ]の 切替[きりかえ]の 準備[じゅんび]を する
+Planned a license switch|免許[めんきょ]の 切替[きりかえ]の 準備[じゅんび]を した
+You've asked the license center how to switch a foreign license. They've sent a page, and it has footnotes.|外国[がいこく]の 免許[めんきょ]の 切[き]り替[か]え方[かた]を センターに 聞[き]きました。届[とど]いた 案内[あんない]には、注意書[ちゅういが]きも ついて います。
 You've made flashcards. The cat has passed already.|暗記[あんき]カードを 作[つく]りました。猫[ねこ]は もう 合格[ごうかく]です。
 You got 44 right. What now?|正解[せいかい]は 四十四問[よんじゅうよんもん]でした。どう なりますか。
 四十五問以上 is 45 or more. So close!|「四十五問[よんじゅうごもん] 以上[いじょう]」は、四十五問[よんじゅうごもん]か、それより 多[おお]い 数[かず]です。惜[お]しい！
 That isn't a pass yet|まだ 合格[ごうかく]では ない
 That's a pass|合格[ごうかく]
 That's a pass if you drive well|運転[うんてん]が 上手[じょうず]なら 合格[ごうかく]
-Your friend's licence is from a country on the exempt list. What do they still need?|友達[ともだち]の 免許[めんきょ]は、免除[めんじょ]される 国[くに]の ものです。それでも 必要[ひつよう]な ものは 何[なん]ですか。
+Your friend's license is from a country on the exempt list. What do they still need?|友達[ともだち]の 免許[めんきょ]は、免除[めんじょ]される 国[くに]の ものです。それでも 必要[ひつよう]な ものは 何[なん]ですか。
 免除 is being let off something. The line with ※ says what's left.|「免除[めんじょ]」は、しなくても いいと 認[みと]められることです。まだ 必要[ひつよう]な ものは、「※」の 行[ぎょう]に 書[か]いて あります。
 Papers and an eye test|書類[しょるい]の 確認[かくにん]と 目[め]の 検査[けんさ]
 The driving test|運転[うんてん]の 試験[しけん]
-Your cousin is here on holiday for two weeks. Can they switch?|いとこが 二週間[にしゅうかん]の 旅行[りょこう]で 日本[にほん]に 来[き]て います。免許[めんきょ]を 切[き]り替[か]えられますか。
+Your cousin is here on vacation for two weeks. Can they switch?|いとこが 二週間[にしゅうかん]の 旅行[りょこう]で 日本[にほん]に 来[き]て います。免許[めんきょ]を 切[き]り替[か]えられますか。
 短期滞在 is a short stay.|「短期[たんき] 滞在[たいざい]」は、短[みじか]い 間[あいだ]だけ いることです。
 No, short stays can't apply|いいえ。短期[たんき] 滞在[たいざい]の 人[ひと]は 申請[しんせい]できない
 Yes, with an appointment|はい。予約[よやく]すれば できる
 Yes, if they pass the test|はい。試験[しけん]に 合格[ごうかく]すれば できる
-You call the centre to book.|センターに 電話[でんわ]して、予約[よやく]を お願[ねが]いします。
+You call the center to book.|センターに 電話[でんわ]して、予約[よやく]を お願[ねが]いします。
 希望する is to wish for something, and it sounds right on the phone to an office.|「希望[きぼう]する」は、そう したいと 思[おも]うことです。役所[やくしょ]などに 電話[でんわ]する 時[とき]に、ちょうど いい 言葉[ことば]です。
-The car hire agreement|レンタカーの 契約書[けいやくしょ]
-Read a car hire agreement before signing|署名[しょめい]する 前[まえ]に レンタカーの 約款[やっかん]を 読[よ]んだ
-The clerk turns the agreement round and points to where you sign. Above it are some very long sentences.|係[かかり]の 人[ひと]が 契約書[けいやくしょ]を こちらに 向[む]けて、署名[しょめい]する 場所[ばしょ]を 指[さ]しました。その 上[うえ]には、とても 長[なが]い 文[ぶん]が 並[なら]んで います。
+The car rental agreement|レンタカーの 契約書[けいやくしょ]
+Read a car rental agreement before signing|署名[しょめい]する 前[まえ]に レンタカーの 約款[やっかん]を 読[よ]んだ
+The clerk turns the agreement around and points to where you sign. Above it are some very long sentences.|係[かかり]の 人[ひと]が 契約書[けいやくしょ]を こちらに 向[む]けて、署名[しょめい]する 場所[ばしょ]を 指[さ]しました。その 上[うえ]には、とても 長[なが]い 文[ぶん]が 並[なら]んで います。
 You signed, took photos of every scratch, and drove off at a thoughtful speed.|署名[しょめい]して、傷[きず]を 全部[ぜんぶ] 写真[しゃしん]に 撮[と]り、慎重[しんちょう]な 速[はや]さで 出発[しゅっぱつ]しました。
-You joined the waiver scheme. You scrape a post and tell nobody. Are you covered?|免責[めんせき] 補償[ほしょう] 制度[せいど]に 入[はい]りました。柱[はしら]に こすって しまいましたが、だれにも 言[い]いません。補償[ほしょう]されますか。
+You joined the waiver plan. You scrape a post and tell nobody. Are you covered?|免責[めんせき] 補償[ほしょう] 制度[せいど]に 入[はい]りました。柱[はしら]に こすって しまいましたが、だれにも 言[い]いません。補償[ほしょう]されますか。
 この限りでない switches off the sentence before it. ただし is your warning that it's coming.|「この 限[かぎ]りで ない」は、前[まえ]の 文[ぶん]の 決[き]まりが 当[あ]てはまらなく なる、と いう 意味[いみ]です。「ただし」が 出[で]て きたら、気[き]を つけて 読[よ]みましょう。
 No, because you didn't report it|いいえ。連絡[れんらく]しなかったから
-Yes, that's what the scheme is for|はい。そのための 制度[せいど]だから
+Yes, that's what the plan is for|はい。そのための 制度[せいど]だから
 Yes, if it's a small scratch|はい。小[ちい]さな 傷[きず]なら
 You bring it back half full. What happens?|燃料[ねんりょう]が 半分[はんぶん]の まま 返[かえ]すと、どう なりますか。
 申し受ける sounds like receiving a gift. It means "we will charge".|「申[もう]し受[う]ける」は 物[もの]を もらうように 聞[き]こえますが、ここでは 料金[りょうきん]を 払[はら]って もらう、と いう 意味[いみ]です。
@@ -860,13 +860,13 @@ You pay a charge|料金[りょうきん]を 払[はら]う
 They thank you|お礼[れい]を 言[い]われる
 You can't give it back|返[かえ]す ことが できない
 Who is the 借受人?|「借受人[かりうけにん]」は だれですか。
-借り受ける is to borrow or hire, and 人 is the person who does it.|「借[か]り受[う]ける」は 借[か]りること、「人[にん]」は それを する 人[ひと]です。
-You, the person hiring the car|車[くるま]を 借[か]りる あなた
-The car hire company|レンタカーの 会社[かいしゃ]
+借り受ける is to borrow or rent, and 人 is the person who does it.|「借[か]り受[う]ける」は 借[か]りること、「人[にん]」は それを する 人[ひと]です。
+You, the person renting the car|車[くるま]を 借[か]りる あなた
+The car rental company|レンタカーの 会社[かいしゃ]
 The police|警察[けいさつ]
 What would you like to check?|何[なに]を 確[たし]かめて おきたいですか。
 Family with fur|毛[け]の ある 家族[かぞく]
-Forms, jabs and a cone of shame.|書類[しょるい]、注射[ちゅうしゃ]、そして 首[くび]に つける 大[おお]きな カラー。
+Forms, shots and a cone of shame.|書類[しょるい]、注射[ちゅうしゃ]、そして 首[くび]に つける 大[おお]きな カラー。
 Take your cat to the vet|猫[ねこ]を 動物[どうぶつ] 病院[びょういん]に 連[つ]れて 行[い]く
 Got the cat to the vet and back|猫[ねこ]と 動物[どうぶつ] 病院[びょういん]に 行[い]って、無事[ぶじ]に 帰[かえ]った
 Your cat hasn't eaten since yesterday, and is now under the chair.|昨日[きのう]から、猫[ねこ]の お皿[さら]の ご飯[はん]が 減[へ]りません。今[いま]は 椅子[いす]の 下[した]に います。
@@ -883,7 +883,7 @@ Mochi wears the tag with enormous dignity.|もちは、とても 得意[とく�
 登録 is registering. 録音 would be recording Mochi's voice.|「登録[とうろく]」は、名前[なまえ]などを 役所[やくしょ]に 書[か]いて おいて もらうことです。「録音[ろくおん]」だと、もちの 声[こえ]を 残[のこ]すことに なります。
 Last week.|先週[せんしゅう]の ことです。
 They'll want to see the certificate, so hand it over.|証明書[しょうめいしょ]も 見[み]たいと 言[い]われます。一緒[いっしょ]に 渡[わた]しましょう。
-Fill in the form for Mochi.|もちの 紙[かみ]に 書[か]いて ください。
+Fill out the form for Mochi.|もちの 紙[かみ]に 書[か]いて ください。
 Mochi is a brown mixed-breed|もちは 茶色[ちゃいろ]で、いろいろな 種類[しゅるい]が 混[ま]ざった 犬[いぬ]です
 Two years old|二歳[にさい]です
 Has a microchip|マイクロチップが 入[はい]って います
@@ -895,21 +895,21 @@ The vet can only see two angry eyes.|先生[せんせい]に 見[み]えるの�
 いぬ is a dog. The basket would be offended. A cat is ねこ.|「犬[いぬ]」は「ワンワン」と 鳴[な]きます。「ニャー」と 鳴[な]くのは「猫[ねこ]」です。
 The cat is on the scales. How many kilos?|重[おも]さを 調[しら]べて います。何[なん]キロですか。
 It was よんキロ: 4 kilos. よん is four.|「よんキロ」は ４キロです。「よん」は ４です。
-The vet gently strokes one ear. What do you say?|先生[せんせい]が 耳[みみ]を やさしく なでて います。何[なん]と 言[い]いますか。
+The vet gently pets one ear. What do you say?|先生[せんせい]が 耳[みみ]を やさしく なでて います。何[なん]と 言[い]いますか。
 Two dogs meet|犬[いぬ]と 犬[いぬ]が 会[あ]う
 Made a friend on a dog walk|犬[いぬ]の 散歩[さんぽ]で 友達[ともだち]が できた
 Your dog Mochi has stopped in front of another dog. Neither will move. You and the other person may as well talk.|あなたの 犬[いぬ]の もちが、別[べつ]の 犬[いぬ]の 前[まえ]で 止[と]まりました。どちらも 動[うご]きません。相手[あいて]の 人[ひと]と 少[すこ]し 話[はな]しましょう。
-You know the dog's name, age and favourite snack. You forgot to ask the person's.|犬[いぬ]の 名前[なまえ]、年[とし]、好[す]きな おやつが 分[わ]かりました。でも、人[ひと]の 名前[なまえ]を 聞[き]くのを 忘[わす]れました。
+You know the dog's name, age and favorite snack. You forgot to ask the person's.|犬[いぬ]の 名前[なまえ]、年[とし]、好[す]きな おやつが 分[わ]かりました。でも、人[ひと]の 名前[なまえ]を 聞[き]くのを 忘[わす]れました。
 They're looking at your dog.|相手[あいて]は あなたの 犬[いぬ]を 見[み]て います。
 Very polite, but they're smiling at the dog.|丁寧[ていねい]ですね。でも、相手[あいて]は 犬[いぬ]を 見[み]て 笑[わら]って います。
-You'd like to stroke their dog.|相手[あいて]の 犬[いぬ]を なでたいです。
+You'd like to pet their dog.|相手[あいて]の 犬[いぬ]を なでたいです。
 触る is to touch. Always ask first. Some dogs are shy.|「触[さわ]る」は、手[て]を つけることです。いつも 先[さき]に 聞[き]きましょう。怖[こわ]がる 犬[いぬ]も います。
 You ask how old Daikon is.|だいこんは 何歳[なんさい]か 聞[き]きました。
 It was ろくさい: 6 years old. さい is used for the age of animals and people.|「ろくさい」は ６歳[ろくさい]です。「さい」は、人[ひと]にも 動物[どうぶつ]にも 使[つか]います。
 It's time to go. The dogs disagree.|帰[かえ]る 時間[じかん]です。犬[いぬ]たちは、まだ 帰[かえ]りたく ないようです。
 Pet rules for the building|マンションの ペットの 決[き]まり
 Read a building's pet rules|マンションの ペットの 決[き]まりを 読[よ]んだ
-You've found a flat that allows pets. With the key came two pages of rules, one of them about lifts.|ペットと 住[す]める 部屋[へや]が 見[み]つかりました。かぎと 一緒[いっしょ]に、決[き]まりを 書[か]いた 紙[かみ]を 二枚[にまい] もらいました。エレベーターの 決[き]まりも あります。
+You've found an apartment that allows pets. With the key came two pages of rules, one of them about elevators.|ペットと 住[す]める 部屋[へや]が 見[み]つかりました。かぎと 一緒[いっしょ]に、決[き]まりを 書[か]いた 紙[かみ]を 二枚[にまい] もらいました。エレベーターの 決[き]まりも あります。
 Your cat now expects to be carried everywhere. This was always the plan.|猫[ねこ]は、どこへ 行[い]く 時[とき]も 抱[だ]いて もらう つもりです。初[はじ]めから、それが 目的[もくてき]でした。
 You have one cat and would like two more. Is that all right?|猫[ねこ]が 一匹[いっぴき] います。あと 二匹[にひき] ほしいです。いいですか。
 〜につき二匹まで is up to two for each home.|「〜に つき 二匹[にひき]まで」は、一[ひと]つの 家[いえ]に 二匹[にひき]より 多[おお]くは 飼[か]えない、と いう 意味[いみ]です。
@@ -919,7 +919,7 @@ Yes, if they're small|はい。小[ちい]さい 猫[ねこ]なら
 How does your dog get to the front door from the third floor?|犬[いぬ]と 一緒[いっしょ]に、三階[さんがい]から 玄関[げんかん]まで どう やって 行[い]きますか。
 共用部分 is the shared part of a building. 抱きかかえる is to hold something in your arms.|「共用[きょうよう] 部分[ぶぶん]」は、住[す]んで いる 人[ひと]が みんなで 使[つか]う 場所[ばしょ]です。「抱[だ]きかかえる」は、両腕[りょううで]で 持[も]ち上[あ]げることです。
 In your arms or in a cage|抱[だ]くか、ケージに 入[い]れる
-On a lead|ひもを つけて 歩[ある]かせる
+On a leash|ひもを つけて 歩[ある]かせる
 By the stairs, alone|犬[いぬ]だけで 階段[かいだん]を 下[お]りさせる
 "ご遠慮ください" is a polite way to say…|「ご遠慮[えんりょ]ください」を 簡単[かんたん]に 言[い]うと、どれですか。
 It sounds like "please hold back". On a notice, treat it as a no.|「少[すこ]し 控[ひか]えて」のように 聞[き]こえますが、お知[し]らせに あれば「だめです」と 考[かんが]えましょう。
@@ -928,7 +928,7 @@ Please do|して ください
 It's up to you|自由[じゆう]に 決[き]めて ください
 You write to the association before the cat moves in.|猫[ねこ]が 来[く]る 前[まえ]に、管理[かんり] 組合[くみあい]へ 手紙[てがみ]を 書[か]きます。
 飼う is to keep an animal. 一匹 counts small ones.|「飼[か]う」は、動物[どうぶつ]に ご飯[はん]を あげて、一緒[いっしょ]に 暮[く]らすことです。小[ちい]さい 動物[どうぶつ]は「一匹[いっぴき]」と 数[かぞ]えます。
-You meet a neighbour in the lift.|エレベーターで、同[おな]じ マンションの 人[ひと]に 会[あ]いました。
+You meet a neighbor in the elevator.|エレベーターで、同[おな]じ マンションの 人[ひと]に 会[あ]いました。
 Adopt a cat|保護猫[ほごねこ]を 家族[かぞく]に する
 Signed an agreement to adopt a cat|猫[ねこ]を 迎[むか]える 契約書[けいやくしょ]に 署名[しょめい]した
 The shelter has found your cat. Or the cat has found you. First, there's an agreement to read.|保護猫[ほごねこ]の 会[かい]が、あなたに 合[あ]う 猫[ねこ]を 見[み]つけました。猫[ねこ]が あなたを 見[み]つけたのかも しれません。まず、契約書[けいやくしょ]を 読[よ]みましょう。
@@ -959,8 +959,8 @@ Which order works?|どの 順番[じゅんばん]が いいですか。
 The landlord comes first, because leases often need a month or two of notice.|大家[おおや]さんが 最初[さいしょ]です。一[いっ]か月[げつ]か 二[に]か月[げつ] 前[まえ]までに 知[し]らせる 契約[けいやく]が 多[おお]いからです。
 届 is a notice to an office: 婚姻届 is for marriages, 出生届 for births.|「届[とどけ]」は、役所[やくしょ]に 出[だ]す 知[し]らせです。「婚姻届[こんいんとどけ]」は 結婚[けっこん]の 時[とき]、「出生届[しゅっしょうとどけ]」は 子供[こども]が 生[う]まれた 時[とき]に 出[だ]します。
 You might still get a bill after you've gone.|日本[にほん]を 出[で]た 後[あと]でも、税金[ぜいきん]の お知[し]らせが 来[く]るかも しれません。
-You still owe it if you lived here on 1 January. There are easy ways to settle it.|１月[いちがつ] １日[ついたち]に 日本[にほん]に 住[す]んで いたら、払[はら]わなければ なりません。簡単[かんたん]に 払[はら]える 方法[ほうほう]も あります。
-Hand back the flat|部屋[へや]を 返[かえ]す
+You still owe it if you lived here on January 1. There are easy ways to settle it.|１月[いちがつ] １日[ついたち]に 日本[にほん]に 住[す]んで いたら、払[はら]わなければ なりません。簡単[かんたん]に 払[はら]える 方法[ほうほう]も あります。
+Hand back the apartment|部屋[へや]を 返[かえ]す
 Got the deposit back|敷金[しききん]を 返[かえ]して もらった
 The rooms are empty and echo a bit. The agent has a clipboard.|何[なに]も ない 部屋[へや]に、声[こえ]が 響[ひび]きます。担当者[たんとうしゃ]が 紙[かみ]を 持[も]って 見[み]て います。
 Your photos from the first day did most of the talking.|最初[さいしょ]の 日[ひ]に 撮[と]った 写真[しゃしん]が、ほとんど 説明[せつめい]して くれました。
@@ -980,14 +980,14 @@ The same words as on day one, お世話になります, now in the past.|最初[
 How do you leave it?|最後[さいご]に 何[なん]と 言[い]いますか。
 Count the boxes|箱[はこ]を 数[かぞ]える
 Counted the moving boxes|引[ひ]っ越[こ]しの 箱[はこ]を 数[かぞ]えた
-The room is full of boxes. Your neighbour has come to help, and has brought a pen.|部屋[へや]は 箱[はこ]で いっぱいです。隣[となり]の 人[ひと]が、ペンを 持[も]って 手伝[てつだ]いに 来[き]ました。
+The room is full of boxes. Your neighbor has come to help, and has brought a pen.|部屋[へや]は 箱[はこ]で いっぱいです。隣[となり]の 人[ひと]が、ペンを 持[も]って 手伝[てつだ]いに 来[き]ました。
 You came with one suitcase. It's funny what a life weighs.|日本[にほん]に 来[き]た 時[とき]、かばんは 一[ひと]つでした。今[いま]は こんなに あります。
 This box is full of novels. What do you write on it?|この 箱[はこ]の 中[なか]は、読[よ]む ものです。箱[はこ]に 何[なん]と 書[か]きますか。
 ふく is clothes. Books are ほん.|「服[ふく]」は 着[き]る ものです。読[よ]む ものは「本[ほん]」です。
 さら is plates. Books are ほん.|「皿[さら]」は 食[た]べ物[もの]を のせます。読[よ]む ものは「本[ほん]」です。
-Your neighbour counts them all. How many?|隣[となり]の 人[ひと]が 箱[はこ]を 全部[ぜんぶ] 数[かぞ]えます。いくつですか。
+Your neighbor counts them all. How many?|隣[となり]の 人[ひと]が 箱[はこ]を 全部[ぜんぶ] 数[かぞ]えます。いくつですか。
 It was ななつ: 7 in all. ひとつ、ふたつ、みっつ is how you count things.|「ななつ」は ７つです。物[もの]は「ひとつ、ふたつ、みっつ」と 数[かぞ]えます。
-You have a teapot you can't take. Your neighbour loves it. You hold it out.|急須[きゅうす]は 持[も]って 行[い]けません。隣[となり]の 人[ひと]は それが 大好[だいす]きです。あなたは 急須[きゅうす]を 前[まえ]に 出[だ]しました。
+You have a teapot you can't take. Your neighbor loves it. You hold it out.|急須[きゅうす]は 持[も]って 行[い]けません。隣[となり]の 人[ひと]は それが 大好[だいす]きです。あなたは 急須[きゅうす]を 前[まえ]に 出[だ]しました。
 That's what you say in a shop. どうぞ gives it away.|それは 店[みせ]で 言[い]う 言葉[ことば]です。あげる 時[とき]は「どうぞ」です。
 Find a home for a sofa|ソファを もらって くれる 人[ひと]を 探[さが]す
 Found a new home for a sofa|ソファを もらって くれる 人[ひと]が 見[み]つかった
@@ -997,7 +997,7 @@ You just want it to go to someone nice.|いい 人[ひと]に 使[つか]って 
 That's about your wallet. お金はいりません is "no money needed".|それは あなたの 財布[さいふ]の 話[はなし]です。ただで あげる 時[とき]は「お金[かね]は いりません」と 言[い]います。
 You bought it two years ago.|二年[にねん] 前[まえ]に 店[みせ]から 来[き]た ソファです。
 前 after a length of time is "ago".|「二年[にねん] 前[まえ]」は、今年[ことし]から 二年[にねん] 戻[もど]った 時[とき]です。
-You're at home at the weekend.|週末[しゅうまつ]は 家[いえ]に います。
+You're home on the weekend.|週末[しゅうまつ]は 家[いえ]に います。
 去年 is last year, and that's a difficult day to book. Try 土曜日 or 日曜日.|「去年[きょねん]」は もう 終[お]わりました。「土曜日[どようび]」や「日曜日[にちようび]」は どうですか。
 Claim it, or keep it?|もらうか、もらわないか
 Thought hard about a pension refund|年金[ねんきん]の 一時金[いちじきん]に ついて よく 考[かんが]えた

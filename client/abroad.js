@@ -14,7 +14,7 @@ import { frame } from './art.js';
 import { moreLinks, keepEmergencies } from './abroad-links.js';
 import { onlyJa, setOnly, loadJa, inJa, onlySwitch, READY } from './japanese-only.js';
 const MONTHS = ['January', 'February', 'March', 'April', 'May', 'June', 'July', 'August', 'September', 'October', 'November', 'December'];
-export const day = d => { const [y, m, n] = d.split('-').map(Number); return `${n} ${MONTHS[m - 1]} ${y}`; };
+export const day = d => { const [y, m, n] = d.split('-').map(Number); return `${MONTHS[m - 1]} ${n}, ${y}`; };
 export const stopOf = t => S.content.stations.find(s => s.line === t.stop[0] && s.name === t.stop[1]);
 const got = t => S.data.scenes?.['v-' + t.id] || {};
 // Something at this topic has been finished: its phrases, or any part of its quest.
@@ -47,12 +47,12 @@ function topicPage(page, t) {
   if (st) page.dataset.line = st.line;
   const ready = t.quest && READY.includes(t.quest.id), only = ready && onlyJa(), T = inJa(only);
   if (only) loadJa().then(() => { const a = page.querySelector('.vscenes'); if (a) a.replaceWith(scenes()); });
-  const scenes = () => h('section.vscenes', h('h2', T('Try it')), h('p.muted', T('Nothing here is real, so mistakes cost nothing.')), t.id === 'emergency' && h('p.vreal', h('strong', 'Please never call 119 or 110 to practise.'), ' Someone may be waiting for real help. Practise here as often as you like.'),
+  const scenes = () => h('section.vscenes', h('h2', T('Try it')), h('p.muted', T('Nothing here is real, so mistakes cost nothing.')), t.id === 'emergency' && h('p.vreal', h('strong', 'Please never call 119 or 110 to practice.'), ' Someone may be waiting for real help. Practice here as often as you like.'),
     ready && onlySwitch(only, () => { setOnly(!only); page.replaceChildren(); topicPage(page, t); page.querySelector('.onlyja').focus(); }),
     h('div.tiles', Object.entries(t.quest.parts).sort(([, a], [, b]) => ORDER.indexOf(a.level) - ORDER.indexOf(b.level)).map(([k, p]) => h('a.tile.vtry', { href: `#/play/${t.quest.id}/${k}` }, have[k] ? stampPic(t.quest.id, k) : place(p), h('span', h('strong', T(p.about)), h('small', T(LEVEL[p.level] || p.level), have[k] && (only ? ' · ✓' : ' · ✓ Stamp found')))))));
   const phrase = i => h('li', h('div.lrow', h('p.vsay', h('span', { lang: 'ja' }, i.phrase), i.kana !== i.phrase && h('span.reading', { lang: 'ja' }, i.kana)), sayBtn(i.phrase)), h('p', h('strong', i.en), h('small.vreg', i.register)), h('p.muted', i.note));
   add(page, h('a.backlink', { href: '#/abroad' }, 'All topics'), numbers(t.id === 'emergency'), h('header.vhead', h('p.vjp', ruby(t)), h('h1', t.en), h('p.lead', t.about), h('p.muted', `${[...t.for].map(k => WHO[k]).join(' · ')} · ${levels(t)}`)),
-    st && h('section', h('h2', 'Say it'), h('div.stack.vstart', st.lessons.map((ids, n) => { const left = ids.filter(i => !card(i)).length; return h('button.btn.wide' + (left && st.lessons.slice(0, n).every(l => l.every(i => card(i))) ? '.main' : ''), { onclick: () => startLesson(st.id, n) }, st.lessons.length > 1 ? `Lesson ${n + 1}` : 'Learn these', h('small', left ? `${left} new` : '✓ Practise')); })), h('details.vphrases', { open: t.id === 'emergency' || !x.n }, h('summary', `All ${st.items.length} phrases`), h('ul', st.items.map(i => S.items.get(i)).map(phrase)))),
+    st && h('section', h('h2', 'Say it'), h('div.stack.vstart', st.lessons.map((ids, n) => { const left = ids.filter(i => !card(i)).length; return h('button.btn.wide' + (left && st.lessons.slice(0, n).every(l => l.every(i => card(i))) ? '.main' : ''), { onclick: () => startLesson(st.id, n) }, st.lessons.length > 1 ? `Lesson ${n + 1}` : 'Learn these', h('small', left ? `${left} new` : '✓ Practice')); })), h('details.vphrases', { open: t.id === 'emergency' || !x.n }, h('summary', `All ${st.items.length} phrases`), h('ul', st.items.map(i => S.items.get(i)).map(phrase)))),
     t.quest && scenes(),
     facts.length > 0 && h('section', h('h2', 'Good to know'), h('ul.vfacts', facts.map(([text, key, differs]) => h('li', h('p', text), differs && h('p.vdiff', h('strong', 'This differs by '), differs + '.'), source(key)))), h('p.muted.vfoot', 'This teaches the language and what to expect. It isn\'t legal, tax, immigration or medical advice. Rules and prices change, and yours may be different, so check before you decide anything.')),
     see.length > 0 && h('section', h('h2', 'Goes well with'), h('ul.vsee', see.map(([href, name, kind]) => h('li', h('a', { href }, name, kind && h('small', ' ' + kind))))), moreLinks(t.id)));
@@ -65,7 +65,7 @@ function pathPage(page, k) {
 export function abroadPage(page, a, b) { page.classList.add('abroad'); setTimeout(keepEmergencies, 1500); const t = topic(a); if (a === 'path') pathPage(page, b); else if (t) topicPage(page, t); else browse(page); }
 
 // On the map: one line on the departures board, and the question once, for people who have started.
-export const abroadRow = row => { if (['visit', 'move', 'live'].includes(pathNow())) setTimeout(keepEmergencies, 8000); const k = pathNow(), next = k && pathTopics(k).find(t => !tried(t)); return row(k ? PATHS[k].jp : '旅・暮', next ? next.en : 'Visiting and living in Japan', next ? 'For you' : 'Browse', next ? '#/abroad/' + next.id : '#/abroad'); };
+export const abroadRow = row => { if (['visit', 'move', 'live'].includes(pathNow())) setTimeout(keepEmergencies, 8000); const k = pathNow(), next = k && pathTopics(k).find(t => !tried(t)); return row(k ? PATHS[k].jp : '旅と暮らし', next ? next.en : 'Visiting and living in Japan', next ? 'For you' : 'Browse', next ? '#/abroad/' + next.id : '#/abroad'); };
 export function abroadAsk() { if (pathAsked() || !S.cards.size) return null; const box = pathQuestion({ done: k => { if (k === 'none') box.remove(); else location.hash = '#/abroad/path/' + k; } }); box.classList.add('panel'); return box; }
 // At the top of the two lines these lessons are on.
 export const abroadLine = line => ['VI', 'LV'].includes(line) && h('p.vlinks', h('a.btn', { href: '#/abroad' }, 'Practice, facts and every topic'));

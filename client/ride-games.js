@@ -16,7 +16,7 @@ import { arena } from './games.js';
 
 const untimed = () => { try { return localStorage.getItem('kk-untimed') === '1'; } catch { return false; } };
 const html = (cls, s) => { const el = h('div.' + cls); el.innerHTML = s; return el; };
-const WORDS = { see: ['See how you did', '結果[けっか] を 見[み]る'], next: ['Next', '次[つぎ]へ'], right: ["That's it.", 'そう 、 それ ！'], near: ['Not this time.', 'おしい ！'], late: ['That one went by.', '時間[じかん] です 。'], show: ['Show the words', '文字[もじ] を 見[み]る'], again: ['Play again', 'もう 一度[いちど]'], level: ['Change level', 'レベル を 変[か]える'], back: ['Back to games', '戻[もど]る'], look: ['Worth another look', 'もう 一度[いちど] 見[み]て おこう'] };
+const WORDS = { see: ['See how you did', '結果[けっか] を 見[み]る'], next: ['Next', '次[つぎ]へ'], right: ["That's it.", 'そう 、 それ ！'], near: ['Not this time.', 'おしい ！'], late: ['That one went by.', '時間切[じかんぎ]れ です 。'], show: ['Show the words', '文字[もじ] を 見[み]る'], again: ['Play again', 'もう 一度[いちど]'], level: ['Change level', 'レベル を 変[か]える'], back: ['Back to games', '戻[もど]る'], look: ['Worth another look', 'もう 一度[いちど] 見[み]て おこう'] };
 const tapWord = info => sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), h('p.cue', info.en), sayBtn(info.word));
 const J = (src, tap) => jp(src, { tap: tap === false ? undefined : tapWord, more: t => { const en = wordHelp(t.surface); return en && { word: t.surface, kana: t.kana, en }; } });
 
@@ -60,7 +60,7 @@ function run(id, lv, ja) {
     if (!slow) { const bar = secs.firstChild, tick = () => { if (done) return; left--; bar.style.transform = `scaleX(${Math.max(0, left / game.secs)})`; if (left < 0) choose(null); else clock = g.after(tick, 1000); }; clock = g.after(tick, 1000); }
   };
   const finish = () => {
-    g.quit(); const all = list.length, good = right * 2 >= all, title = h('h1', { tabindex: -1 }, ja ? J(`${all} の うち 、 ${right} 正解[せいかい] ！`, false) : `${right} of ${all}`), seen = new Set(), look = missed.filter(q => { const k = (q.say?.jp || q.read?.ja || q.notice?.[1] || q.good.en); return !seen.has(k) && seen.add(k); });
+    g.quit(); const all = list.length, good = right * 2 >= all, title = h('h1', { tabindex: -1 }, ja ? J(`${all}問[もん] 中[ちゅう] 、 ${right}問[もん] 正解[せいかい] ！`, false) : `${right} of ${all}`), seen = new Set(), look = missed.filter(q => { const k = (q.say?.jp || q.read?.ja || q.notice?.[1] || q.good.en); return !seen.has(k) && seen.add(k); });
     fill($app(), h('main.page.finish.ridedone', mike(right === all ? 'love' : good ? 'cheer' : 'happy', 120), h('p.arrive', { lang: 'ja' }, J(game.jp, false)), title, h('p.lead', ja ? J(good ? 'いい 旅[たび] でした ね 。' : '少[すこ]しずつ 、 慣[な]れて=慣れる いきましょう=いく 。') : right === all ? 'A perfect trip.' : good ? 'You got there, with a little help along the way.' : 'Everyone mixes these up at first. Somebody kind always helps.'),
       look.length ? h('section.panel', h('h2', W('look')), h('ul', look.map(q => h('li', J(q.say?.jp || q.read?.ja || q.notice?.[1] || q.name?.ja || q.sign?.ja || q.cue.ja), h('small', t(q.good)))))) : null,
       h('div.stack', h('button.btn.main.wide', { onclick: () => run(id, lv, ja) }, W('again')), h('button.btn.wide', { onclick: () => start(id) }, W('level')), h('a.btn.wide', { href: '#/games' }, W('back'))))); scrollTo(0, 0); title.focus({ preventScroll: true }); sfx(good ? 'good' : 'tap');

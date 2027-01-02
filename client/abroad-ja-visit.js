@@ -109,7 +109,7 @@ There's a sign by the gate. What is this place for?|門[もん]の そばに こ
 避難所 is read ひなんじょ. It's where people stay after a disaster if they can't go home.|「ひなんじょ」と 読[よ]みます。地震[じしん]や 台風[たいふう]の 後[あと]、家[いえ]に 帰[かえ]れない 人[ひと]が いる 所[ところ]です。
 Staying when you can't go home|家[いえ]に 帰[かえ]れない 時[とき]に 泊[と]まる
 Buying a train ticket|電車[でんしゃ]の 切符[きっぷ]を 買[か]う
-Posting a letter|手紙[てがみ]を 出[だ]す
+Mailing a letter|手紙[てがみ]を 出[だ]す
 Read a warning from the city|市[し]からの 警報[けいほう]を 読[よ]む
 Read an evacuation message and left in time|避難[ひなん]の お知[し]らせを 読[よ]んで、早[はや]めに 逃[に]げた
 Your phone buzzes. It's a message from the city about the rain.|スマホが 鳴[な]りました。雨[あめ]に ついて、市[し]からの お知[し]らせです。
@@ -174,7 +174,7 @@ You went up without waiting to see the water. That's exactly right.|海[うみ]�
 Where should you go?|どこへ 逃[に]げますか。
 高い means both high and expensive. Here it means high ground.|「高[たか]い」は 値段[ねだん]にも 場所[ばしょ]にも 使[つか]います。ここでは 山[やま]や 丘[おか]の ような 場所[ばしょ]です。
 Put these in order.|順番[じゅんばん]に 並[なら]べて ください。
-Waves come again and again, and later ones can be higher. Stay put until the warning is lifted.|津波[つなみ]は 何回[なんかい]も 来[き]ます。後[あと]の ほうが 高[たか]い ことも あります。警報[けいほう]が 終[お]わるまで、そこに いて ください。
+Waves come again and again, and later ones can be higher. Stay put until the warning is lifted.|津波[つなみ]は 何回[なんかい]も 来[き]ます。後[あと]の ほうが 高[たか]い ことも あります。警報[けいほう]が 解除[かいじょ]されるまで、そこに いて ください。
 Food you can't eat|食[た]べられない もの
 Say it clearly, check it twice, and enjoy your dinner.|はっきり 言[い]って、もう 一度[いちど] 確[たし]かめて、おいしく 食[た]べましょう。
 Order with an allergy|アレルギーを 伝[つた]えて 注文[ちゅうもん]する
@@ -245,8 +245,9 @@ Found dinner with no meat or fish|肉[にく]も 魚[さかな]も ない 夕食
 You don't eat meat or fish. The vegetable udon looks promising.|あなたは 肉[にく]も 魚[さかな]も 食[た]べません。野菜[やさい]の うどんが よさそうです。
 The owner made you a bowl with kelp stock. It was lovely.|お店[みせ]の 人[ひと]が、昆布[こんぶ]だしで 作[つく]って くれました。とても おいしかったです。
 Say what you don't eat.|食[た]べない ものを 言[い]って ください。
-も … も with a negative means neither.|「〜も 〜も」の 後[あと]に「ません」が 来[く]ると、両方[りょうほう] 違[ちが]うと いう 意味[いみ]です。
+も … も with a negative means neither.|「〜も 〜も」の 後[あと]に「ません」が 来[く]ると、どちらも しないと いう 意味[いみ]です。
 It looks vegetarian. What should you check?|野菜[やさい]だけに 見[み]えます。何[なに]を 確[たし]かめますか。
+Good to ask. Ask about sake and mirin too.|それも 大事[だいじ]です。お酒[さけ]と みりんの ことも 聞[き]きましょう。
 Good to know, but the hidden fish is usually in the stock.|それも 大事[だいじ]ですが、魚[さかな]は だしに 入[はい]って いる ことが 多[おお]いです。
 That sounds great.|とても いいですね。お願[ねが]いしましょう。
 で marks what something is made with.|「で」は、何[なに]を 使[つか]って 作[つく]るかを 言[い]う 時[とき]に 使[つか]います。
@@ -330,7 +331,7 @@ Right floor, right door, right key. You were asleep before your shoes were off.|
 You're Alex Smith. Say your name.|あなたは アレックス・スミスです。名前[なまえ]を 言[い]って ください。
 Your name, then です. That's all it takes. ホテル is hotel, and ベッド is bed.|名前[なまえ]の 後[あと]に「です」を 言[い]います。それだけで いいです。「ホテル」は 泊[と]まる 所[ところ]、「ベッド」は 寝[ね]る 所[ところ]です。
 They hand you a key and say the room number. Type it.|かぎを もらいました。部屋[へや]の 番号[ばんごう]を 聞[き]いて、入[い]れて ください。
-It was 503. ごひゃく is five hundred, and さん is three. ごうしつ comes after a room number.|503 です。「ごひゃく」と「さん」で「ごひゃくさん」です。部屋[へや]の 番号[ばんごう]の 後[あと]に「ごうしつ」を つけます。
+It was 503, said one number at a time: ごー, まる, さん. まる is a circle, so it means zero. Some desks say ごひゃくさんごうしつ.|503 です。「ごー」「まる」「さん」と、数字[すうじ]を 一[ひと]つずつ 言[い]います。「まる」は 0 の ことです。「ごひゃくさんごうしつ」と 言[い]う ホテルも あります。
 You'd like a hot bath first. Which floor is it on?|先[さき]に 温[あたた]かい お湯[ゆ]に 入[はい]りたいです。何階[なんかい]ですか。
 お風呂 is read おふろ: bath. F means floor.|「お風呂[ふろ]」は「おふろ」と 読[よ]みます。体[からだ]を 洗[あら]って、お湯[ゆ]に 入[はい]る 所[ところ]です。「Ｆ」は 階[かい]の ことです。
 Floor 2|二階[にかい]
@@ -345,7 +346,7 @@ Read the notice in your room|部屋[へや]の お知[し]らせを 読[よ]む
 Read the card on the hotel desk|ホテルの 机[つくえ]の カードを 読[よ]んだ
 There's a card on the desk in your hotel room.|ホテルの 部屋[へや]の 机[つくえ]に、カードが 置[お]いて あります。
 The bath closes for cleaning at ten. It's nine fifteen. Go, go, go.|お風呂[ふろ]は 十時[じゅうじ]に 閉[し]まります。今[いま]、九時[くじ] 十五分[じゅうごふん]です。さあ、急[いそ]いで！
-You're off out for the day. What should you do with your key?|今日[きょう]は 一日[いちにち] 出[で]かけます。鍵[かぎ]は どう しますか。
+You're going out for the day. What should you do with your key?|今日[きょう]は 一日[いちにち] 出[で]かけます。鍵[かぎ]は どう しますか。
 お預けください asks you to leave something with them.|「お預[あず]けください」は、「私[わたし]たちに 渡[わた]して ください」と いう お願[ねが]いです。
 Leave it at the front desk|フロントに 渡[わた]す
 Take it with you|持[も]って 出[で]かける
@@ -360,7 +361,7 @@ Found the right clause in a hotel's terms|ホテルの 約款[やっかん]か�
 You missed a night at a hotel because a storm stopped every train. Before you write to them, you read their terms. Every hotel has its own, and these are made up.|嵐[あらし]で 電車[でんしゃ]が 全部[ぜんぶ] 止[と]まり、予約[よやく]した ホテルに 泊[と]まれませんでした。連絡[れんらく]する 前[まえ]に、ホテルの 約款[やっかん]を 読[よ]みます。約款[やっかん]は ホテルに よって 違[ちが]います。これは 架空[かくう]の ものです。
 You've never been so fond of a clause. You booked the same hotel again for spring.|条文[じょうぶん]が こんなに 好[す]きに なったのは 初[はじ]めてです。春[はる]に また 同[おな]じ ホテルを 予約[よやく]しました。
 The storm stopped your train, and you can prove it. What do you owe?|嵐[あらし]で 電車[でんしゃ]が 止[と]まり、その 証明[しょうめい]も あります。いくら 払[はら]いますか。
-責めに帰さない事由 is a cause that isn't your fault. 前二条の規定にかかわらず puts Article 7 above 5 and 6.|「責[せ]めに 帰[き]さない 事由[じゆう]」は、本人[ほんにん]の せいでは ない 理由[りゆう]の ことです。「前二条[ぜんにじょう]の 規定[きてい]に かかわらず」と あるので、第五条[だいごじょう]や 第六条[だいろくじょう]より 第七条[だいななじょう]が 優先[ゆうせん]されます。
+責めに帰することのできない事由 is a cause that can't be blamed on the guest. 前二条の規定にかかわらず puts Article 7 above 5 and 6.|「責[せ]めに 帰[き]する ことの できない 事由[じゆう]」は、本人[ほんにん]の せいでは ない 理由[りゆう]の ことです。「前二条[ぜんにじょう]の 規定[きてい]に かかわらず」と あるので、第五条[だいごじょう]や 第六条[だいろくじょう]より 第七条[だいななじょう]が 優先[ゆうせん]されます。
 No charge at all|払[はら]わなくて いい
 20% of the room price|宿泊料金[しゅくはくりょうきん]の ２０％
 80% of the room price|宿泊料金[しゅくはくりょうきん]の ８０％

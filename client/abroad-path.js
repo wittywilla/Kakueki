@@ -8,7 +8,7 @@ export const PATHS = {
     parts: [['Before you go', ['emergency', 'understand', 'home', 'status']], ['Your first two weeks', ['cityhall', 'insurance', 'phone', 'bank']], ['Settling in', ['movein', 'neighbours', 'clinic', 'disaster']]] },
   live: { jp: '暮らし', name: 'Already living there', about: 'The next step from getting by', title: 'Feeling at home', lead: 'For things that come up once you\'ve settled in.',
     parts: [['Work and money', ['work', 'contract', 'atwork', 'tax']], ['Looking after yourself', ['clinic', 'talk', 'rights', 'fairness']], ['Everything else', ['licence', 'school', 'pets', 'leaving']]] },
-  joy: { jp: '好き', name: 'Just for the joy of it', about: 'No plans, just curious', title: 'A taste of Japan from home', lead: 'Little scenes that are fun even if you never pack a bag.',
+  joy: { jp: '楽しみ', name: 'Just for the joy of it', about: 'No plans, just curious', title: 'A taste of Japan from home', lead: 'Little scenes that are fun even if you never pack a bag.',
     parts: [['Try one', ['inn', 'food', 'sights', 'manners', 'shopping']]] },
 };
 export const pathNow = () => (Object.hasOwn(PATHS, setting('path') || '') ? setting('path') : null);
