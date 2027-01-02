@@ -1,16 +1,18 @@
+import AVFoundation
+import PhotosUI
 import UIKit
 import WebKit
 
-/// Kakueki itself, from inside the app or from the person's own server. A server's page can't ask the app for anything except to change server. The one inside can also save a file.
-final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler, UIDocumentPickerDelegate {
-    private let server: Server
+/// Kakueki itself, from inside the app or from the person's own server. A server's page can ask to change server, and for what Device.swift allows. The one inside can also save a file and join a server.
+final class StationViewController: UIViewController, WKNavigationDelegate, WKUIDelegate, WKDownloadDelegate, WKScriptMessageHandler, WKScriptMessageHandlerWithReply, UIDocumentPickerDelegate, PHPickerViewControllerDelegate {
+    private let server: Server, device: Device
     private var web: WKWebView!, colour: NSKeyValueObservation?
     private let train = UIImageView(image: UIImage(named: "Train")), spinner = UIActivityIndicatorView(style: .medium)
     private lazy var kept = KeptPages(server: server)
     private var offline = false, files: [ObjectIdentifier: URL] = [:], choosing: CheckedContinuation<[URL]?, Never>?
     static let saver = "kakuekiFiles", version = Bundle.main.infoDictionary?["CFBundleShortVersionString"] as? String ?? "0"
 
-    init(server: Server) { self.server = server; super.init(nibName: nil, bundle: nil) }
+    init(server: Server) { self.server = server; device = Device(server: server); super.init(nibName: nil, bundle: nil) }
     required init?(coder: NSCoder) { fatalError("not used") }
 
     // Kakueki has its own light and dark themes, so the clock follows the page and not the device. Above the demo it's on our own dark bar.
@@ -25,15 +27,17 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         super.viewDidLoad()
         let settings = WKWebViewConfiguration()
         // client/stores.js reads the store, and client/app.js the last part.
-        settings.applicationNameForUserAgent = "Mobile/15E148 KakuekiApp/\(Self.version) (apple) Kakueki\(server.isInside ? "Inside" : "Client")/1"
+        settings.applicationNameForUserAgent = "Mobile/15E148 KakuekiApp/\(Self.version) (apple) Kakueki\(server.isInside ? "Inside" : "Client")/1\(server.isInside ? " KakuekiJoin/1" : "")"
         settings.allowsInlineMediaPlayback = true
         settings.mediaTypesRequiringUserActionForPlayback = []
         if server.isInside {
             settings.setURLSchemeHandler(InsidePages(), forURLScheme: InsidePages.scheme)
             settings.userContentController.add(WeakHandler(self), contentWorld: .page, name: Self.saver)
+            settings.userContentController.addScriptMessageHandler(WeakHandler(self), contentWorld: .page, name: Joining.name)
         } else {
             settings.setURLSchemeHandler(kept, forURLScheme: KeptPages.scheme)
         }
+        if !server.isDemo { device.add(to: settings.userContentController) }
         #if DEBUG
         // For testing without a sound: defaults write app.kakueki quiet -bool YES
         if UserDefaults.standard.bool(forKey: "quiet") {
@@ -117,6 +121,7 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
         train.removeFromSuperview()
         spinner.removeFromSuperview()
         web.isOpaque = true
+        if !server.isInside { device.reached = !offline }
         if !offline, !server.isDemo, !server.isInside { Task { await kept.refresh() } }
     }
 
@@ -128,12 +133,15 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
     private func failed(_ error: Error) {
         let e = error as NSError
         guard e.domain == NSURLErrorDomain, e.code != NSURLErrorCancelled else { return } // a link that opened elsewhere, or a download
-        unreachable(Checker.why(error))
+        // A server at home can be out of reach because iOS isn't letting this app onto the local network. It gives the same reason as for no network at all.
+        let why = Checker.why(error)
+        unreachable(why == "offline" && Server.isHome(server.url.host ?? "") ? "network" : why)
     }
 
     private func unreachable(_ why: String) {
+        if !server.isInside { device.reached = false }
         // Studying goes on from the copy, unless it's the connection itself that can't be trusted.
-        if !offline, !server.isInside, ["offline", "notfound", "refused", "timeout", "asleep"].contains(why), let page = kept.page() {
+        if !offline, !server.isInside, ["offline", "network", "notfound", "refused", "timeout", "asleep"].contains(why), let page = kept.page() {
             offline = true
             web.loadSimulatedRequest(URLRequest(url: server.url), responseHTML: page)
         } else {
@@ -164,10 +172,21 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     // MARK: Files, such as "Export my data" and backups
 
-    // Every file Kakueki asks for is data, so this goes straight to Files. Before iOS 18.4 there's a menu first, with photos and the camera in it too.
+    // Data comes from Files, and a picture for a report from Photos, which needs no permission. Before iOS 18.4 there's a menu first, with files, photos and the camera in it.
+    // iOS doesn't say which kind a page wants, but only the report has a place for pictures.
+    static let wantsPicture = "!!document.querySelector('input[type=file][accept^=\"image/\"]')"
     @available(iOS 18.4, *)
     func webView(_ webView: WKWebView, runOpenPanelWith parameters: WKOpenPanelParameters, initiatedByFrame frame: WKFrameInfo) async -> [URL]? {
         chose(nil)
+        if (try? await webView.evaluateJavaScript(Self.wantsPicture)) as? Bool == true {
+            var wanted = PHPickerConfiguration()
+            wanted.filter = .images
+            wanted.preferredAssetRepresentationMode = .compatible
+            let photos = PHPickerViewController(configuration: wanted)
+            photos.delegate = self
+            photos.isModalInPresentation = true // so it always ends with an answer
+            return await withCheckedContinuation { choosing = $0; present(photos, animated: true) }
+        }
         let picker = UIDocumentPickerViewController(forOpeningContentTypes: [.item], asCopy: true)
         picker.allowsMultipleSelection = parameters.allowsMultipleSelection
         picker.delegate = self
@@ -176,6 +195,15 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 
     func documentPicker(_ controller: UIDocumentPickerViewController, didPickDocumentsAt urls: [URL]) { chose(urls) }
     func documentPickerWasCancelled(_ controller: UIDocumentPickerViewController) { chose(nil) }
+    func picker(_ picker: PHPickerViewController, didFinishPicking results: [PHPickerResult]) {
+        picker.dismiss(animated: true)
+        guard let photo = results.first?.itemProvider else { return chose(nil) }
+        photo.loadFileRepresentation(forTypeIdentifier: UTType.image.identifier) { url, _ in
+            // iOS takes its copy away when this ends.
+            let mine = url.flatMap { from -> URL? in let to = Self.place(from.lastPathComponent); return (try? FileManager.default.copyItem(at: from, to: to)).map { to } }
+            DispatchQueue.main.async { self.chose(mine.map { [$0] }) }
+        }
+    }
     private func chose(_ urls: [URL]?) { choosing?.resume(returning: urls); choosing = nil }
 
     // From the page inside the app: { name, text }.
@@ -185,6 +213,21 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
               let ask = message.body as? [String: Any], let name = ask["name"] as? String, let text = ask["text"] as? String else { return }
         let file = Self.place(name)
         do { try text.write(to: file, atomically: true, encoding: .utf8); share(file) } catch { sorry("That didn't save", "Check that this device has some free space and try again.") }
+    }
+
+    // Joining a server, from the same page (client/join.js).
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) async -> (Any?, String?) {
+        let from = message.frameInfo.securityOrigin
+        guard server.isInside, message.frameInfo.isMainFrame, server.owns(scheme: from.protocol, host: from.host, port: from.port), let ask = message.body as? [String: Any] else { return (nil, "not allowed") }
+        switch ask["what"] as? String {
+        case "call":
+            let answer = await Joining.carry(ask)
+            if let there = (ask["url"] as? String).flatMap({ Server($0) }), Server.isHome(there.url.host ?? "") { device.reached = answer["status"] != nil }
+            return (answer, nil)
+        case "can": return (["camera": AVCaptureDevice.default(for: .video) != nil], nil)
+        case "scan": return (await ScannerViewController.scan(from: self).map { ["text": $0] } ?? [:], nil)
+        default: return (nil, "unclear")
+        }
     }
 
     /// A new folder for one file. The name can't lead anywhere else.
@@ -230,8 +273,9 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
 }
 
 /// WebKit holds on to its message handlers, so this one doesn't hold on to us.
-private final class WeakHandler: NSObject, WKScriptMessageHandler {
+private final class WeakHandler: NSObject, WKScriptMessageHandler, WKScriptMessageHandlerWithReply {
     weak var target: StationViewController?
     init(_ target: StationViewController) { self.target = target }
     func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) { target?.userContentController(controller, didReceive: message) }
+    func userContentController(_ controller: WKUserContentController, didReceive message: WKScriptMessage) async -> (Any?, String?) { await target?.userContentController(controller, didReceive: message) ?? (nil, "gone") }
 }

@@ -375,7 +375,7 @@
 言う|いう|v5|to say
 教える|おしえる|v1|to teach, tell
 習う|ならう|v5|to learn (from someone)
-覚える|おぼえる|v1|to memorise
+覚える|おぼえる|v1|to memorize
 忘れる|わすれる|v1|to forget
 分かる|わかる|v5|to understand
 知る|しる|v5|to find out, get to know
@@ -403,7 +403,7 @@
 痛い|いたい|adj-i|painful
 死ぬ|しぬ|v5|to die
 疲れる|つかれる|v1|to get tired
-# Clothes and colours|ふく・いろ|fuku, iro
+# Clothes and colors|ふく・いろ|fuku, iro
 服|ふく|n|clothes
 シャツ|シャツ|n|shirt
 セーター|セーター|n|sweater
@@ -419,7 +419,7 @@
 履く|はく|v5|to wear (lower body, shoes)
 かぶる|かぶる|v5|to wear (on head)
 脱ぐ|ぬぐ|v5|to take off (clothes)
-色|いろ|n|colour
+色|いろ|n|color
 白い|しろい|adj-i|white
 黒い|くろい|adj-i|black
 赤い|あかい|adj-i|red

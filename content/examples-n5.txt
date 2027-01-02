@@ -20,7 +20,7 @@
 ! A flat いいえ can sound sharp. To turn something down, people usually say ちょっと… or 大丈夫です.
 @ こんにちは|こんにちは
 - {こんにちは} 。 今日[きょう] は 暑[あつ]い です ね 。|Hello. It's hot today, isn't it?
-! The last letter is は, though you say "wa". It's for neighbours, teachers and people you don't see all the time, not for your own family.
+! The last letter is は, though you say "wa". It's for neighbors, teachers and people you don't see all the time, not for your own family.
 @ ありがとう|ありがとう
 - プレゼント 、 {ありがとう} 。|Thanks for the present.
 ! Fine with friends and family. To anyone else, say ありがとうございます.
@@ -95,7 +95,7 @@
 @ 椅子|いす
 - この {椅子[いす]} に 座[すわ]って も いい です か 。|Can I sit on this chair?
 @ 電話|でんわ
-- 夜[よる] 、 母[はは] に {電話[でんわ]} します 。|I'll call my mum tonight.
+- 夜[よる] 、 母[はは] に {電話[でんわ]} します 。|I'll call my mom tonight.
 ! The person you ring takes に: 友達に電話する.
 @ 写真|しゃしん
 - すみません 、 {写真[しゃしん]} を 撮[と]って ください 。|Excuse me, could you take a photo?
@@ -191,7 +191,7 @@
 @ 公園|こうえん
 - 日曜日[にちようび] に {公園[こうえん]} で 遊[あそ]びました 。|We played in the park on Sunday.
 @ デパート|デパート
-- 母[はは] と {デパート} で 買[か]い物[もの] を しました 。|I went shopping at a department store with my mum.
+- 母[はは] と {デパート} で 買[か]い物[もの] を しました 。|I went shopping at a department store with my mom.
 @ 映画館|えいがかん
 - 駅[えき] の 前[まえ] に 大[おお]きい {映画館[えいがかん]} が あります 。|There's a big cinema in front of the station.
 @ 交番|こうばん
@@ -383,7 +383,7 @@
 @ 毎年|まいとし
 - {毎年[まいとし]} 、 夏[なつ] に 海[うみ] へ 行[い]きます 。|We go to the seaside every summer.
 @ 誕生日|たんじょうび
-- 明日[あした] は 母[はは] の {誕生日[たんじょうび]} です 。|It's my mum's birthday tomorrow.
+- 明日[あした] は 母[はは] の {誕生日[たんじょうび]} です 。|It's my mom's birthday tomorrow.
 @ 休み|やすみ
 - 明日[あした] は {休[やす]み} です か 。|Are you off tomorrow?
 - 昼[ひる] {休[やす]み} は 一時[いちじ] まで です 。|The lunch break is until one.
@@ -447,7 +447,7 @@
 @ シャワー|シャワー
 - この ホテル の 部屋[へや] に {シャワー} は あります か 。|Is there a shower in the room at this hotel?
 @ 練習|れんしゅう
-- 毎日[まいにち] 、 漢字[かんじ] を {練習[れんしゅう]} します 。|I practise kanji every day.
+- 毎日[まいにち] 、 漢字[かんじ] を {練習[れんしゅう]} します 。|I practice kanji every day.
 # Food and drink
 @ ご飯|ごはん
 - パン より {ご飯[はん]} が 好[す]き です 。|I like rice better than bread.
@@ -644,7 +644,7 @@
 # People and feelings
 @ 好き|すき
 - どんな 音楽[おんがく] が {好[す]き} です か 。|What kind of music do you like?
-- {好[す]き}な 食[た]べ物[もの] は ラーメン です 。|My favourite food is ramen.
+- {好[す]き}な 食[た]べ物[もの] は ラーメン です 。|My favorite food is ramen.
 ! What you like takes が, not を. And 好きです said to a person usually means you're in love with them.
 @ 嫌い|きらい
 - 弟[おとうと] は 野菜[やさい] が {嫌[きら]い} です 。|My little brother hates vegetables.
@@ -652,7 +652,7 @@
 @ 大好き|だいすき
 - 妹[いもうと] は 甘[あま]い 物[もの] が {大好[だいす]き} です 。|My little sister loves sweet things.
 @ 上手|じょうず
-- 母[はは] は 歌[うた] が とても {上手[じょうず]} です 。|My mum's a really good singer.
+- 母[はは] は 歌[うた] が とても {上手[じょうず]} です 。|My mom's a really good singer.
 ! Don't say it about yourself. Use 得意 instead, or just say you like doing it.
 @ 下手|へた
 - 絵[え] は {下手[へた]} です が 、 好[す]き です 。|I'm no good at drawing, but I like it.
@@ -709,12 +709,12 @@
 - {父[ちち]} は 銀行[ぎんこう] で 働[はたら]いて います 。|My dad works in a bank.
 ! 父, 母, 兄 and 姉 are for talking about your own family to other people. To their faces, and for other people's families, use お父さん, お母さん and so on.
 @ 母|はは
-- {母[はは]} と よく 電話[でんわ] で 話[はな]します 。|I often talk to my mum on the phone.
+- {母[はは]} と よく 電話[でんわ] で 話[はな]します 。|I often talk to my mom on the phone.
 @ お父さん|おとうさん
 - {お父[とう]さん} は お元気[げんき] です か 。|How's your father?
 - {お父[とう]さん} 、 電話[でんわ] だ よ 。|Dad, phone for you!
 @ お母さん|おかあさん
-- {お母[かあ]さん} 、 今日[きょう] の 晩[ばん]ご飯[はん] は 何[なに] ？|Mum, what's for dinner tonight?
+- {お母[かあ]さん} 、 今日[きょう] の 晩[ばん]ご飯[はん] は 何[なに] ？|Mom, what's for dinner tonight?
 @ 兄|あに
 - {兄[あに]} は 私[わたし] より 三[みっ]つ 上[うえ] です 。|My brother's three years older than me.
 @ 姉|あね
@@ -862,10 +862,10 @@
 ! Written いう but said more like "yuu".
 @ 教える|おしえる
 - メールアドレス を {教[おし]えて} ください 。|Could you give me your email address?
-- 母[はは] は 中学校[ちゅうがっこう] で 英語[えいご] を {教[おし]えて} います 。|My mum teaches English at a junior high school.
+- 母[はは] は 中学校[ちゅうがっこう] で 英語[えいご] を {教[おし]えて} います 。|My mom teaches English at a junior high school.
 ! It covers telling someone a fact they need, as well as teaching.
 @ 習う|ならう
-- 母[はは] に 料理[りょうり] を {習[なら]いました} 。|I learnt to cook from my mum.
+- 母[はは] に 料理[りょうり] を {習[なら]いました} 。|I learnt to cook from my mom.
 ! You need someone to teach you. Studying by yourself is 勉強する.
 @ 覚える|おぼえる
 - 新[あたら]しい 歌[うた] を {覚[おぼ]えました} 。|I've learnt a new song.
@@ -917,7 +917,7 @@
 - もう 少[すこ]し 大[おお]きい {声[こえ]} で お願[ねが]いします 。|Could you speak up a little, please?
 ! A 声 belongs to a person or an animal. The sound of a thing is 音.
 @ 背|せ
-- 母[はは] は {背[せ]} が 低[ひく]い です 。|My mum's short.
+- 母[はは] は {背[せ]} が 低[ひく]い です 。|My mom's short.
 @ 医者|いしゃ
 - 姉[あね] は {医者[いしゃ]} に なりました 。|My older sister became a doctor.
 ! The job is 医者. Talking about your own doctor, say お医者さん, and to their face, 先生.
@@ -937,7 +937,7 @@
 @ 疲れる|つかれる
 - ああ 、 {疲[つか]れました} 。|Oh, I'm worn out.
 ! "I'm tired" is usually the past form, 疲れた, because you've already got that way.
-# Clothes and colours
+# Clothes and colors
 @ 服|ふく
 - 明日[あした] は どんな {服[ふく]} を 着[き]ます か 。|What are you going to wear tomorrow?
 @ シャツ|シャツ
@@ -963,7 +963,7 @@
 - {眼鏡[めがね]} は どこ です か 。 何[なに] も 見[み]えません 。|Where are my glasses? I can't see a thing.
 ! You put them on with かける: 眼鏡をかける.
 @ 着る|きる
-- 母[はは] は 今日[きょう] 、 着物[きもの] を {着[き]て} います 。|My mum's wearing a kimono today.
+- 母[はは] は 今日[きょう] 、 着物[きもの] を {着[き]て} います 。|My mom's wearing a kimono today.
 ! "Wear" depends on where it goes: 着る on the top half or the whole body, 履く from the waist down, かぶる on the head.
 @ 履く|はく
 - この 靴[くつ] を {履[は]いて} みて も いい です か 。|Can I try these shoes on?
@@ -973,7 +973,7 @@
 - 暑[あつ]い から 、 セーター を {脱[ぬ]ぎました} 。|I was hot, so I took my sweater off.
 ! For clothes, shoes and hats. Glasses and watches take はずす.
 @ 色|いろ
-- 何[なに]{色[いろ]} が 好[す]き です か 。|What's your favourite colour?
+- 何[なに]{色[いろ]} が 好[す]き です か 。|What's your favorite color?
 @ 白い|しろい
 - 山[やま] の 上[うえ] は 雪[ゆき] で {白[しろ]い} です 。|The top of the mountain is white with snow.
 @ 黒い|くろい
@@ -984,7 +984,7 @@
 - 今日[きょう] は 空[そら] が {青[あお]い} です ね 。|The sky's so blue today.
 @ 黄色い|きいろい
 - 秋[あき] に 、 この 木[き] は {黄色[きいろ]く} なります 。|This tree turns yellow in autumn.
-! Only six colours have an い-adjective of their own: red, blue, white, black, yellow and brown. The rest need の: 緑の車.
+! Only six colors have an い-adjective of their own: red, blue, white, black, yellow and brown. The rest need の: 緑の車.
 @ 緑|みどり
 - この 町[まち] は {緑[みどり]} が 多[おお]い です 。|There's a lot of greenery in this town.
 @ 茶色|ちゃいろ
@@ -1054,7 +1054,7 @@
 @ 絵|え
 - 弟[おとうと] は 猫[ねこ] の {絵[え]} を かきました 。|My little brother drew a picture of a cat.
 @ ギター|ギター
-- 兄[あに] は 毎晩[まいばん] {ギター} の 練習[れんしゅう] を します 。|My brother practises the guitar every evening.
+- 兄[あに] は 毎晩[まいばん] {ギター} の 練習[れんしゅう] を します 。|My brother practices the guitar every evening.
 @ カメラ|カメラ
 - この {カメラ} で たくさん 写真[しゃしん] を 撮[と]りました 。|I took lots of photos with this camera.
 @ ラジオ|ラジオ
@@ -1092,7 +1092,7 @@
 @ 町|まち
 - この {町[まち]} に は 映画館[えいがかん] が ありません 。|There's no cinema in this town.
 @ 村|むら
-- 母[はは] は 小[ちい]さい {村[むら]} で 生[う]まれました 。|My mum was born in a small village.
+- 母[はは] は 小[ちい]さい {村[むら]} で 生[う]まれました 。|My mom was born in a small village.
 # Useful verbs
 @ 開ける|あける
 - プレゼント を {開[あ]けて} も いい です か 。|Can I open my present?
@@ -1144,7 +1144,7 @@
 @ 返す|かえす
 - 図書館[としょかん] に 本[ほん] を {返[かえ]します} 。|I'm taking my books back to the library.
 @ あげる|あげる
-- 母[はは] の 誕生日[たんじょうび] に 花[はな] を {あげました} 。|I gave my mum flowers for her birthday.
+- 母[はは] の 誕生日[たんじょうび] に 花[はな] を {あげました} 。|I gave my mom flowers for her birthday.
 ! Never for something given to you. When someone gives you something, it's くれる.
 @ もらう|もらう
 - 先生[せんせい] に 辞書[じしょ] を {もらいました} 。|I got a dictionary from my teacher.
@@ -1412,11 +1412,11 @@
 @ 番|ばん
 - 電車[でんしゃ] は 二[に]{番[ばん]}線[せん] から 出[で]ます 。|The train leaves from platform two.
 @ キロ|キロ
-- 駅[えき] まで 二[に]{キロ} あります 。|It's two kilometres to the station.
+- 駅[えき] まで 二[に]{キロ} あります 。|It's two kilometers to the station.
 @ グラム|グラム
 - 豚肉[ぶたにく] を 三百[さんびゃく]{グラム} ください 。|Three hundred grams of pork, please.
 @ メートル|メートル
-- 百[ひゃく]{メートル} 先[さき] を 右[みぎ] です 。|It's on the right in a hundred metres.
+- 百[ひゃく]{メートル} 先[さき] を 右[みぎ] です 。|It's on the right in a hundred meters.
 @ 一本|いっぽん
 - すみません 、 水[みず] を {一本[いっぽん]} ください 。|Excuse me, a bottle of water, please.
 ! For anything long and thin: pens, umbrellas, bottles, trees. The sound moves about: いっぽん, にほん, さんぼん.
@@ -1429,7 +1429,7 @@
 @ 一冊|いっさつ
 - 図書館[としょかん] で 本[ほん] を {一冊[いっさつ]} 借[か]りました 。|I borrowed a book from the library.
 @ 一回|いっかい
-- 一週間[いっしゅうかん] に {一回[いっかい]} 、 母[はは] に 電話[でんわ] します 。|I call my mum once a week.
+- 一週間[いっしゅうかん] に {一回[いっかい]} 、 母[はは] に 電話[でんわ] します 。|I call my mom once a week.
 @ 二階|にかい
 - 私[わたし] の 部屋[へや] は {二階[にかい]} です 。|My room's upstairs.
 # Days of the month
@@ -1472,7 +1472,7 @@
 @ 月|つき
 - 今晩[こんばん] は {月[つき]} が 明[あか]るい です ね 。|The moon's so bright this evening.
 @ 年|とし
-- 父[ちち] と 母[はは] は 同[おな]じ {年[とし]} です 。|My mum and dad are the same age.
+- 父[ちち] と 母[はは] は 同[おな]じ {年[とし]} です 。|My mom and dad are the same age.
 ! "The same age" is usually 同い年 (おないどし).
 @ 何曜日|なんようび
 - 今年[ことし] の 誕生日[たんじょうび] は {何曜日[なんようび]} です か 。|What day's your birthday on this year?
@@ -1572,7 +1572,7 @@
 - 今日[きょう] は {早[はや]く} 寝[ね]ます 。|I'm going to bed early tonight.
 # More things to do
 @ できる|できる
-- 母[はは] は 中国語[ちゅうごくご] が {できます} 。|My mum can speak Chinese.
+- 母[はは] は 中国語[ちゅうごくご] が {できます} 。|My mom can speak Chinese.
 - 駅[えき] の 前[まえ] に 新[あたら]しい 店[みせ] が {できました} 。|A new shop has opened in front of the station.
 ! What you can do takes が: 日本語ができる.
 @ くれる|くれる
@@ -1588,7 +1588,7 @@
 - 何[なに] を {頼[たの]みます} か 。|What are you going to order?
 - 兄[あに] に 買[か]い物[もの] を {頼[たの]みました} 。|I asked my brother to do the shopping.
 @ 出かける|でかける
-- 母[はは] は 今[いま] 、 {出[で]かけて} います 。|My mum's out at the moment.
+- 母[はは] は 今[いま] 、 {出[で]かけて} います 。|My mom's out at the moment.
 @ 急ぐ|いそぐ
 - 電車[でんしゃ] が 来[き]ます よ 。 {急[いそ]ぎましょう} 。|The train's coming. Let's hurry!
 @ 勤める|つとめる
@@ -1621,7 +1621,7 @@
 - コート は ここ に {かけて} ください 。|You can hang your coat here.
 @ 差す|さす
 - 雨[あめ] です が 、 誰[だれ] も 傘[かさ] を {差[さ]して} いません 。|It's raining, but nobody's got an umbrella up.
-# Adjectives and colours
+# Adjectives and colors
 @ うるさい|うるさい
 - 隣[となり] の 部屋[へや] は 夜[よる] も {うるさい} です 。|It's noisy next door, even at night.
 ! Shouted on its own, うるさい！ means "shut up!"
@@ -1665,7 +1665,7 @@
 ! 結構です turns something down, and can sound stiff. Before an adjective, 結構 means "pretty": 結構高い.
 @ 黒|くろ
 - 靴[くつ] は {黒[くろ]} に します 。|I'll have the shoes in black.
-! The nouns 黒, 白, 赤 and 青 name the colour. To describe something, use 黒い, 白い, 赤い and 青い.
+! The nouns 黒, 白, 赤 and 青 name the color. To describe something, use 黒い, 白い, 赤い and 青い.
 @ 白|しろ
 - {白[しろ]} と 黒[くろ] の 猫[ねこ] が います 。|There's a black and white cat.
 @ 赤|あか
@@ -1677,7 +1677,7 @@
 - {ピンク} の シャツ を 着[き]た 人[ひと] が 先生[せんせい] です 。|The one in the pink shirt is the teacher.
 # At the café
 @ 食べ物|たべもの
-- 好[す]きな {食[た]べ物[もの]} は 何[なん] です か 。|What's your favourite food?
+- 好[す]きな {食[た]べ物[もの]} は 何[なん] です か 。|What's your favorite food?
 @ 飲み物|のみもの
 - 何[なに] か 冷[つめ]たい {飲[の]み物[もの]} を 買[か]いましょう 。|Let's get something cold to drink.
 @ ケーキ|ケーキ
@@ -1712,7 +1712,7 @@
 - {お湯[ゆ]} が 出[で]ません 。|There's no hot water.
 ! Already hot, so there's no need to add 熱い unless it's too hot.
 @ 寿司|すし
-- お{寿司[すし]} の 中[なか] で 、 何[なに] が 一番[いちばん] 好[す]き です か 。|What's your favourite kind of sushi?
+- お{寿司[すし]} の 中[なか] で 、 何[なに] が 一番[いちばん] 好[す]き です か 。|What's your favorite kind of sushi?
 @ ラーメン|ラーメン
 - 夜[よる] 遅[おそ]く {ラーメン} を 食[た]べました 。|I had ramen late at night.
 @ うどん|うどん
@@ -1806,7 +1806,7 @@
 @ サッカー|サッカー
 - 土曜日[どようび] に 公園[こうえん] で {サッカー} を します 。|We play soccer in the park on Saturdays.
 @ テニス|テニス
-- 母[はは] は 若[わか]い とき 、 {テニス} が 上手[じょうず] でした 。|My mum was good at tennis when she was young.
+- 母[はは] は 若[わか]い とき 、 {テニス} が 上手[じょうず] でした 。|My mom was good at tennis when she was young.
 @ 野球|やきゅう
 - 父[ちち] と {野球[やきゅう]} を 見[み]に 行[い]きました 。|I went to watch a baseball game with my dad.
 @ プレゼント|プレゼント
@@ -1940,4 +1940,4 @@
 @ 連れてくる|つれてくる
 - パーティー に 友達[ともだち] を {連[つ]れてきて} も いい です か 。|Can I bring a friend to the party?
 @ ほか|ほか
-- {ほか} の 色[いろ] は あります か 。|Do you have it in any other colours?
+- {ほか} の 色[いろ] は あります か 。|Do you have it in any other colors?

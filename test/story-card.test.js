@@ -15,8 +15,8 @@ test('stories never show the personal card', () => {
   for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => x.endsWith('.js') && !['card.js', 'app.js', 'ride-play.js', 'ride-rounds.js'].includes(x))) assert.doesNotMatch(file(n), /icCard|NyaPass|ニャパス/, n);
 });
 test('the only thing a story saves is its ending, once, for the reward', () => {
-  const calls = file('scenes.js').match(/\bapi\([^)]*/g); assert.equal(calls.length, 1); assert.match(calls[0], /^api\('scenes', \{ id, ending/);
-  for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => /^life(-.*)?\.js$/.test(x))) assert.doesNotMatch(file(n), /\bapi\(|\bwallet\b/, n);
+  const calls = file('scenes.js').match(/\b(?:api|send)\('[^)]*/g); assert.equal(calls.length, 1); assert.match(calls[0], /^send\('scenes', \{ id, ending/);
+  for (const n of readdirSync(new URL('../client/', import.meta.url)).filter(x => /^life(-.*)?\.js$/.test(x))) assert.doesNotMatch(file(n), /\b(?:api|send)\(|\bwallet\b/, n);
 });
 test('each visit gets a fresh story card, and nothing about it is kept', async () => {
   const src = file('scenes.js'); assert.equal(src.match(/storyCard\(/g).length, 1); assert.match(src, /\n {2}const purse = storyCard\(\{ yen: 5000 \}\)/); // inside the story, never shared between visits

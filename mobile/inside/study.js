@@ -7,12 +7,14 @@ import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
 import { allowed, combine, markOf, nothing, pointsOf, readBackup, settle, some, sum, FORMAT } from './server/carried.js';
 import { addProgress, KEEP, noteOf, readProgress, undoProgress } from './server/progress-file.js';
+import { earned } from '../stamp-rules.js';
+import { combineStamps, copyOf, plainPng, readStamps, renamed } from '../stamp-sync.js';
 import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
 import { rowOf, shape, AT_ONCE, MOST_WATCHED } from '../watched-rules.js';
 const DAY = 86400000;
+const EARNS = new Set(['reviews', 'tap', 'writing', 'scenes', 'journeys']);
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
-
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
 export function createStudy({ course, about, file, store }) {
   const content = { ...course, byId: new Map([...course.items, ...(course.places || []).map(id => ({ id, kind: 'place' }))].map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
@@ -40,15 +42,31 @@ export function createStudy({ course, about, file, store }) {
 
   // A new version of the app may have renamed things. Where both names have a history, the stronger memory stays.
   async function carry(d) {
+    const rename = (a, b) => { for (const r of d.rows('stamps')) if (r.id === a || r.id.startsWith(a + ':')) { const id = b + r.id.slice(a.length); d.drop('stamps', r); if (!d.get('stamps', id)) d.put('stamps', { ...r, id }); } };
     const from = new Set(d.brought); if (from.size) { const marks = n => d.rows(n).map(r => [markOf[n](r), r]), to = id => { const b = moves.get(id); return b && b !== '-' ? b : id; }; d.set('brought', [...new Set([...marks('writing').map(([m, r]) => [m, 'w:' + to(r.item)]), ...marks('journeys').map(([m, r]) => [m, to('j:' + r.id)]), ...marks('scenes').map(([m, r]) => [m, to('s:' + r.id) + ':' + r.ending])].filter(([m, n]) => from.has(m) && (m === n || !/^j:/.test(n) || !d.get('journeys', n.slice(2)))).map(([, n]) => n))]); }
     for (const [a, b] of moves) {
       if (b === '-') continue; const x = a.slice(2), y = b.slice(2), better = (n, from, to, rank) => { if (!from) return; if (!to.was || from[rank] > to.was[rank]) d.put(n, { ...from, ...to.as }); d.drop(n, from); };
-      if (/^j:/.test(a)) better('journeys', d.get('journeys', x), { was: d.get('journeys', y), as: { id: y } });
-      else if (/^s:/.test(a)) for (const r of d.rows('scenes').filter(r => r.id === x)) better('scenes', r, { was: d.get('scenes', y, r.ending), as: { id: y } });
-      else { for (const k of ['recognise', 'produce']) better('cards', d.get('cards', a, k), { was: d.get('cards', b, k), as: { item: b } }, 's'); better('writing', d.get('writing', a), { was: d.get('writing', b), as: { item: b } }, 'stage'); await d.moveAnswers(a, b); }
+      if (/^j:/.test(a)) { better('journeys', d.get('journeys', x), { was: d.get('journeys', y), as: { id: y } }); rename(a, b); }
+      else if (/^s:/.test(a)) for (const r of d.rows('scenes').filter(r => r.id === x)) better('scenes', r, { was: d.get('scenes', y, r.ending), as: { id: y } }); if (/^s:/.test(a)) rename(a, b);
+      else { for (const k of ['recognise', 'produce']) better('cards', d.get('cards', a, k), { was: d.get('cards', b, k), as: { item: b } }, 's'); better('writing', d.get('writing', a), { was: d.get('writing', b), as: { item: b } }, 'stage'); await d.moveAnswers(a, b); const met = d.get('met', a); if (met) { d.drop('met', met); meet(d, b, met.ts); } }
     }
   }
-  const ready = () => started ??= store.write(async d => { if (!d.settings) d.set('settings', { course: course.version }); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); } }).catch(e => { started = null; throw e; }); let started = null;
+  // Stamps work as they do on a server: server/stamps.js and client/stamp-rules.js. Nobody makes their own here, so the only extra ones came in a file.
+  const book = () => pages ??= file('stamps.json').then(({ list, stations }) => ({ list, known: new Map(list.map(s => [s.id, s])), about: { stations, items: course.items } })).catch(e => { pages = null; throw e; }); let pages = null, fresh = [];
+  const meet = (d, item, ts) => { const was = d.get('met', item); if (!was || ts < was.ts) d.put('met', { item, ts }); };
+  const stampUp = (d, b) => {
+    const from = new Set(d.brought), own = n => () => d.rows(n).filter(r => !from.has(markOf[n](r))); // what came from a progress file earns nothing until it's done here
+    const met = d.rows('met'), have = new Map(d.rows('stamps').map(r => [r.id, r.ts])), rows = n => () => d.rows(n), got = earned(b.list, { scenes: own('scenes'), journeys: own('journeys'), exams: rows('exams'), writing: own('writing'), days: () => d.rows('wallet').filter(r => r.key.startsWith('tap:')).map(r => r.key.slice(4)), met: () => new Map(met.map(r => [r.item, r.ts])) }, have, b.about);
+    for (const r of got) d.put('stamps', { ...r, stamp: copyOf(b.known.get(r.id)) }); return got;
+  };
+  // The stamps in a file join the ones that are here, so none goes missing.
+  const takeStamps = (d, b, { stamps, pictures }, mine = d.rows('stamps')) => { for (const r of combineStamps(mine, renamed(stamps, moves))) d.put('stamps', { ...r, stamp: r.stamp || (b.known.has(r.id) ? copyOf(b.known.get(r.id)) : null) }); for (const [id, png] of pictures) d.put('stampPictures', { id, png }); };
+  const stampsIn = (got, b) => readStamps(got.stamps, { known: b.known, redraw: plainPng, fail: () => new Fail(400, 'This file is damaged, so nothing has changed. Try another copy of it.') });
+  const shown = (d, b) => { const rows = d.rows('stamps').sort((x, y) => (x.id < y.id ? -1 : 1)); return { stamps: Object.fromEntries(rows.map(r => [r.id, r.ts])), ownStamps: { server: null, name: '', list: rows.filter(r => !b.known.has(r.id) && r.stamp).map(r => r.stamp), secret: 0 } }; };
+  const ready = () => started ??= book().then(b => store.write(async d => {
+    if (!d.settings) d.set('settings', { course: course.version }); if (d.course !== course.etag) { await carry(d); d.set('course', course.etag); }
+    if (d.count && !d.rows('met').length) for (const r of await d.answers()) meet(d, r.item, r.ts); fresh = stampUp(d, b); // from before the app had stamps like these
+  })).catch(e => { started = null; throw e; }); let started = null;
 
   // Everything here, in the shape carried.js combines.
   const rowsOf = async d => ({ cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), scenes: d.rows('scenes'), watched: d.rows('watched'), writing: d.rows('writing'), wallet: d.rows('wallet'), express: d.rows('express'), exams: d.rows('exams'), brought: d.brought });
@@ -59,20 +77,23 @@ export function createStudy({ course, about, file, store }) {
     async join(d) { const kept = await d.kept(); return { join: 1, name: '', version: about.version, mine: sum(await rowsOf(d)), kept: kept.map(({ id, ts, how }) => ({ id, ts, how })) }; },
     async 'join/kept'(d, _, url) { const k = (await d.kept()).find(k => k.id === url.searchParams.get('id')); if (!k) throw new Fail(404, 'That backup is gone.'); return k.file; },
     async state(d) {
-      const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
+      const b = await book(), newStamps = fresh.splice(0), now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
         now, user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
-        reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), watched: shape(d.rows('watched')), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), courseError: null,
+        reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), watched: shape(d.rows('watched')), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), courseError: null, ...shown(d, b), ...(newStamps.length && { newStamps }),
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
         exams: d.rows('exams').sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo,
       };
     },
     // The same file a server gives, plus the wallet, which here has no other copy.
     async export(d) {
-      return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), watched: d.rows('watched').sort((a, b) => (a.id + ' ' + a.what < b.id + ' ' + b.what ? -1 : 1)), writing: d.rows('writing'), express: d.rows('express'), wallet: d.rows('wallet'), ...(d.brought.length && { brought: d.brought }) };
+      const b = await book();
+      return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), watched: d.rows('watched').sort((a, b) => (a.id + ' ' + a.what < b.id + ' ' + b.what ? -1 : 1)), writing: d.rows('writing'), express: d.rows('express'), stamps: d.rows('stamps').map(({ id, ts, stamp }) => ({ id, ts, ...(!b.known.has(id) && stamp && { stamp }) })), stampPictures: Object.fromEntries(d.rows('stampPictures').map(p => [p.id, p.png])), wallet: d.rows('wallet'), ...(d.brought.length && { brought: d.brought }) };
     },
+    async stamps(d) { return shown(d, await book()); },
   };
   const writes = {
+    'stamps/picture': (d, body) => { const p = d.get('stampPictures', String(body.id || '')); if (!p) throw new Fail(404, 'That picture is gone.'); return p; },
     async reviews(d, body) {
       if (!Array.isArray(body.reviews) || body.reviews.length > 2000) throw new Fail(400, 'Expected a list of reviews.');
       const target = Math.min(0.97, Math.max(0.75, +d.settings.retention || 0.9)), now = Date.now(), out = new Map();
@@ -82,7 +103,7 @@ export function createStudy({ course, about, file, store }) {
         if (await d.answered(r.id)) continue; // already saved
         const card = d.get('cards', item, r.skill); let ts = Math.min(now, Number.isFinite(r.ts) ? r.ts : now); if (card) ts = Math.max(ts, card.last);
         const next = { item, skill: r.skill, ...review(card, r.rating, ts, target) };
-        d.put('reviews', { id: r.id, item, skill: r.skill, rating: r.rating, ts, gap: card ? (ts - card.last) / DAY : null, source: String(r.source || '').slice(0, 20) }); d.put('cards', next); out.set(item + r.skill, next);
+        d.put('reviews', { id: r.id, item, skill: r.skill, rating: r.rating, ts, gap: card ? (ts - card.last) / DAY : null, source: String(r.source || '').slice(0, 20) }); d.put('cards', next); meet(d, item, ts); out.set(item + r.skill, next);
       }
       if (out.size && goodDay(body.day) && typeof body.zone === 'number' && Math.abs(body.zone) <= 900) {
         const start = Date.parse(body.day + 'T00:00:00Z') + body.zone * 60000; tapIn(d, body.day); if (await d.between(start, start + DAY) >= GOAL) credit(d, 'goal:' + body.day, GOAL_POINTS);
@@ -129,18 +150,20 @@ export function createStudy({ course, about, file, store }) {
       const worn = {}; d.clear(); for (const [n, rows] of Object.entries(got.rows)) for (const r of rows) d.put(n, r); d.set('brought', got.brought);
       if (!got.wallet) { for (const day of got.days) credit(d, 'tap:' + day, EARN.tap); for (const day of got.goals) credit(d, 'goal:' + day, GOAL_POINTS); for (const r of got.rows.scenes) if (r.id !== 'express') credit(d, `scene:${r.id}:${r.ending}`, EARN.ending); for (const r of got.rows.express) TIERS.slice(0, r.tier + 1).forEach(t => credit(d, `express:${r.scope}:${t.id}`, t.points * (r.scope.startsWith('line:') ? LINE_TIMES : 1))); rewards(d); }
       const { owned } = wallet(d); for (const x of SHOP) if (got.settings[x.type] === x.id && (x.price === 0 || owned.includes(x.id))) worn[x.type] = x.id;
-      d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); await carry(d); d.set('course', course.etag); return { ok: true };
+      d.set('settings', { course: course.version, ...Object.fromEntries(allowed(got.settings)), ...worn }); await carry(d); d.set('course', course.etag); const b = await book();
+      for (const r of got.rows.reviews) meet(d, moves.get(r.item) ?? r.item, r.ts); takeStamps(d, b, got.book); fresh = stampUp(d, b); return { ok: true };
     },
   };
   // Bringing progress back from a server. The same rules as the server's own POST /api/join, and a copy of what was here stays too.
   async function bring(body) {
-    const { id, how } = body, got = readBackup(body.file, m => new Fail(400, m)); if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how)) throw new Fail(400, 'Something was missing from that. Nothing has changed.'); await ready();
+    const { id, how } = body, got = readBackup(body.file, m => new Fail(400, m)); if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace'].includes(how)) throw new Fail(400, 'Something was missing from that. Nothing has changed.'); const b = await book(), came = stampsIn(got, b); await ready();
     return store.write(async d => {
       const kept = await d.kept(); if (kept.some(k => k.id === id)) return { ok: true, mine: sum(await rowsOf(d)), again: true };
       const was = await rowsOf(d), from = how === 'replace' ? nothing() : was, rows = combine(from, got, { moves });
-      if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); if (how === 'replace') d.clear();
+      if (some(was)) d.keep([{ id, ts: Date.now(), how, file: await reads.export(d) }, ...kept].slice(0, 3)); const stuck = d.rows('stamps'), art = d.rows('stampPictures'); if (how === 'replace') { d.clear(); for (const p of art) d.put('stampPictures', p); }
       for (const [n, list] of Object.entries(rows)) { if (n === 'brought') continue; const had = new Set(from[n]); for (const r of list) if (!had.has(r)) d.put(n, r); } d.set('brought', rows.brought);
-      d.set('settings', settle(d.settings, got.settings, rows.wallet, how === 'replace')); return { ok: true, mine: sum(rows) };
+      d.set('settings', settle(d.settings, got.settings, rows.wallet, how === 'replace'));
+      for (const r of rows.reviews) meet(d, r.item, r.ts); takeStamps(d, b, came, stuck); fresh.push(...stampUp(d, b)); return { ok: true, mine: sum(rows) }; // stamps stay, whichever progress was chosen
     });
   }
   // A progress file, by the server's own rules: server/PROGRESS-FILE.md.
@@ -167,20 +190,20 @@ export function createStudy({ course, about, file, store }) {
     'GET exam': async (_, url) => ({ questions: (await questions(url.searchParams.get('level'))).map(strip) }),
     async 'POST exam'(body) {
       const qs = await questions(body.level), ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = qs.filter(x => ids.has(x.id)); if (!picked.length) throw new Fail(400, 'No questions were submitted.'); await ready();
-      const result = grade(body.level, picked, body.answers || {}); await store.write(d => d.put('exams', { id: d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: { ...result, detail: result.detail.map(({ explain, ...x }) => x) } })); return result;
+      const result = grade(body.level, picked, body.answers || {}); const b = await book(); let newStamps; await store.write(d => { d.put('exams', { id: d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: { ...result, detail: result.detail.map(({ explain, ...x }) => x) } }); newStamps = stampUp(d, b); }); return { ...result, ...(newStamps.length && { newStamps }) };
     },
     async 'POST express/start'(body) { const c = await full(); await ready(); return store.write(d => express.start(raceOf(d), body, c, Date.now(), Fail)); },
-    async 'POST express/finish'(body) { const c = await full(); await ready(); return store.write(d => ({ ...express.finish(raceOf(d), body, c, Date.now(), Fail), wallet: wallet(d), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))) })); },
+    async 'POST express/finish'(body) { const c = await full(), b = await book(); await ready(); return store.write(d => { const done = express.finish(raceOf(d), body, c, Date.now(), Fail), newStamps = stampUp(d, b); return { ...done, wallet: wallet(d), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), ...(newStamps.length && { newStamps }) }; }); },
     'GET express/board': () => ({ joined: false, rows: [] }), // there's only one person here
     // check: only say what's in the file.
     async 'POST restore'(body) {
       const got = readBackup(body.file, m => new Fail(400, m)), { cards, reviews } = got.rows; if (body.check) return { words: cards.filter(c => c.skill === 'recognise').length, answers: reviews.length, exported: got.exported, server: !got.wallet };
-      await ready(); return store.write(d => writes.restore(d, null, null, got));
+      got.book = stampsIn(got, await book()); await ready(); return store.write(d => writes.restore(d, null, null, got));
     },
   };
   return async function answer(method, name, body, url) {
     const key = `${method} ${name}`; if (Object.hasOwn(fixed, key)) return fixed[key](body, url);
     const set = method === 'GET' ? reads : method === 'POST' ? writes : {}; if (!Object.hasOwn(set, name)) throw new Fail(404, 'Not found.');
-    await ready(); return (set === reads ? store.read : store.write)(d => set[name](d, body, url));
+    await ready(); const b = EARNS.has(name) && await book(); return (set === reads ? store.read : store.write)(async d => { const out = await set[name](d, body, url), newStamps = set === writes && b ? stampUp(d, b) : []; return newStamps.length ? { ...out, newStamps } : out; });
   };
 }

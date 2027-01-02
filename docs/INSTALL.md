@@ -12,7 +12,7 @@
 |---|---|---|---|---|
 | **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
 | **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
-| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small app for any device, if you have a server |
 | **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
 
 To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
@@ -165,6 +165,7 @@ Find the server computer's address with `ipconfig getifaddr en0` (macOS), `ipcon
 You can use any of these with your server:
 
 - **Kakueki on a computer:** [connect it from the menu](DESKTOP.md#5-connect-to-a-kakueki-server).
+- **Kakueki Lite on a computer:** open it and type your server's address.
 - **Kakueki or Kakueki Lite on a phone or tablet:** [connect it with a code or an address](MOBILE.md#connect-to-a-server).
 - **A browser:** follow the steps below to install the server's own web page as an app.
 

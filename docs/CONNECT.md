@@ -212,7 +212,7 @@ A new NetBird network lets all of your devices reach each other. You can narrow 
 
 1. **[Create a network](https://docs.zerotier.com/start/)** in ZeroTier Central and copy its Network ID.
 2. **[Install ZeroTier](https://www.zerotier.com/download/)** on the server computer and each device, and join with that ID.
-3. **Let them in.** In Central, open the network's **Member Devices** and authorize each one. Check that you recognise it first.
+3. **Let them in.** In Central, open the network's **Member Devices** and authorize each one. Check that you recognize it first.
 4. **Add https.** Follow [Https at home](#https-at-home), and add the server computer's ZeroTier address to the first line of the `Caddyfile`.
 5. **Open it** on each device, at `https://` followed by the ZeroTier address.
 
