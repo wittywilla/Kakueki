@@ -112,8 +112,8 @@ takumi 256 happy wear=knit feet=slippers
 - near | 水[みず] で 作[つく]ります=作る 。 | (You) {作ります make} (it) {で with} {水 water}. | 水[みず] ？ ！ だめ 、 だめ 。 下[した] は 、 もも さん の 部屋[へや] です 。 | {水 Water}?! {だめ No}, {だめ#2 no}. {下 Below} {です is} {もも+さん+の Momo's} {部屋 room}.
 &= before
 [xn5ropen mid] On Monday night, somebody screamed in Room 405. Otowa opened the door with a shoe on each hand.
-takumi 226 happy wear=knit up,up hold=xn5rshoe,l,130;xn5rshoe,r,130
-momo 76 shock wear=pajamas
+takumi 222 happy wear=knit hold,hold hold=xn5rshoe,l,110;xn5rshoe,r,110
+momo 52 shock wear=pajamas
 音羽> … 仕事[しごと] です 。 | ...(It) {です is} (my) {仕事 job}.
 &= good | いい 雨[あめ] | Good Rain | で after a thing says what you use: 豆で作ります, "make it with beans". を says what you make: 雨を作ります.
 ^ 「 豆[まめ] で 、 雨[あめ] を 作[つく]ります 」 。 「 で 」 は 、 使[つか]う 物[もの] の 後[あと] です 。

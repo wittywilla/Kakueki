@@ -4,3 +4,10 @@
 @ watch in order
 @ season 1 8 | 馬[うま] が います | There's a Horse
 @ about A horse at midnight. Rain on a clear night. Ten people running, and one name on the door. Everybody in the building knows who lives in Room 405, and everybody's wrong.
+
+## the-cat-who-took-the-bus | N5 | バス に 乗[の]った 猫[ねこ] | The Cat Who Took the Bus
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-cat-who-took-the-bus
+@ watch in order
+@ season 1 8 | 右回[みぎまわ]り | Around to the Right
+@ about Every morning, a small orange cat gets on the Number 3 bus, and every day she gets off somewhere new. Chinatsu drives the bus, and she's never late. But she has started to write things down.

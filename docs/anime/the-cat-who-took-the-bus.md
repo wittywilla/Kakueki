@@ -50,3 +50,12 @@ Watch: in order
 - **How they talk:** Chinatsu says です and ます to passengers and to Sara. Sara does the same with her, a little more loosely. Kiku talks plainly to everybody. Sota is polite, and short.
 
 **Grammar of this step:** は〜が (猫は、耳がいい), どちらが, んです. Everything before it may be used too.
+- **In ep. 4,** Sara's bus is at the sea at 10:18, and Chinatsu's at 10:20. Sara waits two minutes for her, and both wait one more. The next bus is ten minutes behind, so nobody is left standing.
+
+**Lines nobody has checked yet** (no native speaker has read this):
+
+- 「バスは、どこですか」 for a cat: a man would more likely call her 「うちのバス」 once he notices the confusion. He never does, and that's the joke.
+- 「左回りのほうが、二分早いです」, for arriving earlier and not for being faster (速い).
+- 「大きい声、出た」, Sota to himself.
+- 「引っ越しの日、一緒に行きたかったんだ」, Matsumoto to his cat.
+- 「二人で、帰るんです」, for a man and a cat. It's meant warmly.

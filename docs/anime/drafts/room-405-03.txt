@@ -166,15 +166,15 @@ momo 284 puzzled wear=pajamas
 * wait .8
 * sound door-open
 [xn5ropen mid] The door is open. Otowa stands in the light with both hands up, and there's a shoe on each of them. He has a friendly face.
-takumi 226 happy wear=knit up,up hold=xn5rshoe,l,130;xn5rshoe,r,130
-momo 76 shock wear=pajamas
+takumi 222 happy wear=knit hold,hold hold=xn5rshoe,l,110;xn5rshoe,r,110
+momo 52 shock wear=pajamas
 * wait .5
 音羽> … はい 。 こんばんは 。 | ...{はい Yes}? {こんばんは Good evening}.
 * wait .6
 もも> … 靴[くつ] が 、 手[て] に ！ | ...{靴 Shoes} {に on} (your) {手 hands}!
 [xn5ropen wide] Everybody stares at Otowa. He looks at each of them, and then at his shoes.
-takumi 268 puzzled wear=knit up,up hold=xn5rshoe,l,110;xn5rshoe,r,110
-momo 204 puzzled wear=pajamas
+takumi 286 puzzled wear=knit hold,hold hold=xn5rshoe,l,100;xn5rshoe,r,100
+momo 200 puzzled wear=pajamas
 shigeru 158 sweat wear=sweats
 botan 104 shock
 tsubasa 40 puzzled hold,hold hold=box,both,70
