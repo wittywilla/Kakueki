@@ -47,6 +47,15 @@ A baker leaves for work at half past three in the morning, as a night guard come
 - At the front door people wear shoes, and inside they wear slippers.
 - From the end of episode 2, they know Aoi's name.
 
+- Aoi wears odd socks, one yellow and one blue. Outside their room, they're always under a violet blanket.
+- Aoi cooks the curry (ep. 3), and it's too hot for Tsutomu. After that, a sign keeps 5:00 to 5:30 free for Aoi in the good ending only, so later episodes don't mention it.
+- Episode 4 is about a week after episode 3. Aoi makes their first telephone call, to the bakery. All they manage to say first is あの.
+- At the end of episode 4, Yamada remembers the small voice: Aoi used to come to the bakery for chocolate bread.
+- Natsumi's voice is O.
+
 **Lines nobody has checked yet** (no native speaker has read these)
 
 - Ep. 1: なつみさんを食べました as the funny near miss. 二人です for "two people live there". いつも、おいしいです on the note.
+- Ep. 2: お化けがいません as the funny near miss for お化けじゃありません. 三時を起きます as the near miss for 三時に. ここに、何年いますか for "how long have you lived here?" (kept to step 5 words; 住んでいます would be usual). どこにも、行きませんね.
+- Ep. 3: つくえですか, about a person who said あります. 明日も、見ますか on the note. あおいさんの時間です. 見ませんね？ as a stern "no peeking". きょうは、やすみですね on the note.
+- Ep. 4: 読みませんね, said about somebody asleep. 熱は、ありますか and とても、高いです. なつみさんが、帰ります for "she's on her way home". 小さい声. だめです！見ません！ for "don't look!" (見ないで isn't taught yet at this step).

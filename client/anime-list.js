@@ -22,4 +22,8 @@ export const ANIME = [
   { id: 'a-half-past-three-2', level: 'N5', series: 'half-past-three', showJa: '三時半[さんじはん] の 玄関[げんかん]', show: 'Half Past Three', n: 2, title: '三[みっ]つ目[め] の ドア', en: 'The Third Door', mins: 4, file: 'half-past-three-02.txt', star: ['clerk', 'mei'], bg: 'xn5dining' },
   { id: 'a-half-past-three-3', level: 'N5', series: 'half-past-three', showJa: '三時半[さんじはん] の 玄関[げんかん]', show: 'Half Past Three', n: 3, title: 'だれ も いない 三十分[さんじゅっぷん]', en: 'The Empty Half Hour', mins: 4, file: 'half-past-three-03.txt', star: ['mei', 'clerk'], bg: 'xn5dining' },
   { id: 'a-half-past-three-4', level: 'N5', series: 'half-past-three', showJa: '三時半[さんじはん] の 玄関[げんかん]', show: 'Half Past Three', n: 4, title: '三十八度五分[さんじゅうはちどごぶ]', en: 'Thirty-Eight Point Five', mins: 4, file: 'half-past-three-04.txt', star: ['clerk', 'jii'], bg: 'xn5dining' },
+  { id: 'a-koko-1', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 1, title: '箱[はこ] ！', en: 'Box!', mins: 3, file: 'koko-01.txt', star: ['mame', 'daichi'], bg: 'xn5living' },
+  { id: 'a-koko-2', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 2, title: 'あれ は 、 どれ ？', en: 'Which One Is "That"?', mins: 3, file: 'koko-02.txt', star: ['yone', 'mame'], bg: 'xn5living' },
+  { id: 'a-koko-3', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 3, title: 'あなた は 、 だれ ？', en: 'Who Are You?', mins: 3, file: 'koko-03.txt', star: ['mame', 'hina'], bg: 'xn5living' },
+  { id: 'a-koko-4', level: 'N5', series: 'koko', showJa: 'ココ 、 これ は なに ？', show: 'What\'s This, Koko?', n: 4, title: 'よね', en: 'Yone', mins: 3, file: 'koko-04.txt', star: ['yone', 'mame'], bg: 'xn5living' },
 ];

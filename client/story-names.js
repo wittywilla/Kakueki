@@ -60,8 +60,8 @@ export const HELD = w(`
 // Limits, so that one file can't slow down everyone who opens it.
 export const MAX = { file: 300000, line: 700, stories: 60, scenes: 90, steps: 400, lines: 320, figures: 8, props: 24, asks: 14, cast: 24, words: 300, options: 4, choices: 4, title: 80, text: 200, english: 320, note: 500, wait: 10, problems: 50 };
 // The new N5 series (anime-sets-new-n5.js), and more sounds from the shared library.
-PROPS.push(...w(`xn5plate xn5bun xn5bread1 xn5bread2 xn5bread3 xn5bread10 xn5hill xn5crumbs xn5notea xn5noteb xn5notec xn5noteask xn5notehot xn5notenot xn5notehome xn5oldshoes xn5noteunder xn5noteday xn5notelook xn5noteok xn5plan xn5laundry xn5curry xn5sign xn5legs xn5legsmop xn5mop xn5shine xn5sketch xn5thermo xn5okayu xn5ice xn5ghostbun xn5blanket xn5slip xn5slipc xn5torch xn5tray xn5table xn5worktop xn5glow xn5stool`));
-HELD.push(...w('xn5bun xn5ghostbun xn5slip xn5slipc xn5torch xn5tray'));
-BACKGROUNDS.push(...w('xn5dining xn5entry xn5bakery xn5under'));
+PROPS.push(...w(`xn5plate xn5bun xn5bread1 xn5bread2 xn5bread3 xn5bread10 xn5hill xn5crumbs xn5notea xn5noteb xn5notec xn5noteask xn5notehot xn5notenot xn5notehome xn5oldshoes xn5noteunder xn5noteday xn5notelook xn5noteok xn5plan xn5laundry xn5curry xn5sign xn5legs xn5legsmop xn5mop xn5shine xn5sketch xn5thermo xn5okayu xn5ice xn5ghostbun xn5blanket xn5slip xn5slipc xn5torch xn5tray xn5table xn5worktop xn5glow xn5stool xn5photogen xn5parcel xn5openbox xn5oldphone xn5bluecup xn5redcup xn5steam xn5key xn5keytag xn5yone xn5repair xn5heart xn5heartopen xn5heartlights xn5mirror xn5mirrorkoko xn5mirrorwave xn5lbox xn5lclock xn5lphone xn5lphoto xn5lperson xn5lumbrella xn5lwindow xn5ltable xn5lkoko xn5lrobot xn5lmirror`));
+HELD.push(...w('xn5bun xn5ghostbun xn5slip xn5slipc xn5torch xn5tray xn5parcel xn5bluecup xn5redcup xn5key xn5lbox xn5lclock xn5lphone xn5lphoto xn5lperson xn5lumbrella xn5lwindow xn5ltable xn5lkoko xn5lrobot xn5lmirror'));
+BACKGROUNDS.push(...w('xn5dining xn5entry xn5bakery xn5under xn5living'));
 for (const n of w('write munch switch-on switch-off put-down char-giggle char-surprised char-puzzled char-sleepy keys box snap rattle clock-strike ding squeak wood-tap school-bell music-box')) if (!SOUNDS.includes(n)) { SOUNDS.push(n); RECORDED.push(n); }
 if (!NOISES.includes('kitchen')) { NOISES.push('kitchen'); LOOPS.push('kitchen'); }

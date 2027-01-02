@@ -33,6 +33,7 @@ for (const [word, by] of Object.entries(N5)) SHOWN[word] = [SHOWN[word], by].fil
 for (const [word, more] of Object.entries({ 'form': 'n4resume', 'piece of paper|sign': 'n4wet n4poster' })) SHOWN[word] = [SHOWN[word], more].filter(Boolean).join(' ');
 // Drawn in anime-sets-new-n5.js.
 const XN5 = { clock: 'xn5entry', 'door(?!way|s)': 'xn5dining xn5entry', doors: 'xn5dining', 'piece of paper|sign': 'xn5sign xn5slipc' }, NEW_N5 = { Yamada: 'jii', table: 'xn5table xn5under xn5hill lowtable table', plates: 'xn5curry', plate: 'xn5curry xn5plate xn5bread1 xn5bread2 xn5bread3', bread: 'xn5bread1 xn5bread2 xn5bread3 xn5hill xn5bun xn5ghostbun xn5tray xn5bakery', crumbs: 'xn5crumbs xn5plate', 'notes?(?! and)': 'xn5notea xn5noteb xn5notec xn5noteask xn5notehot xn5notenot xn5notehome xn5noteunder xn5noteday xn5notelook xn5noteok xn5slip xn5slipc memo', notebook: 'memo', shoes: 'xn5entry', 'shoe cupboard': 'xn5entry', blanket: 'xn5blanket blanket', flashlight: 'xn5torch', oven: 'xn5bakery', shelves: 'xn5bakery', yukata: 'yukata', tray: 'xn5tray', 'cup of tea': 'tea', curry: 'xn5curry', mop: 'xn5legsmop xn5mop', washing: 'xn5laundry', thermometer: 'xn5thermo', porridge: 'xn5okayu', ice: 'xn5ice', socks: 'xn5blanket', legs: 'xn5legs xn5legsmop', telephone: 'phone', pencil: 'redpencil' };
+const LABELS = 'xn5lwindow xn5lclock xn5lphoto xn5ltable xn5lperson xn5lbox', KOKO = { clock: 'xn5living clock', 'photo(graph)?': 'xn5living classphoto', robot: 'mame xn5mirrorkoko xn5mirrorwave', window: 'xn5living', cupboard: 'xn5living', box: 'xn5parcel xn5openbox xn5lbox', table: 'lowtable', 'teacups?': 'xn5redcup xn5bluecup', cup: 'xn5redcup xn5bluecup', telephone: 'xn5oldphone', key: 'xn5key xn5keytag', heart: 'xn5heart xn5heartopen xn5heartlights', keyhole: 'xn5heart xn5heartlights', mirror: 'xn5mirror xn5mirrorkoko xn5mirrorwave', shoe: 'n2shoe', 'alarm clock': 'alarm', pencil: 'pen redpencil', 'piece of paper|sign': 'paper xn5repair' };
 for (const [word, by] of Object.entries(XN5)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
@@ -42,7 +43,7 @@ export function missing(x, more = {}) { const all = drawn(x), out = []; for (con
 
 for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.txt') && !/^(series|new-)/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
   const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 7);
-  assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x, /^half-past-three-/.test(f) ? NEW_N5 : {})]).filter(([, l]) => l.length), []);
+  assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x, /^half-past-three-/.test(f) ? NEW_N5 : /^koko-/.test(f) ? KOKO : {})]).filter(([, l]) => l.length), []);
 });
 test('the check notices a thing that was left out', () => assert.deepEqual(missing({ alt: 'Haru sits at a low table.', bg: 'room', who: [['haru', 170, 'plain', {}]], steps: [] }), ['low table']));
 

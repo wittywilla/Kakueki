@@ -13,11 +13,11 @@ export const ORDER = {
     "Good Night, Station",
   ],
   N5: [
-    "What's This?",
+    "What's This, Koko?",
     "Mike's Lunch",
     "Ten Little Umbrellas",
     "Left, Right, Left",
-    "Good Morning, Goodnight",
+    "Half Past Three",
     "The Color Shop",
     "My Family Is Big",
     "Sunday Is Closed",

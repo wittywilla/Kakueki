@@ -92,3 +92,41 @@ SET_PLACES.xn5bakery = wide => wide ? bakery() + floor('#D9C7A6') + L('M-60 172H
 // Under the dining table: its top is the ceiling, and its legs are the walls.
 const under = () => all('#CDB79A') + many(20, i => flat(-60 + i * 24, -60, 8, 212, '#C4AC8C')) + floor('#B48D60', 150) + L('M-60 170H400M30 150v20M150 150v20M270 150v20M90 170v30M210 170v30', 1, '#8C6A48') + b(-70, -70, 480, 100, '#A9774A', 0, 2.8) + L('M-60 18H400', 1.4, '#8C5C38') + b(-26, 30, 24, 172, DARKWOOD, 0, 2.8) + b(342, 30, 24, 172, DARKWOOD, 0, 2.8);
 SET_PLACES.xn5under = () => under();
+
+// ---------- What's This, Koko? ----------
+// Gen, who isn't here any more, in a frame on the wall. And the same photo close up.
+const gen = o(0, 2, 12, 13, '#F4CBA6', 1.8) + p('M-10 6q-1 18 10 20q11-2 10-20q-4 4-10 3q-6 1-10-3z', '#F4F1EC', 1.8) + L('M-7 0q2-3 4 0M3 0q2-3 4 0', 1.6) + L('M-3 9q3 2.500 6 0', 1.4) + o(-12, 3, 2.4, 3.4, '#F4CBA6', 1.4) + o(12, 3, 2.4, 3.4, '#F4CBA6', 1.4);
+const frame = `<g>${b(-23, -25, 46, 54, '#8A5A3A', 2, 2.4) + b(-18, -20, 36, 44, '#DCE8E4', 1, 1.6)}<clipPath id="xn5gen"><rect x="-17" y="-19" width="34" height="42"/></clipPath><g clip-path="url(#xn5gen)">${p('M-20 30q2-14 20-14t20 14z', '#8C9460', 1.8) + gen}</g></g>`;
+add('xn5photogen', frame, [24, 30]);
+const living = () => all('#F6E6C8') + many(12, i => flat(-50 + i * 38, -260, 2, 412, '#EEDBB6')) + flat(-60, 140, 460, 12, '#E2C79A') + L('M-60 140H400', 1.6)
+  + b(14, 22, 66, 62, '#FFFDF5', 2, 2.6) + flat(18, 26, 58, 54, '#BFE3F2') + p('M18 70q14-12 28-5t30-4v19h-58z', '#9CCB8A', 0) + L('M47 22v62M14 53h66', 2.2) + L('M10 86h74', 3.4)
+  + at(170, 46, 1, frame) + o(236, 42, 17, 17, '#FFFDF5', 2.6) + L('M236 42V30M236 42h8', 2.2) + o(236, 42, 1.6, 1.6)
+  + b(272, 74, 90, 78, WOOD, 3, 2.8) + b(278, 80, 78, 30, '#FFF6E2', 2, 2) + b(278, 114, 37, 32, '#E8BC84', 2, 1.8) + b(319, 114, 37, 32, '#E8BC84', 2, 1.8) + o(310, 130, 2, 2, '#FFE39A', 1.2) + o(324, 130, 2, 2, '#FFE39A', 1.2);
+SET_PLACES.xn5living = wide => wide ? living() + floor('#D9B383') + L('M-60 170H400M-60 190H400M30 152v18M150 152v18M260 152v18M90 170v20M210 170v20M320 170v20', 1, '#B98E5E') : near(living());
+// Koko's box: shut, and open. The open one is drawn in front of whoever is inside.
+add('xn5parcel', b(-38, -50, 76, 50, '#D9A868', 2, 2.6) + flat(-7, -49, 14, 48, '#EFD3A0') + L('M-38-36h76', 1.4, '#A97A42') + b(14, -30, 18, 13, '#FFFDF5', 1, 1.4) + L('M17-26h12M17-22h8', 1, '#7A6A5A'), [40, 52], [0, -25, 90, 0]);
+add('xn5openbox', p('M-38-42l-16 12 4 5 14-9zM38-42l16 12-4 5-14-9z', '#C89452', 2.2) + b(-38, -42, 76, 42, '#D9A868', 2, 2.6) + b(14, -28, 18, 13, '#FFFDF5', 1, 1.4) + L('M17-24h12M17-20h8', 1, '#7A6A5A'), [55, 44]);
+// Names on paper, stuck on everything in the house.
+const label = (word, w = word.length * 11 + 12) => b(-w / 2, -9, w, 18, '#FFF9D6', 2, 1.8) + say(0, 4, 10.5, word, '#33658A');
+for (const [name, word] of Object.entries({ box: 'はこ', clock: 'とけい', phone: 'でんわ', photo: 'しゃしん', person: 'ひと', umbrella: 'かさ', window: 'まど', table: 'テーブル', koko: 'ココ', robot: 'ロボット', mirror: 'かがみ' })) add('xn5l' + name, label(word), [word.length * 5.5 + 7, 10], [0, 0, 100, 0]);
+// An old telephone with a cord, and two teacups: hers is red, and his is blue.
+add('xn5oldphone', p('M-22 0q2-16 10-20h24q8 4 10 20z', '#4F6F68', 2.4) + o(0, -9, 7, 7, '#FFFDF5', 1.8) + o(0, -9, 2, 2, '#4F6F68', 1) + p('M-25-20q0-10 12-10h26q12 0 12 10l-9 2q-2-5-6-5h-20q-4 0-6 5z', '#5E8279', 2.4), [26, 31]);
+const yunomi = (c, c2) => p('M-10-20h20l-2 20h-16z', c, 2.2) + o(0, -20, 10, 2.6, '#FFFDF5', 1.8) + L('M-9-12h18M-8.500-7h17', 1.4, c2);
+add('xn5bluecup', yunomi('#5E86B8', '#DCE8F4'), [11, 23], [0, -8, 100, 0]); add('xn5redcup', yunomi('#C8614F', '#F8E2D8'), [11, 23], [0, -8, 100, 0]);
+add('xn5steam', `<g class="f-steam">${L('M-4 0q-4-5 0-9t0-9M4 0q-4-5 0-9t0-9', 1.5, '#B9AE9C')}</g>`, [8, 20]);
+// A small brass key with a paper tag, and the letter Gen left on Koko's back.
+const key = tag => at(0, 0, 1, o(-18, 0, 8, 8, '#E3B34C', 2.4) + o(-18, 0, 3, 3, '#FFF6E2', 1.6) + p('M-10-2.500h30v9h-4v-4h-4v6h-4v-6h-18z', '#E3B34C', 2.2) + (tag ? L('M-25 4q-6 6-4 12', 1.4) + b(-40, 15, 20, 16, '#FFFDF5', 2, 1.8) + say(-30, 27, 11, tag, '#33658A') : ''));
+add('xn5key', key(''), [27, 9], [-16, 0, 60, 0]); add('xn5keytag', key('1'), [40, 32]);
+add('xn5yone', b(-46, -28, 92, 56, '#FFFDF5', 2, 2.4) + say(0, 8, 21, 'よね へ', '#4B5A3A'), [47, 29]);
+add('xn5repair', b(-60, -46, 120, 92, '#FFFDF5', 2, 2.4) + say(0, -24, 14, 'しゅうり') + L('M-48-14h96', 1.4) + say(-26, 6, 11, 'なまえ：') + say(22, 6, 12, 'げん', '#33658A') + say(-26, 28, 11, 'もの：') + say(22, 28, 12, 'ロボット', '#33658A'), [61, 47]);
+// The heart on Koko's chest, close up, with a keyhole in it. Then with the key in, and open.
+const heart = (c, more) => p('M0 46q-62-36-62-76q0-28 29-30q23 0 33 23q10-23 33-23q29 2 29 30q0 40-62 76z', c, 3.4) + more;
+add('xn5heart', heart('#F0708A', o(0, -14, 7, 7, '#5A2436', 1.6) + p('M-4-10h8l4 20h-16z', '#5A2436', 1.6)), [64, 62]);
+add('xn5heartopen', heart('#FFD98A', `<g class="f-steam">${L('M-78-40l-14-8M78-40l14-8M0-72v-14M-50-66l-8-12M50-66l8-12', 3, '#F0B53C')}</g>` + [[-22, -14], [22, -14], [0, 10]].map(([x, y]) => o(x, y, 5, 5, '#F0708A', 1.6)).join('')), [94, 88]);
+// A tall mirror on a stand. What's in it is drawn by the scene, in front.
+add('xn5mirror', b(-36, -112, 72, 108, '#A56F4B', 6, 2.8) + b(-30, -106, 60, 96, '#D6EAF0', 4, 1.8) + L('M-22-84l18-18M-22-70l30-30', 1.6, '#FFFFFF') + L('M-30-4l-8 6M30-4l8 6', 4), [40, 114]);
+// Koko, as the mirror shows it: a leaf, a round face behind glass, and a heart.
+const twin = (mouth) => p('M-7-46q-3 20 0 40M7-46q3 20 0 40', 'none', 5, '#C9D2D6') + p('M-9-44q9-4 18 0q5 9 4 18q-13 6-26 0q-1-9 4-18z', '#FFF4DC', 2) + at(0, -30, .55, p('M0 5q-7-4.500-7-9a3.500 3.500 0 0 1 7-1.500a3.500 3.500 0 0 1 7 1.500q0 4.500-7 9z', '#F0827A', 1.6)) + p('M-12-4h10v4h-10zM2-4h10v4h-10z', '#7CC6A4', 1.8) + L('M0-76v-5', 1.8) + p('M0-80q-6 0-7-5q5-2 7 5zM0-80q5 0 7-5q-5-2-7 5z', '#7CC6A4', 1.6) + b(-15, -76, 30, 27, '#FFF4DC', 9, 2.2) + b(-12, -72, 24, 19, '#FFFFFF', 7, 1.6) + mouth;
+add('xn5mirrorkoko', SET_PROPS.xn5mirror + at(0, -18, .86, twin(o(-5, -65, 2.6, 3, '#FFF', 1.4) + o(5, -65, 2.6, 3, '#FFF', 1.4) + o(-5, -65, .9, .9) + o(5, -65, .9, .9) + o(0, -58, 2, 2.6, '#8C2F3C', 1.2))), [40, 114]);
+add('xn5mirrorwave', SET_PROPS.xn5mirror + at(0, -18, .86, p('M-10-40L-20-54', 'none', 5) + p('M-10-40L-20-54', 'none', 3, '#C9D2D6') + twin(L('M-7-64q2-3 4 0M3-64q2-3 4 0', 1.6) + L('M-3-58q3 3 6 0', 1.5))), [40, 114]);
+add('xn5heartlights', heart('#F0708A', o(0, -26, 7, 7, '#5A2436', 1.6) + p('M-4-22h8l4 20h-16z', '#5A2436', 1.6) + o(-20, 10, 6, 6, '#FFE58A', 2) + o(0, 14, 6, 6, '#8C3A52', 2) + o(20, 10, 6, 6, '#8C3A52', 2)), [64, 62]);

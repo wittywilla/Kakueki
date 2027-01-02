@@ -40,11 +40,11 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 
 | Step | Series | Japanese | What it's about |
 | --- | --- | --- | --- |
-| 1 | What's This? | これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. |
+| 1 | What's This, Koko? | ココ、これは なに？ | A very small robot arrives in a box and asks the name of everything in the house. (Was *What's This?*, a title real works already use.) |
 | 2 | Mike's Lunch | ミケの ひるごはん | Mike wants one fish. Each day, something stands between them and lunch. |
 | 3 | Ten Little Umbrellas | かさが 十本 | Ten lost umbrellas at a station, each with an owner to find. |
 | 4 | Left, Right, Left | みぎ、ひだり、みぎ | Two children deliver one letter on a street where every house looks the same. |
-| 5 | Good Morning, Goodnight | おはよう、おやすみ | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. |
+| 5 | Half Past Three | 三時半の 玄関 | A baker who gets up at three and a night guard share a flat, and only ever meet at the door. (Was *Good Morning, Goodnight*, a title real works already use.) |
 | 6 | The Color Shop | いろの みせ | A shop sells colors. A gray cat comes in to buy one. |
 | 7 | My Family Is Big | 大きい かぞく | Nine rabbits, one bathroom. |
 | 8 | Sunday Is Closed | 日よう日は 休みです | Maimai arrives everywhere on the day it's closed. |

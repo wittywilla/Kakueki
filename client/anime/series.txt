@@ -43,3 +43,9 @@
 @ theme half-past-three
 @ season 1 8 | 三[みっ]つ目[め] の ドア | The Third Door
 @ about A baker leaves for work as a night guard comes home. They share an apartment, and three minutes a day. So who's eating the bread?
+
+## koko | N5 | ココ 、 これ は なに ？ | What's This, Koko?
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme koko
+@ season 1 8 | げん さん の 「 あれ 」 | What Gen Meant
+@ about A tiny robot arrives in a box, and asks the name of everything in the house. But there's one name it knows already.
