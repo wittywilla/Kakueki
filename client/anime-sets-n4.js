@@ -67,6 +67,8 @@ add('n4flaps', p('M-28-8q2-24 28-24t28 24l-1 9q-27-12-54 0z', '#E8604C', 2.6) + 
 // A page from Mimi's sketchbook: 聞こえます。 Then the same page after it has been a ball of paper, and on the notice board.
 const page = more => p('M-34-24h68v48h-68z', W, 2.4) + many(8, i => o(-28 + i * 8, -21, 1.3, 1.3, '#8C8B92', 0)) + more + say(0, 7, 12.5, '聞こえます', INK), creases = L('M-34-6L-12 2L4-24M-12 2L-20 24M-12 2L16 10L34-8M16 10L12 24', 1.1, '#B9B4C4');
 add('n4hear', page(''), [36, 26], [0, 20, 84, 0]);
+// A page crumpled into a ball and held still: the shared one has speed lines, which would run across a sleeve.
+add('n4ball', p('M-2-3l6-14l13-5l12 3l10 10l4 12l-5 12l-12 8l-14-1l-10-9z', W, 2.8) + p('M4-17l8 9l-14 5M12-8l17-11M12-8l6 13l-14 13M18 5l21-9M18 5l8 21M39-4l-1 12l-12 18', 'none', 1.3), [45, 24], [18, 6, 40, 0]);
 add('n4creased', page(creases), [36, 26], [0, 20, 84, 0]);
 const cork = more => L('M-50 40V98M50 40V98', 5) + b(-66, -50, 132, 94, '#C99A6B', 2, 3) + b(-60, -44, 120, 82, '#E3BE8F', 1, 1.6) + b(-54, -38, 28, 20, '#FFE27A', 0, 1.4) + L('M-50-32h20M-50-26h14', 1.4) + b(30, 8, 24, 24, '#CFE6EE', 0, 1.4) + L('M34 15h16M34 21h16M34 27h9', 1.4) + more, pin = (x, y) => o(x, y, 3, 3, RED, 1.4);
 add('n4board', cork(`<g transform="translate(2 -4)">${page(creases)}</g>` + pin(2, -27)), [68, 100]);

@@ -157,10 +157,10 @@ mimi 170 sad hold,hold hold=n4hear,both,84 wear=scarf
 ミミ> … これ を 見[み]たら=見る 、 メイ さん は 、 もう 、 話[はな]さない=話す 。 | ...If she sees this, she'll never talk out loud again. | think
 * wait .6
 * sound paper
-mimi cry hold=paperball,both,84
+mimi cry hold=n4ball,both,84
 * wait 1
 [station wide time=dawn] Ken comes by with a broom. Mimi hides the ball of paper in one hand.
-mimi 110 sweat down,hold hold=paperball,r,60 wear=scarf
+mimi 110 sweat down,hold hold=n4ball,r,60 wear=scarf
 ken 250 plain hold,down hold=mop,l,70 from=right by=walk wear=uniform hat=rail
 ?> ケン | 何[なに]か 、 書[か]いた=書く ん です か 。 | Did you write something? | ミミ
 - right | はい 。 でも 、 まだ 言[い]えません=言う 。 | Yes. But I can't say what, yet.
