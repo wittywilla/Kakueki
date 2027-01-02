@@ -27,6 +27,8 @@ Nishi has been sent to the customer desk at Kanariya, a small company that makes
 
 **Voices:** Nishi H · Arai V · Mukai J · Hayami Q · the man with the rice cooker K · other callers R.
 
+**From episode 2:** the customer has a daughter, Yui, who is eight. She spoke through the rice cooker with a pretend voice (letter M; her own is F), and only Nishi knows, unless Yui has told her father. They had an omelet together afterwards. Hayami's husband worked at Kanariya and made the kettle, so he never bought it. Mukai keeps a box in the storeroom marked "1984. Test model. Mukai and Hayami", and always leaves the room just before three on Thursdays. Arai and Nishi don't know why yet.
+
 **Looks** (copy these lines into every episode): Nishi is `nishi`, Arai is `botan`, Mukai is `samuel`, Hayami is `yone`, A customer is `daichi`.
 
 ```

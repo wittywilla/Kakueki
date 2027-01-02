@@ -35,6 +35,8 @@ N2, step 7. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **Voices:** Asahina Z, Kinoshita K, Mizuno L, Sakaki R, Minoru (Kinoshita today, at seventy) J.
 
+**From episode 2:** the living Kinoshita, Minoru, is seventy, grows tomatoes two stations away, and is tired at ten every night, because the Kinoshita at the desk starts work then. When the one at the desk rests for ten minutes, the other isn't tired. Minoru left the report on his desk in 1988, and it was gone the next day. Nobody mentioned it, and yet it has three bosses' seals. He can't remember what came after "First of all". At the end a strip comes out of the fax machine.
+
 **Looks** (copy these lines into every episode):
 
 ```text
