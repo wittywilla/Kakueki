@@ -57,7 +57,7 @@ ken 50 puzzled
 penda 292 puzzled
 * wait .8
 青木> 係長[かかりちょう] 。 昨日[きのう] まで 、 こんな 物[もの] 、 ありません=ある でした=です よ ね 。 | {係長 Chief}, {こんな+物 this} {ありません+でした wasn't} here {昨日 yesterday}, {よ+ね was it}?
-ペン田> なかった=ない 。 … 「 最新[さいしん] の システム 。 触[さわ]らないで=触る ください=下さる 」 と 書[か]いて=書く ある 。 | {ない No}. ..."The {最新 latest} {システム system}. {ください Please} {触らないで do not touch}," it {書いて+ある says}.
+ペン田> なかった=ない 。 … 「 最新[さいしん] の システム 。 触[さわ]らないで=触る ください=下さる 」 と 書[か]いて=書く ある 。 | {なかった No}. ..."The {最新 latest} {システム system}. {ください Please} {触らないで do not touch}," it {書いて+ある says}.
 * wait .8
 * camera in to=penda zoom=1.5 in=.8
 penda plain

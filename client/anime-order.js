@@ -1,4 +1,4 @@
-// The order of the series in each level, from easiest to hardest. Made by scripts/anime-order.js from docs/ANIME-SERIES.md, so change it there.
+// The order of the series in each level, from easiest to hardest, and the series that aren't simply watched in order. Made by scripts/anime-order.js from docs/ANIME-SERIES.md and client/anime/series.txt, so change it there.
 export const ORDER = {
   NEW: [
     "Hello, Mike",
@@ -123,3 +123,4 @@ export const ORDER = {
     "The Last Page of the Ledger",
   ],
 };
+export const WATCH = {};
