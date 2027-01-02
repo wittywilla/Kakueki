@@ -165,7 +165,7 @@ haiiro 250 puzzled hold,down hold=xn5mfishhalf,l,130
 * noise waves
 + xn5mboatup 284 190 90 back
 emi 60 happy
-+ pot 116 190 90
++ pot 112 166 80
 mike 166 love down,hold hold=xn5mbowl,r,100
 kuro 224 happy hold,down hold=xn5mbowl,l,100
 haiiro 290 happy
@@ -179,7 +179,7 @@ haiiro 290 happy
 [xn5mharbor mid] The gray cat puts the old blue cap on Mike's head. It's much too big.
 mike 110 shock
 haiiro 240 happy
-+ xn5mcap 110 68 130
++ xn5mcap 110 130 260 id=cap
 ハイイロ> 明日[あした] も 、 一緒[いっしょ] に 食[た]べましょう=食べる 。 | {食べましょう Let's eat} {一緒+に together} {明日 tomorrow}, {も too}.
 mike happy
 ミケ> はい ！ 明日[あした] も ！ | {はい Yes}! {明日 Tomorrow}, {も too}!
@@ -191,13 +191,14 @@ mike shock
 * mark job
 * wait .8
 ミケ> … あ ！ ！ | ...{あ Oh}!!
+* hide cap
 mike offL by=run in=.8
 * wait 1
 &= next | だれ が 駅[えき] に います=いる か | Who's at the Station?
 [platform wide] Kuro stands in the middle of an empty platform in the old blue cap, and has no idea what to do.
 * noise platform
 kuro 170 dizzy
-+ xn5mcap 170 124 100
++ xn5mcap 170 48 150
 クロ> … こ … こんにちは … ？ | ...H-{こんにちは hello}...?
 ? 魚[さかな] は 、 どうして 四匹[よんひき] あります=ある か 。 | ハイイロ が 、 食[た]べませんでした=食べる から 。 | ミケ が 、 たくさん 買[か]いました=買う から 。 | クロ が 、 魚[さかな] が 嫌[きら]い です から 。
 = four | Haiiro never ate them, and kept saying もう食べました. | Why are there four fish?

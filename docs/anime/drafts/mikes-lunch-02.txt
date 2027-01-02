@@ -175,9 +175,10 @@ haiiro sad
 [xn5mshop wide] Mike stands on a box in front of the counter in an apron, with one paw in the air.
 * noise waves
 emi 200 happy under=1
-+ xn5mcounter6 200 168 100 back
++ xn5mcounter6 200 193 100 back
 + xn5mcrate 76 192 100
 mike 76 proud g=166 wear=apron down,wave
++ xn5mapron 76 154 100
 ミケ> いらっしゃいませ ！ | {いらっしゃいませ Welcome}!
 ? ミケ の 「 本[ほん] 」 は 、 何[なん] です か 。 | 魚[さかな] です 。 | 船[ふね] です 。 | 猫[ねこ] です 。
 = tail | It smelled like fish, and it had a tail. Mike held a book in front of the packet. | What was Mike's "book", really?

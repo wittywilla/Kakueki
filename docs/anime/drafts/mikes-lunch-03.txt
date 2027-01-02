@@ -30,8 +30,9 @@
 @ word 高[たか]い | expensive, high
 [xn5mshop mid] Morning at the fish shop. Mike turns an empty purse upside down in front of Emi.
 * noise waves
-emi 236 puzzled
-mike 100 sad g=176 down,hold hold=wallet,r,120
+emi 250 puzzled under=1
++ xn5mcounter6 250 261 130 back
+mike 90 sad g=176 down,hold hold=wallet,r,50,170
 * wait .5
 ミケ> … お金[かね] が 、 ありません=ある 。 | ...(I) {ありません don't have} (any) {お金 money}.
 エミ> あら 。 | Oh, dear.
@@ -47,9 +48,10 @@ emi laugh
 % いらっしゃいませ ！ | Welcome!
 [xn5mshop wide] Mike wears a small apron, and stands on the wooden box. There are six fish on the counter.
 emi 200 happy under=1
-+ xn5mcounter6 200 168 100 back
++ xn5mcounter6 200 193 100 back
 + xn5mcrate 76 192 100
 mike 76 proud g=166 wear=apron down,wave
++ xn5mapron 76 154 100
 エミ> 魚[さかな] は 、 六匹[ろっぴき] です 。 | The {魚 fish} {です are} {六匹 six}.
 ミケ> はい ！ 六匹[ろっぴき] ！ | {はい Yes}! {六匹 Six}!
 * wait .4
@@ -65,9 +67,10 @@ mike love
 * sound ding
 [xn5mshop wide] The man in glasses is back. He looks at the cat in the apron for a long time.
 emi 200 happy under=1
-+ xn5mcounter6 200 168 100 back
++ xn5mcounter6 200 193 100 back
 + xn5mcrate 76 192 100
 mike 76 happy g=166 wear=apron
++ xn5mapron 76 154 100
 shigeru 308 puzzled
 しげる> … 猫[ねこ] です か 。 | ...{です Is} (it) a {猫 cat}?
 ミケ> いいえ 。 魚[さかな]屋[や] です 。 | {いいえ No}. (I) {です am} the {魚屋 fish seller}.
@@ -86,14 +89,14 @@ mike shock
 しげる> はい 、 どうぞ 。 また 明日[あした] ！ | {はい Yes}, {どうぞ here you are}. {また+明日 See you tomorrow}!
 * sound coin-drop
 * hide six
-+ xn5mcounter1 200 168 100 back
++ xn5mcounter1 200 193 100 back
 shigeru offR by=walk in=1
 * wait .6
 % あと 一匹[いっぴき] ！ | Just One Left!
 [xn5mshop mid] There's one fish left. Mike puts both paws around the price tag, and looks at the clock on the wall.
 + xn5mclock 176 58 100 back
 emi 250 happy under=1
-+ xn5mcounter1 250 232 130 back
++ xn5mcounter1 250 261 130 back
 mike 110 sweat g=176 wear=apron hold,hold hold=xn5mtag,c,150
 ミケ> あと 、 一匹[いっぴき] … 。 | {一匹 One} {あと left}...
 エミ> ここ は 、 一時[いちじ] まで です よ 。 | {ここ This place} {です is} (open) {まで until} {一時 one o'clock}.
@@ -104,9 +107,10 @@ mike dizzy
 * wait .6
 [xn5mshop wide] Kuro comes to the counter with a shiny coin, and puts it down.
 emi 200 plain under=1
-+ xn5mcounter1 200 168 100 back
++ xn5mcounter1 200 193 100 back
 + xn5mcrate 76 192 100
 mike 76 shock g=166 wear=apron
++ xn5mapron 76 154 100
 kuro 306 proud hold,down hold=xn5mcoin,l,130 from=right by=hop in=.8
 * sound cloth
 クロ> 百円[ひゃくえん] です ！ 今日[きょう] は 、 あります=ある ！ | (It) {です is} {百円 100 yen}! {今日 Today} (I) {あります have} (it)!
@@ -115,8 +119,10 @@ kuro 306 proud hold,down hold=xn5mcoin,l,130 from=right by=hop in=.8
 ミケ> … い … いらっしゃいませ … 。 | ...W-{いらっしゃいませ welcome}...
 [xn5mshop mid] Mike leans down to Kuro, and speaks very quietly.
 mike 120 sweat g=176 wear=apron down,cheek
-emi 196 plain
-kuro 284 proud
++ xn5mapron 120 161 130
+emi 206 plain under=1
++ xn5mcounter1 206 261 130 back
+kuro 296 proud
 ミケ> クロ さん 。 今日[きょう] の 魚[さかな] は 、 とても 小[ちい]さい です 。 | {クロ Kuro}. {今日+の Today's} {魚 fish} {です is} {とても very} {小さい small}.
 クロ> 小[ちい]さい 魚[さかな] 、 好[す]き です ！ | (I) {好き like} {小さい small} {魚 fish}!
 ミケ> … とても 、 高[たか]い です 。 | ...(It) {です is} {とても very} {高い expensive}.
@@ -140,21 +146,23 @@ haiiro 200 plain
 ^ 買[か]う 物[もの] は 、 「 を 」 です 。 「 おいしい 」 は 今[いま] 、 「 おいしかった 」 は 前[まえ] です 。
 [xn5mshop wide] Kuro holds the fish out to Mike with one wing.
 emi 200 love under=1
-+ xn5mcounter0 200 168 100 back
++ xn5mcounter0 200 193 100 back
 + xn5mcrate 76 192 100
 mike 76 shock g=166 wear=apron
-kuro 250 happy hold,down hold=xn5mfish,l,130
++ xn5mapron 76 154 100
+kuro 292 happy hold,down hold=xn5mfish,l,130
 クロ> はい 、 どうぞ 。 お友達[ともだち] に 。 | {はい Yes}, {どうぞ here you are}. For (your) {お友達 friend}.
 mike cry
 ミケ> … クロ さん … ！ | ...{クロ Kuro}...!
 &= oops | 魚[さかな] は 、 買[か]いません=買う | The Fish Isn't Buying | を goes with what you buy: 魚を買います. With い-adjectives, "was" is かった: おいしかった, "it was good".
 ^ 買[か]う 人[ひと] は 、 「 が 」 です 。 買[か]う 物[もの] は 、 「 を 」 です 。
-[xn5mshop wide] Kuro has put the coin in front of the fish, and waits. Mike and Emi wait, too.
+[xn5mshop wide] Kuro has put the coin down next to the fish, and waits. Mike and Emi wait, too.
 emi 200 puzzled under=1
-+ xn5mcounter1 200 168 100 back
-+ xn5mcoin 196 78 80
++ xn5mcounter1 200 193 100 back
++ xn5mcoin 236 88 80 back
 + xn5mcrate 76 192 100
 mike 76 puzzled g=166 wear=apron
++ xn5mapron 76 154 100
 kuro 306 plain
 * wait 1
 クロ> … 買[か]いません=買う ね 。 | ...(It) {買いません won't buy} (it).
@@ -167,7 +175,7 @@ kuro happy
 * noise waves
 + xn5mboatup 262 190 100 back
 haiiro 210 plain
-+ xn5mcap 210 128 90
++ xn5mcap 210 50 130
 mike 110 happy down,hold hold=xn5mpack,r,120 from=left by=walk in=1.4
 ミケ> ハイイロ さん 、 昼[ひる]ごはん です ！ | {ハイイロ Haiiro}, (it) {です is} {昼ごはん lunch}!
 ハイイロ> ありがとう 。 今日[きょう] は 、 遅[おそ]い です ね 。 | {ありがとう Thank you}. (You) {です are} {遅い late} {今日 today}.
@@ -190,7 +198,7 @@ mike offL by=run in=1
 [xn5mharbor mid] The gray cat is alone with the packet, and doesn't open it.
 * noise waves
 haiiro 180 sad
-+ xn5mcap 180 72 120
++ xn5mcap 180 82 170
 + xn5mpack 236 176 120
 * wait .8
 ハイイロ> … わたし も 、 もう 食[た]べました=食べる よ 。 | ...{わたし I} {食べました ate} {もう already}, {も too}.

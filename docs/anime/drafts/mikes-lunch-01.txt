@@ -23,7 +23,7 @@
 [xn5mshop wide] Noon, at the fish shop by the harbor. Six fish lie on the tall counter. Mike stands under it with one coin.
 * noise waves
 emi 170 happy under=1
-+ xn5mcounter6 170 168 100 back
++ xn5mcounter6 170 193 100 back
 mike 60 happy hold,down hold=xn5mcoin,l,130
 * wait .6
 ミケ> すみません 。 | {すみません Excuse me}.
@@ -41,7 +41,7 @@ mike sad
 ミケ> いいえ 、 わたし は … 。 | {いいえ No}, {わたし I}...
 [xn5mshop wide] Mike jumps up and down in front of the tall counter. All Emi can see is ears.
 emi 170 happy under=1
-+ xn5mcounter6 170 168 100 back
++ xn5mcounter6 170 193 100 back
 mike 90 happy up,up
 * sound boing
 * react mike hop
@@ -60,7 +60,7 @@ mike tired down,down
 % あと 一匹[いっぴき] | One Left
 [xn5mshop wide] A man in glasses walks up to the counter. Mike looks at all the fish that are left.
 emi 170 happy under=1
-+ xn5mcounter6 170 168 100 back id=six
++ xn5mcounter6 170 193 100 back id=six
 mike 60 plain
 shigeru 290 happy from=right by=walk in=1
 しげる> こんにちは 。 魚[さかな] を 、 五匹[ごひき] ください 。 | {こんにちは Hello}. {五匹 Five} {魚 fish}, {ください please}.
@@ -68,7 +68,7 @@ mike shock
 ミケ> 五匹[ごひき] ？ ！ | {五匹 Five}?!
 エミ> はい 、 五匹[ごひき] ！ どうぞ ！ | {はい Yes}, {五匹 five}! {どうぞ Here you are}!
 * hide six
-+ xn5mcounter1 170 168 100 back
++ xn5mcounter1 170 193 100 back
 * sound pick
 しげる> ありがとう 。 | {ありがとう Thank you}.
 shigeru offR by=walk in=1
@@ -94,7 +94,7 @@ emi puzzled
 % 大[おお]きい 箱[はこ] | A Big Box
 [xn5mshop wide] Mike pushes an old wooden box up to the counter, and gets on top of it.
 emi 190 plain under=1
-+ xn5mcounter1 190 168 100 back
++ xn5mcounter1 190 193 100 back
 + xn5mcrate 76 192 100
 mike 76 proud g=166 from=left by=hop in=.9
 kuro 306 puzzled
@@ -106,7 +106,7 @@ emi shock
 ミケ> はい 、 猫[ねこ] です 。 | {はい Yes}, (I) {です am} a {猫 cat}.
 [xn5mshop mid] Emi leans over and smiles at Mike. Now they can both see each other.
 emi 236 happy under=1
-+ xn5mcounter1 236 232 130 back
++ xn5mcounter1 236 261 130 back
 mike 110 proud g=176
 ?> エミ | 何[なに] が いい です か 。 | {何 What} {です is} {いい good} (for you)? | ミケ
 - right | 魚[さかな] を ください 。 | A {魚 fish}, {ください please}.
@@ -114,8 +114,8 @@ mike 110 proud g=176
 - wrong | 猫[ねこ] を ください 。 | A {猫 cat}, {ください please}. | 猫[ねこ] は 、 魚[さかな]屋[や] に いません=いる 。 … あ 、 います=いる 。 | {猫 Cats} {いません aren't} in a {魚屋 fish shop}. ...{あ Oh}, (one) {います is}.
 * wait .5
 [xn5mshop mid] Emi holds up the last fish. Kuro is still looking around on the ground.
-+ xn5mcounter0 236 232 130 back
-emi 236 happy under=1 hold,down hold=xn5mfish,l,150
++ xn5mcounter0 236 261 130 back
+emi 250 happy under=1 up,down hold=xn5mfish,l,90
 mike 110 happy g=176
 ?> エミ | 何匹[なんびき] です か 。 | {何匹 How many} {です is} (it)? | ミケ
 - right | 一匹[いっぴき] です 。 | {一匹 One}.
@@ -125,7 +125,7 @@ mike 110 happy g=176
 ^ 「 〜 を ください 」 で 、 買[か]います 。 魚[さかな] と 猫[ねこ] は 、 「 一匹[いっぴき] 」 です 。
 [xn5mshop wide] Mike holds the packet with the fish in it, high up on the box. Emi claps.
 emi 190 happy under=1
-+ xn5mcounter0 190 168 100 back
++ xn5mcounter0 190 193 100 back
 + xn5mcrate 76 192 100
 mike 76 love g=166 down,up hold=xn5mpack,r,120
 * sound char-happy
@@ -136,7 +136,7 @@ mike 76 love g=166 down,up hold=xn5mpack,r,120
 ^ 「 〜 を ください 」 で 、 買[か]います 。 「 魚[さかな] です 」 は 、 名前[なまえ] です 。
 [xn5mshop wide] Mike has the packet with the fish in it, and a price tag on one side.
 emi 190 happy under=1
-+ xn5mcounter0 190 168 100 back
++ xn5mcounter0 190 193 100 back
 + xn5mcrate 76 192 100
 mike 76 happy g=166 down,up hold=xn5mpack,r,120
 + xn5mtag 76 154 90

@@ -143,7 +143,7 @@ leosummer 60 shock
 ^ 「 言[い]う つもり 」 は 、 「 これから 言[い]います 」 です 。 友達[ともだち] は 、 待[ま]ちます 。
 [park wide] Akari brings the stick down. All of her friends are close to her now, and they shout together.
 + xn5smelon 250 190 100 id=m
-akarisummer 170 proud hold,hold hold=xn5sstick,both
+akarisummer 170 proud hold,hold hold=xn5sstick,both face=1
 + xn5sblind 174 63 76 id=bl
 rikusummer 96 happy
 leosummer 34 happy
@@ -151,7 +151,7 @@ yuzusummer 312 happy
 りく> 右[みぎ] に 、 一歩[いっぽ] ！ そこ ！ | {一歩 One step} to {右 the right}! {そこ There}!
 * sound thump
 * hide m
-akarisummer proud hold,hold hold=xn5sstickdown,both
+akarisummer proud hold,hold hold=xn5sstickdown,both face=1
 + xn5smelonopen 250 190 100
 ! パカッ
 * camera shake
@@ -164,10 +164,10 @@ akarisummer love
 [park wide] Akari brings the stick down on a plastic bucket. The watermelon is behind her.
 + xn5sbucket 242 190 110
 + xn5smelon 60 190 90 id=m
-akarisummer 176 proud hold,hold hold=xn5sstick,both
+akarisummer 176 proud hold,hold hold=xn5sstick,both face=1
 + xn5sblind 180 63 76 id=bl
 rikusummer 300 shock
-akarisummer proud hold,hold hold=xn5sstickdown,both
+akarisummer proud hold,hold hold=xn5sstickdown,both face=1
 * sound clack
 ! カン
 * camera shake
