@@ -69,7 +69,7 @@ export const howTo = (s, did) => { const ja = onlyJa() && howJa(s); return ja ? 
 export const hint = s => { const ja = onlyJa() && howJa(s); return ja || (s.section === 'anime' && s.earn.when === 'scene' && SAME.anime) || s.how || ''; };
 export const ruby = t => { if (!/\[[^\]]+\]/.test(t)) return t; const [, a, d, r, b] = /^([^]*?)(\d+日)\[((?!にち)[^\]]+)\]([^]*)$/.exec(t) || []; return d ? [a && jp(a), h('ruby', d, h('rt', r)), b && jp(b)] : jp(t); };
 const MONTHS = { day: 'numeric', month: 'long', year: 'numeric' };
-export const dateOf = ts => { const d = new Date(ts); return onlyJa() ? `${d.getFullYear()}年[ねん] ${d.getMonth() + 1}月[がつ] ${dayJa(d.getDate())}` : d.toLocaleDateString('en-GB', MONTHS); };
+export const dateOf = ts => { const d = new Date(ts); return onlyJa() ? `${d.getFullYear()}年[ねん] ${d.getMonth() + 1}月[がつ] ${dayJa(d.getDate())}` : d.toLocaleDateString('en-US', MONTHS); };
 export const jaName = s => jp(s.kana && !/\[/.test(s.ja) ? `${s.ja}[${s.kana}]` : s.ja), jaPlain = s => bare(s.ja);
 export { onlyJa };
 export const only = again => h('button.btn.quiet.bookja', { type: 'button', 'aria-pressed': String(onlyJa()), onclick: again }, h('span', { lang: 'ja' }, jp(WORDS.onlyja[1])), !onlyJa() && h('small', WORDS.onlyja[0]));
