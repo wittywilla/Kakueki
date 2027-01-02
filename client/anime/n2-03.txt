@@ -54,12 +54,12 @@
 * clock 17:28
 * noise office
 + mailslot 292 96 100 back
-penda 200 proud hold=bag,l
+penda 200 proud hold=n2case,l
 ken 76 plain
 * sound clock-tick
 * wait .6
-ペン田> 今日[きょう] は 、 何[なに] も 来[こ]ない=来る 。 そんな 気[き] が する 。 | Nothing's coming today. I can feel it.
-青木> そう 言[い]う と 、 来[き]ます=来る よ 。 | Saying that is what makes it come.
+ペン田> 今日[きょう] は 、 何[なに] も 来[こ]ない=来る 。 そんな 気[き] が する 。 | {何+も Nothing's} {来ない coming} {今日 today}. I can {気+が+する feel} it.
+青木> そう 言[い]う と 、 来[き]ます=来る よ 。 | {言う Saying} {そう that} is what makes it {来ます come}.
 * wait .6
 * clock 17:29
 * sound clock-tick
@@ -71,10 +71,10 @@ penda love
 + n2shoe 292 112 60 id=shoe
 * move shoe 288 186 in=.6 by=drop
 * sound thump
-penda tired hold=none
+penda tired hip,hip hold=none
 * wait 1
 ken puzzled
-青木> … また 、 左[ひだり] です 。 | ...It's another left one.
+青木> … また 、 左[ひだり] です 。 | ...It's {また another} {左 left} one.
 * titles
 % 十足目[じゅっそくめ] | Number Ten
 [lostoffice wide time=evening cut=wipe] Ten shoes stand in two neat rows on the desk. Every one of them is a left shoe.
@@ -83,54 +83,54 @@ ken puzzled
 + desk 164 166 104
 + n2tenshoes 164 148 92
 ken 50 puzzled
-penda 288 plain
+penda 288 plain hip,hip
 * wait 1.2
-青木> 左[ひだり] が 十足[じゅっそく] 。 右[みぎ] は 、 ゼロ 。 | Ten left shoes. And not a single right one.
-ペン田> 最初[さいしょ] の 一足[いっそく] は 、 五年前[ごねんまえ] だ 。 | The first one came five years ago.
+青木> 左[ひだり] が 十足[じゅっそく] 。 右[みぎ] は 、 ゼロ 。 | {十足 Ten} {左 left} shoes. And {ゼロ not a single} {右 right} one.
+ペン田> 最初[さいしょ] の 一足[いっそく] は 、 五年前[ごねんまえ] だ 。 | The {最初 first} one came {五年前 five years ago}.
 ken plain
 * wait .6
-青木> … 係長[かかりちょう] 。 これ 、 全部[ぜんぶ] 、 同[おな]じ 大[おお]きさ です 。 二十五[にじゅうご] センチ 。 | ...Chief. They're all the same size. Twenty-five centimeters.
+青木> … 係長[かかりちょう] 。 これ 、 全部[ぜんぶ] 、 同[おな]じ 大[おお]きさ です 。 二十五[にじゅうご] センチ 。 | ...{係長 Chief}. They're {全部 all} {同じ the same} {大きさ size}. {二十五 Twenty-five} {センチ centimeters}.
 [tabletop close time=evening] The bottom of one shoe. It's perfectly clean, with a small label tied to the laces.
 + n2sole 176 100 180
 * sound sparkle
 * wait .6
 * mark sole
-青木> 底[そこ] が 、 きれい だ 。 一度[いちど] も 、 地面[じめん] を 踏[ふ]んで=踏む いません=いる 。 | The sole's clean. It's never once touched the ground. | off
+青木> 底[そこ] が 、 きれい だ 。 一度[いちど] も 、 地面[じめん] を 踏[ふ]んで=踏む いません=いる 。 | The {底 sole's} {きれい clean}. It's {一度+も never once} {踏んで touched} {地面 the ground}. | off
 [lostoffice wide time=evening] Aoki reads the old labels one by one, walking along the row of shoes on the desk.
 + desk 164 166 104
 + n2tenshoes 164 148 92
-penda 288 plain
+penda 288 plain hip,hip
 ken 40 puzzled
-青木> 「 新[あたら]しい 。 急[いそ]いで=急ぐ いた=いる 様子[ようす] は ない=ある 。 」 「 また 左[ひだり] 。 元気[げんき] だろう か 。 」 | "New. No sign they were in a hurry." "Another left one. I hope they're all right."
+青木> 「 新[あたら]しい 。 急[いそ]いで=急ぐ いた=いる 様子[ようす] は ない=ある 。 」 「 また 左[ひだり] 。 元気[げんき] だろう か 。 」 | "{新しい New}. {ない No} {様子 sign} they were {急いで+いた in a hurry}." "{また Another} {左 left} one. I hope they're {元気 all right}."
 * wait .5
-青木> … 途中[とちゅう] から 、 手紙[てがみ] に なって=なる います=いる よ 。 | ...Partway through, these turn into letters.
+青木> … 途中[とちゅう] から 、 手紙[てがみ] に なって=なる います=いる よ 。 | ...{途中+から Partway through}, these {なって+います turn into} {手紙 letters}.
 penda sweat
-ペン田> … 長[なが]い 付[つ]き合[あ]い=付き合う だ から な 。 | ...We go back a long way.
+ペン田> … 長[なが]い 付[つ]き合[あ]い=付き合う だ から な 。 | ...We go back {長い a long way}.
 * wait .6
 [lostoffice mid time=evening] Ponkotsu slides in with a fresh strip of paper in its mouth.
 ken 92 puzzled
 ponkotsu 240 proud from=right by=slide
 * sound robot-beep
-ポンコツ3号> ピッ 。 落[お]とし主[ぬし] を 、 予測[よそく] しました=する 。 | Beep. I have a forecast. I know whose they are.
-青木> だれ です か 。 | Whose?
+ポンコツ3号> ピッ 。 落[お]とし主[ぬし] を 、 予測[よそく] しました=する 。 | {ピッ Beep}. I have {予測 a forecast}. I know whose they are.
+青木> だれ です か 。 | {だれ Whose}?
 * wait .8
 ponkotsu happy
-ポンコツ3号> タコ です 。 | An octopus.
+ポンコツ3号> タコ です 。 | {タコ An octopus}.
 * sound rimshot
 * wait 1
 ken plain
-青木> … タコ の 足[あし] は 、 八本[はっぽん] です よ 。 | ...An octopus has eight legs.
+青木> … タコ の 足[あし] は 、 八本[はっぽん] です よ 。 | ...{タコ An octopus} has {八本 eight} {足 legs}.
 * wait .8
 ponkotsu puzzled
-ポンコツ3号> … 二匹[にひき] です 。 | ...Two octopuses.
+ポンコツ3号> … 二匹[にひき] です 。 | ...{二匹 Two} octopuses.
 * react ken laugh
 [lostoffice mid time=evening] Penda turns one of the old labels over and over between their flippers.
 penda 240 plain hold=n2label,both
 ken 92 plain
-ペン田> 私[わたし] も 、 五年[ごねん] 考[かんが]えて=考える きた 。 わざと 置[お]いて=置く いる 。 それ だけ は 、 わかる 。 | I've been thinking about it for five years. Somebody's leaving them on purpose. That much I do know.
-青木> どうして 、 わざと だ と ？ | How can you tell it's on purpose?
+ペン田> 私[わたし] も 、 五年[ごねん] 考[かんが]えて=考える きた 。 わざと 置[お]いて=置く いる 。 それ だけ は 、 わかる 。 | {私 I}'ve been {考えて+きた thinking} about it for {五年 five years}. Somebody's {置いて+いる leaving} them {わざと on purpose}. {それ+だけ That much} I {わかる do know}.
+青木> どうして 、 わざと だ と ？ | {どうして How} can you tell it's {わざと on purpose}?
 * camera in to=penda zoom=1.8 in=.8
-ペン田> ひも が 、 いつも きちん と 結[むす]んで=結ぶ ある 。 捨[す]てる 靴[くつ] の ひも を 、 結[むす]ぶ 人[ひと] は いない=いる 。 | The laces are always neatly tied. Nobody ties the laces of a shoe they're throwing away.
+ペン田> ひも が 、 いつも きちん と 結[むす]んで=結ぶ ある 。 捨[す]てる 靴[くつ] の ひも を 、 結[むす]ぶ 人[ひと] は いない=いる 。 | {ひも The laces} are {いつも always} {きちん+と neatly} {結んで+ある tied}. {人+は+いない Nobody} {結ぶ ties} {ひも#2 the laces} of {靴 a shoe} they're {捨てる throwing away}.
 * wait 1
 % 変[へん] な お願[ねが]い | A Strange Request
 [lostoffice mid cut=fade] The next day. A visitor stands in the doorway holding a large sack of shoes, looking as if they've already decided to go home.
@@ -139,30 +139,30 @@ ken 92 plain
 + doorway 92 250 150 back
 mei 92 sweat front,front hold=n2shoebag,both,70
 ken 250 happy
-メイ> あの … 。 変[へん] な お願[ねが]い な ん です けど 。 | Um... This is going to sound strange.
-青木> どうぞ 。 変[へん] な 物[もの] なら 、 たくさん あります=ある 。 | Go ahead. Strange things are all we have.
+メイ> あの … 。 変[へん] な お願[ねが]い な ん です けど 。 | {あの Um}... This is going to sound {変 strange}.
+青木> どうぞ 。 変[へん] な 物[もの] なら 、 たくさん あります=ある 。 | {どうぞ Go ahead}. {変 Strange} {物 things} are all we have.
 * wait .6
 mei sweat
 * camera in to=mei zoom=1.7 in=.8
-?> メイ | 左[ひだり] の 靴[くつ] だけ 、 余[あま]って=余る いません=いる か 。 二十五[にじゅうご] センチ の 。 | Would you happen to have any spare left shoes? Only left ones, twenty-five centimeters. | 青木
-- right | 差[さ]し支[つか]え なければ=ない 、 ご事情[じじょう] を 伺[うかが]って=伺う も よろしい です か 。 | If you don't mind my asking, could you tell me a little more?
-- near | 差[さ]し支[つか]え が あれば=ある 、 ご事情[じじょう] を 伺[うかが]って=伺う も よろしい です か 。 | If you do mind my asking, could you tell me a little more? | … 差[さ]し支[つか]え が 、 あった=ある ほう が いい ん です か 。 | ...So it's better if I do mind?
-- wrong | 左[ひだり] だけ 、 です か 。 変[か]わった=変わる ご趣味[しゅみ] です ね 。 | Only left ones? That's an unusual hobby. | … やっぱり 、 変[へん] です よ ね 。 帰[かえ]ります=帰る 。 | ...I knew it was strange. I'll go.
+?> メイ | 左[ひだり] の 靴[くつ] だけ 、 余[あま]って=余る いません=いる か 。 二十五[にじゅうご] センチ の 。 | Would you happen to have any {余って+いません spare} {左 left} {靴 shoes}? {だけ Only} left ones, {二十五 twenty-five} {センチ centimeters}. | 青木
+- right | 差[さ]し支[つか]え なければ=ない 、 ご事情[じじょう] を 伺[うかが]って=伺う も よろしい です か 。 | {差し支え+なければ If you don't mind} my asking, {伺って+も+よろしい+です+か could you tell me} a little more?
+- near | 差[さ]し支[つか]え が あれば=ある 、 ご事情[じじょう] を 伺[うかが]って=伺う も よろしい です か 。 | {差し支え+が+あれば If you do mind} my asking, {伺って+も+よろしい+です+か could you tell me} a little more? | … 差[さ]し支[つか]え が 、 あった=ある ほう が いい ん です か 。 | ...So it's {ほう+が+いい better} if I {あった do} {差し支え mind}?
+- wrong | 左[ひだり] だけ 、 です か 。 変[か]わった=変わる ご趣味[しゅみ] です ね 。 | {だけ Only} {左 left} ones? That's an {変わった unusual} {ご趣味 hobby}. | … やっぱり 、 変[へん] です よ ね 。 帰[かえ]ります=帰る 。 | ...I {やっぱり knew} it was {変 strange}. I'll {帰ります go}.
 * camera home in=.5
 mei plain
-メイ> あ=ある 、 はい 。 見[み]て=見る もらう の が 、 早[はや]い です ね 。 | Oh, sure. It's quicker if I just show you.
+メイ> あ=ある 、 はい 。 見[み]て=見る もらう の が 、 早[はや]い です ね 。 | {あ Oh}, {はい sure}. It's {早い quicker} if I just {見て+もらう show} you.
 [tone close] Two feet, seen from the front. The left one wears a light blue sneaker. The right one wears a tall black shoe with thick soles and wide straps.
 + n2feetmei 170 108 150
 * wait 1.4
-メイ> 右足[みぎあし] は 、 足[あし] に 合[あ]わせて=合わせる 作[つく]って=作る もらった=もらう 靴[くつ] です 。 だから 、 買[か]った=買う 靴[くつ] は 、 左[ひだり] しか 使[つか]いません=使う 。 | The one on my right foot is made to fit me. So when I buy a pair, I only use the left. | off
+メイ> 右足[みぎあし] は 、 足[あし] に 合[あ]わせて=合わせる 作[つく]って=作る もらった=もらう 靴[くつ] です 。 だから 、 買[か]った=買う 靴[くつ] は 、 左[ひだり] しか 使[つか]いません=使う 。 | The one on my {右足 right foot} is {作って made} to {合わせて fit} me. {だから So} when I {買った buy} a pair, I {しか only} {使いません use} {左 the left}. | off
 [lostoffice mid] The visitor holds the sack open so Aoki can see inside.
 mei 92 happy front,front hold=n2shoebag,both,90
 ken 250 puzzled
 * sound paper
 * mark mei
-メイ> 右[みぎ] だけ 、 家[いえ] に 十足[じゅっそく] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | I've got ten right shoes at home. I've never worn any of them. It seems such a waste to throw them out.
+メイ> 右[みぎ] だけ 、 家[いえ] に 十足[じゅっそく] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | I've got {十足 ten} {右 right} shoes at {家 home}. I've {一度+も never} {履いて worn} any of them. It seems {もったいなくて such a waste} to {捨てられなくて throw them out}.
 * wait .6
-メイ> どこ か に 、 逆[ぎゃく] の 人[ひと] が いない=いる か な 、 って 。 | I keep wondering if there's somebody out there who's the other way round.
+メイ> どこ か に 、 逆[ぎゃく] の 人[ひと] が いない=いる か な 、 って 。 | I keep wondering if there's {人 somebody} {どこ+か out there} who's {逆 the other way round}.
 * react ken surprised
 ken shock
 * sound sparkle
@@ -172,46 +172,46 @@ mei 62 puzzled
 + n2madeshoe 50 196 27
 + n2blueshoe 73 196 30
 ken 168 shock
-penda 284 shock
-青木> 係長[かかりちょう] ！ いる ん です 、 逆[ぎゃく] の 人[ひと] が ！ | Chief! There is! There's somebody the other way round!
+penda 284 shock hip,hip
+青木> 係長[かかりちょう] ！ いる ん です 、 逆[ぎゃく] の 人[ひと] が ！ | {係長 Chief}! There {いる is}! There's {人 somebody} {逆 the other way round}!
 * wait .8
 penda love
 * wait .6
-ペン田> 五年[ごねん] … 。 五年[ごねん] 、 探[さが]して=探す いた=いる 。 | Five years... I've been looking for five years.
+ペン田> 五年[ごねん] … 。 五年[ごねん] 、 探[さが]して=探す いた=いる 。 | {五年 Five years}... I've been {探して+いた looking for} five years.
 * wait .6
 penda plain
-ペン田> だが 、 待[ま]て=待つ 。 まだ 、 持[も]ち主[ぬし] の 物[もの] だ 。 本人[ほんにん] に 聞[き]かない=聞く かぎり 、 渡[わた]す わけ に は いかん 。 | Wait. They still belong to somebody. Unless we ask the owner, we can't hand them over.
+ペン田> だが 、 待[ま]て=待つ 。 まだ 、 持[も]ち主[ぬし] の 物[もの] だ 。 本人[ほんにん] に 聞[き]かない=聞く かぎり 、 渡[わた]す わけ に は いかん 。 | {待て Wait}. They {まだ still} belong to somebody. {聞かない+かぎり Unless we ask} {本人 the owner}, we {わけ+に+は+いかん can't} {渡す hand} them over.
 mei sad
-青木> では 、 聞[き]きましょう=聞く 。 本人[ほんにん] に 。 | Then let's ask. The owner.
+青木> では 、 聞[き]きましょう=聞く 。 本人[ほんにん] に 。 | {では Then} {聞きましょう let's ask}. {本人 The owner}.
 * wait .6
-ペン田> … どう やって=やる だ 。 | ...How?
+ペン田> … どう やって=やる だ 。 | ...{どう+やって How}?
 % 張[は]り込[こ]み | The Stakeout
 [station wide time=evening cut=iris] The station, by the outside of the slot. Two plants stand against the wall. One of them has yellow eyebrows.
 * clock 17:20
 * noise platform
 + n2slotwall 146 92 100 back
-penda 236 plain down,down hold=none
+penda 236 plain hip,hip hold=none
 + n2bush 236 196 150
 ken 60 plain
 + n2bush 60 196 130
 * wait 1.4
-青木> 係長[かかりちょう] 。 眉毛[まゆげ] が 、 出[で]て=出る います=いる 。 | Chief. Your eyebrows are showing. | whisper
+青木> 係長[かかりちょう] 。 眉毛[まゆげ] が 、 出[で]て=出る います=いる 。 | {係長 Chief}. Your {眉毛 eyebrows} are {出て+います showing}. | whisper
 * wait .5
-penda sweat down,down hold=none
-ペン田> 生[う]まれつき=生まれる だ 。 | I was born this way. | whisper
+penda sweat hip,hip hold=none
+ペン田> 生[う]まれつき=生まれる だ 。 | I was {生まれつき born this way}. | whisper
 * wait .6
-青木> 来[く]る でしょう=だ か 。 | Do you think they'll come? | whisper
-penda plain down,down hold=none
-ペン田> 靴[くつ] を 入[い]れた=入れる 人間[にんげん] は 、 次[つぎ] の 日[ひ] も 来[く]る 。 気[き] に なって=なる 、 眠[ねむ]れない=眠る から な 。 | Whoever left the shoe will be back the next day. They'll have lain awake wondering about it. | whisper
+青木> 来[く]る でしょう=だ か 。 | {でしょう+か Do you think} they'll {来る come}? | whisper
+penda plain hip,hip hold=none
+ペン田> 靴[くつ] を 入[い]れた=入れる 人間[にんげん] は 、 次[つぎ] の 日[ひ] も 来[く]る 。 気[き] に なって=なる 、 眠[ねむ]れない=眠る から な 。 | {人間 Whoever} {入れた left} {靴 the shoe} will {来る be back} {次+の+日 the next day}. They'll have {眠れない lain awake} wondering about it. | whisper
 * wait .6
-青木> … 経験[けいけん] が 、 ある みたい=みる です ね 。 | ...You sound as if you know the feeling. | whisper
-penda sweat down,down hold=none
+青木> … 経験[けいけん] が 、 ある みたい=みる です ね 。 | ...You {みたい sound as if} you know the feeling. | whisper
+penda sweat hip,hip hold=none
 * wait 1
 * sound robot-beep
 ponkotsu 312 proud from=right by=slide in=.8
-ポンコツ3号> ピッ 。 張[は]り込[こ]み中[ちゅう] 、 異常[いじょう] なし 。 | Beep! Stakeout in progress. Nothing to report. | shout
-penda angry down,down hold=none
-青木> しーっ ！ | Shh! | whisper
+ポンコツ3号> ピッ 。 張[は]り込[こ]み中[ちゅう] 、 異常[いじょう] なし 。 | {ピッ Beep}! {張り込み中 Stakeout in progress}. {異常+なし Nothing to report}. | shout
+penda angry hip,hip hold=none
+青木> しーっ ！ | {しーっ Shh}! | whisper
 * react ponkotsu shy
 [station wide time=evening] An older man in a cardigan stops in front of the slot, looks left and right, and then peers at it.
 * clock 17:29
@@ -224,12 +224,12 @@ jii 124 plain face=-1
 * wait 1
 jii 124 puzzled face=1
 * wait 1
-林> … まだ 、 ある か な 。 | ...Are they still there? | whisper
+林> … まだ 、 ある か な 。 | ...Are they {まだ still} {ある there}? | whisper
 * wait .8
 jii sad
-林> ない=ある な 。 だれ か 、 もらって=もらう くれた=くれる か な 。 | No. Maybe somebody took them. | whisper
+林> ない=ある な 。 だれ か 、 もらって=もらう くれた=くれる か な 。 | {ない No}. Maybe {だれ+か somebody} {もらって+くれた took} them. | whisper
 * wait .6
-林> 履[は]き心地[ごこち] は 、 いい 靴[くつ] だ から な あ=ある 。 | They're such comfortable shoes, after all. | whisper
+林> 履[は]き心地[ごこち] は 、 いい 靴[くつ] だ から な あ=ある 。 | They're such {履き心地+いい comfortable} {靴 shoes}, after all. | whisper
 * wait .8
 [tone close time=evening] Two feet, seen from the front. This time the right one wears a red sneaker, and the left one a tall black shoe with wide straps.
 + n2feetjii 170 108 150
@@ -238,20 +238,20 @@ jii sad
 + n2bush 336 214 120
 jii 92 shock
 ken 250 plain from=right by=walk
-青木> あの 、 すみません 。 靴[くつ] の こと で … | Excuse me. It's about the shoes...
+青木> あの 、 すみません 。 靴[くつ] の こと で … | {あの+すみません Excuse me}. It's {こと about} {靴 the shoes}...
 * sound record-scratch
 jii sweat
 * wait .6
-林> … 見[み]られて=見る いた=いる か 。 | ...So you saw me.
+林> … 見[み]られて=見る いた=いる か 。 | ...So you {見られて+いた saw me}.
 * wait .8
 jii sad
-林> 捨[す]てる に は 、 新[あたら]しすぎて ね 。 ここ なら 、 取[と]って=取る おいて=おく くれる と 聞[き]いた=聞く もの だ から 。 | They're too new to throw out, you see. And I'd heard that you people keep things.
+林> 捨[す]てる に は 、 新[あたら]しすぎて ね 。 ここ なら 、 取[と]って=取る おいて=おく くれる と 聞[き]いた=聞く もの だ から 。 | They're {新しすぎて too new} to {捨てる throw out}, you see. And I'd {聞いた heard} that you people {取って+おいて keep} things.
 ken happy
 * wait .6
-?> 林 | やはり 、 迷惑[めいわく] だった か な 。 | I suppose I've been a nuisance. | 青木
-- right | 迷惑[めいわく] どころ か 、 待[ま]って=待つ いる 人[ひと] が いる ん です 。 | Far from it. There's somebody waiting for them.
-- near | 迷惑[めいわく] な ばかり か 、 待[ま]って=待つ いる 人[ひと] まで いる ん です 。 | You're not only a nuisance, there's even somebody waiting for them. | 迷惑[めいわく] な うえ に 、 待[ま]たせて=待つ も いる の か … 。 それ は 、 申[もう]し訳[わけ]ない 。 | A nuisance, and I'm keeping somebody waiting too... I do apologize.
-- wrong | ええ 。 棚[たな] が いっぱい で 、 困[こま]って=困る いました=いる 。 | Yes, actually. Our shelves are full. | … すまなかった=すまない 。 もう 、 来[こ]ない=来る よ 。 | ...I'm sorry. I won't come again.
+?> 林 | やはり 、 迷惑[めいわく] だった か な 。 | I {やはり suppose} I've been {迷惑 a nuisance}. | 青木
+- right | 迷惑[めいわく] どころ か 、 待[ま]って=待つ いる 人[ひと] が いる ん です 。 | {どころ+か Far from it}. {いる There's} {人 somebody} {待って+いる waiting} for them.
+- near | 迷惑[めいわく] な ばかり か 、 待[ま]って=待つ いる 人[ひと] まで いる ん です 。 | You're {ばかり+か not only} {迷惑 a nuisance}, there's {まで even} {人 somebody} {待って+いる waiting} for them. | 迷惑[めいわく] な うえ に 、 待[ま]たせて=待つ も いる の か … 。 それ は 、 申[もう]し訳[わけ]ない 。 | {迷惑 A nuisance}, {うえ+に and} I'm {待たせて+いる keeping somebody waiting} {も too}... I do {申し訳ない apologize}.
+- wrong | ええ 。 棚[たな] が いっぱい で 、 困[こま]って=困る いました=いる 。 | {ええ Yes}, actually. Our {棚 shelves} are {いっぱい full}. | … すまなかった=すまない 。 もう 、 来[こ]ない=来る よ 。 | ...{すまなかった I'm sorry}. I {来ない won't come} {もう again}.
 ?? 林[はやし] さん は 、 なぜ 左[ひだり] の 靴[くつ] を 置[お]いて=置く いきました=いく か 。 | 新[あたら]しくて=新しい 、 捨[す]てる の が もったいなかった=もったいない から です 。 | 左[ひだり] の 靴[くつ] が 、 きつかった=きつい から です 。 | 靴[くつ] を 落[お]とした=落とす こと に 気[き]づかなかった=気づく から です 。
 = sole | He only uses the right shoe of each pair. The left ones had never been worn, and were too new to throw out. | Why did Hayashi leave the left shoes?
 ^ 林[はやし] さん が 使[つか]う の は 、 右[みぎ] の 靴[くつ] だけ です 。 左[ひだり] は 一度[いちど] も 履[は]いて いない 新品[しんぴん] な の で 、 捨[す]てられなかった の です 。
@@ -259,11 +259,11 @@ ken happy
 [lostoffice close time=evening] Penda, with their mind made up at last.
 * noise none
 penda C proud
-ペン田> 例外[れいがい] を 、 認[みと]める 。 ボタン だ 。 | I'm allowing an exception. For the button.
+ペン田> 例外[れいがい] を 、 認[みと]める 。 ボタン だ 。 | I'm {認める allowing} {例外 an exception}. For {ボタン the button}.
 * sound stamp-thud
 [tabletop close time=night] The record from the slot, close up.
 + n2recordbig 170 100 150
-青木> 届[とど]けた=届ける の は 、 うち=うつ の 会社[かいしゃ] の 人[ひと] です 。 | Somebody who works here handed it in. | off
+青木> 届[とど]けた=届ける の は 、 うち=うつ の 会社[かいしゃ] の 人[ひと] です 。 | {人 Somebody} who works {うち+の+会社 here} {届けた handed it in}. | off
 * wait .6
 &= good | 逆[ぎゃく] の 人[ひと] | The Other Way Round | 〜どころか means "far from it, the opposite is true". 〜ばかりか adds something more of the same kind, so 迷惑なばかりか starts by agreeing that it's a nuisance.
 ^ 「 〜 どころ か 」 は 「 まったく 反対[はんたい] に 」 、 「 〜 ばかり か 」 は 「 それ だけ で なく 、 さらに 」 と いう 意味[いみ] です 。
@@ -271,12 +271,12 @@ penda C proud
 jii 92 puzzled
 ken 250 happy
 * wait 1.4
-林> 待[ま]って=待つ いる ？ … 左[ひだり] だけ の 靴[くつ] を ？ | Waiting? ...For left shoes?
-青木> 二十五[にじゅうご] センチ 。 左[ひだり] だけ 、 です 。 | Twenty-five centimeters. Only left ones.
+林> 待[ま]って=待つ いる ？ … 左[ひだり] だけ の 靴[くつ] を ？ | {待って+いる Waiting}? ...For {左 left} {靴 shoes}?
+青木> 二十五[にじゅうご] センチ 。 左[ひだり] だけ 、 です 。 | {二十五 Twenty-five} {センチ centimeters}. {だけ Only} {左 left} ones.
 * wait .8
 jii love
 * react jii laugh
-林> … 世[よ]の中[なか] は 、 広[ひろ]い なあ 。 | ...It's a big world, isn't it?
+林> … 世[よ]の中[なか] は 、 広[ひろ]い なあ 。 | ...It's a {広い big} {世の中 world}, isn't it?
 &= oops | 追[お]いかけろ=追いかける ！ | After Them! | 〜どころか means "far from it, the opposite is true". Say yes to "Have I been a nuisance?", and a polite person will leave. Fast.
 ^ 「 〜 どころ か 」 は 「 まったく 反対[はんたい] に 」 と いう 意味[いみ] です 。 「 迷惑[めいわく] だった か な 」 に 「 はい 」 と 答[こた]える と 、 遠慮[えんりょ] 深[ふか]い 人[ひと] は 、 急[いそ]いで 帰[かえ]って しまいます 。
 [station wide time=evening] The man has already hurried away. Aoki, Penda and Ponkotsu go after him, in order of speed.
@@ -284,13 +284,13 @@ jii love
 * sound running
 * wait .8
 ken 60 shock from=left by=run
-青木> 待[ま]って=待つ ください=下さる ！ 迷惑[めいわく] じゃ ない=ある です ！ | Please wait! You're not a nuisance!
+青木> 待[ま]って=待つ ください=下さる ！ 迷惑[めいわく] じゃ ない=ある です ！ | {ください Please} {待って wait}! You're {じゃ+ない not} {迷惑 a nuisance}!
 ken offR by=run
-penda 120 sweat from=left by=walk
-ペン田> 大歓迎[だいかんげい] だ ー ！ | You're very welcome heeere!
+penda 120 sweat hip,hip from=left by=walk
+ペン田> 大歓迎[だいかんげい] だ ー ！ | You're {大歓迎 very welcome} heeere!
 penda offR by=walk
 ponkotsu 120 happy from=left by=slide in=2
-ポンコツ3号> ピッ 。 タコ が 、 逃[に]げました=逃げる 。 | Beep. The octopus is getting away.
+ポンコツ3号> ピッ 。 タコ が 、 逃[に]げました=逃げる 。 | {ピッ Beep}. {タコ The octopus} is {逃げました getting away}.
 &= always
 [station mid time=evening cut=fade] A bench on the platform. The two visitors sit side by side with a sack of shoes between them.
 * noise platform
@@ -300,60 +300,60 @@ mei 92 happy pose=sit
 jii 250 happy pose=sit
 + n2shoebag 171 176 90
 * wait .8
-メイ> 二十五[にじゅうご] センチ 、 です か 。 | You're a twenty-five?
-林> 二十五[にじゅうご] センチ だ 。 | Twenty-five.
+メイ> 二十五[にじゅうご] センチ 、 です か 。 | You're a {二十五 twenty-five}?
+林> 二十五[にじゅうご] センチ だ 。 | {二十五 Twenty-five}.
 * wait .5
 mei laugh
-メイ> 何年[なんねん] も 、 右足[みぎあし] の 人[ひと] を 探[さが]して=探す いました=いる 。 | I've been looking for a right-foot person for years.
-林> 私[わたし] は 、 探[さが]す の を 、 あきらめて=あきらめる いた=いる よ 。 | I'd given up looking.
+メイ> 何年[なんねん] も 、 右足[みぎあし] の 人[ひと] を 探[さが]して=探す いました=いる 。 | I've been {探して+いました looking for} a {右足 right-foot} {人 person} {何年+も for years}.
+林> 私[わたし] は 、 探[さが]す の を 、 あきらめて=あきらめる いた=いる よ 。 | {私 I'd} {あきらめて+いた given up} {探す looking}.
 * wait .6
-メイ> 私[わたし] 、 この 色[いろ] 、 好[す]き です 。 | I like this color.
-林> 私[わたし] は 、 そっち の 青[あお] が いい 。 | And I like that blue.
+メイ> 私[わたし] 、 この 色[いろ] 、 好[す]き です 。 | {私 I} {好き like} {この this} {色 color}.
+林> 私[わたし] は 、 そっち の 青[あお] が いい 。 | And {私 I} {いい like} {そっち that} {青 blue}.
 * sound sparkle
 [tone close time=evening] Two shoes side by side, a red left one and a blue right one. They don't match at all, and look fine together.
 + n2mixed 184 108 128
 * wait 1.4
 * mark pair
-メイ> これから は 、 一足[いっそく] を 二人[ふたり] で 買[か]いません=買う か 。 | From now on, why don't we buy one pair between us? | off
+メイ> これから は 、 一足[いっそく] を 二人[ふたり] で 買[か]いません=買う か 。 | {これから From now on}, {買いません+か why don't we buy} {一足 one pair} {二人+で between us}? | off
 [lostoffice mid time=evening] Penda writes on the last of ten labels and holds it up to read it once more.
 penda 240 happy hold=n2label,both
 ken 92 happy
 * wait .6
-ペン田> 「 落[お]とし物[もの] で は なかった=ない 。 置[お]いて=置く 、 待[ま]って=待つ いた=いる 。 」 | "Not lost. Left here, and waiting."
+ペン田> 「 落[お]とし物[もの] で は なかった=ない 。 置[お]いて=置く 、 待[ま]って=待つ いた=いる 。 」 | "{で+は+なかった Not} {落とし物 lost}. {置いて Left} here, and {待って+いた waiting}."
 * wait .8
-青木> … 五年[ごねん] 、 かかりました=かかる ね 。 | ...It only took five years.
+青木> … 五年[ごねん] 、 かかりました=かかる ね 。 | ...It only {かかりました took} {五年 five years}.
 penda proud
-ペン田> 急行便[きゅうこうびん] より は 、 早[はや]い 。 | Faster than express delivery.
+ペン田> 急行便[きゅうこうびん] より は 、 早[はや]い 。 | {早い Faster} {より than} {急行便 express delivery}.
 * react ken laugh
 * wait 1
 [station mid time=evening] The man is about to go when he remembers something.
 jii 250 plain
 ken 92 happy
-林> そう いえば 、 四日前[よっかまえ] も 、 この くらい の 時間[じかん] に 、 人[ひと] が いた=いる よ 。 | Come to think of it, there was somebody here four days ago, around this time.
+林> そう いえば 、 四日前[よっかまえ] も 、 この くらい の 時間[じかん] に 、 人[ひと] が いた=いる よ 。 | {そう+いえば Come to think of it}, {いた there was} {人 somebody} here {四日前 four days ago}, {この+くらい+の+時間 around this time}.
 ken plain
 * wait .6
-林> 白[しろ]い 封筒[ふうとう] を 持[も]って=持つ ね 。 入[い]れる=入る まで 、 十分[じゅっぷん] も 立[た]って=立つ いた=いる 。 | They had a white envelope. They stood there for ten whole minutes before they put it in.
+林> 白[しろ]い 封筒[ふうとう] を 持[も]って=持つ ね 。 入[い]れる=入る まで 、 十分[じゅっぷん] も 立[た]って=立つ いた=いる 。 | They {持って had} a {白い white} {封筒 envelope}. They {立って+いた stood} there for {十分 ten whole minutes} {まで before} they {入れる put} it in.
 * camera in to=jii zoom=1.7 in=1
 * mark bow
-林> 入[い]れた=入れる あと 、 深[ふか]く=深い 、 頭[あたま] を 下[さ]げて=下げる いた=いる 。 | And after that, they bowed. Very deeply.
+林> 入[い]れた=入れる あと 、 深[ふか]く=深い 、 頭[あたま] を 下[さ]げて=下げる いた=いる 。 | And {入れた+あと after that}, they {頭+を+下げて+いた bowed}. Very {深く deeply}.
 * wait 1.2
 [station wide time=evening] Penda has gone quite still. Ponkotsu rolls up, listening.
 ken 92 shock
-penda 180 shock down,down hold=none
+penda 180 shock hip,hip hold=none
 jii 292 plain
 + n2redshoe 283 196 30
 + n2madeshoe 301 196 27
-青木> どんな 人[ひと] でした か ！ | What did they look like?
-林> 背中[せなか] しか 見[み]て=見る いない=いる が … 。 頭[あたま] の 上[うえ] が 、 きらっと 光[ひか]って=光る いた=いる な 。 | I only saw their back... But something was shining on top of their head.
+青木> どんな 人[ひと] でした か ！ | {どんな What} did they look like?
+林> 背中[せなか] しか 見[み]て=見る いない=いる が … 。 頭[あたま] の 上[うえ] が 、 きらっと 光[ひか]って=光る いた=いる な 。 | I {しか only} {見て saw} their {背中 back}... {が But} something was {光って+いた shining} {上 on top of} their {頭 head}.
 * sound sparkle
 * wait 1.4
 ponkotsu 40 love from=left by=slide
 * sound robot-beep
-ポンコツ3号> ピッ 。 予測[よそく] 。 天使[てんし] です 。 | Beep. My forecast: an angel.
+ポンコツ3号> ピッ 。 予測[よそく] 。 天使[てんし] です 。 | {ピッ Beep}. My {予測 forecast}: {天使 an angel}.
 * wait 1
 * camera in to=penda zoom=1.9 in=1.5
 penda plain
-ペン田> … 頭[あたま] を 、 下[さ]げた=下げる 。 | ...They bowed. | think
+ペン田> … 頭[あたま] を 、 下[さ]げた=下げる 。 | ...They {頭+下げた bowed}. | think
 * wait 1.6
 [corridor wide time=evening cut=fade] The corridor, as the lights come on. Ōgami walks past with a sheet of paper, and stops to look for his glasses. They're on top of his head.
 * clock none
@@ -370,8 +370,8 @@ boss chin,down face=1
 * noise office
 penda 240 puzzled hold=paper,both
 ken 92 puzzled
-ペン田> 「 ご参考[さんこう] まで 」 … 。 | "For your information"...
-青木> 何[なん] の 参考[さんこう] です か 。 | Information about what?
+ペン田> 「 ご参考[さんこう] まで 」 … 。 | "{ご参考+まで For your information}"...
+青木> 何[なん] の 参考[さんこう] です か 。 | {参考 Information} about {何 what}?
 ? メイ さん と 林[はやし] さん は 、 これから どう する つもり です か 。 | 一足[いっそく] の 靴[くつ] を 、 二人[ふたり] で 分[わ]けます=分ける 。 | 同[おな]じ 色[いろ] の 靴[くつ] を 、 二足[にそく] ずつ 買[か]います=買う 。 | 左[ひだり] の 靴[くつ] を 、 お店[みせ] に 返[かえ]します=返す 。
 = pair | One of them wears only left shoes and the other only right ones. One pair is exactly enough for both. | What are Mei and Hayashi going to do from now on?
 ^ メイ さん は 左[ひだり] だけ 、 林[はやし] さん は 右[みぎ] だけ を 使[つか]います 。 一足[いっそく] 買[か]えば 、 二人[ふたり] に ちょうど いい の です 。
