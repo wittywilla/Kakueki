@@ -2,11 +2,13 @@
 import { h, api, S, sheet, toast, copyText } from './core.js';
 import { keyFor } from './account.js';
 import { mike } from './mascot.js';
+import { watching } from './server-art.js';
 
 export const when = t => (t ? new Date(t).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }) : 'Never'), day = t => (t ? new Date(t).toLocaleDateString('en-GB', { dateStyle: 'medium' }) : 'Not yet'), clock = t => new Date(t).toLocaleTimeString('en-GB', { timeStyle: 'short' });
 const midnight = t => new Date(t).setHours(0, 0, 0, 0);
 // "Today", "Yesterday", a weekday, then the date.
 export const near = t => { if (!t) return 'Not yet'; const n = Math.round((midnight(Date.now()) - midnight(t)) / 864e5); return n <= 0 ? 'Today' : n === 1 ? 'Yesterday' : n < 7 ? new Date(t).toLocaleDateString('en-GB', { weekday: 'long' }) : day(t); };
+export const lower = t => t.replace(/^(Today|Yesterday)$/, x => x.toLowerCase());
 export const size = b => (b > 1e9 ? (b / 1e9).toFixed(b > 1e10 ? 0 : 1) + ' GB' : b > 1e6 ? (b / 1e6).toFixed(b > 1e7 ? 0 : 1) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB');
 export const plural = (n, w, many = w + 's') => `${n.toLocaleString('en')} ${n === 1 ? w : many}`;
 // Small things remembered on this device only, such as a hidden checklist. Nothing here matters if it's lost.
@@ -16,7 +18,7 @@ export const note = { get: k => { try { return JSON.parse(localStorage.getItem('
 function unlock() {
   return new Promise(done => {
     let ok = false; const pw = h('input.type', { type: 'password', autocomplete: 'current-password', id: 'sv-pw', required: true }), err = h('p.err', { role: 'alert' }), go = h('button.btn.main.wide', 'Continue');
-    const close = sheet('Confirm it\'s you', h('form.form.report', { onsubmit: async e => { e.preventDefault(); err.textContent = ''; go.disabled = true; go.textContent = 'Checking…'; try { await api('admin/unlock', { key: await keyFor(S.user.name, pw.value) }); ok = true; close(); } catch (x) { err.textContent = x.status ? x.message : 'The server isn\'t answering. Try again in a moment.'; pw.select(); } finally { go.disabled = false; go.textContent = 'Continue'; } } }, h('h2', 'Confirm it\'s you'), h('p.muted', 'Enter your password to make changes. You won\'t be asked again for 15 minutes.'), h('input', { type: 'text', autocomplete: 'username', value: S.user.name, hidden: true }), h('label', { for: 'sv-pw' }, 'Password'), pw, err, go));
+    const close = sheet('Confirm it\'s you', h('form.form.report', { onsubmit: async e => { e.preventDefault(); err.textContent = ''; go.disabled = true; go.textContent = 'Checking…'; try { await api('admin/unlock', { key: await keyFor(S.user.name, pw.value) }); ok = true; close(); } catch (x) { err.textContent = x.status ? x.message : 'The server isn\'t answering. Try again in a moment.'; pw.select(); } finally { go.disabled = false; go.textContent = 'Continue'; } } }, watching('conductor', '.peek'), h('h2', 'Confirm it\'s you'), h('p.muted', 'Enter your password to make changes. You won\'t be asked again for 15 minutes.'), h('input', { type: 'text', autocomplete: 'username', value: S.user.name, hidden: true }), h('label', { for: 'sv-pw' }, 'Password'), pw, err, go));
     cancel(); document.querySelector('#sheet-root dialog').addEventListener('close', () => done(ok)); pw.focus();
   });
 }
@@ -36,14 +38,14 @@ export const choose = (title, text, list) => new Promise(done => {
 // Every change that can't simply be changed back says what will happen first. danger: red, and the safe button has the focus. type: a name to type, for the few that lose something.
 export const ask = (title, text, yes, { points = [], danger, type, above } = {}) => new Promise(done => {
   let ok = false; const word = type && h('input.type', { id: 'sv-word', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, oninput: () => { go.disabled = word.value.trim().toLowerCase() !== type.toLowerCase(); } }), go = h('button.btn.main.wide' + (danger ? '.danger' : ''), { disabled: !!type });
-  go.append(yes); const close = sheet(title, h('form.ask', { onsubmit: e => { e.preventDefault(); ok = true; close(); } }, h('h2', title), above, text && h('p', text), points.length > 0 && h('ul.points', points.map(([good, t]) => h('li', { class: good ? 'good' : 'mind' }, icon(good ? 'check' : 'alert'), h('span', t)))), type && [h('label', { for: 'sv-word' }, 'Type ', h('strong', type), ' to confirm'), word], go));
+  go.append(yes); const close = sheet(title, h('form.ask', { onsubmit: e => { e.preventDefault(); ok = true; close(); } }, !danger && watching('think', '.peek'), h('h2', title), above, text && h('p', text), points.length > 0 && h('ul.points', points.map(([good, t]) => h('li', { class: good ? 'good' : 'mind' }, icon(good ? 'check' : 'alert'), h('span', t)))), type && [h('label', { for: 'sv-word' }, 'Type ', h('strong', type), ' to confirm'), word], go));
   const no = cancel(); document.querySelector('#sheet-root dialog').addEventListener('close', () => done(ok)); (word || (danger ? no : go)).focus();
 });
 export const toggle = (id, title, help, on, save, more) => h('label.switch', h('input', { type: 'checkbox', id, checked: on, ...more, onchange: async e => { const b = e.target, want = b.checked; b.disabled = true; try { await save(want); } catch (x) { b.checked = !want; oops(x); } finally { b.disabled = false; refocus(b); } } }), h('span', h('strong', title), h('small', help)));
 
 const STEPS = 'The server is restarting. This page comes back by itself, usually in a few seconds.';
 export async function comeBack(page, msg) {
-  const say = h('p', STEPS), box = h('section.panel.wait', { role: 'status' }, h('div.spin', { 'aria-hidden': 'true' }), h('h1', msg), say); page.replaceChildren(box); page.focus({ preventScroll: true });
+  const say = h('p', STEPS), box = h('section.panel.wait', { role: 'status' }, watching(), h('div.spin', { 'aria-hidden': 'true' }), h('h1', msg), say); page.replaceChildren(box); page.focus({ preventScroll: true });
   await new Promise(r => setTimeout(r, 2500)); for (let i = 0; i < 90; i++) { if (!box.isConnected) return; if (await fetch('/api/status', { cache: 'no-store' }).then(r => r.ok, () => false)) return location.reload(); if (i === 20) say.textContent = 'Still waiting. A big update can take a minute.'; await new Promise(r => setTimeout(r, 1000)); }
   box.replaceChildren(h('h1', 'Kakueki hasn\'t come back yet'), h('p', 'Look at its window on the server computer. If it has stopped, start it again there, then try this page.'), h('button.btn.main', { type: 'button', onclick: () => location.reload() }, 'Try again'));
 }

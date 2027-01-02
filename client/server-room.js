@@ -2,7 +2,8 @@
 import { ready } from './parental.js';
 import { h, add, fill, api, S, sheet } from './core.js';
 import { mike } from './mascot.js';
-import { icon, docs, guide, SAYS, signal } from './server-ui.js';
+import { icon, docs, guide, note, plural, signal } from './server-ui.js';
+import { coming, corner, nook, outside, pic, wear } from './server-art.js';
 import { roomPath } from './server.js';
 import { check, status, worst } from './server-status.js';
 import { people } from './server-people.js';
@@ -24,39 +25,39 @@ const PAGES = [
   { id: 'updates', name: 'Updates', view: updates, about: 'New versions of Kakueki. It only looks for them when you ask.', guide: 'updates', words: 'version upgrade new release go back' },
   { id: 'lessons', name: 'Lessons', view: lessons, about: 'Change what the course teaches.', guide: 'lessons', words: 'course words kanji grammar stories edit content' },
   { id: 'stamps', name: 'Stamps', view: stamps, about: 'Stamps you make for the people on this server.', desk: 'Stamps you make for the people on this computer.', guide: 'your-own-stamps', words: 'stamp maker reward badge design picture', main: ['stamps/new', 'Make a stamp'] },
-  { id: 'options', name: 'Settings', view: settings, about: 'The voice, and choices for this server.', desk: 'The voice, and choices for this copy of Kakueki.', guide: 'settings', words: 'options preferences configuration voice' },
+  { id: 'options', name: 'Settings', view: settings, about: 'The voice, how these pages look, and choices for this server.', desk: 'The voice, how these pages look, and choices for this copy of Kakueki.', guide: 'settings', words: 'options preferences configuration voice' },
 ];
 // Things inside pages that people look for: [what it's called, page/part, other words, needs a server]
 const FINDS = [
   ['Back up now', 'backups/now', 'make save copy'], ['Restore a backup', 'backups/saved', 'undo bring back lost'], ['Bring one person back', 'backups/saved', 'undo removed deleted account person someone individual recover lost progress restore'], ['Back up every day', 'backups/daily', 'automatic daily'],
   ['Add a person', 'people/invite', 'invite family friend new account', true], ['Let people create accounts', 'people/signup', 'sign up ALLOW_SIGNUP register join'], ['Help someone back in', 'people/list', 'forgot password reset code locked out'], ['Parental controls', 'people/list', 'child kids family pin lock forgotten'], ['Remove someone', 'people/list', 'delete account user'], ['Who can reset or delete', 'people/erasing', 'erase progress account start again leave request approve'],
-  ['Connect a phone', 'devices/phone', 'qr code scan mobile', true], ['Let my home network in', 'devices/phone', 'wifi lan home HOST', true], ['Set up https', 'devices/https', 'secure certificate caddy', true], ['Use it away from home', 'devices/tailscale', 'tailscale vpn outside internet', true],
+  ['Connect a phone', 'devices/phone', 'qr code scan mobile', true], ['Let my home network in', 'devices/phone', 'wifi lan home HOST', true], ['Set up https', 'devices/https', 'secure certificate caddy', true], ['Use it away from home', 'devices/tailscale', 'tailscale vpn outside internet', true], ['Use it away from home', 'devices/away', 'remote access outside internet router port forwarding home only', true], ['Use Tailscale', 'devices/tailscale', 'vpn away from home outside private network', true],
   ['Reports', 'problems/reports', 'problem idea mistake github'], ['Server log', 'problems/log', 'errors warnings messages'],
   ['Get the voice', 'options/recorded', 'download speech audio sound'], ['Sound-by-sound listening', 'options/listening', 'pronunciation speaking microphone'], ['Extra voices', 'options/extras', 'voicevox TTS_URL'], ['Speech recognition', 'options/extras', 'whisper STT_URL'],
   ['Check for updates', 'updates/check', 'new version'], ['Where updates come from', 'updates/channel', 'channel stable beta alpha nightly testing', true], ['Go back to the last version', 'updates/back', 'undo downgrade roll back'],
   ['Make a stamp', 'stamps/new', 'create design reward badge'],
-  ['Restart Kakueki', 'status/restart', 'reboot stop start'], ['Free space', 'status/facts', 'disk storage full'], ['Version', 'status/facts', 'system node about'],
+  ['Change how these pages look', 'options/look', 'theme appearance style kawaii cute clean plain colours station office tidy desk dark light'], ['Server name', 'options/name', 'title rename call', true], ['Restart Kakueki', 'status/restart', 'reboot stop start'], ['Free space', 'status/facts', 'disk storage full'], ['Version', 'status/facts', 'system node about'],
   ['Port', 'options/port', 'PORT 4649 KAKUEKI_PORT', true], ['Who can reach the server', 'options/host', 'HOST KAKUEKI_BIND address', true], ['Where everything is saved', 'options/data', 'DATA_DIR folder', true], ['Only send sign-ins over https', 'options/secure', 'SECURE_COOKIE cookies', true], ['Your own voice programs', 'options/engines', 'TTS_URL STT_URL VOICE_ENGINES', true], ['A different course folder', 'options/content', 'CONTENT_DIR', true],
 ];
 const here = x => !S.user.desktop || !(x.server || x[3]), pages = () => PAGES.filter(here), mac = /Mac|iPhone|iPad/.test(navigator.platform), named = () => (S.user.desktop ? 'Kakueki on this computer' : 'Kakueki Server');
 const X = { d: null, v: undefined, n: undefined, draw: null }; let now = 'status', away = false, turn = 0, fetched = 0;
 
 // ---- The frame. It's built once, and only the page inside it changes.
-const nav = h('nav.map', { 'aria-label': 'Server pages' }), chip = h('a.chip', { href: '#/status' }), place = h('span.where'), here1 = h('span'), main = h('main.room', { tabindex: -1 });
+const line = outside(), nav = h('nav.map', { 'aria-label': 'Server pages' }), chip = h('a.chip', { href: '#/status' }), place = h('span.where'), here1 = h('span'), main = h('main.room', { tabindex: -1 });
 function frame() {
   document.title = named(); 
   fill(document.getElementById('app'), h('a.skip', { href: '#main', onclick: e => { e.preventDefault(); main.focus(); } }, 'Skip to the page'),
     h('header.top', h('a.brand', { href: '#/status' }, h('img', { src: '/favicon.svg', width: 26, height: 26, alt: '' }), h('strong', S.user.desktop ? ['Kakueki', h('span.wide', ' on this computer')] : named())), place, chip, h('button.find', { type: 'button', 'aria-haspopup': 'dialog', 'aria-keyshortcuts': mac ? 'Meta+K' : 'Control+K', onclick: find }, icon('search'), h('span', 'Search'), h('kbd', { 'aria-hidden': 'true' }, mac ? '⌘K' : 'Ctrl K')), h('a.leave', { href: '/' }, icon('back'), h('span', 'Back to studying'))),
-    nav, main, h('div.thumb', h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: everything }, icon('menu'), h('span.vh', 'Menu. You\'re on: '), here1), h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: find }, icon('search'), h('span', 'Search'))));
+    h('div.side', nav, nook()), main, h('div.thumb', h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: everything }, icon('menu'), h('span.vh', 'Menu. You\'re on: '), here1), h('button', { type: 'button', 'aria-haspopup': 'dialog', onclick: find }, icon('search'), h('span', 'Search'))));
 }
 const stops = () => { const { parts, todo } = X.d ? check(X, () => {}) : { parts: [], todo: [] }; return pages().map(p => {
-  const mine = parts.filter(x => x.page === p.id), tone = away ? 'wait' : p.id === 'status' ? worst(todo.map(t => t.tone)) : worst([...mine, ...todo.filter(t => t.page === p.id)].map(x => x.tone)), says = !X.d || away ? '' : p.id === 'status' ? (todo.length ? `${todo.length} to look at` : 'All working') : mine.map(x => x.says.split(', last ')[0]).join(', ');
-  return h('li', h('a', { href: '#/' + p.id, 'aria-current': p.id === now ? 'page' : null }, signal(X.d ? tone : 'wait'), h('span', h('strong', p.name), says && h('small', says))));
+  const mine = parts.filter(x => x.page === p.id), tone = away ? 'wait' : p.id === 'status' ? worst(todo.map(t => t.tone)) : worst([...mine, ...todo.filter(t => t.page === p.id)].map(x => x.tone)), says = !X.d || away ? '' : p.id === 'status' ? (todo.length ? `${plural(todo.length, 'thing')} to check` : 'All working') : mine.map(x => x.says.split(', last ')[0]).join(', ');
+  return h('li', h('a', { href: '#/' + p.id, 'aria-current': p.id === now ? 'page' : null }, signal(X.d ? tone : 'wait'), pic(p.id), h('span', h('strong', p.name), says && h('small', says))));
 }); };
 function drawFrame() {
   const on = nav.contains(document.activeElement) && document.activeElement.getAttribute('href'); fill(nav, h('ol', stops())); if (on) nav.querySelector(`[href="${on}"]`)?.focus();
-  place.textContent = S.user.desktop ? '' : X.d?.net.name || location.host;
-  const todo = X.d && !away ? check(X, () => {}).todo : [], tone = away ? 'bad' : !X.d ? 'wait' : worst(todo.map(t => t.tone)); fill(chip, h('span.sig', { 'data-tone': tone, 'aria-hidden': 'true' }), away ? 'Not answering' : !X.d ? 'Checking' : todo.length ? `Running, ${todo.length} to look at` : 'Running');
+  place.textContent = S.user.desktop ? '' : X.d?.name || X.d?.net.name || location.host; if (X.d) line.set(X.d.users);
+  const todo = X.d && !away ? check(X, () => {}).todo : [], tone = away ? 'bad' : !X.d ? 'wait' : worst(todo.map(t => t.tone)); fill(chip, h('span.sig', { 'data-tone': tone, 'aria-hidden': 'true' }), away ? 'Not answering' : !X.d ? 'Checking' : todo.length ? `Running, ${plural(todo.length, 'thing')} to check` : 'Running');
   here1.textContent = pages().find(p => p.id === now)?.name || '';
 }
 // The voice and the network take longer to ask about, so their signals come on when they're ready.
@@ -71,12 +72,12 @@ async function route() {
   // Any other address belongs to the learning app. The desktop app's own menu uses them too.
   const p = location.hash ? pages().find(x => x.id === tab) : pages()[0]; if (!p) return void location.replace(PAGES.some(x => x.id === tab) ? '#/status' : '/' + location.hash);
   const me = ++turn, arg = rest.join('/'); let mine = true; now = p.id; X.draw = null; drawFrame(); document.querySelector('#sheet-root dialog')?.close();
-  const page = h('div.page', { 'data-page': p.id }), body = h('div.body'), about = (S.user.desktop && p.desk) || p.about; if (p.about) add(page, h('header.head', h('div', h('h1', p.name), h('p', about)), p.main && (!p.main[2] || !S.user.desktop) && h('a.btn.main', { href: '#/' + p.main[0] }, p.main[1]))); add(page, body);
+  const page = h('div.page', { 'data-page': p.id }), body = h('div.body'), about = (S.user.desktop && p.desk) || p.about; if (p.about) add(page, h('header.head', { 'data-page': p.id }, corner(p.id), h('div', h('h1', p.name), h('p', about)), p.main && (!p.main[2] || !S.user.desktop) && h('a.btn.main', { href: '#/' + p.main[0] }, p.main[1]))); add(page, body);
   document.title = `${p.name} – ${named()}`; main.setAttribute('aria-busy', 'true');
-  const put = () => { if (me === turn && mine) { mine = false; fill(main, page); scrollTo(0, 0); } }, wait = setTimeout(() => { fill(body, h('div.load', h('p.vh', { role: 'status' }, 'Loading'), h('i'), h('i'), h('i'))); put(); }, 300), slow = setTimeout(() => me === turn && add(body, h('p.muted', { role: 'status' }, 'This is taking longer than usual. The server may be busy, so give it a moment.')), 6000);
+  const put = () => { if (me === turn && mine) { mine = false; fill(main, page, line.el); scrollTo(0, 0); } }, wait = setTimeout(() => { fill(body, h('div.load', h('p.vh', { role: 'status' }, 'Loading'), coming(), h('i'), h('i'), h('i'))); put(); }, 300), slow = setTimeout(() => me === turn && add(body, h('p.muted', { role: 'status' }, 'This is taking longer than usual. The server may be busy, so give it a moment.')), 6000);
   const again = async () => {
     const opened = [...body.querySelectorAll('details[open][id],[aria-expanded=true][id]')].map(x => x.id); let kids, lost = false, at;
-    try { X.d = await api('admin'); away = false; } catch (e) { away = !e.status; kids = trouble(e, again, p.about ? 'h2' : 'h1'); }
+    try { X.d = await api('admin'); away = false; if (X.d.look && X.d.look !== (note.get('look') || 'kawaii')) { note.set('look', X.d.look); wear(X.d.look); } } catch (e) { away = !e.status; kids = trouble(e, again, p.about ? 'h2' : 'h1'); }
     if (me !== turn) return;
     if (!kids) try { kids = [await p.view(X.d, again, page, arg && decodeURIComponent(arg), X)].flat(); kids.push(p.guide && guide(docs(X.d, 'SERVER', p.guide), 'Read more in the server guide')); askMore(); }
     catch (e) { if (!e.status && await fetch('/api/status', { cache: 'no-store' }).then(r => r.ok, () => false)) { console.error(e); e.ours = true; } kids = trouble(e, again, p.about ? 'h2' : 'h1'); }
@@ -84,7 +85,7 @@ async function route() {
     const on = document.activeElement; lost = body.contains(on); at = lost && on.id; fill(body, ...[kids].flat()); put(); drawFrame();
     for (const id of opened) { const x = document.getElementById(id); if (x?.tagName === 'DETAILS') x.open = true; else if (x?.getAttribute('aria-expanded') === 'false') x.click(); } if (lost) ((at && document.getElementById(at)) || main).focus({ preventScroll: true });
   };
-  await again(); if (me !== turn) return; if (arg && p.id !== 'lessons') show(arg); else main.focus({ preventScroll: true });
+  await again(); if (me !== turn) return; const first = body.querySelector('[data-first]'); if (first) first.focus({ preventScroll: true }); else if (arg && p.id !== 'lessons') show(arg); else main.focus({ preventScroll: true });
 }
 function trouble(e, again, head) {
   const box = (title, text, ...more) => h('section.panel', { role: 'alert' }, h('div.empty', mike('oops', 72), h('div', h(head, title), h('p', text), ...more))), reload = (t, to) => h('button.btn.main', { type: 'button', onclick: () => (to ? location.assign(to) : location.reload()) }, t);
@@ -109,7 +110,7 @@ function everything() {
 }
 function find() {
   const folk = (X.d?.users || []).filter(u => !u.owner).map(u => ({ t: u.name, in: 'People', to: 'people/u' + u.id, words: 'account' })), byId = id => PAGES.find(p => p.id === id);
-  const all = [...pages().map(p => ({ t: p.name, in: 'Page', to: p.id, words: `${p.words} ${(S.user.desktop && p.desk) || p.about || ''}`, page: true })), ...FINDS.filter(here).map(([t, to, words]) => ({ t, in: byId(to.split('/')[0]).name, to, words })), ...folk];
+  const all = [...pages().map(p => ({ t: p.name, in: 'Page', to: p.id, words: `${p.words} ${(S.user.desktop && p.desk) || p.about || ''}`, page: true })), ...FINDS.filter(x => here(x) && (x[1] !== 'options/name' || X.d?.name !== undefined) && (x[1] !== 'updates/back' || X.d?.canGoBack) && (!/^Use (it|Tail)/.test(x[0]) || !!X.d?.remote === (x[1] === 'devices/away' || x[0] === 'Use Tailscale'))).map(([t, to, words]) => ({ t, in: byId(to.split('/')[0]).name, to, words })), ...folk];
   const box = h('input.type', { id: 'sv-find', type: 'text', role: 'combobox', 'aria-expanded': 'true', 'aria-controls': 'sv-found', 'aria-autocomplete': 'list', 'aria-label': 'Search pages, people and settings', placeholder: 'Try "phone" or "password"', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, enterkeyhint: 'go' }), list = h('ul.hits', { role: 'listbox', id: 'sv-found', 'aria-label': 'Results' }), said = h('p.vh', { role: 'status' }), none = h('p.none', { hidden: true }); let hits = [], at = 0;
   const low = s => s.toLowerCase(), score = (x, q) => { const t = low(x.t); return t.startsWith(q) ? 0 : t.includes(' ' + q) ? 1 : t.includes(q) ? 2 : q.split(/\s+/).every(w => low(`${x.t} ${x.in} ${x.words}`).includes(w)) ? 3 : 9; };
   const mark = n => { at = n; [...list.children].forEach((li, i) => li.setAttribute('aria-selected', String(i === at))); const li = list.children[at]; if (li) { box.setAttribute('aria-activedescendant', li.id); li.scrollIntoView({ block: 'nearest' }); } else box.removeAttribute('aria-activedescendant'); };
@@ -126,6 +127,7 @@ addEventListener('click', e => { const a = e.target.closest?.('a[href^="#/"]'); 
 
 // Uses the theme chosen for studying, if this browser has opened that before.
 async function boot() {
+  wear(note.get('look'));
   try { document.documentElement.dataset.theme = JSON.parse(localStorage.getItem('kk-state')).settings.theme || 'auto'; } catch {}
   let st = null; try { st = await api('status'); } catch {} if (st && !st.user) return void location.replace('/#/server');
   S.user = { name: st?.user.name || '', desktop: !!st?.desktop, owner: true }; await ready(); frame(); addEventListener('hashchange', route); route();
