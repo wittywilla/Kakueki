@@ -16,7 +16,7 @@ const untimed = () => keep('kk-untimed') === '1' || calm(); // a clock nobody ca
 const onlyJa = () => keep('kk-only-ja') === '1'; // one choice, shared with the other activities that have it
 export const TEXT = {
   title: ['Color trains', '色[いろ] の 電車[でんしゃ]'], about: ['Listen for the color, then catch that train.', '色[いろ] を 聞[き]いて 、 その 電車[でんしゃ] に 乗[の]って ください 。'],
-  level: ['Level', 'レベル'], groups: ['What to practise', '練習[れんしゅう] する もの'], start: ['Start', 'はじめる'], onlyBig: ['日本語[にほんご] だけ', '日本語[にほんご] だけ'],
+  level: ['Level', 'レベル'], groups: ['What to practice', '練習[れんしゅう] する もの'], start: ['Start', 'はじめる'], onlyBig: ['日本語[にほんご] だけ', '日本語[にほんご] だけ'],
   slow: ['Take your time', 'ゆっくり'], slowAbout: ['The trains wait for you.', '電車[でんしゃ] は 待[ま]って います 。'], slowCalm: ['The trains are waiting, because your device asks for less motion.', '動[うご]き を 減[へ]らす 設定[せってい] な ので 、 電車[でんしゃ] は 待[ま]って います 。'],
   names: ['Color names on the signs', '色[いろ] の 名前[なまえ] を 書[か]く'], namesAbout: ['Play without needing to see the colors.', '色[いろ] が 見[み]えなくて も 遊[あそ]べます 。'], off: ['Off', 'なし'], en: ['English', '英語[えいご]'], ja: ['Japanese', 'あり'],
   book: ['The colors at this level', 'この レベル の 色[いろ]'], vary: ['Shades vary from book to book and screen to screen, so each one is "about this color".', '色[いろ] は 本[ほん] や 画面[がめん] で 少[すこ]し 違[ちが]います 。 だいたい の 色[いろ] です 。'],

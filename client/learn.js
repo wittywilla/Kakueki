@@ -110,7 +110,7 @@ export function teach(item) {
     add(c, h('p.kicker', item.script), h('div.big.glyph', { lang: 'ja' }, item.char), h('p.cue', item.romaji), sayBtn(item.char), other && h('p.muted', `${item.script === 'hiragana' ? 'Katakana' : 'Hiragana'} for the same sound: `, h('span', { lang: 'ja' }, other.char)));
   } else if (item.kind === 'kanji') {
     add(c, h('p.kicker', `${card(item.id) ? 'Kanji' : 'New kanji'} · ${item.strokes} ${item.strokes === 1 ? 'stroke' : 'strokes'}`), h('div.big.glyph', { lang: 'ja' }, item.char), h('p.cue', item.en),
-      h('dl.readings', item.kun.length ? [h('dt', 'On its own'), h('dd', { lang: 'ja' }, item.kun.join('、'))] : [], item.on.length ? [h('dt', 'In compounds'), h('dd', { lang: 'ja' }, item.on.join('、'))] : []),
+      h('dl.readings', item.kun.length ? [h('dt', 'Usually on its own (kun)'), h('dd', { lang: 'ja' }, item.kun.join('、'))] : [], item.on.length ? [h('dt', 'Usually in compounds (on)'), h('dd', { lang: 'ja' }, item.on.join('、'))] : []),
       h('ul.words', kanjiWords(item).slice(0, 3).map(w => h('li', h('span', wordFace(w)), h('span.muted', w.en)))));
   } else {
     add(c, h('p.kicker', 'Grammar'), h('div.big.long', { lang: 'ja' }, item.title), h('p.cue', item.en), h('p.note', item.body),
@@ -121,7 +121,8 @@ export function teach(item) {
 // ---- player ----
 // steps: {goal}, {teach: item}, {speak}, question objects, or { item, make } for a question decided when its turn comes. onDone receives [{item, skill, misses}].
 // ctx is what the run remembers: recent kinds of exercise, what went wrong, and which sentences have been used.
-const mix = text => String(text).split(/([ぁ-ゖァ-ヶー一-龠々、。！？「」]+)/).map((t, n) => (n % 2 ? h('span', { lang: 'ja' }, t) : t));
+const kept = text => (typeof text === 'string' ? text.split(/(（[ぁ-ゖァ-ヶー]+）)/).map((t, n) => (n % 2 ? h('span.nobr', t) : t)) : text); // a reading in brackets stays on one line
+const mix = text => String(text).split(/([ぁ-ゖァ-ヶー一-龠々（）、。！？「」]+)/).map((t, n) => (n % 2 ? h('span', { lang: 'ja' }, kept(t)) : t));
 export function play({ title, steps, back = '#/', immediate = false, source = 'lesson', onDone, retry = true, rate = true, line = LINES[setting('line')] ? setting('line') : 'N5', words: w = en => en, ctx = { recent: [], miss: new Map(), right: new Map(), used: new Map() } }) {
   document.body.classList.add('playing'); document.body.classList.toggle('testing', source === 'test'); hush(); // nobody moves during a test
   const total = steps.length, queue = [...steps], results = new Map(); let done = 0, asked = Math.random() * 5 | 0, finished = false, pending = null, later = 0, talking = null, row = 0, wait = 0, halfway = false;
@@ -159,7 +160,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
     ask(s);
   }
   function ask(q) {
-    let answered = false, almost = false; const missed = new Set(), tip = given => { const en = `${explain(q, given)[0].trim()} Have another go.`.trim(); return q.whyJa ? w(mix(en), `${q.whyJa(given)[0]} もう 一度[いちど] 、 どうぞ 。`) : en; };
+    let answered = false, almost = false; const missed = new Set(), tip = given => { const en = `${explain(q, given)[0].trim()} Try again.`.trim(); return q.whyJa ? w(mix(en), `${q.whyJa(given)[0]} もう 一度[いちど] 、 どうぞ 。`) : en; };
     // Another go for a near miss, or for something still new. Never in a test, and never when two choices would leave only the answer.
     const learning = source === 'lesson' || source === 'game' || (q.item && (card(q.item.id, q.skill)?.s || 0) < 5), again = close => !almost && source !== 'test' && (close || learning);
     const nudge = (close, tip) => {
@@ -181,7 +182,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
       };
       const main = cta(w('Continue', '次[つぎ]へ'), () => (ok ? good(3) : bad()), ok ? '.ok' : '.no');
       const why = ok ? '' : explain(q, given).filter(Boolean).join(' ').trim(); foot.className = 'foot ' + (ok ? 'ok' : 'no');
-      fill(foot, h('div.peek', mike(!ok ? pick(['happy', 'oops']) : shine ? 'excited' : almost ? 'proud' : pick(['happy', 'cheer', 'sing']), 64)), h('div.verdict', { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', ok ? [note || h('span', { lang: 'ja' }, almost ? 'できた！' : pick(['正解！', 'いいね！', 'その通り！'])), almost ? [' ', h('span.nobr', w('You got there', ''))] : shine ? [' ', h('span.nobr', w(`${shine} in a row`, `${shine} 問[もん] 続[つづ]けて 正解[せいかい]`))] : ''] : [h('span', { lang: 'ja' }, 'ドンマイ！'), w(' Not this time', '')]), (!ok || q.reveal || ok === 'moved') && h('p', !ok && w('Answer: ', '正解[せいかい]： '), h('span', { lang: 'ja' }, w(q.brief || q.answer, q.answerJa))), q.reveal && h('p.muted', { lang: 'ja' }, q.item.word || q.item.phrase), why ? h('p.why', w(mix(why), q.whyJa?.(given).filter(Boolean).join(' '))) : q.extra && h('p.muted', w(q.extra, q.extraJa))),
+      fill(foot, h('div.peek', mike(!ok ? pick(['happy', 'oops']) : shine ? 'excited' : almost ? 'proud' : pick(['happy', 'cheer', 'sing']), 64)), h('div.verdict', { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', ok ? [note || h('span', { lang: 'ja' }, almost ? 'できた！' : pick(['正解！', 'いいね！', 'その通り！'])), almost ? [' ', h('span.nobr', w('You got there', ''))] : shine ? [' ', h('span.nobr', w(`${shine} in a row`, `${shine} 問[もん] 続[つづ]けて 正解[せいかい]`))] : ''] : [h('span', { lang: 'ja' }, 'ドンマイ！'), w(' Not this time', '')]), (!ok || q.reveal || ok === 'moved') && h('p', !ok && w('Answer: ', '正解[せいかい]： '), h('span', { lang: 'ja' }, w(kept(q.brief || q.answer), q.answerJa))), q.reveal && h('p.muted', { lang: 'ja' }, q.item.word || q.item.phrase), why ? h('p.why', w(mix(why), q.whyJa?.(given).filter(Boolean).join(' '))) : q.extra && h('p.muted', w(q.extra, q.extraJa))),
         h('div.row', immediate && ok && first && !almost && q.item && [h('button.btn.quiet', { onclick: () => good(2) }, 'Hard'), h('button.btn.quiet', { onclick: () => good(4) }, 'Easy')], !ok && override && h('button.btn.quiet', { onclick: () => good(3) }, 'I was right'), main));
       everyone([foot, stage, band.el], ok ? 'right' : 'wrong');
       const ms = cue(sound); if (q.after && !q.silent) later = setTimeout(() => speak(q.after), ms); main.focus({ preventScroll: true });
@@ -236,7 +237,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
 
 export function summary({ title, jpTitle, line, list, more = [], back = '#/', mood, talk = false, sound, words: w = en => en, view = LINES[setting('line')] ? setting('line') : 'N5' }) {
   const missed = list.filter(r => r.misses), right = list.filter(r => !r.misses && !r.almost).length, scheduled = missed.some(r => S.items.has(r.item.id)); // made-up game sentences are not in the review schedule
-  fill($app(), h('main.page.finish', arrivalScene(view, mike(mood || (missed.length > list.length / 2 ? 'happy' : list.length && right === list.length ? 'love' : 'cheer'), 104)), h('p.arrive', { lang: 'ja' }, jpTitle || '到着'), h('h1', { tabindex: -1 }, title), h('p.lead', !list.length ? '' : right * 2 >= list.length ? w(`You got ${right} of ${list.length} right first time`, `${list.length} 問[もん] の うち 、 ${right} 問[もん] 、 一回[いっかい] で できました 。`) : w(`${list.length} practised.` + (scheduled && missed.length ? ` You'll see ${missed.length} of them again soon.` : ''), `${list.length} 問[もん] 、 練習[れんしゅう]しました 。`)), talk && onBoard(),
+  fill($app(), h('main.page.finish', arrivalScene(view, mike(mood || (missed.length > list.length / 2 ? 'happy' : list.length && right === list.length ? 'love' : 'cheer'), 104)), h('p.arrive', { lang: 'ja' }, jpTitle || '到着'), h('h1', { tabindex: -1 }, title), h('p.lead', !list.length ? '' : right * 2 >= list.length ? w(`You got ${right} of ${list.length} right on the first try`, `${list.length} 問[もん] の うち 、 ${right} 問[もん] 、 一回[いっかい] で できました 。`) : w(`${list.length} practiced.` + (scheduled && missed.length ? ` You'll see ${missed.length} of them again soon.` : ''), `${list.length} 問[もん] 、 練習[れんしゅう]しました 。`)), talk && onBoard(),
     missed.length ? h('section.panel', h('h2', scheduled ? w('Coming back soon', 'また あとで 出[で]ます') : w('Worth another look', 'もう 一度[いちど] 見[み]ましょう')), h('ul.words', missed.map(r => h('li', h('span', { lang: 'ja' }, face(r.item)), h('span.muted', w(r.item.en || r.item.romaji, '')))))) : null,
     psaBreak('station', 'train'), h('div.stack', more, h('a.btn.wide', { href: back }, w('Back', '戻[もど]る'))))); scrollTo(0, 0); if (sound) { cue(sound); $app().querySelector('h1').focus({ preventScroll: true }); }
 }

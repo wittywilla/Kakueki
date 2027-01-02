@@ -14,7 +14,7 @@ const words = items => items.filter(i => i.kind !== 'grammar'), single = items =
 // The little line along the top: one dot for each question, filled when it went well, crossed when it didn't, and a train on the one being asked.
 const dots = (list, total) => h('div.gline', { role: 'img', 'aria-label': `Question ${Math.min(list.length + 1, total)} of ${total}` }, Array.from({ length: total }, (_, k) => h('i' + (k < list.length ? (list[k].misses ? '.miss' : '.hit') : k === list.length ? '.now' : ''))));
 // A first miss turns yellow and leaves the other choices open.
-const nearly = (b, msg) => { b.disabled = true; b.classList.add('near'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); fill(msg, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Have another go.'); };
+const nearly = (b, msg) => { b.disabled = true; b.classList.add('near'); b.append(h('span.mark', { 'aria-hidden': 'true' }, '△')); fill(msg, h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right.'), ' Try again.'); };
 const verdict = (ok, ...rest) => [h('strong', { class: ok ? 'good' : 'bad' }, ok ? '✓ せいかい！' : '✗ Not quite.'), ' ', ...rest];
 const onward = (g, f, last) => { const b = h('button.btn.main.wide', { onclick: f }, last ? 'See how you did' : 'Next'); fill(g.foot, b); b.focus({ preventScroll: true }); };
 const done = (g, title, jpTitle, list, replay, back, line) => { g.quit(); summary({ title, jpTitle, line, list, more: [again(replay)], back }); };
@@ -80,9 +80,9 @@ function gaps(items, title, back) {
     fill(g.stage, h('div.q', dots(list, set.length), h('h1.qtitle', 'Which piece fills the gap?'), h('p.sentence', jp(a), gap, jp(b)), h('p.muted', e.en), h('div.opts.grid', bs), msg)); fill(g.foot); g.keys = k => bs[k - 1]?.click();
   }; round();
 }
-// Lost property: cards face down, each word somewhere and its meaning somewhere else. Cards that don't match stay up until the next one is picked, so nobody is rushed.
+// Lost and found: cards face down, each word somewhere and its meaning somewhere else. Cards that don't match stay up until the next one is picked, so nobody is rushed.
 function lost(items, title, back) {
-  const set = shuffle(single(words(items))).slice(0, 6), g = arena('Lost property', back), cards = shuffle(set.flatMap(i => [{ i, ja: true }, { i, ja: false }])), seen = new Set(), missed = new Set(); let open = [], stale = [], found = 0, turns = 0;
+  const set = shuffle(single(words(items))).slice(0, 6), g = arena('Lost and found', back), cards = shuffle(set.flatMap(i => [{ i, ja: true }, { i, ja: false }])), seen = new Set(), missed = new Set(); let open = [], stale = [], found = 0, turns = 0;
   const text = c => (c.ja ? face(c.i) : means(c.i)), msg = h('div.gmsg', { role: 'status' }, 'Turn over two cards to find a pair.'), turnsEl = h('p.muted', 'No turns yet');
   const paint = () => bs.forEach((b, k) => { const c = cards[k], up = c.done || open.includes(k) || stale.includes(k); b.className = 'lostcard' + (c.done ? ' done' : up ? ' up' : '') + (stale.includes(k) ? ' stale' : '');
     b.setAttribute('aria-label', up ? `Card ${k + 1}: ${text(c)}${c.done ? ', matched' : ''}` : `Card ${k + 1}, face down`); if (c.done) b.setAttribute('aria-disabled', 'true');
@@ -103,7 +103,7 @@ export const STOP_GAMES = [
   { id: 'tickets', name: 'Ticket check', jp: '札', about: 'Do the word and the meaning match?', fits: x => words(x).length >= 2, play: (x, ...a) => tickets(words(x), ...a) },
   { id: 'signs', name: 'Platform signs', jp: '標', about: 'Find the sign that says it', fits: x => single(x).length >= 4, play: signs },
   { id: 'gaps', name: 'Mind the gap', jp: '間', about: 'Pick the piece that fits the sentence', fits: x => gapped(x).length >= 3, play: gaps },
-  { id: 'lost', name: 'Lost property', jp: '忘', about: 'Turn over cards to find the pairs', fits: x => single(words(x)).length >= 3, play: lost },
+  { id: 'lost', name: 'Lost and found', jp: '忘', about: 'Turn over cards to find the pairs', fits: x => single(words(x)).length >= 3, play: lost },
   { id: 'spell', name: 'Load the cars', jp: '積', about: 'Put the sounds in order', fits: x => x.filter(spellable).length >= 4, play: spell },
 ];
 export function playStopGame(stop, id) { const g = STOP_GAMES.find(x => x.id === id), items = stop.items.map(i => S.items.get(i)); if (g?.fits(items)) g.play(items, stop.name, '#/station/' + stop.id); else location.hash = '#/station/' + stop.id; }

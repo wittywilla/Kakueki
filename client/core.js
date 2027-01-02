@@ -117,8 +117,13 @@ export async function saveSettings(patch) { Object.assign(S.settings, patch); do
 
 export const unsaved = () => toast(S.user?.inside ? 'You finished, but Kakueki couldn\'t save it on this device.' : 'You finished, but we couldn\'t reach the server to save it.');
 
-let toastTimer;
-export function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.className = 'on'; clearTimeout(toastTimer); toastTimer = setTimeout(() => (t.className = ''), 4000); }
+let toastTimer, toastSize;
+// In a lesson or a game it sits just above the panel with the feedback, or beside it on a low, wide screen, and moves when the panel grows.
+export function toast(msg) {
+  const t = document.getElementById('toast'); t.textContent = msg; t.className = 'on'; clearTimeout(toastTimer); toastSize?.disconnect();
+  const foot = document.querySelector('.player>.foot'), put = () => { const r = foot?.isConnected && foot.getBoundingClientRect(), beside = r && r.left > 40 && r.top < innerHeight / 3; t.style.bottom = r?.height && !beside ? `${Math.min(innerHeight - r.top + 10, innerHeight * .7)}px` : ''; t.style.left = beside ? `${r.left / 2}px` : ''; t.style.maxWidth = beside ? `${r.left - 24}px` : ''; };
+  put(); if (foot && window.ResizeObserver) (toastSize = new ResizeObserver(put)).observe(foot); toastTimer = setTimeout(() => { t.className = ''; toastSize?.disconnect(); }, 4000);
+}
 export function sheet(title, ...kids) {
   const root = document.getElementById('sheet-root'), back = document.activeElement; root.replaceChildren();
   const close = () => { d.close(); };

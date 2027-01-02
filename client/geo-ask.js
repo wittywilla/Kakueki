@@ -3,7 +3,7 @@
 import { h, S, card, shuffle, pick, jp, sayBtn, speak, setting, silent, sheet, speaker } from './core.js';
 import { hasKanji, plain, segments } from './text.js';
 import { ASKED, LEVEL, LEVELS, OFFICE, marked } from './geo-lines.js';
-import { REGION, VIEWS, hasCoast, inView, japan, nameSpot, neighbours, regionOf, silhouette } from './japan-art.js';
+import { REGION, VIEWS, inView, japan, nameSpot, neighbours, regionOf, silhouette } from './japan-art.js';
 import { toSheet } from './japan-sheet.js';
 import { LAKE, RIVER } from './japan-water.js';
 
@@ -22,7 +22,8 @@ export function setPrefs(patch) { const p = { ...prefs(), ...patch }; try { loca
 export const show = (p = prefs()) => { const ja = onlyJa(), is = l => (ja && l === 'en' || !LANGS.includes(l) ? ja ? 'easy' : 'en' : l); root.dataset.gonly = ja ? 'on' : 'off'; root.dataset.gq = is(p.q); root.dataset.ga = is(p.a); root.dataset.glist = p.list ? 'on' : 'off'; };
 try { show(); } catch { /* the settings haven't arrived yet: every question and page does this again */ }
 // Japanese with every reading showing, whatever the reading settings are.
-const easy = src => { const w = h('span.jp', { lang: 'ja' }); for (const t of src.split(' ')) { w.append(h('span.gword', segments(t).map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t))), h('wbr')); } return w; };
+// A 。 or 、 stays with the word before it, and an opening bracket with the word after.
+const easy = src => { const w = h('span.jp', { lang: 'ja' }); for (const t of src.replace(/ +(?=[、。！？：」』）])/g, '').replace(/([「『（]) +/g, '$1').split(' ')) { w.append(h('span.gword', segments(t).map(s => (s.r ? h('ruby', s.t, h('rt', s.r)) : s.t))), h('wbr')); } return w; };
 const three = (at, en, soft, ja = soft) => [h(`span.${at}.g-en`, en), h(`span.${at}.g-easy`, easy(soft)), h(`span.${at}.g-ja`, jp(ja))];
 // What the app itself says, in English or, with Japanese only, in easy Japanese. Both are there, so the switch works at any moment.
 export const W = (en, ja) => [h('span.ge', en), h('span.gj', ja ? easy(ja) : '')];
@@ -72,7 +73,7 @@ const WAY = [['northwest', 'north', 'northeast'], ['west', 'middle', 'east'], ['
 export function describe(p, view, others = []) {
   if (p.type === 'pref') { const by = touching(p, others); return `${WHERE[numOf(p) - 1][0]}${by.length ? `, next to number${by.length > 1 ? 's' : ''} ${by.length > 1 ? by.slice(0, -1).join(', ') + ' and ' + by.at(-1) : by[0]}` : ''}`; }
   const own = OWN[p.id.slice(3)], r = regionsOf(p); if (own || p.type === 'region') return (own || WHERE_R[r[0]])[0]; if (!r.length) return cap(compass(p));
-  const names = r.slice(0, 2).map(k => REGION_EN[k]), w = compass(p); return p.type === 'strait' ? `The water between ${names.join(' and ')}` : `In ${names.join(' and ')}, ${w === 'middle' ? 'near the middle' : w === 'far southwest' ? 'far to the southwest' : 'toward the ' + w}`;
+  const names = r.slice(0, 2).map(k => REGION_EN[k]), w = compass(p); if (w === 'far southwest') return 'Far to the southwest, beyond Kyushu'; return p.type === 'strait' ? `The water between ${names.join(' and ')}` : `In ${names.join(' and ')}, ${w === 'middle' ? 'near the middle' : 'toward the ' + w}`;
 }
 const WAYJA = [['北西[ほくせい]', '北[きた]', '北東[ほくとう]'], ['西[にし]', '真[ま]ん中[なか]', '東[ひがし]'], ['南西[なんせい]', '南[みなみ]', '南東[なんとう]']];
 const inJa = way => (way === 'far southwest' ? 'ずっと 南西[なんせい]' : WAYJA[WAY.findIndex(r => r.includes(way))][WAY.find(r => r.includes(way)).indexOf(way)]);
@@ -80,7 +81,7 @@ const inJa = way => (way === 'far southwest' ? 'ずっと 南西[なんせい]' 
 export function describeJa(p, view, others = []) {
   if (p.type === 'pref') { const by = touching(p, others); return `${WHERE[numOf(p) - 1][1]}${by.length ? ` 、 ${by.map(k => k + ' 番[ばん]').join(' と ')} の となり` : ''}`; }
   const own = OWN[p.id.slice(3)], r = regionsOf(p); if (own || p.type === 'region') return (own || WHERE_R[r[0]])[1]; if (!r.length) return `${inJa(compass(p))} の ほう`;
-  const names = r.slice(0, 2).map(k => marked(places('region').find(x => x.in.includes(REGION[k][0])))), w = compass(p); return p.type === 'strait' ? `${names.join(' と ')} の 間[あいだ]` : `${names.join(' と ')} 、 ${w === 'middle' ? '真[ま]ん中[なか] の あたり' : inJa(w) + ' の ほう'}`;
+  const names = r.slice(0, 2).map(k => marked(places('region').find(x => x.in.includes(REGION[k][0])))), w = compass(p); if (w === 'far southwest') return '九州[きゅうしゅう] より ずっと 南西[なんせい]'; return p.type === 'strait' ? `${names.join(' と ')} の 間[あいだ]` : `${names.join(' と ')} 、 ${w === 'middle' ? '真[ま]ん中[なか] の あたり' : inJa(w) + ' の ほう'}`;
 }
 const cap = s => s[0].toUpperCase() + s.slice(1);
 const REGION_EN = { hokkaido: 'Hokkaido', tohoku: 'Tohoku', kanto: 'Kanto', chubu: 'Chubu', kansai: 'Kansai', chugoku: 'Chugoku', shikoku: 'Shikoku', kyushu: 'Kyushu' };

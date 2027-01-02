@@ -1,6 +1,6 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
-import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { formsFor } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
+import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { formsFor } from '../client/conj.js'; import { CALLS, LINES_ON_BOARD, MINUTES, nextStopText } from '../client/announce.js';
 import { hereLine, officeLine } from '../client/geo-lines.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js';
 import { spokenRounds } from '../client/ride-rounds.js';
@@ -38,9 +38,9 @@ export async function voiceLines(c) {
   for (const t of ['いってらっしゃい', '次は、各駅。各駅です。', 'こんにちは', 'あ']) put(t);
   for (const g of Object.values(GOODS)) marked(g[0]);
   // Announcements and prices the games make up as they go
-  for (let h = 5; h <= 12; h++) for (const m of [0, 5, 10, 15, 20, 30, 40, 45, 50]) put(`次の電車は、${h}時${m === 30 ? '半' : m ? m + '分' : ''}です。`);
-  for (let p = 1; p <= 14; p++) put(`電車は${p}番線から出ます。`); for (let n = 12; n <= 98; n++) for (const x of [10, 100]) put(`${n * x}円になります。`);
-  for (const p of c.pitch || []) { const b = [...toKata(p.kana + 'が')]; b.splice(p.accent || b.length, 0, "'"); put(p.word + 'が', { kana: b.join('') }); }
+  for (let h = 4; h <= 12; h++) for (const m of MINUTES) for (const say of CALLS.time) put(say(h, m));
+  for (let p = 1; p <= 14; p++) for (const say of CALLS.platform) put(say(p)); for (let n = 12; n <= 98; n++) for (const x of [10, 100]) put(`${n * x}円になります。`);
+  for (const p of c.pitch || []) { const b = toKata(p.kana + 'が').match(/.[ャュョァィゥェォ]?/g); /* by beat: キャ is one */ b.splice(p.accent || b.length, 0, "'"); put(p.word + 'が', { kana: b.join('') }); }
   await questLines({ QUESTS, FARES, GOODS, ROLE, put, marked }); litterLines({ marked });
   // The getting-around games: stops, gates and how each bus works.
   for (const [t, who] of spokenRounds()) marked(t, ROLE[who]);

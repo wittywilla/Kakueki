@@ -80,7 +80,7 @@ async function playTake(k) {
     fill(pic, h('p.vh', t(x.alt, { tap: false })), h('div.mnview', art, frameBox, pins));
     const gone = new Set(); let missed = 0, settle; const done = new Promise(ok => (settle = ok));
     const buttons = () => h('div.mnacts', { role: 'group', 'aria-label': say('what') }, ['take', 'ask', 'away'].map(a => h('button.btn', { type: 'button', 'data-act': a, disabled: gone.has(a), onclick: () => decide(a) }, t(a), gone.has(a) && h('small.mark', t('not')))));
-    const main = note => { show(head(note ? 'think' : 'happy', h('h2', two(x.goal)), !note && h('p.muted', t('tap')), note), x.hear && line(x.hear[0], x.hear[1])); fill(g.foot, buttons()); if (x.hear && !note) speak(plain(x.hear[1][0]), { role: ROLE[plain(x.hear[0].ja)] }); };
+    const main = note => { show(head(note ? 'think' : 'happy', note, h('h2', two(x.goal)), !note && h('p.muted', t('tap'))), x.hear && line(x.hear[0], x.hear[1])); fill(g.foot, buttons()); if (x.hear && !note) speak(plain(x.hear[1][0]), { role: ROLE[plain(x.hear[0].ja)] }); };
     function close(o, i) {
       pins[i].classList.add('seen'); sfx('tap');
       show(head('happy', h('h2', t(o.name, { tap: false })), o.note && h('p', two(o.note))), o.icon && h('div.mnsign', draw(signPic(o.icon))), o.text && h('div.mnboard', line(null, o.text)), h('button.btn.quiet', { onclick: () => { main(missed ? h('p.nearnote', t('near')) : null); } }, t('back')));

@@ -25,12 +25,13 @@ export const scenes = ({ r, c, e, p, ln, t, at, times, K, board, stands, wear, g
     bento: ['18,44', r(-19, 34, 38, 16, '#8C3B2E', 2) + r(-16, 36, 15, 10, '#FFF8EC', 1) + r(1, 36, 15, 10, '#E7B04A', 1) + c(-8.5, 41, 2, '#D65B4A')],
     pack: ['15,42', pack], cam: ['11,44', ln('M-12 24l12 14l12-14', '#26313A', 2) + r(-12, 34, 24, 15, K, 2.5) + c(0, 41.5, 4.5, '#9FC4D2')],
     gift: ['17,42', wrapped(0, 37, .8)], card: ['12,39', r(-14, 27, 28, 16, '#fff', 1, 'stroke="#8A949A" stroke-width="1"') + r(-9, 31, 16, 2, K) + r(-9, 35.500, 10, 1.500, '#8C949A')],
-    backpack: ['down', ln('M-15 18Q-17 36-19 50M15 18Q17 36 19 50', '#274A63', 5)],
+    backpack: ['down', ' '],
     umbrella: ['down 19,29', ln('M-44 28H30', '#1F4E79', 7) + ln('M-52 28h8', '#8A949A', 3) + ln('M30 28h11q7 0 7 7', '#8C5A33', 3.5)], skewer: ['down 35,31', ln('M35 38V2', '#C9A25A', 2.7) + c(35, 20, 6, '#F7D9DE') + c(35, 8.500, 6, '#FFF8EC') + c(35, -3, 6, '#A9C77E')],
     cup: ['down 36,30', p('M28.500 15h15l-2.500 23h-10z', '#FFF8EC') + r(27.500, 12, 17, 4.500, '#8C5A33', 1)], bread: ['down 34,31', r(26, 10, 21, 18, '#C98F4E', 5) + r(29, 13, 15, 12, '#FBEBCB', 3)],
   };
   // A big backpack still on somebody's back: most of it is behind them, so it goes in first, and only the straps are in front.
-  const onBack = (what, x, y, k) => (what === 'backpack' ? at(x, y - 60 * k, k, r(-47, -6, 94, 58, '#274A63', 16), r(-45, -6, 90, 52, '#35607F', 15), r(-44, 24, 10, 20, '#274A63', 3), r(34, 24, 10, 20, '#274A63', 3)) : '');
+  const onBack = (what, x, y, k) => (what === 'backpack' ? at(x, y - 60 * k, k, r(-7, -31, 14, 12, 'none', 5, 'stroke="#274A63" stroke-width="4"'), r(-37, -24, 74, 78, '#274A63', 15), r(-35, -24, 70, 72, '#35607F', 14), r(-42, 18, 10, 28, '#274A63', 4), r(32, 18, 10, 28, '#274A63', 4)) : '');
+  const straps = (what, x, y, k) => (what === 'backpack' ? at(x, y - 60 * k, k, ln('M-12 17Q-19 28-19 42M12 17Q19 28 19 42', '#274A63', 5)) : '');
   // The arms and the thing, for the end of sits() or person(). In a picture where someone holds something, everyone has arms.
   const hands = (what, all) => HOLDS[what] || [all ? 'down' : ''], held = o => [...o.seated || [], ...o.standing || [], ...o.people || []].some(x => HOLDS[x[2]]);
   const win = (x, y, w, h, f = '#BFE0EE') => r(x - 4, y - 4, w + 8, h + 8, '#fff', 3) + r(x, y, w, h, f, 1) + r(x + w / 2 - 1.5, y, 3, h, '#fff');
@@ -50,7 +51,7 @@ export const scenes = ({ r, c, e, p, ln, t, at, times, K, board, stands, wear, g
       + r(8, 160, 330, 52, o.priority ? '#C46A7E' : '#3F7C6B', 8) + r(8, 206, 330, 28, o.priority ? '#A8536A' : '#336657', 6) + times(5, i => r(61 + i * 55, 162, 1.5, 48, '#00000022')) + r(8, 234, 330, 20, '#7D868B')
       + r(0, 254, 480, 46, '#B9BDB6') + r(350, 40, 104, 218, '#C9D0D3', 4) + r(354, 46, 47, 210, '#DCE2E4', 3) + r(403, 46, 47, 210, '#DCE2E4', 3) + r(362, 66, 31, 84, '#9FC4D2', 4) + r(411, 66, 31, 84, '#9FC4D2', 4) + r(345, 34, 4, 222, '#9AA4A9')
       + (o.seated || []).map(([k, x, more]) => sits(k, x, 243, .84, '', undefined, ...hands(more, held(o)))).join('')
-      + (o.standing || []).map(([k, x, more]) => onBack(more, x, 290, .96) + person(k, x, 290, .96, '', undefined, ...hands(more, held(o)))).join('') + end(o),
+      + (o.standing || []).map(([k, x, more]) => onBack(more, x, 290, .96) + person(k, x, 290, .96, '', undefined, ...hands(more, held(o))) + straps(more, x, 290, .96)).join('') + end(o),
 
     // A shopping street seen from the other side of the road: shops, a pavement and the curb.
     street: o => r(0, 0, 480, 216, o.evening ? '#2B3A66' : '#BFE0EE') + (o.evening ? c(92, 38, 13, '#FFF3C4') + c(86, 34, 12, '#2B3A66') + times(9, i => c(150 + i * 36, 18 + (i * 29 % 40), 1.4, '#FFF8E0')) : e(84, 40, 34, 11, '#fff') + e(108, 33, 20, 11, '#fff')) + city(190, 130)
