@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync, readdirSync } from 'node:fs';
-import { GROUPS, LINES, STARTS, WHO, cardLines, englishFor, tidyCard } from '../client/food-lines.js';
+import { BESIDE, GROUPS, LINES, STARTS, WHO, cardLines, englishFor, tidyCard } from '../client/food-lines.js';
 import { FACTS, SOURCES, TOPICS, NOTICE } from '../client/food-facts.js';
 import { LESSONS } from '../client/food-phrases.js';
 import { LABELS } from '../client/food-labels.js';
@@ -75,22 +75,42 @@ test('everyone who speaks has a voice, and the lister finds their lines', () => 
 // ---- The food card ----
 test('every sentence on the card is whole, has its readings and says something of its own', () => {
   assert.equal(new Set(LINES.map(l => l.id)).size, LINES.length); assert.equal(new Set(LINES.map(l => plain(l.line[0]))).size, LINES.length); const groups = new Set(GROUPS.map(g => g[0]));
-  for (const l of LINES) { assert.ok(groups.has(l.group), l.id); read(l.line[0], l.id); read(l.name[0], l.id); assert.match(plain(l.line[0]), /。$/, l.id); assert.match(l.line[1], /^[A-Z].*[.?]$/, l.id); assert.ok(l.name[1], l.id); for (const o of [...(l.gone || []), l.with].filter(Boolean)) assert.ok(LINES.some(x => x.id === o), `${l.id}: ${o}`); }
+  for (const l of LINES) { assert.ok(groups.has(l.group), l.id); read(l.line[0], l.id); read(l.name[0], l.id); if (l.note) { assert.ok(l.note[0]); read(l.note[1], l.id); } assert.match(plain(l.line[0]), /。$/, l.id); assert.match(l.line[1], /^[A-Z].*[.?]$/, l.id); assert.ok(l.name[1], l.id); for (const o of [...(l.gone || []), l.with].filter(Boolean)) assert.ok(LINES.some(x => x.id === o), `${l.id}: ${o}`); }
   for (const [id, , , ids] of STARTS) { assert.ok(ids.every(i => LINES.some(l => l.id === i)), id); assert.deepEqual(cardLines(ids).map(l => l.id).sort(), [...ids].sort(), `${id}: nothing it ticks is dropped`); } for (const w of Object.values(WHO)) { read(w[0], 'who'); read(w[2], 'who'); }
 });
 test('the English under a card for someone else is never about the person holding it', () => {
   for (const l of LINES) { if (l.who === 'me') continue; const en = englishFor(l.line[1], 'child'); assert.doesNotMatch(en.replace(/\btell me\b/g, ''), /\b(I|I'm|I'll|my|me|myself|we)\b/i, en); assert.match(en, /^[A-Z]/); assert.doesNotMatch(en, /they (am|is|has|doesn't|wasn't)\b/i, en); assert.doesNotMatch(en, /[.?!] they/, en); assert.equal(englishFor(l.line[1]), l.line[1]); }
 });
 test('every possible food card: nothing invented, nothing doubled, no two lines that contradict each other', () => {
-  const text = new Set(LINES.map(l => l.line)), ids = LINES.map(l => l.id), BY = new Map(LINES.map(l => [l.id, l])); let n = 0;
+  const text = new Set(LINES.map(l => l.line)), ids = LINES.map(l => l.id), BY = new Map(LINES.map(l => [l.id, l])), SAID = new Map(LINES.map(l => [l.id, plain(l.line[0])])), NAME = new Map(LINES.map(l => [l.id, plain(l.name[0])])); let n = 0;
   const yes = (ok, why) => { if (!ok) assert.fail(why()); }; // the reason is only put together when something is wrong, as this runs tens of thousands of times
   const check = (picks, who) => { n++; const out = cardLines(picks, who), had = new Set(picks), seen = new Set(out.map(l => l.id)), no = new Set(out.flatMap(l => l.no || [])), at = () => `${who}: ${picks}`, allergic = out.some(l => l.group === 'allergy'); yes(seen.size === out.length, at);
     for (const l of out) yes(had.has(l.id) && text.has(l.line) && !(l.yes || []).some(x => no.has(x)) && (!l.who || l.who === who) && (!l.with || seen.has(l.with)) && (!l.needs || allergic) && !(l.gone || []).some(g => seen.has(g)), () => `${l.id} on ${at()}`);
-    // An allergy is never lost: it's on the card itself, or inside a wider one that is.
-    for (const p of picks) if (p.startsWith('a-') && !seen.has(p)) yes(out.some(l => l.group === 'allergy' && l.no.includes(p.slice(2))), () => `${p} went missing from ${at()}`); };
+    // An allergy is never lost: it has its own line, or an allergy line on the card says its name.
+    for (const p of picks) if (p.startsWith('a-') && !seen.has(p)) yes(out.some(l => l.group === 'allergy' && SAID.get(l.id).includes(NAME.get(p))), () => `${p} went missing from ${at()}`); };
   // The rules only ever look at pairs of lines, so every pair (beside an allergy and without one) covers every card. Every single, all at once and 20,000 random ones on top.
-  for (const who of Object.keys(WHO)) { for (let i = 0; i < ids.length; i++) { check([ids[i]], who); for (let j = i + 1; j < ids.length; j++) { check([ids[i], ids[j]], who); check([ids[i], ids[j], 'a-egg'], who); } } check(ids, who); for (const s of STARTS) for (const t of STARTS) check([...new Set([...s[3], ...t[3]])], who); }
+  for (const who of Object.keys(WHO)) { for (let i = 0; i < ids.length; i++) { check([ids[i]], who); for (let j = i + 1; j < ids.length; j++) { check([ids[i], ids[j]], who); check([ids[i], ids[j], 'a-egg'], who); } } check(ids, who); for (const s of STARTS) for (const t of STARTS) check([...new Set([...s[3], ...t[3]])], who);
+    // Every quick start with every allergy, and with every two allergies.
+    const all = ids.filter(i => i.startsWith('a-')); for (const s of STARTS) for (let i = 0; i < all.length; i++) for (let j = i; j < all.length; j++) check([...new Set([...s[3], all[i], all[j]])], who); }
   let seed = 7; const rnd = () => (seed = (seed * 1103515245 + 12345) & 0x7fffffff) / 0x7fffffff; for (let i = 0; i < 20000; i++) { const p = rnd(); check(ids.filter(() => rnd() < p), Object.keys(WHO)[i % 3]); } assert.ok(n > 25000); assert.ok(BY.size);
+});
+test('a wider allergy line replaces a single one only where its sentence names it', () => {
+  const line = id => LINES.find(l => l.id === id), on = picks => cardLines(picks).map(l => l.id), nuts = ['walnut', 'cashew', 'almond', 'pistachio', 'macadamia'];
+  for (const l of LINES) for (const c of l.covers || []) { const one = line('a-' + c); assert.ok(one, c); assert.ok(plain(l.line[0]).includes(plain(one.name[0])), `${l.id} doesn't say ${c}`); assert.ok(l.line[1].toLowerCase().includes(c), `${l.id} in English doesn't say ${c}`); }
+  assert.deepEqual(line('a-nuts').covers, nuts); for (const n of nuts) { assert.deepEqual(on(['a-nuts', 'a-' + n]), ['a-nuts']); assert.deepEqual(on(['a-' + n]), ['a-' + n]); assert.match(plain(line('a-' + n).name[0] + line('a-' + n).line[0]), /アレルギー/); }
+  // These aren't named by the wider line, so each keeps its own. Peanuts aren't tree nuts.
+  for (const [wide, ones] of [['a-nuts', ['a-peanut']], ['a-fish', ['a-salmon', 'a-mackerel', 'a-roe']], ['a-shellfish', ['a-abalone', 'a-shrimp', 'a-crab', 'a-squid', 'a-octopus']]]) for (const o of ones) assert.deepEqual(on([wide, o]).sort(), [wide, o].sort());
+});
+test('shellfish says which ones, and warns about the boxes it leaves out', () => {
+  const l = LINES.find(x => x.id === 'a-shellfish'); for (const w of ['あさり', 'かき', 'ほたて']) assert.ok(plain(l.line[0]).includes(w) && plain(l.name[0]).includes(w), w);
+  for (const [en, id] of [['shrimp', 'a-shrimp'], ['crab', 'a-crab'], ['squid', 'a-squid'], ['octopus', 'a-octopus']]) { assert.ok(l.note[0].includes(en)); assert.ok(plain(l.note[1]).includes(plain(LINES.find(x => x.id === id).name[0]))); } assert.match(file('food-card.js'), /l\.note &&/);
+});
+test('what goes with an allergy is offered beside it and never ticked for anyone', () => {
+  for (const id of BESIDE) { assert.ok(LINES.some(l => l.id === id), id); assert.ok(!cardLines(['a-egg']).some(l => l.id === id)); assert.ok(cardLines(['a-egg', id]).some(l => l.id === id)); } assert.deepEqual(tidyCard({ picks: ['a-egg'] }).picks, ['a-egg']);
+});
+test('a dish that suits somebody for a reason you could miss says the reason', () => {
+  for (const d of DINNERS) for (const g of d.guests) for (const [id, why] of Object.entries(g.fits || {})) { const x = d.dishes.find(k => k.id === id); assert.ok(x && why.en && why.ja); assert.ok(!x.tags.some(k => g.no.includes(k)), id); }
+  const noa = DINNERS.at(-1).guests[0]; assert.deepEqual(Object.keys(noa.fits), ['bento', 'whole']); assert.match(noa.fits.bento.en, /sealed, with a kosher certification/);
 });
 test('a damaged or unknown saved card is put right, never shown', () => { for (const x of [null, 5, 'x', [], {}, { picks: 'a-egg' }, { picks: ['nope', '__proto__', 3, null] }, { who: '__proto__' }, { who: 'constructor', picks: ['a-egg', 'a-egg'] }]) { const c = tidyCard(x); assert.ok(Object.hasOwn(WHO, c.who)); assert.ok(c.picks.every(i => LINES.some(l => l.id === i))); assert.equal(new Set(c.picks).size, c.picks.length); } });
 test('the card never leaves the device by itself', () => {

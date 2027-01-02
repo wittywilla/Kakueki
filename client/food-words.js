@@ -648,6 +648,8 @@ export const FOOD_WORDS = Object.fromEntries(`
 写真|photo
 いくら|salmon roe
 いか|squid, calamari
+ゼリー|jelly dessert, gelatin dessert
+わけ|reason; わけではない: it doesn't mean that
 かに|crab
 めがね|glasses
 眼鏡|glasses

@@ -2,7 +2,9 @@
 // It imports nothing and saves nothing, so every possible card can be tested.
 //   no    foods this line rules out     yes   foods this line says are fine. It's left out whenever another line rules one of them out.
 //   gone  this line says nothing new, or would be wrong, next to any of these
-const A = (id, ja, en, line, lineEn, no = [id]) => ({ id: 'a-' + id, group: 'allergy', name: [ja, en], line: [line, lineEn], no });
+//   covers  single allergies this line may stand in for. Only ones its own sentence names: a cook may not think of pistachios when a card says "nuts".
+//   note  something to know before ticking it
+const A = (id, ja, en, line, lineEn, no = [id], more = {}) => ({ id: 'a-' + id, group: 'allergy', name: [ja, en], line: [line, lineEn], no, ...more });
 const N = (group, id, ja, en, line, lineEn, more = {}) => ({ id, group, name: [ja, en], line: [line, lineEn], ...more });
 
 export const GROUPS = [
@@ -18,15 +20,16 @@ export const LINES = [
   // The nine that have to be on a label in Japan, then the twenty that are only recommended, in the official order, then others people often have.
   A('shrimp', 'えび', 'Shrimp, prawns', 'えびの アレルギーが あります 。', 'I\'m allergic to shrimp and prawns.'), A('cashew', 'カシューナッツ', 'Cashew nut', 'カシューナッツの アレルギーが あります 。', 'I\'m allergic to cashew nuts.'), A('crab', 'かに', 'Crab', 'かにの アレルギーが あります 。', 'I\'m allergic to crab.'),
   A('walnut', 'くるみ', 'Walnut', 'くるみの アレルギーが あります 。', 'I\'m allergic to walnuts.'), A('wheat', '小麦[こむぎ]', 'Wheat', '小麦[こむぎ]の アレルギーが あります 。', 'I\'m allergic to wheat.'), A('soba', 'そば', 'Buckwheat (soba)', 'そばの アレルギーが あります 。 そば粉[こ]も 食[た]べられません 。', 'I\'m allergic to buckwheat (soba). I can\'t have buckwheat flour either.'),
-  A('egg', '卵[たまご]', 'Egg', '卵[たまご]の アレルギーが あります 。', 'I\'m allergic to egg.'), A('milk', '乳[にゅう]', 'Milk and dairy', '牛乳[ぎゅうにゅう]と 乳製品[にゅうせいひん]の アレルギーが あります 。', 'I\'m allergic to milk and dairy products.'), A('peanut', '落花生[らっかせい]（ピーナッツ）', 'Peanut (groundnut)', 'ピーナッツ（落花生[らっかせい]）の アレルギーが あります 。', 'I\'m allergic to peanuts (groundnuts).'),
+  A('egg', '卵[たまご]', 'Egg', '卵[たまご]の アレルギーが あります 。', 'I\'m allergic to egg.'), A('milk', '牛乳[ぎゅうにゅう] ・ 乳製品[にゅうせいひん]', 'Milk and dairy', '牛乳[ぎゅうにゅう]と 乳製品[にゅうせいひん]の アレルギーが あります 。', 'I\'m allergic to milk and dairy products.'), A('peanut', '落花生[らっかせい]（ピーナッツ）', 'Peanut (groundnut)', 'ピーナッツ（落花生[らっかせい]）の アレルギーが あります 。', 'I\'m allergic to peanuts (groundnuts).'),
   A('almond', 'アーモンド', 'Almond', 'アーモンドの アレルギーが あります 。', 'I\'m allergic to almonds.'), A('abalone', 'あわび', 'Abalone (paua)', 'あわびの アレルギーが あります 。', 'I\'m allergic to abalone (paua).'), A('squid', 'いか', 'Squid, calamari', 'いかの アレルギーが あります 。', 'I\'m allergic to squid (calamari).'), A('roe', 'いくら', 'Salmon roe (ikura)', 'いくらの アレルギーが あります 。', 'I\'m allergic to salmon roe.'),
   A('orange', 'オレンジ', 'Orange', 'オレンジの アレルギーが あります 。', 'I\'m allergic to oranges.'), A('kiwi', 'キウイフルーツ', 'Kiwi fruit', 'キウイフルーツの アレルギーが あります 。', 'I\'m allergic to kiwi fruit.'), A('beef', '牛肉[ぎゅうにく]', 'Beef', '牛肉[ぎゅうにく]の アレルギーが あります 。', 'I\'m allergic to beef.'), A('sesame', 'ごま', 'Sesame', 'ごまの アレルギーが あります 。 ごま油[あぶら]も 食[た]べられません 。', 'I\'m allergic to sesame. I can\'t have sesame oil either.'),
   A('salmon', 'さけ', 'Salmon', '魚[さかな]の 鮭[さけ]（サーモン）の アレルギーが あります 。', 'I\'m allergic to salmon, the fish.'), A('mackerel', 'さば', 'Mackerel', 'さばの アレルギーが あります 。', 'I\'m allergic to mackerel.'), A('soy', '大豆[だいず]', 'Soybean (soy, soya)', '大豆[だいず]の アレルギーが あります 。', 'I\'m allergic to soybeans (soya).'), A('chicken', '鶏肉[とりにく]', 'Chicken', '鶏肉[とりにく]の アレルギーが あります 。', 'I\'m allergic to chicken.'),
   A('banana', 'バナナ', 'Banana', 'バナナの アレルギーが あります 。', 'I\'m allergic to bananas.'), A('pistachio', 'ピスタチオ', 'Pistachio', 'ピスタチオの アレルギーが あります 。', 'I\'m allergic to pistachios.'), A('pork', '豚肉[ぶたにく]', 'Pork', '豚肉[ぶたにく]の アレルギーが あります 。', 'I\'m allergic to pork.'), A('macadamia', 'マカダミアナッツ', 'Macadamia nut', 'マカダミアナッツの アレルギーが あります 。', 'I\'m allergic to macadamia nuts.'),
   A('peach', 'もも', 'Peach', '桃[もも]の アレルギーが あります 。', 'I\'m allergic to peaches.'), A('yam', 'やまいも', 'Japanese yam (yamaimo, nagaimo)', '山芋[やまいも]の アレルギーが あります 。 長芋[ながいも]も 食[た]べられません 。', 'I\'m allergic to Japanese yam. I can\'t have nagaimo either.'), A('apple', 'りんご', 'Apple', 'りんごの アレルギーが あります 。', 'I\'m allergic to apples.'), A('gelatin', 'ゼラチン', 'Gelatin', 'ゼラチンの アレルギーが あります 。', 'I\'m allergic to gelatin.'),
-  A('nuts', 'ナッツ 全部[ぜんぶ]', 'All tree nuts', 'ナッツ類[るい]の アレルギーが あります 。 くるみ 、 カシューナッツ 、 アーモンドなど 、 木[き]の 実[み]は 全部[ぜんぶ] 食[た]べられません 。', 'I\'m allergic to tree nuts. I can\'t have any of them: walnuts, cashews, almonds and so on.', ['nuts', 'walnut', 'cashew', 'almond', 'pistachio', 'macadamia']),
+  A('nuts', 'ナッツ 全部[ぜんぶ]', 'All tree nuts', 'ナッツ類[るい]の アレルギーが あります 。 くるみ 、 カシューナッツ 、 アーモンド 、 ピスタチオ 、 マカダミアナッツなど 、 木[き]の 実[み]は 全部[ぜんぶ] 食[た]べられません 。', 'I\'m allergic to tree nuts. I can\'t have any of them: walnuts, cashews, almonds, pistachios, macadamias and so on.', ['nuts', 'walnut', 'cashew', 'almond', 'pistachio', 'macadamia'], { covers: ['walnut', 'cashew', 'almond', 'pistachio', 'macadamia'] }),
   A('fish', '魚[さかな] 全部[ぜんぶ]', 'All fish', '魚[さかな]の アレルギーが あります 。 魚[さかな]の だしも 食[た]べられません 。', 'I\'m allergic to fish. I can\'t have fish stock either.', ['fish', 'salmon', 'mackerel', 'fishstock']),
-  A('shellfish', '貝[かい]', 'Clams, oysters and other shellfish', '貝[かい]の アレルギーが あります 。', 'I\'m allergic to shellfish such as clams and oysters.', ['shellfish', 'abalone']), A('octopus', 'たこ', 'Octopus', 'たこの アレルギーが あります 。', 'I\'m allergic to octopus.'),
+  A('shellfish', '貝[かい]（あさり 、 かき 、 ほたてなど）', 'Shellfish: clams, oysters, scallops and so on', '貝[かい]（あさり 、 かき 、 ほたてなど）の アレルギーが あります 。', 'I\'m allergic to shellfish such as clams, oysters and scallops.', ['shellfish', 'abalone'],
+    { note: ['This doesn\'t include shrimp, prawns, crab, squid or octopus. They have boxes of their own, so tick those too if you need them.', 'えび 、 かに 、 いか 、 たこは 入[はい]って いません 。 別[べつ]の 項目[こうもく]なので 、 必要[ひつよう]なら そちらも 選[えら]んで ください 。'] }), A('octopus', 'たこ', 'Octopus', 'たこの アレルギーが あります 。', 'I\'m allergic to octopus.'),
   A('mustard', 'からし（マスタード）', 'Mustard', 'からし（マスタード）の アレルギーが あります 。', 'I\'m allergic to mustard.'), A('celery', 'セロリ', 'Celery', 'セロリの アレルギーが あります 。', 'I\'m allergic to celery.'), A('tomato', 'トマト', 'Tomato', 'トマトの アレルギーが あります 。', 'I\'m allergic to tomatoes.'), A('mango', 'マンゴー', 'Mango', 'マンゴーの アレルギーが あります 。', 'I\'m allergic to mangoes.'),
 
   N('serious', 's-life', '命[いのち]に かかわる', 'It can be life-threatening', '少[すこ]しでも 食[た]べると 、 命[いのち]に かかわる ことが あります 。', 'Even a little can be life-threatening.', { needs: 'a-' }),
@@ -83,6 +86,8 @@ export const STARTS = [
   ['vegan', 'ヴィーガン', 'Vegan', ['p-meat', 'p-stockmeat', 'p-fish', 'p-shell', 'p-dashi', 'p-egg', 'p-milk', 'p-honey', 'p-gelatin', 'y-kombu', 'q-unsure']], ['vegetarian', 'ベジタリアン', 'Vegetarian', ['p-meat', 'p-stockmeat', 'p-fish', 'p-shell', 'p-dashi', 'p-gelatin', 'y-egg', 'y-milk', 'y-kombu', 'q-unsure']],
   ['pescatarian', 'ペスカタリアン', 'Pescatarian', ['p-meat', 'p-stockmeat', 'y-fish', 'q-unsure']], ['gluten', 'グルテンフリー', 'Gluten free', ['h-gluten', 'h-soysauce', 'q-check', 'q-unsure']],
 ];
+/** Offered beside an allergy, never ticked for anyone. */
+export const BESIDE = ['s-life', 's-pen', 's-119', 'q-trace', 'q-unsure'];
 /** The English under a line, turned round when the card is for somebody else. Japanese leaves the person out, so those sentences never change. */
 export const englishFor = (text, who = 'me') => (who === 'me' ? text : text.replace(/\bwith me\b/g, 'with them').replace(/\bI'm\b/g, 'they\'re').replace(/\bI'll\b/g, 'they\'ll').replace(/\bI\b/g, 'they').replace(/\bmyself\b/g, 'themselves').replace(/\bmy\b/g, 'their').replace(/\bMy\b/g, 'Their').replace(/(^|[.!?] )they/g, (_, a) => a + 'They'));
 const clean = picks => [...new Set(Array.isArray(picks) ? picks : [])].filter(id => BY.has(id));
@@ -90,8 +95,8 @@ const clean = picks => [...new Set(Array.isArray(picks) ? picks : [])].filter(id
 export function cardLines(picks, who = 'me') {
   const on = clean(picks), has = new Set(on), anAllergy = on.some(id => id.startsWith('a-'));
   let list = LINES.filter(l => has.has(l.id)).filter(l => !(l.needs && !anAllergy) && !(l.with && !has.has(l.with)) && !(l.who && l.who !== who) && !(l.gone || []).some(x => has.has(x)));
-  // One nut said on its own adds nothing to "all tree nuts", and the same goes for fish and shellfish.
-  const wide = list.filter(l => l.group === 'allergy' && l.no.length > 1); list = list.filter(l => !(l.group === 'allergy' && l.no.length === 1 && wide.some(w => w.no.includes(l.no[0]))));
+  // One nut said on its own adds nothing to "all tree nuts", which names it. Anything a wider line doesn't name keeps its own.
+  const covered = new Set(list.flatMap(l => (l.covers || []).map(x => 'a-' + x))); list = list.filter(l => !covered.has(l.id));
   const no = new Set(list.flatMap(l => l.no || [])); return list.filter(l => !(l.yes || []).some(x => no.has(x)));
 }
 /** A card as it's kept: only ids from the list above, whatever was in storage. */
