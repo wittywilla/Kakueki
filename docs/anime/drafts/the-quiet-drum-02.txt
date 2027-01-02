@@ -11,8 +11,11 @@
 @ cast お父さん kofi R Dad
 @ word 太鼓[たいこ] | a Japanese drum
 @ word 打[う]つ | to hit, to play (a drum)
-@ word 打[う]ったり | hitting, among other things
 @ word 食[た]べたり | eating, among other things
+@ word 四[し] | four, when you count beats
+@ word たたいたり | hitting, among other things
+@ word 聞[き]こえない | can't hear
+@ word します | there is (a sound)
 @ word まくら | a pillow
 @ word なべ | a cooking pot
 @ word だんだん | little by little
@@ -26,14 +29,14 @@
 @ word ひびき | Hibiki, a name that also means "echo"
 @ word たける | Takeru, a name
 @ word さき | Saki, a name
-[xn5thall wide] Two weeks later. Takeru and Saki play the small drums. Hibiki stands at the big drum, and hasn't moved.
+[xn5thall wide] Two weeks later. Takeru and Saki play the small drums. Hibiki stands at the big drum, and hasn't moved. One of Takeru's sticks falls.
 * noise cicadas
 + xn5tbig 190 190 100 back
 + xn5tsmall 46 190 90
 + xn5tsmall 298 190 90
 kai 46 proud hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
 hina 298 happy hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
-noa 122 sweat down,hold hold=xn5tstick,r,110 feet=slippers
+noa 122 sweat hold,hold hold=xn5tstick,l,110;xn5tstick,r,110 feet=slippers
 たける> 一[いち] 、 二[に] 、 三[さん] ！ | {一 One}, {二 two}, {三 three}!
 * sound taiko
 * wait .8
@@ -48,6 +51,8 @@ kai dizzy
 hina dizzy
 さき> 速[はや]い ！ 速[はや]い ！ | (It's) {速い fast}! (It's) {速い#2 fast}!
 * sound clack
+kai shock hold,down hold=xn5tstick,l,80
++ xn5tstickflat 92 194 90
 * react kai surprised
 * wait .5
 たける> … あ 。 | ...{あ Oh}.
@@ -56,6 +61,8 @@ hina dizzy
 % 一[いち] 、 二[に] 、 三[さん] … | One, Two, Three...
 [xn5thall wide] Takeru and Saki glare at each other across the big drum. Hibiki is in between.
 + xn5tbig 170 190 100 back
++ xn5tsmall 8 190 90 back
++ xn5tsmall 332 190 90 back
 kai 62 angry feet=slippers
 hina 282 angry feet=slippers
 noa 170 sweat feet=slippers
@@ -66,15 +73,15 @@ noa 170 sweat feet=slippers
 藤田> … ひびき さん は ？ | ...And {ひびき Hibiki}? | off
 noa shock
 ひびき> … まだ 、 打[う]って=打つ いません=いる 。 | ...(I) {打って+いません haven't played} {まだ yet}.
-[xn5thall mid] Fujita counts on her fingers. Takeru counts along, much too fast.
+[xn5thall mid] Fujita counts with one hand in the air. Takeru counts along, much too fast.
 fumi 226 happy up,down
 kai 100 proud
-藤田> 一[いち] 、 二[に] 、 三[さん] 、 四[よん] 。 「 四[よん] 」 の とき 、 ドン 。 | {一 One}, {二 two}, {三 three}, {四 four}. {とき When} (it's) "{四#2 four}," {ドン don}.
+藤田> 一[いち] 、 二[に] 、 三[さん] 、 四[し] 。 「 四[し] 」 の とき 、 ドン 。 | {一 One}, {二 two}, {三 three}, {四 four}. {とき When} (it's) "{四#2 four}," {ドン don}.
 たける> 一[いち] 、 二[に] 、 三[さん] 、 ドン ！ | {一 One}, {二 two}, {三 three}, {ドン don}!
 fumi puzzled
-藤田> … 四[よん] は ？ | ...And {四 four}?
+藤田> … 四[し] は ？ | ...And {四 four}?
 kai puzzled
-たける> … 四[よん] ？ | ...{四 Four}?
+たける> … 四[し] ？ | ...{四 Four}?
 * sound char-giggle
 * mark four
 * wait .6
@@ -84,10 +91,10 @@ kai puzzled
 + xn5tpillow 128 190 110
 + xn5tpot 226 190 100
 noa 178 happy pose=seiza hold,hold hold=xn5tstick,l,90;xn5tstick,r,90
-ひびき> 一[いち] 、 二[に] 、 三[さん] 、 四[よん] … | {一 One}, {二 two}, {三 three}, {四 four}...
+ひびき> 一[いち] 、 二[に] 、 三[さん] 、 四[し] … | {一 One}, {二 two}, {三 three}, {四 four}...
 * sound thump
 * wait .7
-ひびき> 一[いち] 、 二[に] 、 三[さん] 、 四[よん] … | {一 One}, {二 two}, {三 three}, {四 four}...
+ひびき> 一[いち] 、 二[に] 、 三[さん] 、 四[し] … | {一 One}, {二 two}, {三 three}, {四 four}...
 * sound ding
 * wait .7
 kofi 40 happy feet=slippers up,up from=left by=run in=.7
@@ -98,10 +105,10 @@ noa shock
 [room mid] Dad has a look at all of this, and then at Hibiki.
 kofi 96 puzzled
 noa 232 plain
-?> お父さん | 毎日[まいにち] 、 何[なに] を して=する いる の ？ | {何 What} (are you) {して+いる doing} {毎日 every day}? | ひびき
-- right | まくら を 打[う]ったり=打つ 、 なべ を 打[う]ったり=打つ して=する いる 。 | (I'm) {して+いる doing} things like {打ったり hitting} the {まくら pillow} and {打ったり#2 hitting} the {なべ pot}.
-- near | まくら が 打[う]ったり=打つ 、 なべ が 打[う]ったり=打つ して=する いる 。 | The {まくら pillow} and the {なべ pot} (are) {して+いる doing} things like {打ったり hitting}. | まくら が ？ ！ … だれ を ？ ！ | The {まくら pillow} (is)?! ...{だれ Who}?!
-- near | まくら を 打[う]ったり=打つ 、 なべ を 食[た]べたり=食べる して=する いる 。 | (I'm) {して+いる doing} things like {打ったり hitting} the {まくら pillow} and {食べたり eating} the {なべ pot}. | なべ を ？ ！ … ご飯[はん] 、 もう すぐ だ よ ！ | The {なべ pot}?! ...{ご飯 Dinner} (is) {もう+すぐ nearly} (ready)!
+?> お父さん | 毎日[まいにち] 、 何[なに] を して=する いる の ？ | {何 What} are (you) {して+いる doing} {毎日 every day}? | ひびき
+- right | まくら を たたいたり=たたく 、 なべ を たたいたり=たたく して=する いる 。 | (I) {して+いる am doing} things like {たたいたり hitting} the {まくら pillow} and {たたいたり#2 hitting} the {なべ pot}.
+- near | まくら が たたいたり=たたく 、 なべ が たたいたり=たたく して=する いる 。 | The {まくら pillow} and the {なべ pot} {して+いる are doing} things like {たたいたり hitting}. | まくら が ？ ！ … だれ を ？ ！ | The {まくら pillow} (is)?! ...{だれ Who}?!
+- near | まくら を 食[た]べたり=食べる 、 なべ を たたいたり=たたく して=する いる 。 | (I) {して+いる am doing} things like {食べたり eating} the {まくら pillow} and {たたいたり hitting} the {なべ pot}. | まくら を ？ ！ … ご飯[はん] 、 もう すぐ だ よ ！ | The {まくら pillow}?! ...{ご飯 Dinner} (is) {もう+すぐ nearly} (ready)!
 * wait .4
 kofi happy
 お父さん> そう か ！ じゃあ 、 お父[とう]さん も ！ | {そう+か I see}! {じゃあ Then} {お父さん Dad}, {も too}!
@@ -109,14 +116,14 @@ kofi happy
 noa dizzy
 * wait .8
 % だれ の 「 とん 」 ？ | Whose "Ton"?
-[xn5thall wide] The next practice. Takeru and Saki are getting faster again. Hibiki, at the big drum, has both eyes closed.
+[xn5thall wide] The next practice. Takeru and Saki are getting faster again. Hibiki, at the big drum, listens with a serious face.
 * noise cicadas
 + xn5tbig 190 190 100 back
 + xn5tsmall 46 190 90
 + xn5tsmall 298 190 90
 kai 46 sweat hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
 hina 298 sweat hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1 feet=slippers
-noa 122 sleepy down,hold hold=xn5tstick,r,110 feet=slippers
+noa 122 solemn hold,hold hold=xn5tstick,l,110;xn5tstick,r,110 feet=slippers
 * sound taiko
 * wait .5
 * sound taiko
@@ -125,26 +132,28 @@ noa 122 sleepy down,hold hold=xn5tstick,r,110 feet=slippers
 さき> また 、 速[はや]く=速い なった=なる ！ | (It) {なった got} {速く fast} {また again}!
 * wait .5
 noa plain
-* sound wood-tap
+* sound thump
 * wait 1
-* sound wood-tap
+* sound thump
 kai puzzled
 hina puzzled
 * wait 1
 * sound taiko
-* sound wood-tap
+* sound thump
 * wait 1
 kai happy
 hina happy
 * sound taiko
-* sound wood-tap
+* sound thump
 * wait 1
 * mark together
 [xn5thall wide] Everybody has stopped. Takeru looks behind the big drum, and then at Saki, and then at Hibiki.
 + xn5tbig 170 190 100 back
-kai 70 shock feet=slippers
-hina 284 shock feet=slippers
-noa 118 plain down,hold hold=xn5tstick,r,110 feet=slippers
++ xn5tsmall 8 190 90 back
++ xn5tsmall 332 190 90 back
+kai 62 shock feet=slippers
+hina 282 shock feet=slippers
+noa 118 plain hold,hold hold=xn5tstick,l,110;xn5tstick,r,110 feet=slippers
 たける> … 今[いま] の 「 とん 」 は 、 だれ ？ | ...{だれ Who} (was) that "{とん ton}" just {今 now}?
 noa sweat
 ひびき> … わたし 。 | ...{わたし Me}.
@@ -164,8 +173,8 @@ fumi 262 happy feet=slippers
 kai 56 shock feet=slippers
 hina 112 shock feet=slippers
 noa 166 shock feet=slippers
-藤田> 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 ひびき さん 。 | {一番 The most} {大きい big} {太鼓 drum} (is for) {ひびき Hibiki}.
-&= good | だんだん 、 速[はや]く=速い なる | Little by Little | い-adjectives turn into く before なる: 速くなる, "get fast". たり lists a few of the things you do: 打ったり、食べたりする.
+藤田> 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 ひびき さん 。 | The {一番+大きい biggest} {太鼓 drum} (is for) {ひびき Hibiki}.
+&= good | だんだん 、 速[はや]く=速い なる | Little by Little | い-adjectives turn into く before なる: 速くなる, "get fast". たり lists a few of the things you do: たたいたり、食べたりする.
 ^ 「 速[はや]い 」 は 、 はじめ から です 。 「 だんだん 、 速[はや]く なる 」 は 、 はじめ は 速[はや]くない です 。
 [xn5thall mid] Takeru looks at his own two hands for a while. Then he nods.
 kai 110 sad
@@ -173,7 +182,7 @@ noa 236 plain
 たける> … うん 。 知[し]って=知る いる 。 | ...{うん Yes}. (I) {知って+いる know}.
 * wait .8
 kai happy
-たける> 明日[あした] も 、 「 とん 」 、 ね 。 | {明日 Tomorrow}, {も too}, "{とん ton}," all right?
+たける> 次[つぎ] も 、 「 とん 」 、 ね 。 | {次 Next time}, {も too}, "{とん ton}," all right?
 noa happy
 ひびき> うん 。 とん 。 | {うん Yes}. {とん Ton}.
 &= oops | だんだん 、 大[おお]きく=大きい なる | Louder and Louder | 速くなる is "get fast", and 大きくなる is "get loud". One of them was a compliment to Takeru.
@@ -196,12 +205,12 @@ kai sad
 ひびき> … 速[はや]く=速い 、 なった=なる 。 | ...(It) {なった got} {速く fast}.
 &= always
 % ジー | Jii
-[xn5thall wide cut=fade] The end of practice. Takeru and Saki are at the door with their bags. Hibiki taps the big drum one last time.
+[xn5thall wide cut=fade] The end of practice. Takeru and Saki are ready to go home, with their bags. Hibiki taps the big drum one last time.
 * noise cicadas
-+ xn5tbig 210 190 100 back
-noa 148 happy down,hold hold=xn5tstick,r,110 feet=slippers
-kai 300 happy feet=slippers
-hina 40 happy feet=slippers
++ xn5tbig 116 190 100 back
+noa 54 happy hold,hold hold=xn5tstick,l,110;xn5tstick,r,110 feet=slippers
+kai 236 happy down,down hold=bag,l,70 feet=slippers
+hina 296 happy down,down hold=bag,r,70 feet=slippers
 さき> ひびき 、 帰[かえ]ろう=帰る ！ | {ひびき Hibiki}, {帰ろう let's go home}!
 * sound taiko
 * wait .5
@@ -212,11 +221,11 @@ noa puzzled
 [xn5thall mid] Hibiki puts one ear on the skin of the big drum.
 + xn5tbig 236 262 130 back
 noa 146 puzzled down,ear
-* sound wood-tap
+* sound thump
 * wait .4
 * sound rattle
 * wait .6
-ひびき> … 先生[せんせい] 。 変[へん]な 音[おと] です 。 | ...{先生 Teacher}. (It) {です is} a {変な strange} {音 sound}.
+ひびき> … 先生[せんせい] 。 変[へん]な 音[おと] が します=する 。 | ...{先生 Teacher}. {します There's} a {変な strange} {音 sound}.
 * mark strange
 [xn5thall wide] The teacher, Takeru and Saki all lean in close to the big drum and listen.
 + xn5tbig 170 190 100 back
@@ -228,8 +237,8 @@ hina 290 puzzled ear,down feet=slippers
 ひびき> 「 ジー 」 です 。 「 ドン 」 の 後[あと] で 、 「 ジー 」 。 | (It) {です is} "{ジー jii}." {後+で After} the "{ドン don}," "{ジー#2 jii}."
 * sound taiko
 * wait 1.2
-さき> … 何[なに] も ない よ 。 | ...(There) {ない isn't} {何+も anything}.
-たける> うん 。 ない 。 | {うん Right}. (There) {ない isn't}.
+さき> … 何[なに] も 、 聞[き]こえない=聞こえる よ 。 | ...(I) {聞こえない can't hear} {何+も anything}.
+たける> うん 。 聞[き]こえない=聞こえる 。 | {うん Right}. (I) {聞こえない can't hear} (it).
 藤田> … 古[ふる]い 太鼓[たいこ] だ から ね 。 | ...{から Because} (it) {だ is} an {古い old} {太鼓 drum}, you know.
 * wait .6
 [xn5thall close] Hibiki listens, and doesn't look away.
@@ -243,7 +252,7 @@ noa 170 sad
 noa 190 angry out,out feet=slippers
 kai 100 shock down,up hold=xn5tstick,r,80 feet=slippers
 ひびき> だめ ！ 打[う]たないで=打つ ！ | {だめ No}! {打たないで Don't play} (it)! | shout
-? はじめ の 練習[れんしゅう] は 、 どうして だめ でした=です か 。 | だんだん 、 速[はや]く=速い なりました=なる から 。 | だんだん 、 小[ちい]さく=小さい なりました=なる から 。 | 太鼓[たいこ] が 、 一[ひと]つ だけ でした=です から 。
+? はじめ の 練習[れんしゅう] は 、 どうして だめ でした=です か 。 | だんだん 、 速[はや]く=速い なった=なる から です 。 | だんだん 、 小[ちい]さく=小さい なった=なる から です 。 | 太鼓[たいこ] が 、 一[ひと]つ だけ だった=だ から です 。
 = fell | They started together. Then Takeru got faster, and Saki got faster to keep up. | Why did the first practice go wrong?
 ^ はじめ は 、 一緒[いっしょ] でした 。 それから 、 だんだん 速[はや]く なりました 。
 ? ひびき が 「 とん 」 と 打[う]ちました=打つ 。 二人[ふたり] の 太鼓[たいこ] は 、 どう なりました=なる か 。 | 一緒[いっしょ] に なりました=なる 。 | もっと 速[はや]く=速い なりました=なる 。 | 音[おと] が 、 大[おお]きく=大きい なりました=なる 。
@@ -253,4 +262,4 @@ kai 100 shock down,up hold=xn5tstick,r,80 feet=slippers
 = strange | First the big sound, and then a small buzz. Only Hibiki can hear it. | When does the "jii" sound come?
 ^ はじめ に 「 ドン 」 、 それから 「 ジー 」 です 。 ひびき だけ 、 聞[き]こえます 。
 ~ く with なる is a change: 速くなる, "get fast". たり〜たりする lists a few things out of many. 後で is "after": ドンの後で.
-^ 「 速[はや]く なる 」 、 「 打[う]ったり 、 食[た]べたり する 」 、 「 ドン の 後[あと] で 」 。
+^ 「 速[はや]く なる 」 、 「 たたいたり 、 食[た]べたり する 」 、 「 ドン の 後[あと] で 」 。

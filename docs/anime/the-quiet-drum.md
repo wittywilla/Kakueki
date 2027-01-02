@@ -23,7 +23,7 @@ Watch: in order
 
 1. **The Biggest One.** Takeru is the loudest. The teacher gives the big drum to Hibiki, who has made one tiny sound. At night, alone in the hall, the drum answers the thunder.
 2. **Ton.** The faster Takeru plays, the faster everybody gets, until it all falls apart. One small とん holds them together. Then Hibiki hears something wrong inside the big drum.
-3. **A Strange Sound.** Nobody else hears it, and the teacher can't. There's a tear in the skin. At the drum maker's, the drum is open, and there are names inside. One of them is Fujita's: こわい.
+3. **A Strange Sound.** Nobody else hears it, and the teacher can't. There's a small hole in the skin. At the drum maker's, the drum is open, and there are names inside. One of them is Fujita's: こわい.
 4. **A Month With No Drum.** The drum is away, so Hibiki practices with no sound at all. Festival night, and the whole street is too loud to begin. Hibiki waits. Then, from the far side of the river, a drum answers.
 5. **The Other Side of the River.** Who's playing over there?
 6. **Takeru's Brother.** He comes home, and hasn't touched a drum since.
@@ -33,6 +33,7 @@ Watch: in order
 **Facts**
 
 - **Time:** ep. 1 is the first Saturday of August, in the evening. Ep. 2 is two weeks later. Ep. 3 starts on the last Saturday of August, and the drum goes to the maker on Monday. It comes back in the last week of September. The festival is on the first Sunday of October (ep. 4).
+- **All three drums** go to the maker in episode 3, and come back together. That's why nobody has anything to play for a month. Their old skins are yellow, and the new ones are white.
 - **The drum** is over a hundred years old. A new skin takes a month: it has to be stretched and dried. Whoever plays it writes their name inside when the skin is changed, so there are only six names in a hundred years.
 - **Fujita** is 70. She wrote inside it at 10, sixty years ago. Nobody has looked since, except for two skin changes by the maker.
 - **Takeru's brother** played it three years ago. The skin wasn't changed then, so his name isn't inside.

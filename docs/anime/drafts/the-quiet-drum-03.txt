@@ -17,7 +17,11 @@
 @ word ドン | the sound of a big drum
 @ word 変[へん]な | strange
 @ word こわい | scary, scared
-@ word 穴[あな] | a hole, a tear
+@ word 穴[あな] | a hole
+@ word かかります | takes (time)
+@ word 聞[き]こえた | could hear
+@ word しない | there isn't (a sound)
+@ word 台[だい] | a stand
 @ word 皮[かわ] | the skin of a drum
 @ word 新[あたら]しい | new
 @ word 一[いっ]か月[げつ] | one month
@@ -47,7 +51,7 @@ hina 36 shock feet=slippers
 kai puzzled down,down hold=none
 たける> … ひびき の 声[こえ] 、 大[おお]きい ね 。 | ...{ひびき+の Hibiki's} {声 voice} (is) {大きい loud}, isn't it?
 noa sweat down,down
-ひびき> … 太鼓[たいこ] が 、 「 ジー 」 と 言[い]う 。 変[へん]な 音[おと] 。 | ...The {太鼓 drum} {言う says} "{ジー jii}." (It's) a {変な strange} {音 sound}.
+ひびき> … 太鼓[たいこ] が 、 「 ジー 」 と 言[い]う よ 。 変[へん]な 音[おと] 。 | ...The {太鼓 drum} {言う says} "{ジー jii}." (It's) a {変な strange} {音 sound}.
 さき> また 、 「 ジー 」 ？ | "{ジー Jii}," {また again}?
 kai angry
 たける> … ひびき は 、 こわい から 、 打[う]たない=打つ 。 | ...{ひびき Hibiki} {打たない won't play} (it) {から because} (Hibiki is) {こわい scared}.
@@ -58,12 +62,12 @@ noa sad
 * mark scared
 * titles
 % 打[う]った=打つ 後[あと] で | After the Hit
-[xn5thall wide] The teacher stands beside the big drum and closes one of the windows. Everybody stops talking.
-+ xn5tbig 190 190 100 back
-fumi 262 plain feet=slippers
-noa 118 sad feet=slippers
-kai 66 plain feet=slippers
-hina 14 plain feet=slippers
+[xn5thall wide] The teacher stands beside the big drum. The windows are shut now, and everybody stops talking.
++ xn5tbig 208 190 100 back
+fumi 286 plain feet=slippers
+noa 134 sad feet=slippers
+kai 84 plain feet=slippers
+hina 34 plain feet=slippers
 藤田> みんな 、 静[しず]か に 。 | {みんな Everybody}, {静か quiet}.
 * sound door-close
 * noise none
@@ -76,20 +80,20 @@ fumi plain down,down hold=none
 [xn5thall mid] Fujita isn't looking at her own hands at all. She's looking at Hibiki's face.
 fumi 244 plain
 noa 96 puzzled
-藤田> … 今[いま] 、 あった=ある ？ | ...{あった Was} (it there) just {今 now}?
+藤田> … 今[いま] 、 聞[き]こえた=聞こえる ？ | ...Could (you) {聞こえた hear} (it) just {今 now}?
 ひびき> … はい 。 | ...{はい Yes}.
 ?> 藤田 | 「 ジー 」 は 、 いつ ？ | {いつ When} (is) the "{ジー jii}"? | ひびき
 - right | 打[う]った=打つ 後[あと] で 、 「 ジー 」 です 。 | (It) {です is} "{ジー jii}" {後+で after} (you) {打った hit} (it).
 - near | 打[う]つ 前[まえ] に 、 「 ジー 」 です 。 | (It) {です is} "{ジー jii}" {前+に before} (you) {打つ hit} (it). | 前[まえ] ？ … 太鼓[たいこ] は 、 まだ 静[しず]か だ よ 。 | {前 Before}? ...The {太鼓 drum} {だ is} {まだ still} {静か quiet} (then).
 - near | 打[う]たない=打つ とき 、 「 ジー 」 です 。 | (It) {です is} "{ジー jii}" {とき when} (you) {打たない don't hit} (it). | … 今[いま] 、 打[う]って=打つ いない=いる よ 。 「 ジー 」 ？ | ...(I) {打って+いない am not hitting} (it) {今 now}. "{ジー Jii}"?
 * wait .4
-藤田> じゃあ 、 もう一回[いっかい] 。 どこ か 、 教[おし]えて=教える 。 | {じゃあ Then} {もう一回 one more time}. {教えて Tell} (me) {どこ where} (it is).
+藤田> じゃあ 、 もう一回[いっかい] 。 「 ジー 」 は 、 どこ ？ | {じゃあ Then} {もう一回 one more time}. {どこ Where} (is) the "{ジー jii}"?
 [xn5thall wide] Fujita plays the big drum once. Hibiki kneels beside it, with one ear close to the edge.
-+ xn5tbig 190 190 100 back
-fumi 264 plain up,down hold=xn5tstick,l,110 feet=slippers
-noa 120 plain down,ear pose=crouch feet=slippers
-kai 66 plain feet=slippers
-hina 14 plain feet=slippers
++ xn5tbig 208 190 100 back
+fumi 286 plain up,down hold=xn5tstick,l,110 feet=slippers
+noa 136 plain down,ear pose=crouch feet=slippers
+kai 84 plain feet=slippers
+hina 34 plain feet=slippers
 * sound taiko
 * wait .5
 * sound rattle
@@ -97,10 +101,10 @@ hina 14 plain feet=slippers
 noa shock
 ひびき> … ここ ！ | ...{ここ Here}!
 * react noa surprised
-[xn5tedge close] The edge of the big drum, very close. There's a small tear in the skin.
+[xn5tedge close] The edge of the big drum, very close. There's a small hole in the skin.
 * wait .8
-たける> … あ 。 穴[あな] だ 。 | ...{あ Oh}. (It) {だ is} a {穴 tear}. | off
-さき> … 小[ちい]さい 穴[あな] ！ | ...A {小さい small} {穴 tear}! | off
+たける> … あ 。 穴[あな] だ 。 | ...{あ Oh}. (It) {だ is} a {穴 hole}. | off
+さき> … 小[ちい]さい 穴[あな] ！ | ...A {小さい small} {穴 hole}! | off
 * mark tear
 * wait .6
 [xn5thall mid] Takeru stands in front of Hibiki and can't find the words. Fujita puts a hand over her mouth.
@@ -108,7 +112,7 @@ noa shock
 kai 72 sad
 noa 158 plain
 fumi 268 shock mouth,down
-藤田> … 先生[せんせい] は 、 何[なに] も 聞[き]こえなかった=聞こえる 。 | ...(I, your) {先生 teacher}, {聞こえなかった couldn't hear} {何+も anything}.
+藤田> … 先生[せんせい] は 、 何[なに] も 聞[き]こえなかった=聞こえる 。 | ...(Your) {先生 teacher} {聞こえなかった couldn't hear} {何+も anything}.
 藤田> ひびき さん 、 ありがとう 。 | {ひびき Hibiki}, {ありがとう thank you}.
 たける> … ひびき 。 ごめん 。 | ...{ひびき Hibiki}. {ごめん Sorry}.
 noa happy
@@ -116,13 +120,13 @@ noa happy
 % 太鼓[たいこ] の 病院[びょういん] | The Drum Hospital
 [xn5tworkshop wide cut=wipe] Monday, at the drum maker's workshop. The big drum is on its stand, and a man with a moustache, Hori, looks at its skin.
 * noise hall
-+ xn5tbigtear 176 190 100 back
-isamu 268 plain
-fumi 318 sweat
-noa 102 plain
-kai 58 plain
-hina 20 plain
-堀> 新[あたら]しい 皮[かわ] が いります=いる ね 。 一[いっ]か月[げつ] です 。 | (It) {いります needs} a {新しい new} {皮 skin}. (That) {です is} {一か月 one month}.
++ xn5tbigtear 180 190 86 back
+isamu 246 plain
+fumi 304 sweat
+noa 116 plain
+kai 72 plain
+hina 28 plain
+堀> 新[あたら]しい 皮[かわ] が いります=いる ね 。 一[いっ]か月[げつ] かかります=かかる 。 | (It) {いります needs} a {新しい new} {皮 skin}. (That) {かかります takes} {一か月 one month}.
 hina shock
 kai shock
 さき> 一[いっ]か月[げつ] ？ ！ お祭[まつ]り は 、 十月[じゅうがつ] です ！ | {一か月 One month}?! The {お祭り festival} {です is} (in) {十月 October}!
@@ -151,7 +155,7 @@ fumi 44 sweat
 [xn5tworkshop mid] The teacher looks at her own shoes. Then she looks at Hibiki.
 fumi 236 sad
 noa 100 plain
-藤田> … 六十年前[ろくじゅうねんまえ] 。 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 私[わたし] だった=だ 。 | ...{六十年前 Sixty years ago}. {一番 The most} {大きい big} {太鼓 drum} {だった was} {私 me}.
+藤田> … 六十年前[ろくじゅうねんまえ] 。 一番[いちばん] 大[おお]きい 太鼓[たいこ] は 、 私[わたし] だった=だ 。 | ...{六十年前 Sixty years ago}. The {一番+大きい biggest} {太鼓 drum} {だった was} (for) {私 me}.
 ?> 藤田 | ひびき さん は ？ お祭[まつ]り は 、 こわい ？ | And {ひびき Hibiki}? (Is) the {お祭り festival} {こわい scary}? | ひびき
 - right | … はい 。 こわい です 。 でも 、 打[う]ちたい=打つ です 。 | ...{はい Yes}. (It) {です is} {こわい scary}. {でも But} (I) {打ちたい want to play}.
 - near | … はい 。 こわい です 。 でも 、 打[う]ちます=打つ か 。 | ...{はい Yes}. (It) {です is} {こわい scary}. {でも But} will (you) {打ちます play}? | 私[わたし] ？ … ひびき さん の 太鼓[たいこ] だ よ 。 | {私 Me}? ...(It) {だ is} {ひびき+の Hibiki's} {太鼓 drum}.
@@ -166,7 +170,7 @@ hina 290 puzzled ear,down feet=slippers
 ひびき> … でも 、 「 ジー 」 。 | ...{でも But}, "{ジー jii}."
 &= good | こわい です 。 でも … | I'm Scared. But... | 打った後で is "after you hit it", and 打つ前に is "before you hit it". こわくなかった is over: "it wasn't scary".
 ^ 「 後[あと] で 」 の 前[まえ] は 、 「 打[う]った 」 。 「 前[まえ] に 」 の 前[まえ] は 、 「 打[う]つ 」 です 。
-[xn5tworkshop mid] Fujita smiles at Hibiki. They're nearly the same height when she bends down.
+[xn5tworkshop mid] Fujita leans toward Hibiki and smiles.
 fumi 220 happy lean=-10
 noa 110 happy
 藤田> うん 。 私[わたし] も 、 そう だった=だ 。 | {うん Yes}. {私 I} {だった was} {そう like that}, {も too}.
@@ -183,41 +187,45 @@ noa 200 shock
 * react isamu clap
 * sound applause
 たける> お祭[まつ]り 、 終[お]わった=終わる ！ | The {お祭り festival} (is) {終わった over}!
-ひびき> まだ だ よ ！ | (It) {だ isn't} {まだ yet}!
+ひびき> まだ だ よ ！ | {まだ Not yet}!
 * wait .8
 &= always
 % きいて います | I'm Listening
-[xn5tworkshop wide] Hori gives Hibiki a brush. The teacher stands on the other side of the open drum.
+[xn5tworkshop wide] Hori stands on the other side of the open drum. The teacher stands beside Hibiki, who has a brush now.
 + xn5topen 170 190 110
 isamu 288 happy
-noa 104 plain down,hold hold=brush,r,70
+noa 104 plain down,up hold=brush,r,110
 fumi 42 happy
 堀> 名前[なまえ] を 、 どうぞ 。 皮[かわ] は 、 名前[なまえ] の 後[あと] です 。 | (Your) {名前 name}, {どうぞ please}. The {皮 skin} {です is} {後 after} the {名前#2 name}.
 藤田> 何[なに] を 書[か]いて=書く も いい よ 。 | (You) {書いて+も+いい may write} {何 anything}.
 * wait .6
 * sound write
 * wait .8
-[xn5tinsidenew close] The inside of the drum. Under the teacher's old writing, there's a new name, and one new line.
+[xn5tinsidenew close] The inside of the drum. Beside the teacher's old writing, there's a new name, and one new line.
 ひびき> 「 きいて=聞く います=いる 。 」 | "(I) {きいて+います am listening}." | off
 * mark listening
 * wait 1.4
-[xn5tworkshop wide] The drum stays with Hori. The three children stand at the door with their sticks, and nothing to hit.
+[xn5tworkshop wide] All the drums stay with Hori, the small ones, too. The three children are ready to go, with their sticks.
 * sound box
-+ xn5topen 236 190 84 back
++ xn5topen 234 190 84 back
++ xn5tsmall 196 190 70 back
++ xn5tsmall 272 192 70
 isamu 308 happy
 noa 158 plain down,hold hold=xn5tstick,r,110
 kai 96 puzzled down,hold hold=xn5tstick,r,80
 hina 38 puzzled down,hold hold=xn5tstick,r,80
-たける> … 一[いっ]か月[げつ] 、 太鼓[たいこ] が ない 。 どこ で 練習[れんしゅう] する ？ | ...(There) {ない isn't} a {太鼓 drum} (for) {一か月 one month}. {どこ Where} will (we) {練習 practice}?
+堀> 小[ちい]さい 太鼓[たいこ] の 皮[かわ] も 、 新[あたら]しく=新しい します=する ね 。 | (I) {します will make} the {皮 skins} (of) the {小さい+太鼓+の small drums} {新しく new}, {も too}.
+kai shock
+たける> … 一[いっ]か月[げつ] 、 太鼓[たいこ] が ない 。 練習[れんしゅう] は 、 どう する ？ | ...(There) {ない isn't} a {太鼓 drum} (for) {一か月 one month}. {どう What} will (we) {する do} (about) {練習 practice}?
 * wait .8
 noa happy down,up
 * sound whoosh
 * wait 1
 kai puzzled
-さき> … 音[おと] が 、 ない よ 。 | ...(There) {ない isn't} a {音 sound}.
+さき> … 音[おと] が 、 しない=する よ 。 | ...(There) {しない isn't} a {音 sound}.
 ひびき> うん 。 | {うん Right}.
 * wait 1
-&= next | 音[おと] の ない 太鼓[たいこ] | A Drum With No Sound
+&= next | 太鼓[たいこ] の ない 一[いっ]か月[げつ] | A Month With No Drum
 [xn5triver wide] On the river bank, three children hit the empty air, all at the same moment. There's nothing there to hit.
 * noise stream
 kai 70 happy up,hold hold=xn5tstick,l,80;xn5tstick,r,80
@@ -225,10 +233,10 @@ noa 170 happy up,hold hold=xn5tstick,l,110;xn5tstick,r,110
 hina 270 happy up,hold hold=xn5tstick,l,80;xn5tstick,r,80
 * sound whoosh
 * wait 1
-? 「 ジー 」 は 、 何[なん] の 音[おと] でした=です か 。 | 皮[かわ] の 小[ちい]さい 穴[あな] の 音[おと] です 。 | 先生[せんせい] の 声[こえ] の 音[おと] です 。 | 新[あたら]しい 皮[かわ] の 音[おと] です 。
-= tear | There was a small tear at the edge of the skin. When the drum was hit, it buzzed. | What was the "jii" sound?
+? 「 ジー 」 は 、 何[なん] の 音[おと] です か 。 | 皮[かわ] の 小[ちい]さい 穴[あな] の 音[おと] です 。 | 太鼓[たいこ] の 台[だい] の 音[おと] です 。 | 新[あたら]しい 皮[かわ] の 音[おと] です 。
+= tear | There was a small hole at the edge of the skin. When the drum was hit, it buzzed. | What was the "jii" sound?
 ^ 太鼓[たいこ] の 皮[かわ] に 、 小[ちい]さい 穴[あな] が ありました 。 だから 、 「 ジー 」 です 。
-? 先生[せんせい] の 名前[なまえ] は 、 どうして 太鼓[たいこ] の 中[なか] に あります=ある か 。 | 六十年前[ろくじゅうねんまえ] に 、 打[う]ちました=打つ から 。 | 六十年前[ろくじゅうねんまえ] に 、 太鼓[たいこ] を 作[つく]りました=作る から 。 | お祭[まつ]り の 後[あと] で 、 書[か]きました=書く から 。
+? 先生[せんせい] の 名前[なまえ] は 、 どうして 太鼓[たいこ] の 中[なか] に あります=ある か 。 | 六十年前[ろくじゅうねんまえ] に 、 打[う]った=打つ から です 。 | 六十年前[ろくじゅうねんまえ] に 、 太鼓[たいこ] を 作[つく]った=作る から です 。 | 先生[せんせい] の 太鼓[たいこ] だ から です 。
 = inside | People who play the big drum write their names inside. She was ten, and she wrote that she was scared. | Why is the teacher's name inside the drum?
 ^ 先生[せんせい] は 、 十[じゅっ]さい の とき 、 一番[いちばん] 大[おお]きい 太鼓[たいこ] を 打[う]ちました 。
 ? ひびき は 、 太鼓[たいこ] の 中[なか] に 、 何[なに] を 書[か]きました=書く か 。 | 「 きいて=聞く います=いる 。 」 | 「 こわい です 。 」 | 「 打[う]たないで=打つ 。 」
