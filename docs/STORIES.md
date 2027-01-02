@@ -32,6 +32,20 @@ mike C proud
 
 If something's wrong, you get the line number and what to change, such as `Line 7: "haruu" isn't a character we know. Did you mean "haru"?`
 
+## English that lights up with the Japanese
+
+In an anime you can mark which part of the English goes with which Japanese word. While the line is spoken, both light up together, so it's easy to see how the sentence is built.
+
+```
+ミケ> 駅[えき] の 猫[ねこ] です から 。 | {です I'm} the {駅 station} {猫 cat}.
+```
+
+- Inside the curly brackets comes the Japanese word, a space, then the English. Write the word as it is in the line, without its reading or what's after `=`.
+- Join words with `+` when they share one meaning: `{話しません+でした didn't say}`.
+- If a word is in the line twice, `{二百円#2 two hundred yen}` is the second one.
+- Mark only what really matches. Leave out words such as は and を, and anything the English says in its own way. Nothing lights up for them, and that's better than a wrong match.
+- It works in spoken lines, questions (`?>`), answers and replies. It's optional.
+
 ## Every kind of line
 
 Blank lines are skipped, and so are lines that start with `//`. Parts of a line are separated by `|`.
