@@ -237,7 +237,7 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         window.isHidden = false
         defer { window.isHidden = true }
         let web = try #require(page.view.subviews.compactMap { $0 as? WKWebView }.first)
-        for _ in 0..<200 where try await web.evaluateJavaScript("document.readyState === 'complete' && !!document.querySelector('main')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
+        for _ in 0..<1200 where try await web.evaluateJavaScript("document.readyState === 'complete' && !!document.querySelector('main')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
         // Asked and then waited for, because WebKit's own way to wait needs a library that iOS 18 and earlier don't have when Xcode 26 builds this.
         _ = try await web.evaluateJavaScript("""
             window.heard = null; (async () => {

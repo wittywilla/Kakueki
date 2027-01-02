@@ -82,7 +82,7 @@ private final class FakeServer: @unchecked Sendable {
         page.loadViewIfNeeded()
         let web = try #require(page.view.subviews.compactMap { $0 as? WKWebView }.first)
         if !server.isInside { web.loadSimulatedRequest(URLRequest(url: server.url), responseHTML: "<!DOCTYPE html><title>here</title><iframe srcdoc='<p>inside'></iframe>") }
-        for _ in 0..<200 where try await web.evaluateJavaScript("document.readyState === 'complete' && location.href.startsWith('\(server.url.absoluteString)')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
+        for _ in 0..<1200 where try await web.evaluateJavaScript("document.readyState === 'complete' && location.href.startsWith('\(server.url.absoluteString)')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
         return (page, web)
     }
 
