@@ -19,3 +19,7 @@
 .cat .mike{transform-origin:50% 100%;transition:transform .35s ease-in-out}.cat.bow .mike{transform:scaleY(.86)}.cat.deep .mike{transform:scaleY(.74)}.cat.up .mike{transform:scaleY(1.06)}.cat.hop .mike{animation:hopup .35s ease-out}@keyframes hopup{50%{translate:0 -14%}}
 @media(prefers-reduced-motion:reduce){.cat .mike{transition:none}.cat.hop .mike{animation:none}}
 .official{list-style:none;margin:10px 0;padding:0;display:grid;gap:8px}.panel ul.official li a{display:grid;padding:10px 12px;border:2px solid var(--rim);border-radius:12px;background:var(--panel);color:var(--ink);text-decoration:none;min-height:48px}.official a:is(:hover,:focus-visible){border-color:var(--go)}.official span{font-size:1.1rem;line-height:1.9}.official small{color:var(--soft);line-height:1.4}.official .site{text-decoration:underline;overflow-wrap:break-word;overflow-wrap:anywhere}
+/* The reader's words break between phrases. On phones the card and reader sit closer, so a whole phrase fits. */
+.storygate .phrase{display:inline-block}
+@media(max-width:480px){.storygate{gap:8px;padding:10px 8px}.storygate .reader{padding:5px 5px 8px}.storygate .rd-screen{padding:4px 2px}}
+@media(max-width:359px){.storygate{gap:6px;padding:8px 6px}.storygate .rd-screen .jp{font-size:.95rem}}

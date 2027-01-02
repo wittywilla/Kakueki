@@ -43,6 +43,7 @@ const COINS = [1000, 500, 100, 50, 10, 5];
 
 export function playQuest(id, theme) {
   const q = QUESTS.find(x => x.id === id); if (!q) return void go('#/library/quests');
+  const priceTag = n => J(`${n}円[えん]`, { tap: false }); // the price in yen, with its reading
   const purse = storyCard({ yen: 5000 }), purseNow = text => h('div.storynow', purse.draw(), text && h('p', text)); // pretend money, for this visit only
   const g = arena(q.en, '#/library/quests'), stop = () => ambience(null); g.off(stop);
   // Repeat trips give less help: words light up, then only the line, then nothing, and choices lose their English.
@@ -171,11 +172,11 @@ export function playQuest(id, theme) {
     async shop({ list, shelf, budget, sale }) {
       mood('happy'); const items = [], price = k => (k === sale ? GOODS[k][2] / 2 : GOODS[k][2]), order = shuffle(shelf), total = () => items.reduce((a, k) => a + price(k), 0);
       const basket = h('div.basket', { 'aria-label': 'Basket' }), sum = h('strong'), notes = new Map(list.map(k => [k, h('li', J(GOODS[k][0], { tap: false }), h('small.tr.keep2', { hidden: !en }, GOODS[k][1]))])), cards = new Map();
-      const draw = () => { fill(basket, items.length ? items.map(k => h('button', { 'aria-label': `Put back ${GOODS[k][1]}`, onclick: () => toggle(k) }, html('pic', icon(k)))) : h('span.muted', 'Your basket is empty')); sum.textContent = `${total()}円`; sum.className = budget && total() > budget ? 'bad' : ''; cards.forEach((el, k) => el.setAttribute('aria-pressed', String(items.includes(k)))); notes.forEach((el, k) => el.classList.toggle('done', items.includes(k))); };
+      const draw = () => { fill(basket, items.length ? items.map(k => h('button', { 'aria-label': `Put back ${GOODS[k][1]}`, onclick: () => toggle(k) }, html('pic', icon(k)))) : h('span.muted', 'Your basket is empty')); fill(sum, priceTag(total())); sum.className = budget && total() > budget ? 'bad' : ''; cards.forEach((el, k) => el.setAttribute('aria-pressed', String(items.includes(k)))); notes.forEach((el, k) => el.classList.toggle('done', items.includes(k))); };
       const toggle = k => { const i = items.indexOf(k); if (i >= 0) { items.splice(i, 1); sfx('lift'); } else { items.push(k); sfx('drop'); fly(cards.get(k), basket, k); speak(plain(GOODS[k][0])); } draw(); };
-      for (const k of order) cards.set(k, h('button.goods', { onclick: () => toggle(k) }, k === sale && h('span.sticker', { lang: 'ja' }, '半額'), html('pic', icon(k)), h('span', J(GOODS[k][0], { tap: false })), h('small', `${price(k)}円`)));
+      for (const k of order) cards.set(k, h('button.goods', { onclick: () => toggle(k) }, k === sale && h('span.sticker', { lang: 'ja' }, '半額'), html('pic', icon(k)), h('span', J(GOODS[k][0], { tap: false })), h('small', priceTag(price(k)))));
       fill(panel, h('div.memo', h('strong', { lang: 'ja' }, '買い物リスト'), ' ', h('small', 'Shopping list'), h('ul', [...notes.values()])), h('div.shelf', [...cards.values()])); panel.scrollTop = 0; draw();
-      await new Promise(ok => fill(g.foot, h('div.till', basket, h('div.sum', h('small', budget ? `Budget ${budget}円` : 'Total'), sum)), h('button.btn.main.wide', { onclick: () => { if (!items.length) return toast('Put something in the basket first.'); ok(); } }, 'Go to the till')));
+      await new Promise(ok => fill(g.foot, h('div.till', basket, h('div.sum', h('small', budget ? ['Budget ', priceTag(budget)] : 'Total'), sum)), h('button.btn.main.wide', { onclick: () => { if (!items.length) return toast('Put something in the basket first.'); ok(); } }, 'Go to the till')));
       return live({ items: [...items], total: total(), sale });
     },
     async scan(b) {
@@ -188,7 +189,7 @@ export function playQuest(id, theme) {
     // Coins on a tray, until there's enough. Gives back how much was put in.
     async coins(total, prompt, { extra, label = 'Pay' } = {}) {
       const tray = [], sum = h('strong'), coins = h('div.tray', { 'aria-label': 'Coin tray' }), got = () => tray.reduce((a, b) => a + b, 0), pay = h('button.btn.main.wide', t(label)), money = (v, on, name) => h('button.money', { 'data-v': v, 'aria-label': name, onclick: on }, String(v));
-      const draw = () => { fill(coins, tray.length ? tray.map((v, i) => money(v, () => { tray.splice(i, 1); sfx('lift'); draw(); }, `Take back ${v} yen`)) : h('span.muted', t({ en: 'Tap the money to pay', ja: 'お金[かね]を 押[お]してください=押す 。' }))); sum.textContent = ja ? `${got()}円 / ${total}円` : `${got()}円 of ${total}円`; pay.disabled = got() < total; };
+      const draw = () => { fill(coins, tray.length ? tray.map((v, i) => money(v, () => { tray.splice(i, 1); sfx('lift'); draw(); }, `Take back ${v} yen`)) : h('span.muted', t({ en: 'Tap the money to pay', ja: 'お金[かね]を 押[お]してください=押す 。' }))); fill(sum, priceTag(got()), ja ? ' / ' : ' of ', priceTag(total)); pay.disabled = got() < total; };
       fill(panel, h('p.cue', t(prompt)), extra, coins, h('p', sum), h('div.purse', COINS.map(v => money(v, () => { if (tray.length >= 24) return; if (got() >= total) return toast(ja ? 'もう だいじょうぶです。' : 'That\'s enough. You can pay now.'); tray.push(v); sfx('coin'); draw(); }, `${v} yen`)))); fill(g.foot, pay); draw();
       await new Promise(ok => pay.addEventListener('click', ok)); return live(got());
     },
@@ -203,7 +204,7 @@ export function playQuest(id, theme) {
         if (!no) break; sfx('already'); mood('surprised'); await s.bill(w, no[0], '', no[1]);
         if (how === 'ic' && !only) { const top = await new Promise(ok => fill(g.foot, h('div.row', h('button.btn', { onclick: () => ok(false) }, 'Pay another way'), h('button.btn.main', { onclick: () => ok(true) }, 'Top up here')))); await live(); if (top) { await s.say('ミケ', 'チャージ を お願[ねが]いします 。', "I'd like to top up, please."); while (purse.balance < total) { purse.topUp(1000); sfx('coin'); await s.bill(w, '1000円[えん] チャージ しました=する 。', '', "I've added 1000 yen."); panel.append(purseNow()); await next(); await live(); } break; } }
       }
-      if (how !== 'cash') { const before = purse.balance; if (how === 'ic') purse.spend(total); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', how === 'ic' ? 'ピッ！ Paid with your card.' : how === 'card' ? 'ピピッ！ You hold your card to the reader.' : 'ピロン！ The clerk scans the code on your phone.'), how === 'ic' && purseNow(`${cash(before)} − ${cash(total)}`), h('p.muted', 'It\'s only pretend money, so your points are safe.')); await next(); return live('ic'); }
+      if (how !== 'cash') { const before = purse.balance; if (how === 'ic') purse.spend(total); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', how === 'ic' ? 'ピッ！ Paid with your card.' : how === 'card' ? 'ピピッ！ You hold your card to the reader.' : 'ピロン！ The clerk scans the code on your phone.'), how === 'ic' && purseNow(h('span', { role: 'img', 'aria-label': `${before} yen minus ${total} yen leaves ${purse.balance} yen` }, `${cash(before)} − ${cash(total)} = ${cash(purse.balance)}`)), h('p.muted', 'It\'s only pretend money, so your points are safe.')); await next(); return live('ic'); }
       const back = await s.coins(total, 'Put the money on the tray.', { extra: h('p.muted', { lang: 'ja' }, reading) }) - total; sfx('till');
       if (!back) { mood('proud'); await s.bill(w, 'ちょうど=:exactly です ね 。 ありがとうございます 。', '', 'Exactly right. Thank you.'); tell(h('p.muted', 'The exact amount!')); }
       else { mood('happy'); await s.bill(w, `${back}円[えん] の お返[かえ]し=:change (said by the shop) です 。`, yen(back), `Here's your change: ${back} yen.`); }
@@ -212,10 +213,10 @@ export function playQuest(id, theme) {
     // The ticket machine: find the fare on the map above it, press it, and pay in coins. Gives back the fare that was bought.
     async ticket({ to, en: name, fare, stops }) {
       asked++; mood('think'); const all = shuffle([{ st: to, en: name, fare }, ...stops]), rows = [...all].sort((a, b) => a.fare - b.fare);
-      const map = h('ul.farebox', all.map(x => h('li', h('span', J(x.st)), h('small.tr', { hidden: !en }, x.en), h('b', `${x.fare}円`))));
-      const got = await new Promise(ok => { fill(panel, h('p.cue', `Find ${name} on the fare map, then press the right fare.`), map, h('div.fares', { role: 'group', 'aria-label': 'Fares' }, rows.map(x => h('button.btn', { onclick: () => ok(x.fare) }, `${x.fare}円`)))); panel.scrollTop = 0; fill(g.foot); }); await live();
+      const map = h('ul.farebox', all.map(x => h('li', h('span', J(x.st)), h('small.tr', { hidden: !en }, x.en), h('b', priceTag(x.fare)))));
+      const got = await new Promise(ok => { fill(panel, h('p.cue', `Find ${name} on the fare map, then press the right fare.`), map, h('div.fares', { role: 'group', 'aria-label': 'Fares' }, rows.map(x => h('button.btn', { onclick: () => ok(x.fare) }, priceTag(x.fare))))); panel.scrollTop = 0; fill(g.foot); }); await live();
       if (got === fare) right++; judge(got === fare ? 'good' : 'okay'); const paid = await s.coins(got, `Put ${got} yen in the machine.`, { label: 'Buy the ticket' }); sfx('coin'); await wait(300);
-      fill(panel, h('div.stub', h('small', { lang: 'ja' }, '東京から'), h('strong', { lang: 'ja' }, `${got}円区間`), h('small', { lang: 'ja' }, '当日限り有効')), h('p.cue', 'The machine prints your ticket.'), paid > got && h('p.muted', `Your change drops into the tray: ${paid - got} yen.`));
+      fill(panel, h('div.stub', h('small', J('東京[とうきょう] から', { tap: false })), h('strong', J(`${got}円[えん] 区間[くかん]`, { tap: false })), h('small', { lang: 'ja' }, '当日限り有効')), h('p.cue', 'The machine prints your ticket.'), paid > got && h('p.muted', `Your change drops into the tray: ${paid - got} yen.`));
       if (got < fare) tell(react('okay', `${name} costs ${fare} yen, so you'll pay the rest when you get out.`)); else if (got > fare) tell(react('okay', `${name} only costs ${fare} yen. This ticket works, but you paid ${got - fare} yen too much.`)); await next(); return live(got);
     },
     // Puts pretend money on the story's card. Most machines only take cash for this. balance: what's on it when the story says so.
@@ -223,7 +224,7 @@ export function playQuest(id, theme) {
     // Out through the gates at the other end, where the fare comes off.
     async out(fare) { show('gate-out'); purse.spend(fare); sfx('tap'); mood('conductor'); fill(panel, h('p.cue', t({ en: 'You tap out. ピッ！', ja: 'タッチ して 、 外[そと] へ 出[で]ます=出る 。 ピッ ！' })), purseNow(t({ en: `The fare was ${cash(fare)}.`, ja: `電車[でんしゃ] は ${fare}円[えん] でした 。` }))); await wait(500); stand(PINS['gate-out'].past); await next(); return live(); },
     async charge() {
-      show('topup-room'); mood('conductor'); const n = await new Promise(ok => { fill(panel, h('p.cue', t({ en: 'How much would you like to add?', ja: 'いくら 入[い]れます=入れる か 。' })), h('div.lrow', h('p.sentence', J('チャージ する 金額[きんがく]=:amount を 選[えら]んでください=選ぶ 。')), sayBtn('チャージする金額を選んでください。', 'Play audio', () => ({ role: ROLE.アナウンス }))), h('p.tr', { hidden: !en }, 'Please choose the amount to add.'), h('div.fares', [1000, 2000, 3000].map(v => h('button.btn', { onclick: () => ok(v) }, `${v}円`))), purseNow()); fill(g.foot); voice('チャージする金額を選んでください。', { role: ROLE.アナウンス }); }); await live();
+      show('topup-room'); mood('conductor'); const n = await new Promise(ok => { fill(panel, h('p.cue', t({ en: 'How much would you like to add?', ja: 'いくら 入[い]れます=入れる か 。' })), h('div.lrow', h('p.sentence', J('チャージ する 金額[きんがく]=:amount を 選[えら]んでください=選ぶ 。')), sayBtn('チャージする金額を選んでください。', 'Play audio', () => ({ role: ROLE.アナウンス }))), h('p.tr', { hidden: !en }, 'Please choose the amount to add.'), h('div.fares', [1000, 2000, 3000].map(v => h('button.btn', { onclick: () => ok(v) }, priceTag(v)))), purseNow()); fill(g.foot); voice('チャージする金額を選んでください。', { role: ROLE.アナウンス }); }); await live();
       sfx('till'); mood('happy'); await s.bill('アナウンス', `${n}円[えん] チャージ しました=する 。`, yen(n), `${n} yen has been added.`); purse.topUp(n); panel.append(purseNow()); await next(); return live(n);
     },
     // One track, three kinds of train. Read the stopping chart, then the sign on each train as it comes in, and get on one that stops.
