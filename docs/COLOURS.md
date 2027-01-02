@@ -1,4 +1,4 @@
-# Colour trains
+# Color trains
 
 You hear a colour and catch the right train. The newcomer level is a short, easy game. N5 to N1 add words, shades and longer lines. This page is for anyone who changes it.
 

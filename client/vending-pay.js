@@ -43,7 +43,7 @@ export const HAVE = {
   credit: P('Credit card with the contactless mark', 'タッチ マーク の ある クレジット カード'), plain: P('Credit card with no contactless mark', 'タッチ マーク の ない クレジット カード'), qr: P('Phone with a code payment app', 'コード 決済[けっさい] の アプリ が ある スマホ'), app: P('Phone with the maker\'s app', '専用[せんよう] アプリ の スマホ'), abroad: P('Phone bought outside Japan', '海外[かいがい] で 買[か]った=買う スマホ'),
 };
 // Short names, for the buttons below the machine.
-export const TAG = { ic: P('IC card', 'IC カード'), emoney: P('E-money', '電子[でんし]マネー'), credit: P('Contactless card', 'タッチ できる=できる カード'), plain: P('No contactless', 'タッチ できない=できる カード'), qr: P('Code payment app', 'コード 決済[けっさい]'), app: P('Maker\'s app', '専用[せんよう] アプリ'), abroad: P('Overseas phone', '海外[かいがい] の スマホ') };
+export const TAG = { ic: P('IC card', 'IC カード'), emoney: P('E-money', '電子[でんし]マネー'), credit: P('Contactless card', 'タッチ できる=できる カード'), plain: P('No contactless', 'タッチ できない=できる カード'), qr: P('Payment app', 'コード 決済[けっさい]'), app: P('Maker\'s app', '専用[せんよう] アプリ'), abroad: P('Overseas phone', '海外[かいがい] の スマホ') };
 export const takesIt = (x, id) => { const coins = x.coins !== false, bills = x.bills ?? 'both'; return id === 'coin' ? coins : id === 'bill' ? !!bills : id === 'fresh' ? bills === 'both' : !x.down && ITEMS[id].some(w => x.ways.includes(w)); };
 // Why a machine won't take what you have, in words that point back to its signs.
 export function whyNot(x, have) {
