@@ -4,7 +4,8 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import { createServer } from 'node:net';
 import { join } from 'node:path';
 export const wait = ms => new Promise(r => setTimeout(r, ms));
-export const freePort = () => new Promise(done => { const s = createServer(); s.listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => done(port)); }); });
+// Below the range that systems lend to other programs, so nobody takes it before it's used, and outside the app's own.
+export const freePort = () => new Promise(done => { const port = 10000 + Math.floor(Math.random() * 10000), s = createServer(); s.once('error', () => done(freePort())); s.listen(port, '127.0.0.1', () => s.close(() => done(port))); });
 export async function until(what, fn, ms = 30000) { const end = Date.now() + ms; let last; for (;;) { try { const v = await fn(); if (v) return v; } catch (e) { if (e.final) throw e; last = e; } if (Date.now() > end) throw new Error(`Gave up waiting for ${what}${last ? ': ' + last.message : ''}`); await wait(100); } }
 export async function launch(exe, home, { voice, env = {}, started } = {}) {
   const port = await freePort(), kid = spawn(exe, [], { stdio: ['ignore', 'pipe', 'pipe'], env: { ...process.env, KAKUEKI_TEST_HOME: home, KAKUEKI_TEST_DRIVE: port, ...(voice && { KAKUEKI_TEST_VOICE: voice }), ...env } }); let said = '', code = null; started?.(kid);
@@ -20,7 +21,7 @@ export async function launch(exe, home, { voice, env = {}, started } = {}) {
     see: (text, ms) => until(`"${text}"`, () => js(`document.body.innerText.toLowerCase().includes(${JSON.stringify(text.toLowerCase())})`), ms),
     click: text => until(`the button "${text}"`, () => js(`(()=>{const b=[...document.querySelectorAll('button,a,summary')].find(b=>b.innerText.trim().startsWith(${JSON.stringify(text)})&&!b.disabled&&b.offsetParent);if(!b)return false;b.click();return true})()`)),
     size: async (w, h) => (await call('/size', `${w}x${h}`)).text(), shot: async file => { const b = Buffer.from(await (await call('/shot')).arrayBuffer()); if (b.length) writeFileSync(file, b); return b.length; },
-    close: async () => { await call('/close', '').catch(() => {}); await until('the app to stop', () => code !== null, 20000); return code; }, kill: () => kid.kill('SIGKILL'),
+    shut: w => call('/close?w=' + w, ''), close: async () => { await call('/close', '').catch(() => {}); await until('the app to stop', () => code !== null, 20000); return code; }, kill: () => kid.kill('SIGKILL'),
   };
 }
 // Makes an account through the screens, as a person would.

@@ -1977,7 +1977,6 @@ dependencies = [
  "scrypt",
  "serde",
  "serde_json",
- "sha1",
  "sha2",
  "socket2",
  "tokio",

@@ -4,7 +4,7 @@ This folder is where Kakueki moves from Node and Electron to Rust. It shows the 
 
 ## Where it stands
 
-The course parser, downloads, the owner's page and the voice programs (stages A to D below) are now joined with the desktop app. On 1 January 2027 that passed on one Mac with an M-series chip: all the Rust tests, 106 tests that mostly compare it with Node, and every window test. **GitHub hasn't run the joined version yet.**
+The course parser, downloads, the owner's page and the voice programs (stages A to D below) are joined with the desktop app, along with permissions and lesson reminders. On 1 January 2027 that passed on two computers: a Mac with an M-series chip, and Fedora 45 x64 on a pretend screen. Both ran all the Rust tests, the comparisons with Node and every window test. Fedora also opened the app from its own `.deb`. **GitHub hasn't run the joined version yet**, and Windows hasn't run it at all.
 
 The last version GitHub ran was the desktop app before the joining ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53197234331)):
 
@@ -19,7 +19,7 @@ Both failures have a fix that GitHub still has to try:
 - **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn. It can't be tried on a Mac.
 - **Recording on a clean Linux:** WebKitGTK needs `gstreamer1.0-plugins-bad`, which the package now asks for.
 
-Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders in this app on Windows and Linux, the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
+Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders on Windows, or on a real Linux desktop, the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
 
 Still to solve on Linux:
 
@@ -65,6 +65,12 @@ The home network will need an answer when stage G lets other devices connect.
 
 **Reminders only come while Kakueki is open**, and the page is told so. Closing the window closes the app. Nothing starts at sign-in or stays behind. A choice to do that could be added later, off by default: "Keep Kakueki open for reminders" would leave a small icon in the menu bar or tray when the window closes, with Open and Quit in its menu. Starting at sign-in would be a second choice under it. Neither is built.
 
+**"Fix permissions" in Settings.** The button is in `client/permissions.js`, which isn't on this branch yet, so `inside.mjs --only fix` tries it when those pages are there. With `first-run`'s pages it asks again, opens the system's settings, notices when the person is back, and sets reminders again. Only a person can check these:
+
+- that each system really shows its question, and that the settings button opens the right page
+- that a switch changed in the settings counts straight away. macOS may ask to quit and reopen Kakueki for the microphone. Kakueki doesn't say so itself, because nothing tells it
+- that a real reminder appears, and pressing it brings Kakueki to the front
+
 **What signing would change on a Mac.** Our builds are only signed for the computer itself, so macOS can take each new version for a different app, and may ask about the microphone again or forget the answer. With a Developer ID, answers should last from version to version. This is from Apple's rules and hasn't been tested.
 
 **What differs from Electron:**
@@ -73,6 +79,7 @@ The home network will need an answer when stage G lets other devices connect.
 - Windows needs WebView2. The installer fetches it if it's missing. The portable version can't, so it says what's needed and offers Microsoft's page.
 - The server is part of the app, not a program beside it. If it can't open its files, the app says so and leaves them as they are.
 - The right-click menu is the system's own.
+- On Linux, WebKitGTK sometimes starts on Kakueki's own page and never gets there, after another server on the same computer has gone away. Its service worker seems to be the cause. The app notices after six seconds and asks again, which worked all eight times it was needed.
 
 ## Measured on one Mac
 

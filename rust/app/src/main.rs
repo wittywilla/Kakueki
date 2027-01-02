@@ -22,6 +22,7 @@ const MAIN: &str = "main";
 const ASKING: &str = "connect";
 const QUIET: Duration = Duration::from_millis(400);
 const LONG: Duration = Duration::from_secs(45);
+const STUCK: Duration = Duration::from_secs(6);
 
 /// The server on this computer, while it runs. Clearing `stay` and stopping the server frees the port.
 struct Own { stay: Arc<Mutex<bool>>, now: Arc<Mutex<Option<Arc<Server>>>> }
@@ -155,7 +156,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     if let Some((i, x, y)) = p.at { let s = screens[i].scale_factor(); let _ = w.set_position(PhysicalPosition::new((x * s).round() as i32, (y * s).round() as i32)); }
     if saved["full"] == true { let _ = w.maximize(); }
     // WebKitGTK has no microphone until it's told to have one.
-    #[cfg(target_os = "linux")] w.with_webview(|v| { use webkit2gtk::{SettingsExt, WebViewExt}; if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_media_stream(true); } v.inner().reload(); })?;
+    #[cfg(target_os = "linux")] w.with_webview(|v| { use webkit2gtk::{SettingsExt, WebViewExt}; if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_media_stream(true); } #[cfg(feature = "drive")] drive::watch_loads(&v.inner()); v.inner().reload(); })?;
     #[cfg(feature = "drive")] drive::start(&w);
     let (w2, app2) = (w.clone(), app.clone());
     w.on_window_event(move |e| match e {
@@ -194,7 +195,7 @@ fn download(app: &AppHandle, e: DownloadEvent<'_>) -> bool {
 fn watch(app: &AppHandle) {
     let app = app.clone(); let n = app.state::<App>().loads.fetch_add(1, SeqCst) + 1;
     async_runtime::spawn(async move {
-        let (me, began) = (app.state::<App>(), Instant::now()); let at = me.at(); let mut looked = None; let look = at.clone(); let mut looking = async_runtime::spawn_blocking(move || status(&look)); tokio::time::sleep(QUIET).await;
+        let (me, began) = (app.state::<App>(), Instant::now()); let at = me.at(); let (mut looked, mut tries) = (None, 0); let look = at.clone(); let mut looking = async_runtime::spawn_blocking(move || status(&look)); tokio::time::sleep(QUIET).await;
         while me.loads.load(SeqCst) == n {
             let Some(w) = app.get_webview_window(MAIN) else { return }; let (tx, rx) = tokio::sync::oneshot::channel(); let tx = Mutex::new(Some(tx));
             let _ = w.eval_with_callback(format!("location.origin==={:?}&&!!document.getElementById('app')&&!window.__before", at.origin().ascii_serialization()), move |s| { if let Some(tx) = tx.lock().unwrap().take() { let _ = tx.send(s == "true"); } });
@@ -202,9 +203,21 @@ fn watch(app: &AppHandle) {
             if looked.is_none() && let Ok(r) = tokio::time::timeout(Duration::from_millis(50), &mut looking).await { looked = Some(r.unwrap_or(false)); }
             let gone = began.elapsed(); if me.elsewhere() && (looked == Some(false) && gone > Duration::from_secs(4) || gone > LONG) { let app2 = app.clone(); let _ = app.run_on_main_thread(move || lost(&app2)); return; }
             if gone > LONG { let _ = w.show(); return; }
+            // WebKitGTK sometimes starts on our page and never gets there, when its service worker doesn't wake up. Asking again is enough, or forgetting the worker. Our own server is always quick.
+            if !me.elsewhere() && looked == Some(true) && gone > STUCK * (tries + 1) { tries += 1; unstick(&w, at.clone(), tries > 1); }
             tokio::time::sleep(QUIET).await;
         }
     });
+}
+/// Asks for the page again. `forget` also takes away the service workers, which come back with the page.
+fn unstick(w: &tauri::WebviewWindow, at: Url, forget: bool) {
+    #[cfg(feature = "drive")] drive::note("asked again for", &format!("{at} {forget}"));
+    #[cfg(target_os = "linux")] { let w2 = w.clone(); let _ = w.with_webview(move |v| {
+        use webkit2gtk::{WebContextExt, WebViewExt, WebsiteDataManagerExtManual, WebsiteDataTypes}; let v = v.inner(); v.stop_loading();
+        let Some(d) = v.context().and_then(|c| c.website_data_manager()).filter(|_| forget) else { return v.load_uri(at.as_str()) };
+        d.clear(WebsiteDataTypes::SERVICE_WORKER_REGISTRATIONS, gtk::glib::TimeSpan(0), None::<&gtk::gio::Cancellable>, move |_| { let _ = w2.navigate(at); });
+    }); }
+    #[cfg(not(target_os = "linux"))] { let _ = forget; let _ = w.navigate(at); }
 }
 /// Goes to Kakueki's first page, or loads this one again. If that fails, WebKit leaves the old page up, so it's marked first: only a page without the mark is a new one.
 fn load(app: &AppHandle, again: bool) { if let Some(w) = app.get_webview_window(MAIN) { let _ = w.eval("window.__before=1"); let _ = if again { w.reload() } else { w.navigate(app.state::<App>().at()) }; watch(app); } }

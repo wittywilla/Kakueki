@@ -1,7 +1,7 @@
 //! What needs no Node: the shipped course is sound, the editor's questions get answers, and no file can make it panic.
 //! rust/test/course.test.js compares everything with Node.
 use std::{env, fs, path::{Path, PathBuf}, process};
-fn content() -> PathBuf { Path::new(env!("CARGO_MANIFEST_DIR")).join("../../content") }
+fn content() -> PathBuf { Path::new(&std::env::var_os("CARGO_MANIFEST_DIR").unwrap()).join("../../content") }
 struct Temp(PathBuf);
 impl Temp { fn new(name: &str) -> Temp { let d = env::temp_dir().join(format!("kakueki-{name}-{}", process::id())); let _ = fs::remove_dir_all(&d); fs::create_dir_all(d.join("exams")).unwrap(); Temp(d) } fn put(&self, f: &str, t: impl AsRef<[u8]>) { fs::write(self.0.join(f), t).unwrap(); } }
 impl Drop for Temp { fn drop(&mut self) { let _ = fs::remove_dir_all(&self.0); } }

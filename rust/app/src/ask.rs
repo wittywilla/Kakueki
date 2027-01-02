@@ -41,7 +41,7 @@ pub fn shut_in() -> bool { cfg!(target_os = "linux") && crate::rules::shut_in(st
 /// Asks where a waiting file should go. GTK asks through the system, which then lets the app write to that one place.
 #[cfg(target_os = "linux")] pub fn save_as(from: &Path) -> std::io::Result<()> {
     use gtk::{FileChooserAction, FileChooserNative, ResponseType, prelude::*};
-    let d = FileChooserNative::new(Some("Save"), None::<&gtk::Window>, FileChooserAction::Save, Some("Save"), Some("Cancel")); d.set_current_name(&*from.file_name().unwrap_or_default().to_string_lossy()); d.set_do_overwrite_confirmation(true);
+    let d = FileChooserNative::new(Some("Save"), None::<&gtk::Window>, FileChooserAction::Save, Some("Save"), Some("Cancel")); d.set_current_name(&from.file_name().unwrap_or_default().to_string_lossy()); d.set_do_overwrite_confirmation(true);
     let done = if d.run() == ResponseType::Accept { d.filename().ok_or_else(|| std::io::Error::other("That isn't a folder on this computer.")).and_then(|to| std::fs::copy(from, to)).map(|_| ()) } else { Ok(()) };
     let _ = std::fs::remove_file(from); done
 }
