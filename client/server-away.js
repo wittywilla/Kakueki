@@ -56,12 +56,12 @@ function choice(d, after) {
 
 // ---- The router. Kakueki only touches it if it's asked to.
 function router(d) {
-  let r = d.remote, mine = !r.canOpen, asking = 0; const say = h('p', { role: 'status' }), top = h('div.slot'), how = h('div.slot'), err = h('p.err', { role: 'alert', id: 'sv-out-err' }), box = h('input.type', { id: 'sv-out', value: r.out || '', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, inputmode: 'url', 'aria-describedby': 'sv-out-help sv-out-err', oninput: () => { err.textContent = ''; box.removeAttribute('aria-invalid'); } });
+  let r = d.remote, mine = !r.canOpen, asking = 0; const say = h('p', { role: 'status', tabindex: -1 }), top = h('div.slot'), how = h('div.slot'), err = h('p.err', { role: 'alert', id: 'sv-out-err' }), box = h('input.type', { id: 'sv-out', value: r.out || '', autocomplete: 'off', autocapitalize: 'off', spellcheck: false, inputmode: 'url', 'aria-describedby': 'sv-out-help sv-out-err', oninput: () => { err.textContent = ''; box.removeAttribute('aria-invalid'); } });
   const keep = async () => { const wrong = box.value.trim() ? addressTrouble(box.value) : 'Add your home\'s address, or devices can\'t find it.'; if (wrong) { err.textContent = wrong; box.setAttribute('aria-invalid', 'true'); box.focus(); return false; } const out = box.value.trim(); if (out !== r.out) r = await call('remote', { out }); return true; };
   const value = (v, what) => { const s = h('strong.addr', v); return [s, ' ', copyBtn(String(v), what, s)]; };
   const SAYS = { asking: 'Asking your router…', open: 'Your router says it\'s open. Now test it from outside.', refused: 'Your router said no. You can still do it yourself.', silent: 'Your router didn\'t answer. Many have this turned off. You can still do it yourself.', shared: SHARED };
   const open = async () => {
-    r = await call('remote', { do: 'open' }); asking = Date.now(); draw();
+    r = await call('remote', { do: 'open' }); asking = Date.now(); draw(); say.focus({ preventScroll: true });
     while (r.opening === 'asking' && say.isConnected) { await new Promise(x => setTimeout(x, 1000)); if (Date.now() - asking > 15000) r = { ...r, opening: 'silent' }; else r = (await api('admin').catch(() => null))?.remote || r; } asking = 0;
     if (r.out && !box.value) box.value = r.out; draw();
   };
@@ -72,7 +72,7 @@ function router(d) {
   const draw = () => {
     const o = r.opening, shared = o === 'shared', busy = o === 'asking'; say.textContent = (busy && !asking ? '' : SAYS[o]) || ''; if (o === 'refused' || o === 'silent') mine = true;
     fill(top, r.canOpen && !busy && o !== 'open' && !shared && h('div.equal', act(o ? 'Ask the router again' : 'Try to open it for me', open, '', { id: 'sv-open' }), !mine && h('button.btn', { type: 'button', onclick: () => { mine = true; draw(); how.querySelector('li').tabIndex = -1; how.querySelector('li').focus(); } }, 'I\'ll do it myself')),
-      shared && h('div.acts', go('devices/tailscale', 'See Tailscale'), act('Use it at home only', async () => { await call('remote', { on: false }); toast('Home only. You can change this at any time in Devices.'); to('devices'); })));
+      shared && h('div.acts', go('devices/tailscale', 'See Tailscale'), r.canOpen && act('Ask the router again', open, '', { id: 'sv-open' }), act('Use it at home only', async () => { await call('remote', { on: false }); toast('Home only. You can change this at any time in Devices.'); to('devices'); })));
     fill(how, !shared && !busy && (mine || o === 'open') && [o !== 'open' && steps(),
       h('form.stack', { onsubmit: async e => { e.preventDefault(); const b = e.target.querySelector('button.btn:not([aria-label])'); b.disabled = true; try { if (await keep()) toast('Saved.'); } catch (x) { err.textContent = x.status === 423 ? '' : x.message; } finally { b.disabled = false; } } }, h('label', { for: 'sv-out' }, 'Your home\'s address'), box, err, h('p.muted', { id: 'sv-out-help' }, 'Such as home.example.com or 203.0.113.7. If you have a name that follows your address, use that. Your router\'s settings show the address, often under "Internet" or "WAN".'), h('div.acts', h('button.btn', 'Save'))),
       h('div.acts', act('Continue', async () => { if (await keep()) to('devices/away/test'); }, '.main', { id: 'sv-on' }), go('devices', 'Finish later', '.quiet'))]);
