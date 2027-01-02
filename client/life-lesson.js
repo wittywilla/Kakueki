@@ -176,6 +176,6 @@ const clubQuest = {
 };
 export const LESSON_QUESTS = [lessonQuest, clubQuest];
 export const LESSON_TRIPS = {
-  'EK-24': ['l-class', '', 'Stand, bow, sit. Then pick a school, from tiny chairs to lecture halls.'],
-  'EK-25': ['l-club', '', 'Watch a practice, have a go, and join only if you want to.'],
+  'EK-26': ['l-class', '', 'Stand, bow, sit. Then pick a school, from tiny chairs to lecture halls.'],
+  'EK-27': ['l-club', '', 'Watch a practice, have a go, and join only if you want to.'],
 };

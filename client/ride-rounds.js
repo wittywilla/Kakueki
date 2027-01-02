@@ -20,7 +20,7 @@ const stops = lv => {
   while (out.length < 10) {
     const w = wish?.(), at = w ? w[0] : goals(), goal = STOPS[at], rest = mix(STOPS.filter(x => x !== goal)), before = any(lv === 'NEW' ? [0, 1] : [1, 2]), line = [...rest.slice(0, before), goal], after = rest[before], away = rest[before + 1];
     line.forEach((x, i) => { const [jp, en] = any(how === 'recorded' && lv === 'N3' ? [...CALLS.recorded, ...CALLS.driver] : CALLS[how])(x, away, line[i + 1] || after), yes = x === goal;
-      out.push({ frame: 'go-busin', cls: 'moving', stand: 56, bell: true, say: { jp, en, who: 'アナウンス' }, cue: w ? L(w[2], w[1]) : L(`Get off at ${goal[2]}.`, `${stop(goal)} で 降[お]ります=降りる 。`), place: w ? null : goal, answer: yes ? 'press' : 'stay', options: [{ v: 'stay', ja: 'まだ 乗[の]って=乗る います', en: 'Stay on' }, { v: 'press', ja: 'ボタン を 押[お]す', en: 'Press the button' }],
+      out.push({ frame: 'go-busin', cls: 'moving', stand: 47.5, bell: true, say: { jp, en, who: 'アナウンス' }, cue: w ? L(w[2], w[1]) : L(`Get off at ${goal[2]}.`, `${stop(goal)} で 降[お]ります=降りる 。`), place: w ? null : goal, answer: yes ? 'press' : 'stay', options: [{ v: 'stay', ja: 'まだ 乗[の]って=乗る います', en: 'Stay on' }, { v: 'press', ja: 'ボタン を 押[お]す', en: 'Press the button' }],
         good: yes ? L(`That's ${goal[1]}. Ding!`, `次[つぎ] は ${stop(goal)} です 。 ピンポーン 。`) : L(`It's ${x[1]} next, so you stay in your seat.`, `次[つぎ] は ${stop(x)} です 。 まだ 降[お]りません=降りる 。`), bad: yes ? L(`That was yours: ${goal[1]}. Someone else pressed the button, luckily.`, `${stop(goal)} でした 。 ほか の 人[ひと] が ボタン を 押[お]しました=押す 。`) : L(`Not yet. It's ${x[1]} next. The driver waits, then smiles.`, `まだ です 。 次[つぎ] は ${stop(x)} です 。`) }); });
   }
   return out.slice(0, 12);

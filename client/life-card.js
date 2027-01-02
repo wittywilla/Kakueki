@@ -218,7 +218,7 @@ const counter = {
       await s.tapCard({ prompt: L('Two cards, two beeps.', 'カード が 二枚[にまい] 。 ピッ 、 ピッ 。'), after: ['どうぞ 。', 'Please go through.'] }); return 'family';
     }
     if (job === 'locker') {
-      s.place('locker-room'); await s.say('ミケ', '荷物[にもつ] が 重[おも]い です 。 ロッカー に 入[い]れましょう=入れる 。', "This bag is heavy. Let's put it in a locker.");
+      s.place('mylocker-room'); await s.say('ミケ', '荷物[にもつ] が 重[おも]い です 。 ロッカー に 入[い]れましょう=入れる 。', "This bag is heavy. Let's put it in a locker.");
       await s.signs({ prompt: L('Which locker can you use?', '使[つか]える=使う ロッカー は どれ です か 。'), signs: s.shuffle([['info', '空[あ]き', 'Free', 'free'], ['exit', '使用中[しようちゅう]', 'In use', 'used'], ['exit', '故障中[こしょうちゅう]', 'Out of order', 'broken']]), answer: 'free' });
       const keys = [['預[あず]ける', 'Leave luggage', 'in'], ['取[と]り出[だ]す', 'Collect luggage', 'out'], ['やめる', 'Cancel', 'x']]; await s.screen({ goal: L('Your bag is inside, and the door is shut.', '荷物[にもつ] を 入[い]れて=入れる 、 ドア を 閉[し]めました=閉める 。'), line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys, answer: 'in' });
       await s.tapCard({ prompt: L('Pay with your card.', 'カード で 払[はら]いましょう=払う 。'), fare: 500, after: ['500円[えん] です 。 カード が 鍵[かぎ] に なります 。', "That's 500 yen. Your card is now the key."] }); await s.say('ミケ', '三時間[さんじかん] 歩[ある]きました=歩く 。 荷物[にもつ] を 取[と]りましょう=取る 。', "We've walked for three hours. Let's get the bag.");
@@ -240,4 +240,4 @@ const counter = {
   }),
 };
 export const CARD_QUESTS = [first, counter];
-export const CARD_TRIPS = { 'N5-01': ['l-tap', 'first', 'Get your first IC card'], 'EK-07': ['l-card', 'low', 'Get out when your card is low'] };
+export const CARD_TRIPS = { 'N5-01': ['l-tap', 'first', 'Get your first IC card'], 'EK-12': ['l-card', 'low', 'Get out when your card is low'] };

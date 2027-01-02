@@ -1,18 +1,28 @@
-// Sound effects and background noise. The moving train is a public-domain recording (see CREDITS.md); the rest is generated here. Quiet by design, and background noise always fades in.
-import { muted } from './core.js';
+// Sound effects and background noise. Games and lessons only write a name: sfx('door-konbini'), cue('right') or ambience('rain').
+// The names are in sound-list.js, with who made each one. The older ones are generated here, in FX and BEDS. A name nobody knows stays silent. Quiet by design, and background noise always fades in.
+import { muted } from './core.js'; import { SOUNDS } from './sound-list.js';
 // Everything passes through here on its way to the speakers. Deep rumble is taken out, sounds that pile up are held down, and nothing can ever go past the ceiling.
 const CEILING = .3;
 function guard(c, level) {
   const into = c.createGain(), cut = [0, 1].map(() => { const f = c.createBiquadFilter(); f.type = 'highpass'; f.frequency.value = 120; f.Q.value = .7; return f; }), hold = c.createDynamicsCompressor(), trim = c.createGain(), cap = c.createWaveShaper(), low = c.createGain(), end = c.createGain();
   into.gain.value = level; hold.threshold.value = -26; hold.knee.value = 8; hold.ratio.value = 12; hold.attack.value = .003; hold.release.value = .2; trim.gain.value = .4; // the browser's compressor turns everything up by itself, so this turns it back down
   cap.curve = Float32Array.from({ length: 2049 }, (_, i) => { const x = i / 1024 - 1; return CEILING * Math.tanh(x / CEILING); });
-  into.connect(cut[0]).connect(cut[1]).connect(hold).connect(trim).connect(cap).connect(low).connect(end).connect(c.destination); return { into, low, end };
+  into.connect(cut[0]).connect(cut[1]).connect(hold).connect(trim).connect(cap).connect(low).connect(end).connect(c.destination); return { into, cap, low, end };
 }
 const LEVEL = .3, UNDER = .13; // UNDER: how much is left of every sound while someone speaks
-let ctx = null, out = null, low = null, end = null, talking = false, recent = new Map(), live = [], bg = null, noiseBuf = null;
+let ctx = null, out = null, even = null, low = null, end = null, talking = false, recent = new Map(), live = [], bg = null, noiseBuf = null;
 export const effectsOn = () => { try { return !muted() && localStorage.getItem('kk-sfx') !== '0'; } catch { return !muted(); } };
 export const effectsWanted = () => { try { return localStorage.getItem('kk-sfx') !== '0'; } catch { return true; } };
 export const setEffects = on => { try { localStorage.setItem('kk-sfx', on ? '1' : '0'); } catch {} if (!on) ambience(null); };
+// Calmer sounds: what you got right or wrong can still be heard, but the little taps, the characters, the comedy and the background are left out.
+export const calm = () => { try { return localStorage.getItem('kk-calm') === '1'; } catch { return false; } };
+export const setCalm = on => { try { localStorage.setItem('kk-calm', on ? '1' : '0'); } catch {} if (on) ambience(null); };
+const LIBRARY = new Map(SOUNDS.map(s => [s.name, s])), BUSY = new Set(['Interface', 'Characters', 'Comedy and play', 'Background']), SMALL = new Set(['tap', 'beep', 'pick', 'place', 'lift', 'drop', 'steam', 'snooze', ...'hard soft wood stone grass gravel sand snow train wet paw wheel slide flap hop'.split(' ').map(n => 'step-' + n)]);
+const spared = name => calm() && (LIBRARY.has(name) ? BUSY.has(LIBRARY.get(name).group) : SMALL.has(name));
+// Nothing sounds before the person has touched the page. Otherwise the browser would save it all up and play it at the first tap.
+let touched = false, later = null;
+const begun = () => touched || !!globalThis.navigator?.userActivation?.hasBeenActive;
+for (const k of ['pointerdown', 'keydown', 'click']) document.addEventListener(k, () => { if (touched) return; touched = true; if (later) { const name = later; later = null; ambience(name); } }, true);
 
 const noiseOf = c => { const b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; };
 const env = (c, to, t, peak, attack, len) => { const g = c.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + attack); g.gain.exponentialRampToValueAtTime(.0001, t + len); g.connect(to); return g; };
@@ -34,7 +44,15 @@ const soft = (c, to, t, f, len, peak = .16) => { tone(c, to, t, f, len, { peak, 
 const KEYS = [1, 1.1225, .8909]; // the same rise, a tone higher or lower
 const rise = (name, ratios, gap, shine) => (c, o, t) => { const k = other(name, KEYS); ratios.forEach((r, i) => wood(c, o, t + i * gap, 440 * k * r, i === ratios.length - 1 ? .6 : .3)); if (shine) bell(c, o, t + ratios.length * gap, 880 * k * shine, .7); };
 const tune = (name, tunes, body) => (c, o, t) => other(name, tunes).forEach(([f, at, len]) => { bell(c, o, t + at, f, len); if (body) tone(c, o, t + at, f / 2, len, { peak: body, attack: .02 }); });
+// One footstep: a low knock for the weight and a short rustle for the floor. Left and right differ, and no two are quite the same.
+let foot = 0; const near1 = v => 1 + (Math.random() - .5) * v;
+const tread = (knock, low, rustle, high, len = .05, q = .7) => (c, o, t, pitch = 1) => { const k = pitch * near1(.16) * ((foot ^= 1) ? 1 : .93); if (knock) tone(c, o, t, low * k, .09, { peak: knock * near1(.3), attack: .004, slide: low * k * .6 }); if (rustle) hiss(c, o, t + .004, len * near1(.3), { freq: high * k, q, peak: rustle * near1(.35), attack: .006 }); };
 export const FX = {
+  'step-hard': tread(.44, 190, .15, 1500, .04), 'step-soft': tread(.42, 130, .13, 500, .07), 'step-wood': tread(.47, 165, .09, 850, .05), 'step-stone': tread(.42, 210, .25, 2000, .05), 'step-train': tread(.53, 140, .11, 1100, .05),
+  'step-grass': tread(.37, 120, .41, 2600, .12, .5), 'step-gravel': (c, o, t, k) => { tread(.36, 130, .36, 2200, .07)(c, o, t, k); hiss(c, o, t + .05 * near1(.6), .06, { freq: 3000 * near1(.3), peak: .18 }); }, 'step-sand': tread(.39, 110, .45, 1300, .16, .5), 'step-snow': tread(.45, 120, .67, 900, .15, 1.4), 'step-wet': tread(.38, 170, .35, 2400, .1, 1),
+  'step-paw': tread(.36, 320, .12, 1800, .03), 'step-flap': tread(.39, 230, .25, 900, .07), 'step-slide': (c, o, t) => hiss(c, o, t, .34, { freq: 420 * near1(.2), slide: 300, peak: .24, attack: .12 }),
+  'step-wheel': (c, o, t) => { hiss(c, o, t, .3, { freq: 760 * near1(.1), q: 2, peak: .2, attack: .08 }); tone(c, o, t + .1 * near1(.5), 540 * near1(.2), .04, { type: 'triangle', peak: .16 }); },
+  'step-hop': (c, o, t, k = 1) => tone(c, o, t, 300 * k * near1(.12), .16, { peak: .24, attack: .012, slide: 620 * k }),
   near: (c, o, t) => other('near', [[523, 587], [587, 659], [494, 587]]).forEach((f, i) => soft(c, o, t + i * .14, f, .32)), // goes up and stays open, like "almost?"
   miss: (c, o, t) => other('miss', [[440, 370, 392], [392, 330, 370], [466, 392, 415]]).forEach((f, i) => soft(c, o, t + i * .15, f, i === 2 ? .5 : .28, .14)), // a small sigh that lifts again at the end
   saved: (c, o, t) => { const [a, b, d] = other('saved', [[440, 554, 880], [494, 587, 988], [392, 523, 784]]); soft(c, o, t, a, .22); wood(c, o, t + .13, b, .3); bell(c, o, t + .28, d, .7); },
@@ -86,6 +104,11 @@ const loop = (c, to, { freq, q = .5, type = 'lowpass', level }) => { const n = c
 const hum = (c, to, freq, level) => { const o = c.createOscillator(), g = c.createGain(); o.frequency.value = freq; g.gain.value = level; o.connect(g).connect(to); o.start(); return o; };
 const TUNE = [523, 587, 659, 784, 880];
 export const BEDS = {
+  // Quiet places: the air in a room, a big hall, a library where somebody turns a page now and then, a motor behind a wall.
+  home: { bed: (c, o) => [loop(c, o, { freq: 300, level: .08 }), hum(c, o, 150, .004)], every: 5.5, event: (c, o, t) => (Math.random() < .5 ? [0, .12, .3].forEach(d => tone(c, o, t + d, 2300 + Math.random() * 500, .07, { peak: .007, slide: 2900 })) : tone(c, o, t, 260, .06, { peak: .018, slide: 190 })) },
+  hall: { bed: (c, o) => [loop(c, o, { freq: 380, q: 1.2, type: 'bandpass', level: .1 }), loop(c, o, { freq: 180, level: .08 })], every: 6, event: (c, o, t) => [0, .5, 1].forEach((d, i) => { tone(c, o, t + d, 200, .08, { peak: .022 - i * .006, slide: 130 }); hiss(c, o, t + d + .03, .3, { freq: 600, peak: .006 }); }) },
+  reading: { bed: (c, o) => [loop(c, o, { freq: 260, level: .08 })], every: 6.5, event: (c, o, t) => hiss(c, o, t, .4, { freq: 2400, slide: 3600, peak: .014, attack: .15 }) },
+  motor: { bed: (c, o) => [loop(c, o, { freq: 200, level: .1 }), hum(c, o, 130, .015), hum(c, o, 196, .006)], every: 3, event: (c, o, t) => tone(c, o, t, 180, .1, { peak: .03, slide: 120 }) },
   konbini: { bed: (c, o) => [hum(c, o, 100, .05), hum(c, o, 201, .015), loop(c, o, { freq: 420, level: .06 })], every: 2.6, event: (c, o, t) => (Math.random() < .3 ? tone(c, o, t, 1760, .07, { type: 'triangle', peak: .025 }) : [0, 1, 2].forEach(i => tone(c, o, t + i * .28, TUNE[Math.random() * 5 | 0], .5, { peak: .03 }))) },
   supa: { bed: (c, o) => [loop(c, o, { freq: 600, level: .08 }), loop(c, o, { freq: 300, q: 1.5, type: 'bandpass', level: .1 })], every: 1.5, event: (c, o, t) => [0, 1, 2, 3].forEach(i => tone(c, o, t + i * .19, TUNE[(i * 2 + (Math.random() * 3 | 0)) % 5] * 1.5, .25, { type: 'triangle', peak: .025 })) },
   platform: { bed: (c, o) => [loop(c, o, { freq: 240, level: .14 }), loop(c, o, { freq: 900, q: 2, type: 'bandpass', level: .025 })], every: 4, event: (c, o, t) => (Math.random() < .5 ? [0, .14, .4, .54].forEach(d => tone(c, o, t + d, 2600, .09, { peak: .02, slide: 3100 })) : hiss(c, o, t, 2, { freq: 200, peak: .1, attack: .8 })) },
@@ -94,8 +117,8 @@ export const BEDS = {
   evening: { bed: (c, o) => [loop(c, o, { freq: 260, level: .07 })], every: 1.8, event: (c, o, t) => [0, .07, .14, .21].forEach(d => tone(c, o, t + d, 4100, .05, { peak: .012 })) },
 };
 function ready() {
-  if (!effectsOn()) return false;
-  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (!out) { ({ into: out, low, end } = guard(ctx, LEVEL)); low.gain.value = talking ? UNDER : 1; } wake(); fetchClips(); return true; } catch { return false; }
+  if (!effectsOn() || !begun()) return false;
+  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (!out) { ({ into: out, cap: even, low, end } = guard(ctx, LEVEL)); low.gain.value = talking ? UNDER : 1; } wake(); fetchClips(); return true; } catch { return false; }
 }
 // Recordings: [file, loudness, seconds to play, seconds to fade out, where to start]. Until one has loaded, or if it can't, the generated sound plays instead.
 const CLIPS = { arrive: ['stop', .8, 6, 2.5, 4], leave: ['depart', .8, 12, 4], train: ['ride', .55] }, loaded = new Map();
@@ -111,30 +134,71 @@ let resting = 0;
 const wake = () => { clearTimeout(resting); if (ctx.state === 'suspended') ctx.resume(); end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(1, ctx.currentTime, .02); };
 const rest = () => { end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(0, ctx.currentTime, .02); clearTimeout(resting); resting = setTimeout(() => ctx.suspend(), 120); };
 // The same sound again within a moment is skipped, and a new recording fades out the one before it.
-export function sfx(name) {
-  if (!FX[name] || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
+// For a tune that's worked out as it goes, such as a guide melody. It passes through the same guard as everything else.
+export const play = f => { if (ready()) f(ctx, out); };
+// soft makes it quieter than usual, for small things that happen all the time, and never louder. pitch is for footsteps: heavier people are lower.
+const shots = new Set();
+export function sfx(name, { soft = 1, pitch = 1 } = {}) {
+  soft = Math.max(0, Math.min(1, +soft || 0)); if (LIBRARY.has(name)) return void playFile(name, soft);
+  if (!Object.hasOwn(FX, name) || spared(name) || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
   if (CLIPS[name] && loaded.get(CLIPS[name][0])) { for (const { s, g } of live) { g.gain.setTargetAtTime(0, now, .06); try { s.stop(now + .4); } catch {} } const g = ctx.createGain(); g.connect(out); const s = clip(name, g); live = [{ s, g }]; return; }
-  FX[name](ctx, out, now + .01);
+  const g = ctx.createGain(); g.gain.value = soft; g.connect(out); shots.add(g); setTimeout(() => { shots.delete(g); g.disconnect(); }, 4500); FX[name](ctx, g, now + .01, pitch);
 }
+// Ends everything that's still sounding, for when a story is paused, skipped or closed. The background has its own way to stop.
+export function stopSounds() {
+  if (!ctx) return; const now = ctx.currentTime; stopped++; for (const p of [...playing]) fadeOut(p); for (const g of shots) { g.gain.cancelScheduledValues(now); g.gain.setTargetAtTime(0, now, .02); } shots.clear();
+  for (const { s, g } of live) { g.gain.cancelScheduledValues(now); g.gain.setTargetAtTime(0, now, .03); try { s.stop(now + .3); } catch {} } live = [];
+}
+// The library: client/sounds/library/. Each file is fetched the first time it's wanted, or when a page says what it will need with prepare().
+// A file that's damaged, or isn't the length it should be, is never played.
+// These are levelled already, so they go straight to the ceiling. Browsers disagree about the part before it, and would each play them at a different loudness.
+// Browsers also leave different amounts of silence at the start of an MP3, so from says where the sound itself begins.
+const LOUD = .22, LEAD = .1, AT_ONCE = 4, LATE = 400, PITCHES = [1, .95, 1.05], files = new Map(); let playing = [], stopped = 0;
+function load(name) {
+  if (!files.has(name)) { const f = { buffer: null }, s = LIBRARY.get(name), Off = window.OfflineAudioContext || window.webkitOfflineAudioContext; files.set(name, f);
+    f.wait = fetch(`/sounds/library/${name}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => new Off(1, 1, 44100).decodeAudioData(b)).then(b => { const long = s.secs + (s.group === 'Background' ? LEAD * 2 : 0); if (Math.abs(b.duration - long) > .15 || b.getChannelData(0).some(v => !(Math.abs(v) < 1))) throw 0; const d = b.getChannelData(0); let i = 0; while (i < d.length && Math.abs(d[i]) < .006) i++; f.from = Math.max(0, i / b.sampleRate - .002); return (f.buffer = b); }).catch(() => { files.delete(name); return null; }); }
+  return files.get(name);
+}
+export const prepare = names => { if (effectsOn()) for (const n of names) if (LIBRARY.has(n) && !spared(n)) load(n); };
+const fadeOut = (p, t = .05) => { const now = ctx.currentTime; p.g.gain.cancelScheduledValues(now); p.g.gain.setTargetAtTime(0, now, t / 3); try { p.s.stop(now + t * 2); } catch {} playing = playing.filter(x => x !== p); };
+// The same sound never piles up: again within a moment is skipped, and after that the new one takes over from the old one. At most four are heard at once.
+function playFile(name, soft = 1) {
+  if (spared(name) || LIBRARY.get(name).group === 'Background' || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
+  const f = load(name); if (f.buffer) return start(name, f.buffer, soft); const asked = Date.now(), turn = stopped, here = globalThis.location?.hash;
+  f.wait.then(b => { if (b && turn === stopped && Date.now() - asked < LATE && !document.hidden && globalThis.location?.hash === here && effectsOn()) start(name, b, soft); }); // too late is worse than not at all
+}
+function start(name, buffer, soft = 1) {
+  const now = ctx.currentTime, s = ctx.createBufferSource(), g = ctx.createGain(), p = { name, s, g, at: now }; for (const x of playing.filter(x => x.name === name)) fadeOut(x); while (playing.length >= AT_ONCE) fadeOut(playing[0]);
+  s.buffer = buffer; if (LIBRARY.get(name).vary) s.playbackRate.value = other(name, PITCHES); g.gain.value = LOUD * soft; s.connect(g).connect(even); s.onended = () => { playing = playing.filter(x => x !== p); }; s.start(now, files.get(name)?.from || 0); playing.push(p);
+}
+// Going to another page ends what the last one was playing, but not the sound of the tap that led here.
+globalThis.addEventListener?.('hashchange', () => { if (!ctx) return; for (const p of [...playing]) if (ctx.currentTime - p.at > .4) fadeOut(p, .2); if (bg?.library && ctx.currentTime - bg.at > .4) ambience(null); });
+globalThis.addEventListener?.('pagehide', () => { if (ctx && end) rest(); });
 // For lessons: says how long to wait before speaking, and never starts over a spoken line.
 const LASTS = { good: 520, run1: 560, run2: 600, run3: 800, saved: 700, miss: 700, depart: 850, pass: 800, arrived: 1500, terminus: 2700, xrapid: 1200, xexpress: 1600, xlimited: 2000, xbullet: 2900 };
-export const cue = name => { if (talking || !effectsOn()) return 0; sfx(name); return LASTS[name] || 0; };
+export const cue = name => { if (talking || !effectsOn() || spared(name)) return 0; sfx(name); return LASTS[name] || (LIBRARY.has(name) ? Math.round(Math.min(2, LIBRARY.get(name).secs) * 850) : 0); };
 export function ambience(name) {
   if (bg) { const { g, nodes, timer } = bg; bg = null; clearInterval(timer); g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { nodes.forEach(n => { try { n.stop(); } catch {} }); g.disconnect(); }, 1500); }
-  const b = BEDS[name]; if (!b || !ready()) return;
+  later = null; const known = LIBRARY.get(name)?.group === 'Background', b = Object.hasOwn(BEDS, name) && BEDS[name]; if (!b && !known || calm()) return; if (effectsOn() && !begun()) { later = name; return; } if (!ready()) return;
+  if (known) return void around(name);
   const g = ctx.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(1, ctx.currentTime, 1.2); g.connect(out);
   const real = clip(name, g); if (real) { bg = { g, nodes: [real, name === 'train' && clip('leave', g)].filter(Boolean), timer: 0 }; return; }
   bg = { g, nodes: b.bed(ctx, g), timer: setInterval(() => ctx.state === 'running' && !document.hidden && b.event(ctx, g, ctx.currentTime + .05), b.every * 1000) };
+}
+// A background from the library. The file has a little of its end before its start, and of its start after its end, so it goes round without a gap in every browser.
+function around(name) {
+  const g = ctx.createGain(), me = bg = { g, nodes: [], timer: 0, library: true, at: ctx.currentTime }; g.gain.value = 0; g.connect(even);
+  load(name).wait.then(b => { if (!b || bg !== me) return; const s = ctx.createBufferSource(); s.buffer = b; const at = (files.get(name)?.from || 0) + LEAD; s.loop = true; s.loopStart = at; s.loopEnd = at + LIBRARY.get(name).secs; s.connect(g); s.start(ctx.currentTime, at); me.nodes.push(s); g.gain.setTargetAtTime(LOUD, ctx.currentTime, 1.2); });
 }
 // Voices come first: everything else drops quickly when a line starts, and comes back slowly after it.
 document.addEventListener('kk-voice', e => { talking = e.detail; if (low) { low.gain.cancelScheduledValues(ctx.currentTime); low.gain.setTargetAtTime(talking ? UNDER : 1, ctx.currentTime, talking ? .04 : .5); } });
 document.addEventListener('visibilitychange', () => { if (!ctx || !end) return; if (document.hidden) rest(); else if (effectsOn()) wake(); });
 // Renders a sound without playing it, so its loudness can be checked in silence.
 // With whole set, it goes through the limiter too, as it does on its way to the speakers.
-export async function measure(name, secs = 3, whole = false) {
+export async function measure(name, secs = 3, whole = false, soft = 1, raw = false) {
   const c = new OfflineAudioContext(1, 44100 * secs, 44100), g = whole ? guard(c, LEVEL).into : c.createGain(); if (!whole) { g.gain.value = LEVEL; g.connect(c.destination); } const saved = noiseBuf; noiseBuf = null;
-  if (FX[name]) FX[name](c, g, .01); else { BEDS[name].bed(c, g); for (let t = .1; t < secs; t += BEDS[name].every) BEDS[name].event(c, g, t); }
-  const d = (await c.startRendering()).getChannelData(0); noiseBuf = saved; let peak = 0, sum = 0; for (const v of d) { peak = Math.max(peak, Math.abs(v)); sum += v * v; } return { peak: +peak.toFixed(3), rms: +Math.sqrt(sum / d.length).toFixed(4) };
+  const into = c.createGain(); into.gain.value = soft; into.connect(g); if (FX[name]) FX[name](c, into, .01); else { BEDS[name].bed(c, g); for (let t = .1; t < secs; t += BEDS[name].every) BEDS[name].event(c, g, t); }
+  const d = (await c.startRendering()).getChannelData(0); noiseBuf = saved; if (raw) return d; let peak = 0, sum = 0; for (const v of d) { peak = Math.max(peak, Math.abs(v)); sum += v * v; } return { peak: +peak.toFixed(3), rms: +Math.sqrt(sum / d.length).toFixed(4) };
 }
 // How loud the background is through the whole chain, with and without someone speaking, in dB. Silent, like measure().
 export async function mix(name, talk, secs = 6) {

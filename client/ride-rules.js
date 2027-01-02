@@ -46,3 +46,12 @@ export const BAG = {
   bat: ['野球[やきゅう] の バット', 'baseball bat', 'hold', 'Long, hard things go in the checked bag.', '長[なが]くて=長い 硬[かた]い 物[もの] は 預[あず]けます=預ける 。'],
   umbrella: ['傘[かさ]', 'umbrella', 'cabin', 'An ordinary umbrella can come with you.', '普通[ふつう] の 傘[かさ] は 、 持[も]って=持つ いて も いい です 。'],
 };
+// When the story card runs low: what the driver says, and two ways to answer. Either way, 1,000 yen goes on and the trip carries on.
+export const LOW = {
+  say: ['残高[ざんだか]=:balance が 足[た]りない=足りる よう です 。 ここ で チャージ=:top up できます=できる よ 。', "It looks like there isn't enough on your card. You can top it up here."],
+  ask: (has, fare) => L(`Your card has ${has} yen, and the fare is ${fare} yen. What do you say?`, `残高[ざんだか]=:balance は ${has}円[えん] 、 運賃[うんちん]=:fare は ${fare}円[えん] です 。 何[なん] と 言[い]います=言う か 。`),
+  replies: [
+    { jp: '千円[せんえん] 、 チャージ=:top-up を お願[ねが]いします 。', en: 'A 1,000-yen top-up, please.', tone: 'good', v: 1, note: L("A 1,000-yen note goes in the fare box, and the driver does the rest. Ask while you're standing still. On a lot of buses, that's the only note it takes.", '止[と]まって=止まる いる とき に 頼[たの]みます=頼む 。 千円札[せんえんさつ]=:1000-yen note だけ 使[つか]える=使える バス が 多[おお]い です 。') },
+    { jp: 'カード 、 がんばって=頑張る 。', en: 'You can do it, card.', tone: 'oops', v: 0, note: L('The card does its best. The driver smiles and helps you add 1,000 yen.', 'カード は がんばりました=頑張る 。 でも 、 お金[かね] が 足[た]りません=足りる 。 運転手[うんてんしゅ]さん が 手伝[てつだ]って=手伝う くれました 。') },
+  ],
+};

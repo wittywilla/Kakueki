@@ -2,7 +2,8 @@
 // A slip at the wedding gets a laugh. At the farewell nobody laughs at anyone: the people there simply know you meant well.
 import { L, O, story } from './life-say.js';
 const rites = {
-  id: 'l-rite', title: 'お祝[いわ]い と お別[わか]れ', en: 'Weddings and farewells', place: 'A friends\' wedding, and a quiet goodbye', scene: 'wedding', icon: '式', level: 1,
+  id: 'l-rite', quiet: true, // no notices after a story about loss
+  title: 'お祝[いわ]い と お別[わか]れ', en: 'Weddings and farewells', place: 'A friends\' wedding, and a quiet goodbye', scene: 'wedding', icon: '式', level: 1,
   levels: {
     NEW: L('Mei and Aya are getting married. One word will do.', 'メイ さん と アヤ さん の 結婚式[けっこんしき] です 。 おめでとう ！'),
     N5: L('Answer the invitation, and find the right envelope.', '招待状[しょうたいじょう] に 返事[へんじ] を 書[か]きます=書く 。'),
@@ -60,4 +61,4 @@ const rites = {
   }),
 };
 export const RITE_QUESTS = [rites];
-export const RITE_TRIPS = { 'EK-27': ['l-rite', '', 'Say congratulations at a wedding, and find quiet words for a goodbye.'] };
+export const RITE_TRIPS = { 'EK-29': ['l-rite', '', 'Say congratulations at a wedding, and find quiet words for a goodbye.'] };

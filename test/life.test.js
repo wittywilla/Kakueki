@@ -2,7 +2,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { LIFE, LIFE_TRIPS } from '../client/life.js';
+import { LIFE, LIFE_TRIPS } from '../client/life-all.js';
 import { FRAMES } from '../client/art.js';
 import { loadContent } from '../server/content.js';
 import { parseTokens, hasKanji } from '../client/text.js';
@@ -49,3 +49,10 @@ test('every life story with levels can be played in Japanese only, at every leve
   }
   assert.deepEqual([...missing], []);
 });
+test('a topic about living in Japan and its story link to each other', async () => {
+  globalThis.addEventListener ??= () => {}; globalThis.Audio ??= class { addEventListener() {} };
+  const { LINKS, topicsFor } = await import('../client/abroad-links.js'), shell = file('client/sw.js'), all = Object.entries(LINKS).flatMap(([topic, list]) => list.map(([f, href]) => [topic, f, href])).filter(x => x[2].startsWith('#/play/l-'));
+  assert.ok(all.length > 15); for (const [topic, f, href] of all) { const id = href.slice(7); assert.ok(LIFE.some(q => q.id === id), id); assert.ok(shell.includes(`'/${f}.js'`), f); assert.ok(topicsFor(id).some(x => x.id === topic), `${id} doesn't link back to ${topic}`); }
+  assert.deepEqual(topicsFor('a-nothing'), []);
+});
+test('life stories use the one Japanese-only system', () => { for (const n of ['tools', 'say', 'all', 'holy', 'lesson', 'days', 'rites']) assert.doesNotMatch(file(`client/life-${n}.js`), /kk-only-ja/, n); assert.match(file('client/life-tools.js'), /from '\.\/japanese-only\.js'/); });

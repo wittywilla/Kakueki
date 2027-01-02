@@ -155,7 +155,8 @@ const temple = {
 
 const DONT = L('It\'s their home, so their way is the right one. Ask, and they\'ll show you.', 'その 家[いえ] の やり方[かた] が あります=ある 。 聞[き]けば=聞く 、 教[おし]えて=教える くれます=くれる 。');
 const athome = {
-  id: 'l-pray', title: 'うち の 中[なか] の 祈[いの]り', en: 'Practice at home', place: 'Six homes, each with its own way', scene: 'kamidana', icon: '祈', level: 1,
+  id: 'l-pray', quiet: true, // no notices after a story about loss
+  title: 'うち の 中[なか] の 祈[いの]り', en: 'Practice at home', place: 'Six homes, each with its own way', scene: 'kamidana', icon: '祈', level: 1,
   levels: {
     NEW: L('There\'s a little shrine on a high shelf at Haru\'s. What\'s on it?', 'ハル さん の うち に 、 小[ちい]さい 神社[じんじゃ] が あります=ある 。'),
     N5: L('You\'re visiting, with a box of sweets. The family has an altar for those who\'ve died.', 'おばあさん の うち へ 行[い]きます=行く 。 お菓子[かし] を 持[も]って=持つ いきます=行く 。'),
@@ -221,6 +222,6 @@ const athome = {
 };
 export const HOLY_QUESTS = [shrine, temple, athome];
 export const HOLY_TRIPS = {
-  'EK-22': ['l-shrine', '', 'Go through the gate, rinse your hands and find out how people visit. Or just watch.'],
-  'EK-23': ['l-pray', '', 'Visit a few homes, and see how each one remembers the people it loves. Some do nothing at all.'],
+  'EK-24': ['l-shrine', '', 'Go through the gate, rinse your hands and find out how people visit. Or just watch.'],
+  'EK-25': ['l-pray', '', 'Visit a few homes, and see how each one remembers the people it loves. Some do nothing at all.'],
 };

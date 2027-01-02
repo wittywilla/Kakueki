@@ -169,6 +169,6 @@ const gift = {
 };
 export const YEAR_QUESTS = [year, gift];
 export const YEAR_TRIPS = {
-  'EK-17': ['l-year', 'january', 'Spend a year on one street: greetings, holidays and fireworks.'],
-  'EK-18': ['l-gift', 'omiyage', 'Visit a friend in the hospital, bring something back for the office, and say thank you twice.'],
+  'EK-22': ['l-year', 'january', 'Spend a year on one street: greetings, holidays and fireworks.'],
+  'EK-23': ['l-gift', 'omiyage', 'Visit a friend in the hospital, bring something back for the office, and say thank you twice.'],
 };

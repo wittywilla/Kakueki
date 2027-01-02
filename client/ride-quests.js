@@ -6,7 +6,7 @@ import { plain } from './text.js';
 import { SPOT } from './ride-art.js';
 // One choice: what you say, what it means, how it lands, and why, in both languages.
 export const O = (jp, en, tone, noteEn, noteJa, v = 0) => ({ jp, en, tone, v, note: noteEn && L(noteEn, noteJa) });
-export const STOPS = [['市役所前[しやくしょまえ]', 'the city hall', 'City Hall'], ['病院前[びょういんまえ]', 'the hospital', 'Hospital'], ['中央公園[ちゅうおうこうえん]', 'the big park', 'Central Park'], ['図書館前[としょかんまえ]', 'the library', 'Library'], ['小学校前[しょうがっこうまえ]', 'the primary school', 'Primary School'], ['温泉入口[おんせんいりぐち]', 'the hot spring', 'Hot Spring'], ['港町[みなとまち]', 'the harbour', 'Harbour Town'], ['商店街[しょうてんがい]', 'the shopping street', 'Shopping Street'], ['美術館前[びじゅつかんまえ]', 'the art museum', 'Art Museum'], ['橋[はし]の上[うえ]', 'the bridge', 'On the Bridge']];
+export const STOPS = [['市役所前[しやくしょまえ]', 'the city hall', 'City Hall'], ['病院前[びょういんまえ]', 'the hospital', 'Hospital'], ['中央公園[ちゅうおうこうえん]', 'the big park', 'Central Park'], ['図書館前[としょかんまえ]', 'the library', 'Library'], ['小学校前[しょうがっこうまえ]', 'the primary school', 'Primary School'], ['温泉入口[おんせんいりぐち]', 'the hot spring', 'Hot Spring'], ['港町[みなとまち]', 'the harbour', 'Harbour Town'], ['商店街[しょうてんがい]', 'the shopping street', 'Shopping Street'], ['美術館前[びじゅつかんまえ]', 'the art museum', 'Art Museum'], ['大橋[おおはし]', 'the big bridge', 'Big Bridge']];
 export const stop = x => `${x[0]}=:${x[2]}`;
 // How a stop is announced. Recorded voices say the name twice, drivers keep it short, and some buses only show it. At higher levels, y is a place on another line and z is the stop after, which have to be told apart from x.
 export const CALLS = {
@@ -75,7 +75,7 @@ const bus = {
     await s.say('ミケ', ...(card ? HELD.card[lv] || HELD.card[lv < 'N4' ? 'N3' : 'N5'] : HELD.cash[lv] || HELD.cash[lv < 'N4' ? 'N3' : 'N5']));
     await s.scene('go-bus', { stand: wait, cls: 'coming', text: L('Here comes the bus.', 'バス が 来[き]ました=来る 。'), fx: 'bus-go', ms: 2300 });
     await s.scene('go-bus', { cls: 'standing open', text: L('The doors open.', 'ドア が 開[あ]きました=開く 。'), fx: 'bus-door', ms: 700 });
-    if (easy) await s.signs({ prompt: L('Two signs on the bus. Which one means "way in"?', '乗[の]る ドア は どちら です か 。'), signs: s.shuffle([['info', '入口[いりぐち]', 'Way in', 'in'], ['exit', '出口[でぐち]', 'Way out', 'out']]), answer: 'in' });
+    if (easy) await s.signs({ prompt: L('Two signs on the bus. Which one means "way in"?', '乗[の]る ドア は どちら です か 。'), signs: s.shuffle([['busin', '入口[いりぐち]', 'Way in', 'in'], ['busout', '出口[でぐち]', 'Way out', 'out']]), answer: 'in' });
     miss(await s.tap({ prompt: L('Which door do you get on by? Look for 入口 on the bus.', '入口[いりぐち] は どこ です か 。'), answer: b.door,
       good: b.door === 'front' ? L('入口 is the way in. On buses like this, you get on at the front and off at the back.', '入口[いりぐち] は 、 乗[の]る ところ です 。 前[まえ] から 乗[の]って=乗る 、 後[うし]ろ から 降[お]ります=降りる 。') : L('入口 is the way in. On buses like this, you get on at the back and off at the front.', '入口[いりぐち] は 、 乗[の]る ところ です 。 後[うし]ろ から 乗[の]って=乗る 、 前[まえ] から 降[お]ります=降りる 。'),
       spots: [{ ...DOORS.front, note: L('That one says 出口, the way out. Two penguins are getting off, so you step aside and bow to each other.', 'そこ は 出口[でぐち] です 。 ペンギン=:penguin が 二人[ふたり] 、 降[お]ります=降りる 。') }, { ...DOORS.mid, note: L('That one says 出口, the way out. Someone with a very large leek is getting off. You let them pass.', 'そこ は 出口[でぐち] です 。 大[おお]きい ねぎ を 持[も]った=持つ 人[ひと] が 降[お]ります=降りる 。') }] }));
@@ -109,7 +109,7 @@ const bus = {
   // What happens at the door, which depends on the bus and on how you're paying.
   async board(s, { b, key, card, way, miss, no }) {
     if (way.on === 'tap') {
-      const box = b.door === 'front'; miss(await s.tap({ prompt: L('You have your card. Where do you tap it?', 'カード を どこ に タッチ します=する か 。'), card: true, answer: box ? 'box' : 'door',
+      const box = b.door === 'front'; miss(await s.tap({ prompt: L('You have your card. Where do you tap it?', 'カード を どこ に タッチ します=する か 。'), card: true, fare: box ? b.yen : 0, answer: box ? 'box' : 'door',
         good: box ? L(`You pay as you get on, so the reader is on the fare box. It's ${b.yen} yen however far you go.`, `乗[の]る とき に 払[はら]います=払う 。 どこ まで 行[い]って=行く も 、 ${b.yen}円[えん] です 。`) : L('This tap tells the bus where you got on. You\'ll tap again at the front when you get off.', '乗[の]る とき に 一回[いっかい] 、 降[お]りる とき に もう 一回[いっかい] 、 タッチ します=する 。'),
         spots: box ? [{ ...CHANGE, note: L('The change machine hums politely at your card. It only eats coins and notes.', 'それ は 、 お金[かね] を 細[こま]かく=細かい する 機械[きかい] です 。') }, BOX, { ...NONE, note: L('The driver gives a small cough. On this bus, you pay as you get on.', '運転手[うんてんしゅ]さん が 「 お客[きゃく]さん 」 と 言[い]いました=言う 。 先[さき] に 払[はら]います=払う 。') }] : [READER, { ...TICKET, note: L('The machine sticks out a little paper tongue. That ticket is for people paying cash.', '整理券[せいりけん] は 、 お金[かね] で 払[はら]う 人[ひと] の もの です 。') }, { ...NONE, note: L('The person behind you points at the reader by the door. The bus needs to know where you got on.', '後[うし]ろ の 人[ひと] が 、 ドア の 横[よこ] を 指[さ]しました=指す 。') }] }));
     } else if (way.on === 'ticket') {
@@ -128,7 +128,7 @@ const bus = {
   },
   async pay(s, { b, card, way, miss, on, i, at }) {
     if (way.off === 'none') return; const yen = b.fare === 'far' ? fareTo(on, on + i + 1) : b.yen;
-    if (way.off === 'tap') return miss(await s.tap({ prompt: L('You\'re at the front, ready to get off. Where do you tap?', '降[お]ります=降りる 。 カード を どこ に タッチ します=する か 。'), card: true, answer: 'box', good: b.tap === 'twice' ? L(`The second tap. It works out how far you came and takes ${yen} yen.`, `二回目[にかいめ] の タッチ です 。 ${yen}円[えん] でした 。`) : L(`One tap as you leave, and ${yen} yen goes from your card.`, `降[お]りる とき に 、 一回[いっかい] だけ タッチ します=する 。 ${yen}円[えん] です 。`),
+    if (way.off === 'tap') return miss(await s.tap({ prompt: L('You\'re at the front, ready to get off. Where do you tap?', '降[お]ります=降りる 。 カード を どこ に タッチ します=する か 。'), card: true, fare: yen, answer: 'box', good: b.tap === 'twice' ? L(`The second tap. It works out how far you came and takes ${yen} yen.`, `二回目[にかいめ] の タッチ です 。 ${yen}円[えん] でした 。`) : L(`One tap as you leave, and ${yen} yen goes from your card.`, `降[お]りる とき に 、 一回[いっかい] だけ タッチ します=する 。 ${yen}円[えん] です 。`),
       spots: [{ ...CHANGE, note: L('The change machine has no idea what to do with a card. It gives you nothing, very politely.', 'それ は 両替[りょうがえ] の 機械[きかい] です 。 カード は 入[はい]りません=入る 。') }, BOX, { ...NONE, kind: 'off', ja: '降[お]りる', en: 'Just get off', at: SPOT.inFront, note: L('"お客さん、カード、カード！" The driver waves. Everyone has done this once.', '「 お客[きゃく]さん 、 カード 、 カード ！ 」 と 言[い]われました=言う 。') }] }));
     if (b.fare === 'far') miss(await s.fareboard({ no: on, board: fareBoard(on + i + 1), at })); await this.coins(s, yen, miss, b.tap);
   },
@@ -145,12 +145,13 @@ const bus = {
     ]);
   },
   async seat(s) {
-    await s.scene('go-busin', { cls: 'moving', riders: ['rabbit', 'bear', 'tanuki'], ms: 700, text: L('Someone with a walking stick gets on, and the seats are full.', '杖[つえ]=:walking stick を 持[も]った=持つ 人[ひと] が 乗[の]りました=乗る 。 席[せき] が ありません 。') });
+    await s.scene('go-busin', { cls: 'moving', stand: SPOT.priority, holds: 'stick', riders: ['rabbit', 'bear', '', 'shiba'], ms: 700, text: L('Someone with a walking stick gets on, and the seats are full.', '杖[つえ]=:walking stick を 持[も]った=持つ 人[ひと] が 乗[の]りました=乗る 。 席[せき] が ありません 。') });
     const r = await s.choose(L('You\'re sitting in a 優先席, a priority seat.', 'あなた は 優先席[ゆうせんせき]=:priority seat に 座[すわ]って=座る います 。'), [
       O('どうぞ 、 座[すわ]ってください=座る 。', 'Please, have a seat.', 'good', 'Short and friendly, with a small gesture at the seat.', '短[みじか]くて=短い 、 いい 言[い]い方[かた]=:way of saying it です 。', 'yes'),
       O('次[つぎ] で 降[お]ります=降りる から 、 どうぞ 。', "I'm getting off soon, so please.", 'good', 'A kind little fib. It makes it easy to say yes.', 'これ なら 、 相手[あいて] も 座[すわ]りやすい=:easy to sit です 。', 'yes'),
       O('いい 天気[てんき] です ね 。', "Nice weather, isn't it?", 'oops', 'They agree, and keep standing. Somebody else gives up their seat.', '「 そう です ね 。 」 でも 、 まだ 立[た]って=立つ います 。', ''),
     ]);
+    await s.scene('go-busin', r ? { cls: 'moving', stand: SPOT.inMid, riders: ['rabbit', 'bear', 'shiba'], ms: 700, text: L('They sit down with a happy sigh.', 'うれしそう=:looking happy に 座[すわ]りました=座る 。') } : { cls: 'moving', stand: SPOT.priority, riders: ['shiba', 'bear', ''], ms: 700, text: L('The rabbit stands up instead.', 'うさぎ=:rabbit さん が 席[せき] を 譲[ゆず]りました=譲る 。') });
     return !!r;
   },
   async ask(s, { goal }) {
@@ -190,7 +191,7 @@ const bus = {
   },
   // N2: the notice at the stop, before anything moves.
   async warning(s, line, goal) {
-    const end = line[6]; return s.notice({ rows: [['強風[きょうふう]=:strong winds に 伴[ともな]う 運行[うんこう]=:service の お知[し]らせ', 'Service notice: strong winds'], [`${stop(end)} 方面[ほうめん]=:direction の 便[びん]=:service は 、 当面[とうめん] の 間[あいだ]=:for the time being 、 運休[うんきゅう]=:not running いたします=:do (humble) 。`, `Services towards ${end[2]} are suspended for the time being.`], [`${stop(goal)} を 経由[けいゆ]=:going via する 便[びん]=:service は 、 通常[つうじょう] どおり=:as usual 運行[うんこう]=:running して=する おります=:is (humble) 。`, `Services via ${goal[2]} are running as normal.`]],
+    const end = line[6]; return s.notice({ rows: [['強風[きょうふう]=:strong winds に 伴[ともな]う 運行[うんこう]=:service の お知[し]らせ', 'Service notice: strong winds'], [`${stop(end)} 方面[ほうめん]=:direction の 便[びん]=:service は 、 風[かぜ] が 収[おさ]まる=:die down まで 、 運休[うんきゅう]=:not running いたします=:do (humble) 。`, `Services towards ${end[2]} are suspended until the wind dies down.`], [`${stop(goal)} を 経由[けいゆ]=:going via する 便[びん]=:service は 、 通常[つうじょう] どおり=:as usual 運行[うんこう]=:running して=する おります=:is (humble) 。`, `Services via ${goal[2]} are running as normal.`]],
       prompt: L(`You're going to ${goal[1]}. What does the notice say?`, `${stop(goal)} へ 行[い]きたい=行く です 。 お知[し]らせ は 何[なん] と 言[い]って=言う います か 。`), answer: 'ok', good: L('運休 means not running, and 通常どおり means as usual. Your bus is fine.', '「 運休[うんきゅう] 」 は 休[やす]み 、 「 通常[つうじょう] どおり 」 は いつも と 同[おな]じ です 。'),
       options: s.shuffle([[`${stop(goal)} まで は 、 いつも どおり 走[はし]って=走る いる 。`, `Buses run as usual as far as ${goal[2]}.`, 'ok'], ['すべて の バス が 止[と]まって=止まる いる 。', 'All buses have stopped.', 'all'], [`${stop(end)} まで は 行[い]ける=行ける が 、 遅[おく]れて=遅れる いる 。`, `They go to ${end[2]}, but late.`, 'late']]) });
   },
@@ -203,7 +204,7 @@ const bus = {
     ]);
   },
   async pram(s, { voice }) {
-    await s.scene('go-busin', { cls: 'moving', riders: ['rabbit', 'bear', 'tanuki'], ms: 700, text: L('Someone with a pram gets on, holding the baby and two bags.', 'ベビーカー=:pram の 人[ひと] が 乗[の]って=乗る きました 。 荷物[にもつ] も 多[おお]い です 。') });
+    await s.scene('go-busin', { cls: 'moving', holds: 'pram', riders: ['rabbit', '', 'bear', 'shiba'], ms: 700, text: L('Someone gets on with a baby in a stroller and two bags.', 'ベビーカー=:pram の 人[ひと] が 乗[の]って=乗る きました 。 荷物[にもつ] も 多[おお]い です 。') });
     await s.say(voice, 'ベビーカー=:pram や 車[くるま]いす=:wheelchair を ご利用[りよう]=:using (polite) の お客様[きゃくさま] に 、 場所[ばしょ] を お譲[ゆず]り=:giving up ください 。', 'Please make room for passengers with prams and wheelchairs.');
     return !!(await s.choose(L('What do you say?', '何[なん] と 声[こえ] を かけます=かける か 。'), [
       O('よろしければ 、 お荷物[にもつ] お持[も]ち しましょう か 。', 'Shall I hold your bags, if you like?', 'good', 'よろしければ leaves them free to say no, and お持ちしましょうか is a humble offer.', '「 よろしければ 」 が ある と 、 断[ことわ]りやすい=:easy to refuse です 。', 1),

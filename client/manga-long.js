@@ -424,7 +424,7 @@ haru R proud hip,up; mei 150 sweat; mike 60 sweat
 haru C! proud keys,keys; + table 170 200 90
 ハル> まず 、 野菜[やさい] を 切[き]って=切る …|First, chop the vegetables…
 [room mid] Haru stirs a pot and tastes it with a spoon.
-haru R puzzled down,mouth hold=spoon,r; mike L happy; + table 90 190 50; pot 90 168 100
+haru R puzzled down,mouth hold=spoon,r; mike L happy; + table 90 190 50; potcool 90 168 100
 ハル> うーん 、 何[なに] か 足[た]りない=足りる ね 。|Hmm, something's missing.
 ミケ> 隠[かく]し味[あじ] を 入[い]れる と いい です よ 。|You should add a secret ingredient.
 [tone mid] Haru thinks. Chocolate, perhaps?
@@ -457,7 +457,7 @@ haru 60 sad pose=walk; mei 120 happy pose=walk; mike 175 happy; + store 272 90 1
 メイ> 今日[きょう] は 、 外[そと] で 食[た]べよう=食べる か 。|Shall we eat out today?
 ハル> うん … カレー 以外[いがい] で 。|Yes… Anything but curry.
 [room mid] The next morning. Mike licks an empty pot clean.
-mike L cream; haru R shock point,down; + pot 92 196 110
+mike L cream; haru R shock point,down; + potcool 92 196 110
 ! ペロッ
 ハル> 食[た]べた=食べる の ！？|You ate it?
 ミケ> 一晩[ひとばん] 置[お]いた=置く カレー は 、 おいしい です 。|Curry's always better the next day.
@@ -662,7 +662,7 @@ haru 110 sad; mike 50 sad; + house 256 116 90 back
 gran R happy wave,down; haru L shock
 おばあさん> そんな 所[ところ] に いたら=いる 、 凍[こご]えて=凍える しまう よ 。 お入[はい]り 。|You'll freeze standing out there. Come in.
 [room mid] Everyone sits round a low table with steaming cups.
-gran R happy down,hold hold=cup,r,110; haru 130 happy hold,down hold=cup,l,110; mike 50 happy k=1.2; + puff 190 60 110
+gran R happy down,hold hold=cup,r,110; haru 130 happy hold,down hold=cup,l,110; mike 50 happy k=1.2
 ! ホッ
 ハル> 急[きゅう] に お邪魔[じゃま] して 、 すみません 。|I'm sorry to turn up out of nowhere.
 おばあさん> いい の よ 。 一人[ひとり] だ と 、 広[ひろ]すぎる=広い 家[いえ] だ から 。|It's all right. This house is too big for one.

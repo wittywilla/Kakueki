@@ -280,6 +280,6 @@ const bike = {
 };
 export const ROAD_QUESTS = [road, bike];
 export const ROAD_TRIPS = {
-  'EK-08': ['l-road', 'route', 'Follow spoken directions, read the signs and cross safely.'],
-  'EK-09': ['l-bike', 'park', 'Buy a bicycle, register it, park it and get it back.'],
+  'EK-13': ['l-road', 'route', 'Follow spoken directions, read the signs and cross safely.'],
+  'EK-14': ['l-bike', 'park', 'Buy a bicycle, register it, park it and get it back.'],
 };

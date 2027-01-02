@@ -284,6 +284,7 @@
 電動|electric, motor-driven
 区役所|ward office
 旗|flag
+塗り替えられた|was repainted
 ソーセージ|sausage
 しまい|ended up (しまう)
 海沿い|along the coast

@@ -23,3 +23,4 @@
 .storygate .phrase{display:inline-block}
 @media(max-width:480px){.storygate{gap:8px;padding:10px 8px}.storygate .reader{padding:5px 5px 8px}.storygate .rd-screen{padding:4px 2px}}
 @media(max-width:359px){.storygate{gap:6px;padding:8px 6px}.storygate .rd-screen .jp{font-size:.95rem}}
+@media(max-width:360px){.turns .btn{display:grid;justify-items:center;align-content:center;gap:0;line-height:1.25}}

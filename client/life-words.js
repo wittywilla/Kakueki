@@ -73,3 +73,5 @@ export const LIFE_WORDS = {
   "差し支え": "inconvenience", "喜んで": "gladly", "快く": "willingly", "申し出ます": "to offer; to ask", "一生懸命": "with all one's might", "非常袋": "emergency bag", "ビスケット": "biscuit", "手伝い": "help", "揺れ始めました": "started to shake", "守ります": "to protect", "揺れ": "shaking", "痛く": "painfully",
   "消火器": "fire extinguisher", "根元": "base; root", "向けます": "to point at", "懐中電灯": "flashlight", "集まり": "gathering", "食べられません": "can't eat", "ペット": "pet", "食べられない": "can't eat", "忙しそう": "looking busy", "避難所": "shelter", "お疲れさま": "thank you for your hard work", "三リットル": "three liters",
 };
+// Who's who in these stories, where the same Japanese name means somebody else in other quests.
+export const LIFE_NAMES = { 係の人: 'Attendant', 担任の先生: 'Your teacher', 先輩: 'An older student' };

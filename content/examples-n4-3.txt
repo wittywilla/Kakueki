@@ -1,0 +1,41 @@
+# More colours
+@ 黄色|きいろ
+- 好[す]き な 色[いろ] は {黄色[きいろ]} です 。|My favourite colour is yellow.
+! The noun. Before another noun you can say 黄色い or 黄色の.
+@ 紫|むらさき
+- {紫[むらさき]} の 花[はな] が たくさん 咲[さ]いて います 。|Lots of purple flowers are in bloom.
+@ 灰色|はいいろ
+- 雨[あめ] の 日[ひ] は 空[そら] が {灰色[はいいろ]} です 。|The sky is grey on rainy days.
+! In conversation グレー is just as common, above all for clothes.
+@ オレンジ|オレンジ
+- {オレンジ} の 電車[でんしゃ] に 乗[の]りました 。|I got on the orange train.
+@ 水色|みずいろ
+- 弟[おとうと] は {水色[みずいろ]} の シャツ を 着[き]て います 。|My little brother is wearing a light blue shirt.
+@ 紺色|こんいろ
+- 会社[かいしゃ] へ {紺色[こんいろ]} の スーツ で 行[い]きます 。|I go to work in a navy suit.
+@ 黄緑|きみどり
+- 春[はる] の 葉[は] は {黄緑[きみどり]} です 。|The leaves are yellow-green in spring.
+@ ベージュ|ベージュ
+- {ベージュ} の コート を 買[か]いました 。|I bought a beige coat.
+@ 金色|きんいろ
+- {金色[きんいろ]} の 紙[かみ] で 星[ほし] を 作[つく]りました 。|I made a star out of gold paper.
+@ 銀色|ぎんいろ
+- {銀色[ぎんいろ]} の かぎ を なくしました 。|I lost a silver key.
+@ 真っ赤|まっか
+- お酒[さけ] を 飲[の]んで 、 顔[かお] が {真[ま]っ赤[か]} に なりました 。|I had a drink and my face went bright red.
+! 真っ makes a colour stronger. Before a noun it takes な: 真っ赤なりんご.
+@ 真っ青|まっさお
+- 財布[さいふ] が なくて 、 {真[ま]っ青[さお]} に なりました 。|My wallet was gone, and I went white as a sheet.
+! Read さお, not あお. It's used for a vivid blue sky and for a face that has lost its colour.
+@ 真っ白|まっしろ
+- 朝[あさ] 起[お]きたら 、 外[そと] は 雪[ゆき] で {真[ま]っ白[しろ]} でした 。|When I got up, everything outside was white with snow.
+@ 真っ黒|まっくろ
+- パン が {真[ま]っ黒[くろ]} に 焼[や]けて しまいました 。|The bread got burnt black.
+@ 青っぽい|あおっぽい
+- もう 少[すこ]し {青[あお]っぽい} 色[いろ] は あります か 。|Do you have something a little more bluish?
+@ 模様|もよう
+- この 着物[きもの] は 花[はな] の {模様[もよう]} が きれい です 。|The flower pattern on this kimono is pretty.
+@ 水玉|みずたま
+- {水玉[みずたま]} の かさ を 持[も]って います 。|I have an umbrella with polka dots.
+@ しま模様|しまもよう
+- その 猫[ねこ] は {しま模様[もよう]} です 。|That cat is striped.

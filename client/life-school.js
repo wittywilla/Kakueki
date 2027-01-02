@@ -226,6 +226,6 @@ const uni = {
 };
 export const SCHOOL_QUESTS = [school, uni];
 export const SCHOOL_TRIPS = {
-  'EK-10': ['l-school', 'pack', 'Pack the bag, serve lunch, join a club and read the letter home.'],
-  'EK-11': ['l-uni', 'classes', 'Choose classes, speak up in a seminar and find a part-time job.'],
+  'EK-15': ['l-school', 'pack', 'Pack the bag, serve lunch, join a club and read the letter home.'],
+  'EK-16': ['l-uni', 'classes', 'Choose classes, speak up in a seminar and find a part-time job.'],
 };

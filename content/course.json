@@ -5,12 +5,6 @@
       "name": "First course",
       "note": "The course as it first shipped.",
       "date": "2027-01-01"
-    },
-    {
-      "version": 2,
-      "name": "Life in Japan",
-      "note": "Twelve new stops on the daily-life line, from IC cards to gifts",
-      "date": "2027-01-01"
     }
   ]
 }

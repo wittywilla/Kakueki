@@ -8,14 +8,15 @@ import { CREDITS } from '../cast.js';
 import { readBackup, FORMAT } from './backup.js';
 import * as express from '../express-host.js';
 import { TIERS, LINE_TIMES } from '../express-rules.js';
+import { rowOf, shape, AT_ONCE, MOST_WATCHED } from '../watched-rules.js';
 const DAY = 86400000;
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
-const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number' };
+const KNOWN = { furigana: 'string', course: 'number', courseAsked: 'number', follow: 'string', typing: 'string', speaking: 'string', theme: 'string', romaji: 'boolean', goal: 'number', retention: 'number', vox: 'number', level: 'string', line: 'string', voice: 'string', rate: 'number', kanjiKana: 'boolean', tour: 'boolean', express: 'boolean', expressBoard: 'boolean', expressClock: 'boolean', expressPace: 'number', path: 'string' };
 export const allowed = body => Object.entries(body).filter(([k, v]) => Object.hasOwn(KNOWN, k) && KNOWN[k] === typeof v && String(v).length < 200);
 
 // course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
 export function createStudy({ course, about, file, store }) {
-  const content = { ...course, byId: new Map(course.items.map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
+  const content = { ...course, byId: new Map([...course.items, ...(course.places || []).map(id => ({ id, kind: 'place' }))].map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
   const questions = async level => { if (!LEVELS.includes(level) || !Object.keys(course.examInfo[level]).length) throw new Fail(404, 'No questions for that level yet.'); if (!exams.has(level)) exams.set(level, await file(`exams/${level}.json`)); return exams.get(level); };
   // Express challenges need the whole course, which is only read when someone races.
   let whole = null; const full = () => whole ??= file('content.json').then(c => ({ ...c, byId: new Map(c.items.map(i => [i.id, i])) })).catch(e => { whole = null; throw e; });
@@ -53,14 +54,14 @@ export function createStudy({ course, about, file, store }) {
       const now = Date.now(), cards = d.rows('cards'), rows = await d.since(now - 120 * DAY), seen = rows.filter(r => r.ts > now - 30 * DAY && r.gap !== null && r.gap >= 1); // real recall: first answers given at least a day after the previous one
       return {
         now, user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
-        reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), courseError: null,
+        reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), watched: shape(d.rows('watched')), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), courseError: null,
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
         exams: d.rows('exams').sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo,
       };
     },
     // The same file a server gives, plus the wallet, which here has no other copy.
     async export(d) {
-      return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), writing: d.rows('writing'), express: d.rows('express'), wallet: d.rows('wallet') };
+      return { app: 'Kakueki', format: FORMAT, version: about.version, exported: new Date().toISOString(), settings: d.settings, cards: d.rows('cards'), reviews: await d.answers(), journeys: d.rows('journeys'), exams: d.rows('exams').map(({ level, ts, seconds, result }) => ({ level, ts, seconds, result: JSON.stringify(result) })), scenes: scenes(d), watched: d.rows('watched').sort((a, b) => (a.id + ' ' + a.what < b.id + ' ' + b.what ? -1 : 1)), writing: d.rows('writing'), express: d.rows('express'), wallet: d.rows('wallet') };
     },
   };
   const writes = {
@@ -92,6 +93,12 @@ export function createStudy({ course, about, file, store }) {
         const ts = Math.min(now, Math.round(r.ts)), was = d.get('writing', r.item); if (!was || ts >= was.ts) d.put('writing', { item: r.item, stage: r.stage, clean: r.clean, tries: r.tries, ts });
       }
       if (body.rows?.length && goodDay(body.day)) tapIn(d, body.day); return { wallet: wallet(d) };
+    },
+    watched(d, body) {
+      const now = Date.now(), rows = (Array.isArray(body.rows) ? body.rows : []).slice(0, AT_ONCE).map(r => rowOf(r, now)).filter(Boolean), ids = new Set(rows.map(r => r.id));
+      if (d.rows('watched').length + rows.filter(r => !d.get('watched', r.id, r.what)).length > MOST_WATCHED) throw new Fail(413, 'That\'s more episodes than Kakueki can keep track of.');
+      for (const r of rows) { const was = d.get('watched', r.id, r.what); if (!was || r.ts >= was.ts) d.put('watched', r); }
+      return { now, watched: shape(d.rows('watched').filter(r => ids.has(r.id))) };
     },
     scenes(d, body) {
       const ending = String(body.ending), id = body.id; if (!Object.hasOwn(course.endings, id) || !course.endings[id].includes(ending)) throw new Fail(404, 'No such ending.');

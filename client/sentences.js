@@ -4,7 +4,7 @@ import { S, h, card, jp, PARTICLES } from './core.js';
 import { parseTokens, plain, hasKanji } from './text.js';
 
 export const ORDER = ['N5', 'N4', 'N3', 'N2', 'N1'];
-export const rankOf = level => ({ KANA: 0, EK: 1, TK: 2 })[level] ?? Math.max(0, ORDER.indexOf(level));
+export const rankOf = level => ({ KANA: 0, EK: 1, TK: 2, VI: 1, LV: 2 })[level] ?? Math.max(0, ORDER.indexOf(level));
 // Words in the lesson being played count as met, even before they have a card.
 let mates = new Set(); export const setMates = items => { mates = new Set(items.map(i => i.id)); };
 export const met = id => mates.has(id) || !!card(id);

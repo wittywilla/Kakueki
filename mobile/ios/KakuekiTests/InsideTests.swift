@@ -238,13 +238,19 @@ private final class FakeTask: NSObject, WKURLSchemeTask {
         defer { window.isHidden = true }
         let web = try #require(page.view.subviews.compactMap { $0 as? WKWebView }.first)
         for _ in 0..<200 where try await web.evaluateJavaScript("document.readyState === 'complete' && !!document.querySelector('main')") as? Bool != true { try await Task.sleep(for: .milliseconds(50)) }
-        let answer = try await web.callAsyncJavaScript("""
+        // Asked and then waited for, because WebKit's own way to wait needs a library that iOS 18 and earlier don't have when Xcode 26 builds this.
+        _ = try await web.evaluateJavaScript("""
+            window.heard = null; (async () => {
             const r = await fetch('/api/tts?text=' + encodeURIComponent('猫')); if (!r.ok) throw new Error('The voice answered ' + r.status); const line = await r.blob(), sound = await new OfflineAudioContext(1, 1, 16000).decodeAudioData(await line.arrayBuffer()), pcm = sound.getChannelData(0);
             const a = new Audio(URL.createObjectURL(line)); a.muted = true; await new Promise((ok, no) => { a.oncanplaythrough = ok; a.onerror = () => no(new Error('The line would not load: ' + a.error?.code)); a.load(); }); // as the app plays it
             const get = async f => (await fetch('/listening/' + f)).arrayBuffer(), w = new Worker('/hearing-worker.js', { type: 'module' }), ask = m => new Promise((ok, no) => { w.onmessage = e => e.data.error ? no(new Error(e.data.error)) : ok(e.data.result); w.onerror = e => no(new Error(e.message)); w.postMessage(m); });
             let result = null, trouble = ''; try { await ask({ id: 1, runtime: await get('runtime.wasm'), model: await get('sounds.onnx') }); result = await ask({ id: 2, pcm, kana: 'ねこ' }); } catch (e) { trouble = e.message; } w.terminate();
             return { status: r.status, seconds: sound.duration, line: a.duration, loudest: pcm.reduce((a, x) => Math.max(a, Math.abs(x)), 0), result: JSON.stringify(result), trouble };
-            """, contentWorld: .page) as? [String: Any]
+            })().then(r => { window.heard = JSON.stringify(r); }, e => { window.heard = JSON.stringify({ trouble: String(e) }); }); 1
+            """)
+        var text: String?
+        for _ in 0..<1800 where text == nil { try await Task.sleep(for: .milliseconds(100)); text = try await web.evaluateJavaScript("window.heard") as? String }
+        let answer = try JSONSerialization.jsonObject(with: Data(#require(text).utf8)) as? [String: Any]
         let found = try #require(answer)
         print("VOICE", found)
         #expect(found["status"] as? Int == 200)

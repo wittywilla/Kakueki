@@ -119,7 +119,7 @@ const bath = {
     await s.order({ prompt: 'Your first time. What do you do?', note: 'Wash before you soak. The bath is shared, so everyone gets in clean.', steps: [['服[ふく] を 脱[ぬ]ぐ', 'Undress', 'Everything comes off, in the changing room.'], ['体[からだ] を 洗[あら]う', 'Wash yourself', 'Always wash before the bath.'], ['お湯[ゆ] に 入[はい]る', 'Get into the bath', 'Now the hot water.'], ['体[からだ] を 拭[ふ]く', 'Dry yourself', 'Dry off a little before the changing room.']] });
     s.place('tub-room'); await s.sort({ prompt: 'In the bath room.', bins: [['いい', 'Fine', 'ok'], ['だめ', 'Please don\'t', 'no']], items: s.shuffle([['タオル を お湯[ゆ] に 入[い]れる', 'Putting your towel in the bath', 'no', 'Fold it on your head, or leave it on the side.'], ['長[なが]い 髪[かみ] を 結[むす]ぶ', 'Tying up long hair', 'ok', 'It keeps hair out of the water.'], ['スマホ を 使[つか]う', 'Using your phone', 'no', 'No phones or cameras, and that includes the changing room.'], ['座[すわ]って 体[からだ] を 洗[あら]う', 'Sitting down to wash', 'ok', 'It saves splashing your neighbour.'], ['泳[およ]ぐ', 'Swimming', 'no', 'Tempting. But no.']]) });
     if (s.chance(.5)) return 'soak';
-    s.place('bath-room'); await s.blank('You\'re pink and very thirsty.', '冷[つめ]たい 牛乳[ぎゅうにゅう] を ＿＿ ください 。', ['一本[いっぽん]', '一枚[いちまい]', '一台[いちだい]'], '一本[いっぽん]', 'One cold milk, please.|Bottles are counted with 本. Drink something before and after: hot baths dry you out.'); return 'milk';
+    s.place('mybath-room'); await s.blank('You\'re pink and very thirsty.', '冷[つめ]たい 牛乳[ぎゅうにゅう] を ＿＿ ください 。', ['一本[いっぽん]', '一枚[いちまい]', '一台[いちだい]'], '一本[いっぽん]', 'One cold milk, please.|Bottles are counted with 本. Drink something before and after: hot baths dry you out.'); return 'milk';
   },
 };
 
@@ -135,7 +135,7 @@ const parcel = {
     const job = ['again', 'box', 'window'].includes(s.theme) ? s.theme : s.vary('life-parcel', ['again', 'box', 'window', 'again']);
     const n = s.pick([2418, 3057, 7126]); const where = job === 'box' ? ['宅配[たくはい]=:home delivery ボックス に 入[い]れました 。', 'We put it in the delivery locker.'] : ['お留守[るす] でした ので 、 持[も]ち帰[かえ]りました 。', 'You were out, so we took it back with us.'];
     await s.paper({ prompt: 'This was in your letterbox. Where is your parcel?', title: ['ご不在[ふざい]=:being out 連絡票[れんらくひょう]=:notice slip', 'Sorry we missed you'], lines: [where, job === 'box' ? ['暗証[あんしょう]=:secret (number) 番号[ばんごう] ： ' + n, 'Code: ' + n] : ['保管[ほかん]=:storage は 七日間[なのかかん] です 。', 'We keep it for seven days.']], options: [['配達[はいたつ] の 会社[かいしゃ] に あります 。', 'With the delivery company.', 'them'], ['一階[いっかい] の ボックス に あります 。', 'In the locker downstairs.', 'box'], ['隣[となり] の 家[いえ] に あります 。', 'With the neighbours.', 'next']], answer: job === 'box' ? 'box' : 'them', note: '不在 is being out. 持ち帰りました says they took it away again.' });
-    if (job === 'box') { s.place('locker-room'); await s.number({ prompt: 'Open the locker. Type in the code.', line: ['アナウンス', `番号[ばんごう] は ${n} です 。`, `The code is ${n}.`], answer: n }); await s.screen({ goal: 'Take your parcel.', line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys: [['受[う]け取[と]り', 'Collect', 'get'], ['預[あず]け入[い]れ', 'Put something in', 'put'], ['やめる', 'Cancel', 'x']], answer: 'get' }); return 'box'; }
+    if (job === 'box') { s.place('mylocker-room'); await s.number({ prompt: 'Open the locker. Type in the code.', line: ['アナウンス', `番号[ばんごう] は ${n} です 。`, `The code is ${n}.`], answer: n }); await s.screen({ goal: 'Take your parcel.', line: ['アナウンス', 'ボタン を 押[お]して ください 。', 'Please press a button.'], keys: [['受[う]け取[と]り', 'Collect', 'get'], ['預[あず]け入[い]れ', 'Put something in', 'put'], ['やめる', 'Cancel', 'x']], answer: 'get' }); return 'box'; }
     if (job === 'window') {
       const late = s.chance(.35); s.place('post-room', 'rabbit'); await s.blank('Hand over the slip.', 'この 荷物[にもつ] を ＿＿ に 来[き]ました=来る 。', ['受[う]け取[と]り', '受[う]け取[と]って', '受[う]け取[と]る'], '受[う]け取[と]り', "I've come to collect this parcel.|The ます stem plus に来ました says what you've come for.");
       await s.say('郵便局員', late ? '申[もう]し訳[わけ]ありません 。 七日[なのか] を 過[す]ぎた ので 、 お返[かえ]ししました 。' : '本人[ほんにん] 確認[かくにん] できる もの は あります か 。', late ? "I'm very sorry. It was past the seven days, so it was sent back." : 'Do you have any identification?');
@@ -190,8 +190,8 @@ const home = {
 };
 export const HOME_QUESTS = [drill, bath, parcel, home];
 export const HOME_TRIPS = {
-  'EK-13': ['l-drill', 'shake', 'Practise an earthquake, a fire and a night at a shelter.'],
-  'EK-14': ['l-bath', 'bath', 'Wash, soak, and ask the right things at the desk.'],
-  'EK-15': ['l-parcel', 'again', 'Read the slip and get your parcel.'],
-  'EK-16': ['l-home', 'air', 'Work the air conditioner, the rice cooker and the bath.'],
+  'EK-18': ['l-drill', 'shake', 'Practise an earthquake, a fire and a night at a shelter.'],
+  'EK-19': ['l-bath', 'bath', 'Wash, soak, and ask the right things at the desk.'],
+  'EK-20': ['l-parcel', 'again', 'Read the slip and get your parcel.'],
+  'EK-21': ['l-home', 'air', 'Work the air conditioner, the rice cooker and the bath.'],
 };

@@ -6,6 +6,7 @@ import { KANA, KANA_ROWS } from '../client/kana.js';
 import { segments, hasKanji } from '../client/text.js';
 import { readRelease, readMoves, arrivals } from './course.js';
 import { loadTalks } from './talks.js';
+import { loadPlaces } from './places.js';
 
 let DIR = join(dirname(fileURLToPath(import.meta.url)), '..', 'content');
 export const LEVELS = ['N5', 'N4', 'N3', 'N2', 'N1'];
@@ -161,7 +162,7 @@ export function loadContent(dataDir, dir = CONTENT) {
   }
   // An entry for a word that isn't in the course is left unused, so renaming or removing a word never stops the course loading.
   const ex = examples(); for (const i of items) if (i.kind === 'vocab' && ex.has(i.id)) { const { examples, note } = ex.get(i.id); if (examples.length) i.examples = examples; if (note) i.note = note; }
-  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK']])
+  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK'], ['visiting.txt', 'VI'], ['living.txt', 'LV']])
     phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
   for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
 
@@ -174,9 +175,9 @@ export function loadContent(dataDir, dir = CONTENT) {
   // Learners on an older version are not sent back to finished stops for these. Anything not released yet counts as the next version.
   const release = readRelease(DIR), { versions } = release, version = versions.at(-1).version, since = {}, own = new Set(items.filter(i => i.imported).map(i => i.id));
   for (const [id, v] of arrivals(stations, release, readMoves(DIR), version + 1)) if (v > 1 && !own.has(id)) since[id] = v;
-  return pack({ items, stations, spoken: loadTalks(DIR, items), journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
+  return pack({ items, stations, places: loadPlaces(DIR), spoken: loadTalks(DIR, items), journeys, pitch, situations, reference: REFERENCE, complete, course: { version, versions, since } }, exams);
 }
 export function pack(publicData, exams) {
   const json = JSON.stringify(publicData);
-  return { ...publicData, exams, byId: new Map(publicData.items.map(i => [i.id, i])), json, etag: '"' + createHash('sha1').update(json).digest('hex') + '"' };
+  return { ...publicData, exams, byId: new Map([...publicData.items, ...(publicData.places || [])].map(i => [i.id, i])), json, etag: '"' + createHash('sha1').update(json).digest('hex') + '"' };
 }

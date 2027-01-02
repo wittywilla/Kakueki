@@ -88,5 +88,5 @@ const days = {
 };
 export const DAY_QUESTS = [days];
 export const DAY_TRIPS = {
-  'EK-26': ['l-days', '', 'A year of visits and festivals, with real places from Hokkaido to Okinawa.'],
+  'EK-28': ['l-days', '', 'A year of visits and festivals, with real places from Hokkaido to Okinawa.'],
 };
