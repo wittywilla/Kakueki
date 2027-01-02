@@ -34,25 +34,25 @@
 attendant 264 shock wear=uniform face=-1
 hoshiro 100 plain hold,down hold=stopwatch,l
 * sound clock-tick
-星野> 本社[ほんしゃ] から 来[き]ました=来る 、 星野[ほしの] です 。 時間[じかん] を 調[しら]べる 仕事[しごと] を して=する います=いる 。 | I'm {星野 Hoshino}, {から from} {本社 head office}. I {調べる check} whether the {時間 trains} are on time.
+星野> 本社[ほんしゃ] から 来[き]ました=来る 、 星野[ほしの] です 。 時間[じかん] を 調[しら]べる 仕事[しごと] を して=する います=いる 。 | (I) {です am} {星野 Hoshino}, {から from} {本社 head office}. (My) {仕事 job} is {調べる checking} the {時間 time}.
 attendant sweat
 田所> こ 、 こんな 夜遅[よるおそ]く に … ？ | {こ+こんな S-so} {夜遅く late at night}?
 * wait .6
 hoshiro puzzled
-星野> ふくろう です から 。 | I'm an {ふくろう owl}.
+星野> ふくろう です から 。 | {から Because} (I) {です am} an {ふくろう owl}.
 * sound rimshot
 * wait .6
 [tabletop close time=night] A letter in small, neat handwriting. It says 毎晩、十秒遅れています, "Every night, it's ten seconds late."
 + n3complaint 170 104 190
 * sound paper
 * mark letter
-星野> 本社[ほんしゃ] に 、 この 手紙[てがみ] が 来[き]ました=来る 。 名前[なまえ] は 、 ありません=ある 。 | This {手紙 letter} {来ました came} to {本社 head office}. {ありません There's no} {名前 name} on it. | off
+星野> 本社[ほんしゃ] に 、 この 手紙[てがみ] が 来[き]ました=来る 。 名前[なまえ] は 、 ありません=ある 。 | {この This} {手紙 letter} {来ました came} to {本社 head office}. There {ありません is no} {名前 name}. | off
 * wait 1
 [station close time=night] Tadokoro's eyes are wide open.
 attendant C! shock wear=uniform
 * sound record-scratch
 * titles
-% あと 四分[よんぷん] | Four Minutes
+% あと 四分[よんぷん] | Four Minutes Left
 [station wide time=night] Hoshino turns the pages of the station log. Kumada, the bear, watches from behind the counter.
 * clock 23:56
 * noise evening
@@ -61,11 +61,11 @@ kumada 274 puzzled wear=apron k=.92
 hoshiro 126 plain hold,hold hold=n3logbook,both,48
 attendant 48 sweat wear=uniform
 * sound page-turn
-星野> 定刻[ていこく] 。 定刻[ていこく] 。 定刻[ていこく] 。 … 五年間[ごねんかん] 、 全部[ぜんぶ] 、 定刻[ていこく] 。 | {定刻 On time}. On time. On time. ...{五年間 Five years}, and every night is "on time."
+星野> 定刻[ていこく] 。 定刻[ていこく] 。 定刻[ていこく] 。 … 五年間[ごねんかん] 、 全部[ぜんぶ] 、 定刻[ていこく] 。 | {定刻 On time}. {定刻#2 On time}. {定刻#3 On time}. ...{五年間 Five years}, {全部 all of it}, {定刻#4 on time}.
 田所> … はい 。 | ...{はい Yes}.
 [tabletop close time=night] The station log. 定刻, on time, is written on every line, smaller each time.
 + n3log 170 104 190
-星野> すばらしい 。 字[じ] も 、 だんだん 小[ちい]さく=小さい なって=なる います=いる 。 | {すばらしい Wonderful}. And the {字 writing} gets {だんだん+小さく smaller and smaller}. | off
+星野> すばらしい 。 字[じ] も 、 だんだん 小[ちい]さく=小さい なって=なる います=いる 。 | {すばらしい Wonderful}. The {字 writing} {なって+います is getting} {だんだん gradually} {小さく smaller}, {も too}. | off
 [station wide time=night] Tadokoro's eyes are wide. Hoshino closes the log. Kumada leans over the counter.
 + stall 250 194 90
 kumada 274 puzzled wear=apron k=.92
@@ -73,13 +73,13 @@ hoshiro 126 plain hold,hold hold=n3logbook,both,48
 attendant 48 shock wear=uniform
 * sound rimshot
 * wait .8
-くまだ> 何[なに] か 、 飲[の]む かい ？ | Can I get you a {飲む drink}?
+くまだ> 何[なに] か 、 飲[の]む かい ？ | {何+か Something} to {飲む drink}?
 hoshiro hold,hold hold=n3logbook,both,48
-星野> 仕事中[しごとちゅう] です 。 … では 、 ブラックコーヒー を 。 | I'm {仕事中 working}. ...A {ブラックコーヒー black coffee}, {では then}.
+星野> 仕事中[しごとちゅう] です 。 … では 、 ブラックコーヒー を 。 | (I) {です am} {仕事中 working}. ...{では Then}, a {ブラックコーヒー black coffee}.
 kumada happy
 くまだ> はい 、 ココア 。 | {はい Here}. {ココア Hot chocolate}.
-星野> ブラック と 言[い]いました=言う 。 | I {言いました said} {ブラック black}.
-くまだ> 難[むずか]しい 顔[かお] を した=する 人[ひと] ほど 、 甘[あま]い もの が いる ん だ よ 。 | The more {難しい serious} the {顔 face}, the more it needs something {甘い sweet}.
+星野> ブラック と 言[い]いました=言う 。 | (I) {言いました said} {ブラック black}.
+くまだ> 難[むずか]しい 顔[かお] を した=する 人[ひと] ほど 、 甘[あま]い もの が いる ん だ よ 。 | {ほど The more} {難しい serious} a {人 person's} {顔 face}, {ほど the more} (they) {いる need} {甘い+もの something sweet}.
 * wait .8
 [station mid time=night] Hoshino takes a sip of hot chocolate. Their eyes open wide.
 hoshiro 130 plain hold,down hold=papercuphot,l
@@ -88,58 +88,58 @@ hoshiro love
 * sound sparkle
 * wait .6
 hoshiro plain
-星野> … 普通[ふつう] です 。 | ...It's {普通 all right}.
+星野> … 普通[ふつう] です 。 | ...(It) {です is} {普通 all right}.
 * sound rimshot
 [station mid time=night] Kumada leans over the counter toward Hoshino.
 + stand 262 236 110
 kumada 284 puzzled wear=apron
 hoshiro 96 plain hold,down hold=papercuphot,l
-くまだ> どうして 、 そんな に 時間[じかん] が 気[き] に なる ん だ い ？ | {どうして Why} does the {時間 time} {気+に+なる matter} {そんな+に so much} to you?
-星野> 昔[むかし] 、 一分[いっぷん] 遅[おく]れて=遅れる 、 飛行機[ひこうき] に 乗[の]れなかった=乗る ん です 。 | I was {一分 one minute} {遅れて late} {昔 once}, and {乗れなかった missed} a {飛行機 plane}.
+くまだ> どうして 、 そんな に 時間[じかん] が 気[き] に なる ん だ い ？ | {どうして Why} {気+に+なる does} the {時間 time} {気+に+なる matter} {そんな+に so much}?
+星野> 昔[むかし] 、 一分[いっぷん] 遅[おく]れて=遅れる 、 飛行機[ひこうき] に 乗[の]れなかった=乗る ん です 。 | (I) {遅れて was} {一分 one minute} {遅れて late} {昔 once}, and {乗れなかった couldn't get on} a {飛行機 plane}.
 * wait .6
-くまだ> … 飛[と]べる=飛ぶ だろう=だ ？ ふくろう な ん だ から 。 | ...But you can {飛べる fly}. You're an {ふくろう owl}.
+くまだ> … 飛[と]べる=飛ぶ だろう=だ ？ ふくろう な ん だ から 。 | ...(You) {飛べる can fly}, {だろう right}? (You) {だ are} an {ふくろう owl}, {から after all}.
 hoshiro sad
 * wait .8
-星野> … 荷物[にもつ] が 、 多[おお]かった=多い ん です 。 | ...I had {多かった a lot of} {荷物 luggage}.
+星野> … 荷物[にもつ] が 、 多[おお]かった=多い ん です 。 | ...There {多かった was a lot of} {荷物 luggage}.
 * sound rimshot
 * wait .6
 [station wide time=night] Hoshino holds the log out to Tadokoro.
 hoshiro 110 plain down,hold hold=n3logbook,r,48
 attendant 240 sweat wear=uniform face=-1
-?> 星野 | 「 定刻[ていこく] 」 と 書[か]く よう に 、 だれ か に 頼[たの]まれた=頼む ん です か 。 | Did {だれ+か somebody} {頼まれた ask} you to {書く write} "{定刻 on time}"? | 田所
-- right | だれ に も 、 頼[たの]まれて=頼む いません=いる 。 わたし が 決[き]めました=決める 。 | {だれ+に+も Nobody} {頼まれて asked} me to. I {決めました decided} it {わたし myself}.
-- near | だれ に も 、 頼[たの]んで=頼む いません=いる 。 わたし が 決[き]めました=決める 。 | I {頼んで+いません didn't ask} {だれ+に+も anybody} to. I {決めました decided} it {わたし myself}. | あなた が 頼[たの]まれた=頼む か どう か を 、 聞[き]いて=聞く いる ん です 。 | {聞いて+いる I'm asking} {か+どう+か whether} somebody {頼まれた asked} {あなた you}.
+?> 星野 | 「 定刻[ていこく] 」 と 書[か]く よう に 、 だれ か に 頼[たの]まれた=頼む ん です か 。 | {頼まれた Did} {だれ+か somebody} {頼まれた ask} (you) to {書く write} "{定刻 on time}"? | 田所
+- right | だれ に も 、 頼[たの]まれて=頼む いません=いる 。 わたし が 決[き]めました=決める 。 | {だれ+に+も Nobody} {頼まれて+いません asked} (me). {わたし I} {決めました decided} (it).
+- near | だれ に も 、 頼[たの]んで=頼む いません=いる 。 わたし が 決[き]めました=決める 。 | (I) {頼んで+いません didn't ask} {だれ+に+も anybody}. {わたし I} {決めました decided} (it). | あなた が 頼[たの]まれた=頼む か どう か を 、 聞[き]いて=聞く いる ん です 。 | (I) {聞いて+いる am asking} {か+どう+か whether} {あなた you} {頼まれた were asked}.
 * mark decided
 * wait 1
 hoshiro puzzled
 星野> では 、 なぜ です か 。 | {では Then} {なぜ why}?
 * wait 1
 attendant sad
-田所> … 最初[さいしょ] の 夜[よる] は 、 何[なに] か の まちがい だ と 思[おも]った=思う ん です 。 | ...The {最初+の+夜 first night}, I {思った thought} it was a {まちがい mistake}.
+田所> … 最初[さいしょ] の 夜[よる] は 、 何[なに] か の まちがい だ と 思[おも]った=思う ん です 。 | ...The {最初+の+夜 first night}, (I) {思った thought} (it) {だ was} {何+か some kind of} {まちがい mistake}.
 [tabletop close time=night] The station log. Every line says the same thing: 定刻, on time.
 + n3log 170 104 190
-田所> 二日目[ふつかめ] は 、 言[い]い出[だ]せなくて=言い出す 。 三日目[みっかめ] から は … もう 、 待[ま]つ よう に なって=なる いました=いる 。 | The {二日目 second night}, I {言い出せなくて couldn't bring it up}. And from the {三日目 third night}... I'd started {待つ waiting} for it. | off
+田所> 二日目[ふつかめ] は 、 言[い]い出[だ]せなくて=言い出す 。 三日目[みっかめ] から は … もう 、 待[ま]つ よう に なって=なる いました=いる 。 | The {二日目 second day}, (I) {言い出せなくて couldn't bring} (it) {言い出せなくて up}. {三日目+から From the third day}... {なって+いました had} {もう already} {なって+いました started} {待つ waiting}. | off
 ?? 田所[たどころ] は 、 どうして 「 定刻[ていこく] 」 と 書[か]いた=書く の です か 。 | 自分[じぶん] で 決[き]めた=決める から です 。 | くまだ に 頼[たの]まれた=頼む から です 。 | 時計[とけい] が 壊[こわ]れて=壊れる いた=いる から です 。
 = decided | だれにも頼まれていません: nobody asked. Tadokoro decided to write it. | Why did Tadokoro write "on time"?
 ^ 「 頼[たの]まれて いません 」 は 、 「 だれ も 、 わたし に 頼[たの]んで いない 」 と いう 意味[いみ] です 。 田所[たどころ] は 、 自分[じぶん] で 決[き]めて 、 書[か]きました 。
-% あと 三分[さんぷん] | Three Minutes
+% あと 三分[さんぷん] | Three Minutes Left
 [station wide time=night] Hoshino looks at the stopwatch. Kumada and Tadokoro look at each other.
 * clock 23:57
 * noise evening
 hoshiro 170 plain hold,down hold=stopwatch,l
 kumada 284 sad wear=apron face=-1
 attendant 54 sad wear=uniform
-星野> くまだ さん も 、 知[し]って=知る いました=いる か 。 | {くまだ+さん Kumada}. Did you {知って+いました know} about this, {も too}?
+星野> くまだ さん も 、 知[し]って=知る いました=いる か 。 | {くまだ Kumada}, {知って+いました did} (you) {知って+いました know}, {も too}?
 kumada sweat
-くまだ> 熊[くま] は 、 細[こま]かい 時間[じかん] が わからない=わかる ん だ 。 冬[ふゆ] は 、 いつも 三[さん]か月[げつ] 寝[ね]て=寝る しまう から ね 。 | {熊 Bears} aren't good with {細かい small} amounts of {時間 time}. I {寝て sleep} through {三か月 three months} every {冬 winter}.
-星野> … 知[し]って=知る いた=いる ん です ね 。 | ...So you did {知って+いた know}.
+くまだ> 熊[くま] は 、 細[こま]かい 時間[じかん] が わからない=わかる ん だ 。 冬[ふゆ] は 、 いつも 三[さん]か月[げつ] 寝[ね]て=寝る しまう から ね 。 | {熊 Bears} {わからない don't understand} {細かい precise} {時間 times}. In {冬 winter}, (I) {いつも always} {寝て+しまう sleep} for {三か月 three months}, {から+ね you see}.
+星野> … 知[し]って=知る いた=いる ん です ね 。 | ...(You) {知って+いた knew}, {ね didn't you}?
 * sound rimshot
 kumada sad
-星野> 今夜[こんや] 、 わたし が 計[はか]ります=計る 。 十秒[じゅうびょう] 遅[おく]れたら=遅れる 、 運転士[うんてんし] に 理由[りゆう] を 聞[き]かなければ=聞く なりません=なる 。 | {今夜 Tonight} I'm going to {計ります time it}. If it's {十秒 ten seconds} {遅れたら late}, I'll have to {聞かなければ ask} the {運転士 driver} {理由 why}.
-くまだ> … 聞[き]いて=聞く 、 どう する ん だ い ？ | ...And then {どう what}?
+星野> 今夜[こんや] 、 わたし が 計[はか]ります=計る 。 十秒[じゅうびょう] 遅[おく]れたら=遅れる 、 運転士[うんてんし] に 理由[りゆう] を 聞[き]かなければ=聞く なりません=なる 。 | {今夜 Tonight}, {わたし I} {計ります will time} (it). {遅れたら If} {十秒 ten seconds} {遅れたら late}, (I) {聞かなければ+なりません must ask} the {運転士 driver} the {理由 reason}.
+くまだ> … 聞[き]いて=聞く 、 どう する ん だ い ？ | ...(You) {聞いて ask}, and then {どう+する do what}?
 * wait .6
 hoshiro sad
-星野> 理由[りゆう] が なければ=ない 、 終電[しゅうでん] から 降[お]りて=降りる もらいます=もらう 。 | If there's no good {理由 reason}, somebody else will have to drive the {終電 last train}.
+星野> 理由[りゆう] が なければ=ない 、 終電[しゅうでん] から 降[お]りて=降りる もらいます=もらう 。 | {なければ Without} a {理由 reason}, (they) {降りて+もらいます will be taken off} the {終電 last train}.
 * mark risk
 * sound sad-sting
 attendant shock
@@ -147,20 +147,20 @@ attendant shock
 [station mid time=night] Tadokoro looks at the floor, and then at Hoshino.
 attendant 92 sad wear=uniform
 hoshiro 246 plain
-?> 星野 | 駅員[えきいん] さん 。 終電[しゅうでん] は 、 今夜[こんや] も 遅[おく]れます=遅れる か 。 | Tell me. Will the {終電 last train} be {遅れます late} {も again} {今夜 tonight}? | 田所
-- right | 遅[おく]れる かもしれません=かもしれない 。 でも 、 理由[りゆう] が ある はず です 。 | It {かもしれません may be}. {でも But} there must be a {理由 reason}.
-- near | 遅[おく]れる はず が ありません=ある 。 でも 、 理由[りゆう] が ある はず です 。 | It {はず+が+ありません can't possibly} be. {でも But} there must be a {理由 reason}. | 遅[おく]れない=遅れる のに 、 理由[りゆう] が ある ん です か 。 | It {遅れない won't be late}, {のに but} there's a {理由 reason} for it?
-- wrong | 遅[おく]れません=遅れる 。 時計[とけい] が 、 まちがって=まちがう いる ん です 。 | It {遅れません won't}. It's the {時計 clock} that's {まちがって wrong}. | … わたし の 、 時計[とけい] が です か 。 | ...{わたし+の MY} {時計 clock}?
+?> 星野 | 駅員[えきいん] さん 。 終電[しゅうでん] は 、 今夜[こんや] も 遅[おく]れます=遅れる か 。 | {駅員+さん Attendant}. {遅れます Will} the {終電 last train} {遅れます be late} {今夜 tonight}, {も too}? | 田所
+- right | 遅[おく]れる かもしれません=かもしれない 。 でも 、 理由[りゆう] が ある はず です 。 | (It) {かもしれません may} {遅れる be late}. {でも But} there {はず must} {ある be} a {理由 reason}.
+- near | 遅[おく]れる はず が ありません=ある 。 でも 、 理由[りゆう] が ある はず です 。 | (It) {はず+が+ありません can't possibly} {遅れる be late}. {でも But} there {はず#2 must} {ある be} a {理由 reason}. | 遅[おく]れない=遅れる のに 、 理由[りゆう] が ある ん です か 。 | There {ある is} a {理由 reason}, {のに even though} (it) {遅れない won't be late}?
+- wrong | 遅[おく]れません=遅れる 。 時計[とけい] が 、 まちがって=まちがう いる ん です 。 | (It) {遅れません won't be late}. The {時計 clock} {まちがって+いる is wrong}. | … わたし の 、 時計[とけい] が です か 。 | ...{わたし+の MY} {時計 clock}?
 &= before
 [station wide time=night] Yamamoto, an old man in a black school uniform, holds up a stopwatch in front of Tadokoro.
 yamamoto 104 plain hold,down wear=gakuran hold=stopwatch,l
 attendant 240 sweat wear=uniform face=-1
-box> 前回[ぜんかい] 。 終電[しゅうでん] は 毎晩[まいばん] 、 十秒[じゅうびょう] 遅[おく]れて=遅れる いる 。 でも 、 日誌[にっし] に は 「 定刻[ていこく] 」 と 書[か]いて=書く ある=ある 。 | {前回 Last time}: the {終電 last train} is {十秒 ten seconds} {遅れて late} {毎晩 every night}. {でも But} the {日誌 log} {書いて+ある says} "{定刻 on time}."
+box> 前回[ぜんかい] 。 終電[しゅうでん] は 毎晩[まいばん] 、 十秒[じゅうびょう] 遅[おく]れて=遅れる いる 。 でも 、 日誌[にっし] に は 「 定刻[ていこく] 」 と 書[か]いて=書く ある=ある 。 | {前回 Last time}. The {終電 last train} {遅れて+いる is} {十秒 ten seconds} {遅れて+いる late} {毎晩 every night}. {でも But} the {日誌 log} {書いて+ある says} "{定刻 on time}."
 [cab mid time=night] The driver sits in the cab, looking puzzled.
 * noise train
 mei 170 puzzled wear=uniform hat=rail
 + console 170 204 100
-box> 運転士[うんてんし] は 、 どうして だれ も 何[なに] も 言[い]わない=言う の か 、 不思議[ふしぎ] に 思[おも]って=思う いた=いる 。 | And the {運転士 driver} was {不思議+に+思って wondering} {どうして why} {だれ+も nobody} had ever said a word.
+box> 運転士[うんてんし] は 、 どうして だれ も 何[なに] も 言[い]わない=言う の か 、 不思議[ふしぎ] に 思[おも]って=思う いた=いる 。 | The {運転士 driver} {不思議+に+思って+いた was wondering} {どうして why} {だれ+も nobody} {言わない said} {何+も#2 anything}.
 * wait .6
 &= good | 理由[りゆう] が ある はず | There Must Be a Reason | かもしれません is "may", and はずです is "must be". You were honest about what you didn't know, and sure about what you did.
 ^ 「 かもしれません 」 は 、 わからない とき に 使[つか]います 。 「 はず です 」 は 、 そう だ と 信[しん]じて いる とき に 使[つか]います 。 田所[たどころ] は 、 うそ を つきません でした 。
@@ -168,7 +168,7 @@ box> 運転士[うんてんし] は 、 どうして だれ も 何[なに] も 
 * clock 23:58
 hoshiro 246 plain hold,hold hold=memo,l,60;pen,r,60
 attendant 92 plain wear=uniform
-星野> … 信[しん]じて=信じる いる ん です ね 。 会[あ]った=会う こと は ？ | ...You {信じて believe} in this driver. Have you {会った met}?
+星野> … 信[しん]じて=信じる いる ん です ね 。 会[あ]った=会う こと は ？ | ...(You) {信じて+いる trust} (them), {ね don't you}? Ever {会った+こと met}?
 田所> 一度[いちど] も ありません=ある 。 | {一度+も+ありません Never}.
 hoshiro puzzled
 * wait .8
@@ -181,14 +181,14 @@ hoshiro puzzled
 attendant 120 sweat down,up wear=uniform face=1
 hoshiro 250 plain face=-1
 * sound rattle
-田所> 十秒[じゅうびょう] だけ 、 戻[もど]せば=戻す … 。 | If I can {だけ just} {戻せば turn it back} {十秒 ten seconds}... | whisper
+田所> 十秒[じゅうびょう] だけ 、 戻[もど]せば=戻す … 。 | {戻せば If} (I) {戻せば turn} (it) {戻せば back}, {だけ just} {十秒 ten seconds}... | whisper
 * wait .8
-星野> … 見[み]えて=見える います=いる よ 。 | ...I can {見えて see} you, {よ you know}.
+星野> … 見[み]えて=見える います=いる よ 。 | ...(I) {見えて+います can see} (you), {よ you know}.
 attendant shock
-星野> 夜[よる] は 、 とても よく 見[み]える ん です 。 | I {見える see} {とても+よく extremely well} {夜 at night}.
+星野> 夜[よる] は 、 とても よく 見[み]える ん です 。 | (I) {見える see} {とても+よく very well} {夜 at night}.
 * sound rimshot
 attendant sad down,down
-田所> … すみません 。 本当[ほんとう] は 、 遅[おく]れる かもしれません=かもしれない 。 | ...I'm {すみません sorry}. The {本当 truth} is, it may be {遅れる late}.
+田所> … すみません 。 本当[ほんとう] は 、 遅[おく]れる かもしれません=かもしれない 。 | ...{すみません Sorry}. {本当 Truthfully}, (it) {かもしれません may} {遅れる be late}.
 &= always
 [station wide time=night] The last train slides in and opens its doors. Hoshino stands at the edge of the platform with the stopwatch.
 * clock 23:59
@@ -198,8 +198,8 @@ attendant sad down,down
 hoshiro 100 plain hold,down hold=stopwatch,l
 attendant 206 sweat wear=uniform
 kumada 290 sweat wear=apron face=-1
-くまだ> … 今夜[こんや] だけ 、 早[はや]く=早い 出[で]て=出る くれない=くれる か ね 。 | ...Maybe it could {出て leave} {早く early}, {だけ just} for {今夜 tonight}. | whisper
-田所> それ は 、 もっと 怒[おこ]られます=怒る 。 | That would get us into {もっと even more} trouble. | whisper
+くまだ> … 今夜[こんや] だけ 、 早[はや]く=早い 出[で]て=出る くれない=くれる か ね 。 | ...{くれない Could} (it) {出て leave} {早く early}, {だけ just} {今夜 tonight}, {か+ね I wonder}? | whisper
+田所> それ は 、 もっと 怒[おこ]られます=怒る 。 | {それ That} would get (us) {怒られます yelled at} {もっと even more}. | whisper
 * sound rimshot
 % 十秒[じゅうびょう] | Ten Seconds
 [tabletop close time=night] A stopwatch, close up.
@@ -213,9 +213,9 @@ kumada 290 sweat wear=apron face=-1
 [station mid time=night] Hoshino leans toward the front of the train.
 + lasttrainopen 240 200 130 back
 hoshiro 110 plain out,hold hold=stopwatch,r
-星野> 運転士[うんてんし] さん 。 出発[しゅっぱつ] の 時間[じかん] です 。 | {運転士+さん Driver}. It's {時間 time} to {出発 leave}.
+星野> 運転士[うんてんし] さん 。 出発[しゅっぱつ] の 時間[じかん] です 。 | {運転士+さん Driver}. (It) {です is} {時間 time} to {出発 depart}.
 * wait 1.2
-運転士> … すみません 。 人[ひと] を 、 待[ま]って=待つ います=いる 。 | ...I'm {すみません sorry}. I'm {待って+います waiting} for {人 somebody}. | off
+運転士> … すみません 。 人[ひと] を 、 待[ま]って=待つ います=いる 。 | ...{すみません Sorry}. (I) {待って+います am waiting} for {人 somebody}. | off
 * mark waiting
 hoshiro shock
 * wait .8
@@ -230,7 +230,7 @@ attendant 90 shock wear=uniform
 + lasttrainopen 170 158 100 back
 hoshiro 290 puzzled hold,down hold=stopwatch,l face=-1
 boss 160 sweat from=left by=run in=1.6
-森> ま 、 間[ま] に 合[あ]った=合う … ！ いつも 、 ありがとうございます ！ | I... I {間+に+合った made it}! {ありがとうございます Thank you}, {いつも as always}!
+森> ま 、 間[ま] に 合[あ]った=合う … ！ いつも 、 ありがとうございます ！ | (I) {ま m}-{間+に+合った made it}...! {ありがとうございます Thank you}, {いつも as always}!
 boss 170 happy by=walk in=.8 g=172 k=.8
 * wait .6
 * sound doors
@@ -243,21 +243,21 @@ kumada 284 sweat wear=apron face=-1
 attendant 54 sweat wear=uniform
 星野> … 十秒[じゅうびょう] 。 | ...{十秒 Ten seconds}.
 * wait 1
-星野> さっき の 人[ひと] は 、 毎晩[まいばん] 、 遅[おく]れて=遅れる 来[く]る ん です か 。 | That {人 man} {さっき just now}. Is he {遅れて late} {毎晩 every night}?
-田所> … だれ か が 、 毎晩[まいばん] 、 遅[おく]れて=遅れる 来[き]ます=来る 。 | ...{毎晩 Every night}, {だれ+か somebody} is.
+星野> さっき の 人[ひと] は 、 毎晩[まいばん] 、 遅[おく]れて=遅れる 来[く]る ん です か 。 | {来る Does} the {人 man} from {さっき just now} {来る come} {遅れて late} {毎晩 every night}?
+田所> … だれ か が 、 毎晩[まいばん] 、 遅[おく]れて=遅れる 来[き]ます=来る 。 | ...{だれ+か Somebody} {来ます comes} {遅れて late} {毎晩 every night}.
 * wait 1.2
-星野> 規則[きそく] で は 、 一分[いっぷん] より 短[みじか]い=短い 遅[おく]れ は 、 遅[おく]れ に 入[はい]りません=入る 。 「 定刻[ていこく] 」 で 、 合[あ]って=合う います=いる 。 | By the {規則 rules}, a {遅れ delay} {より+短い under} {一分 one minute} doesn't count as a delay. "{定刻 On time}" is {合って+います correct}.
+星野> 規則[きそく] で は 、 一分[いっぷん] より 短[みじか]い=短い 遅[おく]れ は 、 遅[おく]れ に 入[はい]りません=入る 。 「 定刻[ていこく] 」 で 、 合[あ]って=合う います=いる 。 | By the {規則 rules}, a {遅れ delay} {より+短い shorter than} {一分 one minute} {入りません doesn't count} as a {遅れ#2 delay}. "{定刻 On time}" {合って+います is correct}.
 attendant cry
 kumada happy
 * sound sparkle
 * wait .8
-星野> ただし 、 来月[らいげつ] 、 また 来[き]ます=来る 。 その とき まで に 、 理由[りゆう] を 教[おし]えて=教える ください 。 | {ただし However}, I'll be {また+来ます back} {来月 next month}. {その+とき+まで+に By then}, I'd like to know the {理由 reason}.
+星野> ただし 、 来月[らいげつ] 、 また 来[き]ます=来る 。 その とき まで に 、 理由[りゆう] を 教[おし]えて=教える ください 。 | {ただし However}, (I) {来ます will come} {また again} {来月 next month}. By {その+とき then}, {教えて+ください please tell} (me) the {理由 reason}.
 星野> … それ と 、 ココア を 、 もう 一杯[いっぱい] 。 | ...And {もう+一杯 one more} {ココア hot chocolate}.
 * sound rimshot
 [station mid time=night] Kumada and Tadokoro stand together on the empty platform.
 kumada 246 sad wear=apron face=-1
 attendant 92 sad wear=uniform
-くまだ> … あの 運転士[うんてんし] さん も 、 人[ひと] を 待[ま]って=待つ いた=いる ん だ ね 。 | ...So the {運転士+さん driver}'s been {待って+いた waiting} for {人 somebody}, {も too}.
+くまだ> … あの 運転士[うんてんし] さん も 、 人[ひと] を 待[ま]って=待つ いた=いる ん だ ね 。 | ...{あの That} {運転士+さん driver} {待って+いた was waiting} for {人 somebody}, {も too}.
 田所> 「 も 」 ？ | "{も Too}"?
 * wait 1.6
 [cab mid time=night] The driver is in the cab, holding the controls.
@@ -265,10 +265,10 @@ attendant 92 sad wear=uniform
 mei 170 plain wear=uniform hat=rail
 + console 170 204 100
 * wait 1
-運転士> … 言[い]っちゃった=言う 。 五年間[ごねんかん] 、 だれ に も 言[い]わなかった=言う のに 。 | ...I {言っちゃった said it}. {五年間 Five years}, and I'd {言わなかった never told} {だれ+に+も anybody}.
+運転士> … 言[い]っちゃった=言う 。 五年間[ごねんかん] 、 だれ に も 言[い]わなかった=言う のに 。 | ...{言っちゃった Said} (it). And (I) {言わなかった had told} {だれ+に+も nobody} for {五年間 five years}.
 * camera in to=mei zoom=1.6 in=2
 mei sad
-運転士> 言[い]ったら=言う 、 本当[ほんとう] に 待[ま]って=待つ いる みたい 。 | Now that I've {言ったら said it}, it {みたい feels like} I {本当+に really} am {待って+いる waiting}.
+運転士> 言[い]ったら=言う 、 本当[ほんとう] に 待[ま]って=待つ いる みたい 。 | {言ったら Now that} (it) {言ったら is said}, {みたい it seems} (I) {本当+に really} {待って+いる am waiting}.
 * wait 2
 &= next | 知[し]らない 人[ひと] の 誕生日[たんじょうび] | Somebody Else's Birthday
 [station wide time=night] A fox in a blue jacket stands on the platform with a cake box, looking around.

@@ -40,33 +40,33 @@
 + papercuphot 318 135 60
 kumada 274 plain wear=apron k=.92
 attendant 116 puzzled wear=uniform face=1
-田所> … お店[みせ] を 、 始[はじ]める ん です か 。 | ...Are you {始める opening} a {お店 shop}?
-くまだ> もう 、 十一年[じゅういちねん] やって=やる いる よ 。 | {やって+いる I've been running} one for {十一年 eleven years}.
+田所> … お店[みせ] を 、 始[はじ]める ん です か 。 | ...{です Are} (you) {始める opening} a {お店 shop}?
+くまだ> もう 、 十一年[じゅういちねん] やって=やる いる よ 。 | (I) {やって+いる have been running} (one) for {もう+十一年 eleven years already}.
 * sound rimshot
 * wait .8
 kumada sad
-くまだ> 田所[たどころ] さん 。 … 終電[しゅうでん] の 運転士[うんてんし] さん に 、 話[はなし] が ある ん だ 。 | {田所 Tadokoro}. ...There's {話+が+ある something I have to say} to the {運転士+さん#2 driver} of {終電 the last train}.
+くまだ> 田所[たどころ] さん 。 … 終電[しゅうでん] の 運転士[うんてんし] さん に 、 話[はなし] が ある ん だ 。 | {田所 Tadokoro}. ...(I) {ある have} {話 something to say} to {終電 the last train's} {運転士+さん#2 driver}.
 attendant shock
 * sound record-scratch
 * titles
-% あと 四分[よんぷん] | Four Minutes
+% あと 四分[よんぷん] | Four Minutes Left
 [station mid time=night] Tadokoro takes a step toward Kumada, looking worried.
 * clock 23:56
 * noise evening
 + stand 262 236 110
 kumada 284 plain wear=apron
 attendant 100 sweat wear=uniform
-田所> 止[と]まって=止まる いる 時間[じかん] は 、 一分[いっぷん] しか ありません=ある よ 。 | It {しか only} {止まって+いる stops} here for {一分 one minute}, you know.
+田所> 止[と]まって=止まる いる 時間[じかん] は 、 一分[いっぷん] しか ありません=ある よ 。 | The {時間 time} (it) {止まって+いる stops} is {しか only} {一分 one minute}.
 くまだ> 一分[いっぷん] と 、 十秒[じゅうびょう] 。 | {一分 One minute} and {十秒 ten seconds}.
 attendant shock
 * sound clock-tick
 * wait .8
-田所> … 運転士[うんてんし] の お名前[なまえ] なら 、 わかります=わかる 。 当番[とうばん] の 表[ひょう] に 、 書[か]いて=書く あります=ある から 。 | ...{わかります I can tell you} the {運転士 driver's} {お名前 name}. It's {書いて+あります written} on the {当番+の#2+表 duty list}.
-くまだ> 何[なん] と いう ん だ い ？ | {何 What} is it?
+田所> … 運転士[うんてんし] の お名前[なまえ] なら 、 わかります=わかる 。 当番[とうばん] の 表[ひょう] に 、 書[か]いて=書く あります=ある から 。 | ...The {運転士 driver's} {お名前 name}, (I) {わかります know}. (It) {書いて+あります is written} on the {当番+の#2+表 duty list}.
+くまだ> 何[なん] と いう ん だ い ？ | {何 What} {だ is} (it)?
 田所> なぎ さん です 。 | {なぎ Nagi}.
 * wait 1
 kumada shock
-くまだ> … 「 な 」 。 | ...{な な}.
+くまだ> … 「 な 」 。 | ..."{な Na}."
 * mark name
 [tabletop close time=night] The tag on the red umbrella, close up. Only な can still be read.
 + n3redtag 150 130 260
@@ -76,22 +76,22 @@ kumada shock
 kumada 274 shock wear=apron k=.92
 attendant 126 puzzled wear=uniform face=-1
 mimi 48 happy hold=guitar,both from=left by=walk in=1.6
-ミミ> こんばんは ！ 今[いま] 、 喫茶店[きっさてん] の 帰[かえ]り です 。 | {こんばんは Good evening}! I'm {帰り on my way home} from the {喫茶店 café}.
+ミミ> こんばんは ！ 今[いま] 、 喫茶店[きっさてん] の 帰[かえ]り です 。 | {こんばんは Good evening}! (I) {です am} {今 just now} on (my) {帰り way home} from the {喫茶店 café}.
 attendant plain
-田所> ギター の 音[おと] は 、 聞[き]こえません=聞こえる よ 。 | I {聞こえません can't hear} a {ギター guitar}, you know.
-ミミ> まだ 、 弾[ひ]いて=弾く いません=いる 。 | I {弾いて+いません haven't played} it {まだ yet}.
+田所> ギター の 音[おと] は 、 聞[き]こえません=聞こえる よ 。 | (I) {聞こえません can't hear} a {ギター guitar}.
+ミミ> まだ 、 弾[ひ]いて=弾く いません=いる 。 | (I) {弾いて+いません haven't played} (it) {まだ yet}.
 * sound rimshot
 * wait .8
 [station mid time=night] Kumada turns to Mimi with a serious look.
 kumada 250 plain wear=apron face=-1
 mimi 96 puzzled
-ミミ> … 何[なに] か 、 あった=ある ん です か 。 | ...Has {何+か#1 something} {あった happened}?
-くまだ> ミミ さん 。 あの 子守歌[こもりうた] が 、 必要[ひつよう] な ん だ 。 | {ミミ Mimi}. We {必要 need} {あの that} {子守歌 lullaby}.
+ミミ> … 何[なに] か 、 あった=ある ん です か 。 | ...Did {何+か#1 something} {あった happen}?
+くまだ> ミミ さん 。 あの 子守歌[こもりうた] が 、 必要[ひつよう] な ん だ 。 | {ミミ Mimi}. (We) {必要 need} {あの that} {子守歌 lullaby}.
 mimi shock
 * wait .6
-?> くまだ | 運転士[うんてんし] さん に 、 聞[き]こえる だろう か 。 | Do you think the {運転士+さん driver} would {聞こえる hear} it? | ミミ
-- right | 聞[き]こえます=聞こえる 。 わたし に 、 歌[うた]わせて=歌う ください 。 | The driver {聞こえます will hear} it. {ください Let} {わたし me} {歌わせて sing}.
-- near | 聞[き]こえます=聞こえる 。 わたし に 、 歌[うた]って=歌う ください 。 | The driver {聞こえます will hear} it. {ください Please} {歌って sing} for {わたし me}. | わたし が 歌[うた]う と 、 みんな 逃[に]げる よ 。 | When {わたし I} {歌う sing}, {みんな people} {逃げる run away}.
+?> くまだ | 運転士[うんてんし] さん に 、 聞[き]こえる だろう か 。 | {だろう+か I wonder} if the {運転士+さん driver} {聞こえる can hear} (it). | ミミ
+- right | 聞[き]こえます=聞こえる 。 わたし に 、 歌[うた]わせて=歌う ください 。 | (They) {聞こえます can hear} (it). {ください Please} {歌わせて let} {わたし me} {歌わせて sing}.
+- near | 聞[き]こえます=聞こえる 。 わたし に 、 歌[うた]って=歌う ください 。 | (They) {聞こえます can hear} (it). {ください Please} {歌って sing} for {わたし me}. | わたし が 歌[うた]う と 、 みんな 逃[に]げる よ 。 | {と When} {わたし I} {歌う sing}, {みんな everybody} {逃げる runs away}.
 * mark sing
 * wait .8
 mimi happy
@@ -100,26 +100,26 @@ kumada happy
 ?? ミミ は 、 何[なに] を したい=する と 言[い]いました=言う か 。 | 自分[じぶん] が 子守歌[こもりうた] を 歌[うた]いたい=歌う 。 | くまだ の 歌[うた] を 聞[き]きたい=聞く 。 | 喫茶店[きっさてん] へ 帰[かえ]りたい=帰る 。
 = sing | わたしに、歌わせてください: let me sing. Mimi's the one who wants to do it. | What did Mimi say they wanted to do?
 ^ 「 歌[うた]わせて ください 」 は 、 「 わたし が 歌[うた]いたい です 。 いい です か 」 と いう 意味[いみ] です 。
-% あと 三分[さんぷん] | Three Minutes
+% あと 三分[さんぷん] | Three Minutes Left
 [station wide time=night] The three of them stand in a row on the platform. Kumada is holding the blue present in both hands.
 * clock 23:57
 * noise evening
 kumada 250 sweat hold,hold wear=apron hold=n3present,both,50
 attendant 166 plain wear=uniform
 mimi 76 happy hold=guitar,both
-くまだ> … 何[なん] と 言[い]えば=言う いい か な 。 | ...{何 What} should I {言えば say}?
-ミミ> 「 こんばんは 」 で 、 いい と 思[おも]います=思う 。 | I think "{こんばんは good evening}" would do.
+くまだ> … 何[なん] と 言[い]えば=言う いい か な 。 | ...{何 What} {言えば+いい should} (I) {言えば+いい say}?
+ミミ> 「 こんばんは 」 で 、 いい と 思[おも]います=思う 。 | (I) {思います think} "{こんばんは good evening}" {いい is fine}.
 くまだ> 五年[ごねん] も 遅[おく]れて=遅れる 、 「 こんばんは 」 かい ？ | {五年 Five years} {遅れて late}, and "{こんばんは good evening}"?
 * wait .8
 田所> … あの 夜[よる] 、 何[なに] か あった=ある ん です か 。 | ...Did {何+か#1 something} {あった happen} {あの that} {夜 night}?
 * wait 1
 kumada sad
-くまだ> あの 人[ひと] は 、 つらそう だった=だ 。 わたし は 、 わかって=わかる いた=いる 。 でも 、 何[なに] も 聞[き]かなかった=聞く 。 | {あの+人 He} {つらそう+だった looked like he was having a hard time}. I {わかって+いた could see} it. {でも But} I {聞かなかった didn't ask}.
-くまだ> 「 話[はな]して=話す ごらん 」 と 、 言[い]えば=言う よかった=いい 。 | I should've said, "{話して+ごらん You can tell me}."
+くまだ> あの 人[ひと] は 、 つらそう だった=だ 。 わたし は 、 わかって=わかる いた=いる 。 でも 、 何[なに] も 聞[き]かなかった=聞く 。 | {あの+人 He} {つらそう+だった looked troubled}. {わたし I} {わかって+いた knew}. {でも But} (I) {聞かなかった asked} {何+も nothing}.
+くまだ> 「 話[はな]して=話す ごらん 」 と 、 言[い]えば=言う よかった=いい 。 | (I) {言えば+よかった should have said}, "{話して+ごらん Talk to me}."
 * mark regret
 * wait 1.2
 mimi sad
-ミミ> … 今日[きょう] は 、 聞[き]く ん です よ ね 。 | ...But {今日 today}, you're going to {聞く ask}.
+ミミ> … 今日[きょう] は 、 聞[き]く ん です よ ね 。 | ...{今日 Today}, (you) {聞く will ask}, {よ+ね right}?
 * wait .8
 kumada plain
 くまだ> うん 。 | {うん Yes}.
@@ -138,41 +138,41 @@ mimi 60 plain hold=guitar,both
 mei 170 shock wear=uniform hat=rail
 + n3console 170 204 100
 * wait 1
-運転士> … この 歌[うた] 。 | ...{この That} {歌 song}.
+運転士> … この 歌[うた] 。 | ...{この This} {歌 song}.
 * wait 1
-運転士> 続[つづ]き は 、 … ラ 、 ラ 、 ラ … 。 | {続き The rest} goes... la, la, la...
+運転士> 続[つづ]き は 、 … ラ 、 ラ 、 ラ … 。 | The {続き rest} is... {ラ la}, {ラ#2 la}, {ラ#3 la}...
 * sound lullaby-end
 * wait 1.6
 [station mid time=night] Kumada is standing right next to the front of the train. He has tears in his eyes.
 + lasttrainopen 90 200 130 back
 kumada 236 cry hold,hold wear=apron hold=n3present,both,60 face=-1
-くまだ> … 「 続[つづ]き は 、 子供[こども] が 知[し]って=知る いる 」 。 | ..."My {子供 kid} {知って+いる knows} {続き the rest}."
+くまだ> … 「 続[つづ]き は 、 子供[こども] が 知[し]って=知る いる 」 。 | ..."(My) {子供 child} {知って+いる knows} the {続き rest}."
 * wait 1.4
-くまだ> こんばんは 、 なぎ さん 。 … 停電[ていでん] の 夜[よる] の 、 お客[きゃく]さん だ ね ？ | {こんばんは Good evening}, {なぎ Nagi}. ...You were my {お客さん customer}, the {夜 night} of the {停電 power cut}, weren't you?
+くまだ> こんばんは 、 なぎ さん 。 … 停電[ていでん] の 夜[よる] の 、 お客[きゃく]さん だ ね ？ | {こんばんは Good evening}, {なぎ Nagi}. ...(You) {だ are} the {お客さん customer} from the {夜 night} of the {停電 power cut}, {ね right}?
 [cab mid time=night] Nagi holds the controls tightly.
 mei 170 cry wear=uniform hat=rail
 + n3console 170 204 100
-運転士> … はい 。 うそ を ついて=つく 、 すみません 。 | ...{はい Yes}. {すみません I'm sorry} {うそ+を+ついて I lied}.
+運転士> … はい 。 うそ を ついて=つく 、 すみません 。 | ...{はい Yes}. {すみません I'm sorry} (I) {うそ+を+ついて lied}.
 * wait 1
 [station close time=night] Kumada's face. He looks calm now.
 kumada C! plain wear=apron
-?> くまだ | 話[はな]して=話す ごらん 。 だれ を 、 待[ま]って=待つ いる ん だ い ？ | {話して+ごらん You can tell me}. {だれ Who} are you {待って+いる waiting} for? | 運転士 | phone
-- right | お父[とう]さん です 。 帰[かえ]る と 言[い]った=言う のに 、 帰[かえ]って=帰る こない=くる ん です 。 | My {お父さん dad}. He {言った said} he'd {帰る come home}, {のに but} he {帰って+こない hasn't}.
-- near | お父[とう]さん です 。 帰[かえ]る と 言[い]った=言う から 、 帰[かえ]って=帰る こない=くる ん です 。 | My {お父さん dad}. He {言った said} he'd {帰る come home}, {から so} he {帰って+こない hasn't}. | 「 から 」 ？ 帰[かえ]る と 言[い]った=言う から 、 待[ま]って=待つ いる ん だろう=だ 。 | "{から#1 So}"? He {言った said} he'd {帰る come home}, so you're {待って+いる waiting}. Isn't that it?
-- wrong | … だれ も 、 待[ま]って=待つ いません=いる 。 | ...{待って+いません I'm not waiting} for {だれ+も anybody}. | 五年[ごねん] も 、 毎晩[まいばん] 、 十秒[じゅうびょう] ずつ かい ？ | {十秒 Ten seconds} {毎晩 a night}, for {五年 five whole years}?
+?> くまだ | 話[はな]して=話す ごらん 。 だれ を 、 待[ま]って=待つ いる ん だ い ？ | {話して+ごらん Talk to me}. {だれ Who} {待って+いる are} (you) {待って+いる waiting for}? | 運転士 | phone
+- right | お父[とう]さん です 。 帰[かえ]る と 言[い]った=言う のに 、 帰[かえ]って=帰る こない=くる ん です 。 | (My) {お父さん dad}. (He) {言った said} he'd {帰る come home}, {のに but} he {帰って+こない hasn't}.
+- near | お父[とう]さん です 。 帰[かえ]る と 言[い]った=言う から 、 帰[かえ]って=帰る こない=くる ん です 。 | (My) {お父さん dad}. (He) {言った said} he'd {帰る come home}, {から so} he {帰って+こない hasn't}. | 「 から 」 ？ 帰[かえ]る と 言[い]った=言う から 、 待[ま]って=待つ いる ん だろう=だ 。 | "{から#1 So}"? (He) {言った said} he'd {帰る come home}, {から#2 so} (you) {待って+いる are waiting}, {だろう right}?
+- wrong | … だれ も 、 待[ま]って=待つ いません=いる 。 | ...(I) {待って+いません am not waiting} for {だれ+も anybody}. | 五年[ごねん] も 、 毎晩[まいばん] 、 十秒[じゅうびょう] ずつ かい ？ | For {五年 five years}, {十秒 ten seconds} {毎晩 every night}?
 &= before
 [cab mid time=night] The driver holds a paper cup in the dark cab.
 * noise none
 mei 170 cry hold,down wear=uniform hat=rail hold=papercuphot,l
 + console 170 204 100
 + n3dark 170 100 200
-box> 前回[ぜんかい] 。 停電[ていでん] の 夜[よる] 、 くまだ は 、 暗[くら]い 中[なか] で 、 運転士[うんてんし] に コーヒー を あげた=あげる 。 | {前回 Last time}: on the {夜 night} of the {停電 power cut}, {くまだ Kumada} {あげた gave} the {運転士 driver} a {コーヒー coffee} {暗い+中 in the dark}.
+box> 前回[ぜんかい] 。 停電[ていでん] の 夜[よる] 、 くまだ は 、 暗[くら]い 中[なか] で 、 運転士[うんてんし] に コーヒー を あげた=あげる 。 | {前回 Last time}. On the {夜 night} of the {停電 power cut}, {くまだ Kumada} {あげた gave} the {運転士 driver} a {コーヒー coffee} {暗い+中 in the dark}.
 [station wide time=night] Kumada stands at the drinks stand and looks at the second cup of coffee.
 * noise evening
 + stall 150 194 100
 + papercuphot 104 131 64
 kumada 176 sad wear=apron k=1.02
-box> 砂糖[さとう] が 二[ふた]つ 。 五年[ごねん] 、 待[ま]って=待つ いる 人[ひと] の コーヒー だった=だ 。 | {二つ Two} {砂糖 sugars}. It was the {コーヒー coffee} of {人 a man} he's been {待って+いる waiting for}, {五年 for five years}.
+box> 砂糖[さとう] が 二[ふた]つ 。 五年[ごねん] 、 待[ま]って=待つ いる 人[ひと] の コーヒー だった=だ 。 | {二つ Two} {砂糖 sugars}. (It) {だった was} the {コーヒー coffee} of the {人 person} (he) {待って+いる has been waiting for}, {五年 for five years}.
 * wait .6
 &= good | 帰[かえ]る と 言[い]った=言う のに | He Said He'd Come Home | 〜のに carries the ache: it should've been one way, and it isn't. から would just give a reason.
 ^ 「 ～のに 」 は 、 「 そう なる はず だった 。 でも 、 違[ちが]う 」 と いう 、 残念[ざんねん] な 気持[きも]ち を 伝[つた]えます 。
@@ -180,11 +180,11 @@ box> 砂糖[さとう] が 二[ふた]つ 。 五年[ごねん] 、 待[ま]っ�
 * clock 0:00
 + lasttrainopen 90 200 130 back
 kumada 236 cry cheek,down wear=apron face=-1
-くまだ> … その 人[ひと] は 、 コーヒー に 、 砂糖[さとう] を 二[ふた]つ 入[い]れる かい ？ | ...Does he take {二つ two} {砂糖 sugars} in his {コーヒー coffee}?
+くまだ> … その 人[ひと] は 、 コーヒー に 、 砂糖[さとう] を 二[ふた]つ 入[い]れる かい ？ | ...Does {その+人 he} {入れる put} {二つ two} {砂糖 sugars} in (his) {コーヒー coffee}?
 [cab mid time=night] Nagi is crying, and smiling.
 mei 170 cry wear=uniform hat=rail
 + console 170 204 100
-運転士> … はい 。 体[からだ] に 悪[わる]い って 、 何度[なんど] も 言[い]った=言う のに 。 | ...{はい Yes}. I {言った told} him {何度+も again and again} it was {体+に+悪い bad for him}.
+運転士> … はい 。 体[からだ] に 悪[わる]い って 、 何度[なんど] も 言[い]った=言う のに 。 | ...{はい Yes}. Even {のに though} (I) {言った said} {何度+も so many times}, "(It) is {悪い bad} for the {体 body}."
 * wait 1
 &= oops for=2 | だれ も 待[ま]って=待つ いない=いる | Waiting for Nobody | It's hard to say it out loud after five years. 帰ると言ったのに、帰ってこない would've let Kumada in. He waits, and it comes out anyway.
 ^ なぎ は 、 最初[さいしょ] は 本当[ほんとう] の こと を 言[い]えません でした 。 でも 、 くまだ は 、 急[いそ]がせないで 、 静[しず]か に 待[ま]ちました 。
@@ -193,12 +193,12 @@ mei 170 cry wear=uniform hat=rail
 + lasttrainopen 90 200 130 back
 kumada 236 plain wear=apron face=-1
 * wait 1.6
-くまだ> … わたし は 、 待[ま]つ の は 、 得意[とくい] だ よ 。 | ...I'm {得意 good} at {待つ waiting}.
+くまだ> … わたし は 、 待[ま]つ の は 、 得意[とくい] だ よ 。 | ...{わたし I} {だ am} {得意 good} at {待つ waiting}.
 * wait 1.2
 [cab mid time=night] Nagi puts one hand to one cheek.
 mei 170 cry cheek,down wear=uniform hat=rail
 + console 170 204 100
-運転士> … お父[とう]さん です 。 帰[かえ]る と 言[い]った=言う のに … 。 | ...My {お父さん dad}. He {言った said} he'd {帰る come home}...
+運転士> … お父[とう]さん です 。 帰[かえ]る と 言[い]った=言う のに … 。 | ...(My) {お父さん dad}. {のに But} (he) {言った said} he'd {帰る come home}...
 * wait 1
 &= always
 % 十秒[じゅうびょう] | Ten Seconds
@@ -210,28 +210,28 @@ kumada 286 cry wear=apron face=-1
 attendant 196 shock wear=uniform face=-1
 mimi 60 cry hold=guitar,both
 * sound clock-tick
-くまだ> なぎ さん 。 わたし も 、 その 人[ひと] を 、 待[ま]って=待つ いる ん だ よ 。 | {なぎ Nagi}. {その+人 He}'s the one {わたし I'm} {待って+いる waiting} for, {も#1 too}.
+くまだ> なぎ さん 。 わたし も 、 その 人[ひと] を 、 待[ま]って=待つ いる ん だ よ 。 | {なぎ Nagi}. {わたし I} {待って+いる am waiting for} {その+人 him}, {も#1 too}.
 * mark same
 運転士> … え ？ | ...{え What}? | off
-くまだ> 五年前[ごねんまえ] 、 わたし の 店[みせ] で 、 コーヒー を 飲[の]んで=飲む 、 「 終電[しゅうでん] まで に 戻[もど]る 」 と 言[い]った=言う 。 | {五年前 Five years ago}, he {飲んで had} a {コーヒー coffee} at {わたし my} {店 stand}, and {言った told me} he'd {戻る be back} for {終電 the last train}.
-運転士> … メッセージ も 、 同[おな]じ です 。 「 終電[しゅうでん] で 帰[かえ]る よ 」 って 。 | ...His {メッセージ message} said {同じ the same}. "I'll {帰る be home} on {終電 the last train}." | off
+くまだ> 五年前[ごねんまえ] 、 わたし の 店[みせ] で 、 コーヒー を 飲[の]んで=飲む 、 「 終電[しゅうでん] まで に 戻[もど]る 」 と 言[い]った=言う 。 | {五年前 Five years ago}, (he) {飲んで drank} a {コーヒー coffee} at {わたし my} {店 stand} and {言った said}, "(I) {戻る will be back} {まで+に by} {終電 the last train}."
+運転士> … メッセージ も 、 同[おな]じ です 。 「 終電[しゅうでん] で 帰[かえ]る よ 」 って 。 | ...(His) {メッセージ message} {です is} {同じ the same}, {も too}. "(I) {帰る will be home} on {終電 the last train}." | off
 * sound clock-tick
 * wait 1.6
 [station mid time=night] Tadokoro looks at the stopwatch, and then puts it behind their back.
 + lasttrainopen 90 200 130 back
 attendant 230 sweat hold,down wear=uniform hold=stopwatch,l face=-1
 * sound clock-tick
-くまだ> … 田所[たどころ] さん 。 時間[じかん] は ？ | ...{田所 Tadokoro}. What's the {時間 time}? | off
+くまだ> … 田所[たどころ] さん 。 時間[じかん] は ？ | ...{田所 Tadokoro}. The {時間 time}? | off
 * wait .8
 attendant plain down,back hold=none
-田所> … 時計[とけい] は 、 見[み]えません=見える 。 | ...I {見えません can't see} a {時計 clock}.
+田所> … 時計[とけい] は 、 見[み]えません=見える 。 | ...(I) {見えません can't see} the {時計 clock}.
 * sound rimshot
 * wait 1
 [cab mid time=night] A brown, furry hand reaches in from the side with the blue present. Nagi stares at it.
 mei 200 shock wear=uniform hat=rail
 + console 170 204 100
 + n3pawpresent 78 128 110
-くまだ> 誕生日[たんじょうび] に 、 渡[わた]せなくて=渡す 、 ごめん ね 。 お父[とう]さん から だ よ 。 | {ごめん I'm sorry} I {渡せなくて couldn't give} you this on your {誕生日 birthday}. It's {から from} your {お父さん dad}. | off
+くまだ> 誕生日[たんじょうび] に 、 渡[わた]せなくて=渡す 、 ごめん ね 。 お父[とう]さん から だ よ 。 | {ごめん+ね Sorry} for {渡せなくて not giving} (it) on (your) {誕生日 birthday}. {から From} {お父さん Dad}. | off
 * wait 1.6
 [tabletop close time=night] The blue paper is open. In the box there's a pair of white gloves and a card that says 合格おめでとう, "Congratulations on passing".
 * sound paper
@@ -239,14 +239,14 @@ mei 200 shock wear=uniform hat=rail
 * mark gloves
 * wait 1.4
 運転士> … 運転士[うんてんし] の 手袋[てぶくろ] 。 | ...{運転士 Driver's} {手袋 gloves}. | off
-運転士> お父[とう]さん 、 知[し]って=知る いた=いる ん だ 。 わたし が 、 試験[しけん] に 合格[ごうかく] した=する こと 。 | {お父さん Dad} {知って+いた knew}. He knew {わたし I'd} {合格+した passed} the {試験 exam}. | off
+運転士> お父[とう]さん 、 知[し]って=知る いた=いる ん だ 。 わたし が 、 試験[しけん] に 合格[ごうかく] した=する こと 。 | {お父さん Dad} {知って+いた knew}. That {わたし I} {合格+した passed} the {試験 exam}. | off
 * wait 1.6
 [cab mid time=night] Nagi holds up both hands, in the white gloves.
 mei 170 cry wave,wave wear=uniform hat=rail gloves=1
 + console 170 204 100
 * wait 1
 mei happy wave,wave gloves=1
-運転士> … ぴったり 。 | ...{ぴったり They fit}.
+運転士> … ぴったり 。 | ...{ぴったり A perfect fit}.
 * sound sparkle
 * wait 1.4
 [station wide time=night] Kumada, Mimi and Tadokoro are all crying. Tadokoro has turned away from them.
@@ -254,15 +254,15 @@ mei happy wave,wave gloves=1
 kumada 286 cry wear=apron face=-1
 mimi 60 cry hold=guitar,both
 attendant 200 cry wear=uniform back=1
-ミミ> 田所[たどころ] さん 、 泣[な]いて=泣く います=いる ？ | {田所 Tadokoro}, {泣いて+います are you crying}?
-田所> … 何[なに] も 、 見[み]えません=見える 。 | ...I {見えません can't see} {何+も anything}.
+ミミ> 田所[たどころ] さん 、 泣[な]いて=泣く います=いる ？ | {田所 Tadokoro}, {泣いて+います are} (you) {泣いて+います crying}?
+田所> … 何[なに] も 、 見[み]えません=見える 。 | ...(I) {見えません can't see} {何+も anything}.
 * sound rimshot
 * wait 1
-運転士> くまだ さん ！ 手[て] を 貸[か]して=貸す ください ！ お父[とう]さん を 、 探[さが]したい=探す ん です ！ | {くまだ Kumada}! {ください Please} {手+を#1+貸して help me}! {探したい I want to find} my {お父さん dad}! | off
+運転士> くまだ さん ！ 手[て] を 貸[か]して=貸す ください ！ お父[とう]さん を 、 探[さが]したい=探す ん です ！ | {くまだ Kumada}! {ください Please} {手+を#1+貸して lend a hand}! (I) {探したい want to find} (my) {お父さん dad}! | off
 * wait .8
-ミミ> わたし も 、 手伝[てつだ]います=手伝う ！ | {わたし I'll} {手伝います help}, {も too}!
+ミミ> わたし も 、 手伝[てつだ]います=手伝う ！ | {わたし I} {手伝います will help}, {も too}!
 kumada happy
-くまだ> もちろん 。 … いってらっしゃい 、 なぎ さん 。 | {もちろん Of course}. ...Off you go, {なぎ Nagi}.
+くまだ> もちろん 。 … いってらっしゃい 、 なぎ さん 。 | {もちろん Of course}. ...{いってらっしゃい Off you go}, {なぎ Nagi}.
 * sound doors
 * sound leave
 [tabletop close time=night] The lid of the box, upside down. There's an old sticker on it: かわせみ台駅前 手袋の店, "The Glove Shop, Kawasemidai Station".
@@ -270,16 +270,16 @@ kumada happy
 * noise evening
 + n3boxlid 170 106 190
 * wait 1
-くまだ> 手袋[てぶくろ] の 店[みせ] 。 … かわせみ台[だい] 。 となり の 駅[えき] だ 。 | A {手袋 glove} {店 shop}. ...{かわせみ台 Kawasemidai}. That's the {となり next} {駅 station}. | off
+くまだ> 手袋[てぶくろ] の 店[みせ] 。 … かわせみ台[だい] 。 となり の 駅[えき] だ 。 | A {手袋 glove} {店 shop}. ...{かわせみ台 Kawasemidai}. (That) {だ is} the {となり next} {駅 station}. | off
 * mark shop
 * wait 1.6
 [station mid time=night] Tadokoro has the station log in one hand and a pen in the other, and doesn't write.
 attendant 170 sad hold,hold wear=uniform hold=n3logbook,l,48;pen,r,50
 * wait 1
-田所> … 今夜[こんや] は 、 三分[さんぷん] 四十秒[よんじゅうびょう] 。 | ...{今夜 Tonight}, it was {三分 three minutes} and {四十秒 forty seconds}.
+田所> … 今夜[こんや] は 、 三分[さんぷん] 四十秒[よんじゅうびょう] 。 | ...{今夜 Tonight}, {三分 three minutes} and {四十秒 forty seconds}.
 * camera in to=attendant zoom=1.5 in=1
 * wait 1.2
-田所> 「 定刻[ていこく] 」 と は 、 もう 、 書[か]けない=書く 。 | I {書けない can't write} "{定刻 on time}" anymore.
+田所> 「 定刻[ていこく] 」 と は 、 もう 、 書[か]けない=書く 。 | (I) {書けない can't write} "{定刻 on time}" {もう anymore}.
 * wait 2
 &= next | 日誌[にっし] に 書[か]いて ある=ある こと | What the Log Says
 [station wide time=night] Hoshino, an owl in a green jacket, holds out one hand. Tadokoro hugs the station log and doesn't let go.
@@ -288,7 +288,7 @@ attendant 170 sad hold,hold wear=uniform hold=n3logbook,l,48;pen,r,50
 hoshiro 104 plain out,down
 attendant 240 sweat hold,hold wear=uniform hold=n3logbook,both,48 face=-1
 * wait .8
-田所> … 今回[こんかい] は 、 全部[ぜんぶ] 、 本当[ほんとう] の こと を 書[か]きました=書く 。 | ...{今回 This time}, {書きました I've written} the {全部 whole} {本当 truth}.
+田所> … 今回[こんかい] は 、 全部[ぜんぶ] 、 本当[ほんとう] の こと を 書[か]きました=書く 。 | ...{今回 This time}, (I) {書きました wrote} the {全部 whole} {本当+の+こと truth}.
 ? くまだ は 、 五年前[ごねんまえ] の 夜[よる] の こと で 、 何[なに] を 後悔[こうかい] して=する います=いる か 。 | 「 話[はな]して ごらん 」 と 言[い]わなかった=言う こと 。 | コーヒー を 売[う]った=売る こと 。 | プレゼント を 開[あ]けた=開ける こと 。
 = regret | 言えばよかった: he should've said it. He could see the man was having a hard time, and he didn't ask. | What does Kumada regret about that night?
 ^ 「 言[い]えば よかった 」 は 、 「 言[い]わなかった こと を 、 残念[ざんねん] に 思[おも]う 」 と いう 意味[いみ] です 。

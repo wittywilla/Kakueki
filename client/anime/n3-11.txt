@@ -33,15 +33,15 @@
 attendant 200 plain wear=uniform face=-1
 fumi 96 angry from=left by=walk in=1.4
 * sound thump
-水野> ちょっと ！ 駅[えき] の 人[ひと] ！ | You there! {駅 Station} {人 person}!
+水野> ちょっと ！ 駅[えき] の 人[ひと] ！ | {ちょっと Hey}! {駅 Station} {人 person}!
 attendant shock
 attendant 262 shock by=walk in=.5
 * wait .4
 田所> は 、 はい ！ | Y-{はい yes}!
-水野> 毎晩[まいばん] 、 毎晩[まいばん] 、 何[なに] を して=する いる の よ ！ | {毎晩#1 Every night}, {毎晩#2 every single night}! {何 What} are you people doing?
+水野> 毎晩[まいばん] 、 毎晩[まいばん] 、 何[なに] を して=する いる の よ ！ | {毎晩#1 Every night}, {毎晩#2 every night}! {何 What} {して+いる are} (you) {して+いる doing}?!
 * sound record-scratch
 * titles
-% あと 四分[よんぷん] | Four Minutes
+% あと 四分[よんぷん] | Four Minutes Left
 [station wide time=night] Mizuno raises one hand at Tadokoro. Kumada, the bear, ducks down behind the counter until only his eyes show.
 * clock 23:56
 * noise evening
@@ -49,22 +49,22 @@ attendant 262 shock by=walk in=.5
 kumada 274 sweat wear=apron g=266 k=.92
 attendant 124 sweat wear=uniform face=-1
 fumi 42 angry up,down
-水野> 家[いえ] は 、 線路[せんろ] の すぐ となり 。 四十年[よんじゅうねん] も 住[す]んで=住む いる の 。 | I live {すぐ+となり right next to} the {線路 tracks}. {住んで+いる I've lived} there for {四十年 forty years}.
-田所> … 電車[でんしゃ] の 音[おと] が 、 うるさい です か 。 | ...Is the {電車 train} {うるさい too loud} for you?
+水野> 家[いえ] は 、 線路[せんろ] の すぐ となり 。 四十年[よんじゅうねん] も 住[す]んで=住む いる の 。 | (My) {家 house} is {すぐ+となり right next to} the {線路 tracks}. (I) {住んで+いる have lived} there {四十年 forty years}.
+田所> … 電車[でんしゃ] の 音[おと] が 、 うるさい です か 。 | ...{です Is} the {音 sound} of the {電車 trains} {うるさい too loud}?
 fumi puzzled
-水野> 電車[でんしゃ] ？ 音楽[おんがく] みたい な もの よ 。 | The {電車 train}? That's {音楽 music} to me.
+水野> 電車[でんしゃ] ？ 音楽[おんがく] みたい な もの よ 。 | The {電車 trains}? (They) are {みたい like} {音楽 music}.
 * sound rimshot
 * wait .6
-くまだ> わたし の 声[こえ] が 、 大[おお]きい か ね 。 | Is {わたし my} {声 voice} {大きい too loud}, maybe? | off
+くまだ> わたし の 声[こえ] が 、 大[おお]きい か ね 。 | (Is) {わたし my} {声 voice} {大きい loud}, {か+ね maybe}? | off
 水野> だれ か 、 何[なに] か 言[い]った=言う ？ | Did {だれ+か#1 somebody} {言った say} {何+か#2 something}?
 kumada sad
-くまだ> … 小[ちい]さい みたい だ 。 | ...{小さい Not loud enough}, {みたい it seems}.
+くまだ> … 小[ちい]さい みたい だ 。 | ...(It) {みたい+だ seems} {小さい quiet}.
 * wait .6
-田所> では 、 ホーム の 音[おと] が … ？ | {では Then} it's the {音 noise} from the {ホーム platform}?
+田所> では 、 ホーム の 音[おと] が … ？ | {では Then} the {音 noise} on the {ホーム platform}...?
 fumi plain
-水野> ギター の 歌[うた] は 、 好[す]き だった=だ わ 。 | I {好き+だった liked} the {歌 songs} with the {ギター guitar}.
-田所> … わたし は 、 何[なに] も 聞[き]いて=聞く いません=いる 。 | ...{わたし I} {何+も never} {聞いて+いません heard} any songs.
-水野> 何[なに] も 聞[き]かない=聞く 人[ひと] ね 、 あなた は ！ | You {何+も never} {聞かない hear} anything, do {あなた you}!
+水野> ギター の 歌[うた] は 、 好[す]き だった=だ わ 。 | (I) {好き+だった liked} the {ギター guitar} {歌 songs}.
+田所> … わたし は 、 何[なに] も 聞[き]いて=聞く いません=いる 。 | ...{わたし I} {聞いて+いません haven't heard} {何+も anything}.
+水野> 何[なに] も 聞[き]かない=聞く 人[ひと] ね 、 あなた は ！ | {あなた You} are a {人 person} who {聞かない hears} {何+も nothing}!
 * sound sad-sting
 attendant sad
 * wait .8
@@ -72,23 +72,23 @@ attendant sad
 fumi 92 angry
 attendant 250 sweat wear=uniform face=-1
 * sound wood-tap
-?> 田所 | 何[なに] が あった=ある の か 、 教[おし]えて=教える ください 。 | {ください Please} {教えて tell me} {何 what}'s been {あった happening}. | 水野
-- right | 毎晩[まいばん] 、 十二時[じゅうにじ] に 起[お]こされる=起こす の 。 | {毎晩 Every night}, I {起こされる get woken up} {十二時 at twelve}.
-- near | 毎晩[まいばん] 、 十二時[じゅうにじ] に 起[お]こす の 。 | {毎晩 Every night}, I {起こす wake somebody up} {十二時 at twelve}. | … だれ を です か 。 ご家族[かぞく] です か 。 | ...{だれ Who}? {ご家族 Somebody in your family}?
+?> 田所 | 何[なに] が あった=ある の か 、 教[おし]えて=教える ください 。 | {ください Please} {教えて tell} (me) {何 what} {あった happened}. | 水野
+- right | 毎晩[まいばん] 、 十二時[じゅうにじ] に 起[お]こされる=起こす の 。 | {毎晩 Every night}, (I) {起こされる get woken up} at {十二時 twelve}.
+- near | 毎晩[まいばん] 、 十二時[じゅうにじ] に 起[お]こす の 。 | {毎晩 Every night}, (I) {起こす wake} (somebody) {起こす up} at {十二時 twelve}. | … だれ を です か 。 ご家族[かぞく] です か 。 | ...{だれ Who}? Your {ご家族 family}?
 * mark woken
 * wait 1
 fumi plain
-水野> あの 電車[でんしゃ] が 、 十秒[じゅうびょう] 、 長[なが]く=長い 止[と]まる でしょう=だ 。 | {あの That} {電車 train} of yours. It {止まる stops} for {長く+十秒 ten extra seconds}.
+水野> あの 電車[でんしゃ] が 、 十秒[じゅうびょう] 、 長[なが]く=長い 止[と]まる でしょう=だ 。 | {あの That} {電車 train} {止まる stops} {十秒 ten seconds} {長く longer}, {でしょう right}?
 attendant shock
 * sound clock-tick
 * wait .8
-水野> ドア が 閉[し]まって=閉まる 、 行[い]く 。 それ で 寝[ね]られる=寝る の 。 でも 、 閉[し]まらない=閉まる 。 一[いち] 、 二[に] 、 三[さん] … 。 | The {ドア doors} {閉まって close}, it {行く goes}, and then {寝られる I can sleep}. {でも But} they {閉まらない don't close}. {一 One}, {二 two}, {三 three}...
-水野> 数[かぞ]えて=数える いたら=いる 、 目[め] が 覚[さ]める わ よ ！ | {数えて+いたら Once you start counting}, {目+が+覚める you're wide awake}!
+水野> ドア が 閉[し]まって=閉まる 、 行[い]く 。 それ で 寝[ね]られる=寝る の 。 でも 、 閉[し]まらない=閉まる 。 一[いち] 、 二[に] 、 三[さん] … 。 | The {ドア doors} {閉まって close}, and off (it) {行く goes}. {それ+で Then} (I) {寝られる can sleep}. {でも But} {閉まらない still open}. {一 One}, {二 two}, {三 three}...
+水野> 数[かぞ]えて=数える いたら=いる 、 目[め] が 覚[さ]める わ よ ！ | {数えて+いたら Counting}, (I) {目+が+覚める wake right up}!
 * sound rimshot
 ?? 水野[みずの] は 、 どうして 怒[おこ]って=怒る います=いる か 。 | 毎晩[まいばん] 、 十二時[じゅうにじ] に 目[め] が 覚[さ]める から です 。 | 電車[でんしゃ] に 乗[の]れない=乗る から です 。 | 田所[たどころ] に 起[お]こされた=起こす から です 。
 = woken | 起こされる: she gets woken up. The ten seconds keep her counting. | Why is Mizuno angry?
 ^ 「 起[お]こされる 」 は 、 自分[じぶん] は 寝[ね]て いたい のに 、 何[なに] か の せい で 目[め] が 覚[さ]める とき に 使[つか]います 。
-% あと 三分[さんぷん] | Three Minutes
+% あと 三分[さんぷん] | Three Minutes Left
 [station mid time=night] Kumada puts a paper cup on the counter in front of Mizuno.
 * clock 23:57
 * noise evening
@@ -96,10 +96,10 @@ attendant shock
 + papercuphot 222 172 110
 kumada 290 happy wear=apron
 fumi 84 angry
-水野> 何[なに] よ 、 これ 。 | {何 What}'s {これ this}?
-くまだ> ホットミルク 。 大[おお]きい 声[こえ] を 出[だ]した=出す 後[あと] は 、 のど に いい よ 。 | {ホットミルク Hot milk}. {いい Good} for your {のど throat}, {後 after} all that {大きい+声+を+出した shouting}.
-水野> わたし は 、 怒[おこ]り に 来[き]た=来る の よ ！ | I {来た came} here to be {怒り ANGRY}!
-くまだ> うん 。 飲[の]みながら=飲む で いい よ 。 | {うん Mm-hmm}. You can be angry {飲みながら while you drink it}.
+水野> 何[なに] よ 、 これ 。 | {何 What} is {これ this}?
+くまだ> ホットミルク 。 大[おお]きい 声[こえ] を 出[だ]した=出す 後[あと] は 、 のど に いい よ 。 | {ホットミルク Hot milk}. (It) is {いい good} for the {のど throat} {後 after} {大きい+声+を+出した shouting}.
+水野> わたし は 、 怒[おこ]り に 来[き]た=来る の よ ！ | {わたし I} {来た came} here to be {怒り ANGRY}!
+くまだ> うん 。 飲[の]みながら=飲む で いい よ 。 | {うん Mm-hmm}. {飲みながら While you drink} {いい is fine}.
 * wait .8
 [station wide time=night] Mizuno sits on the bench, drinking hot milk. Kumada and Tadokoro stand nearby.
 + bench 120 166 130 back
@@ -109,41 +109,41 @@ kumada 296 happy wear=apron face=-1
 * sound slurp
 * wait .8
 fumi sad
-水野> … 何[なに] か 言[い]って=言う 、 返事[へんじ] が ある の は 、 久[ひさ]しぶり ね 。 | ...{久しぶり It's been a while} since I {言って said} {何+か something} and somebody {返事 answered}.
+水野> … 何[なに] か 言[い]って=言う 、 返事[へんじ] が ある の は 、 久[ひさ]しぶり ね 。 | ...{久しぶり It has been a while} since (I) {言って said} {何+か something} and {ある got} an {返事 answer}.
 * wait 1.2
 attendant sad
-くまだ> … いつから だ い ？ | ...{いつから How long} has it been?
-水野> 三月[さんがつ] 。 となり の 家[いえ] が 引[ひ]っ越[こ]して=引っ越す から 。 | Since {三月 March}. That's when the people {となり next door} {引っ越して moved away}.
-くまだ> そう か 。 長[なが]い ね 。 | {そう+か I see}. {長い+ね That's a long time}.
+くまだ> … いつから だ い ？ | ...Since {いつから when}?
+水野> 三月[さんがつ] 。 となり の 家[いえ] が 引[ひ]っ越[こ]して=引っ越す から 。 | {三月 March}. {から Because} the {家 house} {となり next door} {引っ越して moved away}.
+くまだ> そう か 。 長[なが]い ね 。 | {そう+か I see}. (That) is {長い long}.
 fumi plain
 * wait 1
-田所> … あの 。 手紙[てがみ] を 出[だ]した=出す の は 、 水野[みずの] さん です か 。 | ...Um. Were you the one who {出した sent} the {手紙 letter}?
-水野> 二十三通[にじゅうさんつう] ね 。 | {二十三通 Twenty-three of them}, yes.
+田所> … あの 。 手紙[てがみ] を 出[だ]した=出す の は 、 水野[みずの] さん です か 。 | ...{あの Um}. {です Are} (you), {水野 Ms. Mizuno}, the one who {出した sent} the {手紙 letter}?
+水野> 二十三通[にじゅうさんつう] ね 。 | {二十三通 Twenty-three letters}.
 attendant shock
 * sound rimshot
 * wait .6
-水野> 最初[さいしょ] の 三通[さんつう] は 、 ていねい に 書[か]いた=書く の よ 。 最後[さいご] は 、 もう 一行[いちぎょう] だけ 。 | I {書いた wrote} the {最初 first} {三通 three} {ていねい very politely}. {最後 By the end}, they were {一行 one line} long.
-水野> 先週[せんしゅう] 、 やっと 一通[いっつう] 、 読[よ]んで=読む もらえた=もらう みたい 。 | {みたい It seems} somebody {やっと finally} {読んで read} {一通 one} {先週 last week}.
+水野> 最初[さいしょ] の 三通[さんつう] は 、 ていねい に 書[か]いた=書く の よ 。 最後[さいご] は 、 もう 一行[いちぎょう] だけ 。 | The {最初 first} {三通 three}, (I) {書いた wrote} {ていねい politely}. The {最後 last ones} were {もう+だけ just} {一行 one line}.
+水野> 先週[せんしゅう] 、 やっと 一通[いっつう] 、 読[よ]んで=読む もらえた=もらう みたい 。 | {先週 Last week}, (they) {やっと finally} {読んで read} {一通 one}, {みたい it seems}.
 * mark letters
 * wait 1
 [station mid time=night] Mizuno looks up. She's holding the paper cup. Kumada leans in to listen.
 fumi 100 plain hold,down hold=papercuphot,l
 kumada 250 puzzled wear=apron face=-1
-?> くまだ | それ で 、 終電[しゅうでん] に どう して=する ほしい ん だ い ？ | So {どう what} {して+ほしい would you like} {終電 the last train} to do? | 水野
-- right | 遅[おく]れて=遅れる も いい から 、 ちゃんと 待[ま]って=待つ あげて=あげる ほしい の 。 | It can be {遅れて late}. {ほしい I want} it to {待って+あげて wait for them} {ちゃんと properly}.
-- near | 遅[おく]れて=遅れる も いい から 、 ちゃんと 待[ま]って=待つ あげたい=あげる の 。 | It can be {遅れて late}. {待って+あげたい I want to wait for them} {ちゃんと properly}. | おや 。 あなた が 、 待[ま]つ の かい ？ | {おや Oh}? {あなた You're} going to do the {待つ waiting}?
-- wrong | 時間[じかん] どおり に 、 出[で]て=出る ほしい だけ 。 | I {だけ just} {ほしい want} it to {出て leave} {時間+どおり on time}. | … それ なら 、 どうして 困[こま]った=困る 顔[かお] を して=する いる ん だ い ？ | ...Then why do you look so troubled?
+?> くまだ | それ で 、 終電[しゅうでん] に どう して=する ほしい ん だ い ？ | {それ+で So} {どう what} do (you) {ほしい want} {終電 the last train} {して to do}? | 水野
+- right | 遅[おく]れて=遅れる も いい から 、 ちゃんと 待[ま]って=待つ あげて=あげる ほしい の 。 | {遅れて Late} is {いい fine}, {から so} (I) {ほしい want} (it) to {待って+あげて wait for them} {ちゃんと properly}.
+- near | 遅[おく]れて=遅れる も いい から 、 ちゃんと 待[ま]って=待つ あげたい=あげる の 。 | {遅れて Late} is {いい fine}, {から so} (I) {待って+あげたい want to wait for them} {ちゃんと properly}. | おや 。 あなた が 、 待[ま]つ の かい ？ | {おや Oh}? {あなた YOU} are going to {待つ wait}?
+- wrong | 時間[じかん] どおり に 、 出[で]て=出る ほしい だけ 。 | (I) {だけ just} {ほしい want} (it) to {出て leave} {時間+どおり on time}. | … それ なら 、 どうして 困[こま]った=困る 顔[かお] を して=する いる ん だ い ？ | ...{それ+なら Then} {どうして why} {して+いる do} (you) {して+いる have} such a {困った troubled} {顔 face}?
 &= before
 [station wide time=night] Kumada and Tadokoro hold up paper cups on the platform. They look happy.
 kumada 236 happy hold,down wear=apron hold=papercuphot,l face=-1
 attendant 104 happy down,hold wear=uniform hold=papercuphot,r
-box> 前回[ぜんかい] 。 知[し]らない=知る 人[ひと] の 誕生日[たんじょうび] を お祝[いわ]い した=する 。 | {前回 Last time}: we {お祝い+した celebrated} a {知らない+人 stranger's} {誕生日 birthday}.
+box> 前回[ぜんかい] 。 知[し]らない=知る 人[ひと] の 誕生日[たんじょうび] を お祝[いわ]い した=する 。 | {前回 Last time}. (They) {お祝い+した celebrated} a {知らない+人 stranger's} {誕生日 birthday}.
 [cab mid time=night] The driver is in the cab. A slice of cake is next to the controls.
 * noise train
 mei 170 cry wear=uniform hat=rail
 + console 170 204 100
 + n3cakeslice 272 172 60
-box> それ は 、 運転士[うんてんし] の 誕生日[たんじょうび] だった=だ 。 だれ も 、 知[し]らなかった=知る 。 | It was the {運転士 driver's} {誕生日 birthday}. {だれ+も Nobody} {知らなかった knew}.
+box> それ は 、 運転士[うんてんし] の 誕生日[たんじょうび] だった=だ 。 だれ も 、 知[し]らなかった=知る 。 | (It) {だった was} the {運転士 driver's} {誕生日 birthday}. {だれ+も Nobody} {知らなかった knew}.
 * wait .6
 &= good | 待[ま]って=待つ あげて=あげる ほしい | Wait for Them | 〜てあげてほしい: you want one person to do something kind for another. It was never about her own sleep.
 ^ 「 待[ま]って あげて ほしい 」 は 、 「 わたし の ため で は なく 、 あの 人[ひと] の ため に 、 待[ま]って ください 」 と いう 気持[きも]ち です 。
@@ -151,12 +151,12 @@ box> それ は 、 運転士[うんてんし] の 誕生日[たんじょうび]
 * clock 23:58
 fumi 100 sad
 kumada 250 shock wear=apron face=-1
-水野> 十秒[じゅうびょう] なんて 、 中途半端[ちゅうとはんぱ] な の よ 。 | {十秒 Ten seconds} is {中途半端 neither one thing nor the other}.
-水野> 人[ひと] を 待[ま]つ なら 、 ちゃんと 待[ま]ちなさい=待つ 。 | {なら If} you're going to {待つ wait} for {人 somebody}, then {待ちなさい WAIT} for them.
+水野> 十秒[じゅうびょう] なんて 、 中途半端[ちゅうとはんぱ] な の よ 。 | {十秒 Ten seconds} {なんて of all things} is {中途半端 neither here nor there}.
+水野> 人[ひと] を 待[ま]つ なら 、 ちゃんと 待[ま]ちなさい=待つ 。 | {なら If} (you) {待つ wait} for {人 somebody}, {待ちなさい wait} {ちゃんと PROPERLY}.
 * wait 1
-くまだ> … 五年[ごねん] くらい ？ | ...For {くらい about} {五年 five years}?
+くまだ> … 五年[ごねん] くらい ？ | ...{くらい About} {五年 five years}?
 fumi puzzled
-水野> それ は 、 長[なが]すぎる=長い わ 。 | No, that's {長すぎる too long}.
+水野> それ は 、 長[なが]すぎる=長い わ 。 | {それ That} is {長すぎる too long}.
 * sound rimshot
 kumada sad
 &= oops for=2 | 時間[じかん] どおり に | Right on Time | She said what an angry neighbor is supposed to say. 待ってあげてほしい was what she'd come all this way to shout.
@@ -165,17 +165,17 @@ kumada sad
 * clock 23:58
 fumi 96 sweat
 attendant 236 sad wear=uniform pose=bow face=-1
-田所> わかりました=わかる ！ 今夜[こんや] から 、 十秒[じゅうびょう] 、 なくします=なくす ！ | {わかりました Understood}! Starting {今夜 tonight}, those {十秒 ten seconds} {なくします are gone}!
+田所> わかりました=わかる ！ 今夜[こんや] から 、 十秒[じゅうびょう] 、 なくします=なくす ！ | {わかりました Understood}! {今夜+から From tonight}, those {十秒 ten seconds} {なくします are gone}!
 * wait .6
 fumi shock
-水野> … え 。 なくす の ？ | ...Wait. {なくす Gone}?
+水野> … え 。 なくす の ？ | ...{え Huh}? {なくす Gone}?
 attendant plain pose=stand
 田所> はい 。 | {はい Yes}.
 fumi angry
-水野> … なくしたら=なくす 、 怒[おこ]る わ よ ！ | ...{なくしたら If you do that}, I'll be {怒る ANGRY}!
+水野> … なくしたら=なくす 、 怒[おこ]る わ よ ！ | ...{なくしたら If they go}, (I) {怒る will be ANGRY}!
 attendant puzzled
 * sound rimshot
-田所> … もう 、 怒[おこ]って=怒る います=いる よ ね 。 | ...You {もう already} are, aren't you?
+田所> … もう 、 怒[おこ]って=怒る います=いる よ ね 。 | ...(You) {もう already} {怒って+います are angry}, {よ+ね right}?
 &= always
 [station wide time=night] The last train slides in and opens its doors. Mizuno, Kumada and Tadokoro stand in a row.
 * clock 23:59
@@ -185,13 +185,13 @@ attendant puzzled
 fumi 62 plain
 kumada 286 plain wear=apron face=-1
 attendant 198 sweat wear=uniform face=-1
-水野> 近[ちか]く で 見[み]る の は 、 初[はじ]めて よ 。 いつも 、 窓[まど] から だった=だ から 。 | It's my {初めて first time} {見る seeing} it {近く up close}. I've only ever watched from my {窓 window}.
-田所> 四十年[よんじゅうねん] も 、 となり に 住[す]んで=住む いる の に です か 。 | After {四十年 forty years} of {住んで+いる living} {となり next door}?
-水野> 近[ちか]い と 、 来[こ]ない=来る もの よ 。 | You {来ない never visit} what's {近い close} by.
-くまだ> どう だ い ？ | {どう What} do you think?
+水野> 近[ちか]く で 見[み]る の は 、 初[はじ]めて よ 。 いつも 、 窓[まど] から だった=だ から 。 | {初めて First time} {見る seeing} (it) {近く up close}. (It) {だった was} {いつも always} from the {窓 window}.
+田所> 四十年[よんじゅうねん] も 、 となり に 住[す]んで=住む いる の に です か 。 | Even though (you) {住んで+いる have lived} {となり next door} for {四十年 forty years}?
+水野> 近[ちか]い と 、 来[こ]ない=来る もの よ 。 | {と When} (it) is {近い close}, (you) {来ない don't come}.
+くまだ> どう だ い ？ | {どう How} {だ is} (it)?
 * wait .8
 fumi happy
-水野> … 思[おも]った=思う より 、 きれい ね 。 | ...It's {きれい prettier} than {思った I expected}.
+水野> … 思[おも]った=思う より 、 きれい ね 。 | ...(It) is {きれい prettier} than (I) {思った thought}.
 * wait .8
 % 十秒[じゅうびょう] | Ten Seconds
 [station wide time=night] The doors stay open. Mizuno counts on her fingers.
@@ -212,7 +212,7 @@ fumi puzzled face=1
 [station mid time=night] Mizuno holds one hand to her face and shouts toward the front of the train.
 + lasttrainopen 240 200 130 back
 fumi 110 angry down,cheek
-水野> 運転士[うんてんし] さん ！ 今夜[こんや] は 、 来[き]た=来る の ？ ！ | {運転士+さん Driver}! Did they {来た come} {今夜 tonight}?! | shout
+水野> 運転士[うんてんし] さん ！ 今夜[こんや] は 、 来[き]た=来る の ？ ！ | {運転士+さん Driver}! Did (they) {来た come} {今夜 tonight}?! | shout
 [cab mid time=night] The driver nearly jumps out of the seat.
 mei 170 shock wear=uniform hat=rail
 + console 170 204 100
@@ -222,7 +222,7 @@ mei 170 shock wear=uniform hat=rail
 [station mid time=night] Mizuno nods, and folds her arms.
 + lasttrainopen 240 200 130 back
 fumi 110 plain cross
-水野> じゃあ 、 もう 五秒[ごびょう] ！ | {じゃあ Then} give it {五秒 five} {もう more} seconds!
+水野> じゃあ 、 もう 五秒[ごびょう] ！ | {じゃあ Then} {五秒 five} {もう more} {五秒 seconds}!
 * mark five
 * wait 1.6
 * sound doors
@@ -233,12 +233,12 @@ fumi 110 plain cross
 fumi 86 plain
 kumada 276 puzzled wear=apron face=-1
 attendant 184 puzzled wear=uniform face=-1
-田所> 水野[みずの] さん 。 どうして 、 人[ひと] を 待[ま]って=待つ いる と わかった=わかる ん です か 。 | {水野 Ms. Mizuno}, {どうして how} did you {わかった know} the driver {待って+いる was waiting} for {人 somebody}?
-水野> 聞[き]こえる の よ 。 暖[あたた]かい 夜[よる] は 、 窓[まど] を 開[あ]けて=開ける いる から 。 | {聞こえる I can hear}. On {暖かい warm} {夜 nights} I keep my {窓 window} {開けて+いる open}.
+田所> 水野[みずの] さん 。 どうして 、 人[ひと] を 待[ま]って=待つ いる と わかった=わかる ん です か 。 | {水野 Ms. Mizuno}. {どうして How} did (you) {わかった know} (they) {待って+いる were waiting} for {人 somebody}?
+水野> 聞[き]こえる の よ 。 暖[あたた]かい 夜[よる] は 、 窓[まど] を 開[あ]けて=開ける いる から 。 | (I) {聞こえる can hear}. {から Because} on {暖かい warm} {夜 nights}, (I) {開けて+いる keep} the {窓 window} {開けて+いる open}.
 * wait .6
 [station close time=night] Mizuno's face, looking a little sad.
 fumi C! sad
-水野> あの 子[こ] 、 ドア を 閉[し]める 前[まえ] に 、 いつも 言[い]う の 。 | Right {前 before} {閉める closing} the {ドア doors}, {あの+子 that poor kid} {いつも always} {言う says} it.
+水野> あの 子[こ] 、 ドア を 閉[し]める 前[まえ] に 、 いつも 言[い]う の 。 | {閉める Before closing} the {ドア doors}, {あの+子 that kid} {いつも always} {言う says} (it).
 * wait .8
 水野> 「 お父[とう]さん 」 って 。 | "{お父さん Dad}."
 * mark dad
@@ -248,14 +248,14 @@ fumi 60 happy
 attendant 172 shock wear=uniform
 kumada 276 shock wear=apron face=-1
 * wait 1
-田所> 手紙[てがみ] は 、 これから 、 わたし に 直接[ちょくせつ] ください 。 | {これから From now on}, {ください please give} your {手紙 letters} {直接 straight} to {わたし me}.
-水野> あら 。 返事[へんじ] は 、 来[く]る の ？ | Oh? And will I get {返事 answers}?
-田所> … 一行[いちぎょう] で よければ=いい 。 | ...If {一行 one line} {よければ is enough}.
+田所> 手紙[てがみ] は 、 これから 、 わたし に 直接[ちょくせつ] ください 。 | {これから From now on}, {ください please give} (your) {手紙 letters} {直接 directly} to {わたし me}.
+水野> あら 。 返事[へんじ] は 、 来[く]る の ？ | {あら Oh}? Will {返事 answers} {来る come}?
+田所> … 一行[いちぎょう] で よければ=いい 。 | ...{よければ If} {一行 one line} {よければ is OK}.
 * sound sparkle
 fumi laugh
-水野> ミルク 、 ごちそうさま 。 また 、 怒[おこ]り に 来[く]る わ 。 | {ごちそうさま Thank you} for the {ミルク milk}. I'll {来る come} and be {怒り angry} {また again}.
+水野> ミルク 、 ごちそうさま 。 また 、 怒[おこ]り に 来[く]る わ 。 | {ごちそうさま Thank you} for the {ミルク milk}. (I) {来る will come} and {怒り be angry} {また again}.
 attendant happy
-田所> … お待[ま]ち して=する います=いる 。 | ...{お待ち+して+います We'll be waiting}.
+田所> … お待[ま]ち して=する います=いる 。 | ...(We) {お待ち+して+います will be waiting}.
 * sound rimshot
 fumi offL by=walk in=1.6
 * wait 1
@@ -268,11 +268,11 @@ kumada sad
 * noise train
 mei 170 sweat wear=uniform hat=rail
 + console 170 204 100
-運転士> … 聞[き]こえて=聞こえる いた=いる ん だ 。 五年間[ごねんかん] 、 ずっと 。 | ...Somebody {聞こえて+いた heard} me. {五年間 For five years}, {ずっと the whole time}.
+運転士> … 聞[き]こえて=聞こえる いた=いる ん だ 。 五年間[ごねんかん] 、 ずっと 。 | ...(Somebody) {聞こえて+いた could hear}. {五年間 For five years}, {ずっと the whole time}.
 * wait 1
 * camera in to=mei zoom=1.6 in=2
 mei happy
-運転士> 「 もう 五秒[ごびょう] 」 、 だって 。 | "{五秒 Five} {もう more} seconds," huh?
+運転士> 「 もう 五秒[ごびょう] 」 、 だって 。 | "{五秒 Five} {もう more} {五秒 seconds}," {だって huh}?
 * wait 2
 &= next | 停電[ていでん] | Power Cut
 [station wide time=night] The station has gone dark. Only Kumada's eyes are shining.
@@ -283,7 +283,7 @@ kumada 200 plain wear=apron
 + n3eyes 194 42 120
 * sound switch-off
 * wait .8
-くまだ> … お客[きゃく]さん 。 そこ に 、 いる の かい ？ | ...{お客さん Hello}? {いる Is somebody} {そこ there}?
+くまだ> … お客[きゃく]さん 。 そこ に 、 いる の かい ？ | ...{お客さん Customer}? {いる Are} (you) {そこ there}?
 ? 水野[みずの] は 、 どうして 手紙[てがみ] を 何通[なんつう] も 出[だ]しました=出す か 。 | 返事[へんじ] が なかった=ない から です 。 | 字[じ] の 練習[れんしゅう] を して=する いた=いる から です 。 | 切手[きって] が 余[あま]って=余る いた=いる から です 。
 = letters | Twenty-three letters, and only one seems to have been read. Nobody had answered her since March. | Why did Mizuno send so many letters?
 ^ 水野[みずの] は 、 二十三通[にじゅうさんつう] も 手紙[てがみ] を 出[だ]しました 。 話[はな]して も 、 返事[へんじ] が ある の は 、 久[ひさ]しぶり だ と 言[い]いました 。
