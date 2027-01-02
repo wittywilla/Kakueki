@@ -16,6 +16,7 @@
 @ word 忘[わす]れ物[もの] | something left behind; lost and found
 @ word 違[ちが]います | that's not it
 @ word いただきます | thank you, I'll have some
+@ word おうち | (your) home
 % いいえ 、 違[ちが]います | No, (That's) Not It
 [xn5bcornerwet wide] Another rainy day. Nozomi is dusting the stand of umbrellas. An old lady in purple comes in.
 * noise rain

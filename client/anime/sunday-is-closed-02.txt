@@ -14,6 +14,7 @@
 @ word 髪[かみ] | hair
 @ word 一本[いっぽん] | one (long thing)
 @ word 五時間[ごじかん] | five hours
+@ word やって | doing; どうやって is "how"
 % ぴかぴか に して ください | Please Make (It) Shiny
 [street wide] A morning on the shopping street. Maimai the snail slides past the shops, looking very pleased.
 * noise crowd

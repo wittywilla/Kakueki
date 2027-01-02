@@ -177,7 +177,7 @@ priya 314 sleepy k=.62 pose=sit
 * wait 1
 &= oops | 走[はし]りました=走る | (They) Ran | 何もしません is "I do nothing at all". If you say 走りましょう in a room full of people who can't rest, they'll take you seriously.
 ^ 休[やす]み の 日[ひ] は 、 何[なに] も しない 日[ひ] です 。
-[xn5bshellroom wide] They're all sitting on the floor, out of breath. Maimai has only got as far as the door.
+[xn5bshellroom wide] They're all sitting on the floor, out of breath. Maimai is still at the edge of the room.
 * noise home
 maimai 24 laugh k=.5
 shibao 104 dizzy k=.62 pose=floor face=1

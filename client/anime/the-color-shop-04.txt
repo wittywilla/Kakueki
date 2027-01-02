@@ -28,6 +28,7 @@
 @ word ホシロ | Hoshiro
 @ word うーん | hmm
 @ word 引[ひ]き出[だ]し | a drawer
+@ word ポスト | a mailbox
 % 雪[ゆき] | Snow
 [xn5bsnow wide] The first snow. The street is gone, and the roofs are gone. An owl in round glasses comes walking through the white.
 * noise wind

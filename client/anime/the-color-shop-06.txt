@@ -38,6 +38,7 @@
 @ word 寒[さむ]かった | it was cold
 @ word 見[み]えませんでした | could not see
 @ word 温[あたた]かかった | it was warm
+@ word あたたかい | warm
 % みんな 、 待[ま]って=待つ います=いる | Everybody's Waiting
 [xn5bcolors wide] The next evening. Kero, Penny, Ponta, Kuro and Hoshiro are all in the shop. The jar in the gap is still empty.
 * noise rain

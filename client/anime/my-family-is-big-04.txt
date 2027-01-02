@@ -105,9 +105,9 @@ pon 236 plain pose=seiza feet=slippers
 * mark night
 * wait .8
 % 朝[あさ] の 音[おと] | The Sound of Morning
-[xn5bquietbed wide] A door stands open. In the next room, somebody big and round is fast asleep under a quilt, with the collar of his jacket sticking out.
+[xn5bquietbed wide] A door stands open. In the next room, somebody big and round is fast asleep with a quilt pulled right up over their head.
 * noise none
-ponpapa 262 sleepy pose=lie k=.8
+ponpapa 262 sleepy pose=lie k=.8 g=185
 mitsu 50 plain k=.86 feet=slippers
 + xn5bquilt 236 176 100
 * wait 1.2

@@ -18,6 +18,7 @@
 @ word 糸[いと] | thread
 @ word ニャー | meow
 @ word ありません | there isn't, there aren't
+@ word 足[あし]あと | footprints, paw prints
 % 白[しろ]い 傘[かさ] | The White Umbrella
 [xn5bcorner wide] A sunny afternoon. Nozomi and Mike are in the lost and found. A small child walks in with a white umbrella.
 * noise birds

@@ -11,9 +11,8 @@
 @ cast ミケ mike n Mike
 @ cast 駅長さん jii C The Stationmaster
 @ cast うめ gran G Ume
-@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
 @ cast ハル haru B Haru
-@ cast ケン ken U Ken
 @ cast 黒田 boss U Kuroda
 @ cast 白田 isamu K Shirota
 @ cast ナナ noa F Nana
@@ -194,7 +193,7 @@ noa 262 laugh
 白田> わたし も です 。 | {わたし Me}, {も too}.
 ナナ> わたし は 、 もう 、 返[かえ]しました=返す ！ | {わたし I} {返しました returned} (mine) {もう already}!
 * wait .6
-[xn5bcorner wide] The door opens again. Mimi, Penda, Mei, Haru and Ken come in, each with the umbrella from that rainy day.
+[xn5bcorner wide] Mimi, Penda, Mei, Haru and Ken come in, too, each with the umbrella they borrowed.
 * noise crowd
 * sound door-slide
 mimi 36 laugh k=.74 down,hold hold=xn5bshutpink,r,90
@@ -202,8 +201,8 @@ penda 100 proud k=.74 down,hold hold=xn5bshutstripe,r,90
 mei 164 happy k=.74 down,hold hold=xn5bshutgreen,r,90
 haru 228 happy k=.74 down,hold hold=xn5bshutclear,r,90
 ken 292 happy k=.74 down,hold hold=xn5bshutpurple,r,90
-ミミ> わたし も ！ | {わたし Me}, {も too}!
-ケン> わたし も 、 貸[か]します=貸す ！ | {わたし I} {貸します will lend} (mine), {も too}!
+メイ> わたし も ！ | {わたし Me}, {も too}!
+ハル> わたし も 、 貸[か]します=貸す ！ | {わたし I} {貸します will lend} (mine), {も too}!
 ハル> これ 、 見[み]えます=見える か ？ | Can (you) {見えます see} {これ this}?
 * wait .6
 [xn5bcorner wide] The stand is full. Nozomi has put the red one in, too. There are ten umbrellas, each with a red thread around the handle. The board says: Please take one.

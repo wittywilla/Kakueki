@@ -17,6 +17,7 @@
 @ word あっ | oh!
 @ word はじめまして | nice to meet you
 @ word さあ | who knows
+@ word うめ | Ume (a name)
 % 傘[かさ] が 十本[じゅっぽん] | Ten Umbrellas
 [xn5bcornerwet wide] A rainy morning at a small station. A long row of umbrellas stands in the lost and found. Mike the station cat is sitting beside them.
 * noise rain

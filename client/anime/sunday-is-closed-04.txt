@@ -15,6 +15,7 @@
 @ word 大丈夫[だいじょうぶ] | all right; okay
 @ word お風呂屋[ふろや] | a public bathhouse
 @ word お大事[だいじ]に | take care; get well soon
+@ word やって | doing; どうやって is "how"
 % 足[あし] が 痛[いた]い です | (My) Foot Hurts
 [xn5batclinic wide] A small clinic. The doors are shut. Maimai the snail is in front of them, with a bandage on their one and only foot.
 * noise birds
