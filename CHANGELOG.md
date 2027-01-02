@@ -2,6 +2,7 @@
 
 ## Next
 
+- **New logos for Studio Norikoshi**, the made-up studio behind Kakueki's anime, and **end credits** that list the characters as if they were the real cast. They play after the story, and you can skip them.
 - **See how the sentence fits together:** in an anime with English subtitles, the part of the English that goes with what's being said lights up with the Japanese. *Hello, Mike* and *My First Local Train* have it so far.
 - In an anime's quiz, the answer you tap is read out loud.
 - Fixed: in *Hello, Mike* episode 4, the folded blanket was drawn over the bear walking past the bench.
