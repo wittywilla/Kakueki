@@ -123,7 +123,7 @@ Object.assign(FRAMES, {
 FRAMES['rail-room'] = o => FRAMES['go-railstop']({ stop: '中央駅', ...o }); SAFE['rail-room'] = [4, 192];
 for (const k of Object.keys(FRAMES)) if (k.startsWith('go-')) SAFE[k] ||= [4, 192];
 // Where Mike stands, from 0 on the left to 100 on the right, so that he's always by the door or machine he's using.
-export const SPOT = { outFront: 23, outMid: 59, waitFront: 17, waitMid: 84, inMid: 30, inFront: 71, seat: 47.5, priority: 58.5, tramFront: 17, tramMid: 55, tramWaitFront: 17, tramWaitMid: 83, desk: 18, scale: 62, trays: 17, arch: 80, reader: 55, aisle: 44, officer: 42, belt: 76, missing: 72, green: 24, red: 76, help: 64, coachDoor: 23, trunk: 62, taxiDoor: 61, taxiSeat: 74, lockers: 78, platform: 20, railDoor: 47.5, railIn: 30, railOut: 79 };
+export const SPOT = { outFront: 23, outMid: 59, waitFront: 17, waitMid: 84, inMid: 30, inFront: 71, seat: 47.5, priority: 58.5, tramFront: 17, tramMid: 55, tramWaitFront: 17, tramWaitMid: 83, desk: 13, scale: 62, trays: 17, arch: 80, reader: 55, aisle: 44, officer: 45, belt: 76, missing: 72, green: 9, red: 91, help: 64, coachDoor: 23, trunk: 80, taxiDoor: 61, taxiSeat: 74, lockers: 78, platform: 20, railDoor: 47.5, railIn: 30, railOut: 79 };
 
 // The things you touch. Each has its own shape as well as its own words.
 const waves = (x, y, q) => ln(`M${x - 6} ${y - 5}q4 5 0 10M${x} ${y - 9}q7 9 0 18M${x + 6} ${y - 13}q10 13 0 26`, q, 2.6);
