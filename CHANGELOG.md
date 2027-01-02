@@ -19,6 +19,9 @@
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
 - The guides start with whether you need a server. Most people don't.
 - **Gentle new sounds for games and lessons**, all public domain, Creative Commons or made for Kakueki. **Calmer sounds** in Settings plays fewer of them. **Who made the sounds** lists everyone.
+- **Two new places to practice:** a karaoke place and a drugstore, each with its own games at every level. Work the song tablet, share the microphone, shop by the signs, read a label and hand in a prescription. The app never listens to you sing.
+- **Common troubles on a trip:** the Japanese words and generic ingredient names to look for, from headaches to athlete's foot. It's a language guide, not medical advice.
+- New phrase lessons: **Karaoke** and **Drugstore**.
 
 ## 0.1.1-alpha
 

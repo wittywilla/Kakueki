@@ -121,8 +121,10 @@ let resting = 0;
 const wake = () => { clearTimeout(resting); if (ctx.state === 'suspended') ctx.resume(); end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(1, ctx.currentTime, .02); };
 const rest = () => { end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(0, ctx.currentTime, .02); clearTimeout(resting); resting = setTimeout(() => ctx.suspend(), 120); };
 // The same sound again within a moment is skipped, and a new recording fades out the one before it.
+// For a tune that's worked out as it goes, such as a guide melody. It passes through the same guard as everything else.
+export const play = f => { if (ready()) f(ctx, out); };
 export function sfx(name) {
-  if (LIBRARY.has(name)) return void play(name);
+  if (LIBRARY.has(name)) return void playFile(name);
   if (!Object.hasOwn(FX, name) || spared(name) || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
   if (CLIPS[name] && loaded.get(CLIPS[name][0])) { for (const { s, g } of live) { g.gain.setTargetAtTime(0, now, .06); try { s.stop(now + .4); } catch {} } const g = ctx.createGain(); g.connect(out); const s = clip(name, g); live = [{ s, g }]; return; }
   FX[name](ctx, out, now + .01);
@@ -140,7 +142,7 @@ function load(name) {
 export const prepare = names => { if (effectsOn()) for (const n of names) if (LIBRARY.has(n) && !spared(n)) load(n); };
 const fadeOut = (p, t = .05) => { const now = ctx.currentTime; p.g.gain.cancelScheduledValues(now); p.g.gain.setTargetAtTime(0, now, t / 3); try { p.s.stop(now + t * 2); } catch {} playing = playing.filter(x => x !== p); };
 // The same sound never piles up: again within a moment is skipped, and after that the new one takes over from the old one. At most four are heard at once.
-function play(name) {
+function playFile(name) {
   if (spared(name) || LIBRARY.get(name).group === 'Background' || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
   const f = load(name); if (f.buffer) return start(name, f.buffer); const asked = Date.now(), here = globalThis.location?.hash;
   f.wait.then(b => { if (b && Date.now() - asked < LATE && !document.hidden && globalThis.location?.hash === here && effectsOn()) start(name, b); }); // too late is worse than not at all

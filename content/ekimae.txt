@@ -92,3 +92,21 @@
 コインロッカーはどこですか|こいんろっかーはどこですか|荷物を入れる所はどこですか|Where are the coin lockers?|you say|The big ones fill up first.
 荷物をトランクに入れてください|にもつをとらんくにいれてください|大きい荷物は下に入れます|Please put my bag in the luggage space|you say|Keep valuables and power banks with you.
 運休|うんきゅう|バスや電車が走らない|Not running|on a sign|For planes and ferries, it's 欠航.
+# Karaoke|カラオケ|karaoke
+会員カードはお持ちですか|かいいんかーどはおもちですか|会員カードがありますか|Do you have a membership card?|staff say|If it's your first time there, say 初めてです and they'll explain how it works.
+一時間お願いします|いちじかんおねがいします|一時間歌いたいです|One hour, please|you say|For half an hour, it's 三十分お願いします.
+フリータイム|ふりーたいむ|時間を気にしないで歌えます|Free time: stay as long as you like|on a sign|Free to stay, not free of charge. Look for the hours it covers.
+ワンドリンク制|わんどりんくせい|一人一つ飲み物を頼みます|One drink each, minimum|on a sign|Everyone has to order at least one drink. Soft drinks count.
+次は誰の番ですか|つぎはだれのばんですか|次に歌う人は誰ですか|Whose turn is it?|you say|To offer someone the mic, hold it out and say どうぞ.
+お時間十分前です|おじかんじゅっぷんまえです|あと十分で終わります|You have ten minutes left|staff say|They call the phone in your room. Say 分かりました if you're leaving.
+三十分延長できますか|さんじゅっぷんえんちょうできますか|あと三十分いてもいいですか|Can we stay another 30 minutes?|you say|They may say no if someone has booked the room after you.
+割り勘にしましょう|わりかんにしましょう|みんなで同じだけ払いましょう|Let's split the bill|you say|割り勘 is paying the same amount each.
+# Drugstore|ドラッグストア|doraggu sutoa
+処方せん受付|しょほうせんうけつけ|ここで処方せんを出せます|Prescriptions accepted here|on a sign|A drugstore without this sign can't fill a prescription.
+薬剤師さんはいますか|やくざいしさんはいますか|薬の専門の人はいますか|Is the pharmacist here?|you say|Some medicine can't be sold while the pharmacist is away.
+薬を飲んでいます|くすりをのんでいます|いつも使う薬があります|I take medicine|you say|Show the box or a photo if you don't know its name in Japanese.
+鼻水が出ます|はなみずがでます|鼻から水が出て困ります|I have a runny nose|you say|Swap in せき for a cough or 熱 for a fever: both use 出ます.
+ここがかゆいです|ここがかゆいです|この場所をかきたいです|It's itchy here|you say|Point as you say it. かゆみ on a box means itching.
+眠くなりますか|ねむくなりますか|飲んだ後で寝たくなりますか|Will it make me sleepy?|you say|Ask before you drive. The box may say 運転しないこと, don't drive.
+生理用品|せいりようひん|ナプキンやタンポンなど|Period products|on a sign|昼用 is daytime and 夜用 is overnight. 羽つき means with wings.
+袋はいりますか|ふくろはいりますか|袋に入れますか|Do you need a bag?|staff say|Bags usually cost a few yen. Say お願いします or そのままでいいです.
