@@ -13,7 +13,7 @@ N5, step 20, the last one before N4. **This page gives away every ending.**
 | Who | Figure, voice | Wants | Hides | Is afraid of | Changes |
 | --- | --- | --- | --- | --- | --- |
 | **Akari** (あかり), "they" | akari, V | All ten, today | They're moving away tomorrow. They wrote number ten | That it'll spoil the day | Says it, and finds the others already knew |
-| **Riku** (りく), "they" | riku, H | Everything to stay the same | He's the one who'll miss Akari most | Crying in front of people | Stops hurrying |
+| **Riku** (りく), "they" | riku, H | Everything to stay the same | That they'll miss Akari most of all | Crying in front of people | Stops hurrying |
 | **Yuzu** (ゆず), "they" | yuzu, E | To understand things | Hears and sees everything | Saying it before Akari does | Speaks first, once |
 | **Leo** (レオ), "they" | leo, Y | Lunch | Knew before Yuzu had proof | Keeping a secret | Keeps one all afternoon |
 | **Nao** (なお), Riku's big sister, "she" | phone only, W | Sleep | | | |
