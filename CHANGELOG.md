@@ -2,6 +2,8 @@
 
 ## 0.2.0-alpha
 
+- **Take your progress from the demo with you.** Save it as a file in the demo on kakueki.app, then load it into a server, the full app, or the demo in another browser. You see what it adds first, nothing you have is replaced, and you can undo it. Points, stamps and test results stay where you earned them.
+- **Connect the full app to a server whenever you like**, and take your progress along. You choose whether to combine the two or keep one, and a copy of what was there stays for a while.
 - **Anime.** Short animated series for every level, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
 - **A careful second look at everything.** An AI playing a very strict Japanese tutor read the lessons, practice tests, manga, anime and most of the games. Hundreds of lines are now more natural, answers that could be argued with are gone, and stories no longer contradict themselves. It isn't a check by a native speaker, and those are still very welcome.
 - **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
