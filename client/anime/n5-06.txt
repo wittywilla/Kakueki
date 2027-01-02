@@ -189,7 +189,7 @@ mike sleepy
 [tabletop close] The page for the school station. In neat letters: Kenzō, you're late! Under it, crooked: sorry!
 + n5page5 170 100 155
 ハル> けんぞう … 。 名前[なまえ] です ！ | {けんぞう Kenzō}... A {名前 name}! | off
-[tabletop close] The back of the book. Haru's question is there in pink.
+[tabletop close] The back of the book. Haru's question is there in pink, and there's no answer yet.
 + n5last5b 170 100 155
 ハル> 「 けんぞう さん です か 。 」 | "{です Are} (you) {けんぞう Kenzō}?" | write
 * wait .8
@@ -236,7 +236,7 @@ mike 30 shock
 * wait 1.2
 ハル> 「 起[お]きて=起きる ！ 」 「 あと 五分[ごふん] … 」 「 起[お]きて=起きる ！ ！ 」 … 。 | "{起きて Wake up}!" "Five {あと more} {五分 minutes}..." "{起きて#2 Wake up}!!"... | off
 ミケ> いい 人[ひと] です ね 。 | A {いい good} {人 person}, {ね right}? | off
-[station wide time=evening cut=fade] Evening, back at the first station. Beside Ponkotsu stands something tall under a white cloth. Ponkotsu looks at it.
+[station wide time=evening cut=fade] Evening, back at Ponkotsu's station. Beside Ponkotsu stands something tall under a white cloth. Ponkotsu looks at it.
 * noise platform
 + n5newgate 236 190 112 back
 ponkotsu 130 plain lcd=？

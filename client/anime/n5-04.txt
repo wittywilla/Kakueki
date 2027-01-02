@@ -230,7 +230,7 @@ mike shock
 + n5page3oil 170 100 155
 ミケ> おいしい スタンプ です ね 。 | A {おいしい delicious} {スタンプ stamp}, {ね right}? | off
 [tabletop close cut=cut] The last page, the next morning. There's a new line, in black ink and crooked letters.
-+ n5lastasked 170 100 155
++ n5last3 170 100 155
 box> コロッケ は 、 おいしかった=おいしい です か 。 | {です Was} the {コロッケ croquette} {おいしかった good}? | write
 * wait .8
 &= good | 帰[かえ]り も 船[ふね] | By Boat on the Way Home, Too | You said where you wanted to go, and asked where the stamp was. へ is for where you're going and で is for how you get there. Things use あります, while people and animals use います.
@@ -300,7 +300,7 @@ haru 248 plain pose=seiza hold=tea,r,50
 gran shock
 * wait 1
 gran plain
-おばあちゃん> … 船[ふね] は 、 十二回[じゅうにかい] だった=だ ね 。 | ...{船 The boat} {だった was} {十二回 twelve times}, {ね right}?
+おばあちゃん> … 船[ふね] は 、 一日[いちにち] で 、 十二回[じゅうにかい] だった=だ ね 。 | ...{船 The boat} {だった was} {十二回 twelve times} in {一日 one day}, {ね right}?
 * camera in to=haru zoom=2.1 in=0
 haru shock
 ハル> 十二回[じゅうにかい] ！ ？ | {十二回 Twelve times}?!
@@ -309,12 +309,8 @@ gran happy
 おばあちゃん> お茶[ちゃ] 、 飲[の]む ？ | Will (you) {飲む have} {お茶 some tea}?
 haru sweat
 * wait 1
-[tabletop close] The last page, with the crooked question at the bottom. There's no room left under it.
-+ n5lastasked 170 100 155
-* wait .6
-ハル> 次[つぎ] の ページ に 、 書[か]きます=書く 。 | (I) will {書きます write} on {次 the next} {ページ page}. | off
-* sound page-turn
-[tabletop close cut=cut] The blank pages for notes, at the very back of the book. Now there are two lines in pink. Haru has written back.
+[tabletop close] The last page, with the crooked question. Now there are two new lines on it, in pink. Haru has written back.
+* sound paper
 + n5last4 170 100 155
 * wait .8
 * mark answer

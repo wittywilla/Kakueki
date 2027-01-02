@@ -157,8 +157,8 @@ gran happy
 + n5last10b 170 100 155
 ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "{ください Please} {待って wait}." | write
 * wait .8
-[tabletop close time=night cut=fade] The back of the book, the next night. New words in crooked black letters.
-* noise crickets
+[tabletop close time=dawn cut=fade] The back of the book, the next morning. New words in crooked black letters.
+* noise birds
 + n5last11 170 100 155
 ハル> 「 ちよ さん は 、 元気[げんき] です か 。 」 | "{です Is} {ちよ Chiyo} {元気 well}?" | off
 * wait .6
@@ -207,7 +207,7 @@ haru 248 sweat wave,wave pose=seiza
 * wait .8
 box> よかった です 。 | (I) {です am} {よかった glad}. | write
 * wait 1.8
-[platform wide cut=fade] The platform on a clear morning. Haru, in the long scarf, is ready. Mike doesn't get up.
+[platform wide cut=fade] The platform on a clear afternoon. Haru, in the long scarf, is ready. Mike doesn't get up.
 * noise platform
 haru 110 happy wear=scarf
 mike 230 plain

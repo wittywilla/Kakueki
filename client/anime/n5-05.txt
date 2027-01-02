@@ -23,7 +23,7 @@
 @ word 一時間[いちじかん] | one hour
 @ word ごめん | sorry, to a friend
 @ word す | s..., the start of "sorry" when you're nervous
-[tabletop close time=dawn] Morning. The blank pages at the back of the book, and there's an answer in black ink and crooked letters.
+[tabletop close time=dawn] Morning. The next page, one of the blank ones for notes, and there's an answer in black ink and crooked letters.
 * noise birds
 + n5last5 170 100 155
 * sound page-turn
@@ -158,15 +158,15 @@ mike sweat
 haru 92 sad
 mei 250 sad front,front wear=overcoat
 ハル> すみません でした=です 。 わたし は 、 先生[せんせい] じゃない=だ です 。 | {すみません+でした Sorry}. {わたし I} {じゃない am not} a {先生 teacher}.
-もり> いいえ … 。 わたし は 、 一時間[いちじかん] 、 学校[がっこう] の 前[まえ] に いました=いる 。 | {いいえ No}... {わたし I} {いました was} {前 in front of} {学校 the school} for {一時間 an hour}.
+もり> いいえ … 。 わたし は 、 一時間[いちじかん] 、 学校[がっこう] の 後[うし]ろ に いました=いる 。 | {いいえ No}... {わたし I} {いました was} {後ろ behind} {学校 the school} for {一時間 an hour}.
 haru puzzled
-もり> 怖[こわ]かった=怖い です 。 三回[さんかい] 、 門[もん] から 帰[かえ]りました=帰る 。 | (I) {怖かった was scared}. (I) {帰りました went home} {から from} the {門 gate} {三回 three times}.
+もり> 怖[こわ]かった=怖い です 。 三回[さんかい] 、 門[もん] から 帰[かえ]りました=帰る 。 | (I) {怖かった was scared}. (I) {帰りました turned back} {から from} the {門 gate} {三回 three times}.
 * camera in to=haru zoom=1.5 in=0
 haru shock
 * wait .5
 haru happy
 * mark mori
-ハル> じゃあ 、 次[つぎ] は 、 四回目[よんかいめ] です ね 。 | {じゃあ Then} {次 the next one} {です is} {四回目 the fourth time}, {ね right}?
+ハル> じゃあ 、 今[いま] は 、 四回目[よんかいめ] です ね 。 | {じゃあ Then} {今 now} {です is} {四回目 the fourth time}, {ね right}?
 * camera home in=0
 mei shock
 * wait .8
@@ -180,7 +180,7 @@ mei happy
 mei 170 happy wear=overcoat feet=slippers g=176
 もり> おはよう ございます 。 もり です ！ | {おはよう Good morning}. (I) {です am} {もり Mori}!
 &= before
-[tabletop close] The blank pages at the back of the old book. In pink, Haru has written back to somebody.
+[tabletop close] The last page of the old book. In pink, Haru has written back to somebody.
 + n5last4 170 100 155
 ハル> 誰[だれ] です か 。 | {誰 Who} {です are} (you)? | off
 [nightroom wide time=night] The middle of the night. Haru is asleep on a futon. In the dark window there are two shining eyes.
@@ -268,8 +268,8 @@ mike 150 puzzled
 = fourth | Haru went home on Monday, Tuesday and Wednesday. The fourth time, on Thursday, Haru got on. | When did Haru get on the train?
 ^ ハル は 、 月曜日[げつようび] と 火曜日[かようび] と 水曜日[すいようび] に 帰[かえ]りました=帰る 。 木曜日[もくようび] は 、 乗[の]りました=乗る 。
 ? もり 先生[せんせい] は 、 どうして 遅[おそ]かった=遅い です か 。 | 怖[こわ]かった=怖い です から 。 | 電車[でんしゃ] が 遅[おそ]かった=遅い です から 。 | 学校[がっこう] が 嫌[きら]い です から 。
-= mori | She stood outside for an hour, and turned back three times. It was her first day. | Why was Ms. Mori late?
-^ もり 先生[せんせい] は 、 学校[がっこう] の 前[まえ] に 一時間[いちじかん] いました=いる 。 怖[こわ]かった=怖い です から 、 三回[さんかい] 帰[かえ]りました=帰る 。
+= mori | She was behind the school for an hour, and turned back at the gate three times. It was her first day. | Why was Ms. Mori late?
+^ もり 先生[せんせい] は 、 学校[がっこう] の 後[うし]ろ に 一時間[いちじかん] いました=いる 。 怖[こわ]かった=怖い です から 、 三回[さんかい] 帰[かえ]りました=帰る 。
 ? 古[ふる]い 本[ほん] の 男[おとこ]の子[こ] の 名前[なまえ] は 、 何[なん] です か 。 | けんぞう です 。 | りく です 。 | もり です 。
 = name | Somebody wrote けんぞう、遅い！ in neat letters, and the crooked writing says ごめん！, "Sorry!" So the boy with the crooked writing is Kenzō. | What's the name of the boy in the old book?
 ^ 「 けんぞう 、 遅[おそ]い ！ 」 と あります=ある 。 男[おとこ]の子[こ] は 、 「 ごめん ！ 」 と 書[か]きました=書く 。 だから 、 名前[なまえ] は けんぞう です 。

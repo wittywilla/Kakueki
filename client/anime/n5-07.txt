@@ -2,7 +2,7 @@
 @ kind anime
 @ series my-first-local-train 7
 @ subtitles on
-@ about The train stops in a tunnel and the lights go out. Four voices answer Haru. Then there's a fifth.
+@ about The train stops in a tunnel and the lights go out. Three voices answer Haru. Then there's a fourth.
 @ stamp ticket double #3D3A5C #8A5A00 | トンネル | TONNERU | train 50 54 130; moon 74 34 45 ink=2
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike

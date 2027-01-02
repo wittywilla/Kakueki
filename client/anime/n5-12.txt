@@ -18,7 +18,6 @@
 @ word マフラー | a scarf
 @ word ニャー | meow
 @ word 星[ほし] | a star
-@ word 公園前[こうえんまえ] | Kōen-mae, "By the Park", a station
 [n5hilltrain wide] On the train. Haru, in a long scarf, sits alone on the long green seat. There's nobody else.
 * noise train
 haru 130 plain wear=scarf pose=sit g=170
@@ -112,7 +111,7 @@ haru 100 plain wear=scarf
 haru happy
 * wait 1
 &= before
-[platform wide] The platform on a clear morning. Haru, in the long scarf, looks at Mike, who stays sitting.
+[platform wide] The platform on a clear afternoon. Haru, in the long scarf, looks at Mike, who stays sitting.
 * noise platform
 haru 110 sad wear=scarf
 mike 230 plain
@@ -131,7 +130,7 @@ haru 76 happy wear=scarf pose=bow
 * wait 1
 boss pose=none
 haru pose=none
-車掌> … 公園前[こうえんまえ] で も 、 見[み]ました=見る 。 三回[さんかい] 、 帰[かえ]りました=帰る ね 。 | ...(I) {見ました saw} (you) at {公園前 Kōen-mae}, {も too}. {帰りました Went home} {三回 three times}, {ね right}?
+車掌> … いつも の 駅[えき] で も 、 見[み]ました=見る 。 三回[さんかい] 、 帰[かえ]りました=帰る ね 。 | ...(I) {見ました saw} (you) at the {いつも usual} {駅 station}, {も too}. {帰りました Went home} {三回 three times}, {ね right}?
 haru shock
 車掌> 今日[きょう] は 、 終点[しゅうてん] です 。 | {今日 Today}, {終点 the last stop}.
 haru laugh
@@ -170,7 +169,7 @@ haru 60 plain wear=scarf from=left by=walk in=2.4
 ハル> … あなた が 、 終点[しゅうてん] の 猫[ねこ] です か 。 | ...{です Are} {あなた you} {終点 the last stop's} {猫 cat}?
 box> ニャー 。 | {ニャー Meow}.
 * wait 1
-[tabletop close cut=fade] The last page, very near. A ring with no stamp in it, only words: I'm waiting.
+[tabletop close cut=fade] The last page, very near. A ring with no stamp in it, only words: I'm waiting. Under that, the question about the croquette.
 + n5waiting 170 100 130
 * wait 2
 [n5stars wide] Haru stands in front of the door of the small house, and lifts one hand.
@@ -228,7 +227,7 @@ haru shock
 ? みお は 、 どこ に 行[い]きたかった=行く です か 。 | 海[うみ] の 駅[えき] です 。 | 雪[ゆき] の 駅[えき] です 。 | 終点[しゅうてん] です 。
 = ask | Mio's mother was waiting at the sea station, so Mio asked Haru the way. | Where did Mio want to go?
 ^ みお の お母[かあ]さん は 、 海[うみ] の 駅[えき] で 待[ま]っていました=待つ 。
-? ハル は 、 どうして 、 「 わたし に ！ 」 と 言[い]いました=言う か 。 | 初[はじ]めて 、 誰[だれ] か が ハル に 聞[き]きました=聞く から 。 | みお が 、 電車[でんしゃ] を 止[と]めました=止める から 。 | ミケ が 、 来[き]ました=来る から 。
+? ハル は 、 どうして 、 「 わたし に ！ 」 と 言[い]いました=言う か 。 | みお が 、 ハル に 聞[き]きました=聞く から 。 | みお が 、 電車[でんしゃ] を 止[と]めました=止める から 。 | ミケ が 、 来[き]ました=来る から 。
 = helped | Haru always asked Mike everything. This time somebody asked Haru. | Why did Haru say "Me!"?
 ^ いつも は 、 ハル が ミケ に 聞[き]きます=聞く 。 今日[きょう] は 、 みお が ハル に 聞[き]きました=聞く 。
 ? けんぞう は 、 何[なに] を 見[み]ました=見る か 。 | おばあちゃん の マフラー です 。 | ミケ の かばん です 。 | 赤[あか]い りんご です 。

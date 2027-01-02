@@ -1,5 +1,6 @@
 // Props and places for My First Local Train, the N5 anime. They join the ones in anime-sets.js, in the same form and already in color. All original.
 import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
+import { bent } from './art.js';
 import { K, W, M, p, o, b } from './manga-props.js';
 import { backdrop } from './manga-art.js'; // used only when a picture is drawn
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
@@ -20,7 +21,7 @@ const MARKS = { // what's in the middle of each station's stamp, about 24 across
   bath: 'M-11 2q11 5 22 0q-1 7-11 7t-11-7zM-6-2q-3-4 0-8M0-2q-3-4 0-8M6-2q-3-4 0-8',
   tunnel: 'M-11 8V0q0-9 11-9t11 9v8zM-6 8V2q0-6 6-6t6 6v6M-4 8l4-8 4 8M-3 5h6',
   apple: 'M0-5q-4-4-8-2q-5 3-2 9q3 8 7 7q3-1 3-1t3 1q4 1 7-7q3-6-2-9q-4-2-8 2zM0-5q0-4 3-6M3-8q5-3 6 0q-3 3-6 0',
-  shell: 'M0 8q-12-4-11-14q5-4 11-4t11 4q1 10-11 14zM0 8v-17M0 8l-6-15M0 8l6-15M-3 8h6v3h-6z',
+  waves: 'M-5-3a5 5 0 0 1 10 0M0-11v-1M-7-8l-1-1M7-8l1-1M-12 2q3-4 6 0t6 0t6 0t6 0M-12 7q3-4 6 0t6 0t6 0t6 0',
   bridge: 'M-12 3h24M-12 6h24M-11 3q11-16 22 0M-6-2v5M0-5v8M6-2v5M-8 6v5M8 6v5',
   snow: 'M0-11v22M-9.500-5.500l19 11M-9.500 5.500l19-11M-3-10l3 3l3-3M-3 10l3-3l3 3M-9-1l1-4l-4-1M9 1l-1 4l4 1M-9 1l1 4l-4 1M9-1l-1-4l4-1',
   boat: 'M-11 1h22l-4 6h-14zM0 1v-11l8 8h-8M-12 10q3-3 6 0t6 0t6 0t6 0',
@@ -41,12 +42,11 @@ page('3done', '市場', 'fish', THIRD);
 add('n5page3oil', SET_PROPS.n5page3done + `<g fill="#D9A441" opacity=".42"><path d="M48 14q6-12 20-8q14 6 9 20q-4 12-18 10q-16-2-11-22z"/><circle cx="40" cy="30" r="4"/><circle cx="73" cy="-10" r="3"/></g>`, [90, 60]);
 // The last page, as it fills up. Somebody far away writes big and crooked; Haru writes small and round.
 const fresh = (x, y, s, size = 9) => [...s].map((c, i) => say(0, 0, size, c, '#101014', `transform="translate(${(x + (i - (s.length - 1) / 2) * size).toFixed(1)} ${y + [0, 1.2, -.9, .8, -.5][i % 5]}) rotate(${[-5, 4, -2, 6, -4][i % 5]})"`)).join(''), haru = (x, y, s, size = 8.5) => say(x, y, size, s, '#C4506A');
-// From episode 4 on, Haru and Kenzō write on the blank pages for notes at the back: the last stop's own page has a stamp on its left, and no room left.
-const last = (n, left) => add('n5last' + n, spread(left, say(43, -36, 7.5, 'メモ', BROWN) + L([-22, -8, 6, 20, 34].map(y => `M14 ${y}H72`).join(''), .8, '#D8C49C')), [90, 60]);
+const last = (n, left) => add('n5last' + n, spread(left, say(42, -36, 8.5, '終点', BROWN) + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + fresh(42, 6, '待っています', 8.5)), [90, 60]);
 last(3, fresh(-43, -10, 'コロッケは、', 11) + fresh(-43, 8, 'おいしかった', 11) + fresh(-43, 26, 'ですか。', 11));
-// The same page when the second line first appears: the harbor's stamp is still on the left, as it is in lastpage.
-add('n5lastasked', SET_PROPS.lastpage + fresh(42, 19.5, 'コロッケは、', 8.6) + fresh(42, 29.5, 'おいしかった', 8.6) + fresh(42, 39, 'ですか。', 8.6), [90, 60]);
-last(4, haru(-43, -8, 'はい。', 13) + haru(-43, 13, 'だれですか。', 12));
+last(4, fresh(-43, -32, 'コロッケは、', 8) + fresh(-43, -21, 'おいしかったですか。', 7) + haru(-43, 2, 'はい。', 11) + haru(-43, 20, 'だれですか。', 11));
+// From episode 5 on, Haru and Kenzō write on the blank pages for notes at the back of the book, a new one for each question and its answer. The pages bow, so the lines do too.
+const memo = (n, left) => add('n5last' + n, spread(left, bent(43, -37, 7.5, 'メモ', { drop: 3.5, half: 38, gap: 1.02, fill: BROWN }) + L([-20, -6, 8, 22, 36].map(y => `M14 ${y}q29-7 58 0`).join(''), .8, '#D8C49C')), [90, 60]);
 
 // ---------- Small things ----------
 // A thought: put it beside a head, and the thing being thought of on top.
@@ -80,7 +80,7 @@ add('n5stall', p('M-96-58h192l9 9h-210z', '#F3D6A6', 2.6) + b(-98, -49, 196, 49,
 // The same stall with the tray lifted, and the station's stamp under it, where it has been for years.
 add('n5oilystamp', b(-58, 12, 116, 12, '#F3D6A6', 2, 2.4) + `<path d="M-34 12q4-7 34-7t36 7z" fill="#D9A441" opacity=".7"/>` + at(0, -6, .62, `<g>${b(-17, 8, 34, 18, WOOD, 2, 2.6) + p('M-5 8q3-14-4-20a10 10 0 1 1 18 0q-7 6-4 20z', '#C9955F', 2.6)}</g>`) + `<g transform="rotate(-14 -58 -30)">${b(-64, -42, 100, 10, '#C3CDD6', 2, 2.4) + [-50, -30, -10, 12].map(x => at(x, -49, .55, croquette())).join('')}</g>` + [[-22, 2], [24, 0], [30, -10]].map(([x, y]) => p(`M${x} ${y}q-3 5 0 7q3-2 0-7z`, '#D9A441', 1)).join(''), [66, 60]);
 // Fifty years ago: two children from behind, sharing something warm on a bench.
-const child = (x, girl) => at(x, 0, 1, L('M-7 20v22M7 20v22', 8) + L('M-7 20v22M7 20v22', 4, '#F0D5B8') + p('M-17 20q-3-30 7-36h20q10 6 7 36z', girl ? '#C98A7A' : '#7F8FA6', 2.4) + o(0, -32, 17, 17, '#F0D5B8', 2.4) + (girl ? p('M-18-24q-4-26 18-27t18 27q-18 7-36 0z', '#5E4A42', 2.4) : p('M-17-31q0-19 17-19t17 19q-17 5-34 0z', '#6A5A50', 2.4) + p('M-16-34q0-17 16-17t16 17z', '#8C7A5A', 2.4)));
+const child = (x, girl) => at(x, 0, 1, L('M-7 20v22M7 20v22', 8) + L('M-7 20v22M7 20v22', 4, '#F0D5B8') + p('M-17 20q-3-30 7-36h20q10 6 7 36z', girl ? '#C98A7A' : '#7F8FA6', 2.4) + o(0, -32, 17, 17, '#F0D5B8', 2.4) + (girl ? p('M-18-24q-4-26 18-27t18 27q-18 7-36 0z', '#5E4A42', 2.4) + p('M-13-19q13 7 26 0l2 7q-15 7-30 0z', '#C8584A', 2.2) + p('M4-13l8-2 3 19-9 2z', '#C8584A', 2.2) : p('M-17-31q0-19 17-19t17 19q-17 5-34 0z', '#6A5A50', 2.4) + p('M-16-34q0-17 16-17t16 17z', '#8C7A5A', 2.4)));
 add('n5kids', p('M-70 4h140v9h-140z', '#A97B4E', 2.4) + L('M-58 13v32M58 13v32', 5) + child(-24, 1) + child(24, 0) + p('M-9-4q7-7 7 3q-4 5-9 2zM9-4q-7-7-7 3q4 5 9 2z', CRUST, 1.8) + L('M-5-13q-3-4 0-7M5-13q-3-4 0-7', 1.6, W), [72, 54]);
 // Long ago: everything turns the brown of an old photograph.
 const everywhere = f => `<rect x="-60" y="-260" width="460" height="520" fill="${f}"/>`;
@@ -101,7 +101,7 @@ add('n5farover', at(0, 0, .36, over()), [20, 42]);
 add('n5box', b(-26, -24, 52, 24, '#8C5C3A', 2, 2.6) + L('M-26-15h52', 1.6) + b(-5, -19, 10, 8, '#F4C24D', 1, 1.6), [28, 26]);
 add('n5boxopen', p('M-26-24l6-18h52l-6 18z', '#A97B4E', 2.4) + b(-26, -24, 52, 24, '#8C5C3A', 2, 2.6) + at(0, -30, .5, b(-17, 8, 34, 18, WOOD, 2, 2.6) + p('M-5 8q3-14-4-20a10 10 0 1 1 18 0q-7 6-4 20z', '#C9955F', 2.6)) + b(-26, -24, 52, 24, '#8C5C3A', 2, 2.6) + b(-5, -19, 10, 8, '#F4C24D', 1, 1.6), [34, 50]);
 // Two eyes in the dark, outside a window.
-add('n5eyes', [-9, 9].map(x => p(`M${x - 7} 0q7-8 14 0q-7 8-14 0z`, '#FFE08A', 1.6) + o(x, 0, 1.8, 4.5, INK, 0)).join(''), [18, 8]);
+add('n5eyes', [-9, 9].map(x => p(`M${x - 7} 0q7-8 14 0q-7 8-14 0z`, '#8FE3C0', 1.6) + o(x, 0, 1.8, 4.5, INK, 0)).join(''), [18, 8]);
 // Life jackets, which everybody on a small boat in Japan wears. They go over somebody, so each has its own size.
 const VEST = '#F58A2A', vest = (w, h) => p(`M${-w} ${h}V${-h + 8}q1-8 7-8h${w - 12}l5 9 5-9h${w - 12}q6 0 7 8V${h}q${-w} 4 ${-2 * w} 0z`, VEST, 2.6) + L(`M0 ${-h + 9}V${h + 1}`, 1.8) + flat(-w + 1.5, h * .1, w - 3, 3.5, '#FFF6D8') + flat(1.5, h * .1, w - 3, 3.5, '#FFF6D8') + b(-5, h * .5, 10, 5, '#4A4458', 1, 1.4);
 add('n5vest', vest(20, 20), [22, 22]); add('n5vestbig', vest(25, 21), [27, 23]); add('n5vestcat', vest(19, 11), [21, 13]);
@@ -116,7 +116,7 @@ add('n5quilt', p('M-62 20V-10q0-14 16-14h90q16 0 16 14v30z', '#7FB2D9', 2.6) + p
 // Episode 5: the school.
 const FIFTH = neat(-44, -20, 'けんぞう、', 11.5) + neat(-44, -4, 'おそい！', 11.5) + rough(-44, 20, 'ごめん！', 13);
 page('5old', '学校前', 'bell', FIFTH, false); page(5, '学校前', 'bell', FIFTH);
-last(5, fresh(-43, -4, 'ともだちです。', 9.8)); last('5b', fresh(-44, -22, 'ともだちです。', 9) + haru(-44, 2, 'けんぞうさん', 11) + haru(-44, 18, 'ですか。', 11));
+memo(5, fresh(-43, -4, 'ともだちです。', 9.8)); memo('5b', fresh(-44, -22, 'ともだちです。', 9) + haru(-44, 2, 'けんぞうさん', 11) + haru(-44, 18, 'ですか。', 11));
 // A desk at the station where the stamp should be, with a printed notice.
 add('n5atschool', b(-48, -92, 96, 44, '#FFF6E3', 3, 2.8) + say(0, -74, 12.5, 'スタンプは、') + say(0, -57, 12.5, '学校にあります') + L('M0-48v8', 4) + b(-46, -40, 92, 11, '#E3B878', 2, 2.6) + L('M-38-29v28M38-29v28', 5), [50, 94]);
 // A class from behind, at their desks, and with every hand up. Nobody's hair or clothes are the same.
@@ -134,7 +134,7 @@ SET_PLACES.n5hall = wide => { const k = wide ? 1 : 1.35, y = v => v * k - (wide 
 // Episode 6: the foot bath, an hourglass that gets turned over again and again, and the new gate under its cloth.
 const SIXTH = neat(-44, -20, 'おきて！', 12.5) + rough(-44, 0, 'あと五ふん…', 10) + neat(-44, 22, 'おきて！！', 12.5);
 page('6old', '温泉', 'bath', SIXTH, false); page(6, '温泉', 'bath', SIXTH);
-last(6, fresh(-43, -16, 'はい。', 12) + fresh(-43, 2, 'おやすみ', 12) + fresh(-43, 19, 'なさい。', 12));
+memo(6, fresh(-43, -16, 'はい。', 12) + fresh(-43, 2, 'おやすみ', 12) + fresh(-43, 19, 'なさい。', 12));
 add('n5pool', p('M-112-22h224v26h-224z', '#8FCBDD', 2.8) + L('M-92-12q8-4 16 0t16 0M-20-14q8-4 16 0t16 0M50-10q8-4 16 0t16 0', 2, W) + p('M-118 0h236v44h-236z', '#B98352', 2.8) + L('M-118 14h236M-70 0v44M-20 0v44M30 0v44M80 0v44', 1.8, '#8C5C3A') + [-98, -2, 92].map(x => L(`M${x}-28q-6-9 0-17t0-17`, 2.4, W)).join(''), [120, 64]);
 add('n5stone', p('M-40 8q-4-16 14-18h54q16 2 14 18z', '#B9B4AC', 2.8) + L('M-22-3h22M10 1h16', 1.8, '#8F8A84'), [44, 12]);
 const glass = low => p('M-15-26h30q0 16-12 26q12 10 12 26h-30q0-16 12-26q-12-10-12-26z', '#EAF6FA', 2.4) + (low ? p('M-13 25q2-14 13-14t13 14z', '#F0C27A', 1.4) + p('M-7-10h14l-7 8z', '#F0C27A', 1.2) + L('M0-3v15', 1.6, '#D9A05A') : p('M-13-19h26q-2 9-13 18q-11-9-13-18z', '#F0C27A', 1.4) + L('M0-2v24', 1.6, '#D9A05A')) + b(-19, -32, 38, 7, WOOD, 2, 2.4) + b(-19, 25, 38, 7, WOOD, 2, 2.4) + L('M-17-25v50M17-25v50', 2.4, '#8C5C3A');
@@ -154,7 +154,7 @@ const catbody = p('M-18 30q-6-22 6-30h22q14 10 8 30z', '#4B4B5E', 2.6) + p('M17 
 add('n5othercat', catbody, [32, 32]);
 const SEVENTH = rough(-44, -22, 'こわくない！', 10) + neat(-44, -2, 'うそ！', 13) + rough(-44, 20, 'こわい…', 12);
 page('7old', 'トンネル', 'tunnel', SEVENTH, false); page(7, 'トンネル', 'tunnel', SEVENTH);
-last(7, haru(-43, -8, 'けんぞうさんの', 9.4) + haru(-43, 10, 'ねこですか。', 9.4)); last('7b', haru(-43, -30, 'けんぞうさんの', 8.5) + haru(-43, -18, 'ねこですか。', 8.5) + fresh(-43, 4, 'いいえ。', 11) + fresh(-43, 20, 'みんなの', 11) + fresh(-43, 35, 'ねこです。', 11));
+memo(7, haru(-43, -8, 'けんぞうさんの', 9.4) + haru(-43, 10, 'ねこですか。', 9.4)); memo('7b', haru(-43, -30, 'けんぞうさんの', 8.5) + haru(-43, -18, 'ねこですか。', 8.5) + fresh(-43, 4, 'いいえ。', 11) + fresh(-43, 20, 'みんなの', 11) + fresh(-43, 35, 'ねこです。', 11));
 // A small station inside the tunnel: brick arch, lamps, and a platform with a yellow line.
 SET_PLACES.n5deep = () => flat(-60, -260, 460, 480, '#6B6478') + many(9, r => L(`M-60 ${-40 + r * 24}H400`, 1.4, '#565064') + many(12, i => L(`M${-50 + i * 40 + (r % 2) * 20} ${-40 + r * 24}v24`, 1.4, '#565064'))) + p('M60 152V86q0-62 74-62t74 62v66z', '#17152A', 3) + p('M50 152V84q2-70 84-70t84 70v68h-10V86q0-62-74-62t-74 62v66z', '#B98C72', 2.6) + [24, 244].map(x => L(`M${x} -40V26`, 2.4) + p(`M${x - 12} 38q12-22 24 0z`, '#F4C24D', 2.4) + o(x, 40, 5, 4, '#FFF6D8', 1.6)).join('') + flat(-60, 152, 460, 120, '#A9A2AE') + L('M-60 152H400', 2.4) + flat(-60, 158, 460, 5, '#F4C24D');
 // The carriage while the train is inside the tunnel: the same seats and straps, with nothing but dark behind the glass.
@@ -164,7 +164,7 @@ SET_PLACES.n5tunneltrain = wide => backdrop('carriage', wide).replace(/fill="([^
 // Episode 8: an orchard in the fall, a bear's notebook, and the box under the biggest tree.
 const EIGHTH = neat(-44, -20, '八つ', 14) + neat(-44, -4, '食べました！', 10.5) + rough(-44, 17, '九つ…', 13) + rough(-44, 34, 'おなか いたい', 9.5);
 page('8old', 'りんご山', 'apple', EIGHTH, false); page(8, 'りんご山', 'apple', EIGHTH);
-last(8, haru(-43, -8, 'りんごは、', 11) + haru(-43, 10, 'おいしいですか。', 9)); last('8b', haru(-43, -30, 'りんごは、', 8.5) + haru(-43, -18, 'おいしいですか。', 8.5) + fresh(-43, 4, 'はい。', 12) + fresh(-43, 21, '一つ、', 12) + fresh(-43, 37, 'どうぞ。', 12));
+memo(8, haru(-43, -8, 'りんごは、', 11) + haru(-43, 10, 'おいしいですか。', 9)); memo('8b', haru(-43, -30, 'りんごは、', 8.5) + haru(-43, -18, 'おいしいですか。', 8.5) + fresh(-43, 4, 'はい。', 12) + fresh(-43, 21, '一つ、', 12) + fresh(-43, 37, 'どうぞ。', 12));
 const fruit = (x, y, k = 1, c = '#D9473F') => at(x, y, k, p('M0-5q-4-4-9-1q-5 4-2 10q3 7 7 6q4-1 4-1t4 1q4 1 7-6q3-6-2-10q-5-3-9 1z', c, 2) + L('M0-5q0-4 2-6', 1.8) + L('M-6 0q0 3 1 5', 1.6, '#F6B5AC'));
 const appletree = (x, y, k) => at(x, y, k, p('M-7 0q3-26-3-44h20q-6 18-1 44z', '#9A6B48', 2.6) + p('M-46-54q-12-20 8-30q2-22 26-20q16-14 32 0q24-2 24 20q18 12 6 30q-10 14-28 8q-18 10-36 0q-22 6-32-8z', '#7FB069', 2.8) + [[-30, -62], [-12, -84], [10, -64], [28, -82], [32, -58], [-8, -56]].map(([a, c]) => fruit(a, c, .62)).join(''));
 SET_PLACES.n5orchard = wide => { const k = wide ? 0 : 20; return flat(-60, -260, 460, 480, '#E8F2F5') + p('M-60 110q60-62 130-26q50-50 120-14q70-40 210 20v60H-60z', '#C9A66B', 2) + p('M-60 126q110-34 240-10t220-8v30H-60z', '#B9C98A', 2) + flat(-60, 128 + k, 460, 140, '#A9C97E') + [[14, 146], [88, 138], [254, 138], [326, 148]].map(([x, y], i) => appletree(x, y + k, [1.05, .86, .86, 1.1][i])).join('') + L(`M40 ${164 + k}l3-6l3 6M180 ${158 + k}l3-6l3 6M286 ${176 + k}l3-6l3 6`, 1.6, '#7C9A58'); };
@@ -180,9 +180,11 @@ add('n5notestamp', noted(bear(-24, 'スタンプの はこ', 15) + bear(4, '大�
 add('n5notekenzo', noted(bear(-34, '水曜日', 11, '#8C7A6C') + bear(-12, 'けんぞうさん', 17) + bear(12, 'りんご 三つ', 15) + bear(36, 'ねこが きました', 14)), [98, 58]);
 // Episode 9: a railroad made of sand, shells, and the sea in a phone.
 const NINTH = neat(-44, -18, '海！！', 16) + rough(-44, 14, 'しょっぱい！', 11);
-page('9old', '海', 'shell', NINTH, false); page(9, '海', 'shell', NINTH);
-last(9, haru(-43, -8, 'けんぞうさんは、', 9) + haru(-43, 10, 'どこですか。', 11)); last('9b', haru(-43, -30, 'けんぞうさんは、', 8) + haru(-43, -18, 'どこですか。', 8.5) + fresh(-43, 8, '終点', 16) + fresh(-43, 29, 'です。', 13));
+page('9old', '海', 'waves', NINTH, false); page(9, '海', 'waves', NINTH);
+memo(9, haru(-43, -8, 'けんぞうさんは、', 9) + haru(-43, 10, 'どこですか。', 11)); memo('9b', haru(-43, -30, 'けんぞうさんは、', 8) + haru(-43, -18, 'どこですか。', 8.5) + fresh(-43, 8, '終点', 16) + fresh(-43, 29, 'です。', 13));
 const shell = (x, y, k = 1, turn = 0, c = '#F7C6B8') => at(x, y, k, p('M15-19q-13 1-22 9q-13 6-12 17q3 12 17 10q12-2 14-14q4-9 3-22z', c, 2.6) + p('M-15 5q5-9 13-4q5 6-2 12q-9 3-11-8z', '#FFE9E1', 2) + L('M-7-10q11 1 19 13M1-15q7 2 13 9M8-18q3 1 6 4', 1.8, '#D98A7C'), turn);
+// An apple with one slice cut out, and the slices on a plate: somebody has tasted it.
+add('n5cutapple', o(0, 0, 40, 6, W, 2.4) + p('M-27-15q-1-14 11-12q4 2 4 2q5-3 9-1q9 3 5 15q-4 11-12 9q-2-1-3-1q-8 3-14-12z', RED, 2.6) + p('M-15-24q1 11 0 21q9-3 11-13z', '#FFF6D8', 2) + L('M-15-25q0-5 4-8', 2.4) + [[14, -4], [25, -2]].map(([x, y]) => p(`M${x - 8} ${y - 4}q8-7 16 0q-3 8-8 8t-8-8z`, '#FFF6D8', 2) + L(`M${x - 8} ${y - 4}q3 8 8 8t8-8`, 2.6, RED)).join(''), [42, 36]);
 add('n5shell', shell(0, 0), [22, 21], [0, 14, 44, 0]);
 const sandy = '#E3BE7C', wet = '#C99C58', hut = (x, y, k) => at(x, y, k, p('M-15 0v-16h30v16z', sandy, 2.4) + p('M-20-15l20-14l20 14z', wet, 2.4) + p('M-4 0v-8h8v8z', wet, 1.6));
 add('n5sandline', L('M-132 12H84', 9, wet) + L('M-132 8H84M-132 16H84', 1.8, '#8F6A38') + many(18, i => L(`M${-126 + i * 12} 5v14`, 1.8, '#8F6A38')) + hut(-112, 2, 1) + hut(-46, 2, 1) + hut(20, 2, 1) + hut(74, 2, 1.25) + at(-14, 8, 1, p('M-22 0v-13q0-3 3-3h38q3 0 3 3v13z', sandy, 2.4) + b(-16, -12, 8, 6, wet, 1, 1.4) + b(-4, -12, 8, 6, wet, 1, 1.4) + b(8, -12, 8, 6, wet, 1, 1.4)), [138, 34]);
@@ -193,7 +195,7 @@ SET_PLACES.n5sandtop = () => flat(-60, -260, 460, 480, '#F3DDA8') + many(24, i =
 // Episode 10: a long iron bridge over a valley, the small station on its far side, and an express that doesn't stop.
 const TENTH = neat(-44, -20, '下、見て！', 12) + rough(-44, 2, '見ない！！', 11) + neat(-44, 24, '目、あけて！', 11);
 page('10old', '橋', 'bridge', TENTH, false); page(10, '橋', 'bridge', TENTH);
-last(10, fresh(-43, -4, 'あと', 15) + fresh(-43, 18, '二つです。', 14)); last('10b', fresh(-43, -30, 'あと', 10) + fresh(-43, -16, '二つです。', 10) + haru(-43, 8, '待っていて', 11.5) + haru(-43, 26, 'ください。', 11.5));
+memo(10, fresh(-43, -4, 'あと', 15) + fresh(-43, 18, '二つです。', 14)); memo('10b', fresh(-43, -30, 'あと', 10) + fresh(-43, -16, '二つです。', 10) + haru(-43, 8, '待っていて', 11.5) + haru(-43, 26, 'ください。', 11.5));
 const iron = '#B5604C', truss = (x, y, n, w, h, lw) => L(`M${x} ${y}h${n * w}M${x + w / 2} ${y - h}h${(n - 1) * w}` + many(n, i => `M${x + i * w} ${y}l${w / 2} ${-h}l${w / 2} ${h}`), lw + 2.6) + L(`M${x} ${y}h${n * w}M${x + w / 2} ${y - h}h${(n - 1) * w}` + many(n, i => `M${x + i * w} ${y}l${w / 2} ${-h}l${w / 2} ${h}`), lw, iron);
 SET_PLACES.n5bridge = () => flat(-60, -260, 460, 480, '#DCE7EE') + p('M-60 120L20 40l60 60 70-76 80 80 60-50 130 90v120H-60z', '#A9C4BE', 2) + p('M-60 150L-10 96q30 20 40 110H-60zM400 150L350 96q-30 20-40 110h90z', '#8FB183', 2.4) + p('M30 200q60-40 140-30t140 30z', '#7FBBD0', 2) + [92, 250].map(x => p(`M${x - 8} 190l4-82h8l4 82z`, '#C9C2B4', 2.4)).join('') + truss(-20, 108, 10, 38, 26, 3.4) + L('M-60 112H400', 6) + L('M-60 112H400', 3, '#8C8B92');
 add('n5localfar', b(-34, -15, 68, 20, '#F4C24D', 4, 2.4) + b(-28, -10, 11, 8, '#CDEBF7', 1, 1.6) + b(-12, -10, 11, 8, '#CDEBF7', 1, 1.6) + b(4, -10, 11, 8, '#CDEBF7', 1, 1.6) + b(20, -10, 8, 13, '#CDEBF7', 1, 1.6) + flat(-33, 1, 66, 3, '#3F8F72'), [36, 18]);
@@ -205,14 +207,14 @@ add('n5snailscarf', p('M-15-6q15 7 30 0l1 9q-16 7-32 0z', '#D9534A', 2.4) + p('M
 // The same carriage out in the mountains: hills behind the glass.
 SET_PLACES.n5hilltrain = wide => backdrop('carriage', wide).replace(/fill="([^"]+)"/g, (m, c) => `fill="${{ ...PAINT, '#C9C8CC': '#CFE3EC' }[c] || c}"`).replace(line('64 81V62'), '<path d="M61 72l34-22 26 16 40-26 9 8v33H61zM173 50l26 18 36-26 44 30v9H173z" fill="#A9C4BE" stroke="#1B1B1F" stroke-width="1.4"/>').replace(line('70 44h40'), '').replace(/(<rect x="58" y="22" width="224" height="62" rx="7" fill=")[^"]+/, '$1#E4EFF3');
 // Episode 11 starts here: the question that gives Grandma her name.
-last(11, fresh(-43, -14, 'ちよさんは、', 12) + fresh(-43, 8, '元気ですか。', 12));
+memo(11, fresh(-43, -14, 'ちよさんは、', 12) + fresh(-43, 8, '元気ですか。', 12));
 // A field of snow: white hills, bare trees, a shelter, and a stamp desk somewhere under one of the heaps.
 const ELEVENTH = neat(-44, -20, 'もう、', 12.5) + neat(-44, -4, '帰ります。', 12.5) + rough(-44, 20, 'どうぞ！', 14);
 const rubbed = say(-26, 40, 6.5, 'ごめん', '#CDB894');
 page('11old', '雪の原', 'snow', ELEVENTH + rubbed, false); page(11, '雪の原', 'snow', ELEVENTH + rubbed);
 add('n5erased', p('M-130-62h260v124h-260z', '#F6E7C8', 2.8) + L('M-120 44q120-8 240 0', 1.4, '#C9AE82') + [[-44, 0], [0, 4], [44, -2]].map(([x, y], i) => say(x, y + 14, 44, 'ごめん'[i], '#D9C6A2')).join('') + many(9, i => L(`M${-80 + i * 20} ${-24 + (i * 13) % 30}l16 10`, 3, '#F9EFD8')), [132, 64]);
-last('11b', fresh(-43, -28, 'ちよさんは、', 9.5) + fresh(-43, -14, '元気ですか。', 9.5) + haru(-43, 10, 'はい。', 12) + haru(-43, 28, '元気です。', 12));
-last('11c', fresh(-43, -6, 'よかった', 14) + fresh(-43, 14, 'です。', 14) + o(-22, 30, 6, 5, '#E3CFA4', 0) + o(-58, 34, 3.5, 3, '#E3CFA4', 0));
+memo('11b', fresh(-43, -28, 'ちよさんは、', 9.5) + fresh(-43, -14, '元気ですか。', 9.5) + haru(-43, 10, 'はい。', 12) + haru(-43, 28, '元気です。', 12));
+memo('11c', fresh(-43, -6, 'よかった', 14) + fresh(-43, 14, 'です。', 14) + o(-22, 30, 6, 5, '#E3CFA4', 0) + o(-58, 34, 3.5, 3, '#E3CFA4', 0));
 SET_PLACES.n5snow = wide => { const k = wide ? 0 : 22; return flat(-60, -260, 460, 480, '#D5E1EB') + p('M-60 120q90-70 190-26t270-10v90H-60z', '#EDF3F7', 2) + [[22, 128, 1], [300, 122, .9], [330, 132, 1.2]].map(([x, y, s]) => at(x, y + k, s, L('M0 0V-62M0-30l-14-14M0-40l15-15M0-52l-9-10M-8-38l-9 1M9-49l9 1', 4.4, '#7A6A66') + L('M-15-45l12 11M15-56l-12 12', 2.4, W))).join('') + p(`M-60 ${134 + k}q110-22 220-4t240-6v140H-60z`, '#FFFFFF', 2.4) + L(`M10 ${166 + k}q20-6 40 0M210 ${158 + k}q20-6 40 0M130 ${184 + k}q16-5 32 0`, 1.8, '#C3D3E0'); };
 const heap = p('M-44 20q2-40 30-42q16-12 34 2q26 6 26 40z', '#FFFFFF', 2.8) + L('M-24 6q8-12 18-10M10-8q12 2 14 12', 1.8, '#C3D3E0');
 add('n5heap', heap, [48, 24]);
@@ -229,11 +231,11 @@ add('n5house', cottage(false), [110, 124]); add('n5houseopen', p('M-34 0h44l34 2
 // The carriage at night, with stars going by.
 SET_PLACES.n5startrain = wide => SET_PLACES.n5tunneltrain(wide).replaceAll('#23203A', '#2B3166').replace(line('76 74l26-30'), many(14, i => o(68 + (i * 31) % 206, 42 + (i * 17) % 36, 1.3, 1.3, '#FFF6D8', 0)));
 // The last page, close: the empty ring, and the words in it.
-add('n5waiting', p('M-120-62h240v124h-240z', '#F6E7C8', 2.8) + say(0, -42, 13, '終点', BROWN) + `<circle cy="8" r="44" fill="none" stroke="#C9AE82" stroke-width="2.4" stroke-dasharray="6 6"/>` + fresh(0, 14, '待っています', 13), [122, 64]);
+add('n5waiting', p('M-120-62h240v124h-240z', '#F6E7C8', 2.8) + say(0, -42, 13, '終点', BROWN) + `<circle cy="8" r="44" fill="none" stroke="#C9AE82" stroke-width="2.4" stroke-dasharray="6 6"/>` + fresh(0, 4, '待っています', 12) + fresh(0, 21, 'コロッケは、', 8.5) + fresh(0, 32, 'おいしかった', 8.5) + fresh(0, 43, 'ですか。', 8.5), [122, 64]);
 // After the tutor review: the other bank of the river, snow in the air, a second train, and a cat on its way out.
 SET_PLACES.n5riverfar = wide => `<g transform="translate(340 0) scale(-1 1)">${SET_PLACES.n5river(wide)}</g>`;
 add('n5snowlump', p('M-24 4q-4-14 10-15q6-10 18-5q14-4 17 8q9 8-3 14q-10 8-20 4q-16 4-22-6z', '#FFFFFF', 2.4) + [[-32, 10], [30, 14], [-20, -18], [26, -16]].map(([x, y]) => o(x, y, 3, 3, '#FFFFFF', 1.6)).join(''), [38, 24]);
-add('n5seatrain', b(-34, -15, 68, 20, '#F4F2EC', 4, 2.4) + flat(-32, -1, 64, 4, '#2F7FB8') + b(-28, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(-12, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(4, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(20, -11, 8, 13, '#CDEBF7', 1, 1.6), [36, 18]);
+add('n5seatrain', b(-34, -15, 68, 20, '#4C9BD3', 4, 2.4) + flat(-32, -1, 64, 4, '#F4F2EC') + b(-28, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(-12, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(4, -11, 11, 8, '#CDEBF7', 1, 1.6) + b(20, -11, 8, 13, '#CDEBF7', 1, 1.6), [36, 18]);
 add('n5windowtail', b(-50, -41, 50, 80, '#F2A877', 0, 2.4) + b(0, -41, 50, 80, '#F2A877', 0, 2.4) + b(-50, -41, 16, 80, '#FFF6E2', 0, 2.4) + p('M8 39q-2-22 12-26q14-2 10-14', 'none', 9) + L('M8 39q-2-22 12-26q14-2 10-14', 5, '#4B4B5E') + L('M-58 40H58', 4), [60, 46]);
 // Haru's brown coat with the collar showing, for when somebody else has the scarf. It lies over the coat and scarf, with its zero at the feet.
 add('n5collar', p('M-17-101q17 7 34 0l2 10v25q-18 6-37 0v-24z', '#C98A5A', 0) + p('M-15-101q15 8 30 0l4 10l-13 11l-6-9l-6 9l-13-11z', '#B5733F', 2.4) + L('M0-88v24', 1.9) + o(4, -76, 1.4, 1.4, '#FFF6EC', 1.2) + o(4, -68, 1.4, 1.4, '#FFF6EC', 1.2), [30, 110]);

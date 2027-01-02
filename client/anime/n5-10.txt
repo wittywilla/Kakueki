@@ -164,7 +164,7 @@ maimai 262 proud
 + n5collar 60 190 110
 + n5snailscarf 229 174 112
 * sound applause
-ハル> 一番[いちばん] です から 、 マフラー を どうぞ ！ | (You) {です are} {一番 first}, {から so} {どうぞ please take} the {マフラー scarf}!
+ハル> 一番[いちばん] です から 、 今日[きょう] は 、 マフラー を どうぞ ！ | (You) {です are} {一番 first}, {から so} {どうぞ please take} the {マフラー scarf} for {今日 today}!
 * wait .8
 &= oops | どちら も 遅[おそ]い | Both Slow | 遅い is "slow" and "late". It's true sometimes, but the one who hears it may need a minute.
 ^ 「 遅[おそ]い 」 は 、 「 速[はや]い 」 の 反対[はんたい] です 。 「 早[はや]い 」 の 反対[はんたい] も 、 「 遅[おそ]い 」 です 。
@@ -215,8 +215,8 @@ box> あと 二[ふた]つ です 。 | {二つ Two} {あと more}. | write
 ハル> 「 待[ま]って=待つ いて=いる ください 。 」 | "{ください Please} {待って wait}." | write
 * wait 1
 &= next | 雪[ゆき] と 、 おばあちゃん の 名前[なまえ] | Snow, and Grandma's Name
-[tabletop close time=night] The back of the book again. New words in crooked black letters.
-* noise wind
+[tabletop close time=dawn] The next morning, and the back of the book again. New words in crooked black letters.
+* noise birds
 + n5last11 170 100 155
 ハル> 「 ちよ さん は 、 元気[げんき] です か 。 」 | "{です Is} {ちよ Chiyo} {元気 well}?" | off
 * wait 1

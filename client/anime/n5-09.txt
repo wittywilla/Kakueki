@@ -2,7 +2,7 @@
 @ kind anime
 @ series my-first-local-train 9
 @ subtitles on
-@ about Haru wants Grandma to hear the sea. Grandma knows this beach better than Haru thinks. She always came as far as here, and never any farther.
+@ about Haru wants Grandma to hear the sea. Grandma knows this beach better than Haru thinks. By herself, she always came as far as here, and never any farther.
 @ stamp round single #1F6F8B #C2410C | 海 | UMI | waves 50 68 120; sun 50 40 60
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike
@@ -22,9 +22,9 @@
 @ word ニャー | meow
 @ word しょっぱい | salty
 @ word 昨日[きのう] | yesterday
-[room wide] Grandma and Haru sit at the low table. On it there's a red apple.
+[room wide] Grandma and Haru sit at the low table. On it there's a red apple on a plate, with two slices cut out.
 + lowtable 170 198 84
-+ apple 170 158 60
++ n5cutapple 170 162 100
 gran 92 happy pose=seiza
 haru 248 plain pose=seiza
 ハル> この りんご は 、 けんぞう さん から です 。 | {この This} {りんご apple} {です is} {から from} {けんぞう Kenzō}.
@@ -73,7 +73,7 @@ haru happy
 gran 170 sad ear,down hold=phone,l
 * wait .8
 * mark here
-おばあちゃん> … 行[い]かなかった=行く 。 わたし は 、 いつも 、 ここ まで 。 | ...(I) {行かなかった didn't go}. {わたし I} {いつも always} (came) {まで as far as} {ここ here}.
+おばあちゃん> … 一人[ひとり] で は 、 行[い]かなかった=行く 。 いつも 、 ここ まで 。 | ...(I) {行かなかった didn't go} {一人 by myself}. {いつも Always} {まで as far as} {ここ here}.
 * wait 1.2
 [beach mid] Haru isn't smiling now.
 haru 120 sad down,hold hold=phone,r
@@ -221,12 +221,12 @@ box> 終点[しゅうてん] です 。 | {終点 The last stop}. | write
 &= next | 早[はや]い マイマイ | Early Maimai
 [platform wide] A platform in a strong wind. Haru leans against the wind, and Mike holds their cap with one paw.
 * noise wind
-haru 110 shock up,up
+haru 110 shock up,up wear=scarf
 mike 232 shock hold,down
 車掌> 風[かぜ] が 強[つよ]い です から 、 電車[でんしゃ] は 止[と]まります=止まる 。 | {風 The wind} {です is} {強い strong}, {から so} the {電車 train} will {止まります stop}. | off
 ハル> … マイマイ さん は ？ | ...{マイマイ Maimai}?
-? おばあちゃん は 、 どこ まで 行[い]きました=行く か 。 | 海[うみ] まで です 。 | 橋[はし] まで です 。 | 終点[しゅうてん] まで です 。
-= here | いつも、ここまで: she came to the sea many times, but never went any farther. | How far did Grandma go?
+? おばあちゃん は 、 一人[ひとり] で 、 どこ まで 行[い]きました=行く か 。 | 海[うみ] まで です 。 | 橋[はし] まで です 。 | 終点[しゅうてん] まで です 。
+= here | いつも、ここまで: she came to the sea by herself many times, but never went any farther. | How far did Grandma go by herself?
 ^ おばあちゃん は 、 「 いつも 、 ここ まで 」 と 言[い]いました=言う 。 ここ は 、 海[うみ] です 。
 ? 駅[えき] の 猫[ねこ] の 仕事[しごと] は 、 何[なん] です か 。 | 小[ちい]さい 物[もの] を 持[も]って=持つ 行[い]きます=行く 。 | スタンプ を 作[つく]ります=作る 。 | 電車[でんしゃ] を 止[と]めます=止める 。
 = cats | Letters, apples, shells. So that's how the book goes up and down the line. | What do station cats do?
