@@ -84,6 +84,8 @@ Put a reading after every kanji: `駅[えき]`. Put spaces between words, so tha
 
 Each voice is a letter, listed in [Voices](VOICES.md), or `-` for nobody. Two people in an episode shouldn't share one. There are 40 ready-made people, 10 animals and a small robot to use, and `@ person` builds a new one from parts. [People for stories](PEOPLE.md) shows them all. A series also has `@ studio Japanese | English`, `@ theme name`, and `@ season number episodes | Japanese | English` for each season.
 
+`@ watch in order` or `@ watch any order` says how the series is watched, and the library shows it. A series that says nothing is watched in order. Choose any order only if no episode leans on an earlier one: no clue, no friend already made, no joke that started before. `@ after my-first-series` is for a series that should be watched after another one. Nothing is ever locked. People who jump ahead are told once, and can carry on.
+
 `@ stamp wavy double #0B6291 #A33A6B | 欠番 | 0:13 | train 50 52 140; cloud 74 28 44 ink=2` is the stamp people earn by finishing the episode: shape, border and two inks, then the words at the top and bottom, then up to 12 pictures with their place and size. After changing one of ours, run `node scripts/anime-stamps.js`.
 
 ### People
@@ -119,7 +121,7 @@ Everything a scene's description names has to be in its picture. `test/anime-sce
 
 ### The order in the library
 
-The library lists series in the order of `ANIME-SERIES.md`. After you add a series there, or change a title or a step, run `node scripts/anime-order.js`. A series' title must be the same in both places, or a test fails.
+The library lists series in the order of `ANIME-SERIES.md`. After you add a series there, change a title or a step, or change an `@ watch` or `@ after` line, run `node scripts/anime-order.js`. A series' title must be the same in both places, or a test fails.
 
 ### Answers and endings
 

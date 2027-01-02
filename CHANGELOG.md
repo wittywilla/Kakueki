@@ -8,6 +8,7 @@
 - **Whose voices these are:** wherever you can get the voice, and in Settings, Kakueki now says who the recordings belong to, and links to every voice's terms in English and easy Japanese. You can read it offline.
 - **A much bigger cast for the stories:** 40 new people, 10 new animals, a small household robot and a talking sneaker, and a way to build more people and animals in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
 - **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
+- **See which order to watch an anime in.** A series that tells one story shows its episodes as numbered stops on a line, with “Start here” or “Watch next” on the right one. Series you can watch in any order say so, and so does a series that comes after another one. If you jump ahead, the television tells you and lets you play it anyway.
 - When an episode ends, the main button is the next episode. Everything else says what it does.
 - Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.

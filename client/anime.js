@@ -1,7 +1,8 @@
 // Plays the anime on an old tube TV. An episode is a text file (docs/STORIES.md): this turns its steps into moving figures, voices and questions.
 import { h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet as openSheet, toast, dayId, shuffle, muted, silent, speedBtn, pace } from './core.js';
 import { choose, placeIn, putPlace, sendNow } from './watched.js';
-import { takeStart } from './anime-library.js';
+import { takeStart, playLink } from './anime-library.js';
+import { tooSoon, anyOrder } from './anime-shelf.js'; import { B } from './anime-words.js';
 import { endScreen } from './anime-end.js';
 import { plain, parseTokens } from './text.js';
 import { parseStories, litTogether } from './story-text.js';
@@ -61,12 +62,14 @@ export async function watchAnime(id) {
   const world = h('div.tvworld'), shade = h('div.tvlight'), sky = h('div.tvsky'), snow = h('div.tvsnow'), osd = h('div.tvosd', { 'aria-hidden': 'true' }), cardBox = h('div.tvcard'), pic = h('div.tvpic', { role: 'img' }, world, sky, shade);
   // Labels that are only read aloud can't hold both languages, so they're written again when the switch changes.
   const labels = [], named = (el, key) => { const put = k => { key = k ?? key; const s = say1(key); el.setAttribute('aria-label', s); el.lang = onlyJa() ? 'ja' : 'en'; if (el.title !== undefined && el.matches('button')) el.title = s; }; labels.push(put); put(); el.rename = put; return el; }, describe = (en, ja) => { pic.setAttribute('aria-label', onlyJa() && ja ? plain(ja) : en); pic.lang = onlyJa() && ja ? 'ja' : 'en'; }; describe(...pair('isoff'));
-  const start = h('div.tvstarts'), resumeB = () => { const p = placeIn(a.id); fill(start, p && h('button.tvstart', { type: 'button', onclick: () => power(p) }, h('span', { 'aria-hidden': 'true' }, '▶'), p.name ? T('from', p.name, chapters.filter(c => c[0] <= p.s).at(-1)?.[1].jp || m.title) : T('resume')), h('button.tvstart' + (p ? '.less' : ''), { type: 'button', onclick: () => power() }, !p && h('span', { 'aria-hidden': 'true' }, '▶'), p ? T('restart') : T('on'))); }; resumeB();
+  const start = h('div.tvstarts'), early = () => { const t = tooSoon(a); if (!t) return false; const f = t.a, any = anyOrder(f.series), go = placeIn(f.id);
+    const note = c => h('p.tvearly' + c, t.series ? B('earlyafter', f.show, f.showJa) : B('early', f.n)); fill(sub, note('.under')); // a small television has no room for it, so there it goes underneath
+    fill(start, note(''), playLink('a.tvstart', f, {}, h('span', { 'aria-hidden': 'true' }, '▶'), h('span', t.series ? B('thatfirst') : any ? B(go ? 'contone' : 'playone', f.en, f.title) : B(go ? 'contep' : 'startep', f.n))), h('button.tvstart.less', { type: 'button', onclick: () => power() }, anyOrder(a.series) ? B('anywayone') : B('anyway', a.n))); return true; }, resumeB = () => { if (early()) return; const p = placeIn(a.id); fill(start, p && h('button.tvstart', { type: 'button', onclick: () => power(p) }, h('span', { 'aria-hidden': 'true' }, '▶'), p.name ? T('from', p.name, chapters.filter(c => c[0] <= p.s).at(-1)?.[1].jp || m.title) : T('resume')), h('button.tvstart' + (p ? '.less' : ''), { type: 'button', onclick: () => power() }, !p && h('span', { 'aria-hidden': 'true' }, '▶'), p ? T('restart') : T('on'))); };
   const screen = h('div.tvscreen.off', pic, cardBox, osd, snow, h('div.tvglass', { 'aria-hidden': 'true' }), start);
   const knob = (cls, key, f) => named(h('button.tvknob.' + cls, { type: 'button', onclick: f }, h('i')), key), dial = knob('channel', 'nextscene', () => { turn(dial, 45); hop(1); }), back1 = knob('small', 'lastscene', () => { turn(back1, -45); hop(-1); }), lamp = named(h('button.tvpower', { type: 'button', onclick: () => (on ? off() : power(placeIn(a.id))) }, h('i')), 'on');
   const turn = (el, d) => { el.turned = (el.turned || 0) + d; el.firstChild.style.rotate = el.turned + 'deg'; };
   const tv = h('div.tv', h('div.tvears', { 'aria-hidden': 'true' }, h('i'), h('i')), h('div.tvbody', screen, h('div.tvpanel', h('span.tvbrand', { 'aria-hidden': 'true' }, '各駅'), dial, back1, h('span.tvgrille', { 'aria-hidden': 'true' }), lamp)), h('div.tvlegs', { 'aria-hidden': 'true' }, h('i'), h('i')));
-  const sub = h('div.tvsubs'), says = h('div.vh', { role: 'status' }), desk = h('div.tvdesk', sub, says), script = h('ol.tvscript'), wrap = h('div.tvwrap', h('div.tvset', tv, desk));
+  const sub = h('div.tvsubs'), says = h('div.vh', { role: 'status' }), desk = h('div.tvdesk', sub, says), script = h('ol.tvscript'), wrap = h('div.tvwrap', h('div.tvset', tv, desk)); resumeB();
   const icon = (d, key, f, cls = '') => { const b = named(h('button.tvbtn' + cls, { type: 'button', onclick: f }), key); b.innerHTML = `<svg viewBox="0 0 24 24" aria-hidden="true"><path d="${d}"/></svg>`; return b; };
   const PLAY = 'M7 4v16l13-8z', PAUSE = 'M6 4h4v16H6zM14 4h4v16h-4z', playB = icon(PLAY, 'play', () => (!on ? power(placeIn(a.id)) : playing ? pause() : play()), '.big'), showPlay = () => { playB.querySelector('path').setAttribute('d', playing ? PAUSE : PLAY); playB.rename(playing ? 'pause' : 'play'); wrap.classList.toggle('paused', !playing); };
   const toggle = (key, v, f) => h('button.btn.quiet', { type: 'button', 'aria-pressed': String(v), onclick: e => e.currentTarget.setAttribute('aria-pressed', String(f())) }, T(key));
@@ -222,11 +225,11 @@ export async function watchAnime(id) {
     if (song) { song.onended = null; song.pause(); } fill(cardBox); cardBox.className = 'tvcard'; if (me === token) onScreen(clock);
   }
   async function power(from) {
-    if (on) return; on = true; done = false; start.hidden = true; lamp.rename('off'); tv.classList.add('tv-lit'); describe(`${series.en}. ${m.en}.`, `${series.title} 。 ${m.title} 。`); const me = ++token; playing = true; showPlay(); wake();
+    if (on) return; on = true; done = false; start.hidden = true; fill(sub); lamp.rename('off'); tv.classList.add('tv-lit'); describe(`${series.en}. ${m.en}.`, `${series.title} 。 ${m.title} 。`); const me = ++token; playing = true; showPlay(); wake();
     if (series.theme && !song) { song = new Audio(`/anime/themes/${series.theme}.mp3`); song.volume = .8; if (!muted()) song.play().then(() => song.pause(), () => {}); } // started by the tap, which phones insist on
     const was = from; at = was ? { s: was.s, i: was.i } : { s: 0, i: 0 }; reel = [...base]; answers = was ? { ...was.answers } : {}; shown = -1; screen.classList.remove('off'); screen.classList.add('warming'); await wait(still() ? 50 : 1100); screen.classList.remove('warming'); if (me !== token) return; await fuzz(450); if (!was) await titles(me, true); if (me === token) { caption(null); if (was) { if (was.s >= base.length) reel = [...base, ...after()]; if (was.s < reel.length) { const r = reel; jump(was.s, Math.min(was.i, reel[was.s].steps.length)); reel = r; } else at = { s: 0, i: 0 }; } play(); } else if (location.hash === here && on) { fill(cardBox); cardBox.className = 'tvcard'; }
   }
-  function off() { pause(); song?.pause(); on = false; done = false; replay = null; osd.textContent = ''; resumeB(); fill(cardBox); cardBox.className = 'tvcard'; fill(sub); line = null; tv.classList.remove('tv-lit'); screen.classList.add('off'); start.hidden = false; lamp.rename('on'); describe(...pair('isoff')); }
+  function off() { pause(); song?.pause(); on = false; done = false; replay = null; osd.textContent = ''; fill(cardBox); cardBox.className = 'tvcard'; fill(sub); resumeB(); line = null; tv.classList.remove('tv-lit'); screen.classList.add('off'); start.hidden = false; lamp.rename('on'); describe(...pair('isoff')); }
   // ---------- Ponkotsu's quiz show: what happened, and why ----------
   const ends = m.asks.filter(x => !x.now); let wrong = 0;
   const host = (lcd, mood, arms = 'hip up') => { const f = fig1('ponkotsu', 170, mood, { face: 1, a: arms, lcd }, 'wide'); world.innerHTML = svg(room('stage', true) + `<g transform="translate(170 192)"><g class="tvpose">${drawn(f)}</g></g>`); world.className = 'tvworld'; shown = -1; light(); weather(); describe(...pair('host')); };
@@ -261,5 +264,5 @@ export async function watchAnime(id) {
   setScene(0); wrap.classList.add('paused');
   document.body.classList.toggle('onlyja', onlyJa()); language();
   fill(app, h('header.phead.tvhead', named(h('button.x', { onclick: () => go('#/library/anime/' + a.series) }, '×'), 'close'), h('strong.gname', both(series.en, series.title)), !silent() && h('div.row.tools', speedBtn())), h('main.page.anime', { tabindex: -1 }, h('h1.vh', both(`${series.en}: ${m.en}`, `${series.title} ： ${m.title}`)), wrap)); scrollTo(0, 0);
-  const soon = takeStart(id); if (soon) power(soon.fresh ? undefined : placeIn(a.id)); // somebody pressed Play on the way here
+  const soon = takeStart(id); if (soon?.ask && tooSoon(a)) start.querySelector('a').focus({ preventScroll: true }); else if (soon) power(soon.fresh ? undefined : placeIn(a.id)); // somebody pressed Play on the way here
 }
