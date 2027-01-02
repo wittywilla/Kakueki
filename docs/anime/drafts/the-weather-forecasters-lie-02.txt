@@ -1,0 +1,276 @@
+# a-n2-forecast-2 | N2 | 受付[うけつけ] | Received
+@ kind anime
+@ series the-weather-forecasters-lie 2
+@ subtitles off
+@ about Three letters went to the town hall, and all three were received. Kazami wants to know what that means. At six they also have to read the forecast, live, to a town that has just stopped believing it.
+@ stamp drop dashed #2B5C8A #B3471F | 予報士の嘘 | RECEIVED | envelope 50 42 100; umbrella 62 70 50 ink=2
+@ person amamiya hair=slick,gray skin=3 looks=either glasses=square top=suit,navy legs=pants,navy shoes=black
+@ person kazami hair=mop,black skin=2 looks=feminine top=sweater,yellow legs=pants,gray shoes=white
+@ person hino hair=bob,brown skin=4 looks=feminine body=broad top=blazer,black,white legs=pants,black shoes=black
+@ cast 雨宮 amamiya A Amamiya
+@ cast 風見 kazami Z Kazami
+@ cast 日野 hino W Hino
+@ cast レオ leo Y Leo
+@ cast ゆず yuzu E Yuzu
+@ cast 職員 daichi K The clerk
+@ word 雨宮[あまみや]さん | Amamiya (with さん)
+@ word 風見[かざみ]さん | Kazami (with さん)
+@ word 降水確率[こうすいかくりつ] | the chance of rain
+@ word 受付[うけつけ] | reception; "received"
+@ word 観覧席[かんらんせき] | seats for an audience, a stand
+@ word 三通[さんつう] | three letters
+@ word 判[はん] | a stamp, a seal
+@ word 日野[ひの]さん | Hino (with さん)
+@ word 助[たす]かる | to be a help, to be a relief
+@ word 番号札[ばんごうふだ] | a number ticket
+@ word お取[と]り | (お取りください) please take
+@ word 十二番[じゅうにばん] | number twelve
+@ word 判子[はんこ] | a stamp, a seal
+@ word お読[よ]み | (お読みになる) to read (respectful)
+@ word 受[う]け付[つ]けた | received, accepted
+@ word 観光課[かんこうか] | the tourism section
+@ word 建設課[けんせつか] | the construction section
+@ word 総務課[そうむか] | the general affairs section
+@ word 取[と]り次[つ]いで | putting somebody through
+@ word 取[と]り次[つ]がせて | letting me put somebody through
+@ word 取[と]り次[つ]ぐ | to put one person through to another
+@ word 受[う]け付[つ]けます | will receive, will accept
+@ word みます | (〜てみます) will try doing
+@ word 一通目[いっつうめ] | the first letter
+@ word 二通目[につうめ] | the second letter
+@ word 三通目[さんつうめ] | the third letter
+@ word テレビ局[きょく] | a TV station
+@ word 宛[あ]て | addressed to
+@ word 局[きょく] | a station, a bureau
+@ word 本番[ほんばん] | the real thing, going on the air
+@ word ほ | (the start of ほんじつ, said nervously)
+@ word お伝[つた]え | (お伝えする) to tell, to report (humble)
+@ word 八十[はちじゅっ]パーセント | eighty percent
+@ word いて | (持っていて) keep having
+@ word 送[おく]り返[かえ]した | sent back
+@ word わからなかった | didn't know, couldn't tell
+@ word スポンサー | a sponsor
+@ word えっと | um
+[office mid] Hino and Kazami, face to face over the open drawer. Neither of them has moved.
+* clock 9:05
+* noise none
+kazami 92 shock hold=xn2threeletters,both
+hino 248 plain
+日野> … それ 、 どこ で 見[み]つけた=見つける の 。 | ...{どこ+で Where} did (you) {見つけた find} {それ that}?
+* sound clock-tick
+* wait 1
+風見> … 引[ひ]き出[だ]し です 。 一番[いちばん] 、 下[した] の 。 | ...(It) {です was in} the {引き出し drawer}. {下+の The bottom} one.
+* titles
+% 見[み]なかった=見る こと に | Let's Say You Didn't See It
+[office wide cut=wipe] Amamiya's desk is still empty. Hino shuts the drawer with her knee, and looks over her shoulder.
+* noise office
++ desk 190 170 80
+kazami 90 sweat
+hino 270 plain
+日野> 雨宮[あまみや]さん は 、 今日[きょう] から 三日[みっか] 、 休[やす]み よ 。 電話[でんわ] で 、 「 少[すこ]し 、 寝[ね]る 」 って 。 | {雨宮さん Amamiya} is {休み off} for {三日 three days} {から from} {今日 today}. On the {電話 phone}, {って saying} "(I) will {寝る sleep} {少し a little}".
+風見> 日野[ひの]さん 。 この 手紙[てがみ] の こと 、 ご存[ぞん]じ でした=です か 。 | {日野さん Hino}. Did (you) {ご存じ know} about {この this} {手紙 letter}?
+[office mid] Hino takes a little too long to answer.
+kazami 92 puzzled
+hino 248 sweat
+* wait 1
+日野> … いいえ 。 初[はじ]めて 、 見[み]た=見る 。 | ...{いいえ No}. (I) {見た saw} (it) for the {初めて first time}.
+* mark first
+hino plain
+* mark unsee
+?> 日野 | 風見[かざみ]さん 。 それ は 、 見[み]なかった=見る こと に しましょう=する 。 | {風見さん Kazami}. {しましょう Let's} {こと+に say} (you) {見なかった didn't see} {それ that}. | 風見
+- right | もう 読[よ]んで=読む しまった=しまう ので 、 忘[わす]れよう=忘れる が ありません=ある 。 | {ので Since} (I) have {もう already} {読んで read} (it), there's {ありません no} {忘れよう+が way to forget} (it).
+- near | もう 読[よ]んで=読む しまった=しまう ので 、 忘[わす]れる しか ありません=ある 。 | {ので Since} (I) have {もう already} {読んで read} (it), (I) {しか+ありません have no choice but} to {忘れる forget} (it). | そう 。 助[たす]かる わ 。 … 本当[ほんとう] に ？ | {そう Good}. (That) {助かる helps}. ...{本当+に Really}?
+- wrong | はい 。 昼[ひる]ご飯[はん] まで に 、 忘[わす]れます=忘れる 。 | {はい Yes}. (I) will {忘れます forget} (it) {まで+に by} {昼ご飯 lunch}. | 昼[ひる] まで は 、 覚[おぼ]えて=覚える いる の ね 。 | So (you) will {覚えて+いる remember} (it) {まで until} {昼 noon}.
+風見> それに 、 観覧席[かんらんせき] は 、 まだ 、 川[かわ] に あります=ある 。 | {それに And} the {観覧席 stand} {あります is} {まだ still} by the {川 river}.
+* wait .6
+hino tired
+日野> … 夕方[ゆうがた] の 予報[よほう] は 、 あなた が 読[よ]み=読む なさい 。 雨宮[あまみや]さん の 代[か]わり に 。 | ...{あなた You} {読み+なさい read} the {夕方+の evening} {予報 forecast}. {代わり+に In place} of {雨宮さん Amamiya}.
+kazami shock
+風見> 私[わたし] が ！ ？ テレビ で ！ ？ | {私 Me}?! {テレビ+で On TV}?!
+* sound thunder
+日野> 六時[ろくじ] 。 それ まで は 、 何[なに] を して=する いて=いる も いい 。 … 私[わたし] は 、 何[なに]も 聞[き]いて=聞く いない=いる 。 | {六時 Six o'clock}. {まで Until} {それ then}, {何+を+して+いて+も whatever you do} is {いい fine}. ...{私 I} {何も+聞いて+いない haven't heard anything}.
+* mark allow
+* wait .8
+% 「 済[す]み=済む 」 の 判子[はんこ] | The "Done" Stamp
+[xn2cityhall wide cut=fade] The town hall. A long counter, a machine that gives out numbers, and nobody waiting. A young clerk, Daichi, is straightening a pen that was straight already.
+* clock 10:30
+* noise hall
+daichi 250 happy
+kazami 70 plain from=left by=walk
+職員> 番号札[ばんごうふだ] を 、 お取[と]り ください 。 | {お取り+ください Please take} a {番号札 number}.
+風見> … だれ も 、 待[ま]って=待つ いません=いる けど 。 | ...{だれ+も Nobody} {待って+いません is waiting}, {けど though}.
+職員> 番号札[ばんごうふだ] を 、 お取[と]り ください 。 | {お取り+ください Please take} a {番号札 number}.
+* sound machine-button
+* wait .6
+職員> 十二番[じゅうにばん] の 方[かた] 。 | The {方 person} with {十二番 number twelve}.
+風見> … はい 。 | ...{はい Yes}.
+* sound rimshot
+[xn2cityhall mid] Kazami has laid the three letters on the counter. The clerk smiles at all three blue stamps, one after the other.
+kazami 92 plain
+daichi 248 happy
+風見> この 手紙[てがみ] の 返事[へんじ] を 、 伺[うかが]い=伺う に 来[き]ました=来る 。 「 受付[うけつけ] 」 の 判子[はんこ] が 、 あります=ある よ ね 。 | (I) {来ました came} {伺い+に to ask about} the {返事 reply} to {この these} {手紙 letters}. There {あります is} a "{受付 received}" {判子 stamp}, {ね right}?
+職員> はい 。 確[たし]か に 、 受[う]け付[つ]けて=受け付ける おります=おる 。 | {はい Yes}. (We) {おります have} {確か+に certainly} {受け付けて received} (them).
+風見> では 、 どなた が 、 お読[よ]み に なりました=なる か 。 | {では Then} {どなた who} {お読み+に+なりました read} (them)?
+daichi sweat
+* wait .8
+* mark received
+職員> … 受[う]け付[つ]けた と いう の は 、 受[う]け取[と]った=受け取る と いう 意味[いみ] で 、 読[よ]んだ=読む と いう 意味[いみ] で は … 。 | ..."{受け付けた Received}" {意味 means} (we) {受け取った took} (them). (It) {で+は doesn't} {意味#2 mean} (we) {読んだ read} (them)...
+kazami shock
+* sound record-scratch
+* wait 1
+[tabletop close] A slip of paper that went around the whole building with the letter. Reception, tourism, construction, general affairs, and back to reception. Every desk has stamped it "done".
++ xn2routeslip 170 108 166
+* mark slip
+職員> ほら 、 五[いつ]つ も 、 あります=ある よ 。 | {ほら Look}, there {あります are} {五つ+も as many as five}. | off
+職員> 受付[うけつけ] から 、 観光課[かんこうか] 、 建設課[けんせつか] 、 総務課[そうむか] … 。 | {から From} {受付 reception} to {観光課 tourism}, {建設課 construction}, {総務課 general affairs}... | off
+風見> そして 、 また 、 受付[うけつけ] 。 … 全員[ぜんいん] 、 「 済[す]み=済む 」 。 | {そして And} {受付 reception} {また again}. ...{全員 Everybody}: "{済み done}". | off
+* wait .8
+[xn2cityhall mid] The clerk has stopped smiling. He's seen the slip properly for the first time.
+kazami 92 sad
+daichi 248 sweat
+風見> 何[なに] が 、 済[す]んだ=済む ん でしょう か 。 | {何 What} was {済んだ done}, (I) {でしょう+か wonder}?
+* wait 1
+?? 手紙[てがみ] に ついて 、 市役所[しやくしょ] で は 何[なに] が 起[お]こった=起こる の です か 。 | みんな が 判子[はんこ] を 押[お]して=押す 、 次[つぎ] の 人[ひと] に 渡[わた]した=渡す だけ でした=です 。 | みんな が よく 読[よ]んで=読む 、 会議[かいぎ] を 開[ひら]きました=開く 。 | 手紙[てがみ] が 、 一度[いちど] も 届[とど]かなかった=届く の です 。
+= slip | Five stamps, and every one of them says "done". Nobody had done anything except pass it on. | What happened to the letter at the town hall?
+^ 受付[うけつけ] から 始[はじ]まって 、 いろいろ な 課[か] を 回[まわ]り 、 受付[うけつけ] に 戻[もど]りました 。 どの 課[か] も 「 済[す]み 」 の 判子[はんこ] を 押[お]した だけ です 。
+[xn2cityhall mid] The clerk looks left and right along the empty counter.
+kazami 92 plain
+daichi 248 sweat
+* mark person
+?> 職員 | 申[もう]し訳[わけ] ありません 。 あいにく 、 担当[たんとう] の 者[もの] が 、 おりません=おる ので … 。 | {申し訳+ありません My apologies}. {あいにく Unfortunately}, the {者 person} {担当+の in charge} {おりません isn't here}, {ので so}... | 風見
+- right | では 、 わかる 方[かた] に 、 取[と]り次[つ]いで いただけない=いただく でしょう か 。 | {では Then}, {いただけない+でしょう+か could you} {取り次いで put (me) through} to {方 somebody} who {わかる knows}?
+- near | では 、 わかる 方[かた] に 、 取[と]り次[つ]がせて いただけない=いただく でしょう か 。 | {では Then}, {いただけない+でしょう+か could I} {取り次がせて put (you) through} to {方 somebody} who {わかる knows}? | え 、 お客様[きゃくさま] が 、 取[と]り次[つ]ぐ ん です か 。 | {え What}, {お客様 you} will {取り次ぐ put} (me) {取り次ぐ through}?
+- wrong | では 、 また 、 来[き]ます=来る 。 | {では Then} (I) will {来ます come} {また again}. | はい ！ また 、 受[う]け付[つ]けます=受け付ける 。 | {はい Yes}! (We) will {受け付けます receive} (you) {また again}.
+&= good | だれ か 、 わかる 人[ひと] | Somebody Who Knows | 取り次いでいただけないでしょうか asks them to do something, politely, and doesn't let them off. "He isn't here" is where many questions are meant to stop.
+^ 「 取[と]り次[つ]いで いただけない でしょう か 」 は 、 相手[あいて] に して もらう お願[ねが]い です 。 「 取[と]り次[つ]がせて いただけない でしょう か 」 だ と 、 自分[じぶん] が 取[と]り次[つ]ぐ こと に なります 。
+[xn2cityhall mid] The clerk stands up very straight. Something has changed in his face.
+kazami 92 plain
+daichi 248 plain
+* wait .8
+職員> … 私[わたし] が 、 調[しら]べます=調べる 。 今[いま] 、 私[わたし] が 、 担当[たんとう] に なりました=なる 。 | ...{私 I} will {調べます look into} (it). {私 I} {なりました have become} the one {担当 in charge}, {今 just now}.
+* sound sparkle
+風見> … ありがとう ございます 。 お名前[なまえ] は ？ | ...{ありがとう+ございます Thank you}. Your {お名前 name}?
+職員> あ 、 えっと … 担当[たんとう] 、 です 。 | {あ Ah}, {えっと um}... (I) {です am} the one {担当 in charge}.
+* wait .6
+&= oops | 十二番[じゅうにばん] の まま | Still Number Twelve | 取り次がせて means that you'd do it yourself, and また来ます lets them off. 取り次いでいただけないでしょうか keeps the question on the counter.
+^ 「 また 来[き]ます 」 と 言[い]う と 、 話[はなし] は そこ で 終[お]わって しまいます 。 「 わかる 方[かた] に 、 取[と]り次[つ]いで いただけない でしょう か 」 と 頼[たの]めば 、 先[さき] に 進[すす]みます 。
+[xn2cityhall wide] An hour later. Kazami is still standing there, with number twelve in their hand. The clerk peeps over the counter, and can't bear it any longer.
+daichi 250 sweat
+kazami 70 tired down,hold hold=ticket,r
+* sound clock-tick
+* wait .8
+職員> … 十二番[じゅうにばん] の 方[かた] 。 あの 、 私[わたし] が 、 調[しら]べて=調べる みます=みる 。 | The {方 person} with {十二番 number twelve}... {あの Um}, {私 I} will {みます try} {調べて looking into} (it).
+* wait .6
+&= always
+% 返事[へんじ] は 、 出[で]て=出る いた=いる | There Was a Reply
+[xn2cityhall wide cut=wipe] The clerk comes back up from the basement with cobwebs in his hair and a long, thin book in his arms.
+* clock 14:20
+* noise hall
+kazami 70 puzzled
+daichi 200 happy from=right by=walk hold=book,both
+職員> ありました=ある ！ 一通目[いっつうめ] と 、 二通目[につうめ] は 、 わかりません 。 でも 、 三通目[さんつうめ] に は 、 返事[へんじ] を 出[だ]して=出す います=いる ！ | (It) {ありました was there}! The {一通目 first letter} {と and} the {二通目 second}, (I) {わかりません don't know}. {でも But} (we) {出して+います sent} a {返事 reply} to the {三通目 third}!
+kazami shock
+風見> 返事[へんじ] を ！ ？ 雨宮[あまみや]さん に 、 です か 。 | A {返事 reply}?! To {雨宮さん Amamiya}?
+職員> いえ 。 テレビ局[きょく] 宛[あ]て に 、 です 。 先月[せんげつ] の 、 二十日[はつか] 。 | {いえ No}. {宛て+に Addressed} to the {テレビ局 TV station}. On the {二十日 twentieth} of {先月 last month}.
+* mark reply
+* wait .6
+[tabletop close] The delivery book. Beside each address there's a signature. The one for the TV station is a single long squiggle.
++ xn2deliverybook 170 106 176
+風見> 受[う]け取[と]った=受け取る 人[ひと] の サイン … 。 これ 、 何[なん] て 読[よ]む ん です か 。 | The {サイン signature} of the {人 person} who {受け取った took} (it)... {何+て How} do (you) {読む read} {これ this}? | off
+職員> … 波[なみ] 、 でしょう か 。 | ...A {波 wave}, {でしょう+か maybe}? | off
+* sound rimshot
+* wait .8
+[xn2cityhall close] Kazami isn't laughing.
+kazami C sad
+風見> つまり … うち の 局[きょく] の だれ か が 、 知[し]って=知る いた=いる 。 | {つまり In other words}... {だれ+か somebody} at {うち our} {局 station} {知って+いた knew}. | think
+* sound heartbeat
+* wait 1.2
+[xn2cityhall mid] The clerk lowers his voice, though there's still nobody there.
+kazami 92 sad
+daichi 248 sad
+職員> … あの 、 明日[あした] は 、 本当[ほんとう] に 、 雨[あめ] です か 。 洗濯物[せんたくもの] が … 。 | ...{あの Um}, {です is} (it) {本当+に really} {雨 rain} {明日 tomorrow}? (My) {洗濯物 laundry}...
+風見> 六時[ろくじ] に 、 テレビ を 見[み]て=見る ください 。 … たぶん 、 私[わたし] が 、 出[で]ます=出る 。 | {見て+ください Please watch} {テレビ TV} at {六時 six}. ...{私 I} will {たぶん probably} {出ます be on}.
+% ほ 、 本日[ほんじつ] の 予報[よほう] | T-Today's Forecast
+[xn2studiorain wide cut=fade] Six in the evening. There are two big rain clouds on the map. Kazami stands in front of it with a microphone, as stiff as a board.
+* clock 17:59
+* noise none
+kazami 150 sweat down,hold hold=mic,r
+hino 284 plain
+日野> 本番[ほんばん] まで 、 あと 十秒[じゅうびょう] 。 … 風見[かざみ]さん 、 息[いき] を して 。 | {あと+十秒 Ten seconds} {まで to} {本番 air}. ...{風見さん Kazami}, {息+を+して breathe}.
+* wait 1
+[xn2studiorain close] Kazami looks into the camera. Nobody knows who they are.
+kazami C sweat
+風見> ほ 、 本日[ほんじつ] の 予報[よほう] は 、 私[わたし] 、 風見[かざみ] が 、 お伝[つた]え します=する 。 | {私 I}, {風見 Kazami}, will {お伝え+します bring} (you) {ほ t}-{本日+の today's} {予報 forecast}.
+* wait .6
+風見> 明日[あした] は 、 雨[あめ] です 。 降水確率[こうすいかくりつ] は 、 八十[はちじゅっ]パーセント 。 | {明日 Tomorrow} (it) {です is} {雨 rain}. The {降水確率 chance of rain} is {八十パーセント eighty percent}.
+* wait 1
+kazami plain
+風見> … 昨日[きのう] の 予報[よほう] は 、 外[はず]れました=外れる 。 です から 、 信[しん]じて=信じる ください と は 、 言[い]えません=言う 。 | ...{昨日+の Yesterday's} {予報 forecast} {外れました was wrong}. {です+から So} (I) {言えません can't say} "{信じて+ください please believe} (me)".
+風見> でも 、 傘[かさ] は 、 持[も]って=持つ いて=いく ください 。 | {でも But} {持って+いて+ください please have} an {傘 umbrella} with (you).
+* mark honest
+* wait 1
+[xn2studiorain mid] The red light goes off. Kazami is still holding the microphone with all their strength.
+kazami 92 tired down,hold hold=mic,r
+hino 248 plain
+日野> … 原稿[げんこう] に 、 ない こと を 、 言[い]った=言う わ ね 。 | ...(You) {言った said} {こと something} that {ない isn't} in the {原稿 script}.
+風見> すみません 。 でも 、 謝[あやま]らない=謝る こと に は 、 始[はじ]められなくて=始める 。 | {すみません Sorry}. {でも But} (I) {始められなくて couldn't begin} {謝らない+こと+に+は without apologizing}.
+日野> … 雨宮[あまみや]さん に 、 似[に]て=似る きた=くる 。 | ...(You) have {きた come} to {似て resemble} {雨宮さん Amamiya}.
+* wait 1.2
+[street wide cut=wipe] The next morning. Blue sky. Nobody in the whole town is carrying an umbrella, and they're rather proud of it.
+* clock 8:10
+* noise birds
+leo 90 smug
+yuzu 180 happy
+ゆず> 傘[かさ] だって 。 もう 、 だまされない=騙す もん ね 。 | An {傘 umbrella}, {だって they said}. (I) {だまされない won't be fooled} {もう any more}.
+レオ> 雲[くも] も 、 ない し ね 。 | And there {ない aren't} (any) {雲 clouds}.
+* sound thunder
+* wait .8
+[rainy wide weather=rain] Ten seconds later.
+* noise heavy-rain
+leo 90 shock
+yuzu 180 shock
+* sound splash
+* wait 1.2
+レオ> … 当[あ]たった=当たる 。 | ...(It) {当たった came true}.
+ゆず> … あの 人[ひと] 、 だれ ？ | ...{だれ Who} was {あの that} {人 person}?
+* sound rimshot
+* wait 1
+[office mid] The station. Hino is looking out at the rain. Kazami has come up beside her with the delivery book's page on their phone.
+* noise rain
+kazami 92 plain down,hold hold=phone,r
+hino 248 happy
+日野> 当[あ]たった=当たる わ ね 。 おめでとう 。 | (You) {当たった were right}, {ね weren't you}? {おめでとう Congratulations}.
+風見> … 日野[ひの]さん 。 市役所[しやくしょ] から の 返事[へんじ] が 、 局[きょく] に 、 届[とど]いて=届く いた=いる そう です 。 | ...{日野さん Hino}. A {返事 reply} {から+の from} the {市役所 town hall} {届いて+いた had come} to the {局 station}, (I) {そう+です hear}.
+* wait 1
+[office close] Hino goes on looking out of the window.
+hino C sweat
+* mark hino
+日野> … そう 。 だれ が 、 受[う]け取[と]った=受け取る の かしら ね 。 | ...{そう I see}. {かしら I wonder} {だれ who} {受け取った took} (it).
+* sound clock-tick
+* wait 2
+&= before
+[xn2studio close] Amamiya, on the air, in front of the empty map.
+* noise none
+amamiya C plain
+雨宮> 明日[あした] の 天気[てんき] です 。 … 残念[ざんねん] ながら 、 雨[あめ] に なります=なる 。 | (This) {です is} {明日+の tomorrow's} {天気 weather}. ...{残念+ながら Unfortunately}, (it) {なります will} {雨 rain}.
+[tabletop close] Three letters to the town hall about the stand, each stamped "Received".
++ xn2threeletters 170 108 180
+風見> 三通[さんつう] とも 、 「 受付[うけつけ] 」 の 判[はん] だけ 。 … 返事[へんじ] は 、 ない 。 | On {三通+とも all three}, {だけ only} the "{受付 received}" {判 stamp}. ...There {ない is no} {返事 reply}. | off
+&= next | スポンサー | The Sponsor
+[office wide] A huge basket of flowers has arrived. Kazami can't see over it. The card says "With thanks", and nobody knows for what.
+* noise office
+kazami 170 puzzled
++ flowers 250 150 110
+* wait .6
+風見> 「 中止[ちゅうし] に して=する くださって=くださる 、 ありがとう ございました 」 … ？ | "{ありがとう+ございました Thank you} for {中止+に+して+くださって calling (it) off}"...?
+? 職員[しょくいん] に よる と 、 「 受[う]け付[つ]けた 」 は どういう 意味[いみ] です か 。 | 手紙[てがみ] を 受[う]け取[と]った=受け取る だけ だ と いう 意味[いみ] です 。 | 手紙[てがみ] を 読[よ]んで=読む 、 賛成[さんせい] した=する と いう 意味[いみ] です 。 | 手紙[てがみ] を 、 送[おく]り返[かえ]した=送り返す と いう 意味[いみ] です 。
+= received | Taken, but not read. It's a small word, and five hundred seats were standing on it. | According to the clerk, what does "received" mean?
+^ 「 受[う]け付[つ]ける 」 は 、 手紙[てがみ] など を 正式[せいしき] に 受[う]け取[と]る こと です 。 読[よ]んだ か どうか は 、 この 言葉[ことば] だけ で は わかりません 。
+? 風見[かざみ]さん は 、 なぜ 「 信[しん]じて=信じる ください 」 と 言[い]わなかった=言う の です か 。 | 昨日[きのう] の 予報[よほう] が 、 外[はず]れた=外れる から です 。 | 明日[あした] の 天気[てんき] が 、 わからなかった=わかる から です 。 | 日野[ひの]さん に 、 止[と]められた=止める から です 。
+= honest | They'd just been wrong, so they didn't ask for trust. They only asked people to take an umbrella. | Why didn't Kazami say "please believe me"?
+^ 信用[しんよう] は 、 頼[たの]んで もらう もの で は ありません 。 風見[かざみ]さん は 、 外[はず]れた こと を 認[みと]めて から 、 大事[だいじ] な こと だけ を 伝[つた]えました 。
+? 日野[ひの]さん に ついて 、 どんな こと が 考[かんが]えられます=考える か 。 | 返事[へんじ] の こと を 、 何[なに] か 知[し]って=知る いる の かもしれません 。 | 市役所[しやくしょ] で 、 働[はたら]いて=働く いた=いる の かもしれません 。 | 予報[よほう] を 、 自分[じぶん] で 書[か]いた=書く の かもしれません 。
+= hino | She said that it was the first time she'd seen the letters. But she doesn't seem surprised that there was an answer. | What might be true about Hino?
+^ 返事[へんじ] が 届[とど]いて いた と 聞[き]いて も 、 日野[ひの]さん は 驚[おどろ]きません でした 。 そして 、 風見[かざみ]さん の 顔[かお] を 見[み]ません でした 。
+~ 〜ようがない: there's no way to do it. 〜しかない: there's nothing else you can do. They look alike, and 忘れようがない and 忘れるしかない are opposites. And 取り次ぐ is putting one person through to another.
+^ 「 忘[わす]れよう が ない 」 は 「 忘[わす]れる こと が できない 」 、 「 忘[わす]れる しか ない 」 は 「 忘[わす]れる ほか に 方法[ほうほう] が ない 」 と いう 意味[いみ] です 。

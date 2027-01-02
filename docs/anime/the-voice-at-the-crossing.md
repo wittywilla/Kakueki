@@ -24,6 +24,8 @@ N2, step 6. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **Care:** it's a railroad crossing. Nobody is ever sad beside the line, or on it. Everyone waits behind the bar, every time, and nobody ducks under it. Sawaki's silence isn't a tragedy or a puzzle to be solved: she's sharp and funny, in writing.
 
+**Set in episode 2:** the last stop is 松ヶ浜. The photo is dated August of Heisei 9 and shows a laughing woman, and a navy sleeve holding a recorder. The window across from the crossing opens at every announcement. The trip is on Saturday, June 5.
+
 **Facts:** The crossing is Aoba Crossing No. 3, on a small line with one-car trains. · The line is made up, and so are its stops. Nagasawa is also the name of a stop. That's how the voice can say it. · Nagasawa is "they", Chika and Sawaki are "she", Nomura is "he". · The warning bell and the lights have never once been wrong. Only the extra words change.
 
 **Level:** longer lines, and some things happen off the screen. From N2: 〜わけがない, 〜かねる, 〜に決まっている, 〜ことから, 〜次第, 〜ないことはない.

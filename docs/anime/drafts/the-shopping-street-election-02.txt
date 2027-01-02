@@ -3,7 +3,7 @@
 @ series the-shopping-street-election 2
 @ subtitles off
 @ about Twelve years ago, something happened to the curry at the summer festival. Three people on Hibari Street know whose fault it was. Each of them is quite sure, and each of them has a different name.
-@ stamp ticket dashed #B3352B #3F6EA8 | 商店街選挙 | NOT ONE WORD | pot 50 52 120; fish 24 40 46 ink clock 76 38 44 ink
+@ stamp ticket dashed #B3352B #3F6EA8 | 商店街選挙 | NOT ONE WORD | pot 50 52 120; fish 24 40 46 ink=2; clock 76 38 44 ink=2
 @ person omori hair=crop,black skin=3 looks=masculine body=broad top=tee,white legs=pants,navy shoes=white
 @ cast 江口 jun A Eguchi
 @ cast 花井 tomoe G Hanai
@@ -17,13 +17,39 @@
 @ word 夏祭[なつまつ]り | a summer festival
 @ word 三百人分[さんびゃくにんぶん] | enough for three hundred people
 @ word 三十[さんじゅっ]キロ | thirty kilos
-@ word 一口[ひとくち] | one mouthful
 @ word 帳簿[ちょうぼ] | an accounts book
 @ word いつの間[ま]にか | before anybody noticed
 @ word じゃがいも | a potato
 @ word おれ | I (rough, used by men)
 @ word お母[かあ]さん | mother
-@ word 二十枚[にじゅうまい] | twenty (flat things)
+@ word 十四軒[じゅうよんけん] | fourteen (shops or houses)
+@ word なのに | and yet
+@ word 十五票[じゅうごひょう] | fifteen votes
+@ word 十二年[じゅうにねん] | twelve years
+@ word 入[い]れて | putting in
+@ word 入[い]れた | put in
+@ word だよ | (casual) it is
+@ word すまん | sorry (casual, often older men)
+@ word はははは | hahaha
+@ word やつ | a person (rough)
+@ word いかない | (わけにはいかない) can't, mustn't
+@ word いきません | (わけにはいきません) can't, mustn't
+@ word せず | without doing (written style)
+@ word 堅[かた]い | (口が堅い) good at keeping secrets
+@ word わからない | doesn't know
+@ word 多[おお]すぎ | too many
+@ word むいた | peeled
+@ word 薄[うす]めた | made thinner, watered down
+@ word 前髪[まえがみ] | bangs
+@ word きかなかった | (口をきかなかった) didn't speak to each other
+@ word 十一年[じゅういちねん] | eleven years
+@ word 九[きゅう]か月[げつ] | nine months
+@ word あんた | you (rough or familiar)
+@ word 言[い]いそびれた | missed the chance to say
+@ word 票[ひょう] | a vote
+@ word インク | ink
+@ word ルミさん | Rumi (with さん)
+@ word わからなかった | didn't know
 [xn2arcade close] Ōmori, in the morning sun, looks up and down the street. There's sweat on his forehead.
 * clock 8:10
 * noise birds
@@ -36,16 +62,16 @@ omori C sweat wear=apron
 % 犯人[はんにん] は 、 おれ だ | It Was Me
 [xn2arcade wide cut=fade] The same morning. Eguchi, with a broom, and Ōmori are alone on the street. Ōmori is whispering, and a pigeon takes off two shops away.
 * noise birds
-jun 92 puzzled wear=apron hold=broom,r
+jun 92 puzzled wear=apron hold=xn2broom,r
 omori 236 sweat wear=apron
 江口> 大森[おおもり]さん 。 声[こえ] が 、 大[おお]きい です 。 | {大森さん Ōmori}. (Your) {声 voice} {です is} {大きい loud}.
 大森> … これ でも 、 小[ちい]さく=小さい して=する いる 。 | ...(I) {いる am} {小さく+して keeping} (it) {小さく down}, {これ+でも believe it or not}.
 * wait .6
 大森> 十二年[じゅうにねん] 前[まえ] の 夏祭[なつまつ]り だ 。 三百人分[さんびゃくにんぶん] の カレー を 、 おれ が 作[つく]って=作る いた=いる 。 | The {夏祭り summer festival} {十二年 twelve years} {前 ago}. {おれ I} {いた was} {作って making} {カレー curry} for {三百人分 three hundred}.
-[festival wide time=evening cut=fade] Twelve years ago. A summer festival at dusk, and an enormous pot of curry. Ōmori tastes it, and freezes.
+[xn2fest wide cut=fade] Twelve years ago. A summer festival at dusk, and an enormous pot of curry. Ōmori tastes it, and freezes.
 * noise festival
 + xn2festpot 200 158 96
-omori 110 happy wear=apron
+omori 110 happy wear=happi
 * wait .8
 omori shock
 * sound record-scratch
@@ -79,10 +105,10 @@ tomoe sad
 jun shock
 * sound gong
 江口> … え ？ | ...{え What}?
-[festival wide time=evening cut=fade] Twelve years ago again, and the same pot. This time it's Hanai, all alone, with her hand over her mouth.
+[xn2fest wide cut=fade] Twelve years ago again, and the same pot. This time it's Hanai, all alone, with her hand over her mouth.
 * noise festival
 + xn2festpot 200 158 96
-tomoe 110 plain wear=apron
+tomoe 110 plain wear=happi
 花井> 鍋[なべ] の そば に 、 だれ も いなかった=いる の 。 味[あじ] が 薄[うす]い と いけない から 、 塩[しお] を 足[た]して=足す おいた=おく 。 … 味見[あじみ] を せず に 。 | {だれ+も+いなかった Nobody was} {そば+に by} the {鍋 pot}. (I) {足して+おいた added} {塩 salt}, {から in case} the {味 taste} was {薄い weak}. ...{せず+に Without} {味見 tasting} (it). | off
 tomoe shock
 * sound record-scratch
@@ -125,11 +151,22 @@ genzo shock
 * sound rimshot
 柴田> なぜ 、 知[し]って=知る いる ！ ？ | {なぜ How} do (you) {知って+いる know}?!
 * wait .8
-[tone close] An enormous pot of curry, with the salt going in once, twice, three times.
+[xn2fest wide cut=fade] The festival again. Shibata stands next to the same pot, looking proud, with an alarm clock in his hands.
+* noise festival
++ xn2festpot 200 158 96
+genzo 110 proud hold=xn2alarm,both
+柴田> 塩[しお] は 、 七時[しちじ] ちょうど 。 そう 決[き]めて=決める いた=いる ん だ 。 | {塩 Salt}, at {七時 seven o'clock} {ちょうど sharp}. (I) {決めて+いた had decided} on {そう that}. | off
+genzo plain
+柴田> 七時[しちじ] に なった=なる 。 だから 、 入[い]れた 。 … 味[あじ] は 、 時計[とけい] に は わからない=わかる 。 | (It) {なった turned} {七時 seven}. {だから So} (I) {入れた put} (it) in. ...A {時計 clock} {わからない doesn't know} about {味 taste}. | off
+genzo sweat
+* sound clock-strike
+* wait .8
+[tone close] An enormous pot of curry, so big that one spoon of salt would never be noticed.
 * noise none
 + xn2festpot 170 116 130
 * mark three
-* sound bubble
+* sound pour
+江口> 待[ま]って=待つ 。 数[かぞ]えよう=数える 。 | {待って Wait}. {数えよう Let's count}. | think
 江口> 大森[おおもり]さん が 、 二回[にかい] 。 花井[はない]さん が 、 一回[いっかい] 。 柴田[しばた]さん も 、 一回[いっかい] 。 … 四回[よんかい] だ 。 | {大森さん Ōmori}, {二回 twice}. {花井さん Hanai}, {一回 once}. {柴田さん Shibata}, {一回#2 once} {も too}. ...(That) {だ is} {四回 four times}. | think
 * wait .6
 江口> 十二年[じゅうにねん] も 、 三人[さんにん] とも 、 「 自分[じぶん] の せい だ 」 と 思[おも]って=思う いた=いる 。 | For {十二年 twelve years}, {三人+とも all three} {いた were} {思って thinking}, "(It) {だ is} {自分+の+せい my fault}". | think
@@ -137,11 +174,11 @@ genzo shock
 = three | Each of them put in salt when nobody was looking, and each of them thinks they were the only one. | Why don't the three of them want to talk about the curry?
 ^ 三人[さんにん] とも 、 だれ も いない とき に 塩[しお] を 入[い]れました 。 ほか の 二人[ふたり] も 入[い]れた こと を 、 知[し]りません 。
 % 帳簿[ちょうぼ] | The Accounts Book
-[xn2meeting wide time=evening cut=fade] The upstairs meeting room. Eguchi takes an old book with a green spine out of a box. Rumi has come along, because nobody will tell her anything.
+[xn2meetingeve wide cut=fade] The upstairs meeting room. Eguchi is holding an old green accounts book. Rumi has come along, because nobody will tell her anything.
 * clock 17:20
 * noise none
 + desk 170 168 96
-jun 92 plain wear=apron feet=slippers
+jun 92 plain down,hold wear=apron feet=slippers hold=xn2ledger,r
 satsuki 250 puzzled feet=slippers
 ルミ> それ で 、 だれ が カレー を 直[なお]した=直す ん です か 。 | {それ+で So} {だれ who} {直した fixed} the {カレー curry}?
 江口> 三人[さんにん] とも 、 「 いつの間[ま]にか 、 おいしく=おいしい なって=なる いた=いる 」 と 。 | {三人+とも All three} {と say} (it) {なって+いた had turned} {おいしく delicious} {いつの間にか before they noticed}.
@@ -150,20 +187,27 @@ satsuki smug
 * sound page-turn
 * wait .8
 江口> 母[はは] の 帳簿[ちょうぼ] です 。 十二年[じゅうにねん] 前[まえ] の 、 八月[はちがつ] … 。 | (It) {です is} {母+の my mother's} {帳簿 accounts book}. {八月 August}, {十二年 twelve years} {前 ago}...
-[tabletop close] A page in small, straight handwriting. "Summer festival, curry. Salt, three times. Potatoes, thirty kilos. Nobody's fault."
+[tabletop close] A page in small, straight handwriting. "Summer festival, curry. Salt, four times. Potatoes, thirty kilos. Nobody's fault."
 + xn2mumbook 170 104 170
 * mark book
 * wait 2
-江口> 「 塩[しお] 、 三回[さんかい] 。 じゃがいも 、 三十[さんじゅっ]キロ 。 … だれ も 、 悪[わる]くない=悪い 。 」 | "{塩 Salt}, {三回 three times}. {じゃがいも Potatoes}, {三十キロ thirty kilos}. ...{だれ+も Nobody} {悪くない is to blame}." | off
+江口> 「 塩[しお] 、 四回[よんかい] 。 じゃがいも 、 三十[さんじゅっ]キロ 。 … だれ も 、 悪[わる]くない=悪い 。 」 | "{塩 Salt}, {四回 four times}. {じゃがいも Potatoes}, {三十キロ thirty kilos}. ...{だれ+も Nobody} {悪くない is to blame}." | off
 * wait 1.5
-[xn2meeting mid time=evening] Rumi isn't smiling any more.
+[xn2meetingeve mid] Rumi isn't smiling any more.
 jun 92 sad wear=apron
 satsuki 248 plain
 ルミ> 一人[ひとり] で 、 じゃがいも を 三十[さんじゅっ]キロ … むいた=むく ん です か 。 | (She) {むいた peeled} {三十キロ thirty kilos} of {じゃがいも potatoes}... {一人+で by herself}?
+江口> 煮[に]て=煮る 、 足[た]して=足す 、 味[あじ] を 薄[うす]めた=薄める ん でしょう 。 一時間[いちじかん] で 。 | (She) {でしょう must have} {煮て boiled} (them), {足して added} (them), and {薄めた thinned out} the {味 taste}. {一時間+で In an hour}.
 江口> そして 、 だれ に も 、 言[い]わなかった=言う 。 | {そして And} (she) {言わなかった didn't tell} {だれ+に+も anybody}.
+satsuki plain
+ルミ> お母[かあ]さん 、 毎月[まいつき] 、 前髪[まえがみ] だけ 切[き]り=切る に 来[き]て=来る いました=いる 。 | (Your) {お母さん mother} {来て+いました used to come} {毎月 every month} to get {だけ only} (her) {前髪 bangs} {切り cut}.
+江口> … 前髪[まえがみ] だけ ？ | ...{だけ Only} (her) {前髪 bangs}?
+* wait .6
+satsuki sad
+ルミ> 困[こま]って=困る いない=いる か 、 見[み]=見る に 来[き]て=来る いた=いる ん です ね 。 … 今[いま] 、 わかりました=わかる 。 | (She) {来て+いた was coming} to {見 see} {か whether} (I) {困って+いない wasn't in trouble}. ...(I) {わかりました understand} {今 now}.
 * wait 1
 % 実[じつ] は … | Actually...
-[xn2arcade wide time=evening cut=fade] The end of the day. Ōmori, Hanai and Shibata have been called together. All three are looking at their own shoes.
+[xn2arcadeeve wide cut=fade] The end of the day. Ōmori, Hanai and Shibata have been called together. All three are looking at their own shoes.
 * clock 18:00
 * noise crickets
 jun 46 plain wear=apron
@@ -183,7 +227,7 @@ genzo shock
 * wait 1.2
 大森> … 全員[ぜんいん] 、 入[い]れた の か ！ ？ | ...(We) {全員 all} {入れた put} (it) in?!
 * wait .8
-[xn2arcade wide time=evening] The three of them are laughing so hard that they have to hold on to each other. Eguchi watches, and can't help smiling.
+[xn2arcadeeve wide] The three of them are laughing so hard that they can't stop. Eguchi watches, and can't help smiling.
 jun 46 happy wear=apron
 omori 128 laugh wear=apron
 tomoe 210 laugh wear=apron
@@ -191,17 +235,21 @@ genzo 286 laugh
 花井> 十二年[じゅうにねん] も 、 口[くち] を きかなかった=きく の に ！ | And (we) {口+を+きかなかった didn't speak} for {十二年 twelve years}!
 柴田> 正確[せいかく] に は 、 十一年[じゅういちねん] と 九[きゅう]か月[げつ] だ 。 | {正確+に+は To be precise}, (it) {だ is} {十一年 eleven years} {と and} {九か月 nine months}.
 * sound rimshot
+大森> … 今年[ことし] は 、 一緒[いっしょ] に 作[つく]る か 。 | ...{作る+か Shall we make} (it) {一緒+に together} {今年 this year}?
+花井> 塩[しお] は 、 江口[えぐち]さん に 任[まか]せましょう=任せる 。 | {任せましょう Let's leave} the {塩 salt} to {江口さん Eguchi}.
 * wait .8
-[xn2arcade close time=evening] Ōmori has stopped laughing first. He's looking at the green sign.
+[xn2arcadeeve close] Ōmori has stopped laughing first. He's looking at the green sign.
 omori C sad wear=apron
 大森> … じゃあ 、 あの 味[あじ] は 、 あんた の お母[かあ]さん の か 。 | ...{じゃあ Then} {あの that} {味 taste} was {あんた+の your} {お母さん+の mother's}?
 * wait 1
 大森> お礼[れい] を 、 言[い]いそびれた 。 | (I) {言いそびれた never got to say} {お礼 thank you}.
 * wait 1.5
-[xn2meeting wide time=night cut=fade] Night. Eguchi is alone at the desk with the green book and the mysterious voting slip.
+[xn2meetingnight wide cut=fade] Night. Eguchi is alone at the desk with the green book and the mysterious voting slip.
 * noise none
 * clock 20:30
 + desk 200 168 96
++ xn2ledger 176 148 40
++ xn2vote 220 150 34
 jun 110 plain wear=apron feet=slippers
 * wait .8
 江口> お母[かあ]さん 。 あの 票[ひょう] も 、 お母[かあ]さん が … ？ | {お母さん Mom}. {あの That} {票 vote}, {も too}... was (it) {お母さん#2 you}?
@@ -212,13 +260,13 @@ jun 110 plain wear=apron feet=slippers
 * wait 2
 江口> インク は 、 同[おな]じ 。 … でも 、 字[じ] が 、 違[ちが]う 。 | The {インク ink} is the {同じ same}. ...{でも But} the {字 handwriting} is {違う different}. | off
 * wait 1
-[xn2meeting close time=night] Eguchi looks up. The three clocks tick, not quite together.
+[xn2meetingnight close] Eguchi looks up. The three clocks tick, not quite together.
 jun C shock wear=apron
 * sound heartbeat
 江口> … お母[かあ]さん を 、 会長[かいちょう] に したかった=する 人[ひと] が 、 いる 。 | ...{いる There is} {人 somebody} who {したかった wanted to make} {お母さん Mom} {会長 president}.
 * wait 2
 &= before
-[xn2meeting close] Eguchi, the day before, with a voting slip.
+[xn2meetingeve close] Eguchi, the day before, with a voting slip.
 * noise none
 jun C shock wear=apron
 江口> 十四軒[じゅうよんけん] なのに 、 十五票[じゅうごひょう] 。 | {十四軒 Fourteen shops}, {なのに and yet} {十五票 fifteen votes}. | off
@@ -237,7 +285,7 @@ satsuki 170 happy
 ^ 塩[しお] を 入[い]れた 後[あと] 、 電話[でんわ] に 出[で]ました 。 戻[もど]って きて 、 もう 一度[いちど] 入[い]れて しまいました 。
 ? お母[かあ]さん は 、 帳簿[ちょうぼ] に なぜ 「 だれ も 、 悪[わる]くない=悪い 」 と 書[か]いた=書く と 考[かんが]えられます=考える か 。 | だれ が 入[い]れた の か 知[し]って=知る いて=いる 、 責[せ]めたくなかった=責める から です 。 | だれ が 入[い]れた の か 、 わからなかった=わかる から です 。 | 塩[しお] を 入[い]れた の が 、 自分[じぶん] だった=だ から です 。
 = book | She knew that it was salt, and how often. She peeled thirty kilos of potatoes, and never told them. | Why do you think Eguchi's mother wrote "nobody's fault"?
-^ 「 塩[しお] 、 三回[さんかい] 」 と 書[か]いて ある の で 、 お母[かあ]さん は 知[し]って いました 。 でも 、 本人[ほんにん] たち に は 何[なに]も 言[い]わず 、 一人[ひとり] で 直[なお]しました 。
+^ 「 塩[しお] 、 四回[よんかい] 」 と 書[か]いて ある の で 、 お母[かあ]さん は 知[し]って いました 。 でも 、 本人[ほんにん] たち に は 何[なに]も 言[い]わず 、 一人[ひとり] で 直[なお]しました 。
 ? 票[ひょう] の 字[じ] と 帳簿[ちょうぼ] の 字[じ] を 比[くら]べて=比べる 、 何[なに] が わかりました=わかる か 。 | 票[ひょう] を 書[か]いた=書く の は 、 お母[かあ]さん で は ない と いう こと です 。 | 票[ひょう] を 書[か]いた=書く の は 、 お母[かあ]さん だ と いう こと です 。 | どちら も 、 大森[おおもり]さん が 書[か]いた=書く と いう こと です 。
 = hands | The ink is the same. The writing isn't. So somebody else wrote her name. | What did comparing the handwriting show?
 ^ インク は 同[おな]じ です が 、 字[じ] が 違[ちが]います 。 票[ひょう] の 字[じ] は 大[おお]きく 、 帳簿[ちょうぼ] の 字[じ] は 小[ちい]さくて まっすぐ です 。
