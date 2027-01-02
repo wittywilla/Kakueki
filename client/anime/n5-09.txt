@@ -172,7 +172,7 @@ haru 100 sweat
 * noise waves
 haru 74 sad
 mike 232 smug pose=loaf
-ハル> ミケ さん ？ 帰[かえ]りますよ=帰る 。 | {ミケ Mike}? (We) are {帰ります going home}.
+ハル> ミケ さん ？ 帰[かえ]りますよ=帰る 。 | {ミケ Mike}? (We) are {帰りますよ going home}.
 ミケ> わたし は 、 次[つぎ] の 駅[えき] まで です 。 | {わたし I} {です am} (going) {まで as far as} {次 the next} {駅 station}.
 haru tired
 * wait .8
