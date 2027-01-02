@@ -1,0 +1,4 @@
+// The card stories pay with. It holds pretend yen, never anybody's points, and its look can't be unlocked for a real card.
+// Every vending game goes through this file, so when client/story-card.js arrives (from the japan-life branch) only this file changes.
+export const storyCard = (balance = 1000) => ({ balance });
+export const cardArt = () => `<svg viewBox="0 0 86 54" width="62" height="39" aria-hidden="true"><rect x="1" y="1" width="84" height="52" rx="6" fill="#F7F4EA" stroke="#26343B" stroke-width="2"/><path d="M2 34q20-14 42-4t41-6v23q0 5-5 5H7q-5 0-5-5z" fill="#E0755A"/><circle cx="18" cy="17" r="7" fill="#7CC4AE"/><text x="52" y="21" font-size="11" font-weight="800" text-anchor="middle" fill="#26343B" font-family="Hiragino Sans,Noto Sans JP,Noto Sans CJK JP,sans-serif">おはなし</text></svg>`;

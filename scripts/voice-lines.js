@@ -2,6 +2,7 @@
 import { readFileSync } from 'node:fs';
 import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { questLines } from './quest-lines.js';
+import { vendingLines } from './vending-lines.js';
 import { voiceKey } from '../server/recordings.js';
 const ja = s => /[ぁ-ヶ一-龠]/.test(s || '');
 export const toKata = s => s.replace(/[ぁ-ゖ]/g, x => String.fromCharCode(x.charCodeAt(0) + 96));
@@ -18,6 +19,7 @@ export async function voiceLines(c) {
   for (const j of c.journeys) for (const s of Object.values(j.scenes)) for (const l of s.steps) { if (l.jp) marked(l.jp); for (const o of l.choices || []) marked(o.jp); }
   // Conversations, in each speaker's own voice. Wrong answers are only ever read, so they aren't recorded.
   for (const t of [...(c.spoken?.talks || []), ...(c.spoken?.radio || [])]) { for (const l of t.lines) marked(l.jp, voiceOf(c, l.who)); for (const a of t.also || []) marked(a.jp); for (const a of t.ask) for (const x of [a.q, a.right, ...a.wrong]) if (ja(x) && !/[a-z]{2}/i.test(x)) for (const k of parseTokens(x)) tapped(k); }
+  vendingLines(marked);
   // The short exchanges in lessons. Either side can be the one you hear.
   for (const t of TALKS) { marked(t.a); marked(t.b); }
   // The newspaper, read out by whoever wrote each article.

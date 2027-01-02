@@ -1,5 +1,6 @@
 // Animated side quests. Each play() is a script: s draws, asks and remembers; the value returned is the ending.
 // Japanese uses the course format: 食[た]べます. Lists marked "pick" change between visits, so no two trips are the same.
+import { VENDING } from './vending-list.js';
 import { ERRANDS } from './errands.js';
 import { PEOPLE } from './people.js';
 import { JOURNEYS } from './journey.js';
@@ -350,7 +351,7 @@ export const QUESTS = [
       return kind ? 'kind' : lunch ? 'lunch' : to.v;
     },
   },
-  ...JOURNEYS, ...ERRANDS, ...PEOPLE,
+  ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...VENDING,
 ];
 // Lessons that lead straight into a trip, with the part that practises them.
 export const TRIPS = {
