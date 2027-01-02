@@ -1,6 +1,6 @@
 // Things drawn for "The Next Platform Over", the N4 anime. Same form as anime-sets.js, and added to the same lists. All original.
 import { K, W, M, p, o, b } from './manga-props.js';
-import { SET_PROPS, SET_GRIPS, SET_DIMS } from './anime-sets.js';
+import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const INK = '#2A2433', RED = '#D2485A', CREAM = '#FFF6E2', BLUE = '#3F6EA8';
@@ -20,5 +20,15 @@ add('n4poster', b(-40, -30, 80, 60, W, 2, 2.4) + b(-40, -30, 80, 15, BLUE, 2, 2.
 // Wet paint.
 add('n4wet', L('M-26-20L0-36L26-20', 2) + b(-36, -20, 72, 30, '#FFE27A', 2, 2.4) + say(0, -7, 9.5, 'ペンキ', INK) + say(0, 5, 9.5, 'ぬりたて', INK), [38, 38]);
 add('n4paint', L('M-15-16q15-18 30 0', 2) + p('M-16-16h32l-2 30h-28z', '#C3CDD6', 2.4) + o(0, -16, 16, 4.5, '#5E93C9', 2.2) + p('M-10-13q2 10-1 15q-3 2-4-2v-13z', '#5E93C9', 1.4) + `<g transform="translate(20 -18) rotate(28)">${b(-3, -20, 6, 20, '#DDAA70', 2, 1.8) + b(-6, 0, 12, 5, '#AEB9C4', 0, 1.6) + p('M-6 5h12l-1 11h-10z', '#5E93C9', 1.8)}</g>`, [30, 40]);
-// The same bench, painted red, with a hook at the side for a bag.
-add('n4redbench', SET_PROPS.n4redbench || '', [66, 40]);
+// Stripes of wet paint, for somebody's back.
+add('n4stripes', [-9, 0, 9].map(y => p(`M-19 ${y}q19-3 38 0v5q-19-3-38 0z`, '#2F7FD0', 0, 'none')).join(''), [20, 14]);
+// The radio that station staff talk into.
+add('n4radio', L('M-5-16v-13', 3) + b(-9, -17, 18, 34, '#3B4A54', 3, 2.2) + b(-6, -13, 12, 8, '#A6DDF0', 1, 1.2) + L('M-5 0h10M-5 4h10M-5 8h10', 1.6, '#AEB9C4'), [12, 32], [0, 6, 80, 0]);
+
+// ---------- Places. `wide` shows the floor, which meets the wall at 152. ----------
+const flat = (x, y, w, h, f) => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}"/>`, all = f => flat(-60, -260, 460, 520, f), near = f => `<g transform="translate(-59.500 -6) scale(1.350)">${f}</g>`, floor = f => flat(-60, 152, 460, 110, f) + L('M-60 152H400', 2.4);
+// The station's storeroom: one bare bulb, shelves, cones and a broom.
+const store = () => all('#D9D3C4') + many(7, i => L(`M-60 ${-40 + i * 30}H400`, 1, '#C3BBA8')) + L('M170-60V14', 2) + o(170, 24, 9, 11, '#FFF0A8', 2) + b(165, 10, 10, 7, '#8C8B92', 1, 1.6)
+  + b(236, 20, 104, 132, '#A9BFCC', 1, 2.4) + [56, 92, 128].map(y => L(`M236 ${y}H340`, 2.6)).join('') + b(244, 32, 26, 24, '#DDAA70', 1, 1.8) + b(276, 38, 20, 18, '#DDAA70', 1, 1.8) + b(304, 30, 12, 26, '#4FA59C', 2, 1.8) + b(320, 36, 12, 20, '#F0604E', 2, 1.8) + b(246, 72, 40, 20, '#C98F5A', 1, 1.8) + o(308, 84, 9, 8, '#F4C24D', 1.8) + b(248, 106, 18, 22, '#8C7BB8', 2, 1.8) + b(274, 100, 30, 28, '#DDAA70', 1, 1.8)
+  + [14, 32].map((x, i) => p(`M${x - 11} 152l7-${40 + i * 3}h8l7 ${40 + i * 3}z`, '#F08C2E', 2) + flat(x - 6, 128, 12, 6, W)).join('') + L('M62 40V134', 4) + L('M62 40V134', 1.6, '#DDAA70') + p('M52 134h20l4 18h-28z', '#F2D27A', 2);
+SET_PLACES.n4store = wide => wide ? store() + floor('#B9B2A4') : near(store());
