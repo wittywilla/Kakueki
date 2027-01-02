@@ -1,0 +1,303 @@
+# a-one-photo-3 | N5 | 赤[あか]い 自転車[じてんしゃ] | The Red Bicycle
+@ kind anime
+@ series one-photo-left 3
+@ subtitles on
+@ about There's a small red bicycle that isn't for sale. Its tires have been full for twenty-two years. Mei has never ridden a bicycle, or so she says.
+@ stamp soft double #4A4450 #E0473C | 赤い自転車 | 売りません | xn5credbike 50 64 120
+@ person yu hair=mop,brown skin=2 looks=either top=cardigan,green,white legs=jeans,navy shoes=white glasses=round
+@ person sumi hair=bun,silver skin=4 looks=feminine age=older top=overalls,navy,yellow shoes=charcoal
+@ cast メイ mei T Mei
+@ cast おじいさん jii C Grandpa
+@ cast ユウ yu A Yū
+@ cast スミさん sumi G Ms. Sumi
+@ word 自転車[じてんしゃ]屋[や]さん | a bicycle shop
+@ word 子[こ] | a child
+@ word 二十二年[にじゅうにねん] | twenty-two years
+@ word 空気[くうき] | air
+@ word お店[みせ] | a shop
+@ word うしろ | behind
+@ word メ | me (the katakana)
+@ word スミ | Sumi (a name)
+@ word メグ | Meg (a name)
+@ word メアリー | Mary (a name)
+@ word 怖[こわ]い | scary, scared
+@ word 大丈夫[だいじょうぶ] | all right
+[xn5cphotoshop wide] The photo shop. Yū gives the big machine a proud pat. It coughs, and something inside goes thump.
+* noise office
+yu 236 proud
+mei 84 happy
+* wait .5
+ユウ> 今日[きょう] は 、 大丈夫[だいじょうぶ] です ！ | It's going to work today!
+* sound steam
+yu shock
+* sound thump
+* camera shake
+* wait 1
+yu sweat
+ユウ> … 明日[あした] は 、 大丈夫[だいじょうぶ] です 。 | ...It's going to work tomorrow.
+mei laugh
+* wait .8
+[tabletop close] The photo of the bicycle lies on a table. Only the bottom half is in it: two small wheels, a red frame, and the tip of a dog's tail.
+* noise office
++ xn5cphbicycle 170 98 185
+* sound paper
+* wait .8
+メイ> 子供[こども] の 自転車[じてんしゃ] です ね 。 | It's a child's bicycle, isn't it? | off
+ユウ> パン屋[や] さん の お客[きゃく]さん も 、 小[ちい]さい です ね 。 … あ ！ | The bakery's customer was small, too. ...Oh! | off
+* wait .7
+[xn5cphotoshop mid] Yū leans in with shining glasses. Mei waits.
+* noise office
+yu 226 love
+mei 104 puzzled
+ユウ> 子供[こども] が 、 写真[しゃしん] を 撮[と]りました=撮る ！ | A child took the photos!
+* wait .7
+mei plain
+メイ> この カメラ は 、 高[たか]い です よ 。 子供[こども] は 、 使[つか]いません=使う 。 | This is an expensive camera. A child wouldn't use it.
+yu sad
+ユウ> … そう です ね 。 じゃあ 、 とても 小[ちい]さい 大人[おとな] です 。 | ...Good point. Then it's a very small adult.
+mei sweat
+* wait .9
+* titles
+% 売[う]りません=売る | Not for Sale
+[street wide] The street of small shops. The brown dog sits on the sidewalk. Mei walks up and talks to it.
+* noise crowd
++ xn5cdog 244 192 110
+mei 124 happy from=left by=walk in=1.4
+* wait .4
+メイ> こんにちは 。 … 自転車[じてんしゃ]屋[や]さん は 、 どこ です か 。 | Hello. ...Where's the bicycle shop?
+* wait 1
+mei sweat
+メイ> … すみません 。 犬[いぬ] に 聞[き]きました=聞く 。 | ...Sorry. I just asked a dog.
+* sound bike-bell
+* wait .5
+mei shock
+* wait .8
+[xn5cbikeshop wide] A bicycle shop with wheels on the wall. Ms. Sumi has her back turned. She's putting air in the tires of a small red bicycle.
+* noise crowd
++ xn5cpump 246 190 90
++ xn5credbike 196 194 105
+sumi 272 plain back=1
+* sound steam
+mei 66 happy from=left by=walk in=1.2
+* wait .3
+スミさん> それ は 、 売[う]りません=売る 。 | That one's not for sale.
+mei shock
+* wait .8
+メイ> … あの 、 まだ 、 何[なに]も 言[い]っていません=言う 。 | ...Um, I haven't said anything yet.
+sumi happy back=0
+スミさん> みんな 、 聞[き]きます=聞く から 。 | Everybody asks.
+* wait .6
+mei plain hold=xn5cphbicycle,both,70
+* sound paper
+メイ> この 写真[しゃしん] の 自転車[じてんしゃ] です か 。 | Is this the bicycle in this photo?
+sumi shock
+* wait 1.2
+sumi puzzled
+スミさん> … どこ で 、 これ を ？ | ...Where did you get this?
+メイ> おじいさん の カメラ です 。 | It was in my grandfather's camera.
+* camera in to=sumi zoom=1.7 in=0
+sumi plain
+* wait 1.2
+sumi happy
+スミさん> … ああ 。 そう です か 。 | ...Ah. Is that so.
+* camera home in=0
+* wait .6
+[xn5cbikeshop mid] Ms. Sumi stands beside the red bicycle and looks at Mei.
+* noise crowd
++ xn5credbike 170 206 120
+sumi 262 plain
+mei 76 puzzled
+スミさん> 二十二年[にじゅうにねん] 前[まえ] 、 壊[こわ]れました=壊れる 。 わたし が 、 直[なお]しました=直す 。 | Twenty-two years ago, it broke. I fixed it.
+sumi sad
+スミさん> でも 、 あの 子[こ] は 、 来[き]ません=来る でした 。 | But that child never came back.
+* mark child
+* wait .8
+mei shock
+メイ> 子供[こども] です か ！ … カメラ を 、 使[つか]いました=使う か 。 | A child! ...Who used the camera?
+sumi happy
+スミさん> はい 。 毎日[まいにち] 。 とても 、 上手[じょうず] でした=だ 。 | Yes. Every day. Very good at it, too.
+mei sweat
+メイ> … ユウ さん に 、 謝[あやま]ります=謝る 。 | ...I owe Yū an apology. | think
+* wait .7
+mei plain
+スミさん> 毎月[まいつき] 、 空気[くうき] を 入[い]れます=入れる 。 | I put air in the tires every month.
+?> スミさん | どうして 、 これ を 売[う]りません=売る か 。 | Why don't I sell it? | メイ
+- right | まだ 、 あの 子[こ] の 自転車[じてんしゃ] です から 。 | Because it still belongs to that child.
+- near | 大切[たいせつ] です から 。 | Because it's important. | そう です 。 でも 、 誰[だれ] の です か 。 | It is. But whose is it?
+- wrong | 誰[だれ]も 好[す]き じゃない です から 。 | Because nobody wants it. | えっ ！ みんな 、 大好[だいす]き です よ ！ 毎日[まいにち] 聞[き]きます=聞く よ ！ | What! Everybody loves it! They ask me every day!
+* wait .5
+sumi happy
+mei happy
+メイ> この 町[まち] の 人[ひと] は 、 みんな 、 待[ま]っています=待つ ね 。 | Everybody in this town is waiting for somebody.
+* wait .9
+% 「 メ 」 | "Me"
+[tabletop close] The name on the red bicycle, close up. It says メ. The rest has been rubbed away.
+* noise none
++ xn5cnameplate 170 104 100
+* wait 1
+メイ> … メ 。 | ...Me. | off
+スミさん> 名前[なまえ] です 。 あと は 、 消[き]えました=消える 。 | It's a name. The rest has worn off. | off
+* mark me
+* wait .8
+[xn5cbikeshop mid] Mei thinks hard. Ms. Sumi watches her, and waits.
+* noise crowd
+sumi 246 happy
+mei 92 puzzled chin,down
+メイ> メグ さん … ？ メアリー さん … ？ | Meg...? Mary...?
+* wait .8
+sumi plain
+スミさん> … お客[きゃく]さん の 名前[なまえ] は ？ | ...And what's your name?
+mei happy down,down
+メイ> メイ です 。 | Mei.
+* wait 1.6
+mei plain
+* wait .9
+mei sweat
+メイ> … メ の 名前[なまえ] は 、 多[おお]い です ね ！ | ...There sure are a lot of names with "me"!
+* wait .6
+sumi smug
+スミさん> … 多[おお]い です ね 。 | ...There sure are.
+* wait .9
+% 乗[の]りません=乗る | I Don't Ride
+[xn5cbikeshop wide] Ms. Sumi has rolled out a tall green bicycle with a basket, next to the small red one. Mei takes a step back.
+* noise crowd
++ xn5credbike 128 190 100
++ xn5cgreenbike 214 194 105
+sumi 298 happy
+mei 54 sweat
+* sound bike-bell
+スミさん> ちょっと 、 乗[の]って=乗る ください=くださる 。 | Go on, try this one.
+mei shock
+メイ> わたし ？ いいえ 、 乗[の]った=乗る こと が 、 ありません=ある 。 | Me? No, I've never ridden one.
+* mark never
+* wait .6
+スミさん> 本当[ほんとう]に ？ | Really?
+mei puzzled
+* wait .8
+?> スミさん | どう します=する か 。 | So, what'll it be? | メイ
+- right | 少[すこ]し 怖[こわ]い です 。 でも 、 乗[の]ります=乗る 。 | I'm a little scared. But I'll ride it.
+- near | 少[すこ]し 怖[こわ]い です 。 | I'm a little scared. | 怖[こわ]い です ね 。 でも 、 乗[の]ります=乗る か 。 | It is scary. But will you ride it?
+- wrong | じゃあ 、 小[ちい]さい 自転車[じてんしゃ] に 乗[の]ります=乗る 。 | Then I'll ride the small one. | えっ 。 それ は 、 子供[こども] の です よ 。 | Huh? That one's for a child.
+&= before
+[xn5cbakery wide] The bakery. Mei looks at a photo of a hand and some bread.
+* noise cafe
+mei 120 puzzled hold=xn5cphbread,both,66
+メイ> 誰[だれ] が 撮[と]りました=撮る か 。 | Who took this?
+* wait .4
+[street wide time=evening] The street of small shops. Grandpa clutches his mouth, and sweats.
+* noise evening
+jii 200 sweat mouth,mouth
+おじいさん> … 知[し]りません=知る 。 | ...No idea.
+* wait .4
+&= good | 怖[こわ]い です 。 でも | Scared, But | You can be scared and do it anyway. でも is a small word that changes everything after it.
+^ 怖[こわ]い です 。 でも 、 乗[の]ります 。 「 でも 」 の あと が 、 大切[たいせつ] です 。
+[xn5cbikeshop wide] Mei sits on the tall green bicycle with her eyes shut. Ms. Sumi stands right behind her.
+* noise crowd
++ xn5cgreenbike 180 192 110
+mei 170 cry pose=sit face=1 g=172
+sumi 84 happy
+* wait .8
+スミさん> 前[まえ] を 、 見[み]て=見る ください=くださる 。 | Look straight ahead.
+mei shock
+メイ> は 、 はい ！ | O-Okay!
+* wait .7
+&= oops | 子供[こども] の 自転車[じてんしゃ] | A Child's Bicycle | 小さい自転車 is the small bicycle. It was made for somebody about a meter tall. Mei is not.
+^ 小[ちい]さい 自転車[じてんしゃ] は 、 子供[こども] の です 。 大人[おとな] は 、 乗[の]りません 。
+[xn5cbikeshop wide] Mei sits on the small red bicycle, with her knees nearly up to her chin. Ms. Sumi covers her mouth.
+* noise crowd
++ xn5credbike 134 192 110
+mei 120 sweat pose=sit face=1 g=190
+sumi 264 laugh mouth,down
+* wait 1
+mei sad
+メイ> … 大[おお]きい 自転車[じてんしゃ] を 、 お願[ねが]いします=お願いする 。 | ...I'll take the big one, please.
+sumi love
+* sound laugh
+* wait .8
+&= always
+% 三[さん] メートル うしろ | Three Meters Behind
+[street wide] The street. Mei wobbles along on the green bicycle, with her eyes wide open.
+* noise wind
++ xn5cgreenbike 62 192 110 id=ride
+mei 52 shock pose=sit face=1 g=172
+* wait .4
+メイ> あ 、 あ 、 あ … 危[あぶ]ない ！ | Ah, ah, ah... Look out!
+* move ride 190 192 in=2.2
+mei 180 shock by=slide in=2.2
+* wait .7
+mei plain
+* wait 1
+mei puzzled
+メイ> … あれ ？ | ...Huh?
+* wait .8
+[street mid] Mei, from the side, sitting straight up with the wind in her hair. She isn't wobbling any more.
+* noise wind
+mei 170 puzzled pose=sit face=1
+* wait .8
+メイ> 乗[の]っています=乗る 。 … どうして ？ | I'm riding. ...How? | think
+mei love
+* sound sparkle
+* wait 1.2
+[street wide] Mei rides off to the right. Three steps behind her, Grandpa is running with both hands out.
+* noise wind
++ xn5cgreenbike 230 192 110 id=ride
+mei 220 love pose=sit face=1 g=172
+jii 78 happy reach,reach pose=run face=1 from=left by=run in=1.2
+* mark behind
+* wait .7
+* move ride 420 192 in=2.4
+mei 410 love by=slide in=2.4 wait=no
+jii 180 love reach,reach pose=run face=1 by=run in=2
+* wait .8
+jii 180 plain pose=stand down,down
+* wait 1
+[street wide] Mei stands beside the green bicycle, looking back. Grandpa holds his stomach, out of breath.
+* noise crowd
++ xn5cgreenbike 250 192 105
+mei 166 puzzled face=-1
+jii 74 tired belly,belly
+* wait .8
+メイ> おじいさん ！ どうして 、 疲[つか]れています=疲れる か 。 | Grandpa! Why are you so tired?
+jii shock down,down
+* wait .6
+jii sweat
+おじいさん> … 知[し]りません=知る 。 | ...No idea.
+* wait .8
+mei plain
+メイ> … 誰[だれ] が 、 わたし に 、 自転車[じてんしゃ] を 教[おし]えました=教える か 。 | ...Who taught me to ride a bicycle?
+* camera in to=jii zoom=1.7 in=0
+jii plain
+* wait 1.4
+jii happy
+おじいさん> … パン 、 食[た]べます=食べる か 。 | ...Want some bread?
+* camera home in=0
+mei shock
+* wait .9
+[xn5cmeiroom wide time=evening] Evening. Mei sits at her desk in her quiet room, and looks at her own two hands.
+* noise none
++ chair 132 190 90 back
+mei 132 puzzled front,front pose=sit face=-1 feet=slippers
+* wait 1
+メイ> 手[て] は 、 覚[おぼ]えています=覚える 。 | My hands remember. | think
+* wait .9
+mei sad
+メイ> … わたし は 、 何[なに] を 忘[わす]れました=忘れる か 。 | ...What did I forget? | think
+* wait 1.2
+&= next | 誰[だれ]も いません=いる | Nobody on the Platform
+[tabletop close] The next photo: an empty platform, a long time ago. Two shadows lie on the ground. One is tall, and one is very small.
+* noise none
++ xn5cphplatform 170 98 185
+* wait 1
+メイ> … 誰[だれ]も いません=いる 。 でも … 。 | ...There's nobody there. But... | off
+* wait .6
+? 赤[あか]い 自転車[じてんしゃ] は 、 どうして まだ お店[みせ] に あります=ある か 。 | 子供[こども] が 、 来[き]ません=来る でした 。 | まだ 、 壊[こわ]れています=壊れる 。 | とても 高[たか]い です 。
+= child | She fixed it, and its owner never came. So she puts in air every month, just in case. | Why is the red bicycle still at the shop?
+^ スミ さん は 、 自転車[じてんしゃ] を 直[なお]しました 。 でも 、 あの 子[こ] は 、 取[と]りに 来[き]ません でした 。
+? スミ さん は 、 どうして メイ さん の 名前[なまえ] を 聞[き]きました=聞く か 。 | 自転車[じてんしゃ] の 名前[なまえ] と 、 同[おな]じ だ と 思[おも]いました=思う 。 | メグ さん だ と 思[おも]いました=思う 。 | 自転車[じてんしゃ] を 、 売[う]ります=売る 。
+= me | Nobody says it out loud. But Ms. Sumi has seen the photo, the name, and Mei's face. | Why did Ms. Sumi ask Mei's name?
+^ 自転車[じてんしゃ] に は 、 「 メ 」 が あります 。 お客[きゃく]さん の 名前[なまえ] も 、 「 メ 」 から です 。
+? おじいさん は 、 どうして 疲[つか]れていました=疲れる か 。 | メイ さん の うしろ を 、 走[はし]りました=走る 。 | 自転車[じてんしゃ] に 、 乗[の]りました=乗る 。 | パン を 、 作[つく]りました=作る 。
+= behind | He ran with both hands out, the way you run behind a child who's learning to ride. | Why was Grandpa so tired?
+^ おじいさん は 、 両手[りょうて] を 出[だ]して 、 メイ さん の うしろ を 走[はし]りました 。 前[まえ] に も 、 走[はし]りました か 。
+~ 乗ったことがありません says "I've never ridden one." It's what you say about your whole life, not just today. Mei was wrong about it.
+^ 「 乗[の]った こと が ありません 」 は 、 「 一度[いちど]も 乗[の]りません でした 」 です 。 でも 、 メイ さん は 、 乗[の]りました ね 。

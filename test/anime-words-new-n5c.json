@@ -10,6 +10,6 @@
   },
   "one-photo-left": {
     "photo": "xn5cphotoshop xn5cspread xn5cphshoes xn5cphbread xn5cphbicycle xn5cphplatform xn5cphrain xn5cbakerfeet", "window": "xn5ccounter xn5cmeiroom", "counter": "xn5cphotoshop xn5cbakery xn5cbakeryfloor",
-    "platform": "xn5cspread xn5cphplatform", "rain": "xn5cspread xn5cphrain", "apron": "xn5cphshoes xn5cbakerfeet", "bag": "xn5cbreadbag", "desk": "xn5cmeiroom"
+    "platform": "xn5cspread xn5cphplatform", "rain": "xn5cspread xn5cphrain", "apron": "xn5cphshoes xn5cbakerfeet", "bag": "xn5cbreadbag", "desk": "xn5cmeiroom", "bicycle": "xn5credbike xn5cgreenbike xn5cphbicycle xn5cspread xn5cnameplate", "wheels": "xn5cbikeshop xn5cphbicycle", "basket": "xn5cgreenbike", "shadows": "xn5cphplatform"
   }
 }
