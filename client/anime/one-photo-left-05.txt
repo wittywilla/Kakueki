@@ -6,7 +6,7 @@
 @ stamp square dashed #5B7F92 #C77B3E | 一メートルの 世界 | 二十三枚目の 窓 | xn5cphrain 50 60 84
 @ person yu hair=mop,brown skin=2 looks=either top=cardigan,green,white legs=jeans,navy shoes=white glasses=round
 @ person otayoung hair=side,black skin=3 looks=masculine body=round top=shirt,white legs=pants,charcoal shoes=brown beard=moustache
-@ person jiiyoung hair=side,gray skin=2 looks=masculine top=jacket,green,white legs=pants,brown shoes=brown beard=moustache
+@ person jiiyoung hair=side,black skin=2 looks=masculine top=jacket,green,white legs=pants,brown shoes=brown beard=moustache
 @ person komei hair=bob,chestnut skin=2 looks=feminine age=child top=tee,white legs=skirt,green shoes=red
 @ cast メイ mei T Mei
 @ cast おじいさん jii C Grandpa
@@ -190,7 +190,7 @@ otayoung laugh
 [street wide] The street of small shops, the same year. Little Mei marches along, with her nose in the air. Grandpa is three steps behind her.
 * noise birds
 komei 236 proud hold,hold hold=xn5cfilmcam,both,70 by=walk from=left in=2
-jiiyoung 76 happy from=left by=walk in=2.4
+jiiyoung 76 happy hat=bedhair from=left by=walk in=2.4
 * wait .6
 小さいメイ> スミ さん ！ こんにちは ！ | {さん Ms.} {スミ Sumi}! {こんにちは Hello}!
 * wait .4

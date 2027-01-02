@@ -204,7 +204,7 @@ kid laugh
 kid 98 love hat=ears up,up from=right by=run in=1
 ソラ> 雪[ゆき] です ！！ | {雪 Snow}!! | shout
 * wait .4
-gran 208 sweat wear=scarf from=right by=walk in=2
+gran 208 sweat wear=knit hat=beanie from=right by=walk in=2
 jii 286 plain wear=overcoat from=right by=walk in=1.6
 * wait .4
 林さん> … 冷[つめ]たい ！ 三年[さんねん] 、 雪[ゆき] は 、 窓[まど] から 見[み]ました=見る 。 | ...{冷たい Cold}! For {三年 three years}, (I) {見ました watched} {雪 snow} {から from} the {窓 window}.
@@ -215,7 +215,7 @@ gran happy
 * noise none
 + xn5csnowsun 132 194 100
 jii 214 plain wear=overcoat
-gran 292 happy wear=scarf
+gran 292 happy wear=knit hat=beanie
 kid 46 puzzled hat=ears
 * wait .5
 ソラ> 北[きた]さん 。 ポケット に 、 いつも ボタン が あります=ある ね 。 | {北さん Mr. Kita}. (You) {いつも always} {あります have} {ボタン buttons} in (your) {ポケット pocket}, {ね don't you}?
