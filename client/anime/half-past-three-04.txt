@@ -169,7 +169,7 @@ jii 110 plain wear=apron hold=phone,r;redpencil,l down,ear
 * sound beep
 * wait .5
 * mark called
-&= good | 小[ちい]さい 声[こえ] | A Small Voice | You said that Tsutomu was ill, and how high the fever was. 病気 is an illness, and 病院 is a hospital. 度 is for degrees.
+&= good | 小[ちい]さい 声[こえ] | A Small Voice | You said that Tsutomu was sick, and how high the fever was. 病気 is an illness, and 病院 is a hospital. 度 is for degrees.
 ^ 「 病気[びょうき] 」 と 「 病院[びょういん] 」 は 、 ちがいます 。 熱[ねつ] は 「 〜 度[ど] 」 です 。
 [xn5bakery wide] The bakery, a moment later. Yamada still has the telephone at his ear, and is smiling. Natsumi is already on her way.
 * clock 15:56
