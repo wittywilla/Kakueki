@@ -1,4 +1,5 @@
 // Unlimited writing practice. Help fades for each character as it is repeated, and the last stage is marked strictly.
+import { here } from './where.js';
 import { h, fill, go, S, era, ours, api, card, shuffle, pick, now, dayId, toast, sayBtn, say } from './core.js';
 import { arena } from './games.js';
 import { pathPoints, resample, judge, mark, explain, explainAll, advance, describe, choicesFor, extraGoes, PLACE, RETEACH, STAGES, MASTERED, BOX } from './strokes.js';
@@ -65,7 +66,7 @@ const begin = (pool, data) => (choice.how === 'tap' ? pickStrokes : practise)(po
 function pickStrokes(pool, data) {
   const g = arena('Stroke order', '#/write'), next = rotation(pool, () => false); let done = 0; g.score('0');
   const round = item => {
-    if (!g.live) return;
+    if (!g.live) return; here({ item: `${item.id} ${item.char}`, step: done + 1 });
     const paths = data.strokes[item.char], model = paths.map(d => resample(pathPoints(d))); let i = 0, slips = 0;
     const guide = s('g'), pad = s('svg', { viewBox: `0 0 ${BOX} ${BOX}`, class: 'pad', role: 'img' }, s('path', { class: 'cross', d: 'M54.5,0V109M0,54.5H109' }), guide);
     const msg = h('div.verdict', { role: 'status' }), count = h('p.muted'), opts = h('div.strokepick'), foot = h('div.row', sayBtn(say(item)));
@@ -92,7 +93,7 @@ function practise(pool, data) {
   // Characters that need a few more goes, and which of their strokes to show. They come back after two others if you move on.
   const extra = new Map(), failed = new Map(), next = () => { since++; const due = [...extra.keys()].find(x => x !== last); return since > 2 && due ? due : turn(); }; let last;
   const round = (item, forced) => {
-    if (!g.live) return; const drill = extra.get(item); if (drill) since = 0; last = item;
+    if (!g.live) return; here({ item: `${item.id} ${item.char}`, step: done + 1, open: !extra.get(item) }); const drill = extra.get(item); if (drill) since = 0; last = item;
     const st = state(item.id), stage = drill ? (drill.left > 1 ? 1 : Math.max(1, Math.min(2, st.stage))) : strict ? 3 : forced ?? st.stage, paths = data.strokes[item.char], model = paths.map(d => resample(pathPoints(d))), kanji = item.kind === 'kanji';
     const drawn = []; const misses = new Map(), weak = new Set(); let slips = 0, cur = null, over = false, ink;
     const guide = s('g'), layer = s('g'), pad = s('svg', { viewBox: `0 0 ${BOX} ${BOX}`, class: 'pad', role: 'img', 'aria-label': stage === 3 ? 'Blank writing square' : `Writing square for ${item.char}` }, s('path', { class: 'cross', d: 'M54.5,0V109M0,54.5H109' }), guide, layer);

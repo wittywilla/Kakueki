@@ -2,6 +2,8 @@
 
 ## Next
 
+- **Report a problem from any screen** with the speech bubble at the top. It knows where you are, so one tap and **Send** is enough. You always see who will read it, and whether it will be public. [How it works](docs/GUIDE.md#report-a-problem).
+- **Server owners** see the same problem as one entry with a count, can reply, and can send it to GitHub.
 - **Parental controls,** in every app, with or without a server. A PIN protects progress, accounts, servers, saved copies and links that leave the app, and learning stays open. [For parents](docs/PARENTS.md).
 - **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
 - **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.

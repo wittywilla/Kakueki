@@ -127,7 +127,7 @@ let soon = false; new MutationObserver(() => { if (soon || !S.data) return; soon
 const ABOUT = {
   level: ['Level and course', 'Choosing a level, using the placement quiz\'s result, and marking a whole stop as known.'], study: ['How studying works', 'Furigana, romaji, typing, and how much to review.'],
   sound: ['Sound', 'Turning the voice and sound effects on or off. The reading speed stays open.'], speaking: ['Speaking practice', 'Whether lessons ask for speaking, and the listening download.'],
-  reminders: ['Reminders', 'In the apps that have them.'], reports: ['Sharing on the server', 'Writing to its owner, and joining the Express leaderboard, which shows your child\'s name and best times.'],
+  reminders: ['Reminders', 'In the apps that have them.'], reports: ['Sharing on the server', 'Joining the Express leaderboard, which shows your child\'s name and best times. Your child can always report a problem to the server\'s owner, and only to them.'],
 };
 const TOPIC = { 'smoking-alcohol': ['Smoking and alcohol', 'Laws, health and how to say no. Nothing here is needed for progress.'] };
 export function choices(c, { inside = S.user?.inside, save } = {}) {

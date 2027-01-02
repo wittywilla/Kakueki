@@ -1,0 +1,8 @@
+blank_issues_enabled: true
+contact_links:
+  - name: I found a security problem
+    url: https://github.com/wittywilla/Kakueki/blob/HEAD/docs/SECURITY.md#found-a-security-problem
+    about: Please don't put it in a public issue. This page says what to do.
+  - name: It's about somebody's own server
+    url: https://github.com/wittywilla/Kakueki/blob/HEAD/docs/GUIDE.md#report-a-problem
+    about: Press Report in the app. It goes to the person who runs the server.

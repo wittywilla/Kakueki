@@ -85,7 +85,7 @@ Every route answers JSON and needs a sign-in on a server. Where a **view** is gi
 | `restore` | `join` with `how: 'replace'` or `'undo'`, and `sync/undo` and `restore` on the device. The page also asks before "Keep the server's progress". Looking at a file first (`check`) is free |
 | `server` | On the device, `sync/link` and `sync/take` when they'd connect, disconnect, change the server's `url` or `user`, or turn `auto` off. On a server, every `/api/admin/` route on an account with controls, apart from looking, unlocking, the nearby list and the voice's progress |
 | `level` | `known`, also as an event, and the settings above |
-| `reports` | `report`, and the setting above |
+| `reports` | the setting above. `report` needs no PIN: with controls on, it only ever reaches the server's owner (REPORTING.md) |
 | `import` | Covered by `server` for the owner's lessons. Anything new that takes in a file asks for it |
 | `reset`, `delete` | `erase`, with the same `what`. See [ERASING.md](ERASING.md) |
 | `links` | The page only. `tel:` links are never locked, because someone may need the police or a helpline |

@@ -1,0 +1,14 @@
+name: I have an idea
+description: Something Kakueki could do, or do better
+body:
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      description: Anyone can read this. Please be kind, and leave out anything personal.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: What would it help with?

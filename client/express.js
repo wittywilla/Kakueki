@@ -1,4 +1,5 @@
 // Express challenges: an optional race through a lesson that's already finished, or a whole line. The rules are in express-rules.js, and docs/EXPRESS.md explains them in words.
+import { here } from './where.js';
 import { era, ours, h, add, fill, go, S, $app, api, card, record, now, speak, silent, hush, speaker, jp, wordFace, face, setting, saveSettings, toast, dayId, uid, LINES, shuffle } from './core.js';
 import { TIERS, TYPED, PACES, LINE_NEEDS, LINE_TIMES, RUN_POINTS, RUNS_A_DAY, poolOf, draw, settle, decide, isRight, accepts, limitOf, parOf, skillOf, askOf } from './express-rules.js';
 import { makeClock } from './clock.js';
@@ -134,7 +135,7 @@ export function race(run, { aim = 0, calm = false }) {
   const tell = (q, ok, slipped) => { const k = skillOf(q, S.items.get(q.i)), c = card(q.i, k), id = q.i + k; if (noted.get(id) === 'miss' || (ok && noted.has(id))) return; if (ok ? c && c.due <= now() : !(c && c.rating === 1 && c.due > now())) record([{ item: q.i, skill: k, rating: !ok ? 1 : slipped ? 2 : 3, source: 'express' }]); noted.set(id, ok ? 'right' : 'miss'); };
 
   function next() {
-    if (finished) return; at++; band.set(at); hush(); onKey = null; foot.className = 'foot'; fill(foot); stage.scrollTop = 0; if (at === n) return end(); const q = questions[at], v = view(q), i = v.item; open = true; slip = false; plays = 0; clock.hold('page');
+    if (finished) return; at++; band.set(at); hush(); onKey = null; foot.className = 'foot'; fill(foot); stage.scrollTop = 0; if (at === n) return end(); const q = questions[at], v = view(q), i = v.item; here({ area: 'express', item: `${q.i} ${face(i)}`, type: q.f, step: at + 1, of: n, open: true }); open = true; slip = false; plays = 0; clock.hold('page');
     const body = h('div.q', h('h1.qtitle', h('span.vh', `Question ${at + 1} of ${n}. `), h('span', v.title)), v.prompt), done = g => { if (open) answer(q, v, g, body); };
     const play = async () => { const mine = ++plays; if (mine <= 2) clock.hold('audio' + mine); const ok = await speak(i.word || i.phrase); clock.release('audio' + mine); if (!finished && at < n && questions[at] === q && mine === plays && !ok && !covered && open) body.querySelector('.listen')?.replaceWith(big(i.kana)); }; // if it can't be played, it's written out instead
     if (q.f === 'hear') body.append(h('button.listen', { type: 'button', 'aria-label': 'Play again', onclick: play }, speaker()));

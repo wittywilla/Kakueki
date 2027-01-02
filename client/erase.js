@@ -16,7 +16,7 @@ const inside = () => !!S.user.inside,
 // What this browser keeps for one person. Everything else it remembers is about the device, such as sound being off.
 const MINE = ['kk-state', 'kk-content', 'kk-deck'], drop = k => { try { localStorage.removeItem(k); } catch {} };
 // Pictures on stamps go too: they can be a present with somebody's name on it.
-const forget = name => { try { indexedDB.deleteDatabase('kakueki-stamps'); } catch {} for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts', 'lesson-notes'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
+const forget = name => { try { indexedDB.deleteDatabase('kakueki-stamps'); } catch {} for (const k of [...MINE, ...['queue', 'writing', 'today', 'later', 'express', 'ghosts', 'lesson-notes', 'reports'].map(x => `kk-${x}-${name.toLowerCase()}`)]) drop(k); };
 // Lessons someone was writing and hadn't published. They aren't progress, so a reset leaves them, and only deleting the account takes them.
 const dropDrafts = name => { try { for (const k of Object.keys(localStorage)) if (k.startsWith(`kk-draft:${name.toLowerCase()}:`)) drop(k); } catch {} };
 // Nobody is signed in here any more, so the copy kept for studying offline goes. Answers that are still waiting stay, for when they sign in again.

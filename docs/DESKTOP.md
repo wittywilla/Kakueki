@@ -89,7 +89,7 @@ Other devices can't connect to this app. Your phone can have [its own Kakueki](M
 
 - **"Another program is using Kakueki's usual address."** Your progress is safe. You may need to sign in again until the other program is closed.
 - **"Kakueki stopped unexpectedly."** Press **Try again**. If it keeps happening, [tell us](https://github.com/wittywilla/Kakueki/issues) and include the last lines it shows.
-- **Something else is wrong, or a lesson has a mistake.** Choose **Report an issue** in **Settings**. It stays on your computer until you open **Manage Kakueki**, **Reports**, and choose **Post to GitHub**.
+- **Something else is wrong, or a lesson has a mistake.** Press the speech bubble at the top of the screen. [How reports work](GUIDE.md#report-a-problem).
 - **No sound.** Press **Get the voice** on the map or in Settings.
 
 ## 7. Build it yourself

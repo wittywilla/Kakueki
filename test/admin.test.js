@@ -50,7 +50,7 @@ test('a backup can be made and restored, and a damaged one is refused', async t 
 test('reports reach the owner with only what was sent, and private details are hidden', async t => {
   const { who } = await open(t, temp(t), { allowSignup: true }), a = who(), b = who(); await a('signup', as('Owner', 'password-1')); await b('signup', as('Guest', 'password-2'));
   assert.equal((await who()('report', { text: 'hello there' })).status, 401); assert.equal((await b('report', { text: 'hi' })).status, 400); assert.equal((await b('report', { kind: 'problem', text: 'The map is blank', logs: 'from 192.168.1.20 me@example.com' })).status, 200); assert.equal((await b('report', { text: 'No logs here' })).status, 200);
-  const { reports } = await a('admin/reports'); assert.equal(reports.length, 2); const r = reports.find(x => x.logs); assert.equal(r.name, 'Guest'); assert.equal(r.logs, 'from [address] [email]'); const i = await a('admin/issue?id=' + r.id); assert.ok(!JSON.stringify(i).includes('Guest')); assert.equal(i.title, 'The map is blank');
+  const { reports } = await a('admin/reports'); assert.equal(reports.length, 2); const r = reports.flatMap(g => g.reports).find(x => x.logs); assert.equal(r.name, 'Guest'); assert.equal(r.logs, 'from [address] [email]'); const i = await a('admin/issue?id=' + r.id); assert.ok(!JSON.stringify(i).includes('Guest')); assert.ok(i.text.includes('The map is blank')); assert.match(i.title, /^\[.+\] /);
   assert.equal((await b('admin/reports')).status, 403); await a('admin/report', { id: r.id, done: true }); assert.equal((await a('admin')).reports, 1); assert.equal(scrub('/Users/someone-real/x at 127.0.0.1'), '/Users/someone/x at 127.0.0.1');
 });
 test('channels only ever offer something newer', async t => {

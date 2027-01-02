@@ -5,22 +5,22 @@ import { announce, loopback, phoneLink, whereabouts } from './home.js';
 import { createBackups } from './backups.js';
 import { createBringBack } from './bringback.js';
 import { createUpdates, CHANNELS } from './updates.js';
-import { recentLog, scrub } from './log.js';
+import { recentLog } from './log.js';
+import { createReports } from './reports.js';
 import { MODES } from './erase.js';
 import { CAST } from '../client/cast.js';
 import { plain as plainText, hasJapanese } from '../client/text.js';
 
-const UNLOCK = 15 * 60000, ISSUES = 'https://github.com/wittywilla/Kakueki/issues/new', RESTART = 75, KINDS = ['problem', 'lesson', 'idea'];
-export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, stamps, ownVoice, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null }) {
+const UNLOCK = 15 * 60000, RESTART = 75;
+export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, stamps, ownVoice, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null }) {
   const backups = createBackups(db, dataDir), bring = createBringBack({ db, tx, Fail, apart }), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
-  const conf = { channel: 'alpha', signup: false, autoBackup: true, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
+  const conf = { channel: 'alpha', signup: false, autoBackup: true, passOn: false, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
   const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
   const restart = () => { setTimeout(() => { try { db.close(); } catch {} process.exit(RESTART); }, 400); };
   const plain = fn => { try { return fn(); } catch (e) { if (e.status) throw e; throw new Fail(400, e.message); } }, later = async fn => { if (busy) throw new Fail(409, 'Kakueki is already working on an update.'); busy = true; try { return await fn(); } catch (e) { throw e.status ? e : new Fail(400, e.message); } finally { busy = false; } };
   const person = id => { const u = sql('SELECT id,name FROM users WHERE id=?').get(+id || 0); if (!u) throw new Fail(404, 'No such account.'); if (isOwner(u)) throw new Fail(400, 'The owner\'s account can\'t be changed here.'); return u; };
-  const report = r => ({ id: r.id, ts: r.ts, kind: r.kind, text: r.text, logs: r.logs, status: r.status, name: r.name });
-  const report1 = id => { const r = sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user WHERE r.id=?').get(+id || 0); if (!r) throw new Fail(404, 'That report is gone.'); return r; };
+  const reports = createReports({ db, sql, Fail, conf: () => conf, controls, relay });
 
   const slowly = async fn => { try { return await fn(); } catch (e) { if (e.status) throw e; throw new Fail(400, e.message); } }, known1 = f => { lessons.get(String(f || '')); return String(f); };
   // Each voice by the characters who already speak with it, in the order they're listed in talk-people.txt.
@@ -37,7 +37,7 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase,
         channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, name: conf.name, original: conf.original, secure,
         course: course(), lessons: lessons.list(), designs: sql('SELECT count(*) n FROM stamp_designs').get().n, own: lessons.own(), backups: backups.list(), log: recentLog(150), voices: null,
         ...erase.modes(), erasures: erase.count(),
-        reports: sql("SELECT count(*) n FROM reports WHERE status='open'").get().n,
+        reports: reports.count(), newReports: reports.fresh(),
         users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0, controls: controls.summary(u.id) })),
       };
     },
@@ -60,11 +60,12 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase,
     'GET /api/admin/lesson-voice': async ({ url }) => slowly(() => (url.searchParams.get('pack') ? ownVoice.pack(known1(url.searchParams.get('file'))) : ownVoice.look(known1(url.searchParams.get('file'))))),
     'POST /api/admin/lesson-voice-look': async ({ body }) => slowly(async () => (body.pack ? ownVoice.pack(known1(body.file), body.text) : { ...(body.key ? await ownVoice.melody(known1(body.file), body.text, body.key) : await ownVoice.look(known1(body.file), body.text)), speakers: speakers() })),
     'GET /api/admin/lesson-clip': ({ url, res }) => { const c = ownVoice.clip(known1(url.searchParams.get('file')), url.searchParams.get('key')); if (!c) throw new Fail(404, 'There\'s no recording of this yet.'); res.writeHead(200, { 'Content-Type': c.type, 'Content-Length': c.body.length, 'Cache-Control': 'private, no-store' }); res.end(c.body); },
-    'GET /api/admin/reports': () => ({ reports: sql('SELECT r.*, u.name FROM reports r LEFT JOIN users u ON u.id=r.user ORDER BY r.status DESC, r.ts DESC LIMIT 200').all().map(report) }),
+    'GET /api/admin/reports': () => ({ reports: reports.groups(), relay: reports.relay, passOn: conf.passOn }),
+    'GET /api/admin/report-picture': ({ url }) => reports.picture(url.searchParams.get('id')),
     'GET /api/admin/erasures': () => ({ waiting: erase.waiting() }),
-    // Nothing is sent from here. The owner gets the text to edit, and GitHub's own page to post it from.
-    'GET /api/admin/issue': ({ url }) => { const r = report1(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { url: ISSUES, title: scrub(r.text).split('\n')[0].slice(0, 80), text: scrub(r.text), logs: scrub(r.logs || ''), server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
-    'POST /api/admin/report': ({ body }) => { const r = report1(body.id); if (body.remove) sql('DELETE FROM reports WHERE id=?').run(r.id); else sql('UPDATE reports SET status=? WHERE id=?').run(body.done ? 'done' : 'open', r.id); return { ok: true }; },
+    // Without a relay nothing is sent from here: the owner gets GitHub's own page, filled in. The log of this server is only ever added by hand.
+    'GET /api/admin/issue': ({ url }) => { const r = reports.get(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { ...reports.link(r.id), logs: r.logs || '', server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
+    'POST /api/admin/report': ({ body }) => (body.send === 'github' ? reports.send(body.id, { all: true, ...(typeof body.text === 'string' && { text: body.text.slice(0, 2000) }) }) : typeof body.write === 'string' ? reports.link(body.id, body.write.slice(0, 2000)) : reports.change(body)),
     'POST /api/admin/check-update': async () => later(() => updates.check(conf.channel)),
     'POST /api/admin/unlock': async ({ body, user, token, req }) => {
       accounts.need(body, 'key'); await accounts.confirm(user, body.key, req);
@@ -74,7 +75,7 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase,
   const locked = {
     ...stamps.locked,
     'POST /api/admin/erasure': ({ body }) => erase.decide(body),
-    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; if (typeof body.name === 'string') conf.name = body.name.replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 40); for (const k of ['signup', 'autoBackup', 'home', 'original']) if (typeof body[k] === 'boolean') conf[k] = body[k]; for (const k of ['resetProgress', 'deleteAccount']) if (MODES.includes(body[k]) && body[k] !== erase.modes()[k]) { conf[k] = body[k]; console.log(`The owner changed how people ${k === 'resetProgress' ? 'reset their progress' : 'delete their account'}: ${{ self: 'they do it themselves', ask: 'they ask first', off: 'it\'s off' }[body[k]]}.`); } save(); return { ok: true }; },
+    'POST /api/admin/settings': ({ body }) => { if (CHANNELS.includes(body.channel)) conf.channel = body.channel; if (typeof body.name === 'string') conf.name = body.name.replace(/[\p{C}\s]+/gu, ' ').trim().slice(0, 40); for (const k of ['signup', 'autoBackup', 'home', 'original', 'passOn']) if (typeof body[k] === 'boolean') conf[k] = body[k]; for (const k of ['resetProgress', 'deleteAccount']) if (MODES.includes(body[k]) && body[k] !== erase.modes()[k]) { conf[k] = body[k]; console.log(`The owner changed how people ${k === 'resetProgress' ? 'reset their progress' : 'delete their account'}: ${{ self: 'they do it themselves', ask: 'they ask first', off: 'it\'s off' }[body[k]]}.`); } save(); return { ok: true }; },
     'POST /api/admin/lesson': ({ body }) => plain(() => { const r = body.do === 'undo' ? lessons.undo(String(body.file || '')) : body.do === 'reset' ? lessons.reset(String(body.file || '')) : lessons.save(String(body.file || ''), String(body.text ?? ''), body.hash, body.keep === true, body.moves); refresh(); return r; }),
     'POST /api/admin/lessons': ({ body }) => plain(() => {
       const k = String(body.key || ''), does = { off: () => lessons.switch(k, false), on: () => lessons.switch(k, true), restore: () => lessons.restore(k), back: () => lessons.bringBack(body.id), choose: () => lessons.choose(String(body.file || ''), Number.isInteger(body.n) ? body.n : null, body.pick, body.hash), seen: () => lessons.seenNews() };
@@ -109,14 +110,9 @@ export function createAdmin({ root, dataDir, db, sql, tx, Fail, accounts, erase,
   locked['POST /api/admin/controls'] = ({ body }) => { const u = sql('SELECT id FROM users WHERE id=?').get(+body.id || 0); if (!u) throw new Fail(404, 'No such account.'); return controls.owner(u.id, body); };
   // On an account with controls, the rest of this page needs the PIN as well.
   const FREELY = new Set(['GET /api/admin', 'GET /api/admin/nearby', 'GET /api/admin/voice', 'POST /api/admin/unlock', 'POST /api/admin/controls']);
-  const addReport = ({ user, body }) => {
-    const text = String(body.text || '').trim().slice(0, 4000), logs = String(body.logs || '').slice(0, 8000), kind = KINDS.includes(body.kind) ? body.kind : 'problem'; if (text.length < 5) throw new Fail(400, 'Tell us a little about what happened.');
-    if (sql('SELECT count(*) n FROM reports WHERE user=? AND ts>?').get(user.id, Date.now() - 86400000).n >= 20) throw new Fail(429, 'That\'s a lot of reports for one day. Try again tomorrow.');
-    sql("INSERT INTO reports(user,ts,kind,text,logs,status) VALUES(?,?,?,?,?,'open')").run(user.id, Date.now(), kind, text, scrub(logs)); return { ok: true };
-  };
-  const tick = () => { try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
+  const tick = () => { reports.retry().catch(() => {}); try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
   return {
-    isOwner, addReport, conf: () => conf, backups: backups.list, dropBackups: () => { for (const b of backups.list()) backups.remove(b.name); }, daily: () => conf.autoBackup, name: () => conf.name, original: () => conf.original,
+    isOwner, addReport: reports.add, retryReports: reports.retry, myReports: reports.mine, conf: () => conf, backups: backups.list, dropBackups: () => { for (const b of backups.list()) backups.remove(b.name); }, daily: () => conf.autoBackup, name: () => conf.name, original: () => conf.original,
     // The desktop app only ever answers on its own computer. Elsewhere, the owner can let the home network in from the server page. A trial run of an update never does.
     host: asked => (process.env.KAKUEKI_DESKTOP === '1' ? '127.0.0.1' : conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
     greet: async () => { if (process.env.KAKUEKI_DESKTOP === '1' || process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },

@@ -1,3 +1,5 @@
+import { heldFor } from './hold.js';
+import { here } from './where.js';
 import { h, add, fill, go, S, $app, shuffle, pick, card, known, speak, hush, noteGame, sayBtn, jp, toast, face, setting, silent, engine, speedBtn } from './core.js';
 import { lineFor, sayThis } from './speak.js';
 import { play, summary, M, buildQ } from './learn.js';
@@ -24,6 +26,7 @@ export function arena(title, back = '#/games') {
   const score = h('span.score', { 'aria-live': 'off' }, '0'), stage = h('main.stage'), foot = h('footer.foot');
   const quit = () => { if (!live) return; live = false; timers.forEach(clearTimeout); offs.forEach(f => f()); hush(); document.body.classList.remove('playing'); removeEventListener('hashchange', quit); };
   setTimeout(() => live && addEventListener('hashchange', quit));
+  here(null); here({ title });
   fill($app(), h('div.player', h('header.phead', h('button.x', { 'aria-label': 'Leave ' + title, onclick: () => { quit(); go(back); } }, '×'), h('strong.gname', title), score, !silent() && speedBtn()), stage, foot));
   const api = { stage, foot, quit, get live() { return live; }, score: n => (score.textContent = n), after: (f, ms) => { const t = setTimeout(() => { timers.delete(t); live && f(); }, ms); timers.add(t); return t; }, stop: t => { clearTimeout(t); timers.delete(t); }, off: f => offs.push(f) };
   // A game may set api.keys to use the number keys. Escape always leaves.
@@ -100,10 +103,10 @@ const situations = () => rounds('Tokyo situations', '東京', shuffle(S.content.
   fixed: true, look: 'scene', skill: 'x', silent: true, item: token(n, s.place, s.options.find(o => o[1])[0]), title: s.place, prompt: () => h('div', h('p.scene-text', s.scene), h('p.cue', s.ask)), options: shuffle(s.options).map(([t, ok, note]) => ({ node: h('span', { lang: /[ぁ-ん]/.test(t) ? 'ja' : null }, t), ok, note })), answer: s.options.find(o => o[1])[0], after: null,
 })), situations);
 function kanaRush() {
-  const seen = KANA.filter(k => card(k.id)), base = seen.length >= 8 ? seen : KANA.filter(k => k.script === 'hiragana').slice(0, 15), g = arena('Kana rush'), list = new Map(), slow = easy(), GOAL = 30; let pts = 0, combo = 0, end = Date.now() + 60000, last, count = 0;
+  const seen = KANA.filter(k => card(k.id)), base = seen.length >= 8 ? seen : KANA.filter(k => k.script === 'hiragana').slice(0, 15), g = arena('Kana rush'), list = new Map(), slow = easy(), GOAL = 30; let pts = 0, combo = 0, before = heldFor(), end = Date.now() + 60000, last, count = 0;
   const clock = slow ? h('p.muted.left', { role: 'status' }) : h('div.fuse', { role: 'img', 'aria-label': 'One minute on the clock' }, h('i')), stage = h('div.q'); fill(g.stage, h('h1.vh', 'Kana rush'), clock, stage); if (!slow && !calm()) clock.firstChild.style.animation = 'fuse 60s linear forwards';
   const round = () => {
-    if (slow ? count >= GOAL : Date.now() > end) return finish(); if (slow) clock.textContent = `${GOAL - count} to go. No clock, take your time.`; let k; do k = pick(base); while (k === last); last = k;
+    if (slow ? count >= GOAL : Date.now() - heldFor() + before > end) return finish(); if (slow) clock.textContent = `${GOAL - count} to go. No clock, take your time.`; let k; do k = pick(base); while (k === last); last = k; here({ item: `${k.id} ${k.char}`, step: count + 1, open: true });
     const opts = shuffle([k, ...shuffle(base.filter(x => x.romaji !== k.romaji)).filter((x, i, a) => a.findIndex(y => y.romaji === x.romaji) === i).slice(0, 3)]); let miss = false;
     const bs = opts.map((o, i) => h('button.opt', { onclick: () => { if (o === k) { if (!miss) { combo++; pts += 1 + (combo / 5 | 0); } g.score(pts); const r = list.get(k.id) || { item: k, misses: 0 }; if (miss) r.misses++; list.set(k.id, r); count++; round(); } else { if (!miss) noteGame(k.id, 'recognise', false, 'game'); miss = true; combo = 0; bs[i].classList.add('no'); bs[i].disabled = true; bs[i].append(h('span.mark', '✗')); bs[i].setAttribute('aria-label', o.romaji + ', not this one'); } } }, h('span.key', { 'aria-hidden': 'true' }, i + 1), h('span', o.romaji)));
     fill(stage, h('div.big.glyph', { lang: 'ja' }, k.char), h('div.opts.grid', bs), h('p.muted', combo >= 5 ? `${combo} in a row` : ' '));
@@ -113,9 +116,9 @@ function kanaRush() {
   if (!slow) g.after(finish, 60100); round();
 }
 function transfer() {
-  const g = arena('Transfer'), start = Date.now(), all = shuffle(vocabPool(20)).filter((v, i, a) => a.findIndex(x => x.en === v.en || x.kana === v.kana) === i).slice(0, 15), missed = new Set(); let r = 0;
+  const g = arena('Transfer'), start = Date.now() - heldFor(), all = shuffle(vocabPool(20)).filter((v, i, a) => a.findIndex(x => x.en === v.en || x.kana === v.kana) === i).slice(0, 15), missed = new Set(); let r = 0;
   const round = () => {
-    const set = all.slice(r * 5, r * 5 + 5); if (!set.length) { g.quit(); return summary({ title: `All matched in ${Math.round((Date.now() - start) / 1000)} seconds`, jpTitle: '乗り換え', list: all.map(i => ({ item: i, misses: missed.has(i) ? 1 : 0 })), more: [again(transfer)], back: '#/games' }); }
+    here({ step: r + 1, of: Math.ceil(all.length / 5) }); const set = all.slice(r * 5, r * 5 + 5); if (!set.length) { g.quit(); return summary({ title: `All matched in ${Math.round((Date.now() - heldFor() - start) / 1000)} seconds`, jpTitle: '乗り換え', list: all.map(i => ({ item: i, misses: missed.has(i) ? 1 : 0 })), more: [again(transfer)], back: '#/games' }); }
     let sel = null, left = set.length; const make = (i, side) => { const b = h('button.opt', { 'aria-pressed': 'false', onclick: () => tap(b) }, side ? i.en : h('span', { lang: 'ja' }, face(i), i.word !== i.kana && h('span.reading', i.kana))); b.i = i; b.side = side; return b; };
     const tap = b => { if (!b.side) speak(b.i.word); if (!sel || sel.side === b.side) { sel?.setAttribute('aria-pressed', 'false'); sel = sel === b ? null : b; sel?.setAttribute('aria-pressed', 'true'); return; }
       const a = sel; sel = null; a.setAttribute('aria-pressed', 'false');

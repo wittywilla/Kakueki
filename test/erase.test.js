@@ -117,7 +117,7 @@ test('with parental controls, the PIN is needed as well as the password', async 
   await a('controls/open', { key: PIN }); assert.ok((await ask('delete')).gone); const b = await who('New'); assert.equal(idOf('New'), id); assert.equal((await b('controls')).on, false, 'the next person with this number has none');
 });
 // Sounds, looks, and what's been asked about already.
-const DEVICE = ['kk-voices', 'kk-mute', 'kk-sfx', 'kk-clock', 'kk-untimed', 'kk-hearing', 'kk-hearing-no', 'kk-hearing-asked', 'kk-keys', 'kk-ime', 'kk-tate', 'kk-scenery', 'kk-tutor', 'kk-motion-note', 'kk-stamp-draft', 'kk-sv-'];
+const DEVICE = ['kk-voices', 'kk-mute', 'kk-sfx', 'kk-clock', 'kk-untimed', 'kk-hearing', 'kk-hearing-no', 'kk-hearing-asked', 'kk-keys', 'kk-ime', 'kk-tate', 'kk-scenery', 'kk-tutor', 'kk-motion-note', 'kk-stamp-draft', 'kk-sv-', 'kk-only-ja'];
 test('stamps go with a reset and a deletion, with the pictures nobody else has', async t => {
   const { who, idOf, count, app, dir } = await open(t), db = app.db; assert.deepEqual(undecided(db), []); const a = await who('Ada'), c = await who('Cy'), A = idOf('Ada'), C = idOf('Cy');
   const P = n => K('picture ' + n).slice(0, 32), pic = id => JSON.stringify({ en: 'Given by hand', earn: { when: 'hand' }, design: { shape: 'round', border: 'single', ink: '#B3352B', parts: [], picture: { id } } }), give = (u, id, n) => db.prepare('INSERT INTO stamps VALUES(?,?,1,?)').run(u, id, n && pic(P(n))), has = n => !!db.prepare('SELECT 1 FROM stamp_pictures WHERE id=?').get(P(n));
