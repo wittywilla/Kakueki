@@ -102,3 +102,33 @@
 @ theme the-last-public-bath
 @ season 1 8 | もういい | Enough
 @ about The bath will close when every regular has said they've had enough. All of them say they don't mind. Not one of them will turn over their tag.
+## the-translators-mistake | N2 | 通訳[つうやく] の 一言[ひとこと] | The Translator's Mistake
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-translators-mistake
+@ season 1 8 | 鐘[かね] の 一週間[いっしゅうかん] | The Week of the Bell
+@ about Two towns are ready to end forty years of friendship. Then an interpreter mishears one sound, and everybody's family. Now it has to stay true.
+## the-editor-and-the-liar | N2 | 編集者[へんしゅうしゃ] と 嘘[うそ]つき | The Editor and the Liar
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-editor-and-the-liar
+@ season 1 8 | 灯台[とうだい] の 子[こ] | The Lighthouse Child
+@ about Eight hundred thousand people have cried over a true story. Its author has never said whose it is, and nobody has thought to ask.
+## the-substitute-parents | N2 | 親[おや] の 代理[だいり] | The Substitute Parents
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-substitute-parents
+@ season 1 8 | 二[ふた]つ の 席[せき] | Two Chairs
+@ about Two strangers come to a parents' evening for the same child. All they have to do is sit there. By nine o'clock they're running the committee.
+## minutes-of-the-meeting | N2 | 議事録[ぎじろく] | Minutes of the Meeting
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme minutes-of-the-meeting
+@ season 1 8 | 最後[さいご] の 議事録[ぎじろく] | The Last Minutes
+@ about A toy company is going under, and according to the minutes everything's fine. Each episode, somebody else takes the notes, and leaves something out.
+## the-appraisers-eye | N2 | 鑑定人[かんていにん] の 目[め] | The Appraiser's Eye
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-appraisers-eye
+@ season 1 8 | 七[なな]つ の 茶碗[ちゃわん] | Seven Bowls
+@ about Is it real? He can tell in three seconds. Whether the owner wants to know takes longer. And then somebody brings in a fake that he knows too well.
+## the-piano-in-the-station | N2 | 待合室[まちあいしつ] の ピアノ | The Piano in the Station
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-piano-in-the-station
+@ season 1 8 | また 明日[あした] | See You Tomorrow
+@ about One piano in a small station, and many players. They all know the same tune, and every one of them stops one note before the end.

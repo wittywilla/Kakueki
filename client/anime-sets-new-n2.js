@@ -339,3 +339,88 @@ add('xn2tags', tags(-1), [104, 50]); add('xn2tagsred', tags(6), [104, 50]);
 add('xn2bathnotice', b(-56, -58, 112, 116, '#FFFDF4', 1, 2.8) + say(0, -36, 16, 'お知らせ', INK) + say(0, -12, 10, '常連の皆さまが 全員', INK) + say(0, 6, 15, '「もういい」', '#C8453A') + say(0, 24, 10, 'と言ってくださったら', INK) + say(0, 44, 13, '店を 閉めます', INK) + o(-46, -50, 3, 3, '#D2485A', 1.2) + o(46, -50, 3, 3, '#D2485A', 1.2), [60, 62]);
 // Shoe lockers with wooden keys. Number seven has no key in it, so there are still shoes inside.
 add('xn2lockers', b(-82, -44, 164, 86, '#B9814A', 2, 2.8) + many(8, i => { const x = -78 + (i % 4) * 40, y = -40 + (i / 4 | 0) * 40, out = i === 6; return b(x, y, 36, 37, '#D8A868', 1, 2) + say(x + 18, y + 16, 12, '一二三四五六七八'[i], INK) + (out ? o(x + 18, y + 27, 3.500, 3.500, INK, 0) : b(x + 12, y + 22, 12, 11, '#F7E9C4', 1, 1.6)); }), [86, 48]);
+
+// ---------- The Translator's Mistake ----------
+// The town hall's reception room, with the flags of two towns that have been friends for forty years.
+const flagpole = (x, c, mark) => L(`M${x} 30v122`, 3, '#8A8494') + p(`M${x} 34q16-8 32 0t30 0v40q-14 8-30 0t-32 0z`, c, 2.4) + mark(x + 31, 56);
+const reception = () => all('#F3ECDD') + b(-60, 124, 460, 28, '#D9C7A6', 0, 2.2) + flagpole(50, '#3F6EA8', (x, y) => o(x, y, 9, 9, W, 1.8)) + flagpole(238, '#D9A441', (x, y) => p(`M${x} ${y - 11}l9 18h-18z`, W, 1.8)) + b(128, 24, 92, 24, CREAM, 1, 2.4) + say(174, 41, 12, '友好四十年', INK) + b(140, 58, 68, 46, '#BFE0EF', 1, 2.4) + p('M141 103v-14l20-14l16 10l14-12l16 14v16z', '#8FB98A', 1.8);
+N2_PLACES.xn2reception = ward(reception, '#A9794C');
+// The bell that the other town gave, in its little roof by the river. Rust has run down it, and somebody has tied its rope up.
+const bellyard = sky => () => all(sky) + p('M-60 126q80-34 170-22q110-30 290 6v60h-460z', '#8FB98A', 2.4) + b(112, 42, 9, 110, '#9A6B44', 0, 2.4) + b(219, 42, 9, 110, '#9A6B44', 0, 2.4) + p('M92 46l78-36l78 36z', '#5B6478', 2.8) + L('M118 58h104', 4, '#8A5A38') + p('M146 112q4-10 4-30q2-20 20-20t20 20q0 20 4 30z', '#8C9A78', 2.8) + p('M156 74q2 20-2 36h9q3-20 1-38zM180 78q3 16 3 32h7q-4-14-4-30z', '#B0673C', 0, 'none') + o(170, 115, 5, 5, '#6E5A3C', 2) + L('M170 120q10 10 2 16q-8 6 2 10', 2, '#D9C7A6');
+N2_PLACES.xn2bellyard = ward(bellyard('#BFE0EF'), '#C9B896'); N2_PLACES.xn2bellyarddusk = ward(bellyard('#F2B58A'), '#A8957A');
+add('xn2wordpage', b(-62, -46, 124, 92, '#FFFDF4', 3, 2.8) + L('M-50-14h100M-50 30h100', 1.4, '#C9D3DE') + say(-26, -20, 17, 'ヴェルナ', INK) + say(36, -20, 20, '恥', RED) + say(-26, 22, 17, 'ヴェルマ', INK) + say(36, 22, 18, '家族', '#3F6EA8'), [66, 50]);
+add('xn2notebook', b(-17, -23, 34, 46, '#3F5588', 2, 2.4) + b(-10, -14, 20, 12, CREAM, 1, 1.4) + L('M-6-8h12', 1.4, '#8A8494') + L('M12-23v46', 1.6, '#F2C65A'), [20, 26], [0, 16, 44, 0]);
+add('xn2familyplan', b(-58, -60, 116, 120, W, 1, 2.6) + say(0, -42, 13, '明日の予定', INK) + L('M-46-34h92', 1.6) + say(0, -18, 11, '九時　家族の朝ご飯', INK) + say(0, 2, 11, '十時　家族写真', INK) + say(0, 22, 11, '十一時　鐘を鳴らす', INK) + say(0, 46, 14, '家族、ばんざい！', RED), [62, 64]);
+
+// ---------- The Editor and the Liar ----------
+// An editor's office. Nobody has seen the top of the desks for years.
+const editroom = () => all('#E9E4DA') + b(30, 14, 110, 110, '#A9794C', 1, 2.8) + [18, 54, 90].map((y, r) => b(35, y, 100, 30, '#7E5836', 0, 1.6) + many(11, i => b(38 + i * 8.700, y + 4 + (i * 7 + r * 3) % 6, 7, 26 - (i * 7 + r * 3) % 6, ['#C8655A', '#5F86B5', '#E0B65A', '#7BA07A', '#EDE6D6'][(i * 3 + r) % 5], 0, 1.3))).join('') + b(190, 24, 84, 62, '#BFD9E6', 1, 2.6) + L('M232 24v62M190 55h84', 2) + [[286, 9], [306, 7]].map(([x, n]) => many(n, i => b(x - 1 + (i * 5) % 4, 144 - i * 9, 22, 9, i % 3 ? W : '#F2E3B8', 0, 1.5))).join('');
+N2_PLACES.xn2editroom = ward(editroom, '#B7A58C');
+// The lighthouse by the sea.
+const lighthouse = () => all('#BFE3F2') + b(-60, 96, 460, 70, '#4E9CC0', 0, 2.4) + L('M-30 110h46M70 122h40M200 108h50M290 124h40', 2.2, W) + p('M214 152q10-34 46-38q50-6 140 20v40h-186z', '#8C8378', 2.6) + p('M258 114l6-82h24l6 82z', W, 2.8) + p('M260.500 84l1.600-20h28l1.600 20zM263.500 48l1-14h23l1 14z', RED, 2) + b(260, 14, 32, 20, '#FFE9A8', 1, 2.6) + p('M256 15l20-14l20 14z', '#5B6478', 2.4);
+N2_PLACES.xn2lighthouse = ward(lighthouse, '#E8D6A8');
+const memoir = band => b(-38, -52, 76, 104, '#2F5577', 2, 3) + L('M-31-52v104', 1.8, '#1F3B55') + p('M-6 14l3-44h14l3 44z', W, 2) + b(-4, -38, 16, 9, '#FFE9A8', 1, 1.8) + p('M12-36l22-9v16z', '#FFE9A8', 0, 'none') + say(4, -40, 0.1, '') + say(5, 9, 0.1, '') + down(-20, -30, 13, '灯台の子', W) + (band ? b(-38, 18, 76, 34, '#E8C14E', 0, 2.2) + say(3, 32, 11, '感動の自伝', INK) + say(3, 46, 10, '八十万部！', RED) : '');
+add('xn2memoir', memoir(1), [42, 56], [0, 30, 50, 0]);
+add('xn2bookpile', [[-50, 0], [0, 0], [50, 0], [-25, -44], [25, -44], [0, -88]].map(([x, y]) => `<g transform="translate(${x} ${y - 22}) scale(.42)">${memoir(1)}</g>`).join(''), [68, 116]);
+// A page of the book. Somebody has gone through it with a red pencil, looking for one word, and hasn't found it.
+add('xn2nopage', b(-60, -56, 120, 112, '#FFFDF4', 1, 2.6) + ['朝、海で泳いだ。', '父は灯を見ていた。', '雨の日は本を読んだ。', '寂しくはなかった。'].map((t, i) => say(-6, -38 + i * 20, 10, t, INK)).join('') + o(36, 42, 17, 10, 'none', 2.2).replaceAll(`stroke="${K}"`, `stroke="${RED}"`) + say(37, 46, 11, '私？', RED), [64, 60]);
+add('xn2readerletter', b(-60, -44, 120, 88, '#F7F0DC', 1, 2.6) + say(0, -22, 8.8, '「灯台の子」を読みました。', INK) + say(0, 2, 11, 'あれは、私の話です。', INK) + say(0, 26, 8.800, '一つだけ、違っています。', RED), [64, 48]);
+
+// ---------- The Substitute Parents ----------
+// The school's front gate in the late afternoon.
+const schoolgate = () => all('#CFE6F0') + b(40, 20, 260, 100, '#EFE6D2', 0, 2.8) + many(6, i => b(54 + i * 42, 34, 26, 24, '#9CC4DA', 0, 2) + b(54 + i * 42, 76, 26, 24, '#9CC4DA', 0, 2)) + o(170, 20, 15, 15, W, 2.4) + L('M170 20v-9M170 20h7', 2) + b(-60, 104, 142, 48, '#C7B79B', 0, 2.6) + b(258, 104, 142, 48, '#C7B79B', 0, 2.6) + b(74, 88, 20, 64, '#A8957A', 1, 2.6) + b(246, 88, 20, 64, '#A8957A', 1, 2.6) + b(77, 94, 14, 50, '#F4EFE2', 0, 1.6) + down(84, 106, 9, '北町小', INK);
+N2_PLACES.xn2schoolgate = ward(schoolgate, '#C9C2B2');
+const roomboard = lines => () => all('#F1E8D4') + b(64, 14, 212, 88, '#3E6B57', 1, 3.4) + b(64, 102, 212, 6, '#B98050', 1, 2) + lines + b(-10, 30, 46, 64, '#BFE0EF', 1, 2.6) + L('M13 30v64', 2) + b(304, 30, 46, 64, '#BFE0EF', 1, 2.6) + L('M327 30v64', 2);
+const chalk = (x, y, s, t, c = '#F4F7EE') => say(x, y, s, t, c);
+N2_PLACES.xn2meetclass = ward(roomboard(chalk(170, 38, 15, '保護者会') + chalk(126, 66, 13, '会長') + chalk(126, 90, 13, '副会長') + chalk(206, 66, 14, '？') + chalk(206, 90, 14, '？')), '#C79A66');
+N2_PLACES.xn2meetclassdone = ward(roomboard(chalk(170, 38, 15, '保護者会') + chalk(122, 66, 13, '会長') + chalk(122, 90, 13, '副会長') + chalk(206, 66, 14, '穂積さん', '#F7D774') + chalk(206, 90, 14, '柴崎さん', '#F7D774')), '#C79A66');
+add('xn2proxy', b(-52, -60, 104, 120, W, 1, 2.6) + say(0, -38, 17, '委任状', INK) + say(0, -12, 10, '孫の保護者会に、私の', INK) + say(0, 4, 10, '代わりに出席する人：', INK) + say(0, 26, 15, '？', RED) + say(-4, 48, 10, '竹原 照子', INK) + o(38, 45, 8, 8, 'none', 1.8).replaceAll(`stroke="${K}"`, 'stroke="#D8323C"'), [56, 64]);
+add('xn2proxytwo', b(-106, -46, 100, 94, W, 1, 2.6) + say(-56, -26, 14, '委任状', INK) + say(-56, 2, 15, '柴崎さん', INK) + say(-56, 32, 10, '竹原 照子', INK) + b(6, -46, 100, 94, W, 1, 2.6) + say(56, -26, 14, '委任状', INK) + say(56, 2, 17, '穂積さん', INK) + say(56, 32, 13, '竹原 てる子', INK), [110, 52]);
+add('xn2paperslip', b(-15, -20, 30, 40, W, 1, 2.2) + say(0, -8, 7, '委任状', INK) + L('M-9 0h18M-9 7h18', 1.3, '#8A8494'), [18, 23], [0, 14, 38, 0]);
+// The essay, and the date on it: a month before the meeting.
+add('xn2essay', b(-66, -58, 132, 116, '#FFFDF4', 1, 2.6) + many(5, i => L(`M-58 ${-16 + i * 17}h116`, 1.1, '#C7DDBF')) + say(-6, -38, 13, '「家の人」　竹原 律', INK) + say(0, -20, 10.5, '家の人は、二人います。', INK) + say(0, -3, 10.5, '一人は、染みに厳しい。', INK) + say(0, 14, 10.5, '一人は、時間に厳しい。', INK) + say(0, 31, 9.4, '二人は、まだ会っていない。', INK) + say(36, 51, 11, '四月九日', RED), [70, 62]);
+// An old photo of children under the bell, with a caption that's only in Japanese.
+add('xn2oldphoto', b(-66, -52, 132, 104, '#8A5A38', 2, 3) + b(-58, -44, 116, 68, '#E8DCC0', 0, 2) + p('M-24-14l24-18l24 18z', '#A89C84', 2) + L('M-18-14v34M18-14v34', 2.2, '#7A6E58') + p('M-9 4q2-4 2-10q0-8 7-8t7 8q0 6 2 10z', '#B8AC92', 1.8) + [[-42, 1], [-30, .9], [32, .85], [45, 1]].map(([x, k]) => p(`M${x - 7 * k} 22l3-16h${8 * k}l3 16z`, '#CFC3A8', 1.6) + o(x, 1, 5.5 * k, 5.500 * k, '#F4ECD8', 1.6) + p(`M${x - 5.500 * k} 0q${5.500 * k}-9 ${11 * k} 0z`, '#7A6E58', 1.2)).join('') + b(-58, 28, 116, 18, CREAM, 0, 1.6) + say(0, 41, 9.5, '鐘と 町の 子どもたち', INK), [70, 56]);
+
+// ---------- Minutes of the Meeting ----------
+// One meeting room, all through the series. The company makes wooden toys. There's a chart on the wall, and each season there's one chair fewer.
+const minutesroom = chairs => () => all('#E6E9E4') + b(36, 20, 96, 64, W, 1, 2.6) + L('M46 30v44h76', 1.8) + L('M50 38l18 6l16-4l16 16l18 12', 3.4, RED) + b(212, 18, 76, 54, '#BFDCE8', 1, 2.6) + L('M250 18v54M212 45h76', 2) + b(160, 26, 30, 42, CREAM, 1, 2.2) + say(175, 44, 11, '社是', INK) + say(175, 59, 9, '正直', INK) + b(-20, 62, 40, 90, '#A9794C', 1, 2.6) + many(3, i => L(`M-18 ${84 + i * 22}h36`, 1.8) + many(5, j => b(-16 + j * 7, 67 + i * 22, 6, 16, ['#5F86B5', '#7BA07A', '#C8655A'][(i + j) % 3], 0, 1.2))) + many(chairs, i => { const x = 62 + i * (216 / Math.max(1, chairs - 1)); return b(x - 11, 104, 22, 26, '#4C5B70', 4, 2.2) + L(`M${x} 130v14M${x - 8} 150l8-7l8 7`, 2.6, '#3A4454'); });
+for (const n of [7, 6]) N2_PLACES['xn2minutes' + n] = ward(minutesroom(n), '#9AA39B');
+add('xn2spintop', p('M-26-6q26-12 52 0q-4 18-26 32q-22-14-26-32z', RED, 2.6) + L('M-20 4q20 8 40 0', 3, '#F2C65A') + b(-2.500, -26, 5, 18, WOOD, 1, 2), [28, 28], [0, 16, 36, 0]);
+add('xn2minutebook', b(-20, -26, 40, 52, '#6B7F6A', 2, 2.6) + b(-13, -18, 26, 16, CREAM, 0, 1.4) + say(0, -7, 8, '議事録', INK) + L('M-15-26v52', 1.4, '#465745'), [24, 30], [0, 16, 48, 0]);
+// The minutes of one meeting. With `red`, somebody has drawn a ring round the first sound of each line: u, so, de, su.
+const minutesheet = red => b(-74, -60, 148, 120, '#FFFDF6', 1, 2.6) + say(0, -42, 13, '議事録　三月', INK) + L('M-64-34h128', 1.4) + ['売り上げは、順調である。', '倉庫の件は、問題なし。', '電気代は、例年どおり。', 'すべて、異議なし。'].map((t, i) => `<text x="-60" y="${-14 + i * 20}" font-size="11" font-weight="700" fill="${INK}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif">${t}</text>` + (red ? o(-54.500, -18 + i * 20, 8.500, 9, 'none', 2).replaceAll(`stroke="${K}"`, 'stroke="#D8323C"') + say(-68, -21 + i * 20, 6.500, ['う', 'そ', 'で', 'す'][i], '#D8323C') : '')).join('');
+add('xn2minutesheet', minutesheet(0), [78, 64]); add('xn2minutesred', minutesheet(1), [78, 64]);
+
+// ---------- The Piano in the Station ----------
+// A small station's waiting room: an upright piano by the window, a bench and a timetable.
+const pianoroom = (night, rain, lit) => () => all(night && !lit ? '#C9BFA8' : rain ? '#E3DBC8' : '#F1E6CC') + b(24, 18, 92, 62, night ? '#2C3A63' : rain ? '#9FB0BD' : '#BFE0EF', 1, 2.8) + L('M70 18v62M24 49h92', 2.2) + (night ? o(98, 32, 7, 7, '#FFF3C4', 0, 'none') : p('M25 79v-10q20-12 44-3v13zM71 79v-14q20-6 44 4v10z', rain ? '#74917A' : '#8FB98A', 1.4) + (rain ? L('M34 26l-4 12M52 24l-4 12M44 52l-4 12M62 54l-3 9M82 26l-4 12M104 24l-4 12M92 54l-4 12M108 52l-4 12', 1.5, '#E8F1F5') : '')) + b(246, 20, 66, 50, W, 1, 2.4) + say(279, 33, 9, '時刻表', INK) + many(4, i => L(`M252 ${40 + i * 7}h54`, 1.5, '#8A8494')) + b(232, 116, 92, 9, '#B9814A', 1, 2.4) + L('M240 125v27M316 125v27', 3.4, '#8A5A38');
+N2_PLACES.xn2pianoroom = ward(pianoroom(0), '#B99A70'); N2_PLACES.xn2pianoroomlate = ward(pianoroom(1, 0, 1), '#B99A70'); N2_PLACES.xn2pianoroomrain = ward(pianoroom(0, 1), '#A98D68');
+// The stool in front of the piano: for a grown-up, and wound right down for a child.
+for (const [n, h] of [['xn2stool', 34], ['xn2stoollow', 20]]) add(n, b(-20, -h - 6, 40, 9, '#3A2A24', 3, 2.4) + L(`M0 ${-h + 3}v${h - 14}`, 5, '#8A7360') + L('M0-12L-16 0M0-12L16 0M0-12V1', 4, '#5B3A28'), [22, h + 10]); N2_PLACES.xn2pianoroomnight = ward(pianoroom(1), '#8F7858');
+// The piano from the side of the keys, so somebody can stand or sit behind or in front of it. The floor is at y = 0.
+add('xn2piano', b(-58, -92, 116, 86, '#5B3A28', 2, 3) + b(-64, -98, 128, 9, '#6E4933', 2, 2.8) + b(-50, -84, 100, 26, '#6E4933', 1, 2) + b(-62, -54, 124, 12, '#6E4933', 1, 2.6) + b(-54, -56, 108, 7, W, 0, 1.8) + many(17, i => L(`M${-48 + i * 6} -56v7`, 1)) + many(16, i => i % 7 === 2 || i % 7 === 6 ? '' : b(-49.500 + i * 6, -56, 3.400, 4, INK, 0, 0)) + b(-58, -6, 12, 6, '#3E2719', 1, 2) + b(46, -6, 12, 6, '#3E2719', 1, 2) + L('M-8-8v6M0-8v6M8-8v6', 2.6, '#D9B45A'), [66, 100]);
+add('xn2pianonotice', b(-58, -50, 116, 100, CREAM, 2, 2.8) + say(0, -30, 12, 'ピアノを弾く方へ', INK) + L('M-46-22h92', 1.4) + say(0, -4, 10.400, 'どなたでも、どうぞ。', INK) + say(0, 15, 11, '一人、十分まで。', INK) + say(0, 37, 9.800, '最後まで弾かないこと。', RED), [62, 54]);
+add('xn2pianobook', b(-62, -46, 124, 92, '#FFFDF6', 2, 2.8) + L('M0-46v92', 1.8) + say(-31, -26, 10, '五月七日', INK) + say(-31, -6, 8.600, '五時四十分の', INK) + say(-31, 8, 8.600, '電車を待つ。', INK) + say(-31, 30, 8, '続きは、明日。', INK) + say(31, -26, 10, '五月八日', INK) + say(31, 2, 22, '……', '#A8A2B0'), [66, 50]);
+
+// A long table that people sit behind. It goes in front of them and hides their legs.
+add('xn2meettable', b(-150, -50, 300, 52, '#A9794C', 2, 2.8) + b(-158, -58, 316, 11, '#C99A66', 3, 2.8) + L('M-100-47v49M100-47v49', 1.6, '#8A5A38'), [162, 62]);
+
+// ---------- The Appraiser's Eye ----------
+add('xn2lowdesk', b(-130, -46, 260, 48, '#6E4933', 2, 2.8) + b(-138, -54, 276, 11, '#8A5A38', 3, 2.8) + b(-34, -58, 68, 5, '#7B6FA0', 1, 2), [142, 62]);
+add('xn2teatray', o(0, 4, 34, 8, '#8A3B34', 2.6) + [-14, 14].map(x => p(`M${x - 9}-16h18l-2 17h-14z`, '#DDE8DC', 2.2) + o(x, -16, 9, 2.600, '#8FB56A', 1.6)).join(''), [38, 24], [0, 0, 62, 0]);
+// The corridor of an old house: wooden floor, paper doors, and a window onto the garden.
+N2_PLACES.xn2oldhall = ward(() => all('#E9DDC3') + b(-40, 20, 120, 132, '#FFFDF2', 0, 2.8) + L('M20 20v132M-40 62h120M-40 104h120M50 20v132M-10 20v132', 1.6, '#A9794C') + b(112, 26, 116, 74, '#CFE6D2', 0, 2.8) + p('M113 99v-22q16-14 30-2q14-22 34-6q18-12 50 6v24z', '#8FB98A', 1.6) + L('M170 26v73', 2.4) + b(260, 20, 110, 132, '#D9C39A', 0, 2.8) + o(276, 90, 4.500, 7, '#6E4933', 1.8) + L('M315 20v132', 2) + L('M-60 12H400', 5, '#8A5A38'), '#A9794C');
+// A school corridor: a classroom, the library, windows, and the children's pictures.
+N2_PLACES.xn2schoolhall = ward(() => all('#F3EDDC') + b(6, 40, 62, 112, '#DDAA70', 1, 2.8) + b(14, 50, 20, 44, '#DDF0F2', 0, 2) + b(40, 50, 20, 44, '#DDF0F2', 0, 2) + L('M37 40v112', 2) + b(10, 22, 54, 14, W, 1, 2) + say(37, 33, 9.5, '三年一組', INK) + b(92, 30, 148, 56, '#C9A06A', 1, 2.6) + many(5, i => b(99 + i * 28, 38, 22, 28, '#FFFDF4', 0, 1.6) + [o(110 + i * 28, 50, 6, 6, '#F2C65A', 1.4), p(`M${103 + i * 28} 60l7-14l7 14z`, '#8FB98A', 1.4), o(110 + i * 28, 52, 7, 5, '#7FB0D0', 1.4)][i % 3]) + say(166, 80, 8.5, '春の絵', INK) + b(266, 40, 66, 112, '#8FB0A0', 1, 2.8) + b(274, 50, 50, 40, '#DDF0F2', 0, 2) + b(272, 22, 54, 14, W, 1, 2) + say(299, 33, 9.5, '図書室', INK), '#C9A878');
+
+
+// An appraiser's room: paper windows, a low shelf, and one good lamp.
+const appraisal = () => all('#EFE4CC') + many(2, k => b(24 + k * 96, 14, 88, 96, '#FFFDF2', 0, 2.8) + L(`M${46 + k * 96} 14v96M${68 + k * 96} 14v96M${90 + k * 96} 14v96M${24 + k * 96} 38h88M${24 + k * 96} 62h88M${24 + k * 96} 86h88`, 1.6, '#A9794C')) + b(232, 24, 82, 128, '#8A5A38', 1, 2.8) + [26, 68, 110].map((y, r) => b(238, y + 4, 70, 34, '#6E4933', 0, 1.8) + [p(`M252 ${y + 36}q-6-22 10-24q16 2 10 24z`, '#7BA3B5', 2), p(`M248 ${y + 26}h26q-2 10-13 10t-13-10z`, '#A9794C', 2), b(250, y + 20, 22, 16, '#D9B98A', 0, 2)][r] + [b(282, y + 18, 18, 18, '#C8655A', 0, 2), p(`M284 ${y + 36}v-18l6-6l6 6v18z`, '#8FB98A', 2), p(`M280 ${y + 28}h22q-2 8-11 8t-11-8z`, '#F4EFE2', 2)][r]).join('');
+N2_PLACES.xn2appraisal = ward(appraisal, '#C9A775');
+// A black tea bowl with one line of gold, where it was mended.
+const bowlart = p('M-34-20q0 34 16 40h36q16-6 16-40z', '#3A3436', 3) + o(0, -20, 34, 8, '#57504E', 2.8) + L('M14-13q-8 10 0 16q6 6-2 14', 3, '#E0B65A') + b(-12, 20, 24, 6, '#6E5A4C', 1, 2.4);
+add('xn2bowl', bowlart, [38, 30], [0, 12, 44, 0]);
+add('xn2bowlfoot', o(0, 0, 62, 58, '#3A3436', 3.4) + o(0, 0, 32, 30, '#8A7360', 3) + o(0, 0, 23, 21, '#A58B74', 2.2) + L('M44-30q-12 8-8 20', 4, '#E0B65A') + `<g transform="rotate(-8)">${L('M-8-8q8 2 15-2M0-12v22M-8 4q8-4 16 0', 3, '#3E2F26')}</g>` + o(10, 11, 2.400, 2.400, '#3E2F26', 0), [66, 62]);
+add('xn2bowlbox', b(-42, -30, 84, 60, '#DDBB84', 1, 2.8) + b(-46, -38, 92, 12, '#E8CC9C', 1, 2.6) + down(-20, -12, 13, '黒茶碗', INK) + down(14, -12, 11, '家宝', INK) + L('M-42 2h84', 2.6, '#8A6A9A'), [48, 42], [0, 6, 46, 0]);
+add('xn2boxletter', b(-58, -46, 116, 92, '#FBF6E6', 1, 2.6) + say(0, -24, 11, '静江へ', INK) + say(0, -4, 11.5, '本物では、ない。', INK) + say(0, 14, 9.600, 'だが、一番 気に入って', INK) + say(0, 32, 11.5, '買ったものだ。', INK), [62, 50]);

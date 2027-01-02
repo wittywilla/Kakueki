@@ -29,7 +29,7 @@
 @ word 言[い]わないで | please don't say
 @ word かかわる | to affect, to have to do with
 @ word テレビ局[きょく] | a TV station
-@ word 三百[さんびゃく]個[こ] | three hundred (of something)
+@ word 三百個[さんびゃっこ] | three hundred (of something)
 @ word 皆[みな] | everybody
 @ word 配[くば]ります | (配る) hand out
 @ word おまけ | an extra, thrown in free
@@ -155,7 +155,7 @@ kazami 50 sweat from=left by=walk
 [xn2riverbank mid] Okazaki folds her arms. She's angry, and under that, she's tired.
 kazami 92 sad
 okazaki 248 angry cross
-岡崎> 三百[さんびゃく]個[こ] よ 。 朝[あさ] の 三時[さんじ] から 、 一人[ひとり] で 作[つく]った=作る の 。 お宅[たく] の 予報[よほう] の せい で 、 全部[ぜんぶ] 無駄[むだ] 。 | Three hundred of them. I've been at it by myself since three in the morning. Thanks to your forecast, it's all gone to waste.
+岡崎> 三百個[さんびゃっこ] よ 。 朝[あさ] の 三時[さんじ] から 、 一人[ひとり] で 作[つく]った=作る の 。 お宅[たく] の 予報[よほう] の せい で 、 全部[ぜんぶ] 無駄[むだ] 。 | Three hundred of them. I've been at it by myself since three in the morning. Thanks to your forecast, it's all gone to waste.
 okazaki sad
 岡崎> … 雨宮[あまみや]さん だけ は 、 信[しん]じて=信じる いた=いる のに 。 | ...And Amamiya was the one person I trusted.
 * wait 1
@@ -280,7 +280,7 @@ kazami 170 sweat down,hold hold=mic,r
 ^ 「 〜 に 決[き]まって いる 」 は 、 「 絶対[ぜったい] に そう だ 」 と 信[しん]じて いる とき の 言[い]い方[かた] です 。 証拠[しょうこ] が ある と は 限[かぎ]りません 。
 ? 同[おな]じ 予報[よほう] に ついて 、 委員会[いいんかい] は 「 おかげ で 」 、 岡崎[おかざき]さん は 「 せい で 」 と 言[い]いました=言う 。 なぜ です か 。 | 委員会[いいんかい] は 助[たす]かった と 思[おも]い 、 岡崎[おかざき]さん は 損[そん] を した=する から です 。 | 委員会[いいんかい] は 予報[よほう] を 見[み]て=見る いない=いる が 、 岡崎[おかざき]さん は 見[み]た=見る から です 。 | 二人[ふたり] とも 、 雨宮[あまみや]さん に お礼[れい] を 言[い]いたかった=言う から です 。
 = poster | おかげで for a good result, せいで for a bad one. It was the same forecast both times. | Why did the committee say おかげで and Okazaki せいで about the same forecast?
-^ 「 おかげ で 」 は いい 結果[けっか] に 、 「 せい で 」 は 悪[わる]い 結果[けっか] に 使[つか]います 。 岡崎[おかざき]さん は 、 お弁当[べんとう] を 三百[さんびゃく]個[こ] も 無駄[むだ] に して しまいました 。
+^ 「 おかげ で 」 は いい 結果[けっか] に 、 「 せい で 」 は 悪[わる]い 結果[けっか] に 使[つか]います 。 岡崎[おかざき]さん は 、 お弁当[べんとう] を 三百個[さんびゃっこ] も 無駄[むだ] に して しまいました 。
 ? 引[ひ]き出[だ]し の 手紙[てがみ] から 、 何[なに] が わかります か 。 | 市役所[しやくしょ] は 、 手紙[てがみ] を 受[う]け取[と]った=受け取る のに 、 何[なに]も しなかった よう です 。 | 雨宮[あまみや]さん は 、 手紙[てがみ] を 書[か]いた=書く が 、 一度[いちど] も 出[だ]さなかった=出す よう です 。 | 市役所[しやくしょ] は 、 すぐ に 観覧席[かんらんせき] を 直[なお]した=直す よう です 。
 = secret | Three letters, three stamps, no reply. "I did. More than once." | What do the letters in the drawer tell you?
 ^ 雨宮[あまみや]さん は 、 「 何度[なんど] も 言[い]った 」 と 話[はな]して いました 。 手紙[てがみ] に は 「 受付[うけつけ] 」 の 判[はん] が 三[みっ]つ あります が 、 返事[へんじ] は ありません でした 。
