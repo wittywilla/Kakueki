@@ -1,0 +1,297 @@
+# a-snow-day-5 | N5 | 会[あ]う 日[ひ] | A Meeting
+@ kind anime
+@ series snow-day-sun-day 5
+@ subtitles on
+@ about Sunflower wants to meet the snowman in the garden, in August. It's 33 degrees out. There are also two people in this garden who've been writing each other letters, and neither will say so.
+@ stamp sun double #C77B3E #3D5A80 | 会う日 | ONE MINUTE | xn5csunflower 36 96 62; xn5cmini 68 88 60
+@ cast ソラ kid Y Sora
+@ cast 北さん jii C Mr. Kita
+@ cast 林さん gran G Ms. Hayashi
+@ cast ゆきだるま - - The snowman
+@ cast ひまわり - - Sunflower
+@ word ゆきだるま | a snowman
+@ word ひまわり | a sunflower
+@ word より | from (at the end of a letter)
+@ word はちがつ | August
+@ word にわ | a garden
+@ word 一分[いっぷん] | one minute
+@ word 一日[いちにち] | one day, all day
+@ word 十秒[じゅうびょう] | ten seconds
+@ word 三十三度[さんじゅうさんど] | 33 degrees
+@ word 五時[ごじ] | five o'clock
+@ word 溶[と]けます | melts
+@ word 声[こえ] | a voice
+@ word ええと | um, let me see
+@ word いちご | strawberry
+@ word うしろ | behind, the back
+@ word 会[あ]いたい | want to meet
+@ word 晴[は]れ | sunny weather
+@ word 東[ひがし] | east
+@ word 太陽[たいよう] | the sun
+@ word 嬉[うれ]しい | happy
+@ word 嬉[うれ]しくない | not happy
+@ word 妻[つま] | my wife
+@ word おおきい | big
+@ word ちいさい | small
+@ word はじめまして | nice to meet you
+[xn5cyardsummer wide] August. The sunflower is in bloom at last, taller than Mr. Kita, with its back to the garden. Mr. Kita waters it. Sora stares up.
+* noise cicadas
++ xn5csunback 96 196 108
+jii 284 happy hold=xn5ccan,l
+kid 184 shock from=right by=run in=1
+* wait .5
+ソラ> 咲[さ]きました=咲く ！ | It {咲きました bloomed}!
+* wait .4
+林さん> 外[そと] が 、 何[なに]も 見[み]えません=見える ！ | I {見えません can't see} {何も a thing} {外 outside}! | off
+kid happy
+ソラ> 林[はやし]さん 、 嬉[うれ]しい です か 。 | Are you {嬉しい happy}, {林さん Ms. Hayashi}?
+林さん> 嬉[うれ]しくない=嬉しい です ！ | I am {嬉しくない not happy}! | off
+* wait .6
+* sound laugh
+jii laugh
+* mark happy
+* wait 1.2
+* titles
+% 朝[あさ] の 五時[ごじ] | Five in the Morning
+[xn5cyardsummer wide time=dawn] The next morning, very early. Sora tiptoes to the round blue tin with a letter behind their back. Mr. Kita comes out of his door with a letter, too.
+* noise birds
++ xn5csunback 60 196 108
++ xn5ctin 172 182 76
+kid 124 plain back,back from=left by=walk in=1.4
+* wait .5
+jii 288 plain hold=xn5cbrush,l from=right by=walk in=1.2
+* wait .4
+kid shock
+* sound record-scratch
+jii shock hold=none back,back
+* mark caught
+* wait 1.4
+ソラ> … さ 、 散歩[さんぽ] です 。 | ...J-just taking a {散歩 walk}.
+* wait .4
+jii sweat
+北さん> … わたし も 、 散歩[さんぽ] です 。 | ...So am {わたし I}.
+* wait .9
+林さん> 二人[ふたり] は 、 手[て] に 手紙[てがみ] が あります=ある よ 。 | You {二人 two} both {あります have} {手紙 letters} in your {手 hands}. | off
+kid sweat
+* wait .7
+ソラ> … 林[はやし]さん 、 見[み]て=見る います=いる か 。 | ...Are you {見て+います watching} us, {林さん Ms. Hayashi}?
+林さん> 見[み]て=見る いません=いる 。 | I'm {見て+いません not looking}. | off
+* wait .9
+[xn5cyardsummer wide time=dawn] Sora and Mr. Kita stand by the sunflower. Very slowly, each of them brings out a letter.
+* noise birds
++ xn5csunback 52 196 108
+kid 134 sad down,hold hold=xn5cletter,r
+jii 250 sad hold,down hold=xn5cbrush,l
+* sound paper
+* wait 1
+jii plain
+?> 北さん | その 手紙[てがみ] は 、 誰[だれ] の 手紙[てがみ] です か 。 | {誰 Whose} {手紙 letter} is {その that}? | ソラ
+- right | 雪[ゆき]だるま の です 。 … わたし が 、 書[か]きました=書く 。 | The {雪だるま snowman's}. ...{わたし I} {書きました wrote} it.
+- near | 雪[ゆき]だるま の 手紙[てがみ] です 。 | It's the {雪だるま snowman's} {手紙 letter}. | そう です か 。 … 雪[ゆき]だるま は 、 ペン を 持[も]ちます=持つ か 。 | {そう I see}. ...Can a {雪だるま snowman} {持ちます hold} a {ペン pen}?
+- wrong | 北[きた]さん の 手紙[てがみ] です 。 | It's yours, {北さん Mr. Kita}. | いいえ 。 わたし の 手紙[てがみ] は 、 これ です 。 … あ 。 | {いいえ No}. {わたし My} {手紙 letter} is {これ this one}. ...{あ Oh}.
+jii happy
+* wait .5
+北さん> 知[し]って=知る いました=いる 。 … 一月[いちがつ] から 。 | I {知って+いました knew}. ...{から Since} {一月 January}.
+kid laugh
+ソラ> わたし も です 。 … ええと 、 二月[にがつ] から 。 | {わたし Me}, {も too}. ...{ええと Um}, {から since} {二月 February}.
+* mark knew
+* wait .6
+ソラ> 北[きた]さん の 字[じ] は 、 とても 上手[じょうず] です 。 | Your {字 handwriting} is {とても really} {上手 good}.
+jii love
+北さん> … 練習[れんしゅう] しました=する 。 | ...I {練習+しました practiced}.
+* wait .8
+kid sad
+ソラ> … でも 、 二人[ふたり] は 、 会[あ]いたい です 。 雪[ゆき]だるま は 、 どう しましょう=する か 。 | ...{でも But} those {二人 two} {会いたい want to meet}. {どう+しましょう What do we do} about the {雪だるま snowman}?
+jii puzzled hold=none cross,cross
+* wait .8
+林さん> わたし も 、 行[い]きます=行く ！ | {わたし I'm} {行きます coming}, {も too}! | off
+* wait .5
+林さん> … 見[み]て=見る いません=いる よ ！ | ...I'm {見て+いません not looking}! | off
+* wait .9
+% 三十三度[さんじゅうさんど] | Thirty-Three Degrees
+[xn5cfreezer wide] Inside the freezer. The very small snowman stands on a shelf next to the ice cream, and smiles.
+* noise kitchen
++ xn5cmini 170 142 90
+* wait 1
+ソラ> おはよう 。 今日[きょう] 、 ひまわり さん に 会[あ]います=会う よ ！ | {おはよう Good morning}! You're {会います meeting} {ひまわり Sunflower} {今日 today}! | off
+* wait .7
+ソラ> … 外[そと] は 、 少[すこ]し 暖[あたた]かい です 。 | ...It's {少し a little} {暖かい warm} {外 outside}. | off
+* wait .6
+[xn5cgalley wide] The kitchen. Ms. Hayashi fans herself with her hand. Mr. Kita has his arms crossed, and Sora stands by the fridge.
+* noise cicadas
++ xn5cfridge 52 192 100 back
+gran 292 sweat cheek,down feet=slippers
+jii 206 puzzled cross,cross feet=slippers
+kid 120 happy feet=slippers
+* wait .6
+林さん> 三十三度[さんじゅうさんど] です よ ！ 少[すこ]し じゃありません=だ ！ | It's {三十三度 thirty-three degrees}! That's {じゃありません not} {少し a little}!
+kid shock
+* wait .5
+gran plain down,down
+?> 林さん | 雪[ゆき]だるま は 、 すぐ 溶[と]けます=溶ける 。 どう します=する か 。 | The {雪だるま snowman} will {溶けます melt} {すぐ right away}. {どう+します What will you do}? | ソラ
+- right | 一分[いっぷん] だけ 、 会[あ]いましょう=会う 。 傘[かさ] も 使[つか]いましょう=使う 。 | They'll {会いましょう meet} {だけ just} for {一分 one minute}. And {使いましょう let's use} an {傘 umbrella}.
+- near | 傘[かさ] を 、 使[つか]いましょう=使う 。 | {使いましょう Let's use} an {傘 umbrella}. | いい です ね 。 でも 、 何分[なんぷん] 、 会[あ]います=会う か 。 | {いい Good}. {でも But} {何分 how many minutes} will they {会います meet} for?
+- wrong | 一日[いちにち] 、 会[あ]いましょう=会う ！ | They'll {会いましょう meet} for the whole {一日 day}! | 一日[いちにち] ？ 水[みず] に なります=なる よ ！ | The whole {一日 day}? They'll {なります turn into} {水 water}!
+&= before
+[xn5cyardrainy wide time=night weather=rain] Rain at night. Three umbrellas, black, blue and yellow, over one very small plant.
+* noise rain
++ xn5cyoung 158 186 60
+gran 210 plain hold,down hold=xn5cblackup,l,74
+jii 284 plain down,hold hold=xn5cnavyup,r,74
+kid 100 happy down,hold hold=xn5cyellowup,r
+* wait .6
+ソラ> … みんな で 散歩[さんぽ] しましょう=する 。 | ...{しましょう Let's} {みんな all} take a {散歩 walk}.
+* wait .5
+[xn5csoil close] A letter, written with a brush.
+* noise cicadas
++ xn5cbrush 170 104 300
+ひまわり> はちがつ に 、 にわ で 会[あ]いましょう=会う 。 ひまわり より 。 | {会いましょう Let's meet} in the {にわ garden} in {はちがつ August}. From, {ひまわり Sunflower}. | write
+* wait .4
+&= good | 一分[いっぷん] の 練習[れんしゅう] | One-Minute Practice | だけ is "only". One minute, one umbrella, and three people who took it all extremely seriously.
+^ 「 一分[いっぷん] だけ 」 は 、 とても 短[みじか]い です 。 だから 、 みんな は 練習[れんしゅう] を しました 。
+[xn5cyardsummer wide] Practice. Mr. Kita runs across the garden with an empty tin in both hands. Sora and Ms. Hayashi are waiting for him.
+* noise cicadas
++ xn5csunback 50 196 108
+kid 230 happy up,up
+gran 300 proud
+jii 142 sweat pose=run hold=xn5ctinempty,both,80 from=right by=run in=1.6
+* wait .5
+林さん> 遅[おそ]い です ！ もう 一回[いっかい] ！ | Too {遅い slow}! {もう+一回 Once more}!
+jii dizzy
+* wait 1.2
+&= oops | アイスクリーム の 一日[いちにち] | The Ice Cream's Day Out | 一日 is "all day". They tried it with an ice cream first. That was a good idea.
+^ 一日[いちにち] は 、 とても 長[なが]い です 。 アイスクリーム は 、 五分[ごふん] で 水[みず] に なりました 。
+[xn5cyardsummer wide] Sora, Mr. Kita and Ms. Hayashi stand around the ice cream cups in the grass. There's nothing in them but something wet.
+* noise cicadas
++ xn5cemptycups 170 190 90
+kid 84 sad
+jii 226 plain
+gran 292 sad
+* wait .8
+ソラ> … 五分[ごふん] でした=だ 。 | ...That {でした was} {五分 five minutes}.
+* wait .6
+林さん> … いちご の 味[あじ] でした=だ ね 。 | ...It {でした was} {いちご strawberry}, {ね wasn't it}?
+kid happy
+ソラ> じゃあ 、 一分[いっぷん] だけ です ！ | {じゃあ Then} it's {だけ just} {一分 one minute}!
+* wait 1
+&= always
+% 一分[いっぷん] | One Minute
+[xn5cyardsummer wide] Blazing sun. Sora runs across the garden with the very small snowman on a plate, up to the back of the sunflower.
+* noise cicadas
++ xn5csunback 90 196 108
+kid 176 sweat hold=xn5cdrip,both,90 from=right by=run in=1
+* wait .4
+ソラ> ひまわり さん ！ 来[き]ました=来る よ ！ | {ひまわり Sunflower}! We {来ました came}!
+* wait .8
+kid puzzled
+ソラ> … うしろ を 見[み]て=見る います=いる 。 | ...It's {見て+います looking} the other way.
+jii 284 shock from=right by=run in=.8
+北さん> 花[はな] は 、 東[ひがし] を 見[み]ます=見る ！ こっち です ！ | The {花 flower} {見ます looks} {東 east}! {こっち This way}!
+kid shock
+* mark east
+* wait .6
+[xn5cfromwindow wide] The other side of the sunflower, bright yellow in the sun. Sora holds up the plate. Ms. Hayashi has a black umbrella, and Mr. Kita is out of breath.
+* noise cicadas
++ xn5csunflower 128 196 108
+jii 52 sweat
+kid 222 plain hold=xn5cdrip,both,90
+gran 296 plain hold,down hold=xn5cblackup,l,74
+* wait .8
+kid proud
+ソラ> 雪[ゆき]だるま さん 、 ひまわり さん です 。 | {雪だるま Snowman}, this is {ひまわり Sunflower}.
+* wait .6
+ソラ> ひまわり さん 、 雪[ゆき]だるま さん です 。 | {ひまわり Sunflower}, this is the {雪だるま snowman}.
+* wait .8
+gran happy
+ソラ> … はじめまして 。 | ...{はじめまして Nice to meet you}.
+* noise none
+* mark meet
+* wait 1.6
+[xn5csoil close] Close to the ground. The very small snowman stands on a plate at the foot of the sunflower. Nobody says a word.
+* noise none
++ xn5cmeeting 170 104 90
+* wait 2
+* sound drop
+* wait 1
+ソラ> … あ 。 雪[ゆき]だるま さん が 、 花[はな] に 水[みず] を あげました=あげる 。 | ...{あ Oh}. The {雪だるま snowman} {あげました gave} the {花 flower} some {水 water}. | off
+* mark water
+* wait 1.8
+林さん> あと 、 十秒[じゅうびょう] ！ | {十秒 Ten seconds} {あと left}! | off
+* wait .5
+[xn5cfromwindow wide] Sora lifts the plate, and bows. The sunflower nods in the wind.
+* noise wind
++ xn5csunflower 128 196 108
+kid 206 sweat pose=bow
+* wait .6
+kid plain pose=stand hold=xn5cdrip,both,90
+ソラ> また 、 来年[らいねん] ！ | See you {来年 next year}!
+kid offR by=run in=.9
+* wait .5
+jii 56 plain from=left by=walk in=1
+gran 236 happy from=right by=walk in=1
+* wait .4
+林さん> … 二人[ふたり] は 、 嬉[うれ]しい です ね 。 | ...Those {二人 two} are {嬉しい happy}, {ね aren't they}?
+jii cry
+北さん> … はい 。 三人[さんにん] です 。 | ...{はい Yes}. All {三人 three} of them.
+* mark three
+* wait 1.4
+% ハナ の 声[こえ] | Hana's Voice
+[xn5ckita wide time=evening] Mr. Kita's room, that evening. There's a photo on the low table. Sora sits on the floor beside it, and Mr. Kita stands.
+* noise crickets
++ xn5clowtable 200 192 100
++ xn5cphotohana 204 130 60
+kid 96 plain pose=seiza
+jii 288 plain
+* wait .8
+ソラ> … ハナ さん です か 。 | ...Is {ハナ Hana} her?
+北さん> はい 。 妻[つま] です 。 … 三年前[さんねんまえ] に 、 死[し]にました=死ぬ 。 | {はい Yes}. My {妻 wife}. ...She {死にました died} {三年前 three years ago}.
+kid sad
+* mark hana
+* wait 1.6
+北さん> 毎年[まいとし] 、 ハナ は 手紙[てがみ] を 書[か]きました=書く 。 ひまわり の 手紙[てがみ] と 、 雪[ゆき]だるま の 手紙[てがみ] です 。 | {毎年 Every year}, {ハナ Hana} {書きました wrote} {手紙 letters}. One from the {ひまわり sunflower}, {と and} one from the {雪だるま snowman}.
+kid shock
+* wait .8
+ソラ> … わたし と 、 同[おな]じ です 。 | ...{同じ The same} as {わたし me}.
+jii happy
+北さん> はい 。 同[おな]じ です 。 | {はい Yes}. {同じ The same}.
+* wait .8
+* camera in to=jii zoom=1.6 in=0
+jii plain
+北さん> 手紙[てがみ] を 書[か]いて=書く 、 わたし は 、 ハナ の 声[こえ] を 聞[き]きました=聞く 。 | When {わたし I} {書いて wrote} the {手紙 letters}, I {聞きました heard} {ハナ Hana's} {声 voice}.
+* mark voice
+* wait 1.6
+* camera home in=0
+kid plain
+ソラ> … また 、 書[か]いて=書く いい です か 。 | ...Is it {いい okay} if I {書いて write} {また again}?
+* wait .6
+jii cry
+北さん> … 雪[ゆき]だるま さん に 、 聞[き]いて=聞く ください=くださる 。 | ...{聞いて+ください Ask} the {雪だるま snowman}.
+kid laugh
+* wait 1.2
+[tabletop close] Two letters, side by side. One is in pencil, and one is in thick black brush writing.
+* noise crickets
++ xn5cletter 98 104 170
++ xn5cbrush 244 104 170
+ゆきだるま> ひまわり さん は 、 とても おおきい です ね 。 ゆきだるま より 。 | {ひまわり Sunflower}, you're {とても very} {おおきい big}. From, the {ゆきだるま snowman}. | write
+* wait .5
+ひまわり> ゆきだるま さん は 、 とても ちいさい です ね 。 ひまわり より 。 | {ゆきだるま Snowman}, you're {とても very} {ちいさい small}. From, {ひまわり Sunflower}. | write
+* mark bigsmall
+* wait 1.2
+&= next | 雪[ゆき] の 日[ひ] 、 晴[は]れ の 日[ひ] | Snow Day, Sun Day
+[xn5cstep close] December. The round blue tin lies open. There's something under the paper at the bottom.
+* noise wind
++ xn5ctinopen 170 104 230
+* wait .8
+ソラ> … 北[きた]さん 。 この 下[した] に 、 何[なに]か あります=ある よ 。 | ...{北さん Mr. Kita}. {あります There's} {何か something} {下 under} {この this}. | off
+* wait .8
+? 雪[ゆき]だるま は 、 どうして 一分[いっぷん] だけ 会[あ]いました=会う か 。 | 外[そと] は とても 暑[あつ]い から 。 | ひまわり が 嫌[きら]い だ から 。 | 林[はやし]さん が 忙[いそが]しい から 。
+= meet | It was 33 degrees. One minute was all a snowman the size of a rice ball could manage, and it was enough. | Why did they only meet for one minute?
+^ 三十三度[さんじゅうさんど] の 日[ひ] に は 、 雪[ゆき] は すぐ 水[みず] に なります 。
+? ひまわり の 手紙[てがみ] は 、 誰[だれ] が 書[か]きました=書く か 。 | 北[きた]さん です 。 | 林[はやし]さん です 。 | ハナ さん です 。
+= caught | At five in the morning, he was standing there with it in his hand. Hana wrote the old ones, years ago. | Who wrote this year's letters from Sunflower?
+^ 北[きた]さん は 、 朝[あさ] の 五時[ごじ] に 、 手紙[てがみ] を 持[も]って いました 。
+? ひまわり は 、 どうして 庭[にわ] を 見[み]て=見る いません=いる か 。 | 朝[あさ] の 太陽[たいよう] が 好[す]き だ から 。 | 雪[ゆき]だるま が 嫌[きら]い だ から 。 | 雨[あめ] が 好[す]き だ から 。
+= east | Young sunflowers follow the sun all day. Once they're grown, they stop and face east, where it comes up. This one faces Mr. Kita's window. | Why wasn't the sunflower looking at the garden?
+^ 大[おお]きい ひまわり は 、 いつも 東[ひがし] を 見[み]ます 。 朝[あさ] の 太陽[たいよう] は 、 東[ひがし] から 来[き]ます 。
+~ だけ after a number is "only": 一分だけ, "only one minute". After a person, too: わたしだけ, "only me".
+^ 「 一分[いっぷん] だけ 」 「 一[ひと]つ だけ 」 「 わたし だけ 」 。 「 だけ 」 は 、 いつも うしろ です 。
