@@ -33,7 +33,6 @@ export const GESTURE_WORDS = Object.fromEntries(`
 ポーズ|pose
 両手|both hands
 話|talk; story
-いって|saying
 限らない|not necessarily (from 限る)
 向けて|pointing at
 向ける|to point
@@ -103,7 +102,7 @@ export const GESTURE_WORDS = Object.fromEntries(`
 おきました|did ahead of time
 なの|is, was (explaining, before に or か)
 迎え|picking someone up
-こぼしました|spilt (こぼす)
+こぼしました|spilled (こぼす)
 おやつ|snack
 子|child
 のみ|only (formal)
@@ -146,7 +145,7 @@ export const GESTURE_WORDS = Object.fromEntries(`
 三日目|the third day
 奈良|Nara
 わかる|understand
-者|person (formal)
+者|person (humble, about yourself)
 えっ|what?!
 しまい|ended up (from しまう)
 直接|directly, in person
@@ -179,11 +178,11 @@ export const GESTURE_WORDS = Object.fromEntries(`
 申請書などで|on application forms and the like
 四角|square
 レ|re, a katakana letter
-レ点|tick (shaped like レ)
+レ点|check mark (shaped like レ)
 米印|rice mark, ※
 郵便|post, mail
 テ|te, a katakana letter
-郵便番号|postcode
+郵便番号|zip code
 逓信省|the old ministry for post and telegraphs
 ノ|no, a katakana letter
 マ|ma, a katakana letter
@@ -201,8 +200,8 @@ export const GESTURE_WORDS = Object.fromEntries(`
 お店|shop
 読み|reading
 アレルギー|allergy
-空車|free (taxi), spaces (car park)
-満車|full (car park)
+空車|free (taxi), spaces (parking lot)
+満車|full (parking lot)
 いっぱい|full
 レバー|lever
 たらい|washtub
@@ -283,13 +282,13 @@ export const GESTURE_WORDS = Object.fromEntries(`
 パー|paper (in janken)
 はさみ|scissors
 あたり|around, near
-じゃんけんぽん|rock, scissors, paper!
+じゃんけんぽん|rock, paper, scissors!
 あいこでしょ|a draw, go again!
-じゃんけん|rock, scissors, paper
+じゃんけん|rock, paper, scissors
 二秒|two seconds
 止まらず|without stopping (from 止まる)
 評価されました|was judged (from 評価する)
-裏返し|turned round
+裏返し|turned around
 広島|Hiroshima
 示す|to show
 示したい|want to show (from 示す)
@@ -397,7 +396,7 @@ export const GESTURE_WORDS = Object.fromEntries(`
 読まれます|is read (from 読む)
 満|full
 やり方|way of doing
-乾燥機|tumble dryer
+乾燥機|dryer
 学生証|student card
 忘れちゃった|forgot, oh dear (from 忘れる)
 ○って|this circle, I mean
@@ -435,8 +434,8 @@ export const GESTURE_WORDS = Object.fromEntries(`
 クリーニング屋さん|dry cleaner
 ドライクリーニング|dry cleaning
 みる|to try (after て)
-卵ボーロ|small egg biscuits
-保育園|nursery school
+卵ボーロ|small egg cookies
+保育園|daycare
 手伝い|help
 別紙|separate sheet
 別紙次第|depending on the separate sheet
@@ -474,7 +473,7 @@ export const GESTURE_WORDS = Object.fromEntries(`
 自習室|study room
 資格|qualification
 しょっちゅう|all the time
-チェック式|with boxes to tick
+チェック式|with boxes to check
 印|mark
 形式|form, format
 回答|reply
@@ -524,7 +523,7 @@ export const GESTURE_WORDS = Object.fromEntries(`
 復唱して|repeating back (from 復唱する)
 行き違い|misunderstanding
 司会|host of a meeting
-見回しながら|while looking round (from 見回す)
+見回しながら|while looking around (from 見回す)
 電話中|on the phone
 二本目|the second one (long things)
 一本目|the first one (long things)
@@ -563,14 +562,13 @@ export const GESTURE_WORDS = Object.fromEntries(`
 音楽会|concert
 カレンダー|calendar
 へえ|really? wow
-ポスト|postbox
+ポスト|mailbox
 お待ちして|waiting for you (humble)
 差し出されました|was held out (from 差し出す)
 いたよう|seems to have been
 ございませんでした|there wasn't (very polite)
 ございました|there was (very polite)
 謝り|apologizing (from 謝る)
-ご責任者|person in charge (polite)
 改まった|formal (from 改まる)
 尋ねられました|was asked (from 尋ねる)
 つながらなくて|couldn't get through (from つながる)
@@ -591,6 +589,17 @@ export const GESTURE_WORDS = Object.fromEntries(`
 謝礼|fee, token of thanks
 一点|one point
 目上|someone senior
+あいこ|a tie, the same hand
+一般|in general (with に)
+説明されて|being explained (from 説明する)
+説|theory, account
+ふくろう|owl
+エプロン|apron
+美容院|hair salon
+付けない|not putting on (from 付ける)
+褒めて|praising (from 褒める)
+面白そうなんだ|it does sound interesting
+すばらしい|wonderful
 切り出さなければ|have to bring up (from 切り出す)
 下げ|lowering (from 下げる)
 `.trim().split('\n').map(l => l.split('|')));

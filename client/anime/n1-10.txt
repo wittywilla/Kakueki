@@ -52,7 +52,6 @@
 @ word 沸[わ]かない | doesn't boil
 @ word 駆[か]け下[お]りる | to run down
 @ word やんだ | stopped (wind, rain)
-@ word 握[にぎ]って | gripping
 @ word 水野[みずの] | Mizuno (a name)
 @ word 様[さま] | Mr., Ms. (formal)
 @ word お嬢[じょう]さん | a daughter; miss
@@ -61,7 +60,6 @@
 @ word 降[お]りたら | if (she) gets off
 @ word あいつ | her, him (about somebody close)
 @ word 戻[もど]らん | won't come back (older, casual)
-@ word 動[うご]き出[だ]した | began to move
 @ word 盗[ぬす]んで | stealing
 @ word 早[はや]かった | was early
 @ word 乗[の]らず | without getting on
@@ -356,7 +354,7 @@ mei 262 plain
 源> … 澄子[すみこ] なら 、 そう 言[い]う だろう な 。 | ...{澄子 Sumiko} would {だろう probably} {言う say} {そう so}.
 mei happy
 * wait 1.6
-&= oops | 忘[わす]れん | Won't Forget | もう忘れましょう tells him that his fifty years don't count. He needed the other half of that minute: if he'd waited, Sumiko would have gotten off. You stayed at the window, though.
+&= oops for=2 | 忘[わす]れん | Won't Forget | もう忘れましょう tells him that his fifty years don't count. He needed the other half of that minute: if he'd waited, Sumiko would have gotten off. You stayed at the window, though.
 ^ 「 忘[わす]れましょう 」 で は 、 五十年[ごじゅうねん] の 思[おも]い を 、 軽[かる]く 扱[あつか]った よう に 聞[き]こえます 。 「 待[ま]って いたら 、 澄子[すみこ] さん が 降[お]りて いました 」 と 、 事実[じじつ] の もう 半分[はんぶん] を 伝[つた]えれば 十分[じゅうぶん] でした 。
 [n1linewane mid time=night] Mike comes and leans against Gen's arm. Gen looks down at them.
 * noise crickets

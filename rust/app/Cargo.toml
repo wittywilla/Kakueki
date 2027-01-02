@@ -1,0 +1,50 @@
+[package]
+name = "kakueki"
+description = "Kakueki's desktop app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+rust-version.workspace = true
+
+[features]
+# For tests only. See src/drive.rs.
+drive = ["kakueki-device/pretend", "dep:axum", "dep:objc2", "dep:block2", "dep:objc2-web-kit"]
+# One file with everything in it, for Windows. See build.rs.
+portable = ["dep:kakueki-pack"]
+
+[dependencies]
+axum = { version = "0.8.9", default-features = false, features = ["http1", "query", "tokio"], optional = true }
+dirs = "7.0.0"
+kakueki-device = { path = "../device" }
+kakueki-pack = { path = "../pack", optional = true }
+kakueki-server = { path = "../server" }
+open = "5.4.5"
+rusqlite = { version = "0.44.0", features = ["bundled"] }
+rustls = { version = "0.23.49", default-features = false, features = ["aws_lc_rs", "std", "tls12"] }
+serde_json = "1.0.158"
+tauri = { version = "2.13.1", default-features = false, features = ["wry", "compression", "common-controls-v6", "objc-exception", "webview-data-url"] }
+tauri-plugin-single-instance = "2.5.5"
+tokio = { version = "1.55.1", features = ["net", "sync", "time"] }
+ureq = { version = "3.6.1", default-features = false, features = ["rustls-no-provider", "platform-verifier"] }
+
+[target.'cfg(windows)'.dependencies]
+webview2-com = "0.39.1"
+windows-core = "0.62.2"
+rfd = { version = "0.18.0", default-features = false, features = ["common-controls-v6"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+gtk = "0.19"
+webkit2gtk = { version = "3.1.0", features = ["v2_38"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = { version = "0.6", optional = true }
+objc2 = { version = "0.6", optional = true }
+objc2-app-kit = { version = "0.3", features = ["NSAlert", "NSApplication", "NSBitmapImageRep", "NSButton", "NSControl", "NSImage", "NSImageRep", "NSResponder", "NSRunningApplication", "NSView"] }
+objc2-foundation = "0.3"
+objc2-web-kit = { version = "0.3", optional = true }
+
+[build-dependencies]
+tauri-build = { version = "2.8.1", features = [] }
+kakueki-pack = { path = "../pack" }
+serde_json = "1.0.158"

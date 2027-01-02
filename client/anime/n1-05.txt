@@ -382,7 +382,7 @@ mei 70 plain gloves=1
 mei puzzled
 源> いちばん 上[うえ] の 家[いえ] に 、 な 。 | In the {いちばん+上 topmost} {家 house}.
 * wait 2
-&= oops | 空腹[くうふく] の 推理[すいり] | Reasoning on an Empty Stomach | 腑に落ちない is when something won't settle in your mind, and 腑抜け is a person with no backbone. Luckily, the question was still there after the cake.
+&= oops for=2 | 空腹[くうふく] の 推理[すいり] | Reasoning on an Empty Stomach | 腑に落ちない is when something won't settle in your mind, and 腑抜け is a person with no backbone. Luckily, the question was still there after the cake.
 ^ 「 腑[ふ] に 落[お]ちない 」 は 納得[なっとく] できない こと 、 「 腑抜[ふぬ]け 」 は 意気地[いくじ] の ない こと です 。 「 腑[ふ] に 落[お]ちない の は 、 撮影者[さつえいしゃ] です 」 と 言[い]えば 、 すぐ に 伝[つた]わりました 。
 [n1linedusk wide time=evening] Tsukishima and Gen sit side by side on the sill of the open window, with a fish-shaped cake each. Mike has the biggest.
 * noise crickets

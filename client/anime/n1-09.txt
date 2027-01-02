@@ -22,7 +22,6 @@
 @ word がた | clunk
 @ word せず | (連絡もせずに) without doing
 @ word 敷居[しきい] | a doorsill, a threshold
-@ word 二十代[にじゅうだい] | one's twenties
 @ word 一本道[いっぽんみち] | a single straight road
 @ word 削[けず]って | planing, shaving down
 @ word 削[けず]った | planed, shaved down
@@ -329,7 +328,7 @@ mei 250 plain
 母> … フミ 。 私[わたし] よ 、 その 子[こ] 。 | ...{フミ Fumi}. {その That} {子 girl} is {私 me}.
 mei shock
 * wait 1.6
-&= oops | カツ丼[どん] | Pork Cutlet Bowl | 白状して is what a detective says to a suspect, and カツ丼 is what TV detectives feed them. One small question would have been enough. It did make her laugh, though.
+&= oops for=2 | カツ丼[どん] | Pork Cutlet Bowl | 白状して is what a detective says to a suspect, and カツ丼 is what TV detectives feed them. One small question would have been enough. It did make her laugh, though.
 ^ 「 白状[はくじょう] する 」 は 、 隠[かく]して いた 罪[つみ] を 打[う]ち明[あ]ける こと で 、 取[と]り調[しら]べ の よう に 聞[き]こえます 。 「 根掘[ねほ]り葉掘[はほ]り 聞[き]く つもり は ない 」 と 前置[まえお]き して 、 一[ひと]つ だけ 尋[たず]ねれば 十分[じゅうぶん] でした 。
 [room mid time=night] Her mother laughs in spite of herself. Then she looks at the photograph.
 * clock none

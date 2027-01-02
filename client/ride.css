@@ -61,3 +61,6 @@
 /* Answers break between phrases, not in the middle of a word. */
 .set[data-frame^=go-]~.panel .opt .phrase,.ridegame .opt .phrase{display:inline-block;max-width:100%}
 .gear>.n{z-index:2}@media(max-width:359px){.stopask .btn{padding-inline:4px;white-space:nowrap;font-size:1rem}}
+/* A station that the train doesn't stop at: its sign goes past the window once. */
+.railsign{animation:railsign 2.6s linear both}@keyframes railsign{from{transform:translateX(190px)}to{transform:translateX(-190px)}}
+@media(prefers-reduced-motion:reduce){.railsign{animation:none}}

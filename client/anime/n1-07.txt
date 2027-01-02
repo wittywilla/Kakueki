@@ -374,7 +374,7 @@ mei happy
 boss smug
 佐々木> 結構[けっこう] 。 … いい 仕事[しごと] だ 。 | {結構 Very good}. ...{いい Good} {仕事 work}.
 * wait 1.4
-&= oops | 窓越[まどご]し の あいさつ | Hello Through the Window | 所在不明 is for things: nobody knows where it is. 行方不明 is for people and ships. And sometimes the person you were protecting has to come and say hello.
+&= oops for=2 | 窓越[まどご]し の あいさつ | Hello Through the Window | 所在不明 is for things: nobody knows where it is. 行方不明 is for people and ships. And sometimes the person you were protecting has to come and say hello.
 ^ 「 所在[しょざい] 不明[ふめい] 」 は 、 主[おも] に 物[もの] の あり場所[ばしょ] が 分[わ]からない こと 、 「 行方[ゆくえ] 不明[ふめい] 」 は 、 主[おも] に 人[ひと] の 行[い]き先[さき] が 分[わ]からない こと です 。 「 本来[ほんらい] の 場所[ばしょ] に 戻[もど]りました 」 と 言[い]えば 、 だれ の 名前[なまえ] も 出[だ]さず に 済[す]みました 。
 [n1linedusk mid time=evening] Gen raises his hand to Sasaki through the open window. Sasaki stands as straight as a schoolboy.
 * noise crickets

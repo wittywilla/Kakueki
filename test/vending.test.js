@@ -124,3 +124,9 @@ test('the games never name a real company, and no text calls a bill a note', () 
 test('everything these files import from each other is really there', () => {
   for (const f of readdirSync(client).filter(f => /^(vending.*|story-card)\.js$/.test(f))) for (const [, names, from] of source(f).matchAll(/import \{([^}]+)\} from '\.\/([\w-]+\.js)'/g)) for (const n of names.split(',').map(x => x.trim().split(' as ')[0]).filter(Boolean)) assert.match(source(from), new RegExp(`export (async )?(function|const|let|class) ${n}\\b|export \\{[^}]*\\b${n}\\b[^}]*\\}|export const [^\\n]*[,{] ?${n}\\b`), `${f} wants ${n} from ${from}`);
 });
+test('every talk turn has one right answer and two wrong ones, and names that are trademarks stay in the facts', () => {
+  for (const [name, game] of Object.entries({ HELP, TICKETS, LUCKY })) for (const lv of LEVELS) for (const u of (game[lv].turns || game[lv].ask)) if (u.opts) { const at = `${name} ${lv}: ${u.say[0]}`; assert.equal(u.opts.length, 3, at); assert.equal(u.opts.filter(o => o.ok).length, 1, at); assert.equal(new Set(u.opts.map(o => o.t[0])).size, 3, at); }
+  const said = JSON.stringify([BUY, READ, WHICH, KINDS, PAY, HAVE, TAG, EXACT, ORDERS, STOCK, CANS, HELP, TICKETS, LUCKY, VENDING]); assert.doesNotMatch(said, /QR|ガチャ|割り材/);
+  for (const id of Object.keys(MIX)) { assert.ok(!mix(id).ways.includes('chip'), id); assert.doesNotMatch(signLine(mix(id)).join(' '), /QR/, id); }
+});
+test('every mystery can looks the same', () => { assert.equal(new Set(Object.keys(DRINKS).map(id => drinkSvg(id, { blank: true }))).size, 1); });

@@ -7,8 +7,8 @@
 
 # 作[つく]り方[かた]|How to make it
 まず 、 玉[たま]ねぎ と 鶏肉[とりにく] を 小[ちい]さく 切[き]ります 。|First, cut the onion and chicken into small pieces.
-次[つぎ] に 、 水[みず] と しょうゆ と 砂糖[さとう] を 入[い]れて 、 五分[ごふん] 煮[に]ます 。|Next, add water, soy sauce and sugar, and simmer for five minutes.
-鶏肉[とりにく] の 色[いろ] が 変[か]わったら 、 卵[たまご] を 入[い]れて ください 。|When the chicken changes colour, add the egg.
+次[つぎ] に 、 それ を 鍋[なべ] に 入[い]れて 、 水[みず] と しょうゆ と 砂糖[さとう] を 足[た]して 、 五分[ごふん] 煮[に]ます 。|Next, put them in a pan, add water, soy sauce and sugar, and simmer for five minutes.
+鶏肉[とりにく] の 色[いろ] が 変[か]わったら 、 卵[たまご] を 入[い]れて ください 。|When the chicken changes color, add the egg.
 三十[さんじゅう]秒[びょう] だけ 待[ま]って 、 火[ひ] を 止[と]めます 。|Wait just thirty seconds, then turn off the heat.
 
 卵[たまご] を 混[ま]ぜすぎない ほう が 、 おいしく できます よ 。|It turns out better if you don't mix the egg too much.
@@ -26,7 +26,7 @@
 一番[いちばん] 多[おお]い の は 、 傘[かさ] です 。|The most common are umbrellas.
 先週[せんしゅう] は 、 雨[あめ] が 続[つづ]いた ので 、 百[ひゃっ]本[ぽん] 以上[いじょう] ありました 。|It rained all last week, so there were more than a hundred.
 
-%% 先週[せんしゅう] の 忘[わす]れ物[もの]|Lost property last week | 
+%% 先週[せんしゅう] の 忘[わす]れ物[もの]|Lost items last week | 
 % 傘[かさ] | Umbrellas | 104
 % 手袋[てぶくろ] | Gloves | 31
 % 電話[でんわ] | Phones | 18
@@ -35,7 +35,7 @@
 珍[めずら]しい 忘[わす]れ物[もの] も あります 。|There are some unusual things, too.
 去年[きょねん] は 、 大[おお]きい ケーキ が 届[とど]きました 。|Last year, a big cake was handed in.
 「 お誕生日[たんじょうび] おめでとう 」 と 書[か]いて ありました 。|It had "Happy birthday" written on it.
-駅員[えきいん] が 急[いそ]いで 電話[でんわ] を して 、 パーティー に 間[ま]に合[あ]った そう です 。|The staff phoned in a hurry, and I hear it got to the party in time.
+駅員[えきいん] が 急[いそ]いで 電話[でんわ] を して 、 パーティー に 間[ま]に合[あ]った そう です 。|The staff made a quick phone call, and I hear it got to the party in time.
 
 傘[かさ] に は 、 名前[なまえ] を 書[か]いて おいて ください 。 すぐ に 返[かえ]す こと が できます 。|Please write your name on your umbrella. Then we can give it back right away.
 ?3 どうして 傘[かさ] が 多[おお]かった です か 。 | 雨[あめ] が 続[つづ]いた から | 傘[かさ] が 安[やす]かった から | 駅[えき] で 売[う]って いた から
@@ -63,7 +63,7 @@
 ?2 今年[ことし] は どうして 遅[おそ]い です か 。 | 夏[なつ] が 長[なが]かった から | 雨[あめ] が 多[おお]かった から | 木[き] が 少[すく]ない から
 ?4 朝[あさ] 早[はや]く 行[い]く と 、 何[なに] が いい です か 。 | 人[ひと] が 少[すく]ない | 暖[あたた]かい | 店[みせ] が 安[やす]い
 ?8 どんな 葉[は] なら 、 持[も]って 帰[かえ]って も いい です か 。 | 落[お]ちて いる 葉[は] | 赤[あか]い 葉[は] | 高[たか]い 所[ところ] の 葉[は]
-* 秋[あき] に 、 何[なに] を する の が 好[す]き です か 。|What do you like doing in autumn?
+* 秋[あき] に 、 何[なに] を する の が 好[す]き です か 。|What do you like doing in the fall?
 + 山[やま] を 歩[ある]く の が 好[す]き です 。|I like walking in the mountains.
 + おいしい もの を たくさん 食[た]べます 。|I eat lots of good food.
 + 家[いえ] で 静[しず]か に 本[ほん] を 読[よ]みます 。|I read quietly at home.
@@ -96,7 +96,7 @@
 初[はじ]め は 、 「 会社[かいしゃ] で 寝[ね]る の は 恥[は]ずかしい 」 と 言[い]う 人[ひと] も いました 。|At first, some people said it was embarrassing to sleep at work.
 しかし 、 始[はじ]めて から 、 午後[ごご] の ミス が 半分[はんぶん] に なった そう です 。|But since they began, afternoon mistakes are said to have halved.
 
-%% 昼[ひる]寝[ね] を 始[はじ]めて 、 どう です か|How do you find the naps? | %
+%% 昼[ひる]寝[ね] を 始[はじ]めて 、 どう です か|How do you like the naps? | %
 % よく なった | Better | 72
 % 同[おな]じ | No change | 20
 % 眠[ねむ]れない | Can't sleep | 8
@@ -109,7 +109,7 @@
 * 会社[かいしゃ] で 昼[ひる]寝[ね] を する こと を 、 どう 思[おも]います か 。|What do you think about taking a nap at work?
 + とても いい と 思[おも]います 。 私[わたし] も したい です 。|I think it's a great idea. I'd like to as well.
 + 私[わたし] は 、 人[ひと] の 前[まえ] で は 寝[ね]られません 。|I can't sleep in front of other people.
-+ 昼[ひる]寝[ね] より 、 早[はや]く 帰[かえ]りたい です 。|I'd sooner go home early than nap.
++ 昼[ひる]寝[ね] より 、 早[はや]く 帰[かえ]りたい です 。|I'd rather go home early than nap.
 
 @ w-n4-tech | N4 | Technology | Town news | レストラン の ロボット|The restaurant robot | diner-room | 山田
 駅前[えきまえ] の レストラン に 、 料理[りょうり] を 運[はこ]ぶ ロボット が 来[き]ました 。|A robot that carries food has come to the restaurant by the station.
@@ -132,22 +132,22 @@
 + 朝[あさ] 、 起[お]こして ほしい です 。|I'd like it to wake me up in the morning.
 + 特[とく] に ありません 。 自分[じぶん] で できます 。|Nothing in particular. I can do things myself.
 
-@ w-n4-town | N4 | Our town | Letters | 隣[となり] の 人[ひと] の 名前[なまえ]|My neighbour's name | home-room | 鈴木
-この アパート に 引[ひ]っ越[こ]して から 、 もう 二年[にねん] に なります 。|It's already been two years since I moved into this block of flats.
+@ w-n4-town | N4 | Our town | Letters | 隣[となり] の 人[ひと] の 名前[なまえ]|My neighbor's name | home-room | 鈴木
+この アパート に 引[ひ]っ越[こ]して から 、 もう 二年[にねん] に なります 。|It's already been two years since I moved into this apartment building.
 しかし 、 隣[となり] の 部屋[へや] の 人[ひと] の 名前[なまえ] を 知[し]りません でした 。|But I didn't know the name of the person next door.
 
 先週[せんしゅう] 、 台風[たいふう] で 電気[でんき] が 止[と]まりました 。|Last week, a typhoon cut off the electricity.
 暗[くら]くて 困[こま]って いた 時[とき] 、 だれ か が ドア を たたきました 。|I was in the dark, wondering what to do, when someone knocked.
-隣[となり] の 人[ひと] が 、 ろうそく を 持[も]って きて くれた の です 。|My neighbour had brought me a candle.
+隣[となり] の 人[ひと] が 、 ろうそく を 持[も]って きて くれた の です 。|My neighbor had brought me a candle.
 
 二人[ふたり] で お茶[ちゃ] を 飲[の]みながら 、 二時間[にじかん] も 話[はな]しました 。|We talked for two whole hours over tea.
 名前[なまえ] は 「 明[あか]り 」 さん でした 。 本当[ほんとう] です 。|Their name was Akari, which means "light". It's true!
 
-皆[みな]さん も 、 隣[となり] の 人[ひと] に 挨拶[あいさつ] して みません か 。|Why not try saying hello to your neighbour, too?
+皆[みな]さん も 、 隣[となり] の 人[ひと] に 挨拶[あいさつ] して みません か 。|Why not try saying hello to your neighbor, too?
 ?3 どうして 暗[くら]く なりました か 。 | 台風[たいふう] で 電気[でんき] が 止[と]まった から | 夜[よる] 遅[おそ]く 帰[かえ]った から | 窓[まど] が なかった から
 ?5 隣[となり] の 人[ひと] は 何[なに] を 持[も]って きました か 。 | ろうそく | お茶[ちゃ] | 傘[かさ]
 ?8 この 人[ひと] は 、 読[よ]む 人[ひと] に 何[なに] を して ほしい です か 。 | 隣[となり] の 人[ひと] に 挨拶[あいさつ] する こと | ろうそく を 買[か]う こと | 引[ひ]っ越[こ]す こと
-* 隣[となり] の 人[ひと] と 話[はな]します か 。|Do you talk to your neighbours?
+* 隣[となり] の 人[ひと] と 話[はな]します か 。|Do you talk to your neighbors?
 + 会[あ]ったら 、 挨拶[あいさつ] します 。|I say hello when we meet.
 + 時々[ときどき] 、 一緒[いっしょ] に お茶[ちゃ] を 飲[の]みます 。|We have tea together sometimes.
 + 名前[なまえ] も 知[し]りません 。|I don't even know their name.
@@ -157,7 +157,7 @@
 さて 、 この 人[ひと] は 袋[ふくろ] が 要[い]る の でしょう か 、 要[い]らない の でしょう か 。|Well, does this person want a bag or not?
 
 答[こた]え は 、 「 要[い]らない 」 です 。|The answer is that they don't.
-昔[むかし] 、 「 大丈夫[だいじょうぶ] 」 は 「 問題[もんだい] が ない 」 と いう 意味[いみ] だけ でした 。|In the past, daijōbu only meant "there's no problem".
+昔[むかし] は 、 「 大丈夫[だいじょうぶ] 」 を 「 問題[もんだい] が ない 」 と いう 意味[いみ] で 使[つか]って いました 。|In the past, people used daijōbu to mean "there's no problem".
 最近[さいきん] は 、 「 いいえ 、 けっこう です 」 と 言[い]う 代[か]わり に 、 よく 使[つか]われて います 。|These days, it's often used in place of "No, thank you".
 
 # 間違[まちが]えない ため に|To avoid mix-ups
@@ -166,7 +166,7 @@
 ?3 「 大丈夫[だいじょうぶ] です 」 と 言[い]った 人[ひと] は 、 袋[ふくろ] が 要[い]ります か 。 | 要[い]らない | 要[い]る | 二[ふた]つ 要[い]る
 ?4 昔[むかし] の 意味[いみ] は 何[なん] でした か 。 | 問題[もんだい] が ない | ありがとう | 要[い]らない
 ?7 欲[ほ]しい 時[とき] は 、 何[なん] と 言[い]えば いい です か 。 | お願[ねが]いします | 大丈夫[だいじょうぶ] です | けっこう です
-* 日本語[にほんご] で 、 困[こま]った こと が あります か 。|Have you ever got stuck in Japanese?
+* 日本語[にほんご] で 、 困[こま]った こと が あります か 。|Have you ever gotten stuck in Japanese?
 + 電話[でんわ] で 、 相手[あいて] の 言葉[ことば] が 分[わ]かりません でした 。|On the phone, I couldn't understand the other person.
 + 漢字[かんじ] が 読[よ]めなくて 、 困[こま]りました 。|I couldn't read the kanji, and didn't know what to do.
 + まだ ありません が 、 少[すこ]し 心配[しんぱい] です 。|Not yet, but I'm a little worried.

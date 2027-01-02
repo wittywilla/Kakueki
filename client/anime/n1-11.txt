@@ -59,7 +59,6 @@
 @ word 言[い]わんで | (言わんでいい) no need to say
 @ word 言[い]える | can say
 @ word 言[い]え | say it! (an order)
-@ word 動[うご]き出[だ]した | began to move
 @ word 親父[おやじ]さん | somebody's father
 @ word 引[ひ]いとる | has gone down (older, casual)
 @ word 戻[もど]し始[はじ]める | to start putting back
@@ -351,7 +350,7 @@ mei 256 sad
 源> … いい よ 。 待[ま]つ の は 、 本職[ほんしょく] だ 。 | ...That's {いい fine}. {待つ Waiting} {だ is} (my) {本職 main job}.
 mei happy
 * wait 1.6
-&= oops | 下手[へた] な 嘘[うそ] | A Bad Lie | ほとぼりが冷める is when the fuss about something you did has died down, so it makes you sound like a burglar. And an outright "no" never works on Gen. Saying that you need time isn't a lie.
+&= oops for=2 | 下手[へた] な 嘘[うそ] | A Bad Lie | ほとぼりが冷める is when the fuss about something you did has died down, so it makes you sound like a burglar. And an outright "no" never works on Gen. Saying that you need time isn't a lie.
 ^ 「 ほとぼり が 冷[さ]める 」 は 、 騒[さわ]ぎ や 事件[じけん] の あと 、 世間[せけん] の 関心[かんしん] が 薄[うす]れる こと です 。 「 確[たし]かめて から お話[はな]し します 」 と 言[い]えば 、 嘘[うそ] に なりません 。
 [n1linedusk mid time=evening] Gen takes a fish-shaped cake out of his pocket, and holds it out to her.
 * noise crickets

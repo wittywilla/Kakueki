@@ -20,7 +20,6 @@
 @ word たい焼[や]き屋[や] | a taiyaki stall
 @ word 憎[にく]い | hateful
 @ word かけなかった | didn't say (a word to)
-@ word しれません | (かもしれません) might
 @ word 二人目[ふたりめ] | a second person
 @ word 遭難者[そうなんしゃ] | somebody lost or in danger outdoors
 @ word いきません | (わけにはいきません) can't
@@ -304,7 +303,7 @@ mei 110 cry wear=overcoat
 源> そう か 。 … 月島[つきしま] さん 。 あんた 、 鐘[かね] が 、 うまい なあ 。 | {そう+か I see}. ...{月島 Tsukishima}. {あんた You}'re {うまい good} at the {鐘 bell}, aren't you?
 mei laugh
 * wait 1.8
-&= oops | 六百二十回目[ろっぴゃくにじゅっかいめ] | The Six Hundred and Twentieth Time | 間に合う is being in time. 間が持つ is managing to fill the silence, such as on an awkward date, and you'll mostly hear it as 間が持たない. He didn't need to be told what was true. He needed to hear that he wasn't late.
+&= oops for=2 | 六百二十回目[ろっぴゃくにじゅっかいめ] | The Six Hundred and Twentieth Time | 間に合う is being in time. 間が持つ is managing to fill the silence, such as on an awkward date, and you'll mostly hear it as 間が持たない. He didn't need to be told what was true. He needed to hear that he wasn't late.
 ^ 「 間[ま]に合[あ]う 」 は 、 時刻[じこく] に 遅[おく]れない こと 、 「 間[ま] が 持[も]つ 」 は 、 気[き]まずい 沈黙[ちんもく] に ならず に 済[す]む こと です 。 まず 、 安心[あんしん] させる 一言[ひとこと] が 必要[ひつよう] でした 。
 [n1fogbank mid] Mike sits down against Gen's leg, and won't be moved. Gen looks down at them, and then at Tsukishima.
 * noise wind

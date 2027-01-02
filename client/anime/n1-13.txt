@@ -310,7 +310,7 @@ clerk 250 happy wear=uniform hat=rail
 mei 92 sad wear=overcoat
 車掌> 承知[しょうち] いたしました=いたす 。 … 時刻表[じこくひょう] で は 、 四分[よんぷん] と なって=なる おります=おる ので 。 | {承知+いたしました Certainly}. ...{ので Because} the {時刻表 timetable} {なって+おります says} {四分 four minutes}.
 * wait 2
-&= oops | 止[と]まって=止まる おります=おる | Stopped | お待ちいただく is the other person waiting, for your sake. お待ちする is you, humbly, waiting for them. お待ちしていただく mixes the two. It didn't come out quite right, but some things get through all the same.
+&= oops for=2 | 止[と]まって=止まる おります=おる | Stopped | お待ちいただく is the other person waiting, for your sake. お待ちする is you, humbly, waiting for them. お待ちしていただく mixes the two. It didn't come out quite right, but some things get through all the same.
 ^ 「 お待[ま]ち いただけません か 」 は 、 相手[あいて] に 待[ま]って もらう とき の 言[い]い方[かた] 、 「 お待[ま]ち する 」 は 、 自分[じぶん] が 待[ま]つ とき の 、 へりくだった 言[い]い方[かた] です 。 それ でも 、 気持[きも]ち は 届[とど]きました 。
 [n1redtrain mid] Tsukishima asks again, with tears on her face. The conductor's eyes have softened.
 * clock none

@@ -23,7 +23,7 @@ Nishi has been sent to the customer desk at Kanariya, a small company that makes
 
 **Shape:** Season 1 (1 to 10). Each episode is one call, and what was under it, with a minute of Thursday at the end. 9, the fourth phone. 10, the basement has a visitor.
 
-**Facts:** The company is Kanariya. Everything it makes plays a tune. · The desk is in the basement: Nishi "they", Arai "she", Mukai "he". · Hayami rings on Thursdays at three, on the fourth phone. She is "she". · Mukai retires next March. · The test kettle was made in 1984, and there was only one. · There are three rules: listen to the end, never say でも, and an angry person is a person in trouble.
+**Facts:** The company is Kanariya. Everything it makes plays a tune. · The desk is in the basement: Nishi "they", Arai "she", Mukai "he". · Hayami rings on Thursdays at three, on the fourth phone. She is "she". · Mukai retires next March. · The test kettle was made in 1984, and there was only one. · There are three rules: listen to the end, never say でも, and an angry person is a person in trouble (怒っている人は 困っている人, never 怒る人は困る人). · They answer the phone with カナリヤ、お客様相談室でございます。
 
 **Voices:** Nishi H · Arai V · Mukai J · Hayami Q · the man with the rice cooker K · other callers R.
 

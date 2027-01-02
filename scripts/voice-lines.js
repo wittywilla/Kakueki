@@ -1,6 +1,6 @@
 // Every line the app can say out loud, worked out from the course. scripts/record-voice.js records them.
 import { readFileSync } from 'node:fs';
-import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { conjugate } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
+import { letter, parseTokens, plain } from '../client/text.js'; import { QUESTS, FARES, GOODS } from '../client/quests.js'; import { MANGA } from '../client/manga-data.js'; import { formsFor } from '../client/conj.js'; import { LINES_ON_BOARD, nextStopText } from '../client/announce.js';
 import { hereLine } from '../client/geo-lines.js';
 import { TALKS } from '../client/exchanges.js'; import { ROLE } from '../client/cast.js'; import { spoken } from '../client/colour-data.js'; import { questLines } from './quest-lines.js'; import { litterLines } from './litter-lines.js'; import { outingLines } from './outing-lines.js';
 import { spokenRounds } from '../client/ride-rounds.js';
@@ -50,6 +50,6 @@ export async function voiceLines(c) {
   for (let p = 1; p <= 14; p++) { put(`${p}番線`); put(`${p}番線で待ちます。`); }
   for (const [src] of LINES_ON_BOARD) marked(src); for (const st of c.stations) put(nextStopText(st.jp));
   // Every form the verb workshop can ask for
-  for (const v of c.items.filter(i => i.kind === 'vocab' && (['v1', 'v5', 'vk', 'adj-i', 'adj-na'].includes(i.pos) || (i.pos === 'vs' && i.kana.endsWith('する'))))) for (const x of Object.values(conjugate(v.kana, v.pos))) put(x, { read: x });
+  for (const v of c.items.filter(i => i.kind === 'vocab' && (['v1', 'v5', 'vk', 'adj-i', 'adj-na'].includes(i.pos) || (i.pos === 'vs' && i.kana.endsWith('する'))))) for (const x of Object.values(formsFor(v))) put(x, { read: x });
   return lines;
 }

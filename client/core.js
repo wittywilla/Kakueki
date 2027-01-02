@@ -39,6 +39,7 @@ export const LINES = {
   N5: { name: 'N5 Line', jp: 'N5線', about: 'First words and sentences' }, N4: { name: 'N4 Line', jp: 'N4線', about: 'Everyday conversation' },
   N3: { name: 'N3 Line', jp: 'N3線', about: 'Opinions and feelings' }, N2: { name: 'N2 Line', jp: 'N2線', about: 'News and work' }, N1: { name: 'N1 Line', jp: 'N1線', about: 'Full nuance' },
   EK: { name: 'Ekimae', jp: '駅前', about: 'Daily life around the station' }, TK: { name: 'Tokyo Line', jp: '東京線', about: 'How people really talk' },
+  VI: { name: 'Travel Line', jp: '旅線', about: 'What to say on a trip' }, LV: { name: 'Living Line', jp: '暮らし線', about: 'Settling in and everyday paperwork' },
 };
 export const S = { user: null, settings: {}, cards: new Map(), items: new Map(), content: null, data: null, byWord: new Map() };
 export const setting = k => S.settings[k] ?? { furigana: 'smart', romaji: false, goal: 10, retention: 0.9, level: 'N5', voice: '', rate: 0.75, kanjiKana: false, theme: 'auto', follow: 'fade', typing: 'advanced', speaking: 'on', course: 1, courseAsked: 0 }[k];
@@ -160,9 +161,15 @@ function speakVox(text, { rate, pace: fixed, kana, role, me }) {
   if (me) player.onplaying = () => { const step = () => { if (reading !== me) return; if (player.duration) me.frac(player.currentTime / player.duration); requestAnimationFrame(step); }; step(); };
   // Only the line that's playing now may clear the player. A line that was cut off reports back late, and mustn't touch the one after it.
   return new Promise(done => {
-    const fin = r => { if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
+    let watch = 0; const fin = r => { clearInterval(watch); if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
     stopPlayer = r => { player.pause(); fin(r); }; player.onended = () => fin(true); player.onerror = () => fin('failed');
-    const start = src => { player.src = src; player.preservesPitch = player.webkitPreservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed')); };
+    const start = src => { player.src = src; player.preservesPitch = player.webkitPreservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed'));
+    // A browser may never say that a clip has ended, and everything after it would wait for ever. So this moves on a second after the end, or after six seconds without moving. A clip that's paused or still loading is left alone. It starts with the clip, or the one before would count as ended.
+    let was = -1, still = 0; watch = setInterval(() => {
+      const t = player.currentTime, end = player.ended || player.duration - t < .1; if (t !== was || (!end && (player.paused || player.readyState < 3))) { was = t; still = 0; return; }
+      if (++still >= (end ? 4 : 24)) { player.pause(); fin(true); } // counted, not timed, so waking from sleep doesn't skip a line
+    }, 250);
+    };
     if (!S.user?.inside) return start(lineAt(q)); whole(lineAt(q)).then(b => { if (turn !== mineNow) return; URL.revokeObjectURL(held); start(held = URL.createObjectURL(b)); }).catch(() => fin('failed'));
   });
 }

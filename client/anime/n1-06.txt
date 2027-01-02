@@ -81,7 +81,6 @@
 @ word 止[と]まり | stopping
 @ word 自慢[じまん] | boasting
 @ word 壊[こわ]して | breaking (something)
-@ word 言[い]い切[き]れない | can't say flatly
 @ word 申請書[しんせいしょ] | an application form
 @ word 六百十八[ろっぴゃくじゅうはち] | six hundred and eighteen
 @ word 名簿[めいぼ] | a list of names
@@ -358,7 +357,7 @@ jii laugh
 * wait .8
 源> 雀[すずめ] が 太[ふと]った 。 | The {雀 sparrows} {太った got fat}.
 * wait 1.6
-&= oops | 謝罪[しゃざい] | An Apology | 言い切れない leaves a door open: you can't say so flatly. 言い尽くせない is when words run out. And it's never just a broken machine, when the machine can hear you.
+&= oops for=2 | 謝罪[しゃざい] | An Apology | 言い切れない leaves a door open: you can't say so flatly. 言い尽くせない is when words run out. And it's never just a broken machine, when the machine can hear you.
 ^ 「 言[い]い切[き]れない 」 は 断言[だんげん] できない こと 、 「 言[い]い尽[つ]くせない 」 は 言葉[ことば] で は 表[あらわ]しきれない こと です 。 「 断定[だんてい] は できません が 」 と 、 余地[よち] を 残[のこ]す こと も できました 。
 [library mid] The robot looks deeply hurt. Tsukishima is sorry, and says so.
 * noise birds

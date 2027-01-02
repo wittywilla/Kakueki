@@ -307,7 +307,7 @@ jii shock
 月島> まだ 、 温[あたた]かい です よ 。 | (They) {です are} {まだ still} {温かい warm}.
 jii happy
 * wait 1.6
-&= oops | 澄子[すみこ] の 返事[へんじ] | Sumiko's Answer | It's kind to play along, but he knows her better than anybody. 月島です would have been enough, with something warm to go with it. お人違いかと存じます is for strangers.
+&= oops for=2 | 澄子[すみこ] の 返事[へんじ] | Sumiko's Answer | It's kind to play along, but he knows her better than anybody. 月島です would have been enough, with something warm to go with it. お人違いかと存じます is for strangers.
 ^ 相手[あいて] に 合[あ]わせる の も 、 優[やさ]しさ の 一[ひと]つ です 。 でも 、 名前[なまえ] を 静[しず]か に 伝[つた]えて 、 「 冷[さ]めない うち に 」 と 誘[さそ]えば 、 無理[むり] なく 今[いま] に 戻[もど]れました 。
 [room mid time=evening] Gen narrows his eyes. Then he sniffs the air, twice.
 * clock none

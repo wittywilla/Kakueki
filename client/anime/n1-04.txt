@@ -411,7 +411,7 @@ boss 246 puzzled
 * wait .8
 boss laugh
 * wait 1.6
-&= oops | 水[みず] を 一杯[いっぱい] | A Glass of Water | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より would have offered him a better word. He found one himself, with a glass of water in front of him.
+&= oops for=2 | 水[みず] を 一杯[いっぱい] | A Glass of Water | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より would have offered him a better word. He found one himself, with a glass of water in front of him.
 ^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] が 亡[な]くなった とき 、 遺族[いぞく] に かける 言葉[ことば] です 。 「 後悔[こうかい] と いう より 」 と 言[い]い換[か]える 手[て] も ありました 。
 [office mid time=evening] Tsukishima covers her mouth. Sasaki puts a glass of water on the desk in front of her.
 * clock none
