@@ -36,6 +36,7 @@ export const PROPS = w(`
   stamp card liftin liftgap notice noticelong noticeone paperball calculator onestar mikan bowl buswin tin wilt cakebox statuenose slip radish checkout dumbbell stopwatch salt treadmill taxi
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
+  x0news x0newssnow x0newslap x0quilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
   n3ringing n3number n3phonetable
@@ -50,6 +51,7 @@ export const HELD = w(`
   brush teabowl shogi fan wallet coin hammer chopsticks sockblack basket papers receipt phonering scissors remote stamp card calculator shards paperball mikan bowl tin wilt cakebox slip radish
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
+  x0mikan x0scarf x0folded x0foldquilt
   n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number
   n2formview n2record n2jacket n2jacketok n2label n2shoebag
   n5pad n5fishbook n5croquette n5half n5coins

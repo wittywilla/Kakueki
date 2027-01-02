@@ -6,6 +6,7 @@ import { PROPS, GRIPS, DIMS, BGS } from './manga-props.js';
 import { STAFF, STAFF_HEAD } from './manga-staff.js';
 import { peopleKit, made, seated, sizeOf, topOf, PEOPLE, ANIMALS } from './anime-people.js';
 import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
+import './anime-sets-zero.js';
 import './anime-sets-n3.js';
 import './anime-sets-n2.js';
 import './anime-sets-n5.js';
