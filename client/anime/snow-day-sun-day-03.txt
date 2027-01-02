@@ -1,0 +1,326 @@
+# a-snow-day-3 | N5 | 雪[ゆき]だるま の 新[あたら]しい 家[いえ] | The Snowman's New Home
+@ kind anime
+@ series snow-day-sun-day 3
+@ subtitles on
+@ about It's April. The snow is long gone, and somebody very small is living behind the ice cream. Then, one warm evening, all the lights go out.
+@ stamp round beads #2C6E9B #C2557A | 雪だるまの新しい家 | KEEP COLD | fridge 48 56 120; snowman 78 34 52 ink=2
+@ cast ソラ kid T Sora
+@ cast 北さん jii C Mr. Kita
+@ cast 林さん gran G Ms. Hayashi
+@ cast ゆきだるま - - The snowman
+@ cast ひまわり - - Sunflower
+@ word 雪[ゆき]だるま | a snowman
+@ word ゆきだるま | a snowman
+@ word ひまわり | a sunflower
+@ word より | from (at the end of a letter)
+@ word つち | earth, soil
+@ word ねて | sleeping
+@ word なか | inside
+@ word はる | spring
+@ word れいぞうこ | a fridge
+@ word となり | next door, next to
+@ word どこ | where
+@ word いつ | when
+@ word おきます | wake up
+@ word なりました | became
+@ word 氷[こおり] | ice
+@ word 種[たね] | a seed
+@ word 三年[さんねん] | three years
+@ word 見[み]せたい | want to show
+@ word 二月[にがつ] | February
+@ word いちご | strawberry
+@ word バニラ | vanilla
+@ word 足跡[あしあと] | footprints
+@ word 小[ちい]さく | small, smaller
+@ word 遅[おそ]く | late
+@ word 土[つち] | earth, soil
+@ word 溶[と]けます | melts
+[xn5cgalley wide] A small kitchen in the morning sun. Sora creeps up to a tall fridge, and looks left and right.
+* noise birds
++ xn5cfridge 256 190 100 back id=fridge
+kid 150 sweat face=-1
+* wait .7
+kid sweat face=1
+* wait .5
+kid 200 smug by=walk in=.8
+* sound pop
+* hide fridge
++ xn5cfridgeopen 256 190 100 back
+* wait .8
+[xn5cfreezer wide] Inside the freezer. A very small snowman stands on the shelf, between two cups of ice cream.
+* noise none
++ xn5cmini 170 142 130
+ソラ> おはよう 。 今日[きょう] は 、 四月[しがつ] 一日[ついたち] です 。 | Good morning. It's the first of April. | off
+ソラ> 外[そと] は 、 とても 暖[あたた]かい です 。 | It's lovely and warm outside. | off
+* wait 1.3
+* mark sorry
+ソラ> … あ 。 ごめんなさい 。 | ...Oh. Sorry. | off
+* wait .6
+* titles
+% 春[はる] の 手紙[てがみ] | A Letter in Spring
+[xn5cyardspring wide] The garden is green, and the cherry tree is in flower. Sora crouches over the round blue tin. Mr. Kita stands at a distance with a cup of tea.
+* noise birds
+kid 116 happy pose=crouch
++ xn5ctin 160 174 70 id=tin
+jii 268 plain hold,down hold=tea,l
+* wait .7
+* sound pop
+* hide tin
++ xn5ctinempty 160 174 70
+kid love pose=none hold=xn5cbrush,r,80
+* react kid hop
+ソラ> ひまわり の 手紙[てがみ] です ！ | A letter from Sunflower!
+[xn5csoil close] The letter, close up, in thick black brush writing.
+* noise birds
+* sound paper
++ xn5cbrush 170 104 300
+ひまわり> はる です 。 ゆきだるま さん は 、 どこ に います=いる か 。 ひまわり より 。 | It's spring. Where are you, snowman? From, Sunflower. | write
+* wait .4
+[xn5cyardspring wide] Mr. Kita looks at an empty patch of grass. Sora has the letter.
+* noise birds
+kid 116 happy hold=xn5cbrush,r,80
+jii 268 sad hold,down hold=tea,l
+* wait 1
+北さん> … 雪[ゆき]だるま は 、 もう いません=いる ね 。 | ...The snowman's gone now, of course.
+kid smug
+* wait .6
+ソラ> います=いる よ 。 | No, they're not.
+* camera in to=jii zoom=1.8 in=0
+jii shock
+* wait 1.1
+jii puzzled
+?> 北さん | います=いる か 。 どこ に います=いる か 。 | They're not? Then where are they? | ソラ
+- right | 寒[さむ]い 所[ところ] に います=いる 。 | Somewhere cold.
+- near | はい 、 います=いる 。 | Yes, they're here. | 「 どこ に 」 です よ 。 | I asked you where.
+- wrong | 北[きた]さん の 後[うし]ろ に います=いる 。 | Right behind you. | 後[うし]ろ ？ … 誰[だれ] も いません=いる 。 | Behind me? ...There's nobody there.
+* camera home in=0
+jii puzzled
+* wait .7
+北さん> … 寒[さむ]い 所[ところ] … 。 | ...Somewhere cold...
+kid offL happy by=run
+* wait .6
+林さん> 北[きた]さん 。 お茶[ちゃ] が 、 もう 冷[つめ]たい です よ 。 | Mr. Kita. Your tea's gone cold. | off
+* camera in to=jii zoom=1.7 in=0
+jii shock
+* wait .8
+jii puzzled
+北さん> … そこ から 、 見[み]ています=見る か 。 | ...Can you see that from up there?
+* wait .7
+林さん> 見[み]ていません=見る 。 | I'm not looking. | off
+* wait .5
+% 電気[でんき] が … | The Lights
+[xn5cgalley wide time=evening] That evening. Sora is singing to the fridge. Then everything goes dark.
+* noise evening
++ xn5cfridge 256 190 100 back
+kid 170 happy
+* wait .9
+* light night
+* sound beep
+kid shock
+* wait 1
+ソラ> … 暗[くら]い です 。 | ...It's dark.
+* wait .5
+kid puzzled
+ソラ> 電気[でんき] が 消[き]えました=消える 。 テレビ も … 、 | The lights are out. So is the TV...
+* wait .9
+* camera in to=kid zoom=2 in=0
+* sound drop
+kid shock
+ソラ> … 冷蔵庫[れいぞうこ] も ！ | ...And the fridge!
+[xn5clanding wide time=night] The landing between two front doors, in the dark. Sora runs to Ms. Hayashi's door with a very small, dripping snowman on a plate.
+* noise wind
+* sound running
+kid 150 cry from=left by=run hold=xn5cdrip,both,90
+* sound knock
+ソラ> 林[はやし]さん ！ 冷蔵庫[れいぞうこ] が ありますか=ある ！ | Ms. Hayashi! Do you have a fridge?!
+* sound door-open
+gran 262 puzzled from=right by=walk in=.8
+林さん> あります=ある 。 でも 、 うち も 電気[でんき] が … 。 | I do. But my lights are also...
+gran shock
+* wait .9
+林さん> … 雪[ゆき]だるま です か 。 四月[しがつ] です よ ！ | ...Is that a snowman? It's April!
+kid sad
+ソラ> 二月[にがつ] から 、 うち に 住[す]んでいます=住む 。 | They've been living with me since February.
+* camera in to=gran zoom=1.8 in=0
+gran plain
+* wait .9
+gran proud
+林さん> … 寒[さむ]い 所[ところ] です ね 。 | ...Somewhere cold, was it?
+* camera in to=kid zoom=1.8 in=0
+kid puzzled
+* wait .8
+ソラ> … どうして 、 知[し]っています=知る か 。 | ...How do you know I said that?
+* camera home in=0
+gran sweat
+林さん> 早[はや]く 、 入[はい]って=入る ください=くださる ！ | Quick, come in!
+[xn5cflowers wide time=night] Ms. Hayashi's room, in the dark. She holds three cups of ice cream. Sora holds the snowman on its plate.
+* noise none
+kid 110 sad hold=xn5cdrip,both,90
+gran 240 sweat down,hold hold=xn5cicecups,l
+* sound drop
+林さん> アイスクリーム が 三[みっ]つ あります=ある 。 これ も 、 溶[と]けます=溶ける 。 | I have three ice creams. They'll melt, too.
+* wait .5
+?> 林さん | アイスクリーム を 、 どう しましょう=する か 。 | What shall we do with the ice cream? | ソラ
+- right | 雪[ゆき]だるま の 隣[となり] に 置[お]きましょう=置く 。 | Let's put it next to the snowman.
+- near | アイスクリーム は 、 冷[つめ]たい です ね 。 | Ice cream is cold, isn't it? | はい 。 冷[つめ]たい です 。 どこ に 置[お]きますか=置く 。 | Yes, it's cold. So where do we put it?
+- wrong | 今[いま] 、 全部[ぜんぶ] 食[た]べましょう=食べる 。 | Let's eat all of it now. | 全部[ぜんぶ] です か 。 二人[ふたり] で ？ | All of it? Just the two of us?
+&= before
+[xn5cabove wide] The garden in winter, from above. Big footprints go from Mr. Kita's back step to the snowman, and back.
+* noise wind
++ xn5cfromtop 96 58 90
++ xn5cprints 0 0 100 back
+ソラ> 足跡[あしあと] です ！ 大[おお]きい 靴[くつ] です ！ | Footprints! Big shoes! | off
+[xn5csnowclose close] A letter, written with a brush, lies on the snow.
+* noise wind
++ xn5cbrush 170 104 300
+ひまわり> つち の なか に います=いる 。 まだ 、 ねて=寝る います=いる 。 | I'm in the ground. I'm still asleep. | write
+&= good | 冷[つめ]たい 友達[ともだち] | Cool Friends | ましょう is "let's", and の隣に is "next to". Ice cream is good company, if you're made of snow.
+^ 「 〜 ましょう 」 は 、 一緒[いっしょ]に する とき の 言葉[ことば] です 。 アイスクリーム は 冷[つめ]たい です から 、 雪[ゆき]だるま の 隣[となり] に 置[お]きました 。
+[xn5cflowers wide time=night] The small snowman sits in the round blue tin, with an ice cream on each side. Sora and Ms. Hayashi bend over it.
+* noise none
++ xn5clowtable 172 190 90
++ xn5ccoldtin 172 126 90
+kid 84 happy
+gran 264 happy
+* wait .7
+ソラ> いちご と バニラ の 間[あいだ] です 。 | They're between strawberry and vanilla.
+gran proud
+林さん> いい 所[ところ] です ね 。 わたし も 、 そこ が いい です 。 | What a nice place to live. I'd move in myself.
+* wait .6
+&= oops | 寒[さむ]い 、 寒[さむ]い | So, So Cold | 全部 is "all of it", and 二人で is "just the two of us". They did it. Nobody can feel their teeth.
+^ 「 全部[ぜんぶ] 食[た]べましょう 」 と 言[い]いました から 、 二人[ふたり] で 三[みっ]つ 食[た]べました 。 とても 寒[さむ]く なりました 。
+[xn5cflowers wide time=night] Three empty ice cream cups on a low table, next to the snowman. Sora and Ms. Hayashi shiver on either side.
+* noise none
++ xn5clowtable 172 190 90
++ xn5cemptycups 148 151 80
++ xn5cdrip 200 148 74
+kid 84 dizzy cross
+gran 264 dizzy
+* wait 1
+ソラ> … さ 、 寒[さむ]い です 。 | ...I-I'm cold.
+林さん> … わたし も です 。 | ...So am I.
+* wait .8
+ソラ> … 雪[ゆき]だるま だけ 、 元気[げんき] です ね 。 | ...The snowman's the only one who looks well.
+* wait .6
+&= always
+% 白[しろ]い 箱[はこ] | The White Box
+[xn5clanding wide time=night] The dark landing. Heavy footsteps come up the stairs. It's Mr. Kita, with a big white box.
+* noise wind
+* sound footsteps
+jii 90 plain hold=xn5cfishboxshut,both,80 from=left by=walk in=1.6
+kid 226 cry hold=xn5cdrip,both,90
+gran 290 sweat
+* wait .4
+ソラ> 北[きた]さん ！ 雪[ゆき]だるま が … 、 | Mr. Kita! The snowman is...
+北さん> 魚[さかな] を 買[か]いました=買う 。 | I bought a fish.
+* wait 1
+kid puzzled
+ソラ> … 魚[さかな] ？ | ...A fish?
+北さん> 氷[こおり] が あります=ある 。 | It came with ice.
+[xn5cstep close time=night] The white box, open. The snowman stands in the ice, next to a fish.
+* noise wind
++ xn5cfishbox 170 104 210
+* sound place
+* wait 1.2
+ソラ> 新[あたら]しい 家[いえ] です ね 。 隣[となり] は 、 魚[さかな] さん です 。 | It's a new home. And your neighbor is a fish. | off
+* wait .5
+[xn5clanding wide time=night] The three of them stand around the white box. Nobody says anything for a moment.
+* noise wind
++ xn5cfishbox 170 168 86
+kid 76 happy
+jii 226 plain
+gran 290 happy
+* wait 1
+jii puzzled
+林さん> 魚[さかな] は 、 誰[だれ] が 食[た]べますか=食べる 。 | Who's going to eat the fish?
+北さん> わたし です 。 | I am.
+* wait .6
+北さん> … 雪[ゆき]だるま は 、 小[ちい]さく なりました=なる ね 。 | ...They've gotten smaller.
+kid proud
+ソラ> はい 。 でも 、 います=いる 。 | Yes. But they're here.
+* camera in to=jii zoom=1.9 in=0
+jii sad
+* wait 1.5
+* mark hana
+北さん> 春[はる] に 、 雪[ゆき]だるま … 。 ハナ に も 、 見[み]せたい=見せる です 。 | A snowman in spring... I wish I could show Hana.
+* camera in to=kid zoom=1.8 in=0
+kid puzzled
+ソラ> ハナ さん は 、 どこ に … 、 | Where is Ha...
+* camera home in=0
+* light day
+* sound already
+gran shock
+林さん> あ 、 電気[でんき] です ！ | Oh, the lights!
+* react kid hop
+kid love
+* wait .8
+% 古[ふる]い 種[たね] | Old Seeds
+[xn5csoil close cut=wipe] The round blue tin on the ground in the garden, with a letter in it.
+* noise birds
++ xn5ctinopen 170 104 230
+ゆきだるま> れいぞうこ に います=いる 。 となり は 、 アイスクリーム です 。 | I'm in the fridge. I live next door to the ice cream. | write
+* wait .5
+* mark wake
+ゆきだるま> ひまわり さん は 、 いつ おきます=起きる か 。 ゆきだるま より 。 | When do you wake up, Sunflower? From, the snowman. | write
+[xn5ckita wide time=night] Mr. Kita reads the letter in his room, and laughs for the first time this year. On the low table there's a photo.
+* noise evening
++ xn5clowtable 210 192 100
++ xn5cphotohana 214 130 60
+jii 120 plain down,hold hold=xn5cletter,r
+* wait 1
+* sound laugh
+jii laugh
+* wait 1.2
+jii plain
+* wait 1
+北さん> … いつ 起[お]きますか=起きる 。 | ...When do I wake up?
+* wait .6
+jii puzzled hold=xn5cseeds,r
+* sound paper
+* wait 1
+北さん> … 三年[さんねん] 、 寝[ね]ました=寝る ね 。 | ...Three years is a long sleep.
+[xn5csoil close time=night] A hole in the dark ground, and one seed. Then the earth goes back on top.
+* noise evening
++ xn5chole 170 120 150 id=hole
++ xn5cseed 170 40 110 id=seed
+* move seed 170 112 in=.8 by=drop
+* sound drop
+* wait .7
+* hide seed
+* hide hole
++ xn5cmound 170 128 170
+* sound thump
+* wait 1
+[xn5cyardspring wide time=night] Night. Mr. Kita pats the ground. In the window upstairs there's a face, and this time it stays.
+* noise evening
++ xn5cpeek 286 26 90
++ xn5cmound 110 190 40
+jii 156 plain pose=crouch face=-1
+* wait 1.4
+jii plain pose=none
+* wait .6
+[xn5cpane close time=night] The window upstairs, close up. Ms. Hayashi looks down between the curtains, and smiles.
+* noise evening
++ xn5cpeek 170 150 330
++ xn5csill 0 0 100
+* wait 1
+林さん> … 待[ま]ちました=待つ よ 。 | ...I've been waiting for that. | off
+* wait 1.2
+&= next | 傘[かさ] | The Umbrella
+[xn5cyardrainy wide weather=rain] Heavy rain in the garden. A black umbrella stands all by itself in the grass.
+* noise heavy-rain
++ xn5cumbrella 110 190 100
+kid 210 puzzled from=right by=walk in=1
+* wait .7
+ソラ> … 誰[だれ] の 傘[かさ] です か 。 | ...Whose umbrella is that?
+? ソラ は 、 どうして 雪[ゆき]だるま に 「 ごめんなさい 」 と 言[い]いました=言う か 。 | 雪[ゆき]だるま は 、 暖[あたた]かい 日[ひ] が 怖[こわ]い から です 。 | 朝[あさ] 、 遅[おそ]く 起[お]きた=起きる から です 。 | アイスクリーム を 食[た]べた=食べる から です 。
+= sorry | Sora said how nice and warm it was outside. That's a scary thing to say to a snowman. | Why did Sora say sorry to the snowman?
+^ ソラ は 、 「 外[そと] は 、 とても 暖[あたた]かい です 」 と 言[い]いました 。 雪[ゆき]だるま に は 、 怖[こわ]い 話[はなし] です 。
+? 北[きた]さん の 箱[はこ] に は 、 どうして 氷[こおり] が ありました=ある か 。 | 魚[さかな] を 買[か]った=買う から です 。 | 雪[ゆき]だるま を 作[つく]った=作る から です 。 | アイスクリーム が 好[す]き だ から です 。
+= | 魚を買いました, "I bought a fish", and then 氷があります. Shops pack fish in ice. He left you to put the two together. | Why was there ice in Mr. Kita's box?
+^ 魚[さかな] の 箱[はこ] に は 、 氷[こおり] が 入[はい]っています 。 魚[さかな] は 、 冷[つめ]たい 所[ところ] が いい から です 。
+? 夜[よる] 、 北[きた]さん は 庭[にわ] で 何[なに] を しました=する か 。 | ひまわり の 種[たね] を 、 土[つち] に 入[い]れました=入れる 。 | 雪[ゆき]だるま を 探[さが]しました=探す 。 | 手紙[てがみ] を 書[か]きました=書く 。
+= wake | The snowman asked when Sunflower would wake up. Mr. Kita got out some old seeds, and answered without writing a word. | What did Mr. Kita do in the garden at night?
+^ 雪[ゆき]だるま の 手紙[てがみ] を 読[よ]んで 、 北[きた]さん は 古[ふる]い 種[たね] を 出[だ]しました 。 そして 、 庭[にわ] の 土[つち] に 入[い]れました 。
+~ 小さい becomes 小さく before なりました: "got smaller". いますか asks if somebody is there, and どこにいますか asks where.
+^ 「 小[ちい]さい 」 と 「 なりました 」 で 、 「 小[ちい]さく なりました 」 です 。 前[まえ] は 、 もっと 大[おお]きかった です 。

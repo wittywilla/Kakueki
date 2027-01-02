@@ -14,6 +14,7 @@ const all = f => `<rect x="-60" y="-260" width="460" height="520" fill="${f}"/>`
 const SEASON = {
   winter: { sky: '#DCE6F0', ground: '#FAFDFF', edge: '#C9DAE8', hedge: '#8FB08A', snow: 1 }, thaw: { sky: '#D9EEF8', ground: '#C9AE86', edge: '#A98A62', hedge: '#8FB08A', bits: 1 },
   spring: { sky: '#DFF1FA', ground: '#B9DB9B', edge: '#8DBB74', hedge: '#8CC57A', leaf: '#F9C3D2', leaf2: '#FBD9E2' }, summer: { sky: '#BFE6F7', ground: '#A6D283', edge: '#79AE5E', hedge: '#6FAE6B', leaf: '#6FB35F', leaf2: '#8CC57A', sun: 1 },
+  rainy: { sky: '#C3D0D9', ground: '#9CC47E', edge: '#73A35C', hedge: '#679F66', leaf: '#5FA057', leaf2: '#7AB46C' },
 };
 const pane = (x, y, w, h, curtain, s) => b(x, y, w, h, '#BFE3F2', 1, 2.4) + p(`M${x + 1} ${y + 1}h${w * .22}q-2 ${h * .5} ${-w * .06} ${h - 2}h${-w * .16}z`, curtain, 1.2) + p(`M${x + w - 1} ${y + 1}h${-w * .22}q2 ${h * .5} ${w * .06} ${h - 2}h${w * .16}z`, curtain, 1.2) + L(`M${x + w / 2} ${y}v${h}`, 2) + (s.snow ? p(`M${x - 5} ${y + h + 1}q${w / 2 + 5}-8 ${w + 10} 0v3h${-w - 10}z`, W, 1.6) : b(x - 4, y + h, w + 8, 4, '#E6D9C4', 1, 1.6));
 const yard = s => all(s.sky) + (s.sun ? o(118, -16, 17, 17, '#FFE08A', 0) : '') + (s.snow ? '' : [[96, 22, 1], [20, -30, .8]].map(([x, y, k]) => at(x, y, k, p('M-22 6q-9-1-7-8q2-6 9-5q3-9 13-8q9 1 10 8q9-2 11 5q1 8-8 8z', '#FFFFFF', 0))).join(''))
@@ -111,3 +112,31 @@ add('xn5cbrushpen', p('M-3.500-26h7v38h-7z', '#3D3B4A', 2) + p('M-3.500 12h7l-2 
 add('xn5cteacup', p('M-12-12h24l-3 22q-9 4-18 0z', '#E6EEF2', 2.2) + o(0, -12, 12, 3.400, '#A9B65C', 1.8) + L('M-9-3q9 4 18 0', 1.6, '#6F9BC4'), [14, 16], [0, 2, 60, 0]);
 add('xn5cmixed', p('M-12-12h24l-3 22q-9 4-18 0z', '#E6EEF2', 2.2) + o(0, -12, 12, 3.400, '#5B4A22', 1.8) + L('M-9-3q9 4 18 0', 1.6, '#6F9BC4') + L('M-4-20q-4-5 0-9t0-8M5-20q-4-5 0-9t0-8', 1.8, '#8A9A5A') , [14, 38], [0, 2, 60, 0]);
 add('xn5clowtable', b(-62, -44, 124, 9, DARKWOOD, 2, 2.4) + L('M-52-35V-2M52-35V-2', 6) + L('M-52-35V-2M52-35V-2', 3, DARKWOOD), [64, 46]);
+
+// The landing upstairs: Sora's door, then Ms. Hayashi's with a wreath on it. Sora's kitchen, with a fridge as tall as a grown-up.
+const frontDoor = (x, c, n, more = '') => b(x, 24, 62, 130, c, 1, 2.6) + b(x + 20, 44, 22, 5, '#D8C9A8', 1, 1.4) + o(x + 53, 96, 3, 3, '#E9DDB8', 1.6) + b(x + 68, 58, 20, 11, '#FFFDF5', 1, 1.6) + say(x + 78, 67, 7.5, n) + more;
+const landing = () => all('#F1E4CE') + many(10, i => L(`M-60 ${-40 + i * 20}H400`, .8, '#DCC9A4')) + frontDoor(54, '#7FB0C8', 'ソラ') + frontDoor(206, '#D99BA9', '林', `<g transform="translate(237 72)">${many(10, i => `<g transform="rotate(${i * 36})">${o(0, -11, 4.5, 4.5, i % 2 ? '#F7A8BC' : GREEN, 1.3)}</g>`)}</g>`) + b(160, 20, 16, 12, '#FFF3C4', 3, 2);
+N5C_PLACES.xn5clanding = wide => wide ? landing() + flat(-60, 153, 460, 110, '#C9C2B8') + L('M-60 153H400', 2.2) + L('M-60 178H400', 1.2, '#A8A098') : near(landing()) + flat(-60, 190, 460, 60, '#C9C2B8') + L('M-60 190H400', 2);
+const galley = () => all('#EEF6F2') + b(20, 92, 150, 61, '#F7E3BC', 1, 2.4) + b(16, 84, 158, 9, '#C9D6DA', 1, 2.4) + L('M70 93v60M120 93v60M62 112v10M78 112v10M128 112v10', 2) + b(34, 76, 44, 8, '#9FB3BA', 1, 1.8) + L('M90 84v-18q0-8 9-8t9 7', 3.4, '#8E9BA5') + b(20, 14, 110, 36, '#F7E3BC', 1, 2.4) + L('M75 14v36M69 36v8M81 36v8', 2) + b(146, 24, 38, 30, '#BFE3F2', 1, 2.2) + L('M165 24v30', 1.6);
+N5C_PLACES.xn5cgalley = wide => wide ? galley() + wood('#E8D3AE', '#C9AE80') : near(galley()) + flat(-60, 190, 460, 60, '#E8D3AE') + L('M-60 190H400', 2);
+add('xn5cfridge', b(-32, -138, 64, 136, '#E9F1F5', 4, 2.6) + L('M-31-88H31', 2.4) + L('M-23-124v24M-23-78v34', 4) + L('M-26-2v3M26-2v3', 3) + b(4, -74, 17, 15, '#FFF3C4', 1, 1.3) + at(-2, -112, .34, petals(15, 14, 6.5, YELLOW) + o(0, 0, 15, 15, '#8A5A34', 3)), [36, 142]);
+add('xn5cfridgeopen', b(-32, -138, 64, 136, '#E9F1F5', 4, 2.6) + b(-27, -133, 54, 41, '#5E7F92', 1, 2) + L('M-31-88H31', 2.4) + L('M-23-78v34', 4) + p('M32-138l22 9v46l-22-5z', '#D5E3EA', 2.4) + L('M-26-2v3M26-2v3', 3) + at(0, -96, .62, MINI) + b(-24, -108, 12, 14, '#F7A8BC', 1, 1.5) + b(12, -108, 12, 14, '#FFE3A0', 1, 1.5), [56, 142]);
+// The small snowman on a bad evening: a little shorter, and sitting in a puddle.
+const DRIP = o(0, 1, 24, 5, '#BFE3F2', 1.6) + `<g transform="scale(1 .86)">${MINI}</g>` + p('M-19-21q5 7 0 9q-5-2 0-9zM20-30q5 7 0 9q-5-2 0-9z', '#8CCBE8', 1.2);
+add('xn5cdrip', o(0, 3, 30, 6.5, '#FFFFFF', 2) + DRIP, [32, 42], [0, 5, 90, 0]);
+const cup = (x, c) => b(x - 9, -17, 18, 17, c, 1, 1.8) + b(x - 10.5, -20, 21, 4.5, '#FFFFFF', 1, 1.6);
+add('xn5cicecups', cup(-22, '#F7A8BC') + cup(0, '#FFE3A0') + cup(22, '#B8D99A'), [34, 24], [0, -2, 90, 0]);
+add('xn5cemptycups', [[-22, '#F7A8BC'], [0, '#FFE3A0'], [22, '#B8D99A']].map(([x, c]) => b(x - 9, -17, 18, 17, c, 1, 1.8) + o(x, -17, 10, 3, '#FFFFFF', 1.6) + L(`M${x + 2}-17l6-13`, 2.6, DARKWOOD)).join(''), [34, 34], [0, -2, 90, 0]);
+add('xn5ccoldtin', p('M-28 0v19q0 9 28 9t28-9V0z', '#4F86B8', 2.4) + p('M-28 9q28 13 56 0v5q-28 13-56 0z', '#F4D58A', 1.2) + o(0, 0, 28, 8, '#2F5877', 2.4) + b(-25, -15, 14, 17, '#F7A8BC', 1, 1.6) + b(11, -15, 14, 17, '#FFE3A0', 1, 1.6) + at(0, 4, .86, MINI) + p('M-28 0v6q28 13 56 0V0q-28 15-56 0z', '#4F86B8', 1.6), [31, 42], [0, 12, 80, 0]);
+// A white box from the fish shop, full of ice. There's still a fish in it.
+add('xn5cfishbox', p('M-46-2l6-16h80l6 16z', '#DDF1F8', 2) + many(11, i => b(-38 + i * 7, -14 + (i % 3) * 4, 8, 7, i % 2 ? '#F2FBFE' : '#C7E6F2', 1, 1.1)) + at(-20, -8, 1, p('M-20 2q12-13 30-3l9-7v17l-9-6q-16 10-30-1z', '#8FB3C9', 2) + o(-11, 0, 1.6, 1.6, INK, 0)) + at(24, 0, .82, MINI) + b(-48, -2, 96, 30, '#FFFFFF', 2, 2.6) + L('M-40 8h80', 1.2, '#D5E3EA'), [50, 40], [0, 24, 90, 0]);
+add('xn5cfishboxshut', b(-48, -2, 96, 30, '#FFFFFF', 2, 2.6) + b(-50, -12, 100, 12, '#F4F8FA', 2, 2.6) + L('M-40 10h80', 1.2, '#D5E3EA') + at(0, 17, .5, p('M-20 2q12-13 30-3l9-7v17l-9-6q-16 10-30-1z', '#8FB3C9', 3)), [52, 30], [0, 24, 90, 0]);
+add('xn5ctorch', p('M8-9l96-40v98L8 9z', '#FFF3B0', 0) + b(-26, -6, 24, 12, '#5D6B7A', 2, 2.2) + p('M-2-7l12-4v22l-12-4z', '#E8604C', 2.2), [14, 12], [-14, 0, 90, 0]);
+add('xn5chole', o(0, 0, 44, 11, '#8A6340', 2.4) + o(0, 2, 36, 7, '#6B4A2E', 1.4), [46, 12]);
+add('xn5cmound', p('M-44 6q8-26 44-26t44 26z', '#9C7350', 2.4) + L('M-22-4h10M6-10h12M14 0h10', 1.6, '#7A5638'), [46, 24]);
+// Close to the landing's floor, and close to Ms. Hayashi's window from outside.
+N5C_PLACES.xn5cstep = () => all('#F1E4CE') + many(8, i => L(`M-60 ${-50 + i * 15}H400`, 1, '#DCC9A4')) + flat(-60, 62, 460, 200, '#C9C2B8') + L('M-60 62H400', 2.4) + L('M-60 112H400M70 62L40 260M270 62l30 198', 1.4, '#A8A098');
+N5C_PLACES.xn5cpane = () => all('#F3E4C8') + many(16, i => L(`M-60 ${-50 + i * 20}H400`, 1, '#DCC9A4')) + b(70, 8, 200, 142, '#BFE3F2', 2, 3.4) + p('M71 9h46q-4 80-22 140h-24z', '#F2B8C6', 2.2) + p('M269 9h-46q4 80 22 140h24z', '#F2B8C6', 2.2) + b(56, 150, 228, 12, '#E6D9C4', 2, 2.6);
+N5C_PROPS.xn5csill = potted(98, 149, 1.15, '#F7A8BC') + potted(242, 149, 1.15, '#B99BD8', 2); N5C_DIMS.xn5csill = [170, 100];
+// A black umbrella, open, with its handle pushed into the ground.
+add('xn5cumbrella', L('M0-4V-66', 5) + L('M0-4V-66', 2.2, DARKWOOD) + p('M-48-46q4-34 48-36 44 2 48 36-8-7-16 0-8-7-16 0-8-7-16 0-8-7-16 0-8-7-16 0-8-7-16 0z', '#3D3B4A', 2.6) + L('M0-82v-8M-16-46q3-26 16-36q13 10 16 36', 1.8, '#5F5C70') + p('M-12 1q3-6 12-6t12 6z', '#9C7350', 1.6), [50, 92]);

@@ -8,4 +8,5 @@ export const ANIME = [
   { id: 'a-n1-1', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 1, title: '欠番[けつばん]', en: 'The Missing Number', mins: 9, file: 'n1-01.txt', star: ['mei', 'jii'], bg: 'library' },
   { id: 'a-snow-day-1', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 1, title: '初[はじ]めて の 雪[ゆき]', en: 'First Snow', mins: 4, file: 'snow-day-sun-day-01.txt', star: ['kid', 'jii'], bg: 'xn5cyardwinter' },
   { id: 'a-snow-day-2', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 2, title: 'ひまわり は どこ ？', en: "Where's the Sunflower?", mins: 4, file: 'snow-day-sun-day-02.txt', star: ['kid', 'gran'], bg: 'xn5cflowers' },
+  { id: 'a-snow-day-3', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 3, title: '雪[ゆき]だるま の 新[あたら]しい 家[いえ]', en: "The Snowman's New Home", mins: 4, file: 'snow-day-sun-day-03.txt', star: ['gran', 'kid'], bg: 'xn5clanding' },
 ];
