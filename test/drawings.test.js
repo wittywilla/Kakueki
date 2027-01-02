@@ -97,5 +97,6 @@ test('weather, mountains and windows look right wherever they are', async () => 
   assert.ok(rain.length, 'a scene in the rain'); for (const x of rain) assert.doesNotMatch(x.split('class="drift">')[1].split('</g></g>')[0], /fill="#fff"/i, 'no white clouds in the rain');
   const far = diorama('KANA', '', 5).innerHTML.split('<svg class="dio-far"')[1].split('<g id=')[0]; assert.match(far, /<path|<g/, 'the big mountain comes before the part that repeats');
   assert.match(friendArt('bear', 64, true).innerHTML, /a-arms/, 'whoever waits at a stop has arms');
+  for (const [, w] of readFileSync('client/scenes.css', 'utf8').matchAll(/\.cat \.mike\{width:([^;}]+)/g)) assert.match(w, /max\(92px,39\*.*!important/, 'Mike keeps up with the size of the scene');
   assert.match(readFileSync('client/diorama.css', 'utf8'), /\.band\{--glass:/, 'the little train in a lesson has glass in its windows');
 });
