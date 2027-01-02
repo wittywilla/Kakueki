@@ -1,5 +1,5 @@
 import { dailyPlayer } from '../scripts/daily-player.js';
-import test, { after } from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { createHash } from 'node:crypto';
+import test, { after } from 'node:test'; import assert from 'node:assert/strict'; import { createServer } from 'node:http'; import { execFile } from 'node:child_process'; import { promisify } from 'node:util'; import { fileURLToPath } from 'node:url'; import { createHash } from 'node:crypto';
 import { existsSync, mkdirSync, mkdtempSync, readFileSync, readdirSync, rmSync, writeFileSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path';
 import { createApp } from '../server/index.js'; import { createRecordings, packVoice, voiceKey } from '../server/recordings.js';
 const temps = [], temp = () => { const d = mkdtempSync(join(tmpdir(), 'kk-rec-')); temps.push(d); return d; };
@@ -38,7 +38,11 @@ test('the app plays recordings, in parts when a browser asks, and only the owner
   assert.ok(existsSync(join(dataDir, 'recordings', made.file)));
 });
 
-let list; const listed = () => list ??= (async () => (await import('../scripts/voice-lines.js')).voiceLines((await import('../server/content.js')).loadContent('/nonexistent')))();
+// Built by the recorder in a process of its own: the same work takes three times as long inside the test runner.
+let list; const listed = () => list ??= (async () => {
+  const file = join(temp(), 'lines.tsv'); await promisify(execFile)(process.execPath, [fileURLToPath(new URL('../scripts/record-voice.js', import.meta.url)), '--list', file]);
+  return new Map(readFileSync(file, 'utf8').split('\n').map(l => l.split('\t')).map(([k, who, text]) => [k, { who, text }]));
+})();
 test('buttons with a line of their own, and everything the games at a stop say, are on the recording list', async () => {
   const lines = await listed(), { S, lesson } = await import('./lesson-kit.js'), core = await import('../client/core.js'), { hasJapanese } = await import('../client/text.js'), at = new URL('../client/', import.meta.url), missing = []; let n = 0; assert.ok(lesson);
   for (const f of readdirSync(at).filter(f => f.endsWith('.js'))) for (const [, t] of readFileSync(new URL(f, at), 'utf8').matchAll(/(?:\bspeak|\bsayBtn|\bvoice)\('([^'$]+)'/g)) { if (!hasJapanese(t)) continue; n++; if (![undefined, 'P'].some(w => lines.has(voiceKey(t, w)))) missing.push(`${f}: ${t}`); } assert.ok(n > 5);
