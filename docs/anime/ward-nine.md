@@ -32,7 +32,9 @@ One night shift in each episode, on the ninth floor of an ordinary hospital. The
 
 **Episodes:** 1 Nothing to Report · 2 The Night of March 3 · 3 A Very Quiet Birthday · 4 Three Minutes · 5 Uchida Goes Home · 6 Somebody Else's Slippers · 7 The Corridor · 8 To Whoever It Was
 
-**Voices:** Ishimaru Z, Bandō S, Uchida J, Fukami Q.
+**Voices:** Ishimaru Z, Bandō S, Uchida J, Fukami Q, Kasai A.
+
+**Kasai so far:** in episode 2 they pass with a mop and a yellow bucket on squeaky wheels. Uchida heard the same squeak on March 3. Bandō tells them about the letter, and they wipe the desk around it without touching it. They think the letter is for a nurse, so it can't be theirs.
 
 **Looks** (copy these lines into every episode):
 
@@ -41,4 +43,5 @@ One night shift in each episode, on the ninth floor of an ordinary hospital. The
 @ person bando hair=short,gray skin=4 looks=masculine body=broad beard=stubble top=tee,navy legs=pants,navy shoes=white
 @ person uchida hair=thinning,gray skin=2 looks=masculine age=older top=shirt,sky legs=pants,sky shoes=brown
 @ person fukami hair=lowbun,silver skin=3 looks=feminine age=older top=cardigan,pink,white legs=pants,beige shoes=pink
+@ person kasai hair=crop,black skin=5 looks=either glasses=round top=overalls,olive,gray legs=pants,olive shoes=black
 ```

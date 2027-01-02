@@ -30,7 +30,9 @@ add('xn2goatface', goatface(L('M0 7v5M-12 13q12 7 24 0', 2.6)), [80, 110]);
 const env = (edge, tx) => p(edge, '#DDB983', 2.4) + L('M-24-30h32', 1.4, '#A98250') + down(12, -14, 8, '報告書', INK) + `<g transform="translate(${tx} 14) rotate(-8)">${b(-16, -8, 32, 15, 'none', 1, 1.8).replaceAll(`stroke="${K}"`, 'stroke="#D8323C"')}${say(0, 4, 9.500, '社外秘', '#D8323C')}</g>`;
 add('xn2sealed', env('M-28-38h56v76h-56z', -6), [30, 40], [0, 26, 74, 0]);
 add('xn2sealedbit', env('M-28-38h40q-2 7 4 8q-1 7 6 7q-1 6 6 7v54h-56z', -6), [30, 40], [0, 26, 74, 0]);
-add('xn2order', b(-26, -36, 52, 72, W, 1, 2.2) + say(0, -22, 12, '辞令', INK) + many(3, i => L(`M-18 ${-11 + i * 9}h${[34, 28, 32][i]}`, 1.6, '#8A8494')) + say(0, 24, 8.5, '潮見支店', INK) + b(13, 27, 8, 7, 'none', 0, 1.4).replaceAll(`stroke="${K}"`, 'stroke="#D8323C"'), [28, 38], [0, 30, 72, 0]);
+add('xn2order', b(-26, -36, 52, 72, W, 1, 2.2) + say(0, -22, 12, '辞令', INK) + many(3, i => L(`M-18 ${-11 + i * 9}h${[34, 28, 32][i]}`, 1.6, '#8A8494')) + say(0, 17, 8.5, '潮見支店', INK) + say(-4, 25, 4.6, '令和九年四月一日', INK) + b(13, 27, 8, 7, 'none', 0, 1.4).replaceAll(`stroke="${K}"`, 'stroke="#D8323C"'), [28, 38], [0, 30, 72, 0]);
+// The boss as Miura imagines them: nobody in particular, a huge shape in a suit with burning eyes.
+add('xn2bossdark', p('M-120 90q-6-84 70-96l20-12q-24-16-22-58q2-46 52-46t52 46q2 42-22 58l20 12q76 12 70 96z', '#2F2A45', 3.4) + p('M-26-10L0 26L26-10L8-18H-8z', '#FFFDF8', 2.4) + p('M-7 0h14l-3 10l9 50l-13 16l-13-16l9-50z', '#B3352B', 2.4) + p('M-26-10L-44 4L-14 90H0V26zM26-10L44 4L14 90H0V26z', '#443D63', 2.4) + p('M-36-88l30 16M36-88l-30 16', 'none', 7, '#171326') + p('M-32-70l24 9q-14 10-24-9zM32-70l-24 9q14 10 24-9z', '#FFD15C', 2) + p('M-18-36q18-13 36 0', 'none', 4.5, '#FFD15C') + p('M-82-118q-8-10 0-20t0-20M82-118q8-10 0-20t0-20', 'none', 4, RED), [124, 160]);
 // A name plate for a desk. The sun has faded one side of it.
 add('xn2plate', p('M-40-4h80l7 14h-94z', DARKWOOD, 2.4) + b(-38, -22, 76, 20, CREAM, 2, 2.4) + flat(8, -20.500, 28, 17, '#E9D3A4', 'opacity=".8"') + say(0, -7, 14, '三 浦', INK), [48, 24]);
 // A request on paper: "we would like Miura". Whoever signed it has been eaten.
@@ -116,6 +118,8 @@ const house = n => p('M-96-46H96L122 0H-122z', '#D9BE93', 2) + stones(-96, -52, 
 add('xn2housea', house('久田'), [138, 96]); add('xn2houseb', house('杉森'), [138, 96]);
 // The notice she has to read out, a siren on a pole, and a light that moves under the water.
 add('xn2dry', b(-46, -60, 92, 120, W, 2, 2.6) + say(0, -38, 14, 'お知らせ', INK) + L('M-34-28h68', 1.4, '#B5AEA1') + ['来年からは', '水位を', '下げません'].map((t, i) => say(0, -6 + i * 20, 14, t, INK)).join('') + say(14, 52, 8.5, 'ダム管理所', '#6B6478'), [48, 62], [0, 20, 52, 0]);
+// The same notice from behind, when she has it up to read: only the light shows through.
+add('xn2dryback', b(-46, -60, 92, 120, '#F7F3E8', 2, 2.6) + p('M46 42l-16 18h16z', '#DDD6C6', 1.8), [48, 62], [0, 20, 52, 0]);
 add('xn2siren', b(-4, -120, 8, 120, '#8F8A96', 1, 2.4) + p('M-4-118L-34-130v30zM4-118L34-130v30z', '#E8E4DC', 2.4) + b(-9, -124, 18, 14, RED, 3, 2.2) + `<g class="tvfig"><g class="f-steam">${L('M-44-128q-8 13 0 26M44-128q8 13 0 26', 2.4, RED)}</g></g>`, [54, 134]);
 add('xn2glow', o(0, 0, 46, 17, '#BDEBF0', 0, 'none').replace('/>', ' opacity=".35"/>') + o(0, 0, 28, 10, '#E6FBE8', 0, 'none').replace('/>', ' opacity=".6"/>') + o(0, 0, 11, 4.500, '#FFFEEA', 0, 'none'), [48, 20]);
 // A step that somebody has mended: three old stones and one clean one.
@@ -134,6 +138,8 @@ N2_PLACES.xn2square = wide => wide ? square() : near(square());
 const lines = (y, t) => say(0, y, 10.5, t, INK);
 const contract = t => b(-52, -66, 104, 132, W, 2, 2.6) + say(0, -45, 15, '契 約 書', INK) + L('M-40-36h80', 1.3, '#B5AEA1') + t + flat(8, 33, 34, 18, '#FFE14D') + say(25, 47, 13.5, '以上', INK);
 add('xn2contract', contract(lines(-18, '一、朝 七時半から') + lines(-3, '八時十五分まで') + lines(16, '二、横断歩道に立つ')), [54, 68], [0, 22, 46, 0]);
+// The librarian's own contract.
+add('xn2contractl', contract(lines(-18, '一、朝 九時から') + lines(-3, '夕方 五時まで') + lines(16, '二、本を 貸し出す')), [54, 68], [0, 22, 46, 0]);
 add('xn2contractm', contract(lines(-14, '町民の 幸せの') + lines(6, 'ために 働くこと')), [54, 68], [0, 22, 46, 0]);
 // The side of the bus, in front of the driver: a window to look out of, and a wall below it.
 add('xn2buswall', `<path d="M-96-150H120V60H-96zM-70-118v104h150v-104z" fill="#F7F1E4" fill-rule="evenodd" stroke="${INK}" stroke-width="3"/>` + flat(-95, 12, 214, 20, '#4FA38C') + L('M-96 12H120M-96 32H120', 2), [110, 150]);
@@ -157,7 +163,7 @@ add('xn2branchphoto', b(-66, -50, 132, 100, '#FFFDF6', 1, 2.8) + b(-58, -42, 116
 // ---------- The Complaints Desk ----------
 // A basement office: pipes along the ceiling, the three rules on the wall, and a strip of window where only feet go by.
 const shoes = (x, c) => p(`M${x} 27v-14h7v14zM${x + 11} 27v-14h7v14z`, '#6B6478', 1.6) + p(`M${x - 1} 27h13v5h-13zM${x + 10} 27h13v5h-13z`, c, 1.6);
-const cellar = (d = 0) => all('#E6E3DA') + b(-60, -4, 460, 9, '#B9B5BE', 0, 2.2) + b(-60, 7, 460, 6, '#C98B6A', 0, 2) + b(190, 14, 138, 22, '#CDE9F3', 1, 2.8) + shoes(206, '#8A4B3C') + shoes(282, '#3F6EA8') + L('M236 14v22M282 14v22', 2) + b(18 + d, 40, 104, 78, '#FFFDF4', 2, 2.6) + say(70 + d, 55, 10.5, '相談室の きまり', RED) + ['一、最後まで 聞く', '二、「でも」は 禁止', '三、怒る人は 困る人'].map((t, i) => say(70 + d, 73 + i * 16, 9.5, t, INK)).join('') + b(276, 54, 60, 98, '#A9A4AE', 1, 2.6) + L('M276 86h60M276 118h60M300 70h12M300 102h12M300 134h12', 2);
+const cellar = (d = 0) => all('#E6E3DA') + b(-60, -4, 460, 9, '#B9B5BE', 0, 2.2) + b(-60, 7, 460, 6, '#C98B6A', 0, 2) + b(190, 14, 138, 22, '#CDE9F3', 1, 2.8) + shoes(206, '#8A4B3C') + shoes(282, '#3F6EA8') + L('M236 14v22M282 14v22', 2) + b(18 + d, 36, 104, 84, '#FFFDF4', 2, 2.6) + say(70 + d, 50, 10.5, '相談室の きまり', RED) + ['一、最後まで 聞く', '二、「でも」は 禁止', '三、怒っている人は', '困っている人'].map((t, i) => say(70 + d, 67 + i * 15, 9.5, t, INK)).join('') + b(276, 54, 60, 98, '#A9A4AE', 1, 2.6) + L('M276 86h60M276 118h60M300 70h12M300 102h12M300 134h12', 2);
 N2_PLACES.xn2cellar = wide => wide ? cellar() + floor('#BDB7AC') : near(cellar(46));
 // A desk telephone with a cord, on its own and ringing, and its handset. The fourth one is red.
 const tel = (c, ring) => p('M-26 0q-2-18 8-24h36q10 6 8 24z', c, 2.6) + b(-14, -19, 28, 14, '#FFFDF4', 1, 1.6) + many(6, i => o(-8 + (i % 3) * 8, -15 + (i > 2 ? 6 : 0), 1.700, 1.700, INK, 0)) + p(`M-30-26q0-10 9-10h42q9 0 9 10q0 5-6 5h-7q-4 0-5-5h-24q-1 5-5 5h-7q-6 0-6-5z`, c, 2.6) + (ring ? `<g class="tvfig"><g class="f-steam">${L('M-38-44l-7-8M0-48v-11M38-44l7-8', 2.6, RED)}</g></g>` : '');
@@ -230,7 +236,7 @@ N2_PLACES.xn2wardroom = ward(sickroom(0), '#3A4966'); N2_PLACES.xn2wardday = war
 add('xn2bed', b(-66, -8, 132, 30, '#F4F6F8', 4, 2.6) + p('M-62-22q0-12 14-12h96q14 0 14 12v28q-62 10-124 0z', '#9CC4D6', 2.6) + p('M-62-20q62 9 124 0v-5q0-9-14-9h-96q-14 0-14 9z', '#FFFDF8', 2.4) + b(-72, 2, 144, 7, '#B9C4D0', 2, 2.2) + L('M-62 22v10M62 22v10', 3.4) + o(-62, 34, 4, 4, '#5A6478', 1.6) + o(62, 34, 4, 4, '#5A6478', 1.6), [74, 38]);
 add('xn2callbutton', L('M0 18q2 26-26 30q-20 4-22 20', 3.4, '#C6CCD6') + b(-11, -26, 22, 46, '#F4F6F8', 8, 2.6) + o(0, -12, 7, 7, '#FF8A6B', 2.2), [30, 50], [0, 2, 46, 0]);
 const diary = (head, rows) => b(-52, -48, 104, 96, '#FFFDF4', 2, 2.8) + b(-52, -48, 104, 17, '#C6D3E8', 2, 2.4) + say(0, -36, 9.5, head, INK) + rows.map(([t, x, c], i) => say(-30, -14 + i * 16, 10, t, INK) + say(18, -14 + i * 16, 10.5, x, c || INK) + L(`M-44 ${-9 + i * 16}h88`, 1, '#C9C2B6')).join('');
-add('xn2diary', diary('九階 夜勤日誌', [['22:00', '異常なし'], ['0:00', '異常なし'], ['2:00', '異常なし'], ['4:00', '異常なし']]), [54, 50]); add('xn2diarymarch', diary('三月三日（夜）', [['22:00', '異常なし'], ['0:00', '九〇一 急変'], ['2:00', 'ほか異常なし'], ['担当', '', RED]]), [54, 50]);
+add('xn2diary', diary('九階 夜勤日誌', [['22:00', '異常なし'], ['0:00', '異常なし'], ['2:00', '異常なし'], ['4:00', '異常なし']]), [54, 50]); add('xn2diarymarch', diary('三月三日（夜）', [['22:00', '異常なし'], ['0:00', '九〇一 急変'], ['2:00', '他 異常なし'], ['担当', '', RED]]), [54, 50]);
 add('xn2thanks', b(-44, -28, 88, 56, '#FFF6E3', 2, 2.6) + p('M-44-28l44 30 44-30', 'none', 2.2) + say(0, 12, 9, '三月三日の夜の方へ', INK) + p('M0-4q-7-8-3-11q3-1 3 3q0-4 3-3q4 3-3 11z', '#E58A96', 1.8), [46, 30], [-34, 16, 50, 0]);
 add('xn2torch', p('M-26-6h30v12h-30zM4-9l12-3v24l-12-3z', '#F2C65A', 2.2) + p('M16-12l60-22v68l-60-22z', '#FFF3C4', 0, 'none', 'opacity=".4"'), [30, 14], [-14, 0, 62, 0]);
 add('xn2bucket', p('M-24-30h48l-7 44h-34z', '#8FB8D0', 2.6) + o(0, -30, 24, 6, '#CFE9F5', 2.4) + L('M-24-30q24-34 48 0', 2.2), [28, 46]);
@@ -254,6 +260,10 @@ add('xn2soundwave', b(-92, -56, 184, 104, '#26314A', 4, 3) + [['本日は', '#8B
 // Inside the shop: bicycles, tools, and a shelf with a great many old cassettes.
 // An umbrella, rolled up, with its strap done up.
 add('xn2umbshut', p('M0 34v9q0 7-7 7t-7-6', 'none', 3.4, '#8A5A38') + p('M-6-38h12l3 64q-9 8-18 0z', '#3F6EA8', 2.6) + L('M-2-36l-1 62M3-36l2 60', 1.4, '#2C4F7C') + b(-9, -4, 18, 6, '#2C4F7C', 1, 1.6) + L('M0-38v-9', 3), [16, 52], [0, 20, 60, 0]);
+// The duty list for the night of March 3: the nurses, and nobody else.
+add('xn2duty', b(-62, -60, 124, 120, W, 3, 2.8) + b(-62, -60, 124, 24, '#C9DDF0', 3, 2.8) + say(0, -43, 11.5, '夜勤 三月三日', INK) + [['看護師', '坂東'], ['看護師', '緒方'], ['医師', '当直 一名']].map(([a, n], k) => say(-34, -16 + k * 26, 10.5, a, '#6B6478') + say(26, -16 + k * 26, 12.5, n, INK) + L(`M-54 ${-3 + k * 26}h108`, 1.4, '#C9C5CF')).join(''), [66, 64]);
+// A cleaner's trolley: a yellow bucket on wheels with a mop in it, and one wheel that squeaks.
+add('xn2mopcart', L('M14-6L30-92', 5, '#B98A56') + b(-30, -22, 60, 34, '#F2C14E', 4, 2.8) + b(-34, -28, 68, 9, '#D9A53A', 3, 2.6) + L('M-20-28q6-22 22-22', 2.4, '#8A8494') + p('M0-32q12-12 26 0l-4 8h-20z', '#F4F1EA', 2.2) + o(-20, 18, 6, 6, '#5F5A68', 2.4) + o(20, 18, 6, 6, '#5F5A68', 2.4) + o(-20, 18, 1.6, 1.6, W, 0) + o(20, 18, 1.6, 1.6, W, 0), [38, 96]);
 const tapes = (x, y) => many(9, i => b(x + i * 9, y, 7.500, 15, ['#D2485A', '#3F6EA8', '#F2C65A', '#3F8F8A', '#F3E3C0'][(i * 3 + y) % 5], .5, 1.4));
 const bikeshop = () => all('#EFE2C8') + b(20, 18, 92, 76, '#C98B54', 1, 2.8) + b(25, 23, 82, 20, '#8A5A38', 0, 1.8) + b(25, 47, 82, 20, '#8A5A38', 0, 1.8) + b(25, 71, 82, 19, '#8A5A38', 0, 1.8) + tapes(26, 27) + tapes(26, 51) + tapes(26, 74) + [[210, 44], [290, 44]].map(([x, y]) => L(`M${x} -6v${y - 20}`, 2) + o(x, y, 22, 22, 'none', 3) + o(x, y, 3, 3, INK, 0) + many(6, i => L(`M${x + 21 * Math.cos(i * Math.PI / 6)} ${y + 21 * Math.sin(i * Math.PI / 6)}L${x - 21 * Math.cos(i * Math.PI / 6)} ${y - 21 * Math.sin(i * Math.PI / 6)}`, 1))).join('') + b(226, 92, 92, 58, '#A98250', 1, 2.6) + b(232, 98, 36, 20, '#C98B54', 1, 2) + b(274, 98, 36, 20, '#C98B54', 1, 2) + b(140, 76, 50, 76, '#CBE6F0', 1, 2.6);
 N2_PLACES.xn2bikeshop = wide => wide ? bikeshop() + floor('#B9A98E') : near(bikeshop());
