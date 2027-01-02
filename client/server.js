@@ -5,7 +5,8 @@ import { voiceBox, extrasBox } from './getvoice.js';
 import { h, add, fill, api, S, sheet, toast, copyText } from './core.js';
 import { keyFor } from './account.js';
 import { qrPicture } from './qr.js';
-const TABS = [['overview', 'Overview'], ['lessons', 'Lessons'], ['connect', 'Connect'], ['updates', 'Updates'], ['people', 'People'], ['backups', 'Backups'], ['reports', 'Reports'], ['log', 'Log']];
+import { stamps } from './server-stamps.js';
+const TABS = [['overview', 'Overview'], ['lessons', 'Lessons'], ['stamps', 'Stamps'], ['connect', 'Connect'], ['updates', 'Updates'], ['people', 'People'], ['backups', 'Backups'], ['reports', 'Reports'], ['log', 'Log']];
 const CHANNEL = { stable: ['Stable', 'For everyday use.'], beta: ['Beta', 'Nearly finished versions, for a last check.'], alpha: ['Alpha', 'Numbered releases, after they\'ve held up on Nightly.'], nightly: ['Nightly', 'New features that worked on Testing. Expect some problems.'], testing: ['Testing', 'The newest changes, as soon as they\'re made. Expect things to break.'] };
 const when = t => (t ? new Date(t).toLocaleString('en-GB', { dateStyle: 'medium', timeStyle: 'short' }) : 'Never'), day = t => (t ? new Date(t).toLocaleDateString('en-GB', { dateStyle: 'medium' }) : 'Not yet');
 const size = b => (b > 1e9 ? (b / 1e9).toFixed(1) + ' GB' : b > 1e6 ? (b / 1e6).toFixed(1) + ' MB' : Math.max(1, Math.round(b / 1e3)) + ' KB');
@@ -21,10 +22,10 @@ function unlock() {
     document.querySelector('#sheet-root dialog').addEventListener('close', () => done(ok)); pw.focus();
   });
 }
-async function call(path, body) { try { return await api('admin/' + path, body); } catch (e) { if (e.status === 423 && await unlock()) return api('admin/' + path, body); throw e; } }
-const act = (label, fn, cls = '') => h('button.btn' + cls, { type: 'button', onclick: async e => { const b = e.currentTarget; b.disabled = true; try { await fn(b); } catch (x) { if (x.status !== 423) toast(x.message); } finally { b.disabled = false; } } }, label);
+export async function call(path, body) { try { return await api('admin/' + path, body); } catch (e) { if (e.status === 423 && await unlock()) return api('admin/' + path, body); throw e; } }
+export const act = (label, fn, cls = '') => h('button.btn' + cls, { type: 'button', onclick: async e => { const b = e.currentTarget; b.disabled = true; try { await fn(b); } catch (x) { if (x.status !== 423) toast(x.message); } finally { b.disabled = false; } } }, label);
 const panel = (title, ...kids) => h('section.panel.form', h('h2', title), ...kids), facts = rows => h('dl.facts', rows.filter(Boolean).map(([k, v]) => h('div', h('dt', k), h('dd', v))));
-const ask = (title, text, yes) => new Promise(done => { let ok = false; const close = sheet(title, h('h2', title), h('p', text), h('button.btn.main.wide', { onclick: () => { ok = true; close(); } }, yes)); document.querySelector('#sheet-root dialog').addEventListener('close', () => done(ok)); });
+export const ask = (title, text, yes) => new Promise(done => { let ok = false; const close = sheet(title, h('h2', title), h('p', text), h('button.btn.main.wide', { onclick: () => { ok = true; close(); } }, yes)); document.querySelector('#sheet-root dialog').addEventListener('close', () => done(ok)); });
 async function comeBack(page, msg) {
   fill(page, h('h1', 'Server'), h('div.panel', { role: 'status' }, h('p', h('strong', msg)), h('p.muted', 'This page will reload by itself. It usually takes a few seconds.')));
   await new Promise(r => setTimeout(r, 2500)); for (let i = 0; i < 90; i++) { if (await fetch('/api/status', { cache: 'no-store' }).then(r => r.ok, () => false)) return location.reload(); await new Promise(r => setTimeout(r, 1000)); }
@@ -52,6 +53,7 @@ async function phone(d, page, safe, here) {
   return panel('Open it on your phone', ...(d.net.docker || d.secure ? [h('p', 'Open Kakueki at its https address, and a code to scan appears here.')] : [h('p', 'Only the server computer can open Kakueki right now. Let your home network in, and you\'ll get a code to scan with your phone.'), act('Let my home network in', () => home(true), '.main')]));
 }
 const VIEW = {
+  stamps,
   async connect(d, again, page) {
     const { net, channel } = d;
     const GUIDE = guides(channel), safe = location.protocol === 'https:', here = ['localhost', '127.0.0.1', '[::1]'].includes(location.hostname), names = [net.name, ...net.home, ...net.away].filter(Boolean), hosts = names.length ? ['kakueki.local', ...names] : ['my-computer.local', '192.168.1.20'];

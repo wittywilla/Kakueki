@@ -229,7 +229,7 @@
 先生> 一週間[いっしゅうかん] は 休[やす]んで ください 。 泳[およ]ぐ の も だめ です よ 。|Rest for a week. No swimming, either.
 ? What can't Mike do? | Raise a shoulder | Walk | Sleep
 = To a friend | 背中[せなか] 、 めっちゃ 痛[いた]い 。 | My back's killing me.
-@ n4-tasting | N4/Food in detail | あじは どう？ | How does it taste? | talk about flavours and share food | diner-room
+@ n4-tasting | N4/Food in detail | あじは どう？ | How does it taste? | talk about flavors and share food | diner-room
 メイ> この 鍋[なべ] 、 味[あじ] は どう ？|How's the hot pot?
 ミケ> いい 匂[にお]い ！ 味噌[みそ] の 味[あじ] が して 、 すごく おいしい よ 。|It smells great! You can taste the miso, and it's really delicious.
 メイ> ちょっと 濃[こ]い か な 。 お湯[ゆ] でも 入[い]れる ？|Is it a bit strong? Shall I add some hot water or something?

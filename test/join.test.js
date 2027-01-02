@@ -34,7 +34,7 @@ test('made-up amounts, days that never were and times from the future don\'t cou
   const out = combine(nothing(), read({ reviews: [rev('a', 'v:1', NOW + 9 * DAY)], wallet: [{ key: 'tap:2027-01-09', amount: 1e6, ts: NOW }, { key: 'tap:2031-01-01', amount: 10, ts: NOW }, { key: 'tap:2026-02-31', amount: 10, ts: NOW }, { key: 'streak:999', amount: 5000, ts: NOW }, { key: 'buy:later', amount: 400, ts: NOW }] }), { now: NOW }); assert.equal(pointsOf(out), 11); assert.equal(out.reviews[0].ts, NOW); assert.equal(sum(out).days, 1);
 });
 test('joining a server: every mix of progress, sent twice, and nothing changes when it fails', async t => {
-  const { app, who } = await open(t), a = await who('Owner'), w = app.content.items.filter(i => i.kind === 'vocab').map(i => i.id), now = Date.now(), id = n => 'join-test-' + n, state = async ask => { const { now, ...s } = (await ask('state')).body; return { ...s, progress: null }; };
+  const { app, who } = await open(t), a = await who('Owner'), w = app.content.items.filter(i => i.kind === 'vocab').map(i => i.id), now = Date.now(), id = n => 'join-test-' + n, state = async ask => { const { now, newStamps, ...s } = (await ask('state')).body; return { ...s, progress: null }; };
   const mine = file({ settings: { theme: 'dark', tour: true }, cards: [card(w[0], 30, now - DAY), card('v:lesson from elsewhere:x', 9, now - DAY)], reviews: [rev('d1', w[0], now - DAY), rev('d2', 'v:lesson from elsewhere:x', now - DAY)], wallet: [{ key: 'tap:' + new Date(now - DAY).toISOString().slice(0, 10), amount: 10, ts: now }] });
   // Only the device has any.
   let r = await a('join', { id: id(1), how: 'combine', file: mine }); assert.equal(r.status, 200); assert.deepEqual([r.body.mine.words, r.body.mine.answers, r.body.mine.days, r.body.mine.points], [2, 2, 1, 12]); let s = await state(a); assert.equal(s.settings.theme, 'dark'); assert.equal(s.settings.course, app.content.course.version); assert.ok(s.cards.some(c => c.item.includes('elsewhere')), 'kept for when that lesson comes back'); assert.deepEqual((await a('join')).body.kept, [], 'there was nothing to keep');
@@ -80,4 +80,15 @@ test('marks on episodes and challenge results come along, but a made-up leaderbo
   assert.deepEqual(out.express, [{ ...best, tier: 3, board: 97000, runs: 5 }]);
   assert.deepEqual(out.wallet.map(w => [w.key, w.amount]), [['express:line:n5:rapid', 10], ['express:line:n5:limited', 20], ['express:day:2027-01-09:1', 3]]);
   assert.equal(combine(nothing(), readBackup(file, m => new Error(m)), { now }).express[0].board, null);
+});
+test('a stamp book comes along, whichever progress is chosen, and nobody loses a stamp', async t => {
+  const a = await open(t), b = await open(t), day = new Date().toISOString().slice(0, 10), stamps = async ask => (await ask('state')).body.stamps, away = await a.who('Away'), rare = 's:series:hello-mike';
+  for (let i = 1; i <= 4; i++) assert.equal((await away('scenes', { id: `a-hello-mike-${i}`, ending: 'good', day })).status, 200, `episode ${i}`); const had = await stamps(away); assert.ok(had[rare], 'the whole series'); const book = (await away('export')).body; assert.ok(book.stamps.some(s => s.id === rare));
+  for (const how of ['combine', 'replace']) {
+    const ask = await b.who(how); await ask('scenes', { id: 'a-n5-1', ending: 'good', day }); const mine = await stamps(ask); assert.equal((await ask('join', { id: 'stamps-' + how, how, file: JSON.stringify(book) })).status, 200);
+    const now = await stamps(ask); for (const s of [mine, had]) for (const id of Object.keys(s)) assert.ok(now[id], `${how}: ${id}`); assert.equal(now[rare], had[rare], 'with its own date');
+    assert.equal((await ask('join', { id: 'again-' + how, how: 'combine', file: JSON.stringify(book) })).status, 200); assert.deepEqual(await stamps(ask), now, 'twice changes nothing');
+    const bad = await ask('join', { id: 'broken-' + how, how, file: JSON.stringify({ ...book, stamps: 'x' }) }); assert.equal(bad.status, 400); assert.match(bad.body.error, /Nothing has changed/); assert.deepEqual(await stamps(ask), now);
+  }
+  const { stamps: _, stampPictures: __, ...older } = book, ask = await b.who('Older'); assert.equal((await ask('join', { id: 'older-file', how: 'combine', file: JSON.stringify(older) })).status, 200); assert.ok((await stamps(ask))[rare], 'a file from before stamps still has the finished episodes');
 });

@@ -62,7 +62,7 @@ These need な before a noun, as in 静かな町, "a quiet town". Everywhere els
 - 京都[きょうと] は {静[しず]かな} 町[まち] です 。|Kyoto is a quiet town.|静[しず]か,静[しず]かの,静[しず]かい
 - 駅[えき] の 前[まえ] は {にぎやかでした} 。|It was lively in front of the station.|にぎやかかった,にぎやかいでした,にぎやかくでした
 @ て-form|Do this, then that
-The て-form links actions in the order you do them. Lots of other patterns are built on it too, so it's worth practising until you don't have to think about it. With る-verbs, swap る for て: 食べて. With う-verbs, look at the last sound: う, つ and る become って, む, ぶ and ぬ become んで, く becomes いて, ぐ becomes いで and す becomes して. The odd ones are 行って, して and 来て (said "kite").
+The て-form links actions in the order you do them. Lots of other patterns are built on it too, so it's worth practicing until you don't have to think about it. With る-verbs, swap る for て: 食べて. With う-verbs, look at the last sound: う, つ and る become って, む, ぶ and ぬ become んで, く becomes いて, ぐ becomes いで and す becomes して. The odd ones are 行って, して and 来て (said "kite").
 - 朝[あさ] {起[お]きて} 、 顔[かお] を 洗[あら]います 。|I get up in the morning and wash my face.|起[お]きる,起[お]きました,起[お]きます
 - うち に {帰[かえ]って} 、 寝[ね]ました 。|I went home and went to bed.|帰[かえ]て,帰[かえ]りて,帰[かえ]るて
 @ てください|Please do…
@@ -105,7 +105,7 @@ Use the dictionary form before 前に, and the た-form before 後で. That neve
 - {寝[ね]る} 前[まえ] に 歯[は] を 磨[みが]きます 。|I brush my teeth before going to bed.|寝[ね]た,寝[ね]て,寝[ね]ます
 - ご飯[はん] を {食[た]べた} 後[あと] で 散歩[さんぽ] します 。|I go for a walk after I've eaten.|食[た]べる,食[た]べ,食[た]べます
 @ から (reason)|…, so… / because…
-Say the reason first, then から. It's quite direct, so when you're apologising, ので sounds softer.
+Say the reason first, then から. It's quite direct, so when you're apologizing, ので sounds softer.
 - 暑[あつ]い です {から} 、 窓[まど] を 開[あ]けて ください 。|It's hot, so please open the window.|まで,でも,を
 @ より・のほうが|Comparing two things
 In A より B のほうが…, B is the one that wins. より works like "than", and のほうが points to the one that's bigger, faster, nicer and so on.

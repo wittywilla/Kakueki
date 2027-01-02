@@ -31,7 +31,7 @@ export const ORDER = {
     "The Quiet Drum",
     "The Sounds of Room 405",
     "The Cat Who Took the Bus",
-    "Yesterday's Me",
+    "Check Your Pockets",
     "One More Day of Summer",
   ],
   N4: [

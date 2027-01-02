@@ -8,7 +8,7 @@ import { loadContent, parseExamples, CONTENT } from '../server/content.js';
 import { parseTokens, plain, hasKanji } from '../client/text.js';
 
 const hira = s => s.replace(/[ァ-ヶ]/g, x => String.fromCharCode(x.charCodeAt(0) - 96));
-const AMERICAN = /\b(colou?rs?(?<!colour)(?<!colours)|favorites?|centers?|theaters?|neighbors?|gray|mom|apologiz\w+|realiz\w+|recogniz\w+|organiz\w+|memoriz\w+|traveling|traveled|canceled|practicing(?= law)|apartment building|sidewalk|vacation|elevator|eraser|cell ?phone|gotten|fall semester|math)\b/i;
+const BRITISH = /\b(colours?|coloured|favourites?|centres?|theatres?|neighbours?|neighbourhoods?|grey|mum|apologis\w+|realis(?!m|t)\w+|recognis\w+|organis(?!m)\w+|memoris\w+|travell\w+|cancell(?!ation)\w+|practis\w+|pavements?|programmes?|harbours?|labour|flavours?|behaviour|defence)\b/i;
 // The part of a word that stays put when it changes form.
 function stems(w, pos) {
   if (w.endsWith('する')) return [w.slice(0, -2)]; if (w.endsWith('来る')) return [w.slice(0, -1)]; if (w.endsWith('くる')) return [w.slice(0, -2)];
@@ -29,12 +29,12 @@ export function lint(content, files = readdirSync(CONTENT).filter(f => /^example
     const i = content.byId.get(id), at = `${f}:${e.line} ${id.slice(2)}`, say = m => bad.push(`${at}: ${m}`);
     if (!i) { say('is not a word in the course'); continue; } if (!f.startsWith(`examples-${i.level.toLowerCase()}`)) say(`belongs with ${i.level}`);
     if (e.examples.length > 3) say('has more than three examples');
-    if (e.note) { if (notes.has(e.note)) say(`has the same note as ${notes.get(e.note)}`); notes.set(e.note, id); if (!/[.?!)]["']?$/.test(e.note)) say('the note should end like a sentence'); if (AMERICAN.test(e.note)) say(`American spelling in the note: ${AMERICAN.exec(e.note)[0]}`); if (e.note.length > 280) say('the note is too long'); }
+    if (e.note) { if (notes.has(e.note)) say(`has the same note as ${notes.get(e.note)}`); notes.set(e.note, id); if (!/[.?!)]["']?$/.test(e.note)) say('the note should end like a sentence'); if (BRITISH.test(e.note)) say(`British spelling in the note: ${BRITISH.exec(e.note)[0]}`); if (e.note.length > 280) say('the note is too long'); }
     for (const { jp, en } of e.examples) {
       const p = plain(jp); if (seen.has(p)) say(`"${p}" is also used for ${seen.get(p)}`); seen.set(p, id.slice(2));
       if (!teaches(i, jp)) say(`{…} does not hold the word: ${jp}`);
       if (!/[。？！]」?$/.test(p)) say(`should end with 。, ？ or ！: ${p}`); if (!/[.?!…]['"”)]?$/.test(en)) say(`English should end like a sentence: ${en}`);
-      if (AMERICAN.test(en)) say(`American spelling: ${AMERICAN.exec(en)[0]}`); if (/[^\x20-\x7E£é…]/.test(en)) say(`odd character in the English: ${en}`);
+      if (BRITISH.test(en)) say(`British spelling: ${BRITISH.exec(en)[0]}`); if (/[^\x20-\x7E£é…]/.test(en)) say(`odd character in the English: ${en}`);
       if (/\S[、。？！「」]|[、。？！「」]\S/.test(jp.replace(/[。！？、] 」/g, '').replace(/[{}]/g, ''))) say(`needs spaces around punctuation: ${jp}`);
       for (const t of parseTokens(jp.replace(/[{}]/g, ''))) { if (!/^[ぁ-んァ-ヶーA-Za-z0-9０-９Ａ-Ｚａ-ｚ・、。？！「」〜…%％:：.]+$/.test(t.kana)) say(`odd token: ${t.surface}`); if (t.surface.length > 11) say(`needs more spaces: ${t.surface}`); for (const s of t.segs) if (s.r && !/^[ぁ-んァ-ヶー]+$/.test(s.r)) say(`reading should be kana: ${s.t}[${s.r}]`); }
       if (p.length > 45) say(`long for one example (${p.length}): ${p}`);

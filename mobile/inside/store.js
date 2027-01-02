@@ -1,6 +1,6 @@
 // Everything the learner has done, in IndexedDB. One record a card, an answer and so on, so years of study stay quick to save.
 // Requests take turns, and each has one transaction, so an answer is either saved whole or not at all. Nobody is told "saved" before it is.
-const NAME = 'kakueki-inside', VERSION = 6, KEYS = { cards: ['item', 'skill'], reviews: 'id', journeys: 'id', scenes: ['id', 'ending'], watched: ['id', 'what'], writing: 'item', wallet: 'key', exams: 'id', express: 'scope', runs: 'id' }, ALL = ['about', ...Object.keys(KEYS)];
+const NAME = 'kakueki-inside', VERSION = 6, KEYS = { cards: ['item', 'skill'], reviews: 'id', journeys: 'id', scenes: ['id', 'ending'], watched: ['id', 'what'], writing: 'item', wallet: 'key', exams: 'id', express: 'scope', runs: 'id', met: 'item', stamps: 'id', stampPictures: 'id' }, ALL = ['about', ...Object.keys(KEYS)];
 export const TABLES = Object.keys(KEYS);
 const ask = r => new Promise((yes, no) => { r.onsuccess = () => yes(r.result); r.onerror = () => no(r.error); });
 const keyOf = (table, row) => [KEYS[table]].flat().map(k => row[k]).join('\n');
@@ -9,8 +9,8 @@ export function createStore(idb = globalThis.indexedDB) {
   let opening = null, last = Promise.resolve(), M = null; // M: what's in the database, apart from the answers, which are only counted
   const open = () => opening ??= new Promise((yes, no) => {
     const o = idb.open(NAME, VERSION);
-    // Whatever an older version doesn't have yet is added, and nothing it has is touched.
-    o.onupgradeneeded = () => { const d = o.result, has = n => d.objectStoreNames.contains(n); if (!has('about')) d.createObjectStore('about'); for (const [t, keyPath] of Object.entries(KEYS)) if (!has(t)) { const s = d.createObjectStore(t, { keyPath }); if (t === 'reviews') { s.createIndex('ts', 'ts'); s.createIndex('item', 'item'); } } };
+    // Whatever number it comes from, anything that's missing is made. met is when each thing was first answered, which stamps are worked out from.
+    o.onupgradeneeded = () => { const d = o.result, make = (t, more) => !d.objectStoreNames.contains(t) && d.createObjectStore(t, more); make('about'); for (const [t, keyPath] of Object.entries(KEYS)) { const s = make(t, { keyPath }); if (s && t === 'reviews') { s.createIndex('ts', 'ts'); s.createIndex('item', 'item'); } } };
     o.onsuccess = () => { const d = o.result, forget = () => { opening = null; d.close(); }; d.onversionchange = d.onclose = forget; yes(d); };
     o.onerror = () => no(o.error);
   }).catch(e => { opening = null; throw e; });

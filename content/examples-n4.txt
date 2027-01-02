@@ -128,11 +128,11 @@
 - 無事[ぶじ] に 着[つ]いた と 聞[き]いて 、 {安心[あんしん]} しました 。|I was relieved to hear you'd got there safely.
 ! 安心 is the feeling of not having to worry. 安全 is actually being safe from harm.
 @ 喜ぶ|よろこぶ
-- プレゼント を あげたら 、 母[はは] は とても {喜[よろこ]んで} くれた 。|Mum was so pleased when I gave her the present.
+- プレゼント を あげたら 、 母[はは] は とても {喜[よろこ]んで} くれた 。|Mom was so pleased when I gave her the present.
 - 「 手伝[てつだ]って くれる ？ 」 「 {喜[よろこ]んで} 。 」|"Could you help me?" "With pleasure."
 ! Use it for other people's delight, and say 嬉しい for your own. The set phrase 喜んで ("with pleasure") is the exception.
 @ 怒る|おこる
-- そんな こと を 言[い]ったら 、 お母[かあ]さん に {怒[おこ]られる} よ 。|Mum'll be cross with you if you say things like that.
+- そんな こと を 言[い]ったら 、 お母[かあ]さん に {怒[おこ]られる} よ 。|Mom'll be cross with you if you say things like that.
 - まだ {怒[おこ]って} いる の ？|Are you still angry?
 ! The person you're angry with takes に. "I'm angry" is 怒っている, not 怒る.
 @ 泣く|なく
@@ -170,7 +170,7 @@
 - 昨日[きのう] 遅[おそ]く まで 起[お]きて いた から 、 {眠[ねむ]くて} たまらない 。|I was up late last night, so I can hardly keep my eyes open.
 @ 残念|ざんねん
 - 来[こ]られない の ？ それ は {残念[ざんねん]} 。|You can't come? That's a shame.
-- {残念[ざんねん]} ながら 、 今日[きょう] の 花火[はなび] は 中止[ちゅうし] です 。|Unfortunately, tonight's fireworks have been cancelled.
+- {残念[ざんねん]} ながら 、 今日[きょう] の 花火[はなび] は 中止[ちゅうし] です 。|Unfortunately, tonight's fireworks have been canceled.
 @ 意見|いけん
 - 皆[みな]さん の {意見[いけん]} を 聞[き]かせて ください 。|I'd like to hear what you all think.
 @ 気分|きぶん
@@ -357,7 +357,7 @@
 @ 台風|たいふう
 - {台風[たいふう]} が 近[ちか]づいて いる ので 、 早[はや]めに 帰[かえ]りましょう 。|There's a typhoon on its way, so let's go home early.
 @ 火事|かじ
-- 昨日[きのう] の 夜[よる] 、 近所[きんじょ] で {火事[かじ]} が あった 。|There was a fire in our neighbourhood last night.
+- 昨日[きのう] の 夜[よる] 、 近所[きんじょ] で {火事[かじ]} が あった 。|There was a fire in our neighborhood last night.
 @ 事故|じこ
 - {事故[じこ]} で 電車[でんしゃ] が 止[と]まって いる らしい 。|Apparently the trains have stopped because of an accident.
 @ 警察|けいさつ
@@ -533,7 +533,7 @@
 - {遠慮[えんりょ]} しないで 、 たくさん 食[た]べて ね 。|Don't be shy. Help yourself to plenty.
 - 今日[きょう] は ちょっと {遠慮[えんりょ]} して おきます 。|I think I'll give it a miss today.
 @ 挨拶|あいさつ
-- 隣[となり] の 人[ひと] は 、 会[あ]う と いつも {挨拶[あいさつ]} して くれる 。|My neighbour always says hello when we meet.
+- 隣[となり] の 人[ひと] は 、 会[あ]う と いつも {挨拶[あいさつ]} して くれる 。|My neighbor always says hello when we meet.
 - 引[ひ]っ越[こ]し の {挨拶[あいさつ]} に 来[き]ました 。|I've just moved in, so I've come to introduce myself.
 @ お礼|おれい
 - 手伝[てつだ]って くれた {お礼[れい]} に 、 ご飯[はん] を ごちそう する よ 。|I'll buy you dinner to thank you for helping me.
@@ -681,7 +681,7 @@
 - この 写真[しゃしん] に {写[うつ]って} いる 人[ひと] は 誰[だれ] ？|Who's this in the photo?
 ! It's about being in a photo, and it takes に: 写真に写る. Taking the photo is 撮る.
 @ 隠す|かくす
-- 母[はは] は お菓子[かし] を 棚[たな] の 上[うえ] に {隠[かく]して} いる 。|Mum keeps the candy hidden on top of the cupboard.
+- 母[はは] は お菓子[かし] を 棚[たな] の 上[うえ] に {隠[かく]して} いる 。|Mom keeps the candy hidden on top of the cupboard.
 - 何[なに] か {隠[かく]して} いる でしょう 。|You're hiding something, aren't you?
 @ 隠れる|かくれる
 - 猫[ねこ] が ベッド の 下[した] に {隠[かく]れて} 、 出[で]て こない 。|The cat's hiding under the bed and won't come out.
@@ -868,7 +868,7 @@
 ! One sound changes everything: お目にかける is "show", お目にかかる is "meet".
 @ 存じる|ぞんじる
 - その こと は よく {存[ぞん]じて} おります 。|Yes, I'm well aware of that.
-- お忙[いそが]しい と {存[ぞん]じます} が 、 よろしく お願[ねが]いします 。|I realise you must be busy, but I'd be grateful for your help.
+- お忙[いそが]しい と {存[ぞん]じます} が 、 よろしく お願[ねが]いします 。|I realize you must be busy, but I'd be grateful for your help.
 ! 存じます is "I think" and 存じております is "I know". The other person's knowing is ご存じです.
 @ 存じ上げる|ぞんじあげる
 - 先生[せんせい] の お名前[なまえ] は 、 前[まえ] から {存[ぞん]じ上[あ]げて} おりました 。|I've known of you for some time, Professor.
@@ -887,7 +887,7 @@
 @ お待たせしました|おまたせしました
 - {お待[ま]たせ しました} 。 カレー の お客様[きゃくさま] は 。|Sorry to keep you waiting. Who's having the curry?
 @ 申し訳ございません|もうしわけございません
-- お返事[へんじ] が 遅[おそ]く なって 、 {申[もう]し訳[わけ] ございません} 。|I do apologise for the delay in replying.
+- お返事[へんじ] が 遅[おそ]く なって 、 {申[もう]し訳[わけ] ございません} 。|I do apologize for the delay in replying.
 ! A business apology, far heavier than すみません. Between friends it sounds like a joke, so say ごめん.
 @ お邪魔します|おじゃまします
 - 「 どうぞ 、 入[はい]って 。 」 「 {お邪魔[じゃま] します} 。 」|"Come on in." "Thanks for having me."
@@ -1053,7 +1053,7 @@
 @ 住所|じゅうしょ
 - こちら に お名前[なまえ] と ご {住所[じゅうしょ]} を お願[ねが]いします 。|Could you write your name and address here, please?
 @ 近所|きんじょ
-- {近所[きんじょ]} の 人[ひと] に 野菜[やさい] を たくさん もらった 。|One of our neighbours gave us lots of vegetables.
+- {近所[きんじょ]} の 人[ひと] に 野菜[やさい] を たくさん もらった 。|One of our neighbors gave us lots of vegetables.
 @ 寝坊|ねぼう
 - {寝坊[ねぼう]} して 、 朝[あさ]ご飯[はん] を 食[た]べる 時間[じかん] が なかった 。|I overslept and didn't have time for breakfast.
 # School life
@@ -1083,7 +1083,7 @@
 @ 発音|はつおん
 - 山田[やまだ]さん は 英語[えいご] の {発音[はつおん]} が とても きれい です 。|Yamada's English pronunciation is lovely.
 @ 会話|かいわ
-- 日本人[にほんじん] の 友達[ともだち] と {会話[かいわ]} の 練習[れんしゅう] を して います 。|I practise conversation with a Japanese friend.
+- 日本人[にほんじん] の 友達[ともだち] と {会話[かいわ]} の 練習[れんしゅう] を して います 。|I practice conversation with a Japanese friend.
 @ 翻訳|ほんやく
 - この 本[ほん] は 三十[さんじゅう] の 言語[げんご] に {翻訳[ほんやく]} されて いる 。|This book has been translated into thirty languages.
 @ 通訳|つうやく
@@ -1144,7 +1144,7 @@
 - あの 木[き] まで {競争[きょうそう]} しよう ！|Race you to that tree!
 @ 中止|ちゅうし
 - 雨[あめ] の 場合[ばあい] 、 試合[しあい] は {中止[ちゅうし]} です 。|If it rains, the match is off.
-! For events that are called off. Cancelling your own booking is キャンセル.
+! For events that are called off. Canceling your own booking is キャンセル.
 @ 規則|きそく
 - 寮[りょう] の {規則[きそく]} で 、 十時[じゅうじ] まで に 帰[かえ]らなければ なりません 。|It's a dorm rule that we have to be back by ten.
 @ 貿易|ぼうえき
@@ -1334,7 +1334,7 @@
 @ 指輪|ゆびわ
 - 結婚[けっこん] {指輪[ゆびわ]} を なくして 、 妻[つま] に 叱[しか]られた 。|I lost my wedding ring and got told off by my wife.
 @ アクセサリー|アクセサリー
-- 仕事[しごと] の とき は 、 大[おお]きい {アクセサリー} を つけない よう に して います 。|I try not to wear big jewellery at work.
+- 仕事[しごと] の とき は 、 大[おお]きい {アクセサリー} を つけない よう に して います 。|I try not to wear big jewelry at work.
 @ サンダル|サンダル
 - ちょっと そこ まで だ から 、 {サンダル} で いい よ 。|We're only popping round the corner, so sandals will do.
 @ サイズ|サイズ
@@ -1356,7 +1356,7 @@
 @ 旅館|りょかん
 - この {旅館[りょかん]} は 、 お風呂[ふろ] から 海[うみ] が 見[み]えます 。|You can see the sea from the bath at this inn.
 @ 港|みなと
-- 朝[あさ] 、 {港[みなと]} に 行[い]く と 、 新[あたら]しい 魚[さかな] が 買[か]える 。|If you go down to the harbour in the morning, you can buy fresh fish.
+- 朝[あさ] 、 {港[みなと]} に 行[い]く と 、 新[あたら]しい 魚[さかな] が 買[か]える 。|If you go down to the harbor in the morning, you can buy fresh fish.
 @ 道路|どうろ
 - 連休[れんきゅう] は どこ の {道路[どうろ]} も 混[こ]んで いる 。|The roads are busy everywhere over the long weekend.
 @ 通り|とおり
@@ -1405,9 +1405,9 @@
 @ 漫画|まんが
 - この {漫画[まんが]} 、 続[つづ]き が 気[き] に なって 眠[ねむ]れない 。|I can't sleep for wondering what happens next in this manga.
 @ アニメ|アニメ
-- 好[す]きな {アニメ} を 何度[なんど] も 見[み]て 、 日本語[にほんご] を 覚[おぼ]えました 。|I picked up Japanese by watching my favourite anime over and over.
+- 好[す]きな {アニメ} を 何度[なんど] も 見[み]て 、 日本語[にほんご] を 覚[おぼ]えました 。|I picked up Japanese by watching my favorite anime over and over.
 @ 番組|ばんぐみ
-- 夜[よる] 九時[くじ] から おもしろい {番組[ばんぐみ]} が ある よ 。|There's a good programme on at nine tonight.
+- 夜[よる] 九時[くじ] から おもしろい {番組[ばんぐみ]} が ある よ 。|There's a good program on at nine tonight.
 @ コンサート|コンサート
 - {コンサート} の チケット が 取[と]れた から 、 一緒[いっしょ] に 行[い]かない ？|I've managed to get tickets for a concert. Do you want to come?
 @ 展覧会|てんらんかい
@@ -1663,7 +1663,7 @@
 - へえ 、 {それで} 、 どう なった の ？|Really? So what happened next?
 ! It explains how something came about. Before a request or a suggestion, use だから or じゃあ instead.
 @ ところで|ところで
-- {ところで} 、 お母[かあ]さん は お元気[げんき] です か 。|By the way, how's your mum?
+- {ところで} 、 お母[かあ]さん は お元気[げんき] です か 。|By the way, how's your mom?
 @ または|または
 - 黒[くろ] {または} 青[あお] の ペン で 書[か]いて ください 。|Please write in black or blue pen.
 @ それとも|それとも
