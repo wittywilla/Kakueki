@@ -208,7 +208,7 @@ export const DAILY_WORDS = {
   "みる": "to try doing",
   "燃えない": "doesn't burn (from 燃える)",
   "台風で": "because of a typhoon",
-  "八時半": "half past eight",
+  "八時半": "eight thirty", "ボトル": "bottle",
   "市": "city",
   "取り": "taking, picking up (from 取る)",
   "プラスチック": "plastic",

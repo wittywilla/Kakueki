@@ -19,7 +19,8 @@ export function pickPsa(form, place, { list = PSAS, seen = {}, now = Date.now(),
   const when = x => Math.max(seen[x.id]?.shown || 0, seen[x.id]?.opened || 0);
   return mix(list.filter(x => (!form || form === 'any' || x.form === form) && (!place || x.where.includes(place)) && now - when(x) > 864e5)).sort((a, b) => when(a) - when(b))[0] || null;
 }
-// Topics a child's account can hide, and what parental controls call them (TOPICS in locks.js there). OPEN topics are for everyone. A new topic goes in one of the two.
+// Topics a child's account can hide, and what parental controls call them (TOPICS in locks.js there). OPEN topics are for everyone. A new topic goes in one of the two. One thing can have several topics, and then every one of them has to be allowed.
 export const CARE = { smoking: 'smoking-alcohol', drinking: 'smoking-alcohol', both: 'smoking-alcohol' }, OPEN = ['litter'];
 // The same answer as topicShown() in parental.js. While nobody knows yet whether controls are on, topics with care stay hidden. A quest with no topic is always shown.
-export const mayShow = (x, controls) => !x.topic || OPEN.includes(x.topic) || (!!CARE[x.topic] && !!controls && (!controls.on || !!controls.topics?.includes(CARE[x.topic])));
+export const topicsOf = x => [x.topic].flat().filter(Boolean);
+export const mayShow = (x, controls) => topicsOf(x).every(t => OPEN.includes(t) || (!!CARE[t] && !!controls && (!controls.on || !!controls.topics?.includes(CARE[t]))));

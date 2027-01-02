@@ -27,3 +27,9 @@ test('only a real change makes a sound, and a script\'s own sound takes its plac
 for (const [f, m] of episodes) test(`${f}: most scenes have something to hear`, () => {
   const scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || [])], heard = scenes.filter((x, i) => noiseAt(scenes, i, x.steps.length) !== 'none' || x.steps.some(t => t.t === 'sound')); assert.ok(heard.length >= scenes.length * .75, `${heard.length} of ${scenes.length}`);
 });
+test('each kind of sound has one level, in one place, and it reaches everything of that kind', async () => {
+  globalThis.Audio ??= class {}; globalThis.window ??= globalThis; globalThis.addEventListener ??= () => {}; globalThis.localStorage ??= { getItem: () => null, setItem() {} }; globalThis.document ??= { addEventListener() {}, createElement: () => ({}) };
+  const { LEVELS, footstep, reaction, rustle } = await import('../client/anime-sound.js'), { louder } = await import('../client/sound.js'), was = { ...LEVELS };
+  try { Object.assign(LEVELS, { footsteps: 3, reactions: 4, handling: 5, backgrounds: 6 }); assert.equal(footstep('haru', { bg: 'room' }).more, 3); assert.equal(reaction('happy', 'haru').more, 4); assert.equal(rustle({}, { hold: ['stampbook', 'r'] }).more, 5); assert.equal(rustle({}, {}), null); } finally { Object.assign(LEVELS, was); }
+  assert.equal(louder(0), 1); assert.ok(Math.abs(louder(6) - 2) < .01); const js = (await import('node:fs')).readFileSync(new URL('../client/anime.js', import.meta.url), 'utf8'); assert.match(js, /ambience\(n === 'none' \? null : n, LEVELS\.backgrounds\)/);
+});

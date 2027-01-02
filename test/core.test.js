@@ -60,7 +60,7 @@ test('server end to end', async t => {
   assert.deepEqual((await call('POST', '/api/tap', { day: at(0) })).body, w0, 'tapping twice pays once'); assert.equal((await call('POST', '/api/tap', { day: at(-9) })).status, 400);
   for (let i = 1; i <= 6; i++) db.prepare('INSERT INTO wallet VALUES(1,?,10,0)').run('tap:' + at(-i * 20)); // long gaps between visits
   db.prepare("DELETE FROM wallet WHERE key=?").run('tap:' + at(0)); const w7 = (await call('POST', '/api/tap', { day: at(0) })).body; assert.equal(w7.taps.length, 7); assert.ok(w7.owned.includes('scarf'), 'gaps never cost a streak gift');
-  assert.equal((await call('POST', '/api/buy', { id: 'kabuto' })).status, 400); assert.equal((await call('POST', '/api/buy', { id: 'scarf' })).body.settings.hat, 'scarf');
+  assert.equal((await call('POST', '/api/buy', { id: 'story' })).status, 404); await call('POST', '/api/settings', { design: 'story' }); assert.notEqual((await call('GET', '/api/state')).body.settings.design, 'story', 'the story card can never be somebody\'s own'); assert.equal((await call('POST', '/api/buy', { id: 'kabuto' })).status, 400); assert.equal((await call('POST', '/api/buy', { id: 'scarf' })).body.settings.hat, 'scarf');
   const many = Array.from({ length: 20 }, (_, i) => ({ id: 'g' + i, item: content.items[i].id, skill: 'recognise', rating: 3, ts: Date.now() })); const g1 = (await call('POST', '/api/reviews', { reviews: many, day: at(0), zone: 0 })).body.wallet; assert.deepEqual(g1.goals, [at(0)]);
   assert.equal((await fetch(base + '/..%2fserver%2findex.js')).status, 404); assert.equal((await fetch(base + '/%2e%2e/package.json')).status, 404);
   // A gap in a list is skipped, and a name every object has isn't taken for one of ours.

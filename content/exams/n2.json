@@ -195,7 +195,7 @@
         "まで"
       ],
       "answer": 2,
-      "explain": "引っ越し先は、周りの環境 まで 調べた うえで 決める べきだ。 \"Don't decide where to move until you've even checked out the neighbourhood.\" うえで follows the た-form 調べた, so it's on the star."
+      "explain": "引っ越し先は、周りの環境 まで 調べた うえで 決める べきだ。 \"Don't decide where to move until you've even checked out the neighborhood.\" うえで follows the た-form 調べた, so it's on the star."
     },
     {
       "id": "n2-l-15",
@@ -219,13 +219,13 @@
       "stem": "この文書の用件は何か。",
       "passage": "お客様各位\n\n平素より当店をご利用いただき、誠にありがとうございます。\nさて、先日ご注文いただきました木製の本棚ですが、材料の入荷が遅れており、お届けが当初の予定より十日ほど遅くなる見込みです。ご迷惑をおかけしますことを、深くおわび申し上げます。\nなお、お待ちいただくことが難しい場合は、ご注文の取り消しも承りますので、お手数ですが今月末までにご連絡ください。\n\n木の家具　やまね工房",
       "options": [
-        "商品の値段を上げることを知らせること",
+        "商品の値段をやむを得ず上げることを知らせること",
         "注文された商品が届くのが遅れるとわびること",
-        "商品の注文を取り消すように頼むこと",
+        "商品の注文を取り消してもらうように頼むこと",
         "新しい商品の注文を勧めること"
       ],
       "answer": 1,
-      "explain": "The shop's saying sorry because the bookshelf will be about ten days late. Cancelling is only there for people who can't wait, so it isn't what the letter's about."
+      "explain": "The shop's saying sorry because the bookshelf will be about ten days late. Canceling is only there for people who can't wait, so it isn't what the letter's about."
     },
     {
       "id": "n2-r-02",
@@ -300,7 +300,7 @@
         "②"
       ],
       "answer": 3,
-      "explain": "Li has classes on weekdays, so ① is out, and ③ needs library experience. For ④ you have to go to the training on 7 June, and Li's busy that day. That leaves ②."
+      "explain": "Li has classes on weekdays, so ① is out, and ③ needs library experience. For ④ you have to go to the training on June 7, and Li's busy that day. That leaves ②."
     },
     {
       "id": "n2-r-07",
@@ -315,7 +315,7 @@
         "五月二十日までに、電話で面接の日時を決める。"
       ],
       "answer": 0,
-      "explain": "必着 means it has to arrive by that day, so posting it on 20 May is too late. You can't hand it in at the counter, and the library will ring you later about the interview."
+      "explain": "必着 means it has to arrive by that day, so mailing it on May 20 is too late. You can't hand it in at the counter, and the library will call you later about the interview."
     },
     {
       "id": "n2-h-01",
@@ -423,17 +423,17 @@
         "インターネットで注文する"
       ],
       "answer": 2,
-      "explain": "The customer needs it today and the shop by the station has one left, so that's where they go. Ordering one would take three days, and they don't want a different colour."
+      "explain": "The customer needs it today and the shop by the station has one left, so that's where they go. Ordering one would take three days, and they don't want a different color."
     },
     {
       "id": "n2-h-03",
       "section": "listening",
       "type": "point",
-      "stem": "この人が会社を辞めずに続けている、いちばんの理由は何ですか。",
+      "stem": "会社を続けている人が辞めない、いちばんの理由は何ですか。",
       "script": [
         {
           "voice": "N",
-          "text": "友だち二人が話しています。この人が会社を辞めずに続けている、いちばんの理由は何ですか。"
+          "text": "友だち二人が話しています。会社を続けている人が辞めない、いちばんの理由は何ですか。"
         },
         {
           "voice": "A",
@@ -441,33 +441,37 @@
         },
         {
           "voice": "B",
-          "text": "うん。給料は少し上がったけど、残りたいと思うほどじゃないし、仕事も相変わらず難しいよ。"
+          "text": "うん。仕事は相変わらず難しいし、残業も減らないんだけどね。でも、困っていると、必ずだれかが声をかけてくれるんだよ。そういう職場って、なかなかないと思ってさ。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、家族に止められたとか。"
+          "text": "それは大事だね。まあ、給料も上がったんでしょう？"
         },
         {
           "voice": "B",
-          "text": "いや、家族は好きにしなさいって。結局ね、今のチームの人たちなんだよ。困っていると、だれかが必ず声をかけてくれる。そういう職場って、なかなかないと思って。"
+          "text": "それも、うれしくないことはないけどね。あのくらいの額なら、ほかの会社に移っても、もらえると思うよ。"
         },
         {
           "voice": "A",
-          "text": "それは大事だね。"
+          "text": "ご家族は何て言っているの？"
+        },
+        {
+          "voice": "B",
+          "text": "好きにしなさい、だって。"
         },
         {
           "voice": "N",
-          "text": "この人が会社を辞めずに続けている、いちばんの理由は何ですか。"
+          "text": "会社を続けている人が辞めない、いちばんの理由は何ですか。"
         }
       ],
       "options": [
         "給料が上がったから",
-        "仕事に慣れてきたから",
-        "家族に反対されたから",
-        "一緒に働く人がいいから"
+        "仕事が楽になってきたから",
+        "家族に続けてほしいと言われたから",
+        "困ったときに助け合える職場だから"
       ],
       "answer": 3,
-      "explain": "When it comes down to it, they stay because of the people they work with. They did get a small pay rise, but they say it isn't enough to keep them there."
+      "explain": "They don't think they'd easily find another workplace where somebody always steps in when you're stuck. They're happy enough about the raise, but they say another company would pay the same, so it isn't what keeps them there."
     },
     {
       "id": "n2-h-04",
@@ -481,7 +485,7 @@
         },
         {
           "voice": "A",
-          "text": "眠れないと悩む人の多くは、早く布団に入ろうとします。でも、眠くないのに布団に入っていると、かえって眠れなくなることがあるんです。軽い運動も体にいいのですが、寝る直前は避けてください。昼寝は、二十分くらいなら問題ありません。では、何がいちばん大切かというと、起きる時間です。休みの日も含めて、毎朝同じ時間に起きる。そうすると、夜、自然に眠くなる時間も決まってきます。"
+          "text": "眠れないと悩む人の多くは、早く布団に入ろうとします。でも、眠くないのに布団に入っていると、かえって眠れなくなることがあるんです。ですから、寝る時間はあまり気にしなくてかまいません。その代わり、休みの日も含めて、毎朝同じ時間に起きる。これさえ守れば、夜、自然に眠くなる時間も決まってきますから、ほかのことは少々できなくてもいいんです。軽い運動も体にいいのですが、寝る直前は避けてください。昼寝は、二十分くらいなら問題ありません。"
         },
         {
           "voice": "N",
@@ -490,22 +494,22 @@
       ],
       "options": [
         "毎朝同じ時間に起きること",
-        "寝る前に運動すること",
+        "寝る前に軽い運動をすること",
         "昼寝をしないこと",
         "早く布団に入ること"
       ],
       "answer": 0,
-      "explain": "The expert says the big thing is getting up at the same time every day. A lot of people try going to bed early, but the expert says that can make it even harder to sleep."
+      "explain": "これさえ守れば tells you: as long as you get up at the same time every day, the rest doesn't matter so much. A lot of people try going to bed early, but the expert says that can make it even harder to sleep."
     },
     {
       "id": "n2-h-05",
       "section": "listening",
       "type": "point",
-      "stem": "この人は、祭りの何が残念だったと言っていますか。",
+      "stem": "祭りに行った人は、何が残念だったと言っていますか。",
       "script": [
         {
           "voice": "N",
-          "text": "二人が話しています。この人は、祭りの何が残念だったと言っていますか。"
+          "text": "二人が話しています。祭りに行った人は、何が残念だったと言っていますか。"
         },
         {
           "voice": "A",
@@ -533,11 +537,11 @@
         },
         {
           "voice": "N",
-          "text": "この人は、祭りの何が残念だったと言っていますか。"
+          "text": "祭りに行った人は、何が残念だったと言っていますか。"
         }
       ],
       "options": [
-        "雨が降ったこと",
+        "雨で始まるのが遅れたこと",
         "花火が見られなかったこと",
         "人が多すぎたこと",
         "食べ物が高かったこと"
@@ -603,7 +607,7 @@
         "では、お席までご案内します。"
       ],
       "answer": 1,
-      "explain": "席を外しております means they're away from their desk, so you say you'll ring back. The other two replies think 席 is a seat for a guest."
+      "explain": "席を外しております means they're away from their desk, so you say you'll call back. The other two replies think 席 is a seat for a guest."
     }
   ]
 }

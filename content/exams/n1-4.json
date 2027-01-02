@@ -41,7 +41,7 @@
         "たくみ"
       ],
       "answer": 3,
-      "explain": "巧み is たくみ, skilful. はげみ is 励み, something that spurs you on. The same kanji is こう in 巧妙."
+      "explain": "巧み is たくみ, skillful. はげみ is 励み, something that spurs you on. The same kanji is こう in 巧妙."
     },
     {
       "id": "n1d-l-04",
@@ -69,7 +69,7 @@
         "ただした"
       ],
       "answer": 1,
-      "explain": "諭す is さとす, to talk someone round gently so they see what they did wrong. ただす is 正す, to put something right, and こらす is 懲らす, to punish."
+      "explain": "諭す is さとす, to reason gently with someone so they see what they did wrong. ただす is 正す, to put something right, and こらす is 懲らす, to punish."
     },
     {
       "id": "n1d-l-06",
@@ -159,29 +159,29 @@
       "id": "n1d-l-12",
       "section": "language",
       "type": "context",
-      "stem": "この製品が売れているのは、利用者の（　）を的確にとらえているからだ。",
+      "stem": "この問題について、会社は従来の（　）を崩していない。",
       "options": [
-        "ニーズ",
-        "ストック",
-        "フォーム",
-        "ノルマ"
+        "スタンス",
+        "ニュアンス",
+        "ノルマ",
+        "シェア"
       ],
       "answer": 0,
-      "explain": "ニーズをとらえる means to work out what people need. ノルマ is a target you're told to meet at work, so it isn't something customers have."
+      "explain": "スタンス is the position you take on an issue, and スタンスを崩さない means you stick to it. ニュアンス is a shade of meaning, and ノルマ is a target you're told to meet at work."
     },
     {
       "id": "n1d-l-13",
       "section": "language",
       "type": "paraphrase",
-      "stem": "二人の実力には、<u>歴然とした</u>差がある。",
+      "stem": "決勝に残った二人の実力は、<u>伯仲している</u>。",
       "options": [
-        "意外な",
-        "はっきりした",
-        "埋められない",
-        "わずかな"
+        "年々伸びている",
+        "ほとんど差がない",
+        "高く評価されている",
+        "実際より低く見られている"
       ],
       "answer": 1,
-      "explain": "歴然 means so clear that nobody could doubt it. It doesn't say the gap can't be closed, so 埋められない goes too far."
+      "explain": "伯仲する means two sides are so evenly matched that you can't say who's better. They may well be highly rated too, but the word only compares them with each other."
     },
     {
       "id": "n1d-l-14",
@@ -201,15 +201,15 @@
       "id": "n1d-l-15",
       "section": "language",
       "type": "paraphrase",
-      "stem": "お名前は、<u>かねがね</u>伺っておりました。",
+      "stem": "彼の言い分にも、<u>一理ある</u>。",
       "options": [
-        "偶然",
-        "先ほど",
-        "以前から",
-        "直接"
+        "誤解がある",
+        "別の狙いがある",
+        "もっともなところがある",
+        "前例がある"
       ],
       "answer": 2,
-      "explain": "かねがね means \"for some time now\", and you say this when you meet someone you've heard a lot about. It's quite formal."
+      "explain": "一理ある means there's some truth in it. You don't have to agree with everything, only that the person has a point."
     },
     {
       "id": "n1d-l-16",
@@ -229,15 +229,15 @@
       "id": "n1d-l-17",
       "section": "language",
       "type": "paraphrase",
-      "stem": "体調を崩し、<u>やむなく</u>参加を見送った。",
+      "stem": "忙しさに<u>かまけて</u>、礼状を出しそびれてしまった。",
       "options": [
-        "仕方なく",
-        "何も言わずに",
-        "深く考えずに",
-        "自ら進んで"
+        "気を取られて",
+        "備えて",
+        "慣れて",
+        "同情して"
       ],
       "answer": 0,
-      "explain": "やむなく means you didn't want to but had no choice. 自ら進んで is the opposite: you do it because you want to."
+      "explain": "〜にかまけて means you're so caught up in one thing that you neglect another. It's often used when you admit you've let something slide."
     },
     {
       "id": "n1d-l-18",
@@ -251,7 +251,7 @@
         "めったに褒めない"
       ],
       "answer": 2,
-      "explain": "とやかく言う means to find fault or poke your nose in. So she lets people get on with it. It isn't that she's sparing with praise."
+      "explain": "とやかく言う means to find fault or poke your nose in. So she lets people get on with it. It isn't that she's stingy with praise."
     },
     {
       "id": "n1d-l-19",
@@ -439,29 +439,29 @@
       "id": "n1d-l-32",
       "section": "language",
       "type": "grammar",
-      "stem": "卒業生の皆さんの、これからのご活躍を願って（　）。",
+      "stem": "彼は、今季（　）現役を退くと発表した。",
       "options": [
-        "しのびません",
-        "はばかりません",
-        "すみません",
-        "やみません"
+        "を皮切りに",
+        "をよそに",
+        "をものともせず",
+        "を限りに"
       ],
       "answer": 3,
-      "explain": "〜てやまない means a feeling never stops, and it goes with verbs like 願う and 祈る. はばからない means to do something openly, whatever people think, as in 公言してはばからない."
+      "explain": "〜を限りに means this is the last time, after which something ends for good. を皮切りに is the other end of things: it's for the first in a series."
     },
     {
       "id": "n1d-l-33",
       "section": "language",
       "type": "composition",
-      "stem": "彼女の演奏は、 ＿＿ ＿＿ ★ ＿＿ ものだった。",
+      "stem": "部品の不具合が相次ぎ、同社は ＿＿ ＿＿ ★ ＿＿ に至った。",
       "options": [
-        "聞く者の",
-        "揺さぶらずには",
-        "おかない",
-        "心を"
+        "発売延期を",
+        "余儀なく",
+        "される",
+        "新製品の"
       ],
       "answer": 1,
-      "explain": "彼女の演奏は、 聞く者の 心を 揺さぶらずには おかない ものだった。 \"Her playing couldn't fail to move everyone who heard it.\" 〜ずにはおかない means it's bound to have that effect, so 揺さぶらずには comes right before おかない and is on the star."
+      "explain": "部品の不具合が相次ぎ、同社は 新製品の 発売延期を 余儀なく される に至った。 \"After one faulty part after another, the company was finally forced to postpone its new product.\" 〜を余儀なくされる means to be forced into something, so 余儀なく comes right before される and is on the star."
     },
     {
       "id": "n1d-l-34",
@@ -481,15 +481,15 @@
       "id": "n1d-l-35",
       "section": "language",
       "type": "composition",
-      "stem": "どれほど ＿＿ ＿＿ ★ ＿＿ 意味がない。",
+      "stem": "どれほど ＿＿ ★ ＿＿ ＿＿ 意味がない。",
       "options": [
         "実行に",
         "計画も",
         "移さなければ",
         "立派な"
       ],
-      "answer": 0,
-      "explain": "どれほど 立派な 計画も 実行に 移さなければ 意味がない。 \"However splendid a plan is, it's worthless unless you act on it.\" 実行に移す means to put into practice, so 実行に comes right before 移さなければ and is on the star."
+      "answer": 1,
+      "explain": "どれほど 立派な 計画も 実行に 移さなければ 意味がない。 \"However splendid a plan is, it's worthless unless you act on it.\" 立派な describes 計画, and 実行に移す means to put into practice. So 計画も is on the star."
     },
     {
       "id": "n1d-l-36",
@@ -578,7 +578,7 @@
         "写真を公開しないでほしいと、希望することができる。"
       ],
       "answer": 3,
-      "explain": "If you don't want your photo shown, they'll only keep it on record. Photos come back within two months unless you ask to donate them, so it's the other way round."
+      "explain": "If you don't want your photo shown, they'll only keep it on record. Photos come back within two months unless you ask to donate them, so it's the other way around."
     },
     {
       "id": "n1d-r-02",
@@ -608,7 +608,7 @@
         "設備を本当に必要とする人だけが、使えるようにすべきだ。"
       ],
       "answer": 1,
-      "explain": "Anyone can hurt their foot, and everyone gets older. The writer doubts there's any such thing as \"only some people\", so they wouldn't want to limit who uses the lift."
+      "explain": "Anyone can hurt their foot, and everyone gets older. The writer doubts there's any such thing as \"only some people\", so they wouldn't want to limit who uses the elevator."
     },
     {
       "id": "n1d-r-04",
@@ -674,46 +674,46 @@
       "id": "n1d-r-08",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「その考えは覆された」とあるが、筆者は何を知ったのか。",
-      "passage": "「能面のような顔」という言い方がある。感情の読み取れない、無表情な顔のことだ。私も長い間、能の面とはそういうものだと思っていた。\n\n面を作る職人の仕事場を訪ねたとき、その考えは覆された。職人は、若い女性の面を手に取り、わずかに上へ傾けてみせた。すると、口元がほころんだように見える。今度は少しうつむかせる。たちまち、悲しみの影が差した。面そのものは、何一つ変わっていない。変わったのは、光の当たり方と、見る私の心のほうである。\n\n「笑った顔を彫るのは、実はそう難しくないんです」と職人は言う。「でも、笑顔を彫り込んでしまうと、その面は笑うことしかできなくなる。だから、どの表情にもなりきらない、一歩手前で止める。そこが一番難しい」。無表情に見えたものは、表情がないのではなく、あらゆる表情を内に含んでいたのだ。\n\n私は中学校で国語を教えている。小説を扱うとき、登場人物の気持ちを、生徒がわかるまで丁寧に説明するのがよい授業だと信じてきた。しかし、説明し尽くされた物語の中で、生徒は何を想像すればよいのだろう。職人の言葉は、私の授業にも向けられているように思えた。次の授業で、私は説明を一つ減らし、代わりに、教室が静かになるのを待ってみた。",
+      "stem": "比喩は「衣装」ではないとあるが、それはどういうことか。",
+      "passage": "議論を「戦い」にたとえることに、私たちは慣れきっている。相手の弱点を「突き」、自分の主張を「守り」、最後には「打ち負かす」。こうした言い方は、文章を飾るための表現だと思われがちだ。だが、比喩を取り除いて、同じことを語ろうとしてみればよい。多くの場合、語るべき内容そのものが、あらかた消えてしまうことに気づくはずである。比喩は、すでに出来上がった考えに着せる<u>衣装</u>ではない。むしろ、考えを立たせている骨組みなのだ。\n\n骨組みである以上、それは、何かを支えると同時に、何かを締め出す。議論を戦いと見なせば、勝敗は鮮やかに浮かび上がるが、双方が考えを改めて別の結論にたどり着くという可能性は、視野から外れてしまう。意見を変えた者は、学んだ者ではなく、敗れた者に見えるからである。病気を「闘う」相手と見なす語り方も、力を奮い起こす助けとなる一方で、回復しなかった人を、努力の足りなかった人のように見せかねない。\n\nそれでは、比喩を捨てて、ありのままに語ればよいのか。そうした提案は、<u>柱を抜いた家に住め</u>と言うのに等しい。私たちにできるのは、比喩から逃れることではなく、一つの比喩に住みつかないことである。議論を戦いとしてだけでなく、共同で地図を描く作業としても語ってみる。すると、食い違いは、攻撃ではなく、まだ描かれていない土地のしるしに見えてくる。どちらの比喩が正しいかではない。二つの間を行き来することによって初めて、それぞれが何を隠していたかが見えるのである。\n\nとはいえ、使い古された比喩ほど、比喩であることを忘れられている。時間を「節約」し、「無駄遣い」を悔やむとき、時間を金銭にたとえているという意識は、もうだれにもない。",
       "options": [
-        "能の面の表情は、長く使ううちに変わっていくこと",
-        "能の面には、笑った顔と悲しい顔の二種類があること",
-        "能の面は、表情がないものほど価値が高いこと",
-        "能の面は、傾け方によってさまざまな表情に見えること"
+        "比喩は、使う人の個性を表すものではないということ",
+        "比喩は、時代とともに移り変わるものではないということ",
+        "比喩は、難しい内容にだけ用いるものではないということ",
+        "比喩は、考えに後から添える飾りではないということ"
       ],
       "answer": 3,
-      "explain": "The same mask seemed to smile when it was tilted up and to look sad when it was tilted down. The mask itself never changed, so there aren't two kinds, and it hadn't altered with age."
+      "explain": "Clothes go on over something that's already there. The writer says a metaphor holds the thought up in the first place: take it away, and most of what you wanted to say goes with it."
     },
     {
       "id": "n1d-r-09",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "職人は、何が一番難しいと言っているか。",
-      "passage": "「能面のような顔」という言い方がある。感情の読み取れない、無表情な顔のことだ。私も長い間、能の面とはそういうものだと思っていた。\n\n面を作る職人の仕事場を訪ねたとき、その考えは覆された。職人は、若い女性の面を手に取り、わずかに上へ傾けてみせた。すると、口元がほころんだように見える。今度は少しうつむかせる。たちまち、悲しみの影が差した。面そのものは、何一つ変わっていない。変わったのは、光の当たり方と、見る私の心のほうである。\n\n「笑った顔を彫るのは、実はそう難しくないんです」と職人は言う。「でも、笑顔を彫り込んでしまうと、その面は笑うことしかできなくなる。だから、どの表情にもなりきらない、一歩手前で止める。そこが一番難しい」。無表情に見えたものは、表情がないのではなく、あらゆる表情を内に含んでいたのだ。\n\n私は中学校で国語を教えている。小説を扱うとき、登場人物の気持ちを、生徒がわかるまで丁寧に説明するのがよい授業だと信じてきた。しかし、説明し尽くされた物語の中で、生徒は何を想像すればよいのだろう。職人の言葉は、私の授業にも向けられているように思えた。次の授業で、私は説明を一つ減らし、代わりに、教室が静かになるのを待ってみた。",
+      "stem": "「柱を抜いた家に住め」という表現で、筆者は何を言おうとしているか。",
+      "passage": "議論を「戦い」にたとえることに、私たちは慣れきっている。相手の弱点を「突き」、自分の主張を「守り」、最後には「打ち負かす」。こうした言い方は、文章を飾るための表現だと思われがちだ。だが、比喩を取り除いて、同じことを語ろうとしてみればよい。多くの場合、語るべき内容そのものが、あらかた消えてしまうことに気づくはずである。比喩は、すでに出来上がった考えに着せる<u>衣装</u>ではない。むしろ、考えを立たせている骨組みなのだ。\n\n骨組みである以上、それは、何かを支えると同時に、何かを締め出す。議論を戦いと見なせば、勝敗は鮮やかに浮かび上がるが、双方が考えを改めて別の結論にたどり着くという可能性は、視野から外れてしまう。意見を変えた者は、学んだ者ではなく、敗れた者に見えるからである。病気を「闘う」相手と見なす語り方も、力を奮い起こす助けとなる一方で、回復しなかった人を、努力の足りなかった人のように見せかねない。\n\nそれでは、比喩を捨てて、ありのままに語ればよいのか。そうした提案は、<u>柱を抜いた家に住め</u>と言うのに等しい。私たちにできるのは、比喩から逃れることではなく、一つの比喩に住みつかないことである。議論を戦いとしてだけでなく、共同で地図を描く作業としても語ってみる。すると、食い違いは、攻撃ではなく、まだ描かれていない土地のしるしに見えてくる。どちらの比喩が正しいかではない。二つの間を行き来することによって初めて、それぞれが何を隠していたかが見えるのである。\n\nとはいえ、使い古された比喩ほど、比喩であることを忘れられている。時間を「節約」し、「無駄遣い」を悔やむとき、時間を金銭にたとえているという意識は、もうだれにもない。",
       "options": [
-        "一つの表情に決まってしまう手前で、彫るのをやめること",
-        "見る人が何の感情も感じないように、表情を消すこと",
-        "だれの目にも笑っているとわかるように、口元を彫ること",
-        "どこから光が当たっても、同じ顔に見えるように彫ること"
+        "比喩なしで考えを語れというのは、無理な要求だということ",
+        "一つの比喩だけに頼り続けるのは、危険だということ",
+        "比喩を使わずに語ると、冷たい印象を与えるということ",
+        "中身のない比喩をいくら並べても、説得力がないということ"
       ],
       "answer": 0,
-      "explain": "The hard part is stopping one step short, so that no single expression wins. The craftsperson says a smiling face isn't all that difficult."
+      "explain": "The opening paragraph calls metaphor the framework of a thought. So telling people to speak without any is like telling them to live in a house with no pillars. Relying on just one metaphor is a real worry for the writer, but it isn't what this phrase is about."
     },
     {
       "id": "n1d-r-10",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "筆者が、次の授業で説明を減らしたのはなぜか。",
-      "passage": "「能面のような顔」という言い方がある。感情の読み取れない、無表情な顔のことだ。私も長い間、能の面とはそういうものだと思っていた。\n\n面を作る職人の仕事場を訪ねたとき、その考えは覆された。職人は、若い女性の面を手に取り、わずかに上へ傾けてみせた。すると、口元がほころんだように見える。今度は少しうつむかせる。たちまち、悲しみの影が差した。面そのものは、何一つ変わっていない。変わったのは、光の当たり方と、見る私の心のほうである。\n\n「笑った顔を彫るのは、実はそう難しくないんです」と職人は言う。「でも、笑顔を彫り込んでしまうと、その面は笑うことしかできなくなる。だから、どの表情にもなりきらない、一歩手前で止める。そこが一番難しい」。無表情に見えたものは、表情がないのではなく、あらゆる表情を内に含んでいたのだ。\n\n私は中学校で国語を教えている。小説を扱うとき、登場人物の気持ちを、生徒がわかるまで丁寧に説明するのがよい授業だと信じてきた。しかし、説明し尽くされた物語の中で、生徒は何を想像すればよいのだろう。職人の言葉は、私の授業にも向けられているように思えた。次の授業で、私は説明を一つ減らし、代わりに、教室が静かになるのを待ってみた。",
+      "stem": "比喩について、筆者の主張に最も近いものはどれか。",
+      "passage": "議論を「戦い」にたとえることに、私たちは慣れきっている。相手の弱点を「突き」、自分の主張を「守り」、最後には「打ち負かす」。こうした言い方は、文章を飾るための表現だと思われがちだ。だが、比喩を取り除いて、同じことを語ろうとしてみればよい。多くの場合、語るべき内容そのものが、あらかた消えてしまうことに気づくはずである。比喩は、すでに出来上がった考えに着せる<u>衣装</u>ではない。むしろ、考えを立たせている骨組みなのだ。\n\n骨組みである以上、それは、何かを支えると同時に、何かを締め出す。議論を戦いと見なせば、勝敗は鮮やかに浮かび上がるが、双方が考えを改めて別の結論にたどり着くという可能性は、視野から外れてしまう。意見を変えた者は、学んだ者ではなく、敗れた者に見えるからである。病気を「闘う」相手と見なす語り方も、力を奮い起こす助けとなる一方で、回復しなかった人を、努力の足りなかった人のように見せかねない。\n\nそれでは、比喩を捨てて、ありのままに語ればよいのか。そうした提案は、<u>柱を抜いた家に住め</u>と言うのに等しい。私たちにできるのは、比喩から逃れることではなく、一つの比喩に住みつかないことである。議論を戦いとしてだけでなく、共同で地図を描く作業としても語ってみる。すると、食い違いは、攻撃ではなく、まだ描かれていない土地のしるしに見えてくる。どちらの比喩が正しいかではない。二つの間を行き来することによって初めて、それぞれが何を隠していたかが見えるのである。\n\nとはいえ、使い古された比喩ほど、比喩であることを忘れられている。時間を「節約」し、「無駄遣い」を悔やむとき、時間を金銭にたとえているという意識は、もうだれにもない。",
       "options": [
-        "生徒の多くが、すでに内容を理解していたから",
-        "生徒が自分で想像する余地を、残したかったから",
-        "丁寧な説明をしても、生徒が聞いていなかったから",
-        "説明が多すぎて、授業の時間が足りなかったから"
+        "人を傷つける恐れのある比喩は、使わないようにすべきだ。",
+        "複数の比喩を使い、それぞれが隠しているものに気づくべきだ。",
+        "議論は、戦いではなく、共同の作業にたとえるのが正しい。",
+        "できるだけ比喩に頼らず、物事をありのままに述べるようにすべきだ。"
       ],
       "answer": 1,
-      "explain": "If a smile's carved in, the mask can only smile, and if everything's explained, the pupils have nothing left to imagine. Nothing in the text says time was short or that nobody was listening."
+      "explain": "The writer says you can't escape metaphors, but you can avoid settling into one. It isn't a matter of which is right, so swapping \"a fight\" for \"a shared task\" and stopping there would miss the point."
     },
     {
       "id": "n1d-r-11",
@@ -728,7 +728,7 @@
         "すぐにお返しをしたことが、関係を断つように感じられたから"
       ],
       "answer": 3,
-      "explain": "Paying back at once was like settling a bill: \"now we're even\". The text never says the sweets were too dear. In this town nobody returns a favour straight away, so it was too quick, not too slow."
+      "explain": "Paying back at once was like settling a bill: \"now we're even\". The text never says the candy was too expensive. In this town nobody returns a favor right away, so it was too quick, not too slow."
     },
     {
       "id": "n1d-r-12",
@@ -758,59 +758,59 @@
         "人をつなぐが、重荷にもなるので、別の支え合いの仕組みも要る。"
       ],
       "answer": 3,
-      "explain": "The writer likes how favours keep people in touch, but also says that owing someone can weigh on you, and taxes free people from that. They say neither one is enough by itself."
+      "explain": "The writer likes how favors keep people in touch, but also says that owing someone can weigh on you, and taxes free people from that. They say neither one is enough by itself."
     },
     {
       "id": "n1d-r-14",
       "section": "reading",
       "type": "long-passage",
-      "stem": "「私は言葉を失った」とあるが、それはなぜか。",
-      "passage": "妹と昔話をしていて、口論になったことがある。子どものころ、家族で海へ行った日、迷子になったのはどちらだったか。私は、自分だと信じて疑わなかった。人ごみの中で見上げた大人たちの背中も、スピーカーから流れる自分の名前も、ありありと思い出せる。ところが妹は、迷子になったのは自分だと言う。やはり、背中の群れと、スピーカーの声を覚えているのだ。\n\n母に確かめると、あっさりと決着がついた。迷子になったのは妹で、私は母の手を握って、泣きながら捜し回っていたのだという。私は言葉を失った。では、あの鮮やかな光景は、いったい何なのか。\n\n心理学によれば、記憶とは、録画した映像を再生するようなものではないらしい。思い出すたびに、断片を集めて組み立て直す。その際、後から聞いた話や、想像したことまで、部品として紛れ込む。妹の話を繰り返し聞くうちに、幼い私は、それを自分の目で見た光景として組み立ててしまったのだろう。厄介なのは、鮮やかであることが、正しいことの証拠にはならない点である。\n\nこのことは、考えようによっては、ひどく心細い。自分の過去さえ、自分では保証できないのだから。「確かにこの目で見た」という証言が、善意の人の口から出た誤りであることもある。だからこそ、私たちは日記をつけ、写真を残し、互いに尋ね合う。記憶を疑うことは、相手を疑うことではない。自分を含めただれもが、組み立て直しながら生きていると認めることなのだ。\n\nけれども、私はあの偽の記憶を、単なる誤りとして捨てる気にはなれない。なぜ、ほかの話ではなく、妹の迷子の話を、私は自分のものにしてしまったのか。捜し回ったあの日の怖さが、妹の怖さと、溶け合っていたからではないか。もしそうなら、あの記憶は、事実としては間違っていても、幼い私が妹をどれほど案じていたかを、正確に伝えていることになる。\n\n妹にそう話すと、「都合のいい解釈だね」と笑われた。そうかもしれない。ただ、この日の会話を、十年後の二人がどう覚えているか、今から楽しみにしている。",
+      "stem": "「そこでは、時間が流れない」とは、どういうことか。",
+      "passage": "かつて、忘れることには努力がいらなかった。人の記憶は薄れ、紙は朽ち、うわさは次のうわさに押しのけられる。覚えておくことのほうにこそ、石に刻み、書物に写し、語り継ぐという手間が必要だったのである。今日、この関係は逆転した。記録は、放っておけば残る。消すほうに、手間も費用も、時には裁判までもが必要になった。\n\nこの変化を、単なる便利さとして歓迎することはできない。忘却は、これまで、だれも意識しないまま、社会の中で一つの役目を果たしてきたからである。若いころの軽率な発言や小さな過ちは、時とともに人々の記憶から遠ざかり、当人は、いつしか別の人間として生き直すことができた。許すという行為でさえ、その多くは、固い決意の産物というより、忘却がならした地面の上に、かろうじて立っていたのではないか。すべてが検索できる世界は、二十年前の一言を、昨日の一言と同じ鮮明さで差し出す。<u>そこでは、時間が流れない</u>。\n\nただし、ここで、記録を消しさえすればよいと結論するのは早計である。記録が失われて最も困るのは、しばしば、過ちを犯した者ではなく、被害を受けた者のほうだからだ。公の地位にある者が自らの過去を消し去ろうとするとき、忘却は、生き直しのためではなく、責任を逃れるための道具になる。忘れることが救いとなるか不正となるかは、忘れられるのが、だれの、どのような行いであるかによって決まる。\n\n必要なのは、消すか残すかという二者択一から離れることである。人が長い年月の間に行ってきたのは、記録を消すことではなく、その重みを変えることだった。事実としては知っていても、もはやそれによって相手を判断しない。そうした扱い方を、私たちは機械に教えてこなかった。古い記録を、古いものとして示すこと。閲覧に理由を求めること。一定の時が過ぎれば、探しにくい場所へ移すこと。どれも、技術としては難しくない。欠けているのは、忘却を、故障ではなく機能として設計しようとする発想のほうである。\n\nもっとも、どれほど巧みに設計したところで、何を軽くし、何を重いままにしておくかを、だれかが決めるという事実は残る。歴史を振り返れば、忘却を命じる権限を手にした者が、真っ先に何を忘れさせようとしたかを示す例には、事欠かない。",
       "options": [
-        "自分の経験だと信じていたことが、そうではなかったから",
-        "母が、昔の出来事をほとんど忘れてしまっていたから",
-        "妹が、昔から嘘をついていたことがわかったから",
-        "自分が泣いていたことを、妹に知られてしまったから"
+        "過去の言動が、いつまでも現在のことのように扱われるということ",
+        "情報が多すぎて、必要な記録がどこにあるのか見つからないということ",
+        "人々が、新しい出来事に関心を示さなくなるということ",
+        "一度広まったうわさが、訂正されずに残り続けるということ"
       ],
       "answer": 0,
-      "explain": "The writer could picture every detail of being lost, and then it turned out it was their sister who'd been lost. The sister was telling the truth all along, and their mother remembered perfectly well."
+      "explain": "Something said twenty years ago comes up as sharp and clear as something said yesterday, so it never turns into the past. The writer isn't talking about false rumors: what's kept may well be true."
     },
     {
       "id": "n1d-r-15",
       "section": "reading",
       "type": "long-passage",
-      "stem": "記憶について、筆者が述べていることはどれか。",
-      "passage": "妹と昔話をしていて、口論になったことがある。子どものころ、家族で海へ行った日、迷子になったのはどちらだったか。私は、自分だと信じて疑わなかった。人ごみの中で見上げた大人たちの背中も、スピーカーから流れる自分の名前も、ありありと思い出せる。ところが妹は、迷子になったのは自分だと言う。やはり、背中の群れと、スピーカーの声を覚えているのだ。\n\n母に確かめると、あっさりと決着がついた。迷子になったのは妹で、私は母の手を握って、泣きながら捜し回っていたのだという。私は言葉を失った。では、あの鮮やかな光景は、いったい何なのか。\n\n心理学によれば、記憶とは、録画した映像を再生するようなものではないらしい。思い出すたびに、断片を集めて組み立て直す。その際、後から聞いた話や、想像したことまで、部品として紛れ込む。妹の話を繰り返し聞くうちに、幼い私は、それを自分の目で見た光景として組み立ててしまったのだろう。厄介なのは、鮮やかであることが、正しいことの証拠にはならない点である。\n\nこのことは、考えようによっては、ひどく心細い。自分の過去さえ、自分では保証できないのだから。「確かにこの目で見た」という証言が、善意の人の口から出た誤りであることもある。だからこそ、私たちは日記をつけ、写真を残し、互いに尋ね合う。記憶を疑うことは、相手を疑うことではない。自分を含めただれもが、組み立て直しながら生きていると認めることなのだ。\n\nけれども、私はあの偽の記憶を、単なる誤りとして捨てる気にはなれない。なぜ、ほかの話ではなく、妹の迷子の話を、私は自分のものにしてしまったのか。捜し回ったあの日の怖さが、妹の怖さと、溶け合っていたからではないか。もしそうなら、あの記憶は、事実としては間違っていても、幼い私が妹をどれほど案じていたかを、正確に伝えていることになる。\n\n妹にそう話すと、「都合のいい解釈だね」と笑われた。そうかもしれない。ただ、この日の会話を、十年後の二人がどう覚えているか、今から楽しみにしている。",
+      "stem": "記録を消すことについて、筆者はどう考えているか。",
+      "passage": "かつて、忘れることには努力がいらなかった。人の記憶は薄れ、紙は朽ち、うわさは次のうわさに押しのけられる。覚えておくことのほうにこそ、石に刻み、書物に写し、語り継ぐという手間が必要だったのである。今日、この関係は逆転した。記録は、放っておけば残る。消すほうに、手間も費用も、時には裁判までもが必要になった。\n\nこの変化を、単なる便利さとして歓迎することはできない。忘却は、これまで、だれも意識しないまま、社会の中で一つの役目を果たしてきたからである。若いころの軽率な発言や小さな過ちは、時とともに人々の記憶から遠ざかり、当人は、いつしか別の人間として生き直すことができた。許すという行為でさえ、その多くは、固い決意の産物というより、忘却がならした地面の上に、かろうじて立っていたのではないか。すべてが検索できる世界は、二十年前の一言を、昨日の一言と同じ鮮明さで差し出す。<u>そこでは、時間が流れない</u>。\n\nただし、ここで、記録を消しさえすればよいと結論するのは早計である。記録が失われて最も困るのは、しばしば、過ちを犯した者ではなく、被害を受けた者のほうだからだ。公の地位にある者が自らの過去を消し去ろうとするとき、忘却は、生き直しのためではなく、責任を逃れるための道具になる。忘れることが救いとなるか不正となるかは、忘れられるのが、だれの、どのような行いであるかによって決まる。\n\n必要なのは、消すか残すかという二者択一から離れることである。人が長い年月の間に行ってきたのは、記録を消すことではなく、その重みを変えることだった。事実としては知っていても、もはやそれによって相手を判断しない。そうした扱い方を、私たちは機械に教えてこなかった。古い記録を、古いものとして示すこと。閲覧に理由を求めること。一定の時が過ぎれば、探しにくい場所へ移すこと。どれも、技術としては難しくない。欠けているのは、忘却を、故障ではなく機能として設計しようとする発想のほうである。\n\nもっとも、どれほど巧みに設計したところで、何を軽くし、何を重いままにしておくかを、だれかが決めるという事実は残る。歴史を振り返れば、忘却を命じる権限を手にした者が、真っ先に何を忘れさせようとしたかを示す例には、事欠かない。",
       "options": [
-        "記憶を疑えば、人との信頼関係が損なわれてしまう。",
-        "何度も思い出すことによって、少しずつ正確になっていく。",
-        "はっきりと思い出せるからといって、正しいとは限らない。",
-        "人から聞いた話は、自分の記憶と混ざることはない。"
+        "被害を受けた者がそれを望む場合に限って、認めるべきだ。",
+        "手間と費用がかかりすぎるので、現実的ではない。",
+        "人を救うこともあれば、責任逃れに使われることもある。",
+        "公の地位にある者にこそ、広く認めるべき権利である。"
       ],
       "answer": 2,
-      "explain": "The writer says a vivid memory isn't proof that it happened. Each time we remember, we put the pieces together again, and things we've heard slip in. They also say that doubting a memory isn't the same as doubting a person."
+      "explain": "It lets someone with a small mistake behind them start again, but it also lets powerful people get rid of their past, and victims lose out. The writer says it depends on who did what, and sets no fixed rule about who may ask."
     },
     {
       "id": "n1d-r-16",
       "section": "reading",
       "type": "long-passage",
-      "stem": "筆者が「偽の記憶」を捨てる気になれないのはなぜか。",
-      "passage": "妹と昔話をしていて、口論になったことがある。子どものころ、家族で海へ行った日、迷子になったのはどちらだったか。私は、自分だと信じて疑わなかった。人ごみの中で見上げた大人たちの背中も、スピーカーから流れる自分の名前も、ありありと思い出せる。ところが妹は、迷子になったのは自分だと言う。やはり、背中の群れと、スピーカーの声を覚えているのだ。\n\n母に確かめると、あっさりと決着がついた。迷子になったのは妹で、私は母の手を握って、泣きながら捜し回っていたのだという。私は言葉を失った。では、あの鮮やかな光景は、いったい何なのか。\n\n心理学によれば、記憶とは、録画した映像を再生するようなものではないらしい。思い出すたびに、断片を集めて組み立て直す。その際、後から聞いた話や、想像したことまで、部品として紛れ込む。妹の話を繰り返し聞くうちに、幼い私は、それを自分の目で見た光景として組み立ててしまったのだろう。厄介なのは、鮮やかであることが、正しいことの証拠にはならない点である。\n\nこのことは、考えようによっては、ひどく心細い。自分の過去さえ、自分では保証できないのだから。「確かにこの目で見た」という証言が、善意の人の口から出た誤りであることもある。だからこそ、私たちは日記をつけ、写真を残し、互いに尋ね合う。記憶を疑うことは、相手を疑うことではない。自分を含めただれもが、組み立て直しながら生きていると認めることなのだ。\n\nけれども、私はあの偽の記憶を、単なる誤りとして捨てる気にはなれない。なぜ、ほかの話ではなく、妹の迷子の話を、私は自分のものにしてしまったのか。捜し回ったあの日の怖さが、妹の怖さと、溶け合っていたからではないか。もしそうなら、あの記憶は、事実としては間違っていても、幼い私が妹をどれほど案じていたかを、正確に伝えていることになる。\n\n妹にそう話すと、「都合のいい解釈だね」と笑われた。そうかもしれない。ただ、この日の会話を、十年後の二人がどう覚えているか、今から楽しみにしている。",
+      "stem": "筆者が必要だと考えているのはどのようなことか。",
+      "passage": "かつて、忘れることには努力がいらなかった。人の記憶は薄れ、紙は朽ち、うわさは次のうわさに押しのけられる。覚えておくことのほうにこそ、石に刻み、書物に写し、語り継ぐという手間が必要だったのである。今日、この関係は逆転した。記録は、放っておけば残る。消すほうに、手間も費用も、時には裁判までもが必要になった。\n\nこの変化を、単なる便利さとして歓迎することはできない。忘却は、これまで、だれも意識しないまま、社会の中で一つの役目を果たしてきたからである。若いころの軽率な発言や小さな過ちは、時とともに人々の記憶から遠ざかり、当人は、いつしか別の人間として生き直すことができた。許すという行為でさえ、その多くは、固い決意の産物というより、忘却がならした地面の上に、かろうじて立っていたのではないか。すべてが検索できる世界は、二十年前の一言を、昨日の一言と同じ鮮明さで差し出す。<u>そこでは、時間が流れない</u>。\n\nただし、ここで、記録を消しさえすればよいと結論するのは早計である。記録が失われて最も困るのは、しばしば、過ちを犯した者ではなく、被害を受けた者のほうだからだ。公の地位にある者が自らの過去を消し去ろうとするとき、忘却は、生き直しのためではなく、責任を逃れるための道具になる。忘れることが救いとなるか不正となるかは、忘れられるのが、だれの、どのような行いであるかによって決まる。\n\n必要なのは、消すか残すかという二者択一から離れることである。人が長い年月の間に行ってきたのは、記録を消すことではなく、その重みを変えることだった。事実としては知っていても、もはやそれによって相手を判断しない。そうした扱い方を、私たちは機械に教えてこなかった。古い記録を、古いものとして示すこと。閲覧に理由を求めること。一定の時が過ぎれば、探しにくい場所へ移すこと。どれも、技術としては難しくない。欠けているのは、忘却を、故障ではなく機能として設計しようとする発想のほうである。\n\nもっとも、どれほど巧みに設計したところで、何を軽くし、何を重いままにしておくかを、だれかが決めるという事実は残る。歴史を振り返れば、忘却を命じる権限を手にした者が、真っ先に何を忘れさせようとしたかを示す例には、事欠かない。",
       "options": [
-        "忘れてしまうと、また妹と口論になると思うから",
-        "妹を心配していた自分の気持ちが、表れていると思うから",
-        "家族で海へ行ったことを示す、ただ一つのものだと思うから",
-        "いつか、事実だったと証明されるかもしれないと思うから"
+        "記録を残す期間を定め、過ぎたものは一律に消していくこと",
+        "記録は残しつつ、古いものの影響が弱まる仕組みを作ること",
+        "過去の記録をすべて公開し、判断を見る人に任せること",
+        "だれの手も加わらないよう、記録を機械に管理させること"
       ],
       "answer": 1,
-      "explain": "The facts are wrong, but the writer thinks it shows just how scared they were for their sister. They accept that it isn't true, so they aren't waiting for proof."
+      "explain": "The writer wants to get away from \"delete or keep\". People used to let a fact lose its weight without erasing it, and machines could be designed to do the same, for example by making old records harder to find. Someone will still have to decide, as the closing lines admit."
     },
     {
       "id": "n1d-r-17",
       "section": "reading",
       "type": "integrated-reading",
       "stem": "AとBが共通して述べていることは何か。",
-      "passage": "A\n大学の講義を録画して配信することには、大きな利点がある。聞き逃したところを何度でも見返せるし、働きながら学ぶ学生や、体の事情で教室に来られない学生にも、学ぶ機会が開かれる。対面でなければ学べないという意見もあるが、百人を超える教室で教員が一方的に話すだけなら、その場にいなければならない理由はどこにあるのだろう。知識を伝える部分は録画に任せ、教室は、議論や実習など、顔を合わせてこそ意味のある活動に使えばよい。\n\nB\n録画の講義を取り入れる大学が増えた。事情があって通えない学生にとって、それが大きな助けになることは間違いない。だが、いつでも見られるものは、いつまでも見ないものになりがちだ。私の授業でも、配信を始めた年、試験の直前にまとめて見る学生が続出した。また、教室では、学生の不思議そうな顔を見て、説明を言い換えることがよくある。一方的に見える講義も、実は、聞き手の反応に支えられているのだ。録画は、あくまで対面の講義を補うものとして用いるのがよいと思う。",
+      "passage": "A\n大学の講義を録画して配信することには、大きな利点がある。聞き逃したところを何度でも見返せるし、働きながら学ぶ学生や、体の事情で教室に来られない学生にも、学ぶ機会が開かれる。対面でなければ学べないという意見もあるが、百人を超える教室で教員が一方的に話すだけなら、その場にいなければならない理由はどこにあるのだろう。知識を伝える部分は録画に任せ、教室は、議論や実習など、顔を合わせてこそ意味のある活動に使えばよい。\n\nB\n教室に来られない学生に録画が役立つことに、異論はない。だが、それは、事情のある学生に個別に配れば足りることだ。全員への配信を始めた私の大学では、翌年、教室から学生が消え、試験の直前にまとめて見る者が続出した。いつでも見られるものは、いつまでも見ないものになるのである。そもそも、私は教室で、学生の不思議そうな顔を見ては、説明を言い換えている。一方的に見える講義も、聞き手の反応に支えられているのだ。相手のいない部屋で話した記録を、講義と呼ぶことはできない。講義を録画に置き換える動きには、はっきり反対したい。",
       "options": [
         "対面の講義では、議論にもっと時間を使うべきだ。",
         "録画の講義は、後回しにされてしまうことが多い。",
@@ -818,22 +818,22 @@
         "対面の講義では、学生の反応を見ることができる。"
       ],
       "answer": 2,
-      "explain": "A talks about students who work or can't get to the classroom, and B says it's a great help to them too. Only B has seen students leave it all until the exam."
+      "explain": "A talks about students who work or can't get to the classroom, and B has no quarrel with recordings for them either. Only B has seen students leave it all until the exam."
     },
     {
       "id": "n1d-r-18",
       "section": "reading",
       "type": "integrated-reading",
       "stem": "教員が知識を伝える講義について、AとBはどのように考えているか。",
-      "passage": "A\n大学の講義を録画して配信することには、大きな利点がある。聞き逃したところを何度でも見返せるし、働きながら学ぶ学生や、体の事情で教室に来られない学生にも、学ぶ機会が開かれる。対面でなければ学べないという意見もあるが、百人を超える教室で教員が一方的に話すだけなら、その場にいなければならない理由はどこにあるのだろう。知識を伝える部分は録画に任せ、教室は、議論や実習など、顔を合わせてこそ意味のある活動に使えばよい。\n\nB\n録画の講義を取り入れる大学が増えた。事情があって通えない学生にとって、それが大きな助けになることは間違いない。だが、いつでも見られるものは、いつまでも見ないものになりがちだ。私の授業でも、配信を始めた年、試験の直前にまとめて見る学生が続出した。また、教室では、学生の不思議そうな顔を見て、説明を言い換えることがよくある。一方的に見える講義も、実は、聞き手の反応に支えられているのだ。録画は、あくまで対面の講義を補うものとして用いるのがよいと思う。",
+      "passage": "A\n大学の講義を録画して配信することには、大きな利点がある。聞き逃したところを何度でも見返せるし、働きながら学ぶ学生や、体の事情で教室に来られない学生にも、学ぶ機会が開かれる。対面でなければ学べないという意見もあるが、百人を超える教室で教員が一方的に話すだけなら、その場にいなければならない理由はどこにあるのだろう。知識を伝える部分は録画に任せ、教室は、議論や実習など、顔を合わせてこそ意味のある活動に使えばよい。\n\nB\n教室に来られない学生に録画が役立つことに、異論はない。だが、それは、事情のある学生に個別に配れば足りることだ。全員への配信を始めた私の大学では、翌年、教室から学生が消え、試験の直前にまとめて見る者が続出した。いつでも見られるものは、いつまでも見ないものになるのである。そもそも、私は教室で、学生の不思議そうな顔を見ては、説明を言い換えている。一方的に見える講義も、聞き手の反応に支えられているのだ。相手のいない部屋で話した記録を、講義と呼ぶことはできない。講義を録画に置き換える動きには、はっきり反対したい。",
       "options": [
-        "Aは録画で十分だと考え、Bは対面で行うことに意味があると考えている。",
+        "Aは録画に任せてよいと考え、Bは録画に置き換えるべきではないと考えている。",
         "AもBも、対面で行う場合は、学生の数を減らすべきだと考えている。",
         "Aは対面で行うべきだと考え、Bは録画のほうが効果があると考えている。",
-        "AもBも、対面の講義をなくして、すべて録画にするべきだと考えている。"
+        "AもBも、対面を基本とし、録画で補うのがよいと考えている。"
       ],
       "answer": 0,
-      "explain": "A would leave the lecturing to recordings and keep the classroom for discussion. B says even a one-way lecture changes with the students' faces, so recordings should only back it up."
+      "explain": "A would leave the lecturing to recordings and keep the classroom for discussion. B rejects that outright: even a one-way lecture changes with the students' faces, so a recording isn't a lecture at all."
     },
     {
       "id": "n1d-r-19",
@@ -977,53 +977,57 @@
       "id": "n1d-h-03",
       "section": "listening",
       "type": "task",
-      "stem": "二人は、明日、何時に待ち合わせることにしましたか。",
+      "stem": "二人は、新しいシステムの導入をどのように進めることにしましたか。",
       "script": [
         {
           "voice": "N",
-          "text": "友達二人が電話で話しています。二人は、明日、何時に待ち合わせることにしましたか。"
+          "text": "会社で、同僚二人が、勤務時間を記録するシステムについて話しています。二人は、新しいシステムの導入をどのように進めることにしましたか。"
         },
         {
           "voice": "A",
-          "text": "明日の芝居、始まるのは二時だったよね。"
+          "text": "新しいシステム、来月から全社で一斉に切り替える予定だったけど、支店から不安の声が上がっているね。"
         },
         {
           "voice": "B",
-          "text": "うん。一時半には席に着いておきたいな。込むだろうから。"
+          "text": "操作の説明会を増やそうか。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、劇場の前に一時十五分でどう？"
+          "text": "講師ができる人が三人しかいないから、これ以上は回らないよ。かといって先延ばしにすると、今のシステムの契約が切れてしまうし。"
         },
         {
           "voice": "B",
-          "text": "せっかくだから、先にお昼を食べない？近くに、いい店があるんだ。ただ、昼時はすごく並ぶから、十一時半の開店に合わせたほうがいいかも。"
+          "text": "契約は、三か月までなら延ばせるそうだよ。その間、費用は二重にかかるけど。"
         },
         {
           "voice": "A",
-          "text": "十一時まで歯医者なんだよ。そこから四十分はかかるから、どう頑張っても、ちょっと無理だね。"
+          "text": "全社の分となると、予算が持たないな。でも、支店の分だけならどうだろう。"
         },
         {
           "voice": "B",
-          "text": "そうか。じゃあ、私が先に行って並んでおくよ。正午に来てくれれば、ちょうど席に着けるころだと思う。"
+          "text": "ああ、本社は予定どおり切り替えて、支店は、その様子を見てからにするわけか。"
         },
         {
           "voice": "A",
-          "text": "ありがとう。助かるよ。"
+          "text": "うん。そうすれば、先に慣れた本社の人が、支店の指導に回れるでしょう。"
+        },
+        {
+          "voice": "B",
+          "text": "なるほど、講師不足も片付くね。じゃあ、その線で提案しよう。"
         },
         {
           "voice": "N",
-          "text": "二人は、明日、何時に待ち合わせることにしましたか。"
+          "text": "二人は、新しいシステムの導入をどのように進めることにしましたか。"
         }
       ],
       "options": [
-        "十一時半",
-        "十二時",
-        "一時十五分",
-        "一時半"
+        "説明会を増やしてから、全社で切り替える",
+        "本社を先に切り替え、支店は後にする",
+        "全社の切り替えを、三か月先に延ばす",
+        "支店を先に切り替え、本社は後にする"
       ],
       "answer": 1,
-      "explain": "正午 is noon. One of them queues from half past eleven, when the place opens, and the other comes straight from the dentist. 一時十五分 was the plan before they thought of lunch."
+      "explain": "Keeping the old system for everyone would cost too much, but they can afford it for the branches alone. Head office switches on schedule, and people who've gotten used to it there can then teach the branches, so the shortage of trainers is solved too."
     },
     {
       "id": "n1d-h-04",
@@ -1087,7 +1091,7 @@
         "調査をする時期を遅らせる"
       ],
       "answer": 1,
-      "explain": "Ticking boxes doesn't tell you why people do things, so the teacher suggests talking to about ten people for an hour each. Cutting the questions was the student's first idea, and it doesn't solve the real problem."
+      "explain": "Checking boxes doesn't tell you why people do things, so the teacher suggests talking to about ten people for an hour each. Cutting the questions was the student's first idea, and it doesn't solve the real problem."
     },
     {
       "id": "n1d-h-05",
@@ -1139,7 +1143,7 @@
         "業者に片付けを頼む"
       ],
       "answer": 0,
-      "explain": "They're afraid their father's diaries might get thrown away, so they'll go and pick out what they want to keep first. Then it's the clearance firm, and only after that the estate agent."
+      "explain": "They're afraid their father's diaries might get thrown away, so they'll go and pick out what they want to keep first. Then it's the junk removal company, and only after that the real estate agent."
     },
     {
       "id": "n1d-h-06",
@@ -1153,23 +1157,27 @@
         },
         {
           "voice": "A",
-          "text": "新作は、最初から最後まで白黒ですね。昔の雰囲気を出すためでしょうか。"
+          "text": "新作は、最初から最後まで白黒ですね。"
         },
         {
           "voice": "B",
-          "text": "そう思われる方が多いんですが、物語の舞台は現代ですからね。費用が抑えられるのでは、ともよく聞かれます。実際には、ほとんど変わりません。むしろ、照明に手がかかるくらいで。"
+          "text": "今回の主人公は、ほとんどしゃべらない人なんです。色があると、見る人の目は、どうしても背景や服に引っ張られる。それを取り払って、目の動きや、口元のかすかな震えだけを見てほしかったんです。"
         },
         {
           "voice": "A",
-          "text": "では、どういう狙いがあったんでしょうか。"
+          "text": "確かに、表情に引き込まれました。昔の映画を見ているような、懐かしい感じもしました。"
         },
         {
           "voice": "B",
-          "text": "今回の主人公は、ほとんどしゃべらない人なんです。色があると、見る人の目は、どうしても背景や服に引っ張られる。それを取り払って、目の動きや、口元のかすかな震えだけを見てほしかったんです。白黒なら賞が取れるぞ、なんて冗談を言う人もいましたけどね。"
+          "text": "ああ、よく言われます。物語の舞台は現代ですし、そういうつもりは、まったくなかったんですが。"
         },
         {
           "voice": "A",
-          "text": "確かに、表情に引き込まれました。"
+          "text": "白黒だと、撮影の費用は抑えられるんでしょうか。"
+        },
+        {
+          "voice": "B",
+          "text": "会社には、そう言って喜ばれました。とんでもない。影の出し方一つで印象が変わりますから、照明には、いつもの倍も手がかかりましたよ。"
         },
         {
           "voice": "N",
@@ -1183,7 +1191,7 @@
         "人物の表情だけを見てほしいから"
       ],
       "answer": 3,
-      "explain": "The main character hardly speaks, so the director took out the colour to keep your eyes on the face. The bit about prizes was somebody's joke, and it didn't save any money."
+      "explain": "The main character hardly speaks, so the director took out the color to keep your eyes on the face. The old-time feel wasn't intended, and with all the extra work on the lighting, it didn't save any money."
     },
     {
       "id": "n1d-h-07",
@@ -1225,31 +1233,27 @@
         },
         {
           "voice": "A",
-          "text": "店長の話、断ったんだって？もったいない。給料だって上がるんでしょう。"
+          "text": "店長の話、断ったんだって？"
         },
         {
           "voice": "B",
-          "text": "まあ、それなりにね。"
+          "text": "うん。店長になると、二、三年ごとに店を移らなきゃならないんだよ。今のお客さんとは、もう二十年近い付き合いで、子どもだった人が、自分の子を連れて来てくれるようになって。その成長を、ずっと見ていたいんだ。"
         },
         {
           "voice": "A",
-          "text": "責任が重いから？"
+          "text": "気持ちはわかるけど、もったいないなあ。給料だって、ずいぶん違うんでしょう。"
         },
         {
           "voice": "B",
-          "text": "それは、今だって似たようなものだよ。新人の面倒も、売り上げの計算も、私がやっているし。"
+          "text": "違うね。金額を聞いたときは、さすがにぐらついたよ。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、働く時間が長くなるから？"
+          "text": "でも、責任も重くなるしね。"
         },
         {
           "voice": "B",
-          "text": "短くはないけど、体力には自信があるから。ただね、店長になると、二、三年ごとに店を移らなきゃならないんだよ。今のお客さんとは、もう二十年近い付き合いで、子どもだった人が、自分の子を連れて来てくれるようになって。その成長を、ずっと見ていたいんだ。"
-        },
-        {
-          "voice": "A",
-          "text": "そういうことか。それは、お金には換えられないね。"
+          "text": "それは、今だって似たようなものだよ。新人の面倒も、売り上げの計算も、私がやっているし。夜遅くまで残ることにもなるけど、体力には自信があるから。"
         },
         {
           "voice": "N",
@@ -1263,7 +1267,7 @@
         "働く時間が長くなるから"
       ],
       "answer": 2,
-      "explain": "Managers get moved every two or three years, and this person wants to keep watching their customers' families grow up. They already do most of a manager's job, so the responsibility doesn't put them off."
+      "explain": "Managers get moved every two or three years, and this person wants to keep watching their customers' families grow up. The raise was big enough to tempt them, and they already do most of a manager's job, so the responsibility doesn't put them off."
     },
     {
       "id": "n1d-h-09",
@@ -1355,7 +1359,7 @@
         "いつもの商品だと気づかれないこと"
       ],
       "answer": 3,
-      "explain": "Regulars look for a bright red box, and when they can't see it they think the sweets are gone. A few people find the new one awkward to hold, but that isn't what's hurting sales."
+      "explain": "Regulars look for a bright red box, and when they can't see it they think their usual one is gone. A few people find the new one awkward to hold, but that isn't what's hurting sales."
     },
     {
       "id": "n1d-h-11",
@@ -1413,7 +1417,7 @@
         "夢がなくても、目の前のことから始めればいい。"
       ],
       "answer": 3,
-      "explain": "The head's talking to the ones who haven't found a dream yet, and says it may come along later. The forty years of teaching is an example of that, not advice to stay in one job."
+      "explain": "The principal's talking to the ones who haven't found a dream yet, and says it may come along later. The forty years of teaching is an example of that, not advice to stay in one job."
     },
     {
       "id": "n1d-h-13",
@@ -1500,7 +1504,7 @@
         "工事をする会社の選び方"
       ],
       "answer": 0,
-      "explain": "It's all about what residents will have to put up with: darker rooms, closed windows, no washing outside. The cost only comes up to say it hasn't changed."
+      "explain": "It's all about what residents will have to put up with: darker rooms, closed windows, no laundry outside. The cost only comes up to say it hasn't changed."
     },
     {
       "id": "n1d-h-16",
@@ -1515,12 +1519,12 @@
       ],
       "spokenOptions": true,
       "options": [
-        "はい、もう少し奥まで押し込んでおきます。",
+        "わかりました。余計な分析は、削っておきます。",
         "ありがとうございます。そこは自信があるんです。",
         "わかりました。原因を掘り下げて、書き直します。"
       ],
       "answer": 2,
-      "explain": "突っ込んだ分析 is a deeper analysis, and 〜がほしいところだ says it's missing. So you offer to dig further. It isn't praise, and nobody's pushing anything in."
+      "explain": "突っ込んだ分析 is a deeper analysis, and 〜がほしいところだ says it's missing. So you offer to dig further. It isn't praise, and 削っておきます would take out what they want more of."
     },
     {
       "id": "n1d-h-17",
@@ -1535,12 +1539,12 @@
       ],
       "spokenOptions": true,
       "options": [
-        "ええ、今度もごちそうさまでした。",
+        "じゃあ、今日のところは、割り勘にしましょう。",
         "じゃあ、次はお言葉に甘えます。",
-        "いえ、軽いですから、自分で持てますよ。"
+        "いえ、こちらこそ、すっかりごちそうになりました。"
       ],
       "answer": 1,
-      "explain": "ここは私が持つ means \"this is on me\". So they're offering to pay next time, and you accept. It's got nothing to do with carrying a bag."
+      "explain": "持つ here means to pay, as in ここは私が持つ. You've just treated them and they're offering to pay next time, so you accept. 割り勘 is too late, and こちらこそ〜ごちそうになりました is for the person who was treated."
     },
     {
       "id": "n1d-h-18",
@@ -1556,11 +1560,11 @@
       "spokenOptions": true,
       "options": [
         "何か心配事でもあるんでしょうか。",
-        "泳ぐのは苦手だそうですからね。",
+        "ええ、ずいぶん張り切っていましたね。",
         "よほどいいことがあったんでしょうね。"
       ],
       "answer": 0,
-      "explain": "浮かない顔 is a glum face, so you wonder what's wrong. 浮く means to float, but this isn't about swimming."
+      "explain": "浮かない顔 is a glum face, so you wonder what's wrong. 張り切って and いいことがあった both take it as a sign of high spirits."
     },
     {
       "id": "n1d-h-19",
@@ -1575,12 +1579,12 @@
       ],
       "spokenOptions": true,
       "options": [
-        "いえ、そのページは抜かないでください。",
+        "いえ、期限までは、まだ十分日がありますよ。",
         "あっ、本当だ。すぐに直します。",
         "ええ、今日の日付で間違いありません。"
       ],
       "answer": 1,
-      "explain": "日付が抜けている means the date's been left out, so you own up and fix it. 抜く is to take something out on purpose, and nobody's done that."
+      "explain": "日付が抜けている means the date's been left out, so you own up and fix it. 今日の日付で間違いありません says there is a date, and 期限までは is about how much time you have left."
     },
     {
       "id": "n1d-h-20",
@@ -1600,7 +1604,7 @@
         "そうですね。予定どおり進めましょう。"
       ],
       "answer": 2,
-      "explain": "〜までもない means there's no need to, so they want to go ahead. The other two agree to call it off."
+      "explain": "〜までもない means there's no need to, so they want to go ahead. またの機会に and やむを得ません both agree to call it off."
     },
     {
       "id": "n1d-h-21",
@@ -1657,10 +1661,10 @@
       "options": [
         "じゃあ言うけど、最近、ちょっと無理していない？",
         "うん、はっきり言ってくれて、すっきりしたよ。",
-        "じゃあ、遠慮なく、もう一杯いただくよ。"
+        "そう？じゃあ、遠慮しないで何でも言ってね。"
       ],
       "answer": 0,
-      "explain": "They want you to speak up, so you do. 遠慮なくいただく is for food and drink. はっきり言ってくれて would mean they'd told you something."
+      "explain": "They want you to speak up, so you do. はっきり言ってくれて means they'd told you something, and 何でも言ってね has it the wrong way around: you're the one who's being asked to talk."
     },
     {
       "id": "n1d-h-24",
@@ -1677,10 +1681,10 @@
       "options": [
         "よかった。では、それを一つお願いします。",
         "そうですか。似たようなものはありませんか。",
-        "そうですか。取り扱いには、よく気をつけます。"
+        "そうですか。では、次に入荷する日を教えてください。"
       ],
       "answer": 1,
-      "explain": "取り扱いをやめる means they don't sell it any more, so you ask for something similar. 取り扱いに気をつける is about handling something carefully."
+      "explain": "取り扱いをやめる means they don't sell it any more, so you ask for something similar. 次に入荷する日 would only make sense if it was sold out for now."
     },
     {
       "id": "n1d-h-25",
@@ -1695,12 +1699,12 @@
       ],
       "spokenOptions": true,
       "options": [
-        "だれもけがをしなくて、よかったね。",
+        "じゃあ、次はもっと広い会場にしないとね。",
         "そんなに込んでいたなら、行かなくて正解だね。",
         "宣伝が足りなかったのかもしれないね。"
       ],
       "answer": 2,
-      "explain": "がらがら means there was hardly anyone there, so you wonder why. It can also be the sound of things falling down, but nothing fell here."
+      "explain": "がらがら means there was hardly anyone there, so you wonder why. 広い会場 and 込んでいた both think the place was full."
     },
     {
       "id": "n1d-h-26",
@@ -1716,11 +1720,11 @@
       "spokenOptions": true,
       "options": [
         "ええ、直接伺って、事情をご説明しました。",
-        "いえ、あの細い道は、工事中で通れませんでした。",
-        "ええ、糸はきちんと通しておきました。"
+        "いえ、先方には、まだ怒っていると伝えていません。",
+        "ええ、おかげさまで、契約はすんなり通りました。"
       ],
       "answer": 0,
-      "explain": "筋を通す means to do things in the proper way, so you say you went in person and explained. 通す is also for threading a needle, but nobody's sewing here."
+      "explain": "筋を通す means to do things in the proper way, so you say you went in person and explained. まだ怒っていると has it the wrong way around, since they're the angry ones, and a contract that went through smoothly doesn't fit with an angry client."
     },
     {
       "id": "n1d-h-27",
@@ -1789,7 +1793,7 @@
         "電話の当番を決める"
       ],
       "answer": 1,
-      "explain": "Everyone's writing the same report three times, so they'll use one form for all three places. The phone rota might come later. Switching the computers off only sent the work home."
+      "explain": "Everyone's writing the same report three times, so they'll use one form for all three places. The phone schedule might come later. Switching the computers off only sent the work home."
     },
     {
       "id": "n1d-h-28",
@@ -1990,7 +1994,7 @@
         "節目休暇"
       ],
       "answer": 1,
-      "explain": "The second speaker (B) has been there ten years, but doesn't like to leave everyone short-handed for two weeks. They need three days for the local festival, and helping out in the community is just what that leave is for."
+      "explain": "The second speaker (B) reaches ten years next year, but doesn't like to leave everyone short-handed for two weeks. They need three days for the local festival, and helping out in the community is just what that leave is for."
     }
   ]
 }

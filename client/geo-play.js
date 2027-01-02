@@ -1,11 +1,11 @@
 // The games on the map of Japan. They only ask about places that have been met, and nothing here is against a clock.
-import { h, fill, shuffle, pick, noteGame, speak, silent, toast } from './core.js';
+import { S, h, fill, shuffle, pick, noteGame, speak, silent, toast } from './core.js';
 import { play, summary } from './learn.js';
 import { arena } from './games.js';
 import { sfx } from './sound.js';
-import { G, Q, VIEWS, W, ask, asked, board, both, clueQ, describe, describeJa, marked, met, my, nameA, nameQ, neighbours, numOf, others, places, prefOf, onlyJa, prefs, regionOf, say, silhouette, spotOf } from './geo-ask.js';
+import { G, Q, VIEWS, W, about, aboutJa, ask, asked, board, both, clueQ, describe, describeJa, level, marked, met, my, nameA, nameQ, neighbours, numOf, others, places, prefOf, onlyJa, prefs, regionOf, say, silhouette, spotOf } from './geo-ask.js';
 import { NEIGHBOURS, japan } from './japan-art.js';
-import { hereLine } from './geo-lines.js';
+import { hereLine, officeLine } from './geo-lines.js';
 
 const again = fn => h('button.btn.main.wide', { onclick: fn }, W('Play again', 'もう 一度[いちど]')), mine = t => shuffle(places(t).filter(met)), calm = () => { try { return localStorage.getItem('kk-untimed') === '1'; } catch { return false; } };
 const note = (p, ok) => noteGame(p.id, 'recognise', ok, 'game');
@@ -20,16 +20,16 @@ const find = () => round('Find it', '探[さが]す', 'どこ？', mine(['pref',
 // Clues go from hard to easy. Each one taken is worth a little less, and a guess can come at any time.
 function clues() {
   const took = new Map(), from = my().clues, steps = mine('pref').slice(0, 5).map(p => { let n = from; const opts = shuffle([p, ...others(p, Math.max(3, my().choices - 1))]), ol = h('ol.gclues', p.clues.slice(0, n).map(c => h('li', clueQ(c)))), rest = k => W(` ${k} left`, `あと ${k}`), left = h('span', rest(4 - n)), more = h('button.btn', { type: 'button', onclick: () => { if (n >= 4 || more.closest('.q')?.querySelector('.opt.ok')) return; took.set(p.id, n + 1); ol.append(h('li', clueQ(p.clues[n++]))); fill(left, rest(4 - n)); if (n === 4) { more.disabled = true; } } }, W('Another clue', 'ヒント を もう 一[ひと]つ'), ' ', left);
-    return { item: p, look: 'geo', skill: 'recognise', kind: 'placeClue', title: asked('clue', 'Which prefecture is it?'), prompt: ask(h('div', { role: 'status' }, ol), more), options: opts.map(o => ({ node: nameA(o), ok: o === p, item: o })), grid: true, answer: both(p), answerJa: marked(p), whyJa: g => [g?.item && g.item !== p ? `それ は ${marked(g.item)} です 。` : '', p.clues.at(-1)[0]], after: p.word, why: g => [g?.item && g.item !== p ? `It isn't ${g.item.en}. Another clue might help.` : '', p.clues.at(-1)[2]] }; });
+    return { item: p, look: 'geo', skill: 'recognise', kind: 'placeClue', title: asked('clue', 'Which prefecture is it?'), prompt: ask(h('div', { role: 'status' }, ol), more), options: opts.map(o => ({ node: nameA(o), ok: o === p, item: o })), grid: true, answer: both(p), answerJa: marked(p), whyJa: g => [g?.item && g.item !== p ? `それ は ${marked(g.item)} です 。` : '', aboutJa(p)], after: p.word, why: g => [g?.item && g.item !== p ? `It isn't ${g.item.en}. Another clue might help.` : '', about(p)] }; });
   round('Guess from clues', 'ヒント で 当[あ]てる', 'ヒント', steps, clues, list => { const spare = list.filter(r => !r.misses && !r.almost).reduce((n, r) => n + 4 - (took.get(r.item.id) || 1), 0); return spare > 0 ? [`Guess from clues: ${spare} ${spare === 1 ? 'clue' : 'clues'} to spare`, `使[つか]わなかった ヒント： ${spare}`] : null; });
 }
 
 // Where are you? Worked out from something you hear.
 const spoken = src => src.replace(/\[[^\]]*\]| /g, '');
 function here() {
-  const steps = mine(['pref', 'city']).filter(p => met(prefOf(numOf(p)))).slice(0, my().round).map(p => {
-    const home = prefOf(numOf(p)), q = G.placeFind(home), [src, en] = hereLine(p), text = spoken(src), words = h('p.sentence.said', { role: 'status' }), show = e => { if (!words.childNodes.length) words.append(...Q(en, src).flat()); const b = e?.target || document.querySelector('.q.geo .gread'); if (b) { if (e) { words.tabIndex = -1; words.focus(); } b.remove(); } };
-    return { ...q, item: p, title: p.type === 'city' ? asked('here', 'Which prefecture are you in?') : asked('sky', 'Where is the forecast for?'), prompt: ask(h('div.row', !silent() && h('button.btn', { type: 'button', onclick: () => hear() }, W('Play again', 'もう 一度[いちど] 聞[き]く')), !silent() && h('button.btn.quiet.gread', { type: 'button', onclick: show }, W('Read it instead', '文字[もじ] で 読[よ]む'))), words), play: () => hear(), answer: both(home), answerJa: marked(home), whyJa: g => [g?.item && g.item !== home ? `それ は ${marked(g.item)} です 。` : '', `${src}${p === home ? '' : ` ${marked(p)} は 、 ${marked(home)} に あります 。`}`], after: null, why: g => [g?.item && g.item !== home ? `That's ${both(g.item)}.` : '', `${en} ${p === home ? '' : `It's in ${both(home)}.`}`] };
+  const deep = ['N3', 'N2', 'N1'].includes(level()), steps = mine(['pref', 'city']).filter(p => met(prefOf(numOf(p)))).slice(0, my().round).map(p => {
+    const home = prefOf(numOf(p)), q = G.placeFind(home), city = p === home ? S.items.get(p.capital) : p, office = deep && city?.capital, [src, en] = office ? officeLine(city) : hereLine(p), text = spoken(src), words = h('p.sentence.said', { role: 'status' }), show = e => { if (!words.childNodes.length) words.append(...Q(en, src).flat()); const b = e?.target || document.querySelector('.q.geo .gread'); if (b) { if (e) { words.tabIndex = -1; words.focus(); } b.remove(); } };
+    return { ...q, item: p, title: p.type === 'city' || office ? asked('here', 'Which prefecture are you in?') : asked('sky', 'Where is the forecast for?'), prompt: ask(h('div.row', !silent() && h('button.btn', { type: 'button', onclick: () => hear() }, W('Play again', 'もう 一度[いちど] 聞[き]く')), !silent() && h('button.btn.quiet.gread', { type: 'button', onclick: show }, W('Read it instead', '文字[もじ] で 読[よ]む'))), words), play: () => hear(), answer: both(home), answerJa: marked(home), whyJa: g => [g?.item && g.item !== home ? `それ は ${marked(g.item)} です 。` : '', `${src}${p === home && !office ? '' : ` ${marked(city)} は 、 ${marked(home)} に あります 。`}`], after: null, why: g => [g?.item && g.item !== home ? `That's ${both(g.item)}.` : '', `${en} ${p === home && !office ? '' : `${city.en} is in ${both(home)}.`}`] };
     async function hear() { if (silent() || await speak(text) === false) show(); } // with no sound, or no recording yet, it's there to read
   });
   round('I\'m here', '今[いま] 、 どこ ？', 'ここは？', steps, here);
@@ -52,7 +52,7 @@ function shape() {
   const seen = el => el.scrollIntoView({ block: 'nearest' }); // the list can be longer than the screen
   const put = p => {
     const want = order[0]; if (!want || done.has(p)) return;
-    if (p !== want) { misses++; sfx('put-down'); sfx('near'); fill(msg, '△ ', W(`That spot is ${p.en}. This piece goes here: ${describe(want, r, set).toLowerCase()}.`, `そこ は ${marked(p)} です 。 この 形[かたち] は 、 ${describeJa(want, r, set)} です 。`)); seen(msg); return; }
+    if (p !== want) { misses++; sfx('put-down'); sfx('near'); fill(msg, '△ ', W(`That spot is ${p.en}. This piece goes here: ${describe(want, r, set)}.`, `そこ は ${marked(p)} です 。 この 形[かたち] は 、 ${describeJa(want, r, set)} です 。`)); seen(msg); return; }
     order.shift(); done.add(p); list.push({ item: p, misses }); note(p, !misses); sfx('snap'); sfx('good'); speak(p.word); const i = set.indexOf(p); chips[i].disabled = true; chips[i].classList.add('ok'); chips[i].append(h('span.mark', { 'aria-hidden': 'true' }, '✓')); b.repaint(n => (done.has(prefOf(n)) ? 'got' : set.some(x => numOf(x) === n) ? 'empty' : 'dim')); fill(msg, '✓ ', W(both(p), marked(p))); showNext(); seen(piece);
   };
   let from = null; piece.addEventListener('pointerdown', e => { if (!order.length) return; from = [e.clientX, e.clientY]; piece.setPointerCapture(e.pointerId); piece.classList.add('held'); sfx('pick-up'); });

@@ -251,7 +251,7 @@
         "沸く"
       ],
       "answer": 2,
-      "explain": "Rubbish that can be burned is 燃えるごみ, and that's the name on the sign. 焼ける is for food, or for being burned by fire or the sun, and it isn't used for sorting rubbish."
+      "explain": "Trash that can be burned is 燃えるごみ, and that's the name on the sign. 焼ける is for food, or for being burned by fire or the sun, and it isn't used for sorting trash."
     },
     {
       "id": "n3e-l-19",
@@ -341,15 +341,15 @@
       "id": "n3e-l-25",
       "section": "language",
       "type": "usage",
-      "stem": "<u>ぼしゅう</u>",
+      "stem": "<u>募集</u>",
       "options": [
-        "新しい店で働く人をぼしゅうしています。",
-        "庭に落ちた葉を、一か所にぼしゅうした。",
-        "駅前に、大勢の人が自然にぼしゅうした。",
-        "昔の切手をぼしゅうするのが、父の趣味です。"
+        "新しい店で働く人を募集しています。",
+        "庭に落ちた葉を、一か所に募集した。",
+        "駅前に、大勢の人が自然に募集した。",
+        "昔の切手を募集するのが、父の趣味です。"
       ],
       "answer": 0,
-      "explain": "ぼしゅう is asking for people to apply or send something in. Leaves and people 集まる or are 集める, and collecting stamps as a hobby is 収集 or 集める."
+      "explain": "募集 (ぼしゅう) is asking for people to apply or send something in. Leaves and people 集まる or are 集める, and collecting stamps as a hobby is 収集 or 集める."
     },
     {
       "id": "n3e-l-26",
@@ -360,10 +360,10 @@
         "黒板の字を取り消して、きれいにした。",
         "寝る前に、部屋の電気を取り消した。",
         "シャツの汚れを取り消すのに、一時間かかった。",
-        "急な用事ができたので、ホテルの予約を取り消した。"
+        "彼は「さっき言ったことは取り消します」と言って、あやまった。"
       ],
       "answer": 3,
-      "explain": "取り消す is to cancel something you've arranged or said. Lights and writing on a board are just 消す, and a stain is 落とす or 取る."
+      "explain": "取り消す is to cancel something you've arranged, or to take back something you've said. Lights and writing on a board are just 消す, and a stain is 落とす or 取る."
     },
     {
       "id": "n3e-l-27",
@@ -645,7 +645,7 @@
         "パンを少しだけやる。",
         "自分で病院へ連れていく。",
         "公園の事務所に電話する。",
-        "近くで写真を撮って送る。"
+        "写真を撮って送る。"
       ],
       "answer": 2,
       "explain": "Don't try to help it yourself: 自分で助けようとしないで. Call the park office. Photos are allowed, but nobody asks you to send one."
@@ -663,7 +663,7 @@
         "荷物を開けて、中を確かめる。"
       ],
       "answer": 1,
-      "explain": "The parcel goes in her brother's room unopened, and it's a secret from their mother. Her brother's buying the cake himself."
+      "explain": "The package goes in her brother's room unopened, and it's a secret from their mother. Her brother's buying the cake himself."
     },
     {
       "id": "n3e-r-03",
@@ -685,7 +685,7 @@
       "section": "reading",
       "type": "mid-passage",
       "stem": "「恥ずかしく」とあるが、何が恥ずかしかったのか。",
-      "passage": "駅から会社まで、歩いて十五分かかる。バスもあるが、私は歩く。それには理由がある。\n\n二年前、道の途中にある小さなパン屋の前で、高校生が泣（な）いていた。声をかけようか迷っているうちに、店の人が出てきて、何も聞かずに、焼きたてのパンを一つ渡した。高校生はびっくりした顔をして、それから小さく頭を下げた。\n\n私は何もできなかったことが恥ずかしく、その日は仕事に集中できなかった。次の朝、その店でパンを買って、「昨日、見ていました。何もできなくて」と言った。店の人は少し考えて、こう答えた。「迷ってくれたんでしょう。それで十分ですよ。次は、体が先に動きます」。\n\n半年ほどして、雨の日に、その道で自転車の人が転んだ。私はかさを置いて走っていた。迷わなかった。店の人の言ったとおりだった。今も私は、毎朝あのパン屋の前を通る。私の先生が、そこにいるからだ。",
+      "passage": "駅から会社まで、歩いて十五分かかる。バスもあるが、私は歩く。それには理由がある。\n\n二年前、道の途中にある小さなパン屋の前で、高校生が泣いていた。声をかけようか迷っているうちに、店の人が出てきて、何も聞かずに、焼きたてのパンを一つ渡した。高校生はびっくりした顔をして、それから小さく頭を下げた。\n\n私は何もできなかったことが恥ずかしく、その日は仕事に集中できなかった。次の朝、その店でパンを買って、「昨日、見ていました。何もできなくて」と言った。店の人は少し考えて、こう答えた。「迷ってくれたんでしょう。それで十分ですよ。次は、体が先に動きます」。\n\n半年ほどして、雨の日に、その道で自転車の人が転んだ。私はかさを置いて走っていた。迷わなかった。店の人の言ったとおりだった。今も私は、毎朝あのパン屋の前を通る。私の先生が、そこにいるからだ。",
       "options": [
         "道で、高校生に泣かれてしまったこと",
         "仕事に遅れて、上司に怒られたこと",
@@ -700,7 +700,7 @@
       "section": "reading",
       "type": "mid-passage",
       "stem": "店の人は、「私」にどんなことを伝えたかったのか。",
-      "passage": "駅から会社まで、歩いて十五分かかる。バスもあるが、私は歩く。それには理由がある。\n\n二年前、道の途中にある小さなパン屋の前で、高校生が泣（な）いていた。声をかけようか迷っているうちに、店の人が出てきて、何も聞かずに、焼きたてのパンを一つ渡した。高校生はびっくりした顔をして、それから小さく頭を下げた。\n\n私は何もできなかったことが恥ずかしく、その日は仕事に集中できなかった。次の朝、その店でパンを買って、「昨日、見ていました。何もできなくて」と言った。店の人は少し考えて、こう答えた。「迷ってくれたんでしょう。それで十分ですよ。次は、体が先に動きます」。\n\n半年ほどして、雨の日に、その道で自転車の人が転んだ。私はかさを置いて走っていた。迷わなかった。店の人の言ったとおりだった。今も私は、毎朝あのパン屋の前を通る。私の先生が、そこにいるからだ。",
+      "passage": "駅から会社まで、歩いて十五分かかる。バスもあるが、私は歩く。それには理由がある。\n\n二年前、道の途中にある小さなパン屋の前で、高校生が泣いていた。声をかけようか迷っているうちに、店の人が出てきて、何も聞かずに、焼きたてのパンを一つ渡した。高校生はびっくりした顔をして、それから小さく頭を下げた。\n\n私は何もできなかったことが恥ずかしく、その日は仕事に集中できなかった。次の朝、その店でパンを買って、「昨日、見ていました。何もできなくて」と言った。店の人は少し考えて、こう答えた。「迷ってくれたんでしょう。それで十分ですよ。次は、体が先に動きます」。\n\n半年ほどして、雨の日に、その道で自転車の人が転んだ。私はかさを置いて走っていた。迷わなかった。店の人の言ったとおりだった。今も私は、毎朝あのパン屋の前を通る。私の先生が、そこにいるからだ。",
       "options": [
         "困っている人には、食べ物をあげればいい。",
         "迷う人は、仕事に向いていない。",
@@ -715,7 +715,7 @@
       "section": "reading",
       "type": "mid-passage",
       "stem": "「私」が、バスに乗らずに歩くのはなぜか。",
-      "passage": "駅から会社まで、歩いて十五分かかる。バスもあるが、私は歩く。それには理由がある。\n\n二年前、道の途中にある小さなパン屋の前で、高校生が泣（な）いていた。声をかけようか迷っているうちに、店の人が出てきて、何も聞かずに、焼きたてのパンを一つ渡した。高校生はびっくりした顔をして、それから小さく頭を下げた。\n\n私は何もできなかったことが恥ずかしく、その日は仕事に集中できなかった。次の朝、その店でパンを買って、「昨日、見ていました。何もできなくて」と言った。店の人は少し考えて、こう答えた。「迷ってくれたんでしょう。それで十分ですよ。次は、体が先に動きます」。\n\n半年ほどして、雨の日に、その道で自転車の人が転んだ。私はかさを置いて走っていた。迷わなかった。店の人の言ったとおりだった。今も私は、毎朝あのパン屋の前を通る。私の先生が、そこにいるからだ。",
+      "passage": "駅から会社まで、歩いて十五分かかる。バスもあるが、私は歩く。それには理由がある。\n\n二年前、道の途中にある小さなパン屋の前で、高校生が泣いていた。声をかけようか迷っているうちに、店の人が出てきて、何も聞かずに、焼きたてのパンを一つ渡した。高校生はびっくりした顔をして、それから小さく頭を下げた。\n\n私は何もできなかったことが恥ずかしく、その日は仕事に集中できなかった。次の朝、その店でパンを買って、「昨日、見ていました。何もできなくて」と言った。店の人は少し考えて、こう答えた。「迷ってくれたんでしょう。それで十分ですよ。次は、体が先に動きます」。\n\n半年ほどして、雨の日に、その道で自転車の人が転んだ。私はかさを置いて走っていた。迷わなかった。店の人の言ったとおりだった。今も私は、毎朝あのパン屋の前を通る。私の先生が、そこにいるからだ。",
       "options": [
         "大切なことを教えてくれた人の店があるから",
         "バスより歩くほうが、早く会社に着くから",
@@ -843,7 +843,7 @@
         "駐輪場で、現金で払うことができる。"
       ],
       "answer": 0,
-      "explain": "どの駐輪場に返してもかまいません: any of the 20 places will do. Signing up is free, they don't take cash, and if it's broken you ring them."
+      "explain": "どの駐輪場に返してもかまいません: any of the 20 places will do. Signing up is free, they don't take cash, and if it's broken you call them."
     },
     {
       "id": "n3e-h-01",
@@ -897,49 +897,53 @@
       "id": "n3e-h-02",
       "section": "listening",
       "type": "task",
-      "stem": "二人は、木村さんに何をあげることにしましたか。",
+      "stem": "二人は、荷物をどうしますか。",
       "script": [
         {
           "voice": "N",
-          "text": "会社で、二人が話しています。二人は、木村さんに何をあげることにしましたか。"
+          "text": "駅で、旅行に来た二人が話しています。二人は、荷物をどうしますか。"
         },
         {
           "voice": "A",
-          "text": "木村さん、来月、ほかの町に引っ越すんだって。何かあげない？"
+          "text": "ホテルに入れるのは三時からだって。まだ十一時だよ。このかばんを持って歩くのは大変だね。"
         },
         {
           "voice": "B",
-          "text": "いいね。花はどう？"
+          "text": "駅のロッカーに入れていこうか。"
         },
         {
           "voice": "A",
-          "text": "引っ越しの前に花をもらっても、困るんじゃない？荷物になるし。"
+          "text": "さっき見たけど、大きいのは全部使われていたよ。"
         },
         {
           "voice": "B",
-          "text": "そうか。じゃあ、食器とか。"
+          "text": "じゃあ、先にホテルへ行って、かばんだけ預かってもらう？"
         },
         {
           "voice": "A",
-          "text": "割れたら大変だよ。木村さん、コーヒーが好きだったよね。じゃあ、コーヒー券は？向こうの町にも同じ店があるよ。みんなの写真を入れたカードもつけて。"
+          "text": "ホテルは山の上だから、行って戻るだけで一時間かかるよ。あ、あそこに「お荷物をホテルまで届けます」って書いてある。一つ八百円だって。"
         },
         {
           "voice": "B",
-          "text": "軽いし、いいね。じゃあ、写真は私が撮るよ。"
+          "text": "夕方までに届くなら、それがいいね。カメラだけ出して、頼もう。"
+        },
+        {
+          "voice": "A",
+          "text": "うん、そうしよう。"
         },
         {
           "voice": "N",
-          "text": "二人は、木村さんに何をあげることにしましたか。"
+          "text": "二人は、荷物をどうしますか。"
         }
       ],
       "options": [
-        "みんなで選んだきれいな食器",
-        "大きな花",
-        "写真のカードとコーヒー券",
-        "コーヒーカップ"
+        "駅のロッカーに入れる",
+        "自分たちで先にホテルへ運ぶ",
+        "ホテルまで届けてもらう",
+        "持ったまま町を歩く"
       ],
       "answer": 2,
-      "explain": "Flowers are awkward when you're moving, and dishes might break. A coffee voucher with a photo is light, and there's a branch in the new town too."
+      "explain": "The big lockers are all taken, and going up to the hotel and back would cost them an hour. So they pay to have the bags delivered (届けてもらう), and only keep the camera."
     },
     {
       "id": "n3e-h-03",
@@ -1015,7 +1019,7 @@
         "火曜日"
       ],
       "answer": 0,
-      "explain": "Today's Tuesday and they work until eight. The shop's shut on Wednesday, and on Thursday they're away on business. That leaves Friday."
+      "explain": "Today's Tuesday and they work until eight. The store's closed on Wednesday, and on Thursday they're away on business. That leaves Friday."
     },
     {
       "id": "n3e-h-05",
@@ -1053,7 +1057,7 @@
         }
       ],
       "options": [
-        "駅まで、お客さんを迎えに行く",
+        "駅に客を迎えに行く",
         "隣の家にいすを借りに行く",
         "部屋を掃除する",
         "飲み物を冷やす"
@@ -1065,49 +1069,49 @@
       "id": "n3e-h-06",
       "section": "listening",
       "type": "point",
-      "stem": "料理教室に通っている人は、どうして通い始めましたか。",
+      "stem": "自転車で会社に来ている人は、どうして自転車にしましたか。",
       "script": [
         {
           "voice": "N",
-          "text": "二人が話しています。料理教室に通っている人は、どうして通い始めましたか。"
+          "text": "二人が話しています。自転車で会社に来ている人は、どうして自転車にしましたか。"
         },
         {
           "voice": "A",
-          "text": "料理教室に通っているんだって？"
+          "text": "最近、自転車で会社に来ているんだって？"
         },
         {
           "voice": "B",
-          "text": "うん、先月から。"
+          "text": "うん、先月から。朝の電車って、込んでいて動けないでしょう。あれがもう、いやになっちゃってね。"
         },
         {
           "voice": "A",
-          "text": "料理、できなかったっけ？"
+          "text": "わかる。でも、電車より時間がかかるんじゃない？"
         },
         {
           "voice": "B",
-          "text": "いや、一人だから、だいたいは自分で作ってるよ。ただ、作るのも食べるのも一人だと、つまらなくてさ。教室だと、みんなで話しながら食べられるでしょう。"
+          "text": "うん、少し長くかかるかな。電車のお金は会社が出してくれていたから、別に得もしていないし。"
         },
         {
           "voice": "A",
-          "text": "なるほど。健康のためかと思ったよ。"
+          "text": "じゃあ、いいことは、体が丈夫になるくらい？"
         },
         {
           "voice": "B",
-          "text": "まあ、野菜は増えたけどね。"
+          "text": "それはあるね。このごろ、階段を上がっても疲れなくなったよ。そんなつもりじゃなかったんだけどね。"
         },
         {
           "voice": "N",
-          "text": "料理教室に通っている人は、どうして通い始めましたか。"
+          "text": "自転車で会社に来ている人は、どうして自転車にしましたか。"
         }
       ],
       "options": [
-        "料理が全然できなかったから",
-        "体にいい料理を覚えたかったから",
-        "料理の先生になりたかったから",
-        "だれかと一緒に食べたかったから"
+        "電車より早く会社に着くから",
+        "体を丈夫にしたかったから",
+        "電車のお金がもったいないから",
+        "込んだ電車がいやになったから"
       ],
       "answer": 3,
-      "explain": "They cook for themselves already, but it's dull on your own. At the class everyone eats and talks together. More vegetables is only a bonus."
+      "explain": "They'd had enough of being packed into the morning train: あれがもう、いやになっちゃって. They're fitter now, but that wasn't the plan (そんなつもりじゃなかった). The bike's slower, and it doesn't save them any money."
     },
     {
       "id": "n3e-h-07",
@@ -1125,15 +1129,15 @@
         },
         {
           "voice": "B",
-          "text": "ええ。今は五つだけです。"
+          "text": "ええ。でも、種類が多いと、残った材料を毎日たくさん捨てなければならなくて。それがいやで、五つだけにしたんです。"
         },
         {
           "voice": "A",
-          "text": "材料の値段が上がったからでしょうか。"
+          "text": "最近は、材料の値段も上がっていますしね。"
         },
         {
           "voice": "B",
-          "text": "それもよく聞かれるんですが、違うんです。たくさんあると、残った材料を、毎日たくさん捨てなければならなかった。それがいやでしてね。"
+          "text": "確かに上がりましたね。でも、メニューを変えたのは、それよりずっと前なんですよ。"
         },
         {
           "voice": "A",
@@ -1152,10 +1156,10 @@
         "客が少なくなったから",
         "捨てる材料を減らしたかったから",
         "働く人が足りなかったから",
-        "材料の値段が高くなってしまったから"
+        "材料の値段が上がったから"
       ],
       "answer": 1,
-      "explain": "With 50 dishes, they threw away leftover ingredients every day, and they hated it. They say clearly that prices weren't the reason."
+      "explain": "With 50 dishes, they threw away leftover ingredients every day, and they hated it. Prices have gone up, but that was long after they changed the menu. A few customers left at first, and that was a result, not the reason."
     },
     {
       "id": "n3e-h-08",
@@ -1247,7 +1251,7 @@
       "options": [
         "席が暗くて、仕事がしにくいから",
         "日が当たって、画面が見えないから",
-        "隣の人の話す声が、とても大きいから",
+        "隣の人の声が大きいから",
         "山口さんの近くに、座りたいから"
       ],
       "answer": 1,
@@ -1303,7 +1307,7 @@
       "spokenOptions": true,
       "options": [
         "雨の日に仕事を休むこと",
-        "壊れた傘を長く使うための直し方",
+        "壊れた傘の直し方",
         "傘をみんなで使うようにしたこと",
         "傘をなくさないための工夫"
       ],
@@ -1322,7 +1326,7 @@
         },
         {
           "voice": "B",
-          "text": "皆さんは、道に迷ったとき、どうしますか。携帯の地図を見る人が多いでしょう。それは便利です。でも、ある調査で、地図を見ながら歩いた人と、道を聞きながら歩いた人に、あとで道を思い出してもらいました。すると、道を聞きながら歩いた人のほうが、ずっとよく覚えていたんです。店や建物を自分で探しながら歩くからでしょう。便利な道具を使うと、私たちは何を覚えなくなるのか。今日はそれを考えてみましょう。"
+          "text": "皆さんは、道に迷ったとき、どうしますか。携帯の地図を見る人が多いでしょう。それは便利です。でも、こんな話があります。携帯の地図を見ながら歩いた日は、あとで道を思い出せなかったのに、人に道を聞きながら歩いた日は、よく覚えていたというんです。店や建物を、自分の目で探しながら歩いたからかもしれません。便利な道具を使うと、私たちは何を覚えなくなるのか。今日はそれを考えてみましょう。"
         },
         {
           "voice": "N",
@@ -1332,12 +1336,12 @@
       "spokenOptions": true,
       "options": [
         "正しい地図のかき方",
-        "だれも道に迷わない町の作り方",
+        "道に迷わない町の作り方",
         "便利な道具と、覚える力の関係",
         "携帯電話の上手な選び方"
       ],
       "answer": 2,
-      "explain": "The study about finding your way leads to the real question: what do handy tools stop us remembering? それを考えます points back to it."
+      "explain": "The story about finding your way leads to the real question: what do handy tools stop us from remembering? それを考えてみましょう points back to it."
     },
     {
       "id": "n3e-h-13",
@@ -1366,7 +1370,7 @@
         "電車の時間が変わること"
       ],
       "answer": 0,
-      "explain": "The lift on platform two will be out of use for three weeks while it's replaced. The staff are mentioned because they'll help people, not because there are jobs."
+      "explain": "The elevator on platform two will be out of use for three weeks while it's replaced. The staff are mentioned because they'll help people, not because there are jobs."
     },
     {
       "id": "n3e-h-14",
@@ -1392,21 +1396,21 @@
       "id": "n3e-h-15",
       "section": "listening",
       "type": "utterance",
-      "stem": "電車で、前に立っている人が財布を落としました。なんと言いますか。",
+      "stem": "電車で、立っているお年寄りに席をゆずりたいです。なんと言いますか。",
       "script": [
         {
           "voice": "N",
-          "text": "電車で、前に立っている人が財布を落としました。なんと言いますか。"
+          "text": "電車で、立っているお年寄りに席をゆずりたいです。なんと言いますか。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "あの、財布、落ちそうですよ。",
-        "あの、財布、落としてください。",
-        "あの、財布、落としましたよ。"
+        "よかったら、座らせてもらえますか。",
+        "すみません、ここに座ってもいいですか。",
+        "よかったら、こちらに座りませんか。"
       ],
       "answer": 2,
-      "explain": "落としましたよ tells them it's already on the floor. 落ちそう is for something that's about to fall but hasn't yet."
+      "explain": "座りませんか offers the seat to the other person, and よかったら makes it easy for them to say no. 座らせてもらえますか and 座ってもいいですか both ask if you can sit down yourself."
     },
     {
       "id": "n3e-h-16",
@@ -1496,17 +1500,17 @@
       "script": [
         {
           "voice": "A",
-          "text": "もっと早く言ってくれたら、手伝ったのに。"
+          "text": "この荷物、ちょっとここに置かせてもらってもいい？"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "ありがとう。次はお願いするね。",
-        "ごめん、早く言いすぎたね。",
-        "ありがとう。手伝ってくれて助かったよ。"
+        "うん、いいよ。今、場所を空けるね。",
+        "うん、置いてくれてありがとう。",
+        "いや、まだ置いていないよ。"
       ],
       "answer": 0,
-      "explain": "手伝ったのに means they didn't get the chance to help. So thank them for the thought, not for help you never had."
+      "explain": "置かせてもらってもいい？ asks if they can leave their bag there, so you say yes and make some room. The second reply thanks them, as if they were doing you a favor."
     },
     {
       "id": "n3e-h-21",

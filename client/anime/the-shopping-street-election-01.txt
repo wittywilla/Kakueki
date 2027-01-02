@@ -29,15 +29,16 @@
 @ word 立候補[りっこうほ] | standing for election
 @ word コロッケ | a croquette
 @ word お豆腐[とうふ] | tofu
-@ word 一個[いっこ] | one (small thing)
+@ word 一丁[いっちょう] | one block (of tofu)
 @ word 試供品[しきょうひん] | a free sample
 @ word 目覚[めざ]まし時計[どけい] | an alarm clock
 @ word 街灯[がいとう] | a street light
-@ word ずれない | not to drift, to stay exact
+@ word 狂[くる]わない | (of a clock) never goes wrong, keeps perfect time
 @ word 限[かぎ]って | (に限って) only when; of all times
 @ word 限[かぎ]ります | (に限ります) is limited to
 @ word やさしく | kindly, nicely
 @ word ころ | the time when
+@ word 万年筆[まんねんひつ] | a fountain pen
 @ word 美容室[びようしつ] | a hair salon
 @ word ひばり通[どお]り | Hibari Street
 @ word 三十年[さんじゅうねん] | thirty years
@@ -68,17 +69,17 @@
 * noise none
 + xn2tally 170 100 150
 * wait 1
-江口> 花井[はない]さん 、 四票[よんひょう] 。 大森[おおもり]さん 、 四票[よんひょう] 。 ルミさん と 柴田[しばた]さん が 、 三票[さんびょう] ずつ 。 | Hanai, four votes. Ōmori, four. Rumi and Shibata, three each. | off
-花井> 合[あ]わせて 、 十四票[じゅうよんひょう] 。 店[みせ] は 十四軒[じゅうよんけん] 。 ちょうど です ね 。 | Fourteen in all. Fourteen shops. That's everybody. | off
+江口> 大森[おおもり]さん 、 四票[よんひょう] 。 花井[はない]さん 、 四票[よんひょう] 。 柴田[しばた]さん と ルミさん が 、 三票[さんびょう] ずつ 。 | {大森さん Ōmori}, {四票 four votes}. {花井さん Hanai}, {四票#2 four votes}. {柴田さん Shibata} and {ルミさん Rumi}, {三票 three votes} {ずつ each}. | off
+花井> 合[あ]わせて 、 十四票[じゅうよんひょう] 。 店[みせ] は 十四軒[じゅうよんけん] 。 ちょうど ね 。 | {合わせて Altogether}, {十四票 fourteen votes}. {店 Shops}: {十四軒 fourteen}. A {ちょうど perfect match}, {ね right}? | off
 * wait .8
 [xn2meeting mid] Eguchi gives the empty ballot box one last shake. Something rustles inside.
-jun 170 happy hold=xn2ballotbox,both
+jun 170 happy hold=xn2ballotbox,both wear=apron
 * wait .6
 * sound rattle
 jun puzzled
 * wait .8
 * sound paper
-江口> … もう 一票[いっぴょう] 、 あります=ある 。 | ...There's one more.
+江口> … もう 一票[いっぴょう] 、 あります=ある 。 | ...There {あります is} {もう+一票 one more vote}.
 * sound record-scratch
 jun shock
 * wait 1
@@ -89,43 +90,45 @@ jun shock
 * noise birds
 jun 92 plain from=left by=walk hold=xn2ballotbox,both wear=apron
 * wait .8
-江口> ひばり通[どお]り 商店街[しょうてんがい] 。 店[みせ] は 、 全部[ぜんぶ] で 十四軒[じゅうよんけん] 。 | Hibari Street. Fourteen shops, all told. | think
+江口> ひばり通[どお]り 商店街[しょうてんがい] 。 店[みせ] は 、 全部[ぜんぶ] で 十四軒[じゅうよんけん] 。 | The {ひばり通り Hibari Street} {商店街 shopping street}. {十四軒 Fourteen} {店 shops} {全部 in all}. | think
 * camera in to=jun zoom=1.7 in=.8
-江口> 三十年[さんじゅうねん] 続[つづ]けた=続ける 会長[かいちょう] が やめて 、 初[はじ]めて 選挙[せんきょ] を する こと に なった=なる 。 | The president's stepped down after thirty years. So for the first time, we're having an election. | think
+江口> 三十年[さんじゅうねん] 続[つづ]けた=続ける 会長[かいちょう] が やめて 、 初[はじ]めて 選挙[せんきょ] を する こと に なった=なる 。 | The {会長 president}, who {続けた served} for {三十年 thirty years}, {やめて stepped down}, and {こと+なった it was decided} to {する hold} an {選挙 election} for the {初めて first time}. | think
 * wait .6
 [xn2arcade wide] Four election posters stand in the middle of the street. Each candidate has drawn their own.
 + xn2posters 170 128 130
 * mark posters
-江口> 立候補[りっこうほ] した=する の は 、 四人[よにん] 。 | Four people are standing. | off
+江口> 立候補[りっこうほ] した=する の は 、 四人[よにん] 。 | {四人 Four people} {立候補+した are running}. | off
 * wait 1
-江口> そして 、 この 四人[よにん] は … とても 、 仲[なか] が 悪[わる]い 。 | And those four... really don't get along. | off
+江口> そして 、 この 四人[よにん] は … とても 、 仲[なか] が 悪[わる]い 。 | {そして And} {この these} {四人 four}... {仲 get along} {とても very} {悪い badly}. | off
 * wait .8
 [xn2arcade mid] Hanai and Ōmori, both in aprons, are arguing nose to nose.
-tomoe 92 angry wear=apron
-omori 248 angry wear=apron
+tomoe 116 angry wear=apron face=1
+omori 224 angry wear=apron face=-1
 * sound thump
-花井> ポスター の 順番[じゅんばん] は 、 店[みせ] の 古[ふる]い 順[じゅん] に 決[き]まって=決まる います=いる ！ | The posters go in order of age. The oldest shop comes first!
-大森> ばか を 言[い]え=言う ！ 声[こえ] の 大[おお]きい 順[じゅん] だ ！ | Nonsense! It goes by who has the loudest voice!
+花井> ポスター の 順番[じゅんばん] は 、 店[みせ] の 古[ふる]い 順[じゅん] に 決[き]まって=決まる います=いる ！ | The {順番 order} of the {ポスター posters} {決まって+います is settled}: {古い oldest} {店 shop} {順 first}!
+大森> ばか を 言[い]え=言う ！ 声[こえ] の 大[おお]きい 順[じゅん] だ ！ | {ばか Nonsense}! (It) {だ is} {大きい loudest} {声 voice} {順 first}!
 * camera shake
 [xn2arcade wide] Rumi and Shibata have joined in. Now there are four of them, all shouting.
 tomoe 60 angry wear=apron
 omori 138 angry wear=apron
 satsuki 216 angry from=right by=walk
 genzo 290 angry from=right by=walk
-ルミ> 新[あたら]しい 順[じゅん] で いい じゃ ない です か 。 時代[じだい] は 変[か]わる ん です よ ！ | What's wrong with newest first? Times change, you know!
-柴田> 新[あたら]しい 人[ひと] は 、 黙[だま]って いて=いる もらおう=もらう 。 | I'll thank the newcomer to keep quiet.
-ルミ> 十一年[じゅういちねん] も います=いる けど ！？ | I've been here eleven years!
-柴田> だから 、 新[あたら]しい 人[ひと] だ 。 | Exactly. A newcomer.
+ルミ> 新[あたら]しい 順[じゅん] で いい じゃ ない です か 。 時代[じだい] は 変[か]わる ん です よ ！ | {じゃ+ない+です Isn't} {新しい newest} {順 first} {いい fine}? {時代 Times} {変わる change}, you know!
+柴田> 新[あたら]しい 人[ひと] は 、 黙[だま]って いて=いる もらおう=もらう 。 | (I) {もらおう will have} the {新しい+人 newcomer} {黙って+いて keep quiet}.
+ルミ> 十一年[じゅういちねん] も います=いる けど ！？ | (I) {います have been} (here) for {十一年+も a whole eleven years}, {けど though}!?
+柴田> だから 、 新[あたら]しい 人[ひと] だ 。 | {だから That's why} (you) {だ are} a {新しい+人 newcomer}.
 * wait .8
 [xn2arcade mid] Eguchi, still holding the box, watches from the side. It's like watching tennis.
 jun 170 sweat hold=xn2ballotbox,both wear=apron
-江口> ポスター の 順番[じゅんばん] を めぐって 、 もう 一時間[いちじかん] 。 | They've been fighting over the order of the posters for an hour. | think
+江口> ポスター の 順番[じゅんばん] を めぐって 、 もう 一時間[いちじかん] 。 | {もう Already} {一時間 an hour} {めぐって over} the {順番 order} of the {ポスター posters}. | think
 * wait .6
-江口> 私[わたし] は 、 春[はる] に 帰[かえ]って=帰る きた ばかり だ 。 だれ と も 、 けんか して いない=いる 。 … だから 、 選挙[せんきょ] の 委員[いいん] に された=する 。 | I only came back in spring. I haven't fallen out with anyone. ...So they made me run the election. | think
+* mark why
+江口> 私[わたし] は 、 春[はる] に 帰[かえ]って=帰る きた ばかり だ 。 だれ と も 、 けんか して いない=いる 。 … だから 、 選挙[せんきょ] の 委員[いいん] に された=する 。 | {私 I} {ばかり only} {帰って+きた came back} in {春 spring}. (I) {けんか+して+いない haven't quarreled} with {だれ anyone}. ...{だから So} (I) {された was made} an {選挙 election} {委員 committee member}. | think
 * wait .8
 * camera in to=jun zoom=1.6 in=0
 jun plain
-江口> あの ！ 名前[なまえ] の 、 あいうえお 順[じゅん] で ！ | Excuse me! How about by name, in alphabetical order?
+* mark order
+江口> あの ！ 名前[なまえ] の 、 あいうえお 順[じゅん] で ！ | {あの Excuse me}! In {あいうえお alphabetical} {順 order}, by {名前 name}!
 [xn2arcade wide] All four of them turn and stare at the same moment. Silence.
 tomoe 50 plain wear=apron
 omori 122 plain wear=apron
@@ -134,10 +137,10 @@ genzo 276 plain
 * noise none
 * sound cricket
 * wait 1.8
-大森> … なるほど 。 | ...Huh.
-花井> … いい でしょう 。 | ...That will do.
+大森> … なるほど 。 | ...{なるほど Makes sense}.
+花井> … いい でしょう 。 | ...{いい+でしょう Very well}.
 * react tomoe nod
-柴田> 委員[いいん] は 、 かしこい な 。 | Clever, this one.
+柴田> 今度[こんど] の 委員[いいん] は 、 かしこい な 。 | The {今度 new} {委員 committee member} is {かしこい clever}.
 % コロッケ | Croquettes
 [xn2arcade mid] Ōmori comes up close to Eguchi, looks left, looks right, and holds out a plate of hot croquettes.
 * clock 13:20
@@ -145,135 +148,135 @@ genzo 276 plain
 jun 92 plain hold=none wear=apron
 omori 250 smug from=right by=walk wear=apron hold=xn2croquette,both
 * wait .5
-大森> 委員[いいん]さん 。 ちょっと 、 いい か 。 … これ は 、 内緒[ないしょ] だ ぞ 。 | Hey. Got a minute? ...This is just between us.
-花井> 聞[き]こえて=聞こえる います=いる よ ！ | I can hear you! | off
+大森> 委員[いいん]さん 。 ちょっと 、 いい か 。 … これ は 、 内緒[ないしょ] だ ぞ 。 | {委員さん Committee member}. {ちょっと+いい Got a minute}? ...{これ This} {だ is} {内緒 a secret}.
+花井> 聞[き]こえて=聞こえる います=いる よ ！ | (I) {聞こえて+います can hear} (you)! | off
 * react omori surprised
 omori sweat
 * wait .5
 omori smug
-大森> 揚[あ]げたて の コロッケ だ 。 魚屋[さかなや] だ けど な 、 うち は これ が 一番[いちばん] うまい 。 | Croquettes, straight from the fryer. I sell fish, sure, but these are the best thing in the shop.
+大森> 揚[あ]げたて の コロッケ だ 。 魚屋[さかなや] だ けど な 、 うち は これ が 一番[いちばん] うまい 。 | {揚げたて Freshly fried} {コロッケ croquettes}. (We) {だ#2 are} a {魚屋 fish shop}, {けど but} {うち our} {一番+うまい tastiest} thing is {これ this}.
 * camera in to=jun zoom=1.9 in=0
 jun love
-江口> … おいしそう=おいしい 。 | ...They smell amazing. | think
+江口> … おいしそう=おいしい 。 | ...(They) {おいしそう look delicious}. | think
 jun sweat
-江口> いや 。 委員[いいん] で ある 以上[いじょう] 、 もらえない=もらう 。 | No. I'm running the vote. I can't accept anything. | think
+江口> いや 。 委員[いいん] で ある 以上[いじょう] 、 もらえない=もらう 。 | {いや No}. {以上 As} a {委員 committee member}, (I) {もらえない can't accept} (this). | think
 * camera home in=0
 * mark bribe
-?> 大森 | 遠慮[えんりょ] する な 。 食[た]べて=食べる くれる よ な ？ | Don't be shy. You'll have one, won't you? | 江口
-- right | お気持[きも]ち は うれしい です が 、 委員[いいん] として 、 いただく わけ に は いきません=行く 。 | It's kind of you, but as the one running the election, I can't accept it.
-- near | お気持[きも]ち は うれしい です が 、 委員[いいん] として 、 いただかない=いただく わけ に は いきません=行く 。 | It's kind of you, and as the one running the election, I can't possibly not accept it. | なんだ 、 食[た]べる の か 。 … いや 、 どっち だ ？ | So you will have one! ...Wait, which is it?
-- wrong | では 、 四人[よにん] 全員[ぜんいん] から もらえば=もらう 、 公平[こうへい] です ね 。 | Well, if I take something from all four of you, that'd be fair. | なるほど ！ よし 、 みんな に 伝[つた]えて=伝える おく ！ | Good thinking! Right, I'll let the others know!
+?> 大森 | 遠慮[えんりょ] する な 。 食[た]べて=食べる くれる よ な ？ | {遠慮+する+な Don't hold back}. (You) {食べて+くれる will eat} (one), {よ+な right}? | 江口
+- right | お気持[きも]ち は うれしい です が 、 委員[いいん] として 、 いただく わけ に は いきません=行く 。 | The {お気持ち thought} {です is} {うれしい touching}, {が but} {として as} a {委員 committee member}, (I) {いただく+わけ+いきません can't accept} (it).
+- near | お気持[きも]ち は うれしい です が 、 委員[いいん] として 、 いただかない=いただく わけ に は いきません=行く 。 | The {お気持ち thought} {です is} {うれしい touching}, {が but} {として as} a {委員 committee member}, (I) {いただかない+わけ+いきません can't not accept} (it). | なんだ 、 食[た]べる の か 。 … いや 、 どっち だ ？ | {なんだ Oh}, so (you) {食べる will eat} (one). ...{いや Wait}, {どっち which}?
+- wrong | では 、 四人[よにん] 全員[ぜんいん] から もらえば=もらう 、 公平[こうへい] です ね 。 | {では Then} if (I) {もらえば accept} from {四人+全員 all four}, (it) {です is} {公平 fair}, {ね right}? | なるほど ！ よし 、 みんな に 伝[つた]えて=伝える おく ！ | {なるほど Makes sense}! {よし Right}, (I) {伝えて+おく will tell} {みんな everyone}!
 [xn2arcade mid] Five minutes later. Hanai holds out a block of tofu in both hands.
 * noise crowd
 jun 92 sweat wear=apron
 tomoe 248 happy from=right by=walk wear=apron hold=xn2tofu,both
 * wait .5
-花井> これ 、 余[あま]った=余る お豆腐[とうふ] 。 捨[す]てる より は 、 いい でしょう ？ | Some leftover tofu. Better than throwing it out, isn't it?
-江口> さっき 、 「 売[う]り切[き]れ 」 と 書[か]いて=書く ありました=ある けど 。 | A minute ago your sign said "sold out".
-花井> … 最後[さいご] の 一個[いっこ] は 、 いつも 余[あま]る の 。 | ...The last one's always left over.
+花井> これ 、 余[あま]った=余る お豆腐[とうふ] 。 捨[す]てる より は 、 いい でしょう ？ | {これ This} is {余った leftover} {お豆腐 tofu}. {いい Better} {より than} {捨てる throwing} (it) {捨てる away}, {でしょう right}?
+江口> さっき 、 「 売[う]り切[き]れ 」 と 書[か]いて=書く ありました=ある けど 。 | {さっき A little while ago}, (it) {書いて+ありました said} "{売り切れ sold out}", {けど though}.
+花井> … 最後[さいご] の 一丁[いっちょう] は 、 いつも 余[あま]る の 。 | ...The {最後 last} {一丁 block} is {いつも always} {余る left over}.
 [xn2arcade mid] Ten minutes later. Now it's Rumi, with a jar of hair wax.
 jun 92 sweat wear=apron
 satsuki 248 smug from=right by=walk hold=xn2hairwax,both
-ルミ> 試供品[しきょうひん] です 。 選挙[せんきょ] と は 、 まったく 関係[かんけい] ありません=ある 。 | It's a free sample. It has nothing whatsoever to do with the election.
-江口> 「 ルミ に 一票[いっぴょう] 」 と 、 書[か]いて=書く あります=ある けど 。 | It says "Vote for Rumi" on it.
+ルミ> 試供品[しきょうひん] です 。 選挙[せんきょ] と は 、 まったく 関係[かんけい] ありません=ある 。 | (It) {です is} a {試供品 free sample}. (It) {関係+ありません has nothing to do} with the {選挙 election} {まったく at all}.
+江口> 「 ルミ に 一票[いっぴょう] 」 と 、 書[か]いて=書く あります=ある けど 。 | (It) {書いて+あります says} "{一票 One vote} for {ルミ Rumi}", {けど though}.
 * react satsuki surprised
-ルミ> … 裏[うら] は 、 見[み]ない=見る で 。 | ...Don't look at the back.
+ルミ> … 裏[うら] は 、 見[み]ない=見る で 。 | ...{見ない+で Don't look} at the {裏 back}.
 [xn2arcade mid] Exactly ten minutes after that, Shibata arrives with an alarm clock. It's already ringing.
 jun 92 sweat wear=apron
 genzo 248 proud from=right by=walk hold=xn2alarm,both
 * sound bike-bell
-柴田> 目覚[めざ]まし時計[どけい] だ 。 正確[せいかく] だ ぞ 。 一日[いちにち] に 、 一秒[いちびょう] も ずれない 。 | An alarm clock. It's accurate, too. Doesn't lose a second in a day.
-江口> 今[いま] 、 鳴[な]って=鳴る います=いる けど … 。 | It's ringing now, though...
-柴田> … 起[お]きろ=起きる と いう こと だ 。 | ...It's telling you to wake up.
+柴田> 目覚[めざ]まし時計[どけい] だ 。 正確[せいかく] だ ぞ 。 一日[いちにち] に 、 一秒[いちびょう] も 狂[くる]わない 。 | (It) {だ is} an {目覚まし時計 alarm clock}. An {正確 accurate} one. {狂わない Never off} by {一秒+も even a second} in {一日 a day}.
+江口> 今[いま] 、 鳴[な]って=鳴る います=いる けど … 。 | (It) {鳴って+います is ringing} {今 now}, {けど though}...
+柴田> … 起[お]きろ=起きる と いう こと だ 。 | ...(It) {いう+こと means} "{起きろ wake up}".
 jun dizzy
-江口> 選挙[せんきょ] に 限[かぎ]って 、 みんな 、 やさしく なる 。 | Funny how everyone turns nice when there's an election. | think
+江口> 選挙[せんきょ] の とき に 限[かぎ]って 、 みんな 、 やさしく なる 。 | {限って Only} at {選挙 election} {とき time} does {みんな everyone} {なる turn} {やさしく nice}. | think
 % 投票[とうひょう] の 練習[れんしゅう] | A Practice Vote
-[xn2meeting wide cut=wipe] An upstairs room with tatami and three clocks, each showing a different time. Eguchi stands by the ballot box. Hanai, Shibata and Rumi wait their turn.
+[xn2meeting wide cut=wipe] An upstairs meeting room with three clocks, each showing a different time. Eguchi stands by the ballot box. Hanai, Shibata and Rumi wait their turn.
 * clock 16:00
 * noise office
 + desk 110 168 56
 + xn2ballotbox 110 150 66
-jun 46 plain wear=apron
-tomoe 176 happy wear=apron
-genzo 238 plain
-satsuki 298 happy
-江口> では 、 投票[とうひょう] の 練習[れんしゅう] を 始[はじ]めます=始める 。 本番[ほんばん] は 、 日曜日[にちようび] です 。 | Right, let's practice voting. The real one is on Sunday.
-柴田> 待[ま]て=待つ 。 今[いま] は 、 三時[さんじ] 五十八分[ごじゅうはちふん] だ 。 | Wait. It's 3:58.
-ルミ> うち の 時計[とけい] は 、 四時[よじ] 二分[にふん] です けど 。 | My clock says 4:02.
+jun 46 plain wear=apron feet=slippers
+tomoe 150 happy wear=apron feet=slippers
+genzo 204 plain feet=slippers
+satsuki 256 happy feet=slippers
+江口> では 、 投票[とうひょう] の 練習[れんしゅう] を 始[はじ]めます=始める 。 本番[ほんばん] は 、 日曜日[にちようび] です 。 | {では Now then}, (we) {始めます will start} the {投票 voting} {練習 practice}. The {本番 real one} {です is} on {日曜日 Sunday}.
+柴田> 待[ま]て=待つ 。 今[いま] は 、 三時[さんじ] 五十八分[ごじゅうはちふん] だ 。 | {待て Wait}. (It) {だ is} {三時+五十八分 3:58} {今 now}.
+ルミ> うち の 時計[とけい] は 、 四時[よじ] 二分[にふん] です けど 。 | On {うち my} {時計 clock}, (it) {です is} {四時+二分 4:02}, {けど though}.
 * sound clock-strike
 * camera in to=genzo zoom=1.8 in=0
 genzo angry
-柴田> … その 時計[とけい] は 、 うち で 買[か]った=買う もの か 。 | ...Did you buy that clock from me?
+柴田> … その 時計[とけい] は 、 うち で 買[か]った=買う もの か 。 | ...Was {その that} {時計 clock} {買った bought} at {うち my shop}?
 * camera in to=satsuki zoom=1.8 in=0
 satsuki smug
-ルミ> いいえ 。 | No.
-柴田> だろう な 。 | I thought not. | off
+ルミ> いいえ 。 | {いいえ No}.
+柴田> だろう な 。 | {だろう+な Figures}. | off
 * camera home in=0
 genzo plain
 * wait .6
 [xn2meeting mid] Hanai looks at her blank voting slip, then up at Eguchi. She seems worried.
 tomoe 248 puzzled hold=blank,r wear=apron
 jun 92 plain wear=apron
-花井> あの ね 、 江口[えぐち]さん 。 向[む]かい の 帽子屋[ぼうしや]さん 、 先月[せんげつ] 九十[きゅうじゅう] に なった=なる の 。 もう 投票[とうひょう] は できない=できる の か って 、 心配[しんぱい] して いて=いる 。 | You know, Eguchi, the hatter across the street turned ninety last month, and is worried they can't vote any more.
+花井> あの ね 、 江口[えぐち]さん 。 向[む]かい の 帽子屋[ぼうしや]さん 、 先月[せんげつ] 九十[きゅうじゅう] に なった=なる の 。 もう 投票[とうひょう] は できない=できる の か って 、 心配[しんぱい] して いて=いる 。 | {あの+ね You know}, {江口さん Eguchi}, the {帽子屋さん hatter} {向かい across the way} {なった turned} {九十 ninety} {先月 last month}. (They) {心配+して+いて are worried} (they) {できない can't} {投票 vote} {もう any more}.
 * wait .6
 * mark who
-?> 花井 | 投票[とうひょう] できる の は 、 どんな 人[ひと] です か 。 | Who's allowed to vote? | 江口
-- right | 年齢[ねんれい] を 問[と]わず 、 店[みせ] を 持[も]って=持つ いる 方[かた] なら 、 どなた でも できます=できる 。 | Anyone who has a shop here, whatever their age.
-- near | 年齢[ねんれい] に よって は 、 店[みせ] を 持[も]って=持つ いる 方[かた] でも 、 できない=できる 場合[ばあい] が あります=ある 。 | Depending on your age, you might not be able to, even if you have a shop. | まあ … 。 では 、 九十[きゅうじゅう] で は だめ な の ね ？ | Oh... So ninety's too old?
-- wrong | 私[わたし] より 若[わか]い 方[かた] に 限[かぎ]ります 。 | Only people who are younger than me. | あら 。 では 、 投票[とうひょう] する 人[ひと] は 、 だれ も いません=いる ね 。 | Goodness. Then nobody here can vote at all.
+?> 花井 | 投票[とうひょう] できる の は 、 どんな 人[ひと] な の ？ | {どんな What kind} of {人 people} {できる can} {投票 vote}? | 江口
+- right | 年齢[ねんれい] を 問[と]わず 、 店[みせ] を 持[も]って=持つ いる 方[かた] なら 、 どなた でも できます=できる 。 | {どなた+でも Anyone} who {持って+いる has} a {店 shop} {できます can}, {問わず regardless of} {年齢 age}.
+- near | 年齢[ねんれい] に よって は 、 店[みせ] を 持[も]って=持つ いる 方[かた] でも 、 できない=できる 場合[ばあい] が あります=ある 。 | {よって Depending on} {年齢 age}, {場合+あります there are cases} where {方+でも even someone} who {持って+いる has} a {店 shop} {できない can't}. | まあ … 。 では 、 九十[きゅうじゅう] で は だめ な の ね ？ | {まあ Oh my}... {では Then} {九十 ninety} is {だめ no good}, {ね right}?
+- wrong | 私[わたし] より 若[わか]い 方[かた] に 限[かぎ]ります 。 | {限ります Only} {方 people} {若い younger} {より than} {私 me}. | あら 。 では 、 投票[とうひょう] する 人[ひと] は 、 だれ も いない=いる わ ね 。 | {あら Oh}. {では Then} there's {だれ+も+いない nobody} to {投票+する vote}, {わ+ね right}?
 * react tomoe happy
 ?? 江口[えぐち] が 選挙[せんきょ] の 委員[いいん] に なった=なる の は 、 なぜ です か 。 | 帰[かえ]って=帰る きた ばかり で 、 だれ と も けんか して いない=いる から です 。 | 商店街[しょうてんがい] に 、 一番[いちばん] 長[なが]く=長い いる から です 。 | 会長[かいちょう] に なりたい=なる と 、 自分[じぶん] で 言[い]った=言う から です 。
-= posters | Everybody else has been fighting for years. Eguchi only came back in spring, so they haven't had time to fall out with anyone. | Why was Eguchi chosen to run the election?
+= why | Everybody else has been fighting for years. Eguchi only came back in spring, so they haven't had time to fall out with anyone. | Why was Eguchi chosen to run the election?
 ^ ほか の 人[ひと] たち は 、 長[なが]い 間[あいだ] けんか を して います 。 江口[えぐち] は 春[はる] に 帰[かえ]って きた ばかり な の で 、 だれ と も けんか を して いません 。
 [xn2meeting mid] Hanai and Shibata, remembering the good old days. Eguchi listens, one eyebrow up.
 jun 60 plain wear=apron
 tomoe 176 happy wear=apron
 genzo 280 happy
-花井> 前[まえ] の 会長[かいちょう] の ころ は 、 楽[らく] だった わ 。 何[なに] も しなくて も 、 うまく いって いた=いる の 。 | It was easy under the old president. Nobody did a thing, and it all just worked.
-江口> 街灯[がいとう] の 修理[しゅうり] は 、 だれ が して いた=いる ん です か 。 | Who got the street lights mended?
-柴田> いつの間[ま]にか 、 直[なお]って=直る いた=いる 。 | They'd be working again before you noticed.
-江口> お祭[まつ]り=祭り の お金[かね] は 。 | And the money for the festival?
-花井> いつの間[ま]にか 、 集[あつ]まって=集まる いた=いる わ ね 。 | It was all there before you noticed.
+花井> 前[まえ] の 会長[かいちょう] の ころ は 、 楽[らく] だった わ 。 何[なに] も しなくて も 、 うまく いって いた=いる の 。 | In the {前 last} {会長 president's} {ころ time}, (it) {だった was} {楽 easy}. {何+も+しなくて Without doing anything}, things {うまく+いって+いた went well}.
+江口> 街灯[がいとう] の 修理[しゅうり] は 、 だれ が して いた=いる ん です か 。 | {だれ Who} {して+いた did} the {街灯 street light} {修理 repairs}?
+柴田> いつの間[ま]にか 、 直[なお]って=直る いた=いる 。 | (They) {直って+いた were fixed} {いつの間にか before anyone noticed}.
+江口> お祭[まつ]り=祭り の お金[かね] は 。 | The {お金 money} for the {お祭り festival}?
+花井> いつの間[ま]にか 、 集[あつ]まって=集まる いた=いる わ ね 。 | (It) {集まって+いた had come in} {いつの間にか before anyone noticed}, {わ+ね right}?
 jun puzzled
 * camera in to=jun zoom=1.7 in=.8
-江口> いつの間[ま]にか … ？ | Before you noticed...? | think
+江口> いつの間[ま]にか … ？ | {いつの間にか Before anyone noticed}...? | think
 * mark noticed
 * wait 1
 [xn2meeting wide] Ōmori has come in too, and posts his slip with a thump. Hanai, Rumi and Shibata look at him hard.
 + desk 110 168 56
 + xn2ballotbox 110 150 66 id=box
-omori 46 proud wear=apron
-satsuki 176 angry
-tomoe 238 angry wear=apron
-genzo 298 angry
+omori 46 proud wear=apron feet=slippers
+satsuki 176 angry feet=slippers
+tomoe 238 angry wear=apron feet=slippers
+genzo 298 angry feet=slippers
 * noise none
 * sound stamp-thud
-大森> おれ の 字[じ] は 、 でかい から な 。 すぐ わかる ぞ 。 | My handwriting's nice and big. You'll know it right away.
-花井> 秘密[ひみつ] 投票[とうひょう] です よ ！ | It's supposed to be a secret ballot!
-ルミ> 十二年[じゅうにねん] 前[まえ] の 、 夏祭[なつまつ]り の カレー も そう でした=です ね 。 声[こえ] が 大[おお]きい だけ で 。 | Just like the curry at the summer festival twelve years ago. All noise.
+大森> おれ の 字[じ] は 、 でかい から な 。 すぐ わかる ぞ 。 | {おれ My} {字 writing} is {でかい big}. (You) {わかる will know} (it) {すぐ right away}.
+花井> 秘密[ひみつ] 投票[とうひょう] です よ ！ | (It) {です is} a {秘密 secret} {投票 ballot}!
+ルミ> 十二年[じゅうにねん] 前[まえ] の 、 夏祭[なつまつ]り の カレー も そう だった と 聞[き]きました=聞く けど 。 声[こえ] が 大[おお]きい だけ で 。 | (I) {聞きました heard} the {カレー curry} at the {夏祭り summer festival} {十二年 twelve years} {前 ago} {だった was} {そう like that}, {も too}. {だけ Just} a {大きい loud} {声 voice}.
 genzo shock
 tomoe shock
 * sound gong
 * wait 1
-大森> … カレー の 話[はなし] は 、 する な 。 | ...Don't talk about the curry.
-花井> … しない=する で ください 。 | ...Please don't.
-柴田> … する な 。 | ...Don't.
+大森> … カレー の 話[はなし] は 、 する な 。 | ...{話+する+な Don't talk} about the {カレー curry}.
+花井> … しない=する で ください 。 | ...{しない+で+ください Please don't}.
+柴田> … する な 。 | ...{する+な Don't}.
 * wait .8
 * camera in to=satsuki zoom=1.9 in=0
 satsuki sweat
-ルミ> … 私[わたし] 、 その 時[とき] いなかった=いる ん です けど 。 何[なに] が あった ん です か 。 | ...I wasn't here then. What happened?
+ルミ> … 私[わたし] 、 その 時[とき] いなかった=いる ん です けど 。 何[なに] が あった ん です か 。 | ...{私 I} {いなかった wasn't} (here) {その+時 then}, {けど though}. {何 What} {あった happened}?
 * wait 1.6
-&= good | 公平[こうへい] な 委員[いいん] | Fair and Square | いただくわけにはいきません means it wouldn't be right to accept. 年齢を問わず means age makes no difference.
+&= good | 公平[こうへい] な 委員[いいん] | A Fair Committee Member | いただくわけにはいきません means it wouldn't be right to accept. 年齢を問わず means age makes no difference.
 ^ 「 いただく わけ に は いきません 」 は 、 「 立場[たちば] が ある の で 、 もらう こと は できない 」 と いう 意味[いみ] です 。 「 年齢[ねんれい] を 問[と]わず 」 は 、 「 年齢[ねんれい] に 関係[かんけい] なく 」 と いう 意味[いみ] です 。
 [xn2arcade mid time=evening] The end of the day. Ōmori stands beside Eguchi with the plate, which is still full.
 * noise birds
 jun 92 happy wear=apron
 omori 248 plain wear=apron hold=xn2croquette,both
-大森> … あんた 、 お母[かあ]さん に 似[に]て=似る いる な 。 | ...You take after your mother.
+大森> … あんた 、 お母[かあ]さん に 似[に]て=似る いる な 。 | ...{あんた You} {似て+いる take after} (your) {お母さん mother}.
 jun puzzled
-江口> え ？ | Sorry?
-大森> あの 人[ひと] も 、 一度[いちど] も もらって=もらう くれなかった=くれる 。 | She'd never take one, either.
-&= oops | 公平[こうへい] な お土産[みやげ] | Equal Treatment | いただくわけにはいきません is how you turn something down when your position won't allow it. Otherwise, everybody will be very, very fair to you.
+江口> え ？ | {え Huh}?
+大森> あの 人[ひと] も 、 一度[いちど] も もらって=もらう くれなかった=くれる 。 | {あの+人 She} {一度 never once} {もらって+くれなかった took} (one), {も either}.
+&= oops | 公平[こうへい] な お土産[みやげ] | Fair Gifts | いただくわけにはいきません is how you turn something down when your position won't allow it. Otherwise, everybody will be very, very fair to you.
 ^ 立場[たちば] が ある とき は 、 「 いただく わけ に は いきません 」 と 断[ことわ]ります 。 断[ことわ]らない と 、 みんな が 公平[こうへい] に 、 何[なに] か を 持[も]って きます 。
 [xn2arcade wide time=evening] Eguchi stands in the street, behind a desk piled up with tofu, a fish, hair wax, an alarm clock and a plate of croquettes.
 * noise birds
@@ -286,70 +289,70 @@ jun 170 dizzy wear=apron
 + xn2alarm 262 134 100
 * sound put-down
 * wait .6
-江口> … 公平[こうへい] って 、 重[おも]い 。 | ...Being fair is heavy. | think
+江口> … 公平[こうへい] って 、 重[おも]い 。 | ...{公平 Fairness} is {重い heavy}. | think
 * wait 1
 &= always
-% もう 一票[いっぴょう] | One More
+% もう 一票[いっぴょう] | One More Vote
 [xn2meeting mid time=evening cut=fade] Evening. Everybody has gone home but Eguchi, who turns the ballot box over and shakes it.
 * clock 18:00
 * noise none
 jun 170 puzzled hold=xn2ballotbox,both wear=apron
 * sound rattle
 * wait .6
-江口> やはり 、 もう 一票[いっぴょう] ある 。 | There really is one more.
+江口> やっぱり 、 もう 一票[いっぴょう] ある 。 | There {ある is} {もう+一票 one more vote} {やっぱり after all}.
 * wait .8
 [tone close] The whiteboard again. Under the four names there's a new line, in red: a question mark, and one vote.
 + xn2tally15 170 100 150
-江口> 十四軒[じゅうよんけん] なのに 、 十五票[じゅうごひょう] 。 だれ か が 、 二回[にかい] 入[い]れた=入れる の か 。 | Fourteen shops, fifteen votes. Did somebody vote twice? | off
+江口> 十四軒[じゅうよんけん] なのに 、 十五票[じゅうごひょう] 。 だれ か が 、 二回[にかい] 入[い]れた=入れる の か 。 | {十四軒 Fourteen shops}, {なのに yet} {十五票 fifteen votes}. Did {だれ+か somebody} {入れた vote} {二回 twice}? | off
 * wait 1
 * mark count
-江口> いや 。 紙[かみ] は 、 一軒[いっけん] に 一枚[いちまい] しか 渡[わた]して=渡す いない=いる 。 | No. I only gave each shop one slip. | off
+江口> いや 。 紙[かみ] は 、 一軒[いっけん] に 一枚[いちまい] しか 渡[わた]して=渡す いない=いる 。 | {いや No}. (I) {しか only} {渡して+いない gave} {一枚 one slip} of {紙 paper} per {一軒 shop}. | off
 [xn2meeting wide time=evening] Eguchi lays the slips out on a desk, one by one, and then stops.
 + desk 226 168 96
 + xn2votes 226 146 90
-jun 120 puzzled wear=apron
+jun 120 puzzled wear=apron feet=slippers
 * noise crickets
 * sound paper
 * wait .8
-江口> 字[じ] を 見[み]れば=見る 、 わかる かもしれない 。 大森[おおもり]さん は … 本当[ほんとう] に でかい 。 | Maybe I can tell from the handwriting. Ōmori's... really is big.
+江口> 字[じ] を 見[み]れば=見る 、 わかる かもしれない 。 大森[おおもり]さん は … 本当[ほんとう] に でかい 。 | If (I) {見れば look} at the {字 writing}, (I) {わかる+かもしれない might know}. {大森さん Ōmori's}... is {本当 really} {でかい big}.
 * wait .8
 jun plain
-江口> 最後[さいご] の 一枚[いちまい] は … 。 | And the last one...
+江口> 最後[さいご] の 一枚[いちまい] は … 。 | The {最後 last} {一枚 one}...
 * sound paper
 [tabletop close] One voting slip. At the top it says "the person I want as president". Below that, two characters: a name.
 + xn2vote 170 100 200
 * mark name
 * wait 2
-江口> … 江口[えぐち] ？ | ...Eguchi? | off
+江口> … 江口[えぐち] ？ | ...{江口 Eguchi}? | off
 * wait 1
 [xn2meeting close time=evening] Eguchi, alone, staring at the slip.
 jun C shock wear=apron
 * sound heartbeat
-江口> 私[わたし] ？ いや 、 私[わたし] は 、 立候補[りっこうほ] して いない=いる 。 | Me? But I'm not even standing.
+江口> 私[わたし] ？ いや 、 私[わたし] は 、 立候補[りっこうほ] して いない=いる 。 | {私 Me}? {いや No}, {私#2 I} {立候補+して+いない am not running}.
 * wait 1
 jun plain
-江口> この 字[じ] … 。 古[ふる]い ペン だ 。 インク が 、 昔[むかし] の もの だ 。 | And this writing... It's an old pen. They don't make this ink any more.
+江口> この 字[じ] … 。 万年筆[まんねんひつ] だ 。 こんな インク は 、 もう 売[う]って=売る いない=いる 。 | {この This} {字 writing}... (It) {だ is} a {万年筆 fountain pen}. {こんな This kind} of {インク ink} {売って+いない isn't sold} {もう any more}.
 * wait 1.2
 [xn2arcade wide time=night cut=fade] Night. Every shop is shut. Eguchi stands outside the one with the green sign: Eguchi Stationery.
 * clock none
 * noise crickets
 jun 130 plain wear=apron
 * wait 1.5
-江口> 商店街[しょうてんがい] に 、 江口[えぐち] は … もう 一人[ひとり] 、 いた=いる 。 | There used to be... one more Eguchi on this street. | think
+江口> 商店街[しょうてんがい] に 、 江口[えぐち] は … もう 一人[ひとり] 、 いた=いる 。 | On the {商店街 shopping street}, there {いた was}... {もう+一人 one more} {江口 Eguchi}. | think
 * camera in to=jun zoom=1.7 in=1.5
 jun sad
 * wait 1
-江口> … お母[かあ]さん 。 | ...Mom.
+江口> … お母[かあ]さん 。 | ...{お母さん Mom}.
 * sound wind-chime
 * wait 2.2
-&= next | カレー 事件[じけん] | The Curry Trouble
+&= next | カレー 事件[じけん] | The Curry Incident
 [xn2arcade mid] Ōmori stands alone under the gate, sweating. He looks as if he's about to confess to a crime.
 * noise birds
 omori 170 sweat wear=apron
 * wait .6
-大森> あの 日[ひ] 、 カレー に 何[なに] が 入[はい]って いた=いる の か 。 … 知[し]って=知る いる の は 、 おれ だけ だ 。 | What was in the curry that day? ...I'm the only one who knows.
+大森> あの 日[ひ] 、 カレー に 何[なに] が 入[はい]って いた=いる の か 。 … 知[し]って=知る いる の は 、 おれ だけ だ 。 | {何 What} {入って+いた was in} the {カレー curry} {あの+日 that day}? ...{だけ Only} {おれ I} {知って+いる know}.
 ? ポスター の 順番[じゅんばん] は 、 結局[けっきょく] どう 決[き]めました=決める か 。 | 名前[なまえ] の あいうえお 順[じゅん] に しました=する 。 | 店[みせ] の 古[ふる]い 順[じゅん] に しました=する 。 | 声[こえ] の 大[おお]きい 順[じゅん] に しました=する 。
-= posters | Oldest first, loudest first, newest first... Eguchi's answer, by name, was the only one that didn't favor anybody. | How did they decide the order of the posters in the end?
+= order | Oldest first, loudest first, newest first... Eguchi's answer, by name, was the only one that didn't favor anybody. | How did they decide the order of the posters in the end?
 ^ みんな 、 自分[じぶん] が 先[さき] に なる 順番[じゅんばん] を 言[い]いました 。 江口[えぐち] の 「 あいうえお 順[じゅん] 」 だけ が 、 だれ の 味方[みかた] も して いません 。
 ? 九十歳[きゅうじゅっさい] の 帽子屋[ぼうしや]さん は 、 投票[とうひょう] できます=できる か 。 | はい 。 店[みせ] を 持[も]って=持つ いれば=いる 、 できます=できる 。 | いいえ 。 年[とし] を 取[と]りすぎて=取る います=いる 。 | いいえ 。 立候補[りっこうほ] して いない=いる から です 。
 = who | 年齢を問わず: age makes no difference. What matters is having a shop. | Can the ninety-year-old hatter vote?

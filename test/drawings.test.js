@@ -20,7 +20,7 @@ export function badPath(d) {
 const COUNTS = { translate: [1, 2], scale: [1, 2], rotate: [1, 3], skewX: [1], skewY: [1], matrix: [6] }, number = v => /^[+-]?(\d+\.?\d*|\.\d+)(e[+-]?\d+)?(%|px)?$/i.test(v);
 export function faults(svg) {
   const out = [], open = [];
-  for (const [, shut, tag, rest, self] of svg.matchAll(/<(\/?)([\w:-]+)((?:\s+[\w:-]+="[^"]*"|\s+)*)\s*(\/?)>|<[^>]*>/g)) {
+  for (const [, shut, tag, rest, self] of svg.replace(/<!--[a-z]+-->/g, '').matchAll(/<(\/?)([\w:-]+)((?:\s+[\w:-]+="[^"]*"|\s+)*)\s*(\/?)>|<[^>]*>/g)) {
     if (!tag) { out.push('a tag that can\'t be read'); continue; } if (shut) { if (open.pop() !== tag) out.push(`</${tag}> closes something else`); continue; } if (!self) open.push(tag); const seen = new Set();
     for (const [, k, v] of rest.matchAll(/([\w:-]+)="([^"]*)"/g)) {
       if (seen.has(k)) out.push(`<${tag}> has ${k} twice`); seen.add(k); if (/NaN|undefined|null|Infinity|\[object/.test(v)) out.push(`<${tag}> ${k}="${v.slice(0, 60)}"`);

@@ -15,6 +15,10 @@ test('the list and the episode files agree', () => {
 test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
   for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && t.figure), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
 });
+test('an ending that depends on one answer says which one', t => {
+  // These say it. For the others it's a note to whoever writes them, until they do.
+  const SAY = /^(new-01|hello-mike-0[1-4]|n5-0[1-3]|n4-0[1-3]|n3-0[1-3]|n1-0[1-3])\.txt$/; for (const a of ANIME) { const { warnings } = load(a); if (SAY.test(a.file)) assert.deepEqual(warnings, [], a.file); else for (const w of warnings) t.diagnostic(`${a.file} line ${w.line}: ${w.message}`); }
+});
 test('everyone who speaks has a name, a figure and a voice, and is on stage when they do', () => {
   for (const a of ANIME) { const [m] = load(a).stories; for (const x of scenes(m)) { const here = new Set((x.who || []).map(w => w[0])); for (const t of x.steps) { if (t.t === 'fig') t.off ? here.delete(t.name) : here.add(t.name); if ((t.t === 'say' || t.t === 'talk') && t.who) { const c = m.cast[t.who]; assert.ok(c, `${a.id}: ${t.who} isn't in the cast`); assert.ok(c.voice === '-' || CAST[c.voice], c.voice); if (t.figure && !['think', 'write', 'off', 'phone'].includes(t.how)) assert.ok(here.has(t.figure), `${a.id}: ${t.who} speaks without being there: ${t.en}`); if (t.as && !t.asHow) assert.ok(here.has(t.asFigure), `${a.id}: ${t.as} answers without being there`); } } }
     // Two people in one episode never share a voice.
@@ -63,3 +67,4 @@ test('English can be marked to light up with the Japanese, and a mistake is expl
   const WAITING = []; // finished before marks existed. Take a series off this list once its English is marked.
   for (const a of ANIME.filter(a => ['NEW', 'N5'].includes(a.level) && !WAITING.some(w => a.id.startsWith(`a-${w}-`)))) { const all = lines(load(a).stories[0]), marked = all.filter(t => t.at); assert.ok(marked.length > all.length * .6, `${a.id}: ${marked.length} of ${all.length} lines are marked`); for (const t of marked) assert.equal(t.at.map(x => x[0]).join(''), t.en, a.id); }
 });
+test('rain and snow still show when motion is off', () => { const css = readFileSync(new URL('../client/anime.css', import.meta.url), 'utf8'), js = readFileSync(new URL('../client/anime.js', import.meta.url), 'utf8'); assert.match(css, /prefers-reduced-motion:reduce\)\{[^@]*\.tvsky i\{top:var\(--y\)\}/); assert.match(js, /--y:\$\{/); });

@@ -51,12 +51,12 @@ ken 76 plain wear=uniform hat=rail
 * sound paper
 * wait .6
 ken down,mouth hold=n4radio,r
-ケン> はい 、 ケン です 。 七番[ななばん] の ベンチ は 、 もう 古[ふる]い です から … | Ken here. Yes, bench seven's pretty old now, so...
+ケン> はい 、 ケン です 。 七番[ななばん] の ベンチ は 、 もう 古[ふる]い です から … | {はい Yes}, (this) {です is} {ケン Ken}. {ベンチ Bench} {七番 number seven} {です#2 is} {古い old} {もう now}, {から so}...
 [station close] Mimi's ears turn toward the voice.
-mimi C puzzled ears=up wear=scarf
+mimi C puzzled ears=up
 * wait .4
 * mark half
-ケン> 金曜日[きんようび] に なくなります=なくなる 。 そして … | It'll be gone on Friday. And then... | off
+ケン> 金曜日[きんようび] に なくなります=なくなる 。 そして … | (It) {なくなります will be gone} on {金曜日 Friday}. {そして And then}... | off
 mimi shock
 * sound train-pass
 ! ゴー
@@ -71,9 +71,9 @@ ken 76 happy down,mouth hold=n4radio,r wear=uniform hat=rail
 * move train -360 200 in=2.2
 ken plain down,down
 [station close] Mimi's ears droop.
-mimi C sad ears=down wear=scarf
-ミミ> 電車[でんしゃ] の 音[おと] で 、 後[あと] は 聞[き]こえなかった=聞こえる 。 | The train was so loud that I missed the rest. | think
-ミミ> でも 、 大事[だいじ] な こと は 、 聞[き]こえた=聞こえる 。 | But I heard the part that matters. | think
+mimi C sad ears=down
+ミミ> 電車[でんしゃ] の 音[おと] で 、 後[あと] は 聞[き]こえなかった=聞こえる 。 | {で Because of} the {音 sound} of the {電車 train}, (I) {聞こえなかった couldn't hear} {後 the rest}. | think
+ミミ> でも 、 大事[だいじ] な こと は 、 聞[き]こえた=聞こえる 。 | {でも But} (I) {聞こえた heard} the {大事 important} {こと part}. | think
 * titles
 [platform wide] Mei stands in front of the notice with her lunch box. She reads it for a long time.
 * noise birds
@@ -83,53 +83,53 @@ mimi C sad ears=down wear=scarf
 mei 96 plain hold=bento,both,60
 * wait 1.4
 mei sweat
-メイ> 金曜日[きんようび] … 。 | Friday... | whisper
+メイ> 金曜日[きんようび] … 。 | {金曜日 Friday}... | whisper
 * wait .6
 [platform wide] Mei smiles, and holds up a sign.
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 + n4poster 190 126 62
 mei 96 happy hold,hold hold=memo,both
-メイ> ベンチ 、 なくなる=なくなる ね ！ でも 、 わたし は 会社[かいしゃ] が ある から 、 大丈夫[だいじょうぶ] ！ | They're taking the bench! But I've got work to go to, so I'm fine! | write
+メイ> ベンチ 、 なくなる=なくなる ね ！ でも 、 わたし は 会社[かいしゃ] が ある から 、 大丈夫[だいじょうぶ] ！ | The {ベンチ bench} {なくなる will be gone}, {ね huh}! {でも But} {わたし I} {ある have} {会社 work}, {から so} (I) am {大丈夫 fine}! | write
 [station mid] Mimi reads it. They know that it isn't fine at all.
-mimi 170 plain wear=scarf
+mimi 170 plain
 * wait .6
-ミミ> 大丈夫[だいじょうぶ] じゃない 。 メイ さん は 、 あそこ に しか 座[すわ]れない=座る 。 | It's not fine. That's the only place she has to sit. | think
+ミミ> 大丈夫[だいじょうぶ] じゃない 。 メイ さん は 、 あそこ に しか 座[すわ]れない=座る 。 | (It) {じゃない isn't} {大丈夫 fine}. {メイ Mei} {しか+座れない can only sit} {あそこ there}. | think
 mimi angry
-ミミ> あの ベンチ を 、 守[まも]ろう=守る 。 | I'm going to save that bench. | think
+ミミ> あの ベンチ を 、 守[まも]ろう=守る 。 | (I) {守ろう will protect} {あの that} {ベンチ bench}. | think
 * react mimi encourage
-% だれ が 使[つか]う の ？ | Who Uses It?
+% だれ が 使[つか]う の ？ | Who Uses (It)?
 [station wide] Mimi walks up to Ken, who's sweeping platform one.
 * noise platform
 ken 250 plain hold=mop,l,130 wear=uniform hat=rail
-mimi 110 plain from=left by=walk wear=scarf
-ミミ> あの … 七番[ななばん] の ベンチ の こと です が … | Excuse me... it's about bench seven... | whisper
+mimi 110 plain from=left by=walk
+ミミ> あの … 七番[ななばん] の ベンチ の こと です が … | {あの Excuse me}... (it) {です is} {こと about} {ベンチ bench} {七番 number seven}... | whisper
 ken puzzled
 * react ken tilt
-?> ケン | 七番[ななばん] です か 。 だれか 、 座[すわ]って=座る います か 。 | Number seven? Does anybody sit there? | ミミ
-- right | はい 。 毎日[まいにち] 使[つか]って=使う いる 人[ひと] が います 。 | Yes. There's somebody who uses it every day.
-- near | はい 。 毎日[まいにち] 使[つか]われて=使う いる 人[ひと] が います 。 | Yes. There's somebody who gets used every day. | えっ 、 人[ひと] が 使[つか]われて=使う いる ん です か ？ ベンチ じゃなくて ？ | What? Somebody's being used? Not the bench?
-- wrong | いいえ 。 だれ も 座[すわ]って=座る いません 。 | No. Nobody sits there. | では 、 なくなって=なくなる も 大丈夫[だいじょうぶ] です ね 。 | Then nobody will mind if it's gone.
+?> ケン | 七番[ななばん] です か 。 いつも 座[すわ]る 人[ひと] が います か 。 | {七番 Number seven}? {います Is there} {人 somebody} who {いつも always} {座る sits} (there)? | ミミ
+- right | はい 。 毎日[まいにち] 使[つか]って=使う いる 人[ひと] が います 。 | {はい Yes}. {います There's} {人 somebody} who {使って+いる uses} (it) {毎日 every day}.
+- near | はい 。 毎日[まいにち] 使[つか]われて=使う いる 人[ひと] が います 。 | {はい Yes}. {います There's} {人 somebody} who {使われて+いる is used} {毎日 every day}. | えっ 、 人[ひと] が 使[つか]われて=使う いる ん です か ？ ベンチ じゃなくて ？ | {えっ What}, a {人 person} {使われて+いる is being used}? {じゃなくて Not} the {ベンチ bench}?
+- wrong | いいえ 。 だれ も 座[すわ]りません=座る 。 | {いいえ No}. {だれ+も Nobody} {座りません sits} (there). | では 、 なくなって=なくなる も 大丈夫[だいじょうぶ] です ね 。 | {では Then} (it) {です is} {大丈夫 fine} {も even if} (it) {なくなって is gone}, {ね right}?
 * wait .4
 ken plain
 * wait 1
 ken happy
-ケン> そう です か 。 わかりました=わかる 。 | I see. All right, then.
+ケン> そう です か 。 わかりました=わかる 。 | {そう+か I see}. {わかりました All right}.
 ken offR by=walk
 mimi puzzled
-ミミ> … それ だけ ？ | ...That's it? | think
+ミミ> … それ だけ ？ | ...{それ That's} {だけ all}? | think
 [nightroom mid time=night cut=fade] Thursday night. Mimi sits up in the dark, and both ears shoot up.
 * noise crickets
-mimi 170 sleepy ears=down
+mimi 170 sleepy ears=down wear=pajamas
 * wait 1
 * sound thump
 ! ギギギ
 mimi shock ears=up
 * react mimi surprised
-ミミ> … 駅[えき] の 音[おと] だ 。 | ...That's from the station. | whisper
-ミミ> 何[なに]か 重[おも]い 物[もの] を 、 運[はこ]んで=運ぶ いる 。 | Somebody's moving something heavy. | think
+ミミ> … 駅[えき] の 音[おと] だ 。 | ...(It) {だ is} a {音 sound} from the {駅 station}. | whisper
+ミミ> 何[なに]か 重[おも]い 物[もの] を 、 運[はこ]んで=運ぶ いる 。 | (They) {運んで+いる are moving} {何か+物 something} {重い heavy}. | think
 mimi sad
-ミミ> … ベンチ だ 。 | ...It's the bench. | think
+ミミ> … ベンチ だ 。 | ...(It) {だ is} the {ベンチ bench}. | think
 % 金曜日[きんようび] | Friday
 [platform wide time=dawn cut=wipe] Friday morning. Where Mei always sits, there's only a pale shape on the floor. Mei stands beside it, holding her bag.
 * clock 8:08
@@ -137,30 +137,30 @@ mimi sad
 + n4marks 206 180 120 back
 mei 110 plain hold=bag,l wear=overcoat
 * wait 1.6
-メイ> … 本当[ほんとう] に 、 ない 。 | ...It's really gone. | whisper
+メイ> … 本当[ほんとう] に 、 ない 。 | ...(It) {ない is} {本当+に really} {ない gone}. | whisper
 * camera in to=mei zoom=1.6 in=1.6
 mei sad
 * wait 1
 [station wide time=dawn] Mimi has seen it, too.
-mimi 130 sad wear=scarf
+mimi 130 sad
 * wait .8
-[platform wide time=dawn] Mei quickly holds up a sign.
+[platform wide time=dawn] Mei quickly holds up a sign, as if she had never seen the notice.
 + n4marks 206 180 120 back
-mei 110 shock hold,hold hold=memo,both wear=overcoat
-?> メイ | ベンチ が ない ！ ミミ 、 何[なに]か 知[し]って=知る いる ？ | The bench is gone! Mimi, do you know anything about it? | ミミ | write
-- right | 金曜日[きんようび] に なくなる=なくなる と 、 書[か]いて=書く あった=ある よ 。 | The notice said it would be gone on Friday.
-- near | 金曜日[きんようび] に なくなる=なくなる と 、 書[か]いて=書く いた よ 。 | Somebody was writing that it'd be gone on Friday. | え ？ だれ が 書[か]いて=書く いた の ？ | Huh? Who was writing it?
-- wrong | 昨日[きのう] の 夜[よる] 、 運[はこ]ぶ 音[おと] が 聞[き]こえた=聞こえる よ 。 | I heard them carrying it away last night. | え ？ 夜[よる] も 駅[えき] に いた の ？ | Huh? You were at the station at night, too?
+mei 110 sweat hold,hold hold=memo,both wear=overcoat
+?> メイ | ベンチ が ない ！ ミミ 、 何[なに]か 知[し]って=知る いる ？ | The {ベンチ bench} {ない is gone}! {ミミ Mimi}, {知って+いる do} (you) {知って+いる know} {何か anything}? | ミミ | write
+- right | 金曜日[きんようび] に なくなる=なくなる と 、 書[か]いて=書く あった=ある よ 。 | (It) {書いて+あった was written} {と that} (it) {なくなる would be gone} on {金曜日 Friday}.
+- near | 金曜日[きんようび] に なくなる=なくなる と 、 書[か]いて=書く おいた=おく よ 。 | (I) {書いて wrote down} {おいた in advance} {と that} (it) {なくなる would be gone} on {金曜日 Friday}. | え ？ あの お知[し]らせ 、 ミミ が 書[か]いた=書く の ？ | {え Huh}? {ミミ You} {書いた wrote} {あの that} {お知らせ notice}?
+- wrong | 昨日[きのう] の 夜[よる] 、 運[はこ]ぶ 音[おと] が 聞[き]こえた=聞こえる よ 。 | (I) {聞こえた heard} the {音 sound} of (it) {運ぶ being carried} {昨日+夜 last night}. | え ？ 夜[よる] も 駅[えき] に いた の ？ | {え Huh}? (You) {いた were} at the {駅 station} at {夜 night}, {も too}?
 * wait .4
 mei plain hold,hold
 * wait .6
 [station wide time=dawn] Mimi's train has come in behind them. Its doors are open.
 * clock 8:12
 + trainopen 250 160 100 back id=open
-mimi 120 sad hold=bag,l wear=scarf
+mimi 120 sad hold=bag,l
 * sound doors
 * wait .8
-ミミ> 行[い]かなければ=行く ならない 。 もう 、 遅刻[ちこく] は できない=できる 。 | I have to go. I can't be late again. | think
+ミミ> 行[い]かなければ=行く ならない 。 もう 、 遅刻[ちこく] は できない=できる 。 | (I) {行かなければ+ならない have to go}. (I) {できない can't} be {遅刻 late} {もう again}. | think
 [platform wide time=dawn] Mei stands alone on the platform. She looks for somewhere to put her bag, and there isn't anywhere.
 * noise none
 + n4marks 206 180 120 back
@@ -171,14 +171,14 @@ mei face=-1
 mei face=1
 * wait .8
 ken 290 happy from=right by=walk wear=uniform hat=rail
-ケン> おはよう ございます 。 ベンチ を 、 お探[さが]し です か 。 | Good morning. Are you looking for the bench?
+ケン> おはよう ございます 。 ベンチ を 、 お探[さが]し です か 。 | {おはよう+ございます Good morning}. {です Are} (you) {お探し looking for} the {ベンチ bench}?
 mei shock
-メイ> い 、 いいえ ！ わたし は 、 電車[でんしゃ] に 乗[の]ります=乗る から ！ | N-no! I'm here to catch a train!
+メイ> い 、 いいえ ！ わたし は 、 電車[でんしゃ] に 乗[の]ります=乗る から ！ | {い N}-{いいえ no}! {わたし I} {乗ります am taking} a {電車 train}, {から so}...!
 * react mei surprised
-ケン> そう です か 。 電車[でんしゃ] は 、 たくさん あります=ある から ね 。 | I see. Well, there are plenty of trains.
+ケン> そう です か 。 電車[でんしゃ] は 、 たくさん 来[き]ます=来る から ね 。 | {そう+か I see}. {たくさん Lots} of {電車 trains} {来ます come}, {から+ね you know}.
 * wait .6
 * mark slowly
-ケン> どうぞ 、 ごゆっくり 。 | Please, take your time.
+ケン> どうぞ 、 ごゆっくり 。 | {どうぞ Please}, {ごゆっくり take your time}.
 * wait .6
 mei plain
 * camera in to=mei zoom=1.7 in=1.6
@@ -189,11 +189,11 @@ mei plain
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 mei 130 laugh down,ear hold=phone,r wear=overcoat
-ミミ> メイ さん は 、 一日中[いちにちじゅう] 、 あの ベンチ に いた 。 | Mei was on that bench all day long. | think
+ミミ> メイ さん は 、 一日中[いちにちじゅう] 、 あの ベンチ に いた 。 | {メイ Mei} {いた was} on {あの that} {ベンチ bench} {一日中 all day long}. | think
 mei plain down,down
-ミミ> わたし しか 、 知[し]らない=知る 。 | Nobody knows but me. | think
-&= good | おかえり と ただいま | Welcome Home, I'm Home | 書いてある is "it's written there", and 書いている is "somebody is writing it". Everybody asked just enough, and the bench came home.
-^ 「 書[か]いて ある 」 は 、 紙[かみ] に 字[じ] が ある と いう 意味[いみ] です 。 「 書[か]いて いる 」 は 、 だれか が 今[いま] 書[か]く こと です 。 みんな が ちょうど いい だけ 聞[き]いて 、 ベンチ は 帰[かえ]って きました 。
+ミミ> わたし しか 、 知[し]らない=知る 。 | {しか Only} {わたし I} {知らない know}. | think
+&= good | おかえり と ただいま | "Welcome Home" and "I'm Home" | 書いてある is "it's written there", and 書いておく is "I write it, ahead of time". Everybody asked only what they needed to, and the bench came home.
+^ 「 書[か]いて ある 」 は 、 紙[かみ] に 字[じ] が ある と いう 意味[いみ] です 。 「 書[か]いて おく 」 は 、 自分[じぶん] が 前[まえ] に 書[か]く と いう 意味[いみ] です 。 みんな が 必要[ひつよう] な こと だけ 聞[き]いて 、 ベンチ は 帰[かえ]って きました 。
 [platform wide time=evening] Evening. The bench is back, and it shines. A wet paint sign hangs on it. Mei is holding up a sign of her own.
 * clock 18:05
 * noise evening
@@ -201,12 +201,12 @@ mei plain down,down
 + n4seven 256 128 90 back
 + n4wet 196 130 76
 mei 96 love hold,hold hold=memo,both wear=overcoat
-メイ> ベンチ が 、 帰[かえ]って=帰る きた ！ | The bench came home! | write
+メイ> ベンチ が 、 帰[かえ]って=帰る きた ！ | The {ベンチ bench} {帰って+きた came home}! | write
 * react mei hop
 [station wide time=evening] Mimi has just come home from work. They write one word, and hold it up.
-mimi 170 happy hold,hold hold=sketchbook,both wear=scarf
+mimi 170 happy hold,hold hold=sketchbook,both
 * sound page-turn
-ミミ> おかえり ！ | Welcome home! | write
+ミミ> おかえり ！ | {おかえり Welcome home}! | write
 [platform wide time=evening] Mei reads it. For a moment, she doesn't move.
 * noise none
 + bench 206 156 120 back
@@ -218,31 +218,24 @@ mei plain
 * camera in to=mei zoom=1.8 in=1.4
 * wait .6
 mei happy
-メイ> … ただいま 。 | ...I'm home. | whisper
+メイ> … ただいま 。 | ...{ただいま I'm home}. | whisper
 * wait 1
 [station close time=evening] Mimi heard it, of course.
-mimi C love wear=scarf
-ミミ> 練習[れんしゅう] じゃない 「 ただいま 」 だ 。 | That one wasn't practice. | think
+mimi C love
+ミミ> 練習[れんしゅう] じゃない 「 ただいま 」 だ 。 | (It) {だ is} an "{ただいま I'm home}" that {じゃない isn't} {練習 practice}. | think
 * wait 1
-&= oops | しましま | Stripes | 書いてある is "it's written there", and would have been all Mimi needed to say. The paint was still wet, and blue looks good on Mei.
-^ 「 金曜日[きんようび] に なくなる と 、 書[か]いて あった 」 だけ で 、 大丈夫[だいじょうぶ] でした 。 ペンキ は 、 まだ 新[あたら]しかった です 。 でも 、 メイ は 青[あお] が とても 似合[にあ]います 。
-[platform wide time=evening missed=1] Evening. The bench is back, and it shines. Ken stands behind Mei with a pot of paint, and looks worried.
-* clock 18:05
-* noise evening
-+ bench 206 156 120 back
-+ n4seven 256 128 90 back
-mei 110 happy
-ken 292 sweat hold=n4paint,l,80 wear=uniform hat=rail
-ケン> あ … だれ も 座[すわ]らない=座る と 聞[き]いた=聞く ので 、 お知[し]らせ を 出[だ]しません=出す でした 。 | Oh... I heard nobody sits here, so I didn't put up a sign.
-[platform wide time=evening missed=2] Evening. Mei is holding up a sign, and looks worried.
+&= oops for=2 | しましま | Stripes | 書いてある is "it's written there", and would have been all Mimi needed to say. The paint was still wet, and blue looks good on Mei.
+^ 「 金曜日[きんようび] に なくなる と 、 書[か]いて あった 」 だけ で 、 大丈夫[だいじょうぶ] でした 。 ペンキ は 、 まだ ぬりたて でした 。 でも 、 メイ は 青[あお] が とても 似合[にあ]います 。
+[platform wide time=evening] Evening. Mei is holding up a sign, and looks worried.
 * clock 18:05
 * noise evening
 mei 110 sweat hold,hold hold=memo,both
 + bench 206 156 120 back
 + n4seven 256 128 90 back
-メイ> 夜[よる] の 駅[えき] は 、 寒[さむ]い よ ！ 家[うち] で ちゃんと 寝[ね]て=寝る ね ！ | It's cold at the station at night! Sleep at home, okay? | write
-[platform wide time=evening] Mei waves across the tracks, takes a step back, and sits down on the bench.
+メイ> 夜[よる] の 駅[えき] は 、 寒[さむ]い よ ！ 家[うち] で ちゃんと 寝[ね]て=寝る ね ！ | The {駅 station} is {寒い cold} at {夜 night}! {寝て Sleep} {ちゃんと properly} at {家 home}, {ね okay}? | write
+[platform wide time=evening] Evening. The bench is back, and it shines. Mei waves across the tracks, takes a step back, and sits down on it.
 * clock 18:05
+* noise evening
 + bench 206 156 120 back
 + n4seven 256 128 90 back
 mei 130 happy down,wave
@@ -252,7 +245,7 @@ mei pose=sit face=-1
 * sound splash
 * wait 1
 mei shock
-メイ> … ん ？ | ...Hm?
+メイ> … ん ？ | ...{ん Hm}?
 [platform wide time=evening] Mei has turned around. There are three blue stripes across the back of her blouse.
 + bench 236 156 120 back
 + n4seven 286 128 90 back
@@ -260,12 +253,21 @@ mei 120 plain back=1
 + n4stripes 120 116 82
 * sound slide-down
 * wait 1.2
-メイ> しましま に なった=なる ！ | I've got stripes! | off
+メイ> しましま に なった=なる ！ | (I) {なった turned} {しましま stripy}! | off
 * react mei laugh
+[platform wide time=evening] Ken runs up with a wet paint sign in both hands. He's too late.
++ bench 236 156 120 back
++ n4seven 286 128 90 back
+mei 70 puzzled face=1
+ken 176 shock hold,hold hold=n4wet,both,76 from=right by=run wear=uniform hat=rail face=-1
+* wait .6
+ken sweat
+ケン> あ … 「 ぬりたて 」 の 紙[かみ] を 、 今[いま] 貼[は]る ところ でした=です … 。 | {あ Oh}... (I) {でした was} {今+ところ just about} to {貼る put up} the "{ぬりたて wet paint}" {紙 sign}...
+mei laugh
 [station close time=evening] Mimi laughs so hard that their ears shake.
-mimi C laugh wear=scarf
+mimi C laugh
 * react mimi laugh
-ミミ> しまうま さん 、 おかえり ！ | Welcome home, zebra! | write
+ミミ> しまうま さん 、 おかえり ！ | {しまうま Zebra}, {おかえり welcome home}! | write
 * wait .8
 &= always
 % ケン の 仕事[しごと] | Ken's Job
@@ -278,54 +280,56 @@ ken 90 plain pose=kneel hold=brush,r,70 wear=uniform hat=rail
 + n4paint 140 178 70
 * wait 1.6
 ken happy
-ケン> … よし 。 七番[ななばん] さん 、 きれい に なりました=なる よ 。 | ...There we go. Don't you look nice, number seven. | whisper
+ケン> … よし 。 七番[ななばん] さん 、 きれい に なりました=なる よ 。 | ...{よし All right}. {七番 Number seven}, (you) {なりました turned out} {きれい beautiful}. | whisper
 * wait 1
-[station wide time=night cut=fade] Friday night. Ken stands next to Mimi, looking across the tracks.
+[station wide time=evening cut=fade] Friday evening, a little later. Ken stands next to Mimi, looking across the tracks.
+* clock 18:30
 * noise none
-mimi 110 plain wear=scarf
+mimi 110 plain hold=bag,l
 ken 230 plain wear=uniform hat=rail face=-1
-ケン> 「 なくなります=なくなる 。 そして 、 きれい に なって=なる 、 戻[もど]ります=戻る 」 。 無線[むせん] で 、 そう 言[い]いました=言う よ 。 | "It'll be gone, and then it'll come back, good as new." That's what I said on the radio.
+ケン> 「 なくなります=なくなる 。 そして 、 きれい に なって=なる 、 戻[もど]って=戻る きます=くる 」 。 無線[むせん] で 、 そう 言[い]いました=言う よ 。 | "(It) {なくなります will be gone}, {そして and then} {戻って+きます come back} {きれい+なって beautiful}." (I) {言いました said} {そう that} on the {無線 radio}.
 mimi sweat
-ミミ> … 半分[はんぶん] しか 、 聞[き]こえません=聞こえる でした 。 | ...I only heard half of it. | whisper
+ミミ> … 半分[はんぶん] しか 、 聞[き]こえません=聞こえる でした 。 | ...(I) {しか+聞こえません+でした only heard} {半分 half}. | whisper
 ken happy
-ケン> あの 人[ひと] の こと は 、 わたし も 知[し]って=知る います 。 | I know about her, too.
+ケン> あの 人[ひと] の こと は 、 わたし も 知[し]って=知る います 。 | {わたし I} {知って+います know} about {あの that} {人 person}, {も too}.
 mimi shock
 * react mimi surprised
-ケン> 毎朝[まいあさ] 、 あの ベンチ を 拭[ふ]いて=拭く います から 。 | I wipe that bench down every morning.
-ミミ> どうして 、 何[なに]も 言[い]わない=言う ん です か 。 | Why don't you say anything? | whisper
+ケン> 毎朝[まいあさ] 、 あの ベンチ を 拭[ふ]いて=拭く います から 。 | {から Because} (I) {拭いて+います wipe} {あの that} {ベンチ bench} {毎朝 every morning}.
+ミミ> どうして 、 何[なに]も 言[い]わない=言う ん です か 。 | {どうして Why} {言わない don't} (you) {言わない say} {何も anything}? | whisper
 ken plain
 * wait .6
 * mark wait
-ケン> 駅[えき] は 、 待[ま]つ 場所[ばしょ] です 。 何[なに] を 待[ま]って=待つ いる か は 、 聞[き]きません=聞く 。 | A station's a place for waiting. I don't ask what people are waiting for.
+ケン> 駅[えき] は 、 待[ま]つ 場所[ばしょ] です 。 何[なに] を 待[ま]って=待つ いる か は 、 聞[き]きません=聞く 。 | A {駅 station} {です is} a {場所 place} for {待つ waiting}. (I) {聞きません don't ask} {何 what} (people) {待って+いる are waiting for}.
 * camera in to=mimi zoom=1.8 in=1.6
 mimi plain
-ミミ> 聞[き]こえる こと と 、 わかる こと は 、 違[ちが]う 。 | Hearing something isn't the same as understanding it. | think
+ミミ> 聞[き]こえる こと と 、 わかる こと は 、 違[ちが]う 。 | {聞こえる Hearing} and {わかる understanding} are {違う different}. | think
 * wait .8
-[gate wide time=night] Mimi walks home past the ticket gate. Suddenly their ears shoot up.
+[nightroom mid time=night cut=fade] Late that night, at home. Mimi is nearly asleep. Suddenly their ears shoot up.
+* clock 0:20
 * noise crickets
-mimi 220 plain hold=bag,l wear=scarf face=-1
-mimi 130 plain by=walk in=1.6
-* wait .4
+mimi 170 sleepy ears=down wear=pajamas
+* wait 1
 mimi shock ears=up
-ケン> えー 、 みなさん 、 こんばんは ！ | Good evening, everybody! | off
+ケン> えー 、 みなさん 、 こんばんは ！ | {えー Uh}, {みなさん everybody}, {こんばんは good evening}! | off
 * wait .8
-ミミ> … みなさん ？ 終電[しゅうでん] は 、 もう 行[い]った=行く 。 駅[えき] に は 、 だれ も いない=いる 。 | ...Everybody? The last train's gone. There's nobody in the station. | think
-&= next | ケン の 冗談[じょうだん] | Ken Tells a Joke
+ミミ> … みなさん ？ 終電[しゅうでん] は 、 もう 行[い]った=行く 。 駅[えき] に は 、 だれ も いない=いる 。 | ...{みなさん Everybody}? The {終電 last train} {行った is} {もう already} {行った gone}. {いない There isn't} {だれ+も anybody} in the {駅 station}. | think
+&= next | ケン の 冗談[じょうだん] | Ken's Joke
 [platform wide time=night] Ken stands on the empty platform, holding a microphone.
-ken 170 proud hip,down hold=mic,r,80 wear=uniform hat=rail
+* clock none
+ken 170 proud hip,front hold=n4mic,r wear=uniform hat=rail
 * sound drum-roll
-ケン> 次[つぎ] の 電車[でんしゃ] は 、 まいります=まいる 。 わたし も 、 まいりました=まいる ！ | The next train is coming right up. Me, I give up!
+ケン> まもなく 、 電車[でんしゃ] が まいります=まいる 。 わたし も 、 まいりました=まいる ！ | The {電車 train} {まいります will be coming up} {まもなく shortly}. {わたし I} {まいりました give up}, {も too}!
 * wait 1.4
 ken sweat
-ケン> … だめ か 。 | ...No good, huh. | whisper
+ケン> … だめ か 。 | ...{だめ No good}, {か huh}. | whisper
 ? ミミ は 、 何[なに] を 聞[き]く こと が できません=できる でした か 。 | ベンチ が 戻[もど]って=戻る くる こと です 。 | ベンチ が 古[ふる]い こと です 。 | ベンチ が 金曜日[きんようび] に なくなる=なくなる こと です 。
 = half | A train went past right after そして, "and then". Ken was about to say the bench would come back. | What did Mimi not hear?
-^ 「 そして 」 の 後[あと] で 、 電車[でんしゃ] が 通[とお]りました 。 ケン は 、 「 きれい に なって 、 戻[もど]ります 」 と 言[い]いました 。
-? ケン は 、 どうして 「 電車[でんしゃ] は たくさん あります=ある 」 と 言[い]いました=言う か 。 | メイ が 急[いそ]がなくて=急ぐ も いい と 、 伝[つた]えたかった=伝える から です 。 | メイ に 早[はや]く 乗[の]って=乗る ほしかった=ほしい から です 。 | メイ が 時間[じかん] を 間違[まちが]えた=間違える から です 。
-= slowly | He knows that she isn't catching a train. "Plenty of trains" and ごゆっくり mean that she can stay as long as she likes. | Why did Ken say there are plenty of trains?
+^ 「 そして 」 の 後[あと] で 、 電車[でんしゃ] が 通[とお]りました 。 ケン は 、 「 きれい に なって 、 戻[もど]って きます 」 と 言[い]いました 。
+? ケン は 、 どうして 「 電車[でんしゃ] は たくさん 来[き]ます=来る 」 と 言[い]いました=言う か 。 | メイ が 急[いそ]がなくて=急ぐ も いい と 、 伝[つた]えたかった=伝える から です 。 | メイ に 早[はや]く 乗[の]って=乗る ほしかった=ほしい から です 。 | メイ が 時間[じかん] を 間違[まちが]えた=間違える から です 。
+= slowly | He knows that she isn't catching a train. "Lots of trains come" and ごゆっくり mean that she can stay as long as she likes. | Why did Ken say that lots of trains come?
 ^ ケン は 、 メイ が 電車[でんしゃ] に 乗[の]らない こと を 知[し]って います 。 だから 、 「 ごゆっくり 」 と 言[い]いました 。 駅[えき] に ずっと いて も いい と いう 意味[いみ] です 。
 ? ケン が 、 メイ に 何[なに]も 聞[き]かない=聞く の は どうして です か 。 | 駅[えき] は 待[ま]つ 場所[ばしょ] だ と 思[おも]って=思う いる から です 。 | メイ の こと を 知[し]らない=知る から です 。 | 仕事[しごと] が 忙[いそが]しい から です 。
 = wait | 何を待っているかは、聞きません. To Ken, a station is for waiting, and what for is a person's own business. | Why doesn't Ken ask Mei anything?
 ^ ケン は 、 「 駅[えき] は 待[ま]つ 場所[ばしょ] です 」 と 言[い]いました 。 何[なに] を 待[ま]って いる か は 、 その 人[ひと] の 大切[たいせつ] な こと です 。
-~ 書いてある says that writing is there because somebody put it there. 書いている says that somebody is writing. 使っている人 is a person who uses something, and 使われている人 is a person who gets used, so be careful with that one.
-^ 「 書[か]いて ある 」 は 、 だれか が 書[か]いた 物[もの] が 、 今[いま] も ある と いう 意味[いみ] です 。 「 使[つか]って いる 人[ひと] 」 は 物[もの] を 使[つか]う 人[ひと] です 。 「 使[つか]われて いる 人[ひと] 」 は 、 だれか に 使[つか]われる 人[ひと] です 。 気[き]をつけて ください 。
+~ 書いてある says that writing is there because somebody put it there. 書いておく says that you write it yourself, ahead of time, so that it's ready. 使っている人 is a person who uses something, and 使われている人 is a person who gets used, so be careful with that one.
+^ 「 書[か]いて ある 」 は 、 だれか が 書[か]いた 物[もの] が 、 今[いま] も ある と いう 意味[いみ] です 。 「 書[か]いて おく 」 は 、 後[あと] の ため に 、 自分[じぶん] で 書[か]く こと です 。 「 使[つか]って いる 人[ひと] 」 は 物[もの] を 使[つか]う 人[ひと] です 。 「 使[つか]われて いる 人[ひと] 」 は 、 だれか に 使[つか]われる 人[ひと] です 。 気[き]をつけて ください 。

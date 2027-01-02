@@ -52,7 +52,7 @@ The first time, macOS may say it can't check the file, because Kakueki isn't sig
 To skip that step, download and start Kakueki from Terminal instead. Put the version you want in the first line:
 
 ```bash
-V=0.1.1-alpha
+V=0.2.0-alpha
 curl -fLO "https://github.com/wittywilla/Kakueki/releases/download/v$V/kakueki-$V.zip"
 unzip -q "kakueki-$V.zip"
 "./Kakueki-$V/start.command"
