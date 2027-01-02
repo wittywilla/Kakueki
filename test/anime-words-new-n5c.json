@@ -11,5 +11,9 @@
   "one-photo-left": {
     "photo": "xn5cphotoshop xn5cspread xn5cphshoes xn5cphbread xn5cphbicycle xn5cphplatform xn5cphrain xn5cbakerfeet", "window": "xn5ccounter xn5cmeiroom xn5cphrain", "counter": "xn5cphotoshop xn5cbakery xn5cbakeryfloor",
     "platform": "xn5cspread xn5cphplatform xn5chalt xn5chaltfive xn5chaltnoon xn5chaltlow", "sign": "xn5cphplatform", "train": "xn5ctrain xn5ctrainopen", "doors": "xn5ctrainopen", "clock": "xn5chalt xn5chaltfive xn5chaltnoon", "track": "xn5chalt xn5chaltfive", "uniform": "station", "child": "hina", "rain": "xn5cspread xn5cphrain", "apron": "xn5cphshoes xn5cbakerfeet", "bag": "xn5cbreadbag", "desk": "xn5cmeiroom", "bicycle": "xn5credbike xn5cgreenbike xn5cphbicycle xn5cspread xn5cnameplate", "wheels": "xn5cbikeshop xn5cphbicycle", "basket": "xn5cgreenbike", "shadows?": "xn5cphplatform xn5cshadowmei xn5cdot"
+  },
+  "can-you-swim": {
+    "kickboard": "xn5ckickboard", "rice ball": "xn5conigiri", "pool": "xn5cpooldry xn5cpool xn5cpoolin xn5cunder xn5cpoollobby", "splash": "xn5csplash", "bubbles": "xn5cbubbles", "notice": "xn5clastsign", "(?:swimming )?caps": "swim",
+    "water(?!,)": "xn5cpool xn5cpoolin xn5cunder xn5cwater", "finger": "noa", "child": "noa"
   }
 }

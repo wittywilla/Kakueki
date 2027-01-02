@@ -37,4 +37,5 @@ export const ANIME = [
   { id: 'a-one-photo-2', level: 'N5', series: 'one-photo-left', showJa: 'あと 一枚[いちまい]', show: 'One Photo Left', n: 2, title: '正直[しょうじき] な パン', en: 'Honest Bread', mins: 4, file: 'one-photo-left-02.txt', star: ['mei', 'boss'], bg: 'xn5cbakery' },
   { id: 'a-one-photo-3', level: 'N5', series: 'one-photo-left', showJa: 'あと 一枚[いちまい]', show: 'One Photo Left', n: 3, title: '赤[あか]い 自転車[じてんしゃ]', en: 'The Red Bicycle', mins: 4, file: 'one-photo-left-03.txt', star: ['mei', 'gran'], bg: 'xn5cbikeshop' },
   { id: 'a-one-photo-4', level: 'N5', series: 'one-photo-left', showJa: 'あと 一枚[いちまい]', show: 'One Photo Left', n: 4, title: '誰[だれ]も いません', en: 'Nobody on the Platform', mins: 5, file: 'one-photo-left-04.txt', star: ['mei', 'jii'], bg: 'xn5chaltfive' },
+  { id: 'a-can-swim-1', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 1, title: '泳[およ]げます か', en: 'Can You Swim?', mins: 5, file: 'can-you-swim-01.txt', star: ['penda', 'boss'], bg: 'xn5cpool' },
 ];
