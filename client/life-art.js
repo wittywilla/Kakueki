@@ -66,5 +66,5 @@ export const lifeFrames = d => {
 export const PINS = {
   ...PINS2,
   'gate-in': { at: [80, 206], past: [338, 206] }, 'gate-out': { at: [80, 206], past: [338, 206] },
-  'vending-room': { at: [282, 206], flip: true }, 'topup-room': { at: [286, 204], flip: true }, 'card-room': { at: [204, 198], w: 66 }, 'halt-room': { at: [112, 200], w: 70, out: [262, 202] },
+  'vending-room': { at: [190, 212], w: 96, point: true }, 'topup-room': { at: [178, 210], w: 88, point: true }, 'card-room': { at: [204, 198], w: 66 }, 'halt-room': { at: [112, 200], w: 70, out: [262, 202] },
 };

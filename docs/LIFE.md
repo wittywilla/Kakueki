@@ -77,6 +77,81 @@ Lessons say "often" and "in many places" where towns, companies or schools diffe
 
 Customs for weddings, funerals and shrines vary by region, family and faith. These pages say "often" on purpose.
 
+## Shrines and temples, checked 1 January 2027
+
+Official pages only. They were read through a tool that sums pages up, so someone should compare the key lines with the pages themselves.
+
+| What the lessons say | Source | How sure |
+|---|---|---|
+| Bow at the gate, keep to the side of the path, rinse your hands, two bows, two claps, one bow | tokyo-jinjacho.or.jp, `/sanpai/`; jinjahoncho.or.jp, `/omairi/sanpai/` | Read |
+| Form matters less than a shrine's own rules and not getting in people's way | jinjahoncho.or.jp, `/omairi/sandou/` | Read |
+| Four claps at Izumo Ōyashiro | izumooyashiro.or.jp, `/archives/faq/7898` | Read |
+| Paper fortunes, plaques, charms and the shrine seal | jinjahoncho.or.jp, `/omairi/omikuji/`, `/ema/`, `/omamori/`, `/goshuin/` | Read |
+| At a temple: bow at the gate, join your hands, and how incense is offered differs by school | jodo.or.jp, `/tips/sanpai/`; koyasan.or.jp, `/en/guidance/`; kiyomizudera.or.jp | Read |
+| Ask before ringing a bell, and never ring it after praying | 88shikokuhenro.jp, `/en/basic-knowledge/worship-method/` | Read, for that pilgrimage only |
+| Sitting meditation | sotozen-net.or.jp, `/propagation/zazentop/saho`; rinnou.net, `/faq/` | Read |
+| "Don't clap at a temple", staying quiet near a funeral, not treading on the sill | No official page says so. Guides only show joined hands | Not checked |
+
+## Practice at home, checked 1 January 2027
+
+| What the lessons say | Source | How sure |
+|---|---|---|
+| The household shelf: rice, salt and water, and the family eats what was offered | jinjahoncho.or.jp, `/omatsuri/kamidana/`; tokyo-jinjacho.or.jp, `/qa/kateisaishi/02/` | Read |
+| Household altars differ by school: how many sticks, standing or lying, and how the bell is used | sotozen-net.or.jp, `/ceremony/memorial/obutsudan`; hongwanji.or.jp, `/faq/list.html`; higashihonganji.or.jp, `/faq/` | Read |
+| Obon in July or August, by region. Welcoming fires, and animals made from vegetables in some homes | sotozen-net.or.jp, `/ceremony/annual` | Read |
+| Many homes do none of this | | Not checked |
+
+## Lessons and clubs, checked 1 January 2027
+
+| What the lessons say | Source | How sure |
+|---|---|---|
+| Three ways of starting a lesson, and the pupil on duty who leads it | The handbooks of schools in Kure, Ōta (Tokyo), Nikkō and Nanjō | Read. Every school has its own words |
+| 45 minutes at elementary school, 50 after that | mext.go.jp | Read |
+| At university: attendance by card, code, roll call or not at all, classes called off, and 90 minutes as an example | kyoto-su.ac.jp, `/support/lesson/jugyo/`; omu.ac.jp, attendance guide; meiji.ac.jp, student FAQ | Read |
+| Clubs are each student's own choice. Rest at least every 30 minutes in hard exercise, drink often, and no violence or harassment | mext.go.jp, club guidelines of December 2025 | Read |
+| Weekend clubs move to community clubs from April 2026 to March 2032 | The same guidelines | Read |
+| How older and younger students speak to each other, calls in practice, the tea club's order | | Not checked |
+
+## A year of visits, checked 1 January 2027
+
+Each place's own site, or its city, prefecture or archive. The story links to them. We took facts only, in our own words: no text, photos, crests, charms or seals. Naming a place isn't an endorsement, and none has a connection with Kakueki.
+
+| Place | Page |
+|---|---|
+| Meiji Jingu, Tokyo (shrine) | https://www.meijijingu.or.jp/hatsumoude/ |
+| Naritasan Shinshōji, Chiba (temple) | https://www.naritasan.or.jp/about/qa/ |
+| Hie Shrine, Tokyo (shrine) | https://www.hiejinja.net/gokigan-guide/shitigosan/ |
+| Tōdai-ji, Nara (temple) | https://www.todaiji.or.jp/event/ |
+| Shitennō-ji, Osaka (temple) | https://www.shitennoji.or.jp/event/3/ |
+| Zōjō-ji, Tokyo (temple) | https://www.zojoji.or.jp/event/ev_urabone.html |
+| Shitennō-ji, Osaka (temple) | https://www.shitennoji.or.jp/event/8/ |
+| Chion-in, Kyoto (temple) | https://www.chion-in.or.jp/special/joya |
+| Kitano Tenmangū, Kyoto (shrine) | https://kitanotenmangu.or.jp/sanpai-gokito/gokito/ |
+| Dazaifu Tenmangū, Fukuoka (shrine) | https://www.dazaifutenmangu.or.jp/faq |
+| Nishiarai Daishi, Tokyo (temple) | https://www.nishiaraidaishi.or.jp/yakuyoke/ |
+| Cabinet Office, public holidays | https://www8.cao.go.jp/chosei/shukujitsu/gaiyou.html |
+| Sapporo Snow Festival, Hokkaido | https://www.snowfes.com/about/history/ |
+| Aomori Nebuta, Tohoku | https://www.nebuta.jp/know/origin/origin.html |
+| Takayama Festival, Gifu | https://www.city.takayama.lg.jp/kurashi/1000021/1000119/1000847/1000915/1000941.html |
+| Gion Festival, Kyoto | https://www.yasaka-jinja.or.jp/event/gion/ |
+| Kangen-sai, Hiroshima | https://www.itsukushimajinja.jp/jp/event.html |
+| Awa Odori, Tokushima | https://www.city.tokushima.tokushima.jp/smph/kankou/awaodori/index.html |
+| Hakata Gion Yamakasa, Fukuoka | https://www.hakatayamakasa.com/61840.html |
+| Nanjō City, Sēfa Utaki, Okinawa | https://www.city.nanjo.okinawa.jp/kanko_bunka/bunka/1627607421/ |
+| Okinawa Prefectural Archives, Shīmī | https://www.archives.pref.okinawa.jp/news/that_day/1027 |
+| Okinawa Prefectural Archives, Kyūbon | https://www.archives.pref.okinawa.jp/news/that_day/4946 |
+| Okinawa Zentō Eisā Festival | https://www.zentoeisa.com/about-eisa.html |
+
+Left out because no official page could be opened: Hokkaidō Jingū's festival (the site's certificate had expired). There's no festival from Kanto beyond the Tokyo and Chiba visits.
+
+Obon is July 13 to 15 at Zōjō-ji and August at Shitennō-ji. Sēfa Utaki had building work until about 5 January 2027, and part of it is closed to visitors.
+
+## Weddings and farewells, checked 1 January 2027
+
+| What the lessons say | Source | How sure |
+|---|---|---|
+| Gift envelopes and amounts, set fees, words to avoid in a speech, what to wear to a wake, offering incense, letters of condolence | General knowledge | Not checked |
+
 ## Landmarks: what we drew, and what we checked
 
 Japan's Copyright Act, article 46, lets people use pictures of buildings and of art that is always outdoors, with four exceptions. They include copying a sculpture, putting up the same building, and copying a work only to sell the copies. We read it in English at cric.or.jp on 1 January 2027. All the places below are also far older than the term of protection, which is 70 years after the maker's death. This is our reading, not legal advice.
