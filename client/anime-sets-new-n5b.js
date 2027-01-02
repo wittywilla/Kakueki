@@ -150,3 +150,31 @@ SET_PLACES.xn5bdarkalley = wide => wide ? darkAlley + floor('#3C3A58') : near(da
 SET_PLACES.xn5byellowwindow = wide => { const s = all('#25254A') + many(12, i => o((i * 61) % 340, 8 + (i * 31) % 60, 1.3, 1.3, '#FFF3C4', 0)) + b(160, 62, 120, 90, '#3E3A5E', 0, 2.6) + p('M146 64L220 18L294 64z', '#332F52', 2.6) + b(194, 82, 52, 46, '#FFD95C', 1, 2.6) + p('M208 128q0-18 13-18t13 18z', '#3A3648', 0) + o(221, 102, 9, 10, '#3A3648', 0) + p('M229 100l10 3l-10 3z', '#3A3648', 0) + L('M194 82h52v46h-52z', 2.6); return wide ? s + floor('#2F2C4E') : near(s); };
 add('xn5bblank', b(-40, -28, 80, 56, '#FFFEFA', 1, 2.2) + `<g transform="translate(54 4) rotate(12)">${b(-3, -26, 6, 44, '#3F5484', 2, 1.8) + p('M-3 18h6l-3 8z', '#F4E3C4', 1.6)}</g>`, [120, 64]);
 add('xn5bsheet', b(-24, -17, 48, 34, '#FFFEFA', 1, 2.2), [50, 36]);
+
+// ---------- My Family Is Big ----------
+// The hall outside the only toilet in the house. The little window over the door frame shows red when somebody's in.
+const wcSign = (used, x = 262, y = 40) => b(x - 24, y, 48, 20, '#FFFEFA', 3, 2) + say(x, y + 15, 12, 'トイレ') + o(x + 15, y + 74, 5, 5, used ? RED : '#4F9A5B', 1.8);
+const wcDoor = (used, open) => b(228, 30, 68, 122, '#B98050', 0, 2.8) + (open ? b(235, 37, 54, 115, '#E6F0F2', 0, 2) + b(246, 58, 32, 36, '#BFE3F4', 1, 2.2) + L('M262 58v36', 1.6) + p('M248 152V128Q248 120 262 120T276 128V152z', '#FFFFFF', 2.2) + b(244, 112, 36, 12, '#FFFFFF', 4, 2.2) : b(235, 37, 54, 115, '#DDAA70', 0, 2.2) + wcSign(used, 262, 50) + o(244, 104, 3, 3, K, 0));
+const hall = (used, open) => all('#F8EBD0') + flat(-60, 110, 460, 42, '#E9D3AC') + L('M-60 110H400', 1.8, '#C9A97A') + wcDoor(used, open);
+for (const [n, u, op] of [['hall', 0, 0], ['hallused', 1, 0], ['hallopen', 0, 1]]) SET_PLACES['xn5b' + n] = wide => wide ? hall(u, op) + floor('#D2A56F') : near(hall(u, op));
+// The breakfast room: one very long low table.
+const dining = all('#FBF1DC') + b(20, 22, 74, 58, '#CDEBF7', 2, 2.6) + L('M57 22v58M20 51h74', 1.8) + b(250, 14, 70, 74, '#E3BE8C', 1, 2.4) + L('M250 50h70M285 14v74', 1.8) + o(279, 32, 2, 2, K, 0) + o(291, 32, 2, 2, K, 0) + o(150, 36, 17, 17, '#FFFEFA', 2.4) + L('M150 36V25M150 36l-3.5 6', 2);
+SET_PLACES.xn5bdining = wide => wide ? dining + floor('#DDBB82') : near(dining);
+const nigiri = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">` + p('M0-14Q3-14 5-11L14 3Q15 8 10 8H-10Q-15 8-14 3L-5-11Q-3-14 0-14z', '#FFFEFA', 2) + b(-5, -1, 10, 9, '#2F3A34', 1, 1.2) + '</g>';
+add('xn5blongtable', b(-150, -6, 300, 10, '#C58F5E', 3, 2.6) + L('M-138 4v16M138 4v16', 5), [300, 30]);
+for (const n of [10, 9, 3, 1]) add('xn5bnigiri' + n, p(`M${-n * 12 - 10} 8H${n * 12 + 10}L${n * 12} 15H${-n * 12}z`, '#7FA9C8', 2.2) + many(n, i => nigiri(-(n - 1) * 12 + i * 24, 0)), [n * 24 + 24, 32]);
+add('xn5bnoplate', p('M-130 8H130L120 15H-120z', '#7FA9C8', 2.2) + o(-20, 5, 2, 1.6, '#FFFEFA', 1) + o(34, 5, 2, 1.6, '#FFFEFA', 1), [264, 26]);
+add('xn5bleaf', p('M0 16Q-20 4-14-12Q-8-22 0-26Q8-22 14-12Q20 4 0 16z', '#7DB46C', 2.2) + L('M0 22V-18M0 4l-8-7M0 4l8-7M0-6l-6-6M0-6l6-6', 1.5, '#3F7A43'), [34, 50], [0, 18, 60, 0]);
+add('xn5broll', o(0, 0, 18, 16, '#FFFEFA', 2.2) + o(0, 0, 6, 5, '#E3BE8C', 1.8) + p('M17 2V26H33V-6Q26-16 12-11', '#FFFEFA', 2) + L('M21 14h8', 1.2, '#C9C8CC'), [54, 44], [0, 8, 56, 0]);
+add('xn5btimer', b(-20, -14, 40, 28, '#4A4658', 3, 2.4) + o(0, 0, 10, 10, '#9CC9E8', 2.2) + o(0, 0, 4, 4, '#2A2433', 0) + b(-14, -19, 12, 6, '#8C8B92', 1, 1.8) + o(14, -8, 2.2, 2.2, RED, 0) + L('M0 14V62M0 20L-18 62M0 20L18 62', 3), [44, 84]);
+
+const towel = (x, y, c) => b(x - 16, y - 9, 32, 9, c, 3, 2) + L(`M${x - 9} ${y - 9}v9`, 1.4, '#FFFFFF');
+add('xn5btowels', ['#F4A3B5', '#9CC9E8', '#FFD56B', '#A9D18E', '#C9A7E0'].flatMap((c, i) => [towel(-18, -i * 9, c), towel(18, -i * 9, ['#E98B4A', '#FFFEFA', '#7FA9C8', '#D8434E', '#DDAA70'][i])]).join(''), [72, 52]);
+const quiet = all('#DDE3E6') + b(28, 20, 74, 84, '#AFC0CC', 0, 2.6) + L('M46 20v84M84 20v84', 1.6, '#8EA3B2') + L('M65 20v84', 2.4) + o(170, 40, 16, 16, '#FFFEFA', 2.4) + L('M170 40V29M170 40l-6 3.500', 2) + b(244, 30, 62, 122, '#C3CCD1', 0, 2.6) + b(250, 36, 50, 116, '#8C9AA6', 0, 1.8);
+SET_PLACES.xn5bquietroom = wide => wide ? quiet + floor('#BFC7C4') : near(quiet);
+const nextDoor = lawn + b(150, 46, 150, 106, '#E6E2D8', 0, 2.8) + p('M136 48L225 6L314 48z', '#6E7C8C', 2.8) + [168, 246].map(x => b(x, 64, 36, 34, '#AFC0CC', 1, 2.4) + L(`M${x + 9} 64v34M${x + 27} 64v34`, 1.5, '#8EA3B2') + L(`M${x + 18} 64v34`, 2)).join('') + b(208, 86, 34, 66, '#9A8468', 1, 2.6) + o(236, 120, 2, 2, K, 0);
+SET_PLACES.xn5bnextdoor = wide => wide ? nextDoor + floor(road) : near(nextDoor);
+// The family photo: nine rabbits and one red hat.
+const bun = (x, y, k, fur, shirt, eyes = 'dot') => `<g transform="translate(${x} ${y}) scale(${k})">` + p('M-16 44Q-16 16 0 16T16 44z', shirt, 2.2) + p('M-9-12Q-14-44-8-46T-2-14z', fur, 2.2) + p('M9-12Q14-44 8-46T2-14z', fur, 2.2) + o(0, 0, 16, 15, fur, 2.2) + (eyes === 'dot' ? o(-6, -1, 1.8, 2.2, K, 0) + o(6, -1, 1.8, 2.2, K, 0) : L('M-9 0q3 3 6 0M3 0q3 3 6 0', 1.8)) + L('M-3 6q3 3 6 0', 1.6) + '</g>';
+add('xn5bfamilyphoto', b(-62, -46, 124, 92, '#FFFEFA', 2, 2.4) + b(-55, -39, 110, 72, '#F8EBD0', 0, 1.4) + [[-43, -8, 'gray', '#8C9460', 'shut'], [-22, -10, 'white', '#9A7CC0'], [0, -10, 'brown', '#3F5484'], [22, -10, 'cream', '#3F9C94'], [43, -8, 'golden', '#565A6C', 'shut']].map(([x, y, f, s, e]) => bun(x, y, .5, { gray: '#A7ABB8', white: '#F7F3EC', brown: '#9A6A48', cream: '#F3DFC3', golden: '#E3A85A' }[f], s, e)).join('') + [[-38, 14, '#5A5668', '#F29A55'], [-17, 16, '#F3DFC3', '#6C9BD2'], [4, 16, '#9A6A48', '#6FAE6B'], [23, 14, '#A7ABB8', '#FFD15C']].map(([x, y, f, s]) => bun(x, y, .4, f, s)).join('') + `<g transform="translate(41 20) scale(.4)">${p('M-15 34Q-15 15 0 15T15 34z', '#E0574A', 2.2)}${o(0, 0, 16, 14, '#8A5F45', 2.2)}${p('M-15-3Q-10 6-3 1M15-3Q10 6 3 1', '#54392F', 1.2)}${o(-6, 0, 1.8, 2.2, W, 0)}${o(6, 0, 1.8, 2.2, W, 0)}${p('M-17-5Q-14-22 2-22T17-5z', '#E0574A', 2.2)}${L('M-3 7q3 3 6 0', 1.6)}</g>` + flat(-55, 33, 110, 1, '#C9A97A'), [124, 92]);
+add('xn5bfuton', b(-84, -12, 168, 24, '#FFFEFA', 6, 2.6) + b(-82, -24, 46, 16, '#E6EEF5', 7, 2.4) + L('M-30-4H78M-30 4H78', 1.4, '#C9C8CC'), [176, 44]);

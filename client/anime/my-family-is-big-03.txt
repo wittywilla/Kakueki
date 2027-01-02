@@ -1,0 +1,208 @@
+# a-n5-mfb-3 | N5 | 写真[しゃしん] | The Photo
+@ kind anime
+@ series my-family-is-big 3
+@ subtitles on
+@ person jiji animal=rabbit,gray looks=masculine age=older top=kimono,olive,brown glasses=half
+@ person baba animal=rabbit,white looks=feminine age=older top=cardigan,purple,cream legs=longskirt,brown
+@ person papa animal=rabbit,brown looks=masculine age=adult top=suit,navy,blue legs=pants,navy
+@ person mama animal=rabbit,cream looks=feminine age=adult top=dress,teal
+@ person ichiko animal=rabbit,golden looks=feminine age=teen top=blazer,charcoal,red legs=pleats,gray
+@ person jiro animal=rabbit,charcoal looks=masculine age=teen top=hoodie,orange,white legs=jeans,blue
+@ person mitsu animal=rabbit,cream looks=feminine age=child top=overalls,blue,yellow shoes=red
+@ person yotsuba animal=rabbit,brown looks=masculine age=child top=stripes,green legs=shorts,navy
+@ person goma animal=rabbit,gray looks=either age=small top=tee,yellow legs=shorts,red
+@ person pon animal=tanuki,brown looks=masculine age=small top=sweater,red legs=shorts,navy
+@ cast おじいさん jiji J Grandpa
+@ cast おばあさん baba G Grandma
+@ cast お父さん papa B Dad
+@ cast お母さん mama L Mom
+@ cast いちこ ichiko W Ichiko
+@ cast じろう jiro H Jiro
+@ cast みつ mitsu M Mitsu
+@ cast よつば yotsuba Y Yotsuba
+@ cast ごま goma F Goma
+@ cast ポン pon E Pon
+@ about A family photo with one face too many. Mitsu asks who it is, and everybody says it's somebody else's friend.
+@ stamp soft double #4A4658 #F0BE3C | 写真 | SAY CHEESE | timer 50 50 110
+@ word えっ | huh?
+@ word あっ | oh!
+@ word うち | a house; home
+@ word うさぎ | a rabbit
+@ word お父[とう]さん | Dad
+@ word お母[かあ]さん | Mom
+@ word おじいさん | Grandpa
+@ word おばあさん | Grandma
+@ word しーっ | shh!
+@ word さあ | well; come on
+@ word 九人[きゅうにん] | nine people
+@ word 十人[じゅうにん] | ten people
+@ word ポン | Pon
+@ word チーズ | cheese
+@ word となり | next to; next door
+@ word 八人[はちにん] | eight people
+@ word もう | already; oh, come on
+@ word だれか | somebody
+% みんな います=いる か | Is Everybody Here?
+[xn5bdining wide] Sunday. Dad has put a camera on three legs, and he's very proud of it.
+* noise home
+papa 262 proud k=.86
+mama 50 happy k=.86
+mitsu 110 plain k=.86
++ xn5btimer 196 162 96
+お父さん> 家族[かぞく] の 写真[しゃしん] を 、 撮[と]ります=撮る よ ！ | I'm going to take a family photo!
+* wait .6
+* sound running
+[xn5bdining wide] Everybody runs in from everywhere and squeezes up.
+* noise crowd
+jiji 20 happy k=.62
+baba 55 happy k=.62
+mama 90 happy k=.62
+ichiko 124 proud k=.62
+jiro 156 angry k=.62
+mitsu 186 plain k=.62
+yotsuba 244 laugh from=right by=run in=.8 k=.62
+goma 214 laugh from=right by=run in=1 k=.62
+いちこ> もう ！ じろう 、 大[おお]きい です ！ | Oh, come on! Jiro, you're too big!
+じろう> 大[おお]きく=大きい ない です ！ | I'm not big!
+* titles
+[xn5bdining mid] Mom looks around the room, over everybody's ears.
+* noise crowd
+mitsu 92 plain
+mama 250 puzzled k=1.3
+?> お母さん | みつ 、 みんな 、 います=いる か 。 | Mitsu, is everybody here? | みつ
+- right | はい 、 みんな 、 います=いる 。 | Yes, everybody's here.
+- near | はい 、 みんな 、 あります=ある 。 | Yes, everybody's here. | 「 あります=ある 」 ？ わたし たち は 、 おにぎり じゃ ない です よ 。 | あります? We aren't rice balls, you know.
+- wrong | いいえ 、 だれ も 、 いません=いる 。 | No, nobody's here. | えっ ？ では 、 わたし は 、 だれ です か ！ | What? Then who am I?
+[xn5bdining wide missed=1] Mom counts the ears herself, and divides by two.
+mama 70 dizzy k=.86
+yotsuba 150 laugh k=.86
+goma 200 laugh k=.86
+mitsu 250 sweat k=.86
+* wait .8
+お母さん> 耳[みみ] が 、 たくさん … 。 | So many ears...
+* wait .6
+% はい 、 チーズ ！ | Say Cheese!
+[xn5bdining wide] Dad presses the button. A red light blinks. He runs.
+* noise none
++ xn5btimer 196 162 96
+papa 260 happy k=.86
+* sound clock-tick
+* wait .5
+papa 60 shock by=run in=1
+* sound clock-tick
+* wait .5
+お父さん> はい 、 チーズ ！ | Say cheese!
+* sound camera-shutter
+* wait .8
+[tabletop close] The photo. Grandpa has his eyes shut, and so does Ichiko. And in the front row, next to Goma, there's somebody small in a red hat.
+* noise none
++ xn5bfamilyphoto 170 100 205
+* sound paper
+* wait 2
+みつ> … 一人[ひとり] 、 二人[ふたり] … 。 | ...One, two... | off
+* wait 1.4
+[xn5bdining mid] Mitsu and Dad look at the photo together.
+* noise home
+mitsu 92 shock
+papa 250 happy k=1.3
++ xn5bfamilyphoto 170 172 62
+?> お父さん | いい 写真[しゃしん] です ね 。 何人[なんにん] 、 います=いる か 。 | It's a good photo. How many of us are there? | みつ
+- right | 十人[じゅうにん] 、 います=いる 。 | There are ten.
+- near | 十[とお] 、 います=いる 。 | There are ten of them. | 十[とお] ？ おにぎり です か 。 人[ひと] です よ 。 | Ten what? Rice balls? We're people.
+- wrong | 九人[きゅうにん] 、 います=いる 。 | There are nine. | … はい 。 九人[きゅうにん] です ね 。 九人[きゅうにん] 。 | ...Yes. That's right, nine. Nine.
+&= good | 十人[じゅうにん] | Ten | People are 十人, and things are 十. Mitsu counted right, and Dad went a funny color.
+^ 写真[しゃしん] は 、 うそ を 言[い]いません 。
+[xn5bdining mid] Dad stops smiling. He looks at the photo again.
+* noise home
+mitsu 92 plain
+papa 250 sweat k=1.3
++ xn5bfamilyphoto 170 172 62
+* wait 1
+お父さん> … カメラ が 、 古[ふる]い です ね 。 | ...It's an old camera, you know.
+* sound cricket
+mitsu puzzled
+* wait 1
+&= oops | 九人[きゅうにん] です ね | Nine, That's Right | The photo has ten people in it: 十人います. 十 by itself is for things, and 九人 is one short.
+^ もう 一度[いちど] 、 見[み]て ください 。 赤[あか]い 帽子[ぼうし] の 子[こ] が います 。
+[xn5bdining mid] Dad answers very fast, and doesn't look at the photo at all.
+* noise home
+mitsu 92 puzzled
+papa 250 sweat k=1.3
++ xn5bfamilyphoto 170 172 62
+お父さん> 九人[きゅうにん] です 。 はい 、 終[お]わり ！ | Nine. Right, that's that!
+* wait .6
+mitsu angry
+みつ> お父[とう]さん 。 ここ に 、 だれか 、 います=いる 。 | Dad, there's somebody right here.
+* sound sad-sting
+papa dizzy
+* wait 1
+&= always
+% だれ の 友達[ともだち] です か | Whose Friend Is That?
+[xn5bhall mid] Mitsu shows the photo to Ichiko. Ichiko goes very stiff.
+* noise home
+mitsu 92 plain
+ichiko 250 plain
++ xn5bfamilyphoto 171 172 62
+みつ> この 子[こ] は 、 だれ です か 。 | Who's this?
+ichiko sweat
+いちこ> … じろう の 友達[ともだち] です 。 | ...That's Jiro's friend.
+[xn5bhall mid] Mitsu shows it to Jiro. Jiro starts to sweat.
+* noise home
+mitsu 92 plain
+jiro 250 sweat
++ xn5bfamilyphoto 171 172 62
+じろう> … よつば の 友達[ともだち] です 。 | ...That's Yotsuba's friend.
+[xn5bhall mid] Mitsu shows it to Yotsuba. Yotsuba does no better.
+* noise home
+mitsu 92 angry
+yotsuba 250 sweat
++ xn5bfamilyphoto 171 172 62
+よつば> … おじいさん の 友達[ともだち] です ！ | ...That's Grandpa's friend!
+* wait .6
+[xn5bdining wide] Grandpa is asleep at the table, sitting up. Mitsu puts the photo down in front of him.
+* noise home
+jiji 230 sleepy pose=seiza
+mitsu 120 angry pose=seiza
++ xn5blongtable 176 172 62
++ xn5bfamilyphoto 176 154 30
+みつ> おじいさん 。 友達[ともだち] です か 。 | Grandpa, is this your friend?
+* wait 1
+jiji plain
+おじいさん> … はい 。 みんな 、 友達[ともだち] です 。 | ...Yes. Everybody's my friend.
+* mark friends
+jiji sleepy
+* wait 1.4
+[xn5bhall mid] Little Goma comes up to Mitsu.
+* noise home
+mitsu 92 dizzy
+goma 250 happy
+ごま> ポン くん です よ 。 | That's Pon.
+mitsu shock
+* wait .8
+ごま> ごま の 友達[ともだち] です 。 となり の うち の 、 ポン くん 。 | He's my friend. He lives next door.
+* mark pon
+* sound sparkle
+* wait 1.4
+&= before | おにぎり が 十[とお] | Ten Rice Balls
+[xn5bdining wide] The empty plate, and Mitsu alone at the long table.
+* noise home
+mitsu 60 puzzled pose=seiza
++ xn5blongtable 170 168 100
++ xn5bnoplate 150 156 60
+みつ> 赤[あか]い 帽子[ぼうし] の 子[こ] が 、 いました=いる 。 | There was somebody here in a red hat.
+みつ> 「 うさぎ です 」 と 、 言[い]いました=言う 。 | He said he was a rabbit.
+&= next | となり の うち | The House Next Door
+[xn5bnextdoor wide time=evening] The house next door. There isn't a single light on.
+mitsu 110 plain k=.86
+みつ> … とても 、 静[しず]か です 。 | ...It's so quiet.
+? 写真[しゃしん] に 、 何人[なんにん] います=いる か 。 | 十人[じゅうにん] | 九人[きゅうにん] | 八人[はちにん]
+= pon | 十人います. Nine rabbits, and one that isn't, in a red hat in the front row. | How many people are in the photo?
+^ 家族[かぞく] は 九人[きゅうにん] 、 それ から ポン くん です 。
+? おじいさん は 、 何[なん] と 言[い]いました=言う か 。 | みんな 、 友達[ともだち] です 。 | よつば の 友達[ともだち] です 。 | 知[し]りません=知る 。
+= friends | みんな、友達です: "everybody's my friend". Out of all the answers, his was the most honest. | What did Grandpa say?
+^ おじいさん は 、 うそ を 言[い]いません でした 。
+? ポン くん の うち は 、 どこ です か 。 | となり | 駅[えき] の 前[まえ] | 学校[がっこう] の 後[うし]ろ
+= pon | となりのうちのポンくん: Pon from next door. | Where does Pon live?
+^ ごま だけ が 、 教[おし]えて くれました 。
+~ います is for people and animals, and あります is for things. To count people, use 人: 十人います.
+^ 「 十[とお] 」 は もの 、 「 十人[じゅうにん] 」 は 人[ひと] です 。

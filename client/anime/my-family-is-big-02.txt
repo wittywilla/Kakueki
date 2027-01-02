@@ -1,0 +1,222 @@
+# a-n5-mfb-2 | N5 | おにぎり が 十[とお] | Ten Rice Balls
+@ kind anime
+@ series my-family-is-big 2
+@ subtitles on
+@ person baba animal=rabbit,white looks=feminine age=older top=cardigan,purple,cream legs=longskirt,brown
+@ person papa animal=rabbit,brown looks=masculine age=adult top=suit,navy,blue legs=pants,navy
+@ person mama animal=rabbit,cream looks=feminine age=adult top=dress,teal
+@ person jiro animal=rabbit,charcoal looks=masculine age=teen top=hoodie,orange,white legs=jeans,blue
+@ person mitsu animal=rabbit,cream looks=feminine age=child top=overalls,blue,yellow shoes=red
+@ person yotsuba animal=rabbit,brown looks=masculine age=child top=stripes,green legs=shorts,navy
+@ person goma animal=rabbit,gray looks=either age=small top=tee,yellow legs=shorts,red
+@ person pon animal=tanuki,brown looks=masculine age=small top=sweater,red legs=shorts,navy
+@ cast おばあさん baba G Grandma
+@ cast お父さん papa B Dad
+@ cast お母さん mama L Mom
+@ cast じろう jiro H Jiro
+@ cast みつ mitsu M Mitsu
+@ cast よつば yotsuba Y Yotsuba
+@ cast ごま goma F Goma
+@ cast ポン pon E Pon
+@ about Ten rice balls for nine rabbits. At breakfast nobody can sit still long enough to be counted, and somebody in a red hat is eating very fast.
+@ stamp soft double #4A4658 #7FA9C8 | 十 | TEN | nigiri1 50 50 150
+@ word えっ | huh?
+@ word あっ | oh!
+@ word うち | a house; home
+@ word うさぎ | a rabbit
+@ word お父[とう]さん | Dad
+@ word お母[かあ]さん | Mom
+@ word おじいさん | Grandpa
+@ word おばあさん | Grandma
+@ word しーっ | shh!
+@ word さあ | well; come on
+@ word おにぎり | a rice ball
+@ word 九人[きゅうにん] | nine people
+@ word 八人[はちにん] | eight people
+@ word 十人[じゅうにん] | ten people
+@ word だれか | somebody
+@ word 耳[みみ] | an ear
+@ word よかった | was good; oh good
+@ word きらい | disliked
+@ word ねこ | a cat
+% 一[ひと]つ 、 多[おお]い | One Too Many
+[xn5bdining wide] The long table, before breakfast. Ten rice balls in a row. Mitsu points at each of them.
+* noise home
+mitsu 50 puzzled pose=seiza
+baba 270 happy pose=seiza
++ xn5blongtable 170 168 100
++ xn5bnigiri10 160 154 84
+* wait .6
+みつ> … 八[やっ]つ 、 九[ここの]つ 、 十[とお] 。 | ...eight, nine, ten.
+mitsu plain
+みつ> おばあさん 。 わたし たち は 、 九人[きゅうにん] です よ 。 | Grandma, there are nine of us.
+* wait .6
+おばあさん> そう です ね 。 | So there are.
+* wait 1
+mitsu puzzled
+みつ> おにぎり は 、 十[とお] です 。 | There are ten rice balls.
+おばあさん> そう です ね 。 | So there are.
+* mark ten
+* sound cricket
+* wait 1
+* titles
+% 朝[あさ]ご飯[はん] | Breakfast
+[xn5bdining wide] Breakfast. Everybody talks at once. Somebody small, in a red hat, is eating between Jiro and Yotsuba.
+* noise crowd
+mitsu 36 plain pose=seiza k=.8
+papa 92 happy pose=seiza k=.8
+jiro 146 happy pose=seiza k=.8
+pon 192 happy pose=seiza hat=ears k=.9
+yotsuba 234 laugh pose=seiza k=.8
+mama 290 happy pose=seiza k=.8
++ xn5blongtable 170 168 110
++ xn5bnigiri9 170 154 80
+* sound munch
+お父さん> いただきます ！ | Let's eat!
+* sound munch
+よつば> いただきます ！ | Let's eat!
+* wait .6
+[xn5bdining mid] Grandma leans over to Mitsu with the plate.
+* noise crowd
+mitsu 92 plain
+baba 250 happy
++ xn5blongtable 170 190 120
++ xn5bnigiri3 171 172 96
+?> おばあさん | みつ 、 おにぎり は 、 いくつ 、 ほしい です か 。 | Mitsu, how many rice balls would you like? | みつ
+- right | 一[ひと]つ 、 ください 。 | One, please.
+- near | 一人[ひとり] 、 ください 。 | One person, please. | 一人[ひとり] ？ … だれ が いい です か 。 | One person? ...Who would you like?
+- wrong | 十[とお] 、 ください 。 | Ten, please. | 十[とお] ！ … たくさん 、 食[た]べます=食べる ね 。 | Ten! ...You're hungry, aren't you?
+[xn5bdining wide missed=1] Grandma puts one rice ball in front of Mitsu, and pats it, in case there's any doubt.
+mitsu 60 sweat pose=seiza
+baba 250 happy pose=seiza
++ xn5blongtable 170 168 100
++ xn5bnigiri1 100 156 110
+おばあさん> 一[ひと]つ です ね 。 はい 、 どうぞ 。 | One, then. Here you are.
+* wait .6
+[xn5bdining mid] Mitsu looks along the table, and starts counting heads.
+* noise crowd
+mitsu 92 puzzled
+jiro 250 happy
+みつ> 一人[ひとり] 、 二人[ふたり] 、 三人[さんにん] … 。 | One, two, three... | think
+jiro 290 by=run in=.6
+mitsu dizzy
+みつ> 八人[はちにん] ？ | Eight? | think
+yotsuba 200 laugh from=right by=run in=.6
+みつ> … 十人[じゅうにん] ？ | ...Ten? | think
+* mark count
+yotsuba offR by=run in=.6
+* sound boing
+みつ> … もう 一度[いちど] ！ | ...Again! | think
+* wait .6
+% 赤[あか]い 帽子[ぼうし] | The Red Hat
+[xn5bdining wide] The others have gone to school and work. Two are left at the table: Mitsu, and somebody in a red hat, who's very busy.
+* noise home
+mitsu 60 plain pose=seiza
+pon 236 happy pose=seiza hat=ears
++ xn5blongtable 170 168 100
++ xn5bnoplate 150 156 60
+* sound munch
+* wait 1
+mitsu shock
+* wait .6
+pon shock
+* sound record-scratch
+* wait 1.4
+[xn5bdining mid] They stare at each other. Nobody chews.
+* noise none
+mitsu 92 shock
+pon 250 sweat hat=ears
+みつ> … だれ です か 。 | ...Who are you?
+* wait .8
+ポン> … うさぎ です 。 | ...I'm a rabbit.
+* mark rabbit
+* wait 1.2
+mitsu puzzled
+みつ> … 耳[みみ] は ？ | ...Where are your ears?
+ポン> 帽子[ぼうし] の 中[なか] です 。 | In my hat.
+* sound rimshot
+* wait 1
+pon plain
+?> ポン | わたし の 帽子[ぼうし] 、 どう です か 。 | What do you think of my hat? | みつ
+- right | とても 、 いい です 。 | It's very nice.
+- near | とても 、 よかった=いい です 。 | It was very nice. | よかった=いい ？ 今[いま] は 、 だめ です か 。 | It was? Isn't it anymore?
+- wrong | 耳[みみ] が 、 ありません=ある ね 。 | You haven't got any ears. | しーっ ！ 中[なか] です ！ 中[なか] ！ | Shh! They're inside! Inside!
+&= good | とても いい です | Very Nice | いいです is "it's good", and よかったです is "it was good". The past of いい is odd, so it's worth learning by heart.
+^ 「 いい 」 の 前[まえ] の こと は 、 「 よかった 」 です 。
+[xn5bdining mid] The one in the red hat goes pink with pleasure.
+* noise home
+mitsu 92 happy
+pon 250 love hat=ears
+ポン> ありがとう ！ お母[かあ]さん の 帽子[ぼうし] です ！ | Thank you! It's my mom's hat!
+* wait .8
+mitsu puzzled
+* wait .6
+&= oops | 帽子[ぼうし] の 中[なか] | Inside the Hat | いいです is "it's nice", and よかったです is "it was nice". Nobody wants to hear the second one about the hat they've got on.
+^ 今[いま] の こと は 、 「 いい です 」 と 言[い]います 。
+[xn5bdining mid] The one in the red hat puts both hands up to it, in case it falls off.
+* noise home
+mitsu 92 sweat
+pon 250 cry up,up hat=ears
+ポン> うさぎ です ！ うさぎ です よ ！ | I'm a rabbit! I really am!
+* wait .6
+mitsu happy
+みつ> … はい 。 うさぎ です ね 。 | ...All right. You're a rabbit.
+pon shock
+* wait .8
+pon happy
+* wait .6
+&= always
+% ごちそうさま | Thank You for the Food
+[xn5bdining wide] The one in the red hat stands up, bows to the empty plate, and runs.
+* noise home
+mitsu 60 plain pose=seiza
+pon 230 happy pose=bow hat=ears
++ xn5blongtable 150 168 76
++ xn5bnoplate 140 156 50
+ポン> ごちそうさま でした=です ！ | Thank you, that was delicious!
+pon 230 happy pose=none
+pon offR by=run in=1
+* sound door-slide
+* wait .6
+mitsu shock
+みつ> あっ ！ 名前[なまえ] は … ！ | Oh! What's your name...?
+* wait 1
+[xn5bdining mid] Grandma comes to clear the table. Mitsu points at the door.
+* noise home
+mitsu 92 shock down,out
+baba 250 happy
+みつ> おばあさん ！ 今[いま] 、 だれか 、 いました=いる ！ | Grandma! There was somebody here just now!
+baba plain
+* wait .6
+おばあさん> そう です か 。 … おにぎり は 、 いくつ 、 あります=ある か 。 | Was there? ...How many rice balls are left?
+mitsu puzzled
+みつ> … ありません=ある 。 一[ひと]つ も 。 | ...None. Not a single one.
+baba happy
+おばあさん> よかった=いい です ね 。 | Well, that's good.
+* mark none
+* wait 1.2
+&= before | 中[なか] に だれか います=いる | Somebody's In There
+[xn5bhallopen wide] The open toilet door. There's nobody there, only a window and a leaf.
+* noise birds
+mitsu 120 puzzled k=.86
++ xn5bleaf 210 176 60
+みつ> わたし の 家族[かぞく] は 、 九人[きゅうにん] です 。 | There are nine of us in my family.
+みつ> … トイレ の 中[なか] は 、 だれ でした=です か 。 | ...So who was in the toilet?
+&= next | 写真[しゃしん] | The Photo
+[xn5bdining wide] Dad sets up a camera on three legs. Everybody squeezes together.
+papa 270 happy k=.86
+mitsu 60 plain k=.86
+goma 116 happy k=.86
++ xn5btimer 200 166 90
+お父さん> 写真[しゃしん] を 、 撮[と]ります=撮る よ ！ | I'm taking a photo!
+? おにぎり は 、 いくつ ありました=ある か 。 | 十[とお] | 九[ここの]つ | 八[やっ]つ
+= ten | Ten rice balls for nine rabbits. Grandma didn't seem surprised. | How many rice balls were there?
+^ 家族[かぞく] は 九人[きゅうにん] です 。 でも 、 おにぎり は 十[とお] です 。
+? 赤[あか]い 帽子[ぼうし] の 子[こ] は 、 何[なん] と 言[い]いました=言う か 。 | 「 うさぎ です 」 | 「 ねこ です 」 | 「 じろう です 」
+= rabbit | He says he's a rabbit, and that his ears are in the hat. His tail wasn't in the hat. | What did the one in the red hat say he was?
+^ 「 耳[みみ] は 、 帽子[ぼうし] の 中[なか] です 」 と 言[い]いました 。 本当[ほんとう] です か 。
+? おばあさん は 、 どうして 「 よかった です ね 」 と 言[い]いました=言う か 。 | みんな 、 食[た]べました=食べる から 。 | おにぎり が きらい だ=です から 。 | みつ が 食[た]べませんでした=食べる から 。
+= none | There were ten, and none were left: everybody had one. Everybody. | Why did Grandma say "that's good"?
+^ 十[とお] の おにぎり を 、 十人[じゅうにん] で 食[た]べました 。
+~ Things are counted 一つ, 二つ, 三つ, 四つ, 五つ, 六つ, 七つ, 八つ, 九つ, 十. Ten is just 十, without つ.
+^ もの は 「 一[ひと]つ 、 二[ふた]つ 」 、 人[ひと] は 「 一人[ひとり] 、 二人[ふたり] 」 です 。
