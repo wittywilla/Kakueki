@@ -19,6 +19,7 @@ export async function questLines({ QUESTS, FARES, GOODS, ROLE, put, marked: mark
   for (const a of FARES) for (const b of FARES) if (a > b) { bill('駅員', a - b); marked(`あと ${a - b}円[えん] です 。 精算[せいさん]=:fare adjustment を お願[ねが]いします 。`, by('駅員')); }
   // Baskets add up to anything in steps of 5, so the shops get every total up to the largest. The station only has its fares.
   for (const [w, set] of bills) { if (!TOP[w]) for (const n of set) put(`お会計は${n}円です。`, { who: by(w) }); else for (let n = 5; n <= Math.max(TOP[w] || 0, ...set); n += 5) put(`お会計は${n}円です。`, { who: by(w) }); for (let n = 5; n < 1000; n += 5) put(`${n}円のお返しです。`, { who: by(w) }); put('ちょうどですね。ありがとうございます。', { who: by(w) }); for (const t of ['すみません 、 現金[げんきん] だけ です 。', 'すみません 、 この レジ は 現金[げんきん] が 使[つか]えません=使える 。', '残高[ざんだか]=:balance が 足[た]りません=足りる 。', '1000円[えん] チャージ しました=する 。']) marked(t, by(w)); }
+  { const { LOW } = await import('../client/ride-rules.js'); marked(LOW.say[0], by('運転手')); for (const o of LOW.replies) marked(o.jp); }
   for (const t of ['現金[げんきん] で 。', 'IC カード で 。', 'クレジットカード で 。', 'QR コード で 。', 'チャージ を お願[ねが]いします 。']) marked(t);
   for (const t of ['チャージ する 金額[きんがく] を 選[えら]んでください=選ぶ 。', ...[1000, 2000, 3000].map(n => `${n}円[えん] チャージ しました=する 。`)]) marked(t, by('アナウンス'));
 }

@@ -27,15 +27,15 @@ function start(id) {
 }
 
 function run(id, lv, ja) {
-  const game = ROUNDS[id], g = arena(game.en), list = game.make(lv), slow = untimed(), W = k => (ja ? J(WORDS[k][1], false) : WORDS[k][0]), t = x => (ja ? J(x.ja) : x.en), missed = []; let n = 0, right = 0, clock = 0;
+  const game = ROUNDS[id], g = arena(game.en), list = game.make(lv), slow = untimed(), W = k => (ja ? J(WORDS[k][1], false) : WORDS[k][0]), t = x => (ja ? J(x.ja) : x.en), hard = ['N3', 'N2', 'N1'].includes(lv) && !ja, missed = []; let n = 0, right = 0, clock = 0;
   const set = h('div.set'), panel = h('div.panel.talkbox'), cat = h('div.cat'), art = html('art', ''); fill(set, art, cat); g.stage.classList.add('sceneplay'); fill(g.stage, h('div.scene.ridegame', set, panel)); set.hidden = !list[0].frame;
   const ask = () => {
     const q = list[n++], view = { weather: 'sun', place: q.way ? { ...q.way, to: '' } : {}, gate: q.gate, board: undefined }; let done = false, left = game.secs; g.stop(clock);
-    if (q.frame) { art.innerHTML = frame(q.frame, view); set.className = 'set ' + (q.cls || ''); set.dataset.frame = q.frame; set.style.setProperty('--at', q.stand); } const mood = m => fill(cat, mike(m, 92)); mood('think');
+    if (q.frame) { art.innerHTML = frame(q.frame, view); set.className = 'set ' + (q.cls || ''); set.dataset.frame = q.frame; set.style.setProperty('--at', q.stand); set.dataset.sit = q.stand === SPOT.seat ? '1' : ''; } const mood = m => fill(cat, mike(m, 92)); mood('think');
     const heard = q.say, hide = heard && !silent(), calls = q.calls || (heard ? [heard] : []), english = !ja && lv === 'NEW';
     const words = h('div', { hidden: hide && lv !== 'NEW' }, calls.map(c => [h('p.sentence', J(c.jp)), h('p.tr', { hidden: !english }, c.en)])), reveal = h('button.btn.quiet', { type: 'button', hidden: words.hidden === false, onclick: () => { words.hidden = false; reveal.hidden = true; } }, W('show'));
     const hear = async () => { for (const c of calls) { if (done || !g.live) return; const ok = await speak(plain(c.jp), { role: ROLE[c.who] }); if (!ok && !done) { words.hidden = false; reveal.hidden = true; } } };
-    const cue = h(ja || q.place ? 'h1.cue.asked.tall' : 'h1.cue.asked', { tabindex: -1 }, q.place && !ja ? h('span', 'Get off at ', h('b', { lang: 'ja' }, J(q.place[0], false)), ` (${q.place[2]}).`) : h('span', t(q.cue))), secs = h('div.clock', { 'aria-hidden': 'true', hidden: slow }, h('i'));
+    const cue = h(ja || hard || q.place ? 'h1.cue.asked.tall' : 'h1.cue.asked', { tabindex: -1 }, hard ? [h('span', J(q.cue.ja)), h('small.tr', { hidden: true }, q.cue.en)] : q.place && !ja ? h('span', 'Get off at ', h('b', { lang: 'ja' }, J(q.place[0], false)), ` (${q.place[2]}).`) : h('span', t(q.cue))), secs = h('div.clock', { 'aria-hidden': 'true', hidden: slow }, h('i'));
     const label = o => h('span', J(o.ja, false), h('small.tr.keep', { hidden: !english }, o.en));
     const choose = o => {
       if (done) return; done = true; g.stop(clock); const ok = o?.v === q.answer; if (ok) right++; else missed.push(q); g.score(`${right}/${list.length}`);
