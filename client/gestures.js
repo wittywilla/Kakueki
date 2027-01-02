@@ -82,9 +82,11 @@ const DRAW = { mark: k => mark(k), care, map: mapMark, thing, person: k => perso
 export const wordsFor = (kind, v) => (WORDS[kind] ? WORDS[kind][v] : LOOKS[kind === 'person' ? v[1] : kind === 'bow' ? 'bow' + v : 'nod']);
 // Somebody's hand keeps its skin tone for as long as the app is open. A picture of two people has two.
 const TONES = new WeakMap(), tones = o => { if (!TONES.has(o)) { const tone = o.tone ?? toneFor(); TONES.set(o, { tone, tone2: (tone + 2) % 5 }); } return TONES.get(o); };
+// A table with several cells needs the whole width. Two of anything smaller sit side by side.
+const wide = o => o.board && !(o.board.rows.length === 1 && o.board.rows[0].length === 1);
 function picture(x, { ja, t, say, J, still }) {
   const list = Array.isArray(x) ? x : [x], pair = s => ({ en: s.en, ja: s.ja });
-  return h('div.gspics', { class: 'gspics n' + list.length + (list.some(o => o.board) ? ' hasboard' : '') }, list.map(o => {
+  return h('div.gspics', { class: 'gspics n' + list.length + (list.some(wide) ? ' hasboard' : list.length === 2 ? ' pair' : '') }, list.map(o => {
     if (o.board) return board(o.board, { ja, t, say, J });
     if (o.hand) return still ? art(handStill(o), ja ? J(tell(o.hand, true), { tap: false }) : tell(o.hand), '.gshand') : h('div.gshand', handMove(o.hand, { ja, ...tones(o), words: s => (ja && /[ぁ-ん]/.test(s) ? jp(s) : s) }));
     const [kind, v] = Object.entries(o).find(([k]) => DRAW[k]), w = wordsFor(kind, v); return h('div.gsfig', { class: 'gsfig gs-' + kind }, art(DRAW[kind](v), t(pair(w), { tap: false })));
