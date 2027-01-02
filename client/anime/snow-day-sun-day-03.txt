@@ -38,11 +38,11 @@
 [xn5cgalley wide] A small kitchen in the morning sun. Sora creeps up to a tall fridge, and looks left and right.
 * noise birds
 + xn5cfridge 256 190 100 back id=fridge
-kid 150 sweat face=-1
+kid 150 sweat face=-1 feet=slippers
 * wait .7
 kid sweat face=1
 * wait .5
-kid 200 smug by=walk in=.8
+kid 200 smug by=walk in=.8 feet=slippers
 * sound pop
 * hide fridge
 + xn5cfridgeopen 256 190 100 back
@@ -112,7 +112,7 @@ jii puzzled
 [xn5cgalley wide time=evening] That evening. Sora is singing to the fridge. Then everything goes dark.
 * noise evening
 + xn5cfridge 256 190 100 back
-kid 170 happy
+kid 170 happy feet=slippers
 * wait .9
 * light night
 * sound beep
@@ -155,8 +155,8 @@ gran sweat
 林さん> 早[はや]く 、 入[はい]って=入る ください=くださる ！ | Quick, come in!
 [xn5cflowers wide time=night] Ms. Hayashi's room, in the dark. She holds three cups of ice cream. Sora holds the snowman on its plate.
 * noise none
-kid 110 sad hold=xn5cdrip,both,90
-gran 240 sweat hold,down hold=xn5cicecups,l
+kid 110 sad hold=xn5cdrip,both,90 feet=slippers
+gran 240 sweat hold,down hold=xn5cicecups,l feet=slippers
 * sound drop
 林さん> アイスクリーム が 三[みっ]つ あります=ある 。 これ も 、 溶[と]けます=溶ける 。 | I have three ice creams. They'll melt, too.
 * wait .5
@@ -180,8 +180,8 @@ gran 240 sweat hold,down hold=xn5cicecups,l
 * noise none
 + xn5clowtable 172 190 90
 + xn5ccoldtin 172 126 90
-kid 84 happy
-gran 264 happy
+kid 84 happy feet=slippers
+gran 264 happy feet=slippers
 * wait .7
 ソラ> いちご と バニラ の 間[あいだ] です 。 | They're between strawberry and vanilla.
 gran proud
@@ -194,8 +194,8 @@ gran proud
 + xn5clowtable 172 190 90
 + xn5cemptycups 148 151 80
 + xn5cdrip 200 148 74
-kid 84 dizzy cross
-gran 264 dizzy
+kid 84 dizzy cross feet=slippers
+gran 264 dizzy feet=slippers
 * wait 1
 ソラ> … さ 、 寒[さむ]い です 。 | ...I-I'm cold.
 林さん> … わたし も です 。 | ...So am I.

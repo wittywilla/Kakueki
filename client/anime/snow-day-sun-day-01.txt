@@ -27,12 +27,12 @@
 * noise none
 + xn5cboxes 292 190 110 back
 + xn5cboxes 30 190 80 back
-kid 150 sleepy pose=seiza
+kid 150 sleepy pose=seiza feet=slippers
 * wait 1.4
 ソラ> … 静[しず]か です ね 。 | ...It's so quiet.
 kid puzzled
 * wait .6
-kid 205 puzzled by=walk pose=none
+kid 205 puzzled by=walk pose=none feet=slippers
 * sound cloth
 * camera in to=kid zoom=1.9 in=0
 kid shock
@@ -158,7 +158,7 @@ kid shock
 [nightroom wide time=night cut=fade] Night. Sora stands at the window in the warm hat, looking down at the garden.
 * noise evening
 + xn5cboxes 50 190 90 back
-kid 200 sad hat=ears
+kid 200 sad hat=ears feet=slippers
 * wait 1.2
 ソラ> 雪[ゆき]だるま は 、 晴[は]れ の 日[ひ] を 知[し]りません=知る 。 | The snowman doesn't know what a sunny day is. | think
 * wait .6

@@ -7,6 +7,8 @@
 @ cast タク haru B Taku
 @ cast 園長 boss U The director
 @ cast くまだ kumada C Kumada
+@ cast ミミ mimi G Mimi
+@ cast マイマイ maimai T Maimai
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ word 動物[どうぶつ] | an animal
 @ word 五[ご]ひき | five (animals)
@@ -198,6 +200,31 @@ kumada puzzled
 くまだ> ええ 。 五時[ごじ] です から 。 | Well, yes. It's five o'clock.
 * clock none
 * wait .6
+[xn5czoopath wide time=evening] The path through the zoo, just after five. Mimi the rabbit walks by with a bag. Maimai the snail sets out, very slowly. Taku stares.
+* noise evening
+haru 60 shock wear=work
+maimai 250 happy
+mimi 150 happy wear=scarf hold=bag,r from=right by=walk in=1.2
+ミミ> お疲[つか]れさまでした 。 | Good work today.
+haru sweat
+タク> う 、 うさぎ も … ！ | Th-the rabbit, too...!
+mimi offL by=walk in=1.2
+* wait .4
+マイマイ> お疲[つか]れさまでした 。 わたし も 、 帰[かえ]ります=帰る 。 | Good work today. I'm heading home, too.
+haru puzzled
+タク> … 家[いえ] は 、 遠[とお]い です か 。 | ...Do you live far away?
+マイマイ> いいえ 。 隣[となり] です 。 | No. Right next door.
+* wait .5
+* camera in to=maimai zoom=1.6 in=0
+* clock 5:10
+* wait .9
+* clock 5:40
+* wait .9
+* camera home in=0
+maimai proud
+マイマイ> … 今日[きょう] は 、 速[はや]い です ！ | ...I'm making good time today!
+* wait .6
+* clock none
 [xn5czoogate wide time=evening] Kumada and Taku walk out of the gate together. The bear is wearing a blue coat, and carrying a bag.
 * noise crickets
 haru 96 sweat from=left by=walk in=1.4
@@ -270,10 +297,10 @@ kumada sweat
 くまだ> … いい 仕事[しごと] です ね 。 おやすみなさい 。 | ...It's a good job. Good night.
 * sound door-close
 * wait .5
-[room wide time=night] Taku's new room, with cardboard boxes in it. He writes 4 in a notebook, and stops. Through the wall comes a small, soft roar.
+[room wide time=evening] Taku's new room, with cardboard boxes in it. He writes 4 in a notebook, and stops. Through the wall comes a small, soft roar.
 * noise crickets
 + xn5cboxes 60 190 90 back
-haru 190 plain pose=seiza hold=xn5clog,both,80
+haru 190 plain pose=seiza hold=xn5clog,both,80 feet=slippers
 * wait .8
 タク> くま 、 うさぎ 、 かたつむり 、 ライオン 。 … 四[よん]ひき です 。 | Bear, rabbit, snail, lion. ...Four animals. | think
 * wait .8

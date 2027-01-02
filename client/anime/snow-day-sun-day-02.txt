@@ -106,10 +106,10 @@ jii plain
 [xn5cflowers wide] A room full of flowerpots, with one big window. Ms. Hayashi is standing beside it, and Sora comes in.
 * noise none
 * sound knock
-gran 236 happy
+gran 236 happy feet=slippers
 * wait .7
 林さん> どうぞ 。 | Come in!
-kid 90 love hat=ears from=left by=walk in=1
+kid 90 love hat=ears from=left by=walk in=1 feet=slippers
 ソラ> わあ ！ 花[はな] が たくさん あります=ある ね 。 | Wow! You have so many flowers.
 gran proud
 林さん> 花[はな] は いい です よ 。 静[しず]か です から 。 | Flowers are good company. They're quiet.
@@ -131,8 +131,8 @@ gran plain face=1
 林さん> 見[み]ません=見る 。 | Never.
 [xn5cflowers wide] Sora holds up the poster of the sunflower. Ms. Hayashi's smile goes out like a lamp.
 * noise none
-kid 90 happy hat=ears hold=xn5cposter,both,110
-gran 236 happy
+kid 90 happy hat=ears hold=xn5cposter,both,110 feet=slippers
+gran 236 happy feet=slippers
 * sound paper
 ソラ> じゃあ 、 ひまわり が 好[す]き です か 。 | Then do you like sunflowers?
 * sound record-scratch
@@ -154,8 +154,8 @@ gran sweat
 [xn5cflowers wide] Ms. Hayashi holds a small cup, and looks back over her shoulder at Sora.
 * noise none
 * sound kettle
-kid 96 happy hat=ears
-gran 226 happy hold,down hold=xn5cteacup,l
+kid 96 happy hat=ears feet=slippers
+gran 226 happy hold,down hold=xn5cteacup,l feet=slippers
 ?> 林さん | お茶[ちゃ] と コーヒー と 、 どちら が いい です か 。 | Which would you like, tea or coffee? | ソラ
 - right | お茶[ちゃ] が いい です 。 | I'd like tea.
 - near | はい 、 いい です 。 | Yes, that's fine. | 「 はい 」 ？ お茶[ちゃ] です か 。 コーヒー です か 。 | "Yes"? Yes, tea, or yes, coffee?
@@ -176,8 +176,8 @@ jii 226 plain wear=overcoat hold=tea,l
 [xn5cflowers wide] Sora and Ms. Hayashi stand with a cup of tea each, looking at the pots on the shelf.
 * noise none
 * sound pour
-kid 160 happy hold,down hat=ears hold=xn5cteacup,l face=-1
-gran 250 happy hold,down hold=xn5cteacup,l
+kid 160 happy hold,down hat=ears hold=xn5cteacup,l face=-1 feet=slippers
+gran 250 happy hold,down hold=xn5cteacup,l feet=slippers
 * wait .6
 ソラ> この 花[はな] の 名前[なまえ] は 、 何[なん] です か 。 | What's the name of this flower?
 gran proud
@@ -195,8 +195,8 @@ kid shock
 * sound pour
 * wait .4
 * sound pour
-kid 130 puzzled down,hold hat=ears hold=xn5cmixed,r
-gran 250 happy hold,down hold=xn5cteacup,l
+kid 130 puzzled down,hold hat=ears hold=xn5cmixed,r feet=slippers
+gran 250 happy hold,down hold=xn5cteacup,l feet=slippers
 * wait .8
 林さん> どう です か 。 | How is it?
 * camera in to=kid zoom=1.9 in=0
@@ -213,8 +213,8 @@ kid shock
 &= always
 [xn5cflowers wide] Sora has gone to the window, and is looking down into the garden.
 * noise wind
-kid 200 happy hat=ears face=1
-gran 110 plain down,hold hold=xn5cteacup,r face=1
+kid 200 happy hat=ears face=1 feet=slippers
+gran 110 plain down,hold hold=xn5cteacup,r face=1 feet=slippers
 * wait .7
 ソラ> ここ から 、 庭[にわ] が 全部[ぜんぶ] 見[み]えます ね 。 | You can see the whole garden from here.
 * wait .5
@@ -234,8 +234,8 @@ kid shock
 ソラ> そして 、 北[きた]さん の 家[いえ] まで 。 | ...and back to Mr. Kita's place. | off
 [xn5cflowers wide] Sora spins around from the window with shining eyes. Ms. Hayashi stops with her cup of tea halfway up.
 * noise none
-kid 200 love hat=ears face=-1
-gran 110 plain down,hold hold=xn5cteacup,r face=1
+kid 200 love hat=ears face=-1 feet=slippers
+gran 110 plain down,hold hold=xn5cteacup,r face=1 feet=slippers
 * react kid hop
 ソラ> わかりました=わかる ！ | I've got it!
 ソラ> ひまわり は 、 北[きた]さん の 家[いえ] に 住[す]んでいます=住む ！ | Sunflower lives with Mr. Kita!
