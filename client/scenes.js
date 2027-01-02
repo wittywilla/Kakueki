@@ -4,6 +4,7 @@ import { h, fill, go, S, api, card, record, known, pick, shuffle, jp, speak, hus
 import { arena } from './games.js';
 import { plain, parseTokens } from './text.js';
 import { mike } from './mascot.js';
+import { react as act, everyone, feeling } from './react.js';
 import { ROLE } from './cast.js';
 import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
 import { shown, counted } from './psa-topics.js';
@@ -62,12 +63,14 @@ export function playQuest(id, theme) {
   const talking = who => { set.dataset.talk = who === 'ミケ' ? 'mike' : ['アナウンス', '電話'].includes(who) ? 'air' : 'npc'; };
   const react = (tone, text) => h('div.react', { role: 'status' }, h('div', h('strong', { class: tone === 'good' ? 'good' : tone === 'oops' ? 'bad' : '' }, tone === 'good' ? 'ばっちり！' : tone === 'okay' ? 'That works, but…' : 'Not quite'), text && h('p', text)));
   const tell = el => { panel.append(el); requestAnimationFrame(() => el.scrollIntoView({ block: 'end', behavior: calm() ? 'auto' : 'smooth' })); };
-  const judge = tone => { sfx(tone === 'good' ? 'good' : tone === 'oops' ? 'oops' : 'tap'); mood(tone === 'good' ? 'cheer' : tone === 'okay' ? 'think' : 'oops'); };
+  const judge = tone => { sfx(tone === 'good' ? 'good' : tone === 'oops' ? 'oops' : 'tap'); mood(tone === 'good' ? 'cheer' : tone === 'okay' ? 'think' : 'oops'); everyone(set, tone === 'good' ? 'right' : tone === 'okay' ? 'almost' : 'wrong'); };
   const s = {
     pick, shuffle, theme, chance: p => Math.random() < p, vary: (key, list) => deal(key, list), at: place => { view.place = place; }, staff: m => { view.staff = m.id; crew = m; },
     weather: w => { view.weather = w; sky.dataset.weather = w; show(frameOf(where)); mood('wave'); ambience(where === 'station' ? 'platform' : 'evening'); },
-    async say(who, text, english, { hideEn } = {}) {
-      talking(who); if (who === 'ミケ') mood('happy');
+    // more: { hideEn, feel }, or just the name of a reaction (react.js). Without one it's picked from the English.
+    async say(who, text, english, more = {}) {
+      const { hideEn, feel } = typeof more === 'string' ? { feel: more } : more;
+      talking(who); if (who === 'ミケ') mood('happy'); if (who === 'ミケ' || set.dataset.talk === 'npc') act(who === 'ミケ' ? cat : art, feeling(english, feel));
       const me = who === '駅員' && crew; fill(panel, h('p.who', h('span', { lang: 'ja' }, me ? me.name : who), ' ', h('small', me ? `${me.en}, station staff` : EN[who] || '')), h('div.lrow', h('p.sentence', J(text)), sayBtn(plain(text), 'Play audio', () => ({ el: panel.querySelector('.sentence'), mode, role: ROLE[who] }))), h('p.tr', { hidden: !en || hideEn }, english)); panel.dataset.hide = hideEn ? '1' : '';
       voice(plain(text), { role: ROLE[who] }); await next(); return live();
     },

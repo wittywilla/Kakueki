@@ -52,20 +52,23 @@ const NEW = {
   otter: ['#8A6450', '#F2E0CC', '#2F7F8C', s => c(s * 22, -18, 6, '#6E4D3C'), ln('M-16 8l-10-2M-16 11l-9 3M16 8l10-2M16 11l9 3', '#6E4D3C', 1.2)], hedgehog: ['#F0D9BE', '#FFF4E8', '#B0563F', s => c(s * 21, -15, 6, '#E3BF9B'), p('M-27 0l-8-7l7-4l-5-8l9-1l-2-9l9 3l3-9l7 6l7-8l7 8l7-6l3 9l9-3l-2 9l9 1l-5 8l7 4l-8 7q-4-17-20-15q-7-4-14 0q-16-2-20 15z', '#7D5B44')],
 };
 export function folk(kind, x, y, k = 1.02, o = {}) {
-  let s; const feet = o.sit ? '' : FEET[kind];
+  let s, front = ''; const feet = o.sit ? '' : FEET[kind]; // o.arms: how the arms are held, as in arms.js
+  // An arm in front of the body comes after the head, so it's set aside until the new head is on.
+  const held = all => { const at = all.indexOf('<g class="a-arms">', all.indexOf('<g class="a-head">')); if (at < 0) return all; front = all.slice(at, -12); return all.slice(0, at) + all.slice(-12); };
   if (NEW[kind]) {
     const [fur, light, coat, ear, more] = NEW[kind], beak = kind === 'owl', trunk = kind === 'elephant', dark = kind === 'sheep', eye = kind === 'frog' ? '' : c(-10, -5, 3, dark ? '#FFFFFF' : K) + c(10, -5, 3, dark ? '#FFFFFF' : K);
-    s = animal('bear', x, y, k, 'npc', feet).split('<g class="a-head">'); const body = s[0].replaceAll('#9B6B48', fur).replaceAll('#C4402F', coat), eyes = s[1].match(/<g class="a-eyes">.*?<\/g><\/g>/)[0].replace(/<circle.*?\/><circle.*?\/>/, eye);
+    s = held(animal('bear', x, y, k, 'npc', feet, '', o.arms)).split('<g class="a-head">'); const body = s[0].replaceAll('#9B6B48', fur).replaceAll('#C4402F', coat), eyes = s[1].match(/<g class="a-eyes">.*?<\/g><\/g>/)[0].replace(/<circle.*?\/><circle.*?\/>/, eye);
     const face = `<g class="a-ear">${ear(-1)}</g><g class="a-ear r">${ear(1)}</g>` + e(0, -4, dark ? 21 : 27, dark ? 21 : 24, dark ? light : fur) + (kind === 'sheep' || beak || kind === 'hedgehog' ? more : '') + (kind === 'fox' ? e(-15, 5, 11, 9, light) + e(15, 5, 11, 9, light) : '')
       + (beak ? p('M-5 0h10l-5 8z', '#E2A03F') : trunk ? p('M-7-1q7-4 14 0l-1 16q-1 8 7 7q3 5-5 6q-12 0-11-13z', '#8FA1B8') + ln('M-4 7h8M-4 12h8', '#7688A0', 1.2) : kind === 'frog' ? ln('M-13 4q13 11 26 0', K, 2) + c(-3, -4, 1, K) + c(3, -4, 1, K) : e(0, 6, dark ? 9 : 13, dark ? 7 : 9, dark ? '#7A665B' : light) + e(0, 2, 3.2, 2.2, K) + ln('M-4 8q2 3 4 0q2 3 4 0', K, 1.6)) + (['cat', 'otter'].includes(kind) ? more : '') + eyes + e(-17, 4, 4, 2.5, '#F29C9C', 'opacity=".7"') + e(17, 4, 4, 2.5, '#F29C9C', 'opacity=".7"');
     s = `${body}<g class="a-head">${face}${o.on || ''}</g></g></g></g>`;
   } else {
-    s = animal(kind, x, y, k, 'npc', feet).replace(HAT, ''); if (kind === 'tanuki') s = s.replace('<g class="a-eyes">', e(-11, -4, 8, 6.5, '#7E6550', 'transform="rotate(-18 -11 -4)"') + e(11, -4, 8, 6.5, '#7E6550', 'transform="rotate(18 11 -4)"') + '<g class="a-eyes">');
+    s = held(animal(kind, x, y, k, 'npc', feet, '', o.arms)).replace(HAT, ''); if (kind === 'tanuki') s = s.replace('<g class="a-eyes">', e(-11, -4, 8, 6.5, '#7E6550', 'transform="rotate(-18 -11 -4)"') + e(11, -4, 8, 6.5, '#7E6550', 'transform="rotate(18 11 -4)"') + '<g class="a-eyes">');
     const last = s.lastIndexOf('</g></g></g></g>'); if (o.on) s = s.slice(0, last) + o.on + s.slice(last);
   }
   // The belly patch is always the second shape of the body.
   if (o.coat) s = s.replace(/(<path d="M-17 58q0-28 17-28t17 28z" fill=")[^"]+/, `$1${o.coat}`);
   if (o.wear) s = s.replace('<g class="a-head">', o.wear + '<g class="a-head">');
+  if (front) s = s.slice(0, -12) + (NEW[kind] ? front.replaceAll('#9B6B48', NEW[kind][0]) : front) + s.slice(-12);
   return (o.sit ? '' : e(x, y + 60 * k, 25, 4, '#00000022')) + s;
 }
 Object.assign(FRAMES, {

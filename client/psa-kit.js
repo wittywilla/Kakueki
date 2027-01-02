@@ -19,6 +19,8 @@ export const art = (cls, code) => { const el = h('div.' + cls); el.innerHTML = c
 // What this person has been shown, and when. Kept on this device only. Names starting with ~ aren't notices: they keep small things from coming up too often.
 const where = () => 'kk-psa-' + (S.user?.name || '').toLowerCase();
 export const past = () => { try { return JSON.parse(keep(where())) || {}; } catch { return {}; } };
+// English with Japanese words in it. The Japanese is written with readings, such as 手伝[てつだ]います, and shows them above the kanji.
+export const mixed = text => text.split(/((?:[一-龯々ぁ-ゖァ-ヺー〜]|\[[^\]]+\])+)/).map((x, i) => (i % 2 ? h('span.pnja', { lang: 'ja' }, jp(x)) : x));
 export const note = (id, what) => { const all = past(); all[id] = { ...all[id], [what]: Date.now() }; keep(where(), JSON.stringify(all)); };
 
 // What the app itself says.
@@ -39,10 +41,10 @@ export function tongue({ ja = onlyJa(), lv = level(), en = lv === 'NEW' } = {}) 
   const k = { ja, lv, en };
   const tap = info => sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), !ja && h('p.cue', info.en), sayBtn(info.word));
   k.J = (src, o = {}) => jp(src, { tap: o.tap === false ? undefined : tap, more: t => { const e = wordHelp(t.surface); return e && { word: t.surface, kana: t.kana, en: e }; } });
-  k.t = (x, o) => (typeof x === 'string' ? k.t({ en: SAY[x][0], ja: SAY[x][1] }, { tap: false }) : ja ? k.J(k.easy(x), o) : x.en);
+  k.t = (x, o) => (typeof x === 'string' ? k.t({ en: SAY[x][0], ja: SAY[x][1] }, { tap: false }) : ja ? k.J(k.easy(x), o) : mixed(x.en));
   k.easy = x => (easyAt(lv) ? x.ja : x.full || x.ja);
   k.say = x => (ja ? plain(SAY[x][1]) : SAY[x][0]);
-  k.tr = text => !ja && h('p.tr', { hidden: !k.en }, text);
+  k.tr = text => !ja && h('p.tr', { hidden: !k.en }, mixed(text));
   k.flip = root => { const b = h('button.btn.quiet', { type: 'button', 'aria-pressed': String(k.en), onclick: () => { k.en = !k.en; b.setAttribute('aria-pressed', String(k.en)); root().querySelectorAll('.tr').forEach(x => (x.hidden = !k.en)); } }, 'English'); return ja ? null : b; };
   return k;
 }
@@ -58,6 +60,6 @@ export const voiceOf = who => VOICES[who] || ROLE[who];
 export function factCard(id, k) {
   const x = FACTS[id], kind = KINDS[x.kind];
   return h('aside.pnfact', { 'data-kind': x.kind }, h('p.pnkind', h('i', { 'aria-hidden': 'true' }, kind.mark), h('b', k.ja ? k.J(kind.ja, { tap: false }) : kind.en), h('span', k.ja ? k.J(x.place[1], { tap: false }) : x.place[0])),
-    h('p', k.ja ? k.J(k.easy(x)) : x.en), h('p.pnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, x.src[0])), ' ', h('span', k.ja ? h('span', { lang: 'ja' }, `確認 ${x.on}`) : `Checked ${x.on}`)));
+    h('p', k.ja ? k.J(k.easy(x)) : mixed(x.en)), h('p.pnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, mixed(x.src[0])), ' ', h('span', k.ja ? h('span', { lang: 'ja' }, `確認 ${x.on}`) : `Checked ${x.on}`)));
 }
 export const advice = k => h('p.pnsoft.pnadvice', k.t(ADVICE));

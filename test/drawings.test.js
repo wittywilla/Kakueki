@@ -5,7 +5,7 @@ const { content, S } = await import('./lesson-kit.js'), El = Object.getPrototype
 // Whatever is given to innerHTML is kept, so drawings that are only made inside a screen are read as well.
 Object.defineProperty(El, 'innerHTML', { set(v) { this.html = v; put.push(v); }, get() { return this.html || ''; } });
 const plain = document.createElement; document.createElement = t => { const e = plain(t); e.style.setProperty = () => {}; return e; };
-Object.assign(El, { querySelector() { return { innerHTML: this.html.replace(/^<svg[^>]*>|<\/svg>$/g, '') }; }, removeEventListener() {}, classList: { toggle() {}, add() {}, remove() {} } }); document.body ??= document.createElement('body'); document.querySelectorAll ??= () => [];
+Object.assign(El, { querySelector() { return { innerHTML: this.html.replace(/^<svg[^>]*>|<\/svg>$/g, '') }; }, querySelectorAll() { return []; }, removeEventListener() {}, classList: { toggle() {}, add() {}, remove() {} } }); document.body ??= document.createElement('body'); document.querySelectorAll ??= () => [];
 
 const NUM = /[\s,]*([+-]?(?:\d+\.?\d*|\.\d+)(?:e[+-]?\d+)?)/iy, FLAG = /[\s,]*([01])/y, TAKES = { M: 2, L: 2, H: 1, V: 1, C: 6, S: 4, Q: 4, T: 2, A: 7, Z: 0 };
 // What's wrong with a path, or null. The same grammar a browser uses: a letter, then whole sets of numbers for it.
@@ -58,4 +58,35 @@ test('Mike in every mood and hat, the trains, the view along the line, the trave
 });
 test('drawings kept as files or written straight into the code', () => {
   const at = new URL('../client/', import.meta.url), dirs = ['', 'icons/']; for (const d of dirs) for (const f of readdirSync(new URL(d, at)).filter(f => /\.(js|svg|html)$/.test(f))) { const s = readFileSync(new URL(d + f, at), 'utf8'); if (f.endsWith('.svg')) add(f, s.replace(/<\?.*?\?>|<!--[\s\S]*?-->/g, '')); for (const [, v] of s.matchAll(/[\s']d(?:="|: '|', ')([Mm][^"'`$]*)["']/g)) { const no = badPath(v); if (no) all.set(`${f}: ${no}`, 1); } } assert.ok(content); clean();
+});
+test('faults that were once in the pictures stay out of them', async () => {
+  const art = await import('../client/art.js'), { train } = await import('../client/train.js'), { MANGA } = await import('../client/manga-data.js'), { draw } = await import('../client/manga-art.js'), { diorama } = await import('../client/diorama.js');
+  // Two drawings on one page may only share an id when what it names is the same, or one takes the other's colours.
+  const ids = new Map(); for (const name of Object.keys(art.FRAMES)) for (const weather of ['sun', 'rain', 'evening']) for (const [whole, id] of art.frame(name, { weather, place: {} }).matchAll(/<linearGradient id="([^"]+)".*?<\/linearGradient>/g)) { assert.equal(ids.get(id) ?? whole, whole, id); ids.set(id, whole); }
+  // The train's open doors slide behind the wall, and never show in the windows beside them.
+  const cars = train(3, 1), leaf = cars.indexOf('class="leaf'), group = cars.lastIndexOf('<g clip-path=', leaf); assert.ok(leaf > 0 && group > 0 && !cars.slice(group, leaf).includes('</g>'));
+  // A roof made only of lines lets the town behind show through, so there's paper under it.
+const town = MANGA.find(m => m.id === 'm-l-yuki').panels.map(x => draw(x)).join(''), roof = [...town.matchAll(/<path d="M-84-20[^"]*" fill="([^"]*)"/g)].map(m => m[1]); assert.ok(roof.length); roof.forEach((fill, i) => assert.equal(fill, i % 2 ? 'url(#dense)' : '#FFFEFA'));
+  // The clouds are as wide as the widest screens, so they're never blown up and cut off.
+  put.length = 0; diorama('N5'); const [, w, tall] = put.join('').match(/dio-clouds" viewBox="0 0 (\d+) (\d+)"/); assert.ok(w / tall > 5120 / 110);
+  // And none of them reaches the sun or moon and its glow (23 each way), at either end of the drift.
+  const css = readFileSync(new URL('../client/diorama.css', import.meta.url), 'utf8'), sun = w * (1 - css.match(/dio-clouds\{[^}]*translateX\(([\d.]+)%/)[1] / 100), sway = +css.match(/dio-drift\{from\{transform:translateX\(-(\d+)px/)[1];
+  const clouds = [...put.join('').match(/dio-drift.*?<\/g>/s)[0].matchAll(/translate\((\d+) \d+\) scale\((\.\d+)\)/g)]; assert.ok(clouds.length > 20); for (const [, x, k] of clouds) assert.ok(Math.abs(x - sun) > 98 * k + 23 + sway, `the cloud at ${x}`);
+  // A red cross may only be used by the Red Cross, in Japan as elsewhere.
+  assert.ok(!/<rect x="145" y="82"[^>]*fill="#D9483B"/.test(art.frame('clinic-room', { weather: 'sun', place: {} })));
+  // Mike's picture is copied into the views beside super-wide screens, and keeps the round line ends, or the tail is cut off square.
+  assert.match(readFileSync(new URL('../client/sides.js', import.meta.url), 'utf8'), /stroke-linecap="round" stroke-linejoin="round"[^>]*>\$\{mike\('wave'/);
+  // The station's sign starts at the very top of the picture, with no strip of sky above it.
+  for (const name of ['station-gate', 'station-exit']) assert.match(art.frame(name, { weather: 'sun', place: {} }), /viewBox="0 40 400 /);
+  // Chopsticks are never stood up in rice: that's only done at a funeral.
+  const { stampArt } = await import('../client/stamps.js'); assert.ok(!stampArt('a-manners', 'chopsticks').includes('M-9 12L5-14'));
+});
+test('friends have two arms or none, joined at the shoulder, and staff never grow a third', async () => {
+  const { animal, frame, kinds } = await import('../client/art.js'), { ARMS } = await import('../client/arms.js'), count = (s, what) => s.split(what).length - 1;
+  for (const kind of Object.keys(kinds)) {
+    assert.ok(!animal(kind, 0, 0).includes('a-arm'), 'scenes drawn without arms stay as they were');
+    for (const pose of [...Object.keys(ARMS), 'down wave', '40,8', '-20,30 hold']) { const s = animal(kind, 0, 0, 1, '', '', '', pose); assert.equal(count(s, 'class="a-arm l"'), 1, pose); assert.equal(count(s, 'class="a-arm r"'), 1, pose); assert.doesNotMatch(s, /NaN|undefined/, pose); }
+    assert.equal(count(animal(kind, 0, 0, 1, '', kinds[kind]), 'class="a-tail"'), ['tanuki', 'redpanda'].includes(kind) ? 1 : 0, `${kind}'s tail`);
+  }
+  const arms = staff => count(frame('station-platform', { staff, weather: 'sun' }), 'class="a-arm '); assert.deepEqual(['penda', 'ponkotsu', 'maimai', 'tanuki'].map(arms), [1, 2, 0, 2]); // Penda's other wing holds the mug, and Maimai is a snail
 });

@@ -34,7 +34,7 @@ export const truck = (o = {}) => e(96, 2, 104, 5, '#00000026') + p('M6-20l-4-34q
 // The people who collect the trash: helmet, gloves and a bright vest.
 const GASP = s => s.replace(/<path d="M-4 8q2 3 4 0q2 3 4 0"[^>]*>/, e(0, 10, 3, 3.8, INK));
 export const worried = s => GASP(s);
-export const worker = (x, y, k = .9, kind = 'redpanda') => person(kind, x, y, k, { coat: '#3F6E8C', wear: p('M-15 34q5-8 9-9l2 33h-11zM15 34q-5-8-9-9l-2 33h11z', '#F2D14E') + ln('M-14 47h10M4 47h10', '#FFFFFF', 3), on: p('M-25-14q0-24 25-24t25 24z', '#FFFFFF', line('#8C98A0')) + r(-28, -16, 56, 5, '#FFFFFF', 2.5, line('#8C98A0')) + ln('M-8-36q-3 10-3 20M8-36q3 10 3 20', '#C9D2D6', 2) });
+export const worker = (x, y, k = .9, kind = 'redpanda', arms = '', held = '') => person(kind, x, y, k, { arms, coat: '#3F6E8C', wear: p('M-15 34q5-8 9-9l2 33h-11zM15 34q-5-8-9-9l-2 33h11z', '#F2D14E') + ln('M-14 47h10M4 47h10', '#FFFFFF', 3) + held, on: p('M-25-14q0-24 25-24t25 24z', '#FFFFFF', line('#8C98A0')) + r(-28, -16, 56, 5, '#FFFFFF', 2.5, line('#8C98A0')) + ln('M-8-36q-3 10-3 20M8-36q3 10 3 20', '#C9D2D6', 2) });
 
 // ---- posters: 300 x 420 ----
 const paper = s => svg(300, 420, s);

@@ -55,6 +55,7 @@ Also put your files in `SHELL` in `client/sw.js` and raise its number. The lists
   levels: { NEW: { lines: [[who, ja, en]], ask: { q: { en, ja }, o: [[ja, en], …], why: { en, ja } } }, N5: …, N4: …, N3: …, N2: …, N1: … } }
 ```
 
+- Japanese inside English needs readings as well, written as `手伝[てつだ]います` without spaces. So do the titles of official pages in `src`.
 - The first answer in `o` is the right one. They're mixed up when they're shown.
 - `who` is `''` when nobody in particular is speaking.
 - An `ad` has one line for each picture.
@@ -69,10 +70,13 @@ Also put your files in `SHELL` in `client/sw.js` and raise its number. The lists
 `{ id, topic, page: '#/psa/story/' + id, scene, icon, title, en, place, cover, about, names, endings, story: { start, nodes } }`. `client/litter-bag.js` is a complete example. A node is one of these:
 
 - **A choice**: `{ art, lines, ask, options: [{ say, full, to }] }`. `lines` has all six levels. `say` is for N4 and below, and `full` for N3 and above, each `[ja, en]`. `to` is the next node.
+- **Paying**: `{ art, lines, pay: { yen, sound }, to }`. It pays with the story card from `client/story-card.js`: pretend yen, never points, starting again at ¥1,480 each time. Only use it where a card really works. Trash tickets, for example, are usually paid for in cash.
 - **A bad ending**: `{ end, sound, art, tone, lines, happened, why, facts, instead, mend }`. `tone` is `light`, `funny` or `serious`. It's explained under these headings: What happened, Why it matters, The rule, What to do instead.
 - **A good ending**: `{ end, sound, good: true, art, lines, happened, facts }`.
 
 `mend` is how to put it right: `{ art, prompt, options: [{ ok: true, say, full }, { say, full, note }, …], reply }`. One option is right, and `note` says kindly what's wrong with each of the others. `reply` has all six levels. `done` is a picture for after the right answer, and `then: { art, line }` adds one last scene. Both are optional. Going back to choose again works by itself.
+
+Anyone holding something needs a paw on it. `person()` and `folk()` take `arms`, as `client/arms.js` explains, and `worker()` also takes what's held in front.
 
 ## Topics, and hiding them
 

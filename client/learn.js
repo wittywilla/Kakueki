@@ -9,6 +9,7 @@ import { closeTo, closeOrder, clash, sameSentence } from './near.js';
 import { nextStop as callStop, onBoard } from './board.js';
 import { normKana, toKana, toRomaji, toHira } from './kana.js';
 import { mike } from './mascot.js';
+import { everyone } from './react.js';
 import { parseTokens, plain, hasKanji } from './text.js';
 import { sameText } from './ime.js';
 import { attach } from './keyboard.js';
@@ -118,7 +119,7 @@ export function teach(item) {
 // ctx is what the run remembers: recent kinds of exercise, what went wrong, and which sentences have been used.
 const mix = text => String(text).split(/([ぁ-ゖァ-ヶー一-龠々、。！？「」]+)/).map((t, n) => (n % 2 ? h('span', { lang: 'ja' }, t) : t));
 export function play({ title, steps, back = '#/', immediate = false, source = 'lesson', onDone, retry = true, rate = true, line = LINES[setting('line')] ? setting('line') : 'N5', ctx = { recent: [], miss: new Map(), right: new Map(), used: new Map() } }) {
-  document.body.classList.add('playing'); hush();
+  document.body.classList.add('playing'); document.body.classList.toggle('testing', source === 'test'); hush(); // nobody moves during a test
   const total = steps.length, queue = [...steps], results = new Map(); let done = 0, asked = Math.random() * 5 | 0, finished = false, pending = null, later = 0, talking = null, row = 0, wait = 0, halfway = false;
   const ride = (source === 'lesson' || source === 'review') && total > 3, voice = fn => { const ms = wait; wait = 0; if (ms) later = setTimeout(fn, ms); else fn(); }; // words wait for a sound to finish
   const passing = h('p.passing', { role: 'status' }), band = rideBar(total, line, ride && total > 7), bar = add(band.el, passing);
@@ -126,7 +127,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
   const leave = () => { cleanup(); go(back); };
   // A lesson closed early keeps the answers given so far. Reviews save each answer as it is given.
   const save = () => !immediate && rate ? record([...results.values()].map(r => ({ item: r.item.id, skill: r.skill, rating: r.easy ? 4 : r.misses || r.almost ? 2 : 3, source }))) : null;
-  const cleanup = () => { clearTimeout(later); talking?.(); talking = null; if (!finished) { pending?.(); save(); } finished = true; hush(); document.body.classList.remove('playing'); removeEventListener('keydown', keys); removeEventListener('hashchange', cleanup); };
+  const cleanup = () => { clearTimeout(later); talking?.(); talking = null; if (!finished) { pending?.(); save(); } finished = true; hush(); document.body.classList.remove('playing', 'testing'); removeEventListener('keydown', keys); removeEventListener('hashchange', cleanup); };
   let onKey = null; const keys = e => { if (e.isComposing || document.querySelector('dialog[open]')) return; if (e.key === 'Escape') return leave(); onKey?.(e); };
   addEventListener('keydown', keys); setTimeout(() => !finished && addEventListener('hashchange', cleanup));
   fill($app(), h('div.player', h('header.phead', h('button.x', { 'aria-label': 'Leave ' + title, onclick: leave }, '×'), bar, !silent() && speedBtn()), stage, foot)); if (ride) wait = cue('depart');
@@ -159,7 +160,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
     const learning = source === 'lesson' || source === 'game' || (q.item && (card(q.item.id, q.skill)?.s || 0) < 5), again = close => !almost && source !== 'test' && (close || learning);
     const nudge = (close, tip) => {
       almost = true; pending = null; hush(); cue('near'); foot.className = 'foot near'; foot.querySelectorAll('.nearly').forEach(e => e.remove());
-      foot.prepend(h('div.peek.nearly', mike('think', 64)), h('div.verdict.nearly', { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right'), h('p', mix((close ? 'So close! ' : '') + tip))));
+      foot.prepend(h('div.peek.nearly', mike('think', 64)), h('div.verdict.nearly', { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', h('span', { lang: 'ja' }, 'おしい！'), ' Not quite right'), h('p', mix((close ? 'So close! ' : '') + tip)))); everyone([foot, stage], 'almost');
     };
     const finish = (ok, { note, given, override } = {}) => {
       if (answered) return; answered = true; onKey = null; clearTimeout(later); hush(); const first = !q.again; row = ok ? row + !almost : 0;
@@ -178,6 +179,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
       const why = ok ? '' : explain(q, given).filter(Boolean).join(' ').trim(); foot.className = 'foot ' + (ok ? 'ok' : 'no');
       fill(foot, h('div.peek', mike(!ok ? pick(['happy', 'oops']) : shine ? 'excited' : almost ? 'proud' : pick(['happy', 'cheer', 'sing']), 64)), h('div.verdict', { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', ok ? [note || h('span', { lang: 'ja' }, almost ? 'できた！' : pick(['正解！', 'いいね！', 'その通り！'])), almost ? [' ', h('span.nobr', 'You got there')] : shine ? [' ', h('span.nobr', `${shine} in a row`)] : ''] : [h('span', { lang: 'ja' }, 'ドンマイ！'), ' Not this time']), (!ok || q.reveal || ok === 'moved') && h('p', !ok && 'Answer: ', h('span', { lang: 'ja' }, q.brief || q.answer)), q.reveal && h('p.muted', { lang: 'ja' }, q.item.word || q.item.phrase), why ? h('p.why', mix(why)) : q.extra && h('p.muted', q.extra)),
         h('div.row', immediate && ok && first && !almost && q.item && [h('button.btn.quiet', { onclick: () => good(2) }, 'Hard'), h('button.btn.quiet', { onclick: () => good(4) }, 'Easy')], !ok && override && h('button.btn.quiet', { onclick: () => good(3) }, 'I was right'), main));
+      everyone([foot, stage, band.el], ok ? 'right' : 'wrong');
       const ms = cue(sound); if (q.after && !q.silent) later = setTimeout(() => speak(q.after), ms); main.focus({ preventScroll: true });
       requestAnimationFrame(() => (stage.querySelector('.opt.no') || stage.querySelector('.opt.ok'))?.scrollIntoView({ block: 'nearest' }));
     };

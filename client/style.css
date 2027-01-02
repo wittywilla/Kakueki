@@ -132,7 +132,7 @@ h1+.panel,h1+.type{margin-top:14px}.type+.muted,.btn+.muted{margin-top:10px}
 .opt>span:not(.key,.mark){flex:1;min-width:0}.opt>.mark:last-child{flex:none}.opt .mark,.lostcard .mark{margin-left:auto;font-weight:700;font-size:1.3rem;line-height:1}.grid .opt{position:relative}.grid .opt .mark{position:absolute;right:10px;top:6px}
 .said{background:var(--panel);border-radius:12px;padding:6px 14px;margin-top:12px}.q.board .muted{color:#C3D0D7}.q.board .said{background:#0B0F12;color:#FFC163;border:1.5px solid #3A4E5A}.q.board .btn.quiet{color:#fff}.twin{margin-top:10px}.twin .contour{display:block}.left{text-align:left}
 
-.switch.panel{align-items:center;margin:14px 0 0}
+.switch.panel{align-items:center;margin:14px 0 0}.switch.panel+p{margin-top:14px}
 /* On dark surfaces the focus ring turns amber, so it always stands out. */
 .board :focus-visible,.led :focus-visible,.tapin:focus-visible,.lostcard:not(.up):not(.done):focus-visible,.mission :focus-visible{outline-color:var(--amber)}
 @media(max-width:260px){.opts.grid,.pairs{grid-template-columns:1fr}}

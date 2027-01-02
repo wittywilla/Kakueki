@@ -7,6 +7,7 @@ import { KANA, toKata, normKana } from './kana.js';
 import { mike } from './mascot.js';
 import { sfx } from './sound.js';
 import { colourTrain, FRIENDS } from './train.js';
+import { everyone } from './react.js';
 
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 // "Take your time" turns every clock off. It is remembered on this device.
@@ -41,7 +42,7 @@ function colourTrains() {
     const lanes = set.map((c, i) => { const label = phase === 3 ? pick(COLOURS.filter(x => x !== c)) : null;
       return h('button.lane', { 'aria-label': `Platform ${i + 1}, ${c[3]} train`, onclick: () => choose(c) }, h('span.pf', i + 1), paint(c, label)); });
     const choose = c => { if (done) return; done = true; g.stop(t); const ok = c === goal; list.push({ item: { ...(colourItem(goal) || {}), word: goal[1], en: goal[3] }, misses: ok ? 0 : 1 }); const it = colourItem(goal); if (it) noteGame(it.id, 'recognise', ok, 'game');
-      lanes.forEach((l, i) => l.classList.add(set[i] === goal ? 'ok' : 'dim')); if (ok) { pts += 10 * phase; sfx('good'); } g.score(pts); msg.textContent = ok ? '✓ 出発進行！' : `✗ ${goal[1]} is ${goal[3]}.`; if (easy()) { const b = h('button.btn.main.wide', { onclick: round }, n === N ? 'See how you did' : 'Next train'); fill(g.foot, b); b.focus({ preventScroll: true }); } else g.after(round, ok ? 900 : 1900); };
+      lanes.forEach((l, i) => l.classList.add(set[i] === goal ? 'ok' : 'dim')); if (ok) { pts += 10 * phase; sfx('good'); } everyone(lanes[set.indexOf(goal)], ok ? 'right' : 'wrong'); g.score(pts); msg.textContent = ok ? '✓ 出発進行！' : `✗ ${goal[1]} is ${goal[3]}.`; if (easy()) { const b = h('button.btn.main.wide', { onclick: round }, n === N ? 'See how you did' : 'Next train'); fill(g.foot, b); b.focus({ preventScroll: true }); } else g.after(round, ok ? 900 : 1900); };
     fill(g.stage, h('div.q', h('h1.qtitle', phase === 1 ? 'Catch the right train' : phase === 2 ? 'Now by ear only' : "Don't trust the sign on the train"), phase === 1 || silent() ? h('p.cue', { lang: 'ja' }, goal[1] + 'でんしゃ') : h('button.btn', { onclick: () => speak(text) }, 'Play again'), h('div.lanes' + (still ? '.calm' : ''), lanes), msg)); fill(g.foot);
     g.keys = n => lanes[n - 1]?.click(); speak(text); const t = easy() ? 0 : g.after(() => choose(null), time + (phase > 1 ? 1200 : 0));
   };
