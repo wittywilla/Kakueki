@@ -25,3 +25,11 @@ test('with both ears covered there is a hand at each side of the head', () => { 
 test('a new place can bring its own noise and floor', () => { SET_SOUND.testplace = { noise: 'cafe', floor: 'wood', inside: 1 }; try { assert.equal(placeNoise({ bg: 'testplace', weather: 'rain' }), 'cafe'); assert.equal(footstep('haru', { bg: 'testplace', weather: 'rain' }).name, 'step-wood'); } finally { delete SET_SOUND.testplace; } assert.equal(placeNoise({ bg: 'testplace' }), null); });
 test('people on the other platform stand between two yellow lines', () => assert.equal(SET_PLACES.platform(true).split('#FFD15C').length - 1, 2));
 test('old Haiiro is smaller than Haiiro, and both have the same voice', () => { const a = made('haiiro'), b = made('haiiroold'); assert.ok(b.size < a.size * .8); assert.equal(a.voice, b.voice); assert.notEqual(draw('haiiro', {}), draw('haiiroold', {})); });
+test('an apron is one color from the bib to the hem, whoever wears it', async () => { // the bib used to take the color of the shirt under it
+  const { cel } = await import('../client/anime-art.js');
+  for (const n of ['haru', 'mei', 'kumada', 'mimi', 'ken', 'jii', 'attendant', 'jun', 'boss', 'umeko']) for (const pose of [undefined, 'sit', 'walk']) {
+    const s = cel(fig(n, { wear: 'apron', pose })), bib = s.match(/d="M-[95]-86h[^"]*" fill="([^"]+)"/)?.[1]; assert.equal(bib, '#F0806C', n + ' ' + (pose || 'standing'));
+    assert.ok(s.split(`fill="${bib}"`).length > 2, n + ': the skirt has it too'); // bib, straps and skirt
+  }
+  assert.ok(cel(fig('haru', { wear: 'apron', back: 1 })).includes('M-10-95.500L12-53'), 'straps behind');
+});
