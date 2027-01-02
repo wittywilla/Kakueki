@@ -50,7 +50,8 @@ export const groupName = g => (onlyJa() && groupJa(g) ? jp(groupJa(g)) : g), gro
 
 // How to get one, in Japanese. null: only the English is known, such as an owner's own words.
 const EXPRESS = { rapid: '快速[かいそく] の 速[はや]さ で レッスン を 終[お]わる', express: '急行[きゅうこう] の 速[はや]さ で レッスン を 終[お]わる', limited: '特急[とっきゅう] の 速[はや]さ で レッスン を 終[お]わる', bullet: '新幹線[しんかんせん] の 速[はや]さ で レッスン を 終[お]わる', clean: '一度[いちど] も まちがえない で 終[お]わる', ghost: '自分[じぶん] の 一番[いちばん] いい 時間[じかん] に 勝[か]つ', line: '一[ひと]つ の 線[せん] を 全部[ぜんぶ] 走[はし]る', calm: '急[いそ]がない で 、 ゆっくり 終[お]わる' };
-const YOMI = [, '一日[ついたち]', '二日[ふつか]', '三日[みっか]', '四日[よっか]', '五日[いつか]', '六日[むいか]', '七日[なのか]', '八日[ようか]', '九日[ここのか]', '十日[とおか]'], dayJa = d => YOMI[d] || { 14: '十四日[じゅうよっか]', 20: '二十日[はつか]', 24: '二十四日[にじゅうよっか]' }[d] || `${d}日[にち]`;
+// Days with a reading of their own, such as 3日. The reading goes over the number too, so ruby() below puts it there.
+const YOMI = { 1: 'ついたち', 2: 'ふつか', 3: 'みっか', 4: 'よっか', 5: 'いつか', 6: 'むいか', 7: 'なのか', 8: 'ようか', 9: 'ここのか', 10: 'とおか', 14: 'じゅうよっか', 20: 'はつか', 24: 'にじゅうよっか' }, dayJa = d => `${d}日[${YOMI[d] || 'にち'}]`;
 function howJa(s) {
   const e = s.earn || {}; if (isOwnId(s.id)) return null;
   if (e.when === 'season') return s.id.startsWith('s:series:') ? 'この アニメ を 最初[さいしょ] から 最後[さいご] の 話[はなし] まで 全部[ぜんぶ] 見[み]る' : 'この シーズン の 話[はなし] を 全部[ぜんぶ] 見[み]る';
@@ -64,9 +65,9 @@ function howJa(s) {
 }
 const SAME = { anime: 'Watch it to the end. Either ending counts' };
 // why: the hint. short: for a whole page of them, where "this one" is enough.
-export const howTo = (s, did) => { const ja = onlyJa() && howJa(s); return ja ? [jp(ja), plain(ja)] : [did || s.how || pairOf('owner')[0], did || s.how || pairOf('owner')[0]]; };
+export const howTo = (s, did) => { const ja = onlyJa() && howJa(s); return ja ? [ruby(ja), plain(ja)] : [did || s.how || pairOf('owner')[0], did || s.how || pairOf('owner')[0]]; };
 export const hint = s => { const ja = onlyJa() && howJa(s); return ja || (s.section === 'anime' && s.earn.when === 'scene' && SAME.anime) || s.how || ''; };
-export const ruby = t => (/\[[^\]]+\]/.test(t) ? jp(t) : t);
+export const ruby = t => { if (!/\[[^\]]+\]/.test(t)) return t; const [, a, d, r, b] = /^([^]*?)(\d+日)\[((?!にち)[^\]]+)\]([^]*)$/.exec(t) || []; return d ? [a && jp(a), h('ruby', d, h('rt', r)), b && jp(b)] : jp(t); };
 const MONTHS = { day: 'numeric', month: 'long', year: 'numeric' };
 export const dateOf = ts => { const d = new Date(ts); return onlyJa() ? `${d.getFullYear()}年[ねん] ${d.getMonth() + 1}月[がつ] ${dayJa(d.getDate())}` : d.toLocaleDateString('en-GB', MONTHS); };
 export const jaName = s => jp(s.kana && !/\[/.test(s.ja) ? `${s.ja}[${s.kana}]` : s.ja), jaPlain = s => bare(s.ja);

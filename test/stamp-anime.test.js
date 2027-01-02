@@ -55,3 +55,7 @@ test('the book\'s own words are there in both languages, with every reading', ()
   const args = { of: [1, 2], total: [1, 2], special2: [1, 2], leaf: ['x', 1, 2], pages: [1, 2, 3], page: [1, 2], seen: [1, 12], more: [3, 1], collected: ['x'], secret2: ['x'], from: ['x'] };
   for (const [k, v] of Object.entries(WORDS)) for (const a of typeof v === 'function' ? [args[k] || [1, 2], (args[k] || [1, 2]).map(x => (typeof x === 'number' ? 0 : x))] : [null]) { const [en, ja] = a ? v(...a) : v; assert.ok(en && ja, k); assert.doesNotMatch(en + ja, /undefined|NaN/, k); assert.doesNotMatch(ja.replace(/[\u4e00-\u9fff々〆]+\[[\u3040-\u30ff]+\]/g, ''), /[\u4e00-\u9fff]/, `${k}: a kanji without its reading`); assert.ok(bare(ja)); }
 });
+test('a script may name a thing stamps don\'t have, or a pale ink, and still get a sound stamp', () => {
+  const mine = list.filter(s => s.section === 'anime'); assert.equal(mine.filter(s => s.earn.when === 'scene').length, ANIME.length);
+  for (const s of mine) { assert.ok(s.design.parts.length, s.id); assert.ok(checkStamp(s, { ours: true }), s.id); }
+});
