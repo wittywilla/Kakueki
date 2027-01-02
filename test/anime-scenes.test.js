@@ -17,6 +17,17 @@ const SHOWN = {
   'train(?! to| has gone|\'s train)': 'train trainopen trainshut lasttrain lasttrainopen lasttrainwindow carriage trainplan cab', 'doorway': 'doorway', 'door(?!way|s)': 'doorway shutdoor lostoffice', 'doors': 'trainopen trainshut lasttrain lasttrainopen lasttrainwindow', 'window': 'library oldline oldlineopen carriage window', 'shelves': 'lostoffice library', 'track(?!s)|rails': 'track oldline oldlineopen', 'gate': 'gate', 'lake': 'lake', 'beach|sea': 'beach', 'park': 'park carriage', 'platform': 'station platform trainopen lasttrain cab', 'corridor': 'corridor', 'library': 'library', 'carriage': 'carriage oldcarriage',
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
+// Drawn for the N3 series (anime-sets-n3.js).
+for (const [word, more] of Object.entries({ 'umbrellas?': 'n3redumbrella n3redheld n3rackone n3racksignone n3handle n3rack n3racksign n3sign', 'piece of paper|sign': 'n3sign n3signdown n3racksign n3racksignone n3number', 'tea': 'papercup papercuphot', 'briefcase|bag': 'n3mikanbag', 'phone': 'n3ringing n3phonetable' })) SHOWN[word] += ' ' + more;
+// Drawn in anime-sets-n5.js.
+const N5 = {
+  'piece of paper|sign': 'n5quiet n5lunch n5over n5farover', 'book(?!s|case)': 'n5page2 n5fishbook', 'Mike|cat': 'n5rock', 'Haru(?!\'s feet)': 'n5paper', 'photo(graph)?': 'n5longago', 'page': 'n5page2 n5page3 n5page3oil n5page4 n5last3 n5last4',
+  'desk': 'n5over n5farover', 'tray': 'n5stall n5oilystamp', 'stall': 'n5stall', 'bench': 'n5kids', 'coins': 'n5coins', 'river': 'n5river n5midriver', 'boat': 'n5boat n5farboat',
+  'croquettes?': 'n5croquette n5half n5halves n5stall n5oilystamp n5page3', 'taiyaki': 'taiyaki', 'plant': 'n5bigplant n2bush', 'mountain of books': 'n5books', 'notepad': 'n5pad',
+};
+for (const [word, by] of Object.entries(N5)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
+// Drawn for the N4 series (anime-sets-n4.js).
+for (const [word, more] of Object.entries({ 'form': 'n4resume', 'piece of paper|sign': 'n4wet n4poster' })) SHOWN[word] = [SHOWN[word], more].filter(Boolean).join(' ');
 // The easy N5 series (anime-sets-new-n5b.js) have sets of the same thing, found by how their names begin.
 const NEW5 = { 'rain(y)?': /^xn5b\w+(wet|late)$/, 'umbrellas?': /^xn5b(open|shut|stand|inside|name|handle)/, 'window': /^xn5bcorner/, 'door(?!way|s)': /^xn5bfront/, 'paw prints?': /^xn5bpaws/, 'Mike|cat': /^xn5binsidecat/ };
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
