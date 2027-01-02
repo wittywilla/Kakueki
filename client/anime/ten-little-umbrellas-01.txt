@@ -4,7 +4,8 @@
 @ subtitles on
 @ about It's Nozomi's first day in Lost and Found. Ten umbrellas need to go home, and a very big bear has come for the smallest one.
 @ stamp soft dotted #C98A12 #0B6291 | かさ 十本 | 10 → 9 | umbrella 50 50 140
-@ cast のぞみ clerk P Nozomi
+@ person nozomi hair=bob,dark skin=2 looks=either top=vest,green,white legs=pants,navy shoes=black
+@ cast のぞみ nozomi P Nozomi
 @ cast ミケ mike n Mike
 @ cast くまだ kumada C Kumada
 @ word 忘[わす]れ物[もの] | something left behind; lost and found
@@ -21,11 +22,11 @@
 + xn5bstand10 176 174 96 back
 mike 292 plain
 * wait .8
-clerk 62 happy from=left by=walk in=1.6
+nozomi 62 happy from=left by=walk in=1.6 hat=rail
 のぞみ> おはよう ございます ！ | Good morning!
 ミケ> おはよう ございます 。 | Good morning.
-clerk shock
-* react clerk surprised
+nozomi shock
+* react nozomi surprised
 のぞみ> えっ 。 傘[かさ] が … | Huh? The umbrellas...
 * camera in to=176 zoom=1.5 in=1
 のぞみ> 一[いち] 、 二[に] 、 三[さん] … | One, two, three... | off
@@ -35,12 +36,12 @@ clerk shock
 mike sleepy
 ミケ> はい 。 忘[わす]れ物[もの] です 。 | Yes. People left them behind.
 [xn5bcornerwet mid] Nozomi stands beside Mike and rolls up one sleeve.
-clerk 92 puzzled
+nozomi 92 puzzled hat=rail
 mike 246 plain
 のぞみ> だれ の 傘[かさ] です か 。 | Whose are they?
 ミケ> わかりません=わかる 。 | I don't know.
 * wait .6
-clerk proud up,hip
+nozomi proud up,hip
 のぞみ> じゃあ 、 わたし が 聞[き]きます=聞く 。 | Then I'll ask.
 のぞみ> 十本[じゅっぽん] 、 全部[ぜんぶ] ！ | About all ten!
 mike smug
@@ -50,7 +51,7 @@ mike smug
 [xn5bcornerwet wide cut=wipe] The floor shakes. A very big bear comes in. Nozomi looks up at them.
 * noise rain
 + xn5bstand10 206 174 90 back
-clerk 122 plain
+nozomi 122 plain hat=rail
 mike 308 plain
 * sound thump
 * camera shake
@@ -59,9 +60,9 @@ mike 308 plain
 * camera shake
 kumada 48 plain from=left by=walk in=1.8
 くまだ> すみません 。 | Excuse me.
-clerk shock
+nozomi shock
 * wait .6
-clerk happy
+nozomi happy
 のぞみ> はい ！ | Yes!
 ?> くまだ | わたし の 傘[かさ] 、 あります=ある か 。 | Is my umbrella here? | のぞみ
 - right | どんな 傘[かさ] です か 。 | What kind of umbrella is it?
@@ -76,13 +77,13 @@ mike 268 plain
 kumada shock
 [xn5bcornerwet mid] Kumada looks down, a little shy.
 kumada 92 plain
-clerk 246 plain
+nozomi 246 plain hat=rail
 くまだ> 黄色[きいろ] の 傘[かさ] です 。 | It's a yellow umbrella.
 kumada sweat
 くまだ> 小[ちい]さい です 。 | It's small.
-clerk puzzled
+nozomi puzzled
 * wait .8
-clerk plain up,down hold=xn5bshutsmall,l,130
+nozomi plain up,down hold=xn5bshutsmall,l,130
 * sound pop
 のぞみ> … これ です か 。 | ...This one?
 * camera in to=kumada zoom=1.6 in=0
@@ -93,7 +94,7 @@ kumada love
 [xn5bcornerwet wide] Kumada opens the tiny umbrella and holds it over their own head. It covers one ear. Nozomi and Mike stare.
 + xn5bstand9 156 174 90 back
 kumada 60 happy cheek,down hold=xn5bopensmall,l,90
-clerk 254 shock
+nozomi 254 shock hat=rail
 mike 314 shock
 * sound umbrella-open
 * wait 2
@@ -113,11 +114,11 @@ kumada love
 [park wide weather=rain cut=wipe] The park in heavy rain. Kumada hurries along, soaking wet. Nozomi follows with a big orange umbrella, and Mike keeps under it.
 * noise heavy-rain
 kumada -40 sweat
-clerk -40 sweat
+nozomi -40 sweat hat=rail
 mike -40 sweat
 kumada 268 sweat from=left by=run in=1.8 hold=xn5bshutsmall,l,110 wait=no
 mike 150 sweat from=left by=run in=2.2 wait=no
-clerk 104 sweat from=left by=run in=2.3 out,down hold=xn5bopenorange,l,100 k=.94 g=194
+nozomi 104 sweat from=left by=run in=2.3 out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 のぞみ> 友達[ともだち] は 、 どこ です か 。 | Where's your friend?
 くまだ> あそこ です ！ | Over there!
 kumada offR by=run
@@ -131,7 +132,7 @@ kumada 120 love pose=kneel
 * wait 1.6
 くまだ> わたし の 友達[ともだち] です 。 | This is my friend.
 mike 306 shock from=right by=walk in=1
-clerk 268 shock from=right by=walk in=1 out,down hold=xn5bopenorange,l,100 k=.94 g=194
+nozomi 268 shock from=right by=walk in=1 out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 * wait .8
 ?> くまだ | かわいい です ね 。 | Cute, right? | のぞみ
 - right | はい 、 かわいい です 。 | Yes, very cute.
@@ -144,7 +145,7 @@ clerk 268 shock from=right by=walk in=1 out,down hold=xn5bopenorange,l,100 k=.94
 + xn5bopensmall 208 124 100
 kumada 120 happy pose=kneel out,down
 mike 306 happy
-clerk 268 happy out,down hold=xn5bopenorange,l,100 k=.94 g=194
+nozomi 268 happy out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 * sound sparkle
 くまだ> もう 、 大丈夫[だいじょうぶ] です よ 。 | You're all right now.
 * wait .8
@@ -156,7 +157,7 @@ kumada laugh
 + xn5bflower 196 190 120
 + xn5bopensmall 208 124 100
 kumada 132 love pose=kneel
-clerk 72 happy down,out hold=xn5bopenorange,r,112 k=.94 g=194
+nozomi 72 happy down,out hold=xn5bopenorange,r,112 k=.94 g=194 hat=rail
 mike 240 love
 のぞみ> みんな 、 傘[かさ] の 下[した] です ね 。 | Now everybody's under an umbrella.
 * wait 1.4
@@ -166,14 +167,14 @@ mike 240 love
 + xn5bwetflower 196 190 120
 kumada 110 angry up,down
 mike 306 puzzled
-clerk 268 sweat out,down hold=xn5bopenorange,l,100 k=.94 g=194
+nozomi 268 sweat out,down hold=xn5bopenorange,l,100 k=.94 g=194 hat=rail
 くまだ> じゃあ 、 大[おお]きく=大きい します=する ！ | Then I'll make it big!
 のぞみ> えっ ？ | Huh?
 [park wide cut=wipe] One week later. The sun is out. The flower is taller than Nozomi. Kumada stands beside it, very proud.
 * noise birds
 + xn5bflower 190 196 270
 kumada 96 proud hip,hip
-clerk 276 shock
+nozomi 276 shock hat=rail
 mike 318 shock
 * sound boing
 * wait 1.4
@@ -189,12 +190,12 @@ kumada shock
 [xn5bcorner wide cut=wipe] Later, back in the lost and found. The sun has come out. Nozomi changes the number on the board.
 * noise platform
 + xn5bstand9 176 174 96 back
-clerk 60 happy
+nozomi 60 happy hat=rail
 mike 296 plain
 * sound stamp-thud
 のぞみ> 九本[きゅうほん] です ！ | Nine!
 ミケ> あと 、 九本[きゅうほん] です ね 。 | Nine to go.
-clerk puzzled
+nozomi puzzled
 * wait .8
 のぞみ> ミケ さん 。 この 赤[あか]い 傘[かさ] は ？ | Mike, what about this red umbrella?
 * camera in to=mike zoom=1.6 in=0
@@ -203,8 +204,8 @@ mike shock
 * wait 1.2
 mike plain
 ミケ> … だれ の 傘[かさ] か 、 わかります=わかる 。 | ...I know whose that one is.
-* camera in to=clerk zoom=1.8 in=0
-clerk shock
+* camera in to=nozomi zoom=1.8 in=0
+nozomi shock
 のぞみ> えっ ！ だれ の です か 。 | What? Whose?!
 * camera in to=mike zoom=1.9 in=0
 * wait 1.6
@@ -214,7 +215,7 @@ clerk shock
 [xn5bcorner wide] An old lady in purple shakes her head at a row of umbrellas. Nozomi is tired.
 + xn5bstand9 176 174 96 back
 gran 66 plain
-clerk 296 tired
+nozomi 296 tired hat=rail
 ミケ> 次[つぎ] は 、 青[あお]い 傘[かさ] です 。 | Next up is the blue one. | off
 ? 黄色[きいろ] の 傘[かさ] は 、 だれ の 傘[かさ] です か 。 | くまだ さん の 友達[ともだち] の 傘[かさ] | くまだ さん の 傘[かさ] | ミケ の 傘[かさ]
 = | Kumada says 友達のかさです, "It's my friend's". The friend is a flower. | Whose is the yellow umbrella?

@@ -4,7 +4,8 @@
 @ subtitles on
 @ about Two serious men, and two black umbrellas that look exactly the same. The answer's on the inside, and neither man wants to talk about it.
 @ stamp soft dotted #3A3A4A #C98A12 | かさ 八本 | 8 → 6 | umbrella 36 50 110; umbrella 66 50 110
-@ cast のぞみ clerk P Nozomi
+@ person nozomi hair=bob,dark skin=2 looks=either top=vest,green,white legs=pants,navy shoes=black
+@ cast のぞみ nozomi P Nozomi
 @ cast ミケ mike n Mike
 @ cast 黒田 boss U Kuroda
 @ cast 白田 isamu K Shirota
@@ -25,18 +26,18 @@
 [xn5bcorner wide] Morning. Kuroda, a serious man in a dark suit, stands in front of the umbrellas. Nozomi smiles at him. He doesn't smile back.
 * noise platform
 + xn5bstand8 190 174 92 back
-clerk 292 happy
+nozomi 292 happy hat=rail
 boss 70 angry from=left by=walk in=1.8
 黒田> 黒[くろ]い 傘[かさ] は 、 あります=ある か 。 | Do you have a black umbrella?
 のぞみ> はい ！ あります=ある ！ | Yes! We do!
-clerk sweat
+nozomi sweat
 * wait .6
 のぞみ> … 二本[にほん] 、 あります=ある 。 | ...We have two.
 [xn5bcorner mid] Nozomi holds up two black umbrellas, one in each hand.
 boss 92 puzzled
-clerk 240 sweat up,up hold=xn5bshutblack,l,90;xn5bshutblack,r,90
+nozomi 240 sweat up,up hold=xn5bshutblack,l,90;xn5bshutblack,r,90 hat=rail
 * wait 1
-* camera in to=clerk zoom=1.3 in=1
+* camera in to=nozomi zoom=1.3 in=1
 * wait .6
 * camera home in=0
 黒田> 同[おな]じ です ね 。 | They're the same.
@@ -51,7 +52,7 @@ boss angry out,down
 + xn5bstand6 200 174 92 back
 boss 60 angry hold=xn5bshutblack,r,90
 isamu 142 angry hat=flat hold=xn5bshutblack,l,90
-clerk 292 shock
+nozomi 292 shock hat=rail
 * sound record-scratch
 白田> 待[ま]って=待つ ください 。 | Wait, please.
 白田> それ は 、 わたし の です ！ | That one's mine!
@@ -59,7 +60,7 @@ clerk 292 shock
 + xn5bstand6 124 174 84 back
 boss 48 angry hold=xn5bshutblack,l,90
 isamu 270 angry hat=flat hold=xn5bshutblack,r,90 face=-1
-clerk 200 sweat
+nozomi 200 sweat hat=rail
 mike 322 plain k=.8
 白田> わたし の 傘[かさ] は 、 黒[くろ]い です 。 | My umbrella is black.
 黒田> わたし の 傘[かさ] も 、 黒[くろ]い です 。 | My umbrella is black, too.
@@ -76,13 +77,13 @@ boss shock
 % 中[なか] に ある 物[もの] | What's Inside
 [xn5bcorner mid] Nozomi thinks hard. Mike sits beside them.
 * noise platform
-clerk 92 puzzled chin,down
+nozomi 92 puzzled chin,down hat=rail
 mike 246 plain
 * wait .8
 のぞみ> 外[そと] は 、 同[おな]じ です 。 | The outsides are the same.
 ミケ> じゃあ 、 中[なか] は ？ | So what about the insides?
-* react clerk surprised
-clerk shock
+* react nozomi surprised
+nozomi shock
 のぞみ> 中[なか] ！ | The insides!
 [xn5bcorner mid] Kuroda and Shirota both pull their umbrellas close.
 boss 92 shock up,down hold=xn5bshutblack,l,90
@@ -97,7 +98,7 @@ isamu sweat
 + xn5bstand6 190 174 92 back
 boss 80 shock hold=xn5bshutblack,r,90
 mike 270 angry
-clerk 296 shock
+nozomi 296 shock hat=rail
 mike 146 proud by=hop in=.7
 * sound pop
 boss out,down hold=xn5bopenblack,l,100 k=.94 g=194
@@ -112,7 +113,7 @@ boss out,down hold=xn5bopenblack,l,100 k=.94 g=194
 [xn5bcorner mid] Kuroda has gone very red. Nozomi's eyes are shining.
 * noise platform
 boss 92 sweat
-clerk 246 love
+nozomi 246 love hat=rail
 のぞみ> 太陽[たいよう] です ！ かわいい です ね ！ | It's a sun! How cute!
 * wait 1
 ?> のぞみ | だれ の 絵[え] です か 。 | Whose picture is it? | 黒田
@@ -142,7 +143,7 @@ isamu love
 boss 60 sad
 isamu 136 proud hat=flat
 + xn5binsidecat 206 92 50
-clerk 282 love
+nozomi 282 love hat=rail
 白田> わたし の は 、 猫[ねこ] です 。 孫[まご] の 絵[え] です ！ | Mine has a cat. My grandchild painted it!
 のぞみ> かわいい ！ | So cute!
 * wait 1
@@ -152,15 +153,15 @@ boss angry
 黒田> … わたし の です ！ | ...It's mine!
 黒田> 太陽[たいよう] は 、 わたし の です ！ 娘[むすめ] の 絵[え] です ！ | The sun is mine! It's my daughter's picture!
 * camera home in=0
-* react clerk laugh
-clerk laugh
+* react nozomi laugh
+nozomi laugh
 &= always
 % また 、 同[おな]じ | The Same Again
 [xn5bfront wide] Outside the station. Kuroda and Shirota stand side by side with their black umbrellas closed. They bow to Nozomi.
 * noise birds
 boss 84 happy hold=xn5bshutblack,l,90
 isamu 156 happy hat=flat hold=xn5bshutblack,r,90
-clerk 282 happy
+nozomi 282 happy hat=rail
 黒田> いい 猫[ねこ] です ね 。 | That's a good cat.
 白田> いい 太陽[たいよう] です ね 。 | That's a good sun.
 * wait .6
@@ -171,15 +172,15 @@ boss offL by=walk in=2
 [xn5bcorner wide] Back in the lost and found. Nozomi changes the number on the board. Mike is thinking.
 * noise platform
 + xn5bstand6 176 174 96 back
-clerk 60 happy
+nozomi 60 happy hat=rail
 mike 296 puzzled
 * sound stamp-thud
 のぞみ> 六本[ろっぽん] です ！ | Six!
 * wait .8
 ミケ> … 黒田[くろだ] さん の 傘[かさ] は 、 どちら でした=です か 。 | ...Which umbrella was Kuroda's?
-clerk plain
+nozomi plain
 * wait 1.4
-clerk shock
+nozomi shock
 のぞみ> … あっ 。 | ...Oh.
 [room wide cut=wipe time=evening] That evening, in Kuroda's home. He opens his black umbrella for his small daughter, and there's a white cat inside. Kuroda is frozen.
 * noise none
@@ -196,7 +197,7 @@ hina love up,up
 boss laugh
 &= before
 [xn5bcorner mid] Nozomi and Mike look at a pair of glasses and laugh.
-clerk 92 laugh
+nozomi 92 laugh hat=rail
 mike 246 happy
 のぞみ> 明日[あした] は 、 黒[くろ]い 傘[かさ] です 。 | Tomorrow, the black umbrella.
 ミケ> … どちら の ？ | ...Which one?
@@ -204,7 +205,7 @@ mike 246 happy
 [xn5bcorner wide] A child holds out a white umbrella with red thread on the handle. Nozomi doesn't know it.
 + xn5bstand6 186 174 92 back
 noa 84 happy up,down hold=xn5bshutthread,l,90
-clerk 292 puzzled
+nozomi 292 puzzled hat=rail
 のぞみ> それ は 、 駅[えき] の 傘[かさ] じゃ ありません=ある よ 。 | That isn't one of the station's umbrellas.
 ? 二本[にほん] の 黒[くろ]い 傘[かさ] は 、 どこ が 違[ちが]います=違う か 。 | 中[なか] の 絵[え] | 色[いろ] | 長[なが]さ
 = | Both are black, and both are long. Only the pictures inside are different: a sun and a cat. | What's different about the two black umbrellas?

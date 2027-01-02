@@ -4,7 +4,8 @@
 @ subtitles on
 @ about Ume has lost a blue umbrella. There's exactly one blue umbrella in the stand. So why does she keep saying no?
 @ stamp soft dotted #2F6FB0 #A33A6B | かさ 九本 | 9 → 8 | umbrella 42 48 120; cup 72 62 70 ink=2
-@ cast のぞみ clerk P Nozomi
+@ person nozomi hair=bob,dark skin=2 looks=either top=vest,green,white legs=pants,navy shoes=black
+@ cast のぞみ nozomi P Nozomi
 @ cast ミケ mike n Mike
 @ cast うめ gran G Ume
 @ word 九本[きゅうほん] | nine (long things)
@@ -19,41 +20,41 @@
 [xn5bcornerwet wide] Another rainy day. Nozomi is dusting the stand of umbrellas. An old lady in purple comes in.
 * noise rain
 + xn5bstand9 156 174 88 back
-clerk 292 happy
+nozomi 292 happy hat=rail
 mike 236 sleepy k=.9
 gran 54 happy from=left by=walk in=2.4
 うめ> こんにちは 。 | Hello.
 のぞみ> こんにちは ！ | Hello!
 うめ> 青[あお]い 傘[かさ] は 、 あります=ある か 。 | Do you have a blue umbrella?
-clerk proud
+nozomi proud
 のぞみ> はい 、 あります=ある ！ | Yes, we do!
 [xn5bcornerwet mid] Nozomi holds up the blue umbrella. Ume looks at it for one second.
 gran 92 plain
-clerk 246 happy up,down hold=xn5bshutblue,l,90
+nozomi 246 happy up,down hold=xn5bshutblue,l,90 hat=rail
 のぞみ> これ です ね 。 | This is the one, right?
 * wait .8
 うめ> いいえ 、 違[ちが]います=違う 。 | No, that's not it.
-clerk shock
+nozomi shock
 のぞみ> えっ 。 | Huh?
 うめ> それ を 見[み]せて=見せる ください 。 その 、 緑[みどり] の 傘[かさ] 。 | Show me that one. The green one.
 [xn5bcornerwet mid cut=wipe] Now Nozomi holds up a green umbrella.
 gran 92 plain chin,down
-clerk 246 plain up,down hold=xn5bshutgreen,l,90
+nozomi 246 plain up,down hold=xn5bshutgreen,l,90 hat=rail
 * sound pop
 うめ> いいえ 。 | No.
-clerk hold=xn5bshutpink,l,90
+nozomi hold=xn5bshutpink,l,90
 * sound pop
 うめ> いいえ 。 でも 、 かわいい です ね 。 | No. But it's cute.
-clerk sweat hold=xn5bshutstripe,l,90
+nozomi sweat hold=xn5bshutstripe,l,90
 * sound pop
 うめ> あら 、 いい 傘[かさ] です ね 。 … いいえ 。 | Oh my, that's a nice umbrella. ...No.
 [xn5bcornerwet wide cut=wipe] Nozomi is worn out. Every umbrella in the stand has been out and put back. Ume sits down on a bench.
 + bench 70 176 84 back
 + xn5bstand9 196 174 90 back
 gran 66 happy pose=sit
-clerk 272 tired
+nozomi 272 tired hat=rail
 mike 318 yawn
-* react clerk sleepy
+* react nozomi sleepy
 のぞみ> 青[あお]い 傘[かさ] は 、 これ だけ です 。 | This is the only blue one.
 うめ> そう です か 。 … 寒[さむ]い です ね 。 | I see. ...Cold, isn't it?
 * wait .8
@@ -69,22 +70,22 @@ mike shock
 [xn5bcornerwet mid] Ume holds out a cup of tea to Nozomi.
 * noise rain
 gran 92 happy down,out hold=tea,r,70
-clerk 246 plain
+nozomi 246 plain hat=rail
 ?> うめ | お茶[ちゃ] 、 どうぞ 。 | Here, have some tea. | のぞみ
 - right | ありがとう ございます 。 いただきます 。 | Thank you very much. I'll have some.
 - near | ごちそうさま ！ | That was delicious! | えっ 。 まだ 、 飲[の]んで=飲む いません=いる よ 。 | Huh? You haven't drunk it yet.
 - wrong | いいえ 、 結構[けっこう] です 。 | No, thank you. | そう です か … 。 | I see...
 [xn5bcornerwet mid missed=1] Ume still holds the cup. In her other hand there's another one.
 gran 112 plain out,out hold=tea,r,70;tea,l,70
-clerk 246 puzzled
+nozomi 246 puzzled hat=rail
 うめ> … 三[みっ]つ 、 あります=ある よ 。 | ...I brought three, you know.
-clerk sweat
+nozomi sweat
 のぞみ> じゃあ … いただきます 。 | Well then... I'll have some.
 [xn5bcornerwet wide] The three of them sit in a row on the bench with cups of tea, watching the rain on the window.
 + bench 118 176 150 back
 + xn5bstand9 280 176 74 back
 gran 48 happy pose=sit hold=tea,both,60
-clerk 118 happy pose=sit hold=tea,both,60
+nozomi 118 happy pose=sit hold=tea,both,60 hat=rail
 mike 186 love g=172 k=.9 hold=tea,both,60
 * wait 1.6
 のぞみ> おいしい です 。 | It's good.
@@ -98,9 +99,9 @@ gran plain
 % うめ さん の 傘[かさ] | Ume's Umbrella
 [xn5bcornerwet mid] Nozomi picks up the blue umbrella to put it away, and stops. There's something on the handle.
 * noise rain
-clerk 110 plain up,down hold=xn5bshutblue,l,90
+nozomi 110 plain up,down hold=xn5bshutblue,l,90 hat=rail
 mike 250 plain
-clerk puzzled
+nozomi puzzled
 のぞみ> … あれ ？ | ...Hm?
 [tabletop close] The handle of the blue umbrella, close up. It has a name on it in neat, small writing.
 * noise none
@@ -108,7 +109,7 @@ clerk puzzled
 * wait 1.6
 のぞみ> うめ … 。 | Ume... | off
 [xn5bcornerwet mid] Nozomi looks at Mike. Mike drinks tea.
-clerk 92 shock
+nozomi 92 shock hat=rail
 mike 246 smug hold=tea,both,60
 * noise rain
 のぞみ> ミケ さん ！ これ 、 うめ さん の 傘[かさ] です ！ | Mike! This is Ume's umbrella!
@@ -120,11 +121,11 @@ mike plain
 ミケ> … わかります=わかる よ 。 はじめ から 。 | ...She knows. She did from the start.
 [xn5bcornerwet mid] Nozomi turns and looks at Ume. Ume is looking down into a cup.
 gran 92 sad hold=tea,both,60
-clerk 246 plain
+nozomi 246 plain hat=rail
 * wait 1.6
 gran happy hold=none
 うめ> じゃあ 、 わたし は 、 帰[かえ]ります=帰る ね 。 | Well, I'll be going home, then.
-clerk shock
+nozomi shock
 * wait .5
 ?> うめ | お茶[ちゃ] を 、 ありがとう 。 さようなら 。 | Thank you for having tea with me. Goodbye. | のぞみ
 - right | また 、 来[き]て=来る ください 。 | Please come again.
@@ -134,7 +135,7 @@ clerk shock
 ^ 「 来[き]て ください 」 は 、 お願[ねが]い です 。 「 また 」 は 、 「 もう 一回[いっかい] 」 です 。
 [xn5bcornerwet mid] Ume stands very still. Then she smiles, all the way up to her eyes.
 gran 92 shock
-clerk 246 happy
+nozomi 246 happy hat=rail
 * wait 1.2
 gran love
 うめ> … 明日[あした] も ？ | ...Tomorrow, too?
@@ -148,10 +149,10 @@ gran laugh
 [xn5bcornerwet wide] Ume walks out. The blue umbrella is still in Nozomi's hand.
 + xn5bstand8 196 174 90 back
 gran 92 plain
-clerk 286 plain hold=xn5bshutblue,l,90
+nozomi 286 plain hold=xn5bshutblue,l,90 hat=rail
 gran offL by=walk in=1.6
 * wait .6
-clerk shock
+nozomi shock
 のぞみ> うめ さん ！ 傘[かさ] ！ | Ume! Your umbrella!
 gran 84 happy from=left by=walk in=1
 うめ> あら 。 忘[わす]れました=忘れる 。 | Oh my. I forgot.
@@ -160,7 +161,7 @@ gran offL by=walk in=1
 gran 84 love from=left by=walk in=.8
 うめ> お茶[ちゃ] も 、 忘[わす]れました=忘れる 。 | I forgot my tea, too.
 * wait .8
-clerk laugh
+nozomi laugh
 のぞみ> … うめ さん 。 明日[あした] も 、 来[き]て=来る ください ！ | ...Ume, please come tomorrow, too!
 gran laugh
 * react gran laugh
@@ -170,7 +171,7 @@ gran laugh
 [xn5bcorner wide cut=wipe] Evening, and the sky is clear. Nozomi changes the number on the board.
 * noise platform
 + xn5bstand8 176 174 96 back
-clerk 60 happy
+nozomi 60 happy hat=rail
 mike 296 plain
 * sound stamp-thud
 のぞみ> 八本[はっぽん] です ！ | Eight!
@@ -183,23 +184,23 @@ mike puzzled
 * wait 1.6
 のぞみ> … うめ さん の 眼鏡[めがね] です 。 | ...Ume's glasses. | off
 [xn5bcorner mid] Nozomi and Mike look at each other, and start to laugh.
-clerk 92 plain
+nozomi 92 plain hat=rail
 mike 246 plain
 * wait .8
 ミケ> 忘[わす]れ物[もの] です ね 。 | Another thing left behind.
-clerk laugh
+nozomi laugh
 mike happy
-* react clerk laugh
+* react nozomi laugh
 のぞみ> はい 。 大切[たいせつ] な 、 忘[わす]れ物[もの] です 。 | Yes. A very special one.
 * wait 1
-clerk plain
+nozomi plain
 のぞみ> 明日[あした] は 、 黒[くろ]い 傘[かさ] です 。 | Tomorrow, the black umbrella.
 mike sweat
 ミケ> … どちら の ？ | ...Which one?
 &= before
 [xn5bcorner wide] Nozomi and Mike look at a red umbrella in the stand.
 + xn5bstand9 176 174 96 back
-clerk 60 puzzled
+nozomi 60 puzzled hat=rail
 mike 296 plain
 ミケ> だれ の 傘[かさ] か 、 わかります=わかる 。 まだ 、 言[い]いません=言う 。 | I know whose that one is. I'm not telling you yet.
 &= next | 黒[くろ]い 傘[かさ] が 二本[にほん] | Two Black Umbrellas

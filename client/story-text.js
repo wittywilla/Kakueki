@@ -2,7 +2,7 @@
 // A script is data, never code: each name must be on a list in story-names.js, each number has a range, and words are only ever shown as text.
 // Works in the browser and in Node, and needs nothing else. Problems come back as a list of { line, message } instead of stopping at the first.
 import { CAST, suits } from './cast.js';
-import { PEOPLE, ANIMALS, lookOf } from './anime-people.js';
+import { PEOPLE, ANIMALS, lookOf, made, topOf } from './anime-people.js';
 import { LEVELS, FIGURES, MOODS, POSES, ARMS, WEAR, HATS, VIEWS, BACKGROUNDS, TIMES, WEATHER, CUTS, SOUNDS, NOISES, CAMERA, WAYS, PATHS, HOW, REACTIONS, STAMP_SHAPES, STAMP_BORDERS, WHO, PROPS, HELD, MAX } from './story-names.js';
 const ID = /^(?!constructor$)[a-z0-9][a-z0-9-]{0,47}$/, NUM = /^-?(\d+\.?\d*|\.\d+)$/, KANJI = /[\u3400-\u9FFF々〆]/, KANA = /^[ぁ-ゖァ-ヺーゝゞヽヾ・ー]+$/, SHORT = /^[\p{L}\p{N}！？!?…★♥♪ー〜]{1,4}$/u;
 const PLACE = { R: 248, L: 92, C: 170, 'C!': 176 }, OFF = { offL: 'left', offR: 'right' }, SFX_AT = [[6, 9, -9, 1.9], [60, 10, 8, 1.9], [8, 12, -6, 2], [58, 8, 10, 2]];
@@ -32,6 +32,8 @@ const secs = (v, what) => number(v.replace(/s$/, ''), what, 0, MAX.wait);
 const grip = (v, moving) => { const all = v.split(';').map(s => { const [n, hand = 'r', size, turn, ...more] = s.split(','); if (more.length) no(`hold=${s} has too many parts. It's thing,hand,size,turn.`); from('PROPS', 'thing', n); if (!['l', 'r', 'both', 'c'].includes(hand)) no(`In hold=${s}, the hand should be l, r or both.`); return [n, hand, ...(size !== undefined ? [number(size, 'The size of something held', 5, 400)] : []), ...(turn !== undefined ? [number(turn, 'The turn of something held', -360, 360)] : [])]; }); if (all.length > 2) no('Nobody can hold more than two things.'); return all.length > 1 ? all : all[0]; };
 const KEYS = { under: v => number(v, 'under', 0, 1), ears: v => (['down', 'up'].includes(v) ? v : no('ears can be down or up, for somebody with long ears.')), hat: v => from('HATS', 'hat', v), back: v => number(v, 'back', 0, 1), specs: v => (v === 'up' ? v : no('specs can only be up, for glasses pushed up on the head.')), feet: v => (v === 'slippers' ? v : no('feet can only be slippers.')), gloves: v => (v === '1' ? 1 : ['l', 'r'].includes(v) ? v : no('gloves is 1 for both hands, or l or r for one.')), pose: v => from('POSES', 'pose', v), wear: v => from('WEAR', 'way to dress', v), cam: v => from('VIEWS', 'view', v), face: v => (['1', '-1', '0'].includes(v) ? +v : no('face is 1 to look right, -1 to look left, or 0 to look straight ahead.')), k: v => number(v, 'k (the size)', .1, 6), g: v => number(v, 'g (where the feet are)', -200, 800), lean: v => number(v, 'lean', -90, 90), tilt: v => number(v, 'tilt', -90, 90), seat: v => number(v, 'seat', 0, 80), top: v => number(v, 'top', 0, 1), stain: v => number(v, 'stain', 0, 1), tail: v => number(v, 'tail', 0, 1), empty: v => number(v, 'empty', 0, 1), ticket: v => number(v, 'ticket', 0, 1), close: v => number(v, 'close', 0, 1), sign: v => (SHORT.test(v) ? v : no('sign can show up to four letters or kana.')), lcd: v => (SHORT.test(v) ? v : no('lcd can show up to four letters or kana.')) };
 const arm = v => { for (const a of v.includes(',') && v.split(',').every(x => NUM.test(x)) && v.split(',').length === 4 ? [] : v.split(',')) if (!sets.ARMS.has(a) && !NUM.test(a)) no(`"${a.slice(0, 30)}" isn't something an arm can do.${near(a, ARMS)}`); return v.replace(/,/g, ' '); };
+// Somebody small still fills a close-up, and long ears stay in it.
+const near1 = name => { const size = made(name)?.size ?? 1; if (size >= 1) return { k: 1.8, g: 324 }; const k = 1.8 * Math.max(size, .85); return { k: Math.round(k / size * 1000) / 1000, g: Math.round(Math.max(101, topOf(name, {}) * k + 8) + 124 * k) }; };
 // name place mood [arms] [key=value …]. In an anime everything after the name is optional once somebody is on the stage.
 function figure(src, anime) {
   const [word, ...rest] = src.trim().split(/\s+/), q = {}, out = { move: {} }, name = who_(word), cat = name === 'mike'; let place, mood;
@@ -39,7 +41,7 @@ function figure(src, anime) {
   else if (rest.length && (rest[0] in PLACE || NUM.test(rest[0]))) place = rest.shift(); else if (!anime) no(`Where is ${word}? After the name comes R, L, C, C! or a number from 0 to 340.`);
   if (rest.length && !rest[0].includes('=') && (!anime || sets.MOODS.has(rest[0]))) mood = from('MOODS', 'mood', rest.shift()); else if (!anime) no(`How does ${word} feel? After the place comes a mood, such as happy.`);
   const x = place === undefined ? undefined : PLACE[place] ?? number(place, 'The place', -200, 540);
-  if (place === 'C!') Object.assign(q, cat || ['penda', 'ponkotsu', 'maimai'].includes(name) ? { cam: 'close' } : { k: 1.8, g: 324 });
+  if (place === 'C!') Object.assign(q, cat || ['penda', 'ponkotsu', 'maimai', 'shoe'].includes(name) ? { cam: 'close' } : near1(name));
   for (const [k, v] of pairs(rest)) {
     if (v === undefined) { if (anime && !/,/.test(k) && !sets.ARMS.has(k)) no(`"${k.slice(0, 30)}" isn't a mood or something an arm can do.${near(k, [...MOODS, ...ARMS])}`); q.a = arm(k); }
     else if (k === 'hold') q.hold = anime && v === 'none' ? null : grip(v);

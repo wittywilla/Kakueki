@@ -49,3 +49,8 @@
 @ theme my-left-your-right
 @ season 1 6 | 右[みぎ] の うち へ | To the House on the Right
 @ about Two children have one letter to deliver. It says "to the house on the right". But whose right?
+## hello-mike | NEW | こんにちは 、 ミケ | Hello, Mike
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme hello-mike
+@ season 1 4 | 新聞[しんぶん] の うしろ | Behind the Newspaper
+@ about Mike the station cat says hello to everybody, every day. One person never answers.

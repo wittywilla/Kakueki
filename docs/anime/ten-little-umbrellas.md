@@ -10,7 +10,7 @@ Nozomi has just started at a small station, and the lost and found is theirs to 
 
 | Who | Figure, voice | Wants | Hides | Changes |
 | --- | --- | --- | --- | --- |
-| **Nozomi** (のぞみ), new at the station | clerk, P | To be good at one thing | That they've been here before, as a small child, on a very bad day | From counting umbrellas to knowing people |
+| **Nozomi** (のぞみ), new at the station | built with `@ person`, P | To be good at one thing | That they've been here before, as a small child, on a very bad day | From counting umbrellas to knowing people |
 | **Mike** | mike, n | Nozomi to stay | Whose the red umbrella is, and who puts umbrellas out at night | Gets caught, and is glad |
 | **The stationmaster** (駅長さん) | jii, C | To retire with the stand full | The reel of red thread in their pocket | Hands the thread over |
 | **Kumada** | kumada, C | A dry friend | The friend is a flower | Comes back |
