@@ -19,13 +19,18 @@ const SHOWN = {
 };
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
+// The new N2 series have their own things, in client/anime-sets-new-n2.js.
+// Each new series has words of its own: a box in one is a ballot box in another. A file called anime-words-something.json holds { series: { word: 'what can draw it' } }.
+const OWN = Object.assign({}, ...fs.readdirSync(new URL('.', import.meta.url)).filter(f => /^anime-words-.*\.json$/.test(f)).map(f => JSON.parse(fs.readFileSync(new URL(f, import.meta.url), 'utf8'))));
+// What can draw a word in a new series: its own things, and everything the list above has for that word.
+const withOwn = more => { const all = { ...SHOWN }; for (const [k, v] of Object.entries(more)) { const same = Object.keys(SHOWN).filter(w => new RegExp(`^(?:${w})$`).test(k)); for (const w of same) all[w] += ' ' + v; if (!same.length) all[k] = v; } return all; };
 const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) return; for (const v of [].concat(o.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'feet', 'pose']) if (o[k]) all.add(o[k]); if (o.gloves) all.add('gloves'); };
   for (const p of x.prop || []) all.add(p[0]); for (const w of x.who || []) { all.add(w[0]); q(w[3]); } for (const t of x.steps) { if (t.t === 'prop') all.add(t.prop[0]); if (t.t === 'fig') { all.add(t.name); q(t.q); } if (t.t === 'weather') all.add(t.name); } return all; };
-export function missing(x) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(SHOWN)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n))) out.push(m[0]); } return out; }
+export function missing(x, list = SHOWN) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(list)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n))) out.push(m[0]); } return out; }
 
-for (const f of fs.readdirSync(DIR).filter(f => /^n\d.*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
+for (const f of fs.readdirSync(DIR).filter(f => f.endsWith('.txt') && !/^(new-\d+|series)\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
   const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 10);
-  assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
+  assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x, /^n\d/.test(f) ? SHOWN : withOwn(OWN[f.replace(/-\d+\.txt$/, '')] || {}))]).filter(([, l]) => l.length), []);
 });
 test('the check notices a thing that was left out', () => assert.deepEqual(missing({ alt: 'Haru sits at a low table.', bg: 'room', who: [['haru', 170, 'plain', {}]], steps: [] }), ['low table']));
 
