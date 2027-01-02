@@ -39,4 +39,6 @@ export const ANIME = [
   { id: 'a-one-photo-4', level: 'N5', series: 'one-photo-left', showJa: 'あと 一枚[いちまい]', show: 'One Photo Left', n: 4, title: '誰[だれ]も いません', en: 'Nobody on the Platform', mins: 5, file: 'one-photo-left-04.txt', star: ['mei', 'jii'], bg: 'xn5chaltfive' },
   { id: 'a-can-swim-1', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 1, title: '泳[およ]げます か', en: 'Can You Swim?', mins: 5, file: 'can-you-swim-01.txt', star: ['penda', 'boss'], bg: 'xn5cpool' },
   { id: 'a-can-swim-2', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 2, title: '今日[きょう] は 、 水[みず] が ありません', en: 'No Water Today', mins: 5, file: 'can-you-swim-02.txt', star: ['penda', 'gran'], bg: 'xn5cdrypit' },
+  { id: 'a-can-swim-3', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 3, title: '足首[あしくび] まで', en: 'As Far as the Ankles', mins: 5, file: 'can-you-swim-03.txt', star: ['gran', 'noa'], bg: 'xn5cshore' },
+  { id: 'a-can-swim-4', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 4, title: 'ポスター', en: 'The Poster', mins: 5, file: 'can-you-swim-04.txt', star: ['penda', 'noa'], bg: 'xn5cwall' },
 ];

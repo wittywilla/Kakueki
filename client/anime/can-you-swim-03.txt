@@ -1,0 +1,298 @@
+# a-can-swim-3 | N5 | 足首[あしくび] まで | As Far as the Ankles
+@ kind anime
+@ series can-you-swim 3
+@ subtitles on
+@ about Penda and Noa get up before dawn to find out where Shizu goes. She's in the sea, up to her ankles.
+@ stamp drop beads #2A7FA5 #F0A93B | 足首まで | 三人の朝 | xn5csunhat 50 58 110
+@ person shizu hair=pixie,white skin=3 looks=feminine age=older top=blouse,pink legs=wide,beige shoes=brown
+@ person kaisen hair=crop,black skin=5 looks=masculine body=broad top=polo,yellow legs=shorts,navy shoes=sky
+@ cast ペンダ penda C Penda
+@ cast ノア noa F Noa
+@ cast シズさん shizu G Shizu
+@ cast カイ先生 kaisen B Coach Kai
+@ word 足首[あしくび] | an ankle
+@ word 膝[ひざ] | a knee
+@ word お腹[なか] | a belly
+@ word 泳[およ]ぎます | to swim
+@ word 砂[すな] | sand
+@ word 島[しま] | an island
+@ word 窓[まど] | a window
+@ word 船[ふね] | a boat
+@ word 帽子[ぼうし] | a hat
+@ word 笛[ふえ] | a whistle
+@ word 怖[こわ]い | scary, scared
+@ word 毎朝[まいあさ] | every morning
+@ word 写真[しゃしん] | a photo
+@ word 先生[せんせい] | a teacher, a coach
+@ word シズ | Shizu (a name)
+@ word 五時半[ごじはん] | half past five
+@ word ペンギン | a penguin
+@ word ポスター | a poster
+@ word 泳[およ]ぎません | don't swim
+@ word 歩[ある]きました | walked
+@ word 四十年[よんじゅうねん] | forty years
+[xn5cshore wide time=dawn] Before sunrise, at the sea. Penda and Noa are hiding behind a small boat. Penda doesn't fit.
+* noise waves
+penda 128 sleepy empty=1
+noa 44 plain pose=crouch wear=swim
++ xn5crowboat 90 198 130
+ペンダ> … 五時半[ごじはん] です 。 まだ 、 夜[よる] です 。 | ...It's half past five. That's still nighttime.
+ノア> 朝[あさ] です 。 | It's morning.
+* wait .5
+penda puzzled
+ペンダ> シズ さん は 、 本当[ほんとう] に 来[き]ます=来る か 。 | Is Shizu really going to come?
+noa shock
+ノア> … 来[き]ました=来る ！ | ...She's here! | whisper
+penda shock
+* wait .7
+[xn5cshallow wide time=dawn] Shizu, in a straw hat, stands in the sea. The water comes up to her ankles. Far out behind her, there's a little green island.
+* noise waves
+shizu 130 plain wear=swim hat=sun
++ xn5cankle 170 190 100
+* wait 1.2
+ペンダ> 泳[およ]ぎます=泳ぐ か ？ | Is she going to swim? | off
+* wait 1.4
+ノア> … 泳[およ]ぎません=泳ぐ ね 。 | ...I guess not. | off
+* wait .8
+shizu happy
+シズさん> おはよう 、 島[しま] さん 。 … じゃあ 、 また 明日[あした] 。 | Good morning, island. ...Well, see you tomorrow.
+* mark ankles
+* wait 1
+* titles
+% 毎朝[まいあさ] | Every Morning
+[xn5cshore wide] The sun is up. Shizu walks up the beach and stops in front of the boat. Penda and Noa keep very still behind it.
+* noise waves
+penda 128 sweat empty=1
+noa 44 shock pose=crouch wear=swim
++ xn5crowboat 90 198 130
+shizu 296 plain wear=swim hat=sun from=right by=walk in=1.5
+* wait 1.2
+シズさん> … いい 朝[あさ] です ね 。 | ...Nice morning, isn't it?
+* wait 1
+shizu happy
+シズさん> ペンダ さん 。 その 船[ふね] は 、 小[ちい]さい です よ 。 | Penda. That's a small boat.
+penda shock
+* wait 1
+ペンダ> … お 、 おはよう ございます 。 | ...G-good morning.
+noa laugh
+* wait .6
+[xn5cshore mid] Penda and Noa have come out of hiding. Shizu gives Noa a rice ball.
+* noise waves
+penda 74 sweat empty=1
+noa 164 happy hold,down wear=swim hold=xn5conigiri,l
+shizu 268 happy wear=swim hat=sun
+ノア> シズ さん 、 よく 来[き]ます=来る か ？ | Do you come here a lot, Shizu?
+シズさん> はい 。 春[はる] から 、 毎朝[まいあさ] 。 | Yes. Every morning, since spring.
+penda puzzled
+ペンダ> どこ まで 、 行[い]きます=行く か 。 | How far do you go?
+シズさん> 足首[あしくび] まで 。 | Up to my ankles.
+* wait .9
+ペンダ> … 春[はる] から ？ | ...Since spring?
+シズさん> はい 。 | That's right.
+* wait .6
+noa puzzled
+ノア> どうして 、 足首[あしくび] まで です か 。 | Why only your ankles?
+shizu plain
+シズさん> 一人[ひとり] の 時[とき] は 、 足首[あしくび] まで 。 海[うみ] は 、 怖[こわ]い です から ね 。 | When I'm alone, I stop at the ankles. The sea can be scary, you know.
+* mark alone
+penda love
+* wait .8
+% 島[しま] さん | Dear Island
+[xn5cshorehouse wide] Shizu turns her back on the sea and points up at the hill. There's one small house on it, with one yellow window.
+* noise waves
+shizu 168 happy down,point wear=swim hat=sun
+noa 102 plain wear=swim
+penda 36 plain empty=1
+シズさん> あれ は 、 わたし の 窓[まど] です 。 | That's my window.
+シズさん> 四十年[よんじゅうねん] 、 あの 窓[まど] から 、 島[しま] を 見[み]ました=見る 。 | For forty years, I've looked out at the island from that window.
+penda puzzled
+ペンダ> 島[しま] に 、 誰[だれ]か います=いる か 。 | Does somebody live on the island?
+シズさん> いいえ 。 誰[だれ]も いません=いる 。 | No. Nobody.
+noa puzzled
+ノア> じゃあ 、 何[なに]か あります=ある か 。 | Is there something there, then?
+シズさん> 木[き] が 三本[さんぼん] あります=ある 。 | There are three trees.
+* wait 1
+ペンダ> … どうして 、 行[い]きたい=行く です か 。 | ...Why do you want to go?
+[xn5cshore mid] Shizu thinks for a moment. The little island sits on the line where the sea ends.
+* noise waves
+shizu 104 plain wear=swim hat=sun
+* camera in to=250 zoom=1.3 in=4
+* wait 1
+シズさん> 島[しま] から 、 わたし の 窓[まど] を 見[み]たい=見る です 。 一度[いちど] だけ 。 | I'd like to see my window from the island. Just once.
+* mark window
+* wait 1.6
+* camera home in=0
+shizu happy
+penda 264 plain empty=1 from=right by=walk in=1
+* wait .5
+シズさん> … さあ 。 | ...Well, now.
+?> シズさん | 今日[きょう] は 、 何人[なんにん] います=いる か 。 | How many of us are there today? | ペンダ
+- right | 三人[さんにん] です ！ | There are three!
+- near | 二人[ふたり] です 。 | There are two. | ノア さん も 、 います=いる よ 。 もう 一度[いちど] 。 | Noa is here too, you know. Count again.
+- wrong | 一人[ひとり] です 。 | There's one. | あら 。 わたし たち は 、 見[み]えません=見える か 。 | Oh, my. Can't you see us?
+* wait .4
+シズさん> じゃあ 、 今日[きょう] は 、 膝[ひざ] まで ！ | Then today, we go up to the knees!
+penda shock
+* sound pop
+* wait 1
+% 膝[ひざ] は どこ ？ | Where Are My Knees?
+[xn5cshallow wide] Noa and Shizu stand in the sea with the water around their ankles. Penda looks down at their own feet.
+* noise waves
+penda 84 puzzled empty=1
+noa 166 happy wear=swim
+shizu 282 happy wear=swim hat=sun
++ xn5cankle 170 190 100
+ペンダ> あの … 。 わたし の 膝[ひざ] は 、 どこ です か 。 | Um... Where are my knees?
+noa puzzled
+shizu puzzled
+* wait 1.3
+noa happy
+ノア> 本[ほん] で 読[よ]みました=読む 。 ペンギン の 膝[ひざ] は 、 お腹[なか] の 中[なか] です 。 | I read about it in a book. A penguin's knees are inside its belly.
+penda shock
+* mark knees
+* sound record-scratch
+* wait 1.3
+ペンダ> … お腹[なか] ？ | ...My belly?
+* wait .6
+[xn5cshallow wide] All three are farther in now. The water is up to Shizu's knees, and up to the middle of Penda's belly.
+* noise waves
+penda 84 cry up,up empty=1
+noa 166 happy wear=swim
+shizu 282 laugh wear=swim hat=sun
++ xn5cankle 170 172 100 id=sea
+* wait .6
+ペンダ> 膝[ひざ] です ！ ここ は 、 膝[ひざ] です ！ | Knees! These are my knees!
+penda shock down,down
+* wait 1
+penda happy
+ペンダ> … あ 。 少[すこ]し 、 楽[たの]しい です 。 | ...Oh. This is a little bit fun.
+* wait .5
+* sound whoosh
+シズさん> あ 、 帽子[ぼうし] ！ | Oh, my hat!
+* wait .3
+[xn5cshallow wide] Shizu's straw hat floats on the water, a few meters out. Shizu has both hands on her bare head, and Penda stares at the hat.
+* noise waves
+penda 84 shock empty=1
+noa 166 plain wear=swim
+shizu 290 shock up,up wear=swim hat=none
++ xn5csunhat 226 136 70 id=hat
++ xn5cankle 170 172 100
+* wait .7
+noa 212 plain by=run in=.5
+* sound splash
+* wait .4
+* hide hat
+noa happy hold,down hold=xn5csunhat,l,84
+* sound splash
+* wait .4
+ノア> はい 、 帽子[ぼうし] 。 | Here's your hat.
+* wait 1.4
+penda puzzled
+シズさん> … ノア さん 。 とても 、 速[はや]い です ね 。 | ...Noa. You're very fast.
+noa sweat
+* wait .7
+ノア> … テレビ で 、 見[み]ました=見る 。 | ...I saw it on TV.
+shizu happy down,down
+シズさん> いい テレビ です ね 。 | That's a good TV.
+* mark tv
+* wait 1
+% いい 写真[しゃしん] | A Great Photo
+[xn5cshore wide] Penda is back on the sand. Coach Kai comes running along the beach, with both arms in the air.
+* noise waves
+penda 76 tired empty=1
+kaisen 220 love up,up from=right by=run in=1.2
+* wait .6
+カイ先生> おはよう ございます ！！！ 海[うみ] ！！！ | GOOD MORNING!!! THE SEA!!!
+* camera shake
+* wait .5
+kaisen shock
+penda shock
+カイ先生> ペンダ さん ！！ 海[うみ] で 、 練習[れんしゅう] です か ！！ | PENDA!! ARE YOU PRACTICING IN THE SEA?!
+* wait .5
+?> カイ先生 | 今日[きょう] は 、 どこ まで 泳[およ]ぎました=泳ぐ か 。 | HOW FAR DID YOU SWIM TODAY? | ペンダ
+- right | 泳[およ]ぎません=泳ぐ でした 。 お腹[なか] まで 、 歩[ある]きました=歩く 。 | I didn't swim. I walked in, up to my belly.
+- near | 膝[ひざ] まで です 。 | Up to my knees. | 膝[ひざ] ？ … ペンダ さん の 膝[ひざ] は 、 どこ です か ！？ | YOUR KNEES? ...WHERE ARE YOUR KNEES?!
+- wrong | あの 島[しま] まで です 。 | All the way to that island. | 島[しま] ！？ … 島[しま] まで ！？ | THE ISLAND?! ...ALL THE WAY TO THE ISLAND?!
+&= before
+[xn5cdrypit wide] Coach Kai crouches by a small heap of yellow sand on the floor of the empty pool. Penda and Noa stand beside him.
+* noise none
++ xn5csand 168 194 120
+kaisen 236 puzzled pose=crouch face=-1
+penda 70 shock empty=1 hat=swim
+noa 306 plain wear=swim hat=swim
+カイ先生> … 砂[すな] ？ | ...Sand?
+ノア> … 海[うみ] に 、 あります=ある 。 | ...There is some at the sea.
+* wait .4
+&= good | 歩[ある]きました | I Walked | 泳ぎませんでした is "I didn't swim". It's the first time Penda has said so to Coach Kai, and he loved it.
+^ ペンダ さん は 、 泳[およ]ぎません でした 。 でも 、 海[うみ] に 入[はい]りました 。
+[xn5cshore mid] There are tears in Coach Kai's eyes. Penda doesn't know where to look.
+* noise waves
+kaisen 236 cry
+penda 96 puzzled empty=1
+* wait .7
+カイ先生> 歩[ある]きました=歩く か ！！ それ も 、 素敵[すてき] です ！！ | YOU WALKED!! THAT'S WONDERFUL TOO!!
+penda love
+* sound sparkle
+* wait 1
+&= oops | 島[しま] まで ？ | To the Island? | あの島まで is "as far as that island". Nobody swims that before breakfast. Kai believed every word.
+^ 島[しま] は 、 遠[とお]い です 。 でも 、 先生[せんせい] は 、 ペンダ さん の 言葉[ことば] を 信[しん]じました 。
+[xn5cshore mid] Coach Kai looks out at the island. Then he looks at Penda. Then he looks at the island again.
+* noise waves
+kaisen 130 shock
+penda 284 sweat empty=1
+* wait 1
+カイ先生> … 朝[あさ]ご飯[はん] の 前[まえ] に ！？ | ...BEFORE BREAKFAST?!
+* camera shake
+penda cry
+ペンダ> … すみません 。 歩[ある]きました=歩く 。 | ...I'm sorry. I walked.
+* wait .8
+&= always
+% テレビ の 人[ひと] | The Girl on TV
+[xn5cshore mid] Coach Kai holds up his phone. On the screen, Penda stands in the sea with both wings in the air and both eyes shut.
+* noise waves
++ xn5cphonephoto 92 106 150
+kaisen 236 love down,hold hold=phone,r
+* sound camera-shutter
+* wait 1
+カイ先生> いい 写真[しゃしん] です ！！ とても 、 いい 写真[しゃしん] です ！！ | WHAT A PHOTO!! WHAT A GREAT, GREAT PHOTO!!
+ペンダ> … その 写真[しゃしん] 、 どこ で 使[つか]います=使う か 。 | ...What are you going to do with that photo? | off
+kaisen laugh
+カイ先生> 大丈夫[だいじょうぶ] です ！！ | DON'T WORRY ABOUT IT!!
+* mark photo
+* wait .9
+[xn5cshore wide] The others have gone home. Shizu and Noa stand side by side on the sand, with the island behind them.
+* noise waves
+noa 76 plain wear=swim
+shizu 148 happy wear=swim hat=sun
+* wait .8
+シズさん> ノア さん 。 テレビ の 人[ひと] は 、 もう 、 泳[およ]ぎません=泳ぐ か 。 | Noa. That girl on TV. Doesn't she swim any more?
+noa shock
+* wait 1.5
+noa sad
+ノア> … 笛[ふえ] が 、 怖[こわ]い です 。 | ...She's scared of the whistle.
+* wait 1.2
+シズさん> そう です か 。 … 海[うみ] に 、 笛[ふえ] は ありません=ある ね 。 | I see. ...There aren't any whistles in the sea.
+noa plain
+* mark girl
+* wait 1.2
+noa happy
+* wait 1.4
+&= next | ポスター | The Poster
+[xn5cpoollobby wide] At the pool, there's a new poster on the wall. Penda stares at it and can't move.
+* noise none
++ xn5cposter 76 116 92
+penda 196 shock empty=1
+* wait .9
+ペンダ> … これ は 、 わたし です か 。 | ...Is this me?
+* wait .8
+? シズ さん は 、 どうして 足首[あしくび] まで です か 。 | 一人[ひとり] です から 。 | 水[みず] が 冷[つめ]たい です から 。 | 海[うみ] が 嫌[きら]い です から 。
+= alone | She isn't timid. She's careful: the sea is no place to swim by yourself. With three, she went in up to her knees. | Why does Shizu stop at her ankles?
+^ シズ さん は 、 いつも 一人[ひとり] でした 。 今日[きょう] は 、 三人[さんにん] でした 。
+? シズ さん は 、 島[しま] で 何[なに] を 見[み]たい=見る です か 。 | 自分[じぶん] の 窓[まど] です 。 | 木[き] と 鳥[とり] です 。 | 友達[ともだち] の 家[いえ] です 。
+= window | Nobody lives there. She's looked at the island from her window for forty years, and wants to look back. | What does Shizu want to see from the island?
+^ 四十年[よんじゅうねん] 、 窓[まど] から 島[しま] を 見[み]ました 。 だから 、 島[しま] から 窓[まど] を 見[み]たい です 。
+? 「 テレビ の 人[ひと] 」 は 、 誰[だれ] です か 。 | ノア さん です 。 | シズ さん です 。 | 先生[せんせい] です 。
+= girl | Shizu saw how fast Noa fetched the hat. She asks about "the girl on TV" so that Noa can answer without giving herself away. | Who is the girl on TV?
+^ ノア さん は 、 とても 速[はや]い です 。 でも 、 笛[ふえ] が 怖[こわ]い です 。
+~ まで is "as far as" or "up to": 足首まで, 島まで. から is "from" or "since": 春から, 窓から.
+^ 「 春[はる] から 、 今日[きょう] まで 」 、 シズ さん は 、 毎朝[まいあさ] 、 海[うみ] へ 来[き]ました 。
