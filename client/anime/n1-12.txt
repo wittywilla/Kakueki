@@ -144,7 +144,7 @@ mei plain
 boss 250 plain down,hold hold=phone,r
 mei 92 plain
 佐々木> 警察[けいさつ] に は 、 私[わたし] から 連絡[れんらく] する 。 | I'll call the police.
-?> 佐々木 | 行[い]き先[さき] に 、 何[なに] か 、 思[おも]い当[あ]たる こと は 。 | Have you any idea where he might have gone? | 月島
+?> 佐々木 | 行[い]き先[さき] の こと で 、 何[なに] か 、 思[おも]い当[あ]たる こと は 。 | Have you any idea where he might have gone? | 月島
 - right | 心当[こころあ]たり が あります=ある 。 湖[みずうみ] の 駅[えき] です 。 | I have a good idea. The station in the lake.
 - near | 心残[こころのこ]り が あります=ある 。 湖[みずうみ] の 駅[えき] です 。 | I have a deep regret. The station in the lake. | … それ は 、 源[げん] さん の ほう だろう 。 だが 、 行[い]き先[さき] は 、 よく 分[わ]かった=分かる 。 | ...That's Gen, surely. But I see where you mean.
 - wrong | たい焼[や]き屋[や] さん でしょう か 。 | The taiyaki stall, maybe? | もう 、 電話[でんわ] した=する 。 谷[たに] さん も 、 店[みせ] を 閉[し]めて=閉める 、 探[さが]して=探す くれて=くれる いる 。 | I've rung them. Ms. Tani's closed the stall, and she's out looking, too.
