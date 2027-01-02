@@ -1,0 +1,327 @@
+# a-snow-day-2 | N5 | ひまわり は どこ ？ | Where's the Sunflower?
+@ kind anime
+@ series snow-day-sun-day 2
+@ subtitles on
+@ about Somebody in the building writes very good letters for a flower. Sora makes a poster, drinks some tea, and finds a clue that nobody upstairs was looking at.
+@ stamp wavy double #8A4B2A #2C6E9B | ひまわりはどこ？ | WHO IS IT? | flower 50 54 130; shoes 76 32 44 ink=2
+@ cast ソラ kid T Sora
+@ cast 北さん jii C Mr. Kita
+@ cast 林さん gran G Ms. Hayashi
+@ cast ゆきだるま - - The snowman
+@ cast ひまわり - - Sunflower
+@ word 雪[ゆき]だるま | a snowman
+@ word ゆきだるま | a snowman
+@ word ゆき | snow
+@ word はれ | a sunny day
+@ word ひ | a day
+@ word ひまわり | a sunflower
+@ word におい | a smell
+@ word 探[さが]しています | am looking for
+@ word より | from (at the end of a letter)
+@ word 足跡[あしあと] | footprints
+@ word 見[み]えません | can't be seen
+@ word 見[み]えます | can be seen
+@ word つち | earth, soil
+@ word 土[つち] | earth, soil
+@ word はる | spring
+@ word ねて | sleeping
+@ word なか | inside
+@ word 会[あ]いたい | want to meet
+@ word 三年前[さんねんまえ] | three years ago
+@ word ヨシコ | Yoshiko, a woman's name
+@ word タロウ | Taro, a man's name
+@ word 一杯[いっぱい] | one cup
+@ word わあ | wow
+@ word 二[ふた]つ | two (things)
+[xn5cyardwinter wide weather=snow time=dawn] Early morning, and snow is falling on the garden. Sora opens the round blue tin next to a snowman.
+* noise wind
++ xn5csnowman 110 184 100 back
+kid 196 sleepy hat=ears hold=xn5ctinempty,both,90
+* wait .8
+* sound pop
+kid love hold=xn5cbrush,r,80
+* react kid hop
+ソラ> ひまわり の 手紙[てがみ] です ！ | It's a letter from Sunflower!
+[xn5csnowclose close] The letter, close up. The writing is thick and black, made with a brush.
+* noise wind
+* sound paper
++ xn5cbrush 170 104 300
+ひまわり> ゆき は 、 どんな におい です か 。 ひまわり より 。 | What does snow smell like? From, Sunflower. | write
+* wait .4
+[xn5cyardwinter wide weather=snow time=dawn] Sora crouches and puts their nose right into the snow. Mr. Kita comes out of his door with a scoop.
+* noise wind
++ xn5csnowman 110 184 100 back
+kid 196 puzzled hat=ears pose=crouch
+* wait 1.2
+jii 286 plain wear=overcoat hold=xn5cscoop,r from=right by=walk in=1.2
+* wait .6
+jii puzzled
+北さん> … 何[なに] を して=する います=いる か 。 | ...What are you doing?
+kid puzzled pose=none
+ソラ> 雪[ゆき] は 、 におい が ありません=ある 。 | Snow doesn't smell of anything.
+* camera in to=jii zoom=1.7 in=0
+jii plain
+* wait 1
+北さん> … 冬[ふゆ] の 朝[あさ] の におい です よ 。 | ...It smells like a winter morning.
+* camera in to=kid zoom=1.8 in=0
+kid love
+* wait 1
+ソラ> それ 、 書[か]きます=書く ！ | I'm writing that down!
+* camera home in=0
+kid offL by=run
+* wait .5
+jii puzzled
+* wait .6
+* titles
+% 花[はな] を 探[さが]しています=探す | Looking for a Flower
+[xn5cyardwinter wide] The next day. Sora holds up a poster of a sunflower with a smile and three question marks. Mr. Kita is writing with a brush pen, and hides it.
+* noise wind
+jii 250 plain wear=overcoat hold=xn5cbrushpen,l face=1
+kid 96 proud from=left by=walk in=1 hat=ears hold=xn5cposter,both,110
+* sound whoosh
+jii shock hold=none face=-1
+* wait .7
+jii sweat
+ソラ> 北[きた]さん 。 この 人[ひと] を 知[し]っています=知る か 。 | Mr. Kita, do you know this person?
+* wait .6
+jii puzzled
+北さん> … 花[はな] です ね 。 | ...That's a flower.
+kid happy
+ソラ> はい 。 字[じ] が とても 上手[じょうず] な 花[はな] です 。 | Yes. A flower with very nice handwriting.
+* camera in to=jii zoom=1.8 in=0
+jii shock
+* wait 1.2
+jii plain
+北さん> … 知[し]りません=知る 。 | ...Never met them.
+* mark why
+?> 北さん | どうして 、 ひまわり に 会[あ]いたい です か 。 | Why do you want to meet this sunflower? | ソラ
+- right | 雪[ゆき]だるま の 友達[ともだち] です から 。 | Because they're the snowman's friend.
+- near | はい 、 会[あ]いたい です 。 | Yes, I want to meet them. | 「 どうして 」 です よ 。 | I asked you why.
+- wrong | ひまわり が 嫌[きら]い です から 。 | Because I hate sunflowers. | 嫌[きら]い です か 。 じゃあ 、 会[あ]いません=会う ね 。 | You hate them? Then they won't be coming.
+* camera home in=0
+jii plain
+* wait .8
+北さん> … 花[はな] は 、 林[はやし]さん です 。 二階[にかい] です 。 | ...Flowers are Ms. Hayashi's department. Upstairs.
+% 二階[にかい] の 林[はやし]さん | Ms. Hayashi, Upstairs
+[xn5cflowers wide] A room full of flowerpots, with one big window. Ms. Hayashi is standing beside it, and Sora comes in.
+* noise none
+* sound knock
+gran 236 happy
+* wait .7
+林さん> どうぞ 。 | Come in!
+kid 90 love hat=ears from=left by=walk in=1
+ソラ> わあ ！ 花[はな] が たくさん あります=ある ね 。 | Wow! You have so many flowers.
+gran proud
+林さん> 花[はな] は いい です よ 。 静[しず]か です から 。 | Flowers are good company. They're quiet.
+kid puzzled
+* wait .7
+ソラ> … 林[はやし]さん は 、 いつも 窓[まど] から 庭[にわ] を 見[み]ますか=見る 。 | ...Ms. Hayashi, do you look at the garden from your window a lot?
+* camera in to=gran zoom=1.8 in=0
+gran sweat
+林さん> 見[み]ません=見る 。 | Never.
+* wait 1.3
+gran plain
+林さん> … 昨日[きのう] の 雪[ゆき]だるま は 、 少[すこ]し 小[ちい]さい です ね 。 | ...Yesterday's snowman is a little on the small side.
+* camera in to=kid zoom=1.8 in=0
+kid smug
+* wait .9
+ソラ> … 見[み]ました=見る ね 。 | ...So you looked.
+* camera home in=0
+gran plain face=1
+林さん> 見[み]ません=見る 。 | Never.
+[xn5cflowers wide] Sora holds up the poster of the sunflower. Ms. Hayashi's smile goes out like a lamp.
+* noise none
+kid 90 happy hat=ears hold=xn5cposter,both,110
+gran 236 happy
+* sound paper
+ソラ> じゃあ 、 ひまわり が 好[す]き です か 。 | Then do you like sunflowers?
+* sound record-scratch
+gran angry
+* wait 1
+林さん> 嫌[きら]い です 。 | I can't stand them.
+kid shock
+* camera in to=gran zoom=1.7 in=0
+* mark view
+林さん> 大[おお]きい です 。 夏[なつ] は 、 窓[まど] の 前[まえ] に あります=ある 。 外[そと] が 、 何[なに]も 見[み]えません 。 | They're huge. All summer, one stands right in front of my window. I can't see a thing outside.
+* camera in to=kid zoom=1.8 in=0
+kid smug
+* wait .8
+ソラ> … 外[そと] は 、 見[み]ません=見る ね 。 | ...But you never look outside.
+* camera home in=0
+gran sweat
+* wait 1.2
+林さん> … お茶[ちゃ] を 飲[の]みましょう=飲む 。 | ...Let's have something to drink.
+[xn5cflowers wide] Ms. Hayashi holds a small cup, and looks back over her shoulder at Sora.
+* noise none
+* sound kettle
+kid 96 happy hat=ears
+gran 226 happy hold,down hold=xn5cteacup,l
+?> 林さん | お茶[ちゃ] と コーヒー と 、 どちら が いい です か 。 | Which would you like, tea or coffee? | ソラ
+- right | お茶[ちゃ] が いい です 。 | I'd like tea.
+- near | はい 、 いい です 。 | Yes, that's fine. | 「 はい 」 ？ お茶[ちゃ] です か 。 コーヒー です か 。 | "Yes"? Yes, tea, or yes, coffee?
+- wrong | お茶[ちゃ] と コーヒー が いい です 。 | I'd like tea and coffee. | 二[ふた]つ です か 。 一[ひと]つ の コップ に ？ | Both? In the same cup?
+&= before
+[xn5csnowclose close] A round blue tin in the snow, with a letter in it.
+* noise wind
++ xn5ctinopen 170 104 230
+ゆきだるま> はれ の ひ は 、 どんな ひ です か 。 ゆきだるま より 。 | What's a sunny day like? From, the snowman. | write
+[xn5cyardthaw wide] The snow has nearly gone. Sora and Mr. Kita stand by what's left of the snowman. Sora is holding a letter.
+* noise birds
++ xn5cmelted 70 176 100
+kid 152 puzzled hat=ears hold=xn5cbrush,r,80
+jii 226 plain wear=overcoat hold=tea,l
+ソラ> じゃあ … 誰[だれ] です か 。 | Then... who wrote this?
+&= good | 花[はな] の 名前[なまえ] | The Flower's Name | To choose between two things, answer with が: お茶がいいです. Sora got tea, and was introduced to everyone on the windowsill.
+^ 「 A と B と 、 どちら が いい です か 」 の 答[こた]え は 、 「 〜 が いい です 」 です 。 ソラ は 、 お茶[ちゃ] を 飲[の]みました 。
+[xn5cflowers wide] Sora and Ms. Hayashi stand with a cup of tea each, looking at the pots on the shelf.
+* noise none
+* sound pour
+kid 160 happy hold,down hat=ears hold=xn5cteacup,l face=-1
+gran 250 happy hold,down hold=xn5cteacup,l
+* wait .6
+ソラ> この 花[はな] の 名前[なまえ] は 、 何[なん] です か 。 | What's the name of this flower?
+gran proud
+林さん> ヨシコ です 。 | Yoshiko.
+* wait 1.1
+kid puzzled
+ソラ> … こちら は ？ | ...And this one?
+林さん> タロウ です 。 | Taro.
+kid shock
+* wait 1
+&= oops | お茶[ちゃ] コーヒー | Tea Coffee | AとBがいいです means you want both. When you can only have one, どちら asks you to choose. Sora was given what Sora asked for.
+^ 「 お茶[ちゃ] と コーヒー が いい です 」 は 、 二[ふた]つ ほしい と いう こと です 。 ソラ の コップ は 一[ひと]つ でした から 、 お茶[ちゃ] コーヒー に なりました 。
+[xn5cflowers wide] Ms. Hayashi has a cup of tea. Sora has a cup of something brown and green, with steam coming off it.
+* noise none
+* sound pour
+* wait .4
+* sound pour
+kid 130 puzzled down,hold hat=ears hold=xn5cmixed,r
+gran 250 happy hold,down hold=xn5cteacup,l
+* wait .8
+林さん> どう です か 。 | How is it?
+* camera in to=kid zoom=1.9 in=0
+* sound drop
+kid dizzy
+* wait 1.6
+kid sweat
+ソラ> … 温[あたた]かい です 。 | ...It's warm.
+* camera home in=0
+gran proud
+林さん> そう です か 。 もう 一杯[いっぱい] 、 どうぞ 。 | Is it? Do have another.
+kid shock
+* wait .8
+&= always
+[xn5cflowers wide] Sora has gone to the window, and is looking down into the garden.
+* noise wind
+kid 200 happy hat=ears face=1
+gran 110 plain down,hold hold=xn5cteacup,r face=1
+* wait .7
+ソラ> ここ から 、 庭[にわ] が 全部[ぜんぶ] 見[み]えます ね 。 | You can see the whole garden from here.
+* wait .5
+* sound sparkle
+kid shock
+* wait .6
+% 足跡[あしあと] | Footprints
+[xn5cabove wide] The garden from above. Big footprints go from Mr. Kita's back step to the snowman, and back again.
+* noise wind
++ xn5cfromtop 96 58 90
++ xn5cprints 0 0 100 back
+* mark prints
+* wait 1.6
+ソラ> 足跡[あしあと] です ！ 大[おお]きい 靴[くつ] です ！ | Footprints! Big shoes! | off
+ソラ> 北[きた]さん の 家[いえ] から 、 雪[ゆき]だるま まで … 。 | From Mr. Kita's place to the snowman... | off
+* wait .5
+ソラ> そして 、 北[きた]さん の 家[いえ] まで 。 | ...and back to Mr. Kita's place. | off
+[xn5cflowers wide] Sora spins around from the window with shining eyes. Ms. Hayashi stops with her cup of tea halfway up.
+* noise none
+kid 200 love hat=ears face=-1
+gran 110 plain down,hold hold=xn5cteacup,r face=1
+* react kid hop
+ソラ> わかりました=わかる ！ | I've got it!
+ソラ> ひまわり は 、 北[きた]さん の 家[いえ] に 住[す]んでいます=住む ！ | Sunflower lives with Mr. Kita!
+* camera in to=gran zoom=1.9 in=0
+gran shock
+* wait 1.2
+gran sad
+* wait 1.3
+林さん> … そう です ね 。 三年前[さんねんまえ] は 、 そう でした=だ 。 | ...Yes. Three years ago, that was true.
+[xn5cyardwinter wide time=evening] Evening. Mr. Kita scrapes the snow smooth with a scoop, all the way to the snowman. Sora runs up to him.
+* noise evening
++ xn5csnowman 78 184 100 back
+jii 250 plain wear=overcoat hold=xn5cscoop,l
+* sound thump
+* wait .6
+* sound thump
+kid 168 love from=left by=run hat=ears
+ソラ> 北[きた]さん ！ 家[いえ] に 、 ひまわり が います=いる か ！ | Mr. Kita! Is there a sunflower living in your house?!
+* camera in to=jii zoom=1.8 in=0
+jii shock
+* wait 1.4
+jii plain
+北さん> … いいえ 。 | ...No.
+jii sad
+* wait 1.6
+* mark now
+北さん> 今[いま] は 、 いません=いる 。 | Not now.
+* camera in to=kid zoom=1.8 in=0
+kid puzzled
+* wait 1.2
+% 土[つち] の 中[なか] | Under the Ground
+[xn5csnowclose close time=night] Night. The round blue tin in the snow, with a letter in it. The lid closes.
+* noise evening
++ xn5ctinopen 170 104 230 id=tin
+ゆきだるま> ひまわり さん は 、 どこ に います=いる か 。 ゆきだるま より 。 | Where are you, Sunflower? From, the snowman. | write
+* hide tin
++ xn5ctin 170 104 230
+* sound thump
+* wait .7
+[xn5csnowclose close cut=wipe] Morning. A letter, written with a brush, lies on the snow.
+* noise birds
+* sound paper
++ xn5cbrush 170 104 300
+ひまわり> つち の なか に います=いる 。 まだ 、 ねて=寝る います=いる 。 | I'm in the ground. I'm still asleep. | write
+* wait .8
+ひまわり> はる に 、 会[あ]いましょう=会う 。 ひまわり より 。 | Let's meet in the spring. From, Sunflower. | write
+[xn5cyardwinter wide] Sora stands in the snow with the letter, looks down at their own feet, and takes one careful step back.
+* noise birds
++ xn5csnowman 110 184 100 back
+kid 200 puzzled hat=ears hold=xn5cbrush,r,80
+* wait .8
+kid shock
+* wait .8
+kid 224 sweat by=walk in=.7
+* wait .6
+kid happy pose=crouch hold=none
+ソラ> … おやすみなさい 。 | ...Good night. | whisper
+* wait 1
+[xn5ckita wide time=night] Mr. Kita's room, late at night. He stands by a low table with a brush pen in his hand, and looks at a small photo.
+* noise none
+* sound clock-tick
++ xn5clowtable 210 192 100
++ xn5cphotohana 214 130 60
+jii 120 sad down,hold hold=xn5cbrushpen,r
+* wait 1.6
+[xn5ckita close] The photo, close up. A woman in a straw hat laughs beside a sunflower that's taller than she is.
+* noise none
++ xn5cphotohana 170 104 300
+* wait 1.6
+北さん> … 春[はる] 、 です か 。 ハナ 。 | ...Spring, she says. Right, Hana? | off
+* wait 1.2
+&= next | 雪[ゆき]だるま の 新[あたら]しい 家[いえ] | The Snowman's New Home
+[xn5cfreezer wide] Inside a freezer. A very small snowman stands on a shelf, next to the ice cream.
+* noise none
++ xn5cmini 120 142 120
+* wait .6
+ソラ> ここ は 、 いつも 冬[ふゆ] です 。 | It's always winter in here. | off
+* wait .4
+? 林[はやし]さん は 、 どうして ひまわり が 嫌[きら]い です か 。 | 窓[まど] の 前[まえ] に あって=ある 、 外[そと] が 見[み]えません から 。 | 大[おお]きい 花[はな] が 嫌[きら]い です から 。 | におい が 好[す]き じゃありません=だ から 。
+= view | 外が、何も見えません: she can't see anything outside. Which is odd, for somebody who never looks. | Why does Ms. Hayashi hate sunflowers?
+^ 夏[なつ] 、 ひまわり が 窓[まど] の 前[まえ] に ありました=ある 。 林[はやし]さん は 、 外[そと] を 見[み]る こと が 好[す]き です 。
+? 雪[ゆき] の 足跡[あしあと] は 、 誰[だれ] の 足跡[あしあと] です か 。 | 北[きた]さん の 足跡[あしあと] です 。 | 林[はやし]さん の 足跡[あしあと] です 。 | ひまわり の 足跡[あしあと] です 。
+= prints | They're big, and they go from Mr. Kita's home to the snowman and back. Nobody else lives there now. | Whose footprints are in the snow?
+^ 足跡[あしあと] は 、 北[きた]さん の 家[いえ] から 雪[ゆき]だるま まで あります 。 北[きた]さん の 靴[くつ] です 。
+? 北[きた]さん は 、 「 今[いま] は 、 いません=いる 」 と 言[い]いました=言う 。 どんな 意味[いみ] です か 。 | 前[まえ] は いました=いる 。 今[いま] は いません=いる 。 | 今[いま] 、 出[で]かけて=出かける います=いる 。 | 前[まえ] も 今[いま] も 、 いません=いる 。
+= now | 今は sets now against before: not now, but there used to be. Ms. Hayashi said the same thing another way: 三年前は、そうでした. | Mr. Kita said 今は、いません. What does that tell us?
+^ 「 今[いま] は 」 と 言[い]う とき 、 前[まえ] は ちがいます 。 林[はやし]さん も 、 「 三年前[さんねんまえ] は 、 そう でした 」 と 言[い]いました 。
+~ から and まで mark where something starts and where it ends: 家から、雪だるままで.
+^ 「 から 」 は 始[はじ]まり で 、 「 まで 」 は 終[お]わり です 。 家[いえ] から 雪[ゆき]だるま まで 、 足跡[あしあと] が ありました 。

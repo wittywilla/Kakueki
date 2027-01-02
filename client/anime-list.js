@@ -6,4 +6,6 @@ export const ANIME = [
   { id: 'a-n3-1', level: 'N3', series: 'five-minutes-to-the-last-train', showJa: '終電[しゅうでん] まで あと 五分[ごふん]', show: 'Five Minutes to the Last Train', n: 1, title: '二[ふた]つ目[め] の コップ', en: 'The Second Cup', mins: 5, file: 'n3-01.txt', star: ['haru', 'kumada'], bg: 'night' },
   { id: 'a-n2-1', level: 'N2', series: 'section-chief-penda-works-late', showJa: 'ペン田[だ] 係長[かかりちょう] の 残業[ざんぎょう]', show: 'Section Chief Penda Works Late', n: 1, title: '落[お]とし主[ぬし] 不明[ふめい]', en: 'Owner Unknown', mins: 8, file: 'n2-01.txt', star: ['ken', 'penda'], bg: 'office' },
   { id: 'a-n1-1', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 1, title: '欠番[けつばん]', en: 'The Missing Number', mins: 9, file: 'n1-01.txt', star: ['mei', 'jii'], bg: 'library' },
+  { id: 'a-snow-day-1', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 1, title: '初[はじ]めて の 雪[ゆき]', en: 'First Snow', mins: 4, file: 'snow-day-sun-day-01.txt', star: ['kid', 'jii'], bg: 'xn5cyardwinter' },
+  { id: 'a-snow-day-2', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 2, title: 'ひまわり は どこ ？', en: "Where's the Sunflower?", mins: 4, file: 'snow-day-sun-day-02.txt', star: ['kid', 'gran'], bg: 'xn5cflowers' },
 ];

@@ -5,8 +5,8 @@ const file = f => readFileSync(new URL('../client/anime/' + f, import.meta.url),
 const scenes = m => [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])], lines = m => scenes(m).flatMap(x => x.steps.filter(t => t.t === 'say' || t.t === 'talk'));
 const japanese = m => [m.title, ...lines(m).flatMap(t => [t.jp, ...(t.options || []).flatMap(o => [o.jp, ...(o.back ? [o.back.jp] : [])])]), ...m.asks.flatMap(a => [a.q, ...a.o]), ...(m.endings || []).map(e => e.jp), ...scenes(m).filter(x => x.chapter).map(x => x.chapter.jp), ...(m.next ? [m.next.jp] : [])];
 
-test('the series file has one series for each level, each with a studio and a song', () => {
-  assert.deepEqual(problems, []); assert.deepEqual(series.map(s => s.level), ['N5', 'N4', 'N3', 'N2', 'N1']); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
+test('the series file starts with one series for each level, and every series has a level, a studio and a song', () => {
+  assert.deepEqual(problems, []); assert.deepEqual(series.slice(0, 5).map(s => s.level), ['N5', 'N4', 'N3', 'N2', 'N1']); assert.equal(new Set(series.map(s => s.id)).size, series.length); assert.ok(series.every(s => /^N[1-5]$/.test(s.level))); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
 });
 test('the list and the episode files agree', () => {
   assert.deepEqual(ANIME.map(a => a.file).sort(), readdirSync(new URL('../client/anime/', import.meta.url)).filter(f => f.endsWith('.txt') && f !== 'series.txt').sort()); assert.equal(new Set(ANIME.map(a => a.id)).size, ANIME.length);

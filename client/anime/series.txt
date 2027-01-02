@@ -32,3 +32,8 @@
 @ season 1 13 | 紙[かみ] の 上[うえ] の 線[せん] | The Line on the Paper
 @ season 2 13 | 乗客[じょうきゃく] たち | The Passengers
 @ about In an old timetable there's a train drawn by hand, in red, with no number. Officially, it never ran.
+## snow-day-sun-day | N5 | ゆき の 日[ひ] 、 はれ の 日[ひ] | Snow Day, Sun Day
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme snow-day-sun-day
+@ season 1 6 | ひまわり より | From, Sunflower
+@ about A child who has never seen winter writes a letter for a snowman. By the time the snow has melted, there's an answer in the tin.

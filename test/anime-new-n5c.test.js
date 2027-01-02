@@ -1,0 +1,26 @@
+// The same check as anime-scenes.test.js, for five N5 series: what a scene's description names is in its picture.
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import { parseStories } from '../client/story-text.js';
+const DIR = new URL('../client/anime/', import.meta.url), MINE = /^(snow-day-sun-day|the-little-zoo-next-door|can-you-swim|wheres-my-right|one-photo-left)-\d\d\.txt$/;
+// A thing a description can name, and what draws it: a prop, a thing held or worn, a figure, a pose or a place.
+const SHOWN = {
+  'Sora': 'kid', 'Mr\\. Kita(?!\'s)': 'jii', 'Ms\\. Hayashi(?!\'s)': 'gran',
+  'snowman': 'xn5cfromtop xn5csnowman xn5csnowmanbare xn5cmini xn5cmelted', 'cardboard boxes': 'xn5cboxes', 'ball of snow|balls of snow': 'xn5cball xn5csnowballs', 'bucket': 'xn5csnowman xn5cmelted', 'wet heap': 'xn5cmelted',
+  '(?:round )?blue tin|tin': 'xn5ctin xn5ctinopen xn5ctinempty', 'letter(?!s)|sheet of paper': 'xn5cletter xn5cbrush xn5coldletter xn5ctinopen', 'warm hat': 'ears', 'cup of tea': 'tea xn5cteacup', 'flowerpots|pots': 'xn5cflowers', 'shelf': 'xn5cflowers xn5ckita xn5cfreezer', 'poster': 'xn5cposter', 'brush pen': 'xn5cbrushpen', 'photo': 'xn5cphotohana xn5cphotokita', 'footprints': 'xn5cprints', 'scoop': 'xn5cscoop', 'low table': 'xn5clowtable', 'ice cream': 'xn5cfreezer', 'freezer': 'xn5cfreezer', 'sunflower(?! on)': 'xn5csunflower xn5csunback xn5cphotohana xn5cposter xn5cdry',
+  'snow': 'xn5cabove xn5cyardwinter xn5csnowclose xn5cyardthaw', 'garden': 'xn5cabove xn5cflowers xn5cyardwinter xn5cyardthaw xn5cyardspring xn5cyardsummer nightroom', 'window': 'xn5cflowers xn5ckita xn5cyardwinter xn5cyardthaw xn5cyardspring xn5cyardsummer room nightroom',
+  'bows': 'bow', 'crouch(?:es|ing)?': 'crouch',
+};
+const names = x => { const all = new Set([x.bg, x.weather]), q = o => { for (const v of [].concat(o?.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'pose']) if (o?.[k]) all.add(o[k]); };
+  for (const p of x.prop || []) all.add(p[0]); for (const w of x.who || []) { all.add(w[0]); q(w[3]); }
+  for (const t of x.steps) { if (t.t === 'prop') all.add(t.prop[0]); if (t.t === 'fig') { all.add(t.name); q(t.q); } if (t.t === 'weather') all.add(t.name); } return all; };
+const missing = x => { const all = names(x); return Object.entries(SHOWN).flatMap(([word, by]) => { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); return m && !by.split(' ').some(n => all.has(n)) ? [m[0]] : []; }); };
+
+const files = fs.readdirSync(DIR).filter(f => MINE.test(f));
+for (const f of files) test(`${f}: what the descriptions name is in the picture, and no scene is silent by accident`, () => {
+  const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...(m.before?.scenes || []), ...m.scenes, ...m.endings.flatMap(e => e.scenes), ...m.always.scenes, ...m.next.scenes]; assert.ok(scenes.length > 10);
+  assert.deepEqual(scenes.map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
+  assert.deepEqual(scenes.filter(x => !x.steps.some(t => t.t === 'noise')).map(x => x.alt), []);
+});
+test('the check notices a thing that was left out', () => assert.deepEqual(missing({ alt: 'Sora holds a letter.', bg: 'room', who: [['kid', 170, 'plain', {}]], steps: [] }), ['letter']));
