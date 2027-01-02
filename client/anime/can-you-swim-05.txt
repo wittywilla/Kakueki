@@ -9,7 +9,6 @@
 @ person mori hair=ponytail,black skin=3 looks=feminine top=jacket,red,white legs=pants,red shoes=sky
 @ cast ペンダ penda C Penda
 @ cast ノア noa F Noa
-@ cast 女の人 mori I The woman
 @ cast 森コーチ mori I Coach Mori
 @ cast カイ先生 kaisen B Coach Kai
 @ cast シズさん shizu G Shizu
@@ -47,16 +46,16 @@ penda 96 sweat out,out empty=1 hat=swim
 * wait .8
 ペンダ> ノア さん は 、 いません=いる ！ | There's {いません no} {ノア Noa} here!
 mori puzzled
-女の人> … でも 、 今[いま] 、 そこ に … 。 | ...{でも But} {今 just now}, right {そこ there}...
+森コーチ> … でも 、 今[いま] 、 そこ に … 。 | ...{でも But} {今 just now}, right {そこ there}...
 ペンダ> 誰[だれ] も いません=いる 。 | {誰+も Nobody's} {いません here}.
 * sound water-drops
 * wait 1
-女の人> … 水[みず] の 中[なか] から 、 何[なに] か 、 出[で]て=出る います=いる よ 。 | ...{何+か Something's} {出て coming} up {から from} {中 under} the {水 water}.
+森コーチ> … 水[みず] の 中[なか] から 、 何[なに] か 、 出[で]て=出る います=いる よ 。 | ...{何+か Something's} {出て coming} up {から from} {中 under} the {水 water}.
 penda shock
 * mark bubbles
 * wait .8
 mori plain
-?> 女の人 | 水[みず] の 中[なか] に 、 誰[だれ] か います=いる か 。 | Is there {誰+か somebody} {中 under} the {水 water}? | ペンダ
+?> 森コーチ | 水[みず] の 中[なか] に 、 誰[だれ] か います=いる か 。 | Is there {誰+か somebody} {中 under} the {水 water}? | ペンダ
 - right | いいえ 、 誰[だれ] も いません=いる 。 | {いいえ No}, there's {誰+も nobody}.
 - near | はい 、 誰[だれ] か います=いる 。 | {はい Yes}, there's {誰+か somebody}. | … 誰[だれ] です か 。 | ...{誰 Who} is it?
 - wrong | 魚[さかな] が 、 二人[ふたり] います=いる 。 | There are {二人 two people} who are {魚 fish}. | … 「 二人[ふたり] 」 ？ 魚[さかな] は 、 一匹[いっぴき] 、 二匹[にひき] です よ 。 | ..."{二人 Two people}"? {魚 Fish} are {一匹 one fish}, {二匹 two fish}.
@@ -72,11 +71,11 @@ noa 196 sweat pose=crouch wear=swim hat=swim g=190
 + xn5cpendafeet 92 196 120
 + xn5cbubbles 224 128 50
 * wait 1
-女の人> … 三十秒[さんじゅうびょう] 。 | ...{三十秒 Thirty seconds}. | off
+森コーチ> … 三十秒[さんじゅうびょう] 。 | ...{三十秒 Thirty seconds}. | off
 * wait 1
 ペンダ> 魚[さかな] さん ！ もう 、 いい です よ ！ | Mr. {魚 Fish}! That's {いい good} enough {もう now}! | off
 * wait .8
-女の人> … 四十秒[よんじゅうびょう] 。 | ...{四十秒 Forty seconds}. | off
+森コーチ> … 四十秒[よんじゅうびょう] 。 | ...{四十秒 Forty seconds}. | off
 noa shock
 * mark forty
 * wait .6
@@ -206,7 +205,7 @@ penda 110 shock empty=1 hat=swim
 noa 268 shock wear=swim hat=swim g=303
 + xn5cwater 170 226 100
 * wait .6
-女の人> … ノア ？ | ...{ノア Noa}? | off
+森コーチ> … ノア ？ | ...{ノア Noa}? | off
 * wait .8
 &= good | ゆっくり | Slowly | ゆっくり、泳ぎたいです: she wants to swim, and she wants to do it slowly. Nobody timed her. It took four minutes, and she looked at the ceiling.
 ^ ノア さん は 、 ゆっくり 泳[およ]ぎました 。 誰[だれ] も 、 時間[じかん] を 見[み]ません でした 。
