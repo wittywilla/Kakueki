@@ -15,7 +15,7 @@ export async function shelfGame(k) {
   for (const x of list) {
     const right = aisleOf(x.id);
     for (let here = null; !got.has(x.id);) {
-      let won; const act = new Promise(ok => (won = ok)), staff = h('button.btn', { type: 'button', onclick: () => won(['ask']) }, t(['店員[てんいん]さんに 聞[き]く', 'Ask a member of staff']));
+      let won; const act = new Promise(ok => (won = ok)), staff = h('button.btn', { type: 'button', onclick: () => won(['ask']) }, t(['店員[てんいん]さんに 聞[き]く', 'Ask the staff']));
       if (!here) {
         k.scene('aisles'); k.show(h('div.otleft', k.head('think', h('h2', t(['どの 棚[たな]へ 行[い]きますか 。', 'Which aisle will you try?']))), memo(x)), h('div.otside', h('div.otaisles', Object.values(AISLES).map(a => h('button.otsign', { type: 'button', 'data-aisle': a.id, onclick: () => won(['go', a]) }, h('b', { lang: 'ja' }, a.n), h('span', J(a.ja, false), tr(a.en, 'small'))))), staff));
       } else {
@@ -24,7 +24,7 @@ export async function shelfGame(k) {
       if (x.slip) { k.tell(k.note(x.slip)); x.slip = null; }
       const [what, v] = await k.live(await act);
       if (what === 'back') here = null;
-      else if (what === 'go') { here = v; k.sfx('tap'); if (v !== right) { k.slip(); x.slip = [`ここに メモの 物[もの]は なさそうです 。 看板[かんばん]を もう 一度[いちど] 見[み]て みましょう 。`, 'It doesn\'t look as if it\'s here. Have another look at the signs.']; } }
+      else if (what === 'go') { here = v; k.sfx('tap'); if (v !== right) { k.slip(); x.slip = [`ここに メモの 物[もの]は なさそうです 。 看板[かんばん]を もう 一度[いちど] 見[み]て みましょう 。`, 'It doesn\'t look like it\'s here. Take another look at the signs.']; } }
       else if (what === 'ask') { asked++; await tell(k, askStaff(k.lv, x, right)); here = right; }
       else if (v === x.id) { got.add(x.id); k.sfx('place'); await k.tellAbout([`「 ${GOODS[v].ja} 」 、 かごに 入[い]れました 。`, `${GOODS[v].en}: in the basket.`], 'happy'); }
       else { k.slip(); k.sfx('near'); x.slip = [`それは 「 ${GOODS[v].ja} 」です 。 棚[たな]に 戻[もど]して 、 メモと 比[くら]べましょう 。`, `That one is "${GOODS[v].en}". Put it back and compare it with the list.`]; }

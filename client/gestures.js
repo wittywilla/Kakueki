@@ -87,7 +87,9 @@ const TONES = new WeakMap(), tones = o => { if (!TONES.has(o)) { const tone = o.
 // A table with several cells needs the whole width. Two of anything smaller sit side by side.
 const wide = o => o.board && !(o.board.rows.length === 1 && o.board.rows[0].length === 1);
 function picture(x, { ja, t, say, J, still }) {
-  const list = Array.isArray(x) ? x : [x], pair = s => ({ en: s.en, ja: s.ja });
+  // Hands side by side belong to one person, unless each has been given a tone of its own.
+  const list = Array.isArray(x) ? x : [x], first = list.find(o => o.hand && o.tone === undefined); for (const o of list) if (first && o.hand && o.tone === undefined && o !== first && !TONES.has(o)) { const { tone } = tones(first); TONES.set(o, { tone, tone2: secondTone(o.hand, tone) }); }
+  const pair = s => ({ en: s.en, ja: s.ja });
   return h('div.gspics', { class: 'gspics n' + list.length + (list.some(wide) ? ' hasboard' : list.length === 2 ? ' pair' : '') }, list.map(o => {
     if (o.board) return board(o.board, { ja, t, say, J });
     if (o.hand) return still ? art(handStill(o), ja ? J(tell(o.hand, true), { tap: false }) : tell(o.hand), '.gshand') : h('div.gshand', handMove(o.hand, { ja, ...tones(o), words: s => (ja && /[ぁ-ん]/.test(s) ? jp(s) : s) }));

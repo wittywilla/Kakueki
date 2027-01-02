@@ -190,7 +190,7 @@ Tell them about the shrimp allergy first.|えびを 食[た]べると、体[か�
 Put the food first: えびアレルギー, 卵アレルギー.|食[た]べ物[もの]の 名前[なまえ]を 先[さき]に 言[い]います。「えびアレルギー」「卵[たまご]アレルギー」です。
 Book dinner for a mixed group|食[た]べられない ものが 違[ちが]う 六人[ろくにん]で、食事[しょくじ]を 予約[よやく]する
 Asked hard questions before booking dinner|予約[よやく]の 前[まえ]に、大事[だいじ]な ことを 確[たし]かめた
-You're reservation dinner for six. One friend has a walnut allergy. Another eats no meat or fish.|六人[ろくにん]の 夕食[ゆうしょく]を 予約[よやく]します。一人[ひとり]は くるみの アレルギーが あります。もう 一人[ひとり]は 肉[にく]も 魚[さかな]も 食[た]べません。
+You're booking dinner for six. One friend has a walnut allergy. Another eats no meat or fish.|六人[ろくにん]の 夕食[ゆうしょく]を 予約[よやく]します。一人[ひとり]は くるみの アレルギーが あります。もう 一人[ひとり]は 肉[にく]も 魚[さかな]も 食[た]べません。
 In the end you found a restaurant that never has walnuts in the kitchen. Everyone ordered dessert.|結局[けっきょく]、厨房[ちゅうぼう]に くるみを 置[お]かない 店[みせ]が 見[み]つかりました。デザートまで 全員[ぜんいん]で 楽[たの]しみました。
 Tell them about both friends.|二人[ふたり]の 友達[ともだち]の ことを 伝[つた]えて ください。
 好き嫌い is a matter of taste. An allergy has to be called an allergy.|「好[す]き嫌[きら]い」は 味[あじ]の 好[この]みの 話[はなし]です。アレルギーは、はっきり「アレルギー」と 言[い]う 必要[ひつよう]が あります。
@@ -225,8 +225,8 @@ That has alcohol in it. Ask about お酒 in the cooking.|ビールは お酒[さ
 Order it.|注文[ちゅうもん]して ください。
 にします is how you say what you've chosen.|「〜に します」は、選[えら]んだ 物[もの]を 言[い]う 時[とき]に 使[つか]います。
 Read a food label|食[た]べ物[もの]の 表示[ひょうじ]を 読[よ]む
-Read the small print on a cookie packet|クッキーの 袋[ふくろ]の 小[ちい]さい 字[じ]を 読[よ]んだ
-You're checking a packet of cookies for a friend who can't eat nuts or milk.|友達[ともだち]は ナッツと 牛乳[ぎゅうにゅう]が 食[た]べられません。友達[ともだち]の ために、クッキーの 袋[ふくろ]を 確[たし]かめて います。
+Read the small print on a cookie package|クッキーの 袋[ふくろ]の 小[ちい]さい 字[じ]を 読[よ]んだ
+You're checking a package of cookies for a friend who can't eat nuts or milk.|友達[ともだち]は ナッツと 牛乳[ぎゅうにゅう]が 食[た]べられません。友達[ともだち]の ために、クッキーの 袋[ふくろ]を 確[たし]かめて います。
 You put the cookies back and picked up the rice crackers.|クッキーを 棚[たな]に 戻[もど]して、おせんべいを 選[えら]びました。
 Your friend can't have milk. Which word tells you it's in here?|友達[ともだち]は 牛乳[ぎゅうにゅう]が だめです。入[はい]って いると 分[わ]かるのは、どの 言葉[ことば]ですか。
 乳成分 is milk in any form. Butter counts.|「乳成分[にゅうせいぶん]」は、牛乳[ぎゅうにゅう]から 作[つく]った 物[もの] 全部[ぜんぶ]です。バターも 同[おな]じです。
@@ -234,8 +234,8 @@ What about peanuts?|ピーナッツは どうですか。
 製造工場 is the factory. This line warns about traces. Peanut is 落花生 on labels, and ピーナッツ in speech.|「製造[せいぞう] 工場[こうじょう]」は 作[つく]る 所[ところ]です。少[すこ]し 混[ま]ざるかも しれない、と いう 注意[ちゅうい]です。表示[ひょうじ]では「落花生[らっかせい]」、話[はな]す 時[とき]は「ピーナッツ」と 言[い]います。
 They're not an ingredient, but the factory handles them|材料[ざいりょう]では ないが、同[おな]じ 工場[こうじょう]で 使[つか]って いる
 They're the main ingredient|いちばん 多[おお]い 材料[ざいりょう]だ
-The packet promises there are none|絶対[ぜったい]に 入[はい]って いないと 書[か]いて ある
-The packet doesn't mention cashew nuts. Does that mean there are none?|カシューナッツの ことは 書[か]いて ありません。入[はい]って いないと 言[い]えますか。
+The package promises there are none|絶対[ぜったい]に 入[はい]って いないと 書[か]いて ある
+The package doesn't mention cashew nuts. Does that mean there are none?|カシューナッツの ことは 書[か]いて ありません。入[はい]って いないと 言[い]えますか。
 Makers have until the end of March 2028 to add cashew to labels. If it matters, ask the maker.|カシューナッツの 表示[ひょうじ]は、２０２８年[ねん] ３月[がつ]の 終[お]わりまでに 直[なお]せば いい ことに なって います。心配[しんぱい]な 時[とき]は、作[つく]った 会社[かいしゃ]に 聞[き]きましょう。
 No. Older labels may leave them out for now|言[い]えない。古[ふる]い 表示[ひょうじ]には まだ 書[か]いて いない ことが ある
 Yes. It's certain|言[い]える。確[たし]かだ
@@ -265,7 +265,7 @@ Your tin says 2027.6.14, and you've eaten half. Can you send it back?|あなた�
 Yes, opened tins count too|送[おく]り返[かえ]せる。開[あ]けた 缶[かん]も 対象[たいしょう]だから
 No, it's been opened|送[おく]り返[かえ]せない。もう 開[あ]けたから
 No, the date is outside the range|送[おく]り返[かえ]せない。日付[ひづけ]が 範囲[はんい]の 外[そと]だから
-Who pays the postage?|送料[そうりょう]は だれが 払[はら]いますか。
+Who pays for shipping?|送料[そうりょう]は だれが 払[はら]いますか。
 着払い is paid by whoever receives the package.|「着払[ちゃくばら]い」では、荷物[にもつ]を 受[う]け取[と]る 側[がわ]が 送料[そうりょう]を 払[はら]います。
 The maker|作[つく]った 会社[かいしゃ]
 You do|あなた
@@ -392,7 +392,7 @@ You'd rather wait for a new one.|待[ま]つのは 平気[へいき]です。見
 Fill in the delivery slip for Robin Hill.|ロビン・ヒルさんの 代[か]わりに、配達[はいたつ]の 紙[かみ]を 書[か]いて ください。
 Robin is at home on Saturday the 20th, mornings only|ロビンさんが 家[いえ]に いるのは、二十日[はつか]の 土曜日[どようび]、昼[ひる]の 十二時[じゅうにじ]までです
 If nobody answers, Robin wants a phone call|留守[るす]の 時[とき]は、ロビンさんの 携帯[けいたい]を 鳴[な]らして ほしいそうです
-When does the guarantee start?|保証[ほしょう]は いつから 始[はじ]まりますか。
+When does the warranty start?|保証[ほしょう]は いつから 始[はじ]まりますか。
 They said お届け日ではなく: not the delivery date. 本日 is today.|「お届[とど]け日[び]では なく」と 言[い]って いました。「本日[ほんじつ]」は「今日[きょう]」の 丁寧[ていねい]な 言[い]い方[かた]です。
 一年間 is how long it lasts. It starts 本日, today.|「一年間[いちねんかん]」は 続[つづ]く 長[なが]さです。始[はじ]まるのは「本日[ほんじつ]」、つまり 今日[きょう]です。
 Ask how much it is|値段[ねだん]を 聞[き]く

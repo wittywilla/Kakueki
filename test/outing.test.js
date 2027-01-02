@@ -14,7 +14,7 @@ const seen = new Map(), read = (src, at, tap) => { assert.ok(src && typeof src =
 const pair = (x, at, en = true, tap = false) => { read(x[0], at, tap); if (en) assert.ok(x[1], `${at}: no English for ${plain(x[0])}`); };
 // Plays a story by choosing at random. Every answer is checked, whether or not it's chosen.
 const player = (at, lv, rnd = Math.random) => { const k = { lv, ja: false, slips: 0, g: {}, async pay(n) { assert.ok(Number.isInteger(n) && n > 0); }, sfx() {}, ring() {}, ambience() {}, scenePlay() {}, show() {}, live: async v => v, J: () => el(), t: () => el(), s: x => (Array.isArray(x) ? x[1] : x), tr: () => el(), slip() { this.slips++; },
-  scene(n) { assert.ok(['lobby', 'room', 'drinks', 'street', 'aisles', 'till', 'pharmacy'].includes(n), `${at}: ${n}`); }, async say(who, ja, en) { assert.ok(PEOPLE[who], `${at}: who is ${who}?`); pair([ja, en], at, true, true); }, async tellAbout(x, mood, rule) { pair(x, at); if (rule) assert.ok(RULES[rule], `${at}: ${rule}`); },
+  scene(n) { assert.ok(['lobby', 'calling', 'room', 'drinks', 'street', 'aisles', 'till', 'pharmacy'].includes(n), `${at}: ${n}`); }, async say(who, ja, en) { assert.ok(PEOPLE[who], `${at}: who is ${who}?`); pair([ja, en], at, true, true); }, async tellAbout(x, mood, rule) { pair(x, at); if (rule) assert.ok(RULES[rule], `${at}: ${rule}`); },
   async ask(prompt, opts) { pair(prompt, at, !k.ja); assert.ok(opts.length > 1 && opts.some(o => o.tone !== 'oops'), at); assert.equal(new Set(opts.map(o => plain(o.ja))).size, opts.length, `${at}: the same answer twice`); for (const o of opts) { if (hasJapanese(o.ja)) read(o.ja, at); assert.ok(o.note?.[0] && o.note[1], `${at}: ${o.ja} isn't explained`); read(o.note[0], at); if (o.reply) { assert.ok(PEOPLE[o.reply[0]]); pair(o.reply.slice(1), at, true, true); } } for (;;) { const o = opts[rnd() * opts.length | 0]; if (o.tone !== 'oops') return o; k.slips++; } },
   async read({ prompt, title, rows, answer, good, wrong }) { pair(prompt, at); pair(title, at); rows.forEach(r => pair(r, at)); assert.ok(rows[answer] && good, at); pair(good, at); if (wrong) pair(wrong, at); }, async number({ prompt, answer, others, good }) { pair(prompt, at); if (good) pair(good, at); assert.ok(Number.isInteger(answer) && others.length && !others.includes(answer), at); } }; return k; };
 const steps = function* (list) { for (const s of list) { yield s; if (s[0] === 'if') yield* steps(s[2]); } };
@@ -60,4 +60,14 @@ test('every word at the karaoke place and the drugstore can be tapped', async ()
   const { REQUESTS } = await import('../client/karaoke-requests.js'), { THANKS } = await import('../client/karaoke-game.js'), { j } = await import('../client/outing-talk.js'); for (const l of Object.values(REQUESTS)) for (const x of l) pair([x.ja, x.en], 'remote', true, true); for (const x of THANKS) pair([j(x[0]), x[1]], 'thanks', true, true);
   const missing = new Map(); for (const [src, at] of seen) for (const t of parseTokens(src)) if (!t.punct && hasJapanese(t.surface) && !known.has(t.surface) && !known.has(t.lemma) && !t.gloss && !wordHelp(t.surface)) missing.set(t.surface, at + ': ' + plain(src));
   if (process.env.MISSING) (await import('node:fs')).writeFileSync(process.env.MISSING, [...missing].map(x => x.join('\t')).join('\n')); assert.equal(missing.size, 0, `${missing.size} words have no meaning: ${[...missing.keys()].slice(0, 60).join(' ')}`);
+});
+test('the cautions that matter most are on the medicine they belong to, in Japanese too', () => {
+  const care = id => JSON.stringify(TROUBLES.find(x => x.id === id).care);
+  for (const id of ['cold', 'throat', 'allergy', 'loose', 'motion']) assert.match(care(id), /運転\[うんてん\]しません/, id);
+  assert.match(care('throat'), /十二歳.*ジヒドロコデイン/); assert.match(care('loose'), /十五歳.*ロペラミド/); assert.match(care('motion'), /緑内障/);
+  for (const x of TROUBLES) assert.equal(/doctor|hospital|clinic|orthopedics/i.test(x.doctor[1]), /医者|病院|皮膚科|眼科|整形外科/.test(x.doctor[0]), `${x.id}: only one language says to see a doctor`);
+});
+test('in Japanese only, what you are told never hands you the answer', () => {
+  const bare = s => plain(s).replace(/[\s。、！？]/g, '');
+  for (const [id, by] of Object.entries(STORIES)) for (const [lv, steps] of Object.entries(by)) for (const [what, prompt, opts] of steps) if (what === 'ask') for (const o of opts) if (o.tone === 'good') assert.notEqual(bare(prompt[0]), bare(o.ja), `${id} ${lv}: ${o.ja}`);
 });

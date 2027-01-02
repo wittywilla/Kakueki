@@ -112,7 +112,7 @@ quest('v-sights', '観', '観光[かんこう] に 行[い]こう=行く', 'Seei
 }),
 quest('v-manners', '礼', 'マナー の はなし', 'Fitting in, gently', 'People forgive nearly everything if you ask.', {
   train: part('N5', 'street', 'rabbit', 'Small courtesies', 'A day of trains, doors and very full sidewalks.', 'Got through a busy day politely', ['train', 'say:どうぞ', 'heart'], ['一日中どうぞ', 'A day of "after you"', 'love', 'Three smiles, two bows, one free tangerine.'],
-    ask('Someone with a stick gets on, and you\'re sitting.', yes('どうぞ、座[すわ]って=座る ください。', 'Please, have a seat.'), no('座[すわ]らないで=座る ください。', 'Please don\'t sit.', 'ないで makes it a no. Drop it: 座ってください.')),
+    ask('Someone with a cane gets on, and you\'re sitting.', yes('どうぞ、座[すわ]って=座る ください。', 'Please, have a seat.'), no('座[すわ]らないで=座る ください。', 'Please don\'t sit.', 'ないで makes it a no. Drop it: 座ってください.')),
     say('おばあさん', 'まあ、ご親切[しんせつ] に。 ありがとう。', 'Oh, how kind. Thank you.'),
     gap('It\'s your stop, and the train is packed.', 'すみません、＿＿。', ['降[お]ります=降りる', '乗[の]ります=乗る', '寝[ね]ます=寝る'], 'Excuse me, I\'m getting off.|One word, and a path opens.'),
     ask('You\'ve finished a drink, and there\'s no trash can anywhere.', yes('家[いえ] に 持[も]って=持つ 帰[かえ]る。', 'Take it home.'), yes('「 ごみ箱[ばこ] は あります=ある か 」 と 聞[き]く。', 'Ask if there\'s a trash can.'), no('道[みち] に 置[お]く。', 'Leave it on the street.', 'Most people carry their trash home. A spare bag helps.'))),

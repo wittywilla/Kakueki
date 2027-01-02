@@ -67,7 +67,7 @@ function table(title, home = '#/manners') {
 function ruleCard(id, { ja, J, easy }) {
   const x = RULES[id], k = KINDS[x.kind];
   return h('aside.mnrule', { 'data-kind': x.kind, 'aria-label': ja ? plain(k.ja) : k.en }, h('p.mnkind', h('i', { 'aria-hidden': 'true' }, k.mark), h('b', ja ? J(k.ja, { tap: false }) : k.en), h('span', ja ? J(k.aboutJa, { tap: false }) : k.about)), h('p', ja ? J(easy ? x.ja : x.full || x.ja) : E(x.en)),
-    h('p.mnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, x.src[0])), ' ', h('span', ja ? h('span', { lang: 'ja' }, `確認 ${x.on}`) : `Checked ${x.on}`)));
+    h('p.mnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, x.src[0])), ' ', h('span', ja ? h('span', { lang: 'ja' }, jp('確認[かくにん]'), ` ${x.on}`) : `Checked ${x.on}`)));
 }
 const easyAt = lv => ['NEW', 'N5', 'N4'].includes(lv);
 
@@ -80,7 +80,7 @@ async function playTake(k) {
     fill(pic, h('p.vh', t(x.alt, { tap: false })), h('div.mnview', art, frameBox, pins));
     const gone = new Set(); let missed = 0, settle; const done = new Promise(ok => (settle = ok));
     const buttons = () => h('div.mnacts', { role: 'group', 'aria-label': say('what') }, ['take', 'ask', 'away'].map(a => h('button.btn', { type: 'button', 'data-act': a, disabled: gone.has(a), onclick: () => decide(a) }, t(a), gone.has(a) && h('small.mark', t('not')))));
-    const main = note => { show(head(note ? 'think' : 'happy', h('h2', two(x.goal)), !note && h('p.muted', t('tap')), note), x.hear && line(x.hear[0], x.hear[1])); fill(g.foot, buttons()); if (x.hear && !note) speak(plain(x.hear[1][0]), { role: ROLE[plain(x.hear[0].ja)] }); };
+    const main = note => { show(head(note ? 'think' : 'happy', note, h('h2', two(x.goal)), !note && h('p.muted', t('tap'))), x.hear && line(x.hear[0], x.hear[1])); fill(g.foot, buttons()); if (x.hear && !note) speak(plain(x.hear[1][0]), { role: ROLE[plain(x.hear[0].ja)] }); };
     function close(o, i) {
       pins[i].classList.add('seen'); sfx('tap');
       show(head('happy', h('h2', t(o.name, { tap: false })), o.note && h('p', two(o.note))), o.icon && h('div.mnsign', draw(signPic(o.icon))), o.text && h('div.mnboard', line(null, o.text)), h('button.btn.quiet', { onclick: () => { main(missed ? h('p.nearnote', t('near')) : null); } }, t('back')));
