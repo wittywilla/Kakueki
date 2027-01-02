@@ -41,13 +41,13 @@
 + xn5cposter 76 116 92
 penda 178 shock empty=1
 * wait .9
-ペンダ> … これ は 、 わたし です か 。 | ...Is this me?
+ペンダ> … これ は 、 わたし です か 。 | ...Is {これ this} {わたし me}?
 kaisen 292 love up,up from=right by=run in=1
 * wait .3
-カイ先生> はい ！！ 素敵[すてき] です ね ！！ | YES!! ISN'T IT WONDERFUL?!
+カイ先生> はい ！！ 素敵[すてき] です ね ！！ | {はい YES}!! {ね ISN'T IT} {素敵 WONDERFUL}?!
 penda puzzled
 * wait .6
-ペンダ> 「 泳[およ]ぎます=泳ぐ 」 … 。 誰[だれ] が です か 。 | "Will swim"... Who will?
+ペンダ> 「 泳[およ]ぎます=泳ぐ 」 … 。 誰[だれ] が です か 。 | "Will {泳ぎます swim}"... {誰 Who} will?
 * mark poster
 kaisen happy down,down
 * wait 1.2
@@ -63,18 +63,18 @@ penda cry
 + xn5cposter 56 130 118 back
 penda 100 sweat empty=1
 kaisen 240 love up,up
-カイ先生> この プール は 、 今年[ことし] 、 四十歳[よんじゅっさい] です ！！ | THIS POOL IS FORTY YEARS OLD THIS YEAR!!
-ペンダ> あの … | Um...
-カイ先生> 八月三十日[はちがつさんじゅうにち] 、 二時[にじ] ！！ 町[まち] の 人[ひと] が 、 みんな 来[き]ます=来る ！！ | AUGUST 30TH, TWO O'CLOCK!! THE WHOLE TOWN IS COMING!!
+カイ先生> この プール は 、 今年[ことし] 、 四十歳[よんじゅっさい] です ！！ | {この THIS} {プール POOL} IS {四十歳 FORTY YEARS OLD} {今年 THIS YEAR}!!
+ペンダ> あの … | {あの Um}...
+カイ先生> 八月三十日[はちがつさんじゅうにち] 、 二時[にじ] ！！ 町[まち] の 人[ひと] が 、 みんな 来[き]ます=来る ！！ | {八月三十日 AUGUST 30TH}, {二時 TWO O'CLOCK}!! THE WHOLE {町 TOWN} IS {来ます COMING}!!
 penda cry
-ペンダ> あの 、 カイ 先生[せんせい] 。 わたし は 、 全然[ぜんぜん] … | Um, Coach Kai. I can't... not at all...
+ペンダ> あの 、 カイ 先生[せんせい] 。 わたし は 、 全然[ぜんぜん] … | {あの Um}, {先生 Coach} {カイ Kai}. {わたし I} can't... not {全然 at all}...
 kaisen shock down,down
 * wait .6
-カイ先生> 全然[ぜんぜん] ？ … あ ！！ | NOT AT ALL? ...OH!!
+カイ先生> 全然[ぜんぜん] ？ … あ ！！ | NOT {全然 AT ALL}? ...{あ OH}!!
 penda happy
 * wait .5
 kaisen love up,up
-カイ先生> ポスター が 、 全然[ぜんぜん] 大[おお]きくない=大きい です ね ！！ わかりました=わかる ！！ | THE POSTER ISN'T BIG ENOUGH AT ALL!! I UNDERSTAND!!
+カイ先生> ポスター が 、 全然[ぜんぜん] 大[おお]きくない=大きい です ね ！！ わかりました=わかる ！！ | THE {ポスター POSTER} ISN'T {大きくない BIG} ENOUGH {全然 AT ALL}!! I {わかりました UNDERSTAND}!!
 penda shock
 * mark bigger
 * wait 1.2
@@ -84,11 +84,11 @@ penda shock
 emi 180 love up,up pose=jump
 penda 284 shock empty=1 from=right by=walk in=1
 * wait .8
-エミさん> ペンダ さん ！！ 見[み]ました=見る ！ 会社[かいしゃ] の みんな で 、 行[い]きます=行く ！ | Penda!! I saw it! Everybody from the office is coming!
+エミさん> ペンダ さん ！！ 見[み]ました=見る ！ 会社[かいしゃ] の みんな で 、 行[い]きます=行く ！ | {ペンダ Penda}!! I {見ました saw} it! {みんな Everybody} from the {会社 office} is {行きます coming}!
 penda sweat
-ペンダ> … みんな で ？ | ...Everybody?
+ペンダ> … みんな で ？ | ...{みんな Everybody}?
 emi happy down,down pose=stand
-エミさん> はい ！ 社長[しゃちょう] も ！ | Yes! Even the president!
+エミさん> はい ！ 社長[しゃちょう] も ！ | {はい Yes}! {も Even} the {社長 president}!
 penda cry
 * sound sad-sting
 * wait .8
@@ -100,17 +100,17 @@ penda 48 tired empty=1 k=.62
 noa 292 plain k=.82
 * camera in to=170 zoom=1.02 in=0
 * wait 1.4
-ノア> … 大[おお]きい です ね 。 | ...It's big.
-ペンダ> … はい 。 家[いえ] から 、 見[み]えます=見える 。 | ...Yes. I can see it from my house.
+ノア> … 大[おお]きい です ね 。 | ...It's {大きい big}.
+ペンダ> … はい 。 家[いえ] から 、 見[み]えます=見える 。 | ...{はい Yes}. I {見えます can see} it {から from} my {家 house}.
 * wait .7
 noa puzzled
-?> ノア | いつ 、 泳[およ]ぎます=泳ぐ か 。 | When are you swimming? | ペンダ
-- right | 八月三十日[はちがつさんじゅうにち] の 、 二時[にじ] です 。 | August 30th, at two o'clock.
-- near | 八月[はちがつ] です 。 | In August. | 今[いま] も 、 八月[はちがつ] です よ 。 八月[はちがつ] の 、 いつ です か 。 | It's August now. When in August?
-- wrong | 昨日[きのう] です 。 | Yesterday. | じゃあ 、 もう 、 大丈夫[だいじょうぶ] です ね 。 … ペンダ さん ？ | Then you're all done, and there's no problem. ...Penda?
+?> ノア | いつ 、 泳[およ]ぎます=泳ぐ か 。 | {いつ When} are you {泳ぎます swimming}? | ペンダ
+- right | 八月三十日[はちがつさんじゅうにち] の 、 二時[にじ] です 。 | {八月三十日 August 30th}, at {二時 two o'clock}.
+- near | 八月[はちがつ] です 。 | In {八月 August}. | 今[いま] も 、 八月[はちがつ] です よ 。 八月[はちがつ] の 、 いつ です か 。 | It's {八月 August} {今 now}. {いつ When} in {八月#2 August}?
+- wrong | 昨日[きのう] です 。 | {昨日 Yesterday}. | じゃあ 、 もう 、 大丈夫[だいじょうぶ] です ね 。 … ペンダ さん ？ | {じゃあ Then} you're all done, and there's no {大丈夫 problem}. ...{ペンダ Penda}?
 * wait .4
 noa shock
-ノア> … 二週間[にしゅうかん] だけ です よ ！ | ...That's only two weeks away!
+ノア> … 二週間[にしゅうかん] だけ です よ ！ | ...That's {だけ only} {二週間 two weeks} away!
 * mark when
 * wait .8
 % 知[し]って います | I Know
@@ -118,20 +118,20 @@ noa shock
 * noise waves
 shizu 94 happy
 penda 290 sad empty=1
-シズさん> 八月三十日[はちがつさんじゅうにち] は 、 おにぎり を 、 百個[ひゃっこ] 作[つく]ります=作る 。 | For August 30th, I'll make a hundred rice balls.
+シズさん> 八月三十日[はちがつさんじゅうにち] は 、 おにぎり を 、 百個[ひゃっこ] 作[つく]ります=作る 。 | For {八月三十日 August 30th}, I'll {作ります make} {百個 a hundred} {おにぎり rice balls}.
 * wait .9
-ペンダ> … シズ さん 。 わたし は 、 泳[およ]げません=泳ぐ 。 | ...Shizu. I can't swim.
+ペンダ> … シズ さん 。 わたし は 、 泳[およ]げません=泳ぐ 。 | ...{シズ Shizu}. {わたし I} {泳げません can't swim}.
 * wait .6
-シズさん> はい 。 知[し]って=知る います 。 | Yes. I know.
+シズさん> はい 。 知[し]って=知る います 。 | {はい Yes}. I {知って know}.
 penda shock
 * mark knew
 * wait 1.3
-ペンダ> … いつ から ？ | ...Since when?
-シズさん> 最初[さいしょ] の 日[ひ] から 。 | Since the first day.
+ペンダ> … いつ から ？ | ...{から Since} {いつ when}?
+シズさん> 最初[さいしょ] の 日[ひ] から 。 | {から Since} the {最初 first} {日 day}.
 penda puzzled
-ペンダ> どうして 、 言[い]いません=言う でした か 。 | Why didn't you say so?
+ペンダ> どうして 、 言[い]いません=言う でした か 。 | {どうして Why} {言いません didn't you say} so?
 shizu plain
-シズさん> それ は 、 ペンダ さん の 話[はなし] です から 。 | Because it's your story to tell.
+シズさん> それ は 、 ペンダ さん の 話[はなし] です から 。 | {から Because} {それ it's} your {話 story} to tell.
 * wait 1.2
 penda sad
 * wait .8
@@ -142,7 +142,7 @@ penda sad
 penda 206 smug empty=1
 * wait .8
 penda 166 plain by=walk in=1
-ペンダ> … 取[と]ります=取る 。 泳[およ]げません=泳ぐ から 。 | ...I'm taking it down. Because I can't swim. | whisper
+ペンダ> … 取[と]ります=取る 。 泳[およ]げません=泳ぐ から 。 | ...I'm {取ります taking} it down. {から Because} I {泳げません can't swim}. | whisper
 * wait .5
 [xn5cpoollobby wide time=evening] Penda has the poster in their wings. On the wall, where the poster was, there's an old notice.
 * noise none
@@ -153,13 +153,13 @@ penda 196 plain hold,hold hold=xn5cposter,both,50
 penda puzzled
 * camera in to=90 zoom=1.9 in=1.5
 * wait 2.2
-ペンダ> … 「 この クラス は 、 夏[なつ] で 、 終[お]わります=終わる 」 。 | ..."This class ends this summer."
+ペンダ> … 「 この クラス は 、 夏[なつ] で 、 終[お]わります=終わる 」 。 | ..."{この This} {クラス class} {終わります ends} this {夏 summer}."
 * mark notice
 * wait 1
 * camera home in=.5
 penda shock
 * wait 1
-カイ先生> … 見[み]ました=見る か 。 | ...So you saw it. | off
+カイ先生> … 見[み]ました=見る か 。 | ...So you {見ました saw} it. | off
 * wait .8
 [xn5cpoollobby mid time=evening] Coach Kai has come in. For the first time, he isn't shouting.
 * noise none
@@ -167,28 +167,28 @@ penda shock
 kaisen 244 sad
 penda 96 plain empty=1
 * wait 1
-カイ先生> 二十年[にじゅうねん] 、 ここ で 教[おし]えました=教える 。 でも 、 今[いま] は 、 生徒[せいと] が 三人[さんにん] です 。 | I've taught here for twenty years. But now I have three students.
+カイ先生> 二十年[にじゅうねん] 、 ここ で 教[おし]えました=教える 。 でも 、 今[いま] は 、 生徒[せいと] が 三人[さんにん] です 。 | I've {教えました taught} {ここ here} for {二十年 twenty years}. {でも But} {今 now} I have {三人 three} {生徒 students}.
 * wait .7
-ペンダ> … 三人[さんにん] 。 | ...Three.
-カイ先生> ポスター の あと 、 電話[でんわ] が ありました=ある 。 昨日[きのう] だけ で 、 十二人[じゅうににん] です 。 | After the poster went up, people started to call. Twelve of them, just yesterday.
+ペンダ> … 三人[さんにん] 。 | ...{三人 Three}.
+カイ先生> ポスター の あと 、 電話[でんわ] が ありました=ある 。 昨日[きのう] だけ で 、 十二人[じゅうににん] です 。 | {あと After} the {ポスター poster} went up, people started to {電話 call}. {十二人 Twelve} of them, {だけ just} {昨日 yesterday}.
 penda shock
 * mark twelve
 * wait 1
 penda plain
-カイ先生> でも 、 ペンダ さん は 、 嫌[いや] です か 。 | But, Penda, do you hate it?
+カイ先生> でも 、 ペンダ さん は 、 嫌[いや] です か 。 | {でも But}, {ペンダ Penda}, do you {嫌 hate} it?
 * wait .8
 * wait 1
-?> カイ先生 | ポスター を 、 取[と]ります=取る か 。 | Shall we take the poster down? | ペンダ
-- right | いいえ 。 ここ が 、 いい です 。 | No. It's good right here.
-- near | … ポスター は 、 少[すこ]し 、 大[おお]きい です 。 | ...The poster is a little big. | あ 、 すみません 。 … じゃあ 、 取[と]ります=取る か 。 | Oh, I'm sorry. ...So, shall we take it down?
-- wrong | はい 、 取[と]ります=取る 。 | Yes, let's take it down. | … そう です か 。 わかりました=わかる 。 | ...I see. I understand.
+?> カイ先生 | ポスター を 、 取[と]ります=取る か 。 | Shall we {取ります take} the {ポスター poster} down? | ペンダ
+- right | いいえ 。 ここ が 、 いい です 。 | {いいえ No}. It's {いい good} right {ここ here}.
+- near | … ポスター は 、 少[すこ]し 、 大[おお]きい です 。 | ...The {ポスター poster} is {少し a little} {大きい big}. | あ 、 すみません 。 … じゃあ 、 取[と]ります=取る か 。 | {あ Oh}, {すみません I'm sorry}. ...{じゃあ So}, shall we {取ります take} it down?
+- wrong | はい 、 取[と]ります=取る 。 | {はい Yes}, let's {取ります take} it down. | … そう です か 。 わかりました=わかる 。 | ...{そう I see}. I {わかりました understand}.
 &= before
 [xn5cshore mid] Coach Kai holds up his phone. On the screen, Penda stands in the sea with both wings in the air.
 * noise waves
 + xn5cphonephoto 92 106 150
 kaisen 236 love down,hold hold=phone,r
-カイ先生> いい 写真[しゃしん] です ！！ | WHAT A PHOTO!!
-ペンダ> … どこ で 使[つか]います=使う か 。 | ...What are you going to do with it? | off
+カイ先生> いい 写真[しゃしん] です ！！ | WHAT A {写真 PHOTO}!!
+ペンダ> … どこ で 使[つか]います=使う か 。 | ...What are you going to {使います do with} it? | off
 * wait .4
 &= good | ここ が いい です | Right Here | ここがいいです is "here is good": this is the place I'd choose. Penda wanted the poster gone. Then they saw what was behind it.
 ^ ペンダ さん は 、 ポスター を 取[と]りません でした 。 クラス が 、 好[す]き です から 。
@@ -198,10 +198,10 @@ kaisen 236 love down,hold hold=phone,r
 penda 176 proud empty=1
 kaisen 290 cry
 * wait 1
-ペンダ> … 先生[せんせい] 。 声[こえ] が 、 小[ちい]さい です よ 。 | ...Coach. You're being too quiet.
+ペンダ> … 先生[せんせい] 。 声[こえ] が 、 小[ちい]さい です よ 。 | ...{先生 Coach}. You're being too {小さい quiet}.
 * wait .7
 kaisen love up,up
-カイ先生> … ありがとう ございます ！！！ | ...THANK YOU!!!
+カイ先生> … ありがとう ございます ！！！ | ...{ありがとう THANK YOU}!!!
 * camera shake
 * wait .8
 &= oops | ちょっと 、 待[ま]って ください | Wait a Minute | 取ります is "I'll take it down". Penda said it, saw Kai's face, and couldn't do it.
@@ -213,7 +213,7 @@ kaisen 270 puzzled
 + xn5ctape 210 176 100
 * sound cloth
 * wait .8
-ペンダ> ちょっと 、 待[ま]って=待つ ください=くださる ！ ポスター は 、 ここ が いい です ！ | Wait a minute! The poster is good right here!
+ペンダ> ちょっと 、 待[ま]って=待つ ください=くださる ！ ポスター は 、 ここ が いい です ！ | {待って Wait} {ちょっと a minute}! The {ポスター poster} is {いい good} right {ここ here}!
 kaisen laugh
 * wait .9
 &= always
@@ -223,16 +223,16 @@ kaisen laugh
 noa 226 plain pose=crouch wear=swim hat=swim
 penda 110 plain empty=1 hat=swim from=left by=walk in=1.2
 * wait 1.3
-ペンダ> ノア さん 。 二十五[にじゅうご]メートル 、 泳[およ]ぎたい=泳ぐ です 。 | Noa. I want to swim twenty-five meters.
+ペンダ> ノア さん 。 二十五[にじゅうご]メートル 、 泳[およ]ぎたい=泳ぐ です 。 | {ノア Noa}. I {泳ぎたい want to swim} {二十五メートル twenty-five meters}.
 noa shock
 * wait .8
-ペンダ> 教[おし]えて=教える ください=くださる 。 | Please teach me.
+ペンダ> 教[おし]えて=教える ください=くださる 。 | {ください Please} {教えて teach} me.
 noa sad
 * wait .8
-ノア> … わたし は 、 泳[およ]げません=泳ぐ 。 | ...I can't swim.
+ノア> … わたし は 、 泳[およ]げません=泳ぐ 。 | ...{わたし I} {泳げません can't swim}.
 * wait 1
 penda happy
-ペンダ> はい 。 テレビ の 人[ひと] に 、 聞[き]いて=聞く ください=くださる 。 | I know. Please ask the girl on TV.
+ペンダ> はい 。 テレビ の 人[ひと] に 、 聞[き]いて=聞く ください=くださる 。 | I know. {ください Please} {聞いて ask} the {人 girl} on {テレビ TV}.
 * mark tv
 noa shock
 * wait 1.4
@@ -246,14 +246,14 @@ noa 226 happy out,down wear=swim hat=swim
 + xn5cwater 170 196 100
 * sound splash
 * wait .8
-ノア> … テレビ の 人[ひと] は 、 言[い]います=言う 。 「 目[め] を 、 開[あ]けて=開ける ください=くださる 」 。 | ...The girl on TV says, "Please open your eyes."
+ノア> … テレビ の 人[ひと] は 、 言[い]います=言う 。 「 目[め] を 、 開[あ]けて=開ける ください=くださる 」 。 | ...The {人 girl} on {テレビ TV} {言います says}, "{ください Please} {開けて open} your {目 eyes}."
 penda shock down,down
 * wait .7
-ペンダ> … 開[あ]けました=開ける 。 | ...They're open.
+ペンダ> … 開[あ]けました=開ける 。 | ...They're {開けました open}.
 noa love
 * wait .6
 * sound doors
-女の人> … ノア ？ | ...Noa? | off
+女の人> … ノア ？ | ...{ノア Noa}? | off
 noa shock
 * mark who
 * wait 1.6
@@ -264,7 +264,7 @@ penda 110 sweat out,out empty=1 hat=swim
 noa 268 plain wear=swim hat=swim g=303
 + xn5cwater 170 226 100
 * wait .6
-ペンダ> ノア さん は 、 いません=いる ！ | There's no Noa here!
+ペンダ> ノア さん は 、 いません=いる ！ | There's {いません no} {ノア Noa} here!
 * wait .8
 ? ポスター の 後[うし]ろ に 、 何[なに] が ありました=ある か 。 | 先生[せんせい] の お知[し]らせ です 。 | 新[あたら]しい ポスター です 。 | ペンダ さん の 写真[しゃしん] です 。
 = notice | Kai had put the brightest poster in town on top of his saddest piece of paper. | What was behind the poster?

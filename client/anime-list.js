@@ -44,4 +44,5 @@ export const ANIME = [
   { id: 'a-can-swim-2', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 2, title: '今日[きょう] は 、 水[みず] が ありません', en: 'No Water Today', mins: 5, file: 'can-you-swim-02.txt', star: ['penda', 'gran'], bg: 'xn5cdrypit' },
   { id: 'a-can-swim-3', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 3, title: '足首[あしくび] まで', en: 'As Far as the Ankles', mins: 5, file: 'can-you-swim-03.txt', star: ['gran', 'noa'], bg: 'xn5cshore' },
   { id: 'a-can-swim-4', level: 'N5', series: 'can-you-swim', showJa: 'およげます か', show: 'Can You Swim?', n: 4, title: 'ポスター', en: 'The Poster', mins: 5, file: 'can-you-swim-04.txt', star: ['penda', 'noa'], bg: 'xn5cwall' },
+  { id: 'a-right-1', level: 'N5', series: 'wheres-my-right', showJa: 'わたし の 右[みぎ] は どこ ？', show: 'Where\'s My Right?', n: 1, title: '左[ひだり] だけ', en: 'Just the Left One', mins: 5, file: 'wheres-my-right-01.txt', star: ['shoe', 'kuro'], bg: 'xn5cshelf' },
 ];
