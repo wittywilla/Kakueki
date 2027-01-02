@@ -6,7 +6,7 @@
 @ stamp ticket single #A33A6B #2B3A67 | 定規 と 赤鉛筆 | ONE BREATH | pencil 50 48 120; rails 50 80 80 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
-@ cast 若い源 haru - Gen, fifty years ago
+@ cast 若い源 haru B Gen, fifty years ago
 @ cast 佐々木 boss U Sasaki
 @ cast ミケ mike n Mike
 @ word 定規[じょうぎ] | a ruler
@@ -174,7 +174,7 @@ mei laugh
 + n1cross 170 100 170
 * sound clock-tick
 * wait 1.6
-[room mid time=evening] Gen points with one finger. He isn't smiling now.
+[room mid time=evening] Gen points out into the room. He isn't smiling now.
 * noise crickets
 jii 104 plain down,point
 mei 252 plain
