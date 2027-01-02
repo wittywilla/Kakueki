@@ -1,10 +1,12 @@
 // Rooms for the quests about visiting and living in Japan, drawn with the pieces in art.js.
-export const abroadRooms = ({ room, r, c, t, p, ln, windowAt, plant, shelf3, who }) => {
+export const abroadRooms = ({ room: counter, r, c, t, p, ln, windowAt, plant, shelf3, who }) => {
+  // Behind a counter only the tip of a tail would show, so it's left out.
+  const room = (...a) => counter(...a).replace(/<g class="a-tail">.*?<\/g>/, '');
   // What's inside the bubble is cut to its edge.
   const bubble = kids => `<defs><clipPath id="callcut"><circle cx="302" cy="120" r="76"/></clipPath></defs><g clip-path="url(#callcut)">${kids}</g>` + c(302, 120, 76, 'none', 'stroke="#F7F9FC" stroke-width="7"') + c(302, 120, 79, 'none', 'stroke="#8FA3BD" stroke-width="2"');
   // A receiver, and the arm that holds it.
   const FUR = { bear: '#9B6B48', rabbit: '#F3EDEA', penguin: '#33475B', tanuki: '#A98A6B', shiba: '#E0A050', redpanda: '#B9562F' };
-  const handset = kind => `<g transform="translate(329 117) rotate(10)">${r(-3, -17, 9, 34, '#3A4560', 4) + r(-9, -19, 12, 11, '#3A4560', 4) + r(-9, 8, 12, 11, '#3A4560', 4)}</g>` + ln('M319 164Q346 158 335 122', '#3A2B2B', 14) + ln('M319 164Q346 158 335 122', FUR[kind], 11);
+  const handset = kind => `<g transform="translate(329 117) rotate(10)">${r(-3, -17, 9, 34, '#3A4560', 4) + r(-9, -19, 12, 11, '#3A4560', 4) + r(-9, 8, 12, 11, '#3A4560', 4)}</g>` + ln('M319 160Q346 158 335 122', FUR[kind], 11);
   const headset = ln('M275 110q-2-31 27-31t27 31', '#EEF2F8', 4) + r(269, 105, 10, 17, '#EEF2F8', 4) + r(325, 105, 10, 17, '#EEF2F8', 4) + ln('M274 121q1 13 15 13', '#EEF2F8', 2.5) + c(290, 134, 3.2, '#EEF2F8');
   const control = (kind, n) => bubble(r(190, 0, 220, 240, '#26344C') + r(240, 50, 124, 30, '#3B5678', 3) + ln('M246 70l22-10 28 8 30-12 34 10M270 53v24M326 53v24', '#7FA6C9', 2) + c(296, 68, 4, '#FF7B6B') + who(302, 116, .9, kind) + headset + r(196, 166, 210, 60, '#8896AC') + [240, 284, 328].map(x => r(x, 144, 36, 24, '#141E30', 3) + r(x + 3, 147, 30, 17, '#4F9BC4', 1) + r(x + 15, 168, 6, 4, '#141E30')).join('') + t(302, 187, n, '#FFFFFF', 15));
   const outside = () => r(0, 0, 400, 190, '#CFE7F2') + [[0, 74], [48, 98], [96, 66]].map(([x, h], i) => r(x, 190 - h, 46, h, i % 2 ? '#B4C8D3' : '#A3BAC7', 2) + [0, 1].map(k => r(x + 9 + k * 17, 190 - h + 12, 9, 11, '#FFF3C4', 1)).join('')).join('') + r(0, 190, 400, 50, '#B9BEC2') + r(0, 188, 400, 5, '#DDE1E3');
@@ -13,7 +15,7 @@ export const abroadRooms = ({ room, r, c, t, p, ln, windowAt, plant, shelf3, who
     + r(-42, -58, 84, 24, '#FBF9F4') + p('M-54-56q14-4 20-14h68q6 10 20 14z', '#4A5560') + r(-28, -88, 56, 20, '#FBF9F4') + p('M-40-86q12-4 18-14h44q6 10 18 14z', '#4A5560') + [-26, -4, 18].map(i => r(i, -51, 8, 11, '#5B4A3A', 1)).join('') + [-16, 8].map(i => r(i, -83, 8, 10, '#5B4A3A', 1)).join('') + ln('M-22-100q-4-6 1-9M22-100q4-6-1-9', '#D9B45A', 3)}</g>`;
   return ({
   // Somebody on the other end of a phone: their desk, seen in a big bubble.
-  'call-room': o => r(0, 0, 400, 240, '#F2E9DB') + r(0, 190, 400, 50, '#C9A97E') + windowAt(22, 40, 84, 60) + plant(160, 176) + bubble(r(190, 0, 210, 240, '#E4ECF4') + who(302, 116, .9, o.npc || 'bear') + handset(o.npc || 'bear') + r(200, 168, 200, 60, '#8C7A68') + r(240, 140, 42, 28, '#2E3A53', 3) + r(256, 168, 10, 3, '#2E3A53')),
+  'call-room': o => r(0, 0, 400, 240, '#F2E9DB') + r(0, 190, 400, 50, '#C9A97E') + windowAt(22, 40, 84, 60) + plant(160, 176) + bubble(r(190, 0, 210, 240, '#E4ECF4') + who(302, 116, .9, o.npc || 'bear') + handset(o.npc || 'bear') + r(200, 168, 200, 60, '#8C7A68') + ln('M285 152Q280 166 289 168', FUR[o.npc || 'bear'], 11) + r(240, 140, 42, 28, '#2E3A53', 3) + r(256, 168, 10, 3, '#2E3A53')),
   // An emergency: where you are on the left, the control room in the bubble.
   'sos-room': o => outside() + r(128, 168, 66, 7, '#A9744A', 2) + r(134, 175, 6, 22, '#7A5236') + r(182, 175, 6, 22, '#7A5236') + who(161, 139, .62, 'rabbit') + ln('M181 120q5 6 1 10M187 112q5 6 1 10', '#4B7FA8', 2) + control(o.npc || 'bear', '119'),
   // An ambulance at the kerb, with its back doors towards Mike, and one of the crew in a helmet.

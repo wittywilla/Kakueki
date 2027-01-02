@@ -7,6 +7,7 @@ import { HELP_QUESTS } from './abroad-help.js';
 export const LINKS = {
   movein: [['room', '#/room', 'Look round a Japanese home']], home: [['room', '#/room', 'Look round a Japanese home']], leaving: [['room', '#/room', 'Look round a Japanese home']],
   manners: [['manners', '#/manners', 'Photo rules and manners, with their sources']], sights: [['manners', '#/manners', 'Photo rules and manners, with their sources']], inn: [['manners', '#/manners', 'Photo rules and manners, with their sources']],
+  arrival: [['ride-trips', '#/play/a-arrive', 'From the airport into town, and what to do when a bag is lost or damaged']], disaster: [['life-home', '#/play/l-drill', 'Join a neighborhood disaster drill']], weather: [['geo', '#/places/all', 'Places in Japan, region by region']],
   food: [['food', '#/food', 'More on allergies and diets']], neighbours: [['daily-trash', '#/play/d-gomi', 'Sorting rubbish in twelve real towns']],
 };
 let files; const inApp = () => (files ??= fetch('/sw.js').then(r => (r.ok ? r.text() : '')).catch(() => { files = null; return ''; }));
