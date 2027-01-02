@@ -11,7 +11,7 @@ const MINUTE: i64 = 60_000;
 const UNLOCK: i64 = 15 * MINUTE;
 const CHANNELS: [&str; 5] = ["stable", "beta", "alpha", "nightly", "testing"];
 /// These only need the owner to be signed in.
-const OPEN: [&str; 12] = ["GET /api/admin", "GET /api/admin/nearby", "GET /api/admin/voice", "GET /api/admin/lesson", "GET /api/admin/reports", "GET /api/admin/issue", "POST /api/admin/get-listening", "POST /api/admin/get-extra", "POST /api/admin/get-voice", "POST /api/admin/report", "POST /api/admin/check-update", "POST /api/admin/unlock"];
+const OPEN: [&str; 13] = ["GET /api/admin", "GET /api/admin/nearby", "GET /api/admin/voice", "GET /api/admin/lesson", "GET /api/admin/reports", "GET /api/admin/report-picture", "GET /api/admin/issue", "POST /api/admin/get-listening", "POST /api/admin/get-extra", "POST /api/admin/get-voice", "POST /api/admin/report", "POST /api/admin/check-update", "POST /api/admin/unlock"];
 /// These need the password from the last 15 minutes too.
 const LOCKED: [&str; 8] = ["POST /api/admin/settings", "POST /api/admin/lesson", "POST /api/admin/install-update", "POST /api/admin/go-back", "POST /api/admin/restart", "POST /api/admin/backup", "GET /api/admin/backup", "POST /api/admin/user"];
 
@@ -30,6 +30,7 @@ pub(crate) fn route(s: &Server, a: &Ask) -> Result<Option<Response>, Fail> {
     Ok(answer(match key {
         "GET /api/admin" => s.overview(a)?,
         "GET /api/admin/reports" => s.report_groups()?,
+        "GET /api/admin/report-picture" => json!({ "picture": s.report(&q("id").into())?["picture"] }),
         "GET /api/admin/issue" => s.issue(&q("id").into())?,
         "POST /api/admin/report" => {
             let b = body(a.r)?; let words = |k: &str| b[k].as_str().map(|t| cut(t, 2000));

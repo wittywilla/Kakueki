@@ -19,6 +19,8 @@ fn whole(r: &Row) -> Report { Report::from(&json!({ "id": r["uid"], "kind": r["k
 fn group_of(r: &Row) -> String { r["grp"].as_str().filter(|g| !g.is_empty()).map_or_else(|| format!("one|{}", r["id"]), String::from) }
 fn same(db: &Connection, r: Row) -> Result<Vec<Row>, Fail> { Ok(match r["grp"].as_str().filter(|g| !g.is_empty()) { Some(g) => db::all(db, &format!("{ALL} WHERE r.grp=? ORDER BY r.ts DESC"), [g])?, None => vec![r] }) }
 fn find(db: &Connection, id: &Value) -> Result<Row, Fail> { db::one(db, &format!("{ALL} WHERE r.id=?"), [number(id)])?.ok_or_else(|| Fail::new(404, "That report is gone.")) }
+/// Someone may have written their own name. It's taken out, unless the owner puts it back.
+fn apart(r: &Row) -> String { hide(&js(&r["text"]), r["name"].as_str().unwrap_or("")) }
 fn hidden(m: &Map<String, Value>, name: &str) -> String { fn one(v: &Value, name: &str) -> Value { match v { Value::String(s) => hide(s, name).into(), Value::Array(l) => l.iter().map(|v| one(v, name)).collect(), v => v.clone() } } Value::Object(m.iter().map(|(k, v)| (k.clone(), one(v, name))).collect()).to_string() }
 /// Parental controls aren't in this server yet, but a database that Node has used can have them, and a child's report never goes further than the owner.
 fn has_controls(db: &Connection, user: i64) -> Result<bool, Fail> { Ok(db::count(db, "SELECT count(*) FROM sqlite_master WHERE type='table' AND name='controls'", [])? > 0 && db::count(db, "SELECT count(*) FROM controls WHERE user=?", [user])? > 0) }
@@ -45,11 +47,12 @@ impl Server {
         if r.needs_words() { return Err(Fail::new(400, "Write a few words first, so there's something to go on.")); }
         let (words, on) = (self.words()?, self.passes_on()); let db = self.db(); let ok = |id: &Value| Ok(Response::json(200, &json!({ "ok": true, "id": id })));
         if let Some(again) = db::one(&db, "SELECT id FROM reports WHERE user=? AND uid=?", params![u.id, r.id])? { return ok(&again["id"]); } // it arrived before, and the answer got lost
+        if truthy(&b["picture"]) && r.picture.is_none() { return Err(Fail::new(413, "That picture is too big, or isn't a JPEG or PNG.")); }
         let bad: Vec<_> = words.check(&r.text, &r.quotes, r.at("screen")).into_iter().map(|f| json!({ "why": f.why, "text": r.text[f.from..f.to] })).collect();
         if !bad.is_empty() { return Ok(Response::json(422, &json!({ "error": "Something in it is against the rules. Change it, then send it again.", "found": bad }))); }
         if db::count(&db, "SELECT count(*) FROM reports WHERE user=? AND ts>?", [u.id, now() - DAY])? >= IN_A_DAY { return Err(Fail::new(429, "That's a lot of reports for one day. Try again tomorrow.")); }
         if db::count(&db, "SELECT count(*) FROM reports", [])? >= MOST { return Err(Fail::new(507, "This server has no room for more reports. Its owner can clear some.")); }
-        let pass = !old && on && is_tech(r.kind) && !has_controls(&db, u.id)?; let logs = old.then(|| scrub(&cut(&if truthy(&b["logs"]) { js(&b["logs"]) } else { String::new() }, 8000)));
+        let pass = !old && !r.owner_only && on && is_tech(r.kind) && !has_controls(&db, u.id)?; let logs = old.then(|| scrub(&cut(&if truthy(&b["logs"]) { js(&b["logs"]) } else { String::new() }, 8000)));
         db.execute("INSERT INTO reports(user,ts,kind,text,logs,status,uid,detail,place,tech,quotes,picture,grp,pass) VALUES(?,?,?,?,?,'open',?,?,?,?,?,?,?,?)", params![u.id, now(), r.kind, r.text, logs, r.id, r.detail, hidden(&r.place, &u.name), hidden(&r.tech, &u.name), json!(r.quotes).to_string(), r.picture, (!old).then(|| r.group()), pass.then_some(1)])?;
         let id = db.last_insert_rowid(); drop(db); if pass && let Some(t) = self.admin.passing.get() { let _ = t.send(id); } ok(&id.into())
     }
@@ -63,8 +66,8 @@ impl Server {
     /// One entry for each place and kind, with how many people said so. Newest first.
     pub(crate) fn report_groups(&self) -> Result<Value, Fail> {
         let (mut all, mut at): (Vec<Vec<Row>>, HashMap<String, usize>) = Default::default();
-        for r in db::all(&self.db(), &format!("{ALL} ORDER BY r.ts DESC LIMIT 1000"), [])? { let n = *at.entry(group_of(&r)).or_insert(all.len()); if n == all.len() { all.push(vec![]); } all[n].push(r); }
-        let one = |r: &Row| { let w = whole(r); json!({ "id": r["id"], "ts": r["ts"], "name": r["name"], "text": r["text"], "logs": r["logs"], "tech": w.tech, "place": w.place, "picture": r["picture"], "reply": r["reply"], "seen": truthy(&r["seen"]), "status": r["status"], "detail": w.detail, "issue": r["issue"] }) };
+        for r in db::all(&self.db(), "SELECT r.id, r.user, r.ts, r.kind, r.text, r.logs, r.status, r.uid, r.detail, r.place, r.tech, r.quotes, r.picture IS NOT NULL picture, r.grp, r.reply, r.seen, r.issue, r.pass, u.name FROM reports r LEFT JOIN users u ON u.id=r.user ORDER BY r.ts DESC LIMIT 1000", [])? { let n = *at.entry(group_of(&r)).or_insert(all.len()); if n == all.len() { all.push(vec![]); } all[n].push(r); }
+        let one = |r: &Row| { let w = whole(r); json!({ "id": r["id"], "ts": r["ts"], "name": r["name"], "text": r["text"], "logs": r["logs"], "tech": w.tech, "place": w.place, "picture": truthy(&r["picture"]), "reply": r["reply"], "seen": truthy(&r["seen"]), "status": r["status"], "detail": w.detail, "issue": r["issue"] }) };
         let groups: Vec<_> = all.iter().map(|l| {
             let (r, w, open) = (&l[0], whole(&l[0]), |r: &&Row| r["status"] == "open");
             json!({ "id": r["id"], "ts": r["ts"], "kind": w.kind, "title": r["place"].is_string().then(|| w.title()), "count": l.len(), "people": l.iter().map(|r| r["user"].to_string()).collect::<HashSet<_>>().len(), "fresh": l.iter().filter(open).filter(|r| !truthy(&r["seen"])).count(),
@@ -74,7 +77,7 @@ impl Server {
     }
     /// GitHub's own page, filled in, for when there's no relay.
     pub(crate) fn report_page(&self, id: &Value, words: Option<&str>) -> Result<Value, Fail> {
-        let w = self.words()?; let (mut r, count) = { let db = self.db(); let row = find(&db, id)?; let text = words.map_or_else(|| js(&row["text"]), String::from); (Report { text, ..whole(&row) }, same(&db, row)?.len()) };
+        let w = self.words()?; let (mut r, count) = { let db = self.db(); let row = find(&db, id)?; let text = words.map_or_else(|| apart(&row), String::from); (Report { text, ..whole(&row) }, same(&db, row)?.len()) };
         let (url, full, paste) = r.link(w, count); let body = r.markdown(w, count, &[], ""); r.text = w.cover(&r.text); Ok(json!({ "url": url, "full": full, "paste": paste, "title": r.title(), "text": r.text, "body": body, "page": format!("{REPO}/issues/new"), "relay": self.relay().is_some() }))
     }
     pub(crate) fn change_report(&self, b: &Value) -> Result<(), Fail> {
@@ -95,7 +98,7 @@ impl Server {
         let key = group_of(&row); if !self.admin.reports.busy.lock().unwrap().insert(key.clone()) { return Err(Fail::new(409, "This is already on its way.")); } let out = self.hand_over(to, row, words, all); self.admin.reports.busy.lock().unwrap().remove(&key); out
     }
     fn hand_over(&self, to: &Url, row: Row, words: Option<&str>, all: bool) -> Result<Value, Fail> {
-        let w = self.words()?; let mut r = whole(&row); r.text = w.cover(words.or(row["text"].as_str()).unwrap_or("")); r.quotes.clear(); let (id, ts) = (row["id"].as_i64(), row["ts"].as_i64()); r.id.get_or_insert_with(|| format!("owner-{}-{:x}", row["id"], ts.unwrap_or(0)));
+        let w = self.words()?; let mut r = whole(&row); r.text = w.cover(&words.map_or_else(|| apart(&row), String::from)); r.quotes.clear(); let (id, ts) = (row["id"].as_i64(), row["ts"].as_i64()); r.id.get_or_insert_with(|| format!("owner-{}-{:x}", row["id"], ts.unwrap_or(0)));
         let (status, says) = post(to, &r.json()).map_err(|e| { log::warn(format!("The relay for reports can't be reached: {e}")); Fail::new(502, "Kakueki's relay can't be reached right now. Try again later.") })?; let db = self.db();
         // The time too, because a restore may have put another report under this number meanwhile.
         if !(200..300).contains(&status) {
@@ -105,7 +108,9 @@ impl Server {
         let issue = says["issue"].as_str().filter(|u| is_issue(u)); for x in if all { same(&db, row)? } else { vec![row] } { db.execute("UPDATE reports SET issue=?, pass=NULL WHERE id=? AND ts=?", params![issue, x["id"].as_i64(), x["ts"].as_i64()])?; } Ok(json!({ "issue": issue }))
     }
     pub(crate) fn retry_reports(&self) {
-        if !self.passes_on() { return; } let waiting = db::all(&self.db(), "SELECT id FROM reports WHERE pass=1 ORDER BY ts LIMIT 20", []).unwrap_or_default(); for r in waiting { if self.pass_on(&r["id"], None, false).is_err() { return; } }
+        if !self.passes_on() { return; } let waiting = db::all(&self.db(), "SELECT id, user FROM reports WHERE pass=1 ORDER BY ts LIMIT 20", []).unwrap_or_default(); for r in waiting {
+            let held = { let db = self.db(); let held = has_controls(&db, r["user"].as_i64().unwrap_or(0)).unwrap_or(true); if held { let _ = db.execute("UPDATE reports SET pass=NULL WHERE id=?", [r["id"].as_i64()]); } held }; // controls may have been turned on since
+            if !held && self.pass_on(&r["id"], None, false).is_err() { return; } }
     }
 }
 /// The only address that's ever kept from what the relay says.
