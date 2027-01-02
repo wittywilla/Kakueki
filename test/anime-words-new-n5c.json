@@ -6,7 +6,7 @@
   },
   "the-little-zoo-next-door": {
     "ticket": "xn5cbooth", "window": "xn5cbooth xn5cstaff xn5cstaffrain xn5cdrawman", "gate": "xn5czoogate xn5cbearyard", "sign": "xn5cclosed xn5cnotes xn5cleosign xn5csleepsign",
-    "door": "xn5czoopath xn5czoonight xn5cstaff xn5clionroom", "doors": "xn5cflats", "cardboard boxes": "xn5cboxes", "bear": "xn5cdrawbear", "rabbit": "xn5czoopath", "finger": "kid boss"
+    "door": "xn5czoopath xn5czoonight xn5cstaff xn5cstaffrain xn5cdoorrain xn5clionroom", "rain": "xn5cstaffrain xn5cdoorrain", "umbrella": "xn5craingirl xn5craingirleat xn5credumbrella", "map": "xn5czoomap", "doors": "xn5cflats", "cardboard boxes": "xn5cboxes", "bear": "xn5cdrawbear", "rabbit": "xn5czoopath", "finger": "kid boss"
   },
   "one-photo-left": {
     "photo": "xn5cphotoshop xn5cspread xn5cphshoes xn5cphbread xn5cphbicycle xn5cphplatform xn5cphrain xn5cbakerfeet", "window": "xn5ccounter xn5cmeiroom xn5cphrain", "counter": "xn5cphotoshop xn5cbakery xn5cbakeryfloor",
