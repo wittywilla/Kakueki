@@ -7,7 +7,7 @@
 @ cast くまだ kumada C Kumada
 @ cast 原田 goro R Harada
 @ cast 男の人 jii K The man on the phone
-@ cast 田所 clerk P Tadokoro
+@ cast 田所 attendant P Tadokoro
 @ cast 運転士 mei T The driver
 @ cast ミミ mimi G Mimi
 @ cast 母 gran D Harada's mother
@@ -85,7 +85,7 @@ goro sweat
 男の人> ゆうこ 。 聞[き]いて=聞く いる か 。 | Yuko? Are you listening? | phone
 [station wide time=night] Tadokoro, the station worker, points at the phone. Harada stands between Tadokoro and Kumada, sweating.
 * clock 23:56
-clerk 56 puzzled down,point wear=uniform face=1
+attendant 56 puzzled down,point wear=uniform face=1
 goro 166 sweat cheek,down hold=phone,l,38
 kumada 282 puzzled wear=apron face=-1
 田所> あと 四分[よんぷん] です よ 。 電車[でんしゃ] で は 、 電話[でんわ] は できません=できる 。 | Four minutes. And you can't talk on the phone on the train.
@@ -126,7 +126,7 @@ jii 140 sweat wear=yukata cheek,hold hold=n3handset,l,80;n3number,r,46 face=1
 * clock 23:57
 * noise evening
 kumada 284 cry wear=apron face=-1
-clerk 50 cry wear=uniform face=1
+attendant 50 cry wear=uniform face=1
 goro 164 cry cheek,down hold=phone,l,38
 原田> この 番号[ばんごう] は … 先週[せんしゅう] から 、 わたし の です 。 | This number... has been mine since last week.
 原田> 父[ちち] に は 、 まだ 教[おし]えて=教える いません=いる 。 三年[さんねん] 、 電話[でんわ] して=する いない=いる ん です 。 | I haven't told my father yet. I haven't called him in three years.
@@ -180,7 +180,7 @@ goro 170 happy cheek,down hold=phone,l,38
 [station wide time=night] Kumada and Tadokoro both stare at Harada. Harada is holding the phone, and it's gone quiet.
 * clock 23:58
 kumada 284 angry cross,cross wear=apron face=-1
-clerk 50 angry hip,hip wear=uniform face=1
+attendant 50 angry hip,hip wear=uniform face=1
 goro 166 sweat cheek,down hold=phone,l,38
 * wait 1.2
 原田> … 切[き]れました=切れる 。 | ...He hung up.
@@ -201,7 +201,7 @@ goro cry
 + bench 170 184 96
 + phone 170 172 40
 kumada 284 sweat wear=apron
-clerk 52 sweat wear=uniform
+attendant 52 sweat wear=uniform
 goro 170 sweat
 * sound clock-tick
 * wait 1.4
@@ -211,7 +211,7 @@ goro 170 sweat
 * wait 1.4
 * sound phone-ring
 kumada shock
-clerk shock
+attendant shock
 goro shock
 * wait .6
 [station close time=night] Harada presses the phone close to his ear.
@@ -230,7 +230,7 @@ goro cry
 * sound doors
 + lasttrainopen 170 158 100 back
 kumada 292 cry wear=apron
-clerk 48 cry wear=uniform
+attendant 48 cry wear=uniform
 goro 170 cry
 くまだ> さあ 、 次[つぎ] は 、 お客[きゃく]さん の 番[ばん] だ 。 | Now then. It's your turn.
 goro shock
@@ -256,7 +256,7 @@ goro sweat
 * wait 1
 [station mid time=night] Kumada and Tadokoro look at each other. Nobody says anything.
 kumada 240 puzzled wear=apron face=-1
-clerk 92 puzzled wear=uniform face=1
+attendant 92 puzzled wear=uniform face=1
 * sound rimshot
 * wait 1.4
 母> お父[とう]さん ！ 早[はや]く=早い 来[き]て=来る ！ 電話[でんわ] ！ | Dear! Come quick! It's for you! | phone
@@ -268,7 +268,7 @@ clerk 92 puzzled wear=uniform face=1
 + stall 150 194 100
 + papercuphot 104 131 64
 kumada 176 happy wear=apron k=1.02
-clerk 300 plain wear=uniform face=-1
+attendant 300 plain wear=uniform face=-1
 くまだ> あの 人[ひと] も 、 ここ で 電話[でんわ] を して=する いた=いる よ 。 五年前[ごねんまえ] の 夜[よる] 。 | He made a call from here, too. That night, five years ago.
 田所> だれ に です か 。 | Who to?
 * camera in to=kumada zoom=2 in=0

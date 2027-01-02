@@ -3,7 +3,7 @@
 const w = s => s.trim().split(/\s+/);
 export const LEVELS = w('NEW N5 N4 N3 N2 N1');
 import { PEOPLE, ANIMALS, NEW_WEAR, NEW_HATS } from './anime-people.js';
-export const FIGURES = w('haru mei mike ken gran jii kid clerk boss mimi kumada penda ponkotsu maimai').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
+export const FIGURES = w('haru mei mike ken gran jii kid clerk attendant boss mimi kumada penda ponkotsu maimai shoe').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
 export const MOODS = w('happy eat proud shock angry sad sweat dizzy smug sleepy puzzled plain cry laugh love tired yawn cream');
 export const POSES = w('stand walk run crouch sit seiza bow jump floor dogeza kneel ride fly fall lie bed loaf curl stretch');
 export const ARMS = w('down hip up wave out hold front cam ear cheek chin head belly back point reach mouth bite pat stop umb low keys cross pray shrug type up-l up-r hold-l hold-r glass-l glass-r glass');
@@ -26,7 +26,7 @@ export const REACTIONS = w('happy hop clap cheer nod love proud laugh relieved t
 // The shapes and borders a stamp can have, as in docs/STAMPS.md.
 export const STAMP_SHAPES = w('round square soft wavy scallop flower clover hexagon octagon ticket plum shield sun drop'), STAMP_BORDERS = w('double single thick dotted dashed rails beads stars lace none');
 // What people are called in scripts, and which figure plays them. A script can add its own with @ cast.
-export const WHO = { ハル: 'haru', ミケ: 'mike', メイ: 'mei', 店員: 'clerk', 駅長: 'clerk', 作業員: 'clerk', 部長: 'boss', 店主: 'boss', 担当者: 'boss', 金貸し: 'boss', 男: 'haru', おばあさん: 'gran', 先生: 'gran', 子供: 'kid', ケン: 'ken', 旅行者: 'ken', おじいさん: 'jii', 医者: 'boss', 編集者: 'boss', 美容師: 'mei', 司書: 'mei', 運転手: 'clerk', お巡りさん: 'clerk', 係の人: 'clerk', 係員: 'clerk', ペン田: 'penda', ポンコツ3号: 'ponkotsu', マイマイ: 'maimai', ミミ: 'mimi', くまだ: 'kumada' };
+export const WHO = { ハル: 'haru', ミケ: 'mike', メイ: 'mei', 店員: 'attendant', 駅長: 'clerk', 作業員: 'attendant', 部長: 'boss', 店主: 'boss', 担当者: 'boss', 金貸し: 'boss', 男: 'haru', おばあさん: 'gran', 先生: 'gran', 子供: 'kid', ケン: 'ken', 旅行者: 'ken', おじいさん: 'jii', 医者: 'boss', 編集者: 'boss', 美容師: 'mei', 司書: 'mei', 運転手: 'clerk', お巡りさん: 'clerk', 係の人: 'clerk', 係員: 'attendant', ペン田: 'penda', ポンコツ3号: 'ponkotsu', マイマイ: 'maimai', ミミ: 'mimi', くまだ: 'kumada' };
 export const PROPS = w(`
   house cupboard flowers dandelion pot potcool box chair key mop clock fridge fridgeopen umbrella broken cake camera tail photo train calendar laptop phone pudding cup onigiri table desk counter futon
   book jug glass bill paper blank club cushion finder split zig hand puff stars spark zzz spiral flash store fork spoon bench tree bike suitcase bag plant tv sign vending washer bed sofa
@@ -36,6 +36,7 @@ export const PROPS = w(`
   stamp card liftin liftgap notice noticelong noticeone paperball calculator onestar mikan bowl buswin tin wilt cakebox statuenose slip radish checkout dumbbell stopwatch salt treadmill taxi
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
+  x0news x0newssnow x0newslap x0quilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
   n3ringing n3number n3phonetable n3phoneoff n3handset n3watercup
@@ -57,6 +58,7 @@ export const HELD = w(`
   brush teabowl shogi fan wallet coin hammer chopsticks sockblack basket papers receipt phonering scissors remote stamp card calculator shards paperball mikan bowl tin wilt cakebox slip radish
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
+  x0mikan x0scarf x0folded x0foldquilt
   n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number n3handset n3watercup n3tissues n3seatickets n3slipper n3ricecooker n3cookersmall n3pencilcase n3cakeplate n3cakeslice n3torch n3textbook n3logbook n3present n3letternew n3letterold
   n2formview n2record n2jacket n2jacketok n2label n2shoebag
   n5pad n5fishbook n5croquette n5half n5coins

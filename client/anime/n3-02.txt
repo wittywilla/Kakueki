@@ -7,7 +7,7 @@
 @ cast くまだ kumada C Kumada
 @ cast 森 boss U Mori
 @ cast 中村 gran Q Nakamura
-@ cast 田所 clerk P Tadokoro
+@ cast 田所 attendant P Tadokoro
 @ cast 運転士 mei T The driver
 @ cast ミミ mimi G Mimi
 @ word どろぼう | a thief
@@ -282,7 +282,7 @@ gran laugh
 * clock 23:58
 * noise rain
 boss 92 shock face=1
-clerk 236 plain front,front wear=uniform hold=n3sign,both,62 from=right by=walk in=1.4
+attendant 236 plain front,front wear=uniform hold=n3sign,both,62 from=right by=walk in=1.4
 田所> すみません 。 これ 、 また 落[お]ちて=落ちる いました=いる 。 | Excuse me. This fell off again.
 [tabletop close time=night] The sign, close up. It says: umbrellas to borrow, please help yourself.
 + n3sign 170 104 240
@@ -293,7 +293,7 @@ clerk 236 plain front,front wear=uniform hold=n3sign,both,62 from=right by=walk 
 [station wide time=night weather=rain] Everybody looks at Mori. He's dripping onto the floor.
 + n3racksign 36 168 86
 kumada 306 happy wear=apron
-clerk 242 puzzled wear=uniform face=-1
+attendant 242 puzzled wear=uniform face=-1
 boss 178 shock face=1
 gran 112 happy face=1 down,front hold=n3redheld,r,62,40
 + drips 178 124 74
@@ -344,12 +344,12 @@ mei shock
 * clock none
 * noise rain
 + n3racksign 120 176 110
-clerk 58 plain wear=uniform face=1
+attendant 58 plain wear=uniform face=1
 kumada 250 plain wear=apron
 田所> 貸[か]し傘[がさ] は 、 だれ が 始[はじ]めた=始める ん です か 。 | Who started the umbrellas?
 * wait .6
 くまだ> 五年前[ごねんまえ] の 、 こんな 夜[よる] だ 。 傘[かさ] の ない 人[ひと] に 、 自分[じぶん] の 傘[かさ] を あげた=あげる お客[きゃく]さん が いて=いる ね 。 | It was a night like this, five years ago. A customer gave his own umbrella to somebody who didn't have one.
-clerk puzzled
+attendant puzzled
 * mark gave
 田所> 赤[あか]い 傘[かさ] を ？ | A red one?
 くまだ> 子供[こども] の 傘[かさ] だ と 言[い]って=言う いた=いる 。 自分[じぶん] は ぬれて=ぬれる 、 行[い]って=行く しまった=しまう よ 。 | He said it was his child's. Then he went off into the rain without it.

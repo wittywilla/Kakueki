@@ -63,10 +63,10 @@ The name you give somebody in a story can be anything. The voice can't: each rea
 | `isamu` | older | gray hair, slick, moustache | `K` |
 <!-- end people -->
 
-## Animals
+## Animals and a robot
 
 <!-- animals: made by scripts/people-docs.js -->
-| Name | Animal | Voice |
+| Name | What it is | Voice |
 | --- | --- | --- |
 | `kitsu` | Fox | `L` |
 | `ponta` | Tanuki | `R` |
@@ -78,7 +78,10 @@ The name you give somebody in a story can be anything. The voice can't: each rea
 | `kero` | Frog | `Y` |
 | `harika` | Hedgehog | `E` |
 | `hoshiro` | Owl | `D` |
+| `mame` | Small household robot | `F` |
 <!-- end animals -->
+
+`mame` is small, about as high as Mike. There's also `shoe`, a red left sneaker that talks. It hops instead of walking, its laces are its arms, and it can have any voice. Keep the one you pick.
 
 ## Build your own
 
@@ -94,6 +97,8 @@ Put an `@ person` line before the cast. Then use the name like any other.
 <!-- parts: made by scripts/people-docs.js -->
 | Part | What it can be |
 | --- | --- |
+| `animal=` | `rabbit` `cat` `dog` `fox` `tanuki` `goat` `penguin` `crow` `frog` `hedgehog` `owl`<br>Then a comma and a color: `white` `cream` `gray` `charcoal` `black` `brown` `golden` `orange` `blue` `green`. Use it in place of `hair=` and `skin=`. |
+| `accent=` | `ears` `tail` `paws`<br>Then a comma and a clothes color. Only for animals. |
 | `hair=` | `short` `crop` `bald` `thinning` `side` `spiky` `fluffy` `curly` `afro` `pixie` `mop` `slick` `bob` `bangs` `long` `wavy` `ponytail` `sideponytail` `twintails` `bun` `topknot` `lowbun` `braid` `braids` `locs` `undercut` `scarf`<br>Then a comma and a color: `black` `dark` `brown` `chestnut` `ginger` `blond` `gray` `silver` `white` `pink` `blue` `green` `purple`. A `scarf` takes a clothes color. |
 | `skin=` | 1 (lightest) to 7 (darkest) |
 | `looks=` | `feminine` `masculine` `either` |
@@ -110,6 +115,17 @@ Put an `@ person` line before the cast. Then use the name like any other.
 | Clothes colors | `white` `cream` `yellow` `orange` `red` `pink` `purple` `navy` `blue` `sky` `teal` `green` `olive` `brown` `beige` `gray` `charcoal` `black` |
 <!-- end parts -->
 
+### Build an animal
+
+```
+@ person hana animal=rabbit,white looks=feminine age=older top=cardigan,green legs=longskirt,brown
+@ person sumi animal=cat,gray looks=either top=sweater,white
+```
+
+`age=` sets the size, so a whole family of rabbits can have a grandparent, parents, teenagers and small ones. To change one part's color later in a series, add `accent=tail,red` to the same line from that episode on.
+
+### Rules
+
 - `looks=` is only for choosing a voice. It says how somebody looks, not who they are. Use `either` when it shouldn't matter.
 - The voice has to suit the look and the age. If it doesn't, the error lists the ones that do. [Voices](VOICES.md) describes each one.
 - Two people in a story can't look exactly alike.
@@ -117,7 +133,7 @@ Put an `@ person` line before the cast. Then use the name like any other.
 
 ## Changing clothes
 
-`wear=` works for everybody except `kid`, and the person keeps their hair, glasses and everything else.
+Apart from `swim`, `wear=` works for everybody except `kid`, and the person keeps their hair, glasses and everything else.
 
 | For | `wear=` |
 |---|---|
@@ -126,9 +142,10 @@ Put an `@ person` line before the cast. Then use the name like any other.
 | Work | `suit` `station` `hivis` `scrubs` `chef` |
 | A hospital stay | `gown` |
 | Festivals | `happi` `kimono` `yukata` |
+| The pool | `swim`, with `hat=swim` and goggles. This one works for `kid` too, and the cap for `penda` |
 | Seasons | `summer` `knit` `parka` `raincoat` `trench` |
 
-New hats: `hat=chef`, `beanie`, `cap`, `hardhat` and `headband`.
+New hats: `hat=chef`, `beanie`, `cap`, `hardhat`, `headband` and `swim`.
 
 ## Showing people well
 
