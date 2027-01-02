@@ -1,11 +1,12 @@
 // Props and places for My First Local Train, the N5 anime. They join the ones in anime-sets.js, in the same form and already in color. All original.
-import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES, onPage } from './anime-sets.js';
+import { SET_HOLDS, SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES, onPage } from './anime-sets.js';
 import { K, W, M, p, o, b } from './manga-props.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`, at = (x, y, k, s, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn}) scale(${k})">${s}</g>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', BLUE = '#2C4E86', OLD = '#A58A70', BROWN = '#7A5A3C';
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
+for (const n of ['n5croquette', 'n5half']) SET_HOLDS[n] = 'level';
 
 // ---------- The old stamp book. Every station has two pages: notes on the left, the stamp on the right. ----------
 const spread = (left, right) => p('M0 50q-32-10-88-3v6q56-7 88 4q32-11 88-4v-6q-56-7-88 3z', '#8C4A3A', 2.4) + p('M0-48q-30-11-82-4v98q52-7 82 4q30-11 82-4v-98q-52-7-82 4z', '#F6E7C8', 2.8) + L('M0-48v98', 2) + L('M-5-46v92M5-46v92', .8, '#C9AE82') + L('M-76 41q46-6 70 3M76 41q-46-6-70 3', 1, '#C9AE82') + left + right;

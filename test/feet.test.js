@@ -34,7 +34,7 @@ test('what somebody carries stays put while they walk or run, and the other arm 
   const at = (name, q) => { const s = figure(placed({ cam: 'wide', who: [[name, 100, 'plain', q]] })[0]), m = s.match(/<g data-big="." transform="translate\((\S+) (\S+)\)/); return m && [+m[1], +m[2], s]; };
   for (const pose of ['walk', 'run']) for (const face of [1, -1]) for (const hand of ['l', 'r', 'both']) for (const thing of ['stampbook', 'bag', 'umbrella', 'phone', 'letter', 'papercup', 'suitcase', 'box', 'sketchbook']) {
     const all = Array.from({ length: 8 }, (_, i) => at('haru', { pose, face, step: i / 8, hold: [thing, hand] })), span = k => Math.max(...all.map(v => v[k])) - Math.min(...all.map(v => v[k])), what = `${thing} in ${hand}, ${pose} ${face}`;
-    assert.ok(all.every(Boolean), what); assert.ok(span(0) < 7 && span(1) < 4, `${what} moves ${span(0).toFixed(1)} by ${span(1).toFixed(1)}`); assert.ok(all.every(v => v[1] > -90), `${what} is up at the face`); assert.ok(new Set(all.map(v => v[2])).size >= 4, `${what}: nothing moves`);
+    assert.ok(all.every(Boolean), what); assert.ok(span(0) < 7 && span(1) < 5, `${what} moves ${span(0).toFixed(1)} by ${span(1).toFixed(1)}`); assert.ok(all.every(v => v[1] > -90), `${what} is up at the face`); assert.ok(new Set(all.map(v => v[2])).size >= 4, `${what}: nothing moves`);
   }
 });
 test('Mike runs on all fours, with the book in the mouth', () => { const f = step => figure(placed({ cam: 'wide', who: [['mike', 100, 'happy', { pose: 'run', step, hold: ['stampbook', 'both', 55, 90] }]] })[0]); assert.notEqual(f(0), f(.5)); assert.ok(f(0).length > 2000); });

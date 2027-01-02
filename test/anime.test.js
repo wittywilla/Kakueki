@@ -61,3 +61,4 @@ test('English can be marked to light up with the Japanese, and a mistake is expl
   const WAITING = []; // finished before marks existed. Take a series off this list once its English is marked.
   for (const a of ANIME.filter(a => ['NEW', 'N5'].includes(a.level) && !WAITING.some(w => a.id.startsWith(`a-${w}-`)))) { const all = lines(load(a).stories[0]), marked = all.filter(t => t.at); assert.ok(marked.length > all.length * .6, `${a.id}: ${marked.length} of ${all.length} lines are marked`); for (const t of marked) assert.equal(t.at.map(x => x[0]).join(''), t.en, a.id); }
 });
+test('rain and snow still show when motion is off', () => { const css = readFileSync(new URL('../client/anime.css', import.meta.url), 'utf8'), js = readFileSync(new URL('../client/anime.js', import.meta.url), 'utf8'); assert.match(css, /prefers-reduced-motion:reduce\)\{[^@]*\.tvsky i\{top:var\(--y\)\}/); assert.match(js, /--y:\$\{/); });
