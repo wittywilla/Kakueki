@@ -42,3 +42,7 @@ test('every word people say in the lessons can be tapped', async () => {
   for (const [src, at] of seen) for (const t of parseTokens(src)) if (!t.punct && hasJapanese(t.surface) && !known.has(t.surface) && !known.has(t.lemma) && !t.gloss && !wordHelp(t.surface)) missing.set(t.surface, at + ': ' + plain(src));
   if (process.env.MISSING) writeFileSync(process.env.MISSING, [...missing].map(x => x.join('\t')).join('\n')); assert.equal(missing.size, 0, `${missing.size} words have no meaning: ${[...missing.keys()].slice(0, 60).join(' ')}`);
 });
+
+test('parental controls leave the support page alone', () => {
+  assert.match(readFileSync(new URL('../client/heart.js', import.meta.url), 'utf8'), /h\('div\.httalk', \{ 'data-lock': '' \}\)/);
+});

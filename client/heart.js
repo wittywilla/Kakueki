@@ -36,9 +36,10 @@ function card(x, ja) {
     h('dl', row('who', x.who), row('hours', x.hours), row('cost', x.cost), row('lang', x.lang), row('more', x.more)),
     h('p.otsrc', h('a', { href: x.url, target: '_blank', rel: 'noopener noreferrer' }, T('site', ja)), h('span', ` · ${s('read', ja)} ${x.on}`)));
 }
+// An empty data-lock keeps parental controls away from everything in it: a chat or a helpline's own page never waits for a PIN.
 // The list itself. In Japanese only, one press shows it in English: nobody should have to study to find help.
 function talkBody() {
-  const box = h('div.httalk'); let ja = onlyJa();
+  const box = h('div.httalk', { 'data-lock': '' }); let ja = onlyJa();
   const draw = () => fill(box, h('p.htnow', T('now', ja)), h('p', T('talkLead', ja)), h('p', T('friend', ja)), onlyJa() && h('button.btn.wide', { type: 'button', lang: ja ? 'en' : 'ja', onclick: () => { ja = !ja; draw(); box.querySelector('button').focus(); } }, ja ? 'Show in English' : '日本語で 見る'),
     ['japan', 'languages', 'young', 'work', 'world'].map(k => h('section', h('h2', T(k, ja)), h('ul.htlines', TALK_LINES[k].map(x => card(x, ja))))), h('p.muted', T('jst', ja)), h('p.muted', T('change', ja)), h('p.muted', T('offline', ja)));
   draw(); return box;

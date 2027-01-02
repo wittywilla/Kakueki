@@ -12,6 +12,7 @@ export const HEADS = {
   'm-h-genki': h(['外国[がいこく]で 一人[ひとり]で 暮[く]らす 、 さびしさの 話[はなし]です 。', 'A story about being lonely after moving to another country.'], '「 元気[げんき]です 」', '"I\'m Fine"', '#/manga/m-h-genki', 'N5'),
   'm-h-kusuri': h(['不安[ふあん]の 病気[びょうき]と 、 毎日[まいにち]の 薬[くすり]の 話[はなし]が 、 少[すこ]し 出[で]て きます 。', 'A light story in which somebody mentions their anxiety and takes their daily medicine.'], '昼[ひる]の 薬[くすり]', 'After Lunch', '#/manga/m-h-kusuri', 'N4'),
   'm-h-curtain': h(['うつ病[びょう]で 休[やす]む 人[ひと]と 、 その 友達[ともだち]の 話[はなし]です 。', 'A story about somebody resting with depression, and a friend who wants to help.'], 'カーテンの 向[む]こう', 'Behind the Curtain', '#/manga/m-h-curtain', 'N3'),
-  'a-heart-1': h(['妻[つま]を 亡[な]くした 人[ひと]と 、 近所[きんじょ]の 若[わか]い 人[ひと]の 話[はなし]です 。', 'A story about somebody whose wife has died, and a young neighbor.'], '少[すこ]し おくれて', 'Half a Beat Late', '#/anime/a-heart-1', 'N4'),
+  'a-n3-3': h(['大切[たいせつ]な 人[ひと]を 亡[な]くした 人[ひと]が 出[で]て きます 。', 'In this episode, somebody misses a person who has died.']),
+  'a-heart-1': h(['大切[たいせつ]な 友達[ともだち]を 亡[な]くした 人[ひと]と 、 近所[きんじょ]の 若[わか]い 人[ひと]の 話[はなし]です 。', 'A story about somebody whose dear friend has died, and a young neighbor.'], '少[すこ]し おくれて', 'Half a Beat Late', '#/anime/a-heart-1', 'N4'),
   'a-heart-2': h(['心[こころ]の 不調[ふちょう]で 会社[かいしゃ]を 休[やす]んだ 人[ひと]が 、 仕事[しごと]に 戻[もど]る 日[ひ]の 話[はなし]です 。', 'A story about somebody\'s first day back at work after leave for burnout and depression.'], '紙[かみ]づまり', 'Paper Jam', '#/anime/a-heart-2', 'N2'),
 };

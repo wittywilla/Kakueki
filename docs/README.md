@@ -30,6 +30,7 @@ To study offline with a server, its address needs https. The iPhone and iPad app
 | <img src="images/stop-7.svg" width="40" alt=""> | **[Express challenges](EXPRESS.md)**: the exact rules for timed races, points and the leaderboard | Anyone curious |
 | <img src="images/stop-7.svg" width="40" alt=""> | **[Around Japan](GEOGRAPHY.md)**: how places are written, and where the map and facts come from | Lesson writers |
 | <img src="images/stop-7.svg" width="40" alt=""> | **[The vending machine](VENDING.md)**: use the machine in other scenes, and add drinks or rounds | Developers |
+| <img src="images/stop-7.svg" width="40" alt=""> | **[How are you, really?](MENTAL-HEALTH.md)**: lessons and stories about mental health, the one list of support lines, and the rules for writers | Lesson writers |
 | ♥ | **[Donations and app stores](DONATIONS.md)**: where the donate buttons appear, and why | Anyone packaging the app |
 
 New here? Start with [your first ten minutes](GUIDE.md#your-first-ten-minutes).

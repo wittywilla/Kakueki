@@ -131,7 +131,7 @@ jun 268 sweat wear=work
 * wait .8
 相川> … そう です か 。 | ...I see.
 shiori happy
-西村> そう いう とき は 、 「 そう です か 」 で 十分[じゅうぶん] 。 ところで 、 その プリン 、 食[た]べない=食べる の ？ | "I see" is all you need to say. Anyway, aren't you going to eat that pudding?
+西村> そう いう とき は 、 「 そう です か 」 だけ で いい の 。 ところで 、 その プリン 、 食[た]べない=食べる の ？ | "I see" is all you need to say. Anyway, aren't you going to eat that pudding?
 jun happy
 相川> 食[た]べます=食べる 。 これ は 、 ゆずれません=ゆずる 。 | I am. I'm not giving this up.
 [corridor mid] Miura sees Nishimura coming down the corridor, and turns round at once.
