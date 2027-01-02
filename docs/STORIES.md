@@ -111,6 +111,14 @@ A `?>` question has exactly one `right` answer. After a `near` answer, the other
 
 ## Sounds
 
+In an anime, much of the sound takes care of itself:
+
+- Footsteps play when somebody walks or runs, and fit the floor and the character.
+- Every place has a quiet background of its own. `* noise` chooses another one, which lasts until the next `* noise` or until the story moves to a different kind of place. `* noise none` is for a silence that means something.
+- `* react`, and picking up, putting down, sitting, jumping or changing clothes, each have a small, soft sound. If you put a `* sound` right next to one of these, yours plays instead.
+
+So write `* sound` for what only your scene has: a door, a stamp, a cup, a train coming in. Everything gets quieter by itself while somebody speaks.
+
 Use sounds by name: `* sound page-turn` once, or `* noise rain` in the background. The full list is in `client/story-names.js`. A name whose sound isn't in the app yet stays silent.
 
 For how our own series fit together, see [ANIME.md](ANIME.md).
