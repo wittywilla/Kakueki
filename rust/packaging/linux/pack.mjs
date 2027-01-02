@@ -25,7 +25,7 @@ if (!o.prepare) console.log(`${file}  ${(statSync(file).size / 1e6).toFixed(1)} 
 
 function deb() {
   // "a | b" takes whichever this release has. WebKitGTK brings GTK, libsoup and the rest. Ubuntu 22.04's C library is the oldest it runs on, because that's where it's built.
-  const needs = ['libc6 (>= 2.35)', 'libwebkit2gtk-4.1-0 (>= 2.38)', 'libgtk-3-0t64 | libgtk-3-0', 'gstreamer1.0-plugins-base', 'gstreamer1.0-plugins-good', 'gstreamer1.0-plugins-bad', 'gstreamer1.0-pulseaudio | gstreamer1.0-pipewire', 'ca-certificates', 'xdg-utils'];
+  const needs = ['libc6 (>= 2.35)', 'libwebkit2gtk-4.1-0 (>= 2.38)', 'libgtk-3-0t64 | libgtk-3-0', 'gstreamer1.0-plugins-base', 'gstreamer1.0-plugins-good', 'gstreamer1.0-plugins-bad', 'gstreamer1.0-pulseaudio | gstreamer1.0-pipewire', 'gstreamer1.0-libav', 'ca-certificates', 'xdg-utils'];
   const old = a.replaces.deb; mkdirSync(join(files, 'DEBIAN'));
   writeFileSync(join(files, 'DEBIAN/control'), `Package: ${a.crate}
 Version: ${versionFor('deb')}

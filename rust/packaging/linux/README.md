@@ -105,7 +105,7 @@ Tauri's own was 130 MB, because it takes in every sound plugin the building comp
 
 WebKitGTK's own recorder needs a GStreamer plugin called `transcode`, and ones that make AAC and MP4. Most systems keep `transcode` in the "bad" set, but openSUSE has it in a package of its own, so the `.rpm` asks for each part by what it does. GNOME's parts for Snap don't have it, so the snap carries the two plugins it needs, and so does the AppImage.
 
-The AppImage records as MP4 but can't open that again, because the only AAC decoder we found in Ubuntu 22.04's plugin sets is GPL. "Say this" uses the plain sound there, so playing it back and comparing still work. Only the "It heard" line is missing, on computers where a listening model is set up, because that needs the recording itself.
+Opening a recording again is a separate matter. Ubuntu's basic AAC decoder, `faad`, opens some of these recordings and refuses others, always the same ones. So the `.deb` also asks for `gstreamer1.0-libav`, which opens them. The AppImage has no AAC decoder at all, because the ones in Ubuntu 22.04 come under the GPL. Its "Say this" uses the plain sound, so playing it back and comparing still work. Only the "It heard" line is missing there, on computers where a listening model is set up, because that needs the recording itself.
 
 GNOME's parts for Flatpak can't make MP4, and the recorder fails there unless it's asked for WebM. `client/speak.js` does that when the normal way fails. If neither works, "Say this" keeps the plain sound, so it can still be played back and compared.
 
@@ -158,7 +158,6 @@ On 1 January 2027, both apps, x64 only. "All" means that the real package instal
 
 - Mint was its `mint22-amd64` container, which calls itself Ubuntu 24.04.
 - On a very busy computer a test sometimes fails once and then passes. Twice, in an AppImage, a short sound never said it had ended.
-- On openSUSE one check of Lite's first screen is a pixel too strict, because of how the sizes round there. Nothing sticks out.
 
 **These aren't covered, even when the workflow passes:**
 
