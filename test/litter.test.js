@@ -3,6 +3,7 @@ import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { SETS, PSAS, STORIES, FACTS, WHO, VOICES, psaById, pickPsa, mayShow, CARE, OPEN } from '../client/psa-sets.js';
 import { picture, frames, scene, hasScene, missing, PICTURES } from '../client/psa-pictures.js';
+import { MOMENTS, momentLines, momentAnswers } from '../client/litter-moments.js';
 import { KINDS, ADVICE } from '../client/psa-facts.js';
 import { QUESTS } from '../client/quests.js';
 import { ROLE } from '../client/cast.js';
@@ -13,10 +14,11 @@ const both = (x, at) => { assert.ok(x.en, `${at}: no English`); read(x.ja, at); 
 const line = (l, at) => { assert.ok(!l[0] || l[0] in WHO, `${at}: nobody is called ${l[0]}`); pair([l[1], l[2]], at); };
 const ends = q => Object.entries(q.story.nodes).filter(([, n]) => n.end), asks = q => Object.entries(q.story.nodes).filter(([, n]) => !n.end);
 // Every line that can be tapped word by word.
-const tapped = [...PSAS.flatMap(x => LEVELS.flatMap(lv => x.levels[lv].lines.map(l => l[1]))), ...STORIES.flatMap(q => Object.values(q.story.nodes).flatMap(n => [...LEVELS.flatMap(lv => n.lines[lv].map(l => l[1])), ...(n.mend?.then ? [n.mend.then.line[1]] : []), ...(n.mend ? [...LEVELS.flatMap(lv => n.mend.reply[lv].map(l => l[1])), ...n.mend.options.filter(o => o.ok).flatMap(o => [o.say[0], (o.full || o.say)[0]])] : [])]))];
+const tapped = [...momentLines().map(l => l[1]), ...momentAnswers().map(a => a[0]), ...PSAS.flatMap(x => LEVELS.flatMap(lv => x.levels[lv].lines.map(l => l[1]))), ...STORIES.flatMap(q => Object.values(q.story.nodes).flatMap(n => [...LEVELS.flatMap(lv => n.lines[lv].map(l => l[1])), ...(n.mend?.then ? [n.mend.then.line[1]] : []), ...(n.mend ? [...LEVELS.flatMap(lv => n.mend.reply[lv].map(l => l[1])), ...n.mend.options.filter(o => o.ok).flatMap(o => [o.say[0], (o.full || o.say)[0]])] : [])]))];
 
 test('litter: every fact names its place, its official page and the day it was read', () => {
-  const official = /^https:\/\/([\w-]+\.)*([\w-]+\.(go|lg)\.jp|city\.[\w-]+\.(tokyo\.)?jp|pref\.[\w-]+\.jp)\//;
+  // Ministries, cities, wards and prefectures, and the association that runs Tokyo's metropolitan parks.
+  const official = /^https:\/\/([\w-]+\.)*([\w-]+\.(go|lg)\.jp|tokyo-park\.or\.jp|city\.[\w-]+\.(tokyo\.)?jp|pref\.[\w-]+\.jp)\//;
   for (const [id, f] of Object.entries(FACTS)) { assert.ok(KINDS[f.kind], id); assert.ok(f.place[0], id); read(f.place[1], id); both(f, id); assert.ok(f.full, id); assert.ok(f.src[0] && f.phrase, id); assert.match(f.src[1], official, id); assert.match(f.on, /^20\d\d-\d\d-\d\d$/); }
   Object.values(KINDS).forEach(k => both(k, k.en)); both(ADVICE, 'advice'); const used = new Set([...PSAS.flatMap(x => x.facts), ...STORIES.flatMap(q => ends(q).flatMap(([, n]) => n.facts))]);
   for (const id of used) assert.ok(FACTS[id], id); assert.deepEqual(Object.keys(FACTS).filter(id => !used.has(id)), [], 'never shown'); });
@@ -41,14 +43,14 @@ test('litter: every word can be tapped', async () => {
   assert.deepEqual([...missing], []); });
 test('litter: everyone who speaks has a voice', () => { for (const w of Object.keys(WHO)) assert.ok(w === 'ミケ' || VOICES[w] || ROLE[w], w); });
 test('litter: nothing here can take away points, streaks, stamps or progress', () => {
-  for (const f of ['psa.js', 'psa-kit.js', 'litter.js']) { const s = code(f), calls = [...s.matchAll(/api\('([^']+)'/g)].map(m => m[1]); assert.deepEqual(calls, f === 'litter.js' ? ['scenes'] : [], f); assert.ok(!/streak\b|cards\.delete|method: *'DELETE'|wallet *[-+*]=|\bspend\b/.test(s), f); assert.ok(!/showModal/.test(s) || f === 'psa.js', f); } });
+  for (const f of ['psa.js', 'psa-kit.js', 'psa-moment.js', 'litter.js']) { const s = code(f), calls = [...s.matchAll(/api\('([^']+)'/g)].map(m => m[1]); assert.deepEqual(calls, f === 'litter.js' ? ['scenes'] : [], f); assert.ok(!/streak\b|cards\.delete|method: *'DELETE'|wallet *[-+*]=|\bspend\b/.test(s), f); assert.ok(!/showModal/.test(s) || f === 'psa.js', f); } });
 test('litter: going back to an ending only ever adds to it, and points are given once', async () => {
   const { start } = await import('./litter-kit.js'), s = await start(); try { let last = 0; for (const q of STORIES) for (const end of Object.keys(q.endings)) for (const turn of [1, 2]) { const r = await s.post('scenes', { id: q.id, ending: end, day: '2027-01-01' }); assert.equal(r.scenes[q.id][end], turn); const now = JSON.stringify(r.wallet).match(/\d+/g)?.map(Number).reduce((a, b) => a + b, 0) || 0; assert.ok(now >= last, 'points went down'); if (turn === 2) assert.equal(now, last); last = now; } const bad = await s.raw('scenes', { id: 'g-bag', ending: 'nothing', day: '2027-01-01' }); assert.ok(bad.status >= 400); } finally { await s.stop(); } });
 test('litter: notices take turns, and never come back the same day', async () => {
   const list = ['a', 'b', 'c'].map(id => ({ id, form: 'poster', where: ['station'] })), mix = a => [...a], now = 1e12, H = 36e5;
   assert.equal(pickPsa('poster', 'station', { list, seen: {}, now, mix }).id, 'a'); assert.equal(pickPsa('poster', 'station', { list, seen: { a: { shown: now - H } }, now, mix }).id, 'b'); assert.equal(pickPsa('poster', 'station', { list, seen: { a: { shown: now - 90 * H }, b: { shown: now - 60 * H }, c: { opened: now - 99 * H } }, now, mix }).id, 'c');
   assert.equal(pickPsa('poster', 'station', { list, seen: Object.fromEntries(list.map(x => [x.id, { shown: now - H }])), now, mix }), null); assert.equal(pickPsa('ad', 'station', { list, seen: {}, now, mix }), null); assert.equal(pickPsa('poster', 'moon', { list, seen: {}, now, mix }), null); });
-test('litter: all its files are kept for use without a connection', () => { const sw = code('sw.js'); for (const f of ['psa.js', 'psa-kit.js', 'psa-list.js', 'psa-sets.js', 'psa-pictures.js', 'psa-topics.js', 'psa-facts.js', 'psa-art.js', 'psa-words.js', 'psa.css', 'litter.js', 'litter-bag.js', 'litter-art.js', 'litter-stamps.js']) assert.ok(sw.includes(`'/${f}'`), f); });
+test('litter: all its files are kept for use without a connection', () => { const sw = code('sw.js'); for (const f of ['psa.js', 'psa-kit.js', 'psa-list.js', 'psa-sets.js', 'psa-pictures.js', 'psa-topics.js', 'psa-facts.js', 'psa-art.js', 'psa-words.js', 'psa.css', 'litter.js', 'litter-bag.js', 'litter-walk.js', 'litter-places.js', 'litter-moments.js', 'psa-moment.js', 'psa-more.js', 'psa-more-art.js', 'litter-art.js', 'litter-stamps.js']) assert.ok(sw.includes(`'/${f}'`), f); });
 test('notices and stories: sets fit together, and the same name or id never means two things', () => {
   assert.deepEqual(missing(), []); assert.deepEqual(Object.keys(PICTURES).sort(), SETS.map(x => x.id).sort()); for (const l of [SETS, PSAS, STORIES]) assert.equal(new Set(l.map(x => x.id)).size, l.length);
   for (const key of ['facts', 'who', 'voices']) { const had = {}; for (const s of SETS) for (const [k, v] of Object.entries(s[key] || {})) { if (k in had) assert.deepEqual(v, had[k], `${key}: ${k} in ${s.id}`); had[k] = v; } }
@@ -58,3 +60,7 @@ test('notices and stories: a topic with care is hidden until an account may see 
   for (const [c, yes] of [[undefined, false], [null, false], [{ on: false }, true], [{ on: true, topics: [] }, false], [{ on: true }, false], [{ on: true, topics: ['smoking-alcohol'] }, true]]) { assert.equal(mayShow(kid, c), yes, JSON.stringify(c)); assert.ok(mayShow({ topic: 'litter' }, c) && mayShow({}, c)); assert.ok(!mayShow({ topic: 'smokng' }, c), 'a topic nobody knows'); }
   // The places that list or open quests, stamps and notices.
   for (const [f, n] of [['scenes.js', 5], ['stops.js', 1], ['today.js', 1], ['psa.js', 5], ['litter.js', 1]]) assert.ok((code(f).replace(/^import.*$/gm, '').match(/\b(shown|counted)\b/g) || []).length >= n, f); });
+test('litter: the moments inside quests are explained, can be skipped, and are never scored', () => {
+  for (const m of MOMENTS) { assert.deepEqual(Object.keys(m.line), LEVELS, m.id); Object.values(m.line).forEach(l => line(l, m.id)); [m.good.line, m.bad.line].forEach(l => line(l, m.id)); both(m.ask, m.id); [m.good.say, m.bad.say, m.bad.fix.ok, m.bad.fix.no].forEach(x => pair(x, m.id)); for (const k of ['happened', 'why', 'instead']) { both(m.bad[k], m.id); assert.ok(m.bad[k].full, m.id); } both(m.bad.fix.note, m.id); assert.ok(m.facts.length && m.facts.every(f => FACTS[f]), m.id); assert.ok(PICTURES.litter.scene[m.art], m.id); }
+  const used = ['quests.js', 'journey.js', 'people.js'].flatMap(f => [...code(f).matchAll(/s\.trash\('(\w+)'\)/g)].map(x => x[1])); assert.deepEqual(used.sort(), MOMENTS.map(m => m.id).sort());
+  const s = code('psa-moment.js'); assert.match(s, /'skip'/); assert.ok(!/asked|right\+\+|record\(/.test(s)); });

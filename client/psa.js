@@ -1,5 +1,6 @@
 // Town notices (公共広告): posters, announcements and short ads about everyday life, for showing anywhere in the app.
 //   psa('poster', 'station')     a small picture to put in a page. Pressing it opens the notice. null if there's nothing new to show today.
+//   psaBreak('station')          the same for the end of a lesson or quest: any form, every couple of hours at most.
 //   psaFor('poster', 'station')  the same choice, as { id, w, h, svg, title } for scenes that are one big drawing. Open it with openPsa(id).
 // Nothing ever opens by itself, makes a sound by itself, or has to be answered. docs/PSA.md is the guide for other parts of the app.
 import { h, fill, S, jp, speak, sayBtn, shuffle, hush, muted } from './core.js';
@@ -9,11 +10,7 @@ import { stampPic } from './scenes.js';
 import { SETS, PSAS, WHO, psaById, pickPsa } from './psa-sets.js';
 import { picture, frames } from './psa-pictures.js';
 import { shown } from './psa-topics.js';
-import { onlyJa, level, tongue, picker, factCard, advice, art, calm, keep, voiceOf } from './psa-kit.js';
-const where = () => 'kk-psa-' + (S.user?.name || '').toLowerCase();
-// What this person has been shown, and when. Kept on this device only.
-const past = () => { try { return JSON.parse(keep(where())) || {}; } catch { return {}; } };
-const note = (id, what) => { const all = past(); all[id] = { ...all[id], [what]: Date.now() }; keep(where(), JSON.stringify(all)); };
+import { onlyJa, level, tongue, picker, factCard, advice, art, calm, keep, voiceOf, past, note } from './psa-kit.js';
 export const seenPsas = () => { const p = past(); return PSAS.filter(x => p[x.id] && shown(x)); };
 export const choosePsa = (form, place) => pickPsa(form, place, { list: PSAS.filter(shown), seen: past(), mix: shuffle });
 const SIZE = { poster: [300, 420], board: [400, 240], ad: [400, 240] };
@@ -24,6 +21,12 @@ export function psaFor(form, place) {
 export function psa(form, place) {
   const x = psaFor(form, place); if (!x) return null;
   return h('button.psa', { type: 'button', 'data-form': x.form, 'aria-label': `${onlyJa() ? '' : 'Notice: '}${x.title}`, onclick: () => openPsa(x.id) }, art('psathumb', x.svg));
+}
+// A notice for the end of a lesson or a quest: now and then, never after every one. null the rest of the time.
+export function psaBreak(...places) {
+  if (Date.now() - (past()['~break']?.shown || 0) < 2 * 36e5) return null;
+  for (const place of shuffle(places)) for (const form of shuffle(['poster', 'board', 'ad'])) { const el = psa(form, place); if (el) { note('~break', 'shown'); return h('aside.pnbreak', el); } }
+  return null;
 }
 export function openPsa(id) {
   const x = psaById(id); if (!x || !shown(x)) return; note(id, 'opened'); sfx('paper');

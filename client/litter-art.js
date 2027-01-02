@@ -26,3 +26,4 @@ export const SCENE = {
   fire: () => street() + smoke(208, 128, 1.45) + at(190, 222, 1.02, truck({ load: 1 })) + flame(209, 186, 1.05) + flame(197, 180, .7) + worried(worker(120, 160, .95)) + r(136, 184, 14, 28, '#D9483B', 4, line('#8A2A1F')) + r(139, 178, 8, 7, '#3B4A54', 1),
   after: () => street() + e(64, 213, 46, 8, '#2E3A4333') + p('M20 212q20-22 44-16t44 16z', '#4A4F54') + p('M34 207q16-10 30-7t24 9z', '#33383C') + at(190, 222, 1.02, truck()) + smoke(208, 140, .6, '#A9B0B4') + worker(138, 160, .95),
 };
+export { crow, bubble, heart };

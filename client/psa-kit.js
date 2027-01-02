@@ -16,6 +16,11 @@ export const easyAt = lv => LEVELS.indexOf(lv) < 3;
 export const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
 export const art = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // only ever our own drawings
 
+// What this person has been shown, and when. Kept on this device only. Names starting with ~ aren't notices: they keep small things from coming up too often.
+const where = () => 'kk-psa-' + (S.user?.name || '').toLowerCase();
+export const past = () => { try { return JSON.parse(keep(where())) || {}; } catch { return {}; } };
+export const note = (id, what) => { const all = past(); all[id] = { ...all[id], [what]: Date.now() }; keep(where(), JSON.stringify(all)); };
+
 // What the app itself says.
 export const SAY = {
   start: ['Start', '始[はじ]める'], next: ['Next', '次[つぎ]へ'], skip: ['Skip', 'とばす'], close: ['Close', '閉[と]じる'], english: ['English', '英語[えいご]'],

@@ -9,6 +9,8 @@ import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
 import { shown, counted } from './psa-topics.js';
 import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
 import { wordHelp } from './quest-words.js';
+import { playMoment } from './psa-moment.js';
+import { psaBreak } from './psa.js';
 import { dailyTools } from './daily-tools.js';
 import { DAILY_NAMES } from './daily-words.js';
 import { MANGA_WORDS } from './manga-words.js';
@@ -113,6 +115,8 @@ export function playQuest(id, theme) {
         arrive: async () => { ambience('platform'); show('station-arrive', 'going'); sfx('doors'); mood('cheer'); await wait(900); },
       }; await A[name](); return live();
     },
+    // A small trash moment from litter-moments.js, now and then. It isn't scored, and it can be skipped.
+    async trash(id) { set.dataset.talk = 'mike'; await playMoment(id, { panel, foot: g.foot, live, mood, en: () => en }); set.dataset.talk = ''; return live(); },
     going: name => { view.dest = view.stop = plain(name); },
     async brief(text, npc) { view.npc = npc; show(frameOf(where)); mood('think'); set.dataset.talk = ''; fill(panel, h('p.kicker', 'Your situation'), h('p.brief', text)); await next('I\'m ready'); return live(); },
     // Buttons with one right answer. A miss is crossed out and explained, and you go on until you find it. Gives back whether the first try was right.
@@ -258,7 +262,7 @@ export function playQuest(id, theme) {
     S.data.scenes = { ...S.data.scenes, [id]: { ...seen(id), [end]: (seen(id)[end] || 0) + 1 } };
     try { const r = await api('scenes', { id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { unsaved(); }
     const got = seen(id), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
-    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`),
+    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`), psaBreak(where === 'station' ? 'station' : 'street'),
       h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, 'Go again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide', { href: '#/library/quests' }, 'Back to side quests')),
       h('section', h('h2', `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), h('small', v[1])] : [h('strong', '？？？'), h('small', 'Not found yet')])))))); scrollTo(0, 0);
   }

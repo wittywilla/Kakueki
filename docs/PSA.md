@@ -19,6 +19,18 @@ If your scene is one big SVG, use `psaFor(form, place)` instead. It gives `{ id,
 
 Call either one once each time your page is drawn, because what it gives back counts as shown. Notices that nobody has seen come first, and the same one doesn't come back within a day.
 
+At the end of a lesson or an activity, use `psaBreak('station', 'street')`. It picks any form for one of those places, and gives `null` if one was shown at the end of something in the last two hours. Lessons and side quests already do this.
+
+## A small trash moment inside a quest
+
+`client/litter-moments.js` has short scenes that can happen in the middle of something else: a wrapper in the wind (`wind`), an empty bottle with no bin (`nobin`), a full bin (`full`) and a friend with an empty can (`friend`). In a side quest's script, write:
+
+```js
+await s.trash('wind');
+```
+
+Elsewhere, call `playMoment(id, { panel, foot, live, mood, en })` from `client/psa-moment.js`. There's one a day at most across the whole app, it can always be skipped, and it's never scored. Put it where the scene fits: `wind` outside a shop, `nobin` on a train, `full` in a street, `friend` in a park with Haru.
+
 ## Adding your own
 
 Everything comes in sets. Bring your own files, then add your set in two places:
@@ -50,7 +62,7 @@ Also put your files in `SHELL` in `client/sw.js` and raise its number. The lists
 
 ### A fact
 
-`my-rule: { kind, place: [en, ja], en, ja, full, src: [title, url], on, phrase }`. `kind` is `law`, `rule`, `advice` or `number`. `ja` is for N4 and below, and `full` for N3 and above. `on` is the day you read the page, and `phrase` is the words on it that say so. Only use official pages.
+`my-rule: { kind, place: [en, ja], en, ja, full, src: [title, url], on, phrase }`. `kind` is `nation` (a law for all of Japan), `law` (a local law), `rule`, `advice` or `number`. `ja` is for N4 and below, and `full` for N3 and above. `on` is the day you read the page, and `phrase` is the words on it that say so. Only use official pages.
 
 ### A story
 

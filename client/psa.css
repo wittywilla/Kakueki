@@ -34,3 +34,4 @@
 @media(max-width:679.98px) and (max-height:900px){.lt.why .ltpic{max-width:calc(20*var(--vh,1vh)*1.818);border-radius:12px}.why .ltmike{display:none}}
 .tile.pnstory strong span,.tile.pnstory small span{display:inline}.tile.pnstory .pnprints{display:flex}.stage.sceneplay .ltsay.talkbox .opts{grid-template-columns:minmax(0,1fr)!important}.pnsoft{color:var(--soft)}
 .pnad .btn.main rt,.ltfoot .btn.main rt,.ltend .btn.main rt{color:inherit}
+.pnbreak{display:flex;justify-content:center;margin:18px 0}.pnmom h2{font-size:1.2rem;line-height:1.8;margin:0 0 8px}.pnmom .cue{line-height:1.9}.pnmom .opts{display:grid;gap:8px}.pnmom .opt{line-height:1.9}.pnmom .opt .tr{display:block;color:var(--soft);font-size:.95rem}.pnmom .tr[hidden]{display:none!important}.pnmoment{max-width:420px;margin:0 auto 10px;border-radius:12px;overflow:hidden;background:#2E3A43}

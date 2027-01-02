@@ -2,6 +2,7 @@
 import { tripFor } from './stops.js';
 import { h, add, fill, go, S, $app, shuffle, pick, card, known, record, dueCards, silent, speak, hush, sayBtn, speaker, jp, wordFace, setting, now, say, face, LINES, speedBtn } from './core.js';
 import { doors } from './train.js';
+import { psaBreak } from './psa.js';
 import { rideBar, arrivalScene, friendAt, friendArt } from './diorama.js';
 import { cue } from './sound.js';
 import { closeTo, closeOrder, clash, sameSentence } from './near.js';
@@ -231,7 +232,7 @@ export function summary({ title, jpTitle, line, list, more = [], back = '#/', mo
   const missed = list.filter(r => r.misses), right = list.filter(r => !r.misses && !r.almost).length, scheduled = missed.some(r => S.items.has(r.item.id)); // made-up game sentences are not in the review schedule
   fill($app(), h('main.page.finish', arrivalScene(view, mike(mood || (missed.length > list.length / 2 ? 'happy' : list.length && right === list.length ? 'love' : 'cheer'), 104)), h('p.arrive', { lang: 'ja' }, jpTitle || '到着'), h('h1', { tabindex: -1 }, title), h('p.lead', !list.length ? '' : right * 2 >= list.length ? `You got ${right} of ${list.length} right first time` : `${list.length} practised.` + (scheduled && missed.length ? ` You'll see ${missed.length} of them again soon.` : '')), talk && onBoard(),
     missed.length ? h('section.panel', h('h2', scheduled ? 'Coming back soon' : 'Worth another look'), h('ul.words', missed.map(r => h('li', h('span', { lang: 'ja' }, face(r.item)), h('span.muted', r.item.en || r.item.romaji))))) : null,
-    h('div.stack', more, h('a.btn.wide', { href: back }, 'Back')))); scrollTo(0, 0); if (sound) { cue(sound); $app().querySelector('h1').focus({ preventScroll: true }); }
+    psaBreak('station', 'train'), h('div.stack', more, h('a.btn.wide', { href: back }, 'Back')))); scrollTo(0, 0); if (sound) { cue(sound); $app().querySelector('h1').focus({ preventScroll: true }); }
 }
 const nextLessons = st => st.lessons.map((ids, i) => ({ ids, i, left: ids.filter(id => !card(id)).length }));
 // Things added after the version you are on don't reopen a finished stop. They wait there, marked as new.

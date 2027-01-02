@@ -200,7 +200,7 @@ export const QUESTS = [
       await s.say('店員', '袋[ふくろ] は ご利用[りよう]ですか=:will you use (very polite)', 'Would you like a bag?');
       const bag = await BAGS(s), paid = await s.pay(b.total + extra + (bag ? 5 : 0), till);
       if (s.chance(.3)) await TILL_TALK.receipt(s);
-      await s.say('店員', 'ありがとうございました=ありがとうございます 。', 'Thank you very much.'); await s.act('leave');
+      await s.say('店員', 'ありがとうございました=ありがとうございます 。', 'Thank you very much.'); await s.act('leave'); await s.trash('wind');
       if (trip.rain && !has(b, 'kasa')) return 'wet';
       if (hot && has(b, 'ice')) return 'melted';
       if (list.some(k => !has(b, k))) return 'forgot';
@@ -340,7 +340,7 @@ export const QUESTS = [
         const took = await s.choose('The train is stopping. Anything else?', s.shuffle([{ jp: 'かばん を 取[と]ります=取る 。', en: 'I take my bag.', v: true, tone: 'good' }, { jp: 'すぐ 降[お]ります=降りる 。', en: 'I get straight off.', v: false, tone: 'oops', note: 'Your bag is waving from the luggage rack.' }]));
         if (!took) { await s.act('arrive'); await s.say('駅員', '忘[わす]れ物[もの] です か 。 大丈夫[だいじょうぶ] です よ 。', "Lost something? Don't worry."); return 'lost'; }
       }
-      s.at({ scene: to.scene }); await s.act('arrive'); await s.say('アナウンス', `${to.st}=:${to.en} です 。 ${to.st}=:${to.en} です 。`, `This is ${to.en}.`);
+      await s.trash('nobin'); s.at({ scene: to.scene }); await s.act('arrive'); await s.say('アナウンス', `${to.st}=:${to.en} です 。 ${to.st}=:${to.en} です 。`, `This is ${to.en}.`);
       // Getting out again
       if (s.chance(.5)) { const [ex, en] = s.pick(EXITS); await s.say('ミケ', `すみません 、 ${to.want} は どの 出口[でぐち] です か 。`, `Excuse me, which exit is it for ${to.wantEn}?`); await s.say('駅員', `${ex} です 。`, `${cap(en)}.`, { hideEn: true }); await s.blank('Which exit?', '＿＿ から 出[で]ます=出る 。', [ex, ...s.shuffle(EXITS.filter(x => x[0] !== ex)).slice(0, 2).map(x => x[0])], ex, `I leave by ${en}.|北 north, 南 south, 東 east, 西 west.`); }
       if (pass.ticket) {

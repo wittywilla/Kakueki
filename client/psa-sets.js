@@ -1,12 +1,14 @@
 // Every set of town notices and stories. A set is { id, notices, stories, heading, facts, who, voices, words, stamps }, and its pictures go in psa-pictures.js.
 // To add one: import it here and put it in SETS. Everything else, and the tests, follow from that. docs/PSA.md has the details.
 import { PSAS as NOTICES, WHO as NAMES } from './psa-list.js';
+import { MORE, MORE_WHO, MORE_VOICES } from './psa-more.js';
 import { LITTER } from './litter-bag.js';
+import { WALKS, WALK_WHO, WALK_VOICES } from './litter-walk.js';
 import { FACTS as RULES } from './psa-facts.js';
 import { PSA_WORDS } from './psa-words.js';
 import { litterArt, litterShapes } from './litter-stamps.js';
 export const SETS = [
-  { id: 'litter', notices: NOTICES, stories: LITTER, heading: { en: 'Trash stories', ja: 'ごみの 物語[ものがたり]' }, facts: RULES, who: NAMES, voices: { モバイルバッテリー: 'P' }, words: PSA_WORDS, stamps: { art: litterArt, shapes: litterShapes } },
+  { id: 'litter', notices: [...NOTICES, ...MORE], stories: [...LITTER, ...WALKS], heading: { en: 'Trash stories', ja: 'ごみの 物語[ものがたり]' }, facts: RULES, who: { ...NAMES, ...MORE_WHO, ...WALK_WHO }, voices: { モバイルバッテリー: 'P', ...MORE_VOICES, ...WALK_VOICES }, words: PSA_WORDS, stamps: { art: litterArt, shapes: litterShapes } },
 ];
 // Names and facts belong to everyone, so the same one may only mean one thing. test/litter.test.js checks that.
 const all = key => Object.assign({}, ...SETS.map(s => s[key]));
