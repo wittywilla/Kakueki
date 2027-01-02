@@ -62,6 +62,8 @@ Haru's grandmother has an old stamp book. It has room for the stamps of twelve s
 
 ## N4: The Next Platform Over (となりのホーム)
 
+**Watch:** in order. No other series comes first.
+
 **The question:** Will Mimi and Mei ever stand on the same platform, and will they still be friends when they can hear each other?
 
 Every morning they wait on opposite platforms for trains going opposite ways. They have four minutes. Mimi's long ears hear everything; Mei hears nothing of Mimi's small voice. So Mimi writes signs.
