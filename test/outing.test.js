@@ -61,3 +61,13 @@ test('every word at the karaoke place and the drugstore can be tapped', async ()
   const missing = new Map(); for (const [src, at] of seen) for (const t of parseTokens(src)) if (!t.punct && hasJapanese(t.surface) && !known.has(t.surface) && !known.has(t.lemma) && !t.gloss && !wordHelp(t.surface)) missing.set(t.surface, at + ': ' + plain(src));
   if (process.env.MISSING) (await import('node:fs')).writeFileSync(process.env.MISSING, [...missing].map(x => x.join('\t')).join('\n')); assert.equal(missing.size, 0, `${missing.size} words have no meaning: ${[...missing.keys()].slice(0, 60).join(' ')}`);
 });
+test('the cautions that matter most are on the medicine they belong to, in Japanese too', () => {
+  const care = id => JSON.stringify(TROUBLES.find(x => x.id === id).care);
+  for (const id of ['cold', 'throat', 'allergy', 'loose', 'motion']) assert.match(care(id), /運転\[うんてん\]しません/, id);
+  assert.match(care('throat'), /十二歳.*ジヒドロコデイン/); assert.match(care('loose'), /十五歳.*ロペラミド/); assert.match(care('motion'), /緑内障/);
+  for (const x of TROUBLES) assert.equal(/doctor|hospital|clinic|orthopedics/i.test(x.doctor[1]), /医者|病院|皮膚科|眼科|整形外科/.test(x.doctor[0]), `${x.id}: only one language says to see a doctor`);
+});
+test('in Japanese only, what you are told never hands you the answer', () => {
+  const bare = s => plain(s).replace(/[\s。、！？]/g, '');
+  for (const [id, by] of Object.entries(STORIES)) for (const [lv, steps] of Object.entries(by)) for (const [what, prompt, opts] of steps) if (what === 'ask') for (const o of opts) if (o.tone === 'good') assert.notEqual(bare(prompt[0]), bare(o.ja), `${id} ${lv}: ${o.ja}`);
+});
