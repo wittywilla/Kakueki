@@ -194,7 +194,7 @@ satsuki 290 laugh
 * wait 1
 [xn5bdoorhands mid] Yui holds out the letter. Satsuki shakes her head.
 * noise birds
-yui 92 happy hold,down g=256 hold=xn5bletter,l,80
+yui 92 happy down,hold g=256 hold=xn5bletter,r,80
 satsuki 246 plain
 ゆい> じゃあ 、 これ は 、 さつき さん の 手紙[てがみ] です ね ！ | {じゃあ So} {これ this} must be your {手紙 letter}!
 satsuki puzzled

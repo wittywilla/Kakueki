@@ -1,11 +1,13 @@
 // Props and places for five easy N5 series: Ten Little Umbrellas, My Left, Your Right, The Color Shop, My Family Is Big and Sunday Is Closed.
 // Same form as anime-sets.js. Everything that stands on the floor has the floor at y = 0. All original.
 import { K, W, p, o, b } from './manga-props.js';
-import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
+import * as sets from './anime-sets.js';
+const { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES, SET_HOLDS = {} } = sets; // SET_HOLDS is newer than the rest
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K) => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif">${s}</text>`;
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
-const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
+// Sizes here are the whole width and height, then where the middle is. SET_DIMS wants half of each.
+const add = (name, art, [w, h, cx = 0, cy = 0], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w / 2, h / 2, cx, cy]; if (grip) SET_GRIPS[name] = grip; };
 const all = f => flat(-60, -260, 460, 520, f), near = f => `<g transform="translate(-59.500 -6) scale(1.350)">${f}</g>`, floor = (f, line = 152) => flat(-60, line, 460, 110, f) + L(`M-60 ${line}H400`, 2.4);
 const INK = '#2A2433', RED = '#D8434E', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2';
 
@@ -16,9 +18,9 @@ const shut = (c, k = 1, thread) => `<g transform="scale(${k})">` + L('M0 0v-8', 
 // Open. The long shaft keeps the canopy above whoever's holding it.
 const DOME = 'M-48 0q4-42 48-42t48 42q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0q-8-9-16 0z';
 const open = (c, thread) => L('M0-6v98q0 9 7 9t7-7', 4) + p(DOME, CLOTH[c], 2.8) + (c === 'stripe' ? L('M-41-16q41-22 82 0M-31-28q31-16 62 0', 4, '#4F8FD0') : '') + L('M-16-1q3-30 16-40q13 10 16 40', 1.2, '#00000040') + L('M0-42v-7', 3.6) + (thread ? L('M-3 80h6M-3 83h6', 2.2, RED) + L('M3 82q6 3 4 10', 1.8, RED) : '');
-for (const c of Object.keys(CLOTH)) { add('xn5bshut' + c, `<g transform="translate(0 42)">${shut(c)}</g>`, [16, 44], [5, -42, 74, 0]); add('xn5bopen' + c, open(c), [50, 74], [0, 84, 82, -20]); }
-add('xn5bshutsmall', `<g transform="translate(0 24)">${shut('yellow', .56)}</g>`, [10, 25], [3, -23, 100, 0]); add('xn5bopensmall', `<g transform="scale(.5)">${open('yellow')}</g>`, [25, 37], [0, 42, 100, -14]);
-add('xn5bshutthread', `<g transform="translate(0 42)">${shut('white', 1, 1)}</g>`, [16, 44], [5, -42, 74, 0]); add('xn5bopenthread', open('white', 1), [50, 74], [0, 84, 82, -20]);
+for (const c of Object.keys(CLOTH)) { add('xn5bshut' + c, `<g transform="translate(0 42)">${shut(c)}</g>`, [22, 86, 3, 0], [5, -42, 74, 0]); add('xn5bopen' + c, open(c), [98, 152, 0, 26], [0, 84, 82, -20]); }
+add('xn5bshutsmall', `<g transform="translate(0 24)">${shut('yellow', .56)}</g>`, [14, 50, 2, 0], [3, -23, 100, 0]); add('xn5bopensmall', `<g transform="scale(.5)">${open('yellow')}</g>`, [50, 76, 0, 13], [0, 42, 100, -14]);
+add('xn5bshutthread', `<g transform="translate(0 42)">${shut('white', 1, 1)}</g>`, [22, 86, 3, 0], [5, -42, 74, 0]); add('xn5bopenthread', open('white', 1), [98, 152, 0, 26], [0, 84, 82, -20]);
 // The stand at the station, with a board that always says how many are left.
 const ROW = ['small', 'blue', 'black', 'black', 'green', 'pink', 'clear', 'stripe', 'purple', 'red'];
 const stand = (list, board, ja) => L('M-70-44h140M-70-8h140', 7) + L('M-70-44h140M-70-8h140', 3.4, '#8FA7B5') + list.map((c, i) => `<g transform="translate(${-63 + i * 14} -5) rotate(${[-3, 2, -2, 3, -1, 2, -3, 1, -2, 3][i % 10]})">${c === 'small' ? shut('yellow', .62) : c === 'thread' ? shut('white', 1, 1) : shut(c)}</g>`).join('') + L('M-71-44V0M71-44V0', 7) + L('M-71-44V-2M71-44V-2', 3.4, '#8FA7B5') + b(-71, -30, 142, 11, '#A9BFCC', 2, 2.2) + b(-34, -37, 68, 24, CREAM, 3, 2.2) + say(0, board.length > 2 ? -20.5 : -20, board.length > 2 ? 13 : 15, `${ja || 'かさ'} ${board}`, INK);
@@ -26,7 +28,7 @@ for (const [n, list] of Object.entries({ 10: ROW, 9: ROW.slice(1), 8: ROW.slice(
 add('xn5bstand0', stand([], '0本'), [76, 50]);
 // The last day: ten again, each with a red thread, and a board that says "please take one".
 add('xn5bstandgive', stand(ROW.map(c => (c === 'small' ? 'yellow' : c)), '', 'どうぞ') + ROW.map((c, i) => `<g transform="translate(${-63 + i * 14} -5)">${L('M-4-69h8M-4-72h8', 2, RED)}</g>`).join(''), [76, 92]);
-add('xn5bthread', o(0, 0, 9, 11, RED, 2.2) + L('M-8-5q8 4 16 0M-9 0q9 4 18 0M-8 5q8 4 16 0', 1.2, '#8E2530') + L('M7 7q12 4 8 14', 2, RED) + b(-7, -14, 14, 4, WOOD, 1, 1.6) + b(-7, 10, 14, 4, WOOD, 1, 1.6), [14, 16], [0, 8, 90, 0]);
+add('xn5bthread', o(0, 0, 9, 11, RED, 2.2) + L('M-8-5q8 4 16 0M-9 0q9 4 18 0M-8 5q8 4 16 0', 1.2, '#8E2530') + L('M7 7q12 4 8 14', 2, RED) + b(-7, -14, 14, 4, WOOD, 1, 1.6) + b(-7, 10, 14, 4, WOOD, 1, 1.6), [26, 36, 4, 4], [0, 8, 90, 0]);
 // A handle close up, with a name on it in a child's writing.
 add('xn5bname', L('M-70 0h96q30 0 30 26t-26 26', 30) + L('M-70 0h96q30 0 30 26t-26 26', 25, '#C98A50') + b(-58, -11, 74, 22, W, 4, 2) + say(-21, 7, 18, 'のぞみ', INK), [88, 62]);
 add('xn5bhandle', L('M-70 0h96q30 0 30 26t-26 26', 30) + L('M-70 0h96q30 0 30 26t-26 26', 25, '#C98A50') + many(3, i => L(`M${-34 + i * 7}-14v28`, 4.4, RED)) + L('M-17 12q10 10 4 30M-17 12q16 6 18 24', 3.4, RED), [88, 62]);
@@ -37,10 +39,10 @@ const at = (r, deg) => `${(r * Math.cos(deg * Math.PI / 180)).toFixed(1)} ${(r *
 add('xn5binsidesun', inside(`<g transform="translate(0 -4)">` + many(10, i => `<g transform="rotate(${i * 36})">${L('M0-36v-14', 6, '#FFC93D')}</g>`) + o(0, 0, 28, 27, '#FFD75E', 0) + o(-9, -4, 3, 4, INK, 0) + o(10, -4, 3, 4, INK, 0) + L('M-10 8q10 9 21-1', 3.4, INK) + '</g>'), [94, 94]);
 add('xn5binsidecat', inside(`<g transform="translate(0 4)">` + p('M-26-16l-3-24l19 12h20l19-12l-3 24q8 30-26 32q-34-2-26-32z', '#F9F3E4', 3, '#F9F3E4') + o(-10, -6, 3, 4, INK, 0) + o(10, -6, 3, 4, INK, 0) + L('M-5 4q5 4 10 0M-30 0l-14-3M-30 6l-14 3M30 0l14-3M30 6l14 3', 3, '#F59AB5') + '</g>'), [94, 94]);
 add('xn5bglasses', o(-22, 0, 17, 16, '#F2FAFD', 4) + o(22, 0, 17, 16, '#F2FAFD', 4) + L('M-5-2q5-5 10 0M-39-3l-9-7M39-3l9-7', 3.6) + L('M-30-7l7 9M14-7l7 9', 2, '#BFDCE8'), [50, 18]);
-add('xn5bflask', b(-9, -40, 18, 40, '#4FA59C', 4, 2.4) + b(-9, -26, 18, 7, '#FFF6E2', 0, 1.4) + b(-7, -50, 14, 11, '#D5DCE3', 3, 2.2), [12, 52], [0, -22, 90, 0]);
+add('xn5bflask', b(-9, -40, 18, 40, '#4FA59C', 4, 2.4) + b(-9, -26, 18, 7, '#FFF6E2', 0, 1.4) + b(-7, -50, 14, 11, '#D5DCE3', 3, 2.2), [20, 52, 0, -25], [0, -22, 90, 0]);
 add('xn5bpaws', many(6, i => `<g transform="translate(${-75 + i * 30} ${i % 2 ? 5 : -5}) scale(.5 .3)" fill="#7FB4D4"><ellipse cx="0" cy="6" rx="12" ry="9"/><ellipse cx="-13" cy="-6" rx="4" ry="6"/><ellipse cx="-5" cy="-12" rx="4" ry="6"/><ellipse cx="5" cy="-12" rx="4" ry="6"/><ellipse cx="13" cy="-6" rx="4" ry="6"/></g>`), [90, 12]);
 const pot = p('M-15-22h30l-4 22h-22z', '#D9805A', 2.4) + b(-18, -27, 36, 7, '#E89A74', 2, 2.2), bloom = (x, y, c) => many(6, i => `<g transform="translate(${x} ${y}) rotate(${i * 60})">${o(0, -6, 3.600, 5.400, c, 1.6)}</g>`) + o(x, y, 3.600, 3.600, '#F4B53D', 1.6);
-add('xn5bflower', L('M0-27Q3-40 0-54', 3.4) + L('M0-27Q3-40 0-54', 1.6, '#58AE6E') + p('M1-38q10-8 14 0q-8 6-14 0z', '#7CC47F', 1.8) + pot + bloom(0, -58, '#FF9DB4'), [20, 70], [0, -10, 90, 0]);
+add('xn5bflower', L('M0-27Q3-40 0-54', 3.4) + L('M0-27Q3-40 0-54', 1.6, '#58AE6E') + p('M1-38q10-8 14 0q-8 6-14 0z', '#7CC47F', 1.8) + pot + bloom(0, -58, '#FF9DB4'), [38, 70, 0, -35], [0, -10, 90, 0]);
 
 add('xn5bwetflower', L('M0-27Q2-44 12-46', 3.4) + L('M0-27Q2-44 12-46', 1.6, '#58AE6E') + p('M1-36q9 0 12 8q-9 2-12-8z', '#7CC47F', 1.8) + pot + bloom(17, -41, '#F2A9B8'), [26, 60]);
 
@@ -76,11 +78,11 @@ for (const [n, f] of Object.entries(SHOPS)) SET_PLACES['xn5bat' + n] = wide => w
 const face = (x, y, k) => `<g transform="translate(${x} ${y}) scale(${k})">${L('M-5-8C-7-18-9-22-10-27M5-8C7-18 9-22 11-26', 3, '#8DBB5E')}${o(-10, -30, 5, 5, W, 1.8)}${o(11, -29, 5, 5, W, 1.8)}${o(-9, -31, 1.8, 2, K, 0)}${o(12, -30, 1.8, 2, K, 0)}${o(0, 0, 11, 11, '#BFE08A', 2)}${L('M-4 3q4 4 8 0', 1.8)}</g>`;
 add('xn5bdrawing', b(-46, -60, 92, 120, '#FFFDF6', 1, 2.4) + face(0, 14, 1.9) + L('M-36 48h30', 1.4, '#B9B2A6'), [92, 120], [0, 54, 50, 0]);
 add('xn5bpad', b(-15, -20, 30, 40, CREAM, 2, 2) + b(-15, -22, 30, 6, '#6E5C7C', 1, 1.8), [30, 42], [0, 14, 90, 0]);
-add('xn5bchair', b(-17, -58, 34, 26, RED, 7, 2.6) + b(-21, -30, 42, 11, RED, 5, 2.6) + b(-26, -38, 7, 14, '#8D96A0', 3, 2) + b(19, -38, 7, 14, '#8D96A0', 3, 2) + b(-4, -20, 8, 14, '#B9C2CA', 0, 2.2) + o(0, -4, 17, 4, '#B9C2CA', 2.2), [52, 62], [0, -4, 50, 0]);
+add('xn5bchair', b(-17, -58, 34, 26, RED, 7, 2.6) + b(-21, -30, 42, 11, RED, 5, 2.6) + b(-26, -38, 7, 14, '#8D96A0', 3, 2) + b(19, -38, 7, 14, '#8D96A0', 3, 2) + b(-4, -20, 8, 14, '#B9C2CA', 0, 2.2) + o(0, -4, 17, 4, '#B9C2CA', 2.2), [54, 60, 0, -29], [0, -4, 50, 0]);
 add('xn5bplate', o(0, 0, 46, 20, '#F4F8FA', 2.6) + o(0, -1, 32, 12, '#DCEBF2', 1.6) + p('M-18-1q12-11 26 0l8-6v12l-8-6q-14 11-26 0z', '#4E86B5', 1.8) + o(-9, -3, 1.3, 1.3, K, 0), [92, 40], [0, 16, 60, 0]);
-add('xn5brod', L('M-8 8L66-64', 3.4, '#8A5A33') + L('M66-64C70-46 69-34 70-14', 1.2), [88, 110], [0, 0, 60, 0]);
-add('xn5bscissors', L('M-3 2L7-24M3 2L-7-24', 3, '#8D96A0') + o(-7, 8, 6, 6, 'none', 2.8) + o(7, 8, 6, 6, 'none', 2.8), [26, 40], [0, 8, 80, 0]);
-add('xn5bclock', o(0, -20, 20, 20, CREAM, 3) + many(12, i => { const a = i * Math.PI / 6; return L(`M${(Math.sin(a) * 15).toFixed(1)} ${(-20 - Math.cos(a) * 15).toFixed(1)}l${(Math.sin(a) * 2).toFixed(1)} ${(-Math.cos(a) * 2).toFixed(1)}`, 1.4); }) + L('M0-20V-31M0-20h8', 2.4) + o(0, -20, 1.8, 1.8, RED, 0), [42, 42], [0, -2, 80, 0]);
+add('xn5brod', L('M-8 8L66-64', 3.4, '#8A5A33') + L('M66-64C70-46 69-34 70-14', 1.2), [80, 74, 31, -28], [0, 0, 60, 0]);
+add('xn5bscissors', L('M-3 2L7-24M3 2L-7-24', 3, '#8D96A0') + o(-7, 8, 6, 6, 'none', 2.8) + o(7, 8, 6, 6, 'none', 2.8), [28, 40, 0, -5], [0, 8, 80, 0]);
+add('xn5bclock', o(0, -20, 20, 20, CREAM, 3) + many(12, i => { const a = i * Math.PI / 6; return L(`M${(Math.sin(a) * 15).toFixed(1)} ${(-20 - Math.cos(a) * 15).toFixed(1)}l${(Math.sin(a) * 2).toFixed(1)} ${(-Math.cos(a) * 2).toFixed(1)}`, 1.4); }) + L('M0-20V-31M0-20h8', 2.4) + o(0, -20, 1.8, 1.8, RED, 0), [42, 42, 0, -20], [0, -2, 80, 0]);
 add('xn5bhair', p('M-5 0Q-9-12 4-22', 'none', 2.6, INK), [16, 24]);
 add('xn5blonghair', p('M0 0C-8-16 8-30-2-46C-6-54 4-60 10-56', 'none', 3.6, INK), [24, 60]);
 add('xn5blineend', L('M-4-60C4-40-6-20 2 8C6 22-4 30-2 38', 1.6), [20, 100]);
@@ -109,7 +111,7 @@ add('xn5btree', b(-9, -44, 18, 44, '#9A6B42', 2, 2.6) + p('M-38-52Q-50-84-22-96Q
 add('xn5bbigtree', b(-16, -66, 32, 66, '#9A6B42', 2, 2.8) + p('M-52-60Q-72-104-36-122Q-24-156 14-146Q56-148 56-110Q74-76 42-58Q0-44-52-60z', '#7DB46C', 2.8) + L('M-20-98q10 8 18 0M14-78q10 8 18 0', 2), [140, 150]);
 for (const [n, c] of [['', RED], ['green', '#4F9A5B'], ['yellow', '#F0BE3C']]) {
   add('xn5bpaint' + n, p('M-15-26H15L12 0H-12z', '#B9C2CA', 2.4) + o(0, -26, 15, 5, c, 2.2) + p('M-10-24q2 12 5 12q2 0 1-10', c, 1.6) + L('M-15-26Q0-46 15-26', 1.6), [32, 42]);
-  add('xn5bbrush' + n, b(-3, -4, 6, 26, '#DDAA70', 3, 2) + b(-8, -14, 16, 11, '#B9C2CA', 1, 2) + p('M-8-14V-26Q0-32 8-26V-14z', c, 2), [20, 54], [0, 14, 80, 0]);
+  add('xn5bbrush' + n, b(-3, -4, 6, 26, '#DDAA70', 3, 2) + b(-8, -14, 16, 11, '#B9C2CA', 1, 2) + p('M-8-14V-26Q0-32 8-26V-14z', c, 2), [18, 52, 0, -4], [0, 14, 80, 0]);
 }
 add('xn5bdrawnletter', b(-44, -32, 88, 64, '#FFFDF6', 2, 2.4) + o(-14, -4, 12, 12, '#8A5A3A', 2) + p('M-26-6q12 26 24 0q2 22-12 22q-14 0-12-22z', W, 1.8) + o(-18, -6, 1.5, 1.5, K, 0) + o(-10, -6, 1.5, 1.5, K, 0) + p('M20 4q-12-10-5-15q5-2 5 4q0-6 5-4q7 5-5 15z', RED, 1.6) + L('M6 16h26M6 22h18', 1.6, '#7B7480'), [88, 64]);
 const map = b(-50, -36, 100, 72, '#FFFDF6', 2, 2.4) + L('M-36 26V-10H22V-22', 3.4, '#E08A3C') + p('M16-20l6-10l6 10z', '#E08A3C', 1) + b(-43, 20, 14, 12, '#9CC9E8', 1, 1.6) + many(3, i => b(-22 + i * 18, -4, 11, 10, '#F7E8CC', 0, 1.4) + p(`M${-24 + i * 18}-4l7.500-6l7.500 6z`, '#5A8FB8', 1.4)) + p('M33-30l2 5h5l-4 3l2 5l-5-3l-5 3l2-5l-4-3h5z', '#F0BE3C', 1.2);
@@ -124,7 +126,7 @@ SET_PLACES.xn5bcrossing = wide => { const s = lawn + house(20, PLAIN, .8) + flat
 // Every color is in a jar on the wall. The one place on the shelf with no jar is where gray used to be.
 const DYE = { red: '#D8434E', orange: '#F08A3C', yellow: '#F4C93E', green: '#5AA766', blue: '#3F7FC4', sky: '#8CCBEA', purple: '#9068BE', pink: '#F49AB4', brown: '#9A6A48', white: '#FFFFFF', black: '#3A3648', gray: '#9FA3B2' };
 const jar = (c, k = 1) => `<g transform="scale(${k})">` + p('M-15-34Q-20-30-20-22V-5Q-20 0-14 0H14Q20 0 20-5V-22Q20-30 15-34z', '#F3FAFC', 2.4) + (c ? p('M-17-22Q-8-26 0-22T17-22V-6Q17-3 13-3H-13Q-17-3-17-6z', DYE[c], 1.2) : '') + b(-15, -42, 30, 9, DARKWOOD, 2, 2.2) + L('M-13-17v8', 2.4, '#FFFFFF') + '</g>';
-for (const c of [...Object.keys(DYE), '']) add('xn5bjar' + (c || 'empty'), jar(c), [42, 46], [0, -14, 56, 0]);
+for (const c of [...Object.keys(DYE), '']) add('xn5bjar' + (c || 'empty'), jar(c), [42, 44, 0, -21], [0, -14, 56, 0]);
 const shelf = (y, list) => b(-40, y, 420, 7, DARKWOOD, 0, 2) + list.map((c, i) => (c ? `<g transform="translate(${22 + i * 42} ${y})">${jar(c, .8)}</g>` : '')).join('');
 const shopWall = (gray, night) => all(night ? '#4A4468' : '#F3E3CC') + shelf(50, ['red', 'orange', 'yellow', 'green', 'sky', 'blue', 'purple', 'pink']) + shelf(100, ['brown', 'black', gray ? 'gray' : '', 'white', 'red', 'yellow', 'green', 'blue']);
 for (const [n, g] of [['', 0], ['full', 1]]) SET_PLACES['xn5bcolors' + n] = wide => wide ? shopWall(g) + floor('#C99A6B') : near(shopWall(g));
@@ -137,7 +139,7 @@ add('xn5bpersimmon', p('M-26-8Q-28-28 0-26T26-8Q26 12 0 12T-26-8z', DYE.orange, 
 add('xn5bpersimmontree', L('M0 0Q4-50-6-90M-2-46Q24-66 40-86M-3-64Q-28-76-44-96', 9) + L('M0 0Q4-50-6-90M-2-46Q24-66 40-86M-3-64Q-28-76-44-96', 5, '#8A6346') + [[-46, -86], [-22, -62], [-6, -92], [18, -58], [40, -78], [24, -92]].map(([x, y]) => o(x, y, 8.5, 8, DYE.orange, 1.8) + L(`M${x - 4} ${y - 7}h8`, 2.4, '#6C9A4E')).join(''), [110, 110]);
 add('xn5bwave', p('M-70 24V-4Q-54-34-28-30Q-12-26-14-12Q-20-20-28-14Q-34-4-20 4Q0 10 16-8Q34-26 52-20Q62-14 58-6Q50-12 44-6Q40 4 70 6V24z', DYE.blue, 2.8) + L('M-60 14h40M-8 16h34M38 16h22', 2, '#CDE9F7'), [142, 60]);
 const bulb = lit => (lit ? many(8, i => { const a = i * .785; return L(`M${34 * Math.cos(a)} ${-14 + 34 * Math.sin(a)}L${44 * Math.cos(a)} ${-14 + 44 * Math.sin(a)}`, 3, '#F4C93E'); }) : '') + p('M-10 8Q-10 0-18-6A24 24 0 1 1 18-6Q10 0 10 8z', lit ? '#FFE063' : '#E4E8EC', 2.6) + b(-10, 8, 20, 12, '#A9B1BA', 2, 2) + L('M-10 14h20', 1.4) + L('M-6-6l4-10l4 8l4-8', 1.6, lit ? '#C8891E' : '#8C8B92');
-add('xn5bbulboff', bulb(0), [52, 66], [0, 14, 56, 0]); add('xn5bbulbon', bulb(1), [92, 92], [0, 14, 56, 0]);
+add('xn5bbulboff', bulb(0), [38, 38, 0, 2], [0, 14, 56, 0]); add('xn5bbulbon', bulb(1), [90, 90, 0, -14], [0, 14, 56, 0]);
 // A lamp post at the corner of the alley, dark and lit.
 for (const on of [0, 1]) add('xn5bpost' + (on ? 'on' : 'off'), (on ? `<g opacity=".3">${o(0, -118, 46, 40, '#FFE063', 0)}</g>` : '') + b(-3, -104, 6, 104, '#4C5563', 1, 2.2) + b(-10, -6, 20, 6, '#4C5563', 1, 2.2) + p('M-13-106L-17-130H17L13-106z', on ? '#FFE063' : '#8790A0', 2.4) + p('M-20-130L0-142L20-130z', '#4C5563', 2.4), [96, 160]);
 add('xn5bfootprints', many(6, i => `<g transform="translate(${-60 + i * 24} ${i % 2 ? 6 : -4})">${o(0, 0, 5, 4, '#B9CBDA', 0)}${o(6, -4, 2, 2, '#B9CBDA', 0)}${o(7, 0, 2, 2, '#B9CBDA', 0)}${o(6, 4, 2, 2, '#B9CBDA', 0)}</g>`), [140, 30]);
@@ -164,8 +166,8 @@ const nigiri = (x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})"
 add('xn5blongtable', b(-150, -6, 300, 10, '#C58F5E', 3, 2.6) + L('M-138 4v16M138 4v16', 5), [300, 30]);
 for (const n of [10, 9, 3, 1]) add('xn5bnigiri' + n, p(`M${-n * 12 - 10} 8H${n * 12 + 10}L${n * 12} 15H${-n * 12}z`, '#7FA9C8', 2.2) + many(n, i => nigiri(-(n - 1) * 12 + i * 24, 0)), [n * 24 + 24, 32]);
 add('xn5bnoplate', p('M-130 8H130L120 15H-120z', '#7FA9C8', 2.2) + o(-20, 5, 2, 1.6, '#FFFEFA', 1) + o(34, 5, 2, 1.6, '#FFFEFA', 1), [264, 26]);
-add('xn5bleaf', p('M0 16Q-20 4-14-12Q-8-22 0-26Q8-22 14-12Q20 4 0 16z', '#7DB46C', 2.2) + L('M0 22V-18M0 4l-8-7M0 4l8-7M0-6l-6-6M0-6l6-6', 1.5, '#3F7A43'), [34, 50], [0, 18, 60, 0]);
-add('xn5broll', o(0, 0, 18, 16, '#FFFEFA', 2.2) + o(0, 0, 6, 5, '#E3BE8C', 1.8) + p('M17 2V26H33V-6Q26-16 12-11', '#FFFEFA', 2) + L('M21 14h8', 1.2, '#C9C8CC'), [54, 44], [0, 8, 56, 0]);
+add('xn5bleaf', p('M0 16Q-20 4-14-12Q-8-22 0-26Q8-22 14-12Q20 4 0 16z', '#7DB46C', 2.2) + L('M0 22V-18M0 4l-8-7M0 4l8-7M0-6l-6-6M0-6l6-6', 1.5, '#3F7A43'), [32, 50, 0, -2], [0, 18, 60, 0]);
+add('xn5broll', o(0, 0, 18, 16, '#FFFEFA', 2.2) + o(0, 0, 6, 5, '#E3BE8C', 1.8) + p('M17 2V26H33V-6Q26-16 12-11', '#FFFEFA', 2) + L('M21 14h8', 1.2, '#C9C8CC'), [52, 44, 8, 5], [0, 8, 56, 0]);
 add('xn5btimer', b(-20, -14, 40, 28, '#4A4658', 3, 2.4) + o(0, 0, 10, 10, '#9CC9E8', 2.2) + o(0, 0, 4, 4, '#2A2433', 0) + b(-14, -19, 12, 6, '#8C8B92', 1, 1.8) + o(14, -8, 2.2, 2.2, RED, 0) + L('M0 14V62M0 20L-18 62M0 20L18 62', 3), [44, 84]);
 
 const towel = (x, y, c) => b(x - 16, y - 9, 32, 9, c, 3, 2) + L(`M${x - 9} ${y - 9}v9`, 1.4, '#FFFFFF');
@@ -181,10 +183,10 @@ add('xn5bfuton', b(-84, -12, 168, 24, '#FFFEFA', 6, 2.6) + b(-82, -24, 46, 16, '
 
 // ---------- The last episodes of Ten Little Umbrellas and Sunday Is Closed ----------
 // A red umbrella the wind has turned inside out.
-add('xn5bbrokenred', L('M0-4v96q0 9 7 9t7-7', 4) + p('M-44-40Q-30-6 0-4Q30-6 44-40Q30-26 22-34Q12-20 0-30Q-12-20-22-34Q-30-26-44-40z', RED, 2.8) + L('M0-4L-44-40M0-4L44-40M0-4L-22-34M0-4L22-34', 2, '#8C8B92'), [50, 74], [0, 84, 82, 0]);
+add('xn5bbrokenred', L('M0-4v96q0 9 7 9t7-7', 4) + p('M-44-40Q-30-6 0-4Q30-6 44-40Q30-26 22-34Q12-20 0-30Q-12-20-22-34Q-30-26-44-40z', RED, 2.8) + L('M0-4L-44-40M0-4L44-40M0-4L-22-34M0-4L22-34', 2, '#8C8B92'), [90, 142, 0, 30], [0, 84, 82, 0]);
 // A wooden tub of warm water for tired feet.
 add('xn5btub', p('M-34-20H34L29 6H-29z', '#D9A066', 2.6) + L('M-32-11H32M-30-1H30', 2, '#8A5F45') + `<ellipse cx="0" cy="-20" rx="34" ry="6" fill="#9CD3EA" stroke="${K}" stroke-width="2.400"/>`, [72, 34]);
-add('xn5bbucket', p('M-13-18H13L10 6H-10z', '#FFD045', 2.4) + `<ellipse cx="0" cy="-18" rx="13" ry="3.500" fill="#9CD3EA" stroke="${K}" stroke-width="2"/>` + L('M-13-18Q0-36 13-18', 2), [30, 34], [0, -26, 90, 0]);
+add('xn5bbucket', p('M-13-18H13L10 6H-10z', '#FFD045', 2.4) + `<ellipse cx="0" cy="-18" rx="13" ry="3.500" fill="#9CD3EA" stroke="${K}" stroke-width="2"/>` + L('M-13-18Q0-36 13-18', 2), [28, 36, 0, -10], [0, -26, 90, 0]);
 // The little door in Maimai's shell, shut and open.
 const shellDoor = op => p('M-15 20V-4Q-15-20 0-20T15-4V20z', op ? '#FFE9A0' : '#B98050', 2.6) + (op ? p('M-15 20V-4Q-15-20 0-20L-20-15Q-29-12-29 0V26z', '#B98050', 2.4) + o(-25, 6, 1.800, 1.800, K, 0) : o(9, 4, 2, 2, K, 0) + b(-8, -12, 16, 13, '#FFF6E2', 1, 1.6) + L('M-5-8H5M-5-4H5', 1.6, RED));
 add('xn5bshelldoor', shellDoor(0), [34, 44]); add('xn5bshelldooropen', shellDoor(1), [50, 50]);
@@ -198,9 +200,9 @@ add('xn5bletters', [[-16, 6, -14], [14, 5, 10], [-12, -6, 6], [16, -7, -8], [0, 
 add('xn5bmailbox', L('M0 0v-34', 9, '#8C8B92') + b(-20, -84, 40, 52, '#D8434E', 5, 2.6) + b(-13, -74, 26, 6, '#4A2230', 2, 1.6) + b(-12, -58, 24, 16, '#FFFEFA', 1, 1.6) + L('M-8-53H8M-8-48H4', 1.6), [44, 86]);
 
 // ---------- The last episodes of My Left, Your Right, The Color Shop and My Family Is Big ----------
-add('xn5bpole', L('M0 70V-60', 7) + L('M0 70V-60', 3.6, '#DDAA70') + p('M2-60Q16-68 28-58T52-58V-32Q38-24 28-32T2-32z', '#FFD045', 2.6), [56, 136]);
+add('xn5bpole', L('M0 70V-60', 7) + L('M0 70V-60', 3.6, '#DDAA70') + p('M2-60Q16-68 28-58T52-58V-32Q38-24 28-32T2-32z', '#FFD045', 2.6), [54, 136, 26, 4]);
 const straw = p('M-46 8Q-44-4-22-6Q-22-30 0-30T22-6Q44-4 46 8Q0 22-46 8z', '#F6E3B4', 2.6) + p('M-22-6Q0 4 22-6V-13Q0-3-22-13z', '#3A3648', 2);
-add('xn5bstrawhat', straw, [94, 50]);
+add('xn5bstrawhat', straw, [94, 48, 0, -7]);
 // The inside of the hat, with a name in it in the same hand as the letter.
 add('xn5bhatinside', o(0, 0, 66, 50, '#F6E3B4', 3) + o(0, 0, 40, 30, '#DDB867', 2.4) + b(-24, -12, 48, 24, '#FFFEFA', 2, 1.8) + say(0, 7, 19, 'もも', INK), [134, 102]);
 // From Momo's window: two houses across the street, and the one on the right has a green umbrella stand outside. Everything inside is dark against the light.
@@ -216,3 +218,8 @@ add('xn5bcloudpic', b(-40, -30, 80, 60, '#FFFEFA', 2, 2.4) + p('M-24 2q-4-12 8-1
 add('xn5bbeardtip', p('M-4-4Q0 9 4-4z', '#9FA3B2', 1.4), [10, 14]);
 // The post where the family marks how tall everybody is.
 add('xn5bheights', b(-38, -94, 76, 188, '#D9A870', 1, 3) + L('M-26-94V94M22-94V94', 1.2, '#BD8750') + [['いちこ', -70], ['じろう', -48], ['みつ', -12], ['よつば', 8], ['ごま', 44], ['ポン', 70]].map(([t, y], i) => L(`M-38 ${y}h22`, 3, i === 5 ? RED : K) + say(8, y + 5, 15, t, i === 5 ? RED : INK)).join(''), [80, 192]);
+
+// How a hand takes hold of these: open umbrellas by the handle, and food and jars the right way up.
+for (const n of Object.keys(SET_PROPS).filter(n => /^xn5bopen/.test(n))) SET_HOLDS[n] = 'umbrella';
+SET_HOLDS.xn5bbrokenred = 'umbrella'; SET_HOLDS.xn5brod = 'long';
+for (const n of ['xn5bnigiri1', 'xn5bjarwhite', 'xn5bstrawhat']) SET_HOLDS[n] = 'level';

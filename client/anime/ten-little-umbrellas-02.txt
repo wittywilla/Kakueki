@@ -86,7 +86,7 @@ nozomi sweat
 + xn5bstand9 280 176 74 back
 gran 48 happy pose=sit hold=tea,both,60
 nozomi 118 happy pose=sit hold=tea,both,60 hat=rail
-mike 186 love g=172 k=.9 hold=tea,both,60
+mike 186 love g=172 k=.9 hold=tea,both,42
 * wait 1.6
 のぞみ> おいしい です 。 | It's {おいしい good}.
 ミケ> おいしい です 。 | It's {おいしい good}.
@@ -110,7 +110,7 @@ nozomi puzzled
 のぞみ> うめ … 。 | {うめ Ume}... | off
 [xn5bcornerwet mid] Nozomi looks at Mike. Mike drinks tea.
 nozomi 92 shock hat=rail
-mike 246 smug hold=tea,both,60
+mike 246 smug hold=tea,both,42
 * noise rain
 のぞみ> ミケ さん ！ これ 、 うめ さん の 傘[かさ] です ！ | {ミケ Mike}! {これ This} is {うめ Ume}'s {傘 umbrella}!
 ミケ> はい 。 | {はい Yes}.
