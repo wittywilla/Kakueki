@@ -131,6 +131,10 @@ export const KIT = {
   // Music
   koto: sheet(2.5, s => s.each([294, 311, 392, 440, 466, 440, 392], (f, i) => s.string(i * .2, f, 1.25, { peak: .42, keep: .997 }))),
   shamisen: sheet(1.5, s => s.each([294, 392, 440, 392, 294], (f, i) => s.string(i * .2, f, .6, { peak: .5, dull: .35, keep: .988 }).air(i * .2, .03, 1300, { peak: .2, attack: .002 }))),
+  // A lullaby on a shamisen, for the N3 series: the old tune, the new one and how it ends.
+  lullaby: sheet(5, s => s.each([294, 392, 494, 440, 392, 330, 294, 392, 440, 494], (f, i) => s.string(i * .42, f, 1.2, { peak: .45, dull: .5, keep: .996 }))),
+  'lullaby-new': sheet(3.4, s => s.each([523, 494, 440, 587, 784], (f, i) => s.string(i * .46, f, 1.4, { peak: .45, dull: .5, keep: .996 }))),
+  'lullaby-end': sheet(3.6, s => s.each([440, 392, 330, 294, 196], (f, i) => s.string(i * .5, f, 1.5, { peak: .45, dull: .5, keep: .996 }))),
   flute: sheet(2, s => s.each([[587, 0, .5], [659, .44, .3], [784, .7, .5], [659, 1.14, .75]], ([f, t, l]) => s.tone(t, f, l, { peak: .2, attack: .07, vib: .008, rate: 5, hold: .6, h2: .1 }).air(t, l, f * 1.5, { peak: .05, attack: .06, q: 3, hold: .6 }))),
   'music-box': sheet(2.5, s => s.each([784, 988, 880, 1175, 988, 1319, 1175], (f, i) => s.box(i * .22, f, 1.05, .19))),
   ding: sheet(1.3, s => s.box(0, 1175, 1.2, .26)),
