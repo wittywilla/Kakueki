@@ -26,7 +26,6 @@ export function endScreen({ a, good, ending, lead, note, seenOther, fresh, repla
     h('div.awnote', h('p', h('strong', ending)), h('p', lead, ' ', note)),
     h('h4', B('other')), h('ul.awmore',
       replay && act(seenOther ? 'both' : good ? 'seeoops' : 'seegood', seenOther ? 'both2' : good ? 'seeoops2' : 'seegood2', replay), ansB,
-      act('stamp', 'stamp2', null, { href: '#/library/stamps' }),
       fresh.length > 0 && act('add', 'add2', e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); swap(e, B('added', fresh.length)); }, { n: fresh.length }), unmark,
       h('li.awauto', h('label.switch', h('input', { type: 'checkbox', checked: auto(), onchange: e => auto(e.target.checked) }), h('span', h('strong', B('auto')), h('small', B('auto2')))))), status);
 }
