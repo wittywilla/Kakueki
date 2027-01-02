@@ -131,7 +131,7 @@ quest('v-manners', '礼', 'マナー の はなし', 'Fitting in, gently', 'Peop
 quest('v-weather', '天', '暑[あつ]い 日[ひ]、寒[さむ]い 日[ひ]', 'Whatever the weather', 'Sun, snow and a great many umbrellas.', {
   heat: part('N4', 'park', 'shiba', 'Too hot', 'It\'s 36 degrees, and you\'ve been walking since breakfast. Your head hurts.', 'Cooled down in time', ['sun', 'cup', 'tree'], ['木陰で一休み', 'A rest in the shade', 'think', 'You drank the whole bottle. Then you did the temples at six, when it was lovely.'],
     say('通りすがりの人', '大丈夫[だいじょうぶ] です か。 顔[かお] が 赤[あか]い です よ。', 'Are you OK? Your face is red.'),
-    gap('Be honest.', '少[すこ]し ＿＿ が 悪[わる]い です。', ['気分[きぶん]', '天気[てんき]', '電気[でんき]'], 'I feel a bit unwell.|気分が悪い is feeling ill. 気持ち悪い is closer to "disgusting", or about to be sick.'),
+    gap('Be honest.', '少[すこ]し ＿＿ が 悪[わる]い です。', ['気分[きぶん]', '天気[てんき]', '電気[でんき]'], 'I don\'t feel very well.|気分が悪い is feeling ill. 気持ち悪い is closer to "disgusting", or about to be sick.'),
     order('What do you do?', [['日陰[ひかげ] に 行[い]く', 'Get into the shade'], ['座[すわ]って=座る 首[くび] を 冷[ひ]やす', 'Sit and cool your neck'], ['水[みず] を 少[すこ]し ずつ 飲[の]む', 'Sip some water']], 'If someone can\'t drink on their own or isn\'t fully awake, call 119 right away.'),
     ask('They offer you a cold drink.', yes('ありがとうございます。 助[たす]かります=助かる。', 'Thank you. That really helps.'), no('いいえ、元気[げんき] です！', 'No, I\'m fine!', 'Your red face says otherwise. Take the drink.'))),
   storm: part('N3', 'hotel', 'penguin', 'A typhoon is coming', 'Tomorrow was going to be a day trip. The sky has other ideas.', 'Changed plans for a typhoon', ['rain', 'moon', 'zzz'], ['一日中ごろごろ', 'A day of doing nothing', 'sleepy', 'Cards in the lobby, noodles from the shop, wind at the window.'],
