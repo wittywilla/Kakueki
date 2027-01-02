@@ -6,10 +6,10 @@ import { execFileSync, spawn } from 'node:child_process';
 import { createServer } from 'node:http';
 import { chmodSync, cpSync, existsSync, mkdirSync, readdirSync, readFileSync, symlinkSync, writeFileSync } from 'node:fs';
 import { dirname, join } from 'node:path';
-import { ask, exe, hex, key, pair, root, tmp } from './pair.mjs';
+import { apps, ask, exe, hex, key, kids, pair, root, tmp } from './pair.mjs';
 import { createApp } from '../../server/index.js'; import { packVoice, voiceKey } from '../../server/recordings.js'; import { spelled } from '../../server/beat.js'; import { findAll } from '../../server/engines.js'; import { CAST } from '../../client/cast.js';
 
-const home = join(dirname(exe), 'home' + (process.platform === 'win32' ? '.exe' : '')), kids = new Set(); after(() => { for (const k of kids) k.kill('SIGKILL'); });
+const home = join(dirname(exe), 'home' + (process.platform === 'win32' ? '.exe' : ''));
 const wait = ms => new Promise(r => setTimeout(r, ms)), until = async (fn, ms = 25000) => { for (const t = Date.now(); Date.now() - t < ms; await wait(40)) if (await fn()) return true; return false; };
 // A little engine. Its plan reads は and へ as particles unless they're in katakana, as the real one does too often.
 const beats = t => [...t.replace(/[ぁ-ゖ]/g, c => (c === 'は' ? 'わ' : c === 'へ' ? 'え' : c)).replace(/[ぁ-ゖ]/g, c => String.fromCharCode(c.charCodeAt(0) + 96))].filter(c => /[ァ-ヴー]/.test(c)).map(c => (c === 'ヘ' && t.startsWith('ヘ') ? 'エ' : c));
@@ -30,7 +30,7 @@ const clips = join(tmp, 'd-clips'), voice = join(tmp, 'd-voice'), lines = [[voic
 // Node drops idle connections after five seconds. On a busy computer that can hit one as it's used again, so here they stay open.
 async function two(name, { tts = '', stt = '', own = true } = {}) {
   const nd = join(tmp, name + '-n'), rd = join(tmp, name + '-r'); mkdirSync(join(nd, 'recordings'), { recursive: true }); if (own) cpSync(join(voice, packed.file), join(nd, 'recordings', packed.file));
-  const app = createApp({ dataDir: nd, voiceFile: packed, ttsUrl: tts, sttUrl: stt }); app.server.keepAliveTimeout = 0; await new Promise(r => app.server.listen(0, '127.0.0.1', r)); after(() => { app.server.close(); app.server.closeAllConnections(); app.db.close(); });
+  const app = createApp({ dataDir: nd, voiceFile: packed, ttsUrl: tts, sttUrl: stt }); app.server.keepAliveTimeout = 0; await new Promise(r => app.server.listen(0, '127.0.0.1', r)); apps.add(app);
   const kid = spawn(home, ['serve', root, rd], { env: { ...process.env, TTS_URL: tts, STT_URL: stt, KAKUEKI_VOICE: own ? voice : join(tmp, 'none') }, stdio: ['ignore', 'pipe', 'ignore'] }); kids.add(kid); const url = await new Promise((ok, no) => { kid.stdout.once('data', d => ok(String(d).trim())); kid.once('exit', no); });
   const n = { url: `http://127.0.0.1:${app.server.address().port}` }, r = { url }, both = pair(n, r), salt = hex(16); for (const p of ['/api/voices', '/api/tts?text=x']) await both('GET', p); await both('POST', '/api/listen', 'x', { 'content-type': 'audio/wav' });
   await both('POST', '/api/signup', { name: 'Tester', salt, key: key('four quiet trains', salt), recovery: hex(32) }); return { n, r, both, nd, rd };

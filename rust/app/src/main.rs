@@ -44,7 +44,7 @@ fn main() {
     let app = tauri::Builder::default()
         .plugin(tauri_plugin_single_instance::init(|app, _, _| show(app)))
         .on_menu_event(|app, e| menu::chosen(app, e.id().as_ref()))
-        .setup(move |app| { if let Err(e) = start(app.handle(), home, portable) { sorry("Kakueki couldn't start", &e.to_string()); app.handle().exit(1); } Ok(()) })
+        .setup(move |app| { if let Err(e) = start(app.handle(), home, portable) { sorry("Kakueki couldn't start", &e.to_string()); end(app.handle(), 1) } Ok(()) })
         .build(made);
     match app { Ok(app) => app.run(|_app, _e| { #[cfg(target_os = "macos")] if let tauri::RunEvent::Reopen { has_visible_windows: false, .. } = _e { show(_app); } }), Err(e) => { sorry("Kakueki couldn't start", &e.to_string()); std::process::exit(1) } }
 }
@@ -64,7 +64,9 @@ fn own_id(home: &Path) -> String { format!("{ID}.copy{}", kakueki_server::accoun
 fn fingerprint(home: &Path) -> [u8; 16] { let mut k = [0; 16]; for (i, who) in ["a", "b"].iter().enumerate() { k[i * 8..][..8].copy_from_slice(&kakueki_server::voice::key(&home.to_string_lossy(), who)); } k }
 
 fn show(app: &AppHandle) { if let Some(w) = app.get_webview_window(ASKING).or_else(|| app.get_webview_window(MAIN)) { let _ = w.unminimize(); let _ = w.show(); let _ = w.set_focus(); } }
-fn quit(app: &AppHandle) { app.exit(0); }
+/// Before there's a window, asking the app to end may not be enough on Windows: it stayed open unseen, and opening it again did nothing.
+fn quit(app: &AppHandle) { if app.webview_windows().is_empty() { end(app, 0) } app.exit(0); }
+fn end(app: &AppHandle, code: i32) -> ! { app.cleanup_before_exit(); std::process::exit(code) }
 
 fn start(app: &AppHandle, home: PathBuf, portable: bool) -> Result<(), AnyError> {
     fs::create_dir_all(&home)?; let mut notes = read(&home);

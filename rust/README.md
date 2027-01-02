@@ -4,7 +4,7 @@ This folder is where Kakueki moves from Node and Electron to Rust. It shows the 
 
 ## Where it stands
 
-The course parser, downloads, the owner's page and the voice programs (stages A to D below) are joined with the desktop app, along with permissions and lesson reminders. On 1 January 2027 that passed on two computers: a Mac with an M-series chip, and Fedora 45 x64 on a pretend screen. Both ran all the Rust tests, the comparisons with Node and every window test. Fedora also opened the app from its own `.deb`. **GitHub hasn't run the joined version yet**, and Windows hasn't run it at all.
+The course parser, downloads, the owner's page and the voice programs (stages A to D below) are joined with the desktop app, along with permissions and lesson reminders. On 1 January 2027 that passed on two computers: a Mac with an M-series chip, and Fedora 45 x64 on a pretend screen. Both ran all the Rust tests, the comparisons with Node and every window test. Fedora also opened the app from its own `.deb`. **GitHub hasn't run the joined version yet**, and on Windows its window hasn't been seen yet. On a real Windows 11 computer, reached without a desktop, everything builds, the 89 server tests that can run there pass, and the server inside the app answers.
 
 The last version GitHub ran was the desktop app before the joining ([the run](https://github.com/wittywilla/Kakueki/actions/runs/53197234331)):
 
@@ -14,12 +14,13 @@ The last version GitHub ran was the desktop app before the joining ([the run](ht
 | Linux x64 and ARM | the window tests, a real question box and the AppImage passed. On a clean Ubuntu 22.04 the `.deb` took the Electron version's place, but couldn't record |
 | Windows x64 and ARM | failed: the server started, but never answered |
 
-Both failures have a fix that GitHub still has to try:
+Both failures have a fix. GitHub still has to try them:
 
-- **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn. It can't be tried on a Mac.
+- **Windows:** the app and the one-file server used a copy of their listener, so that the port stays theirs through a restart. The likely cause is that a copy doesn't work on Windows, because the trial had none and did. Now one listener serves every server in turn, and on a real Windows computer it answers, also after a restart.
+- **Windows, found since:** if the app stopped before it had a window (no WebView2, or the older Kakueki still open), it stayed open unseen, and opening it again did nothing. Now it ends.
 - **Recording on a clean Linux:** WebKitGTK needs `gstreamer1.0-plugins-bad`, which the package now asks for.
 
-Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders on Windows, or on a real Linux desktop, the finished Windows apps, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
+Not tried anywhere yet: a real notification or a real question from the system, permissions and reminders on Windows, or on a real Linux desktop, the finished Windows apps' windows, the Windows installer, installing over the Electron version on Windows, a Flatpak or Snap, and a real person's microphone in a finished app.
 
 Still to solve on Linux:
 
@@ -43,7 +44,7 @@ It does what `docs/DESKTOP.md` says the Electron app does, with the same words a
 
 A portable folder is used where it is. Before the first start with it, a copy called `before-the-new-app.db` goes with the other backups.
 
-**Installing over Electron.** The Windows installer (not tried yet) and the `.deb` take the old app away and leave its folder of progress. On a Mac, the new app replaces the old one in Applications.
+**Installing over Electron.** The Windows installer (it builds, but hasn't been run) and the `.deb` take the old app away and leave its folder of progress. On a Mac, the new app replaces the old one in Applications.
 
 **Restarting.** Restart and Restore on the owner's page work in the app. A new server opens only when the old one has closed its files, because two with the same progress open could damage it. Connections hold the server loosely, so a request that never finishes arriving can't keep the old one alive.
 

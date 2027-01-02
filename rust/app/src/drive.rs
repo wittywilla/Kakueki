@@ -21,7 +21,7 @@ const SILENCE: &str = "(()=>{const c=AudioNode.prototype.connect;AudioNode.proto
 pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>) -> WebviewWindowBuilder<'a, Wry, tauri::AppHandle> {
     let b = b.initialization_script(SILENCE);
     // Windows uses Chromium's own pretend microphone and silence. The first switch is what wry sets by itself.
-    #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --use-fake-device-for-media-stream");
+    #[cfg(windows)] let b = b.additional_browser_args("--disable-features=msWebOOUI,msPdfOOUI,msSmartScreenProtection --mute-audio --disable-gpu --use-fake-device-for-media-stream");
     b
 }
 

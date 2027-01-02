@@ -7,11 +7,10 @@ import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, symli
 import { createServer } from 'node:net';
 import { join } from 'node:path';
 import { DatabaseSync } from 'node:sqlite';
-import { ask, exe, hex, key, node, pair, root, rust, same, tmp } from './pair.mjs';
+import { ask, exe, hex, key, kids, node, pair, root, rust, same, tmp } from './pair.mjs';
 import { keyOfCode } from '../../server/accounts.js';
 
 const salt = hex(16), person = (name, pw) => ({ name, salt, key: key(pw, salt), recovery: key(pw + ' code', salt) }), OWNER = person('Owner', 'four quiet trains'), GUEST = person('Guest', 'five loud buses');
-const kids = new Set(); after(() => { for (const k of kids) k.kill('SIGKILL'); });
 const freePort = () => new Promise(r => { const s = createServer().listen(0, '127.0.0.1', () => { const { port } = s.address(); s.close(() => r(port)); }); });
 // Either server as a program of its own, so it can stop itself or be stopped. ended: resolves to its exit code or signal.
 async function run(kind, data, env = {}) {

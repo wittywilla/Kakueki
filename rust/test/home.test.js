@@ -5,10 +5,10 @@ import assert from 'node:assert/strict';
 import { execFile, execFileSync, spawn } from 'node:child_process';
 import { createSocket } from 'node:dgram'; import { lookup } from 'node:dns/promises'; import { createServer } from 'node:https'; import { readFileSync } from 'node:fs'; import { networkInterfaces } from 'node:os';
 import { dirname, join } from 'node:path'; import { promisify } from 'node:util';
-import { exe, tmp } from './pair.mjs';
+import { exe, kids, tmp } from './pair.mjs';
 import { announce, answer, parse, phoneLink, question, whereabouts } from '../../server/home.js';
 
-const home = join(dirname(exe), 'home' + (process.platform === 'win32' ? '.exe' : '')), kids = new Set(); after(() => { for (const k of kids) k.kill('SIGKILL'); });
+const home = join(dirname(exe), 'home' + (process.platform === 'win32' ? '.exe' : ''));
 let seed = 11; const next = n => (seed = (seed * 1103515245 + 12345) % 2147483648, Math.floor(seed / 2147483648 * n)), card = Object.values(networkInterfaces()).flat().find(a => a.family === 'IPv4' && !a.internal && !/^(169\.254|100)\./.test(a.address)), skip = !card && 'no network here';
 // Good packets, good packets with damage, and plain noise.
 const good = [question(), question('a.b.local'), answer(['192.0.2.1', '192.0.2.2']), answer(['192.0.2.1'], { id: 77, legacy: { type: 255 } }), Buffer.concat([question().subarray(0, 12), Buffer.from([0xc0, 12, 0, 1, 0, 1])]), Buffer.from('000000000002000000000000' + '076b616b75656b69056c6f63616c0000010001' + 'c00c00ff8001', 'hex')];

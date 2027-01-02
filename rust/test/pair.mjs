@@ -13,7 +13,8 @@ process.env.KAKUEKI_DESKTOP = '1';
 const { createApp } = await import('../../server/index.js'), { packVoice, voiceKey } = await import('../../server/recordings.js');
 
 export const here = dirname(fileURLToPath(import.meta.url)), root = join(here, '../..'), exe = join(here, '../target', process.env.PROFILE || 'debug', 'examples', 'serve' + (process.platform === 'win32' ? '.exe' : '')), tmp = mkdtempSync(join(tmpdir(), 'kakueki-rust-'));
-const kids = new Set(), apps = new Set(); after(() => { for (const k of kids) k.kill(); for (const a of apps) { a.server.close(); a.server.closeAllConnections(); a.db.close(); } rmSync(tmp, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); });
+// Everything that has files open ends before its folder goes: Windows won't delete a file that's in use, and a failed clean-up skips the ones after it.
+export const kids = new Set(), apps = new Set(); after(async () => { await Promise.all([...kids].map(k => k.exitCode !== null || k.signalCode !== null || new Promise(r => { k.once('exit', r); k.kill('SIGKILL'); }))); for (const a of apps) { a.server.close(); a.server.closeAllConnections(); a.db.close(); } rmSync(tmp, { recursive: true, force: true, maxRetries: 5, retryDelay: 200 }); });
 // A tiny voice: one line for anyone, and the same line in another person's voice.
 const voice = join(tmp, 'voice'), clips = join(tmp, 'clips'), lines = [[voiceKey('はい'), 'the usual voice'], [voiceKey('はい', 'B'), 'another voice'], [voiceKey('はし|ハ\'シ'), 'with its melody']];
 for (const [k, t] of lines) { mkdirSync(join(clips, k[0]), { recursive: true }); writeFileSync(join(clips, k[0], k + '.mp3'), t); } mkdirSync(voice); const packed = packVoice(clips, lines.map(l => l[0]), voice);
