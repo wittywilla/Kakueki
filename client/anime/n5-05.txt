@@ -70,7 +70,6 @@ haru 170 sweat feet=slippers g=176
 mike 262 proud g=172
 box> おはよう ございます 、 先生[せんせい] ！ | Good morning, teacher!
 haru shock
-ハル> あの 、 わたし は 、 先生[せんせい] じゃ … 。 | Um, I'm not a...
 ミケ> こちら は 、 ハル 先生[せんせい] です 。 | This is your teacher, Haru.
 * camera in to=haru zoom=1.6 in=0
 haru shock
@@ -79,8 +78,6 @@ haru shock
 haru 110 sweat
 mike 236 proud
 ハル> わたし は 、 先生[せんせい] じゃない=だ です 。 | I'm not a teacher.
-ミケ> でも 、 みんな 、 待[ま]って=待つ います=いる よ 。 | But they're all waiting.
-* wait 1
 haru sad
 * wait .5
 [class mid cut=cut] Riku stands up at the front, with both eyes shining.
@@ -95,8 +92,6 @@ kid 110 plain
 haru 244 plain
 りく> … 先生[せんせい] 。 電車[でんしゃ] は 、 怖[こわ]い です 。 | ...Teacher. Trains are scary.
 haru shock
-りく> 一人[ひとり] で 、 乗[の]りません=乗る 。 | I don't ride them by myself.
-* wait .8
 [class wide] Five children with their hands up, seen from behind. Haru and Mike look at all the hands.
 + n5hands 170 186 100
 haru 170 shock feet=slippers g=176
@@ -130,8 +125,6 @@ haru proud
 * sound applause
 kid love up,up
 box> わあ ！ | Wow!
-* wait .8
-ミケ> わたし も 、 乗[の]りました=乗る 。 | So did I. | off
 [class mid] Riku has one more question. Haru listens carefully.
 + n5boardnear 170 93 116 back
 kid 198 puzzled
@@ -156,7 +149,7 @@ mei 258 sweat from=right by=run in=1 wear=overcoat hold=bag,r feet=slippers g=17
 もり> わたし が … 新[あたら]しい 先生[せんせい] です ！ | I'm... the new teacher!
 haru shock
 * sound record-scratch
-* wait 1.4
+* wait .7
 りく> … 先生[せんせい] が 、 二人[ふたり] います=いる 。 | ...There are two teachers. | off
 * camera in to=mike zoom=1.6 in=0
 mike sweat
@@ -171,7 +164,7 @@ haru puzzled
 もり> 怖[こわ]かった=怖い です 。 三回[さんかい] 、 帰[かえ]りました=帰る 。 | I was scared. I turned back three times.
 * camera in to=haru zoom=1.5 in=0
 haru shock
-* wait 1
+* wait .5
 haru happy
 * mark mori
 ハル> じゃあ 、 次[つぎ] は 、 四回目[よんかいめ] です ね 。 | Then the next one's the fourth time.
@@ -186,7 +179,6 @@ mei happy
 + n5hands 170 186 100
 mei 170 happy wear=overcoat feet=slippers g=176
 もり> おはよう ございます 。 もり です ！ | Good morning. I'm Ms. Mori!
-box> おはよう ございます ！ | Good morning!
 &= before
 [tabletop close] The last page of the old book. In pink, Haru has written back to somebody.
 * noise none
@@ -198,7 +190,7 @@ box> おはよう ございます ！ | Good morning!
 + n5futon 150 188 112 back
 + n5quilt 112 172 100
 haru 130 sleepy pose=bed
-* wait 1.6
+* wait .8
 &= good | 一人[ひとり] で 、 乗[の]ります=乗る ！ | All by Myself! | You taught the class something useful. を marks what you study, and に marks the person you ask: 駅の人に聞いてください.
 ^ 勉強[べんきょう] する 物[もの] は 「 を 」 、 聞[き]く 人[ひと] は 「 に 」 です 。 「 駅[えき] の 人[ひと] に 聞[き]いて=聞く ください 」 と 言[い]いました=言う 。
 [station wide cut=fade] The station platform after school. Riku holds up a ticket. Ms. Mori and Haru stand behind, smiling.
@@ -250,13 +242,13 @@ haru 248 plain pose=seiza
 * noise none
 * camera in to=gran zoom=2.3 in=0
 gran shock
-* wait 2
-gran sad
 * wait 1.4
+gran sad
+* wait .8
 おばあちゃん> … お茶[ちゃ] が 、 ありません=ある 。 | ...There's no tea.
 * camera home in=0
 haru shock
-* wait 1.4
+* wait .8
 [tabletop close cut=fade] The last page. Under the black answer there are two new lines in pink.
 * noise crickets
 * sound paper

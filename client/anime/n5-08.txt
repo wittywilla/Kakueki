@@ -112,7 +112,6 @@ mike plain
 kumada 262 sleepy
 haru 150 plain front,hold hold=n5knote,r
 mike 54 puzzled
-ミケ> ノート は 、 忘[わす]れません=忘れる 。 | The notebook doesn't forget.
 ハル> … くまだ さん 、 すみません 。 見[み]ます=見る よ 。 | ...Sorry, Kumada. I'm going to look.
 * sound page-turn
 [tabletop close cut=cut] A page of the notebook: the stamp box, under the big tree. In red: don't forget!
@@ -145,7 +144,6 @@ kumada puzzled
 * wait 1.2
 くまだ> … 分[わ]かりません=分かる 。 いつも 、 猫[ねこ] が 来[き]ます=来る 。 | ...I don't know. It's always a cat that comes.
 haru puzzled
-ハル> 猫[ねこ] … 。 | A cat...
 * camera in to=mike zoom=1.5 in=.8
 mike sweat
 * wait 1.4

@@ -110,10 +110,6 @@ boss 262 happy g=184 hat=sun
 船長> 向[む]こう まで 、 五分[ごふん] です 。 | It's five minutes to the other side.
 ミケ> 五分[ごふん] … 。 長[なが]い です … 。 | Five minutes... That's so long...
 * wait .6
-ハル> きれい です ね 。 ミケ さん 、 見[み]て=見る ください 。 | It's so pretty. Mike, look.
-mike sad
-ミケ> 見[み]ません=見る 。 | I won't.
-* wait .8
 * sound splash
 + fish 128 52 56 id=jump
 haru shock
@@ -134,8 +130,6 @@ mike love
 haru 74 happy from=left by=run in=1.2
 mike 272 happy
 ハル> 着[つ]きました=着く ！ スタンプ は … 。 | We're here! And the stamp is...
-haru plain
-* wait 1
 haru shock
 * sound record-scratch
 ハル> 「 スタンプ は 、 むこう ！ 」 ！ ？ | "The stamp's over there!"?!
@@ -162,7 +156,6 @@ mike 74 love g=154
 haru 170 sweat head,down g=184
 boss 262 happy g=184 hat=sun
 ミケ> 魚[さかな] ！ 魚[さかな] ！ あ 、 大[おお]きい 魚[さかな] ！ | Fish! Fish! Oh, a big fish!
-ハル> … スタンプ … 。 | ...The stamp...
 [n5river close] The first desk again. The sign says the stamp is on the other side.
 + n5over 170 232 150
 * sound record-scratch
@@ -184,7 +177,6 @@ boss 262 laugh g=184 hat=sun
 * noise birds
 + n5over 232 218 120
 haru 96 puzzled chin,down
-* wait 1
 ハル> … この 字[じ] は … 。 | ...This writing...
 haru shock down,down
 * wait .5
@@ -211,12 +203,10 @@ boss happy
 * mark again
 船長> でも 、 スタンプ は 、 一回[いっかい] だけ です 。 | But you only need to get the stamp once.
 * camera home in=0
-haru plain
-* wait 1
 haru shock
 ハル> だから … 「 むこう 」 … ！ | So that's why... "over there"...!
 boss laugh
-船長> はい 。 あの 子[こ] が 、 書[か]きました=書く 。 | Yes. He's the one who wrote those.
+* wait .5
 ?> 船長 | さあ 、 もう 一度[いちど] 、 乗[の]ります=乗る か 。 | Well then, one more ride? | ハル
 - right | スタンプ は 、 どこ に あります=ある か 。 | Where is the stamp?
 - near | スタンプ は 、 どこ に います=いる か 。 | Where does the stamp live? | スタンプ は 、 歩[ある]きません=歩く よ ！ | Stamps don't walk around, you know!
@@ -313,7 +303,7 @@ haru 248 plain pose=seiza hold=tea,r,50
 ハル> おばあちゃん 。 あの 男[おとこ]の子[こ] は 、 誰[だれ] です か 。 | Grandma. Who was that boy?
 * camera in to=gran zoom=2.3 in=0
 gran shock
-* wait 1.4
+* wait 1
 gran plain
 おばあちゃん> … 船[ふね] は 、 十二回[じゅうにかい] でした=です 。 | ...We rode that boat twelve times.
 * camera in to=haru zoom=2.1 in=0
@@ -339,8 +329,7 @@ haru sweat
 + n5quilt 112 172 100
 haru 130 sleepy pose=bed
 * wait 2
-* camera in to=238 zoom=2 in=2
-* wait 1
+* camera in to=238 zoom=2 in=1.6
 &= next | ハル 先生[せんせい] | Haru Is a Teacher Today
 [class wide] A classroom. Haru stands at the front by the blackboard, and doesn't know why.
 * noise none
