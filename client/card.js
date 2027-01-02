@@ -66,7 +66,7 @@ function tilt(area, c) {
   return c;
 }
 // Lets the card be picked up and held to the reader. It scans the moment it touches, like the real thing, and has to come away before it can scan again.
-function draggable(c, reader, hit) {
+export function draggable(c, reader, hit) {
   let from = null, moved = false, on = false; c.classList.add('drag');
   c.addEventListener('pointerdown', e => { if (e.button) return; from = [e.clientX, e.clientY]; moved = false; c.setPointerCapture(e.pointerId); });
   c.addEventListener('pointermove', e => {

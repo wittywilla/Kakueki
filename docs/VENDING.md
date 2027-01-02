@@ -24,11 +24,28 @@ m.takeDrink(); m.lever(); m.takeChange();
 ```
 
 - `slots` has up to 12 places, four to a row. `state` is `'out'` (売切) or `'soon'` (準備中). Drinks are in `client/vending-goods.js`.
-- `old: true` turns down the 2024 notes. `box` is the coins it has for change. With too few, the つり銭切れ lamp comes on. `card: false` makes it cash only.
+- `pay` is what it takes: `{ coins, bills, ways, down }`. See below. `box` is the coins it has for change. With too few, the つり銭切れ lamp comes on.
 - When something can't be done, the answer is `{ ok: false, why }`. The reasons are in `NOW` in `client/vending-kit.js`, with words for each.
 - It has no drawing and no clock in it, so it can be tested on its own.
 
-To put one on the screen with buttons over its parts, use `useMachine(k, m, { purse, card, on })` from `client/vending-kit.js`, where `k` comes from `table(title)`. A mouse, a finger, the keyboard and a screen reader all use the same buttons, and nothing needs dragging. `on` hears each thing that happens: `in`, `refused`, `sold`, `no`, `lever`, `took`, `change`, `look` and `read`.
+## How people can pay
+
+Real machines differ, so ours do too, and the drawing always shows it. There's no need to write a sign: it's worked out from `pay`.
+
+```js
+makeMachine({ slots, pay: { bills: '', ways: [] } })                        // coins only
+makeMachine({ slots, pay: { bills: 'old', ways: ['ic', 'emoney'] } })       // the new bills don't work
+makeMachine({ slots, pay: { coins: false, bills: '', ways: ['tap', 'qr'] } }) // cashless only
+```
+
+- `bills` is `'both'`, `'old'` (not the 2024 ones) or `''` (no slot). `down: true` is a reader that's switched off, with a note on it.
+- `ways`: `ic` transit cards, `emoney` other e-money, `tap` contactless credit cards, `chip` cards you insert, `qr` show your code, `scan` scan the sticker, `app` the maker's own app.
+- Common mixes have names: `mix('coins')` and so on, from `MIX` in `client/vending-pay.js`. `signsOf()` there gives the signs in words. `payItem('credit')` in `client/vending-card.js` makes something to pay with.
+- All the marks are our own. Never draw or name a real company's.
+
+## On the screen
+
+To put one on the screen with buttons over its parts, use `useMachine(k, m, { purse, card, items, on })` from `client/vending-kit.js`, where `k` comes from `table(title)`. A mouse, a finger, the keyboard and a screen reader all use the same buttons, and nothing needs dragging. `on` hears each thing that happens: `in`, `refused`, `sold`, `no`, `lever`, `took`, `change`, `signs`, `look` and `read`. **Look closer** shows the payment signs and every drink in large type.
 
 Money is pretend. It never touches anyone's points, and no machine gives a random prize for points.
 
@@ -38,4 +55,4 @@ Everything the games teach is in `client/vending-facts.js`, with its source, a l
 
 ## Adding a round
 
-Each game has its own rounds for every level, from newcomers to N1. They're in `vending-rounds.js`, `vending-talks.js` and `vending-quiz.js`. Every line is a pair, English and Japanese, and every kanji needs a reading. Words the course doesn't teach go in `vending-words.js`. `test/vending.test.js` plays each round and fails if one can't be won.
+Each game has its own rounds for every level, from newcomers to N1. They're in `vending-rounds.js`, `vending-talks.js`, `vending-quiz.js` and `vending-pay.js`. Every line is a pair, English and Japanese, and every kanji needs a reading. Words the course doesn't teach go in `vending-words.js`. `test/vending.test.js` plays each round and fails if one can't be won.

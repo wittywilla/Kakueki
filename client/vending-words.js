@@ -90,7 +90,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 由来|coming from
 和食|Japanese food
 茎|stem
-余さず|leaving nothing out
 焙じる|to roast tea leaves
 焙じました|roasted (from 焙じる)
 渋み|the dry taste of strong tea
@@ -105,7 +104,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 烏龍|oolong tea
 ぶどう|grape
 はちみつ|honey
-刺さる|to sting, to prick
 強さ|strength
 割り材|a mixer for other drinks
 原材料名：水|ingredients: water
@@ -292,10 +290,10 @@ export const VENDING_WORDS = Object.fromEntries(`
 飲めました|could drink (from 飲める)
 飲み切って|drinking it all (from 飲み切る)
 飲み干しました|drank it up (from 飲み干す)
-千円札|1,000-yen note
-五千円札|5,000-yen note
-一万円札|10,000-yen note
-お札|paper money, a note
+千円札|1,000-yen bill
+五千円札|5,000-yen bill
+一万円札|10,000-yen bill
+お札|paper money, a bill
 紙幣|paper money
 硬貨|coin
 相談室|advice desk
@@ -358,15 +356,10 @@ export const VENDING_WORDS = Object.fromEntries(`
 話して|speaking (from 話す)
 誠|truly (very formal)
 当方|our side (formal)
-できかねる|can't (formal)
-できかねて|can't (formal)
 できない|can't (from できる)
 改めて|again, properly
 ご説明|explanation (polite)
 お手数|trouble, effort (polite)
-筐体|the body of a machine
-貼付|stuck on
-お読み上げ|reading aloud (polite)
 現場|the place itself
 しかるべき|proper, fitting
 取らせて|letting me take (from 取る)
@@ -411,8 +404,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 銭湯|public bathhouse
 古びた|old and worn
 一台|one machine
-ついぞ|never once
-例し|a case of it happening
 例|example
 二十年|twenty years
 九十年|ninety years
@@ -700,6 +691,71 @@ IC|IC, a card you touch
 合って|being right (from 合う)
 探して|looking for (from 探す)
 日本人|Japanese person
+いたしかねて|unable to (very formal, from いたしかねる)
+いたしかねる|unable to (very formal)
+貼って|sticking on; (with ある) is stuck on (from 貼る)
+読み上げて|reading aloud (from 読み上げる)
+何膳|how many pairs of chopsticks
+お付け|adding, putting in (polite)
+二杯|two bowls or cups
+一膳|one pair of chopsticks
+二膳|two pairs of chopsticks
+紅しょうが|red pickled ginger
+持ち帰り|takeout
+お持ち帰り|takeout (polite)
+お呼び|calling (polite)
+お待ち|waiting (polite)
+キムチ|kimchi
+切らして|having run out of (from 切らす)
+多め|a little more than usual
+交通系|transit type, from a train or bus company
+電子マネー|e-money
+マーク|mark
+クレジット|credit
+QRコード|QR code
+決済|payment
+アプリ|app
+戻って|coming back (from 戻る)
+はって|sticking on; (with ある) is stuck on (from はる)
+何回も|many times
+調整中|out of use for now, being adjusted
+読み取り機|reader, a machine that reads cards
+読み取り|reading, scanning
+読み取り部|the part that reads a card or code
+読み取れない|can't read (from 読み取れる)
+読み取りました|read, scanned (from 読み取る)
+読み取る|to read, to scan
+お手持ち|that you have with you (polite)
+支払えます|can pay (from 支払える)
+支払う|to pay
+非対応|not supported
+見つけて|finding (from 見つける)
+手元|at hand, with you
+小さな|small
+新紙幣|the new bills
+確実|certain
+あって|there being (from ある)
+よい|good
+投入口|slot for money
+増えて|increasing (from 増える)
+ただ|however
+コード|code
+ことも|(in ことも ある) sometimes
+かざして|holding up to (from かざす)
+アンドロイド|Android
+十一|eleven
+本物|the real thing
+刺激|a kick, a prickle
+一度も|(not) even once
+挿入|inserting, putting in
+Q&A|questions and answers
+日本銀行|the Bank of Japan
+サイト|website
+役所|public office
+鉄道会社|railway company
+ブブッ|bzzt
+減って|going down (from 減る)
+間違えて|getting wrong (from 間違える)
 `.trim().split('\n').map(l => l.split('|')));
 const KANJI = '〇一二三四五六七八九'; const amount = s => { let n = 0, k = 0; for (const c of s) { const d = KANJI.indexOf(c), u = { 十: 10, 百: 100, 千: 1000 }[c]; if (d >= 0) k = d; else { n += (k || 1) * u; k = 0; } } return n + k; };
 // 百四十円 or 140円, in words anyone can check.

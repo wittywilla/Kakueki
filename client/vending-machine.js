@@ -11,7 +11,7 @@ export const FONT = 'font-family="Hiragino Sans,Noto Sans JP,Noto Sans CJK JP,Yu
 const t = (x, y, s, f, size = 12, more = '') => `<text x="${x}" y="${y}" fill="${f}" font-size="${size}" font-weight="700" text-anchor="middle" ${FONT} ${more}>${s}</text>`;
 
 // ---- How it works ----
-// Money that exists. A drinks machine takes the four larger coins and the 1,000-yen note.
+// Money that exists. A drinks machine takes the four larger coins and the 1,000-yen bill.
 export const MONEY = [1, 5, 10, 50, 100, 500, 1000, 2000, 5000, 10000];
 export const TAKES = [10, 50, 100, 500, 1000];
 export const sum = list => list.reduce((a, n) => a + n, 0);
@@ -22,16 +22,24 @@ export function changeFor(n, box) {
   return go(n, 0) ? out : null;
 }
 // slots: [{ id, price, hot, state }], where state is '', 'out' (sold out) or 'soon' (being prepared).
-// old: it doesn't know the newest notes. box: the coins it can give as change. change: false lights the "no change" lamp.
-export function makeMachine({ slots, old = false, card = true, box = { 10: 15, 50: 5, 100: 15, 500: 3 }, takes = TAKES, many = false, lucky = false } = {}) {
+// box: the coins it can give as change. When there are too few, the "no change" lamp is on.
+// How people can pay. coins: true or false. bills: 'both', 'old' (it doesn't know the newest ones) or '' (no bill slot). ways: any of WAYS. down: there's a reader, but it's switched off.
+//   ic a transit card   emoney another e-money card   tap a card with the contactless mark   chip a card you insert   qr you show your code to the camera   scan you read the sticker with your phone   app the maker's own app
+export const WAYS = ['ic', 'emoney', 'tap', 'chip', 'qr', 'scan', 'app'], READS = ['ic', 'emoney', 'tap', 'chip', 'qr'];
+// What each thing in a wallet can be used for. abroad is a phone bought outside Japan, without the chip that Japanese transit and e-money readers need.
+export const ITEMS = { ic: ['ic'], emoney: ['emoney'], credit: ['tap', 'chip'], plain: ['chip'], qr: ['qr', 'scan'], app: ['app'], abroad: [] };
+export function makeMachine({ slots, old = false, card = true, pay = {}, box = { 10: 15, 50: 5, 100: 15, 500: 3 }, many = false, lucky = false } = {}) {
+  const { coins = true, bills = old ? 'old' : 'both', ways = card ? ['ic', 'emoney'] : [], down = false } = pay, takes = TAKES.filter(n => (n < 1000 ? coins : bills));
   const m = {
-    slots: slots.map(s => ({ state: '', hot: false, ...s, price: s.price ?? DRINKS[s.id]?.price })), old, card, takes, many, lucky, digits: lucky ? '----' : '',
+    coins, bills, ways, down, cash: coins || !!bills, reader: ways.some(w => READS.includes(w)), refused: false,
+    slots: slots.map(s => ({ state: '', hot: false, ...s, price: s.price ?? DRINKS[s.id]?.price })), old: bills === 'old', card: ways.length > 0 && !down, takes, many, lucky, digits: lucky ? '----' : '',
     box: { 10: 0, 50: 0, 100: 0, 500: 0, ...box }, held: [], credit: 0, bought: 0, tray: [], flap: [], picked: null, earned: 0,
-    // Too little change for a note: the lamp is on, and notes come straight back.
-    get noChange() { return !changeFor(990, m.box) && !changeFor(880, m.box); },
+    // Too little change for a bill: the lamp is on, and bills come straight back.
+    get noChange() { return m.cash && !changeFor(990, m.box) && !changeFor(880, m.box); },
     cheapest: () => Math.min(...m.slots.filter(s => !s.state).map(s => s.price)),
-    // Puts in one coin or note. What it can't use drops into the tray, or slides back out.
+    // Puts in one coin or bill. What it can't use drops into the tray, or slides back out. With no slot for it, it never leaves your hand (stays).
     insert(n, { fresh = false } = {}) {
+      m.refused = false; if (n >= 1000 ? !m.bills : !m.coins) return { ok: false, stays: true, why: m.cash ? 'nobills' : 'nocash' };
       if (!m.takes.includes(n)) { m.tray.push(n); return { ok: false, why: n < 10 ? 'small' : 'big' }; }
       if (n >= 1000 && fresh && m.old) { m.tray.push(n); return { ok: false, why: 'fresh' }; }
       if (n >= 1000 && m.noChange) { m.tray.push(n); return { ok: false, why: 'nochange' }; }
@@ -40,7 +48,7 @@ export function makeMachine({ slots, old = false, card = true, box = { 10: 15, 5
     },
     // Presses a button. With no money in, the machine remembers the choice and waits for a card.
     press(i) {
-      const s = m.slots[i]; if (s.state) return { ok: false, why: s.state };
+      const s = m.slots[i]; m.refused = false; if (s.state) return { ok: false, why: s.state };
       if (!m.credit) { m.picked = i; return { ok: false, why: m.card ? 'choose' : 'short' }; }
       if (m.credit < s.price) return { ok: false, why: 'short', need: s.price - m.credit };
       if (!changeFor(m.credit - s.price, m.box)) return { ok: false, why: 'nochange' };
@@ -51,9 +59,13 @@ export function makeMachine({ slots, old = false, card = true, box = { 10: 15, 5
     pay(n) { const out = changeFor(n, m.box) || []; for (const v of out) m.box[v]--; m.tray.push(...out); m.credit -= sum(out); return out; },
     // The lever gives back what's still in the machine. Before anything is bought, that's the same coins and notes you put in.
     lever() { if (!m.credit) { m.picked = null; return []; } let out = m.held; if (sum(out) === m.credit) { for (const v of out) if (v < 1000) m.box[v]--; m.tray.push(...out); m.credit = 0; } else out = m.pay(m.credit); m.held = []; return out; },
-    // A card is { balance }. Choose first, then touch: that's the order makers give.
-    tap(k) { if (!m.card || m.credit) return { ok: false, why: m.credit ? 'cash' : 'nocard' }; if (m.picked === null) return { ok: false, why: 'pick' }; return m.charge(k, m.picked); },
-    charge(k, i) { const s = m.slots[i]; m.picked = null; if (k.balance < s.price) return { ok: false, why: 'low', need: s.price - k.balance }; k.balance -= s.price; m.earned += s.price; m.flap.push(s.id); return { ok: true, id: s.id, card: true }; },
+    // A card or phone is { balance, kind }, and without a kind it's a transit card. Choose first, then touch: that's the order makers give.
+    tap(k) {
+      if (!m.card || m.credit) return { ok: false, why: m.credit ? 'cash' : m.down ? 'down' : 'nocard' };
+      if (!ITEMS[k.kind || 'ic'].some(w => m.ways.includes(w))) { m.refused = m.reader; return { ok: false, why: k.kind === 'abroad' && m.reader ? 'abroad' : m.reader ? 'kind' : 'noreader' }; }
+      if (m.picked === null) return { ok: false, why: 'pick' }; return m.charge(k, m.picked);
+    },
+    charge(k, i) { const s = m.slots[i]; m.picked = null; if (k.balance < s.price) return { ok: false, why: 'low', need: s.price - k.balance }; if (k.spend) k.spend(s.price); else k.balance -= s.price; m.earned += s.price; m.flap.push(s.id); return { ok: true, id: s.id, card: true }; },
     takeDrink: () => m.flap.shift(), takeChange: () => m.tray.splice(0),
   };
   return m;
@@ -64,10 +76,10 @@ export function makeMachine({ slots, old = false, card = true, box = { 10: 15, 5
 export const W = 360, H = 586;
 const X0 = 24, Y0 = 54, CW = 78, RH = 106;
 export const slotSpot = i => [X0 + i % 4 * CW, Y0 + (i / 4 | 0) * RH, CW, RH - 4];
-export const SPOT = { reader: [26, 380, 76, 84], screen: [106, 380, 84, 36], lamps: [106, 420, 84, 44], bill: [194, 378, 68, 84], coin: [268, 378, 64, 36], lever: [268, 416, 64, 50], address: [22, 466, 156, 42], contact: [182, 466, 156, 42], flap: [24, 508, 214, 52], tray: [250, 508, 88, 52] };
+export const SPOT = { reader: [26, 380, 76, 84], screen: [106, 380, 84, 36], lamps: [106, 420, 84, 44], bill: [194, 378, 68, 84], coin: [268, 378, 64, 36], lever: [264, 414, 74, 52], address: [20, 464, 106, 46], contact: [127, 464, 106, 46], marks: [234, 464, 106, 46], flap: [24, 508, 214, 52], tray: [250, 508, 88, 52] };
 const COLD = '#1F6FB8', HOT = '#C8372D', BODY = '#7CC4AE', EDGE = '#4B8E7B', DARK = '#26343B';
 
-// A coin or note, drawn simply: the right colour, the hole and the number. Notes have no portrait, so nothing looks like real money.
+// A coin or bill, drawn simply: the right color, the hole and the number. Bills have no portrait, so nothing looks like real money.
 const COIN = { 1: ['#DDE3E6', 20], 5: ['#D8B34A', 22], 10: ['#B8733C', 23.5], 50: ['#CBD3D8', 21], 100: ['#CBD3D8', 22.6], 500: ['#D9BE6A', 26.5] };
 export function coinAt(n, x, y, k = 1) {
   if (n >= 1000) { const q = { 1000: '#9DB8CF', 2000: '#A9C29A', 5000: '#C3A3C9', 10000: '#CDB58A' }[n]; return `<g transform="translate(${x} ${y}) scale(${k})">${r(-27, -13, 54, 26, '#F7F4EA', 2, `stroke="${DARK}" stroke-width="1"`) + r(-24, -10, 48, 20, q, 1, 'opacity=".55"') + c(16, 0, 6, '#F7F4EA') + p('M11 2q5-8 10 0z', q) + t(-7, 4, n, DARK, n > 9999 ? 9.5 : 11)}</g>`; }
@@ -95,9 +107,41 @@ const lying = (id, x, y, k) => `<g transform="translate(${x} ${y}) rotate(-90) s
 export const STICKER = { address: '住所表示', contact: 'お問い合わせ' };
 // Smaller machines have a picture where the lower shelves would be.
 const poster = (y, h, night) => { const m = y + h / 2; return r(X0 + 1, y, 310, h, night ? '#F3E3B8' : '#FBEBC8', 3) + c(X0 + 66, m + 6, 34, '#F2B58F', 'opacity=".55"') + p(`M${X0 + 46} ${m - 8}h40v16q0 18-20 18t-20-18z`, '#E0755A') + p(`M${X0 + 86} ${m - 2}q14 0 14 9t-17 8`, 'none', 'stroke="#E0755A" stroke-width="5"') + ln(`M${X0 + 58} ${m - 16}q-5-6 0-12t0-11M${X0 + 73} ${m - 16}q-5-6 0-12t0-11`, '#C98A6A', 3) + t(X0 + 206, m - 4, 'ちょっと', '#8A4A35', 20) + t(X0 + 206, m + 22, 'ひとやすみ', '#8A4A35', 20); };
+// Marks for each way to pay. They're ours, and each one shows what kind it is. Real machines show the companies' own logos.
+const qr = (x, y, k = 1) => { const q = (a, b) => r(a, b, 6, 6, DARK) + r(a + 1, b + 1, 4, 4, '#fff') + r(a + 2, b + 2, 2, 2, DARK); let d = ''; for (let i = 0; i < 17; i++) for (let j = 0; j < 17; j++) if (!((i < 7 || i > 9) && j < 7 || i < 7 && j > 9) && (i * 7 + j * 5 + i * j) % 3 === 0) d += `M${i} ${j}h1v1h-1z`; return `<g transform="translate(${x} ${y}) scale(${k})">${r(-1.5, -1.5, 20, 20, '#fff', 1) + q(0, 0) + q(11, 0) + q(0, 11) + p(d, DARK)}</g>`; };
+const waves = (x, y, s, k = 1) => ln([3, 6.5, 10].map(a => `M${x + a * .6 * k} ${y - a * .7 * k}q${a * .62 * k} ${a * .7 * k} 0 ${a * 1.4 * k}`).join(''), s, 1.8 * k), handset = (x, y, f, more = '') => r(x - 7, y - 11, 14, 22, f, 3) + r(x - 5, y - 8.5, 10, 15, '#fff', 1) + more;
+export const markAt = (id, x, y, k = 1) => `<g transform="translate(${x} ${y}) scale(${k})">${{
+  ic: () => r(-15, -11, 30, 22, '#2C7F58', 5) + t(0, 5, 'IC', '#fff', 14),
+  emoney: () => r(-15, -11, 30, 22, '#1F5F9E', 5) + c(-5, 0, 7, '#fff') + t(-5, 4.2, '¥', '#1F5F9E', 11) + waves(3, 0, '#fff', .9),
+  tap: () => r(-15, -11, 30, 22, '#FFFFFF', 3, `stroke="${DARK}" stroke-width="1.6"`) + r(-15, -7, 30, 4, '#B9762A') + waves(-4, 4, DARK, .62),
+  chip: () => r(-15, -11, 30, 16, '#FFFFFF', 3, `stroke="${DARK}" stroke-width="1.6"`) + r(-10, -6, 8, 6.5, '#D8B34A', 1, `stroke="${DARK}" stroke-width=".8"`) + p('M2 1h6v4h4l-7 7l-7-7h4z', '#C8372D'),
+  qr: () => r(-15, -11, 30, 22, '#FFFFFF', 3, `stroke="${DARK}" stroke-width="1.6"`) + qr(-8, -8, .95),
+  scan: () => qr(-15, -8, .95) + handset(10, 0, '#8A3F78', ln('M1-3l3 3l-3 3', '#8A3F78', 1.8)),
+  app: () => r(-15, -11, 30, 22, '#8A3F78', 5) + handset(0, 0, DARK, r(-2.5, -5, 5, 8, '#E0755A', 1)),
+}[id]()}</g>`;
+export const markSvg = id => `<svg viewBox="-17 -13 34 26" aria-hidden="true">${markAt(id, 0, 0)}</svg>`;
+// What's where the card reader goes: a reader, a sticker to scan, or a plate that says cash only.
+function readerArt(m) {
+  const has = w => m.ways.includes(w);
+  if (m.reader && m.down) return r(30, 384, 68, 76, '#1F2B31', 8, 'stroke="#5B6C74" stroke-width="1.5"') + `<g transform="rotate(-3 64 422)">${r(36, 402, 56, 40, '#FFFDF2', 2) + t(64, 420, '調整中', '#C8372D', 13.5) + t(64, 435, '現金のみ', DARK, 11)}</g>`;
+  if (m.reader) return r(30, 384, 68, 76, '#1F2B31', 8, `stroke="${m.refused ? '#FF6B57' : m.picked !== null ? '#FFD45C' : '#8FA4AC'}" stroke-width="${m.refused || m.picked !== null ? 3 : 1.5}"`) + c(91, 391, 3, m.refused ? '#FF6B57' : '#6FE8BC')
+    + (has('ic') || has('emoney') || has('tap') ? r(46, 394, 36, 23, '#F7F4EA', 3) + r(46, 399, 36, 4, '#E0755A') + ln('M52 422q12 7 24 0', '#8FD3E8', 2) + t(64, 441, m.refused ? 'このカードは' : has('ic') ? 'ICカード' : has('emoney') ? '電子マネー' : 'クレジット', '#fff', m.refused ? 10 : 10.5) : qr(47, 394, 1.9))
+    + (m.refused ? t(64, 455, '使えません', '#FF9A8C', 10.5) : has('chip') ? r(40, 446, 48, 5, '#05090C', 2, 'stroke="#8FA4AC" stroke-width="1"') + t(64, 458, 'カード挿入', '#fff', 7.5) : has('qr') ? r(36, 446, 56, 11, '#05090C', 3) + c(43, 451.5, 3.4, '#4A8BA2', 'stroke="#fff" stroke-width=".8"') + t(69, 455, 'コード', '#fff', 9.5) : t(64, 455, 'タッチ', '#fff', 10.5));
+  if (has('scan')) return r(30, 384, 68, 76, '#FFFFFF', 5, 'stroke="#8A3F78" stroke-width="2.5"') + qr(45, 389, 2.2) + t(64, 441, 'スマホで', '#6E2F60', 11) + t(64, 454, '読み取る', '#6E2F60', 11);
+  if (has('app')) return r(30, 384, 68, 76, '#FFFFFF', 5, 'stroke="#8A3F78" stroke-width="2.5"') + markAt('app', 64, 408, 1.5) + t(64, 441, '専用アプリ', '#6E2F60', 11) + t(64, 454, 'が使えます', '#6E2F60', 10.5);
+  return r(30, 384, 68, 76, '#4D616A', 8) + r(34, 400, 60, 42, '#FFFDF2', 3) + t(64, 418, m.bills ? '現金' : '硬貨', '#C8372D', 16) + t(64, 436, 'のみ', '#C8372D', 14);
+}
+// The bill slot, the coin slot and the lever, or a cover where there aren't any.
+function cashArt(m) {
+  if (!m.cash) return r(198, 384, 132, 76, '#4D616A', 6) + r(204, 392, 120, 60, '#FFFDF2', 4, 'stroke="#C8372D" stroke-width="2"') + t(264, 410, 'キャッシュレス', DARK, 14.5) + t(264, 427, '専用', DARK, 15) + t(264, 444, '現金は使えません', '#C8372D', 12);
+  return (m.bills ? r(198, 384, 60, 76, '#2C3A41', 5) + t(228, 397, '千円札', '#fff', 12) + r(203, 403, 50, 22, '#55C2A0', 3) + r(207, 411, 42, 5, '#12191C', 1) + r(201, 431, 54, 25, m.old ? '#FFFDF2' : '#FFE38A', 2) + t(228, 441.5, m.old ? '新紙幣は' : '新紙幣', m.old ? '#C8372D' : DARK, 11) + t(228, 453, m.old ? '使えません' : '対応', m.old ? '#C8372D' : DARK, 10.5)
+    : r(198, 384, 60, 76, '#4D616A', 5) + r(201, 402, 54, 40, '#FFFDF2', 2) + t(228, 419, 'お札は', '#C8372D', 13) + t(228, 435, '使えません', '#C8372D', 10.5))
+    + r(270, 382, 60, 30, '#B9C4C8', 6) + r(276, 387, 22, 20, '#8C9AA0', 4) + r(285.5, 389, 3, 16, '#12191C', 1) + t(314, 401.5, '硬貨', DARK, 11)
+    + r(270, 418, 60, 44, '#2C3A41', 5) + t(300, 430, '返却', '#fff', 11) + c(284, 446, 9, '#8C9AA0') + `<g class="vm-lever">${r(281, 441.5, 38, 9, '#D5DCDF', 4.5, 'stroke="#6B7A80" stroke-width="1"')}</g>`;
+}
 // m is a machine from makeMachine. o: night, hint (names for empty slots), reading (text for the screen), title.
 export function machineArt(m, o = {}) {
-  const rows = Math.ceil(m.slots.length / 4), lamp = (x, y, on, s, q) => r(x, y, 38, 20, on ? q : '#34444B', 3) + s.map((w, i) => t(x + 19, y + (s.length > 1 ? 9 + i * 8.5 : 13.5), w, on ? '#fff' : '#9FB0B6', s.length > 1 ? 8.2 : 10)).join('');
+  const rows = Math.ceil(m.slots.length / 4), lamp = (x, y, on, s, q) => r(x, y, 39, 23, on ? q : '#34444B', 3) + s.map((w, i) => t(x + 19.5, y + (s.length > 1 ? 10 + i * 10 : 15.5), w, on ? '#fff' : '#9FB0B6', s.length > 1 ? 9.8 : 11)).join('');
   const screen = o.reading ?? (m.credit || ''), flap = m.flap[0];
   return e(W / 2, 577, 172, 7, '#00000030') + [40, 320].map(x => r(x - 12, 564, 24, 12, '#3B4A50', 2)).join('')
     + r(8, 8, 344, 560, EDGE, 12) + r(8, 8, 338, 556, BODY, 12) + r(8, 8, 338, 4, '#FFFFFF66', 4)
@@ -108,18 +152,18 @@ export function machineArt(m, o = {}) {
     + r(18, 50, 324, 322, DARK, 5) + m.slots.map((s, i) => slotArt(s, i, m, o)).join('') + strips(m) + (rows < 3 ? poster(Y0 + rows * RH, (3 - rows) * RH - 4, o.night) : '')
     // Money: the card reader, the amount, the lamps, the note slot, the coin slot and the lever.
     + r(18, 374, 324, 94, '#41535B', 5)
-    + (m.card ? r(30, 384, 68, 76, '#1F2B31', 8, `stroke="${m.picked !== null ? '#FFD45C' : '#8FA4AC'}" stroke-width="${m.picked !== null ? 3 : 1.5}"`) + r(46, 394, 36, 23, '#F7F4EA', 3) + r(46, 399, 36, 4, '#E0755A') + ln('M52 424q12 7 24 0M56 430q8 4 16 0', '#8FD3E8', 2) + t(64, 445, 'ICカード', '#fff', 10.5) + t(64, 456, 'タッチ', '#fff', 10) : r(30, 384, 68, 76, '#4D616A', 8) + t(64, 420, '現金', '#fff', 12) + t(64, 436, 'のみ', '#fff', 12))
-    + r(108, 382, 80, 32, '#12191C', 4) + t(148, 405, screen === '' ? '' : screen, '#FFB648', String(screen).length > 5 ? 12 : 20, 'letter-spacing="1"') + lamp(108, 418, m.noChange, ['つり銭切れ'.slice(0, 3), '切れ'], '#C8372D') + lamp(150, 418, !m.noChange && m.takes.includes(1000), ['千円札'], '#2C7F58') + t(148, 454, m.old ? '旧千円札のみ' : '10・50・100・500', '#fff', 8.8)
-    + r(198, 384, 60, 76, '#2C3A41', 5) + t(228, 398, 'お札', '#fff', 11) + r(203, 406, 50, 22, '#55C2A0', 3) + r(207, 414, 42, 5, '#12191C', 1) + p('M224 436h8v8h5l-9 10l-9-10h5z', '#8FD8BF', 'transform="rotate(180 228 445)"')
-    + r(270, 382, 60, 30, '#B9C4C8', 6) + r(276, 387, 22, 20, '#8C9AA0', 4) + r(285.5, 389, 3, 16, '#12191C', 1) + t(314, 401.5, '硬貨', DARK, 11)
-    + r(270, 418, 60, 44, '#2C3A41', 5) + t(300, 430, '返却', '#fff', 11) + c(284, 446, 9, '#8C9AA0') + `<g class="vm-lever">${r(281, 441.5, 38, 9, '#D5DCDF', 4.5, 'stroke="#6B7A80" stroke-width="1"')}</g>`
-    // Two stickers: where the machine stands, and who to call.
-    + r(24, 474, 152, 28, '#FFFFFF', 3, 'stroke="#1F6FB8" stroke-width="2"') + r(24, 474, 42, 28, '#1F6FB8', 3) + t(45, 492, '住所', '#fff', 12) + t(121, 486, o.town || '花見市 緑町', DARK, 10.5) + t(121, 498, o.block || '2丁目5番', DARK, 10)
-    + r(184, 474, 152, 28, '#FFFFFF', 3, 'stroke="#E0755A" stroke-width="2"') + t(260, 486, 'お問い合わせ', DARK, 10.5) + t(260, 498, `機械番号 ${o.number || '2047'}`, DARK, 10)
+    + readerArt(m) + r(108, 382, 80, 32, '#12191C', 4) + t(148, 405, screen === '' ? '' : screen, '#FFB648', String(screen).length > 5 ? 12 : 20, 'letter-spacing="1"')
+    + (m.cash ? lamp(108, 418, m.noChange, ['つり銭', '切れ'], '#C8372D') + (m.bills ? lamp(150, 418, !m.noChange, ['千円札'], '#2C7F58') : '') + t(148, 453, '10 50 100 500', '#fff', 11) : '') + cashArt(m)
+    // Three stickers: where the machine stands, who to call, and the marks for each way to pay.
+    + r(22, 474, 102, 28, '#FFFFFF', 3, 'stroke="#1F6FB8" stroke-width="2"') + r(22, 474, 27, 28, '#1F6FB8', 3) + t(35.5, 492, '住所', '#fff', 11) + t(86, 486, o.town || '花見市 緑町', DARK, 10.5) + t(86, 498, o.block || '2丁目5番', DARK, 10.5)
+    + r(129, 474, 102, 28, '#FFFFFF', 3, 'stroke="#E0755A" stroke-width="2"') + t(180, 486, 'お問い合わせ', DARK, 11) + t(180, 498, `機械番号 ${o.number || '2047'}`, DARK, 10.5)
+    + r(236, 474, 102, 28, '#FFFFFF', 3, 'stroke="#2C7F58" stroke-width="2"') + (m.card ? m.ways.map((w, i, all) => markAt(w, 287 + (i - (all.length - 1) / 2) * (all.length > 3 ? 24 : 32), 488, all.length > 3 ? .74 : .95)).join('') : t(287, 493, m.bills ? '現金のみ' : '硬貨のみ', '#C8372D', 15))
     // Where drinks and change come out.
     + r(24, 508, 214, 52, '#2C3A41', 6) + r(30, 513, 202, 42, '#151D21', 4) + (flap ? `<g class="vm-drop">${lying(flap, 166, 535, .62)}</g>` : '') + r(30, 513, 202, 42, '#CFE4EA', 4, 'opacity=".2"') + r(30, 513, 202, 9, '#5B6C74', 3) + t(70, 546, '取出口', '#fff', 11)
-    + r(252, 508, 84, 52, '#2C3A41', 6) + r(258, 524, 72, 31, '#151D21', 10) + t(294, 520, 'つり銭', '#fff', 10.5) + m.tray.slice(0, 7).map((n, i) => coinAt(n, n >= 1000 ? 294 : 269 + i % 4 * 16, (n >= 1000 ? 540 : 535) + (i / 4 | 0) * 9, n >= 1000 ? .85 : .6)).join('');
+    + (!m.cash ? r(252, 508, 84, 52, EDGE, 6) : r(252, 508, 84, 52, '#2C3A41', 6) + r(258, 524, 72, 31, '#151D21', 10) + t(294, 520, 'つり銭', '#fff', 10.5) + m.tray.slice(0, 7).map((n, i) => coinAt(n, n >= 1000 ? 294 : 269 + i % 4 * 16, (n >= 1000 ? 540 : 535) + (i / 4 | 0) * 9, n >= 1000 ? .85 : .6)).join(''));
 }
+// Only the part where you pay, for a closer look.
+export const panelSvg = (m, o) => `<svg viewBox="16 372 328 134" lang="ja" aria-hidden="true">${machineArt(m, o)}</svg>`;
 export const machineSvg = (m, o) => `<svg viewBox="0 0 ${W} ${H}" lang="ja" aria-hidden="true">${machineArt(m, o)}</svg>`;
 
 // The box beside it, for empty bottles and cans only. x is the middle and y the ground.

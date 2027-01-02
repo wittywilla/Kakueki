@@ -25,7 +25,9 @@ export function fit(stage, fresh = false) {
   shown.set(stage, now); let level = fresh ? 0 : +stage.dataset.fit || 0; const was = new Map([...stage.querySelectorAll('.scroller')].map(x => [x, x.scrollTop])), top = stage.scrollTop;
   was.forEach((_, x) => plain(x)); if (stage.classList.contains('scroller')) { plain(stage); stage.tabIndex = -1; }
   for (;; level++) { stage.dataset.fit = level; if (over(stage) <= 1 || level === LEVELS) break; }
-  if (over(stage) > 1) for (const el of [...stage.querySelectorAll(LONG)].filter(x => x.offsetHeight > LEAST && !x.parentElement.closest('.scroller')).sort((a, b) => a.matches('.opts') - b.matches('.opts') || b.offsetHeight - a.offsetHeight)) {
+  // With the vending machine under the words, only the page scrolls: a box inside it would hide part of the question.
+  const vm = stage.querySelector('.scene.vm'), whole = vm && (vm.querySelector('.vmticket') || getComputedStyle(vm).gridTemplateColumns.split(' ').length < 2);
+  if (over(stage) > 1 && !whole) for (const el of [...stage.querySelectorAll(LONG)].filter(x => x.offsetHeight > LEAST && !x.parentElement.closest('.scroller')).sort((a, b) => a.matches('.opts') - b.matches('.opts') || b.offsetHeight - a.offsetHeight)) {
     if (el.closest('.scroller') || el.querySelector('.scroller')) continue;
     el.style.maxHeight = Math.max(LEAST, Math.floor(el.offsetHeight - over(stage))) + 'px'; scroller(el); el.scrollTop = was.get(el) || 0; cue(el); if (over(stage) <= 1) break;
   }
