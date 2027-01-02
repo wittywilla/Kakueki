@@ -3,6 +3,7 @@
 import { mannersArt, mannersShapes } from './manners-stamps.js';
 import { dailyArt, dailyShapes } from './daily-stamps.js';
 import { SETS } from './psa-sets.js';
+import { foodArt, foodShapes } from './food-stamps.js';
 const P = '#FFFBF0', I = 'currentColor';
 const mode = m => (m === 'ink' ? `fill="${I}"` : m === 'wash' ? `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round"` : m === 'cut' ? `fill="${P}"` : `fill="${P}" stroke="${I}" stroke-width="1.8" stroke-linejoin="round" stroke-linecap="round"`);
 const two = (tag, a, m) => `<${tag} ${a} ${mode(m)}/>` + (m === 'wash' ? `<${tag} ${a} fill="${I}" fill-opacity=".26"/>` : '');
@@ -127,6 +128,8 @@ const INKS = ['#B3352B', '#0B6291', '#7A4FB0', '#1F7A4A'], outline = (f, k) => {
 const seed = s => [...s].reduce((a, c) => (a * 31 + c.charCodeAt(0)) >>> 0, 7);
 Object.assign(ART, mannersArt({ D, C, E, R, L, T, P, at, tilt, who, heart, tick, say, phone, sign, letter, train, car, clock, cup, brolly, bowl, fish, gift, house, note, zzz, star, steam, cross, ask, paper, door, pair }));
 Object.assign(SHAPE, mannersShapes({ poly, wavy, soft }));
+Object.assign(ART, foodArt({ D, C, E, R, L, T, P, at, tilt, who, heart, tick, say, phone, bowl, fish, apple, cup, rice, paper, steam, cross, ask, pair, bag, clock, letter, star, car, door, note, pot }));
+Object.assign(SHAPE, foodShapes({ poly, wavy, soft }));
 export const stampsOf = quest => ART[quest] || {};
 export const howEarned = (quest, key) => ART[quest]?.[key]?.[0] || '';
 // The print itself. Without `got`, only an empty outline shows, so nothing is given away.
