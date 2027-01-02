@@ -170,6 +170,15 @@ Tsukishima has a month to clear out a railway's records office. In the old worki
 
 ---
 
+## Two kinds of English
+
+People see the **direct English** first: every spoken word has its own English, so it always has something to light up, even where that sounds a little broken. Words the Japanese leaves out are in parentheses. **More natural English** is a button in the player, and shows the English in the episode itself.
+
+- The direct English is in `client/anime/direct/<series>.txt`, one line each: the Japanese without readings, then `|`, then the English with its marks: `海 です 。 | (It) {です is} (the) {海 sea}.` The same Japanese has the same direct English everywhere in a series.
+- A new series also goes in `DIRECT` in `client/anime-direct.js`. A line or a series without direct English shows the episode's own.
+- は, が and を have no English, so they stay lit with the word before them. The か of a question lights the question mark.
+- `test/anime-direct.test.js` fails if a spoken word has nothing to light, or if an added word isn't in parentheses. After changing a line of Japanese, change it here too.
+
 ## What an episode takes
 
 | Level | Spoken lines | Story questions | Quiz |
