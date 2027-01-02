@@ -6,7 +6,7 @@
 @ stamp wavy double #0B6291 #A33A6B | となりのホーム | PLATFORM 1 | umbrella 50 50 150 ink=2
 @ cast ミミ mimi G Mimi
 @ cast メイ mei T Mei
-@ cast 駅員 ken B Ken
+@ cast 駅員 ken U Ken
 @ cast 子供 kid P A child
 @ word うさぎ | a rabbit
 @ word きのう | yesterday

@@ -4,9 +4,9 @@
 @ subtitles first
 @ about Ken is leaving on the last train. Haru has five minutes to say one sentence, and keeps talking about toothbrushes.
 @ stamp square dashed #0B6291 #B3352B | 終電 | 23:55 | cup 36 50 110; cup 64 50 110 ink=2
-@ cast くまだ kumada U Kumada
+@ cast くまだ kumada C Kumada
 @ cast ハル haru B Haru
-@ cast ケン ken G Ken
+@ cast ケン ken U Ken
 @ cast 田所 clerk P Tadokoro
 @ cast 運転士 mei T The driver
 @ word 二[ふた]つ目[め] | the second

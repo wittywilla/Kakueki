@@ -9,9 +9,8 @@
 @ cast 佐々木 boss U Sasaki
 @ cast 車掌 clerk B The conductor
 @ cast ミケ mike n Mike
-@ cast 先生 gran - The teacher
+@ cast 先生 gran G The teacher
 @ cast 子供 kid P A child
-@ cast 乗客 ken G A passenger
 @ word 欠番[けつばん] | a missing number in a series
 @ word 五十年前[ごじゅうねんまえ] | fifty years ago
 @ word 資料室[しりょうしつ] | a records room
@@ -366,7 +365,7 @@ gran happy
 先生> 弾[ひ]きます=弾く とも 。 村中[むらじゅう] に 聞[き]こえる くらい 。 | I certainly will. Loud enough for the whole village.
 * mark organ
 ken sweat
-乗客> … それ は 、 ちょっと 。 | ...Must you?
+* react ken worried
 * react haru laugh
 * wait 1.2
 clerk 176 plain from=right by=walk in=3 wear=uniform
