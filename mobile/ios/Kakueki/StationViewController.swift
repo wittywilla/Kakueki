@@ -224,6 +224,7 @@ final class StationViewController: UIViewController, WKNavigationDelegate, WKUID
             let answer = await Joining.carry(ask)
             if let there = (ask["url"] as? String).flatMap({ Server($0) }), Server.isHome(there.url.host ?? "") { device.reached = answer["status"] != nil }
             return (answer, nil)
+        case "remote": return (await Remote.answer(ask), nil)
         case "can": return (["camera": AVCaptureDevice.default(for: .video) != nil], nil)
         case "scan": return (await ScannerViewController.scan(from: self).map { ["text": $0] } ?? [:], nil)
         default: return (nil, "unclear")

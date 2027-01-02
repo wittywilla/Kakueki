@@ -14,11 +14,11 @@ export const keyOfCode = async code => (await promisify((await import('node:cryp
 
 export function createAccounts({ sql, tx, Fail }) {
   const secret = (() => { const r = sql("SELECT value FROM secrets WHERE name='salts'").get(); if (r) return r.value; const v = randomBytes(32).toString('hex'); sql("INSERT INTO secrets VALUES('salts',?)").run(v); return v; })();
-  // Counts wrong tries by address and by account, so guessing is slow from one place or from many.
+  // Counts wrong tries by address (or by device, when it connects from away) and by account, so guessing is slow from one place or from many.
   const wrong = new Map(), MINUTE = 60000;
   const guard = keys => { const now = Date.now(); if (wrong.size > 5000) for (const [k, w] of wrong) if (now - w.t > 15 * MINUTE) wrong.delete(k); for (const [k, max, span] of keys) { const w = wrong.get(k); if (w && w.n >= max && now - w.t < span) throw new Fail(429, 'Too many tries. Wait a few minutes, then try again.'); } };
   const missed = keys => { for (const [k, , span] of keys) { const w = wrong.get(k); wrong.set(k, w && Date.now() - w.t < span ? { n: w.n + 1, t: w.t } : { n: 1, t: Date.now() }); } }, clear = keys => { for (const [k] of keys) wrong.delete(k); };
-  const limits = (req, name) => [[`ip:${req.socket.remoteAddress}`, 10, MINUTE], [`name:${name.toLowerCase()}`, 20, 15 * MINUTE]];
+  const limits = (req, name) => [[req.device ? `device:${req.device}` : `ip:${req.socket.remoteAddress}`, 10, MINUTE], [`name:${name.toLowerCase()}`, 20, 15 * MINUTE]];
   const nameOf = b => String(b.name || '').trim().slice(0, 40), find = name => sql('SELECT * FROM users WHERE name=?').get(name);
   const need = (body, ...keys) => { if (body.password !== undefined) throw new Fail(400, 'This app is out of date. Reload it, then try again.'); for (const k of keys) if (!(k === 'salt' ? SALT : KEY).test(body[k] || '')) throw new Fail(400, 'Something was missing from that. Reload the page, then try again.'); };
   return {

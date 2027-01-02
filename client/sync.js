@@ -8,7 +8,7 @@ const { say } = globalThis.KakuekiAddress, ABLE = / KakuekiJoin\/1/, SOON = 5000
 
 // The phone apps and the desktop app each have their own way to carry a request. A phone that only visits a desktop app has none.
 export const canSync = () => ABLE.test(navigator.userAgent) && !!(S.user?.inside || (S.user?.desktop && S.user.owner && HOME.test(location.hostname)));
-export const app = (what, more = {}) => { const ios = globalThis.webkit?.messageHandlers?.kakuekiJoin; if (ios) return ios.postMessage({ what, ...more }); if (globalThis.KakuekiJoin?.ask) return globalThis.KakuekiJoin.ask({ what, ...more }); return what === 'call' ? api('carry', more) : Promise.resolve({}); };
+export const app = (what, more = {}) => { const ios = globalThis.webkit?.messageHandlers?.kakuekiJoin; if (ios) return ios.postMessage({ what, ...more }); if (globalThis.KakuekiJoin?.ask) return globalThis.KakuekiJoin.ask({ what, ...more }); return what === 'call' ? api('carry', more) : what === 'remote' ? api('remote', more) : Promise.resolve({}); };
 // One server, spoken to from here. at.cookie is the sign-in.
 export async function call(at, path, body) {
   let r; try { r = await app('call', { url: at.url, method: body ? 'POST' : 'GET', path: '/api/' + path, body: body ? JSON.stringify(body) : null, cookie: at.cookie || null }); } catch { r = { failed: 'timeout' }; }

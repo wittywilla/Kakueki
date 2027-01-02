@@ -36,6 +36,12 @@ Errors are `{ "error": "text for the person" }` with a 4xx or 5xx status. A POST
 
 **`GET /api/join/kept?id=`** (signed in): that backup, as an export. 404 if it's gone or someone else's.
 
+**`POST /api/join/device`** (signed in): `{ id, name }` lets this device use the server away from home. `id` is the device's public key, 64 hex digits. Only where `GET /api/join` says `remote: 1`, which ordinary servers don't yet (`remote/README.md`).
+- It works only at home: 403 from anywhere else. 409 if it's turned off, or if this account has 20 devices already.
+- The answer is `{ server: { id, at, out } }`, which the page hands to the app as it is.
+- `{ id, leave: true }` takes the device off the list. That works from anywhere.
+- `GET /api/join` also has `devices`, the ids of this account's own devices.
+
 **`GET /api/export`** has `app`, `format: 1`, `version` and `wallet` too, like the app's own export. Without the wallet, things bought in the shop would be lost on the way back.
 
 ## Checking the file
@@ -111,6 +117,8 @@ The pages can't reach another address, so the app carries their requests. It say
 | iOS | `webkit.messageHandlers.kakuekiJoin.postMessage({ what: 'call', … })` resolves to the answer |
 | Android | `KakuekiJoin.ask({ what: 'call', … })` gives a promise of the answer |
 | Desktop | the local server's `POST /api/carry`, for its owner only, and only in the desktop app (`server/carrier.js`) |
+
+Every app also answers `{ what: 'remote' }`. It gives `{ id, name, server, url, ever, state }`, where `state` is `off`, `looking`, `home`, `away` or `removed`, or `{}` if this app can't connect from away. `server: {…}` remembers a server that has just approved this device, and `server: null` forgets it. On a desktop that's `POST /api/remote`. While it's connected, `call` goes that way first, and the ordinary way only if nothing was sent.
 
 Phones also answer `{ what: 'can' }` with `{ camera }`, and `{ what: 'scan' }` with `{ text }` or `{}`.
 

@@ -1,4 +1,5 @@
 // Joining this server from an app that has progress of its own. server/JOINING.md describes every route here exactly, and the Rust server follows the same page.
+import { fromHome } from './home.js';
 import { combine, nothing, readBackup, settle, some, sum } from './carried.js';
 
 export const JOIN = 1, BIGGEST = 32e6, KEEP = 3;
@@ -7,7 +8,7 @@ const HOUR = 3600000;
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
 const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', watched: 'id,what,v,ts', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', rooms: 'place,name,look,things,ts', exams: 'id,level,ts,seconds,result' };
 
-export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, controls, lessonsOf, sync, stamps, loading, rooms, left = () => {} }) {
+export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, accounts, controls, lessonsOf, sync, stamps, loading, rooms, left = () => {}, remote = () => null }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
   const tries = new Map();
   const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); r.watched = r.watched.map(w => ({ ...w, v: JSON.parse(w.v) })); r.express = r.express.map(x => ({ ...x, splits: JSON.parse(x.splits) })); r.brought = loading.marks(u); for (const x of r.rooms) { x.look = JSON.parse(x.look); x.things = JSON.parse(x.things); } return r; };
@@ -36,7 +37,12 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
     putBack(user, of, id, token) { const old = sql('SELECT before FROM joins WHERE user=? AND id=?').get(user.id, of)?.before; if (!old) throw new Fail(404, 'That backup is gone.'); const got = readBackup(old, m => new Fail(400, m)); return tx(() => swapIn(fresh(user.id), got, id, 'undo', undefined, token)); },
     status: () => ({ join: JOIN, ...(name() && { name: name() }) }),
     routes: {
-      'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, sync: 1, copy: sync().copyOf(user), mine: mineOf(user), course: { ...course(), original: original() }, kept: kept(user.id) }),
+      'GET /api/join': ({ user }) => ({ join: JOIN, name: name(), version, sync: 1, copy: sync().copyOf(user), mine: mineOf(user), course: { ...course(), original: original() }, kept: kept(user.id), ...(remote()?.on && { remote: 1, devices: remote().ofPerson(user.id) }) }),
+      // Lets this device connect from away too, or stops that. Starting only works at home, because there it's sure where the request comes from. Stopping works from anywhere.
+      'POST /api/join/device': async ({ user, body, req, token }) => {
+        controls.need(user, token, 'server'); if (body.leave === true) { await remote()?.remove(body.id, user.id); return { ok: true }; }
+        if (!remote()?.on) throw new Fail(409, 'The server\'s owner hasn\'t turned this on.'); if (req.device || !fromHome(req)) throw new Fail(403, 'Do this while you\'re on your home network.'); return { server: await remote().allow(user, String(body.id || ''), body.name) };
+      },
       // how: "combine" keeps the best of both. "replace" puts the app's progress in place of what's here, and "undo" puts one of this server's own backups back. Everything happens in one go, or nothing does.
       'POST /api/join': async ({ user, body, req, token }) => {
         const { id, how } = body; if (!/^[\w-]{8,64}$/.test(id || '') || !['combine', 'replace', 'undo'].includes(how) || typeof (how === 'undo' ? body.of : body.file) !== 'string') throw new Fail(400, DAMAGED);

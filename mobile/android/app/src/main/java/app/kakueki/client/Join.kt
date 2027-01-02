@@ -26,6 +26,7 @@ class Join(private val app: MainActivity, private val quiet: () -> Boolean) {
         when (ask?.opt("what")) {
             "can" -> end(mapOf("camera" to app.camera))
             "scan" -> app.scan(quiet()) { end(if (it.isEmpty()) emptyMap() else mapOf("text" to it)) }
+            "remote" -> thread { val said = runCatching { Remote.answer(app, ask) }.getOrDefault(JSONObject()); web.post { reply("$id end $said") } }
             "call" -> call(web, ask, body, { reply("$id body $it") }, end)
             else -> reply("$id wrong ")
         }
@@ -40,7 +41,9 @@ class Join(private val app: MainActivity, private val quiet: () -> Boolean) {
         val go = { near: Boolean ->
             val online = app.online
             thread {
-                val found = carry(server, what, body, ask.optString("cookie"), online) { web.post { piece(it) } }
+                val cookie = if (ask.isNull("cookie")) "" else ask.optString("cookie")
+                val send = { it: String -> web.post { piece(it) }; Unit }
+                val found = (if (online) Remote.carry(app, ask.optString("url"), what, body, cookie, send) else null) ?: carry(server, what, body, cookie, online, send)
                 web.post { end(found["failed"]?.let { mapOf("failed" to app.permits.why("$it", near, quiet = true)) } ?: found) }
             }
             Unit
@@ -53,7 +56,7 @@ class Join(private val app: MainActivity, private val quiet: () -> Boolean) {
         const val MOST = 40_000_000
         private const val PIECE = 1_000_000
         private const val STATUS = "GET /api/status"
-        val CARRIED = setOf(STATUS, "POST /api/salt", "POST /api/login", "POST /api/signup", "POST /api/recover", "POST /api/logout", "GET /api/export", "GET /api/join", "POST /api/join", "POST /api/sync", "POST /api/sync/course", "POST /api/sync/line", "GET /api/controls", "POST /api/controls/on", "POST /api/controls/open", "POST /api/controls/stricter", "POST /api/controls/need", "POST /api/controls/close", "GET /api/erase", "POST /api/erase", "POST /api/erase/withdraw", "POST /api/report", "GET /api/reports/mine", "POST /api/stamps/picture")
+        val CARRIED = setOf(STATUS, "POST /api/salt", "POST /api/login", "POST /api/signup", "POST /api/recover", "POST /api/logout", "GET /api/export", "GET /api/join", "POST /api/join", "POST /api/join/device", "POST /api/sync", "POST /api/sync/course", "POST /api/sync/line", "GET /api/controls", "POST /api/controls/on", "POST /api/controls/open", "POST /api/controls/stricter", "POST /api/controls/need", "POST /api/controls/close", "GET /api/erase", "POST /api/erase", "POST /api/erase/withdraw", "POST /api/report", "GET /api/reports/mine", "POST /api/stamps/picture")
         private val COOKIE = Regex("kakueki_\\w+=[0-9a-f]+")
 
         /** One request, with no redirects followed and no cookie but the one given. The answer's text goes to `piece` as it arrives. */
@@ -90,7 +93,7 @@ class Join(private val app: MainActivity, private val quiet: () -> Boolean) {
         }
 
         /** False if there's too much. A piece never ends between the two halves of a character, because a half can't cross. */
-        private fun read(from: InputStream?, late: Long, piece: (String) -> Unit): Boolean {
+        fun read(from: InputStream?, late: Long, piece: (String) -> Unit): Boolean {
             val r = (from ?: return true).reader()
             val text = CharArray(PIECE)
             var n = 0

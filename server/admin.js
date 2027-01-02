@@ -4,6 +4,7 @@ import { join } from 'node:path';
 import { announce, loopback, phoneLink, whereabouts } from './home.js';
 import { createBackups } from './backups.js';
 import { createBringBack } from './bringback.js';
+import { createRemote } from './remote.js';
 import { createUpdates, CHANNELS } from './updates.js';
 import { recentLog } from './log.js';
 import { createReports } from './reports.js';
@@ -12,9 +13,10 @@ import { CAST } from '../client/cast.js';
 import { plain as plainText, hasJapanese } from '../client/text.js';
 
 const UNLOCK = 15 * 60000, RESTART = 75;
-export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, stamps, ownVoice, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null }) {
+export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts, erase, lessons, stamps, ownVoice, refresh, course, voice, recordings, listening, extras, held = [], controls, apart, envSignup, github, secure = false, address = () => null, remote: away = {} }) {
   const backups = createBackups(db, dataDir), bring = createBringBack({ db, tx, Fail, apart }), updates = createUpdates({ root, db, ...github }), file = join(dataDir, 'server.json'), started = Date.now(), unlocked = new Map(); let busy = false;
   const conf = { channel: 'alpha', signup: false, autoBackup: true, passOn: false, home: false, name: '', original: false, ...(existsSync(file) ? JSON.parse(readFileSync(file, 'utf8')) : {}) }, save = () => { writeFileSync(file + '.new', JSON.stringify(conf, null, 2)); renameSync(file + '.new', file); };
+  const remote = away.program ? createRemote({ db, sql, Fail, dataDir, conf, save, address, ...away }) : null;
   const ownerId = () => sql('SELECT min(id) id FROM users').get().id, isOwner = u => !!u && u.id === ownerId();
   const canRestart = () => process.env.KAKUEKI_STARTER === '1' || process.env.KAKUEKI_RESTARTS === '1';
   const restart = () => { setTimeout(() => { try { db.close(); } catch {} process.exit(RESTART); }, 400); };
@@ -30,13 +32,13 @@ export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts,
   const open = {
     ...stamps.open,
     'GET /api/admin/nearby': async () => ({ link: await phoneLink({ host: address()?.address, secure }), name: known?.name || null, listening: !loopback(address()?.address) }),
-    'GET /api/admin': ({ token, user }) => {
+    'GET /api/admin': async ({ token, user }) => {
       let free = null; try { const s = statfsSync(dataDir); free = s.bavail * s.bsize; } catch {}
       return {
         look: JSON.parse(user.settings).serverLook === 'plain' ? 'plain' : 'kawaii', unlocked: (unlocked.get(token) || 0) > Date.now(), version: updates.version, commit: updates.commit?.slice(0, 7) || null, started, node: process.version, system: `${process.platform} ${process.arch}`, free, canRestart: canRestart(), net: whereabouts(),
         channel: conf.channel, channels: CHANNELS, updateBlocked: updates.blocked(), canGoBack: updates.canGoBack(), signup: conf.signup || envSignup, envSignup, autoBackup: conf.autoBackup, home: conf.home, name: conf.name, original: conf.original, secure,
         course: course(), lessons: lessons.list(), designs: sql('SELECT count(*) n FROM stamp_designs').get().n, own: lessons.own(), backups: backups.list(), log: recentLog(150), voices: null,
-        ...erase.modes(), erasures: erase.count(),
+        ...(remote && { remote: await remote.view() }), ...erase.modes(), erasures: erase.count(),
         reports: reports.count(), newReports: reports.fresh(),
         users: sql('SELECT u.id, u.name, u.created, (SELECT max(ts) FROM reviews WHERE user=u.id) last FROM users u ORDER BY u.id').all().map((u, i) => ({ ...u, owner: i === 0, controls: controls.summary(u.id) })),
       };
@@ -67,6 +69,8 @@ export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts,
     'GET /api/admin/issue': ({ url }) => { const r = reports.get(url.searchParams.get('id')), near = recentLog().filter(l => l.level !== 'info' && Math.abs(l.ts - r.ts) < 30 * 60000).slice(-30); return { ...reports.link(r.id), logs: r.logs || '', server: near.map(l => `${new Date(l.ts).toISOString().slice(11, 19)} ${l.text}`).join('\n'), version: `Kakueki ${updates.version}${updates.commit ? ` (${updates.commit.slice(0, 7)})` : ''}, ${process.platform} ${process.arch}, Node ${process.version}` }; },
     'POST /api/admin/report': ({ body }) => (body.send === 'github' ? reports.send(body.id, { all: true, ...(typeof body.text === 'string' && { text: body.text.slice(0, 2000) }) }) : typeof body.write === 'string' ? reports.link(body.id, body.write.slice(0, 2000)) : reports.change(body)),
     'POST /api/admin/check-update': async () => later(() => updates.check(conf.channel)),
+    // Answering the one-time invitation doesn't need the password. Everything else does.
+    ...(remote && { 'POST /api/admin/remote': ({ body, token, req }) => { if (body.do !== 'invited' && !((unlocked.get(token) || 0) > Date.now())) throw new Fail(423, 'Enter your password to make changes.'); return remote.change(body, req); } }),
     'POST /api/admin/unlock': async ({ body, user, token, req }) => {
       accounts.need(body, 'key'); await accounts.confirm(user, body.key, req);
       for (const [k, t] of unlocked) if (t < Date.now()) unlocked.delete(k); unlocked.set(token, Date.now() + UNLOCK); return { ok: true };
@@ -112,7 +116,7 @@ export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts,
   const FREELY = new Set(['GET /api/admin', 'GET /api/admin/nearby', 'GET /api/admin/voice', 'POST /api/admin/unlock', 'POST /api/admin/controls']);
   const tick = () => { reports.retry().catch(() => {}); try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
   return {
-    isOwner, addReport: reports.add, retryReports: reports.retry, myReports: reports.mine, conf: () => conf, backups: backups.list, dropBackups: () => { for (const b of backups.list()) backups.remove(b.name); }, daily: () => conf.autoBackup, name: () => conf.name, original: () => conf.original,
+    isOwner, addReport: reports.add, retryReports: reports.retry, myReports: reports.mine, remote, conf: () => conf, backups: backups.list, dropBackups: () => { for (const b of backups.list()) backups.remove(b.name); }, daily: () => conf.autoBackup, name: () => conf.name, original: () => conf.original,
     // The desktop app only ever answers on its own computer. Elsewhere, the owner can let the home network in from the server page. A trial run of an update never does.
     host: asked => (process.env.KAKUEKI_DESKTOP === '1' ? '127.0.0.1' : conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
     greet: async () => { if (process.env.KAKUEKI_DESKTOP === '1' || process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },
