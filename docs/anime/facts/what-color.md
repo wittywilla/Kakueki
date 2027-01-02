@@ -16,7 +16,7 @@
 - There is one more chameleon at the end: small and white (4:159-167).
 
 ## People
-- Sakai is the night guard: "they", dark suit, blue tie, blue cap.
+- Sakai is the guard, who works some days and some nights: "they", dark suit, blue tie, blue cap.
 - Iro is a chameleon. The name is first said in episode 2 (2:83).
 - Haru and Maimai are visitors.
 - Iro says サカイ さん (3:125).

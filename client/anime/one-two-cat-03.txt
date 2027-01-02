@@ -32,7 +32,7 @@
 @ word ねこ | a cat
 @ word だれ | who
 % なな 、 はち 、 きゅう 、 じゅう | Seven, Eight, Nine, Ten
-[park wide] A fine afternoon in the park. Mike faces a big tree with both eyes shut. Haru and Maimai are behind Mike, ready to run.
+[park wide] A fine afternoon in the park. Mike stands by a big tree with both eyes shut. Haru and Maimai are behind Mike, ready to run.
 * noise birds
 + tree 300 100 88 back
 mike 262 proud back=1

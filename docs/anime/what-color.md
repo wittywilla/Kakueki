@@ -11,12 +11,12 @@ The fact sheet, with the episode and line for each fact, is [facts/what-color.md
 
 **The question:** Why can't the chameleon hide?
 
-Iro lives in an art museum and tries to match the pictures, always one too late. Sakai, the night guard, sees everything and is afraid of the dark. Iro can match a picture, but never for long: the colors Iro can't stop show how Iro feels.
+Iro lives in an art museum and tries to match the pictures, always one too late. Sakai, the guard, sees everything and is afraid of the dark. Iro can match a picture, but never for long: the colors Iro can't stop show how Iro feels.
 
 | Who | Figure, voice | Wants | Hides |
 | --- | --- | --- | --- |
 | **Iro** (イロ), a chameleon, "they" | props `x0cham…`, `x0hide…`; G, always heard `off` | Not to be seen | That they'd like to be seen |
-| **Sakai** (サカイ), the night guard, "they" | clerk, C | A quiet night | A fear of the dark |
+| **Sakai** (サカイ), the guard, "they" | clerk, C | A quiet night | A fear of the dark |
 | **Haru**, **Maimai** | themselves: B, T | | |
 
 **The heart of it:** you don't have to match the wall to belong on it.

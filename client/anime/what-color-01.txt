@@ -24,7 +24,7 @@
 @ word うみ | the sea
 @ word レモン | a lemon
 % あか | Red
-[museum wide] A museum, after everybody has gone home. Sakai, the night guard, looks at a big red picture.
+[museum wide] A museum, after everybody has gone home. Sakai, the guard, looks at a big red picture.
 + x0nightpane 318 124 92 back
 + x0wallred 216 192 100 back
 + x0hidered 216 140 90 back
