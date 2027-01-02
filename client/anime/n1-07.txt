@@ -106,11 +106,11 @@
 jii 92 sad hat=flat hold=n1crewlist,both,40
 mei 250 shock gloves=1
 * wait 1.6
-源> 月島[つきしま] さん 。 … あんた に 、 返[かえ]す もの が ある 。 | Tsukishima. ...(I) have something to return to you.
+源> 月島[つきしま] さん 。 … あんた に 、 返[かえ]す もの が ある 。 | {月島 Tsukishima}. ...(I) {ある have} {もの something} to {返す return} to {あんた you}.
 * wait 1
 * camera in to=mei zoom=1.9 in=0
 mei puzzled
-月島> この 大[おお]きさ 。 この 罫線[けいせん] 。 | This size. These ruled lines. | think
+月島> この 大[おお]きさ 。 この 罫線[けいせん] 。 | {この#1 This} {大きさ size}. {この#2 These} {罫線 ruled lines}. | think
 [library mid] Tsukishima has opened the old crew ledger on the desk, at the place where a page is missing.
 * clock none
 * noise reading
@@ -127,29 +127,29 @@ mei 130 plain gloves=1 hold=n1crewlist,both,34
 * move leaf 246 100 in=1.8
 * sound paper
 * wait 1.6
-月島> … 合[あ]った 。 一[いち]ミリ も 、 ずれて いない=いる 。 | ...(It) fits. Not off by even a millimeter. | think
+月島> … 合[あ]った 。 一[いち]ミリ も 、 ずれて いない=いる 。 | ...(It) {合った fits}. {ずれて+いない Not off} by {も even} {一ミリ a millimeter}. | think
 * wait 1
 [n1lineday mid] Tsukishima stands at the window. Her voice is quiet. Gen has taken his cap off.
 * noise birds
 jii 92 sad
 mei 250 plain gloves=1
 * wait 1
-月島> 記録[きろく] を 切[き]り取[と]る の は 、 紙[かみ] に 嘘[うそ] を つかせる こと です 。 | Cutting out a record is making paper tell a lie.
+月島> 記録[きろく] を 切[き]り取[と]る の は 、 紙[かみ] に 嘘[うそ] を つかせる こと です 。 | {切り取る Cutting out} a {記録 record} {です is} {つかせる making} {紙 paper} tell a {嘘 lie}.
 jii plain
 * camera in to=jii zoom=1.8 in=0
 * wait 1.2
-源> 嘘[うそ] は 、 つかせとらん 。 黙[だま]らせた ん だ 。 | (I) didn't make (it) lie. I made it keep quiet.
+源> 嘘[うそ] は 、 つかせとらん 。 黙[だま]らせた ん だ 。 | (I) {つかせとらん didn't make} (it) {嘘 lie}. I {黙らせた made} it {黙らせた keep quiet}.
 * wait .8
 mei angry
 * camera in to=mei zoom=1.8 in=0
-月島> 同[おな]じ こと です 。 … 少[すく]なく とも 、 探[さが]す 人間[にんげん] に とって=とる は 。 | (It) is the same thing. ...At least, for the person who searches.
+月島> 同[おな]じ こと です 。 … 少[すく]なく とも 、 探[さが]す 人間[にんげん] に とって=とる は 。 | (It) {です is} the {同じ same} {こと thing}. ...{少なく+とも At least}, for the {人間 person} who {探す searches}.
 * wait 1.6
 [n1lineday wide] Gen sits down on the sill. Mike comes and sits beside him.
 * noise birds
 jii 110 sad pose=sit g=170 k=.72
 mike 250 plain from=right by=walk in=1.4 g=150 k=.62
 * wait .8
-源> 次[つぎ] の 日[ひ] に 、 監査[かんさ] が 入[はい]る と 聞[き]いて=聞く な 。 慌[あわ]てて=慌てる 、 前[まえ] の 晩[ばん] に 切[き]った=切る 。 | (I) heard that an inspection was coming the next day, you see. In a panic, I cut (it) the night before.
+源> 次[つぎ] の 日[ひ] に 、 監査[かんさ] が 入[はい]る と 聞[き]いて=聞く な 。 慌[あわ]てて=慌てる 、 前[まえ] の 晩[ばん] に 切[き]った=切る 。 | (I) {聞いて heard} that an {監査 inspection} {入る was coming} the {次 next} {日 day}, you see. {慌てて In a panic}, I {切った cut} (it) the {晩 night} {前 before}.
 mike plain
 * wait .8
 [n1lineday mid] Gen looks down at his own hands. Tsukishima's face has changed a little.
@@ -157,28 +157,28 @@ mike plain
 jii 92 plain
 mei 250 puzzled gloves=1
 * mark heads
-?> 源 | その 紙[かみ] が 見[み]つかれば 、 何人[なんにん] も の 首[くび] が 飛[と]ぶ ところ=所 だった=です 。 | If that paper had been found, a number of heads would have rolled. | 月島
-- right | ご自分[じぶん] の ため で は なく=ない 、 乗務員[じょうむいん] を かばう ため だった=です ん です ね 。 | So (it) wasn't for yourself, but to protect the crew.
-- near | 乗務員[じょうむいん] を 、 かくまう ため だった=です ん です ね 。 | So (it) was to hide the crew. | かくまう ？ いや 、 うち=家 の 押[お]し入[い]れ に 、 車掌[しゃしょう] は おらん よ 。 | Hide (them)? No, there's no conductor in our closet.
-- wrong | 首[くび] が 、 飛[と]んだ ん です か 。 どちら へ 。 | The heads rolled? Where to? | … あんた 、 疲[つか]れとる な 。 | ...You're tired, aren't you?
+?> 源 | その 紙[かみ] が 見[み]つかれば 、 何人[なんにん] も の 首[くび] が 飛[と]ぶ ところ=所 だった=です 。 | If {その that} {紙 paper} {見つかれば had been found}, {何人+も a number of} {首 heads} {飛ぶ+ところ+だった would have rolled}. | 月島
+- right | ご自分[じぶん] の ため で は なく=ない 、 乗務員[じょうむいん] を かばう ため だった=です ん です ね 。 | So (it) {で+は+なく wasn't} {ため#1 for} {ご自分 yourself}, but {ため#2 to} {かばう protect} the {乗務員 crew}.
+- near | 乗務員[じょうむいん] を 、 かくまう ため だった=です ん です ね 。 | So (it) {だった was} {ため to} {かくまう hide} the {乗務員 crew}. | かくまう ？ いや 、 うち=家 の 押[お]し入[い]れ に 、 車掌[しゃしょう] は おらん よ 。 | {かくまう Hide} (them)? {いや No}, {おらん there's no} {車掌 conductor} in {うち our} {押し入れ closet}.
+- wrong | 首[くび] が 、 飛[と]んだ ん です か 。 どちら へ 。 | The {首 heads} {飛んだ rolled}? {どちら Where} {へ to}? | … あんた 、 疲[つか]れとる な 。 | ...{あんた You}'re {疲れとる tired}, {な aren't you}?
 jii plain
 * camera in to=jii zoom=1.8 in=0
 * wait 1.2
-源> 無断[むだん] で 走[はし]らせた 列車[れっしゃ] だ 。 俺[おれ] 一人[ひとり] なら いざ 知[し]らず 、 話[はなし] に 乗[の]って=乗る くれた=くれる 連中[れんちゅう] に は 、 家族[かぞく] が いた=いる 。 | (It) was a train run without permission. If it were only me, fine, but the ones who went along with (it) had families.
+源> 無断[むだん] で 走[はし]らせた 列車[れっしゃ] だ 。 俺[おれ] 一人[ひとり] なら いざ 知[し]らず 、 話[はなし] に 乗[の]って=乗る くれた=くれる 連中[れんちゅう] に は 、 家族[かぞく] が いた=いる 。 | (It) {だ was} a {列車 train} {走らせた run} {無断 without permission}. {なら If} it were {一人 only} {俺 me}, {いざ+知らず fine}, but the {連中 ones} who {話+乗って+くれた went along with} (it) {いた had} {家族 families}.
 * wait 1
 [library mid] Tsukishima has picked up her pencil.
 * noise birds
 mei 150 plain gloves=1 down,hold hold=n1pencil,r,52
-月島> … 何人[なんにん] 、 いらした ん です か 。 | ...How many were there?
+月島> … 何人[なんにん] 、 いらした ん です か 。 | ...{何人 How many} {いらした were there}?
 [n1lineday mid] Gen counts them off, looking up at the ceiling.
 * noise birds
 jii 92 plain
 mei 250 plain gloves=1
-源> 運転士[うんてんし] に 、 車掌[しゃしょう] に 、 踏切番[ふみきりばん] 。 それ から 、 駅[えき] の 明[あ]かり を 、 消[け]さず に いて=いる くれた=くれる 人[ひと] が 一人[ひとり] 。 | The driver, the conductor, the crossing keeper. And one person who kindly didn't turn off the station lights.
-月島> その方々[かたがた] の お名前[なまえ] は 。 | And those people's names?
+源> 運転士[うんてんし] に 、 車掌[しゃしょう] に 、 踏切番[ふみきりばん] 。 それ から 、 駅[えき] の 明[あ]かり を 、 消[け]さず に いて=いる くれた=くれる 人[ひと] が 一人[ひとり] 。 | The {運転士 driver}, the {車掌 conductor}, the {踏切番 crossing keeper}. {それ+から And} {一人 one} {人 person} who {くれた kindly} {消さず didn't turn off} the {駅 station} {明かり lights}.
+月島> その方々[かたがた] の お名前[なまえ] は 。 | And {その方々 those people's} {お名前 names}?
 jii happy
 * camera in to=jii zoom=1.8 in=0
-源> 忘[わす]れた=忘れる 。 | (I) forgot.
+源> 忘[わす]れた=忘れる 。 | (I) {忘れた forgot}.
 * wait 1
 * camera home in=0
 mei smug
@@ -191,44 +191,44 @@ mei 112 plain gloves=1 hold=n1crewlist,both,44
 + desk 236 206 120
 + lamp 304 180 70
 * wait 1.2
-月島> 乗客[じょうきゃく] 名簿[めいぼ] 。 車掌[しゃしょう] の 字[じ] だ 。 … 五行[ごぎょう] しか ない 。 | The passenger list. The conductor's writing. ...There are only five lines. | think
+月島> 乗客[じょうきゃく] 名簿[めいぼ] 。 車掌[しゃしょう] の 字[じ] だ 。 … 五行[ごぎょう] しか ない 。 | The {乗客 passenger} {名簿 list}. The {車掌 conductor's} {字 writing}. ...There {しか+ない are only} {五行 five lines}. | think
 [tabletop close] The page, close up. Three names have a red tick beside them. The fourth has been crossed out. The last line has a dark stain over it.
 * clock none
 * noise reading
 + n1crewlist 170 104 200
 * wait 2
-月島> 谷[たに] トメ 。 小沢[おざわ] ヨシオ 。 … 水野[みずの] 、 澄子[すみこ] 。 | Tome Tani. Yoshio Ozawa. ...Sumiko Mizuno. | think
+月島> 谷[たに] トメ 。 小沢[おざわ] ヨシオ 。 … 水野[みずの] 、 澄子[すみこ] 。 | {トメ Tome} {谷 Tani}. {ヨシオ Yoshio} {小沢 Ozawa}. ...{澄子 Sumiko} {水野 Mizuno}. | think
 * mark sumiko
 * wait 1.2
-月島> 澄子[すみこ] 。 源[げん] さん が 、 私[わたし] を 呼[よ]び間違[まちが]える 名前[なまえ] 。 | Sumiko. The name Gen calls me by mistake. | think
+月島> 澄子[すみこ] 。 源[げん] さん が 、 私[わたし] を 呼[よ]び間違[まちが]える 名前[なまえ] 。 | {澄子 Sumiko}. The {名前 name} {源 Gen} {呼び間違える calls} {私 me} {呼び間違える by mistake}. | think
 * wait 1.2
 [n1village wide time=night cut=fade] The village station, fifty years ago, under a full moon. The conductor stands on the short platform with a paper in his hand. A path climbs the hill behind him, to one lit window.
 * clock none
 * noise crickets
 clerk 134 plain wear=uniform hat=rail hold=paper,both
 * wait 2
-車掌> お名前[なまえ] を 、 お呼[よ]び=呼ぶ します=する 。 … 谷[たに] トメ 様[さま] 。 | (I) will call your names. ...Ms. Tome Tani.
+車掌> お名前[なまえ] を 、 お呼[よ]び=呼ぶ します=する 。 … 谷[たに] トメ 様[さま] 。 | (I) {お呼び+します will call} {お名前 your names}. ...Ms. {トメ Tome} {谷 Tani}.
 * wait 1
-車掌> 小沢[おざわ] ヨシオ 様[さま] 。 … はい 、 ラジオ も 、 ご一緒[いっしょ] です ね 。 | Yoshio Ozawa. ...Yes, the radio is with (you) too, I see.
+車掌> 小沢[おざわ] ヨシオ 様[さま] 。 … はい 、 ラジオ も 、 ご一緒[いっしょ] です ね 。 | {ヨシオ Yoshio} {小沢 Ozawa}. ...{はい Yes}, the {ラジオ radio} {です is} {ご一緒 with} (you) {も too}, I see.
 [n1village mid time=night] The conductor waits for an answer, and then makes a tick with a red pencil.
 * noise crickets
 clerk 128 plain wear=uniform hat=rail down,out hold=redpencil,r,60
 * wait 1
-車掌> 水野[みずの] 澄子[すみこ] 様[さま] 。 | Ms. Sumiko Mizuno.
+車掌> 水野[みずの] 澄子[すみこ] 様[さま] 。 | Ms. {澄子 Sumiko} {水野 Mizuno}.
 * wait 1.6
 * sound paper
-車掌> … 水野[みずの] 作造[さくぞう] 様[さま] 。 | ...Mr. Sakuzo Mizuno.
+車掌> … 水野[みずの] 作造[さくぞう] 様[さま] 。 | ...Mr. {作造 Sakuzo} {水野 Mizuno}.
 * noise none
 * wait 2.6
 clerk sad
-車掌> … 作造[さくぞう] 様[さま] 。 | ...Mr. Sakuzo.
+車掌> … 作造[さくぞう] 様[さま] 。 | ...Mr. {作造 Sakuzo}.
 * wait 2
 [n1village wide time=night] Nobody has come down the path. The conductor looks at his watch. One window is still lit, at the top of the hill.
 * noise crickets
 clerk 134 sad wear=uniform hat=rail down,hold hold=stopwatch,r
 * wait 1.6
 * sound clock-tick
-車掌> … 定刻[ていこく] まで 、 あと 一分[いっぷん] 。 | ...One minute until the scheduled time.
+車掌> … 定刻[ていこく] まで 、 あと 一分[いっぷん] 。 | ...{一分 One minute} {まで until} the {定刻 scheduled time}.
 * mark minute
 * wait 2
 [n1lineday mid] Gen stares at his own hands. Tsukishima lowers the page.
@@ -236,42 +236,42 @@ clerk 134 sad wear=uniform hat=rail down,hold hold=stopwatch,r
 jii 92 sad
 mei 250 sad gloves=1 hold=n1crewlist,both,30
 * wait 1.2
-源> 車掌[しゃしょう] は な 、 一人[ひとり] ずつ 、 声[こえ] に 出[だ]して=出す 呼[よ]んだ そう だ 。 来[こ]ない=来る と 分[わ]かって=分かる いる 人[ひと] の 名前[なまえ] も 。 | The conductor, they say, called (them) one by one, out loud. Even the name of somebody (he) knew wasn't coming.
+源> 車掌[しゃしょう] は な 、 一人[ひとり] ずつ 、 声[こえ] に 出[だ]して=出す 呼[よ]んだ そう だ 。 来[こ]ない=来る と 分[わ]かって=分かる いる 人[ひと] の 名前[なまえ] も 。 | The {車掌 conductor}, {そう they say}, {呼んだ called} (them) {一人+ずつ one by one}, {声+に+出して out loud}. {も Even} the {名前 name} of {人 somebody} (he) {分かって+いる knew} {来ない wasn't coming}.
 mei plain
-月島> … 消[け]す 線[せん] まで 、 まっすぐ です 。 | ...Even the line crossing (it) out is straight.
+月島> … 消[け]す 線[せん] まで 、 まっすぐ です 。 | ...{まで Even} the {線 line} {消す crossing} (it) {消す out} {です is} {まっすぐ straight}.
 jii plain
-源> ああ 。 雑[ざつ] に 消[け]せる 名前[なまえ] じゃ ない 。 | Yeah. (It) isn't a name to be crossed out carelessly.
+源> ああ 。 雑[ざつ] に 消[け]せる 名前[なまえ] じゃ ない 。 | {ああ Yeah}. (It) {じゃ+ない isn't} a {名前 name} to be {消せる crossed out} {雑+に carelessly}.
 * mark crossed
 * wait 1.6
 [n1lineday wide] Gen has moved over on the sill. There's a little color in his face again.
 * noise birds
 jii 104 plain pose=sit g=170 k=.72
 mike 250 plain g=150 k=.62
-源> トメ さん は な 、 渡[わた]し舟[ぶね] の 婆[ばあ]さん だ 。 船賃[ふなちん] を 、 大根[だいこん] で 受[う]け取[と]った=受け取る 。 | Tome, you know, was the old ferry lady. (She) took the fares in radishes.
-月島> 大根[だいこん] で … 。 | In radishes... | off
+源> トメ さん は な 、 渡[わた]し舟[ぶね] の 婆[ばあ]さん だ 。 船賃[ふなちん] を 、 大根[だいこん] で 受[う]け取[と]った=受け取る 。 | {トメ Tome}, you know, {だ was} the {婆さん old} {渡し舟 ferry} {婆さん lady}. (She) {受け取った took} the {船賃 fares} in {大根 radishes}.
+月島> 大根[だいこん] で … 。 | In {大根 radishes}... | off
 jii happy
-源> 一本[いっぽん] で 、 往復[おうふく] 。 半分[はんぶん] なら 、 片道[かたみち] だ 。 | With one, a round trip. With half, one way.
+源> 一本[いっぽん] で 、 往復[おうふく] 。 半分[はんぶん] なら 、 片道[かたみち] だ 。 | With {一本 one}, a {往復 round trip}. With {半分 half}, {片道 one way}.
 * wait .8
 [library mid] Tsukishima can't help it: she's writing that down.
 * noise birds
 mei 150 happy gloves=1 down,out hold=n1pencil,r,52
-月島> 帰[かえ]り=帰る の 分[ぶん] を 、 先[さき] に 食[た]べて=食べる しまった=しまう 人[ひと] は 。 | What about somebody who ate the return fare first?
-源> 泳[およ]いだ 。 | (They) swam. | off
+月島> 帰[かえ]り=帰る の 分[ぶん] を 、 先[さき] に 食[た]べて=食べる しまった=しまう 人[ひと] は 。 | What about {人 somebody} who {食べて+しまった ate} the {帰り return} {分 fare} {先 first}?
+源> 泳[およ]いだ 。 | (They) {泳いだ swam}. | off
 mei laugh
 * wait 1.2
 [n1lineday mid] Gen's smile stays where it is, but his eyes go back to the track.
 * noise birds
 jii 170 happy
-源> ヨシオ は 、 ラジオ を 抱[だ]いて 乗[の]った=乗る 。 山[やま] を 越[こ]える まで 、 ずっと 、 村[むら] の 天気[てんき] 予報[よほう] を 聞[き]いて=聞く いた=いる そう だ 。 | Yoshio got on hugging a radio. They say (he) listened to the village weather forecast all the way over the mountain.
+源> ヨシオ は 、 ラジオ を 抱[だ]いて 乗[の]った=乗る 。 山[やま] を 越[こ]える まで 、 ずっと 、 村[むら] の 天気[てんき] 予報[よほう] を 聞[き]いて=聞く いた=いる そう だ 。 | {ヨシオ Yoshio} {乗った got on} {抱いて hugging} a {ラジオ radio}. {そう They say} (he) {聞いて+いた listened} to the {村 village} {天気 weather} {予報 forecast} {ずっと all the way} {越える over} the {山 mountain}.
 * wait 1
 jii sad
-源> もう 、 天気[てんき] の 要[い]らない=要る 村[むら] の 、 な 。 | (For) a village that doesn't need weather anymore, you know.
+源> もう 、 天気[てんき] の 要[い]らない=要る 村[むら] の 、 な 。 | (For) a {村 village} that {要らない doesn't need} {天気 weather} {もう anymore}, you know.
 * wait 1.6
 [tabletop close] The last line of the page, very large. Under the stain, nothing can be read. At the end of the line are three small characters, and a single tick.
 * noise none
 + n1crewlist 154 -92 420
 * wait 1.6
-月島> 五行目[ごぎょうめ] 。 染[し]み で 、 名前[なまえ] が 読[よ]めない=読む 。 その 後[うし]ろ に 、 「 外一名[ほかいちめい] 」 。 | The fifth line. The name can't be read because of a stain. After it, "one other." | think
+月島> 五行目[ごぎょうめ] 。 染[し]み で 、 名前[なまえ] が 読[よ]めない=読む 。 その 後[うし]ろ に 、 「 外一名[ほかいちめい] 」 。 | The {五行目 fifth line}. The {名前 name} {読めない can't be read} {で because of} a {染み stain}. {その+後ろ After it}, "{外一名 one other}." | think
 * mark other
 * wait 1
 [library mid] Tsukishima works it out, drawing in the air. Mike watches her.
@@ -279,10 +279,10 @@ jii sad
 mei 116 puzzled gloves=1 down,point
 mike 290 plain g=196 k=1.1
 * wait .8
-月島> 名前[なまえ] の ある 人[ひと] と 、 ほか に 一人[ひとり] 。 この 行[ぎょう] は 、 二人[ふたり] 分[ぶん] だ 。 | A person with a name, and one other. This line is for two people. | think
+月島> 名前[なまえ] の ある 人[ひと] と 、 ほか に 一人[ひとり] 。 この 行[ぎょう] は 、 二人[ふたり] 分[ぶん] だ 。 | A {人 person} {ある with} a {名前 name}, {と and} {一人 one} {ほか other}. {この This} {行 line} {だ is} {分 for} {二人 two people}. | think
 * wait 1
 mei shock
-月島> なのに 、 印[しるし] は 、 一[ひと]つ しか ない 。 | Yet there's only one mark. | think
+月島> なのに 、 印[しるし] は 、 一[ひと]つ しか ない 。 | {なのに Yet} there's {しか only} {一つ one} {印 mark}. | think
 * wait 1.6
 ?? 五行目[ごぎょうめ] の 記録[きろく] から 、 どんな こと が 考[かんが]えられる=考える か 。 | 二人[ふたり] の うち=内 、 乗[の]った=乗る の は 一人[ひとり] だけ だった=です 。 | 二人[ふたり] と も 、 列車[れっしゃ] に 間[ま]に合[あ]って 乗[の]った=乗る 。 | 車掌[しゃしょう] が 、 一人[ひとり] を 二回[にかい] 数[かぞ]えて=数える しまった=しまう 。
 = other | 外一名 after a name means one more person, so the line is for two. It only has one tick. | What does the fifth line of the list suggest?
@@ -296,8 +296,8 @@ mei 130 plain gloves=1
 + n1ledgergap 196 150 34
 + n1crewlist 258 148 30
 * wait 1.4
-月島> 戻[もど]せば 、 源[げん] さん の した=する こと が 、 記録[きろく] に 残[のこ]る 。 | If (I) put (it) back, what Gen did stays on record. | think
-月島> 戻[もど]さなければ 、 この 五行[ごぎょう] は 、 また 五十年[ごじゅうねん] 、 黙[だま]る 。 | If (I) don't put (it) back, these five lines will be silent for another fifty years. | think
+月島> 戻[もど]せば 、 源[げん] さん の した=する こと が 、 記録[きろく] に 残[のこ]る 。 | If (I) {戻せば put} (it) {戻せば back}, {こと what} {源 Gen} {した did} {残る stays} on {記録 record}. | think
+月島> 戻[もど]さなければ 、 この 五行[ごぎょう] は 、 また 五十年[ごじゅうねん] 、 黙[だま]る 。 | If (I) {戻さなければ don't put} (it) {戻さなければ back}, {この these} {五行 five lines} {黙る will be silent} for {また another} {五十年 fifty years}. | think
 * wait 1
 [library mid] Mike sits on the desk beside the page. Tsukishima bends down to them.
 * clock none
@@ -305,14 +305,14 @@ mei 112 puzzled gloves=1
 + desk 236 206 120
 mike 240 plain g=184 k=1.1
 + n1crewlist 284 184 26
-月島> ミケ 。 記録係[きろくがかり] と して=する 正[ただ]しい の は 、 どちら でしょう 。 | Mike. As an archivist, which one is right?
-ミケ> ニャー 。 | Meow.
+月島> ミケ 。 記録係[きろくがかり] と して=する 正[ただ]しい の は 、 どちら でしょう 。 | {ミケ Mike}. {と+して As} an {記録係 archivist}, {どちら which one} {でしょう is} {正しい right}?
+ミケ> ニャー 。 | {ニャー Meow}.
 * wait .8
 mei tired
-月島> … では 、 人[ひと] と して=する は 。 | ...Then, as a person?
+月島> … では 、 人[ひと] と して=する は 。 | ...{では Then}, {と+して as} a {人 person}?
 * wait 1.2
 mike sleepy
-月島> そこ は 、 自分[じぶん] で 考[かんが]えろ 、 と 。 | "Think about that part yourself," (you say).
+月島> そこ は 、 自分[じぶん] で 考[かんが]えろ 、 と 。 | "{考えろ Think} about {そこ that part} {自分 yourself}," (you say).
 * wait 1
 [n1linedusk mid time=evening] Gen has put his cap back on. He speaks before she can.
 * clock 17:20
@@ -320,17 +320,17 @@ mike sleepy
 jii 92 plain hat=flat
 mei 250 puzzled gloves=1
 * wait .8
-源> 戻[もど]して=戻す くれ=くれる 。 | Put (it) back.
+源> 戻[もど]して=戻す くれ=くれる 。 | {戻して+くれ Put} (it) {戻して+くれ back}.
 mei shock
 * wait .8
-月島> … よろしい ん です か 。 源[げん] さん の お名前[なまえ] に 、 傷[きず] が つきます 。 | ...Is that all right? Your name will be damaged.
+月島> … よろしい ん です か 。 源[げん] さん の お名前[なまえ] に 、 傷[きず] が つきます 。 | ...{です Is} (that) {よろしい all right}? {源 Your} {お名前 name} {傷+つきます will be damaged}.
 mei puzzled
 jii happy
-源> 八十[はちじゅう] だ ぞ 。 傷[きず] の 一[ひと]つ や 二[ふた]つ 、 模様[もよう] の うち=内 だ 。 | (I) am eighty, you know. A scar or two is part of the pattern.
+源> 八十[はちじゅう] だ ぞ 。 傷[きず] の 一[ひと]つ や 二[ふた]つ 、 模様[もよう] の うち=内 だ 。 | (I) {だ#1 am} {八十 eighty}, you know. A {傷 scar} {一つ+や+二つ or two} {だ#2 is} {うち part} of the {模様 pattern}.
 * wait 1.2
 jii plain
 mei sad
-源> あの 人[ひと]たち の 名前[なまえ] は 、 俺[おれ] の もの じゃ ない 。 五十年[ごじゅうねん] 、 借[か]りっぱなし だった=です 。 | Those people's names aren't mine. (I) have had (them) on loan for fifty years.
+源> あの 人[ひと]たち の 名前[なまえ] は 、 俺[おれ] の もの じゃ ない 。 五十年[ごじゅうねん] 、 借[か]りっぱなし だった=です 。 | {あの Those} {人たち people's} {名前 names} {じゃ+ない aren't} {俺 mine}. (I) {借りっぱなし have had} (them) {借りっぱなし on loan} for {五十年 fifty years}.
 * mark loan
 * wait 1.6
 [library mid time=evening] A knock. Director Sasaki stands in the doorway. The page is in Tsukishima's hand, and there's no time to hide it.
@@ -342,10 +342,10 @@ mei 250 shock gloves=1 hold=n1crewlist,both,30
 * sound knock
 * wait 1.2
 * mark whereabouts
-?> 佐々木 | … その 頁[ページ] は 。 切[き]り取[と]られた まま だ と 、 報告[ほうこく] を 受[う]けて=受ける いた=いる が 。 | ...That page. (I) was told that (it) was still cut out, though. | 月島
-- right | 長[なが]らく 所在[しょざい] 不明[ふめい] でした=です が 、 このたび 、 本来[ほんらい] の 場所[ばしょ] に 戻[もど]りました=戻る 。 | (Its) whereabouts were long unknown, but (it) has now returned to its proper place.
-- near | 長[なが]らく 行方[ゆくえ] 不明[ふめい] でした=です が 、 先[さき]ほど 、 無事[ぶじ] に 保護[ほご] しました=する 。 | (It) was long missing, but a little while ago, it was taken into care, safe and sound. | … 迷子[まいご] か 。 紙[かみ] の 話[はなし] を して=する いる ん だ よ 、 私[わたし] は 。 | ...A lost child? I'm talking about paper.
-- wrong | 源[げん] さん が 、 切[き]った=切る そう です 。 | They say Gen cut (it). | … 窓[まど] の 外[そと] の 人[ひと] 。 全部[ぜんぶ] 、 聞[き]こえて=聞こえる いる ん だろう 。 | ...The person outside the window. (You) can hear it all, can't you?
+?> 佐々木 | … その 頁[ページ] は 。 切[き]り取[と]られた まま だ と 、 報告[ほうこく] を 受[う]けて=受ける いた=いる が 。 | ...{その That} {頁 page}. (I) {報告+受けて+いた was told} that (it) {だ was} {まま still} {切り取られた cut out}, {が though}. | 月島
+- right | 長[なが]らく 所在[しょざい] 不明[ふめい] でした=です が 、 このたび 、 本来[ほんらい] の 場所[ばしょ] に 戻[もど]りました=戻る 。 | (Its) {所在 whereabouts} {でした were} {長らく long} {不明 unknown}, {が but} (it) has {このたび now} {戻りました returned} to its {本来 proper} {場所 place}.
+- near | 長[なが]らく 行方[ゆくえ] 不明[ふめい] でした=です が 、 先[さき]ほど 、 無事[ぶじ] に 保護[ほご] しました=する 。 | (It) {でした was} {長らく long} {行方+不明 missing}, {が but} {先ほど a little while ago}, it {保護+しました was taken into care}, {無事+に safe and sound}. | … 迷子[まいご] か 。 紙[かみ] の 話[はなし] を して=する いる ん だ よ 、 私[わたし] は 。 | ...A {迷子 lost child}? {私 I}'m {話+して+いる talking} about {紙 paper}.
+- wrong | 源[げん] さん が 、 切[き]った=切る そう です 。 | {そう They say} {源 Gen} {切った cut} (it). | … 窓[まど] の 外[そと] の 人[ひと] 。 全部[ぜんぶ] 、 聞[き]こえて=聞こえる いる ん だろう 。 | ...The {人 person} {外 outside} the {窓 window}. (You) {聞こえて+いる can hear} {全部 it all}, {だろう can't you}?
 boss plain
 * wait 1.2
 &= before
@@ -353,12 +353,12 @@ boss plain
 * noise crickets
 jii 110 plain hat=flat
 mei 244 sad wear=overcoat
-源> 列車[れっしゃ] は 、 一度[いちど] も 見[み]とらん 。 | (I) haven't seen the train even once.
-月島> 私[わたし] は 、 見[み]て=見る しまった=しまう 。 … まだ 、 言[い]えて いない=いる 。 | I saw (it). ...(I) still haven't been able to say so. | think
+源> 列車[れっしゃ] は 、 一度[いちど] も 見[み]とらん 。 | (I) {見とらん haven't seen} the {列車 train} {一度+も even once}.
+月島> 私[わたし] は 、 見[み]て=見る しまった=しまう 。 … まだ 、 言[い]えて いない=いる 。 | {私 I} {見て+しまった saw} (it). ...(I) {まだ still} {言えて+いない haven't been able to say} (so). | think
 [tabletop close] An old page with a column of names on it. One of them has been crossed out.
 * noise none
 + n1crewlist 170 100 190
-源> … すまん 。 切[き]った=切る の は 、 俺[おれ] だ 。 | ...Sorry. The one who cut (it) was me. | off
+源> … すまん 。 切[き]った=切る の は 、 俺[おれ] だ 。 | ...{すまん Sorry}. The one who {切った cut} (it) {だ was} {俺 me}. | off
 &= good | 所在[しょざい] | Whereabouts | 所在不明 is for things: nobody knows where it is. 行方不明 is for people and ships. Everything you said was true, and nobody's name was in it.
 ^ 「 所在[しょざい] 不明[ふめい] 」 は 、 主[おも] に 物[もの] の あり場所[ばしょ] が 分[わ]からない こと 、 「 行方[ゆくえ] 不明[ふめい] 」 は 、 主[おも] に 人[ひと] の 行[い]き先[さき] が 分[わ]からない こと です 。 嘘[うそ] を つかず に 、 源[げん] さん の 名前[なまえ] も 守[まも]りました 。
 [library mid time=evening] Sasaki says nothing for a moment. Then he looks past her, at nothing in particular.
@@ -366,13 +366,13 @@ mei 244 sad wear=overcoat
 + doorway 92 250 150 back
 boss 92 plain
 mei 250 plain gloves=1
-佐々木> … そう か 。 では 、 所在[しょざい] 不明[ふめい] の 記録[きろく] が 、 一件[いっけん] 、 減[へ]った=減る わけ だ 。 | ...I see. Then the records of unknown whereabouts have gone down by one.
+佐々木> … そう か 。 では 、 所在[しょざい] 不明[ふめい] の 記録[きろく] が 、 一件[いっけん] 、 減[へ]った=減る わけ だ 。 | ...{そう+か I see}. {では Then} the {記録 records} of {不明 unknown} {所在 whereabouts} {減った have gone down} by {一件 one}.
 * wait 1
 mei happy
-月島> はい 。 一件[いっけん] 、 減[へ]りました=減る 。 | Yes. Down by one.
+月島> はい 。 一件[いっけん] 、 減[へ]りました=減る 。 | {はい Yes}. {減りました Down} by {一件 one}.
 * wait .8
 boss smug
-佐々木> 結構[けっこう] 。 … いい 仕事[しごと] だ 。 | Very good. ...Good work.
+佐々木> 結構[けっこう] 。 … いい 仕事[しごと] だ 。 | {結構 Very good}. ...{いい Good} {仕事 work}.
 * wait 1.4
 &= oops | 五十年[ごじゅうねん]ぶり | The First Time in Fifty Years | 所在不明 is for things: nobody knows where it is. 行方不明 is for people and ships. And sometimes the person you were protecting has to come and say hello.
 ^ 「 所在[しょざい] 不明[ふめい] 」 は 、 主[おも] に 物[もの] の あり場所[ばしょ] が 分[わ]からない こと 、 「 行方[ゆくえ] 不明[ふめい] 」 は 、 主[おも] に 人[ひと] の 行[い]き先[さき] が 分[わ]からない こと です 。 「 本来[ほんらい] の 場所[ばしょ] に 戻[もど]りました 」 と 言[い]えば 、 だれ の 名前[なまえ] も 出[だ]さず に 済[す]みました 。
@@ -380,14 +380,14 @@ boss smug
 * noise crickets
 jii 92 happy hat=flat down,wave
 boss 250 sweat
-源> … よう 。 大[おお]きく=大きい なった=なる な 。 | ...Hey. (You) have gotten big.
+源> … よう 。 大[おお]きく=大きい なった=なる な 。 | ...{よう Hey}. (You) {なった have gotten} {大きく big}.
 * wait 1
-佐々木> … 五十八[ごじゅうはち] です 。 | ...(I) am fifty-eight.
+佐々木> … 五十八[ごじゅうはち] です 。 | ...(I) {です am} {五十八 fifty-eight}.
 jii laugh
 * react jii laugh
 * wait 1
 boss plain
-佐々木> ご無沙汰[ぶさた] して=する おります=おる 。 … 父[ちち] が 、 お世話[せわ] に なりました=なる 。 | It's been a long time. ...Thank you for all you did for my father.
+佐々木> ご無沙汰[ぶさた] して=する おります=おる 。 … 父[ちち] が 、 お世話[せわ] に なりました=なる 。 | {ご無沙汰+して+おります It's been a long time}. ...{お世話+に+なりました Thank you for all you did} for {父 my father}.
 jii plain
 * wait 1.6
 &= always
@@ -401,7 +401,7 @@ mei 130 plain gloves=1 down,out hold=brush,r,60
 + lamp 268 140 60
 mike 306 plain g=150 k=.62
 * wait 1.6
-月島> でんぷん糊[のり] と 、 薄[うす]い 和紙[わし] 。 いつ でも 、 はがせる よう に 直[なお]す 。 | Starch paste, and thin Japanese paper. Mend (it) so that (it) can be peeled off anytime. | think
+月島> でんぷん糊[のり] と 、 薄[うす]い 和紙[わし] 。 いつ でも 、 はがせる よう に 直[なお]す 。 | {でんぷん糊 Starch paste}, {と and} {薄い thin} {和紙 Japanese paper}. {直す Mend} (it) {よう+に so that} (it) {はがせる can be peeled off} {いつ+でも anytime}. | think
 * wait 1
 [tabletop close time=night] The ledger, close up. The page is back in its place, held by a narrow strip of thin white paper.
 * clock none
@@ -409,26 +409,26 @@ mike 306 plain g=150 k=.62
 + n1ledgerfixed 170 100 180
 * sound paper
 * wait 1.6
-月島> 備考[びこう] 。 「 五十年[ごじゅうねん] の 外出[がいしゅつ] から 、 戻[もど]る 。 」 | Remarks. "Returns from an outing of fifty years." | think
+月島> 備考[びこう] 。 「 五十年[ごじゅうねん] の 外出[がいしゅつ] から 、 戻[もど]る 。 」 | {備考 Remarks}. "{戻る Returns} {から from} an {外出 outing} of {五十年 fifty years}." | think
 * wait 1.4
 [n1linewax mid time=night] Gen stands at the window in the moonlight. Tsukishima hesitates, and then asks.
 * clock 20:40
 * noise crickets
 jii 92 plain hat=flat
 mei 250 plain
-月島> 糊[のり] が 乾[かわ]く の は 、 明日[あした] の 朝[あさ] です 。 | The paste will be dry tomorrow morning.
+月島> 糊[のり] が 乾[かわ]く の は 、 明日[あした] の 朝[あさ] です 。 | The {糊 paste} {乾く will be dry} {明日 tomorrow} {朝 morning}.
 jii happy
-源> 急[いそ]がん よ 。 五十年[ごじゅうねん] 、 待[ま]った ん だ 。 | No hurry. (I) waited fifty years.
+源> 急[いそ]がん よ 。 五十年[ごじゅうねん] 、 待[ま]った ん だ 。 | {急がん No hurry}. (I) {待った waited} {五十年 fifty years}.
 mei puzzled
 * wait 1
-月島> 源[げん] さん 。 水野[みずの] 澄子[すみこ] さん と いう の は … 。 | Gen. About Sumiko Mizuno...
+月島> 源[げん] さん 。 水野[みずの] 澄子[すみこ] さん と いう の は … 。 | {源 Gen}. About {澄子 Sumiko} {水野 Mizuno}...
 * wait 1.6
 * camera in to=jii zoom=1.9 in=2
 jii happy
 * wait 1.2
-源> … その 人[ひと] の 話[はなし] は な 、 たい焼[や]き が ない と 、 できん 。 | ...The story of that person, you know, (I) can't tell without taiyaki.
+源> … その 人[ひと] の 話[はなし] は な 、 たい焼[や]き が ない と 、 できん 。 | ...The {話 story} of {その that} {人 person}, you know, (I) {できん can't tell} {ない without} {たい焼き taiyaki}.
 mei shock
-源> 明日[あした] 、 三[みっ]つ 、 買[か]って=買う くる 。 | Tomorrow, (I) will buy three.
+源> 明日[あした] 、 三[みっ]つ 、 買[か]って=買う くる 。 | {明日 Tomorrow}, (I) {買って+くる will buy} {三つ three}.
 * mark three
 * wait 1.2
 [library mid time=night] Tsukishima is alone with the open ledger. The lamp behind it shines through the mended page.
@@ -446,7 +446,7 @@ mei puzzled
 * noise none
 + n1stain 170 100 200
 * wait 2.4
-月島> … 「 原[はら] 」 。 | ..."Hara." | think
+月島> … 「 原[はら] 」 。 | ..."{原 Hara}." | think
 * mark hara
 * wait 1.4
 [library mid time=night] Tsukishima stands quite still with her hand on the switch of the lamp.
@@ -455,10 +455,10 @@ mei 150 shock gloves=1
 + desk 236 206 120
 + lamp 262 180 76
 * wait 1.2
-月島> 母[はは] の 、 旧姓[きゅうせい] と 同[おな]じ だ 。 | The same as my mother's maiden name. | think
+月島> 母[はは] の 、 旧姓[きゅうせい] と 同[おな]じ だ 。 | The {同じ same} as {母 my mother's} {旧姓 maiden name}. | think
 * wait 1.6
 mei plain
-月島> … よく ある 名字[みょうじ] だ 。 原[はら] など 、 どこ に でも いる 。 | ...(It) is a common name. Haras are everywhere. | think
+月島> … よく ある 名字[みょうじ] だ 。 原[はら] など 、 どこ に でも いる 。 | ...(It) {だ is} a {よく+ある common} {名字 name}. {原 Haras} {いる are} {どこ+に+でも everywhere}. | think
 * sound clock-tick
 * wait 2.4
 &= next | たい焼[や]き 三[みっ]つ | Three Taiyaki
@@ -469,8 +469,8 @@ jii 92 happy pose=sit g=170 k=.72 hat=flat
 + taiyaki 186 144 34
 + taiyaki 222 144 34
 mike 268 happy g=150 k=.62
-源> 一[ひと]つ は 、 俺[おれ] 。 一[ひと]つ は 、 あんた 。 もう 一[ひと]つ は … 。 | One is (for) me. One is (for) you. And the other one...
-月島> もう 一[ひと]つ は 。 | The other one? | off
+源> 一[ひと]つ は 、 俺[おれ] 。 一[ひと]つ は 、 あんた 。 もう 一[ひと]つ は … 。 | {一つ#1 One} is (for) {俺 me}. {一つ#2 One} is (for) {あんた you}. And {もう the other} {一つ#3 one}...
+月島> もう 一[ひと]つ は 。 | {もう The other} {一つ one}? | off
 ? 源[げん] さん が 、 名簿[めいぼ] を 切[き]り取[と]った の は なぜ か 。 | 協力[きょうりょく] して=する くれた=くれる 乗務員[じょうむいん] を 、 処分[しょぶん] から 守[まも]る ため 。 | 自分[じぶん] の 名前[なまえ] を 、 名簿[めいぼ] から 消[け]す ため 。 | 亡[な]くなった=亡くなる 人[ひと] の 形見[かたみ] と して=する 、 持[も]って=持つ おく ため 。
 = heads | 首が飛ぶ is to lose your job. The crew had families, and an inspection was coming. | Why did Gen cut out the list?
 ^ 「 何人[なんにん] も の 首[くび] が 飛[と]ぶ ところ だった 」 と 言[い]って います 。 無断[むだん] で 走[はし]らせた 列車[れっしゃ] に 協力[きょうりょく] した 人[ひと]たち を 、 かばった の です 。

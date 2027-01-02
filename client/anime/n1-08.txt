@@ -102,7 +102,7 @@
 + n1coldtea 188 138 44
 mike 250 plain g=150 k=.62
 * wait 1.8
-月島> 二時[にじ] 。 源[げん] さん の 二時[にじ] は 、 いつも 、 一分[いっぷん] と ずれない 。 | Two o'clock. Gen's two o'clock is never off by even a minute. | think
+月島> 二時[にじ] 。 源[げん] さん の 二時[にじ] は 、 いつも 、 一分[いっぷん] と ずれない 。 | {二時#1 Two o'clock}. {源 Gen}'s {二時#2 two o'clock} {いつも+ずれない is never off} by even {一分 a minute}. | think
 [n1lineday wide] The same window, later. Nobody has touched the tea. Mike has lain down, but their eyes are open.
 * clock 14:40
 + n1coldtea 112 138 44
@@ -110,7 +110,7 @@ mike 250 plain g=150 k=.62
 + n1coldtea 188 138 44
 mike 250 plain pose=loaf g=150 k=.62
 * wait 1.6
-月島> … 四十分[よんじゅっぷん] の 、 遅[おく]れ 。 | ...Forty minutes late. | think
+月島> … 四十分[よんじゅっぷん] の 、 遅[おく]れ 。 | ...{四十分 Forty minutes} {遅れ late}. | think
 [library mid] Tsukishima has come as far as the middle of the room, and doesn't know where she was going. Director Sasaki stands at the door.
 * clock none
 * noise office
@@ -119,20 +119,20 @@ boss 92 plain
 mei 250 puzzled
 * sound knock
 * wait .8
-佐々木> 今日[きょう] は 、 窓[まど] が 、 ずいぶん 静[しず]か だ ね 。 | The window is awfully quiet today.
+佐々木> 今日[きょう] は 、 窓[まど] が 、 ずいぶん 静[しず]か だ ね 。 | The {窓 window} {だ is} {ずいぶん awfully} {静か quiet} {今日 today}.
 mei sad
-月島> … はい 。 | ...Yes.
+月島> … はい 。 | ...{はい Yes}.
 * wait 1.2
 [library mid] Sasaki looks away, and then at his shoes.
 * noise office
 + doorway 92 250 150 back
 boss 92 puzzled
 mei 250 plain
-佐々木> 月島[つきしま] くん 。 外回[そとまわ]り に 、 行[い]って=行く きなさい 。 | Tsukishima. Go out on an errand.
+佐々木> 月島[つきしま] くん 。 外回[そとまわ]り に 、 行[い]って=行く きなさい 。 | {月島 Tsukishima}. {行って+きなさい Go} out on {外回り an errand}.
 mei shock
-月島> 外回[そとまわ]り 、 です か 。 どちら へ 。 | An errand? Where to?
+月島> 外回[そとまわ]り 、 です か 。 どちら へ 。 | {外回り An errand}? {どちら+へ Where to}?
 boss plain
-佐々木> 行[い]き先[さき] は 、 空欄[くうらん] で いい 。 … 戻[もど]って=戻る から 、 書[か]きなさい 。 | The destination can be blank. ...Write (it) after (you) get back.
+佐々木> 行[い]き先[さき] は 、 空欄[くうらん] で いい 。 … 戻[もど]って=戻る から 、 書[か]きなさい 。 | The {行き先 destination} {いい can} be {空欄 blank}. ...{書きなさい Write} (it) {から after} (you) {戻って get back}.
 * mark errand
 mei happy
 * wait 1.2
@@ -145,11 +145,11 @@ mei 92 plain wear=overcoat
 + taiyaki 216 116 26
 + taiyaki 256 116 26
 * wait 1.6
-月島> 源[げん] さん の 袋[ふくろ] に は 、 いつも 、 この 店[みせ] の 名前[なまえ] が あった=ある 。 | Gen's bag always had this shop's name. | think
+月島> 源[げん] さん の 袋[ふくろ] に は 、 いつも 、 この 店[みせ] の 名前[なまえ] が あった=ある 。 | {源 Gen}'s {袋 bag} {いつも always} {あった had} {この this} {店 shop}'s {名前 name}. | think
 * wait .8
-谷> はい 、 いらっしゃい=いらっしゃる 。 一[ひと]つ から 、 焼[や]きます=焼く よ 。 | Yes, welcome. (I) bake (them) from one up.
+谷> はい 、 いらっしゃい=いらっしゃる 。 一[ひと]つ から 、 焼[や]きます=焼く よ 。 | {はい Yes}, {いらっしゃい welcome}. (I) {焼きます bake} (them) from {一つ one} up.
 mei happy
-月島> 三[みっ]つ 、 お願[ねが]い します=する 。 源[げん] さん の 、 いつも の を 。 | Three, please. Gen's usual.
+月島> 三[みっ]つ 、 お願[ねが]い します=する 。 源[げん] さん の 、 いつも の を 。 | {三つ Three}, {お願い+します please}. {源 Gen}'s {いつも usual}.
 [street mid] The woman's hands stop. Her smile has gone.
 * clock none
 * noise crowd
@@ -158,15 +158,15 @@ mei 92 plain wear=overcoat
 + n1fishstall 246 214 92
 * wait 1
 * mark instead
-?> 谷 | 源[げん] さん 、 どこ か 、 具合[ぐあい] で も 悪[わる]い の かい 。 | Is Gen sick or something? | 月島
-- right | いえ 、 今日[きょう] は 、 私[わたし] が 代[か]わり に 伺[うかが]いました=伺う 。 | No, today I came in (his) place.
-- near | いえ 、 今日[きょう] は 、 私[わたし] が 身代[みが]わり に 参[まい]りました=参る 。 | No, today I came as a sacrifice in (his) place. | 身代[みが]わり ？ いや だ よ 、 うち=家 は 、 客[きゃく] を 焼[や]いたり しません=する よ 。 | A sacrifice? Oh, no. We don't bake (our) customers.
-- wrong | はい 。 もう 、 源[げん] さん の 代[か]わり は いません=いる 。 | Yes. There's no replacement for Gen anymore. | … ちょっと 、 縁起[えんぎ] で も ない こと 、 言[い]わないで=言う おくれ 。 | ...Hey, don't say such unlucky things.
+?> 谷 | 源[げん] さん 、 どこ か 、 具合[ぐあい] で も 悪[わる]い の かい 。 | Is {源 Gen} {具合+悪い sick} or something? | 月島
+- right | いえ 、 今日[きょう] は 、 私[わたし] が 代[か]わり に 伺[うかが]いました=伺う 。 | {いえ No}, {今日 today} {私 I} {伺いました came} in (his) {代わり place}.
+- near | いえ 、 今日[きょう] は 、 私[わたし] が 身代[みが]わり に 参[まい]りました=参る 。 | {いえ No}, {今日 today} {私 I} {参りました came} as {身代わり a sacrifice} in (his) place. | 身代[みが]わり ？ いや だ よ 、 うち=家 は 、 客[きゃく] を 焼[や]いたり しません=する よ 。 | {身代わり A sacrifice}? {いや Oh, no}. {うち We} {焼いたり+しません don't bake} (our) {客 customers}.
+- wrong | はい 。 もう 、 源[げん] さん の 代[か]わり は いません=いる 。 | {はい Yes}. {いません There's no} {代わり replacement} for {源 Gen} {もう anymore}. | … ちょっと 、 縁起[えんぎ] で も ない こと 、 言[い]わないで=言う おくれ 。 | ...{ちょっと Hey}, {言わないで don't say} such {縁起+で+も+ない unlucky} {こと things}.
 yone plain
 * wait 1
-月島> ずいぶん 、 ゆっくり 焼[や]く ん です ね 。 | (You) bake (them) awfully slowly, don't you?
+月島> ずいぶん 、 ゆっくり 焼[や]く ん です ね 。 | (You) {焼く bake} (them) {ずいぶん awfully} {ゆっくり slowly}, don't you?
 yone laugh
-谷> たい焼[や]き は 、 急[せ]かす と 、 腹[はら] が 生[なま] に なる の 。 人[ひと] と 同[おな]じ よ 。 | If (you) rush taiyaki, the belly stays raw. The same as people.
+谷> たい焼[や]き は 、 急[せ]かす と 、 腹[はら] が 生[なま] に なる の 。 人[ひと] と 同[おな]じ よ 。 | If (you) {急かす rush} {たい焼き taiyaki}, the {腹 belly} stays {生 raw}. The {同じ same} as {人 people}.
 * wait 1
 % しっぽ から 食[た]べる 人[ひと] | The Person Who Eats from the Tail
 [street mid] Ms. Tani pours batter into the iron. She talks without looking up.
@@ -175,13 +175,13 @@ yone 246 happy
 mei 92 plain wear=overcoat
 + n1fishstall 246 214 92
 * sound pour
-谷> うち=家 の 母[はは] は ね 、 船賃[ふなちん] を 大根[だいこん] で 取[と]って=取る いた=いる の 。 うち=家 は 、 お金[かね] で お願[ねが]い しますよ 。 | My mother, you know, took boat fares in radishes. Here, money, please.
+谷> うち=家 の 母[はは] は ね 、 船賃[ふなちん] を 大根[だいこん] で 取[と]って=取る いた=いる の 。 うち=家 は 、 お金[かね] で お願[ねが]い しますよ 。 | {うち#1 My} {母 mother}, you know, {取って+いた took} {船賃 boat fares} in {大根 radishes}. {うち#2 Here}, {お金 money}, {お願い+しますよ please}.
 mei shock
 * wait .8
-月島> … 谷[たに] 、 トメ さん の 、 お嬢[じょう]さん です か 。 | ...Are (you) Tome Tani's little girl?
+月島> … 谷[たに] 、 トメ さん の 、 お嬢[じょう]さん です か 。 | ...{です Are} (you) {トメ Tome} {谷 Tani}'s {お嬢さん little girl}?
 yone laugh
 * wait .8
-谷> お嬢[じょう]さん 、 だって 。 一[ひと]つ 分[ぶん] 、 おまけ しちゃう 。 | "Little girl," (she) says! (I) will throw in one extra.
+谷> お嬢[じょう]さん 、 だって 。 一[ひと]つ 分[ぶん] 、 おまけ しちゃう 。 | "{お嬢さん Little girl}," (she) {だって says}! (I) {おまけ+しちゃう will throw in} {一つ one} {おまけ+しちゃう extra}.
 * wait 1
 [street mid] Three cakes lie on the stall, fresh from the iron. Ms. Tani watches them, and her voice becomes softer.
 * noise crowd
@@ -190,35 +190,35 @@ yone 200 plain
 + taiyaki 156 172 34
 + taiyaki 200 172 34
 + taiyaki 244 172 34
-谷> 源[げん] さん は 、 昔[むかし] から 、 二[ふた]つ 。 奥[おく]さん と ね 。 四十年[よんじゅうねん] 、 二[ふた]つ だった=です 。 | Gen always (bought) two. With (his) wife. For forty years, two.
+谷> 源[げん] さん は 、 昔[むかし] から 、 二[ふた]つ 。 奥[おく]さん と ね 。 四十年[よんじゅうねん] 、 二[ふた]つ だった=です 。 | {源 Gen} {昔+から always} (bought) {二つ#1 two}. With (his) {奥さん wife}. For {四十年 forty years}, {二つ#2 two}.
 * wait 1
-谷> 奥[おく]さん は 、 しっぽ から 食[た]べて=食べる 、 頭[あたま] を 残[のこ]す 人[ひと] 。 源[げん] さん は 、 頭[あたま] から 食[た]べて=食べる 、 しっぽ を 残[のこ]す 人[ひと] 。 | (His) wife would eat from the tail and leave the head. Gen would eat from the head and leave the tail.
+谷> 奥[おく]さん は 、 しっぽ から 食[た]べて=食べる 、 頭[あたま] を 残[のこ]す 人[ひと] 。 源[げん] さん は 、 頭[あたま] から 食[た]べて=食べる 、 しっぽ を 残[のこ]す 人[ひと] 。 | (His) {奥さん wife} would {食べて#1 eat} from the {しっぽ#1 tail} and {残す#1 leave} the {頭#1 head}. {源 Gen} would {食べて#2 eat} from the {頭#2 head} and {残す#2 leave} the {しっぽ#2 tail}.
 yone happy
-谷> だから 、 真[ま]ん中[なか] で 割[わ]って 、 取[と]り替[か]える の 。 まどろっこしい でしょう 。 | So (they) would break (them) in the middle and trade. What a fuss, right?
+谷> だから 、 真[ま]ん中[なか] で 割[わ]って 、 取[と]り替[か]える の 。 まどろっこしい でしょう 。 | {だから So} (they) would {割って break} (them) in the {真ん中 middle} and {取り替える trade}. {まどろっこしい What a fuss}, {でしょう right}?
 * mark halves
 * wait 1.4
 [tone close] A plate, close up. Two fish-shaped cakes have each been broken in half, and the halves have been traded: two heads on one side, two tails on the other.
 * noise none
 + n1halves 170 104 190
 * wait 2
-谷> 澄子[すみこ] さん が 亡[な]くなって から も 、 源[げん] さん は 、 二[ふた]つ 買[か]って=買う いく=行く の 。 | Even after Sumiko passed away, Gen buys two. | off
+谷> 澄子[すみこ] さん が 亡[な]くなって から も 、 源[げん] さん は 、 二[ふた]つ 買[か]って=買う いく=行く の 。 | {から+も Even after} {澄子 Sumiko} {亡くなって passed away}, {源 Gen} {買って+いく buys} {二つ two}. | off
 [street mid] Ms. Tani turns a cake over. Tsukishima hasn't moved.
 * noise crowd
 yone 246 sad
 mei 92 sad wear=overcoat
 + n1fishstall 246 214 92
-谷> 一[ひと]つ は 、 その 場[ば] で 食[た]べて=食べる 、 もう 一[ひと]つ は 、 持[も]って=持つ 帰[かえ]る 。 食[た]べる 人[ひと] は 、 もう いない=いる のに 。 | One, (he) eats right there. The other, (he) takes home. Though there's nobody to eat it anymore.
-月島> … 谷[たに] さん は 、 何[なに] も 、 おっしゃらなかった ん です か 。 | ...Ms. Tani, did (you) not say anything?
+谷> 一[ひと]つ は 、 その 場[ば] で 食[た]べて=食べる 、 もう 一[ひと]つ は 、 持[も]って=持つ 帰[かえ]る 。 食[た]べる 人[ひと] は 、 もう いない=いる のに 。 | {一つ#1 One}, (he) {食べて eats} right {その+場 there}. {もう#1+一つ#2 The other}, (he) {持って+帰る takes home}. {のに Though} there's {人+いない nobody} {食べる to eat} it {もう#2 anymore}.
+月島> … 谷[たに] さん は 、 何[なに] も 、 おっしゃらなかった ん です か 。 | ...Ms. {谷 Tani}, {おっしゃらなかった did} (you) {おっしゃらなかった not say} {何+も anything}?
 yone plain
-谷> 言[い]いません=言う よ 。 二[ふた]つ 、 きれい に 焼[や]く だけ 。 | (I) don't. (I) just bake two, beautifully.
+谷> 言[い]いません=言う よ 。 二[ふた]つ 、 きれい に 焼[や]く だけ 。 | (I) {言いません don't}. (I) {だけ just} {焼く bake} {二つ two}, {きれい+に beautifully}.
 * wait 1.4
 [street mid] Tsukishima stands with her purse open, and has forgotten why.
 * noise crowd
 mei 150 sad wear=overcoat down,hold hold=wallet,r
 * wait 1.2
-月島> 澄子[すみこ] さん は 、 奥様[おくさま] だった=です 。 | Sumiko was (his) wife. | think
+月島> 澄子[すみこ] さん は 、 奥様[おくさま] だった=です 。 | {澄子 Sumiko} {だった was} (his) {奥様 wife}. | think
 * wait 1
-月島> 私[わたし] は 、 何度[なんど] も 、 奥様[おくさま] の 名前[なまえ] で 呼[よ]ばれて=呼ぶ いた=いる の か 。 | So I'd been called by (his) wife's name, again and again. | think
+月島> 私[わたし] は 、 何度[なんど] も 、 奥様[おくさま] の 名前[なまえ] で 呼[よ]ばれて=呼ぶ いた=いる の か 。 | So {私 I}'d {呼ばれて+いた been called} by (his) {奥様 wife}'s {名前 name}, {何度+も again and again}. | think
 * mark wife
 * wait 1.6
 [street mid] Ms. Tani puts the cakes in a paper bag, one by one.
@@ -228,10 +228,10 @@ mei 92 puzzled wear=overcoat
 + n1fishstall 246 214 92
 + taiyakibag 190 178 60
 * sound paper
-谷> それ が ね 、 ひと月[つき] ほど 前[まえ] から 、 三[みっ]つ に なった=なる の よ 。 | But, you know, from about a month ago, (it) became three.
-月島> … ひと月[つき] 、 前[まえ] 。 | ...A month ago.
+谷> それ が ね 、 ひと月[つき] ほど 前[まえ] から 、 三[みっ]つ に なった=なる の よ 。 | But, you know, from {ほど about} {ひと月 a month} {前 ago}, (it) {なった became} {三つ three}.
+月島> … ひと月[つき] 、 前[まえ] 。 | ...{ひと月 A month} {前 ago}.
 yone happy
-谷> 「 資料室[しりょうしつ] に 、 昼[ひる] を 食[く]わん の が 一人[ひとり] いる 。 」 って 、 怒[おこ]って=怒る ね 。 | "There's one in the records room who doesn't eat lunch," (he) said, all mad.
+谷> 「 資料室[しりょうしつ] に 、 昼[ひる] を 食[く]わん の が 一人[ひとり] いる 。 」 って 、 怒[おこ]って=怒る ね 。 | "{いる There's} {一人 one} in the {資料室 records room} who {食わん doesn't eat} {昼 lunch}," (he) {って said}, all {怒って mad}.
 * mark third
 mei shock
 * camera in to=mei zoom=2 in=2
@@ -244,9 +244,9 @@ mei shock
 yone 262 happy
 mei 110 sad wear=overcoat hold=taiyakibag,both,70
 * wait 1
-谷> 冷[さ]めない うち=内 に 、 持[も]って=持つ いって=行く あげて=あげる 。 | Take (them to him) before (they) get cold.
+谷> 冷[さ]めない うち=内 に 、 持[も]って=持つ いって=行く あげて=あげる 。 | {持って+いって+あげて Take} (them to him) {冷めない+うち before} (they) {冷めない+うち get cold}.
 mei plain
-月島> はい 。 … 走[はし]ります=走る 。 | Yes. ...(I) will run.
+月島> はい 。 … 走[はし]ります=走る 。 | {はい Yes}. ...(I) {走ります will run}.
 * sound running
 * wait 1
 % 冷[さ]めない うち=内 に | While Still Warm
@@ -264,24 +264,24 @@ jii 116 plain pose=seiza hat=flat wear=overcoat
 mei 276 sweat wear=overcoat hold=taiyakibag,both,70
 * wait 1.2
 mei puzzled
-月島> 「 たい焼[や]き 、 三[みっ]つ 。 二時[にじ] 、 窓[まど] 。 」 … 覚[おぼ]えて=覚える いよう と して=する 、 書[か]いた=書く ん だ 。 | "Taiyaki, three. Two o'clock, window." ...(He) wrote (it) trying to remember. | think
+月島> 「 たい焼[や]き 、 三[みっ]つ 。 二時[にじ] 、 窓[まど] 。 」 … 覚[おぼ]えて=覚える いよう と して=する 、 書[か]いた=書く ん だ 。 | "{たい焼き Taiyaki}, {三つ three}. {二時 Two o'clock}, {窓 window}." ...(He) {書いた wrote} (it) {して trying} to {覚えて+いよう remember}. | think
 * wait 1.6
 [room mid time=evening] Gen turns round. His face lights up. He's looking at her, and he's seeing somebody else.
 * noise crickets
 jii 96 happy hat=flat wear=overcoat
 mei 250 plain wear=overcoat hold=taiyakibag,both,70
 * wait 1
-源> 澄子[すみこ] 。 遅[おそ]かった=遅い じゃ ない か 。 … 道[みち] が 、 混[こ]んで=混む いた=いる か 。 | Sumiko. (You) are late, aren't you? ...Was the road crowded?
+源> 澄子[すみこ] 。 遅[おそ]かった=遅い じゃ ない か 。 … 道[みち] が 、 混[こ]んで=混む いた=いる か 。 | {澄子 Sumiko}. (You) {遅かった are late}, {じゃ+ない aren't} you? ...{混んで+いた Was} the {道 road} {混んで+いた crowded}?
 * camera in to=mei zoom=2 in=0
 mei sad
 * wait 2
-月島> 何度目[なんどめ] だろう 。 でも 、 今日[きょう] は 、 その 名前[なまえ] の 重[おも]さ を 、 知[し]って=知る いる 。 | How many times is this? But today, (I) know the weight of that name. | think
+月島> 何度目[なんどめ] だろう 。 でも 、 今日[きょう] は 、 その 名前[なまえ] の 重[おも]さ を 、 知[し]って=知る いる 。 | {何度目 How many times} {だろう is} this? {でも But} {今日 today}, (I) {知って+いる know} the {重さ weight} of {その that} {名前 name}. | think
 * camera home in=0
 * mark called
-?> 源 | さあ 、 座[すわ]れ 。 … どう した=する 。 そんな 所[ところ] に 立[た]って=立つ 。 | Come on, sit. ...What's wrong? Standing in a place like that. | 月島
-- right | 源[げん] さん 、 月島[つきしま] です 。 冷[さ]めない うち=内 に 、 一緒[いっしょ] に いただきませんか 。 | Gen, it's Tsukishima. Won't (you) eat with (me), while it's still warm?
-- near | お人違[ひとちが]い か と 存[ぞん]じます=存じる 。 月島[つきしま] と 申[もう]します=申す 。 | (I) believe (you) have the wrong person. My name is Tsukishima. | … これ は 、 ご丁寧[ていねい] に 。 保険[ほけん] の 方[かた] か な 。 | ...How very polite. Are (you) from the insurance?
-- wrong | はい 、 澄子[すみこ] です 。 遅[おそ]く=遅い なりました=なる 。 | Yes, it's Sumiko. Sorry to be late. | … 澄子[すみこ] は な 、 謝[あやま]ったり せん よ 。 遅[おく]れた=遅れる の は 列車[れっしゃ] の ほう だ 、 と 言[い]う 。 | ...Sumiko, you know, doesn't apologize. "The train was the one that was late," (she) says.
+?> 源 | さあ 、 座[すわ]れ 。 … どう した=する 。 そんな 所[ところ] に 立[た]って=立つ 。 | {さあ Come on}, {座れ sit}. ...{どう+した What's wrong}? {立って Standing} in a {所 place} {そんな like that}. | 月島
+- right | 源[げん] さん 、 月島[つきしま] です 。 冷[さ]めない うち=内 に 、 一緒[いっしょ] に いただきませんか 。 | {源 Gen}, it {です is} {月島 Tsukishima}. {いただきませんか Won't} (you) {いただきませんか eat} {一緒 with} (me), {冷めない+うち while it's still warm}?
+- near | お人違[ひとちが]い か と 存[ぞん]じます=存じる 。 月島[つきしま] と 申[もう]します=申す 。 | (I) {存じます believe} (you) have {お人違い the wrong person}. {申します My name is} {月島 Tsukishima}. | … これ は 、 ご丁寧[ていねい] に 。 保険[ほけん] の 方[かた] か な 。 | ...How {ご丁寧 very polite}. Are (you) from the {保険 insurance}?
+- wrong | はい 、 澄子[すみこ] です 。 遅[おそ]く=遅い なりました=なる 。 | {はい Yes}, (it) {です is} {澄子 Sumiko}. Sorry to be {遅く late}. | … 澄子[すみこ] は な 、 謝[あやま]ったり せん よ 。 遅[おく]れた=遅れる の は 列車[れっしゃ] の ほう だ 、 と 言[い]う 。 | ...{澄子 Sumiko}, you know, {謝ったり+せん doesn't apologize}. "The {列車 train} {だ was} the one that {遅れた was late}," (she) {言う says}.
 jii puzzled
 * wait 1.6
 &= before
@@ -289,11 +289,11 @@ jii puzzled
 * noise crickets
 jii 92 happy hat=flat
 mei 250 puzzled
-源> その 人[ひと] の 話[はなし] は な 、 たい焼[や]き が ない と 、 できん 。 | The story of that person, you know, (I) can't tell without taiyaki.
+源> その 人[ひと] の 話[はなし] は な 、 たい焼[や]き が ない と 、 できん 。 | The {話 story} of {その that} {人 person}, you know, (I) {できん can't} tell {ない without} {たい焼き taiyaki}.
 [n1linewax mid time=night] Gen holds up a hand, and nods to himself.
 jii 92 happy hat=flat down,wave
 mei 250 plain
-源> 明日[あした] 、 三[みっ]つ 、 買[か]って=買う くる 。 | Tomorrow, (I) will buy three.
+源> 明日[あした] 、 三[みっ]つ 、 買[か]って=買う くる 。 | {明日 Tomorrow}, (I) {買って+くる will buy} {三つ three}.
 &= good | 名乗[なの]る | Giving a Name | You said who you were, gently, and gave him something warm to come back to. お人違いかと存じます is what you'd say to a stranger. 冷めないうちに means "before it gets cold", and it isn't only about cake.
 ^ 名前[なまえ] を 静[しず]か に 伝[つた]え 、 すぐ に 温[あたた]かい もの を 差[さ]し出[だ]した の が よかった です 。 「 お人違[ひとちが]い か と 存[ぞん]じます 」 で は 、 他人[たにん] 行儀[ぎょうぎ] に 聞[き]こえます 。
 [room mid time=evening] Gen looks at the bag, and then at her face. Slowly, his eyes come back.
@@ -303,8 +303,8 @@ jii 96 puzzled hat=flat wear=overcoat
 mei 250 happy wear=overcoat hold=taiyakibag,both,70
 * wait 1.6
 jii shock
-源> … 月島[つきしま] さん か 。 … いかん 。 二時[にじ] だった=です な 。 | ...Tsukishima? ...Oh, no. Two o'clock, wasn't it?
-月島> まだ 、 温[あたた]かい です よ 。 | (They) are still warm.
+源> … 月島[つきしま] さん か 。 … いかん 。 二時[にじ] だった=です な 。 | ...{月島 Tsukishima}? ...{いかん Oh, no}. {二時 Two o'clock}, wasn't it?
+月島> まだ 、 温[あたた]かい です よ 。 | (They) {です are} {まだ still} {温かい warm}.
 jii happy
 * wait 1.6
 &= oops | 澄子[すみこ] の 返事[へんじ] | Sumiko's Answer | It's kind to play along, but he knows her better than anybody. 月島です would have been enough, with something warm to go with it. お人違いかと存じます is for strangers.
@@ -315,10 +315,10 @@ jii happy
 jii 96 puzzled hat=flat wear=overcoat
 mei 250 sweat wear=overcoat hold=taiyakibag,both,70
 * wait 1
-源> … この 匂[にお]い は 、 本物[ほんもの] だ な 。 谷[たに] の たい焼[や]き だ 。 | ...This smell is the real thing. Tani's taiyaki.
+源> … この 匂[にお]い は 、 本物[ほんもの] だ な 。 谷[たに] の たい焼[や]き だ 。 | ...{この This} {匂い smell} {だ#1 is} {本物 the real thing}. {谷 Tani}'s {たい焼き taiyaki}.
 * wait 1.2
 jii happy
-源> ああ 。 月島[つきしま] さん 、 だ な 。 走[はし]って=走る 来[き]た=来る の か 。 髪[かみ] が 、 跳[は]ねとる 。 | Yeah. Tsukishima, right? Did (you) run here? (Your) hair's sticking up.
+源> ああ 。 月島[つきしま] さん 、 だ な 。 走[はし]って=走る 来[き]た=来る の か 。 髪[かみ] が 、 跳[は]ねとる 。 | {ああ Yeah}. {月島 Tsukishima}, right? Did (you) {走って+来た run here}? (Your) {髪 hair}'s {跳ねとる sticking up}.
 mei laugh
 * wait 1.6
 &= always
@@ -336,14 +336,14 @@ mei 254 plain pose=seiza
 + taiyaki 200 151 32
 mike 318 plain g=186 k=.7
 * wait 1.6
-源> … 水野[みずの] 澄子[すみこ] 。 俺[おれ] の 、 女房[にょうぼう] だ 。 あの 列車[れっしゃ] で 、 村[むら] から 来[き]た=来る 。 | ...Sumiko Mizuno. My wife. (She) came from the village, on that train.
+源> … 水野[みずの] 澄子[すみこ] 。 俺[おれ] の 、 女房[にょうぼう] だ 。 あの 列車[れっしゃ] で 、 村[むら] から 来[き]た=来る 。 | ...{澄子 Sumiko} {水野 Mizuno}. {俺 My} {女房 wife}. (She) {来た came} from the {村 village}, on {あの that} {列車 train}.
 * mark sumiko
 * wait 1.4
-月島> あの 列車[れっしゃ] は 、 奥様[おくさま] を 迎[むか]え=迎える に 行[い]った=行く ん です ね 。 | So that train went to pick up your wife.
+月島> あの 列車[れっしゃ] は 、 奥様[おくさま] を 迎[むか]え=迎える に 行[い]った=行く ん です ね 。 | So {あの that} {列車 train} {行った went} to {迎え pick up} {奥様 your wife}.
 jii happy
-源> 着[つ]いた=着く とき 、 あいつ は 、 紙包[かみづつ]み を 一[ひと]つ 、 抱[かか]えて いた=いる 。 中[なか] は 、 冷[さ]めた たい焼[や]き だ 。 | When (she) arrived, she was hugging one paper parcel. Inside was cold taiyaki.
-月島> 村[むら] に も 、 たい焼[や]き が あった=ある ん です か 。 | There was taiyaki in the village, too?
-源> トメ さん の 、 手製[てせい] だ 。 … 鯛[たい] と いう より 、 鮒[ふな] だった=です が な 。 | Tome's, homemade. ...More crucian carp than sea bream, though.
+源> 着[つ]いた=着く とき 、 あいつ は 、 紙包[かみづつ]み を 一[ひと]つ 、 抱[かか]えて いた=いる 。 中[なか] は 、 冷[さ]めた たい焼[や]き だ 。 | {とき When} (she) {着いた arrived}, {あいつ she} {抱えて+いた was hugging} {一つ one} {紙包み paper parcel}. {中 Inside} {だ was} {冷めた cold} {たい焼き taiyaki}.
+月島> 村[むら] に も 、 たい焼[や]き が あった=ある ん です か 。 | {あった There was} {たい焼き taiyaki} in the {村 village}, {も too}?
+源> トメ さん の 、 手製[てせい] だ 。 … 鯛[たい] と いう より 、 鮒[ふな] だった=です が な 。 | {トメ Tome}'s, {手製 homemade}. ...More {鮒 crucian carp} {より than} {鯛 sea bream}, though.
 mei happy
 * wait 1.2
 [room mid time=evening] Gen shakes his head a little. Tsukishima waits for him.
@@ -355,7 +355,7 @@ mei 250 plain
 + taiyaki 138 182 34
 + taiyaki 172 182 34
 + taiyaki 206 182 34
-源> 迎[むか]え=迎える に やった=やる の は 、 澄子[すみこ] と 、 親父[おやじ]さん だ 。 … 来[き]た=来る の は 、 一人[ひとり] だった=です 。 | (I) sent (it) to pick up Sumiko and her father. ...Only one came.
+源> 迎[むか]え=迎える に やった=やる の は 、 澄子[すみこ] と 、 親父[おやじ]さん だ 。 … 来[き]た=来る の は 、 一人[ひとり] だった=です 。 | (I) {やった sent} (it) to {迎え pick up} {澄子 Sumiko} and {親父さん her father}. ...Only {一人 one} {来た came}.
 * wait 2
 [room wide time=evening] Gen has got up. He stands in front of the bookshelf looking at the photo frame that lies on its face.
 * noise crickets
@@ -364,13 +364,13 @@ mei 250 plain
 jii 206 plain face=1
 mei 84 plain
 * wait 1.4
-源> 顔[かお] を 忘[わす]れる の が 、 怖[こわ]くて=怖い な 。 | (I) was afraid of forgetting (her) face.
+源> 顔[かお] を 忘[わす]れる の が 、 怖[こわ]くて=怖い な 。 | (I) {怖くて was afraid} of {忘れる forgetting} (her) {顔 face}.
 * wait 1
-源> 忘[わす]れた=忘れる 日[ひ] に 、 こいつ と 目[め] が 合[あ]う の は 、 もっと 怖[こわ]い 。 だから 、 伏[ふ]せた=伏せる 。 | On the day (I) forget, meeting this one's eyes is even scarier. So I laid (it) face down.
+源> 忘[わす]れた=忘れる 日[ひ] に 、 こいつ と 目[め] が 合[あ]う の は 、 もっと 怖[こわ]い 。 だから 、 伏[ふ]せた=伏せる 。 | On the {日 day} (I) {忘れた forget}, {合う meeting} {こいつ this one}'s {目 eyes} is {もっと+怖い even scarier}. {だから So} I {伏せた laid} (it) {伏せた face down}.
 * mark frame
 mei sad
 * wait 1.6
-月島> … 今日[きょう] は 、 どう です か 。 | ...How about today?
+月島> … 今日[きょう] は 、 どう です か 。 | ...{どう How} about {今日 today}?
 * wait 2
 * noise none
 [tone close time=evening] The photo frame, standing up. In it, a young woman laughs beside a railway track, with a fish-shaped cake in her hand.
@@ -378,7 +378,7 @@ mei sad
 + n1sumiko 170 100 165
 * sound dishes
 * wait 2.4
-源> … 覚[おぼ]えとる 。 | ...(I) remember. | off
+源> … 覚[おぼ]えとる 。 | ...(I) {覚えとる remember}. | off
 * wait 2
 [room mid time=evening] Gen laughs out loud. Tsukishima is looking at the photo.
 * noise crickets
@@ -386,9 +386,9 @@ jii 84 laugh
 mei 262 happy
 + desk 170 192 116
 + n1sumiko 170 150 60
-源> ほら 見[み]ろ 。 しっぽ から 、 食[く]って いる 。 | There, look. (She) is eating from the tail.
+源> ほら 見[み]ろ 。 しっぽ から 、 食[く]って いる 。 | {ほら There}, {見ろ look}. (She) {食って+いる is eating} from the {しっぽ tail}.
 * wait 1
-源> あいつ は な 、 遅[おく]れて=遅れる 来[き]て=来る も 、 謝[あやま]ったり せん 。 「 遅[おく]れた=遅れる の は 列車[れっしゃ] の ほう 」 と 言[い]う 。 | She'd come late and not apologize, you know. "The train was the one that was late," (she) would say.
+源> あいつ は な 、 遅[おく]れて=遅れる 来[き]て=来る も 、 謝[あやま]ったり せん 。 「 遅[おく]れた=遅れる の は 列車[れっしゃ] の ほう 」 と 言[い]う 。 | {あいつ She}'d {遅れて+来て come late} and {謝ったり+せん not apologize}, you know. "The {列車 train} was the one that {遅れた was late}," (she) {言う would say}.
 * mark late
 * wait 1
 * wait 1.2
@@ -404,19 +404,19 @@ mei 254 plain pose=seiza
 + n1sumiko 206 138 34
 mike 318 happy g=186 k=.7
 * wait 1
-月島> では 、 三[みっ]つ目[め] は 、 澄子[すみこ] さん の 分[ぶん] です ね 。 | Then the third is Sumiko's share, right?
+月島> では 、 三[みっ]つ目[め] は 、 澄子[すみこ] さん の 分[ぶん] です ね 。 | {では Then} the {三つ目 third} {です is} {澄子 Sumiko}'s {分 share}, right?
 jii plain
-源> いや 。 今[いま] は 、 澄子[すみこ] と は 、 一[ひと]つ を 半分[はんぶん] ずつ だ 。 | No. Now, Sumiko and (I) have half of one each.
+源> いや 。 今[いま] は 、 澄子[すみこ] と は 、 一[ひと]つ を 半分[はんぶん] ずつ だ 。 | {いや No}. {今 Now}, {澄子 Sumiko} and (I) have {半分 half} of {一つ one} {ずつ each}.
 * wait .8
 mei puzzled
-月島> … では 。 | ...Then...
+月島> … では 。 | ...{では Then}...
 * wait 1
 jii happy
-源> 一[ひと]つ は 、 俺[おれ]たち 。 一[ひと]つ は 、 あんた 。 もう 一[ひと]つ は 、 あんた の おかわり だ 。 | One is (for) us. One is (for) you. The other one is your second helping.
+源> 一[ひと]つ は 、 俺[おれ]たち 。 一[ひと]つ は 、 あんた 。 もう 一[ひと]つ は 、 あんた の おかわり だ 。 | {一つ#1 One} is (for) {俺たち us}. {一つ#2 One} is (for) {あんた#1 you}. {もう+一つ#3 The other one} {だ is} {あんた#2 your} {おかわり second helping}.
 * camera in to=mei zoom=2 in=2
 mei shock
 * wait 1.6
-源> 若[わか]い もん が 、 昼飯[ひるめし] も 食[く]わず に 、 昔[むかし] の こと ばかり 調[しら]べて=調べる いちゃ 、 いかん 。 | Young folks shouldn't just be looking into old things without even eating lunch. | off
+源> 若[わか]い もん が 、 昼飯[ひるめし] も 食[く]わず に 、 昔[むかし] の こと ばかり 調[しら]べて=調べる いちゃ 、 いかん 。 | {若い Young} {もん folks} {いかん shouldn't} {ばかり just} {調べて+いちゃ be looking into} {昔 old} {こと things} {食わず without} even {食わず eating} {昼飯 lunch}. | off
 * mark lunch
 mei sad
 * wait 2
@@ -424,11 +424,11 @@ mei sad
 * noise crickets
 mei 150 sad down,out hold=taiyaki,r
 * wait 1.2
-月島> 「 余分[よぶん] に 買[か]った=買う 」 と いう の は 、 嘘[うそ] だった=です ん です ね 。 | So "bought extra" was a lie.
-源> 紙[かみ] は 嘘[うそ] を つかん 。 人[ひと] は 、 つく 。 | Paper doesn't lie. People do. | off
+月島> 「 余分[よぶん] に 買[か]った=買う 」 と いう の は 、 嘘[うそ] だった=です ん です ね 。 | So "{買った bought} {余分 extra}" {だった was} a {嘘 lie}.
+源> 紙[かみ] は 嘘[うそ] を つかん 。 人[ひと] は 、 つく 。 | {紙 Paper} {嘘+つかん doesn't lie}. {人 People} {つく do}. | off
 mei happy
 * wait 1
-月島> … いただきます 。 | ...Thank you for the food.
+月島> … いただきます 。 | ...{いただきます Thank you for the food}.
 * wait 1.6
 [room mid time=evening] Mike holds out a paw toward the last cake. Gen gives them a stern look.
 * noise crickets
@@ -436,10 +436,10 @@ jii 96 puzzled
 mike 246 proud g=196 k=1.1
 + desk 170 192 116
 + taiyaki 190 184 40
-源> お前[まえ] の 分[ぶん] は 、 ない ぞ 。 | There's none for you.
-ミケ> ニャー 。 | Meow.
+源> お前[まえ] の 分[ぶん] は 、 ない ぞ 。 | {ない There's none} for {お前 you}.
+ミケ> ニャー 。 | {ニャー Meow}.
 * wait 1
-源> … しっぽ だけ だ ぞ 。 | ...Just the tail.
+源> … しっぽ だけ だ ぞ 。 | ...{だけ Just} the {しっぽ tail}.
 mike happy
 * wait 1
 [room wide time=evening] Three of them eat, and one watches from a photo. Gen points at her with what's left of his cake.
@@ -451,7 +451,7 @@ mei 254 eat pose=seiza down,out hold=taiyaki,r
 + lowtable 170 184 104
 + n1sumiko 170 138 34
 mike 318 eat g=186 k=.7
-源> あんた の おふくろさん は 、 どっち から 食[た]べる ？ | Which end does your mother eat from?
+源> あんた の おふくろさん は 、 どっち から 食[た]べる ？ | {どっち Which end} does {あんた your} {おふくろさん mother} {食べる eat} from?
 mei shock
 * wait 1.8
 [room mid time=evening] The cake has stopped halfway to Tsukishima's mouth.
@@ -459,9 +459,9 @@ mei shock
 mei 150 shock down,out hold=taiyaki,r
 * wait 1.4
 mei sad
-月島> … 知[し]りません=知る 。 | ...(I) don't know.
+月島> … 知[し]りません=知る 。 | ...(I) {知りません don't know}.
 * wait 1
-月島> 聞[き]いた=聞く こと も 、 なかった=ない 。 | (I) had never even asked. | think
+月島> 聞[き]いた=聞く こと も 、 なかった=ない 。 | (I) {なかった had never} even {聞いた asked}. | think
 * mark mother
 * wait 2
 &= next | 電話[でんわ] を 切[き]った=切る 母[はは] | The Mother Who Hung Up
@@ -470,7 +470,7 @@ mei sad
 mei 150 sad wear=overcoat ear,down hold=phone,l
 * sound phone-ring
 * wait 1.4
-月島> … お母[かあ]さん 。 切[き]らないで=切る 。 | ...Mom. Don't hang up.
+月島> … お母[かあ]さん 。 切[き]らないで=切る 。 | ...{お母さん Mom}. {切らないで Don't hang up}.
 ? 佐々木[ささき] が 、 月島[つきしま] に 外回[そとまわ]り を 命[めい]じた=命じる の は なぜ か 。 | 源[げん] さん の 様子[ようす] を 見[み] に 行[い]かせる ため 。 | 取引先[とりひきさき] に 書類[しょるい] を 届[とど]けさせる ため 。 | 昼食[ちゅうしょく] を 買[か]って=買う こさせる ため 。
 = errand | He noticed that the window was quiet. He couldn't say why he was sending her, so he left that line blank. | Why did Sasaki send Tsukishima out on an errand?
 ^ 「 窓[まど] が 静[しず]か だ 」 と 、 源[げん] さん が 来[き]て いない こと に 気付[きづ]いて いました 。 行[い]き先[さき] を 空欄[くうらん] に した の は 、 照[て]れ隠[かく]し でしょう 。

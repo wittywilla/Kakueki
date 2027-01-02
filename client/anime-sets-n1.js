@@ -40,7 +40,7 @@ add('n1consent', consent, [64, 56]);
 add('n1consentflat', `<g transform="matrix(1 0 -.5 .3 0 0)">${consent.replace(/<text.*?<\/text>/g, '')}</g>`, [90, 18]);
 // One end of the ruler, with the corner that lost to a pillar.
 add('n1rulerchip', p('M-70-20H44L52-10l-5 6 7 9v15H-70z', '#F2D27A', 2.6) + many(9, i => L(`M${-58 + i * 12}-20v${i % 5 === 0 ? 16 : 9}`, 1.6)) + say(-58, 12, 9, '25', INK) + say(2, 12, 9, '30', INK), [72, 22]);
-add('n1boxlabel', b(-66, -34, 132, 68, '#C08F58', 1, 2.6) + L('M-64-12q60 4 128 0M-64 14q66-5 128 1', 1, '#9C6E3E') + b(-46, -22, 92, 44, W, 1, 2) + `<g transform="rotate(-2)">${say(0, -3, 13, '月見沢分校', INK)}${say(-6, 14, 9, '一のはこ', INK)}</g>`, [68, 36]);
+add('n1boxlabel', b(-66, -34, 132, 68, '#C08F58', 1, 2.6) + L('M-64-12q60 4 128 0M-64 14q66-5 128 1', 1, '#9C6E3E') + b(-46, -22, 92, 44, W, 1, 2) + say(0, -3, 13, '月見沢分校', INK) + say(0, 14, 9, '一のはこ', INK), [68, 36]);
 
 // ---------- Things ----------
 add('n1flask', b(-9, -14, 18, 34, '#3F8F8A', 4, 2.2) + b(-9, -4, 18, 8, '#F6E7C8', 0, 1.4) + b(-10, -25, 20, 13, '#E9E4D8', 3, 2.2) + L('M9-6q9 2 0 14', 2.4), [14, 27], [0, 6, 82, 0]);
@@ -65,7 +65,7 @@ add('n1pencil', SET_PROPS.redpencil.replace('#D8323C', '#E3B23C').replaceAll('#D
 // The fish-shaped cake stall: the drinks stall with another sign.
 add('n1fishstall', SET_PROPS.stall.replaceAll('おのみもの', 'たい焼き'), SET_DIMS.stall);
 // A country bus stop: a round sign, and a timetable with three buses on it.
-add('n1busstop', b(-15, -8, 30, 8, '#B5AEA1', 2, 2.4) + L('M0-8V-96', 6) + L('M0-8V-96', 2.6, '#C3CDD6') + o(0, -108, 19, 19, '#F4F6F8', 2.4) + flat(-18, -113, 36, 10, '#3F6EA8') + say(0, -105, 8, '湖畔', W) + b(-17, -84, 34, 42, CREAM, 1, 2) + say(0, -75, 6, '時刻表', INK) + L('M-15-71h30', 1, M) + [[-62, '8 10'], [-54, '12 30'], [-46, '17 20']].map(([y, t]) => say(0, y, 6, t, INK)).join(''), [22, 128]);
+add('n1busstop', b(-15, -8, 30, 8, '#B5AEA1', 2, 2.4) + L('M0-8V-96', 6) + L('M0-8V-96', 2.6, '#C3CDD6') + o(0, -108, 19, 19, '#F4F6F8', 2.4) + flat(-18, -113, 36, 10, '#3F6EA8') + say(0, -105, 8, '湖畔', W) + b(-17, -84, 34, 42, CREAM, 1, 2) + say(0, -75, 6, '時刻表', INK) + L('M-15-71h30', 1, M) + [[-62, '9 05'], [-54, '12 30'], [-46, '16 00']].map(([y, t]) => say(0, y, 6, t, INK)).join(''), [22, 128]);
 
 // A kitchen clock at thirteen minutes past midnight.
 add('n1clock013', o(0, 0, 30, 30, '#F4EEE0', 3) + many(12, i => `<path d="M0-26v5" stroke="${K}" stroke-width="2" transform="rotate(${i * 30})"/>`) + `<path d="M0 3V-14" stroke="${K}" stroke-width="3.600" stroke-linecap="round" transform="rotate(6.5)"/><path d="M0 4V-21" stroke="${K}" stroke-width="2.400" stroke-linecap="round" transform="rotate(78)"/>` + o(0, 0, 2.6, 2.6, K, 0), [32, 32]);
@@ -108,7 +108,7 @@ add('n1ledgerfixed', spread + b(0, -50, 81, 100, OLD, 0, 1.8) + `<g transform="t
 // The stain with a lamp behind it: one character shows through.
 add('n1stain', b(-84, -52, 168, 104, '#FBE9BE', 0, 2.6) + `<g fill="#B98E5C"><ellipse cx="-22" cy="0" rx="50" ry="26" opacity=".5"/><ellipse cx="-8" cy="4" rx="34" ry="30" opacity=".35"/></g>` + `<g opacity=".5">${say(-40, 12, 34, '原', '#6B4420')}</g>` + say(50, 12, 20, '外一名', INK) + L('M-80-38H80M-80 40H80', 1, FADED), [86, 54]);
 // A message on a phone. It isn't about what it's about.
-add('n1message', b(-40, -62, 80, 124, '#3A3F4C', 12, 2.8) + b(-34, -52, 68, 102, '#F3F6FA', 4, 1.4) + say(0, -38, 9, '母', INK) + L('M-28-31h56', 1, '#C9D0DA') + b(-29, -24, 52, 28, W, 6, 1.6) + say(-3, -12, 8, '明日は、', INK) + say(-3, -1, 8, '栗ご飯。', INK) + b(-29, 10, 58, 28, W, 6, 1.6) + say(0, 22, 8, '二合で足りる？', INK) + say(0, 33, 8, '三合？', INK), [42, 64]);
+add('n1message', b(-40, -62, 80, 124, '#3A3F4C', 12, 2.8) + b(-34, -52, 68, 102, '#F3F6FA', 4, 1.4) + say(0, -38, 9, '母', INK) + L('M-28-31h56', 1, '#C9D0DA') + b(-29, -24, 52, 28, W, 6, 1.6) + say(-3, -12, 8, '明日は、', INK) + say(-3, -1, 8, '栗ご飯。', INK) + b(-29, 10, 58, 28, W, 6, 1.6) + say(0, 22, 7, '二合で足りる？', INK) + say(0, 33, 8, '三合？', INK), [42, 64]);
 // A bowl of rice with chestnuts.
 add('n1kuri', p('M-26-4h52q-2 24-16 26h-20q-14-2-16-26z', '#7FA6C4', 2.4) + p('M-26-4q4-16 26-17t26 17z', '#FFF6E2', 2.2) + many(3, i => p(`M${-15 + i * 12} ${-9 - (i % 2) * 5}q5-8 10 0-2 5-5 5t-5-5z`, '#F2C04C', 1.6)), [30, 24]);
 // The card at the back of an old school reader: one borrower, over and over.

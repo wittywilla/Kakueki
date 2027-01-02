@@ -159,6 +159,8 @@ Tsukishima has a month to clear out a railway's records office. In the old worki
 
 **Running threads:** tea that trembles. Mike, who looks at the track a minute too early. Gen's taiyaki, always one too many. Red pencil.
 
+**Watch:** in order. After: nothing, it's a story of its own.
+
 **Shape:** Season 1 (1 to 13), the line on the paper: it ends with Tsukishima at the edge of the lake at 0:13. Season 2 (14 to 26), the passengers: each full moon is one person from the village, until Tsukishima keeps her promise to bring the one who's missing, her grandmother.
 
 **Facts:** The red train passes the office at 0:13, when the moon is full. · It doesn't stop at the office: it only passes. · It has no number. The papers say 欠番. · It left Tsukishima a ticket, freshly punched and still warm. · Mike spoke to her once, and she isn't sure she heard it. · Her mother has been calling for two years. · It stops for four minutes between Narasawa and Hiiragi, 11.4 km from Narasawa. · That place is now the bottom of a lake. · The office closes in a month. · Tsukishima is "she". Gen is "he". · Gen calls her 澄子 when he's tired. She hasn't asked who that is. · He drew timetables for forty years. In Japanese he's a スジ屋, a "line man". · Tsukishima's mother comes from a place she won't name. · Voices: Tsukishima T, Gen C, Sasaki U, the conductor B, Mike n, Tsukishima's mother G.
