@@ -26,4 +26,5 @@ export const ANIME = [
   { id: 'a-little-zoo-2', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 2, title: '隣[となり] の くま', en: 'The Bear Next Door', mins: 4, file: 'the-little-zoo-next-door-02.txt', star: ['kumada', 'mimi'], bg: 'xn5cflats' },
   { id: 'a-little-zoo-3', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 3, title: 'うさぎ は お休[やす]み です', en: 'The Rabbit Is Off Today', mins: 4, file: 'the-little-zoo-next-door-03.txt', star: ['mimi', 'ponkotsu'], bg: 'library' },
   { id: 'a-little-zoo-4', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 4, title: 'ライオン の 部屋[へや]', en: "The Lion's Room", mins: 4, file: 'the-little-zoo-next-door-04.txt', star: ['boss', 'haru'], bg: 'xn5clionroom' },
+  { id: 'a-one-photo-1', level: 'N5', series: 'one-photo-left', showJa: 'あと 一枚[いちまい]', show: 'One Photo Left', n: 1, title: 'あと 一枚[いちまい]', en: 'One Photo Left', mins: 4, file: 'one-photo-left-01.txt', star: ['mei', 'jii'], bg: 'xn5cphotoshop' },
 ];
