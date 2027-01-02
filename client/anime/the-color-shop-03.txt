@@ -45,7 +45,7 @@ haiiro shock
 クロさん> こんばんは 。 | {こんばんは Good evening}.
 * wait .6
 はいいろ> … だれ です か 。 黒[くろ]い です 。 見[み]えません=見える 。 | ...{だれ Who}'s there? It's {黒い black}. I {見えません can't see} you.
-クロさん> はい 。 わたし は 、 黒[くろ]い です 。 | That's right. {わたし I} *am* {黒い black}.
+クロさん> はい 。 わたし は 、 黒[くろ]い です 。 | That's right. {わたし I} really am {黒い black}.
 * sound rimshot
 * wait .8
 * titles

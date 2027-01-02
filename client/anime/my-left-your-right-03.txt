@@ -34,7 +34,7 @@ kai 96 happy from=left by=walk in=2
 ゆい> すみません 。 右[みぎ] の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where}'s the {うち house} on the {右 right}?
 * wait .6
 kofi shock
-コフィさん> すみません 。 わたし の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where}'s *my* {うち house}?
+コフィさん> すみません 。 わたし の うち は 、 どこ です か 。 | {すみません Excuse me}. {どこ Where}'s my {うち house}?
 * wait 1.2
 yui puzzled
 kai puzzled

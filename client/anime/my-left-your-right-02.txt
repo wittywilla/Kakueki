@@ -85,7 +85,7 @@ yui puzzled
 * wait .6
 ?> れん | この ドア 、 さっき は 、 何色[なにいろ] でした=です か 。 | {何色 What color} was {この this} {ドア door} a little while ago? | ゆい
 - right | さっき は 、 青[あお] でした=です 。 | It was {青 blue} a little while ago.
-- near | さっき は 、 青[あお] です 。 | It's {青 blue} a little while ago. | さっき 、 青[あお] 「 です 」 ？ 今[いま] は 、 黄色[きいろ] です よ 。 | It *is* {青 blue}? It's {黄色 yellow} {今 now}, you know.
+- near | さっき は 、 青[あお] です 。 | It's {青 blue} a little while ago. | さっき 、 青[あお] 「 です 」 ？ 今[いま] は 、 黄色[きいろ] です よ 。 | It's {青 blue}... a little while ago? It's {黄色 yellow} {今 now}, you know.
 - wrong | さっき は 、 赤[あか] でした=です 。 | It was {赤 red} a little while ago. | 赤[あか] でした=です か ！ じゃあ 、 この うち です ！ | It was {赤 red}? {じゃあ Then} it's {この this} {うち house}!
 [xn5bdooryellow mid missed=1] Ren stares at the yellow door. Yui closes her eyes, opens them, and looks again.
 kai 92 dizzy g=256

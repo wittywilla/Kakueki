@@ -167,7 +167,7 @@ daichi 76 puzzled down,out
 samuel 264 puzzled out,down
 + xn5bbrokenpot 170 184 110
 サムエルさん> わたし が 、 割[わ]りました=割る 。 あなた の 植木鉢[うえきばち] です 。 | {わたし I} {割りました broke} it. It's {あなた+の your} {植木鉢 flowerpot}.
-だいち> いいえ ！ わたし が 、 割[わ]りました=割る 。 あなた の 植木鉢[うえきばち] です ！ | {いいえ No}! {わたし I} {割りました broke} it. It's *your* {植木鉢 flowerpot}!
+だいち> いいえ ！ わたし が 、 割[わ]りました=割る 。 あなた の 植木鉢[うえきばち] です ！ | {いいえ No}! {わたし I} {割りました broke} it. It's your {植木鉢 flowerpot}!
 * mark both
 * wait .8
 samuel puzzled
