@@ -28,6 +28,7 @@ import { createParental } from './parental.js';
 import { createSync } from './sync.js';
 import { createDesk } from './desk.js';
 import { carry } from './carrier.js';
+import { AWAY, createAway } from './remote.js';
 import { grade, strip } from './exam.js';
 import * as express from '../client/express-host.js';
 import { MANGA } from '../client/manga-data.js';
@@ -44,7 +45,7 @@ class Fail extends Error { constructor(status, msg) { super(msg); this.status = 
 const LISTENING = JSON.parse(readFileSync(join(ROOT, 'server/listening.json'), 'utf8'));
 const EXTRAS = JSON.parse(readFileSync(join(ROOT, 'server/extras.json'), 'utf8'));
 const VOICE_FILE = (f => existsSync(f) ? JSON.parse(readFileSync(f, 'utf8')) : null)(join(ROOT, 'server/voice-file.json'));
-export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github, voiceFile = VOICE_FILE, listeningSpec = LISTENING, extrasSpec = EXTRAS, held = [] } = {}) {
+export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, secureCookie = false, ttsUrl = '', sttUrl = '', contentDir = CONTENT, watchContent = false, github, voiceFile = VOICE_FILE, listeningSpec = LISTENING, extrasSpec = EXTRAS, held = [], remote = { program: process.env.KAKUEKI_REMOTE } } = {}) {
   const desktop = process.env.KAKUEKI_DESKTOP === '1';
   const restored = dataDir !== ':memory:' && finishRestore(dataDir); if (restored) console.log('The backup is restored.');
   const listening = createListening({ dirs: [join(dataDir, 'listening'), join(ROOT, 'voice/listening')], spec: listeningSpec });
@@ -115,8 +116,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     };
   }
 
-  const erase = createErase({ db, sql, tx, Fail, accounts, controls, renew: (u, why) => sync.renew(u, why), isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); sync.forget(u); desk?.forget(u.id); }, unlinked: u => desk?.forget(u.id), signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
-  const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, controls, apart: u => desk?.apart(u), lessons, stamps, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  const erase = createErase({ db, sql, tx, Fail, accounts, controls, renew: (u, why) => sync.renew(u, why), isOwner: u => (admin ? admin.isOwner(u) : u.id === sql('SELECT min(id) id FROM users').get().id), conf: () => admin?.conf(), backups: () => admin?.backups() || [], daily: () => !!admin?.daily(), dropBackups: () => admin?.dropBackups(), forgotten: u => { accounts.forget(u); joining.forget(u); sync.forget(u); desk?.forget(u.id); admin?.remote?.forget(); }, unlinked: u => desk?.forget(u.id), signOut: res => res.setHeader('Set-Cookie', cookie(res, '', 0)) });
+  const admin = lessons && createAdmin({ remote, root: ROOT, dataDir, db, sql, tx, Fail, accounts, erase, controls, apart: u => desk?.apart(u), lessons, stamps, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -124,13 +125,14 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   const courseOf = user => desk?.served(user.id) || (user.settings.includes('"lessons":"original"') && original()) || content, either = (user, id) => content.byId.get(id) || courseOf(user).byId.get(id) || (synced && named(id) ? { kind: 'kana' } : undefined), story = (user, id) => [content, courseOf(user)].some(c => c.journeys.some(j => j.id === id)) || (!!synced && named(id));
   const summary = () => { if (told?.etag !== content.etag) { const plain = lessons && lessons.dir() !== contentDir ? loadContent(dataDir, contentDir) : content; told = { etag: content.etag, plain: plain.etag, d: differs(plain, content) }; } return told.d; };
   const exported = user => ({ app: 'Kakueki', format: 1, version: VERSION, exported: new Date().toISOString(), settings: JSON.parse(user.settings), cards: cardsOf(user.id), reviews: sql('SELECT id,item,skill,rating,ts,gap,source FROM reviews WHERE user=?').all(user.id), journeys: sql('SELECT id,best,total,times,last FROM journeys WHERE user=?').all(user.id), exams: sql('SELECT level,ts,seconds,result FROM exams WHERE user=?').all(user.id), scenes: scenesOf(user.id), writing: sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id), express: bestsOf(user.id), wallet: sql('SELECT key,amount,ts FROM wallet WHERE user=?').all(user.id), ...stamps.carry(user.id) });
-  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, accounts, controls, lessonsOf: u => courseOf(u).stations.flatMap(s => s.lessons), sync: () => sync, stamps, left: u => desk?.apart(u) });
+  const joining = createJoin({ db, sql, tx, Fail, version: VERSION, exported, moves: () => moves, course: summary, name: () => admin?.name() || '', original: mayKeep, accounts, controls, lessonsOf: u => courseOf(u).stations.flatMap(s => s.lessons), sync: () => sync, stamps, left: u => desk?.apart(u), remote: () => admin?.remote });
   const sync = createSync({
     db, sql, tx, Fail, version: VERSION, name: () => admin?.name() || '', stamps, restored, controls: controls.told, run: (user, kind, body, at, token) => { synced = { at }; try { const fn = () => routes['POST /api/' + kind]({ user, body, token }); desk ? desk.log(user, kind, body, fn, at, body.zone) : fn(); } finally { synced = null; } },
     course: user => { summary(); const { etag } = courseOf(user); return etag === told.plain ? '' : etag; }, courseFor: user => { const c = courseOf(user); return { course: slim(c, moves), content: c.json }; },
     line: async b => { const text = String(b.text || ''), kana = String(b.kana || ''); if (!text || text.length > 400 || kana.length > 60 || !KANA.test(kana)) throw new Fail(400, 'Nothing to read out.'); const said = await voice.speak({ text, kana, role: b.role, voice: 0, speed: 1 }).catch(() => { throw new Fail(404, 'There\'s no recording of this yet.'); }); return { type: said.type, data: said.body.toString('base64') }; },
   });
   const desk = desktop && admin ? createDesk({ db, sql, tx, Fail, inner: sync, controls, scrub: () => erase.scrub(), pictures: u => erase.pictures(u), mineOf: joining.mineOf, keptOf: joining.kept, keepCopy: joining.keepCopy, putBack: joining.putBack, stamps, exams: () => content.exams }) : null;
+  const out = desk && remote.program ? createAway({ dataDir, ...remote }) : null; // the desktop app's own way to a server it has joined
   const scenesOf = id => { const o = {}; for (const r of sql('SELECT id,ending,times FROM scenes WHERE user=?').all(id)) (o[r.id] ??= {})[r.ending] = r.times; return o; };
   const examOf = (level, user) => (LEVELS.includes(level) ? courseOf(user).exams[level] : null);
   // Express challenges: the rules are in client/express-rules.js, and what happens at the start and the finish in client/express-host.js.
@@ -270,11 +272,11 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     },
     'GET /api/export': ({ user, res }) => { res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"'); return exported(user); },
     ...joining.routes, ...sync.routes,
-    ...(desk && Object.fromEntries(Object.entries({ 'POST /api/carry': ({ body }) => carry(body), ...desk.routes }).map(([k, fn]) => [k, x => { if (!admin.isOwner(x.user)) throw new Fail(403, 'Only the owner can do that.'); return fn(x); }]))),
+    ...(desk && Object.fromEntries(Object.entries({ 'POST /api/carry': ({ body }) => (out?.carry || carry)(body), ...(out && { 'POST /api/remote': ({ body }) => out.remote(body) }), ...desk.routes }).map(([k, fn]) => [k, x => { if (!admin.isOwner(x.user)) throw new Fail(403, 'Only the owner can do that.'); return fn(x); }]))),
   };
   // A line the owner of the connected server wrote. It comes from there once, and is kept here for when there's no connection.
   async function fetched(u, want) {
-    const key = [want.text, want.kana, want.role || ''].join('|'), link = desk.link(u); let got = desk.line.get(u, key); if (!got && link?.using) { const r = await carry({ url: link.url, method: 'POST', path: '/api/sync/line', body: JSON.stringify(want), cookie: link.cookie }, { wait: 8000 }); if (r.status === 200) { try { got = JSON.parse(r.body); } catch {} if (got?.data) desk.line.keep(u, key, got); } }
+    const key = [want.text, want.kana, want.role || ''].join('|'), link = desk.link(u); let got = desk.line.get(u, key); if (!got && link?.using) { const r = await (out?.carry || carry)({ url: link.url, method: 'POST', path: '/api/sync/line', body: JSON.stringify(want), cookie: link.cookie }, { wait: 8000 }); if (r.status === 200) { try { got = JSON.parse(r.body); } catch {} if (got?.data) desk.line.keep(u, key, got); } }
     return got?.data ? { type: got.type, body: Buffer.from(got.data, 'base64') } : null;
   }
   // Anything that can earn a stamp says so in its answer, so the page can press it into the book there and then.
@@ -293,6 +295,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     res.setHeader('Cross-Origin-Opener-Policy', 'same-origin'); res.setHeader('Cross-Origin-Embedder-Policy', 'require-corp'); // these two let the speech model use several processor cores
     try {
       const url = new URL(req.url, 'http://x');
+      req.device = admin?.remote?.device(req) || null; if (req.device && !AWAY.has(`${req.method} ${url.pathname}`)) throw new Fail(403, 'That only works at home.');
       if (url.pathname.startsWith('/api/')) {
         let user = userOf(req); const key = `${req.method} ${url.pathname}`;
         if (!user && !OPEN.has(key)) throw new Fail(401, 'Please sign in first.');
@@ -347,6 +350,8 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       res.end(JSON.stringify({ error: status === 500 ? 'Something went wrong on the server. Its log will have the details.' : e.message, ...e.more }));
     }
   });
+  // A trial run of an update never lets anyone in.
+  if (admin?.remote && process.env.KAKUEKI_STARTER !== '') { server.on('listening', () => admin.remote.start()); server.on('close', () => admin.remote.close()); } if (out) server.on('close', () => out.close());
   return { server, db, admin, stamps, get content() { return content; }, refresh };
 }
 

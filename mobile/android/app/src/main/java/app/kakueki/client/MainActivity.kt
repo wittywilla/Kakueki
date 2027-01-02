@@ -148,6 +148,12 @@ class MainActivity : ComponentActivity() {
         look?.let { root.postDelayed(it, 350) }
     }
 
+    // The connection to a server from away lasts only while the app is on the screen.
+    override fun onStart() {
+        super.onStart()
+        Remote.open(applicationContext)
+    }
+
     override fun onResume() {
         super.onResume()
         inFront = true
@@ -161,6 +167,7 @@ class MainActivity : ComponentActivity() {
 
     override fun onStop() {
         super.onStop()
+        Remote.close(applicationContext)
         station?.keepCopy()
         CookieManager.getInstance().flush() // so a sign-in lasts even if Android closes the app straight away
     }

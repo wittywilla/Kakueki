@@ -4,7 +4,7 @@ import Foundation
 final class Joining: NSObject, URLSessionDataDelegate {
     static let name = "kakuekiJoin", most = 40_000_000
     /// What may be asked, and how long the server may stay silent. Some of these have years of progress to work through.
-    static let allowed: [String: TimeInterval] = ["GET /api/status": 15, "POST /api/salt": 15, "POST /api/login": 15, "POST /api/signup": 15, "POST /api/recover": 15, "POST /api/logout": 15, "GET /api/export": 120, "GET /api/join": 120, "POST /api/join": 120, "POST /api/sync": 120, "POST /api/sync/course": 120, "POST /api/sync/line": 15,
+    static let allowed: [String: TimeInterval] = ["GET /api/status": 15, "POST /api/salt": 15, "POST /api/login": 15, "POST /api/signup": 15, "POST /api/recover": 15, "POST /api/logout": 15, "GET /api/export": 120, "GET /api/join": 120, "POST /api/join": 120, "POST /api/join/device": 15, "POST /api/sync": 120, "POST /api/sync/course": 120, "POST /api/sync/line": 15,
                                                   "GET /api/controls": 15, "POST /api/controls/on": 15, "POST /api/controls/open": 15, "POST /api/controls/stricter": 15, "POST /api/controls/need": 15, "POST /api/controls/close": 15, "GET /api/erase": 15, "POST /api/erase": 120, "POST /api/erase/withdraw": 15, "POST /api/report": 15, "GET /api/reports/mine": 15, "POST /api/stamps/picture": 15]
     private let server: Server
     private var body = Data(), done: CheckedContinuation<Void, Error>?, tooBig = false
@@ -30,6 +30,7 @@ final class Joining: NSObject, URLSessionDataDelegate {
 
     static func carry(_ ask: [String: Any]) async -> [String: Any] {
         guard let (server, request) = request(ask) else { return ["failed": "insecure"] }
+        if let url = ask["url"] as? String, let answer = await Remote.carry(url, request) { return answer }
         let home = Server.isHome(server.url.host ?? "")
         // As in Checker: until the person has answered iOS's question about the local network, nothing leaves the device.
         for attempt in 0... {

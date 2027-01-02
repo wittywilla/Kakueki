@@ -12,6 +12,9 @@ pub const BIG: u64 = 20_000_000;
 /// Which device is asking. The server side always writes this itself and drops whatever arrived.
 pub const DEVICE: &str = "x-kakueki-device";
 
+/// Shows the server that `DEVICE` was written here and not by somebody else who can reach it.
+pub const PROOF: &str = "x-kakueki-proof";
+
 /// Takes out what belongs to one connection and not to the request, and anything that claims to know who is asking.
 pub fn clean(h: &mut HeaderMap) {
     let named: Vec<_> = h.get_all(header::CONNECTION).iter().filter_map(|v| v.to_str().ok()).flat_map(|v| v.split(',')).map(|s| s.trim().to_ascii_lowercase()).collect();

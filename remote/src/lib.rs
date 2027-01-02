@@ -6,6 +6,9 @@ pub mod away;
 pub mod carry;
 pub mod code;
 pub mod home;
+#[cfg(feature = "router")]
+pub mod router;
+pub mod talk;
 
 use anyhow::{Context, Result};
 use iroh::{dns::DnsResolver, Endpoint, RelayMode, RelayUrl, SecretKey, endpoint::{IdleTimeout, NetReportConfig, QuicTransportConfig, presets}};
@@ -23,6 +26,7 @@ pub const REMOVED: u32 = 16;
 #[derive(Clone, Default)]
 pub struct Net { /** The meeting point. Without one, only devices on the same network find each other. */ pub meet: Option<RelayUrl>, /** Nothing leaves this computer. For tests. */ pub only_here: bool, /** Never by a direct path, to try what happens when a router allows none. */ pub only_meet: bool,
     /** Where this server can be reached from the internet, as `name:port` or `address:port`. Its owner has opened that port. Empty means nobody is heard from there. */ pub out: Vec<String>,
+    /** Always this port, or not at all. Its owner has told their router about it. */ pub port: Option<u16>, /** A secret the server next door gave us, so it knows that what we say about a caller is true. */ pub proof: Option<String>,
     /** Acts as if the other side were far away, even on this computer. For tests. */ pub far: bool }
 impl Net { pub(crate) fn near(&self, ip: IpAddr) -> bool { !self.far && near(ip) } }
 
@@ -43,7 +47,7 @@ pub(crate) fn keep(path: &Path, what: &[u8]) -> Result<()> {
 }
 
 /// This device's own key, made the first time. A real app keeps it in the Keychain or Android's Keystore instead of a file.
-pub(crate) fn own_key(dir: &Path) -> Result<SecretKey> {
+pub fn own_key(dir: &Path) -> Result<SecretKey> {
     std::fs::create_dir_all(dir)?; let path = dir.join("remote.key");
     match std::fs::read(&path) {
         Ok(b) => Ok(SecretKey::from_bytes(&b.try_into().ok().context("remote.key is damaged")?)),
@@ -63,13 +67,6 @@ pub(crate) async fn endpoint(key: SecretKey, net: &Net, port: u16, offer: Vec<Ve
         .dns_resolver(DnsResolver::builder().with_system_defaults().disable_fallback().build())
         .relay_mode(net.meet.clone().map_or(RelayMode::Disabled, |u| RelayMode::custom([u])));
     if net.only_meet { b = b.clear_ip_transports(); } else if net.only_here { b = b.clear_ip_transports().bind_addr(SocketAddr::from(([127, 0, 0, 1], port)))?; }
-    else if port != 0 { b = b.clear_ip_transports().bind_addr(SocketAddr::from(([0, 0, 0, 0], port)))?.bind_addr(SocketAddr::from(([0u16; 8], 0)))?; }
+    else if port != 0 { b = b.clear_ip_transports().bind_addr(SocketAddr::from(([0, 0, 0, 0], port)))?.bind_addr(SocketAddr::from(([0u16; 8], if net.port.is_some() { port } else { 0 })))?; }
     Ok(b.bind().await?)
-}
-
-/// So the phone builds carry everything an app would, and their size means something. A real app gets proper Swift and Kotlin wrappers instead.
-#[unsafe(no_mangle)]
-pub extern "C" fn kakueki_remote_size_check(port: u16) -> bool {
-    let Ok(rt) = tokio::runtime::Runtime::new() else { return false }; let dir = std::env::temp_dir();
-    rt.block_on(async { let Ok(c) = code::Code::read("") else { return false }; away::join(&dir, &c, "", &Net::default()).await.is_ok() && away::Away::open(&dir, port, Net::default(), false).await.is_ok() })
 }

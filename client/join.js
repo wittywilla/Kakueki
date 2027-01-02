@@ -7,6 +7,8 @@ import { passwordKey, codeKey } from './secret.js';
 import { choose, undo } from './rounds.js';
 import { alone, app, ask as askServer, call, canSync, linked, look, refresh, setAuto, settled, status, syncNow } from './sync.js';
 import { mike } from './mascot.js';
+import { awayChoice, awaySays, canAway } from './away.js';
+import { awaySwitch, chosen, leaveAway } from './away-link.js';
 import { askFirst, asksPin, codeScreen, controls, meet as share, openTheirs, pinField, theirs } from './parental.js';
 const { plan, read, worst, say, isHome } = globalThis.KakuekiAddress;
 export const canJoin = canSync;
@@ -38,7 +40,7 @@ const LESSONS = [['server', 'The server\'s version (recommended)', 'The lessons 
 // from: 'setup' or 'settings'. Resolves to true once they're connected, or null if they change their mind.
 export function join({ from = 'settings' } = {}) {
   return new Promise(resolve => {
-    let live = true, back = null, sending = false, ask, server, local, found, family, retry = null, user = '', proof = null; const at = {};
+    let live = true, back = null, sending = false, ask, server, local, found, family, me = null, away = null, picked = {}, retry = null, user = '', proof = null; const at = {};
     const end = (v = null) => { if (!live) return; live = false; removeEventListener('hashchange', left); removeEventListener('keydown', key); resolve(v === true || null); }, left = () => end();
     const key = e => { if (e.key === 'Escape' && !sending && !document.querySelector('dialog[open]')) { e.preventDefault(); (back || left)(); } };
     addEventListener('hashchange', left); addEventListener('keydown', key);
@@ -78,25 +80,27 @@ export function join({ from = 'settings' } = {}) {
     // Something failed between two screens. The sign-in is still good, so the same step can be tried again.
     const oops = e => show(meet, 'think', 'That didn\'t work', e.message, h('div.panel.form', h('p', 'Nothing has changed on this device.'), row('Try again', () => compare().catch(oops), '.main')), row('Go back', meet));
     async function compare() {
-      await settled(); [found, local, family] = await Promise.all([ask('join'), api('sync'), theirs(ask)]); if (!live) return; if (!family.on || family.key) return decide();
+      await settled(); [found, local, family] = await Promise.all([ask('join'), api('sync'), theirs(ask)]); me = await canAway(found, app); if (!live) return; if (!family.on || family.key) return decide();
       // The account has parental controls. Whoever connects a device to it needs its PIN, and the device then keeps the same controls.
       const f = pinField('PIN'); show(meet, 'conductor', 'A grown-up\'s turn', `Your account on ${nameOf(server)} has parental controls. Enter its PIN to connect.`, form('Continue', async () => { family = await openTheirs(ask, family, f.value); if (live) decide(); }, f.el), row('Go back', meet)); f.input.focus({ preventScroll: true });
     }
     function decide() {
-      const c = found.course, diff = changes(c), a = any(local.mine), b = any(found.mine), lessons = diff && c.original && picker('Which version of the lessons do you want?', 'lessons', LESSONS);
-      const how = a && b && picker('Which progress do you want to keep?', 'how', CHOICES());
+      const c = found.course, diff = changes(c), a = any(local.mine), b = any(found.mine), lessons = diff && c.original && picker('Which version of the lessons do you want?', 'lessons', LESSONS, picked.which);
+      const how = a && b && picker('Which progress do you want to keep?', 'how', CHOICES(), picked.how);
       const next = h('ul.jn-list', a && !b && h('li', 'Your progress is copied from this device to the server.'), !a && b && h('li', 'Your progress is copied from the server to this device.'), h('li', 'You can keep studying offline. New progress is always saved on this device first.'), h('li', 'It syncs with the server by itself while Kakueki is open. You can turn that off in Settings.'), h('li', 'You can disconnect at any time. Your progress stays on this device and on the server.'), (family.on || controls()) && h('li', 'Parental controls will be on for this device and for your account on the server. Anything that\'s locked on one is locked on both.'));
       show(() => { ask('logout', {}, true).catch(() => {}); meet(); }, 'happy', a && b ? 'You have progress on this device and on the server' : 'Ready to connect', null, h('div.panel.form', who(`Kakueki ${found.version}`), sides(local.mine, found.mine), how?.box),
         diff && h('div.panel.form', h('h2', 'This server has customized lessons'), h('p', 'Its owner changed the course. Here\'s what\'s different:'), diff, lessons ? lessons.box : h('p', 'You\'ll get the owner\'s version.'), h('small', 'Your progress is kept even for lessons this server doesn\'t have.')),
-        h('div.panel.form', h('h2', 'After you connect'), next), row('Connect', () => send(how ? how.value : a ? 'combine' : 'server', lessons ? lessons.value : 'server'), '.main'), row('Go back', () => back()));
+        h('div.panel.form', h('h2', 'After you connect'), next), row(me ? 'Continue' : 'Connect', () => { picked = { how: how?.value, which: lessons?.value }; const go = [how ? how.value : a ? 'combine' : 'server', lessons ? lessons.value : 'server']; if (me) where(...go); else send(...go); }, '.main'), row('Go back', () => back()));
     }
+    // Only where both the server and this app can do it. Nothing is chosen in advance, and going back means it isn't chosen.
+    function where(...go) { away = null; show(decide, ...awayChoice({ server: nameOf(server), parent: !!(family.on || controls()), pick: yes => { away = yes; send(...go); } }), row('Go back', decide)); }
     async function send(how, which) {
       sending = true; show(null, 'conductor', 'Connecting…', 'Syncing your progress. Keep Kakueki open.'); const again = () => { retry = null; decide(); };
       try {
         // The same number is used for every try, so a server that heard us the first time doesn't do it again.
         retry ??= { id: uid() + uid() }; await settled(); if (controls() && !controls().borrowed) { await share(ask, family); show(null, 'conductor', 'Connecting…', 'Syncing your progress. Keep Kakueki open.'); } // locked there before anything arrives
-        await choose(api, ask, how, { id: retry.id, seen: found.copy, key: proof, which, link: { url: server.url, name: found.name || server.name || '', user, cookie: at.cookie, auto: true, told: null } }); const { code } = await share(ask, family); if (code) await new Promise(next => { const page = h('main.auth.join'); fill($app(), page); codeScreen(page, code, next); }); await look(); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); sending = false;
-        show(() => end(true), 'cheer', 'Connected!', `Your progress is saved on this device, and it syncs with ${nameOf(server)}.`, h('div.panel.form', h('p', h('strong', 'Auto-sync is on.'), ' What you study offline syncs the next time Kakueki is open and can reach the server.'), row('Continue', () => end(true), '.main')));
+        await choose(api, ask, how, { id: retry.id, seen: found.copy, key: proof, which, link: { url: server.url, name: found.name || server.name || '', user, cookie: at.cookie, auto: true, told: null } }); const { code } = await share(ask, family); if (code) await new Promise(next => { const page = h('main.auth.join'); fill($app(), page); codeScreen(page, code, next); }); await look(); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); const far = away ? await chosen(me, ask, server.url).catch(() => 'failed') : null; if (away === false) await api('sync/link', { link: { away: false } }).then(look); sending = false;
+        show(() => end(true), 'cheer', 'Connected!', `Your progress is saved on this device, and it syncs with ${nameOf(server)}.`, h('div.panel.form', h('p', h('strong', 'Auto-sync is on.'), ' What you study offline syncs the next time Kakueki is open and can reach the server.'), far && h('p', awaySays[far]), row('Continue', () => end(true), '.main')));
       } catch (e) {
         sending = false; if (moved(e)) { retry = null; return show(meet, 'think', 'Your progress on the server just changed', 'Another device reset or replaced it. Nothing has changed on this device.', h('div.panel.form', row('Look at both again', () => compare().catch(oops), '.main')), row('Go back', meet)); }
         show(again, 'think', 'We couldn\'t connect', e.message, h('div.panel.form', h('p', e.lost ? 'Your progress is still saved on this device. We lost the connection to the server, so we can\'t tell if it was copied there. It\'s safe to try again. Nothing is counted twice.' : 'Your progress is still saved on this device.'), row('Try again', () => send(how, which), '.main')), row('Go back', again), row(from === 'setup' ? 'Continue without a server' : 'Cancel', left));
@@ -143,7 +147,7 @@ const signInAgain = l => screen('wave', 'Sign in again', `You were signed out of
 async function disconnect(l, change, still) {
   if (!await askFirst('server')) return still() && go('#/settings');
   screen('think', 'Just a moment…', 'Syncing one last time.'); await settled().catch(() => {}); if (l.state !== 'apart') await syncNow(true); const { waiting } = await look(); if (!still()) return;
-  screen('wave', change ? 'Change server' : `Disconnect from ${nameOf(l)}?`, null, form(change ? 'Disconnect and choose another' : 'Disconnect', async () => { await alone(async () => { askServer('logout', {}, true).catch(() => {}); await api('sync/link', { link: null }); }); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); if (change) return go('#/connect'); go('#/'); toast('Disconnected. Your progress is saved on this device.'); },
+  screen('wave', change ? 'Change server' : `Disconnect from ${nameOf(l)}?`, null, form(change ? 'Disconnect and choose another' : 'Disconnect', async () => { await alone(async () => { await leaveAway(); askServer('logout', {}, true).catch(() => {}); await api('sync/link', { link: null }); }); S.content = null; await loadAll(); dispatchEvent(new Event('kk-line')); if (change) return go('#/connect'); go('#/'); toast('Disconnected. Your progress is saved on this device.'); },
     waiting > 0 && h('p', h('strong', `${n(waiting, 'change', 'changes')} on this device ${waiting === 1 ? 'hasn\'t' : 'haven\'t'} reached the server.`), ' If you disconnect now, they stay on this device only.'), h('p', 'Your progress stays on this device and on the server. After you disconnect, they don\'t sync with each other.'), h('p', 'Your account on the server isn\'t deleted, so you can connect again later.')), row('Stay connected', () => go('#/settings')));
 }
 // They're told once each time the app opens, on a quiet page. Until they choose, nothing is sent.
@@ -161,15 +165,15 @@ function words({ link: l, waiting, busy, problem: p }) {
   return [more, !p ? l.lost ? `${n(l.lost, 'change', 'changes')} couldn't be saved on the server.` : l.told && Date.now() - l.told.at < 7 * 86400000 ? l.told.why === 'reset' ? 'Your progress was reset on the server, so it was reset on this device too.' : 'This device took the progress you chose on another device. What was here before is in the backups below.' : null : p.kind === 'away' ? `We can't reach the server right now. ${safe}` : p.kind === 'signin' ? `You need to sign in to the server again. ${safe}` : p.kind === 'old' ? `Auto-sync needs a newer version of Kakueki on the server. Its owner can update it. Your progress is saved on this device.` : p.text];
 }
 function syncPanel() {
-  const l = linked(), line = h('p.jn-state', { role: 'status' }), why = h('p.jn-why'), again = h('a.btn', { href: '#/connect/signin' }, 'Sign in again'), pick = h('a.btn', { href: '#/connect/copies' }, 'Choose which progress to keep'), more = h('div.form.jn-slot'), mine = h('div.form.jn-slot'), name = h('strong', nameOf(l)), version = h('small.jn-at'), now = h('button.btn.main', { type: 'button', onclick: () => syncNow(true) }, 'Sync now');
+  const l = linked(), line = h('p.jn-state', { role: 'status' }), why = h('p.jn-why'), again = h('a.btn', { href: '#/connect/signin' }, 'Sign in again'), pick = h('a.btn', { href: '#/connect/copies' }, 'Choose which progress to keep'), more = h('div.form.jn-slot'), mine = h('div.form.jn-slot'), joined = look().then(() => askServer('join')), name = h('strong', nameOf(l)), version = h('small.jn-at'), now = h('button.btn.main', { type: 'button', onclick: () => syncNow(true) }, 'Sync now');
   const auto = h('input', { type: 'checkbox', checked: !!l.auto, onchange: e => setAuto(e.target.checked).catch(x => { e.target.checked = !e.target.checked; toast(x.message); }) });
   const draw = () => { const s = status(); if (!s.link) return; const [a, b] = words(s); if (line.textContent !== a) line.textContent = a; if (why.textContent !== (b || '')) why.textContent = b || ''; why.hidden = !b; again.hidden = s.problem?.kind !== 'signin'; now.disabled = s.busy; now.hidden = s.link.state === 'apart'; if (s.link.name) name.textContent = s.link.name; version.textContent = `${short(s.link.url)}${s.link.version ? `, Kakueki ${s.link.version}` : ''}. Signed in as ${s.link.user}.`; };
   let was = false; const on = () => { if (el.isConnected) was = true; else if (was) return stop(); draw(); }, stop = () => { removeEventListener('kk-sync', on); clearInterval(tick); }, tick = setInterval(on, 30000); addEventListener('kk-sync', on); draw();
   const el = h('div.panel.form', h('h2', 'Sync with your server'), h('p.jn-at', 'Connected to ', name, h('br'), version), h('p', 'Your progress is saved on this device and on the server.'),
-    h('div.form', { 'data-lock': 'server' }, h('label.switch', auto, h('span', h('strong', 'Auto-sync for offline progress'), h('small', 'Sends what you study to the server, and gets what you studied on your other devices. It works while Kakueki is open.')))), line, why, again, now, pick, h('small', 'Merge both, or use the copy on this device or on the server. You\'ll see what\'s in each one first.'), more, mine,
+    h('div.form', { 'data-lock': 'server' }, h('label.switch', auto, h('span', h('strong', 'Auto-sync for offline progress'), h('small', 'Sends what you study to the server, and gets what you studied on your other devices. It works while Kakueki is open.')))), awaySwitch(joined), line, why, again, now, pick, h('small', 'Merge both, or use the copy on this device or on the server. You\'ll see what\'s in each one first.'), more, mine,
     h('a.btn', { href: '#/connect/change', 'data-lock': 'server' }, 'Change server'), h('a.btn', { href: '#/connect/disconnect', 'data-lock': 'server' }, 'Disconnect'), h('small', 'Your progress stays on this device and on the server.'));
   const list = (here, there) => (here.length > 0 || there.length > 0) && h('details', h('summary', 'Progress backups'), h('p.muted', 'Made automatically before your progress is merged or replaced. We keep the last three on this device and the last three on the server.'), backups('On this device', here, putHere), backups('On the server', there, k => () => go('#/connect/restore/' + k.id)));
-  look().then(async s => { if (!s.link) return; fill(mine, list(s.kept, [])); const j = await askServer('join'); fill(more, lessons(j.course)); fill(mine, list(s.kept, j.kept)); }).catch(() => {}); return el;
+  look().then(async s => { if (!s.link) return; fill(mine, list(s.kept, [])); const j = await joined; fill(more, lessons(j.course)); fill(mine, list(s.kept, j.kept)); }).catch(() => {}); return el;
 }
 // The part of Settings about servers: in the full app, and in an app that shows a server's own pages.
 export function connectPanel() {

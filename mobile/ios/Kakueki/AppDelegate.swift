@@ -15,6 +15,10 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         self.window = window
     }
 
+    // The connection to a server from away lasts only while the app is on the screen.
+    func sceneWillEnterForeground(_ scene: UIScene) { Remote.open() }
+    func sceneDidEnterBackground(_ scene: UIScene) { Remote.close() }
+
     // "Change server" on the Home Screen icon. It works even when the server's own pages don't.
     func windowScene(_ windowScene: UIWindowScene, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void) {
         root?.chooseServer()

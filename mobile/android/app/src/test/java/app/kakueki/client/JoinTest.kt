@@ -64,7 +64,7 @@ class JoinTest {
     @Test fun tooMuchIsRefused() = assertEquals("other", ask(http("200 OK", "x".repeat(Join.MOST + 1))).second["failed"])
 
     @Test fun nothingElseIsCarried() {
-        assertEquals(24, Join.CARRIED.size)
+        assertEquals(25, Join.CARRIED.size)
         for (other in listOf("GET /api/admin", "POST /api/status", "GET /api/status/", "GET /", "DELETE /api/export")) assertFalse(other in Join.CARRIED)
     }
 }

@@ -28,7 +28,7 @@ test('pages, the course, accounts, saved answers and the voice go through unchan
 
 test('a wrong key gets nothing, even with everything else copied from a real device', async t => {
   const k = kit(t), app = await k.kakueki(), m = await k.meet(), h = await k.home(app.at, m.url), real = await k.join(h); let asked = 0; app.app.server.on('request', () => asked++);
-  await Promise.all([[], ['--only-meet']].map(async how => { const dir = k.temp(); copyFileSync(join(real, 'server.json'), join(dir, 'server.json')); const x = await k.away(dir, ...how); await Promise.all([lost(x.get('/')), lost(x.get('/api/status'))]); await sleep(1000); assert.deepEqual(x.said.filter(s => s.state), []); }));
+  await Promise.all([[], ['--only-meet']].map(async how => { const dir = k.temp(); copyFileSync(join(real, 'server.json'), join(dir, 'server.json')); const x = await k.away(dir, ...how); await Promise.all([lost(x.get('/')), lost(x.get('/api/status'))]); await sleep(1000); assert.ok(x.said.filter(s => s.state).every(s => s.state === 'removed'), 'the most it can learn is that it isn\'t wanted'); }));
   assert.equal(asked, 0, 'the server never heard of it'); assert.equal(Object.keys((await h.ask('devices', 'devices')).devices).length, 1);
 });
 

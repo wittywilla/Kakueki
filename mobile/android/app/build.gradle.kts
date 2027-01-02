@@ -40,6 +40,7 @@ android {
     buildFeatures { buildConfig = true }
     compileOptions { sourceCompatibility = JavaVersion.VERSION_17; targetCompatibility = JavaVersion.VERSION_17 }
     sourceSets["main"].assets.directories += "../../shared"
+    sourceSets["full"].jniLibs.directories += "../../build/remote/jniLibs" // only there after mobile/tools/remote.sh android
     dependenciesInfo { includeInApk = false } // that block is encrypted for Google, so nobody else can check it
     lint { warningsAsErrors = true; disable += listOf("GradleDependency", "AndroidGradlePluginVersion", "NewerVersionAvailable", "OldTargetApi", "MonochromeLauncherIcon") }
 }

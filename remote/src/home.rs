@@ -1,5 +1,5 @@
 //! The server's side. It knows which devices are approved, answers only those, and passes their requests to the server on this computer.
-use crate::{JOIN, NO, Net, REMOVED, WEB, carry::{self, BIG, Body, DEVICE}, code::Code, endpoint, hex, keep, near, now, own_key, random};
+use crate::{JOIN, NO, Net, REMOVED, WEB, carry::{self, BIG, Body, DEVICE, PROOF}, code::Code, endpoint, hex, keep, near, now, own_key, random};
 use anyhow::{Context, Result, bail};
 use http_body_util::BodyExt;
 use hyper::{Request, Response, StatusCode, body::Incoming as Sent, header, service::service_fn};
@@ -25,7 +25,7 @@ struct Invitation { hash: [u8; 32], until: Instant, tries: u32 }
 #[derive(Serialize, Deserialize)]
 pub(crate) struct Whereabouts { pub at: Vec<SocketAddr>, pub meet: Option<String>, #[serde(default)] pub out: Vec<String> }
 
-struct Inner { dir: PathBuf, to: SocketAddr, net: Net, devices: Mutex<BTreeMap<String, Device>>, live: Mutex<HashMap<EndpointId, Vec<WeakConnectionHandle>>>, invitation: Mutex<Option<Invitation>>, arriving: [Arc<Semaphore>; 2] }
+struct Inner { dir: PathBuf, to: SocketAddr, net: Net, out: Mutex<Vec<String>>, devices: Mutex<BTreeMap<String, Device>>, live: Mutex<HashMap<EndpointId, Vec<WeakConnectionHandle>>>, invitation: Mutex<Option<Invitation>>, arriving: [Arc<Semaphore>; 2] }
 #[derive(Clone)] pub struct Home { ep: Endpoint, my: Arc<Inner> }
 
 impl Home {
@@ -34,14 +34,17 @@ impl Home {
         let key = own_key(dir)?; let read = |f: &str| match std::fs::read_to_string(dir.join(f)) { Ok(t) => Ok(Some(t)), Err(e) if e.kind() == std::io::ErrorKind::NotFound => Ok(None), Err(e) => Err(e) };
         let devices = read("devices.json")?.map(|t| serde_json::from_str(&t)).transpose().context("devices.json is damaged, so nobody is let in")?.unwrap_or_default();
         // The same port each time, so a device at home finds the server without any help.
-        let port = read("remote.port")?.and_then(|t| t.trim().parse().ok()).unwrap_or(0);
-        let ep = match endpoint(key.clone(), &net, port, vec![WEB.to_vec()]).await { Err(_) if port != 0 => endpoint(key, &net, 0, vec![WEB.to_vec()]).await?, e => e? };
+        let port = match net.port { Some(p) => p, None => read("remote.port")?.and_then(|t| t.trim().parse().ok()).unwrap_or(0) };
+        let ep = match endpoint(key.clone(), &net, port, vec![WEB.to_vec()]).await { Err(_) if port != 0 && net.port.is_none() => endpoint(key, &net, 0, vec![WEB.to_vec()]).await?, e => e? };
         if let Some(a) = ep.bound_sockets().iter().find(|a| a.is_ipv4()) { keep(&dir.join("remote.port"), a.port().to_string().as_bytes())?; }
-        let home = Home { ep, my: Arc::new(Inner { dir: dir.into(), to, net, devices: Mutex::new(devices), live: Mutex::default(), invitation: Mutex::new(None), arriving: [Arc::new(Semaphore::new(ARRIVING)), Arc::new(Semaphore::new(ARRIVING))] }) };
+        let home = Home { ep, my: Arc::new(Inner { dir: dir.into(), to, out: Mutex::new(net.out.clone()), net, devices: Mutex::new(devices), live: Mutex::default(), invitation: Mutex::new(None), arriving: [Arc::new(Semaphore::new(ARRIVING)), Arc::new(Semaphore::new(ARRIVING))] }) };
         tokio::spawn(home.clone().listen()); Ok(home)
     }
     pub fn id(&self) -> EndpointId { self.ep.id() }
     pub fn at(&self) -> Vec<SocketAddr> { let mut v: Vec<_> = self.ep.addr().ip_addrs().copied().filter(|a| near(a.ip())).collect(); v.truncate(16); v }
+    /// The owner changed where this server is on the internet. Devices hear it the next time they connect. Empty means no new caller is heard from there.
+    pub fn set_out(&self, out: Vec<String>) { *self.my.out.lock().unwrap() = out; }
+    fn out(&self) -> Vec<String> { self.my.out.lock().unwrap().clone() }
     pub async fn online(&self) { self.ep.online().await }
     pub fn devices(&self) -> BTreeMap<String, Device> { self.my.devices.lock().unwrap().clone() }
     /// How each device is connected now: `direct` or `meet`.
@@ -67,7 +70,7 @@ impl Home {
     pub fn invite(&self, waits: Duration) -> Code {
         let secret = hex(&random::<16>()); *self.my.invitation.lock().unwrap() = Some(Invitation { hash: Sha256::digest(&secret).into(), until: Instant::now() + waits, tries: 0 });
         self.ep.set_alpns(vec![WEB.to_vec(), JOIN.to_vec()]); let h = self.clone(); tokio::spawn(async move { tokio::time::sleep(waits).await; h.inviting(); });
-        Code { server: self.id(), secret, meet: self.my.net.meet.clone(), at: self.at(), out: self.my.net.out.clone() }
+        Code { server: self.id(), secret, meet: self.my.net.meet.clone(), at: self.at(), out: self.out() }
     }
     fn inviting(&self) -> bool { let mut i = self.my.invitation.lock().unwrap(); if i.as_ref().is_some_and(|x| Instant::now() >= x.until || x.tries >= TRIES) { *i = None; } if i.is_none() { self.ep.set_alpns(vec![WEB.to_vec()]); } i.is_some() }
 
@@ -84,7 +87,7 @@ impl Home {
     /// Through the meeting point, which has checked who is calling, only approved devices are heard. Nobody is heard straight from the
     /// internet unless the owner opened a port for it. Then there has to be a handshake before it's known who is calling, and strangers
     /// are shut out right after it. The answer says whether they're calling from the internet.
-    fn welcome(&self, i: &Incoming) -> Option<bool> { match i.remote_addr() { IncomingAddr::Relay { endpoint_id, .. } => self.knows(endpoint_id).then_some(false), IncomingAddr::Ip(a) if self.my.net.near(a.ip()) => Some(false), IncomingAddr::Ip(_) => (!self.my.net.out.is_empty()).then_some(true), _ => None } }
+    fn welcome(&self, i: &Incoming) -> Option<bool> { match i.remote_addr() { IncomingAddr::Relay { endpoint_id, .. } => self.knows(endpoint_id).then_some(false), IncomingAddr::Ip(a) if self.my.net.near(a.ip()) => Some(false), IncomingAddr::Ip(_) => (!self.my.out.lock().unwrap().is_empty()).then_some(true), _ => None } }
 
     async fn meet(&self, c: Connection, far: bool) {
         // Only now is it certain who this is: the handshake proved they have the key.
@@ -95,7 +98,7 @@ impl Home {
             let mut d = self.my.devices.lock().unwrap(); let Some(x) = d.get_mut(&id.to_string()) else { c.close(NO.into(), b""); return };
             x.seen = now(); if far { x.away = x.seen; } let _ = self.save(&d); let mut live = self.my.live.lock().unwrap(); let v = live.entry(id).or_default(); v.retain(|w| w.upgrade().is_some_and(|c| c.close_reason().is_none())); v.push(c.weak_handle());
         }
-        let news = Whereabouts { at: self.at(), meet: self.my.net.meet.as_ref().map(|m| m.to_string()), out: self.my.net.out.clone() };
+        let news = Whereabouts { at: self.at(), meet: self.my.net.meet.as_ref().map(|m| m.to_string()), out: self.out() };
         if let (Ok(mut s), Ok(t)) = (c.open_uni().await, serde_json::to_vec(&news)) { let _ = s.write_all(&t).await; let _ = s.finish(); }
         while let Ok((send, recv)) = c.accept_bi().await {
             let (h, c) = (self.clone(), c.clone());
@@ -114,7 +117,7 @@ impl Home {
     }
     async fn pass(&self, id: EndpointId, c: &Connection, mut r: Request<Sent>) -> Response<Body> {
         if !self.knows(id) { return carry::say(StatusCode::FORBIDDEN, "This device was removed."); }
-        carry::clean(r.headers_mut()); r.headers_mut().insert(DEVICE, id.to_string().parse().unwrap());
+        carry::clean(r.headers_mut()); r.headers_mut().insert(DEVICE, id.to_string().parse().unwrap()); if let Some(p) = self.my.net.proof.as_ref().and_then(|p| p.parse().ok()) { r.headers_mut().insert(PROOF, p); }
         let a = async { let to = TcpStream::connect(self.my.to).await?; to.set_nodelay(true)?; carry::send(to, r).await }.await;
         let Ok(mut a) = a else { return carry::say(StatusCode::BAD_GATEWAY, "Kakueki isn't running on the server computer.") };
         let size = a.headers().get(header::CONTENT_LENGTH).and_then(|v| v.to_str().ok()?.parse().ok()).unwrap_or(0u64);
@@ -123,5 +126,7 @@ impl Home {
     }
 }
 
+/// Is the other side on this same network? Nobody knows while there's no path, or when it goes through the meeting point.
+pub(crate) fn at_home(c: &Connection, net: &Net) -> Option<bool> { c.paths().iter().find(|p| p.is_selected()).and_then(|p| match p.remote_addr() { iroh::TransportAddr::Ip(a) => Some(net.near(a.ip())), _ => None }) }
 /// `direct`, or `meet` when it goes through the meeting point.
 pub(crate) fn how(c: &Connection) -> &'static str { if c.paths().iter().any(|p| p.is_selected() && p.is_ip()) { "direct" } else { "meet" } }
