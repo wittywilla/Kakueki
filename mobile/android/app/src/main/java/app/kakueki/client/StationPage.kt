@@ -33,6 +33,9 @@ import kotlin.concurrent.thread
 @SuppressLint("SetJavaScriptEnabled")
 class StationPage(private val app: MainActivity, private val server: Server) {
     private val inside = if (server === Server.inside) Inside { app.assets.open("inside/$it", AssetManager.ACCESS_RANDOM) } else null
+    private var near = false // on the home network, which Android 17 guards
+    private val device = Device(app, server) { near }
+    private val join = if (inside != null) Join(app) { device.used } else null
     private var left = false // for the other screen, so anything that arrives late is ignored
 
     val web = WebView(app).apply {
@@ -44,26 +47,28 @@ class StationPage(private val app: MainActivity, private val server: Server) {
             allowContentAccess = false
             setGeolocationEnabled(false)
             // client/stores.js reads the store, and client/app.js the last part.
-            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1"
+            userAgentString += " KakuekiApp/${BuildConfig.VERSION_NAME} (${BuildConfig.STORE}) ${if (inside != null) "KakuekiInside" else "KakuekiClient"}/1${if (join != null && Line.works) " KakuekiJoin/1" else ""}"
             blockNetworkLoads = inside != null
         }
         if (mayKeep(server)) {
             addJavascriptInterface(Files(), "KakuekiFiles")
             addJavascriptInterface(Copies(), "KakuekiKeeper")
         }
+        device.attach(this)
+        join?.attach(this)
         CookieManager.getInstance().setAcceptThirdPartyCookies(this, false)
         webViewClient = Travel()
         webChromeClient = Asks()
         setDownloadListener { url, _, disposition, type, _ -> download(url, disposition, type) }
         app.watch(this, ::settle)
         addOnLayoutChangeListener { v, _, _, _, _, _, _, _, _ -> v.postDelayed(::colours, 350) } // turned, resized, or the keyboard came or went
-        loadUrl(server.url)
+        app.permits.reach(server) { if (!this@StationPage.left) { near = it; loadUrl(server.url); if (app.permits.isShut(near)) postDelayed({ if (!arrived) leave("timeout") }, 10_000) } } // Android says nothing when it keeps us out, and the web view would wait for minutes
     }
 
     private fun leave(why: String? = null) {
         if (left) return
         left = true
-        web.post { keepCopy { app.choose(why) } } // not now: the web view is still in the middle of calling us
+        web.post { keepCopy { app.choose(why?.let { app.permits.why(it, near) }) } } // not now: the web view is still in the middle of calling us
     }
 
     private fun settle() {
@@ -156,7 +161,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
         }
 
         override fun onPageStarted(view: WebView, url: String, icon: android.graphics.Bitmap?) {
-            if (!server.owns(url)) view.stopLoading()
+            if (server.owns(url)) { device.started(view); join?.started(view) } else view.stopLoading()
         }
 
         override fun onPageCommitVisible(view: WebView, url: String) { if (!returning) { arrived = true; app.arrived() }; colours() }
@@ -198,7 +203,7 @@ class StationPage(private val app: MainActivity, private val server: Server) {
     private inner class Asks : WebChromeClient() {
         override fun onPermissionRequest(request: PermissionRequest) {
             if (!mayListen(server, request.origin.toString(), request.resources)) return request.deny()
-            app.listen { yes -> if (yes) request.grant(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE)) else request.deny() }
+            app.listen(quiet = device.used) { yes -> if (yes) request.grant(arrayOf(PermissionRequest.RESOURCE_AUDIO_CAPTURE)) else request.deny() }
         }
 
         override fun onShowFileChooser(view: WebView, done: ValueCallback<Array<Uri>>, how: FileChooserParams): Boolean {

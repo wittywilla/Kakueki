@@ -12,6 +12,11 @@ class Server private constructor(private val scheme: String, private val host: S
         return u.scheme.equals(scheme, true) && bare(u) == host && port(u) == port && u.rawUserInfo == null && (path == "/" || u.normalize().rawPath.orEmpty().startsWith(path))
     }
 
+    /** Whether it's on the home network. A name such as kakueki.example.com can lead there too, so that one is looked up. */
+    fun isNear(find: (String) -> List<String>) = !isHere(host) && (isHome(host) || runCatching { find(host) }.getOrDefault(emptyList()).any { isHome(it) && !isHere(it) })
+    val isHere get() = isHere(host)
+    private fun isHere(host: String) = host == "localhost" || host == "::1" || host.startsWith("127.")
+
     fun sharesHost(other: String?) = parse(other)?.let(::bare) == host
 
     companion object {

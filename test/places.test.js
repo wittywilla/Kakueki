@@ -31,7 +31,7 @@ test('the map: every prefecture is on the sheet, and cities and mountains are wh
   for (const p of places) { const at = toSheet(...p.at), ds = p.in.map(n => from(n, at)); if (p.type === 'city') assert.equal(Math.min(...ds) < 1.6, true, `${p.word} is ${Math.min(...ds)} away`); if (['mountain', 'plain', 'lake', 'peninsula', 'river'].includes(p.type) && !p.range) assert.ok(Math.min(...ds) < 3, `${p.word} ${ds}`); if (['bay', 'strait'].includes(p.type)) assert.ok(Math.min(...ds) < 30 && from(p.in[0], at) > 0, p.word); if (p.type === 'island' && !p.big) assert.ok(Math.min(...ds) < 4, `${p.word} ${ds}`); if (p.type === 'pref') assert.equal(from(p.in[0], art.nameSpot(p.in[0])), 0, p.word); }
 });
 test('the map: who touches whom', () => {
-  const N = n => art.neighbours(n); for (let n = 1; n < 48; n++) for (const k of N(n)) assert.ok(N(k).includes(n)); assert.deepEqual([1, 47].flatMap(N), []); assert.deepEqual(N(20), [10, 11, 15, 16, 19, 21, 22, 23]); assert.deepEqual(N(42), [41]); assert.deepEqual(N(46), [43, 45]);
+  const N = n => art.neighbors(n); for (let n = 1; n < 48; n++) for (const k of N(n)) assert.ok(N(k).includes(n)); assert.deepEqual([1, 47].flatMap(N), []); assert.deepEqual(N(20), [10, 11, 15, 16, 19, 21, 22, 23]); assert.deepEqual(N(42), [41]); assert.deepEqual(N(46), [43, 45]);
   assert.deepEqual(Array.from({ length: 47 }, (_, i) => i + 1).filter(n => !art.hasCoast(n)), [9, 10, 11, 19, 20, 21, 25, 29]);
 });
 test('places to press are never closer than 44 pixels, on any screen', () => {

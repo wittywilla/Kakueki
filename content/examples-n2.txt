@@ -187,11 +187,11 @@
 - 最新[さいしん] の {世論調査[よろんちょうさ]} で は 、 賛成[さんせい] が 六割[ろくわり] を 超[こ]えた 。|In the latest opinion poll, more than sixty per cent were in favour.
 @ 出来事|できごと
 - 寝[ね]る 前[まえ] に 、 その 日[ひ] の {出来事[できごと]} を 三行[さんぎょう] だけ 日記[にっき] に 書[か]く 。|Before bed I write just three lines in my diary about what happened that day.
-! Something that happens. An event people organise, like a festival or a concert, is イベント or 行事.
+! Something that happens. An event people organize, like a festival or a concert, is イベント or 行事.
 @ 公表|こうひょう
 - 調査[ちょうさ] の 結果[けっか] は 、 来週[らいしゅう] {公表[こうひょう]} される 見通[みとお]し だ 。|The findings of the inquiry are expected to be made public next week.
 @ 訂正|ていせい
-- 先[さき]ほど の ニュース に 誤[あやま]り が ありました 。 お詫[わ]び して {訂正[ていせい]} いたします 。|There was a mistake in an earlier report. We apologise and would like to correct it.
+- 先[さき]ほど の ニュース に 誤[あやま]り が ありました 。 お詫[わ]び して {訂正[ていせい]} いたします 。|There was a mistake in an earlier report. We apologize and would like to correct it.
 @ 匿名|とくめい
 - アンケート は {匿名[とくめい]} な ので 、 正直[しょうじき] に 書[か]いて ください 。|The questionnaire is anonymous, so please be honest.
 @ 注目|ちゅうもく
@@ -203,7 +203,7 @@
 @ 解説|かいせつ
 - 元[もと] 選手[せんしゅ] の {解説[かいせつ]} は 、 素人[しろうと] に も わかりやすい 。|The former player's commentary is easy to follow, even if you don't know the game.
 @ 特集|とくしゅう
-- 今月号[こんげつごう] は 、 一人[ひとり]旅[たび] の {特集[とくしゅう]} を 組[く]んで いる 。|This month's issue has a special feature on travelling alone.
+- 今月号[こんげつごう] は 、 一人[ひとり]旅[たび] の {特集[とくしゅう]} を 組[く]んで いる 。|This month's issue has a special feature on traveling alone.
 @ 情勢|じょうせい
 - 現地[げんち] の {情勢[じょうせい]} が 不安定[ふあんてい]な ため 、 出張[しゅっちょう] は 見送[みおく]られた 。|The business trip was called off because of the unstable situation out there.
 ! For politics, war and the economy. How things are going with your own work is 状況.
@@ -282,7 +282,7 @@
 @ 多数決|たすうけつ
 - 意見[いけん] が 割[わ]れた から 、 {多数決[たすうけつ]} で 決[き]めよう 。|We can't agree, so let's put it to a vote.
 @ 行政|ぎょうせい
-- 大雪[おおゆき] へ の {行政[ぎょうせい]} の 対応[たいおう] が 遅[おそ]い と 、 批判[ひはん] が 出[で]て いる 。|The authorities are being criticised for their slow response to the heavy snow.
+- 大雪[おおゆき] へ の {行政[ぎょうせい]} の 対応[たいおう] が 遅[おそ]い と 、 批判[ひはん] が 出[で]て いる 。|The authorities are being criticized for their slow response to the heavy snow.
 @ 自治体|じちたい
 - ごみ の 分[わ]け方[かた] は 、 {自治体[じちたい]} に よって 違[ちが]います 。|How you sort your trash depends on your city or town.
 ! The official umbrella word for cities, towns and prefectures. Residents usually just say 市, 区 or 役所.
@@ -382,7 +382,7 @@
 # Money matters
 @ 財政|ざいせい
 - 市[し] の {財政[ざいせい]} が 苦[くる]しく 、 図書館[としょかん] が 一[ひと]つ 閉館[へいかん] に なった 。|The city's finances are tight, and one of its libraries has been closed.
-! For governments and organisations. For your own household money, say 家計.
+! For governments and organizations. For your own household money, say 家計.
 @ 財産|ざいさん
 - 祖母[そぼ] に {財産[ざいさん]} は なかった が 、 手書[てが]き の 料理[りょうり] ノート を 残[のこ]して くれた 。|My grandmother had no fortune to leave, but she left me her handwritten recipe book.
 - 学生[がくせい] 時代[じだい] の 友人[ゆうじん] は 、 一生[いっしょう] の {財産[ざいさん]} です 。|The friends you make as a student are something to treasure all your life.
@@ -449,7 +449,7 @@
 @ 肩書き|かたがき
 - {肩書[かたが]き} は 立派[りっぱ] だ けど 、 部下[ぶか] は 一人[ひとり] も いない ん です 。|The job title sounds grand, but nobody actually works under me.
 @ 組織|そしき
-- 大[おお]きな {組織[そしき]} ほど 、 何[なに]か を 決[き]める の に 時間[じかん] が かかる 。|The bigger the organisation, the longer it takes to decide anything.
+- 大[おお]きな {組織[そしき]} ほど 、 何[なに]か を 決[き]める の に 時間[じかん] が かかる 。|The bigger the organization, the longer it takes to decide anything.
 # Getting work done
 @ 業務|ぎょうむ
 - 本日[ほんじつ] の {業務[ぎょうむ]} は 終了[しゅうりょう] いたしました 。|We are now closed for the day.
@@ -517,7 +517,7 @@
 @ 接客|せっきゃく
 - カフェ の アルバイト で {接客[せっきゃく]} を 覚[おぼ]えた 。|I learned how to deal with customers from a part-time job in a café.
 @ 苦情|くじょう
-- 夜中[よなか] の ピアノ に 、 近所[きんじょ] から {苦情[くじょう]} が 来[き]た 。|The neighbours complained about the piano in the middle of the night.
+- 夜中[よなか] の ピアノ に 、 近所[きんじょ] から {苦情[くじょう]} が 来[き]た 。|The neighbors complained about the piano in the middle of the night.
 ! A complaint made to someone in charge. Complaining about your job to a friend is 愚痴.
 @ 返品|へんぴん
 - サイズ が 合[あ]わなかった ので 、 {返品[へんぴん]} したい ん です が 。|I'd like to return this, please. It didn't fit.
@@ -634,7 +634,7 @@
 @ 引用|いんよう
 - スピーチ で 、 祖父[そふ] の 手紙[てがみ] の 一節[いっせつ] を {引用[いんよう]} した 。|I quoted a passage from one of my grandfather's letters in my speech.
 @ 要約|ようやく
-- 次[つぎ] の 文章[ぶんしょう] を 、 二百字[にひゃくじ] 以内[いない] で {要約[ようやく]} しなさい 。|Summarise the following passage in no more than two hundred characters.
+- 次[つぎ] の 文章[ぶんしょう] を 、 二百字[にひゃくじ] 以内[いない] で {要約[ようやく]} しなさい 。|Summarize the following passage in no more than two hundred characters.
 @ 教養|きょうよう
 - クラシック も 歴史[れきし] も 詳[くわ]しくて 、 {教養[きょうよう]} の ある 人[ひと] だ なあ 。|They know all about classical music and history. What a cultured person.
 @ 応用|おうよう
@@ -839,7 +839,7 @@
 - {防災[ぼうさい]} グッズ の 中[なか] の 水[みず] 、 期限[きげん] が 切[き]れて ない ？|Is the water in our emergency kit past its date?
 @ 訓練|くんれん
 - 避難[ひなん] {訓練[くんれん]} で 、 全員[ぜんいん] が 校庭[こうてい] に 集[あつ]まった 。|Everyone gathered in the playground for the evacuation drill.
-! Drills and job skills, and dogs too. Practising the piano or tennis is 練習.
+! Drills and job skills, and dogs too. Practicing the piano or tennis is 練習.
 @ 非常口|ひじょうぐち
 - ホテル に 着[つ]いたら 、 まず {非常口[ひじょうぐち]} を 確認[かくにん] する よう に して いる 。|When I get to a hotel, I always check where the emergency exit is first.
 @ 消防|しょうぼう
@@ -891,7 +891,7 @@
 - 開封[かいふう] 後[ご] は 、 冷蔵庫[れいぞうこ] で {保存[ほぞん]} して ください 。|Keep refrigerated after opening.
 @ 更新|こうしん
 - アプリ を {更新[こうしん]} したら 、 かえって 使[つか]いにくく なった 。|I updated the app and now it's harder to use.
-- 免許[めんきょ] の {更新[こうしん]} は 、 誕生日[たんじょうび] の 一[いっ]か月[げつ] 後[ご] まで です 。|You have until a month after your birthday to renew your licence.
+- 免許[めんきょ] の {更新[こうしん]} は 、 誕生日[たんじょうび] の 一[いっ]か月[げつ] 後[ご] まで です 。|You have until a month after your birthday to renew your license.
 @ 登録|とうろく
 - 会員[かいいん] {登録[とうろく]} すれば 、 次回[じかい] から 一割引[いちわりび]き に なります 。|If you sign up as a member, you'll get ten per cent off from your next visit.
 @ 画像|がぞう
@@ -912,7 +912,7 @@
 - ホテル の ワイファイ に 、 うまく {接続[せつぞく]} できない 。|I can't get connected to the hotel wifi.
 ! The formal word on screens. People usually say つながる or つなぐ.
 @ 流出|りゅうしゅつ
-- 顧客[こきゃく] の 情報[じょうほう] が {流出[りゅうしゅつ]} した と して 、 会社[かいしゃ] が 謝罪[しゃざい] した 。|The company apologised after customers' data was leaked.
+- 顧客[こきゃく] の 情報[じょうほう] が {流出[りゅうしゅつ]} した と して 、 会社[かいしゃ] が 謝罪[しゃざい] した 。|The company apologized after customers' data was leaked.
 @ データ|データ
 - 詳[くわ]しい {データ} は 、 後[あと] で メール で 送[おく]ります ね 。|I'll email you the detailed data later.
 @ メディア|メディア
@@ -946,7 +946,7 @@
 - 娘[むすめ] は 恥[は]ずかしがって 、 すぐ 奥[おく] の 部屋[へや] に {引[ひ]っ込[こ]んで} しまった 。|My daughter went all shy and disappeared into the back room.
 - 腹筋[ふっきん] を 続[つづ]けたら 、 お腹[なか] が 少[すこ]し {引[ひ]っ込[こ]んだ} 。|I've kept up the sit-ups and my stomach's got a bit flatter.
 @ 染み込む|しみこむ
-- 大根[だいこん] に 味[あじ] が {染[し]み込[こ]んで} いて 、 おいしい 。|The flavour's soaked right into the daikon. It's delicious.
+- 大根[だいこん] に 味[あじ] が {染[し]み込[こ]んで} いて 、 おいしい 。|The flavor's soaked right into the daikon. It's delicious.
 @ 売り込む|うりこむ
 - 社長[しゃちょう] 自[みずか]ら 、 新製品[しんせいひん] を 海外[かいがい] の デパート に {売[う]り込[こ]んだ} 。|The president personally pitched the new product to department stores abroad.
 @ 踏み込む|ふみこむ
@@ -997,7 +997,7 @@
 - 九州[きゅうしゅう] は 、 激[はげ]しい 雨[あめ] に {見舞[みま]われた} 。|Kyushu was hit by torrential rain.
 ! In conversation, people say お見舞いに行く. The passive 見舞われる means being struck by bad weather or trouble.
 @ 打ち消す|うちけす
-- 人気[にんき] グループ が 、 解散[かいさん] の うわさ を {打[う]ち消[け]した} 。|The popular group denied rumours that they were splitting up.
+- 人気[にんき] グループ が 、 解散[かいさん] の うわさ を {打[う]ち消[け]した} 。|The popular group denied rumors that they were splitting up.
 @ 打ち明ける|うちあける
 - 実[じつ] は 会社[かいしゃ] を 辞[や]めたい と 、 姉[あね] に だけ {打[う]ち明[あ]けた} 。|My sister's the only one I've confided in that I actually want to quit my job.
 @ 打ち切る|うちきる
@@ -1025,7 +1025,7 @@
 @ 聞き返す|ききかえす
 - 電話[でんわ] の 声[こえ] が 小[ちい]さくて 、 三回[さんかい] も {聞[き]き返[かえ]して} しまった 。|The voice on the phone was so quiet that I had to ask them to repeat it three times.
 @ 裏返す|うらがえす
-- Tシャツ は {裏返[うらがえ]して} 洗[あら]う と 、 色[いろ] が 落[お]ちにくい 。|If you wash T-shirts inside out, the colour doesn't fade so much.
+- Tシャツ は {裏返[うらがえ]して} 洗[あら]う と 、 色[いろ] が 落[お]ちにくい 。|If you wash T-shirts inside out, the color doesn't fade so much.
 - 片面[かためん] が 焼[や]けたら 、 {裏返[うらがえ]して} ください 。|Once one side's done, flip it over.
 @ 食い違う|くいちがう
 - 二人[ふたり] の 話[はなし] が {食[く]い違[ちが]って} いて 、 どちら が 本当[ほんとう] か わからない 。|Their stories don't match up, and I can't tell which of them is right.
@@ -1119,7 +1119,7 @@
 @ 無責任|むせきにん
 - 途中[とちゅう] で 投[な]げ出[だ]す なんて 、 {無責任[むせきにん]} じゃ ない ？|Giving up halfway through? Isn't that a bit irresponsible?
 @ 無意識|むいしき
-- 緊張[きんちょう] する と 、 {無意識[むいしき]} に 髪[かみ] を 触[さわ]る 癖[くせ] が ある 。|When I'm nervous, I have a habit of touching my hair without realising it.
+- 緊張[きんちょう] する と 、 {無意識[むいしき]} に 髪[かみ] を 触[さわ]る 癖[くせ] が ある 。|When I'm nervous, I have a habit of touching my hair without realizing it.
 # Prefixes: size and rank
 @ 最新|さいしん
 - {最新[さいしん]} の 情報[じょうほう] は 、 公式[こうしき] サイト で ご確認[かくにん] ください 。|Please see the official website for the latest information.
@@ -1163,8 +1163,8 @@
 @ 反比例|はんぴれい
 - 仕事[しごと] の 量[りょう] に {反比例[はんぴれい]} して 、 睡眠[すいみん] 時間[じかん] が 減[へ]って いく 。|The more work I have, the less sleep I get.
 @ 反社会的|はんしゃかいてき
-- {反社会的[はんしゃかいてき]} 勢力[せいりょく] と は 、 一切[いっさい] 取引[とりひき] いたしません 。|We do no business whatsoever with criminal organisations.
-! A strong, legal-sounding word, often about organised crime. Someone who just dislikes company is 人付き合いが苦手.
+- {反社会的[はんしゃかいてき]} 勢力[せいりょく] と は 、 一切[いっさい] 取引[とりひき] いたしません 。|We do no business whatsoever with criminal organizations.
+! A strong, legal-sounding word, often about organized crime. Someone who just dislikes company is 人付き合いが苦手.
 @ 現段階|げんだんかい
 - {現段階[げんだんかい]} で は 、 詳[くわ]しい こと は お答[こた]え できません 。|At this stage, we're unable to go into detail.
 @ 現時点|げんじてん
@@ -1230,7 +1230,7 @@
 @ 価値観|かちかん
 - お金[かね] に 対[たい]する {価値観[かちかん]} が 合[あ]わなくて 、 別[わか]れた 。|We split up because we had such different values about money.
 @ 人生観|じんせいかん
-- 一人[ひとり] で 世界[せかい] を 旅[たび] して 、 {人生観[じんせいかん]} が 変[か]わった 。|Travelling the world alone changed my outlook on life.
+- 一人[ひとり] で 世界[せかい] を 旅[たび] して 、 {人生観[じんせいかん]} が 変[か]わった 。|Traveling the world alone changed my outlook on life.
 @ 責任感|せきにんかん
 - {責任感[せきにんかん]} が 強[つよ]い の は いい けど 、 たまに は 休[やす]んで ね 。|It's good that you take your responsibilities seriously, but do have a rest sometimes.
 @ 達成感|たっせいかん
@@ -1342,7 +1342,7 @@
 @ 及ぶ|およぶ
 - 会議[かいぎ] は 五時間[ごじかん] に も {及[およ]んだ} が 、 結論[けつろん] は 出[で]なかった 。|The meeting went on for as long as five hours without reaching a conclusion.
 @ 異なる|ことなる
-- 写真[しゃしん] と 実際[じっさい] の 商品[しょうひん] は 、 色[いろ] が {異[こと]なる} 場合[ばあい] が あります 。|The colour of the actual item may differ from the photo.
+- 写真[しゃしん] と 実際[じっさい] の 商品[しょうひん] は 、 色[いろ] が {異[こと]なる} 場合[ばあい] が あります 。|The color of the actual item may differ from the photo.
 ! The written version of 違う. It only means "differ", never "be wrong".
 @ 偏る|かたよる
 - 外食[がいしょく] が 続[つづ]く と 、 どうしても 栄養[えいよう] が {偏[かたよ]る} 。|If you keep eating out, your diet's bound to get unbalanced.
@@ -1353,8 +1353,8 @@
 - 今日[きょう] は 顔色[かおいろ] が {優[すぐ]れません} ね 。|You're not looking too well today.
 ! Describing something, use 優れている, or 優れた before a noun: 優れた作品.
 @ 広まる|ひろまる
-- うわさ は 、 一日[いちにち] で 学校中[がっこうじゅう] に {広[ひろ]まった} 。|The rumour was all over the school within a day.
-! For news, customs and rumours. For physical things and gaps, it's 広がる.
+- うわさ は 、 一日[いちにち] で 学校中[がっこうじゅう] に {広[ひろ]まった} 。|The rumor was all over the school within a day.
+! For news, customs and rumors. For physical things and gaps, it's 広がる.
 # Near-synonyms: adverbs
 @ 次第に|しだいに
 - 夕方[ゆうがた] から 、 風[かぜ] が {次第[しだい]に} 強[つよ]まる 見込[みこ]み です 。|The wind is expected to pick up gradually from early evening.
@@ -1441,7 +1441,7 @@
 - 冗談[じょうだん] で は なく 、 {真剣[しんけん]} に 結婚[けっこん] を 考[かんが]えて いる ん だ 。|I'm not joking. I'm seriously thinking about getting married.
 ! Serious about this one thing, right now. Someone who's serious and hard-working by nature is 真面目.
 @ 誠実|せいじつ
-- ミス を 隠[かく]さず 謝[あやま]って くれて 、 {誠実[せいじつ]}な 人[ひと] だ と 思[おも]った 。|They apologised instead of hiding their mistake, and I thought, that's a sincere person.
+- ミス を 隠[かく]さず 謝[あやま]って くれて 、 {誠実[せいじつ]}な 人[ひと] だ と 思[おも]った 。|They apologized instead of hiding their mistake, and I thought, that's a sincere person.
 @ 謙虚|けんきょ
 - あれ だけ 有名[ゆうめい] な のに 、 誰[だれ] に 対[たい]して も {謙虚[けんきょ]} だ 。|They're so famous, and yet they're modest with everyone.
 @ 活発|かっぱつ
@@ -1500,7 +1500,7 @@
 - お仕事[しごと] は {順調[じゅんちょう]} です か 。|Is work going well?
 - 手術[しゅじゅつ] 後[ご] の 回復[かいふく] は {順調[じゅんちょう]} で 、 来週[らいしゅう] 退院[たいいん] できる そう だ 。|The recovery from the operation is on track, and they should be out of hospital next week.
 @ 微妙|びみょう
-- 右[みぎ] と 左[ひだり] で 、 色[いろ] が {微妙[びみょう]} に 違[ちが]う 。|The colour's subtly different on the right and the left.
+- 右[みぎ] と 左[ひだり] で 、 色[いろ] が {微妙[びみょう]} に 違[ちが]う 。|The color's subtly different on the right and the left.
 - 「 あの 映画[えいが] 、 どう だった ？ 」 「 うーん 、 {微妙[びみょう]} 。 」|"How was the film?" "Hmm, not great."
 ! As a casual verdict, 微妙 is a soft way of saying you didn't like it.
 @ 余計|よけい
@@ -1521,7 +1521,7 @@
 - 祭[まつ]り の 太鼓[たいこ] の 音[おと] が 、 {勇[いさ]ましく} 響[ひび]いて いる 。|The festival drums are ringing out with a stirring beat.
 ! Brave in looks, sound or manner. Having the courage to do something hard is 勇気がある.
 @ 騒々しい|そうぞうしい
-- 朝[あさ] から {騒々[そうぞう]しい} と 思[おも]ったら 、 隣[となり] が 引[ひ]っ越[こ]し だった 。|I wondered what all the commotion was this morning. It was the neighbours moving out.
+- 朝[あさ] から {騒々[そうぞう]しい} と 思[おも]ったら 、 隣[となり] が 引[ひ]っ越[こ]し だった 。|I wondered what all the commotion was this morning. It was the neighbors moving out.
 @ やむを得ない|やむをえない
 - {やむを得[え]ない} 事情[じじょう] に より 、 本日[ほんじつ] は 休業[きゅうぎょう] いたします 。|Owing to unavoidable circumstances, we are closed today.
 ! Formal and regretful. In conversation, 仕方がない or しょうがない.
@@ -1624,7 +1624,7 @@
 @ 運賃|うんちん
 - 来月[らいげつ] から 、 バス の {運賃[うんちん]} が 二十円[にじゅうえん] 上[あ]がる 。|Bus fares are going up by twenty yen from next month.
 @ 運休|うんきゅう
-- 台風[たいふう] の 接近[せっきん] で 、 特急[とっきゅう] は 終日[しゅうじつ] {運休[うんきゅう]} します 。|With the typhoon approaching, all express services are cancelled for the whole day.
+- 台風[たいふう] の 接近[せっきん] で 、 特急[とっきゅう] は 終日[しゅうじつ] {運休[うんきゅう]} します 。|With the typhoon approaching, all express services are canceled for the whole day.
 @ 遅延|ちえん
 - 信号[しんごう] トラブル の 影響[えいきょう] で 、 十分[じゅっぷん] ほど の {遅延[ちえん]} が 出[で]て います 。|There are delays of around ten minutes because of a signalling problem.
 ! Stations hand out a 遅延証明書 to show your boss. In conversation, 電車が遅れた.
@@ -1701,7 +1701,7 @@
 - 面接[めんせつ] の 前[まえ] に 、 トイレ で 髪[かみ] を {整[ととの]えた} 。|I fixed my hair in the restroom before the interview.
 @ 深まる|ふかまる
 - 秋[あき] が {深[ふか]まり} 、 朝晩[あさばん] は 寒[さむ]い くらい だ 。|We're well into autumn, and it's almost cold in the mornings and evenings.
-- 一緒[いっしょ] に 旅[たび] を して 、 友情[ゆうじょう] が {深[ふか]まった} 。|Travelling together deepened our friendship.
+- 一緒[いっしょ] に 旅[たび] を して 、 友情[ゆうじょう] が {深[ふか]まった} 。|Traveling together deepened our friendship.
 @ 弱まる|よわまる
 - 雨[あめ] が {弱[よわ]まったら} 、 急[いそ]いで 駅[えき] まで 行[い]こう 。|Let's make a dash for the station once the rain eases off.
 @ 早める|はやめる
@@ -1840,8 +1840,8 @@
 @ 補償|ほしょう
 - 配送中[はいそうちゅう] の 破損[はそん] は 、 弊社[へいしゃ] が {補償[ほしょう]} いたします 。|We will compensate you for any damage during delivery.
 @ 解約|かいやく
-- 使[つか]って いない サブスク を 、 まとめて {解約[かいやく]} した 。|I cancelled all the subscriptions I wasn't using in one go.
-! Ending a contract you already have. Cancelling a reservation is キャンセルする.
+- 使[つか]って いない サブスク を 、 まとめて {解約[かいやく]} した 。|I canceled all the subscriptions I wasn't using in one go.
+! Ending a contract you already have. Canceling a reservation is キャンセルする.
 @ 拡大|かくだい
 - 地図[ちず] を {拡大[かくだい]} しない と 、 店[みせ] の 名前[なまえ] が 読[よ]めない 。|You can't read the shop names unless you zoom in on the map.
 - 感染[かんせん] の {拡大[かくだい]} を 防[ふせ]ぐ ため 、 学校[がっこう] が 休[やす]み に なった 。|Schools were closed to stop the infection spreading.
@@ -1889,7 +1889,7 @@
 @ 気が済む|きがすむ
 - 言[い]いたい こと を 全部[ぜんぶ] 言[い]って 、 やっと {気[き] が 済[す]んだ} 。|I said everything I wanted to say, and at last I felt better.
 @ 気を配る|きをくばる
-- さすが 幹事[かんじ] 。 全員[ぜんいん] に {気[き] を 配[くば]って} いる ね 。|You can tell who organised this. They're looking after everybody.
+- さすが 幹事[かんじ] 。 全員[ぜんいん] に {気[き] を 配[くば]って} いる ね 。|You can tell who organized this. They're looking after everybody.
 @ 気が利く|きがきく
 - 寒[さむ]い から って 温[あたた]かい お茶[ちゃ] を くれる なんて 、 {気[き] が 利[き]く} ね 。|Bringing me hot tea because it's cold? That's so thoughtful.
 ! Praise for friends or juniors. Said to your boss, it sounds as if you're grading them.
@@ -1922,7 +1922,7 @@
 ! How someone else looks, mostly in writing. About yourself, say がっかりした.
 @ 頭が下がる|あたまがさがる
 - 毎朝[まいあさ] 駅[えき] を 掃除[そうじ] して くれる 人[ひと] に は 、 {頭[あたま] が 下[さ]がる} よ 。|I take my hat off to the people who clean the station every morning.
-! It's deep respect. Physically bowing or apologising is 頭を下げる.
+! It's deep respect. Physically bowing or apologizing is 頭を下げる.
 @ 息が合う|いきがあう
 - あの 二人[ふたり] の ダンス は 、 {息[いき] が 合[あ]って} いて 、 見[み]て いて 気持[きも]ち が いい 。|Those two dance in such perfect step that it's a joy to watch.
 @ 心当たり|こころあたり

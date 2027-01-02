@@ -8,7 +8,7 @@ const HOUR = 3600000, digest = t => createHash('sha256').update('ticket:' + t).d
 const WHY = { newer: 'This app is newer than the server, so your progress can\'t be copied until the server\'s owner updates it. Nothing has changed.', big: 'You have more progress than this server can accept. Nothing has changed.' }, DAMAGED = 'Your progress didn\'t reach the server properly. Nothing has changed, so please try again.';
 const COLUMNS = { cards: 'item,skill,s,d,last,due,reps,lapses,rating', reviews: 'id,item,skill,rating,ts,gap,source', journeys: 'id,best,total,times,last', scenes: 'id,ending,times,last', watched: 'id,what,v,ts', writing: 'item,stage,clean,tries,ts', wallet: 'key,amount,ts', express: 'scope,tier,even,final,par,splits,board,runs,last', exams: 'id,level,ts,seconds,result' };
 
-export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn, loading }) {
+export function createJoin({ db, sql, tx, Fail, version, exported, moves, course, name, original, signIn, loading, stamps }) {
   db.exec("CREATE TABLE IF NOT EXISTS joins(user INTEGER NOT NULL REFERENCES users ON DELETE CASCADE, id TEXT NOT NULL, ts INTEGER NOT NULL, how TEXT NOT NULL, before TEXT, PRIMARY KEY(user, id)) WITHOUT ROWID");
   const tickets = new Map(), tries = new Map();
   const rowsOf = u => { const r = {}; for (const [n, c] of Object.entries(COLUMNS)) r[n] = sql(`SELECT ${c} FROM ${n} WHERE user=?`).all(u); r.watched = r.watched.map(w => ({ ...w, v: JSON.parse(w.v) })); r.express = r.express.map(x => ({ ...x, splits: JSON.parse(x.splits) })); r.brought = loading.marks(u); return r; };
@@ -35,7 +35,7 @@ export function createJoin({ db, sql, tx, Fail, version, exported, moves, course
           sql('INSERT INTO joins VALUES(?,?,?,?,?)').run(user.id, id, Date.now(), how, any ? JSON.stringify(exported(user)) : null);
           for (const old of kept(user.id).slice(KEEP)) sql('UPDATE joins SET before=NULL WHERE user=? AND id=?').run(user.id, old.id);
           if (how === 'replace') for (const n of Object.keys(COLUMNS)) sql(`DELETE FROM ${n} WHERE user=?`).run(user.id);
-          save(user.id, rows, how === 'replace' ? nothing() : was); loading.setMarks(user.id, rows.brought); const next = settle(set, got.settings, rows.wallet, how === 'replace'); if (body.lessons === 'original' && original()) next.lessons = 'original'; else if (body.lessons === 'server') delete next.lessons;
+          save(user.id, rows, how === 'replace' ? nothing() : was); loading.setMarks(user.id, rows.brought); stamps.take(user.id, got.stamps, { moves: moves(), why: DAMAGED }); const next = settle(set, got.settings, rows.wallet, how === 'replace'); if (body.lessons === 'original' && original()) next.lessons = 'original'; else if (body.lessons === 'server') delete next.lessons;
           sql('UPDATE users SET settings=? WHERE id=?').run(JSON.stringify(next), user.id);
         });
         return done();

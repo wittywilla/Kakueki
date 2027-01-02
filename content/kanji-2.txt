@@ -175,7 +175,7 @@
 就|シュウ|つ|take up (a job)|12
 影|エイ|かげ|shadow|15
 響|キョウ|ひび|echo, resound|20
-専|セン|もっぱ|exclusive, specialise|9
+専|セン|もっぱ|exclusive, specialize|9
 態|タイ||state, attitude|14
 異|イ|こと|different, strange|11
 厚|コウ|あつ|thick (flat), kind-hearted|9
@@ -196,7 +196,7 @@
 周|シュウ|まわ|circumference, around|8
 辺|ヘン|あた,べ|vicinity, side|5
 角|カク|かど,つの|angle, corner, horn|7
-批|ヒ||criticise|7
+批|ヒ||criticize|7
 評|ヒョウ||evaluate, comment|12
 輸|ユ||transport|16
 貿|ボウ||trade|12
@@ -215,4 +215,4 @@
 凍|トウ|こお,こご|freeze|10
 溶|ヨウ|と|dissolve|13
 清|セイ,ショウ|きよ|clean, pure|11
-央|オウ||centre|5
+央|オウ||center|5

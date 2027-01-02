@@ -44,7 +44,7 @@ Nothing in it is trusted. `readBackup` checks every row of every table for its t
 
 ## Combining
 
-Everything below happens in one transaction. With `replace`, the server's side counts as empty, and all its rows are deleted first.
+Everything below happens in one transaction. With `replace`, the server's side counts as empty, and all its rows are deleted first, except stamps.
 
 **Before comparing:** a time in the future becomes now. An item, story or scene renamed by this course's `moves.txt` gets its new name. A `-` in `moves.txt` changes nothing.
 
@@ -58,7 +58,10 @@ Everything below happens in one transaction. With `replace`, the server's side c
 | exams | level, `ts` and `seconds` match | the server's |
 | wallet | key matches | the server's |
 | watched | id and `what` match | the newest `ts` |
+| stamps | `id` matches | the server's, with the earlier `ts` |
 | express | `scope` matches | the lower `even` with its times, the higher `tier`, `runs` and `last`. `board` is always the server's: a leaderboard only takes times it measured itself |
+
+**Stamps** are never lost. With `replace`, the server's stamps stay and the file's are added. `stamps` and `stampPictures` in the file are checked as `docs/STAMPS.md` says, and an older file without them is fine. What's marked as coming from a progress file gives no stamp until it's done here.
 
 If everything compared is equal, the server's stays. `times` is never added up, so combining twice changes nothing.
 

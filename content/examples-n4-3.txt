@@ -1,11 +1,11 @@
-# More colours
+# More colors
 @ 黄色|きいろ
-- 好[す]きな 色[いろ] は {黄色[きいろ]} です 。|My favourite colour is yellow.
+- 好[す]きな 色[いろ] は {黄色[きいろ]} です 。|My favorite color is yellow.
 ! The noun. Before another noun you can say 黄色い or 黄色の.
 @ 紫|むらさき
 - {紫[むらさき]} の 花[はな] が たくさん 咲[さ]いて います 。|Lots of purple flowers are in bloom.
 @ 灰色|はいいろ
-- 雨[あめ] の 日[ひ] は 空[そら] が {灰色[はいいろ]} です 。|The sky is grey on rainy days.
+- 雨[あめ] の 日[ひ] は 空[そら] が {灰色[はいいろ]} です 。|The sky is gray on rainy days.
 ! In conversation グレー is just as common, above all for clothes.
 @ オレンジ|オレンジ
 - {オレンジ} の 電車[でんしゃ] に 乗[の]りました 。|I got on the orange train.
@@ -23,10 +23,10 @@
 - {銀色[ぎんいろ]} の かぎ を なくしました 。|I lost a silver key.
 @ 真っ赤|まっか
 - 恥[は]ずかしくて 、 顔[かお] が {真[ま]っ赤[か]} に なりました 。|I was so embarrassed that my face went bright red.
-! 真っ makes a colour stronger. Before a noun it takes な: 真っ赤なりんご.
+! 真っ makes a color stronger. Before a noun it takes な: 真っ赤なりんご.
 @ 真っ青|まっさお
 - 財布[さいふ] が なくて 、 {真[ま]っ青[さお]} に なりました 。|My wallet was gone, and I went white as a sheet.
-! Read さお, not あお. It's used for a vivid blue sky and for a face that has lost its colour.
+! Read さお, not あお. It's used for a vivid blue sky and for a face that has lost its color.
 @ 真っ白|まっしろ
 - 朝[あさ] 起[お]きたら 、 外[そと] は 雪[ゆき] で {真[ま]っ白[しろ]} でした 。|When I got up, everything outside was white with snow.
 @ 真っ黒|まっくろ

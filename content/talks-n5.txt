@@ -267,7 +267,7 @@
 - 分[わ]かりません 。 ありがとうございます 。|I don't understand. Thank you.|The doctor was clear, so 分かりました.
 - いただきます 。 ありがとうございます 。|(before eating) Thank you.|It's medicine, not lunch.
 ? Why does Mike's stomach hurt? | Too much fish | Something cold | A cold
-@ n5-hat | N5/Clothes and colours | あの あかい ぼうし | That red hat | pick someone out of a crowd | street-room
+@ n5-hat | N5/Clothes and colors | あの あかい ぼうし | That red hat | pick someone out of a crowd | street-room
 ハル> メイさん は どこ です か 。|Where's Mei?
 ミケ> あそこ です 。 赤[あか]い 帽子[ぼうし] を かぶって います 。|Over there. She's wearing a red hat.
 - あそこ です 。 赤[あか]い 帽子[ぼうし] を 着[き]て います 。|Over there. She's wearing a red hat.|着る is for the body. Hats go with かぶる.
@@ -463,7 +463,7 @@
 ? How many plates do they need? | Four | Three | Two
 = To a friend | ちょっと 手伝[てつだ]って 。 | Give me a hand, will you?
 = To a coworker | すみません 、 ちょっと 手伝[てつだ]って もらえます か 。 | Sorry, could you give me a hand?
-@ n5-quiet | N5/Adjectives and colours | だいじょうぶですか | Are you all right? | show concern and thank someone for their trouble | train-in
+@ n5-quiet | N5/Adjectives and colors | だいじょうぶですか | Are you all right? | show concern and thank someone for their trouble | train-in
 & おばあさん | Passenger
 おばあさん> あら 、 荷物[にもつ] が 多[おお]くて 大変[たいへん] です ね 。|Oh dear, all those bags must be hard work.
 ミケ> いいえ 、 大丈夫[だいじょうぶ] です 。 ありがとうございます 。|No, I'm fine. Thank you.

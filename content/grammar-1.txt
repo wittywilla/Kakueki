@@ -408,7 +408,7 @@ Put it after a noun. One action does two jobs at once, as in 趣味と実益を�
 - 運動[うんどう] {を 兼[か]ねて} 、 毎日[まいにち] 自転車[じてんしゃ] で 通勤[つうきん] して いる 。|I bike to work every day, so I get some exercise too.|を 限[かぎ]り に,を よそ に,に 至[いた]る まで
 - 新人[しんじん] の 紹介[しょうかい] {を 兼[か]ねて} 、 食事会[しょくじかい] を 開[ひら]いた 。|We had a dinner, which was also a chance to introduce the new employees.|を もの とも せず,を 限[かぎ]り に,に ひきかえ
 @ にまつわる|About, surrounding (a story, a secret)
-Put it between two nouns. It suits the stories, memories, superstitions and secrets that cling to something. に関する doesn't have that flavour.
+Put it between two nouns. It suits the stories, memories, superstitions and secrets that cling to something. に関する doesn't have that flavor.
 - この 池[いけ] {に まつわる} 悲[かな]しい 伝説[でんせつ] を 聞[き]いた 。|I heard a sad legend about this pond.|に かまける,に かたくない,に ひきかえる
 - 祖父[そふ] は 、 この 古[ふる]い 時計[とけい] {に まつわる} 思[おも]い出[で] を 話[はな]して くれた 。|My grandfather told me the memories this old clock holds for him.|に かこつける,に 堪[た]えない,に かまける
 @ ずじまい|Never got around to
