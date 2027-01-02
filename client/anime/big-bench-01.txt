@@ -1,0 +1,152 @@
+# a-big-bench-1 | NEW | おおきい ！ | It's Big!
+@ kind anime
+@ series big-bench 1
+@ subtitles on
+@ about A mouse has a bench, a hill and a view. Then somebody very big asks to sit down.
+@ stamp wavy single #0B6291 #8A6414 | おおきい | ちいさい | x0elephant 44 84 52; x0mouse 82 84 60
+@ cast ゾウ - U The elephant
+@ cast ネズミ - P The mouse
+@ word おもい | heavy
+@ word あかい | red
+@ word すわりたい | want to sit
+@ word なに | what
+@ word やま | a mountain
+@ word えき | a station
+@ word おおきい | big
+@ word ちいさい | small
+@ word ここ | here
+@ word いい | good, all right
+@ word どうぞ | here you are, go ahead
+@ word だめ | no good, not allowed
+@ word うみ | the sea
+@ word ごめんなさい | I'm sorry
+@ word ゾウ | an elephant
+@ word ネズミ | a mouse
+@ word ありがとう | thank you
+@ word ベンチ | a bench
+% ちいさい | Small
+[mountain wide] A bench on top of a hill. A very small mouse sits right in the middle of it, and enjoys the view.
+* noise birds
++ x0bench 170 192 100 back
++ x0mouse 170 154 80
+* wait .8
+ネズミ> … いい … | ...Nice... | off
+* mark mouse
+* wait .6
+[mountain wide] Something makes the ground shake. An elephant comes up the hill. The mouse has to lean back to see all of it.
++ x0bench 230 192 90 back
++ x0mouse 262 158 76
++ x0elephant -110 192 100 id=e
+* camera shake
+* move e 84 192 in=2
+* sound thump
+* wait .4
+ネズミ> … おおきい ！ | ...BIG! | off
+* wait .4
+ゾウ> … ちいさい ！ | ...Small! | off
+* mark meet
+* wait .4
+% ここ 、 いい ？ | Is It All Right Here?
+[mountain wide] The elephant looks at the empty half of the bench, and reaches out to it with its trunk.
++ x0bench 250 192 90 back
++ x0mouse 292 158 76
++ x0elephantout 90 192 100
+?> ゾウ | ここ 、 いい ？ | Is it all right if I sit here? | ネズミ | off
+- right | はい 、 どうぞ 。 | Yes, go ahead.
+- near | おおきい ！ | You're big! | はい 、 おおきい 。 … ここ 、 いい ？ | Yes, I'm big. ...Is it all right here?
+- wrong | だめ ！ | No! | … ちいさい ゾウ です 。 | ...I'm only a small elephant.
+* wait .3
+[mountain wide] The elephant sits down, slowly and carefully. The bench bends like a banana.
++ x0benchbent 170 192 100 back
++ x0elephantsit 130 162 84
++ x0mouse 232 146 76
+* sound slide-down
+* wait .7
+ゾウ> … ありがとう 。 | ...Thank you. | off
+* mark bend
+* wait .8
+% うみ ！ | The Sea!
+[mountain wide] Crack! The bench breaks in two. The mouse flies high up into the air.
++ x0benchbroken 170 192 100 back
++ x0elephantsad 130 192 92
++ x0mouseout 232 146 76 id=m
+* sound snap
+* camera shake
+* sound boing
+* move m 250 20 in=.6
+* wait .5
+ゾウ> あっ ！ | Oh! | off
+* wait .4
+[mountain wide] The mouse lands on top of the elephant's head. It turns around, and stops. There's something blue beyond the hill.
++ x0sea 170 129 100 back
++ x0elephant 150 192 110
++ x0mouse 176 58 70 id=m1
+* wait .7
+* hide m1
++ x0mouseglad 176 58 70
+* sound sparkle
+ネズミ> … うみ ！ | ...The sea! | off
+* mark sea
+* wait .5
+?> ゾウ | ごめんなさい … ベンチ … | I'm sorry... The bench... | ネズミ | off
+- right | いい よ ！ | It's all right!
+- near | ちいさい ！ | It's small! | ちいさい ？ … ごめんなさい 。 | Small? ...I'm sorry.
+- near | どうぞ 。 | Go ahead. | どうぞ … ？ ごめんなさい … | Go ahead...? I'm sorry...
+&= good | いい よ ！ | It's All Right! | おおきい is big, and ちいさい is small. ここ、いい？ asks "is it all right here?"
+^ 「 ここ 、 いい ？ 」 「 はい 、 どうぞ 。 」
+[mountain wide] The elephant lifts its trunk for joy. The mouse throws up both arms on its head.
++ x0sea 170 129 100 back
++ x0elephantglad 150 192 110
++ x0mouseglad 176 58 70
+* sound sparkle
+ゾウ> おおきい うみ ！ | The big sea! | off
+ネズミ> おおきい ！ | It's big! | off
+&= oops | だめ … ？ | No...? | だめ means "no good". The mouse said it about the seat, but soon there wasn't any seat left.
+^ 「 だめ ！ 」 と 言[い]いました=言う 。 でも 、 いま は いっしょ です 。
+[mountain wide] The mouse looks at the broken bench, then at the elephant, then at the sea. It sighs, and smiles.
++ x0sea 170 129 100 back
++ x0benchbroken 250 192 80 back
++ x0elephant 110 192 106
++ x0mouse 136 62 70 id=m1
+* wait .7
+* hide m1
++ x0mouseglad 136 62 70
+ネズミ> … いい よ 。 | ...It's all right. | off
+&= always
+% … ちいさい … | ...Small...
+[mountain wide time=evening cut=iris] Evening. The elephant and the mouse stand on both sides of the broken bench, and think hard.
+* noise crickets
++ x0benchbroken 190 192 100 back
++ x0elephant 76 192 90
++ x0mouse 300 192 80
+ゾウ> … ベンチ … | ...The bench... | off
+* wait .6
+ネズミ> ！ | ! | off
+* mark idea
+[mountain wide time=evening] The mouse runs off, and comes back with a present: a bench. It's just the right size, for a mouse.
++ x0elephant 90 192 100
++ x0smallbench 340 192 90 id=b
++ x0mouse 316 192 80 id=m
+* move b 236 192 in=1.2
+* move m 276 192 in=1.2
+ネズミ> どうぞ ！ | Here you are! | off
+* wait .8
+ゾウ> … ちいさい 。 | ...It's small. | off
+* wait .7
+&= next | おもい ！ | It's Heavy!
+[mountain wide] The elephant carries a whole tree trunk. The mouse carries one matchstick, and is sweating.
++ x0elephantlog 120 192 100
++ x0mousestick 284 192 90
+* wait .5
+ネズミ> … おもい ！ | ...It's heavy! | off
+? ゾウ は 、 どう です か 。 | おおきい | ちいさい | あかい
+= meet | おおきい is big. | What's the elephant like? | Big | Small | Red
+^ ゾウ は おおきい です 。
+? ベンチ に すわりたい です 。 何[なん] と 言[い]います=言う か 。 | ここ 、 いい ？ | だれ ？ | おやすみ 。
+= bend | ここ、いい？ "Is it all right here?" Point at the seat, and you've said everything. To people you don't know, it's ここ、いいですか。 | You want to sit on somebody's bench. What do you say? | Is it all right here? | Who's that? | Good night.
+^ ていねい に は 、 「 ここ 、 いい です か 。 」 です 。
+? ネズミ は 、 なに を 見[み]ました=見る か 。 | うみ | やま | えき
+= sea | From the elephant's head, the mouse saw the sea for the first time. | What did the mouse see? | The sea | A mountain | A station
+^ ゾウ の あたま の 上[うえ] から 、 うみ を 見[み]ました 。
+~ おおきい is big, and ちいさい is small. いい よ means it's all right, and ここ is here.
+^ おおきい ゾウ と 、 ちいさい ネズミ です 。

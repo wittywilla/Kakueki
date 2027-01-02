@@ -5,7 +5,7 @@
 @ about Somebody says a nice word to Iro. Now Iro is pink, and can't stop.
 @ stamp flower dotted #A33A6B #2F7D5B | きれい ！ | ピンク | x0champink 50 76 66
 @ cast サカイ clerk C Sakai
-@ cast イロ kid G Iro
+@ cast イロ - G Iro
 @ cast ハル haru B Haru
 @ word いろ | a color
 @ word なにいろ | what color

@@ -5,7 +5,7 @@
 @ about The lights go out. For once, nobody can see what color anybody is.
 @ stamp square dashed #3A3644 #8A6414 | くろ | しろ きいろ | x0chamyellow 50 74 72
 @ cast サカイ clerk C Sakai
-@ cast イロ kid G Iro
+@ cast イロ - G Iro
 @ word いない | not here
 @ word カメレオン | a chameleon
 @ word クロ | Kuro, a name that means black

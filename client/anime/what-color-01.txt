@@ -5,7 +5,7 @@
 @ about A chameleon hides in a museum at night. It's always one picture too late.
 @ stamp round double #B3352B #0B6291 | なにいろ ？ | あか あお きいろ | x0chamred 50 74 72
 @ cast サカイ clerk C Sakai
-@ cast イロ kid G The chameleon
+@ cast イロ - G The chameleon
 @ word まえ | the front
 @ word カメレオン | a chameleon
 @ word ねこ | a cat

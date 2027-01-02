@@ -5,7 +5,7 @@
 @ about Sakai reads a book about chameleons, and finds out why Iro could never hide.
 @ stamp flower double #A33A6B #0B6291 | イロ の いろ | IRO'S COLOR | x0chamrainbow 50 76 70
 @ cast サカイ clerk C Sakai
-@ cast イロ kid G Iro
+@ cast イロ - G Iro
 @ cast ハル haru B Haru
 @ cast マイマイ maimai T Maimai
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3

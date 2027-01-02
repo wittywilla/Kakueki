@@ -7,7 +7,7 @@
 @ cast ミケ mike n Mike
 @ cast ハル haru B Haru
 @ cast マイマイ maimai T Maimai
-@ cast ニニ kid P The kitten
+@ cast ニニ - P The kitten
 @ word ま | the first sound of まあ だ だ よ
 @ word はやい | quick, fast
 @ word あした | tomorrow

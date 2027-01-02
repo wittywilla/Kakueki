@@ -62,3 +62,8 @@
 @ theme delicious
 @ season 1 4 | ポンコツ の しつもん | Ponkotsu's Question
 @ about A robot that can't eat wants to know what "delicious" means. Hot? Cold? Red? The answer isn't in the bowl.
+## big-bench | NEW | おおきい ベンチ 、 ちいさい ベンチ | Big Bench, Small Bench
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme big-bench
+@ season 1 4 | 丘[おか] の うえ の ベンチ | The Bench on the Hill
+@ about A mouse has a bench with a view. An elephant would like to sit down, too. It takes some building.

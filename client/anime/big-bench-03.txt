@@ -1,0 +1,159 @@
+# a-big-bench-3 | NEW | ちいさい ゾウ | A Small Elephant
+@ kind anime
+@ series big-bench 3
+@ subtitles on
+@ about The elephant goes for a walk, and gets smaller and smaller. The mouse is worried.
+@ stamp drop dotted #5B4A8A #0B6291 | ちいさい | ゾウ | x0mouse 32 84 140; x0elephant 74 50 30
+@ cast ゾウ - U The elephant
+@ cast ネズミ - P The mouse
+@ word ながい | long
+@ word なに | what
+@ word おもい | heavy
+@ word した | under
+@ word うえ | on top
+@ word なか | inside
+@ word さいご | the end
+@ word あたま | a head
+@ word やま | a mountain, a hill
+@ word むこう | beyond
+@ word おなじ | the same
+@ word ね | isn't it, okay?
+@ word ちいさい | small
+@ word おおきい | big
+@ word ちかい | near
+@ word とおい | far
+@ word ここ | here
+@ word どこ | where
+@ word あめ | rain
+@ word だいじょうぶ | all right, okay
+@ word ゾウ | an elephant
+@ word ネズミ | a mouse
+@ word はい | yes
+@ word いいえ | no
+@ word ありがとう | thank you
+@ word みみ | an ear
+@ word また | again
+% とおい | Far
+[mountain wide] The elephant waves its trunk, and sets off for a walk. The mouse waves back, with both arms.
+* noise birds
++ x0elephantglad 230 192 90 id=e
++ x0mouseglad 80 192 90
+ゾウ> また ね ！ | See you! | off
+* move e 460 192 in=2.4
+* wait .5
+[mountain wide] The elephant is on the next hill now. It looks no bigger than the mouse.
++ x0elephant 250 140 40 back
++ x0mouse 80 192 110
+* wait .6
+ネズミ> … ！ ？ | ...?! | off
+ネズミ> ゾウ … ちいさい ！ | The elephant... is small! | off
+* mark small
+* wait .5
+[mountain wide] The elephant goes on to the hill after that. It's as small as an ant. The mouse holds its head in alarm.
++ x0elephant 262 112 14 back
++ x0mouseglad 90 192 170
+ネズミ> ちいさい ！ ！ | SMALL!! | off
+* sound heartbeat
+* mark tiny
+* wait .5
+% だいじょうぶ ？ | Are You All Right?
+[mountain wide cut=wipe] The mouse runs over the grass as fast as it can. The far elephant turns around, and grows a little.
++ x0elephant 240 150 44 back
++ x0mouse -20 192 90 id=m
+* sound running
+* move m 130 192 in=1.4
+ネズミ> だいじょうぶ ！ ？ | Are you all right?! | off
+* wait .5
+[mountain wide] The mouse has run all the way. The elephant is as big as ever. The mouse looks up, and up.
++ x0elephant 130 192 106
++ x0mouse 276 192 76
+* wait .6
+ネズミ> … おおきい ！ ？ | ...It's BIG?! | off
+* mark big
+?> ゾウ | … だいじょうぶ ？ | ...Are you all right? | ネズミ | off
+- right | はい 。 … おおきい ！ | Yes. ...You're big!
+- near | ちいさい ！ | You're small! | ちいさい ？ … ゾウ ？ … だいじょうぶ ？ | Small? An elephant? ...Are you all right?
+- wrong | いいえ … | No... | … ここ に いる よ 。 | ...I'm right here.
+* wait .4
+% あめ | Rain
+[mountain wide weather=rain] Rain begins to fall, in very big drops. To a mouse, every one of them is as big as a bucket.
+* noise rain
++ x0mousecross 170 192 120
+* sound splash
+* camera shake
+ネズミ> あめ ！ | Rain! | off
+* sound splash
+* wait .5
+[mountain wide weather=rain] The elephant holds out one enormous ear. Underneath it, the mouse is dry.
+* noise rain
++ x0elephantears 170 192 110
++ x0mouse 92 192 76
+* wait .6
+ネズミ> … おおきい みみ … | ...Big ears... | off
+* mark ear
+?> ゾウ | … ちかい ？ | ...Too close? | ネズミ | off
+- right | いいえ 。 ありがとう 。 | No. Thank you.
+- near | とおい 。 | It's far. | とおい ？ … ここ ？ … ちかい ？ | Far? ...Here? ...Too close?
+- near | おおきい 。 | It's big. | はい 、 みみ 、 おおきい 。 … ちかい ？ | Yes, my ears are big. ...Too close?
+&= before
+[mountain wide time=evening] Last night. Two shadows, a big one and a small one, both very long.
++ x0shadowbig 120 192 100 back
++ x0shadowsmall 250 192 100 back
++ x0elephant 70 192 70
++ x0mouse 226 192 70
+ネズミ> ながい ！ | Long! | off
+* wait .5
+&= good | ちかい 。 | Near. | ちかい is near, and とおい is far. Far away, even an elephant is ちいさい. It was never really small.
+^ とおい と 、 ちいさい です 。 ちかい と 、 おおきい です 。
+[mountain wide weather=rain] The elephant and the mouse sit close together, and look at the rain. They're both happy.
+* noise rain
++ x0elephantsitglad 130 192 96
++ x0mouseglad 226 192 76
+ゾウ> … ちかい 。 | ...Near. | off
+ネズミ> ちかい 。 | Near. | off
+&= oops | … ちかい ！ | ...Too Close! | The elephant wanted to be polite, and took one step back. Then the mouse was standing in the rain again.
+^ 「 とおい 。 」 … でも 、 あめ です 。 ちかい ほう が いい です 。
+[mountain wide weather=rain] The elephant has moved away. The mouse is soaking wet. It walks straight back under the ear.
+* noise rain
++ x0elephantears 200 192 104
++ x0mousecross 36 192 76 id=m
+* wait .6
+* move m 130 192 in=1.3
+ネズミ> ここ 。 | Here. | off
+* wait .5
+ゾウ> … はい 。 | ...Yes. | off
+&= always
+% … どこ ？ | ...Where?
+[mountain wide cut=iris] Blue sky again. The elephant looks around, left and right. Nobody's there.
++ x0elephant 170 192 106
+* noise birds
+* wait .5
+ゾウ> … どこ ？ | ...Where are you? | off
+* wait .6
+ゾウ> とおい … ？ | Far away...? | off
+* mark where
+* wait .6
+[mountain wide] The mouse is asleep on top of the elephant's head, as near as anybody can be.
++ x0elephant 170 192 110
++ x0mousesleep 196 58 66
+* sound char-sleepy
+* wait .8
+ゾウ> … とおい … | ...Far away... | off
+* wait .7
+&= next | おなじ | The Same
+[mountain wide time=evening] The gigantic bench. On top of it, right in the middle, is something very small, under a cloth.
++ x0bigbench 170 192 110 back
++ x0cloth 170 132 90
+* wait .7
+ネズミ> … なに ？ | ...What is it? | off
+? ゾウ は とおい です 。 どう 見[み]えます=見える か 。 | ちいさい | おおきい | おもい
+= small | とおい is far. Far away, big things look small. | The elephant is far away. How does it look? | Small | Big | Heavy
+^ とおい と 、 ちいさく 見[み]えます 。
+? あめ です 。 ネズミ は 、 どこ に いました=いる か 。 | みみ の した | ベンチ の うえ | いえ の なか
+= ear | みみ is an ear. An elephant's is a very good umbrella. | It's raining. Where was the mouse? | Under the ear | On the bench | In the house
+^ おおきい みみ の した です 。
+? さいご に 、 ネズミ は どこ に いました=いる か 。 | あたま の うえ | みみ の した | やま の むこう
+= where | On top of the elephant's head, fast asleep. ちかい！ | Where was the mouse in the end? | On top of the head | Under the ear | Beyond the hill
+^ ゾウ の あたま の うえ で 、 ねて いました=いる 。
+~ ちかい is near, and とおい is far. また ね is "see you!" between friends.
+^ ちかい と おおきい 。 とおい と ちいさい 。

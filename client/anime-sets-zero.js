@@ -182,6 +182,9 @@ const elephant = ({ eye = 'open', trunk = 'down', ears = 0, y = 0, blush = 0 }) 
 const mouse = ({ eye = 'open', arms = 'down', more = '' }) => L('M-9-4q-14 2-14-7t8-6', 2.4) + p('M-10 0q-3-18 9-20q13 1 11 20z', '#C9A27C', 2) + o(-9, -35, 7, 7.5, '#C9A27C', 2) + o(-9, -35, 4, 4.4, '#F3C5B8', 0) + o(10, -36, 7, 7.5, '#C9A27C', 2) + o(10, -36, 4, 4.4, '#F3C5B8', 0) + p('M-10-24q0-11 11-11q12 1 12 10q-1 8-12 8t-11-7z', '#C9A27C', 2)
   + (eye === 'open' ? o(-3, -26, 1.6, 2.1, K, 0) + o(6, -26, 1.6, 2.1, K, 0) : eye === 'glad' ? L('M-6-26q3-4 6 0M3-26q3-4 6 0', 1.6) : eye === 'shut' ? L('M-6-26q3 2 6 0M3-26q3 2 6 0', 1.6) : L('M-6-29l5 2M9-29l-5 2', 1.5) + o(-3, -25, 1.5, 2, K, 0) + o(6, -25, 1.5, 2, K, 0)) + o(1.5, -22, 1.7, 1.3, '#3B3346', 0) + L('M-1-20q2.5 2 5 0', 1.2)
   + L({ down: 'M-7-13l-4 6M8-13l4 6', up: 'M-7-14l-8-8M8-14l8-8', out: 'M-7-13l-5 5M8-13l11-3' }[arms], 2.6) + o(-4, -1, 4.5, 2.2, '#F3C5B8', 1.4) + o(5, -1, 4.5, 2.2, '#F3C5B8', 1.4) + more;
+// Sitting on something: the same head and ears, with the legs out in front. What it sits on is at y=0.
+const sitting = a => elephant(a).replace(/<path d="M-64 0v-40[^>]*>(<path d="M-60-3h20[^>]*>)?/, p('M-66-14q-6-78 44-84q38-2 42 42v42q-10 16-44 16t-42-16z', HIDE, 2.8) + p('M-14-22q30-10 50 0q12 4 10 16t-14 10h-38q-20-2-18-14t10-12z', HIDE, 2.8) + o(44, -6, 8, 11, '#C2CBD7', 2.2));
+for (const [n, a] of Object.entries({ x0elephantsit: {}, x0elephantsitglad: { eye: 'glad' }, x0elephantsitsleep: { eye: 'shut', ears: 1 } })) add(n, sitting(a), [108, 162]);
 for (const [n, a] of Object.entries({ x0elephant: {}, x0elephantglad: { eye: 'glad', trunk: 'up', blush: 1 }, x0elephantsad: { eye: 'sad' }, x0elephantout: { trunk: 'out' }, x0elephantsleep: { eye: 'shut', ears: 1 }, x0elephantears: { ears: 1, trunk: 'out' } })) add(n, elephant(a), [108, 162]);
 for (const [n, a] of Object.entries({ x0mouse: {}, x0mouseglad: { eye: 'glad', arms: 'up' }, x0mousecross: { eye: 'cross' }, x0mousesleep: { eye: 'shut' }, x0mouseout: { arms: 'out' } })) add(n, mouse(a), [24, 44]);
 // The bench: as it is, bent by somebody heavy, and broken. Its seat is at y=-34.
@@ -191,3 +194,18 @@ add('x0benchbent', L('M-72-32l4 32M72-32l-4 32', 5) + p('M-86-42q86 30 172 0l2 8
 add('x0benchbroken', L('M-72-28l-8 28M72-28l8 28', 5) + p('M-86-36l84 30l-4 8l-84-29zM86-36l-82 30l5 8l80-29z', '#C49A5A', 2.4) + L('M-8-6l5-4l4 5l4-6', 2), [90, 40]);
 add('x0smallbench', L('M-16-12v12M16-12v12', 3.4) + b(-21, -16, 42, 5, '#E4C08A', 2, 2), [23, 18]);
 add('x0bigbench', L('M-104-44v44M104-44v44M0-44v44', 9) + b(-122, -56, 244, 15, '#A9784A', 4, 2.8) + L('M-110-49h80M10-49h90', 1.4), [124, 58]);
+// More for the bench: what they carry, their evening shadows, a cloth, and somebody very tall.
+const stick = L('M0 0V-46', 4) + L('M0-1V-45', 2, '#E4C08A') + o(0, -48, 3.6, 5, '#E5483F', 1.6);
+const log = (x, y) => `<g transform="translate(${x} ${y})">` + b(-66, -13, 126, 26, '#A9784A', 6, 2.6) + L('M-50-5h40M-20 4h50M8-6h26', 1.5) + o(60, 0, 8, 13, '#E4C08A', 2.4) + o(60, 0, 4, 7, '#F3D9AE', 1.4) + '</g>';
+add('x0stick', at(0, 0, 1, stick, 70), [50, 26]);
+add('x0log', `<g transform="translate(0 -13)">${log(0, 0)}</g>`, [70, 27]);
+add('x0elephantlog', log(72, -72) + elephant({ trunk: 'out' }), [134, 162]);
+add('x0mousestick', mouse({ eye: 'cross', arms: 'up', more: at(-22, -30, 1, stick, 90) }), [30, 46]);
+const shade = (d, k) => `<path d="${d}" fill="#2A2433" opacity=".26" transform="scale(${k} 1)"/>`;
+add('x0shadowbig', shade('M-60 0q20 2 70 2q50 4 92 1q34-3 30-9q-8-7-46-5q-20-6-52-1q-60 1-94 12z', 1), [134, 16]);
+add('x0shadowsmall', shade('M-26 0q20 3 60 2q16 1 20-3q-1-4-16-3q-22-3-64 4z', 1), [56, 8]);
+add('x0cloth', p('M-34 0q2-18 8-28q14-10 28-4q16-6 26 6q8 14 8 26q-10 5-18 0t-18 1t-18-1t-16 0z', W, 2.4) + L('M-14-24q-4 10-5 18M8-26q2 12 1 20M24-20q3 8 4 14', 1.4, '#B9B4A8'), [38, 38]);
+// Only the legs: the rest is somewhere above the picture.
+add('x0giraffelegs', [-34, -18, 16, 32].map((x, i) => p(`M${x - 6} 0l${i % 2 ? 1 : -1}-230h13l1 230z`, '#F3C774', 2.6) + b(x - 7, -8, 14, 8, '#6B5A48', 2, 2) + [-40, -78, -120, -160].map((y, j) => p(`M${x - 4} ${y - i * 5}l7-3l2 12l-8 2z`, '#B97B3E', 1.2)).join('')).join(''), [44, 232]);
+// The sea, seen from a hilltop: a strip of blue that lies beyond the grass. It's placed by its lower edge.
+add('x0sea', `<rect x="-260" y="-24" width="520" height="26" fill="#4C9FCB"/>` + L('M-260-24H260', 1.6) + L('M-150-14h26M-90-8h34M-20-16h22M40-9h30M96-15h24M140-7h20', 1.5, W) + p('M58-22l2-13l10 13z', W, 1.4) + p('M54-21h20l-4 5h-12z', '#E5483F', 1.4), [260, 36]);
