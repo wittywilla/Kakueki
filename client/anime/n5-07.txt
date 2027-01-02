@@ -218,9 +218,9 @@ mike sweat
 % みんな の 猫[ねこ] | Everyone's Cat
 [n5deep wide cut=wipe] A small station inside the tunnel, with brick walls and two yellow lights. Haru presses the stamp down at a wooden desk.
 * noise platform
-+ stampdesk 172 194 100
-haru 112 happy down,hold hold=stamp,r
-mike 262 plain
++ stampdesk 198 194 100
+haru 138 happy down,hold hold=stamp,r
+mike 288 plain
 * sound stamp-thud
 ! ポン
 * wait 1
