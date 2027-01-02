@@ -8,6 +8,7 @@ const drawn = new Set(); // each scene only needs drawing once
 export const dailyChecks = ({ read, id, theme }) => {
   const p = dailyPlayer({ theme }), pic = k => assert.ok(PIC_KEYS.includes(k) || GOODS[k], `${id}: no picture of ${k}`), line = l => { if (l) { assert.ok(l[0] && l[2], `${id}: ${l[1]}`); read(l[1], id); } }, both = (ja, en) => { read(ja, id); assert.ok(en, `${id}: ${ja} has no English`); }, once = (list, what) => assert.equal(new Set(list).size, list.length, `${id}: the same thing twice: ${what || list}`);
   return {
+    balance(n) { assert.ok(n >= 0); }, async out(n) { assert.ok(n > 0); },
     async menu(o) { o.list.forEach(x => { both(x.ja, x.en); pic(x.k); assert.match(x.level, /^N[1-5]$/); }); once(o.list.map(x => x.v)); return p.menu(o); },
     async spot(n, o = {}) { assert.ok(FRAMES[n], `${id}: no place called ${n}`); if (o.ja) read(o.ja, id); const look = JSON.stringify([n, o.npc, o.clerk, o.town, o.night, o.dark, o.shop, o.bags, o.chair]); if (!drawn.has(look)) { drawn.add(look); assert.ok(!/undefined|NaN|\[object/.test(frame(n, { weather: 'sun', place: {}, ...o })), `${id}: ${look}`); } },
     async readoff(o) { assert.ok(o.prompt); line(o.line); both(...o.title); if (o.k) pic(o.k); o.rows.forEach(r => both(r.ja, r.en)); once(o.rows.map(r => r.v)); once(o.rows.map(r => r.ja)); assert.equal(o.rows.filter(r => r.v === o.answer).length, 1, `${id}: ${o.prompt}`); return p.readoff(o); },

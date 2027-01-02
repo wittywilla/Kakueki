@@ -74,3 +74,8 @@ test('nobody buys alcohol, and nobody says that food is safe for an allergy', as
   const { readFileSync, readdirSync } = await import('node:fs'); const all = readdirSync('client').filter(f => /^daily-.*\.js$/.test(f)).map(f => readFileSync('client/' + f, 'utf8')).join('\n');
   assert.ok(!/20歳\[さい\] 以上/.test(all)); assert.ok(!/can trust|everybody at the table can eat/.test(all));
 });
+test('the konbini age check disappears, with its stamps, when a parent hides the topic', async () => {
+  const { topics } = await import('../client/daily-talk.js'), q = DAILY.find(x => x.id === 'd-konbini'), ask = async () => { let list; await q.play({ menu: async o => { list = o.list.map(x => x.v); throw new Error('stop'); } }).catch(() => {}); return list; };
+  const all = Object.keys(q.endings).length; assert.ok((await ask()).includes('age') && q.endings.age);
+  topics.shown = t => t !== 'smoking-alcohol'; try { assert.ok(!(await ask()).includes('age')); assert.ok(!q.endings.age && !q.endings.juicy); assert.equal(Object.keys(q.endings).length, all - 3); } finally { topics.shown = () => true; }
+});

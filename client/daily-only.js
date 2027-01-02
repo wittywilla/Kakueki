@@ -70,6 +70,13 @@ To Kobayashi in Hokkaido | 北海道[ほっかいどう]の小林[こばやし]�
 To Nakamura in Osaka | 大阪[おおさか]の中村[なかむら]さんへ
 To Tanaka in Tokyo | 東京[とうきょう]の田中[たなか]さんへ
 To Yamamoto in Kyoto | 京都[きょうと]の山本[やまもと]さんへ
+ピッ！ Paid with your card. | ピッ！カードで払[はら]いました。
+ピピッ！ You hold your card to the reader. | ピピッ！カードを機械[きかい]にかざしました。
+ピロン！ The clerk scans the code on your phone. | ピロン！店員[てんいん]さんがスマホのコードを読[よ]み取[と]りました。
+It's only pretend money, so your points are safe. | 練習用[れんしゅうよう]のお金[かね]なので、ポイントは減[へ]りません。
+The exact amount! | ちょうどです！
+Pay another way | ほかの方法[ほうほう]で払[はら]う
+Top up here | ここでチャージする
 You need {} yen. | {1}円[えん]必要[ひつよう]です。
 You'd like a record of it. | 明細[めいさい]がほしいです。
 The machine beeps and opens. Take what's yours, one of each. | ピーッ。自分[じぶん]のものを一[ひと]つずつ取[と]りましょう。
@@ -474,7 +481,7 @@ export function inJa(text) {
   for (const [re, ja, size] of loose) { const m = re.exec(t); if (m && (size > 10 || m.slice(1).every(x => THINGS[x] || /\d/.test(x)))) return ja.replace(/\{(\d)\}/g, (_, n) => { const x = m[n]; return THINGS[x] || (/^[\d,:]+(st|nd|rd|th)?$/.test(x) ? x.replace(/\D+$/, '') : (lost.add(`${x} in: ${t}`), '')); }); }
   return null;
 }
-const ENGLISH = /[A-Za-z]{2,}/, FINE = /^(?:[\d\s.,:/%()（）・]*(?:IC|QR|ATM|PET|PDF|USB|LINE|cm|ml|kg|mm|km|ID|OK|CD|DVD|NyaPass|SMS|PIN|LL|NEW|N[1-5])[\d\s.,:/%()（）・]*)+$/;
+const ENGLISH = /[A-Za-z]{2,}/, FINE = /^(?:[\d\s.,:/%()（）・]*(?:IC|QR|ATM|PET|PDF|USB|LINE|cm|ml|kg|mm|km|ID|OK|CD|DVD|SMS|PIN|LL|NEW|N[1-5])[\d\s.,:/%()（）・]*)+$/;
 // Goes through what has just been drawn. `all` hides English that has no Japanese. Without it only the prompts change, which is what N2 and N1 see.
 export function turnJa(root, jp, all) {
   if (!root) return; const walk = document.createTreeWalker(root, NodeFilter.SHOW_TEXT), found = []; while (walk.nextNode()) found.push(walk.currentNode);
