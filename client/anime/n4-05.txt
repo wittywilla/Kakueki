@@ -1,0 +1,305 @@
+# a-n4-5 | N4 | 向[む]こう の 帽子[ぼうし] | The Hat on the Other Side
+@ kind anime
+@ series the-next-platform-over 5
+@ subtitles on
+@ about Mei's hat has blown over to Mimi, and it's torn. Mimi mends hats for a living, so that part's easy. But there's a folded paper in the lining, and nobody would ever know if they looked.
+@ stamp flower double #0B6291 #A33A6B | 向こうの帽子 | MENDED | hat 50 52 130; heart 74 32 40 ink=2
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken B Ken
+@ word 破[やぶ]れて | torn
+@ word 帽子屋[ぼうしや] | a hat shop, a hat maker
+@ word 直[なお]せる | can fix, can mend
+@ word 直[なお]しました | mended, fixed
+@ word 返[かえ]しました | gave back, returned
+@ word 壊[こわ]しました | broke (something)
+@ word 閉[と]じられない | can't be closed
+@ word 閉[と]じられる | can be closed
+@ word 届[とど]きません | doesn't reach
+@ word 線路[せんろ] | the tracks
+@ word 下[お]りて | going down, getting down
+@ word お届[とど]け物[もの] | a delivery
+@ word 渡[わた]して | handing over
+@ word 無理[むり]しないで | don't push yourself too hard
+@ word 母[はは] | (my) mother; how a mother signs a note
+@ word いつでも | any time
+@ word 何[なん]でも | anything
+@ word 何[なに]か | something
+@ word 困[こま]ったら | if you're in trouble
+@ word 困[こま]っても | even if you're in trouble
+@ word いたっ | ouch
+@ word よし | all right, there we go
+@ word 冷[つめ]たい | cold
+@ word 質問[しつもん] | a question
+@ word 知[し]って | knowing
+@ word もう | already, any more
+@ word いけません | must not
+@ word いた | was, were (people and animals)
+@ word えっと | um, let me see
+@ word んー | nnngh (trying hard)
+@ word ど | wh- (stuttering)
+@ word くれた | did for me, gave me
+@ word つかなかった | didn't (notice)
+@ word わからない | can't tell, don't know
+@ word やって | doing
+@ word アルミ缶[かん] | an aluminum can
+@ word 一晩中[ひとばんじゅう] | all night long
+@ word 教[おし]えて | telling, teaching
+% 中[なか] の 紙[かみ] | The Paper Inside
+[n4hats wide time=night] Night, in Mimi's workshop. Mimi holds a torn hat. Other hats sit on a shelf.
+* noise crickets
+mimi 185 puzzled hold,hold hold=n4torn,both,84
+* wait .8
+ミミ> ここ が 、 破[やぶ]れて=破れる いる 。 | It's torn right here.
+mimi proud
+ミミ> でも 、 大丈夫[だいじょうぶ] 。 わたし は 、 帽子屋[ぼうしや] だから 、 直[なお]せる=直す 。 | But that's fine. I mend hats for a living. I can fix it.
+[tabletop close time=night] The hat is upside down on the table. The end of a folded paper is showing inside it.
++ n4lining 160 100 130
+* sound paper
+* wait 1
+* camera in to=160 zoom=1.3 in=1.2
+ミミ> … 紙[かみ] が 、 入[はい]って=入る いる 。 | ...There's a paper in here. | think
+* titles
+[n4hats close time=night] Mimi stares down. Their ears slowly go up.
+mimi C shock ears=up
+* sound clock-tick
+* wait .8
+ミミ> 手紙[てがみ] かもしれない 。 | It could be a letter. | think
+ミミ> 読[よ]めば=読む 、 メイ さん の こと が 、 もっと わかる 。 | If I read it, I'd know more about Mei. | think
+* sound heartbeat
+mimi sweat
+* wait .8
+ミミ> だれ も 、 見[み]て=見る いない=いる 。 | Nobody's watching. | think
+* sound heartbeat
+* wait 1
+[n4hats close time=night] Mimi shakes their head. Their ears droop.
+mimi C plain ears=down
+ミミ> … 耳[みみ] は 、 閉[と]じられない=閉じる 。 | ...I can't close my ears. | whisper
+ミミ> でも 、 目[め] は 、 閉[と]じられる=閉じる 。 | But I can close my eyes. | whisper
+mimi smug
+* wait 1
+[tabletop close time=night] The hat on the table. The paper is where it was. A needle with red thread lies beside it.
++ n4lining 130 100 120
++ n4needle 262 104 150 turn=50
+* sound cloth
+ミミ> 紙[かみ] は 、 ここ に 置[お]いて=置く おく 。 | The paper stays right here. | off
+* wait .8
+% 一晩中[ひとばんじゅう] | All Night Long
+[n4hats mid time=night cut=fade] Mimi sews the tear in the hat with a needle and red thread.
+* noise crickets
+mimi 170 happy hold,hold hold=n4torn,both,84
++ n4needle 112 150 130 id=needle turn=-60
+* wait .4
+* move needle 126 166 in=.5
+* sound cloth
+* move needle 108 146 in=.6
+* move needle 128 168 in=.5
+* sound cloth
+* wait .3
+mimi shock
+* react mimi surprised
+ミミ> いたっ ！ | Ouch!
+* wait .6
+mimi plain
+ミミ> … 大丈夫[だいじょうぶ] 、 大丈夫[だいじょうぶ] 。 | ...I'm fine, I'm fine. | whisper
+* sound cloth
+* wait 1
+[n4hats mid time=dawn cut=fade] Morning light. Mimi holds up the finished hat. They look very sleepy.
+* noise birds
+mimi 170 tired hold,hold hold=hat,both,84
+ミミ> よし 。 どこ が 破[やぶ]れた=破れる か 、 もう わからない=わかる 。 | There. You can't even tell where it was torn.
+mimi proud
+* wait .6
+ミミ> 中[なか] の 紙[かみ] も 、 そのまま 。 | And the paper's just as it was. | think
+* wait .6
+% どう やって 渡[わた]す ？ | How Do You Hand It Over?
+[platform wide time=dawn cut=wipe] The next morning. Mei's head is bare. She keeps touching her hair, and holds up a sign.
+* clock 8:08
+* noise platform
+mei 180 sad hold,head hold=memo,l wear=overcoat
+メイ> わたし の 帽子[ぼうし] 、 知[し]りません=知る か 。 | Have you seen my hat? | write
+* wait .5
+[station wide time=dawn] Mimi is holding the hat in both hands.
+mimi 180 happy hold,hold hold=hat,both,80 wear=scarf
+* sound sparkle
+* wait .8
+[platform wide time=dawn] Mei leans forward, with both hands on her cheeks.
+mei 180 shock cheek,cheek wear=overcoat
+?> メイ | わたし の 帽子[ぼうし] ！ どう した=する の ？ | My hat! What happened to it? | ミミ | write
+- right | 帽子[ぼうし] を 直[なお]しました=直す 。 | I mended your hat.
+- near | 帽子[ぼうし] を 返[かえ]しました=返す 。 | I gave your hat back. | え ？ … 頭[あたま] の 上[うえ] に 、 ない よ ？ | Huh? ...It isn't on my head.
+- wrong | 帽子[ぼうし] を 壊[こわ]しました=壊す 。 | I broke your hat. | えっ ！ ど 、 どうして ？ | What?! B-but why?
+[station wide time=dawn] Ken stands beside Mimi with a long yellow grabber. Mimi has the hat.
+* clock none
+mimi 52 plain hold,hold hold=hat,both,80 wear=scarf
+ken 140 proud down,hold hold=n4grab,r,100 from=right by=walk wear=uniform hat=rail
+ケン> 線路[せんろ] に は 、 絶対[ぜったい] に 下[お]りて=下りる は いけません 。 | You must never, ever go down on the tracks.
+ケン> こういう とき は 、 これ です ！ | This is a job for... this!
+* sound pop
+* wait .8
+[station wide time=dawn] Ken reaches toward the other platform with the hat on the end of the grabber. It's nowhere near.
+mimi 48 plain wear=scarf
+ken 125 angry down,hold hold=n4grabhat,r,100 wear=uniform hat=rail
+* sound slide-up
+ケン> んー … ！ | Nnngh...!
+* wait 1
+! ぷるぷる
+* wait .8
+ken sweat
+ケン> … 届[とど]きません=届く ね 。 | ...It doesn't reach, does it?
+* wait .5
+mimi puzzled
+ミミ> … 歩[ある]いて=歩く 、 行[い]けば=行く ？ | ...Couldn't you just walk over? | whisper
+* wait .8
+ken shock
+* sound sparkle
+ケン> … なるほど ！ | ...Good thinking!
+[station mid time=dawn] Ken holds out a small piece of paper to Mimi.
+mimi 90 plain wear=scarf
+ken 235 happy hold,down hold=memo,l,56 wear=uniform hat=rail
+?> ケン | 手紙[てがみ] も 、 一緒[いっしょ] に 渡[わた]しましょう=渡す か 。 何[なん] と 書[か]きます=書く か 。 | Shall I take a note, too? What would you like to say? | ミミ
+- right | 困[こま]ったら=困る 、 いつでも 聞[き]く よ 。 | If you're ever in trouble, I'll listen any time.
+- near | 困[こま]ったら=困る 、 いつでも 聞[き]こえる よ 。 | If you're ever in trouble, I can hear you any time. | 聞[き]こえる ？ あそこ から です か ？ … すごい 耳[みみ] です ね 。 | You can hear her? From over there? ...Those are some ears.
+- wrong | 困[こま]っても=困る 、 聞[き]かない=聞く よ 。 | Even if you're in trouble, I won't listen. | … えっと 、 少[すこ]し 、 冷[つめ]たい です ね 。 | ...Um, that's a little cold, isn't it?
+% お届[とど]け物[もの] | Special Delivery
+[platform wide time=dawn] Ken walks up to Mei, very seriously. The hat is still on the end of the grabber.
+* clock 8:11
+mei 284 puzzled wear=overcoat
+ken 70 proud down,hold hold=n4grabhat,r,100 from=left by=walk in=2 wear=uniform hat=rail
+* sound footsteps
+ケン> お届[とど]け物[もの] です 。 | Special delivery.
+* wait .8
+mei laugh
+メイ> … 歩[ある]いて=歩く 来[き]た=来る のに 、 どうして それ を 使[つか]う の ？ | ...You walked all the way here. Why are you still using that?
+* react mei laugh
+ken shock
+* wait .8
+ケン> … あ 。 | ...Oh.
+[platform mid time=dawn] Mei is wearing her hat again. She's reading a note.
+mei 170 happy hold,hold hold=memo,both wear=overcoat hat=sun
+メイ> 「 いつでも 、 聞[き]く よ 」 。 | "I'll ask you any time."
+* wait .6
+mei puzzled
+メイ> 聞[き]く … ？ 何[なに] を 聞[き]く の か な 。 | Ask...? I wonder what they want to ask.
+* wait .6
+[platform wide time=dawn] Mei waves with one hand, and holds up a sign with the other.
+mei 180 happy hold,wave hold=memo,l wear=overcoat hat=sun
+メイ> どうぞ ！ 何[なん]でも 聞[き]いて=聞く ！ | Go ahead! Ask me anything! | write
+[station close time=dawn] Mimi freezes.
+* noise none
+mimi C shock ears=up wear=scarf
+* sound record-scratch
+* wait .8
+ミミ> 違[ちが]う 。 わたし が 、 聞[き]く の … 。 | No. I meant that I'd listen... | think
+mimi sweat
+ミミ> 質問[しつもん] … ？ わたし 、 質問[しつもん] は 、 した=する こと が ない 。 | A question...? I've never asked anybody a question. | think
+ミミ> いつも 、 先[さき] に 、 聞[き]こえる から 。 | I always hear the answer first. | think
+* wait .8
+&= before
+[station wide time=evening weather=wind] Evening. Mei's hat blows down and lands at Mimi's feet.
+* noise wind
+mimi 220 tired hold=bag,l wear=scarf
++ hat 420 20 84 id=hat
+* move hat 145 178 in=1.4 by=arc
+* sound cloth
+mimi shock
+ミミ> … メイ さん の 帽子[ぼうし] だ 。 | ...That's Mei's hat. | think
+&= good | 最初[さいしょ] の 質問[しつもん] | The First Question | 聞く means both "listen" and "ask". Mimi offered to listen, Mei thought they'd ask, and that turned out to be the better idea.
+^ 「 聞[き]く 」 に は 、 「 話[はなし] を 聞[き]く 」 と 「 質問[しつもん] する 」 の 、 二[ふた]つ の 意味[いみ] が あります 。 ミミ は 「 話[はなし] を 聞[き]く 」 と 書[か]きました が 、 メイ は 「 質問[しつもん] する 」 と 思[おも]いました 。
+[station wide time=dawn] Mimi takes a deep breath, and holds up their sketchbook.
+* noise platform
+mimi 180 sweat hold,hold hold=sketchbook,both,80 wear=scarf
+* wait .8
+mimi happy
+ミミ> 好[す]き な 食[た]べ物[もの] は 、 何[なん] です か 。 | What's your favorite food? | write
+* sound sparkle
+* wait .8
+&= oops | 裏[うら] と 表[おもて] | The Wrong Side | 直す is "mend", 返す is "give back", and 聞こえる is "can hear", which Mimi isn't ready to tell anybody yet. Still, the hat got home.
+^ 「 直[なお]す 」 と 「 返[かえ]す 」 は 、 違[ちが]う 言葉[ことば] です 。 「 聞[き]く よ 」 は 「 話[はなし] を 聞[き]きます 」 と いう 意味[いみ] で 、 「 聞[き]こえる よ 」 は 「 耳[みみ] に 音[おと] が 入[はい]ります 」 と いう 意味[いみ] です 。 でも 、 帽子[ぼうし] は 無事[ぶじ] に 帰[かえ]りました 。
+[platform wide time=dawn missed=1] Mei holds her hat down with both hands. She isn't taking any chances.
+mei 180 angry head,head wear=overcoat hat=sun
+メイ> もう 、 飛[と]んで=飛ぶ 行[い]かないで=行く ね ！ | Don't you fly away again!
+* wait .8
+[station wide time=dawn missed=2] Ken is back. He whispers, just to see what happens.
+mimi 90 plain wear=scarf
+ken 260 smug down,mouth wear=uniform hat=rail
+ケン> … アルミ缶[かん] の 上[うえ] に 、 ある 、 みかん 。 | ...A mandarin on a can, man. | whisper
+* wait .6
+mimi laugh
+* react mimi laugh
+ken shock
+* wait .8
+[station wide time=dawn] Mimi holds up their sketchbook the wrong way around. Only the cover is showing.
+* noise platform
+mimi 180 sweat hold,hold hold=n4bookback,both,80 wear=scarf
+* wait .8
+メイ> 何[なに] も 、 書[か]いて=書く いない=いる よ ！ | There's nothing on it! | off
+mimi shock
+* sound page-turn
+* wait .4
+mimi sweat hold=sketchbook,both,80
+ミミ> … 好[す]き な 食[た]べ物[もの] は 、 何[なん] です か 。 | ...What's your favorite food? | write
+* wait .8
+&= always
+% 教[おし]えて くれた こと | The Thing She Told Me
+[platform wide time=dawn] Mei answers at once, with a huge smile, and holds her answer up high.
+mei 180 laugh hold,hold hold=n4curry,both,90 wear=overcoat hat=sun
+* sound pop
+メイ> カレー ！ | Curry! | write
+* react mei happy
+* wait .6
+[station close time=dawn] Mimi smiles, slowly.
+mimi C plain wear=scarf
+ミミ> 知[し]って=知る いた 。 毎日[まいにち] 、 電話[でんわ] で 言[い]って=言う いる から 。 | I knew that. She says it on the phone every day. | think
+mimi happy
+ミミ> でも 、 今日[きょう] は 、 わたし に 教[おし]えて=教える くれた=くれる 。 | But today, she told it to me. | think
+* wait .6
+ミミ> … 全然[ぜんぜん] 、 違[ちが]う 。 | ...That's completely different. | think
+* wait 1
+[station wide time=dawn] The train is in, and its doors are open. Mimi waves before getting on.
+* clock 8:12
++ trainopen 250 160 100 back
+mimi 130 happy down,wave wear=scarf
+* wait .8
+* sound doors
+* wait .8
+[platform wide time=day cut=fade] The train has gone. Mei sits on bench seven and takes off her hat. She's holding it in both hands.
+* clock 8:20
+* noise birds
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 plain hold,hold hold=hat,both,80 pose=sit wear=overcoat face=-1
+* wait .8
+* sound paper
+mei puzzled
+メイ> … あれ ？ 何[なに]か 、 入[はい]って=入る いる 。 | ...Huh? There's something in here.
+[platform mid] Mei unfolds the paper.
+mei 170 shock hold,hold hold=n4mother,both,60 wear=overcoat
+* noise none
+* wait 1
+mei sad
+* wait .8
+メイ> … お母[かあ]さん 。 いつ 、 入[い]れた=入れる の 。 | ...Mom. When did you put this in here? | whisper
+[platform close] The paper. It says: "It's cold out, so don't push yourself too hard. Mom."
++ n4mother 160 100 170
+* mark letter
+* wait 2.4
+&= next | 雨[あめ] の ホーム | Rain on One Platform
+[n4rain wide weather=rain] Rain pours down on Mei. She holds on to her hat.
+* noise rain
+mei 190 sad head,head wear=overcoat hat=sun
+* wait .6
+[station wide weather=rain] On the other platform, Mimi has an umbrella. They look at it, and then across the tracks.
+mimi 190 sweat down,umb hold=umbrella,r wear=scarf
+ミミ> … 傘[かさ] は 、 一本[いっぽん] しか ない 。 | ...I've only got one umbrella. | think
+? ミミ は 、 どうして 中[なか] の 紙[かみ] を 読[よ]みません=読む でした か 。 | メイ の 大切[たいせつ] な もの だ と 思[おも]った=思う から です 。 | 紙[かみ] に 何[なに] も 書[か]いて=書く いなかった=いる から です 。 | 紙[かみ] に 気[き] が つかなかった=つく から です 。
+= | Mimi can't help what they hear, but they can choose what they look at. 耳は閉じられない。でも、目は、閉じられる。 | Why didn't Mimi read the paper in the hat?
+^ ミミ は 、 「 耳[みみ] は 閉[と]じられない 。 でも 、 目[め] は 閉[と]じられる 」 と 言[い]いました 。 聞[き]こえて しまう こと は 、 自分[じぶん] で 選[えら]べません が 、 見[み]ない こと は 選[えら]べます 。
+? ミミ は 、 どんな 意味[いみ] で 「 聞[き]く よ 」 と 書[か]きました=書く か 。 | 「 あなた の 話[はなし] を 聞[き]きます=聞く 」 です 。 | 「 あなた に 質問[しつもん] します=する 」 です 。 | 「 あなた の 電話[でんわ] が 聞[き]こえます=聞こえる 」 です 。
+= | Mimi thought, 違う。わたしが、聞くの… They meant "listen", but Mei read it as "ask". | What did Mimi mean by 聞くよ?
+^ ミミ は 、 「 困[こま]ったら 、 話[はなし] を 聞[き]く 」 と 伝[つた]えた かった の です 。 メイ は 、 「 質問[しつもん] する 」 と いう 意味[いみ] だ と 思[おも]いました 。
+? ミミ は 、 何[なに] が 「 全然[ぜんぜん] 違[ちが]う 」 と 思[おも]いました=思う か 。 | 聞[き]こえた=聞こえる こと と 、 教[おし]えて=教える もらった=もらう こと です 。 | カレー と 、 お弁当[べんとう] です 。 | 古[ふる]い 帽子[ぼうし] と 、 新[あたら]しい 帽子[ぼうし] です 。
+= | Mimi had heard "curry" many times. This was the first time Mei had said it to them. | What did Mimi find so completely different?
+^ ミミ は 、 メイ が カレー が 好[す]き だ と 、 前[まえ] から 知[し]って いました 。 電話[でんわ] の 声[こえ] が 聞[き]こえる から です 。 でも 、 今日[きょう] は 、 メイ が ミミ に 教[おし]えて くれました 。
+~ 聞く is both "to listen" and "to ask", and only the situation tells you which. 聞こえる is different again: it's when sound reaches you, whether you want it to or not.
+^ 「 聞[き]く 」 は 、 自分[じぶん] で する こと です 。 「 聞[き]こえる 」 は 、 自然[しぜん] に 音[おと] が 耳[みみ] に 入[はい]る こと です 。 「 聞[き]く 」 に は 「 質問[しつもん] する 」 と いう 意味[いみ] も あります 。

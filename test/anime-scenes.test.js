@@ -9,7 +9,7 @@ const DIR = new URL('../client/anime/', import.meta.url);
 // A thing that a description can name, and everything that draws it: a prop, something held or worn, a figure, a pose or a place that has one in it.
 const SHOWN = {
   'armchair': 'armchair', 'low table': 'lowtable', 'desk': 'desk stampdesk tabletop', 'bench': 'bench', 'counter|drinks stand': 'stall stand counter tabletop', 'drinks machine': 'vending', 'ink pad': 'inkpad stampdesk',
-  'book(?!s|case)': 'stampbook openbook pawold pawpage lastpage book sketchbook', 'sketchbook': 'sketchbook', 'paw prints?': 'pawold pawpage', 'page': 'openbook pawold pawpage lastpage', 'ledgers': 'ledgers', 'photo(graph)?': 'classphoto',
+  'book(?!s|case)': 'stampbook openbook pawold pawpage lastpage book sketchbook', 'sketchbook': 'sketchbook', 'paw prints?': 'pawold pawpage', 'window': 'n4bridge', 'page': 'openbook pawold pawpage lastpage', 'ledgers': 'ledgers', 'photo(graph)?': 'classphoto',
   'envelope': 'resignation resignback envelope', 'letter, unfolded': 'rejected', 'red pen(?!cil)': 'rejected', 'tray': 'tray', 'mailbag': 'mailbag envelopebag', 'form': 'form formflat formblankflat formsealedflat formsealed', 'seal': 'hanko form', 'list': 'slip namelist', 'floor plan': 'trainplan',
   'diagram|slanting lines|huge sheet': 'diagram', 'ruler': 'ruler', 'red pencil': 'redpencil', 'map': 'lakemap map', 'finger': 'finger finger2', 'ticket(?! gate)': 'ticket oldticket', 'lamps?(?!s)': 'lamp oldcarriage', 'cardboard boxes': 'box',
   'cups?': 'papercup papercuphot tea', 'bowl of tea': 'teabowl', 'tea': 'tea teabowl', 'fish-shaped cake': 'taiyaki', 'suitcase': 'suitcase', 'briefcase|bag': 'bag taiyakibag mailbag', 'phone': 'phone', 'umbrellas?': 'umbrella lostoffice', 'newspaper': 'news', 'piece of paper|sign': 'memo sketchbook', 'watch(?!es)': 'stopwatch', 'clock': 'clockfive clockeight',
@@ -18,7 +18,7 @@ const SHOWN = {
   'rain(y)?': 'rain', 'petals': 'petals', 'gust': 'wind', 'snail|Maimai': 'maimai', 'robot|Ponkotsu': 'ponkotsu', 'Mike|cat': 'mike', 'Penda': 'penda', 'Kumada|bear': 'kumada', 'Mimi|rabbit(?! on)': 'mimi', 'Haru(?!\'s feet)': 'haru', 'Grandma': 'gran', 'Mei(?!\'s side)': 'mei', 'Gen': 'jii', 'Sasaki|Ōgami': 'boss', 'Tadokoro': 'clerk', 'Tsukishima': 'mei', 'Aoki|Ken': 'ken',
 };
 // Drawn for the N4 series (anime-sets-n4.js).
-for (const [word, more] of Object.entries({ 'form': 'n4resume', 'piece of paper|sign': 'n4wet n4poster', 'hat': 'n4torn n4lining n4grabhat', 'sketchbook': 'n4bookback' })) SHOWN[word] = [SHOWN[word], more].filter(Boolean).join(' ');
+for (const [word, more] of Object.entries({ 'form': 'n4resume', 'piece of paper|sign': 'n4wet n4poster n4rain n4heard', 'hat': 'n4torn n4lining n4grabhat n4flaps ears', 'sketchbook': 'n4bookback', 'window': 'n4bridge', 'page': 'n4hear n4creased n4board n4board2 n4board3', 'umbrellas?': 'n4inside n4closed n4yellow n4umbrellas' })) SHOWN[word] = [SHOWN[word], more].filter(Boolean).join(' ');
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
 const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) return; for (const v of [].concat(o.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'feet', 'pose']) if (o[k]) all.add(o[k]); if (o.gloves) all.add('gloves'); };
