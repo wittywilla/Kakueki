@@ -128,7 +128,7 @@ ken 176 plain pose=sit wear=uniform hat=rail face=-1
 mimi C laugh ears=up
 * react mimi laugh
 ミミ> あはは ！ 今[いま] の 、 おもしろい です ！ | {あはは Haha}! {今 That one} {です is} {おもしろい funny}!
-[platform mid time=night] Ken's mouth falls open.
+[station mid time=night] Ken's mouth falls open.
 * noise platform
 + bench 176 196 170 back
 ken 176 shock pose=sit wear=uniform hat=rail face=-1

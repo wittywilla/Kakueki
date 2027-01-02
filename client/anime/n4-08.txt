@@ -50,7 +50,7 @@
 % 声[こえ] だけ | Only a Voice
 [n4hats wide time=night] Mimi stands in the workshop at night, holding a red hat with one ear flap.
 * noise crickets
-mimi 185 plain hold,hold hold=n4flaps,both,84
+mimi 185 plain down,hold hold=n4flaps,r,84
 * wait .8
 ミミ> 「 それ は 、 うるさい ね 」 。 | "{それ That} is {うるさい noisy}, isn't it." | think
 mimi happy
