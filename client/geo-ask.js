@@ -141,7 +141,7 @@ export function teachPlace(p) {
   if (cap1) c.append(h('p.gfact', Q(numOf(p) === 13 ? 'Government office: ' : 'Capital: ', `${OFFICE(numOf(p))} の ある まち： `), h('b', nameQ(cap1)))); // where the prefecture's office is
   if (p.type === 'region') c.append(h('p.gfact', Q(list(p.in).map(x => x.en).join(', '), list(p.in).map(marked).join(' 、 '))));
   if (p.type === 'city' && p.capital) c.append(h('p.gfact', Q(p.in[0] === 13 ? 'Tokyo\'s government office is here.' : `The capital of ${prefOf(p.in[0]).en}.`, `${marked(prefOf(p.in[0]))} の ${OFFICE(p.in[0])} が あります 。`)));
-  for (const x of p.clues.slice(-2).reverse()) c.append(h('p.gfact', clueQ(x))); if (p.note) c.append(h('p.note', W(p.note, reads(p)))); return c;
+  for (const x of p.clues.slice(-2).reverse()) c.append(h('p.gfact', clueQ(x))); if (p.note) c.append(h('p.note', W(whole(noted(p)), reads(p)))); return c;
 }
 
 // ---- questions ----
@@ -157,8 +157,10 @@ export function langPicks(redraw) { const p = prefs(), one = (k, t) => h('label.
 function langSheet() { const box = h('div'), draw = () => box.replaceChildren(...langPicks(draw)); draw(); sheet(say('Language', 'ことば'), h('h2', W('Language', 'ことば')), h('p.muted', W('Change it whenever you like. The question stays where it is.', 'いつでも 変[か]えられます 。 問題[もんだい] は そのまま です 。')), box); document.querySelector('#sheet-root .btn.wide:last-child')?.replaceChildren(...W('Close', '閉[と]じる')); }
 const ask = (...kids) => () => h('div.gask', langs(), ...kids);
 // The last clue is about "it". After a wrong answer two places are in play, so the clue says which one it means.
+const whole = en => en.split(/([ぁ-ゖァ-ヶー一-龠々]+(?:（[ぁ-ゖー]+）)?[.,]?)/).map((x, n) => (n % 2 && x.length < 13 ? h('span.nobr', x) : x)); // a Japanese word in an English note stays on one line
+const noted = p => p.note.replace(/\[([ぁ-ゖー]+)\]/g, '（$1）'); // an English note gives a reading in brackets
 const named = (p, s) => { const n = /^It('s written| means)\b/.test(s) ? p.word : the(p) + p.en, N = n[0].toUpperCase() + n.slice(1); return /^It's\b/.test(s) ? s.replace("It's", N + ' is') : /^Its\b/.test(s) ? s.replace('Its', N + "'s") : /^It\b/.test(s) ? s.replace('It', N) : `${p.en}: ${s}`; };
-export const about = p => (p.note || p.clues.length ? named(p, p.note || p.clues.at(-1)[2]) : `${both(p)}.`);
+export const about = p => (p.note || p.clues.length ? named(p, p.note ? noted(p) : p.clues.at(-1)[2]) : `${both(p)}.`);
 export const aboutJa = p => { const c = p.clues.at(-1)?.[0]; return c ? `${marked(p)}： ${c}` : `${marked(p)} です 。`; };
 const wrong = (p, say) => g => { const o = g?.item; return [o && o !== p ? say?.(o) || `That's ${both(o)}.` : '', about(p)]; };
 const wrongJa = p => g => { const o = g?.item; return [o && o !== p ? `それ は ${marked(o)} です 。` : '', p.note ? reads(p) : aboutJa(p)]; };
@@ -176,7 +178,7 @@ export const G = {
   },
   placeName: p => base(p, { title: asked('name', `Which ${kindName(p) === 'metropolis' ? 'prefecture' : p.type === 'city' ? 'city' : kindName(p)} is this?`), prompt: ask(mapOf(p, { say: say(`A map. The place is marked. ${describe(p, viewOf(p))}.`, `地図[ちず] に しるし が あります 。 ${describeJa(p, viewOf(p))} 。`) })), options: opts(p, few()), grid: true }),
   placeClue(p, n = Math.random() * p.clues.length | 0) { const c = p.clues[n]; return c && base(p, { title: asked('clue', `Which ${KINDS[p.type]} is it?`), prompt: ask(h('p.gclue', clueQ(c))), options: opts(p, few()), grid: true, extra: c[2], extraJa: c[0] }); },
-  placeRead(p) { const w = misread(p); return hasKanji(p.word) && w.length > 2 ? base(p, { title: asked('read', 'How do you read this name?'), prompt: ask(h('div.big.long', { lang: 'ja' }, p.word), h('p.muted', W(p.en, ''))), options: shuffle([p.kana, ...w.slice(0, few())]).map(k => ({ node: h('span.jp', { lang: 'ja' }, k), ok: k === p.kana, t: k })), grid: [p.kana, ...w.slice(0, few())].every(k => k.length < 7), why: () => ['That isn\'t how this one is read.', p.note ? about(p) : `${p.word} is ${p.kana}.`], whyJa: () => ['その 読[よ]み方[かた] では ありません 。', reads(p)] }) : null; },
+  placeRead(p) { const w = misread(p); return hasKanji(p.word) && w.length > 2 ? base(p, { title: asked('read', 'How do you read this name?'), prompt: ask(h('div.big.long', { lang: 'ja' }, p.word), h('p.muted', W(p.en, ''))), options: shuffle([p.kana, ...w.slice(0, few())]).map(k => ({ node: h('span.jp', { lang: 'ja' }, k), ok: k === p.kana, t: k })), grid: [p.kana, ...w.slice(0, few())].every(k => k.length < 6), why: () => ['That isn\'t how this one is read.', p.note ? about(p) : `${p.word} is ${p.kana}.`], whyJa: () => ['その 読[よ]み方[かた] では ありません 。', reads(p)] }) : null; },
   // From one language to the other, whichever way round the answers are.
   placeMean: p => base(p, { title: [['g-en', '英語[えいご]'], ['g-easy', '日本語[にほんご]'], ['g-ja', '日本語[にほんご]']].map(([k, x]) => h('span.ga.' + k, asked('mean', 'Which name is the same place?', x))), prompt: ask(h('div.big.long', h('span.ga.g-en', { lang: 'ja' }, p.word), h('span.ga.g-easy', W(p.en, p.kana)), h('span.ga.g-ja', W(p.en, p.kana)))), options: opts(p, few()), grid: true }),
   placeHear: p => (silent() ? null : base(p, { title: asked('hear', 'Which place did you hear?'), prompt: ask(h('button.listen', { type: 'button', 'aria-label': 'Play again', onclick: () => speak(p.word) }, speaker())), auto: p.word, options: opts(p, few(), nameA, o => o.kana !== p.kana), grid: true, reveal: true })),

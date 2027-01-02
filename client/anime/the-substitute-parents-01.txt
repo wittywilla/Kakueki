@@ -1,0 +1,277 @@
+# a-n2-parents-1 | N2 | できない こと は ない | It Isn't That I Can't
+@ kind anime
+@ series the-substitute-parents 1
+@ subtitles off
+@ about A bus driver and a man who runs a cleaner's turn up at the same parents' evening. They've never met, and they've both come for the same child. All either of them has to do is sit there quietly until it's over.
+@ stamp flower single #3E6B57 #C8655A | 親の代理 | TWO STAND-INS | pencil 50 46 92; flower 72 66 46 ink=2
+@ person hozumi hair=short,brown skin=4 looks=feminine top=jacket,blue,white legs=pants,navy shoes=black
+@ person shibasaki hair=crop,gray skin=3 looks=masculine age=older body=broad glasses=half top=shirt,white legs=pants,gray shoes=brown
+@ person ritsu hair=fluffy,black skin=3 looks=either age=child top=hoodie,green legs=shorts,navy shoes=white
+@ person nishio hair=side,brown skin=2 looks=masculine top=shirt,sky legs=pants,beige shoes=brown
+@ person teruko hair=curly,white skin=3 looks=feminine age=older top=cardigan,purple,white legs=pants,gray shoes=brown
+@ cast 穂積 hozumi W Hozumi
+@ cast 柴崎 shibasaki J Shibasaki
+@ cast 律 ritsu E Ritsu
+@ cast 西尾 nishio H Nishio
+@ cast 照子 teruko D Teruko
+@ cast 保護者A aisha Z A parent
+@ cast 保護者B mateo S Another parent
+@ word 代理[だいり] | standing in for somebody, a stand-in
+@ word 委任状[いにんじょう] | a letter that lets somebody act for you
+@ word 保護者会[ほごしゃかい] | a parents' evening
+@ word 保護者[ほごしゃ] | a parent or guardian
+@ word 穂積[ほづみ]さん | Hozumi (with さん)
+@ word 柴崎[しばさき]さん | Shibasaki (with さん)
+@ word 照子[てるこ]さん | Teruko (with さん)
+@ word 律[りつ] | Ritsu
+@ word 会長[かいちょう] | a chairperson
+@ word 副会長[ふくかいちょう] | a vice-chairperson
+@ word おまえ | you (rough, to somebody close or younger)
+@ word 二分前[にふんまえ] | two minutes before
+@ word 竹原[たけはら] | Takehara
+@ word 律[りつ]さん | Ritsu (with さん)
+@ word ご一緒[いっしょ] | together (polite)
+@ word いらっしゃいます | is, comes, goes (very polite)
+@ word おれ | I (rough, masculine)
+@ word きみ | you (to somebody younger)
+@ word 十二分[じゅうにふん] | twelve minutes
+@ word 染[し]み | a stain
+@ word 忙[いそが]しかったら | if you're busy
+@ word 助[たす]かる | to be a help, to be saved trouble
+@ word 山々[やまやま] | (〜のは山々だが) would love to, but
+@ word 寂[さび]しがる | to get lonely
+@ word はっは | ha!
+@ word いただけたら | if we could have (humble)
+@ word ありがたい | grateful, welcome
+@ word よければ | if it's all right, if I'll do
+@ word いただきました | received, got (humble)
+@ word 運動会[うんどうかい] | a sports day
+@ word 四月九日[しがつここのか] | April ninth
+@ word あんた | you (blunt)
+@ word 帰[かえ]らないで | don't go home
+@ word 西尾[にしお]先生[せんせい] | Mr. Nishio, the teacher
+@ word 絵[え]の具[ぐ] | paint
+@ word 左側[ひだりがわ] | the left side
+@ word 付[つ]けて | attach, sew on, and...
+@ word ばあさん | an old woman, somebody's grandmother (rough)
+@ word 遅[おく]らせました | made (something) late
+@ word よかった | was good, would have been good
+@ word 描[か]く | to draw
+@ word できない | cannot do
+@ word おきます | (〜ておく) do now, for later
+[xn2schoolgate wide time=evening] The gate of an elementary school in the early evening. Shibasaki stands there with a sheet of paper, looking at the building as if it owed him money. Hozumi walks up, checking the time.
+* clock 18:28
+* noise birds
+shibasaki 90 puzzled hold=xn2paperslip,r
+hozumi 260 plain from=right by=walk hold=xn2paperslip,l
+穂積> こんばんは 。 … 二分前[にふんまえ] 。 ちょうど いい 。 | {こんばんは Good evening}. ...{二分前 Two minutes early}. {ちょうど+いい Perfect}.
+柴崎> … こんばんは 。 | ...{こんばんは Good evening}.
+shibasaki offR by=walk
+hozumi offR by=walk
+* wait .5
+[xn2schoolhall wide] A corridor at the school. Nishio, the teacher, is greeting people with a big smile. They reach him at the same moment.
+* noise none
+nishio 60 happy
+hozumi 170 plain
+shibasaki 276 plain
+西尾> お待[ま]ち して おりました 。 ええ と 、 竹原[たけはら] 律[りつ]さん の 保護者[ほごしゃ] の 方[かた] … 。 | (We) have been {お待ち+して+おりました expecting} (you). {ええ+と Let me see}, the {保護者 guardian} of {竹原+律さん Ritsu Takehara}...
+穂積> はい 。 | {はい Yes}.
+柴崎> はい 。 | {はい Yes}.
+* sound record-scratch
+* wait .8
+[xn2schoolhall mid] The two of them turn and look at each other for the first time.
+hozumi 92 puzzled
+shibasaki 248 puzzled
+穂積> … はい ？ | ...{はい Yes}?
+柴崎> … はい ？ | ...{はい Yes}?
+* titles
+% 二枚[にまい] の 委任状[いにんじょう] | Two Proxy Letters
+[xn2schoolhall wide cut=wipe] Nishio is standing between the two of them, still smiling, but with less and less confidence.
+hozumi 60 plain
+nishio 170 happy
+shibasaki 280 plain
+西尾> ああ 、 お父[とう]さん と お母[かあ]さん で 、 ご一緒[いっしょ] に … 。 | {ああ Oh}, {お父さん Dad} and {お母さん Mom}, {ご一緒 together}...
+穂積> 違[ちが]います=違う ！ | {違います No}!
+柴崎> 違[ちが]います=違う ！ | {違います No}!
+* sound rimshot
+nishio sweat
+西尾> … 息[いき] が 、 合[あ]って いらっしゃいます ね 。 | ...(You) {息+合って+いらっしゃいます are in sync}, aren't (you)?
+* wait .5
+[tabletop close] Two letters, side by side, both from the same person. They name two different people to stand in for her.
++ xn2proxytwo 170 106 140
+* mark letters
+* sound paper
+柴崎> おれ は 、 おばあさん の 照子[てるこ]さん に 、 病院[びょういん] で 頼[たの]まれた=頼む 。 足[あし] を 折[お]って=折る 、 来[こ]られない=来る から って 。 | {おれ I} was {頼まれた asked} by the {おばあさん grandmother}, {照子さん Teruko}, at the {病院 hospital}. (She) said (she) had {折って broken} a {足 leg} and {来られない couldn't come}. | off
+穂積> 私[わたし] は 、 お手紙[てがみ] で 。 お会[あ]い した=する こと は 、 ない ん です けど 。 | {私 I} (was asked) by {お手紙 letter}. {お会い+した+ない Never met} (her), {けど though}. | off
+* wait .5
+[xn2schoolhall mid] Shibasaki compares the two, and narrows his eyes.
+hozumi 92 plain
+shibasaki 248 puzzled
+柴崎> … 字[じ] が 、 ずいぶん 違[ちが]う な 。 | ...The {字 handwriting} is {ずいぶん very} {違う different}.
+穂積> 寝[ね]た=寝る まま 書[か]いた=書く から じゃ ない です か 。 病院[びょういん] の ベッド で 。 | Isn't that {から because} (she) {書いた wrote} (it) {寝た+まま lying down}? In a {病院 hospital} {ベッド bed}.
+柴崎> … 元気[げんき] そう な 字[じ] だ が なあ 。 | ...(It) {だ is} {元気+そう healthy-looking} {字 handwriting}, {が though}.
+* wait .6
+[xn2schoolhall wide] A child has come out of the library at the end of the corridor, hugging a book. They look from one grown-up to the other.
+ritsu 270 shock from=right by=walk hold=book,both
+hozumi 60 plain
+shibasaki 160 plain
+律> … 来[き]た=来る 。 二人[ふたり] とも 。 | ...(You) {来た came}. {二人+とも Both} (of you).
+穂積> あれ 。 きみ 、 毎朝[まいあさ] 、 七時[しちじ] 十二分[じゅうにふん] の バス の … ！ | {あれ Huh}? {きみ You} (are the one on) the {七時+十二分 7:12} {バス bus} {毎朝 every morning}...!
+柴崎> なん だ 、 いつも 、 給食[きゅうしょく] の 染[し]み を つけて 来[く]る … 。 律[りつ] って 、 おまえ の こと だった の か 。 | {なん+だ Well, well}, (the one who) {いつも always} {来る comes in} {つけて with} {給食 school lunch} {染み stains}... So {律 Ritsu} {だった was} {おまえ you}.
+* wait .5
+[xn2schoolhall mid] Ritsu looks at the floor, and says the next thing as if they were reading it off their shoes.
+hozumi 92 plain
+ritsu 248 plain hold=book,both
+* mark usedto
+?> 律 | あの 、 忙[いそが]しかったら 、 一人[ひとり] 、 帰[かえ]って=帰る も いい よ 。 … 慣[な]れてる=慣れる から 、 そういう の 。 | {あの Um}, {一人 one} (of you) can {帰って+も+いい go home} {忙しかったら if busy}. ...(I) am {慣れてる used to} {そういう that kind of thing}. | 穂積
+- right | 帰[かえ]らない=帰る よ 。 二人[ふたり] とも 、 最後[さいご] まで いる から 。 | (I) {帰らない won't go home}. {二人+とも Both} (of us) will {いる be here} {最後+まで to the end}.
+- near | じゃあ 、 どっち に 、 いて=いる ほしい ？ | {じゃあ Then} {どっち which} (of us) do (you) {ほしい want} to {いて stay}? | … そういう の 、 聞[き]かれて=聞く も 、 困[こま]る 。 | ...(I) {困る don't know what to say} when {聞かれて asked} {そういう that kind of thing}.
+- wrong | そう ？ 助[たす]かる 。 明日[あした] 、 朝[あさ] 早[はや]い ん だ 。 | {そう Really}? {助かる That helps}. (I have) an {早い early} {朝 morning} {明日 tomorrow}. | … うん 。 バス 、 遅[おく]れたら=遅れる 、 困[こま]る もん ね 。 | ...{うん Yeah}. (It) would be a {困る problem} if the {バス bus} {遅れたら ran late}, right?
+* wait .6
+[xn2schoolhall close got=1] Ritsu says nothing. But they're smiling.
+ritsu C happy
+律> … ふうん 。 | ...{ふうん Huh}.
+[xn2schoolhall close missed=1] Ritsu nods at their own shoes.
+ritsu C plain
+律> … うん 。 | ...{うん OK}.
+* wait .8
+[xn2meetclass wide cut=wipe] The two of them have found the right seat, and squeezed themselves onto two chairs made for children. Their knees are somewhere near their ears.
++ chair 100 176 48 back
++ chair 240 176 48 back
+hozumi 104 plain pose=sit face=1
+shibasaki 236 tired pose=sit face=-1
+穂積> 律[りつ]さん の こと 、 よく ご存[ぞん]じ な ん です か 。 | Do (you) {ご存じ know} {律さん Ritsu} {よく well}?
+柴崎> 染[し]み の こと なら な 。 カレー 、 絵[え]の具[ぐ] 、 それ から 、 牛乳[ぎゅうにゅう] 。 | {なら If} (it's) {こと about} the {染み stains}. {カレー Curry}, {絵の具 paint}, {それ+から and} {牛乳 milk}.
+穂積> 私[わたし] は 、 席[せき] なら 。 一番[いちばん] 前[まえ] の 、 左側[ひだりがわ] 。 雨[あめ] の 日[ひ] は 、 窓[まど] に 絵[え] を 描[か]く ん です 。 | {私 I} (know) the {席 seat}. At the {一番 very} {前 front}, on the {左側 left}. On {雨 rainy} {日 days}, (they) {描く draw} {絵 pictures} on the {窓 window}.
+* wait .5
+shibasaki plain
+柴崎> … ボタン が 取[と]れて=取れる も 、 言[い]わない=言う 子[こ] だ 。 黙[だま]って 、 こっち を 見[み]てる=見る 。 | ...(They) {だ are} a {子 kid} who {言わない says nothing}, even when a {ボタン button} {取れて comes off}. {黙って Silently} {見てる looks} {こっち this way}.
+穂積> それ で 、 どう する ん です か 。 | {それ+で And then}, {どう what} do (you) {する do}?
+柴崎> 付[つ]けて 、 返[かえ]す 。 代金[だいきん] は 、 もらって=もらう ない 。 … ばあさん に は 、 言[い]う な よ 。 | {付けて Sew} (it) on and {返す return} (it). {代金+もらって+ない No charge}. ...{言う+な Don't tell} the {ばあさん old lady}.
+hozumi happy
+穂積> 言[い]いません=言う よ 。 … 私[わたし] も 、 一回[いっかい] 、 発車[はっしゃ] を 三十秒[さんじゅうびょう] 遅[おく]らせました 。 走[はし]って=走る くる の が 、 見[み]えた=見える から 。 | (I) {言いません won't}. ...{私 I} {も also} {遅らせました held up} a {発車 departure} {三十秒 thirty seconds} {一回 once}, {から because} (they) {走って+くる came running} {見えた into view}.
+柴崎> … お互[たが]い 、 だれ に も 言[い]わない=言う こと に しよう=する 。 | ...{しよう Let's agree}, {お互い the two of us}, {言わない not to tell} {だれ anybody}.
+* wait .6
+% だれ か 、 いません=いる か | Isn't There Anybody?
+[xn2meetclass wide cut=wipe] A classroom. On the blackboard it says "Parents' evening", with "Chair" and "Vice-chair" under it, and a question mark after each. Nishio has chalk on his sleeve and hope in his eyes.
+nishio 60 happy
+aisha 200 sweat
+mateo 284 sweat
+西尾> さて 、 最後[さいご] に 、 会長[かいちょう] と 副会長[ふくかいちょう] です 。 どなた か 、 やって=やる くださる 方[かた] … 。 | {さて Now}, {最後 finally}, the {会長 chair} and {副会長 vice-chair}. {どなた+か Anybody} who would {やって+くださる kindly do} (it)...
+* sound cricket
+* wait 1.2
+保護者A> やりたい=やる の は 山々[やまやま] な ん です が 、 仕事[しごと] が 、 ちょっと … 。 | (I) would {山々 love} to {やりたい do} (it), {が but} {仕事 work} is a {ちょっと little}...
+保護者B> うち も 、 やりたい=やる の は 山々[やまやま] な ん です けど 、 犬[いぬ] が … 。 | {うち We} would {山々 love} to {やりたい do} (it), {も too}, {けど but} the {犬 dog}...
+西尾> 犬[いぬ] が ？ | The {犬 dog}?
+保護者B> … 寂[さび]しがる もの で 。 | ...(It) {寂しがる gets lonely}, {もの you see}.
+* sound rimshot
+* wait .6
+[xn2meetclass mid] The teacher's eyes travel along the rows, and stop. Hozumi realizes, too late, that she's looked up.
+nishio 92 happy
+hozumi 248 sweat
+* mark cant
+西尾> 穂積[ほづみ]さん は 、 お時間[じかん]=時間 の ほう は 、 いかが です か 。 | {穂積さん Hozumi}, {いかが how} {です are} (you) for {お時間 time}?
+穂積> えっ 。 まあ 、 夜[よる] は 空[あ]いて います=いる から 、 できない=できる こと は ない です けど 、 でも 、 私[わたし] は ただ の … 。 | {えっ What}? {まあ Well}, {夜 evenings} {空いて+います are free}, so it {ない isn't} that (I) {できない can't}, {でも but} {私 I} (am) {ただ just} a...
+nishio laugh
+西尾> ありがとう ございます ！ | {ありがとう+ございます Thank you very much}!
+* sound applause
+hozumi shock
+穂積> え ？ | {え Huh}?
+* wait .8
+?? 穂積[ほづみ]さん は 、 なぜ 会長[かいちょう] に なって しまった の です か 。 | 「 できない=できる こと は ない 」 が 、 「 できる 」 と 受[う]け取[と]られた=受け取る から です 。 | 自分[じぶん] から 手[て] を 上[あ]げて=上げる 、 やりたい=やる と 言[い]った=言う から です 。 | ほか の 保護者[ほごしゃ] が 、 穂積[ほづみ]さん を 選[えら]んだ=選ぶ から です 。
+= cant | 〜ないことはない is "it isn't that I can't". She was on her way to "but", and nobody let her get there. | How did Hozumi end up as chair?
+^ 「 できない こと は ない 」 は 、 「 できる けれど 、 あまり やりたくない 」 と いう 気持[きも]ち の 言葉[ことば] です 。 でも 、 先生[せんせい] は 、 「 できる 」 の ところ だけ を 聞[き]きました 。
+[xn2meetclass wide] Everybody's clapping with relief. Shibasaki, in the back row, is laughing for the first time in months.
+aisha 60 laugh
+hozumi 160 tired
+shibasaki 276 laugh
+柴崎> はっは 。 はっきり 断[ことわ]らない=断る から 、 そう なる ん だ 。 | {はっは Ha ha}. {そう That} {なる happens} {から because} (you) {断らない don't refuse} {はっきり clearly}.
+穂積> … 先生[せんせい] 。 副会長[ふくかいちょう] は 、 こちら の 方[かた] が 、 とても お暇[ひま]=暇 そう です 。 | ...{先生 Sir}. As for {副会長 vice-chair}, {こちら+方 this person} {そう seems} {とても very} {お暇 free}.
+shibasaki shock
+* sound record-scratch
+* wait .6
+[xn2meetclass mid] Nishio is already standing in front of him with the chalk.
+nishio 92 happy
+shibasaki 248 sweat
+* mark vice
+?> 西尾 | 柴崎[しばさき]さん 、 いかが でしょう 。 お力[ちから]=力 を 貸[か]して=貸す いただけたら 、 ありがたい の です が 。 | {柴崎さん Shibasaki}, {いかが+でしょう what do you say}? (It) would be {ありがたい welcome} if (you) could {お力+貸して+いただけたら lend a hand}. | 柴崎
+- right | おれ は 、 代理[だいり] だ 。 引[ひ]き受[う]ける か どうか は 、 律[りつ] に 聞[き]いて=聞く から に する 。 | {おれ I} {だ am} a {代理 stand-in}. Whether to {引き受ける accept} {どうか or not} comes {から after} {聞いて asking} {律 Ritsu}.
+- near | おれ で よければ … 、 いや 、 よく は ない ん だ が 。 | If {おれ I} {よければ am good enough}... {いや no}, (I) {よく+ない am not good enough}, {が though}. | 「 よければ 」 、 いただきました ！ もう 一声[ひとこえ] ！ | (We) {いただきました got} an "{よければ if good enough}"! {もう+一声 Just a little further}!
+- wrong | まあ 、 考[かんが]えて=考える おきます 。 | {まあ Well}, (I) will {考えて+おきます think about} (it). | 前向[まえむ]き な お返事[へんじ] 、 ありがとう ございます ！ 決[き]まり=決まる です ！ | {ありがとう+ございます Thank you} for the {前向き positive} {お返事 answer}! (It) {です is} {決まり settled}!
+&= good | 律[りつ] の 返事[へんじ] | Ritsu's Answer | All evening, grown-ups have been asking each other. He's the first to remember whose evening it is.
+^ 柴崎[しばさき]さん は 、 「 はい 」 と も 「 いいえ 」 と も 言[い]わず に 、 律[りつ]さん に 聞[き]く こと に しました 。 自分[じぶん] は 代理[だいり] だ から 、 本人[ほんにん] の 気持[きも]ち が 大切[たいせつ] だ と 考[かんが]えた の です 。
+[xn2schoolhall mid] Out in the corridor, Shibasaki has bent down until he's looking Ritsu straight in the eye.
+shibasaki 92 plain pose=crouch
+ritsu 248 sweat hold=book,both
+柴崎> … と いう わけ だ 。 どう する 。 おまえ が 嫌[いや] なら 、 断[ことわ]る 。 | ...{いう+わけ+だ So that's how it is}. {どう+する What now}? {なら If} {おまえ you} {嫌 don't like} (it), (I) will {断る refuse}.
+* wait .8
+律> … 副会長[ふくかいちょう] って 、 運動会[うんどうかい] も 、 来[く]る ？ | ...Does the {副会長 vice-chair} {来る come} to {運動会 sports day}, {も too}?
+柴崎> 来[こ]ない=来る わけ に は 、 いかない=行く だろう な 。 | (I) {だろう probably} {わけ+いかない can't very well} {来ない not come}.
+ritsu happy
+律> じゃあ … 、 嫌[いや] じゃ ない 。 | {じゃあ Then}... (I) {じゃ+ない am not} {嫌 against} (it).
+柴崎> … おまえ も 、 はっきり 言[い]わない=言う なあ 。 | ...{おまえ You} {言わない don't say} (things) {はっきり clearly}, {も either}.
+* sound rimshot
+&= oops | 前向[まえむ]き な お返事[へんじ] | A Positive Answer | 考えておきます was meant as a no. It was too polite to work, and nobody asked the one person who cared.
+^ 「 考[かんが]えて おきます 」 は 、 断[ことわ]る つもり でした 。 でも 、 西尾[にしお]先生[せんせい] は 、 わざと 、 いい 意味[いみ] に 受[う]け取[と]りました 。 はっきり 言[い]う か 、 律[りつ]さん に 聞[き]く べき でした 。
+[xn2schoolhall mid] Out in the corridor, Shibasaki stands with his mouth half open. Ritsu is trying to look very small.
+shibasaki 92 tired
+ritsu 248 sad hold=book,both
+律> … ごめん なさい 。 迷惑[めいわく] だった ？ | ...{ごめん+なさい I'm sorry}. {だった Was} (it) a {迷惑 nuisance}?
+柴崎> おまえ の せい じゃ ない 。 … 犬[いぬ] が いれば=いる よかった=よい ん だ 。 | (It) {じゃ+ない isn't} {おまえ your} {せい fault}. ...{よかった If only} (I) {いれば had} a {犬 dog}.
+* sound rimshot
+&= always
+% 四月九日[しがつここのか] | April Ninth
+[xn2meetclassdone wide time=night cut=fade] The classroom is empty. On the blackboard, in yellow chalk, it now says: "Chair: Hozumi. Vice-chair: Shibasaki." The two of them stand side by side and look at it.
+* clock 20:50
+* noise none
+hozumi 60 tired
+shibasaki 280 tired
+穂積> … 座[すわ]って=座る いる だけ で いい 、 と いう お話[はなし] でした よ ね 。 | ...(We) were {お話 told} that {だけ just} {座って+いる sitting} (there) was {いい enough}, right?
+柴崎> ああ 。 黙[だま]って いれば=いる 九時[くじ] に は 終[お]わる 、 と 。 | {ああ Yeah}. {黙って+いれば Keep quiet}, and (it) will {終わる be over} by {九時 nine}.
+* wait .5
+* sound phone-buzz
+[xn2meetclassdone mid time=night] Shibasaki holds his phone well away from him, and squints at it.
+hozumi 92 plain
+shibasaki 248 puzzled reach,down hold=phone,l
+照子> 柴崎[しばさき]さん ？ 今日[きょう] は 、 悪[わる]かった=悪い わ ねえ 。 一人[ひとり] で 、 退屈[たいくつ] だった でしょう 。 | {柴崎さん Shibasaki}? {悪かった Sorry} about {今日 today}. (It) {でしょう must} have {だった been} {退屈 dull} {一人 alone}. | phone
+柴崎> 一人[ひとり] ？ いや 、 穂積[ほづみ]さん も 一緒[いっしょ] だ 。 あんた が 、 手紙[てがみ] で 頼[たの]んだ=頼む ん だろう 。 | {一人 Alone}? {いや No}, {穂積さん Hozumi} {だ is} {一緒 here}, {も too}. {あんた You} {頼んだ asked} by {手紙 letter}, {だろう right}?
+* wait 1
+照子> … 穂積[ほづみ]さん って 、 どなた ？ | ...{どなた Who} (is) {穂積さん Hozumi}? | phone
+* sound record-scratch
+hozumi shock
+* wait 1
+[xn2meetclassdone close time=night] Hozumi is thinking about that writing. Big, round, careful. The writing of somebody who sits up straight to do it.
+hozumi C shock
+穂積> … じゃあ 、 これ を 書[か]いた=書く の は … 。 | ...{じゃあ Then}, the one who {書いた wrote} {これ this}...
+* sound heartbeat
+* wait 1
+[xn2meetclassdone wide time=night] On their way out, Shibasaki stops at the back wall, where the children's essays hang. He's forgotten that he was in a hurry.
+shibasaki 220 puzzled
+hozumi 110 puzzled
+柴崎> おい 。 ちょっと 、 これ を 見[み]て=見る みろ=見る 。 | {おい Hey}. {見て+みろ Take a look} at {これ this} {ちょっと for a second}.
+* sound paper
+[tabletop close] An essay. "There are two people at home. One is strict about stains. One is strict about time. They haven't met yet." In red, the date: April ninth.
++ xn2essay 170 106 150
+* mark essay
+* wait 1.5
+穂積> 「 二人[ふたり] は 、 まだ 会[あ]って=会う いない=いる 」 … 。 日付[ひづけ] は … 、 一[いっ]か月[げつ] も 前[まえ] ？ | "The {二人 two} {会って+いない haven't met} {まだ yet}"... The {日付 date} (is)... {一か月+も a whole month} {前 ago}? | off
+* sound heartbeat
+* wait 1.5
+&= next | だれ の 字[じ] ？ | Whose Handwriting?
+[xn2schoolhall mid] Nishio comes down the corridor behind a tower of papers. Only his eyes are showing, and they're smiling.
+nishio 92 happy hold=papers,both
+hozumi 248 shock
+* wait .6
+西尾> 会長[かいちょう] ！ こちら 、 来週[らいしゅう] まで の 資料[しりょう] です ！ | {会長 Chair}! {こちら These} {です are} the {資料 documents} for {来週 next week}!
+穂積> … 会長[かいちょう] って 、 だれ … あ 、 私[わたし] か 。 | ...{だれ Who} (is the) {会長 chair}... {あ oh}, {私 me}.
+? 律[りつ]さん が 「 慣[な]れてる=慣れる から 」 と 言[い]った=言う とき 、 本当[ほんとう] は どう 思[おも]って=思う いました=いる か 。 | 二人[ふたり] とも 、 帰[かえ]らないで ほしい と 思[おも]って=思う いました=いる 。 | 早[はや]く 、 一人[ひとり] で 本[ほん] を 読[よ]みたい=読む と 思[おも]って=思う いました=いる 。 | 二人[ふたり] が 来[き]て=来る 、 迷惑[めいわく] だ と 思[おも]って=思う いました=いる 。
+= usedto | "You came. Both of you." Somebody who's used to being left makes it easy for people to leave. | What was Ritsu really thinking when they said they were used to it?
+^ 律[りつ]さん は 、 「 帰[かえ]って も いい 」 と 言[い]いました が 、 目[め] を 合[あ]わせません でした 。 断[ことわ]られる の が 怖[こわ]くて 、 先[さき] に そう 言[い]った の でしょう 。
+? 穂積[ほづみ]さん の 委任状[いにんじょう] を 書[か]いた=書く の は 、 だれ だ と 考[かんが]えられます=考える か 。 | 律[りつ]さん だ と 考[かんが]えられます=考える 。 | 照子[てるこ]さん だ と 考[かんが]えられます=考える 。 | 西尾[にしお]先生[せんせい] だ と 考[かんが]えられます=考える 。
+= letters | The writing was different, Teruko has never heard of Hozumi, and somebody knew exactly which bus she drives. | Who probably wrote Hozumi's letter?
+^ 照子[てるこ]さん は 、 穂積[ほづみ]さん を 知[し]りません でした 。 大[おお]きくて 丁寧[ていねい] な 字[じ] と 、 毎朝[まいあさ] バス に 乗[の]って いる こと から 、 律[りつ]さん だ と 考[かんが]えられます 。
+? 作文[さくぶん] の 日付[ひづけ] から 、 何[なに] が わかります か 。 | 律[りつ]さん は 、 今日[きょう] より 前[まえ] に 、 二人[ふたり] を 選[えら]んで=選ぶ いました=いる 。 | 律[りつ]さん は 、 今日[きょう] の 保護者会[ほごしゃかい] の 後[あと]で 、 作文[さくぶん] を 書[か]きました=書く 。 | 律[りつ]さん の 家[いえ] に は 、 前[まえ] から お父[とう]さん と お母[かあ]さん が います=いる 。
+= essay | Strict about stains, strict about time. Ritsu had written the parts before anybody came to play them. | What does the date on the essay tell you?
+^ 作文[さくぶん] に は 、 「 染[し]み に 厳[きび]しい 」 人[ひと] と 「 時間[じかん] に 厳[きび]しい 」 人[ひと] が 出[で]て きます 。 二人[ふたり] が 会[あ]う 一[いっ]か月[げつ] 前[まえ] に 、 もう 書[か]かれて いました 。
+~ 〜ないことはない is "it isn't that I can't", and it isn't a yes. 〜のは山々だが is "I'd love to, but", and it's a no. 〜わけにはいかない: I can't very well not.
+^ 「 やりたい の は 山々[やまやま] だ が 」 の 後[あと] に は 、 たいてい 、 できない 理由[りゆう] が 続[つづ]きます 。 最後[さいご] まで 言[い]わなくて も 、 断[ことわ]って いる こと が 伝[つた]わります 。
