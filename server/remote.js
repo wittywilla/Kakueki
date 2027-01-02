@@ -61,10 +61,11 @@ export function createRemote({ db, sql, Fail, dataDir, program, extra = [], conf
   const shut = async () => !(r.asked && p) || !!(await p.ask('shut', {}, 10000)).closed;
   async function remove(id, person) { const d = sql('SELECT * FROM remote_devices WHERE id=?').get(String(id)); if (!d || (person && d.person !== person)) return false; sql('DELETE FROM remote_devices WHERE id=?').run(d.id); await p?.ask('remove', { id: d.id }); return true; }
 
+  // The owner hears that it works, and which devices can connect. When somebody else's phone was used, or that it was away from home, is never told, not even to the owner.
   async function view() {
-    const a = await p?.ask('devices', {}, 1500); if (a?.devices) seen = a.devices; const net = whereabouts(), all = rows().map(d => ({ id: d.id, name: d.name, person: d.who, added: d.ts, seen: (seen[d.id]?.seen || 0) * 1000, away: (seen[d.id]?.away || 0) * 1000 })), last = all.filter(d => d.away).sort((a, b) => b.away - a.away)[0];
-    if (r.moved && all.every(d => d.seen > r.moved)) keep({ moved: 0 }); // they have all heard the new one
-    return { on: r.on, invited: r.invited, port: r.port, computer: hostname().split('.')[0], address: net.docker ? null : await mainAddress(net.home), out: r.out, canOpen: !net.docker, opening, moved: !!isIP(r.out || '') && (!!r.moved || (opening === 'open' && r.out !== ip)), busy, ready: all.length, last: last ? { name: last.name, ts: last.away } : null, devices: all };
+    const a = await p?.ask('devices', {}, 1500); if (a?.devices) seen = a.devices; const net = whereabouts(), all = rows(), heard = (d, what) => (seen[d.id]?.[what] || 0) * 1000, owner = sql('SELECT min(id) id FROM users').get().id, last = all.filter(d => d.person === owner && heard(d, 'away')).sort((a, b) => heard(b, 'away') - heard(a, 'away'))[0];
+    if (r.moved && all.every(d => heard(d, 'seen') > r.moved)) keep({ moved: 0 }); // they have all heard the new one
+    return { on: r.on, invited: r.invited, port: r.port, computer: hostname().split('.')[0], address: net.docker ? null : await mainAddress(net.home), out: r.out, canOpen: !net.docker, opening, moved: !!isIP(r.out || '') && (!!r.moved || (opening === 'open' && r.out !== ip)), busy, ready: all.length, used: all.some(d => heard(d, 'away')), last: last ? { name: last.name, ts: heard(last, 'away') } : null, devices: all.map(d => ({ id: d.id, name: d.name, person: d.who, added: d.ts })) };
   }
   // What the owner can do. Anything that lets more in has to be done at home.
   async function change(body, req) {
