@@ -67,7 +67,7 @@ function table(title, home = '#/manners') {
 function ruleCard(id, { ja, J, easy }) {
   const x = RULES[id], k = KINDS[x.kind];
   return h('aside.mnrule', { 'data-kind': x.kind, 'aria-label': ja ? plain(k.ja) : k.en }, h('p.mnkind', h('i', { 'aria-hidden': 'true' }, k.mark), h('b', ja ? J(k.ja, { tap: false }) : k.en), h('span', ja ? J(k.aboutJa, { tap: false }) : k.about)), h('p', ja ? J(easy ? x.ja : x.full || x.ja) : E(x.en)),
-    h('p.mnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, x.src[0])), ' ', h('span', ja ? h('span', { lang: 'ja' }, `確認 ${x.on}`) : `Checked ${x.on}`)));
+    h('p.mnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, x.src[0])), ' ', h('span', ja ? h('span', { lang: 'ja' }, jp('確認[かくにん]'), ` ${x.on}`) : `Checked ${x.on}`)));
 }
 const easyAt = lv => ['NEW', 'N5', 'N4'].includes(lv);
 

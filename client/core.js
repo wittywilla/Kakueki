@@ -244,9 +244,25 @@ export function jp(text, { tap, more } = {}) {
   }
   return wrap;
 }
+// A spoken phrase has no spaces, so this finds where a line may break: 救急車を / 呼んで / ください. The longest part sets the size, so that it always fits.
+export function phraseParts(w) {
+  const cut = w.replace(/([ぁ-んを、。？！・])(?=[おご]?[一-龠々０-９\dA-Za-zァ-ヶ（])/g, (m, c) => (/[おごっ]/.test(c) ? c : c + '|'))
+    .replace(/([はがをにでともの、])(?=いま|あり|ど[このれう]|いく|いつ|いり|いけ|なら|なく|なけ|こ[のれこ]|そ[のれ]|もら|でき|つな|つけ|つら|ひど|よろ|よく|か[かき]|すぐ|だめ|だれ|ござ|はい|はぐ|ほか|やさ|ゆっ|ちょ|も[うっ]|ずっ|じめ|みんな)/g, '$1|').replace(/([をに])(?=なり|する|しま|した|して)/g, '$1|')
+    .replace(/(.)(?=ください|もらえ|いただ|しまい|まいり|いいです|ありが|ありま|ございま|よろしい|しれませ|おきます|おります|かかりま)/g, '$1|').replace(/([一-龠ァ-ヶー]{2})(?=したい)/g, '$1|').replace(/([てで])(?=いますか?$)/g, '$1|').split('|').filter(Boolean);
+  const out = []; for (const p of cut) { const was = out[out.length - 1]; if (was && (/^もう$|まも$|なる$|落とし$|後ろ$|[買使]い$|[一二三]か$/.test(was) || /^[用箱]/.test(p) || (/[一-龠][きりみちしけえべれせぎびげ]$/.test(was) && /^[一-龠]/.test(p) && !/少し$/.test(was)) || p.length < 2)) out[out.length - 1] += p; else out.push(p); }
+  return out;
+}
+// The same places in its reading.
+function kanaParts(parts, kana) {
+  if (!/、/.test(kana) && parts.some(p => /[一-龠]、/.test(p))) return [kana]; // no way to tell where it splits
+  const any = c => /[ぁ-んー]/.test(c) ? c : /[ァ-ヶ]/.test(c) ? `[${c}${String.fromCharCode(c.charCodeAt(0) - 96)}]` : /[、。？！・（）]/.test(c) ? c + '?' : '';
+  const m = new RegExp('^' + parts.map(p => '(' + p.replace(/[^ぁ-んァ-ヶー、。？！・（）]+/g, '\0').split('').map(c => c === '\0' ? '.+?' : any(c)).join('') + ')').join('') + '$').exec(kana);
+  return m ? m.slice(1) : [kana];
+}
+export const inPhrases = (text, parts = phraseParts(text)) => h('span', { style: `font-size:min(1em,calc((100vw - 76px)/${Math.max(...parts.map(p => p.length))}))` }, parts.map(p => [h('wbr'), h('span.nobr', p)]));
 export const wordFace = (item, { reading = true } = {}) => {
-  const w = item.word || item.phrase; const kids = [h('span.jp', { lang: 'ja' }, w)];
-  if (reading && hasKanji(w)) kids.push(h('span.reading', { lang: 'ja' }, item.kana));
+  const w = item.word || item.phrase, parts = item.phrase && phraseParts(w), kids = [h('span.jp', { lang: 'ja' }, parts ? inPhrases(w, parts) : w)];
+  if (reading && hasKanji(w)) kids.push(h('span.reading', { lang: 'ja' }, parts ? inPhrases(item.kana, kanaParts(parts, item.kana)) : item.kana));
   if (reading && setting('romaji')) kids.push(h('span.romaji', toRomaji(item.kana)));
   return kids;
 };

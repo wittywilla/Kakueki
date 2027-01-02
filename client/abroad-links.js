@@ -5,10 +5,10 @@ import { plain } from './text.js';
 import { HELP_QUESTS } from './abroad-help.js';
 // file: the page's own file. A link only shows once that file is part of the app.
 export const LINKS = {
-  movein: [['room', '#/room', 'Look round a Japanese home']], home: [['room', '#/room', 'Look round a Japanese home']], leaving: [['room', '#/room', 'Look round a Japanese home']],
+  movein: [['room', '#/room', 'Look around a Japanese home']], home: [['room', '#/room', 'Look around a Japanese home']], leaving: [['room', '#/room', 'Look around a Japanese home']],
   manners: [['manners', '#/manners', 'Photo rules and manners, with their sources']], sights: [['manners', '#/manners', 'Photo rules and manners, with their sources']], inn: [['manners', '#/manners', 'Photo rules and manners, with their sources']],
   arrival: [['ride-trips', '#/play/a-arrive', 'From the airport into town, and what to do when a bag is lost or damaged']], disaster: [['life-home', '#/play/l-drill', 'Join a neighborhood disaster drill']], weather: [['geo', '#/places/all', 'Places in Japan, region by region']],
-  food: [['food', '#/food', 'More on allergies and diets'], ['food', '#/food/card', 'Make a card that says what you can\'t eat']], emergency: [['food', '#/food/guide/help', 'Signs of a severe allergic reaction']], neighbours: [['daily-trash', '#/play/d-gomi', 'Sorting rubbish in twelve real towns']],
+  food: [['food', '#/food', 'More on allergies and diets'], ['food', '#/food/card', 'Make a card that says what you can\'t eat']], emergency: [['food', '#/food/guide/help', 'Signs of a severe allergic reaction']], neighbours: [['daily-trash', '#/play/d-gomi', 'Sorting trash in twelve real towns']],
 };
 let files; const inApp = () => (files ??= fetch('/sw.js').then(r => (r.ok ? r.text() : '')).catch(() => { files = null; return ''; }));
 export const moreLinks = id => { const box = h('ul.vsee.vmore', { hidden: true }); if (LINKS[id]) inApp().then(text => { const have = LINKS[id].filter(([f]) => text.includes(`'/${f}.js'`)); have.forEach(([, href, name]) => box.append(h('li', h('a', { href }, name)))); box.hidden = !have.length; }); return box; };
