@@ -248,6 +248,8 @@ export function peopleKit({ p, o, b, inked, lw, color, part, rest }) {
     chef: () => p('M-20-16V-27Q-31-30-28-40Q-22-48-13-43Q0-53 13-43Q22-48 28-40Q31-30 20-27V-16q-20-5-40 0z', W) + L('M-20-25q20-5 40 0M-8-32v-7M8-32v-7', .6),
     beanie: () => fill('M-26-10C-28-30-14-36 0-36S28-30 26-10z', color() ? '#D5503F' : DOTS, 1) + p('M-28-15q28-8 56 0v8q-28-8-56 0z', color() ? '#F2C7A0' : W, lw() * .8) + o(0, -38, 6, 5.500, color() ? '#FFF3DC' : W, lw() * .8),
     cap: () => fill('M-26-9C-28-28-14-33 0-33S28-28 26-9Q0-17-26-9z', color() ? '#5B86C4' : DENSE, 1) + p('M-10-13Q16-20 42-8Q42-4 36-4Q12-12-10-9z', color() ? '#3F5484' : K, lw() * .7) + o(0, -33, 2.400, 1.800, color() ? '#3F5484' : K, 0),
+    // Aoki's orange cap, in a child's size.
+    kidcap: () => fill('M-26-9C-28-28-14-33 0-33S28-28 26-9Q0-17-26-9z', color() ? '#F2674A' : W, 1) + L('M0-33V-13M-14-30q-4 9-3 18M14-30q4 9 3 18', .6) + p('M-10-13Q16-20 42-8Q42-4 36-4Q12-12-10-9z', color() ? '#3B2A2A' : K, lw() * .7) + o(0, -33, 2.400, 1.800, color() ? '#3B2A2A' : K, 0),
     hardhat: () => fill('M-27-10C-28-30-14-36 0-36S28-30 27-10z', color() ? '#F7CF4C' : W, 1) + p('M-32-10q32-9 64 0v4q-32-8-64 0z', color() ? '#F7CF4C' : W, lw() * .8) + L('M-6-35v20M6-35v20', .7),
     headband: () => p('M-26.500-14q26.500-8 53 0v7q-26.500-8-53 0z', color() ? '#FFFDF6' : W, lw() * .8) + p('M24-13l12-5l-3 7l6 4l-14 1z', W, lw() * .7) + o(0, -14, 2.400, 2.400, color() ? '#E0483E' : K, 0),
   };
@@ -257,6 +259,6 @@ export function peopleKit({ p, o, b, inked, lw, color, part, rest }) {
     lens, beard, overMouth, marks, aid, animalHead, tail, chair, stick, WEAR, HAT,
   };
 }
-export const NEW_WEAR = w('pajamas sweats school gakuran sailor gym suit station hivis scrubs gown chef happi kimono summer knit parka raincoat trench swim'), NEW_HATS = w('chef beanie cap hardhat headband swim');
+export const NEW_WEAR = w('pajamas sweats school gakuran sailor gym suit station hivis scrubs gown chef happi kimono summer knit parka raincoat trench swim'), NEW_HATS = w('chef beanie cap kidcap hardhat headband swim');
 // New clothes that go over somebody's own trousers or skirt, so those keep their own paint.
 export const OVER_OWN = { knit: ['leg', 'fall'], parka: ['leg'], raincoat: ['leg'], trench: ['leg'] };

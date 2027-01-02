@@ -78,8 +78,12 @@
 @ word 残[のこ]したい | want to leave, want to keep
 @ word 帰[かえ]りたい | want to go home
 @ word 忘[わす]れられた | forgotten
+@ word しかねます | am not in a position to (polite)
+@ word しかねません | might well do (something bad)
+@ word 今年度[こんねんど] | this business year, April to March
+@ word お見[み]せ | showing (polite)
 [lostoffice wide time=evening] A small office full of shelves and lost umbrellas. Penda, a penguin in a tie, stands dead still in front of the wall clock, with a briefcase in one flipper.
-* clock 17:28
+* clock 17:29
 * noise office
 penda 214 plain hold=n2case,l
 + clockfive 292 38 62 back
@@ -89,12 +93,12 @@ penda 214 plain hold=n2case,l
 * wait 1
 ken 92 puzzled from=left by=walk
 * wait .8
-青木> あの 、 係長[かかりちょう] 。 先[さき]ほど から 、 何[なに] を なさって=なさる いる ん です か 。 | {あの Um}, {係長 Chief}. {何 What} exactly have you been doing?
+青木> あの 、 係長[かかりちょう] 。 先[さき]ほど から 、 何[なに] を なさって=なさる いる ん です か 。 | {あの Um}, {係長 Chief}. {何 What} have (you) {なさって+いる+ん+です+か been doing} {先ほど+から all this time}?
 * camera in to=penda zoom=1.9 in=0
 penda angry
 ペン田> 静[しず]か に 。 | {静か+に Quiet}.
 * sound clock-tick
-ペン田> 今日[きょう] こそ 、 定時[ていじ] で 帰[かえ]る 。 | {今日+こそ Today's the day} I {帰る leave} {定時+で on time}.
+ペン田> 今日[きょう] こそ 、 定時[ていじ] で 帰[かえ]る 。 | {今日+こそ Today, for once}, (I) {帰る go home} {定時+で on time}.
 [tone close time=evening] The clock. Just a minute to go.
 * clock 17:29
 + clockfive 170 100 210
@@ -122,49 +126,49 @@ penda plain
 * wait 1.4
 * camera in to=penda zoom=1.9 in=1
 penda tired hold=none
-ペン田> … 座[すわ]ろう=座る か 。 | ...Let's {座ろう sit down}.
+ペン田> … 座[すわ]ろう=座る か 。 | ...Shall (we) {座ろう sit down}?
 * titles
-% 忘[わす]れられた もの | Things People Forgot
+% 忘[わす]れられた もの | {忘れられた Forgotten} {もの Things}
 [lostoffice wide cut=wipe] Earlier that day. Penda leads Aoki along shelves that reach the ceiling. Everything has a label tied to it.
 * clock 9:00
 * noise office
 penda 254 proud
 ken 130 puzzled
-ペン田> 遺失物係[いしつぶつがかり] へ ようこそ 。 傘[かさ] が 三百十二本[さんびゃくじゅうにほん] 。 左[ひだり] の 靴[くつ] だけ が 、 九[ここの]つ 。 | {ようこそ Welcome} to {遺失物係 Lost Property}. We have {三百十二本 312} {傘 umbrellas}. And {九つ nine} {靴 shoes}, all of them {左 left} ones.
-青木> … 左[ひだり] だけ 、 です か 。 | ...{だけ Only} {左 left} ones?
+ペン田> 遺失物係[いしつぶつがかり] へ ようこそ 。 傘[かさ] が 三百十二本[さんびゃくじゅうにほん] 。 左[ひだり] の 靴[くつ] だけ が 、 九[ここの]つ 。 | {ようこそ Welcome} {へ to} {遺失物係 Lost Property}. {傘 Umbrellas}: {三百十二本 312}. {左+の Left} {靴 shoes} {だけ only}: {九つ nine}.
+青木> … 左[ひだり] だけ 、 です か 。 | ...{だけ Only} {左 left} (ones)?
 penda plain
-ペン田> 考[かんが]える な 。 眠[ねむ]れなく なる 。 | {考える+な Don't think} about it. You'll {眠れなく+なる never sleep}.
+ペン田> 考[かんが]える な 。 眠[ねむ]れなく なる 。 | {考える+な Don't think} (about it). (You) {眠れなく+なる won't be able to sleep}.
 * camera in to=ken zoom=2.1 in=0
 ken happy hold=trophy,r
 * wait .8
 青木> 「 大食[おおぐ]い 大会[たいかい] 、 準優勝[じゅんゆうしょう] 」 。 | "{大食い Eating} {大会 contest}, {準優勝 second place}."
 * camera in to=penda zoom=1.9 in=0
 penda plain
-ペン田> それ は 、 わざと 置[お]いて=置く いった=いく ん だ 。 | {それ That one} was {置いて+いった left behind} {わざと on purpose}.
+ペン田> それ は 、 わざと 置[お]いて=置く いった=いく ん だ 。 | {それ That} (one), (they) {置いて+いった left behind} {わざと on purpose}.
 * wait 1
 ken plain
 * camera home in=0
-青木> ラベル 、 全部[ぜんぶ] 係長[かかりちょう] の 字[じ] です ね 。 「 雨[あめ] の 日[ひ] 。 急[いそ]いで=急ぐ いた=いる らしい 。 」 … 想像[そうぞう] 、 です か 。 | You wrote {全部 all} the {ラベル labels}, {係長 Chief}. "A {雨 rainy} {日 day}. They {らしい seem} to have been {急いで+いた in a hurry}." ...Did you {想像 imagine} that?
+青木> ラベル 、 全部[ぜんぶ] 係長[かかりちょう] の 字[じ] です ね 。 「 雨[あめ] の 日[ひ] 。 急[いそ]いで=急ぐ いた=いる らしい 。 」 … 想像[そうぞう] 、 です か 。 | {ラベル The labels} {です are} {全部 all} (in) {係長+の your} {字 handwriting}, {ね aren't they}, (Chief)? "{雨 Rainy} {日 day}. (They) {急いで+いた were in a hurry}, {らしい it seems}." ...{です#2 Is} (that) {想像 imagination}?
 penda tired
 * wait 1
-ペン田> 物[もの] は 、 黙[だま]って=黙る いる から な 。 だれ か が 覚[おぼ]えて=覚える おいて=おく やらない と 。 | {物 Things} can't speak. {だれ+か Somebody} has to {覚えて+おいて remember} for them.
+ペン田> 物[もの] は 、 黙[だま]って=黙る いる から な 。 だれ か が 覚[おぼ]えて=覚える おいて=おく やらない と 。 | {物 Things} {黙って+いる stay silent}. {だれ+か Somebody} has to {覚えて+おいて+やらない+と remember} (for them).
 * wait .8
 * sound robot-beep
 ponkotsu 50 happy from=left by=slide
-ポンコツ3号> ピッ 。 本日[ほんじつ] の 予測[よそく] 。 係長[かかりちょう] が 定時[ていじ] で 帰[かえ]る 確率[かくりつ] 、 零[れい] パーセント 。 | {ピッ Beep}. {本日+の Today's} {予測 forecast}. {確率 Chance} of {係長 the Chief} {帰る leaving} {定時+で on time}: {零+パーセント zero percent}.
+ポンコツ3号> ピッ 。 本日[ほんじつ] の 予測[よそく] 。 係長[かかりちょう] が 定時[ていじ] で 帰[かえ]る 確率[かくりつ] 、 零[れい] パーセント 。 | {ピッ Beep}. {本日+の Today's} {予測 forecast}. {確率 Chance} of {係長 the Chief} {帰る going home} {定時+で on time}: {零+パーセント zero percent}.
 penda angry
-ペン田> 今日[きょう] こそ 、 だ 。 | {今日+こそ Today's the day}.
-ポンコツ3号> ピッ 。 その 発言[はつげん] 、 今年[ことし] 、 百八十七回目[ひゃくはちじゅうななかいめ] です 。 | {ピッ Beep}. You have said that {百八十七回目 187 times} {今年 this year}.
+ペン田> 今日[きょう] こそ 、 だ 。 | {今日+こそ Today, for once}.
+ポンコツ3号> ピッ 。 その 発言[はつげん] 、 今年度[こんねんど] 、 百八十七回目[ひゃくはちじゅうななかいめ] です 。 | {ピッ Beep}. {その That} {発言 remark} {です is} {百八十七回目 number 187} {今年度 this business year}.
 * react ken laugh
-% 十七時[じゅうしちじ] 二十九分[にじゅうきゅうふん] の 落[お]とし物[もの] | Handed In at 17:29
-[lostoffice mid time=evening] Aoki picks up a plain white envelope, reads the three characters on the front, and goes pale.
+% 十七時[じゅうしちじ] 二十九分[にじゅうきゅうふん] の 落[お]とし物[もの] | {落とし物 A Lost Item} at {十七時+二十九分 17:29}
+[lostoffice mid time=evening] Aoki picks up a plain white envelope with a small note clipped to it, reads the three characters on the front, and goes pale.
 * clock 17:31
 * noise office
 + mailslot 292 84 120 back
 * sound paper
 penda 236 plain
 ken 92 puzzled hold=resignation,r
-青木> 車内[しゃない] の 網棚[あみだな] に 置[お]いて=置く あった=ある そう です 。 表[おもて] に 、 何[なに] か 書[か]いて=書く … | It was on {網棚 the luggage rack}, {そう apparently}. There's {何+か something} {書いて written} on the...
+青木> 車内[しゃない] の 網棚[あみだな] に 置[お]いて=置く あった=ある そう です 。 表[おもて] に 、 何[なに] か 書[か]いて=書く … | {そう+です They say} (it) {置いて+あった was left} {網棚+に on the luggage rack} {車内+の in the train}. {表+に On the front}, {何+か something} is {書いて written}...
 * wait .8
 ken shock
 青木> 退職届[たいしょくとどけ] 。 | "{退職届 Letter of resignation}."
@@ -179,80 +183,80 @@ ken 142 shock hold=resignation,r
 ken sweat hold=none
 + resignation 212 142 30 turn=90
 ponkotsu 50 happy
-ポンコツ3号> ピッ 。 処理[しょり] 時間[じかん] は 三分[さんぷん] と 予測[よそく] します=する 。 中身[なかみ] を 確認[かくにん] し=する 、 記録[きろく] して=する ください 。 | {ピッ Beep}. {予測+します Estimated} {処理+時間 processing time}: {三分 three minutes}. {ください Please} {確認+し check} {中身 the contents} and {記録+して log} them.
-青木> 規則[きそく] で は 、 開[あ]ける こと に なって=なる います=いる よ ね 。 | By {規則 the rules}, we have to {開ける open} it, don't we?
+ポンコツ3号> ピッ 。 処理[しょり] 時間[じかん] は 三分[さんぷん] と 予測[よそく] します=する 。 中身[なかみ] を 確認[かくにん] し=する 、 記録[きろく] して=する ください 。 | {ピッ Beep}. (I) {予測+します estimate} {処理 a processing} {時間 time} of {三分 three minutes}. {ください Please} {確認+し check} {中身 the contents} and {記録+して record} (them).
+青木> 規則[きそく] で は 、 開[あ]ける こと に なって=なる います=いる よ ね 。 | {規則+で+は By the rules}, (we) {こと+に+なって+います are supposed to} {開ける open} (it), {よ+ね right}?
 * camera in to=penda zoom=1.9 in=0
 penda plain
 * wait 1.4
-ペン田> 青木[あおき] くん 。 これ が 何[なん] だ か 、 わかる かね 。 | {青木 Aoki}. Do you {わかる know} {何 what} {これ this} is?
-青木> 退職届[たいしょくとどけ] … です よ ね 。 | {退職届 A letter of resignation}... isn't it?
-ペン田> 違[ちが]う 。 出[だ]す 前[まえ] なら 、 ただ の 紙[かみ] だ 。 | {違う No}. {前 Until} it's {出す handed in}, it's {ただ only} {紙 paper}.
+ペン田> 青木[あおき] くん 。 これ が 何[なん] だ か 、 わかる かね 。 | {青木 Aoki}. Do (you) {わかる know} {何 what} {これ this} {だ is}?
+青木> 退職届[たいしょくとどけ] … です よ ね 。 | {退職届 A letter of resignation}... {です+よ+ね isn't it}?
+ペン田> 違[ちが]う 。 出[だ]す 前[まえ] なら 、 ただ の 紙[かみ] だ 。 | {違う No}. {前 Before} (it's) {出す handed in}, (it) {だ is} {ただ+の just} {紙 paper}.
 * wait 1
 * mark paper
-ペン田> 出[だ]して=出す しまえば=しまう 、 だれ か の 人生[じんせい] に なる 。 | Once it is, it's {だれ+か+の somebody's} {人生 life}.
+ペン田> 出[だ]して=出す しまえば=しまう 、 だれ か の 人生[じんせい] に なる 。 | {出して+しまえば Once} (it's) {出して+しまえば handed in}, (it) {なる becomes} {だれ+か+の somebody's} {人生 life}.
 * wait 1.2
 * camera home in=0
 ken plain
-ペン田> だれ に も 知[し]られない うち に 、 本人[ほんにん] に 返[かえ]す 。 迷[まよ]う 時間[じかん] くらい 、 取[と]って=取る おいて=おく やろう=やる 。 | We {返す return} it {知られない+うち+に before} {だれ anyone} finds out. We can at least save them some time to think.
+ペン田> だれ に も 知[し]られない うち に 、 本人[ほんにん] に 返[かえ]す 。 迷[まよ]う 時間[じかん] くらい 、 取[と]って=取る おいて=おく やろう=やる 。 | (We) {返す return} (it) {本人+に to its owner} {うち+に before} {だれ+に+も anyone} {知られない finds out}. Let's {取って+おいて+やろう leave} (them) {くらい at least} {時間 time} {迷う to hesitate}.
 [lostoffice mid time=evening] Aoki, full of new respect, turns to the tray. There's nothing in it.
 ken 104 happy
 + desk 236 172 110
 + tray 236 160 130
-青木> 係長[かかりちょう] … 。 お見[み]それ しました=する 。 では 、 さっそく 封筒[ふうとう] を … | {係長 Chief}... I had you wrong. Right, {では then}, I'll take {封筒 the envelope} and...
+青木> 係長[かかりちょう] … 。 お見[み]それ しました=する 。 では 、 さっそく 封筒[ふうとう] を … | {係長 Chief}... (I) {お見それ+しました misjudged} (you). {では Then} {さっそく right away}, {封筒 the envelope}...
 ken puzzled
 * wait 1
-青木> … 封筒[ふうとう] は ？ | ...Where's {封筒 the envelope}?
+青木> … 封筒[ふうとう] は ？ | ...{封筒 The envelope}?
 [lostoffice wide time=evening] Ponkotsu points proudly at the "outgoing mail" tray.
 ponkotsu 84 proud down,point
 + desk 178 158 44
 + tray 178 152 84
 penda 282 shock
-ポンコツ3号> ピッ 。 人事部[じんじぶ] 宛[あ]て の 書類[しょるい] と 判断[はんだん] し=する 、 社内便[しゃないびん] に 回[まわ]しました=回す 。 | {ピッ Beep}. I {判断+し judged} it to be {書類 a document} {宛て for} {人事部 Personnel}, and {回しました sent} it by {社内便 internal mail}.
+ポンコツ3号> ピッ 。 人事部[じんじぶ] 宛[あ]て の 書類[しょるい] と 判断[はんだん] し=する 、 社内便[しゃないびん] に 回[まわ]しました=回す 。 | {ピッ Beep}. (I) {判断+し judged} (it) {書類 a document} {宛て+の for} {人事部 Personnel}, and {回しました sent} (it) by {社内便 internal mail}.
 * sound crash
 * camera shake
-% 急行便[きゅうこうびん] | Express Delivery
+% 急行便[きゅうこうびん] | {急行便 Express Delivery}
 [corridor wide time=evening cut=wipe] The corridor outside. Maimai the snail is moving, very slowly, with a mailbag hanging from their shell.
 * clock 17:40
 maimai 236 proud
 + envelopebag 290 128 74
 penda 48 sweat from=left by=run
 ken 118 sweat from=left by=run
-ペン田> 待[ま]て ー ！ | Stoooop!
+ペン田> 待[ま]て ー ！ | {待て Stop}!
 * wait 1
 * camera in to=maimai zoom=1.7 in=0
 maimai proud
 * wait 1.2
 * sound train-toy
-マイマイ> 急行便[きゅうこうびん] は 、 止[と]まりません=止まる 。 | {急行便 The express} {止まりません doesn't stop}.
+マイマイ> 急行便[きゅうこうびん] は 、 止[と]まりません=止まる 。 | {急行便 Express delivery} {止まりません does not stop}.
 * camera home in=0
 ken plain
-青木> … どの くらい 進[すす]んだ=進む ん です か 。 | ...{どの+くらい How far} has it got?
-ペン田> 十分[じゅっぷん] で 、 三十[さんじゅっ] センチ だ 。 | {三十 Thirty} {センチ centimeters} in {十分 ten minutes}.
-青木> 人事部[じんじぶ] まで は ？ | And {人事部 Personnel} is?
-ペン田> あと 十[じゅう] メートル 。 | {あと Another} {十 ten} {メートル meters}.
+青木> … どの くらい 進[すす]んだ=進む ん です か 。 | ...{どの+くらい How far} has (it) {進んだ gone}?
+ペン田> 十分[じゅっぷん] で 、 三十[さんじゅっ] センチ だ 。 | {三十+センチ Thirty centimeters} {十分+で in ten minutes}.
+青木> 人事部[じんじぶ] まで は ？ | (And) {まで to} {人事部 Personnel}?
+ペン田> あと 十[じゅう] メートル 。 | {あと Another} {十+メートル ten meters}.
 * wait 1.4
-青木> では 、 急[いそ]がなくて も … | {では Then} there's {急がなくて no need} to hurr...
+青木> では 、 急[いそ]がなくて も … | {では Then} there's {急がなくて+も no need to hurry}...
 * camera in to=maimai zoom=1.7 in=0
 maimai angry
-マイマイ> 聞[き]こえて=聞こえる います=いる よ 。 | I {聞こえて+います can hear} you.
+マイマイ> 聞[き]こえて=聞こえる います=いる よ 。 | (I) can {聞こえて+います hear} (you).
 [corridor mid time=evening] Penda straightens their tie and bows to the snail.
 maimai 236 smug
 + envelopebag 296 150 92 id=mail
 * sound cloth
 penda 92 sweat
-ペン田> 一度[いちど] 預[あず]けた=預ける 便[びん] は 、 理由[りゆう] が ない と 返[かえ]して=返す もらえない=もらう 。 青木[あおき] くん 、 頼[たの]む 。 丁寧[ていねい] に な 。 | They {返して+もらえない won't return} anything {ない+と without} {理由 a reason}. {青木 Aoki}, it's up to you. Be {丁寧 polite}.
+ペン田> 一度[いちど] 預[あず]けた=預ける 物[もの] は 、 理由[りゆう] が ない と 返[かえ]して=返す もらえない=もらう 。 青木[あおき] くん 、 頼[たの]む 。 丁寧[ていねい] に な 。 | {物 A thing} {一度 once} {預けた handed over} {返して+もらえない won't be returned} {ない+と without} {理由 a reason}. {青木 Aoki}, {頼む please}. {丁寧+に+な Politely}.
 ken 92 sweat from=left by=walk
 penda offL
 * mark mail
-?> マイマイ | お引[ひ]き取[と]り の 理由[りゆう] を 、 お聞[き]かせ=聞かせる 願[ねが]えます=願う か 。 | {お聞かせ+願えます May I ask} your {理由 reason} for {お引き取り withdrawing} the item? | 青木
-- right | 手違[てちが]い で 紛[まぎ]れ込[こ]んだ=紛れ込む もの です ので 、 お返[かえ]し いただけます=いただく でしょうか 。 | It {紛れ込んだ got in there} {で by} {手違い mistake}. Could we have it {お返し back}, please?
-- near | 手違[てちが]い で 差[さ]し上[あ]げた=差し上げる もの です ので 、 お返[かえ]し いただけます=いただく でしょうか 。 | We {差し上げた presented} it to you {で by} {手違い mistake}. Could we have it {お返し back}, please? | 差[さ]し上[あ]げた=差し上げる ？ では 、 ありがたく 頂戴[ちょうだい] します=する 。 | {差し上げた Presented}? {では Then} I {頂戴+します accept} it, {ありがたく with thanks}.
-- wrong | 自分[じぶん] で 運[はこ]んだ=運ぶ 方[ほう] が 、 早[はや]い ので 。 | It'd be {早い quicker} to {運んだ carry} it {自分+で myself}. | … 早[はや]い 。 そう です か 。 早[はや]い … 。 | ...{早い Quicker}. {そう+です+か I see}. Quicker...
+?> マイマイ | お引[ひ]き取[と]り の 理由[りゆう] を 、 お聞[き]かせ=聞かせる 願[ねが]えます=願う か 。 | {お聞かせ+願えます+か May} (I) {お聞かせ+願えます+か hear} {理由 the reason} for {お引き取り the withdrawal}? | 青木
+- right | 手違[てちが]い で 紛[まぎ]れ込[こ]んだ=紛れ込む もの です ので 、 お返[かえ]し いただけます=いただく でしょうか 。 | (It) {です is} {もの something} that {紛れ込んだ slipped in} {手違い+で by mistake}, {ので so} {いただけます+でしょうか could} (we) {いただけます+でしょうか have} (it) {お返し back}?
+- near | 手違[てちが]い で 差[さ]し上[あ]げた=差し上げる もの です ので 、 お返[かえ]し いただけます=いただく でしょうか 。 | (It) {です is} {もの something} that (we) {差し上げた presented} (to you) {手違い+で by mistake}, {ので so} {いただけます+でしょうか could} (we) {いただけます+でしょうか have} (it) {お返し back}? | 差[さ]し上[あ]げた=差し上げる ？ では 、 ありがたく 頂戴[ちょうだい] します=する 。 | {差し上げた Presented}? {では Then} (I) {ありがたく gratefully} {頂戴+します accept}.
+- wrong | 自分[じぶん] で 運[はこ]んだ=運ぶ 方[ほう] が 、 早[はや]い ので 。 | {ので Because} {運んだ carrying} (it) (ourselves) is {早い faster}. | … 早[はや]い 。 そう です か 。 早[はや]い … 。 | ...{早い Faster}. {そう+です+か I see}. {早い#2 Faster}...
 maimai plain
 * hide mail
 + mailbag 296 150 92
 * sound paper
-マイマイ> … では 、 ここ に 判[はん] を 。 こちら に も 。 あと 、 こちら に も 。 | ...{では Then} {判 stamp} {ここ here}, please. And here. And here.
+マイマイ> … では 、 ここ に 判[はん] を 。 こちら に も 。 あと 、 こちら に も 。 | ...{では Then}, {判 a stamp} {ここ+に here}. {こちら+に+も And here}. {あと And}, {こちら#2 here} {も#2 too}.
 * sound stamp-thud
 * wait .25
 * sound stamp-thud
@@ -261,7 +265,7 @@ maimai plain
 ?? ペン田[だ] は 、 どうして 封筒[ふうとう] を 開[あ]けず に 返[かえ]そう=返す と して=する います=いる か 。 | 本人[ほんにん] に 、 まだ 考[かんが]える 時間[じかん] を 残[のこ]したい から です 。 | 封筒[ふうとう] を 開[あ]ける 規則[きそく] が ない から です 。 | 早[はや]く=早い 家[いえ] に 帰[かえ]りたい から です 。
 = paper | 出す前なら、ただの紙だ: until it's handed in, the person can still change their mind. | Why does Penda want to return the envelope unopened?
 ^ 「 出[だ]す 前[まえ] なら 、 ただ の 紙[かみ] だ 」 。 正式[せいしき] に 提出[ていしゅつ] される まで は 、 本人[ほんにん] が 考[かんが]え 直[なお]す こと が できる から です 。
-% 大神[おおがみ] 部長[ぶちょう] | Ōgami
+% 大神[おおがみ] 部長[ぶちょう] | {部長 Department Manager} {大神 Ōgami}
 [lostoffice wide time=evening cut=wipe] Back in the office. Aoki has the envelope at last, and all three of them breathe out.
 * clock 18:05
 * noise office
@@ -271,9 +275,9 @@ penda 262 tired
 ken hold=resignation,r
 * sound char-aww
 * wait .6
-[tabletop close time=evening] The front of the envelope, close up: "Letter of resignation". In one corner, very small, there's a date.
+[tabletop close time=evening] The front of the envelope, close up: "Letter of resignation". Down the side, very small, there's a date: February 9, Heisei 28, which is 2016.
 * sound paper
-+ resignation 170 100 200
++ n2letterfront 170 100 200
 * mark date
 * wait 1.6
 [lostoffice wide time=evening] Penda has taken the envelope back and turned it over.
@@ -281,12 +285,12 @@ ken hold=resignation,r
 ponkotsu 48 plain
 ken 132 plain
 penda 262 plain hold=resignation,both
-青木> 裏[うら] に 、 名前[なまえ] は あります=ある か 。 | Is {あります there} {名前 a name} on {裏 the back}?
+青木> 裏[うら] に 、 名前[なまえ] は あります=ある か 。 | {あります Is there} {名前 a name} on {裏 the back}?
 * camera in to=penda zoom=2 in=0
 penda plain
 * wait 1.6
 * mark back
-ペン田> … にじんで=にじむ いて=いる 、 読[よ]めん 。 | ...It's {にじんで+いて run}. I {読めん can't read} it.
+ペン田> … にじんで=にじむ いて=いる 、 読[よ]めん 。 | ...(It's) {にじんで+いて smudged}. (I) {読めん can't read} (it).
 * wait .6
 * sound knock
 * camera home in=0
@@ -299,58 +303,58 @@ penda shock
 boss 240 plain specs=up
 penda 92 sweat back,down
 * noise none
-大神> まだ いた=いる の か 、 ペン田[だ] 。 | {まだ Still} here, {ペン田 Penda}?
-ペン田> はっ 。 部長[ぶちょう] こそ 、 こんな 所[ところ] まで 。 | So are you, {部長 sir}. And {こんな+所+まで all the way down here}.
+大神> まだ いた=いる の か 、 ペン田[だ] 。 | {まだ Still} {いた here}, {ペン田 Penda}?
+ペン田> はっ 。 部長[ぶちょう] こそ 、 こんな 所[ところ] まで 。 | {はっ Sir}. And {部長+こそ you}, {まで all the way down} to {所 a place} {こんな like this}.
 * wait 1
 * camera in to=boss zoom=1.4 in=.8
 boss puzzled
 * wait .8
-?> 大神 | 今[いま] 、 後[うし]ろ に 何[なに] を 隠[かく]した=隠す 。 | {何 What} did you {今 just} {隠した hide} {後ろ behind} your back? | ペン田
-- right | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認[かくにん] して=する いる ところ です 。 | {落とし物 Lost property}, sir. We're {ところ in the middle of} {確認+して+いる finding out} whose it is.
-- near | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認[かくにん] した=する ところ です 。 | {落とし物 Lost property}, sir. We've {ところ just} {確認+した found out} whose it is. | ほう 。 では 、 なぜ まだ ここ に ある 。 | {ほう Oh}? {では Then} {なぜ why} is it {まだ still} {ここ here}?
-- wrong | 部長[ぶちょう] 宛[あ]て の 書類[しょるい] です 。 | It's {書類 a document} {宛て for} {部長 you}, sir. | では 、 もらおう=もらう か 。 | I'll {もらおう take} it, {では then}.
-&= good | 確認中[かくにんちゅう] | Under Investigation | 〜ているところ is "in the middle of doing", and 〜たところ is "only just done". You were still looking, so Ōgami left it alone.
-^ 「 〜て いる ところ 」 は 何[なに] か を して いる 最中[さいちゅう] 、 「 〜た ところ 」 は 終[お]わった 直後[ちょくご] を 表[あらわ]します 。 まだ 調[しら]べて いる 最中[さいちゅう] だった の で 、 大神[おおがみ] 部長[ぶちょう] は それ 以上[いじょう] 追及[ついきゅう] しません でした 。
+?> 大神 | 今[いま] 、 後[うし]ろ に 何[なに] を 隠[かく]した=隠す 。 | {何 What} did (you) {今 just now} {隠した hide} {後ろ+に behind} (you)? | ペン田
+- right | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認中[かくにんちゅう] です ので 、 お見[み]せ しかねます 。 | (It) {です is} {落とし物 a lost item}. (We) are still {確認中 confirming} {持ち主 the owner}, {ので so} (I'm) {しかねます afraid I can't} {お見せ show} (you).
+- near | 落[お]とし物[もの] です 。 持[も]ち主[ぬし] を 確認中[かくにんちゅう] です ので 、 お見[み]せ しかねません 。 | (It) {です is} {落とし物 a lost item}. (We) are still {確認中 confirming} {持ち主 the owner}, {ので so} (I) {しかねません might well} {お見せ show} (you). | ほう 。 では 、 見[み]せて=見せる もらおう=もらう か 。 | {ほう Oh}? {では Then} {もらおう+か let's have} {見せて a look}.
+- wrong | 部長[ぶちょう] 宛[あ]て の 書類[しょるい] です 。 | (It) {です is} {書類 a document} {宛て+の for} {部長 you}, (sir). | では 、 もらおう=もらう か 。 | {では Then} (I'll) {もらおう take} (it).
+&= good | 確認中[かくにんちゅう] | {確認中 Checking} | 〜かねます is a polite "I'm afraid I can't". 〜かねません looks like its opposite, but means "might well do something bad". You turned him down politely, so Ōgami left it alone.
+^ 「 〜 かねます 」 は 「 できません 」 の 丁寧[ていねい] な 言[い]い方[かた] です 。 「 〜 かねません 」 は 「 〜 する かもしれない 」 と いう 意味[いみ] で 、 悪[わる]い こと に 使[つか]います 。 丁寧[ていねい] に 断[ことわ]った の で 、 大神[おおがみ] 部長[ぶちょう] は それ 以上[いじょう] 追及[ついきゅう] しません でした 。
 [lostoffice mid time=evening] Ōgami looks at Penda for a long moment.
 + doorway 244 250 150 back
 boss 240 plain specs=up
 penda 92 plain
 * wait 2
-大神> … そう か 。 見[み]つかる と いい な 。 | ...{そう+か I see}. I {いい hope} you {見つかる find} them.
+大神> … そう か 。 見[み]つかる と いい な 。 | ...{そう+か I see}. (I) {いい hope} (they're) {見つかる found}.
 * react penda relieved
-&= oops | 老眼鏡[ろうがんきょう] | Reading Glasses | 〜ているところ is "in the middle of doing", and 〜たところ is "only just done". Luckily for everyone, Ōgami never knows where his glasses are.
-^ 「 〜て いる ところ 」 は 何[なに] か を して いる 最中[さいちゅう] 、 「 〜た ところ 」 は 終[お]わった 直後[ちょくご] を 表[あらわ]します 。 幸[さいわ]い 、 大神[おおがみ] 部長[ぶちょう] は いつも 老眼鏡[ろうがんきょう] を 探[さが]して います 。
+&= oops | 老眼鏡[ろうがんきょう] | {老眼鏡 Reading Glasses} | お見せしかねます would have been a polite "I'm afraid I can't show you". 〜かねません means "might well". Luckily for everyone, Ōgami never knows where his glasses are.
+^ 「 お見[み]せ しかねます 」 と 言[い]えば 、 丁寧[ていねい] に 断[ことわ]る こと が できました 。 「 〜 かねません 」 は 「 〜 する かもしれない 」 と いう 意味[いみ] です 。 幸[さいわ]い 、 大神[おおがみ] 部長[ぶちょう] は いつも 老眼鏡[ろうがんきょう] を 探[さが]して います 。
 [lostoffice mid time=evening] Ōgami holds the envelope up to the light, at arm's length. Penda has stopped breathing.
 + doorway 244 250 150 back
 boss 240 puzzled hold,down hold=resignation,l specs=up
 penda 92 shock cheek,cheek
-大神> ふむ 。 … 何[なん] と 書[か]いて=書く ある 。 | {ふむ Hm}. ...{何 What} does it {書いて+ある say}?
+大神> ふむ 。 … 何[なん] と 書[か]いて=書く ある 。 | {ふむ Hm}. ...{何 What} does (it) {書いて+ある say}?
 * wait 1
-大神> 眼鏡[めがね] が ない 。 | I {ない don't have} my {眼鏡 glasses}.
+大神> 眼鏡[めがね] が ない 。 | (My) {眼鏡 glasses} {ない aren't here}.
 * camera in to=penda zoom=1.8 in=0
 penda plain
 * wait 1.4
-ペン田> 頭[あたま] の 上[うえ] です 。 | They're {上 on} your {頭 head}. | think
+ペン田> 頭[あたま] の 上[うえ] です 。 | (They) {です are} {の+上 on} (your) {頭 head}. | think
 * wait .8
-ペン田> … 見当[みあ]たりません=見当たる ね 。 | ...I {見当たりません don't see} them anywhere.
+ペン田> … 見当[みあ]たりません=見当たる ね 。 | ...(They're) {見当たりません nowhere to be seen}.
 * camera home in=0
 boss plain down,down
-大神> では 、 君[きみ] が 持[も]って=持つ いろ=いる 。 | {君 You'd} better {持って+いろ hold on to} it, {では then}.
+大神> では 、 君[きみ] が 持[も]って=持つ いろ=いる 。 | {では Then} {君 you} {持って+いろ hold on to} (it).
 &= always
 [lostoffice wide time=evening] Ōgami stops at the door without turning round.
 + doorway 270 176 100 back
 boss 246 plain back=1 specs=up
 penda 110 plain
 * wait 1.2
-大神> ペン田[だ] 。 ここ へ 来[き]て=来る 、 何年[なんねん] に なる 。 | {ペン田 Penda}. {何年 How many years} have you been {ここ here}?
-ペン田> 十四年[じゅうよねん] です 。 | {十四年 Fourteen}, sir.
+大神> ペン田[だ] 。 ここ へ 来[き]て=来る 、 何年[なんねん] に なる 。 | {ペン田 Penda}. {何年 How many years} has (it) {なる been} since (you) {来て came} {ここ+へ here}?
+ペン田> 十四年[じゅうよねん] です 。 | (It) {です is} {十四年 fourteen years}.
 * wait 1.4
 * mark years
-大神> … 長[なが]い な 。 | ...That's {長い a long time}.
+大神> … 長[なが]い な 。 | ...{長い A long time}.
 boss offR by=walk
 * sound door-close
 * wait 1.2
-% 二十一時[にじゅういちじ] 四十七分[よんじゅうななふん] | 21:47
+% 二十一時[にじゅういちじ] 四十七分[よんじゅうななふん] | {二十一時+四十七分 21:47}
 [lostoffice mid time=night cut=fade] Later that evening. Aoki is on the phone, crossing out names on a long list. Penda checks the floor plan of a train.
 * clock 19:30
 * noise office
@@ -360,20 +364,20 @@ penda 240 plain
 + namelist 122 182 66
 + trainplan 224 188 76
 * sound write
-青木> … はい 、 お忙[いそが]しい ところ 、 失礼[しつれい] しました=する 。 | ...{はい I see}. {失礼+しました Sorry} to have {お忙しい+ところ bothered} you.
+青木> … はい 、 お忙[いそが]しい ところ 、 失礼[しつれい] しました=する 。 | ...{はい Yes}. {失礼+しました Sorry to have bothered} (you) when (you're) {お忙しい busy}.
 ken sweat
 * sound put-down
-青木> 駅[えき] に 届[とど]け を 出[だ]した=出す 人[ひと] は 、 これ で 全員[ぜんいん] です 。 だれ も 、 封筒[ふうとう] は 落[お]として=落とす いない=いる 、 と 。 | {これ That's} {全員 everyone} who {届け reported} something missing today. {だれ+も Nobody's} {落として lost} {封筒 an envelope}.
+青木> 駅[えき] に 届[とど]け を 出[だ]した=出す 人[ひと] は 、 これ で 全員[ぜんいん] です 。 だれ も 、 封筒[ふうとう] は 落[お]として=落とす いない=いる 、 と 。 | {これ+で With that}, (I've asked) {全員 everyone} who {届け+を+出した filed a report} at {駅 the station}. {だれ+も Nobody} has {落として+いない lost} {封筒 an envelope}, (they say).
 penda sweat
 ペン田> もう いい 、 青木[あおき] くん 。 | {もう+いい That's enough}, {青木 Aoki}.
-青木> 念[ねん] の ため 、 です 。 | I just wanted {念+の+ため to be sure}.
+青木> 念[ねん] の ため 、 です 。 | (It) {です is} {念+の+ため just to be sure}.
 * camera in to=penda zoom=1.9 in=0
 penda plain
 * wait 1.2
-ペン田> 退職届[たいしょくとどけ] を 落[お]とした=落とす と は 、 だれ も 言[い]わん よ 。 | {だれ+も Nobody's} going to {言わん say} they've {落とした lost} {退職届 a letter of resignation}.
+ペン田> 退職届[たいしょくとどけ] を 落[お]とした=落とす と は 、 だれ も 言[い]わん よ 。 | {だれ+も Nobody} {言わん will say} that (they) {落とした lost} {退職届 a letter of resignation}.
 * camera home in=0
 ken plain
-青木> … 係長[かかりちょう] は 、 あります=ある か 。 辞[や]めたい と 思[おも]った=思う こと 。 | ...What about you, {係長 Chief}? Have you ever {思った wanted} to?
+青木> … 係長[かかりちょう] は 、 あります=ある か 。 辞[や]めたい と 思[おも]った=思う こと 。 | ...{係長 Chief}, {あります+か have you ever} {思った thought} (that you) {辞めたい wanted to quit}?
 * wait 2
 * mark ever
 * sound kettle
@@ -388,17 +392,17 @@ ken 92 yawn wear=overcoat
 + lamp 292 154 62
 penda 216 plain hold=none
 + teabowl 254 158 40
-青木> 結局[けっきょく] 、 見[み]つかりません=見つかる でした=です ね 。 落[お]とし主[ぬし] 。 | We {結局 never did} {見つかりません+でした find} {落とし主 the owner}.
-ペン田> 不明[ふめい] 、 と 書[か]いて=書く おこう=おく 。 お疲[つか]れさま 。 | I'll {書いて+おこう put} "{不明 unknown}". {お疲れさま Good work today}.
+青木> 結局[けっきょく] 、 見[み]つかりません=見つかる でした=です ね 。 落[お]とし主[ぬし] 。 | {結局 In the end}, (we) {見つかりません+でした didn't find} {落とし主 the owner}, {ね did we}?
+ペン田> 不明[ふめい] 、 と 書[か]いて=書く おこう=おく 。 お疲[つか]れさま 。 | (I'll) {書いて+おこう write} "{不明 unknown}". {お疲れさま Good work today}.
 ken happy
-青木> お先[さき] に 失礼[しつれい] します=する 。 | Good night, then.
+青木> お先[さき] に 失礼[しつれい] します=する 。 | {お先+に+失礼+します Good night}.
 ken offL by=walk
 * sound door-close
 * wait 1.5
 * camera in to=penda zoom=1.9 in=2
 penda plain
 * sound put-down
-ペン田> … 冷[さ]めてる=冷める 。 | ...It's {冷めてる gone cold}.
+ペン田> … 冷[さ]めてる=冷める 。 | ...(It's) {冷めてる gone cold}.
 * wait 1.6
 [lostoffice close time=night] Penda, alone under one lamp, turns the envelope over.
 + lamp 262 150 130 back
@@ -411,7 +415,7 @@ penda C plain hold=resignation,both
 * mark owner
 ペン田> 「 ペン田[だ] 」 。 | "{ペン田 Penda}." | think
 * wait 2
-ペン田> … 十一年[じゅういちねん] も 、 どこ に いた=いる ん だ 、 お前[まえ] は 。 | ...{十一年 Eleven years}. {どこ Where} have {お前 you} {いた been} all this time? | off
+ペン田> … 十一年[じゅういちねん] も 、 どこ に いた=いる ん だ 、 お前[まえ] は 。 | ...{どこ Where} {いた were} {お前 you}, (for) {十一年+も eleven whole years}? | off
 [tabletop close time=night] The letter, unfolded. Someone has written across it in thick red pen.
 + rejected 170 86 150
 * sound paper
@@ -430,12 +434,12 @@ penda 160 shock face=1
 * noise rain
 ken 130 plain wear=overcoat
 * wait 2
-青木> 日付[ひづけ] 、 十一年前[じゅういちねんまえ] の 今日[きょう] でした=です よ 。 | {日付 The date} on it was {今日 today}, {十一年前 eleven years ago}. | think
+青木> 日付[ひづけ] 、 十一年前[じゅういちねんまえ] の 今日[きょう] でした=です よ 。 | {日付 The date} {でした was} {今日 today}, {十一年前 eleven years ago}. | think
 * camera in to=ken zoom=1.5 in=2
 * wait .8
-青木> 係長[かかりちょう] … 読[よ]めて=読める いました=いる よ ね 。 | You {読めて+いました could read} it, {係長 Chief}... couldn't you? | think
+青木> 係長[かかりちょう] … 読[よ]めて=読める いました=いる よ ね 。 | {係長 Chief}... (you) {読めて+いました could read} (it), {よ+ね couldn't you}? | think
 * wait 2
-&= next | 申請書[しんせいしょ] の 申請書[しんせいしょ] | A Form to Request a Form
+&= next | 申請書[しんせいしょ] の 申請書[しんせいしょ] | {申請書+の An Application for} {申請書#2 an Application}
 [lostoffice wide] Penda is almost hidden behind towers of paper. They look as if they haven't moved for days.
 * noise office
 penda 190 tired
@@ -444,8 +448,8 @@ penda 190 tired
 + papers 250 140 190
 + papers 214 170 110
 * sound paper
-ポンコツ3号> ピッ 。 その 申請書[しんせいしょ] の 申請[しんせい] に は 、 申請書[しんせいしょ] が 必要[ひつよう] です 。 | {ピッ Beep}. To {申請 request} {その that} {申請書 form}, you {必要 need} a form. | off
-ペン田> 今日[きょう] こそ 、 定時[ていじ] で … | {今日+こそ Today's the day} I leave on...
+ポンコツ3号> ピッ 。 その 申請書[しんせいしょ] の 申請[しんせい] に は 、 申請書[しんせいしょ] が 必要[ひつよう] です 。 | {ピッ Beep}. To {申請 apply} for {その that} {申請書 application form}, {申請書#2 an application form} {です is} {必要 required}. | off
+ペン田> 今日[きょう] こそ 、 定時[ていじ] で … | {今日+こそ Today, for once}, {定時+で on time}...
 * sound clock-tick
 ? マイマイ が 手紙[てがみ] を 返[かえ]して=返す くれた=くれる の は 、 なぜ です か 。 | 必要[ひつよう] な 判[はん] を 、 全部[ぜんぶ] 押[お]した=押す から です 。 | 疲[つか]れて=疲れる 動[うご]けなく なった=なる から です 。 | 大神[おおがみ] 部長[ぶちょう] に 命令[めいれい] された=する から です 。
 = mail | The express doesn't stop for anyone, but it does respect paperwork. | Why did Maimai return the letter?
@@ -459,5 +463,5 @@ penda 190 tired
 ? 最後[さいご] に 、 青木[あおき] が 気[き]づいて=気づく いる こと は 何[なん] です か 。 | 係長[かかりちょう] が 何[なに] か を 隠[かく]して=隠す いる こと です 。 | 手紙[てがみ] を 書[か]いた=書く の が 部長[ぶちょう] だ と いう こと です 。 | 手紙[てがみ] が 偽物[にせもの] だ と いう こと です 。
 = owner | Aoki saw the date, eleven years ago to the day, and noticed that Penda could read the envelope after all. | What has Aoki noticed by the end?
 ^ 日付[ひづけ] は 、 ちょうど 十一年前[じゅういちねんまえ] の 同[おな]じ 日[ひ] でした 。 そして 、 ペン田[だ] が 本当[ほんとう] は 名前[なまえ] を 読[よ]めて いた こと に も 気[き]づいて います 。
-~ 〜ているところ is in the middle of something, and 〜たところ has only just finished it. 差し上げる is a polite way to give, so never use it for something you want back.
-^ 「 〜て いる ところ 」 は 動作[どうさ] の 最中[さいちゅう] 、 「 〜た ところ 」 は 終[お]わった 直後[ちょくご] です 。 「 差[さ]し上[あ]げる 」 は 「 あげる 」 の 謙譲語[けんじょうご] な の で 、 返[かえ]して ほしい 物[もの] に は 使[つか]えません 。
+~ 〜かねます is a polite "I can't", and 〜かねません is "might well", said of something bad. One small ん turns it around. 差し上げる is a polite way to give, so never use it for something you want back.
+^ 「 〜 かねます 」 は 「 できません 」 の 丁寧[ていねい] な 言[い]い方[かた] 、 「 〜 かねません 」 は 「 悪[わる]い こと を する かもしれない 」 と いう 意味[いみ] です 。 「 差[さ]し上[あ]げる 」 は 「 あげる 」 の 謙譲語[けんじょうご] な の で 、 返[かえ]して ほしい 物[もの] に は 使[つか]えません 。
