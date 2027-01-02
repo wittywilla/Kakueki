@@ -240,7 +240,7 @@ mei shock
 [street mid] Ms. Tani holds the warm bag out. Tsukishima takes it very carefully, like something that could break.
 * noise crowd
 gran 262 happy
-mei 110 sad wear=overcoat down,hold hold=taiyakibag,r,70
+mei 110 sad wear=overcoat hold=taiyakibag,both,70
 * wait 1
 谷> 冷[さ]めない うち=家 に 、 持[も]って=持つ いって=行く あげて=あげる 。 | Take them to him while they're warm.
 mei plain
@@ -259,7 +259,7 @@ jii 116 plain pose=seiza hat=flat wear=overcoat
 [room mid time=evening] Tsukishima has come in, out of breath, with the bag in her hand. Behind her, the wall is covered in notes. One of them is new.
 * noise crickets
 + n1notes 110 96 120 back
-mei 236 sweat wear=overcoat down,hold hold=taiyakibag,r,70
+mei 236 sweat wear=overcoat hold=taiyakibag,both,70
 * wait 1.2
 mei puzzled
 月島> 「 たい焼[や]き 、 三[みっ]つ 。 二時[にじ] 、 窓[まど] 。 」 … 覚[おぼ]えて=覚える いよう と して=する 、 書[か]いた=書く ん だ 。 | "Taiyaki, three. Two o'clock, window." ...He wrote it down so that he wouldn't forget. | think
@@ -267,7 +267,7 @@ mei puzzled
 [room mid time=evening] Gen turns round. His face lights up. He's looking at her, and he's seeing somebody else.
 * noise crickets
 jii 96 happy hat=flat wear=overcoat
-mei 250 plain wear=overcoat down,hold hold=taiyakibag,r,70
+mei 250 plain wear=overcoat hold=taiyakibag,both,70
 * wait 1
 源> 澄子[すみこ] 。 遅[おそ]かった=遅い じゃ ない か 。 … 道[みち] が 、 混[こ]んで=混む いた=いる か 。 | Sumiko. You're late. ...Was it crowded, on the way?
 * camera in to=mei zoom=2 in=0
@@ -298,7 +298,7 @@ mei 250 plain
 * clock none
 * noise crickets
 jii 96 puzzled hat=flat wear=overcoat
-mei 250 happy wear=overcoat down,hold hold=taiyakibag,r,70
+mei 250 happy wear=overcoat hold=taiyakibag,both,70
 * wait 1.6
 jii shock
 源> … 月島[つきしま] さん か 。 … いかん 。 二時[にじ] だった=です な 。 | ...Tsukishima. ...Oh, no. It was two o'clock, wasn't it?
@@ -311,7 +311,7 @@ jii happy
 * clock none
 * noise crickets
 jii 96 puzzled hat=flat wear=overcoat
-mei 250 sweat wear=overcoat down,hold hold=taiyakibag,r,70
+mei 250 sweat wear=overcoat hold=taiyakibag,both,70
 * wait 1
 源> … だが 、 この 匂[にお]い は 、 本物[ほんもの] だ な 。 谷[たに] の たい焼[や]き だ 。 | ...But that smell's real enough. Those are Tani's.
 * wait 1.2
@@ -412,7 +412,7 @@ mei sad
 * wait 2
 [room mid time=evening] Tsukishima holds her cake, and can't quite start on it.
 * noise crickets
-mei 150 sad down,hold hold=taiyaki,r
+mei 150 sad down,out hold=taiyaki,r
 * wait 1.2
 月島> 「 余分[よぶん] に 買[か]った=買う 」 と いう の は 、 嘘[うそ] だった=です ん です ね 。 | So it wasn't true that you'd bought one too many.
 源> 紙[かみ] は 嘘[うそ] を つかん 。 人[ひと] は 、 つく 。 | Paper doesn't lie. People do. | off

@@ -95,7 +95,7 @@ mei puzzled
 月島> 壁[かべ] いっぱい に 、 源[げん] さん の 字[じ] 。 どれ も 、 定規[じょうぎ] で 引[ひ]いた=引く よう に まっすぐ だ 。 | The whole wall's in Gen's handwriting. Every letter as straight as if he'd used a ruler. | think
 * wait .8
 [tone close time=evening] One of the notes, close up. It's newer than the others. It has her own name on it, a time, and the word "lines".
-* noise none
+* noise home
 + n1notenew 170 100 230
 * wait 1.4
 月島> … 今日[きょう] の 約束[やくそく] も 、 貼[は]って=貼る ある 。 | ...He's put up today, too. | think
@@ -134,7 +134,7 @@ mei sweat
 * wait 1.4
 [tabletop close time=evening] A sheet of paper with pale station lines ruled across it. A black line slides down it from corner to corner, dead straight.
 * clock none
-* noise none
+* noise home
 + n1sheet 170 100 170
 + n1stroke 400 -60 170 id=line
 * sound paper
@@ -170,7 +170,7 @@ mei laugh
 * wait 1.2
 月島> 声[こえ] を 出[だ]して=出す 笑[わら]った=笑う の は 、 いつ 以来[いらい] だろう 。 | When did I last laugh out loud? | think
 [tabletop close time=evening] The sheet again. A second black line climbs up from the bottom, and crosses the first one in the white space between two stations.
-* noise none
+* noise home
 + n1cross 170 100 170
 * sound clock-tick
 * wait 1.6
@@ -266,7 +266,7 @@ mei 170 plain
 * wait 1.2
 [library wide time=night cut=fade] The records room, late at night. Under the lamp, Tsukishima has the old diagram on the desk. Mike is asleep.
 * clock 23:10
-* noise none
+* noise reading
 mei 190 plain gloves=1
 mike 286 sleepy pose=loaf g=164 k=.95
 + desk 222 166 112
@@ -313,7 +313,7 @@ mei 176 plain gloves=1 hold=book,both
 月島> 宿直[しゅくちょく] の 記録[きろく] 。 夜[よる] の 当番[とうばん] は 、 必[かなら]ず 二人[ふたり] だ 。 | The night duty book. There were always two of them on at night. | think
 [tabletop close] A page of the night duty list, close up. On the line for that night are two red name seals. The left one is Gen's. The right one has been smudged beyond reading.
 * clock none
-* noise none
+* noise reading
 + n1roster 170 100 180
 * wait 1.8
 月島> 一人[ひとり] は 、 源[げん] さん 。 もう 一人[ひとり] の 判[はん] は … にじんで=にじむ いて=いる 、 読[よ]めない=読む 。 | One is Gen. The other seal is... blurred. I can't read it. | think
@@ -438,7 +438,7 @@ mei shock
 [room mid time=night] Later that evening. Gen holds out an old wooden ruler to Tsukishima.
 * clock 20:45
 * noise crickets
-jii 88 plain down,out hold=ruler,r,66
+jii 84 plain down,out hold=ruler,r,50
 mei 262 puzzled
 * wait 1
 源> やる よ 。 もう 、 俺[おれ] が 持[も]って=持つ いて=いる も 仕方[しかた] が ない 。 | It's yours. It's no use to me anymore.
@@ -480,8 +480,8 @@ boss 236 plain back=1
 &= next | 部長[ぶちょう] の 父[ちち] | The Director's Father
 [office mid] Sasaki turns round, and stares at the ruler in Tsukishima's hand.
 * noise office
-boss 246 shock
-mei 92 plain down,out hold=ruler,r,90
+boss 256 shock
+mei 76 plain down,out hold=ruler,r,48
 佐々木> … どこ で 、 それ を 。 | ...Where did you get that?
 月島> お父様[とうさま] の もの です ね 。 | It was your father's, wasn't it?
 ? 源[げん] さん が 、 線[せん] を 引[ひ]く とき に 息[いき] を 止[と]める 理由[りゆう] は 何[なに] か 。 | わずか な ずれ が 、 人[ひと] の 命[いのち] に かかわる から 。 | 息[いき] が かかる と 、 紙[かみ] が 傷[いた]む から 。 | 上司[じょうし] に 気付[きづ]かれない=気付く よう に する ため 。

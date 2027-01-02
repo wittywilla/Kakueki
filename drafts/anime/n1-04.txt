@@ -8,7 +8,6 @@
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki
 @ cast 部長の父 boss B Sasaki's father, fifty years ago
-@ cast 少年 kid - Sasaki, fifty years ago
 @ cast ミケ mike n Mike
 @ word 預[あず]かりました | was given to look after
 @ word 返[かえ]しそびれた | never got round to returning
@@ -189,7 +188,7 @@ mike plain
 * wait .8
 月島> … 断[ことわ]られました=断る 。 | ...That was a no. | think
 [library mid] Tsukishima holds the ruler against Mike's tail, and measures it.
-mei 112 puzzled gloves=1 down,out hold=ruler,r,90
+mei 112 puzzled gloves=1 down,out hold=ruler,r,50
 mike 262 puzzled g=184 k=1.1
 * wait 1.2
 月島> しっぽ 、 二十九[にじゅうきゅう] センチ 。 定規[じょうぎ] 、 三十[さんじゅっ]センチ 。 … 一[いっ]センチ 、 余[あま]ります ね 。 | Tail, twenty-nine centimeters. Ruler, thirty. ...You're a centimeter short.
@@ -299,9 +298,9 @@ mike happy
 [office wide time=evening cut=fade] The office in the evening. Everybody else has gone home. Sasaki sits alone behind his desk. Tsukishima stands in front of it with the file.
 * clock 19:40
 * noise wind
-boss 262 tired
+boss 262 tired g=214
 mei 84 plain down,out hold=paper,r
-+ desk 262 176 96
++ desk 262 170 96
 * wait 1.4
 佐々木> … 見[み]つけた=見つける ん だ ね 。 その 署名[しょめい] を 。 | ...You've found it, then. The signature.
 mei plain
@@ -383,8 +382,8 @@ boss plain
 月島> 五十年[ごじゅうねん] 、 返[かえ]しそびれた=返しそびれる 定規[じょうぎ] に 、 名前[なまえ] が あった=ある 。 | A ruler he never gave back in fifty years. It had a name on it. | think
 [office mid] Sasaki stares at the ruler in Tsukishima's hand.
 * noise office
-boss 246 shock
-mei 92 plain down,out hold=ruler,r,90
+boss 256 shock
+mei 76 plain down,out hold=ruler,r,48
 佐々木> … どこ で 、 それ を 。 | ...Where did you get that?
 &= good | 見送[みおく]る 人[ひと] | The Man Who Saw It Off | 悔やむ is to regret something, and お悔やみ is what you say to the bereaved. という より takes one word away and offers a better one. It was a word he'd needed for fifty years.
 ^ 「 悔[く]やむ 」 は 後悔[こうかい] する こと 、 「 お悔[く]やみ 」 は 人[ひと] の 死[し] を 惜[お]しむ 言葉[ことば] です 。 「 … と いう より 」 で 、 後悔[こうかい] を 別[べつ] の 見方[みかた] に 置[お]き換[か]えました 。
@@ -441,7 +440,7 @@ boss 200 puzzled
 [office mid time=night] Later. Sasaki holds the ruler out to Tsukishima.
 * clock 20:30
 * noise wind
-boss 92 plain down,out hold=ruler,r,90
+boss 80 plain down,out hold=ruler,r,50
 mei 262 puzzled
 * wait 1
 佐々木> これ は 、 私物[しぶつ] だ 。 廃棄[はいき] の 対象[たいしょう] に は 、 ならない=なる 。 | This is private property. It isn't on the disposal list.
