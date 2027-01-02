@@ -105,3 +105,7 @@ test('the saved card opens anywhere, loads nothing and says it has not been chec
 });
 test('the card page says what it cannot promise', () => { const s = file('food-card.js'); for (const w of ['No native speaker has checked this card', 'have a professional translation as well', 'A card can\\\'t make a meal safe', 'never sends it']) assert.ok(s.includes(w), w); });
 test('every food file is kept for offline use', () => { const sw = file('sw.js'); for (const f of readdirSync(dir).filter(f => /^food/.test(f))) assert.ok(sw.includes(`'/${f}'`), f); });
+test('the link to the 119 call only shows where that quest exists, and uses the page\'s own language', () => {
+  const code = readFileSync(new URL('../client/food.js', import.meta.url), 'utf8');
+  assert.match(code, /const callLink = t => QUESTS\.some\(q => q\.id === 'v-emergency'\) && /); assert.equal(code.match(/&& callLink\(t\)/g).length, 2);
+});

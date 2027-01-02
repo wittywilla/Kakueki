@@ -9,7 +9,7 @@ const view = (a, b, c) => ({ mine: a, theirs: b, back: c });
 export const LESSONS = {
   NEW: { view: view(DINER, HOME, DINER),
     mine: [
-      S('卵[たまご] の アレルギー が あります=ある 。', 'I\'m allergic to eggs.', 'Eggs make you ill', '卵[たまご] を 食[た]べる と 、 病気[びょうき] に なる とき', ['Change the first word for anything else: 牛乳 is milk, 小麦 is wheat, えび is shrimp.', '最初[さいしょ] の 言葉[ことば] を 変[か]えて=変える 使[つか]えます=使う 。 牛乳[ぎゅうにゅう] 、 小麦[こむぎ] 、 えび 。']),
+      S('卵[たまご] の アレルギー が あります=ある 。', 'I\'m allergic to eggs.', 'Eggs make you ill', '卵[たまご] を 食[た]べる と 、 病気[びょうき] に なる とき', ['Change the first word for anything else: 牛乳 is milk, 小麦 is wheat, えび is shrimp or prawns.', '最初[さいしょ] の 言葉[ことば] を 変[か]えて=変える 使[つか]えます=使う 。 牛乳[ぎゅうにゅう] 、 小麦[こむぎ] 、 えび 。']),
       S('肉[にく] は 食[た]べません=食べる 。', 'I don\'t eat meat.', 'You don\'t eat meat, for any reason', '肉[にく] を 食[た]べない=食べる とき', ['You don\'t have to say why.', '理由[りゆう] は 言[い]わなくても=言う いい です 。']),
       S('豚肉[ぶたにく] は 入[はい]って います か 。', 'Is there pork in it?', 'You want to know if a dish has pork in it', '豚肉[ぶたにく] が ある か 知[し]りたい=知る とき'), S('これ は 何[なん] です か 。', 'What\'s this?', 'You don\'t know what something is', '何[なに]か 分[わ]からない=分かる とき'),
     ],

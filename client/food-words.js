@@ -101,7 +101,7 @@ export const FOOD_WORDS = Object.fromEntries(`
 食品|food product
 食品表示|food label
 表示|label, display
-えび|shrimp
+えび|shrimp, prawns
 カシューナッツ|cashew nut
 くるみ|walnut
 くるみだれ|walnut sauce
@@ -119,11 +119,11 @@ export const FOOD_WORDS = Object.fromEntries(`
 乳製品なし|no dairy
 乳糖不耐症|lactose intolerance
 牛乳アレルギー|milk allergy
-落花生|peanut
+落花生|peanut, groundnut
 ピーナッツ|peanut
 二十|twenty
 ごま|sesame
-大豆|soybean
+大豆|soybean, soya bean
 アーモンド|almond
 ピスタチオ|pistachio
 ペカンナッツ|pecan
@@ -556,7 +556,7 @@ export const FOOD_WORDS = Object.fromEntries(`
 三日後|three days later
 承知|understood (polite)
 つなぎ|binder (in cooking)
-山芋|Japanese yam
+山芋|Japanese yam, yamaimo
 洗浄|washing
 代わり|substitute
 提案|suggestion
@@ -647,7 +647,7 @@ export const FOOD_WORDS = Object.fromEntries(`
 スマホ|smartphone
 写真|photo
 いくら|salmon roe
-いか|squid
+いか|squid, calamari
 かに|crab
 めがね|glasses
 眼鏡|glasses

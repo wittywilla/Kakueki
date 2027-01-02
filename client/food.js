@@ -11,6 +11,7 @@ import { stampPic } from './scenes.js';
 import { howEarned } from './stamps.js';
 import { wordHelp } from './quest-words.js';
 import { dish, scene } from './food-art.js';
+import { QUESTS } from './quests.js';
 import { FOOD, READ } from './food-list.js';
 import { FACTS, SOURCES, TOPICS, NOTICE } from './food-facts.js';
 import { LESSONS } from './food-phrases.js';
@@ -19,6 +20,9 @@ import { DINNERS, tableCheck } from './food-dinners.js';
 import { CHECKS } from './food-checks.js';
 import { STORIES, VOICE } from './food-stories.js';
 import { cardPage } from './food-card.js';
+
+// The call itself is a quest of its own, which a copy of Kakueki may not have.
+const callLink = t => QUESTS.some(q => q.id === 'v-emergency') && h('a.btn.wide', { href: '#/play/v-emergency/ambulance' }, t({ en: 'Practice the 119 call', ja: '119番[ばん]に かける 練習[れんしゅう]' }));
 
 export const LEVELS = ['NEW', 'N5', 'N4', 'N3', 'N2', 'N1'];
 const NAMES = { NEW: ['はじめて', 'New to Japanese'], N5: ['N5', 'Beginner'], N4: ['N4', 'Upper beginner'], N3: ['N3', 'Intermediate'], N2: ['N2', 'Upper intermediate'], N1: ['N1', 'Advanced'] };
@@ -157,7 +161,7 @@ async function finish(k, q, r) {
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [lv]: (S.data.scenes?.[q.id]?.[lv] || 0) + 1 } };
   try { const a = await api('scenes', { id: q.id, ending: lv, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
   fill(document.getElementById('app'), h('main.page.finish.ending.fdend', { tabindex: -1 }, h('div.stamped', quiet(mike(end[2], 130)), h('div.slam', stampPic(q.id, lv))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, jp(READ[end[0]] || end[0])), !ja && h('p.lead', end[1]), !ja && h('p', end[3]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, lv) + '.'), h('p', t({ en: `You got ${r.right} of ${r.of} first time.`, ja: `${r.of}回[かい]の うち 、 ${r.right}回[かい] 、 一度[いちど]で できました 。` })),
-    h('p.muted', t(NOTICE)), h('div.stack', h('button.btn.main.wide', { onclick: () => playFood(q.id) }, t('again')), q.id === 'f-help' && h('a.btn.wide', { href: '#/food/guide/help' }, t({ en: 'Calling 119, step by step', ja: '119番[ばん]の かけ方[かた]' })), h('a.btn.wide', { href: '#/food/guide' }, t('guide')), h('a.btn.wide', { href: '#/food' }, t('home')))));
+    h('p.muted', t(NOTICE)), h('div.stack', h('button.btn.main.wide', { onclick: () => playFood(q.id) }, t('again')), q.id === 'f-help' && h('a.btn.wide', { href: '#/food/guide/help' }, t({ en: 'Calling 119, step by step', ja: '119番[ばん]の かけ方[かた]' })), q.id === 'f-help' && callLink(t), h('a.btn.wide', { href: '#/food/guide' }, t('guide')), h('a.btn.wide', { href: '#/food' }, t('home')))));
   scrollTo(0, 0); document.querySelector('.fdend').focus({ preventScroll: true });
 }
 async function playFood(id) {
@@ -184,7 +188,7 @@ function frontPage(page, back, ja, t, redraw, focus) {
 function guidePage(page, back, ja, t, topic) {
   const nav = h('nav.fdtopics', { 'aria-label': ja ? 'テーマ' : 'Topics' }, TOPICS.map(x => h('a.btn', { href: '#/food/guide/' + x.id, 'aria-current': x.id === topic?.id ? 'page' : null }, t(x.name))));
   if (!topic) return void fill(page, back, h('h1', t('guide')), h('p', t(NOTICE)), nav);
-  fill(page, h('a.backlink', { href: '#/food/guide' }, t('guide')), h('h1', t(topic.name)), h('p', t(topic.about)), topic.id === 'help' && h('p.fdreal', t('real')), topic.facts.map(([title, ids]) => h('section', h('h2', t(title)), ids.map(id => fact(id, { ja })))), (topic.links || []).map(([href, name]) => h('p', h('a.btn.wide', { href }, t(name)))), h('p.muted', t(NOTICE)), nav);
+  fill(page, h('a.backlink', { href: '#/food/guide' }, t('guide')), h('h1', t(topic.name)), h('p', t(topic.about)), topic.id === 'help' && h('p.fdreal', t('real')), topic.facts.map(([title, ids]) => h('section', h('h2', t(title)), ids.map(id => fact(id, { ja })))), (topic.links || []).map(([href, name]) => h('p', h('a.btn.wide', { href }, t(name)))), topic.id === 'help' && callLink(t), h('p.muted', t(NOTICE)), nav);
 }
 /** Everything at #/food. `shell(tab)` gives a page with the app's own frame round it. */
 export function foodPage(shell, a, b) {
