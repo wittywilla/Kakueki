@@ -88,6 +88,13 @@
 @ season 1 8 | げん さん の 「 あれ 」 | What Gen Meant
 @ about A tiny robot arrives in a box, and asks the name of everything in the house. But there's one name it knows already.
 
+## bento | N5 | 机[つくえ] の 上[うえ] の お弁当[べんとう] | The Bento on My Desk
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme bento
+@ watch in order
+@ season 1 8 | 大[おお]きい 子供[こども] | Big Children
+@ about Aoki eats alone at a new job. Then somebody starts leaving lunchboxes on the desk. They're old, they're small, and they've each got a name on them.
+
 ## the-landlords-handbook | N2 | 大家[おおや]さん の 心得[こころえ] | The Landlord's Handbook
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme the-landlords-handbook
