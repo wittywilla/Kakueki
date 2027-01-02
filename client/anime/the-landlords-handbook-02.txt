@@ -1,0 +1,230 @@
+# a-n2-landlord-2 | N2 | 二百五号室[にひゃくごごうしつ] の 家賃[やちん] | Rent from 205
+@ kind anime
+@ series the-landlords-handbook 2
+@ subtitles off
+@ about Rent comes from room 205 every month, and there isn't a room 205. Minegishi asks the neighbors, counts the steps, and finds a flat with one kitchen too many.
+@ stamp square single #2F6B4F #3F6EA8 | 二百五号室 | NO SUCH ROOM | door 50 52 118; coin 76 76 42 ink=2
+@ person minegishi hair=pixie,dark skin=3 looks=feminine top=hoodie,orange legs=jeans,navy shoes=white
+@ person toyama hair=bun,gray skin=2 looks=feminine age=older glasses=half top=blouse,purple legs=pants,charcoal shoes=brown
+@ person nao hair=bob,dark skin=4 looks=either age=child top=stripes,green,white legs=shorts,navy shoes=red
+@ person kishi hair=bald skin=3 looks=masculine body=broad beard=stubble top=tee,blue legs=pants,gray shoes=white
+@ cast 峰岸 minegishi W Minegishi
+@ cast 遠山 toyama D Tōyama
+@ cast 岸 kishi K Kishi
+@ cast ナオ nao F Nao
+@ word 遠山[とおやま]さん | Tōyama (with さん)
+@ word 岸[きし]さん | Kishi (with さん)
+@ word 二百五号室[にひゃくごごうしつ] | room 205
+@ word 二百四号室[にひゃくよんごうしつ] | room 204
+@ word 二百五[にひゃくご] | 205
+@ word 心得[こころえ] | a rule, something to keep in mind
+@ word 仕業[しわざ] | somebody's doing, the work of
+@ word ゆ | (stammering)
+@ word あんた | you (rough)
+@ word 二百四[にひゃくよん] | 204
+@ word 二十歩[にじゅっぽ] | twenty steps
+@ word 子[こ]ども | a child
+@ word 当[あ]て | (当てにならない) not to be relied on
+@ word 何歩[なんぽ] | how many steps
+@ word たたく | to beat, to hit
+@ word 八[はち]か月[げつ] | eight months
+@ word 一九九八年[せんきゅうひゃくきゅうじゅうはちねん] | 1998
+@ word 夜逃[よに]げ | slipping away at night to avoid paying
+@ word 二十八年[にじゅうはちねん] | twenty-eight years
+@ word ええと | um, let me see
+@ word 三百三十六回[さんびゃくさんじゅうろっかい] | three hundred and thirty-six times
+@ word とっくに | long ago
+@ word 返[かえ]し終[お]わって | finished paying back
+@ word 返[かえ]し終[お]わりません | don't finish paying back
+@ word 何年分[なんねんぶん] | how many years' worth
+@ word 二十五日[にじゅうごにち] | the twenty-fifth
+@ word 丸[まる] | a circle
+@ word 九日目[ここのかめ] | the ninth day
+@ word 二百六号室[にひゃくろくごうしつ] | room 206
+@ word 移[うつ]されて | moved, and...
+@ word 物置[ものおき] | a storeroom
+@ word 百二[ひゃくに] | 102
+[xn2flats mid] Tōyama is sweeping the same bit of path, much too hard. She won't look at Minegishi.
+* clock 9:00
+* noise birds
+minegishi 92 puzzled
+toyama 248 sweat hold=xn2broom,r
+峰岸> 遠山[とおやま]さん 。 二百五号室[にひゃくごごうしつ] って 、 どこ です か 。 | Tōyama, where's room 205?
+遠山> 二百五[にひゃくご] ？ さあ 、 最近[さいきん] 、 耳[みみ] が 遠[とお]くて=遠い ね 。 | 205? Sorry, my hearing isn't what it was.
+* wait .6
+minegishi tired
+峰岸> … お茶[ちゃ] に しません=知る か 。 | ...Would you like some tea?
+toyama happy
+遠山> いい ね 。 いただく よ 。 | How nice. I'd love some.
+* sound rimshot
+* wait .5
+峰岸> 聞[き]こえて=聞こえる いる じゃ ない です か ！ | You can hear me perfectly well!
+* titles
+% 幽霊[ゆうれい] の 家賃[やちん] | A Ghost's Rent
+[xn2flats mid cut=wipe] Tōyama has given up on the broom. She looks at Minegishi over the top of her glasses.
+minegishi 92 plain
+toyama 248 smug
+* mark ghost
+?> 遠山 | ない 部屋[へや] から 家賃[やちん] が 来[く]る なんて 、 幽霊[ゆうれい] の 仕業[しわざ] じゃ ない の ？ | Rent from a room that isn't there? Sounds like the work of a ghost to me. | 峰岸
+- right | 幽霊[ゆうれい] なら 、 毎月[まいつき] きちんと 払[はら]う と は 思[おも]えません=思う 。 | I can't see a ghost paying on time every month.
+- near | 幽霊[ゆうれい] なら 、 家賃[やちん] を 払[はら]わない=払う と は 限[かぎ]りません 。 | It doesn't necessarily follow that a ghost wouldn't pay rent. | ほら ね 。 じゃあ 、 幽霊[ゆうれい] かもしれない よ 。 | There you are, then. So it might be a ghost.
+- wrong | ゆ 、 幽霊[ゆうれい] が 出[で]る ん です か ！ ？ | Th-there's a ghost?! | 出[で]る と したら=知る 、 あんた の 部屋[へや] だ ね 。 | If there is one, I expect it's in your room.
+* wait .6
+[xn2flats wide] Nao jumps down the last three stairs at once.
+minegishi 110 plain
+toyama 270 plain hold=xn2broom,r
+nao 190 happy from=right by=run
+ナオ> 二百五[にひゃくご] の こと ？ 二百四[にひゃくよん] の 岸[きし]さん の 部屋[へや] 、 変[へん] だ よ 。 長[なが]い もん 。 | You mean 205? Kishi's place in 204 is weird. It's long.
+峰岸> 長[なが]い ？ | Long?
+ナオ> うち は 、 端[はし] から 端[はし] まで 、 十歩[じゅっぽ] 。 岸[きし]さん の うち は 、 二十歩[にじゅっぽ] 。 | Ours is ten steps from end to end. Kishi's is twenty.
+* sound heartbeat
+toyama sweat
+遠山> … 子[こ]ども の 足[あし] は 、 当[あ]て に ならない=なる よ 。 | ...You can't go by a child's feet.
+* wait .5
+% 台所[だいどころ] が 二[ふた]つ | Two Kitchens
+[xn2landend wide cut=wipe] Upstairs. Minegishi and Nao are standing outside 204.
+minegishi 60 plain
+nao 130 happy
+* sound knock
+* wait .6
+ナオ> 岸[きし]さん 、 お部屋[へや] 、 見[み]せて=見せる ！ | Kishi! Can we see your room?
+* sound door-open
+[xn2room204 wide] Room 204. It's a long, bright room. At the left there's a sink with a window over it. At the right there's another one, exactly the same.
+* mark kitchens
+kishi 236 happy
+minegishi 60 shock
+nao 130 happy
+岸> どうぞ どうぞ 。 広[ひろ]くて=広い 、 すみません 。 | Come in, come in. Sorry it's so big.
+* wait .6
+峰岸> … 岸[きし]さん 。 台所[だいどころ] が 、 二[ふた]つ あります=ある よ ね 。 | ...Kishi. There are two kitchens in here.
+岸> ええ 。 あっち で 作[つく]って=作る 、 こっち で 洗[あら]って=洗う います=いる 。 | Yes. I cook at that one and wash up at this one.
+* sound rimshot
+[xn2room204 mid] Kishi is completely at ease. Minegishi isn't.
+kishi 248 happy
+minegishi 92 puzzled
+峰岸> 変[へん] だ と は 、 思[おも]いません=思う でした か 。 | Didn't it ever strike you as odd?
+岸> 思[おも]いました=思う よ 。 でも 、 言[い]ったら=言う 、 一[ひと]つ 減[へ]る かもしれない でしょう ？ | Of course it did. But if I'd mentioned it, you might have taken one away.
+* sound rimshot
+minegishi tired
+峰岸> … この アパート の 人[ひと] は 、 どうして 、 だれ も 言[い]わない=言う ん だろう 。 | ...Why does nobody in this building ever tell me anything? | think
+* wait .5
+[xn2room204 wide] Nao is walking along the wall with one hand on it. In the middle, under the beam, they stop.
+nao 168 puzzled
+minegishi 70 puzzled
+kishi 280 plain
+ナオ> ここ 、 線[せん] が ある 。 壁[かべ] が あった 跡[あと] みたい 。 | There's a line here. Like there used to be a wall.
+* sound heartbeat
+minegishi shock
+峰岸> ナオ 、 ここ まで 、 何歩[なんぽ] ？ | Nao, how many steps is it to there?
+ナオ> ちょうど 、 十歩[じゅっぽ] 。 | Ten. Exactly.
+* wait .8
+?? 二百五号室[にひゃくごごうしつ] は 、 どう なった=なる の だ と 考[かんが]えられます=考える か 。 | 壁[かべ] が なく なって 、 二百四号室[にひゃくよんごうしつ] の 一部[いちぶ] に なりました=なる 。 | 番号[ばんごう] が 変[か]わって=変わる 、 今[いま] は 二百六号室[にひゃくろくごうしつ] に なって います=いる 。 | 一階[いっかい] に 移[うつ]されて 、 今[いま] は 物置[ものおき] に なって います=いる 。
+= kitchens | Two kitchens, twenty steps, and the mark of a wall exactly halfway. 205 didn't vanish. It was added on. | What seems to have happened to room 205?
+^ 台所[だいどころ] が 二[ふた]つ あり 、 広[ひろ]さ も ほか の 部屋[へや] の 二倍[にばい] です 。 真[ま]ん中[なか] に は 、 壁[かべ] が あった 跡[あと] も 残[のこ]って います 。
+% 三百三十六回[さんびゃくさんじゅうろっかい] | Three Hundred and Thirty-Six Times
+[kitchen mid cut=wipe] Minegishi's small kitchen. Tōyama has come for the tea she was promised. She's holding the cup, and not drinking.
+* clock 15:00
+* noise home
+toyama 248 plain hold=tea,both
+minegishi 92 plain
+峰岸> 見[み]て=見る きました 。 台所[だいどころ] が 二[ふた]つ の 部屋[へや] 。 | I've been to see it. The room with two kitchens.
+* wait .8
+toyama sad
+遠山> … 二百五[にひゃくご] に は ね 、 太鼓[たいこ] を たたく 若[わか]い 子[こ] が いた=いる ん だ よ 。 | ...There was a young man in 205, you see. He played the drums.
+遠山> 家賃[やちん] を 八[はち]か月[げつ] ためて 、 ある 晩[ばん] 、 いなく なった=なる 。 一九九八年[せんきゅうひゃくきゅうじゅうはちねん] の こと だ 。 | He got eight months behind with the rent, and one night he was gone. That was in 1998.
+峰岸> 夜逃[よに]げ … 。 | He did a moonlight flit...
+[tabletop close] An old bank book, just for room 205. 38,000 yen, month after month, from somebody who signs as "Swallow". At the bottom: "Taken out: nothing."
+* sound page-turn
++ xn2bankbook205 170 108 180
+* mark book
+峰岸> でも 、 お金[かね] は 来[き]て=来る います=いる 。 毎月[まいつき] 、 二十八年[にじゅうはちねん] も 。 | But the money comes. Every month, for twenty-eight years. | off
+* sound keyboard
+峰岸> ええと 、 三百三十六回[さんびゃくさんじゅうろっかい] … ！ ？ 借[か]りた=借りる 分[ぶん] は 、 とっくに 返[かえ]し終[お]わって います=いる よ ！ | Let me see, that's three hundred and thirty-six times...?! He paid off what he owed ages ago! | off
+* wait .8
+[kitchen mid] Tōyama looks down into her tea for a while.
+toyama 248 plain hold=tea,both
+minegishi 92 puzzled
+遠山> おばあさん も 、 知[し]って=知る いた=いる よ 。 一円[いちえん] も 、 使[つか]わなかった=使う 。 | Your grandmother knew that. She never spent one yen of it.
+* mark decide
+?> 遠山 | で 、 どう する の 。 「 もう 払[はら]わなくて=払う いい 」 って 、 教[おし]える つもり かい ？ | So what will you do? Are you going to tell him he can stop? | 峰岸
+- right | その 前[まえ] に 、 祖母[そぼ] が なぜ 教[おし]えなかった=教える の か 、 知[し]りたい=知る です 。 | First I'd like to know why my grandmother never told him.
+- near | いいえ 。 もらえる=もらう もの は 、 もらって=もらう おく つもり です 。 | No. If it's coming to me, I mean to take it. | … おばあさん に は 、 似[に]て=似る いない=いる ね え 。 | ...You don't take after your grandmother, then.
+- wrong | はい 。 明日[あした] 、 銀行[ぎんこう] に 電話[でんわ] して 、 止[と]めて=止める もらいます=もらう 。 | Yes. I'll ring the bank tomorrow and have them stop it. | … そう かい 。 あんた が 、 大家[おおや]さん だ から ね 。 | ...Will you? Well, you're the landlord.
+&= good | 聞[き]かなかった=聞く 理由[りゆう] | The Reason She Never Told Him | その前に puts one thing in front of another. Before changing what somebody did for twenty-eight years, find out why they did it.
+^ 「 その 前[まえ] に 」 と 言[い]う と 、 すぐ に 決[き]めず 、 先[さき] に 確[たし]かめたい こと が ある と 伝[つた]えられます 。 峰岸[みねぎし]さん は 、 祖母[そぼ] の 考[かんが]え を 大切[たいせつ] に しました 。
+[kitchen mid] For the first time today, Tōyama looks Minegishi straight in the eye.
+toyama 248 happy hold=tea,both
+minegishi 92 plain
+遠山> … あんた 、 おばあさん に 、 ちょっと 似[に]て=似る きた ね 。 | ...You know, you're getting a bit like your grandmother.
+minegishi happy
+峰岸> それ は 、 本当[ほんとう] の こと です か 。 | Is that the truth?
+遠山> さあ 。 そう と は 限[かぎ]らない よ 。 | Ah. I don't promise that.
+* sound rimshot
+&= oops | 冷[さ]めた=冷める お茶[ちゃ] | Cold Tea | She'd told you that not one yen was spent. Nobody saves something for twenty-eight years by accident.
+^ 「 一円[いちえん] も 使[つか]わなかった 」 と いう 言葉[ことば] は 、 大切[たいせつ] な ヒント でした 。 決[き]める 前[まえ] に 、 「 なぜ 教[おし]えなかった の です か 」 と 聞[き]きたい ところ です 。
+[kitchen mid] Tōyama has gone home without drinking her tea. Nao has come in for a biscuit, and looks at the empty place.
+minegishi 92 sad
+nao 248 puzzled
+ナオ> 遠山[とおやま]さん 、 お茶[ちゃ] 、 残[のこ]した=残す の ？ … 初[はじ]めて 見[み]た=見る 。 | Tōyama left her tea? ...I've never seen that before.
+峰岸> … うん 。 何[なに] か 、 間違[まちが]えた=間違える みたい 。 | ...Yeah. I think I got something wrong.
+&= always
+% 赤[あか]い 丸[まる] | Small Red Rings
+[room wide time=evening cut=fade] Evening. Minegishi is going through their grandmother's things. An old calendar is rolled up in the corner.
+* clock 19:20
+* noise none
+minegishi 120 tired
+* sound paper
+峰岸> カレンダー … ？ 何年分[なんねんぶん] も ある 。 | Calendars...? There are years of them.
+[tabletop close time=evening] March. Round the twenty-fifth there's a small red ring, and next to it, in neat handwriting: "205: it came."
++ xn2ringcal 170 104 166
+* mark ring
+峰岸> 二十五日[にじゅうごにち] … 。 「 二百五[にひゃくご] 、 来[き]た=来る 」 。 | The twenty-fifth... "205: it came." | off
+* sound page-turn
+* wait .5
+* sound page-turn
+* wait .5
+* sound page-turn
+峰岸> 毎月[まいつき] … 。 毎月[まいつき] 、 丸[まる] を つけて いた=いる ん だ 。 | Every month... She put a ring round it every single month. | off
+* wait 1
+[room close time=evening] Minegishi reads the words out again, more slowly. They aren't the words of somebody counting money.
+minegishi C sad
+峰岸> 「 払[はら]った=払う 」 じゃ ない 。 「 来[き]た=来る 」 … 。 | Not "paid". "It came"...
+* sound heartbeat
+* wait 1.2
+minegishi plain
+峰岸> 心得[こころえ] 。 二百五号室[にひゃくごごうしつ] から 家賃[やちん] が 来[き]たら=来る 、 安心[あんしん] する こと 。 | The rule. "When rent comes from 205, be relieved."
+* wait 1
+[room wide time=evening] Minegishi has hung this year's calendar on the wall. They take out a red pen, and look for the twenty-fifth.
+minegishi 170 plain hold=pen,r back=1
+* sound write
+* wait 1
+峰岸> … 今月[こんげつ] も 、 来[き]ました=来る よ 。 おばあちゃん 。 | ...It came this month, too, Grandma.
+* sound wind-chime
+* wait 1.5
+&= before
+[xn2leakroom wide] Everybody is round the pot, under the leaking ceiling, eating.
+* noise none
++ lowtable 180 186 90
++ xn2potfull 180 160 62
+minegishi 60 happy pose=seiza
+toyama 262 happy pose=seiza
+峰岸> 大家[おおや] に なった=なる 、 最初[さいしょ] の 日[ひ] 。 心得[こころえ] に は 、 どれ も 、 わけ が ありました=ある 。 | My first day as a landlord. Every rule in the handbook turned out to have a reason. | off
+[xn2landend mid time=evening] Two doors, side by side: 204 and 206.
+峰岸> でも 、 家賃[やちん] を 払[はら]って=払う いる 二百五号室[にひゃくごごうしつ] は 、 どこ に も ありません 。 | But room 205, which pays its rent, isn't anywhere. | off
+* wait .5
+&= next | 百二[ひゃくに] の 料理[りょうり] を ほめない=褒める こと | Don't Praise the Cooking in 102
+[xn2flats mid] Minegishi is holding an enormous lunch box, and smiling in a way that looks painful.
+* noise birds
+minegishi 170 sweat hold=bento,both
+峰岸> 一度[いちど] 、 「 おいしい 」 と 言[い]った=言う だけ な の に … 。 今日[きょう] で 、 九日目[ここのかめ] です 。 | All I did was say it was delicious, once... This is the ninth day.
+? 岸[きし]さん は 、 台所[だいどころ] が 二[ふた]つ ある こと を 、 なぜ 言[い]いません=言う でした か 。 | 一[ひと]つ に されて しまう と 、 損[そん] だ から です 。 | 二[ふた]つ ある の が 、 普通[ふつう] だ と 思[おも]った=思う から です 。 | 大家[おおや]さん が 、 もう 知[し]って=知る いる と 思[おも]った=思う から です 。
+= kitchens | 言ったら、一つ減るかもしれない. He knew it was odd. He also knew that it was useful. | Why hadn't Kishi mentioned his two kitchens?
+^ 「 変[へん] だ と 思[おも]いました 」 と 言[い]って います から 、 普通[ふつう] だ と は 思[おも]って いません 。 便利[べんり] だった ので 、 黙[だま]って いた の です 。
+? 二百五号室[にひゃくごごうしつ] の 人[ひと] が 送[おく]って=送る いる お金[かね] に ついて 、 正[ただ]しい の は どれ です か 。 | 借[か]りた=借りる 分[ぶん] は もう 返[かえ]した=返す のに 、 まだ 送[おく]って=送る います=いる 。 | 借[か]りた=借りる 分[ぶん] が 多[おお]くて=多い 、 まだ 返[かえ]し終[お]わりません 。 | 祖母[そぼ] が 、 もっと 送[おく]る よう に 頼[たの]みました=頼む 。
+= book | Eight months were owed. Three hundred and thirty-six have been paid. | Which is true of the money from 205?
+^ ためた 家賃[やちん] は 、 八[はち]か月分[げつぶん] でした 。 でも 、 もう 三百三十六回[さんびゃくさんじゅうろっかい] も 送[おく]って います 。 とっくに 返[かえ]し終[お]わって います 。
+? 祖母[そぼ] が 「 払[はら]った=払う 」 で は なく 、 「 来[き]た=来る 」 と 書[か]いた=書く の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | お金[かね] より も 、 便[たよ]り と して 待[ま]って=待つ いた=いる から です 。 | お金[かね] が 足[た]りなくて=足りる 、 とても 困[こま]って=困る いた=いる から です 。 | 二百五[にひゃくご] の 人[ひと] が 、 会[あ]い=会う に 来[き]た=来る から です 。
+= ring | You write "it came" about a letter. And then the rule makes sense: be relieved. | Why might she have written "it came" and not "paid"?
+^ 「 来[き]た 」 は 、 手紙[てがみ] や 便[たよ]り に 使[つか]う 言葉[ことば] です 。 毎月[まいつき] の 家賃[やちん] は 、 「 元気[げんき] です 」 と いう 知[し]らせ だった の かもしれません 。
+~ 〜とは思えない: I can't believe that. 当てにならない: you can't rely on it. とっくに: long ago. And 似てきた, with てくる, is a change that's still going on.
+^ 「 似[に]て きた 」 は 、 「 前[まえ] より 、 だんだん 似[に]て いる 」 と いう 意味[いみ] です 。 「 とっくに 」 は 、 「 思[おも]った より 、 ずっと 前[まえ] に 」 と いう 気持[きも]ち を 表[あらわ]します 。

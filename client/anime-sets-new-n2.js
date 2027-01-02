@@ -203,6 +203,14 @@ add('xn2rule1', rule(['心得', 'その一'], '雨の日は', '二百三に', '�
 add('xn2bankbook', p('M-50-36h100v84h-100z', '#FFFDF4', 2.6) + b(-50, -36, 100, 13, '#8FC7B8', 0, 2) + say(0, -26, 9, '家賃（二十五日）', INK) + [['二百二', 1], ['二百三', 1], ['二百四', 1], ['二百五', 0]].map(([t, k], i) => (k ? '' : flat(-46, -15 + i * 14, 92, 13, '#F9E48C')) + say(-26, -4.500 + i * 14, 9.5, t, INK) + say(22, -4.500 + i * 14, 9.5, '38,000', k ? INK : RED)).join(''), [52, 50]);
 add('xn2protest', b(-3, -14, 6, 62, '#C98B54', 1, 2) + b(-36, -50, 72, 40, W, 2, 2.6) + say(0, -33, 12, '値上げ', RED) + say(0, -18, 12, '反対！', RED), [38, 52], [-22, 40, 104, 14]);
 
+// Room 204, which is twice as long as it ought to be: two sinks, two windows, and a beam where a wall used to stand.
+const sinkside = x => b(x, 22, 62, 40, '#BFE0EF', 1, 2.6) + L(`M${x + 31} 22v40`, 2) + b(x - 8, 104, 78, 48, '#D9C39A', 1, 2.6) + b(x - 12, 98, 86, 9, '#C3CBCF', 1, 2.4) + L(`M${x + 30} 98v-16q0-8 10-8v6`, 3, '#8F979B') + L(`M${x + 31} 108v44`, 1.8) + b(x + 48, 84, 18, 14, '#D9827A', 2, 2);
+N2_PLACES.xn2room204 = wide => { const art = all('#F3E8CC') + sinkside(36) + sinkside(236) + b(160, -60, 20, 72, '#A9794C', 0, 2.6) + L('M163 12v140M177 12v140', 1.4, '#D8C7A0') + b(-60, 4, 460, 9, '#A9794C', 0, 2.4); return wide ? art + floor('#C9A775') : near(art); };
+// A calendar from the kitchen wall. Every twenty-fifth has a small red ring, and so it goes back for years.
+add('xn2ringcal', b(-58, -56, 116, 112, W, 1, 2.8) + b(-58, -56, 116, 24, '#3F7A5A', 1, 2.6) + say(0, -39, 13, '三 月', '#FFF6E2') + many(31, i => say(-45 + i % 7 * 15, -20 + Math.floor(i / 7) * 16, 9, String(i + 1), i % 7 === 0 ? RED : INK)) + o(0, 25, 8.5, 8, 'none', 2.2).replaceAll(`stroke="${K}"`, 'stroke="#D8323C"') + say(28, 51, 8, '二〇五 来た', '#D8323C'), [62, 60]);
+// The old bank book kept only for 205, with nothing ever taken out.
+add('xn2bankbook205', b(-64, -50, 128, 100, '#F4F0E0', 1, 2.8) + b(-64, -50, 128, 18, '#7BA07A', 1, 2.4) + say(0, -37, 10.5, '二〇五号室', '#FFF6E2') + ['二月', '三月', '四月'].map((t, i) => say(-44, -16 + i * 18, 9.5, t, INK) + say(4, -16 + i * 18, 9.5, '三八、〇〇〇', INK) + say(48, -16 + i * 18, 8, 'ツバメ', '#3F6EA8') + L(`M-58 ${-10 + i * 18}h116`, 1.1, '#C9C2AE')).join('') + say(-22, 42, 8.5, '引き出し', INK) + say(28, 42, 8.5, 'なし', RED), [68, 54]);
+
 // ---------- Ward Nine ----------
 // A hospital at night, dark in its own right so that the lamps, the call lights and the line of light under a door can glow.
 const NIGHT = '#3B4A66', glowing = (x, y, rx, ry, c = '#FFE9A8', a = .28) => `<ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="${c}" opacity="${a}"/>`;
