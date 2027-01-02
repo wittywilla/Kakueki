@@ -93,8 +93,8 @@ kumada love
 * camera home in=0
 [xn5bcornerwet wide] Kumada opens the tiny umbrella and holds it over their own head. It covers one ear. Nozomi and Mike stare.
 + xn5bstand9 156 174 90 back
-kumada 66 happy k=.86 cheek,down hold=xn5bopensmall,l,90
-nozomi 250 shock hat=rail k=.64
+kumada 62 happy k=.98 cheek,down hold=xn5bopensmall,l,90
+nozomi 254 shock hat=rail k=.8
 mike 314 shock k=.8
 * sound umbrella-open
 * wait 2
@@ -127,7 +127,7 @@ kumada 176 sad pose=crouch
 くまだ> ごめんなさい 。 寒[さむ]い です か 。 | {ごめんなさい I'm sorry}. Are you {寒い cold}?
 のぞみ> … だれ です か 。 | ...{だれ Who} is it? | off
 [xn5bparkrain wide weather=rain] On the grass is one small pink flower in a pot, drooping in the rain. Kumada kneels beside it.
-+ xn5bwetflower 196 190 120
++ xn5bwetflower 184 190 120
 kumada 110 love pose=kneel k=1.1
 * wait 1.6
 くまだ> わたし の 友達[ともだち] です 。 | This is {わたし+の my} {友達 friend}.
@@ -141,8 +141,8 @@ nozomi 268 shock from=right by=walk in=1 out,down hold=xn5bopenorange,l,100 k=.8
 &= good | 小[ちい]さい 傘[かさ] | The Small Umbrella | かわいい is cute and 怖い is scary. They sound alike, so take your time with them.
 ^ 「 かわいい 」 と 「 怖[こわ]い 」 は 、 音[おと] が 近[ちか]い です 。 ゆっくり 言[い]いましょう 。
 [xn5bparkrain wide weather=rain] Kumada opens the tiny umbrella over the flower. It fits perfectly.
-+ xn5bflower 196 190 120
-+ xn5bopensmall 208 124 100
++ xn5bflower 184 190 120
++ xn5bopensmall 196 124 100
 kumada 110 happy pose=kneel out,down k=1.1
 mike 306 happy
 nozomi 268 happy out,down hold=xn5bopenorange,l,100 k=.8 g=194 hat=rail
@@ -154,8 +154,8 @@ mike plain
 kumada laugh
 くまだ> はい 、 とても ！ | {はい Yes}, {とても very}!
 [xn5bparkrain wide weather=rain] Nozomi holds the big orange umbrella over Kumada. Mike sits by the flower, under the small one.
-+ xn5bflower 196 190 120
-+ xn5bopensmall 208 124 100
++ xn5bflower 184 190 120
++ xn5bopensmall 196 124 100
 kumada 132 love pose=kneel k=1.05
 nozomi 72 happy down,out hold=xn5bopenorange,r,112 k=.94 g=192 hat=rail
 mike 240 love
@@ -164,7 +164,7 @@ mike 240 love
 &= oops | 大[おお]きい 花[はな] | A Big Flower | かわいいですね asks you to agree. いいえ、小さいです says no, and calls the friend small. Kumada took it very seriously.
 ^ 「 かわいい です ね 」 の 答[こた]え は 、 「 はい 、 かわいい です 」 です 。
 [xn5bparkrain wide weather=rain] Kumada looks at the flower, then stands up and makes a fist.
-+ xn5bwetflower 196 190 120
++ xn5bwetflower 184 190 120
 kumada 110 angry up,down k=1.05
 mike 306 puzzled
 nozomi 268 sweat out,down hold=xn5bopenorange,l,100 k=.8 g=194 hat=rail

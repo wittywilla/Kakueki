@@ -91,7 +91,7 @@ kai 110 puzzled
 [xn5bmomoroom mid] Yui goes and stands right where Momo was standing. She looks out. There's a yellow ball beside the house on the right.
 * noise home
 yui 170 puzzled back=1 g=262
-momo 22 plain hat=sun g=262
+momo 54 plain hat=sun g=262
 * wait 1.6
 ?> もも | … 右[みぎ] の うち は 、 だれ の うち です か 。 | ...{だれ+の#2 Whose} {うち house} is the one on the {右 right}? | ゆい
 - right | わたし の うち です ！ | It's {わたし+の my} {うち house}!

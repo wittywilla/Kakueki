@@ -86,8 +86,8 @@ goro sad
 [xn5batbarber mid] Gorō has taken it off. One long hair stands straight up from the top of his head, like a flower.
 * noise none
 maimai 92 plain
-goro 250 sad g=292 down,hold hold=xn5bwoolhat,r,70
-+ xn5blonghair 250 96 100 id=hair
+goro 232 sad g=292 down,hold hold=xn5bwoolhat,r,70
++ xn5blonghair 232 96 100 id=hair
 * sound boing
 * wait 2
 maimai shock
@@ -126,13 +126,13 @@ maimai 106 proud
 - wrong | 一分[いっぷん] です ！ 急行[きゅうこう] です から ！ | {一分 One minute}! I'm an {急行 express}! | 一分[いっぷん] ！ | {一分 One minute}!
 &= good | 五時間[ごじかん] | Five Hours | 五時 is five o'clock. 五時間 is five hours. 間 is what makes it a length of time.
 ^ 「 五時[ごじ] 」 は 、 時計[とけい] の 時間[じかん] です 。 「 五時間[ごじかん] 」 は 、 長[なが]さ です 。
-[xn5batbarber wide time=evening cut=fade] The sun's going down. Maimai has climbed all the way up the chair, and has just reached Gorō's head. Gorō is fast asleep.
+[xn5batbarber wide time=evening cut=fade] The sun's going down. Maimai has climbed all the way up the back of the chair, and has just reached Gorō's head. Gorō is fast asleep.
 * noise crickets
 + xn5bchair 232 190 125 back
 goro 232 sleepy pose=sit
 + xn5blonghair 222 70 72 id=hair
-maimai 176 proud k=.62 g=112
-+ xn5bscissors 210 58 76 turn=80
+maimai 272 proud k=.5 g=104 face=-1
++ xn5bscissors 236 52 64 turn=-80
 * wait 1.6
 * sound snap
 * hide hair
@@ -181,11 +181,11 @@ goro laugh
 * react goro laugh
 [xn5batbarber wide time=evening] Gorō rubs Maimai's shell with a soft cloth. It shines. The red chair is beside him.
 * noise crickets
-+ xn5bchair 276 190 125 id=seat
-maimai 84 love
-goro 166 happy hold,down hold=xn5bcloth,l,70
-+ spark 52 82 60
-+ spark 24 112 40
++ xn5bchair 276 190 125 id=seat back
+maimai 150 love
+goro 52 happy down,hold hold=xn5bcloth,r,70
++ spark 150 74 50
++ spark 166 110 36
 * sound cloth
 * wait 1
 ごろう> はい 、 ぴかぴか です 。 | There. {ぴかぴか Shiny}.
@@ -193,7 +193,7 @@ goro 166 happy hold,down hold=xn5bcloth,l,70
 maimai shock
 マイマイ> いい です か ！ うち に 、 置[お]きます=置く ！ | May I?! I'll keep it at {うち home}!
 * wait .5
-* move seat 76 150 in=.9 by=arc
+* move seat 128 150 in=.9 by=arc
 * hide seat
 * sound pop
 * wait 1

@@ -77,7 +77,7 @@ yagi 250 sleepy
 [xn5bcolors mid missed=1] Kero puts up a hand. The cat shakes their head. They want to do this one by themselves.
 * noise rain
 haiiro 92 plain
-kero 250 happy k=.85 g=246 down,up
+kero 250 happy k=.85 g=212 down,up
 はいいろ> … あたたかい 色[いろ] です 。 | ...It's a {あたたかい warm} {色 color}.
 * wait .6
 [xn5bsnowfront wide cut=fade] The snow, forty years ago. This time it's from the kitten's side. Everything's white.
@@ -153,7 +153,7 @@ haiiro laugh
 kero 196 laugh k=.72 hold,down hold=xn5bcloudpic,l,70
 penny 252 happy
 haiiro 302 proud
-hoshiro 60 happy down,hold hold=xn5bgraypencil,r,80
+hoshiro 60 happy down,hold hold=xn5bgraypencil,r,54
 ケロ> 雲[くも] です ！ | It's a {雲 cloud}!
 はいいろ> きれい です ね 。 | It's {きれい beautiful}.
 * wait .8

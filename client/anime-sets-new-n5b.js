@@ -73,7 +73,7 @@ const REST = [['休', 'やす'], ['み', '']], DAYS = { mon: ['月', 'げつ'], 
 const paper = (d, more) => b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -39, 2.4, 2.4, RED, 1.4) + ruby(0, -12, 16, [DAYS[d], ['曜', 'よう'], ['日', 'び'], [more ? '' : 'は', '']]) + (more ? ruby(0, 11, 13, [['午', 'ご'], ['後', 'ご'], ['は', '']]) : '') + ruby(0, more ? 37 : 30, more ? 17 : 24, REST, RED);
 for (const d of Object.keys(DAYS)) add('xn5bsign' + d, paper(d, d === 'thu'), [76, 92]);
 // The barber takes two days off.
-add('xn5bsigntue', b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -39, 2.4, 2.4, RED, 1.4) + ruby(0, -16, 15, [DAYS.mon, ['曜', 'よう'], ['日', 'び']]) + ruby(4, 8, 15, [DAYS.tue, ['曜', 'よう'], ['日', 'び'], ['は', '']]) + ruby(0, 36, 20, REST, RED), [76, 92]);
+add('xn5bsigntue', b(-38, -46, 76, 92, CREAM, 2, 2.2) + o(0, -42.5, 2, 2, RED, 1.2) + ruby(0, -18, 14, [DAYS.mon, ['曜', 'よう'], ['日', 'び']]) + ruby(2, 4, 14, [DAYS.tue, ['曜', 'よう'], ['日', 'び'], ['は', '']]) + ruby(0, 36, 19, REST, RED), [76, 92]);
 const shutter = (x, w, c, y = 62) => b(x, y, w, 152 - y, c, 0, 2.6) + many(Math.floor((152 - y) / 11) - 1, i => L(`M${x + 2} ${y + 11 + i * 11}h${w - 4}`, 1.4)), notice = (x, y) => b(x - 11, y - 15, 22, 30, CREAM, 1, 1.8) + L(`M${x - 6} ${y - 6}h12M${x - 6} ${y}h12`, 1.4) + L(`M${x - 7} ${y + 8}h14`, 2.4, RED);
 const building = (wall, roof, sign, name, more) => all('#CFE8F3') + `<g fill="#fff">${o(60, 24, 22, 8, '#fff', 0)}${o(80, 20, 16, 8, '#fff', 0)}</g>` + b(70, 34, 230, 118, wall, 0, 2.8) + b(62, 26, 246, 12, roof, 2, 2.6) + b(110, 41, 150, 25, sign, 3, 2.4) + ruby(185, 61, 13, name, '#fff') + more;
 const SHOPS = {
@@ -92,10 +92,12 @@ add('xn5bpad', b(-15, -20, 30, 40, CREAM, 2, 2) + b(-15, -22, 30, 6, '#6E5C7C', 
 add('xn5bchair', b(-17, -58, 34, 26, RED, 7, 2.6) + b(-21, -30, 42, 11, RED, 5, 2.6) + b(-26, -38, 7, 14, '#8D96A0', 3, 2) + b(19, -38, 7, 14, '#8D96A0', 3, 2) + b(-4, -20, 8, 14, '#B9C2CA', 0, 2.2) + o(0, -4, 17, 4, '#B9C2CA', 2.2), [54, 60, 0, -29], [0, -4, 50, 0]);
 add('xn5bplate', o(0, 0, 46, 20, '#F4F8FA', 2.6) + o(0, -1, 32, 12, '#DCEBF2', 1.6) + p('M-18-1q12-11 26 0l8-6v12l-8-6q-14 11-26 0z', '#4E86B5', 1.8) + o(-9, -3, 1.3, 1.3, K, 0), [92, 40], [0, 16, 60, 0]);
 add('xn5brod', L('M-8 8L66-64', 3.4, '#8A5A33') + L('M66-64C70-46 69-34 70-14', 1.2), [80, 74, 31, -28], [0, 0, 60, 0]);
+// The same rod standing straight up, with its line hanging down into the river.
+add('xn5brodup', L('M0 8L20-82', 3.4, '#8A5A33') + L('M20-82Q60-84 72-50T84 26', 1.2), [90, 112, 40, -36]);
 add('xn5bscissors', L('M-3 2L7-24M3 2L-7-24', 3, '#8D96A0') + o(-7, 8, 6, 6, 'none', 2.8) + o(7, 8, 6, 6, 'none', 2.8), [28, 40, 0, -5], [0, 8, 80, 0]);
 add('xn5bclock', o(0, -20, 20, 20, CREAM, 3) + many(12, i => { const a = i * Math.PI / 6; return L(`M${(Math.sin(a) * 15).toFixed(1)} ${(-20 - Math.cos(a) * 15).toFixed(1)}l${(Math.sin(a) * 2).toFixed(1)} ${(-Math.cos(a) * 2).toFixed(1)}`, 1.4); }) + L('M0-20V-31M0-20h8', 2.4) + o(0, -20, 1.8, 1.8, RED, 0), [42, 42, 0, -20], [0, -2, 80, 0]);
 add('xn5bhair', p('M-5 0Q-9-12 4-22', 'none', 2.6, INK), [16, 24]);
-add('xn5bwoolhat', p('M-22 10Q-24-20 0-22T22 10z', '#5A6E9A', 2.6) + b(-25, 6, 50, 12, '#7C90BC', 5, 2.4) + o(0, -25, 7, 6.500, '#E6EAF2', 2.2), [52, 52, 0, -6], [0, 10, 60, 0]);
+add('xn5bwoolhat', p('M-22 10Q-24-20 0-22T22 10z', '#D5503F', 2.6) + b(-25, 6, 50, 12, '#F2C7A0', 5, 2.4) + o(0, -25, 7, 6.500, '#FFF3DC', 2.2), [52, 52, 0, -6], [0, 10, 60, 0]);
 add('xn5bcloth', p('M-18-10Q-6-16 4-10T20-8Q16 4 20 14Q8 10 0 16T-20 12Q-14 0-18-10z', '#F6D98A', 2.4) + L('M-10-4Q0 0 10-4M-10 6Q0 10 10 5', 1.4, '#C9A24E'), [42, 34], [0, 0, 60, 0]);
 // The picture at the museum: nothing but sky.
 add('xn5bbigpic', b(-94, -58, 188, 108, '#B98A4A', 1, 3) + b(-86, -50, 172, 92, '#4F8FD0', 0, 2) + o(-40, -18, 34, 11, '#BFE0F7', 0) + o(-22, -24, 22, 10, '#DDF0FB', 0) + o(44, 8, 36, 10, '#A4D0F0', 0) + o(58, 2, 20, 9, '#DDF0FB', 0) + flat(-86, 24, 172, 17, '#2F6CB0'), [190, 110, 0, -4]);
@@ -251,5 +253,5 @@ add('xn5bheights', b(-38, -94, 76, 188, '#D9A870', 1, 3) + L('M-26-94V94M22-94V9
 
 // How a hand takes hold of these: open umbrellas by the handle, and food and jars the right way up.
 for (const n of Object.keys(SET_PROPS).filter(n => /^xn5bopen/.test(n))) SET_HOLDS[n] = 'umbrella';
-SET_HOLDS.xn5bbrokenred = 'umbrella'; SET_HOLDS.xn5brod = 'long';
+SET_HOLDS.xn5bbrokenred = SET_HOLDS.xn5bheldcat = 'umbrella'; SET_HOLDS.xn5brod = 'long';
 for (const n of ['xn5bnigiri1', 'xn5bjarwhite', 'xn5bstrawhat']) SET_HOLDS[n] = 'level';

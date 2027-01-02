@@ -132,7 +132,7 @@ maimai 64 happy
 + bench 250 178 80 back
 shibao 250 love pose=sit
 maimai 96 proud
-+ xn5brod 72 102 92 turn=-34
++ xn5brodup 74 100 100
 * react shibao happy
 しばお> 友達[ともだち] です ！ | You're a {友達 friend}!
 * sound splash

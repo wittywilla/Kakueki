@@ -45,7 +45,7 @@ haiiro puzzled
 [xn5bcolors mid] Kero looks up at the shelves, and then straight at the cat.
 * noise rain
 haiiro 92 plain
-kero 250 happy k=.85 g=246
+kero 250 happy k=.85 g=212
 ?> ケロ | 灰色[はいいろ] を 、 ください ！ | {ください I'd like} {灰色 gray}, please! | はいいろ
 - right | すみません 。 灰色[はいいろ] は 、 ありません=ある 。 | {すみません I'm sorry}. We {ありません haven't got} any {灰色 gray}.
 - near | すみません 。 灰色[はいいろ] は 、 いません=いる 。 | {すみません I'm sorry}. {灰色 Gray} {いません isn't here}. | えっ ？ 灰色[はいいろ] の 猫[ねこ] は 、 います=いる よ ！ | {えっ Huh}? {います There's} a {灰色 gray} {猫 cat} right here!
@@ -53,7 +53,7 @@ kero 250 happy k=.85 g=246
 [xn5bcolors mid missed=1] Kero points at the cat. The cat looks behind them to see who's there.
 * noise rain
 haiiro 92 puzzled
-kero 250 laugh k=.85 g=246 out,down
+kero 250 laugh k=.85 g=212 out,down
 ケロ> ここ です ！ 灰色[はいいろ] ！ | Right {ここ here}! {灰色 Gray}!
 * wait .6
 [xn5bcolors wide] Penny the penguin has come in, too, and Hoshiro the owl. They're all soaked.

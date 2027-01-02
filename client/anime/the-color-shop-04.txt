@@ -48,7 +48,7 @@ hoshiro 172 happy
 % 空[から] の びん | An Empty Jar
 [xn5bcolors mid] The cat holds up the white jar and looks into it, first with one eye, then with the other.
 * noise home
-haiiro 92 puzzled hold,down hold=xn5bjarwhite,l,90
+haiiro 128 puzzled hold,down hold=xn5bjarwhite,l,90
 hoshiro 250 happy
 * wait .8
 はいいろ> … この びん 、 空[から] です か 。 | ...Is {この this} {びん jar} {空 empty}?
@@ -115,7 +115,7 @@ hoshiro 250 sad
 [xn5bcolors mid] The owl looks down at the paper and writes, very slowly.
 * noise none
 haiiro 92 happy
-hoshiro 250 sweat hold=xn5bwriting,both,80
+hoshiro 250 sweat g=232 hold=xn5bwriting,both,80
 * sound write
 * wait 1.4
 ホシロ先生> 元気[げんき] … です … か … 。 むずかしい です ね 。 | How... are... you... Goodness, this is {むずかしい hard}.

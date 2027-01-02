@@ -174,8 +174,8 @@ maimai love
 % ふみ さん の 絵[え] | Fumi's Picture
 [xn5batmuseum mid] Fumi has finished. She holds the drawing out to Maimai.
 * noise birds
-fumi 246 happy hold,down hold=xn5bdrawing,l,44
-maimai 96 plain
+fumi 250 happy hold=xn5bdrawing,both,54
+maimai 84 plain
 * sound paper
 ふみ> はい 、 どうぞ 。 | {どうぞ Here}. This is for you.
 maimai puzzled

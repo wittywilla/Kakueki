@@ -142,7 +142,7 @@ isamu love
 [xn5bcorner wide] Shirota has opened his own umbrella and is showing it to everybody, very proud. Kuroda watches from the side.
 + xn5bstand6 262 174 80 back
 boss 60 sad
-isamu 130 proud hat=flat down,out hold=xn5bheldcat,r,90
+isamu 130 proud hat=flat down,out hold=xn5bheldcat,r,62
 nozomi 300 love hat=rail k=.94
 白田> わたし の は 、 猫[ねこ] です 。 孫[まご] の 絵[え] です ！ | {わたし+の Mine} has a {猫 cat}. My {孫 grandchild} painted it!
 のぞみ> かわいい ！ | So {かわいい cute}!
@@ -191,7 +191,7 @@ nozomi shock
 のぞみ> … あっ 。 | ...{あっ Oh}.
 [room wide cut=wipe time=evening] That evening, in Kuroda's home. He opens his black umbrella for his small daughter, and there's a white cat inside. Kuroda is frozen.
 * noise none
-boss 250 shock hold,down hold=xn5bheldcat,l,90
+boss 250 shock out,down hold=xn5bheldcat,l,62
 hina 84 puzzled k=.9
 * wait 1.6
 * mark swap

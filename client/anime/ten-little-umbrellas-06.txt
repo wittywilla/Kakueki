@@ -79,8 +79,8 @@ wakaeki 262 plain from=right by=walk in=1.6
 * wait .8
 [xn5bfrontnight wide weather=rain] The stationmaster holds out a white umbrella. There's red thread around the handle. The child looks up.
 * noise rain
-chibi 130 shock
-wakaeki 232 happy out,down hold=xn5bopenthread,l,76
+chibi 160 shock
+wakaeki 236 happy k=.94 out,down hold=xn5bopenthread,l,66
 * wait 1
 駅長さん> 傘[かさ] を 、 貸[か]しました=貸す 。 白[しろ]い 傘[かさ] です 。 | I {貸しました lent} them an {傘 umbrella}. A {白い white} one. | off
 chibi happy

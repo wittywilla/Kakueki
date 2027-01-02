@@ -163,14 +163,14 @@ nur 250 puzzled
 ^ 「 何[なに] も 」 の 後[あと] は 、 「 しません 」 です 。
 [xn5bshellroom wide] Nobody does anything. It's hard for the first minute, and then it isn't.
 * noise home
-maimai 28 sleepy k=.56
-fumi 84 happy k=.66 pose=seiza
-mateo 134 sleepy k=.66 pose=floor
-shibao 180 sleepy k=.66 pose=floor
-nur 214 happy k=.66 pose=seiza
-goro 264 sleepy k=.66 pose=floor
-+ xn5bchair 312 178 90 back
-priya 312 sleepy k=.66 pose=sit
+maimai 24 sleepy k=.5
+fumi 78 happy k=.62 pose=seiza
+mateo 142 sleepy k=.62 pose=floor face=1
+nur 178 happy k=.62 pose=seiza face=1
+shibao 202 sleepy k=.62 pose=floor face=-1
+goro 246 sleepy k=.62 pose=floor face=-1
++ xn5bchair 314 178 86 back
+priya 314 sleepy k=.62 pose=sit
 * sound clock-tick
 * wait 2.4
 ヌル> … いい です ね 。 | ...This is {いい nice}.
@@ -179,13 +179,13 @@ priya 312 sleepy k=.66 pose=sit
 ^ 休[やす]み の 日[ひ] は 、 何[なに] も しない 日[ひ] です 。
 [xn5bshellroom wide] They're all sitting on the floor, out of breath. Maimai has only got as far as the door.
 * noise home
-maimai 28 laugh k=.56
-shibao 84 dizzy k=.66 pose=floor
-mateo 130 tired k=.66 pose=floor
-goro 176 tired k=.66 pose=floor
-nur 222 dizzy k=.66 pose=seiza
-priya 264 dizzy k=.66 pose=floor
-fumi 310 laugh k=.66 pose=seiza
+maimai 24 laugh k=.5
+shibao 104 dizzy k=.62 pose=floor face=1
+mateo 148 tired k=.62 pose=floor face=1
+goro 192 tired k=.62 pose=floor face=1
+nur 218 dizzy k=.62 pose=seiza face=1
+priya 240 dizzy k=.62 pose=floor face=-1
+fumi 314 laugh k=.62 pose=seiza
 * wait 1
 マテオ> … 休[やす]みましょう=休む … 。 | ...{休みましょう Let's rest}...
 * wait 1.2
@@ -193,13 +193,13 @@ fumi 310 laugh k=.66 pose=seiza
 % 明日[あした] は 、 月曜日[げつようび] | Tomorrow's Monday
 [park wide time=evening] Evening. Six people are sitting on the grass beside one snail. Nobody's in a hurry.
 * noise crickets
-fumi 26 happy k=.62 pose=seiza
-goro 72 happy k=.62 pose=floor
-shibao 114 happy k=.62 pose=floor
-priya 156 sleepy k=.62 pose=floor
-maimai 220 sleepy k=.76
-mateo 284 happy k=.62 pose=floor
-nur 318 happy k=.62 pose=seiza
+fumi 24 happy k=.62 pose=seiza
+goro 90 happy k=.62 pose=floor face=1
+shibao 132 happy k=.62 pose=floor face=1
+priya 174 sleepy k=.62 pose=floor face=1
+maimai 222 sleepy k=.66
+mateo 292 happy k=.62 pose=floor face=1
+nur 320 happy k=.62 pose=seiza
 * wait 1.4
 ごろう> 来週[らいしゅう] も 、 来[き]ます=来る か 。 | Are you {来ます coming} {来週 next week}, {も too}?
 ふみ> 来[き]ます=来る 。 日曜日[にちようび] は 、 休[やす]み です から 。 | I'm {来ます coming}. {日曜日 Sunday}'s {休み closed}, after all.
