@@ -1,0 +1,287 @@
+# a-n2-ghosts-1 | N2 | あと 一行[いちぎょう] | One Line to Go
+@ kind anime
+@ series overtime-for-ghosts 1
+@ subtitles off
+@ about Everybody else has gone home, and Asahina can hear typing. The man at the end of the office is very polite, rather see-through, and nearly finished. He's been nearly finished since 1988.
+@ stamp square single #4B3F8A #9A5B0C | 幽霊の残業 | ALMOST FINISHED | ghost 50 50 124; paper 76 58 46 ink=2
+@ person asahina hair=bob,black skin=2 looks=feminine top=blazer,navy,white legs=skirt,gray shoes=black
+@ person kinoshita hair=side,black skin=1 looks=masculine glasses=square top=suit,gray legs=pants,gray shoes=black
+@ person mizuno hair=bun,brown skin=3 looks=feminine body=broad glasses=round top=blazer,purple,white legs=pants,black shoes=black
+@ person sakaki hair=crop,gray skin=4 looks=masculine body=broad beard=moustache top=shirt,navy legs=pants,navy shoes=black
+@ cast 朝比奈 asahina Z Asahina
+@ cast 木下 kinoshita K Kinoshita
+@ cast 水野 mizuno L Mizuno
+@ cast 榊 sakaki R Sakaki
+@ word 幽霊[ゆうれい] | a ghost
+@ word 朝比奈[あさひな]さん | Asahina (with さん)
+@ word 木下[きのした] | Kinoshita
+@ word 木下[きのした]さん | Kinoshita (with さん)
+@ word 水野[みずの]課長[かちょう] | Mizuno, the section chief
+@ word 昭和[しょうわ] | Shōwa (1926–1989)
+@ word 六十三年[ろくじゅうさんねん] | the 63rd year
+@ word 一行[いちぎょう] | one line
+@ word トマト | a tomato
+@ word 言[い]いつつ | while saying (one thing, and doing another)
+@ word 助[たす]かる | to be a great help
+@ word ど | (a stammer)
+@ word 様[さま] | (very polite) san
+@ word お気[き] | (お気になさらないで) your mind, your worries
+@ word なさらないで | please don't (very polite)
+@ word 三十一日[さんじゅういちにち] | the 31st
+@ word どうしよう | What am I going to do?
+@ word 自信作[じしんさく] | a piece of work you're proud of
+@ word 書[か]けない | can't write
+@ word やらざる | (やらざるを得ない) no choice but to do
+@ word 得[え]なくて | (〜ざるを得ない) no choice but to
+@ word お疲[つか]れさま | thank you for your hard work
+@ word よかった | it was fine, good
+@ word 判子[はんこ] | a personal seal
+@ word 榊[さかき]さん | Sakaki (with さん)
+@ word お亡[な]くなり | (very polite) passing away
+@ word 申[もう]し遅[おく]れました | I should have introduced myself sooner
+@ word 企画課[きかくか] | the planning section
+@ word 課[か] | a section of a company
+@ word 二年目[にねんめ] | the second year
+@ word ファックス | a fax machine
+[xn2lateoffice wide] An office after everybody has gone. The moon is in the window, and one screen is still on. Nobody is sitting at it.
+* noise none
++ desk 90 170 76
++ xn2screen 90 163 70
+* wait .8
+* sound keyboard
+* wait 1.2
+* sound keyboard
+* wait .6
+[xn2lateoffice mid] Asahina stands quite still with a paper cup. The typing is coming from behind her.
+asahina 170 shock hold=papercup,r
+朝比奈> … 私[わたし] 、 まだ 、 何[なに]も 打[う]って=打つ いない=いる ん だ けど 。 | ...I haven't typed anything yet. | think
+* sound heartbeat
+* wait 1
+* titles
+% 定時[ていじ] の 五分前[ごふんまえ] | Five Minutes Before Closing
+[office wide cut=wipe] The same office, a few hours earlier. It's bright, and people are getting ready to leave. Mizuno hurries over with a stack of papers.
+* clock 17:55
+* noise office
++ desk 90 170 80
+asahina 130 plain
+* sound ding
+mizuno 262 happy from=right by=walk hold=papers,both
+水野> 皆[みな]さん 、 今日[きょう] は 残業[ざんぎょう] ゼロ の 日[ひ] です よ 。 早[はや]く 帰[かえ]りましょう=帰る ！ | Everyone, it's Zero Overtime Day today. Let's all go home on time!
+asahina happy
+朝比奈> はい 。 では 、 そろそろ … 。 | Yes. Then I'll just...
+[office mid] Mizuno leans in, and lowers her voice.
+asahina 92 puzzled
+mizuno 248 sweat
+水野> … と 言[い]いつつ 、 悪[わる]い ん だ けど 。 これ 、 明日[あした] の 朝[あさ] まで に 、 お願[ねが]い できる ？ | ...Having said that, I'm really sorry, but could you do this by tomorrow morning?
+* wait .6
+asahina sweat
+朝比奈> … 大丈夫[だいじょうぶ] です 。 | ...That's fine.
+水野> 助[たす]かる ！ でも 、 残業[ざんぎょう] は しない=する で ね 。 | You're a lifesaver! But don't do any overtime, will you?
+* sound rimshot
+mizuno offR by=walk
+* wait .6
+朝比奈> … どうやって ？ | ...How, exactly?
+% うるさかった=うるさい です か | Was I Too Loud?
+[xn2lateoffice wide cut=fade] Night again. At the far end of the dark office sits an old word processor, and a man in a gray suit stands over it, typing. There's mist where his feet should be.
+* clock 22:10
+* noise none
++ desk 236 170 76
++ xn2wapuro 236 163 64
+kinoshita 292 plain
++ xn2wisps 290 70 90
++ xn2mist 292 184 84
+asahina 70 shock
+* sound keyboard
+* wait 1
+朝比奈> あ 、 あの … 。 ど 、 どちら 様[さま] … 。 | E-excuse me... Wh-who are you...?
+kinoshita sweat
+[xn2lateoffice mid] The man turns round. He looks far more worried than she does. Two small blue lights bob beside him.
+asahina 92 shock
+kinoshita 248 sweat
++ xn2wisps 248 60 110 back
+* mark loud
+?> 木下 | 申[もう]し訳[わけ] ありません 。 うるさかった=うるさい です か 。 もう すぐ 終[お]わります=終わる ので 。 | I'm terribly sorry. Was I too loud? I'll be finished very soon. | 朝比奈
+- right | いえ 、 お気[き] に なさらないで ください 。 … 遅[おそ]く=遅い まで 、 大変[たいへん] です ね 。 | No, please don't worry about it. ...You're working late.
+- near | 「 すぐ 」 と いう の は 、 何時[なんじ] ごろ です か 。 | How soon is "very soon"? | そう です ね 。 四十年[よんじゅうねん] ほど 前[まえ] から 、 ずっと 、 もう すぐ な ん です が 。 | Let me see. It's been "very soon" for about forty years now.
+- wrong | 警察[けいさつ] を 呼[よ]びます=呼ぶ よ ！ | I'm calling the police! | どうぞ 。 ただ 、 前[まえ] に 呼[よ]ばれた=呼ぶ とき も 、 警察[けいさつ] の 方[かた] に は 見[み]えなかった=見える よう です 。 | Please do. But the last time somebody did, I don't think the officer could see me.
+* wait .5
+[xn2lateoffice mid] The man has taken off his worried look, and seems close to tears.
+asahina 92 puzzled
+kinoshita 248 sad
++ xn2wisps 248 60 110 back
+木下> 「 大変[たいへん] です ね 」 … 。 そんな 言葉[ことば] を 聞[き]いた=聞く の は 、 入社[にゅうしゃ] 以来[いらい] です 。 | "You're working late"... Nobody's said that to me since the day I joined.
+木下> 申[もう]し遅[おく]れました 。 企画課[きかくか] の 、 木下[きのした] です 。 | I should have introduced myself. Kinoshita, from Planning.
+朝比奈> 同[おな]じ 課[か] の 、 朝比奈[あさひな] です 。 二年目[にねんめ] です 。 | Asahina. I'm in Planning, too. It's my second year.
+kinoshita happy
+木下> では 、 私[わたし] の ほう が 、 少[すこ]し だけ 先輩[せんぱい] です ね 。 | Then I've been here just a little longer than you.
+朝比奈> あの … 失礼[しつれい] です が 、 足[あし] が 、 ない です よ ね 。 | Um... I don't mean to be rude, but you haven't got any feet.
+kinoshita shock
+木下> えっ 。 … ああ 、 本当[ほんとう] だ 。 座[すわ]って=座る ばかり いた=いる もの です から 、 気[き]づきません でした 。 | What? ...Oh, so I haven't. I've done so much sitting down, I hadn't noticed.
+* sound rimshot
+* wait .5
+[xn2lateoffice mid] Kinoshita has noticed the phone glowing in Asahina's hand, and leans in with great interest.
+asahina 92 plain hold=phone,l
+kinoshita 248 puzzled
++ xn2wisps 248 60 110 back
+木下> それ は 、 新[あたら]しい ファックス です か 。 | Is that a new kind of fax machine?
+朝比奈> … まあ 、 だいたい 、 そう です 。 | ...Well, more or less, yes.
+木下> ずいぶん 小[ちい]さい です ね 。 紙[かみ] は 、 どこ から 出[で]る ん です か 。 | It's very small. Where does the paper come out?
+朝比奈> 紙[かみ] は 、 もう あまり 使[つか]わない=使う ん です 。 | We don't really use paper any more.
+kinoshita shock
+木下> 紙[かみ] を 使[つか]わない=使う … ！ では 、 皆[みな]さん 、 もう 残業[ざんぎょう] は しない=する ん です ね 。 | No more paper...! Then nobody has to work late now!
+* wait .8
+asahina tired
+朝比奈> … それ が です ね 。 | ...About that.
+* sound sad-sting
+% 昭和[しょうわ] 六十三年[ろくじゅうさんねん] の 締[し]め切[き]り | A Deadline from 1988
+[xn2office88 wide cut=fade] The same office, long ago. There's a calendar for October 1988, and paper everywhere. Kinoshita, with both feet, is typing at the word processor.
+* clock 21:00
++ desk 220 170 76
++ xn2wapuro 220 163 64
+kinoshita 130 plain
+* sound keyboard
+木下> 木下[きのした] と 申[もう]します=申す 。 この 報告書[ほうこくしょ] を 、 今日中[きょうじゅう] に 出[だ]さなければ=出す ならなくて=なる 。 | My name's Kinoshita. I had to hand in this report by the end of the day. | off
+木下> あと 一行[いちぎょう] 。 あと 一行[いちぎょう] だけ 、 と 思[おも]って=思う いる うち に … 。 | Just one more line. I kept thinking, just one more line, and before I knew it... | off
+* wait .8
+[xn2lateoffice mid] Back in the dark office. Asahina looks from him to the moon and back.
+asahina 92 puzzled
+kinoshita 248 plain
++ xn2wisps 248 60 110 back
+木下> ところで 、 今日[きょう] は 、 何日[なんにち] です か 。 締[し]め切[き]り は 、 十月[じゅうがつ] 三十一日[さんじゅういちにち] な ん です が 。 | What's the date today, by the way? My deadline's October 31.
+asahina sweat
+朝比奈> … 締[し]め切[き]り は 、 もう 、 過[す]ぎて=過ぎる いる と 思[おも]います=思う 。 かなり 。 | ...I think you may have missed it. By quite a bit.
+kinoshita shock
+木下> やっぱり ！ ど 、 どうしよう 。 課長[かちょう] に 怒[おこ]られる=怒る 。 | I knew it! Wh-what am I going to do? My boss will be furious.
+* wait .6
+asahina happy
+朝比奈> それ なら 、 私[わたし] が 見[み]ます=見る 。 … どんな 報告書[ほうこくしょ] な ん です か 。 | Then let me have a look. ...What's it about?
+* sound paper
+[tabletop close] A yellowed report. The title is "How to Reduce Overtime". Three red seals are at the bottom, and the last box is empty.
++ xn2report88 170 104 160
+* mark report
+* wait 1
+朝比奈> 「 残業[ざんぎょう] を 減[へ]らす 方法[ほうほう] に ついて 」 … 。 | "How to Reduce Overtime"... | off
+* sound rimshot
+* wait 1
+[xn2lateoffice mid] Asahina is trying very hard not to laugh. Kinoshita is completely serious.
+asahina 92 sweat
+kinoshita 248 happy
++ xn2wisps 248 60 110 back
+木下> 自信作[じしんさく] です 。 これ が 完成[かんせい] すれば=する 、 みんな 、 早[はや]く 帰[かえ]れる=帰る よう に なる はず です 。 | It's the best thing I've ever written. Once it's finished, everybody will be able to go home early.
+朝比奈> … 最後[さいご] の 一行[いちぎょう] に は 、 何[なに] を 書[か]く ん です か 。 | ...And what goes in the last line?
+kinoshita sad
+* wait 1
+木下> それ が … 。 「 まず 、 」 の 後[あと] が 、 どうしても 書[か]けない ん です 。 | Well... It starts, "First of all," and I can't for the life of me think what comes next.
+* wait .8
+?? 木下[きのした]さん の 報告書[ほうこくしょ] が おかしい の は 、 なぜ です か 。 | 残業[ざんぎょう] を 減[へ]らす ため の 報告書[ほうこくしょ] で 、 残業[ざんぎょう] して いる から です 。 | 締[し]め切[き]り が 、 まだ ずっと 先[さき] だ から です 。 | 課長[かちょう] の 悪口[わるぐち] が 、 たくさん 書[か]いて=書く ある から です 。
+= report | He's been working late for decades on a plan to stop people working late. | What's so funny about Kinoshita's report?
+^ 題[だい] は 「 残業[ざんぎょう] を 減[へ]らす 方法[ほうほう] に ついて 」 です 。 書[か]いて いる 本人[ほんにん] が 、 一番[いちばん] 長[なが]く 残業[ざんぎょう] して います 。
+% お先[さき] に 失礼[しつれい] します=する | Good Night, I'm Off
+[xn2lateoffice wide] Later still. Asahina's screen is still on. So is his.
+* clock 23:00
++ desk 90 170 70
++ xn2screen 90 163 62
+asahina 150 tired
++ desk 260 170 70
++ xn2wapuro 260 163 58
+kinoshita 308 plain
++ xn2mist 308 184 76
+* sound keyboard
+* wait .6
+木下> 朝比奈[あさひな]さん こそ 、 なぜ 帰[かえ]らない=帰る ん です か 。 残業[ざんぎょう] ゼロ の 日[ひ] な の に 。 | What about you, Asahina? Why haven't you gone home? It's Zero Overtime Day.
+朝比奈> 「 大丈夫[だいじょうぶ] です 」 と 言[い]って しまった 以上[いじょう] 、 やらざる を 得[え]なくて 。 | I said "That's fine". After that, I don't have much choice.
+[xn2lateoffice mid] Kinoshita nods, as if he knew exactly what she meant.
+asahina 92 tired
+kinoshita 248 sad
++ xn2wisps 248 60 110 back
+木下> わかります 。 私[わたし] も 、 あの 日[ひ] 、 そう 言[い]いました=言う 。 | I understand. That's what I said, too, that day.
+* wait 1
+* mark leave
+?> 木下 | 私[わたし] は あと 一行[いちぎょう] です から 。 どうぞ 、 先[さき] に 帰[かえ]って=帰る ください 。 | I've only got one line to go. Please, you go on home. | 朝比奈
+- right | では 、 お先[さき] に 失礼[しつれい] します=する 。 … 木下[きのした]さん も 、 今日[きょう] は ここ まで に しません=知る か 。 | Then I'll say good night. ...Why don't you call it a day, too?
+- near | いえ 、 終[お]わる まで 、 お手伝[てつだ]い します=する 。 | No, I'll help you until it's done. | ありがとう ございます 。 でも 、 それ で は 、 二人[ふたり] とも 帰[かえ]れません=帰る 。 | Thank you. But then neither of us would ever get home.
+- wrong | 大丈夫[だいじょうぶ] です 。 私[わたし] も 、 もう すぐ 終[お]わります=終わる から 。 | That's fine. I'll be finished very soon myself. | … 「 もう すぐ 」 です か 。 気[き] を つけて ください ね 。 その 言葉[ことば] に は 。 | ..."Very soon"? Be careful with those words.
+&= good | 今日[きょう] は ここ まで | That's It for Today | 今日はここまでにする draws the line yourself. The work isn't finished, and you go home anyway.
+^ 「 ここ まで に する 」 は 、 終[お]わって いなくて も 、 自分[じぶん] で やめる と 決[き]める こと です 。 朝比奈[あさひな]さん は 、 木下[きのした]さん に も 同[おな]じ こと を すすめました 。
+[xn2lifthallopen wide] The elevator is open and full of warm light. Asahina has her bag. Kinoshita has come as far as the door, and is looking at the line on the floor.
+* sound ding
+asahina 110 happy hold=bag,l
+kinoshita 236 sweat
++ xn2mist 236 184 84
+* wait .6
+木下> … ここ まで 来[き]た=来る の は 、 初[はじ]めて です 。 | ...I've never come this far before.
+朝比奈> 怖[こわ]い です か 。 | Are you scared?
+木下> 少[すこ]し 。 終[お]わって=終わる いない=いる のに 帰[かえ]る なんて 、 した=する こと が なくて 。 | A little. I've never gone home with something unfinished.
+朝比奈> 続[つづ]き は 、 明日[あした] に しましょう=知る 。 お疲[つか]れさま でした 。 | Let's leave the rest for tomorrow. Well done today.
+kinoshita happy
+木下> … お疲[つか]れさま でした 。 | ...You, too.
+&= oops | 電気[でんき] を 消[け]す 人[ひと] | The Man Who Turns Off the Lights | もうすぐ is how it starts. Asahina could have said 今日はここまでにします, finished or not.
+^ 「 もう すぐ 終[お]わる 」 と 思[おも]って いる と 、 なかなか 帰[かえ]れません 。 「 今日[きょう] は ここ まで に します 」 と 、 自分[じぶん] で 決[き]める こと が 大切[たいせつ] です 。
+[xn2lateoffice wide] The door opens. Sakaki, the night guard, looks at Asahina, and then, just as naturally, at Kinoshita.
+* sound door-open
+asahina 70 sweat
+kinoshita 292 sweat
++ xn2mist 292 184 84
+sakaki 180 plain from=right by=walk hat=cap
+* wait .4
+榊> はい 、 二人[ふたり] とも 、 そこ まで 。 電気[でんき] を 消[け]します=消す よ 。 | Right, that's enough, both of you. I'm turning the lights off.
+木下> あと 一行[いちぎょう] だけ … 。 | Just one more line...
+榊> だめ 。 昨日[きのう] も そう 言[い]った=言う でしょう 。 | No. You said that yesterday.
+asahina shock
+朝比奈> 榊[さかき]さん 、 見[み]える ん です か ！ ？ | Sakaki, you can see him?!
+榊> もちろん 。 毎晩[まいばん] 、 ここ に いる から ね 。 | Of course. He's here every single night.
+* sound switch-off
+&= always
+% 逆[ぎゃく] の 順番[じゅんばん] | The Wrong Way Round
+[office wide cut=fade] The next morning. The office is bright and busy. Asahina, who has slept, is standing in front of Mizuno.
+* clock 9:00
+* noise office
+asahina 110 plain
+mizuno 250 puzzled
+朝比奈> 課長[かちょう] 。 昨日[きのう] の 仕事[しごと] です が 、 終[お]わって=終わる いません=いる 。 今日[きょう] の 三時[さんじ] まで 、 時間[じかん] を いただけます=いただく か 。 | About yesterday's work: it isn't finished. Could I have until three today?
+* wait .8
+水野> … あ 、 うん 。 三時[さんじ] で 、 全然[ぜんぜん] いい よ 。 | ...Oh. Sure. Three's absolutely fine.
+水野> … 本当[ほんとう] は 、 明日[あした] でも よかった ん だ けど ね 。 | ...Actually, tomorrow would have been all right, too.
+[office close] Asahina can't believe how easy that was.
+asahina C shock
+朝比奈> … よかった の ！ ？ | ...It was fine?! | think
+* sound rimshot
+* wait .8
+[tabletop close] The old report again, in daylight. Three bosses have put their seals on it. Only the writer's own box is empty.
+* noise none
++ xn2report88 170 104 160
+* sound page-turn
+朝比奈> でも 、 変[へん] だ な 。 普通[ふつう] 、 判子[はんこ] は 、 書[か]いた=書く 人[ひと] が 最初[さいしょ] に 押[お]す の に 。 | But that's funny. The person who wrote it usually puts their seal on first. | off
+朝比奈> まだ 終[お]わって=終わる いない=いる 報告書[ほうこくしょ] に 、 どうして 、 部長[ぶちょう] の 判子[はんこ] が ？ | Why would the director's seal be on a report that isn't finished? | off
+* wait 1
+[office wide] Sakaki is on his way home, with a basket of bright red tomatoes. Asahina runs after him.
+asahina 80 sweat from=left by=run
+sakaki 240 happy hat=cap hold=xn2tomatoes,both
+朝比奈> 榊[さかき]さん ！ 木下[きのした]さん って … いつ 、 その 、 お亡[な]くなり に … 。 | Sakaki! When did Kinoshita, um... when did he pass away?
+sakaki puzzled
+榊> 木下[きのした]さん ？ 元気[げんき] だ よ 。 今朝[けさ] も 、 この トマト を くれた=くれる 。 | Kinoshita? He's fine. He gave me these tomatoes this morning.
+榊> 定年[ていねん] で やめて から 、 もう 十年[じゅうねん] に なる か な 。 | It must be ten years since he retired.
+* mark tomato
+* sound record-scratch
+* wait .8
+[office close] Asahina's mouth is wide open.
+asahina C shock
+朝比奈> … 生[い]きて る ん です か ！ ？ | ...He's ALIVE?!
+* wait 1
+&= next | トマト | Tomatoes
+[xn2lateoffice mid] Kinoshita is looking at a tomato as if it might bite him.
+kinoshita 170 puzzled hold=tomato,l
++ xn2wisps 170 56 110 back
+* wait .6
+木下> … 私[わたし] が 、 トマト を ？ | ...I grow tomatoes?
+? 水野[みずの]課長[かちょう] の 言葉[ことば] と 行動[こうどう] は 、 どう 違[ちが]います=違う か 。 | 残業[ざんぎょう] する な と 言[い]いながら=言う 、 仕事[しごと] を 渡[わた]して=渡す います=いる 。 | 早[はや]く 帰[かえ]る と 言[い]いながら=言う 、 夜[よる] まで 残[のこ]って=残る います=いる 。 | 仕事[しごと] が 多[おお]い と 言[い]いながら=言う 、 何[なに]も して いません=いる 。
+= loud | 〜つつ joins two things that don't go together. Zero overtime, and a stack of papers at five to six. | How is what Mizuno says different from what she does?
+^ 「 と 言[い]いつつ 」 は 、 「 と 言[い]いながら 、 反対[はんたい] の こと を する 」 と いう 意味[いみ] です 。 水野[みずの]課長[かちょう] は 、 「 残業[ざんぎょう] ゼロ 」 の 日[ひ] に 、 定時[ていじ] の 五分前[ごふんまえ] に 仕事[しごと] を 渡[わた]しました 。
+? 朝比奈[あさひな]さん は 、 なぜ 残業[ざんぎょう] して いました=いる か 。 | 「 大丈夫[だいじょうぶ] です 」 と 言[い]って しまった から です 。 | 幽霊[ゆうれい] を 見[み]て=見る みたかった から です 。 | 木下[きのした]さん に 、 手伝[てつだ]い=手伝う を 頼[たの]まれた=頼む から です 。
+= leave | やらざるを得ない is having no choice. But in the morning it turned out that she'd had one: she could have asked. | Why was Asahina working late?
+^ 「 やらざる を 得[え]ない 」 は 、 「 やりたくなくて も 、 やる しか ない 」 と いう 意味[いみ] です 。 でも 、 次[つぎ] の 朝[あさ] 、 三時[さんじ] まで 待[ま]って ほしい と 言[い]ったら 、 すぐ に 許[ゆる]して もらえました 。
+? 最後[さいご] に 、 何[なに] が わかりました か 。 | 木下[きのした]さん は 、 今[いま] も 元気[げんき] に 暮[く]らして=暮らす います=いる 。 | 木下[きのした]さん は 、 昨日[きのう] の 夜[よる] 、 会社[かいしゃ] を やめました=やめる 。 | 木下[きのした]さん は 、 本当[ほんとう] は 榊[さかき]さん の こと です 。
+= tomato | He grows tomatoes, and gave some away this morning. So who's been typing? | What did we find out at the end?
+^ 榊[さかき]さん は 、 今朝[けさ] 、 木下[きのした]さん から トマト を もらいました 。 生[い]きて いる 人[ひと] の 幽霊[ゆうれい] が 、 会社[かいしゃ] に 残[のこ]って いる の です 。
+~ 〜つつ is "while saying one thing". 〜ざるを得ない is "no choice but to". And 今日はここまでにします is how you get home.
+^ 「 言[い]いつつ 」 は 「 言[い]いながら 」 、 「 やらざる を 得[え]ない 」 は 「 やる しか ない 」 と いう 意味[いみ] です 。 どちら も 、 会社[かいしゃ] で よく 聞[き]く 言葉[ことば] です 。

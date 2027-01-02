@@ -29,3 +29,14 @@ Minegishi is twenty-four, and has just been left a building: Tsubame-so, ten old
 **Level:** short lines, and the picture shows what's meant. From N2 and late N3: 〜とは限らない, 〜たびに, 〜つもりはない, 〜わけではない, 〜かけたことがある, 鍋は鍋でも.
 
 **Episodes:** 1 A Pot for Rainy Days · 2 Rent from 205 · 3 Don't Praise the Cooking in 102 · 4 The Roof · 5 Somebody in 206 · 6 The Buyer · 7 The Twenty-Sixth · 8 The Last Rule
+
+**Voices:** Minegishi W, Tōyama D, Kubota S, Nao F.
+
+**Looks** (copy these lines into every episode):
+
+```text
+@ person minegishi hair=pixie,dark skin=3 looks=feminine top=hoodie,orange legs=jeans,navy shoes=white
+@ person toyama hair=bun,gray skin=2 looks=feminine age=older glasses=half top=blouse,purple legs=pants,charcoal shoes=brown
+@ person kubota hair=side,black skin=2 looks=masculine body=slim glasses=square top=cardigan,gray,white legs=pants,beige shoes=brown
+@ person nao hair=bob,dark skin=4 looks=either age=child top=stripes,green,white legs=shorts,navy shoes=red
+```

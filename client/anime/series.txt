@@ -67,3 +67,18 @@
 @ theme ward-nine
 @ season 1 8 | 三月[さんがつ] 三日[みっか] の 夜[よる] | The Night of March 3
 @ about One night shift at a time on the ninth floor of a hospital. The diary says there's nothing to report. It leaves out all the best parts.
+## the-voice-at-the-crossing | N2 | 踏切[ふみきり] の 声[こえ] | The Voice at the Crossing
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-voice-at-the-crossing
+@ season 1 8 | 新[あたら]しい 言葉[ことば] 一[ひと]つ | One New Word
+@ about The recorded warning at a small railroad crossing has started to say other things. It's always right, and it always sounds as if it's talking to somebody.
+## overtime-for-ghosts | N2 | 幽霊[ゆうれい] の 残業[ざんぎょう] | Overtime for Ghosts
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme overtime-for-ghosts
+@ season 1 8 | 最後[さいご] の 一行[いちぎょう] | The Last Line
+@ about The ghost in the office has one report left to finish. It's from 1988, and it's about how to reduce overtime.
+## the-recipe-nobody-wrote-down | N2 | 書[か]き残[のこ]されなかった レシピ | The Recipe Nobody Wrote Down
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-recipe-nobody-wrote-down
+@ season 1 8 | 人[ひと] に よる | It Depends on the Person
+@ about Grandfather's best sweet was never written down. Everybody who ate it remembers it perfectly, and no two of them agree.

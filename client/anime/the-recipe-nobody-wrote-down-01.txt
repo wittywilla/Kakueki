@@ -1,0 +1,260 @@
+# a-n2-recipe-1 | N2 | 塩[しお]からかった | It Was Salty
+@ kind anime
+@ series the-recipe-nobody-wrote-down 1
+@ subtitles off
+@ about Sōta's grandfather made a sweet called Nagori, and never wrote down the recipe. A customer of fifty years wants to taste it once more before she moves away. She says it was salty. Sōta's mother says it certainly was not.
+@ stamp flower double #A8435C #5B6B2A | 梅林堂 | IT WAS SALTY | sakura 50 50 124; spoon 74 62 50 ink=2
+@ person sota hair=fluffy,brown skin=2 looks=either top=tee,white legs=pants,beige shoes=white
+@ person chitose hair=lowbun,black skin=2 looks=feminine glasses=round top=cardigan,green,white legs=skirt,navy shoes=brown
+@ person mori hair=slick,gray skin=3 looks=masculine age=older body=broad top=sweater,brown legs=pants,gray shoes=brown
+@ person hayashi hair=curly,white skin=3 looks=feminine age=older aid=cane top=blouse,purple legs=pants,beige shoes=purple
+@ person hayashi2 hair=curly,brown skin=3 looks=feminine top=shirt,white legs=pants,navy shoes=brown
+@ cast 颯太 sota A Sōta
+@ cast 千歳 chitose L Chitose
+@ cast 配達員 hayato H The postal carrier
+@ cast 林 hayashi Q Mrs. Hayashi
+@ cast 森 mori C Mr. Mori
+@ word 名残[なごり] | nagori: what's left of something after it's gone
+@ word 颯太[そうた] | Sōta
+@ word 林[はやし]さん | Mrs. Hayashi (with さん)
+@ word 森[もり]さん | Mr. Mori (with さん)
+@ word レシピ | a recipe
+@ word 塩[しお] | salt
+@ word 塩[しお]からい | salty
+@ word 塩[しお]からかった | was salty
+@ word 二十三回目[にじゅうさんかいめ] | the twenty-third time
+@ word お別[わか]れ | a goodbye
+@ word お父様[とうさま] | your father (very polite)
+@ word 当[あ]て | (当てにならない) can't be relied on
+@ word 勘違[かんちが]い | a mix-up, a misunderstanding
+@ word 一口[ひとくち] | one bite
+@ word 売[う]れたら | if it sold
+@ word 喜[よろこ]ばせたい | want to make happy
+@ word 二十四回目[にじゅうよんかいめ] | the twenty-fourth time
+@ word おじいちゃん | Grandpa
+@ word ふざけて | joking, fooling around
+@ word 三回目[さんかいめ] | the third time
+@ word 合[あ]わせて | to suit, to match
+@ word 寄[よ]った | (寄る) dropped in
+@ word 二十三個目[にじゅうさんこめ] | the twenty-third one
+@ word 二十二個目[にじゅうにこめ] | the twenty-second one
+@ word おせんべい | rice crackers
+@ word 入学試験[にゅうがくしけん] | an entrance exam
+@ word ばかみたい | silly, ridiculous
+@ word 聞[き]かれなかった | wasn't asked
+[xn2sweetroom mid] A small workshop behind a sweet shop. Steam rises from the steamer. Sōta, in an apron, holds out a little dish with one pink sweet on it.
+* noise none
+* sound steam
+sota 170 happy wear=apron hold=xn2nagori,both
+* wait .6
+颯太> できた=できる 。 二十三回目[にじゅうさんかいめ] の 、 名残[なごり] 。 | There. Nagori, number twenty-three.
+* wait .5
+[xn2sweetshop mid] Chitose has taken a bite. Her face gives nothing away. Sōta can hardly breathe.
+chitose 92 plain wear=apron
+sota 248 sweat wear=apron
+* sound munch
+* wait 1.2
+千歳> … おいしい 。 | ...It's delicious.
+sota happy
+* wait .6
+千歳> おいしい けど 、 違[ちが]う 。 | Delicious. And wrong.
+* sound sad-sting
+sota tired
+* wait .6
+[xn2sweetshop mid] A postal carrier stands at the counter with a pile of pink sweets in front of them, looking rather full.
++ xn2sweetcase 200 196 110
+hayato 92 tired
+sota 248 happy wear=apron under=1
+颯太> いつも すみません 。 二十三個目[にじゅうさんこめ] です 。 | Thanks for doing this again. That's number twenty-three.
+配達員> … いや 、 おいしい です よ 。 二十二個目[にじゅうにこめ] も 、 おいしかった=おいしい です 。 | ...No, no, it's delicious. So was number twenty-two.
+配達員> あの 、 明日[あした] は 、 おせんべい と か 、 ありません か 。 | Um, tomorrow, you wouldn't have any rice crackers, would you?
+* sound rimshot
+* titles
+% 五十年[ごじゅうねん] の お客[きゃく]さん | A Customer of Fifty Years
+[xn2sweetshop wide cut=wipe] An old sweet shop, with a blue curtain at the door and a glass case of bright little sweets. Mrs. Hayashi comes in with her cane.
+* clock 10:00
+* sound wind-chime
++ xn2sweetcase 250 168 84
+chitose 250 happy wear=apron under=1
+hayashi 90 happy from=left by=walk
+千歳> 林[はやし]さん 、 いらっしゃいませ 。 いつも の 、 三[みっ]つ で いい です か 。 | Good morning, Mrs. Hayashi! Your usual three?
+林> それ が ね 、 今日[きょう] は お別[わか]れ の 挨拶[あいさつ] に 来[き]た=来る の 。 | Well, actually, I've come to say goodbye today.
+[xn2sweetshop mid] Mrs. Hayashi is smiling a bit too brightly. Chitose's mouth is open.
+hayashi 92 happy
+chitose 248 shock wear=apron
+林> 来月[らいげつ] から 、 息子[むすこ] の 家[いえ] で 暮[く]らす こと に なった=なる の 。 遠[とお]い の よ 、 これ が 。 | I'm moving in with my son next month. And it's a long way off.
+chitose sad
+千歳> そう です か … 。 寂[さび]しく=寂しい なります=なる ね 。 | I see... We're going to miss you.
+林> だから 、 その 前[まえ] に 、 もう 一度[いちど] だけ 、 あれ が 食[た]べたくて=食べる 。 お父様[とうさま] の 、 名残[なごり] 。 | So I'd love to have it just once more before I go. Your father's Nagori.
+* wait .8
+[xn2sweetshop mid] Sōta has put their head in from the back.
+hayashi 92 happy
+sota 248 sweat wear=apron
+颯太> すみません 。 祖父[そふ] は 、 あれ だけ は 、 レシピ を 書[か]き残[のこ]さなかった=書く ん です 。 | I'm sorry. That's the one recipe my grandfather never wrote down.
+颯太> 去年[きょねん] 亡[な]くなって=亡くなる から 、 ずっと 作[つく]って=作る みて=見る いる の です が … 。 | I've been trying to make it ever since he died last year, but...
+林> まあ 。 それ なら 、 私[わたし] 、 よく 覚[おぼ]えて=覚える いる わ よ 。 | Oh! Well, in that case, I remember it perfectly.
+sota happy
+* sound ding
+颯太> 本当[ほんとう] です か ！ | Really?!
+* wait .4
+林> ええ 。 塩[しお]からかった の 。 | Oh, yes. It was salty.
+* sound record-scratch
+* wait .8
+% 甘[あま]かった=甘い 、 塩[しお]からかった | It Was Sweet. It Was Salty.
+[xn2sweetshop mid] Chitose, who never argues with customers, is about to argue with a customer.
+hayashi 92 plain
+chitose 248 puzzled wear=apron
+千歳> 塩[しお]からい … です か ？ 名残[なごり] は 、 甘[あま]い お菓子[かし] です よ 。 うち で 一番[いちばん] 甘[あま]い くらい で 。 | Salty...? Nagori's a sweet, Mrs. Hayashi. It was about the sweetest thing we made.
+林> いいえ 、 甘[あま]い どころ か 、 塩[しお] の 味[あじ] しか しなかった わ 。 でも 、 涙[なみだ] が 出[で]る ほど 、 おいしかった=おいしい 。 | Sweet? Far from it. All I could taste was salt. And it was so good, it brought tears to my eyes.
+chitose sweat
+千歳> ピンク で 、 丸[まる]い … 。 | Pink, and round...?
+林> 白[しろ] でした よ 。 真[ま]っ白[しろ] 。 | It was white, dear. Pure white.
+* sound wood-tap
+[xn2sweetshop wide] The door opens. Mr. Mori, from the sweet shop across the street, is suddenly very interested in the curtain.
+* sound wind-chime
+hayashi 130 puzzled
++ xn2sweetcase 250 168 84
+chitose 250 puzzled wear=apron under=1
+mori 50 smug from=left by=walk
+森> いや 、 たまたま 前[まえ] を 通[とお]った=通る もの で 。 … 名残[なごり] の 話[はなし] か ？ あれ は 、 緑[みどり] だ 。 そして 、 苦[にが]い 。 | I just happened to be passing. ...Talking about Nagori, are you? It was green. And bitter.
+* sound rimshot
+* wait .6
+[tabletop close] Three little dishes in a row: one pink and sweet, one white and salty, one green and bitter.
+* mark three
++ xn2threenagori 170 110 180
+* wait .8
+颯太> ピンク で 、 甘[あま]い 。 白[しろ] で 、 塩[しお]からい 。 緑[みどり] で 、 苦[にが]い 。 | Pink and sweet. White and salty. Green and bitter. | off
+颯太> … 同[おな]じ お菓子[かし] の 話[はなし] です よ ね ？ | ...We are all talking about the same thing? | off
+* wait 1
+[xn2sweetshop mid] Mr. Mori folds his arms. He's enjoying himself.
+mori 92 smug cross
+sota 248 puzzled wear=apron
+?> 森 | 年[とし] を 取[と]る と 、 記憶[きおく] なんて 当[あ]て に ならない=なる 。 林[はやし]さん の 勘違[かんちが]い だろう 。 | Memory can't be trusted when you get old. I expect Mrs. Hayashi's mixed it up. | 颯太
+- right | でも 、 三[さん]人[にん] とも 、 こんな に はっきり 覚[おぼ]えて=覚える いる の は 、 変[へん] じゃ ありません か 。 | But isn't it strange that all three of you remember it so clearly?
+- near | そう かもしれません ね 。 森[もり]さん も 、 お年[とし] です し 。 | Maybe so. And you're getting on a bit yourself, Mr. Mori. | 私[わたし] の 記憶[きおく] は 確[たし]か だ ！ … あ 。 そう か 。 林[はやし]さん も 、 そう 言[い]う だろう な 。 | There's nothing wrong with MY memory! ...Ah. I see. I suppose that's what she'd say, too.
+- wrong | そう です ね 。 塩[しお]からい お菓子[かし] なんて 、 ある はず が ありません 。 | True. There's no such thing as a salty sweet. | あら 、 そう 。 … 私[わたし] の 、 勘違[かんちが]い だった の かしら 。 | Oh. ...Perhaps I did get it wrong, then.
+* wait .6
+% 八月[はちがつ] の 畑[はたけ] | A Field in August
+[xn2sweetshop mid] Sōta has come round to Mrs. Hayashi's side of the shop.
+hayashi 92 plain
+sota 248 plain wear=apron
+颯太> 林[はやし]さん 。 その 日[ひ] の こと を 、 もう 少[すこ]し 聞[き]かせて=聞く いただけません=いただく か 。 | Mrs. Hayashi, would you tell me a bit more about that day?
+林> そう ね 。 もう 、 四十年[よんじゅうねん] も 前[まえ] の 、 八月[はちがつ] 。 | Let me see. It was August, a good forty years ago.
+[xn2hotfield wide cut=fade] A vegetable field at the end of a hot day. A young farmer in a sun hat wipes the sweat away.
+* noise cicadas
+hayashi2 150 tired up,down hat=sun
+* wait .4
+林> 朝[あさ] から 晩[ばん] まで 、 畑[はたけ] で 働[はたら]いて=働く ね 。 帰[かえ]り に 、 ふらふら で 店[みせ] に 寄[よ]った の 。 | I'd been working in the field from morning till night. On my way home I stopped at the shop, hardly able to stand. | off
+林> 甘[あま]い もの が 欲[ほ]しかった=欲しい の に 、 お父様[とうさま] は 、 私[わたし] の 顔[かお] を じっと 見[み]て=見る 、 奥[おく] へ 行[い]って しまった 。 | I wanted something sweet. But he just looked hard at my face, and went off into the back. | off
+* wait .6
+[xn2sweetshop mid] Mrs. Hayashi is smiling at something that isn't in the room. Sōta is listening hard.
+* noise none
+hayashi 92 happy
+sota 248 plain wear=apron
+林> そして 、 出[で]て=出る きた の が 、 あの 白[しろ]い 名残[なごり] 。 一口[ひとくち] 食[た]べたら=食べる 、 体[からだ] に 力[ちから] が 戻[もど]って=戻る きた わ 。 | And what he came back with was that white Nagori. One bite, and I could feel my strength coming back.
+* wait .8
+[xn2sweetshop close] Sōta has stopped moving altogether.
+sota C shock wear=apron
+* sound heartbeat
+颯太> 一日中[いちにちじゅう] 、 汗[あせ] を かいて=書く … 。 だから 、 塩[しお] だった ん だ 。 | You'd been sweating all day... So that's why it was salt.
+[xn2sweetshop mid] Sōta spins round to Chitose.
+chitose 92 puzzled wear=apron
+sota 248 happy up,down wear=apron
+颯太> 母[かあ]さん ！ 母[かあ]さん が 、 名残[なごり] を 食[た]べた=食べる の は 、 いつ ？ | Mom! When was it that you had yours?
+千歳> え ？ … 高校[こうこう] の 入学試験[にゅうがくしけん] に 、 落[お]ちた=落ちる 日[ひ] 。 | Me? ...The day I failed the entrance exam for high school.
+chitose sad
+千歳> 泣[な]いて=泣く いたら=いる 、 黙[だま]って 、 出[だ]して=出す くれた=くれる 。 … ばかみたい に 、 甘[あま]かった=甘い 。 | I was crying, and he put it in front of me without a word. ...It was ridiculously sweet.
+* wait 1
+[xn2sweetshop mid] Everybody looks at Mr. Mori.
+mori 170 sweat
+* wait .6
+林> 森[もり]さん は ？ どうして 、 苦[にが]かった=苦い の かしら 。 | And you, Mr. Mori? I wonder why yours was bitter. | off
+森> … 忘[わす]れた=忘れる ！ 私[わたし] は 、 たまたま 通[とお]った=通る だけ だ 。 | ...I've forgotten! I was only passing.
+mori offL by=run
+* sound wind-chime
+* wait .5
+* wait .8
+?? 祖父[そふ] は なぜ 、 林[はやし]さん に 塩[しお]からい 名残[なごり] を 出[だ]した=出す の です か 。 | 暑[あつ]い 中[なか] で 働[はたら]いて=働く 、 疲[つか]れて=疲れる いる の が わかった から です 。 | 砂糖[さとう] と 塩[しお] を 、 うっかり 間違[まちが]えた=間違える から です 。 | 林[はやし]さん が 、 塩[しお]からい もの を 頼[たの]んだ=頼む から です 。
+= three | He looked hard at her face first. She'd been sweating in an August field all day, and salt was what she needed. | Why did Grandfather give Mrs. Hayashi a salty Nagori?
+^ 汗[あせ] を たくさん かく と 、 体[からだ] の 塩[しお] が 足[た]りなく なります 。 祖父[そふ] は 林[はやし]さん の 顔[かお] を 見[み]て 、 それ に 気[き]づいた の です 。
+[xn2sweetshop mid] Chitose has come over, wiping her hands on her apron. She doesn't look at Sōta.
+chitose 92 sad wear=apron
+sota 248 happy wear=apron
+* mark mother
+?> 千歳 | でも ね 、 颯太[そうた] 。 塩[しお] の 名残[なごり] なんて 、 店[みせ] で は 売[う]れない=売る よ 。 | But Sōta, we can't sell a salty Nagori in the shop. | 颯太
+- right | 売[う]る ん じゃ なくて 、 林[はやし]さん の ため に 、 一[ひと]つ だけ 作[つく]りたい=作る ん だ 。 | I'm not going to sell it. I want to make just one, for Mrs. Hayashi.
+- near | 売[う]れない=売る と は 限[かぎ]らない よ 。 塩[しお] は 、 今[いま] 、 人気[にんき] が ある し 。 | You never know, it might sell. Salt's popular these days. | 売[う]れたら 、 だれ が 喜[よろこ]ぶ の ？ あなた が 喜[よろこ]ばせたい の は 、 だれ ？ | And who'd be happy if it did? Who is it you want to make happy?
+- wrong | そう だ ね 。 やっぱり 、 ピンク の を 作[つく]り直[なお]す よ 。 | You're right. I'll go back to the pink one. | … そう 。 二十四回目[にじゅうよんかいめ] ね 。 | ...All right. Number twenty-four, then.
+&= good | 一[ひと]つ だけ | Just One | 売るんじゃなくて turns the question round. It was never about what the shop could sell.
+^ 「 〜 ん じゃ なくて 」 は 、 相手[あいて] の 考[かんが]え を 直[なお]す 言[い]い方[かた] です 。 颯太[そうた] に とって 大切[たいせつ] な の は 、 売[う]れる か どう か で は なく 、 だれ の ため に 作[つく]る か でした 。
+[xn2sweetroom mid] Sōta measures a tiny pinch of salt. Chitose, beside them, has rolled up her sleeves.
+* sound steam
+sota 92 plain wear=apron
+chitose 248 happy wear=apron
+千歳> もっと 。 おじいちゃん は 、 手[て] が 大[おお]きかった=大きい から 。 | More than that. Your grandfather had big hands.
+sota laugh
+颯太> … 先[さき] に 言[い]って よ 。 | ...You could have told me that twenty-three tries ago.
+千歳> 一度[いちど] も 、 聞[き]かれなかった から 。 | You never asked.
+&= oops | 二十四回目[にじゅうよんかいめ] | Number Twenty-Four | Sōta gave up their own idea too quickly. 売るんじゃなくて、林さんのために would have explained it.
+^ 千歳[ちとせ]さん は 反対[はんたい] して いた の で は なく 、 「 だれ の ため か 」 を 聞[き]きたかった の です 。 「 〜 ん じゃ なくて 」 を 使[つか]えば 、 気持[きも]ち を 伝[つた]えられました 。
+[xn2sweetroom mid] Number twenty-four is pink, and perfect, and wrong. Mr. Mori is eating it anyway.
+mori 92 happy
+sota 248 tired wear=apron
+* sound munch
+森> うまい 。 でも 、 これ は 、 林[はやし]さん の じゃ ない な 。 | Very good. But this one isn't Mrs. Hayashi's.
+* wait .6
+sota shock
+颯太> … 「 林[はやし]さん の 」 ？ | ..."Mrs. Hayashi's"?
+* sound ding
+&= always
+% 白[しろ]い 名残[なごり] | The White Nagori
+[xn2sweetshop wide cut=fade] The next day. Mrs. Hayashi is at the glass case. Sōta brings out a dish with one white sweet on it.
+* clock 15:00
++ xn2sweetcase 250 168 84
+hayashi 90 happy
+sota 190 sweat from=right by=walk wear=apron hold=xn2nagoriwhite,both
+颯太> 祖父[そふ] の と 、 同[おな]じ か どう か は 、 わかりません が … 。 | I can't be sure it's the same as my grandfather's, but...
+* sound munch
+* wait 1.5
+[xn2sweetshop close] Mrs. Hayashi has closed her eyes, and she's smiling.
+hayashi C happy
+* wait 1
+林> … ああ 。 八月[はちがつ] だ わ 。 | ...Oh. It's August.
+林> ありがとう 。 これ で 、 安心[あんしん] して 、 引[ひ]っ越[こ]せる=引っ越す わ 。 | Thank you. Now I can move without any regrets.
+颯太> 向[む]こう へ 行[い]って も 、 いつでも 送[おく]ります=送る 。 … 塩[しお] の も 、 塩[しお] じゃ ない の も 。 | I can send you some any time, even there. ...Salty ones, and other kinds, too. | off
+林> あら 、 楽[たの]しみ 。 次[つぎ] は 、 どんな 味[あじ] かしら ね 。 | Oh, how lovely. I wonder what I'll taste like next.
+* wait 1
+[xn2sweetroom mid] That evening. Sōta has the old recipe book open, and Chitose has come to look over their shoulder.
+* clock 19:00
+sota 92 puzzled wear=apron
+chitose 248 plain wear=apron
+颯太> 母[かあ]さん 。 おじいちゃん は 、 「 名残[なごり] 」 の ページ に 、 本当[ほんとう] に 何[なに]も 書[か]いて=書く いない=いる の ？ | Mom. Did Grandpa really not write anything on the Nagori page?
+千歳> 一言[ひとこと] だけ 。 ふざけて いる と 思[おも]って=思う 、 だれ に も 言[い]わなかった=言う けど 。 | Just a couple of words. I thought he was joking, so I never told anyone.
+* sound page-turn
+[tabletop close] The recipe book. Every sweet is there. Under "Nagori", where the recipe should be, it only says: "Depends on the person".
++ xn2nagoripage 170 108 170
+* mark page
+* wait 1
+颯太> 「 人[ひと] に よる 」 … 。 | "Depends on the person"... | off
+* wait 1
+[xn2sweetroom close] Sōta looks up. They aren't smiling now.
+sota C sad wear=apron
+颯太> じゃあ 、 どうして … ぼく に は 、 一度[いちど] も 、 作[つく]って=作る くれなかった=くれる ん だろう 。 | Then why... why did he never make one for me?
+* wait 1.5
+&= next | たまたま 通[とお]った=通る だけ | Happened to Be Passing
+[xn2sweetshop mid] Mr. Mori is studying the curtain again, from the inside this time.
+mori 170 sweat
+* sound wind-chime
+* wait .6
+森> … たまたま 、 だ 。 三回目[さんかいめ] だ が 。 | ...Pure chance. For the third time.
+? 「 甘[あま]い どころ か 、 塩[しお] の 味[あじ] しか しなかった 」 と は 、 どういう 意味[いみ] です か 。 | 甘[あま]く=甘い は なく 、 とても 塩[しお]からかった と いう 意味[いみ] です 。 | 甘[あま]さ=甘い と 塩[しお] の 味[あじ] が 、 半分[はんぶん] ずつ だった と いう 意味[いみ] です 。 | 塩[しお] を 少[すこ]し 入[い]れて=入れる 、 もっと 甘[あま]く=甘い した=する と いう 意味[いみ] です 。
+= three | 〜どころか says "not just not that, but the very opposite". | What did Mrs. Hayashi mean by 甘いどころか、塩の味しかしなかった?
+^ 「 A どころ か 、 B 」 は 、 「 A で は ない 。 まったく 反対[はんたい] の B だ 」 と いう とき に 使[つか]います 。 「 しか しなかった 」 は 、 ほか の 味[あじ] が なかった と いう こと です 。
+? 三[さん]人[にん] の 名残[なごり] の 思[おも]い出[で] が 違[ちが]う の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 祖父[そふ] が 、 人[ひと] に 合[あ]わせて 作[つく]り方[かた] を 変[か]えて=変える いた=いる から です 。 | 三[さん]人[にん] とも 、 昔[むかし] の こと を 忘[わす]れて=忘れる しまった から です 。 | 森[もり]さん の 店[みせ] の お菓子[かし] と 、 間違[まちが]えた=間違える から です 。
+= page | 人による. Nobody had remembered it wrong. There had never been only one. | Why do the three of them remember Nagori so differently?
+^ レシピ の ページ に は 、 「 人[ひと] に よる 」 と 書[か]いて ありました 。 食[た]べる 人[ひと] に よって 、 味[あじ] も 色[いろ] も 違[ちが]って いた の です 。
+? 颯太[そうた] が 最後[さいご] に 悲[かな]しそう=悲しい だった の は 、 なぜ です か 。 | 自分[じぶん] は 、 名残[なごり] を もらった=もらう こと が ない から です 。 | 林[はやし]さん が 、 もう 遠[とお]く=遠い へ 行[い]って しまう から です 。 | 白[しろ]い 名残[なごり] が 、 うまく できなかった=できる から です 。
+= mother | If he made one for everybody, why not for his own grandchild? That's the question for this season. | Why did Sōta look sad at the end?
+^ 祖父[そふ] は 、 一人一人[ひとりひとり] に 名残[なごり] を 作[つく]りました 。 それ な の に 、 颯太[そうた] に は 一度[いちど] も 作[つく]って くれなかった=くれる の です 。
+~ 〜どころか is "far from it". 〜とは限らない is "not necessarily". And 人による is the whole recipe: it depends on the person.
+^ 「 人[ひと] に よる 」 は 、 「 人[ひと] が 違[ちが]えば 、 答[こた]え も 違[ちが]う 」 と いう 意味[いみ] です 。 「 場合[ばあい] に よる 」 「 日[ひ] に よる 」 と も 言[い]います 。

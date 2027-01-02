@@ -31,3 +31,14 @@ One night shift in each episode, on the ninth floor of an ordinary hospital. The
 **Care:** tears are allowed, and nobody is told to cheer up. Ishimaru sits down instead of giving advice. Fukami's daughter isn't a villain.
 
 **Episodes:** 1 Nothing to Report · 2 The Night of March 3 · 3 A Very Quiet Birthday · 4 Three Minutes · 5 Uchida Goes Home · 6 Somebody Else's Slippers · 7 The Corridor · 8 To Whoever It Was
+
+**Voices:** Ishimaru Z, Bandō S, Uchida J, Fukami Q.
+
+**Looks** (copy these lines into every episode):
+
+```text
+@ person ishimaru hair=ponytail,brown skin=3 looks=feminine top=tee,teal legs=pants,teal shoes=white
+@ person bando hair=short,gray skin=4 looks=masculine body=broad beard=stubble top=tee,navy legs=pants,navy shoes=white
+@ person uchida hair=thinning,gray skin=2 looks=masculine age=older top=shirt,sky legs=pants,sky shoes=brown
+@ person fukami hair=lowbun,silver skin=3 looks=feminine age=older top=cardigan,pink,white legs=pants,beige shoes=pink
+```
