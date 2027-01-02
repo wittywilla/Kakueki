@@ -88,6 +88,7 @@ nagisa 306 plain wear=uniform hat=driver
 [xn5kbus mid] Sota sits next to the basket, and looks at the cat. The cat looks at him.
 + xn5kcatbasket 200 190 130
 minato 76 puzzled
+nagisa 300 plain wear=uniform hat=driver
 * wait .7
 そうた> … あの 。 首輪[くびわ] に 、 何[なに] か あります=ある ね 。 | ...{あの Um}. (There) {あります is} {何+か something} {に on} the {首輪 collar}, isn't there?
 ?> そうた | ちなつ さん 。 何[なん] と 書[か]いて=書く あります=ある か 。 | {ちなつ Chinatsu}. {何+と What} {書いて+あります+か is written} (on it)? | ちなつ
