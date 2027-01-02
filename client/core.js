@@ -238,7 +238,7 @@ export function jp(text, { tap, more } = {}) {
     group.say.chars += t.surface.length; group.say.beats += t.punct ? (/[。！？…]/.test(t.surface) ? 3 : 1.5) : t.kana.replace(/[ゃゅょぁぃぅぇぉャュョァィゥェォ]/g, '').length; open = opens;
     const kids = t.segs.map(s => s.r && !hideReading(s, t.lemma) ? h('ruby', s.t, h('rt', s.r)) : s.t);
     const info = tap && !t.punct && (lookup(t) || more?.(t));
-    group.append(info ? h('button.word', { type: 'button', class: 'word' + (info.item ? (known(info.item.id) ? ' known' : ' new') : ''), onclick: () => tap(info, t) }, kids) : h('span', kids));
+    group.append(info ? h('button.word', { type: 'button', class: 'word' + (info.item ? (known(info.item.id) ? ' known' : ' new') : ''), onclick: () => tap(info, t) }, kids) : h(opens ? 'span.opens' : 'span', kids)); // .opens keeps the bracket on the line of the word after it, even when that word is a button
   }
   return wrap;
 }
