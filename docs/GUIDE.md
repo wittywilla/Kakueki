@@ -139,7 +139,7 @@ On easier stories, words light up as they're read aloud. That help fades as the 
 
 | Game | What you practise |
 |---|---|
-| 色 **Colour trains** | Catching the train in the colour you hear |
+| 色 **Color trains** | Catching the train in the colour you hear |
 | は **Switch the track** | Picking the right particle |
 | 連 **Couple the cars** | Putting a sentence in order |
 | あ **Kana rush** | Reading kana quickly |
