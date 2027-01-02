@@ -86,3 +86,19 @@
 @ theme summer
 @ season 1 8 | 十番[じゅうばん] | Number Ten
 @ about Four friends made a list of ten things to do this summer, and did none of them. It's August 31. And one of the four has something to say before tomorrow.
+
+## snow-day-sun-day | N5 | ゆき の 日[ひ] 、 はれ の 日[ひ] | Snow Day, Sun Day
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme snow-day-sun-day
+@ season 1 6 | ひまわり より | From, Sunflower
+@ about A child who has never seen winter writes a letter for a snowman. By the time the snow has melted, there's an answer in the tin.
+## the-little-zoo-next-door | N5 | となり の 小[ちい]さい どうぶつえん | The Little Zoo Next Door
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-little-zoo-next-door
+@ season 1 6 | 動物[どうぶつ] は 、 五[ご]ひき | Five Animals
+@ about At five o'clock the bear puts on a coat and goes home. Taku is new here, and he counts four animals. The robot at the ticket window counts five.
+## one-photo-left | N5 | あと 一枚[いちまい] | One Photo Left
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme one-photo-left
+@ season 1 6 | 二十四枚[にじゅうよんまい] 目[め] | Number Twenty-Four
+@ about Mei's grandfather gives her an old camera with one photo left to take. Twenty-three are already on the film, and there isn't a face in any of them.

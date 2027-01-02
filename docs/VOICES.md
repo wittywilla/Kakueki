@@ -42,32 +42,41 @@ In one episode, give everybody a different letter, and pick voices at least 30 H
 
 ## What the voices' terms say
 
-We read each page on January 1, 2027. This is our summary, not legal advice, so read the page itself before you rely on it.
+This is our summary, not legal advice, so read the page itself before you rely on it. The app shows the same list under **Settings > Credits > Who made the voices**, and wherever you can get the voice.
 
 **Recorded clips aren't CC BY-SA.** The words in our stories are. The sound of a voice stays under that voice's own terms and VOICEVOX's. Anyone who shares or reuses the clips has to follow those terms, and has to give the credit. [VOICEVOX's terms](https://voicevox.hiroshiba.jp/term/) allow commercial and other use with a credit, and ask you to pass the voice's terms on to anybody you let use the sound.
 
-| Letter | Voice | Page | What it says |
-|---|---|---|---|
-| `H` `S` `B` `U` `C` | 白上虎太郎, 黒沢冴白, 玄野武宏, 雀松朱司, 麒ヶ島宗麟 | [VirVox Project](https://virvoxproject.com/guideline/voicevox) | Any use, with a credit. Sharing the sound as material is fine if the people who get it follow the same terms. No training AI on it. |
-| `W` | WhiteCUL | [WhiteCUL](https://www.whitecul.net/guideline) | Any use, with a credit. Pass the terms on. |
-| `O` | 小夜/SAYO | [SAYO](https://316soramegu.wixsite.com/sayo-official/guideline) | Any use, with a credit. Pass the terms on. |
-| `V` | ブイブイ・コバコ | [コバコ](https://vv-cobaco.com/terms) | Any use, with a credit. Pass the terms on. |
-| `M` `D` | 櫻歌ミコ | [櫻歌ミコ](https://voicevox35miko.studio.site/rule) | You can publish, share, sell and change works that use the voice, with a credit. |
-| `L` | 波音リツ | [CANON](https://www.canon-voice.com/terms) | Commercial use and sharing are allowed, with a credit. |
-| `Y` | 満別花丸 | [満別花丸](https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule) | Free for anybody, with no need to ask, with a credit. Original characters are fine. |
-| `I` | 冥鳴ひまり | [冥鳴ひまり](https://www.meimeihimari.com/terms-of-use) | Commercial and other use, with a credit. |
-| `F` | 雨晴はう | [雨晴はう](https://amehau.com/rules/amehare-hau-rule) | Commercial and other use, with a credit. Nothing adults-only, and no voice-changer models. |
-| `K` | 剣崎雌雄 | [剣崎雌雄](https://frontier.creatia.cc/fanclubs/413/posts/4507) | Commercial and other use, with a credit. The ban on sharing is about the drawings. |
-| `J` | ちび式じい | [ちび式じい](https://docs.google.com/presentation/d/1AcD8zXkfzKFf2ertHwWRwJuQXjNnijMxhz7AJzEkaI4) | Commercial and other use, with a credit. |
-| `A` `Q` `E` `Z` `n` `G` `P` | 中部つるぎ, 中国うさぎ, 東北きりたん, 東北ずん子, 四国めたん, 東北イタコ, 九州そら | [ずん子 and friends](https://zunko.jp/con_ongen_kiyaku.html) | Commercial and other use, with a credit. An app can put it on a screen about the app. Sharing clips isn't mentioned. |
-| `R` | 離途 | [litmus9](https://litmus9.com/voicebank/) | The sound is free for everybody, and can voice other characters. No training AI on it. The page also bans sharing "this site's content". We read that as the site's own files, but it isn't spelled out. |
-| `T` | 春日部つむぎ | [Terms](https://tsumugi-official.studio.site/rule), [questions and answers](https://tsumugi-official.studio.site/rule2) | Any use, with a credit that people can find. Their answers say that original characters, games and your own apps are fine (read on 1 January 2027). The terms also ban 二次配布, passing copies on, and don't say how that applies to our separate voice file, which anybody can download. Don't give this voice to anybody new until that's settled. |
+<!-- terms: made by scripts/people-docs.js -->
+The recordings belong to the makers of each voice. Anybody who gets the file has to follow their terms.
+
+<span lang="ja">録音は、それぞれの声を作った人たちのものです。ファイルをもらった人は、その規約を守らなければなりません。</span>
+
+| Letter | Voice | Page | Read on | What it says |
+| --- | --- | --- | --- | --- |
+| `H` `S` `B` `U` `C` | VOICEVOX:白上虎太郎, VOICEVOX:黒沢冴白, VOICEVOX:玄野武宏, VOICEVOX:雀松朱司, VOICEVOX:麒ヶ島宗麟 | [Terms](https://virvoxproject.com/guideline/voicevox) | January 1, 2027 | Any use, with a credit. You can share the sound as material if the people who get it have to follow the same terms. No training AI on it. You need permission to sell recordings for other people to broadcast or post. |
+| `W` | VOICEVOX:WhiteCUL | [Terms](https://www.whitecul.net/guideline/) | January 1, 2027 | Any use, with a credit. You can share the sound as material if the people who get it have to follow the same terms. No training AI on it. You need permission to sell recordings for other people to broadcast or post. |
+| `O` | VOICEVOX:小夜/SAYO | [Terms 1](https://316soramegu.wixsite.com/sayo-official/guideline), [Terms 2](https://316soramegu.wixsite.com/sayo-official/question) | January 1, 2027 | Any use, with a credit. You can share the sound as material if the people who get it have to follow the same terms. |
+| `V` | VOICEVOX:ブイブイ・コバコ | [Terms](https://vv-cobaco.com/terms) | January 1, 2027 | Any use, with a credit. You can share the sound as material if the people who get it have to follow the same terms. |
+| `M` `D` | VOICEVOX:櫻歌ミコ | [Terms](https://voicevox35miko.studio.site/rule) | January 1, 2027 | Any use, with a credit. You can publish, share or sell works that contain the voice. It doesn't mention a file of nothing but clips. |
+| `L` | VOICEVOX:波音リツ | [Terms](https://www.canon-voice.com/terms/) | January 1, 2027 | Any use, and the voice can be passed on. VOICEVOX's terms come first, and they ask for a credit. |
+| `n` `G` `P` `A` `Q` `E` `Z` | VOICEVOX:四国めたん, VOICEVOX:東北イタコ, VOICEVOX:九州そら, VOICEVOX:中部つるぎ, VOICEVOX:中国うさぎ, VOICEVOX:東北きりたん, VOICEVOX:東北ずん子 | [Terms 1](https://zunko.jp/con_ongen_kiyaku.html), [Terms 2](https://zunko.jp/guideline.html), [Terms 3](https://zunko.jp/guideline_qa.html) | January 1, 2027 | Any use, with a credit. In an app, the credit can go on a page about the app. Selling the voice by itself isn't allowed. It doesn't say whether recorded clips can be shared as a separate file. |
+| `Y` | VOICEVOX:満別花丸 | [Terms](https://100hanamaru.wixsite.com/manbetsu-hanamaru/rule) | January 1, 2027 | Any use, with a credit. Original characters are fine. It doesn't say whether recorded clips can be shared as a separate file. |
+| `I` | VOICEVOX:冥鳴ひまり | [Terms](https://www.meimeihimari.com/terms-of-use) | January 1, 2027 | Any use, with a credit. It doesn't say whether recorded clips can be shared as a separate file. |
+| `F` | VOICEVOX:雨晴はう | [Terms](https://amehau.com/rules/amehare-hau-rule) | January 1, 2027 | Any use, with a credit. Nothing for adults only. No voice-changer models made from it. It doesn't say whether recorded clips can be shared as a separate file. |
+| `K` | VOICEVOX:剣崎雌雄 | [Terms](https://frontier.creatia.cc/fanclubs/413/posts/4507) | January 1, 2027 | Any use, with a credit. It doesn't say whether recorded clips can be shared as a separate file. |
+| `J` | VOICEVOX:ちび式じい | [Terms](https://docs.google.com/presentation/d/1AcD8zXkfzKFf2ertHwWRwJuQXjNnijMxhz7AJzEkaI4) | January 1, 2027 | Any use, with a credit. Nothing for adults only. Ask first before training AI on it. It doesn't say whether recorded clips can be shared as a separate file. |
+| `R` | VOICEVOX:離途 | [Terms](https://litmus9.com/voicebank/) | January 1, 2027 | Any use, with a credit. No training AI on it. Copies of the site's own content can't be passed on. It doesn't say whether recorded clips can be shared as a separate file. |
+| `T` | VOICEVOX:春日部つむぎ | [Terms 1](https://tsumugi-official.studio.site/rule), [Terms 2](https://tsumugi-official.studio.site/rule2) | January 1, 2027 | Any use, with a credit. Apps and games are fine. Passing copies on isn't allowed, and it doesn't say whether that covers recorded clips. |
+| All | VOICEVOX | [Terms](https://voicevox.hiroshiba.jp/term/) | January 1, 2027 | Any use, with a credit. If you let other people use the sound, they have to follow the same terms, and the terms of each voice. |
+<!-- end terms -->
+
+**Don't give `T` (春日部つむぎ) to anybody new** until it's clear whether its ban on passing copies on covers our voice file, which anybody can download.
 
 We left out voices whose pages ban sharing the sound, ask companies or apps to get permission first, or wouldn't open.
 
 ## Adding a voice
 
 1. Read the voice's own page. It has to allow free use in a free, open-source app, with a credit, including sharing recorded clips.
-2. Add it to `CAST` and `VOICES` in [client/cast.js](../client/cast.js), and to the table above with the page and the date.
+2. Add it to `CAST` and `VOICES` in [client/cast.js](../client/cast.js), and add its page, the day you read it and a short summary in English and easy Japanese to [client/voice-terms.js](../client/voice-terms.js). A test fails if any of that is missing.
 3. Add its name to the VOICEVOX line in [CREDITS.md](../CREDITS.md). The credit in the app comes from `CAST`.
-4. Run `node scripts/people-docs.js`, then the tests.
+4. Run `node scripts/people-docs.js`, which writes the tables here, in CREDITS.md and in the [release notes template](RELEASE-NOTES.md). Then run the tests.

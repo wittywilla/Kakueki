@@ -78,7 +78,7 @@
 * clock 23:10
 * noise crickets
 mei 84 shock g=184 wear=overcoat
-gran 176 sweat g=184 wear=overcoat from=right by=walk in=2.4
+gran 176 sweat g=184 wear=trench from=right by=walk in=2.4
 * wait 2.6
 母> … 満月[まんげつ] の 晩[ばん] は 、 どうせ 、 眠[ねむ]れない=眠る の 。 | ...I can never sleep when the moon's full, anyway.
 mei sad
@@ -88,7 +88,7 @@ mei sad
 [n1bankmoon mid] Her mother looks past her, down at the water in the moonlight. Her face is very quiet.
 * clock none
 * noise crickets
-gran 250 plain wear=overcoat
+gran 250 plain wear=trench
 mei 92 sad wear=overcoat
 * wait 1
 ?> 母 | … こんな 夜中[よなか] に 、 何[なに] を する つもり な の 。 | ...What are you going to do out here, at this time of night? | 月島
@@ -102,11 +102,11 @@ gran plain
 mei shock
 * mark aboard
 * wait 2
-[n1bankmoon wide] Gen has come up behind them, with his cap in front of his chest. He and Tsukishima's mother look at each other.
+[n1bankmoon wide] Gen has come up behind them. He's bareheaded. He and Tsukishima's mother look at each other.
 * noise crickets
-mei 52 plain g=184 wear=overcoat
-gran 112 plain g=184 wear=overcoat
-jii 196 plain g=184 wear=overcoat
+mei 40 plain g=184 k=.82 wear=overcoat
+gran 96 plain g=184 k=.82 wear=trench
+jii 184 plain g=184 k=.82 wear=overcoat
 * wait 1.6
 源> … 原[はら] さん の 、 お嬢[じょう]ちゃん か 。 | ...Are you the Haras' little girl?
 gran happy
@@ -121,16 +121,16 @@ jii sad
 [n1moonhouse wide cut=fade] The top of the hill, where the house used to be. Tsukishima's mother stands at the long flat stone. Tsukishima waits beside her.
 * clock 23:35
 * noise wind
-gran 150 plain g=184 wear=overcoat
-mei 84 plain g=184 wear=overcoat
+gran 176 plain g=184 k=.85 wear=trench
+mei 108 plain g=184 k=.85 wear=overcoat
 * wait 1.6
 母> … 小[ちい]さい 。 こんな に 、 小[ちい]さな 家[いえ] だった=です かしら 。 | ...It's so small. Was our house always this small?
 月島> 敷居[しきい] だけ 、 ちゃんと 、 残[のこ]って=残る いる の 。 | The doorsill's still here.
 * wait 1
-[n1moonhouse mid] Her mother puts the toe of her shoe in the hollow, halfway along. She laughs, and then she doesn't.
+[n1moonhouse mid] Her mother looks down at the hollow in the stone. She laughs, and then she doesn't.
 * clock none
 * noise wind
-gran 110 laugh wear=overcoat
+gran 110 laugh wear=trench
 mei 250 happy wear=overcoat
 母> … 本当[ほんとう] 。 半分[はんぶん] の ところ=所 。 | ...So it is. Right at the halfway.
 * wait 1.2
@@ -145,8 +145,8 @@ gran happy
 * clock 23:50
 * noise wind
 mei 84 plain g=150 k=.8 wear=overcoat
-gran 138 plain g=150 k=.8 wear=overcoat
-jii 204 plain g=150 k=.8 wear=overcoat hat=flat
+gran 138 plain g=150 k=.8 wear=trench
+jii 204 plain g=150 k=.8 wear=overcoat hat=flat hold=taiyakibag,both,50
 boss 262 plain g=150 k=.8
 * wait 1.6
 源> … 食[く]う か 。 | ...Want one?
@@ -165,12 +165,12 @@ mei happy
 [n1moonstation mid] Her mother looks up the hill as she talks. Tsukishima stands close beside her.
 * clock none
 * noise wind
-gran 150 sad wear=overcoat
+gran 150 sad wear=trench
 mei 250 sad wear=overcoat
 母> 四分[よんぷん] 、 止[と]まる から 、 間[ま]に合[あ]う って 。 … 三分[さんぷん] で 、 ドア が 閉[し]まった=閉まる 。 | She said it stopped for four minutes, so she'd make it. ...After three, the doors closed.
 * mark three
 * wait 2
-[n1moonstation mid] Gen has gone down on both knees on the cold stone. He's put his cap down in front of him.
+[n1moonstation mid] Gen has gone down on both knees on the cold stone. His head is bare.
 * noise wind
 jii 190 sad pose=seiza g=196 wear=overcoat
 * wait 1.4
@@ -179,9 +179,9 @@ jii 190 sad pose=seiza g=196 wear=overcoat
 源> 詫[わ]びて 済[す]む こと じゃ ない 。 … 申[もう]し訳[わけ] なかった=ない 。 | No apology could make up for it. ...I'm so very sorry.
 * mark sorry
 * wait 2.6
-[n1moonstation mid] Fumi doesn't say anything for a while. Then she crouches down, too, so that she can see his face.
+[n1moonstation mid] Fumi doesn't say anything for a while. Then she kneels down, too, so that she can see his face.
 * noise wind
-gran 110 plain pose=crouch wear=overcoat
+gran 104 plain pose=seiza g=196 face=1 wear=trench
 jii 236 sad pose=seiza g=196 wear=overcoat
 * wait 1.6
 母> … 一分[いっぷん] じゃ 、 なかった=ない の よ 。 | ...It wasn't only your minute.
@@ -206,7 +206,7 @@ mei cry
 * clock 0:12
 * noise none
 mei 84 plain g=150 k=.8 wear=overcoat
-gran 138 plain g=150 k=.8 wear=overcoat
+gran 138 plain g=150 k=.8 wear=trench
 jii 204 plain g=150 k=.8 wear=overcoat hat=flat
 boss 250 plain g=150 k=.8
 mike 300 plain g=150 k=.6
@@ -217,7 +217,7 @@ mei shock
 * mark ontime
 * wait 2
 % 零時[れいじ] 十三分[じゅうさんぷん] | 0:13
-[tone close] A clock, close up. It's thirteen minutes past midnight.
+[tone close time=night] A clock, close up. It's thirteen minutes past midnight.
 * noise none
 + n1clock013 170 100 120
 * sound clock-tick
@@ -229,7 +229,7 @@ mei shock
 [n1redtrain wide] A red carriage stands at the platform, with warm light in its windows. Its door is open. The conductor stands in front of it. He raises his hand to his cap.
 * clock 0:13
 * noise none
-clerk 212 plain g=184 wear=uniform hat=rail
+clerk 212 plain g=184 wear=uniform hat=rail down,wave
 mei 52 shock g=184 wear=overcoat
 * wait 2.4
 車掌> 月見沢[つきみざわ] 。 月見沢[つきみざわ] です 。 … 四分[よんぷん] 、 停車[ていしゃ] いたします=いたす 。 | Tsukimizawa. This is Tsukimizawa. ...We will stop here for four minutes.
@@ -253,8 +253,8 @@ jii cry
 * mark tail
 * wait 3
 [n1redtrain mid] Fumi and the conductor stand face to face. He hasn't aged a day.
-* noise none
-gran 92 plain wear=overcoat
+* noise crickets
+gran 92 plain wear=trench
 clerk 250 plain wear=uniform hat=rail
 母> 車掌[しゃしょう] さん 。 … お久[ひさ]しぶり です 。 | Hello again. ...It's been a long time.
 * wait .8
@@ -265,15 +265,15 @@ gran cry
 * wait 2
 [n1redtrain mid] Her mother has gone as far as the open door. She isn't looking in. She's looking back, up the hill.
 * clock 0:15
-* noise none
-gran 250 plain wear=overcoat
+* noise crickets
+gran 250 plain wear=trench
 mei 92 plain wear=overcoat
 * wait 1.4
 月島> 二分[にふん] … 。 | Two minutes... | think
 * wait 1.6
 [n1redtrain mid] The conductor looks at his watch. Then he looks at Tsukishima.
 * clock 0:16
-* noise none
+* noise crickets
 clerk 250 plain wear=uniform hat=rail down,hold hold=stopwatch,r
 mei 92 shock wear=overcoat
 * wait 1.2
@@ -287,7 +287,7 @@ clerk plain
 &= before
 [n1fogbank mid] Gen, by the bell in the fog, with his cap off. Tsukishima won't let him finish.
 * noise wind
-jii 250 sad
+jii 250 sad wear=overcoat
 mei 92 plain wear=overcoat
 源> 謝[あやま]る 相手[あいて] が 、 ずっと 、 目[め] の 前[まえ] に おった と は な 。 | So the person I owed it to was right in front of me all along.
 月島> まだ 、 早[はや]い です 。 謝[あやま]る なら 、 駅[えき] で 、 お願[ねが]い します=する 。 | It's too early. If you're going to apologize, please do it at the station.
@@ -299,17 +299,17 @@ mei 130 shock wear=overcoat down,hold hold=phone,r
 ^ 「 お待[ま]ち いただけません か 」 は 、 相手[あいて] に 待[ま]って もらう とき の 言[い]い方[かた] 、 「 お待[ま]ち する 」 は 、 自分[じぶん] が 待[ま]つ とき の 、 へりくだった 言[い]い方[かた] です 。
 [n1redtrain mid] The conductor's hands are at his sides again. Something in his face has changed.
 * clock none
-* noise none
+* noise crickets
 clerk 250 happy wear=uniform hat=rail
 mei 92 sad wear=overcoat
 車掌> 承知[しょうち] いたしました=いたす 。 … 時刻表[じこくひょう] で は 、 四分[よんぷん] と なって=なる おります=おる ので 。 | Certainly. ...The timetable does say four.
 * wait 2
 &= oops | 止[と]まって=止まる おります=おる | We Are Stopped | お待ちいただく is the other person waiting, for your sake. お待ちする is you, humbly, waiting for them. It didn't come out quite right, but some things get through all the same.
 ^ 「 お待[ま]ち いただけません か 」 は 、 相手[あいて] に 待[ま]って もらう とき の 言[い]い方[かた] 、 「 お待[ま]ち する 」 は 、 自分[じぶん] が 待[ま]つ とき の 、 へりくだった 言[い]い方[かた] です 。 それ でも 、 気持[きも]ち は 届[とど]きました 。
-[n1redtrain mid] Tsukishima bows, as low as she can. When she looks up, the conductor has taken off his cap.
+[n1redtrain mid] Tsukishima asks again, with tears on her face. The conductor's eyes have softened.
 * clock none
-* noise none
-clerk 250 happy wear=uniform
+* noise crickets
+clerk 250 happy wear=uniform hat=rail
 mei 92 cry wear=overcoat
 月島> … 一分[いっぷん] だけ 。 お願[ねが]い します=する 。 | ...Just one minute. Please.
 車掌> その 一分[いっぷん] は 、 もともと 、 この 駅[えき] の もの で ございます 。 | That minute, ma'am, has belonged to this station all along.
@@ -318,7 +318,7 @@ mei 92 cry wear=overcoat
 [n1moonstation wide] The hill, the path, and the gray stones at the top of it, all white in the moonlight. Nothing's moving.
 * clock none
 * noise wind
-gran 138 sad g=150 k=.8 wear=overcoat
+gran 138 sad g=150 k=.8 wear=trench
 * wait 2
 母> … お母[かあ]さん ！ | ...Mother! | shout
 * wait 2.4
@@ -333,10 +333,10 @@ jii 150 cry wear=overcoat
 * wait 3
 [n1redtrain wide] Everybody's listening. The conductor has the list open in his hand. He doesn't cross anything out.
 * clock 0:17
-* noise none
-clerk 212 plain g=184 wear=uniform hat=rail down,hold hold=n1crewlist,r,34
-gran 92 sad g=184 wear=overcoat
-mei 40 sad g=184 wear=overcoat
+* noise crickets
+clerk 212 plain g=184 wear=uniform hat=rail hold=n1crewlist,both,34
+gran 116 sad g=184 wear=trench
+mei 36 sad g=184 wear=overcoat
 * wait 2
 車掌> … お一人[ひとり] 、 まだ の よう です ね 。 | ...We seem to be one short.
 mei plain
@@ -359,7 +359,7 @@ jii 92 happy g=184 hat=flat wear=overcoat down,wave
 * clock 0:20
 * noise wind
 mei 64 plain g=150 k=.8 wear=overcoat
-gran 116 happy g=150 k=.8 wear=overcoat
+gran 116 happy g=150 k=.8 wear=trench
 jii 180 happy g=150 k=.8 wear=overcoat hat=flat
 boss 240 shock g=150 k=.8
 mike 292 sleepy g=150 k=.6
@@ -382,14 +382,14 @@ mike 236 happy g=150 k=.62
 * wait 1
 [tone close] An open notebook. After all those yellow circles there's one red one.
 * clock none
-* noise none
+* noise birds
 + n1moonred 170 100 190
 * wait 2.2
 源> 赤[あか] は 、 まだ 直[なお]せる 線[せん] だ 。 … これ で いい 。 | Red's for what can still be corrected. ...That'll do. | off
 * mark redcircle
 * wait 1.4
 [library mid] Tsukishima's phone buzzes. She reads the message, and then reads it again.
-* noise none
+* noise reading
 mei 150 puzzled down,hold hold=phone,r
 * sound phone-buzz
 * wait 1
@@ -399,9 +399,9 @@ mei happy
 * mark sparekey
 * wait 1.4
 [library mid] Tsukishima holds out the key to the empty room. Director Sasaki doesn't take it.
-* noise none
-boss 92 plain
-mei 250 plain down,out hold=key,r,50
+* noise reading
+boss 250 plain
+mei 92 plain down,out hold=key,r,50
 月島> お世話[せわ] に なりました=なる 。 | Thank you for everything.
 * wait 1
 佐々木> 「 廃棄[はいき] できない=できる もの 、 一点[いってん] 。 窓[まど] 。 」 … 君[きみ] の 報告書[ほうこくしょ] だ が 、 本社[ほんしゃ] が 、 困[こま]って=困る いて=いる ね 。 | "Items that cannot be thrown out: one. The window." ...Your report has head office in a fix.
@@ -413,14 +413,14 @@ mei shock
 * mark counter
 * wait 1.4
 [tone close] A wooden board, with fresh ink on it.
-* noise none
+* noise reading
 + n1lostsign 170 100 180
 * wait 2
 月島> 「 遺失[いしつ] 列車[れっしゃ] 係[がかり] 」 … 。 | "Lost Trains"... | off
 * mark losttrains
 佐々木> 係員[かかりいん] は 、 一名[いちめい] 。 それ と 、 補助員[ほじょいん] が 、 一匹[いっぴき] 。 … 異存[いぞん] は 。 | Staff: one. And one assistant, with paws. ...Any objections? | off
 * wait 1
-[n1lineday wide] Tsukishima is at the window with her white gloves on. Gen's outside on the sill. He breaks the last cake in two, and holds out the tail.
+[n1lineday wide] Tsukishima is at the window with her white gloves on. Gen's on the sill with her. He holds out the last cake.
 * clock 14:00
 * noise birds
 mei 236 happy gloves=1 pose=sit g=150 k=.72
@@ -436,7 +436,7 @@ mei laugh
 * wait 3
 &= next | 最初[さいしょ] の 乗客[じょうきゃく] | The First Passenger
 [library wide time=evening] The records room, nearly empty. Tsukishima lifts her head. Somewhere, somebody's playing an organ, very badly.
-* noise none
+* noise reading
 mei 150 shock
 * sound phone-ring
 * wait 1

@@ -299,7 +299,7 @@ How to set one:
 
 **Kakueki's own voice** reads the whole course aloud and sounds the same on every device. The phone and tablet app with everything inside already has it. On a server, the first time the owner opens the map, there's a **Get the voice** button. Press it once, and the server downloads the recording from GitHub, checks it, and keeps it in the data folder. It's also in **Settings > Voice** and on the server page. This works in Docker too.
 
-If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki.
+If the server can't reach the internet, download the `kakueki-voice` file from the [releases page](https://github.com/wittywilla/Kakueki/releases) on another computer. Put it in the `voice` folder inside the Kakueki folder without renaming it, then restart Kakueki. The recordings belong to the makers of each voice, and anybody who gets the file has to follow [their terms](VOICES.md#what-the-voices-terms-say).
 
 **Sound-by-sound listening** shows people which sound to fix when they speak. The owner adds it in **Settings > Speaking**, and the server downloads it once (138 MB). If the server can't reach the internet, get the two files listed in `server/listening.json` on another computer. Name them `sounds.onnx` and `runtime.wasm`, and put them in a folder called `listening` inside the `voice` folder.
 
