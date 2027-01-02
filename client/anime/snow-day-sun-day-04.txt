@@ -1,0 +1,304 @@
+# a-snow-day-4 | N5 | 傘[かさ] | The Umbrella
+@ kind anime
+@ series snow-day-sun-day 4
+@ subtitles on
+@ about It won't stop raining. Somebody has put up an umbrella in the garden, and nobody in the building will admit to owning it.
+@ stamp plum thick #3D5A80 #D1477A | 傘 | WHOSE IS IT? | umbrella 50 50 130; flower 50 72 44 ink=2
+@ cast ソラ kid Y Sora
+@ cast 北さん jii C Mr. Kita
+@ cast 林さん gran G Ms. Hayashi
+@ cast ゆきだるま - - The snowman
+@ cast ひまわり - - Sunflower
+@ word ゆきだるま | a snowman
+@ word ひまわり | a sunflower
+@ word より | from (at the end of a letter)
+@ word おきました | woke up
+@ word そと | outside
+@ word あめ | rain
+@ word だれ | who
+@ word かさ | an umbrella
+@ word 葉[は] | a leaf
+@ word 四[よっ]つ | four (things)
+@ word 見[み]えました | could be seen
+@ word くしゅん | achoo
+@ word 借[か]りたい | want to borrow
+@ word 寂[さび]しい | lonely
+@ word はちがつ | August
+@ word にわ | a garden
+@ word 会[あ]いたい | want to meet
+[xn5cyardrainy wide weather=rain] Heavy rain in the garden. A black umbrella stands all by itself in the grass. Sora comes out under a small yellow umbrella.
+* noise heavy-rain
++ xn5cumbrella 104 190 100
+kid 236 puzzled hold,down hold=xn5cyellowup,l from=right by=walk in=1.4
+* wait .8
+ソラ> … 誰[だれ] の 傘[かさ] です か 。 | ...Whose umbrella is that?
+* wait .5
+kid 176 puzzled by=walk in=.8 face=-1
+* wait .4
+kid shock
+* wait .6
+[xn5csoilwet close weather=rain] Close to the ground. A little green plant with four leaves, and not one drop on it.
+* noise rain
++ xn5cyoung 170 150 190
+* wait 1.2
+ソラ> 緑[みどり] の 葉[は] が 、 四[よっ]つ … 。 | Four green leaves... | off
+* wait .6
+ソラ> ひまわり です ！ 起[お]きました=起きる ！ | It's Sunflower! You woke up! | off
+* wait .5
+* titles
+% 誰[だれ] の 傘[かさ] ？ | Whose Umbrella?
+[xn5cyardrainy wide weather=rain] Mr. Kita comes out under a dark blue umbrella. He and Sora stand on either side of the black umbrella.
+* noise rain
++ xn5cyoung 170 186 60
++ xn5cumbrella 170 190 100
+kid 70 happy hold,down hold=xn5cyellowup,l
+* sound umbrella-open
+jii 272 puzzled down,hold hold=xn5cnavyup,r,74 from=right by=walk in=1.2
+* wait .5
+ソラ> 北[きた]さん の 傘[かさ] です ね ？ | This is yours, isn't it, Mr. Kita?
+北さん> いいえ 。 わたし の 傘[かさ] は 、 これ です 。 | No. This is my umbrella.
+kid puzzled
+* wait .5
+北さん> ソラ さん の 傘[かさ] です か 。 | Is it yours, Sora?
+ソラ> いいえ 。 わたし の は 、 黄色[きいろ] です 。 | No. Mine's the yellow one.
+* wait 1.2
+* camera in to=jii zoom=1.6 in=0
+jii plain
+?> 北さん | … この 傘[かさ] 、 どう しましょう=する か 。 | ...What should we do with this umbrella? | ソラ
+- right | ここ に 置[お]きましょう=置く 。 花[はな] が 、 まだ 小[ちい]さい です から 。 | Let's leave it here. The plant's still small.
+- near | いい 傘[かさ] です ね 。 | It's a nice umbrella, isn't it? | はい 。 いい 傘[かさ] です 。 それで 、 どう しましょう=する か 。 | Yes, it's nice. So what should we do with it?
+- wrong | うち に 持[も]って=持つ 帰[かえ]りましょう=帰る 。 | Let's take it home. | 今[いま] です か 。 花[はな] は 、 雨[あめ] の 中[なか] です よ 。 | Now? And leave the plant out in the rain?
+* camera home in=0
+jii plain
+* wait .6
+北さん> … 誰[だれ]か が 、 見[み]ています=見る ね 。 | ...Somebody's keeping an eye on it.
+[xn5csoilwet close weather=rain] A letter on the wet ground. The writing is thick and black.
+* noise rain
++ xn5cbrush 170 104 300
+ひまわり> おきました=起きる 。 そと は 、 あめ です 。 | I'm awake. It's raining outside. | write
+* mark asks
+ひまわり> だれ の かさ です か 。 ひまわり より 。 | Whose umbrella is this? From, Sunflower. | write
+* wait .4
+[xn5cyardrainy wide weather=rain] Sora crouches by the black umbrella, puts the letter away, and looks up inside it.
+* noise rain
++ xn5cyoung 120 186 60
++ xn5cumbrella 120 190 100
+kid 190 puzzled pose=crouch hold=xn5cbrush,r,60
+* wait .8
+ソラ> … ひまわり も 、 知[し]りません=知る 。 | ...So Sunflower doesn't know, either. | think
+* wait .5
+kid shock face=-1
+* wait .5
+[xn5cgrey close] Looking straight up, inside the umbrella. Outside it's black. Inside it's pink, and full of flowers.
+* noise rain
++ xn5cunderneath 170 100 105
+* sound sparkle
+* mark inside
+* wait 1.6
+ソラ> … わあ 。 | ...Wow. | off
+% 雨[あめ] の 人[ひと] | Somebody Wet
+[xn5clanding wide] The landing, upstairs. Ms. Hayashi comes home with a shopping bag, and with water running off her from head to foot.
+* noise rain
+kid 92 puzzled
+* sound footsteps
+gran 250 sweat hold=xn5cshopping,l from=right by=walk in=1.4
++ drips 250 60 70
+* wait .7
+ソラ> 林[はやし]さん 、 傘[かさ] は ？ | Ms. Hayashi, where's your umbrella?
+gran plain
+林さん> … 店[みせ] に 忘[わす]れました=忘れる 。 | ...I left it at the store.
+kid puzzled
+* wait .7
+ソラ> 朝[あさ] から 、 ずっと 雨[あめ] です よ 。 | It's been raining since this morning.
+* camera in to=gran zoom=1.8 in=0
+gran sweat
+* wait 1.2
+* mark slip
+林さん> … ひまわり の 傘[かさ] は 、 わたし の じゃありません=だ 。 | ...The sunflower's umbrella is not mine.
+* camera in to=kid zoom=1.8 in=0
+kid smug
+* wait 1
+ソラ> … ひまわり の 話[はなし] は 、 していません=する よ 。 | ...I didn't say anything about a sunflower.
+* camera home in=0
+* sound record-scratch
+gran shock
+* wait 1.1
+gran angry
+林さん> ひまわり は 、 嫌[きら]い です ！ | I can't stand sunflowers!
+* wait .5
+kid puzzled
+ソラ> … 寒[さむ]い です か 。 | ...Are you cold?
+林さん> 寒[さむ]くない=寒い です 。 … くしゅん 。 | I am not cold. ...Achoo.
+* wait .5
+[xn5clanding wide] Ms. Hayashi puts down her shopping bag, listens for a moment, and then looks at Sora's small yellow umbrella.
+* noise rain
++ xn5cshopping 288 168 90
+kid 92 happy hold,down hold=xn5cyellowup,l
+gran 236 sweat
+* wait .7
+林さん> … 牛乳[ぎゅうにゅう] を 忘[わす]れました=忘れる 。 また 、 店[みせ] へ 行[い]きます=行く 。 | ...I forgot the milk. I have to go back to the store.
+?> 林さん | 傘[かさ] を 借[か]りたい=借りる です 。 ありますか=ある 。 | I'd like to borrow an umbrella. Do you have one? | ソラ
+- right | はい 。 わたし の 傘[かさ] を 、 どうぞ 。 | Yes. Please, take mine.
+- near | はい 、 借[か]りたい=借りる です 。 | Yes, I'd like to borrow one. | 借[か]りたい=借りる 人[ひと] は 、 わたし です よ 。 | I'm the one who wants to borrow one.
+- wrong | はい 。 庭[にわ] に 、 黒[くろ]い 傘[かさ] が あります=ある 。 | Yes. There's a black one in the garden. | 庭[にわ] の 傘[かさ] ？ 花[はな] は 、 どう します=する か 。 | The one in the garden? And what about the plant?
+&= before
+[xn5csoil close time=night] One seed falls into a hole in the dark ground, and the earth goes back on top.
+* noise evening
++ xn5chole 170 120 150 id=hole
++ xn5cseed 170 112 110 id=seed
+* wait .8
+* hide seed
+* hide hole
++ xn5cmound 170 128 170
+* sound thump
+* wait .4
+[xn5cpane close time=night] Ms. Hayashi looks down from her window.
+* noise evening
++ xn5cpeek 170 150 330
++ xn5csill 0 0 100
+林さん> … 待[ま]ちました=待つ よ 。 | ...I've been waiting for that. | off
+&= good | 小[ちい]さい 傘[かさ] | A Small Umbrella | 借りたい is "I want to borrow". The one who says どうぞ is the one who lends. Yellow suited her.
+^ 「 借[か]りたい 」 と 言[い]う 人[ひと] は 、 傘[かさ] が ありません 。 「 どうぞ 」 と 言[い]う 人[ひと] は 、 傘[かさ] が あります 。
+[xn5cyardrainy wide weather=rain] Ms. Hayashi walks through the garden, very straight, under a small yellow umbrella. Mr. Kita stands at his door and stares.
+* noise rain
++ xn5cyoung 60 186 60
++ xn5cumbrella 60 190 100
+jii 284 puzzled
+gran 140 proud hold,down hold=xn5cyellowup,l,70 from=left by=walk in=2
+* wait 1
+北さん> … 林[はやし]さん 、 傘[かさ] が 小[ちい]さい です よ 。 | ...Ms. Hayashi, that's a very small umbrella.
+gran plain
+林さん> 見[み]ない=見る で ください=くださる ！ | Don't look!
+* wait .7
+&= oops | 傘[かさ] の 仕事[しごと] | Umbrella Duty | Somebody had to keep the plant dry while the black umbrella went out for milk. 庭に is "in the garden", which is where Sora stood for an hour.
+^ 黒[くろ]い 傘[かさ] は 、 店[みせ] へ 行[い]きました 。 だから 、 ソラ が 、 一時間[いちじかん] 、 庭[にわ] に 立[た]って いました 。
+[xn5cyardrainy wide weather=rain] Ms. Hayashi walks away under the black umbrella. Sora stays, holding a small yellow umbrella over the plant.
+* noise rain
++ xn5cyoung 168 186 60
+kid 130 happy down,hold hold=xn5cyellowup,r
+gran 250 plain hold,down hold=xn5cblackup,l,74
+ソラ> すぐ 、 帰[かえ]りますか=帰る ！ | Will you be back soon?!
+gran offR by=walk in=1.4
+* wait .8
+* clock 4:00
+kid tired
+* wait 1
+* clock 5:00
+* sound clock-tick
+kid sad
+* wait .8
+ソラ> … 牛乳[ぎゅうにゅう] は 、 遠[とお]い です ね 。 | ...Milk is a long way away.
+* clock none
+* wait .5
+&= always
+% 夜[よる] の 散歩[さんぽ] | A Walk at Night
+[xn5cyardrainy wide time=night weather=rain] That night. Thunder, and hard rain. The black umbrella has blown over in the garden.
+* noise heavy-rain
+* sound thunder
++ xn5cyoung 150 186 60
++ xn5cblackup 66 176 80 turn=70 id=blown
+* wait 1
+gran 226 cry from=right by=run in=1
+* wait .4
+林さん> 花[はな] ！ 大丈夫[だいじょうぶ] です か ！ | Flower! Are you all right?!
+* sound umbrella-open
+* hide blown
+gran 200 sweat hold,down hold=xn5cblackup,l,74 face=-1
+* wait .7
+[xn5cyardrainy wide time=night weather=rain] Ms. Hayashi holds the black umbrella over the plant. Mr. Kita and Sora arrive from both sides with umbrellas of their own, and stop.
+* noise heavy-rain
++ xn5cyoung 166 186 60
+gran 214 sweat hold,down hold=xn5cblackup,l,74
+kid 66 shock down,hold hold=xn5cyellowup,r from=left by=run in=.8
+jii 296 shock down,hold hold=xn5cnavyup,r,74 from=right by=run in=1
+* wait 1.2
+北さん> … 何[なに] を して=する います=いる か 。 | ...What are you doing out here?
+gran plain
+* mark walk
+林さん> … 散歩[さんぽ] です 。 | ...Taking a walk.
+* wait .8
+jii plain
+北さん> … わたし も 、 散歩[さんぽ] です 。 | ...So am I.
+kid proud
+ソラ> わたし も です 。 | Me, too.
+* sound thunder
+* wait 1.2
+[xn5cyardrainy wide time=night weather=rain] Three umbrellas, black, blue and yellow, close together over one very small plant.
+* noise rain
++ xn5cyoung 158 186 60
+gran 210 plain hold,down hold=xn5cblackup,l,74
+jii 284 plain down,hold hold=xn5cnavyup,r,74
+kid 100 happy down,hold hold=xn5cyellowup,r
+* wait .8
+ソラ> 林[はやし]さん 。 ひまわり は 、 嫌[きら]い です ね ？ | Ms. Hayashi, I thought you didn't like sunflowers.
+* camera in to=gran zoom=1.5 in=0
+gran sad
+林さん> 嫌[きら]い です 。 … 三年[さんねん] 、 窓[まど] から 全部[ぜんぶ] 見[み]えました 。 | I don't. ...For three years, I could see everything from my window.
+* wait .9
+林さん> … とても 寂[さび]しい です よ 。 | ...It was very lonely.
+* camera home in=0
+kid puzzled
+* wait 1
+ソラ> … この 花[はな] は 、 誰[だれ] の 花[はな] です か 。 | ...Whose flower is this?
+* camera in to=jii zoom=1.5 in=0
+jii sad
+* wait 1.5
+* mark hana
+北さん> 妻[つま] の 花[はな] です 。 ハナ は 、 ひまわり が とても 好[す]き でした=だ 。 | My wife's. Hana loved sunflowers.
+* camera in to=kid zoom=1.6 in=0
+* wait 1
+kid sad
+* wait 1.2
+* camera home in=0
+kid happy
+ソラ> … じゃあ 、 みんな で 散歩[さんぽ] しましょう=する 。 | ...Then let's all take a walk.
+* wait 1
+% 八月[はちがつ] に | In August
+[xn5csoil close cut=wipe] July, and sunshine. The round blue tin, with a letter in it.
+* noise cicadas
++ xn5ctinopen 170 104 230
+ゆきだるま> ひまわり さん に 、 会[あ]いたい です 。 ゆきだるま より 。 | I want to meet you, Sunflower. From, the snowman. | write
+* wait .6
+[xn5cyardsummer wide] A green sunflower plant, nearly as tall as Sora, with a bud on top. Mr. Kita waters it. Sora opens the tin, and turns pale.
+* noise cicadas
++ xn5cstem 92 190 110
+kid 190 happy hold=xn5ctinempty,both,90
+jii 284 plain hold=xn5ccan,l
+* wait .5
+林さん> 北[きた]さん 。 花[はな] は 、 いつ 窓[まど] の 前[まえ] に 来[き]ますか=来る 。 | Mr. Kita. When does the flower get up to my window? | off
+北さん> 来月[らいげつ] です 。 | Next month.
+* wait .7
+林さん> … 遅[おそ]い です ね 。 | ...That's slow of it. | off
+jii laugh
+* wait .8
+jii plain
+* sound pop
+kid happy hold=xn5cbrush,r,80
+* wait .6
+ひまわり> はちがつ に 、 にわ で 会[あ]いましょう=会う 。 ひまわり より 。 | Let's meet in the garden in August. From, Sunflower. | write
+kid love
+* react kid hop
+ソラ> 八月[はちがつ] です ！ 庭[にわ] で … 、 | August! In the garden...
+* sound drop
+kid shock
+* wait 1.3
+ソラ> … 八月[はちがつ] ？ | ...August?
+* wait 1
+&= next | 会[あ]う 日[ひ] | A Meeting
+[xn5cyardsummer wide] Blazing sun. Sora runs across the garden with a very small, dripping snowman on a plate.
+* noise cicadas
+kid 200 sweat hold=xn5cdrip,both,90 from=right by=run in=1
+* wait .4
+ソラ> 一分[いっぷん] だけ です ！ | Just one minute!
+* wait .4
+? 林[はやし]さん は 、 どうして 傘[かさ] が ありません でした=だ か 。 | 庭[にわ] の 花[はな] に 、 貸[か]しました=貸す から 。 | 店[みせ] に 忘[わす]れました=忘れる から 。 | 雨[あめ] が 好[す]き です から 。
+= slip | She says she left it at the store. But it had rained since morning, and then she mentioned the sunflower before anybody else did. | Why didn't Ms. Hayashi have an umbrella?
+^ 林[はやし]さん は 、 「 店[みせ] に 忘[わす]れました 」 と 言[い]いました 。 でも 、 朝[あさ] から 雨[あめ] でした 。 黒[くろ]い 傘[かさ] は 、 林[はやし]さん の 傘[かさ] です 。
+? 夜[よる] 、 三人[さんにん] は 、 本当[ほんとう]に 散歩[さんぽ] を しました=する か 。 | いいえ 、 花[はな] を 見[み]に=見る 来[き]ました=来る 。 | はい 、 散歩[さんぽ] が 好[す]き です から 。 | いいえ 、 店[みせ] へ 行[い]きました=行く 。
+= walk | Nobody takes a walk in a storm at midnight. All three came out to save the same plant, and nobody wanted to say so. | Were the three of them really taking a walk?
+^ 雨[あめ] も 風[かぜ] も 強[つよ]い 夜[よる] でした 。 三人[さんにん] は 、 花[はな] が 心配[しんぱい] でした から 、 庭[にわ] に 来[き]ました 。
+? 「 ハナ は 、 ひまわり が とても 好[す]き でした=だ 。 」 ハナ さん は 、 今[いま] … 。 | もう いません=いる 。 | 二階[にかい] に います=いる 。 | 店[みせ] に います=いる 。
+= hana | 好きでした is in the past. Mr. Kita speaks of Hana the way people speak of somebody who has died. Nobody had to say the word. | "Hana loved sunflowers." Where is Hana now?
+^ 「 好[す]き です 」 じゃなくて 、 「 好[す]き でした 」 です 。 ハナ さん は 、 もう いません 。 北[きた]さん は 、 静[しず]か に それ を 言[い]いました 。
+~ 借りたい is "want to borrow". To lend is 貸します. In Japanese they're two different words, and the umbrella goes the other way.
+^ 「 借[か]ります 」 と 「 貸[か]します 」 は 、 反対[はんたい] です 。 ソラ は 貸[か]しました 。 林[はやし]さん は 借[か]りました 。

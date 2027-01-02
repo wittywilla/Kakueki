@@ -21,9 +21,9 @@
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 mike 220 yawn
 * mark night
-ミケ> おやすみ 。 | Good night.
+ミケ> おやすみ 。 | {おやすみ Good night}.
 mike happy
-ミケ> また あした 。 | See you tomorrow.
+ミケ> また あした 。 | {また See you} {あした tomorrow}.
 mike offR by=walk in=1.4
 [platform wide time=night weather=rain cut=wipe] A rainy night, weeks later. The same bench and the same newspaper. Mike has an umbrella.
 * noise rain
@@ -32,7 +32,7 @@ mike offR by=walk in=1.4
 + x0scarfon 96 100 100
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 mike 220 sleepy hold=umbrella,r
-ミケ> おやすみ 。 また あした 。 | Good night. See you tomorrow.
+ミケ> おやすみ 。 また あした 。 | {おやすみ Good night}. {また See you} {あした tomorrow}.
 * wait .5
 [platform wide time=night weather=petals cut=wipe] A warm night. Pink petals are blowing past. The same bench, and the same newspaper.
 * noise crickets
@@ -42,8 +42,8 @@ mike 220 sleepy hold=umbrella,r
 kumada 88 sleepy hold,hold pose=sit wear=overcoat hat=flat
 + x0moon 290 40 100 back
 mike 220 happy
-ミケ> おやすみ 。 | Good night.
-ミケ> また あした ！ | See you tomorrow!
+ミケ> おやすみ 。 | {おやすみ Good night}.
+ミケ> また あした ！ | {また See you} {あした tomorrow}!
 mike offR by=walk in=1.4
 * wait .8
 * sound page-turn
@@ -55,17 +55,17 @@ mike offR by=walk in=1.4
 + bench 92 160 100 back
 + x0folded 92 166 110 back
 mike 230 happy from=right by=hop in=1
-ミケ> おはよう ！ | Good morning!
+ミケ> おはよう ！ | {おはよう Good morning}!
 * wait .6
 mike shock
 * sound record-scratch
 * wait 1
 mike sad
 gran 300 happy from=right by=walk in=1.3
-?> おばあさん | おはよう 、 ミケ さん 。 | Good morning, Mike. | ミケ
-- right | … おはよう 。 | ...Good morning.
-- near | … おやすみ 。 | ...Good night. | おやすみ ？ … おはよう 。 | Good night? ...Good morning.
-- near | … こんばんは 。 | ...Good evening. | こんばんは ？ … おはよう 。 | Good evening? ...Good morning.
+?> おばあさん | おはよう 、 ミケ さん 。 | {おはよう Good morning}, {ミケ Mike}. | ミケ
+- right | … おはよう 。 | ...{おはよう Good morning}.
+- near | … おやすみ 。 | ...{おやすみ Good night}. | おやすみ ？ … おはよう 。 | {おやすみ Good night}? ...{おはよう Good morning}.
+- near | … こんばんは 。 | ...{こんばんは Good evening}. | こんばんは ？ … おはよう 。 | {こんばんは Good evening}? ...{おはよう Good morning}.
 gran sad
 * wait .5
 [platform wide weather=petals] Mike sits alone in front of the empty bench.
@@ -75,7 +75,7 @@ gran sad
 mike 200 cry
 * camera in to=mike zoom=1.5 in=1.5
 * wait .8
-ミケ> … また あした … | ...See you tomorrow...
+ミケ> … また あした … | ...{また See you} {あした tomorrow}...
 * wait 1.2
 % おはよう ！ | Good Morning!
 [platform wide weather=petals] Mike is crying. Somebody very large in a blue coat walks up behind them. It's a bear.
@@ -86,22 +86,22 @@ mike 250 cry
 * wait .4
 kumada 146 happy wear=overcoat hat=flat from=left by=walk in=2.2
 * sound thump
-クマ> おはよう ！ | Good morning!
+クマ> おはよう ！ | {おはよう Good morning}!
 mike shock
 * wait .8
 kumada happy pose=bow
-クマ> こんにちは ！ | Hello!
+クマ> こんにちは ！ | {こんにちは Hello}!
 kumada happy pose=none
 * wait .4
 kumada happy pose=bow
-クマ> こんばんは ！ | Good evening!
+クマ> こんばんは ！ | {こんばんは Good evening}!
 kumada happy pose=none
 * wait .4
 kumada love pose=bow
-クマ> ありがとう ！ | Thank you!
+クマ> ありがとう ！ | {ありがとう Thank you}!
 * mark all
 kumada happy pose=none wave,down
-クマ> おやすみ ！ | Good night!
+クマ> おやすみ ！ | {おやすみ Good night}!
 * camera in to=mike zoom=2 in=.6
 * wait 1.6
 * sound clock-tick
@@ -110,23 +110,23 @@ kumada happy pose=none wave,down
 kumada 110 happy wear=overcoat hat=flat
 mike 210 shock
 haru 300 puzzled
-ハル> … ミケ ？ | ...Mike?
+ハル> … ミケ ？ | ...{ミケ Mike}?
 kumada happy wave,down
-?> クマ | クマ です 。 こんにちは ！ | I'm Bear. Hello! | ミケ
-- right | … こんにちは ！ ミケ です ！ | ...Hello! I'm Mike!
-- near | ハル です ！ | I'm Haru! | ハル さん ？ … えっ ？ | Haru? ...Huh?
-- wrong | … おやすみ 。 | ...Good night. | はい 、 おやすみ ！ | Yes, good night!
+?> クマ | クマ です 。 こんにちは ！ | {です I'm} {クマ Bear}. {こんにちは Hello}! | ミケ
+- right | … こんにちは ！ ミケ です ！ | ...{こんにちは Hello}! {です I'm} {ミケ Mike}!
+- near | ハル です ！ | {です I'm} {ハル Haru}! | ハル さん ？ … えっ ？ | {ハル Haru}? ...{えっ Huh}?
+- wrong | … おやすみ 。 | ...{おやすみ Good night}. | はい 、 おやすみ ！ | {はい Yes}, {おやすみ good night}!
 &= good | こんにちは 、 クマ さん ！ | Hello, Bear! | The bear heard every single hello, and answered them all at once: おはよう, こんにちは, こんばんは, ありがとう and おやすみ.
 ^ クマ は 、 ぜんぶ 聞[き]いて いました 。 そして 、 ぜんぶ 言[い]いました 。
 [platform wide weather=petals] Mike jumps for joy. So does the bear, and the whole platform shakes.
 kumada 120 laugh up,up wear=overcoat hat=flat
 mike 220 love
 * react mike hop
-ミケ> こんにちは ！ ！ | HELLO!! | shout
+ミケ> こんにちは ！ ！ | {こんにちは HELLO}!! | shout
 * react kumada hop
 * sound thump
 * camera shake
-クマ> こんにちは ！ ！ | HELLO!! | shout
+クマ> こんにちは ！ ！ | {こんにちは HELLO}!! | shout
 * sound sparkle
 &= oops | おやすみ ！ | Good Night! | おやすみ is "good night", so the bear went straight back to sleep. こんにちは is "hello".
 ^ 「 おやすみ 」 は 、 寝[ね]る とき の 言葉[ことば] です 。 クマ は 、 また 寝[ね]ました 。
@@ -137,15 +137,15 @@ kumada 88 sleepy pose=sit wear=overcoat hat=flat
 mike 200 shock
 haru 285 shock
 * sound char-sleepy
-クマ> ぐう … | Zzz...
+クマ> ぐう … | {ぐう Zzz}...
 * wait .8
 mike angry
-ミケ> おはよう ！ ！ ！ | GOOD MORNING!!! | shout
+ミケ> おはよう ！ ！ ！ | {おはよう GOOD MORNING}!!! | shout
 * camera shake
 * sound crash
 * hide zz
 kumada shock
-クマ> … おはよう 。 | ...Good morning.
+クマ> … おはよう 。 | ...{おはよう Good morning}.
 haru laugh
 &= before
 [platform wide time=dawn] A winter morning. There's a big quilt on the bench. Mike has given somebody tea, an orange and a scarf.
@@ -155,7 +155,7 @@ haru laugh
 + tea 190 143 70
 + x0mikan 214 166 90
 mike 282 happy hold=x0scarf,both,65
-ミケ> どうぞ ！ | Here you are!
+ミケ> どうぞ ！ | {どうぞ Here you are}!
 * wait .8
 &= always
 % また あした ！ | See You Tomorrow!
@@ -165,9 +165,9 @@ mike 282 happy hold=x0scarf,both,65
 + trainopen 150 152 100 back
 kumada 150 happy wave,down wear=overcoat hat=flat g=153 k=.78
 mike 262 happy
-クマ> また あした ！ | See you tomorrow!
+クマ> また あした ！ | {また See you} {あした tomorrow}!
 mike happy up-r
-ミケ> また あした ！ | See you tomorrow!
+ミケ> また あした ！ | {また See you} {あした tomorrow}!
 * wait .6
 [platform wide cut=wipe] The doors are shut. Mike watches the train, very happy.
 * sound doors
@@ -187,17 +187,17 @@ mike 262 happy
 * wait 1
 mike puzzled
 * sound char-sleepy
-クマ> ぐう … | Zzz...
+クマ> ぐう … | {ぐう Zzz}...
 * wait 1
 mike laugh
-ミケ> … こんばんは 。 | ...Good evening.
+ミケ> … こんばんは 。 | ...{こんばんは Good evening}.
 * mark back
 * wait .6
 &= next | はい ！ いいえ ！ | Yes! No!
 [shop wide] A small shop with a counter. There's nobody behind it, or so it seems.
 * clock none
 + counter 170 168 170
-box> はい ！ | Yes!
+box> はい ！ | {はい Yes}!
 ? 夜[よる] 、 家[いえ] に 帰[かえ]ります=帰る 。 何[なん] と 言[い]います=言う か 。 | おやすみ 、 また あした 。 | おはよう 。 | どうぞ 。
 = night | Mike said it every night, in snow, in rain and in petals: おやすみ, "good night", and また あした, "see you tomorrow". | You're going home for the night. What do you say? | Good night, see you tomorrow. | Good morning. | Here you are.
 ^ ミケ は 、 毎晩[まいばん] 「 おやすみ 、 また あした 」 と 言[い]いました 。

@@ -242,13 +242,13 @@ mei 250 by=walk
 * wait .8
 [platform wide time=dawn] Mei is standing inside the train, looking out through the open doors.
 + trainopen 250 160 100 back
-mei 250 sad under=1 wear=overcoat hat=sun
+mei 250 sad under=1 g=157 k=.82 wear=overcoat hat=sun
 * wait 1
 * sound doors
 * wait .8
 [carriage wide time=day] Mei has sat down in the train. She's holding her hat on her knees.
 * noise train-ride
-mei 170 sad hold,hold hold=hat,both,70 pose=sit wear=overcoat face=-1
+mei 170 sad hold,hold hold=hat,both,70 pose=sit g=168 k=.9 wear=overcoat face=-1
 * wait 1.4
 [platform wide time=dawn] The platform is quiet. Her sign is on bench seven. She's left it behind on purpose.
 * noise birds
