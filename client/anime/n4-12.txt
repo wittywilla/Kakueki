@@ -107,7 +107,7 @@ mei sad
 * noise birds
 + bench 196 156 120 back
 + n4seven 246 128 90 back
-mei 196 happy pose=sit face=-1
+mei 196 happy pose=sit wear=overcoat face=-1
 + bird 110 176 50
 メイ> すずめ の 、 部長[ぶちょう] も … ？ | The {すずめ sparrow} {部長 boss}, {も too}...? | off
 * wait .8
