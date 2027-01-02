@@ -13,7 +13,7 @@ import { shown } from './psa-topics.js';
 import { storyCard, storyReader, money } from './story-card.js';
 import { onlyJa, tongue, mixed, picker, factCard, advice, art, easyAt, voiceOf } from './psa-kit.js';
 
-const PAY = { card: ['This is a story card with pretend yen on it. Your points stay as they are.', 'お話[はなし]の カードです 。 本当[ほんとう]の お金[かね]や ポイントは 使[つか]いません 。'], touch: ['Touch your card here', 'カードを タッチして ください'], left: ['Left on the card:', '残高[ざんだか]'] };
+const PAY = { card: ['This is a story card with pretend yen on it. Your points stay as they are.', 'お話[はなし]の カードです 。 本当[ほんとう]の お金[かね]や ポイントは 使[つか]いません 。'], touch: ['Touch here', 'ここに タッチ'], left: ['Balance', '残高[ざんだか]'] };
 export function playStory(id) {
   const q = STORIES.find(x => x.id === id); if (!q || !shown(q)) return void (location.hash = '#/psa');
   let k = tongue(), g;
@@ -33,7 +33,7 @@ export function playStory(id) {
   }
   // Paying for something with the story card: pretend yen, which start afresh each time and have nothing to do with points.
   async function pay({ yen, sound }) {
-    const card = storyCard(), { card: what, touch, left } = PAY, line = (x, n = '') => h('span', k.ja ? k.J(x[1], { tap: false }) : mixed(x[0]), n), r = storyReader({ card, idle: () => line(touch), after: () => line(left, ' ' + money(card.balance)), fare: yen, onBeep: () => { sfx('tap'); name(); } });
+    const card = storyCard(), { card: what, touch, left } = PAY, line = (x, n = '') => h('span', k.ja ? k.J(x[1], { tap: false }) : mixed(x[0]), n), r = storyReader({ card, idle: () => line(touch), after: () => line(left, h('b', money(card.balance))), fare: yen, onBeep: () => { sfx('tap'); name(); } });
     const el = r.el.querySelector('.story-card'), name = () => k.ja && el.setAttribute('aria-label', `${plain(what[1])} ${money(card.balance)}`); name();
     show(h('h2', { tabindex: -1 }, k.t({ en: `Pay ${money(yen)}`, ja: `${money(yen)}を 払[はら]います` }, { tap: false })), h('div.ltpay' + (k.ja ? '.ja' : ''), r.el), h('p.pnsoft', k.t({ en: what[0], ja: what[1] }, { tap: false })));
     fill(g.foot, h('div.ltfoot', h('button.btn.wide.main', { type: 'button', onclick: e => { e.currentTarget.disabled = true; r.press(); } }, k.t({ en: 'Touch the card', ja: 'カードを タッチする' }, { tap: false })))); await r.done.then(live); await press([1, 'next', true]); if (sound) sfx(sound);

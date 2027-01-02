@@ -36,4 +36,4 @@
 .pnad .btn.main rt,.ltfoot .btn.main rt,.ltend .btn.main rt{color:inherit}
 .pnbreak{display:flex;justify-content:center;margin:18px 0}.pnmom h2{font-size:1.2rem;line-height:1.8;margin:0 0 8px}.pnmom .cue{line-height:1.9}.pnmom .opts{display:grid;gap:8px}.pnmom .opt{line-height:1.9}.pnmom .opt .tr{display:block;color:var(--soft);font-size:.95rem}.pnmom .tr[hidden]{display:none!important}.pnmoment{max-width:420px;margin:0 auto 10px;border-radius:12px;overflow:hidden;background:#2E3A43}
 
-.ltpay .storygate{margin-top:0}.ltpay.ja .story-card small:not([lang]){display:none}.pnja ruby rt{color:inherit}.pnsrc .pnja{line-height:2}
+.ltpay{margin-bottom:10px}.ltpay .storygate{margin-top:0}.ltpay .rd-screen span{word-break:auto-phrase}.ltpay .rd-screen b{display:block}.ltpay .storygate{gap:10px;padding:8px}.ltpay .reader{padding:6px}.ltpay .rd-screen{padding:4px 2px;font-size:1rem}.ltpay.ja .story-card small:not([lang]){display:none}.pnja{display:inline-block}.pnsrc .pnja{display:inline}.pnja ruby rt{color:inherit}.pnsrc .pnja{line-height:2}

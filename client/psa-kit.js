@@ -60,6 +60,6 @@ export const voiceOf = who => VOICES[who] || ROLE[who];
 export function factCard(id, k) {
   const x = FACTS[id], kind = KINDS[x.kind];
   return h('aside.pnfact', { 'data-kind': x.kind }, h('p.pnkind', h('i', { 'aria-hidden': 'true' }, kind.mark), h('b', k.ja ? k.J(kind.ja, { tap: false }) : kind.en), h('span', k.ja ? k.J(x.place[1], { tap: false }) : x.place[0])),
-    h('p', k.ja ? k.J(k.easy(x)) : mixed(x.en)), h('p.pnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, mixed(x.src[0])), ' ', h('span', k.ja ? h('span', { lang: 'ja' }, `確認 ${x.on}`) : `Checked ${x.on}`)));
+    h('p', k.ja ? k.J(k.easy(x)) : mixed(x.en)), h('p.pnsrc', h('a', { href: x.src[1], target: '_blank', rel: 'noopener noreferrer' }, mixed(x.src[0])), ' ', h('span', k.ja ? h('span', k.J('確認[かくにん]', { tap: false }), ' ' + x.on) : `Checked ${x.on}`)));
 }
 export const advice = k => h('p.pnsoft.pnadvice', k.t(ADVICE));
