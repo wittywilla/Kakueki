@@ -348,7 +348,7 @@ penda 250 plain
 + doorway 92 250 150 back
 clerk 92 puzzled hold=paper,both
 ken 250 happy
-作業員> あ 、 一[ひと]つ だけ 。 記録[きろく] が 、 一日分[いちにちぶん] 、 抜[ぬ]けて います=いる 。 | {あ Oh}, {だけ just} {一つ one} (thing). {一日分 One day's worth} of {記録 records} is {抜けて+います missing}.
+作業員> あ 、 一[ひと]つ だけ 。 動[うご]いて=動く いた=いる 日[ひ] の 記録[きろく] が 、 一日分[いちにちぶん] 、 抜[ぬ]けて います=いる 。 | {あ Oh}, {だけ just} {一つ one} (thing). {一日分 One day's worth} of {記録 records} {の from} {日 days} (it) {動いて+いた was running} is {抜けて+います missing}.
 青木> いつ の です か 。 | {いつ+の From when} {です is} (it)?
 * wait .6
 作業員> 十一年前[じゅういちねんまえ] の 、 二月[にがつ] 九日[ここのか] です 。 | (It) {です is} {二月+九日 February 9}, {十一年前 eleven years ago}.

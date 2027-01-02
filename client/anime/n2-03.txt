@@ -163,7 +163,7 @@ mei 92 happy front,front hold=n2shoebag,both,90
 ken 250 puzzled
 * sound paper
 * mark mei
-メイ> 右[みぎ] だけ 、 家[いえ] に 十個[じゅっこ] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | {右 Right} (ones) {だけ only}: {十個 ten} {家+に at home}. (I've) {一度+も never once} {履いて+いない worn} (them). (They are) {もったいなくて too good to waste}, (and I) {捨てられなくて can't throw} (them) {捨てられなくて away}.
+メイ> 右[みぎ] だけ 、 ここ に 十個[じゅっこ] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | {右 Right} (ones) {だけ only}: {十個 ten} {ここ+に here}. (I've) {一度+も never once} {履いて+いない worn} (them). (They are) {もったいなくて too good to waste}, (and I) {捨てられなくて can't throw} (them) {捨てられなくて away}.
 * wait .6
 メイ> どこ か に 、 逆[ぎゃく] の 人[ひと] が いない=いる か な 、 って 。 | (I keep thinking), {いない+か+な isn't there} {逆+の an opposite} {人 person} {どこ+か+に somewhere}?
 * react ken surprised

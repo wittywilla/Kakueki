@@ -35,7 +35,7 @@
 @ word 照合[しょうごう] | checking for a match
 @ word 申請書[しんせいしょ] | an application form
 @ word 十四枚目[じゅうよんまいめ] | the fourteenth sheet
-@ word 作成中[さくせいちゅう] | being written, in progress
+@ word 点検中[てんけんちゅう] | being checked
 @ word 二十歩[にじゅっぽ] | twenty steps
 @ word ぜんぶ | all of it
 @ word お預[あず]かり | take in, look after (humble)
@@ -43,6 +43,7 @@
 @ word わからず | without knowing
 @ word 上下[じょうげ] | top and bottom, which way up
 @ word 受付日[うけつけび] | the date something was received
+@ word 留守[るす] | being away
 [corridor wide time=night] The corridor outside Lost Property. Maimai is about three meters away, and coming as fast as possible.
 * clock 20:10
 * noise none
@@ -60,7 +61,7 @@ ponkotsu 288 plain
 * wait .6
 * sound robot-beep
 ポンコツ3号> ピッ 。 到着[とうちゃく] 予定[よてい] は 、 百分後[ひゃっぷんご] です 。 | {ピッ Beep}. {到着 Arrival} {予定 estimate}: (it) {です is} {百分後 in a hundred minutes}.
-ペン田> … 速[はや]く=速い なった=なる な 。 | ...(They) {なった got} {速く faster}, {な didn't they}? | off
+ペン田> … いつも どおり だ な 。 | ...(It) {だ is} {いつも+どおり the same as always}, {な isn't it}? | off
 * sound rimshot
 * wait .6
 青木> … 迎[むか]え=迎える に 、 行[い]きましょう=行く か 。 | ...{行きましょう+か Shall} (we) {行きましょう+か go} {迎え+に to meet} (them)?
@@ -169,6 +170,8 @@ penda 250 puzzled
 * wait .8
 penda shock
 ペン田> … 私[わたし] に 。 | ...{に For} {私 me}?
+* wait .5
+マイマイ> 三[さん]か月[げつ] 、 留守[るす] に して=する いた=いる ので 、 遅[おそ]く=遅い なりすぎて=なりすぎる 。 … 恥[は]ずかしくて=恥ずかしい 、 渡[わた]せません=渡す でした 。 | {ので Because} (I) {留守+に+して+いた was away} {三か月 for three months}, (it) {なりすぎて got too} {遅く late}. ...(I was) {恥ずかしくて embarrassed}, (and) {渡せません+でした couldn't hand} (it) {渡せません+でした over}.
 * sound paper
 * wait 1
 [tabletop close time=night] The second one, close up. There's no name on it to say who it's from. The last stroke has a long, curling tail.
@@ -216,7 +219,7 @@ penda sad
 * sound robot-beep
 ポンコツ3号> ピッ 。 記録[きろく] で は 、 午前[ごぜん] 六時[ろくじ] から 、 机[つくえ] に 向[む]かって=向かう いました=いる 。 | {ピッ Beep}. {記録+で+は By the record}, (you) were {向かって+いました facing} (your) {机 desk} {から from} {午前+六時 6 a.m.} | off
 * wait .6
-ポンコツ3号> 「 手紙[てがみ] を 返[かえ]す ため の 申請書[しんせいしょ] 、 十四枚目[じゅうよんまいめ] 」 、 作成中[さくせいちゅう] 。 | "{申請書 Application} {ため+の for} {返す returning} {手紙 a letter}, {十四枚目 sheet fourteen}": {作成中 being drawn up}. | off
+ポンコツ3号> 「 手紙[てがみ] を 返[かえ]す ため の 申請書[しんせいしょ] 、 十四枚目[じゅうよんまいめ] 」 、 点検中[てんけんちゅう] 。 | "{申請書 Application} {ため+の for} {返す returning} {手紙 a letter}, {十四枚目 sheet fourteen}": {点検中 being checked}. | off
 * wait 2
 ken cry
 青木> … 係長[かかりちょう] … 。 | ...{係長 Chief}...
@@ -288,7 +291,7 @@ penda 250 happy
 マイマイ> … では 、 お返事[へんじ] 、 お預[あず]かり=預かる します=する 。 急行[きゅうこう] で ！ | ...{では Then} (I'll) {お預かり+します take charge of} {お返事 the reply}. {急行+で By express}!
 * wait .6
 ペン田> … いや 、 これ は 、 歩[ある]いて=歩く 行[い]く 。 | ...{いや No}. (I'll) {歩いて walk} {行く over} (with) {これ this one}.
-&= oops for=2 | 地図[ちず] の 上下[じょうげ] | {地図+の The Map's} {上下 Top and Bottom} | 〜ことはない after a verb means "there's no need to". 〜ないことはない is a double negative: "it isn't that I won't", so "I might". Maimai took it as a maybe, and then went out to practice.
+&= oops for=2 | 地図[ちず] の 上下[じょうげ] | {地図+の The Map's} {上下 Top and Bottom} | 〜ことはない after a verb means "there's no need to". 〜ないことはない is a double negative: "it isn't that I won't", so "I might". Maimai kept the name, and went out to practice.
 ^ 「 〜 こと は ない 」 は 「 する 必要[ひつよう] は ない 」 、 「 〜 ない こと は ない 」 は 「 する 可能性[かのうせい] も ある 」 と いう 意味[いみ] です 。
 [corridor mid time=night] Aoki is teaching Maimai how to hold a map. Maimai looks at it with one eye, and at the corridor with the other.
 maimai 92 puzzled

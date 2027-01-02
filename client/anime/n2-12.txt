@@ -305,6 +305,8 @@ boss 92 happy specs=up
 [lostoffice mid] Ōgami has an armful of umbrellas. His glasses have slipped again.
 boss 92 dizzy hold=n2umbrellas,both specs=up
 penda 250 sweat
+大神> では 、 残[のこ]り=残る の 二百四十本[にひゃくよんじゅっぽん] 、 私[わたし] も 返[かえ]そう=返す 。 | {では Then} {私 I} (will) {返そう return} {残り+の the remaining} {二百四十本 240} {も too}.
+* wait .6
 大神> … 前[まえ] が 、 見[み]えない=見える 。 | ...(I) {見えない can't see} {前 in front} (of me).
 ペン田> … 手伝[てつだ]います=手伝う 。 | ...(I'll) {手伝います help}.
 * sound rimshot

@@ -38,6 +38,9 @@
 @ word やんだ | (rain) stopped
 @ word ポンコツ | Ponkotsu (an old, worn-out machine)
 @ word 十人目[じゅうにんめ] | the tenth person
+@ word 気[き]づかなかった | did not notice
+@ word 言[い]い切[き]れる | can say for certain
+@ word 探[さが]し物[もの] | looking for something
 [lostoffice wide time=evening] Evening, and raining hard outside. Penda is staring at the slot in the wall, and the slot is staring back.
 * clock 17:28
 * noise rain
@@ -243,9 +246,9 @@ penda 226 puzzled hold,down hold=n2newopen,l k=.84 g=190
 youngaoki 96 sad down,hold hat=kidcap hold=n2newopen,r
 penda 250 sweat down,low face=1
 * wait .8
-ペン田> 「 家[いえ] が 近[ちか]い から 、 いい 」 と 言[い]った=言う 。 … 嘘[うそ] だ 。 二時間[にじかん] 、 歩[ある]いた=歩く 。 | (I) {言った said}, "{から Because} (my) {家 home} is {近い near}, (I'm) {いい fine}." ...(It) {だ is} {嘘 a lie}. (I) {歩いた walked} {二時間 for two hours}. | off
+ペン田> 「 家[いえ] が 近[ちか]い から 、 いい 」 と 言[い]った=言う 。 … 嘘[うそ] だ 。 探[さが]し物[もの] を しながら=する 、 二時間[にじかん] 、 歩[ある]いた=歩く 。 | (I) {言った said}, "{から Because} (my) {家 home} is {近い near}, (I'm) {いい fine}." ...(It) {だ is} {嘘 a lie}. (I) {歩いた walked} {二時間 for two hours}, {しながら while} {探し物 looking for something}. | off
 penda offR hip,hip by=walk in=2.5
-ペン田> 貸[か]した=貸す こと も 、 忘[わす]れて=忘れる いた=いる 。 … あの 晩[ばん] は 、 私[わたし] も 、 大事[だいじ] な 物[もの] を なくした=なくす から な 。 | (I) had {忘れて+いた forgotten} {も even} {貸した lending} (it). ...{あの+晩+は That night}, {から because} {私 I} {も too} {なくした lost} {大事+な an important} {物 thing}. | off
+ペン田> あの 時[とき] の 傘[かさ] だ と は 、 気[き]づかなかった=気づく 。 … あの 晩[ばん] は 、 私[わたし] も 、 大事[だいじ] な 物[もの] を なくした=なくす から な 。 | (I) {気づかなかった didn't realize} (it) {だ was} {傘 the umbrella} from {あの+時+の that time}. ...{あの#2+晩+は That night}, {から because} {私 I} {も too} {なくした lost} {大事+な an important} {物 thing}. | off
 * wait 1.4
 [lostoffice wide time=evening cut=fade] Aoki is back, standing just inside the office. Penda is still holding the umbrella.
 * noise rain
@@ -256,7 +259,7 @@ penda 240 plain hold=n2oldshut,both
 * wait .6
 青木> … その 子[こ] 、 ちゃんと 帰[かえ]れました=帰る よ 。 | ...{その That} {子 child} {帰れました got home} {ちゃんと safely}.
 * wait .6
-ペン田> なぜ 、 わかる 。 | {なぜ How} do (you) {わかる know}?
+ペン田> なぜ 、 そう 言[い]い切[き]れる=言い切れる 。 | {なぜ How} can (you) {言い切れる be so sure of} {そう that}?
 * wait 1.2
 ken happy
 青木> … 紙[かみ] に 、 そう 書[か]いて=書く ありました=ある から 。 | ...{から Because} (it) was {書いて+ありました written} {紙+に on the paper}, {そう like that}.
@@ -275,7 +278,7 @@ penda 240 plain hold=n2oldshut,both
 * noise none
 ken 92 puzzled
 ponkotsu 240 sweat
-青木> 十一年前[じゅういちねんまえ] の 、 二月[にがつ] 九日[ここのか] の 記録[きろく] だけ 、 ない=ある … ？ | {だけ Only} {記録 the record} for {二月+九日 February 9}, {十一年前 eleven years ago}, is {ない missing}...?
+青木> ポンコツ 、 何[なに] か 知[し]ってる=知る ？ | {ポンコツ Ponkotsu}, do (you) {知ってる know} {何+か anything}?
 * wait .6
 ポンコツ3号> … 故障[こしょう] です 。 古[ふる]い 、 故障[こしょう] です 。 | ...(It) {です is} {故障 a fault}. (It) {です#2 is} {古い an old} {故障#2 fault}.
 * wait 1

@@ -259,7 +259,7 @@ penda 246 plain hold=n2redpen,both
 ponkotsu 92 proud
 * sound robot-beep
 * camera in to=ponkotsu zoom=1.4 in=.6
-?> ポンコツ3号 | ピッ 。 品名[ひんめい] 、 赤[あか]い ペン 。 … 手紙[てがみ] の 犯人[はんにん] は 、 部長[ぶちょう] です か 。 | {ピッ Beep}. {品名 Item}: {赤い red} {ペン pen}. ...{です+か Is} {犯人 the culprit} of {手紙 the letter} {部長 the Manager}? | ペン田
+?> ポンコツ3号 | ピッ 。 品名[ひんめい] 、 赤[あか]い ペン 。 … 封筒[ふうとう] の 犯人[はんにん] は 、 部長[ぶちょう] です か 。 | {ピッ Beep}. {品名 Item}: {赤い red} {ペン pen}. ...{です+か Is} {犯人 the culprit} behind {封筒 the envelope} {部長 the Manager}? | ペン田
 - right | まだ 、 決[き]めつける わけ に は いかない=いく 。 | (We) {わけ+に+は+いかない can't} {決めつける jump to conclusions} {まだ yet}.
 - near | もう 、 決[き]めつけない=決めつける わけ に は いかない=いく 。 | (We) {わけ+に+は+いかない can't} {決めつけない not jump to conclusions} {もう anymore}. | 了解[りょうかい] 。 「 犯人[はんにん] 」 と 、 印刷[いんさつ] します=する 。 | {了解 Understood}. (I) will {印刷+します print} "{犯人 culprit}".
 - wrong | 今[いま] すぐ 、 部長[ぶちょう] を 問[と]い詰[つ]める 。 | (I'll) {問い詰める press} {部長 the Manager} (for answers) {今+すぐ right now}. | … 餅[もち] を 、 持[も]って=持つ 行[い]きます=行く か 。 | ...Will (you) {持って+行きます+か take} {餅 the rice cakes}?
@@ -293,6 +293,8 @@ ken 92 laugh
 * wait .6
 ポンコツ3号> ペン を 、 持[も]って=持つ いた=いる から です 。 | {から+です Because} (you) were {持って+いた holding} {ペン the pen}. | off
 * sound rimshot
+* wait .6
+ペン田> … やめて=やめる おこう=おく 。 ペン だけ で は 、 わからない=わかる 。 | ...{やめて+おこう Let's leave it}. {だけ+で+は With just} {ペン a pen}, (we) {わからない can't tell}.
 &= always
 [lostoffice wide time=evening cut=fade] Seven in the evening. Penda starts to fold up the chairs, one by one.
 * clock 19:00

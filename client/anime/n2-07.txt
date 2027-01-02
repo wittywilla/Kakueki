@@ -11,7 +11,7 @@
 @ word 空調[くうちょう] | air conditioning
 @ word ポンコツ | Ponkotsu (an old, worn-out machine)
 @ word 四十日[よんじゅうにち] | forty days
-@ word 二百九十二本[にひゃくきゅうじゅうにほん] | 292 (long, thin things)
+@ word 三百本[さんびゃっぽん] | 300 (long, thin things)
 @ word 八年前[はちねんまえ] | eight years ago
 @ word マイク | a microphone
 @ word 二百本[にひゃっぽん] | 200 (long, thin things)
@@ -93,7 +93,7 @@ ponkotsu sweat
 [kitchen mid] Penda on the call again, in front of a kitchen. They speak as if the whole company were listening.
 penda 170 plain
 + n2callpenda 170 100 100
-ペン田> 残[のこ]り=残る 四十日[よんじゅうにち] 、 傘[かさ] は 二百九十二本[にひゃくきゅうじゅうにほん] 。 今日[きょう] は 、 持[も]ち主[ぬし] に 電話[でんわ] を かける 。 | {四十日 Forty days} {残り remaining}, {二百九十二本 292} {傘 umbrellas}. {今日 Today} (we) {電話+を+かける phone} {持ち主 the owners}.
+ペン田> 残[のこ]り=残る 四十日[よんじゅうにち] 、 傘[かさ] は 三百本[さんびゃっぽん] 。 今日[きょう] は 、 持[も]ち主[ぬし] に 電話[でんわ] を かける 。 | {四十日 Forty days} {残り remaining}, {三百本 300} {傘 umbrellas}. {今日 Today} (we) {電話+を+かける phone} {持ち主 the owners}.
 * wait .5
 青木> … 係長[かかりちょう] の 声[こえ] 、 二重[にじゅう] に 聞[き]こえません=聞こえる か 。 | ...Doesn't {係長+の the Chief's} {声 voice} {聞こえません sound} {二重+に double}? | off
 * wait .5

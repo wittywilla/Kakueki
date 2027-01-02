@@ -327,6 +327,8 @@ ponkotsu proud
 ポンコツ3号> 折[お]りたたみ傘[がさ] です 。 | (It) {です is} {折りたたみ傘 a folding umbrella}.
 * sound rimshot
 * react ken laugh
+* wait .8
+ポンコツ3号> 返却[へんきゃく] の 申請書[しんせいしょ] は 、 私[わたし] が まとめて=まとめる 出[だ]します=出す 。 | {私 I} will {出します submit} {申請書 the forms} for {返却 the returns} {まとめて all together}.
 * wait 1
 [lostoffice mid time=evening] Ponkotsu stays behind while Aoki looks for a pen. It speaks a little more quietly than usual.
 ponkotsu 240 sad

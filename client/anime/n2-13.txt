@@ -44,6 +44,7 @@
 @ word お預[あず]かり口[ぐち] | the slot where lost things are handed in
 @ word 退職届[たいしょくとどけ] | a letter of resignation
 @ word 大作戦[だいさくせん] | a big operation
+@ word 思[おも]い込[こ]んで | being convinced (wrongly)
 [lostoffice wide] Morning. Penda is practicing in front of Aoki and Ponkotsu, standing very straight.
 * clock 9:00
 * noise office
@@ -328,6 +329,8 @@ boss 170 plain hold=paper,both
 * sound tap
 * wait 1.2
 * mark power
+大神> … 止[と]められない=止める と 、 思[おも]い込[こ]んで=思い込む いた=いる 。 | ...(I) {思い込んで+いた had convinced myself} {と that} (I) {止められない couldn't stop} (it). | off
+* wait 1
 大神> … 今[いま] は 、 権限[けんげん] が 、 ある 。 | ...{今+は Now}, (I) {ある have} {権限 the authority}. | off
 * wait 2
 [street wide time=evening weather=rain cut=fade] Outside. It's raining, and it isn't dark yet. Penda stands under a blue umbrella full of patches.

@@ -16,7 +16,7 @@
 @ word 遺失物係[いしつぶつがかり] | the lost property section
 @ word だまって | keeping quiet
 @ word 傷[きず]ついた | was hurt
-@ word 百三十[ひゃくさんじゅう] | 130
+@ word 百四十[ひゃくよんじゅう] | 140
 @ word ポンコツ | Ponkotsu (an old, worn-out machine)
 @ word 十一年[じゅういちねん] | eleven years
 @ word 伸[の]びる | to grow taller
@@ -131,7 +131,7 @@ penda 288 plain
 ken puzzled
 青木> え 、 私[わたし] だ よ 。 青木[あおき] だ よ 。 | {え Huh}? (It) {だ is} {私 me}. (It) {だ#2 is} {青木 Aoki}.
 * wait .4
-ポンコツ3号> 記録[きろく] で は 、 持[も]ち主[ぬし] の 身長[しんちょう] は 、 百三十[ひゃくさんじゅう] センチ です 。 | {記録+で+は By the record}, {持ち主+の the owner's} {身長 height} {です is} {百三十+センチ 130 centimeters}.
+ポンコツ3号> 係長[かかりちょう] の メモ で は 、 持[も]ち主[ぬし] の 身長[しんちょう] は 、 百四十[ひゃくよんじゅう] センチ です 。 | {で+は By} {係長+の the Chief's} {メモ notes}, {持ち主+の the owner's} {身長 height} {です is} {百四十+センチ 140 centimeters}.
 * sound rimshot
 * wait .5
 青木> … 伸[の]びた=伸びる ん だ よ 。 | ...(I) {伸びた grew}.
@@ -306,13 +306,13 @@ ken 92 happy
 ペン田> … 残業[ざんぎょう] に なる ぞ 。 | ...(It'll) {なる become} {残業 overtime}.
 * wait .6
 青木> 知[し]って=知る ます 。 | (I) {知って+ます know}.
-&= oops for=2 | 異動届[いどうとどけ] | {異動届 The Transfer Form} | 〜からこそ means "precisely because": finding it is the reason to stay. 〜以上 means "now that", and what follows is something you feel you have to do. Luckily, somebody had already filed the form.
+&= oops for=2 | 異動届[いどうとどけ] | {異動届 The Transfer Form} | 〜からこそ means "precisely because": finding it is the reason to stay. 〜以上 means "now that", and what follows is something you feel you have to do. Luckily, Ponkotsu had its own way of filing the form.
 ^ 「 〜 から こそ 」 は 理由[りゆう] を 強[つよ]く 言[い]う 言[い]い方[かた] 、 「 〜 以上[いじょう] 」 は 「 〜 した の だ から 、 当然[とうぜん] 」 と いう 意味[いみ] です 。
 [lostoffice mid time=evening] Ponkotsu has a corner of paper sticking out of its mouth. It's chewing.
 ponkotsu 92 eat
 penda 250 shock
 * sound paper
-ペン田> ポンコツ 。 それ は 、 青木[あおき] くん の 異動届[いどうとどけ] … 。 | {ポンコツ Ponkotsu}. {それ That} (is) {青木+くん+の Aoki's} {異動届 transfer form}...
+ペン田> ポンコツ 。 それ は 、 念[ねん] の ため に 書[か]いた=書く 、 青木[あおき] くん の 異動届[いどうとどけ] … 。 | {ポンコツ Ponkotsu}. {それ That} (is) {青木+くん+の Aoki's} {異動届 transfer form}, (which I) {書いた filled in} {念+の+ため+に just in case}...
 * wait .6
 ポンコツ3号> … ピッ 。 紙[かみ] が 、 つまりました=つまる 。 直[なお]る 予定[よてい] は 、 ありません=ある 。 | ...{ピッ Beep}. {紙 The paper} {つまりました jammed}. {ありません There are no} {予定 plans} for (it) {直る to be fixed}.
 * sound rimshot
@@ -355,7 +355,7 @@ penda 250 shock
 マイマイ> 急行便[きゅうこうびん] でーす=です … 。 | {急行便 Express delivery}... | off
 * wait 2
 &= next | マイマイ の 二通[につう] の 手紙[てがみ] | {マイマイ+の Maimai's} {二通+の Two} {手紙 Letters}
-[corridor mid] Maimai stands in the middle of the corridor, and for once isn't moving forward at all.
+[lostoffice mid time=night] Maimai stands in the middle of the office, and for once isn't moving forward at all.
 * noise none
 maimai 170 sad
 マイマイ> … 届[とど]けて=届ける いない=いる 手紙[てがみ] が 、 二通[につう] 、 あります=ある 。 | ...{あります There are} {二通 two} {手紙 letters} (I) {届けて+いない haven't delivered}.
