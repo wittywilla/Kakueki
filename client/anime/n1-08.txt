@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 8
 @ subtitles off
 @ about Gen always buys one too many. Today he doesn't come, so Tsukishima goes to find out who it's for.
-@ stamp ticket single #B5543E #7A4A1E | たい焼き 三つ | HEADS AND TAILS | goldfish 50 54 104; heart 78 30 40 ink=2
+@ stamp ticket single #B5543E #7A4A1E | たい焼き三つ | HEADS AND TAILS | goldfish 50 54 104; heart 78 32 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 11
 @ subtitles off
 @ about The dam is being inspected, and the lake goes down. For a few more days, you can walk to the station.
-@ stamp ticket single #3F6F8A #7A4E30 | 水 が 引いた 日 | STILL STRAIGHT | rails 50 50 104; sun 78 30 40 ink=2
+@ stamp ticket single #3F6F8A #7A4E30 | 水が引いた日 | STILL STRAIGHT | rails 50 50 104; sun 74 32 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

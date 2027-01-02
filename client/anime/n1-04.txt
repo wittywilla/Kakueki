@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 4
 @ subtitles off
 @ about Whose ruler was it? Tsukishima asks a man who would rather not say, and another who has promised not to.
-@ stamp ticket single #2F5D62 #8A4B2F | 部長 の 父 | ONE NIGHT ONLY | house 50 54 104; key 78 30 42 ink=2
+@ stamp ticket single #2F5D62 #8A4B2F | 部長の父 | ONE NIGHT ONLY | house 50 54 104; key 78 30 42 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

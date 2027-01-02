@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 9
 @ subtitles off
 @ about Home is forty minutes away by train. It's taken Tsukishima two years.
-@ stamp soft single #7A5230 #3F5E7A | 電話 を 切った 母 | FOUR MINUTES | house 50 52 100; phone 78 32 40 ink=2
+@ stamp soft single #7A5230 #3F5E7A | 電話を切った母 | FOUR MINUTES | house 50 52 100; phone 76 32 40 ink=2
 @ person haha hair=bob,gray skin=2 looks=feminine age=older top=cardigan,purple legs=longskirt,charcoal shoes=brown
 @ person chiisai hair=bob,dark skin=2 looks=feminine age=child top=sweater,cream legs=skirt,charcoal shoes=brown
 @ cast 月島 mei T Tsukishima

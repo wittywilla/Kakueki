@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 12
 @ subtitles off
 @ about On the last day, nobody's at the window. Gen has gone to catch his train, and the fog's coming down.
-@ stamp round single #8C7A3E #3A4A6B | 帰って おいで | THREE, THEN ONE | house 50 54 96; cloud 78 30 44 ink=2
+@ stamp round single #8C7A3E #3A4A6B | 帰っておいで | THREE, THEN ONE | house 50 54 96; cloud 78 32 44 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

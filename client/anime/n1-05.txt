@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 5
 @ subtitles off
 @ about A teacher once gave eleven children a box each, and told them to put the village in it. Tsukishima opens them all.
-@ stamp ticket single #6B4A2B #2F6B8A | 十一箱 の 村 | ELEVEN OF ELEVEN | house 50 56 110; leaf 78 26 40 ink=2
+@ stamp ticket single #6B4A2B #2F6B8A | 十一箱の村 | ELEVEN OF ELEVEN | house 50 56 110; leaf 80 28 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 6
 @ subtitles off
 @ about Four nights before the full moon, Tsukishima sets out to prove it. She has a tape recorder, a camera, a robot and a kilo of flour.
-@ stamp ticket single #26305C #B5543E | 満ちて いく 月 | FOUR NIGHTS TO GO | robot 50 54 100; cloud 78 28 40 ink=2
+@ stamp ticket single #26305C #B5543E | 満ちていく月 | FOUR NIGHTS TO GO | robot 50 54 100; cloud 74 32 40 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki

@@ -3,7 +3,7 @@
 @ series the-moonlit-timetable 7
 @ subtitles off
 @ about Gen hands back a page he cut out fifty years ago. It has five lines on it, and the last one doesn't add up.
-@ stamp ticket single #7A2F3A #26305C | 車掌 の 名簿 | AND ONE OTHER | book 50 52 110; ticket 78 30 44 ink=2
+@ stamp ticket single #7A2F3A #26305C | 車掌の名簿 | AND ONE OTHER | book 50 52 110; ticket 78 30 44 ink=2
 @ cast 月島 mei T Tsukishima
 @ cast 源 jii C Gen
 @ cast 佐々木 boss U Sasaki
