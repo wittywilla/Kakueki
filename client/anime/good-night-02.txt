@@ -163,7 +163,7 @@ mike 120 shock
 * mark snore
 * wait .6
 &= next | おつかれさま | You Worked Hard
-[platform wide time=night] Somebody is asleep on a bench, with a backpack for a pillow. It's Haru.
+[platform wide time=night] Somebody is asleep on a bench, sitting up. It's Haru.
 * noise crickets
 + bench 200 160 110 back
 haru 200 sleepy pose=sit

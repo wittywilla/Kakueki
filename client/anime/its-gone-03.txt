@@ -32,7 +32,7 @@
 % いえ … ない … | My House... Is Gone...
 [street wide] Maimai sits in the middle of the street and cries. Yamada comes along, with the bag in one hand.
 maimai 220 cry
-boss 70 happy down,hold hold=x0bagtail,r from=left by=walk in=1.3
+boss 70 happy down,hold hold=x0bagtail,r from=left by=walk in=1.3 feet=slippers
 boss shock
 ヤマダ> だいじょうぶ ？ | Are you all right?
 * wait .4
@@ -57,8 +57,8 @@ maimai 170 dizzy face=1
 % これ ？ | This One?
 [street wide cut=wipe] Yamada leads the way. Maimai follows. At a large house, Yamada stops and points.
 + house 258 120 180 back
-boss 150 happy point,hold hold=x0bagtail,r
-maimai 50 plain from=left by=slide in=2
+boss 150 happy hold,point hold=x0bagtail,l feet=slippers
+maimai 54 plain k=.75 from=left by=slide in=2
 ヤマダ> これ ？ | This one?
 * wait .5
 マイマイ> … おおきい … | ...It's big...
@@ -66,17 +66,17 @@ maimai 50 plain from=left by=slide in=2
 * wait .5
 [street wide cut=wipe] The next one is a birdhouse, on a pole. Yamada holds up a hand to it, full of hope.
 + x0birdhouse 236 192 110
-boss 130 happy out,down
-maimai 40 plain
+boss 142 happy down,out feet=slippers
+maimai 54 plain k=.75
 ヤマダ> これ ？ | This one?
 * wait .5
 マイマイ> … ちいさい … | ...It's small...
 * mark small
 * wait .5
 % … あった 。 | ...There It Is.
-[street wide weather=rain cut=wipe] Rain begins to fall. Yamada holds the bag overhead, and gets wet all the same. Maimai doesn't.
+[street wide weather=rain cut=wipe] Rain begins to fall. Yamada puts one hand overhead, and gets wet all the same. Maimai doesn't.
 * noise rain
-boss 100 sweat head,hold hold=x0bagtail,r
+boss 100 sweat head,hold hold=x0bagtail,r feet=slippers
 maimai 236 plain
 ヤマダ> あめ ！ ！ | RAIN!! | shout
 * wait .7
@@ -87,7 +87,7 @@ maimai puzzled
 [street wide weather=rain] Maimai slowly pulls in head and neck, as snails do in the rain. It's dry and warm in there. Yamada, soaked, looks on.
 * noise rain
 maimai 170 sleepy
-boss 290 sweat
+boss 290 sweat feet=slippers
 * wait .7
 maimai shock
 * sound sparkle
@@ -98,33 +98,33 @@ maimai shock
 - near | … ちいさい 。 | ...It's small. | はい 、 ちいさい 。 … どこ ？ | Yes, it's small. ...Where?
 &= before
 [street wide] A few minutes ago. Yamada talked on the phone, and looked for the phone.
-boss 170 sweat ear,belly hold=phone,l
+boss 170 sweat ear,belly hold=phone,l feet=slippers
 ヤマダ> でんわ … ない ！ | My phone... it's gone!
 * wait .4
 &= good | ここ ！ | Here! | うしろ is behind, and まえ is in front. And ここ, "here", is the best answer there is when somebody asks where your home is.
 ^ いえ は 、 いつも うしろ に ありました=ある 。
-[street wide] The sun is out again. Maimai beams, and Yamada claps, dripping wet.
+[street wide] The sun is out again. Maimai beams, and Yamada laughs, dripping wet.
 maimai 220 love
-boss 100 laugh
+boss 100 laugh feet=slippers
 * sound applause
 マイマイ> あった … ！ | I found it...!
 ヤマダ> あった ！ | You found it!
 &= oops | … ない … | ...Gone... | ない is hard to hear when you've lost your home. It was the rain that finally told Maimai the truth.
 ^ ヤマダ さん は 、 「 ない 」 と 言[い]いました=言う 。 ごめんなさい 。
-[street wide] The sun is out again. Yamada bows very low. Maimai pats the shell, and smiles.
+[street wide] The sun is out again. Yamada bows very low. Maimai smiles back.
 maimai 230 happy
-boss 100 sad pose=bow
+boss 100 sad pose=bow feet=slippers
 ヤマダ> ごめんなさい ！ | I'm sorry!
 マイマイ> … だいじょうぶ … あった … | ...It's all right... I found it...
 &= always
 % … みんな … ？ | ...Everybody...?
 [street wide cut=iris] Yamada waves goodbye, and looks up at a clock. Then Yamada starts to run, with the tail streaming behind.
-+ clock 290 70 60
++ x0clockmorning 290 70 60
 * noise birds
 maimai 60 happy
-boss 170 happy wave,hold hold=x0bagtail,r
+boss 170 happy wave,hold hold=x0bagtail,r feet=slippers
 マイマイ> … ありがとう … | ...Thank you...
-boss 170 shock
+boss 170 shock feet=slippers
 ヤマダ> あっ ！ ！ | OH NO!! | shout
 * sound running
 boss offR by=run in=.8
@@ -133,15 +133,15 @@ boss offR by=run in=.8
 [platform wide] The platform is completely empty. There isn't one single person.
 * noise wind
 * wait .8
-boss 120 tired down,hold hold=x0bagtail,r from=left by=run in=1
+boss 120 tired down,hold hold=x0bagtail,r from=left by=run in=1 feet=slippers
 * wait .6
 boss plain
 ヤマダ> … あれ ？ | ...Huh?
 * wait .5
 &= next | みんな 、 どこ ？ | Where Is Everybody?
 [platform wide] Yamada stands alone on the platform, under the clock.
-+ clock 250 60 70
-boss 150 puzzled down,hold hold=x0bagtail,r
++ x0clockmorning 250 60 70
+boss 150 puzzled down,hold hold=x0bagtail,r feet=slippers
 ヤマダ> みんな … どこ ？ | Where... is everybody?
 ? マイマイ の いえ は 、 どこ です か 。 | うしろ | まえ | した
 = turn | うしろ is behind. When Maimai turns, the house turns, too. | Where's Maimai's house? | Behind them | In front of them | Under them

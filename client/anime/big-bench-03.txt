@@ -49,9 +49,9 @@
 ネズミ> ゾウ … ちいさい ！ | The elephant... is small! | off
 * mark small
 * wait .5
-[mountain wide] The elephant goes on to the hill after that. It's as small as an ant. The mouse holds its head in alarm.
+[mountain wide] The elephant goes on to the hill after that. It's as small as an ant. The mouse throws up both arms in alarm.
 + x0elephant 262 112 14 back
-+ x0mouseglad 90 192 170
++ x0mousealarm 90 192 170
 ネズミ> ちいさい ！ ！ | SMALL!! | off
 * sound heartbeat
 * mark tiny
@@ -86,8 +86,8 @@
 * wait .5
 [mountain wide weather=rain] The elephant holds out one enormous ear. Underneath it, the mouse is dry.
 * noise rain
-+ x0elephantears 170 192 110
-+ x0mouse 92 192 76
++ x0elephantshade 190 192 110
++ x0mouse 84 192 76
 * wait .6
 ネズミ> … おおきい みみ … | ...Big ears... | off
 * mark ear
@@ -115,10 +115,10 @@
 ^ 「 とおい 。 」 … でも 、 あめ です 。 ちかい ほう が いい です 。
 [mountain wide weather=rain] The elephant has moved away. The mouse is soaking wet. It walks straight back under the ear.
 * noise rain
-+ x0elephantears 200 192 104
++ x0elephantshade 210 192 104
 + x0mousecross 36 192 76 id=m
 * wait .6
-* move m 130 192 in=1.3
+* move m 108 192 in=1.3
 ネズミ> ここ 。 | Here. | off
 * wait .5
 ゾウ> … はい 。 | ...Yes. | off

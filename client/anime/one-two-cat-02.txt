@@ -28,12 +28,12 @@
 % よん 、 ご | Four, Five
 [park wide] A sunny morning in the park. Five ducks are sitting in a row on the grass. Mike walks past them, nodding at each one.
 * noise birds
-+ x0duck 30 184 80
-+ x0duckb 88 186 80
-+ x0duck 146 184 80
-+ x0duckb 204 186 80
-+ x0duck 262 184 80
-mike 320 happy
++ x0duck 26 184 80
++ x0duckb 78 186 80
++ x0duck 130 184 80
++ x0duckb 182 186 80
++ x0duck 234 184 80
+mike 304 happy
 ミケ> とり ！ | Birds!
 mike proud
 * sound pop
@@ -73,7 +73,9 @@ mike shock
 [park wide] Mike and Haru stare at the row. The sixth duck stares back.
 + x0kittenduck 300 190 80
 mike 60 puzzled
-haru 150 puzzled
++ x0duck 206 184 80
++ x0duckb 252 186 80
+haru 140 puzzled down,front hold=bread,r
 ?> ハル | いくつ ？ | How many? | ミケ
 - right | … ろく 。 | ...Six.
 - near | ご ！ | Five! | ご ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | Five? ...One, two, three, four, five... How many?
@@ -99,7 +101,7 @@ mike sad
 * move cat 86 190 in=.5
 * sound cat-meow
 * wait .7
-[park wide] Only the sixth duck is left on the grass. Haru kneels down and holds out the bread.
+[park wide] Only the sixth duck is left on the grass. Haru holds out the bread.
 + x0kittenduck 96 190 90
 haru 200 puzzled down,front hold=bread,r
 mike 290 puzzled
@@ -159,7 +161,7 @@ mike happy
 * wait .6
 [street wide weather=rain time=evening] Nobody else is here now. The umbrella is standing open, with the kitten sitting dry underneath it.
 + x0kitten 120 192 76
-+ umbrella 120 140 120
++ umbrella 136 140 120
 * mark umbrella
 ミケ> どうぞ ！ | Here you are! | off
 * wait 1

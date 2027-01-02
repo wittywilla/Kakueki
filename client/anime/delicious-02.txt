@@ -30,12 +30,12 @@
 [street wide] A hot summer day at the stall. Haru has a dish of red shaved ice. Ponkotsu squeaks up to have a look.
 * noise cicadas
 + x0stallback 190 192 100 back
-boss 190 happy under=1 wear=apron g=180
+boss 190 happy under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0ice 246 130 90
-haru 312 love
-ponkotsu 50 happy from=left by=slide in=1.6
+haru 300 love
+ponkotsu 58 happy from=left by=slide in=1.6
 * sound squeak
 ハル> つめたい ！ | It's cold!
 * wait .4
@@ -47,14 +47,14 @@ ponkotsu shock lcd=？
 * wait .5
 [street wide] Ponkotsu looks from a bowl of hot noodles to the dish of ice, and back again.
 + x0stallback 190 192 100 back
-boss 190 plain under=1 wear=apron g=180
+boss 190 plain under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0noodles 130 130 80
 + x0ice 236 130 90
-ponkotsu 50 puzzled lcd=90
+ponkotsu 58 puzzled lcd=90
 ポンコツ3号> あつい … おいしい 。 | Hot... is delicious.
-ponkotsu 50 dizzy lcd=2
+ponkotsu 58 dizzy lcd=2
 ポンコツ3号> つめたい … おいしい ？ | Cold... is delicious?
 * sound robot-beep
 ?> ポンコツ3号 | これ 、 あつい ？ | Is this hot? | イノウエ
@@ -65,20 +65,23 @@ ponkotsu dizzy lcd=エラー
 % あかい ！ | It's Red!
 [street wide] Ponkotsu has an idea. The bowl is red. The ice is red. Red must be it!
 ponkotsu 60 proud lcd=！
-+ x0emptybowl 170 192 120
-+ x0ice 260 192 130
++ x0stallback 220 192 90 back
++ x0stall 220 192 90
++ x0noren 220 192 90
++ x0emptybowl 184 134 100
++ x0ice 252 134 100
 * sound sparkle
 ポンコツ3号> あかい … おいしい ！ | Red... is delicious!
 * mark red
 * wait .6
 [street wide cut=wipe] Kumada has ordered noodles. Ponkotsu puts one red pepper into them after another. The soup is as red as a stop light.
 + x0stallback 190 192 100 back
-boss 190 shock under=1 wear=apron g=180
+boss 190 shock under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0hotnoodles 246 130 90
-kumada 314 happy
-ponkotsu 50 proud lcd=OK
+kumada 300 happy
+ponkotsu 58 proud lcd=OK
 ポンコツ3号> どうぞ ！ | Here you are!
 * sound slurp
 * wait .7
@@ -108,7 +111,7 @@ ponkotsu 90 proud lcd=98
 &= good | みず ！ | Water! | からい is spicy, あつい is hot, つめたい is cold. And みず means help is on the way.
 ^ からい とき は 、 「 みず ！ 」 と 言[い]いましょう=言う 。
 [street wide] Kumada pours a whole jug of water down. Ponkotsu, very sorry, holds out the shaved ice.
-kumada 210 tired hold=jug,r
+kumada 210 tired down,hold hold=jug,r
 ponkotsu 84 sad front,front hold=x0ice,both
 * sound pour
 ポンコツ3号> つめたい … どうぞ 。 | It's cold... Here you are.
@@ -124,7 +127,7 @@ ponkotsu 90 proud front,front hold=x0hotnoodles,both
 くまだ> … みず … | ...Water...
 &= always
 % … エラー 。 | ...Error.
-[street wide time=evening cut=iris] Evening. Ponkotsu sits on the curb and thinks it all through again. Nothing fits.
+[street wide time=evening cut=iris] Evening. Ponkotsu stands at the curb and thinks it all through again. Nothing fits.
 * noise crickets
 ponkotsu 120 sad lcd=エラー
 ポンコツ3号> あつい … つめたい … からい … | Hot... cold... spicy...
@@ -137,7 +140,9 @@ ponkotsu shock lcd=！
 * wait .6
 &= next | ポンコツ の ラーメン | Ponkotsu's Ramen
 [street wide time=night] A bowl of noodles. There's something pink in it, and a cherry, and something blue sticking out.
++ x0stallback 170 192 100 back
 + x0stall 170 192 100
++ x0noren 170 192 100
 + x0strangebowl 170 130 120
 * wait .5
 ポンコツ3号> おいしい ！ ！ | DELICIOUS!! | off

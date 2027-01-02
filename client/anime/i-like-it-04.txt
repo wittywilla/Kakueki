@@ -35,18 +35,20 @@
 % さむい | Cold
 [park wide weather=snow] Winter. Snow is falling. One sparrow sits on a long wire. Next to it lies one feather.
 * noise wind
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0birdaround 124 108 120
-+ x0feather 226 104 110
++ x0feather 226 110 110
 チュン> … さむい … | ...I'm cold... | off
 * wait .8
 チュン> … す … | ...I... | off
 * mark alone
 * wait .8
 [park wide weather=snow] Chun practices, with nobody there. It bows to the feather.
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0birdaup 140 108 140
-+ x0feather 226 104 110
++ x0feather 226 110 110
 * noise wind
 チュン> … すき 。 | ...I like you. | off
 * wait .5
@@ -58,6 +60,7 @@
 % ただいま | I'm Home
 [park wide weather=snow] Something small and brown comes flying through the snow. It's pulling something long and red behind it.
 * noise wind
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0birdaround 124 108 120
 + x0birdbscarf 400 60 120 id=p
@@ -71,6 +74,7 @@
 * wait .3
 [park wide weather=snow] It's a scarf, and it's very long. Piko puts one end around Chun, and the other end around itself.
 * noise wind
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0scarfbirds 170 108 140
 ピコ> … どうぞ 。 | ...Here you are. | off
@@ -82,6 +86,7 @@
 % す … | I...
 [park wide weather=snow] They've never sat so close. Snow falls on both of their heads. It's so quiet that you can hear a heart. Or two.
 * noise none
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0scarfbirds 170 108 160
 * sound heartbeat
@@ -97,9 +102,10 @@
 * wait .3
 &= before
 [park wide time=evening weather=wind] One evening in fall. The place next to Chun was suddenly empty.
++ x0fallpark 170 192 100 back
 + x0wire 170 110 100
 + x0birda 124 108 120
-+ x0feather 226 104 110
++ x0feather 226 110 110
 * noise wind
 チュン> … ピコ ？ | ...Piko? | off
 * wait .5
@@ -107,6 +113,7 @@
 ^ 「 すき 。 」 「 … わたし も 。 」
 [park wide weather=snow] Piko doesn't move. Then it leans its head against Chun's.
 * noise none
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0scarfbirds 170 108 180
 * wait .8
@@ -115,8 +122,9 @@
 * wait .8
 &= oops | … すいか … | ...Watermelon... | Chun panicked. But Piko had been on the wire that evening in spring, and had heard it all.
 ^ ピコ は 、 はる から 知[し]って いました=いる 。
-[park wide weather=snow] Chun has hidden its whole face in the scarf. Piko leans over, until their heads touch.
+[park wide weather=snow] Chun would like to hide in the scarf. Piko leans over, until their heads touch.
 * noise none
++ x0winterpark 170 192 100 back
 + x0wire 170 110 100
 + x0scarfbirds 170 108 180
 * wait .6

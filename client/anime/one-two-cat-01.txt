@@ -25,7 +25,7 @@
 + x0fishplate 120 155 90
 + x0fishplate 176 155 90
 mike 246 love
-gran 302 happy
+gran 302 happy feet=slippers
 おばあさん> さかな です 。 | It's fish.
 mike happy
 ミケ> さかな ！ | Fish!
@@ -71,7 +71,7 @@ mike shock
 + x0fishplate 120 155 90
 + x0fishplate 176 155 90
 mike 232 sweat
-gran 298 puzzled
+gran 298 puzzled feet=slippers
 ?> おばあさん | … いくつ ？ | ...How many? | ミケ
 - right | … に 。 | ...Two.
 - near | さん ！ | Three! | さん ？ いち … に … いくつ ？ | Three? One... two... How many?
@@ -104,13 +104,13 @@ mike shock
 * camera in to=64 zoom=1.5 in=.5
 * sound cat-meow
 * wait 1
-[kitchen wide] Grandma comes back with her chopsticks, and bends down to the kitten on the plate.
+[kitchen wide] Grandma comes back with her chopsticks, and looks down at the kitten on the plate.
 + lowtable 120 190 150
 + x0kitten 64 155 84
 + x0fishplate 120 155 90
 + x0fishplate 176 155 90
 mike 226 shock
-gran 292 puzzled down,hold hold=chopsticks,r
+gran 292 puzzled down,hold hold=chopsticks,r feet=slippers
 ?> おばあさん | ミケ さん 、 これ 、 なに ？ | Mike, what's this? | ミケ
 - right | ねこ です ！ | It's a cat!
 - near | いち 、 に 、 さん ！ | One, two, three! | さん ？ … これ 、 なに ？ | Three? ...What's this?
@@ -122,19 +122,19 @@ gran 292 puzzled down,hold hold=chopsticks,r
 + x0kittenglad 64 155 84
 + x0fishplate 120 155 90
 mike 226 happy
-gran 292 laugh
+gran 292 laugh feet=slippers
 おばあさん> ねこ ！ はい 、 どうぞ ！ | A cat! Here you are!
 * sound munch
 * wait .7
 mike love
 &= oops | さかな です … ？ | It's... Fish? | さかな is "fish", and ねこ is "cat". On a plate, it matters.
 ^ 「 さかな 」 と 「 ねこ 」 。 大事[だいじ] な ちがい です 。
-[kitchen wide] Grandma has sat down at the table with her chopsticks. The kitten looks up at her.
+[kitchen wide] Grandma is standing at the table with her chopsticks. The kitten looks up at her.
 + lowtable 120 190 150
 + x0kittensad 64 155 84
 + x0fishplate 120 155 90
 + x0fishplate 176 155 90
-gran 244 happy front,front hold=chopsticks,r
+gran 244 happy front,front hold=chopsticks,r feet=slippers
 mike 308 shock
 おばあさん> さかな ！ いただきます 。 | Fish! Let's eat.
 * sound record-scratch
@@ -170,11 +170,11 @@ mike offR by=walk in=1.4
 * wait .8
 &= next | よん 、 ご 、 ろく | Four, Five, Six
 [park wide] A row of ducks on the grass. The last one has a very strange beak.
-+ x0duck 60 180 90
-+ x0duckb 130 180 90
-+ x0duck 200 180 90
-+ x0kittenduck 280 184 80
-mike 320 plain
++ x0duck 36 180 90
++ x0duckb 100 180 90
++ x0duck 164 180 90
++ x0kittenduck 232 184 80
+mike 300 plain
 ミケ> よん ！ | Four!
 ? 「 いくつ ？ 」 … さかな が ふたつ あります=ある 。 | に 。 | さん 。 | ねこ 。
 = | One fish had gone. Mike counted いち, に, and stopped. Two! | "How many?" There are two fish. What do you say? | Two. | Three. | Cat.

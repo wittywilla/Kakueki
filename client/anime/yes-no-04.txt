@@ -153,7 +153,7 @@ jii happy
 * noise crickets
 + lowtable 200 194 90
 + x0mikan 200 173 110
-jii 96 cry pose=sit
+jii 96 cry pose=seiza feet=slippers
 * wait .8
 オオキ> … おいしい 。 | ...It's good.
 * sound char-aww

@@ -119,9 +119,9 @@ mike 170 shock
 * wait .5
 &= good | おつかれさま 。 | You Worked Hard. | おはよう until about ten, こんにちは by day, こんばんは in the evening and おやすみ at the very end. That's a whole day.
 ^ おはよう 、 こんにちは 、 こんばんは 、 おやすみ 。 一日[いちにち] です 。
-[platform wide] Everybody sits down around Mike, and waits without a sound. Even the clock seems to tick more quietly.
+[platform wide] Everybody stands around Mike, and waits without a sound. Even the clock seems to tick more quietly.
 * noise none
-+ clock 170 54 60 back
++ x0clockmorning 204 54 60 back
 mimi 60 happy
 haru 280 happy
 mike 170 sleepy pose=loaf g=184
@@ -146,7 +146,7 @@ haru happy
 ミケ> … おやすみ … | ...Good night...
 &= always
 % こんにちは ！ | Hello!
-[platform wide cut=iris] It's past noon. Mike wakes up at last, and yawns. All around sit Mimi, Haru, Maimai and Nini.
+[platform wide cut=iris] It's past noon. Mike wakes up at last, and yawns. All around stand Mimi, Haru, Maimai and Nini.
 * noise birds
 mimi 44 happy
 haru 290 happy
@@ -173,10 +173,10 @@ mike 170 proud
 [platform wide] Everybody waves and laughs. Maimai has only just said "good morning".
 * noise platform
 mimi 40 laugh wave,down
-mike 120 laugh
-haru 200 laugh up,up
-maimai 290 happy
-+ x0kittenglad 160 192 84
+mike 112 laugh
+haru 188 laugh up,up
+maimai 268 happy
++ x0kittenglad 152 192 84
 ミミ> こんにちは ！ | Hello!
 ハル> こんにちは ！ | Hello!
 ニニ> こんにちは ！ | Hello! | off
@@ -188,7 +188,7 @@ maimai 290 happy
 [platform wide time=night cut=fade] And then it's night again. The lamps, the clock and the bench are asleep. Two small caps hang side by side.
 * noise crickets
 + bench 110 160 100 back
-+ clock 250 66 80 back
++ x0clockmidnight 250 66 80 back
 + x0dimb 170 192 100
 + x0lampoff 300 192 100
 + x0cap 90 148 70

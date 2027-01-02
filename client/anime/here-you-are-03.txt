@@ -39,7 +39,7 @@ haru shock
 [park wide] Haru has stood up. The hat on the bench is completely flat. Mimi stands in front of it, and doesn't say a word.
 * sound sad-sting
 + bench 110 160 100 back
-+ x0hatflat 110 166 90
++ x0hatflat 110 166 90 back
 + pudding 62 150 60
 haru 200 sweat
 mimi 290 shock
@@ -51,7 +51,7 @@ mimi angry
 % ふん ！ | Hmph!
 [park wide cut=wipe] Mimi walks over to the bench and eats Haru's pudding, all at once. Haru can only stare.
 + bench 110 160 100 back
-+ x0hatflat 110 166 90
++ x0hatflat 110 166 90 back
 mimi 130 angry down,front hold=pudding,r
 haru 262 plain
 * wait .5
@@ -67,14 +67,14 @@ haru angry cross,cross
 * wait .5
 [park wide cut=wipe] Mimi and Haru stand back to back. Penda comes by, looking at a phone, and walks straight into Haru.
 mimi 76 angry cross,cross face=-1
-haru 170 angry cross,cross
+haru 160 angry cross,cross
 penda 320 happy down,front hold=phone,r from=right by=walk in=1
-penda 222 shock by=walk in=.8 hold=none down,down
+penda 246 shock by=walk in=.8
 * sound thump
 * camera shake
 haru dizzy down,down
 ペン田> あっ ！ ごめんなさい ！ | Oh! I'm sorry!
-penda sweat pose=bow
+penda sweat pose=bow hold=none down,down
 * wait .5
 ?> ペン田 | ごめんなさい ！ だいじょうぶ ？ | I'm sorry! Are you all right? | ハル
 - right | はい 、 だいじょうぶ 。 | Yes, I'm all right.

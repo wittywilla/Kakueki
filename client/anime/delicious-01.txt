@@ -27,7 +27,7 @@
 [street wide time=night] A small noodle stall on a quiet street at night. Inoue, the cook, puts a steaming bowl in front of Mike.
 * noise crickets
 + x0stallback 170 192 100 back
-boss 170 happy under=1 wear=apron g=180
+boss 170 happy under=1 wear=apron k=.72 g=168
 + x0stall 170 192 100
 + x0noren 170 192 100
 + x0noodles 104 130 80
@@ -45,12 +45,12 @@ mike laugh
 % おいしい … なに ？ | "Delicious"... What's That?
 [street wide time=night] Mimi is eating, too. A small squeak comes down the street. It's Ponkotsu, on one squeaky wheel.
 + x0stallback 190 192 100 back
-boss 190 happy under=1 wear=apron g=180
+boss 190 happy under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0noodles 250 130 80
 mimi 306 love
-ponkotsu 50 happy from=left by=slide in=2
+ponkotsu 58 happy from=left by=slide in=2
 * sound squeak
 ミミ> おいしい ！ | Delicious!
 * wait .4
@@ -62,11 +62,11 @@ mimi plain
 * wait .6
 [street wide time=night] Inoue puts a bowl in front of Ponkotsu. Ponkotsu leans over it, and scans it very carefully.
 + x0stallback 190 192 100 back
-boss 190 puzzled under=1 wear=apron g=180
+boss 190 puzzled under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0noodles 124 130 80
-ponkotsu 50 plain lcd=…
+ponkotsu 58 plain lcd=…
 イノウエ> どうぞ 。 | Here you are.
 * sound scan
 * wait .5
@@ -85,7 +85,7 @@ ponkotsu puzzled lcd=？
 ^ 「 おいしい ！ 」 と 言[い]う と 、 みんな うれしい です 。
 [street wide time=night] Mike, Mimi and Inoue all point at their bowls, and beam.
 + x0stallback 170 192 100 back
-boss 170 laugh under=1 wear=apron g=180
+boss 170 laugh under=1 wear=apron k=.72 g=168
 + x0stall 170 192 100
 + x0noren 170 192 100
 + x0noodles 108 130 80
@@ -98,7 +98,7 @@ mimi 298 laugh point,down
 ^ 「 いいえ 」 と 言[い]いました 。 でも 、 ミケ は ぜんぶ 食[た]べました=食べる 。
 [street wide time=night] Inoue looks sadly at an empty bowl. Mike pushes a second one forward, just as empty.
 + x0stallback 170 192 100 back
-boss 170 sad under=1 wear=apron g=180
+boss 170 sad under=1 wear=apron k=.72 g=168
 + x0stall 170 192 100
 + x0noren 170 192 100
 + x0emptybowl 108 130 80
@@ -128,9 +128,11 @@ ponkotsu 100 love lcd=42
 * wait .8
 &= next | つめたい ！ | It's Cold!
 [street wide] A hot day. A dish of red shaved ice stands ready. Ponkotsu stares at it.
++ x0stallback 190 192 100 back
 + x0stall 190 192 100
++ x0noren 190 192 100
 + x0ice 130 130 90
-ponkotsu 50 shock lcd=2
+ponkotsu 58 shock lcd=2
 ポンコツ3号> … おいしい ？ | ...Delicious?
 ? ラーメン を 食[た]べました=食べる 。 とても いい です 。 何[なん] と 言[い]います=言う か 。 | おいしい ！ | だれ ？ | おはよう 。
 = yum | おいしい！ Say it out loud. Cooks love to hear it. | You've eaten some ramen, and it's wonderful. What do you say? | Delicious! | Who? | Good morning.

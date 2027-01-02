@@ -44,7 +44,7 @@ kid sweat
 [shop wide cut=wipe] The tall old man is back. Yu has put everything on the counter already: a rocket, a little tree, a snowman.
 * sound doorbell
 + x0counter 112 192 100
-+ rocket 42 41 60
++ rocket 42 50 48
 + bonsai 142 62 75
 + snowman 184 44 75
 kid 92 sweat k=.85 g=143
@@ -142,7 +142,8 @@ kid 210 sweat up,up k=.85 g=144
 * sound clack
 + x0cratebits 196 192 100
 + x0stoolbits 290 192 100
-jii 96 angry down,front hold=x0saw,r pose=sit
++ chair 92 192 100 back
+jii 96 angry down,front hold=x0saw,r pose=sit feet=slippers
 * mark pieces
 * wait 1.2
 オオキ> … いいえ 。 | ...No.

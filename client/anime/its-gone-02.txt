@@ -28,13 +28,13 @@
 @ word めがね | glasses
 % もしもし ？ | Hello?
 [street wide] Yamada walks down the street with a phone at one ear. A friend answers.
-boss 90 happy ear,down hold=phone,l
+boss 90 happy ear,down hold=phone,l feet=slippers
 ヤマダ> もしもし ？ ハル さん ？ | Hello? Haru?
 * wait .3
 ハル> もしもし ！ | Hello! | phone
 boss puzzled
 * wait .5
-boss 90 shock ear,belly
+boss 90 shock ear,belly feet=slippers
 ヤマダ> あれ ？ … でんわ … ない ！ | Huh? ...My phone... it's gone!
 * mark phone
 * wait .5
@@ -49,7 +49,7 @@ haru puzzled
 % なか ？ した ？ | Inside? Underneath?
 [street wide] Yamada has put the bag down, and talks on the phone while looking all around it. The tail moves politely out of the way.
 + x0bagtail 226 192 100
-boss 110 sweat ear,down hold=phone,l
+boss 110 sweat ear,down hold=phone,l feet=slippers
 ヤマダ> かばん の した … ない ！ | Under the bag... no!
 * wait .4
 ヤマダ> かばん の なか … | In the bag...
@@ -60,8 +60,8 @@ boss shock
 boss puzzled
 * mark bag
 * wait .4
-[street wide] Yamada looks straight at the phone for a second, and then puts it back to the ear.
-boss 170 puzzled ear,down hold=phone,l
+[street wide] Yamada looks everywhere, with the phone still at one ear.
+boss 170 puzzled ear,down hold=phone,l feet=slippers
 * wait .5
 ?> ヤマダ | ハル さん … でんわ 、 どこ ？ | Haru... where's my phone? | ハル | phone
 - right | それ ！ て の なか ！ | That's it! In your hand!
@@ -71,7 +71,7 @@ boss plain
 * wait .6
 % … あった 。 | ...Found It.
 [street wide] Yamada takes the phone from the ear, and looks at it for a very long time.
-boss 170 plain down,front hold=phone,r
+boss 170 plain down,front hold=phone,r feet=slippers
 * sound clock-tick
 * wait 1.2
 boss shock
@@ -80,7 +80,7 @@ boss shock
 * mark found
 * wait .4
 [tone wide] Yamada, with a phone, on one side of town. Haru, with a phone, on the other.
-boss 90 happy ear,down hold=phone,l
+boss 90 happy ear,down hold=phone,l feet=slippers
 haru 250 puzzled ear,down hold=phone,l
 ?> ハル | でんわ 、 あった ？ | Did you find your phone? | ヤマダ
 - right | あった ！ ありがとう ！ | Found it! Thank you!
@@ -88,7 +88,7 @@ haru 250 puzzled ear,down hold=phone,l
 - wrong | でんわ … なに ？ | A phone... What's that? | … え ？ | ...What?
 &= before
 [room wide time=dawn] Earlier that morning. Yamada's glasses were on top of the head.
-boss 110 puzzled up,down specs=up
+boss 110 puzzled up,down specs=up feet=slippers
 mike 260 happy
 ヤマダ> めがね … ない ！ | My glasses... they're gone!
 * wait .4
@@ -96,7 +96,7 @@ mike 260 happy
 ^ 電話[でんわ] で は 、 「 もしもし 」 と 言[い]います=言う 。
 [street wide] Yamada bows deeply to the phone, as people do. The cat in the bag watches.
 + x0bagpeek 246 192 110
-boss 130 happy pose=bow ear,down hold=phone,l
+boss 130 happy pose=bow ear,down hold=phone,l feet=slippers
 ヤマダ> ありがとう ！ | Thank you!
 * wait .4
 ハル> … はい … | ...Sure... | phone
@@ -104,7 +104,7 @@ boss 130 happy pose=bow ear,down hold=phone,l
 &= oops | … なに ？ | ...What's That? | Yamada hadn't had any coffee yet. Haru decided to come over, and be there in person.
 ^ ヤマダ さん は 、 とても つかれて います=疲れる 。
 [street wide] Haru comes running, and points at the phone in Yamada's hand. Yamada is deeply impressed.
-boss 120 love down,front hold=phone,r
+boss 120 love down,front hold=phone,r feet=slippers
 haru 250 tired point,down face=-1 from=right by=run in=1
 ハル> … それ ！ | ...That!
 ヤマダ> … あった ！ | ...Found it!
@@ -112,7 +112,7 @@ haru 250 tired point,down face=-1 from=right by=run in=1
 % … いえ ？ | ...A House?
 [street wide cut=iris] Yamada walks on, very pleased, with a bag in one hand. The cat's tail points at something on the road.
 * noise birds
-boss 100 proud down,hold hold=x0bagtail,r
+boss 100 proud down,hold hold=x0bagtail,r feet=slippers
 * wait .7
 boss plain
 * wait .4
@@ -125,7 +125,7 @@ maimai 170 cry
 &= next | いえ 、 どこ ？ | Where's My House?
 [street wide] Maimai and Yamada look up and down the street. On Maimai's back is a large, round shell.
 maimai 110 sad
-boss 240 puzzled chin,down
+boss 240 puzzled chin,down feet=slippers
 マイマイ> いえ 、 どこ … ？ | Where's my house...?
 ? 電話[でんわ] です 。 はじめ に 、 何[なん] と 言[い]います=言う か 。 | もしもし ？ | いただきます 。 | おやすみ 。
 = phone | もしもし is only for the phone. Nobody says it face to face. | The phone rings. What do you say first? | Hello? | Let's eat. | Good night.

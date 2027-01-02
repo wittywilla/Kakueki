@@ -62,7 +62,7 @@ mike 160 happy by=walk in=1.4
 ミケ> … どうぞ 。 | ...Here you are. | whisper
 * sound cloth
 * wait .5
-[platform wide time=night] Haru is wrapped up in the blanket, and smiling asleep. Nini has crept underneath it, too.
+[platform wide time=night] Haru is wrapped up in the blanket, and smiling asleep. Nini has curled up on the bench, too.
 * noise crickets
 + bench 200 160 120 back
 haru 200 sleepy pose=sit wear=blanket
@@ -75,7 +75,7 @@ mike 90 happy
 % もう ない ！ ？ | It's Gone?!
 [platform wide time=night] Haru wakes up. Haru looks at the clock. Haru looks at the empty tracks.
 * noise crickets
-+ clock 70 60 70
++ x0clockmidnight 262 58 70
 + bench 200 160 120 back
 haru 200 yawn pose=sit wear=blanket
 * wait .5

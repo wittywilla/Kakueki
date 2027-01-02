@@ -87,12 +87,12 @@ jii 190 shock front,front by=run in=.5
 * camera shake
 ! ドーン
 * wait .9
-[shop wide] The ball rolls away across the floor. The old man is sitting on the floor, and Yu is sitting safely on his knees.
+[shop wide] The ball rolls away across the floor. The old man is sitting on the floor, and Yu has landed safely right next to him.
 * sound spin
 + x0ball 40 194 90 id=ball
 * move ball 320 194 in=2
-jii 150 dizzy pose=sit g=196
-kid 204 shock pose=sit k=.85 g=158
+jii 130 dizzy pose=floor wear=overcoat
+kid 214 shock pose=floor k=.85
 * wait 1
 jii shock
 オオキ> … だいじょうぶ ？ | ...Are you all right?
@@ -106,15 +106,16 @@ kid puzzled
 [nightroom wide time=night] Last night. The old man looks at the pieces of the box and the stool, and shakes his head.
 + x0cratebits 196 192 100
 + x0stoolbits 290 192 100
-jii 96 sad pose=sit
++ chair 92 192 100 back
+jii 96 sad pose=sit feet=slippers
 オオキ> … いいえ 。 | ...No.
 * sound clack
 * wait .5
 &= good | はい 、 だいじょうぶ ！ | Yes, I'm All Right! | あぶない！ means "look out!". だいじょうぶ？ asks "are you all right?", and the answer is the same word: だいじょうぶ.
 ^ 「 あぶない ！ 」 「 だいじょうぶ ？ 」 「 だいじょうぶ ！ 」
 [shop wide] The old man lets out a long breath. For the first time, he smiles.
-jii 150 happy pose=sit g=196
-kid 204 happy pose=sit k=.85 g=158
+jii 130 happy pose=floor wear=overcoat
+kid 214 happy pose=floor k=.85
 オオキ> … はい 。 | ...Yes.
 * react kid surprised
 kid laugh
@@ -124,7 +125,7 @@ kid laugh
 [shop wide] Yu sits on a mountain of cushions. Grandma and the old man have brought every one they could find.
 + x0cushions 170 192 140
 kid 170 puzzled pose=sit k=.85 g=134
-jii 60 sweat down,down
+jii 60 sweat down,down wear=overcoat
 gran 284 sweat down,down
 おばあさん> だいじょうぶ ？ ！ | Are you all right?!
 オオキ> だいじょうぶ ？ ！ | Are you all right?!
@@ -148,7 +149,7 @@ jii offL by=walk in=1.2
 [shop wide time=evening cut=iris] Evening. A wooden sign says the shop is closed. Yu sits alone on the floor.
 * noise evening
 + x0closed 92 150 130
-kid 230 sad pose=sit k=.85
+kid 230 sad pose=floor k=.85
 * mark closed
 ユウ> … こんにちは … | ...Hello...
 * wait 1

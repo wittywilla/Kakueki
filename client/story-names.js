@@ -46,7 +46,7 @@ export const PROPS = w(`
   x0stallback x0stall x0noren x0noodles x0emptybowl x0hotnoodles x0strangebowl x0ice x0oilcan
   x0elephantsit x0elephantsitglad x0elephantsitsleep x0elephant x0elephantglad x0elephantsad x0elephantout x0elephantsleep x0elephantears x0mouse x0mouseglad x0mousecross x0mousesleep x0mouseout x0bench x0benchbent x0benchbroken x0smallbench x0bigbench x0stick x0log x0elephantlog x0mousestick x0shadowbig x0shadowsmall x0cloth x0giraffelegs x0sea x0bag x0bagtail x0bagpeek x0birdhouse
   x0lampon x0lampoff x0vendon x0vendoff x0blanket x0star x0dima x0dimb x0dimc
-  x0cherry x0redtree x0baretree x0seed x0petalhat x0firework x0potato x0potatobit x0feather x0birdbscarf x0scarfbirds
+  x0cherry x0clockmidnight x0clockmorning x0clocknoon x0redface x0fallpark x0winterpark x0elephantshade x0mousealarm x0redtree x0baretree x0seed x0petalhat x0firework x0potato x0potatobit x0feather x0birdbscarf x0scarfbirds
   x0wire x0birda x0birdaglad x0birdashy x0birdaup x0birdaround x0birdaroundshy x0birdaroundsleep x0birdb x0birdbglad x0birdbshy x0birdbup x0birdbround x0birdbroundshy x0birdbroundsleep
   x0kitten x0kittenglad x0kittensad x0kittensleep x0kittenpeek x0kittentail x0plate x0fishplate x0duck x0duckb x0kittenduck x0bush
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle

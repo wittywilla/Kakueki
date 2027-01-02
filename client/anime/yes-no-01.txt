@@ -66,7 +66,7 @@ kid sweat
 + x0counter 112 192 100
 + bonsai 142 62 75
 + snowman 184 44 75
-+ rocket 42 41 60
++ rocket 42 50 48
 * sound thump
 kid 92 sweat k=.85 g=143
 jii 272 angry cross,cross wear=overcoat hat=flat
@@ -161,7 +161,8 @@ kid 200 sweat up,up k=.85 g=189
 [nightroom wide time=night cut=iris] Late at night. The old man sits with the wooden box in front of him. He's holding a saw.
 * noise crickets
 + x0crate 196 192 110
-jii 96 plain down,front hold=x0saw,r pose=sit
++ chair 92 192 100 back
+jii 96 plain down,front hold=x0saw,r pose=sit feet=slippers
 * wait 1
 * mark saw
 jii proud

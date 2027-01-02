@@ -34,7 +34,7 @@
 [park wide weather=rain time=night] The park at night, in the rain. Mike runs in with a lantern and looks around.
 * noise rain
 + tree 300 100 88 back
-mike 130 cry hold=lantern,r from=left by=run in=1.2
+mike 130 cry hold=lantern,r,60 from=left by=run in=1.2
 ミケ> もう いい かい ？ | Ready?
 * wait .8
 mike 200 sweat by=run in=.8
@@ -45,7 +45,7 @@ mike sad
 + x0bush 60 180 60 back
 + x0bush 170 180 60 back
 + x0bush 280 180 60 back
-mike 50 sad hold=lantern,r
+mike 50 sad hold=lantern,r,60
 ミケ> … いち … | ...One...
 mike 160 sad by=walk in=1.2
 ミケ> … に … | ...two...
@@ -57,7 +57,7 @@ mike plain
 [park wide weather=rain time=night] One more bush, bigger than the others. Two gray ears are just showing at the top. They're very wet.
 + x0kittenpeek 90 130 110
 + x0bush 90 192 105
-mike 220 shock hold=lantern,r
+mike 220 shock hold=lantern,r,60
 * mark ears
 * wait .8
 ?> ニニ | … もう いい よ … | ...Ready... | ミケ
@@ -70,17 +70,17 @@ mike cry
 [park wide weather=rain time=night] The kitten is out of the bush, soaked and crying. Mike sits down right next to it, with the lantern between them.
 + x0bush 60 192 90
 + x0kittensad 150 192 88
-mike 206 cry hold=lantern,l
+mike 206 cry hold=lantern,l,60
 * wait .8
 ミケ> … ありがとう 。 | ...Thank you.
 * sound purr
 * wait .6
 mike love
-[kitchen wide time=night cut=iris] Grandma's kitchen, warm and bright. Mike has just come in, dripping. Grandma has an empty bowl in her hands.
+[kitchen wide cut=iris] Grandma's kitchen, warm and bright. Mike has just come in, dripping. Grandma has an empty bowl in her hands.
 * noise rain
 * sound door-open
 mike 262 sweat
-gran 92 shock down,hold hold=bowl,r
+gran 92 shock down,hold hold=bowl,r feet=slippers
 おばあさん> ミケ さん ！ | Mike!
 gran happy
 ?> おばあさん | ごはん です よ 。 いくつ ？ | Dinner's ready. How many? | ミケ
@@ -88,30 +88,30 @@ gran happy
 - near | ご ！ | Five! | ご ！ ？ … いくつ ？ | FIVE?! ...How many?
 - wrong | いち 。 | One. | いち ？ … はい 。 | One? ...All right.
 &= before
-[park wide time=evening] That afternoon. Everybody has gone home from hide and seek. Somebody is still hiding.
+[park wide time=evening] Earlier that evening. Everybody has gone home from hide and seek. Somebody is still hiding.
 + x0kittenpeek 170 130 110
 + x0bush 170 192 105
 ニニ> … もう いい よ 。 | ...Ready. | off
 * wait .8
 &= good | に ！ | Two! | いくつ？ asks "how many?" Mike used to say いち, one. Today it's に, two.
 ^ 「 いくつ ？ 」 「 に ！ 」 今日[きょう] から 、 ふたり です 。
-[kitchen wide time=night] Two bowls of rice stand side by side on the low table. The kitten sits behind one, and Mike behind the other.
+[kitchen wide] Two bowls of rice stand side by side on the low table. The kitten sits behind one, and Mike behind the other.
 + x0kittenglad 84 160 92 back
 mike 170 love under=1 g=166
 + lowtable 126 194 130
 + x0twobowls 124 166 110
-gran 290 laugh
+gran 290 laugh feet=slippers
 おばあさん> に ！ はい 、 どうぞ ！ | Two! Here you are!
 * sound munch
 * wait .8
 &= oops | いち … ？ | One...? | いち is one. に is two. There was one bowl, and two hungry cats. They managed.
 ^ 「 いち 」 と 言[い]いました 。 だから 、 ごはん は 一[ひと]つ です 。
-[kitchen wide time=night] There's only one bowl on the low table. Mike and the kitten both have their eyes on it.
+[kitchen wide] There's only one bowl on the low table. Mike and the kitten both have their eyes on it.
 + x0kitten 84 160 92 back
 mike 170 sweat under=1 g=166
 + lowtable 126 194 130
 + x0onebowl 124 166 110
-gran 290 happy
+gran 290 happy feet=slippers
 ミケ> … どうぞ 。 | ...Here you are.
 * sound cat-meow
 * wait .5
@@ -120,11 +120,11 @@ gran shock
 gran laugh
 &= always
 % なまえ 、 なに ？ | What's Your Name?
-[kitchen wide time=night] Grandma bends down to the kitten. Mike counts on one paw, to show how it's done.
+[kitchen wide] Grandma looks down at the kitten. Mike counts on one paw, to show how it's done.
 * noise rain
 + x0kitten 176 192 92 id=cat
 mike 240 happy
-gran 92 happy
+gran 92 happy feet=slippers
 おばあさん> なまえ 、 なに ？ | What's your name?
 * wait .7
 ミケ> いち … | One...

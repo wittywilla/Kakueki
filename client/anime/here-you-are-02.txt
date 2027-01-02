@@ -29,7 +29,7 @@
 kumada 130 happy wear=overcoat from=left by=walk in=1.6
 mimi 300 plain
 * sound put-down
-+ x0glove 96 192 90
++ x0glove 96 192 90 id=glove
 mimi shock
 kumada offL by=walk in=1.4
 mimi 124 sweat by=run in=.8
@@ -49,21 +49,23 @@ haru shock
 ハル> すみません ！ | Excuse me!
 haru offL by=run in=.9
 * sound coin-drop
-+ wallet 170 182 70
++ wallet 170 182 70 id=w
 * wait .4
 ponkotsu 290 happy from=right by=slide in=1
 ponkotsu 200 puzzled by=slide in=.5
 * sound robot-beep
 ! ピー
+* hide w
+ponkotsu angry down,front hold=wallet,r,60
 ポンコツ3号> すみません ！ ！ ！ | EXCUSE ME!!! | shout
 ponkotsu offL by=slide in=.7
 % だれ ！ ？ | Who's There?!
 [street wide cut=wipe] Kumada has heard something. Far behind, three people are running and shouting, one after another.
 kumada 70 plain wear=overcoat
 * wait .4
-mimi 200 angry down,front hold=x0glove,r k=.7 g=170
-haru 256 angry down,front hold=hat,r,70 k=.66 g=168
-ponkotsu 314 angry k=.62 g=166
+mimi 180 angry down,front hold=x0glove,r k=.7 g=170
+haru 238 angry down,front hold=hat,r,70 k=.66 g=168
+ponkotsu 300 angry down,front hold=wallet,r,60 k=.62 g=166
 * camera shake
 ミミ> すみません ！ ！ | EXCUSE ME!! | shout
 ハル> すみません ！ ！ | EXCUSE ME!! | shout
@@ -73,7 +75,7 @@ kumada shock
 kumada offL by=run in=.7
 * mark chase
 * wait .5
-[oldline wide cut=wipe] The end of the road. Kumada has nowhere left to run, and turns around, trembling. Mimi has caught up.
+[paving wide cut=wipe] The end of the road. Kumada has nowhere left to run, and turns around, trembling. Mimi has caught up.
 * noise wind
 kumada 80 sweat up,up wear=overcoat
 mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
@@ -84,11 +86,11 @@ mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
 - near | ありがとう ！ | Thank you! | ありがとう ？ … なに です か ？ | Thank you? ...What is it?
 - near | りんご です か ？ | Is it an apple? | りんご ？ いいえ … なに です か ？ | An apple? No... what is it?
 % あ ！ | Oh!
-[oldline wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived with a hat, and Ponkotsu is close behind.
-kumada 60 shock wear=overcoat down,front hold=x0glove,r
-mimi 150 happy
-haru 232 sweat down,front hold=hat,r,70
-ponkotsu 306 happy from=right by=slide in=.9
+[paving wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived with a hat, and Ponkotsu is close behind.
+kumada 46 shock wear=overcoat down,front hold=x0glove,r
+mimi 130 happy
+haru 206 sweat down,front hold=hat,r,70
+ponkotsu 290 happy down,front hold=wallet,r,60 from=right by=slide in=.9
 くまだ> あ … ！ ありがとう ！ | Oh...! Thank you!
 * sound sparkle
 kumada love
@@ -108,18 +110,18 @@ maimai 130 plain
 * wait .6
 &= good | ありがとう ！ ありがとう ！ | Thank You! Thank You! | すみません calls somebody you don't know: "excuse me!" It can also mean "sorry", and even "thank you".
 ^ 「 すみません ！ 」 知[し]らない 人[ひと] を 呼[よ]ぶ とき の 言葉[ことば] です 。
-[oldline wide] Everybody has their own things back: Kumada the glove, and Mimi the hat. Haru pats an empty pocket, and Ponkotsu beeps.
-kumada 60 happy wear=overcoat down,front hold=x0glove,r
-mimi 146 laugh down,front hold=hat,r,70
-haru 228 shock belly,down
-ponkotsu 306 happy down,front hold=wallet,r,60 lcd=どうぞ
+[paving wide] Everybody has their own things back: Kumada the glove, and Mimi the hat. Haru pats an empty pocket, and Ponkotsu beeps.
+kumada 46 happy wear=overcoat down,front hold=x0glove,r
+mimi 128 laugh down,front hold=hat,r,70
+haru 206 shock belly,down
+ponkotsu 290 happy down,front hold=wallet,r,60 lcd=どうぞ
 ハル> あ ！ | Oh!
 ポンコツ3号> すみません 。 どうぞ 。 | Excuse me. Here you are.
 haru love
 ハル> ありがとう ！ | Thank you!
 &= oops | だれ ！ ？ | Who Are You?! | だれ is "who". It's a strange thing to say to a friend who has run all this way with your hat. ありがとう would be nice.
 ^ 「 だれ ！ ？ 」 … ハル は 、 悲[かな]しい です 。 「 ありがとう 」 と 言[い]いましょう=言う 。
-[oldline wide] Haru puts on Mimi's sun hat and gives a small, sad wave. Mimi looks closer, and jumps.
+[paving wide] Haru puts on Mimi's sun hat and gives a small, sad wave. Mimi looks closer, and jumps.
 haru 200 sad wave,down hat=sun
 mimi 100 puzzled
 ハル> ハル です … ハル … | I'm Haru... Haru...
@@ -129,7 +131,7 @@ mimi shock
 haru laugh
 &= always
 % … すみません … | ...Excuse Me...
-[oldline wide time=evening cut=iris] The sun is going down. Maimai arrives at last, out of breath. Nobody is there.
+[paving wide time=evening cut=iris] The sun is going down. Maimai arrives at last, out of breath. Nobody is there.
 * noise crickets
 maimai 110 sweat from=left by=slide in=2.4
 マイマイ> … すみま … せん … | ...Ex...cuse me...

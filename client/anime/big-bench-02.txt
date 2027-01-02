@@ -45,7 +45,7 @@
 - near | ちいさい ！ | It's small! | はい 、 ちいさい 。 … おもい ？ | Yes, it's small. ...Is it heavy?
 - wrong | … かるい 。 | ...It's light. | … だいじょうぶ ？ | ...Are you all right?
 * wait .3
-[mountain wide] The elephant picks up the matchstick with the very tip of its trunk. The mouse lies flat on the grass.
+[mountain wide] The elephant picks up the matchstick with the very tip of its trunk. The mouse drops down on the grass, worn out.
 + x0elephantout 120 192 100
 + x0stick 226 104 100
 + x0mousesleep 290 192 80
@@ -92,7 +92,7 @@
 ^ ゾウ に は かるい です 。 ネズミ に は おもい です 。
 [mountain wide] The elephant puts the whole little bench on the end of its trunk. The mouse looks at it, and begins to laugh.
 + x0elephantout 120 192 100
-+ x0smallbench 218 98 80
++ x0smallbench 226 110 70
 + x0mouseglad 292 192 80
 ゾウ> … ちいさい 。 | ...It's small. | off
 ネズミ> ちいさい ！ | It's small! | off
@@ -109,7 +109,7 @@
 ゾウ> … いい ベンチ 。 | ...Good bench. | off
 &= always
 % ながい … | Long...
-[mountain wide time=evening cut=iris] Evening. The sun is low. The elephant and the mouse sit on the grass, tired out, each beside their own bench.
+[mountain wide time=evening cut=iris] Evening. The sun is low. The elephant and the mouse sit on the grass, tired out, one on each side of the little bench.
 * noise crickets
 + x0elephantsit 96 192 84
 + x0smallbench 236 192 80

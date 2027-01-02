@@ -22,7 +22,7 @@
 [park wide] A sunny path in the park. Mimi has one big red apple, and is just about to bite into it. Haru is sitting on the grass, holding an empty stomach.
 * noise birds
 mimi 232 happy down,front hold=x0apple,r
-haru 84 sad belly,down pose=sit
+haru 84 sad belly,down pose=floor
 ミミ> りんご ！ | An apple!
 * sound heartbeat
 * wait .5
@@ -43,7 +43,7 @@ mimi offR by=hop in=1
 % どうぞ ！ どうぞ ！ | Here You Are! Here You Are!
 [street wide cut=wipe] Haru walks down the street with the apple. Penda is standing at the side, worn out after work.
 haru 60 happy down,front hold=x0apple,r from=left by=walk in=1
-penda 248 tired
+penda 270 tired
 * wait .5
 ペン田> … はあ … | ...Phew...
 haru plain
@@ -65,7 +65,7 @@ penda 90 happy down,front hold=x0apple,r from=left by=walk in=1.3
 ポンコツ3号> … エラー … | ...Error...
 penda puzzled
 * wait .5
-penda 160 happy by=walk in=.8
+penda 140 happy by=walk in=.8
 ペン田> … どうぞ 。 | ...Here you are.
 penda down,down hold=none
 ponkotsu happy down,front hold=x0apple,r lcd=りんご
@@ -97,9 +97,9 @@ mimi shock pose=none
 &= good | ありがとう ！ | Thank You! | どうぞ is for giving: "here you are". ありがとう is for getting. One apple, and it went all the way around.
 ^ 「 どうぞ 。 」 「 ありがとう 。 」 りんご は 、 ミミ に 帰[かえ]りました 。
 [park wide] Mimi has cut the apple into little rabbits, one for everybody. Haru, Penda and Ponkotsu lean in to look.
-haru 50 love
-penda 124 love
-mimi 212 proud front,front hold=x0slices,both,70
+haru 40 love
+mimi 200 proud
+penda 124 love front,front hold=x0slices,both,70
 ponkotsu 292 happy lcd=OK
 ミミ> みんな 、 どうぞ ！ | Here you are, everybody!
 ハル> ありがとう ！ | Thank you!
@@ -108,13 +108,13 @@ ponkotsu 292 happy lcd=OK
 &= oops | いいえ 、 どうぞ ！ | No, You Have It! | It's kind to say いいえ、どうぞ, "no, you have it". But somebody has to say ありがとう in the end.
 ^ 「 いいえ 、 どうぞ 。 」 「 いいえ 、 どうぞ 。 」 … だれ が 食[た]べますか=食べる 。
 [park wide] The apple lies on the grass between Mimi and Ponkotsu. They both point at it. Haru can't take any more.
-+ x0apple 178 192 110
-mimi 250 angry point,down
-ponkotsu 100 happy lcd=どうぞ
++ x0apple 142 192 110
+mimi 216 angry point,down
+ponkotsu 64 happy lcd=どうぞ
 ミミ> どうぞ ！ | Here you are!
 ポンコツ3号> どうぞ ！ | Here you are!
 ミミ> どうぞ ！ ！ | HERE YOU ARE!! | shout
-haru 316 tired from=right by=walk in=.9
+haru 296 tired from=right by=walk in=.9
 ハル> … いただきます 。 | ...I'll have it, then.
 * sound munch
 mimi shock

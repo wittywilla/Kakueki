@@ -149,34 +149,34 @@ add('x0chamrainbow', chamBody(COLORS.pink, K, 2.4) + [['#E5483F', -25, 20], ['#F
 const blackout = hole => `<path fill-rule="evenodd" d="M-320-420H320V160H-320z${hole}" fill="#15131C"/>`;
 add('x0dark', blackout(''), [320, 420]);
 add('x0darkglow', `<circle cx="0" cy="-60" r="100" fill="#FFD04A" opacity=".28"/>` + blackout('M-100-60a100 100 0 1 0 200 0a100 100 0 1 0-200 0z'), [320, 420]);
-add('x0flashlight', b(-22, -12, 26, 12, '#4A4F5C', 3, 2.2) + p('M4-14l12-5v26l-12-5z', '#8FB3D9', 2.2) + L('M16-18v24', 3, '#FFE38A') + L('M-12-12v-3h7v3', 2), [24, 21], [-12, -6, 0, 0]);
+add('x0flashlight', b(-22, -12, 26, 12, '#4A4F5C', 3, 2.2) + p('M4-14l12-5v26l-12-5z', '#8FB3D9', 2.2) + L('M16-18v24', 3, '#FFE38A') + L('M-12-12v-3h7v3', 2), [24, 21], [-12, -6, 90, 0]);
 add('x0teacup', p('M-12-18h24q0 14-6 18h-12q-6-4-6-18z', '#6F9E8A', 2.2) + o(0, -18, 12, 3.2, '#B9D27A', 2) + L('M-4-26q-3-4 0-7M4-26q-3-4 0-7', 1.5, '#9AA3AD'), [14, 36], [0, 0, 90, 0]);
 
 // ---------- Delicious! ----------
 // A small noodle stall on wheels. The top of its counter is at y=-62, and whoever cooks stands behind it.
-add('x0stallback', p('M-84 0v-158M84 0v-158', 'none', 6) + p('M-84 0v-158M84 0v-158', 'none', 2.6, '#C49A5A') + p('M-98-152l14-22h168l14 22z', '#8A4B3A', 2.6) + L('M-60-174l-8 22M-20-174l-3 22M20-174l3 22M60-174l8 22', 1.4), [99, 176]);
+add('x0stallback', p('M-84 0v-176M84 0v-176', 'none', 6) + p('M-84 0v-176M84 0v-176', 'none', 2.6, '#C49A5A') + p('M-98-170l14-19h168l14 19z', '#8A4B3A', 2.6) + L('M-60-189l-8 19M-20-189l-3 19M20-189l3 19M60-189l8 19', 1.4), [99, 191]);
 add('x0stall', b(-88, -62, 176, 46, '#C49A5A', 2, 2.6) + b(-94, -68, 188, 9, '#E4C08A', 3, 2.4) + L('M-44-58v40M0-58v40M44-58v40', 1.4) + [-56, 56].map(x => o(x, -13, 13, 13, '#6B5A48', 2.4) + L(`M${x - 11}-13h22M${x}-24v22`, 1.6) + o(x, -13, 3, 3, W, 1.6)).join(''), [95, 69]);
 // The short curtain hangs in front of the cook's forehead, as it does on a real one. It has no writing.
-add('x0noren', [-62, -31, 0, 31, 62].map(x => p(`M${x - 15}-152h30v22q-8 3-15 0t-15 0z`, '#D9483B', 2)).join('') + L('M-82-152h164', 3), [84, 154]);
+add('x0noren', [-62, -31, 0, 31, 62].map(x => p(`M${x - 15}-170h30v15q-8 3-15 0t-15 0z`, '#D9483B', 2)).join('') + L('M-82-170h164', 3), [84, 172]);
 const wisp = L('M-9-30q-5-6 0-11t0-11M2-31q-5-6 0-11t0-11M13-30q-5-6 0-11t0-11', 1.7, '#9AA3AD');
 const bowl = (soup, more = '') => p('M-24-20h48q-1 14-14 18h-20q-13-4-14-18z', '#D9483B', 2.4) + b(-9, -3, 18, 4, '#D9483B', 1, 2) + L('M-18-12q3-4 6 0t6 0t6 0t6 0t6 0t6 0', 1.4, W) + o(0, -20, 24, 6, soup, 2.2) + more;
 const noodles = L('M-15-20q5-4 9 0t9 0M-9-18q5-4 9 0t9 0', 2, '#F3D68A') + o(12, -22, 5, 3, '#FFF6E2', 1.4) + o(12, -22, 2, 1.3, '#F39CA6', 0) + p('M-20-22l3-8l8 1l-2 8z', '#3E5B45', 1.4);
-add('x0noodles', bowl('#C98A4B', noodles + wisp), [25, 54], [0, -8, 0, 0]);
-add('x0emptybowl', bowl('#FFF6E2'), [25, 27], [0, -8, 0, 0]);
-add('x0hotnoodles', bowl('#E5322B', noodles + wisp + [[-4, -24, 20], [6, -25, -30]].map(([x, y, r]) => at(x, y, 1, p('M-6 0q6-5 12 1q-6 3-12-1z', '#FF5B3F', 1.3) + L('M6 1l3-2', 1.6, '#4F8F47'), r)).join('')), [25, 54], [0, -8, 0, 0]);
-add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 64], [0, -8, 0, 0]);
+add('x0noodles', bowl('#C98A4B', noodles + wisp), [25, 54], [0, -8, 90, 0]);
+add('x0emptybowl', bowl('#FFF6E2'), [25, 27], [0, -8, 90, 0]);
+add('x0hotnoodles', bowl('#E5322B', noodles + wisp + [[-4, -24, 20], [6, -25, -30]].map(([x, y, r]) => at(x, y, 1, p('M-6 0q6-5 12 1q-6 3-12-1z', '#FF5B3F', 1.3) + L('M6 1l3-2', 1.6, '#4F8F47'), r)).join('')), [25, 54], [0, -8, 90, 0]);
+add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 64], [0, -8, 90, 0]);
 // Shaved ice, in a glass dish.
-add('x0ice', p('M-16-20h32q-2 12-11 15v3h6v2h-22v-2h6v-3q-9-3-11-15z', '#DDF0F8', 2.2) + p('M-17-20q1-10 7-12q1-10 10-11q9 1 10 11q6 2 7 12z', W, 2.2) + p('M-12-29q3-13 12-14q9 1 12 14q-4 5-8 1q-4 5-8 0q-4 4-8-1z', '#E5483F', 1.6) + L('M12-34l12-12', 2.6) + o(25, -47, 3, 4, '#DCE6EE', 1.6), [29, 52], [-14, -2, 20, 0]);
-add('x0oilcan', p('M-15-20h22v20h-22z', '#5FAE6B', 2.2) + p('M-15-20q11-12 22 0z', '#5FAE6B', 2.2) + L('M-4-26l22-10', 3.4) + L('M-15-16q-9 2-8 8q2 5 8 4', 2.6) + p('M-4-15q6 7 0 10q-6-3 0-10z', '#FFD04A', 1.4), [24, 37], [-18, 2, 30, 0]);
+add('x0ice', p('M-16-20h32q-2 12-11 15v3h6v2h-22v-2h6v-3q-9-3-11-15z', '#DDF0F8', 2.2) + p('M-17-20q1-10 7-12q1-10 10-11q9 1 10 11q6 2 7 12z', W, 2.2) + p('M-12-29q3-13 12-14q9 1 12 14q-4 5-8 1q-4 5-8 0q-4 4-8-1z', '#E5483F', 1.6) + L('M12-34l12-12', 2.6) + o(25, -47, 3, 4, '#DCE6EE', 1.6), [29, 52], [-14, -2, 90, 0]);
+add('x0oilcan', p('M-15-20h22v20h-22z', '#5FAE6B', 2.2) + p('M-15-20q11-12 22 0z', '#5FAE6B', 2.2) + L('M-4-26l22-10', 3.4) + L('M-15-16q-9 2-8 8q2 5 8 4', 2.6) + p('M-4-15q6 7 0 10q-6-3 0-10z', '#FFD04A', 1.4), [24, 37], [-18, 2, 90, 0]);
 
 // ---------- Big Bench, Small Bench ----------
 // An elephant and a mouse. The elephant is far taller than the bench, and sits with its back to nobody: seen from the side, facing right.
 const HIDE = '#A9B4C4', EARS = '#C7B3C0';
-const elephant = ({ eye = 'open', trunk = 'down', ears = 0, y = 0, blush = 0 }) => `<g transform="translate(0 ${y})">` + p('M-62-38q-16-4-14-22', 'none', 7) + p('M-62-38q-16-4-14-22', 'none', 2.6, HIDE)
+const elephant = ({ eye = 'open', trunk = 'down', ears = 0, y = 0, blush = 0, shade }) => `<g transform="translate(0 ${y})">` + p('M-62-38q-16-4-14-22', 'none', 7) + p('M-62-38q-16-4-14-22', 'none', 2.6, HIDE)
   + p('M-64 0v-40q-4-52 46-56q34-2 42 30v66h-26v-20h-34v20z', HIDE, 2.8) + L('M-60-3h20M4-3h18', 1.6)
   + p({ down: 'M44-100q20 6 20 34q0 26-2 50q-1 9-9 9t-8-9q3-26 0-44q-4-8-14-10', up: 'M42-104q20 4 30-14q6-14-2-26q-5-7 2-11t13 4q12 20 2 42q-14 26-44 30', out: 'M44-100q16 10 42 8q14-2 18 6t-6 14q-36 10-62-4' }[trunk], HIDE, 2.8)
   + p('M-6-88q-2-38 30-40q32-2 34 32q0 30-30 32q-32 0-34-24z', HIDE, 2.8)
-  + p(ears ? 'M4-122q-34-20-46 4q-8 30 12 46q20 10 34-10z' : 'M4-118q-26-12-36 8q-6 26 6 44q14 14 28-6q6-22 2-46z', EARS, 2.6)
+  + p(shade ? 'M6-124q-40-34-92-10q-30 16-36 46q30-14 62-8q36 6 62-2q16-10 4-26z' : ears ? 'M4-122q-34-20-46 4q-8 30 12 46q20 10 34-10z' : 'M4-118q-26-12-36 8q-6 26 6 44q14 14 28-6q6-22 2-46z', EARS, 2.6)
   + (eye === 'open' ? o(34, -102, 3.2, 4.2, K, 0) + o(35.2, -103.6, 1.1, 1.1, W, 0) : eye === 'shut' ? L('M28-101q5 4 11 0', 2.2) : eye === 'glad' ? L('M28-100q5-7 11 0', 2.4) : o(34, -101, 3, 4, K, 0) + L('M27-110l11-3', 2) + p('M38-94q6 9 0 12q-6-3 0-12z', '#9BD4EE', 1.3))
   + (blush ? o(40, -91, 5, 2.6, '#F39CA6', 0) : '') + p('M44-82q8 4 13-3', 'none', 2) + p('M40-80q3 9 12 8q-3-5-4-10z', W, 1.8) + '</g>';
 const mouse = ({ eye = 'open', arms = 'down', more = '' }) => L('M-9-4q-14 2-14-7t8-6', 2.4) + p('M-10 0q-3-18 9-20q13 1 11 20z', '#C9A27C', 2) + o(-9, -35, 7, 7.5, '#C9A27C', 2) + o(-9, -35, 4, 4.4, '#F3C5B8', 0) + o(10, -36, 7, 7.5, '#C9A27C', 2) + o(10, -36, 4, 4.4, '#F3C5B8', 0) + p('M-10-24q0-11 11-11q12 1 12 10q-1 8-12 8t-11-7z', '#C9A27C', 2)
@@ -185,7 +185,7 @@ const mouse = ({ eye = 'open', arms = 'down', more = '' }) => L('M-9-4q-14 2-14-
 // Sitting on something: the same head and ears, with the legs out in front. What it sits on is at y=0.
 const sitting = a => elephant(a).replace(/<path d="M-64 0v-40[^>]*>(<path d="M-60-3h20[^>]*>)?/, p('M-66-14q-6-78 44-84q38-2 42 42v42q-10 16-44 16t-42-16z', HIDE, 2.8) + p('M-14-22q30-10 50 0q12 4 10 16t-14 10h-38q-20-2-18-14t10-12z', HIDE, 2.8) + o(44, -6, 8, 11, '#C2CBD7', 2.2));
 for (const [n, a] of Object.entries({ x0elephantsit: {}, x0elephantsitglad: { eye: 'glad' }, x0elephantsitsleep: { eye: 'shut', ears: 1 } })) add(n, sitting(a), [108, 162]);
-for (const [n, a] of Object.entries({ x0elephant: {}, x0elephantglad: { eye: 'glad', trunk: 'up', blush: 1 }, x0elephantsad: { eye: 'sad' }, x0elephantout: { trunk: 'out' }, x0elephantsleep: { eye: 'shut', ears: 1 }, x0elephantears: { ears: 1, trunk: 'out' } })) add(n, elephant(a), [108, 162]);
+for (const [n, a] of Object.entries({ x0elephant: {}, x0elephantglad: { eye: 'glad', trunk: 'up', blush: 1 }, x0elephantsad: { eye: 'sad' }, x0elephantout: { trunk: 'out' }, x0elephantsleep: { eye: 'shut', ears: 1 }, x0elephantears: { ears: 1, trunk: 'out' }, x0elephantshade: { shade: 1, trunk: 'out' } })) add(n, elephant(a), [108, 162]);
 for (const [n, a] of Object.entries({ x0mouse: {}, x0mouseglad: { eye: 'glad', arms: 'up' }, x0mousecross: { eye: 'cross' }, x0mousesleep: { eye: 'shut' }, x0mouseout: { arms: 'out' } })) add(n, mouse(a), [24, 44]);
 // The bench: as it is, bent by somebody heavy, and broken. Its seat is at y=-34.
 const legs = L('M-70-30v30M70-30v30M-70-12h12M58-12h12', 5) ;
@@ -215,9 +215,9 @@ add('x0sea', `<rect x="-260" y="-24" width="520" height="26" fill="#4C9FCB"/>` +
 const catTail = p('M18-34q2-20 14-24q12-2 10 10q-2 8-10 6', 'none', 10) + p('M18-34q2-20 14-24q12-2 10 10q-2 8-10 6', 'none', 5.4, W) + p('M22-50q4-7 10-8', 'none', 5.4, '#F0A04B') + p('M42-50q0 6-10 4', 'none', 5.4, '#3B3346');
 const handle = p('M-14-34q2-20 14-20t14 20', 'none', 3.4);
 const sack = p('M-28-34h56l4 34h-64z', '#8A6A4C', 2.6) + L('M-30-20h60', 1.8) + b(-5, -24, 10, 8, '#FFD968', 2, 1.8);
-add('x0bag', handle + sack, [34, 56]);
-add('x0bagtail', catTail + handle + sack, [46, 62], [0, 54, 0, 0]);
-add('x0bagpeek', handle + p('M-21-30v-19l7 6h13l7-6v19z', W, 2.2) + p('M-21-49l7 6l-6 6z', '#F0A04B', 1.2) + p('M6-49l-7 6l6 6z', '#3B3346', 1.2) + o(-13, -39, 1.8, 2.6, K, 0) + o(-2, -39, 1.8, 2.6, K, 0) + o(-7.5, -36, 1.4, 1, '#E8604C', 0) + sack, [34, 56], [0, 54, 0, 0]);
+add('x0bag', handle + sack, [34, 56], [0, -51, 90, 0]);
+add('x0bagtail', catTail + handle + sack, [46, 62], [0, -51, 90, 0]);
+add('x0bagpeek', handle + p('M-21-30v-19l7 6h13l7-6v19z', W, 2.2) + p('M-21-49l7 6l-6 6z', '#F0A04B', 1.2) + p('M6-49l-7 6l6 6z', '#3B3346', 1.2) + o(-13, -39, 1.8, 2.6, K, 0) + o(-2, -39, 1.8, 2.6, K, 0) + o(-7.5, -36, 1.4, 1, '#E8604C', 0) + sack, [34, 56], [0, -51, 90, 0]);
 add('x0birdhouse', L('M0 0v-70', 7) + L('M0 0v-70', 3, '#C49A5A') + b(-20, -104, 40, 36, '#F3C774', 2, 2.4) + p('M-27-102L0-126l27 24z', '#E5483F', 2.4) + o(0, -90, 7.5, 7.5, '#3B3346', 2) + L('M0-76v5', 3), [28, 127]);
 
 // ---------- I, I, I Like It ----------
@@ -235,7 +235,7 @@ add('x0seed', p('M-3-2q3-7 6 0q-1 5-3 5t-3-5z', '#2A2433', 1.2), [5, 9]);
 add('x0petalhat', p('M-7-1q7-9 14 0q-7 5-14 0z', '#F8CFDA', 1.6), [9, 8]);
 add('x0firework', [...Array(16)].map((_, i) => { const a = i * Math.PI / 8, c = ['#FFD04A', '#F6A5B8', '#8FD0EE'][i % 3], r = i % 2 ? 40 : 54; return L(`M${(Math.cos(a) * 14).toFixed(1)} ${(Math.sin(a) * 14).toFixed(1)}L${(Math.cos(a) * r).toFixed(1)} ${(Math.sin(a) * r).toFixed(1)}`, 3.4, c) + o(Math.cos(a) * (r + 7), Math.sin(a) * (r + 7), 2.6, 2.6, c, 0); }).join(''), [66, 66]);
 const potato = p('M-24-2q-2-14 14-15q26-3 34 8q-4 12-26 12q-18 0-22-5z', '#8E3F63', 2.3) + p('M10-16q12 0 14 7q-4 9-15 9q5-8 1-16z', '#FFD76B', 2);
-add('x0potato', potato + L('M2-24q-4-5 0-10M12-24q-4-5 0-10', 1.6, '#9AA3AD'), [27, 36], [0, -4, 0, 0]);
+add('x0potato', potato + L('M2-24q-4-5 0-10M12-24q-4-5 0-10', 1.6, '#9AA3AD'), [27, 36], [0, -4, 90, 0]);
 add('x0potatobit', p('M-12 0q-2-10 8-11q14-2 16 5q-2 7-12 7z', '#FFD76B', 2) + p('M-12 0q-2-10 8-11', 'none', 3, '#8E3F63'), [15, 13]);
 add('x0feather', p('M-16-2q10-12 32-10q-8 14-28 12z', '#B9784A', 1.8) + L('M-20 2L8-8', 1.5), [22, 14]);
 const WOOL = '#E5483F';
@@ -253,3 +253,14 @@ add('x0vendoff', machine(0, L('M-11-35q3 2.5 6 0M5-35q3 2.5 6 0', 1.8, '#C9CED8'
 for (const [n, d] of [['x0dima', .22], ['x0dimb', .42], ['x0dimc', .6]]) add(n, `<rect x="-320" y="-420" width="640" height="580" fill="#15131C" opacity="${d}"/>`, [320, 420]);
 add('x0blanket', p('M-40 0q-4-24 10-28q30-8 60 0q14 6 10 28q-14 5-26 0t-28 1t-26-1z', '#F3A9A0', 2.4) + L('M-28-22q-4 10-3 20M-4-27q-2 14 0 26M22-26q4 12 3 24', 1.6, '#C97B74'), [43, 34]);
 add('x0star', p('M0-9l2.6 6l6.4.6l-4.8 4.2l1.4 6.2l-5.6-3.2l-5.6 3.2l1.4-6.2l-4.8-4.2l6.4-.6z', '#FFE38A', 1.4), [10, 10]);
+
+// A wall clock for the times the stories need: the hour hand is the short one.
+for (const [n, h, m] of [['midnight', 0, 30], ['morning', 9, 0], ['noon', 12, 20]]) { const at = (deg, r) => `${(r * Math.sin(deg * Math.PI / 180)).toFixed(1)} ${(-r * Math.cos(deg * Math.PI / 180)).toFixed(1)}`; add('x0clock' + n, o(0, 0, 40, 40, W, 3) + L('M0-33v5M0 33v-5M33 0h-5M-33 0h5', 2.4) + L(`M0 0L${at(h * 30 + m / 2, 17)}`, 4.4) + L(`M0 0L${at(m * 6, 27)}`, 3) + o(0, 0, 3, 3, K, 0), [42, 42]); }
+// A face that has gone red. Put it over the middle of somebody's head.
+add('x0redface', '<ellipse cx="0" cy="0" rx="27" ry="17" fill="#E8362E" opacity=".42"/>', [28, 18]);
+// The park in fall and in winter, as a backdrop: the ground begins at y=-40.
+const parkIn = ({ sky, far, ground, path, tree, more = '' }) => `<rect x="-330" y="-320" width="660" height="290" fill="${sky}"/>` + p('M-330-40v-26' + many(44, () => 'q7.5-9 15 0') + 'V-40z', far, 1.6) + `<rect x="-330" y="-40" width="660" height="190" fill="${ground}"/>` + L('M-330-40H330', 2) + p('M-50 16Q10-22 24-40h18Q66-12 112 16z', path, 1.6) + [[-142, 1.25], [156, 1.1]].map(([x, k]) => `<g transform="translate(${x} -40) scale(${k})">${tree}</g>`).join('') + more;
+add('x0fallpark', parkIn({ sky: '#E9F1F4', far: '#D9A85C', ground: '#DCD3A6', path: '#EBDAB4', tree: crown('#D98A4E', '#F0B45E'), more: [[-90, -14], [-60, 0], [-112, 2], [84, -20], [120, -4], [140, -22], [-130, -20], [60, 4]].map(([x, y], i) => p(`M${x} ${y}q5-6 10 0q-5 5-10 0z`, i % 2 ? '#E27A3F' : '#F0B45E', 1.2)).join('') }), [330, 320]);
+add('x0winterpark', parkIn({ sky: '#DCE6EF', far: '#C5D2DC', ground: '#F7FAFC', path: '#E6EDF3', tree: p('M-9 0q5-24 3-60h13q-2 36 4 60z', BARK, 2.6) + L('M-2-58q-6-24-32-38M-14-82l-6-22M4-58q4-28 28-44M16-84q10 0 22-6M1-60q2-26-2-58', 4.5, '#7B5636') + L('M-6-76q-8-12-26-22M8-78q6-14 22-26M19-89q8 0 17-4', 3, W) }), [330, 320]);
+// The mouse with both arms up and its eyes wide open.
+add('x0mousealarm', mouse({ arms: 'up' }), [26, 46]);

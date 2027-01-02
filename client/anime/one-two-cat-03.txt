@@ -101,7 +101,7 @@ haru shock
 &= before
 [street wide weather=rain time=evening] A rainy evening. Mike has left an umbrella for somebody small and gray.
 + x0kitten 120 192 76
-+ umbrella 120 140 120
++ umbrella 136 140 120
 ミケ> どうぞ ！ | Here you are! | off
 * wait .6
 &= good | みつけた ！ ねこ ！ | Found You, Cat! | The one who's looking asks もう いい かい？ The ones who hide answer まあ だ だ よ or もう いい よ. And then: みつけた！
@@ -154,8 +154,8 @@ mike offL by=walk in=1.8
 * wait 1.4
 [nightroom wide time=night cut=iris] Night. Mike lies in a small bed, counting to get to sleep. Something is missing.
 * noise rain
-+ cushion 120 186 180 back
-mike 120 sleepy
++ cushion 120 188 150 back
+mike 120 sleepy pose=loaf
 ミケ> いち … に … | One... two...
 * wait .8
 mike plain

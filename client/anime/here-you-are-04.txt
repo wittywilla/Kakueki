@@ -42,7 +42,7 @@ mimi offL by=run in=.8
 + x0sprout 170 192 90
 + x0flood 170 197 65
 penda 84 happy down,hold hold=x0can,r
-ponkotsu 290 happy down,hold hold=x0can,r
+ponkotsu 282 happy hold,down hold=x0can,l
 ペン田> みず 、 どうぞ 。 | Have some water. | whisper
 * sound splash
 ponkotsu proud
@@ -55,8 +55,8 @@ penda shock
 * noise birds
 haru 40 happy down,hold hold=x0can,r
 mimi 120 happy down,hold hold=x0can,r
-penda 206 happy down,hold hold=x0can,r
-ponkotsu 294 happy down,hold hold=x0can,r
+penda 200 happy down,hold hold=x0can,r
+ponkotsu 284 happy down,hold hold=x0can,r
 * wait .5
 haru shock
 mimi sweat
@@ -81,6 +81,7 @@ mimi laugh
 % はる 、 はる 、 はる | Spring, Spring, Spring
 [park wide weather=snow cut=fade] Winter. Snow is falling. The little plant stands under a small yellow umbrella.
 * noise wind
++ x0winterpark 170 192 100 back
 + x0sprouthat 150 192 110
 maimai 60 happy
 マイマイ> … どうぞ 。 | ...Here you are.
@@ -94,10 +95,10 @@ mimi 286 happy
 * wait .6
 [park wide cut=fade] Many springs later. The tree is tall and wide. One red apple is hanging on it. Everybody is looking up.
 + x0appletreeone 170 192 110 back
-haru 44 love
-mimi 110 love
-penda 236 love
-ponkotsu 304 love lcd=りんご
+haru 40 love
+mimi 100 love
+penda 218 love
+ponkotsu 292 love lcd=りんご
 * sound sparkle
 * mark tree
 * wait .8
@@ -131,26 +132,26 @@ maimai 120 happy
 * wait .5
 &= good | … ありがとう ！ | ...Thank You! | どうぞ, ありがとう, and then どういたしまして: "here you are", "thank you", "you're welcome". Now you have all three.
 ^ マイマイ は 、 やっと りんご を 食[た]べました=食べる 。
-[park wide] Maimai takes a bite of the apple at last. Haru, Mimi and Ponkotsu cheer under the tree.
+[park wide] Maimai has the apple at last. Haru, Mimi and Ponkotsu cheer under the tree.
 + x0appletree 210 192 110 back
 maimai 84 love
 + x0apple 134 192 90
-haru 190 laugh up,up
-mimi 250 laugh
-ponkotsu 312 laugh up,up
+haru 176 laugh up,up
+mimi 232 laugh
+ponkotsu 292 laugh up,up
 * sound munch
 * wait .6
 マイマイ> … りんご … ！ | ...An apple...!
 * sound applause
 &= oops | いいえ 、 どうぞ … | No, You Have It... | "No, you have it" is polite, but it went on until winter. In the end, somebody has to say ありがとう.
 ^ 「 いいえ 、 どうぞ 。 」 … また 、 冬[ふゆ] に なりました 。
-[park wide weather=snow] It's snowing. Maimai, Mimi and Haru are still standing around the apple, bowing and pointing.
+[park wide weather=snow] It's snowing. Maimai, Mimi and Haru are still standing around the apple. Mimi points at Maimai.
 * noise wind
-+ x0appletree 210 192 110 back
++ x0winterpark 170 192 100 back
 + x0apple 150 192 90
 maimai 70 sweat
 mimi 226 sweat point,down
-haru 300 sweat point,down
+haru 300 sweat
 マイマイ> … いいえ 、 どうぞ … | ...No, you have it...
 ミミ> いいえ 、 どうぞ … | No, you have it...
 * wait .5
@@ -162,10 +163,10 @@ mimi love
 [park wide time=evening cut=iris] Evening under the tree. Everybody is looking at Maimai now, because of who started all this.
 * noise crickets
 + x0appletree 200 192 110 back
-maimai 76 plain
-haru 176 happy
-mimi 242 happy
-penda 308 happy
+maimai 64 plain
+haru 142 happy
+mimi 200 happy
+penda 280 happy
 ミミ> マイマイ さん 、 ありがとう ！ | Thank you, Maimai!
 ハル> ありがとう ！ | Thank you!
 * wait .6

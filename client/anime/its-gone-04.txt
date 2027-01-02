@@ -39,7 +39,7 @@
 % めがね 、 あった ！ | Glasses, Found!
 [platform wide] Yamada stands on the empty platform, and checks everything, one thing at a time.
 * noise birds
-boss 170 proud down,hold hold=x0bagtail,r
+boss 170 proud down,hold hold=x0bagtail,r feet=slippers
 ヤマダ> めがね … あった 。 | Glasses... found.
 * wait .3
 ヤマダ> でんわ … あった 。 | Phone... found.
@@ -53,7 +53,7 @@ boss puzzled
 % ねこ ！ | A Cat!
 [platform wide] Yamada sits down on a bench, and sets down the bag. Two ears come out of it. Then two eyes.
 + bench 120 160 100 back
-boss 110 tired pose=sit
+boss 110 tired pose=sit feet=slippers
 + x0bagtail 226 192 110 id=b1
 * wait .7
 * hide b1
@@ -67,7 +67,7 @@ boss shock
 * wait .5
 [platform wide] Mike has climbed out of the bag, and stretches, well rested. Yamada still looks up and down the line.
 + bench 120 160 100 back
-boss 110 puzzled pose=sit
+boss 110 puzzled pose=sit feet=slippers
 + x0bag 200 192 110
 mike 270 yawn
 * wait .5
@@ -77,8 +77,8 @@ mike 270 yawn
 - wrong | いない 。 | They're not here. | … しごと … しごと … | ...Work... work...
 % にちようび … | Sunday...
 [platform wide] Yamada takes out the phone, and looks at it. Then at the clock. Then at the sky.
-+ clock 270 60 70
-boss 150 plain down,front hold=phone,r
++ x0clockmorning 270 60 70
+boss 150 plain down,front hold=phone,r feet=slippers
 * wait .7
 ヤマダ> … きょう … | ...Today...
 * sound clock-tick
@@ -89,9 +89,9 @@ boss shock
 ヤマダ> にちようび ！ ！ ？ ？ | SUNDAY?! | shout
 * mark sunday
 * wait .6
-[platform wide] Yamada lies flat on the bench, and doesn't move. Mike pats a knee.
+[platform wide] Yamada sinks down on the bench, and doesn't move. Mike sits down close by.
 + bench 150 160 130 back
-boss 150 dizzy pose=sit belly,down
+boss 150 dizzy pose=sit belly,down feet=slippers
 mike 250 happy pat,down
 * wait .7
 ?> ミケ | しごと 、 ない 。 … なに ？ | No work. ...What will you do? | ヤマダ
@@ -108,19 +108,19 @@ maimai 170 love
 ^ もの は 「 あった ！ 」 、 ひと や ねこ は 「 いた ！ 」 です 。
 [park wide] The park. Haru, Maimai and Mike sit on the grass, and Yamada arrives with bread for everybody.
 * noise birds
-haru 90 happy pose=sit
+haru 90 happy pose=floor
 maimai 176 happy
 mike 30 happy
-boss 290 laugh wave,hold hold=bread,r from=right by=walk in=1.4
+boss 290 laugh wave,hold hold=bread,r from=right by=walk in=1.4 feet=slippers
 ヤマダ> みんな 、 いた ！ | There you all are!
 ハル> ヤマダ さん ！ | Yamada!
 &= oops | … しごと … | ...Work... | いない is "not here", for people and animals. Nobody was at the office, either. Yamada had gone to look.
 ^ 会社[かいしゃ] に も 、 だれ も いません=いる でした 。
-[office wide] An office with the lights off. Yamada sits there alone, at a desk. Mike sleeps on the keyboard.
+[office wide] An office with the lights off. Yamada stands there alone, at a desk. Mike sleeps on it.
 * noise none
 + desk 190 190 130
-boss 120 tired
-mike 260 sleepy pose=loaf
+boss 120 tired feet=slippers
+mike 250 sleepy pose=loaf g=174
 * sound clock-tick
 ヤマダ> … いない … | ...Nobody here...
 * wait .6
@@ -129,7 +129,7 @@ mike 260 sleepy pose=loaf
 % … あれ ？ | ...Huh?
 [platform wide time=evening cut=iris] Evening. Yamada comes home from a lovely day, and stops on the platform.
 * noise evening
-boss 130 happy down,hold hold=x0bag,r
+boss 130 happy down,hold hold=x0bag,r feet=slippers
 mike 236 happy
 ヤマダ> いい にちようび ！ | A good Sunday!
 * wait .6
@@ -138,7 +138,7 @@ boss plain
 * mark bag
 * wait .5
 [platform wide time=evening] Yamada opens the bag and looks in. It's empty. Mike is wearing Yamada's shoes.
-boss 110 shock
+boss 110 shock feet=slippers
 + x0bag 170 192 110
 mike 260 proud
 + shoes 262 190 80

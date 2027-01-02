@@ -30,25 +30,25 @@
 * sound phone-ring
 + lowtable 250 194 110
 + alarmring 250 150 60
-boss 100 shock specs=up
+boss 100 shock specs=up feet=slippers
 ヤマダ> あっ ！ ！ | OH NO!! | shout
 * wait .4
 boss puzzled specs=up
 ヤマダ> あれ ？ … めがね … ない ！ | Huh? ...My glasses... they're gone!
 * mark gone
 * wait .5
-[room wide time=dawn] Yamada lies down on the floor, and looks under the table. The glasses stay on top of the head.
+[room wide time=dawn] Yamada kneels down on the floor, and looks under the table. The glasses stay on top of the head.
 + lowtable 230 194 120
-boss 110 puzzled pose=kneel specs=up
+boss 110 puzzled pose=kneel specs=up feet=slippers
 ヤマダ> した ？ … ない 。 | Under here? ...No.
 * wait .4
-boss 110 puzzled pose=stand up,down specs=up
+boss 110 puzzled pose=stand up,down specs=up feet=slippers
 ヤマダ> うえ ？ … ない 。 | Up here? ...No.
 * mark look
 * wait .4
 % ここ ！ ここ ！ | Here! Here!
 [room wide time=dawn] Mike comes in, and sees it at once. Mike looks up at Yamada's head.
-boss 110 sweat specs=up
+boss 110 sweat specs=up feet=slippers
 mike 260 happy from=right by=walk in=1.2
 ミケ> おはよう 。 | Good morning.
 mike puzzled
@@ -59,11 +59,12 @@ mike puzzled
 - wrong | ない 。 | They're gone. | ない … ！ ？ | They're GONE...?!
 boss shock specs=up
 * wait .5
-[room wide time=dawn] Yamada touches the top of the head. The glasses slide down, right onto the nose.
-boss 170 plain head,down specs=up
+[room wide time=dawn] Yamada touches the top of the head. There's something there.
+boss 170 plain head,down specs=up feet=slippers
 * wait .8
+[room wide time=dawn] The glasses slide down, right onto the nose.
 * sound slide-down
-boss 170 shock down,down
+boss 170 shock down,down feet=slippers
 * sound sparkle
 ヤマダ> … あった ！ | ...Found them!
 boss laugh
@@ -71,7 +72,7 @@ boss laugh
 * wait .5
 % いってきます ！ | I'm Off!
 [room wide time=dawn] Yamada picks up a bag, and runs. The bag is strangely heavy. A cat's tail sticks out of it.
-boss 120 happy down,hold hold=x0bagtail,r
+boss 120 happy down,hold hold=x0bagtail,r feet=slippers
 ヤマダ> いってきます ！ | I'm off!
 * wait .3
 boss plain
@@ -84,9 +85,9 @@ boss plain
 &= good | あった ！ | Found Them! | どこ？ asks "where?" ない means "it isn't there", and あった means "found it!" You'll need all three, most mornings.
 ^ 「 どこ ？ 」 「 ない ！ 」 「 あった ！ 」
 [street wide time=dawn] Yamada runs along the street, with the glasses on straight. The tail waves behind, out of the bag.
-boss 60 happy down,hold hold=x0bagtail,r
+boss 60 happy down,hold hold=x0bagtail,r feet=slippers
 * sound running
-boss 250 happy by=run in=1.6
+boss 250 happy by=run in=1.6 feet=slippers
 ヤマダ> めがね 、 あった ！ | I found my glasses!
 * sound cat-meow
 &= oops | ない ！ ？ | Gone?! | Mike said ない, "it isn't there", and Yamada looked everywhere again. Even in the teapot.
@@ -95,7 +96,7 @@ boss 250 happy by=run in=1.6
 + book 40 184 60
 + cushion 290 184 90
 + book 250 186 60
-boss 150 dizzy
+boss 150 dizzy feet=slippers
 ヤマダ> ない … ない … | Gone... gone...
 * wait .5
 boss shock
@@ -104,7 +105,7 @@ boss shock
 % … くつ … | ...Shoes...
 [street wide time=dawn cut=iris] Yamada stands at the corner and waits for the light. It's a fine morning, and there's nobody about.
 * noise birds
-boss 150 proud down,hold hold=x0bagtail,r
+boss 150 proud down,hold hold=x0bagtail,r feet=slippers
 * wait .7
 boss plain
 * wait .4
@@ -120,7 +121,7 @@ boss puzzled down,hold
 * wait .6
 &= next | でんわ 、 どこ ？ | Where's My Phone?
 [street wide] Yamada stands in the street with a phone at one ear, and searches every pocket for it.
-boss 170 puzzled ear,belly hold=phone,l
+boss 170 puzzled ear,belly hold=phone,l feet=slippers
 ヤマダ> でんわ … ない ！ | My phone... it's gone!
 ? めがね が ありません=ある 。 何[なん] と 言[い]います=言う か 。 | ない ！ | あった ！ | おいしい ！
 = gone | ない: it isn't there. | Your glasses aren't there. What do you say? | They're gone! | Found them! | Delicious!

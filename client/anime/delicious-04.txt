@@ -36,10 +36,12 @@
 % … はあ 。 | ...Phew.
 [street wide weather=rain time=night] Rain, and no customers. Inoue eats noodles alone. Ponkotsu squeaks up, and scans the bowl.
 * noise rain
++ x0stallback 196 192 100 back
 + x0stall 196 192 100
++ x0noren 196 192 100
 + x0noodles 236 130 80
 boss 300 plain wear=apron
-ponkotsu 50 plain lcd=90 from=left by=slide in=1.6
+ponkotsu 58 plain lcd=90 from=left by=slide in=1.6
 * sound squeak
 * sound slurp
 * wait .5
@@ -55,13 +57,13 @@ ponkotsu puzzled lcd=？
 % いっしょ に ！ | Together!
 [street wide weather=rain time=night] Mimi, Mike and Kumada come running out of the rain, and squeeze in under the little roof.
 * noise rain
-+ x0stallback 170 192 100 back
-boss 170 happy under=1 wear=apron g=180
-+ x0stall 170 192 100
-+ x0noren 170 192 100
-mimi 36 happy from=left by=run in=1
-mike 282 happy from=right by=run in=1.2
-kumada 330 sweat from=right by=run in=1.5
++ x0stallback 142 192 90 back
+boss 142 happy under=1 wear=apron k=.66 g=170
++ x0stall 142 192 90
++ x0noren 142 192 90
+mimi 30 happy k=.85 from=left by=run in=1
+mike 246 happy k=.85 from=right by=run in=1.2
+kumada 302 sweat k=.85 from=right by=run in=1.5
 ミミ> ラーメン ！ | Ramen!
 * wait .3
 boss laugh
@@ -69,16 +71,17 @@ boss laugh
 * sound pour
 [street wide weather=rain time=night] Everybody eats, and so does Inoue now. Ponkotsu looks at one bowl, and then the next. They're all exactly the same.
 * noise rain
-+ x0stallback 180 192 100 back
-boss 180 love under=1 wear=apron g=180
-+ x0stall 180 192 100
-+ x0noren 180 192 100
-+ x0noodles 126 130 70
-+ x0noodles 178 130 70
-+ x0noodles 230 130 70
-mimi 292 love
-mike 336 love
-ponkotsu 50 puzzled lcd=90
++ x0stallback 148 192 90 back
+boss 148 love under=1 wear=apron k=.66 g=170
++ x0stall 148 192 90
++ x0noren 148 192 90
++ x0noodles 106 136 66
++ x0noodles 150 136 66
++ x0noodles 194 136 66
+mimi 246 love k=.8
+mike 276 love k=.7
+kumada 312 love k=.8
+ponkotsu 58 puzzled lcd=90
 * sound slurp
 ミミ> おいしい ！ | Delicious!
 ミケ> おいしい ！ | Delicious!
@@ -88,14 +91,14 @@ ponkotsu shock lcd=！
 * mark same
 * wait .5
 % いち … ご ！ | One... Five!
-[tone wide] Two pictures. In one of them, one person sits with one bowl. In the other, there are a lot of people.
+[tone wide] Two pictures. In one of them, one person has one bowl. In the other, there are a lot of people.
 boss 70 plain wear=apron
 + x0noodles 120 192 80
 * sound robot-beep
 ポンコツ3号> いち … | One... | off
-mimi 216 laugh
-mike 262 laugh
-kumada 312 laugh
+mimi 210 laugh
+mike 252 laugh
+kumada 296 laugh
 + x0noodles 176 192 80
 * sound robot-beep
 ポンコツ3号> … に 、 さん 、 よん 、 ご ！ | ...two, three, four, five! | off
@@ -104,12 +107,12 @@ kumada 312 laugh
 * wait .6
 [street wide time=night] Later. Inoue puts a bowl in front of Ponkotsu. It's empty, and it's theirs.
 + x0stallback 190 192 100 back
-boss 190 happy under=1 wear=apron g=180
+boss 190 happy under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0emptybowl 126 130 90
 mimi 306 happy
-ponkotsu 50 shock lcd=…
+ponkotsu 58 shock lcd=…
 イノウエ> ポンコツ さん も 、 いっしょ に 。 | Ponkotsu, you too. Together.
 * wait .5
 ?> イノウエ | どうぞ 。 | Here you are. | ポンコツ3号
@@ -118,7 +121,9 @@ ponkotsu 50 shock lcd=…
 - wrong | まずい 。 | It's awful. | えっ ！ ？ | WHAT?!
 &= before
 [street wide time=night] The night before. Mike pushed Ponkotsu's own ramen away.
++ x0stallback 190 192 100 back
 + x0stall 190 192 100
++ x0noren 190 192 100
 + x0strangebowl 166 130 90
 mike 48 plain
 ponkotsu 300 sad lcd=エラー
@@ -129,15 +134,14 @@ ponkotsu 300 sad lcd=エラー
 [street wide time=night] Ponkotsu lifts the empty bowl high, and the screen says "delicious". Everybody cheers.
 ponkotsu 170 love up,up hold=x0emptybowl,r lcd=おいしい
 mimi 60 laugh up,down
-mike 264 laugh up,up
-kumada 318 laugh
+mike 244 laugh up,up
+kumada 300 laugh
 * sound applause
 ポンコツ3号> おいしい ！ ！ | DELICIOUS!! | shout
 &= oops | … まずい 。 | ...It's Awful. | Ponkotsu had only just learned the word, and wanted to use it. Everybody laughed so hard that it was delicious anyway.
 ^ 「 まずい 」 は 、 きのう おぼえた 言葉[ことば] です 。
-[street wide time=night] Inoue looks into the empty bowl, badly shaken. Mike rolls about laughing.
-+ x0emptybowl 170 192 100
-boss 220 shock wear=apron
+[street wide time=night] Inoue looks into the empty bowl, badly shaken. Mike laughs until the tears come.
+boss 210 shock front,front hold=x0emptybowl,both wear=apron
 ponkotsu 110 puzzled lcd=まずい
 mike 300 laugh
 * wait .5
@@ -170,7 +174,7 @@ ponkotsu love lcd=おいしい
 * mark oil
 * wait .8
 &= next | おおきい ベンチ 、 ちいさい ベンチ | Big Bench, Small Bench
-[park wide] A bench in the park. It creaks, and bends deeply in the middle. Somebody very big has sat down on it.
+[park wide] A bench in the park. It creaks. Somebody very big would like to sit down on it.
 + bench 170 160 100
 * sound wood-tap
 box> … おおきい … | ...Big...

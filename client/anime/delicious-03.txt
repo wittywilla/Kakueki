@@ -35,16 +35,16 @@
 [street wide time=night] Inoue is out. Ponkotsu stands behind the stall with a wide smile, and drops one thing after another into a bowl.
 * noise crickets
 + x0stallback 170 192 100 back
-ponkotsu 170 proud under=1 g=176
+ponkotsu 170 proud under=1 k=.72 g=156
 + x0stall 170 192 100
 + x0noren 170 192 100
 + x0noodles 116 130 90 id=bowl
 ポンコツ3号> あつい ！ | Hot!
-+ icecream 230 110 60 id=ice
++ icecream 226 100 60 id=ice
 ポンコツ3号> つめたい ！ | Cold!
 * sound splash
 * hide ice
-+ cake 230 112 60 id=cake
++ cake 224 104 60 id=cake
 ポンコツ3号> あまい ！ | Sweet!
 * sound splash
 * hide cake
@@ -54,9 +54,9 @@ ponkotsu 170 proud under=1 g=176
 * mark cook
 * wait .5
 % いただきます … | Let's Eat...
-[street wide time=night] Mimi sits down at the stall. Ponkotsu puts the bowl in front of Mimi, and waits. And watches.
+[street wide time=night] Mimi comes to the stall. Ponkotsu puts the bowl in front of Mimi, and waits. And watches.
 + x0stallback 190 192 100 back
-ponkotsu 190 happy under=1 g=176
+ponkotsu 190 happy under=1 k=.72 g=156
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0strangebowl 130 130 90
@@ -90,7 +90,7 @@ ponkotsu 170 love up,up lcd=おいしい
 * wait .5
 [street wide time=night] Mike comes to the stall, has one lick, and very slowly pushes the bowl away.
 + x0stallback 190 192 100 back
-ponkotsu 190 love under=1 g=176 lcd=おいしい
+ponkotsu 190 love under=1 k=.72 g=156 lcd=おいしい
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0strangebowl 124 130 90 id=bowl
@@ -119,7 +119,7 @@ ponkotsu 90 sad lcd=ごめん
 * wait .8
 &= good | いいえ 、 まずい 。 | No, It's Awful. | まずい is a strong word. Cats can say it. People usually say "hmm..." and drink a lot of water.
 ^ 「 まずい 」 は 、 つよい 言葉[ことば] です 。 ともだち に だけ 、 言[い]いましょう=言う 。
-[street wide time=night] Ponkotsu's head hangs down. Mike pats it, twice, and doesn't go away.
+[street wide time=night] Ponkotsu's head hangs down. Mike sits down close by, and doesn't go away.
 ponkotsu 180 sad lcd=エラー
 mike 110 plain pat,down
 ポンコツ3号> … ごめんなさい 。 | ...I'm sorry.
@@ -130,7 +130,9 @@ ponkotsu puzzled lcd=？
 &= oops | どうぞ ！ | Have Some More! | If you say おいしい, you get more. It's how the word works, all over the world.
 ^ 「 おいしい 」 と 言[い]いました=言う 。 だから 、 もう 一杯[いっぱい] です 。
 [street wide time=night] There are three strange bowls in front of Mike now. Mike looks straight at us.
++ x0stallback 190 192 100 back
 + x0stall 190 192 100
++ x0noren 190 192 100
 + x0strangebowl 124 130 90
 + x0strangebowl 184 130 90
 + x0strangebowl 244 130 90
@@ -141,8 +143,7 @@ mike 48 tired
 % … なに ？ | ...What Is It?
 [street wide time=night cut=iris] Inoue is back. Ponkotsu stands there with an empty screen. Inoue looks into the bowl, and tries a spoonful.
 * noise crickets
-+ x0strangebowl 170 192 100
-boss 250 plain wear=apron
+boss 230 plain front,front hold=x0strangebowl,both wear=apron
 ponkotsu 80 sad lcd=…
 * wait .5
 boss eat
@@ -155,11 +156,13 @@ boss happy
 ポンコツ3号> … おいしい … なに ？ | ..."Delicious"... What is it?
 * mark ask
 * wait .6
-boss puzzled chin,down
+boss puzzled
 イノウエ> … あした 。 | ...Tomorrow.
 &= next | いっしょ に | Together
-[street wide weather=rain time=night] Rain. Inoue sits alone at the stall with one bowl, and doesn't smile.
+[street wide weather=rain time=night] Rain. Inoue stands alone at the stall with one bowl, and doesn't smile.
++ x0stallback 190 192 100 back
 + x0stall 190 192 100
++ x0noren 190 192 100
 + x0noodles 130 130 90
 boss 54 plain wear=apron
 * sound slurp

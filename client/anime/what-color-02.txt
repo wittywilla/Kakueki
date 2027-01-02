@@ -26,10 +26,10 @@
 @ word ゆき | snow
 @ word よる | night
 % しろ | White
-[museum wide time=evening] The next night. Sakai shines a flashlight on a white picture. A white chameleon is holding its breath.
+[museum wide] The next night. Sakai shines a flashlight on a white picture. A white chameleon is holding its breath.
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 back
-clerk 70 plain hold=x0flashlight,r
+clerk 70 plain hold=x0flashlight,r wear=uniform
 サカイ> … しろ 。 | ...White.
 * wait .4
 clerk puzzled
@@ -42,9 +42,9 @@ clerk plain
 * camera shake
 * wait .4
 % くろ ！ ！ | Black!!
-[museum wide time=night] The lights go out, and so does the flashlight. Everything is black. There's only one round eye.
+[museum wide] The lights go out, and so does the flashlight. Everything is black. There's only one round eye.
 * sound switch-off
-clerk 90 cry
+clerk 90 cry wear=uniform
 + x0dark 170 192 100
 + x0chameyes 230 140 100
 * wait .7
@@ -59,21 +59,21 @@ clerk 90 cry
 - near | こんばんは 。 | Good evening. | だ 、 だれ ！ ？ … なにいろ ？ | W-who's that?! ...What color?
 サカイ> だれ か … | Somebody... | off
 * wait .5
-[museum wide time=night] Something begins to shine in the dark. The chameleon has turned yellow, and it's glowing. Sakai is sitting on the floor.
-+ x0darkglow 156 192 100
-+ x0chamyellow 210 192 90
+[museum wide] Something begins to shine in the dark. The chameleon has turned yellow, and it's glowing. Sakai is sitting on the floor.
++ x0darkglow 170 192 132
++ x0chamyellow 220 192 90
 * sound sparkle
-clerk 100 cry pose=sit
+clerk 112 cry pose=floor wear=uniform
 * wait .6
 clerk plain
 サカイ> … きいろ … | ...Yellow...
 * mark lamp
 * wait .7
 % なまえ 、 なに ？ | What's Your Name?
-[museum wide time=night] The chameleon walks slowly up to Sakai, still shining. Sakai wipes away a tear.
-+ x0darkglow 150 192 120
+[museum wide] The chameleon walks slowly up to Sakai, still shining. Sakai wipes away a tear.
++ x0darkglow 170 192 132
 + x0chamyellow 260 192 90 id=cham
-clerk 80 sad pose=sit
+clerk 112 sad pose=floor wear=uniform
 * move cham 190 192 in=1.6
 * wait .5
 イロ> … だいじょうぶ ？ | ...Are you all right? | off
@@ -85,40 +85,40 @@ clerk happy
 - near | きいろ 。 | Yellow. | きいろ ？ … なまえ は ？ | Yellow? ...And your name?
 - wrong | だれ も いない よ 。 | Nobody's here. | … いる よ 。 | ...Yes, you are.
 &= before
-[museum wide time=evening] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
+[museum wide] The night before. The chameleon sneezes in front of a yellow picture, and turns bright red.
 + x0wallyellow 216 192 100 back
 + x0chamred 216 140 90
-clerk 80 shock
+clerk 80 shock wear=uniform
 イロ> はくしょん ！ | Achoo! | off
 サカイ> だれ ！ ？ | Who's there?!
 &= good | イロ ！ | Iro! | いろ means "color", and it's the chameleon's name, too. So きいろ sounds a little like "Yellow Iro"!
 ^ なまえ は イロ です 。 いま は 、 き ・ イロ です 。
-[museum wide time=night] Sakai and the yellow chameleon sit side by side on the floor, in a small circle of light.
-+ x0darkglow 158 192 120
+[museum wide] Sakai and the yellow chameleon sit side by side on the floor, in a small circle of light.
++ x0darkglow 170 192 132
 + x0chamyellow 216 192 90
-clerk 100 laugh pose=sit
+clerk 112 laugh pose=floor wear=uniform
 サカイ> イロ ！ … きいろ ！ | Iro! ...Ki-iro!
 イロ> はい ！ | Yes! | off
 * sound laugh
 &= oops | … いる よ 。 | ...Yes, You Are. | いない is "not here", and いる is "here". Whoever glows in the dark is いる.
 ^ 「 いない 」 の はんたい は 「 いる 」 です 。
-[museum wide time=night] The chameleon has closed its eye to hide. It's still glowing. Sakai can't help smiling.
-+ x0darkglow 150 192 120
+[museum wide] The chameleon has closed its eye to hide. It's still glowing. Sakai can't help smiling.
++ x0darkglow 170 192 132
 + x0hideyellow 210 192 90
-clerk 90 laugh pose=sit
+clerk 112 laugh pose=floor wear=uniform
 サカイ> … きいろ 。 | ...Yellow.
 * wait .6
 イロ> … はい 。 | ...Yes. | off
 &= always
 % … みどり ？ | ...Green?
-[museum wide time=evening cut=iris] The lights come back on. Sakai has gone to fetch something. The chameleon is white again, and very pleased.
+[museum wide cut=iris] The lights come back on. Sakai has gone to fetch something. The chameleon is white again, and very pleased.
 * sound switch-on
 + x0wallwhite 170 192 100 back
 + x0hidewhite 170 140 90 back
 + x0chameyes 170 140 90
 * wait 1
-[museum wide time=evening] Sakai has brought two cups. One is for the chameleon. It turns as green as the tea.
-clerk 90 happy hold=x0teacup,r
+[museum wide] Sakai has brought two cups. One is for the chameleon. It turns as green as the tea.
+clerk 90 happy down,hold hold=x0teacup,r wear=uniform
 + x0teacup 176 192 90
 + x0chamgreen 250 192 90
 サカイ> どうぞ 。 | Here you are.

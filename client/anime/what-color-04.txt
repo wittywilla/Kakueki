@@ -31,10 +31,10 @@
 @ word ぜんぶ | all of them
 @ word そら | the sky
 % はいいろ | Gray
-[museum wide] A gray morning. All the pictures have gone to another museum. Iro sits in front of an empty wall, gray all over.
+[museum wide] A gray morning. The big pictures have gone to another museum. Iro sits where they used to be, gray all over.
 * noise rain
 + x0chamgray 220 192 100
-clerk 80 plain from=left by=walk in=1.3
+clerk 80 plain from=left by=walk in=1.3 wear=uniform
 サカイ> イロ ？ | Iro?
 * wait .6
 clerk puzzled
@@ -44,7 +44,7 @@ clerk puzzled
 - near | … いない 。 | ...I'm not here. | いる よ 。 … なにいろ ？ | Yes, you are. ...What color?
 clerk sad
 * wait .5
-[museum wide] Iro looks up at the empty wall, and then at the floor.
+[museum wide] Iro looks up at the empty space, and then at the floor.
 * noise rain
 + x0chamgray 170 192 100
 * wait .6
@@ -54,7 +54,8 @@ clerk sad
 * wait .6
 % これ 、 なに ？ | What's This?
 [nightroom wide time=night cut=wipe] That night, at home. Sakai is reading a thick book about chameleons, and suddenly sits up straight.
-clerk 130 plain pose=sit front,front hold=book,both
++ chair 126 192 100 back
+clerk 130 plain pose=sit front,front hold=book,both wear=yukata
 * sound page-turn
 * wait .6
 サカイ> … あか … ピンク … | ...Red... pink...
@@ -80,7 +81,7 @@ clerk shock
 [museum wide cut=wipe] The next morning. Sakai is hanging an empty white picture on the wall. Iro is still gray, and watches.
 + x0wallwhite 216 192 100 back
 + x0chamgray 250 192 80
-clerk 70 happy up,down
+clerk 70 happy up,down wear=uniform
 サカイ> イロ 、 どうぞ ！ | Iro, here you are!
 * wait .5
 イロ> … これ 、 なに ？ | ...What's this? | off
@@ -90,15 +91,16 @@ clerk 70 happy up,down
 [museum wide] Iro climbs into the picture, and looks out of it. Sakai moves away, and folds both arms, pretending not to know.
 + x0wallwhite 216 192 100 back
 + x0chamwhite 216 140 90 back
-clerk 70 smug cross,cross
+clerk 70 smug cross,cross wear=uniform
 ?> サカイ | これ 、 なにいろ ？ | What color is this? | イロ | off
 - right | イロ の いろ ！ | Iro's color!
 - near | しろ 。 | White. | しろ ？ … はい 。 … なにいろ ？ | White? ...Well, yes. ...What color?
 - wrong | いない よ 。 | I'm not here. | イロ … なにいろ ？ | Iro... what color?
 &= before
-[museum wide time=evening] The evening before. Iro has gone pink, and Sakai's face has gone red.
+[museum wide] The evening before. Iro has gone pink, and Sakai's face has gone red.
 + x0champink 226 192 90
-clerk 90 love cheek,cheek
+clerk 90 love cheek,cheek wear=uniform
++ x0redface 90 65 100
 イロ> なにいろ ？ | What color are you? | off
 サカイ> あ 、 あか ！ | R-red!
 * wait .5
@@ -107,7 +109,7 @@ clerk 90 love cheek,cheek
 [museum wide] Iro is every color at once. Sakai throws both hands into the air.
 + x0wallwhite 216 192 100 back
 + x0chamrainbow 216 140 90
-clerk 76 laugh up,up
+clerk 76 laugh up,up wear=uniform
 * sound applause
 サカイ> あか ！ あお ！ きいろ ！ | Red! Blue! Yellow!
 イロ> ぜんぶ ！ | All of them! | off
@@ -117,7 +119,7 @@ clerk 76 laugh up,up
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 id=c1 back
 + x0chameyes 216 140 90 id=c2
-clerk 76 happy
+clerk 76 happy wear=uniform
 サカイ> … だいじょうぶ 。 | ...It's all right.
 * wait .8
 * hide c1
@@ -130,8 +132,8 @@ clerk 76 happy
 [museum wide cut=iris] The museum is full again. Haru and Maimai stand in front of Iro's picture. Neither of them can decide.
 + x0wallwhite 226 192 100 back
 + x0chamrainbow 226 140 90
-haru 120 puzzled chin,down
-maimai 44 plain
+haru 134 puzzled chin,down
+maimai 54 plain k=.75
 ハル> あお ？ … みどり ？ | Blue? ...Green?
 マイマイ> … ピンク … ？ | ...Pink...?
 * wait .5
@@ -139,11 +141,11 @@ haru love
 ハル> … きれい ！ | ...Beautiful!
 * mark guess
 * wait .6
-[museum wide time=evening] Evening. Sakai says good night to the picture. There are two chameleons in it now. The second one is rather shy.
+[museum wide] Evening. Sakai says good night to the picture. There are two chameleons in it now. The second one is rather shy.
 + x0wallwhite 216 192 100 back
 + x0chamrainbow 196 140 74
 + x0chamwhite 256 140 54
-clerk 70 happy wave,down
+clerk 70 happy wave,down wear=uniform
 サカイ> おやすみ 、 イロ 。 | Good night, Iro.
 イロ> おやすみ 。 | Good night. | off
 * wait .4

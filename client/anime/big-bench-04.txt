@@ -157,7 +157,7 @@
 &= next | どこ ？ | Where Is It?
 [room wide] A room with a lot of things in it. Somebody is looking under the table, with glasses on top of their head.
 + lowtable 200 192 120
-gran 110 puzzled
+boss 96 puzzled pose=kneel specs=up feet=slippers
 * wait .5
 box> どこ ？ | Where?
 ? 「 たかい 」 の はんたい は 、 なに です か 。 | ひくい | おもい | ながい

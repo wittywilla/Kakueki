@@ -110,6 +110,10 @@
 % … はなび … | ...Fireworks...
 [park wide time=night cut=iris] A summer night. The sparrows sit on the wire under the stars. It's quiet. It's perfect.
 * noise crickets
++ x0star 150 26 70
++ x0star 120 54 50
++ x0star 236 40 60
++ x0star 190 70 45
 + x0wire 170 130 100
 + x0birda 110 128 110
 + x0birdb 232 128 110
@@ -134,6 +138,7 @@
 * wait .5
 &= next | す … すずしい ！ | I... It's Cool!
 [park wide] Fall. The leaves are red. The sparrows sit closer, and a wind ruffles their feathers.
++ x0fallpark 170 192 100 back
 + x0wire 170 110 100
 + x0birda 122 108 110
 + x0birdb 222 108 110

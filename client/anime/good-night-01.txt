@@ -68,7 +68,7 @@ mike 190 happy up,down
 [platform wide time=night] Next, the clock. Mike waves to it. Then the bench, which gets a small pat.
 * noise crickets
 + bench 110 160 100 back
-+ clock 250 66 80 back
++ x0clockmidnight 250 66 80 back
 + x0dima 170 192 100
 mike 190 happy wave,down
 ミケ> おやすみ 、 とけい 。 | Good night, clock.
