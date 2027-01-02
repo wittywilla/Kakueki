@@ -77,3 +77,13 @@
 @ theme one-photo-left
 @ season 1 6 | 二十四枚[にじゅうよんまい] 目[め] | Number Twenty-Four
 @ about Mei's grandfather gives her an old camera with one photo left to take. Twenty-three are already on the film, and there isn't a face in any of them.
+## can-you-swim | N5 | およげます か | Can You Swim?
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme can-you-swim
+@ season 1 6 | 二十五[にじゅうご]メートル | Twenty-Five Meters
+@ about Everybody thinks Penda can swim, because Penda is a penguin. It's far too late to tell them. Luckily, there's a class for beginners on Wednesday nights.
+## wheres-my-right | N5 | わたし の 右[みぎ] は どこ ？ | Where's My Right?
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme wheres-my-right
+@ season 1 6 | 二[ふた]つ で 、 一[ひと]つ | Two Make One
+@ about A red sneaker wakes up at the bus station's lost and found. It's the left one. It hops off to look for its right, and to find out why its sole is so clean.
