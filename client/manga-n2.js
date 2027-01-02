@@ -303,18 +303,18 @@ mike 170 love pose=loaf
 
 # m-n2-kekko | N2 | 「 結構[けっこう] です 」 | "That's fine"
 [cafe wide] Ken sits at a café table with a cup. A waiter offers more coffee from a jug.
-clerk 250 happy out,down hold=jug,l,100; ken 95 happy pose=sit face=1; + chair 91 167 42 back; table 150 150 55; coffee 142 136 38
+attendant 250 happy out,down hold=jug,l,100; ken 95 happy pose=sit face=1; + chair 91 167 42 back; table 150 150 55; coffee 142 136 38
 店員> コーヒー の お代[か]わり は いかが です か 。|Would you care for more coffee?
 ケン> はい 、 結構[けっこう] です 。|Yes, that's fine.
 [cafe mid] Ken is left holding their cup. The waiter is already walking away.
-ken 110 puzzled down,hold hold=coffee,r; clerk 285 happy pose=walk face=1 k=1 g=205
+ken 110 puzzled down,hold hold=coffee,r; attendant 285 happy pose=walk face=1 k=1 g=205
 ! シーン
 ケン> … あれ 。 行[い]って しまった 。|…Huh. They've gone.
 [cafe mid] Haru explains, pointing as they talk. Ken listens, puzzled.
 haru R happy point,down; ken L puzzled
 ハル> 「 結構[けっこう] です 」 は 、 断[ことわ]る 時[とき] に も 使[つか]う ん だ よ 。|You also use kekkō desu to say no.
 [cafe mid] Ken, notebook in hand, tries again with the waiter.
-clerk R happy; ken L proud hold,down hold=book,l,70
+attendant R happy; ken L proud hold,down hold=book,l,70
 店員> お味[あじ] は いかが でした か 。|How was your meal?
 ケン> とても 、 いい です 。|Very "fine, thank you".
 [shock close] Ken falters.

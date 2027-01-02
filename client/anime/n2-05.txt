@@ -7,7 +7,7 @@
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
-@ cast 作業員 clerk T Technician
+@ cast 作業員 clerk U Technician
 @ word ポンコツ | Ponkotsu (an old, worn-out machine)
 @ word 初[はじ]めまして | How do you do?
 @ word 4号[よんごう] | No. 4

@@ -8,7 +8,7 @@
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast 大神 boss U Ōgami
-@ cast マイマイ maimai G Maimai
+@ cast マイマイ maimai T Maimai
 @ word うむ | hm, yes (older, in charge)
 @ word ペンギン | a penguin
 @ word ぬれません | didn't get wet (with でした)

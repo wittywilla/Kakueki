@@ -7,7 +7,7 @@
 @ cast ペン田 penda C Penda
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
-@ cast 会社員 haru n Office worker
+@ cast 会社員 haru U Office worker
 @ word 手放[てばな]しません | won't let go of
 @ word やつ | one, a fellow (rough, fond)
 @ word お前[まえ] | you, familiar

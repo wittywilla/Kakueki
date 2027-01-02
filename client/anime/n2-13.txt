@@ -8,7 +8,7 @@
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast 大神 boss U Ōgami
-@ cast マイマイ maimai G Maimai
+@ cast マイマイ maimai T Maimai
 @ word しつ | the start of a word Penda can't finish
 @ word 湿布[しっぷ] | a medicated patch for sore muscles
 @ word 十一年[じゅういちねん] | eleven years

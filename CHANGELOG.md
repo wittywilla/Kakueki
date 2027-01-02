@@ -2,6 +2,14 @@
 
 ## Next
 
+- **See how the sentence fits together:** in an anime with English subtitles, the part of the English that goes with what's being said lights up with the Japanese. *Hello, Mike* and *My First Local Train* have it so far.
+- In an anime's quiz, the answer you tap is read out loud.
+- Fixed: in *Hello, Mike* episode 4, the folded blanket was drawn over the bear walking past the bench.
+- **Whose voices these are:** wherever you can get the voice, and in Settings, Kakueki now says who the recordings belong to, and links to every voice's terms in English and easy Japanese. You can read it offline.
+- **A much bigger cast for the stories:** 40 new people, 10 new animals, a small household robot and a talking sneaker, and a way to build more people and animals in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
+- **Anime is easier to pick.** One big button starts or continues the right episode, and every series has its own page, from easiest to hardest. You can search, mark an episode or a whole series as watched or not watched, and undo it. Your marks and your place follow your account to your other devices.
+- When an episode ends, the main button is the next episode. Everything else says what it does.
+- Fixed: Japanese only mode in the anime player was laid out wrong, and the television could stay black after you pressed Next or Pause between two scenes.
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
 - The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
 - Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.

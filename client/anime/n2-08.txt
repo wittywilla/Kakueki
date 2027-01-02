@@ -8,8 +8,8 @@
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast 大神 boss U Ōgami
-@ cast マイマイ maimai G Maimai
-@ cast メイ mei T Mei
+@ cast マイマイ maimai T Maimai
+@ cast 林 jii J Hayashi
 @ word 忘年会[ぼうねんかい] | a year-end party
 @ word ふつう | usually
 @ word 十七人[じゅうしちにん] | seventeen people
@@ -304,22 +304,22 @@ ken 300 sad
 * sound knock
 * wait .6
 penda shock
-[lostoffice mid time=evening] The doorway. Mei is there, holding a present with a big bow.
+[lostoffice mid time=evening] The doorway. Hayashi is there, holding a present with a big bow.
 + doorway 92 250 150 back
-mei 92 happy front,front hold=gift,both
+jii 92 happy front,front hold=gift,both
 penda 250 shock
 * wait .5
-メイ> こんばんは 。 忘年会[ぼうねんかい] 、 まだ 間[ま]に合[あ]います=間に合う か 。 | Good evening. Are we too late for the party?
+林> こんばんは 。 忘年会[ぼうねんかい] は 、 まだ 間[ま]に合[あ]う か な 。 | Good evening. Are we too late for the party?
 * wait .6
 ペン田> … なぜ 、 ここ を 。 | ...How did you know?
-メイ> 電話[でんわ] が 来[き]た=来る ん です 。 「 今[いま] なら 、 無料[むりょう] です 」 って 。 | I got a phone call. "For a limited time only, it's free," it said.
+林> 電話[でんわ] が 来[き]て=来る ね 。 「 今[いま] なら 、 無料[むりょう] です 」 って 。 | I got a phone call. "For a limited time only, it's free," it said.
 * sound rimshot
 * wait .8
-[lostoffice wide time=evening] They come in one after another: the man with the other half of Mei's shoes, the visitor with the button, and the office worker who was the next person.
+[lostoffice wide time=evening] They come in one after another: the woman with the other half of Hayashi's shoes, the visitor with the button, and the office worker who was the next person.
 * noise cafe
 + n2banner 190 34 104 back
-mei 26 happy
-jii 80 happy from=left by=walk
+jii 26 happy
+mei 80 happy from=left by=walk
 * wait .5
 gran 134 happy from=left by=walk in=2.4
 * wait .5
@@ -330,7 +330,7 @@ ponkotsu 326 proud from=right by=slide
 ポンコツ3号> ピッ 。 持[も]ち主[ぬし] の 皆[みな]さん に 、 連絡[れんらく] しました=する 。 | Beep. I got in touch with all the owners. | off
 * sound applause
 * wait .8
-メイ> いす 、 足[た]りません=足りる ね 。 | There aren't enough chairs.
+林> いす が 、 足[た]りない=足りる ね 。 | There aren't enough chairs.
 * wait .6
 ペン田> … 二十[にじゅう] で は 、 少[すく]なすぎた か 。 | ...Maybe twenty was too few.
 * wait 1

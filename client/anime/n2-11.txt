@@ -8,7 +8,7 @@
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast 大神 boss U Ōgami
-@ cast マイマイ maimai G Maimai
+@ cast マイマイ maimai T Maimai
 @ word 二通[につう] | two letters
 @ word 急行便[きゅうこうびん] | express delivery
 @ word ー | a sound drawn out, as when shouting

@@ -8,7 +8,7 @@
 @ cast 青木 ken B Aoki
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast メイ mei T Mei
-@ cast 林 jii U Hayashi
+@ cast 林 jii J Hayashi
 @ word 十足[じゅっそく] | ten pairs (or shoes)
 @ word 一足[いっそく] | one pair (or shoe)
 @ word 五年前[ごねんまえ] | five years ago
