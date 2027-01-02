@@ -30,7 +30,7 @@
 + xn5ccrowfly 130 138 94 id=crow
 * move crow 210 128 in=2.5
 * wait .6
-カラス> もうすぐ 、 わたし の 家[いえ] です よ 。 | {わたし+の My} {家 home} {です is} {もうすぐ coming up soon}. | off
+カラス> もうすぐ 、 わたし の うち です よ 。 | {わたし+の My} {うち home} {です is} {もうすぐ coming up soon}. | off
 ヒダリ> 下[した] ！ 下[した] を 見[み]て=見る ください=くださる ！ | {下 Down}! {ください Please} {見て look} {下#2 down}! | off
 * wait .6
 [xn5crooftop wide time=evening] The flat roof of a tall building. On a blue towel stand a spoon, a key, a little bell, a bottle cap, a button, and a marble. In the middle there's a space, just big enough for a shoe.
@@ -39,7 +39,7 @@
 kuro 276 proud k=.62
 * sound sparkle
 * wait 1.2
-カラス> ようこそ 。 わたし の 家[いえ] です 。 | {ようこそ Welcome}. (This) {です is} {わたし+の my} {家 home}.
+カラス> ようこそ 。 わたし の うち です 。 | {ようこそ Welcome}. (This) {です is} {わたし+の my} {うち home}.
 * wait .6
 カラス> あなた は 、 ここ 。 | {あなた You} (go) {ここ here}.
 * sound put-down
@@ -168,7 +168,7 @@ kuro 256 sweat k=.7 g=176
 - near | わかりません=わかる 。 でも 、 家[いえ] を 見[み]たい=見る です 。 | (I) {わかりません don't know}. {でも But} (I) {見たい want to see} the {家 home}. | 家[いえ] だけ ？ 中[なか] に 、 います=いる よ 。 会[あ]いたい=会う です か 。 | {だけ Only} the {家 home}? (It) {います is} {中 inside}. {会いたい Want to see} (it)?
 - wrong | いいえ 。 わたし も 、 ここ で 光[ひか]ります=光る 。 | {いいえ No}. {わたし I} {光ります will shine} {ここ here}, {も too}. | あなた は 、 光[ひか]りません=光る よ 。 ひも だけ です 。 | {あなた You} {光りません don't shine}. {だけ Only} (your) {ひも lace} (does).
 &= before
-[xn5cshelter wide] The crow stands on the bench, next to the shoe. It's looking at the tip of the shoe's lace.
+[xn5csheltersun wide] The crow stands on the bench, next to the shoe. It's looking at the tip of the shoe's lace.
 * noise birds
 shoe 92 shock k=.6 g=124
 kuro 176 smug k=.5 g=124
@@ -176,14 +176,18 @@ kuro 176 smug k=.5 g=124
 * wait .4
 &= good | 会[あ]いたい です | I Want to See It | 話を聞きたいです is "I want to hear the story". It's hard to ask why. It's harder not to know.
 ^ ヒダリ は 、 新[あたら]しい 左[ひだり] の 話[はなし] を 聞[き]きました 。 でも 、 ミギ に 会[あ]いたい です 。
-[xn5crooftop wide] The crow bends down and ties the shoe's lace, very carefully.
+[tone close] The crow ties the shoe's lace, very carefully.
+* noise birds
++ xn5ccrowtie 160 176 200
+* sound cloth
+* wait 1.2
+[xn5crooftop wide] The shoe is ready. The crow looks up at the sky.
 * noise birds
 + xn5ccollection 130 190 100 back
 shoe 130 happy g=184 k=.9
 kuro 226 happy k=.62 g=180
-* sound cloth
-* wait .8
-カラス> じゃあ 、 行[い]きましょう=行く 。 空[そら] は 、 速[はや]い です よ 。 | {じゃあ Then} {行きましょう let's go}. The {空 sky} {です is} {速い fast}.
+* wait .6
+カラス> じゃあ 、 行[い]きましょう=行く 。 空[そら] から 行[い]きます=行く 。 速[はや]い です よ 。 | {じゃあ Then} {行きましょう let's go}. (We) {行きます will go} {から by} {空 sky}. (It) {です is} {速い fast}.
 shoe sweat
 * wait 1
 &= oops for=2 | わたし も 光[ひか]ります | I'll Shine, Too | 光ります is "to shine". Left sat in the sun and tried as hard as it could, until about lunchtime.

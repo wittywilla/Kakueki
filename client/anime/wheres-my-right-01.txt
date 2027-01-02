@@ -25,9 +25,10 @@
 @ word 湖[みずうみ] | a lake
 @ word 町[まち] | a town
 @ word 探[さが]します | to look for
-@ word 入[はい]ります | to get in
+@ word 入[はい]りました | got in
 @ word 簡単[かんたん] | simple
 @ word 変[へん] | strange
+@ word 忘[わす]れ物[もの] | a lost item
 [xn5cbusinside wide time=night] Late at night, on the last bus. Everybody has gone home. A red shoe is sitting on one of the seats.
 * noise none
 + xn5csneaker 86 130 70
@@ -87,7 +88,7 @@ shoe love
 * noise crickets
 shoe 104 plain
 + xn5cglove 236 190 130
-手袋さん> あなた の 人[ひと] は 、 どんな 匂[にお]い です か 。 | {どんな What} {です is} {あなた+の your} {人 person's} {匂い smell} (like)?
+手袋さん> あなた を はく=履く 人[ひと] は 、 どんな 匂[にお]い です か 。 | {どんな What} {です is} the {匂い smell} of the {人 person} who {はく wears} {あなた you}?
 shoe puzzled
 * wait 1.2
 ヒダリ> … わかりません=わかる 。 | ...(I) {わかりません don't know}.
@@ -105,17 +106,17 @@ shoe sad
 shoe puzzled
 * mark strange
 * wait 1
-手袋さん> わたし は 、 ここ に 三[さん]か月[げつ] います=いる 。 明日[あした] が 、 最後[さいご] の 日[ひ] です 。 | {わたし I} {います have been} {ここ here} for {三か月 three months}. {明日 Tomorrow} {です is} (my) {最後 last} {日 day}.
+手袋さん> わたし は 、 もう 三[さん]か月[げつ] 、 ここ に います=いる 。 明日[あした] が 、 最後[さいご] の 日[ひ] です 。 | {わたし I} {います have been} {ここ here} for {三か月 three months} {もう already}. {明日 Tomorrow} {です is} (my) {最後 last} {日 day}.
 shoe shock
 * wait .7
 ヒダリ> 最後[さいご] … ？ | (Your) {最後 last}...?
 shoe sad
 ?> ヒダリ | わたし は 、 どうして ここ に います=いる か 。 | {どうして Why} {います am} {わたし I} {ここ here}? | ヒダリ
-- right | 誰[だれ]か が 、 わたし を バス に 忘[わす]れました=忘れる 。 | {誰か Somebody} {忘れました left} {わたし me} on the {バス bus}.
+- right | 誰[だれ]か が 、 わたし を バス に 忘[わす]れました=忘れる から 。 | {から Because} {誰か somebody} {忘れました left} {わたし me} on the {バス bus}.
 - near | バス で 、 来[き]ました=来る 。 | (I) {来ました came} by {バス bus}. | はい 。 でも … 、 どうして ？ | {はい Yes}. {でも But}... {どうして why}?
 - wrong | わたし は 、 手袋[てぶくろ] です から 。 | {から Because} {わたし I} {です am} a {手袋 glove}. | … いいえ 。 わたし は 、 靴[くつ] です 。 | ...{いいえ No}. {わたし I} {です am} a {靴 shoe}.
 * wait .6
-ヒダリ> … 忘[わす]れました=忘れる か 。 | ...(Somebody) {忘れました forgot} (me)?
+ヒダリ> … わたし は 、 忘[わす]れ物[もの] です か 。 | ...{です Am} {わたし I} a {忘れ物 lost item}?
 * wait 1.2
 手袋さん> おやすみ 、 ヒダリ さん 。 | {おやすみ Good night}, {ヒダリ Left}.
 * wait 1.2
@@ -141,13 +142,12 @@ shoe 76 love g=188
 shoe happy
 * mark pair
 * wait 1
-手袋さん> … あなた は 、 待[ま]ちます=待つ か 。 | ...Will {あなた you} {待ちます wait}?
 shoe plain
 * wait .8
-?> ヒダリ | わたし は 、 何[なに] を します=する か 。 | {何 What} will {わたし I} {します do}? | ヒダリ
-- right | 待[ま]ちません=待つ 。 探[さが]します=探す ！ | (I) {待ちません won't wait}. (I) {探します will search}!
-- near | 三[さん]か月[げつ] 、 待[ま]ちます=待つ 。 | (I) {待ちます will wait} {三か月 three months}. | 三[さん]か月[げつ] ！？ … 長[なが]い です ！ | {三か月 Three months}?! ...(That) {です is} {長い long}!
-- wrong | 寝[ね]ます=寝る 。 | (I) {寝ます will sleep}. | はい 。 … おやすみなさい 。 | {はい Okay}. ...{おやすみなさい Good night}.
+?> 手袋さん | あなた は 、 ここ で 待[ま]ちます=待つ か 。 | Will {あなた you} {待ちます wait} {ここ here}? | ヒダリ
+- right | いいえ 、 待[ま]ちません=待つ 。 探[さが]します=探す ！ | {いいえ No}, (I) {待ちません won't wait}. (I) {探します will search}!
+- near | はい 、 待[ま]ちません=待つ 。 | {はい Yes}, (I) {待ちません won't wait}. | 「 はい 」 ？ 待[ま]ちます=待つ か 、 待[ま]ちません=待つ か 。 | "{はい Yes}"? Will (you) {待ちます wait}, or {待ちません not wait}?
+- wrong | はい 。 寝[ね]ます=寝る 。 | {はい Yes}. (I) {寝ます will sleep}. | はい 。 … おやすみなさい 。 | {はい Okay}. ...{おやすみなさい Good night}.
 &= good | 探[さが]します | I'll Search | 待ちません is "I won't wait". For a shoe that had never been anywhere, it was a big thing to say.
 ^ ヒダリ は 、 待[ま]ちません でした 。 一人[ひとり] で 、 外[そと] へ 出[で]ました 。
 [xn5cbusfloor wide] The floor of the bus station. The shoe hops past two enormous legs and across the floor.
@@ -156,14 +156,14 @@ shoe plain
 shoe 60 shock from=left by=run in=1
 * wait .8
 ヒダリ> すみません ！ 通[とお]ります=通る ！ | {すみません Excuse me}! {通ります Coming through}!
-shoe 312 laugh by=run in=1.4
+shoe 312 laugh face=1 by=run in=1.4
 * wait .9
 &= oops for=2 | 花[はな] です か | Is It a Flower? | 寝ます is "I'll sleep". While Left was asleep, somebody decided that it was a flower pot.
 ^ ヒダリ は 、 寝[ね]ました 。 そして 、 花[はな] に なりました 。
 [xn5cbusfloor wide] The shoe is on the floor of the bus station, by the doors. Somebody has planted a yellow flower in it.
 * noise crowd
 shoe 120 sleepy
-+ xn5cpotflower 116 152 90 back id=flower
++ xn5cpotflower 110 172 90 back id=flower
 * wait 1
 shoe shock
 * wait .8
@@ -188,17 +188,16 @@ shoe 52 happy by=run in=1
 kuro 262 smug k=.62 from=right by=walk in=1.2
 カラス> おや 。 赤[あか]い ごみ です ね 。 | {おや Well, well}. {赤い Red} {ごみ trash}.
 shoe angry
-ヒダリ> ごみ じゃ ありません ！ 靴[くつ] です ！ … 半分[はんぶん] です 。 | (I) {じゃ+ありません am not} {ごみ trash}! (I) {です am} {靴 shoes}! ...{半分 Half}.
+ヒダリ> ごみ じゃ ありません ！ 靴[くつ] です ！ … 半分[はんぶん] です 。 | (I) {じゃ+ありません am not} {ごみ trash}! (I) {です am} a {靴 shoe}! ...{半分 Half} (of one).
 kuro puzzled
 カラス> 半分[はんぶん] ？ | {半分 Half}?
 shoe proud
 ヒダリ> 靴[くつ] は 、 二[ふた]つ で 、 一[ひと]つ です 。 | With {靴 shoes}, {二つ two} {です is} {一つ one}.
 カラス> … 大変[たいへん] です ね 。 | ...(That) {です is} {大変 hard}.
 * wait .8
-[xn5ccurb mid] The crow holds the shoe up in the air to see the underside. The sole is as white as paper.
+[xn5ccurb mid] The crow turns the shoe over, and holds it up in both hands to see the underside. The sole is as white as paper.
 * noise birds
-kuro 170 puzzled up,up k=.95
-+ xn5csoleclean 170 84 130
+kuro 170 puzzled hold,hold k=1.5 g=236 hold=xn5csoleclean,both,80
 * wait 1.2
 カラス> … 変[へん] です ね 。 | ...(That) {です is} {変 strange}.
 ヒダリ> 何[なに] が です か ！ | {何 What} {です is}?! | off
@@ -211,7 +210,7 @@ kuro 170 puzzled up,up k=.95
 shoe 90 sad
 kuro 262 plain k=.62
 * wait 1.4
-カラス> … でも 、 赤[あか]い 靴[くつ] は 、 わたし も 見[み]ました=見る よ 。 右[みぎ] の 靴[くつ] を 。 | ...{でも But} {わたし I} {見ました saw} a {赤い red} {靴 shoe}, {も too}. A {右 right} {靴#2 shoe}.
+カラス> … でも 、 赤[あか]い 靴[くつ] は 、 前[まえ] に も 見[み]ました=見る よ 。 右[みぎ] の 靴[くつ] を 。 | ...{でも But} (I) {見ました saw} a {赤い red} {靴 shoe} {前 before}, {も too}. A {右 right} {靴#2 shoe}.
 shoe shock
 * wait 1
 ヒダリ> どこ で ！？ | {どこ WHERE}?!
@@ -220,12 +219,12 @@ kuro offR plain by=run in=.7
 * wait .8
 ヒダリ> 待[ま]って=待つ ください=くださる ！！ | {ください Please} {待って wait}!!
 * wait 1
-&= next | 雨[あめ] が 入[はい]ります | Rain Gets In
-[xn5ccurb wide weather=rain] It's pouring. The shoe sits at the curb with its mouth open to the sky.
+&= next | 雨[あめ] が 入[はい]りました | Rain Got In
+[xn5ccurbrain wide weather=rain] It's pouring. The shoe sits at the curb with its mouth open to the sky.
 * noise rain
 shoe 120 sweat
 * wait .8
-ヒダリ> … 水[みず] が 、 入[はい]ります=入る 。 | ...{水 Water} {入ります is getting in}.
+ヒダリ> … 水[みず] が 、 入[はい]りました=入る 。 | ...{水 Water} {入りました got in}.
 * wait .8
 ? ヒダリ は 、 どうして 「 人[ひと] の 匂[にお]い 」 が わかりません=わかる か 。 | 一度[いちど] も 、 人[ひと] と 歩[ある]いて=歩く いない=いる から です 。 | 人[ひと] が 、 嫌[きら]い だ から です 。 | 匂[にお]い が 、 悪[わる]い から です 。
 = smell | It stayed home while Right went out, and its sole is perfectly clean. Nobody has ever worn it. | Why doesn't Left know what its person smells like?

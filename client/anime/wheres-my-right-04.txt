@@ -27,6 +27,8 @@
 @ word 石[せっ]けん | soap
 @ word 空[そら] | the sky
 @ word 紙[かみ] | paper, a note
+@ word 探[さが]して | looking for
+@ word ひも | a lace, a string
 @ word 覚[おぼ]えて | remembering
 @ word 忘[わす]れ物[もの] | something left behind
 @ word お店[みせ] | a shop
@@ -46,7 +48,7 @@ shoe shock
 * wait .8
 [xn5casaroom mid] A bright room, with medals on the wall. Asa is holding the red shoe with both hands. She looks at the shoe, and then at the sky.
 * noise none
-asa 196 shock hold=xn5csneaker,both,46
+asa 196 shock hold,hold hold=xn5csneakerturn,both,46
 * wait 1
 アサさん> わたし 、 この 靴[くつ] 、 バス に 忘[わす]れました=忘れる よ 。 | {わたし I} {忘れました left} {この this} {靴 shoe} on the {バス bus}.
 * wait .6
@@ -56,7 +58,7 @@ asa puzzled
 * mark home
 * wait .8
 asa happy
-アサさん> おかえりなさい 。 … すみません でした 。 | {おかえりなさい Welcome home}. ...{すみません+でした Sorry}.
+アサさん> おかえりなさい 。 … ごめんなさい 。 | {おかえりなさい Welcome home}. ...{ごめんなさい Sorry}.
 * wait 1.2
 * titles
 % おかえりなさい | Welcome Home
@@ -84,14 +86,14 @@ shoe shock
 shoe love
 ヒダリ> みんな ！ | {みんな Everybody}!
 * wait .8
-モモさん> 外[そと] は 、 どう でした か ！ わたし は 、 二年[にねん] 、 この 棚[たな] に います=いる 。 | {どう How} {でした was} {外 outside}?! {わたし I} {います have been} on {この this} {棚 shelf} for {二年 two years}.
+モモさん> 外[そと] は 、 どう でした か ！ わたし は 、 もう 二年[にねん] 、 この 棚[たな] に います=いる 。 | {どう How} {でした was} {外 outside}?! {わたし I} {います have been} on {この this} {棚 shelf} for {二年 two years} {もう already}.
 アオさん> わたし は 、 五年[ごねん] です 。 | For {わたし me}, (it) {です is} {五年 five years}.
 * mark years
 * wait 1
 % 外[そと] の 話[はなし] | Stories from Outside
 [xn5clefts mid] The shoe stands very straight. It has never had an audience before. On the left, the blue shoe is listening hard.
 * noise none
-shoe 196 proud g=193
+shoe 196 proud face=1 g=193
 + xn5cleftblue 70 182 112
 * wait .6
 ヒダリ> 外[そと] は 、 とても 大[おお]きい です 。 空[そら] は 、 速[はや]い です 。 | {外 Outside} {です is} {とても very} {大きい big}. The {空 sky} {です#2 is} {速い fast}.
@@ -137,7 +139,7 @@ shoe love
 % どうして | Why
 [xn5clefts mid time=evening] The sun has moved down the wall. The shoe looks at the empty part of the shelf.
 * noise evening
-shoe 196 plain g=193
+shoe 196 plain face=1 g=193
 + xn5cleftblue 70 182 112
 * wait .8
 ヒダリ> アオ さん 。 ミギ は 、 どこ です か 。 | {アオ Blue}. {どこ Where} {です is} {ミギ Right}?
@@ -152,7 +154,7 @@ shoe puzzled
 アオさん> … わたし も 。 | ...{わたし+も Me too}.
 モモさん> わたし も ！ | {わたし+も Me too}! | off
 * wait 1
-アオさん> でも 、 あなた は 、 外[そと] へ 行[い]きました=行く 。 左[ひだり] で 、 初[はじ]めて です よ 。 | {でも But} {あなた you} {行きました went} {外 outside}. (You) {です are} the {初めて first} of the {左 lefts}.
+アオさん> でも 、 あなた は 、 外[そと] へ 行[い]きました=行く 。 左[ひだり] の 靴[くつ] で は 、 初[はじ]めて です よ 。 | {でも But} {あなた you} {行きました went} {外 outside}. (You) {です are} the {初めて first} of the {左 left} {靴 shoes}.
 shoe sad
 ヒダリ> わたし は 、 忘[わす]れ物[もの] です 。 | {わたし I} {です am} a {忘れ物 lost item}.
 * wait .8
@@ -171,21 +173,21 @@ shoe shock
 [xn5clefts mid time=evening] The shoe keeps looking at the wall, with its lace in a knot.
 * noise evening
 shoe 130 puzzled g=193
-?> ヒダリ | この 人[ひと] は 、 何[なに] が ほしい です か 。 | {何 What} does {この this} {人 person} {ほしい want}? | ヒダリ
-- right | 左[ひだり] の 靴[くつ] が 、 ほしい です 。 … わたし ！？ | (They) {ほしい want} a {左 left} {靴 shoe}. ...{わたし ME}?!
-- near | 靴[くつ] が 、 ほしい です 。 | (They) {ほしい want} a {靴 shoe}. | どの 靴[くつ] ？ 右[みぎ] ？ … 左[ひだり] ！？ | {どの Which} {靴 shoe}? {右 Right}? ...{左 LEFT}?!
-- wrong | 紙[かみ] が 、 ほしい です 。 | (They) {ほしい want} {紙 paper}. | … 紙[かみ] は 、 もう あります=ある ね 。 | ...{あります There is} {もう already} {紙 paper}.
+?> ヒダリ | この 人[ひと] は 、 何[なに] を 探[さが]して=探す います=いる か 。 | {何 What} {います is} {この this} {人 person} {探して looking for}? | ヒダリ
+- right | 左[ひだり] の 靴[くつ] を 、 探[さが]して=探す います=いる 。 … わたし ！？ | (They) {探して+います are looking for} a {左 left} {靴 shoe}. ...{わたし ME}?!
+- near | 靴[くつ] を 、 探[さが]して=探す います=いる 。 | (They) {探して+います are looking for} a {靴 shoe}. | どの 靴[くつ] ？ 右[みぎ] ？ … 左[ひだり] ！？ | {どの Which} {靴 shoe}? {右 Right}? ...{左 LEFT}?!
+- wrong | 紙[かみ] を 、 探[さが]して=探す います=いる 。 | (They) {探して+います are looking for} {紙 paper}. | … 紙[かみ] は 、 もう あります=ある ね 。 | ...{あります There is} {もう already} {紙 paper}.
 &= before
 [xn5csill wide] The crow has put the shoe down by a window, and now it's leaving.
 * noise birds
 shoe 110 happy k=.8 g=138
 kuro 236 plain k=.52 g=138
-カラス> ここ です 。 あの 右[みぎ] の 家[いえ] です 。 | {ここ Here} (it) {です is}. The {家 home} of {あの that} {右 right}.
+カラス> ここ です 。 ひも は … 、 あなた の です 。 | {ここ Here} (it) {です is}. The {ひも lace}... {です#2 is} {あなた+の yours}.
 * wait .4
 kuro offR plain by=run in=1
 * sound whoosh
 * wait .4
-&= good | 左[ひだり] の 靴[くつ] が ほしい です | They Want a Left Shoe | ほしい is "want". Left had looked for its right for so long. It had never thought that somebody might be looking for a left.
+&= good | 左[ひだり] の 靴[くつ] を 探[さが]して います=いる | They're Looking for a Left Shoe | 探しています is "is looking for". Left had looked for its right for so long. It had never thought that somebody might be looking for a left.
 ^ ヒダリ は 、 忘[わす]れ物[もの] です 。 でも 、 誰[だれ]か が 、 左[ひだり] の 靴[くつ] を 待[ま]って います=いる 。
 [xn5clefts wide time=evening] All three shoes are awake, and all of them are smiling at the red one.
 * noise evening
@@ -195,7 +197,7 @@ shoe 128 love g=186 k=.9
 * wait .6
 モモさん> わたし も 、 左[ひだり] です ！！ | {わたし I} {です am} a {左 left}, {も too}!! | shout
 * wait 1
-&= oops for=2 | 紙[かみ] が ほしい です | They Want Paper | 紙 is "paper", and ほしい is "want". The shoes talked about it for an hour, and decided that paper was nice, but not very warm.
+&= oops for=2 | 紙[かみ] を 探[さが]して います=いる | They're Looking for Paper | 紙 is "paper", and 探しています is "is looking for". The shoes talked about it for an hour, and decided that paper was nice, but not very warm.
 ^ 紙[かみ] は 、 靴[くつ] じゃ ありません 。 雨[あめ] の 日[ひ] は 、 大変[たいへん] です 。
 [xn5clefts wide time=evening] Three shoes stand in a row, thinking hard about paper.
 * noise evening
@@ -251,7 +253,7 @@ shoe 88 happy g=193
 ? モモ さん は 、 外[そと] を 知[し]って=知る います=いる か 。 | いいえ 。 二年[にねん] 、 棚[たな] に います=いる 。 | はい 。 毎日[まいにち] 、 走[はし]ります=走る 。 | はい 。 バス に 乗[の]りました=乗る 。
 = years | Pink has been on the shelf for two years. Only the rights go out. | Does Pink know what it's like outside?
 ^ 左[ひだり] の 靴[くつ] は 、 みんな 、 新[あたら]しい です 。 外[そと] へ 行[い]きません 。
-? アサ さん は 、 どうして ヒダリ を かばん に 入[い]れました=入れる か 。 | 紙[かみ] を 見[み]ました=見る から 。 誰[だれ]か が 左[ひだり] の 靴[くつ] が ほしい です 。 | 湖[みずうみ] で 走[はし]ります=走る から 。 | 新[あたら]しい 靴[くつ] を 買[か]いました=買う から 。
+? アサ さん は 、 どうして ヒダリ を かばん に 入[い]れました=入れる か 。 | 紙[かみ] を 見[み]ました=見る から 。 誰[だれ]か が 、 左[ひだり] の 靴[くつ] を 探[さが]して=探す います=いる 。 | 湖[みずうみ] で 走[はし]ります=走る から 。 | 新[あたら]しい 靴[くつ] を 買[か]いました=買う から 。
 = note | Asa read the note, and then she packed a left shoe. Left was on its way to somebody. | Why did Asa put Left in her bag?
 ^ 紙[かみ] に 、 「 左[ひだり] の 靴[くつ] を 、 ください 」 と 書[か]いて あります 。
 ? 紙[かみ] を 書[か]いた=書く 人[ひと] は 、 誰[だれ] でしょう か 。 | ナオ さん です 。 | カラス です 。 | ミナ さん です 。

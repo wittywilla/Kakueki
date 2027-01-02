@@ -23,6 +23,7 @@
 @ word 光[ひか]って | shining
 @ word プレゼント | a present
 @ word 汚[きたな]い | dirty
+@ word 裏[うら] | the bottom, the underside
 @ word 二[ふた]つ | two (things)
 @ word 一[ひと]つ | one (thing)
 @ word 半分[はんぶん] | half
@@ -49,11 +50,11 @@ shoe sweat
 % はじめまして | Nice to Meet You
 [xn5clakeside mid] Asa is waiting by the lake, with the shoe in both hands. Nao comes down the path on two green crutches, very fast.
 * noise birds
-asa 226 happy hold=xn5csneaker,both,46
+asa 226 happy hold,hold hold=xn5csneakerturn,both,46
 * sound tap
 * wait .4
 nao 96 happy from=left by=run in=1.2
-+ xn5ccrutchpair 96 206 92
++ xn5ccrutchpair 96 206 92 id=crutches
 * wait .5
 ナオさん> はじめまして ！ ナオ です ！ | {はじめまして Nice to meet you}! (I) {です am} {ナオ Nao}!
 アサさん> アサ です 。 はじめまして 。 | (I) {です am} {アサ Asa}. {はじめまして Nice to meet you}.
@@ -69,9 +70,13 @@ nao happy
 asa happy
 * wait 1
 アサさん> … これ 、 どうぞ 。 | ...{どうぞ Here}, (take) {これ this}.
-nao love
+asa happy down,down hold=none
+* hide crutches
++ xn5ccrutcheslie 44 198 76 back
+nao 104 love hold,hold pose=sit hold=xn5csneaker,both,46
+* sound put-down
 * wait 1.2
-ナオさん> あなた … ！ 待[ま]って=待つ いました=いる か ！ | {あなた You}...! (So you) {待って+いました were waiting}!
+ナオさん> あ … ！ また 、 会[あ]いました=会う ね ！ | {あ Oh}...! (We) {会いました met} {また again}!
 * mark you
 * wait 1
 ナオさん> 雨[あめ] の 日[ひ] 、 この 靴[くつ] を 見[み]ました=見る 。 でも 、 「 誰[だれ]か の 靴[くつ] 」 でした 。 | (I) {見ました saw} {この this} {靴 shoe} on a {雨 rainy} {日 day}. {でも But} (it) {でした was} "{誰か+の somebody's} {靴#2 shoe}."
@@ -85,7 +90,7 @@ nao plain
 - wrong | 五時[ごじ] です 。 | (It) {です is} {五時 five o'clock}. | 時間[じかん] じゃ ありません 。 お金[かね] です よ 。 | {じゃ+ありません Not} the {時間 time}. The {お金 money}.
 * wait .5
 nao love
-ナオさん> ありがとうございます ！ | {ありがとうございます Thank you}!
+ナオさん> プレゼント です か ！ ありがとうございます ！ | {です Is} (it) a {プレゼント present}?! {ありがとうございます Thank you}!
 * wait .8
 % 大[おお]きい | Big
 [xn5clake wide] The shoe is standing ready on the path. Above it, a foot in a yellow sock is coming down.
@@ -105,6 +110,7 @@ shoe shock
 [xn5clakeside mid] Nao sits on the grass. Nao's face has gone very still. Asa leans in to look.
 * noise birds
 nao 104 puzzled pose=sit
++ xn5ccrutcheslie 44 198 76 back
 asa 226 puzzled
 * wait 1
 アサさん> 大丈夫[だいじょうぶ] です か 。 | {です Is} (it) {大丈夫 all right}?
@@ -121,6 +127,7 @@ asa 226 puzzled
 [xn5clakeside mid] Nobody says anything. Out on the lake, something splashes.
 * noise birds
 nao 104 plain pose=sit
++ xn5ccrutcheslie 44 198 76 back
 asa 226 sad
 * sound water-drops
 * wait 1
@@ -142,6 +149,7 @@ asa 196 shock down,ear hold=phone,r
 * noise birds
 nao 104 happy pose=sit
 asa 226 puzzled
++ xn5ccrutcheslie 44 198 76 back
 * wait .6
 ナオさん> 大丈夫[だいじょうぶ] です 。 わたし は 、 毎日[まいにち] 、 大[おお]きく=大きい なります=なる 。 | (It) {です is} {大丈夫 all right}. {わたし I} {なります get} {大きく bigger} {毎日 every day}.
 asa happy
@@ -153,6 +161,7 @@ asa happy
 * sound laugh
 nao 104 happy pose=sit
 asa 226 happy
++ xn5ccrutcheslie 44 198 76 back
 * wait .8
 ナオさん> 大[おお]きい ！ 大[おお]きい です ！ | {大きい BIG}! (It) {です is} {大きい#2 BIG}!
 * wait 1
@@ -183,20 +192,32 @@ asa 226 happy
 ミギ> 二[に] ！ | {二 Two}! | off
 * mark count
 * wait 1.6
-[xn5clakeside mid] A crow is standing on the path, with something gold in its beak. Nao has stopped to catch their breath.
+[xn5clake wide] Nao has stopped for a rest, and the shoe is waiting on the path. A crow is standing beside it, with something gold in its beak.
 * noise birds
-nao 100 happy
-+ xn5ccrutchpair 100 206 92
-kuro 236 plain k=.62 g=184
-+ xn5cgoldbell 236 134 34 id=bell
-* wait .8
-カラス> あなた 、 汚[きたな]い です ね 。 | {あなた You} {です are} {汚い dirty}.
+shoe 110 happy g=188 k=.9
+kuro 226 plain k=.8 g=196
++ xn5cgoldbell 226 126 46 id=bell
+* wait 1
+カラス> ヒダリ さん 、 裏[うら] が 、 汚[きたな]い です ね 。 | {ヒダリ Left}, (your) {裏 sole} {です is} {汚い dirty}.
+* wait .4
+[tone close] The bottom of the shoe. It isn't white any more. It's gray, and scratched, and there's mud all over it.
+* noise birds
++ xn5csoledirty 160 120 190
+* wait 1.2
 ヒダリ> はい ！！ | {はい YES}!! | off
 * mark dirty
+* wait 1
+カラス> … きれい です よ 。 | ...(It) {です is} {きれい beautiful}. | off
 * wait .8
-kuro happy
-カラス> … きれい です よ 。 | ...(You) {です are} {きれい beautiful}.
-* move bell 168 188 in=.6
+[xn5clakeside mid] The crow has come over to Nao. It holds out a small gold bell.
+* noise birds
+nao 100 puzzled
++ xn5ccrutchpair 100 206 92 id=pair
+kuro 222 smug hold,down k=.95 g=196 hold=xn5cgoldbell,l,70
+* wait 1
+kuro happy down,down hold=none
+* hide pair
++ xn5ccrutchbell 100 206 92
 * sound bike-bell
 nao shock
 * wait .6
