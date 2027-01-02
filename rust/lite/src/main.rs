@@ -223,6 +223,11 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     // On Linux the window's own colour would show behind the menu bar, where a light theme's dark words can't be read. The page keeps its colour.
     #[cfg(target_os = "linux")] w.as_ref().window().set_background_color(None)?;
     if let Some((i, x, y)) = p.at { let s = screens[i].scale_factor(); let _ = w.set_position(PhysicalPosition::new((x * s).round() as i32, (y * s).round() as i32)); }
+    // Windows adds the menu after making the window, and takes its height from the page. Without this, the window would be that much shorter each time it opens. A narrow window's menu has two lines, which only shows once it's there.
+    #[cfg(windows)] if let (Ok(s), Ok(mut now), Ok(all)) = (w.scale_factor(), w.inner_size(), w.outer_size()) {
+        let most = areas.get(p.at.map_or(0, |a| a.0)).map_or(u32::MAX, |a| (a.h * s) as u32); let want = ((p.size.1 * s).round() as u32).min(now.height + most.saturating_sub(all.height)); let mut ask = now.height;
+        for _ in 0..2 { if now.height >= want { break; } ask += want - now.height; let _ = w.set_size(tauri::PhysicalSize::new(now.width, ask)); now = w.inner_size()?; }
+    }
     if saved["full"] == true { let _ = w.maximize(); }
     #[cfg(feature = "drive")] drive::start(&w);
     let (w2, app2) = (w.clone(), app.clone());

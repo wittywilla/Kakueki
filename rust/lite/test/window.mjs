@@ -1,4 +1,4 @@
-// Tries a test build of Kakueki Lite for real: node rust/lite/test/window.mjs --app <program> [--shots <folder>] [--part connect|home|device|say|safety|demo] [--demo] [--voice <kakueki-voice-….bin>]
+// Tries a test build of Kakueki Lite for real: node rust/lite/test/window.mjs --app <program> [--shots <folder>] [--part connect|home|device|say|safety|size|demo] [--demo] [--voice <kakueki-voice-….bin>]
 // Every server here is a temporary one on this computer. --demo also opens the real demo, which needs the internet. --voice tries "Say this" with the recorded voice.
 import assert from 'node:assert/strict';
 import { execFileSync, spawn } from 'node:child_process';
@@ -111,6 +111,13 @@ const parts = {
     try { execFileSync('openssl', ['req', '-x509', '-newkey', 'rsa:2048', '-nodes', '-keyout', join(top, 'k.pem'), '-out', join(top, 'c.pem'), '-days', '2', '-subj', '/CN=localhost', '-addext', 'subjectAltName=DNS:localhost'], { stdio: 'ignore' }); } catch { console.log('    no openssl here, so a bad certificate wasn\'t tried'); return; }
     let asked = 0; const t = await web((q, r) => { if (q.url !== '/api/status') asked++; r.end(q.url === '/api/status' ? STATUS : hostile); }, 0, { key: readFileSync(join(top, 'k.pem')), cert: readFileSync(join(top, 'c.pem')) }), b = await open(folder('cert')); await b.see('needs a Kakueki server'); await b.connect(`localhost:${t.port}`); await b.see('doesn\'t trust the server', 20000); await b.see('How to trust it'); await shot(b, 'connect-cert'); ok('a certificate that isn\'t trusted is refused, with help');
     await b.js(`kakuekiReply(0,0),app('open',{url:'https://localhost:${t.port}/'}),1`).catch(() => {}); await b.see('We can\'t reach your server', 20000); await b.see('doesn\'t trust the server'); assert.equal(asked, 0); ok('and it isn\'t opened even if the check is skipped'); await b.close();
+  },
+
+  async size(ok) {
+    for (const [w, h] of [[900, 600], [380, 600]]) { // the menu takes two lines in the narrow one
+      const home = folder('size-' + w), seen = []; for (let i = 0; i < 3; i++) { const a = await open(home); await a.see('needs a Kakueki server'); if (!i) await a.size(w, h); await wait(900); seen.push(await a.js('innerWidth+"x"+innerHeight')); await a.close(); }
+      assert.ok(seen.every(s => s === seen[0]), `it changes each time: ${seen}`); ok(`it opens at the size it was closed at (${seen[0]})`);
+    }
   },
 
   async demo(ok) {
