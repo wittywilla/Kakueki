@@ -1,0 +1,291 @@
+# a-n2-crossing-1 | N2 | 傘[かさ] を お持[も]ち ください | Please Take an Umbrella
+@ kind anime
+@ series the-voice-at-the-crossing 1
+@ subtitles off
+@ about The recorded voice at a small railroad crossing has said the same words for thirty years. This morning, under a perfectly blue sky, it told everybody to take an umbrella. Nagasawa has been sent to find out what's broken.
+@ stamp ticket dashed #9C4A1A #2B5C8A | 青葉第三踏切 | TAKE AN UMBRELLA | signal 42 52 120; umbrella 70 42 52 ink=2
+@ person nagasawa hair=undercut,black skin=3 looks=either top=shirt,sky legs=pants,navy shoes=black
+@ person nomura hair=crop,white skin=4 looks=masculine age=older beard=moustache top=overalls,navy,white legs=pants,navy shoes=brown
+@ cast 長沢 nagasawa A Nagasawa
+@ cast 千佳 akari V Chika
+@ cast 野村 nomura J Nomura
+@ cast 声 - I The voice
+@ cast 課長 boss C The section chief
+@ word 踏切[ふみきり] | a railroad crossing
+@ word 長沢[ながさわ] | Nagasawa
+@ word 長沢[ながさわ]さん | Nagasawa (with さん)
+@ word 野村[のむら]さん | Nomura (with さん)
+@ word 本日[ほんじつ] | today (formal)
+@ word 録音[ろくおん] | a recording
+@ word 設備[せつび] | equipment
+@ word セミ | a cicada
+@ word 駅名[えきめい] | the name of a station
+@ word ご注意[ちゅうい] | care, attention (polite)
+@ word 異常[いじょう] | something wrong, a fault
+@ word 正常[せいじょう] | normal, in order
+@ word 言[い]い間違[まちが]えた | said the wrong thing
+@ word 言[い]い間違[まちが]える | to say the wrong thing
+@ word けっこう | (けっこうです) no, thank you
+@ word おおぜい | a lot of people
+@ word 何[なん]とか | somehow or other
+@ word 三件[さんけん] | three cases, three messages
+@ word 助[たす]かる | to be a great help
+@ word いっぱい | (after a time) until the end of
+@ word お疲[つか]れさま | thank you for your hard work
+@ word つながれた | (繋ぐ) was joined
+@ word 自転車屋[じてんしゃや] | a bicycle shop
+@ word テープ | a tape
+@ word 大人気[だいにんき] | very popular
+@ word 校長先生[こうちょうせんせい] | the school principal
+@ word けが | an injury
+@ word 自転車屋[じてんしゃや]さん | a bicycle shop (with さん)
+@ word 古[ふる]すぎて | being too old
+@ word つなぐ | to join together
+@ word 配線[はいせん] | wiring
+[xn2railsshut mid] A small railroad crossing on a bright morning. The bar is down and the red lights are on. Nobody is about yet.
+* noise birds
++ xn2bar 62 158 130
+* sound crossing
+* wait 1
+声> 電車[でんしゃ] が 来[き]ます=来る 。 ご注意[ちゅうい] ください 。 | A {電車 train} {来ます is coming}. {ご注意+ください Please take care}. | off
+* wait .8
+[xn2railsshut wide] A one-car train rolls by behind the bar. Chika, on her way to school, is waiting on this side with her bag.
+* noise birds
++ xn2railcar -130 142 100 back id=train
++ xn2bar 62 146 100 back
+akari 190 plain hold=bag,l
+* sound train-pass
+* move train 480 142 in=3
+* wait 1.2
+声> … 本日[ほんじつ] は 。 傘[かさ] を 。 お持[も]ち ください 。 | ...{本日 Today}. {傘 An umbrella}. {お持ち+ください Please take}. | off
+* wait .4
+akari puzzled
+* sound record-scratch
+* wait .8
+千佳> … 傘[かさ] ？ | ...{傘 An umbrella}?
+* titles
+% 原因[げんいん] を 探[さが]す 人[ひと] | The Person Looking for the Cause
+[xn2rails wide cut=wipe] The bar is up. Nagasawa, dressed for work on the line, has finished checking the loudspeaker. The sky is blue from end to end.
+* clock 8:40
+* noise birds
+nagasawa 130 plain from=right by=walk wear=hivis hat=hardhat
+* wait .5
+長沢> 設備[せつび] に 、 異常[いじょう] は なし 。 配線[はいせん] も 、 機械[きかい] も 、 まったく 正常[せいじょう] だ 。 | {異常+なし No faults} in the {設備 equipment}. The {配線 wiring} and the {機械 machine} {だ are} {まったく completely} {正常 normal}.
+akari 262 happy from=right by=run
+千佳> 鉄道[てつどう] の 方[かた] です か ！ あの 声[こえ] 、 また しゃべりました=しゃべる よ 。 | {です Are} (you) {方 someone} from the {鉄道 railroad}?! {あの That} {声 voice} {しゃべりました talked} {また again}!
+[xn2rails mid] Chika is very excited. Nagasawa isn't.
+nagasawa 92 plain wear=hivis hat=hardhat
+akari 248 happy up,up
+長沢> 「 また 」 と いう こと は 、 昨日[きのう] も です か 。 | "{また Again}" {いう+こと means} {昨日 yesterday}, {も too}?
+千佳> 昨日[きのう] は 「 お忘[わす]れ物[もの]=忘れ物 の ない よう 」 。 そう したら=する 、 私[わたし] 、 お弁当[べんとう] を 忘[わす]れて=忘れる いた=いる ん です ！ | {昨日 Yesterday} (it said) "{お忘れ物+ない+よう Don't leave anything behind}". {そう+したら And then} {私 I} {忘れて+いた had forgotten} (my) {お弁当 lunch}!
+千佳> 先週[せんしゅう] は 「 足元[あしもと] に ご注意[ちゅうい] ください 」 。 その 日[ひ] 、 校長先生[こうちょうせんせい] が 階段[かいだん] で 転[ころ]びました=転ぶ 。 | {先週 Last week} (it said) "{ご注意+ください Please watch} (your) {足元 step}". {その+日 That day}, the {校長先生 principal} {転びました fell} on the {階段 stairs}.
+nagasawa puzzled
+長沢> けが は 、 なかった=ない ん です か 。 | Were there {なかった no} {けが injuries}?
+千佳> はい 。 すごく=すごい きれい に 、 座[すわ]りました=座る 。 | {はい Right}. (They) {座りました sat down} {すごく very} {きれい neatly}.
+長沢> … それ は 、 ただ の 偶然[ぐうぜん] でしょう 。 | ...{それ That} {でしょう was probably} {ただ just} a {偶然 coincidence}.
+akari smug
+千佳> じゃあ 、 今日[きょう] 、 雨[あめ] が 降[ふ]ったら=降る ？ | {じゃあ Then} what {雨+降ったら if it rains} {今日 today}?
+* wait .5
+[xn2rails wide] The crossing and the morning sky, without one cloud in it.
+* wait 1
+* mark rain
+長沢> … 降[ふ]る わけ が ありません 。 | ...There's {わけ+ありません no way} (it) {降る will rain}. | off
+* sound rimshot
+* wait .6
+[xn2rails mid] Chika leans closer, and drops her voice to a whisper.
+nagasawa 92 puzzled wear=hivis hat=hardhat
+akari 248 sweat
+* mark machine
+?> 千佳 | もしかして 、 機械[きかい] が 、 自分[じぶん] で 考[かんが]えて=考える 話[はな]して=話す いる ん です か 。 | {もしかして Could it be} that the {機械 machine} is {考えて thinking} for {自分 itself} and {話して+いる talking}? | 長沢
+- right | いいえ 。 機械[きかい] は 、 録音[ろくおん] された=する 言葉[ことば] しか 話[はな]せません=話す 。 | {いいえ No}. A {機械 machine} can {しか only} {話せません say} {録音+された recorded} {言葉 words}.
+- near | いいえ 。 古[ふる]い 機械[きかい] だ から 、 言[い]い間違[まちが]えた ん でしょう 。 | {いいえ No}. (It) {だ is} an {古い old} {機械 machine}, {から so} (it) {でしょう probably} {言い間違えた said the wrong thing}. | 機械[きかい] が 、 「 傘[かさ] 」 と 言[い]い間違[まちが]える ん です か 。 | Does a {機械 machine} {言い間違える mistakenly say} "{傘 umbrella}"?
+- wrong | そう かもしれません 。 長[なが]く=長い 働[はたら]いて=働く 、 話[はな]したく=話す なった=なる ん でしょう 。 | {かもしれません Maybe} {そう so}. After {働いて working} so {長く long}, (it) {でしょう probably} {なった started} {話したく wanting to talk}. | えっ 、 鉄道[てつどう] の 人[ひと] が 、 それ を 信[しん]じる ん です か 。 | {えっ What}, a {鉄道 railroad} {人 person} {信じる believes} {それ that}?
+* wait .6
+千佳> と いう こと は 、 だれ か が … 。 | {いう+こと That means} {だれ+か somebody}...
+* sound school-bell
+akari shock
+千佳> あっ 、 遅刻[ちこく] ！ | {あっ Ah}, (I) am {遅刻 late}!
+akari offR by=run
+* wait .6
+% 自転車屋[じてんしゃや] の 野村[のむら]さん | Nomura from the Bicycle Shop
+[xn2bikeshop wide] A bicycle shop beside the line. Wheels hang from the ceiling, and there's a shelf full of old cassettes. Nomura is wiping his hands.
+* clock 11:00
+* noise none
+nomura 196 happy
+nagasawa 84 plain from=left by=walk wear=hivis hat=hardhat
+* wait .4
+長沢> すみません 。 踏切[ふみきり] の 放送[ほうそう] の こと で 、 お話[はなし] を うかがいたい=伺う の です が 。 | {すみません Excuse me}. (I) {うかがいたい would like to ask} {こと about} the {放送 announcements} at the {踏切 crossing}.
+野村> ああ 、 あれ ね 。 いい 声[こえ] だろう 。 三十年[さんじゅうねん] 、 毎日[まいにち] 聞[き]いて=聞く いる よ 。 | {ああ Ah}, {あれ that}. {いい Nice} {声 voice}, {だろう right}? (I) {聞いて+いる have heard} (it) {毎日 every day} for {三十年 thirty years}.
+[xn2bikeshop mid] Nomura answers a little too quickly. Behind Nagasawa, the cassettes stand in neat rows.
+nagasawa 130 plain wear=hivis hat=hardhat
+nomura 262 sweat
+長沢> 最近[さいきん] 、 変[か]わった=変わる こと は ありません でした か 。 | Has {変わった+こと anything unusual} {ありません+でした happened} {最近 lately}?
+野村> 変[か]わった=変わる こと ？ いや 、 何[なに]も 。 … 傘[かさ] が よく 売[う]れる=売る くらい だ ね 。 | {変わった+こと Anything unusual}? {いや No}, {何も nothing}. ...{くらい Only} that {傘 umbrellas} {売れる sell} {よく well}.
+長沢> 自転車屋[じてんしゃや]さん で 、 傘[かさ] を ？ | {傘 Umbrellas}, at a {自転車屋さん bicycle shop}?
+nomura happy
+野村> 最近[さいきん] 、 始[はじ]めた=始める ん だ 。 あの 放送[ほうそう] の おかげ で 、 大人気[だいにんき] だ よ 。 | (I) {始めた started} {最近 recently}. {おかげ Thanks} to {あの those} {放送 announcements}, (they) {だ#2 are} {大人気 very popular}.
+* wait .6
+nomura sweat
+野村> … いや 、 私[わたし] じゃ ない よ 。 | ...{いや No}, (it) {じゃ+ない isn't} {私 me}.
+長沢> まだ 、 何[なに]も 言[い]って いません=いる 。 | (I) {言って+いません haven't said} {何も anything} {まだ yet}.
+* sound rimshot
+[xn2bikeshop wide] Nagasawa has turned to look at the cassettes. Nomura steps in front of them, rather fast.
+nagasawa 200 puzzled wear=hivis hat=hardhat
+nomura 290 shock
+* wait .3
+nomura 90 sweat by=run
+長沢> あの 棚[たな] の テープ は 、 何[なん] です か 。 | {何 What} {です are} the {テープ tapes} on {あの that} {棚 shelf}?
+野村> ああ 、 これ は … 古[ふる]い 音楽[おんがく] だ よ 。 古[ふる]すぎて=古い 、 もう だれ も 聞[き]かない=聞く 。 | {ああ Oh}, {これ this} {だ is}... {古い old} {音楽 music}. (It) is {古すぎて so old} that {だれ nobody} {聞かない listens} {もう any more}.
+[xn2bikeshop mid] Nomura changes the subject.
+nomura 92 sweat
+nagasawa 248 puzzled wear=hivis hat=hardhat
+野村> それ より 、 傘[かさ] は 持[も]って=持つ いる の か 。 今日[きょう] は 降[ふ]る よ 。 | {それ+より More importantly}, do (you) {持って+いる have} an {傘 umbrella}? (It) {降る will rain} {今日 today}.
+nagasawa puzzled
+長沢> 天気予報[てんきよほう] は 、 晴[は]れ=晴れる です が 。 | The {天気予報 forecast} {です is} for {晴れ sun}, {が though}.
+nomura smug
+野村> 膝[ひざ] が 、 痛[いた]い ん だ 。 雨[あめ] の 前[まえ] は 、 必[かなら]ず ね 。 | (My) {膝 knee} {痛い hurts}. {必ず Always}, {前 before} {雨 rain}.
+* sound cloth
+* wait .5
+nomura smug down,hold hold=xn2umbshut,r
+野村> 持[も]って=持つ いき=行く なさい 。 返[かえ]す の は 、 いつ でも いい から 。 | {持って+いき+なさい Take} (this). {いつ+でも Any time} is {いい fine} for {返す returning} (it).
+長沢> いえ 、 けっこう です 。 この 空[そら] で 、 降[ふ]る はず が ありません から 。 | {いえ+けっこう No, thank you}. With {この this} {空 sky}, (it) {はず+ありません can't} {降る rain}.
+* wait 1
+[xn2railsrain wide weather=rain cut=wipe] Later that day, it's pouring. Chika walks past under an umbrella, looking delighted. Nagasawa stands in the rain without one.
+* clock 16:00
+* noise heavy-rain
+* sound thunder
+nagasawa 130 tired wear=hivis hat=hardhat
+akari 292 smug umb,down hold=umbrella,l
+* wait 1.5
+akari 210 smug by=walk
+* wait .6
+千佳> … お持[も]ち ください 、 って 言[い]った=言う の に 。 | ...(It) {言った said} "{お持ち+ください please take}", {の+に though}.
+nagasawa sweat
+千佳> 一緒[いっしょ] に 、 入[はい]ります=入る か 。 | Would (you) like to {入ります get under} {一緒 together}?
+長沢> … お願[ねが]い します=する 。 | ...{お願い+します Yes, please}.
+* wait .5
+[xn2railsrain mid weather=rain] They stand side by side. Only half of each of them is dry.
+* noise heavy-rain
+nagasawa 110 tired wear=hivis hat=hardhat
+akari 226 happy umb,down hold=umbrella,l
+千佳> 明日[あした] は 、 何[なん] て 言[い]う ん でしょう ね 。 | (I) wonder {何 what} (it) {言う will say} {明日 tomorrow}.
+長沢> 明日[あした] は 、 もう 言[い]いません=言う 。 私[わたし] が 直[なお]します=直す から 。 | {明日 Tomorrow} (it) {言いません won't talk} {もう any more}. {私 I} {直します will fix} (it).
+akari puzzled
+千佳> 直[なお]す … ？ だって 、 どこ も 壊[こわ]れて=壊れる いない=いる ん でしょう ？ | {直す Fix} (it)...? {だって But} {どこ+も nothing} {壊れて+いない is broken}, {でしょう right}?
+* wait .8
+nagasawa puzzled
+長沢> … それ は 、 そう です が 。 | ...{それ That} {です is} {そう true}, {が but}...
+* wait 1
+% 三[みっ]つ の 音[おと] | Three Sounds
+[office wide] Back at the railroad's office. Nagasawa, wrapped up warm, is listening to the recording on a laptop, again and again.
+* clock 18:00
+* noise none
++ desk 210 168 90
++ laptop 210 148 60
+nagasawa 130 plain wear=blanket
+* sound switch-on
+声> 本日[ほんじつ] は 。 傘[かさ] を 。 お持[も]ち ください 。 | {本日 Today}. {傘 An umbrella}. {お持ち+ください Please take}. | off
+* wait .4
+長沢> … おかしい 。 一[ひと]つ の 文[ぶん] な の に 、 声[こえ] の 高[たか]さ が 、 少[すこ]し ずつ 違[ちが]う 。 | ...{おかしい Strange}. (It) is {一つ one} {文 sentence}, {の#2+に yet} the {高さ pitch} of the {声 voice} {違う varies} {少し slightly} from {ずつ part to part}.
+[tabletop close] The recording as a picture of its sound. It falls into three pieces, and the noise behind each of them is different.
++ xn2soundwave 170 112 170
+* mark wave
+* noise cicadas
+* wait .5
+長沢> 「 本日[ほんじつ] は 」 の 後[うし]ろ で 、 セミ が 鳴[な]いて いる 。 「 傘[かさ] を 」 の 後[うし]ろ は 、 雨[あめ] の 音[おと] 。 | {後ろ Behind} "{本日 today}", {セミ cicadas} {鳴いて+いる are singing}. {後ろ#2 Behind} "{傘 an umbrella}", the {音 sound} of {雨 rain}. | off
+長沢> 「 お持[も]ち ください 」 は 、 人[ひと] が おおぜい いる 場所[ばしょ] だ 。 | "{お持ち+ください Please take}" {だ is} a {場所 place} with {おおぜい a lot} of {人 people}. | off
+* wait .6
+[office close] Nagasawa's eyes open wide.
+nagasawa C shock wear=blanket
+* sound ding
+長沢> 別々[べつべつ] の 日[ひ] に 録音[ろくおん] した=する 言葉[ことば] を 、 だれ か が つないだ ん だ 。 | {だれ+か Somebody} {つないだ joined together} {言葉 words} {録音+した recorded} on {別々 different} {日 days}.
+nagasawa puzzled
+長沢> こんな に きれい に つなぐ に は 、 何時間[なんじかん] も かかった はず だ 。 … たった 一言[ひとこと] の ため に 。 | {つなぐ Joining} (them) {こんな this} {きれい neatly} {はず must} have {かかった taken} {何時間 hours}. ...{ため For} {たった just} {一言 one phrase}.
+* wait .8
+?? 長沢[ながさわ]さん は 、 なぜ 言葉[ことば] が つながれた もの だ と わかった の です か 。 | 言葉[ことば] の 後[うし]ろ の 音[おと] が 、 一[ひと]つ ずつ 違[ちが]って=違う いた=いる から です 。 | 三[さん]人[にん] の 違[ちが]う 人[ひと] が 、 順番[じゅんばん] に 話[はな]して=話す いた=いる から です 。 | 野村[のむら]さん が 、 つないだ こと を 教[おし]えて=教える くれた=くれる から です 。
+= wave | Cicadas, then rain, then a crowd. Nobody can say one sentence in three places. | How did Nagasawa know that the words had been joined together?
+^ 「 本日[ほんじつ] は 」 に は セミ の 声[こえ] 、 「 傘[かさ] を 」 に は 雨[あめ] の 音[おと] が 入[はい]って いました 。 一度[いちど] に 録音[ろくおん] した の なら 、 同[おな]じ 音[おと] が 続[つづ]く はず です 。
+[office mid] Nagasawa is on the phone, standing very straight. The voice at the other end is loud enough to hear across the room.
+* sound phone-ring
+nagasawa 170 sweat down,ear hold=phone,r
+課長> 長沢[ながさわ]さん 。 あの 放送[ほうそう] 、 苦情[くじょう] に なる 前[まえ] に 何[なん]とか して くれ 。 | {長沢さん Nagasawa}. {何とか+して+くれ Do something} about {あの that} {放送 announcement} {前 before} (it) {なる turns} into a {苦情 complaint}. | phone
+長沢> 苦情[くじょう] は 、 一件[いっけん] も 来[き]て=来る いません=いる 。 お礼[れい] なら 、 三件[さんけん] 来[き]ました=来る が 。 | {一件+も Not one} {苦情 complaint} {来て+いません has come}. {三件 Three} {お礼 thank-you notes} {来ました have come}, {が though}.
+課長> お礼[れい] ？ … いや 、 とにかく 、 止[と]めれば=止める いい ん だ 。 | {お礼 Thank-you notes}? ...{いや No}, {とにかく anyway}, (you) just have to {止めれば stop} (it). | phone
+* wait .8
+[office wide] The section chief has come in person. He has his arms folded, and he isn't pleased.
+nagasawa 110 sweat
+boss 250 angry cross
+* mark chief
+?> 課長 | ただ の 故障[こしょう] だろう ？ 今夜[こんや] 、 止[と]められる=止める ね ？ | {ただ Just} a {故障 fault}, {だろう right}? (You) {止められる can stop} (it) {今夜 tonight}, {ね right}? | 長沢
+- right | 止[と]める 前[まえ] に 、 もう 少[すこ]し 調[しら]べさせて=調べる いただけません=いただく か 。 | {前 Before} {止める stopping} (it), {いただけません may} (I) {調べさせて investigate} {もう+少し a little more}?
+- near | 止[と]められない=止める こと は ない の です が … 。 | {こと+ない It isn't} that (I) {止められない can't stop} (it), {が but}... | つまり 、 止[と]められる=止める ん だ ね 。 それ で 、 何[なに] が 言[い]いたい=言う ん だ 。 | {つまり In other words}, (you) {止められる can}. {それ+で So} {何 what} do (you) {言いたい want to say}?
+- wrong | 承知[しょうち] しました=する 。 今夜[こんや] 、 止[と]めます=止める 。 | {承知+しました Understood}. (I) {止めます will stop} (it) {今夜 tonight}. | うん 。 早[はや]く て 助[たす]かる よ 。 | {うん Yes}. {早く Quick}, and {助かる a big help}.
+&= good | もう 少[すこ]し だけ | Just a Little More | 〜させていただけませんか asks for permission, and makes it easy to say yes. 止められないことはない only means "I could, if I had to".
+^ 「 調[しら]べさせて いただけません か 」 は 、 「 私[わたし] が 調[しら]べて も いい です か 」 を とても 丁寧[ていねい] に 言[い]った 形[かたち] です 。 はっきり 断[ことわ]らず に 、 自分[じぶん] の 希望[きぼう] を 伝[つた]える こと が できます 。
+[office wide] The section chief sighs, and looks out of the window.
+nagasawa 110 plain
+boss 250 tired
+課長> … 今月[こんげつ] いっぱい だ ぞ 。 | ...{いっぱい Until the end} of {今月 this month}.
+boss sweat
+課長> それ から 、 その … 明日[あした] の 天気[てんき] は 、 何[なん] と 言[い]って いた=いる ？ | {それ+から And}, {その er}... {何 what} did (it) {言って+いた say} about {明日 tomorrow's} {天気 weather}?
+* sound rimshot
+&= oops | 静[しず]か な 朝[あさ] | A Quiet Morning | 承知しました closes the matter. Nagasawa had a question of their own, and 調べさせていただけませんか would have kept it open.
+^ 「 承知[しょうち] しました 」 と 言[い]う と 、 話[はなし] は そこ で 終[お]わって しまいます 。 まだ 知[し]りたい こと が ある とき は 、 「 〜 させて いただけません か 」 が 使[つか]えます 。
+[xn2rails wide] The next morning. The bell rings, the train has gone, and nothing else is said. Chika and Nomura both look up at the loudspeaker, waiting.
+* noise birds
+akari 150 puzzled
+nomura 250 puzzled
+nagasawa 60 sweat wear=hivis hat=hardhat
+* wait 1.5
+長沢> … やはり 、 もう 一度[いちど] 、 つけます=つける 。 | ...(I) {つけます will switch} (it) {つけます on} {もう+一度 again} {やはり after all}.
+akari happy
+nomura happy
+* sound switch-on
+* wait .6
+&= always
+% 最終電車[さいしゅうでんしゃ] の 後[あと] | After the Last Train
+[xn2railsnight wide cut=fade] Night. The last train has gone. Nagasawa is packing up at the crossing, and the window of the bicycle shop is still lit.
+* clock 23:50
+* noise crickets
+nagasawa 150 tired wear=hivis hat=hardhat
+* wait .8
+長沢> だれ が 、 何[なん] の ため に 。 … そして 、 だれ に 向[む]けて 。 | {だれ Who}, and {何+ため what for}? ...{そして And} {向けて meant for} {だれ#2 whom}?
+* wait 1
+* noise none
+* sound switch-on
+* wait .8
+[xn2nightsky close] The loudspeaker, by itself, at ten to midnight.
++ xn2hornname 190 120 150
+* mark name
+声> 長沢[ながさわ] 。 … さん 。 お疲[つか]れさま でした 。 | {長沢 Nagasawa}. ...{さん San}. {お疲れさま+でした Thank you for your hard work}. | off
+* wait 1.2
+[xn2railsnight close] Nagasawa doesn't move.
+nagasawa C shock wear=hivis hat=hardhat
+* sound heartbeat
+* wait 1
+長沢> 私[わたし] の 名前[なまえ] … 。 そんな 録音[ろくおん] が 、 ある わけ が … 。 | {私 My} {名前 name}... There's {わけ no way} {そんな such} a {録音 recording}...
+* wait .8
+nagasawa puzzled
+長沢> … いや 、 ある 。 「 長沢[ながさわ] 」 は 、 この 線[せん] の 駅名[えきめい] だ 。 | ...{いや No}, there {ある is}. "{長沢 Nagasawa}" {だ is} a {駅名 station name} on {この this} {線 line}.
+* wait 1
+[xn2railsdark wide] The light in the bicycle shop has just gone out. Nagasawa turns to look.
+* sound switch-off
+nagasawa 150 puzzled back=1 wear=hivis hat=hardhat
+* wait 1.5
+&= next | セミ が 三匹[さんびき] | Three Cicadas
+[xn2rails mid] Chika holds up a phone to record the crossing. Her hand is shaking a little.
+* noise birds
+akari 170 sweat down,hold hold=phone,r
+* wait .6
+千佳> 私[わたし] 、 あの 声[こえ] を 、 どこ か 別[べつ] の 場所[ばしょ] でも 聞[き]いた=聞く こと が ある 気[き] が する ん です 。 | {私 I} {気+する feel} (I) {聞いた+こと+ある have heard} {あの that} {声 voice} in {どこ+か some} {別 other} {場所 place}, {でも too}.
+? 「 降[ふ]る わけ が ありません 」 と 言[い]った=言う とき 、 長沢[ながさわ]さん は どう 思[おも]って=思う いました=いる か 。 | 絶対[ぜったい] に 雨[あめ] は 降[ふ]らない=降る と 思[おも]って=思う いました=いる 。 | たぶん 雨[あめ] が 降[ふ]る だろう と 思[おも]って=思う いました=いる 。 | 雨[あめ] が 降[ふ]る 理由[りゆう] を 知[し]りたい=知る と 思[おも]って=思う いました=いる 。
+= rain | 〜わけがない is "there's no way". By four o'clock, they were wet through. | What did Nagasawa think when they said 降るわけがありません?
+^ 「 〜 わけ が ない 」 は 、 「 絶対[ぜったい] に 〜 ない 」 と 強[つよ]く 思[おも]う とき に 使[つか]います 。 空[そら] が 青[あお]かった ので 、 長沢[ながさわ]さん は 傘[かさ] も 断[ことわ]りました 。
+? 課長[かちょう] が 放送[ほうそう] を 止[と]めたい=止める の は 、 なぜ です か 。 | 苦情[くじょう] が 来[く]る と 、 困[こま]る から です 。 | 電車[でんしゃ] の 時間[じかん] が 、 遅[おく]れて=遅れる いる から です 。 | 雨[あめ] の 予報[よほう] が 、 外[はず]れた=外れる から です 。
+= chief | No complaint had come, only three thank-you notes. He was worried about one that didn't exist yet. | Why did the section chief want the announcement switched off?
+^ 課長[かちょう] は 、 「 苦情[くじょう] に なる 前[まえ] に 」 と 言[い]って いました 。 でも 、 本当[ほんとう] は 苦情[くじょう] は 一件[いっけん] も なく 、 お礼[れい] が 三件[さんけん] 来[き]て いました 。
+? 放送[ほうそう] が 長沢[ながさわ]さん の 名前[なまえ] を 言[い]えた=言う の は 、 なぜ です か 。 | 同[おな]じ 名前[なまえ] の 駅[えき] が あり=ある 、 録音[ろくおん] が 残[のこ]って=残る いた=いる から です 。 | 長沢[ながさわ]さん が 、 自分[じぶん] で 名前[なまえ] を 録音[ろくおん] した=する から です 。 | 機械[きかい] が 、 人[ひと] の 名前[なまえ] を 覚[おぼ]えた=覚える から です 。
+= name | The old tapes are full of station names. Somebody found the one that fitted. | How could the voice say Nagasawa's name?
+^ 声[こえ] は 、 昔[むかし] 録音[ろくおん] した 言葉[ことば] しか 話[はな]せません 。 「 長沢[ながさわ] 」 と いう 駅[えき] の 案内[あんない] から 、 名前[なまえ] の 部分[ぶぶん] だけ を 取[と]った の でしょう 。
+~ 〜わけがない says "no way". 〜ないことはない is a very unwilling "well, I could". And 〜させていただけませんか asks to be allowed to do something yourself.
+^ 「 〜 わけ が ない 」 は 強[つよ]い 否定[ひてい] です 。 「 〜 ない こと は ない 」 は 、 「 できる が 、 あまり したく ない 」 と いう 気持[きも]ち を 表[あらわ]します 。

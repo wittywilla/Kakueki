@@ -38,7 +38,7 @@
         "かんかく",
         "かんがく",
         "かんしょく",
-        "かんじ"
+        "がんかく"
       ],
       "answer": 0,
       "explain": "感覚 is かんかく, feeling in part of your body, and the second か isn't voiced. かんしょく is 感触, how something feels when you touch it."
@@ -69,7 +69,7 @@
         "ようせい"
       ],
       "answer": 1,
-      "explain": "詳細 is しょうさい, the details. The right-hand part of 詳 is よう in 洋 and 様, so it's easy to fall for ようさい."
+      "explain": "詳細 is しょうさい, the details. The right-hand part, 羊, is よう, as in 洋, so it's easy to fall for ようさい."
     },
     {
       "id": "n2b-l-06",
@@ -103,15 +103,15 @@
       "id": "n2b-l-08",
       "section": "language",
       "type": "orthography",
-      "stem": "明日、第一希望の会社の<u>めんせつ</u>を受ける。",
+      "stem": "計画を立てる前に、現在の状況を正確に<u>はあく</u>する必要がある。",
       "options": [
-        "面説",
-        "面設",
-        "面接",
-        "面摂"
+        "把屋",
+        "波握",
+        "把握",
+        "波屋"
       ],
       "answer": 2,
-      "explain": "めんせつ, an interview, is 面接, and 接 means to come into contact. You'll find 設 in 設備 and 説 in 説明, and they're both せつ too."
+      "explain": "はあく, getting a firm grasp of something, is 把握. Both kanji have the hand radical, because you're getting hold of something. 握 is also in 握る (にぎる), to grip. 波 is は too, but it means a wave."
     },
     {
       "id": "n2b-l-09",
@@ -209,21 +209,21 @@
         "そらす"
       ],
       "answer": 3,
-      "explain": "話をそらす means to change the subject because you don't want to talk about it. くずす is for breaking the shape of something, or for falling ill, as in 体調をくずす."
+      "explain": "話をそらす means to change the subject because you don't want to talk about it. くずす is for breaking the shape of something, or for getting sick, as in 体調をくずす."
     },
     {
       "id": "n2b-l-16",
       "section": "language",
       "type": "context",
-      "stem": "隣の部屋の話し声が気になって、仕事に（　）できない。",
+      "stem": "人手が足りず、毎日の業務にまで（　）が出ている。",
       "options": [
-        "集中",
-        "注目",
-        "中心",
-        "密集"
+        "支障",
+        "故障",
+        "中断",
+        "妨害"
       ],
       "answer": 0,
-      "explain": "〜に集中する means to concentrate on something. 注目する takes に as well, but it means your attention goes to something interesting. It isn't about getting on with your work."
+      "explain": "支障が出る means something gets in the way of your work, so it doesn't run as it should. 故障 is only for machines that break down, and 妨害 is when somebody deliberately gets in the way."
     },
     {
       "id": "n2b-l-17",
@@ -257,29 +257,29 @@
       "id": "n2b-l-19",
       "section": "language",
       "type": "context",
-      "stem": "仕事と生活の（　）を保つために、残業を減らすことにした。",
+      "stem": "材料の質だけは絶対に（　）できないと、その職人は言った。",
       "options": [
-        "サービス",
-        "スピーチ",
-        "トレーニング",
-        "バランス"
+        "承認",
+        "一致",
+        "遠慮",
+        "妥協"
       ],
       "answer": 3,
-      "explain": "バランスを保つ means to keep a balance between two things, like work and home life here. You can't \"keep\" any of the other three between two things."
+      "explain": "妥協 is settling for less than you wanted, so 妥協できない means they won't accept anything but the best. 承認 is official approval, and it's for plans and requests, not for standards you hold yourself to."
     },
     {
       "id": "n2b-l-20",
       "section": "language",
       "type": "paraphrase",
-      "stem": "彼の自慢話には、もう<u>うんざりしている</u>。",
+      "stem": "会議の資料には、<u>あらかじめ</u>目を通しておいてください。",
       "options": [
-        "すっかりいやになっている",
-        "とても感心している",
-        "すっかり慣れている",
-        "少し驚いている"
+        "前もって",
+        "念入りに",
+        "できるだけ",
+        "もう一度"
       ],
       "answer": 0,
-      "explain": "うんざりする means you're fed up. すっかり慣れている means you're completely used to it. That's neutral, so it doesn't say you've had enough."
+      "explain": "あらかじめ means in advance, just like 前もって. 念入りに means thoroughly. That would be good advice too, but it's about how carefully you read, not when."
     },
     {
       "id": "n2b-l-21",
@@ -299,15 +299,15 @@
       "id": "n2b-l-22",
       "section": "language",
       "type": "paraphrase",
-      "stem": "話し合いは、<u>およそ</u>二時間で終わった。",
+      "stem": "まず、<u>大まかな</u>予定を立ててみましょう。",
       "options": [
-        "ちょうど",
-        "だいたい",
-        "わずか",
-        "ようやく"
+        "正確な",
+        "だいたいの",
+        "無理のない",
+        "長期間の"
       ],
       "answer": 1,
-      "explain": "およそ means \"roughly\", so it's だいたい. ちょうど would mean exactly two hours."
+      "explain": "大まか means rough, without the details, so it's だいたいの. 正確な, exact, is the opposite. A rough plan might cover a long time, but the word doesn't say so."
     },
     {
       "id": "n2b-l-23",
@@ -349,7 +349,7 @@
         "途中で忘れ物に気づき、急いで家に引き返した。"
       ],
       "answer": 3,
-      "explain": "引き返す is when you turn round and go back yourself. It isn't for giving something back. You take a book back (返す), you reply to someone (返事をする), and you put something back how it was (戻す)."
+      "explain": "引き返す is when you turn around and go back yourself. It isn't for giving something back. You take a book back (返す), you reply to someone (返事をする), and you put something back how it was (戻す)."
     },
     {
       "id": "n2b-l-26",
@@ -397,15 +397,15 @@
       "id": "n2b-l-29",
       "section": "language",
       "type": "grammar",
-      "stem": "今日は大事な試験があるので、少しくらい熱があっても休む（　）。",
+      "stem": "あの映画の最後の場面は、何度見ても（　）。",
       "options": [
-        "おそれがある",
-        "にすぎない",
-        "わけにはいかない",
-        "ほかない"
+        "泣きようがない",
+        "泣くまでもない",
+        "泣かずにはいられない",
+        "泣くにすぎない"
       ],
       "answer": 2,
-      "explain": "〜わけにはいかない means you can't really do it, given your situation. ほかない means \"there's nothing else for it\", so it would say the opposite."
+      "explain": "〜ずにはいられない means you can't help doing it: you cry every time, whether you want to or not. 〜までもない means there's no need to, and 〜ようがない means there's no way to, even if you wanted."
     },
     {
       "id": "n2b-l-30",
@@ -439,7 +439,7 @@
       "id": "n2b-l-32",
       "section": "language",
       "type": "grammar",
-      "stem": "このまま雨が降り続けば、川の水があふれ（　）。",
+      "stem": "こんな乱暴な運転を続けていると、大きな事故を起こし（　）。",
       "options": [
         "かねない",
         "かねる",
@@ -447,7 +447,7 @@
         "ようがない"
       ],
       "answer": 0,
-      "explain": "かねない warns you that something bad could happen. かねる looks similar, but it's the other way round: it means you can't bring yourself to do something."
+      "explain": "かねない warns you that something bad could happen. かねる looks similar, but it's the other way around: it means you can't bring yourself to do something."
     },
     {
       "id": "n2b-l-33",
@@ -509,15 +509,15 @@
       "id": "n2b-l-37",
       "section": "language",
       "type": "grammar",
-      "stem": "あんな失礼な店員のいる店には、もう二度と（　）。",
+      "stem": "また約束を破られた。もう彼の言うことなど、絶対に（　）。",
       "options": [
-        "行くことか",
-        "行くことだ",
-        "行くものか",
-        "行きかねない"
+        "信じることか",
+        "信じることだ",
+        "信じるものか",
+        "信じかねない"
       ],
       "answer": 2,
-      "explain": "〜ものか is a firm \"no way\": \"I'm never going there again!\" ことか shows strong feeling with a question word like どんなに, but it isn't a refusal."
+      "explain": "〜ものか is a firm \"no way\": \"I'm never going to believe him again!\" ことか shows strong feeling with a question word like どんなに, but it isn't a refusal. ことだ gives advice."
     },
     {
       "id": "n2b-l-38",
@@ -602,7 +602,7 @@
         "と思ってほしかったからだ"
       ],
       "answer": 1,
-      "explain": "This sentence tells you why the writer didn't get people who queue: it just seemed a waste of time. とは思わなかったからだ would mean the writer didn't think it was a waste, and that's the opposite."
+      "explain": "This sentence tells you why the writer didn't get people who stand in line: it just seemed a waste of time. とは思わなかったからだ would mean the writer didn't think it was a waste, and that's the opposite."
     },
     {
       "id": "n2b-l-44",
@@ -617,7 +617,7 @@
         "あるいは"
       ],
       "answer": 0,
-      "explain": "They had a nice chat in the queue, so the hour flew by. こうして, \"and so\", links the two. それなのに means \"even so\", so you'd need something that clashes with a nice chat."
+      "explain": "They had a nice chat in line, so the hour flew by. こうして, \"and so\", links the two. それなのに means \"even so\", so you'd need something that clashes with a nice chat."
     },
     {
       "id": "n2b-l-45",
@@ -647,22 +647,22 @@
         "家族とゆっくり過ごす"
       ],
       "answer": 2,
-      "explain": "At first the writer called the wait a waste, but then they found something fun hidden in it. So it's time that only looks wasted. They chatted with strangers in the queue, so 一人で静かに過ごす doesn't fit."
+      "explain": "At first the writer called the wait a waste, but then they found something fun hidden in it. So it's time that only looks wasted. They chatted with strangers in line, so 一人で静かに過ごす doesn't fit."
     },
     {
       "id": "n2b-r-01",
       "section": "reading",
       "type": "short-passage",
       "stem": "このお知らせの内容と合っているものはどれか。",
-      "passage": "入居者の皆様\n\n水道設備の清掃について\n\n六月十二日（木）の十時から十五時まで、建物の水道設備の清掃を行います。この間、全室で水が使えません。必要な方は、前もって水をためておいてください。\n作業後、初めのうちは色のついた水が出ることがあります。しばらく流して、透明になってからお使いください。\n作業は雨天でも行います。お部屋に入ることはありませんので、お留守でもかまいません。エレベーターは通常どおり動きます。\n\n管理事務所",
+      "passage": "入居者の皆様\n\n宅配ボックスの設置について\n\n六月十日より、一階の入り口に宅配ボックスを設置します。お留守の間に届いた荷物を受け取ることができ、利用に料金はかかりません。荷物が届くと、番号を書いた紙が郵便受けに入りますので、その番号でボックスを開けてください。\n二日を過ぎても受け取りがない場合、荷物は管理事務所でお預かりします。なお、冷蔵や冷凍の品物は入れられません。これまでどおり、配達の人に直接ご連絡ください。\n工事のため、六月八日と九日は正面の入り口が使えません。裏口をご利用ください。\n\n管理事務所",
       "options": [
-        "雨が降った場合、作業は別の日に行われる。",
-        "作業の間、住民は自分の部屋にいなければならない。",
-        "作業が終わったら、少し水を流してから使ったほうがよい。",
-        "作業の間は、エレベーターも使えなくなる。"
+        "ボックスで荷物を受け取るには、毎回料金を払う必要がある。",
+        "冷凍の食品も、ボックスに入れてもらうことができる。",
+        "二日以内に取り出さなかった荷物は、管理事務所に移される。",
+        "ボックスの工事の間は、建物に出入りすることができない。"
       ],
       "answer": 2,
-      "explain": "You might get coloured water at first, so the notice says to let it run for a while. It also says the work goes ahead even if it rains, and nobody has to be at home."
+      "explain": "If you haven't picked up your package after two days, the building office looks after it for you. Using the box is free, frozen food can't go in it, and during the work you can still get in through the back door."
     },
     {
       "id": "n2b-r-02",
@@ -687,7 +687,7 @@
       "passage": "株式会社みどり家具\n営業部　西田様\n\nいつもお世話になっております。\n先日は、事務机の見積書をお送りいただき、ありがとうございました。その後、社内で検討しましたところ、来春の増員に備えて、机の数を二十台から三十台に増やすことになりました。\nつきましては、お手数ですが、三十台の場合の金額で、もう一度見積書をお送りいただけないでしょうか。色と納品の時期は、前にお伝えしたとおりで変更ありません。\nよろしくお願いいたします。\n\n東洋産業　総務部　石井",
       "options": [
         "注文した机の色を変えてもらうこと",
-        "注文した机を早く届けてもらうこと",
+        "注文した机を、予定より早く会社に届けてもらうこと",
         "注文を取り消す方法を教えてもらうこと",
         "机の数を変えて、見積書を作り直してもらうこと"
       ],
@@ -713,46 +713,46 @@
       "id": "n2b-r-05",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "在宅勤務を始めて三か月後、筆者はどのような状態だったか。",
-      "passage": "勤め先が在宅勤務を認めるようになり、私は週に四日、自宅で働くことになった。片道一時間半の通勤から解放されると聞いて、初めは大喜びした。浮いた三時間で、本を読み、運動をし、家族とゆっくり食事をする。そんな生活を思い描いていた。\n\nところが、三か月たってみると、本は一冊も読み終えていなかった。朝は始業の直前まで寝ているし、夜は夜で、仕事をいつやめればよいのかわからず、だらだらと続けてしまう。食事中も仕事のことが頭を離れない。時間は増えたはずなのに、休んだ気がしないのである。\n\n考えてみると、あの満員電車は、ただ体を運ぶだけのものではなかったらしい。朝の電車で少しずつ「会社の自分」になり、帰りの電車で「家の自分」に戻る。つらいとばかり思っていた時間が、実は気持ちを切り替える役目を果たしていたのだ。\n\nそこで私は、始業前と終業後に、近所を二十分歩くことにした。行き先はない。いわば、自分のために作った短い通勤である。おかげで、夕食のときには仕事を忘れられるようになった。三時間のうちの四十分を失ったわけだが、残りの時間は、ようやく本当に自分のものになった。",
+      "stem": "深い湖の魚が、冬を越すことができるのはなぜか。",
+      "passage": "水に入れた氷が浮くのを見て、不思議に思う人はほとんどいないだろう。しかし、多くの物質は、液体から固体になると体積が減る。同じ大きさで比べれば重くなるので、固体は液体の中に沈む。ところが、水は、凍ると体積が一割ほど増えるという、例外的な性質を持っているのだ。\n\nこの性質は、寒い地方の生き物にとって大きな意味を持つ。水は、四度前後のときに最も重くなる。気温が下がると、湖の表面の水は冷やされて沈んでいくが、四度を下回ると、今度は軽くなって表面にとどまり、やがて氷になる。氷は浮いたまま湖を覆い、下の水から熱が逃げるのを遅らせる。そのため、深い湖なら、底のほうの水は冬の間も凍らずに残り、魚はそこで春を待つことができる。もし氷が水に沈むとしたら、湖は底から凍っていき、多くの生き物は冬を越せないに違いない。\n\n一方で、同じ性質が人間を困らせることもある。寒い朝に水道管が破裂するのは、中の水が凍って膨らむからだ。岩の割れ目に入った水も、凍るたびに割れ目を広げ、長い年月をかけて岩を砕いていく。だが、それがなければ、植物を育てる土ができるまでに、もっと長い時間がかかっただろう。\n\n都合がよいとか悪いとかいうのは、人間の側の見方にすぎない。水は、いつも同じ性質に従っているだけである。身近すぎて見過ごしている現象の中にも、自然の仕組みを知る手がかりが隠れているのだ。",
       "options": [
-        "読みたい本が多すぎて、仕事が進まなかった。",
-        "仕事と休みの区別がつかず、休んだ気がしなかった。",
-        "通勤がなくなり、家族とゆっくり食事を楽しんでいた。",
-        "会社の人に会えず、寂しさを感じていた。"
+        "底のほうの水が、表面の水より先に温まるから",
+        "氷が表面を覆い、底の水が凍らずに残るから",
+        "氷が底に沈んで、冷たい水を押し上げるから",
+        "水が凍るときに、体積が一割ほど減るから"
       ],
       "answer": 1,
-      "explain": "In the second paragraph, work dragged on into the night and was still on the writer's mind at meals, so they never felt rested. Relaxed family meals were only what they'd imagined at the start."
+      "explain": "Ice floats, so it covers the lake and slows down the heat escaping from the water below. Near the bottom it never freezes, and the fish wait there for spring. If ice sank, the lake would freeze from the bottom up. Water gets bigger when it freezes, not smaller."
     },
     {
       "id": "n2b-r-06",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「本当に自分のものになった」とあるが、それはなぜか。",
-      "passage": "勤め先が在宅勤務を認めるようになり、私は週に四日、自宅で働くことになった。片道一時間半の通勤から解放されると聞いて、初めは大喜びした。浮いた三時間で、本を読み、運動をし、家族とゆっくり食事をする。そんな生活を思い描いていた。\n\nところが、三か月たってみると、本は一冊も読み終えていなかった。朝は始業の直前まで寝ているし、夜は夜で、仕事をいつやめればよいのかわからず、だらだらと続けてしまう。食事中も仕事のことが頭を離れない。時間は増えたはずなのに、休んだ気がしないのである。\n\n考えてみると、あの満員電車は、ただ体を運ぶだけのものではなかったらしい。朝の電車で少しずつ「会社の自分」になり、帰りの電車で「家の自分」に戻る。つらいとばかり思っていた時間が、実は気持ちを切り替える役目を果たしていたのだ。\n\nそこで私は、始業前と終業後に、近所を二十分歩くことにした。行き先はない。いわば、自分のために作った短い通勤である。おかげで、夕食のときには仕事を忘れられるようになった。三時間のうちの四十分を失ったわけだが、残りの時間は、ようやく本当に自分のものになった。",
+      "stem": "「それがなければ」とあるが、「それ」は何を指しているか。",
+      "passage": "水に入れた氷が浮くのを見て、不思議に思う人はほとんどいないだろう。しかし、多くの物質は、液体から固体になると体積が減る。同じ大きさで比べれば重くなるので、固体は液体の中に沈む。ところが、水は、凍ると体積が一割ほど増えるという、例外的な性質を持っているのだ。\n\nこの性質は、寒い地方の生き物にとって大きな意味を持つ。水は、四度前後のときに最も重くなる。気温が下がると、湖の表面の水は冷やされて沈んでいくが、四度を下回ると、今度は軽くなって表面にとどまり、やがて氷になる。氷は浮いたまま湖を覆い、下の水から熱が逃げるのを遅らせる。そのため、深い湖なら、底のほうの水は冬の間も凍らずに残り、魚はそこで春を待つことができる。もし氷が水に沈むとしたら、湖は底から凍っていき、多くの生き物は冬を越せないに違いない。\n\n一方で、同じ性質が人間を困らせることもある。寒い朝に水道管が破裂するのは、中の水が凍って膨らむからだ。岩の割れ目に入った水も、凍るたびに割れ目を広げ、長い年月をかけて岩を砕いていく。だが、それがなければ、植物を育てる土ができるまでに、もっと長い時間がかかっただろう。\n\n都合がよいとか悪いとかいうのは、人間の側の見方にすぎない。水は、いつも同じ性質に従っているだけである。身近すぎて見過ごしている現象の中にも、自然の仕組みを知る手がかりが隠れているのだ。",
       "options": [
-        "働く時間が以前より短くなったから",
-        "散歩の途中で本を読めるようになったから",
-        "通勤電車に乗る日を増やしたから",
-        "歩くことで仕事から気持ちを切り替えられるようになったから"
+        "寒い朝に、水道管が破裂すること",
+        "湖の表面が、氷で覆われること",
+        "植物が、岩の割れ目に根を張ること",
+        "凍った水が、岩を砕いていくこと"
       ],
       "answer": 3,
-      "explain": "The walks now do what the train used to do: they take the writer's mind off work and back home. The text doesn't say they work shorter hours."
+      "explain": "それ is what the sentence before describes: water freezing in the cracks and slowly breaking up the rock. That helps make soil, so without it soil would take longer to form. The burst pipe is an example of the same thing, but it doesn't make soil."
     },
     {
       "id": "n2b-r-07",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "通勤について、筆者は今どう考えているか。",
-      "passage": "勤め先が在宅勤務を認めるようになり、私は週に四日、自宅で働くことになった。片道一時間半の通勤から解放されると聞いて、初めは大喜びした。浮いた三時間で、本を読み、運動をし、家族とゆっくり食事をする。そんな生活を思い描いていた。\n\nところが、三か月たってみると、本は一冊も読み終えていなかった。朝は始業の直前まで寝ているし、夜は夜で、仕事をいつやめればよいのかわからず、だらだらと続けてしまう。食事中も仕事のことが頭を離れない。時間は増えたはずなのに、休んだ気がしないのである。\n\n考えてみると、あの満員電車は、ただ体を運ぶだけのものではなかったらしい。朝の電車で少しずつ「会社の自分」になり、帰りの電車で「家の自分」に戻る。つらいとばかり思っていた時間が、実は気持ちを切り替える役目を果たしていたのだ。\n\nそこで私は、始業前と終業後に、近所を二十分歩くことにした。行き先はない。いわば、自分のために作った短い通勤である。おかげで、夕食のときには仕事を忘れられるようになった。三時間のうちの四十分を失ったわけだが、残りの時間は、ようやく本当に自分のものになった。",
+      "stem": "この文章の筆者の考えに最も近いものはどれか。",
+      "passage": "水に入れた氷が浮くのを見て、不思議に思う人はほとんどいないだろう。しかし、多くの物質は、液体から固体になると体積が減る。同じ大きさで比べれば重くなるので、固体は液体の中に沈む。ところが、水は、凍ると体積が一割ほど増えるという、例外的な性質を持っているのだ。\n\nこの性質は、寒い地方の生き物にとって大きな意味を持つ。水は、四度前後のときに最も重くなる。気温が下がると、湖の表面の水は冷やされて沈んでいくが、四度を下回ると、今度は軽くなって表面にとどまり、やがて氷になる。氷は浮いたまま湖を覆い、下の水から熱が逃げるのを遅らせる。そのため、深い湖なら、底のほうの水は冬の間も凍らずに残り、魚はそこで春を待つことができる。もし氷が水に沈むとしたら、湖は底から凍っていき、多くの生き物は冬を越せないに違いない。\n\n一方で、同じ性質が人間を困らせることもある。寒い朝に水道管が破裂するのは、中の水が凍って膨らむからだ。岩の割れ目に入った水も、凍るたびに割れ目を広げ、長い年月をかけて岩を砕いていく。だが、それがなければ、植物を育てる土ができるまでに、もっと長い時間がかかっただろう。\n\n都合がよいとか悪いとかいうのは、人間の側の見方にすぎない。水は、いつも同じ性質に従っているだけである。身近すぎて見過ごしている現象の中にも、自然の仕組みを知る手がかりが隠れているのだ。",
       "options": [
-        "気持ちを切り替えるという役目も果たしていた。",
-        "体力をつけるために必要なものだった。",
-        "なくなってよかったと心から思っている。",
-        "会社の人と親しくなるためのよい機会だった。"
+        "当たり前に見える現象からも、自然の仕組みを知ることができる。",
+        "水が凍ると人間に害があるので、対策を急がなければならない。",
+        "身近な現象よりも、珍しい現象を調べるほうが役に立つ。",
+        "自然の仕組みは、人間にとって都合よくできている。"
       ],
       "answer": 0,
-      "explain": "The third paragraph says that rotten commute was actually helping the writer switch between work and home. They were delighted to be rid of it at first, but they changed their mind later."
+      "explain": "The last sentence says there are clues in things we overlook because they're so familiar, like ice floating. The writer also says good and bad are only how people see it (人間の側の見方にすぎない), so nature isn't arranged to suit us."
     },
     {
       "id": "n2b-r-08",
@@ -762,7 +762,7 @@
       "passage": "ある町の公園で、ベンチの利用について調査が行われた。公園の中央にある噴水のそばには、新しくて立派なベンチが並んでいる。ところが、よく使われていたのは、公園の端の、木の下にある古いベンチのほうだった。\n\n日陰になるからだろうと、調査をした人たちは考えた。しかし、曇りの日に調べても、結果はほとんど変わらなかった。そこで利用者に話を聞くと、意外な答えが返ってきた。噴水のそばでは「見られている感じがする」というのである。中央のベンチは四方を人が通るため、背中が落ち着かない。一方、端のベンチは後ろに木があり、前には公園全体が広がっている。つまり、人は、自分は目立たずに周りを見渡せる場所を好んでいたのだ。\n\nこの結果を受けて、町はベンチを買い替えるのではなく、中央のベンチの後ろに低い木を植えることにした。すると、半年後には、そこで弁当を広げる人の姿が見られるようになったという。\n\n使われない物があると、私たちはつい、物そのものに原因があると考えがちだ。だが、物の良し悪しは、それがどこに、どのように置かれているかと切り離しては語れない。立派なベンチに足りなかったのは、一本の木だったのである。",
       "options": [
         "町の人が古い物を好むこと",
-        "噴水の音が聞こえないこと",
+        "噴水の音が聞こえず静かなこと",
         "木の陰になっていて涼しいこと",
         "公園の入り口に近いこと"
       ],
@@ -779,7 +779,7 @@
         "ベンチが新しすぎて使いにくいから",
         "周りから見られているようで落ち着かないから",
         "噴水の水がかかることがあるから",
-        "公園全体を見渡すことができないから"
+        "公園全体を見渡すことができずつまらないから"
       ],
       "answer": 1,
       "explain": "People said they felt watched, because others walk past on every side and there's nothing behind them. The text doesn't say you can't see the park from there."
@@ -793,7 +793,7 @@
       "options": [
         "公園には、もっと多くの木を植えるべきだ。",
         "古い物には、新しい物にはないよさがある。",
-        "物を買い替える前に、利用者の数を調べるべきだ。",
+        "物を買い替える前に、利用者の数を詳しく調べておくべきだ。",
         "物の価値は、置かれた環境と合わせて考えなければならない。"
       ],
       "answer": 3,
@@ -833,76 +833,76 @@
       "id": "n2b-r-13",
       "section": "reading",
       "type": "long-passage",
-      "stem": "「少し腹が立った」とあるが、それはなぜか。",
-      "passage": "祖母が亡くなって半年後、台所の引き出しから一冊のノートが見つかった。祖母が書きためた料理の作り方だった。子どものころから大好きだった煮物の作り方もある。これであの味が作れると、私は胸を躍らせた。\n\nところが、読み始めてすぐに困ってしまった。「しょうゆ　いつもの量」「火が通ったら、少し待つ」「味を見て、足りなければ足す」。肝心の数字がどこにもないのである。料理の本に慣れた私には、これでは何も書かれていないのと同じだった。なぜ祖母は、何グラム、何分と書いておいてくれなかったのか。正直なところ、少し腹が立った。\n\n仕方なく、記憶を頼りに作ってみた。一度目は塩辛く、二度目は味がしなかった。三度目に、大根がいつもより水っぽいことに気づき、煮る時間を長くした。四度目には、鍋から立つ音が変わる瞬間があることを知った。何度も味を見て、音を聞き、匂いをかいでいるうちに、ノートの言葉が少しずつ読めるようになってきた。「少し待つ」とは、その音が静かになるまでのことだったのだ。\n\n祖母は、書き忘れたのでも、面倒だったのでもないだろう。大根は季節によって甘さも水分も違う。火の強さも、鍋の大きさも、食べる人の体調も、毎日同じではない。数字を書けば、読む人は数字を守ろうとして、目の前の大根を見なくなる。だから祖母は、量ではなく、何を見て決めるかを書いたのではないか。\n\nもちろん、数字で書かれた作り方には大きな価値がある。初めての人でも、大きな失敗をせずに済む。私もふだんはそのお世話になっている。ただ、数字が教えてくれるのは、だれかが一度うまくいったときの答えである。今日の大根の答えは、今日の大根に聞くしかない。\n\n十回以上作った今も、祖母の味と同じになったとは言えない。けれども最近、私はノートの余白に、自分の言葉を書き足し始めた。「冬の大根は、早めに火を弱める」。やはり、数字はない。",
+      "stem": "「これら」とあるが、何を指しているか。",
+      "passage": "インターネットで買い物をすると、「送料無料」という表示をよく目にする。いうまでもなく、品物を運ぶのに費用がかからないわけではない。店が利益を削って負担しているか、初めから商品の価格に含まれているかのどちらかである。つまり、この表示は「費用がかからない」という意味ではなく、「費用を別に示していない」という意味にすぎない。\n\n単なる見せ方の問題なのだから、だれも困らないと言う人もいるだろう。しかし、言葉は人の行動を変える。送料が三百円と示されていれば、多くの人は、必要な物をまとめて注文しようとする。ところが、無料と書かれていれば、一つずつ何度も頼むことにためらいを感じなくなる。その結果、運ぶ回数が増え、配達する人の負担は重くなり、道路も混雑する。これらもまた、だれかが引き受けている費用だと言える。ただ、それは買う人の目には入らない。\n\n同じことは、買い物以外の場面でも起きる。自治体が施設の利用料を無料にすれば、経済的な事情にかかわらず、だれもが使えるようになる。その意義は大きい。だが、施設を維持する費用が税金から出ていることは忘れられやすい。予約をしておきながら、連絡もせずに来ない人が増え、本当に使いたい人が使えなくなったという例もある。\n\nだからといって、何にでも料金を取ればよいというものではない。払えない人を遠ざけてしまっては、公共の施設はその役割を果たせない。考えるべきなのは、無料にするかどうかよりも、かかっている費用をどう伝えるかである。「この施設の維持には、一回の利用につき約四百円の税金が使われています」と入り口に掲げるだけでも、利用者の受け止め方は変わるのではないだろうか。\n\n費用が見えなくなると、それを負担している人の姿も見えなくなる。「無料」という言葉に出会ったら、得をしたと喜ぶ前に、だれが代わりに払っているのかを考えてみる必要がある。",
       "options": [
-        "祖母がノートのことを教えてくれなかったから",
-        "好きだった煮物の作り方が載っていなかったから",
-        "ノートの字が読みにくかったから",
-        "必要な量や時間が書かれていなかったから"
+        "店の利益と、商品の価格に含まれた送料",
+        "一つずつ注文された、いくつもの商品の代金",
+        "まとめて注文したときに、別に払う送料",
+        "配達の回数が増えたために生じる負担や混雑"
       ],
       "answer": 3,
-      "explain": "There were no numbers in the notes, and the writer wonders why Grandma didn't put down grams and minutes. The recipe for the simmered dish was in there, so that wasn't the problem."
+      "explain": "これら points back to the sentence just before: more trips, a heavier load for delivery workers and busier roads. Those are costs too, but nobody puts them on the bill. The price of the goods is money the buyer can see."
     },
     {
       "id": "n2b-r-14",
       "section": "reading",
       "type": "long-passage",
-      "stem": "祖母が数字を書かなかった理由を、筆者はどのように考えているか。",
-      "passage": "祖母が亡くなって半年後、台所の引き出しから一冊のノートが見つかった。祖母が書きためた料理の作り方だった。子どものころから大好きだった煮物の作り方もある。これであの味が作れると、私は胸を躍らせた。\n\nところが、読み始めてすぐに困ってしまった。「しょうゆ　いつもの量」「火が通ったら、少し待つ」「味を見て、足りなければ足す」。肝心の数字がどこにもないのである。料理の本に慣れた私には、これでは何も書かれていないのと同じだった。なぜ祖母は、何グラム、何分と書いておいてくれなかったのか。正直なところ、少し腹が立った。\n\n仕方なく、記憶を頼りに作ってみた。一度目は塩辛く、二度目は味がしなかった。三度目に、大根がいつもより水っぽいことに気づき、煮る時間を長くした。四度目には、鍋から立つ音が変わる瞬間があることを知った。何度も味を見て、音を聞き、匂いをかいでいるうちに、ノートの言葉が少しずつ読めるようになってきた。「少し待つ」とは、その音が静かになるまでのことだったのだ。\n\n祖母は、書き忘れたのでも、面倒だったのでもないだろう。大根は季節によって甘さも水分も違う。火の強さも、鍋の大きさも、食べる人の体調も、毎日同じではない。数字を書けば、読む人は数字を守ろうとして、目の前の大根を見なくなる。だから祖母は、量ではなく、何を見て決めるかを書いたのではないか。\n\nもちろん、数字で書かれた作り方には大きな価値がある。初めての人でも、大きな失敗をせずに済む。私もふだんはそのお世話になっている。ただ、数字が教えてくれるのは、だれかが一度うまくいったときの答えである。今日の大根の答えは、今日の大根に聞くしかない。\n\n十回以上作った今も、祖母の味と同じになったとは言えない。けれども最近、私はノートの余白に、自分の言葉を書き足し始めた。「冬の大根は、早めに火を弱める」。やはり、数字はない。",
+      "stem": "施設の利用料を無料にすることについて、筆者はどう述べているか。",
+      "passage": "インターネットで買い物をすると、「送料無料」という表示をよく目にする。いうまでもなく、品物を運ぶのに費用がかからないわけではない。店が利益を削って負担しているか、初めから商品の価格に含まれているかのどちらかである。つまり、この表示は「費用がかからない」という意味ではなく、「費用を別に示していない」という意味にすぎない。\n\n単なる見せ方の問題なのだから、だれも困らないと言う人もいるだろう。しかし、言葉は人の行動を変える。送料が三百円と示されていれば、多くの人は、必要な物をまとめて注文しようとする。ところが、無料と書かれていれば、一つずつ何度も頼むことにためらいを感じなくなる。その結果、運ぶ回数が増え、配達する人の負担は重くなり、道路も混雑する。これらもまた、だれかが引き受けている費用だと言える。ただ、それは買う人の目には入らない。\n\n同じことは、買い物以外の場面でも起きる。自治体が施設の利用料を無料にすれば、経済的な事情にかかわらず、だれもが使えるようになる。その意義は大きい。だが、施設を維持する費用が税金から出ていることは忘れられやすい。予約をしておきながら、連絡もせずに来ない人が増え、本当に使いたい人が使えなくなったという例もある。\n\nだからといって、何にでも料金を取ればよいというものではない。払えない人を遠ざけてしまっては、公共の施設はその役割を果たせない。考えるべきなのは、無料にするかどうかよりも、かかっている費用をどう伝えるかである。「この施設の維持には、一回の利用につき約四百円の税金が使われています」と入り口に掲げるだけでも、利用者の受け止め方は変わるのではないだろうか。\n\n費用が見えなくなると、それを負担している人の姿も見えなくなる。「無料」という言葉に出会ったら、得をしたと喜ぶ前に、だれが代わりに払っているのかを考えてみる必要がある。",
       "options": [
-        "その日の材料や状態を見て決めてほしかったから",
-        "細かく量るのが面倒だったから",
-        "家族以外の人に味を知られたくなかったから",
-        "自分でも正確な量を知らなかったから"
+        "意義は大きいが、費用がかかっていることが忘れられやすい。",
+        "税金の無駄になるので、できるだけ早くやめるべきだ。",
+        "利用者が増えて喜ばれるので、もっと広げるべきだ。",
+        "予約を守らない人がいるので、料金を取るべきだ。"
       ],
       "answer": 0,
-      "explain": "The fourth paragraph says that if you give people numbers, they stop looking at the radish in front of them. The writer says outright that it wasn't because she couldn't be bothered (面倒だったのでもない)."
+      "explain": "The third paragraph gives both sides: everyone can use the place, and that matters a lot, but people forget that taxes pay for it. The writer does mention no-shows, but then says that charging for everything isn't the answer."
     },
     {
       "id": "n2b-r-15",
       "section": "reading",
       "type": "long-passage",
-      "stem": "数字で書かれた作り方について、筆者はどう考えているか。",
-      "passage": "祖母が亡くなって半年後、台所の引き出しから一冊のノートが見つかった。祖母が書きためた料理の作り方だった。子どものころから大好きだった煮物の作り方もある。これであの味が作れると、私は胸を躍らせた。\n\nところが、読み始めてすぐに困ってしまった。「しょうゆ　いつもの量」「火が通ったら、少し待つ」「味を見て、足りなければ足す」。肝心の数字がどこにもないのである。料理の本に慣れた私には、これでは何も書かれていないのと同じだった。なぜ祖母は、何グラム、何分と書いておいてくれなかったのか。正直なところ、少し腹が立った。\n\n仕方なく、記憶を頼りに作ってみた。一度目は塩辛く、二度目は味がしなかった。三度目に、大根がいつもより水っぽいことに気づき、煮る時間を長くした。四度目には、鍋から立つ音が変わる瞬間があることを知った。何度も味を見て、音を聞き、匂いをかいでいるうちに、ノートの言葉が少しずつ読めるようになってきた。「少し待つ」とは、その音が静かになるまでのことだったのだ。\n\n祖母は、書き忘れたのでも、面倒だったのでもないだろう。大根は季節によって甘さも水分も違う。火の強さも、鍋の大きさも、食べる人の体調も、毎日同じではない。数字を書けば、読む人は数字を守ろうとして、目の前の大根を見なくなる。だから祖母は、量ではなく、何を見て決めるかを書いたのではないか。\n\nもちろん、数字で書かれた作り方には大きな価値がある。初めての人でも、大きな失敗をせずに済む。私もふだんはそのお世話になっている。ただ、数字が教えてくれるのは、だれかが一度うまくいったときの答えである。今日の大根の答えは、今日の大根に聞くしかない。\n\n十回以上作った今も、祖母の味と同じになったとは言えない。けれども最近、私はノートの余白に、自分の言葉を書き足し始めた。「冬の大根は、早めに火を弱める」。やはり、数字はない。",
+      "stem": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "インターネットで買い物をすると、「送料無料」という表示をよく目にする。いうまでもなく、品物を運ぶのに費用がかからないわけではない。店が利益を削って負担しているか、初めから商品の価格に含まれているかのどちらかである。つまり、この表示は「費用がかからない」という意味ではなく、「費用を別に示していない」という意味にすぎない。\n\n単なる見せ方の問題なのだから、だれも困らないと言う人もいるだろう。しかし、言葉は人の行動を変える。送料が三百円と示されていれば、多くの人は、必要な物をまとめて注文しようとする。ところが、無料と書かれていれば、一つずつ何度も頼むことにためらいを感じなくなる。その結果、運ぶ回数が増え、配達する人の負担は重くなり、道路も混雑する。これらもまた、だれかが引き受けている費用だと言える。ただ、それは買う人の目には入らない。\n\n同じことは、買い物以外の場面でも起きる。自治体が施設の利用料を無料にすれば、経済的な事情にかかわらず、だれもが使えるようになる。その意義は大きい。だが、施設を維持する費用が税金から出ていることは忘れられやすい。予約をしておきながら、連絡もせずに来ない人が増え、本当に使いたい人が使えなくなったという例もある。\n\nだからといって、何にでも料金を取ればよいというものではない。払えない人を遠ざけてしまっては、公共の施設はその役割を果たせない。考えるべきなのは、無料にするかどうかよりも、かかっている費用をどう伝えるかである。「この施設の維持には、一回の利用につき約四百円の税金が使われています」と入り口に掲げるだけでも、利用者の受け止め方は変わるのではないだろうか。\n\n費用が見えなくなると、それを負担している人の姿も見えなくなる。「無料」という言葉に出会ったら、得をしたと喜ぶ前に、だれが代わりに払っているのかを考えてみる必要がある。",
       "options": [
-        "料理の楽しさを奪うので、使わないほうがよい。",
-        "役に立つが、いつでも正しい答えになるとは限らない。",
-        "料理に慣れた人だけが使うべきだ。",
-        "祖母の作り方よりも、おいしく作ることができる。"
+        "買い物の回数を減らして、配達する人の負担を軽くするべきだ。",
+        "「無料」の陰にある費用と、それを負担する人に目を向けるべきだ。",
+        "「無料」という表示は正しくないので、使うのをやめるべきだ。",
+        "公共の施設の費用は、利用する人だけで負担するべきだ。"
       ],
       "answer": 1,
-      "explain": "The writer says recipes with numbers are really useful, and uses them most days. But a recipe only shows you what worked once for somebody else. The writer still relies on them, so the first answer is too strong."
+      "explain": "The last paragraph sums it up: when you see \"free\", think about who's paying instead. Ordering less often would help delivery workers, but that's only one example. The writer never says the word should be banned."
     },
     {
       "id": "n2b-r-16",
       "section": "reading",
       "type": "info-search",
-      "stem": "田中さんは、八歳の子どもと二人で、土曜日か日曜日のツアーに参加したい。料金はいくらでもよいが、できるだけ長い時間のものがいい。どのコースを選べばよいか。",
-      "passage": "みさき市　夏の工場見学ツアー（日帰り）\n\n【コース】\nA　チョコレート工場　　七月二十六日（土）　九時～十三時　　二千円　　五歳以上\nB　自動車工場　　　　　七月二十八日（月）　十時～十六時　　千八百円　小学生以上\nC　ガラス工場　　　　　八月二日（土）　　　十三時～十七時　二千五百円　十歳以上（ガラスのコップ作りの体験つき）\nD　牛乳工場　　　　　　八月三日（日）　　　九時～十二時　　千円　　　年齢制限なし\n\n・料金は一人分です（大人・子ども同額）。交通費と保険料を含みます。\n・Bコースには昼食が含まれます。ほかのコースに食事はありません。\n・小学生以下のお子様は、必ず保護者の方と一緒にご参加ください。\n\n【申し込み】七月十日までに、市のホームページからお申し込みください。希望者が多い場合は抽選になります。\n\n【キャンセル料】\n・七日前まで ………… 無料\n・六日前～二日前 …… 料金の三十パーセント\n・前日 ……………… 料金の五十パーセント\n・当日 ……………… 料金の全額",
+      "stem": "会社員の森さんは、水曜日の十九時に、大学生の弟と二人でプールに行く。二人とも帽子を持っていない。全部でいくらかかるか。",
+      "passage": "みさき市スポーツセンター　ご利用案内\n\n【利用料金】（一人・一回）\n　　　　　　　　　　　プール　　　トレーニング室\n大人　　　　　　　　　六百円　　　四百円\n高校生・大学生　　　　四百円　　　三百円\n小学生・中学生　　　　二百円　　　利用できません\n\n・平日の十八時からは、どちらも半額になります。\n・同じ日に両方を利用する方は、合計から百円を引きます（平日の十八時からは、この割引はありません）。\n\n【利用時間】\n平日　九時～二十一時　／　土・日・祝日　九時～十八時\n\n【ご利用の前に】\n・トレーニング室を初めて利用する方は、機械の使い方の講習を必ず受けてください。毎日、十時と十五時に行います。無料で、予約は要りません。\n・プールでは帽子をかぶってください。お持ちでない方には、一つ百円でお貸しします。\n・小学校三年生以下のお子様がプールに入るときは、大人の方が一緒に入ってください。",
       "options": [
-        "Bコース",
-        "Cコース",
-        "Aコース",
-        "Dコース"
+        "五百円",
+        "六百円",
+        "七百円",
+        "千二百円"
       ],
       "answer": 2,
-      "explain": "C is four hours too, but you have to be at least ten. B is on a Monday, and D is only three hours. A is four hours long and takes children from five, so it's the best one."
+      "explain": "The pool is 600 yen for an adult and 400 for a college student. After six on a weekday it's half price, so that's 500 yen. Two caps at 100 yen each make it 700. 千二百円 leaves out the evening discount, and 五百円 leaves out the caps."
     },
     {
       "id": "n2b-r-17",
       "section": "reading",
       "type": "info-search",
-      "stem": "Bコースに大人二人で申し込んだが、二日前にキャンセルした。キャンセル料はいくらか。",
-      "passage": "みさき市　夏の工場見学ツアー（日帰り）\n\n【コース】\nA　チョコレート工場　　七月二十六日（土）　九時～十三時　　二千円　　五歳以上\nB　自動車工場　　　　　七月二十八日（月）　十時～十六時　　千八百円　小学生以上\nC　ガラス工場　　　　　八月二日（土）　　　十三時～十七時　二千五百円　十歳以上（ガラスのコップ作りの体験つき）\nD　牛乳工場　　　　　　八月三日（日）　　　九時～十二時　　千円　　　年齢制限なし\n\n・料金は一人分です（大人・子ども同額）。交通費と保険料を含みます。\n・Bコースには昼食が含まれます。ほかのコースに食事はありません。\n・小学生以下のお子様は、必ず保護者の方と一緒にご参加ください。\n\n【申し込み】七月十日までに、市のホームページからお申し込みください。希望者が多い場合は抽選になります。\n\n【キャンセル料】\n・七日前まで ………… 無料\n・六日前～二日前 …… 料金の三十パーセント\n・前日 ……………… 料金の五十パーセント\n・当日 ……………… 料金の全額",
+      "stem": "スポーツセンターの利用について、正しいものはどれか。",
+      "passage": "みさき市スポーツセンター　ご利用案内\n\n【利用料金】（一人・一回）\n　　　　　　　　　　　プール　　　トレーニング室\n大人　　　　　　　　　六百円　　　四百円\n高校生・大学生　　　　四百円　　　三百円\n小学生・中学生　　　　二百円　　　利用できません\n\n・平日の十八時からは、どちらも半額になります。\n・同じ日に両方を利用する方は、合計から百円を引きます（平日の十八時からは、この割引はありません）。\n\n【利用時間】\n平日　九時～二十一時　／　土・日・祝日　九時～十八時\n\n【ご利用の前に】\n・トレーニング室を初めて利用する方は、機械の使い方の講習を必ず受けてください。毎日、十時と十五時に行います。無料で、予約は要りません。\n・プールでは帽子をかぶってください。お持ちでない方には、一つ百円でお貸しします。\n・小学校三年生以下のお子様がプールに入るときは、大人の方が一緒に入ってください。",
       "options": [
-        "五百四十円",
-        "千八十円",
-        "千八百円",
-        "三千六百円"
+        "トレーニング室の講習を受けるには、予約をする必要がある。",
+        "初めてトレーニング室を使う人は、講習を受けなければならない。",
+        "中学生は、大人と一緒ならトレーニング室を使うことができる。",
+        "日曜日の十九時にも、プールを利用することができる。"
       ],
       "answer": 1,
-      "explain": "Two people cost 1,800 × 2 = 3,600 yen. If you cancel two days before, you pay 30 percent of that, so it's 1,080 yen. 五百四十円 is what you'd pay for one person."
+      "explain": "必ず受けてください: everybody has to take the class before using the training room for the first time. You don't have to book it. Junior high students can't use the room at all, and on Sundays the center closes at six."
     },
     {
       "id": "n2b-h-01",
@@ -960,11 +960,11 @@
       "id": "n2b-h-02",
       "section": "listening",
       "type": "task",
-      "stem": "この人は、店で何を買って帰りますか。",
+      "stem": "これから帰る人は、店で何を買って帰りますか。",
       "script": [
         {
           "voice": "N",
-          "text": "家族が電話で話しています。この人は、店で何を買って帰りますか。"
+          "text": "家族が電話で話しています。これから帰る人は、店で何を買って帰りますか。"
         },
         {
           "voice": "A",
@@ -996,7 +996,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、店で何を買って帰りますか。"
+          "text": "これから帰る人は、店で何を買って帰りますか。"
         }
       ],
       "options": [
@@ -1006,7 +1006,7 @@
         "電球とごみ袋"
       ],
       "answer": 3,
-      "explain": "They need the bulb and the bin bags. Partway through the call, the batteries turned up in a drawer, so those come off the list."
+      "explain": "They need the bulb and the trash bags. Partway through the call, the batteries turned up in a drawer, so those come off the list."
     },
     {
       "id": "n2b-h-03",
@@ -1054,17 +1054,17 @@
         "売り切れの紙を貼る"
       ],
       "answer": 0,
-      "explain": "The manager wants the fridge checked before anything else, because it may be getting too warm in there. Putting out the stock comes after that, and the front of the shop's already been swept."
+      "explain": "The manager wants the fridge checked before anything else, because it may be getting too warm in there. Putting out the stock comes after that, and the front of the store's already been swept."
     },
     {
       "id": "n2b-h-04",
       "section": "listening",
       "type": "task",
-      "stem": "この人は、いつ病院に行きますか。",
+      "stem": "患者は、いつ病院に行きますか。",
       "script": [
         {
           "voice": "N",
-          "text": "病院の受付の人と患者が、電話で話しています。この人は、いつ病院に行きますか。"
+          "text": "病院の受付の人と患者が、電話で話しています。患者は、いつ病院に行きますか。"
         },
         {
           "voice": "A",
@@ -1076,7 +1076,7 @@
         },
         {
           "voice": "A",
-          "text": "木曜日は、いちにちじゅう出張なんです。火曜日の午後はどうですか。"
+          "text": "木曜日は、一日中出張なんです。火曜日の午後はどうですか。"
         },
         {
           "voice": "B",
@@ -1088,11 +1088,11 @@
         },
         {
           "voice": "B",
-          "text": "はい。10分前までにお越しください。"
+          "text": "はい。では、五分前までにお越しください。"
         },
         {
           "voice": "N",
-          "text": "この人は、いつ病院に行きますか。"
+          "text": "患者は、いつ病院に行きますか。"
         }
       ],
       "options": [
@@ -1108,49 +1108,49 @@
       "id": "n2b-h-05",
       "section": "listening",
       "type": "point",
-      "stem": "この人が弁当を持ってくるようになった、いちばんの理由は何ですか。",
+      "stem": "弁当を持ってきている人がそうするようになった、いちばんの理由は何ですか。",
       "script": [
         {
           "voice": "N",
-          "text": "会社で、二人が話しています。この人が弁当を持ってくるようになった、いちばんの理由は何ですか。"
+          "text": "会社で、二人が話しています。弁当を持ってきている人がそうするようになった、いちばんの理由は何ですか。"
         },
         {
           "voice": "A",
-          "text": "最近、いつもお弁当ですね。節約ですか。"
+          "text": "最近、いつもお弁当ですね。"
         },
         {
           "voice": "B",
-          "text": "そう思われるんですが、材料にこだわると、外で食べるのとあまり変わらないんですよ。"
+          "text": "ええ。昼は、どの店も並ぶでしょう？食べて戻るだけで休みが終わってしまうのが、もったいなくて。今は早く食べ終わって、川沿いを散歩しているんです。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、健康のためですか。"
+          "text": "いいですね。節約にもなりますしね。"
         },
         {
           "voice": "B",
-          "text": "まあ、野菜は増えましたけど、それはおまけみたいなものですね。昼は、どの店も並ぶでしょう？食べて戻るだけで休みが終わってしまうのが、もったいなくて。今は早く食べ終わって、川沿いを散歩しているんです。"
+          "text": "それが、材料にこだわってしまうので、外で食べるのとあまり変わらないんですよ。"
         },
         {
           "voice": "A",
-          "text": "なるほど。料理の腕も上がったんじゃないですか。"
+          "text": "じゃあ、体にはいいんじゃないですか。"
         },
         {
           "voice": "B",
-          "text": "いえいえ、簡単なものばかりですよ。"
+          "text": "まあ、野菜は増えましたね。それは、おまけみたいなものですけど。"
         },
         {
           "voice": "N",
-          "text": "この人が弁当を持ってくるようになった、いちばんの理由は何ですか。"
+          "text": "弁当を持ってきている人がそうするようになった、いちばんの理由は何ですか。"
         }
       ],
       "options": [
-        "お金を節約するため",
+        "外で食べるお金を節約するため",
         "昼休みの時間を有効に使うため",
-        "健康に気をつけるため",
+        "野菜を増やして健康に気をつけるため",
         "料理が上手になるため"
       ],
       "answer": 1,
-      "explain": "They were tired of losing half their lunch break to queues, and now they use the time to go for a walk. They say it costs about the same, so it isn't to save money."
+      "explain": "They hated losing the whole break to waiting in line, and now they have time for a walk by the river. They do eat more vegetables, but they call that an extra (おまけ), and it costs about the same as eating out."
     },
     {
       "id": "n2b-h-06",
@@ -1193,12 +1193,12 @@
       ],
       "options": [
         "味がよくないこと",
-        "値段が高いこと",
-        "宣伝が足りないこと",
+        "ほかの商品より値段が高いこと",
+        "テレビでの宣伝が足りないこと",
         "どんな商品か伝わりにくいこと"
       ],
       "answer": 3,
-      "explain": "They both agree you can't tell it's tea from the name or the packaging. People liked the taste, the price is about average, and there were plenty of adverts."
+      "explain": "They both agree you can't tell it's tea from the name or the packaging. People liked the taste, the price is about average, and there were plenty of ads."
     },
     {
       "id": "n2b-h-07",
@@ -1240,23 +1240,27 @@
         },
         {
           "voice": "A",
-          "text": "今月から、週に四日だけになったんですね。お体の具合でも悪いんですか。"
+          "text": "今月から、週に四日だけになったんですね。"
         },
         {
           "voice": "B",
-          "text": "いえいえ、おかげさまで元気ですよ。"
+          "text": "ええ。毎日開けていると、同じ料理を作るだけで精いっぱいになってしまうんですよ。畑を回って野菜を選んだり、新しい味を試したりする時間が、どうしてもほしくて。"
         },
         {
           "voice": "A",
-          "text": "いつもお客さんでいっぱいなのに、もったいないですね。働く人が足りないとか。"
+          "text": "そうだったんですか。お体の具合でも悪いのかと、心配していました。"
         },
         {
           "voice": "B",
-          "text": "人は足りています。ただ、毎日店を開けていると、同じ料理を作るだけで精いっぱいになってしまって。畑を回って野菜を選んだり、新しい味を試したりする時間が、どうしてもほしかったんです。"
+          "text": "おかげさまで元気です。まあ、この年ですから、少し楽になったのは確かですけどね。"
         },
         {
           "voice": "A",
-          "text": "そうだったんですか。じゃあ、これからが楽しみですね。"
+          "text": "最近は、働く人を探すのも大変だと聞きますが。"
+        },
+        {
+          "voice": "B",
+          "text": "うちは、長く続けてくれている人ばかりなので、助かっています。"
         },
         {
           "voice": "N",
@@ -1264,23 +1268,23 @@
         }
       ],
       "options": [
-        "客が少なくなったから",
+        "前より客が少なくなってしまったから",
         "体の具合が悪いから",
         "新しい料理を考える時間がほしいから",
-        "働く人が見つからないから"
+        "一緒に働く人が見つからないから"
       ],
       "answer": 2,
-      "explain": "The owner wanted time to visit farms and try out new dishes. There are as many customers as ever, and when someone asks about their health, they say they're fine."
+      "explain": "The owner says so first: they wanted time to visit farms and try out new dishes. They admit that life's a little easier now, but their health is fine, and the staff have all been there for years."
     },
     {
       "id": "n2b-h-09",
       "section": "listening",
       "type": "point",
-      "stem": "この人は、山登りで何がいちばん大変だったと言っていますか。",
+      "stem": "山に登った人は、何がいちばん大変だったと言っていますか。",
       "script": [
         {
           "voice": "N",
-          "text": "友達二人が話しています。この人は、山登りで何がいちばん大変だったと言っていますか。"
+          "text": "友達二人が話しています。山に登った人は、何がいちばん大変だったと言っていますか。"
         },
         {
           "voice": "A",
@@ -1308,7 +1312,7 @@
         },
         {
           "voice": "N",
-          "text": "この人は、山登りで何がいちばん大変だったと言っていますか。"
+          "text": "山に登った人は、何がいちばん大変だったと言っていますか。"
         }
       ],
       "options": [
@@ -1332,7 +1336,7 @@
         },
         {
           "voice": "A",
-          "text": "ある鉄道会社には、一年に三万本もの傘が忘れ物として届くそうです。そのうち、持ち主が取りに来るのは三割ほど。残りは、これまで捨てるしかありませんでした。そこでこの会社では、今年の春から、期限を過ぎた傘を駅の入り口に置き、急な雨に困った人が自由に使えるようにしました。使い終わったら、どの駅に返してもかまいません。戻ってこないのではという心配もありましたが、今のところ、九割近くが返ってきているということです。ほかの会社からも、問い合わせが増えているそうです。"
+          "text": "道路に穴が開いていたり、街灯が消えていたりするのを見つけても、どこに知らせればいいかわからない、という方は多いのではないでしょうか。ある市では、この春から、携帯電話で写真をとって送るだけで、市の担当者に届くようにしました。場所は自動的に伝わるので、住所を説明する必要もありません。これまでは、職員が車で町を回って探していたんですが、早く見つかるようになったおかげで、大きな工事になる前に直せることが増えたそうです。"
         },
         {
           "voice": "N",
@@ -1341,13 +1345,13 @@
       ],
       "spokenOptions": true,
       "options": [
-        "電車の中に忘れ物をしないための工夫",
-        "忘れ物の傘を貸し出す新しい取り組み",
-        "駅で売られている傘の値段の変化",
-        "雨の日に電車が遅れる理由"
+        "道路の工事が長引いている理由",
+        "市民が町の傷んだ所を知らせる仕組み",
+        "町の写真を上手にとる方法",
+        "夜の道を安全に歩くための注意"
       ],
       "answer": 1,
-      "explain": "The announcer's talking about a railway company that lends out umbrellas nobody came back for. How many get left behind is just background."
+      "explain": "It's about a city where anyone can send in a photo of a hole in the road or a broken streetlight. Photos come up, but only as the way to report a problem. Small repairs now get done before they turn into big ones."
     },
     {
       "id": "n2b-h-11",
@@ -1450,11 +1454,11 @@
       "spokenOptions": true,
       "options": [
         "はい、お待ちしておりました。どうぞこちらへ。",
-        "いえ、こちらこそお待たせしました。",
+        "いえ、こちらこそ、急に伺ってすみません。",
         "ええ、ではまた、改めて参ります。"
       ],
       "answer": 0,
-      "explain": "A visitor says they've got a two o'clock appointment, so you welcome them in. The third reply is what a visitor says when they're leaving."
+      "explain": "A visitor says they've got a two o'clock appointment, so you welcome them in. The other two are both things a visitor says: sorry for dropping by, and I'll come back another time."
     },
     {
       "id": "n2b-h-15",
@@ -1474,7 +1478,7 @@
         "じゃあ、今から並ぼうか。"
       ],
       "answer": 1,
-      "explain": "They saw a huge queue and gave up, so it's natural to say \"was it that busy?\". They've already come home, so じゃあ、今から並ぼうか doesn't make sense."
+      "explain": "They saw a huge line and gave up, so it's natural to say \"was it that busy?\". They've already come home, so じゃあ、今から並ぼうか doesn't make sense."
     },
     {
       "id": "n2b-h-16",
@@ -1529,7 +1533,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "はい、もう少しで忘れるところでした。",
+        "はい、もう少しで忘れるところでした。危なかったです。",
         "すみません、うっかりしていました。すぐに出します。",
         "ええ、昨日まででよかったです。"
       ],
@@ -1550,7 +1554,7 @@
       "spokenOptions": true,
       "options": [
         "いえ、そんなに遠くありませんよ。",
-        "ええ、遠慮なく言ってください。",
+        "ええ、何でも遠慮なくおっしゃってくださいね。",
         "ありがとうございます。では、いただきます。"
       ],
       "answer": 2,
@@ -1569,8 +1573,8 @@
       ],
       "spokenOptions": true,
       "options": [
-        "お疲れさまでした。ゆっくり休んでください。",
-        "では、終わり次第、ご連絡ください。",
+        "それはよかったですね。長い間、お疲れさまでした。",
+        "では、終わり次第、すぐにこちらへご連絡ください。",
         "それは、始めたばかりですからね。"
       ],
       "answer": 0,
@@ -1589,7 +1593,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "ええ、どうしても行くそうです。",
+        "ええ、その日はどうしても行くそうですよ。",
         "そうですか。では、またの機会にぜひ。",
         "それなら、すぐに伺います。"
       ],
@@ -1609,8 +1613,8 @@
       ],
       "spokenOptions": true,
       "options": [
-        "はい、私も驚きました。",
-        "いえ、まだ始まっていませんよ。",
+        "はい、私もけっこう大きいと思って、驚きました。",
+        "いえ、その番組は、まだ始まっていないと思いますよ。",
         "そうですか。気がつきませんでした。すぐに下げますね。"
       ],
       "answer": 2,
@@ -1624,7 +1628,7 @@
       "script": [
         {
           "voice": "A",
-          "text": "この仕事を頼めるのは、林さんしかいませんよ。"
+          "text": "この仕事を任せられるのは、やっぱり林さんしかいないでしょうね。"
         }
       ],
       "spokenOptions": true,
@@ -1634,7 +1638,7 @@
         "いえ、林さんはもう帰りましたか。"
       ],
       "answer": 0,
-      "explain": "〜しかいません means Hayashi's the only person for the job, so it makes sense to say you can trust Hayashi with it. The second reply hears the negative ending and thinks they're saying no to Hayashi."
+      "explain": "〜しかいない means Hayashi's the only person for the job, so it makes sense to agree that you can leave it to Hayashi. The second reply hears the negative ending and thinks they're saying no to Hayashi."
     },
     {
       "id": "n2b-h-24",
@@ -1700,7 +1704,7 @@
         "写真を増やす",
         "社員に記事を書いてもらう",
         "配る回数を減らす",
-        "紙で配るのをやめる"
+        "紙で配るのを完全にやめる"
       ],
       "answer": 1,
       "explain": "People read articles by someone they know, so they agree to ask staff in each department to write. They tried more photos last year and it didn't help. The factory staff don't use computers, so they can't drop the paper version."

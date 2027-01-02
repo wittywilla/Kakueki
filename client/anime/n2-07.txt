@@ -1,0 +1,400 @@
+# a-n2-7 | N2 | 在宅[ざいたく] 勤務[きんむ] | Working from Home
+@ kind anime
+@ series section-chief-penda-works-late 7
+@ subtitles off
+@ about The office is closed for a day, so everybody's working from home. Aoki is at home. Penda is at home. Ponkotsu is at the beach. So why did the same noise just come out of all three microphones?
+@ stamp soft dotted #7A3B6E #0B6291 | 在宅中 | DEFINITELY AT HOME | penguin 33 46 135 mood=nap; robot 67 46 125 ink=2 mood=nap
+@ cast ペン田 penda C Penda
+@ cast 青木 ken B Aoki
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ cast 大神 boss U Ōgami
+@ word 空調[くうちょう] | air conditioning
+@ word ポンコツ | Ponkotsu (an old, worn-out machine)
+@ word 四十日[よんじゅうにち] | forty days
+@ word 二百九十二本[にひゃくきゅうじゅうにほん] | 292 (long, thin things)
+@ word 八年前[はちねんまえ] | eight years ago
+@ word マイク | a microphone
+@ word 二百本[にひゃっぽん] | 200 (long, thin things)
+@ word 電波[でんぱ] | a (phone or internet) signal
+@ word わからん | don't know (older, casual)
+@ word ザザーン | the sound of a wave breaking
+@ word 宅配便[たくはいびん] | a home delivery
+@ word 十一年前[じゅういちねんまえ] | eleven years ago
+@ word 何[なん]だか | somehow
+@ word 左手[ひだりて] | left hand
+@ word 四十六[よんじゅうろく] | forty-six
+@ word 右手[みぎて] | right hand
+@ word いくらでも | as many as you like
+@ word 書斎[しょさい] | a study, a room for books
+@ word 帰[かえ]り方[かた] | how to get home
+@ word うむ | hm, yes (older, in charge)
+@ word 遺失物係[いしつぶつがかり] | the lost property section
+@ word わからない | not clear, not understood
+@ word 忘年会[ぼうねんかい] | a year-end party
+[tabletop close] A notice, close up. It's been stamped twice and underlined once.
+* noise none
++ n2notice 170 100 150
+* sound paper
+* wait .6
+大神> 明日[あした] は 、 空調[くうちょう] 工事[こうじ] の ため 、 全員[ぜんいん] 、 在宅[ざいたく] 勤務[きんむ] と する 。 | {ため Due to} {工事 work} on {空調 the air conditioning}, {全員 everybody} {在宅+勤務+と+する will work from home} {明日 tomorrow}. | off
+* wait .5
+大神> いい か 。 全員[ぜんいん] 、 だ ぞ 。 ペン田[だ] 。 | Is that {いい clear}? {全員 Everybody}. That means you, {ペン田 Penda}. | off
+* wait .8
+[lostoffice wide time=evening cut=fade] Aoki, Ponkotsu and Penda in front of the shelves. Nobody is looking anybody in the eye.
+* noise office
+ken 56 puzzled
+ponkotsu 168 plain
+penda 284 puzzled hip,hip
+ペン田> 家[いえ] で 、 仕事[しごと] … ？ | {仕事 Work}... at {家 home}?
+青木> 係長[かかりちょう] 。 まさか 、 明日[あした] 、 ここ に 来[き]ません=来る よ ね 。 | {係長 Chief}. You're {来ません not going to come in} {明日 tomorrow}, are you?
+* wait .6
+penda proud hip,hip
+ペン田> 当然[とうぜん] だ 。 君[きみ] こそ 、 来[く]る な よ 。 | {当然 Certainly} not. And {来る+な don't} {君 you} come in {こそ either}.
+ken sweat
+青木> 来[き]ません=来る よ 。 もちろん 。 | {来ません I won't}. {もちろん Of course} I won't.
+* wait .6
+ポンコツ3号> … 私[わたし] も 、 来[き]ません=来る 。 | ...{私 I} {来ません won't come in} {も either}.
+* wait 1
+[kitchen close] The next morning, on a video call. The whole screen is filled with the front of a cap and two yellow eyebrows.
+* clock 9:00
+* noise office
+penda 250 puzzled
++ n2callpenda 170 100 100
+* camera in to=penda zoom=2.6 in=0
+* wait .8
+ペン田> … 映[うつ]って いる か 。 | ...Can you {映って+いる see me}?
+* wait .6
+青木> 係長[かかりちょう] 。 近[ちか]い です 。 | {係長 Chief}. You're {近い too close}. | off
+* camera home in=.8
+* wait .4
+penda proud
+ペン田> おはよう 。 私[わたし] は 今[いま] 、 家[いえ] に いる 。 | {おはよう Good morning}. {私 I} am {今 currently} {家+に at home}.
+* wait .6
+* titles
+% 画面[がめん] の 向[む]こう | On the Other Side of the Screen
+[room mid] Aoki's picture on the call. Behind them is a tidy room, which doesn't move at all.
+* noise office
+ken 150 happy
++ n2callaoki 170 100 100
+青木> おはよう ございます 。 私[わたし] も 、 家[いえ] です 。 | {おはよう+ございます Good morning}. {私 I}'m {家 at home}, {も too}.
+* wait .8
+[beach mid] Ponkotsu's picture on the call. Behind it are white clouds and the sea.
+ponkotsu 170 proud
++ n2callponkotsu 170 100 100
+* sound robot-beep
+ポンコツ3号> ピッ 。 私[わたし] も 、 家[いえ] です 。 | {ピッ Beep}. {私 I}'m {家 at home}, {も too}.
+* wait .8
+青木> … ポンコツ の 家[いえ] 、 海[うみ] な の ？ | ...{ポンコツ Ponkotsu}, you live at {海 the beach}? | off
+* wait .5
+ponkotsu sweat
+ポンコツ3号> … 駅[えき] から 、 五分[ごふん] です 。 | ...{五分 Five minutes} {から from} {駅 the station}.
+* sound rimshot
+* wait .8
+[kitchen mid] Penda on the call again, in front of a kitchen. They speak as if the whole company were listening.
+penda 170 plain
++ n2callpenda 170 100 100
+ペン田> 残[のこ]り=残る 四十日[よんじゅうにち] 、 傘[かさ] は 二百九十二本[にひゃくきゅうじゅうにほん] 。 今日[きょう] は 、 持[も]ち主[ぬし] に 電話[でんわ] を かける 。 | {四十日 Forty days} and {二百九十二本 292} {傘 umbrellas} {残り to go}. {今日 Today} we {電話+を+かける phone} {持ち主 the owners}.
+* wait .5
+青木> … 係長[かかりちょう] の 声[こえ] 、 二回[にかい] 聞[き]こえません=聞こえる か 。 | ...Is it just me, or can I {聞こえません hear} you {二回 twice}, {係長 Chief}? | off
+* wait .5
+penda sweat
+ペン田> … 山[やま] が 、 近[ちか]い から な 。 | ...I live {近い near} {山 the mountains}.
+* wait .8
+[kitchen mid cut=wipe] Half an hour later. Penda is holding a phone as if it might bite.
+* clock 9:40
+penda 170 plain down,ear hold=phone,r
++ n2callpenda 170 100 100
+ペン田> もしもし 。 八年前[はちねんまえ] に 、 赤[あか]い 傘[かさ] を … 。 | {もしもし Hello}. {八年前 Eight years ago}, did you happen to leave a {赤い red} {傘 umbrella}...
+* sound beep
+* wait .6
+penda sad
+ペン田> … 切[き]られた=切る 。 | ...{切られた They hung up}.
+* wait .5
+青木> 急[きゅう] に そんな 電話[でんわ] が 来[き]たら=来る 、 怖[こわ]い です よ 。 | It'd be pretty {怖い scary} to get {電話 a call} {そんな like that} {急+に out of nowhere}. | off
+* wait .5
+ポンコツ3号> ピッ 。 私[わたし] は 、 三本[さんぼん] 、 返[かえ]しました=返す 。 | {ピッ Beep}. {私 I}'ve {返しました returned} {三本 three}. | off
+penda shock
+ペン田> 何[なん] ？ どう やって=やる 。 | {何 What}? {どう+やって How}?
+* wait .5
+ポンコツ3号> 「 今[いま] なら 、 無料[むりょう] です 」 と 言[い]いました=言う 。 | I {言いました told them}, "For a limited time only, it's {無料 free}." | off
+* sound rimshot
+* wait .8
+* sound door-slide
+! ガコン
+* wait .8
+penda shock
+* wait 1
+[room mid] Aoki has gone stiff. So has everybody else.
+ken 150 sweat
++ n2callaoki 170 100 100
+青木> … 今[いま] の 音[おと] 、 何[なん] です か 。 | ...{何 What} was that {音 noise}?
+* wait .5
+ペン田> うち=うつ の 、 冷蔵庫[れいぞうこ] だ 。 | {うち+の My} {冷蔵庫 refrigerator}. | off
+* wait .4
+ポンコツ3号> … 波[なみ] です 。 | ...{波 The waves}. | off
+* wait .8
+ken puzzled
+青木> … 三人[さんにん] の マイク から 、 聞[き]こえました=聞こえる けど 。 | ...It came {から from} {三人 all three} of our {マイク microphones}.
+* wait 1
+[tone mid] Penda and Aoki side by side on the screen. Penda leans in, looking at something in the background of the other picture.
++ n2twoback 170 100 100 back
+penda 92 puzzled
+ken 250 puzzled
++ n2twofront 170 100 100
+* mark kasa
+?> ペン田 | それ より 、 青木[あおき] くん 。 後[うし]ろ に 、 傘[かさ] が 見[み]えて=見える いる ぞ 。 | {それ+より Never mind that}, {青木 Aoki}. I can {見えて+いる see} {傘 umbrellas} {後ろ behind} you. | 青木
+- right | 傘[かさ] の 一本[いっぽん] や 二本[にほん] 、 どこ の うち=うつ に も あります=ある よ 。 | {どこ+の+うち+に+も Every home} {あります has} an {傘 umbrella} or two.
+- near | 傘[かさ] の 百[ひゃっ]本[ぽん] や 二百本[にひゃっぽん] 、 どこ の うち=うつ に も あります=ある よ 。 | {どこ+の+うち+に+も Every home} {あります has} {百本+や+二百本 a hundred} {傘 umbrellas} or two. | … 百[ひゃっ]本[ぽん] 。 君[きみ] の うち=うつ も 、 大変[たいへん] だ な 。 | ...{百本 A hundred}. Things must be {大変 hard} at {君+の+うち your place}, {も too}.
+- wrong | 係長[かかりちょう] の 後[うし]ろ に も 、 同[おな]じ 棚[たな] が 見[み]えます=見える 。 | I can {見えます see} {同じ the same} {棚 shelves} {後ろ behind} you, {係長 Chief}. | … 電波[でんぱ] が 、 悪[わる]い よう だ 。 聞[き]こえない=聞こえる 。 | ...It must be a {悪い bad} {電波 connection}. I {聞こえない can't hear} you.
+[lostoffice wide] What the camera doesn't show: Lost Property, as always. Aoki is at one end of the desk, in front of a cloth with a room painted on it.
+* noise office
++ n2clothroom 92 92 120 back
+ken 92 sweat
++ desk 120 172 84
++ laptop 136 150 40
+* wait 1
+青木> … 危[あぶ]なかった=危ない 。 | ...That was {危なかった close}. | whisper
+* wait 1
+* camera right in=1.2
+* wait .8
+* sound thump
+* wait .6
+ken shock
+青木> … え 。 だれ か 、 いる ？ | ...{え Huh}? Is {だれ+か somebody} {いる there}? | whisper
+* wait 1
+% 三人[さんにん] の 家[いえ] | Three Homes
+[lostoffice mid cut=wipe] At the other end of the same room, on the far side of the shelves, Penda stands in front of a cloth with a kitchen painted on it.
++ n2clothkitchen 200 84 190 back
+penda 200 sweat
+ペン田> … 家[いえ] で は 、 何[なに] を すれば=する いい か 、 わからん=わかる 。 | ...I {わからん don't know} {何 what} you're supposed to do {家+で at home}. | whisper
+* wait 1
+* sound thump
+penda shock
+ペン田> … 工事[こうじ] の 人[ひと] か … ？ | ...Is that {工事+の+人 the workmen}? | whisper
+* wait .8
+[lostoffice mid cut=wipe] And between the two of them, behind more cardboard, Ponkotsu stands in front of a very small painting of waves and a palm tree.
++ n2clothsea 170 78 150 back
+ponkotsu 170 happy
++ n2boxes 56 184 84
++ n2boxes 290 184 84
+ポンコツ3号> … ザザーン 。 | ...{ザザーン Whoosh}, go the waves. | whisper
+* sound rimshot
+* wait 1
+[room mid] Back on the call. Aoki is already looking somewhere else.
+ken 150 sweat
++ n2callaoki 170 100 100
+青木> あ=ある 、 宅配便[たくはいびん] が 来[き]た=来る みたい=みる です 。 ちょっと 、 失礼[しつれい] します=する 。 | {あ Oh}, {みたい I think} there's {宅配便 a delivery}. {失礼+します Excuse me} {ちょっと for a moment}.
+ken offR by=walk
+* wait .8
+[kitchen mid] Penda on the call. Their eyes go up, toward something high.
+penda 170 plain
++ n2callpenda 170 100 100
+ペン田> … 私[わたし] も 、 鍋[なべ] の 火[ひ] を 、 見[み]て=見る くる 。 | ...{私 I}'d better {見て+くる check on} {火 the stove} {も as well}.
+penda offL by=walk
+* wait .8
+[beach mid] Ponkotsu is alone on the call. It looks to one side, and then to the other.
+ponkotsu 170 puzzled
++ n2callponkotsu 170 100 100
+* wait 1
+ポンコツ3号> … では 、 私[わたし] は 、 泳[およ]いで=泳ぐ きます 。 | ...{では Then} {私 I}'ll {泳いで+きます go for a swim}.
+ponkotsu offR by=slide
+* sound slide-up
+* wait .8
+[lostoffice wide time=night cut=fade] The lights are off between the shelves. Aoki is going along the labels, one box after another.
+* noise none
+* sound clock-tick
+ken 96 puzzled reach,down face=-1
+* wait 1.2
+青木> … 十一年前[じゅういちねんまえ] の 、 二月[にがつ] … 。 | ...{二月 February}, {十一年前 eleven years ago}... | whisper
+* wait 1
+* sound footsteps
+ken shock face=1
+* wait .6
+penda 300 plain hip,hip from=right by=walk
+ponkotsu 210 puzzled from=right by=slide
+* wait .6
+* light day
+* sound crash
+ken shock
+penda shock hip,hip
+ponkotsu shock
+* wait 1.4
+[lostoffice wide] The lights are on. Three people who are all at home look at one another.
+ken 70 shock
+ponkotsu 176 shock
+penda 284 shock hip,hip
+* wait 1.6
+青木> … 係長[かかりちょう] 。 鍋[なべ] の 火[ひ] は 。 | ...{係長 Chief}. What about {火 the stove}?
+* wait .6
+ペン田> … 宅配便[たくはいびん] は 、 来[き]た=来る の か 。 | ...Did your {宅配便 delivery} {来た come}?
+* wait .8
+ponkotsu sweat
+ポンコツ3号> … ザザーン 。 | ...{ザザーン Whoosh}.
+* sound rimshot
+* react ken laugh
+* wait 1
+[lostoffice mid] The three of them, some time later. Nobody has said anything for a while.
+* noise office
+ken 62 plain
+penda 284 plain
+ponkotsu 172 plain
+ペン田> 私[わたし] は … 忘[わす]れ物[もの] を 、 取[と]り=取る に 来[き]た=来る だけ だ 。 | {私 I} {だけ only}... {来た came in} {取り+に to pick up} {忘れ物 something I forgot}.
+青木> … 私[わたし] も です 。 | ...{私 Me} {も too}.
+* wait .8
+青木> 家[いえ] に いる と 、 何[なん]だか 、 落[お]ち着[つ]かなくて=落ち着く 。 | I just {落ち着かなくて can't seem to settle down} {家+に at home}.
+* wait .6
+ペン田> … わかる 。 家[いえ] に は 、 だれ も 、 忘[わす]れ物[もの] を 届[とど]け=届ける に 来[こ]ない=来る 。 | ...{わかる I know}. {だれ+も Nobody} {来ない ever comes} to {家 my apartment} {届け+に to hand} anything in.
+* wait .8
+ken puzzled
+青木> ポンコツ は ？ | How about you, {ポンコツ Ponkotsu}?
+* wait 1
+* mark home
+ポンコツ3号> … 私[わたし] は 、 ここ が 、 家[いえ] です 。 | ...For {私 me}, {ここ this} is {家 home}.
+* wait 1.8
+penda sad
+ken sad
+ペン田> … そう だった な 。 | ...{そう So} it is.
+* wait 1
+ポンコツ3号> 帰[かえ]って=帰る も 、 ここ です 。 | {帰って+も When I go home}, I'm still {ここ here}.
+* wait 1.2
+?? ポンコツ は 、 なぜ 会社[かいしゃ] に いました=いる か 。 | 遺失物係[いしつぶつがかり] が 、 自分[じぶん] の 家[いえ] だ から です 。 | 忘[わす]れ物[もの] を 、 取[と]り=取る に 来[き]た=来る から です 。 | 海[うみ] の 家[いえ] が 、 工事中[こうじちゅう] だった から です 。
+= home | The other two had to sneak in. Ponkotsu never left. | Why was Ponkotsu in the office?
+^ ほか の 二人[ふたり] は 、 こっそり 来[き]て いました 。 ポンコツ だけ は 、 本当[ほんとう] に 「 家[いえ] 」 に いた の です 。
+% 棚[たな] の 上[うえ] | The Top Shelf
+[lostoffice mid] Only Penda and Aoki now. Penda speaks without looking round.
+ken 92 plain
+penda 240 plain
+ペン田> … 青木[あおき] くん 。 一[ひと]つ だけ 、 聞[き]く 。 | ...{青木 Aoki}. {だけ Just} {一つ one question}.
+ken sweat
+* wait .6
+* camera in to=penda zoom=1.5 in=1
+?> ペン田 | さっき 、 あの 棚[たな] で 、 何[なに] を 探[さが]して=探す いた=いる 。 | {何 What} were you {探して+いた looking for} on {あの those} {棚 shelves} {さっき just now}? | 青木
+- right | 今[いま] は 言[い]えません=言う 。 でも 、 言[い]える=言う 時[とき] が 来[き]=来る 次第[しだい] 、 お話[はな]し します=する 。 | I {言えません can't say} {今 yet}. {でも But} {お話し+します I'll tell you} {次第 as soon as} I can.
+- near | 今[いま] は 言[い]えません=言う 。 でも 、 言[い]える=言う 時[とき] が 来[き]て=来る 以来[いらい] 、 お話[はな]し して=する います=いる 。 | I {言えません can't say} {今 yet}. {でも But} {お話し+して+います I've been telling you} {以来 ever since} I could. | … 一度[いちど] も 、 聞[き]いて=聞く いない=いる ぞ 。 | ...I {聞いて+いない haven't heard} a word of it.
+- wrong | 係長[かかりちょう] こそ 、 あの 棚[たな] に 何[なに] を 隠[かく]して=隠す いる ん です か 。 | What {こそ about you}, {係長 Chief}? {何 What are} you {隠して+いる hiding} on those {棚 shelves}? | … 隠[かく]して=隠す など いない=いる 。 棚[たな] の 上[うえ] に は 、 何[なに] も ない=ある 。 | ...I'm {隠して+など+いない not hiding} anything. There's {何+も+ない nothing} {上 on top of} {棚 the shelves}.
+&= before
+[tabletop close time=evening] The oldest slip from the umbrella.
+* noise none
++ n2stripold 170 100 156
+ペン田> … 子供[こども] の 字[じ] だ な 。 | ...That's a {子供 child's} {字 writing}. | off
+* wait .6
+[lostoffice mid time=evening] Penda, trying very hard not to look at the top of the shelves.
+* noise none
+penda 240 sad
+ken 92 sad
+ペン田> 箱[はこ] なら 、 ここ に は いくらでも ある 。 | There's {いくらでも no end of} {箱 boxes} in {ここ here}.
+* wait .8
+&= good | 待[ま]つ の は 得意[とくい] だ | Good at Waiting | 〜次第 means "as soon as": the promise comes first, and the telling follows. 〜て以来 means "ever since", so it only works for something that has already begun.
+^ 「 〜 次第[しだい] 」 は 「 〜 したら 、 すぐ に 」 、 「 〜 て 以来[いらい] 」 は 「 〜 して から 、 ずっと 」 と いう 意味[いみ] です 。
+[lostoffice mid] Penda holds out a bowl of tea.
+penda 240 plain hold=teabowl,both
+ken 92 shock
+* sound pour
+* wait .8
+ペン田> … わかった 。 待[ま]つ の は 、 得意[とくい] だ 。 | ...{わかった All right}. I'm {得意 good at} {待つ+の waiting}.
+* wait .6
+ken happy
+青木> … ありがとう ございます 。 | ...{ありがとう+ございます Thank you}.
+&= oops | 左[ひだり] の 手袋[てぶくろ] | Left Gloves | 〜次第 means "as soon as": the promise comes first, and the telling follows. 〜て以来 means "ever since". Penda looked at the top shelf a little too quickly, and so did everybody else.
+^ 「 〜 次第[しだい] 」 は 「 〜 したら 、 すぐ に 」 、 「 〜 て 以来[いらい] 」 は 「 〜 して から 、 ずっと 」 と いう 意味[いみ] です 。
+[lostoffice wide] A box has come down off the shelf. The floor is covered in knitted things with five fingers, and every one is for the left hand.
+ken 60 sweat
+penda 280 angry hip,hip
+ponkotsu 170 dizzy
++ n2gloves 172 190 130
+* sound crash
+ポンコツ3号> ピッ 。 左手[ひだりて] 、 四十六[よんじゅうろく] 。 右手[みぎて] 、 ゼロ 。 | {ピッ Beep}. {左手 Left hands}, {四十六 forty-six}. {右手 Right hands}, {ゼロ zero}.
+* wait .6
+ペン田> … 見[み]た=見る だろう 。 手袋[てぶくろ] だ 。 手袋[てぶくろ] しか ない=ある 。 | ...{見た+だろう You see}? {手袋 Gloves}. {しか+ない Nothing but} gloves.
+&= always
+[lostoffice wide] Five in the evening, and time for the last call of the day. All three are squeezed in front of one camera, with one cloth behind them.
+* clock 17:00
+* noise office
++ n2clothroom 170 84 210 back
+ken 96 sweat
+ponkotsu 176 proud
+penda 258 proud hip,hip
+* sound robot-beep
+大神> … 全員[ぜんいん] 、 家[いえ] に いる な 。 | ...You're {全員 all} {家+に at home}, then. | off
+* wait .5
+ペン田> もちろん です 。 青木[あおき] くん の 家[いえ] に 、 集[あつ]まって=集まる います=いる 。 | {もちろん Of course}, sir. We've {集まって+います all gathered} at {青木 Aoki's}.
+* wait 1
+[office mid] Ōgami's picture on the call. Behind him is a wall of handsome books, which is hanging a little crooked.
+boss 170 plain specs=up
++ n2clothbooks 170 74 190 back
++ n2callogami 170 100 100
+大神> 結構[けっこう] 。 私[わたし] も 、 家[いえ] の 書斎[しょさい] だ 。 | {結構 Very good}. {私 I}'m in my {書斎 study} at {家 home}, {も too}.
+* wait .8
+* sound cloth
+* wait .5
+boss puzzled
+* wait .6
+[office mid] The cloth with the books on it has come down. Behind Ōgami is his office, exactly as it is every day.
+boss 170 shock specs=up
++ n2callogami 170 100 100
+* sound record-scratch
+* wait 1.6
+青木> … 部長[ぶちょう] も 、 会社[かいしゃ] です か 。 | ...You're at {会社 the office} {も as well}, {部長 sir}? | off
+* wait 1
+boss sweat
+* mark kouji
+大神> … 工事[こうじ] は 、 ない=ある 。 君[きみ] たち を 、 休[やす]ませたかった=休む だけ だ 。 | ...There's {ない no} {工事 work} on the air conditioning. I {だけ only} {休ませたかった wanted to make} {君+たち you all} take a day off.
+* wait 1.2
+[lostoffice wide] The three of them look at the screen, and then at the cloth, which has chosen this moment to come down.
+* noise office
++ n2sheet 176 188 150
+ken 96 shock
+ponkotsu 176 shock
+penda 258 shock hip,hip
+* wait .8
+ペン田> … 部長[ぶちょう] こそ 、 休[やす]んで=休む ください=下さる 。 | ...{こそ You're the one} who should {休んで take a day off}, {部長 sir}.
+* wait .6
+大神> … 帰[かえ]り方[かた] が 、 わからん=わかる ん だ 。 | ...I've {わからん forgotten} {帰り方 how to go home}. | off
+* wait 1.6
+[lostoffice mid time=evening cut=fade] Evening. Aoki is in the doorway, ready to leave.
+* noise office
++ doorway 92 250 150 back
+ken 92 happy
+penda 250 plain
+青木> では 、 家[いえ] に … いえ 、 「 家[いえ] 」 に 、 帰[かえ]ります=帰る 。 | {では Well}, I'm {帰ります going home}. I mean, going "home".
+ペン田> うむ 。 私[わたし] は 、 もう 少[すこ]し 、 「 家[いえ] 」 に いる 。 | {うむ Right}. {私 I}'ll {いる stay} "home" {もう+少し a little longer}.
+* react ken laugh
+ken offL by=walk
+* sound door-close
+* wait .8
+penda sad
+* wait 1
+[lostoffice wide time=night cut=fade] Late at night. Penda, alone, takes an old box down from the very top of the shelves.
+* clock 20:10
+* noise none
+* sound clock-tick
+penda 150 plain front,front hold=n2oldbox,both face=1
+* wait 2
+[tabletop close time=night] The lid of the box, close up. The label is written in square, serious letters, and it's eleven years old.
+* noise none
++ n2boxlid 170 100 156
+* wait 1.2
+* mark lid
+ペン田> 「 二月[にがつ] 九日[ここのか] 。 子供[こども] の 箱[はこ] 。 持[も]ち主[ぬし] 、 名前[なまえ] を 言[い]わず=言う に 帰[かえ]る 」 … 。 | "{二月 February} {九日 9}. A {子供 child's} {箱 box}. {持ち主 The owner} {帰る went home} {言わず+に without giving} {名前 a name}"... | off
+* wait 1.4
+ペン田> … 規則[きそく] で は 、 三[さん]か月[げつ] で 、 捨[す]てなければ=捨てる ならなかった=なる 。 | ...Under {規則 the rules}, I {捨てなければ+ならなかった had to throw it away} after {三か月 three months}. | off
+* wait 2
+&= next | 忘年会[ぼうねんかい] | The Year-End Party
+[lostoffice mid] A paper banner hangs on the wall. It says "Year-End Party", and it's February.
+* noise office
++ n2banner 234 42 104 back
+ken 92 puzzled
+penda 246 proud
+青木> 係長[かかりちょう] 。 今[いま] 、 二月[にがつ] です よ 。 | {係長 Chief}. It's {二月 February}.
+ペン田> 予約[よやく] が 、 取[と]れなかった=取れる ん だ 。 | I {取れなかった couldn't get} {予約 a booking}.
+? 青木[あおき] は 、 棚[たな] の 所[ところ] で 何[なに] を 探[さが]して=探す いました=いる か 。 | 十一年前[じゅういちねんまえ] の 二月[にがつ] の 箱[はこ] です 。 | 持[も]ち主[ぬし] の わからない=わかる 傘[かさ] です 。 | ポンコツ の 古[ふる]い 部品[ぶひん] です 。
+= kasa | In the dark, Aoki was reading the dates: "February, eleven years ago..." | What was Aoki looking for on the shelves?
+^ 明[あ]かり の 消[き]えた 棚[たな] の 前[まえ] で 、 「 十一年前[じゅういちねんまえ] の 、 二月[にがつ] … 」 と 、 箱[はこ] の 札[ふだ] を 読[よ]んで いました 。
+? 大神[おおがみ] 部長[ぶちょう] は 、 なぜ 在宅[ざいたく] 勤務[きんむ] に した=する の です か 。 | みんな に 、 休[やす]んで=休む ほしかった から です 。 | 空調[くうちょう] の 工事[こうじ] が 、 あった=ある から です 。 | 家[いえ] の 書斎[しょさい] を 、 見[み]せたかった=見せる から です 。
+= kouji | There was no work on the air conditioning. He wanted them to rest, and then came in himself. | Why did Ōgami make everybody work from home?
+^ 工事[こうじ] は 、 嘘[うそ] でした 。 休[やす]み を 取[と]らない 部下[ぶか] を 、 休[やす]ませたかった の です 。
+? ペン田[だ] の 箱[はこ] に ついて=つく 、 正[ただ]しい の は どれ です か 。 | 規則[きそく] に 反[はん]して=反する 、 捨[す]てず=捨てる に 取[と]って=取る おきました=おく 。 | 持[も]ち主[ぬし] の 名前[なまえ] が 、 書[か]いて=書く ありました=ある 。 | 中身[なかみ] は 、 手袋[てぶくろ] だけ でした 。
+= lid | It should have been thrown away after three months. That was eleven years ago. | Which is true of Penda's box?
+^ 三[さん]か月[げつ] で 捨[す]てる 規則[きそく] でした が 、 ペン田[だ] は 十一年[じゅういちねん] も 、 その 箱[はこ] を 棚[たな] の 上[うえ] に 隠[かく]して いました 。
+~ 〜の一本や二本 takes a small number and waves it away: "an umbrella or two is nothing". The joke only works with a small number.
+^ 「 〜 の 一[ひと]つ や 二[ふた]つ 」 は 、 「 少[すこ]し ぐらい は 、 あって も 当[あ]たり前[まえ] だ 」 と いう 言[い]い方[かた] です 。

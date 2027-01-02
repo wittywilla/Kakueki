@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>Say this listens while you speak, and tells you how clear you were. Your voice is graded on this computer. If you use another Kakueki server that has speech recognition, it may listen too.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Files you save in Kakueki, such as your recovery code, go in your Downloads folder.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Kakueki uses your network only to open another Kakueki server that you choose.</string>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsArbitraryLoadsInWebContent</key>
+		<true/>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+	</dict>
+</dict>
+</plist>

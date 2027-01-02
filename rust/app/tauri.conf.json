@@ -1,0 +1,18 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Kakueki",
+  "identifier": "app.kakueki.desktop",
+  "app": { "windows": [], "withGlobalTauri": false, "security": { "capabilities": [] } },
+  "bundle": {
+    "active": true,
+    "targets": ["app", "dmg", "nsis", "deb", "appimage"],
+    "category": "Education",
+    "copyright": "Copyright the Kakueki contributors",
+    "shortDescription": "Learn Japanese, one station at a time",
+    "icon": ["icons/32x32.png", "icons/128x128.png", "icons/128x128@2x.png", "icons/icon.icns", "icons/icon.ico"],
+    "resources": { "../../client/": "inside/client/", "../build/course/": "inside/course/", "../../third_party/kanjivg/strokes.json": "inside/strokes.json", "../../LICENSE": "inside/LICENSE", "../../LICENSE-CONTENT": "inside/LICENSE-CONTENT", "../../CREDITS.md": "inside/CREDITS.md" },
+    "macOS": { "minimumSystemVersion": "13.0", "signingIdentity": "-", "entitlements": "Entitlements.plist" },
+    "windows": { "webviewInstallMode": { "type": "downloadBootstrapper" }, "nsis": { "installMode": "currentUser", "installerHooks": "windows-hooks.nsh" } },
+    "linux": { "deb": { "depends": ["gstreamer1.0-plugins-base", "gstreamer1.0-plugins-good", "gstreamer1.0-plugins-bad", "gstreamer1.0-pulseaudio", "xdg-utils"], "conflicts": ["kakueki-desktop"], "replaces": ["kakueki-desktop"] }, "appimage": { "bundleMediaFramework": true } }
+  }
+}

@@ -70,7 +70,7 @@
 工場|こうじょう|n|factory
 場所|ばしょ|n|location, spot
 受付|うけつけ|n|reception desk
-駐車場|ちゅうしゃじょう|n|car park
+駐車場|ちゅうしゃじょう|n|parking lot
 特急|とっきゅう|n|limited express
 急行|きゅうこう|n|express
 新幹線|しんかんせん|n|bullet train
@@ -174,7 +174,7 @@
 複雑|ふくざつ|adj-na|complicated
 大事|だいじ|adj-na|important
 安全|あんぜん|adj-na|safe
-危険|きけん|adj-na|dangerous
+危険|きけん|adj-na|danger, hazardous (formal)
 正しい|ただしい|adj-i|correct
 珍しい|めずらしい|adj-i|rare, unusual
 美しい|うつくしい|adj-i|beautiful
