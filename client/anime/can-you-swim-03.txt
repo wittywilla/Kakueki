@@ -280,7 +280,7 @@ noa happy
 &= next | ポスター | The Poster
 [xn5cpoollobby wide] At the pool, there's a new poster on the wall. Penda stares at it and can't move.
 * noise none
-+ xn5cposter 76 116 92
++ xn5cswimposter 76 116 92
 penda 196 shock empty=1
 * wait .9
 ペンダ> … これ は 、 わたし です か 。 | ...Is {これ this} {わたし me}?
