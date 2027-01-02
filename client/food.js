@@ -49,7 +49,7 @@ function frameJa(g) {
 // One screen with a picture above, or beside, the words. Gives each activity its tools.
 function table(title) {
   const ja = onlyJa(), lv = level(), g = arena(ja ? plain(title.ja) : title.en, '#/food'); let en = lv === 'NEW' || lv === 'N5';
-  const pic = h('div.fdpic'), panel = h('div.panel.talkbox.fdsay'); fill(g.stage, h('div.scene.fd', pic, panel)); g.stage.classList.add('sceneplay'); g.foot.classList.add('fdfoot'); if (ja) frameJa(g);
+  const pic = h('div.fdpic'), panel = h('div.panel.talkbox.fdsay'); fill(g.stage, h('div.scene.fd', pic, panel)); g.stage.classList.add('sceneplay', 'fdstage'); g.foot.classList.add('fdfoot'); if (ja) frameJa(g);
   const tap = info => sheet(info.word, h('div.big', { lang: 'ja' }, info.word, info.kana !== info.word && h('span.reading', info.kana)), !ja && h('p.cue', info.en), sayBtn(info.word));
   const J = (src, o = {}) => jp(src, { tap: o.tap === false ? undefined : tap, more: k => { const e = wordHelp(k.surface) || wordHelp(k.lemma); return e && { word: k.surface, kana: k.kana, en: e }; } });
   const t = (x, o) => (typeof x === 'string' ? t({ en: SAY[x][0], ja: SAY[x][1] }, { tap: false }) : ja ? J(x.ja, o) : x.en), say = k => (ja ? plain(SAY[k][1]) : SAY[k][0]);
