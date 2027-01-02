@@ -122,7 +122,7 @@ boss 268 puzzled
 mei tired
 月島> 私[わたし] も 、 今[いま] 、 知[し]りました 。 | That's news to me as well.
 * wait 1.2
-[n1lowlake wide] A man in work clothes is standing in the way, beside a board on a post. He's polite, and he isn't moving.
+[n1lowlake wide] A man in work clothes is standing in the way, beside a notice on a post. He's polite, and he isn't moving.
 * noise birds
 + sign 226 156 50
 clerk 276 plain g=184 wear=work
@@ -161,7 +161,7 @@ boss 226 plain g=150 k=.82
 佐々木> … 父[ちち] が 、 閉[し]めた=閉める 駅[えき] だ 。 | ...This is the station my father closed.
 * mark father
 * wait 1.6
-[n1lowstation mid] Sasaki takes off his glasses, wipes them, and puts them on again. Then he bows, low and long, to nobody.
+[n1lowstation mid] Sasaki stands at the edge of the platform for a long time. Then he bows, low and long, to nobody.
 * clock none
 * noise wind
 boss 190 sad
@@ -198,7 +198,7 @@ mei 112 sweat g=184 wear=overcoat down,hold hold=stopwatch,r
 月島> 敷居[しきい] だ 。 … 半分[はんぶん] の ところ=所 だけ 、 すり減[へ]って いる 。 | The doorsill. ...It's worn away in just one place. Halfway. | think
 * mark sill
 * wait 2
-[n1lowhouse mid] Tsukishima crouches by the stone. She lays her hand on the hollow, and it fits.
+[n1lowhouse mid] Tsukishima can't take her eyes off the hollow in the stone.
 * noise wind
 mei 170 sad wear=overcoat
 * wait 1.4
@@ -207,7 +207,7 @@ mei 170 sad wear=overcoat
 mei happy
 月島> 直[なお]さなかった 理由[りゆう] が 、 また 一[ひと]つ 、 増[ふ]えた=増える 。 | That's one more reason not to fix it. | think
 * wait 1
-[n1lowhouse mid] Tsukishima is standing again, with her phone in her hand.
+[n1lowhouse mid] Tsukishima has her phone in her hand now.
 * noise wind
 mei 130 plain wear=overcoat down,hold hold=phone,r
 * sound camera-shutter
@@ -223,16 +223,17 @@ mei laugh
 * mark chestnuts
 * wait 1.4
 % 明[あ]かり | The Light
-[n1lowstation wide cut=fade] Back at the platform. Mike is at the foot of the path, digging with both front paws. Mud flies.
+[n1lowstation wide cut=fade] Back at the platform. Mike sits at the foot of the path, very pleased. There's something rusty beside them.
 * clock 10:30
 * noise wind
 mike 126 proud g=150 k=.7
++ n1lantern 164 134 30
 boss 250 puzzled g=150 k=.82
 * sound cloth
 * wait 1.6
 佐々木> 月島[つきしま] くん 。 補助員[ほじょいん] が 、 何[なに] か 、 見[み]つけた=見つける よう だ ぞ 。 | Tsukishima. Your assistant seems to have found something.
 * wait 1
-[n1lowstation mid] Tsukishima holds up an old iron lantern. Dried mud falls off it. Mike looks as if they'd made it themself.
+[n1lowstation mid] Tsukishima holds up an old iron lantern. There's still mud on it. Mike looks as if they'd made it themself.
 * clock none
 * noise wind
 mei 110 puzzled wear=overcoat gloves=1 down,out hold=n1lantern,r
@@ -252,7 +253,7 @@ mei 150 sad wear=overcoat gloves=1 down,out hold=n1lantern,r
 ?? ランプ が 見[み]つかった=見つかる 場所[ばしょ] から 、 どんな こと が 分[わ]かる か 。 | 坂[さか] を 下[お]りて きた=くる 人[ひと] は 、 駅[えき] まで たどり着[つ]いて いた=いる 。 | 坂[さか] を 下[お]りて きた=くる 人[ひと] は 、 途中[とちゅう] で 引[ひ]き返[かえ]した 。 | ランプ は 、 車掌[しゃしょう] が 駅[えき] に 忘[わす]れた=忘れる もの だった=です 。
 = reached | It was lying at the foot of the path, beside the platform. So the person with the light got to the station, after the train had gone. | What does the place where the lantern was found tell us?
 ^ ランプ は 、 坂[さか] の 途中[とちゅう] で は なく 、 駅[えき] の すぐ 横[よこ] に ありました 。 その 人[ひと] は 、 列車[れっしゃ] が 出[で]た あと で 、 駅[えき] に 着[つ]いた の です 。
-[n1lowstation mid] Sasaki holds out his handkerchief. Tsukishima turns the lantern over, and wipes the bottom of it.
+[n1lowstation mid] Sasaki comes closer. Tsukishima turns the lantern over, and wipes the bottom of it with her glove.
 * noise wind
 boss 250 plain
 mei 92 puzzled wear=overcoat gloves=1 down,hold hold=n1lantern,r
@@ -263,7 +264,7 @@ mei 92 puzzled wear=overcoat gloves=1 down,hold hold=n1lantern,r
 * noise none
 + n1lanternname 170 100 190
 * wait 3
-[n1lowstation mid] The handkerchief has fallen. Tsukishima doesn't pick it up.
+[n1lowstation mid] Tsukishima has stopped wiping. She doesn't say anything.
 * noise wind
 boss 250 puzzled
 mei 92 shock wear=overcoat gloves=1 down,hold hold=n1lantern,r
@@ -343,7 +344,7 @@ mei happy
 * wait 1.6
 &= oops | 下手[へた] な 嘘[うそ] | A Terrible Liar | ほとぼりが冷める is when the fuss about something you did has died down, so it makes you sound like a burglar. And an outright "no" never works on Gen. Saying that you need time isn't a lie.
 ^ 「 ほとぼり が 冷[さ]める 」 は 、 騒[さわ]ぎ や 事件[じけん] の あと 、 世間[せけん] の 関心[かんしん] が 薄[うす]れる こと です 。 「 確[たし]かめて から お話[はな]し します 」 と 言[い]えば 、 嘘[うそ] に なりません 。
-[n1linedusk mid time=evening] Gen takes a fish-shaped cake out of his pocket, breaks it, and holds out the bigger half.
+[n1linedusk mid time=evening] Gen takes a fish-shaped cake out of his pocket, and holds it out to her.
 * noise crickets
 jii 92 happy hat=flat down,out hold=taiyaki,r
 mei 256 sad
@@ -393,8 +394,8 @@ mei happy
 [room wide time=night cut=fade] Gen's apartment. Gen stands in front of his wall of notes with a red pencil in his hand. He has his coat and cap on.
 * clock 21:40
 * noise crickets
-+ n1notes 236 76 110 back
-jii 110 plain hat=flat wear=overcoat down,out hold=redpencil,r,40
++ n1notes 250 76 110 back
+jii 84 plain hat=flat wear=overcoat down,out hold=redpencil,r,40
 * wait 2
 源> … 日曜[にちよう] じゃ 、 早[はや]い ん だ よ 。 月島[つきしま] さん 。 | ...Sunday's too early, Tsukishima.
 * mark tooearly
