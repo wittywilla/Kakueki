@@ -21,6 +21,7 @@ const MARKS = { // what's in the middle of each station's stamp, about 24 across
   tunnel: 'M-11 8V0q0-9 11-9t11 9v8zM-6 8V2q0-6 6-6t6 6v6M-4 8l4-8 4 8M-3 5h6',
   apple: 'M0-5q-4-4-8-2q-5 3-2 9q3 8 7 7q3-1 3-1t3 1q4 1 7-7q3-6-2-9q-4-2-8 2zM0-5q0-4 3-6M3-8q5-3 6 0q-3 3-6 0',
   shell: 'M0 8q-12-4-11-14q5-4 11-4t11 4q1 10-11 14zM0 8v-17M0 8l-6-15M0 8l6-15M-3 8h6v3h-6z',
+  bridge: 'M-12 3h24M-12 6h24M-11 3q11-16 22 0M-6-2v5M0-5v8M6-2v5M-8 6v5M8 6v5',
   boat: 'M-11 1h22l-4 6h-14zM0 1v-11l8 8h-8M-12 10q3-3 6 0t6 0t6 0t6 0',
 };
 const mark = (x, y, r, c, kind, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn})" stroke="${c}" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="${r}" stroke-width="2"/><circle r="${r - 3}" stroke-width=".8"/><path transform="scale(${r / 17})" d="${MARKS[kind]}" stroke-width="1.700"/></g>`;
@@ -184,3 +185,19 @@ add('n5shelltable', p('M-60 0h120l8 12h-136z', '#DDAA70', 2.6) + shell(0, -18, 1
 // The whole line in the sand, seen from above: eight small stations, the sea, and then nothing.
 add('n5sandmap', p('M-140-40q40-14 130-8t150 0v96h-280z', '#F3DDA8', 0) + L('M-128 34q60-40 120-14t104-30', 7, wet) + L('M-128 34q60-40 120-14t104-30', 2, '#8F6A38') + [[-128, 34], [-96, 17], [-62, 9], [-28, 15], [4, 24], [36, 19], [66, 5], [94, -9]].map(([x, y]) => o(x, y, 7, 7, '#FFF6E2', 2.4)).join('') + shell(96, -28, .7), [142, 50]);
 SET_PLACES.n5sandtop = () => flat(-60, -260, 460, 480, '#F3DDA8') + many(24, i => o(-30 + (i * 67) % 400, 6 + (i * 43) % 190, 1.2, 1.2, '#CBA868', 0)) + p('M-60-10q60 24 130 8t130 6t200-10V-260H-60z', '#8FCBDD', 2) + L('M-60 6q60 24 130 8t130 6t200-10', 3, W);
+// Episode 10: a long iron bridge over a valley, the small station on its far side, and an express that doesn't stop.
+const TENTH = neat(-44, -20, '下、見て！', 12) + rough(-44, 2, '見ません！！', 11) + neat(-44, 24, '目、あけて！', 11);
+page('10old', '橋', 'bridge', TENTH, false); page(10, '橋', 'bridge', TENTH);
+last(10, fresh(-43, -4, 'あと', 15) + fresh(-43, 18, '二つです。', 14)); last('10b', fresh(-43, -30, 'あと', 10) + fresh(-43, -16, '二つです。', 10) + haru(-43, 8, '待っていて', 11.5) + haru(-43, 26, 'ください。', 11.5));
+const iron = '#B5604C', truss = (x, y, n, w, h, lw) => L(`M${x} ${y}h${n * w}M${x + w / 2} ${y - h}h${(n - 1) * w}` + many(n, i => `M${x + i * w} ${y}l${w / 2} ${-h}l${w / 2} ${h}`), lw + 2.6) + L(`M${x} ${y}h${n * w}M${x + w / 2} ${y - h}h${(n - 1) * w}` + many(n, i => `M${x + i * w} ${y}l${w / 2} ${-h}l${w / 2} ${h}`), lw, iron);
+SET_PLACES.n5bridge = () => flat(-60, -260, 460, 480, '#DCE7EE') + p('M-60 120L20 40l60 60 70-76 80 80 60-50 130 90v120H-60z', '#A9C4BE', 2) + p('M-60 150L-10 96q30 20 40 110H-60zM400 150L350 96q-30 20-40 110h90z', '#8FB183', 2.4) + p('M30 200q60-40 140-30t140 30z', '#7FBBD0', 2) + [92, 250].map(x => p(`M${x - 8} 190l4-82h8l4 82z`, '#C9C2B4', 2.4)).join('') + truss(-20, 108, 10, 38, 26, 3.4) + L('M-60 112H400', 6) + L('M-60 112H400', 3, '#8C8B92');
+add('n5localfar', b(-34, -15, 68, 20, '#F4C24D', 4, 2.4) + b(-28, -10, 11, 8, '#CDEBF7', 1, 1.6) + b(-12, -10, 11, 8, '#CDEBF7', 1, 1.6) + b(4, -10, 11, 8, '#CDEBF7', 1, 1.6) + b(20, -10, 8, 13, '#CDEBF7', 1, 1.6) + flat(-33, 1, 66, 3, '#3F8F72'), [36, 18]);
+// The far side: the platform, its fence, and the end of the bridge behind it.
+SET_PLACES.n5hashi = wide => { const k = wide ? 0 : 18; return flat(-60, -260, 460, 480, '#DCE7EE') + p('M-60 120L40 60l80 50 90-64 190 90v60H-60z', '#A9C4BE', 2) + truss(-60, 120 + k, 7, 40, 34, 4) + L(`M-60 ${124 + k}H230`, 6) + p(`M210 ${150 + k}V${116 + k}h190v34z`, '#8FB183', 2.4) + L(`M-60 ${138 + k}H400`, 2.4, '#8C8B92') + flat(-60, 150 + k, 460, 130, '#E3DCCF') + L(`M-60 ${150 + k}H400`, 2.6) + flat(-60, 155 + k, 460, 7, '#FFD15C') + L(`M-60 ${155 + k}H400M-60 ${162 + k}H400`, 1.2); };
+add('n5hashisign', L('M-26 0v56M26 0v56', 5) + b(-38, -28, 76, 32, '#FFFDF6', 3, 2.8) + flat(-36, -3, 72, 5, '#3F8F72') + say(0, -8, 17, '橋'), [40, 58]);
+add('n5express', p('M-190-30h330q44 4 56 34q0 10-12 10h-374z', '#F4F2EC', 2.8) + flat(-188, 0, 380, 7, '#C4453F') + many(9, i => b(-176 + i * 34, -22, 24, 14, '#8FB9D6', 2, 1.8)) + p('M140-22q24 4 34 18h-34z', '#8FB9D6', 1.8) + L('M-190 14h374', 3), [198, 32]);
+add('n5snailscarf', p('M-15-6q15 7 30 0l1 9q-16 7-32 0z', '#D9534A', 2.4) + p('M6 2l12 3l-3 20l-11-3z', '#D9534A', 2.4) + L('M6 18l10 3', 1.4), [20, 26]);
+// The same carriage out in the mountains: hills behind the glass.
+SET_PLACES.n5hilltrain = wide => backdrop('carriage', wide).replace(/fill="([^"]+)"/g, (m, c) => `fill="${{ ...PAINT, '#C9C8CC': '#CFE3EC' }[c] || c}"`).replace(/<path d="M64 81V62[^>]*>/, '<path d="M61 72l34-22 26 16 40-26 9 8v33H61zM173 50l26 18 36-26 44 30v9H173z" fill="#A9C4BE" stroke="#1B1B1F" stroke-width="1.4"/>').replace(/<path d="M70 44h40[^>]*>/, '').replace(/(<rect x="58" y="22" width="224" height="62" rx="7" fill=")[^"]+/, '$1#E4EFF3');
+// Episode 11 starts here: the question that gives Grandma her name.
+last(11, fresh(-43, -14, 'ちよさんは、', 12) + fresh(-43, 8, '元気ですか。', 12));
