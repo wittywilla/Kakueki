@@ -54,7 +54,6 @@ kinoshita 248 puzzled
 + xn2wisps 248 60 110 back
 朝比奈> 二駅[ふたえき] 先[さき] に 、 畑[はたけ] が ある そう です 。 毎朝[まいあさ] 、 五時[ごじ] に 起[お]きて=起きる いる と か 。 | {ある There is} a {畑 vegetable plot} {二駅 two stations} {先 along}, {そう+です apparently}. (He) {起きて gets up} at {五時 five} {毎朝 every morning}, {と+か or so they say}.
 木下> 五時[ごじ] ！ ？ … 何[なに] の 締[し]め切[き]り です か 。 | {五時 Five}?! ...{何+の What} {締め切り deadline} {です is} (it)?
-* sound rimshot
 朝比奈> トマト です 。 | (It) {です is} {トマト tomatoes}.
 * wait .6
 kinoshita sad
@@ -113,7 +112,6 @@ minoru 248 happy hat=sun hold=xn2tomatoes,both
 実> まあ 、 食[た]べながら=食べる 話[はな]しましょう=話す 。 ここ は 、 定時[ていじ] の ない 会社[かいしゃ] です 。 トマト が 社長[しゃちょう] 。 | {まあ Well}, {話しましょう let's talk} while (we) {食べながら eat}. {ここ This} {です is} a {会社 company} with {ない no} {定時 quitting time}. The {トマト tomatoes} are the {社長 president}.
 asahina laugh
 朝比奈> 社長[しゃちょう] 、 食[た]べて=食べる いい ん です か 。 | Is (it) {いい all right} to {食べて eat} the {社長 president}?
-* sound rimshot
 * wait .6
 % 十時[じゅうじ] の 疲[つか]れ=疲れる | Tired at Ten
 [xn2tomatoplot wide] The two of them sit in the shade at the edge of the plot, on a bench, with the basket between them.

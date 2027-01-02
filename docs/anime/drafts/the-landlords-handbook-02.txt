@@ -56,7 +56,6 @@ minegishi tired
 峰岸> … お茶[ちゃ] に しません=する か 。 | ...Would you like some tea?
 toyama happy
 遠山> いい ね 。 いただく よ 。 | How nice. I'd love some.
-* sound rimshot
 * wait .5
 峰岸> 聞[き]こえて=聞こえる いる じゃ ない です か ！ | You can hear me perfectly well!
 * titles
@@ -98,13 +97,11 @@ nao 130 happy
 * wait .6
 峰岸> … 岸[きし]さん 。 台所[だいどころ] が 、 二[ふた]つ あります=ある よ ね 。 | ...Kishi. There are two kitchens in here.
 岸> ええ 。 あっち で 作[つく]って=作る 、 こっち で 洗[あら]って=洗う います=いる 。 | Yes. I cook at that one and wash up at this one.
-* sound rimshot
 [xn2room204 mid] Kishi is completely at ease. Minegishi isn't.
 kishi 248 happy
 minegishi 92 puzzled
 峰岸> 変[へん] だ と は 、 思[おも]いません=思う でした か 。 | Didn't it ever strike you as odd?
 岸> 思[おも]いました=思う よ 。 でも 、 言[い]ったら=言う 、 一[ひと]つ 減[へ]る かもしれない でしょう ？ | Of course it did. But if I'd mentioned it, you might have taken one away.
-* sound rimshot
 minegishi tired
 峰岸> … この アパート の 人[ひと] は 、 どうして 、 だれ も 言[い]わない=言う ん だろう 。 | ...Why does nobody in this building ever tell me anything? | think
 * wait .5

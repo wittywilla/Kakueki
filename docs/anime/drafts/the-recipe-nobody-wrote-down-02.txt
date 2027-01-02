@@ -56,7 +56,6 @@ sota 250 puzzled from=right by=walk wear=apron
 * wait .6
 mori shock
 森> … たまたま 、 だ 。 | ...{たまたま By chance}, (it) {だ is}.
-* sound rimshot
 * titles
 % 三回目[さんかいめ] の たまたま | The Third "By Chance"
 [xn2sweetfront mid cut=wipe] Mr. Mori has straightened his sweater, and looks up at the roof as if he'd come about the tiles.
@@ -84,7 +83,6 @@ sota 248 puzzled wear=apron
 千歳> スパイ なら 、 もう 少[すこ]し 、 上手[じょうず] に 隠[かく]れる でしょう 。 | {なら If} (he) were a {スパイ spy}, (he) {でしょう would surely} {隠れる hide} {もう+少し a little} {上手+に better}.
 chitose happy
 千歳> おじいちゃん も 、 おじいちゃん で ね 。 お菓子[かし] を 出[だ]す とき は 、 必[かなら]ず 、 「 たまたま 余[あま]った=余る 」 。 | And {おじいちゃん Grandpa} was {おじいちゃん#2 Grandpa}. {とき When} (he) {出す served} {お菓子 sweets}, (it) was {必ず always} "(they) {たまたま happened} to be {余った left over}".
-* sound rimshot
 * wait .6
 * sound phone-buzz
 chitose shock
@@ -198,7 +196,6 @@ hayato happy
 颯太> その 次[つぎ] の 日[ひ] から 、 毎日[まいにち] 、 来[き]て=来る くださって=くださる いる ん です ね 。 | And (you) have {来て+くださって+いる been coming} {毎日 every day} {から since} {その+次 the next} {日 day}.
 hayato sweat
 配達員> … いえ 。 たまたま 、 です 。 たまたま 、 この 道[みち] から 、 始[はじ]める だけ で 。 | ...{いえ No}. (It) {です is} {たまたま by chance}. (I) {だけ just} {たまたま#2 happen} to {始める start} {から from} {この this} {道 street}.
-* sound rimshot
 * wait .6
 hayato happy
 配達員> では 、 残[のこ]り の 百軒[ひゃっけん] 、 行[い]って=行く きます=来る 。 | {では Well then}, (I)'m {行って+きます off} to the {残り+の remaining} {百軒 hundred houses}.

@@ -59,7 +59,6 @@ nagasawa 120 happy
 boss 290 tired
 長沢> 「 本日[ほんじつ] は 」 の 後[うし]ろ で 、 違[ちが]う セミ が 三匹[さんびき] 、 鳴[な]いて=鳴く います=いる 。 つまり 、 夏[なつ] の 夕方[ゆうがた] です 。 | {三匹 Three} {違う different} {セミ cicadas} {います are} {鳴いて singing} {後ろ+で behind} "{本日 today}". {つまり In other words}, (it) {です is} a {夏 summer} {夕方 evening}.
 課長> … 君[きみ] は 、 家[いえ] に 帰[かえ]った=帰る ほう が いい 。 | ...{君 You} {ほう+が+いい had better} {帰った go} {家 home}.
-* sound rimshot
 * wait .5
 [tabletop close] The first piece of the sound, much larger. Far below the cicadas there's a small bump, and then another, and another, all the same distance apart.
 + xn2creakwave 170 104 182
@@ -81,7 +80,6 @@ boss 248 plain down,point
 boss sweat
 課長> … ところ で 、 そろそろ 、 布団[ふとん] を 干[ほ]したい=干す ん だ が 。 明日[あした] の 天気[てんき] は ？ | ...{ところ+で By the way}, (I) {干したい would like to air} (my) {布団 futon} {そろそろ soon}. {明日+の Tomorrow's} {天気 weather}?
 長沢> 課長[かちょう] 。 あれ は 、 天気予報[てんきよほう] で は ありません=ある 。 | {課長 Chief}. {あれ That} {で+は+ありません isn't} a {天気予報 weather forecast}.
-* sound rimshot
 % 海[うみ] は 、 晴[は]れ=晴れる | The Sea Is Clear
 [xn2railsshut wide cut=fade] Saturday morning at the crossing. The bar is down. Chika has no school bag today, but she hasn't missed the 7:50. Nagasawa is in ordinary clothes.
 * clock 7:50

@@ -148,7 +148,6 @@ jun 92 tired wear=apron
 柴田> 三分[さんぷん] 遅[おそ]い 。 … カレー の 話[はなし] だ が 。 | (You) are {三分 three minutes} {遅い late}. ...{話+だ+が About} the {カレー curry}.
 江口> まさか … 柴田[しばた]さん も 、 塩[しお] を ？ | {まさか Don't tell me}... {塩 salt}, {柴田さん Shibata}, {も too}?
 genzo shock
-* sound rimshot
 柴田> なぜ 、 知[し]って=知る いる ！ ？ | {なぜ How} do (you) {知って+いる know}?!
 * wait .8
 [xn2fest wide cut=fade] The festival again. Shibata stands next to the same pot, looking proud, with an alarm clock in his hands.

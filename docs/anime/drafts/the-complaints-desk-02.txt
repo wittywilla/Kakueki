@@ -62,7 +62,6 @@ nishi 60 puzzled
 samuel 280 puzzled
 新井> 向井[むかい]さん 。 うち の 炊飯器[すいはんき] 、 ため息[いき] なんて つきました っけ 。 | Mukai. Do our rice cookers sigh?
 向井> つく わけ が ない だろう 。 … 歌[うた]う だけ だ 。 | Of course they don't. ...They only sing.
-* sound rimshot
 * titles
 % また カレー です か | Curry Again?
 [xn2cellar mid cut=wipe] Arai holds the handset out to Nishi. Nishi points at themselves. Arai nods.
@@ -74,7 +73,6 @@ nishi 248 shock
 新井> 炊飯器[すいはんき] 担当[たんとう] でしょう ？ | You're in charge of rice cookers, aren't you?
 西> いつ から … 。 | Since when...?
 新井> 今[いま] から 。 | Since now.
-* sound rimshot
 [xn2callsplit mid] The screen is split down the middle: Nishi in the basement on the left, and a customer in his kitchen on the right.
 nishi 82 sweat down,ear hold=xn2handset,r
 papa 258 angry down,ear hold=phone,r
@@ -95,7 +93,6 @@ papa 92 sweat down,ear hold=phone,r
 客> この 前[まえ] なんて 、 「 シャツ 、 裏返[うらがえ]し=裏返す です よ 」 って 。 | The other day it told me, "Your shirt's on inside out."
 西> … 本当[ほんとう] に 、 裏返[うらがえ]し=裏返す だった ん です か 。 | ...And was it? | off
 客> … 裏返[うらがえ]し=裏返す でした 。 | ...It was.
-* sound rimshot
 * wait .5
 [xn2cellar mid] Nishi covers the handset and turns to Mukai, who is counting on his fingers.
 nishi 92 puzzled hold=xn2handset,r

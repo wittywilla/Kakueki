@@ -104,7 +104,6 @@ kazami 70 plain from=left by=walk
 * wait .6
 職員> 十二番[じゅうにばん] の 方[かた] 。 | The {方 person} with {十二番 number twelve}.
 風見> … はい 。 | ...{はい Yes}.
-* sound rimshot
 [xn2cityhall mid] Kazami has laid the three letters on the counter. The clerk smiles at all three blue stamps, one after the other.
 kazami 92 plain
 daichi 248 happy
@@ -178,7 +177,6 @@ kazami shock
 + xn2deliverybook 170 106 176
 風見> 受[う]け取[と]った=受け取る 人[ひと] の サイン … 。 これ 、 何[なん] て 読[よ]む ん です か 。 | The {サイン signature} of the {人 person} who {受け取った took} (it)... {何+て How} do (you) {読む read} {これ this}? | off
 職員> … 波[なみ] 、 でしょう か 。 | ...A {波 wave}, {でしょう+か maybe}? | off
-* sound rimshot
 * wait .8
 [xn2cityhall close] Kazami isn't laughing.
 kazami C sad

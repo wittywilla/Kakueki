@@ -74,7 +74,6 @@ miura 206 sweat hold=papercuphot,r
 小林> 三浦[みうら]さん は 、 東京[とうきょう] で 、 どんな お仕事[しごと] を ？ | So, Miura, what did you do in Tokyo?
 三浦> 計画[けいかく] を 立[た]てる 仕事[しごと] です 。 | I make plans.
 戸田> 計画[けいかく] ！ すてき です ね 。 うち に は 、 計画[けいかく] が 一度[いちど] も ありません でした 。 | Plans! How lovely. We've never had a plan here.
-* sound rimshot
 [xn2branch mid] Iwata puts his head on one side. It's such a natural question.
 miura 92 sweat
 isamu 248 plain
@@ -93,7 +92,6 @@ isamu 292 happy
 戸田> 多[おお]い か どうか は ともかく 、 朝[あさ] が 早[はや]い です ね 。 漁師[りょうし]さん は 、 四時[よじ] に 来[き]ます=来る 。 | Many or not, they certainly come early. The fishermen are here at four.
 三浦> 四時[よじ] ！ ？ | Four?!
 戸田> 部長[ぶちょう] は 、 もう 起[お]きて=起きる います=いる から 。 | The boss is already up, you see.
-* sound rimshot
 * wait .5
 [xn2branch close] Miura has taken out a pen, and then put it away again.
 miura C sad
@@ -125,14 +123,12 @@ miura 50 puzzled
 * wait .6
 三浦> … みんな 、 部長[ぶちょう] に 挨拶[あいさつ] して います=いる ね 。 | ...Everybody's saying hello to the boss.
 岩田> ええ 。 私[わたし] に は 、 だれ も しません=する 。 | Yes. Nobody ever says hello to me.
-* sound rimshot
 [xn2harbor mid] The fish seller is holding out a fish to Iwata. Or rather, past Iwata.
 botan 92 happy hold=fish,r
 isamu 248 happy
 魚屋さん> はい 、 これ 、 部長[ぶちょう] に 。 | Here, this is for the boss.
 岩田> ヤギ は 、 魚[さかな] を 食[た]べません=食べる よ 。 | Goats don't eat fish.
 魚屋さん> 知[し]って=知る います=いる 。 だから 、 いつも 、 支店長[してんちょう] が 召[め]し上[あ]がる ん でしょう ？ | I know. And that's why you always end up eating it, isn't it?
-* sound rimshot
 isamu laugh
 岩田> … 部長[ぶちょう] の おかげ で 、 夕飯[ゆうはん] に 困[こま]った=困る こと が ありません 。 | ...Thanks to the boss, I've never had to worry about dinner.
 * wait .5
