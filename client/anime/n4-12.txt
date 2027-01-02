@@ -91,7 +91,7 @@ mei sad
 % ぜんぶ ？ | Everything?
 [platform wide time=day cut=fade] Mei remembers. She's on bench seven, talking to a sparrow.
 * clock none
-* noise none
+* noise birds
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 mei 196 happy pose=sit face=-1
@@ -99,14 +99,17 @@ mei 196 happy pose=sit face=-1
 メイ> すずめ の 、 部長[ぶちょう] も … ？ | My sparrow boss...? | off
 * wait .8
 [platform wide time=evening] Mei remembers. She's laughing into her phone, with nobody on the other end.
+* noise platform
 mei 180 laugh down,ear hold=phone,r wear=overcoat
 メイ> 電話[でんわ] の 、 練習[れんしゅう] も … ？ | Practicing my phone calls...? | off
 * wait .8
 [n4stairs2 wide weather=rain] Mei remembers. She's halfway up the stairs, in the rain.
+* noise rain
 mei 170 sad wear=overcoat hat=sun g=112 k=.65
 メイ> 階段[かいだん] で 、 言[い]った=言う こと も … ？ | What I said on the stairs...? | off
 * wait .8
 [platform wide time=evening] Mei remembers. She's crying in front of the notice board.
+* noise crickets
 + n4board3 110 100 92 back
 mei 240 cry wear=overcoat hat=sun
 メイ> … ぜんぶ ？ | ...Everything? | off
@@ -204,10 +207,11 @@ mimi 170 shock wear=scarf
 ケン> まもなく 、 二番線[にばんせん] に 、 電車[でんしゃ] が まいります=まいる 。 | The train is now coming in on platform two. | off
 * wait .6
 [platform wide time=dawn] Below, Mei is looking up at the bridge. She has found somebody.
-* noise none
+* noise platform
 mei 180 sad wear=overcoat hat=sun
 * wait 1.4
 [platform wide time=dawn] Mei holds up a sign with both hands.
+* noise none
 mei 180 sad hold,hold hold=n4heard,both,90 wear=overcoat hat=sun
 * wait 1.2
 [platform close time=dawn] The sign says: "Could you hear me?"
@@ -226,6 +230,7 @@ mimi cry
 mimi 170 cry ears=down pose=bow wear=scarf
 * wait 1.4
 [platform wide time=dawn] A train has pulled in behind Mei. Its doors are open.
+* noise platform
 * clock 8:16
 + trainopen 250 160 100 back id=train
 * sound train-brake
@@ -246,12 +251,13 @@ mei 250 sad under=1 wear=overcoat hat=sun
 mei 170 sad hold,hold hold=hat,both,70 pose=sit wear=overcoat face=-1
 * wait 1.4
 [platform wide time=dawn] The platform is quiet. Her sign is on bench seven. She's left it behind on purpose.
-* noise none
+* noise birds
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 + n4heard 176 132 62 turn=-4
 * wait 2
 [n4bridge mid time=dawn] Mimi stands alone on the bridge. Their ears are up. They're listening as hard as they can.
+* noise none
 * clock none
 mimi 170 shock ears=up wear=scarf
 * wait 1.4

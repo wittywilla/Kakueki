@@ -215,6 +215,7 @@ mimi sad
 ミミ> でも 、 メイ さん は 、 わたし だ と 、 知[し]らない=知る 。 | But she doesn't know that it's me. | think
 * wait 1
 [platform wide time=evening] Mei bows to the notice board. She's smiling a little.
+* noise crickets
 + n4board3 110 100 92 back
 mei 240 happy pose=bow wear=overcoat hat=sun
 メイ> … 聞[き]いて=聞く くれて=くれる 、 ありがとう 。 | ...Thank you for listening. | whisper

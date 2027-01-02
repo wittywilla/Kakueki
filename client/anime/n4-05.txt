@@ -280,6 +280,7 @@ mei sad
 * wait .8
 メイ> … お母[かあ]さん 。 いつ 、 入[い]れた=入れる の 。 | ...Mom. When did you put this in here? | whisper
 [platform close] The paper. It says: "It's cold out, so don't push yourself too hard. Mom."
+* noise wind
 + n4mother 160 100 170
 * mark letter
 * wait 2.4

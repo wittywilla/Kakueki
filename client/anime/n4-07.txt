@@ -143,6 +143,7 @@ mei smug pat,mouth
 メイ> … はい 。 | ...Okay. | whisper
 * wait .6
 [station wide time=dawn] Mimi holds out a red hat to Sora on the bench. It has a flap for one ear.
+* noise platform
 + bench 220 156 120 back
 kid 220 puzzled pose=sit
 mimi 120 happy down,hold hold=n4flaps,r,84 wear=scarf
@@ -158,6 +159,7 @@ kid sleepy
 ソラ> … ふう 。 | ...Phew.
 * wait 1.2
 [station wide time=dawn] Sora and Mimi sit side by side on the bench. Nobody speaks.
+* noise none
 * clock 8:10
 + bench 190 156 140 back
 kid 222 sleepy pose=sit hat=ears
@@ -185,6 +187,7 @@ ken 280 happy hip,out wear=uniform hat=rail
 &= good | 静[しず]か な 放送[ほうそう] | The Quietest Announcement | してあげる is "do it for somebody", and させる is "make somebody do it". Mimi asked Ken to do something for Sora, and didn't ask Sora for anything at all.
 ^ 「 静[しず]か に して あげる 」 は 、 ソラ の ため に 自分[じぶん] が 静[しず]か に する こと です 。 「 静[しず]か に させる 」 は 、 ほか の 人[ひと] を 静[しず]か に する こと です 。 ミミ は 、 何[なに] も 聞[き]かないで 、 隣[となり] に いました 。
 [station wide time=dawn] Sora holds up a small sign for Ken to see.
+* noise platform
 kid 110 happy hold,hold hold=memo,both hat=ears
 ken 240 plain wear=uniform hat=rail
 ソラ> ケン さん 、 かっこいい 。 | You're cool, Ken. | write
@@ -196,6 +199,7 @@ ken cry
 &= oops | くしゃみ の 力[ちから] | The Power of a Sneeze | してあげる is "do it for somebody", and させる is "make somebody do it". A few words went astray, but four people still did their best to be quiet.
 ^ 「 して あげる 」 は 人[ひと] の ため に する こと で 、 「 させる 」 は ほか の 人[ひと] に させる こと です 。 少[すこ]し 間違[まちが]えました が 、 みんな 、 ソラ の ため に 静[しず]か に しました 。
 [station wide time=dawn missed=1] Sora edges away from Mimi along the bench.
+* noise platform
 + bench 190 156 140 back
 kid 236 puzzled pose=sit hat=ears
 mimi 138 sweat pose=sit wear=scarf
@@ -246,6 +250,7 @@ mimi sad ears=down
 ミミ> … うん 。 全部[ぜんぶ] 。 | ...Yes. Everything. | whisper
 * wait 1
 [station close time=dawn] Sora thinks about it.
+* noise platform
 kid C plain hat=ears k=3.1 g=391
 * wait .8
 * mark noisy

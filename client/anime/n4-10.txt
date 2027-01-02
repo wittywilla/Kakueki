@@ -141,6 +141,7 @@ kid 165 happy pray,pray
 ken 260 happy pray,pray wear=uniform hat=rail
 * wait 1.4
 [platform wide time=dawn] Across the tracks, Mei is laughing.
+* noise platform
 mei 180 laugh pray,pray wear=overcoat hat=sun
 * wait .6
 メイ> … ありがとう 。 | ...Thank you. | whisper
@@ -148,6 +149,7 @@ mei 180 laugh pray,pray wear=overcoat hat=sun
 &= oops | まちがえた 歌[うた] | The Wrong Song | 見た is "saw", because you looked, and 見えた is "could see". しましょう is "let's", and しました is "we did". The party got a little mixed up, and nobody minded.
 ^ 「 見[み]た 」 と 「 見[み]えた 」 、 「 しましょう 」 と 「 しました 」 は 、 少[すこ]し だけ 違[ちが]います 。 お祝[いわ]い は 、 少[すこ]し 変[へん] に なりました が 、 みんな 、 楽[たの]しかった です 。
 [platform wide time=dawn missed=1] Mei crouches down and looks at the cake from every side.
+* noise platform
 + bench 220 156 120 back
 + n4cakebox 200 138 66
 mei 90 puzzled pose=crouch wear=overcoat hat=sun

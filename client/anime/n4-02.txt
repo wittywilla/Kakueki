@@ -130,6 +130,7 @@ mei 180 plain hold,hold hold=n4resume,both
 ミミ> … あ 、 止[と]まった=止まる 。 | ...Oh. It stopped. | think
 * wait .6
 [platform mid] Mei lowers the form.
+* noise platform
 mei 180 sad hold,hold hold=n4resume,both
 * camera in to=mei zoom=1.3 in=1.5
 * mark blank
@@ -232,6 +233,7 @@ mei 196 tired pose=sit hold=bag,l face=-1
 * camera in to=mei zoom=1.5 in=2
 ミミ> 朝[あさ] から 、 ずっと 。 | All day long. | think
 [platform wide time=evening] Mei stands up. She straightens her coat and puts the phone to her ear.
+* noise platform
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 mei 130 plain wear=overcoat

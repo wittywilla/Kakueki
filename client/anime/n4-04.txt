@@ -86,6 +86,7 @@ ken 170 shock hip,hold hold=n4canmikan,r,90 wear=uniform hat=rail
 * sound boing
 ケン> だ 、 だれか います=いる か ！ | I-is somebody there?!
 [station wide time=night] Mimi comes out from behind the drinks machine. Ken has run all the way over, still holding his notebook.
+* noise platform
 + vending 60 132 124
 mimi 130 sweat wear=scarf
 ken 250 sweat hold,down hold=n4jokes,l,72 from=right by=run wear=uniform hat=rail
@@ -131,6 +132,7 @@ mimi C laugh ears=up wear=scarf
 * react mimi laugh
 ミミ> あはは ！ 今[いま] の 、 おもしろい です ！ | Haha! Now THAT was funny!
 [platform mid time=night] Ken's mouth falls open.
+* noise platform
 + bench 176 196 170 back
 + n4seven 247 152 128 back
 ken 176 shock pose=sit wear=uniform hat=rail face=-1
@@ -169,6 +171,7 @@ mimi shock ears=up
 ミミ> … 聞[き]こえた=聞こえる 。 | ...I heard it. | think
 ミミ> だれか が 、 今[いま] 、 息[いき] を 吸[す]った=吸う 。 | Somebody just took a breath. | think
 [platform wide time=dawn] Across the tracks. Mei is holding her stomach, laughing with her whole body.
+* noise platform
 * wait .5
 mei 180 laugh belly,down wear=overcoat hat=sun lean=8
 メイ> あはははは ！ まいりました=まいる って ！ あはは ！ | Ahahaha! He gives up! Haha!
