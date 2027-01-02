@@ -42,7 +42,7 @@ const stands = (kind, x, y, k = 1, feet = '#3A2B2B', on = '', arms = '', held = 
 const grips = (figure, held) => { if (!held) return figure; const i = figure.lastIndexOf('<g class="a-arms">'); return figure.slice(0, i) + held + figure.slice(i); };
 const wear = (figure, clothes) => figure.replace('<g class="a-head">', clothes + '<g class="a-head">');
 const KIMONO = f => p('M-24 58q-1-24 7-35l17-3l17 3q8 11 7 35z', f) + p('M-12 18L3 38M12 18L-9 42', 'none', 'stroke="#FFF6EA" stroke-width="4" stroke-linejoin="round"') + p('M-9 42L-9 57', 'none', 'stroke="#00000030" stroke-width="1.500"') + r(-22, 36, 44, 11, '#E3B23C', 2) + r(-22, 40.500, 44, 2.200, '#B5402F') + [[-17, 51], [15, 52], [6, 54]].map(([x, y]) => c(x, y, 1.800, '#FFFFFFB0')).join('');
-const ARMBAND = r(12, 30, 11, 9, '#2E7D4F', 2, 'transform="rotate(10 17 34)"') + r(13.500, 33.500, 8, 1.800, '#fff', 0, 'transform="rotate(10 17 34)"');
+const ARMBAND = '<g transform="translate(25.8 34) rotate(-42)">' + r(-6.300, -4.500, 12.600, 9, '#2E7D4F', 2) + r(-6.300, -1, 12.600, 2, '#fff') + '</g>'; // Round the upper arm of someone standing with their arms down.
 const BROOM = at(-2, 0, 1, ln('M30 6L36 48', '#A9814F', 3) + p('M31 46l9-1q5 8 5 13h-16q-1-6 2-12z', '#C9A25A') + ln('M33 48l-1 9M37 47l1 10M40 47l3 9', '#9A7638', 1));
 
 // Our own pictures for the gallery.
@@ -80,7 +80,7 @@ const PLACES = {
       return [[.04, .24], [.34, .5], [.58, .7], [.76, .85]].map(([m, n]) => quad(m, n, '#33231A') + times(5, i => { const d = m + (n - m) * (i + .5) / 5; return ln(`M${X(d)} ${top(d) + 2}V${low(d) - 2}`, side > 0 ? '#8D6A4E' : '#80604A', 2.4 * (1 - d * .7)); })).join(''); }).join('')
     + [[150, 108, .7], [330, 108, .7], [186, 120, .42], [294, 120, .42]].map(([x, y, k]) => at(x, y, k, ln('M0-14v8', '#3A2B2B', 2), e(0, 4, 11, 13, '#F4E2BE'), r(-7, -9, 14, 4, '#3A2B2B', 1), r(-7, 14, 14, 4, '#3A2B2B', 1), c(0, 5, 4.500, '#C4402F'))).join('')
     + p('M0 300L204 194h72L480 300z', '#B8AFA3') + times(6, i => { const y = 200 + i * i * 2.9 + i * 4, d = (y - 194) * 1.925; return ln(`M${204 - d} ${y}H${276 + d}`, '#9C9388', .8 + i * .2); }) + ln('M240 196V300', '#9C9388', 1) + p('M0 286H480V300H0z', '#8E8F8F') + r(0, 284, 480, 3, '#D9D8D2')
-    + (o.person ? stands(o.person, 246, 236, .6, '#3A2B2B', o.kimono ? KIMONO(o.kimono) : '') : '') + (o.local ? stands(o.local, 352, 274, .86, '#3A2B2B', o.badge ? ARMBAND : '', o.broom ? 'down 31,28' : '', o.broom ? BROOM : '') : '') + (o.signs || []).map(board).join(''),
+    + (o.person ? stands(o.person, 246, 236, .6, '#3A2B2B', o.kimono ? KIMONO(o.kimono) : '') : '') + (o.local ? stands(o.local, 352, 274, .86, '#3A2B2B', o.badge ? ARMBAND : '', o.broom ? 'down 31,28' : o.badge ? 'down' : '', o.broom ? BROOM : '') : '') + (o.signs || []).map(board).join(''),
 };
 Object.assign(PLACES, scenes({ r, c, e, p, ln, t, at, times, K, board, stands, wear, grips, animal, signIcon, KIMONO }));
 export const PLACE_NAMES = Object.keys(PLACES);
