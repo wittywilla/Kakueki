@@ -51,7 +51,8 @@ export function playQuest(id, theme) {
   const set = h('div.set'), panel = h('div.panel.talkbox'), root = h('div.scene', set, panel); g.stage.classList.add('sceneplay');
   const cat = h('div.cat'), art = html('art', ''), fore = html('art.fore', ''), sky = h('div.weather'); fill(set, art, cat, fore, sky);
   const mood = m => fill(cat, mike(m, 92));
-  const show = (name, cls = '') => { [art.innerHTML, fore.innerHTML] = layers(name, view); set.className = 'set ' + cls; set.dataset.frame = name; stand(PINS[name]?.at, PINS[name]?.w); };
+  const HEARD = { 'rail-room': 'crossing', 'crossing-room': 'crosswalk', 'crossing-red-room': 'car-pass' };
+  const show = (name, cls = '') => { if (HEARD[name] && set.dataset.frame !== name) sfx(HEARD[name]); [art.innerHTML, fore.innerHTML] = layers(name, view); set.className = 'set ' + cls; set.dataset.frame = name; stand(PINS[name]?.at, PINS[name]?.w); };
   // Some drawings say exactly where Mike's feet are, in the drawing's own units, so Mike is in the same spot on every screen.
   const stand = (at, w) => { const c = crop(set.dataset.frame); if (at) { set.dataset.pin = ''; for (const [k, v] of Object.entries({ x: at[0], y: at[1], w: at[2] || w || 76, h: c[1], mid: c[0] + c[1] / 2 })) set.style.setProperty('--' + k, v); } else delete set.dataset.pin; };
   const live = v => (g.live ? v : new Promise(() => {})); // Leaving the quest simply stops the script here.

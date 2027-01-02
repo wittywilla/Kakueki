@@ -47,7 +47,8 @@ export const lifeTools = (s, { purse, panel, g, J, tell, react, judge, next, liv
   // Do it with your own hands: press what comes next, and Mike does it too. Nothing is timed, and a wrong press only brings a hint.
   // pads: [{ k, ja, en, fx, face, cls, hint }]. seq: what to press, in order, as [k] or [k, who, ja, en] when somebody calls it out first.
   // hint is why it isn't time for that one yet. beats: true shows how far you are. Gives back how many slips there were.
-  async doit({ prompt, pads, seq, good, hint, beats = true }) {
+  async doit({ prompt, pads, seq, good, hint, beats = true, fx }) {
+    if (fx) sfx(fx);
     count.asked(); mood('happy'); let at = 0, slips = 0, missed = false; const by = new Map(pads.map(p => [p.k, p])), why = h('p.sortwhy', { role: 'status' }), dots = h('p.beats', { role: 'img' }), call = h('div.callout');
     const cat = set.querySelector('.cat'), pose = async p => { cat.classList.remove('bow', 'deep', 'up', 'sit', 'hop'); void cat.offsetWidth; mood(p.face || 'happy'); if (p.cls) { cat.classList.add(p.cls); } if (p.at) stand(p.at); if (p.fx) sfx(p.fx); };
     const draw = () => { dots.hidden = !beats; fill(dots, seq.map((x, i) => h('i', { class: i < at ? 'on' : i === at ? 'now' : '' }))); dots.setAttribute('aria-label', `${at} / ${seq.length}`); const [, who, ja, en] = seq[at] || []; if (ja) { fill(call, h('div.lrow', h('p.sentence', J(ja)), speaker(ja, who)), h('small.tr', { hidden: !english() }, en)); hear(ja, who); } else fill(call); };
