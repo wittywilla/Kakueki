@@ -1,18 +1,28 @@
-// Sound effects and background noise. The moving train is a public-domain recording (see CREDITS.md); the rest is generated here. Quiet by design, and background noise always fades in.
-import { muted } from './core.js';
+// Sound effects and background noise. Games and lessons only write a name: sfx('door-konbini'), cue('right') or ambience('rain').
+// The names are in sound-list.js, with who made each one. The older ones are generated here, in FX and BEDS. A name nobody knows stays silent. Quiet by design, and background noise always fades in.
+import { muted } from './core.js'; import { SOUNDS } from './sound-list.js';
 // Everything passes through here on its way to the speakers. Deep rumble is taken out, sounds that pile up are held down, and nothing can ever go past the ceiling.
 const CEILING = .3;
 function guard(c, level) {
   const into = c.createGain(), cut = [0, 1].map(() => { const f = c.createBiquadFilter(); f.type = 'highpass'; f.frequency.value = 120; f.Q.value = .7; return f; }), hold = c.createDynamicsCompressor(), trim = c.createGain(), cap = c.createWaveShaper(), low = c.createGain(), end = c.createGain();
   into.gain.value = level; hold.threshold.value = -26; hold.knee.value = 8; hold.ratio.value = 12; hold.attack.value = .003; hold.release.value = .2; trim.gain.value = .4; // the browser's compressor turns everything up by itself, so this turns it back down
   cap.curve = Float32Array.from({ length: 2049 }, (_, i) => { const x = i / 1024 - 1; return CEILING * Math.tanh(x / CEILING); });
-  into.connect(cut[0]).connect(cut[1]).connect(hold).connect(trim).connect(cap).connect(low).connect(end).connect(c.destination); return { into, low, end };
+  into.connect(cut[0]).connect(cut[1]).connect(hold).connect(trim).connect(cap).connect(low).connect(end).connect(c.destination); return { into, cap, low, end };
 }
 const LEVEL = .3, UNDER = .13; // UNDER: how much is left of every sound while someone speaks
-let ctx = null, out = null, low = null, end = null, talking = false, recent = new Map(), live = [], bg = null, noiseBuf = null;
+let ctx = null, out = null, even = null, low = null, end = null, talking = false, recent = new Map(), live = [], bg = null, noiseBuf = null;
 export const effectsOn = () => { try { return !muted() && localStorage.getItem('kk-sfx') !== '0'; } catch { return !muted(); } };
 export const effectsWanted = () => { try { return localStorage.getItem('kk-sfx') !== '0'; } catch { return true; } };
 export const setEffects = on => { try { localStorage.setItem('kk-sfx', on ? '1' : '0'); } catch {} if (!on) ambience(null); };
+// Calmer sounds: what you got right or wrong can still be heard, but the little taps, the characters, the comedy and the background are left out.
+export const calm = () => { try { return localStorage.getItem('kk-calm') === '1'; } catch { return false; } };
+export const setCalm = on => { try { localStorage.setItem('kk-calm', on ? '1' : '0'); } catch {} if (on) ambience(null); };
+const LIBRARY = new Map(SOUNDS.map(s => [s.name, s])), BUSY = new Set(['Interface', 'Characters', 'Comedy and play', 'Background']), SMALL = new Set(['tap', 'beep', 'pick', 'place', 'lift', 'drop', 'steam', 'snooze']);
+const spared = name => calm() && (LIBRARY.has(name) ? BUSY.has(LIBRARY.get(name).group) : SMALL.has(name));
+// Nothing sounds before the person has touched the page. Otherwise the browser would save it all up and play it at the first tap.
+let touched = false, later = null;
+const begun = () => touched || !!globalThis.navigator?.userActivation?.hasBeenActive;
+for (const k of ['pointerdown', 'keydown', 'click']) document.addEventListener(k, () => { if (touched) return; touched = true; if (later) { const name = later; later = null; ambience(name); } }, true);
 
 const noiseOf = c => { const b = c.createBuffer(1, c.sampleRate * 2, c.sampleRate), d = b.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1; return b; };
 const env = (c, to, t, peak, attack, len) => { const g = c.createGain(); g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(peak, t + attack); g.gain.exponentialRampToValueAtTime(.0001, t + len); g.connect(to); return g; };
@@ -87,8 +97,8 @@ export const BEDS = {
   evening: { bed: (c, o) => [loop(c, o, { freq: 260, level: .07 })], every: 1.8, event: (c, o, t) => [0, .07, .14, .21].forEach(d => tone(c, o, t + d, 4100, .05, { peak: .012 })) },
 };
 function ready() {
-  if (!effectsOn()) return false;
-  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (!out) { ({ into: out, low, end } = guard(ctx, LEVEL)); low.gain.value = talking ? UNDER : 1; } wake(); fetchClips(); return true; } catch { return false; }
+  if (!effectsOn() || !begun()) return false;
+  try { ctx ||= new (window.AudioContext || window.webkitAudioContext)(); if (!out) { ({ into: out, cap: even, low, end } = guard(ctx, LEVEL)); low.gain.value = talking ? UNDER : 1; } wake(); fetchClips(); return true; } catch { return false; }
 }
 // Recordings: [file, loudness, seconds to play, seconds to fade out, where to start]. Until one has loaded, or if it can't, the generated sound plays instead.
 const CLIPS = { arrive: ['stop', .8, 6, 2.5, 4], leave: ['depart', .8, 12, 4], train: ['ride', .55] }, loaded = new Map();
@@ -105,19 +115,51 @@ const wake = () => { clearTimeout(resting); if (ctx.state === 'suspended') ctx.r
 const rest = () => { end.gain.cancelScheduledValues(ctx.currentTime); end.gain.setTargetAtTime(0, ctx.currentTime, .02); clearTimeout(resting); resting = setTimeout(() => ctx.suspend(), 120); };
 // The same sound again within a moment is skipped, and a new recording fades out the one before it.
 export function sfx(name) {
-  if (!FX[name] || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
+  if (LIBRARY.has(name)) return void play(name);
+  if (!Object.hasOwn(FX, name) || spared(name) || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
   if (CLIPS[name] && loaded.get(CLIPS[name][0])) { for (const { s, g } of live) { g.gain.setTargetAtTime(0, now, .06); try { s.stop(now + .4); } catch {} } const g = ctx.createGain(); g.connect(out); const s = clip(name, g); live = [{ s, g }]; return; }
   FX[name](ctx, out, now + .01);
 }
+// The library: client/sounds/library/. Each file is fetched the first time it's wanted, or when a page says what it will need with prepare().
+// A file that's damaged, or isn't the length it should be, is never played.
+// These are levelled already, so they go straight to the ceiling. Browsers disagree about the part before it, and would each play them at a different loudness.
+// Browsers also leave different amounts of silence at the start of an MP3, so from says where the sound itself begins.
+const LOUD = .22, LEAD = .1, AT_ONCE = 4, LATE = 400, PITCHES = [1, .95, 1.05], files = new Map(); let playing = [];
+function load(name) {
+  if (!files.has(name)) { const f = { buffer: null }, s = LIBRARY.get(name), Off = window.OfflineAudioContext || window.webkitOfflineAudioContext; files.set(name, f);
+    f.wait = fetch(`/sounds/library/${name}.mp3`).then(r => { if (!r.ok) throw 0; return r.arrayBuffer(); }).then(b => new Off(1, 1, 44100).decodeAudioData(b)).then(b => { const long = s.secs + (s.group === 'Background' ? LEAD * 2 : 0); if (Math.abs(b.duration - long) > .15 || b.getChannelData(0).some(v => !(Math.abs(v) < 1))) throw 0; const d = b.getChannelData(0); let i = 0; while (i < d.length && Math.abs(d[i]) < .006) i++; f.from = Math.max(0, i / b.sampleRate - .002); return (f.buffer = b); }).catch(() => { files.delete(name); return null; }); }
+  return files.get(name);
+}
+export const prepare = names => { if (effectsOn()) for (const n of names) if (LIBRARY.has(n) && !spared(n)) load(n); };
+const fadeOut = (p, t = .05) => { const now = ctx.currentTime; p.g.gain.cancelScheduledValues(now); p.g.gain.setTargetAtTime(0, now, t / 3); try { p.s.stop(now + t * 2); } catch {} playing = playing.filter(x => x !== p); };
+// The same sound never piles up: again within a moment is skipped, and after that the new one takes over from the old one. At most four are heard at once.
+function play(name) {
+  if (spared(name) || LIBRARY.get(name).group === 'Background' || !ready()) return; const now = ctx.currentTime; if (now - (recent.get(name) ?? -1) < .09) return; recent.set(name, now);
+  const f = load(name); if (f.buffer) return start(name, f.buffer); const asked = Date.now(), here = globalThis.location?.hash;
+  f.wait.then(b => { if (b && Date.now() - asked < LATE && !document.hidden && globalThis.location?.hash === here && effectsOn()) start(name, b); }); // too late is worse than not at all
+}
+function start(name, buffer) {
+  const now = ctx.currentTime, s = ctx.createBufferSource(), g = ctx.createGain(), p = { name, s, g, at: now }; for (const x of playing.filter(x => x.name === name)) fadeOut(x); while (playing.length >= AT_ONCE) fadeOut(playing[0]);
+  s.buffer = buffer; if (LIBRARY.get(name).vary) s.playbackRate.value = other(name, PITCHES); g.gain.value = LOUD; s.connect(g).connect(even); s.onended = () => { playing = playing.filter(x => x !== p); }; s.start(now, files.get(name)?.from || 0); playing.push(p);
+}
+// Going to another page ends what the last one was playing, but not the sound of the tap that led here.
+globalThis.addEventListener?.('hashchange', () => { if (!ctx) return; for (const p of [...playing]) if (ctx.currentTime - p.at > .4) fadeOut(p, .2); if (bg?.library && ctx.currentTime - bg.at > .4) ambience(null); });
+globalThis.addEventListener?.('pagehide', () => { if (ctx && end) rest(); });
 // For lessons: says how long to wait before speaking, and never starts over a spoken line.
 const LASTS = { good: 520, run1: 560, run2: 600, run3: 800, saved: 700, miss: 700, depart: 850, pass: 800, arrived: 1500, terminus: 2700, xrapid: 1200, xexpress: 1600, xlimited: 2000, xbullet: 2900 };
-export const cue = name => { if (talking || !effectsOn()) return 0; sfx(name); return LASTS[name] || 0; };
+export const cue = name => { if (talking || !effectsOn() || spared(name)) return 0; sfx(name); return LASTS[name] || (LIBRARY.has(name) ? Math.round(Math.min(2, LIBRARY.get(name).secs) * 850) : 0); };
 export function ambience(name) {
   if (bg) { const { g, nodes, timer } = bg; bg = null; clearInterval(timer); g.gain.cancelScheduledValues(ctx.currentTime); g.gain.setTargetAtTime(0, ctx.currentTime, .25); setTimeout(() => { nodes.forEach(n => { try { n.stop(); } catch {} }); g.disconnect(); }, 1500); }
-  const b = BEDS[name]; if (!b || !ready()) return;
+  later = null; const known = LIBRARY.get(name)?.group === 'Background', b = Object.hasOwn(BEDS, name) && BEDS[name]; if (!b && !known || calm()) return; if (effectsOn() && !begun()) { later = name; return; } if (!ready()) return;
+  if (known) return void around(name);
   const g = ctx.createGain(); g.gain.value = 0; g.gain.setTargetAtTime(1, ctx.currentTime, 1.2); g.connect(out);
   const real = clip(name, g); if (real) { bg = { g, nodes: [real, name === 'train' && clip('leave', g)].filter(Boolean), timer: 0 }; return; }
   bg = { g, nodes: b.bed(ctx, g), timer: setInterval(() => ctx.state === 'running' && !document.hidden && b.event(ctx, g, ctx.currentTime + .05), b.every * 1000) };
+}
+// A background from the library. The file has a little of its end before its start, and of its start after its end, so it goes round without a gap in every browser.
+function around(name) {
+  const g = ctx.createGain(), me = bg = { g, nodes: [], timer: 0, library: true, at: ctx.currentTime }; g.gain.value = 0; g.connect(even);
+  load(name).wait.then(b => { if (!b || bg !== me) return; const s = ctx.createBufferSource(); s.buffer = b; const at = (files.get(name)?.from || 0) + LEAD; s.loop = true; s.loopStart = at; s.loopEnd = at + LIBRARY.get(name).secs; s.connect(g); s.start(ctx.currentTime, at); me.nodes.push(s); g.gain.setTargetAtTime(LOUD, ctx.currentTime, 1.2); });
 }
 // Voices come first: everything else drops quickly when a line starts, and comes back slowly after it.
 document.addEventListener('kk-voice', e => { talking = e.detail; if (low) { low.gain.cancelScheduledValues(ctx.currentTime); low.gain.setTargetAtTime(talking ? UNDER : 1, ctx.currentTime, talking ? .04 : .5); } });

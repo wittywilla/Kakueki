@@ -57,7 +57,7 @@ On the map, choose **Start lesson**. First you see what you'll be able to do by 
 - **I know this** is for things you've already learned.
 - If you're close, or the word is still new, your answer turns **yellow** (おしい！ Not quite right) and you get another go. Practice tests don't do this.
 - If you miss it twice, Kakueki shows you the answer and asks again before the lesson ends. You don't lose anything.
-- A little tune plays when you get something right. Turn it off with **Sound effects** in Settings.
+- A little tune plays when you get something right. Turn it off with **Sound effects** in Settings, or choose **Calmer sounds** to hear fewer. Nothing important is told by sound alone.
 
 Leaving halfway with **×** is fine. Your answers are already saved.
 

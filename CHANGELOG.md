@@ -11,6 +11,7 @@
 - **If you have the old Android test app, it has become Kakueki Lite.** Install Lite over it, and it keeps your server and settings. Your progress is on your server, as before. For everything inside, install Kakueki as well.
 - The connect screen says that progress on your device and on a server are separate, and **Study on this device** takes you back. In the desktop app, **Use another Kakueki server…** is now **Connect to a Kakueki server…**, and **Go back to this computer** is **Study on this computer**.
 - The guides start with whether you need a server. Most people don't.
+- **Gentle new sounds for games and lessons**, all public domain, Creative Commons or made for Kakueki. **Calmer sounds** in Settings plays fewer of them. **Who made the sounds** lists everyone.
 
 ## 0.1.1-alpha
 
