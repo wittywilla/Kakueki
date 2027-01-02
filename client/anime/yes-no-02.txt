@@ -14,11 +14,16 @@
 @ word だいじょうぶ | all right, okay
 @ word はこ | a box
 @ word みせ | a shop
+@ word だめ | no good, not allowed
+@ word ばらばら | in pieces
 @ word ください | please, when you'd like to have something
 % みかん 、 ください 。 | An Orange, Please.
 [shop wide] Morning at the shop. Yu stands behind the counter, wobbling a little. Haru comes in.
 * noise birds
 + x0counter 112 192 100
++ x0mikan 150 87 90
++ x0mikan 196 87 90
++ x0mikan 173 87 100 id=mikan
 kid 92 happy k=.85 g=143
 * sound doorbell
 haru 256 happy from=right by=walk in=1.5
@@ -27,14 +32,12 @@ haru 256 happy from=right by=walk in=1.5
 haru 244 happy point,down
 ハル> みかん 、 ください 。 | {みかん An orange}, {ください please}.
 kid laugh
-* sound put-down
-+ x0mikan 164 87 110 id=mikan
 ユウ> はい 、 どうぞ ！ | {はい Yes}, {どうぞ here you are}!
 * hide mikan
 haru 240 happy down,front hold=x0mikan,r
 ハル> ありがとう ！ | {ありがとう Thank you}!
 * sound coin-drop
-+ x0coins 160 87 100
++ x0coins 173 87 80
 ユウ> ありがとう ！ | {ありがとう Thank you}!
 haru offR by=walk in=1.4
 * sound squeak
@@ -54,22 +57,26 @@ jii 272 plain wear=overcoat hat=flat from=right by=walk in=1.8
 kid angry
 ユウ> なに ！ ？ | {なに WHAT}, then?!
 * wait .6
-[shop wide cut=wipe] The other side of the counter. Yu is standing on a wooden stool. The old man holds up a small yellow ruler, folded.
-+ x0counterback 140 192 100 back
-+ x0stool 210 192 112 back
-jii 92 plain down,front hold=x0rulefold,r under=1 wear=overcoat hat=flat
-kid 210 puzzled k=.85 g=143
+[shop wide cut=wipe] The other side of the counter. Yu is standing on a wooden stool. The old man has come to the end of the counter. He takes out a small yellow ruler, and unfolds it.
++ x0counterback 218 192 100 back
++ x0stool 250 192 112 back
+jii 58 plain wear=overcoat hat=flat
+kid 250 proud k=.85 g=143
+ユウ> いす ！ | {いす A chair}!
+* wait .4
+jii down,front hold=x0rulefold,r
+kid puzzled
 ユウ> これ 、 なに ？ | {なに What's} {これ this}?
 * wait .5
-jii down,down hold=none
 * sound clack
-+ x0rule 252 192 112
+jii down,hold hold=x0rule,r
 kid shock
 * wait 1
 オオキ> … はい 。 | ...{はい Yes}.
 ユウ> はい ？ なに ？ | {はい Yes}? {なに What}?
 * mark ruler
 * wait .6
+jii down,point hold=none
 ?> オオキ | これ 、 なに ？ | {なに What's} {これ this}? | ユウ
 - right | いす です 。 | {です It's} {いす a chair}.
 - near | みかん です 。 | {です It's} {みかん an orange}. | みかん ？ … いいえ 。 なに ？ | {みかん An orange}? ...{いいえ No}. {なに What is it}?
@@ -97,7 +104,7 @@ kid 92 shock k=.85 g=189
 * sound slide-down
 * wait .6
 &= good | いす 、 どうぞ … | The Chair, Here You Are... | Say what you want, then ください: いす、ください. To ask what something is, say なに？
-^ 「 いす 、 ください 。 」 「 はい 、 どうぞ 。 」 いい 買[か]い物[もの] です 。
+^ 「 いす 、 ください 。 」 「 はい 、 どうぞ 。 」
 [shop wide] The old man carries the stool away. Yu waves, and sinks slowly out of sight.
 + x0counter 112 192 100
 kid 92 sad wave,down k=.85 g=143
@@ -110,7 +117,7 @@ kid cry g=189
 * wait .5
 jii offR by=walk in=1.8
 &= oops | ください 、 ください ！ | Please, Please! | いいえ is "no", but ください is "please". He said it with one coin, then ten, then all of them.
-^ 「 ください 、 ください 、 ください 。 」 お金[かね] が 山[やま] に なりました 。
+^ 「 ください 、 ください 、 ください ！ 」 「 … はい … 」
 [shop wide] Yu shakes their head. The old man puts coins on the counter. Then more coins.
 + x0counter 112 192 100
 kid 92 angry cross,cross k=.85 g=143
@@ -118,7 +125,7 @@ jii 250 plain wear=overcoat hat=flat
 * sound coin-drop
 + x0coins 160 87 120 id=few
 オオキ> いす 、 ください 。 | {いす The chair}, {ください please}.
-ユウ> いいえ ！ | {いいえ No}!
+ユウ> だめ ！ | {だめ No}!
 * hide few
 * sound coin
 + x0coinhill 112 87 190
@@ -128,14 +135,14 @@ kid shock down,down
 * wait .6
 ユウ> … はい … | ...{はい Yes}...
 &= always
-% … いいえ 。 | ...No.
+% … だめ 。 | ...No Good.
 [shop wide time=evening cut=iris] Evening. Yu is standing on a pile of books, a pot and a ball behind the counter. It's shaking.
 * noise evening
 + x0counterback 140 192 100 back
 + x0tower 210 192 70 back
 kid 210 sweat up,up k=.85 g=144
 * sound squeak
-ユウ> … はい … | ...{はい Yes}...
+ユウ> … だいじょうぶ … | ...{だいじょうぶ I'm all right}...
 * wait .8
 [nightroom wide time=night cut=iris] Night. The old man sits with a saw in his hand. The box and the stool are in pieces on the floor.
 * noise crickets
@@ -146,7 +153,7 @@ kid 210 sweat up,up k=.85 g=144
 jii 96 angry down,front hold=x0saw,r pose=sit feet=slippers
 * mark pieces
 * wait 1.2
-オオキ> … いいえ 。 | ...{いいえ No}.
+オオキ> … だめ 。 | ...{だめ No good}.
 jii sad
 * wait 1
 &= next | あぶない ！ | Look Out!
@@ -157,12 +164,12 @@ kid 92 shock out,out k=.85 g=120 tilt=8
 ユウ> … だいじょうぶ ！ | ...{だいじょうぶ I'm all right}!
 ? みかん が ほしい です 。 何[なん] と 言[い]います=言う か 。 | みかん 、 ください 。 | みかん です か ？ | いいえ 、 みかん 。
 = | Haru said the name of the thing, and then ください. It works in every shop. | You'd like an orange. What do you say? | An orange, please. | Is it an orange? | No, orange.
-^ ハル は 「 みかん 、 ください 」 と 言[い]いました 。
+^ 「 みかん 、 ください 。 」 「 はい 、 どうぞ ！ 」
 ? 「 これ 、 なに ？ 」 … 何[なん] と 言[い]います=言う か 。 | いす です 。 | はこ です 。 | みかん です 。
 = chair | Yu was standing on いす, a stool. いす is any kind of chair. | Look under Yu's feet. What's this? | It's a chair. | It's a box. | It's an orange.
-^ ユウ の 足[あし] の 下[した] は 、 いす です 。
-? 夜[よる] 、 はこ と いす は どう なりました=なる か 。 | 木[き] に なりました=なる 。 | みせ に あります=ある 。 | ユウ が 買[か]いました=買う 。
-= pieces | The old man sawed them both up! Then he looked at the pieces, and said いいえ. | What happened to the box and the chair? | They're pieces of wood now. | They're in the shop. | Yu bought them.
-^ オオキ さん が 切[き]りました 。 はこ も いす も 、 木[き] に なりました 。
+^ 「 これ 、 なに ？ 」 「 いす です 。 」
+? 夜[よる] 、 はこ と いす は どう なりました=なる か 。 | ばらばら に なりました=なる 。 | みせ に あります=ある 。 | ユウ が 買[か]いました=買う 。
+= pieces | The old man sawed them both up! Then he looked at the pieces, and said だめ, "no good". | What happened to the box and the chair? | They're in pieces now. | They're in the shop. | Yu bought them.
+^ はこ も 、 いす も 、 ばらばら です 。
 ~ なに is what. これ、なに？ asks "what's this?", and いす、ください is "the chair, please".
-^ 「 なに ？ 」 と 聞[き]いて 、 「 ください 」 と 言[い]います 。
+^ 「 これ 、 なに ？ 」 「 いす です 。 」 「 いす 、 ください 。 」

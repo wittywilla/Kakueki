@@ -33,7 +33,7 @@
 @ word ありがとう | thank you
 @ word みみ | an ear
 @ word また | again
-% とおい | Far
+% また ね ！ | See You!
 [mountain wide] The elephant waves its trunk, and sets off for a walk. The mouse waves back, with both arms.
 * noise birds
 + x0elephantglad 230 192 90 id=e
@@ -73,8 +73,25 @@
 ?> ゾウ | … だいじょうぶ ？ | ...{だいじょうぶ Are you all right}? | ネズミ | off
 - right | はい 。 … おおきい ！ | {はい Yes}. ...{おおきい You're big}!
 - near | ちいさい ！ | {ちいさい You're small}! | ちいさい ？ … ゾウ ？ … だいじょうぶ ？ | {ちいさい Small}? {ゾウ An elephant}? ...{だいじょうぶ Are you all right}?
-- wrong | いいえ … | {いいえ No}... | … ここ に いる よ 。 | ...{いる I'm} {ここ right here}.
+- near | いいえ … | {いいえ No}... | … ここ だ よ 。 だいじょうぶ ？ | ...{だ+よ I'm} right {ここ here}. {だいじょうぶ Are you all right}?
 * wait .4
+% とおい 、 ちかい | Far, Near
+[mountain wide cut=wipe] The elephant wants to show how it works. It walks all the way back to the far hill, and calls from there.
++ x0elephant 250 120 22 back
++ x0mouse 90 192 110
+* wait .5
+ゾウ> とおい ！ | {とおい Far}! | off
+ネズミ> … ちいさい ！ | ...{ちいさい Small}! | off
+* mark far
+* wait .4
+[mountain wide] Now the elephant is right next to the mouse again. The mouse looks up.
++ x0elephant 170 192 110
++ x0mouse 66 192 90
+* sound thump
+ゾウ> ちかい 。 | {ちかい Near}. | off
+ネズミ> … おおきい ！ | ...{おおきい Big}! | off
+* mark near
+* wait .5
 % あめ | Rain
 [mountain wide weather=rain] Rain begins to fall, in very big drops. To a mouse, every one of them is as big as a bucket.
 * noise rain
@@ -91,16 +108,16 @@
 * wait .6
 ネズミ> … おおきい みみ … | ...{おおきい Big} {みみ ears}... | off
 * mark ear
-?> ゾウ | … ちかい ？ | ...{ちかい Too close}? | ネズミ | off
-- right | いいえ 。 ありがとう 。 | {いいえ No}. {ありがとう Thank you}.
-- near | とおい 。 | {とおい It's far}. | とおい ？ … ここ ？ … ちかい ？ | {とおい Far}? ...{ここ Here}? ...{ちかい Too close}?
-- near | おおきい 。 | {おおきい It's big}. | はい 、 みみ 、 おおきい 。 … ちかい ？ | {はい Yes}, {みみ my ears} {おおきい are big}. ...{ちかい Too close}?
+?> ゾウ | … ちかい 。 だいじょうぶ ？ | ...{ちかい We're close}. {だいじょうぶ Is that all right}? | ネズミ | off
+- right | だいじょうぶ 。 ありがとう 。 | {だいじょうぶ It's fine}. {ありがとう Thank you}.
+- wrong | いいえ … ちかい ！ | {いいえ No}... {ちかい Too close}! | ちかい ？ … はい … | {ちかい Too close}? ...{はい All right}...
+- near | とおい 。 | {とおい It's far}. | とおい ？ … いいえ 、 ちかい 。 だいじょうぶ ？ | {とおい Far}? ...{いいえ No}, {ちかい close}. {だいじょうぶ Is that all right}?
 &= before
 [mountain wide time=evening] Last night. Two shadows, a big one and a small one, both very long.
-+ x0shadowbig 120 192 100 back
-+ x0shadowsmall 250 192 100 back
-+ x0elephant 70 192 70
-+ x0mouse 226 192 70
++ x0duskbig 60 190 74 back
++ x0dusksmall 236 190 84 back
++ x0elephant 62 190 66
++ x0mouse 236 190 80
 ネズミ> ながい ！ | {ながい Long}! | off
 * wait .5
 &= good | ちかい 。 | Near. | ちかい is near, and とおい is far. Far away, even an elephant is ちいさい. It was never really small.
@@ -112,7 +129,7 @@
 ゾウ> … ちかい 。 | ...{ちかい Near}. | off
 ネズミ> ちかい 。 | {ちかい Near}. | off
 &= oops | … ちかい ！ | ...Too Close! | The elephant wanted to be polite, and took one step back. Then the mouse was standing in the rain again.
-^ 「 とおい 。 」 … でも 、 あめ です 。 ちかい ほう が いい です 。
+^ 「 ちかい ！ 」 … でも 、 あめ です 。 ちかい ほう が いい です 。
 [mountain wide weather=rain] The elephant has moved away. The mouse is soaking wet. It walks straight back under the ear.
 * noise rain
 + x0elephantshade 210 192 104

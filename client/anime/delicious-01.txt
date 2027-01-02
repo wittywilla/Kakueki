@@ -23,6 +23,7 @@
 @ word りんご | an apple
 @ word ラーメン | ramen, noodles in soup
 @ word ロボット | a robot
+@ word ください | please, when you ask for something
 % おいしい ！ | Delicious!
 [street wide time=night] A small noodle stall on a quiet street at night. Inoue, the cook, puts a steaming bowl in front of Mike.
 * noise crickets
@@ -31,7 +32,8 @@ boss 170 happy under=1 wear=apron k=.72 g=168
 + x0stall 170 192 100
 + x0noren 170 192 100
 + x0noodles 104 130 80
-mike 44 love
++ x0stool 44 192 80 back
+mike 44 love g=158
 イノウエ> はい 、 どうぞ 。 | {どうぞ Here you are}.
 ミケ> いただきます ！ | {いただきます Let's eat}!
 * sound slurp
@@ -40,7 +42,7 @@ mike 44 love
 - right | おいしい ！ | {おいしい Delicious}!
 - near | あつい ！ | {あつい It's hot}! | はい 、 あつい 。 … おいしい ？ | {はい Yes}, {あつい it's hot}. ...{おいしい Is it good}?
 - wrong | いいえ 。 | {いいえ No}. | えっ … | {えっ Huh}...
-mike laugh
+mike laugh g=158
 * mark yum
 % おいしい … なに ？ | "Delicious"... What's That?
 [street wide time=night] Mimi is eating, too. A small squeak comes down the street. It's Ponkotsu, on one squeaky wheel.
@@ -70,14 +72,14 @@ ponkotsu 58 plain lcd=…
 イノウエ> どうぞ 。 | {どうぞ Here you are}.
 * sound scan
 * wait .5
-ponkotsu shock lcd=90
+ponkotsu puzzled lcd=90C
 * sound robot-beep
 ポンコツ3号> … あつい ！ | ...{あつい Hot}!
 * wait .4
 ponkotsu proud
 ?> ポンコツ3号 | おいしい … あつい ？ | "{おいしい Delicious}"... is "{あつい hot}"? | イノウエ
 - right | いいえ … おいしい 。 | {いいえ No}... {おいしい It's delicious}.
-- near | はい 、 あつい 。 | {はい Yes}, {あつい it's hot}. | おいしい … あつい ？ | "{おいしい Delicious}"... is "{あつい hot}"?
+- near | どうぞ 。 | {どうぞ Go ahead}. | どうぞ … ？ … おいしい … あつい ？ | "{どうぞ Go ahead}"...? ..."{おいしい Delicious}"... is "{あつい hot}"?
 - near | りんご です 。 | {です It's} {りんご an apple}. | りんご ！ ？ エラー ！ … あつい ？ | {りんご An APPLE}?! {エラー Error}! ...Is it "{あつい hot}"?
 ponkotsu puzzled lcd=？
 * wait .5
@@ -90,7 +92,8 @@ boss 170 laugh under=1 wear=apron k=.72 g=168
 + x0noren 170 192 100
 + x0noodles 108 130 80
 + x0noodles 234 130 80
-mike 44 laugh point,down
++ x0stool 44 192 80 back
+mike 44 laugh point,down g=158
 mimi 298 laugh point,down
 ミケ> おいしい ！ | {おいしい Delicious}!
 ミミ> おいしい ！ | {おいしい Delicious}!
@@ -103,9 +106,10 @@ boss 170 sad under=1 wear=apron k=.72 g=168
 + x0noren 170 192 100
 + x0emptybowl 108 130 80
 + x0emptybowl 156 130 80
-mike 44 happy
++ x0stool 44 192 80 back
+mike 44 happy g=158
 * wait .6
-ミケ> … おいしい 。 どうぞ ！ | ...{おいしい Delicious}. {どうぞ Here you are}!
+ミケ> … おいしい 。 ください ！ | ...{おいしい Delicious}. {ください More, please}!
 boss laugh
 &= always
 % おいしい … ！ | Delicious...!
@@ -116,13 +120,13 @@ boss laugh
 ponkotsu 90 plain lcd=…
 * sound scan
 * wait .5
-ponkotsu proud lcd=98
+ponkotsu proud lcd=98C
 * wait .4
 ポンコツ3号> … おいしい ！ | ...{おいしい DELICIOUS}!
 * mark kettle
 * wait .6
 [onsen wide time=night] A hot spring. Ponkotsu is standing beside the water, and beeping with joy.
-ponkotsu 100 love lcd=42
+ponkotsu 100 love lcd=42C
 * sound robot-beep
 ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | shout
 * wait .8
@@ -132,16 +136,16 @@ ponkotsu 100 love lcd=42
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0ice 130 130 90
-ponkotsu 58 shock lcd=2
+ponkotsu 58 puzzled lcd=2C
 ポンコツ3号> … おいしい ？ | ...{おいしい Delicious}?
-? ラーメン を 食[た]べました=食べる 。 とても いい です 。 何[なん] と 言[い]います=言う か 。 | おいしい ！ | だれ ？ | おはよう 。
-= yum | おいしい！ Say it out loud. Cooks love to hear it. | You've eaten some ramen, and it's wonderful. What do you say? | Delicious! | Who? | Good morning.
+? ラーメン を 食[た]べました=食べる 。 何[なん] と 言[い]います=言う か 。 | おいしい ！ | だれ ？ | おはよう 。
+= yum | おいしい！ Say it out loud. Cooks love to hear it. | You've just eaten some ramen, and it was wonderful. What do you say? | Delicious! | Who? | Good morning.
 ^ 「 おいしい ！ 」 と 言[い]いましょう 。
 ? 食[た]べる まえ に 、 何[なん] と 言[い]います=言う か 。 | いただきます 。 | おやすみ 。 | ごめんなさい 。
 = yum | いただきます is for just before you eat. Many people put their hands together. | What do you say before you eat? | Let's eat. | Good night. | I'm sorry.
 ^ ミケ も 「 いただきます ！ 」 と 言[い]いました 。
-? ラーメン を 食[た]べません=食べる 。 だれ です か 。 | ポンコツ | ミケ | ミミ
-= what | Ponkotsu is a robot, and can't eat. But they really want to know. | Who doesn't eat any ramen? | Ponkotsu | Mike | Mimi
+? だれ が ラーメン を 食[た]べません=食べる でした か 。 | ポンコツ | ミケ | ミミ
+= what | Ponkotsu is a robot, and can't eat. But they really want to know. | Who didn't eat any ramen? | Ponkotsu | Mike | Mimi
 ^ ポンコツ は ロボット です 。
 ~ おいしい is delicious, and いただきます is what you say before you eat. あつい is hot.
 ^ 「 いただきます 」 … 「 おいしい ！ 」

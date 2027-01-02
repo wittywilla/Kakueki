@@ -20,6 +20,7 @@
 @ word つめたい | cold, to touch or to taste
 @ word からい | spicy
 @ word あまい | sweet
+@ word だいじょうぶ | all right, okay
 @ word まずい | it tastes bad
 @ word ラーメン | ramen, noodles in soup
 @ word これ | this
@@ -40,11 +41,18 @@ ponkotsu 170 proud under=1 k=.72 g=156
 + x0noren 170 192 100
 + x0noodles 116 130 90 id=bowl
 ポンコツ3号> あつい ！ | {あつい Hot}!
-+ icecream 226 100 60 id=ice
++ icecream 200 60 60 id=ice
+* move ice 120 116 in=.4
 ポンコツ3号> つめたい ！ | {つめたい Cold}!
 * sound splash
 * hide ice
-+ cake 224 104 60 id=cake
++ x0pepper 190 64 90 id=pep
+* move pep 118 112 in=.4
+ポンコツ3号> からい ！ | {からい Spicy}!
+* sound splash
+* hide pep
++ cake 200 62 60 id=cake
+* move cake 120 116 in=.4
 ポンコツ3号> あまい ！ | {あまい Sweet}!
 * sound splash
 * hide cake
@@ -64,10 +72,9 @@ mimi 54 happy
 ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 mimi plain
 * wait .6
-ミミ> … これ 、 なに ？ | ...{なに What is} {これ this}?
 ?> ミミ | これ 、 なに ？ | {なに What's} {これ this}? | ポンコツ3号
 - right | ラーメン ！ | {ラーメン Ramen}!
-- near | ケーキ ！ | {ケーキ Cake}! | ケーキ ！ ？ … これ 、 なに ？ | {ケーキ CAKE}?! ...{なに What's} {これ this}?
+- near | ケーキ ！ | {ケーキ Cake}! | あまい … ？ これ 、 なに ？ | {あまい Sweet}...? {なに What's} {これ this}?
 - near | みず ！ | {みず Water}! | みず ？ … いいえ … これ 、 なに ？ | {みず Water}? ...{いいえ No}... {なに What is} {これ this}?
 mimi sweat
 ミミ> … いただきます … | ...{いただきます Let's eat}...
@@ -78,6 +85,7 @@ mimi shock
 * sound slide-down
 * wait .7
 mimi dizzy
+ミミ> … あまい … からい … つめたい … | ...{あまい Sweet}... {からい spicy}... {つめたい cold}...
 * mark taste
 * camera home in=.3
 ミミ> … お … おいしい … | ...D... {おいしい delicious}...
@@ -94,13 +102,14 @@ ponkotsu 190 love under=1 k=.72 g=156 lcd=おいしい
 + x0stall 190 192 100
 + x0noren 190 192 100
 + x0strangebowl 124 130 90 id=bowl
-mike 48 happy
++ x0stool 48 192 80 back
+mike 48 happy g=158
 ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 * wait .6
-mike plain
+mike plain g=158
 * wait .8
-mike 48 plain point,down
-* move bowl 166 130 in=1.6
+mike 48 plain point,down g=158
+* move bowl 148 130 in=1.2
 * sound squeak
 * wait .4
 ミケ> … まずい 。 | ...{まずい It's awful}.
@@ -124,6 +133,8 @@ ponkotsu 180 sad lcd=エラー
 mike 110 plain pat,down
 ポンコツ3号> … ごめんなさい 。 | ...{ごめんなさい I'm sorry}.
 * wait .5
+ミケ> … だいじょうぶ 。 | ...{だいじょうぶ It's okay}.
+* wait .6
 ミケ> … ありがとう 。 | ...{ありがとう Thank you}.
 ponkotsu puzzled lcd=？
 * sound purr
@@ -136,7 +147,8 @@ ponkotsu puzzled lcd=？
 + x0strangebowl 124 130 90
 + x0strangebowl 184 130 90
 + x0strangebowl 244 130 90
-mike 48 tired
++ x0stool 48 192 80 back
+mike 48 tired g=158
 * wait 1
 ミケ> … まずい 。 | ...{まずい It's awful}.
 &= always
@@ -167,7 +179,7 @@ boss puzzled
 boss 54 plain wear=apron
 * sound slurp
 * wait .5
-イノウエ> … はあ 。 | ...{はあ Phew}.
+イノウエ> … はあ 。 | ...{はあ Sigh}.
 ? ケーキ は 、 どう です か 。 | あまい | からい | あつい
 = cook | あまい is sweet. Cake is sweet, and it doesn't belong in noodle soup. | What's cake like? | Sweet | Spicy | Hot
 ^ ケーキ は あまい です 。

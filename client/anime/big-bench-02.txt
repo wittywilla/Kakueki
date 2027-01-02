@@ -7,7 +7,7 @@
 @ cast ゾウ - U The elephant
 @ cast ネズミ - P The mouse
 @ word しょ | the end of よいしょ
-@ word はあ | a sigh
+@ word どう | how
 @ word かげ | a shadow
 @ word おもい | heavy
 @ word かるい | light, not heavy
@@ -77,9 +77,9 @@
 + x0mouseglad 296 192 76
 ネズミ> どうぞ ！ | {どうぞ Here you are}! | off
 * wait .6
-?> ネズミ | ベンチ 、 いい ？ | Is {ベンチ the bench} {いい good}? | ゾウ | off
+?> ネズミ | ベンチ 、 どう ？ | {どう How's} {ベンチ the bench}? | ゾウ | off
 - right | … ちいさい 。 | ...{ちいさい It's small}.
-- near | … おもい 。 | ...{おもい It's heavy}. | おもい ？ … いいえ 。 いい ？ | {おもい Heavy}? ...{いいえ No}. {いい Is it good}?
+- near | … おもい 。 | ...{おもい It's heavy}. | おもい ？ … いいえ 。 どう ？ | {おもい Heavy}? ...{いいえ No}. {どう How is it}?
 - wrong | いい ！ | {いい It's good}! | どうぞ ！ | Then sit down!
 &= before
 [mountain wide] Yesterday. The elephant sat down on the mouse's bench, very carefully.
@@ -108,21 +108,24 @@
 * wait .5
 ゾウ> … いい ベンチ 。 | ...{いい Good} {ベンチ bench}. | off
 &= always
-% ながい … | Long...
-[mountain wide time=evening cut=iris] Evening. The sun is low. The elephant and the mouse sit on the grass, tired out, one on each side of the little bench.
-* noise crickets
-+ x0elephantsit 96 192 84
-+ x0smallbench 236 192 80
-+ x0mouse 280 192 76
-ゾウ> … はあ 。 | ...{はあ Phew}. | off
-ネズミ> … はあ 。 | ...{はあ Phew}. | off
-* mark tired
+% みじかい 、 ながい | Short, Long
+[mountain wide cut=iris] Noon. The sun is right above the hill. The elephant and the mouse look down at their shadows, and there's hardly anything there.
+* noise cicadas
++ x0noonbig 110 192 90 back
++ x0noonsmall 260 192 90 back
++ x0elephant 110 190 84
++ x0mouse 260 190 84
 * wait .6
-[mountain wide time=evening] Two shadows stretch across the hill. One is very big, and one is very small. They're both very long.
-+ x0shadowbig 120 192 100 back
-+ x0shadowsmall 250 192 100 back
-+ x0elephant 70 192 70
-+ x0mouse 226 192 70
+ゾウ> … みじかい 。 | ...{みじかい Short}. | off
+ネズミ> みじかい ！ | {みじかい Short}! | off
+* mark noon
+* wait .6
+[mountain wide time=evening cut=fade] Evening. The sun is low, and now two shadows stretch right across the hill. Even the mouse has a long one.
+* noise crickets
++ x0duskbig 60 190 74 back
++ x0dusksmall 236 190 84 back
++ x0elephant 62 190 66
++ x0mouse 236 190 80
 * wait .7
 ゾウ> … ながい 。 | ...{ながい Long}. | off
 ネズミ> … ながい ！ | ...{ながい Long}! | off
@@ -134,9 +137,9 @@
 + x0mouse 90 192 200
 * wait .5
 ネズミ> … ちいさい ！ ？ | ...{ちいさい It's SMALL}?! | off
-? 大[おお]きい 木[き] は 、 どう です か 。 | おもい | かるい | みじかい
+? おおきい 木[き] は 、 どう です か 。 | おもい | かるい | みじかい
 = carry | おもい is heavy. よいしょ is what people say when they lift something. | What's a big tree like? | Heavy | Light | Short
-^ 大[おお]きい 木[き] は おもい です 。 「 よいしょ ！ 」
+^ おおきい 木[き] は おもい です 。 「 よいしょ ！ 」
 ? ゾウ の ベンチ は 、 どう でした か 。 | たかい | ちいさい | かるい
 = jump | たかい is high. It means expensive, too, and in the same way: out of reach. | What was the elephant's bench like? | High | Small | Light
 ^ ネズミ に は 、 たかい ベンチ でした 。

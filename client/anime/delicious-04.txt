@@ -27,13 +27,15 @@
 @ word あつい | hot
 @ word いち | one
 @ word ご | five
+@ word ください | please, when you ask for something
 @ word なに | what
+@ word いいえ | no
 @ word はあ | a sigh
 @ word みんな | everybody
 @ word ラーメン | ramen, noodles in soup
 @ word あぶら | oil
 @ word ひとり | alone
-% … はあ 。 | ...Phew.
+% … はあ 。 | ...Sigh.
 [street wide weather=rain time=night] Rain, and no customers. Inoue eats noodles alone. Ponkotsu squeaks up, and scans the bowl.
 * noise rain
 + x0stallback 196 192 100 back
@@ -41,17 +43,17 @@
 + x0noren 196 192 100
 + x0noodles 236 130 80
 boss 300 plain wear=apron
-ponkotsu 58 plain lcd=90 from=left by=slide in=1.6
+ponkotsu 58 plain lcd=90C from=left by=slide in=1.6
 * sound squeak
 * sound slurp
 * wait .5
-イノウエ> … はあ 。 | ...{はあ Phew}.
+イノウエ> … はあ 。 | ...{はあ Sigh}.
 ?> ポンコツ3号 | … おいしい ？ | ...{おいしい Is it delicious}? | イノウエ
 - right | … いいえ … | ...{いいえ Not really}...
 - near | あつい 。 | {あつい It's hot}. | はい 、 あつい 。 … おいしい ？ | {はい Yes}, {あつい it's hot}. ...{おいしい Is it delicious}?
 - near | いただきます 。 | {いただきます Let's eat}. | いただきます ？ … おいしい ？ | "{いただきます Let's eat}"? ...{おいしい Is it delicious}?
 ponkotsu puzzled lcd=？
-ポンコツ3号> … なに ？ | ...{なに Why}?
+ポンコツ3号> … なに ？ | ...{なに What}?
 * mark alone
 * wait .6
 % いっしょ に ！ | Together!
@@ -64,44 +66,51 @@ boss 142 happy under=1 wear=apron k=.66 g=170
 mimi 30 happy k=.85 from=left by=run in=1
 mike 246 happy k=.85 from=right by=run in=1.2
 kumada 302 sweat k=.85 from=right by=run in=1.5
-ミミ> ラーメン ！ | {ラーメン Ramen}!
+ミミ> ラーメン 、 ください ！ | {ラーメン Ramen}, {ください please}!
 * wait .3
 boss laugh
 イノウエ> はい ！ | {はい Coming}!
 * sound pour
-[street wide weather=rain time=night] Everybody eats, and so does Inoue now. Ponkotsu looks at one bowl, and then the next. They're all exactly the same.
+[street wide weather=rain time=night] Kumada pushes a fourth bowl over to Inoue, and now everybody eats together. Ponkotsu looks at one bowl, and then the next. They're all exactly the same.
 * noise rain
 + x0stallback 148 192 90 back
 boss 148 love under=1 wear=apron k=.66 g=170
 + x0stall 148 192 90
 + x0noren 148 192 90
-+ x0noodles 106 136 66
-+ x0noodles 150 136 66
-+ x0noodles 194 136 66
-mimi 246 love k=.8
-mike 276 love k=.7
-kumada 312 love k=.8
-ponkotsu 58 puzzled lcd=90
++ x0noodles 210 136 60
++ x0noodles 178 136 60
++ x0noodles 146 136 60 id=in
+mimi 238 happy k=.8
+mike 272 happy k=.7
+kumada 312 happy k=.8
+ponkotsu 50 puzzled lcd=90C
++ x0noodles 114 136 60
+くまだ> いっしょ に ！ | {いっしょ Together}!
+boss 148 laugh k=.66 g=170
+mimi love
+mike love
+kumada love
 * sound slurp
 ミミ> おいしい ！ | {おいしい Delicious}!
 ミケ> おいしい ！ | {おいしい Delicious}!
 イノウエ> おいしい ！ | {おいしい Delicious}!
 * wait .4
-ponkotsu shock lcd=！
+ponkotsu proud lcd=！
 * mark same
 * wait .5
-% いち … ご ！ | One... Five!
-[tone wide] Two pictures. In one of them, one person has one bowl. In the other, there are a lot of people.
-boss 70 plain wear=apron
-+ x0noodles 120 192 80
+% いち … よん ！ | One... Four!
+[tone wide] Two pictures. In one of them, one person has one bowl. In the other, there are four people, and everybody's laughing.
+boss 46 plain wear=apron
++ x0noodles 104 192 80 id=one
 * sound robot-beep
 ポンコツ3号> いち … | {いち One}... | off
-mimi 210 laugh
-mike 252 laugh
-kumada 296 laugh
-+ x0noodles 176 192 80
+* hide one
+boss laugh
+mimi 128 laugh
+mike 208 laugh
+kumada 292 laugh
 * sound robot-beep
-ポンコツ3号> … に 、 さん 、 よん 、 ご ！ | ...{に two}, {さん three}, {よん four}, {ご five}! | off
+ポンコツ3号> … に 、 さん 、 よん ！ | ...{に two}, {さん three}, {よん four}! | off
 * sound sparkle
 * mark count
 * wait .6
@@ -112,12 +121,15 @@ boss 190 happy under=1 wear=apron k=.72 g=168
 + x0noren 190 192 100
 + x0emptybowl 126 130 90
 mimi 306 happy
-ponkotsu 58 shock lcd=…
+ponkotsu 58 puzzled lcd=…
 イノウエ> ポンコツ さん も 、 いっしょ に 。 | {ポンコツ Ponkotsu}, you {も too}. {いっしょ Together}.
 * wait .5
+ponkotsu love lcd=5
+ポンコツ3号> … ご ！ ？ | ...{ご Five}?!
+* wait .3
 ?> イノウエ | どうぞ 。 | {どうぞ Here you are}. | ポンコツ3号
-- right | いただきます ！ | {いただきます Let's eat}!
-- near | ありがとう ！ | {ありがとう Thank you}! | はい ！ … どうぞ ！ | {はい Yes}! ...{どうぞ Go ahead}!
+- right | ありがとう 。 いただきます ！ | {ありがとう Thank you}. {いただきます Let's eat}!
+- near | ごちそうさま ！ | {ごちそうさま Thank you for the meal}! | ごちそうさま ？ … いいえ 、 どうぞ ！ | "{ごちそうさま Thank you for the meal}"? ...{いいえ No}, {どうぞ go ahead}!
 - wrong | まずい 。 | {まずい It's awful}. | えっ ！ ？ | {えっ WHAT}?!
 &= before
 [street wide time=night] The night before. Mike pushed Ponkotsu's own ramen away.
@@ -132,11 +144,12 @@ ponkotsu 300 sad lcd=エラー
 &= good | いただきます ！ | Let's Eat! | いただきます before, ごちそうさま after, and おいしい in between. いっしょ に makes all three better.
 ^ ひとり より 、 みんな いっしょ が おいしい です 。
 [street wide time=night] Ponkotsu lifts the empty bowl high, and the screen says "delicious". Everybody cheers.
-ponkotsu 170 love up,up hold=x0emptybowl,r lcd=おいしい
-mimi 60 laugh up,down
-mike 244 laugh up,up
-kumada 300 laugh
+ponkotsu 196 love up,up hold=x0emptybowl,l lcd=おいしい
+mimi 44 laugh up,down
+mike 104 laugh up,up
+kumada 296 laugh
 * sound applause
+ポンコツ3号> いっしょ に ！ | {いっしょ Together}!
 ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | shout
 &= oops | … まずい 。 | ...It's Awful. | Ponkotsu had only just learned the word, and wanted to use it. Everybody laughed so hard that it was delicious anyway.
 ^ 「 まずい 」 は 、 きのう おぼえた 言葉[ことば] です 。
@@ -155,18 +168,24 @@ boss laugh
 ponkotsu 120 happy
 boss 250 puzzled wear=apron
 ミミ> ごちそうさま ！ | {ごちそうさま Thank you for the meal}! | off
+くまだ> ごちそうさま ！ | {ごちそうさま Thank you for the meal}! | off
+ミケ> ごちそうさま ！ | {ごちそうさま Thank you for the meal}! | off
 * sound squeak
 * wait .5
 * sound squeak
 boss 210 happy by=walk in=.6 down,hold hold=x0oilcan,r
 イノウエ> … あぶら 、 どうぞ 。 | ...{どうぞ Have} {あぶら some oil}.
 * wait .5
-[street wide time=night] One drop of oil, on one little wheel. Ponkotsu's eyes go wide.
-* camera in to=ponkotsu zoom=1.5 in=1
-ponkotsu 150 plain lcd=…
+[street wide time=night] Inoue kneels down. One drop of oil falls on one little wheel. Ponkotsu's eyes go wide.
+ponkotsu 136 plain lcd=…
+boss 238 happy pose=kneel down,hold hold=x0oilcan,r face=-1 wear=apron
+* wait .5
++ x0drop 178 152 130 id=d
+* move d 158 184 in=.7
 * sound water-drops
-* wait .8
-ponkotsu shock lcd=！
+* hide d
+* wait .6
+ponkotsu puzzled lcd=！
 * wait .6
 ponkotsu love lcd=おいしい
 * sound sparkle
@@ -174,8 +193,8 @@ ponkotsu love lcd=おいしい
 * mark oil
 * wait .8
 &= next | おおきい ベンチ 、 ちいさい ベンチ | Big Bench, Small Bench
-[park wide] A bench in the park. It creaks. Somebody very big would like to sit down on it.
-+ bench 170 160 100
+[mountain wide] A bench on a hill. It creaks. Somebody very big would like to sit down on it.
++ x0bench 170 192 100 back
 * sound wood-tap
 box> … おおきい … | ...{おおきい Big}...
 ? 食[た]べた=食べる あと に 、 何[なん] と 言[い]います=言う か 。 | ごちそうさま 。 | いただきます 。 | おはよう 。

@@ -24,6 +24,7 @@
 @ word ひくい | low
 @ word ここ | here
 @ word いい | good, all right
+@ word どう | how
 @ word どうぞ | here you are, go ahead
 @ word なに | what
 @ word うみ | the sea
@@ -35,6 +36,7 @@
 % たかい 、 ひくい | High, Low
 [mountain wide time=evening] Evening on the hill. The elephant sits on its big bench. The mouse sits down below, on its little one. They can hardly hear each other.
 * noise crickets
++ x0sea 232 129 100 back
 + x0bigbench 200 192 100 back
 + x0elephantsit 170 142 74
 + x0smallbench 36 192 80 back
@@ -44,14 +46,16 @@
 ネズミ> たかい ！ ？ | Is it {たかい HIGH} up there?! | off
 * mark apart
 * wait .6
-[mountain wide time=evening] The elephant points at the red sky with its trunk. The mouse jumps, but there's a whole bench in the way.
+[mountain wide time=evening] The elephant points at the sea with its trunk. The mouse jumps, but there's a whole bench in the way.
++ x0sea 232 129 100 back
 + x0bigbench 200 192 100 back
-+ x0elephantsit 170 142 74
-+ x0mouse 36 192 70 id=m
++ x0smallbench 36 192 80 back
++ x0elephantsitout 170 142 74
++ x0mouse 62 192 70 id=m
 ゾウ> きれい ！ | {きれい It's beautiful}! | off
 * sound boing
-* move m 36 166 in=.3
-* move m 36 192 in=.3
+* move m 62 166 in=.3
+* move m 62 192 in=.3
 ?> ゾウ | うみ 、 きれい ？ | Is {うみ the sea} {きれい beautiful}? | ネズミ | off
 - right | … ひくい ！ | ...{ひくい I'm too low}!
 - wrong | きれい ！ | {きれい It's beautiful}! | … ほんとう ？ | ...{ほんとう Really}?
@@ -60,13 +64,13 @@
 % ！ | !
 [mountain wide time=night cut=wipe] Night. The elephant is asleep. The mouse looks at the big bench, then at the little one, then at the big one again.
 * noise crickets
-+ x0elephantsleep 90 192 84
-+ x0bigbench 260 192 64 back
-+ x0smallbench 170 192 70
-+ x0mouse 200 192 70 id=m1
++ x0elephantsleep 62 192 76
++ x0bigbench 250 192 56 back
++ x0smallbench 132 192 70
++ x0mouse 162 192 70 id=m1
 * wait .8
 * hide m1
-+ x0mouseglad 200 192 70
++ x0mouseglad 162 192 70
 * sound sparkle
 ネズミ> ！ ！ | !! | off
 * mark idea
@@ -76,7 +80,7 @@
 + x0bigbench 196 192 100 back
 + x0cloth 240 142 90
 + x0mouse 190 142 70
-+ x0elephant 20 192 70
++ x0elephant 46 192 60
 ゾウ> … なに ？ | ...{なに What is it}? | off
 * wait .5
 ネズミ> どうぞ ！ | {どうぞ Here you are}! | off
@@ -85,7 +89,7 @@
 % おなじ ！ | The Same!
 [mountain wide time=dawn] The little bench is standing on top of the big one.
 + x0bigbench 170 192 110 back
-+ x0smallbench 220 138 110
++ x0smallbench 222 138 130
 * sound sparkle
 * wait .8
 ゾウ> … ！ | ...! | off
@@ -93,14 +97,14 @@
 * wait .5
 [mountain wide time=dawn] The elephant sits on the big bench, and the mouse on the little one. Their eyes are at the same height, nearly.
 + x0bigbench 170 192 110 back
-+ x0elephantsit 120 138 76
-+ x0smallbench 222 138 100
-+ x0mouse 222 122 80
++ x0elephantsit 120 138 62
++ x0smallbench 222 138 130
++ x0mouse 222 117 110
 * wait .7
-?> ネズミ | ベンチ 、 いい ？ | Is {ベンチ the bench} {いい good}? | ゾウ | off
+?> ネズミ | ベンチ 、 どう ？ | {どう How's} {ベンチ the bench}? | ゾウ | off
 - right | いい ！ おなじ ！ | {いい It's good}! {おなじ We're the same}!
-- near | たかい ！ | {たかい It's high}! | はい 、 たかい ！ … いい ？ | {はい Yes}, {たかい it's high}! ...{いい Is it good}?
-- near | ちいさい 。 | {ちいさい It's small}. | はい 、 ちいさい 。 … いい ？ | {はい Yes}, {ちいさい it's small}. ...{いい Is it good}?
+- near | たかい ！ | {たかい It's high}! | はい 、 たかい ！ … どう ？ | {はい Yes}, {たかい it's high}! ...{どう How is it}?
+- near | ちいさい 。 | {ちいさい It's small}. | はい 、 ちいさい 。 … どう ？ | {はい Yes}, {ちいさい it's small}. ...{どう How is it}?
 &= before
 [mountain wide] A few days ago. The elephant's bench was gigantic. The mouse jumped, and jumped.
 + x0bigbench 190 192 110 back
@@ -113,19 +117,21 @@
 &= good | おなじ ！ | The Same! | おなじ means "the same". An elephant and a mouse aren't the same at all. But the view is.
 ^ ゾウ と ネズミ 。 おおきさ は ちがいます 。 でも 、 うみ は おなじ です 。
 [mountain wide time=dawn] The sun comes up. The elephant and the mouse look at the sea together, side by side.
-+ x0sea 170 129 100 back
++ x0sea 232 129 100 back
 + x0bigbench 170 192 110 back
-+ x0elephantsitglad 120 138 76
-+ x0smallbench 222 138 100
-+ x0mouseglad 222 122 80
++ x0elephantsitglad 120 138 62
++ x0smallbench 222 138 130
++ x0mouseglad 222 117 110
 * light day
+ネズミ> おなじ ！ | {おなじ The same}! | off
+ゾウ> … おなじ 。 | ...{おなじ The same}. | off
 ネズミ> うみ ！ | {うみ The sea}! | off
 ゾウ> … きれい 。 | ...{きれい Beautiful}. | off
 * sound sparkle
 &= oops | ほんとう ？ | Really? | The mouse said "beautiful" just to be nice. So the elephant lifted it up to have a real look.
 ^ 「 きれい ！ 」 … でも 、 ネズミ は 見[み]えません でした 。
 [mountain wide time=dawn] The mouse is standing on the end of the elephant's trunk, high in the air, and can't say a word.
-+ x0sea 170 129 100 back
++ x0sea 232 129 100 back
 + x0elephantglad 130 192 104
 + x0mouse 222 60 66
 * wait .7
@@ -136,10 +142,11 @@
 [mountain wide cut=iris] The elephant and the mouse are sleeping on their bench. A very long shadow falls across them.
 * noise birds
 + x0bigbench 170 192 110 back
-+ x0elephantsitsleep 120 138 76
-+ x0smallbench 222 138 100
-+ x0mousesleep 222 122 80
++ x0elephantsitsleep 120 138 62
++ x0smallbench 222 138 130
++ x0mousesleep 222 117 110
 * sound char-sleepy
++ x0shadowtall 190 192 130
 * wait .6
 キリン> … すみません 。 | ...{すみません Excuse me}. | off
 * wait .4
@@ -149,7 +156,7 @@
 + x0smallbench 180 142 90
 + x0mouse 180 128 72
 + x0giraffelegs 290 192 100
-キリン> ここ 、 いい ？ | {いい Is it all right} {ここ here}? | off
+キリン> ここ 、 いい です か 。 | {いい+です+か May I sit} {ここ here}? | off
 * mark legs
 * wait .5
 ネズミ> … た 、 たかい ！ ！ | ...{たかい T-TALL}!! | off
@@ -157,7 +164,10 @@
 &= next | どこ ？ | Where Is It?
 [room wide] A room with a lot of things in it. Somebody is looking under the table, with glasses on top of their head.
 + lowtable 200 192 120
-boss 96 puzzled pose=kneel specs=up feet=slippers
++ kettle 180 146 50
++ x0bag 292 192 80
++ x0tower 40 192 70 back
+boss 104 puzzled pose=kneel specs=up feet=slippers
 * wait .5
 box> どこ ？ | {どこ Where}?
 ? 「 たかい 」 の はんたい は 、 なに です か 。 | ひくい | おもい | ながい

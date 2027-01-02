@@ -56,7 +56,7 @@ add('x0stepsquilt', rail + step(-34, 14) + step(-12, 30) + step(10, 46) + b(9, -
 add('x0stepswonky', at(0, 0, 1, rail + step(-34, 14) + step(-12, 30) + step(10, 46), -7), [44, 84]);
 // A folding ruler, standing up as tall as Yu, and small enough to hold.
 const marks = n => L(Array.from({ length: n }, (_, i) => `M-4 ${-8 - i * 9}h${i % 5 === 4 ? 8 : 4}`).join(''), 1.2);
-add('x0rule', b(-4, -112, 8, 112, '#FFD968', 1, 2) + marks(12), [6, 113]);
+add('x0rule', b(-4, -112, 8, 112, '#FFD968', 1, 2) + marks(12), [6, 113], [0, -12, 62, 0]);
 add('x0rulefold', [0, 1, 2].map(i => at(0, -i * 6, 1, b(-17, -5, 34, 5.5, '#FFD968', 1, 1.6) + L('M-11-5v3M-4-5v3M3-5v3M10-5v3', 1))).join(''), [18, 18], [0, -2, 80, 0]);
 add('x0saw', p('M-8-6L40-12l1 7L-8 8z', '#D7DDE3', 2) + L('M-4 8l3-3l3 2l3-3l3 2l3-3l3 2l3-3l3 2l3-3l3 2l3-3l3 2l3-4', 1.2) + p('M-26-12q16-6 20 3v15q-8 6-18 2q-8-6-2-20z', '#E8604C', 2.2) + o(-16, -2, 4, 4, W, 1.6), [42, 14], [-16, 0, 90, 0]);
 // Coins: a few, and far too many.
@@ -167,6 +167,10 @@ add('x0hotnoodles', bowl('#E5322B', noodles + wisp + [[-4, -24, 20], [6, -25, -3
 add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 64], [0, -8, 90, 0]);
 // Shaved ice, in a glass dish.
 add('x0ice', p('M-16-20h32q-2 12-11 15v3h6v2h-22v-2h6v-3q-9-3-11-15z', '#DDF0F8', 2.2) + p('M-17-20q1-10 7-12q1-10 10-11q9 1 10 11q6 2 7 12z', W, 2.2) + p('M-12-29q3-13 12-14q9 1 12 14q-4 5-8 1q-4 5-8 0q-4 4-8-1z', '#E5483F', 1.6) + L('M12-34l12-12', 2.6) + o(25, -47, 3, 4, '#DCE6EE', 1.6), [29, 52], [-14, -2, 90, 0]);
+add('x0pepper', p('M-4-26q10-4 12 4q4 14-12 24q-3 1-2-2q6-10 0-18q-3-6 2-8z', '#E5322B', 2.2) + L('M1-26q-1-7 5-9', 3, '#4F8F47'), [14, 38]);
+add('x0drop', p('M0-15q9 9 0 15q-9-6 0-15z', '#F2C230', 1.8), [8, 17]);
+// Water in a clear pitcher.
+add('x0pitcher', p('M-13-38h26l-3 38h-20z', '#EAF5FA', 2.2) + p('M-12-26h24l-2.500 24h-19z', '#7CC0E8', 0) + p('M-13-38h26l-3 38h-20z', 'none', 2.2) + L('M13-32q12 2 9 13t-12 10', 2.8) + b(-7, -22, 8, 7, '#DDF0F8', 2, 1.2), [26, 40], [18, -19, 90, 0]);
 add('x0oilcan', p('M-15-20h22v20h-22z', '#5FAE6B', 2.2) + p('M-15-20q11-12 22 0z', '#5FAE6B', 2.2) + L('M-4-26l22-10', 3.4) + L('M-15-16q-9 2-8 8q2 5 8 4', 2.6) + p('M-4-15q6 7 0 10q-6-3 0-10z', '#FFD04A', 1.4), [24, 37], [-18, 2, 90, 0]);
 
 // ---------- Big Bench, Small Bench ----------
@@ -184,7 +188,7 @@ const mouse = ({ eye = 'open', arms = 'down', more = '' }) => L('M-9-4q-14 2-14-
   + L({ down: 'M-7-13l-4 6M8-13l4 6', up: 'M-7-14l-8-8M8-14l8-8', out: 'M-7-13l-5 5M8-13l11-3' }[arms], 2.6) + o(-4, -1, 4.5, 2.2, '#F3C5B8', 1.4) + o(5, -1, 4.5, 2.2, '#F3C5B8', 1.4) + more;
 // Sitting on something: the same head and ears, with the legs out in front. What it sits on is at y=0.
 const sitting = a => elephant(a).replace(new RegExp(['M-64 0v-40', 'M-60-3h20'].map(d => `(<path d="${d}[^>]*>)`).join('') + '?'), p('M-66-14q-6-78 44-84q38-2 42 42v42q-10 16-44 16t-42-16z', HIDE, 2.8) + p('M-14-22q30-10 50 0q12 4 10 16t-14 10h-38q-20-2-18-14t10-12z', HIDE, 2.8) + o(44, -6, 8, 11, '#C2CBD7', 2.2));
-for (const [n, a] of Object.entries({ x0elephantsit: {}, x0elephantsitglad: { eye: 'glad' }, x0elephantsitsleep: { eye: 'shut', ears: 1 } })) add(n, sitting(a), [108, 162]);
+for (const [n, a] of Object.entries({ x0elephantsit: {}, x0elephantsitglad: { eye: 'glad' }, x0elephantsitsleep: { eye: 'shut', ears: 1 }, x0elephantsitout: { trunk: 'out' } })) add(n, sitting(a), [108, 162]);
 for (const [n, a] of Object.entries({ x0elephant: {}, x0elephantglad: { eye: 'glad', trunk: 'up', blush: 1 }, x0elephantsad: { eye: 'sad' }, x0elephantout: { trunk: 'out' }, x0elephantsleep: { eye: 'shut', ears: 1 }, x0elephantears: { ears: 1, trunk: 'out' }, x0elephantshade: { shade: 1, trunk: 'out' } })) add(n, elephant(a), [108, 162]);
 for (const [n, a] of Object.entries({ x0mouse: {}, x0mouseglad: { eye: 'glad', arms: 'up' }, x0mousecross: { eye: 'cross' }, x0mousesleep: { eye: 'shut' }, x0mouseout: { arms: 'out' } })) add(n, mouse(a), [24, 44]);
 // The bench: as it is, bent by somebody heavy, and broken. Its seat is at y=-34.
@@ -207,6 +211,14 @@ add('x0shadowsmall', shade('M-26 0q20 3 60 2q16 1 20-3q-1-4-16-3q-22-3-64 4z', 1
 add('x0cloth', p('M-34 0q2-18 8-28q14-10 28-4q16-6 26 6q8 14 8 26q-10 5-18 0t-18 1t-18-1t-16 0z', W, 2.4) + L('M-14-24q-4 10-5 18M8-26q2 12 1 20M24-20q3 8 4 14', 1.4, '#B9B4A8'), [38, 38]);
 // Only the legs: the rest is somewhere above the picture.
 add('x0giraffelegs', [-34, -18, 16, 32].map((x, i) => p(`M${x - 6} 0l${i % 2 ? 1 : -1}-230h13l1 230z`, '#F3C774', 2.6) + b(x - 7, -8, 14, 8, '#6B5A48', 2, 2) + [-40, -78, -120, -160].map((y, j) => p(`M${x - 4} ${y - i * 5}l7-3l2 12l-8 2z`, '#B97B3E', 1.2)).join('')).join(''), [44, 232]);
+// At noon there's hardly any shadow. In the evening it reaches right across the hill.
+const dusk = (w, h) => `<path d="M-6 0q8 ${h} ${w * .3} ${h * .8}q${w * .5} ${h * .5} ${w * .7}-${h * .6}q${w * .06}-${h * .9}-${w * .2}-${h * 1.1}q-${w * .5}-${h * .4}-${w * .8} ${h * .3}z" fill="#2A2433" opacity=".62"/>`;
+add('x0noonbig', `<ellipse cx="0" cy="0" rx="62" ry="5" fill="#2A2433" opacity=".6"/>`, [64, 6]);
+add('x0noonsmall', `<ellipse cx="0" cy="0" rx="15" ry="3" fill="#2A2433" opacity=".6"/>`, [16, 4]);
+add('x0duskbig', dusk(210, 11), [212, 24]);
+add('x0dusksmall', dusk(120, 6), [122, 14]);
+// The shadow of somebody tall, over everything.
+add('x0shadowtall', `<path d="M-34 0L-6-190h34L26 0z" fill="#2A2433" opacity=".34"/>`, [36, 192]);
 // The sea, seen from a hilltop: a strip of blue that lies beyond the grass. It's placed by its lower edge.
 add('x0sea', `<rect x="-260" y="-24" width="520" height="26" fill="#4C9FCB"/>` + L('M-260-24H260', 1.6) + L('M-150-14h26M-90-8h34M-20-16h22M40-9h30M96-15h24M140-7h20', 1.5, W) + p('M58-22l2-13l10 13z', W, 1.4) + p('M54-21h20l-4 5h-12z', '#E5483F', 1.4), [260, 36]);
 

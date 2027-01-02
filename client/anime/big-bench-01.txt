@@ -59,7 +59,7 @@
 [mountain wide] The elephant sits down, slowly and carefully. The bench bends like a banana.
 + x0benchbent 170 192 100 back
 + x0elephantsit 130 162 84
-+ x0mouse 232 146 76
++ x0mouse 244 150 76
 * sound slide-down
 * wait .7
 ゾウ> … ありがとう 。 | ...{ありがとう Thank you}. | off
@@ -69,7 +69,7 @@
 [mountain wide] Crack! The bench breaks in two. The mouse flies high up into the air.
 + x0benchbroken 170 192 100 back
 + x0elephantsad 130 192 92
-+ x0mouseout 232 146 76 id=m
++ x0mouseout 244 150 76 id=m
 * sound snap
 * camera shake
 * sound boing

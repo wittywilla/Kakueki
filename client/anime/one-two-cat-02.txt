@@ -21,7 +21,6 @@
 @ word ろく | six
 @ word とり | a bird
 @ word ねこ | a cat
-@ word いくつ | how many
 @ word なに | what
 @ word パン | bread
 @ word がー | quack
@@ -43,16 +42,18 @@ mike proud
 * sound sparkle
 * mark ducks
 * wait .5
-[park wide cut=wipe] Haru comes along with some bread, and looks around. Mike holds their head high.
+[park wide cut=wipe] Haru comes along with some bread, and counts the ducks. Mike holds their head high.
++ x0duck 128 184 74
++ x0duckb 180 186 74
 mike 60 proud
-haru 250 happy down,front hold=bread,r from=right by=walk in=1.5
-ハル> とり ！ いくつ ？ | {とり Birds}! {いくつ How many}?
+haru 262 happy down,front hold=bread,r from=right by=walk in=1.5
+ハル> とり ！ | {とり Birds}!
 ミケ> ご ！ | {ご Five}!
 haru puzzled
 ハル> … ご ？ | ...{ご Five}?
 haru plain
 * wait .4
-ハル> ろく です 。 | {です It's} {ろく six}.
+ハル> いち 、 に 、 さん 、 よん 、 ご … ろく 。 | {いち One}, {に two}, {さん three}, {よん four}, {ご five}... {ろく six}.
 * sound record-scratch
 mike shock
 ミケ> ろく ！ ？ | {ろく SIX}?!
@@ -71,34 +72,43 @@ mike shock
 * wait .6
 ミケ> … ろく ？ | ...{ろく Six}? | off
 [park wide] Mike and Haru stare at the row. The sixth duck stares back.
-+ x0kittenduck 300 190 80
-mike 60 puzzled
-+ x0duck 206 184 80
-+ x0duckb 252 186 80
-haru 140 puzzled down,front hold=bread,r
-?> ハル | いくつ ？ | {いくつ How many}? | ミケ
++ x0duck 96 188 50
++ x0duckb 131 189 50
++ x0duck 166 188 50
++ x0duckb 201 189 50
++ x0duck 236 188 50
++ x0kittenduck 272 190 52
+mike 42 puzzled
+haru 316 puzzled down,down k=.8
+?> ハル | よん 、 ご … ？ | {よん Four}, {ご five}...? | ミケ
 - right | … ろく 。 | ...{ろく Six}.
-- near | ご ！ | {ご Five}! | ご ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | {ご Five}? ...{いち One}, {に two}, {さん three}, {よん four}, {ご#2 five}... {いくつ How many}?
-- near | に ！ | {に Two}! | に ？ … いち 、 に 、 さん 、 よん 、 ご … いくつ ？ | {に Two}? ...{いち One}, {に#2 two}, {さん three}, {よん four}, {ご five}... {いくつ How many}?
+- near | さん 。 | {さん Three}. | さん ？ … いち 、 に 、 さん 、 よん 、 ご … ？ | {さん Three}? ...{いち One}, {に two}, {さん#2 three}, {よん four}, {ご five}...?
+- near | に ！ | {に Two}! | に ？ … いち 、 に 、 さん 、 よん 、 ご … ？ | {に Two}? ...{いち One}, {に#2 two}, {さん three}, {よん four}, {ご five}...?
 haru proud
 ハル> はい 、 ろく ！ | {はい Yes}, {ろく six}!
 mike sad
 * wait .5
 % これ 、 とり ？ | Is This a Bird?
 [park wide cut=wipe] The five ducks get up and waddle off, one by one. The sixth one doesn't know what to do.
-+ x0duck 242 184 80 id=e
-+ x0duckb 188 186 80 id=d
-+ x0duck 134 184 80 id=c
-+ x0kittenduck 70 190 80 id=cat
++ x0duck 262 184 72 id=a
++ x0duckb 218 186 72 id=b
++ x0duck 174 184 72 id=c
++ x0duckb 130 186 72 id=d
++ x0duck 86 184 72 id=e
++ x0kittenduck 36 190 76 id=cat
 * sound whistle
-* move e 400 184 in=1.2
+* move a 400 184 in=1
 ミケ> いち … | {いち One}... | off
-* move d 400 186 in=1.4
+* move b 400 186 in=1.2
 ミケ> に … | {に Two}... | off
-* move c 400 184 in=1.6
-ミケ> さん 、 よん 、 ご … | {さん Three}, {よん four}, {ご five}... | off
+* move c 400 184 in=1.3
+ミケ> さん … | {さん Three}... | off
+* move d 400 186 in=1.4
+ミケ> よん … | {よん Four}... | off
+* move e 400 184 in=1.5
+ミケ> ご … | {ご Five}... | off
 * wait 1
-* move cat 86 190 in=.5
+* move cat 60 190 in=.5
 * sound cat-meow
 * wait .7
 [park wide] Only the sixth duck is left on the grass. Haru holds out the bread.
@@ -120,7 +130,7 @@ mike 246 shock
 ミケ> いち 、 に 、 ねこ ！ ？ | {いち One}, {に two}, {ねこ CAT}?!
 * wait .4
 &= good | いいえ 、 ねこ です ！ | No, It's a Cat! | Four, five, six is よん, ご, ろく. There really were five とり, birds. Mike was right, and so was Haru, nearly.
-^ とり は ご 、 ねこ は いち 。 二人[ふたり] とも 、 正[ただ]しい です 。
+^ とり 、 ご 。 ねこ 、 いち 。
 [park wide] The paper beak has come off. The kitten is eating the bread Haru brought, very happily.
 * sound pop
 + x0kittenglad 96 190 84
@@ -128,10 +138,10 @@ mike 246 shock
 haru 200 laugh
 mike 290 proud
 ハル> ねこ ！ | It's {ねこ a cat}!
-ミケ> とり は 、 ご ！ | {とり The birds} make {ご five}!
+ミケ> とり … ご 。 ねこ … いち ！ | {とり Birds}... {ご five}. {ねこ Cats}... {いち one}!
 * sound munch
 &= oops | がー ！ | Quack! | いいえ is "no". The kitten heard とり, "bird", and did its very best.
-^ 「 とり です 」 と 言[い]いました 。 だから 、 ねこ は がんばりました 。
+^ とり です … ？ いいえ 、 ねこ です 。
 [park wide] The kitten with the paper beak sits up straight. Haru gives it a piece of bread.
 + x0kittenduck 96 190 90
 haru 200 happy down,front hold=bread,r
@@ -170,14 +180,14 @@ mike happy
 + tree 60 100 90 back
 mike 110 sleepy
 ミケ> … はち 、 きゅう 、 じゅう ！ | ...{はち eight}, {きゅう nine}, {じゅう ten}!
-? 「 よん 、 ご … 」 つぎ は なに です か 。 | ろく | さん | いち
+? 「 よん 、 ご … 」 つぎ は 何[なん] です か 。 | ろく | さん | いち
 = six | よん, ご, ろく: four, five, six. Six was the one with the crooked beak. | "Four, five..." What comes next? | Six | Three | One
 ^ いち 、 に 、 さん 、 よん 、 ご 、 ろく 。
-? とり は 、 いくつ いました=いる か 。 | ご | ろく | よん
-= ducks | There were only ever five birds. The sixth was the kitten again! | How many real birds were there? | Five | Six | Four
-^ とり は 、 ご 。 ろく は 、 ねこ でした 。
+? とり は 、 何羽[なんわ] いました=いる か 。 | 五羽[ごわ] | 六羽[ろくわ] | 四羽[よんわ]
+= ducks | There were only ever five birds. (Counting birds, people add わ: ごわ.) The sixth was the kitten again! | How many real birds were there? | Five | Six | Four
+^ とり 、 ご 。 ろく は … ねこ ！
 ? ミケ は 、 なに を あげました=あげる か 。 | かさ | パン | さかな
 = umbrella | Mike left かさ, the umbrella, and walked home in the rain. | What did Mike leave for the kitten? | The umbrella | Bread | A fish
-^ 雨[あめ] でした 。 ミケ は 、 ねこ に かさ を あげました 。
+^ 「 どうぞ ！ 」 … かさ です 。
 ~ よん is four, ご is five and ろく is six. とり is a bird.
-^ 「 よん 、 ご 、 ろく 」 。 とり は ご 、 ねこ は いち 。
+^ いち 、 に 、 さん 、 よん 、 ご 、 ろく ！

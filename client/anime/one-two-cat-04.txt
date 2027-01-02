@@ -21,13 +21,14 @@
 @ word もう | already, now
 @ word いい | good, ready
 @ word かい | the question at the end of もう いい かい？
-@ word まあ | in hide and seek: not yet
-@ word だ | in hide and seek, said twice: まあ だ だ よ
+@ word まあだ | not yet: まだ, drawn out
+@ word だ | it is
 @ word よ | you know!
 @ word みつけた | found you!
 @ word ねこ | a cat
 @ word いくつ | how many
 @ word なまえ | a name
+@ word ごめん | sorry, to a friend
 @ word なに | what
 @ word ニニ | Nini, the kitten's name
 % もう いい かい ！ ？ | Ready?!
@@ -42,14 +43,14 @@ mike 200 sweat by=run in=.8
 * wait 1.2
 mike sad
 [park wide weather=rain time=night cut=wipe] Mike walks past one bush after another, counting them.
-+ x0bush 60 180 60 back
-+ x0bush 170 180 60 back
-+ x0bush 280 180 60 back
-mike 50 sad hold=lantern,r,60
++ x0bush 92 184 56 back
++ x0bush 196 184 56 back
++ x0bush 304 184 56 back
+mike 36 sad hold=lantern,r,60
 ミケ> … いち … | ...{いち One}...
-mike 160 sad by=walk in=1.2
+mike 140 sad by=walk in=1.2
 ミケ> … に … | ...{に two}...
-mike 270 cry by=walk in=1.2
+mike 246 cry by=walk in=1.2
 ミケ> … さん … | ...{さん three}...
 * sound rattle
 * wait .8
@@ -62,7 +63,7 @@ mike 220 shock hold=lantern,r,60
 * wait .8
 ?> ニニ | … もう いい よ … | ...{もう+いい+よ Ready}... | ミケ
 - right | みつけた ！ | {みつけた Found you}!
-- near | まあ だ だ よ 。 | {まあ+だ+だ#2+よ Not yet}. | … もう いい よ … | ...{もう+いい+よ Ready}...
+- near | まあだ だ よ 。 | {まあだ+だ+よ Not yet}. | … もう いい よ … | ...{もう+いい+よ Ready}...
 - near | こんばんは 。 | {こんばんは Good evening}. | … もう いい よ … | ...{もう+いい+よ Ready}...
 mike cry
 * sound cat-meow
@@ -72,19 +73,20 @@ mike cry
 + x0kittensad 150 192 88
 mike 206 cry hold=lantern,l,60
 * wait .8
-ミケ> … ありがとう 。 | ...{ありがとう Thank you}.
+ミケ> … ごめん ね 。 | ...{ごめん I'm sorry}.
 * sound purr
 * wait .6
 mike love
-[kitchen wide cut=iris] Grandma's kitchen, warm and bright. Mike has just come in, dripping. Grandma has an empty bowl in her hands.
+[kitchen wide cut=iris] Grandma's kitchen, warm and bright. Mike has just come in, dripping, with somebody small and gray. Grandma has an empty bowl in her hands.
 * noise rain
 * sound door-open
-mike 262 sweat
++ x0kittensad 306 192 80
+mike 238 sweat
 gran 92 shock down,hold hold=bowl,r feet=slippers
 おばあさん> ミケ さん ！ | {ミケ Mike}!
 gran happy
-?> おばあさん | ごはん です よ 。 いくつ ？ | Dinner's ready. {いくつ How many}? | ミケ
-- right | に ！ | {に Two}!
+?> おばあさん | ごはん です よ 。 いくつ ？ | {ごはん Dinner's} ready. {いくつ How many} bowls? | ミケ
+- right | いち 、 に ！ | {いち One}, {に two}!
 - near | ご ！ | {ご Five}! | ご ！ ？ … いくつ ？ | {ご FIVE}?! ...{いくつ How many}?
 - wrong | いち 。 | {いち One}. | いち ？ … はい 。 | {いち One}? ...{はい All right}.
 &= before
@@ -93,19 +95,19 @@ gran happy
 + x0bush 170 192 105
 ニニ> … もう いい よ 。 | ...{もう+いい+よ Ready}. | off
 * wait .8
-&= good | に ！ | Two! | いくつ？ asks "how many?" Mike used to say いち, one. Today it's に, two.
-^ 「 いくつ ？ 」 「 に ！ 」 今日[きょう] から 、 ふたり です 。
+&= good | いち 、 に ！ | One, Two! | いくつ？ asks "how many?" Mike used to say いち, one. Today it's に, two.
+^ 「 いくつ ？ 」 「 いち 、 に ！ 」
 [kitchen wide] Two bowls of rice stand side by side on the low table. The kitten sits behind one, and Mike behind the other.
 + x0kittenglad 84 160 92 back
 mike 170 love under=1 g=166
 + lowtable 126 194 130
 + x0twobowls 124 166 110
 gran 290 laugh feet=slippers
-おばあさん> に ！ はい 、 どうぞ ！ | {に Two}! {どうぞ Here you are}!
+おばあさん> いち 、 に ！ はい 、 どうぞ ！ | {いち One}, {に two}! {どうぞ Here you are}!
 * sound munch
 * wait .8
 &= oops | いち … ？ | One...? | いち is one. に is two. There was one bowl, and two hungry cats. They managed.
-^ 「 いち 」 と 言[い]いました 。 だから 、 ごはん は 一[ひと]つ です 。
+^ いち … ？ いいえ ！ いち 、 に ！
 [kitchen wide] There's only one bowl on the low table. Mike and the kitten both have their eyes on it.
 + x0kitten 84 160 92 back
 mike 170 sweat under=1 g=166
@@ -167,14 +169,14 @@ mike shock
 + x0crate 170 192 100
 + apple 170 130 70
 box> どうぞ 。 | {どうぞ Help yourself}.
-? 「 いち 、 に 、 さん … 」 つぎ は なに です か 。 | よん | いち | じゅう
+? 「 いち 、 に 、 さん … 」 つぎ は 何[なん] です か 。 | よん | いち | じゅう
 = | Keep going: いち, に, さん, よん, ご, ろく, なな, はち, きゅう, じゅう. You can count to ten! | "One, two, three..." What comes next? | Four | One | Ten
 ^ いち 、 に 、 さん 、 よん 、 ご 。
-? ねこ の なまえ は 、 なに です か 。 | ニニ | ミケ | サン
+? ねこ の なまえ は 、 何[なん] です か 。 | ニニ | ミケ | サン
 = first | The kitten's very first word was に, "two". So Grandma called them ニニ. | What's the kitten's name? | Nini | Mike | San
-^ はじめ の 言葉[ことば] が 「 に ！ 」 でした 。 だから 、 「 ニニ 」 です 。
-? 駅[えき] の ねこ は 、 いくつ に なりました=なる か 。 | に | いち | ろく
-= caps | Mike and Nini, in two caps. What about that third tail? We don't know a thing about it. | How many station cats are there now? | Two | One | Six
-^ ミケ と ニニ 、 ふたり です 。 でも … もう ひとり ？
+^ 「 なまえ 、 なに ？ 」 「 に ！ 」 … ニニ ！
+? 駅[えき] の ねこ は 、 何匹[なんびき] に なりました=なる か 。 | 二匹[にひき] | 一匹[いっぴき] | 六匹[ろっぴき]
+= caps | Mike and Nini, in two caps. What about that third tail? We don't know a thing about it. (Small animals get ひき: にひき.) | How many station cats are there now? | Two | One | Six
+^ いち 、 に … さん ！ ？
 ~ You can count from one to ten now, ask いくつ？, and say なまえ、なに？ That's "what's your name?" between friends.
-^ 一[いち] から 十[じゅう] まで 、 数[かぞ]えましょう=数える 。
+^ いち 、 に 、 さん 、 よん 、 ご 、 ろく 、 なな 、 はち 、 きゅう 、 じゅう ！
