@@ -83,7 +83,7 @@
         "ひとり"
       ],
       "answer": 3,
-      "explain": "One person is ひとり and two people is ふたり. Only from three does it turn regular: さんにん. いちにん isn't used for counting people."
+      "explain": "One person is ひとり and two people is ふたり. From three it's usually the number and にん: さんにん. Watch four: it's よにん, not よんにん. いちにん isn't used for counting people."
     },
     {
       "id": "n5e-l-07",
@@ -218,12 +218,12 @@
       "stem": "てがみに（　）を はって、ポストに 入れました。",
       "options": [
         "きって",
-        "おかし",
         "きっぷ",
-        "さいふ"
+        "はがき",
+        "ざっし"
       ],
       "answer": 0,
-      "explain": "You stick a stamp, きって, on a letter. きっぷ is a ticket for a train or a bus. They sound very close."
+      "explain": "You stick a stamp, きって, on a letter. きっぷ is a ticket for a train or a bus, and the two words sound very close. はがき is a postcard."
     },
     {
       "id": "n5e-l-17",
@@ -246,12 +246,12 @@
       "stem": "エレベーターが ありませんから、（　）で 五かいに いきます。",
       "options": [
         "ろうか",
-        "にわ",
+        "げんかん",
         "かいだん",
-        "まど"
+        "いりぐち"
       ],
       "answer": 2,
-      "explain": "With no lift, you take the stairs: かいだん. A ろうか is a corridor. It won't take you up to another floor."
+      "explain": "With no elevator, you take the stairs: かいだん. ろうか is a hallway, and げんかん and いりぐち are where you come in. None of them will take you up to another floor."
     },
     {
       "id": "n5e-l-19",
@@ -341,29 +341,29 @@
       "id": "n5e-l-25",
       "section": "language",
       "type": "grammar",
-      "stem": "来年、日本の 大学に 入る（　）です。",
+      "stem": "来年、日本の 大学に（　）です。",
       "options": [
-        "まえ",
-        "とき",
-        "つもり",
-        "あと"
+        "入る",
+        "入って",
+        "入りたい",
+        "入ります"
       ],
       "answer": 2,
-      "explain": "入る つもりです means you plan to go. つもり follows the plain form of the verb. とき only means \"when\", so the sentence would stop halfway."
+      "explain": "入りたいです means you want to get in. たい joins to the ます-form and です can follow it. You can't put です after 入る or 入ります."
     },
     {
       "id": "n5e-l-26",
       "section": "language",
       "type": "grammar",
-      "stem": "たんじょうびに、あねが わたしに とけいを（　）。",
+      "stem": "たんじょうびに、わたしは あねから とけいを（　）。",
       "options": [
-        "くれました",
         "もらいました",
-        "かりました",
-        "あげました"
+        "あげました",
+        "かしました",
+        "うりました"
       ],
       "answer": 0,
-      "explain": "Your sister gave it to you, so it's あねが くれました. もらいました would need わたしは あねに. あげます is for giving to other people, not to yourself."
+      "explain": "あねから is \"from my big sister\", so you received the watch: もらいました. The other three are all for things that go from you to someone else, and they'd need あねに."
     },
     {
       "id": "n5e-l-27",
@@ -482,22 +482,22 @@
       "section": "language",
       "type": "text-grammar",
       "stem": "（１）に なにを いれますか。いちばん いい ものを えらんで ください。",
-      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。ときどき、わたしに おいしい りょうりを つくって（１）。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくを 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
+      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。わたしは ときどき、ダンさんの うちで ばんごはんを たべます。ダンさんの りょうり（１）とても おいしいです。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくの 音を 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
       "options": [
-        "もらいます",
-        "ほしいです",
-        "くれます",
-        "あげます"
+        "を",
+        "に",
+        "は",
+        "へ"
       ],
       "answer": 2,
-      "explain": "ダンさん cooks for the writer, and the writer is the one who gets the food. When someone does something for you, it's 〜て くれます."
+      "explain": "The sentence says what the food is like, so ダンさんの りょうり is the topic and takes は. を needs a verb that does something to the food, like たべます."
     },
     {
       "id": "n5e-l-36",
       "section": "language",
       "type": "text-grammar",
       "stem": "（２）に なにを いれますか。いちばん いい ものを えらんで ください。",
-      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。ときどき、わたしに おいしい りょうりを つくって（１）。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくを 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
+      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。わたしは ときどき、ダンさんの うちで ばんごはんを たべます。ダンさんの りょうり（１）とても おいしいです。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくの 音を 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
       "options": [
         "あらいます",
         "あらって ください",
@@ -512,7 +512,7 @@
       "section": "language",
       "type": "text-grammar",
       "stem": "（３）に なにを いれますか。いちばん いい ものを えらんで ください。",
-      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。ときどき、わたしに おいしい りょうりを つくって（１）。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくを 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
+      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。わたしは ときどき、ダンさんの うちで ばんごはんを たべます。ダンさんの りょうり（１）とても おいしいです。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくの 音を 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
       "options": [
         "じゃあ",
         "では",
@@ -527,7 +527,7 @@
       "section": "language",
       "type": "text-grammar",
       "stem": "（４）に なにを いれますか。いちばん いい ものを えらんで ください。",
-      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。ときどき、わたしに おいしい りょうりを つくって（１）。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくを 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
+      "passage": "ハンさんと ユリさんは 「わたしの ともだち」の さくぶんを かきました。\n\n〈ハンさんの さくぶん〉\nわたしの いちばん いい ともだちは ダンさんです。ダンさんは りょうりの 学校で べんきょうして います。わたしは ときどき、ダンさんの うちで ばんごはんを たべます。ダンさんの りょうり（１）とても おいしいです。わたしは りょうりが できませんから、いつも おさらを（２）。\n\n〈ユリさんの さくぶん〉\nわたしの ともだちの マイさんは、となりの へやに すんで います。マイさんは よる はたらいて いますから、ひるは ねて います。（３）、わたしは ひるは おんがくの 音を 小さく して います。先月、マイさんと はじめて うみへ いきました。とても たのしかったですから、（４）ふたりで いきたいです。",
       "options": [
         "あまり",
         "もう",
@@ -542,7 +542,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "アンさんは あさっての 三時に 時間が あります。アンさんは どう しますか。",
-      "passage": "アンさんへ\n\nきょう、アンさんに 電話が ありました。はいしゃさんからです。「あしたの 三時は いしゃが いませんから、あさっての 三時に 来て ください」と いって いました。\nもし あさっての 三時が だめでしたら、きょうの 六時までに 電話を して ください。\n\nやまだ",
+      "passage": "アンさんへ\n\nきょう、アンさんに 電話が ありました。はいしゃさんからです。「あしたの 三時は いしゃが いませんから、あさっての 三時に 来て ください」と いって いました。\nあさっての 三時が だめな ときは、きょうの 六時までに 電話を して ください。\n\nやまだ",
       "options": [
         "きょうの 六時に はいしゃへ いきます。",
         "きょう、はいしゃに 電話を します。",
@@ -550,7 +550,7 @@
         "あさっての 三時に はいしゃへ いきます。"
       ],
       "answer": 3,
-      "explain": "The appointment has moved from tomorrow to the day after. アンさん only has to ring if that time's no good, and it's fine."
+      "explain": "The appointment has moved from tomorrow to the day after. アンさん only has to call if that time's no good, and it's fine."
     },
     {
       "id": "n5e-r-02",
@@ -586,46 +586,46 @@
       "id": "n5e-r-04",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「わたし」は どうして やさいを もって おじいさんの うちへ いきましたか。",
-      "passage": "わたしは 日本の 小さい まちに すんで います。この まちには 外国人が すくないです。はじめは ともだちが いませんでした。\n\nある 日、となりの おじいさんが やさいを くれました。にわで つくった やさいです。「ありがとう ございます」と いいましたが、わたしは その やさいの なまえも、りょうりの しかたも わかりませんでした。ですから、やさいを もって、おじいさんの うちへ いきました。「これは どう やって たべますか」と ききました。おじいさんと おばあさんは、わたしに りょうりを おしえて くれました。三人で いっしょに つくって、いっしょに たべました。\n\nそれから、わたしは まいしゅう 土よう日に おじいさんの うちへ いきます。わたしの 国の りょうりを つくる 日も あります。おじいさんは からい りょうりが すきに なりました。二人は わたしの たいせつな ともだちです。",
+      "stem": "「わたし」は きょねんの なつ、うみで どうして およぎませんでしたか。",
+      "passage": "わたしは きょねんまで、およぐ ことが できませんでした。子どもの とき、うみで こわい ことが ありましたから、水が きらいでした。\n\nきょねんの なつ、ともだちと うみへ いきました。ともだちは みんな およぎましたが、わたしは ずっと すわって いました。ともだちは 「いっしょに およぎませんか」と いいましたが、わたしは 「できません」と いいました。とても つまらなかったです。\n\nですから、わたしは 九月に プールの クラスに 入りました。はじめの 日は、かおを 水に 入れる ことも できませんでした。でも、まいしゅう 木よう日に れんしゅうして、ことしの 三月に、はじめて 二十五メートル およぎました。とても つかれましたが、うれしかったです。つぎの なつは、ともだちと いっしょに うみで およぎたいです。",
       "options": [
-        "たべかたを ききたかったですから",
-        "やさいが すきじゃ ありませんでしたから",
-        "やさいを うりたかったですから",
-        "やさいを かえしたかったですから"
+        "およぐ ことが できませんでしたから",
+        "水が つめたかったですから",
+        "ひとりで うみへ いきましたから",
+        "とても つかれて いましたから"
       ],
       "answer": 0,
-      "explain": "They didn't know how to cook it, so they went to ask: どう やって たべますか. They said thank you for the vegetables, so they weren't giving them back."
+      "explain": "The writer couldn't swim until last year, and they told their friends できません. They were tired later on, after swimming 25 meters in the pool."
     },
     {
       "id": "n5e-r-05",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「わたし」は いま、土よう日に なにを しますか。",
-      "passage": "わたしは 日本の 小さい まちに すんで います。この まちには 外国人が すくないです。はじめは ともだちが いませんでした。\n\nある 日、となりの おじいさんが やさいを くれました。にわで つくった やさいです。「ありがとう ございます」と いいましたが、わたしは その やさいの なまえも、りょうりの しかたも わかりませんでした。ですから、やさいを もって、おじいさんの うちへ いきました。「これは どう やって たべますか」と ききました。おじいさんと おばあさんは、わたしに りょうりを おしえて くれました。三人で いっしょに つくって、いっしょに たべました。\n\nそれから、わたしは まいしゅう 土よう日に おじいさんの うちへ いきます。わたしの 国の りょうりを つくる 日も あります。おじいさんは からい りょうりが すきに なりました。二人は わたしの たいせつな ともだちです。",
+      "stem": "「わたし」は つぎの なつ、なにを したいと いって いますか。",
+      "passage": "わたしは きょねんまで、およぐ ことが できませんでした。子どもの とき、うみで こわい ことが ありましたから、水が きらいでした。\n\nきょねんの なつ、ともだちと うみへ いきました。ともだちは みんな およぎましたが、わたしは ずっと すわって いました。ともだちは 「いっしょに およぎませんか」と いいましたが、わたしは 「できません」と いいました。とても つまらなかったです。\n\nですから、わたしは 九月に プールの クラスに 入りました。はじめの 日は、かおを 水に 入れる ことも できませんでした。でも、まいしゅう 木よう日に れんしゅうして、ことしの 三月に、はじめて 二十五メートル およぎました。とても つかれましたが、うれしかったです。つぎの なつは、ともだちと いっしょに うみで およぎたいです。",
       "options": [
-        "ひとりで からい ものを たべます。",
-        "おじいさんと やさいを うります。",
-        "国の かぞくに てがみを かきます。",
-        "おじいさんの うちで りょうりを つくります。"
+        "ひとりで うみを 見たいです。",
+        "プールで しごとを したいです。",
+        "ともだちに およぎかたを おしえたいです。",
+        "ともだちと うみで およぎたいです。"
       ],
       "answer": 3,
-      "explain": "Every Saturday they go next door and cook, sometimes food from their own country. They aren't alone any more."
+      "explain": "The last sentence says it: next summer, they want to swim in the ocean with their friends. They went to the pool to learn, and nobody talks about working there."
     },
     {
       "id": "n5e-r-06",
       "section": "reading",
       "type": "info-search",
-      "stem": "もりやまさんは えいごを べんきょうしたいです。月よう日から 金よう日までは、まいばん 八時まで しごとです。どの クラスに いきますか。",
-      "passage": "みどりまち　ことばの クラス\n\nAクラス　えいご　　　　火よう日　　ごご 六時 ～ 七時　　一かいの へや\nBクラス　ちゅうごくご　水よう日　　ごご 七時 ～ 八時　　二かいの へや\nCクラス　えいご　　　　土よう日　　ごぜん 十時 ～ 十一時　二かいの へや\nDクラス　かんこくご　　土よう日　　ごご 一時 ～ 二時　　一かいの へや\n\n・はじめての 人も、どうぞ 来て ください。\n・おかねは 一かい 五百円です。",
+      "stem": "カイさんは お母さんに プレゼントを かいます。おかねは 二千円までです。お母さんは あかい いろが すきです。どれを かいますか。",
+      "passage": "デパート あおば　　「母の日」の プレゼント\n\nA　かさ　　　　あかい いろ　　　　三千円\nB　ぼうし　　　しろい いろ　　　　千八百円\nC　さいふ　　　あかい いろ　　　　千九百円\nD　かばん　　　くろい いろ　　　　二千五百円\n\n・プレゼントは 二かいに あります。\n・デパートは ごご 八時までです。",
       "options": [
-        "Aクラス",
-        "Bクラス",
-        "Cクラス",
-        "Dクラス"
+        "Aの かさ",
+        "Bの ぼうし",
+        "Cの さいふ",
+        "Dの かばん"
       ],
       "answer": 2,
-      "explain": "There are two English classes, A and C. A is on a Tuesday evening, when they're at work, so they go to C on Saturday morning."
+      "explain": "The red things are A and C, and only C is under 2,000 yen. B is cheap enough too, but it's white."
     },
     {
       "id": "n5e-h-01",
@@ -691,7 +691,7 @@
         },
         {
           "voice": "B",
-          "text": "頭が痛いです。きのうの夜から、体も熱いです。"
+          "text": "頭が痛いです。きのうの夜から、熱もあります。"
         },
         {
           "voice": "A",
@@ -727,53 +727,45 @@
       "id": "n5e-h-03",
       "section": "listening",
       "type": "task",
-      "stem": "この 人は なにを かって かえりますか。",
+      "stem": "ふたりは これから どこを そうじしますか。",
       "script": [
         {
           "voice": "N",
-          "text": "二人が電話で話しています。この人は、何を買って帰りますか。"
+          "text": "うちで、二人が話しています。二人は、これからどこを掃除しますか。"
         },
         {
           "voice": "A",
-          "text": "もしもし。今、スーパーにいます。何かいりますか。"
+          "text": "部屋がきれいになりましたね。次は台所ですか。"
         },
         {
           "voice": "B",
-          "text": "ええと、牛乳はまだありますか。"
+          "text": "台所は、きのうの夜、私が掃除しましたよ。"
         },
         {
           "voice": "A",
-          "text": "牛乳は、朝、全部飲みましたよ。"
+          "text": "じゃあ、お風呂は？"
         },
         {
           "voice": "B",
-          "text": "じゃあ、牛乳をお願いします。それから、パンも。"
+          "text": "お風呂は、使ったあとで掃除しましょう。玄関はどうですか。靴がたくさんありますよ。"
         },
         {
           "voice": "A",
-          "text": "パンは、きのう私が買いました。たくさんありますよ。"
-        },
-        {
-          "voice": "B",
-          "text": "あ、そうですか。じゃあ、パンはいいです。"
-        },
-        {
-          "voice": "A",
-          "text": "はい。じゃあ、すぐに帰ります。"
+          "text": "そうですね。じゃあ、玄関をしましょう。"
         },
         {
           "voice": "N",
-          "text": "この人は、何を買って帰りますか。"
+          "text": "二人は、これからどこを掃除しますか。"
         }
       ],
       "options": [
-        "パンだけ",
-        "ぎゅうにゅうだけ",
-        "なにも かいません。",
-        "ぎゅうにゅうと パン"
+        "だいどころ",
+        "げんかん",
+        "おふろ",
+        "へや"
       ],
       "answer": 1,
-      "explain": "They drank the last of the milk this morning. There's already plenty of bread, and パンは いいです here means \"no need for bread\"."
+      "explain": "They're doing the entrance next, where all the shoes are. The room is finished, the kitchen was cleaned last night, and the bath can wait until they've used it."
     },
     {
       "id": "n5e-h-04",
@@ -801,7 +793,7 @@
         "セーターと ズボン"
       ],
       "answer": 3,
-      "explain": "The teacher says a jumper, not a coat, and trousers, not a skirt. Listen for じゃなくて: what comes before it is the thing you don't want."
+      "explain": "The teacher says a sweater, not a coat, and pants, not a skirt. Listen for じゃなくて: what comes before it is the thing you don't want."
     },
     {
       "id": "n5e-h-05",
@@ -907,7 +899,7 @@
         },
         {
           "voice": "A",
-          "text": "日曜日の料理のパーティー、いっしょに作りましょう。"
+          "text": "日曜日のパーティーの料理、いっしょに作りましょう。"
         },
         {
           "voice": "B",
@@ -981,7 +973,7 @@
         "へやが ふるいですから"
       ],
       "answer": 0,
-      "explain": "There's nowhere near the flat to walk the dog. It's big, new and cheap, so the flat itself isn't the problem."
+      "explain": "There's nowhere near the apartment to walk the dog. It's big, new and cheap, so the apartment itself isn't the problem."
     },
     {
       "id": "n5e-h-09",
@@ -999,7 +991,7 @@
         },
         {
           "voice": "B",
-          "text": "いいえ。母は料理が好きじゃありません。うちでは、いつも父が作りました。"
+          "text": "いいえ。母は料理が好きじゃありません。うちでは、いつも父が作っていました。"
         },
         {
           "voice": "A",
@@ -1007,7 +999,7 @@
         },
         {
           "voice": "B",
-          "text": "いえ、父が作るのは見ませんでした。大学生のとき、隣の部屋の友だちが教えてくれました。"
+          "text": "いえ、父には習いませんでした。大学生のとき、隣の部屋の友だちに習いました。"
         },
         {
           "voice": "A",
@@ -1025,7 +1017,7 @@
         "りょうりの 学校の 先生"
       ],
       "answer": 0,
-      "explain": "A friend from the next room taught them at university. Their father did the cooking at home, but they never watched him."
+      "explain": "A friend from the next room taught them in college. Their father did the cooking at home, but he didn't teach them."
     },
     {
       "id": "n5e-h-10",
@@ -1069,7 +1061,7 @@
         "六時"
       ],
       "answer": 2,
-      "explain": "They played games until twelve, then had a bath, and got to sleep at one. Six is when they got up."
+      "explain": "They played games until twelve, then took a bath, and got to sleep at one. Six is when they got up."
     },
     {
       "id": "n5e-h-11",
@@ -1113,7 +1105,7 @@
         "デパートの 中の 店"
       ],
       "answer": 2,
-      "explain": "They like the little old place behind the university because it's quiet. The one by the station is too crowded and the one by the park is dear."
+      "explain": "They like the little old place behind the university because it's quiet. The one by the station is too crowded and the one by the park is expensive."
     },
     {
       "id": "n5e-h-12",
@@ -1157,7 +1149,7 @@
         "花や"
       ],
       "answer": 3,
-      "explain": "田中さん used to work at a bank, but now it's a flower shop. The hospital and the bookshop are about the other person's sister."
+      "explain": "田中さん used to work at a bank, but now it's a flower shop. The hospital and the bookstore are about the other person's sister."
     },
     {
       "id": "n5e-h-13",
@@ -1231,11 +1223,11 @@
       "id": "n5e-h-16",
       "section": "listening",
       "type": "utterance",
-      "stem": "ともだちが のみものを くれました。なんと いいますか。",
+      "stem": "ともだちに のみものを もらいました。なんと いいますか。",
       "script": [
         {
           "voice": "N",
-          "text": "友だちが、飲み物をくれました。なんと言いますか。"
+          "text": "友だちに、飲み物をもらいました。なんと言いますか。"
         }
       ],
       "spokenOptions": true,
@@ -1375,7 +1367,7 @@
       "script": [
         {
           "voice": "A",
-          "text": "この漢字、読めますか。"
+          "text": "この漢字、わかりますか。"
         }
       ],
       "spokenOptions": true,
@@ -1385,7 +1377,7 @@
         "いいえ、かきませんでした。"
       ],
       "answer": 1,
-      "explain": "They ask if you can read it, and it's too hard. よみましょう suggests reading it together, so it doesn't answer \"can you?\"."
+      "explain": "They ask if you know this kanji, and it's too hard for you. よみましょう suggests reading it together, so it doesn't answer the question."
     },
     {
       "id": "n5e-h-24",
@@ -1405,7 +1397,7 @@
         "おかえりなさい。"
       ],
       "answer": 2,
-      "explain": "ただいま is \"I'm home\", and the answer's always おかえりなさい. いってきます is what you say when you go out."
+      "explain": "ただいま is \"I'm home\", and the answer is おかえりなさい, or just おかえり to family. いってきます is what you say when you go out."
     }
   ]
 }

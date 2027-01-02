@@ -1,4 +1,7 @@
 // Flat drawings for the animated side quests. All original.
+import { lifeFrames } from './life-art.js';
+import { PINS2 } from './life-art2.js';
+import { abroadRooms } from './abroad-art.js';
 import { bothArms } from './arms.js';
 const r = (x, y, w, h, f, rx = 0, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" rx="${rx}" ${more}/>`;
 const c = (x, y, q, f, more = '') => `<circle cx="${x}" cy="${y}" r="${q}" fill="${f}" ${more}/>`;
@@ -6,6 +9,13 @@ const e = (x, y, a, b, f, more = '') => `<ellipse cx="${x}" cy="${y}" rx="${a}" 
 const p = (d, f = 'none', more = '') => `<path d="${d}" fill="${f}" ${more}/>`;
 const ln = (d, s, w = 2) => p(d, 'none', `stroke="${s}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round"`);
 const t = (x, y, s, f, size = 14, more = '') => `<text x="${x}" y="${y}" fill="${f}" font-size="${size}" font-weight="600" text-anchor="middle" font-family="Hiragino Sans,Noto Sans JP,Yu Gothic UI,sans-serif" ${more}>${s}</text>`;
+// Words painted on something curved, such as the arch over a gate. Each letter sits on the curve and tilts with it.
+// x, y: where the baseline is in the middle. drop: how much lower the sign is at its ends than in the middle (negative for one that sags). half: from the middle to an end. gap: room between letters, in letters.
+// For a straight sign that hangs at an angle, turn the sign and its words together in one <g> instead.
+export const bent = (x, y, size, words, { drop, half, gap = 1.06, fill = '#2A2433', more = '', font = 'Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif' }) => {
+  const all = [...words], wide = c => /[ -~｡-ﾟ]/.test(c) ? .58 : 1, total = all.reduce((n, c) => n + wide(c), 0) * size * gap; let at = -total / 2; const n2 = v => +v.toFixed(2);
+  return `<g fill="${fill}" font-size="${size}" font-weight="700" text-anchor="middle" font-family="${font}" ${more}>${all.map(c => { const w = wide(c) * size * gap, d = at + w / 2; at += w; return `<text transform="translate(${n2(x + d)} ${n2(y + drop * (d / half) ** 2)}) rotate(${n2(Math.atan(2 * drop * d / half ** 2) * 180 / Math.PI)})">${c}</text>`; }).join('')}</g>`;
+};
 const bottle = (body, cap, label) => r(19, 5, 10, 6, cap, 2) + p('M18 11h12l3 8v20a4 4 0 0 1-4 4H19a4 4 0 0 1-4-4V19z', body) + r(15, 23, 18, 11, label);
 const veg = (x, col, rot) => `<g transform="rotate(${rot} ${x} 26)">${p(`M${x - 5} 16h10l-4 27q-1 2-2 0z`, col)}${p(`M${x} 16q-7-9-4-11q3 1 4 6q1-6 4-6q3 3-4 11z`, '#4FA05A')}</g>`;
 const ICON = {
@@ -73,8 +83,8 @@ export const crew = (kind, feet = true) => alive(STAFF[kind](feet), kind, FACES[
 const staff = (o, x, y, k, feet) => (STAFF[o.staff] ? `<g transform="translate(${x} ${y}) scale(${k})"><g class="npc" id="npc">${alive(STAFF[o.staff](feet), o.staff, FACES[o.staff])}</g></g>` : animal('tanuki', x, y, k, 'npc', feet && '#8A6A4C', `<g transform="translate(13 -27) rotate(28)">${p('M0 0q-10-10 0-22q10 12 0 22z', '#6FAF5A') + ln('M0 2v-18', '#4B8A3C', 1.500)}</g>`, feet && 'down'));
 const thrice = code => [-400, 0, 400].map(x => `<g transform="translate(${x} 0)">${code}</g>`).join('');
 const cloud = (x, y, k = 1, colour = '#fff') => `<g transform="translate(${x} ${y}) scale(${k})">${e(0, 0, 24, 10, colour) + e(-10, -6, 12, 9, colour) + e(9, -8, 14, 11, colour)}</g>`;
-const SKY = { sun: ['#BDE4F4', '#EAF7FB'], rain: ['#8FA3B1', '#C2CDD4'], evening: ['#F5B183', '#FCE3C0'] };
-const sky = (w, h = 150) => `<defs><linearGradient id="sk-${w}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${SKY[w][0]}"/><stop offset="1" stop-color="${SKY[w][1]}"/></linearGradient></defs>${r(0, 0, 400, h, `url(#sk-${w})`)}<g class="drift">${w === 'rain' ? cloud(70, 34, 1, '#7F929F') + cloud(330, 26, .8, '#7F929F') : cloud(70, 34) + cloud(330, 26, .8)}</g>` + (w === 'evening' ? c(26, 78, 20, '#F7824A') : '');
+const SKY = { sun: ['#BDE4F4', '#EAF7FB'], rain: ['#8FA3B1', '#C2CDD4'], evening: ['#F5B183', '#FCE3C0'], night: ['#1B2748', '#3A4870'] };
+const sky = (w, h = 150) => `<defs><linearGradient id="sk-${w}" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="${SKY[w][0]}"/><stop offset="1" stop-color="${SKY[w][1]}"/></linearGradient></defs>${r(0, 0, 400, h, `url(#sk-${w})`)}${w === 'night' ? c(52, 50, 13, '#FFF3C4') + [20, 96, 150, 214, 262, 318, 372].map((x, i) => c(x, 24 + i * 23 % 50, 1.3, '#FFF3C4')).join('') : `<g class="drift">${w === 'rain' ? cloud(70, 34, 1, '#7F929F') + cloud(330, 26, .8, '#7F929F') : cloud(70, 34) + cloud(330, 26, .8)}</g>`}` + (w === 'evening' ? c(26, 78, 20, '#F7824A') : '');
 const town = (y, a = '#A9C1CE', b = '#93AFBF') => thrice([[0, 40], [46, 62], [92, 34], [140, 52], [196, 70], [244, 38], [292, 58], [344, 44]].map(([x, h], i) => r(x, y - h, 44, h, i % 2 ? a : b, 2) + [0, 1, 2].map(k => r(x + 7 + k * 12, y - h + 9, 6, 8, '#FFF3C4', 1, 'opacity=".75"')).join('')).join(''));
 // What's behind a shop or a platform: the city, the sea, the hills or an airport.
 const BACK = {
@@ -150,10 +160,17 @@ export const FRAMES = {
   'train-in': o => r(0, 0, 400, 240, '#EFEBE1') + `<svg x="24" y="34" width="352" height="98" viewBox="24 34 352 98">${sky(o.weather, 140)}<g class="scroll">${strip(0) + strip(1)}</g></svg>` + r(196, 34, 8, 98, '#B9C0C2') + r(24, 34, 352, 98, 'none', 8, 'stroke="#B9C0C2" stroke-width="7"') + ln('M0 20h400', '#B9C0C2', 5) + [50, 110, 170, 230, 290, 350].map(x => `<g class="strap" style="transform-origin:${x}px 20px">${ln(`M${x} 20v14`, '#8F9AA0', 2) + c(x, 41, 7, 'none', 'stroke="#8F9AA0" stroke-width="5"') + c(x, 41, 7, 'none', 'stroke="#fff" stroke-width="3"')}</g>`).join('') + (o.rack ? ln('M236 30h62M240 30v-8M294 30v-8', '#8F9AA0', 3) + r(250, 8, 34, 20, '#C4402F', 4) + ln('M260 8q7-8 14 0', '#8A2A1F', 3) : '') + r(0, 140, 400, 44, '#4E8A72', 6) + r(0, 180, 400, 22, '#3D6F5B') + r(0, 202, 400, 38, '#B9B3A6') + (o.who ? animal(o.who, 268, 134, .95, 'npc') : ''),
   'station-arrive': o => platformBase(o) + r(0, 158, 400, 14, '#6E6A66') + `<g class="leaving">${train(o.dest, o.kind)}</g>` + edge + r(118, 84, 164, 48, '#FFFFFF', 4, 'stroke="#28405E" stroke-width="2"') + r(118, 116, 164, 8, '#3E8E5A') + t(200, 108, o.stop || o.dest || '', '#1D2B33', 20) + r(196, 132, 8, 46, '#6B7C88'),
 };
+Object.assign(FRAMES, abroadRooms({ room, r, c, t, p, ln, windowAt, plant, shelf3, who: (x, y, k, npc) => animal(npc, x, y, k, 'npc', kinds[npc]) }));
+Object.assign(FRAMES, lifeFrames({ r, c, e, p, ln, t, room, sky, town, BACK, cap, plant, animal, windowAt, kinds }));
 // The part of each picture that has to stay in view, as [top, height]. It always fits, whatever the shape of the screen, and the scenery runs on past the edges to fill the rest.
-export const SAFE = { till: [22, 146], 'station-gate': [40, 152], 'station-exit': [40, 152], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+export const SAFE = { till: [22, 146], 'station-gate': [40, 152], 'station-exit': [40, 152], 'gate-in': [34, 212], 'gate-out': [34, 212], 'vending-room': [32, 184], 'topup-room': [30, 184], 'train-in': [14, 200], out: [56, 146], in: [0, 190], lost: [34, 196], help: [20, 206], found: [34, 196], other: [30, 172] };
+for (const k of Object.keys(PINS2)) SAFE[k] = [28, 206];
 const wider = svg => svg.replace(/<rect x="0" y="(-?[\d.]+)" width="400" height="([\d.]+)"/g, (_, y, h) => { const top = +y <= 0 ? -300 : +y, end = +y + +h >= 240 ? 540 : +y + +h; return `<rect x="-1500" y="${top}" width="3400" height="${end - top}"`; }).replace(/d="M0 ([\d.]+)h400/g, 'd="M-1500 $1h3400');
-export const frame = (name, o) => { const [y, h] = SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other; return `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(FRAMES[name](o))}</svg>`; };
+export const crop = name => SAFE[name] || SAFE[name.split('-')[1]] || SAFE.other;
+const boxed = (name, code) => { const [y, h] = crop(name); return code && `<svg viewBox="0 ${y} 400 ${h}" preserveAspectRatio="xMidYMid meet" overflow="visible" aria-hidden="true">${wider(code)}</svg>`; };
+export const frame = (name, o) => boxed(name, FRAMES[name](o));
+// The same drawing in two parts: what's behind Mike, and what's in front. A drawing marks the place with <!--front-->.
+export const layers = (name, o) => { const [back, front = ''] = FRAMES[name](o).split('<!--front-->'); return [boxed(name, back), boxed(name, front)]; };
 // For the drawings in other files, such as daily-art.js.
 export const brush = { r, c, e, p, ln, t, room, sky, town, BACK, plant, windowAt, animal, counter, goods, shelves, cap, shelf3 };
 // For the drawings in other files, such as ride-art.js.

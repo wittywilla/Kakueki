@@ -126,6 +126,7 @@ Open **Read** for:
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
+- **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practise with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
 - **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.

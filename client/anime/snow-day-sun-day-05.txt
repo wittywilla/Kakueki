@@ -240,8 +240,8 @@ jii cry
 * noise crickets
 + xn5clowtable 200 192 100
 + xn5cphotohana 204 130 60
-kid 96 plain pose=seiza
-jii 288 plain
+kid 96 plain pose=seiza feet=socks
+jii 288 plain feet=socks
 * wait .8
 ソラ> … ハナ さん です か 。 | ...Is {ハナ Hana} her?
 北さん> はい 。 妻[つま] です 。 … 三年前[さんねんまえ] に 、 死[し]にました=死ぬ 。 | {はい Yes}. My {妻 wife}. ...She {死にました died} {三年前 three years ago}.

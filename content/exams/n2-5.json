@@ -75,15 +75,15 @@
       "id": "n2e-l-06",
       "section": "language",
       "type": "orthography",
-      "stem": "会議で、新しい企画を<u>ていあん</u>した。",
+      "stem": "新しい機械の<u>そうさ</u>を、先輩に教わった。",
       "options": [
-        "提安",
-        "提案",
-        "堤安",
-        "堤案"
+        "燥作",
+        "操作",
+        "操昨",
+        "捜査"
       ],
       "answer": 1,
-      "explain": "ていあん, a proposal, is 提案. 提 has the hand radical, because you hold something out to people. 堤 has the earth radical and means a bank along a river."
+      "explain": "そうさ, running or operating something, is 操作, with the hand radical. 捜査 is read そうさ too, but it's a police investigation. 燥 has the fire radical and is the one in 乾燥, drying out."
     },
     {
       "id": "n2e-l-07",
@@ -209,7 +209,7 @@
         "納得"
       ],
       "answer": 2,
-      "explain": "説得する means to talk someone round. 納得する is what the other person does when they're happy with what you've said."
+      "explain": "説得する means to talk someone into something. 納得する is what the other person does when they're happy with what you've said."
     },
     {
       "id": "n2e-l-16",
@@ -349,7 +349,7 @@
         "気分が悪くなって、会議を途中で引退した。"
       ],
       "answer": 2,
-      "explain": "引退 is when someone gives up a career, like a sportsperson or a politician. You move out of a flat with 引っ越す, leave a meeting with 退席する, and drop out of university with 中退する."
+      "explain": "引退 is when someone gives up a career, like an athlete or a politician. You move out of an apartment with 引っ越す, leave a meeting with 退席する, and drop out of college with 中退する."
     },
     {
       "id": "n2e-l-26",
@@ -377,7 +377,7 @@
         "辞めた人の代わりに、新しい社員を二人補足した。"
       ],
       "answer": 0,
-      "explain": "補足 is adding a bit more explanation. You top up water with 補給, fill a gap in the staff with 補充, and mend a roof with 修理."
+      "explain": "補足 is adding a bit more explanation. You top up water with 補給, fill a gap in the staff with 補充, and fix a roof with 修理."
     },
     {
       "id": "n2e-l-28",
@@ -467,29 +467,29 @@
       "id": "n2e-l-34",
       "section": "language",
       "type": "grammar",
-      "stem": "弟は朝早く出かけた（　）、夜になってもまだ帰ってこない。",
+      "stem": "今さら後悔した（　）、終わったことは変えられない。",
       "options": [
-        "きり",
-        "ばかりか",
-        "わりに",
-        "とたん"
+        "ところで",
+        "とたん",
+        "うえで",
+        "ばかりに"
       ],
       "answer": 0,
-      "explain": "〜たきり means that was the last of it, and what you'd expect next hasn't happened. たとたん is for something that happens straight afterwards, not for something that doesn't."
+      "explain": "〜たところで means \"even if you do\", and it won't help: regretting it now changes nothing. たうえで means you do one thing first and then the next, so something you can do would follow."
     },
     {
       "id": "n2e-l-35",
       "section": "language",
       "type": "grammar",
-      "stem": "検査の結果が気になって（　）。",
+      "stem": "このごろ、国に残してきた家族のことが思い出されて（　）。",
       "options": [
         "みせる",
         "以来だ",
         "差し支えない",
-        "たまらない"
+        "ならない"
       ],
       "answer": 3,
-      "explain": "〜てたまらない means a feeling's so strong you can hardly bear it. 差し支えない means \"it's fine to\", and it usually comes after ても."
+      "explain": "〜てならない is for a feeling that comes over you and won't go away, and it often follows verbs like 思い出される and 気になる. 差し支えない means \"it's fine to\", and it usually comes after ても."
     },
     {
       "id": "n2e-l-36",
@@ -662,7 +662,7 @@
         "参加をやめても、払った参加費は返してもらえない。"
       ],
       "answer": 0,
-      "explain": "If you don't eat meat, you can ring by the 5th and make a bean dish instead. The day and the fee stay the same, and anyone who drops out gets all their money back."
+      "explain": "If you don't eat meat, you can call by the 5th and make a bean dish instead. The day and the fee stay the same, and anyone who drops out gets all their money back."
     },
     {
       "id": "n2e-r-02",
@@ -692,7 +692,7 @@
         "忘れ物を送るための費用を、払ってもらうように頼むこと"
       ],
       "answer": 2,
-      "explain": "The inn thinks the notebook is Yamamoto's and wants an address to send it to. It only goes to the police if nobody answers by the end of the month, and the inn pays for the post."
+      "explain": "The inn thinks the notebook is Yamamoto's and wants an address to send it to. It only goes to the police if nobody answers by the end of the month, and the inn pays the postage."
     },
     {
       "id": "n2e-r-04",
@@ -758,46 +758,46 @@
       "id": "n2e-r-08",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "左手で書いたメモの内容を、筆者がよく覚えていたのはなぜか。",
-      "passage": "階段で転んで右手の骨を折り、ひと月あまり、左手だけで暮らすことになった。はしは持てず、字は小さな子が書いたようになる。ボタンを一つ留めるのに、何分もかかった。最初の一週間は、いらいらしてばかりいた。\n\nところが二週目に入ったころ、妙なことに気づいた。左手で書いたメモは、後で見なくても、内容をよく覚えているのである。右手なら、考えなくても手が勝手に動く。会議のときも、聞こえた言葉をただ写していただけだった。左手では、一字書くにも時間がかかるので、全部は書けない。何が大切なのかを、書く前に選ばなければならない。その手間が、内容を頭に残してくれていたのだ。\n\n食事も同じだった。ゆっくりとしか食べられないので、みそ汁の香りや、ご飯の甘さに、久しぶりに気がついた。慣れるとは、考えずにできるようになることだ。それは便利なことに違いない。だが、考えずに済ませているうちに、私は多くのものを素通りしてきたのかもしれない。\n\n骨がつながり、右手はまた元のように動くようになった。それでも、大事な話を聞くときだけは、私は今も、わざと左手でペンを持つ。",
+      "stem": "三十年前の円盤の中を、多くの人が見ることができないのはなぜか。",
+      "passage": "文書や写真をデジタルの形で残すことが、当たり前になった。場所を取らず、色があせることもなく、いくらでも複製できる。紙に比べれば、はるかに長く残るように思える。\n\nしかし、話はそう簡単ではない。和紙に墨で書かれた文書の中には、千年以上たった今でも読めるものがある。一方、三十年前に使われていた記録用の円盤を渡されても、多くの人は、中を見ることさえできないだろう。たとえデータが無事でも、それを読み取る機械や、開くためのソフトが、もう手元にないからである。紙の記録は、目で見ればそのまま読める。だが、デジタルの記録は、間に立つ道具がなくなったとたん、ただの数字の列になってしまう。\n\nだからといって、紙に戻るべきだというのではない。探しやすさや、遠くの人とすぐに共有できる便利さは、紙には望めないものだ。必要なのは、デジタルの記録は放っておいても残るという思い込みを捨てることである。何年かごとに新しい形式に移し替え、開けるかどうかを確かめる。その手間をかけ続けて初めて、記録は生き続ける。\n\n残すとは、しまっておくことではない。次の時代の人が読める状態に、保ち続けることなのだ。",
       "options": [
-        "書く前に、大切なことを選んでいたから",
-        "後になってから、何度も読み返したから",
-        "右手で書くより、字が大きくなったから",
-        "時間をかけて、すべての言葉を写したから"
+        "読み取る機械や、開くソフトがないから",
+        "中のデータが、必ず傷んでしまうから",
+        "使い方を教える専門家が、いなくなったから",
+        "色があせて、字が読めなくなっているから"
       ],
       "answer": 0,
-      "explain": "Writing left-handed was so slow that the writer had to choose what mattered before writing it down. With the right hand, they used to copy every word without thinking."
+      "explain": "Even if the data is fine (たとえデータが無事でも), you no longer have the machine or the software to open it. Fading colors are a problem for paper and photos, and the text says digital records don't fade."
     },
     {
       "id": "n2e-r-09",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「素通りしてきた」とあるが、ここではどういう意味か。",
-      "passage": "階段で転んで右手の骨を折り、ひと月あまり、左手だけで暮らすことになった。はしは持てず、字は小さな子が書いたようになる。ボタンを一つ留めるのに、何分もかかった。最初の一週間は、いらいらしてばかりいた。\n\nところが二週目に入ったころ、妙なことに気づいた。左手で書いたメモは、後で見なくても、内容をよく覚えているのである。右手なら、考えなくても手が勝手に動く。会議のときも、聞こえた言葉をただ写していただけだった。左手では、一字書くにも時間がかかるので、全部は書けない。何が大切なのかを、書く前に選ばなければならない。その手間が、内容を頭に残してくれていたのだ。\n\n食事も同じだった。ゆっくりとしか食べられないので、みそ汁の香りや、ご飯の甘さに、久しぶりに気がついた。慣れるとは、考えずにできるようになることだ。それは便利なことに違いない。だが、考えずに済ませているうちに、私は多くのものを素通りしてきたのかもしれない。\n\n骨がつながり、右手はまた元のように動くようになった。それでも、大事な話を聞くときだけは、私は今も、わざと左手でペンを持つ。",
+      "stem": "「その手間」とあるが、何を指しているか。",
+      "passage": "文書や写真をデジタルの形で残すことが、当たり前になった。場所を取らず、色があせることもなく、いくらでも複製できる。紙に比べれば、はるかに長く残るように思える。\n\nしかし、話はそう簡単ではない。和紙に墨で書かれた文書の中には、千年以上たった今でも読めるものがある。一方、三十年前に使われていた記録用の円盤を渡されても、多くの人は、中を見ることさえできないだろう。たとえデータが無事でも、それを読み取る機械や、開くためのソフトが、もう手元にないからである。紙の記録は、目で見ればそのまま読める。だが、デジタルの記録は、間に立つ道具がなくなったとたん、ただの数字の列になってしまう。\n\nだからといって、紙に戻るべきだというのではない。探しやすさや、遠くの人とすぐに共有できる便利さは、紙には望めないものだ。必要なのは、デジタルの記録は放っておいても残るという思い込みを捨てることである。何年かごとに新しい形式に移し替え、開けるかどうかを確かめる。その手間をかけ続けて初めて、記録は生き続ける。\n\n残すとは、しまっておくことではない。次の時代の人が読める状態に、保ち続けることなのだ。",
       "options": [
-        "苦手なために、わざと避けてきた",
-        "忙しいために、後回しにしてきた",
-        "難しいために、人に頼んできた",
-        "慣れているために、気づかずにいた"
+        "大切な文書を、和紙に墨で書き写すこと",
+        "遠くにいる人と、記録をすぐに共有すること",
+        "古い機械を、壊れるたびに直して使うこと",
+        "新しい形式に移し、開けるかどうか確かめること"
       ],
       "answer": 3,
-      "explain": "素通りする is to go straight past without stopping. The writer could do things without thinking, so they never noticed the smell of the soup or how sweet the rice was."
+      "explain": "その points back to the sentence just before: every few years, move the files to a new format and check that they still open. Nobody suggests keeping the old machines going, and sharing is a convenience, not a chore."
     },
     {
       "id": "n2e-r-10",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "筆者が今もときどき左手でペンを持つのは、何のためか。",
-      "passage": "階段で転んで右手の骨を折り、ひと月あまり、左手だけで暮らすことになった。はしは持てず、字は小さな子が書いたようになる。ボタンを一つ留めるのに、何分もかかった。最初の一週間は、いらいらしてばかりいた。\n\nところが二週目に入ったころ、妙なことに気づいた。左手で書いたメモは、後で見なくても、内容をよく覚えているのである。右手なら、考えなくても手が勝手に動く。会議のときも、聞こえた言葉をただ写していただけだった。左手では、一字書くにも時間がかかるので、全部は書けない。何が大切なのかを、書く前に選ばなければならない。その手間が、内容を頭に残してくれていたのだ。\n\n食事も同じだった。ゆっくりとしか食べられないので、みそ汁の香りや、ご飯の甘さに、久しぶりに気がついた。慣れるとは、考えずにできるようになることだ。それは便利なことに違いない。だが、考えずに済ませているうちに、私は多くのものを素通りしてきたのかもしれない。\n\n骨がつながり、右手はまた元のように動くようになった。それでも、大事な話を聞くときだけは、私は今も、わざと左手でペンを持つ。",
+      "stem": "記録を残すことについて、筆者の考えに最も近いものはどれか。",
+      "passage": "文書や写真をデジタルの形で残すことが、当たり前になった。場所を取らず、色があせることもなく、いくらでも複製できる。紙に比べれば、はるかに長く残るように思える。\n\nしかし、話はそう簡単ではない。和紙に墨で書かれた文書の中には、千年以上たった今でも読めるものがある。一方、三十年前に使われていた記録用の円盤を渡されても、多くの人は、中を見ることさえできないだろう。たとえデータが無事でも、それを読み取る機械や、開くためのソフトが、もう手元にないからである。紙の記録は、目で見ればそのまま読める。だが、デジタルの記録は、間に立つ道具がなくなったとたん、ただの数字の列になってしまう。\n\nだからといって、紙に戻るべきだというのではない。探しやすさや、遠くの人とすぐに共有できる便利さは、紙には望めないものだ。必要なのは、デジタルの記録は放っておいても残るという思い込みを捨てることである。何年かごとに新しい形式に移し替え、開けるかどうかを確かめる。その手間をかけ続けて初めて、記録は生き続ける。\n\n残すとは、しまっておくことではない。次の時代の人が読める状態に、保ち続けることなのだ。",
       "options": [
-        "けがをしたときのつらさを、忘れないため",
-        "大事な話を、よく考えながら聞くため",
-        "右手の骨が、また折れないようにするため",
-        "左手でも、上手な字が書けるようになるため"
+        "大切な記録は、デジタルではなく紙で残すほうがよい。",
+        "デジタルの記録は、手をかけ続けなければ残らない。",
+        "できるだけ多く複製しておけば、記録は安全に残る。",
+        "古い記録の中から、必要なものだけを選んで残すべきだ。"
       ],
       "answer": 1,
-      "explain": "It only happens when the writer's listening to something important, because writing slowly makes them think about it. The right hand's completely better."
+      "explain": "The writer wants us to stop believing that digital records last by themselves. They say outright that going back to paper isn't the point (紙に戻るべきだというのではない), and a copy is no use if nothing can open it."
     },
     {
       "id": "n2e-r-11",
@@ -833,46 +833,46 @@
       "id": "n2e-r-13",
       "section": "reading",
       "type": "long-passage",
-      "stem": "「寂しい感じが残った」とあるが、それはなぜだと考えられるか。",
-      "passage": "科学館で働いていたころ、週に一度、子どもの質問に答える係をしていた。「どうして空は青いの」「魚も眠るの」。答えは、たいてい本に書いてある。私は前の日に下調べをし、わかりやすく、間違いなく答えることに誇りを持っていた。\n\nある日、小学一年生くらいの子が来て、「影には、どうして色がないの」と尋ねた。私はいつものように説明を始めた。光が物に遮られると、そこだけ暗くなるのだ、と。その子は最後まで黙って聞き、「ふうん」と言って帰っていった。正しく答えたはずだった。それなのに、何かが終わってしまったような、寂しい感じが残った。\n\n次の週、同じ子がまたやって来た。「この前の影のことだけど」と言う。「雪の上で見たら、ちょっと青かったよ」。私は言葉に詰まった。よく晴れた日、雪のような白い物の上にできる影は、空の青い光を受けて、確かに青く見えることがある。知識としては知っていた。だが、話がややこしくなるからと、私はそれを省いていたのだ。いや、それ以前に、自分の目で影の色を確かめたことなど、一度もなかった。\n\n「一緒に見に行こうか」。私たちは外に出て、地面に白い紙を置き、その上にできる影を、代わる代わるのぞき込んだ。青く見えるときも、そうでないときもある。「どうしてだろう」と、今度は私のほうが言っていた。その子の目が輝いたのを、今でも覚えている。\n\n答えを教えることは、親切なことだ。しかし、早すぎる答えは、質問の命を奪ってしまうことがある。「ふうん」と言った瞬間、その子にとって、影はもう見る必要のないものになるところだった。それを救ったのは、私の説明ではなく、説明を聞いたあとも影を見続けた、その子自身の目である。\n\nもちろん、何でも自分で考えなさいと突き放すのがよいとは思わない。知りたいときに何も教えてもらえなければ、人はやがて、尋ねることをやめてしまう。必要なのは、答えを渡したあとで、「本当にそうか、一緒に見てみよう」と言える大人ではないだろうか。今は別の仕事をしているが、だれかに何かを聞かれるたびに、私はあの白い紙を思い出す。",
+      "stem": "薬をまいた田や畑で、かえって害虫が増えたのはなぜか。",
+      "passage": "農作物を食べる虫は、長い間、農家を苦しめてきた。そのため、二十世紀の半ばに強い農薬が広まったとき、多くの人が、これで虫の害はなくなると期待した。確かに、効果は目覚ましかった。薬をまいた畑から虫の姿が消え、収穫は大きく増えたのである。\n\nところが、しばらくすると、奇妙なことが起こった。薬をまいた田や畑で、かえって害虫が増える例が、各地で見られるようになったのだ。理由の一つは、薬が、害虫だけでなく、害虫を食べるクモなどの生き物まで殺してしまったことにある。害虫は、一般に増えるのが速い。敵のいなくなった畑では、わずかに生き残ったものが、何にも邪魔されることなく、あっという間に数を増やしてしまう。\n\n問題はそれだけではなかった。同じ薬を使い続けると、たまたまその薬に強い性質を持っていた虫だけが生き残り、子孫を残す。やがて、薬はほとんど効かなくなる。そこで、さらに強い薬をまく。すると、今度はそれに耐える虫が現れる。この繰り返しから抜け出すのは、容易なことではない。\n\nこうした経験から広まったのが、害虫を全滅させるのではなく、被害が問題にならない程度の数に抑えるという考え方である。まず、畑にどんな虫がどれだけいるかを調べる。多少いても、収穫に影響がなければ、そのままにしておく。害虫を食べる生き物がすみやすいように、畑の周りに草花を残す。薬は、それでも抑えきれないときに限って使う。手間はかかるが、薬を減らしながら、収穫を保つことに成功した地域も少なくない。\n\n害虫という名は、人間がつけたものにすぎない。畑の中では、害虫もまた、ほかの生き物の餌となって、全体を支える役割の一部を果たしている。邪魔なものを取り除けば問題は片付く、と考えたくなるのは自然なことだ。しかし、互いにつながり合っているものの中から一つだけを消し去ろうとすれば、その影響は思わぬところに現れる。求められているのは、敵を消すことではなく、全体の釣り合いを保つことなのである。",
       "options": [
-        "子どもが、説明の途中で帰ってしまったから",
-        "答えたことで、子どもの興味が消えてしまったように思えたから",
-        "子どもに、間違ったことを教えてしまったと気づいたから",
-        "自分の説明が難しくて、子どもに伝わらなかったから"
+        "薬の量が足りず、害虫がほとんど死ななかったから",
+        "害虫を食べる生き物まで、薬で死んでしまったから",
+        "収穫が増えて、害虫が食べる物も増えたから",
+        "害虫が、薬をまいていない畑から移ってきたから"
       ],
       "answer": 1,
-      "explain": "The child said \"oh\" and left, and it felt as if something had ended. Later the writer says an answer that comes too soon can kill a question. What they'd said was right, and the child listened to the end."
+      "explain": "The spray also killed the spiders and other creatures that eat the pests, so the few pests left could multiply with nothing to stop them. At first the spray worked very well (虫の姿が消え), so it wasn't too weak."
     },
     {
       "id": "n2e-r-14",
       "section": "reading",
       "type": "long-passage",
-      "stem": "「言葉に詰まった」とあるが、それはなぜか。",
-      "passage": "科学館で働いていたころ、週に一度、子どもの質問に答える係をしていた。「どうして空は青いの」「魚も眠るの」。答えは、たいてい本に書いてある。私は前の日に下調べをし、わかりやすく、間違いなく答えることに誇りを持っていた。\n\nある日、小学一年生くらいの子が来て、「影には、どうして色がないの」と尋ねた。私はいつものように説明を始めた。光が物に遮られると、そこだけ暗くなるのだ、と。その子は最後まで黙って聞き、「ふうん」と言って帰っていった。正しく答えたはずだった。それなのに、何かが終わってしまったような、寂しい感じが残った。\n\n次の週、同じ子がまたやって来た。「この前の影のことだけど」と言う。「雪の上で見たら、ちょっと青かったよ」。私は言葉に詰まった。よく晴れた日、雪のような白い物の上にできる影は、空の青い光を受けて、確かに青く見えることがある。知識としては知っていた。だが、話がややこしくなるからと、私はそれを省いていたのだ。いや、それ以前に、自分の目で影の色を確かめたことなど、一度もなかった。\n\n「一緒に見に行こうか」。私たちは外に出て、地面に白い紙を置き、その上にできる影を、代わる代わるのぞき込んだ。青く見えるときも、そうでないときもある。「どうしてだろう」と、今度は私のほうが言っていた。その子の目が輝いたのを、今でも覚えている。\n\n答えを教えることは、親切なことだ。しかし、早すぎる答えは、質問の命を奪ってしまうことがある。「ふうん」と言った瞬間、その子にとって、影はもう見る必要のないものになるところだった。それを救ったのは、私の説明ではなく、説明を聞いたあとも影を見続けた、その子自身の目である。\n\nもちろん、何でも自分で考えなさいと突き放すのがよいとは思わない。知りたいときに何も教えてもらえなければ、人はやがて、尋ねることをやめてしまう。必要なのは、答えを渡したあとで、「本当にそうか、一緒に見てみよう」と言える大人ではないだろうか。今は別の仕事をしているが、だれかに何かを聞かれるたびに、私はあの白い紙を思い出す。",
+      "stem": "「この繰り返し」とあるが、何を指しているか。",
+      "passage": "農作物を食べる虫は、長い間、農家を苦しめてきた。そのため、二十世紀の半ばに強い農薬が広まったとき、多くの人が、これで虫の害はなくなると期待した。確かに、効果は目覚ましかった。薬をまいた畑から虫の姿が消え、収穫は大きく増えたのである。\n\nところが、しばらくすると、奇妙なことが起こった。薬をまいた田や畑で、かえって害虫が増える例が、各地で見られるようになったのだ。理由の一つは、薬が、害虫だけでなく、害虫を食べるクモなどの生き物まで殺してしまったことにある。害虫は、一般に増えるのが速い。敵のいなくなった畑では、わずかに生き残ったものが、何にも邪魔されることなく、あっという間に数を増やしてしまう。\n\n問題はそれだけではなかった。同じ薬を使い続けると、たまたまその薬に強い性質を持っていた虫だけが生き残り、子孫を残す。やがて、薬はほとんど効かなくなる。そこで、さらに強い薬をまく。すると、今度はそれに耐える虫が現れる。この繰り返しから抜け出すのは、容易なことではない。\n\nこうした経験から広まったのが、害虫を全滅させるのではなく、被害が問題にならない程度の数に抑えるという考え方である。まず、畑にどんな虫がどれだけいるかを調べる。多少いても、収穫に影響がなければ、そのままにしておく。害虫を食べる生き物がすみやすいように、畑の周りに草花を残す。薬は、それでも抑えきれないときに限って使う。手間はかかるが、薬を減らしながら、収穫を保つことに成功した地域も少なくない。\n\n害虫という名は、人間がつけたものにすぎない。畑の中では、害虫もまた、ほかの生き物の餌となって、全体を支える役割の一部を果たしている。邪魔なものを取り除けば問題は片付く、と考えたくなるのは自然なことだ。しかし、互いにつながり合っているものの中から一つだけを消し去ろうとすれば、その影響は思わぬところに現れる。求められているのは、敵を消すことではなく、全体の釣り合いを保つことなのである。",
       "options": [
-        "子どもが、自分の説明をまったく覚えていなかったから",
-        "子どもの見間違いを、どう直せばよいか迷ったから",
-        "影が青く見えるということを、そのとき初めて知ったから",
-        "自分が話さずにいたことに、子どもが自分で気づいていたから"
+        "畑の虫の数を調べて、薬をまくかどうか決めること",
+        "薬で虫が減って、収穫が年ごとに増えていくこと",
+        "害虫を食べる生き物が、いなくなっては戻ること",
+        "薬が効かない虫が出るたびに、強い薬を使うこと"
       ],
       "answer": 3,
-      "explain": "The writer knew that shadows can look blue but had left it out to keep things simple, and then the child saw it for themselves. So it wasn't news, and the child hadn't made a mistake."
+      "explain": "この points back to the cycle just described: the pests stop reacting to the spray, you use a stronger one, and then pests that can take that one turn up. Counting the insects first is part of the new approach, in the next paragraph."
     },
     {
       "id": "n2e-r-15",
       "section": "reading",
       "type": "long-passage",
-      "stem": "質問に答えることについて、筆者の考えに最も近いものはどれか。",
-      "passage": "科学館で働いていたころ、週に一度、子どもの質問に答える係をしていた。「どうして空は青いの」「魚も眠るの」。答えは、たいてい本に書いてある。私は前の日に下調べをし、わかりやすく、間違いなく答えることに誇りを持っていた。\n\nある日、小学一年生くらいの子が来て、「影には、どうして色がないの」と尋ねた。私はいつものように説明を始めた。光が物に遮られると、そこだけ暗くなるのだ、と。その子は最後まで黙って聞き、「ふうん」と言って帰っていった。正しく答えたはずだった。それなのに、何かが終わってしまったような、寂しい感じが残った。\n\n次の週、同じ子がまたやって来た。「この前の影のことだけど」と言う。「雪の上で見たら、ちょっと青かったよ」。私は言葉に詰まった。よく晴れた日、雪のような白い物の上にできる影は、空の青い光を受けて、確かに青く見えることがある。知識としては知っていた。だが、話がややこしくなるからと、私はそれを省いていたのだ。いや、それ以前に、自分の目で影の色を確かめたことなど、一度もなかった。\n\n「一緒に見に行こうか」。私たちは外に出て、地面に白い紙を置き、その上にできる影を、代わる代わるのぞき込んだ。青く見えるときも、そうでないときもある。「どうしてだろう」と、今度は私のほうが言っていた。その子の目が輝いたのを、今でも覚えている。\n\n答えを教えることは、親切なことだ。しかし、早すぎる答えは、質問の命を奪ってしまうことがある。「ふうん」と言った瞬間、その子にとって、影はもう見る必要のないものになるところだった。それを救ったのは、私の説明ではなく、説明を聞いたあとも影を見続けた、その子自身の目である。\n\nもちろん、何でも自分で考えなさいと突き放すのがよいとは思わない。知りたいときに何も教えてもらえなければ、人はやがて、尋ねることをやめてしまう。必要なのは、答えを渡したあとで、「本当にそうか、一緒に見てみよう」と言える大人ではないだろうか。今は別の仕事をしているが、だれかに何かを聞かれるたびに、私はあの白い紙を思い出す。",
+      "stem": "この文章で筆者が最も言いたいことは何か。",
+      "passage": "農作物を食べる虫は、長い間、農家を苦しめてきた。そのため、二十世紀の半ばに強い農薬が広まったとき、多くの人が、これで虫の害はなくなると期待した。確かに、効果は目覚ましかった。薬をまいた畑から虫の姿が消え、収穫は大きく増えたのである。\n\nところが、しばらくすると、奇妙なことが起こった。薬をまいた田や畑で、かえって害虫が増える例が、各地で見られるようになったのだ。理由の一つは、薬が、害虫だけでなく、害虫を食べるクモなどの生き物まで殺してしまったことにある。害虫は、一般に増えるのが速い。敵のいなくなった畑では、わずかに生き残ったものが、何にも邪魔されることなく、あっという間に数を増やしてしまう。\n\n問題はそれだけではなかった。同じ薬を使い続けると、たまたまその薬に強い性質を持っていた虫だけが生き残り、子孫を残す。やがて、薬はほとんど効かなくなる。そこで、さらに強い薬をまく。すると、今度はそれに耐える虫が現れる。この繰り返しから抜け出すのは、容易なことではない。\n\nこうした経験から広まったのが、害虫を全滅させるのではなく、被害が問題にならない程度の数に抑えるという考え方である。まず、畑にどんな虫がどれだけいるかを調べる。多少いても、収穫に影響がなければ、そのままにしておく。害虫を食べる生き物がすみやすいように、畑の周りに草花を残す。薬は、それでも抑えきれないときに限って使う。手間はかかるが、薬を減らしながら、収穫を保つことに成功した地域も少なくない。\n\n害虫という名は、人間がつけたものにすぎない。畑の中では、害虫もまた、ほかの生き物の餌となって、全体を支える役割の一部を果たしている。邪魔なものを取り除けば問題は片付く、と考えたくなるのは自然なことだ。しかし、互いにつながり合っているものの中から一つだけを消し去ろうとすれば、その影響は思わぬところに現れる。求められているのは、敵を消すことではなく、全体の釣り合いを保つことなのである。",
       "options": [
-        "子どもには、正確さよりもわかりやすさを大切にして答えるべきだ。",
-        "どんな質問にも答えられるように、多くの知識を身につけるべきだ。",
-        "答えを教えたあとも、一緒に確かめようとする姿勢が大切だ。",
-        "子どもが自分で考えるように、答えは教えないほうがよい。"
+        "農薬は害が大きいので、これからは一切使わないようにするべきだ。",
+        "害虫を全滅させるために、もっと効果の高い薬を開発するべきだ。",
+        "害虫を消し去るより、畑全体の釣り合いを保つことを考えるべきだ。",
+        "害虫も役に立つので、どんなに増えてもそのままにしておくべきだ。"
       ],
       "answer": 2,
-      "explain": "The writer wants adults who can give an answer and then say \"let's go and look\". They also say that if nobody tells you anything, you stop asking, so keeping the answer back isn't the point."
+      "explain": "The last sentence says it: keep the whole in balance rather than wipe out the enemy. Spraying is still allowed when nothing else is enough (抑えきれないときに限って), and pests are only left alone while they aren't hurting the harvest."
     },
     {
       "id": "n2e-r-16",
@@ -902,7 +902,7 @@
         "出す物が五つ以上になるように、まとめておく。"
       ],
       "answer": 0,
-      "explain": "You have to ring at least seven days ahead. Showing where you live and paying at the window are both for people who drive to the centre, and five is the most you can put out, not the least."
+      "explain": "You have to call at least seven days ahead. Showing where you live and paying at the window are both for people who drive to the center, and five is the most you can put out, not the least."
     },
     {
       "id": "n2e-h-01",
@@ -1020,87 +1020,95 @@
       "id": "n2e-h-03",
       "section": "listening",
       "type": "task",
-      "stem": "生徒は、このあとすぐに何をしますか。",
+      "stem": "社員は、このあとすぐに何をしますか。",
       "script": [
         {
           "voice": "N",
-          "text": "料理教室で、先生が話しています。生徒は、このあとすぐに何をしますか。"
+          "text": "会社で、係の人が、火事のときの訓練について説明しています。社員は、このあとすぐに何をしますか。"
         },
         {
           "voice": "A",
-          "text": "では、始めましょう。材料は、もう皆さんの前に切って置いてありますね。しょうゆや砂糖などは、合わせておくと慌てなくて済むんですが、今日は私のほうで作っておきました。さて、まず肉をいためます、と言いたいところなんですが、その前に、じゃがいもを見てください。水につけたままですよね。水から出して、よくふいてください。ぬれていると、油がはねて危ないですから。それができたら、肉をいためて、そのあと野菜を入れていきましょう。"
+          "text": "これから訓練を行います。ベルが鳴ったら、慌てずに、階段で一階まで下りてください。エレベーターは使わないでくださいね。駐車場に集まったら、部署ごとに並んで、人数を報告していただきます。ヘルメットは、もう皆さんの机に置いてありますね。では始めましょう、と言いたいところなんですが、窓が開いている部屋がまだあるようです。火が広がるのを防ぐために、窓は閉めておくことになっていますので、まずそれを済ませてください。五分後にベルを鳴らします。"
         },
         {
           "voice": "N",
-          "text": "生徒は、このあとすぐに何をしますか。"
+          "text": "社員は、このあとすぐに何をしますか。"
         }
       ],
       "options": [
-        "肉と野菜を切る",
-        "しょうゆと砂糖を合わせる",
-        "なべで肉をいためる",
-        "じゃがいもの水をふく"
+        "階段で一階まで下りる",
+        "ヘルメットを取りに行く",
+        "人数を数えて報告する",
+        "開いている窓を閉める"
       ],
       "answer": 3,
-      "explain": "その前に puts the potatoes first: take them out of the water and dry them. The cutting and the sauce have already been done for everyone."
+      "explain": "They'd like to start, but some windows are still open, and those have to be closed first. The bell doesn't ring for another five minutes, so nobody's going downstairs yet, and the helmets are already on the desks."
     },
     {
       "id": "n2e-h-04",
       "section": "listening",
       "type": "task",
-      "stem": "アルバイトの人は、今週、何曜日に働きますか。",
+      "stem": "二人は、いつ壁を塗りますか。",
       "script": [
         {
           "voice": "N",
-          "text": "店で、店長とアルバイトの人が話しています。アルバイトの人は、今週、何曜日に働きますか。"
+          "text": "家で、家族二人が、部屋の壁を塗る日について話しています。二人は、いつ壁を塗りますか。"
         },
         {
           "voice": "A",
-          "text": "店長、すみません。今週なんですが、木曜日に試験が入ってしまって。いつもは火曜日と木曜日ですが、木曜日を休ませていただけないでしょうか。"
+          "text": "壁の色も決まったし、今週の土曜日に塗っちゃおうか。"
         },
         {
           "voice": "B",
-          "text": "試験なら仕方ないね。代わりに、ほかの日に出られる？土曜日は、人が足りているんだけど。"
+          "text": "土曜日は雨だよ。乾きにくいから、雨の日は避けたほうがいいって、店の人が言ってた。"
         },
         {
           "voice": "A",
-          "text": "水曜日は試験の前なので、できれば勉強したいんです。金曜日なら大丈夫です。"
+          "text": "じゃあ、次の日は？晴れるみたいだけど。"
         },
         {
           "voice": "B",
-          "text": "金曜日か。助かるよ。ちょうど荷物が多い日だから。"
+          "text": "午前中、町の掃除があるんだよね。それなら、来週の土曜日にしない？"
         },
         {
           "voice": "A",
-          "text": "では、金曜日に伺います。火曜日は、いつもどおりでいいですか。"
+          "text": "来週は、土曜も日曜も、母が泊まりに来るよ。ペンキのにおいがする部屋に寝てもらうわけにはいかないでしょう。"
         },
         {
           "voice": "B",
-          "text": "うん、頼むね。"
+          "text": "そうか。まあ、あの部屋なら、半日もあれば終わるかな。"
+        },
+        {
+          "voice": "A",
+          "text": "二人でやれば大丈夫。掃除から帰ったら、すぐ始めよう。"
+        },
+        {
+          "voice": "B",
+          "text": "わかった。じゃあ、ペンキは前の日に買っておくね。"
         },
         {
           "voice": "N",
-          "text": "アルバイトの人は、今週、何曜日に働きますか。"
+          "text": "二人は、いつ壁を塗りますか。"
         }
       ],
       "options": [
-        "火曜日と土曜日",
-        "火曜日と金曜日",
-        "火曜日と木曜日",
-        "水曜日と金曜日"
+        "今週の土曜日",
+        "今週の日曜日",
+        "来週の土曜日",
+        "来週の日曜日"
       ],
       "answer": 1,
-      "explain": "Thursday is the exam, so they swap it for Friday and come in on Tuesday as usual. The shop's got enough people on Saturday."
+      "explain": "Saturday's out because of the rain, and next weekend there's a guest sleeping in the room. That leaves this Sunday. There's a neighborhood clean-up in the morning, but half a day is enough, so they'll start when they get back."
     },
     {
       "id": "n2e-h-05",
       "section": "listening",
       "type": "point",
-      "stem": "この人が、自転車で通うのをやめた理由は何ですか。",
+      "stem": "電車で来た人が、自転車で通うのをやめた理由は何ですか。",
       "script": [
         {
           "voice": "N",
-          "text": "会社で、同僚二人が話しています。この人が、自転車で通うのをやめた理由は何ですか。"
+          "text": "会社で、同僚二人が話しています。電車で来た人が、自転車で通うのをやめた理由は何ですか。"
         },
         {
           "voice": "A",
@@ -1108,45 +1116,37 @@
         },
         {
           "voice": "B",
-          "text": "やめたんだ、先月で。"
+          "text": "先月でやめたんだ。会社の近くの駐輪場が、工事でなくなっちゃってね。次に近いところだと、歩いて十五分もかかるから。"
         },
         {
           "voice": "A",
-          "text": "やっぱり、雨の日は大変だもんね。"
+          "text": "それは残念だね。まあ、雨の日は大変だったでしょう。"
         },
         {
           "voice": "B",
-          "text": "雨の日は、もともと電車だったから。坂もけっこうきついけど、いい運動だと思っていたし。"
+          "text": "雨の日は、もともと電車だったんだよ。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、事故にでも遭ったの？"
+          "text": "でも、あの坂もきつそうだし。"
         },
         {
           "voice": "B",
-          "text": "まさか。実はね、会社の近くの駐輪場が、工事でなくなっちゃったんだよ。次に近いところだと、歩いて十五分。それなら、電車と変わらないからね。"
-        },
-        {
-          "voice": "A",
-          "text": "それは残念だね。"
-        },
-        {
-          "voice": "B",
-          "text": "うん。来年には新しいのができるらしいから、そうしたらまた乗るよ。"
+          "text": "確かに、途中で降りたくなる日もあったけどね。いい運動だと思っていたから。来年には新しい駐輪場ができるらしいから、そうしたらまた乗るよ。"
         },
         {
           "voice": "N",
-          "text": "この人が、自転車で通うのをやめた理由は何ですか。"
+          "text": "電車で来た人が、自転車で通うのをやめた理由は何ですか。"
         }
       ],
       "options": [
         "坂を上るのがきついから",
         "雨の日に乗るのが大変だから",
         "自転車を止める場所がなくなったから",
-        "事故に遭って怖くなったから"
+        "電車のほうが早く会社に着くから"
       ],
       "answer": 2,
-      "explain": "The bike park near work has gone, and the next one's a fifteen-minute walk. They liked the exercise and always took the train in the rain anyway."
+      "explain": "The bike parking near work is gone, and from the next one it's a fifteen-minute walk. The hill was hard on some days, but they saw it as exercise, and they'll be back on the bike once there's somewhere to park it."
     },
     {
       "id": "n2e-h-06",
@@ -1192,19 +1192,27 @@
         },
         {
           "voice": "B",
-          "text": "うん、部屋はきれいだったよ。写真で見たより狭かったけど、寝るだけだから、別にいいんだ。"
+          "text": "それがね、お風呂のお湯が出なくて。電話したら、すぐ直しますって言ったきり、一時間たってもだれも来なかったんだよ。"
         },
         {
           "voice": "A",
-          "text": "駅から遠いって書いてあったけど。"
+          "text": "えっ、お湯が出ないなんて、ひどいね。"
         },
         {
           "voice": "B",
-          "text": "迎えのバスが来てくれたから、楽だったよ。ただね、お風呂のお湯が出なくて。電話したら、すぐ直しますって言ったきり、一時間たってもだれも来なかったんだよ。壊れるのは仕方がないけど、遅くなるなら遅くなるで、連絡ぐらいしてほしかったな。"
+          "text": "壊れるのは仕方がないと思うんだ。でも、遅くなるなら遅くなるで、電話の一本ぐらいできるでしょう。"
         },
         {
           "voice": "A",
-          "text": "それはひどいね。朝ご飯は？"
+          "text": "確かにね。駅からも遠いって書いてあったけど。"
+        },
+        {
+          "voice": "B",
+          "text": "それは、迎えのバスが来てくれたから平気。部屋は写真で見たより狭くて、ちょっとがっかりしたけど、まあ、寝るだけだから。"
+        },
+        {
+          "voice": "A",
+          "text": "朝ご飯は？"
         },
         {
           "voice": "B",
@@ -1222,7 +1230,7 @@
         "駅から遠くて不便だったこと"
       ],
       "answer": 0,
-      "explain": "They say things do break, and that's fine. What annoyed them was waiting an hour without hearing a word."
+      "explain": "They say things do break, and that's fine. What annoyed them was waiting an hour when the hotel could at least have called (電話の一本ぐらい). The small room was a bit of a letdown, but they were only sleeping there."
     },
     {
       "id": "n2e-h-08",
@@ -1252,7 +1260,7 @@
         },
         {
           "voice": "A",
-          "text": "家賃も店の広さも、大学の前と変わりません。人通りも、そんなに多くはないんです。ただ、近くに病院と市役所があって、平日は一年じゅう、同じくらいの人が通ります。"
+          "text": "家賃も店の広さも、大学の前と変わりません。人通りも、そんなに多くはないんです。ただ、近くに病院と市役所があるので、平日なら、夏でも春でも、人が減るということがないんです。"
         },
         {
           "voice": "B",
@@ -1274,7 +1282,7 @@
         "ほかの場所より店が広いから"
       ],
       "answer": 1,
-      "explain": "The hospital and the city office bring the same number of people past all year round. The rent's the same as by the university, so that isn't what decides it."
+      "explain": "The hospital and the city office bring the same number of people past all year. The rent's the same as by the university, so that isn't what decides it."
     },
     {
       "id": "n2e-h-09",
@@ -1316,7 +1324,7 @@
         }
       ],
       "options": [
-        "寝る直前に食べないこと",
+        "夜遅い時間に食事をしないこと",
         "薬を忘れずに飲むこと",
         "コーヒーを飲みすぎないこと",
         "仕事のストレスをためないこと"
@@ -1351,7 +1359,7 @@
         "高校生が学校で携帯を使いすぎるという問題"
       ],
       "answer": 2,
-      "explain": "The students show their neighbours how to send photos, use maps and make the letters bigger. The pickles and the stories are a thank-you, not what the day's for."
+      "explain": "The students show their neighbors how to send photos, use maps and make the letters bigger. The pickles and the stories are a thank-you, not what the day's for."
     },
     {
       "id": "n2e-h-11",
@@ -1380,7 +1388,7 @@
         "電車が止まった理由と、これからの見込み"
       ],
       "answer": 3,
-      "explain": "It tells passengers why the train's stopped and how soon it'll move. The button only comes up at the end, in case anyone feels ill."
+      "explain": "It tells passengers why the train's stopped and how soon it'll move. The button only comes up at the end, in case anyone feels sick."
     },
     {
       "id": "n2e-h-12",
@@ -1488,17 +1496,17 @@
       "script": [
         {
           "voice": "A",
-          "text": "よろしければ、こちらにお掛けになってお待ちください。"
+          "text": "差し支えなければ、ご連絡先を教えていただけますか。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "はい、上着はここに掛けておきます。",
-        "いえ、電話なら、先ほどこちらから掛けました。",
-        "ありがとうございます。では、失礼します。"
+        "はい、では、あとでこちらからご連絡ください。",
+        "いえ、差し上げる物は何もありませんが。",
+        "ええ、かまいませんよ。ここに書きますね。"
       ],
       "answer": 2,
-      "explain": "お掛けになる is a polite way to say \"sit down\", so you say thank you and take a seat. 掛ける is also for phone calls and for hanging things up, but nobody's talking about those."
+      "explain": "差し支えなければ is a polite \"if you don't mind\", so you say you don't and write down your details. 差し上げる looks a bit like it, but it means to give someone something."
     },
     {
       "id": "n2e-h-17",
@@ -1518,7 +1526,7 @@
         "練習しなかったんだから、仕方がないよ。"
       ],
       "answer": 1,
-      "explain": "They practised hard and still lost, so you share the disappointment. 練習したかいがあった is for when all the practice paid off."
+      "explain": "They practiced hard and still lost, so you share the disappointment. 練習したかいがあった is for when all the practice paid off."
     },
     {
       "id": "n2e-h-18",
@@ -1558,7 +1566,7 @@
         "うん、電話しておいてくれて助かったよ。"
       ],
       "answer": 0,
-      "explain": "〜ておくんだった is a regret: \"I should have rung yesterday.\" So you suggest doing it now. It ends in た, but the call never happened."
+      "explain": "〜ておくんだった is a regret: \"I should have called yesterday.\" So you suggest doing it now. It ends in た, but the call never happened."
     },
     {
       "id": "n2e-h-20",
@@ -1608,17 +1616,17 @@
       "script": [
         {
           "voice": "A",
-          "text": "お先に失礼してもよろしいでしょうか。"
+          "text": "明日の会議、私の代わりに出ていただくわけにはいかないでしょうか。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "はい、昨日は失礼いたしました。",
-        "ええ、お疲れさまでした。",
-        "いえ、全然失礼ではありませんよ。"
+        "はい、代わりの人には、もう出てもらいました。",
+        "明日でしたら、何とか都合をつけますよ。",
+        "いえ、会議には、私も出ませんでしたよ。"
       ],
       "answer": 1,
-      "explain": "They're asking if they can go home before you, so you say お疲れさまでした. 失礼 is part of a set phrase here. Nobody's been rude."
+      "explain": "〜ていただくわけにはいかないでしょうか is a very polite way to ask a favor: could you go in their place? 都合をつける means you'll make the time. The meeting's tomorrow, so the replies about the past don't fit."
     },
     {
       "id": "n2e-h-23",
@@ -1703,7 +1711,7 @@
         "店を始めたい人に貸す"
       ],
       "answer": 3,
-      "explain": "They'll let people who want a shop of their own try it out, a month at a time. A rest area needs someone to look after it, and knocking the shop down costs too much for three cars."
+      "explain": "They'll let people who want a store of their own try it out, a month at a time. A rest area needs someone to look after it, and knocking the shop down costs too much for three cars."
     },
     {
       "id": "n2e-h-25",

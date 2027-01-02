@@ -266,7 +266,7 @@ kid love
 * noise evening
 + xn5clowtable 210 192 100
 + xn5cphotohana 214 130 60
-jii 120 plain down,hold hold=xn5cletter,r
+jii 120 plain down,hold hold=xn5cletter,r feet=socks
 * wait 1
 * sound laugh
 jii laugh

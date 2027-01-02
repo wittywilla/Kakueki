@@ -6,7 +6,7 @@
 - 手数料[てすうりょう] なし で {払[はら]い戻[もど]し} に 応[おう]じて くれた 。|They agreed to a refund without charging a fee.
 @ 振替|ふりかえ
 - 電車[でんしゃ] が 止[と]まり 、 {振替[ふりかえ]} 輸送[ゆそう] が 行[おこな]われて いる 。|The trains have stopped, and passengers are being sent by other routes.
-! 振替輸送 lets you use another line with the ticket you already hold. Pass holders can usually use it, but money on an IC card often doesn't count.
+! 振替輸送 lets you use another line when yours stops. A paper ticket or a commuter pass gets you on. Paying as you go with IC card balance doesn't.
 @ 取り消し|とりけし
 - 前日[ぜんじつ] まで なら 、 {取[と]り消[け]し} は 無料[むりょう] です 。|Cancelling is free up to the day before.
 @ 悪天候|あくてんこう
@@ -19,23 +19,24 @@
 @ 立ち往生|たちおうじょう
 - 雪[ゆき] で 、 車[くるま] が 何台[なんだい] も {立[た]ち往生[おうじょう]} して いる 。|Several cars are stuck in the snow.
 @ 迂回|うかい
-- 工事[こうじ] の ため 、 バス は 駅[えき] の 裏[うら] を {迂回[うかい]} します 。|Because of roadworks, the bus is going round behind the station.
+- 工事[こうじ] の ため 、 バス は 駅[えき] の 裏[うら] を {迂回[うかい]} します 。|Because of road construction, the bus is going around behind the station.
 @ 折り返し|おりかえし
 - 調[しら]べて 、 {折[お]り返[かえ]し} ご連絡[れんらく] いたします 。|I'll look into it and call you back.
 ! On a train it's turning back at a station. On the phone it's calling straight back.
 @ 代替|だいたい
 - {代替[だいたい]} の バス が 、 駅[えき] の 前[まえ] から 出[で]て います 。|Replacement buses are leaving from in front of the station.
+! The standard reading is だいたい. You'll also hear だいがえ, which avoids confusion with 大体.
 @ 満席|まんせき
 - あいにく 、 どの 便[びん] も {満席[まんせき]} です 。|I'm afraid every flight is full.
 @ 空席|くうせき
 - {空席[くうせき]} が 出[で] 次第[しだい] 、 お知[し]らせ します 。|We'll let you know as soon as a seat comes free.
 @ 窓口|まどぐち
-- お問[と]い合[あ]わせ は 、 二番[にばん] の {窓口[まどぐち]} へ どうぞ 。|For enquiries, please go to counter two.
+- お問[と]い合[あ]わせ は 、 二番[にばん] の {窓口[まどぐち]} へ どうぞ 。|For questions, please go to counter two.
 @ 見込み|みこみ
 - 運転[うんてん] の 再開[さいかい] は 、 夕方[ゆうがた] に なる {見込[みこ]み} です 。|Services are expected to start again this evening.
 ! A best guess, not a promise. Notices use it when nobody knows for certain.
 @ 順次|じゅんじ
-- 準備[じゅんび] が できた 車両[しゃりょう] から 、 {順次[じゅんじ]} 発車[はっしゃ] いたします 。|Trains will leave one after another as they're ready.
+- 準備[じゅんび] が 整[ととの]った 列車[れっしゃ] から 、 {順次[じゅんじ]} 発車[はっしゃ] いたします 。|Trains will leave one after another as they're ready.
 @ 宿泊費|しゅくはくひ
 - {宿泊費[しゅくはくひ]} は 会社[かいしゃ] が 負担[ふたん] して くれる 。|The company covers the cost of the hotel.
 @ 以降|いこう

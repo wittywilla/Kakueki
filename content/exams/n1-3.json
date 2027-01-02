@@ -55,7 +55,7 @@
         "ゆうちょ"
       ],
       "answer": 2,
-      "explain": "由緒 is ゆいしょ, a long and honourable history. 由 is ゆう in 理由 and ゆ in 経由, but it's ゆい here. 緒 is しょ, as it is in 一緒."
+      "explain": "由緒 is ゆいしょ, a long and honorable history. 由 is ゆう in 理由 and ゆ in 経由, but it's ゆい here. 緒 is しょ, as it is in 一緒."
     },
     {
       "id": "n1c-l-05",
@@ -97,13 +97,13 @@
         "負荷"
       ],
       "answer": 0,
-      "explain": "拍車をかける means to make something that's already happening go even faster. You put 圧力 on people or organisations, not on a trend."
+      "explain": "拍車をかける means to make something that's already happening go even faster. You put 圧力 on people or organizations, not on a trend."
     },
     {
       "id": "n1c-l-08",
       "section": "language",
       "type": "context",
-      "stem": "彼女は今、長年の現場で（　）経験を生かし、若手の指導に当たっている。",
+      "stem": "彼女は今、長年にわたって現場で（　）技術を生かし、若手の指導に当たっている。",
       "options": [
         "催した",
         "担った",
@@ -111,7 +111,7 @@
         "施した"
       ],
       "answer": 2,
-      "explain": "経験を培う is to build up experience over the years. 担う is to take on a role or responsibility, so it can't go with 経験."
+      "explain": "技術を培う is to build up skill over the years. 担う is to take on a role or responsibility, so it can't go with 技術 here."
     },
     {
       "id": "n1c-l-09",
@@ -159,29 +159,29 @@
       "id": "n1c-l-12",
       "section": "language",
       "type": "context",
-      "stem": "経営陣と現場の社員との間には、危機意識に大きな（　）がある。",
+      "stem": "計画の趣旨には皆が賛同しているが、費用の高さが（　）となって、なかなか実現しない。",
       "options": [
-        "ジレンマ",
-        "ニーズ",
-        "ハンディ",
-        "ギャップ"
+        "ブランク",
+        "スタンス",
+        "ノウハウ",
+        "ネック"
       ],
       "answer": 3,
-      "explain": "ギャップ is a gap between two sides. ジレンマ is being stuck between two choices, and that's something one person faces, not something between two groups."
+      "explain": "ネック is the one thing that holds everything up, from \"bottleneck\". スタンス is the position you take on an issue, and ブランク is a gap in your career or experience."
     },
     {
       "id": "n1c-l-13",
       "section": "language",
       "type": "paraphrase",
-      "stem": "彼の話は、どうも<u>つじつまが合わない</u>。",
+      "stem": "彼の説明は、どうも<u>腑に落ちない</u>。",
       "options": [
-        "大げさだ",
-        "退屈だ",
-        "矛盾している",
-        "難しすぎる"
+        "記憶に残らない",
+        "面白みに欠ける",
+        "納得できない",
+        "要点が多すぎる"
       ],
       "answer": 2,
-      "explain": "つじつまが合わない means the parts of a story don't fit together, so it's 矛盾している. 大げさ means exaggerated. An exaggerated story can still hang together."
+      "explain": "腑に落ちない means something doesn't quite convince you, so it's 納得できない. It's about whether you can accept it, not about whether it's interesting or easy to remember."
     },
     {
       "id": "n1c-l-14",
@@ -201,29 +201,29 @@
       "id": "n1c-l-15",
       "section": "language",
       "type": "paraphrase",
-      "stem": "昨日は、思いのほか仕事が<u>はかどった</u>。",
+      "stem": "新人の中で、彼女の仕事の速さは<u>群を抜いていた</u>。",
       "options": [
-        "順調に進んだ",
-        "早く始まった",
-        "急に増えた",
-        "長引いた"
+        "際立っていた",
+        "年々増していた",
+        "期待に届かなかった",
+        "人並みだった"
       ],
       "answer": 0,
-      "explain": "はかどる means work goes well and you get a lot done. 長引いた means it dragged on, and that's nearly the opposite."
+      "explain": "群を抜く means to stand out far above everyone else, so it's 際立っていた. 人並み is average, and that's the opposite."
     },
     {
       "id": "n1c-l-16",
       "section": "language",
       "type": "paraphrase",
-      "stem": "<u>もはや</u>、後戻りはできない。",
+      "stem": "彼は、交渉の成功を<u>はなから</u>あきらめていた。",
       "options": [
-        "どうしても",
-        "おそらく",
-        "言うまでもなく",
-        "今となっては"
+        "内心では",
+        "ほとんど",
+        "とうとう",
+        "最初から"
       ],
       "answer": 3,
-      "explain": "もはや means it's too late now and things have changed for good. どうしても is about not managing something however hard you try, and it says nothing about time."
+      "explain": "はなから is a casual \"from the very start\". とうとう is \"in the end\", so it would mean he gave up only after trying."
     },
     {
       "id": "n1c-l-17",
@@ -307,7 +307,7 @@
         "冷蔵庫に入れ忘れた牛乳が、一晩で風化してしまった。"
       ],
       "answer": 0,
-      "explain": "風化 is when rock wears away, or when memories fade as time goes by. You dry a futon with 乾かす, milk goes off with 腐る, and tastes change with 変化する."
+      "explain": "風化 is when rock wears away, or when memories fade as time goes by. You dry a futon with 乾かす, milk goes bad with 腐る, and tastes change with 変化する."
     },
     {
       "id": "n1c-l-23",
@@ -355,15 +355,15 @@
       "id": "n1c-l-26",
       "section": "language",
       "type": "grammar",
-      "stem": "その道の専門家（　）、すべてを正確に予測できるわけではない。",
+      "stem": "医師（　）、患者の秘密を軽々しく口にすべきではない。",
       "options": [
-        "といえども",
+        "たるもの",
         "をおいて",
-        "とあって",
-        "ともなると"
+        "ときたら",
+        "をよそに"
       ],
       "answer": 0,
-      "explain": "〜といえども means \"even\". ともなると means \"once you're at that level\", so you'd expect something only an expert can do, not something they can't."
+      "explain": "〜たるもの means \"anyone worthy of being called…\", and what follows is how such a person ought to behave. It's stiff and formal. ときたら picks someone out to complain about them, so a rule can't follow it."
     },
     {
       "id": "n1c-l-27",
@@ -405,7 +405,7 @@
         "そばから"
       ],
       "answer": 1,
-      "explain": "〜ば…ものを means \"if only you had…, I would have…\", and it sounds sorry or a bit cross. とあれば means \"if it's for the sake of\", so it's about something that could still happen."
+      "explain": "〜ば…ものを means \"if only you had…, I would have…\", and it sounds sorry or a bit annoyed. とあれば means \"if it's for the sake of\", so it's about something that could still happen."
     },
     {
       "id": "n1c-l-30",
@@ -467,43 +467,43 @@
       "id": "n1c-l-34",
       "section": "language",
       "type": "composition",
-      "stem": "この賞を ＿＿ ＿＿ ★ ＿＿ ほかにいない。",
+      "stem": "この賞を ＿＿ ＿＿ ★ ＿＿ 、彼女をおいてほかにいない。",
       "options": [
-        "人物は",
+        "人物",
         "ふさわしい",
         "受けるに",
-        "彼女をおいて"
+        "といえば"
       ],
       "answer": 0,
-      "explain": "この賞を 受けるに ふさわしい 人物は 彼女をおいて ほかにいない。 \"There's nobody but her who deserves this prize.\" 〜をおいてほかにいない goes at the end, and 受けるにふさわしい describes 人物. So 人物は is on the star."
+      "explain": "この賞を 受けるに ふさわしい 人物 といえば 、彼女をおいてほかにいない。 \"If you ask who deserves this prize, there's nobody but her.\" 受けるにふさわしい describes 人物, and といえば needs a noun right before it. So 人物 is on the star."
     },
     {
       "id": "n1c-l-35",
       "section": "language",
       "type": "composition",
-      "stem": "彼は、医師の ＿＿ ＿＿ ★ ＿＿ 続けた。",
+      "stem": "彼は、医師の ＿＿ ★ ＿＿ ＿＿ 続けた。",
       "options": [
         "聞こうとも",
         "激しい練習を",
         "忠告を",
         "せずに"
       ],
-      "answer": 3,
-      "explain": "彼は、医師の 忠告を 聞こうとも せずに 激しい練習を 続けた。 \"He kept up his hard training and wouldn't even listen to the doctor's advice.\" 〜ようともせずに means \"without even trying to\". 激しい練習を is what he kept doing, so it goes right in front of 続けた, and せずに is on the star."
+      "answer": 0,
+      "explain": "彼は、医師の 忠告を 聞こうとも せずに 激しい練習を 続けた。 \"He kept up his hard training and wouldn't even listen to the doctor's advice.\" 〜ようともせずに means \"without even trying to\". 忠告を is what he wouldn't listen to, so it comes before 聞こうとも, and 聞こうとも is on the star."
     },
     {
       "id": "n1c-l-36",
       "section": "language",
       "type": "composition",
-      "stem": "いくら ＿＿ ＿＿ ★ ＿＿ 戻らない。",
+      "stem": "いくら ＿＿ ＿＿ ＿＿ ★ 戻らない。",
       "options": [
         "ところで",
         "後悔した",
         "過ぎた",
         "時間は"
       ],
-      "answer": 2,
-      "explain": "いくら 後悔した ところで 過ぎた 時間は 戻らない。 \"However much you regret it, you can't get back the time that's gone.\" いくら〜たところで means \"no matter how much\". 過ぎた describes 時間, so it's on the star."
+      "answer": 3,
+      "explain": "いくら 後悔した ところで 過ぎた 時間は 戻らない。 \"However much you regret it, you can't get back the time that's gone.\" いくら〜たところで means \"no matter how much\". 過ぎた describes 時間, and 時間は goes with 戻らない, so 時間は is on the star."
     },
     {
       "id": "n1c-l-37",
@@ -570,7 +570,7 @@
       "section": "reading",
       "type": "short-passage",
       "stem": "この文書の内容と合っているものはどれか。",
-      "passage": "お取引先各位\n\n価格改定のお願い\n\n平素は格別のお引き立てを賜り、厚く御礼申し上げます。\nさて、原材料費ならびに輸送費の高騰が続く中、弊社では経費の削減に努めてまいりましたが、現行の価格を維持することが困難な状況となりました。つきましては、誠に不本意ながら、四月一日以降のご注文分より、別紙のとおり価格を改めさせていただきたく存じます。\nなお、三月末日までにご注文いただいた分につきましては、お届けが四月以降となる場合でも、現行の価格を適用いたします。\n何卒ご理解を賜りますよう、お願い申し上げます。\n\n株式会社みなみ食品",
+      "passage": "お取引先各位\n\n価格改定のお願い\n\n平素は格別のお引き立てを賜り、厚く御礼申し上げます。\nさて、原材料費ならびに輸送費の高騰が続く中、弊社では経費の削減に努めてまいりましたが、現行の価格を維持することが困難な状況となりました。つきましては、誠に不本意ながら、四月一日以降のご注文分より、別紙のとおり価格を改めさせていただきたく存じます。\nなお、三月末日までにご注文いただいた分につきましては、お届けが四月以降となる場合でも、現行の価格を適用いたします。\n何卒ご理解を賜りますよう、お願い申し上げます。\n\n株式会社ゆきのせ食品",
       "options": [
         "原材料費が下がった場合は、四月以降に価格を元に戻す予定である。",
         "価格は変わらないが、四月からは輸送にかかる費用が加えられる。",
@@ -629,46 +629,46 @@
       "id": "n1c-r-05",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "「恥ずかしいことに」とあるが、筆者は何を恥ずかしいと感じたのか。",
-      "passage": "駅の改札を抜けると、貼り紙が次々に目に飛び込んでくる。「足元注意」「走らないでください」「忘れ物はありませんか」。先日、数えてみたら、ホームに下りるまでに三十二枚あった。そして恥ずかしいことに、毎日通っていながら、私はそのうちの一枚も覚えていなかったのである。\n\n貼り紙が増える仕組みは単純だ。事故や苦情が起きるたびに、担当者は一枚貼る。貼っておけば、少なくとも「注意はしていた」と言える。一方、はがすには勇気が要る。はがした翌日に事故が起これば、責任を問われかねないからだ。こうして、足すことだけが繰り返され、壁は埋まっていく。\n\nだが、人の注意には限りがある。三十二枚の貼り紙が、三十二倍の注意を引き出すわけではない。一枚だけなら目に留まったはずの「足元注意」も、ほかの三十一枚に紛れて、壁の模様の一部になってしまう。守るために貼ったはずのものが、かえって、本当に守るべきものを見えなくしているのだ。\n\n以前、ある工場を見学したとき、広い壁に貼り紙が一枚しかないことに驚いた。案内の人によれば、月に一度、全員で話し合い、今月最も伝えるべきことを一つだけ選ぶのだという。選ばれなかったものは外される。その一枚に何と書いてあったか、私は今でもはっきり覚えている。",
+      "stem": "筆者が、「中立な」書式は実現できないと考えるのはなぜか。",
+      "passage": "「希望しない場合は印をつけてください」という一文と、「希望する場合は印をつけてください」という一文は、論理の上では、同じ選択肢を与えている。どちらの場合も、人は望むとおりの結果を得ることができる。にもかかわらず、何もしなかった者がどちらに数えられるかによって、最終的な人数には大きな開きが生じる。印をつけるという、わずかな手間をかけない人が多いからである。\n\nここから、二つの相反する反応が導かれやすい。一つは、人々の怠慢を嘆くもの、もう一つは、こうした仕組みを人の心を操る手口として退け、<u>「中立な」書式</u>を求めるものである。しかし、後者の要求は、一見もっともでありながら、実現のしようがない。何も選ばなかった者を、どこかには数えなければならない以上、どのような書式も、必ずどちらかへ人を傾ける。全員に記入を強制すれば傾きは消えるようにも見えるが、それは、考えたくない者にも考えることを強いるという、別の傾きを持ち込むにすぎない。\n\nだとすれば、問うべきは、影響を及ぼしているか否かではない。その傾きが、だれの利益のために、どのような理由でつけられたのかが公にされ、異議を唱える道が開かれているかどうかである。設計した側が「選んだのはご本人です」と述べて済ませるとき、隠されているのは、選択の結果ではなく、<u>選択に先立つもう一つの選択</u>なのだ。\n\nこうした傾きは、書類の上に限られない。会議の席順、売り場の棚の高さ、画面に並ぶ項目の順番。だれかが決めたはずのものが、初めからそうであったかのような顔をして、今日も私たちの手を、ほんの少しだけ導いている。",
       "options": [
-        "貼り紙が三十二枚もあることを、人に教えられるまで知らなかったこと",
-        "貼り紙を数えるのに夢中になって、周りの人の邪魔になったこと",
-        "毎日見ているはずの貼り紙の内容を、一つも覚えていなかったこと",
-        "貼り紙に書いてあった注意を守らずに、けがをしてしまったこと"
+        "書式を作る側は、自分の利益を優先させるものだから",
+        "書式をどう変えても、印をつけない人は減らないから",
+        "選ばなかった人をどう扱うかによって、必ず偏りが生じるから",
+        "どのような書式を中立だと感じるかは、人によって大きく違うから"
       ],
       "answer": 2,
-      "explain": "The writer walks past them every day and couldn't remember a single one. They did the counting themselves, so nobody had to tell them how many there were."
+      "explain": "Anyone who leaves the box blank has to be counted one way or the other, so every form tips people to one side. That would be true even if whoever wrote the form had the best of intentions."
     },
     {
       "id": "n1c-r-06",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "貼り紙が増えていくのはなぜだと、筆者は述べているか。",
-      "passage": "駅の改札を抜けると、貼り紙が次々に目に飛び込んでくる。「足元注意」「走らないでください」「忘れ物はありませんか」。先日、数えてみたら、ホームに下りるまでに三十二枚あった。そして恥ずかしいことに、毎日通っていながら、私はそのうちの一枚も覚えていなかったのである。\n\n貼り紙が増える仕組みは単純だ。事故や苦情が起きるたびに、担当者は一枚貼る。貼っておけば、少なくとも「注意はしていた」と言える。一方、はがすには勇気が要る。はがした翌日に事故が起これば、責任を問われかねないからだ。こうして、足すことだけが繰り返され、壁は埋まっていく。\n\nだが、人の注意には限りがある。三十二枚の貼り紙が、三十二倍の注意を引き出すわけではない。一枚だけなら目に留まったはずの「足元注意」も、ほかの三十一枚に紛れて、壁の模様の一部になってしまう。守るために貼ったはずのものが、かえって、本当に守るべきものを見えなくしているのだ。\n\n以前、ある工場を見学したとき、広い壁に貼り紙が一枚しかないことに驚いた。案内の人によれば、月に一度、全員で話し合い、今月最も伝えるべきことを一つだけ選ぶのだという。選ばれなかったものは外される。その一枚に何と書いてあったか、私は今でもはっきり覚えている。",
+      "stem": "「選択に先立つもう一つの選択」とは、ここではどのようなことか。",
+      "passage": "「希望しない場合は印をつけてください」という一文と、「希望する場合は印をつけてください」という一文は、論理の上では、同じ選択肢を与えている。どちらの場合も、人は望むとおりの結果を得ることができる。にもかかわらず、何もしなかった者がどちらに数えられるかによって、最終的な人数には大きな開きが生じる。印をつけるという、わずかな手間をかけない人が多いからである。\n\nここから、二つの相反する反応が導かれやすい。一つは、人々の怠慢を嘆くもの、もう一つは、こうした仕組みを人の心を操る手口として退け、<u>「中立な」書式</u>を求めるものである。しかし、後者の要求は、一見もっともでありながら、実現のしようがない。何も選ばなかった者を、どこかには数えなければならない以上、どのような書式も、必ずどちらかへ人を傾ける。全員に記入を強制すれば傾きは消えるようにも見えるが、それは、考えたくない者にも考えることを強いるという、別の傾きを持ち込むにすぎない。\n\nだとすれば、問うべきは、影響を及ぼしているか否かではない。その傾きが、だれの利益のために、どのような理由でつけられたのかが公にされ、異議を唱える道が開かれているかどうかである。設計した側が「選んだのはご本人です」と述べて済ませるとき、隠されているのは、選択の結果ではなく、<u>選択に先立つもう一つの選択</u>なのだ。\n\nこうした傾きは、書類の上に限られない。会議の席順、売り場の棚の高さ、画面に並ぶ項目の順番。だれかが決めたはずのものが、初めからそうであったかのような顔をして、今日も私たちの手を、ほんの少しだけ導いている。",
       "options": [
-        "担当者が代わるたびに、新しい貼り紙が必要になるから",
-        "はがしたあとで何かあれば、責任を問われる恐れがあるから",
-        "貼り紙を増やした分だけ、実際に事故や苦情が減るから",
-        "古い貼り紙の内容が、時代に合わなくなっていくから"
+        "本人が、記入する前に、心の中ではすでに決めていること",
+        "設計した側が、何もしない人をどちらに数えるかを決めたこと",
+        "本人が、手間を惜しんで、記入しないことにしたこと",
+        "設計した側が、希望しそうな人だけを前もって選んでいたこと"
       ],
       "answer": 1,
-      "explain": "Putting one up covers the person in charge, and taking one down is a risk. So they only ever add more. The writer says 32 notices don't get 32 times the attention, so more of them don't help."
+      "explain": "You need the opening paragraph for this: the result depends on how people who do nothing are counted, and that was decided before anyone saw the form. Saying \"they chose it themselves\" hides the designer's own decision."
     },
     {
       "id": "n1c-r-07",
       "section": "reading",
       "type": "mid-passage",
-      "stem": "この文章で筆者が最も言いたいことは何か。",
-      "passage": "駅の改札を抜けると、貼り紙が次々に目に飛び込んでくる。「足元注意」「走らないでください」「忘れ物はありませんか」。先日、数えてみたら、ホームに下りるまでに三十二枚あった。そして恥ずかしいことに、毎日通っていながら、私はそのうちの一枚も覚えていなかったのである。\n\n貼り紙が増える仕組みは単純だ。事故や苦情が起きるたびに、担当者は一枚貼る。貼っておけば、少なくとも「注意はしていた」と言える。一方、はがすには勇気が要る。はがした翌日に事故が起これば、責任を問われかねないからだ。こうして、足すことだけが繰り返され、壁は埋まっていく。\n\nだが、人の注意には限りがある。三十二枚の貼り紙が、三十二倍の注意を引き出すわけではない。一枚だけなら目に留まったはずの「足元注意」も、ほかの三十一枚に紛れて、壁の模様の一部になってしまう。守るために貼ったはずのものが、かえって、本当に守るべきものを見えなくしているのだ。\n\n以前、ある工場を見学したとき、広い壁に貼り紙が一枚しかないことに驚いた。案内の人によれば、月に一度、全員で話し合い、今月最も伝えるべきことを一つだけ選ぶのだという。選ばれなかったものは外される。その一枚に何と書いてあったか、私は今でもはっきり覚えている。",
+      "stem": "筆者の主張に最も近いものはどれか。",
+      "passage": "「希望しない場合は印をつけてください」という一文と、「希望する場合は印をつけてください」という一文は、論理の上では、同じ選択肢を与えている。どちらの場合も、人は望むとおりの結果を得ることができる。にもかかわらず、何もしなかった者がどちらに数えられるかによって、最終的な人数には大きな開きが生じる。印をつけるという、わずかな手間をかけない人が多いからである。\n\nここから、二つの相反する反応が導かれやすい。一つは、人々の怠慢を嘆くもの、もう一つは、こうした仕組みを人の心を操る手口として退け、<u>「中立な」書式</u>を求めるものである。しかし、後者の要求は、一見もっともでありながら、実現のしようがない。何も選ばなかった者を、どこかには数えなければならない以上、どのような書式も、必ずどちらかへ人を傾ける。全員に記入を強制すれば傾きは消えるようにも見えるが、それは、考えたくない者にも考えることを強いるという、別の傾きを持ち込むにすぎない。\n\nだとすれば、問うべきは、影響を及ぼしているか否かではない。その傾きが、だれの利益のために、どのような理由でつけられたのかが公にされ、異議を唱える道が開かれているかどうかである。設計した側が「選んだのはご本人です」と述べて済ませるとき、隠されているのは、選択の結果ではなく、<u>選択に先立つもう一つの選択</u>なのだ。\n\nこうした傾きは、書類の上に限られない。会議の席順、売り場の棚の高さ、画面に並ぶ項目の順番。だれかが決めたはずのものが、初めからそうであったかのような顔をして、今日も私たちの手を、ほんの少しだけ導いている。",
       "options": [
-        "注意を守ってもらうには、何度も繰り返し伝えるしかない。",
-        "貼り紙を貼るときは、責任者の名前を書いておくべきだ。",
-        "事故を防ぐには、貼り紙より人が直接声をかけるほうがよい。",
-        "伝えることを絞らなければ、大切なことは伝わらない。"
+        "人々は、書類をよく読み、自分の意思で選ぶよう努めるべきだ。",
+        "人を一定の方向へ導くような仕組みは、一つ残らず廃止すべきだ。",
+        "だれもが必ずどちらかを選ぶよう、記入を義務づけるべきだ。",
+        "仕組みに偏りがあることを前提に、その意図を明らかにすべきだ。"
       ],
       "answer": 3,
-      "explain": "One notice on a bare wall was so clear that the writer still remembers it, and 32 turned into wallpaper. So it's about choosing what matters most."
+      "explain": "Since no design is neutral, the writer asks for openness: whose interest it serves, why, and how to object. Making everyone fill it in is rejected as just another way of pushing people."
     },
     {
       "id": "n1c-r-08",
@@ -719,46 +719,46 @@
       "id": "n1c-r-11",
       "section": "reading",
       "type": "long-passage",
-      "stem": "筆者が初め、日記の価値は低いと報告したのはなぜか。",
-      "passage": "古い農家の納屋から、百冊を超える日記が見つかった。明治の終わりから昭和の中ごろまで、親子二代にわたって書き継がれたものである。市の資料館で働く私は、その整理を任された。\n\n初めのうち、作業は退屈だった。「晴れ。北風強し。麦踏み」「曇り、のち雨。梅、三輪咲く」。どのページを開いても、天気と農作業のことしか書かれていない。戦争が始まった日も、終わった日も、いつもと同じような一行があるだけである。歴史の大きな出来事を、ごく普通の人がどう受け止めたのか。そうした証言を期待していた私は、正直なところ落胆し、上司に「資料としての価値は低いと思います」と報告した。\n\n事情が変わったのは、二年後である。大学で気候の移り変わりを研究しているという人が訪ねてきて、日記を見るなり声を上げた。梅の開花、最初の霜、川の氷が解けた日。それが四十年以上、同じ場所で、ほとんど一日も欠かさず記録されている。この地域で、これほど長く続いた記録は、ほかに見つかっていないという。私が「何も書かれていない」と見なしたものは、別の目で見れば、二度と手に入らない宝の山だったのだ。\n\nこの経験は、私の仕事に対する考え方を変えた。資料を残すか捨てるかを決めるとき、私たちは、今の自分に価値がわかるかどうかを基準にしがちである。しかし、未来の人が何を知りたがるかを、今の私たちが知ることはできない。日記を書いた親子にしても、自分の書いた「梅、三輪」が、百年近くも後に役立つなどとは、夢にも思わなかったに違いない。\n\nとはいえ、何もかも残すわけにはいかない。棚の広さにも、人手にも限りがある。選ばなければならない以上、間違いは避けられない。ならばせめて、「価値がない」と言い切る前に、「私には、まだ価値がわからない」と言い直してみる。たったそれだけのことで、ごみ箱に向かう手が、一瞬止まることがあるのだ。\n\n今、あの日記を読み返すと、退屈どころか、胸に迫るものを感じる。戦争が終わった日のページには、こうある。「晴れ。暑し。稲の花咲く」。何が起ころうと、田を見回り、空を見上げ、それを書き留めてから眠る。その動じない一行の中に、私が最初に探していた「普通の人の証言」は、実は、初めから書かれていたのかもしれない。",
+      "stem": "筆者によると、科学では答えられないのはどのようなことか。",
+      "passage": "ある物質をどれだけ摂取すれば健康に害が及ぶか。この問いに答えるのは科学者の仕事である。では、その物質をどこまで許容するか。こちらの問いもまた、しばしば科学者に委ねられる。「専門家が安全だと言っているのだから」という言い方は、二つの問いの間に境目があることを、語る側にも聞く側にも忘れさせてしまう。\n\nしかし、境目は確かにある。科学が示すことができるのは、ある条件のもとで、どのような結果が、どの程度の確からしさで生じるか、までである。仮に、生涯に百万人に一人の割合で害が生じるという数値が得られたとして、それを「無視してよい」と見なすか、「一人でも多すぎる」と見なすかは、数値のどこにも書かれていない。そこには、得られる便益をだれが受け取り、害をだれが引き受けるのか、引き受ける者はそれを自ら選んだのか、といった問いが絡んでいる。これらは、計算の精度をいくら高めても解けない。解けないのは、科学が未熟だからではなく、初めから科学の問いではないからである。\n\nこの区別を欠いたまま議論が進むと、二つの不幸が生じる。一つは、専門家が、自らの知識の及ばない判断まで背負わされることである。許容できるか否かを「科学的に」答えるよう迫られた専門家は、自分の価値観を、知らず知らずのうちに数値の衣に包んで差し出すことになる。もう一つは、市民の異議が、すべて無知として片付けられることである。なぜ私たちの地域だけがその危険を負うのか、と問う人に対して、確率の低さをどれほど丁寧に説明しても、答えたことにはならない。説明が足りないのではない。<u>答える問いを取り違えている</u>のである。\n\nしたがって、専門家を信頼するとは、すべてを任せることではない。どこまでが知識によって答えられ、どこからが皆で決めるべきことなのか。その線を引く作業に、専門家と市民とが、ともに加わることである。線の位置は、あらかじめ定まってはいない。害の大きさを見積もる段階にさえ、何を「害」として数えるかという判断が、すでに忍び込んでいるからだ。\n\n断っておけば、これは、知識の問題まで多数決で決めてよいという話ではない。ある物質に毒性があるかどうかは、賛成の手が何本挙がろうと変わらない。市民の声を重んじるという名目で、都合の悪い事実を「一つの意見」に格下げすることは、専門家にすべてを委ねることと同じくらい、あの境目を見失わせる。",
       "options": [
-        "大きな出来事に対する個人の思いが、書かれていなかったから",
-        "いつ、どこで書かれたものなのか、はっきりしなかったから",
-        "同じような内容の日記が、ほかにも数多く残っていたから",
-        "天気についての記録に、不正確なところが多かったから"
+        "生じる恐れのある害を、受け入れてよいかどうか",
+        "害が生じる確率が、条件によってどう変わるか",
+        "少量を長期間摂取した場合に、害が生じるかどうか",
+        "ある物質に毒性があるという結論が、確かかどうか"
       ],
       "answer": 0,
-      "explain": "The writer was hoping to find out how ordinary people felt about the great events of the time, and all they got was weather and farm work. The researcher says there's no other record like it, so it wasn't a common kind of diary."
+      "explain": "Science can say how likely harm is under given conditions. Whether that's acceptable depends on who benefits and who carries the risk, and no number tells you that. The other three are all questions about facts."
     },
     {
       "id": "n1c-r-12",
       "section": "reading",
       "type": "long-passage",
-      "stem": "資料を残すか捨てるかを決めることについて、筆者はどう考えているか。",
-      "passage": "古い農家の納屋から、百冊を超える日記が見つかった。明治の終わりから昭和の中ごろまで、親子二代にわたって書き継がれたものである。市の資料館で働く私は、その整理を任された。\n\n初めのうち、作業は退屈だった。「晴れ。北風強し。麦踏み」「曇り、のち雨。梅、三輪咲く」。どのページを開いても、天気と農作業のことしか書かれていない。戦争が始まった日も、終わった日も、いつもと同じような一行があるだけである。歴史の大きな出来事を、ごく普通の人がどう受け止めたのか。そうした証言を期待していた私は、正直なところ落胆し、上司に「資料としての価値は低いと思います」と報告した。\n\n事情が変わったのは、二年後である。大学で気候の移り変わりを研究しているという人が訪ねてきて、日記を見るなり声を上げた。梅の開花、最初の霜、川の氷が解けた日。それが四十年以上、同じ場所で、ほとんど一日も欠かさず記録されている。この地域で、これほど長く続いた記録は、ほかに見つかっていないという。私が「何も書かれていない」と見なしたものは、別の目で見れば、二度と手に入らない宝の山だったのだ。\n\nこの経験は、私の仕事に対する考え方を変えた。資料を残すか捨てるかを決めるとき、私たちは、今の自分に価値がわかるかどうかを基準にしがちである。しかし、未来の人が何を知りたがるかを、今の私たちが知ることはできない。日記を書いた親子にしても、自分の書いた「梅、三輪」が、百年近くも後に役立つなどとは、夢にも思わなかったに違いない。\n\nとはいえ、何もかも残すわけにはいかない。棚の広さにも、人手にも限りがある。選ばなければならない以上、間違いは避けられない。ならばせめて、「価値がない」と言い切る前に、「私には、まだ価値がわからない」と言い直してみる。たったそれだけのことで、ごみ箱に向かう手が、一瞬止まることがあるのだ。\n\n今、あの日記を読み返すと、退屈どころか、胸に迫るものを感じる。戦争が終わった日のページには、こうある。「晴れ。暑し。稲の花咲く」。何が起ころうと、田を見回り、空を見上げ、それを書き留めてから眠る。その動じない一行の中に、私が最初に探していた「普通の人の証言」は、実は、初めから書かれていたのかもしれない。",
+      "stem": "「答える問いを取り違えている」とあるが、どういうことか。",
+      "passage": "ある物質をどれだけ摂取すれば健康に害が及ぶか。この問いに答えるのは科学者の仕事である。では、その物質をどこまで許容するか。こちらの問いもまた、しばしば科学者に委ねられる。「専門家が安全だと言っているのだから」という言い方は、二つの問いの間に境目があることを、語る側にも聞く側にも忘れさせてしまう。\n\nしかし、境目は確かにある。科学が示すことができるのは、ある条件のもとで、どのような結果が、どの程度の確からしさで生じるか、までである。仮に、生涯に百万人に一人の割合で害が生じるという数値が得られたとして、それを「無視してよい」と見なすか、「一人でも多すぎる」と見なすかは、数値のどこにも書かれていない。そこには、得られる便益をだれが受け取り、害をだれが引き受けるのか、引き受ける者はそれを自ら選んだのか、といった問いが絡んでいる。これらは、計算の精度をいくら高めても解けない。解けないのは、科学が未熟だからではなく、初めから科学の問いではないからである。\n\nこの区別を欠いたまま議論が進むと、二つの不幸が生じる。一つは、専門家が、自らの知識の及ばない判断まで背負わされることである。許容できるか否かを「科学的に」答えるよう迫られた専門家は、自分の価値観を、知らず知らずのうちに数値の衣に包んで差し出すことになる。もう一つは、市民の異議が、すべて無知として片付けられることである。なぜ私たちの地域だけがその危険を負うのか、と問う人に対して、確率の低さをどれほど丁寧に説明しても、答えたことにはならない。説明が足りないのではない。<u>答える問いを取り違えている</u>のである。\n\nしたがって、専門家を信頼するとは、すべてを任せることではない。どこまでが知識によって答えられ、どこからが皆で決めるべきことなのか。その線を引く作業に、専門家と市民とが、ともに加わることである。線の位置は、あらかじめ定まってはいない。害の大きさを見積もる段階にさえ、何を「害」として数えるかという判断が、すでに忍び込んでいるからだ。\n\n断っておけば、これは、知識の問題まで多数決で決めてよいという話ではない。ある物質に毒性があるかどうかは、賛成の手が何本挙がろうと変わらない。市民の声を重んじるという名目で、都合の悪い事実を「一つの意見」に格下げすることは、専門家にすべてを委ねることと同じくらい、あの境目を見失わせる。",
       "options": [
-        "価値を見分けられる専門家が来るまで、判断を待つべきだ。",
-        "未来の人が困らないように、見つかった資料はすべて残すべきだ。",
-        "間違いをなくすために、だれもが納得する基準を作るべきだ。",
-        "自分に価値がわからないだけかもしれないと、意識することが大切だ。"
+        "市民が専門用語の意味を尋ねているのに、別の専門用語で説明している。",
+        "市民が害の大きさを尋ねているのに、便益ばかりを説明している。",
+        "市民が確率の根拠を求めているのに、結論だけを伝えている。",
+        "市民が負担の偏りを問題にしているのに、確率の低さを説明している。"
       ],
       "answer": 3,
-      "explain": "Instead of \"it's worthless\", the writer tries to say \"I can't see its worth yet\". They admit there isn't room to keep everything, and that you're bound to get some of it wrong."
+      "explain": "People are asking why only their area has to carry the risk, and that's about fairness. Telling them how small the risk is, however patiently, answers a question they didn't ask."
     },
     {
       "id": "n1c-r-13",
       "section": "reading",
       "type": "long-passage",
-      "stem": "「初めから書かれていたのかもしれない」とあるが、どういう意味か。",
-      "passage": "古い農家の納屋から、百冊を超える日記が見つかった。明治の終わりから昭和の中ごろまで、親子二代にわたって書き継がれたものである。市の資料館で働く私は、その整理を任された。\n\n初めのうち、作業は退屈だった。「晴れ。北風強し。麦踏み」「曇り、のち雨。梅、三輪咲く」。どのページを開いても、天気と農作業のことしか書かれていない。戦争が始まった日も、終わった日も、いつもと同じような一行があるだけである。歴史の大きな出来事を、ごく普通の人がどう受け止めたのか。そうした証言を期待していた私は、正直なところ落胆し、上司に「資料としての価値は低いと思います」と報告した。\n\n事情が変わったのは、二年後である。大学で気候の移り変わりを研究しているという人が訪ねてきて、日記を見るなり声を上げた。梅の開花、最初の霜、川の氷が解けた日。それが四十年以上、同じ場所で、ほとんど一日も欠かさず記録されている。この地域で、これほど長く続いた記録は、ほかに見つかっていないという。私が「何も書かれていない」と見なしたものは、別の目で見れば、二度と手に入らない宝の山だったのだ。\n\nこの経験は、私の仕事に対する考え方を変えた。資料を残すか捨てるかを決めるとき、私たちは、今の自分に価値がわかるかどうかを基準にしがちである。しかし、未来の人が何を知りたがるかを、今の私たちが知ることはできない。日記を書いた親子にしても、自分の書いた「梅、三輪」が、百年近くも後に役立つなどとは、夢にも思わなかったに違いない。\n\nとはいえ、何もかも残すわけにはいかない。棚の広さにも、人手にも限りがある。選ばなければならない以上、間違いは避けられない。ならばせめて、「価値がない」と言い切る前に、「私には、まだ価値がわからない」と言い直してみる。たったそれだけのことで、ごみ箱に向かう手が、一瞬止まることがあるのだ。\n\n今、あの日記を読み返すと、退屈どころか、胸に迫るものを感じる。戦争が終わった日のページには、こうある。「晴れ。暑し。稲の花咲く」。何が起ころうと、田を見回り、空を見上げ、それを書き留めてから眠る。その動じない一行の中に、私が最初に探していた「普通の人の証言」は、実は、初めから書かれていたのかもしれない。",
+      "stem": "専門家と市民の関係について、筆者はどう考えているか。",
+      "passage": "ある物質をどれだけ摂取すれば健康に害が及ぶか。この問いに答えるのは科学者の仕事である。では、その物質をどこまで許容するか。こちらの問いもまた、しばしば科学者に委ねられる。「専門家が安全だと言っているのだから」という言い方は、二つの問いの間に境目があることを、語る側にも聞く側にも忘れさせてしまう。\n\nしかし、境目は確かにある。科学が示すことができるのは、ある条件のもとで、どのような結果が、どの程度の確からしさで生じるか、までである。仮に、生涯に百万人に一人の割合で害が生じるという数値が得られたとして、それを「無視してよい」と見なすか、「一人でも多すぎる」と見なすかは、数値のどこにも書かれていない。そこには、得られる便益をだれが受け取り、害をだれが引き受けるのか、引き受ける者はそれを自ら選んだのか、といった問いが絡んでいる。これらは、計算の精度をいくら高めても解けない。解けないのは、科学が未熟だからではなく、初めから科学の問いではないからである。\n\nこの区別を欠いたまま議論が進むと、二つの不幸が生じる。一つは、専門家が、自らの知識の及ばない判断まで背負わされることである。許容できるか否かを「科学的に」答えるよう迫られた専門家は、自分の価値観を、知らず知らずのうちに数値の衣に包んで差し出すことになる。もう一つは、市民の異議が、すべて無知として片付けられることである。なぜ私たちの地域だけがその危険を負うのか、と問う人に対して、確率の低さをどれほど丁寧に説明しても、答えたことにはならない。説明が足りないのではない。<u>答える問いを取り違えている</u>のである。\n\nしたがって、専門家を信頼するとは、すべてを任せることではない。どこまでが知識によって答えられ、どこからが皆で決めるべきことなのか。その線を引く作業に、専門家と市民とが、ともに加わることである。線の位置は、あらかじめ定まってはいない。害の大きさを見積もる段階にさえ、何を「害」として数えるかという判断が、すでに忍び込んでいるからだ。\n\n断っておけば、これは、知識の問題まで多数決で決めてよいという話ではない。ある物質に毒性があるかどうかは、賛成の手が何本挙がろうと変わらない。市民の声を重んじるという名目で、都合の悪い事実を「一つの意見」に格下げすることは、専門家にすべてを委ねることと同じくらい、あの境目を見失わせる。",
       "options": [
-        "筆者が読み落としていたページに、戦争についての感想が書かれていた。",
-        "戦争に対する批判の気持ちが、天気の言葉に隠して書かれていた。",
-        "何があっても変わらず暮らす姿に、普通の人の受け止め方が表れていた。",
-        "日記を書いた親子は、後に研究に使われることを予想して書いていた。"
+        "専門家の判断には価値観が混じるので、なるべく頼らないほうがよい。",
+        "専門家の間で見解が分かれたときは、市民の多数決で決めるべきだ。",
+        "知識で答えられることと皆で決めることの境を、ともに考えるべきだ。",
+        "市民が正しい知識を身につければ、専門家との対立はなくなる。"
       ],
       "answer": 2,
-      "explain": "Going round the fields and writing down one line, even on the day the war ended, tells you how these people lived through it. The writer sees it in that plain line itself, not in a hidden message or a missed page."
+      "explain": "The writer wants experts and citizens to draw that line together. The closing paragraph rules out voting on facts, and the idea that people only object because they don't know enough is one of the two misfortunes described."
     },
     {
       "id": "n1c-r-14",
@@ -788,7 +788,7 @@
         "客を相手にする仕事なら、ある程度はやむを得ない。"
       ],
       "answer": 0,
-      "explain": "The writer says it only smooths things over and wears the words out. The shop assistant who keeps saying sorry to an unreasonable customer is an example of that, not something they accept."
+      "explain": "The writer says it only smooths things over and wears the words out. The store clerk who keeps saying sorry to an unreasonable customer is an example of that, not something they accept."
     },
     {
       "id": "n1c-r-16",
@@ -827,12 +827,12 @@
       "stem": "撮影と鑑賞の関係について、AとBはどのように考えているか。",
       "passage": "A\n近年、展示作品の撮影を認める美術館が増えている。来館者が写真を広めれば宣伝になり、これまで縁のなかった人を呼び込めるという。その効果は否定しない。だが、先日訪れた展覧会では、多くの人が、作品に目を向けるより先に携帯を構え、撮り終えると次へ移っていった。写真に収めたことで、見たつもりになっているのだ。作品の前で立ち止まり、じっくりと向き合うという、美術館でしか味わえない体験が損なわれては、元も子もない。撮影を認めるとしても、せめて曜日や場所を限るべきではないか。\n\nB\n美術館での撮影には、鑑賞の妨げになるという批判が根強い。確かに、撮影の音や人の動きが気になるという声はもっともで、照明の使用を禁じるなど、一定の決まりは必要だろう。しかし、撮ることと見ることは、必ずしも対立しない。私は、気に入った作品の細部を撮ろうとして初めて、筆の跡の荒々しさに気づいたことがある。家で写真を見返すうちに、もう一度実物を見たくなり、足を運んだこともある。鑑賞の仕方は人それぞれであり、美術館がその形を一つに定めるべきではあるまい。",
       "options": [
-        "Aは撮影すると鑑賞がおろそかになると考え、Bは撮影が鑑賞を深めることもあると考えている。",
         "AもBも、撮影する人と鑑賞する人の入場日を、別々に分けるべきだと考えている。",
         "Aは撮影が鑑賞のきっかけになると考え、Bは撮影はほかの人の鑑賞を妨げるだけだと考えている。",
-        "AもBも、撮影した写真を見返すことで、作品をより深く鑑賞できると考えている。"
+        "AもBも、撮影した写真を見返すことで、作品をより深く鑑賞できると考えている。",
+        "Aは撮影すると鑑賞がおろそかになると考え、Bは撮影が鑑賞を深めることもあると考えている。"
       ],
-      "answer": 0,
+      "answer": 3,
       "explain": "A saw people snap a picture and walk off without looking. B spotted the rough brushwork only because they were trying to take a photo, so for B the two can go together."
     },
     {
@@ -877,7 +877,7 @@
         },
         {
           "voice": "A",
-          "text": "東和産業さんの件、来月から担当をお願いするけど、引き継ぎは進んでいますか。"
+          "text": "瀬戸野産業さんの件、来月から担当をお願いするけど、引き継ぎは進んでいますか。"
         },
         {
           "voice": "B",
@@ -1145,27 +1145,31 @@
         },
         {
           "voice": "A",
-          "text": "聞いたよ。前の会社に戻るんだって？今よりいい給料を出すって言われたとか？"
+          "text": "聞いたよ。前の会社に戻るんだって？"
         },
         {
           "voice": "B",
-          "text": "いや、むしろ少し下がるんだ。"
+          "text": "うん。一度外に出てみて、つくづくわかったんだ。私がやりたかったのは、企画を立てることじゃなくて、お客さんの声を聞きながら物を作ることだったんだって。"
         },
         {
           "voice": "A",
-          "text": "えっ、じゃあ、今の職場の人と、うまくいっていなかったの？"
+          "text": "それ、今の会社ではできないの？"
         },
         {
           "voice": "B",
-          "text": "そんなことないよ。みんなよくしてくれるし、残業だって前より少ない。ただ、一度外に出てみて、自分がやりたかったのは、企画を立てることより、お客さんの声を聞きながら物を作ることだったんだって、つくづくわかってね。前のところなら、それができるから。"
+          "text": "部署が違うからね。異動の希望も出してみたけど、何年先になるかわからないって。"
         },
         {
           "voice": "A",
-          "text": "なるほど。離れてみて、初めて見えたわけだ。"
+          "text": "でも、もったいない気もするな。今の会社、給料もいいし、残業も少ないんでしょう？"
         },
         {
           "voice": "B",
-          "text": "まあ、家から近いっていうのも、ありがたいけどね。"
+          "text": "そうなんだよ。職場の人も、いい人ばかりだしね。戻ったら、給料は下がる、帰りは遅くなる。家から近くなるのだけが救いかな。"
+        },
+        {
+          "voice": "A",
+          "text": "それでも戻るんだから、よっぽどだね。"
         },
         {
           "voice": "N",
@@ -1179,7 +1183,7 @@
         "今の職場の人と合わないから"
       ],
       "answer": 0,
-      "explain": "They found out that what they really love is making things while talking to customers, and the old job lets them do that. Living nearby is only a bonus, and the pay's actually lower."
+      "explain": "What they really love is making things while talking to customers, and their current company can't offer that. They like the people there and earn more, so going back costs them something. Being closer to home is just a small comfort."
     },
     {
       "id": "n1c-h-07",
@@ -1251,7 +1255,7 @@
         "専門用語を使いすぎること"
       ],
       "answer": 0,
-      "explain": "If the writer hasn't decided what they want to say, no amount of polishing will fix it. Long sentences and jargon are problems too, but they're quick to put right."
+      "explain": "If the writer hasn't decided what they want to say, no amount of polishing will fix it. Long sentences and jargon are problems too, but they're quick to fix."
     },
     {
       "id": "n1c-h-09",
@@ -1299,7 +1303,7 @@
         "着物を着る機会が増えるから"
       ],
       "answer": 2,
-      "explain": "For one hour a week, they can leave work and their phone at the door. The kimono's why they started, not why they've kept going."
+      "explain": "Once a week, they can leave work and their phone at the door. The kimono's why they started, not why they've kept going."
     },
     {
       "id": "n1c-h-10",
@@ -1317,15 +1321,23 @@
         },
         {
           "voice": "B",
-          "text": "ええ。正直に申しますと、計算もしてみたんです。人件費は、確かに大幅に下がります。ただ、うちの靴は、職人と設計の担当者が、毎日顔を突き合わせて直していくんです。ここをほんの少し削ろうか、なんて言いながらね。それを、海を隔ててやろうとすると、どうしても無理が出る。質が落ちてしまっては、うちの靴ではなくなってしまいますから。"
+          "text": "うちの靴は、職人と設計の担当者が、毎日顔を突き合わせて直していくんです。ここをほんの少し削ろうか、なんて言いながらね。海を隔ててしまうと、それができません。できなければ、もう、うちの靴ではなくなってしまいますから。"
         },
         {
           "voice": "A",
-          "text": "地元からの支援も厚いそうですね。"
+          "text": "費用の面では、かなり厳しいのではありませんか。"
         },
         {
           "voice": "B",
-          "text": "ありがたいことです。でも、それは、残ると決めたあとの話でしてね。"
+          "text": "ええ、計算もしてみましたよ。移せば、三割は下がる。銀行からも、ずいぶん勧められました。"
+        },
+        {
+          "voice": "A",
+          "text": "職人さんの反応は、いかがでしたか。"
+        },
+        {
+          "voice": "B",
+          "text": "それが、行けと言われれば行きますよ、なんて言う若い人もいましてね。あれには驚きました。町からも、今では支援をいただいていますが、それは、残ると決めたあとの話です。"
         },
         {
           "voice": "N",
@@ -1339,7 +1351,7 @@
         "離れて作ると、靴の質を保てないから"
       ],
       "answer": 3,
-      "explain": "The makers and the designers fix each shoe together, face to face, and that can't be done from overseas. It would have been a lot cheaper, and the local support only came after they'd decided to stay."
+      "explain": "The makers and the designers fix each shoe together, face to face, and that can't be done from overseas. Moving would have cut costs by thirty percent, some of the makers were willing to go, and the town's support only came after they'd decided to stay."
     },
     {
       "id": "n1c-h-11",
@@ -1499,12 +1511,12 @@
       ],
       "spokenOptions": true,
       "options": [
-        "部長なら、もう手をたたいて喜んでいたよ。",
+        "うん、部長に報告したら、すぐに動いてくれたよ。",
         "そうだね。今日のうちに、先方と話してみるよ。",
-        "うん、部長はずいぶん耳がいいからね。"
+        "そうだね。部長の指示があるまで、待っていようか。"
       ],
       "answer": 1,
-      "explain": "耳に入る is for news that reaches someone, and 手を打つ is to do something about a problem. So you say what you'll do today. It isn't about hearing well or clapping."
+      "explain": "耳に入る is for news that reaches someone, and 手を打つ is to do something about a problem. So they want you to act before the boss hears, and you say what you'll do today. In the other replies, the boss already knows or has to step in first."
     },
     {
       "id": "n1c-h-17",
@@ -1521,10 +1533,10 @@
       "options": [
         "いや、だれにも予想できなかったことですよ。",
         "さすがですね。お見事な読みでした。",
-        "ええ、甘いものは、少し控えたほうがいいですね。"
+        "では、私の判断が甘かったとおっしゃるんですか。"
       ],
       "answer": 0,
-      "explain": "見通しが甘い means they were too optimistic, and they're admitting it. So you tell them nobody could have known. お見事な読み would praise them for getting it right."
+      "explain": "見通しが甘い means they were too optimistic, and they're admitting it about themselves. So you tell them nobody could have known. お見事な読み praises them for getting it right, and 私の判断が takes it as criticism of you."
     },
     {
       "id": "n1c-h-18",
@@ -1554,17 +1566,17 @@
       "script": [
         {
           "voice": "A",
-          "text": "この見積もりなんですが、もう少し何とかなりませんかね。"
+          "text": "この見積もりなんですが、もう一声お願いできませんかね。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "ええ、もう少しで間違いを見落とすところでした。",
+        "助かります。それなら、上司も納得すると思います。",
         "申し訳ありません。これが精いっぱいでして。",
-        "ええ、何とかなって、ほっとしましたよ。"
+        "では、もう少し高くさせていただきます。"
       ],
       "answer": 1,
-      "explain": "もう少し何とかなりませんか is a soft way to ask for a lower price, so you say you can't go any further. 何とかなって would mean it's already been sorted out."
+      "explain": "もう一声 asks for one more step down in price, so you say you can't go any further. 助かります is what the customer would say if you did, and raising the price goes the wrong way."
     },
     {
       "id": "n1c-h-20",
@@ -1580,11 +1592,11 @@
       "spokenOptions": true,
       "options": [
         "ええ、何度言っても忘れてしまいますからね。",
-        "ええ、もっとゆっくり食べたほうがいいですね。",
+        "ええ、あの人の説明は、本当にわかりやすいですからね。",
         "ええ、一度教えれば、すぐ覚えますからね。"
       ],
       "answer": 2,
-      "explain": "飲み込みが早い means they pick things up fast. 飲み込む is also \"to swallow\", but this is about learning, and 助かる tells you it's praise."
+      "explain": "飲み込みが早い means they pick things up fast, and 助かる tells you it's praise. あの人の説明は has it the wrong way around: Nishida is new, so they're the one being taught."
     },
     {
       "id": "n1c-h-21",
@@ -1601,10 +1613,10 @@
       "options": [
         "はい、午後には拝見できると思います。",
         "はい、ご確認くださって結構です。",
-        "はい、手なら、先ほどきれいに洗いました。"
+        "いえ、急ぎませんので、いつでも結構ですよ。"
       ],
       "answer": 0,
-      "explain": "お手すきの時 means \"when you've got a moment\", so you say when you'll look at it. ご確認くださって結構です tells them to check it, but they're asking you."
+      "explain": "お手すきの時 means \"when you've got a moment\", so you say when you'll look at it. ご確認くださって結構です tells them to check it, and 急ぎませんので is what the person asking would say."
     },
     {
       "id": "n1c-h-22",
@@ -1684,7 +1696,7 @@
         "それなら、来週までゆっくりお読みください。"
       ],
       "answer": 1,
-      "explain": "They don't say it outright, but they'd like the book back. So you say sorry and promise to bring it. The other two sound as if it's your book."
+      "explain": "They don't say it outright, but they'd like the book back. So you say sorry and promise to bring it. いつでもお貸しします and ゆっくりお読みください sound as if it's your book."
     },
     {
       "id": "n1c-h-26",
@@ -1699,12 +1711,12 @@
       ],
       "spokenOptions": true,
       "options": [
-        "何ですか。気になることがあれば、おっしゃってください。",
-        "わかりました。では、いつ取り立てに伺いましょうか。",
+        "何でしょうか。気になることがあれば、おっしゃってください。",
+        "わかりました。では、さっそく会議で大きく取り上げましょう。",
         "そうですか。そんなに大変なことになっているんですか。"
       ],
       "answer": 0,
-      "explain": "They say it's nothing much, but they're clearly about to mention something, so you ask what it is. 取り立てに行く is to go and collect a debt, and that's a different 取り立てる."
+      "explain": "取り立てて〜ほどのことでもない means it's nothing worth making a point of, but they're clearly about to mention something, so you ask what it is. The other replies treat it as a big deal before hearing it."
     },
     {
       "id": "n1c-h-27",
@@ -1773,7 +1785,7 @@
         "菓子作りの教室を開く"
       ],
       "answer": 2,
-      "explain": "Younger customers feel awkward asking for just one, so they'll wrap them singly and put them out at the front. The owner won't post them because they don't taste as good the next day."
+      "explain": "Younger customers feel awkward asking for just one, so they'll wrap them singly and put them out at the front. The owner won't ship them because they don't taste as good the next day."
     },
     {
       "id": "n1c-h-28",

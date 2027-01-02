@@ -7,7 +7,7 @@
       "type": "kanji-reading",
       "stem": "父は小さな会社を<u>経営</u>している。",
       "options": [
-        "けえい",
+        "けいい",
         "きょうえい",
         "けいえい",
         "けいよう"
@@ -24,7 +24,7 @@
         "ひょうめん",
         "おもてめん",
         "ひょうづら",
-        "ひょうも"
+        "ひょめん"
       ],
       "answer": 0,
       "explain": "表面 is ひょうめん, a surface. On its own, 表 is おもて, but here both kanji use their Chinese-style readings."
@@ -111,7 +111,7 @@
         "間経"
       ],
       "answer": 2,
-      "explain": "かんけい, a connection, is 関係. 間 is かん too, and it's got a gate as well, but it means the space or time between things."
+      "explain": "かんけい, a connection, is 関係. 間 is かん too, and it has a gate in it too, but it means the space or time between things."
     },
     {
       "id": "n3b-l-09",
@@ -251,7 +251,7 @@
         "ふいて"
       ],
       "answer": 1,
-      "explain": "箱に つめる means to pack things into a box. まぜる, to mix, can take に as well, but you don't mix sweets into a box."
+      "explain": "箱に つめる means to pack things into a box. まぜる, to mix, can take に as well, but you don't mix candy into a box."
     },
     {
       "id": "n3b-l-19",
@@ -363,7 +363,7 @@
         "このかばんはぬるいので、子どもでも持てる。"
       ],
       "answer": 0,
-      "explain": "ぬるい is for liquids that have gone lukewarm when you wanted them hot or cold. A jumper is あたたかい, a voice is 小さい, and a bag is 軽い."
+      "explain": "ぬるい is for liquids that have gone lukewarm when you wanted them hot or cold. A sweater is あたたかい, a voice is 小さい, and a bag is 軽い."
     },
     {
       "id": "n3b-l-27",
@@ -377,7 +377,7 @@
         "駅前に大きなデパートが発生して、便利になった。"
       ],
       "answer": 2,
-      "explain": "発生する is for things like accidents, fires and problems. A baby's born (生まれる), a new camera goes on sale (発売される), and a shop opens (開店する)."
+      "explain": "発生する is for things like accidents, fires and problems. A baby's born (生まれる), a new camera goes on sale (発売される), and a store opens (開店する)."
     },
     {
       "id": "n3b-l-28",
@@ -461,7 +461,7 @@
         "にとって"
       ],
       "answer": 3,
-      "explain": "〜にとって means \"for\" someone, the way they see it. に対して means \"towards\" or \"in contrast to\", so it can't tell you how someone feels about a thing."
+      "explain": "〜にとって means \"for\" someone, the way they see it. に対して marks who or what an action or feeling is aimed at. It doesn't mark whose point of view it is, and that's what you need here."
     },
     {
       "id": "n3b-l-34",
@@ -559,7 +559,7 @@
         "飽きる"
       ],
       "answer": 3,
-      "explain": "この映画は 何度 見ても 飽きる ことが ない。 \"I never get tired of this film, however many times I watch it.\" ことが ない follows 飽きる, so 飽きる is on the star."
+      "explain": "この映画は 何度 見ても 飽きる ことが ない。 \"I never get tired of this movie, however many times I watch it.\" ことが ない follows 飽きる, so 飽きる is on the star."
     },
     {
       "id": "n3b-l-41",
@@ -573,7 +573,7 @@
         "していた"
       ],
       "answer": 2,
-      "explain": "弟に、 大切に していた カップを 割られて しまった。 \"My little brother went and broke my favourite cup.\" 大切に していた tells you which カップ, and カップ is what got 割られて. So カップを is on the star."
+      "explain": "弟に、 大切に していた カップを 割られて しまった。 \"My little brother went and broke my favorite cup.\" 大切に していた tells you which カップ, and カップ is what got 割られて. So カップを is on the star."
     },
     {
       "id": "n3b-l-42",
@@ -643,9 +643,9 @@
       "passage": "みどりマンションにお住まいの皆様\n\n水道工事のお知らせ\n\n九月十日（火）の午前九時から正午まで、水道の工事を行います。この間は、水が出ません。必要な方は、前の日までに水をためておいてください。電気とガスは、いつもどおり使えます。\n工事が終わってすぐは、水が茶色くなることがあります。しばらく水を出して、きれいになってからお使いください。\n\n管理人　（電話　内線一番）",
       "options": [
         "水をしばらく出したままにする。",
-        "管理人に電話をする。",
-        "ふろに水をためておく。",
-        "ガスを止める。"
+        "管理人に電話をして、様子を聞く。",
+        "ふろに水をたっぷりためておく。",
+        "ガスが使えるかどうか確かめる。"
       ],
       "answer": 0,
       "explain": "The notice says to run the water for a while before you use it, because it might come out brown at first. You store water before the work starts, not after it's finished."
@@ -672,9 +672,9 @@
       "stem": "このメールを読んだ人が、金曜日までにしなければならないことは何か。",
       "passage": "三年二組の皆さん\n\nお元気ですか。前にお知らせしたクラス会ですが、三月二十日の午後六時からに決まりました。\n今週の金曜日までに、来られるかどうかを、このメールに返信して教えてください。人数が決まったら、私が店を予約します。\n会費は四千円ぐらいの予定です。当日、店で集めます。高校時代の写真を持っている人は、ぜひ当日持ってきてください。\n\n西田",
       "options": [
-        "お金を払う。",
+        "会費の四千円を払う。",
         "店を予約する。",
-        "思い出の写真を送る。",
+        "高校時代の写真を西田さんに送る。",
         "出席するかどうかを知らせる。"
       ],
       "answer": 3,
@@ -704,8 +704,8 @@
       "options": [
         "その日のことを考えながら、落ち着いて過ごす時間",
         "携帯電話で、その日の予定を確かめる時間",
-        "遅刻しないように、急いで準備をする時間",
-        "祖父と、その日にすることを話す時間"
+        "遅刻しないように、急いで朝の準備をする時間",
+        "祖父と電話をして、その日にすることを話し合う時間"
       ],
       "answer": 0,
       "explain": "While they wind the watch, the writer thinks about the day ahead and feels calm. Checking the phone and rushing out was what mornings used to be like."
@@ -738,7 +738,7 @@
         "ほかのレジが込むと思ったから"
       ],
       "answer": 3,
-      "explain": "They were worried that the queues at the other tills would get longer. The text only mentions chatting with customers later, as a nice change that came out of it."
+      "explain": "They were worried that the lines at the other registers would get longer. The text only mentions chatting with customers later, as a nice change that came out of it."
     },
     {
       "id": "n3b-r-08",
@@ -753,7 +753,7 @@
         "店員が前より急いで仕事をするようになったから"
       ],
       "answer": 2,
-      "explain": "The slower customers moved to the slow till, so the others sped up. There weren't fewer customers. The shop didn't add a till to speed things up either. It just changed one it already had."
+      "explain": "The slower customers moved to the slow register, so the others sped up. There weren't fewer customers. The store didn't add a register to speed things up either. It just changed one it already had."
     },
     {
       "id": "n3b-r-09",
@@ -768,7 +768,7 @@
         "店員は、仕事中に客と話さないほうがいい。"
       ],
       "answer": 0,
-      "explain": "The last paragraph says customers want more from a shop than speed. The writer agrees that speed is useful, so making every till slow goes too far."
+      "explain": "The last paragraph says customers want more from a store than speed. The writer agrees that speed is useful, so making every register slow goes too far."
     },
     {
       "id": "n3b-r-10",
@@ -798,7 +798,7 @@
         "言葉と一緒に、自分らしさも隠していたこと"
       ],
       "answer": 3,
-      "explain": "The writer realised they hadn't only hidden their dialect. They'd also hidden the side of themselves that jokes and gets angry. The friend doesn't say anything about their own home town."
+      "explain": "The writer realized they hadn't only hidden their dialect. They'd also hidden the side of themselves that jokes and gets angry. The friend doesn't say anything about their own home town."
     },
     {
       "id": "n3b-r-12",
@@ -1099,7 +1099,7 @@
         "あしたの夕方、病院に行く"
       ],
       "answer": 2,
-      "explain": "There's nothing left today, and the patient's working tomorrow evening, so they take half past nine tomorrow morning. Three and five o'clock today are just times they ask about."
+      "explain": "There's nothing left today, and the patient's working tomorrow evening, so they take nine thirty tomorrow morning. Three and five o'clock today are just times they ask about."
     },
     {
       "id": "n3b-h-06",
@@ -1186,8 +1186,8 @@
       ],
       "options": [
         "短くて読みやすいところ",
-        "絵がたくさんあるところ",
-        "最後が意外なところ",
+        "途中に絵がたくさん入っているところ",
+        "最後が予想と違って意外なところ",
         "出てくる人が自分に似ているところ"
       ],
       "answer": 3,
@@ -1233,23 +1233,27 @@
         },
         {
           "voice": "A",
-          "text": "お休みが、月曜日から水曜日に変わるんですね。働く人が足りないんですか。"
+          "text": "お休みが、月曜日から水曜日に変わるんですね。"
         },
         {
           "voice": "B",
-          "text": "いえ、おかげさまで、人は足りているんです。"
+          "text": "ええ。裏に会社のビルができてから、月曜日に買いに来てくださる方が増えたんですよ。閉まっていて残念だ、と言われることが多くて。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、隣の花屋さんが水曜日休みだから、それに合わせるんですか。"
+          "text": "そうですか。水曜日だと、隣の花屋さんと同じですね。"
         },
         {
           "voice": "B",
-          "text": "ああ、そういえば同じですね。偶然です。実は、裏に会社のビルができて、月曜日にパンを買いに来てくださる方が増えたんです。閉まっていて残念だと、よく言われまして。"
+          "text": "そうなんです。決めてから気がつきました。野菜を届けてくれる農家の方も、そのほうが都合がいいと喜んでいましたよ。"
         },
         {
           "voice": "A",
-          "text": "なるほど。そういうことですか。"
+          "text": "へえ。働いている方も、水曜日のほうが休みやすいんですか。"
+        },
+        {
+          "voice": "B",
+          "text": "うーん、それは人によりますね。"
         },
         {
           "voice": "N",
@@ -1257,13 +1261,13 @@
         }
       ],
       "options": [
-        "働く人が足りないから",
+        "働く人が休みやすくなるから",
         "近くの店と休みの日を合わせるから",
-        "店の中を新しくするから",
+        "農家の人に頼まれたから",
         "月曜日に客が多く来るようになったから"
       ],
       "answer": 3,
-      "explain": "A new office building nearby means lots of customers on Mondays, so the shop's going to open then and close on Wednesdays. Being short of staff is only the customer's guess."
+      "explain": "The reason comes first: since an office building went up behind the shop, more people have wanted bread on Mondays. They only noticed afterward that the flower shop takes the same day off, and the farmer was pleased but never asked for the change."
     },
     {
       "id": "n3b-h-10",
@@ -1277,27 +1281,27 @@
         },
         {
           "voice": "A",
-          "text": "初めての海外旅行、どうでしたか。言葉は大丈夫でしたか。"
+          "text": "初めての海外旅行、どうでしたか。"
         },
         {
           "voice": "B",
-          "text": "ええ、店でもホテルでも、簡単な英語が通じました。"
+          "text": "楽しかったですよ。着いた日に空港でかばんが出てこなくて、二日も着替えなしで過ごしたのには困りましたが。"
         },
         {
           "voice": "A",
-          "text": "食べ物は口に合いましたか。"
+          "text": "それは大変でしたね。言葉は大丈夫でしたか。"
         },
         {
           "voice": "B",
-          "text": "何を食べてもおいしかったです。ただ、空港でかばんが出てこなくて。二日後にやっとホテルに届いたんです。それまで着替えがなくて、大変でした。"
+          "text": "英語は苦手なので心配していたんですが、店でもホテルでも、簡単な言葉で通じました。"
         },
         {
           "voice": "A",
-          "text": "それは困りますね。雨は降りませんでしたか。"
+          "text": "天気はどうでしたか。"
         },
         {
           "voice": "B",
-          "text": "最後の日だけです。その日は美術館にいたので、平気でした。"
+          "text": "最後の日は雨でした。でも、一日中美術館にいたので、平気でしたよ。食べ物も、何を食べてもおいしかったです。"
         },
         {
           "voice": "N",
@@ -1311,7 +1315,7 @@
         "食べ物が合わなかったこと"
       ],
       "answer": 1,
-      "explain": "The trouble was that their suitcase took two days to turn up. The language and the food were fine. It only rained on the last day, and they were in a museum then."
+      "explain": "The trouble was that their suitcase took two days to turn up, and they had nothing to change into. They were worried about the language, but simple words were enough. It rained on the last day, and they were in a museum then."
     },
     {
       "id": "n3b-h-11",
@@ -1392,8 +1396,8 @@
       ],
       "spokenOptions": true,
       "options": [
-        "写真のとり方を習いたい",
-        "写真を減らしたい",
+        "写真のとり方を教室で習うことにした",
+        "携帯電話の写真を減らすことにした",
         "家族の写真を部屋に飾るようにした",
         "古いカメラを売ることにした"
       ],
@@ -1433,7 +1437,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "こちらに座らせていただきます。",
+        "こちらにしばらく座らせていただきます。",
         "こちらに座ってもよろしいですか。",
         "こちらにおかけになってお待ちください。"
       ],
@@ -1488,7 +1492,7 @@
       "script": [
         {
           "voice": "A",
-          "text": "飲みに行きたいんですが、今日はちょっと用事があって。"
+          "text": "みんなと食事に行きたいんですが、今日はちょっと用事があって。"
         }
       ],
       "spokenOptions": true,
@@ -1534,11 +1538,11 @@
       "spokenOptions": true,
       "options": [
         "はい、おかげさまで、すっかり良くなりました。",
-        "はい、お大事になさってください。",
-        "はい、病院はすぐそこです。"
+        "はい、今日はどうぞお大事になさってくださいね。",
+        "はい、病院は駅のすぐそばにございます。"
       ],
       "answer": 0,
-      "explain": "They're asking how you are now, so you tell them you're better. お大事に is what you say to the person who's ill."
+      "explain": "They're asking how you are now, so you tell them you're better. お大事に is what you say to the person who's sick."
     },
     {
       "id": "n3b-h-21",
@@ -1553,7 +1557,7 @@
       ],
       "spokenOptions": true,
       "options": [
-        "ええ、駅からは近いですよ。",
+        "ええ、駅からは歩いて五分くらいですよ。",
         "はい、昨日買いました。",
         "すみません、あと五分で終わります。"
       ],

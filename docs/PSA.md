@@ -23,7 +23,7 @@ At the end of a lesson or an activity, use `psaBreak('station', 'street')`. It p
 
 ## A small trash moment inside a quest
 
-`client/litter-moments.js` has short scenes that can happen in the middle of something else: a wrapper in the wind (`wind`), an empty bottle with no bin (`nobin`), a full bin (`full`) and a friend with an empty can (`friend`). In a side quest's script, write:
+`client/litter-moments.js` has short scenes that can happen in the middle of something else: a wrapper in the wind (`wind`), an empty bottle with no trash can (`nobin`), a full trash can (`full`) and a friend with an empty can (`friend`). In a side quest's script, write:
 
 ```js
 await s.trash('wind');
@@ -52,18 +52,18 @@ Also put your files in `SHELL` in `client/sw.js` and raise its number. The lists
 ```js
 { id: 'my-one', topic: 'litter', form: 'poster', art: 'my-one', where: ['station'], facts: ['my-rule'],
   title: { en, ja }, alt: { en, ja },           // alt describes the picture
-  levels: { NEW: { lines: [[who, ja, en]], ask: { q: { en, ja }, o: [[ja, en], …], why: { en, ja } } }, N5: …, N4: …, N3: …, N2: …, N1: … } }
+  levels: { NEW: { lines: [[who, ja, en]], ask: { q: { en, ja }, o: [[ja, en], [ja, en, why, whyJa], …], why: { en, ja } } }, N5: …, N4: …, N3: …, N2: …, N1: … } }
 ```
 
 - Japanese inside English needs readings as well, written as `手伝[てつだ]います` without spaces. So do the titles of official pages in `src`.
-- The first answer in `o` is the right one. They're mixed up when they're shown.
+- The first answer in `o` is the right one. They're mixed up when they're shown. Every other answer ends with its own short reason, in English and in Japanese, and at least one of them should be tempting.
 - `who` is `''` when nobody in particular is speaking.
 - An `ad` has one line for each picture.
 - With no facts behind it, use `facts: []`. The sources then don't show.
 
 ### A fact
 
-`my-rule: { kind, place: [en, ja], en, ja, full, src: [title, url], on, phrase }`. `kind` is `nation` (a law for all of Japan), `law` (a local law), `rule`, `advice` or `number`. `ja` is for N4 and below, and `full` for N3 and above. `on` is the day you read the page, and `phrase` is the words on it that say so. Only use official pages.
+`my-rule: { kind, place: [en, ja], en, ja, full, src: [title, url], on, phrase }`. `kind` is `nation` (a law for all of Japan), `law` (a local ordinance), `rule`, `advice` or `number`. `ja` is for N4 and below, and `full` for N3 and above. `on` is the day you read the page, and `phrase` is the words on it that say so. Only use official pages.
 
 ### A story
 
@@ -74,13 +74,13 @@ Also put your files in `SHELL` in `client/sw.js` and raise its number. The lists
 - **A bad ending**: `{ end, sound, art, tone, lines, happened, why, facts, instead, mend }`. `tone` is `light`, `funny` or `serious`. It's explained under these headings: What happened, Why it matters, The rule, What to do instead.
 - **A good ending**: `{ end, sound, good: true, art, lines, happened, facts }`.
 
-`mend` is how to put it right: `{ art, prompt, options: [{ ok: true, say, full }, { say, full, note }, …], reply }`. One option is right, and `note` says kindly what's wrong with each of the others. `reply` has all six levels. `done` is a picture for after the right answer, and `then: { art, line }` adds one last scene. Both are optional. Going back to choose again works by itself.
+`mend` is how to make it right: `{ art, prompt, options: [{ ok: true, say, full }, { say, full, note }, …], reply }`. One option is right, and `note` says kindly what's wrong with each of the others. `reply` has all six levels. `done` is a picture for after the right answer, and `then: { art, line }` adds one last scene. Both are optional. Going back to choose again works by itself.
 
 Anyone holding something needs a paw on it. `person()` and `folk()` take `arms`, as `client/arms.js` explains, and `worker()` also takes what's held in front.
 
 ## Topics, and hiding them
 
-Every notice and story has a `topic`. `OPEN` in `client/psa-sets.js` lists the topics everyone sees, and `CARE` the ones a child's account can hide, with the name parental controls use for each.
+Every notice and story has a `topic`. `OPEN` in `client/psa-sets.js` lists the topics everyone sees, and `CARE` the ones a child's account can hide, with the name parental controls use for each. A notice can have more than one, as in `topic: ['litter', 'smoking']`: then it's only shown where all of them may be.
 
 - A hidden topic shows nowhere: not in the notices, the look-back page, side quests, suggestions, stamps or totals, and its links lead back to the list.
 - It follows the parental controls by itself. Until they've said whether they're on, a topic in `CARE` stays hidden.

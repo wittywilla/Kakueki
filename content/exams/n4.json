@@ -117,12 +117,12 @@
       "id": "n4-l-09",
       "section": "language",
       "type": "paraphrase",
-      "stem": "となりの 家の 人は 今 <u>るすです</u>。",
+      "stem": "<u>となりの 家の 人は 今 るすです。</u>",
       "options": [
-        "家で ねて います",
-        "家に いません",
-        "家に 着きました",
-        "家を さがして います"
+        "となりの 家の 人は 今 家で ねて います。",
+        "となりの 家の 人は 今 家に いません。",
+        "となりの 家の 人は 今 家に 着きました。",
+        "となりの 家の 人は 今 家を さがして います。"
       ],
       "answer": 1,
       "explain": "るす means someone's out. They aren't at home, so it's 家に いません."
@@ -131,12 +131,12 @@
       "id": "n4-l-10",
       "section": "language",
       "type": "paraphrase",
-      "stem": "この 川の 水は <u>あんぜんです</u>。",
+      "stem": "<u>この 川の 水は あんぜんです。</u>",
       "options": [
-        "とても つめたいです",
-        "きれいな 色です",
-        "あぶなく ないです",
-        "あまり 多く ないです"
+        "この 川の 水は とても つめたいです。",
+        "この 川の 水は きれいな 色です。",
+        "この 川の 水は あぶなく ないです。",
+        "この 川の 水は あまり 多く ないです。"
       ],
       "answer": 2,
       "explain": "あんぜん means safe, so it's the opposite of あぶない, dangerous. きれいな 色 only tells you how the water looks, not whether it's safe."
@@ -153,7 +153,7 @@
         "けっこんする 友だちに おみまいを おくりました。"
       ],
       "answer": 0,
-      "explain": "おみまい is when you visit someone who's ill or having a hard time, or the gift you bring them. A present from a trip is おみやげ, saying hello is あいさつ, and a wedding present is おいわい."
+      "explain": "おみまい is when you visit someone who's sick or having a hard time, or the gift you bring them. A present from a trip is おみやげ, saying hello is あいさつ, and a wedding present is おいわい."
     },
     {
       "id": "n4-l-12",
@@ -167,7 +167,7 @@
         "パソコンが こわれて、仕事が できません。"
       ],
       "answer": 3,
-      "explain": "Use こわれる for machines and solid things that break or stop working. Cloth tears (やぶれる), milk goes off (くさる), and rain stops (やむ)."
+      "explain": "Use こわれる for machines and solid things that break or stop working. Cloth tears (やぶれる), milk goes bad (くさる), and rain stops (やむ)."
     },
     {
       "id": "n4-l-13",
@@ -195,7 +195,7 @@
         "食べたがりました"
       ],
       "answer": 0,
-      "explain": "The speaker didn't want any more, but their mum made them eat it. That's the causative-passive, 食べさせられました. 食べさせました would mean the speaker made their mum eat."
+      "explain": "The speaker didn't want any more, but their mom made them eat it. That's the causative-passive, 食べさせられました. 食べさせました would mean the speaker made their mom eat."
     },
     {
       "id": "n4-l-15",
@@ -325,7 +325,7 @@
         "旅行に 行けなく なった。"
       ],
       "answer": 0,
-      "explain": "Only the meeting place has changed. It was the east exit, and now it's in front of the bookshop. The email says the day and time are the same as before."
+      "explain": "Only the meeting place has changed. It was the east exit, and now it's in front of the bookstore. The email says the day and time are the same as before."
     },
     {
       "id": "n4-r-04",
@@ -400,7 +400,7 @@
         "五月七日"
       ],
       "answer": 3,
-      "explain": "You have to sign up at least three days before it starts, and 10 minus 3 is 7 May. If you picked 五月三日, you read 三日前 as the date 三日, the third."
+      "explain": "You have to sign up at least three days before it starts, and 10 minus 3 is May 7. If you picked 五月三日, you read 三日前 as the date 三日, the third."
     },
     {
       "id": "n4-h-01",
@@ -636,7 +636,7 @@
         "色が 多い"
       ],
       "answer": 0,
-      "explain": "The assistant says you can wear them in the rain. They also admit the shoes are a bit heavy, only come in one colour and aren't going on sale."
+      "explain": "The assistant says you can wear them in the rain. They also admit the shoes are a bit heavy, only come in one color and aren't going on sale."
     },
     {
       "id": "n4-h-06",
@@ -686,21 +686,21 @@
       "id": "n4-h-07",
       "section": "listening",
       "type": "utterance",
-      "stem": "友だちの 荷物が 重そうです。手伝いたいです。何と 言いますか。",
+      "stem": "友だちの 部屋が 暑いです。エアコンを つけて ほしいです。何と 言いますか。",
       "script": [
         {
           "voice": "N",
-          "text": "友だちの荷物が重そうです。手伝いたいです。何と言いますか。"
+          "text": "友だちの部屋が暑いです。エアコンをつけてほしいです。何と言いますか。"
         }
       ],
       "spokenOptions": true,
       "options": [
-        "持って くれる？",
-        "持とうか。",
-        "持たせようか。"
+        "エアコン、つけようか。",
+        "エアコン、つけて くれる？",
+        "エアコン、つけて おいたよ。"
       ],
       "answer": 1,
-      "explain": "〜ようか offers to do something yourself. 持って くれる？ asks your friend to carry something for you."
+      "explain": "〜て くれる？ asks your friend to do it for you. つけようか offers to turn it on yourself, and つけて おいたよ says you already did."
     },
     {
       "id": "n4-h-08",
@@ -740,7 +740,7 @@
         "これ、着て おきましょうか。"
       ],
       "answer": 0,
-      "explain": "〜ても いいですか asks if it's all right. 着て みませんか would be inviting the shop assistant to try the shirt on."
+      "explain": "〜ても いいですか asks if it's all right. 着て みませんか would be inviting the clerk to try the shirt on."
     },
     {
       "id": "n4-h-10",

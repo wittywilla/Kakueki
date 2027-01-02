@@ -299,7 +299,7 @@ kid happy pose=crouch hold=none
 * sound clock-tick
 + xn5clowtable 210 192 100
 + xn5cphotohana 214 130 60
-jii 120 sad down,hold hold=xn5cbrushpen,r
+jii 120 sad down,hold hold=xn5cbrushpen,r feet=socks
 * wait 1.6
 [xn5ckita close] The photo, close up. A woman in a straw hat laughs beside a sunflower that's taller than she is.
 * noise none

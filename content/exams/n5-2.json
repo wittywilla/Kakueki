@@ -189,13 +189,13 @@
       "type": "context",
       "stem": "この へやは あついですから、（　）を つけましょう。",
       "options": [
-        "シャツ",
-        "ドア",
-        "プール",
+        "テレビ",
+        "ストーブ",
+        "れいぞうこ",
         "エアコン"
       ],
       "answer": 3,
-      "explain": "つけます means to switch something on, so it goes with エアコン, the air conditioner. You open a ドア (あけます). You can't switch one on."
+      "explain": "It's hot, so you turn on the エアコン, the air conditioner. You can say つけます for a ストーブ too, but that's a heater, and it would only make the room hotter."
     },
     {
       "id": "n5b-l-15",
@@ -232,12 +232,12 @@
       "stem": "わからない ことばは、（　）を みて ください。",
       "options": [
         "じしょ",
-        "きって",
-        "さいふ",
-        "かぎ"
+        "ざっし",
+        "てがみ",
+        "しゃしん"
       ],
       "answer": 0,
-      "explain": "You look words up in a じしょ, a dictionary. The other three are a stamp, a wallet and a key."
+      "explain": "You look up words in a じしょ, a dictionary. The others are a magazine, a letter and a photo. You can read or look at them, but they won't explain a word."
     },
     {
       "id": "n5b-l-18",
@@ -257,43 +257,43 @@
       "id": "n5b-l-19",
       "section": "language",
       "type": "paraphrase",
-      "stem": "<u>この へやは くらいです。</u>",
+      "stem": "<u>この こうえんは しずかです。</u>",
       "options": [
-        "この へやは ひろく ないです。",
-        "この へやは しずかじゃ ないです。",
-        "この へやは きれいじゃ ないです。",
-        "この へやは あかるく ないです。"
+        "この こうえんは ひろく ないです。",
+        "この こうえんは きれいじゃ ないです。",
+        "この こうえんは ちかく ないです。",
+        "この こうえんは にぎやかじゃ ないです。"
       ],
       "answer": 3,
-      "explain": "くらい, dark, is the opposite of あかるい, bright, so あかるく ないです is the closest. ひろく ない means there isn't much space."
+      "explain": "しずか, quiet, is the opposite of にぎやか, lively, so にぎやかじゃ ないです is the closest. A quiet park can still be big, pretty and nearby."
     },
     {
       "id": "n5b-l-20",
       "section": "language",
       "type": "paraphrase",
-      "stem": "<u>おととい</u>、えいがを みました。",
+      "stem": "きょうは 月よう日です。<u>テストは あさってです。</u>",
       "options": [
-        "きのう",
-        "けさ",
-        "ふつかまえに",
-        "みっかまえに"
+        "テストは 火よう日です。",
+        "テストは 木よう日です。",
+        "テストは 水よう日です。",
+        "テストは 金よう日です。"
       ],
       "answer": 2,
-      "explain": "おととい is the day before yesterday. That's two days ago, so ふつかまえに. みっかまえ goes back one day too far."
+      "explain": "あさって is the day after tomorrow. Today's Monday, so that's Wednesday, 水よう日. Tuesday is あした."
     },
     {
       "id": "n5b-l-21",
       "section": "language",
       "type": "paraphrase",
-      "stem": "<u>たなかさんは リンさんに かさを かしました。</u>",
+      "stem": "<u>リンさんは わたしの あとに 来ました。</u>",
       "options": [
-        "リンさんは たなかさんに かさを かりました。",
-        "リンさんは たなかさんに かさを かしました。",
-        "リンさんは たなかさんに かさを あげました。",
-        "たなかさんは リンさんに かさを かりました。"
+        "わたしは リンさんより さきに 来ました。",
+        "わたしは リンさんより あとに 来ました。",
+        "わたしは リンさんと いっしょに 来ました。",
+        "リンさんは わたしより さきに かえりました。"
       ],
       "answer": 0,
-      "explain": "かします is to lend, and かります is to borrow. Tanaka lent the umbrella, so Lin borrowed it. The last one has Tanaka doing the borrowing, so it's the wrong way round."
+      "explain": "リンさん came after me, so I was there first: さきに. The second one says I came after リンさん, so it's the wrong way around."
     },
     {
       "id": "n5b-l-22",
@@ -490,7 +490,7 @@
         "で"
       ],
       "answer": 1,
-      "explain": "うちから ちかい means it's near home. In Japanese, you say something's close \"from\" a place. へ tells you which way you're moving, so it goes with verbs like いきます, not with ちかい."
+      "explain": "うちから ちかい means it's near home. ちかい takes から or に. へ tells you which way you're moving, so it goes with verbs like いきます, not with ちかい."
     },
     {
       "id": "n5b-l-36",
@@ -505,7 +505,7 @@
         "には"
       ],
       "answer": 3,
-      "explain": "木が あります tells you there are trees, so the place takes に: こうえんには. へ is for heading towards a place."
+      "explain": "木が あります tells you there are trees, so the place takes に: こうえんには. へ is for heading toward a place."
     },
     {
       "id": "n5b-l-37",
@@ -580,7 +580,7 @@
         "レストランの 中"
       ],
       "answer": 0,
-      "explain": "An asks Min to wait in the bookshop on the first floor of the department store. It's cold in front of the station, so they won't meet there. The restaurant is where they're going afterwards."
+      "explain": "An asks Min to wait in the bookstore on the first floor of the department store. It's cold in front of the station, so they won't meet there. The restaurant is where they're going afterwards."
     },
     {
       "id": "n5b-r-04",
@@ -616,7 +616,7 @@
       "id": "n5b-r-06",
       "section": "reading",
       "type": "info-search",
-      "stem": "ユンさんは きょう、十二時まで がっこうに います。ごご 五時からは アルバイトです。どの えいがを 見ますか。えいがかんは がっこうの となりです。",
+      "stem": "ユンさんは きょう、十二時まで がっこうに います。ごご 五時から 九時までは アルバイトです。どの えいがを 見ますか。えいがかんは がっこうの となりです。",
       "passage": "みなとえいがかん　きょうの えいが\n\nA「うみの どうぶつ」　　　 ごぜん 十時 ～ ごぜん 十一時半\nB「ながい りょこう」　　　 ごご 三時 ～ ごご 五時半\nC「おじいさんの とけい」　 ごご 一時半 ～ ごご 三時半\nD「よるの でんしゃ」　　　 ごご 七時 ～ ごご 九時\n\nおとな　千五百円　　がくせい　千円",
       "options": [
         "Aの えいが",
@@ -625,7 +625,7 @@
         "Dの えいが"
       ],
       "answer": 2,
-      "explain": "C starts at 1:30 and finishes at 3:30, so it fits in between school and work. B's in the afternoon too, but it doesn't finish until 5:30, and work starts before that. A's in the morning and D's at night."
+      "explain": "C starts at 1:30 and finishes at 3:30, so it fits in between school and work. B's in the afternoon too, but it doesn't finish until 5:30, and work starts before that. A's on while ユンさん is still at school, and D's on during work."
     },
     {
       "id": "n5b-h-01",
@@ -1033,7 +1033,7 @@
         "おまつり"
       ],
       "answer": 3,
-      "explain": "The festival was the best bit (いちばん). They liked the sea and the food too, but they don't call either of them the best."
+      "explain": "The festival was the best part (いちばん). They liked the sea and the food too, but they don't call either of them the best."
     },
     {
       "id": "n5b-h-10",
@@ -1121,7 +1121,7 @@
         "とりの しゃしんを とりたいですから"
       ],
       "answer": 3,
-      "explain": "They go to take photos of the birds that come in the morning. They haven't got a dog, and they don't like running."
+      "explain": "They go to take photos of the birds that come in the morning. They don't have a dog, and they don't like running."
     },
     {
       "id": "n5b-h-12",
@@ -1169,7 +1169,7 @@
         "やまに のぼります。"
       ],
       "answer": 0,
-      "explain": "They've got no money, so they're working all through the holiday this year. Going back to their country was last year."
+      "explain": "They don't have any money, so they're working all through the vacation this year. Going back to their country was last year."
     },
     {
       "id": "n5b-h-13",
@@ -1257,7 +1257,7 @@
         "これ、いかがですか。"
       ],
       "answer": 0,
-      "explain": "いくら asks how much it costs. いくつ asks how many, and いかがですか is what the shop assistant says when they're offering you something."
+      "explain": "いくら asks how much it costs. いくつ asks how many, and いかがですか is what the clerk says when they're offering you something."
     },
     {
       "id": "n5b-h-16",

@@ -81,9 +81,9 @@ kid laugh
 + xn5clowtable 176 192 100
 + xn5ctinempty 180 138 70 id=tin
 + xn5cmikanbox 48 192 92
-kid 116 happy
-gran 300 happy
-jii 220 plain hold,down hold=xn5cdry,l
+kid 116 happy feet=socks
+gran 300 happy feet=socks
+jii 220 plain hold,down hold=xn5cdry,l feet=socks
 * wait .5
 林さん> 北[きた]さん 、 みかん を いくつ 食[た]べました=食べる か 。 | {いくつ How many} {みかん mandarins} have you {食べました eaten}, {北さん Mr. Kita}?
 北さん> … 知[し]りません=知る 。 … 六[むっ]つ です 。 | ...{知りません No idea}. ...{六つ Six}.
@@ -112,9 +112,9 @@ jii puzzled
 * wait 1.8
 [xn5ckita mid] Mr. Kita has stopped moving. Ms. Hayashi looks at Sora.
 * noise wind
-jii 92 shock
-gran 250 puzzled
-kid 172 puzzled
+jii 92 shock feet=socks
+gran 250 puzzled feet=socks
+kid 172 puzzled feet=socks
 * wait 1
 ?> 林さん | … この 手紙[てがみ] は 、 誰[だれ] が 書[か]きました=書く か 。 | ...{誰 Who} {書きました wrote} {この this} {手紙 letter}? | ソラ
 - right | ハナ さん です 。 北[きた]さん の 字[じ] と 、 違[ちが]います=違う 。 | {ハナ Hana}. It's {違います not the same} as Mr. Kita's {字 handwriting}.
@@ -132,17 +132,17 @@ kid 222 happy hold=xn5cdrip,both,90
 * noise crickets
 + xn5clowtable 200 192 100
 + xn5cphotohana 204 130 60
-kid 96 plain pose=seiza
-jii 288 plain
+kid 96 plain pose=seiza feet=socks
+jii 288 plain feet=socks
 北さん> 手紙[てがみ] を 書[か]いて=書く 、 わたし は 、 ハナ の 声[こえ] を 聞[き]きました=聞く 。 | When {わたし I} {書いて wrote} the {手紙 letters}, I {聞きました heard} {ハナ Hana's} {声 voice}.
 * wait .5
 &= good | ハナ さん の 字[じ] | Hana's Handwriting | 違います is "it's different". Thick brush for Mr. Kita, pencil for Sora. Small and round had to be someone else.
 ^ 北[きた]さん の 字[じ] は 、 大[おお]きい です 。 この 字[じ] は 、 小[ちい]さい です 。 だから 、 違[ちが]う 人[ひと] です 。
 [xn5ckita wide] Mr. Kita holds the old letter in both hands. Nobody hurries him.
 * noise wind
-jii 170 cry hold,hold hold=xn5coldletter,both,46
-gran 284 sad
-kid 72 sad
+jii 170 cry hold,hold hold=xn5coldletter,both,46 feet=socks
+gran 284 sad feet=socks
+kid 72 sad feet=socks
 * wait 1.2
 北さん> … はい 。 ハナ の 字[じ] です 。 | ...{はい Yes}. It's {ハナ Hana's} {字 handwriting}.
 * wait 1.2
@@ -161,9 +161,9 @@ kid 72 sad
 [xn5ckita wide] The three of them in Mr. Kita's room. He looks at the letter in his hand for a long time.
 * noise none
 + xn5cmikanbox 46 192 92
-jii 226 plain hold,down hold=xn5coldletter,l
-kid 130 sad
-gran 300 sad
+jii 226 plain hold,down hold=xn5coldletter,l feet=socks
+kid 130 sad feet=socks
+gran 300 sad feet=socks
 * wait 1
 北さん> … 三年[さんねん] 、 ここ に ありました=ある 。 | ...It {ありました was} {ここ here} for {三年 three years}.
 * wait .8
