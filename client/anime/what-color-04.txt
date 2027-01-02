@@ -153,8 +153,8 @@ clerk shock down,down
 * wait .6
 &= next | おいしい ！ | Delicious!
 [kitchen wide] Ponkotsu stands in front of some noodles. The screen shows one big question mark.
-+ lowtable 190 192 120
-+ ramen 190 160 90
++ lowtable 220 192 120
++ x0noodles 220 145 100
 ponkotsu 70 puzzled lcd=？
 ポンコツ3号> おいしい … なに ？ | "Delicious"... What's that?
 ? 雨[あめ] の そら は 、 なにいろ です か 。 | はいいろ | ピンク | きいろ

@@ -57,3 +57,8 @@
 @ theme what-color
 @ season 1 4 | イロ と サカイ | Iro and Sakai
 @ about A chameleon tries to hide in a museum at night. A guard is afraid of the dark. Neither of them is very good at it.
+## delicious | NEW | おいしい ！ | Delicious!
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme delicious
+@ season 1 4 | ポンコツ の しつもん | Ponkotsu's Question
+@ about A robot that can't eat wants to know what "delicious" means. Hot? Cold? Red? The answer isn't in the bowl.

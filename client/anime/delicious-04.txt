@@ -1,0 +1,187 @@
+# a-delicious-4 | NEW | いっしょ に | Together
+@ kind anime
+@ series delicious 4
+@ subtitles on
+@ about The same noodles, on the same night. Ponkotsu finally measures the right thing.
+@ stamp plum double #B3352B #2F7D5B | いっしょ に | TOGETHER | x0noodles 30 78 84; x0noodles 70 78 84
+@ cast イノウエ boss U Inoue
+@ cast ミミ mimi G Mimi
+@ cast ミケ mike n Mike
+@ cast くまだ kumada C Kumada
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word よん | four
+@ word ポンコツ | Ponkotsu, for short
+@ word おおきい | big
+@ word おいしく | delicious, when it means "become delicious"
+@ word あかい | red
+@ word みず | water
+@ word ちいさい | small
+@ word ベンチ | a bench
+@ word まずい | it tastes bad
+@ word ありがとう | thank you
+@ word おいしい | delicious
+@ word いっしょ | together
+@ word いただきます | what you say before you eat
+@ word ごちそうさま | what you say after you eat
+@ word どうぞ | here you are
+@ word あつい | hot
+@ word いち | one
+@ word ご | five
+@ word なに | what
+@ word はあ | a sigh
+@ word みんな | everybody
+@ word ラーメン | ramen, noodles in soup
+@ word あぶら | oil
+@ word ひとり | alone
+% … はあ 。 | ...Phew.
+[street wide weather=rain time=night] Rain, and no customers. Inoue eats noodles alone. Ponkotsu squeaks up, and scans the bowl.
+* noise rain
++ x0stall 196 192 100
++ x0noodles 236 130 80
+boss 300 plain wear=apron
+ponkotsu 50 plain lcd=90 from=left by=slide in=1.6
+* sound squeak
+* sound slurp
+* wait .5
+イノウエ> … はあ 。 | ...Phew.
+?> ポンコツ3号 | … おいしい ？ | ...Is it delicious? | イノウエ
+- right | … いいえ … | ...Not really...
+- near | あつい 。 | It's hot. | はい 、 あつい 。 … おいしい ？ | Yes, it's hot. ...Is it delicious?
+- near | いただきます 。 | Let's eat. | いただきます ？ … おいしい ？ | "Let's eat"? ...Is it delicious?
+ponkotsu puzzled lcd=？
+ポンコツ3号> … なに ？ | ...Why?
+* mark alone
+* wait .6
+% いっしょ に ！ | Together!
+[street wide weather=rain time=night] Mimi, Mike and Kumada come running out of the rain, and squeeze in under the little roof.
+* noise rain
++ x0stallback 170 192 100 back
+boss 170 happy under=1 wear=apron g=180
++ x0stall 170 192 100
++ x0noren 170 192 100
+mimi 36 happy from=left by=run in=1
+mike 282 happy from=right by=run in=1.2
+kumada 330 sweat from=right by=run in=1.5
+ミミ> ラーメン ！ | Ramen!
+* wait .3
+boss laugh
+イノウエ> はい ！ | Coming!
+* sound pour
+[street wide weather=rain time=night] Everybody eats, and so does Inoue now. Ponkotsu looks at one bowl, and then the next. They're all exactly the same.
+* noise rain
++ x0stallback 180 192 100 back
+boss 180 love under=1 wear=apron g=180
++ x0stall 180 192 100
++ x0noren 180 192 100
++ x0noodles 126 130 70
++ x0noodles 178 130 70
++ x0noodles 230 130 70
+mimi 292 love
+mike 336 love
+ponkotsu 50 puzzled lcd=90
+* sound slurp
+ミミ> おいしい ！ | Delicious!
+ミケ> おいしい ！ | Delicious!
+イノウエ> おいしい ！ | Delicious!
+* wait .4
+ponkotsu shock lcd=！
+* mark same
+* wait .5
+% いち … ご ！ | One... Five!
+[tone wide] Two pictures. In one of them, one person sits with one bowl. In the other, there are a lot of people.
+boss 70 plain wear=apron
++ x0noodles 120 192 80
+* sound robot-beep
+ポンコツ3号> いち … | One... | off
+mimi 216 laugh
+mike 262 laugh
+kumada 312 laugh
++ x0noodles 176 192 80
+* sound robot-beep
+ポンコツ3号> … に 、 さん 、 よん 、 ご ！ | ...two, three, four, five! | off
+* sound sparkle
+* mark count
+* wait .6
+[street wide time=night] Later. Inoue puts a bowl in front of Ponkotsu. It's empty, and it's theirs.
++ x0stallback 190 192 100 back
+boss 190 happy under=1 wear=apron g=180
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0emptybowl 126 130 90
+mimi 306 happy
+ponkotsu 50 shock lcd=…
+イノウエ> ポンコツ さん も 、 いっしょ に 。 | Ponkotsu, you too. Together.
+* wait .5
+?> イノウエ | どうぞ 。 | Here you are. | ポンコツ3号
+- right | いただきます ！ | Let's eat!
+- near | ありがとう ！ | Thank you! | はい ！ … どうぞ ！ | Yes! ...Go ahead!
+- wrong | まずい 。 | It's awful. | えっ ！ ？ | WHAT?!
+&= before
+[street wide time=night] The night before. Mike pushed Ponkotsu's own ramen away.
++ x0stall 190 192 100
++ x0strangebowl 166 130 90
+mike 48 plain
+ponkotsu 300 sad lcd=エラー
+ミケ> … まずい 。 | ...It's awful.
+* wait .5
+&= good | いただきます ！ | Let's Eat! | いただきます before, ごちそうさま after, and おいしい in between. いっしょ に makes all three better.
+^ ひとり より 、 みんな いっしょ が おいしい です 。
+[street wide time=night] Ponkotsu lifts the empty bowl high, and the screen says "delicious". Everybody cheers.
+ponkotsu 170 love up,up hold=x0emptybowl,r lcd=おいしい
+mimi 60 laugh up,down
+mike 264 laugh up,up
+kumada 318 laugh
+* sound applause
+ポンコツ3号> おいしい ！ ！ | DELICIOUS!! | shout
+&= oops | … まずい 。 | ...It's Awful. | Ponkotsu had only just learned the word, and wanted to use it. Everybody laughed so hard that it was delicious anyway.
+^ 「 まずい 」 は 、 きのう おぼえた 言葉[ことば] です 。
+[street wide time=night] Inoue looks into the empty bowl, badly shaken. Mike rolls about laughing.
++ x0emptybowl 170 192 100
+boss 220 shock wear=apron
+ponkotsu 110 puzzled lcd=まずい
+mike 300 laugh
+* wait .5
+ポンコツ3号> … いいえ 。 おいしい ！ | ...No. Delicious!
+boss laugh
+* sound laugh
+&= always
+% … あ ！ | ...Ah!
+[street wide time=night cut=iris] Everybody is going home. Ponkotsu's wheel squeaks terribly. Inoue stops, and fetches a small green can.
+* noise crickets
+ponkotsu 120 happy
+boss 250 puzzled wear=apron
+ミミ> ごちそうさま ！ | Thank you for the meal! | off
+* sound squeak
+* wait .5
+* sound squeak
+boss 210 happy by=walk in=.6 down,hold hold=x0oilcan,r
+イノウエ> … あぶら 、 どうぞ 。 | ...Have some oil.
+* wait .5
+[street wide time=night] One drop of oil, on one little wheel. Ponkotsu's eyes go wide.
+* camera in to=ponkotsu zoom=1.5 in=1
+ponkotsu 150 plain lcd=…
+* sound water-drops
+* wait .8
+ponkotsu shock lcd=！
+* wait .6
+ponkotsu love lcd=おいしい
+* sound sparkle
+ポンコツ3号> … おいしい ！ ！ ！ | ...DELICIOUS!!! | shout
+* mark oil
+* wait .8
+&= next | おおきい ベンチ 、 ちいさい ベンチ | Big Bench, Small Bench
+[park wide] A bench in the park. It creaks, and bends deeply in the middle. Somebody very big has sat down on it.
++ bench 170 160 100
+* sound wood-tap
+box> … おおきい … | ...Big...
+? 食[た]べた=食べる あと に 、 何[なん] と 言[い]います=言う か 。 | ごちそうさま 。 | いただきます 。 | おはよう 。
+= oil | いただきます before, and ごちそうさま after. | What do you say after you've eaten? | Thank you for the meal. | Let's eat. | Good morning.
+^ 食[た]べる まえ は 「 いただきます 」 、 あと は 「 ごちそうさま 」 です 。
+? どうして おいしく なりました=なる か 。 | みんな いっしょ だから 。 | あつい から 。 | あかい から 。
+= same | The noodles were the same, and so was the temperature. What changed was who was there. | Why did it become delicious? | Because everybody was together. | Because it was hot. | Because it was red.
+^ ラーメン は おなじ です 。 でも 、 みんな が います 。
+? ポンコツ の 「 おいしい 」 は 、 なに です か 。 | あぶら | みず | ケーキ
+= oil | One drop of oil on a squeaky wheel. Everybody has a おいしい of their own. | What's "delicious" for Ponkotsu? | Oil | Water | Cake
+^ あぶら です 。 もう 、 キーキー 言[い]いません 。
+~ いっしょ に is together, and ごちそうさま is what you say after a meal. Now you can eat in Japan from the first word to the last.
+^ いただきます 。 おいしい ！ ごちそうさま 。
