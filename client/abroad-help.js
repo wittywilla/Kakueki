@@ -77,7 +77,7 @@ export const HELP_QUESTS = [quest('v-emergency', '助', 'もしもの時[とき]
       await s.number({ prompt: 'You ask for the number for fire and ambulance. Type what you hear.', line: ['隣の人', 'ひゃくじゅうきゅうばん です 。', 'It was 119, said like a whole number: one hundred and nineteen. Then ばん, which means "number".'], answer: 119 });
       await s.number({ prompt: 'And the police?', line: ['隣の人', 'ひゃくとおばん です 。', 'It was 110, which has its own way of being said: hundred, ten, number. You won\'t hear it as ひゃくじゅうばん.'], answer: 110 });
     } },
-  crew: { about: 'Answer the ambulance crew', level: 'N3', room: 'street', npc: 'bear', scene: 'The ambulance is here. Your friend Sam is awake but in pain, and doesn\'t speak Japanese. You answer for them.', how: 'Answered the ambulance crew for a friend', art: ['heart', 'paper', 'tick'], end: ['そばにいてくれた', 'You stayed with them', 'love', 'When it started, what they take, what they\'re allergic to. That\'s what the crew needed.'],
+  crew: { about: 'Answer the ambulance crew', level: 'N3', room: 'crew', npc: 'bear', scene: 'The ambulance is here. Your friend Sam is awake but in pain, and doesn\'t speak Japanese. You answer for them.', how: 'Answered the ambulance crew for a friend', art: ['heart', 'paper', 'tick'], end: ['そばにいてくれた', 'You stayed with them', 'love', 'When it started, what they take, what they\'re allergic to. That\'s what the crew needed.'],
     async play(s) {
       const [when, whenEn] = s.pick([['三十分[さんじゅっぷん] ほど 前[まえ]', 'about half an hour ago'], ['昼[ひる]ご飯[はん] の あと', 'after lunch'], ['今朝[けさ] 起[お]きて から', 'this morning, after getting up']]);
       await s.say('救急隊員', '痛[いた]み が 出[で]た の は 、 いつごろ です か 。', 'About when did the pain start?');

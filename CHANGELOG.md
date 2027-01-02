@@ -2,7 +2,7 @@
 
 ## Next
 
-- **Visiting and living in Japan:** 41 topics, from check-in desks, allergies and earthquakes to leases, pay slips and My Number. Each has phrases to learn, scenes to practise, and facts from official sources with the day they were checked. There are 117 new stamps.
+- **Visiting and living in Japan:** 41 topics, from check-in desks, allergies and earthquakes to leases, pay slips and My Number. Each has phrases to learn, scenes to practise, and facts from official sources with the day they were checked. Every topic has a scene at every level, from newcomers to N1, and a switch for Japanese only. There are 271 new stamps.
 - **What brings you to Japanese?** Say if you're visiting, moving, already living there, or here for the joy of it, and Kakueki suggests what to try next. You can skip it and change it in **Settings**. Nothing is ever hidden or locked.
 - Japan's emergency numbers, 119 and 110, are at the top of every page about visiting or living there.
 - **Kakueki for iPhone, iPad and Android now has everything inside:** the whole course, the voice and sound-by-sound listening. You don't need a server, an account or the internet. **Export my data** and **Restore my data** keep a copy of your progress and move it to a new device.

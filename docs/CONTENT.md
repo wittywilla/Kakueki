@@ -47,13 +47,18 @@ Each topic has three parts, and a test checks that all of them are there.
 |---|---|
 | The topic: who it's for, its levels and what it goes with | `client/abroad-topics.js` |
 | About ten phrases, as one stop | `content/visiting.txt` or `content/living.txt` |
-| Scenes to practise | `client/abroad-help.js`, `abroad-visit.js`, `abroad-trip.js`, `abroad-settle.js` and `abroad-life.js`, written with the helpers in `client/abroad-kit.js` |
+| Scenes to practise | `client/abroad-help.js`, `abroad-visit.js`, `abroad-trip.js`, `abroad-settle.js` and `abroad-life.js`, written with the helpers in `client/abroad-kit.js`. More levels of the same topics are in the files ending in `-more.js` |
+| Japanese only | `client/abroad-only.js` and the `client/abroad-ja-….js` files |
 | Facts | `client/abroad-facts.js` |
 
 - **Facts need an official source**, such as a ministry, a city or a public service, and the day you read it. Say when a rule differs by city or person. Change the date only after you've read the page again.
 - **Forms are always filled in for somebody made up.** Never ask for anyone's own details.
 - **Words the course doesn't teach** need a short meaning in `client/abroad-words.js`. The test lists any that are missing.
 - **Names of shops, towns and companies are made up.** Public offices and public phone lines use their real names.
+- **Every topic has a scene at every level**, from newcomers (`NEW`) to N1. Each is a different situation, not the same one with harder words.
+- **Japanese only** replaces the English around a scene with simple Japanese. In the `abroad-ja-….js` files, each line is `English|日本語[にほんご]`, and the English must match the scene exactly. If you change a line of English, change it there too. The test lists any that are missing. Hints mustn't give the answer away.
+- **Safety facts stay readable in the person's own language**, even with Japanese only on.
+- **The place must fit the scene.** A city office, a station desk and a tax office are separate drawings in `client/abroad-art.js`.
 - Paths only suggest. Nothing may be hidden or locked because of one.
 
 ## Conversations and Ekimae Radio

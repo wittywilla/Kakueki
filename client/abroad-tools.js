@@ -2,11 +2,11 @@
 // setup: move to a room and say what's going on. letter: read a letter, sign or contract and say what it wants. steps: put actions in order.
 import { h, fill } from './core.js';
 export const abroadTools = (s, { panel, g, J, T, only, tell, react, judge, next, live, mood, sfx, show, english, count, talk }) => ({
-  async setup(text, room, npc) { show(room + '-room', npc); mood('think'); sfx({ call: 'phone-ring', entry: 'doorbell' }[room]); talk(''); fill(panel, h('p.kicker', T('Your situation')), h('p.brief', T(text))); await next('I\'m ready'); return live(); },
+  async setup(text, room, npc) { show(room + '-room', npc); mood('think'); sfx({ call: 'phone-ring', entry: 'doorbell', locker: 'keys', gate: 'door-auto', hanko: 'door-open' }[room]); talk(''); fill(panel, h('p.kicker', T('Your situation')), h('p.brief', T(text))); await next('I\'m ready'); return live(); },
   // asks: [question, [[answer, English or null], …] with the right one first, why]. Japanese answers get their English after you've chosen.
   async letter({ kind = 'letter', from, title, lines, asks }) {
     const both = ([ja, en], tag, cls = '') => h(tag + cls, h('span', J(ja)), !only && h('small.tr', { hidden: !english() }, en)), sheet = h('div.vpaper.' + kind, from && both(from, 'p', '.vfrom'), both(title, 'h2'), lines.map(l => (l.length > 2 ? h('div.vrow', both([l[0], l[1]], 'span'), both([l[2], l[3]], 'strong')) : both(l, 'p'))));
-    let all = true;
+    sfx('paper'); let all = true;
     for (const [q, opts, why] of asks) all = await s.solve(q, { answer: opts[0][0], right: why, wrong: 'Have another look. Tap any word for its meaning, or turn on English.', before: sheet, list: s.shuffle(opts).map(([t, en]) => ({ t, en, v: t })), box: bs => h('div.opts', bs), draw: (b, o) => { b.className = 'opt'; b.append(h('span', o.en ? J(o.t, { tap: false }) : T(o.t), o.en && !only && h('small.tr.keep', { hidden: !english() }, o.en))); } }) && all;
     return all;
   },
