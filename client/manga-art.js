@@ -6,7 +6,8 @@ import { PROPS, GRIPS, DIMS, BGS } from './manga-props.js';
 import { STAFF, STAFF_HEAD } from './manga-staff.js';
 import { THINGS, THING_HEAD } from './anime-things.js';
 import { peopleKit, made, seated, sizeOf, topOf, PEOPLE, ANIMALS } from './anime-people.js';
-import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES, SET_HOLDS } from './anime-sets.js';
+import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES, SET_HOLDS, SET_TURNED } from './anime-sets.js';
+import './anime-sets-n1.js';
 import './anime-sets-zero.js';
 import './anime-sets-n3.js';
 import './anime-sets-n2.js';
@@ -85,8 +86,8 @@ const SNOUT = { eyes: s => `<g transform="translate(0 -5) scale(1.12)">${s.repla
 const cheeks = () => p('M-20 3l-2 4M-16.500 3l-2 4M16.500 3l-2 4M20 3l-2 4', 'none', LW * .55, M);
 // Kumada the bear and Mimi the rabbit have people's bodies and their own heads. Their features are the usual ones, lower down on a muzzle.
 const HEAD = {
-  kumada: dx => part('f-ears', tint({ k: 'pelt', name: 'kumada' }, [-20, 20].map(x => o(x, -20, 9.5, 9.5, G) + o(x, -19, 4.6, 4.6, M, 0)).join(''))) + tint({ k: 'pelt', name: 'kumada' }, o(0, 0, 29, 25.5, G)) + `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'kumada' }, o(0, 13, 13.500, 9.500, W, LW * .7) + o(0, 6.800, 4, 2.800, K, 0))}</g>`,
-  mimi: (dx, q = {}) => part('f-ears', tint({ k: 'pelt', name: 'mimi' }, [-1, 1].map(s => `<g transform="rotate(${s * (q.ears === 'down' ? 112 : 9)} ${s * 11} -18)">${o(s * 11, -40, 7.500, 23, W) + o(s * 11, -38, 3.400, 15, DOTS, 0)}</g>`).join(''))) + tint({ k: 'pelt', name: 'mimi' }, o(0, 0, 28, 24.500)) + `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'mimi' }, o(0, 12.500, 11.500, 8.500, W, 0) + p('M-2.800 5.500h5.600l-2.800 3.200z', K, LW * .4))}</g>`,
+  kumada: (dx, q = {}) => part('f-ears', tint({ k: 'pelt', name: 'kumada' }, [-20, 20].map(x => o(x, -20, 9.5, 9.5, G) + (q.back ? '' : o(x, -19, 4.6, 4.6, M, 0))).join(''))) + tint({ k: 'pelt', name: 'kumada' }, o(0, 0, 29, 25.5, G)) + (q.back ? '' : `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'kumada' }, o(0, 13, 13.500, 9.500, W, LW * .7) + o(0, 6.800, 4, 2.800, K, 0))}</g>`),
+  mimi: (dx, q = {}) => part('f-ears', tint({ k: 'pelt', name: 'mimi' }, [-1, 1].map(s => `<g transform="rotate(${s * (q.ears === 'down' ? 112 : 9)} ${s * 11} -18)">${o(s * 11, -40, 7.500, 23, W) + (q.back ? '' : o(s * 11, -38, 3.400, 15, DOTS, 0))}</g>`).join(''))) + tint({ k: 'pelt', name: 'mimi' }, o(0, 0, 28, 24.500)) + (q.back ? '' : `<g transform="translate(${dx} 0)">${tint({ k: 'muzzle', name: 'mimi' }, o(0, 12.500, 11.500, 8.500, W, 0) + p('M-2.800 5.500h5.600l-2.800 3.200z', K, LW * .4))}</g>`),
 };
 // Where a hand goes, for the arm on the right of the figure (mirrored for the left). Shoulder is at 16,-90.
 // In a panel, `a: 'down wave'` names the arm on the left of the picture, then the one on the right; `46,-60` gives a spot instead.
@@ -175,18 +176,22 @@ const ring = (x, y, r) => Array.from({ length: 16 }, (_, i) => [x + r * Math.cos
 const FLAT = new Set('box cake photo paper blank book map scroll sketchbook stampbook openbook basket papers shogi calculator cakebox classphoto oldphoto scales clock sign showcase trophy gift'.split(' ')), HANG = new Set('bag suitcase trash lantern kettle pan shoes club mop guitar dumbbell robot'.split(' '));
 const carried = n => (SET_HOLDS[n] === 'level' ? 'rest' : SET_HOLDS[n] === 'hang' || SET_HOLDS[n] === 'flat' ? SET_HOLDS[n] : FLAT.has(n) ? 'flat' : HANG.has(n) ? 'hang' : n === 'umbrella' ? 'over' : 'rest');
 // Things that have to stay upright, so they can't hang from a lowered hand like a book can.
-const LEVEL = new Set('box cake cakebox basket scales trophy gift tea teabowl soup bowl coffee cup papercup papercuphot glass ramen rice bento pudding plant daruma bonsai laptop openbook showcase sushi tin jug mikan wilt onigiri watermelon tofu'.split(' '));
+const LEVEL = new Set('box cake cakebox basket scales trophy gift tea teabowl soup bowl coffee cup papercup papercuphot glass ramen rice bento pudding cup plant daruma bonsai laptop openbook showcase sushi tin jug mikan wilt onigiri watermelon tofu'.split(' '));
 const level = n => SET_HOLDS[n] === 'level' || LEVEL.has(n), long = n => SET_HOLDS[n] === 'long' || LONG.test(n);
 // Long thin things are held across the body or over the head on purpose. At the ears, mouth and eyes a thing belongs at the face.
-const LONG = /umbrella$|^(mop|club|guitar|brush|chopsticks)$/, ATFACE = /^(ear|cheek|mouth|bite|chin|cam|head|pray)$/, CHEST = /^(front|belly|low|keys|type|cross|back)$/;
+// Solid all the way to its sides, so the near side is as good a place for the hand as any, and the arm doesn't have to cross it.
+const SQUARE = new Set('box cakebox cake gift jug wilt basket scales showcase laptop tofu papercup papercuphot glass cup coffee trophy tin'.split(' '));
+// A bird sits on a raised hand, and a sign is held up to be read.
+const PERCH = /^(sign|crow|bird|devil|devilsad|devilhold)$/;
+const LONG = /umbrella$|^(mop|club|guitar|brush|chopsticks)$/, POLE = /umbrella$|^mop$/, ATFACE = /^(ear|cheek|mouth|bite|chin|cam|head|pray)$/, CHEST = /^(front|belly|low|keys|type|cross|back)$/;
 // Where a held thing reaches, measured from the hand: [left, top, right, bottom].
-function reachOf(v, flip) { const [w, h, cx = 0, cy = 0] = DIM[v.n] || [20, 20], a = v.rot * Math.PI / 180, c = Math.cos(a), s = Math.sin(a), xs = [], ys = []; for (const [x, y] of [[-w, -h], [w, -h], [w, h], [-w, h]]) { const X = (x + cx - v.ax) * v.k, Y = (y + cy - v.ay) * v.k; xs.push((X * c - Y * s) * flip); ys.push(X * s + Y * c); } return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; }
+function reachOf(v, mirror) { const [flip, back] = wayRound(v, mirror), [w, h, cx = 0, cy = 0] = DIM[v.n] || [20, 20], a = v.rot * back * Math.PI / 180, c = Math.cos(a), s = Math.sin(a), xs = [], ys = []; for (const [x, y] of [[-w, -h], [w, -h], [w, h], [-w, h]]) { const X = (x + cx - v.ax * back) * v.k, Y = (y + cy - v.ay) * v.k; xs.push((X * c - Y * s) * flip); ys.push(X * s + Y * c); } return [Math.min(...xs), Math.min(...ys), Math.max(...xs), Math.max(...ys)]; }
 // Keeps one held thing clear of the shoulder, the face and the body. `off` is how far it moves from its usual place in the hand, and the hand
 // goes along when the thing would leave it. From the front a thing moves outward, and from the side forward.
 function clear(v, arms, limb, { side, P, q, mirror, world }) {
-  const i = v.i; if (i === 2) return; const s = side || i ? 1 : -1, a = arms[i], named = q.a ? a.n : 'down'; if (v.at || P.flat || q.a && ATFACE.test(named)) return;
+  const i = v.i; if (i === 2) return; const s = v.out = side || i ? 1 : -1, a = arms[i], named = q.a ? a.n : 'down'; if (v.at || P.flat || q.a && ATFACE.test(named)) return;
   // The shaft of an umbrella or a mop goes up beside the head, not through the arm.
-  const text = PROP[v.n].includes('<text'), flip = text ? (mirror < 0 ? -1 : 1) : i ? 1 : -1, how = carried(v.n), low = a.y > -66; if (long(v.n)) { if (low && /umbrella|mop/.test(v.n) && !CHEST.test(named)) arms[i] = limb(i, side ? [v.n === 'umbrella' ? 20 : 30, -78] : [(v.n === 'umbrella' ? 31 : 37) * s, v.n === 'mop' ? -66 : -80]); return; } let b = reachOf(v, flip), hx = a.x, hy = a.y, dx = 0, dy = 0;
+  const how = carried(v.n), low = a.y > -66; if (long(v.n)) { if (low && (POLE.test(v.n) || SET_HOLDS[v.n] === 'long') && !CHEST.test(named)) arms[i] = limb(i, side ? [v.n === 'umbrella' ? 20 : 30, -78] : [(v.n === 'umbrella' ? 31 : 37) * s, /umbrella/.test(v.n) ? -80 : -66]); return; } let b = reachOf(v, mirror), hx = a.x, hy = a.y, dx = 0, dy = 0;
   const inner = () => (s > 0 ? hx + dx + b[0] : -(hx + dx + b[2])), top = () => hy + dy + b[1], bottom = () => hy + dy + b[3];
   // How far out the nearer edge has to be: past the face, past the shoulder, or anywhere.
   const push = () => { const d = Math.max(0, need() - inner()), outer = s > 0 ? hx + dx + b[2] : -(hx + dx + b[0]); return s * (q.room ? Math.min(d, Math.max(0, q.room[s > 0 ? 1 : 0] - outer)) : d); };
@@ -198,14 +203,20 @@ function clear(v, arms, limb, { side, P, q, mirror, world }) {
   } else if (q.a && CHEST.test(named)) dy = Math.max(0, -97 - top());
   else {
     if (low && top() < -76) {
-      if (!side && !level(v.n)) { v.rot = 0; b = reachOf(v, flip); dy = -7 - b[1]; dx = s * Math.max(-b[2] * s, 5 - inner()); const mid = (b[0] + b[2]) / 2; dx = s * (Math.max(hx * s, 5 + (b[2] - b[0]) / 2)) - hx - mid; } // a book hangs at the side, held by its top edge
+      if (!side && !level(v.n) && !PERCH.test(v.n)) { v.rot = 0; b = reachOf(v, mirror); dy = -7 - b[1]; dx = s * Math.max(-b[2] * s, 5 - inner()); const mid = (b[0] + b[2]) / 2; dx = s * (Math.max(hx * s, 5 + (b[2] - b[0]) / 2)) - hx - mid; } // a book hangs at the side, held by its top edge
       else if (!side) { hy = -62; hx = 29 * s; }
     }
     if (side && low) dy = Math.min(16, Math.max(0, -94 - top())); // in the lap, below the chin
+    // A wide thing is drawn a little smaller when no arm could hold it out past the face.
+    const upright = level(v.n) || PERCH.test(v.n) && v.n !== 'sign', board = how === 'flat' && v.n !== 'sign' && !level(v.n), wide = s > 0 ? -b[0] : b[2], far = 41 + a.sx * s - need(); if (!board && !SQUARE.has(v.n) && wide > far && wide > 0) { const r = Math.max(upright ? .6 : .75, Math.min(1, far / wide)); v.k *= r; v.w *= r; v.h *= r; b = reachOf(v, mirror);
+      // Something still too wide, like a sign, is tilted away from the face.
+      const rot = v.rot, past = () => (s > 0 ? -b[0] : b[2]) - far - 4; if (past() > 0 && !upright) { let best = [past(), 0]; for (let d = 5; d <= 75 && best[0] > 0; d += 5) for (const e of [d, -d]) { v.rot = rot + e; b = reachOf(v, mirror); if (past() < best[0]) best = [past(), e]; } v.rot = rot + best[1]; b = reachOf(v, mirror); } }
     dx += push();
-    // What stands on the hand takes the hand along. Anything else is held by its edge.
-    const edge = inner(), want = level(v.n) ? Math.max(hx * s, Math.min(side ? 36 : 44, hx * s + dx * s)) : edge + 2 > hx * s ? edge + 2 : hx * s, go = s * (want - hx * s); hx += go; dx -= go;
+    // A flat thing is held by its edge. Anything else is held where its grip is, so the hand goes along with it.
+    const edge = inner(), want = SQUARE.has(v.n) ? Math.max(hx * s, Math.min(side ? 36 : 44, hx * s + dx * s)) : !board ? hx * s + dx * s : edge + 2 > hx * s ? edge + 2 : hx * s, go = s * (want - hx * s); hx += go; dx -= go;
   }
+  // An arm is only so long: a raised hand comes down a little when it has to go further out.
+  const out = Math.abs(hx - a.sx), most = Math.sqrt(Math.max(0, 41 * 41 - out * out)); if (hy < a.sy - most) { const d = a.sy - most - hy; hy += d; }
   if (Math.hypot(hx - a.x, hy - a.y) > .5) { arms[i] = limb(i, [hx, hy]); dx += hx - arms[i].x; dy += hy - arms[i].y; }
   if (dx || dy) v.off = [dx, dy];
 }
@@ -289,7 +300,7 @@ const CAST = {
   gran: { sleeve: DOTS, top: () => inked(TORSO, DOTS) + p('M-8-96l8 12l8-12', W, LW * .8) + p('M-13-72h26v22q-13 4-26 0z', W, LW * .8), fall: [.78, 18, 22.5, G] },
   jii: { sleeve: G, leg: DOTS, top: () => p(TORSO, G) + p('M-7-96L0-70L7-96z', W, LW * .8) + p('M0-70v21', 'none', LW * .8) + [-64, -56].map(y => o(3.5, y, 1.2, 1.2, W, LW * .5)).join('') + p('M-15-62h8M7-62h8', 'none', LW * .7) },
   // A big bear in a knitted vest, and a rabbit in a long cardigan with a ribbon.
-  kumada: { fur: G, sleeve: W, sleevew: 12, leg: DENSE, legw: 13, top: () => p('M-22-84q0-13 13-13h18q13 0 13 13q5 20 1 35q-23 7-46 0q-4-15 1-35z', W) + inked('M-20-84q3-9 11-12L0-80L9-96q8 3 11 12q5 20 1 33q-21 7-42 0q-4-13 1-33z', DOTS, LW * .8) + p('M-16-68l5 4l5-4l5 4l5-4l5 4l5-4', 'none', LW * .7) },
+  kumada: { fur: G, main: DOTS, sleeve: W, sleevew: 12, leg: DENSE, legw: 13, top: () => p('M-22-84q0-13 13-13h18q13 0 13 13q5 20 1 35q-23 7-46 0q-4-15 1-35z', W) + inked('M-20-84q3-9 11-12L0-80L9-96q8 3 11 12q5 20 1 33q-21 7-42 0q-4-13 1-33z', DOTS, LW * .8) + p('M-16-68l5 4l5-4l5 4l5-4l5 4l5-4', 'none', LW * .7) },
   mimi: { fur: W, sleeve: DOTS, legw: 8, top: () => inked(TORSO, DOTS) + p('M-7-96L0-62L7-96z', W, LW * .8) + p('M0-62v13', 'none', LW * .8) + p('M0-88l-7-4v8zM0-88l7-4v8z', K, LW * .4) + o(3.5, -56, 1.2, 1.2, W, LW * .5), fall: [.6, 17.500, 22, G] },
   kid: { top: () => p(TORSO, W) + p('M-17-82h34M-18-73h36M-18-64h36', 'none', LW * 1.3) },
 };
@@ -322,15 +333,20 @@ const HAT = {
 Object.assign(HAT, KIT.HAT);
 // Somebody seen from behind: all hair, and a plain back.
 const NAPE = { haru: K, mei: DENSE, ken: W, boss: G, clerk: G, attendant: DENSE, gran: G, jii: null, kid: DENSE };
-const backHead = (name, hat) => (NAPE[name] ? p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', W) + p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', NAPE[name]) + p('M-10 18v5M0 19v5M10 18v5', 'none', LW * .6) : '')
+// Grandpa's hair goes round from ear to ear, below a bald top.
+const backHead = (name, hat) => (name === 'jii' ? p('M-22-14q5 13 22 13t22-13q5 1 4.500 9q-.5 18-10.500 25q-16 5-32 0q-10-7-10.500-25q-.5-8 4.500-9z', W) + p('M-22-14q5 13 22 13t22-13q5 1 4.500 9q-.5 18-10.500 25q-16 5-32 0q-10-7-10.500-25q-.5-8 4.500-9z', G) + p('M-11 16v5M-4 17v5M4 17v5M11 16v5M-20-2q0 5 2 9M20-2q0 5-2 9', 'none', LW * .5) + (hat ? '' : p('M-5-26q2-5 7-5M4-26.500q2-4 6-3', 'none', LW * .5)) : '') + (NAPE[name] ? p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', W) + p('M-25.500 4q-5-32 25.500-32t25.500 32q-3 15-10 18q-15 5-31 0q-7-3-10-18z', NAPE[name]) + p('M-10 18v5M0 19v5M10 18v5', 'none', LW * .6) : '')
   + (name === 'attendant' ? p('M-5 9Q-12 26-6 42Q0 49 6 42Q12 26 5 9z', W) + p('M-5 9Q-12 26-6 42Q0 49 6 42Q12 26 5 9z', DENSE) + o(0, 9, 6, 3.6, W, LW * .7) : '') + (!hat && (name === 'attendant' || name === 'clerk') ? p('M-25.500-3q0-28 25.500-28t25.500 28q-25 6-51 0z', K, LW * .8) : '');
+// Which way round a held thing is drawn. Writing is never mirrored, so for that the grip and the tilt change sides instead.
+const wayRound = (v, mirror) => { const own = v.i === 0 ? -1 : 1, flip = PROP[v.n].includes('<text') ? (mirror < 0 ? -1 : 1) : own; return [flip, flip !== own ? -1 : 1]; };
+const heldAt = (v, arms, two) => v.at || (v.i === 2 ? two.at : [arms[v.i].x + (v.off?.[0] || 0), arms[v.i].y + (v.off?.[1] || 0)]);
+const inHand = (v, arms, two, mirror) => { const at = heldAt(v, arms, two), [flip, back] = wayRound(v, mirror); return `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${r1(v.rot * back)}) scale(${v.slim ? `${(v.k * v.slim).toFixed(3)} ${v.k.toFixed(3)}` : v.k}) translate(${-v.ax * back} ${-v.ay})">${tint({ k: 'prop', name: v.n }, SET_TURNED[v.n] && flip !== (v.out || flip) ? SET_TURNED[v.n] : PROP[v.n])}</g>`; };
 function person(name, mood, q, mirror) {
   const R = rig(q, mirror), { P, side, hx, hy, lean, arms, legs, holds } = R, mk = made(name), base = mk ? KIT.fit(mk, mirror) : CAST[name] || CAST.haru, adult = name !== 'kid', worn = (adult || q.wear === 'swim') && WEAR[q.wear] ? WEAR[q.wear](base, mirror) : {}, skin = base.fur || W;
   // A whole outfit takes the place of short sleeves, shorts and a skirt, unless it says otherwise.
   const fit = { ...base, ...(worn.sleeve && { bare: 0, main: worn.sleeve }), ...(worn.leg && { short: 0, skin: 0, ...(mk && { fall: 0 }) }), ...worn }, broad = base.w || 1; if (fit.leg === 'skin') { fit.leg = skin; fit.skin = 1; }
   // Somebody in a headscarf keeps arms and legs covered, whatever they put on.
   if (mk?.hair[0] === 'scarf') { fit.bare = 0; if (fit.short) { fit.leg = fit.short; fit.short = fit.skin = 0; } else if (fit.skin) { fit.leg = KIT.tights(); fit.skin = 0; } }
-  const held = holds.map(v => { const at = v.at || (v.i === 2 ? R.two.at : [arms[v.i].x + (v.off?.[0] || 0), arms[v.i].y + (v.off?.[1] || 0)]), text = PROP[v.n].includes('<text'), flip = text ? (mirror < 0 ? -1 : 1) : v.i === 0 ? -1 : 1, back = text && flip !== (v.i === 0 ? -1 : 1) ? -1 : 1; return [v.i, `<g data-big="${v.w >= 12 && v.h >= 12 ? 1 : 0}" transform="translate(${r1(at[0])} ${r1(at[1])}) scale(${flip} 1) rotate(${r1(v.rot * back)}) scale(${v.slim ? `${(v.k * v.slim).toFixed(3)} ${v.k.toFixed(3)}` : v.k}) translate(${-v.ax * back} ${-v.ay})">${tint({ k: 'prop', name: v.n }, PROP[v.n])}</g>`, v.n === 'umbrella' && v.i !== 2]; });
+  const held = holds.map(v => [v.i, inHand(v, arms, R.two, mirror), v.n === 'umbrella' && v.i !== 2]);
   const wearing = { name, wear: (adult || q.wear === 'swim') && WEAR[q.wear] ? q.wear : '' }, dye = (k, s) => tint({ k, ...wearing }, s), fur = s => base.fur ? s.replaceAll(W, base.fur) : s, paw = s => base.paw ? s.replaceAll(W, base.paw) : fur(s), capped = q.hat === 'swim';
   const arm = i => { const { sx, sy, ex, ey, x, y, dir, fore, s, n } = arms[i], wx = r1(x - fore[0] * 3), wy = r1(y - fore[1] * 3), bent = Math.hypot(x - ex, y - ey) > 4; const line = `M${sx} ${sy}L${ex} ${ey}` + (bent ? `L${wx} ${wy}` : ''), cuff = `M${sx} ${sy}L${r1(sx + (ex - sx) * .6)} ${r1(sy + (ey - sy) * .6)}`; return [(fit.bare ? dye('skin', tube(line, 8, skin)) + dye('sleeve', tube(cuff, (fit.sleevew || 9) + 1.5, fit.sleeve || W)) : dye('sleeve', tube(line, fit.sleevew || 9, fit.sleeve || W))) + (i === spill ? splash((ex + wx) / 2, (ey + wy) / 2, Math.atan2(wy - ey, wx - ex) * 57.3) : ''), held.filter(v => v[0] === i && !v[2]).map(v => v[1]).join(''), dye(q.gloves === 1 || q.gloves === (i ? 'r' : 'l') ? 'glove' : 'skin', paw(hand(x, y, dir, s, n === 'point' && q.a, n === 'pray' && q.a, holds.some(v => v.i === i && v.n === 'glass'))))]; };
   // A spill on a sleeve (`stain=1`) goes on the arm that is raised higher.
@@ -343,8 +359,8 @@ function person(name, mood, q, mirror) {
   const beyond = side ? behind.filter(i => i === 1 && holds.some(v => v.low && v.i === i)) : []; // hanging from the far hand: behind the legs too
   const under = held.filter(v => v[2]).map(v => v[1]).join(''), both = held.filter(v => v[0] === 2).map(v => v[1]).join('');
   const leg = i => {
-    const [ax, ay, kx, ky] = legs[i], w = fit.legw || 11, f = foot(legs[i], w, side, P.toes?.[i], i ? 1 : -1, P.flat), slip = q.feet === 'slippers';
-    return dye(fit.skin ? 'skin' : 'leg', tube(`M${r1(ax)} ${r1(ay)}L${kx} ${ky}L${r1(f.ax)} ${r1(f.ay)}`, w, fit.leg || W)) + (fit.short ? dye('top', tube(`M${r1(ax)} ${r1(ay)}L${r1(ax + (kx - ax) * .75)} ${r1(ay + (ky - ay) * .75)}`, w + 3.5, fit.short)) : '') + (slip ? shoe(f, '#F5A3B8', LW * 1.4) + `<g transform="translate(${r1(f.x)} ${r1(f.y)}) rotate(${r1(f.t)})">${o(side ? 5 : 0, -3, 3, 2.400, W, LW * .5)}</g>` : fit.barefoot ? dye('skin', shoe(f, skin)) : dye('shoe', shoe(f, base.shoe || K)));
+    const [ax, ay, kx, ky] = legs[i], w = fit.legw || 11, f = foot(legs[i], w, side, P.toes?.[i], i ? 1 : -1, P.flat), slip = q.feet === 'slippers', socks = q.feet === 'socks';
+    return dye(fit.skin ? 'skin' : 'leg', tube(`M${r1(ax)} ${r1(ay)}L${kx} ${ky}L${r1(f.ax)} ${r1(f.ay)}`, w, fit.leg || W)) + (fit.short ? dye('top', tube(`M${r1(ax)} ${r1(ay)}L${r1(ax + (kx - ax) * .75)} ${r1(ay + (ky - ay) * .75)}`, w + 3.5, fit.short)) : '') + (slip ? shoe(f, '#F5A3B8', LW * 1.4) + `<g transform="translate(${r1(f.x)} ${r1(f.y)}) rotate(${r1(f.t)})">${o(side ? 5 : 0, -3, 3, 2.400, W, LW * .5)}</g>` : socks ? shoe(f, '#F6F3EC') : fit.barefoot ? dye('skin', shoe(f, skin)) : dye('shoe', shoe(f, base.shoe || K)));
   };
   // Cloth below the hips follows the legs, so a skirt swings with a stride and covers the lap of someone sitting.
   const cloth = ([reach, top, hem, tone], seam) => { const waist = [R.world(-top, -53), R.world(top, -53)], k = side ? .8 : 1, pts = [...waist.flatMap(w => ring(w[0], w[1], 1)), ...legs.flatMap(l => [0, .2, .4, .5, .6, .8, 1].flatMap(t => { const c = along(l, t * reach), r = ((top - 8) * (1 - t) + (hem - 9) * t) * k + 1; if (t < 1) return ring(c[0], c[1], r); const e = along(l, reach - .04), d = Math.hypot(c[0] - e[0], c[1] - e[1]) || 1, ux = (c[0] - e[0]) / d, uy = (c[1] - e[1]) / d; return ring(0, 0, 1).map(([a, b2]) => [c[0] - uy * a * r + ux * b2 * 1.5, c[1] + ux * a * r + uy * b2 * 1.5]); }))], d = hull(pts), a = along(legs[0], reach), b2 = along(legs[1], reach); return inked(d, tone) + (seam ? p(`M${r1(hx + seam)} ${r1(hy - 50)}L${r1((a[0] + b2[0]) / 2 + seam)} ${r1(Math.max(a[1], b2[1]) + 6)}`, 'none', LW * .7) : ''); };
@@ -358,7 +374,7 @@ function person(name, mood, q, mirror) {
   const madeHead = () => { const [back, front, top] = KIT.hair(mk, !!HAT[q.hat]), scarf = mk.hair[0] === 'scarf'; return (capped ? '' : dye('hair', back)) + (scarf ? '' : part('f-ears', dye('skin', fur(ear(-25) + (side ? '' : ear(25)))))) + dye('skin', fur(o(0, 0, 25, 25))) + dye('hair', KIT.beard(mk, skin, look * 4.5) + (capped && !scarf ? '' : top + front)) + KIT.aid(mk, side); };
   const skull = own ? own(look * 4.5, q) : mk ? madeHead() : part('f-ears', dye('skin', ear(-25) + (side ? '' : ear(25)))) + dye('skin', o(0, 0, 25, 25)) + (capped ? '' : dye('hair', HAIR[HAT[q.hat] && HAIR[name + 'bare'] ? name + 'bare' : name]()));
   const hat = HAT[q.hat] ? tint({ k: 'hat', name: q.hat }, HAT[q.hat](q.back)) : '';
-  const head = q.back && !own ? `<g transform="translate(0 -124)">${part('f-head', dye('skin', mk?.hair[0] === 'scarf' ? '' : fur(ear(-25) + ear(25) + o(0, 0, 25, 25))) + (capped && mk?.hair[0] !== 'scarf' ? '' : dye('hair', mk ? KIT.backHair(mk) : backHead(name, hat))) + (mk ? KIT.aid(mk) : '') + hat)}</g>` : `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${part('f-head', `${skull}<g transform="translate(${look * (name === 'mei' ? 2 : 4.5)} 4)">${mk && own && q.back ? '' : `${mk && !own ? KIT.marks(mk) : ''}${P.face ? '' : specs + (dark ? '' : lens)}${features}${lids}${dark ? lens : ''}${mk && !own ? KIT.overMouth(mk) : EXTRA[name]?.() || ''}`}</g>${hat}`)}</g>`;
+  const head = q.back && !own ? `<g transform="translate(0 -124)">${part('f-head', dye('skin', mk?.hair[0] === 'scarf' ? '' : fur(ear(-25) + ear(25) + o(0, 0, 25, 25))) + (capped && mk?.hair[0] !== 'scarf' ? '' : dye('hair', mk ? KIT.backHair(mk) : backHead(name, hat))) + (mk ? KIT.aid(mk) : '') + hat)}</g>` : `<g transform="translate(0 -124) rotate(${q.tilt ?? P.tilt ?? 0})">${part('f-head', `${skull}<g transform="translate(${look * (name === 'mei' ? 2 : 4.5)} 4)">${own && q.back ? '' : `${mk && !own ? KIT.marks(mk) : ''}${P.face ? '' : specs + (dark ? '' : lens)}${features}${lids}${dark ? lens : ''}${mk && !own ? KIT.overMouth(mk) : EXTRA[name]?.() || ''}`}</g>${hat}`)}</g>`;
   const coat = dye('top', q.back ? inked(TORSO, fit.main || fit.sleeve || W) + p('M-8-95q8 4 16 0M0-62v14', 'none', LW * .7) : fit.top()), slim = (P.tuck ? .6 : side ? .82 : 1) * broad, dress = slim === 1 ? coat : `<g transform="scale(${r1(slim * 100) / 100} 1)">${coat}</g>`, tail = mk && !P.tuck ? KIT.tail(mk) : '';
   const inChair = q.pose === 'chair' && KIT.chair(q.step), stick = mk && !both ? KIT.stick(mk, { ...R, pose: q.pose || 'stand' }, q.step) : '', wheel = inChair ? `<g transform="rotate(${r1(-lean)} 0 -50) translate(${-hx} ${-hy})">${inChair[1]}</g>` : '';
   const upper = `<g transform="translate(${hx} ${hy}) rotate(${lean} 0 -50)">${paint ? '<g class="f-body">' : ''}${q.back ? '' : tail}${behind.filter(i => !beyond.includes(i)).map(i => (hugged.includes(i) ? arm(i)[0] : inFront(arm(i)))).join('')}${dye('skin', fur(b(-5, -102, 10, 9)))}${dress}${hugged.map(i => arm(i)[1] + arm(i)[2]).join('')}${q.back ? tail : ''}${dye('top', fit.neck?.(q.back) || '')}${mk ? dye('top', KIT.drape(mk, q.back)) : ''}${under}${head}${wheel}${front.filter(i => arm(i)[1]).map(i => inFront(arm(i))).join('')}${front.filter(i => !arm(i)[1]).map(i => arm(i)[0]).join('')}${both}${front.filter(i => !arm(i)[1]).map(i => arm(i)[2]).join('')}${inHands ? arm(1)[2] : ''}${paint ? '</g>' : ''}</g>`;
@@ -366,7 +382,7 @@ function person(name, mood, q, mirror) {
 }
 
 // Where everything in somebody's hands is, in the frame of their upper body, for the tests: [left, top, right, bottom] and the hand.
-export const holding = ({ q, mirror }) => { const R = rig(q, mirror); return R.holds.map(v => { const text = PROP[v.n].includes('<text'), b = reachOf(v, text ? (mirror < 0 ? -1 : 1) : v.i ? 1 : -1), hand = v.i === 2 ? null : [R.arms[v.i].x, R.arms[v.i].y], at = v.at || (v.i === 2 ? R.two.at : [hand[0] + (v.off?.[0] || 0), hand[1] + (v.off?.[1] || 0)]); return { n: v.n, arm: v.i === 2 ? 'both' : q.a ? R.arms[v.i].n : 'down', side: R.side, long: long(v.n), hang: carried(v.n) === 'hang', hand, box: [at[0] + b[0], at[1] + b[1], at[0] + b[2], at[1] + b[3]] }; }); };
+export const holding = ({ q, mirror }) => { const R = rig(q, mirror); return R.holds.map(v => { const b = reachOf(v, mirror), hand = v.i === 2 ? null : [R.arms[v.i].x, R.arms[v.i].y], at = heldAt(v, R.arms, R.two); return { n: v.n, arm: v.i === 2 ? 'both' : q.a ? R.arms[v.i].n : 'down', side: R.side, long: long(v.n), hang: carried(v.n) === 'hang', hand, box: [at[0] + b[0], at[1] + b[1], at[0] + b[2], at[1] + b[3]], art: () => inHand(v, R.arms, R.two, mirror) }; }); };
 // ---------- Mike, drawn from the mascot's own shapes (a 200 by 200 box, feet at 100,195) ----------
 const CS = .4, C_HEAD = 'M38 106C38 72 64 54 100 54S162 72 162 106C162 134 136 148 100 148S38 134 38 106z', C_TAIL = 'M76 184Q30 190 25 164Q23 151 33 150', C_BODY = 'M65 184Q62 142 100 140T135 184Q135 195 124 195H76Q65 195 65 184z';
 const dot = (x, y, r) => `<circle cx="${x}" cy="${y}" r="${r}" fill="${W}"/>`;

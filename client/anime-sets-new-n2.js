@@ -6,7 +6,7 @@ const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" fon
 const down = (x, y, size, s, fill = K) => [...s].map((c, i) => say(x, y + i * size * 1.15, size, c, fill)).join('');
 const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const INK = '#2A2433', RED = '#D2485A', WOOD = '#DDAA70', DARKWOOD = '#B98050', CREAM = '#FFF6E2', GRASS = '#A9D08A', SEA = '#5FB3D4';
-export const N2_PROPS = {}, N2_GRIPS = {}, N2_DIMS = {}, N2_PLACES = {};
+export const N2_TURNED = {}, N2_PROPS = {}, N2_GRIPS = {}, N2_DIMS = {}, N2_PLACES = {};
 const add = (name, art, size, grip) => { N2_PROPS[name] = art; N2_DIMS[name] = size; if (grip) N2_GRIPS[name] = grip; };
 const all = f => `<rect x="-60" y="-260" width="460" height="520" fill="${f}"/>`, near = f => `<g transform="translate(-59.500 -6) scale(1.350)">${f}</g>`, floor = (f, line = 152) => flat(-60, line, 460, 110, f) + L(`M-60 ${line}H400`, 2.4);
 
@@ -42,7 +42,7 @@ add('xn2fence', many(6, i => b(-130 + i * 50, -52, 9, 52, '#C9A06A', 1, 2.2)).re
 
 add('xn2bento', N2_PROPS.xn2lunch.replace(/<rect x="-12"[^>]*>|<text.*?<\/text>/g, '') + o(0, 1, 4, 4, '#F4C24D', 1.4), [24, 20]);
 // A tote bag with the envelope sticking out of it.
-add('xn2bagenv', `<g transform="translate(6 -12) rotate(8) scale(.62)">${N2_PROPS.xn2sealed}</g>` + p('M-9-4Q0-34 9-4', 'none', 3) + p('M-22-4h44l3 36h-50z', '#E8604C', 2.4) + L('M-22 6h45', 1.4, '#B8402F'), [26, 36], [0, -18, 0, 0]);
+add('xn2bagenv', `<g transform="translate(6 -12) rotate(8) scale(.62)">${N2_PROPS.xn2sealed}</g>` + p('M-9-4Q0-34 9-4', 'none', 3) + p('M-22-4h44l3 36h-50z', '#E8604C', 2.4) + L('M-22 6h45', 1.4, '#B8402F'), [26, 36], [0, -18, 80, 0]);
 // A fridge with its door open, for looking inside. The shelf is at y = -66.
 add('xn2fridge', b(-52, -176, 104, 176, '#EEF3F5', 5, 2.8) + b(-44, -168, 88, 160, '#FFF8DC', 3, 2.2) + [-118, -66].map(y => b(-44, y, 88, 5, '#BFE0EA', 0, 1.6)).join('') + b(-44, -46, 88, 38, '#DDF0F4', 2, 2) + L('M-10-38h20', 2.4) + p('M52-174l40 14V12l-40-12z', '#DCE6EA', 2.6) + p('M60-120l24 8v20l-24-8zM60-70l24 8v20l-24-8z', '#FFF8DC', 1.8), [94, 178]);
 // A small white van with the branch's name on the door, seen from the side. It faces right.
@@ -138,6 +138,7 @@ add('xn2contractm', contract(lines(-14, '町民の 幸せの') + lines(6, 'た�
 // The side of the bus, in front of the driver: a window to look out of, and a wall below it.
 add('xn2buswall', `<path d="M-96-150H120V60H-96zM-70-118v104h150v-104z" fill="#F7F1E4" fill-rule="evenodd" stroke="${INK}" stroke-width="3"/>` + flat(-95, 12, 214, 20, '#4FA38C') + L('M-96 12H120M-96 32H120', 2), [110, 150]);
 add('xn2flag', L('M0 20V-62', 4, WOOD) + p('M0-60h54q-7 17 0 34H0z', '#F9D24A', 2.6) + say(26, -38, 14, '横断中', INK), [56, 66], [0, 8, 92, 0]);
+N2_TURNED.xn2flag = L('M0 20V-62', 4, WOOD) + p('M0-60h-54q7 17 0 34H0z', '#F9D24A', 2.6) + say(-26, -38, 14, '横断中', INK);
 add('xn2broom', `<g transform="rotate(14)">${L('M0 10V-58', 5, WOOD) + p('M-9 6h18l8 34h-34z', '#D9B765', 2.4) + L('M-7 14l-4 24M0 14v25M7 14l4 24', 1.6, '#A98232') + b(-10, 2, 20, 7, RED, 1, 2)}</g>`, [26, 62], [6, -30, 100, 0]);
 // The town's only bus, from the side, with its door open and with its door shut.
 const bus = open => b(-104, -96, 208, 84, '#F7F1E4', 12, 3) + flat(-102, -46, 204, 13, '#4FA38C') + many(4, i => b(-94 + i * 38, -86, 32, 30, '#CDE9F3', 3, 2.2)) + b(62, -88, 34, 72, open ? '#4B4657' : '#CDE9F3', 2, 2.6) + (open ? '' : L('M79-88v72', 2.4)) + say(-14, -18, 9.5, '水瀬町営バス', INK) + [-62, 34].map(x => o(x, -10, 15, 15, '#3A3544', 2.6) + o(x, -10, 6, 6, '#C9C7CE', 1.8)).join('') + b(99, -40, 7, 10, '#FFE9A0', 2, 1.8);

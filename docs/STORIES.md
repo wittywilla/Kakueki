@@ -78,11 +78,11 @@ Each voice is a letter, listed in [Voices](VOICES.md), or `-` for nobody. Two pe
 
 Place is L, C, R or a number. `C!` is a close-up. After the mood come the arms, left then right, and then any of these: `pose=` `wear=` `hold=thing,hand,size,turn` `face=1` (right) or `-1` (left) `lean=` `tilt=` `sign=` `lcd=`.
 
-For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, hardhat, headband or swim), `gloves=1` (or `l` or `r` for one hand), `feet=slippers`, `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
+For the people with arms and legs there's also `hat=` (sun, flat, rail, news, ears, chef, beanie, cap, hardhat, headband or swim), `gloves=1` (or `l` or `r` for one hand), `feet=slippers` (wood floors) or `feet=socks` (tatami), `specs=up` and `back=1`, which shows them from behind. Mimi's ears move with `ears=up` or `down`. `g=` is where the feet are, from 0 to 200, and `k=` is the size. `under=1` puts somebody behind the things marked `back`, such as inside a train.
 
 In an anime, people stay until the scene ends, so you only write what changes: `haru happy`. To bring somebody in, add `from=left` or `from=right`. To send them off, write `offL` or `offR` in place of the place. `by=` is walk, run, hop or slide, `in=2` takes two seconds, and `wait=no` lets the next line start at once. `hold=none`, `pose=none` and `wear=none` take something away.
 
-Held things keep clear of the face, shoulders and body by themselves, whatever the pose and whichever way somebody faces. With the arms down, a book or a bag hangs at the side and a cup is held out level. To show a thing to somebody, raise the arm: `down,hold hold=photo,r`. To hug it to the chest, use `both`. A new drawing that isn't held the right way can say how in its own file: `SET_HOLDS.name = 'level'` for food and drinks, `'hang'` for anything with a handle, `'flat'` for anything like a book, and `'long'` for poles.
+Held things keep clear of the face, shoulders and body by themselves, whatever the pose and whichever way somebody faces. With the arms down, a book or a bag hangs at the side and a cup is held out level. To show a thing to somebody, raise the arm: `down,hold hold=photo,r`. To hug it to the chest, use `both`. A new drawing that isn't held the right way can say how in its own file: `SET_HOLDS.name = 'level'` for food and drinks, `'hang'` for anything with a handle, `'flat'` for anything like a book, and `'long'` for poles. The hand goes where the drawing's grip is, so put the grip on the handle.
 
 ### Scenes (anime)
 
