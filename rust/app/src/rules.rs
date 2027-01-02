@@ -80,7 +80,7 @@ pub fn free_name(dir: &Path, name: &Path) -> PathBuf {
     (1..).map(|n| dir.join(if n == 1 { format!("{stem}{ext}") } else { format!("{stem} {n}{ext}") })).find(|p| !p.exists()).unwrap()
 }
 /// An AppImage points programs at the libraries inside it. The person's browser needs the system's own, so those paths are left out.
-#[cfg(any(target_os = "linux", test))] pub fn outside_path(value: &str, inside: &str) -> Option<String> { let left: Vec<_> = value.split(':').filter(|p| !p.is_empty() && !p.starts_with(inside)).collect(); (!left.is_empty()).then(|| left.join(":")) }
+#[cfg(any(all(target_os = "linux", not(feature = "drive")), test))] pub fn outside_path(value: &str, inside: &str) -> Option<String> { let left: Vec<_> = value.split(':').filter(|p| !p.is_empty() && !p.starts_with(inside)).collect(); (!left.is_empty()).then(|| left.join(":")) }
 
 pub fn shut_in(package: Option<&str>) -> bool { matches!(package, Some("flatpak" | "snap")) }
 

@@ -27,7 +27,6 @@ rusqlite = { version = "0.44.0", features = ["bundled"] }
 scrypt = "0.12.0"
 serde = { version = "1.0.230", features = ["derive"] }
 serde_json = { version = "1.0.158", features = ["preserve_order"] }
-sha1 = "0.11.0"
 sha2 = "0.11.3"
 socket2 = { version = "0.6.7", features = ["all"] }
 tokio = { version = "1.55.1", features = ["rt-multi-thread", "net", "sync", "fs", "time", "macros"] }

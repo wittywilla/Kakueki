@@ -52,7 +52,7 @@ pub fn keep(wav: &[u8], seconds: f64) -> Result<Vec<u8>, AnyError> {
     let at = wav.windows(4).skip(12).position(|w| w == b"data").map(|i| i + 20).filter(|at| *at <= wav.len()).ok_or("no sound in it")?;
     let n = ((seconds * rate).round().max(0.0) as usize).min((wav.len() - at) / 2); let (fade, tail) = (n.min((FADE * rate).round() as usize), (TAIL * rate).round() as usize);
     let mut out = wav[..at].to_vec(); let size = (n + tail) * 2;
-    for (i, s) in wav[at..].chunks_exact(2).take(n).enumerate() {
+    for (i, s) in wav[at..].as_chunks::<2>().0.iter().take(n).enumerate() {
         let v = f64::from(i16::from_le_bytes([s[0], s[1]])) * ((n - i) as f64 / fade as f64).min(1.0); // rounded as JavaScript does, with halves going up
         out.extend(((v.floor() + f64::from(u8::from(v - v.floor() >= 0.5))) as i16).to_le_bytes());
     }

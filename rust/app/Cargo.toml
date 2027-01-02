@@ -9,13 +9,14 @@ rust-version.workspace = true
 
 [features]
 # For tests only. See src/drive.rs.
-drive = ["dep:axum", "dep:objc2", "dep:block2", "dep:objc2-web-kit"]
+drive = ["kakueki-device/pretend", "dep:axum", "dep:objc2", "dep:block2", "dep:objc2-web-kit"]
 # One file with everything in it, for Windows. See build.rs.
 portable = ["dep:kakueki-pack"]
 
 [dependencies]
 axum = { version = "0.8.9", default-features = false, features = ["http1", "query", "tokio"], optional = true }
 dirs = "7.0.0"
+kakueki-device = { path = "../device" }
 kakueki-pack = { path = "../pack", optional = true }
 kakueki-server = { path = "../server" }
 open = "5.4.5"

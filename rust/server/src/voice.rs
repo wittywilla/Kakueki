@@ -35,7 +35,7 @@ impl Voice {
         if &head[..8] != b"KKVOICE1" || n % 12 != 0 || 12 + n > total { return None; }
         let mut index = vec![0; n as usize]; f.read_exact(&mut index).ok()?;
         let (mut at, mut o) = (HashMap::with_capacity(index.len() / 12), 12 + n);
-        for c in index.chunks_exact(12) { let len = u32::from_le_bytes(c[8..].try_into().ok()?); at.insert(c[..8].try_into().ok()?, (o, len)); o += u64::from(len); }
+        for c in index.as_chunks::<12>().0 { let len = u32::from_le_bytes(c[8..].try_into().ok()?); at.insert(c[..8].try_into().ok()?, (o, len)); o += u64::from(len); }
         (o == total).then(|| Voice { path: path.into(), at })
     }
     pub fn path(&self) -> &Path { &self.path }

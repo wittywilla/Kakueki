@@ -25,12 +25,19 @@ pub fn prepare<'a>(b: WebviewWindowBuilder<'a, Wry, tauri::AppHandle>) -> Webvie
     b
 }
 
+/// What WebKit says about each page it loads, for when one doesn't arrive.
+#[cfg(target_os = "linux")] pub fn watch_loads(v: &webkit2gtk::WebView) {
+    use webkit2gtk::WebViewExt; let began = Instant::now();
+    v.connect_load_changed(move |v, e| note("load", &format!("{} {e:?} {}", began.elapsed().as_millis(), v.uri().unwrap_or_default())));
+    v.connect_load_failed(move |_, e, at, why| { note("load", &format!("{} failed {at} in {e:?}: {why}", began.elapsed().as_millis())); false }); v.connect_web_process_terminated(|_, why| note("load", &format!("the page's process ended: {why:?}")));
+}
+
 pub fn start(w: &WebviewWindow) {
     #[cfg(target_os = "macos")] if env::var_os("KAKUEKI_TEST_REAL_MIC").is_none() { w.with_webview(|v| mac::quiet(v.inner())).unwrap(); }
     #[cfg(target_os = "linux")] let pretend = env::var_os("KAKUEKI_TEST_REAL_MIC").is_none();
     #[cfg(target_os = "linux")] w.with_webview(move |v| { use webkit2gtk::{SettingsExt, WebViewExt}; v.inner().set_is_muted(true); if let Some(s) = WebViewExt::settings(&v.inner()) { s.set_enable_mock_capture_devices(pretend); } }).unwrap();
     let port: u16 = env::var("KAKUEKI_TEST_DRIVE").ok().and_then(|p| p.parse().ok()).expect("a test build needs KAKUEKI_TEST_DRIVE"); let w = w.clone();
-    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/restart", post(|State(w): State<WebviewWindow>| async move { let me = w.state::<crate::App>(); if let Some(o) = &*me.own.lock().unwrap() && let Some(s) = &*o.now.lock().unwrap() { s.stop(); } })).route("/health", get(health)).route("/answer", post(|n: String| async move { answers(|a| { a.extend(n.parse::<usize>()); 0 }); })).route("/size", post(size)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/close", post(|State(w): State<WebviewWindow>| async move { let _ = w.close(); })).with_state(w);
+    let app = Router::new().route("/js", post(js)).route("/menu", get(items).post(choose)).route("/restart", post(|State(w): State<WebviewWindow>| async move { let me = w.state::<crate::App>(); if let Some(o) = &*me.own.lock().unwrap() && let Some(s) = &*o.now.lock().unwrap() { s.stop(); } })).route("/health", get(health)).route("/answer", post(|n: String| async move { answers(|a| { a.extend(n.parse::<usize>()); 0 }); })).route("/size", post(size)).route("/shot", get(shot)).route("/notes", get(|| async { NOTES.lock().unwrap().join("\n") })).route("/device", get(|| async { kakueki_device::system::list() }).post(|s: String| async move { kakueki_device::system::set(&s) })).route("/close", post(|State(w): State<WebviewWindow>, Query(q): Query<HashMap<String, String>>| async move { if let Some(w) = q.get("w").map_or(Some(w.clone()), |n| w.get_webview_window(n)) { let _ = w.close(); } })).with_state(w);
     async_runtime::spawn(async move { let l = tokio::net::TcpListener::bind(("127.0.0.1", port)).await.unwrap(); axum::serve(l, app).await.unwrap(); });
 }
 
