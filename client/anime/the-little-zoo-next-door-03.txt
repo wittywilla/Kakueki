@@ -205,7 +205,7 @@ mimi 246 sleepy pose=sit wear=scarf ears=down hold=book,both face=-1
 * wait 1
 &= oops | うさぎ と うさぎ | Two Rabbits | より marks the one that loses. わたしより いいです means "better than me", so Mimi went straight back to settle it.
 ^ 「 わたし より いい 」 は 、 「 わたし は 、 あの うさぎ ほど よくない 」 の 意味[いみ] です 。 ミミ さん は 、 すぐ 仕事[しごと] に 戻[もど]りました 。
-[xn5czoopath wide] At the zoo, Ponkotsu in paper ears stands on the left and Mimi, in her coat and scarf, on the right. They glare.
+[xn5czoopath wide] At the zoo, Ponkotsu in paper ears stands on the left and Mimi, in her scarf, on the right. They glare.
 * noise birds
 ponkotsu 110 angry
 + xn5cpaperears 110 62 90

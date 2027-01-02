@@ -129,7 +129,7 @@ kid smug
 * camera home in=0
 gran plain face=1
 林さん> 見[み]ません=見る 。 | Never.
-[xn5cflowers wide] Sora holds up the poster of the sunflower. Ms. Hayashi's smile goes out like a lamp.
+[xn5cflowers wide] Sora holds up the poster of the sunflower. Ms. Hayashi's smile disappears.
 * noise none
 kid 90 happy hat=ears hold=xn5cposter,both,110 feet=slippers
 gran 236 happy feet=slippers

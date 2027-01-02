@@ -130,7 +130,7 @@ kid puzzled
 ソラ> … 寒[さむ]い です か 。 | ...Are you cold?
 林さん> 寒[さむ]くない=寒い です 。 … くしゅん 。 | I am not cold. ...Achoo.
 * wait .5
-[xn5clanding wide] Ms. Hayashi puts down her shopping bag, looks at the rain, and then at Sora's small yellow umbrella.
+[xn5clanding wide] Ms. Hayashi puts down her shopping bag, listens for a moment, and then looks at Sora's small yellow umbrella.
 * noise rain
 + xn5cshopping 288 168 90
 kid 92 happy hold,down hold=xn5cyellowup,l

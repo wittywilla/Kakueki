@@ -16,7 +16,8 @@ const LOOK = {
   mei: { skin: pot('#FFDDC6'), hair: pot('#A4563F'), top: pot('#FFF6EC', W, W, W, '#E4536A'), sleeve: pot('#FFF6EC'), leg: pot('#FFDDC6'), fall: pot('#2F8F8A'), shoe: pot(W, W, W, W, '#8A3F55') },
   ken: { skin: pot('#C98D63'), hair: pot('#F2674A', G, G, G, '#3B2A2A'), top: pot('#FFFEFA', G, G, 'url(#ck)'), sleeve: pot(W, G, G, 'url(#ck)'), leg: pot('#8C7BB8', '#8C7BB8'), shoe: pot(W, W, W, W, '#4A4152') },
   boss: { skin: pot('#FBD9BE'), hair: pot('#A9A6B2', '#A9A6B2'), top: pot(W, G, '#56648C', '#56648C', '#D2485A'), sleeve: pot('#56648C', G, G, '#56648C'), leg: pot('#56648C', G, G, '#56648C'), shoe: pot(W, W, W, W, '#3B3346') },
-  clerk: { skin: pot(SKIN), hair: pot('#FFD15C', G, G, G, '#2C4E86'), top: pot(W, '#3FA37A', '#3FA37A'), sleeve: pot(W), leg: pot('#55607C', '#55607C'), shoe: pot(W, W, W, W, '#3B3346') },
+  clerk: { skin: pot(SKIN), hair: pot('#FFD15C', '#5A4438', G, G, '#2C4E86'), top: pot(W, '#3FA37A', '#3FA37A'), sleeve: pot(W), leg: pot('#55607C', '#55607C'), shoe: pot(W, W, W, W, '#3B3346') },
+  attendant: { skin: pot('#F3C9A5'), hair: pot('#E8604C', G, G, '#7B4B35', '#2C4E86'), top: pot(W, '#3FA37A', '#3FA37A'), sleeve: pot(W), leg: pot('#55607C', '#55607C'), shoe: pot(W, W, W, W, '#3B3346') },
   gran: { skin: pot('#FFE0C8'), hair: pot('#E6E1EC', '#E6E1EC'), top: pot('#FFF9EE', G, '#C59AD6'), sleeve: pot('#C59AD6', G, '#C59AD6'), leg: pot('#FFE0C8'), fall: pot('#8D6AA8', '#8D6AA8'), shoe: pot(W, W, W, W, '#6A4A5E') },
   jii: { skin: pot('#F7D2B2'), hair: pot('#F0EDF2', '#F0EDF2'), top: pot(W, '#8FA860', '#8FA860'), sleeve: pot('#8FA860', '#8FA860'), leg: pot('#A98462', G, '#A98462'), shoe: pot(W, W, W, W, '#5B4636') },
   kid: { skin: pot(SKIN), hair: pot('#5E4338', G, G, '#5E4338', '#5E4338'), top: pot('#8BD0E8'), sleeve: pot('#8BD0E8'), leg: pot('#E8604C'), shoe: pot(W, W, W, W, '#3B3346') },
@@ -46,7 +47,7 @@ export const brush = (part, s) => {
   if (part.k === 'face') return s.replaceAll(`fill="${M}"`, 'fill="#D9606C"').replaceAll(`stroke="${M}"`, 'stroke="#F2938F"').replaceAll(`"${K}"`, `"${LINE}"`);
   if (part.k === 'hat') return dip(s, HATS[part.name] || BARE_INK); if (part.k === 'glove') return s;
   if (part.k === 'prop' && SET_PROPS[part.name]) return s.replaceAll(`stroke="${K}"`, `stroke="${LINE}"`);
-  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); if (NEW_OUTFITS.has(part.wear) && /^(top|sleeve|leg|fall)$/.test(part.k) && !OVER_OWN[part.wear]?.includes(part.k)) return dip(s, BARE_INK); const own = isMade(part.name) ? {} : LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : isMade(part.name) ? dip(s, BARE_INK) : s;
+  if (part.k === 'prop') return shapes(dip(s, THINGS[part.name] || PLAIN), WHOLE[part.name] || []); if (NEW_OUTFITS.has(part.wear) && /^(top|sleeve|leg|fall)$/.test(part.k) && !OVER_OWN[part.wear]?.includes(part.k)) return dip(s, BARE_INK); const own = isMade(part.name) || part.name === 'shoe' ? {} : LOOK[part.name] || LOOK.haru, c = (part.wear && WEAR[part.name === 'mimi' && part.wear === 'overcoat' ? 'scarf' : part.wear]?.[part.k]) || own[part.k]; return c ? dip(s, c) : isMade(part.name) ? dip(s, BARE_INK) : s;
 };
 // One figure by itself, feet at the origin, in parts that CSS and the player can move.
 const cache = new Map();

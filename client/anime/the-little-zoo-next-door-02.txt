@@ -303,7 +303,7 @@ haru 112 puzzled feet=slippers
 * wait 1
 くまだ> … や 、 優[やさ]しい 人[ひと] です ね 。 おやすみなさい ！ | ...S-Someone nice, I think. Good night!
 * wait .8
-[room wide time=evening] Taku sits in his own room with his notebook. It's quiet. Then, very softly, somebody next door says good night.
+[room wide time=evening] Taku sits in his own room with his notebook. It's quiet. Then, very softly, somebody on the other side of the wall says good night.
 * noise crickets
 + xn5cboxes 60 190 90 back
 haru 190 plain pose=seiza hold=xn5clog,both,80 feet=slippers
