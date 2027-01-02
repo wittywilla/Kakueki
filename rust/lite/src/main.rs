@@ -53,7 +53,7 @@ fn main() {
         .on_menu_event(|app, e| menu::chosen(app, e.id().as_ref()))
         .setup(move |app| { if let Err(e) = start(app.handle(), home) { sorry("Kakueki Lite couldn't start", &e.to_string()); app.handle().exit(1); } Ok(()) })
         .build(made);
-    match app { Ok(app) => app.run(|_, _| {}), Err(e) => { sorry("Kakueki Lite couldn't start", &e.to_string()); std::process::exit(1) } }
+    match app { Ok(app) => app.run(|_, _e| { #[cfg(all(windows, feature = "drive"))] drive::ending(&_e); }), Err(e) => { sorry("Kakueki Lite couldn't start", &e.to_string()); std::process::exit(1) } }
 }
 /// The folder for this copy's data, and if it's one of its own. Only a portable copy that can't keep its data has to ask.
 fn where_to_keep() -> (PathBuf, bool) {
@@ -164,7 +164,8 @@ fn may_go(app: &AppHandle, u: &Url) -> bool {
     if cfg!(target_os = "linux") && u.as_str().starts_with("data:text/plain") { return true; }
     outside(app, u); false
 }
-fn may_listen(app: &AppHandle, kind: PermissionKind) -> PermissionResponse { if kind == PermissionKind::Microphone && may::listen(app) { PermissionResponse::Allow } else { PermissionResponse::Deny } }
+/// What the web engine asks about. Edge asks before a second file, such as an export after the recovery code. That's fine, because `save` checks and counts every file.
+fn may_use(app: &AppHandle, kind: PermissionKind) -> PermissionResponse { if match kind { PermissionKind::Microphone => may::listen(app), PermissionKind::AutomaticDownloads => app.state::<App>().open().is_some(), _ => false } { PermissionResponse::Allow } else { PermissionResponse::Deny } }
 /// Files go in Downloads, or where the person chooses in a Flatpak or Snap. They have to come from the server's page, and be of a kind that Kakueki makes: the recovery code, an export, a backup.
 fn save(app: &AppHandle, e: DownloadEvent<'_>) -> bool {
     let me = app.state::<App>();
@@ -204,7 +205,7 @@ fn window(app: &AppHandle) -> Result<(), AnyError> {
     let w = WebviewWindowBuilder::new(app, MAIN, WebviewUrl::CustomProtocol(first)).title("Kakueki Lite").inner_size(p.size.0, p.size.1).min_inner_size(p.least.0, p.least.1).prevent_overflow().visible(false).background_color(Color(23, 25, 48, 255)).disable_drag_drop_handler()
         .initialization_script(format!("if(!location.href.startsWith({OURS:?})&&!location.href.startsWith({:?})){{{}}}", server::DEMO, kakueki_device::SCRIPT)).on_navigation(move |u| may_go(&a, u))
         .on_new_window(move |u, _| { if b.state::<App>().open().is_some_and(|s| s.owns(&u)) { if let Some(w) = b.get_webview_window(MAIN) { thread::spawn(move || w.navigate(u)); } } else { outside(&b, &u); } NewWindowResponse::Deny })
-        .on_permission_request(move |_, kind| { let r = may_listen(&c, kind); #[cfg(feature = "drive")] drive::note("permission", &format!("{kind} {r}")); r })
+        .on_permission_request(move |_, kind| { let r = may_use(&c, kind); #[cfg(feature = "drive")] drive::note("permission", &format!("{kind} {r}")); r })
         .on_download(move |_, e| save(&d, e))
         .on_page_load(move |w, e| if e.event() == PageLoadEvent::Finished { #[cfg(windows)] UP.store(true, SeqCst); let app = w.app_handle(); let _ = w.show(); menu::zoom(app); if let Some(s) = old.lock().unwrap().take() { let a = app.clone(); thread::spawn(move || { let b = a.clone(); let _ = a.run_on_main_thread(move || open(&b, s)); }); } else { watch(app); } });
     #[cfg(windows)] let w = w.zoom_hotkeys_enabled(true);
@@ -234,9 +235,11 @@ fn engine(w: &WebviewWindow) -> tauri::Result<()> {
     #[cfg(target_os = "macos")] let _ = w; Ok(())
 }
 #[cfg(windows)] unsafe fn edge(c: &webview2_com::Microsoft::Web::WebView2::Win32::ICoreWebView2Controller) -> windows_core::Result<()> {
-    use webview2_com::{Microsoft::Web::WebView2::Win32::*, ServerCertificateErrorDetectedEventHandler, take_pwstr}; use windows_core::{HSTRING, Interface, PWSTR};
+    use webview2_com::{Microsoft::Web::WebView2::Win32::*, PermissionRequestedEventHandler, ServerCertificateErrorDetectedEventHandler, take_pwstr}; use windows_core::{HSTRING, Interface, PWSTR};
     unsafe {
         let core = c.CoreWebView2()?; let s: ICoreWebView2Settings2 = core.Settings()?.cast()?; let mut ua = PWSTR::null(); s.UserAgent(&mut ua)?; s.SetUserAgent(&HSTRING::from(format!("{} {WHO}", take_pwstr(ua))))?;
+        // Edge would keep a no to the microphone for good, and never ask the app again. The app keeps its own answers, so they can be changed.
+        let mut token = 0; core.add_PermissionRequested(&PermissionRequestedEventHandler::create(Box::new(|_, a| { if let Some(a) = a { a.cast::<ICoreWebView2PermissionRequestedEventArgs3>()?.SetSavesInProfile(false)?; } Ok(()) })), &mut token)?;
         // Edge would offer to go on past a bad certificate. This doesn't.
         let mut token = 0; core.cast::<ICoreWebView2_14>()?.add_ServerCertificateErrorDetected(&ServerCertificateErrorDetectedEventHandler::create(Box::new(|_, a| { if let Some(a) = a { a.SetAction(COREWEBVIEW2_SERVER_CERTIFICATE_ERROR_ACTION_CANCEL)?; } Ok(()) })), &mut token)
     }
