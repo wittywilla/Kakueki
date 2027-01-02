@@ -112,7 +112,7 @@
 路地|alley
 カエル|frog
 漬物|pickles
-二メートル|two metres
+二メートル|two meters
 井戸|well
 積もって|piling up, of snow (積もる)
 不十分|not enough
@@ -263,7 +263,7 @@
 一手|a move, in shogi or go
 招き猫|beckoning lucky cat
 審判|referee
-旅行者|traveller
+旅行者|traveler
 料理長|head chef
 エプロン|apron
 怒り|anger

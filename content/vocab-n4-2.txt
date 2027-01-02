@@ -137,7 +137,7 @@
 でございます|でございます|exp|is (very polite)
 かしこまりました|かしこまりました|exp|certainly (staff to customer)
 お待たせしました|おまたせしました|exp|sorry to have kept you waiting
-申し訳ございません|もうしわけございません|exp|I deeply apologise
+申し訳ございません|もうしわけございません|exp|I deeply apologize
 お邪魔します|おじゃまします|exp|thanks for having me (entering a home)
 お世話になりました|おせわになりました|exp|thank you for all your help
 おかげさまで|おかげさまで|exp|thankfully, thanks to you
@@ -212,7 +212,7 @@
 電池|でんち|n|battery
 機械|きかい|n|machine
 住所|じゅうしょ|n|address
-近所|きんじょ|n|neighbourhood
+近所|きんじょ|n|neighborhood
 寝坊|ねぼう|vs|oversleeping
 # School life|がっこう せいかつ|gakkou seikatsu
 席|せき|n|seat, place to sit
@@ -305,7 +305,7 @@
 転ぶ|ころぶ|v5|to trip and fall
 噛む|かむ|v5|to bite, chew
 # Food in detail|あじ|aji
-味|あじ|n|flavour
+味|あじ|n|flavor
 匂い|におい|n|smell
 油|あぶら|n|oil
 味噌|みそ|n|miso
@@ -324,7 +324,7 @@
 鍋|なべ|n|cooking pot
 ステーキ|ステーキ|n|steak
 ハンバーグ|ハンバーグ|n|hamburger steak
-濃い|こい|adj-i|strong (coffee), dark (colour)
+濃い|こい|adj-i|strong (coffee), dark (color)
 生|なま|n|raw, fresh (uncooked)
 # Shops and clothes|うりば|uriba
 値段|ねだん|n|price
@@ -338,8 +338,8 @@
 着物|きもの|n|kimono
 下着|したぎ|n|underwear
 手袋|てぶくろ|n|gloves
-指輪|ゆびわ|n|ring (jewellery)
-アクセサリー|アクセサリー|n|jewellery, accessory
+指輪|ゆびわ|n|ring (jewelry)
+アクセサリー|アクセサリー|n|jewelry, accessory
 サンダル|サンダル|n|sandals
 サイズ|サイズ|n|size (clothes)
 形|かたち|n|shape
@@ -350,7 +350,7 @@
 # On the move|のりもの|norimono
 乗り物|のりもの|n|transport, a ride
 旅館|りょかん|n|Japanese-style inn
-港|みなと|n|harbour, port
+港|みなと|n|harbor, port
 道路|どうろ|n|road (formal)
 通り|とおり|n|street
 坂|さか|n|slope, hill
@@ -374,7 +374,7 @@
 興味|きょうみ|n|interest (in something)
 漫画|まんが|n|manga, comic
 アニメ|アニメ|n|anime
-番組|ばんぐみ|n|TV or radio programme
+番組|ばんぐみ|n|TV or radio program
 コンサート|コンサート|n|concert
 展覧会|てんらんかい|n|exhibition
 試合|しあい|n|match, game (sport)

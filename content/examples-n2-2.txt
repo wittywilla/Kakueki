@@ -33,7 +33,7 @@
 @ 同意|どうい
 - 写真[しゃしん] を 載[の]せる 前[まえ] に 、 全員[ぜんいん] の {同意[どうい]} を 得[え]て ください 。|Please get everyone's consent before you post the photo.
 @ 同性婚|どうせいこん
-- {同性婚[どうせいこん]} を 認[みと]める 国[くに] は 、 この 二十年[にじゅうねん] で 大[おお]きく 増[ふ]えた 。|The number of countries that recognise same-sex marriage has grown a great deal over the past twenty years.
+- {同性婚[どうせいこん]} を 認[みと]める 国[くに] は 、 この 二十年[にじゅうねん] で 大[おお]きく 増[ふ]えた 。|The number of countries that recognize same-sex marriage has grown a great deal over the past twenty years.
 @ 証明書|しょうめいしょ
 - 窓口[まどぐち] で {証明書[しょうめいしょ]} を 受[う]け取[と]り 、 二人[ふたり] で 写真[しゃしん] を 撮[と]った 。|We picked up the certificate at the desk and took a photo together.
 @ 申請|しんせい
