@@ -52,12 +52,12 @@
 * clock 23:55
 * noise rain
 + n3rack 46 158 100
++ n3signdown 78 184 90
 kumada 300 plain wear=apron k=1.02
 + stall 316 194 100
 boss 156 tired down,front hold=n3redheld,r,70,40 from=left by=run in=1.6
 * sound running
 森> はあ … はあ … 。 間[ま]に合[あ]った=間に合う 。 | {はあ *Pant*}... {はあ#2 *pant*}... (I) {間に合った made it}.
-+ n3signdown 78 184 90
 + drips 156 112 110
 * wait .8
 kumada puzzled
@@ -67,8 +67,7 @@ kumada puzzled
 boss sad
 森> 差[さ]せない ん です 。 | (I) {差せない can't open} (it).
 * camera home in=0
-boss sweat umb,down hold=umbrella,l,92
-* sound umbrella-open
+boss sweat
 * wait .8
 * react boss thinking
 * wait .8
@@ -92,6 +91,7 @@ boss cry
 + stand 262 236 110
 kumada 250 puzzled wear=apron
 boss 95 sad umb,down hold=umbrella,l,92
+* sound umbrella-open
 森> けさ 、 この 駅[えき] の 傘立[かさた]て から 、 勝手[かって]に 持[も]って=持つ いきました=行く 。 | {けさ This morning}, (I) {持って+いきました took} (it) {から from} {この this} {駅 station's} {傘立て umbrella stand} {勝手に without asking}.
 [station wide time=day weather=rain cut=fade] That morning. One red umbrella is left in the umbrella stand. A sheet of paper lies face down on the floor beside it.
 * clock none
@@ -121,7 +121,7 @@ boss 95 sad front,down hold=n3redheld,l,70,-40
 kumada puzzled
 くまだ> この 雨[あめ] の 中[なか] を ？ | In {この this} {雨 rain}?
 boss angry
-森> 人[ひと] の 傘[かさ] です よ 。 勝手[かって]に 使[つか]えません=使える 。 | {人 Someone else's} {傘 umbrella}! (I) {使えません can't use} (it) {勝手に without asking}.
+森> 人[ひと] の 傘[かさ] です よ 。 勝手[かって]に 使[つか]えません=使う 。 | {人 Someone else's} {傘 umbrella}! (I) {使えません can't use} (it) {勝手に without asking}.
 * wait 1.2
 * camera in to=kumada zoom=2 in=0
 * wait 1
@@ -135,7 +135,7 @@ boss sad
 [tabletop close time=night] The handle of the red umbrella, with a name tag. The writing has worn away, and only one letter is left.
 + n3handle 176 78 130
 * wait 1.6
-森> 「 な 」 … 。 「 な 」 しか 読[よ]めません=読める 。 | "{な Na}"... (I) {しか+読めません can only read} "{な#2 Na}." | off
+森> 「 な 」 … 。 「 な 」 しか 読[よ]めません=読む 。 | "{な Na}"... (I) {しか+読めません can only read} "{な#2 Na}." | off
 [station mid time=night weather=rain] Kumada looks at the umbrella for a long moment. Mori doesn't notice.
 + stand 262 236 110
 kumada 250 sad wear=apron
@@ -214,7 +214,7 @@ gran plain
 * sound boing
 kumada 310 shock wear=apron under=1 k=1.02
 + stall 316 194 100 back
-+ umbrella 222 84 180 back
++ umbrella 222 66 150 back
 boss 222 shock back,back face=-1
 gran 84 shock face=1
 * wait 1.8
@@ -226,7 +226,7 @@ boss sweat
 - right | 盗[ぬす]む つもり は なかった=ない ん です 。 でも 、 勝手[かって]に 持[も]って=持つ いきました=行く 。 | (I) {なかった didn't} {つもり mean} to {盗む steal}, {でも but} {持って+いきました took} (it) {勝手に without asking}.
 - near | 盗[ぬす]む つもり だった=です ん です 。 | (I) {だった was} {つもり planning} to {盗む steal} (it). | えっ 。 わざと 盗[ぬす]んだ の ？ | {えっ What}? (You) {盗んだ stole} (it) {わざと on purpose}?
 - wrong | これ は 、 わたし の 傘[かさ] です 。 | {これ This} {です is} {わたし my} {傘 umbrella}. | あら 。 そう な の ？ | {あら Oh}. {そう Is that so}?
-?? 森[もり] さん は 、 どうして 雨[あめ] に ぬれました=ぬれる か 。 | 人[ひと] の 傘[かさ] を 勝手[かって]に 使[つか]えなかった=使える から です 。 | 傘[かさ] が 壊[こわ]れて=壊れる いた=いる から です 。 | 傘[かさ] を 会社[かいしゃ] に 忘[わす]れた=忘れる から です 。
+?? 森[もり] さん は 、 どうして 雨[あめ] に ぬれました=ぬれる か 。 | 人[ひと] の 傘[かさ] を 勝手[かって]に 使[つか]えなかった=使う から です 。 | 傘[かさ] が 壊[こわ]れて=壊れる いた=いる から です 。 | 傘[かさ] を 会社[かいしゃ] に 忘[わす]れた=忘れる から です 。
 = wet | He'd taken somebody else's umbrella, and felt too guilty to open it. | Why did Mori get wet?
 ^ 人[ひと] の 傘[かさ] だ から 、 勝手[かって]に 使[つか]えない と 思[おも]って 、 一日中[いちにちじゅう] 持[も]って 歩[ある]いて いました 。
 &= before
@@ -246,7 +246,7 @@ box> そして 終電[しゅうでん] は 、 毎晩[まいばん] 十秒[じ�
 * wait .6
 &= good | 借[か]りもの | Something Borrowed | 盗むつもりはなかった means he never meant to steal it. 盗むつもりだった would mean that was the plan.
 ^ 「 盗[ぬす]む つもり は なかった 」 は 、 盗[ぬす]む 気持[きも]ち が なかった と いう 意味[いみ] です 。 「 盗[ぬす]む つもり だった 」 だ と 、 わざと 盗[ぬす]んだ こと に なります 。
-[station wide time=night weather=rain] Mori bows very low, holding out the closed umbrella in both hands. Nakamura laughs.
+[station wide time=night weather=rain] Mori bows very low, with the closed umbrella in both hands. Nakamura laughs.
 * clock 23:58
 * noise rain
 kumada 300 happy wear=apron under=1 k=1.02
@@ -328,12 +328,11 @@ boss cry
 森> … 今度[こんど] は 、 ちゃんと 差[さ]します=差す 。 | ...{今度 This time}, (I) {差します will open} (it) {ちゃんと properly}.
 box> 本日[ほんじつ] の 最終[さいしゅう] 電車[でんしゃ] です 。 まもなく ドア が 閉[し]まります=閉まる 。 | (This) {です is} {本日 today's} {最終 last} {電車 train}. The {ドア doors} {閉まります will close} {まもなく shortly}.
 % 十秒[じゅうびょう] | Ten Seconds
-[station wide time=night weather=rain] The train stands with its doors shut. Behind the glass, Mori holds the red umbrella tight.
+[station wide time=night weather=rain] The train waits with its doors open. Mori stands just inside, holding the red umbrella tight.
 * clock 0:00
 * noise rain
-+ traininside 110 158 100 back
-boss 216 happy face=-1 under=1 g=157 k=.82 down,front hold=n3redheld,r,50,40
-+ lasttrainwindow 110 158 100 back
++ lasttrainopen 170 158 100 back
+boss 170 happy down,front hold=n3redheld,r,56,40 g=172 k=.8
 * wait 1
 * sound clock-tick
 * wait 1.6
@@ -347,6 +346,7 @@ mei 170 plain wear=uniform hat=rail
 mei shock
 * wait .8
 運転士> … 赤[あか]い 傘[かさ] 。 | ...A {赤い red} {傘 umbrella}.
+* sound doors
 * sound leave
 * wait 1.6
 [station wide time=night weather=rain] The train has gone. Tadokoro puts the sign back on the umbrella stand.

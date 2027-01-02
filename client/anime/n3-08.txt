@@ -1,0 +1,303 @@
+# a-n3-8 | N3 | あした は 試験[しけん] | Exam Tomorrow
+@ kind anime
+@ series five-minutes-to-the-last-train 8
+@ subtitles first
+@ about An old man in a school uniform has an exam in the morning, and five minutes left to study. Tadokoro offers to help, and is no help at all.
+@ stamp hexagon double #1F7A4A #B3352B | あしたは試験 | 23:55 | pencil 44 54 120; paper 66 46 70 ink=2
+@ person yamamoto hair=thinning,gray skin=2 looks=masculine age=older glasses=round top=cardigan,brown legs=pants,charcoal shoes=black
+@ cast くまだ kumada C Kumada
+@ cast 山本 yamamoto J Yamamoto
+@ cast 田所 attendant P Tadokoro
+@ cast 運転士 mei T The driver
+@ cast 星野 hoshiro D Hoshino
+@ word あした | tomorrow
+@ word おきます | to do something for now, or ahead of time
+@ word 前回[ぜんかい] | last time
+@ word 四分[よんぷん] | four minutes
+@ word 五十六[ごじゅうろく] | fifty-six
+@ word はっ | huh!, when you wake up suddenly
+@ word 中学[ちゅうがく] | junior high school
+@ word 制服[せいふく] | a uniform
+@ word ホットミルク | hot milk
+@ word いっしょ | together
+@ word 一問目[いちもんめ] | the first question
+@ word 二問目[にもんめ] | the second question
+@ word 二百円[にひゃくえん] | two hundred yen
+@ word 百二十円[ひゃくにじゅうえん] | a hundred and twenty yen
+@ word 八十円[はちじゅうえん] | eighty yen
+@ word 七十円[ななじゅうえん] | seventy yen
+@ word 十円[じゅうえん] | ten yen
+@ word 書[か]ける | to be able to write
+@ word 六十年[ろくじゅうねん] | sixty years
+@ word ころ | when, around the time
+@ word 七十九[ななじゅうきゅう] | seventy-nine
+@ word みます | to try doing
+@ word みて | to try doing
+@ word 三問目[さんもんめ] | the third question
+@ word 信濃川[しなのがわ] | the Shinano, Japan's longest river
+@ word 三乗[さんじょう] | the third power, like 5 × 5 × 5
+@ word 百二十五[ひゃくにじゅうご] | a hundred and twenty-five
+@ word 何秒[なんびょう] | how many seconds
+@ word 定刻[ていこく] | the set time, on time
+@ word 日誌[にっし] | a daily log
+@ word 不正解[ふせいかい] | a wrong answer
+@ word 筆箱[ふでばこ] | a pencil case
+@ word 三年生[さんねんせい] | a third-year student
+@ word 遅[おく]れ | a delay, being late
+@ word 道徳[どうとく] | right and wrong, as a school subject
+@ word 高卒認定試験[こうそつにんていしけん] | the high school equivalency exam
+@ word 受[う]かったら | if somebody passes an exam
+[station wide time=night] An old man sits on the bench in a black school uniform, asleep, with a notebook in his hand.
+* clock 23:55
+* noise evening
++ bench 170 166 150 back
+yamamoto 170 sleepy hold,down wear=gakuran hold=n3textbook,l,48 pose=sit
+* wait .8
+山本> … 七[しち] かける 八[はち] は … 五十六[ごじゅうろく] … 。 | ...{七 Seven} {かける times} {八 eight} is... {五十六 fifty-six}... | whisper
+* wait .6
+[station mid time=night] Tadokoro, the station worker, stands next to the sleeping man. They're wearing almost the same thing.
+attendant 240 puzzled wear=uniform face=-1
+yamamoto 110 sleepy wear=gakuran
+* wait .8
+田所> … 新[あたら]しい 駅員[えきいん] さん です か 。 | ...{です Are} (you) a {新しい new} {駅員+さん station attendant}?
+yamamoto shock
+山本> はっ ！ 試験[しけん] は ！ 試験[しけん] は 、 何時[なんじ] です か ！ | {はっ Huh}! The {試験 exam}! {何時 What time} {です is} the {試験#2 exam}!
+attendant shock
+田所> … 駅[えき] に 、 試験[しけん] は ありません=ある 。 | ...There {ありません is no} {試験 exam} at the {駅 station}.
+* sound record-scratch
+* titles
+% あと 四分[よんぷん] | Four Minutes Left
+[station wide time=night] Yamamoto stands very straight in front of Tadokoro and Kumada, the bear.
+* clock 23:56
+* noise evening
+yamamoto 100 proud wear=gakuran
+attendant 200 puzzled wear=uniform face=-1
+kumada 290 puzzled wear=apron face=-1
+山本> あした 、 高卒認定試験[こうそつにんていしけん] を 受[う]ける ん です 。 高校[こうこう] を 卒業[そつぎょう] した=する 人[ひと] と 同[おな]じ 力[ちから] が ある か 、 見[み]る 試験[しけん] です 。 | (I) {受ける am taking} the {高卒認定試験 high school equivalency exam} {あした tomorrow}. (It) {です#2 is} an {試験 exam} to {見る check} for the {同じ same} {力 skills} as {高校 high school} {卒業+した+人 graduates}.
+山本> 中学[ちゅうがく] を 出[で]て=出る 、 すぐ 働[はたら]き始[はじ]めた=働く もの で 。 | (I) {働き始めた started working} {すぐ right} {出て after} {中学 junior high}, {もの+で you see}.
+* mark exam
+kumada happy
+くまだ> その 制服[せいふく] は ？ | {その That} {制服 uniform}?
+yamamoto sweat
+山本> … 試験[しけん] に は 、 いりません=いる 。 一度[いちど] 、 着[き]て=着る みたかった=みる だけ です 。 | ...{いりません No need} for (it) at the {試験 exam}. (I) {だけ just} {みたかった wanted to try} {着て wearing} one {一度 once}.
+* sound sparkle
+* wait .8
+山本> コーヒー を ください 。 濃[こ]い の を 。 朝[あさ] まで 勉強[べんきょう] します=する 。 | {コーヒー Coffee}, {ください please}. A {濃い+の strong one}. (I) {勉強+します will study} {朝+まで until morning}.
+くまだ> はい 、 ホットミルク 。 | {はい Here}. {ホットミルク Hot milk}.
+yamamoto puzzled
+くまだ> 今夜[こんや] の 勉強[べんきょう] は 、 寝[ね]る こと だけ だ 。 | {今夜 Tonight's} {勉強 studying} {だ is} {だけ only} {寝る+こと sleeping}.
+* sound rimshot
+[station wide time=night] Tadokoro sits down on the bench next to Yamamoto.
++ bench 170 166 150 back
+yamamoto 120 sad wear=gakuran hold,down hold=papercuphot,l pose=sit
+attendant 218 plain wear=uniform pose=sit face=-1
+田所> ご家族[かぞく] は 、 応援[おうえん] して=する くれて=くれる いる でしょう=です ね 。 | (Your) {ご家族 family} {でしょう must be} {応援+して cheering} (you) {応援+して on}.
+yamamoto sweat
+山本> … 散歩[さんぽ] に 行[い]く と 言[い]って=言う 、 出[で]て=出る きました=くる 。 | ...(I) {言って said}, "{行く Going} for a {散歩 walk}," and {出て+きました came out}.
+?> 田所 | どうして 、 試験[しけん] の こと を 言[い]わない=言う ん です か 。 | {どうして Why} {言わない don't} (you) {言わない tell} (them) about the {試験 exam}? | 山本
+- right | また 落[お]ちたら=落ちる 、 恥[は]ずかしい から です 。 | {から Because} {落ちたら failing} {また again} would be {恥ずかしい embarrassing}.
+- near | また 受[う]かったら=受かる 、 恥[は]ずかしい から です 。 | {から Because} {受かったら passing} {また again} would be {恥ずかしい embarrassing}. | 受[う]かったら=受かる 、 いい じゃ ない です か 。 | {受かったら Passing} would be {いい good}, {じゃ+ない wouldn't it}?
+* mark failed
+* wait .8
+yamamoto sad
+山本> 去年[きょねん] は 、 だめ でした=です 。 だれ に も 言[い]えません=言う でした=です 。 | {去年 Last year} {でした was} {だめ no good}. (I) {言えません+でした#2 couldn't tell} {だれ+に+も anybody}.
+田所> でも 、 また 受[う]ける ん です ね 。 | {でも But} (you) {受ける are taking} (it) {また again}, {ね aren't you}?
+yamamoto happy
+山本> 孫[まご] が 、 高校[こうこう] の 三年生[さんねんせい] な ん です 。 いっしょ に 、 卒業[そつぎょう] したくて=する ね 。 | (My) {孫 granddaughter} {です is} a {三年生 third-year} in {高校 high school}. (I) {卒業+したくて want to graduate} {いっしょ+に together}, {ね you see}.
+attendant cry
+* sound sparkle
+* wait .8
+?? 山本[やまもと] は 、 あした 何[なに] を します=する か 。 | 試験[しけん] を 受[う]けます=受ける 。 | 高校[こうこう] で 教[おし]えます=教える 。 | 駅[えき] で 働[はたら]きます=働く 。
+= exam | 試験を受けるんです: he's taking an exam tomorrow. 受ける is the verb that goes with tests. | What is Yamamoto doing tomorrow?
+^ 山本[やまもと] は 中学[ちゅうがく] を 出[で]て 、 すぐ 働[はたら]きました 。 あした 、 高校[こうこう] を 卒業[そつぎょう] した 人[ひと] と 同[おな]じ 力[ちから] が ある か どう か を 見[み]る 試験[しけん] を 受[う]けます 。
+% あと 三分[さんぷん] | Three Minutes Left
+[station mid time=night] Tadokoro holds Yamamoto's book open and clears their throat.
+* clock 23:57
+* noise evening
+attendant 244 proud hold,down wear=uniform hold=n3textbook,l,48 face=-1
+yamamoto 104 plain wear=gakuran
+田所> では 、 わたし が 問題[もんだい] を 出[だ]しましょう=出す 。 一問目[いちもんめ] 。 水[みず] は 、 何度[なんど] で 沸[わ]きます=沸く か 。 | {では Then} {わたし I} {出しましょう will ask} the {問題 questions}. {一問目 Question one}. At {何度 what temperature} {沸きます does} {水 water} {沸きます boil}?
+山本> 百度[ひゃくど] です 。 | {百度 A hundred degrees}.
+attendant sweat
+* wait .8
+田所> … 正解[せいかい] です 。 たぶん 。 | ...{正解 Correct}. {たぶん Probably}.
+yamamoto puzzled
+山本> … たぶん ？ | ...{たぶん Probably}?
+* sound kettle
+くまだ> うん 、 百度[ひゃくど] だ 。 | {うん Yes}, {百度 a hundred degrees}. | off
+* sound rimshot
+[station wide time=night] Tadokoro points at a drinks machine.
++ vending 282 136 100 back
+attendant 190 angry down,point wear=uniform
+yamamoto 90 plain wear=gakuran
+田所> 二問目[にもんめ] 。 この 機械[きかい] に 二百円[にひゃくえん] 入[い]れて=入れる 、 百二十円[ひゃくにじゅうえん] の お茶[ちゃ] を 買[か]いました=買う 。 おつり は ？ | {二問目 Question two}. (I) {入れて put} {二百円 two hundred yen} in {この this} {機械 machine} and {買いました bought} a {百二十円+の 120-yen} {お茶 tea}. The {おつり change}?
+山本> 八十円[はちじゅうえん] です 。 | {八十円 Eighty yen}.
+田所> 違[ちが]います=違う 。 七十円[ななじゅうえん] です ！ この 機械[きかい] は 、 いつも 十円[じゅうえん] 返[かえ]して=返す くれません=くれる ！ | {違います Wrong}! {七十円 Seventy yen}! {この This} {機械 machine} {いつも+返して+くれません never gives back} {十円 ten yen}!
+yamamoto puzzled
+* sound beep
+* wait 1
+山本> … それ は 、 算数[さんすう] の 問題[もんだい] で は ない と 思[おも]います=思う 。 | ...{それ That} {ない isn't} an {算数 arithmetic} {問題 problem}, (I) {思います think}.
+* sound rimshot
+[tabletop close time=night] An open notebook. The same word is written over and over, neater every time: 卒業, graduation.
++ n3notebook 170 104 190
+* sound page-turn
+田所> … これ は ？ | ...{これ This one}? | off
+山本> この 字[じ] だけ は 、 きれい に 書[か]ける ん です 。 六十年[ろくじゅうねん] 、 練習[れんしゅう] した=する ので 。 | {この This} {字 word} {だけ alone}, (I) {書ける can write} {きれい+に beautifully}. {ので Because} (I) {練習+した practiced} for {六十年 sixty years}. | off
+山本> 仕事[しごと] へ 行[い]く とき 、 いつも 高校[こうこう] の 前[まえ] を 通[とお]って=通る いました=いる 。 いい なあ 、 と 思[おも]って=思う ね 。 | {行く+とき Going} to {仕事 work}, (I) {いつも always} {通って+いました passed} {前 in front of} a {高校 high school}. "{いい+なあ How nice}," (I) {思って thought}, {ね you know}. | off
+* wait 1.4
+[station wide time=night] Kumada and Tadokoro both look at Yamamoto. Yamamoto looks from one to the other.
+kumada 284 sad wear=apron face=-1
+attendant 64 cry wear=uniform
+yamamoto 176 plain wear=gakuran
+くまだ> 合格[ごうかく] したら=する 、 何[なに] が したい=する ん だ い ？ | {合格+したら After passing}, {何 what} {したい do} (you) {したい want to do}?
+yamamoto happy
+山本> 大学[だいがく] へ 行[い]きたい=行く です 。 卒業[そつぎょう] する ころ に は 、 七十九[ななじゅうきゅう] です が 。 | (I) {行きたい want to go} to {大学 college}. {ころ By} {卒業 graduation}, (I) {です#2 will be} {七十九 seventy-nine}, {が though}.
+attendant puzzled
+田所> … 勉強[べんきょう] しなくて=する も 、 七十九[ななじゅうきゅう] に は なります=なる よ 。 | ...{勉強+しなくて+も Even without studying}, (you) {なります will be} {七十九 seventy-nine}.
+* wait .8
+yamamoto shock
+山本> … 先生[せんせい] 。 | ...{先生 Teacher}.
+* sound sparkle
+* wait .8
+yamamoto sad
+?> くまだ | あした 、 自信[じしん] は ある かい ？ | {ある Are} (you) {自信 confident} about {あした tomorrow}? | 山本
+- right | 自信[じしん] は ありません=ある が 、 できる だけ やって=やる みます=みる 。 | (I) {ありません am not} {自信 confident}, {が but} {やって+みます will try} {できる+だけ as best I can}.
+- near | 自信[じしん] は ありません=ある が 、 できる だけ やって=やる みて=みる ください 。 | (I) {ありません am not} {自信 confident}, {が but} {ください please} {やって+みて try} {できる+だけ as best you can}. | … わたし が 受[う]ける の かい ？ | ...Am {わたし I} the one {受ける taking} (it)?
+- wrong | ありません=ある 。 やはり 、 やめて=やめる おきます=おく 。 | (I) {ありません am not}. (I) {やめて+おきます had better not}, {やはり after all}. | えっ 。 ここ まで 来[き]て=来る ？ | {えっ What}? After {来て coming} {ここ+まで this far}?
+&= before
+[station wide time=night] An empty bench. Kumada and Tadokoro stand on each side of it.
+* noise none
++ bench 170 170 130 back
+kumada 276 puzzled wear=apron face=-1
+attendant 62 sweat wear=uniform
+box> 前回[ぜんかい] 。 運転士[うんてんし] は 、 終電[しゅうでん] が 止[と]まる たび に 、 ベンチ を 見[み]て=見る いた=いる 。 | {前回 Last time}. {たび+に Every time} the {終電 last train} {止まる stopped}, the {運転士 driver} {見て+いた looked at} a {ベンチ bench}.
+[cab mid time=night] The driver sits in the cab, looking sad.
+* noise train
+mei 170 sad wear=uniform hat=rail
++ console 170 204 100
+box> その ベンチ に 座[すわ]って=座る いた=いる 人[ひと] は 、 まだ 戻[もど]らない=戻る 。 | The {人 person} who {座って+いた used to sit} on {その that} {ベンチ bench} {まだ+戻らない still isn't back}.
+* wait .6
+&= good | できる だけ | As Best You Can | やってみます is "I'll try". やってみてください is "please try". He isn't confident, and he's going anyway.
+^ 「 やって みます 」 は 自分[じぶん] が する こと 、 「 やって みて ください 」 は 相手[あいて] に 頼[たの]む こと です 。 山本[やまもと] は 、 自信[じしん] が なくて も 、 受[う]ける こと に しました 。
+[station mid time=night] Yamamoto stands up straight. Tadokoro salutes.
+* clock 23:58
+yamamoto 104 proud wear=gakuran
+attendant 244 happy head,down wear=uniform face=-1
+田所> … 合格[ごうかく] です 。 | ...(You) {合格 pass}.
+yamamoto puzzled
+山本> まだ 、 受[う]けて=受ける いません=いる が 。 | (I) {受けて+いません haven't taken} (it) {まだ yet}, {が though}.
+&= oops for=2 | 三問目[さんもんめ] | Question Three | やめておきます is "I'd better not". He meant it, for about ten seconds. できるだけやってみます, "I'll try as best I can", was still in there.
+^ 「 やめて おきます 」 は 、 「 しない こと に します 」 と いう 意味[いみ] です 。 でも 、 山本[やまもと] は 本当[ほんとう] は 、 あきらめたくなかった の です 。
+[station wide time=night] Yamamoto walks away with his head down. Tadokoro runs after him, holding the book.
+* clock 23:58
+yamamoto 120 sad wear=gakuran
+attendant 40 shock hold,down wear=uniform hold=n3textbook,l,48
+yamamoto 290 by=walk in=1.8 wait=no
+attendant 190 by=run in=1.2
+田所> 三問目[さんもんめ] ！ 日本[にほん] で 一番[いちばん] 長[なが]い 川[かわ] は ！ | {三問目 Question three}! The {一番+長い longest} {川 river} in {日本 Japan}!
+yamamoto puzzled face=-1
+山本> 信濃川[しなのがわ] です 。 | The {信濃川 Shinano River}.
+田所> 五[ご] の 三乗[さんじょう] は ！ | {五 Five} to the {三乗 third power}!
+山本> 百二十五[ひゃくにじゅうご] です 。 | {百二十五 One hundred twenty-five}.
+* wait .8
+attendant happy
+田所> … 全部[ぜんぶ] 、 できる じゃ ない です か 。 | ...(You) {できる can do} {全部 all of it}, {じゃ+ない can't you}?
+yamamoto shock
+* wait .6
+山本> … あ 。 | ...{あ Oh}.
+&= always
+[station wide time=night] Yamamoto opens his pencil case on the bench. Tadokoro looks over his shoulder.
+* clock 23:58
+* noise evening
++ bench 170 166 150 back
+yamamoto 130 plain wear=gakuran pose=sit hold,hold hold=n3pencilcase,both,80
+attendant 250 puzzled wear=uniform face=-1
+山本> 鉛筆[えんぴつ] を 、 確認[かくにん] して=する おきます=おく 。 | (I) {確認+して+おきます will check} (my) {鉛筆 pencils}.
+* sound paper
+yamamoto shock
+[tabletop close time=night] A pencil case with a folded note inside. It says おじいちゃん、がんばって, "Good luck, Grandpa!"
++ n3pencilnote 170 108 190
+* mark note
+* wait 1.6
+[station mid time=night] Yamamoto is in tears. Tadokoro doesn't know where to look.
+yamamoto 120 cry wear=gakuran
+attendant 244 sweat wear=uniform face=-1
+山本> … 孫[まご] の 字[じ] です 。 | ...(My) {孫 granddaughter's} {字 handwriting}.
+田所> … 散歩[さんぽ] に 、 その 制服[せいふく] です から ね 。 | ...{その That} {制服 uniform}, for a {散歩 walk}, {から+ね after all}.
+* sound rimshot
+* wait 1
+[station wide time=night] The last train is here. Yamamoto stands inside the open doors, holding Tadokoro's stopwatch.
+* clock 23:59
+* sound arrive
+* sound doors
++ lasttrainopen 170 158 100 back
+yamamoto 170 happy hold,down wear=gakuran hold=stopwatch,l g=172 k=.8
+attendant 280 happy wear=uniform face=-1
+山本> 先生[せんせい] 。 最後[さいご] に 、 わたし から 問題[もんだい] です 。 | {先生 Teacher}. A {最後 last} {問題 question}, {わたし+から from me}.
+attendant puzzled
+% 十秒[じゅうびょう] | Ten Seconds
+[station mid time=night] Yamamoto holds up the stopwatch. Tadokoro starts to sweat.
+* clock 0:00
+* noise none
++ lasttrainopen 100 200 130 back
+yamamoto 100 plain down,hold wear=gakuran hold=stopwatch,r
+attendant 262 sweat wear=uniform face=-1
+山本> 終電[しゅうでん] は 、 毎晩[まいばん] 、 何時[なんじ] 何分[なんぷん] 何秒[なんびょう] に 出[で]ます=出る か 。 | At {何時 what hour}, {何分 what minute}, and {何秒 what second} {出ます does} the {終電 last train} {出ます leave} {毎晩 every night}?
+* sound clock-tick
+* wait 1
+attendant shock
+田所> … 定刻[ていこく] です 。 日誌[にっし] に も 、 そう 書[か]いて=書く います=いる 。 | ...{定刻 On time}. (I) {書いて+います write} {そう that} in the {日誌 log}, {も too}.
+田所> 十秒[じゅうびょう] は 、 遅[おく]れ に 入[はい]りません=入る 。 | {十秒 Ten seconds} {入りません doesn't count} as a {遅れ delay}.
+山本> … どうして 、 十秒[じゅうびょう] だ と 知[し]って=知る いる ん です か 。 | ...{どうして How} {知って+いる do} (you) {知って+いる know} (it) {だ is} {十秒 ten seconds}?
+* sound clock-tick
+* wait 1
+山本> 先生[せんせい] 。 … 不正解[ふせいかい] です 。 | {先生 Teacher}. ...(That) {です is} {不正解 incorrect}.
+* sound doors
+* sound leave
+[tabletop close time=night cut=fade] The station log. Every line says the same thing: 定刻, on time.
+* clock none
+* noise evening
++ n3log 170 104 190
+* wait 1
+box> 田所[たどころ] は 、 五年間[ごねんかん] 、 毎晩[まいばん] 「 定刻[ていこく] 」 と 書[か]いて=書く きた=くる 。 | For {五年間 five years}, {田所 Tadokoro} {書いて+きた has written} "{定刻 on time}" {毎晩 every night}.
+* mark log
+[station mid time=night] Tadokoro stares at a pen. Kumada watches.
+attendant 110 sad down,hold wear=uniform hold=pen,r,70 face=1
+kumada 264 plain wear=apron face=-1
+* wait 1
+くまだ> … 書[か]かない=書く の かい ？ | ...{書かない Aren't} (you) {書かない writing} (it)?
+* wait .8
+田所> … 算数[さんすう] は 、 苦手[にがて] な ん です 。 | ...(I) {です am} {苦手 bad} at {算数 arithmetic}.
+くまだ> 道徳[どうとく] の 問題[もんだい] だ と 思[おも]う よ 。 | (It) {だ is} an {道徳 ethics} {問題 problem}, (I) {思う think}.
+* wait 1
+田所> … 書[か]きます=書く 。 … 「 定刻[ていこく] 」 。 | ...(I) {書きます will write} (it). ..."{定刻 On time}."
+* wait 1.6
+[cab mid time=night] The driver is in the cab, looking down at the controls.
+* noise train
+mei 170 plain wear=uniform hat=rail
++ console 170 204 100
+* wait 1
+運転士> … 五年[ごねん] 、 毎晩[まいばん] 、 十秒[じゅうびょう] 。 | ...{五年 Five years}. {毎晩 Every night}. {十秒 Ten seconds}.
+* camera in to=mei zoom=1.6 in=2
+mei puzzled
+運転士> どうして 、 だれ も 、 何[なに] も 言[い]わない=言う ん だろう=だ 。 | {だろう I wonder} {どうして why} {だれ+も nobody} {言わない says} {何+も#2 anything}.
+* wait 2
+&= next | 十秒[じゅうびょう] | Ten Seconds
+[station wide time=night] An owl in a green jacket stands on the platform, holding a stopwatch. Tadokoro has gone stiff.
+* clock 23:55
+* noise evening
+attendant 264 shock wear=uniform face=-1
+hoshiro 100 plain hold,down hold=stopwatch,l
+* sound clock-tick
+星野> 本社[ほんしゃ] から 来[き]ました=来る 、 星野[ほしの] です 。 時間[じかん] を 調[しら]べる 仕事[しごと] を して=する います=いる 。 | (I) {です am} {星野 Hoshino}, {から from} {本社 head office}. (My) {仕事 job} is {調べる checking} the {時間 time}.
+? 山本[やまもと] は 、 どうして 家族[かぞく] に 言[い]いません=言う でした=です か 。 | また 落[お]ちたら=落ちる 恥[は]ずかしい から です 。 | 家族[かぞく] が いない=いる から です 。 | 試験[しけん] を 忘[わす]れて=忘れる いた=いる から です 。
+= failed | 落ちる is to fail an exam, and 受かる is to pass one. He didn't pass last year, and hadn't told anyone. | Why hadn't Yamamoto told his family?
+^ 山本[やまもと] は 、 去年[きょねん] も 試験[しけん] に 落[お]ちました 。 また 落[お]ちたら 恥[は]ずかしい から 、 「 散歩[さんぽ] に 行[い]く 」 と 言[い]いました 。
+? 筆箱[ふでばこ] の 中[なか] に 、 何[なに] が ありました=ある か 。 | 孫[まご] の 手紙[てがみ] です 。 | 切符[きっぷ] です 。 | 去年[きょねん] の 試験[しけん] です 。
+= note | His granddaughter had slipped a note in. She'd known all along. | What was in the pencil case?
+^ 「 おじいちゃん 、 がんばって 」 と 書[か]いて ありました 。 孫[まご] は 、 試験[しけん] の こと を 知[し]って いた の です 。
+? 田所[たどころ] は 、 日誌[にっし] に 何[なん] と 書[か]いて=書く います=いる か 。 | 時間[じかん] どおり だ と 書[か]いて=書く います=いる 。 | 十秒[じゅうびょう] 遅[おく]れた=遅れる と 書[か]いて=書く います=いる 。 | 何[なに] も 書[か]いて=書く いません=いる 。
+= log | 定刻 means "on time". The train has left ten seconds late every night for five years. | What does Tadokoro write in the log?
+^ 「 定刻[ていこく] 」 は 、 「 決[き]まった 時間[じかん] どおり 」 と いう 意味[いみ] です 。 本当[ほんとう] は 、 毎晩[まいばん] 十秒[じゅうびょう] 遅[おく]れて います 。
+~ 試験に落ちる is to fail an exam, and 試験に受かる is to pass one. First you 受ける, take, it. 落とす is to drop a thing, or a class you didn't pass.
+^ 試験[しけん] は 「 受[う]ける 」 。 だめ だったら 「 落[お]ちる 」 、 よかったら 「 受[う]かる 」 と 言[い]います 。

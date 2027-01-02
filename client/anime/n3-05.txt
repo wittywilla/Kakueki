@@ -1,0 +1,310 @@
+# a-n3-5 | N3 | 部長[ぶちょう] が 泣[な]く | The Boss Cries
+@ kind anime
+@ series five-minutes-to-the-last-train 5
+@ subtitles first
+@ about Mimi has five minutes to tell the boss one thing: "I quit." The boss starts crying before Mimi can say it.
+@ stamp soft double #4D4B8F #B3352B | 部長が泣く | 23:55 | letter 50 54 130; drops 73 32 60 ink=2
+@ cast くまだ kumada C Kumada
+@ cast ミミ mimi G Mimi
+@ cast 森 boss U Mori
+@ cast 田所 attendant P Tadokoro
+@ cast 運転士 mei T The driver
+@ cast 清 isamu K Kiyoshi
+@ word あした | tomorrow
+@ word 五年前[ごねんまえ] | five years ago
+@ word 前回[ぜんかい] | last time
+@ word 四分[よんぷん] | four minutes
+@ word ぬれて | to get wet
+@ word がんばろう | let's do our best, from 頑張る
+@ word 知[し]り合[あ]い | somebody you know
+@ word しかられて | to be told off, from 叱る
+@ word しかって | to tell somebody off, from 叱る
+@ word まね | copying somebody
+@ word 退職届[たいしょくとどけ] | a letter of resignation
+@ word うわあ | waaah!
+[station wide time=night] Mori, a man in a suit, walks up to the drinks stand with a red umbrella. Kumada, the bear, is behind it.
+* clock 23:55
+* noise evening
++ stall 232 194 100
+kumada 258 plain wear=apron k=1.02
+boss 84 happy down,hold hold=n3redheld,r,70,40 from=left by=walk in=1.5
+森> こんばんは 。 傘[かさ] を 、 返[かえ]し=返す に 来[き]ました=来る 。 | {こんばんは Good evening}. (I) have {来ました come} to {返し return} the {傘 umbrella}.
+kumada happy
+くまだ> ぬれて=ぬれる いない=いる ね 。 | (It) {いない isn't} {ぬれて wet}, {ね huh}.
+boss proud
+森> 今度[こんど] は 、 ちゃんと 差[さ]しました=差す 。 そして 、 乾[かわ]かしました=乾かす 。 | {今度 This time}, (I) {ちゃんと properly} {差しました opened} (it). {そして And} {乾かしました dried} it.
+* wait .6
+[station mid time=night] Mimi, a rabbit, stands alone with an envelope, breathing fast.
+mimi 160 sweat hold,hold hold=n3letternew,both,46
+ミミ> 五分[ごふん] だけ 。 五分[ごふん] だけ 、 がんばろう=がんばる 。 | {だけ Just} {五分 five minutes}. {だけ#2 Just} {五分#2 five minutes}. {がんばろう Be brave}. | whisper
+mimi angry
+ミミ> 「 部長[ぶちょう] 、 お話[はなし] が あります=ある 」 。 よし 。 | "{部長 Boss}, (I) {あります have} {お話 something to say}." {よし Right}. | whisper
+[station wide time=night] Mimi marches up to Mori and holds out the envelope.
+boss 232 happy face=-1
+mimi 90 sweat hold,hold hold=n3letternew,both,46 from=left by=walk in=1.2
+ミミ> 部長[ぶちょう] ！ お話[はなし] が … 。 | {部長 Boss}! (I have) {お話 something}...
+boss shock
+* wait .8
+boss cry
+* sound sad-sting
+* wait 1
+mimi shock
+ミミ> 部長[ぶちょう] 、 わたし は まだ 何[なに] も 言[い]って=言う いません=いる 。 | {部長 Boss}, {わたし I} {言って+いません haven't said} {何+も anything} {まだ yet}.
+* sound record-scratch
+* titles
+% あと 四分[よんぷん] | Four Minutes Left
+[station mid time=night] Mori can't stop crying. Kumada puts a box of tissues on the counter.
+* clock 23:56
+* noise evening
++ stand 262 236 110
++ n3tissues 214 168 80
+kumada 284 puzzled wear=apron
+boss 90 cry
+くまだ> 二人[ふたり] は 、 知[し]り合[あ]い かい ？ | Do {二人 you two} {知り合い know each other}?
+ミミ> 昼間[ひるま] は 、 会社[かいしゃ] で 働[はたら]いて=働く いる ん です 。 部長[ぶちょう] の 下[した] で 。 | In the {昼間 daytime}, (I) {働いて+いる work} at a {会社 company}. {下 Under} (my) {部長 boss}. | off
+森> … コーヒー を 、 ください 。 砂糖[さとう] を 二[ふた]つ 。 | ...{コーヒー Coffee}, {ください please}. With {二つ two} {砂糖 sugars}.
+kumada shock
+* wait .8
+kumada plain
+くまだ> … はい 、 水[みず] 。 | ...{はい Here}, {水 water}.
+boss puzzled
+森> あの 、 コーヒー を … 。 | {あの Um}, (I asked for) {コーヒー coffee}...
+kumada happy
+くまだ> 先[さき] に 、 泣[な]いた=泣く 分[ぶん] を 飲[の]み なさい 。 | {先+に First}, {飲み+なさい drink} {分 as much as} (you) {泣いた cried}.
+* sound rimshot
+[station wide time=night] Mori points at the envelope in Mimi's hands.
+mimi 96 sweat hold,hold hold=n3letternew,both,46
+boss 236 cry point,down face=-1
+森> ミミ さん 。 その 封筒[ふうとう] は … もしかして … 。 | {ミミ Mimi}. {その That} {封筒 envelope}... {もしかして could it be}...?
+?> 森 | わたし に 、 何[なに] を 言[い]い=言う に 来[き]た=来る ん です か 。 | {何 What} have (you) {来た come} to {言い say} to {わたし me}? | ミミ
+- right | 会社[かいしゃ] を 、 やめさせて=やめる ください 。 | {ください Please} {やめさせて let} (me) {やめさせて quit} the {会社 company}.
+- near | 会社[かいしゃ] を 、 やめさせたい=やめる ん です 。 | (I) {やめさせたい want to make} (someone) {やめさせたい quit} the {会社 company}. | えっ 。 わたし が 、 やめる の か ？ | {えっ What}? {わたし I} am {やめる quitting}?
+* mark quit
+* wait 1
+boss sad down,down
+* wait .8
+森> … やっぱり 。 | ...{やっぱり I knew it}.
+[station close time=night] Mori wipes his eyes and puts his glasses straight.
+boss C! sad
+森> 毎日[まいにち] 、 心配[しんぱい] して=する いた=いる ん です 。 今日[きょう] か 、 あした か 、 と 。 | (I) {心配+して+いた have been worrying} {毎日 every day}. {今日 Today}? {あした Tomorrow}?
+[station wide time=night] Mori counts on his fingers. Mimi shakes their head.
+mimi 96 puzzled
+boss 236 sweat down,hold face=-1
+森> 給料[きゅうりょう] です か 。 残業[ざんぎょう] です か 。 … この ネクタイ です か 。 | The {給料 pay}? The {残業 overtime}? ...{この This} {ネクタイ tie}?
+mimi shock
+ミミ> ネクタイ ？ いいえ 、 ネクタイ は 好[す]き です 。 | {ネクタイ The tie}? {いいえ No}, (I) {好き like} the {ネクタイ#2 tie}.
+boss happy down,down
+森> … そう です か 。 よかった=いい 。 | ...{そう Really}? {よかった Good}.
+* sound rimshot
+* wait .6
+?? ミミ は 、 どうして 部長[ぶちょう] に 会[あ]い=会う に 来[き]ました=来る か 。 | 会社[かいしゃ] を やめたい=やめる から です 。 | 傘[かさ] を 借[か]りたい=借りる から です 。 | 歌[うた] を 聞[き]いて=聞く ほしい から です 。
+= quit | Mimi asks 会社をやめさせてください, "please let me quit". | Why did Mimi come to see the boss?
+^ 「 やめさせて ください 」 は 、 「 やめて も いい です か 。 お願[ねが]い します 」 と いう 意味[いみ] です 。 ミミ は 、 会社[かいしゃ] を やめたい の です 。
+% あと 三分[さんぷん] | Three Minutes Left
+[station mid time=night] Mimi looks at Mori. Mori is pulling something out of his jacket.
+* clock 23:57
+* noise evening
+mimi 92 puzzled
+boss 226 sad face=-1
+ミミ> どうして 、 そんな に 泣[な]く ん です か 。 | {どうして Why} are (you) {泣く crying} {そんな+に so much}?
+boss 226 sad down,hold hold=n3letterold,r,46
+森> 実[じつ] は … わたし も 、 持[も]って=持つ いる ん です 。 | {実+は The truth is}... {わたし I} {持って+いる have} (one), {も too}.
+mimi shock
+* wait .6
+[tabletop close time=night] Two envelopes side by side. Both say 退職届, letter of resignation. One is new. The other is yellow and soft at the corners.
++ n3letternew 108 96 108
++ n3letterold 236 100 108
+* sound paper
+* mark letters
+ミミ> … 古[ふる]い です ね 。 | ...(It) {です is} {古い old}, {ね isn't it}? | off
+森> 五年[ごねん] 、 ポケット に 入[い]れて=入れる います=いる 。 | (It) has {入れて+います been} in (my) {ポケット pocket} for {五年 five years}. | off
+ミミ> どうして 、 出[だ]さなかった=出す ん です か 。 | {どうして Why} {出さなかった didn't} (you) {出さなかった hand} (it) {出さなかった in}? | off
+森> 毎朝[まいあさ] 、 「 今日[きょう] こそ 」 と 思[おも]う ん です 。 でも 、 怖[こわ]くて=怖い ね 。 | {毎朝 Every morning}, (I) {思う think}, "{今日+こそ Today for sure}." {でも But} (I) am {怖くて scared}, {ね you see}. | off
+[office wide time=night cut=fade] An empty desk in a dark office, with a cardboard box on it.
+* noise none
++ desk 200 158 110
++ box 200 124 64
++ n3dark 170 100 200
+box> 五年前[ごねんまえ] 、 森[もり] の 先輩[せんぱい] が 、 仕事[しごと] で 全部[ぜんぶ] を 失[うしな]った=失う 。 | {五年前 Five years ago}, {森 Mori's} {先輩 older colleague} {失った lost} {全部 everything} at {仕事 work}.
+森> 悪[わる]い の は 、 先輩[せんぱい] で は ありません=ある でした=です 。 わたし は 、 それ を 知[し]って=知る いました=いる 。 | (My) {先輩 colleague} {ありません+でした was not} the one {悪い at fault}. {わたし I} {知って+いました knew} {それ that}. | off
+* wait .6
+森> 知[し]って=知る いた=いる のに 、 何[なに] も 言[い]えなかった=言う 。 | (I) {知って+いた knew}, {のに but} {言えなかった couldn't say} {何+も anything}. | off
+* mark silent
+* wait 1
+[station mid time=night] Mori holds the old envelope. Mimi looks sad, too.
+* noise evening
+mimi 92 sad
+boss 226 sad down,hold hold=n3letterold,r,46 face=-1
+森> それから 、 だれ か が やめる と 、 思[おも]い出[だ]す ん です 。 また 、 わたし の せい だ と 。 | {それから Ever since}, when {だれ+か somebody} {やめる quits}, (I) {思い出す remember}. That (it) {だ is} {わたし my} {せい fault} {また again}.
+[station mid time=night] Kumada leans over the counter. There's a paper cup of water on it.
++ stand 262 236 110
++ n3watercup 210 172 110
+kumada 284 sad wear=apron
+boss 90 sad
+くまだ> その 先輩[せんぱい] は 、 今[いま] 、 どこ に いる ん だ い ？ | {どこ Where} {いる is} {その that} {先輩 colleague} {今 now}?
+森> わかりません=わかる 。 会社[かいしゃ] を やめて=やめる から 、 だれ も 連絡[れんらく] が 取[と]れない=取る ん です 。 | (I) {わかりません don't know}. {から Since} (he) {やめて quit} the {会社 company}, {だれ+も nobody} can get in {連絡 touch}.
+* wait .6
+くまだ> … そう かい 。 待[ま]つ の は 、 長[なが]い ね 。 | ...{そう+かい I see}. The {待つ wait} is {長い long}, {ね isn't it}?
+[station mid time=night] Mori turns to Mimi and stands up straight.
+mimi 92 sad
+boss 244 plain face=-1
+ミミ> … 部長[ぶちょう] 。 | ...{部長 Boss}.
+* wait .6
+?> 森 | 正直[しょうじき] に 言[い]って=言う ください 。 わたし は 、 悪[わる]い 部長[ぶちょう] でした=です か 。 | {ください Please} {言って speak} {正直+に honestly}. {でした Was} {わたし I} a {悪い bad} {部長 boss}? | ミミ
+- right | いいえ 。 部長[ぶちょう] に しかられて=しかる 、 よかった=いい です 。 | {いいえ No}. (I) {です am} {よかった glad} (I) was {しかられて told off} by {部長 you}.
+- near | いいえ 。 部長[ぶちょう] を しかって=しかる 、 よかった=いい です 。 | {いいえ No}. (I) {です am} {よかった glad} (I) {しかって told} {部長 you} {しかって off}. | … わたし 、 しかられて=しかる いました=いる か ？ | ...{わたし I} was {しかられて+いました being told off}?
+- wrong | はい 。 毎日[まいにち] 、 泣[な]かされました=泣く 。 | {はい Yes}. (You) {泣かされました made} (me) {泣かされました cry} {毎日 every day}. | やっぱり ！ わたし は 、 悪[わる]い 部長[ぶちょう] だ ！ | {やっぱり I knew it}! {わたし I} {だ am} a {悪い bad} {部長 boss}!
+&= before
+[station wide time=night] Harada, a man in an orange shirt, holds a phone and cries. Kumada and Tadokoro are crying, too.
+* noise none
+kumada 284 cry wear=apron face=-1
+attendant 50 cry wear=uniform face=1
+goro 166 cry cheek,down hold=phone,l,38
+box> 前回[ぜんかい] 。 五年前[ごねんまえ] の 夜[よる] 、 子供[こども] に 電話[でんわ] を した=する お客[きゃく]さん が いた=いる 。 | {前回 Last time}. One {夜 night} {五年前 five years ago}, {いた there was} a {お客さん customer} who {電話+した called} (his) {子供 child}.
+[cab mid time=night] The driver sits in the cab, looking sad.
+* noise train
+mei 170 sad wear=uniform hat=rail
++ console 170 204 100
+box> 終電[しゅうでん] の 運転士[うんてんし] は 、 お父[とう]さん の メッセージ を 、 まだ 消[け]して=消す いない=いる 。 | The {終電 last train's} {運転士 driver} {まだ still} {消して+いない hasn't deleted} (their) {お父さん dad's} {メッセージ message}.
+* wait .6
+&= good | 五年前[ごねんまえ] の 言葉[ことば] | Words from Five Years Ago | しかられて、よかった, "I'm glad I was told off". With しかられて, Mori is the one doing the telling off, and you're the one who's grateful.
+^ 「 しかられる 」 は 、 相手[あいて] が しかる こと です 。 「 しかられて 、 よかった 」 で 、 感謝[かんしゃ] の 気持[きも]ち が 伝[つた]わりました 。
+[station mid time=night] Mori has stopped crying. Mimi smiles.
+* clock 23:58
+mimi 92 happy
+boss 244 puzzled face=-1
+ミミ> 一番[いちばん] 厳[きび]しくて=厳しい 、 一番[いちばん] 長[なが]く=長い 教[おし]えて=教える くれました=くれる 。 | (You) were the {厳しくて strictest}, and {教えて+くれました taught} (me) the {長く longest}.
+boss cry
+森> うわあ … ！ | Waaah...!
+mimi sweat
+ミミ> あっ 、 また ！ | {あっ Oh}, {また again}!
+&= oops for=2 | もう 一箱[ひとはこ] | One More Box | 毎日、泣かされました means "you made me cry every day". It was meant as a joke, but Mori isn't a man to joke with tonight. しかられて、よかったです would have said thank you.
+^ 「 泣[な]かされました 」 は 、 「 あなた の せい で 泣[な]いた 」 と いう 意味[いみ] です 。 冗談[じょうだん] でした が 、 部長[ぶちょう] は 、 もっと 泣[な]いて しまいました 。
+[station wide time=night] Mori is down on his knees, crying. Kumada runs over with another box of tissues.
+* clock 23:58
+mimi 92 shock
+boss 196 cry pose=kneel
+kumada 292 sweat hold,hold hold=n3tissues,both,60 wear=apron from=right by=run in=1 face=-1
+くまだ> もう 一箱[ひとはこ] ！ | {もう+一箱 One more box}!
+mimi sweat
+ミミ> 冗談[じょうだん] です ！ 冗談[じょうだん] です よ ！ | (It) {です is} a {冗談 joke}! (It) {です#2 is} a {冗談#2 joke}!
+* wait .6
+ミミ> しかられて=しかる 、 よかった=いい です 。 本当[ほんとう] に 。 | (I) {です am} {よかった glad} (I) was {しかられて told off}. {本当+に Truly}.
+boss sad
+森> … 今[いま] の は 、 どっち です か 。 | ...{今+の Just now}, {どっち which} {です was} (it)?
+&= always
+[station wide time=night] Mori reads the note that Mimi put in with it, a red pencil in his hand. Mimi watches, and doesn't move.
+* clock 23:58
+* noise evening
+mimi 92 sweat
+boss 240 plain hold,hold hold=paper,l,70;redpencil,r,60 face=-1
+* sound page-turn
+森> 「 歌[うた] の 仕事[しごと] を する こと に なりました=なる 」 。 | "(I) {なりました am going to} {する do} {歌 singing} {仕事 work}."
+ミミ> はい 。 来月[らいげつ] から 、 小[ちい]さい 店[みせ] で 歌[うた]います=歌う 。 | {はい Yes}. {から From} {来月 next month}, (I) {歌います will sing} at a {小さい little} {店 place}.
+* wait .6
+boss angry
+森> … だめ です 。 | ...{だめ No good}.
+mimi shock
+ミミ> えっ 。 | {えっ What}?
+森> 漢字[かんじ] が 違[ちが]います=違う 。 「 お世話[せわ] 」 の 「 話[わ] 」 が 、 「 語[ご] 」 に なって=なる います=いる 。 | The {漢字 kanji} {違います is wrong}. The {話 話} in {お世話 お世話} has {なって+います become} {語 語}.
+* sound rimshot
+mimi laugh
+* wait 1
+[station wide time=night] The last train is in, with its doors open. Tadokoro looks at a stopwatch.
+* clock 23:59
+* sound arrive
+* sound doors
++ lasttrainopen 170 158 100 back
+attendant 44 puzzled down,hold wear=uniform hold=stopwatch,r
+mimi 120 happy
+boss 248 sad face=-1
+田所> ドア が 閉[し]まります=閉まる よ 。 | The {ドア doors} are {閉まります closing}.
+ミミ> 部長[ぶちょう] 。 お世話[せわ] に なりました=なる 。 | {部長 Boss}. {お世話+に+なりました Thank you for everything}.
+mimi sad pose=bow
+* wait 1
+mimi 170 happy pose=none by=walk in=1
+% 十秒[じゅうびょう] | Ten Seconds
+[station mid time=night] Mimi stands on the train, just inside the open doors. Mori stands stiffly on the platform.
+* clock 0:00
+* noise none
++ lasttrainopen 100 200 130 back
+mimi 100 happy
+boss 262 angry face=-1
+* wait 1
+森> ミミ さん ！ | {ミミ Mimi}!
+mimi puzzled
+* wait .6
+boss cry
+* mark comeback
+森> 困[こま]ったら=困る 、 いつでも 戻[もど]って=戻る 来[き]なさい=来る ！ | {困ったら When} (you) are {困ったら in trouble}, {戻って+来なさい come back} {いつでも anytime}!
+森> 五年前[ごねんまえ] に 、 そう 言[い]いたかった=言う ！ | (I) {言いたかった wanted to say} {そう that} {五年前 five years ago}!
+mimi cry
+ミミ> … はい ！ | ...{はい Yes}!
+* wait 1.4
+田所> … お客[きゃく]さん も 、 この 電車[でんしゃ] です よ ね 。 | ...{この This} {です is} {お客さん your} {電車 train}, {も too}, {ね isn't it}? | off
+boss shock
+* sound record-scratch
+* wait 1
+森> … あ 。 | ...{あ Oh}.
+[station wide time=night] Mimi and Mori stand side by side on the train, looking in different directions.
++ lasttrainopen 170 158 100 back
+mimi 148 sweat face=-1 g=172 k=.8
+boss 194 sweat face=1 g=172 k=.8
+* wait 1.4
+ミミ> … どこ まで です か 。 | ...{どこ+まで How far} (are you going)?
+森> … 終点[しゅうてん] まで です 。 | ...{まで To} the {終点 last stop}.
+mimi tired
+ミミ> … わたし も です 。 | ...{わたし Me}, {も too}.
+* sound rimshot
+* wait 1
+くまだ> お客[きゃく]さん ！ 砂糖[さとう] 二[ふた]つ の コーヒー は 、 だれ の まね だ い ？ | {お客さん Sir}! {コーヒー Coffee} with {二つ two} {砂糖 sugars}: {だれ who} are (you) {まね copying}? | off
+boss puzzled
+* mark sugar
+森> 先輩[せんぱい] です 。 この 駅[えき] で 、 いつも 飲[の]んで=飲む いました=いる 。 | An {先輩 older colleague}. (He) {いつも always} {飲んで+いました drank} (it) at {この this} {駅 station}.
+* sound doors
+* sound leave
+[station wide time=night] The train has gone. Kumada stands at the counter and can't look away from the second cup of coffee.
+* clock none
+* noise evening
++ stall 150 194 100
++ papercuphot 104 131 64
+kumada 176 shock wear=apron k=1.02
+attendant 282 puzzled wear=uniform face=-1
+田所> くまだ さん ？ 顔[かお] が 青[あお]い です よ 。 | {くまだ Kumada}? (Your) {顔 face} {です is} {青い pale}.
+* wait .8
+くまだ> 毛[け] が ある のに 、 わかる の かい 。 | (You) can {わかる tell}, {のに even though} (I) {ある have} {毛 fur}?
+* sound rimshot
+* wait 1
+* camera in to=kumada zoom=2.4 in=0
+kumada sad
+くまだ> … 名前[なまえ] を 、 聞[き]く の を 忘[わす]れた=忘れる よ 。 | ...(I) {忘れた forgot} to {聞く ask} (his) {名前 name}.
+* wait 1.6
+[cab mid time=night] The driver is in the cab, next to a small paper cup.
+* noise train
+mei 170 plain wear=uniform hat=rail
++ console 170 204 100
++ papercuphot 274 168 50
+* wait 1
+運転士> … 甘[あま]い 。 | ...{甘い Sweet}.
+* camera in to=mei zoom=1.6 in=2
+mei sad
+運転士> お父[とう]さん 。 よく 、 こんな に 甘[あま]い コーヒー が 飲[の]めた=飲む ね 。 | {お父さん Dad}. {よく How} could (you) {飲めた drink} {コーヒー coffee} {こんな+に this} {甘い sweet}?
+* wait 2
+&= next | 海[うみ] まで 、 二枚[にまい] | Two Tickets to the Sea
+[station wide time=night] An old couple hurry in. The woman is in a purple kimono, and the man is in slippers.
+* clock 23:55
+* noise evening
+tomoe 210 laugh
+isamu 120 sweat feet=slippers
+清> 待[ま]って=待つ くれ … 。 スリッパ が … 。 | {待って+くれ Wait}... (My) {スリッパ slippers}...
+? 森[もり] さん は 、 どうして 古[ふる]い 退職届[たいしょくとどけ] を 持[も]って=持つ いました=いる か 。 | 先輩[せんぱい] を 助[たす]けられなかった=助ける から です 。 | 歌[うた] の 仕事[しごと] が したかった=する から です 。 | ミミ に もらった=もらう から です 。
+= silent | He knew it wasn't his colleague's fault, and couldn't say so. He's blamed himself ever since. | Why was Mori carrying an old letter of resignation?
+^ 先輩[せんぱい] は 悪[わる]くない と 知[し]って いた のに 、 何[なに] も 言[い]えません でした 。 それで 、 五年[ごねん] も 自分[じぶん] を 責[せ]めて いました 。
+? 森[もり] さん は 、 電車[でんしゃ] の 前[まえ] で ミミ に 何[なん] と 言[い]いました=言う か 。 | いつでも 戻[もど]って=戻る 来[き]なさい=来る 。 | 絶対[ぜったい] に やめる な 。 | 漢字[かんじ] を 勉強[べんきょう] し なさい 。
+= comeback | 困ったら、いつでも戻って来なさい: "if you're in trouble, come back anytime". It's what he couldn't say five years ago. | What did Mori call out to Mimi at the train?
+^ 「 困[こま]ったら 、 いつでも 戻[もど]って 来[き]なさい 」 と 言[い]いました 。 五年前[ごねんまえ] 、 先輩[せんぱい] に 言[い]いたかった 言葉[ことば] です 。
+? 砂糖[さとう] が 二[ふた]つ の コーヒー は 、 もともと だれ が 飲[の]んで=飲む いました=いる か 。 | 森[もり] さん の 先輩[せんぱい] です 。 | 森[もり] さん の 娘[むすめ] です 。 | 田所[たどころ] さん です 。
+= sugar | His colleague always drank it at this station, and Mori copies him. Kumada knows somebody else who did. | Who used to drink coffee with two sugars?
+^ 森[もり] さん は 、 先輩[せんぱい] の まね を して います 。 先輩[せんぱい] は 、 この 駅[えき] で 、 いつも 砂糖[さとう] を 二[ふた]つ 入[い]れて 飲[の]んで いました 。
+~ やめさせてください asks to be allowed to quit. Change one sound and やめさせたい means you want to make somebody else quit.
+^ 「 やめさせて ください 」 は 自分[じぶん] が やめる とき 、 「 やめさせたい 」 は ほか の 人[ひと] を やめさせる とき に 使[つか]います 。

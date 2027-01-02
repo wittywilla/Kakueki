@@ -145,9 +145,11 @@ haru 120 plain pose=sit hold=papercup,r face=1 feet=slippers
 ケン> うん 。 | {うん Yeah}.
 * wait 1.8
 ハル> ケン が いない=いる 間[あいだ] 、 カレー が 余[あま]る ね 。 | {間 While} {ケン you} {いない are away}, {カレー curry} {余る will be left over}, {ね huh}?
+* clock none
 * camera in to=ken zoom=2.2 in=0
 ken happy
 ケン> 二人分[ふたりぶん] 作[つく]る から だ よ 。 | (That) {だ is} {から because} (you) {作る make} {二人分 enough for two}.
+* clock 23:57
 * camera in to=haru zoom=2.2 in=0
 haru sad
 * wait 1
@@ -183,9 +185,11 @@ haru 120 laugh pose=sit hold=papercup,r face=1 feet=slippers
 haru plain
 ハル> … うそ 。 | ...{うそ No way}.
 * wait 1.2
+* clock none
 * camera in to=ken zoom=2.2 in=0
 ken plain
 ケン> じゃあ 、 一緒[いっしょ] に 言[い]おう=言う 。 今[いま] 、 一番[いちばん] 言[い]いたい こと 。 せーの … | {じゃあ Then} {言おう let's say} (it) {一緒+に together}. {こと The thing} (we) {一番 most} {言いたい want to say} {今 right now}. {せーの Ready}...
+* clock 23:57
 * camera home in=0
 * wait .8
 ケン> 寂[さび]しい 。 | (I) {寂しい will miss} (you).
@@ -279,10 +283,10 @@ haru 360 laugh by=run
 + papercuphot 142 156 74
 + papercup 190 156 74
 * wait 1.8
-[station wide time=night cut=cut] The train stands at the platform with its doors shut and its lights on. It isn't moving.
+[station wide time=night cut=cut] The train stands at the platform with its lights on. It isn't moving.
 * clock 0:00
 * noise none
-+ lasttrain 170 166 100
++ lasttrain 432 190 170
 * wait 1.5
 * sound clock-tick
 * wait 2
@@ -334,13 +338,12 @@ mei sad
 [station wide time=night weather=rain] Rain. A soaked man in a suit holds a bright red umbrella that clearly isn't his.
 * clock 23:55
 * noise rain
-boss 130 sweat umb,down hold=umbrella,l,92
-* sound umbrella-open
+boss 130 sweat down,front hold=n3redheld,r,70,40
 kumada 300 puzzled wear=apron k=1.02
 + stall 316 194 100
 くまだ> その 傘[かさ] 、 お客[きゃく]さん の じゃない ね 。 | {その That} {傘 umbrella} {じゃない isn't} {お客さん+の yours}, {ね is it}?
 ! ザー
-? ハル は 、 どうして 歯[は]ブラシ の こと を 二回[にかい] も 聞[き]きました=聞く か 。 | 本当[ほんとう] に 言[い]いたい こと が 言[い]えなかった=言える から です 。 | ケン が 歯[は]ブラシ を 忘[わす]れた=忘れる から です 。 | 歯[は]ブラシ を 買[か]いたかった から です 。
+? ハル は 、 どうして 歯[は]ブラシ の こと を 二回[にかい] も 聞[き]きました=聞く か 。 | 本当[ほんとう] に 言[い]いたい こと が 言[い]えなかった=言う から です 。 | ケン が 歯[は]ブラシ を 忘[わす]れた=忘れる から です 。 | 歯[は]ブラシ を 買[か]いたかった から です 。
 = ask | Haru talks about toothbrushes and gloves to avoid the one thing they mean. | Why did Haru ask about the toothbrush twice?
 ^ 本当[ほんとう] に 言[い]いたい こと を 言[い]う の が 怖[こわ]くて 、 歯[は]ブラシ や 手袋[てぶくろ] の 話[はなし] ばかり して いました 。
 ? くまだ は 、 どうして コーヒー で は なくて 、 お茶[ちゃ] を 出[だ]しました=出す か 。 | ハル が つらそう に 見[み]えた=見える から です 。 | コーヒー が なかった=ない から です 。 | ケン が お茶[ちゃ] を 頼[たの]んだ=頼む から です 。
