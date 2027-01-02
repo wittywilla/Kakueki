@@ -55,8 +55,8 @@ To skip that step, download and start Kakueki from Terminal instead. Put the ver
 
 ```bash
 V=0.2.0-alpha
-curl -fLO "https://github.com/wittywilla/Kakueki/releases/download/v$V/kakueki-$V.zip"
-unzip -q "kakueki-$V.zip"
+curl -fLO "https://github.com/wittywilla/Kakueki/releases/download/v$V/Kakueki-Server-$V.zip"
+unzip -q "Kakueki-Server-$V.zip"
 "./Kakueki-$V/start.command"
 ```
 

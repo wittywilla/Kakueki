@@ -39,7 +39,7 @@ You can also install an unofficial copy of Kakueki or Kakueki Lite [with AltStor
 
 ## A server
 
-Get the plain `kakueki-` file ending in `.zip`, without a system in its name. Unzip it, then [start the server](INSTALL.md#1-start-the-server).
+Get the file that starts with `Kakueki-Server-`. It works on Mac, Windows and Linux. Unzip it, then [start the server](INSTALL.md#1-start-the-server).
 
 ## Other files
 
