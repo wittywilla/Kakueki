@@ -9,7 +9,7 @@ export const beats = kana => [...kana].reduce((a, c) => { if (small.test(c) && a
 export const sung = src => parseTokens(src).filter(t => !t.punct).map(t => ({ t, n: beats(t.kana).length }));
 // Puts a word back the way it's written in the songs.
 export const markup = w => w.segs.map(g => (g.r ? `${g.t}[${g.r}]` : g.t)).join('');
-const PARTICLE = /^[はがのにもをでと、。 ]$|^(?:です|でした|ます|います|から|まで|だけ|ほど|ながら|それでも|いく|くる|なる|ので|よ|ね|か)$/;
+const PARTICLE = /^[はがのにもをでと、。 ]$|^(?:です|でした|ます|います|から|まで|だけ|ほど|ながら|それでも|のに|いる|いて|いい|しまった|しまう|よと|いく|くる|なる|ので|よ|ね|か)$/;
 // Two lines with a word taken out. The other choices come from the rest of the song.
 export function gaps(x) {
   const all = x.lines.map(l => parseTokens(l[0]).filter(t => !t.punct && !PARTICLE.test(t.surface) && t.surface.length > 1)), pool = [...new Map(all.flat().map(t => [t.surface, t])).values()];

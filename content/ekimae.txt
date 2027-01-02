@@ -65,7 +65,7 @@
 フリータイム|ふりーたいむ|時間を気にしないで歌えます|Free time: stay as long as you like|on a sign|Free to stay, not free of charge. Look for the hours it covers.
 ワンドリンク制|わんどりんくせい|一人一つ飲み物を頼みます|One drink each, minimum|on a sign|Everyone has to order at least one drink. Soft drinks count.
 次は誰の番ですか|つぎはだれのばんですか|次に歌う人は誰ですか|Whose turn is it?|you say|To offer someone the mic, hold it out and say どうぞ.
-お時間十分前です|おじかんじゅっぷんまえです|あと十分で終わります|You have ten minutes left|staff say|They ring the phone in your room. Say 分かりました if you're leaving.
+お時間十分前です|おじかんじゅっぷんまえです|あと十分で終わります|You have ten minutes left|staff say|They call the phone in your room. Say 分かりました if you're leaving.
 三十分延長できますか|さんじゅっぷんえんちょうできますか|あと三十分いてもいいですか|Can we stay another 30 minutes?|you say|They may say no if someone has booked the room after you.
 割り勘にしましょう|わりかんにしましょう|みんなで同じだけ払いましょう|Let's split the bill|you say|割り勘 is paying the same amount each.
 # Drugstore|ドラッグストア|doraggu sutoa

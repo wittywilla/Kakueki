@@ -5,7 +5,7 @@ export const OUTINGS = [
   q('k-desk', 'karaoke', '部屋[へや]に 入[はい]るまで', 'A room, please', '室', {
     friends: ['みんなで 出発[しゅっぱつ]', 'All aboard the song room', 'cheer', 'Everyone found the right door. Nobody sang to strangers.'],
     solo: ['ひとり、 満員[まんいん]', 'A full house of one', 'proud', 'No queue, no requests, and the applause is excellent.'],
-    booked: ['予約[よやく]どおり', 'Right on time', 'conductor', 'You rang, you came, and the room was waiting.'],
+    booked: ['予約[よやく]どおり', 'Right on time', 'conductor', 'You called, you came, and the room was waiting.'],
   }, ['受付[うけつけ]から 部屋[へや]まで 、 一人[ひとり]で できますか 。', 'From the front desk to your room: how many, how long, and what to drink.']),
   q('k-remote', 'karaoke', 'リモコンを 使[つか]おう', 'Run the karaoke remote', '操', {
     queue: ['曲[きょく]が 入[はい]りました', 'Songs in the queue', 'happy', 'Every request went in, and everybody got a turn.'],
