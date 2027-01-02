@@ -126,14 +126,30 @@ Open **Read** for:
 - **Manga** from two panels to sixteen. Choose a length to suit the time you have. **Vertical** switches to traditional top-to-bottom text.
 - **Anime**, short cartoons where you answer for the characters. Press the big button at the top to start, or to go on from where you stopped. Each series has its own page, where you can mark an episode as watched or not watched. Marking never changes your points or stamps. A series that tells one story shows its episodes as stops on a line, with the next one marked. If you can watch a series in any order, it says so. Nothing is locked, so you can always jump around.
 - **Side quests**, where you get something done in Japanese, such as buying lunch, catching a train, reporting a lost umbrella or talking to your boss. Fourteen are animated, with more than one ending.
+- **Your stamp book**, with a stamp for every stop, line, story, conversation, manga, article and side quest ending, and for days of study. See below.
 - **Visiting and living in Japan**, 41 topics for a trip, a move or everyday life, such as hotels, clinics, finding a home and work contracts. Search, or choose a level. Each topic has phrases, scenes to practice with made-up details, and facts with a link to check the latest. Every topic has a scene for newcomers and for each level from N5 to N1, and a **日本語だけ** switch that puts the explanations in Japanese too. It teaches the language and what to expect. It isn't legal, tax, immigration or medical advice.
-- **Stamps**, a different one for every side quest ending and every reading quest. The picture shows how you earned it.
 
 **Tap any word** to see its reading and meaning, hear it, or add it to your reviews. **English** shows the translation.
 
 On easier stories, words light up as they're read aloud. That help fades as the stories get harder. You can change it in Settings.
 
 <br clear="right">
+
+### Your stamp book
+
+Open it from the map, from your IC card page, or with the **Stamps** tab in Read.
+
+- Each tab is for one kind of stamp: lessons, side quests, conversations and so on. The front page has your newest ones.
+- An empty place shows the outline and how to earn it. A question mark is a surprise.
+- Choose any stamp to see it large, with its story, the words in it, and a link to where it came from.
+- **Silver, gold and shimmering ink** are for the harder ones, such as a whole line or a hundred days of study, and for some surprises. None of them depend on luck. The ones for a date come round again every year.
+- **Every anime episode has a stamp**, whichever way it ends. You have to watch to the end: marking an episode as watched doesn't count. A whole season earns a gold stamp, and a whole series earns a big one in **rainbow foil**. If more episodes are still coming, the book says so, and the stamp waits for the last one.
+- **日本語だけ (Japanese only)** at the top turns the whole book into easy Japanese.
+- You keep a stamp for good once you have it. Stamps for things you did before the book existed are already inside.
+- **Change the cover** to pick a colour and a name.
+- Your stamps go wherever your progress goes: **Export my data**, backups, and a new device.
+
+If you use a server, its owner can make stamps too. They have a part of the book of their own.
 
 ## Games
 

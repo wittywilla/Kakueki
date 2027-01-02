@@ -2,8 +2,16 @@
 
 ## 0.2.0-alpha
 
+- **A stamp for every anime episode**, whichever way it ends. It lands on the end screen, and episodes you finished before are already in your book. Finish a whole season for a gold stamp, and a whole series for a big one in rainbow foil. They wait until the last planned episode is out, and the book shows how far along you are.
+- **The stamp book looks and feels like a real one**, with stitched paper pages that turn, colored tabs, washi tape, and ink that's pressed a little unevenly. Every empty place says how to fill it, and the whole book can be read in Japanese only.
+- **A stamp book.** Every stop, line, story, conversation, manga and article now has its own stamp, more than 900 in all, in a book with tabs, pages that turn and a cover you can choose. Stamps for everything you've already done are inside.
+- **Special stamps** in silver, gold and shimmering ink, for whole lines, long runs of study days, and a few surprises. They come from what you do, never from luck.
+- **Server owners can make their own stamps**, with pictures, shapes, inks and words, or a picture of their own. [How to make one](docs/SERVER.md#your-own-stamps).
+- A side quest, manga or conversation you finish without a connection is now saved, and sent when you're back online.
 - **Take your progress from the demo with you.** Save it as a file in the demo on kakueki.app, then load it into a server, the full app, or the demo in another browser. You see what it adds first, nothing you have is replaced, and you can undo it. Points, stamps and test results stay where you earned them.
-- **Connect to a server whenever you like.** To take your progress along, choose **Export my data** in the app and **Load progress** on the server. It brings what you've learned. Points, stamps and test results stay where you earned them.
+- **Connect to a server whenever you like.** On phones and tablets, Kakueki offers to copy your progress to the server, and keeps what was there before so you can undo it. In the computer apps, choose **Export my data**, then **Load progress** on the server. Points, stamps and test results stay where you earned them.
+- **Kakueki Lite for Mac, Windows and Linux.** A tiny app that opens your own Kakueki server in a window of its own.
+- **Kakueki and Kakueki Lite for iPhone and iPad, with AltStore.** They're unofficial copies for now, and [the guide](docs/ALTSTORE.md) has every step.
 - **Anime.** Short animated series for every level, from complete beginner to N1, with voices, sound effects, subtitles that suit your level, a quiz, and endings that depend on what you choose. They're made with the same characters as the manga.
 - **A careful second look at everything.** An AI playing a very strict Japanese tutor read the lessons, practice tests, manga, anime and most of the games. Hundreds of lines are now more natural, answers that could be argued with are gone, and stories no longer contradict themselves. It isn't a check by a native speaker, and those are still very welcome.
 - **Life in Japan:** your first IC card, road signs, bicycles, a day at school, clubs, university, shrines and temples, holidays, gifts, a neighborhood disaster drill, the public bath and more. Visiting or moving? Pick a path, or wander.
