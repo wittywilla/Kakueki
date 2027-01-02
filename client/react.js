@@ -14,7 +14,9 @@
 // Nothing waits for a reaction. It only changes how someone looks for a moment, so screen readers never hear it: if it matters, say it in words too.
 // With reduced motion the face changes and nothing moves. During timed and graded tests (body.testing) nothing happens at all.
 // Nobody is ever sad about, cross with or laughing at the learner: everyone() only uses the kind ones below.
-// This file imports nothing, so the server can check names with it too. Mike redraws himself (el.look in mascot.js); everyone else is drawn over by face().
+// This file only imports arms.js, which imports nothing, so the server can check names with it too. Mike redraws himself (el.look in mascot.js); everyone else is drawn over by face().
+
+import { bothArms } from './arms.js';
 
 // eyes, mouth and mark are drawn in face(). move is in MOVES. paws are only for show while moving. mike is the mood he takes.
 export const REACTIONS = {
@@ -102,21 +104,25 @@ const MOVES = {
   start: u => ['body', [T(`translateY(${-8 * u}px) scale(.98,1.04)`, .15), T('scale(1.02,.98)', .35), T('none', .5)], 700], fidget: (u, s) => ['body', [.15, .3, .45, .6].map((o, i) => T(`translateX(${(i % 2 ? 1.5 : -1.5) * s * u}px)`, o)), 1000], bow: u => ['head', [T(`translateY(${9 * u}px) scale(1,.94)`, .3), T(`translateY(${9 * u}px) scale(1,.94)`, .6)], 1300],
 };
 const still = () => matchMedia('(prefers-reduced-motion: reduce)').matches, busy = new WeakMap();
-const PAWS = { clap: [[-6, 32], [6, 32]], up: [[-27, 2], [27, 2]], wave: [[28, 4]] };
-function paws(kind, fur, k) {
-  const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.innerHTML = PAWS[kind].map(([x, y]) => `<g><ellipse cx="${x}" cy="${y}" rx="6.500" ry="7.500" fill="${fur}" stroke="#00000030" stroke-width="1.500"/></g>`).join('');
-  [...g.children].forEach((p, i) => { const out = i ? 1 : -1, steps = kind === 'clap' ? [T(`translateX(${10 * out}px)`), T('none')] : kind === 'up' ? [T('translateY(7px)'), T('translateY(-3px)')] : [T('translateX(-4px)'), T('translateX(5px)')]; p.animate(steps, { duration: (kind === 'clap' ? 150 : 230) * k, iterations: 8, direction: 'alternate', easing: 'ease-in-out' }); });
-  return g;
+// Which way the arms go (arms.js), and how far they swing at the shoulder, in degrees. Staff who were drawn with arms move their own: the left one from and to, then the right one. scaleY(-1) lifts a hanging arm with its elbow still outwards.
+const PAWS = { clap: { arms: 'together', swing: [0, -16], own: ['rotate(-12deg)', 'rotate(-30deg)', 'rotate(20deg)', 'rotate(38deg)'] }, up: { arms: 'up', swing: [-5, 9], own: ['rotate(-8deg) scaleY(-1)', 'rotate(12deg) scaleY(-1)', 'rotate(8deg)', 'rotate(-12deg)'] }, wave: { arms: 'down wave', swing: [-7, 13], own: ['rotate(-10deg) scaleY(-1)', 'rotate(16deg) scaleY(-1)', 'rotate(-10deg)', 'rotate(16deg)'], one: true } };
+function paws(who, name, fur, k) {
+  const q = PAWS[name], kind = (who.getAttribute('class').match(/is-(\w+)/) || [])[1], own = [...who.querySelectorAll('.a-arm')].filter(a => !a.closest('.a-arms')), run = (a, [from, to]) => a.animate([T(from), T(to)], { duration: (name === 'clap' ? 150 : 230) * k, iterations: 8, direction: 'alternate', easing: 'ease-in-out' });
+  if (own.length) return { moves: (q.one ? own.slice(-1) : own).map(a => run(a, a.classList.contains('r') ? q.own.slice(2) : q.own.slice(0, 2))), bits: [] };
+  if (kind === 'maimai') return { moves: [], bits: [] }; // a snail
+  const bits = bothArms(kind, q.arms, fur).map((art, front) => { if (!art) return null; const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'); g.innerHTML = art; front ? who.append(g) : who.prepend(g); return g; }).filter(Boolean);
+  const moves = bits.flatMap(g => [...g.querySelectorAll('.a-arm')].filter(a => !q.one || a.classList.contains('r')).map(a => run(a, q.swing.map(n => `rotate(${a.classList.contains('r') ? n : -n}deg)`))));
+  return { bits, moves };
 }
 // Back to normal, at once.
-function calm(el) { const b = busy.get(el); if (!b) return; clearTimeout(b.timer); b.bits.forEach(x => x.remove()); b.moves.forEach(a => a.cancel()); el.classList.remove('reacting'); b.back?.(); busy.delete(el); }
+function calm(el) { const b = busy.get(el); if (!b) return; clearTimeout(b.timer); b.bits.forEach(x => x.remove()); b.moves.forEach(a => a.cancel()); b.held?.forEach(a => { a.style.display = ''; }); el.classList.remove('reacting'); b.back?.(); busy.delete(el); }
 
 const find = el => (!el ? null : el.matches?.('.alive[data-face],.mike') ? el : el.querySelector?.('.alive[data-face],.mike') || null);
 export function react(el, name, { after = 0, keep = false } = {}) {
   const who = find(el), q = REACTIONS[name]; if (!who || !q || document.body.classList.contains('testing')) return;
   if (after) return void setTimeout(() => who.isConnected && react(who, name, { keep }), after);
   calm(who); const now = { bits: [], moves: [] }, mike = who.classList.contains('mike'), k = .9 + Math.random() * .25; busy.set(who, now);
-  if (mike) { if (!keep && who.look) now.back = who.look(q.mike); } else { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'), where = readFace(who.dataset.face); if (where.mark && who.closest('.asker')) where.mark = [where.mark[0] - 6, where.mark[1] + 5]; /* round portraits would cut it off */ g.innerHTML = face(name, where); (who.querySelector('.a-head') || who).append(g); now.bits.push(g); who.classList.add('reacting'); if (q.paws && !still()) { const p = paws(q.paws, where.fur, k); who.append(p); now.bits.push(p); } }
+  if (mike) { if (!keep && who.look) now.back = who.look(q.mike); } else { const g = document.createElementNS('http://www.w3.org/2000/svg', 'g'), where = readFace(who.dataset.face); if (where.mark && who.closest('.asker')) where.mark = [where.mark[0] - 6, where.mark[1] + 5]; /* round portraits would cut it off */ g.innerHTML = face(name, where); (who.querySelector('.a-head') || who).append(g); now.bits.push(g); who.classList.add('reacting'); if (q.paws && !still()) { const held = [...who.querySelectorAll('.a-arms')], p = paws(who, q.paws, where.fur, k); held.forEach(a => { a.style.display = 'none'; }); now.held = held; now.bits.push(...p.bits); now.moves.push(...p.moves); } }
   let lasts = 1700 * k;
   if (!still() && who.animate) {
     const [part, steps, ms] = MOVES[q.move](mike ? (who.clientWidth || 90) / 90 : 1, Math.random() < .5 ? 1 : -1), body = mike ? who.querySelector('svg') : who.closest('.npc') || who, on = (part === 'head' && who.querySelector(mike ? '.m-head' : '.a-head')) || body;

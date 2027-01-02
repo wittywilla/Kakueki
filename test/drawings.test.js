@@ -81,3 +81,12 @@ const town = MANGA.find(m => m.id === 'm-l-yuki').panels.map(x => draw(x)).join(
   // Chopsticks are never stood up in rice: that's only done at a funeral.
   const { stampArt } = await import('../client/stamps.js'); assert.ok(!stampArt('a-manners', 'chopsticks').includes('M-9 12L5-14'));
 });
+test('friends have two arms or none, joined at the shoulder, and staff never grow a third', async () => {
+  const { animal, frame, kinds } = await import('../client/art.js'), { ARMS } = await import('../client/arms.js'), count = (s, what) => s.split(what).length - 1;
+  for (const kind of Object.keys(kinds)) {
+    assert.ok(!animal(kind, 0, 0).includes('a-arm'), 'scenes drawn without arms stay as they were');
+    for (const pose of [...Object.keys(ARMS), 'down wave', '40,8', '-20,30 hold']) { const s = animal(kind, 0, 0, 1, '', '', '', pose); assert.equal(count(s, 'class="a-arm l"'), 1, pose); assert.equal(count(s, 'class="a-arm r"'), 1, pose); assert.doesNotMatch(s, /NaN|undefined/, pose); }
+    assert.equal(count(animal(kind, 0, 0, 1, '', kinds[kind]), 'class="a-tail"'), ['tanuki', 'redpanda'].includes(kind) ? 1 : 0, `${kind}'s tail`);
+  }
+  const arms = staff => count(frame('station-platform', { staff, weather: 'sun' }), 'class="a-arm '); assert.deepEqual(['penda', 'ponkotsu', 'maimai', 'tanuki'].map(arms), [1, 2, 0, 2]); // Penda's other wing holds the mug, and Maimai is a snail
+});
