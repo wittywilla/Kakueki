@@ -107,7 +107,7 @@ haru shock hold=none
 [gate wide] Mike runs through the gate with the book. The robot at the gate doesn't stop them.
 ponkotsu 178 happy
 haru 50 shock
-mike 264 happy hold=stampbook,both,62
+mike 264 happy hold=stampbook,both,55,90
 * wait .5
 mike offR by=run in=1.2
 ハル> ミケ さん ！ わたし の 本[ほん] ！ | Mike! My book!

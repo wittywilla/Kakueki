@@ -188,9 +188,9 @@ export async function watchAnime(id) {
   // Puts the stage where it would be just before a step, then plays on from there.
   function jump(s, i) { pause(); at = { s, i }; if (s < base.length) reel = [...base]; setScene(s); noise = 'none'; clock = ''; reel.slice(0, s).forEach(x => x.steps.forEach(t => { if (t.t === 'noise') noise = t.name; if (t.t === 'clock') clock = t.time === 'none' ? '' : t.time; })); onScreen(reel[s].ahead ? T('ahead') : reel[s].recap ? T('recap') : clock); for (const t of reel[s].steps.slice(0, i)) act(t, token, true); }
   function step(d) {
-    if (!on || done) return; const all = reel.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).filter(x => spoken(x[2])), n = all.findIndex(([s, i]) => s > at.s || s === at.s && i >= at.i), now = n < 0 ? all.length : n, to = all[clamp(now + d, 0, all.length - 1)];
+    if (!on || done) return; const all = reel.flatMap((x, s) => x.steps.map((t, i) => [s, i, t])).filter(x => spoken(x[2])), n = all.findIndex(([s, i]) => s > at.s || s === at.s && i >= at.i), now = n < 0 ? all.length : n, ahead = d > 0 && all[now]?.[2].t === 'talk' && answers[all[now][2].n] === undefined, to = all[clamp(ahead ? now : now + d, 0, all.length - 1)];
     // Nobody can skip past a question: the story needs an answer.
-    if (d > 0 && reel[at.s]?.steps[at.i]?.t === 'talk' && answers[reel[at.s].steps[at.i].n] === undefined) return; if (d > 0 && now + d >= all.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } jump(to[0], to[1]); play();
+    if (d > 0 && reel[at.s]?.steps[at.i]?.t === 'talk' && answers[reel[at.s].steps[at.i].n] === undefined) return; if (d > 0 && !ahead && now + d >= all.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } jump(to[0], to[1]); play();
   }
   function hop(d) { if (!on || done) return; const stop = d > 0 && reel[at.s]?.steps.slice(at.i).findIndex(t => t.t === 'talk'); if (d > 0 && stop >= 0) { jump(at.s, at.i + stop); return play(); } const s = at.s + d; if (s < 0) { jump(0, 0); return play(); } if (s >= reel.length) { pause(); at = { s: reel.length, i: 0 }; return play(); } fuzz(); jump(s, 0); play(); }
   // ---------- Switching on, the studio and the title ----------
@@ -200,7 +200,7 @@ export async function watchAnime(id) {
     onScreen(''); // the clock would stand on somebody's feet
     if (me === token) {
       const sung = song && !muted() && await song.play().then(() => true, () => false); if (song) song.onended = () => { over = true; }; cardBox.className = 'tvcard c-title'; const parade = h('div.tvparade', { 'aria-hidden': 'true' }), cast = [...new Set(Object.values(m.cast || {}).map(c => c.figure).filter(Boolean))];
-      parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${28 + i * 232 / Math.max(1, cast.length - 1)} 196) scale(${cast.length > 6 ? .54 : .62})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join('')); show(parade, h('div', h('h1', { lang: 'ja' }, jp(series.title)), h('small.tv-en', series.en))); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
+      parade.innerHTML = svg(room('street', true) + cast.map((n, i) => { const f = fig1(n, 0, 'happy', { face: 1 }, 'wide'); return `<g transform="translate(${38 + i * 220 / Math.max(1, cast.length - 1)} 196) scale(${cast.length > 6 ? .54 : .62})"><g class="tvhop" style="--n:${i}">${drawn(f)}</g></g>`; }).join('')); show(parade, h('div', h('h1', { lang: 'ja' }, jp(series.title)), h('small.tv-en', series.en))); if (!sung) sfx('jingle'); await until(sung ? 90000 : 4200);
     }
     if (me === token) { cardBox.className = 'tvcard c-episode'; skipped = false; show(h('div', h('small', T('episode', m.number ?? a.n)), h('h2', { lang: 'ja' }, jp(m.title)), h('small.tv-en', m.en))); await until(2600); }
     if (song) { song.onended = null; song.pause(); } fill(cardBox); cardBox.className = 'tvcard'; if (me === token) onScreen(clock);

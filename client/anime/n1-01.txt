@@ -293,11 +293,11 @@ mei 150 plain
 * sound phone-buzz
 * wait 1
 * hide ring
-mei sad hold=phone,r
+mei sad down,hold hold=phone,r
 月島> 母[はは] から だ 。 二年[にねん] 、 出[で]て=出る いない=いる 。 | It's my mother. I haven't answered in two years. | think
 * sound phone-buzz
 * wait 1.6
-mei plain hold=none
+mei plain down,down hold=none
 + phone 246 170 56 turn=90
 月島> … 残[のこ]す もの と 、 捨[す]てる もの 。 | ...What to keep, and what to throw away.
 * wait 1.4

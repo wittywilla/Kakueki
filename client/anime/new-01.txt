@@ -57,7 +57,7 @@ haru happy
 ハル> いいえ 。 駅[えき] の 本[ほん] です 。 | No. It's a book of stations.
 * sound whoosh
 haru shock hold=none
-mike 222 happy hold=stampbook,both,62
+mike 222 happy hold=stampbook,both,55,90 g=208
 ミケ> ありがとう 。 | Thank you.
 ハル> えっ ！ | Huh?!
 mike offR by=run
