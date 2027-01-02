@@ -9,7 +9,8 @@ function scroller(el) {
     el.addEventListener('scroll', () => cue(el), { passive: true });
   }
   // The region takes focus and the arrow keys, so the hint itself is only for the eyes and for a tap.
-  const more = el.querySelector(':scope>.more') || h('div.more', { 'aria-hidden': 'true' }, h('span', { onclick: () => el.scrollBy({ top: el.clientHeight * .75, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) }, 'More ↓'));
+  const more = el.querySelector(':scope>.more') || h('div.more', { 'aria-hidden': 'true' }, h('span', { onclick: () => el.scrollBy({ top: el.clientHeight * .75, behavior: matchMedia('(prefers-reduced-motion:reduce)').matches ? 'auto' : 'smooth' }) }));
+  const ja = !!el.closest('.ja'), word = ja ? 'つづき ↓' : 'More ↓'; if (more.firstChild.textContent !== word) { more.firstChild.textContent = word; if (!el.matches('main,details')) el.setAttribute('aria-label', ja ? 'つづきを読む' : 'Scroll to read more'); }
   if (el.lastElementChild !== more) el.append(more); cue(el);
 }
 function plain(el) { el.classList.remove('scroller'); if (!el.className) el.removeAttribute('class'); el.style.maxHeight = ''; el.removeAttribute('tabindex'); if (!el.matches('main,details')) { el.removeAttribute('role'); el.removeAttribute('aria-label'); } el.querySelector(':scope>.more')?.remove(); }

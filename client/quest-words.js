@@ -6,4 +6,4 @@ export const QUEST_WORDS = {
 // Amounts and times in figures, such as 85円 or 10時15分.
 const UNIT = { 円: ' yen', 分: ' minutes', 時: ' o\'clock', 番: '' };
 import { RIDE_WORDS } from './ride-words.js';
-export const wordHelp = t => { if (QUEST_WORDS[t] || LIFE_WORDS[t] || RIDE_WORDS[t]) return QUEST_WORDS[t] || LIFE_WORDS[t] || RIDE_WORDS[t]; const m = t.match(/^(\d+)(円|分|時|番)(?:(\d+)分|(半))?$/); return m ? (m[2] === '時' && (m[3] || m[4]) ? `${m[1]}:${m[4] ? '30' : m[3].padStart(2, '0')}` : m[2] === '番' ? `number ${m[1]}` : m[1] + UNIT[m[2]]) : undefined; };
+export const wordHelp = t => { if (QUEST_WORDS[t] || LIFE_WORDS[t] || RIDE_WORDS[t]) return QUEST_WORDS[t] || LIFE_WORDS[t] || RIDE_WORDS[t]; const many = t.match(/^(\d+)(日分|リットル|年|個|人|枚)$/); if (many) return many[2] === '年' ? `the year ${many[1]}` : `${many[1]} ${{ 日分: 'days\' worth', リットル: 'liters', 個: 'of them', 人: 'people', 枚: 'flat things' }[many[2]]}`; const m = t.match(/^(\d+)(円|分|時|番)(?:(\d+)分|(半))?$/); return m ? (m[2] === '時' && (m[3] || m[4]) ? `${m[1]}:${m[4] ? '30' : m[3].padStart(2, '0')}` : m[2] === '番' ? `number ${m[1]}` : m[1] + UNIT[m[2]]) : undefined; };

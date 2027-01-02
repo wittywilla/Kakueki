@@ -64,7 +64,7 @@
 @media(prefers-reduced-motion:no-preference){.msfx{animation:pop .35s ease-out}@keyframes pop{from{transform:scale(.6)}70%{transform:scale(1.12)}}}
 .heating,.warmed{opacity:0;transition:opacity .3s}.set.hot .heating,.set.warm .warmed{opacity:1}
 /* Mike shrinks with the picture, so he's never cut off and doesn't stand in front of the shop. */
-.set{container-type:size}.set .cat .mike{width:min(92px,62*var(--cqh,1cqh));height:auto}.set[data-frame$="-till"] .cat{left:1%}.set[data-frame$="-till"] .cat .mike{width:min(92px,48*var(--cqh,1cqh))}
+.set{container-type:size}.set .cat .mike{width:min(92px,62*var(--cqh,1cqh))!important;height:auto}.set[data-frame$="-till"] .cat{left:1%}.set[data-frame$="-till"] .cat .mike{width:min(92px,48*var(--cqh,1cqh))!important}
 
 /* Ways to pay, the ticket machine, and the three kinds of train */
 .ways{display:grid;grid-template-columns:repeat(2,1fr);gap:8px}.ways .btn{display:grid;justify-items:center;gap:0;padding:6px 8px;min-height:52px;line-height:1.35}.ways small{font-weight:400;font-size:.9rem}@media(min-width:680px){.ways{grid-template-columns:repeat(4,1fr)}}
