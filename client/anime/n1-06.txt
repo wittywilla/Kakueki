@@ -95,7 +95,7 @@ mei 256 plain
 佐々木> 「 録音機[ろくおんき] 、 一台[いちだい] 。 写真機[しゃしんき] 、 一台[いちだい] 。 観測[かんそく] 補助員[ほじょいん] 、 一台[いちだい] 。 」 … 一台[いちだい] ？ | "Tape recorder, one. Camera, one. Observation assistant, one unit." ...One unit?
 mei happy
 月島> 遺失物係[いしつぶつがかり] から 、 三日間[みっかかん] 、 借[か]りました=借りる 。 | It's on loan from Lost Property. For three days.
-[office wide] An old gray robot rolls in from the right, looking very sure of itself.
+[office wide] An old yellow robot rolls in from the right, looking very sure of itself.
 mei 64 happy
 boss 168 shock
 ponkotsu 276 plain from=right by=slide in=1.4
