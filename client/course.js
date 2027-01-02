@@ -44,7 +44,7 @@ export function placement() {
   const quit = () => { live = false; hush(); document.body.classList.remove('playing'); removeEventListener('hashchange', quit); removeEventListener('keydown', key); }; setTimeout(() => live && addEventListener('hashchange', quit));
   const stage = h('main.stage', { tabindex: -1 }), foot = h('footer.foot'), bar = h('i'), score = h('strong.score', { 'aria-hidden': 'true' }), leave = () => { quit(); go('#/'); }, speed = speedBtn(); speed.hidden = true;
   const key = e => { if (e.isComposing || document.querySelector('dialog[open]')) return; if (e.key === 'Escape') return leave(); const n = +e.key; if (n && document.body.classList.contains('playing')) stage.querySelectorAll('.opts .opt')[n - 1]?.click(); }; addEventListener('keydown', key);
-  const player = h('div.player', h('header.phead', h('button.x', { type: 'button', 'aria-label': 'Leave the quiz', onclick: leave }, '×'), h('span.bar', { 'aria-hidden': 'true' }, bar), score, speed), stage, foot);
+  const player = h('div.player.placing', h('header.phead', h('button.x', { type: 'button', 'aria-label': 'Leave the quiz', onclick: leave }, '×'), h('span.bar', { 'aria-hidden': 'true' }, bar), score, speed), stage, foot);
   const screen = (...kids) => { if (!player.isConnected) fill($app(), player); document.body.classList.add('playing'); hush(); fill(stage, ...kids); stage.querySelector('h1').focus({ preventScroll: true }); };
   const title = (...t) => h('h1', { tabindex: -1 }, ...t);
   function intro() {

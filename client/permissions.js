@@ -65,7 +65,7 @@ const DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 
 const NUDGE = () => `A kind little nudge from Mike, on the days you choose. If you've already studied that day, he stays quiet.${open() ? ' Reminders appear while Kakueki is open.' : ''}`;
 // Each part keeps its own elements and only changes what they say, so nothing loses its place when the state changes. It stops listening once it has left the page.
 function live(el, draw) { let was = false; const on = () => { if (el.isConnected) was = true; else if (was) return removeEventListener('kk-permissions', on); draw(); }; addEventListener('kk-permissions', on); draw(); return el; }
-const clock = t => new Date('2027-01-01T' + t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }); // the way this device writes it, like the field itself
+const clock = t => new Date('2027-01-01T' + t).toLocaleTimeString([], { hour: 'numeric', minute: '2-digit' }).replace(/\s/g, '\u00a0'); // the way this device writes it, like the field itself
 function reminders(button) {
   const said = h('p.muted', { role: 'status', tabindex: -1 }), no = h('div'), time = h('input', { type: 'time', required: true, onchange: () => { if (time.value) put({ time: time.value }); else time.value = saved().time; } });
   const days = ORDER.map(d => h('button.chip', { type: 'button', 'aria-label': DAYS[d], onclick: () => { const now = saved().days, next = now.includes(d) ? now.filter(x => x !== d) : [...now, d].sort(); if (next.length) put({ days: next }); else said.textContent = 'Keep at least one day, or turn reminders off.'; } }, DAYS[d].slice(0, 3)));
@@ -94,10 +94,11 @@ export function permissionsPage() {
   fill($app(), page); scrollTo(0, 0); setTimeout(() => page.isConnected && title.focus({ preventScroll: true }));
 }
 function fixer() {
-  const said = h('p.muted', { role: 'status' }), list = l => l.map(n => SWITCH[n]).join(', '); let busy = false;
+  const said = h('p.muted.fixsaid', { role: 'status' }), list = l => l.map(n => SWITCH[n]).join(', '); let busy = false;
   const act = h('button.btn', { type: 'button', onclick: async () => {
     if (busy) return; busy = true; said.textContent = 'Checking…'; const r = await fix(); busy = false;
     said.textContent = [r.fixed.length && `Now allowed: ${list(r.fixed)}.`, r.off.length && `Still off: ${list(r.off)}. ${device()?.openSettings ? 'Press "Open settings" above' : 'Follow the steps above'}${r.off.length > 1 ? ', one at a time' : ''}.`, !r.fixed.length && !r.off.length && 'Nothing is turned off.', r.reminders === true && 'Your reminders have been set again.', r.reminders === false && 'Your reminders couldn\'t be set. Please try again.'].filter(Boolean).join(' ');
+    requestAnimationFrame(() => said.scrollIntoView({ block: 'nearest' })); // the explanations above may have just pushed it under the tabs
   } }, 'Fix permissions');
   return live(h('div', act, h('p.muted', h('small', 'If something isn\'t working, this asks for it again.')), said), () => { act.parentNode.hidden = !device() && states.microphone === 'unavailable'; });
 }
