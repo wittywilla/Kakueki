@@ -7,6 +7,8 @@ After: i-like-it
 
 It uses words from all nine series before it. Nini comes from *One, Two, Cat*, and Oki from *Yes! No!*
 
+The fact sheet, with the episode and line for each fact, is [facts/good-night.md](facts/good-night.md).
+
 **The question:** Who looks after the one who looks after the station?
 
 Mike and Nini say good night to every light, the clock, the bench and a drinks machine. One lamp is afraid of the dark, and Haru has missed the last train. In the morning Mike is the one who's asleep, and everybody who was ever greeted on this platform tiptoes past.
@@ -24,9 +26,9 @@ Everybody has their own voice: **Mike** n, **Nini** P (always heard `off`), **Ku
 
 **Facts**
 - It's one night, from the last train at 12:05 a.m. until the next day's noon, and then one more night. The clocks show it: 12:05, 12:30, 6:00, 9:00 and 12:20.
-- Stars are only there when the lamp is off. Draw them in every scene where it's dark, and never when it's on.
+- Stars are only there when the lamp is off. Draw them in every scene where all the lamps are off, and never when one is on. At 12:05 the lamps are still on.
 - The shy lamp has a small face. It pretends to be asleep whenever Mike looks.
-- Nini keeps the cap on for all four episodes.
+- Nini keeps the cap on until the very last picture, where both caps lie on the bench.
 - Haru can't get home, so Kumada takes Haru along. Kumada lives near the station.
 - On the way home there are two blankets: Haru wears one, and Nini rides on the other.
 - In real life, station staff close a station. Here they've left the small lights to the cats.

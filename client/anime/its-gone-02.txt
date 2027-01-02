@@ -29,6 +29,7 @@
 % もしもし ？ | Hello?
 [street wide] Yamada walks down the street with a phone at one ear. A friend answers.
 boss 90 happy ear,down hold=phone,l feet=slippers
++ x0bagtail 156 192 110
 ヤマダ> もしもし ？ ハル さん ？ | {もしもし Hello}? {ハル Haru}?
 * wait .3
 ハル> もしもし ！ | {もしもし Hello}! | phone

@@ -98,10 +98,12 @@ jii 250 plain wear=overcoat hat=flat
 &= before
 [shop wide] Yesterday. The tall old man wants only one thing in the shop: the wooden box under Yu's feet.
 + x0counter 112 192 100
-jii 262 plain hold,hold hold=x0crate,both,80 wear=overcoat hat=flat
-kid 92 shock k=.85 g=189
+jii 262 plain point,down wear=overcoat hat=flat
+kid 92 shock k=.85 g=143
 オオキ> はこ 、 ください 。 | {はこ The box}, {ください please}.
 * sound slide-down
+jii plain hold,hold hold=x0crate,both,80
+kid g=189
 * wait .6
 &= good | いす 、 どうぞ … | The Chair, Here You Are... | Say what you want, then ください: いす、ください. To ask what something is, say なに？
 ^ 「 いす 、 ください 。 」 「 はい 、 どうぞ 。 」
@@ -116,7 +118,7 @@ kid g=170
 kid cry g=189
 * wait .5
 jii offR by=walk in=1.8
-&= oops | ください 、 ください ！ | Please, Please! | いいえ is "no", but ください is "please". He said it with one coin, then ten, then all of them.
+&= oops | ください 、 ください ！ | Please, Please! | いいえ is "no", but ください is "please". He said it with a few coins, then with all of them.
 ^ 「 ください 、 ください 、 ください ！ 」 「 … はい … 」
 [shop wide] Yu shakes their head. The old man puts coins on the counter. Then more coins.
 + x0counter 112 192 100

@@ -2,7 +2,7 @@
 @ kind anime
 @ series one-two-cat 2
 @ subtitles on
-@ about Five ducks live by the lake. Mike is sure of it. Haru counts six.
+@ about Five ducks live in the park. Mike is sure of it. Haru counts six.
 @ stamp scallop beads #2F7D5B #B3352B | よん ご | ろく | x0duck 30 74 62; x0kittenduck 68 78 66
 @ cast ミケ mike n Mike
 @ cast ハル haru B Haru
@@ -47,10 +47,14 @@ mike proud
 * mark ducks
 * wait .5
 [park wide cut=wipe] Haru comes along with some bread, and counts the ducks. Mike holds their head high.
-+ x0duck 128 184 74
-+ x0duckb 180 186 74
-mike 60 proud
-haru 262 happy down,front hold=bread,r from=right by=walk in=1.5
++ x0duck 96 188 50
++ x0duckb 131 189 50
++ x0duck 166 188 50
++ x0duckb 201 189 50
++ x0duck 236 188 50
++ x0kittenduck 272 190 52
+mike 42 proud
+haru 316 happy down,front hold=bread,r k=.8 from=right by=walk in=1.5
 ハル> とり ！ | {とり Birds}!
 ミケ> ご ！ | {ご Five}!
 haru puzzled
@@ -62,7 +66,7 @@ haru plain
 mike shock
 ミケ> ろく ！ ？ | {ろく SIX}?!
 % ご ！ ろく ！ | Five! Six!
-[park wide cut=wipe] The ducks again. There's one more at the end of the row now. It has ears, and its beak is on crooked.
+[park wide cut=wipe] The ducks again, from closer. There's one more at the end of the row. It has ears, and its beak is on crooked.
 + x0duck 26 184 80
 + x0duckb 80 186 80
 + x0duck 134 184 80
@@ -83,7 +87,7 @@ mike shock
 + x0duck 236 188 50
 + x0kittenduck 272 190 52
 mike 42 puzzled
-haru 316 puzzled down,down k=.8
+haru 316 puzzled down,front hold=bread,r k=.8
 ?> ハル | よん 、 ご … ？ | {よん Four}, {ご five}...? | ミケ
 - right | … ろく 。 | ...{ろく Six}.
 - near | さん 。 | {さん Three}. | さん ？ … いち 、 に 、 さん 、 よん 、 ご … ？ | {さん Three}? ...{いち One}, {に two}, {さん#2 three}, {よん four}, {ご five}...?
@@ -93,7 +97,7 @@ haru proud
 mike sad
 * wait .5
 % これ 、 とり ？ | This, a Bird?
-[park wide cut=wipe] The five ducks get up and waddle off, one by one. The sixth one doesn't know what to do.
+[park wide cut=wipe] The row has turned around. The five ducks waddle off, one by one. The sixth one doesn't know what to do.
 + x0duck 262 184 72 id=a
 + x0duckb 218 186 72 id=b
 + x0duck 174 184 72 id=c
@@ -127,6 +131,7 @@ mike 290 puzzled
 &= before
 [kitchen wide] Yesterday. Mike counts the fish on the low table: one, two... and a kitten on a plate.
 + lowtable 120 190 150
++ x0plate 64 155 90
 + x0kitten 64 155 84
 + x0fishplate 120 155 90
 + x0fishplate 176 155 90
@@ -174,12 +179,13 @@ mike happy
 ミケ> … こんばんは 。 | ...{こんばんは Good evening}.
 * wait .6
 [street wide weather=rain time=evening] Nobody else is here now. The umbrella is standing open, with the kitten sitting dry underneath it.
++ x0crate 40 192 90
 + x0kitten 120 192 76
 + umbrella 136 140 120
 * mark umbrella
 ミケ> どうぞ ！ | {どうぞ Here you are}! | off
 * wait 1
-&= next | なな 、 はち 、 きゅう 、 じゅう | Seven, Eight, Nine, Ten
+&= next | もう いい かい ？ | Ready or Not?
 [park wide] Mike stands by a tree with both eyes shut, counting out loud.
 + tree 60 100 90 back
 mike 110 sleepy

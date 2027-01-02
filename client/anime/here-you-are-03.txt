@@ -20,7 +20,7 @@
 @ word あっ | oh!
 @ word みず | water
 % あ … | Oh...
-[park wide] The bench in the park. The sun hat is still lying on it. Haru comes along with a pudding, looking up at the sky.
+[park wide] The bench in the park. A sun hat is lying on it. Haru comes along with a pudding, looking up at the sky.
 * noise birds
 + bench 136 160 100 back
 + hat 136 158 70 id=hat back
@@ -36,7 +36,7 @@ haru plain
 * wait .5
 haru shock
 ハル> … あっ … | ...{あっ Oh}...
-[park wide] Haru has stood up. The hat on the bench is completely flat. Mimi stands in front of it, and doesn't say a word.
+[park wide] Haru has stood up. The hat on the bench is completely flat. Mimi looks at it, and doesn't say a word.
 * sound sad-sting
 + bench 126 160 100 back
 + x0hatflat 126 166 90 back
@@ -87,9 +87,9 @@ haru plain
 penda offL by=walk in=1.4
 * wait .5
 % … ごめ … | ...I'm...
-[park wide cut=wipe] Haru and Mimi are still back to back. Haru looks at the flat hat. Mimi looks at the empty pudding.
+[park wide cut=wipe] Haru and Mimi are still back to back. The flat hat and the empty plate lie on the grass. Haru looks at the hat. Mimi looks at the plate.
 + x0hatflat 250 192 90
-+ x0puddingcup 30 192 90
++ x0plate 34 192 90
 mimi 110 sad face=-1
 haru 190 sad
 * noise wind
@@ -111,7 +111,7 @@ haru 210 plain face=-1
 - wrong | ふん ！ | {ふん Hmph}! | … ごめんなさい … | ...{ごめんなさい I'm sorry}...
 &= before
 [street wide] A few days ago. Haru runs all the way down the street to give back Mimi's hat.
-haru 240 sweat front,front hold=hat,both,70
+haru 240 sweat hat=sun
 haru 120 happy by=run in=.9
 ハル> すみません ！ | {すみません Excuse me}!
 * wait .5
@@ -135,11 +135,10 @@ haru laugh pose=none
 * sound laugh
 &= oops | ふん … | Hmph... | ふん is a grumpy little noise. It's not a word you'll need often. ごめんなさい is.
 ^ 「 ふん ！ 」 … いいえ 。 「 ごめんなさい 」 です 。
-[park wide] Mimi stands alone with both arms folded. It gets dark. Haru comes back with a new pudding.
+[park wide] Mimi stands alone with both arms folded. It's getting late. Haru comes back with a new pudding.
 mimi 120 angry cross,cross
 * light evening
 * wait .8
-* light night
 * noise crickets
 mimi 120 sad down,down
 haru 250 sad down,front hold=pudding,r from=right by=walk in=1.3
@@ -149,7 +148,7 @@ mimi cry
 * wait .5
 &= always
 % みず 、 どうぞ 。 | Have Some Water.
-[park wide time=evening cut=iris] Evening. Mimi and Haru walk home together, sharing one pudding. Haru is carrying the flat hat.
+[park wide time=evening cut=iris] Evening. There's a new pudding, and Mimi and Haru share it on the way home. Haru is carrying the flat hat.
 * noise evening
 mimi 110 happy down,front hold=pudding,r
 haru 200 happy front,front hold=x0hatflat,both
@@ -173,7 +172,7 @@ maimai 60 sweat from=left by=slide in=1.8
 maimai love
 * wait .8
 &= next | どういたしまして | You're Welcome
-[park wide time=dawn] Early morning. The plant stands in a large puddle. Somebody runs away with an empty watering can.
+[park wide time=evening] Evening. The plant stands in a large puddle. Penda runs away with an empty watering can.
 + x0sprout 170 192 90
 + x0flood 170 196 60
 penda 280 happy down,hold hold=x0can,r

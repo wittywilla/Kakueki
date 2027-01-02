@@ -134,7 +134,7 @@ clerk offL by=run in=.8
 * wait .4
 &= always
 % … いない … | ...Not Here...
-[museum wide cut=iris] Later that night. Sakai goes around all the pictures again, and finds nobody.
+[museum wide cut=iris] Later that night. Sakai goes around the pictures again, and finds nobody.
 + x0nightpane 318 124 92 back
 + x0wallred 86 192 84 back
 + x0wallblue 254 192 84 back

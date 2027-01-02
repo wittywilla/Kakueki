@@ -9,6 +9,8 @@ After: its-gone
 
 The story stands on its own, but it uses words from the series before it.
 
+The fact sheet, with the episode and line for each fact, is [facts/i-like-it.md](facts/i-like-it.md).
+
 **The question:** Will Chun say it?
 
 Two sparrows on a wire, and one short word. Each season Chun gets as far as す … and says something else that begins with the same sound. In winter Piko is gone, and comes back with a scarf that's long enough for two.

@@ -45,7 +45,7 @@ mike 44 love g=158
 mike laugh g=158
 * mark yum
 % おいしい … なに ？ | Delicious... What?
-[street wide time=night] Mimi is eating, too. A small squeak comes down the street. It's Ponkotsu, on one squeaky wheel.
+[street wide time=night] Mimi is eating, too. A small squeak comes down the street. It's Ponkotsu, with one squeaky wheel.
 + x0stallback 190 192 100 back
 boss 190 happy under=1 wear=apron k=.72 g=168
 + x0stall 190 192 100
@@ -85,7 +85,7 @@ ponkotsu puzzled lcd=？
 * wait .5
 &= good | おいしい ！ | Delicious! | おいしい is the best word to know in Japan. Say it with a smile, and the cook will smile, too.
 ^ 「 おいしい ！ 」 と 言[い]う と 、 みんな うれしい です 。
-[street wide time=night] Mike, Mimi and Inoue all point at their bowls, and beam.
+[street wide time=night] Mike and Mimi point at their bowls, and Inoue beams.
 + x0stallback 170 192 100 back
 boss 170 laugh under=1 wear=apron k=.72 g=168
 + x0stall 170 192 100

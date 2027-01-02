@@ -7,9 +7,11 @@ After: here-you-are
 
 The story stands on its own, but it uses words from the series before it.
 
+The fact sheet, with the episode and line for each fact, is [facts/what-color.md](facts/what-color.md).
+
 **The question:** Why can't the chameleon hide?
 
-Iro lives in an art museum and tries to match the pictures, always one too late. Sakai, the night guard, sees everything and is afraid of the dark. Iro's colors were never about the pictures: they show how Iro feels.
+Iro lives in an art museum and tries to match the pictures, always one too late. Sakai, the night guard, sees everything and is afraid of the dark. Iro can match a picture, but never for long: the colors Iro can't stop show how Iro feels.
 
 | Who | Figure, voice | Wants | Hides |
 | --- | --- | --- | --- |

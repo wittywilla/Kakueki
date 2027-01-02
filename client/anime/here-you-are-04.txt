@@ -9,6 +9,7 @@
 @ cast ミミ mimi G Mimi
 @ cast ペン田 penda C Penda
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word ぼうし | a hat
 @ word はやい | quick, fast
 @ word あか | red
 @ word さいしょ | the first
@@ -108,7 +109,7 @@ mimi 286 happy
 haru laugh
 ハル> どういたしまして ！ | {どういたしまして You're welcome}!
 * wait .6
-[park wide cut=fade] Many springs later. The tree is tall and wide. One red apple is hanging on it. Everybody is looking up.
+[park wide cut=fade] Many years later, in the fall. The tree is tall and wide. One red apple is hanging on it. Everybody is looking up.
 + x0appletreeone 180 192 112 back
 * wait .8
 haru 22 love k=.75
@@ -124,11 +125,13 @@ ponkotsu 240 love lcd=りんご k=.55
 ポンコツ3号> どうぞ ！ | {どうぞ You have it}!
 * wait .5
 [park wide] Nobody takes the apple. Then it lets go of the tree, all by itself. Maimai has just arrived, right underneath.
-+ x0appletree 210 192 110 back
-maimai 156 happy from=left by=slide in=1.8
-+ x0apple 150 40 90 id=apple
++ x0appletreeone 190 192 130 back id=t
+maimai 170 happy k=.85 face=1 from=left by=slide in=1.8
+* hide t
++ x0appletree 190 192 130 back
++ x0apple 156 96 117 id=apple
 * sound slide-down
-* move apple 138 118 in=.5
+* move apple 154 130 in=.4
 * sound pop
 maimai shock
 mimi 300 love
@@ -180,13 +183,14 @@ mimi love
 ハル> どういたしまして 。 | {どういたしまして You're welcome}.
 &= always
 % どういたしまして ！ | You're Welcome!
-[park wide time=evening cut=iris] Evening under the tree. Everybody is looking at Maimai now, because of who started all this.
+[park wide time=evening cut=iris] One evening, under the tree. Everybody is looking at Maimai now, because of who started all this.
 * noise crickets
 + x0appletree 200 192 110 back
 maimai 60 plain
 haru 158 happy k=.8
 mimi 216 happy k=.8
-penda 296 happy k=.68
+penda 306 happy k=.64
+ponkotsu 262 happy lcd=りんご k=.5
 ミミ> マイマイ さん 、 ありがとう ！ | {ありがとう Thank you}, {マイマイ Maimai}!
 ハル> ありがとう ！ | {ありがとう Thank you}!
 maimai proud
@@ -216,8 +220,8 @@ box> あか ？ | {あか Red}?
 ? 「 ありがとう ！ 」 … 何[なん] と 言[い]います=言う か 。 | どういたしまして 。 | ごめんなさい 。 | すみません ！
 = quick | For once, Maimai was quick! どういたしまして, "you're welcome". Friends often just say いえいえ. | "Thank you!" What do you say back? | You're welcome. | I'm sorry. | Excuse me!
 ^ 「 ありがとう ！ 」 「 どういたしまして ！ 」
-? みんな は 、 なに を あげました=あげる か 。 | みず | りんご | プリン
-= puddle | みず, water. Everybody did it in secret, so there was much too much. | What did everybody give the little plant? | Water | An apple | A pudding
+? みんな は 、 なに を あげました=あげる か 。 | みず | ぼうし | プリン
+= puddle | みず, water. Everybody did it in secret, so there was much too much. | What did everybody give the little plant? | Water | A hat | A pudding
 ^ みず 、 みず 、 みず 、 みず … ごめんなさい ！
 ? さいしょ の 種[たね] は 、 だれ の です か 。 | マイマイ | ミミ | ペン田[だ]
 = tree | In episode 1, Maimai came too late for the apple, and planted the last seed. | Who planted the seed that became the tree? | Maimai | Mimi | Penda

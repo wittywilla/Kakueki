@@ -175,7 +175,7 @@ jii happy
 * sound wood-tap
 * wait .8
 &= next | いす 、 ください ！ | A Chair, Please!
-[shop wide] The next day. Yu stands behind the counter again, a little higher than before. The old man walks in.
+[shop wide] The next day. Yu stands behind the counter again. The old man walks in.
 + x0counter 112 192 100
 kid 92 proud k=.85 g=143
 ユウ> こんにちは ！ | {こんにちは Hello}!

@@ -7,6 +7,8 @@ After: hello-mike
 
 The story stands on its own, but it uses words from the series before it.
 
+The fact sheet, with the episode and line for each fact, is [facts/yes-no.md](facts/yes-no.md).
+
 **The question:** Why does the old man only ever buy what Yu is standing on?
 
 Yu keeps a shop, and is so small that nobody can see them over the counter without something to stand on. A tall, stern old man comes in every day. He says いいえ to an orange, a kettle, a daruma doll and a rocket. Then he points at the wooden box under Yu's feet, and says はい.
@@ -17,11 +19,11 @@ Yu keeps a shop, and is so small that nobody can see them over the counter witho
 | **Oki** (オオキ), a retired carpenter, "he" | jii, C, with an overcoat and a flat cap in the shop | To make the shop safe for Yu | What he's up to. He's bad at explaining | Learns to say more than one word |
 | **Haru**, **Grandma** | themselves: B, G | An orange | | |
 
-Yu is the same child who gives Mike an orange in *Hello, Mike* 3. That's where the orange came from.
+The child who gives Mike an orange in *Hello, Mike* 3 is played by Yu, too. Each series is a story of its own, so nobody mentions it.
 
 **The heart of it:** two people with almost no words between them, and one of them is building something.
 
-**The turns:** 1 He wants the box, and without it Yu can't be seen. 2 He wants the stool as well, and at night he saws both to pieces. 3 Yu falls from a ball on a pot on two books, and he catches them. Then he shouts いいえ and leaves. 4 He has made steps from the box and the stool. Yu tries them, and says いいえ. He mends them, twice, until Yu says はい. The first thing he buys for himself is the orange he refused on the first day.
+**The turns:** 1 He wants the box, and without it Yu can't be seen. 2 He wants the stool as well, and at night he saws both to pieces. 3 Yu falls from a ball on a pot on two books, and lands safely next to him. Then he shouts だめ and leaves. 4 He has made steps from the box and the stool. Yu tries them, and says いいえ. He mends them, twice, until Yu says はい. The first thing he buys for himself is the orange he refused on the first day.
 
 **Running jokes:** はい！ from nobody at all. The pile on the counter. Anybody new looks over Yu's head.
 

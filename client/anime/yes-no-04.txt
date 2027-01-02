@@ -8,6 +8,7 @@
 @ cast オオキ jii C Oki
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike
+@ word やかん | a kettle
 @ word みせ | a shop
 @ word だめ | no good, not allowed
 @ word おいしい | delicious
@@ -23,7 +24,7 @@
 @ word あぶない | dangerous, "look out!"
 @ word だいじょうぶ | all right, okay
 % これ 、 なに ？ | What (Is) This?
-[shop wide] Morning. Something large is standing in the shop under a cloth. The old man waits beside it, very stiff. Yu walks in.
+[shop wide] Morning. Something large is standing in the shop under a cloth. The old man waits beside it, very stiff. Yu has only just opened the shop, and walks back in.
 * noise birds
 + x0undercloth 170 192 120
 jii 60 sweat
@@ -96,7 +97,8 @@ kid 226 plain down,down pose=sit k=.85 g=143
 [shop wide] Yesterday. Yu is falling from a tower behind the counter. The old man runs.
 + x0counter 112 192 100
 kid 100 shock up,up k=.85 g=124 tilt=30
-jii 290 shock wear=overcoat hat=flat
+gran 232 shock down,hold hold=basket,r
+jii 306 shock wear=overcoat hat=flat
 jii 190 shock front,front by=run in=.6
 オオキ> あぶない ！ ！ | {あぶない LOOK OUT}!! | shout
 * wait .4
@@ -176,8 +178,8 @@ mike 120 sleepy
 ? 「 どうぞ 。 」 … うれしい です 。 何[なん] と 言[い]います=言う か 。 | はい 、 ありがとう ！ | いいえ 、 みせ です 。 | これ 、 なに ？
 = | はい is "yes" and ありがとう is "thank you". Together, they're just right for a present. | Somebody gives you a present, and you love it. What do you say? | Yes, thank you! | No, it's a shop. | What's this?
 ^ 「 どうぞ 。 」 「 はい 、 ありがとう ！ 」
-? オオキ さん は 、 何[なに] を 買[か]いました=買う か 。 | みかん | だるま | はこ
-= orange | The very first thing Yu ever showed him, back in episode 1. Then it was いいえ. Now it's ください. | What did Oki buy in the end? | An orange | A daruma doll | A box
+? オオキ さん は 、 何[なに] を 買[か]いました=買う か 。 | みかん | だるま | やかん
+= orange | The very first thing Yu ever showed him, back in episode 1. Then it was いいえ. Now it's ください. | What did Oki buy in the end? | An orange | A daruma doll | A kettle
 ^ 「 みかん 、 ください 。 」 「 はい ！ どうぞ ！ 」
 ~ はい, いいえ, これ, なに and ください. With five small words, you can go shopping anywhere in Japan.
 ^ 「 これ 、 なに ？ 」 「 みかん です 。 」 「 これ 、 ください 。 」

@@ -89,7 +89,7 @@
 % おなじ ！ | The Same!
 [mountain wide time=dawn] The little bench is standing on top of the big one.
 + x0bigbench 170 192 110 back
-+ x0smallbench 222 138 130
++ x0smallbench 222 138 156
 * sound sparkle
 * wait .8
 ゾウ> … ！ | ...! | off
@@ -97,9 +97,9 @@
 * wait .5
 [mountain wide time=dawn] The elephant sits on the big bench, and the mouse on the little one. Their eyes are at the same height, nearly.
 + x0bigbench 170 192 110 back
-+ x0elephantsit 120 138 62
-+ x0smallbench 222 138 130
-+ x0mouse 222 117 110
++ x0elephantsit 116 138 70
++ x0smallbench 222 138 156
++ x0mouse 224 113 104
 * wait .7
 ?> ネズミ | ベンチ 、 どう ？ | {どう How} (is) {ベンチ the bench}? | ゾウ | off
 - right | いい ！ おなじ ！ | (It's) {いい good}! (We're) {おなじ the same}!
@@ -119,16 +119,16 @@
 [mountain wide time=dawn] The sun comes up. The elephant and the mouse look at the sea together, side by side.
 + x0sea 232 129 100 back
 + x0bigbench 170 192 110 back
-+ x0elephantsitglad 120 138 62
-+ x0smallbench 222 138 130
-+ x0mouseglad 222 117 110
++ x0elephantsitglad 116 138 70
++ x0smallbench 222 138 156
++ x0mouseglad 224 113 104
 * light day
 ネズミ> おなじ ！ | {おなじ The same}! | off
 ゾウ> … おなじ 。 | ...{おなじ The same}. | off
 ネズミ> うみ ！ | {うみ The sea}! | off
 ゾウ> … きれい 。 | ...{きれい Beautiful}. | off
 * sound sparkle
-&= oops | ほんとう ？ | Really? | The mouse said "beautiful" just to be nice. So the elephant lifted it up to have a real look.
+&= oops | ほんとう ？ | Really? | The mouse said "beautiful" just to be nice. So the elephant lifted it up even higher, to make quite sure.
 ^ 「 きれい ！ 」 … でも 、 ネズミ は 見[み]えません でした 。
 [mountain wide time=dawn] The mouse is standing on the end of the elephant's trunk, high in the air, and can't say a word.
 + x0sea 232 129 100 back
@@ -143,7 +143,7 @@
 * noise birds
 + x0bigbench 170 192 110 back
 + x0elephantsitsleep 120 138 62
-+ x0smallbench 222 138 130
++ x0smallbench 222 138 156
 + x0mousesleep 222 117 110
 * sound char-sleepy
 + x0shadowtall 190 192 130

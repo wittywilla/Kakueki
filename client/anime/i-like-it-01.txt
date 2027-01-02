@@ -117,7 +117,7 @@
 チュン> … すき 。 | ...(I) {すき like} (you). | off
 * mark word
 * wait 1
-[park wide weather=petals time=evening] Behind Chun, on the other end of the wire, sits Piko again. It had forgotten something.
+[park wide weather=petals time=evening] On the other end of the wire sits Piko again. It had forgotten something.
 + x0cherry 170 192 110 back
 + x0wire 170 110 100
 + x0birdb 300 108 110

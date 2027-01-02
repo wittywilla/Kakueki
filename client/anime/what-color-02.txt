@@ -26,8 +26,9 @@
 @ word ゆき | snow
 @ word よる | night
 % しろ | White
-[museum wide] The next night. Sakai shines a flashlight on a white picture. A white chameleon is holding its breath.
+[museum wide] The next night. Only the pictures are lit. Sakai shines a flashlight on a white one. A white chameleon is holding its breath.
 + x0nightpane 318 124 92 back
++ x0dima 170 192 100 back
 + x0wallwhite 216 192 100 back
 + x0hidewhite 216 140 90 back
 clerk 70 plain hold=x0flashlight,r wear=suit
@@ -39,8 +40,6 @@ clerk puzzled
 * sound pop
 + x0chameyes 216 140 90
 clerk plain
-* sound thunder
-* camera shake
 * wait .4
 % くろ ！ ！ | Black!!
 [museum wide] The lights go out, and so does the flashlight. Everything is black. There's only one round eye.
@@ -71,7 +70,7 @@ clerk plain
 * mark lamp
 * wait .7
 % なまえ 、 なに ？ | What (Is Your) Name?
-[museum wide] The chameleon walks slowly up to Sakai, still shining. Sakai wipes away a tear.
+[museum wide] The chameleon comes slowly closer, still shining. Sakai has stopped crying.
 + x0darkglow 170 192 132
 + x0chamyellow 260 192 90 id=cham
 clerk 112 sad pose=floor wear=suit

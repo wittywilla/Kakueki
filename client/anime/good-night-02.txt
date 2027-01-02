@@ -201,8 +201,10 @@ mike 120 shock
 * mark snore
 * wait .6
 &= next | おつかれさま | Good Work Today
-[platform wide time=night] Somebody is asleep on a bench, sitting up. It's Haru.
+[platform wide time=night] Somebody is asleep on another bench, sitting up. It's Haru.
 * noise crickets
++ x0dima 170 192 100 back
++ x0stars 170 100 100 back
 + bench 200 160 110 back
 haru 200 sleepy pose=sit
 mike 70 puzzled
@@ -213,8 +215,8 @@ mike 70 puzzled
 ? でんき は 、 どうして ねません=寝る でした か 。 | こわい から 。 | あつい から 。 | おいしい から 。
 = still | こわい is "scary" and "I'm scared", both at once. | Why didn't the lamp go to sleep? | It was scared. | It was hot. | It was delicious.
 ^ くらい 。 … こわい 。
-? おやすみ 、 でんき 。 … でんき は 、 どう です か 。 | まだ あかるい 。 | もう くらい 。 | また あした 。
-= still | まだ is "still" or "not yet", and もう is "already". | Good night, lamp. ...How's the lamp? | Still bright. | Already dark. | See you tomorrow.
+? おやすみ 、 でんき 。 … でんき は 、 どう です か 。 | まだ あかるい 。 | もう ない 。 | また あした 。
+= still | まだ is "still" or "not yet", and もう is "already". | Good night, lamp. ...How's the lamp? | Still bright. | Already gone. | See you tomorrow.
 ^ まだ あかるい です 。
 ~ あかるい is bright, くらい is dark and こわい is scary. If somebody says こわい to you, だいじょうぶ is a fine thing to answer.
 ^ 「 こわい … 。 」 「 だいじょうぶ 。 いっしょ 。 」

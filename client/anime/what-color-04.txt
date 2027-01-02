@@ -2,7 +2,7 @@
 @ kind anime
 @ series what-color 4
 @ subtitles on
-@ about Sakai reads a book about chameleons, and finds out why Iro could never hide.
+@ about Sakai reads a book about chameleons, and finds out why Iro could never stay hidden.
 @ stamp flower double #A33A6B #0B6291 | イロ の いろ | IRO'S COLOR | x0chamrainbow 50 76 70
 @ cast サカイ clerk C Sakai
 @ cast イロ - G Iro
@@ -79,10 +79,9 @@ clerk 76 shock wear=suit
 clerk 112 cry pose=floor wear=suit
 * sound sparkle
 * wait .8
-[museum wide cut=fade] And Iro turned pink with joy, because somebody said "beautiful". It was never about the pictures.
-+ x0wallgreen 216 192 100 back
-+ x0champink 216 140 90
-haru 76 happy
+[museum wide cut=fade] And Iro turned pink with joy, because Sakai said "beautiful". The colors Iro couldn't stop were never about the pictures.
++ x0champink 226 192 90
+clerk 90 happy wear=suit
 * sound heartbeat
 * mark feelings
 * wait .8
@@ -114,7 +113,7 @@ clerk 70 smug cross,cross wear=suit
 &= before
 [museum wide] The evening before. Iro has gone pink, and Sakai's face has gone red.
 + x0champink 226 192 90
-clerk 90 happy cheek,cheek wear=suit
+clerk 90 happy cheek,cheek hat=rail wear=suit
 + x0redface 90 65 100
 イロ> なにいろ ？ | {なにいろ What color} (are you)? | off
 サカイ> あ 、 あか ！ | {あか R-red}!
@@ -181,7 +180,7 @@ ponkotsu 70 puzzled lcd=？
 = gray | はいいろ is gray. Listen: はい, いろ! It sounds like "yes, Iro". | What color is a rainy sky? | Gray | Pink | Yellow
 ^ 雨[あめ] の そら は はいいろ です 。
 ? 「 きれい ！ 」 … イロ は 、 なにいろ です か 。 | ピンク | はいいろ | くろ
-= feelings | In episode 3, somebody said きれい, and Iro went pink. | "Beautiful!" What color does Iro turn? | Pink | Gray | Black
+= feelings | In episode 3, somebody said きれい, and Iro went pink. | "Beautiful!" What color did Iro turn in episode 3? | Pink | Gray | Black
 ^ 「 きれい ！ 」 … ピンク です 。
 ? 白[しろ]い 絵[え] は 、 だれ の です か 。 | イロ の え | ハル の え | サカイ の え
 = | イロ の え: Iro's picture. Put の after a name, and you have 's. | Whose is the white picture? | Iro's picture | Haru's picture | Sakai's picture

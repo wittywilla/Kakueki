@@ -40,7 +40,7 @@ mike 110 happy wave,down
 ニニ> おやすみ 、 でんしゃ 。 | {おやすみ Good night}, {でんしゃ train}. | off
 * mark train
 * wait .5
-[platform wide time=night] Now it's quiet. Only two lamps are still on. Mike puts a paw to the mouth.
+[platform wide time=night] Now it's quiet. Mike puts a paw to the mouth.
 * noise crickets
 + x0lampon 40 192 100 back
 + x0lampon 300 192 100 back
@@ -66,7 +66,7 @@ kumada happy
 kumada offL by=walk in=2
 * wait .4
 % おやすみ 、 でんき | Good Night, Light
-[platform wide time=night] Mike stands at a lamp, and lifts one paw to the switch. Nini watches with big eyes.
+[platform wide time=night] The first lamp is dark already. Mike stands at the last one, and lifts one paw to the switch. Nini watches with big eyes.
 * noise crickets
 + x0lampon 250 192 110 id=l
 mike 190 happy up,down
@@ -188,8 +188,8 @@ mike 100 tired
 ? ねます=寝る 。 何[なん] と 言[い]います=言う か 。 | おやすみ 。 | おはよう 。 | すみません 。
 = start | おやすみ at night, おはよう in the morning. | You're going to sleep. What do you say? | Good night. | Good morning. | Excuse me.
 ^ 「 おやすみ 。 」
-? 「 おやすみ 、 … 」 。 これ は 、 なに です か 。 | とけい | ベンチ | でんしゃ
-= clock | とけい is any clock or watch, from a station clock to the one on your arm. | "Good night..." What was it? | The clock | The bench | The train
+? 「 おやすみ 、 … 」 。 これ は 、 なに です か 。 | とけい | りんご | みかん
+= clock | とけい is any clock or watch, from a station clock to the one on your arm. | "Good night..." What was it? | The clock | An apple | An orange
 ^ とけい です 。
 ? また あした 会[あ]います=会う 。 何[なん] と 言[い]います=言う か 。 | また あした 。 | いただきます 。 | はじめまして 。
 = start | また is "again", and あした is "tomorrow". | You'll meet again tomorrow. What do you say? | See you tomorrow. | Let's eat. | Nice to meet you.

@@ -63,7 +63,7 @@
 チュン> おいしい 、 ね ！ | {おいしい Delicious}, {ね isn't it}! | off
 * mark melon
 * wait .6
-[park wide] Piko stops eating. There's a black seed on the end of Chun's beak. Piko looks at it for a long time.
+[park wide] Back on the wire. There's a black seed on the end of Chun's beak. Piko looks at it for a long time.
 + x0wire 170 110 100
 + x0birda 110 108 150
 + x0seed 142 82 100

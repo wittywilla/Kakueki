@@ -85,7 +85,7 @@ haru 170 laugh up,down hold=x0potato,r pose=floor
 * sound heartbeat
 * wait .4
 % ピコ 、 す … | Piko, I...
-[park wide weather=wind] Chun has said it! About a potato, but still. It takes one more tiny step to the right.
+[park wide weather=wind] Chun has never come this close to saying it. It takes one more tiny step to the right.
 * noise wind
 + x0fallpark 170 192 100 back
 + x0wire 170 110 100
@@ -129,7 +129,7 @@ haru 290 happy
 * sound munch
 ピコ> いも 、 すき ！ | (I) {すき like} {いも sweet potato}! | off
 チュン> … すき … ！ | ...(I) {すき like} (it)...! | off
-&= oops | … いいえ … | ...No... | It's fine not to like something. But Chun loves sweet potatoes, and had to watch Piko eat a whole one.
+&= oops | … いいえ … | ...No... | It's fine not to like something. But Chun loves sweet potatoes, and had to watch Piko eat a whole piece.
 ^ 「 いいえ … 」 … チュン は 、 いも 、 すき です 。
 [park wide] Piko eats a piece of sweet potato alone, very politely. Chun watches every single crumb.
 + x0fallpark 170 192 100 back

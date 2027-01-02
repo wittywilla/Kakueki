@@ -52,7 +52,7 @@ mike 200 sleepy pose=loaf
 ニニ> … しー … 。 | ...{しー Shh}... | off
 * mark asleep
 * wait .5
-[platform wide time=dawn] Nini sits down next to the lamp, and looks up. The lamp goes out. It's bright enough now.
+[platform wide time=dawn] Nini sits down next to the lamp, and looks up. In the night the lamp went on again, so that Nini could find the way back. Now it goes out.
 * noise birds
 + x0lampon 176 192 120 id=l
 + x0clocksix 262 48 64 back
@@ -123,6 +123,8 @@ mimi 36 happy
 &= before
 [platform wide time=night] Last night. The station was dark, and somebody small was missing.
 * noise crickets
++ x0dima 170 192 100 back
++ x0stars 170 100 100 back
 mike 170 shock
 ミケ> … ニニ ！ ？ | ...{ニニ NINI}?!
 * wait .5
@@ -137,7 +139,9 @@ mike 160 sleepy pose=loaf
 + x0blanketlow 162 196 90
 + x0mikan 78 194 76
 + x0apple 102 194 76
-+ x0kittencap 244 192 84
++ x0fishplate 224 196 64
++ x0teacup 124 197 64
++ x0kittencap 262 192 76
 * sound clock-tick
 * wait .7
 * sound purr
@@ -153,6 +157,7 @@ mike 160 plain pose=loaf
 + x0mikan 78 194 76
 + x0apple 102 194 76
 + x0fishplate 244 194 80
++ x0teacup 280 196 70
 * wait .8
 mike sleepy
 * wait .4
@@ -171,7 +176,7 @@ mike 166 yawn
 + x0mikan 122 196 70
 + x0apple 212 196 74
 + x0fishplate 244 197 70
-+ x0teacup 274 196 74
++ x0teacold 274 196 74
 * wait .5
 mike plain
 * wait .5

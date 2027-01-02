@@ -2,7 +2,7 @@
 @ kind anime
 @ series its-gone 4
 @ subtitles on
-@ about Yamada has found everything, and is on time for the train. There's just one thing missing: everybody.
+@ about Yamada has found everything, and has made it to the station. There's just one thing missing: everybody.
 @ stamp sun rails #B3352B #0B6291 | にちようび | SUNDAY | x0bagpeek 50 80 110
 @ cast ヤマダ boss C Yamada
 @ cast ミケ mike n Mike
@@ -41,6 +41,7 @@
 % めがね 、 ある ！ | Glasses, Here!
 [platform wide] Yamada stands on the empty platform, and checks everything, one thing at a time: glasses, phone, bag.
 * noise birds
++ x0sunday 300 112 100 back
 boss 170 proud cheek,down feet=slippers
 + x0bagtail 236 192 110 id=b
 ヤマダ> めがね … ある 。 | {めがね Glasses}... {ある here}.
@@ -57,7 +58,8 @@ boss puzzled
 ヤマダ> みんな … いない 。 | {みんな Everybody}... {いない isn't here}.
 * wait .5
 % ねこ ！ | A Cat!
-[platform wide] Yamada sits down on a bench, and sets down the bag. Two ears come out of it. Then two eyes.
+[platform wide] Yamada sits down on a bench, and sets down the bag. Two ears come out of it. Then two eyes. Yamada had forgotten about those.
++ x0sunday 300 112 100 back
 + bench 120 160 100 back
 boss 110 tired pose=sit feet=slippers
 + x0bagtail 226 192 110 id=b1
@@ -92,6 +94,7 @@ boss 120 plain feet=slippers
 * sound clock-tick
 * wait .7
 boss shock
++ x0redface 120 65 100
 * sound record-scratch
 ヤマダ> にちようび ！ ！ ？ ？ | {にちようび SUNDAY}?! | shout
 * mark sunday
@@ -106,7 +109,7 @@ mike 250 happy pat,down
 - near | しごと … | {しごと Work}... | にちようび ！ … なに する ？ | {にちようび SUNDAY}! ...{なに What} will (you) {する do}?
 - near | めがね … どこ ？ | {どこ Where}... (are my) {めがね glasses}? | ここ ！ … なに する ？ | {ここ Here}! ...{なに What} will (you) {する do}?
 &= before
-[street wide weather=rain] An hour ago. Thunder rolled, and Maimai found a house, in the last place anybody would look.
+[street wide weather=rain] A little while ago. Thunder rolled, and Maimai found a house, in the last place anybody would look.
 + x0snailin 170 192 120
 * sound sparkle
 ヤマダ> あった ！ | (You) {あった found} (it)! | off
@@ -121,10 +124,11 @@ mike 206 happy k=.85
 boss 286 laugh out,down hold=bread,l,58 from=right by=walk in=1.4 feet=slippers
 ヤマダ> みんな 、 いた ！ | {いた Found} (you) {みんな all}!
 ハル> ヤマダ さん ！ | {ヤマダ Yamada}!
-&= oops | … しごと … | ...Work... | いない is "not here", for people and animals. Nobody was at the office, either. Yamada had gone to look.
+&= oops | … しごと … | ...Work... | いない is "not here", for people and animals. Nobody was at the office, either. Yamada went to look, just to be sure.
 ^ みんな … いない 。 きょう は にちようび です 。
-[office wide time=night] An office with the lights off. Yamada stands there alone. Mike sleeps on the floor.
+[office wide] An office with the lights off. Yamada stands there alone. Mike sleeps on the floor.
 * noise none
++ x0dimb 170 192 100
 boss 120 tired feet=slippers
 mike 250 sleepy pose=loaf
 * sound clock-tick
@@ -133,7 +137,7 @@ mike 250 sleepy pose=loaf
 ヤマダ> … にちようび ！ | ...{にちようび Sunday}!
 &= always
 % … あれ ？ | ...Huh?
-[platform wide time=evening cut=iris] Evening. Yamada comes home from a lovely day, and stops on the platform.
+[platform wide time=evening cut=iris] Evening. Yamada comes home, and stops on the platform.
 * noise evening
 boss 130 happy down,hold hold=x0bag,r feet=slippers
 mike 280 happy
@@ -144,7 +148,7 @@ boss plain
 boss puzzled
 * mark bag
 * wait .3
-[platform wide time=evening] A look down. On both feet are slippers, with little rabbits on them. They've been there all day.
+[platform wide time=evening] A look down. On both feet are slippers, with little rabbits on them. They've been there all day. All that time, and not one look down.
 + slippers 170 176 130
 * sound record-scratch
 ヤマダ> … くつ … ない ！ | ...(My) {くつ shoes}... (are) {ない gone}! | off

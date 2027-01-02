@@ -165,16 +165,16 @@ mike 130 happy
 * wait .8
 mike shock
 ミケ> … さん ！ ？ | ...{さん THREE}?!
-&= next | どうぞ 、 ありがとう | Please and Thank You
+&= next | どうぞ 、 ありがとう | Here You Are, Thank You
 [street wide] A street in the morning. One red apple is lying on a box, all by itself.
 + x0crate 170 192 100
-+ apple 170 130 70
++ x0apple 170 130 90
 box> どうぞ 。 | {どうぞ Help yourself}.
 ? 「 いち 、 に 、 さん … 」 つぎ は 何[なん] です か 。 | よん | いち | じゅう
 = | Keep going: いち, に, さん, よん, ご, ろく, なな, はち, きゅう, じゅう. You can count to ten! | "One, two, three..." What comes next? | Four | One | Ten
 ^ いち 、 に 、 さん 、 よん 、 ご 。
 ? ねこ の なまえ は 、 何[なん] です か 。 | ニニ | ミケ | サン
-= first | The kitten's very first word was に, "two". So Grandma called them ニニ. | What's the kitten's name? | Nini | Mike | San
+= first | The kitten answered に, "two". So Grandma called them ニニ. | What's the kitten's name? | Nini | Mike | San
 ^ 「 なまえ 、 なに ？ 」 「 に ！ 」 … ニニ ！
 ? 駅[えき] の ねこ は 、 何匹[なんびき] に なりました=なる か 。 | 二匹[にひき] | 一匹[いっぴき] | 六匹[ろっぴき]
 = caps | Mike and Nini, in two caps. What about that third tail? We don't know a thing about it. (Small animals get ひき: にひき.) | How many station cats are there now? | Two | One | Six

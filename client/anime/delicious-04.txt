@@ -57,7 +57,7 @@ ponkotsu puzzled lcd=？
 * mark alone
 * wait .6
 % いっしょ に ！ | Together!
-[street wide weather=rain time=night] Mimi, Mike and Kumada come running out of the rain, and squeeze in under the little roof.
+[street wide weather=rain time=night] Mimi, Mike and Kumada come running out of the rain, and squeeze in under the little roof. It's suddenly very crowded.
 * noise rain
 + x0stallback 142 192 90 back
 boss 142 happy under=1 wear=apron k=.66 g=170

@@ -7,6 +7,8 @@ After: what-color
 
 The story stands on its own, but it uses words from the series before it.
 
+The fact sheet, with the episode and line for each fact, is [facts/delicious.md](facts/delicious.md).
+
 **The question:** What does "delicious" mean, if you can't eat?
 
 Ponkotsu No. 3, a robot, hears the same word from everybody at a noodle stall and sets out to measure it. Is it hot? Cold? Red? In the end the noodles are the same every night. What changes is who's there.

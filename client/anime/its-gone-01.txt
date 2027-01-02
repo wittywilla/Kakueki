@@ -29,7 +29,7 @@
 [room wide time=dawn] Morning. An alarm clock rings. Yamada jumps up, already dressed, with a pair of glasses on top of the head.
 * sound phone-ring
 + lowtable 250 194 110
-+ alarmring 250 150 60
++ x0alarm 250 150 60
 + x0specs 100 30 108
 boss 100 shock specs=up feet=slippers
 ヤマダ> あっ ！ ！ | {あっ OH}!! | shout
@@ -102,7 +102,7 @@ boss 60 happy down,hold hold=x0bagtail,r feet=slippers
 boss 250 happy by=run in=1.6 feet=slippers
 ヤマダ> めがね 、 あった ！ いってきます ！ | (I) {あった found} (my) {めがね glasses}! {いってきます I'm off}!
 * sound cat-meow
-&= oops | ない ！ ？ | Gone?! | Mike said ない, "it isn't there", and Yamada looked everywhere again. Even in the teapot.
+&= oops | ない ！ ？ | Gone?! | Mike said ない, "it isn't there". At the door, Yamada pushed the glasses up for a second, and they were gone again. Yamada looked everywhere. Even in the teapot.
 ^ めがね は 、 ここ です 。 あたま です 。
 [room wide time=dawn] Yamada has turned the whole room upside down. Cushions and books are all over the floor.
 + book 40 184 60
@@ -112,14 +112,17 @@ boss 250 happy by=run in=1.6 feet=slippers
 boss 150 dizzy specs=up feet=slippers
 ヤマダ> ない … ない … | {ない Gone}... {ない#2 gone}...
 * wait .5
-[room wide time=dawn] The glasses slide down, all by themselves.
+[room wide time=dawn] The glasses begin to slide, all by themselves.
 + book 40 184 60
 + cushion 290 184 90
 + book 250 186 60
-+ x0specs 150 30 108 id=s
++ x0specs 150 34 108
 boss 150 sad specs=up feet=slippers
-* wait .4
-* hide s
+* wait .5
+[room wide time=dawn] Now they're on the nose.
++ book 40 184 60
++ cushion 290 184 90
++ book 250 186 60
 * sound slide-down
 boss 150 shock feet=slippers
 * wait .5

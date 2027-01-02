@@ -108,7 +108,7 @@ clerk 90 happy wear=suit
 イロ> … ありがとう 。 | ...{ありがとう Thank you}. | off
 &= always
 % … あか ？ | ...Red?
-[museum wide cut=iris] Sakai says good night and puts on a smart cap. Iro looks at it for a long time.
+[museum wide cut=iris] Sakai says good night and changes into a smart cap. Iro looks at it for a long time.
 + x0champink 226 192 90
 clerk 90 happy hat=rail wear=suit
 * wait .5

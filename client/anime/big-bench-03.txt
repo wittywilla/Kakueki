@@ -57,7 +57,7 @@
 * mark tiny
 * wait .5
 % だいじょうぶ ？ | All Right?
-[mountain wide cut=wipe] The mouse runs over the grass as fast as it can. The far elephant turns around, and grows a little.
+[mountain wide cut=wipe] The mouse runs over the grass as fast as it can. The far elephant grows a little.
 + x0elephant 240 150 44 back
 + x0mouse -20 192 90 id=m
 * sound running
@@ -122,10 +122,10 @@
 * wait .5
 &= good | ちかい 。 | Near. | ちかい is near, and とおい is far. Far away, even an elephant is ちいさい. It was never really small.
 ^ とおい と 、 ちいさい です 。 ちかい と 、 おおきい です 。
-[mountain wide weather=rain] The elephant and the mouse sit close together, and look at the rain. They're both happy.
+[mountain wide weather=rain] The elephant and the mouse stay close together under one big ear, and look at the rain. They're both happy.
 * noise rain
-+ x0elephantsitglad 130 192 96
-+ x0mouseglad 226 192 76
++ x0elephantshade 190 192 110
++ x0mouseglad 84 192 76
 ゾウ> … ちかい 。 | ...{ちかい Near}. | off
 ネズミ> ちかい 。 | {ちかい Near}. | off
 &= oops | … ちかい ！ | ...Close! | The elephant wanted to be polite, and took one step back. Then the mouse was standing in the rain again.
@@ -141,8 +141,8 @@
 ゾウ> … はい 。 | ...{はい Yes}. | off
 &= always
 % … どこ ？ | ...Where?
-[mountain wide cut=iris] Blue sky again. The elephant looks around, left and right. Nobody's there.
-+ x0elephant 170 192 106
+[mountain wide cut=iris] Blue sky again. The elephant's face, very close. It looks left, and it looks right. Nobody's there.
++ x0elephant 170 200 170
 * noise birds
 * wait .5
 ゾウ> … どこ ？ | ...{どこ Where} (are you)? | off
@@ -158,11 +158,11 @@
 ゾウ> … とおい … | ...{とおい Far away}... | off
 * wait .7
 &= next | おなじ | The Same
-[mountain wide time=evening] The gigantic bench. On top of it, right in the middle, is something very small, under a cloth.
+[mountain wide time=dawn] The gigantic bench. On top of it is something very small, under a cloth.
 + x0bigbench 170 192 110 back
-+ x0cloth 170 132 90
++ x0cloth 222 138 90
 * wait .7
-ネズミ> … なに ？ | ...{なに What} (is it)? | off
+ゾウ> … なに ？ | ...{なに What} (is it)? | off
 ? ゾウ は とおい です 。 どう 見[み]えます=見える か 。 | ちいさい | おおきい | おもい
 = small | とおい is far. Far away, big things look small. | The elephant is far away. How does it look? | Small | Big | Heavy
 ^ とおい と 、 ちいさく 見[み]えます 。

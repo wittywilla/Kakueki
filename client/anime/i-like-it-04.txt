@@ -140,7 +140,7 @@
 + x0heart 170 32 110
 &= always
 % すき ！ すき ！ | (I) Like (You)! (I) Like (You)!
-[park wide weather=petals cut=iris] Spring again. Chun can't stop saying it now. Piko has pulled the scarf over both ears.
+[park wide weather=petals cut=iris] Spring again. Chun can't stop saying it now. Piko has pulled the scarf up tight.
 * noise birds
 + x0cherry 170 192 110 back
 + x0wire 170 96 100

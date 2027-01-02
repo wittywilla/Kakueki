@@ -108,6 +108,7 @@ mike shock
 * wait 1
 [kitchen wide] Grandma comes back with her chopsticks, and looks down at the kitten on the plate.
 + lowtable 104 190 150
++ x0plate 48 155 90
 + x0kitten 48 155 84
 + x0fishplate 104 155 90
 + x0fishplate 160 155 90
@@ -121,6 +122,7 @@ gran 292 puzzled down,hold hold=chopsticks,r feet=slippers
 ^ いち 、 に … ねこ ！
 [kitchen wide] Grandma laughs. The kitten is eating a fish, and looks delighted.
 + lowtable 104 190 150
++ x0plate 48 155 90
 + x0kittenglad 48 155 84
 + x0fishplate 104 155 90
 + x0plate 160 155 90
@@ -134,6 +136,7 @@ mike love
 ^ さかな … ？ いいえ 、 ねこ です ！
 [kitchen wide] Grandma is standing at the table with her chopsticks. The kitten looks up at her.
 + lowtable 104 190 150
++ x0plate 48 155 90
 + x0kittensad 48 155 84
 + x0fishplate 104 155 90
 + x0fishplate 160 155 90
@@ -173,12 +176,14 @@ mike offR by=walk in=1.4
 * wait .8
 &= next | よん 、 ご 、 ろく | Four, Five, Six
 [park wide] A row of ducks on the grass. The last one has a very strange beak.
-+ x0duck 36 180 90
-+ x0duckb 100 180 90
-+ x0duck 164 180 90
-+ x0kittenduck 232 184 80
-mike 300 plain
-ミケ> よん ！ | {よん Four}!
++ x0duck 30 182 64
++ x0duckb 76 183 64
++ x0duck 122 182 64
++ x0duckb 168 183 64
++ x0duck 214 182 64
++ x0kittenduck 260 185 62
+mike 312 plain k=.85
+ミケ> … よん 、 ご ！ | ...{よん four}, {ご five}!
 ? 「 いくつ ？ 」 … さかな が ふたつ あります=ある 。 | いち 、 に 。 | いち 、 に 、 さん 。 | ねこ 。
 = | One fish had gone. Mike counted いち, に, and stopped. Two! | "How many?" There are two fish. How do you count them? | One, two. | One, two, three. | Cat.
 ^ いち 、 に 。 さん は … ？
@@ -186,7 +191,7 @@ mike 300 plain
 = ears | Two gray ears, one fish, no fish. It was the kitten all along. | Who ate the first fish? | The cat | Mike | Grandma
 ^ ねこ です 。 ミケ … ？ いいえ 、 ミケ は いち 、 に 、 さん …
 ? 三[みっ]つ 目[め] は 、 何[なん] でした か 。 | ねこ | さかな | みかん
-= kitten | いち、に … ねこ！ The kitten was sitting on the third plate. | One, two... and what was number three? | A cat | A fish | An orange
+= kitten | いち、に … ねこ！ The kitten was number three, on the plate that should have been empty. | One, two... and what was number three? | A cat | A fish | An orange
 ^ いち 、 に 、 ねこ ！
 ~ いち, に, さん is one, two, three. いくつ？ is how many? And ねこ is a cat.
 ^ 「 いくつ ？ 」 「 いち 、 に 、 さん ！ 」

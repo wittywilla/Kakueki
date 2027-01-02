@@ -7,6 +7,8 @@ After: yes-no
 
 The story stands on its own, but it uses words from the series before it.
 
+The fact sheet, with the episode and line for each fact, is [facts/one-two-cat.md](facts/one-two-cat.md).
+
 **The question:** Why is Mike's number never right?
 
 Mike counts fish, then ducks, then friends playing hide and seek. There's always one too few or one too many, because a small gray kitten keeps slipping in to be counted. It wants to be part of something.
@@ -14,7 +16,7 @@ Mike counts fish, then ducks, then friends playing hide and seek. There's always
 | Who | Figure, voice | Wants | Hides | Changes |
 | --- | --- | --- | --- | --- |
 | **Mike**, "they" | mike, n | To get the number right | They've always been the only cat at the station | Says "two" when somebody asks how many for dinner |
-| **Nini** (ニニ), the kitten, "they" | props `x0kitten…`, P, always heard `off` | To be counted | Everywhere | Says a first word, に, "two", and gets a name from it |
+| **Nini** (ニニ), the kitten, "they" | props `x0kitten…`, P, always heard `off` | To be counted | Everywhere | Answers に, "two", and gets a name from it |
 | **Grandma**, **Haru**, **Maimai** | themselves: G, B, T | | | |
 
 **The heart of it:** one who counts, and one who wants to be counted.
@@ -43,4 +45,3 @@ Mike counts fish, then ducks, then friends playing hide and seek. There's always
 - Counting with いち, に, さん for fish and birds, instead of さんびき or さんわ. It's what a small child does, and the counters come in N5.
 - いくつ ？ for the number of dinners.
 - なまえ 、 なに ？ is how you'd ask a small child or a cat, not a stranger.
-- もう いっかい ！ in hide and seek.

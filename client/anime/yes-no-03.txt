@@ -72,10 +72,11 @@ kid 96 sweat tilt=24
 ユウ> だいじょう … | All ri...
 * sound squeak
 * wait .5
-[shop wide cut=wipe] The old man has just come in. He sees Yu leaning, high above the counter.
+[shop wide cut=wipe] The old man has just come in. He's behind Grandma, and sees Yu leaning, high above the counter.
 + x0counter 112 192 100
 kid 100 shock up,up k=.85 g=124 tilt=30
-jii 290 plain wear=overcoat hat=flat
+gran 232 shock down,hold hold=basket,r
+jii 306 plain wear=overcoat hat=flat
 * sound doorbell
 * camera in to=jii zoom=1.7 in=.4
 jii shock
@@ -88,7 +89,7 @@ jii 190 shock front,front by=run in=.5
 * camera shake
 ! ドーン
 * wait .9
-[shop wide] The ball rolls away across the floor. The old man is sitting on the floor, and Yu has landed safely right next to him.
+[shop wide] The ball rolls away across the floor. The old man is sitting on the floor, and Yu has landed safely right next to him. Grandma holds her breath.
 * sound spin
 + x0counterback 170 192 100 back
 + x0spill 300 192 90 back
@@ -97,6 +98,7 @@ jii 190 shock front,front by=run in=.5
 * move ball 380 194 in=2
 jii 130 dizzy pose=floor wear=overcoat
 kid 214 shock pose=floor k=.85
+gran 308 shock down,hold hold=basket,r
 * wait 1
 jii shock
 オオキ> … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}?
@@ -117,10 +119,13 @@ jii 96 sad pose=sit feet=slippers
 * wait .5
 &= good | はい 、 だいじょうぶ ！ | Yes, All Right! | あぶない！ means "look out!". だいじょうぶ？ asks "are you all right?", and the answer is the same word: だいじょうぶ.
 ^ 「 あぶない ！ 」 「 だいじょうぶ ？ 」 「 だいじょうぶ ！ 」
-[shop wide] The old man lets out a long breath. For the first time, he smiles.
+[shop wide] The old man lets out a long breath. For the first time, Yu sees him smile.
 + x0counterback 170 192 100 back
++ x0spill 300 192 90 back
++ x0cap 52 192 80
 jii 130 happy pose=floor wear=overcoat
 kid 214 happy pose=floor k=.85
+gran 308 happy down,hold hold=basket,r
 オオキ> … はい 。 | ...{はい Yes}.
 * react kid surprised
 kid laugh
@@ -139,7 +144,7 @@ kid sweat
 ユウ> … はい 。 だいじょうぶ です … | ...{はい Yes}. (I) {です am} {だいじょうぶ all right}...
 &= always
 % だめ ！ | No Good!
-[shop wide cut=wipe] The old man stands up. He looks at the books and the pot on the floor, and he isn't smiling now.
+[shop wide cut=wipe] A minute later, when there are only two of them in the shop. The old man looks at the books and the pot on the floor. Now he's angry.
 * sound cloth
 + x0counterback 170 192 100 back
 + x0spill 186 192 100

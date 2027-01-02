@@ -58,7 +58,7 @@ penda shock down,front hold=x0apple,r
 - near | いくつ ？ | {いくつ How many}? | いち ！ … どうぞ ！ | {いち One}! ...{どうぞ Here you are}!
 penda love
 haru laugh
-[street wide cut=wipe] Ponkotsu stands at a corner with the lights off. The screen says "error". Penda comes past with the apple.
+[street wide cut=wipe] Ponkotsu stands at a corner, all alone. The screen says "error". Penda comes past with the apple.
 ponkotsu 250 sad lcd=エラー
 penda 90 happy down,front hold=x0apple,r from=left by=walk in=1.3
 * sound robot-beep
@@ -110,7 +110,7 @@ ponkotsu 306 happy lcd=OK k=.9
 [park wide] The apple lies on the grass between Mimi and Ponkotsu. They both point at it. Haru can't take any more.
 + x0apple 142 192 110 id=a
 mimi 216 angry point,down
-ponkotsu 64 happy lcd=どうぞ
+ponkotsu 64 happy down,point lcd=どうぞ
 ミミ> どうぞ ！ | {どうぞ Here you are}!
 ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
 ミミ> どうぞ ！ ！ | {どうぞ HERE YOU ARE}!! | shout
@@ -122,10 +122,9 @@ haru eat down,front hold=x0apple,r
 mimi shock
 &= always
 % … りんご … ？ | ...An Apple...?
-[park wide time=evening cut=iris] Evening. Maimai finally arrives, out of breath. Everybody has gone. There's only a plate on the grass, with one small brown seed.
+[park wide time=evening cut=iris] Evening. Maimai finally arrives, out of breath. Everybody has gone. There's only one small brown seed left on the grass.
 * noise crickets
-+ x0plate 220 192 120
-+ x0seed 220 188 170
++ x0seed 220 192 170
 maimai 90 happy from=left by=slide in=2.4
 マイマイ> りんご … ！ | {りんご An apple}...!
 * wait .7
@@ -157,7 +156,7 @@ kumada offR by=walk in=1.6
 ? りんご は 、 さいご に だれ の ところ に 戻[もど]りました=戻る か 。 | ミミ | ハル | ペン田[だ]
 = home | Mimi, Haru, Penda, Ponkotsu, and back to Mimi. | Who did the apple come back to? | Mimi | Haru | Penda
 ^ ミミ 、 ハル 、 ペン田[だ] 、 ポンコツ … ミミ です 。
-? だれ が 、 りんご を 食[た]べません=食べる でした か 。 | マイマイ | ハル | ポンコツ
+? だれ が 、 さいご に 来[き]ました=来る か 。 | マイマイ | ハル | ポンコツ
 = late | Poor Maimai. But look what they did with the last seed. | Who got there too late for the apple? | Maimai | Haru | Ponkotsu
 ^ マイマイ です 。 りんご … ない 。
 ~ どうぞ is here you are, and ありがとう is thank you. りんご is an apple.

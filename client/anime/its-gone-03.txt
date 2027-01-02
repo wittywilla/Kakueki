@@ -77,7 +77,7 @@ maimai 46 plain k=.72
 * mark small
 * wait .5
 % … あった 。 | ...Found (It).
-[street wide weather=rain cut=wipe] Rain begins to fall. Yamada puts one hand overhead, and gets wet all the same. Maimai doesn't.
+[street wide weather=rain cut=wipe] Rain begins to fall. Yamada puts one hand overhead, and gets wet all the same. Maimai doesn't seem to notice.
 * noise rain
 boss 70 sweat head,hold hold=x0bagtail,r feet=slippers
 maimai 264 plain

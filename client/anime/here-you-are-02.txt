@@ -100,7 +100,7 @@ mimi shock
 - near | すみません ！ | {すみません Excuse me}! | はい 。 … これ 、 どうぞ ！ | {はい Yes}. ...{これ This}, {どうぞ here you are}!
 - wrong | だれ ！ ？ | {だれ Who} (are you)?! | えっ … ハル です … | {えっ Huh}? ...(I) {です am} {ハル Haru}...
 &= before
-[park wide time=evening] The evening before. Maimai has come too late for the apple, and plants the last seed.
+[park wide time=evening] Some weeks ago. Maimai came too late for the apple, and planted the last seed.
 + x0mound 220 192 90
 maimai 130 plain
 マイマイ> … どうぞ 。 | ...{どうぞ Here you are}.
@@ -119,7 +119,7 @@ haru love down,front hold=wallet,r,60
 ハル> ありがとう ！ | {ありがとう Thank you}!
 &= oops | だれ ！ ？ | Who (Are You)?! | だれ is "who". It's a strange thing to say to a friend who has run all this way with your hat. ありがとう would be nice.
 ^ 「 だれ ！ ？ 」 … ハル です 。 「 ありがとう 」 です よ 。
-[paving wide] Haru is still wearing Mimi's sun hat. Haru takes it off, and Mimi jumps.
+[paving wide] Haru's wallet is back in the pocket, but Haru is still wearing Mimi's sun hat. Haru takes it off, and Mimi jumps.
 haru 200 sad hat=sun
 mimi 100 puzzled
 ハル> ハル です … ハル … | (I) {です am} {ハル Haru}... {ハル#2 Haru}...

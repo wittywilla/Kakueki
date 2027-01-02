@@ -29,7 +29,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 2 | Yes! No! | はい！いいえ！ | A tiny shopkeeper, a very fussy customer, and only two words. |
 | 3 | One, Two, Cat | いち、に、ねこ | Mike counts things. The number is never right, and there's always a reason. |
 | 4 | Here You Are, Thank You | どうぞ、ありがとう | One apple is passed on, and on, and on, until it comes home. |
-| 5 | What Color Is It? | なにいろ？ | A chameleon can't hide, because everybody keeps guessing. |
+| 5 | What Color Is It? | なにいろ？ | A chameleon tries to hide in a museum, but its feelings keep changing its color. |
 | 6 | Delicious! | おいしい！ | Ponkotsu can't eat, but wants to know what the word means. |
 | 7 | Big Bench, Small Bench | おおきいベンチ、ちいさいベンチ | An elephant and a mouse share a bench. |
 | 8 | Huh? It's Gone! | あれ？ない！ | Everybody's looking for something that the viewer can see. |

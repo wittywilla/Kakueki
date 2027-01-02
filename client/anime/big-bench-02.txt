@@ -43,7 +43,7 @@
 ?> ゾウ | … おもい ？ | ...(Is it) {おもい heavy}? | ネズミ | off
 - right | お … おもい ！ | H... {おもい heavy}!
 - near | ちいさい ！ | (It's) {ちいさい small}! | はい 、 ちいさい 。 … おもい ？ | {はい Yes}, (it's) {ちいさい small}. ...(Is it) {おもい heavy}?
-- wrong | … かるい 。 | ...(It's) {かるい light}. | … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}?
+- near | … かるい 。 | ...(It's) {かるい light}. | … だいじょうぶ ？ | ...(Are you) {だいじょうぶ all right}?
 * wait .3
 [mountain wide] The elephant picks up the matchstick with the very tip of its trunk. The mouse drops down on the grass, worn out.
 + x0elephantout 120 192 100
@@ -69,7 +69,7 @@
 * move m 190 192 in=.3
 * mark jump
 * wait .4
-[mountain wide cut=wipe] Now it's the mouse's turn. A little hammering, and a little bench. The elephant looks for it in the grass.
+[mountain wide cut=wipe] Now it's the mouse's turn. A little hammering, and last night's little bench is stronger than ever. The elephant looks for it in the grass.
 * sound clack
 * sound clack
 + x0elephant 110 192 100
@@ -97,7 +97,7 @@
 ゾウ> … ちいさい 。 | ...(It's) {ちいさい small}. | off
 ネズミ> ちいさい ！ | (It's) {ちいさい small}! | off
 * sound laugh
-&= oops | いい ！ | Good! | The elephant is very polite. Only three toes fit on the bench, but it sat there until evening.
+&= oops | いい ！ | Good! | The elephant is very polite. Only three toes fit on the bench, but it sat there until noon.
 ^ やさしい ゾウ です 。 でも 、 とても ちいさい です 。
 [mountain wide] The elephant sits on the little bench. It's so small that the mouse can't find it any more.
 + x0smallbench 122 192 80 back

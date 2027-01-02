@@ -7,6 +7,9 @@ const flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}"
 const BEAR = '#A9744E', SHEET = '#F4F1EA', SHADE = '#E3DED2', RED = '#E8604C', INK = '#2A2433', SNOW = '#FFFFFF';
 const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name] = [w, h]; if (grip) SET_GRIPS[name] = grip; };
 
+// The soft checks of the station's blankets, the same as on one that somebody wears.
+const checks = (x, y, w, n) => many(n, i => `<path d="M${x + (i % 2) * 3.5} ${y + i * 3.5}h${w}" stroke="#F2A07E" stroke-width="3.5" stroke-dasharray="3.5 3.5" fill="none"/>`);
+
 // ---------- Hello, Mike ----------
 const rows = (x, y, w, n) => many(n, i => L(`M${x} ${y + i * 6}h${w - (i % 3 === 2 ? 7 : 0)}`, 1.4, '#9A96A0'));
 // A newspaper, wide open, seen from the front. Whoever's reading it is behind it, and only their paws show.
@@ -113,7 +116,7 @@ add('x0apple', heartApple(0, 0), [16, 27], [0, 2, 95, 0]);
 // The same apple, cut up so that everybody has a piece.
 // Cut the way it's often done in Japan: a wedge with the peel left on as two rabbit ears.
 const slice = (x, y, k = 1) => at(x, y, k, p('M-15 0q-2-13 12-16q16-2 20 12q0 5-5 5h-22q-4 0-5-1z', '#FFF3CF', 2) + p('M-12-9q4-7 12-7q10 0 14 7l-10-2l6 9l-12-9q-5 0-10 2z', APPLE, 1.6) + o(-9, -4, 1.2, 1.6, K, 0));
-add('x0slices', o(0, -3, 62, 7, W, 2.2) + [[-36, -5], [-4, -5], [30, -5], [-19, -17], [14, -17]].map(v => slice(...v)).join(''), [64, 36]);
+add('x0slices', o(0, -3, 62, 7, W, 2.2) + [[-30, -5], [10, -5], [-12, -17], [26, -17]].map(v => slice(...v)).join(''), [64, 36]);
 add('x0slice', slice(0, 0), [19, 18], [0, 3, 90, 0]);
 const mound = p('M-24 0q3-12 24-12t24 12z', SOIL, 2.2) + L('M-12-5h4M4-7h5M10-3h4', 1.3);
 add('x0mound', mound, [25, 13]);
@@ -162,6 +165,7 @@ add('x0dark', blackout(''), [320, 420]);
 add('x0darkglow', `<circle cx="0" cy="-60" r="100" fill="#FFD04A" opacity=".28"/>` + blackout('M-100-60a100 100 0 1 0 200 0a100 100 0 1 0-200 0z'), [320, 420]);
 add('x0flashlight', b(-22, -12, 26, 12, '#4A4F5C', 3, 2.2) + p('M4-14l12-5v26l-12-5z', '#8FB3D9', 2.2) + L('M16-18v24', 3, '#FFE38A') + L('M-12-12v-3h7v3', 2), [24, 21], [-12, -6, 90, 0]);
 add('x0teacup', p('M-12-18h24q0 14-6 18h-12q-6-4-6-18z', '#6F9E8A', 2.2) + o(0, -18, 12, 3.2, '#B9D27A', 2) + L('M-4-26q-3-4 0-7M4-26q-3-4 0-7', 1.5, '#9AA3AD'), [14, 36], [0, 0, 90, 0]);
+add('x0teacold', p('M-12-18h24q0 14-6 18h-12q-6-4-6-18z', '#6F9E8A', 2.2) + o(0, -18, 12, 3.2, '#B9D27A', 2), [14, 23], [0, 0, 90, 0]);
 
 // ---------- Delicious! ----------
 // A small noodle stall on wheels. The top of its counter is at y=-62, and whoever cooks stands behind it.
@@ -290,9 +294,9 @@ add('x0lampasleep', lampPost(0, L('M-7-118q2 2 4 0M3-118q2 2 4 0M-2-114q2 1.500 
 // A sky full of stars. Its middle is the middle of the picture, and it leaves room for the sign on the platform.
 add('x0stars', [[-124, -76], [-126, -50], [-124, -26], [-98, -80], [-60, -78], [-20, -79], [4, -62], [18, -38], [26, -80], [46, -56], [60, -72], [96, -78], [118, -62], [122, -40], [120, -80], [-96, -26], [-58, -28], [-10, -30]].map(([x, y], i) => (i % 3 ? o(x, y, 1.7, 1.7, '#FFF3C4', 0) : at(x, y, i % 2 ? .6 : .85, p('M0-9l2.6 6l6.4.6l-4.8 4.2l1.4 6.2l-5.6-3.2l-5.6 3.2l1.4-6.2l-4.8-4.2l6.4-.6z', '#FFE38A', 1.2)))).join(''), [142, 90]);
 // Somebody rides home on the end of a blanket.
-add('x0blanketride', p('M-66-4q22-8 44 0t46-2q22-3 34 4q-4 8-26 7h-76q-20 0-22-9z', '#F3A9A0', 2.4) + L('M-50-4v6M-20-2v6M36-5v8', 1.5, '#C97B74') + at(14, -2, .95, kbody + kface(glad, 'M-4-25q4 6 8 0z') + kcap), [68, 58]);
-add('x0blankettrail', p('M-66-4q22-8 44 0t46-2q22-3 34-12l8 8q-6 18-34 15h-76q-20 0-22-9z', '#F3A9A0', 2.4) + L('M-50-4v6M-20-2v6M36-5v8', 1.5, '#C97B74'), [68, 18]);
-add('x0blanketlow', p('M-52 2q-5-18 8-23q20-5 44-2t44 2q13 5 8 23q-14 4-28 0t-24 1t-24-1t-28 0z', '#F3A9A0', 2.4) + L('M-34-20q-4 9-3 20M-2-21q-2 9 0 20M32-20q4 9 3 20', 1.6, '#C97B74'), [55, 25]);
+add('x0blanketride', p('M-66-4q22-8 44 0t46-2q22-3 34 4q-4 8-26 7h-76q-20 0-22-9z', '#FBD3B2', 2.4) + checks(-58, -2, 116, 2) + L('M-50-4v6M-20-2v6M36-5v8', 1.5, '#C77F5E') + at(14, -2, .95, kbody + kface(glad, 'M-4-25q4 6 8 0z') + kcap), [68, 58]);
+add('x0blankettrail', p('M-66-4q22-8 44 0t46-2q22-3 34-12l8 8q-6 18-34 15h-76q-20 0-22-9z', '#FBD3B2', 2.4) + checks(-58, -3, 112, 2) + L('M-50-4v6M-20-2v6M36-5v8', 1.5, '#C77F5E'), [68, 18]);
+add('x0blanketlow', p('M-52 2q-5-18 8-23q20-5 44-2t44 2q13 5 8 23q-14 4-28 0t-24 1t-24-1t-28 0z', '#FBD3B2', 2.4) + checks(-46, -16, 92, 5) + L('M-34-20q-4 9-3 20M-2-21q-2 9 0 20M32-20q4 9 3 20', 1.6, '#C77F5E'), [55, 25]);
 // The street after closing time: every front has its shutter down.
 add('x0shutters', [-128, -43, 43, 128].map(x => b(x - 41, -94, 82, 94, '#AEB6C2', 1, 2.6) + L([...Array(8)].map((_, i) => `M${x - 39}-${12 + i * 10}h78`).join(''), 1.2, '#7E8798') + b(x - 8, -7, 16, 4, '#5B6473', 1, 1.4)).join(''), [170, 96]);
 const railCap = k => at(0, 0, k, p('M-20-6q-2-16 20-17q22 1 20 17q-20-5-40 0z', '#3E6FB0', 2.4) + p('M-20-6q20-5 40 0v5q-20-5-40 0z', '#E8604C', 2) + o(0, -13, 3.4, 3.4, '#FFD968', 1.4) + p('M-15 0q15-7 30 0q-15 7-30 0z', '#2A3A5C', 2));
@@ -301,11 +305,13 @@ const machine = (lit, face) => b(-24, -92, 48, 88, lit ? '#4C9FCB' : '#3E5870', 
 add('x0vendon', machine(1, o(-8, -36, 2, 2.6, K, 0) + o(8, -36, 2, 2.6, K, 0) + L('M-4-31q4 3 8 0', 1.7)), [26, 94]);
 add('x0vendoff', machine(0, L('M-11-35q3 2.5 6 0M5-35q3 2.5 6 0', 1.8, '#C9CED8')), [26, 94]);
 for (const [n, d] of [['x0dima', .22], ['x0dimb', .42], ['x0dimc', .6]]) add(n, `<rect x="-320" y="-420" width="640" height="580" fill="#15131C" opacity="${d}"/>`, [320, 420]);
-add('x0blanket', p('M-40 0q-4-24 10-28q30-8 60 0q14 6 10 28q-14 5-26 0t-28 1t-26-1z', '#F3A9A0', 2.4) + L('M-28-22q-4 10-3 20M-4-27q-2 14 0 26M22-26q4 12 3 24', 1.6, '#C97B74'), [43, 34]);
+add('x0blanket', p('M-40 0q-4-24 10-28q30-8 60 0q14 6 10 28q-14 5-26 0t-28 1t-26-1z', '#FBD3B2', 2.4) + checks(-35, -24, 70, 7) + L('M-28-22q-4 10-3 20M-4-27q-2 14 0 26M22-26q4 12 3 24', 1.6, '#C77F5E'), [43, 34]);
 add('x0star', p('M0-9l2.6 6l6.4.6l-4.8 4.2l1.4 6.2l-5.6-3.2l-5.6 3.2l1.4-6.2l-4.8-4.2l6.4-.6z', '#FFE38A', 1.4), [10, 10]);
 
 // A wall clock for the times the stories need: the hour hand is the short one.
 for (const [n, h, m] of [['late', 0, 5], ['midnight', 0, 30], ['six', 6, 0], ['morning', 9, 0], ['noon', 12, 20]]) { const at = (deg, r) => `${(r * Math.sin(deg * Math.PI / 180)).toFixed(1)} ${(-r * Math.cos(deg * Math.PI / 180)).toFixed(1)}`; add('x0clock' + n, o(0, 0, 40, 40, W, 3) + L('M0-33v5M0 33v-5M33 0h-5M-33 0h5', 2.4) + L(`M0 0L${at(h * 30 + m / 2, 17)}`, 4.4) + L(`M0 0L${at(m * 6, 27)}`, 3) + o(0, 0, 3, 3, K, 0), [42, 42]); }
+// An alarm clock at a quarter past eight, ringing.
+add('x0alarm', `<g transform="rotate(-9)">${L('M-15 24l-7 10M15 24l7 10', 4.4) + o(-17, -24, 10, 7, '#F2C14E', 2.4) + o(17, -24, 10, 7, '#F2C14E', 2.4) + L('M0-26v-8', 3) + o(0, 0, 28, 28, '#E5483F', 2.8) + o(0, 0, 21, 21, W, 2.2) + L('M0 0L-11 5', 3.4) + L('M0 0L17 0', 2.4) + o(0, 0, 2.4, 2.4, K, 0)}</g>` + L('M-37-24l-8-6M-41-9h-10M37-24l8-6M41-9h10', 2.6), [52, 40]);
 // A face that has gone red. Put it over the middle of somebody's head.
 add('x0redface', '<ellipse cx="0" cy="0" rx="27" ry="17" fill="#E8362E" opacity=".42"/>', [28, 18]);
 // The park in fall and in winter, as a backdrop: the ground begins at y=-40.

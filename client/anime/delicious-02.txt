@@ -160,7 +160,7 @@ ponkotsu 90 proud front,front hold=x0hotnoodles,both
 くまだ> … からい … みず … | ...{からい Spicy}... {みず water}...
 &= always
 % … エラー 。 | ...Error.
-[tone wide cut=iris] That evening, inside Ponkotsu's head. Hot noodles, cold shaved ice and a red pepper appear, one after another.
+[tone wide cut=iris] That evening, inside Ponkotsu's head. Hot noodles, cold shaved ice and a red pepper appear, one after another. Somebody must like each of them.
 ponkotsu 70 sad lcd=エラー
 + x0noodles 156 130 90
 * sound pop
@@ -179,7 +179,7 @@ ponkotsu proud lcd=！
 * mark all
 * wait .6
 &= next | ポンコツ の ラーメン | Ponkotsu's Ramen
-[street wide time=night] A bowl of noodles. There's something pink in it, and a cherry, and something blue sticking out.
+[street wide time=night] A bowl of noodles. There's something pink in it, and a cherry, and a blue spoon sticking out.
 + x0stallback 170 192 100 back
 + x0stall 170 192 100
 + x0noren 170 192 100

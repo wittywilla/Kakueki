@@ -9,9 +9,11 @@ After: big-bench
 
 The story stands on its own, but it uses words from the series before it.
 
+The fact sheet, with the episode and line for each fact, is [facts/its-gone.md](facts/its-gone.md).
+
 **The question:** Where is everything? You can see it. Yamada can't.
 
-One morning in the life of Yamada, who is late for work. The glasses are on Yamada's head, the phone is at Yamada's ear, and Mike has been asleep in the bag since breakfast. At the station there's nobody at all, because it's Sunday.
+One morning in the life of Yamada, who is late for work. The glasses are on Yamada's head, the phone is at Yamada's ear, and Mike has been asleep in the bag since Yamada left home. At the station there's nobody at all, because it's Sunday.
 
 **Yamada** is the office worker from *Hello, Mike* 2: boss, voice C, "they". The others are themselves: **Mike** n, **Haru** B, **Maimai** T.
 
@@ -24,7 +26,7 @@ One morning in the life of Yamada, who is late for work. The glasses are on Yama
 | 3 House... Where? | いえ, うしろ, まえ | Maimai's house, on Maimai's back |
 | 4 Everybody... Where? | いない, いた, きょう, にちようび | Everybody. It's Sunday |
 
-**Running joke:** a cat's tail sticks out of the bag in every episode, and nobody says so.
+**Running joke:** a cat's tail sticks out of the bag in every episode, and nobody does anything about it.
 
 **Facts**
 - It's all one morning, and it ends the same evening.
