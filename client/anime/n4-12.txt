@@ -48,6 +48,14 @@
 @ word やって | doing
 @ word 二十四[にじゅうよん]段[だん] | twenty-four steps
 @ word 十三段目[じゅうさんだんめ] | the thirteenth step
+@ word わからない | don't know
+@ word 十一[じゅういち] | eleven
+@ word 一回[いっかい] | one time
+@ word 笑[わら]って | laughing
+@ word 怒[おこ]って | angry
+@ word 心[こころ] | a heart, a mind
+@ word 止[と]まって | stopping
+@ word ずっと | all this time
 % 小[ちい]さい テスト | A Small Test
 [platform wide time=dawn] The morning after the typhoon. Mei stands on platform two with her hat in her hands. She isn't smiling.
 * clock 8:04
@@ -70,14 +78,17 @@ mimi shock pose=none ears=up
 [platform wide time=dawn] Mei's eyes are wide. She tries again.
 mei 180 shock wear=overcoat hat=sun
 * wait .8
+メイ> … もう 一回[いっかい] 。 | ...One more time. | whisper
+* wait .5
 mei smug
 メイ> … アルミ缶[かん] の 上[うえ] に ある 、 みかん 。 | ...A mandarin on a can, man. | whisper
 * wait .6
 [station close time=dawn] Mimi is trying very hard not to laugh.
 mimi C sweat ears=up wear=scarf
-* wait 1.2
+* wait .8
+ミミ> だめ 。 今[いま] 、 笑[わら]って=笑う は 、 だめ … 。 | No. Don't laugh. Not now... | think
 * sound heartbeat
-* wait 1
+* wait .8
 mimi laugh
 ミミ> … ふっ 。 | ...Pfft. | whisper
 mimi shock
@@ -121,6 +132,16 @@ mei 240 cry wear=overcoat hat=sun
 + bench 230 156 120 back
 mimi 230 cry ears=down pose=sit wear=scarf face=-1
 kid 110 plain
+ソラ> お姉[ねえ]さん 、 ずっと 、 こっち を 見[み]て=見る いる よ 。 | She keeps looking over here.
+* wait .6
+ミミ> … 全部[ぜんぶ] 、 聞[き]こえて=聞こえる いた=いる 。 でも 、 言[い]わなかった=言う 。 | ...I could hear everything. And I never told her.
+* wait .8
+kid sad
+ソラ> … 怒[おこ]って=怒る いる か な 。 | ...Do you think she's mad?
+* wait .6
+ミミ> わからない=わかる 。 … 心[こころ] の 中[なか] は 、 聞[き]こえない=聞こえる 。 | I don't know. ...I can't hear what's in her heart.
+* wait 1
+kid plain
 ?> ソラ | うさぎ さん 。 … どう する の ？ | Mimi. ...What are you going to do? | ミミ
 - right | 自分[じぶん] で 、 言[い]おう=言う と 思[おも]う 。 | I think I'll tell her myself.
 - near | 自分[じぶん] で 、 言[い]った=言う と 思[おも]う 。 | I think I told her myself. | え ？ いつ ？ … 言[い]って=言う ない と 思[おも]う よ 。 | Huh? When? ...I don't think you did.
@@ -138,6 +159,9 @@ ken 260 shock out,out wear=uniform hat=rail
 - wrong | どこ へ も 、 行[い]きません=行く ！ | I'm not going anywhere! | … それ を 、 走[はし]りながら=走る 、 言[い]います=言う か ？ | ...And you're telling me that while running?
 ken proud
 ケン> 走[はし]らないで=走る ください … と 、 いつも は 言[い]います=言う 。 でも 、 今日[きょう] は 、 急[いそ]いで=急ぐ ！ | I usually say "Please don't run." But today? Hurry!
+* wait .3
+mimi proud
+ミミ> はい ！ | I will!
 * wait .4
 [n4stairs1 wide time=dawn] Mimi climbs the footbridge stairs, breathing hard.
 * noise none
@@ -147,11 +171,13 @@ mimi 170 angry wear=scarf g=188 k=1.05
 mimi g=150 k=.91
 * wait .4
 mimi g=132 k=.78
+ミミ> … 十[じゅう] 。 … 十一[じゅういち] 。 | ...Ten. ...Eleven. | whisper
 * wait .4
 mimi g=112 k=.65
 ミミ> … 十二[じゅうに] 。 | ...Twelve. | whisper
 * wait .6
 mimi sad
+ミミ> … いつも 、 ここ で 、 止[と]まって=止まる いた=いる 。 | ...This is where I always stopped. | think
 * sound heartbeat
 * wait 1
 &= before
@@ -204,6 +230,8 @@ mimi g=98 k=.58
 * noise platform
 mimi 170 shock wear=scarf
 * wait 1
+ミミ> … 上[うえ] まで 、 来[き]た=来る ！ | ...I made it to the top!
+* wait .6
 ケン> まもなく 、 二番線[にばんせん] に 、 電車[でんしゃ] が まいります=まいる 。 | The train is now coming in on platform two. | off
 * wait .6
 [platform wide time=dawn] Below, Mei is looking up at the bridge. She has found somebody.

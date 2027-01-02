@@ -37,12 +37,21 @@
 @ word もうすぐ | very soon
 @ word 看板[かんばん] | a sign, a notice board
 @ word いた | was, were (people and animals)
-@ word つきました | (気がつきました) noticed
 @ word ほどけて | undone, untied
 @ word みる | try (doing)
 @ word 念[ねん] | (念のため) just in case
 @ word 聞[き]こえて | being heard, hearing
 @ word 聞[き]こえます | can hear, can be heard
+@ word すいた | (お腹がすいた) got hungry
+@ word しました | did
+@ word おにぎり | a rice ball
+@ word 梅干[うめぼ]し | a pickled plum
+@ word 気持[きも]ち | a feeling
+@ word 動[うご]かないで | please don't move
+@ word 小[ちい]さすぎる | too small, too quiet
+@ word 暗[くら]い | dark
+@ word つきました | came on (lights); noticed
+@ word お待[ま]たせ | (sorry for) the wait
 % 電車[でんしゃ] が 来[こ]ない | No Trains
 [platform wide time=evening weather=rain] Evening. Wind and rain blow across platform two. Mei holds on to her hat with both hands.
 * clock 18:20
@@ -79,6 +88,32 @@ mei 190 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
 - near | 今日[きょう] は 、 もう 来[こ]なさそう=来る です 。 | It doesn't look like there'll be any more today. | じゃ … 来[く]る かもしれない ？ 待[ま]って=待つ みる ね ！ | So... there might be one? I'll wait and see!
 - wrong | もうすぐ 、 来[き]ます=来る 。 | It'll be here very soon. | え ？ でも 、 ケン さん が 「 止[と]まりました=止まる 」 って … 。 | Huh? But Ken said they'd stopped...
 * wait .5
+[platform wide time=evening weather=rain] Mei sits on bench seven and holds up another sign.
+* clock 18:40
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 sad hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
+メイ> お腹[なか] 、 すいた=すく ね … 。 | I'm getting hungry... | write
+* wait .6
+[station wide time=evening weather=rain] Mimi is holding a rice ball, and looks at it.
+mimi 170 plain down,hold hold=onigiri,r,60 wear=scarf
+* sound cloth
+* wait .8
+mimi happy hold,hold hold=sketchbook,both,80
+ミミ> おにぎり が 、 一[ひと]つ だけ 、 あります=ある 。 | I've got just one rice ball. | write
+* wait .5
+[platform wide time=evening weather=rain] Mei leans forward on the bench with a sign.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 love hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
+メイ> いい なあ ！ じゃ 、 見[み]せて=見せる ！ 見[み]ながら=見る 、 食[た]べた=食べる 気持[きも]ち に なる ！ | Lucky! Then hold it up! I'll look at it and feel as if I'd eaten! | write
+* wait .5
+[station wide time=evening weather=rain] Mimi holds the rice ball up high.
+mimi 170 happy down,up hold=onigiri,r,60 wear=scarf
+* sound pop
+* wait .8
+ミミ> … 梅干[うめぼ]し です 。 | ...It's pickled plum. | whisper
+* wait .8
 % 停電[ていでん] | Lights Out
 [station wide time=evening weather=rain] The wind howls. Mimi looks up at the lights.
 * clock 19:00
@@ -90,7 +125,9 @@ mimi 170 puzzled ears=up wear=scarf
 * light night
 mimi shock
 ミミ> あっ … ！ | Oh...!
-* wait .8
+* wait .6
+ケン> みなさん ！ 大丈夫[だいじょうぶ] です か ！ 動[うご]かないで=動く ください ！ | Is everybody all right? Please stay where you are! | off
+* wait .6
 [platform wide time=night weather=rain] Everything is dark. Mei sits on bench seven with her arms wrapped around herself.
 * noise wind
 + bench 196 156 120 back
@@ -115,10 +152,21 @@ mei 170 sad cross,cross wear=overcoat hat=sun
 * wait .8
 メイ> … だれか 、 いて=いる くれない=くれる か な 。 | ...I wish somebody were here. | whisper
 * wait 1
+[station close time=night weather=rain] Mimi's ears shoot up. They call out as loudly as they can.
+mimi C shock ears=up wear=scarf
+* wait .5
+ミミ> メイ さん ！ わたし 、 いる よ ！ … 聞[き]こえる ？ | Mei! I'm here! ...Can you hear me?
+* sound whoosh
+* wait .8
+mimi sad ears=down
+ミミ> … だめ だ 。 わたし の 声[こえ] は 、 小[ちい]さすぎる 。 | ...It's no use. My voice is too quiet. | think
+* wait .8
 [station wide time=night weather=rain] Ken comes up to Mimi with an emergency lamp. Mimi is already reaching for their sketchbook.
 * noise wind
 mimi 110 sad hold,down hold=sketchbook,l,70 wear=scarf
 ken 250 plain down,hold hold=n4lamp,r,70 from=right by=walk wear=uniform hat=rail
+ケン> え ？ 字[じ] を 書[か]く ん です か ？ こんな に 暗[くら]い のに ？ | Huh? You're going to write something? When it's this dark?
+* wait .5
 ?> ケン | 向[む]こう の お客様[きゃくさま] に 、 何[なに]か 、 伝[つた]えます=伝える か 。 | Is there something you'd like to tell her? | ミミ
 - right | わたし は 、 ここ に 、 いる よ 。 | I'm right here.
 - near | わたし は 、 ここ に 、 ある よ 。 | I'm located right here. | 「 ある 」 ？ … 荷物[にもつ] みたい です ね 。 | "Located"? ...You make yourself sound like luggage.
@@ -178,7 +226,8 @@ mei cry
 + bench 196 156 120 back
 + n4seven 246 128 90 back
 mei 196 yawn pose=sit wear=overcoat hat=sun face=-1
-* wait 1
+ケン> 電気[でんき] が つきました=つく ！ みなさん 、 お待[ま]たせ しました ！ | The lights are back on! Thank you for waiting, everybody! | off
+* wait .8
 mei plain
 * wait .8
 mei puzzled chin,down

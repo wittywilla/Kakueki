@@ -37,6 +37,12 @@
 @ word お耳[みみ] | ears (polite)
 @ word ぴん | straight up
 @ word うれしそう | looking happy
+@ word いちご | a strawberry
+@ word のって | on top
+@ word つらく | hard, painful (to bear)
+@ word 信[しん]じて | believing in
+@ word 軽[かる]い | light (not heavy)
+@ word 毎朝[まいあさ] | every morning
 % 七番[ななばん] の 箱[はこ] | The Box on Bench Seven
 [platform wide time=dawn] Very early. An older woman in a blue coat has put a white cake box down on bench seven.
 * clock 6:40
@@ -82,7 +88,9 @@ mei 96 shock cheek,cheek wear=overcoat hat=sun
 [platform close time=dawn] Inside is a little round cake. It's just big enough for one.
 + n4cake 170 120 150
 * sound sparkle
-* wait 1.4
+* wait 1
+メイ> わあ … 。 いちご が 、 のって=のる いる ！ | Wow... There's a strawberry on top! | off
+* wait .8
 [platform wide time=dawn] Mei looks left and right. Then she looks across the tracks, and holds up a sign.
 mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun
 ?> メイ | ミミ ！ だれか 、 見[み]た=見る ？ | Mimi! Did you see anybody? | ミミ | write
@@ -105,6 +113,8 @@ ken 230 shock chin,hold hold=mic,r,70 wear=uniform hat=rail
 kid 120 plain
 ケン> ケーキ … ？ お誕生日[たんじょうび] です か ！ | A cake...? Is it her birthday?!
 * wait .4
+ソラ> 大[おお]きい 声[こえ] は 、 だめ だ よ 。 | Don't say it too loudly.
+* wait .4
 ken proud
 ケン> みなさん ！ 大切[たいせつ] な お知[し]らせ です ！ | Attention, everybody! This is important!
 * sound drum-roll
@@ -121,6 +131,8 @@ mei 180 shock head,head wear=overcoat hat=sun
 mimi 70 happy wear=scarf
 kid 165 happy up,up
 ken 260 happy down,hold hold=mic,r,70 wear=uniform hat=rail
+ソラ> … 遅[おそ]かった=遅い 。 | ...Too late.
+* wait .6
 ?> ケン | 歌[うた] を 歌[うた]いましょう=歌う か ？ それとも … 。 | Shall we sing to her? Or... | ミミ
 - right | 静[しず]か に 、 お祝[いわ]い しましょう=する 。 | Let's celebrate quietly.
 - near | 静[しず]か に 、 お祝[いわ]い しました=する 。 | We celebrated quietly. | え ？ もう 、 終[お]わった=終わる ん です か ？ | Huh? It's over already?
@@ -205,11 +217,18 @@ mimi happy
 [gate mid time=evening] The older woman looks down.
 mom 170 sad wear=overcoat
 * wait .8
+お母さん> 毎朝[まいあさ] 、 「 行[い]って きます 」 と 言[い]う けど … 。 仕事[しごと] の かばん が 、 とても 軽[かる]い の 。 | Every morning, she says, "I'm off!" But her work bag weighs next to nothing.
+* wait .8
 * mark known
 お母さん> … 仕事[しごと] が なくなった=なくなる こと 、 知[し]って=知る います=いる 。 最初[さいしょ] の 週[しゅう] から 。 | ...I know she lost her job. I've known since the first week.
 * wait 1
 mom plain
 お母さん> あの 子[こ] が 、 自分[じぶん] で 言[い]う まで 、 待[ま]って=待つ いる の 。 | I'm waiting until she tells me herself.
+* wait .8
+ミミ> … 待[ま]つ の は 、 つらく=つらい ない です か 。 | ...Isn't it hard, waiting? | off
+* wait .6
+mom happy
+お母さん> 少[すこ]し ね 。 でも 、 あの 子[こ] を 、 信[しん]じて=信じる いる から 。 | A little. But I believe in her.
 * wait 1
 [gate wide time=evening] Mimi and the older woman stand side by side without talking.
 mimi 120 sad ears=down wear=scarf

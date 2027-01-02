@@ -25,6 +25,8 @@
 @ word 会社[かいしゃ] | a company
 @ word 返事[へんじ] | a reply
 @ word いつでも | any time
+@ word 任[まか]せて | leave it to me
+@ word 階段[かいだん] | stairs
 @ word 届[とど]ける | to deliver
 @ word 知[し]らない | not knowing, unknown
 @ word ない | there isn't, don't have
@@ -36,6 +38,9 @@
 @ word なくした | lost (something)
 @ word ねこ | a cat
 @ word 出[だ]した | put out, let out
+@ word 変[へん] | strange, weird
+@ word 怖[こわ]い | scary, scared
+@ word 行[い]けない | can't go
 % だれ の 紙[かみ] ？ | Whose Page Is This?
 [platform close time=dawn] A notice board on platform two. A creased page is pinned in the middle. It says, "I can hear."
 * clock 8:05
@@ -72,6 +77,8 @@ mimi 170 plain
 mei 240 puzzled chin,down from=right by=walk wear=overcoat hat=sun
 メイ> 「 聞[き]こえます=聞こえる 」 … 。 何[なに] が ？ だれ が ？ | "I can hear"... Hear what? Who can?
 * wait .6
+メイ> だれか が 、 なくした=なくす の か な 。 | I wonder if somebody lost it.
+* wait .6
 mei plain down,down
 * wait .6
 メイ> … 何[なん] だ か 、 さびしい 字[じ] だ な 。 | ...It looks like lonely handwriting, somehow. | whisper
@@ -90,6 +97,8 @@ ken 260 plain down,hold hold=mop,r,70 from=right by=walk wear=uniform hat=rail
 - near | いいえ 、 そのまま 捨[す]てて=捨てる ください 。 | No, please throw it away just as it is. | え ？ 「 いいえ 」 です か ？ 「 はい 」 です か ？ | Huh? Is that a no or a yes?
 - wrong | はい 、 すぐ 捨[す]てて=捨てる ください 。 | Yes, throw it away right now. | でも … みなさん 、 好[す]き みたい です よ ？ | But... everybody seems to like it.
 * wait .5
+ケン> わかりました=わかる 。 大切[たいせつ] に します=する 。 | All right. We'll take good care of it.
+* wait .6
 % 知[し]らない 人[ひと] へ | To Somebody I Don't Know
 [platform wide time=day cut=fade] The platform is empty now. Mei stands at the notice board with a pen.
 * clock 10:20
@@ -98,10 +107,14 @@ ken 260 plain down,hold hold=mop,r,70 from=right by=walk wear=uniform hat=rail
 mei 220 plain hold,down hold=pen,l,70 wear=overcoat hat=sun
 * wait .8
 メイ> … だれ も 、 いない=いる よ ね 。 | ...There's nobody here, right? | whisper
+* wait .6
+メイ> 何[なん] て 、 書[か]こう=書く か な … 。 | What should I write...? | whisper
 * sound cloth
 * wait .6
 メイ> 「 聞[き]こえる 人[ひと] へ 。 わたし の 話[はなし] も 、 聞[き]いて=聞く くれます=くれる か 」 。 | "To the person who can hear: would you listen to me, too?" | whisper
 * wait 1
+メイ> … 変[へん] か な 。 … うん 、 でも 、 いい や 。 | ...Is this weird? ...Well, never mind. | whisper
+* wait .8
 [platform close time=day] A yellow note is pinned under the page now.
 + n4board2 170 92 170
 * wait 1.6
@@ -125,6 +138,9 @@ mimi 170 puzzled ears=up wear=scarf
 ミミ> 何[なん] て 、 書[か]いて=書く あった=ある ？ | What does it say?
 ソラ> 「 わたし の 話[はなし] も 、 聞[き]いて=聞く くれます=くれる か 」 。 | "Would you listen to me, too?" | off
 * wait .8
+ミミ> だれ が 書[か]いた=書く か 、 知[し]らない=知る のに … 。 | She doesn't even know who wrote it... | think
+* wait .5
+ミミ> それでも 、 話[はな]したい=話す ん だ 。 | And she still wants to talk to them. | think
 mimi cry
 * wait .8
 ミミ> … うん 。 | ...Yes. | whisper
@@ -138,8 +154,14 @@ kid 120 puzzled chin,down
 * wait .5
 mimi plain
 ミミ> … これ 、 お願[ねが]い して=する も いい ？ | ...Would you take this over for me? | whisper
+kid puzzled
+ソラ> いい けど … 。 自分[じぶん] で 、 行[い]かない=行く の ？ | Sure, but... why don't you go yourself?
+* wait .6
+mimi sad ears=down
+ミミ> … 階段[かいだん] の 一番[いちばん] 上[うえ] まで 、 まだ 、 行[い]けない=行く 。 | ...I still can't make it to the top of the stairs. | whisper
+* wait .8
 kid proud
-ソラ> 届[とど]ける の は 、 得意[とくい] だ よ 。 | Delivering things is my specialty.
+ソラ> じゃ 、 任[まか]せて=任せる ！ 届[とど]ける の は 、 得意[とくい] だ よ 。 | Then leave it to me! Delivering things is my specialty.
 &= before
 [platform wide time=evening] Ken picks up a creased page. It says, "I can hear."
 * noise crickets
