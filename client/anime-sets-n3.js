@@ -45,4 +45,17 @@ add('n3futons', futon(-72, 1) + futon(74), [140, 30]);
 add('n3ringing', b(-42, -78, 84, 156, '#3B4A66', 12, 3) + b(-35, -66, 70, 126, '#1D2A4A', 5, 2) + o(0, -34, 17, 17, '#8FA7C4', 0) + o(0, -39, 6, 6, '#E8EEF6', 0) + p('M-11-24q1-9 11-9t11 9z', '#E8EEF6', 0) + say(0, -4, 10, '知らない番号', '#FFFFFF') + o(-18, 36, 11, 11, '#E8433A', 0) + o(18, 36, 11, 11, '#3FA37A', 0) + `<path d="M-24 37q6-5 12 0" stroke="#FFF" stroke-width="3" fill="none" stroke-linecap="round"/><path d="M14 31q0 8 8 10" stroke="#FFF" stroke-width="3" fill="none" stroke-linecap="round"/>`, [44, 80]);
 add('n3number', b(-46, -26, 92, 52, '#FBF3DF', 1, 2.4) + L('M0-26v52M-46 0h92', 1, '#CDBB95') + say(0, -5, 14, 'ゆうこ') + many(3, i => many([3, 4, 4][i], k => o([-34, -12, 16][i] + k * 5, 13, 1.7, 1.7, '#4A4460', 0))) + L('M-19 13h3M5 13h6', 1.6, '#4A4460'), [48, 28]);
 // A telephone table at home, with an old phone on it.
-add('n3phonetable', L('M-26-44V0M26-44V0', 6) + L('M-26-44V-2M26-44V-2', 2.4, '#B98050') + b(-34, -50, 68, 9, WOOD, 2, 2.4) + b(-16, -62, 34, 12, '#F4EEE0', 3, 2.2) + many(3, i => many(3, k => o(-2 + i * 6, -59 + k * 3, 1, 1, '#7D7466', 0))) + p('M-20-64q0-8 8-8h20q8 0 8 8h-8l-2-3h-16l-2 3z', '#F4EEE0', 2.2), [36, 74]);
+const table4 = L('M-26-44V0M26-44V0', 6) + L('M-26-44V-2M26-44V-2', 2.4, '#B98050') + b(-34, -50, 68, 9, WOOD, 2, 2.4) + b(-16, -62, 34, 12, '#F4EEE0', 3, 2.2) + many(3, i => many(3, k => o(-2 + i * 6, -59 + k * 3, 1, 1, '#7D7466', 0)));
+const handset = p('M-20-3q0-8 8-8h20q8 0 8 8v3h-9l-2-4h-14l-2 4h-9z', '#F4EEE0', 2.2);
+add('n3phonetable', table4 + `<g transform="translate(3 -61)">${handset}</g>`, [36, 74]);
+add('n3phoneoff', table4 + L('M-16-54q-12 12-24 3t-22-6t-24-14', 1.8, '#7D7466'), [88, 74]);
+add('n3handset', `<g transform="rotate(-82)">${handset}</g>`, [14, 22], [2, 0, 80, 0]);
+// A paper cup of water, so nobody thinks it's coffee.
+add('n3watercup', p('M-11-15h22l-3.500 31h-15z', '#FFFEFA', 2.4) + p('M-9.800-5h19.600l-1.600 13h-16.400z', '#9CCBE6', 1.4) + o(0, -15, 11, 3.4, '#CFE9F6', 2), [13, 18], [0, 4, 74, 0]);
+
+// ---------- Episode 5: two letters ----------
+const upright = (x, y, size, t) => [...t].map((c, i) => say(x, y + i * size * 1.1, size, c)).join('');
+const quit = (paper, line, more = '') => b(-34, -50, 68, 100, paper, 2, 2.4) + L('M-34-50L0-36L34-50', 1.6, line) + upright(0, -18, 17, '退職届') + more;
+add('n3letternew', quit('#FFFEFA', '#C9C2B2'), [36, 52]);
+add('n3letterold', quit('#EBD9AC', '#B79F68', L('M-34-8l10 2l-4 8M34 30l-12-3M-20 50l6-12M-30-44l8 8', 1.4, '#B79F68')), [36, 52]);
+add('n3tissues', b(-30, -10, 60, 26, '#9CC7D8', 3, 2.4) + o(0, -10, 17, 4, '#5E8FA6', 1.6) + p('M-12-10q-6-14 2-20q5 6 8-4q5 10 11 2q3 12-5 22z', '#FFFEFA', 2), [32, 34], [0, 14, 90, 0]);
