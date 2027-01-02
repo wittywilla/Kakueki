@@ -19,6 +19,9 @@
 @ word 忘[わす]れました | forgot
 @ word 天気[てんき] | the weather
 @ word ココア | cocoa
+@ word 片付[かたづ]けて | putting away, tidying
+@ word 一枚[いちまい] | one (sheet)
+@ word 手紙[てがみ] | a letter
 @ word めい | Mei, a name
 @ word うめこ | Umeko, a name
 @ word じゅん | Jun, a name
@@ -29,7 +32,7 @@
 * wait .4
 [xn5qshop wide] Jun has dark rings under his eyes. He holds up both hands like somebody with great news. Umeko folds a shirt.
 umeko 64 plain wear=samue hold,hold hold=xn5qshirt,both,90
-jun 170 dizzy up,up
+jun 170 tired up,up
 mei 276 puzzled
 じゅん> タイムマシン です 。 | (It) {です is} a {タイムマシン time machine}.
 うめこ> … じゅん くん 、 寝[ね]た=寝る ほう が いい よ 。 | ...{じゅん Jun}, (you) {ほう+が+いい should} {寝た sleep}.
@@ -56,7 +59,7 @@ mei 236 puzzled
 ?> じゅん | 今[いま] は 、 十一月[じゅういちがつ] です 。 … これ は 、 今月[こんげつ] の カレンダー です か 。 | (It) {です is} {十一月 November} {今 now}. ...{です+か Is} {これ this} {今月+の this month's} {カレンダー calendar}? | めい
 - right | いいえ 。 十一月[じゅういちがつ] は 、 三十日[さんじゅうにち] まで です 。 | {いいえ No}. {十一月 November} {です is} {まで until} the {三十日 thirtieth}.
 - near | いいえ 。 十一月[じゅういちがつ] は 、 三十日[さんじゅうにち] から です 。 | {いいえ No}. {十一月 November} {です is} {から from} the {三十日 thirtieth}. | 三十日[さんじゅうにち] から ？ … とても 、 短[みじか]い です ね 。 | {から From} the {三十日 thirtieth}? ...(It) {短い+です is} {とても very} {短い short}, isn't it?
-- near | いいえ 。 十一月[じゅういちがつ] は 、 三十人[さんじゅうにん] まで です 。 | {いいえ No}. {十一月 November} {です is} {まで up to} {三十人 thirty people}. | 三十人[さんじゅうにん] ？ … パーティー です か ？ | {三十人 Thirty people}? ...{です+か Is} (it) a {パーティー party}?
+- near | いいえ 。 十一月[じゅういちがつ] は 、 三十一日[さんじゅういちにち] まで です 。 | {いいえ No}. {十一月 November} {です is} {まで until} the {三十一日 thirty-first}. | 三十一日[さんじゅういちにち] ？ … あれ ？ 今月[こんげつ] は 、 三十日[さんじゅうにち] まで です よ 。 | The {三十一日 thirty-first}? ...{あれ Huh}? {今月 This month} {です is} {まで until} the {三十日 thirtieth}.
 * wait .3
 じゅん> … ない 日[ひ] の 紙[かみ] です ！ タイムマシン … | ...(It) {です is} {紙 paper} (from) a {日 day} {ない that doesn't exist}! A {タイムマシン time machine}...
 うめこ> じゅん くん 。 | {じゅん Jun}. | off
@@ -77,16 +80,16 @@ mei 276 sweat
 じゅん> 三月[さんがつ] の めい さん が 、 書[か]いた=書く … 。 でも 、 どうして … ？ | The {めい Mei} {三月+の of March} {書いた wrote} (them)... {でも But} {どうして how}...?
 じゅん> 三月[さんがつ] に 、 今日[きょう] の 天気[てんき] は 、 分[わ]かりません=分かる ！ | {に In} {三月 March}, (you) {分かりません don't know} {今日+の today's} {天気 weather}!
 * wait .5
-[xn5qthree close] Three things in a row: a winter coat, a pair of snow boots, and a red tin of cocoa.
+[xn5qthree close] Mei's winter coat, and two things that she has brought from home in a bag: her snow boots, and the red tin of cocoa.
 * mark three
 うめこ> コート 。 靴[くつ] 。 ココア 。 … めい さん は 、 いつ 使[つか]う の ？ | The {コート coat}. The {靴 boots}. The {ココア cocoa}. ...{めい Mei}, {いつ when} (do you) {使う use} (them)? | off
 * wait 1
 [xn5qshop mid] Jun holds one boot in both hands, and stares at it.
 jun 100 puzzled hold,hold hold=xn5qboot,both,100
 mei 236 shock
-?> じゅん | どうして 、 靴[くつ] の 紙[かみ] は 、 雪[ゆき] が 分[わ]かりました=分かる か 。 | {どうして How} did the {紙 paper} {靴+の in the boot} {分かりました+か know} (about) the {雪 snow}? | めい
-- right | 雪[ゆき] の 日[ひ] だけ 、 この 靴[くつ] を はく から です 。 | {から+です Because} (I) {はく wear} {この these} {靴 boots} {だけ only} (on) {雪+の snowy} {日 days}.
-- near | 雪[ゆき] の 日[ひ] も 、 この 靴[くつ] を はく から です 。 | {から+です Because} (I) {はく wear} {この these} {靴 boots} (on) {雪+の snowy} {日 days}, {も too}. | 「 雪[ゆき] の 日[ひ] も 」 ？ じゃあ 、 昨日[きのう] も はきました=はく か ？ | "(On) {雪+の snowy} {日 days}, {も too}"? {じゃあ Then} did (you) {はきました+か wear} (them) {昨日 yesterday}, {も#2 too}?
+?> じゅん | 靴[くつ] の 紙[かみ] は 、 どうして 雪[ゆき] の 日[ひ] が 分[わ]かりました=分かる か 。 | {どうして How} did the {紙 paper} {靴+の in the boot} {分かりました+か know} the {雪+の snowy} {日 day}? | めい
+- right | この 靴[くつ] は 、 雪[ゆき] の 日[ひ] だけ はく から です 。 | {から+です Because} (I) {はく wear} {この these} {靴 boots} {だけ only} (on) {雪+の snowy} {日 days}.
+- near | この 靴[くつ] は 、 雪[ゆき] の 日[ひ] も はく から です 。 | {から+です Because} (I) {はく wear} {この these} {靴 boots} (on) {雪+の snowy} {日 days}, {も too}. | 「 雪[ゆき] の 日[ひ] も 」 ？ じゃあ 、 夏[なつ] も はきます=はく か ？ | "(On) {雪+の snowy} {日 days}, {も too}"? {じゃあ Then} (do you) {はきます+か wear} (them in) {夏 summer}, {も#2 too}?
 - wrong | わたし は 、 天気[てんき] が できる から です 。 | {から+です Because} {わたし I} {できる can} (do) the {天気 weather}. | 天気[てんき] が できる ！ ？ … めい さん 、 すごい です ！ ！ | (You) {できる can} (do) the {天気 weather}!? ...{めい Mei}, (you) {すごい+です are amazing}!!
 &= before
 [xn5qshop wide] Mei wrote a question, and put it in her own coat. Somebody answered it: Umeko, who checks every pocket.
@@ -95,7 +98,7 @@ mei 220 shock
 jun 292 shock
 うめこ> それ は 、 私[わたし] じゃない よ 。 私[わたし] は 、 字[じ] が 、 もっと きれい 。 | {それ That} {じゃない wasn't} {私 me}. {私+は#2 My} {字 handwriting} (is) {もっと more} {きれい beautiful}.
 &= good | 雪[ゆき] の 日[ひ] だけ | Only on Snowy Days | だけ is the whole answer. Nobody knew the future. The note only waited in the right place.
-^ 「 雪[ゆき] の 日[ひ] だけ 」 は 、 ほか の 日[ひ] は はかない 、 です 。
+^ 「 雪[ゆき] の 日[ひ] だけ はく 」 は 、 「 ほか の 日[ひ] は 、 はきません 」 の 意味[いみ] です 。
 [xn5qshop mid] Jun has put the boot down. His eyes are wet.
 jun 100 cry
 mei 236 happy
@@ -104,7 +107,7 @@ mei 236 happy
 &= oops for=2 | 天気[てんき] が できる 人[ひと] | The One Who Does the Weather | ができる is for what you can do. 天気ができる sounds as if she makes it. Jun put up a sign.
 ^ 「 … が できる 」 は 、 自分[じぶん] で する こと です 。
 [xn5qweather wide] There's a new sign on the counter that says, "Mei's Weather." Jun holds out both arms to it. Mei hides her face.
-mei 256 dizzy cheek,cheek
+mei 256 sweat cheek,cheek
 jun 92 proud out,out
 じゅん> めい さん ！ 明日[あした] は 、 晴[は]れ を ください ！ | {めい Mei}! {明日 Tomorrow}, {晴れ sunshine}, {ください please}!
 * wait .5
@@ -119,17 +122,20 @@ mei shock
 * noise birds
 + xn5qcoatflat 84 184 100
 + xn5qboots 262 186 90
-mei 176 happy pose=seiza hold,hold hold=pen,r,80 feet=socks
+mei 176 happy pose=seiza wear=knit front,down hold=xn5qpen,l,90 feet=socks
++ xn5qsheets 140 192 100
 * mark spring
 * sound write
 めい> 三月[さんがつ] 三十一日[さんじゅういちにち] 。 冬[ふゆ] の 物[もの] を 、 片付[かたづ]けて=片付ける いました=いる 。 | {三月 March} {三十一日 31st}. (I) {片付けて+いました was putting away} the {冬+の winter} {物 things}. | off
-めい> 次[つぎ] の 日[ひ] から 、 この お店[みせ] でした=です 。 | {から From} the {次+の next} {日 day}, (it) {でした was} {この this} {お店 shop}. | off
+めい> 次[つぎ] の 日[ひ] から 、 この お店[みせ] の 仕事[しごと] でした=です 。 | {から From} the {次+の next} {日 day}, (it) {でした was} {仕事 work} (at) {この this} {お店 shop}. | off
 * sound page-turn
 * wait .5
 [xn5qspring mid] Mei drops a note into a boot, and laughs about it.
 * noise birds
-mei 190 laugh hold,down hold=xn5qnote,l,90 feet=socks
+mei 190 laugh wear=knit hold,down hold=xn5qnote,l,90 feet=socks
 + xn5qboots 66 200 112
+めい> この 靴[くつ] は 、 雪[ゆき] の 日[ひ] だけ はきます=はく 。 だから 、 雪[ゆき] の 手紙[てがみ] 。 | (I) {はきます wear} {この these} {靴 boots} {だけ only} (on) {雪+の snowy} {日 days}. {だから So}, a {雪+の#2 snow} {手紙 letter}. | off
+* wait .5
 めい> とても 元気[げんき] な 日[ひ] でした=です 。 … だから 、 すぐ 忘[わす]れました=忘れる 。 | (It) {でした was} a {とても very} {元気+な good} {日 day}. ...{だから So} (I) {忘れました forgot} {すぐ right away}. | off
 * wait .6
 [xn5qshop mid] Back in the shop. Umeko has stopped folding. Mei turns the tin in her hands.
@@ -143,7 +149,7 @@ mei 236 plain hold,hold hold=xn5qtin,both,90
 * wait .8
 [xn5qmarch close] The blossoms of March on the counter again. There's still a hole in the middle.
 * wait .6
-じゅん> … めい さん 。 もう 一[ひと]つ 、 あります=ある ね 。 | ...{めい Mei}. (There) {あります is} {もう+一つ one more}, isn't there? | off
+じゅん> … めい さん 。 もう 一枚[いちまい] 、 あります=ある ね 。 | ...{めい Mei}. (There) {あります is} {もう+一枚 one more}, isn't there? | off
 めい> はい 。 | {はい Yes}. | off
 じゅん> どこ です か 。 | {どこ+です+か Where is} (it)? | off
 * wait .8
@@ -152,7 +158,8 @@ mei 236 plain hold,hold hold=xn5qtin,both,90
 [xn5qbedam wide time=dawn] A gray Monday morning. An alarm clock rings next to a futon. Only the top of Mei's head can be seen.
 * noise none
 + xn5qbed 170 190 100
-+ alarm 286 186 46
++ xn5qblanket 290 168 90 back
++ alarm 286 190 46
 * sound phone-buzz
 * wait .8
 めい> … 今日[きょう] は 、 だめ 。 | ...{今日 Today} (is) {だめ no good}. | off
@@ -162,7 +169,7 @@ mei 236 plain hold,hold hold=xn5qtin,both,90
 ? めい さん は 、 いつ 手紙[てがみ] を 書[か]きました=書く か 。 | お店[みせ] の 仕事[しごと] の 前[まえ] の 日[ひ] です 。 | 今年[ことし] の 雪[ゆき] の 日[ひ] の 朝[あさ] です 。 | 昨日[きのう] の 夜[よる] 、 寝[ね]る 前[まえ] です 。
 = spring | It was March 31, and she started at the shop on the next day. | When did Mei write the letters?
 ^ 三月[さんがつ] 三十一日[さんじゅういちにち] は 、 お店[みせ] の 仕事[しごと] の 前[まえ] の 日[ひ] です 。
-? どうして 、 めい さん は 手紙[てがみ] を 忘[わす]れました=忘れる か 。 | とても 元気[げんき] な 日[ひ] だった=だ から です 。 | とても つかれて=つかれる いた=いる から です 。 | とても 前[まえ] の こと だった=だ から です 。
+? どうして 、 めい さん は 手紙[てがみ] を 忘[わす]れました=忘れる か 。 | とても 元気[げんき] な 日[ひ] だった=だ から です 。 | とても つかれて=つかれる いた=いる から です 。 | 仕事[しごと] が いそがしかった=いそがしい から です 。
 = spring | She says so herself: it was a very good day, so she forgot right away. | Why did Mei forget the letters?
 ^ めい さん は 、 「 元気[げんき] な 日[ひ] でした 。 だから 、 忘[わす]れました 」 と 言[い]いました 。
 ~ だけ sets a limit: 雪の日だけ. 寝たほうがいい is advice. ができる is for what somebody can do.

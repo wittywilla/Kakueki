@@ -451,15 +451,17 @@ SET_HOLDS.xn5ktoybus = 'level';
 
 // ---------- Check Your Pockets ----------
 // Mei's winter coat is the one that she wears (wear=parka): teal, with a fluffy collar. Her boots are red-brown, her cocoa tin is red, and her thick blanket is gray.
-const QTEAL = '#4FA3A0', QFLUFF = '#F4E8D6', QPEN = '#2F4F8F', QPAPER = '#FFFDF5', QPINK = '#F6B8CC', QBOOT = '#9A5A44';
+const QTEAL = '#3F9E95', QFLUFF = '#F4E8D6', QPEN = '#2F4F8F', QPAPER = '#FFFDF5', QPINK = '#F6B8CC', QBOOT = '#9A5A44';
 const qhanger = L('M0-58v-5q0-5 4-5q4 0 4 4', 2.4, '#6A7078') + L('M-20-46L0-58L20-46', 3, '#A9743F');
 const qcoat = (c, collar) => qhanger + p('M-20-48q8-6 20-6t20 6q9 6 11 30l1 18l-10 2l-3-24l2 44q-21 6-42 0l2-44l-3 24l-10-2l1-18q2-24 11-30z', c, 2.4) + L('M0-50V24', 1.6) + L('M-16 2h10M6 2h10', 1.8) + many(3, i => o(4, -32 + i * 16, 1.8, 1.8, K, 0)) + collar;
+const qquilt = L('M-27-30q27 7 54 0M-27-12q27 7 54 0M-26 8q26 7 52 0', 1.5, '#2F6F6C');
 const qfluff = p('M-16-50q2-8 8-4q3-6 8-2q5-4 8 2q7-3 8 4q3 8-5 9q-3 5-8 2q-4 3-7 0q-5 2-8-2q-6-2-4-9z', QFLUFF, 2);
 add('xn5qcoat', qcoat('#A9794F', p('M-10-54L0-42L10-54', 'none', 2)), [36, 68]);
-add('xn5qmycoat', qcoat(QTEAL, qfluff), [36, 68]);
+add('xn5qmycoat', qcoat(QTEAL, qquilt + qfluff), [36, 68]);
 // Held up by the collar, and laid flat on the floor.
-add('xn5qcoatf', `<g transform="translate(0 52)">${qcoat('#A9794F', p('M-10-54L0-42L10-54', 'none', 2)).replace(qhanger, '')}</g>`, [36, 80], [0, 0, 90, 0]); SET_HOLDS.xn5qcoatf = 'hang';
-add('xn5qcoatflat', p('M-44-3q6-12 22-12h52q14 0 16 10q0 5-8 5h-76q-8 0-6-3z', QTEAL, 2.4) + L('M-20-8h54M-8-15q4 7 0 15', 1.5, '#2F6F6C') + p('M-48-4q-4-8 4-9q2-5 8-2q6 1 4 7q0 7-8 6q-6 2-8-2z', QFLUFF, 2), [52, 18]);
+const qheldcoat = `<g transform="translate(0 50)">${qcoat('#A9794F', p('M-10-50L0-38L10-50', 'none', 2)).replace(qhanger, '')}</g>` + b(-7, 4, 14, 7, '#7A5232', 3, 1.6);
+add('xn5qcoatf', qheldcoat, [36, 78], [0, 3, 90, 0]); add('xn5qcoattag', qheldcoat + L('M4 34l8 5', 1.6, '#FFFDF5') + b(10, 36, 22, 14, QPAPER, 1, 1.8) + L('M14 41h14M14 45h10', 1.2, QPEN), [36, 78], [0, 3, 90, 0]); Object.assign(SET_HOLDS, { xn5qcoatf: 'hang', xn5qcoattag: 'hang' }); Object.assign(SET_DIMS, { xn5qcoatf: [32, 38, 0, 36], xn5qcoattag: [32, 38, 0, 36] });
+add('xn5qcoatflat', p('M-40-2l8-16h44l26 9l-3 7l-22-2v2z', QTEAL, 2.4) + p('M-20-17l34-6l14 5l-4 6l-14-2l-28 2z', QTEAL, 2) + L('M-22-12l-4 10M-6-12l-2 10M10-11l-1 9', 1.4, '#2F6F6C') + p('M-44-5q-3-8 4-10q3-5 9-3q5 1 3 8q0 7-7 7q-7 2-9-2z', QFLUFF, 2), [46, 26]);
 const qboot = p('M-12-40h20l2 24q14 2 16 10v6h-36q-2-20-2-40z', QBOOT, 2.4) + p('M-15-46q3-5 6-1q4-5 8 0q4-5 8 0q5-2 5 4q-1 5-5 4q-4 3-8 0q-4 3-8 0q-6 2-6-7z', QFLUFF, 2) + L('M-10-4h34', 3.6) + L('M-4-30l10 4M-4-22l10 4', 1.6, QFLUFF);
 add('xn5qboot', qboot, [28, 52], [6, -22, 100, 0]); SET_HOLDS.xn5qboot = 'level';
 add('xn5qboots', at(-16, -2, .95, qboot) + at(14, 0, 1, qboot), [42, 52]);
@@ -478,11 +480,20 @@ const qshirt = c => p('M-20-8q20-5 40 0v17h-40z', c, 2.2) + p('M-7-9L0-2L7-9', '
 add('xn5qshirt', qshirt('#F7FAFC'), [22, 14], [0, 6, 100, 0]); SET_HOLDS.xn5qshirt = 'level'; SET_DIMS.xn5qshirt = [22, 14, 0, 0];
 add('xn5qshirts', many(4, i => at(i % 2 ? 2 : -2, 8 - i * 11, 1, qshirt(['#F7FAFC', '#CFE0EA', '#F6E3C0', '#F7FAFC'][i]))), [26, 40], [0, 12, 100, 0]); SET_HOLDS.xn5qshirts = 'level'; SET_DIMS.xn5qshirts = [26, 40, 0, 0];
 add('xn5qspoon', L('M0 22V-10', 4.4) + L('M0 22V-10', 2, '#C98F55') + o(0, -16, 6, 8, '#C98F55', 2), [8, 26], [0, 8, 100, 0]); SET_HOLDS.xn5qspoon = 'long';
-add('xn5qsuit', `<g transform="translate(0 58)">${qcoat('#2E3340', p('M-10-54L0-28L10-54', '#FFFDF5', 2) + p('M-2-48h4l2 16l-4 5l-4-5z', '#A8323A', 1.3))}</g>`, [36, 84], [4, -8, 90, 0]); SET_HOLDS.xn5qsuit = 'hang';
+add('xn5qsuit', o(0, 0, 4, 4, '#A9743F', 1.6) + `<g transform="translate(0 58)">${qcoat('#2E3340', p('M-10-54L0-28L10-54', '#FFFDF5', 2) + p('M-2-48h4l2 16l-4 5l-4-5z', '#A8323A', 1.3))}</g>`, [36, 84], [0, -1, 90, 0]); SET_HOLDS.xn5qsuit = 'hang'; SET_DIMS.xn5qsuit = [32, 44, 0, 38];
+add('xn5qkgloves', at(4, -2, 1, qglove('#3A3F4C').replaceAll(QFLUFF, '#6A7078'), 14) + at(-5, 0, 1, qglove('#4A4F60').replaceAll(QFLUFF, '#6A7078')), [20, 24], [0, 12, 100, 0]);
+add('xn5qpen', L('M0 12L0-9', 4.2) + L('M0 12L0-9', 2, '#3F6F9F') + L('M0 12v4', 1.8), [4, 18], [0, 2, 100, 20]);
+add('xn5qsheets', at(-16, 0, 1, p('M-12-2l20-5l7 5l-20 5z', QPAPER, 1.6) + L('M-5-2l11-3', 1.1, QPEN)) + at(12, 2, 1, p('M-12-2l20-5l7 5l-20 5z', QPAPER, 1.6) + L('M-5-2l11-3', 1.1, QPEN)), [32, 10]);
+add('xn5qphoneside', b(-3, -18, 6, 34, '#3A3F4C', 2, 2) + L('M3-15V13', 1.6, '#9FD3E8'), [6, 20], [0, 4, 100, -8]);
+// Only the receiver: one end at the ear, the other by the mouth, and the cord going down.
+add('xn5qreceiver', L('M-2-16q-10 16 2 33', 9) + L('M-2-16q-10 16 2 33', 5, '#5E8279') + o(0, -17, 7, 5.5, '#5E8279', 2) + o(2, 18, 7, 5.5, '#5E8279', 2) + L('M-2 23q-9 6 0 12t-4 14q-6 6 2 12', 1.8), [12, 62], [-5, 1, 100, 0]);
+Object.assign(SET_HOLDS, { xn5qkgloves: 'level', xn5qpen: 'long', xn5qphoneside: 'long', xn5qreceiver: 'long' });
+add('xn5qfrontdesk', b(-132, -78, 264, 84, '#B98050', 2, 2.8) + b(-136, -84, 272, 9, '#E4BE8A', 2, 2.4) + L('M-50-75V4M44-75V4', 1.6, '#8A5A34'), [138, 88]);
 // Bed, blanket, soup.
+add('xn5qblanket', many(3, i => b(-26 + i, -8 - i * 8, 52 - i * 2, 9, '#8C919C', 4, 2)), [30, 28]);
 const QFUTON = '#C9D6E8', QGRAY = '#8C919C';
 const qbedbase = b(-82, -12, 164, 12, '#FFFDF5', 5, 2.4);
-add('xn5qbed', qbedbase + b(-80, -28, 42, 17, '#FFFDF5', 7, 2.2) + p('M-66-20q0-17 15-17q14 0 15 15z', '#3A3038', 2) + p('M-56-10q2-20 20-20q50-8 96 2q22 4 22 20q-70 6-138-2z', QGRAY, 2.4) + L('M-30-26q8 8 4 18M10-30q6 12 0 22M46-28q6 10 2 20', 1.5, '#6C717C'), [86, 40]);
+add('xn5qbed', qbedbase + b(-80, -28, 42, 17, '#FFFDF5', 7, 2.2) + p('M-66-20q0-17 15-17q14 0 15 15z', '#A4563F', 2) + p('M-56-10q2-20 20-20q50-8 96 2q22 4 22 20q-70 6-138-2z', QFUTON, 2.4) + L('M-30-26q8 8 4 18M10-30q6 12 0 22M46-28q6 10 2 20', 1.5, '#9AAAC2'), [86, 40]);
 add('xn5qbed2', qbedbase + b(-80, -24, 36, 13, '#FFFDF5', 6, 2.2) + p('M-34-8q4-15 22-15q40-5 72 1q20 4 20 17q-58 4-114-3z', QFUTON, 2.4) + L('M10-24q6 10 0 18M42-23q6 8 2 16', 1.5, '#9AAAC2'), [86, 28]);
 add('xn5qwrap', p('M-20-54q-20 4-28 24q-6 22-6 54h108q0-32-6-54q-8-20-28-24q8 14-2 26q-18 10-36 0q-10-12-2-26z', QGRAY, 2.6) + L('M-34-28q-6 22-6 50M34-28q6 22 6 50M-14-22q-4 20-3 44M14-22q4 20 3 44', 1.6, '#6C717C') + b(20, -16, 11, 8, QPAPER, 1, 1.5), [58, 60]);
 add('xn5qwrap2', p('M-14-52q-16 4-20 22q-4 16-5 30h72q2-16-4-30q-6-18-19-22q6 12-2 20q-10 6-19 0q-9-8-3-20z', QGRAY, 2.4) + L('M-24-26q-4 12-4 24M22-26q5 12 4 24M0-20v18', 1.5, '#6C717C'), [44, 54]);
@@ -496,11 +507,13 @@ const qpane = (sky, more) => b(30, 24, 104, 76, '#FFFDF5', 3, 2.6) + b(36, 30, 9
 const qroom = pane => all('#F3E6D6') + pane + b(262, 84, 58, 68, '#C98F55', 3, 2.4) + L('M262 106h58M262 128h58', 1.8) + many(3, i => o(291, 96 + i * 22, 2.2, 2.2, K, 0)) + b(276, 66, 12, 18, '#FFFDF5', 1, 1.8) + p('M298 84v-10q-8-2-8-12h22q0 10-8 12v10z', '#7BAE5F', 1.8) + floor('#D8B48A') + flat(-60, 164, 460, 1.2, '#B98F62') + o(170, 180, 130, 12, '#E8C9C0', 1.8);
 const qcold = qpane('#DCE9F0', p('M36 94v-22q14 8 20 22zM128 94v-20q-14 6-20 20zM36 30h22q-8 12-22 16zM128 30h-20q6 12 20 14z', '#FFFFFF', .8));
 const qsnowpane = qpane('#B9C8D8', p('M36 94v-16l22-12l22 12l20-10l28 14v12z', '#FFFFFF', 1.6) + qflakes(14, 40, 34, 84, 50));
+const qnightpane = qpane('#2F3A66', many(7, i => o(44 + i * 13, 40 + i * 19 % 44, 1.3, 1.3, '#FFF6C8', 0)) + p('M108 38q-9 8 2 15q-14 1-13-9q2-7 11-6z', '#FFE9A0', 0));
+const qlamp = o(304, 62, 62, 54, '#FFE9A8', 0).replace('<ellipse', '<ellipse opacity=".55"') + L('M304 84V66', 3) + p('M288 66l8-20h16l8 20z', '#FFD97A', 2) + b(296, 80, 16, 4, '#8A5A3A', 1, 1.6);
 const qshut = b(22, 18, 120, 6, '#8A5A3A', 2, 2) + p('M26 24h112v84q-56 8-112 0z', '#A9B4C8', 2.4) + many(6, i => L(`M${40 + i * 17} 26v80`, 1.4, '#8894AC'));
 const qpair = (wide, art, line) => wide ? art : near(art);
-SET_PLACES.xn5qroom = wide => qpair(wide, qroom(qcold)); SET_PLACES.xn5qroomsnow = wide => qpair(wide, qroom(qsnowpane)); SET_PLACES.xn5qbedam = wide => qpair(wide, qroom(qshut));
+SET_PLACES.xn5qroomnight = wide => qpair(wide, qroom(qnightpane).replaceAll('#F3E6D6', '#EBD3B0') + qlamp); SET_PLACES.xn5qroom = wide => qpair(wide, qroom(qcold)); SET_PLACES.xn5qroomsnow = wide => qpair(wide, qroom(qsnowpane)); SET_PLACES.xn5qbedam = wide => qpair(wide, qroom(qshut));
 // The closet, close enough to see what sticks out of a boot.
-const qcloset = (coat, slip) => all('#F3E6D6') + b(22, 2, 160, 172, '#6F5A4A', 2, 3) + b(12, -6, 10, 184, '#C98F55', 1, 2.4) + b(182, -6, 54, 184, '#D9A86C', 1, 2.6) + o(192, 92, 3, 7, '#8A5A3A', 1.8) + L('M24 20H180', 5) + L('M24 20H180', 2.2, '#A9AEB8') + (coat ? at(74, 82, 1.1, qcoat(QTEAL, qfluff)) : at(74, 78, 1, qhanger)) + at(140, 82, 1, qcoat('#E8D9A8', p('M-10-54L0-42L10-54', 'none', 2))) + flat(-60, 176, 460, 120, '#D8B48A') + L('M-60 176H400', 2.4) + b(22, 168, 160, 8, '#8A7260', 0, 2)
+const qcloset = (coat, slip) => all('#F3E6D6') + b(22, 2, 160, 172, '#6F5A4A', 2, 3) + b(12, -6, 10, 184, '#C98F55', 1, 2.4) + b(182, -6, 54, 184, '#D9A86C', 1, 2.6) + o(192, 92, 3, 7, '#8A5A3A', 1.8) + L('M24 20H180', 5) + L('M24 20H180', 2.2, '#A9AEB8') + (coat ? at(74, 82, 1.1, qcoat(QTEAL, qquilt + qfluff)) : at(74, 78, 1, qhanger)) + at(140, 82, 1, qcoat('#E8D9A8', p('M-10-54L0-42L10-54', 'none', 2))) + flat(-60, 176, 460, 120, '#D8B48A') + L('M-60 176H400', 2.4) + b(22, 168, 160, 8, '#8A7260', 0, 2)
   + (slip ? b(54, 110, 15, 22, QPAPER, 1, 1.8) + L('M58 115h7M58 119h6', 1.2, QPEN) : '') + at(64, 168, .95, qboot) + at(112, 168, .95, qboot);
 SET_PLACES.xn5qcloset = () => qcloset(true, true); SET_PLACES.xn5qcloset2 = () => qcloset(false, true); SET_PLACES.xn5qcloset3 = () => qcloset(false, false);
 // The street, on a windy day and on a white one.
@@ -525,7 +538,7 @@ SET_PLACES.xn5qspring = wide => qpair(wide, qspring);
 // Jun's kitchen, and the front of Mei's door.
 const qkitchen = all('#EAF0E4') + many(9, i => L(`M${-40 + i * 46} 20v72`, 1, '#C8D4C0')) + many(4, i => L(`M-60 ${20 + i * 24}H400`, 1, '#C8D4C0')) + b(-60, 104, 460, 9, '#DCE3E8', 0, 2.4) + b(-60, 113, 460, 60, '#F7F3EA', 0, 2.4) + b(34, 98, 74, 8, '#3A3F4C', 2, 2) + b(46, 122, 50, 30, '#8C97A0', 2, 2) + L('M210 28H316', 3.4, '#A9AEB8') + many(3, i => L(`M${226 + i * 34} 28v20`, 2) + o(226 + i * 34, 56, 9, 9, ['#DCE3E8', '#C98F55', '#DCE3E8'][i], 2)) + b(262, 84, 22, 20, '#E4574D', 2, 2) + floor('#CFC4B4', 173);
 SET_PLACES.xn5qkitchen = () => near(qkitchen);
-const qdoor = all('#D6DADC') + b(-60, 0, 460, 14, '#AEB6BC', 0, 2.4) + b(206, 26, 72, 126, '#6F8AA0', 2, 2.8) + o(242, 62, 3, 3, '#FFFDF5', 1.6) + b(214, 84, 7, 20, '#C9CED2', 2, 1.8) + b(290, 74, 12, 18, '#FFFDF5', 2, 2) + o(296, 84, 2.6, 2.6, '#3F6F9F', 1) + b(286, 48, 40, 17, '#FFFDF5', 1, 2) + say(306, 61, 11, 'めい') + b(20, 42, 92, 50, '#BFD3DE', 2, 2.4) + L('M66 42v50', 2) + floor('#B4B0A8') + p('M200 156h84l10 14h-104z', '#8A6A4A', 2);
+const qdoor = all('#D6DADC') + b(-60, 0, 460, 14, '#AEB6BC', 0, 2.4) + b(206, 26, 72, 126, '#6F8AA0', 2, 2.8) + o(242, 62, 3, 3, '#FFFDF5', 1.6) + b(214, 84, 7, 20, '#C9CED2', 2, 1.8) + b(290, 74, 12, 18, '#FFFDF5', 2, 2) + o(296, 84, 2.6, 2.6, '#3F6F9F', 1) + b(286, 48, 40, 17, '#FFFDF5', 1, 2) + say(306, 61, 12, '203') + b(20, 42, 92, 50, '#BFD3DE', 2, 2.4) + L('M66 42v50', 2) + floor('#B4B0A8') + p('M200 156h84l10 14h-104z', '#8A6A4A', 2);
 SET_PLACES.xn5qdoor = wide => qpair(wide, qdoor);
 // Two places at once, for the telephone call.
 SET_PLACES.xn5qcall = () => all('#C9CCD8') + qshutin() + flat(170, -260, 230, 412, '#E6EEE8') + L('M176 22H400', 4) + many(4, i => qbag(186 + i * 38, ['#F7FAFC', '#A9794F', '#5F7FA8', '#C8596A'][i])) + flat(-60, 152, 230, 110, '#B9A58E') + flat(170, 152, 230, 110, '#D5D9D6') + L('M-60 152H400', 2.4) + b(166, -260, 8, 520, '#FFFDF5', 0, 2.4);
@@ -534,21 +547,21 @@ function qshutin() { return `<g transform="translate(6 8) scale(.9)">${qshut}</g
 const qdesk = c => all(c) + many(6, i => L(`M-60 ${20 + i * 34}q230 8 460-4`, 1.2, '#00000018'));
 const qlines = (lines, x, y, step, size, c, lean = 0) => lines.map((s, i) => say(x, y + i * step, size, s, c, lean ? `transform="rotate(${lean} ${x} ${y})"` : '')).join('');
 const qsheet = (lines, turn, size, w, h, more = '') => `<g transform="rotate(${turn} 170 100)">` + b(170 - w / 2, 100 - h / 2, w, h, QPAPER, 1, 3) + qlines(lines, 170, 100 - (lines.length - 1) * (size + 11) / 2 + size * .35, size + 11, size, QPEN) + more + '</g>';
-const QN = { n1: ['今日は、寒いですね。', '手袋を持ったほうがいいです。', 'わたしより'], n2: ['雪ですね！', 'ゆっくり歩いたほうがいいです。', 'わたしより'], n4: ['今日は、休んだほうがいいです。', 'お店に、電話ができますか。', 'わたしより'] };
+const QN = { n1: ['今日は、寒いですね。', '手袋をしたほうがいいです。', 'わたしより'], n2: ['雪ですね！', 'ゆっくり歩いたほうがいいです。', 'わたしより'], n4: ['今日は、休んだほうがいいです。', 'お店に、電話ができますか。', 'わたしより'] };
 SET_PLACES.xn5qn1 = () => qdesk('#9FB3BE') + qsheet(QN.n1, -3, 18.5, 306, 108); SET_PLACES.xn5qn2 = () => qdesk('#8A6A58') + qsheet(QN.n2, 3, 18, 306, 108);
 const qupright = (cols, x, y, step, size) => cols.map((c, i) => [...c].map((ch, j) => say(x - i * step + (/[。、]/.test(ch) ? size * .5 : 0), y + j * (size + 2) - (/[。、]/.test(ch) ? size * .5 : 0), size, ch, QPEN)).join('')).join('');
 SET_PLACES.xn5qn1b = () => qdesk('#C9A27A') + `<g transform="rotate(5 150 100)">` + b(94, 10, 112, 180, QPAPER, 1, 3) + qupright(['ほらね。'], 150, 62, 30, 32) + '</g>' + at(284, 140, 1.9, qglove('#E4574D'), -20);
-SET_PLACES.xn5qn3 = () => qdesk('#4FA3A0') + `<g transform="rotate(-2 170 100)">` + p('M48 26l246-3l2 152l-250 2z', QPAPER, 3) + qlines(['だれが、これを', '書きましたか。'], 170, 60, 26, 19, QPEN) + say(170, 130, 30, 'わたしです。', INK) + say(226, 164, 24, 'うめこ', INK) + '</g>';
+SET_PLACES.xn5qn3 = () => qdesk('#4FA3A0') + `<g transform="rotate(-2 170 100)">` + p('M48 26l246-3l2 152l-250 2z', QPAPER, 3) + qlines(['あなたは、だれですか。'], 170, 72, 26, 21, QPEN) + say(170, 130, 30, 'わたしです。', INK) + say(226, 164, 24, 'うめこ', INK) + '</g>';
 SET_PLACES.xn5qn4 = () => qdesk(QGRAY) + qsheet(QN.n4, 2, 17, 282, 158, b(136, 12, 68, 20, '#F0E3B0', 1, 1.6));
 SET_PLACES.xn5qn5 = () => qdesk('#D9703A') + `<g transform="rotate(3 170 100)">` + b(42, 20, 256, 160, QPAPER, 2, 3) + many(5, i => L(`M42 ${52 + i * 29}H298`, 1, '#C8D4DC')) + qlines(['スープです。', '温めたほうがいいです。', '返事は、いりません。', 'じゅんより'], 168, 50, 32, 18, '#4A4A52', 3) + '</g>';
-// The March page of the shop's own calendar, cut into five: 1 to 30 in the middle, the 3 at the top left, and the last day alone in its corner.
+// The March page of the shop's own calendar, cut into five: 1 to 30 in the middle, the 3 at the top left, and the 31 alone in the sixth row, as it is when March begins on a Friday.
 const QCUT = { n2: [0, 0, 170, 58], see: [170, 0, 70, 114], n1: [70, 114, 170, 56], tired: [0, 58, 70, 112], heavy: [70, 58, 100, 56] };
 let qpageart = '';
-const qpage = () => qpageart ||= '<g>' + flat(0, 0, 240, 170, '#CFE9F4') + p('M0 120q60-14 120-2t120-4v56H0z', '#FFF6E2', 0) + L('M-4 88q50-20 90-52t154-26M30 72l-16 34M200 18l14 74M120 24l44 14', 4.4, '#8A6A5A') + many(34, i => { const x = 10 + i * 47 % 224, y = 10 + i * 29 % 100; return x > 62 && x < 178 && y > 50 || x > 190 && y > 104 ? '' : qblossom(x, y, 1.3); }) + many(4, i => qblossom(10 + i * 15, 124 + i % 2 * 24, 1.1)) + qblossom(84, 124, 1.2) + qblossom(98, 133, .7)
-  + b(74, 62, 92, 48, QPAPER, 3, 1.6) + many(30, i => say(80.5 + i % 10 * 8.8, 74 + Math.floor(i / 10) * 14, 5.6, String(i + 1))) + o(34, 58, 21, 21, QPAPER, 2.2) + say(34, 68, 30, '3', '#C8354A') + o(206, 142, 24, 22, QPAPER, 2.2) + say(206, 152, 28, '31', '#C8354A') + '</g>';
+const qpage = () => qpageart ||= '<g>' + flat(0, 0, 240, 170, '#CFE9F4') + p('M0 128q60-14 120-2t120-4v48H0z', '#DDEFC8', 0) + L('M-4 88q50-20 90-52t154-26M30 72l-16 34M200 18l14 74M120 24l44 14', 4.4, '#8A6A5A') + many(34, i => { const x = 10 + i * 47 % 224, y = 10 + i * 29 % 100; return x > 62 && x < 178 && y > 46 ? '' : qblossom(x, y, 1.3); }) + many(4, i => qblossom(10 + i * 15, 124 + i % 2 * 24, 1.1)) + [[196, 128], [212, 142], [184, 150], [226, 126]].map(([x, y]) => qblossom(x, y, 1.1)).join('')
+  + b(72, 54, 96, 78, QPAPER, 2, 1.6) + [...'日月火水木金土'].map((d, i) => say(79 + i * 13.6, 66, 6.5, d, i ? K : '#C8354A')).join('') + many(31, i => { const c = (i + 5) % 7, w = Math.floor((i + 5) / 7); return say(79 + c * 13.6, 75 + w * 9.3 + (w === 5 ? 5.5 : 0), 8.6, String(i + 1), c ? K : '#C8354A'); }) + o(34, 58, 21, 21, QPAPER, 2.2) + say(34, 68, 30, '3', '#C8354A') + '</g>';
 const qpiece = (key, x, y, k, turn = 0) => { const [cx, cy, cw, ch] = QCUT[key]; return at(x, y, k, `<clipPath id="xn5qcut-${key}"><rect x="${cx}" y="${cy}" width="${cw}" height="${ch}"/></clipPath><g transform="translate(${-cx - cw / 2} ${-cy - ch / 2})"><g clip-path="url(#xn5qcut-${key})">${qpage()}</g>${b(cx, cy, cw, ch, 'none', 0, 2 / k)}</g>`, turn); };
 const qtogether = keys => keys.map(k => { const [cx, cy, cw, ch] = QCUT[k]; return qpiece(k, 50 + cx + cw / 2, 15 + cy + ch / 2, 1); }).join('');
-SET_PLACES.xn5qb1 = () => qdesk('#C98F55') + qpiece('n1', 170, 100, 1.7, -3); SET_PLACES.xn5qb2 = () => qdesk('#C98F55') + qpiece('n2', 170, 100, 1.7, 3);
+SET_PLACES.xn5qb1 = () => qdesk('#C98F55') + qpiece('n1', 170, 100, 1.85, -3); SET_PLACES.xn5qb2 = () => qdesk('#C98F55') + qpiece('n2', 170, 100, 1.7, 3);
 SET_PLACES.xn5qbacks = () => qdesk('#C98F55') + qpiece('n2', 108, 48, 1, -4) + qpiece('see', 284, 74, 1, 5) + qpiece('n1', 186, 152, 1, 3) + qpiece('tired', 52, 140, .9, -5);
 SET_PLACES.xn5qmarch = () => qdesk('#C98F55') + qtogether(['tired', 'see', 'n2', 'n1']);
 SET_PLACES.xn5qmarchfull = () => all('#E6EEE8') + qtogether(['tired', 'see', 'n2', 'n1', 'heavy']) + many(2, i => o(64 + i * 212, 22, 4, 4, '#3F6F9F', 1.6));
@@ -558,11 +571,12 @@ SET_PLACES.xn5qfront = () => qdesk('#C98F55') + qsmall(QN.n1, 112, 44, 190, 64, 
 const qacorn = (x, y, t) => at(x, y, 1.5, p('M-8-3h16q0 13-8 17q-8-4-8-17z', '#C98436', 2) + p('M-10-3q1-9 10-9t10 9z', '#7A5232', 2) + L('M0-12v-5', 2.4), t);
 SET_PLACES.xn5qcounter = () => qdesk('#C98F55') + at(76, 72, 1, o(0, 0, 15, 15, 'none', 9) + o(0, 0, 15, 15, 'none', 5, '#E4BE4A') + L('M15 0h46M50 0v13M60 0v11', 8) + L('M15 0h46M50 0v13M60 0v11', 4, '#E4BE4A'), 20) + qacorn(72, 140, -14) + qacorn(122, 150, 22) + qsmall(QN.n1, 226, 106, 196, 68, 4, 12.5);
 SET_PLACES.xn5qcounter2 = () => qdesk('#C98F55') + `<g transform="rotate(-3 150 100)">${b(52, 26, 180, 146, QPAPER, 2, 3)}</g>` + L('M276 168L304 62', 11) + L('M276 168L304 62', 7, '#3F6F9F') + L('M273 180L276 168', 4);
-SET_PLACES.xn5qthree = () => qdesk('#C98F55') + at(74, 112, 1.55, qcoat(QTEAL, qfluff)) + at(178, 164, 1.25, SET_PROPS.xn5qboots) + at(282, 124, 1.9, SET_PROPS.xn5qtin);
+SET_PLACES.xn5qthree = () => qdesk('#C98F55') + b(216, 62, 54, 76, '#D9B98A', 2, 2.6) + L('M230 62q0-22 13-22t13 22', 3, '#8A5A3A') + at(74, 112, 1.55, qcoat(QTEAL, qquilt + qfluff)) + at(178, 174, 1.15, SET_PROPS.xn5qboots) + at(290, 140, 1.6, SET_PROPS.xn5qtin);
 // Mei's coat on its hook, with something in the pocket, and with a hand.
-const qbigcoat = c => all(c) + b(132, 2, 76, 14, '#C98F55', 3, 2.4) + p('M62 40q26-22 108-22t108 22l30 230h-276z', QTEAL, 3) + L('M170 36V260', 2.2) + many(3, i => o(182, 78 + i * 46, 5, 5, '#2F6F6C', 2)) + p('M92 42q-4-22 18-20q10-16 28-6q16-12 32-4q16-8 32 4q18-10 28 6q22-2 18 20q0 20-20 18q-10 14-26 4q-16 10-32 2q-16 8-32-2q-16 10-26-4q-20 2-20-18z', QFLUFF, 2.6);
+const qbigcoat = c => all(c) + b(132, 2, 76, 14, '#C98F55', 3, 2.4) + p('M62 40q26-22 108-22t108 22l30 230h-276z', QTEAL, 3) + L('M170 36V260', 2.2) + L('M56 84q114 22 228 0M50 132q120 22 240 0', 2, '#2F6F6C') + p('M92 42q-4-22 18-20q10-16 28-6q16-12 32-4q16-8 32 4q18-10 28 6q22-2 18 20q0 20-20 18q-10 14-26 4q-16 10-32 2q-16 8-32-2q-16 10-26-4q-20 2-20-18z', QFLUFF, 2.6);
 const qpocket = over => over + p('M196 122h76l6 62h-80z', QTEAL, 2.6) + L('M198 132h75', 1.8, '#2F6F6C');
+SET_PLACES.xn5qpocketin = () => all('#CFDDE6') + `<g transform="translate(340 0) scale(-1 1)">${qbigcoat('#CFDDE6') + qpocket(L('M300 26Q318 84 262 112', 42) + L('M300 26Q318 84 262 112', 36, QTEAL) + L('M258 112L238 140', 24) + L('M258 112L238 140', 18, '#FFDDC6') + L('M276 92l12 26', 3, '#2F6F6C'))}</g>`;
 SET_PLACES.xn5qmycoat2 = () => qbigcoat('#E6EEE8') + qpocket(`<g transform="rotate(6 236 110)">${b(210, 88, 50, 60, QPAPER, 1, 2.4)}${L('M218 98h34M218 108h26', 3, INK)}</g>`);
 SET_PLACES.xn5qmycoatdark = () => qbigcoat('#AAB4B4') + qpocket(L('M400 74L268 96', 40) + L('M400 74L268 96', 34, '#4A62A0') + L('M270 96L240 134', 26) + L('M270 96L240 134', 20, '#F2CDA6') + L('M266 78l6 34', 3)) + qdark;
-SET_PLACES.xn5qtext = () => qdesk('#8C919C') + b(84, -12, 172, 224, '#3A3F4C', 14, 3) + b(94, -6, 152, 212, '#F4F8FA', 6, 2) + b(94, -6, 152, 32, '#8FC0D8', 4, 2) + say(170, 16, 14, 'じゅん') + p('M108 48h124q8 0 8 8v56q0 8-8 8h-114l-14 12v-76q0-8 4-8z', '#FFFFFF', 2.4) + qlines(['何が、いりますか。', '返事は、', 'いつでもいいです。'], 172, 70, 20, 13, K);
-SET_PLACES.xn5qtag = () => all('#A9794F') + L('M170-60V260', 2.4, '#7A5232') + many(2, i => o(184, 40 + i * 118, 11, 11, '#5F3F28', 2.6)) + L('M184 46q-30 20-58 34', 3.4, '#FFFDF5') + `<g transform="rotate(-6 120 120)">` + p('M50 84h132l14 18v66h-146z', QPAPER, 3) + o(182, 104, 4, 4, '#A9794F', 1.8) + qlines(['今日は、寒いですね。', '手袋を持ったほうが', 'いいです。'], 116, 112, 21, 12.5, QPEN) + '</g>';
+SET_PLACES.xn5qtext = () => qdesk('#8C919C') + b(84, -12, 172, 224, '#3A3F4C', 14, 3) + b(94, -6, 152, 212, '#F4F8FA', 6, 2) + b(94, -6, 152, 32, '#8FC0D8', 4, 2) + say(170, 16, 14, 'じゅん') + p('M108 48h124q8 0 8 8v56q0 8-8 8h-114l-14 12v-76q0-8 4-8z', '#FFFFFF', 2.4) + qlines(['何か、いりますか。', '返事は、', 'いつでもいいです。'], 172, 70, 20, 13, K);
+SET_PLACES.xn5qtag = () => all('#A9794F') + L('M170-60V260', 2.4, '#7A5232') + many(2, i => o(184, 40 + i * 118, 11, 11, '#5F3F28', 2.6)) + L('M184 46q-30 20-58 34', 3.4, '#FFFDF5') + `<g transform="rotate(-6 120 120)">` + p('M50 84h132l14 18v66h-146z', QPAPER, 3) + o(182, 104, 4, 4, '#A9794F', 1.8) + qlines(['今日は、寒いですね。', '手袋をしたほうが', 'いいです。'], 116, 112, 21, 12.5, QPEN) + '</g>';

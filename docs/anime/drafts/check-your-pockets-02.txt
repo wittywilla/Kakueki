@@ -14,6 +14,7 @@
 @ word 電気[でんき] | the light
 @ word つけない | not turn on
 @ word 静[しず]か | quiet
+@ word あなた | you
 @ word ポケット | a pocket
 @ word 手紙[てがみ] | a letter
 @ word 靴[くつ] | shoes, boots
@@ -33,7 +34,7 @@ mei 232 puzzled wear=parka feet=socks
 mei sweat wear=parka
 めい> … 見[み]る 。 | ...(I'll) {見る look}.
 * sound paper
-[xn5qn2 close] The second note. It says, "It's snowing, isn't it! You should walk slowly. From me."
+[xn5qn2 close] The note in the boot. It says, "It's snowing, isn't it! You should walk slowly. From me."
 * mark note
 めい> 「 雪[ゆき] です ね ！ ゆっくり 歩[ある]いた=歩く ほう が いい です 。 わたし より 。 」 | "(It) {です is} {雪 snow}, isn't it! (You) {ほう+が+いい+です should} {歩いた walk} {ゆっくり slowly}. {より From} {わたし me}." | off
 * wait .5
@@ -57,15 +58,15 @@ umeko 64 plain wear=samue
 jun 170 shock hold,hold hold=xn5qnote,l,70;xn5qnote,r,70
 mei 276 puzzled
 じゅん> 昨日[きのう] は 、 晴[は]れ でした=です 。 今日[きょう] は 、 雪[ゆき] です 。 紙[かみ] は 、 もう 知[し]って=知る いました=いる ！ | {昨日 Yesterday} {でした was} {晴れ sunny}. {今日 Today} {です is} {雪 snow}. The {紙 paper} {もう already} {知って+いました knew}!
-じゅん> めい さん 。 返事[へんじ] が できます=できる か 。 | {めい Mei}. {できます+か Can} (you do) a {返事 reply}?
+じゅん> めい さん 。 返事[へんじ] を 書[か]きましょう=書く ！ | {めい Mei}. {書きましょう Let's write} a {返事 reply}!
 めい> 返事[へんじ] … ？ わたし に ？ | A {返事 reply}...? {に To} {わたし me}?
 * wait .4
 [xn5qcounter2 close] A new sheet of paper and a pen lie on the counter.
 * sound put-down
 ?> じゅん | 何[なに] を 聞[き]きます=聞く か 。 書[か]いて=書く ください 。 | {何+を What} (will you) {聞きます+か ask}? {書いて+ください Write} (it), {ください please}. | めい
-- right | 「 だれ が 、 これ を 書[か]きました=書く か 。 」 | "{だれ+が Who} {書きました+か wrote} {これ this}?"
-- near | 「 だれ を 、 ここ に 書[か]きました=書く か 。 」 | "{だれ+を Whom} (did you) {書きました+か write} {に on} {ここ here}?" | だれ を … ？ あ 、 絵[え] です か ？ 絵[え] は 、 ありません=ある よ 。 | {だれ+を Whom}...? {あ Oh}, {です+か is} (it) a {絵 picture}? (There) {ありません isn't} a {絵#2 picture}.
-- near | 「 だれ が 、 これ を 読[よ]みました=読む か 。 」 | "{だれ+が Who} {読みました+か read} {これ this}?" | めい さん が 、 読[よ]みました=読む 。 … 僕[ぼく] も 、 読[よ]みました=読む 。 | {めい Mei} {読みました read} (it). ...{僕 I} {読みました#2 read} (it), {も too}.
+- right | 「 あなた は 、 だれ です か 。 」 | "{だれ Who} {です+か are} {あなた you}?"
+- near | 「 わたし は 、 だれ です か 。 」 | "{だれ Who} {です+か am} {わたし I}?" | めい さん は 、 めい さん です よ 。 | {めい Mei} {です is} {めい#2 Mei}.
+- near | 「 あなた は 、 何[なん] です か 。 」 | "{何 What} {です+か are} {あなた you}?" | 「 何[なん] 」 … ？ 人[ひと] です よ 。 … たぶん 。 | "{何 What}"...? (It) {です is} a {人 person}. ...{たぶん Probably}.
 * sound write
 * wait .6
 [xn5qshop wide] Evening. Mei has put her letter in the pocket of her own coat. The coat hangs by the door, all alone.
@@ -76,10 +77,11 @@ jun 110 happy
 めい> … わたし が 、 来[く]る の ？ | ...Will {わたし I} {来る come}?
 * wait .5
 % 暗[くら]い お店[みせ] | The Dark Shop
-[xn5qshopdark wide time=night cut=fade] Nine at night. The shop is dark. Jun and Mei sit on the floor. The coat hangs by the door.
+[xn5qshopdark wide time=night cut=fade] Nine at night. The shop is dark. Jun and Mei hide behind the counter. The coat hangs by the door.
 * noise none
 jun 84 sweat pose=seiza
 mei 150 plain pose=seiza
++ xn5qfrontdesk 112 196 100
 * sound clock-tick
 * wait 1
 じゅん> … めい さん 。 いま 、 何[なに] か 、 いました=いる か 。 | ...{めい Mei}. {いました+か Was} (there) {何+か something} {いま just now}?
@@ -92,15 +94,17 @@ mei 150 plain pose=seiza
 [xn5qshopdark mid] Both of them go stiff. The door has opened, and somebody's steps come closer.
 jun 84 shock
 mei 190 shock
++ xn5qfrontdesk 130 212 130
 * sound squeak
 * wait .5
+めい> しっ 。 静[しず]か に 、 見[み]て=見る いましょう=いる 。 | {しっ Shh}. {見て+いましょう Let's watch} {静か+に quietly}.
 * mark dark
 ?> じゅん | … だれ か 、 来[き]ました=来る 。 電気[でんき] を 、 つけましょう=つける か 。 | ...{だれ+か Somebody} {来ました has come}. {つけましょう+か Shall} (I) {つけましょう turn on} the {電気 light}? | めい
 - right | いいえ 。 つけない=つける ほう が いい です 。 | {いいえ No}. (You) {ほう+が+いい+です should} {つけない not turn} (it) {つけない on}.
-- near | いいえ 。 つけます=つける ほう が いい です 。 | {いいえ No}. (You) {ほう+が+いい+です should} {つけます turn} (it) {つけます on}. | 「 いいえ 」 です か 、 「 つけます=つける 」 です か … ？ | {です+か Is} (it) "{いいえ no}," or {です+か#2 is} (it) "{つけます turn it on}"...?
+- near | いいえ 。 つけます=つける ほう が いい です 。 | {いいえ No}. (You) {ほう+が+いい+です should} {つけます turn} (it) {つけます on}. | 「 つけます=つける ほう 」 … ？ あ 、 「 つけない=つける ほう 」 です か 。 | "{つけます Turn on}"...? {あ Oh}, {です+か is} (it) "{つけない not turn on}"?
 - wrong | はい 。 つけた=つける ほう が いい です 。 | {はい Yes}. (You) {ほう+が+いい+です should} {つけた turn} (it) {つけた on}. | はい ！ いま 、 つけます=つける ！ | {はい Yes}! (I'll) {つけます turn} (it) {つけます on} {いま now}!
 &= before
-[xn5qroom mid time=dawn] On a cold morning, Mei found a piece of paper in her coat. It was in her own handwriting, and she hadn't written it.
+[xn5qroom mid time=dawn] On a cold morning, Mei found a piece of paper in her coat. It was in her own handwriting, and she was sure she hadn't written it.
 mei 170 puzzled wear=parka hold,down hold=xn5qnote,l,90 feet=socks
 めい> … わたし の 字[じ] だ 。 | ...(This) {だ is} {わたし+の my} {字 handwriting}.
 &= good | 静[しず]か な 手[て] | A Quiet Hand | つけないほうがいい: it's better not to. In the dark, they could watch the hand, and the hand didn't know.
@@ -111,7 +115,7 @@ mei 170 puzzled wear=parka hold,down hold=xn5qnote,l,90 feet=socks
 * wait 1
 じゅん> … 手[て] だ … ！ | ...(It) {だ is} a {手 hand}...! | off
 * wait .6
-&= oops for=2 | 三人[さんにん] の 「 わあああ 」 | Three People Screaming | つけたほうがいい: it's better to turn it on. It was good advice for everybody's nerves, but only after the first second.
+&= oops for=2 | 三人[さんにん] の 「 わあああ 」 | Three People Screaming | つけたほうがいい: it's better to turn it on. つけないほうがいい: it's better not to. One ない less, and three people scream.
 ^ 「 つけた ほう が いい 」 は 、 「 つけて ください 」 より やさしい 言葉[ことば] です 。
 [xn5qshop wide] The light is on. Jun, Mei and Umeko stand there with their mouths wide open, and scream at each other.
 * sound switch-on
@@ -127,9 +131,9 @@ umeko 194 shock wear=samue up,up
 * noise none
 * sound paper
 * wait .8
-[xn5qn3 close] Mei's question, "Who wrote this?" Under it, in big strong letters, "Me. Umeko."
+[xn5qn3 close] Mei's question, "Who are you?" Under it, in big strong letters, "Me. Umeko."
 * mark answer
-めい> 「 だれ が 、 これ を 書[か]きました=書く か 。 」 … 「 わたし です 。 うめこ 。 」 | "{だれ+が Who} {書きました+か wrote} {これ this}?" ..."(It) {です is} {わたし me}. {うめこ Umeko}." | off
+めい> 「 あなた は 、 だれ です か 。 」 … 「 わたし です 。 うめこ 。 」 | "{だれ Who} {です+か are} {あなた you}?" ..."(It) {です#2 is} {わたし me}. {うめこ Umeko}." | off
 * wait .8
 [xn5qshop wide] Umeko irons, and doesn't look up. Mei and Jun stand in front of her.
 umeko 84 plain wear=samue down,hold hold=xn5qiron,r,100
@@ -137,24 +141,25 @@ umeko 84 plain wear=samue down,hold hold=xn5qiron,r,100
 mei 220 shock
 jun 292 shock
 じゅん> うめこ さん が 、 未来[みらい] から … ？ ！ | {うめこ Umeko} (came) {から from} the {未来 future}...?!
-うめこ> 違[ちが]う よ 。 ポケット は 、 いつも 見[み]る ん だ 。 紙[かみ] が あった=ある から 、 返事[へんじ] を した=する 。 | (It) {違う isn't} (that). (I) {いつも always} {見る+ん+だ check} {ポケット pockets}. {から Because} (there) {あった was} a {紙 piece of paper}, (I) {返事+を+した answered}.
+うめこ> 違[ちが]う よ 。 夜[よる] は 、 いつも お店[みせ] を 見[み]る の 。 ポケット も 、 見[み]る の 。 | (It) {違う isn't} (that). (I) {いつも always} {見る check} the {お店 shop} {夜 at night}. (I) {見る#2 check} the {ポケット pockets}, {も too}.
+うめこ> 紙[かみ] が あった=ある から 、 返事[へんじ] を した=する 。 | {から Because} (there) {あった was} a {紙 piece of paper}, (I) {返事+を+した answered}.
 めい> … じゃあ 、 雪[ゆき] の 紙[かみ] も 、 うめこ さん です か 。 | ...{じゃあ Then} {です+か was} the {紙 paper} (about the) {雪 snow} {うめこ Umeko}, {も too}?
 うめこ> それ は 、 私[わたし] じゃない よ 。 私[わたし] は 、 字[じ] が 、 もっと きれい 。 | {それ That} {じゃない wasn't} {私 me}. {私+は#2 My} {字 handwriting} (is) {もっと more} {きれい beautiful}.
 * wait .6
-[xn5qb2 close] The back of the second note. There are some pink petals on it, and half of a number.
+[xn5qb2 close] The back of the note about the snow. There are some pink petals on it, and half of a number.
 * wait 1
 じゅん> … めい さん 。 ここ 、 ピンク です 。 | ...{めい Mei}. (It) {です is} {ピンク pink} {ここ here}. | off
 &= next | 三十一日[さんじゅういちにち] | The Thirty-First
-[xn5qroom mid time=night] Night. Mei is tired. She opens the red tin of cocoa, and looks into it. Then she closes her eyes.
+[xn5qroomnight mid] Night. Mei is tired. She opens the red tin of cocoa, and looks into it. Then she closes her eyes.
 * noise none
 mei 170 puzzled hold,hold hold=xn5qtin,both,110 feet=socks
 * sound pop
 * wait .5
-mei dizzy
+mei tired
 めい> … 「 つかれました=つかれる ね 。 」 | ..."(You) {つかれました are tired}, aren't you?"
-? 二[ふた]つ目[め] の 紙[かみ] は 、 どこ に ありました=ある か 。 | 雪[ゆき] の 日[ひ] の 靴[くつ] の 中[なか] です 。 | 冬[ふゆ] の コート の ポケット です 。 | お店[みせ] の ドア の 前[まえ] です 。
-= note | The first one was in the coat. This one stuck out of a boot. | Where was the second piece of paper?
-^ 一[ひと]つ目[め] は コート 、 二[ふた]つ目[め] は 靴[くつ] の 中[なか] です 。
+? 雪[ゆき] の 紙[かみ] は 、 どこ に ありました=ある か 。 | 雪[ゆき] の 日[ひ] の 靴[くつ] の 中[なか] です 。 | 冬[ふゆ] の コート の ポケット です 。 | お店[みせ] の ドア の 前[まえ] です 。
+= note | The ones about the cold were in the coat. This one stuck out of a boot. | Where was the note about the snow?
+^ 「 雪[ゆき] です ね 」 の 紙[かみ] は 、 靴[くつ] の 中[なか] に ありました 。
 ? だれ が 、 めい さん の 手紙[てがみ] に 返事[へんじ] を しました=する か 。 | うめこ さん が しました=する 。 | じゅん さん が しました=する 。 | 未来[みらい] の めい さん が しました=する 。
 = answer | She checks every pocket, and there was a question in this one. | Who answered Mei's letter?
 ^ うめこ さん は 、 いつも ポケット を 見[み]ます 。

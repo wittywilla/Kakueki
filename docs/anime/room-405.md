@@ -54,10 +54,10 @@ Watch: in order
 **Lines nobody has checked yet**
 
 - Ep. 1: 馬に、もらったの？
-- Ep. 2: 今、手が豆で…！ (meant to be cut short: his hands are full of beans)
-- Ep. 3: 足が、二十二！ and あとの九人は、だれ？！
+- Ep. 2: 今、豆で、手が…！ (cut short: his hands are full of beans)
+- Ep. 3: あとの九人は、だれ？！
 - Ep. 3: 靴が、手に！
-- Ep. 4: 映画の馬は、音がありません。私が、音をあげます。
+- Ep. 4: The line about the horse in the film, which has no sound until he makes it.
 - Ep. 4: ここで、初めてもらった物です。
 - Ep. 4: 手では、だめでした。
 - Whether shoes worn on the hands are believable as the sound of ten people, and not only of one.

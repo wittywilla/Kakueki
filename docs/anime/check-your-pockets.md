@@ -6,7 +6,7 @@ Watch: in order
 
 **Title:** the lineup called this *Yesterday's Me* (きのうのわたし). A collection of adult manga begins with exactly those words, and the English is close to a well-known series, so it was changed. *Winter Pockets* was dropped too, because it's one word away from a real game and anime. Searched on 2027-01-02 in Japanese and English: nothing found with the new name. Trademarks not searched.
 
-**The question:** Mei keeps finding notes in her own handwriting. She didn't write them. So how do they know what today is like?
+**The question:** Mei keeps finding notes in her own handwriting. She doesn't remember writing them. So how do they know what today is like?
 
 **What it's really about:** being kind to yourself on a good day, so there's something left on a bad one.
 
@@ -25,7 +25,7 @@ Mei works at a dry cleaner's. Her whole job is to look in other people's pockets
 
 **How it differs from *Half Past Three*,** where three people leave notes for each other: here there's one writer and one reader, and they're the same person. From *What's This, Koko?*: no labels, no robot. From the N4 and N2 stories about grief and burnout: it isn't about being ill. It's about one day off.
 
-**How Mei's winter is treated:** she says it in four words, 「つかれていました」, and nobody asks for more. It isn't the twist. The twist is a calendar. No illness is named, nobody is cured, and in the last episode she's still a little tired when she comes back. Umeko answers 「休んでください」 at once.
+**How Mei's winter is treated:** she says it in four words, 「つかれていました」, and nobody asks for more. It isn't the twist. The twist is a calendar. No illness is named, nobody is cured, and in the last episode she's still a little tired when she comes back. She asks, 「休んでもいいですか」, and Umeko answers 「うん。ゆっくり休んで。」 at once.
 
 **Running jokes:** Jun's theories. Umeko's hand goes into any pocket near her, by itself. What's in people's pockets. Mei argues with the notes out loud.
 
@@ -45,7 +45,7 @@ Mei works at a dry cleaner's. Her whole job is to look in other people's pockets
 - **Time:** ep. 1 is a Friday late in November. Ep. 2 is the next Tuesday and Wednesday. Ep. 3 is that Thursday. Ep. 4 is the Monday after that, and the Thursday.
 - November has thirty days, so a page with a 31 can't be this month's. That's what ep. 3 turns on.
 - Mei started on April 1. She'd been off work since December, at a different company.
-- **The calendar** is the shop's own, given to everybody who comes for an interview. March has cherry blossoms on the back.
+- **The calendar** is the shop's own, given to everybody who comes for an interview. March has cherry blossoms, and it starts on a Friday, so the 31 is alone in the sixth row, under Sunday. The days from 1 to 30 are in the middle, on the piece that's missing until ep. 4.
 - **The notes:** 1 coat, right pocket: cold. 1b coat, left pocket, with the gloves: "See?" 2 left snow boot: snow. 3 cocoa tin: tired. 4 thick blanket: not well.
 - Mei hangs her coat by the door of the shop when she works.
 - The town gets snow four or five times a winter.
@@ -58,7 +58,9 @@ Mei works at a dry cleaner's. Her whole job is to look in other people's pockets
 **Lines nobody has checked yet** (no native speaker has read this):
 
 - 「ほらね。」 as the whole second note.
-- 「雪の日だけ、この靴をはくからです」 as the answer to how the note knew.
-- 「仕事ができません」 on the telephone. 「今日は、休ませてください」 is what most people would say, but it's N4.
-- 「スープ」 and 「スーツ」 as a slip on a bad line.
+- 「この靴は、雪の日だけはくからです」 as the answer to how the note knew.
+- 「仕事ができません」 on the telephone, followed by 「休んでもいいですか」. 「今日は、休ませてください」 is what most people would say, but it's N4.
+- 「声に、元気がないね」 from Umeko.
+- 「スープ」 and 「スーツ」 as a slip in a message.
+- 「うるさいよ、わたし！」 to oneself.
 - 「元気な日のわたしから、元気じゃない日のわたしへ。」

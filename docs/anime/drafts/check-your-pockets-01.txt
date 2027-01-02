@@ -2,7 +2,7 @@
 @ kind anime
 @ series check-your-pockets 1
 @ subtitles on
-@ about Mei finds a note in her coat. It knows that it's cold today. It's in her own handwriting, and she didn't write it.
+@ about Mei finds a note in her coat. It knows that it's cold today. It's in her own handwriting, and she doesn't remember writing it.
 @ stamp square double #1F4E7A #A8480A | ポケットの中 | ME, ON A COLD DAY | glove 50 50 120; letter 84 30 40 ink=2
 @ cast めい mei T Mei
 @ cast うめこ umeko G Umeko
@@ -10,7 +10,12 @@
 @ cast コフィ kofi R Kofi
 @ word 手袋[てぶくろ] | gloves
 @ word ポケット | a pocket
-@ word 持[も]った | took, held
+@ word した | did; put on (gloves)
+@ word 冷[つめ]たい | cold to the touch
+@ word アイロン | an iron, ironing
+@ word どんぐり | an acorn
+@ word お願[ねが]い | please; a favor
+@ word 一枚目[いちまいめ] | the first (sheet)
 @ word ハンガー | a hanger
 @ word 字[じ] | handwriting, a letter
 @ word 未来[みらい] | the future
@@ -33,17 +38,19 @@ mei 206 shock wear=pajamas cross feet=socks
 mei 232 happy wear=pajamas feet=socks
 めい> 今日[きょう] は 、 冬[ふゆ] の コート だ ね 。 | {今日 Today} {だ is} (a day for) the {冬+の winter} {コート coat}.
 * sound cloth
-[xn5qstreet wide cut=wipe] Mei walks to work in the coat. A cold wind comes down the street. She puts her right hand in her pocket.
+[xn5qstreet wide cut=wipe] Mei walks to work in the coat. A cold wind comes down the street.
 * noise wind
 mei 170 sad wear=parka from=left by=walk in=1.2
 * wait .8
-mei shock wear=parka
-めい> … あれ ？ | ...{あれ Huh}?
+[xn5qpocketin close] Her right hand goes into the pocket of her coat.
+* sound cloth
+* wait .6
+めい> … あれ ？ | ...{あれ Huh}? | off
 * sound paper
-[xn5qn1 close] A small piece of paper in Mei's hand. It says, "It's cold today, isn't it? You should take your gloves. From me."
+[xn5qn1 close] A small piece of paper in Mei's hand. It says, "It's cold today, isn't it? You should wear gloves. From me."
 * mark note
 めい> 「 今日[きょう] は 、 寒[さむ]い です ね 。 」 | "(It) {寒い+です is cold} {今日 today}, isn't it?" | off
-めい> 「 手袋[てぶくろ] を 持[も]った=持つ ほう が いい です 。 わたし より 。 」 | "(You) {ほう+が+いい+です should} {持った take} {手袋 gloves}. {より From} {わたし me}." | off
+めい> 「 手袋[てぶくろ] を した=する ほう が いい です 。 わたし より 。 」 | "(You) {ほう+が+いい+です should} {した wear} {手袋 gloves}. {より From} {わたし me}." | off
 * wait .6
 [xn5qstreet mid] Mei looks at the paper, and then left and right.
 * noise wind
@@ -60,17 +67,17 @@ umeko 96 plain wear=samue out,down
 + xn5qcoatstand 44 190 100 back
 jun 196 happy
 mei 284 plain
-うめこ> ポケット は 、 いつも 見[み]て=見る ください ね 。 | {いつも Always} {見て+ください check} the {ポケット pockets}, okay?
+うめこ> ポケット は 、 いつも 見[み]て=見る ね 。 | {いつも Always} {見て check} the {ポケット pockets}, okay?
 じゅん> かぎ です 。 … どんぐり です 。 … どんぐり です 。 | (It) {です is} a {かぎ key}. ...(It) {です#2 is} an {どんぐり acorn}. ...(It) {です#3 is} an {どんぐり#2 acorn}.
 * sound put-down
 * wait .4
 [xn5qshop mid] Umeko holds the brown coat up by its collar, and holds out her other hand to Mei. She's waiting for something to hang it on.
-umeko 132 plain wear=samue hold,out hold=xn5qcoatf,l,90
+umeko 132 plain wear=samue up,out hold=xn5qcoatf,l,90
 mei 270 plain
-?> めい | うめこ さん 、 はい 。 コート です ね 。 | {うめこ Umeko}, {はい here}. (It) {です is} the {コート coat}, isn't it? | うめこ
+?> うめこ | めい さん 、 はい 。 コート だ よ 。 | {めい Mei}, {はい here}. (It) {だ is} the {コート coat}. | めい
 - right | じゅん さん 、 ハンガー を ください 。 | {じゅん Jun}, a {ハンガー hanger}, {ください please}.
 - near | じゅん さん 、 ハンガー が ください 。 | {じゅん Jun}, a {ハンガー+が hanger}, {ください please}. | 「 ハンガー が 」 ？ ハンガー は 、 話[はな]さない=話す よ 。 | "{ハンガー+が Hanga ga}"? {ハンガー Hangers} {話さない don't talk}.
-- near | じゅん さん 、 ハンガー を あげます=あげる 。 | {じゅん Jun}, (I'll) {あげます give} (you) a {ハンガー hanger}. | え ？ じゅん さん に 、 あげる の ？ コート は 、 ここ だ よ 。 | {え Huh}? (You'll) {あげる give} (it) {に to} {じゅん Jun}? The {コート coat} {だ is} {ここ here}.
+- near | じゅん さん 、 ハンガー を あげます=あげる 。 | {じゅん Jun}, (I'll) {あげます give} (you) a {ハンガー hanger}. | え ？ めい さん 、 ハンガー が ある の ？ | {え Huh}? {めい Mei}, (do you) {ある have} a {ハンガー hanger}?
 * sound clack
 * wait .3
 [xn5qcounter close] The counter. There's a key on it, two acorns, and now the note from Mei's pocket.
@@ -80,18 +87,18 @@ mei 270 plain
 [xn5qshop mid] Jun holds the note very close to his eyes. They're shining.
 jun 110 shock hold,down hold=xn5qnote,l,80
 mei 236 puzzled
-じゅん> めい さん の 字[じ] です 。 でも 、 めい さん は 書[か]いて=書く いない=いる 。 | (It) {です is} {めい+の Mei's} {字 handwriting}. {でも But} {めい#2 Mei} {書いて+いない hasn't written} (it).
+じゅん> めい さん の 字[じ] です 。 でも 、 めい さん は 書[か]いて=書く いません=いる 。 | (It) {です is} {めい+の Mei's} {字 handwriting}. {でも But} {めい#2 Mei} {書いて+いません hasn't written} (it).
 * wait .4
 * mark future
 jun shock up,hold
 じゅん> … 未来[みらい] です ！ 未来[みらい] の めい さん です ！ ！ | ...(It) {です is} the {未来 future}! (It) {です#2 is} the {めい Mei} {未来#2+の of the future}!! | shout
 * sound sparkle
 * wait .5
-うめこ> … じゅん くん 。 アイロン は 、 できます=できる か 。 | ...{じゅん Jun}. {できます+か Can} (you do) {アイロン ironing}? | off
+うめこ> … じゅん くん 。 アイロン 、 できる ？ | ...{じゅん Jun}. {できる Can} (you do) {アイロン ironing}? | off
 じゅん> … できます=できる 。 | ...(I) {できます can}.
-うめこ> アイロン を して=する ください 。 | {して+ください Do} the {アイロン ironing}, {ください please}. | off
+うめこ> じゃあ 、 アイロン 、 お願[ねが]い 。 | {じゃあ Then} the {アイロン ironing}, {お願い please}. | off
 % 31 | 31
-[xn5qb1 close] The back of the note. There's a big 31 on it, and a little bit of pink in one corner.
+[xn5qb1 close] The back of the note. There's a red 31 on it, and a little bit of pink.
 * sound paper
 * mark back
 じゅん> 「 三十一[さんじゅういち] 」 … 。 番号[ばんごう] です か 。 | "{三十一 Thirty-one}"... {です+か Is} (it) a {番号 number}? | off
@@ -102,19 +109,19 @@ jun shock up,hold
 kofi 300 sweat wear=suit cross
 umeko 72 happy wear=samue
 mei 178 plain
-コフィ> こんにちは ！ 寒[さむ]い です ね 。 コート を ください ！ | {こんにちは Hello}! (It) {寒い+です is cold}, isn't it? (My) {コート coat}, {ください please}!
+コフィ> こんにちは ！ 寒[さむ]い です ね 。 コート は 、 もう できました=できる か 。 | {こんにちは Hello}! (It) {寒い+です is cold}, isn't it? {できました+か Is} (my) {コート coat} {できました ready} {もう already}?
 めい> はい ！ どうぞ 。 | {はい Yes}! {どうぞ Here you are}.
 * noise none
 * sound cloth
-[xn5qshop mid] Kofi has on his long coat. He looks at the wind outside, and then at Mei's bare hands.
+[xn5qshop mid] Kofi has on his long coat. He's warm now, but his hands aren't.
 kofi 236 happy wear=trench
 mei 90 plain
-?> コフィ | ありがとう 。 … あの 、 外[そと] は 、 とても 寒[さむ]い です か 。 | {ありがとう Thank you}. ...{あの Um}, {寒い+です+か is} (it) {とても very} {寒い cold} {外 outside}? | めい
-- right | はい 。 手袋[てぶくろ] を 持[も]った=持つ ほう が いい です 。 | {はい Yes}. (You) {ほう+が+いい+です should} {持った take} {手袋 gloves}.
-- near | はい 。 手袋[てぶくろ] を 持[も]って=持つ ほう が いい です 。 | {はい Yes}. (You) {ほう+が+いい+です should} {持って taking} {手袋 gloves}. | 「 持[も]って 」 … ？ あ 、 「 持[も]った 」 です ね 。 | "{持って Taking}"...? {あ Oh}, (it) {です is} "{持った take}".
-- wrong | いいえ 。 手袋[てぶくろ] を 持[も]たない=持つ ほう が いい です 。 | {いいえ No}. (You) {ほう+が+いい+です should} {持たない not take} {手袋 gloves}. | そう です か 。 … 強[つよ]い です ね 。 | {です+か Is} (that) {そう so}? ...(You) {強い+です are strong}, aren't you?
-&= good | 大[おお]きい 手袋[てぶくろ] | Very Big Gloves | たほうがいい gives advice: 持ったほうがいい. Mei heard herself say it, and borrowed the gloves for hot irons.
-^ 「 … た ほう が いい 」 は 、 やさしい アドバイス です 。
+?> コフィ | ありがとう 。 … でも 、 手[て] が 、 とても 冷[つめ]たい です 。 | {ありがとう Thank you}. ...{でも But} (my) {手 hands} {冷たい+です are} {とても very} {冷たい cold}. | めい
+- right | 手袋[てぶくろ] を した=する ほう が いい です よ 。 | (You) {ほう+が+いい+です should} {した wear} {手袋 gloves}.
+- near | 手袋[てぶくろ] を して=する ほう が いい です よ 。 | (You) {ほう+が+いい+です should} {して wearing} {手袋 gloves}. | 「 して 」 … ？ あ 、 「 した 」 です ね 。 | "{して Wearing}"...? {あ Oh}, (it) {です is} "{した wear}".
+- wrong | 手袋[てぶくろ] を しない=する ほう が いい です よ 。 | (You) {ほう+が+いい+です should} {しない not wear} {手袋 gloves}. | え ？ しない=する ほう が いい です か 。 … 強[つよ]い です ね 。 | {え Huh}? {です+か Is} (it) {いい better} {しない not to}? ...(You) {強い+です#2 are strong}, aren't you?
+&= good | 大[おお]きい 手袋[てぶくろ] | Very Big Gloves | たほうがいい gives advice: 手袋をしたほうがいい. Mei heard herself say it, and borrowed the gloves for hot irons.
+^ 「 … た ほう が いい 」 は 、 アドバイス です 。 「 よ 」 が ある と 、 もっと やさしい です 。
 [xn5qstreet mid] Mei walks home in the evening with the shop's gloves on. They're for hot irons, and as big as cushions.
 * noise wind
 mei 170 happy wear=parka hold,hold
@@ -124,22 +131,22 @@ mei 170 happy wear=parka hold,hold
 * wait .5
 &= oops for=2 | ペンギン の 帰[かえ]り道[みち] | The Penguin's Way Home | ないほうがいい means that it's better not to. Mei said the opposite of what she meant, and then she had to walk home that way.
 ^ 「 … ない ほう が いい 」 は 、 反対[はんたい] の 意味[いみ] です 。
-[xn5qstreet wide] Mei walks home in the evening with her arms held out stiffly. She looks like a penguin.
+[xn5qstreet wide] Mei walks home in the evening with her arms stiff at her sides. She looks like a penguin.
 * noise wind
-mei 170 sad wear=parka out,out
+mei 170 sad wear=parka down,down
 めい> … 強[つよ]くない=強い 。 寒[さむ]い … 。 | ...(I) {強くない am not strong}. (I) {寒い am cold}...
 * wait .5
 &= always
 % 左[ひだり] の ポケット | The Left Pocket
-[xn5qroom wide time=night] Night, in Mei's room. She still has her coat on, because it's cold in here, too. She puts her left hand in the other pocket.
+[xn5qroomnight wide] Night, in Mei's room. She still has her coat on, because it's cold in here, too. She puts her left hand in the other pocket.
 * noise none
 mei 206 puzzled wear=parka feet=socks
 * sound cloth
 * wait .6
 めい> … え ？ | ...{え Huh}?
-[xn5qroom mid time=night] She pulls out a pair of red gloves.
+[xn5qroomnight mid] She pulls out a pair of red gloves.
 * noise none
-mei 170 shock wear=parka hold,down hold=xn5qgloves,l,120 feet=socks
+mei 170 shock wear=parka down,hold hold=xn5qgloves,r,120 feet=socks
 * mark gloves
 めい> 手袋[てぶくろ] ！ ずっと 、 左[ひだり] の ポケット に あった=ある の ？ ！ | {手袋 Gloves}! Were (they) {に in} the {左+の left} {ポケット pocket} {ずっと the whole time}?!
 * sound paper
@@ -147,9 +154,9 @@ mei 170 shock wear=parka hold,down hold=xn5qgloves,l,120 feet=socks
 * wait .8
 めい> … 「 ほら ね 。 」 | ..."{ほら See}?" | off
 * wait 1
-[xn5qroom mid time=night] Mei holds the gloves, and talks to the piece of paper.
-mei 170 angry wear=parka hold,down hold=xn5qgloves,l,120 feet=socks
-めい> わたし 、 うるさい ！ | {わたし Me}, (you) {うるさい are annoying}!
+[xn5qroomnight mid] Mei holds the gloves, and talks to the piece of paper.
+mei 170 angry wear=parka down,hold hold=xn5qgloves,r,120 feet=socks
+めい> うるさい よ 、 わたし ！ | (You) {うるさい are annoying}, {わたし me}!
 * wait .8
 &= next | 雪[ゆき] の 日[ひ] の わたし | Me, on a Snowy Day
 [xn5qcloset close] The open closet, late at night. Something small and white sticks out of one of the boots.
@@ -157,14 +164,14 @@ mei 170 angry wear=parka hold,down hold=xn5qgloves,l,120 feet=socks
 * wait 1
 めい> … もう 、 見[み]ない=見る 。 おやすみ 。 | ...(I) {見ない won't look} {もう anymore}. {おやすみ Good night}. | off
 * sound switch-off
-? 一[ひと]つ目[め] の 紙[かみ] は 、 どこ に ありました=ある か 。 | コート の 右[みぎ] の ポケット に ありました=ある 。 | 右[みぎ] の 手袋[てぶくろ] の 中[なか] に ありました=ある 。 | お店[みせ] の 机[つくえ] の 上[うえ] に ありました=ある 。
+? 一枚目[いちまいめ] の 紙[かみ] は 、 どこ に ありました=ある か 。 | コート の 右[みぎ] の ポケット に ありました=ある 。 | 右[みぎ] の 手袋[てぶくろ] の 中[なか] に ありました=ある 。 | お店[みせ] の 机[つくえ] の 上[うえ] に ありました=ある 。
 = note | She put her right hand in her pocket, because it was cold. | Where was the first piece of paper?
 ^ めい さん は 、 寒[さむ]い から 、 右[みぎ] の 手[て] を ポケット に 入[い]れました 。
 ? じゅん さん は 、 だれ が 書[か]いた=書く と 言[い]いました=言う か 。 | 未来[みらい] の めい さん です 。 | お店[みせ] の うめこ さん です 。 | コート の お客[きゃく]さん です 。
-= future | The handwriting is Mei's, and Mei didn't write it. Jun knew at once. | Who did Jun say wrote it?
+= future | The handwriting is Mei's, and she says she didn't write it. Jun knew at once. | Who did Jun say wrote it?
 ^ 「 未来[みらい] 」 は 、 明日[あした] や 来年[らいねん] の こと です 。
 ? 手袋[てぶくろ] は 、 どこ に ありました=ある か 。 | コート の 左[ひだり] の ポケット です 。 | めい さん の かばん の 中[なか] です 。 | うめこ さん の お店[みせ] の 中[なか] です 。
 = gloves | At work, she checks every pocket. At home, she checked one. | Where were the gloves?
 ^ 手袋[てぶくろ] は 、 ずっと 左[ひだり] の ポケット に ありました 。
-~ をください asks for a thing: ハンガーをください. たほうがいい gives advice: 持ったほうがいい. ができる is what somebody can do.
-^ 「 ハンガー を ください 」 。 「 手袋[てぶくろ] を 持[も]った ほう が いい です 」 。
+~ をください asks for a thing: ハンガーをください. たほうがいい gives advice: 手袋をしたほうがいい. ができる is what somebody can do.
+^ 「 ハンガー を ください 」 。 「 手袋[てぶくろ] を した ほう が いい です 」 。
