@@ -1,0 +1,735 @@
+// What words at My Station mean when the course doesn’t teach them. word | meaning
+いつでも|any time
+係長|section chief
+ペン田|Penda, a name
+ペン田さん|Penda, a name
+ピッ|beep
+ポンコツ|Ponkotsu, a name. ポンコツ is an old machine that’s falling apart
+ポンコツさん|Ponkotsu, a name
+3号|No. 3
+マイマイ|Maimai, a name. It also means snail
+マイマイさん|Maimai, a name
+はじめて|for the first time
+ミミ|Mimi, a name. It sounds like 耳, ear
+ミミさん|Mimi, a name
+もの|thing
+くまだ|Kumada, a name. クマ is a bear
+くまださん|Kumada, a name
+すてき|lovely
+けど|but, though
+え|huh? oh?
+うれしい|happy, glad
+ひだまり|Hidamari, the diner. It means a sunny spot
+ナオ|Nao, a name
+ナオさん|Nao, a name
+みそ汁|miso soup
+いう|to say, to be called
+ソラ|Sora, a name. It sounds like 空, sky
+ソラさん|Sora, a name
+ソラちゃん|Sora, a name
+ようこそ|welcome
+目印|landmark, something to look for
+駅長さん|stationmaster
+とおり|as, just as
+お疲れさま|thank you for your hard work
+あと|after, another, left to go
+三枚|three sheets
+お客さま|passenger, customer (very polite)
+最新型|the latest model
+昭和|the Shōwa era (1926 to 1989)
+よね|…, isn’t it?
+うれしくて|being so happy (うれしい)
+手短|brief
+お話し|a talk (polite)
+つもり|intention, meaning to
+んです|the thing is, you see
+売店|kiosk
+足音|footsteps
+良すぎて|being too good
+くらい|about, to the point that
+内緒話|a secret, whispered talk
+三駅|three stations
+なら|if it’s, in the case of
+編み物|knitting
+ところ|a point, a place, being about to
+した|did, had (する)
+かい|worth doing
+つり革|hanging strap on a train
+身内|family, one’s own people
+びいき|favouring, being biased towards
+きます|come (来る)
+いいます|be called, say (言う)
+待合室|waiting room
+仲良し|good friends
+ぜいたく|luxury
+ねえねえ|hey, hey
+みよう|let’s try (みる)
+ワニ|crocodile
+ミケ駅長|Stationmaster Mike
+もん|because, you know (childlike)
+妙|strange, curious
+のに|even though, despite
+いつの間に|before you know it
+愛着|fondness
+湧いて|welling up (湧く)
+でしょう|probably, right?
+買いかぶり|thinking too highly of someone
+こそ|precisely, this is the one
+しれません|might (かもしれない)
+付き合い方|a way of getting along
+おけば|if you leave it that way
+思いきや|you’d think so, but no
+織り込み済み|already taken into account
+適応力|ability to adapt
+いけません|mustn’t
+恐れ入りました|I stand corrected, I’m impressed
+代えがたい|irreplaceable
+終えた|finished (終える)
+安堵|relief
+心置きなく|without holding back
+座布団|floor cushion
+座り心地|how comfortable something is to sit on
+当たり前|what everyone takes for granted
+保つ|to keep, to maintain
+定刻|the scheduled time
+私ども|we (humble)
+なるはや|as soon as possible (office slang)
+よしなに|as you see fit
+三段重ね|a stack of three
+勘|instinct
+金曜|Friday
+訳|translation
+的中|being spot on
+正論|a sound argument
+さ|-ness (makes an adjective a noun)
+引け目|feeling inferior
+誇って|being proud of (誇る)
+当たるまい|surely won’t be struck
+安定感|a feeling of steadiness
+定年後|after retirement
+悠々自適|living free from worry
+夢見て|dreaming of (夢見る)
+みれば|if you try, if you think
+南極|Antarctica
+親戚付き合い|keeping up with relatives
+一仕事|quite a job
+でして|is, and so (polite)
+言い聞かせて|telling yourself (言い聞かせる)
+早|already
+境地|state of mind
+いえ|no
+負け惜しみ|sour grapes
+淹れたて|freshly made
+まみれます|be covered in (まみれる)
+温め直せば|if you warm it up again
+道のり|distance, journey
+くる|to come
+記憶容量|memory capacity
+限られて|limited (限る)
+悩みどころ|a difficult point
+ご内密|confidential (polite)
+機能|function
+高性能|high performance
+っけ|was it again?
+敬語機能|polite language function
+生じ|arising (生じる)
+自動販売機|vending machine
+お飲み物さま|“Your Beverageness”, a silly way to be polite to a drink
+すぎて|being too much (すぎる)
+小石|pebble
+お譲り|giving way (humble)
+しまい|ending up, and so
+恐悦至極|supremely delighted (very old-fashioned)
+存じ奉り|humbly think (very old-fashioned)
+昨晩|last night
+悪夢|nightmare
+吉夢|a lucky dream
+山ほど|heaps of
+決着|a conclusion
+つきました|was settled (つく)
+学会|academic society
+す|do (an older する)
+よだれ|drool
+オイル|oil
+時代遅れ|out of date
+流行|fashion, trend
+巡る|to come round
+一周|one lap
+最先端|cutting edge
+前向き|positive, forward-looking
+向く|to face
+もとより|from the start
+備わって|being equipped with (備わる)
+おりません|isn’t, don’t have (humble)
+なめて|licking (なめる)
+みた|tried (みる)
+鉄|iron
+急がば|if you’re in a hurry (old form)
+道連れ|travelling companion
+噛みしめさせて|let me savour
+渦|spiral
+家柄|family line
+轟音|thundering roar
+いく|to go, to go on
+風圧|wind pressure
+真|true
+愛好家|enthusiast
+飛ばされた|was blown away (飛ばす)
+における|in, at (formal)
+最高速度|top speed
+情熱|passion
+敬服|admiration
+観察日記|nature diary
+きょう|today
+うごいて|moving (動く)
+いない|isn’t
+全力疾走|flat-out sprint
+さなか|in the middle of
+はっぱ|leaf
+ふえた|increased (増える)
+主役|the leading role
+座|seat, position
+身軽|light, without baggage
+背負った|carrying on your back (背負う)
+まま|still, as it is
+下ろしたい|want to put down (下ろす)
+重荷|burden
+呼び名|what something is called
+存外|surprisingly
+説得力|power to persuade
+敷金|deposit on a rented home
+礼金|key money, a payment to the landlord
+込み|included
+聞き上手|a good listener
+聞き下手|a bad listener
+だったら|if it were
+看板倒れ|all sign and no substance
+相づち|little words that show you’re listening
+る|is …ing (short for いる)
+ありがと|thanks
+長話|a long chat
+一個|one (of something small)
+お買い上げ|a purchase (polite)
+つきもの|something that always comes with
+罪深い|sinful
+満腹|a full stomach
+よっぽど|much more, by far
+各停|local train (short for 各駅停車)
+思慮深い|thoughtful
+付け根|base, where it joins
+むずむず|tingling
+気象台|weather station
+的中率|how often you’re right
+七割|seventy per cent
+寝癖|bed hair, a shape from sleeping
+アンテナ|antenna
+張り合って|competing (張り合う)
+限って|of all times, only when
+腹八分目|stopping when you’re eighty per cent full
+八分目|eighty per cent
+いまだ|still, even now
+額縁|picture frame
+編み目|a stitch
+心持ち|mood
+焼き芋屋さん|roast sweet potato seller
+気恥ずかしい|a bit embarrassed
+焼き芋|roast sweet potato
+冬眠|hibernation
+久しい|a long time ago
+時季|time of year
+引力|gravity
+にわか|sudden
+強まる|to get stronger
+丸ごと|whole
+寝過ごして|sleeping through (寝過ごす)
+おや|oh?
+ご一緒|together (polite)
+店番|looking after the shop
+しも|stresses the word before it
+蒸し器|steamer
+もがな|言わずもがな: it goes without saying
+肉まん|steamed pork bun
+し|and what’s more
+ほしければ|if you want (ほしい)
+なんて|such a thing as
+聞き捨て|聞き捨てならない: I can’t let that pass
+刺激的|exciting
+切り替えた|switched (切り替える)
+乗り心地|how comfortable a ride is
+断然|by far
+運転席|driver’s seat
+夜明け|dawn
+格別|something special
+数分|a few minutes
+帳消し|cancelling out
+みます|try (みる)
+進行方向|the direction of travel
+負いかねます|cannot accept (formal)
+目覚まし三台|three alarm clocks
+対して|towards (対する)
+根深い|deep-rooted
+指差し確認|pointing and calling, a railway safety check
+染み付いて|ingrained (染み付く)
+店員さん|shop assistant
+行きつけ|the place you always go
+職業病|a habit your job gives you
+さらさら|not in the least
+閉め忘れ|forgetting to close
+事足りる|to be enough
+きて|coming, go and …
+提げて|carrying in your hand (提げる)
+誕生日ケーキ|birthday cake
+満員電車|packed train
+身じろぎ|stirring, moving a little
+考え事|something to think about
+人波|a wave of people
+揉まれながら|while being jostled (揉む)
+豚汁|pork miso soup
+時差出勤|travelling to work off-peak
+熟睡|sound sleep
+研いで|sharpening (研ぐ)
+おけ|keep it so (おく)
+抜かない|not draw, not pull out (抜く)
+含蓄|depth of meaning
+絆創膏|plaster for a cut
+レシピ|recipe
+適量|the right amount
+頃合い|just the right time
+ばかり|only, nothing but
+暗号解読|code-breaking
+再現|recreating
+一歩|one step
+たぶん|probably
+んでしょう|I suppose
+書き残して|writing down for later (書き残す)
+おいたら|if you did it ahead of time
+読み返したら|when I read it again
+争えません|血は争えない: it runs in the blood
+アルバム|album
+繰って|leafing through (繰る)
+若かりし|in younger days
+写り込んで|getting into the picture (写り込む)
+寸分|the tiniest bit
+違わず|without differing
+ネジ|screw
+年相応|right for one’s age
+緩む|to come loose
+髪型|hairstyle
+付す|不問に付す: to let something pass without comment
+大盤振る舞い|being very generous
+ようかん|sweet bean jelly
+散り際|the moment of falling
+葉桜|cherry tree in leaf, after the blossom
+肩入れ|taking sides with
+いじらしくて|touchingly brave (いじらしい)
+毛虫|hairy caterpillar
+ご用心|watch out (polite)
+卒論|graduation thesis
+鋭意|with great energy
+実地調査中|doing field research
+ぼーっと|staring into space
+人聞き|人聞きの悪い: that sounds bad
+参与観察|participant observation, a research method
+ほしい|to want
+きた|came, has started to
+有意義|worthwhile
+瞬間|moment
+われながら|if I say so myself
+名言|a memorable saying
+薦められる|be recommended (薦める)
+かいて|裏をかく: to outwit
+みたら|if you try
+民謡|folk song
+鯨|whale
+交互|alternating
+鯨民謡|whale folk, a made-up kind of music
+薦めて|recommending (薦める)
+良い|good
+言いよう|way of putting it
+一途|single-minded
+名乗ろう|I’ll call myself (名乗る)
+みる|to try, to see
+もぐもぐ|nom nom, munching
+えー|what?
+て|that, saying (short for って)
+満足度調査|satisfaction survey
+ご協力|cooperation (polite)
+一問|one question
+選択肢|choices
+おおむね|by and large
+満点|full marks
+回答|answer
+挽回|recovering lost ground
+微力|what little I can do (humble)
+ながら|while, although
+ピポ|bee-boop
+プー|parp
+唐突|out of the blue
+趣深い|full of quiet charm
+だよな|right?
+平安貴族|a noble of the Heian period (794 to 1185)
+おく|to do ahead, to leave
+いまひとつ|not quite there
+いや|no, actually
+気に入って|liking (気に入る)
+新年|New Year
+お慶び|congratulations (formal, written)
+年賀状|New Year’s card
+文面|wording of a letter
+抜けません|won’t come out (抜ける)
+計|plan
+元旦|the morning of New Year’s Day
+元日|New Year’s Day
+徹底的|thorough
+おきました|did ahead of time (おく)
+布石|a move that prepares for later
+本年|this year (formal)
+ほどほど|in moderation
+励む|to work hard at
+救われて|being saved (救う)
+しっぽ|tail
+忘れ物取扱所|lost property office
+たとえば|for example
+左足|left foot
+長靴|wellington boots
+あきらめられがち|often given up on
+ぬいぐるみ|soft toy
+樹齢|age of a tree
+上出来|a good result
+ずつ|each, at a time
+挟まれて|caught between (挟む)
+具|filling
+印刷|printing
+板挟み|being caught in the middle
+マスタード|mustard
+いたい|want to be
+観葉植物|house plant
+ありがたい|grateful, welcome
+考慮|taking into account
+歩数|number of steps
+つく|to attach, 気がつく is to notice
+三万歩|thirty thousand steps
+二キロ|two kilometres
+範囲内|within the limits
+急須|teapot
+ふた|lid
+代用|a substitute
+ほのか|faint
+継ぎはぎ|patchwork
+堂々|with confidence
+みて|trying (みる)
+省電力モード|power-saving mode
+質|quality
+低下|a drop
+おきます|will do ahead, will keep (おく)
+八十二回|eighty-two times
+七十九回|seventy-nine times
+三名|three people (polite)
+なんとなく|somehow
+回路|circuit
+八十回|eighty times
+きり|a good place to stop, a round number
+タイル|tile
+いきます|go, go on
+書き始めた|started writing (書き始める)
+四十八秒|forty-eight seconds
+づかない|気づかない: not notice
+持ち歩いて|carrying around (持ち歩く)
+うらやましい|envious
+玄関先|the front door
+タイパ|getting value for your time (time performance)
+最強|the strongest
+片手|one hand
+両手|both hands
+良さ|good points
+ぐらい|about
+あんパン|bun filled with sweet bean paste
+あん|sweet bean paste
+初|first ever
+多すぎない|not too much
+噂話|gossip
+言っちゃ|言っちゃいけない: mustn’t say
+自慢|pride, boasting
+へへ|hee hee
+金庫|safe, strongbox
+おなか|tummy
+仕事上がり|just after work
+一口|one bite
+別腹|a second stomach, room for more
+旬|in season
+めくる|to turn a page
+ほどいた|undid (ほどく)
+毛糸|wool, yarn
+一回分|enough for one go
+左腕|left arm
+みました|tried (みる)
+多め|a bit extra
+注いで|pouring (注ぐ)
+救われる|to be saved (救う)
+食べ放題|all you can eat
+何皿|how many plates
+デザート|dessert
+ブレーキ|brake
+人付き合い|getting along with people
+よろけます|stumble (よろける)
+急ブレーキ|emergency stop
+制服|uniform
+通した|袖を通す: to put on
+うれしかった|was happy (うれしい)
+しそう|nearly did
+昼飯|lunch (casual)
+三秒|three seconds
+拍子抜け|anticlimax
+味噌汁|miso soup
+きました|came (来る)
+在宅勤務|working from home
+なれる|can become (なる)
+かからない|doesn’t cost, doesn’t take (かかる)
+記念日|anniversary
+いきましょう|let’s go
+名案|great idea
+閉店間際|just before closing
+だらだら|lazing around
+隠し味|secret ingredient
+余り物|leftovers
+着地|landing
+飲み残し|what’s left in the cup
+念|念のため: just to be sure
+長居|staying too long
+推理小説|mystery novel
+性分|nature, character
+毎回|every time
+執事|butler
+風鈴|wind chime
+持ちよう|気の持ちよう: how you look at it
+麦茶|barley tea
+扇風機|electric fan
+のど|throat
+渇いた|dry, thirsty (渇く)
+うわ|wow
+発車メロディー|the tune played when a train leaves
+やつ|one, thing (casual)
+影踏み|shadow tag
+絵日記|picture diary
+花丸|a flower mark for good work
+クレヨン|crayon
+アナウンス|announcement
+づきません|気づかない: not notice
+お降り|getting off (polite)
+お踊り|dancing. It sounds a little like お降り, getting off
+打ち合わせ中|in a meeting
+議題|agenda
+ですが|but (polite)
+延長|running over, extending
+旧年中|during the past year
+第二|second
+まいります|go (humble)
+抱負|resolution
+初日の出|first sunrise of the year
+見届ける|to see through to the end
+何より|more than anything
+お年玉|New Year’s gift of money for children
+同感|I agree
+三十本|thirty (long things)
+四十本|forty (long things)
+日なた|sunny spot
+ご乗車|boarding (polite)
+されたく|want to be (される)
+おふくろ|mum. おふくろの味 is the taste of home
+ほこり|dust
+機嫌|mood
+替えて|changing (替える)
+ついたら|気がついたら: before I knew it
+達人|master
+気分転換|a change of pace
+七本|seven (long things)
+更新中|updating
+九十年|ninety years
+主義|a principle
+お預かり|looking after (humble)
+あたり|around, area
+説明書|manual
+載って|printed in (載る)
+書き足して|adding in writing (書き足す)
+パチン|click
+葉っぱ|leaf
+殻|shell
+間に合わなかったら|if you’re not in time
+一番前|the very front
+特等席|the best seat
+水たまり|puddle
+映る|to be reflected
+前後|front and back
+んだって|I heard
+らしくて|apparently, and so (らしい)
+まね|copying
+戦場|battlefield
+四分|four minutes
+いける|can manage
+日の出|sunrise
+みたかった|wanted to try
+さん|Mr, Ms or Mx, after a name or a job
+おいて|do it ahead of time (おく)
+おっ|ooh
+冒険|adventure
+納豆クリームパン|fermented soybean and cream bun, one of Mimi’s inventions
+跳ねちゃった|jumped without meaning to (跳ねる)
+五枚|five (flat things)
+カバー|cover
+お好き|liked (polite)
+激辛カレー|extremely hot curry
+放って|leaving alone (放る)
+おけない|can’t leave
+車内アナウンス|announcement on the train
+お昼前|just before lunch
+お気に入り|favourite
+子ども|child
+交じって|mixing in with (交じる)
+けっこう|quite a few
+ですよね|right?
+切り替えます|start afresh, switch (切り替える)
+会釈|a nod, a slight bow
+大事件|a big event
+皿洗い|washing up
+チャーハン|fried rice
+お店|shop, restaurant (polite)
+焦がした|burnt (焦がす)
+反省中|thinking about what I did wrong
+換気|airing a room
+焦がす|to burn
+カラメル|caramel
+うみねこ|Umineko, a stop by the sea. It means a kind of gull
+おまけ|a little extra for free
+窓側|window side
+抜こう|going to pull out (抜く)
+おとなりさん|the neighbour
+大冒険|great adventure
+懐|inside one’s coat
+カイロ|hand warmer
+装備|equipment
+んじゃ|isn’t it that
+途中駅|a station along the way
+なんか|somehow, something
+スタンプ|sticker in a chat
+テスト前|before a test
+眠っちゃ|眠っちゃだめ: mustn’t fall asleep
+ハンドル|steering wheel
+ぐにゃっ|with a wiggle
+抜けた|came out (抜ける)
+仲間入り|joining the group
+とうもろこし|corn
+混ざっちゃう|get mixed up (混ざる)
+何色|what colour
+紫|purple
+メロンソーダ|melon soda
+二駅|two stations
+天才|genius
+ばっちり|perfect
+お辞儀|bow
+あけまして|あけましておめでとうございます: Happy New Year
+おせち|New Year food in boxes
+恋しく|missing (恋しい)
+お餅|rice cake
+きなこ|roasted soybean flour
+しょうゆ|soy sauce
+いやな|unpleasant
+なくなって|going missing (なくなる)
+探し方|how to look for something
+百点|a hundred points
+一番線|platform one
+いす|chair
+三十センチ|thirty centimetres
+白菜|Chinese cabbage
+すく|おなかがすく: to get hungry
+夕日|setting sun
+みません|try? (みる)
+梅干し|pickled plum
+感想|what you thought of it
+すぎ|past, after
+そのあと|after that
+話したく|want to talk (話す)
+メロンパン|melon bread, a sweet bun
+記憶力|memory
+食べたく|want to eat (食べる)
+ほどけば|if you undo it (ほどく)
+がんばりました|worked hard (がんばる)
+二種類|two kinds
+友だち|friend
+振って|waving (振る)
+振り返します|wave back (振り返す)
+左側|left side
+トンネル|tunnel
+降りたくなかった|didn’t want to get off (降りる)
+五杯|five glasses
+におい|smell
+シチュー|stew
+しょうが|ginger
+載せます|put on top (載せる)
+ひだまり丼|Hidamari Bowl. 丼 is a bowl of rice with something on top
+朝日丼|Sunrise Bowl
+焼きはじめます|start grilling (焼きはじめる)
+親指|thumb
+百枚|a hundred (flat things)
+落ち葉|fallen leaves
+目覚まし時計|alarm clock
+新記録|new record
+ガタン|clunk
+かっこつけて|showing off, trying to look cool
+競走|a race
+つかまえました|caught (つかまえる)
+行きたがる|seems to want to go
+初夢|the first dream of the year
+二十回|twenty times
+アイスコーヒー|iced coffee
+百人|a hundred people
+一昨日|the day before yesterday
+おやすみ|good night
+各駅|every station, the local train
+かさ|umbrella
+えらい|good for you
+すきました|おなかがすきました: I’m hungry
+たまご|egg
+三センチ|three centimetres
+こもれび|Komorebi, a stop in the hills. It means sunlight through leaves
+お水|water
+がんばって|good luck, do your best
+カモメ|seagull
+がんばりましょう|let’s do our best
+ジャンプ|jump
+えへへ|hee hee
+だと|if it’s so, that it is
+おもち|rice cake
+いくつ|how many
+百歳|a hundred years old
+百回|a hundred times
+百一回|a hundred and one times
+五歳|five years old
+枕|pillow
+十個|ten (small things)
+卵焼き|rolled omelette
+かいた|drew, from かく
+二番|second verse
+何しろ|after all, you see
+だろう|surely, probably
+健脚|strong legs, being a good walker or runner
+楽しみ方|way of enjoying something
+独特|unique, all its own
+折り返し|turning back the way it came
+終着駅|the last station on a line
+定番|a standard, an old favourite
+日陰|shade
+渇く|to get dry, as in being thirsty
+しまいません|don’t end up doing. The しまう after て means something happens that you didn’t plan
+図鑑|an illustrated guide, as for plants or animals
+右手|right hand
+左手|left hand
+バニラ|vanilla
+田中さん|Tanaka, a name
+五十枚|fifty, for flat things like photos
+四十枚|forty, for flat things like photos
+かくえき|Kakueki, the name of this station. It means every station
+バイバイ|bye-bye
+おもしろい|interesting, good fun
+木さん|Mr or Ms Tree, a friendly way to call a tree
+駅長室|the stationmaster’s office
+メロン|melon

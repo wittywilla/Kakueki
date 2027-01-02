@@ -1,0 +1,170 @@
+// The first time you talk to each person at My Station. One set for N5 and N4, and one for N3 and above.
+// The format is explained in docs/CONTENT.md. People remember having met you, so these are only ever said once.
+
+@ mike-first | mike | N5, N4 | first
+> こんにちは 。 駅長[えきちょう] の ミケ です 。|Hello. I’m Mike, the stationmaster.
+- はじめまして 。 よろしく お願[ねが]いします 。|Nice to meet you.
+= こちらこそ 。 ここ は あなた の 駅[えき] です 。 いつでも 来[き]て ください 。|And you. This is your station. Come any time.
+- かわいい 帽子[ぼうし] です ね 。|That’s a cute hat.
+= ありがとう ございます 。 毎朝[まいあさ] 、 きれい に します 。|Thank you. I clean it every morning.
+
+@ penda-first | penda | N5, N4 | first
+> はじめまして 。 係長[かかりちょう] の ペン田[だ] です 。|How do you do? I’m Penda, the section chief.
+- お仕事[しごと] は 忙[いそが]しい です か 。|Are you busy at work?
+= 忙[いそが]しい です 。 でも 、 コーヒー が あります から 、 大丈夫[だいじょうぶ] です 。|I am. But there’s coffee, so I’ll be fine.
+- よろしく お願[ねが]いします 。|Nice to meet you.
+= よろしく お願[ねが]いします 。 あ 、 コーヒー が 冷[つめ]たい です …|Nice to meet you too. Oh, my coffee’s gone cold…
+
+@ ponkotsu-first | ponkotsu | N5, N4 | first
+> ピッ 。 ポンコツ 3号[ごう] です 。 切符[きっぷ] を 見[み]せて ください 。|Beep. I’m Ponkotsu No. 3. Please show me your ticket.
+- 切符[きっぷ] は ありません 。|I don’t have a ticket.
+= ピッ … 大丈夫[だいじょうぶ] です 。 私[わたし] も ありません 。|Beep… That’s fine. I don’t have one either.
+- はじめまして 。|Nice to meet you.
+= はじめまして 、 はじめまして 、 はじめまして 。 あ 、 三回[さんかい] 言[い]いました 。|Nice to meet you, nice to meet you, nice to meet you. Oh, I said it three times.
+
+@ maimai-first | maimai | N5, N4 | first
+> あ … こんにちは … 。 マイマイ … です 。|Oh… hello… I’m… Maimai.
+- ゆっくり で いい です よ 。|Take your time.
+= ありがとう 。 でも 、 私[わたし] は 急行[きゅうこう] が 好[す]き です 。|Thank you. But it’s express trains that I like.
+- どこ へ 行[い]きます か 。|Where are you going?
+= 急行[きゅうこう] に 乗[の]ります 。 駅[えき] は どこ でも いい です 。|I’m taking the express. Any station will do.
+
+@ mimi-first | mimi | N5, N4 | first
+> いらっしゃい ！ あ 、 はじめて です ね 。 私[わたし] は ミミ です 。|Welcome! Oh, you’re new here. I’m Mimi.
+- はじめまして 、 ミミさん 。|Nice to meet you, Mimi.
+= はじめまして ！ 私[わたし] の 耳[みみ] は 長[なが]い です 。 何[なん] でも 聞[き]こえます よ 。|Nice to meet you! My ears are long. I can hear everything, you know.
+- おいしい もの は あります か 。|Is there anything nice to eat?
+= あります よ ！ おにぎり が 一番[いちばん] おいしい です 。|There is! The rice balls are the best.
+
+@ kumada-first | kumada | N5, N4 | first
+> こんにちは 。 くまだ です 。 食[た]べる こと が 好[す]き です 。|Hello. I’m Kumada. I like eating.
+- 私[わたし] も 好[す]き です 。|So do I.
+= いい です ね 。 今度[こんど] 、 一緒[いっしょ] に 食[た]べましょう 。|That’s good. Let’s eat together some time.
+- その 服[ふく] 、 すてき です ね 。|I love what you’re wearing.
+= 自分[じぶん] で 作[つく]りました 。 ちょっと 大[おお]きい です けど 。|I made it myself. It’s a bit big, though.
+
+@ akari-first | akari | N5, N4 | first
+> こんにちは 。 運転士[うんてんし] の アカリ です 。|Hello. I’m Akari. I drive the trains.
+- いつも ありがとう ございます 。|Thank you for driving us.
+= どういたしまして 。 今日[きょう] も ゆっくり 、 安全[あんぜん] に 行[い]きます 。|You’re welcome. Slow and safe, same as always.
+- かっこいい です ね 。|That’s so cool.
+= え 、 本当[ほんとう] です か 。 うれしい です 。|Oh, really? That’s made me happy.
+
+@ sato-first | sato | N5, N4 | first
+> はじめまして 、 佐藤[さとう] です 。 毎朝[まいあさ] 、 この 駅[えき] に 来[き]ます 。|How do you do? I’m Satō. I come to this station every morning.
+- 会社[かいしゃ] へ 行[い]きます か 。|Do you go to an office?
+= はい 。 でも 、 朝[あさ] は 眠[ねむ]い です ね 。|Yes. Mornings make me sleepy, though.
+- よろしく お願[ねが]いします 。|Nice to meet you.
+= こちらこそ 。 また 朝[あさ] に 会[あ]いましょう 。|Likewise. See you some morning.
+
+@ nao-first | nao | N5, N4 | first
+> こんにちは 。 食堂[しょくどう] 「 ひだまり 」 の ナオ です 。|Hello. I’m Nao, from the diner. It’s called Hidamari.
+- どんな 料理[りょうり] が あります か 。|What kind of food do you have?
+= 魚[さかな] も 、 カレー も 、 みそ汁[しる] も あります よ 。|There’s fish, and curry, and miso soup.
+- いい 名前[なまえ] です ね 。|That’s a nice name for it.
+= 暖[あたた]かい 所[ところ] 、 と いう 意味[いみ] です 。|It means a warm, sunny spot.
+
+@ haruko-first | haruko | N5, N4 | first
+> はじめまして 。 はるこ です 。 本[ほん] を 読[よ]む こと と 、 電車[でんしゃ] に 乗[の]る こと が 好[す]き です 。|Nice to meet you. I’m Haruko. I like reading books and riding trains.
+- どこ へ 行[い]きます か 。|Where do you go?
+= 終点[しゅうてん] です 。 いつも 、 一番[いちばん] 遠[とお]い 駅[えき] まで 乗[の]ります 。|The end of the line. I always ride to the farthest station.
+- 私[わたし] も 電車[でんしゃ] が 好[す]き です 。|I like trains too.
+= よかった 。 今度[こんど] 、 一緒[いっしょ] に 乗[の]りましょう 。|I’m glad. Let’s take one together sometime.
+
+@ haru-first | haru | N5, N4 | first
+> あ 、 どうも 。 ハル です 。 学生[がくせい] です 。|Oh, hi. I’m Haru. I’m a student.
+- 何[なに] を 聞[き]いて います か 。|What are you listening to?
+= 雨[あめ] の 音[おと] です 。 とても いい です よ 。|The sound of rain. It’s really good.
+- 私[わたし] も 学生[がくせい] です 。|I’m a student too.
+= 本当[ほんとう] ？ じゃあ 、 一緒[いっしょ] です ね 。|Really? That makes two of us, then.
+
+@ sora-first | sora | N5, N4 | first
+> こんにちは ！ ソラ です ！ 七歳[ななさい] です ！|Hello! I’m Sora! I’m seven!
+- こんにちは 。 元気[げんき] です ね 。|Hello. You’re full of energy.
+= うん ！ 今日[きょう] 、 電車[でんしゃ] を 五[いつ]つ 見[み]ました ！|Yep! I saw five trains today!
+- 電車[でんしゃ] が 好[す]き です か 。|Do you like trains?
+= 大好[だいす]き ！ 大[おお]きい から ！|I love them! Because they’re big!
+
+@ mike-first3 | mike | N3, N2, N1 | first
+> ようこそ 。 駅長[えきちょう] の ミケ です 。 迷[まよ]った 時[とき] は 、 帽子[ぼうし] を 目印[めじるし] に して ください 。|Welcome. I’m Mike, the stationmaster. If you ever get lost, look for the hat.
+- すてき な 駅[えき] です ね 。 よく 来[く]る こと に します 。|What a lovely station. I think I’ll come here often.
+= うれしい です 。 何[なに] も しなくて も 、 座[すわ]って いる だけ で 大歓迎[だいかんげい] です よ 。|I’m so glad. You don’t have to do anything here. Just sitting is more than welcome.
+- 駅長[えきちょう]さん の 一日[いちにち] って 、 どんな 感[かん]じ です か 。|What’s a stationmaster’s day like?
+= 電車[でんしゃ] を 見送[みおく]って 、 掃除[そうじ] を して 、 昼寝[ひるね] を します 。 昼寝[ひるね] も 仕事[しごと] の うち です 。|I see the trains off, I sweep, and I take a nap. The nap is part of the job.
+
+@ penda-first3 | penda | N3, N2, N1 | first
+> どうも 、 係長[かかりちょう] の ペン田[だ] です 。 ご覧[らん] の とおり 、 少々[しょうしょう] 疲[つか]れて おります 。|Hello. Penda, section chief. As you can see, I’m a little tired.
+- お疲[つか]れさま です 。 無理[むり] しないで ください ね 。|You must be worn out. Don’t overdo it.
+= ありがとう ございます 。 その 一言[ひとこと] で 、 あと 三枚[さんまい] は 書類[しょるい] が 読[よ]めます 。|Thank you. Those few words will get me through three more documents.
+- そんな 時[とき] は 、 空[そら] でも 見[み]ましょう よ 。|When you feel like that, try looking at the sky.
+= 空[そら] です か 。 飛[と]べない 鳥[とり] に は 、 なかなか 複雑[ふくざつ] です 。|The sky? For a bird who can’t fly, that’s rather complicated.
+
+@ ponkotsu-first3 | ponkotsu | N3, N2, N1 | first
+> ピッ 。 初対面[しょたいめん] の お客[きゃく]さま を 確認[かくにん] しました 。 ポンコツ 3号[ごう] 、 最新型[さいしんがた] です 。|Beep. First-time visitor detected. I’m Ponkotsu No. 3, the latest model.
+- 最新型[さいしんがた] って 、 いつ の です か 。|The latest as of when?
+= 昭和[しょうわ] です 。 … 今[いま] も 昭和[しょうわ] です よね ？|The Shōwa era. …It is still the Shōwa era, isn’t it?
+- よろしく お願[ねが]いします 。 頼[たよ]り に して います 。|Nice to meet you. I’ll be relying on you.
+= 頼[たよ]り に … ！ 部品[ぶひん] が 一[ひと]つ 、 うれしくて 外[はず]れました 。|Relying on me…! I was so happy that a part just fell off.
+
+@ maimai-first3 | maimai | N3, N2, N1 | first
+> あ 、 はじめまして … 。 マイマイ です 。 急[いそ]いで いる ので 、 手短[てみじか] に … お話[はな]し します 。|Oh, nice to meet you… I’m Maimai. I’m in a hurry, so I’ll… keep this… short.
+- どちら へ お急[いそ]ぎ です か 。|Where are you hurrying to?
+= あちら の ベンチ です 。 昼[ひる] まで に は 着[つ]く つもり です 。|That bench over there. I mean to get there by lunchtime.
+- 急[いそ]がなくて も 、 電車[でんしゃ] は また 来[き]ます よ 。|There’s no rush. There’ll be another train.
+= そう な んです 。 次[つぎ] が ある って 、 いい 言葉[ことば] です よ ね 。|That’s true. “There’s always the next one.” Lovely words, aren’t they?
+
+@ mimi-first3 | mimi | N3, N2, N1 | first
+> いらっしゃい ！ 売店[ばいてん] の ミミ です 。 あなた の 足音[あしおと] 、 階段[かいだん] の 下[した] から 聞[き]こえて た よ 。|Hi there! I’m Mimi, from the kiosk. I could hear your footsteps from the bottom of the stairs.
+- 耳[みみ] が いい んです ね 。|You’ve got good ears.
+= 良[よ]すぎて 困[こま]る くらい 。 内緒話[ないしょばなし] は 、 三駅[さんえき] 先[さき] で して ね 。|Almost too good. If you’ve got a secret, tell it three stations away.
+- おすすめ は 何[なん] です か 。|What do you recommend?
+= 朝[あさ] なら おにぎり 。 昼[ひる] も おにぎり 。 迷[まよ]ったら 、 おにぎり ！|In the morning, a rice ball. At lunch, a rice ball. If in doubt, a rice ball!
+
+@ kumada-first3 | kumada | N3, N2, N1 | first
+> ああ 、 どうも 。 くまだ です 。 編[あ]み物[もの] を して いる と 、 つい 時間[じかん] を 忘[わす]れて しまって 。|Ah, hello. I’m Kumada. When I’m knitting, I tend to lose track of time.
+- 何[なに] を 編[あ]んで いる んです か 。|What are you knitting?
+= マフラー の はず だった んです が 、 長[なが]く なりすぎて 、 もう 線路[せんろ] みたい です 。|It was supposed to be a scarf, but it’s got so long that it’s more like a railway line.
+- 邪魔[じゃま] して しまいました か 。|Am I interrupting?
+= いえいえ 。 ちょうど おやつ に する 理由[りゆう] を 探[さが]して いた ところ です 。|Not at all. I was just looking for an excuse to have a snack.
+
+@ akari-first3 | akari | N3, N2, N1 | first
+> こんにちは 。 各駅停車[かくえきていしゃ] の 運転士[うんてんし] を して いる アカリ です 。|Hello. I’m Akari. I drive the train that stops at every station.
+- 運転[うんてん] で 一番[いちばん] 難[むずか]しい こと は 何[なん] です か 。|What’s the hardest part of driving?
+= 止[と]まる こと です 。 目標[もくひょう] は 、 いつも 十[じっ]センチ 以内[いない] 。|Stopping. I always aim to be within ten centimetres.
+- いつも 乗[の]って います 。 ありがとう ございます 。|I’m always on your train. Thank you.
+= そう 言[い]って もらえる と 、 早起[はやお]き した かい が あります 。|Hearing that makes getting up early worth it.
+
+@ sato-first3 | sato | N3, N2, N1 | first
+> おはよう … じゃ なくて 、 はじめまして 。 佐藤[さとう] です 。 すみません 、 会社員[かいしゃいん] の 癖[くせ] で 。|Good morning… I mean, nice to meet you. I’m Satō. Sorry, it’s an office worker’s habit.
+- 毎日[まいにち] 、 通勤[つうきん] です か 。|Do you commute every day?
+= ええ 。 十年[じゅうねん] 同[おな]じ 電車[でんしゃ] です 。 席[せき] より 、 つり革[かわ] の 方[ほう] が 落[お]ち着[つ]きます 。|Yes, on the same train for ten years. I feel more at home holding a strap than in a seat.
+- こちらこそ 、 はじめまして 。|Nice to meet you too.
+= 駅前[えきまえ] の 食堂[しょくどう] は もう 行[い]きました か 。 身内[みうち] びいき です が 、 おいしい です よ 。|Have you been to the diner out front yet? I’m biased, since it’s family, but it’s good.
+
+@ nao-first3 | nao | N3, N2, N1 | first
+> いらっしゃい 。 「 ひだまり 」 の ナオ です 。 今[いま] は 、 ちょっと 外[そと] の 空気[くうき] を 吸[す]い に ね 。|Hello there. I’m Nao, from Hidamari. Just out for a bit of fresh air.
+- 料理[りょうり] は どこ で 習[なら]った んです か 。|Where did you learn to cook?
+= 祖母[そぼ] の 台所[だいどころ] です 。 今[いま] でも 味見[あじみ] の たび に 、 声[こえ] が 聞[き]こえて きます 。|In my grandmother’s kitchen. I still hear that voice every time I taste something.
+- 今日[きょう] の 定食[ていしょく] は 何[なん] です か 。|What’s the set meal today?
+= 魚[さかな] か な 。 佐藤[さとう]さん が 食[た]べたい と 言[い]って いた ので 。 あ 、 うち の パートナー です 。|Fish, I think. Satō said it sounded good. That’s my partner.
+
+@ haruko-first3 | haruko | N3, N2, N1 | first
+> こんにちは 。 はるこ です 。 推理小説[すいりしょうせつ] と 、 終点[しゅうてん] まで 乗[の]る 電車[でんしゃ] が 好[す]き です 。|Hello. I’m Haruko. I like mystery novels, and riding trains to the end of the line.
+- 終点[しゅうてん] に は 、 何[なに] が あります か 。|What’s at the end of the line?
+= 静[しず]か な ホーム と 、 帰[かえ]り の 電車[でんしゃ] です 。 本[ほん] を 一冊[いっさつ] 読[よ]む に は ちょうど いい です よ 。|A quiet platform, and the train back. It’s just right for finishing a book.
+- これから よろしく お願[ねが]いします 。|I hope we’ll see each other again.
+= こちらこそ 。 この 辺[へん] の 木[き] や 花[はな] の こと も 、 よかったら 聞[き]いて ください 。|So do I. Ask me about the trees and flowers around here too, if you like.
+
+@ haru-first3 | haru | N3, N2, N1 | first
+> あ 、 すみません 、 聞[き]こえて なかった 。 ハル です 。 これ 、 音[おと] が 良[よ]すぎて 。|Oh, sorry, I didn’t hear you. I’m Haru. These headphones are a bit too good.
+- 何[なに] を 聞[き]いて いた んです か 。|What were you listening to?
+= 雨[あめ] の 音[おと] です 。 晴[は]れ の 日[ひ] に 聞[き]く の が 、 一番[いちばん] ぜいたく な んです よ 。|The sound of rain. Listening to it on a sunny day is the height of luxury.
+- 邪魔[じゃま] して ごめんなさい 。|Sorry to disturb you.
+= 全然[ぜんぜん] 。 ちょうど 、 誰[だれ]か と 話[はな]したい 気分[きぶん] でした 。|Not at all. I was just in the mood to talk to someone.
+
+@ sora-first3 | sora | N3, N2, N1 | first
+> ねえねえ 、 白[しろ]い 線[せん] だけ 踏[ふ]んで 歩[ある]ける ？ ソラ は できる よ ！|Hey, hey, can you walk on just the white lines? I can! I’m Sora!
+- すごい ね 。 やって みよう か な 。|Wow. Maybe I’ll try it.
+= 落[お]ちたら 、 下[した] は 海[うみ] だ から ね 。 でも 、 ワニ は 優[やさ]しい から 大丈夫[だいじょうぶ] 。|If you fall off, it’s the sea down there. But don’t worry, the crocodiles are nice.
+- 電車[でんしゃ] が 来[く]る 所[ところ] で は 、 やらないで ね 。|Just don’t do it where the trains come.
+= 分[わ]かってる ！ ミケ駅長[えきちょう] と 約束[やくそく] した もん 。|I know! I promised Mike.
