@@ -4,6 +4,11 @@ New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gi
 
 It was going to be called *Where Is It?*, but どこ？ is the title of a well-known series of Japanese picture books.
 
+Watch: in order
+After: big-bench
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Where is everything? You can see it. Yamada can't.
 
 One morning in the life of Yamada, who is late for work. The glasses are on Yamada's head, the phone is at Yamada's ear, and Mike has been asleep in the bag since breakfast. At the station there's nobody at all, because it's Sunday.

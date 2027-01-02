@@ -178,9 +178,9 @@ boss 210 happy by=walk in=.6 down,hold hold=x0oilcan,r
 * wait .5
 [street wide time=night] Inoue kneels down. One drop of oil falls on one little wheel. Ponkotsu's eyes go wide.
 ponkotsu 136 plain lcd=…
-boss 238 happy pose=kneel down,hold hold=x0oilcan,r face=-1 wear=apron
+boss 240 happy pose=kneel low,down hold=x0oilcan,l face=-1 wear=apron
 * wait .5
-+ x0drop 178 152 130 id=d
++ x0drop 180 130 110 id=d
 * move d 158 184 in=.7
 * sound water-drops
 * hide d

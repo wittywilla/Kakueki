@@ -2,6 +2,11 @@
 
 New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gives away the ending.**
 
+Watch: in order
+After: hello-mike
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Why does the old man only ever buy what Yu is standing on?
 
 Yu keeps a shop, and is so small that nobody can see them over the counter without something to stand on. A tall, stern old man comes in every day. He says いいえ to an orange, a kettle, a daruma doll and a rocket. Then he points at the wooden box under Yu's feet, and says はい.

@@ -2,6 +2,11 @@
 
 New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gives away the ending.**
 
+Watch: in order
+After: yes-no
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Why is Mike's number never right?
 
 Mike counts fish, then ducks, then friends playing hide and seek. There's always one too few or one too many, because a small gray kitten keeps slipping in to be counted. It wants to be part of something.

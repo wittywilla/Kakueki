@@ -118,7 +118,7 @@ mike 250 happy pat,down
 haru 40 happy pose=floor k=.85
 maimai 142 happy k=.8
 mike 206 happy k=.85
-boss 286 laugh hold,down hold=bread,l,58 from=right by=walk in=1.4 feet=slippers
+boss 286 laugh out,down hold=bread,l,58 from=right by=walk in=1.4 feet=slippers
 ヤマダ> みんな 、 いた ！ | {いた Found} (you) {みんな all}!
 ハル> ヤマダ さん ！ | {ヤマダ Yamada}!
 &= oops | … しごと … | ...Work... | いない is "not here", for people and animals. Nobody was at the office, either. Yamada had gone to look.

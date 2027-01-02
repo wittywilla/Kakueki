@@ -2,6 +2,11 @@
 
 New to Japanese. Season 1 has 4 episodes, about two minutes each. It's the last of the ten series. **This page gives away the ending.**
 
+Watch: in order
+After: i-like-it
+
+It uses words from all nine series before it. Nini comes from *One, Two, Cat*, and Oki from *Yes! No!*
+
 **The question:** Who looks after the one who looks after the station?
 
 Mike and Nini say good night to every light, the clock, the bench and a drinks machine. One lamp is afraid of the dark, and Haru has missed the last train. In the morning Mike is the one who's asleep, and everybody who was ever greeted on this platform tiptoes past.

@@ -2,6 +2,11 @@
 
 New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gives away the ending.**
 
+Watch: in order
+After: here-you-are
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Why can't the chameleon hide?
 
 Iro lives in an art museum and tries to match the pictures, always one too late. Sakai, the night guard, sees everything and is afraid of the dark. Iro's colors were never about the pictures: they show how Iro feels.

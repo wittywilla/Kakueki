@@ -127,7 +127,7 @@ add('x0appletreeone', tree(heartApple(-26, -74, .9)), [66, 150]);
 add('x0can', p('M-16-22h28v22h-28z', '#8FB3D9', 2.4) + p('M12-12l16-12l4 5l-20 16z', '#8FB3D9', 2.2) + L('M26-28l10 9', 3) + L('M-12-22q12-14 22 0M-16-18q-12 2-10 10q2 6 10 4', 3), [34, 31], [-20, 3, 85, 0]);
 add('x0glove', p('M-12 0v-16q0-5 4-5t4 5v-5q1-5 5-4t4 5v5q1-4 5-3t3 5v13z', '#D5DAE0', 2.2) + b(-13, -4, 26, 7, '#8FB3D9', 2, 2) + p('M-12-8q-8-3-9-8q3-5 9 1z', '#D5DAE0', 2), [20, 27], [0, 0, 90, 0]);
 // More for Here You Are, Thank You: a hat that somebody sat on, an empty pudding cup, a thirsty plant and a present.
-add('x0hatflat', o(0, -5, 40, 6, '#F3DDA4', 2.4) + p('M-20-7q2-9 20-8q18-1 20 8q-20 5-40 0z', '#F3DDA4', 2.2) + L('M-14-10l8 3M4-13l6 5M14-9l-5 2', 1.6) + L('M-20-7q20 5 40 0', 3.6), [41, 17], [34, -5, 78, 0]);
+add('x0hatflat', o(0, -5, 40, 6, '#F3DDA4', 2.4) + p('M-20-7q2-9 20-8q18-1 20 8q-20 5-40 0z', '#F3DDA4', 2.2) + L('M-14-10l8 3M4-13l6 5M14-9l-5 2', 1.6) + L('M-20-7q20 5 40 0', 3.6), [41, 5], [34, -5, 78, 0]);
 // Water on its way from a can: straight down from a spout at y=-100, or in a small arc from a can that stands on the ground.
 const drops = (...d) => d.map(([x, y]) => p(`M${x} ${y - 8}q5 7 0 9q-5-2 0-9z`, '#6DB8E0', 1.4)).join('');
 add('x0stream', L('M-4-100q-3 40-5 66M0-100q0 44 1 76M4-100q4 40 7 62', 3, '#6DB8E0') + drops([-7, -18], [2, -8], [12, -22], [-14, -4], [15, -4]), [20, 102]);
@@ -175,7 +175,7 @@ const noodles = L('M-15-20q5-4 9 0t9 0M-9-18q5-4 9 0t9 0', 2, '#F3D68A') + o(12,
 add('x0noodles', bowl('#C98A4B', noodles + wisp), [25, 54], [0, -8, 90, 0]);
 add('x0emptybowl', bowl('#FFF6E2'), [25, 27], [0, -8, 90, 0]);
 add('x0hotnoodles', bowl('#E5322B', noodles + wisp + [[-4, -24, 20], [6, -25, -30]].map(([x, y, r]) => at(x, y, 1, p('M-6 0q6-5 12 1q-6 3-12-1z', '#FF5B3F', 1.3) + L('M6 1l3-2', 1.6, '#4F8F47'), r)).join('')), [25, 54], [0, -8, 90, 0]);
-add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 64], [0, -8, 90, 0]);
+add('x0strangebowl', bowl('#8F7BB5', noodles + p('M-12-22q-1-12 7-14q2-7 7-3q8 1 6 9q5 3 1 9q-10 5-21-1z', '#F6A5B8', 1.8) + p('M10-24l14-26l3 2l-12 26z', '#8FB3D9', 1.6) + o(-16, -26, 4, 4, '#E5483F', 1.5) + L('M-4-42q-4-6 2-10t0-10', 1.8, '#7A9A4E')), [28, 27], [0, -8, 90, 0]);
 // Shaved ice, in a glass dish.
 add('x0ice', p('M-16-20h32q-2 12-11 15v3h6v2h-22v-2h6v-3q-9-3-11-15z', '#DDF0F8', 2.2) + p('M-17-20q1-10 7-12q1-10 10-11q9 1 10 11q6 2 7 12z', W, 2.2) + p('M-12-29q3-13 12-14q9 1 12 14q-4 5-8 1q-4 5-8 0q-4 4-8-1z', '#E5483F', 1.6) + L('M12-34l12-12', 2.6) + o(25, -47, 3, 4, '#DCE6EE', 1.6), [29, 52], [-14, -2, 90, 0]);
 add('x0pepper', p('M-4-26q10-4 12 4q4 14-12 24q-3 1-2-2q6-10 0-18q-3-6 2-8z', '#E5322B', 2.2) + L('M1-26q-1-7 5-9', 3, '#4F8F47'), [14, 38]);

@@ -2,6 +2,11 @@
 
 New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gives away the ending.**
 
+Watch: in order
+After: one-two-cat
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Will Maimai ever get a piece of the apple?
 
 One apple is passed from hand to hand until it comes back to the one who gave it away. Maimai, always late, misses it, and plants the last seed. Everybody secretly waters it, and years later the one apple on the tree falls on Maimai.

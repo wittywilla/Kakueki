@@ -4,6 +4,11 @@ New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gi
 
 It was going to be called *I Like It*, but すき is already the title of more than one picture book.
 
+Watch: in order
+After: its-gone
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Will Chun say it?
 
 Two sparrows on a wire, and one short word. Each season Chun gets as far as す … and says something else that begins with the same sound. In winter Piko is gone, and comes back with a scarf that's long enough for two.

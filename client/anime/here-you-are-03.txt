@@ -22,13 +22,13 @@
 % あ … | Oh...
 [park wide] The bench in the park. The sun hat is still lying on it. Haru comes along with a pudding, looking up at the sky.
 * noise birds
-+ bench 110 160 100 back
-+ hat 110 158 70 id=hat back
++ bench 136 160 100 back
++ hat 136 158 70 id=hat back
 haru 250 happy down,front hold=pudding,r from=right by=walk in=1.4
-haru 180 happy by=walk in=.7
-haru 110 happy pose=sit hold=none down,down
+haru 200 happy by=walk in=.7
+haru 136 happy pose=sit hold=none down,down
 * hide hat
-+ pudding 62 150 60 id=pud
++ pudding 88 150 60 id=pud
 * sound squeak
 ! グシャ
 * wait .6
@@ -38,11 +38,11 @@ haru shock
 ハル> … あっ … | ...{あっ Oh}...
 [park wide] Haru has stood up. The hat on the bench is completely flat. Mimi stands in front of it, and doesn't say a word.
 * sound sad-sting
-+ bench 110 160 100 back
-+ x0hatflat 110 166 90 back
-+ pudding 62 150 60
-haru 200 sweat
-mimi 290 shock
++ bench 126 160 100 back
++ x0hatflat 126 166 90 back
++ pudding 78 150 60
+haru 212 sweat
+mimi 296 shock
 * mark flat
 * wait 1
 ハル> … あ … | ...{あ Um}...
@@ -152,7 +152,7 @@ mimi cry
 [park wide time=evening cut=iris] Evening. Mimi and Haru walk home together, sharing one pudding. Haru is carrying the flat hat.
 * noise evening
 mimi 110 happy down,front hold=pudding,r
-haru 200 happy down,hold hold=x0hatflat,r
+haru 200 happy front,front hold=x0hatflat,both
 mimi offL by=walk in=2 wait=no
 haru offL by=walk in=2.4
 * wait .5

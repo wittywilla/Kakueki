@@ -4,6 +4,11 @@ New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gi
 
 The series was going to be called *Big and Small*, but おおきい ちいさい is already the title of two Japanese picture books, and there's a picture book series about an elephant and a mouse. Our story, bench and title are our own.
 
+Watch: in order
+After: delicious
+
+The story stands on its own, but it uses words from the series before it.
+
 **The question:** Can an elephant and a mouse share a bench?
 
 A mouse's bench on a hill breaks under an elephant. They build new ones, too big and too small. In the end the small bench goes on top of the big one, and both of them can see the sea.

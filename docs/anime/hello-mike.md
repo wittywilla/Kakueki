@@ -2,6 +2,10 @@
 
 New to Japanese. Season 1 has 4 episodes, about two minutes each. **This page gives away the ending.**
 
+Watch: in order
+
+It's the first of the ten series for people new to Japanese, so nothing comes before it.
+
 **The question:** Who's behind the newspaper, and why don't they ever say hello?
 
 Mike the station cat says hello to everybody on the platform, and everybody says hello back. Only the person on the far bench, behind a wide open newspaper, never answers. Mike keeps trying: with the right word for the time of day, with a scarf, with tea, with an orange. It's a bear, and it has been asleep since autumn.
