@@ -6,7 +6,8 @@ position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--s
 @media(prefers-color-scheme:dark){:root:not([data-theme=light]) .dio{--sky1:#17284B;--sky2:#3C5386;--orb:#F6EFD0;--cloud:#4A5C90;--far:#4B6397;--snow:#C9D6F2;--hill:#2F4B5E;--near:#223B49;--sand:#3A4660;--sea:#2B4A7A;--pink:#A9688A;--leaf:#2F6A60;--pine:#245548;--trunk:#5A4650;--w1:#565B90;--w2:#4B5184;--r1:#8C5878;--r2:#4F6FA8;--r3:#6F5AA0;--win:#FFDF8E;--t1:#34406F;--pole:#6E7699;--red:#B5566A;--door:#6B5560;--platc:#3B3F6B;--plate:#2F3359;--bed:#3E4068;--glass:#FFDF8E}}
 .dio-far,.dio-near{position:absolute;left:0;bottom:var(--ground,0px);height:var(--land,120px);width:auto;max-width:none;display:block;pointer-events:none}
 .dio-orb{position:absolute;top:14%;right:16%;width:28px;height:28px;border-radius:50%;background:var(--orb);box-shadow:0 0 0 9px #FFD87342;box-shadow:0 0 0 9px color-mix(in srgb,var(--orb) 26%,transparent)}
-.dio-clouds{position:absolute;inset:0 0 auto;width:100%;height:min(110px,72%);fill:var(--cloud);opacity:.92;pointer-events:none}
+/* the sun is 1370 of the 7200 from the clouds' right end, in the widest gap */
+.dio-clouds{position:absolute;top:0;right:calc(16% + 14px);width:auto;max-width:none;aspect-ratio:7200/110;transform:translateX(19.03%);height:min(110px,72%);fill:var(--cloud);opacity:.92;pointer-events:none}
 .dio-drift{animation:dio-drift 70s ease-in-out infinite alternate}@keyframes dio-drift{from{transform:translateX(-36px)}to{transform:translateX(36px)}}
 .dio.asleep *{animation-play-state:paused!important}
 .d-far{fill:var(--far)}.d-snow{fill:var(--snow)}.d-hill{fill:var(--hill)}.d-near{fill:var(--near)}.d-sand{fill:var(--sand)}.d-sea{fill:var(--sea)}.d-foam{fill:var(--snow);opacity:.6}.d-pink{fill:var(--pink)}.d-leaf{fill:var(--leaf)}.d-pine{fill:var(--pine)}.d-trunk{fill:var(--trunk)}
@@ -38,7 +39,7 @@ position:relative;overflow:hidden;background:linear-gradient(var(--sky1),var(--s
 
 /* a lesson: the train crosses the view as the answers come in */
 .band{--p:0;position:relative;flex:1;min-width:0;height:56px;border-radius:18px;overflow:hidden;border:2px solid var(--edge);container-type:inline-size}
-.dio-ride{position:absolute;inset:0;--ground:9px;--land:56px}.dio-ride .dio-drift{animation:none}.dio-ride .dio-orb{width:16px;height:16px;top:9px;box-shadow:0 0 0 5px #FFD87342;box-shadow:0 0 0 5px color-mix(in srgb,var(--orb) 26%,transparent)}.dio-ride .dio-clouds{height:44px}
+.dio-ride{position:absolute;inset:0;--ground:9px;--land:56px}.dio-ride .dio-drift{animation:none}.dio-ride .dio-orb{width:16px;height:16px;top:9px;box-shadow:0 0 0 5px #FFD87342;box-shadow:0 0 0 5px color-mix(in srgb,var(--orb) 26%,transparent)}.dio-ride .dio-clouds{right:calc(16% + 8px);height:44px}
 .dio-ride .dio-far{transform:translateX(calc(var(--p)*-150px));transition:transform .7s cubic-bezier(.3,0,.2,1)}.dio-ride .dio-near{transform:translateX(calc(var(--p)*-520px));transition:transform .7s cubic-bezier(.3,0,.2,1)}
 .band-rail{position:absolute;inset:auto 0 0;height:9px;background:linear-gradient(#8E99A3 0 3px,#0000 3px),repeating-linear-gradient(90deg,#7B5B4C 0 6px,#0000 6px 15px),var(--bed)}
 .band-rail::after{content:"";position:absolute;inset:auto 0 0;height:4px;background:var(--amber);transform-origin:left;transform:scaleX(var(--p));transition:transform .7s cubic-bezier(.3,0,.2,1)}
