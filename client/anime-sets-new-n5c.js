@@ -140,3 +140,16 @@ N5C_PLACES.xn5cpane = () => all('#F3E4C8') + many(16, i => L(`M-60 ${-50 + i * 2
 N5C_PROPS.xn5csill = potted(98, 149, 1.15, '#F7A8BC') + potted(242, 149, 1.15, '#B99BD8', 2); N5C_DIMS.xn5csill = [170, 100];
 // A black umbrella, open, with its handle pushed into the ground.
 add('xn5cumbrella', L('M0-4V-66', 5) + L('M0-4V-66', 2.2, DARKWOOD) + p('M-48-46q4-34 48-36 44 2 48 36-8-7-16 0-8-7-16 0-8-7-16 0-8-7-16 0-8-7-16 0-8-7-16 0z', '#3D3B4A', 2.6) + L('M0-82v-8M-16-46q3-26 16-36q13 10 16 36', 1.8, '#5F5C70') + p('M-12 1q3-6 12-6t12 6z', '#9C7350', 1.6), [50, 92]);
+// Umbrellas that are being carried, and what Ms. Hayashi's looks like from underneath.
+const brolly = (c, edge) => L('M0 8V-90', 5) + L('M0 8V-90', 2.2, DARKWOOD) + L('M0 8q0 8-8 7', 4) + `<g transform="translate(0 -16)">` + p('M-50-66q4-36 50-38 46 2 50 38-8-6-17 0-8-6-16 0-8-6-17 0-8-6-17 0-8-6-16 0-8-6-17 0z', c, 2.6) + L('M0-104v-7M-17-66q3-26 17-37q14 11 17 37', 1.8, edge) + '</g>';
+add('xn5cyellowup', brolly('#FFD34D', '#D9A521'), [52, 128], [0, 0, 90, 0]);
+add('xn5cnavyup', brolly('#4B6A94', '#31486A'), [52, 128], [0, 0, 90, 0]);
+add('xn5cblackup', brolly('#3D3B4A', '#5F5C70'), [52, 128], [0, 0, 90, 0]);
+add('xn5cunderneath', o(0, 0, 92, 88, '#3D3B4A', 3) + o(0, 0, 84, 80, '#F9D5DC', 1.6) + many(8, i => `<g transform="rotate(${i * 45})">${L('M0 0V-82', 2.4, '#8D8A9C')}</g>`) + many(16, i => at(Math.cos(i * .393 + .2) * (i % 2 ? 62 : 36), Math.sin(i * .393 + .2) * (i % 2 ? 60 : 34), .6, many(5, j => `<g transform="rotate(${j * 72})">${o(0, -7, 5, 6, i % 3 ? '#E8708C' : '#FFFFFF', 1.4)}</g>`) + o(0, 0, 4, 4, YELLOW, 1.2))) + o(0, 0, 7, 7, DARKWOOD, 2.6), [96, 92]);
+add('xn5cshopping', p('M-15-4h30l-3 32h-24z', '#F2EAD8', 2.2) + L('M-9-4q0-12 9-12t9 12', 2.4) + p('M-8-4q-4-14 2-22q5 9 3 22z', GREEN, 1.6) + p('M4-4l9-22 4 2-7 20z', '#F7FBFF', 1.6), [18, 30], [0, -14, 90, 0]);
+// A sunflower of about two months: four leaves, no bud yet.
+add('xn5cyoung', MOUND + L('M0-5Q2-22 0-38', 5) + L('M0-5Q2-22 0-38', 2.8, DEEP) + leafy(1, -18, 1, .75) + leafy(1, -24, -1, .75) + leafy(0, -37, 1, .62) + leafy(0, -37, -1, .62), [26, 52]);
+add('xn5ccan', p('M-14-6h28v24h-28z', '#7FB0C8', 2.4) + L('M-14 12L-32-8M-36-4l8-8', 4) + L('M-10-6q10-18 20 0', 3) , [38, 20], [0, -15, 90, 0]);
+// The ground on a wet day, and nothing but gray sky.
+N5C_PLACES.xn5csoilwet = () => all('#C3D0D9') + flat(-60, 60, 460, 200, '#8F6C4B') + L('M-60 60H400', 2.2) + p('M-60 60q40-14 90-4t90-3t100 2t180-2v10H-60z', '#6FA35F', 1.8) + many(14, i => L(`M${(i * 61) % 380 - 20} ${88 + (i * 37) % 104}q8-4 18 0`, 1.6, '#7A5A3C'));
+N5C_PLACES.xn5cgrey = () => all('#C3D0D9');

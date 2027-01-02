@@ -156,7 +156,7 @@ gran sweat
 [xn5cflowers wide time=night] Ms. Hayashi's room, in the dark. She holds three cups of ice cream. Sora holds the snowman on its plate.
 * noise none
 kid 110 sad hold=xn5cdrip,both,90
-gran 240 sweat down,hold hold=xn5cicecups,l
+gran 240 sweat hold,down hold=xn5cicecups,l
 * sound drop
 林さん> アイスクリーム が 三[みっ]つ あります=ある 。 これ も 、 溶[と]けます=溶ける 。 | I have three ice creams. They'll melt, too.
 * wait .5
@@ -299,7 +299,7 @@ jii 156 plain pose=crouch face=-1
 * wait 1.4
 jii plain pose=none
 * wait .6
-[xn5cpane close time=night] The window upstairs, close up. Ms. Hayashi looks down between the curtains, and smiles.
+[xn5cpane close time=night] The window upstairs, close up. Ms. Hayashi looks down between the curtains.
 * noise evening
 + xn5cpeek 170 150 330
 + xn5csill 0 0 100
