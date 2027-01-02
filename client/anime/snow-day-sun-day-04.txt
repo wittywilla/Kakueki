@@ -168,7 +168,7 @@ gran 140 proud hold,down hold=xn5cyellowup,l,70 from=left by=walk in=2
 * wait 1
 北さん> … 林[はやし]さん 、 傘[かさ] が 小[ちい]さい です よ 。 | ...Ms. Hayashi, that's a very small umbrella.
 gran plain
-林さん> 見[み]ません=見る ！ | Don't look!
+林さん> 見[み]ない=見る で ください=くださる ！ | Don't look!
 * wait .7
 &= oops | 傘[かさ] の 仕事[しごと] | Umbrella Duty | Somebody had to keep the plant dry while the black umbrella went out for milk. 庭に is "in the garden", which is where Sora stood for an hour.
 ^ 黒[くろ]い 傘[かさ] は 、 店[みせ] へ 行[い]きました 。 だから 、 ソラ が 、 一時間[いちじかん] 、 庭[にわ] に 立[た]って いました 。
