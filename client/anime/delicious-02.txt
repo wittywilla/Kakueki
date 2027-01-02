@@ -1,0 +1,199 @@
+# a-delicious-2 | NEW | つめたい ！ | Cold!
+@ kind anime
+@ series delicious 2
+@ subtitles on
+@ about Ponkotsu is sure that delicious means hot. Then Haru eats some ice.
+@ stamp shield dotted #0B6291 #B3352B | つめたい ！ | あつい からい | x0ice 50 78 110
+@ cast イノウエ boss U Inoue
+@ cast ハル haru B Haru
+@ cast くまだ kumada C Kumada
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word ぜんぶ | all of them
+@ word ポンコツ | Ponkotsu, for short
+@ word あおい | blue
+@ word しろい | white
+@ word つめたい | cold, to touch or to taste
+@ word あつい | hot
+@ word からい | spicy
+@ word おいしい | delicious
+@ word あかい | red
+@ word これ | this
+@ word なに | what
+@ word エラー | error
+@ word みず | water
+@ word だいじょうぶ | all right, okay
+@ word どうぞ | here you are
+@ word かきごおり | shaved ice
+@ word コーヒー | coffee
+@ word カレー | curry
+% つめたい ！ | Cold!
+[street wide] A hot summer day at the stall. Haru takes a spoonful of red shaved ice, and shivers. Ponkotsu squeaks up to have a look.
+* noise cicadas
++ x0stallback 190 192 100 back
+boss 190 happy under=1 wear=apron k=.72 g=168
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0ice 246 130 90
+haru 300 love
+ponkotsu 58 happy from=left by=slide in=1.6
+* sound squeak
+* sound munch
+haru shock cheek,cheek
+ハル> つめたい ！ | (It's) {つめたい cold}!
+* wait .4
+haru laugh down,down
+ハル> おいしい ！ | {おいしい Delicious}!
+* sound record-scratch
+ponkotsu puzzled lcd=？
+* mark cold
+* wait .5
+[street wide] Ponkotsu measures a bowl of hot noodles. Then the noodles are gone, and only the dish of ice is left.
++ x0stallback 190 192 100 back
+boss 190 plain under=1 wear=apron k=.72 g=168
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0noodles 130 130 80 id=hot
++ x0ice 236 130 90 id=ice
+ponkotsu 58 puzzled lcd=90C
+ポンコツ3号> あつい … おいしい 。 | {あつい Hot}... {おいしい delicious}.
+* hide hot
+* move ice 130 130 in=.6
+* wait .3
+ponkotsu 58 puzzled lcd=2C
+ポンコツ3号> つめたい … おいしい ？ | {つめたい Cold}... {おいしい delicious}?
+* sound robot-beep
+?> ポンコツ3号 | これ 、 あつい ？ | (Is) {これ this} {あつい hot}? | イノウエ
+- right | いいえ 、 つめたい 。 | {いいえ No}, (it's) {つめたい cold}.
+- near | はい 、 あつい 。 | {はい Yes}, (it's) {あつい hot}. | エラー ！ … これ 、 あつい ？ | {エラー Error}! ...(Is) {これ this} {あつい hot}?
+- near | おいしい 。 | (It's) {おいしい delicious}. | おいしい … あつい ？ | {おいしい Delicious}... {あつい hot}?
+ponkotsu dizzy lcd=エラー
+% あかい ！ | Red!
+[street wide] Ponkotsu has an idea. The bowl is red. The ice is red. Red must be it!
+ponkotsu 60 proud lcd=あか
++ x0stallback 220 192 90 back
++ x0stall 220 192 90
++ x0noren 220 192 90
++ x0emptybowl 184 134 100
++ x0ice 252 134 100
+* sound sparkle
+ポンコツ3号> あかい … おいしい ！ | {あかい Red}... {おいしい delicious}!
+* mark red
+* wait .6
+[street wide cut=wipe] Kumada has ordered noodles. Ponkotsu drops in one red pepper after another, until the soup is as red as a stop light.
++ x0stallback 190 192 100 back
+boss 190 shock under=1 wear=apron k=.72 g=168
++ x0stall 190 192 100
++ x0noren 190 192 100
++ x0noodles 130 130 90 id=b
+kumada 300 happy
+ponkotsu 58 proud lcd=あか
++ x0pepper 130 84 90 id=p1
+ポンコツ3号> あかい ！ | {あかい Red}!
+* move p1 130 112 in=.3
+* sound splash
+* hide p1
++ x0pepper 122 84 90 id=p2
++ x0pepper 140 80 90 id=p3
+ポンコツ3号> あかい ！ あかい ！ | {あかい Red}! {あかい#2 Red}!
+* move p2 126 112 in=.3
+* move p3 136 112 in=.3
+* sound splash
+* hide p2
+* hide p3
+* hide b
++ x0hotnoodles 130 130 90 id=r
+* wait .4
+ponkotsu 58 proud lcd=OK
+* move r 246 130 in=.8
+ポンコツ3号> どうぞ ！ | {どうぞ Here you are}!
+* sound slurp
+* wait .7
+kumada shock
+* wait .5
+* sound slide-up
+kumada cry
+* camera shake
+くまだ> か … か … | S... s...
+* mark pepper
+% からい ！ ！ | Spicy!!
+[street wide] Kumada has both hands on a very hot mouth. Inoue has come running to help.
++ x0stallback 190 192 100 back
++ x0stall 190 192 100 back
++ x0noren 190 192 100 back
+kumada 232 cry cheek,cheek
+boss 100 sweat wear=apron
+* sound heartbeat
+?> イノウエ | だいじょうぶ ？ | (Are you) {だいじょうぶ all right}? | くまだ
+- right | からい ！ みず ！ | (It's) {からい spicy}! {みず Water}!
+- near | つめたい ！ | (It's) {つめたい cold}! | つめたい ？ … だいじょうぶ ？ | {つめたい Cold}? ...(Are you) {だいじょうぶ all right}?
+- wrong | はい … おいしい … | {はい Yes}... (it's) {おいしい delicious}... | … おいしい ？ | ...{おいしい Delicious}?
+&= before
+[kitchen wide time=night] The night before. Ponkotsu found a kettle, and made up their mind what "delicious" means.
++ lowtable 220 192 110
++ kettle 220 140 90
+ponkotsu 90 proud lcd=98C
+ポンコツ3号> おいしい ！ | {おいしい Delicious}!
+* wait .5
+&= good | みず ！ | Water! | からい is spicy, あつい is hot, つめたい is cold. And みず means help is on the way.
+^ からい とき は 、 「 みず ！ 」 と 言[い]いましょう=言う 。
+[street wide] Kumada pours a whole pitcher of water down. Ponkotsu, very sorry, holds out the shaved ice.
++ x0stallback 190 192 100 back
++ x0stall 190 192 100 back
++ x0noren 190 192 100 back
+kumada 232 tired down,hold hold=x0pitcher,r
+ponkotsu 84 sad front,front hold=x0ice,both
+* sound pour
+ポンコツ3号> からい … エラー 。 | {からい Spicy}... {エラー error}.
+ポンコツ3号> つめたい … どうぞ 。 | (It's) {つめたい cold}... {どうぞ Here you are}.
+kumada love
+くまだ> … おいしい ！ | ...{おいしい Delicious}!
+&= oops | … おいしい … | ...Delicious... | Kumada didn't want to hurt Ponkotsu's feelings. That was kind. Then came the second bowl.
+^ くまだ は やさしい です 。 でも 、 からい です 。
+[street wide] Ponkotsu proudly brings a second bowl, redder than the first. Kumada is crying, and giving a thumbs-up.
++ x0stallback 190 192 100 back
++ x0stall 190 192 100 back
++ x0noren 190 192 100 back
+kumada 232 cry umb,down
+ponkotsu 90 proud front,front hold=x0hotnoodles,both
+ポンコツ3号> おいしい ！ どうぞ ！ | {おいしい Delicious}! {どうぞ Here you are}!
+* wait .4
+くまだ> … からい … みず … | ...{からい Spicy}... {みず water}...
+&= always
+% … エラー 。 | ...Error.
+[tone wide cut=iris] That evening, inside Ponkotsu's head. Hot noodles, cold shaved ice and a red pepper appear, one after another. Somebody must like each of them.
+ponkotsu 70 sad lcd=エラー
++ x0noodles 156 130 90
+* sound pop
+ポンコツ3号> あつい … | {あつい Hot}...
++ x0ice 222 130 90
+* sound pop
+ポンコツ3号> つめたい … | {つめたい Cold}...
++ x0pepper 286 130 120
+* sound pop
+ポンコツ3号> からい … | {からい Spicy}...
+ponkotsu puzzled lcd=？
+* wait .8
+ponkotsu proud lcd=！
+* sound sparkle
+ポンコツ3号> … ぜんぶ ！ ！ | ...{ぜんぶ ALL OF THEM}!! | shout
+* mark all
+* wait .6
+&= next | ポンコツ の ラーメン | Ponkotsu's Ramen
+[street wide time=night] A bowl of noodles. There's something pink in it, and a cherry, and a blue spoon sticking out.
++ x0stallback 170 192 100 back
++ x0stall 170 192 100
++ x0noren 170 192 100
++ x0strangebowl 170 130 120
+* wait .5
+ポンコツ3号> おいしい ！ ！ | {おいしい DELICIOUS}!! | off
+? かきごおり は 、 どう です か 。 | つめたい | あつい | からい
+= cold | つめたい is cold to touch or taste. | What's shaved ice like? | Cold | Hot | Spicy
+^ かきごおり は つめたい です 。
+? これ は からい です 。 なに が ほしい です か 。 | みず | コーヒー | あつい ラーメン
+= pepper | みず, water. (In fact milk works better, but Kumada couldn't wait.) | This is spicy. What do you want? | Water | Coffee | Hot ramen
+^ くまだ も 「 みず ！ 」 と 言[い]いました=言う 。
+? ポンコツ は 、 何[なん] と 思[おも]いました=思う か 。 | あかい もの は おいしい 。 | あおい もの は おいしい 。 | しろい もの は おいしい 。
+= red | The bowl was red, and the ice was red. It was a good idea, apart from the peppers. | What did Ponkotsu think? | Red things are delicious. | Blue things are delicious. | White things are delicious.
+^ でも 、 とうがらし も あかい です 。
+~ あつい is hot, つめたい is cold and からい is spicy. Put おいしい after any of them, and it can still be true.
+^ 「 からい ！ でも 、 おいしい ！ 」

@@ -1,0 +1,208 @@
+# a-n5-tlu-4 | N5 | 一本[いっぽん] 、 多[おお]い です | One Too Many
+@ kind anime
+@ series ten-little-umbrellas 4
+@ subtitles on
+@ about A child brings back an umbrella that the station never lent. Somebody's putting umbrellas out at night, so Nozomi stays up to find out who.
+@ stamp soft dotted #7A6A58 #C4303C | かさ 六本 | 6 → 7 | umbrella 36 50 105; mike 66 50 100 ink=2
+@ person nozomi hair=bob,dark skin=2 looks=either top=vest,green,white legs=pants,navy shoes=black
+@ cast のぞみ nozomi P Nozomi
+@ cast ミケ mike n Mike
+@ cast ナナ noa F Nana
+@ cast 駅長さん jii C The Stationmaster
+@ word 一本[いっぽん] | one (long thing)
+@ word 六本[ろっぽん] | six (long things)
+@ word 七本[ななほん] | seven (long things)
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 駅長[えきちょう]さん | the stationmaster
+@ word 糸[いと] | thread
+@ word ニャー | meow
+@ word ありません | there isn't, there aren't
+@ word 足[あし]あと | footprints, paw prints
+% 白[しろ]い 傘[かさ] | The White Umbrella
+[xn5bcorner wide] A sunny afternoon. Nozomi and Mike are in the lost and found. A small child walks in with a white umbrella.
+* noise birds
++ xn5bstand6 190 174 92 back
+nozomi 290 happy hat=rail
+mike 246 sleepy k=.95
+noa 76 plain from=left by=walk in=1.8 hold=xn5bshutthread,r,90
+ナナ> すみません 。 | {すみません Excuse me}.
+のぞみ> こんにちは ！ | {こんにちは Hello}!
+ナナ> この 傘[かさ] 、 返[かえ]します=返す 。 | (I) {返します am returning} {この this} {傘 umbrella}.
+nozomi puzzled
+* wait .6
+のぞみ> … 返[かえ]します=返す ？ | ...{返します Returning} (it)?
+[xn5bcorner mid] Nana holds up the white umbrella. There's red thread tied around the handle.
+noa 96 happy up,down hold=xn5bshutthread,l,110 g=250
+nozomi 248 puzzled hat=rail
+ナナ> 雨[あめ] の 日[ひ] に 、 借[か]りました=借りる 。 | (I) {借りました borrowed} (it) on a {雨 rainy} {日 day}.
+のぞみ> だれ から ？ | {だれ Who} {から from}?
+noa puzzled
+* wait .6
+ナナ> わかりません=わかる 。 だれ も 、 いませんでした=いる 。 | (I) {わかりません don't know}. {だれ+も Nobody} {いませんでした was there}.
+ナナ> 傘[かさ] だけ 、 ありました=ある 。 | {ありました There was} {だけ just} an {傘 umbrella}.
+* wait .6
+noa happy
+?> ナナ | この 傘[かさ] 、 どこ に 置[お]きます=置く か 。 | {どこ Where} do (I) {置きます put} {この this} {傘 umbrella}? | のぞみ
+- right | ここ に 、 置[お]いて=置く ください 。 | {置いて+ください Please put} (it) {ここ here}.
+- near | ここ に 、 置[お]きました=置く 。 | (I) {置きました have put} (it) {ここ here}. | えっ 。 傘[かさ] は 、 まだ ここ です よ 。 | {えっ Huh}? The {傘 umbrella} {です is} {まだ still} {ここ here}.
+- wrong | この 傘[かさ] は 、 いりません=要る 。 | (We) {いりません don't need} {この this} {傘 umbrella}. | えっ … 。 | {えっ Oh}...
+[xn5bcorner wide missed=1] Nana looks at the floor. Mike gets up and sits down right next to the white umbrella.
++ xn5bstand6 200 174 88 back
+noa 76 sad hold=xn5bshutthread,r,90
+nozomi 300 sweat hat=rail
+mike 136 love
+ミケ> いります=要る よ 。 とても 、 大切[たいせつ] です 。 | (We) {いります need} (it). {とても Very} {大切 special}.
+noa happy
+[xn5bcorner wide] The white umbrella stands in the row with the others. Nana waves.
++ xn5bstand7 176 174 96 back
+noa 62 happy up,down
+nozomi 276 puzzled hat=rail
+mike 322 smug k=.9
+ナナ> ありがとう ございました ！ | {ありがとう+ございました Thank you very much}!
+noa offL by=run
+* wait .8
+のぞみ> 七本[ななほん] … 。 | {七本 Seven}...
+nozomi shock
+のぞみ> 一本[いっぽん] 、 多[おお]い です ！ | {一本 One} {多い too many}!
+% 夜[よる] の 駅[えき] | The Station at Night
+[xn5bcorner mid cut=wipe] Nozomi looks closely at the red thread. Mike looks at the ceiling.
+* noise platform
+nozomi 92 puzzled up,down hold=xn5bshutthread,l,90 hat=rail
+mike 250 plain
+のぞみ> ミケ さん 。 この 赤[あか]い 糸[いと] は 、 何[なん] です か 。 | {ミケ Mike}, {何 what} {です is} {この this} {赤い red} {糸 thread}?
+mike sweat
+* wait 1
+ミケ> … ニャー 。 | ...{ニャー Meow}.
+nozomi angry
+のぞみ> ミケ さん ？ | {ミケ Mike}?
+mike happy
+ミケ> ニャー 。 | {ニャー Meow}.
+nozomi proud
+* wait .6
+のぞみ> わかりました=わかる 。 今晩[こんばん] 、 ここ に います=いる ！ | {わかりました All right}. (I) {います will be} {ここ here} {今晩 tonight}!
+mike shock
+* react mike surprised
+[xn5bcornerlate wide cut=fade] Night, and rain. Only one light is on. Nozomi sits beside the umbrellas in a blanket.
+* noise rain
+* sound clock-tick
+nozomi 96 plain pose=sit wear=blanket hat=rail
++ bench 96 176 70 back
++ xn5bstand7 200 174 92
+* wait 1.6
+mike 300 plain from=right by=walk in=1.6
+ミケ> … のぞみ さん 。 | ...{のぞみ Nozomi}.
+nozomi shock
+* react nozomi surprised
+nozomi happy
+?> ミケ | 何[なに] を して=する います=いる か 。 | {何 What} are (you) {して+います doing}? | のぞみ
+- right | 待[ま]って=待つ います=いる 。 | (I) {待って+います am waiting}.
+- near | 持[も]って=持つ います=いる 。 | (I) {持って+います am holding} (it). | 何[なに] を 持[も]って=持つ います=いる か 。 何[なに] も 持[も]って=持つ いません=いる よ 。 | {何 What} are (you) {持って+います holding}? (You) {持って#2+いません aren't holding} {何#2+も anything}.
+- wrong | 寝[ね]て=寝る います=いる 。 | (I) {寝て+います am sleeping}. | … そう です か 。 おやすみなさい 。 | ...I see. {おやすみなさい Good night}.
+&= good | 待[ま]って=待つ いました=いる | (Nozomi) Was Waiting | 待っています is waiting, and 持っています is holding. Only one small sound is different.
+^ 「 待[ま]って います 」 と 「 持[も]って います 」 。 「 ま 」 と 「 も 」 だけ 、 違[ちが]います 。
+[xn5bcornerlate wide] Eleven at night. Nozomi's eyes are closing. Then the white umbrella starts to move. Just ahead of it, there's the tip of a tail.
+* noise rain
+* clock 23:00
+nozomi 84 sleepy pose=sit wear=blanket hat=rail
++ bench 84 176 70 back
++ xn5bstand6 196 174 92 back
++ xn5bshutthread 268 182 90 turn=78 id=white
++ xn5btail 322 190 70 id=tail
+* wait 1
+* move tail 380 190 in=2.4 wait=no
+* move white 330 182 in=2.4
+nozomi shock
+* react nozomi surprised
+のぞみ> … ！ | ...!
+[xn5bfrontnight wide weather=rain] Outside. Mike puts the white umbrella down by the door of the station, and sits beside it in the rain.
+* noise heavy-rain
+* clock none
++ xn5bshutthread 222 150 80 back
+mike 262 plain
+* wait 1.4
+nozomi 110 shock from=left by=walk in=1.2 hat=rail
+のぞみ> ミケ さん … でした=です か 。 | {ミケ Mike}... (It) {でした was} (you)?
+mike sweat
+* wait 1
+ミケ> … ニャー 。 | ...{ニャー Meow}.
+&= oops for=2 | 寝[ね]て=寝る いました=いる | (Nozomi) Was Sleeping | 寝ています is sleeping. Nozomi said so, and then it came true.
+^ 「 寝[ね]て います 」 と 言[い]いました 。 本当[ほんとう] に 、 寝[ね]ました 。
+[xn5bcornerlate wide] Nozomi is fast asleep on a bench. Mike pulls the blanket up over them.
++ bench 100 176 90 back
++ xn5bstand7 262 174 84 back
+nozomi 100 sleepy pose=sit wear=blanket hat=rail
+mike 180 happy k=.9
+* sound clock-tick
+* wait 1
+mike plain
+ミケ> おやすみなさい 、 のぞみ さん 。 | {おやすみなさい Good night}, {のぞみ Nozomi}.
+* wait .6
+mike offR by=walk in=1.6
+* sound door-slide
+[xn5bcorner wide cut=wipe] Morning. Nozomi jumps up. There are wet paw prints all across the floor.
+* noise birds
++ xn5bpaws 210 188 120 back
++ xn5bstand6 196 168 88 back
+nozomi 70 shock wear=blanket hat=rail
+のぞみ> あっ 。 … 猫[ねこ] の 足[あし]あと ！ | {あっ Oh}! ...{猫 Cat} {足あと paw prints}!
+&= always
+% 赤[あか]い 糸[いと] | Red Thread
+[xn5bcorner wide cut=wipe] Later that morning. The white umbrella is back in the stand. Mike is asleep beside it.
+* noise platform
++ xn5bstand7 206 174 84 back
+nozomi 52 puzzled hat=rail
+mike 296 sleepy pose=curl
+のぞみ> ミケ さん は 、 毎晩[まいばん] 、 傘[かさ] を 出[だ]します=出す 。 | {ミケ Mike} {出します puts out} an {傘 umbrella} {毎晩 every night}.
+のぞみ> 傘[かさ] が ない 人[ひと] の ため に … 。 | {ため For} {人 people} {ない without} an {傘 umbrella}...
+nozomi love
+* wait 1
+* sound footsteps
+jii 126 happy from=left by=walk in=1.6
+駅長さん> おはよう ございます 。 | {おはよう+ございます Good morning}.
+nozomi happy
+のぞみ> 駅長[えきちょう]さん ！ おはよう ございます ！ | {駅長さん Stationmaster}! {おはよう+ございます Good morning}!
+[xn5bcorner mid] A small red reel falls out of the stationmaster's pocket.
+jii 92 plain
+nozomi 250 plain hat=rail
++ xn5bthread 150 60 100 id=reel
+* sound pop
+* move reel 168 176 in=.7 by=drop
+* wait .8
+[tabletop close] A small reel of red thread.
+* noise none
++ xn5bthread 170 100 420
+* wait 1.6
+[xn5bcorner mid] Nozomi looks at the stationmaster. The stationmaster looks out of the window.
+* noise platform
+jii 92 sweat face=-1
+nozomi 250 shock hat=rail
+のぞみ> 駅長[えきちょう]さん 。 … それ は 、 何[なん] です か 。 | {駅長さん Stationmaster}. ...{何 What} {です is} {それ that}?
+* wait 1.4
+* mark thread
+駅長さん> … いい 天気[てんき] です ね 。 | ...{いい Nice} {天気 weather}, right?
+&= before
+[xn5bcorner wide] The board says six. Nozomi is pleased.
++ xn5bstand6 176 174 96 back
+nozomi 60 happy hat=rail
+mike 296 plain
+のぞみ> 六本[ろっぽん] です ！ | {六本 Six}!
+&= next | みんな 、 来[き]ました=来る | Everybody Came
+[xn5bcornerwet wide] Heavy rain. Mei, Mimi and Penda are all in the lost and found at once.
+* sound thunder
+mei 46 sweat k=.9
+mimi 112 sweat k=.9
+penda 182 sweat k=.9
+nozomi 300 shock hat=rail k=.9
+のぞみ> みんな 、 傘[かさ] です か ！ | {です Is} {みんな everybody} (here for) an {傘 umbrella}?!
+? ナナ さん は 、 だれ から 傘[かさ] を 借[か]りました=借りる か 。 | わかりません 。 傘[かさ] だけ ありました=ある 。 | のぞみ さん から 借[か]りました=借りる 。 | 駅長[えきちょう]さん から 借[か]りました=借りる 。
+= | Nana says だれもいませんでした, "nobody was there". There was just an umbrella. | Who lent Nana the umbrella?
+^ ナナ さん は 「 だれ も いませんでした 。 傘[かさ] だけ ありました 」 と 言[い]いました 。
+? ミケ は 、 どうして 夜[よる] に 傘[かさ] を 出[だ]します=出す か 。 | 傘[かさ] が ない 人[ひと] の ため に | 傘[かさ] が 嫌[きら]い だ から | 傘[かさ] を 売[う]る=売る ため に
+= | Nozomi works it out: 傘がない人のために, "for people who don't have an umbrella". | Why does Mike put an umbrella out at night?
+^ 雨[あめ] の 夜[よる] に 、 傘[かさ] が ない 人[ひと] が います 。 その 人[ひと] の ため です 。
+? 駅長[えきちょう]さん は 、 どうして 天気[てんき] の 話[はなし] を しました=する か 。 | 糸[いと] の こと を 言[い]いたくない=言う から 。 | 天気[てんき] が 好[す]き だ から 。 | 傘[かさ] を 忘[わす]れた=忘れる から 。
+= thread | Nozomi asked about the thread, and he talked about the weather. The same red thread is on the umbrella. | Why did the stationmaster talk about the weather?
+^ のぞみ さん は 、 糸[いと] の こと を 聞[き]きました 。 でも 、 駅長[えきちょう]さん は 、 天気[てんき] の 話[はなし] を しました 。 変[へん] です ね 。
+~ ています is for something going on now: 待っています, I'm waiting. 寝ています, I'm sleeping.
+^ 今[いま] 、 して いる こと は 「 て います 」 です 。 「 待[ま]って います 」 「 寝[ね]て います 」 。

@@ -1,0 +1,435 @@
+# a-n1-11 | N1 | 水[みず] が 引[ひ]いた=引く 日[ひ] | The Day the Water Went Down
+@ kind anime
+@ series the-moonlit-timetable 11
+@ subtitles off
+@ about The dam is being inspected, and the lake goes down. For a few more days, you can walk to the station.
+@ stamp ticket single #3F6F8A #7A4E30 | 水が引いた日 | STILL STRAIGHT | rails 50 50 104; sun 74 32 40 ink=2
+@ cast 月島 mei T Tsukishima
+@ cast 源 jii C Gen
+@ cast 佐々木 boss U Sasaki
+@ cast 監視員 daichi K The dam keeper
+@ cast ミケ mike n Mike
+@ word 切[き]られる | to be hung up on
+@ word 待[ま]てず | (待つ) without being able to wait
+@ word 外回[そとまわ]り | going out on errands for work
+@ word 空欄[くうらん] | a blank on a form
+@ word お書[か]き | (お書きになる) write (polite)
+@ word ニャー | meow
+@ word 補助員[ほじょいん] | an assistant
+@ word 知[し]りました | found out
+@ word 立入[たちいり] | going in
+@ word 差[さ]し上[あ]げられません | (差し上げる) to give, humble
+@ word 有効[ゆうこう] | valid
+@ word 大点検[だいてんけん] | full inspection
+@ word 三週間[さんしゅうかん] | three weeks
+@ word 戻[もど]し始[はじ]めます | will start putting back
+@ word 沈[しず]まなかった | didn't sink
+@ word 鳴[な]ります | rings
+@ word 判[はん] | a name stamp, used to sign things
+@ word 笑[わら]わず | without smiling
+@ word 錆[さ]びて | being rusty
+@ word 四分[よんぷん] | four minutes
+@ word みます | (歩いてみます) try
+@ word 十二秒[じゅうにびょう] | twelve seconds
+@ word 振[ふ]り返[かえ]った | looked back
+@ word 敷居[しきい] | a doorsill, a threshold
+@ word すり減[へ]って | being worn down
+@ word がた | clunk
+@ word 直[なお]さなかった | didn't fix
+@ word 添[そ]えず | without adding
+@ word 栗[くり] | a chestnut
+@ word 手提[てさ]げ | carried by hand
+@ word 彫[ほ]った | carved
+@ word 作造[さくぞう] | Sakuzo (a name)
+@ word 水野[みずの] | Mizuno (a name)
+@ word 原[はら] | Hara (a name)
+@ word 間[ま]に合[あ]わなかった | didn't make it in time
+@ word そりゃ | well, that's
+@ word 定規[じょうぎ] | a ruler
+@ word 鳴[な]らして | ringing
+@ word 休[やす]んで | resting
+@ word おいで | come! (kind)
+@ word 残[のこ]っとった | was left (older, casual)
+@ word ほとぼり | the fuss after something has happened
+@ word 冷[さ]めて | (ほとぼりが冷めて) dying down
+@ word あんた | you, casual
+@ word 盗[ぬす]んで | stealing
+@ word 見[み]とらん | aren't looking at (older, casual)
+@ word 本職[ほんしょく] | one's real job
+@ word 言[い]わんで | (言わんでいい) no need to say
+@ word 言[い]える | can say
+@ word 言[い]え | say it! (an order)
+@ word 親父[おやじ]さん | somebody's father
+@ word 引[ひ]いとる | has gone down (older, casual)
+@ word 戻[もど]し始[はじ]める | to start putting back
+@ word ご案内[あんない] | showing somebody the way
+@ word 切[き]り取[と]った | cut out
+@ word 名簿[めいぼ] | a list of names
+@ word つかせる | (嘘をつかせる) to make somebody lie
+@ word 下[お]りて | coming down
+@ word たどり着[つ]いて | having reached
+@ word 引[ひ]き返[かえ]した | turned back
+@ word 向[む]かった | headed for
+@ word 無断[むだん] | without permission
+@ word 外出[がいしゅつ] | being out
+@ word 電波[でんぱ] | a phone signal
+@ word 悪[わる]くて | being bad
+@ word 聞[き]こえなかった | couldn't hear
+@ word 引[ひ]っ掛[か]かって | getting stuck
+@ word 流[なが]れた | flowed
+@ word 話[はな]せなかった | couldn't tell
+@ word 謝[あやま]り続[つづ]けて | going on saying sorry
+@ word 持[も]ち帰[かえ]った | took home
+@ word 口止[くちど]め | being told to keep quiet
+% 現[あらわ]れた=現れる 村[むら] | The Village That Appeared
+[n1lowlake wide time=dawn cut=fade] The lake, early in the morning. The water has gone down. Where it was there's dried mud, and stone steps, and a rusted track. She'd heard it was going down. She hadn't expected steps. Tsukishima has a phone at her ear.
+* clock 6:50
+* noise wind
+mei 90 shock g=184 wear=overcoat ear,down hold=phone,l
+* wait 1.6
+月島> 部長[ぶちょう] 。 … 水[みず] が 、 引[ひ]いて=引く います=いる 。 | {部長 Director}. ...The {水 water} {引いて+います has gone down}.
+佐々木> … 今[いま] 、 何[なん] と 言[い]った=言う 。 | ...{何 What} did (you) {言った say} {今 just now}? | phone
+月島> ダム の 点検[てんけん] だ そう です 。 湖[みずうみ] の 底[そこ] に 、 階段[かいだん] が 見[み]えます=見える 。 | {そう They say} (it) {だ is} a {ダム dam} {点検 inspection}. {階段 Steps} {見えます are visible} at the {底 bottom} of the {湖 lake}.
+* wait 1.6
+mei puzzled
+月島> … 部長[ぶちょう] ？ | ...{部長 Director}?
+* sound beep
+* wait .8
+mei plain
+月島> … 切[き]れた=切れる 。 最近[さいきん] 、 よく 切[き]られる 。 | ...(He) {切れた hung up}. (I) {切られる get hung up on} {よく a lot} {最近 lately}. | think
+* wait .8
+月島> 始発[しはつ] の バス を 待[ま]てず に 、 タクシー で 来[き]た=来る 私[わたし] も 、 私[わたし] だ が 。 | Though {私#1 I} {だ am} one to talk, {来た coming} by {タクシー taxi} because (I) {待てず couldn't wait} for the {始発 first} {バス bus}. | think
+* wait 1.2
+[n1lowlake wide cut=fade] Two hours later. Director Sasaki has got off the first bus. He's in his suit, and he's very out of breath.
+* clock 9:10
+* noise birds
+mei 90 shock g=184 wear=overcoat
+boss 244 sweat from=right by=run in=1.4
+* wait 1.8
+佐々木> … 外回[そとまわ]り だ 。 行[い]き先[さき] は 、 空欄[くうらん] で いい 。 | ...(It) {だ is} an {外回り errand}. The {行き先 destination} {いい can be} {空欄 blank}.
+mei happy
+月島> 部長[ぶちょう] の お書[か]き に なる 書類[しょるい] です が 。 | (It) {です is} a {書類 form} that you'll be {お書き+なる writing}, though, {部長 Director}.
+* wait .8
+boss plain
+佐々木> … では 、 空欄[くうらん] の まま 、 出[だ]して=出す おく 。 | ...{では Then} (I) {出して+おく will hand} (it) in {空欄 blank}.
+* mark blank
+* wait 1
+[n1lowlake mid] Somebody small has come up from behind Tsukishima, looking very pleased to be here.
+* clock none
+* noise birds
+mei 92 puzzled wear=overcoat
+mike 176 happy g=196 k=1.1
+boss 268 puzzled
+* sound pop
+ミケ> ニャー 。 | {ニャー Meow}.
+佐々木> … 補助員[ほじょいん] まで 、 連[つ]れて=連れる きた=くる の か 。 | ...(You) {まで even} {連れて+きた brought} the {補助員 assistant}?
+mei tired
+月島> 私[わたし] も 、 今[いま] 、 知[し]りました 。 | {私 I} {知りました learned} (that) {今 just now}, {も too}.
+* wait 1.2
+[n1lowlake wide] A man in work clothes is standing in the way, beside a notice on a post. The water went down two weeks ago, and nobody's been let past since. He's polite, and he isn't moving.
+* noise birds
++ n1noentry 222 150 70
+daichi 276 plain g=184 k=.84 wear=hivis hat=hardhat
+mei 96 plain g=184 wear=overcoat
+* wait 1
+?> 監視員 | 申[もう]し訳[わけ] ありません=ある 。 ここ から 先[さき] は 、 関係者[かんけいしゃ] 以外[いがい] 、 立入[たちいり] 禁止[きんし] です 。 | (I) {申し訳+ありません am sorry}. {から From} {ここ here} {先 on}, {禁止 no} {立入 entry} {以外 except for} {関係者 authorized people}. | 月島
+- right | 鉄道[てつどう] の 資料[しりょう] 調査[ちょうさ] で 参[まい]りました=参る 。 立入[たちいり] の 許可[きょか] を 、 いただけません=いただく か 。 | (We) {参りました came} for {鉄道 railway} {資料+調査 research}. Could we {いただけません have} {許可 permission} to {立入 enter}?
+- near | 鉄道[てつどう] の 資料[しりょう] 調査[ちょうさ] で 参[まい]りました=参る 。 立入[たちいり] の 許可[きょか] を 、 差[さ]し上[あ]げられません か 。 | (We) {参りました came} for {鉄道 railway} {資料+調査 research}. Could we {差し上げられません give} (you) {許可 permission} to {立入 enter}? | … 許可[きょか] を 出[だ]す の は 、 こちら です が 。 | ...The one who {出す gives} {許可 permission} {です is} {こちら me}, though.
+- wrong | 五十年[ごじゅうねん] 前[まえ] の 切符[きっぷ] なら 、 持[も]って=持つ います=いる 。 | {なら If} it's a {切符 ticket} from {五十年 fifty years} {前 ago}, (I) {持って+います have} (one). | … この 駅[えき] の 、 です か 。 有効[ゆうこう] 期限[きげん] が 、 少[すこ]し … 。 | ...For {この this} {駅 station}? The {有効+期限 expiration date} is {少し a little}...
+* wait 1
+* mark permission
+監視員> … 駅[えき] まで なら 、 どうぞ 。 | ...{まで As far as} the {駅 station}, {どうぞ go ahead}.
+* wait 1
+監視員> ダム が できて=できる 初[はじ]めて の 大点検[だいてんけん] で 、 三週間[さんしゅうかん] だけ 水[みず] を 下[さ]げて=下げる います=いる 。 次[つぎ] の 満月[まんげつ] の 翌日[よくじつ] から 、 水[みず] を 戻[もど]し始[はじ]めます 。 | For the {初めて first} {大点検 full inspection} since the {ダム dam} {できて was built}, (we) {下げて+います are lowering} the {水#1 water} for {だけ just} {三週間 three weeks}. The {翌日 day after} the {次 next} {満月 full moon}, we {戻し始めます start returning} the {水#2 water}.
+mei shock
+* wait .8
+月島> … 満月[まんげつ] の 、 翌日[よくじつ] 。 | ...The {翌日 day after} the {満月 full moon}. | think
+* wait 1.2
+[n1bellbank wide] The keeper points to an old bell that hangs under a little roof on the bank. A rope hangs down from it.
+* noise birds
+daichi 176 happy g=184 k=.84 wear=hivis hat=hardhat down,point
+mei 92 puzzled g=184 wear=overcoat
+監視員> 村[むら] の もの で 、 沈[しず]まなかった の は 、 この 鐘[かね] だけ です 。 学校[がっこう] の 鐘[かね] だった=です そう で 。 | Of the {村 village}'s {もの things}, {だけ only} {この this} {鐘#1 bell} {沈まなかった didn't sink}. {そう They say} (it) {だった was} the {学校 school} {鐘#2 bell}.
+mei plain
+月島> 鳴[な]る ん です か 。 | Does (it) {鳴る ring}?
+監視員> 鳴[な]ります よ 。 鳴[な]らす 人[ひと] が 、 いない=いる だけ です 。 | (It) {鳴ります rings}. There's {だけ just} {人+いない nobody} to {鳴らす ring} (it).
+* mark bell
+* wait 1.2
+% まっすぐ な 線路[せんろ] | A Straight Track
+[n1lowstation wide cut=fade] A stone platform stands in the dried mud. There are two bare posts at one end of it. Tsukishima and Sasaki are standing on it. Two rusted rails run past their feet.
+* clock 9:40
+* noise wind
+mei 120 plain g=150 k=.82 wear=overcoat
+boss 226 plain g=150 k=.82
+* wait 2.4
+月島> 駅[えき] だ 。 紙[かみ] の 上[うえ] で しか 、 知[し]らなかった=知る 駅[えき] 。 | The {駅#1 station}. The {駅#2 station} (I) {しか+知らなかった knew only} on {紙 paper}. | think
+* wait 1.2
+佐々木> … 父[ちち] が 、 閉[し]めた=閉める 駅[えき] だ 。 | ...The {駅 station} {父 my father} {閉めた closed}.
+* mark father
+* wait 1.6
+[n1lowstation mid] Sasaki stands in the middle of the platform for a long time. Then he bows, low and long, to nobody.
+* clock none
+* noise wind
+boss 190 sad
+* wait 1.4
+佐々木> 閉[し]める の は 、 判[はん] 一[ひと]つ で 済[す]む 。 … 父[ちち] は 、 そう 言[い]って=言う いた=いる 。 家[いえ] で は 、 一度[いちど] も 、 笑[わら]わず に な 。 | "{閉める Closing} (it) {済む takes just} {一つ one} {判 stamp}." ...{父 My father} {言って+いた used to say} {そう so}. At {家 home}, {一度+笑わず without once smiling}.
+* wait 1
+boss sad pose=bow
+* wait 3
+boss plain pose=stand
+佐々木> … 錆[さ]びて いる の に 、 まっすぐ だ な 。 | ...{錆びて+いる Rusted}, {の+に yet} {まっすぐ straight}, isn't it?
+月島> … はい 。 | ...{はい Yes}. | off
+* wait 1.4
+[n1lowstation mid] Tsukishima stands on the platform and looks up the hill. A pale path climbs to a few gray stones.
+* noise wind
+mei 130 plain wear=overcoat down,hold hold=stopwatch,r
+* wait 1
+月島> 四分[よんぷん] 。 … 歩[ある]いて=歩く みます 。 | {四分 Four minutes}. ...(I) {歩いて+みます will try walking} (it).
+* sound clock-tick
+* sound footsteps
+* wait 1.6
+[n1lowhouse wide cut=fade] The top of the hill. All that's left of the house is a square of stones, and a long flat one where the door was. Tsukishima is out of breath.
+* noise wind
+mei 112 sweat g=184 wear=overcoat down,hold hold=stopwatch,r
+* wait 1.6
+月島> 四分[よんぷん] 、 十二秒[じゅうにびょう] 。 … 途中[とちゅう] で 、 一度[いちど] 、 振[ふ]り返[かえ]った から だ 。 | {四分 Four minutes}, {十二秒 twelve seconds}. ...{から Because} (I) {振り返った looked back} {一度 once} on the {途中 way}. | think
+* mark fourtwelve
+* wait 1.4
+月島> ここ が 、 母[はは] の 家[いえ] 。 | {ここ This} is {母 my mother}'s {家 house}. | think
+* wait 1.6
+[tone close] The long stone, close up. Two grooves run along it, for a sliding door. In the middle, they're worn into a hollow.
+* noise wind
++ n1sill 170 100 190
+* wait 2.2
+月島> 敷居[しきい] だ 。 … 半分[はんぶん] の ところ=所 だけ 、 すり減[へ]って いる 。 | The {敷居 doorsill}. ...{だけ Only} the {半分 halfway} {ところ spot} {すり減って+いる is worn down}. | think
+* mark sill
+* wait 2
+[n1lowhouse mid] Tsukishima can't take her eyes off the hollow in the stone.
+* noise wind
+mei 170 sad wear=overcoat
+* wait 1.4
+月島> … がた 。 | ...{がた Clunk}.
+* wait 2
+mei happy
+月島> 直[なお]さなかった 理由[りゆう] が 、 また 一[ひと]つ 、 増[ふ]えた=増える 。 | {また+一つ+増えた One more} {理由 reason} for {直さなかった not fixing} (it). | think
+* wait 1
+[n1lowhouse mid] Tsukishima has her phone in her hand now.
+* noise wind
+mei 130 plain wear=overcoat down,hold hold=phone,r
+* sound camera-shutter
+* wait .8
+月島> 母[はは] に 、 送[おく]る 。 … 一言[ひとこと] も 、 添[そ]えず に 。 | (I) {送る send} (it) to {母 my mother}. ...{添えず Without adding} {一言 a single word}. | think
+* wait 1.6
+* sound phone-buzz
+mei puzzled
+* wait .8
+月島> 「 栗[くり] 、 まだ ある わ よ 。 」 | "There {ある are} {まだ still} {栗 chestnuts}."
+mei laugh
+月島> … ほら 、 また 、 米[こめ] で 返事[へんじ] を する 。 | ...{ほら See}, (she) {返事+する answers} in {米 rice} {また again}.
+* mark chestnuts
+* wait 1.4
+% 明[あ]かり | The Light
+[n1lowstation wide cut=fade] Back at the platform. Mike sits at the end of the platform, very pleased. There's something rusty beside them.
+* clock 10:30
+* noise wind
+mike 126 proud g=150 k=.7
++ n1lantern 164 134 30
+boss 250 puzzled g=150 k=.82
+* sound cloth
+* wait 1.6
+佐々木> 月島[つきしま] くん 。 補助員[ほじょいん] が 、 何[なに] か 、 見[み]つけた=見つける よう だ ぞ 。 | {月島 Tsukishima}. The {補助員 assistant} {よう seems} to {見つけた have found} {何+か something}.
+* wait 1
+[n1lowstation mid] Tsukishima holds up an old iron lantern. There's still mud on it. Mike looks as if they'd made it themself.
+* clock none
+* noise wind
+mei 110 puzzled wear=overcoat gloves=1 down,out hold=n1lantern,r
+mike 256 proud g=196 k=1.1
+* wait 1.4
+月島> 手提[てさ]げ の 、 ランプ … 。 | A {手提げ hand} {ランプ lantern}... | think
+* wait 1
+mei shock
+月島> 「 坂[さか] の 途中[とちゅう] に 、 明[あ]かり が 一[ひと]つ 。 」 | "{一つ One} {明かり light}, {途中 partway} down the {坂 hill}." | think
+* wait 1.6
+[n1lowstation mid] Tsukishima looks from the lantern to the path, and from the path to the rails. It's only a few steps.
+* noise wind
+mei 150 sad wear=overcoat gloves=1 down,out hold=n1lantern,r
+月島> 途中[とちゅう] まで で は なかった=ない 。 … この 人[ひと] は 、 駅[えき] まで 、 来[き]た=来る ん だ 。 | (It) {で+なかった wasn't} just {途中 partway}. ...{この This} {人 person} {来た came} {まで#2 all the way to} the {駅 station}. | think
+* mark reached
+* wait 2
+?? ランプ が 見[み]つかった=見つかる 場所[ばしょ] から 、 どんな こと が 分[わ]かる か 。 | 坂[さか] を 下[お]りて きた=くる 人[ひと] は 、 駅[えき] まで たどり着[つ]いて いた=いる 。 | 坂[さか] を 下[お]りて きた=くる 人[ひと] は 、 途中[とちゅう] で 引[ひ]き返[かえ]した 。 | ランプ は 、 車掌[しゃしょう] が 駅[えき] に 忘[わす]れた=忘れる もの だった=です 。
+= reached | It was lying right beside the platform. So the person with the light got to the station, after the train had gone. | What does the place where the lantern was found tell us?
+^ ランプ は 、 坂[さか] の 途中[とちゅう] で は なく 、 駅[えき] の すぐ 横[よこ] に ありました 。 その 人[ひと] は 、 列車[れっしゃ] が 出[で]た あと で 、 駅[えき] に 着[つ]いた の です 。
+[n1lowstation mid] Sasaki comes closer. Tsukishima turns the lantern over, and wipes the bottom of it with her glove.
+* noise wind
+boss 250 plain
+mei 92 puzzled wear=overcoat gloves=1 down,hold hold=n1lantern,r
+佐々木> 昔[むかし] の 人[ひと] は 、 道具[どうぐ] に 、 名前[なまえ] を 彫[ほ]った 。 … 底[そこ] を 、 見[み]て=見る みなさい 。 | {人 People} {昔 long ago} {彫った carved} (their) {名前 names} into {道具 tools}. ...{見て+みなさい Look} at the {底 bottom}.
+* wait .8
+月島> 作造[さくぞう] さん の もの なら 、 「 水野[みずの] 」 の はず だ 。 | {なら If} (it) is {作造 Sakuzo}'s, it {はず should} say "{水野 Mizuno}." | think
+* sound cloth
+* wait 1.6
+[tone close] The bottom of the lantern. Under the rust, there's one character.
+* noise none
++ n1lanternrust 170 100 190
+* wait 3
+[n1lowstation mid] Tsukishima has stopped wiping. She doesn't say anything.
+* noise wind
+boss 250 puzzled
+mei 92 shock wear=overcoat gloves=1 down,hold hold=n1lantern,r
+* wait 2
+佐々木> … 何[なん] と 、 書[か]いて=書く ある 。 | ...{何 What} does (it) {書いて+ある say}?
+* wait 1.4
+mei sad
+月島> … 「 原[はら] 」 。 | ..."{原 Hara}."
+佐々木> … 知[し]らない=知る 名前[なまえ] だ な 。 | ...A {名前 name} (I) {知らない don't know}.
+月島> … 私[わたし] は 、 知[し]って=知る います=いる 。 | ...{私 I} {知って+います know} (it).
+* mark hara
+* wait 1.6
+* camera in to=mei zoom=2 in=2
+月島> 作造[さくぞう] さん で は なかった=ない 。 あの 一分[いっぷん] に 、 間[ま]に合[あ]わなかった の は … 。 | (It) {で+なかった wasn't} {作造 Sakuzo}. The one who {間に合わなかった didn't make it} for {あの that} {一分 one minute} was... | think
+* wait 2
+月島> … 私[わたし] の 、 祖母[そぼ] だ 。 | ...{私 my} {祖母 grandmother}. | think
+* mark grandmother
+* wait 2.8
+% 言[い]えない=言う こと | What Can't Be Said
+[n1linedusk wide time=evening cut=fade] Evening. Gen and Tsukishima sit on the sill of the big window. Mike's asleep between them.
+* clock 16:20
+* noise crickets
+jii 100 happy pose=sit g=170 k=.72 hat=flat
+mei 226 plain pose=sit g=170 k=.72
+mike 164 sleepy pose=loaf g=150 k=.62
+* wait 1.4
+源> それで 。 駅[えき] は 、 まだ 、 あった=ある か 。 | {それで So}. {あった Was} the {駅 station} {まだ still} there?
+mei happy
+月島> はい 。 線路[せんろ] も 、 まっすぐ でした=です 。 | {はい Yes}. The {線路 track} {でした was} {まっすぐ straight}, {も too}.
+* wait .8
+[n1linedusk mid time=evening] Gen can't speak for a moment. Tsukishima waits without a word.
+* clock none
+* noise crickets
+jii 92 cry hat=flat
+mei 256 plain
+源> そう か 。 … そりゃ 、 引[ひ]いた=引く 者[もの] が 、 うまかった=うまい ん だ 。 | {そう+か I see}. ...{そりゃ Well}, the {者 one} who {引いた drew} (it) {うまかった was good}.
+mei laugh
+月島> 定規[じょうぎ] の 持[も]ち主[ぬし] も 、 です 。 | The {定規 ruler}'s {持ち主 owner} (was), {も too}.
+jii laugh
+* wait 1
+mei plain
+月島> それ から 、 学校[がっこう] の 鐘[かね] も 、 残[のこ]って=残る いました=いる 。 | {それ+から And} the {学校 school} {鐘 bell} {残って+いました was still there}, {も too}.
+jii happy
+源> あの 鐘[かね] か 。 霧[きり] が 出[で]る と 、 先生[せんせい] が 鳴[な]らす ん だ 。 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | {あの That} {鐘 bell}? When {霧 fog} {出る comes}, the {先生 teacher} {鳴らす rings} (it). {三つ Three} {鳴らして rings}, {休んで a rest}, then {一つ one}.
+月島> どういう 意味[いみ] です か 。 | {どういう What} does (it) {意味 mean}?
+源> 「 帰[かえ]って=帰る おいで 」 だ 。 | "{帰って+おいで Come home}."
+* mark bellcode
+* wait 1.6
+[n1linedusk mid time=evening] Gen's smile fades. He's been looking at her face for some time.
+* noise crickets
+jii 92 puzzled hat=flat
+mei 256 sad
+* wait 1
+?> 源 | … ほか に 、 何[なに] か 、 残[のこ]っとった か 。 | ...Was {何+か#1 anything} {ほか else} {残っとった left}? | 月島
+- right | 一[ひと]つ 、 見[み]つけました=見つける 。 ただ 、 確[たし]かめて=確かめる から 、 お話[はな]し させて=する ください=下さる 。 | (I) {見つけました found} {一つ one thing}. {ただ But} {ください please} {させて let me} {お話し talk} about (it) {から after} {確かめて making sure}.
+- near | 一[ひと]つ 、 見[み]つけました=見つける 。 ただ 、 ほとぼり が 冷[さ]めて から 、 お話[はな]し させて=する ください=下さる 。 | (I) {見つけました found} {一つ one thing}. {ただ But} {ください please} {させて let me} {お話し talk} about (it) {から after} the {ほとぼり heat} {冷めて dies down}. | ほとぼり ？ あんた 、 いったい 、 何[なに] を 盗[ぬす]んで きた=くる 。 | The {ほとぼり heat}? {何 What} {いったい on earth} did {あんた you} {盗んで+きた steal}?
+- wrong | いいえ 。 何[なに] も 、 ありません=ある でした=です 。 | {いいえ No}. {何+も+ありません+でした There was nothing}. | … あんた は 、 嘘[うそ] が 下手[へた] だ なあ 。 窓[まど] を 、 見[み]とらん 。 | ...{あんた You} {だ are} {下手 bad} at {嘘 lying}. (You) {見とらん aren't looking} at the {窓 window}.
+jii plain
+* wait 1.4
+&= before
+[n1linewane mid time=night] Gen talks to the track outside the window. Tsukishima listens.
+* noise crickets
+jii 92 sad hat=flat
+mei 262 sad
+源> 動[うご]き出[だ]した とき 、 坂[さか] の 途中[とちゅう] に 、 明[あ]かり が 一[ひと]つ 、 見[み]えた=見える 、 と 。 | {とき When} (it) {動き出した started moving}, {一つ one} {明かり light} {見えた was visible} {途中 partway} down the {坂 hill}, (he said).
+[n1villagelight wide time=night] The village station, fifty years ago. A small light is coming down the path.
+* noise crickets
+源> 親父[おやじ]さん は 、 乗[の]る 気[き] に なった=なる の かも しれん 。 | {親父さん Her father} {かも+しれん may} {気+なった have felt like} {乗る getting on}. | off
+&= good | 確[たし]かめて=確かめる から | After Making Sure | You didn't hide it and you didn't blurt it out. You said there was something, and that you'd tell him. ほとぼりが冷める is when the fuss about something you did has died down, so it's mostly for people with something to run from.
+^ 隠[かく]さず 、 急[いそ]がず 、 「 確[たし]かめて から 話[はな]す 」 と 約束[やくそく] しました 。 「 ほとぼり が 冷[さ]める 」 は 、 騒[さわ]ぎ や 事件[じけん] の あと 、 世間[せけん] の 関心[かんしん] が 薄[うす]れる こと です 。
+[n1linedusk mid time=evening] Gen nods slowly. He doesn't ask again.
+* noise crickets
+jii 92 happy hat=flat
+mei 256 sad
+源> … いい よ 。 待[ま]つ の は 、 本職[ほんしょく] だ 。 | ...That's {いい fine}. {待つ Waiting} {だ is} (my) {本職 main job}.
+mei happy
+* wait 1.6
+&= oops for=2 | 下手[へた] な 嘘[うそ] | A Bad Lie | ほとぼりが冷める is when the fuss about something you did has died down, so it makes you sound like a burglar. And an outright "no" never works on Gen. Saying that you need time isn't a lie.
+^ 「 ほとぼり が 冷[さ]める 」 は 、 騒[さわ]ぎ や 事件[じけん] の あと 、 世間[せけん] の 関心[かんしん] が 薄[うす]れる こと です 。 「 確[たし]かめて から お話[はな]し します 」 と 言[い]えば 、 嘘[うそ] に なりません 。
+[n1linedusk mid time=evening] Gen takes a fish-shaped cake out of his pocket, and holds it out to her.
+* noise crickets
+jii 92 happy hat=flat down,out hold=taiyaki,r
+mei 256 sad
+源> 言[い]わんで いい 。 言[い]える とき に 、 言[い]え 。 | (You) {言わんで+いい don't have to say} (it). {とき When} you {言える can say} it, {言え say} it.
+月島> … はい 。 | ...{はい Yes}.
+* wait 1.6
+&= always
+[n1linedusk mid time=evening] Gen looks at the track. The sun has nearly gone.
+* noise crickets
+jii 92 plain hat=flat
+mei 256 plain
+源> 水[みず] は 、 いつ まで 、 引[ひ]いとる ん だ 。 | {いつ+まで How long} will the {水 water} {引いとる be down}?
+月島> 次[つぎ] の 満月[まんげつ] まで です 。 … 翌日[よくじつ] から 、 戻[もど]し始[はじ]める そう です 。 | {まで Until} the {次 next} {満月 full moon}. ...{そう They say} (they) {戻し始める start returning} (it) {から from} the {翌日 day after}.
+jii shock
+* wait 2
+mei puzzled
+月島> 日曜[にちよう] に 、 ご案内[あんない] します=する 。 部長[ぶちょう] が 、 車[くるま] を 出[だ]して=出す くださる そう です 。 | (I) {ご案内+します will show} (you) there on {日曜 Sunday}. {そう They say} the {部長 director} {車+出して+くださる will drive}.
+jii happy
+源> … ああ 。 頼[たの]む よ 。 | ...{ああ Yeah}. {頼む Please do}.
+* mark sunday
+* wait 1.8
+[library mid time=night cut=fade] Night. Tsukishima cleans the lantern under the lamp with a soft brush.
+* clock 21:00
+* noise none
+mei 112 sad gloves=1 down,out hold=brush,r,50
++ desk 210 206 140
++ n1lantern 206 168 40
++ lamp 288 180 66
+* wait 1.4
+月島> 源[げん] さん が 切[き]り取[と]った 名簿[めいぼ] 。 列車[れっしゃ] の こと 。 母[はは] の こと 。 そして 、 これ 。 | The {名簿 list} {源 Gen} {切り取った cut out}. The {列車 train}. {母 My mother}. {そして And} {これ this}. | think
+* wait 1
+月島> 源[げん] さん は 、 五十年[ごじゅうねん] 、 作造[さくぞう] さん に 謝[あやま]って=謝る きた=くる 。 … 人[ひと] が 、 違[ちが]う 。 | For {五十年 fifty years}, {源 Gen} {謝って+きた has been apologizing} to {作造 Sakuzo}. ...The {人 person} {違う is wrong}. | think
+* mark wrongperson
+* wait 2
+[library mid time=night] She puts the brush down. The lantern's a little cleaner than it was.
+* noise none
+mei 130 plain gloves=1
++ desk 210 206 140
++ n1lantern 206 168 40
+* wait 1
+月島> もし 、 言[い]わなければ=言う … 。 | {もし If} (I) {言わなければ don't say} (it)... | think
+ミケ> ニャー 。 | {ニャー Meow}. | off
+* wait 1
+mei happy
+月島> … そう です ね 。 紙[かみ] に 嘘[うそ] を つかせる な 、 と 言[い]った=言う の は 、 私[わたし] でした=です 。 | ...That {です is} {そう right}. The one who {言った said} {つかせる+な not to make} {紙 paper} {嘘 lie} {でした was} {私 me}.
+* wait 2
+[room wide time=night cut=fade] Gen's apartment. Gen stands in front of his wall of notes with a red pencil in his hand. He has his coat and cap on.
+* clock 21:40
+* noise crickets
++ n1notes 250 76 110 back
+jii 84 plain hat=flat wear=overcoat down,out hold=redpencil,r,40
+* wait 2
+源> … 日曜[にちよう] じゃ 、 早[はや]い ん だ よ 。 月島[つきしま] さん 。 | ...{日曜 Sunday} {だ is} {早い too early}, {月島 Tsukishima}.
+* mark tooearly
+* wait 2
+[tone close time=night] A new note on the wall, written in red.
+* clock none
+* noise none
++ n1rednote 170 100 130
+* wait 3
+&= next | 学校[がっこう] の 鐘[かね] | The School Bell
+[n1lineday wide] The big window. There's tea on the sill, and nobody there.
+* noise birds
++ tea 150 138 44
+佐々木> 月島[つきしま] くん 。 … 源[げん] さん が 、 いない=いる 。 | {月島 Tsukishima}. ...{源 Gen} {いない is gone}. | off
+* wait 1
+? 佐々木[ささき] が 、 電話[でんわ] を 途中[とちゅう] で 切[き]った=切る の は なぜ だ と 考[かんが]えられる=考える か 。 | 自分[じぶん] も 、 急[いそ]いで=急ぐ 湖[みずうみ] へ 向[む]かった から 。 | 月島[つきしま] の 無断[むだん] 外出[がいしゅつ] に 、 腹[はら] を 立[た]てた=立てる から 。 | 電波[でんぱ] が 悪[わる]くて 、 声[こえ] が 聞[き]こえなかった から 。
+= blank | Two hours later he came running from the first bus. It was the station his father had closed, and he couldn't wait. | Why did Sasaki hang up in the middle of the call?
+^ 二時間後[にじかんご] に 、 息[いき] を 切[き]らして 、 始発[しはつ] の バス で やって 来[き]ました 。 父[ちち] が 閉[し]めた 駅[えき] を 、 自分[じぶん] の 目[め] で 見[み]たかった の でしょう 。
+? 敷居[しきい] の 半分[はんぶん] の ところ=所 だけ が 、 すり減[へ]って いた=いる の は なぜ か 。 | 戸[と] が 、 いつも そこ で 引[ひ]っ掛[か]かって いた=いる から 。 | 人[ひと] が 、 いつも そこ に 座[すわ]って=座る いた=いる から 。 | 湖[みずうみ] の 水[みず] が 、 そこ だけ に 流[なが]れた から 。
+= sill | The door of the topmost house stuck halfway, just like her mother's front door does now. It did that every day, for years. | Why was the doorsill worn away in just one place?
+^ いちばん 上[うえ] の 家[いえ] の 戸[と] も 、 半分[はんぶん] で 引[ひ]っ掛[か]かる 戸[と] でした 。 母[はは] が 今[いま] の 家[いえ] の 戸[と] を 直[なお]さない 理由[りゆう] と も 、 つながって います 。
+? 月島[つきしま] が 源[げん] さん に 、 ランプ の こと を すぐ に 話[はな]せなかった の は なぜ か 。 | 源[げん] さん が 謝[あやま]り続[つづ]けて きた=くる 相手[あいて] が 、 違[ちが]って=違う いた=いる から 。 | ランプ を 、 無断[むだん] で 持[も]ち帰[かえ]った から 。 | 部長[ぶちょう] に 、 口止[くちど]め されて=する いた=いる から 。
+= wrongperson | Gen has believed for fifty years that he left Sumiko's father behind. The name on the lantern is her own grandmother's. | Why couldn't Tsukishima tell Gen about the lantern right away?
+^ 源[げん] さん は 、 置[お]き去[ざ]り に した の は 作造[さくぞう] さん だ と 信[しん]じて きました 。 でも 、 ランプ に は 、 月島[つきしま] の 祖母[そぼ] の 家[いえ] の 名[な] が 彫[ほ]られて いました 。
+? 源[げん] さん が 「 日曜[にちよう] じゃ 早[はや]い 」 と 言[い]った=言う の は なぜ か 。 | 満月[まんげつ] の 夜[よる] に 、 駅[えき] へ 行[い]く つもり だ から 。 | 日曜[にちよう] の 朝[あさ] は 、 起[お]きられない=起きる から 。 | 水[みず] が もっと 下[さ]がる の を 、 待[ま]ちたい=待つ から 。
+= tooearly | The red note says it: the full moon, 0:13, the station. He doesn't want to see where the station was. He wants to be there when the train comes. | Why did Gen say that Sunday was too early?
+^ 赤[あか]い 字[じ] の メモ に は 、 満月[まんげつ] と 零時[れいじ] 十三分[じゅうさんぷん] 、 そして 駅[えき] 、 と ありました 。 列車[れっしゃ] が 来[く]る 時刻[じこく] に 、 駅[えき] に いたい の です 。
+~ いただく is for what you receive from somebody above you, and 差し上げる for what you give them. So 許可をいただけませんか asks for permission. Say 許可を差し上げられませんか, and suddenly you're the one in charge.
+^ 「 いただく 」 は もらう こと 、 「 差[さ]し上[あ]げる 」 は あげる こと の 、 へりくだった 言[い]い方[かた] です 。 反対[はんたい] に 使[つか]う と 、 立場[たちば] が 入[い]れ替[か]わって しまいます 。

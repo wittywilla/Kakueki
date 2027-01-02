@@ -1,0 +1,181 @@
+# a-one-two-cat-3 | NEW | もう いい かい ？ | Ready or Not?
+@ kind anime
+@ series one-two-cat 3
+@ subtitles on
+@ about Hide and seek in the park. Mike counts to ten, and finds everybody. Nearly everybody.
+@ stamp clover dotted #2F7D5B #0B6291 | もう いい かい | 7 8 9 10 | x0bush 50 78 66; x0kittenpeek 50 44 90
+@ cast ミケ mike n Mike
+@ cast ハル haru B Haru
+@ cast マイマイ maimai T Maimai
+@ cast こねこ - P The kitten
+@ word かくれました | hid
+@ word ま | the first sound of まあだ だ よ
+@ word あした | tomorrow
+@ word つぎ | next
+@ word なに | what
+@ word ろく | six
+@ word よん | four
+@ word いち | one
+@ word に | two
+@ word さん | three
+@ word なな | seven
+@ word はち | eight
+@ word きゅう | nine
+@ word じゅう | ten
+@ word もう | already, now
+@ word いい | good, ready
+@ word かい | the question at the end of もう いい かい？
+@ word まあだ | not yet: まだ, drawn out
+@ word だ | it is
+@ word よ | you know!
+@ word みつけた | found you!
+@ word ねこ | a cat
+@ word だれ | who
+% なな 、 はち 、 きゅう 、 じゅう | Seven, Eight, Nine, Ten
+[park wide] A fine afternoon in the park. Mike stands by a big tree with both eyes shut. Haru and Maimai are behind Mike, ready to run.
+* noise birds
++ tree 300 100 88 back
+mike 262 proud back=1
+haru 170 happy
+maimai 56 happy
+ミケ> いち 、 に 、 さん … | {いち One}, {に two}, {さん three}...
+* sound whistle
+haru offL by=run in=1
+maimai sweat
+* wait .6
+ミケ> … なな 、 はち … | ...{なな seven}, {はち eight}...
+maimai 62 sweat by=slide in=1.4
+ミケ> … きゅう 、 じゅう ！ | ...{きゅう nine}, {じゅう ten}!
+* mark ten
+* wait .4
+ミケ> もう いい かい ？ | {もう+いい+かい Ready}?
+maimai shock
+マイマイ> ま 、 まあだ だ よ ！ | {まあだ+だ+よ N-not yet}!
+* wait .5
+[park wide cut=wipe] Haru is behind a round bush. It's much too small, and Haru's head sticks out at the top.
+haru 90 sweat
++ x0bush 90 196 110
++ tree 300 100 88 back
+mike 262 sleepy back=1
+?> ミケ | もう いい かい ？ | {もう+いい+かい Ready}? | ハル
+- right | もう いい よ ！ | {もう+いい+よ Ready}!
+- near | まあだ だ よ ！ | {まあだ+だ+よ Not yet}! | いち 、 に 、 さん … もう いい かい ？ | {いち One}, {に two}, {さん three}... {もう+いい+かい Ready}?
+- near | おはよう ！ | {おはよう Good morning}! | おはよう ？ … もう いい かい ？ | {おはよう Good morning}? ...{もう+いい+かい Ready}?
+haru happy
+% みつけた ！ | Found (You)!
+[park wide cut=wipe] Mike turns around and looks straight at the bush. Haru's head is still sticking out of it.
+haru 90 sweat
++ x0bush 90 196 110
+mike 230 happy
+* sound sparkle
+ミケ> みつけた ！ | {みつけた Found} (you)!
+haru laugh
+ハル> えっ ！ ？ | {えっ What}?!
+[park wide cut=wipe] Maimai has moved about one step. They're standing in the middle of the grass with both eyes shut.
+maimai 90 sleepy
+mike 230 puzzled from=right by=walk in=1
+* wait .6
+ミケ> … みつけた 。 | ...{みつけた Found} (you).
+maimai shock
+マイマイ> えっ ！ ？ | {えっ What}?!
+* react mike laugh
+[park wide] Haru, Maimai and Mike stand together on the grass. At the far side, a gray tail is sticking up out of a bush.
+haru 40 happy
+maimai 124 happy
+mike 232 proud
++ x0kittentail 306 152 90 id=tail
++ x0bush 306 192 78
+ミケ> いち 、 に ！ みつけた ！ | {いち One}, {に two}! {みつけた Found} (you)!
+* mark tail
+haru puzzled chin,down
+ハル> いち 、 に … | {いち One}, {に two}...
+* sound rattle
+* wait .6
+haru shock
+?> ハル | … だれ ？ | ...{だれ Who} (is that)? | ミケ
+- right | みつけた ！ ねこ ！ | {みつけた Found} (you)! {ねこ A cat}!
+- near | いち 、 に ！ | {いち One}, {に two}! | に ？ … だれ ？ | {に Two}? ...{だれ Who} (is that)?
+- wrong | いち 、 に … はい 。 | {いち One}, {に two}... {はい yes}. | … はい 。 | ...{はい All right}.
+&= before
+[street wide weather=rain time=evening] A rainy evening. Mike has left an umbrella for somebody small and gray.
++ x0kitten 120 192 76
++ umbrella 136 140 120
+ミケ> どうぞ ！ | {どうぞ Here you are}! | off
+* wait .6
+&= good | みつけた ！ ねこ ！ | Found (You)! Cat! | The one who's looking asks もう いい かい？ The ones who hide answer まあだ だ よ or もう いい よ. And then: みつけた！
+^ 「 もう いい かい ？ 」 「 もう いい よ 。 」 「 みつけた ！ 」
+[park wide] The kitten jumps out of the bush and looks up at Mike, full of joy. Everybody laughs.
++ x0bush 300 192 78
++ x0kittenglad 262 192 84
+haru 40 laugh
+maimai 124 happy
+mike 206 love
+* sound cat-meow
+ハル> ねこ ！ | {ねこ A cat}!
+ミケ> みつけた ！ | {みつけた Found} (you)!
+* wait .4
+&= oops | いち 、 に … | One, Two... | もう いい よ means "ready", and みつけた is "found you". The kitten waited very quietly for both.
+^ ねこ も います ！ 「 みつけた ！ 」
+[park wide] Everybody looks away. In the bush, two gray ears come up, very proud to be so good at this.
++ x0kittenpeek 300 146 84
++ x0bush 300 192 78
+haru 40 puzzled
+maimai 124 sleepy
+mike 222 sweat
+* sound rattle
+* wait .8
+mike puzzled
+ミケ> いち 、 に … はい 。 | {いち One}, {に two}... {はい yes}.
+* sound cat-meow
+* wait .5
+haru shock
+&= always
+% … もう いい よ ？ | ...Ready?
+[park wide time=evening cut=iris] Evening, after one more round. Haru waves to Mike. It's time to go home.
+* noise evening
+* sound school-bell
+haru 90 happy wave,down
+mike 210 happy
++ x0bush 300 192 78
+ハル> また あした ！ | {また+あした See you tomorrow}!
+ミケ> また あした ！ | {また+あした See you tomorrow}!
+haru offL by=walk in=1.3
+mike offL by=walk in=1.8
+* wait .8
+[park wide time=evening] The park is empty. Two gray ears come slowly up behind the bush. The kitten is still hiding, and still waiting.
+* noise wind
++ x0kittenpeek 300 146 84
++ x0bush 300 192 78
+* camera in to=290 zoom=1.5 in=1.5
+* mark waiting
+* wait 1
+こねこ> … もう いい よ 。 | ...{もう+いい+よ Ready}. | off
+* wait 1.4
+[nightroom wide time=night cut=iris] Night. Mike lies down for a little while before dinner, counting. Something is missing. Then it thunders outside.
++ cushion 120 188 150 back
+mike 120 sleepy pose=loaf
+ミケ> いち … に … | {いち One}... {に two}...
+* wait .8
+mike plain
+ミケ> … に ？ | ...{に Two}?
+mike shock
+* sound thunder
+* noise rain
+ミケ> ねこ ！ ！ | {ねこ THE CAT}!! | shout
+mike offR by=run in=.8
+&= next | いち ！ に ！ | One! Two!
+[park wide weather=rain time=night] Rain, and the dark park. Mike runs between the trees with a lantern.
++ tree 60 100 90 back
+mike 190 cry hold=lantern,r
+ミケ> もう いい かい ！ ？ | {もう+いい+かい Ready}?!
+? 「 もう いい かい ？ 」 … かくれました=かくれる 。 何[なん] と 言[い]います=言う か 。 | もう いい よ ！ | まあだ だ よ ！ | いち 、 に ！
+= | もう いい よ means "ready". まあだ だ よ means "not yet", and that's what Maimai said. | You've hidden really well. "Ready?" What do you call out? | Ready! | Not yet! | One, two!
+^ 「 もう いい かい ？ 」 「 もう いい よ ！ 」
+? 「 なな 、 はち 、 きゅう … 」 つぎ は 何[なん] です か 。 | じゅう | ろく | よん
+= ten | なな, はち, きゅう, じゅう: seven, eight, nine, ten. Then the looking starts. | "Seven, eight, nine..." What comes next? | Ten | Six | Four
+^ なな 、 はち 、 きゅう 、 じゅう 。
+? だれ が 、 まだ 公園[こうえん] に います=いる か 。 | ねこ | ハル | マイマイ
+= waiting | Everybody went home. The kitten is still behind the bush, waiting for みつけた！ | Who's still in the park? | The cat | Haru | Maimai
+^ ねこ です 。 「 もう いい よ … 」
+~ なな, はち, きゅう, じゅう is seven, eight, nine, ten. もう いい かい？ is ready or not, and みつけた！ is found you!
+^ 「 もう いい かい ？ 」 「 まあだ だ よ 。 」 「 もう いい よ 。 」

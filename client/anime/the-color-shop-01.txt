@@ -1,0 +1,230 @@
+# a-n5-tcs-1 | N5 | 灰色[はいいろ] の 猫[ねこ] | The Gray Cat
+@ kind anime
+@ series the-color-shop 1
+@ subtitles on
+@ about A shop that sells colors doesn't take money. It takes one memory. A gray cat wants red, and hasn't got a red one.
+@ stamp soft double #6E5C7C #D8434E | 色の店 | THE COLOR SHOP | kitten 38 50 110; brush 68 50 90 ink=2
+@ cast はいいろ haiiro I Gray
+@ cast ヤギさん yagi J Yagi
+@ cast ポンタ ponta R Ponta
+@ cast ケロ kero Y Kero
+@ cast ペニー penny M Penny
+@ person redtail animal=cat,gray looks=either top=turtleneck,black legs=longskirt,gray shoes=black accent=tail,red
+@ word ヤギさん | Yagi (a goat)
+@ word ヤギ | a goat; Yagi
+@ word はいいろ | Gray
+@ word えっ | huh?
+@ word あっ | oh!
+@ word 思[おも]い出[で] | a memory
+@ word 灰色[はいいろ] | gray
+@ word では | well then
+@ word びん | a jar; a bottle
+@ word オレンジ | orange
+@ word しっぽ | a tail
+@ word 柿[かき] | a persimmon
+@ word 今晩[こんばん] | tonight
+@ word えーと | let's see; um
+@ word いっしょに | together
+@ word カエル | a frog
+@ word うち | a house; home
+@ word 空[そら] | the sky
+% 夜[よる] の 店[みせ] | A Shop at Night
+[xn5bcolorfront wide] Night, at the end of an alley. One small shop has its lights on. A gray cat walks up to it and looks in the window.
+* noise evening
+haiiro 48 plain from=left by=walk in=2.4
+* wait 1
+はいいろ> 色[いろ] の … 店[みせ] ？ | A {色 color}... {店 shop}? | think
+* wait .8
+* sound door-slide
+* wait .6
+[xn5bcolors wide] Inside, two long shelves are full of jars, and every jar is full of a color. A white goat is talking to a round tanuki.
+* noise home
+yagi 262 plain
+ponta 176 happy
+haiiro 50 shock
+* wait .8
+ポンタ> オレンジ を 、 ください 。 | {オレンジ Orange}, {ください please}.
+yagi happy
+ヤギさん> はい 。 では 、 オレンジ の 思[おも]い出[で] を 、 話[はな]して=話す ください 。 | {はい Certainly}. {では Then} {話して+ください please tell} (me) an {オレンジ orange} {思い出 memory}.
+* wait .6
+ポンタ> えーと … 。 おばあさん の うち に 、 柿[かき] の 木[き] が 、 ありました=ある 。 | {えーと Let's see}... {ありました There was} a {柿 persimmon} {木 tree} at (my) {おばあさん grandma}'s {うち house}.
+[park wide] Long ago, in the sun. A tree full of bright orange persimmons, and a small tanuki under it with both arms up.
+* noise birds
++ xn5bpersimmontree 210 182 150 back
+ponta 120 happy up,up k=.7
+* wait .6
+ポンタ> 毎年[まいとし] 、 いっしょに 、 食[た]べました=食べる 。 とても 、 甘[あま]かった=甘い です 。 | {毎年 Every year}, (we) {食べました ate} (them) {いっしょに together}. (They) {です were} {とても very} {甘かった sweet}. | off
+* sound munch
+* wait 1
+[xn5bcolors mid] The goat listens with his eyes shut. Then he opens them and holds out a jar of orange.
+* noise home
+ponta 92 love
+yagi 250 happy
+* wait .6
+ヤギさん> いい 思[おも]い出[で] です ね 。 はい 、 どうぞ 。 | (That) {です is} a {いい good} {思い出 memory}. {はい All right}, {どうぞ here you are}.
+yagi 250 happy hold,down hold=xn5bjarorange,l,62
+* sound put-down
+ポンタ> ありがとう ございます ！ | {ありがとう+ございます Thank you very much}!
+* wait .6
+[xn5bcolors wide] The tanuki goes out with the jar. The gray cat hasn't moved. Their mouth is open.
+* noise home
+yagi 262 plain
+haiiro 60 shock
+ponta 160 happy hold,down hold=xn5bjarorange,l,56
+ponta offL by=walk in=2.2
+はいいろ> … お金[かね] は 、 いりません=いる か 。 | ...(You) {いりません don't need} {お金 money}?
+yagi happy
+ヤギさん> いりません=いる 。 思[おも]い出[で] を 、 一[ひと]つ 、 聞[き]きます=聞く 。 それ だけ です 。 | (I) {いりません don't}. (I) {聞きます listen} to {一つ one} {思い出 memory}. {それ That} {です is} {だけ all}.
+* mark price
+* titles
+% 何色[なにいろ] が ほしい です か | What Color Do (You) Want?
+[xn5bcolors mid] The gray cat looks along the shelf: every color there is, in a row.
+* noise home
+haiiro 92 love
+yagi 250 plain
+* wait .8
+?> ヤギさん | いらっしゃいませ 。 何色[なにいろ] が 、 いい です か 。 | {いらっしゃいませ Welcome}. {何色 What color} would (you) {いい like}? | はいいろ
+- right | 赤[あか] が 、 ほしい です 。 | (I) {ほしい want} {赤 red}.
+- near | 赤[あか]い が 、 ほしい です 。 | (I) {ほしい want} a {赤い red}. | 赤[あか]い … 何[なん] です か 。 赤[あか]い りんご です か ？ | A {赤い red}... {何 what}? A {赤い#2 red} {りんご apple}?
+- wrong | 灰色[はいいろ] が 、 ほしい です 。 | (I) {ほしい want} {灰色 gray}. | … 灰色[はいいろ] は 、 ありません=ある 。 | ...{ありません There's no} {灰色 gray}.
+[xn5bcolors wide missed=1] The goat turns and looks at the lower shelf. Between black and white there's an empty place, just big enough for one jar.
+yagi 290 sad
+haiiro 204 puzzled face=-1
+* wait 1.4
+はいいろ> 赤[あか] です 。 赤[あか] を 、 ください 。 | {赤 Red}. {赤#2 Red}, {ください please}.
+yagi plain
+[xn5bcolors mid] The cat looks down at their own gray paws.
+* noise home
+haiiro 92 sad
+yagi 250 plain
+はいいろ> わたし は 、 灰色[はいいろ] です 。 だれ も 、 見[み]ません=見る 。 | {わたし I} {です am} {灰色 gray}. {だれ+も Nobody} {見ません looks} (at me).
+* mark look
+haiiro happy
+はいいろ> 赤[あか] は 、 きれい です 。 みんな 、 見[み]ます=見る 。 | {赤 Red} {です is} {きれい beautiful}. {みんな Everybody} {見ます looks} (at it).
+* wait 1
+yagi sad
+ヤギさん> … そう です か 。 | ...I see.
+* wait 1.2
+yagi plain
+?> ヤギさん | では 、 赤[あか]い 思[おも]い出[で] は 、 あります=ある か 。 | {では Then} do (you) {あります have} a {赤い red} {思い出 memory}? | はいいろ
+- right | まだ 、 ありません=ある 。 | {ありません Not} {まだ yet}.
+- near | もう 、 ありません=ある 。 | {ありません Not} {もう anymore}. | もう ？ 前[まえ] は 、 ありました=ある か 。 | {もう Anymore}? (You) {ありました had} (one) {前 before}?
+- wrong | はい 、 たくさん あります=ある ！ | {はい Yes}, (I) {あります have} {たくさん lots}! | では 、 一[ひと]つ 、 話[はな]して=話す ください 。 | {では Then} {話して+ください please tell} (me) {一つ one}.
+&= good | まだ | Not Yet | まだ、ありません is "not yet". もう、ありません is "not anymore". もう is a door that's shut. まだ is a door that hasn't opened yet.
+^ 「 まだ 」 は 、 いい 言葉[ことば] です 。 これ から です から 。
+[xn5bcolors mid] The goat smiles for the first time.
+* noise home
+haiiro 92 sad
+yagi 250 happy
+ヤギさん> まだ 、 です か 。 … いい です ね 。 まだ 。 | {まだ Not yet}, {です is} (it)? ...(That) {です#2 is} {いい nice}. {まだ#2 Not yet}.
+haiiro puzzled
+* wait 1
+&= oops for=2 | 赤[あか]い … 魚[さかな] ？ | A Red... Fish? | まだ、ありません would be "not yet". If you say たくさん, somebody's going to ask to hear one.
+^ 「 たくさん あります 」 と 言[い]う と 、 「 一[ひと]つ 、 話[はな]して ください 」 と 言[い]われます 。
+[xn5bcolors mid] The cat's eyes go left, then right. They're making it up as they go along.
+* noise home
+haiiro 92 sweat
+yagi 250 plain
+はいいろ> 赤[あか]い … えーと … 赤[あか]い … 魚[さかな] ？ | A {赤い red}... {えーと um}... {赤い#2 red}... {魚 fish}?
+yagi puzzled
+ヤギさん> 魚[さかな] の 名前[なまえ] は 、 何[なん] です か 。 | {何 What} {です is} the {魚 fish}'s {名前 name}?
+* wait .8
+はいいろ> … 赤[あか] … 魚[ざかな] … 。 | ...{赤 Red}...{魚 fish}.
+* sound cricket
+* wait 1.2
+yagi laugh
+haiiro cry
+* wait .8
+&= always
+% 今晩[こんばん] だけ | Just for Tonight
+[xn5bcolors wide] The goat puts a jar of red on the floor in front of the cat.
+* noise home
+yagi 262 happy
+haiiro 110 shock
++ xn5bjarred 186 182 84
+* sound put-down
+ヤギさん> 今晩[こんばん] だけ 、 どうぞ 。 | {だけ Just} for {今晩 tonight}. {どうぞ Go ahead}.
+* wait .8
+haiiro love
+* sound splash
+* wait .8
+[xn5bredstreet wide] A street hung with red lanterns. The cat walks under them, and their tail is bright red.
+* noise evening
+redtail 30 proud
+redtail 150 by=walk in=3
+* sound sparkle
+* wait 1
+はいいろ> 赤[あか]い … ！ わたし の しっぽ が 、 赤[あか]い ！ | {赤い Red}...! {わたし+の My} {しっぽ tail} {赤い#2 is red}! | off
+* wait 1
+redtail happy
+redtail 250 by=walk in=3
+* wait .6
+[xn5bredstreet wide] A small green frog is walking right behind the red tail. The cat stops. The frog stops too.
+* noise evening
+redtail 210 happy
+kero 110 sad k=.7
+* wait 1
+redtail puzzled
+* wait .6
+はいいろ> … はい ？ | ...{はい Yes}? | off
+ケロ> うち が 、 わかりません=わかる 。 | (I) {わかりません don't know} (the way) {うち home}.
+redtail shock
+ケロ> 赤[あか]い しっぽ を 、 見[み]ました=見る 。 だから 、 来[き]ました=来る 。 | (I) {見ました saw} a {赤い red} {しっぽ tail}. {だから So} (I) {来ました came}.
+* mark follow
+* wait 1.2
+redtail plain
+はいいろ> … いっしょに 、 行[い]きましょう=行く 。 | ...{行きましょう Let's go} {いっしょに together}. | off
+kero happy
+* wait .6
+redtail offR by=walk in=3 wait=no
+kero offR by=walk in=3.6
+* wait .6
+[xn5bcolorfront wide time=dawn] Almost morning. The cat is back in front of the shop, looking over their shoulder. Their tail is gray again.
+* noise birds
+haiiro 48 shock
+* sound sad-sting
+* wait 1.4
+haiiro plain
+* wait .8
+haiiro happy
+はいいろ> … でも 、 あります=ある 。 赤[あか]い 思[おも]い出[で] が 、 あります=ある ！ | ...{でも But} (I) {あります do}. (I) {あります#2 have} a {赤い red} {思い出 memory}!
+* wait .8
+[xn5bcolors mid] Night again, in the shop. The goat has his eyes shut. The cat is telling the story.
+* noise home
+haiiro 92 happy
+yagi 250 happy
+はいいろ> 小[ちい]さい カエル が 、 わたし の 後[うし]ろ に いました=いる 。 | {いました There was} a {小さい small} {カエル frog} {後ろ behind} {わたし me}.
+ヤギさん> その カエル は 、 何[なに] を 見[み]ました=見る か 。 | {何 What} did {その that} {カエル frog} {見ました see}?
+はいいろ> 赤[あか]い しっぽ です ！ | A {赤い red} {しっぽ tail}!
+ヤギさん> それ から ？ | {それ+から And then}?
+* wait 1
+haiiro plain
+はいいろ> それ から … いっしょに 、 歩[ある]きました=歩く 。 たくさん 、 話[はな]しました=話す 。 | {それ+から And then}... (we) {歩きました walked} {いっしょに together}. (We) {話しました talked} {たくさん a lot}.
+haiiro shock
+はいいろ> … わたし の 顔[かお] を 、 見[み]ました=見る 。 | ...(The frog) {見ました looked} at {わたし+の my} {顔 face}.
+* wait 1.4
+[xn5bcolors wide] The goat gives the cat the jar of red. It's theirs now. But they hold it, and don't open it.
+* noise home
+yagi 262 happy
+haiiro 110 plain hold=xn5bjarred,both,74
+はいいろ> … 明日[あした] も 、 来[き]て=来る も 、 いい です か 。 | ...May (I) {来て come} {明日 tomorrow}, {も too}?
+ヤギさん> はい 。 では 、 手伝[てつだ]って=手伝う ください 。 | {はい Yes}. {では Then} {手伝って+ください please help} (me).
+haiiro shock
+* sound door-slide
+* wait 1
+&= next | 二[ふた]つ の 青[あお] | Two Blues
+[xn5bcolors wide] A small penguin in a striped shirt stands on tiptoe in front of the shelves.
+penny 170 happy up,up
+haiiro 60 shock
+ペニー> 青[あお] を ください 。 空[そら] の 青[あお] です ！ | {青 Blue}, {ください please}! The {青#2 blue} of {空 the sky}!
+? この 店[みせ] で 、 色[いろ] は 、 いくら です か 。 | 思[おも]い出[で] 一[ひと]つ | 千円[せんえん] | 柿[かき] 一[ひと]つ
+= price | お金はいりません。思い出を一つ聞きます: no money, just one memory, told out loud. | How much does a color cost at this shop?
+^ お金[かね] は いりません 。 思[おも]い出[で] を 一[ひと]つ 、 話[はな]します 。
+? カエル は 、 どうして 猫[ねこ] の 後[うし]ろ に いました=いる か 。 | 赤[あか]い しっぽ が 見[み]えました=見える から 。 | 赤[あか]い びん が ほしかった=ほしい から 。 | 猫[ねこ] の 友達[ともだち] だ=です から 。
+= follow | 赤いしっぽを見ました。だから、来ました: the frog was lost, and the red tail was easy to follow. | Why was the frog behind the cat?
+^ うち が わかりません でした 。 赤[あか]い しっぽ は 、 夜[よる] も よく 見[み]えます 。
+? 猫[ねこ] は 「 赤[あか] が ほしい です 」 と 言[い]いました=言う 。 どうして です か 。 | みんな が 見[み]る=見る から 。 | 赤[あか]い りんご が 好[す]き だ=です から 。 | 安[やす]い から 。
+= look | だれも、見ません: the cat thinks nobody looks at gray, and everybody looks at red. | Why does the cat want red?
+^ 「 赤[あか] は 、 みんな 、 見[み]ます 」 と 言[い]いました 。
+~ The color itself is 赤, and a thing of that color is 赤い: 赤がほしいです (I'd like red), 赤いしっぽ (a red tail). 灰色 and 緑 take の instead: 灰色の猫.
+^ 「 赤[あか] 」 は 名前[なまえ] です 。 「 赤[あか]い 」 の 後[あと] に 、 もの の 名前[なまえ] が 来[き]ます 。

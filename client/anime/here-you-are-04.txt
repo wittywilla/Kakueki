@@ -1,0 +1,230 @@
+# a-here-you-are-4 | NEW | どういたしまして | You're Welcome
+@ kind anime
+@ series here-you-are 4
+@ subtitles on
+@ about Somebody is secretly watering the little tree in the park. Everybody is.
+@ stamp plum beads #B3352B #2F7D5B | どういたしまして | YOU'RE WELCOME | x0appletreeone 50 84 46
+@ cast マイマイ maimai T Maimai
+@ cast ハル haru B Haru
+@ cast ミミ mimi G Mimi
+@ cast ペン田 penda C Penda
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word ぼうし | a hat
+@ word はやい | quick, fast
+@ word あか | red
+@ word さいしょ | the first
+@ word なにいろ | what color
+@ word みず | water
+@ word どういたしまして | you're welcome
+@ word りんご | an apple
+@ word ごめんなさい | I'm sorry
+@ word それ | that, near you
+@ word なに | what
+@ word えっ | huh?
+@ word みんな | everybody
+% みず 、 どうぞ 。 | Have Some Water.
+[park wide time=dawn] Early morning in the park. Haru pours water from a can onto a very small green plant, and looks around. Nobody has seen.
+* noise birds
++ x0sprout 192 192 90
+haru 84 happy down,hold hold=x0can,r
+* sound pour
++ x0stream 188 180 104 id=water
+ハル> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}. | whisper
+* wait .4
+* hide water
+haru offL by=run in=.8
+[park wide] Later that morning. Mimi pours water onto the same plant. There's a puddle around it already.
++ x0sprout 192 192 90
++ x0flood 192 196 30
+mimi 84 happy down,hold hold=x0can,r
+* sound pour
++ x0stream 178 180 84 id=water
+ミミ> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}. | whisper
+* wait .4
+* hide water
+mimi offL by=run in=.8
+[park wide time=evening] Evening. Penda's turn, with a bigger puddle. Ponkotsu is waiting behind, with another can.
++ x0sprout 192 192 90
++ x0flood 192 197 65
+penda 84 happy down,hold hold=x0can,r
++ x0stream 196 180 60 id=water
+ponkotsu 300 happy k=.85 hold,down hold=x0can,l
+ペン田> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}. | whisper
+* sound splash
+* hide water
+ponkotsu proud
+ポンコツ3号> みず 、 どうぞ ！ ！ | {どうぞ HAVE} {みず SOME WATER}!! | shout
+penda shock
+* mark puddle
+* wait .5
+% えっ ！ ？ | Huh?!
+[park wide time=dawn cut=wipe] The next morning. Haru, Mimi, Penda and Ponkotsu all arrive at once. Everybody has a can.
+* noise birds
+haru 34 happy k=.8 down,front hold=x0can,r
+mimi 110 happy k=.8 down,front hold=x0can,r
+penda 208 happy k=.72 down,front hold=x0can,r
+ponkotsu 300 happy k=.8 down,front hold=x0can,r
+* wait .5
+haru shock
+mimi sweat
+penda plain
+* sound record-scratch
+ハル> えっ ！ ？ | {えっ Huh}?!
+?> ハル | ミミ さん 、 それ 、 なに ？ | {ミミ Mimi}, {なに what} (is) {それ that}? | ミミ
+- right | … みず です 。 | ...(It) {です is} {みず water}.
+- near | … りんご です 。 | ...(It) {です is} {りんご an apple}. | りんご ？ … それ 、 なに ？ | {りんご An apple}? ...{なに What} (is) {それ that}?
+- near | … ありがとう 。 | ...{ありがとう Thank you}. | ありがとう ？ … それ 、 なに ？ | {ありがとう Thank you}? ...{なに What} (is) {それ that}?
+ミミ> ハル さん 、 それ 、 なに ？ | {ハル Haru}, {なに what} (is) {それ that}?
+haru sweat
+ハル> … みず です 。 | ...(It) {です is} {みず water}.
+haru laugh
+mimi laugh
+[park wide time=dawn] The plant. Only its two leaves are still above the water.
++ x0sprout 170 206 100
++ x0flood 170 200 110
+* sound water-drops
+* mark flood
+* wait 1
+ミミ> ごめんなさい ！ ！ | {ごめんなさい I'M SORRY}!! | off
+ハル> ごめんなさい ！ | {ごめんなさい I'm sorry}! | off
+ポンコツ3号> エラー ！ エラー ！ | {エラー Error}! {エラー#2 Error}! | off
+% みず 、 どうぞ 。 | Have Some Water
+[park wide weather=snow cut=fade] Winter. Snow is falling. The little plant stands under a small yellow umbrella.
+* noise wind
++ x0winterpark 170 192 100 back
++ x0sprouthat 150 192 110
+maimai 60 happy
+マイマイ> … どうぞ 。 | ...{どうぞ Here you are}.
+* wait .8
+[park wide weather=petals cut=fade] Spring, and then another spring. The plant is a thin young tree now.
+* noise birds
++ x0sapling 190 192 110
+haru 70 happy down,hold hold=x0can,r
+mimi 286 happy
++ x0stream 176 176 84 id=water
+ハル> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}.
+* wait .3
+* hide water
+ミミ> ありがとう ！ | {ありがとう Thank you}!
+haru laugh
+ハル> どういたしまして ！ | {どういたしまして You're welcome}!
+* wait .6
+[park wide cut=fade] Many years later, in the fall. The tree is tall and wide. One red apple is hanging on it. Everybody is looking up.
++ x0appletreeone 180 192 112 back
+* wait .8
+haru 22 love k=.75
+mimi 76 love k=.75
+penda 302 love k=.62
+ponkotsu 240 love lcd=りんご k=.55
+* sound sparkle
+* mark tree
+* wait .8
+ハル> どうぞ ！ | {どうぞ You have it}!
+ミミ> どうぞ ！ | {どうぞ You have it}!
+ペン田> どうぞ ！ | {どうぞ You have it}!
+ポンコツ3号> どうぞ ！ | {どうぞ You have it}!
+* wait .5
+[park wide] Nobody takes the apple. Then it lets go of the tree, all by itself. Maimai has just arrived, right underneath.
++ x0appletreeone 190 192 130 back id=t
+maimai 170 happy k=.85 face=1 from=left by=slide in=1.8
+* hide t
++ x0appletree 190 192 130 back
++ x0apple 156 96 117 id=apple
+* sound slide-down
+* move apple 154 130 in=.4
+* sound pop
+maimai shock
+mimi 300 love
+* mark fall
+* wait .7
+?> ミミ | マイマイ さん 、 りんご 、 どうぞ ！ | {マイマイ Maimai}, {どうぞ have} {りんご an apple}! | マイマイ
+- right | … ありがとう ！ | ...{ありがとう Thank you}!
+- near | … なに ？ | ...{なに What}? | りんご です ！ どうぞ ！ | (It) {です is} {りんご an apple}! {どうぞ Here you are}!
+- wrong | … いいえ 、 どうぞ 。 | ...{いいえ No}, {どうぞ you have it}. | えっ … | {えっ Huh}...
+&= before
+[park wide time=evening] A while ago. Maimai brings water to a plant with two dry leaves.
++ x0sproutdry 230 192 90
+maimai 120 happy
++ x0can 176 192 80
+マイマイ> みず 、 どうぞ 。 | {どうぞ Have} {みず some water}.
+* sound water-drops
+* wait .5
+&= good | … ありがとう ！ | ...Thank You! | どうぞ, ありがとう, and then どういたしまして: "here you are", "thank you", "you're welcome". Now you have all three.
+^ 「 どうぞ 。 」 「 ありがとう 。 」 「 どういたしまして 。 」
+[park wide] Maimai has the apple at last. Haru, Mimi and Ponkotsu cheer under the tree.
++ x0appletree 210 192 110 back
+maimai 84 love
++ x0apple 134 192 90
+haru 172 laugh up,up k=.8
+mimi 238 laugh k=.8
+ponkotsu 304 happy up,up k=.75
+* sound munch
+* wait .6
+マイマイ> … りんご … ！ | ...{りんご An apple}...!
+* sound applause
+マイマイ> ミミ さん 、 ありがとう ！ | {ありがとう Thank you}, {ミミ Mimi}!
+ミミ> どういたしまして ！ | {どういたしまして You're welcome}!
+&= oops | いいえ 、 どうぞ … | No, You Have It... | "No, you have it" is polite, but it went on until winter. In the end, somebody has to say ありがとう.
+^ 「 いいえ 、 どうぞ 。 」 「 いいえ 、 どうぞ 。 」 … 「 ありがとう ！ 」
+[park wide weather=snow] It's snowing. Maimai, Mimi and Haru are still standing around the apple. Mimi points at Maimai.
+* noise wind
++ x0winterpark 170 192 100 back
++ x0apple 150 192 90
+maimai 70 sweat
+mimi 226 sweat point,down
+haru 300 sweat
+マイマイ> … いいえ 、 どうぞ … | ...{いいえ No}, {どうぞ you have it}...
+ミミ> いいえ 、 どうぞ … | {いいえ No}, {どうぞ you have it}...
+* wait .5
+ハル> … みんな 、 どうぞ 。 | ...{みんな Everybody}, {どうぞ have some}.
+mimi love
+* sound sparkle
+ミミ> ありがとう ！ | {ありがとう Thank you}!
+ハル> どういたしまして 。 | {どういたしまして You're welcome}.
+&= always
+% どういたしまして ！ | You're Welcome!
+[park wide time=evening cut=iris] One evening, under the tree. Everybody is looking at Maimai now, because of who started all this.
+* noise crickets
++ x0appletree 200 192 110 back
+maimai 60 plain
+haru 158 happy k=.8
+mimi 216 happy k=.8
+penda 306 happy k=.64
+ponkotsu 262 happy lcd=りんご k=.5
+ミミ> マイマイ さん 、 ありがとう ！ | {ありがとう Thank you}, {マイマイ Maimai}!
+ハル> ありがとう ！ | {ありがとう Thank you}!
+maimai proud
+マイマイ> どういたしまして ！ | {どういたしまして You're welcome}!
+* mark quick
+mimi shock
+haru shock
+ハル> … はやい ！ ？ | ...{はやい QUICK}?!
+* react maimai laugh
+[park wide time=dawn] The next morning. There are five little heaps of earth in a row, and a watering can with a bow on it.
+* noise birds
++ x0mound 40 192 90
++ x0mound 100 192 90
++ x0mound 160 192 90
++ x0mound 220 192 90
++ x0mound 280 192 90
++ x0canbow 310 150 90
+* wait .6
+マイマイ> … みず 、 どうぞ 。 | ...{どうぞ Have} {みず some water}. | off
+* wait .8
+&= next | なにいろ ？ | What Color?
+[museum wide] A red wall, or nearly. One round eye opens in the middle of it.
++ x0wallred 170 192 100
++ x0wallredeyes 170 192 100
+* wait .5
+box> あか ？ | {あか Red}?
+? 「 ありがとう ！ 」 … 何[なん] と 言[い]います=言う か 。 | どういたしまして 。 | ごめんなさい 。 | すみません ！
+= quick | For once, Maimai was quick! どういたしまして, "you're welcome". Friends often just say いえいえ. | "Thank you!" What do you say back? | You're welcome. | I'm sorry. | Excuse me!
+^ 「 ありがとう ！ 」 「 どういたしまして ！ 」
+? みんな は 、 なに を あげました=あげる か 。 | みず | ぼうし | プリン
+= puddle | みず, water. Everybody did it in secret, so there was much too much. | What did everybody give the little plant? | Water | A hat | A pudding
+^ みず 、 みず 、 みず 、 みず … ごめんなさい ！
+? さいしょ の 種[たね] は 、 だれ の です か 。 | マイマイ | ミミ | ペン田[だ]
+= tree | In episode 1, Maimai came too late for the apple, and planted the last seed. | Who planted the seed that became the tree? | Maimai | Mimi | Penda
+^ マイマイ です 。 「 … どうぞ 。 」
+~ どうぞ, ありがとう, すみません, ごめんなさい and どういたしまして. With these five, people will always be glad to see you.
+^ どうぞ 、 ありがとう 、 すみません 、 ごめんなさい 、 どういたしまして 。

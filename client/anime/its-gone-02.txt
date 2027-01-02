@@ -1,0 +1,149 @@
+# a-its-gone-2 | NEW | でんわ 、 どこ ？ | Phone... Where?
+@ kind anime
+@ series its-gone 2
+@ subtitles on
+@ about Yamada calls a friend to say that a phone is missing. Think about that for a moment.
+@ stamp square beads #5B4A8A #0B6291 | でんわ 、 どこ ？ | PHONE | phone 50 76 90
+@ cast ヤマダ boss C Yamada
+@ cast ハル haru B Haru
+@ cast マイマイ maimai T Maimai
+@ word とり | a bird
+@ word いえ | a house, a home
+@ word どこ | where
+@ word でんわ | a phone, a phone call
+@ word ない | it isn't there
+@ word あった | there it is, found it
+@ word それ | that, near you
+@ word なに | what
+@ word なか | inside
+@ word うえ | on top
+@ word した | under
+@ word かばん | a bag
+@ word ねこ | a cat
+@ word みみ | an ear
+@ word もしもし | hello, on the phone
+@ word あれ | huh?
+@ word ポケット | a pocket
+@ word て | a hand
+@ word めがね | glasses
+% もしもし ？ | Hello?
+[street wide] Yamada walks down the street with a phone at one ear. A friend answers.
+boss 90 happy ear,down hold=phone,l feet=slippers
++ x0bagtail 156 192 110
+ヤマダ> もしもし ？ ハル さん ？ | {もしもし Hello}? {ハル Haru}?
+* wait .3
+ハル> もしもし ！ | {もしもし Hello}! | phone
+boss puzzled
+* wait .5
+boss 90 shock ear,belly feet=slippers
+ヤマダ> あれ ？ … でんわ … ない ！ | {あれ Huh}? ...(My) {でんわ phone}... (it's) {ない gone}!
+* mark phone
+* wait .5
+[park wide] Haru is in the park, with a phone, too. Haru stops walking, and thinks very hard.
+haru 170 happy ear,down hold=phone,l
+* wait .4
+haru plain
+* wait .6
+haru puzzled
+ハル> … え ？ | ...{え What}?
+* wait .5
+% なか ？ した ？ | Inside? Underneath?
+[street wide] Yamada lifts up the bag, still on the phone, and looks at the ground under it.
+boss 130 sweat ear,hold hold=phone,l;x0bagtail,r tilt=14 feet=slippers
+ヤマダ> かばん の した … ない ！ | {した Under} {かばん the bag}... {ない not here}!
+* wait .4
+[street wide] Yamada puts the bag down, and looks inside. Two ears come up. Then two eyes.
++ x0bagtail 226 192 110 id=b
+boss 140 sweat ear,down hold=phone,l tilt=16 feet=slippers
+ヤマダ> かばん の なか … | {なか In} {かばん the bag}...
+* hide b
+* sound pop
++ x0bagpeek 226 192 110
+* sound cat-meow
+boss plain
+* wait .5
+ヤマダ> … ねこ 。 | ...{ねこ A cat}.
+* wait .5
+boss puzzled
+* mark bag
+* wait .4
+[street wide] Yamada looks everywhere, with the phone still at one ear.
++ x0bagpeek 256 192 110
+boss 170 puzzled ear,down hold=phone,l feet=slippers
+* wait .5
+?> ヤマダ | ハル さん … でんわ 、 どこ ？ | {ハル Haru}... {どこ where} (is my) {でんわ phone}? | ハル | phone
+- right | それ ！ て の なか ！ | {それ That}! {なか In} (your) {て hand}!
+- near | かばん の した 。 | {した Under} (your) {かばん bag}. | した ？ … ない 。 どこ ？ | {した Underneath}? ...{ない Not here}. {どこ Where}?
+- near | それ 、 ねこ 。 | {それ That} (is) {ねこ a cat}. | はい 、 ねこ 。 … でんわ 、 どこ ？ | {はい Yes}, {ねこ a cat}. ...{どこ Where} (is my) {でんわ phone}?
+boss plain
+* wait .6
+% … あった 。 | ...Found (It).
+[street wide] Yamada takes the phone from the ear, and looks at it for a very long time.
+boss 170 plain down,front hold=phone,r feet=slippers
+* sound clock-tick
+* wait 1.2
+boss shock
+* sound sparkle
+ヤマダ> … あった ！ ！ | ...{あった FOUND} (IT)!! | shout
+* mark found
+* wait .4
+[tone wide] Yamada, with a phone, on one side of town. Haru, with a phone, on the other.
+boss 90 happy ear,down hold=phone,l feet=slippers
+haru 250 puzzled ear,down hold=phone,l
+?> ハル | でんわ 、 あった ？ | Did (you) {あった find} (your) {でんわ phone}? | ヤマダ
+- right | あった ！ ありがとう ！ | {あった Found} (it)! {ありがとう Thank you}!
+- near | ない … | (It's) {ない gone}... | え … ？ … あった ？ | {え What}...? ...Did (you) {あった find} (it)?
+- wrong | でんわ … なに ？ | {でんわ A phone}... {なに what}? | … え ？ | ...{え What}?
+&= before
+[room wide time=dawn] Earlier that morning. Yamada's glasses were on top of the head.
+boss 110 puzzled up,down specs=up feet=slippers
+mike 260 happy
+ヤマダ> めがね … ない ！ | (My) {めがね glasses}... (they're) {ない gone}!
+* wait .4
+&= good | あった ！ ありがとう ！ | Found (It)! Thank You! | もしもし is how you say hello on the phone, and only there. なか is inside, した is underneath.
+^ 「 もしもし ？ 」 「 もしもし ！ 」
+[street wide] Yamada bows deeply to the phone, as people do. The cat in the bag watches.
++ x0bagpeek 246 192 110
+boss 130 happy pose=bow front,down hold=phone,l feet=slippers
+ヤマダ> ありがとう ！ | {ありがとう Thank you}!
+* wait .4
+ハル> … はい … | ...{はい Yes}... | phone
+* sound cat-meow
+&= oops | … なに ？ | ...What? | Yamada hadn't had any coffee yet. Haru decided to come over, and be there in person.
+^ 「 でんわ … なに ？ 」 … でんわ は 、 それ です 。
+[street wide] Haru comes running, and points at the phone in Yamada's hand. Yamada is deeply impressed.
+boss 120 love down,front hold=phone,r feet=slippers
+haru 250 tired point,down face=-1 from=right by=run in=1
+ハル> … それ ！ | ...{それ That}!
+ヤマダ> … あった ！ | ...{あった Found} (it)!
+&= always
+% … いえ ？ | ...A House?
+[street wide cut=iris] Yamada walks on, very pleased, with a bag in one hand. The cat's tail points at something on the road.
+* noise birds
+boss 100 proud down,hold hold=x0bagtail,r feet=slippers
+* wait .7
+boss plain
+* wait .4
+[street wide] In the middle of the street sits Maimai, looking left and right, and close to tears.
+maimai 170 cry
++ x0tears 130 126 100
+* wait .6
+マイマイ> … いえ … ない … | ...(My) {いえ house}... (is) {ない gone}...
+* mark house
+* wait .7
+&= next | いえ 、 どこ ？ | House... Where?
+[street wide] Maimai and Yamada look up and down the street. On Maimai's back is a large, round shell.
+maimai 110 sad
+boss 240 puzzled chin,down feet=slippers
+マイマイ> いえ 、 どこ … ？ | {どこ Where} (is my) {いえ house}...?
+? 電話[でんわ] です 。 はじめ に 、 何[なん] と 言[い]います=言う か 。 | もしもし ？ | いただきます 。 | おやすみ 。
+= phone | もしもし is only for the phone. Nobody says it face to face. | The phone rings. What do you say first? | Hello? | Let's eat. | Good night.
+^ 「 もしもし ？ 」
+? かばん の なか に 、 なに が いました=いる か 。 | ねこ | でんわ | とり
+= bag | なか is inside. Yamada saw the cat, and went on looking for the phone. | What was in the bag? | A cat | A phone | A bird
+^ ねこ です 。 ミケ です 。
+? でんわ は 、 どこ に ありました=ある か 。 | て の なか | かばん の した | ポケット の なか
+= found | て is a hand. It was there from the first second. | Where was the phone? | In Yamada's hand | Under the bag | In a pocket
+^ て の なか です 。 「 それ ！ 」
+~ なか is inside, and それ is "that", near the person you're talking to. もしもし is hello on the phone.
+^ 「 でんわ 、 どこ ？ 」 「 それ ！ 」

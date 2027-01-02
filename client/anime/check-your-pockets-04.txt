@@ -1,0 +1,219 @@
+# a-pockets-4 | N5 | 元気[げんき] じゃない 日[ひ] の わたし | Me, on a Bad Day
+@ kind anime
+@ series check-your-pockets 4
+@ subtitles on
+@ about Mei can't get up today. There was one more note, and it's in just the right place.
+@ stamp soft double #7A3A1F #1F5A4E | ゆっくり休んで | ME, ON A BAD DAY | soup 48 52 120; letter 82 30 40 ink=2
+@ cast めい mei T Mei
+@ cast うめこ umeko G Umeko
+@ cast じゅん jun A Jun
+@ cast コフィ kofi R Kofi
+@ word 休[やす]んで | rest
+@ word 休[やす]んだ | rested
+@ word 元気[げんき] | well, fine
+@ word 声[こえ] | a voice
+@ word スープ | soup
+@ word しょっぱい | salty
+@ word 違[ちが]う | wrong, different
+@ word お休[やす]み | time off
+@ word 座[すわ]って | sitting
+@ word 五枚目[ごまいめ] | the fifth (sheet)
+@ word スーツ | a suit
+@ word 返事[へんじ] | an answer, a reply
+@ word 毛布[もうふ] | a blanket
+@ word 温[あたた]めた | warmed up
+@ word いりません | isn't needed
+@ word 手袋[てぶくろ] | gloves
+@ word あたたかい | warm
+@ word いります | to be needed
+@ word お店[みせ] | a shop
+@ word つかれて | tired
+@ word はじめて | for the first time
+@ word クリーニング | dry cleaning
+@ word ココア | cocoa
+@ word 缶[かん] | a tin, a can
+@ word めい | Mei, a name
+@ word うめこ | Umeko, a name
+@ word じゅん | Jun, a name
+@ word コフィ | Kofi, a name
+[xn5qbedam wide time=dawn] A gray Monday morning. The curtain is still shut. Mei sits on the futon with her feet under the cover, and looks at the alarm clock.
+* noise none
++ xn5qbed2 170 190 100
+mei 150 tired pose=seiza wear=pajamas feet=socks
++ xn5qblanket 290 168 90 back
++ alarm 286 190 46
+* wait .8
+めい> … 起[お]きた=起きる 。 でも 、 何[なに] も … できない=できる 。 | ...(I) {起きた woke up}. {でも But} (I) {できない can't} (do) {何+も anything}.
+* wait .8
+[xn5qbedam mid time=dawn] She takes the thick gray blanket, and pulls it over her shoulders. Something makes a small sound.
+mei 170 sad wear=pajamas feet=socks
++ xn5qwrap 170 200 135
+* sound paper
+* wait .6
+mei puzzled
+めい> … 紙[かみ] ？ | ...{紙 Paper}?
+* wait .5
+[xn5qn4 close] A note, with a bit of tape on it. "You should rest today. Can you call the shop? From me."
+* mark note
+めい> 「 今日[きょう] は 、 休[やす]んだ=休む ほう が いい です 。 」 | "(You) {ほう+が+いい+です should} {休んだ rest} {今日 today}." | off
+めい> 「 お店[みせ] に 、 電話[でんわ] が できます=できる か 。 」 | "{できます+か Can} (you do) a {電話 phone call} {に to} the {お店 shop}?" | off
+* wait .8
+[xn5qbedam mid time=dawn] Mei looks at the note for a long time.
+mei 170 plain wear=pajamas feet=socks
++ xn5qwrap 170 200 135
+めい> … できる 。 … 電話[でんわ] だけ 。 | ...(I) {できる can}. ...{だけ Only} the {電話 phone call}.
+* titles
+% 電話[でんわ] | A Phone Call
+[xn5qcall wide] Two pictures side by side. On the left, Mei sits under the blanket with her phone. On the right, Umeko stands in the shop with the receiver of an old telephone.
+* sound phone-ring
+* wait .6
+mei 82 tired pose=seiza wear=pajamas ear,down hold=xn5qphoneside,l,100 feet=socks
++ xn5qwrap2 82 190 100
+umeko 256 plain wear=samue ear,down hold=xn5qreceiver,l,100
+うめこ> はい 、 うめこ クリーニング です 。 | {はい Yes}, (this) {です is} {うめこ Umeko} {クリーニング Cleaning}.
+めい> … めい です 。 | ...(It) {です is} {めい Mei}.
+* wait .5
+?> うめこ | めい さん 。 … 声[こえ] に 、 元気[げんき] が ない ね 。 | {めい Mei}. ...(There) {ない is no} {元気 energy} {に in} (your) {声 voice}. | めい
+- right | すみません 。 今日[きょう] は 、 仕事[しごと] が できません=できる 。 | (I'm) {すみません sorry}. (I) {できません can't do} (my) {仕事 work} {今日 today}.
+- near | すみません 。 今日[きょう] は 、 仕事[しごと] を できません=できる 。 | (I'm) {すみません sorry}. (I) {できません can't do} (my) {仕事+を work} {今日 today}. | 「 仕事[しごと] が 、 できません=できる 」 ね 。 … 分[わ]かった=分かる よ 。 | "{できません Can't do} (my) {仕事+が work}." ...(I) {分かった understand}.
+- near | すみません 。 今日[きょう] は 、 仕事[しごと] が できました=できる 。 | (I'm) {すみません sorry}. (My) {仕事 work} {できました is done} {今日 today}. | もう ？ まだ 、 朝[あさ] の 八時[はちじ] だ よ 。 | {もう Already}? (It) {だ is} {まだ still} {八時 eight o'clock} {朝+の in the morning}.
+* wait .4
+めい> … 休[やす]んで=休む も いい です か 。 | ...{も+いい+です+か May} (I) {休んで take the day off}?
+* wait .3
+umeko gentle wear=samue
+うめこ> うん 。 ゆっくり 休[やす]んで=休む 。 | {うん Yes}. {休んで Rest} {ゆっくり well}.
+* wait .6
+めい> … 明日[あした] は … | ...{明日 Tomorrow}...
+うめこ> 明日[あした] の こと は 、 明日[あした] 。 | {明日+の Tomorrow's} {こと things} (are for) {明日#2 tomorrow}.
+* sound pick-up
+* wait .8
+[xn5qnomorning wide] The shop, later. Two people do the work of three. Jun carries a hill of shirts. He looks at the empty hook by the door.
+umeko 84 plain wear=samue down,hold hold=xn5qiron,r,100
++ xn5qboard 120 190 100
+jun 190 puzzled hold,hold hold=xn5qshirts,both,110
+じゅん> めい さん は ？ | (Where is) {めい Mei}?
+うめこ> 今日[きょう] は 、 休[やす]み 。 | {今日 Today} (is) a {休み day off}.
+じゅん> … はい 。 | ...{はい Okay}.
+* wait .6
+[xn5qnomorning mid] Jun puts the shirts down, and takes out his phone. He types something, deletes it, and types again.
+jun 170 puzzled type,hold hold=phone,r,70
+* sound keyboard
+* wait .6
+* sound keyboard
+じゅん> 「 元気[げんき] … 」 … 違[ちが]う 。 | "Are (you) {元気 well}..." ...{違う No}.
+* wait .6
+jun gentle
+* mark text
+% 何[なに] か 、 いります か | Do You Need Anything?
+[xn5qtext close] Mei's phone. There's a message from Jun on it: "Do you need anything? You can answer anytime."
+* sound phone-buzz
+* wait 1
+[xn5qcall wide] Two pictures again. On the left, Mei looks at her phone under the blanket. On the right, Jun waits in the shop, and looks at his.
+mei 82 tired pose=seiza wear=pajamas hold,down hold=phone,l,70 feet=socks
++ xn5qwrap2 82 190 100
+jun 256 gentle down,hold hold=phone,r,70
+?> じゅん | 「 何[なに] か 、 いります=いる か 。 返事[へんじ] は 、 いつ でも いい です 。 」 | "(Do you) {いります+か need} {何+か anything}? {いつ+でも Anytime} {いい+です is fine} (for) a {返事 reply}." | めい | write
+- right | 「 スープ を ください 。 」 | "{スープ Soup}, {ください please}."
+- near | 「 スープ が ください 。 」 | "{スープ+が Soup}, {ください please}." | 「 スープ が 」 ？ … あ 、 「 スープ を 」 です ね 。 はい ！ | "{スープ+が Soup}"? ...{あ Oh}, (it) {です is} "{スープ+を soup}". {はい Yes}!
+- wrong | 「 スーツ を ください 。 」 | "A {スーツ suit}, {ください please}." | 「 スーツ 」 … ？ … はい 。 僕[ぼく] の が 、 あります=ある 。 | "A {スーツ suit}"...? ...{はい Okay}. (I) {あります have} {僕+の mine}.
+&= before
+[xn5qspring wide] The last day of March was a good day. Mei wrote letters to herself, and put them in her winter things. Four have turned up. There was one more.
++ xn5qcoatflat 84 184 100
++ xn5qboots 262 186 90
+mei 176 happy pose=seiza wear=knit front,down hold=xn5qpen,l,90 feet=socks
++ xn5qsheets 140 192 100
+めい> とても 元気[げんき] な 日[ひ] でした=です 。 | (It) {でした was} a {とても very} {元気+な good} {日 day}. | off
+&= good | はじめて の スープ | His First Soup | をください asks for what you need: スープをください. Jun had never made soup before.
+^ 「 … を ください 」 は 、 お店[みせ] でも 、 友[とも]だち にも 言[い]えます 。
+[xn5qkitchen mid] Jun stands over a steaming pot with a spoon, and tastes it. He's surprised at himself.
+* noise kitchen
++ xn5qpot 96 200 130
+jun 200 happy hold,down hold=xn5qspoon,l,100 feet=socks
+じゅん> … スープ が 、 できました=できる ！ | ...The {スープ soup} {できました is done}!
+* wait .5
+&= oops for=2 | 黒[くろ]い スーツ と スープ | A Black Suit, and Soup | スープ and スーツ are one letter apart, and very different to eat. Jun brought what she asked for, and then he thought about it.
+^ 「 スープ 」 と 「 スーツ 」 は 、 一[ひと]つ だけ 違[ちが]います 。
+[xn5qdoor wide] In front of Mei's door. Jun holds a black suit on a hanger. He looks at the suit, and then at the door.
+jun 200 puzzled hold,down hold=xn5qsuit,l,90
+じゅん> … スーツ で 、 寝[ね]る … ？ … あ 。 スープ だ ！ | ...(To) {寝る sleep} {で in} a {スーツ suit}...? ...{あ Oh}. (It) {だ is} {スープ soup}!
+* wait .5
+&= always
+% ドア の 前[まえ] に | In Front of the Door
+[xn5qdoor wide time=evening] Evening, in front of Mei's door. Jun has put a pot down without a sound, with a note on it. He doesn't ring the bell.
+* noise none
++ xn5qpotcloth 180 190 100
+jun 110 gentle
+* sound put-down
+* wait .6
+[xn5qdoor wide time=evening] Only the pot is left, next to the door.
++ xn5qpotcloth 180 190 100
+* wait 1.4
+* sound phone-buzz
+[xn5qn5 close] The note on the pot, in a boy's crooked handwriting: "It's soup. You should warm it up. I don't need an answer. From Jun."
+* mark soup
+めい> 「 スープ です 。 温[あたた]めた=温める ほう が いい です 。 」 | "(It) {です is} {スープ soup}. (You) {ほう+が+いい+です should} {温めた warm} (it) {温めた up}." | off
+めい> 「 返事[へんじ] は 、 いりません=いる 。 じゅん より 。 」 | "(I) {いりません don't need} a {返事 reply}. {より From} {じゅん Jun}." | off
+* wait .8
+[xn5qroomnight wide] Night. Mei sits at the low table with the blanket around her, and a bowl of soup in front of her. She eats slowly.
+* noise none
+mei 170 gentle pose=seiza wear=pajamas feet=socks
++ xn5qwrap2 170 190 100
++ lowtable 236 190 90
++ xn5qbowl 236 162 90
+* sound slurp
+* wait 1
+めい> … しょっぱい 。 | ...(It) {しょっぱい is salty}.
+* wait .6
+mei happy
+めい> … でも 、 あたたかい 。 | ...{でも But} (it) {あたたかい is warm}.
+* wait 1.2
+% 木曜日[もくようび] | Thursday
+[xn5qshopopen wide cut=wipe] Thursday morning. The door opens. Umeko irons, and Jun carries a coat. Neither of them makes a fuss.
+* sound door-open
+umeko 52 plain wear=samue down,hold hold=xn5qiron,r,100
++ xn5qboard 88 190 100
+jun 186 happy up,down hold=xn5qcoatf,l,80
+mei 286 plain wear=parka from=right by=walk in=1.2
+めい> おはよう ございます 。 お休[やす]み 、 ありがとう ございました 。 | {おはよう+ございます Good morning}. {ありがとう+ございました Thank you} (for) the {お休み time off}.
+めい> … まだ 、 少[すこ]し つかれて=つかれる います=いる 。 | ...(I) {つかれて+います am} {まだ still} {少し a little} {つかれて tired}.
+うめこ> おはよう 。 じゃあ 、 今日[きょう] は 、 座[すわ]って=座る できる 仕事[しごと] ね 。 | {おはよう Good morning}. {じゃあ Then} {今日 today}, {仕事 work} (you) {できる can} (do) {座って sitting}.
+めい> じゅん さん 、 スープ 、 ありがとう ございました 。 | {じゅん Jun}, {ありがとう+ございました thank you} (for) the {スープ soup}.
+* wait .4
+[xn5qtag close] Mei's handwriting on a small paper tag. It's tied to the button of a clean coat, where anybody can see it.
+* sound write
+* mark tag
+めい> 「 今日[きょう] は 、 寒[さむ]い です ね 。 … 」 | "(It) {寒い+です is cold} {今日 today}, isn't it?..." | off
+* wait .6
+[xn5qshop wide] Kofi has his brown coat back, with Mei's tag on it. He laughs out loud, and holds up his own two gloves.
+kofi 236 laugh wear=trench hold,up hold=xn5qkgloves,l,90;xn5qcoattag,r,90
+mei 116 happy
+umeko 46 happy wear=samue
+コフィ> 「 手袋[てぶくろ] を した=する ほう が いい です 。 」 … はい 、 今日[きょう] は 、 あります=ある ！ | "(You) {ほう+が+いい+です should} {した wear} {手袋 gloves}." ...{はい Yes}, (I) {あります have} (them) {今日 today}!
+* wait .5
+コフィ> ありがとう 。 これ は 、 だれ が 書[か]きました=書く か 。 | {ありがとう Thank you}. {だれ+が Who} {書きました+か wrote} {これ this}?
+* wait .5
+[xn5qshop mid] Mei looks at the pen in her hand. She smiles.
+mei 170 happy hold,down hold=xn5qpen,l,100
+めい> … わたし です 。 | ...(It) {です was} {わたし me}.
+* wait 1
+[xn5qmarchfull close] The blossoms of March, on the wall of the shop. Somebody has put all five pieces together. There isn't a hole anymore.
+* noise none
+* wait .8
+めい> 元気[げんき] な 日[ひ] の わたし から 、 元気[げんき] じゃない 日[ひ] の わたし へ 。 | {から From} {わたし+から me} (on a) {元気+な good} {日 day}, {へ to} {わたし#2 me} (on a) {日#2 day} (that) {じゃない isn't}. | off
+* wait 1.2
+&= next | だれ か の 字[じ] | Somebody Else's Handwriting
+[xn5qmycoat2 close] Mei's coat again, a few days later. There's a piece of paper in the pocket. The letters on it are big and strong.
+* wait .8
+めい> … わたし の 字[じ] じゃない 。 | ...(This) {じゃない isn't} {わたし+の my} {字 handwriting}. | off
+* wait .6
+? 五枚目[ごまいめ] の 紙[かみ] は 、 どこ に ありました=ある か 。 | 厚[あつ]い 毛布[もうふ] に ついて=つく いました=いる 。 | ココア の 缶[かん] に 入[はい]って=入る いました=いる 。 | 電話[でんわ] の 下[した] に ありました=ある 。
+= note | She pulled the thick blanket over her shoulders, and heard paper. | Where was the fifth piece of paper?
+^ めい さん は 、 元気[げんき] じゃない 日[ひ] に 、 この 毛布[もうふ] を 使[つか]います 。
+? めい さん が 休[やす]みたい=休む 時[とき] 、 うめこ さん は 何[なん] と 言[い]いました=言う か 。 | 「 ゆっくり 休[やす]んで=休む 」 と 言[い]いました=言う 。 | 「 明日[あした] 来[き]て=来る ください 」 と 言[い]いました=言う 。 | 「 スープ を ください 」 と 言[い]いました=言う 。
+= text | She said yes at once, and she didn't ask why. | What did Umeko say when Mei wanted a day off?
+^ うめこ さん は 、 すぐ に 「 うん 」 と 言[い]いました 。
+? 木曜日[もくようび] 、 めい さん は 元気[げんき] でした=です か 。 | まだ 、 少[すこ]し つかれて=つかれる いました=いる 。 | はい 、 とても 元気[げんき] でした=です 。 | いいえ 、 仕事[しごと] を 休[やす]みました=休む 。
+= tag | She came back, and she said how she was. Umeko gave her a job where she could sit. | Was Mei well on Thursday?
+^ めい さん は 、 「 まだ 、 少[すこ]し つかれて います 」 と 言[い]いました 。
+~ 休んで tells somebody to rest. 仕事ができません is "can't do my work". スープをください asks for what you need.
+^ 「 仕事[しごと] が できません 」 。 「 休[やす]んだ ほう が いい です 」 。 「 スープ を ください 」 。

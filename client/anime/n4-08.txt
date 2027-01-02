@@ -1,0 +1,267 @@
+# a-n4-8 | N4 | 三年生[さんねんせい] の とき 、 聞[き]いた こと | Heard in Third Grade
+@ kind anime
+@ series the-next-platform-over 8
+@ subtitles on
+@ about Long ago, Mimi heard a friend's secret and tried to be kind about it. Nobody at school ever whispered near them again. So how do you tell a new friend what your ears can do?
+@ stamp soft dashed #0B6291 #A33A6B | 三年生のとき | SHHH... | paper 50 52 120; pencil 76 40 60 ink=2
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken U Ken
+@ cast アキ kid P Aki
+@ word 三年生[さんねんせい] | third grade, a third grader
+@ word 引[ひ]っ越[こ]す | to move (to a new home)
+@ word 引[ひ]っ越[こ]し | moving (to a new home)
+@ word 顔[かお] | a face
+@ word 声[こえ] | a voice
+@ word だれか | somebody
+@ word 聞[き]いて | listening
+@ word やめた | stopped
+@ word さびしい | sad, lonely
+@ word 言[い]わないで | don't tell
+@ word しーっ | shh
+@ word やっぱり | after all, on second thought
+@ word やめよう | let's not, I'd better not
+@ word 言[い]おう | (should I) say it
+@ word 思[おも]い出[だ]しました | remembered
+@ word 昔[むかし] | long ago, the past
+@ word 言[い]えません | can't say
+@ word 言[い]いません | won't say, don't say
+@ word いた | was, were (people and animals)
+@ word ごみ | trash
+@ word いない | isn't there (people and animals)
+@ word じゃなかった | wasn't
+@ word ろうか | a hallway
+@ word わからない | can't tell, don't know
+@ word シュート | a shot (at a basket)
+@ word 三点[さんてん] | three points
+@ word 書[か]いて | writing
+@ word 知[し]って | knowing
+@ word 聞[き]いた | heard, listened to
+@ word 聞[き]こえます | can hear, can be heard
+@ word くれた | did for me
+@ word ソラ | Sora (a name)
+@ word 中[なか] | in the middle of
+@ word 悪[わる]い | bad, wrong
+@ word ちゃん | (after a friend's name)
+@ word さびしく | lonely
+@ word 秘密[ひみつ] | a secret
+@ word わざと | on purpose
+@ word 教室[きょうしつ] | a classroom
+% 声[こえ] だけ | Only a Voice
+[n4hats wide time=night] Mimi stands in the workshop at night, holding a red hat with one ear flap.
+* noise crickets
+mimi 185 plain down,hold hold=n4flaps,r,84
+* wait .8
+ミミ> 「 それ は 、 うるさい ね 」 。 | "{それ That} is {うるさい noisy}, isn't it." | think
+mimi happy
+* wait .6
+ミミ> … あの とき 、 だれか が そう 言[い]って=言う くれて=くれる いたら=いる 。 | ...If {だれか somebody} had {言って+くれて+いたら said} {そう that} (to me) {あの+とき back then}. | think
+mimi sad ears=down
+* wait .8
+[class wide time=evening cut=fade] A classroom, long ago. Mimi is small, and stands by themselves.
+* noise none
+mimi 170 plain k=.8 g=188
+ミミ> 三年生[さんねんせい] の とき 、 友達[ともだち] が いた 。 名前[なまえ] は 、 アキ 。 | {とき When} (I) was in {三年生 third grade}, (I) {いた had} a {友達 friend}. The {名前 name} was {アキ Aki}. | think
+mimi happy
+* wait .6
+ミミ> 顔[かお] は 、 もう 忘[わす]れた=忘れる 。 でも 、 声[こえ] は 、 今[いま] も 覚[おぼ]えて=覚える いる 。 | (I) have {もう already} {忘れた forgotten} the {顔 face}. {でも But} (I) {今+も still} {覚えて+いる remember} the {声 voice}. | think
+* titles
+[class close time=evening] Mimi's ears go up.
+mimi C plain ears=up
+* sound door-slide
+* wait .5
+アキ> 先生[せんせい] … 来月[らいげつ] 、 引[ひ]っ越[こ]す ん です 。 | {先生 Teacher}... (I) will {引っ越す move away} {来月 next month}. | off
+アキ> みんな に は 、 まだ 、 言[い]わないで=言う ください 。 | {ください Please} {言わないで don't tell} {みんな everybody} {まだ yet}. | off
+mimi shock
+* sound heartbeat
+* wait 1
+ミミ> ろうか の 、 ずっと 向[む]こう の 声[こえ] だった 。 | (It) {だった was} a {声 voice} {ずっと+向こう far down} the {ろうか hallway}. | think
+ミミ> 聞[き]きたくなかった=聞く 。 でも 、 聞[き]こえて=聞こえる しまった=しまう 。 | (I) {聞きたくなかった didn't want to hear} (it). {でも But} (I) {聞こえて+しまった heard}. | think
+* wait .8
+% どうして 知[し]って いる の ？ | How Do (You) Know?
+[class wide time=day cut=wipe] The next day. Small Mimi holds out a bunch of flowers with both hands.
+* noise birds
+mimi 170 happy hold,hold hold=flowers,both,70 k=.8 g=188
+* wait .5
+ミミ> アキ ちゃん 、 引[ひ]っ越[こ]す ん だ ね 。 さびしく=さびしい なる ね 。 | {アキ Aki}, (you) {だ are} {引っ越す moving}, right. (It) will {なる get} {さびしく lonely}.
+* wait .5
+* noise none
+* sound record-scratch
+* wait 1
+アキ> … どうして 、 知[し]って=知る いる の ？ | ...{どうして How} do (you) {知って+いる know}? | off
+mimi puzzled
+ミミ> 聞[き]こえた=聞こえる から 。 | {から Because} (I) {聞こえた heard} (it).
+* wait .6
+* mark listening
+アキ> … 聞[き]いて=聞く いた の ？ | ...Were (you) {聞いて+いた listening}? | off
+mimi shock hold=none down,down
+* sound thump
+* wait 1
+ミミ> … 違[ちが]う 。 | ...{違う No}. | whisper
+* wait .8
+[n4hall wide time=evening] A long school hallway. Small Mimi walks along it with their ears down.
+mimi 90 sad ears=down k=.8 g=186 from=left by=walk in=2
+アキ> しーっ 。 ミミ が 来[き]た=来る 。 | {しーっ Shh}. {ミミ Mimi} has {来た come}. | off
+* wait .6
+mimi cry
+* wait .8
+ミミ> わたし が 来[く]る と 、 みんな 、 話[はなし] を やめた=やめる 。 | {と When} {わたし I} {来る came}, {みんな everybody} {やめた stopped} {話 talking}. | think
+ミミ> ろうか が 、 とても 静[しず]か に なった=なる 。 | The {ろうか hallway} {なった became} {とても very} {静か quiet}. | think
+* wait 1.4
+[n4hats close time=night cut=fade] Mimi, today. Their eyes are wet.
+* noise crickets
+mimi C cry ears=down
+* wait .8
+ミミ> だから 、 わたし は 、 だれ に も 、 言[い]わなかった=言う 。 | {だから So} {わたし I} {言わなかった didn't tell} {だれ+に+も anybody}. | think
+* wait .8
+mimi sad
+ミミ> … でも 、 メイ さん に は 。 | ...{でも But} {メイ Mei}... | think
+* wait .8
+% 「 聞[き]こえます 」 | "(I) Can Hear"
+[platform wide time=dawn cut=wipe] Morning. Mei sits on bench seven with her hand on her chin.
+* clock 8:08
+* noise platform
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 puzzled chin,down pose=sit wear=overcoat hat=sun face=-1
+* wait .6
+メイ> … ミミ に 、 言[い]おう=言う か な 。 | ...Should (I) {言おう tell} {ミミ Mimi}? | whisper
+* wait .6
+mei sad
+メイ> … やっぱり 、 やめよう=やめる 。 | ...{やっぱり On second thought}, {やめよう let's not}. | whisper
+* wait .6
+[station close time=dawn] Mimi looks very worried.
+mimi C sad ears=up
+ミミ> また 、 同[おな]じ だ 。 わたし に は 、 先[さき] に 聞[き]こえて=聞こえる しまう 。 | (It) {だ is} the {同じ same} {また again}. {わたし I} {聞こえて+しまう end up hearing} (it) {先 first}. | think
+* wait .8
+[platform wide time=dawn] On bench seven, Mei looks worried. She holds up a sign.
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 puzzled hold,hold hold=memo,both pose=sit wear=overcoat hat=sun face=-1
+?> メイ | ミミ ？ 顔[かお] が 、 暗[くら]い よ 。 どう した=する の ？ | {ミミ Mimi}? (Your) {顔 face} is {暗い gloomy}. {どう+した What's wrong}? | ミミ | write
+- right | 昔[むかし] を 思[おも]い出[だ]しました=思い出す 。 | (I) {思い出しました remembered} {昔 the past}.
+- near | 昔[むかし] を 忘[わす]れました=忘れる 。 | (I) {忘れました forgot} {昔 the past}. | え ？ … それ は 、 困[こま]った=困る ね 。 | {え Huh}? ...{それ That} is {困った a problem}, isn't it.
+- wrong | 友達[ともだち] に 会[あ]いました=会う 。 | (I) {会いました met} a {友達 friend}. | えっ 、 今[いま] ？ どこ で ？ | {えっ What}, {今 now}? {どこ Where}?
+* wait .5
+[station wide time=dawn] Mimi sits on a bench, writing in their sketchbook.
++ bench 200 156 120 back
+mimi 200 plain hold,hold hold=sketchbook,both,70 pose=sit
+* sound page-turn
+* wait 1
+ミミ> 今日[きょう] 、 言[い]おう=言う 。 短[みじか]い 言葉[ことば] で 、 いい 。 | (I) will {言おう tell} (her) {今日 today}. {短い Short} {言葉 words} are {いい fine}. | think
+* wait .6
+[tabletop close time=dawn] The page says: "I can hear."
++ n4hear 160 100 150
+* mark page
+* wait 1.8
+[platform wide time=dawn] Across the tracks, Mei is laughing into her phone.
+mei 180 happy down,ear hold=phone,r wear=overcoat hat=sun
+メイ> うん ！ 今日[きょう] も 、 仕事[しごと] 、 頑張[がんば]る ね ！ | {うん Yeah}! {今日 Today}, {も too}, (I) will {頑張る do my best} at {仕事 work}! | phone
+* wait .8
+[station mid time=dawn] Still on the bench, Mimi looks up, and then back at the page. They tear it out.
++ bench 176 196 170 back
+mimi 176 sad hold,hold hold=n4hear,both,84 pose=sit
+* wait 1
+ミミ> … これ を 見[み]たら=見る 、 メイ さん は 、 もう 、 話[はな]さなく=話す なる 。 | ...If {メイ Mei} {見たら sees} {これ this}, (she) will {話さなく+なる stop talking}. | think
+* wait .6
+* sound paper
+mimi cry hold=n4ball,both,84
+* wait 1
+[station wide time=dawn] Ken comes by with a broom. Mimi quickly puts both hands behind their back.
+mimi 110 sweat back,back
+ken 250 plain hold,down hold=mop,l,70 from=right by=walk wear=uniform hat=rail
+?> ケン | 何[なに]か 、 書[か]いた=書く ん です か 。 | Did (you) {書いた write} {何か something}? | ミミ
+- right | はい 。 でも 、 まだ 言[い]えません=言う 。 | {はい Yes}. {でも But} (I) {言えません can't say} (it) {まだ yet}.
+- near | はい 。 でも 、 まだ 言[い]いません=言う 。 | {はい Yes}. {でも But} (I) {言いません won't say} (it) {まだ yet}. | … わたし 、 何[なに]か 悪[わる]い こと 、 しました=する か ？ | ...Did {わたし I} {しました do} {何か something} {悪い bad}?
+- wrong | はい 。 もう 、 言[い]いました=言う 。 | {はい Yes}. (I) {もう already} {言いました said} (it). | え ？ だれ に ？ わたし に ？ いつ ？ | {え Huh}? To {だれ whom}? To {わたし me}? {いつ When}?
+* wait .5
+&= before
+[station close time=dawn] Sora looks up at Mimi.
+* noise birds
+kid C plain hat=oneear k=3.1 g=391
+ミミ> ソラ さん は 、 言[い]って=言う くれた=くれる 。 「 それ は 、 うるさい ね 」 。 | {ソラ Sora} {言って+くれた said} (it) to (me). "{それ That} is {うるさい noisy}, isn't it." | think
+&= good | 隣[となり] の ベンチ | The Next Bench | 言えません is "I can't say it", and 言いません is "I won't". Mimi said "can't", and "yet", and Ken heard both words.
+^ 「 言[い]えません 」 は 、 言[い]いたい けれど できない とき の 言葉[ことば] です 。 「 言[い]いません 」 は 、 言[い]わない と 決[き]めた とき の 言葉[ことば] です 。 ケン は 、 ミミ の 気持[きも]ち が わかりました 。
+[station wide time=dawn] Ken sits down on the bench next to Mimi. He doesn't ask anything.
+* noise birds
++ bench 190 156 140 back
+mimi 150 plain pose=sit
+ken 226 plain pose=sit wear=uniform hat=rail
+* wait 1.4
+ケン> … 待[ま]ちます=待つ よ 。 駅[えき] です から 。 | ...(I) will {待ちます wait}. (This) {です is} a {駅 station}, after all.
+* wait .6
+mimi happy
+* wait 1
+&= oops | 三点[さんてん] シュート | The Three-Pointer | 言えません is "I can't say it", and 言いません is "I won't". The difference is one small sound, and it can hurt somebody's feelings. Luckily, Ken's are easy to mend.
+^ 「 言[い]えません 」 と 「 言[い]いません 」 は 、 似[に]て います が 、 意味[いみ] は 違[ちが]います 。 「 言[い]いません 」 は 、 少[すこ]し 冷[つめ]たく 聞[き]こえます 。 でも 、 ケン は もう 元気[げんき] です 。
+[platform wide time=dawn missed=1] Mei looks up and down the platform, puzzled.
+mei 180 puzzled chin,down wear=overcoat hat=sun
+メイ> … 友達[ともだち] 、 どこ ？ | ...{どこ Where} (is) the {友達 friend}? | whisper
+* wait .8
+[station wide time=dawn missed=2] Ken bows very low to Mimi, just in case.
+mimi 250 shock
+ken 120 plain pose=bow face=1 wear=uniform hat=rail
+ケン> すみません ！ 聞[き]こえません=聞こえる でした ！ | {すみません Sorry}! (I) {聞こえません+でした didn't hear} (it)!
+* wait .8
+[station wide time=dawn] Ken points to a trash can. Mimi throws the paper ball. It misses by a mile, and Mimi goes to pick it up.
+* noise birds
++ trash 290 158 90
+mimi 70 angry
+ken 190 happy down,point wear=uniform hat=rail
++ paperball 90 110 60 id=ball
+* move ball 226 180 in=.7 by=arc
+* sound boing
+* wait .5
+mimi shock
+ken sweat
+* wait .8
+mimi 210 plain by=walk in=1.2
+* wait .6
+&= always
+% 風[かぜ] | The Wind
+[station wide time=dawn weather=wind] A gust of wind takes the ball of paper out of Mimi's hand.
+* clock 8:12
+* noise wind
+mimi 130 shock down,hold
++ paperball 160 110 60 id=ball
+* sound whoosh
+* move ball 360 30 in=.9 by=arc
+ミミ> あっ … ！ | {あっ Oh}...!
+* sound train-pass
+* wait .8
+[platform wide weather=wind] The paper lands at the far, empty end of platform two, and slowly opens up. Nobody sees it.
+* clock none
+* noise wind
++ n4creased 200 168 60 id=page
+* wait 1
+ミミ> … いい 。 だれ も 、 わたし の 紙[かみ] だ と 、 わからない=わかる 。 | ...(It) is {いい fine}. {だれ+も+わからない Nobody will know} (it) {だ is} {わたし my} {紙 paper}. | off
+* wait 1
+[platform wide time=evening cut=fade] Evening. Ken stops sweeping, and picks the page up.
+* clock 18:30
+* noise crickets
+ken 180 puzzled hold,hold hold=n4creased,both,80 wear=uniform hat=rail
+* wait .8
+ケン> 「 聞[き]こえます 」 … ？ | "(I) {聞こえます can hear}"...?
+* wait .6
+ケン> … ごみ 、 じゃない 。 | ...(It) {じゃない isn't} {ごみ trash}.
+* wait 1.2
+&= next | だれか の 言葉[ことば] | Somebody's Words
+[platform wide time=dawn] Mei reads a page pinned to a notice board.
++ n4board 100 100 100
+mei 230 shock wear=overcoat hat=sun
+メイ> 「 聞[き]こえます 」 … だれ が 書[か]いた=書く の ？ | "(I) {聞こえます can hear}"... {だれ Who} {書いた wrote} (this)?
+* wait .6
+[station close time=dawn] Mimi's eyes go wide.
+mimi C shock ears=up
+ミミ> … どうして 、 あそこ に ！ | ...{どうして Why} is (it) {あそこ over there}?! | think
+? アキ は 、 どうして 怒[おこ]った=怒る の です か 。 | ミミ が 秘密[ひみつ] を わざと 聞[き]いた=聞く と 思[おも]った=思う から です 。 | 花[はな] が 好[す]き じゃなかった から です 。 | ミミ が 引[ひ]っ越[こ]す から です 。
+= listening | Mimi said 聞こえた (it reached me), but Aki asked 聞いていたの？ (were you listening?). Those are very different things. | Why was Aki upset?
+^ ミミ は 、 「 聞[き]こえた 」 と 言[い]いました 。 自然[しぜん] に 音[おと] が 入[はい]った 、 と いう 意味[いみ] です 。 でも 、 アキ は 、 ミミ が わざと 「 聞[き]いて いた 」 と 思[おも]いました 。
+? ミミ は 、 どうして 紙[かみ] を メイ に 見[み]せません=見せる でした か 。 | メイ が もう 話[はな]さなく=話す なる と 思[おも]った=思う から です 。 | 字[じ] を 間違[まちが]えた=間違える から です 。 | メイ が 電話[でんわ] を 切[き]った=切る から です 。
+= | これを見たら、メイさんは、もう、話さなくなる。It's what happened in third grade. | Why didn't Mimi show Mei the page?
+^ 三年生[さんねんせい] の とき 、 みんな は 、 ミミ の 前[まえ] で 話[はな]さなく なりました 。 ミミ は 、 メイ も 同[おな]じ に なる と 思[おも]って 、 怖[こわ]く なりました 。
+? ケン は 、 どうして 紙[かみ] を 捨[す]てません=捨てる でした か 。 | だれか の 大切[たいせつ] な 言葉[ことば] だ と 思[おも]った=思う から です 。 | 新[あたら]しい 冗談[じょうだん] だ と 思[おも]った=思う から です 。 | ごみ箱[ばこ] が なかった=ない から です 。
+= | ごみ、じゃない。Ken doesn't say whose it is, but he can tell that it matters. | Why didn't Ken throw the page away?
+^ ケン は 、 紙[かみ] を 見[み]て 、 「 ごみ じゃない 」 と 言[い]いました 。 だれ の 紙[かみ] か は 言[い]いません が 、 大切[たいせつ] な 言葉[ことば] だ と 思[おも]いました 。
+~ 聞こえた says the sound reached you. 聞いていた says you were listening. When Mimi said the first, Aki heard the second, and a friendship ended over it.
+^ 「 聞[き]こえた 」 は 、 音[おと] が 自然[しぜん] に 耳[みみ] に 入[はい]った こと です 。 「 聞[き]いて いた 」 は 、 自分[じぶん] で 聞[き]こう と した こと です 。 似[に]て いる 言葉[ことば] です が 、 意味[いみ] は 大[おお]きく 違[ちが]います 。

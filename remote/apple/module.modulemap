@@ -1,0 +1,1 @@
+module KakuekiRemote { header "kakueki_remote.h" export * }

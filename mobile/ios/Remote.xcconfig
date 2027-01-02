@@ -1,0 +1,2 @@
+// The connection to a server from away. Ordinary builds don't have it: this file is empty until mobile/tools/remote.sh ios has built it.
+#include? "../build/remote/ios.xcconfig"

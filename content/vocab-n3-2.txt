@@ -1,11 +1,11 @@
 # Compound verbs: out and in|だす・こむ|dasu, komu
-言い出す|いいだす|v5|to bring up (a topic)
+言い出す|いいだす|v5|to be the one to say it first
 引き出す|ひきだす|v5|to withdraw (money)
 追い出す|おいだす|v5|to throw out, kick out
 抜け出す|ぬけだす|v5|to slip away, sneak out
 落ち込む|おちこむ|v5|to feel down
 思い込む|おもいこむ|v5|to get the wrong idea and believe it
-割り込む|わりこむ|v5|to push in, jump the queue
+割り込む|わりこむ|v5|to cut in line
 飲み込む|のみこむ|v5|to swallow
 溶け込む|とけこむ|v5|to blend in
 詰め込む|つめこむ|v5|to cram in
@@ -26,13 +26,13 @@
 立ち直る|たちなおる|v5|to get back on one's feet
 見上げる|みあげる|v1|to look up at
 見下ろす|みおろす|v5|to look down on (from above)
-取り上げる|とりあげる|v1|to bring up (a topic); take away from
+取り上げる|とりあげる|v1|to feature, cover (a topic); take away from
 仕上げる|しあげる|v1|to finish off (a piece of work)
 盛り上がる|もりあがる|v5|to get lively, warm up (a party)
 出来上がる|できあがる|v5|to be finished, be ready
-追い越す|おいこす|v5|to overtake
+追い越す|おいこす|v5|to pass (someone ahead)
 待ち合わせる|まちあわせる|v1|to meet at an arranged place
-問い合わせる|といあわせる|v1|to make an enquiry
+問い合わせる|といあわせる|v1|to make an inquiry
 組み合わせる|くみあわせる|v1|to combine
 積み上げる|つみあげる|v1|to pile up high
 読み上げる|よみあげる|v1|to read out loud
@@ -43,7 +43,7 @@
 見渡す|みわたす|v5|to look out over (a view)
 見慣れる|みなれる|v1|to get used to seeing
 聞き取る|ききとる|v5|to catch (what is said)
-振り向く|ふりむく|v5|to look round, turn round
+振り向く|ふりむく|v5|to look around, turn around
 振り返る|ふりかえる|v5|to look back on
 呼びかける|よびかける|v1|to call out to, appeal to
 組み立てる|くみたてる|v1|to assemble
@@ -99,13 +99,13 @@
 # Sound words: how it looks|ぎたいご・ようす|gitaigo: yosu
 すっきり|すっきり|adv|refreshed; neat and simple
 さっぱり|さっぱり|adv|fresh and clean; not at all
-あっさり|あっさり|adv|light (flavour); easily, just like that
+あっさり|あっさり|adv|light (flavor); easily, just like that
 ぴったり|ぴったり|adv|a perfect fit, exactly
 ぎっしり|ぎっしり|adv|jam-packed
 たっぷり|たっぷり|adv|loads of, plenty
 ぴかぴか|ぴかぴか|adj-na|sparkling clean, shiny
 きらきら|きらきら|adv|glittering, twinkling
-がらがら|がらがら|adj-na|nearly empty (train, shop)
+がらがら|がらがら|adj-na|nearly empty (train, store)
 ばらばら|ばらばら|adj-na|in pieces, all over the place
 びしょびしょ|びしょびしょ|adj-na|soaked through
 ぼろぼろ|ぼろぼろ|adj-na|falling apart, worn out (things)
@@ -128,7 +128,7 @@
 ようやく|ようやく|adv|finally, after a long wait
 ついに|ついに|adv|finally, at last (big moment)
 いきなり|いきなり|adv|without warning
-早速|さっそく|adv|straight away, wasting no time
+早速|さっそく|adv|right away, wasting no time
 次々に|つぎつぎに|adv|one after another
 続々と|ぞくぞくと|adv|in a steady stream
 同時に|どうじに|adv|at the same time
@@ -178,7 +178,7 @@
 # Pairs: it happens, you do it|じどうし・たどうし|jidoshi, tadoshi
 曲げる|まげる|v1|to bend (something)
 燃える|もえる|v1|to burn, be on fire
-燃やす|もやす|v5|to set light to, burn (something)
+燃やす|もやす|v5|to set fire to, burn (something)
 溶ける|とける|v1|to melt, dissolve
 溶かす|とかす|v5|to melt (something)
 温まる|あたたまる|v5|to warm up (by itself)
@@ -211,7 +211,7 @@
 性能|せいのう|n|performance (of a machine)
 才能|さいのう|n|talent
 製作|せいさく|vs|making things, manufacture
-制作|せいさく|vs|creating (a film, a work of art)
+制作|せいさく|vs|creating (a movie, a work of art)
 感じ|かんじ|n|feeling, the impression you get
 移動|いどう|vs|moving around, getting from A to B
 異動|いどう|vs|staff transfer
@@ -225,7 +225,7 @@
 握る|にぎる|v5|to grip
 つかむ|つかむ|v5|to grab, seize
 抱く|だく|v5|to hold in your arms, hug
-覚める|さめる|v1|to wake up (naturally)
+覚める|さめる|v1|to wake, come awake
 冷める|さめる|v1|to cool down (food, passion)
 学ぶ|まなぶ|v5|to study, learn about
 教わる|おそわる|v5|to be taught by someone
@@ -282,7 +282,7 @@
 基本|きほん|n|basics
 # Personality|せいかく|seikaku
 素直|すなお|adj-na|honest and open, doing as you're told
-わがまま|わがまま|adj-na|selfish, spoilt
+わがまま|わがまま|adj-na|selfish, spoiled
 勝手|かって|adj-na|doing as you please
 けち|けち|adj-na|stingy
 意地悪|いじわる|adj-na|mean, spiteful
@@ -295,7 +295,7 @@
 陽気|ようき|adj-na|cheerful, jolly
 短気|たんき|adj-na|short-tempered
 のんき|のんき|adj-na|easy-going, carefree
-生意気|なまいき|adj-na|cheeky
+生意気|なまいき|adj-na|mouthy, cocky
 賢い|かしこい|adj-i|wise, smart
 大人しい|おとなしい|adj-i|quiet, no trouble
 ずるい|ずるい|adj-i|sneaky, not fair
@@ -328,10 +328,10 @@
 青春|せいしゅん|n|youth, your younger days
 赤ん坊|あかんぼう|n|baby
 幼児|ようじ|n|toddler, young child
-少年|しょうねん|n|boy (in his teens)
-少女|しょうじょ|n|young girl
+少年|しょうねん|n|boy (school age)
+少女|しょうじょ|n|girl (school age)
 若者|わかもの|n|young people
-成人|せいじん|vs|becoming an adult
+成人|せいじん|vs|adult; coming of age
 中年|ちゅうねん|n|middle age
 年寄り|としより|n|old people
 老人|ろうじん|n|old person
@@ -366,7 +366,7 @@
 健康|けんこう|adj-na|healthy, in good health
 症状|しょうじょう|n|symptom
 頭痛|ずつう|n|headache
-腹痛|ふくつう|n|stomach ache
+腹痛|ふくつう|n|stomachache
 吐き気|はきけ|n|nausea
 咳|せき|n|cough
 くしゃみ|くしゃみ|n|sneeze
@@ -376,7 +376,7 @@
 栄養|えいよう|n|nutrition
 治療|ちりょう|vs|medical treatment
 手術|しゅじゅつ|vs|surgery
-診察|しんさつ|vs|check-up by a doctor
+診察|しんさつ|vs|examination by a doctor
 患者|かんじゃ|n|patient
 骨折|こっせつ|vs|broken bone
 火傷|やけど|vs|burn, scald
@@ -392,7 +392,7 @@
 小麦粉|こむぎこ|n|wheat flour
 酢|す|n|vinegar
 包丁|ほうちょう|n|kitchen knife
-まな板|まないた|n|chopping board
+まな板|まないた|n|cutting board
 皮|かわ|n|skin, peel
 刻む|きざむ|v5|to chop finely
 混ぜる|まぜる|v1|to mix
@@ -402,7 +402,7 @@
 揚げる|あげる|v1|to deep-fry
 蒸す|むす|v5|to steam
 炊く|たく|v5|to cook (rice)
-焦げる|こげる|v1|to get burnt, scorch
+焦げる|こげる|v1|to get burned, scorch
 注ぐ|そそぐ|v5|to pour
 味見|あじみ|vs|having a taste (while cooking)
 # Food and taste|あじ|aji
@@ -413,34 +413,34 @@
 香り|かおり|n|fragrance, aroma
 塩辛い|しおからい|adj-i|salty
 新鮮|しんせん|adj-na|fresh
-腐る|くさる|v5|to rot, go off
+腐る|くさる|v5|to rot, go bad
 かじる|かじる|v5|to nibble, take a bite of
-味わう|あじわう|v5|to taste, savour
+味わう|あじわう|v5|to taste, savor
 お腹がすく|おなかがすく|exp|to get hungry
 喉が渇く|のどがかわく|exp|to be thirsty
-缶詰|かんづめ|n|tinned food
+缶詰|かんづめ|n|canned food
 冷凍|れいとう|vs|freezing (food)
 賞味期限|しょうみきげん|n|best-before date
-大盛り|おおもり|n|extra-large portion
+大盛り|おおもり|n|large portion
 残り物|のこりもの|n|leftovers
 # House and home|すまい|sumai
 住宅|じゅうたく|n|housing
 家賃|やちん|n|rent
 大家|おおや|n|landlord
-洗面所|せんめんじょ|n|washroom
-蛇口|じゃぐち|n|tap
+洗面所|せんめんじょ|n|room with the bathroom sink
+蛇口|じゃぐち|n|faucet
 ほうき|ほうき|n|broom
 雑巾|ぞうきん|n|cloth for cleaning
 掃く|はく|v5|to sweep
 干す|ほす|v5|to hang out to dry
 暮らす|くらす|v5|to live, get by
-一戸建て|いっこだて|n|detached house
+一戸建て|いっこだて|n|single-family house
 日当たり|ひあたり|n|how much sun a place gets
 食卓|しょくたく|n|dining table
 電球|でんきゅう|n|light bulb
-停電|ていでん|vs|power cut
+停電|ていでん|vs|power outage
 手すり|てすり|n|handrail
-散らかる|ちらかる|v5|to be in a mess
+散らかる|ちらかる|v5|to get messy
 散らかす|ちらかす|v5|to make a mess of
 # Money and shopping|おかね|okane
 価格|かかく|n|price (formal)
@@ -456,7 +456,7 @@
 稼ぐ|かせぐ|v5|to earn
 商品|しょうひん|n|goods, merchandise
 売り切れ|うりきれ|n|sold out
-行列|ぎょうれつ|n|queue
+行列|ぎょうれつ|n|line of people waiting
 お得|おとく|adj-na|a good deal
 無駄|むだ|adj-na|a waste, pointless
 贅沢|ぜいたく|adj-na|luxury, extravagant
@@ -504,19 +504,19 @@
 # City and transport|まちとこうつう|machi to kotsu
 都市|とし|n|city
 都会|とかい|n|big city
-歩道|ほどう|n|pavement
-横断歩道|おうだんほどう|n|pedestrian crossing
-踏切|ふみきり|n|level crossing
-線路|せんろ|n|railway track
+歩道|ほどう|n|sidewalk
+横断歩道|おうだんほどう|n|crosswalk
+踏切|ふみきり|n|railroad crossing
+線路|せんろ|n|railroad track
 終点|しゅうてん|n|last stop
 乗客|じょうきゃく|n|passenger
 座席|ざせき|n|seat
 渋滞|じゅうたい|vs|traffic jam
-近道|ちかみち|vs|short cut
+近道|ちかみち|vs|shortcut
 遠回り|とおまわり|vs|detour
 通勤|つうきん|vs|commuting to work
 通学|つうがく|vs|commuting to school
-免許|めんきょ|n|licence
+免許|めんきょ|n|license
 燃料|ねんりょう|n|fuel
 横切る|よこぎる|v5|to cut across
 # Going places|たび|tabi
@@ -530,7 +530,7 @@
 両替|りょうがえ|vs|money changing
 記念|きねん|vs|souvenir of an occasion, commemorating
 名所|めいしょ|n|famous place to visit
-名物|めいぶつ|n|local speciality, what a place is famous for
+名物|めいぶつ|n|local specialty, what a place is famous for
 訪問|ほうもん|vs|visit
 滞在|たいざい|vs|stay, time spent somewhere
 迷子|まいご|n|getting lost, lost child
@@ -541,8 +541,8 @@
 満室|まんしつ|n|fully booked, no vacancies
 # Study and knowledge|がくもん|gakumon
 学習|がくしゅう|vs|learning
-暗記|あんき|vs|learning off by heart
-成績|せいせき|n|marks, results at school
+暗記|あんき|vs|memorizing
+成績|せいせき|n|grades, results at school
 不合格|ふごうかく|n|failing (an exam)
 受験|じゅけん|vs|taking an entrance exam
 進学|しんがく|vs|going on to the next school
@@ -554,7 +554,7 @@
 論文|ろんぶん|n|academic paper, thesis
 実験|じっけん|vs|experiment
 参加|さんか|vs|taking part
-学期|がっき|n|school term
+学期|がっき|n|school term, semester
 学者|がくしゃ|n|scholar
 参考書|さんこうしょ|n|study guide, reference book
 解答|かいとう|vs|solution, written answer
@@ -562,7 +562,7 @@
 # Talking and media|ことばとメディア|kotoba to media
 話題|わだい|n|topic of conversation
 冗談|じょうだん|n|joke
-噂|うわさ|vs|rumour
+噂|うわさ|vs|rumor
 嘘|うそ|n|lie
 悪口|わるぐち|n|saying nasty things
 文句|もんく|n|complaint
@@ -594,8 +594,8 @@
 書類|しょるい|n|paperwork
 契約書|けいやくしょ|n|written contract
 打ち合わせ|うちあわせ|vs|meeting to plan something
-作業|さぎょう|vs|task, work with your hands
-労働|ろうどう|vs|labour
+作業|さぎょう|vs|task, hands-on work (also at a computer)
+労働|ろうどう|vs|labor
 協力|きょうりょく|vs|cooperation
 交代|こうたい|vs|taking over, swapping shifts
 指示|しじ|vs|instructions
@@ -624,11 +624,11 @@
 # Sport and winning|しょうぶ|shobu
 大会|たいかい|n|tournament, convention
 選手|せんしゅ|n|player, athlete
-監督|かんとく|vs|team manager; film director
+監督|かんとく|vs|coach (of a team); movie director
 応援|おうえん|vs|cheering on, support
 優勝|ゆうしょう|vs|coming first, winning the title
 勝負|しょうぶ|vs|contest, bout
-引き分け|ひきわけ|n|draw, tie
+引き分け|ひきわけ|n|tie, draw
 点数|てんすう|n|score, points
 記録|きろく|vs|record
 賞|しょう|n|prize, award
@@ -639,7 +639,7 @@
 鍛える|きたえる|v1|to train, toughen
 得点|とくてん|vs|scoring, points scored
 決勝|けっしょう|n|final (of a tournament)
-引退|いんたい|vs|retiring (from sport, the stage)
+引退|いんたい|vs|retiring (from sports, the stage)
 活躍|かつやく|vs|doing great things, being active
 代表|だいひょう|vs|representative
 # Shape, size and amount|かたちとりょう|katachi to ryo
@@ -675,10 +675,10 @@
 辺り|あたり|n|the area nearby
 手前|てまえ|n|just before, this side of
 先端|せんたん|n|tip, leading edge
-中央|ちゅうおう|n|centre
+中央|ちゅうおう|n|center
 地域|ちいき|n|region
-地方|ちほう|n|district; the provinces
-向かう|むかう|v5|to head towards
+地方|ちほう|n|district; outside the big cities
+向かう|むかう|v5|to head toward
 囲む|かこむ|v5|to surround
 # Clothes and appearance|みかけ|mikake
 服装|ふくそう|n|clothes, how someone's dressed
@@ -687,7 +687,7 @@
 様子|ようす|n|how things look, how someone is
 見た目|みため|n|looks, how it looks
 化粧|けしょう|vs|make-up
-髭|ひげ|n|beard, moustache
+髭|ひげ|n|beard, mustache
 袖|そで|n|sleeve
 襟|えり|n|collar
 裸|はだか|n|naked
@@ -700,24 +700,24 @@
 編む|あむ|v5|to knit
 結ぶ|むすぶ|v5|to tie
 # Loanwords with a twist|カタカナ|katakana
-マンション|マンション|n|block of flats; a flat in one
-コンセント|コンセント|n|electrical socket
+マンション|マンション|n|condo building; a condo or apartment in one
+コンセント|コンセント|n|electrical outlet
 クレーム|クレーム|n|customer complaint
 サービス|サービス|vs|service; something free
 サイン|サイン|vs|signature, autograph
 カンニング|カンニング|vs|cheating in an exam
 テンション|テンション|n|energy, how hyped you are
 スマート|スマート|adj-na|slim, stylish
-ユニーク|ユニーク|adj-na|one of a kind, funny
+ユニーク|ユニーク|adj-na|one of a kind, quirky
 ストレス|ストレス|n|stress
 イメージ|イメージ|vs|image, picture in your mind
 アイデア|アイデア|n|bright idea
 チャンス|チャンス|n|chance, lucky break
-ルール|ルール|n|rules (of a game)
+ルール|ルール|n|rule, rules
 マナー|マナー|n|manners
 アンケート|アンケート|n|questionnaire
 キャンセル|キャンセル|vs|cancellation
-スケジュール|スケジュール|n|timetable, agenda
+スケジュール|スケジュール|n|schedule, what's on your calendar
 グループ|グループ|n|group
 レベル|レベル|n|level
 バランス|バランス|n|balance
@@ -725,13 +725,13 @@
 リサイクル|リサイクル|vs|recycling
 # Set phrases with ki and the body|きをつかう|ki o tsukau
 気がする|きがする|exp|to have a feeling, get the sense
-気がつく|きがつく|exp|to notice; come round
+気がつく|きがつく|exp|to notice; come to
 気に入る|きにいる|exp|to like, take a liking to
 気にする|きにする|exp|to mind, worry about
 気になる|きになる|exp|to be curious about, be on your mind
 気をつける|きをつける|exp|to be careful
 気を使う|きをつかう|exp|to be thoughtful, think of others
-気が合う|きがあう|exp|to get on well
+気が合う|きがあう|exp|to get along well
 気が短い|きがみじかい|exp|to be quick to lose your temper
 気が進まない|きがすすまない|exp|to not feel like it
 手に入れる|てにいれる|exp|to get hold of, get your hands on
@@ -741,12 +741,12 @@
 口が堅い|くちがかたい|exp|good at keeping secrets
 口を出す|くちをだす|exp|to stick your nose in, butt in
 耳が痛い|みみがいたい|exp|the truth hurts
-目が回る|めがまわる|exp|to feel dizzy; be rushed off your feet
+目が回る|めがまわる|exp|to feel dizzy; be swamped
 顔が広い|かおがひろい|exp|to know a lot of people
 頭にくる|あたまにくる|exp|to get really mad
 足を引っ張る|あしをひっぱる|exp|to hold everyone back, drag down
-腹が立つ|はらがたつ|exp|to get annoyed
-首になる|くびになる|exp|to get fired, get the sack
+腹が立つ|はらがたつ|exp|to feel angry, be furious inside
+首になる|くびになる|exp|to get fired
 # Describing: finer adjectives|けいようし|keiyoshi
 素敵|すてき|adj-na|lovely, charming
 見事|みごと|adj-na|brilliant, beautifully done

@@ -1,0 +1,317 @@
+# a-n4-6 | N4 | 雨[あめ] の ホーム | A Platform in the Rain
+@ kind anime
+@ series the-next-platform-over 6
+@ subtitles on
+@ about It's pouring, and there's no roof on Mei's platform today. Mimi has one umbrella, and sends it over. Mei sends it back. Somebody's going to have to climb those stairs.
+@ stamp drop double #0B6291 #A33A6B | 雨のホーム | 12 STEPS | umbrella 50 50 130; drops 50 80 50 ink=2
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken U Ken
+@ cast ソラ kid P Sora
+@ word 屋根[やね] | a roof
+@ word 工事中[こうじちゅう] | under construction
+@ word だめ | no good
+@ word やね | isn't it? (Osaka dialect for だね)
+@ word はくしょん | achoo
+@ word くしょん | choo
+@ word 貸[か]したい | want to lend
+@ word 借[か]りたい | want to borrow
+@ word 降[ふ]って | raining, falling
+@ word 離[はな]れられません | can't leave (a place)
+@ word お届[とど]け物[もの] | a delivery
+@ word 返[かえ]す | to give back
+@ word 三回目[さんかいめ] | the third time
+@ word 怖[こわ]がる | to be scared (said of somebody else)
+@ word おばけ | a ghost
+@ word うさぎ | a rabbit
+@ word 足音[あしおと] | footsteps
+@ word 答[こた]えて | answering
+@ word 質問[しつもん] | a question
+@ word どちら | which (of two); どちらも, both
+@ word 段[だん] | a step (of stairs)
+@ word 十二[じゅうに]段[だん] | twelve steps
+@ word 二十四[にじゅうよん]段[だん] | twenty-four steps
+@ word 止[と]まった | stopped
+@ word 戻[もど]って | going back
+@ word ほっと | (feeling) relieved
+@ word 聞[き]かれる | to be asked
+@ word 忘[わす]れ物[もの] | lost property, something left behind
+@ word 百本[ひゃっぽん] | a hundred (long, thin things)
+@ word 早[はや]く | soon, quickly
+@ word 一緒[いっしょ]に | together
+@ word あげる | to give
+@ word 要[い]りません | don't need
+@ word 一本[いっぽん] | one (long, thin thing)
+@ word はあ | (panting)
+@ word あたたかい | warm
+@ word いく | going (away from me)
+@ word えー | um, well
+@ word だれか | somebody
+@ word ー | (a long, shouted vowel)
+@ word 十一[じゅういち] | eleven
+@ word 十二[じゅうに] | twelve
+@ word 強[つよ]く | strong, hard
+% 一本[いっぽん] の 傘[かさ] | One Umbrella
+[station wide weather=rain] A rainy morning. Ken is holding a microphone. Mimi stands nearby with a closed red umbrella.
+* clock 8:02
+* noise rain
+mimi 130 plain down,hold hold=n4closed,r,84
+ken 260 proud down,hold hold=n4mic,r wear=uniform hat=rail
+* wait .6
+ケン> えー 、 今日[きょう] 、 二番線[にばんせん] に は 、 屋根[やね] が ありません=ある 。 工事中[こうじちゅう] です 。 | Um, {今日 today}, (there) {ありません is no} {屋根 roof} on {二番線 platform two}. (It) {です is} {工事中 under construction}.
+* wait .6
+ken happy
+* mark yane
+ケン> 屋根[やね] が ない と 、 だめ … やね ！ | {ない Without} a {屋根 roof}, (it) is {だめ no good}... {やね right}?!
+* sound rimshot
+* wait .8
+mimi laugh
+* react mimi laugh
+* wait .6
+[n4rain wide weather=rain] Mei stands in the pouring rain, holding on to her wet hat. Behind her is a yellow sign about the roof.
+* noise heavy-rain
+mei 200 sweat head,head wear=overcoat hat=sun
+* wait .8
+* titles
+[station close] Mimi looks down, and then across.
+* noise rain
+mimi C puzzled
+ミミ> 傘[かさ] は 、 一本[いっぽん] しか ない 。 | (There) is {しか+ない only} {一本 one} {傘 umbrella}. | think
+* wait .6
+[n4rain wide weather=rain] Mei holds up a soggy sign. She's smiling as hard as she can.
+* noise heavy-rain
+mei 200 happy hold,hold hold=memo,both wear=overcoat hat=sun
+メイ> 大丈夫[だいじょうぶ] ！ 雨[あめ] は 、 好[す]き ！ | (I) am {大丈夫 OK}! (I) {好き like} {雨 rain}! | write
+* wait .6
+mei shock down,down hold=none
+メイ> は 、 は 、 はくしょん ！ | Ah, ah, {はくしょん achoo}!
+* wait .6
+mei tired
+メイ> … 寒[さむ]い 。 | ...(I) am {寒い cold}. | whisper
+[station wide] Mimi grips the umbrella. Ken comes over.
+* noise rain
+mimi 110 proud down,hold hold=n4closed,r,84
+ken 250 plain from=right by=walk wear=uniform hat=rail
+?> ケン | お客様[きゃくさま] 、 どう しました=する か 。 | {お客様 Excuse me}, {どう+しました is something the matter}? | ミミ
+- right | あの 人[ひと] に 、 この 傘[かさ] を 貸[か]したい=貸す ん です 。 | (I) {貸したい want to lend} {この this} {傘 umbrella} to {あの that} {人 person}.
+- near | あの 人[ひと] に 、 この 傘[かさ] を 借[か]りたい=借りる ん です 。 | (I) {借りたい want to borrow} {この this} {傘 umbrella} from {あの that} {人 person}. | え ？ これ は 、 お客様[きゃくさま] の 傘[かさ] です よ ね 。 | {え Huh}? {これ This} {です is} {お客様 your} {傘 umbrella}, right?
+- wrong | この 傘[かさ] は 、 もう 要[い]りません=要る 。 | (I) {要りません don't need} {この this} {傘 umbrella} {もう any more}. | え ？ こんな に 降[ふ]って=降る いる のに ？ | {え Huh}? {のに Even though} (it) is {降って+いる raining} {こんな this hard}?
+ケン> あの 人[ひと] に 、 届[とど]けたい=届ける ん です ね 。 でも 、 わたし は 、 今[いま] 、 ここ を 離[はな]れられません=離れる … 。 | (You) {届けたい want to deliver} (it) to {あの that} {人 person}, right? {でも But} {わたし I} {離れられません can't leave} {ここ here} {今 right now}...
+% お届[とど]け物[もの] です | A Delivery
+[station wide] A child with their hands in the air runs up to Mimi and Ken. It's Sora.
+mimi 90 plain down,hold hold=n4closed,r,84
+ken 270 happy out,down wear=uniform hat=rail
+kid 180 happy up,up from=left by=run
+ケン> ソラ さん です 。 足[あし] が 、 とても 速[はや]い です よ 。 | (This) {です is} {ソラ Sora}. (Their) {足 legs} {です#2 are} {とても very} {速い fast}.
+ソラ> 持[も]って=持つ いく ！ | (I) will {持って+いく take} (it)!
+* wait .5
+[n4stairs1 wide] Sora runs up the footbridge stairs with the red umbrella.
+* noise rain
+kid 170 happy back=1 down,hold hold=n4closed,r,84 g=188 k=1.05
+* sound running
+* wait .3
+kid g=164 k=.95
+* wait .25
+kid g=138 k=.84
+* wait .25
+kid g=112 k=.74
+* wait .25
+kid g=86 k=.64
+* wait .5
+[n4rain wide weather=rain] Sora holds the red umbrella out to Mei.
+* noise heavy-rain
+mei 250 shock wear=overcoat hat=sun
+kid 120 happy down,hold hold=n4closed,r,84 from=left by=run
+ソラ> お届[とど]け物[もの] です ！ | {お届け物 Delivery}!
+* wait .5
+[n4rain wide weather=rain] Mei stands under the red umbrella. She looks across the tracks, and her smile fades.
+mei 190 happy down,umb hold=umbrella,r wear=overcoat hat=sun
+メイ> ミミ の 傘[かさ] だ 。 … あたたかい 。 | (It) {だ is} {ミミ Mimi's} {傘 umbrella}. ...{あたたかい Warm}.
+* wait .6
+mei puzzled
+メイ> でも 、 ミミ は 、 どう する の ？ | {でも But} {どう what} will {ミミ Mimi} {する do}?
+* wait .6
+[station wide] Sora is back, out of breath, and so is the umbrella.
+* noise rain
+mimi 110 shock
+kid 220 tired hold,down hold=n4closed,l,84 from=right by=run
+ソラ> はあ 、 はあ … 。 返[かえ]す って 。 | {はあ Hah}, {はあ#2 hah}... (She) {って says} to {返す return} (it).
+* wait .5
+mimi proud
+ミミ> … もう 一度[いちど] 、 お願[ねが]い 。 | ...{もう+一度 One more time}, {お願い please}. | whisper
+[n4stairs1 wide] Sora runs up the stairs with the umbrella again. They're much slower now.
+kid 170 tired back=1 down,hold hold=n4closed,r,84 g=188 k=1.05
+* sound footsteps
+* wait .8
+kid g=164 k=.95
+* wait .8
+kid g=138 k=.84
+* wait .9
+[n4stairs1 wide] And back down again. Sora's eyes are closing.
+kid 170 sleepy down,hold hold=n4closed,r,84 g=112 k=.74
+* sound footsteps
+* wait .7
+kid g=150 k=.9
+* wait .8
+kid g=188 k=1.05
+* wait .5
+[station mid] Sora pushes the umbrella into Mimi's hands.
+mimi 110 shock hold,hold hold=n4closed,both,84
+kid 245 angry hip,hip
+ソラ> 三回目[さんかいめ] は 、 いや ！ 自分[じぶん] で 行[い]って=行く ！ | {いや No} {三回目 third time}! {行って Go} {自分 yourself}!
+?> ソラ | どうして 、 自分[じぶん] で 行[い]かない=行く の ？ | {どうして Why} {行かない not go} {自分 yourself}? | ミミ
+- right | 会[あ]う の が 、 少[すこ]し 怖[こわ]い から 。 | {から Because} (I) am {少し a little} {怖い scared} of {会う meeting} (her).
+- near | 会[あ]う と 、 あの 人[ひと] が 怖[こわ]がる から 。 | {から Because} {あの that} {人 person} will {怖がる be scared} if (we) {会う meet}. | え … うさぎ さん 、 おばけ な の ？ | {え Huh}... {うさぎ Rabbit}, are (you) a {おばけ ghost}?
+- wrong | 会[あ]いたくない=会う から 。 | {から Because} (I) {会いたくない don't want to meet} (her). | … じゃ 、 どうして 傘[かさ] を あげる の ？ | ...{じゃ Then} {どうして why} {あげる give} (her) the {傘 umbrella}?
+mimi sad ears=down
+* wait .6
+kid plain down,down
+ソラ> … ふうん 。 でも 、 行[い]って=行く みれば=みる ？ | ...{ふうん Hmm}. {でも But} why not {行って+みれば try going}?
+% 階段[かいだん] | The Stairs
+[n4stairs1 wide] Mimi climbs the footbridge stairs, one step at a time, holding the red umbrella.
+* noise rain
+mimi 170 sweat down,hold hold=n4closed,r,84 g=188 k=1.05 back=1
+* sound footsteps
+* wait .7
+mimi g=150 k=.91
+* wait .6
+mimi g=132 k=.78
+* wait .6
+mimi g=112 k=.65
+ミミ> 十[じゅう] … 十一[じゅういち] … 十二[じゅうに] 。 | {十 Ten}... {十一 eleven}... {十二 twelve}. | whisper
+* wait .6
+mimi shock ears=up back=0
+* noise none
+* sound footsteps
+* wait 1
+ミミ> … 足音[あしおと] だ 。 向[む]こう から も 、 だれか が 来[く]る 。 | ...{足音 Footsteps}. {だれか Somebody} is {来る coming} from {向こう the other side}, {も too}. | think
+[n4stairs2 wide] On the other side of the bridge, Mei is climbing the stairs in her wet hat.
+mei 170 sweat wear=overcoat hat=sun g=188 k=1.05 back=1
+* sound footsteps
+* wait .7
+mei g=150 k=.91
+* wait .6
+mei g=132 k=.78
+* wait .6
+mei g=112 k=.65 back=0
+* wait .4
+メイ> 「 はじめまして 」 … 変[へん] か な 。 | "{はじめまして Nice to meet you}"... Is (that) {変 weird}? | whisper
+* wait .6
+mei sad down,down
+* mark ask
+メイ> … 会[あ]ったら=会う 、 仕事[しごと] の こと 、 聞[き]かれる=聞く よ ね 。 | ...If (we) {会ったら meet}, (I) will be {聞かれる asked} about {仕事 work}, right? | whisper
+* wait 1
+[n4stairs1 close] Mimi heard that. They don't move.
+mimi C sad ears=up
+* sound heartbeat
+* wait 1
+ミミ> 止[と]まった=止まる 。 … わたし も 、 止[と]まって=止まる いる 。 | (She) {止まった stopped}. ...{わたし I} have {止まって+いる stopped}, {も too}. | think
+* wait 1
+* sound footsteps
+* wait .8
+mimi cry ears=down
+ミミ> … 戻[もど]って=戻る いく 。 | ...(She) is {戻って+いく going back}. | think
+* wait .8
+[n4stairs1 wide] Mimi stands still, with the umbrella in both hands.
+mimi 170 sad ears=down hold,hold hold=n4closed,both,84 g=112 k=.65
+ミミ> ほっと した=する 。 それ が 、 少[すこ]し 、 悲[かな]しい 。 | (I) am {ほっと+した relieved}. {それ That} is {少し a little} {悲しい sad}. | think
+* wait .8
+* sound footsteps
+mimi g=132 k=.78
+* wait .7
+mimi g=150 k=.91
+* wait .7
+&= before
+[station close] Mimi looks happy.
+* noise platform
+mimi C happy
+ミミ> 今日[きょう] は 、 わたし の 質問[しつもん] に 、 答[こた]えて=答える くれた=くれる 。 | {今日 Today}, (she) {答えて+くれた answered} {わたし my} {質問 question}. | think
+&= good | 二人[ふたり] で 一本[いっぽん] | One for Two | 貸す is "lend" and 借りる is "borrow". Mimi said both things clearly: what they wanted to do, and why they were scared to do it.
+^ 「 貸[か]す 」 は 自分[じぶん] の もの を 人[ひと] に 使[つか]わせる こと で 、 「 借[か]りる 」 は 人[ひと] の もの を 使[つか]う こと です 。 ミミ は 、 会[あ]う の が 怖[こわ]い と 、 正直[しょうじき] に 言[い]いました 。
+[n4rain wide weather=rain] Sora came after all. They're standing close to Mei, and the red umbrella covers them both.
+* noise rain
+mei 190 happy umb,down hold=umbrella,l wear=overcoat hat=sun
+kid 120 smug
+ソラ> … これ が 、 最後[さいご] だ から ね 。 | ...{これ This} {だ is} the {最後 last} (time), OK?
+* wait .5
+mei laugh
+メイ> ありがとう 。 一緒[いっしょ]に 、 入[はい]ろう=入る 。 | {ありがとう Thank you}. {入ろう Let's get under} (it) {一緒に together}.
+* wait .8
+&= oops | 風[かぜ] の 強[つよ]い 日[ひ] | A Windy Day | 貸す is "lend" and 借りる is "borrow", and it's easy to swap them. 怖い is how you feel, and 怖がる is how somebody else acts. The umbrella had troubles of its own.
+^ 「 貸[か]す 」 と 「 借[か]りる 」 は 、 よく 間違[まちが]えます 。 「 要[い]りません 」 は 、 「 必要[ひつよう] では ありません 」 と いう 意味[いみ] です 。 自分[じぶん] の 気持[きも]ち は 「 怖[こわ]い 」 で 、 ほか の 人[ひと] の 様子[ようす] は 「 怖[こわ]がる 」 です 。 傘[かさ] は 壊[こわ]れました が 、 みんな 無事[ぶじ] です 。
+[station wide missed=1] Ken has the umbrella. He's looking it over with great care.
+* noise rain
+mimi 90 plain
+ken 240 puzzled hold,chin hold=n4closed,l,84 wear=uniform hat=rail
+ケン> … で 、 これ は 、 だれ の 傘[かさ] です か 。 | ...{で So} {だれ whose} {傘 umbrella} {です is} {これ this}?
+* wait .8
+[station wide missed=2] Sora stares up at Mimi's ears.
+* noise rain
+mimi 200 sweat
+kid 110 puzzled chin,down
+ソラ> … うさぎ さん の 耳[みみ] 、 長[なが]い ね 。 | ...{うさぎ Rabbit}, (your) {耳 ears} are {長い long}, aren't they.
+* wait .8
+[station wide weather=wind] The wind catches the umbrella and turns it inside out.
+* noise wind
+mimi 130 shock hold,hold
++ n4inside 198 110 110
+* sound whoosh
+* wait .8
+ミミ> … あ 。 | ...{あ Oh}. | whisper
+* wait .8
+&= always
+% 百本[ひゃっぽん] の 傘[かさ] | A Hundred Umbrellas
+[station wide] Ken puts down a big bin. It's full of lost umbrellas. Sora stares at it.
+* clock 8:10
+* noise rain
+kid 90 plain
+ken 280 happy hip,hip from=right by=walk wear=uniform hat=rail
++ n4umbrellas 190 148 100
+* sound thump
+ケン> あの 、 忘[わす]れ物[もの] の 傘[かさ] なら 、 百本[ひゃっぽん] あります=ある 。 | {あの Um}, as for {忘れ物 lost} {傘 umbrellas}, (we) {あります have} {百本 a hundred}.
+* wait 1
+! シーン
+* wait .6
+kid shock
+* wait .5
+ソラ> … 早[はや]く 、 言[い]って=言う よ ー ！ | ...{言って Say} (so) {早く sooner}!
+* react kid surprised
+* sound thump
+* wait .6
+[n4rain wide weather=rain] Mei waves from under a yellow umbrella.
+* noise rain
+mei 190 happy wave,hold hold=n4yellow,r wear=overcoat hat=sun
+メイ> ミミ ー ！ 借[か]りた=借りる よ ー ！ | {ミミ Mimi}! (I) {借りた borrowed} (one)! | shout
+* wait .8
+[window mid time=evening weather=rain cut=fade] Evening. Mimi sits at home by the window. It's still raining.
+* clock none
+mimi 110 plain pose=sit ears=down
+ミミ> 階段[かいだん] は 、 どちら も 、 二十四[にじゅうよん]段[だん] 。 | {どちら+も Both} {階段 stairs} have {二十四段 twenty-four steps}. | think
+ミミ> わたし は 、 十二[じゅうに]段[だん] 、 上[あ]がった=上がる 。 | {わたし I} {上がった climbed} {十二段 twelve steps}. | think
+* wait .6
+* camera in to=mimi zoom=1.3 in=2
+* mark twelve
+ミミ> メイ さん も 、 十二[じゅうに]段[だん] 、 上[あ]がった=上がる 。 | {メイ Mei} {上がった climbed} {十二段 twelve steps}, {も too}. | think
+* wait .8
+ミミ> … メイ さん は 、 それ を 知[し]らない=知る 。 | ...{メイ Mei} {知らない doesn't know} {それ that}. | think
+* wait 1.2
+&= next | ソラ の 遠回[とおまわ]り | Sora's Long Way Round
+[station wide time=dawn] Sora sits alone on a bench with their hands over their ears.
+* noise platform
++ bench 200 156 120 back
+kid 200 sad ear,ear pose=sit
+* wait .6
+[station close time=dawn] Mimi notices.
+mimi C puzzled ears=down
+ミミ> … ソラ さん も 、 聞[き]きたくない=聞く の か な 。 | ...Maybe {ソラ Sora} {聞きたくない doesn't want to hear}, {も either}. | think
+? 傘[かさ] は 、 どうして 何度[なんど] も 戻[もど]って=戻る きました=くる か 。 | 二人[ふたり] とも 、 相手[あいて] に 使[つか]って=使う ほしかった=ほしい から です 。 | 傘[かさ] が 壊[こわ]れて=壊れる いた=いる から です 。 | ソラ が 道[みち] を 間違[まちが]えた=間違える から です 。
+= | Mimi was worried about Mei, and Mei asked, "But what about Mimi?" Each wanted the other to have it. | Why did the umbrella keep coming back?
+^ ミミ は メイ に 、 メイ は ミミ に 、 傘[かさ] を 使[つか]って ほしい と 思[おも]いました 。 だから 、 傘[かさ] は 何度[なんど] も 行[い]ったり 来[き]たり しました 。
+? メイ は 、 どうして 階段[かいだん] で 止[と]まりました=止まる か 。 | 仕事[しごと] の こと を 聞[き]かれる=聞く の が 怖[こわ]かった=怖い から です 。 | 雨[あめ] が 強[つよ]く なった=なる から です 。 | 電車[でんしゃ] が 来[き]た=来る から です 。
+= ask | 会ったら、仕事のこと、聞かれるよね。She'd have to lie, or tell the truth. | Why did Mei stop on the stairs?
+^ メイ は 、 「 会[あ]ったら 、 仕事[しごと] の こと 、 聞[き]かれる よ ね 」 と 言[い]いました 。 メイ に は 、 今[いま] 、 仕事[しごと] が ありません 。 それ を 知[し]られる の が 怖[こわ]かった の です 。
+? メイ が 知[し]らない=知る こと は 、 何[なん] です か 。 | ミミ も 階段[かいだん] を 上[あ]がった=上がる こと です 。 | ミミ の 傘[かさ] が 赤[あか]い こと です 。 | 駅[えき] に 傘[かさ] が たくさん ある こと です 。
+= twelve | Only Mimi could hear both sets of footsteps. They each climbed twelve of the twenty-four steps. | What doesn't Mei know?
+^ 二人[ふたり] とも 、 十二[じゅうに]段[だん] 上[あ]がって 、 止[と]まりました 。 でも 、 足音[あしおと] が 聞[き]こえた の は 、 ミミ だけ です 。
+~ Ken's joke is 屋根 (a roof) and やね, which is how people in Osaka say だね. だめやね means "that's no good, is it?" in the dialect that Japan's comedians made famous.
+^ 「 屋根[やね] 」 と 「 やね 」 は 、 同[おな]じ 音[おと] です 。 「 だめ やね 」 は 、 大阪[おおさか] の 言葉[ことば] で 、 「 だめ だ ね 」 と いう 意味[いみ] です 。

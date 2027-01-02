@@ -1,0 +1,320 @@
+# a-n3-4 | N3 | 間違[まちが]い電話[でんわ] | Wrong Number, Right Person
+@ kind anime
+@ series five-minutes-to-the-last-train 4
+@ subtitles first
+@ about A stranger calls Harada by mistake, and starts apologizing. He won't stop, and the last train is in five minutes.
+@ stamp soft dashed #0B6291 #B3352B | 間違い電話 | 23:55 | phone 46 52 130; heart 70 34 56 ink=2
+@ cast くまだ kumada C Kumada
+@ cast 原田 goro R Harada
+@ person yukopapa hair=side,gray skin=2 looks=masculine age=older glasses=half top=cardigan,brown,cream legs=pants,charcoal shoes=navy
+@ cast 男の人 yukopapa K The man on the phone
+@ cast 田所 attendant P Tadokoro
+@ cast 運転士 mei T The driver
+@ cast ミミ mimi G Mimi
+@ cast 母 gran D Harada's mother
+@ word 間違[まちが]い電話[でんわ] | a wrong number
+@ word ゆうこ | Yuko, a name
+@ word 四分[よんぷん] | four minutes
+@ word 前回[ぜんかい] | last time
+@ word 五年前[ごねんまえ] | five years ago
+@ word お前[まえ] | you, used by parents to children, and between close friends
+@ word 休憩中[きゅうけいちゅう] | on a break at work
+@ word おきます | to do something for now, or ahead of time
+@ word かけ直[なお]し | calling back
+@ word ころ | when, around the time
+@ word 俺[おれ] | I, casual and often used by men
+@ word 震[ふる]えて | to shake
+@ word 逆[ぎゃく] | the opposite, the other way around
+[station wide time=night] Harada, a man in a polo shirt, sits on the bench with a phone beside him.
+* clock 23:55
+* noise evening
++ bench 190 162 140 back
+goro 160 tired pose=sit
++ phone 236 158 44 turn=90
+* wait 1.2
+* sound phone-ring
+goro shock
+* react goro surprised
+* wait .8
+[tabletop close time=night] A phone is ringing. The screen shows a number and no name.
++ n3ringing 170 104 110
+* sound phone-ring
+* wait 1.4
+原田> 知[し]らない=知る 番号[ばんごう] だ 。 こんな 時間[じかん] に … 。 | {知らない An unfamiliar} {番号 number}. At {こんな+時間 this hour}... | off
+[station mid time=night] Harada picks up the phone and answers.
+goro 170 puzzled cheek,down hold=phone,l,38 face=1
+原田> はい 、 もしもし 。 | {はい Yes}, {もしもし hello}?
+* wait .8
+男の人> … ゆうこ か 。 切[き]らないで=切る くれ 。 お父[とう]さん だ 。 | ...{ゆうこ Yuko}? {切らないで+くれ Don't hang up}. (It) {だ is} {お父さん Dad}. | phone
+goro shock
+* wait 1
+原田> … いいえ 。 わたし は 、 ゆうこ さん で は ありません=ある 。 | ...{いいえ No}. {わたし I} {ありません am not} {ゆうこ Yuko}.
+男の人> 何[なに] も 言[い]わなくて=言う いい 。 ただ 、 聞[き]いて=聞く ほしい ん だ 。 | {言わなくて+いい No need to say} {何+も anything}. (I) {ただ just} {ほしい want} (you) {聞いて to listen}. | phone
+* sound record-scratch
+* titles
+% あと 四分[よんぷん] | Four Minutes Left
+[station wide time=night] Harada walks up to the drinks stand with the phone. Kumada, the bear, looks up.
+* clock 23:56
+* noise evening
++ stall 236 194 100
+kumada 262 plain wear=apron k=1.02
+goro 74 sweat cheek,down hold=phone,l,38
+男の人> お前[まえ] の 結婚式[けっこんしき] に 、 行[い]かなかった=行く こと だ 。 | (It) {だ is} {こと about} {行かなかった not going} to {お前 your} {結婚式 wedding}. | phone
+原田> あのう 、 すみません 。 わたし は … 。 | {あのう Um}, {すみません excuse me}. {わたし I}...
+男の人> 悪[わる]かった=悪い 。 本当[ほんとう] に 、 悪[わる]かった=悪い 。 | (I) {悪かった was wrong}. {本当+に Truly}, (I) {悪かった#2 was wrong}. | phone
+goro cry
+* wait 1
+kumada puzzled
+くまだ> だれ から だ い ？ | {だれ Who} {だ is} (it) {から from}?
+goro sweat
+原田> 知[し]らない=知る 人[ひと] です 。 | {人 Someone} (I) {知らない don't know}. | whisper
+* wait .6
+くまだ> どうして 泣[な]いて=泣く いる ん だ い ？ | {どうして Why} {いる are} (you) {泣いて crying}?
+goro cry
+原田> … いい 話[はなし] な ん です 。 | ...(It) {です is} a {いい good} {話 story}. | whisper
+* sound rimshot
+* wait .8
+[station mid time=night] Kumada puts two paper cups in front of Harada.
++ stand 262 236 110
++ n3watercup 206 172 110
++ n3watercup 238 172 110
+kumada 284 happy wear=apron
+goro 84 puzzled cheek,down hold=phone,l,38
+原田> コーヒー を … 。 | {コーヒー Coffee}... | whisper
+くまだ> はい 、 水[みず] を 二[ふた]つ 。 | {はい Here}, {二つ two} {水 waters}.
+原田> 二[ふた]つ も ？ | {二つ Two}? | whisper
+くまだ> これ から 、 長[なが]い 話[はなし] を する 顔[かお] だ 。 | (That) {だ is} the {顔 face} {これ+から before} a {長い long} {話 talk}.
+goro sweat
+* mark listen
+男の人> ゆうこ 。 聞[き]いて=聞く いる か 。 | {ゆうこ Yuko}. {いる Are} (you) {聞いて listening}? | phone
+[station wide time=night] Tadokoro, the station worker, points at the phone. Harada stands between Tadokoro and Kumada, sweating.
+* clock 23:56
+attendant 56 puzzled down,point wear=uniform face=1
+goro 166 sweat cheek,down hold=phone,l,38
+kumada 282 puzzled wear=apron face=-1
+田所> あと 四分[よんぷん] です よ 。 電車[でんしゃ] で は 、 電話[でんわ] は できません=できる 。 | {あと+四分 Four minutes left}. (You) {できません can't} make {電話 calls} on the {電車 train}.
+?> くまだ | 間違[まちが]い電話[でんわ] だ ね 。 何[なん] と 言[い]う つもり だ い ？ | (It) {だ is} a {間違い電話 wrong number}, {ね isn't it}? {何 What} {だ#2 are} (you) {つもり planning} to {言う say}? | 原田
+- right | すみません 。 番号[ばんごう] が 違[ちが]う と 思[おも]います=思う 。 | {すみません Sorry}. (I) {思います think} the {番号 number} is {違う wrong}.
+- near | すみません 。 番号[ばんごう] を 間違[まちが]えました=間違える 。 | {すみません Sorry}. (I) {間違えました got} the {番号 number} {間違えました wrong}. | 間違[まちが]えた=間違える の は 、 向[む]こう の 人[ひと] だろう=だ 。 | The one who {間違えた made the mistake} is the {人 person} on the {向こう other end}, {だろう right}?
+* wait 1.4
+[station close time=night] Harada waits, with wide eyes. It's completely silent.
+goro C! shock cheek,down hold=phone,l,38
+* noise none
+* wait 1.8
+男の人> … 知[し]って=知る います=いる 。 | ...(I) {知って+います know}. | phone
+* sound record-scratch
+* wait 1.2
+?? 男[おとこ] の 人[ひと] は 、 だれ に 謝[あやま]りたい=謝る の です か 。 | 娘[むすめ] の ゆうこ さん です 。 | 原田[はらだ] さん です 。 | 奥[おく]さん です 。
+= listen | He says お父さんだ, "It's Dad", and that he's sorry he missed Yuko's wedding. | Who does the man want to apologize to?
+^ 「 お父[とう]さん だ 」 と 言[い]って いる の で 、 ゆうこ さん は 娘[むすめ] です 。 結婚式[けっこんしき] に 行[い]かなかった こと を 、 謝[あやま]りたい の です 。
+% あと 三分[さんぷん] | Three Minutes Left
+[room wide time=night cut=fade] An older man in a brown cardigan and glasses stands at a telephone table, holding a piece of paper.
+* clock 23:57
+* noise none
++ n3phoneoff 236 180 110 back
+yukopapa 140 sad cheek,hold hold=n3handset,l,80;n3number,r,46 face=1
+* wait 1
+男の人> 娘[むすめ] は 、 去年[きょねん] 、 番号[ばんごう] を 変[か]えました=変える 。 | (My) {娘 daughter} {変えました changed} (her) {番号 number} {去年 last year}.
+[tabletop close time=night] A piece of paper, soft from being folded. It says ゆうこ, and under that there's a row of dots.
++ n3number 170 100 220
+* wait 1
+男の人> これ は 、 古[ふる]い 番号[ばんごう] です 。 もう だれ も 使[つか]って=使う いない=いる はず でした=です 。 | {これ This} {です is} the {古い old} {番号 number}. {だれ+も Nobody} {はず+でした was supposed to} {使って+いない be using} (it) {もう anymore}. | off
+[room wide time=night] The older man looks down at the telephone.
++ n3phoneoff 236 180 110 back
+yukopapa 140 sweat cheek,hold hold=n3handset,l,80;n3number,r,46 face=1
+男の人> だから 、 毎晩[まいばん] 、 この 番号[ばんごう] に かけて=かける … 謝[あやま]る 練習[れんしゅう] を して=する いた=いる ん です 。 | {だから So} {毎晩 every night}, (I) {いた have been} {かけて calling} {この this} {番号 number}... to {練習 practice} {謝る apologizing}.
+* mark practice
+* wait 1
+男の人> 今夜[こんや] は 、 あなた が 出[で]ました=出る 。 | {今夜 Tonight}, {あなた you} {出ました answered}.
+[station wide time=night] Harada wipes his eyes. Kumada leans in to listen, and so does Tadokoro.
+* clock 23:57
+* noise evening
+kumada 284 cry wear=apron face=-1
+attendant 50 cry wear=uniform face=1
+goro 164 cry cheek,down hold=phone,l,38
+原田> この 番号[ばんごう] は … 今日[きょう] から 、 わたし の です 。 | {この This} {番号 number}... {です is} {わたし+の mine}, {から from} {今日 today}.
+原田> 父[ちち] に は 、 まだ 教[おし]えて=教える いません=いる 。 三年[さんねん] 、 電話[でんわ] して=する いない=いる ん です 。 | (I) {教えて+いません haven't told} (my) {父 father} {まだ yet}. {電話+して+いない Haven't called} in {三年 three years}.
+* wait .8
+男の人> … お父[とう]さん は 、 怒[おこ]って=怒る います=いる か 。 | ...{います Is} (your) {お父さん father} {怒って angry}? | phone
+原田> わかりません=わかる 。 かけよう=かける と して=する 、 いつも 止[と]まって=止まる しまう ん です 。 | (I) {わかりません don't know}. (I) {いつも always} {かけよう+して start to call}, and then {止まって+しまう stop}.
+* wait .8
+男の人> … わたし と 同[おな]じ です ね 。 | ...{同じ Just like} {わたし me}. | phone
+[station mid time=night] Harada holds the phone to the side of his face.
+goro 170 sad cheek,down hold=phone,l,38 face=1
+男の人> 娘[むすめ] の 新[あたら]しい 番号[ばんごう] は 、 知[し]って=知る いる ん です 。 看護師[かんごし] で ね 。 今[いま] 、 休憩中[きゅうけいちゅう] の はず です 。 | (My) {娘 daughter's} {新しい new} {番号 number}, (I) {知って+いる know}. A {看護師 nurse}, {ね you see}. {はず+です Should be} {休憩中 on a break} {今 now}. | phone
+goro shock
+原田> じゃあ 、 かけて=かける ください ！ 今[いま] すぐ ！ | {じゃあ Then} {ください please} {かけて call} (her)! {今+すぐ Right now}!
+* wait .6
+[room wide time=night] The older man stands at the telephone table. The piece of paper is shaking in his hand.
++ n3phoneoff 236 180 110 back
+yukopapa 140 sad cheek,hold hold=n3handset,l,80;n3number,r,46 face=1
+?> 男の人 | 娘[むすめ] は 、 まだ 怒[おこ]って=怒る いる でしょう か 。 | {でしょう Would} (my) {娘 daughter} {まだ still} {怒って+いる be angry}? | 原田 | phone
+- right | 怒[おこ]って=怒る いる かもしれません=かもしれない 。 でも 、 待[ま]って=待つ いる と 思[おも]います=思う 。 | (She) {かもしれません may} {怒って+いる be angry}. {でも But} (I) {思います think} she is {待って waiting}.
+- near | 怒[おこ]って=怒る いて=いる ほしい です 。 | (I) {ほしい want} (her) {怒って+いて to be angry}. | えっ 。 怒[おこ]って=怒る いて=いる ほしい ん です か ？ | {えっ What}? (You) {ほしい want} (her) {怒って+いて to be angry}?
+- wrong | はい 。 きっと 、 まだ 怒[おこ]って=怒る います=いる 。 | {はい Yes}. {きっと Surely} (she) {います is} {まだ still} {怒って angry}. | … そう です よ ね 。 やめて=やめる おきます=おく 。 | ...{そう+です+よ+ね Of course}. (I) {やめて+おきます had better not}.
+&= before
+[station wide time=night] Mimi, a rabbit, plays the guitar next to the bench. An old man is listening with his eyes wide open.
+* noise none
++ bench 262 162 120 back
+mimi 92 happy hold=guitar,both
+jii 258 shock pose=sit face=-1
+* sound lullaby
+box> 前回[ぜんかい] 。 五年前[ごねんまえ] 、 この ホーム で 歌[うた]って=歌う いた=いる 男[おとこ] の 人[ひと] が いた=いる 。 | {前回 Last time}. {五年前 Five years ago}, {いた#2 there was} a {男+の+人 man} who {歌って+いた used to sing} on {この this} {ホーム platform}.
+[cab mid time=night] The driver sits in the cab, looking sad.
+* noise train
+mei 170 sad wear=uniform hat=rail
++ console 170 204 100
+box> その 歌[うた] の 終[お]わり を 、 終電[しゅうでん] の 運転士[うんてんし] だけ が 知[し]って=知る いた=いる 。 | {だけ Only} the {終電 last train's} {運転士 driver} {知って+いた knew} the {終わり end} of {その that} {歌 song}.
+* wait .6
+&= good | 新[あたら]しい 番号[ばんごう] | The New Number | 怒っているかもしれません, "she may be angry", tells the truth, and でも、待っていると思います is what he needed to hear. He called her.
+^ 「 かもしれません 」 は 、 はっきり わからない とき の 言[い]い方[かた] です 。 うそ を つかないで 、 やさしく 伝[つた]えました 。 男[おとこ] の 人[ひと] は 、 電話[でんわ] を かけました 。
+[room wide time=night] The older man stands up very straight at the telephone table.
+* clock 23:58
++ n3phoneoff 236 180 110 back
+yukopapa 140 angry cheek,down hold=n3handset,l,80 face=1
+男の人> わかりました=わかる 。 かけます=かける 。 今[いま] 、 かけます=かける 。 | {わかりました All right}. (I) {かけます will call}. {今 Now}, (I) {かけます#2 will call}.
+* wait .6
+yukopapa 140 sweat cheek,out
+男の人> … 手[て] が 、 震[ふる]えて=震える います=いる 。 | ...(My) {手 hand} {震えて+います is shaking}.
+[station mid time=night] Harada smiles at the phone.
+goro 170 happy cheek,down hold=phone,l,38 face=1
+原田> 大丈夫[だいじょうぶ] です 。 練習[れんしゅう] は 、 もう 十分[じゅうぶん] です よ 。 | (You) will {です be} {大丈夫 fine}. (You) have {もう already} {練習 practiced} {十分 enough}.
+&= oops for=2 | かけ直[なお]し | Calling Back | きっと、まだ怒っています was too honest. 怒っているかもしれません, "she may be", would have left him a little room to hope. Harada had to call him back.
+^ 「 きっと 怒[おこ]って います 」 は 、 少[すこ]し 強[つよ]すぎました 。 「 怒[おこ]って いる かもしれません 」 なら 、 希望[きぼう] が 残[のこ]ります 。 原田[はらだ] さん は 、 急[いそ]いで かけ直[なお]しました 。
+[station wide time=night] Kumada and Tadokoro both stare at Harada. Harada is holding the phone, and it's gone quiet.
+* clock 23:58
+kumada 284 angry cross,cross wear=apron face=-1
+attendant 50 angry hip,hip wear=uniform face=1
+goro 166 sweat cheek,down hold=phone,l,38
+* wait 1.2
+原田> … 切[き]れました=切れる 。 | ...(The line) {切れました went dead}.
+くまだ> かけ直[なお]し なさい 。 | {かけ直し+なさい Call back}.
+* sound phone-ring
+* wait .8
+goro angry
+原田> もしもし ！ 切[き]らないで=切る ください ！ 何[なに] も 言[い]わなくて=言う いい です 。 ただ 、 聞[き]いて=聞く ください ！ | {もしもし Hello}! {ください Please} {切らないで don't hang up}! {言わなくて+いい No need to say} {何+も anything}. {ただ Just} {聞いて listen}, {ください#2 please}!
+* wait .8
+kumada laugh down,down
+くまだ> さっき と 、 逆[ぎゃく] だ ね 。 | (It) {だ is} the {逆 opposite} of {さっき a moment ago}, {ね isn't it}?
+goro cry
+原田> 娘[むすめ]さん は 、 待[ま]って=待つ います=いる ！ かけて=かける ください ！ | (Your) {娘さん daughter} {待って+います is waiting}! {ください Please} {かけて call} (her)!
+&= always
+[station wide time=night] Three of them stand in a row, staring at one phone on the bench.
+* clock 23:58
+* noise none
++ bench 170 184 96
++ phone 170 178 36 turn=90
+kumada 284 sweat wear=apron
+attendant 52 sweat wear=uniform
+goro 170 sweat
+* sound clock-tick
+* wait 1.4
+田所> … まだ です か 。 | ...{まだ Not yet}?
+原田> まだ です 。 | {まだ Not yet}.
+* sound clock-tick
+* wait 1.4
+* sound phone-ring
+kumada shock
+attendant shock
+goro shock
+* wait .6
+[station close time=night] Harada presses the phone close to his ear.
+goro C! sweat cheek,down hold=phone,l,38 face=1
+男の人> 出[で]ました=出る ！ ゆうこ が 、 出[で]ました=出る ！ | (She) {出ました answered}! {ゆうこ Yuko} {出ました#2 answered}! | phone
+* mark late
+原田> なんて 言[い]って=言う いました=いる か ！ | {なんて What} {いました did} (she) {言って say}?
+* wait .8
+男の人> … 「 遅[おそ]い よ 」 って 。 | ..."(You) are {遅い late}," (she) {って said}. | phone
+goro cry
+* sound sparkle
+* wait 1.4
+[station wide time=night] The last train slides in and opens its doors. Everybody is crying.
+* clock 23:59
+* sound arrive
+* sound doors
++ lasttrainopen 170 158 100 back
+kumada 292 cry wear=apron
+attendant 48 cry wear=uniform
+goro 170 cry
+くまだ> さあ 、 次[つぎ] は 、 お客[きゃく]さん の 番[ばん] だ 。 | {さあ Now}, {次 next} {だ is} {お客さん your} {番 turn}.
+goro shock
+原田> えっ 。 わたし の ？ | {えっ What}? {わたし Mine}?
+% 十秒[じゅうびょう] | Ten Seconds
+[station mid time=night] Harada holds the phone and shakes. Behind them, the doors of the last train are open.
+* clock 0:00
+* noise none
++ lasttrainopen 170 200 130 back
+goro 170 sweat cheek,down hold=phone,l,38 face=1
+* sound phone-ring
+* wait 1.2
+原田> … も 、 もしもし 。 俺[おれ] だ けど 。 番号[ばんごう] が 変[か]わって=変わる … 。 | ...H-{もしもし hello}? (It) {だ is} {俺 me}. (My) {番号 number} has {変わって changed}...
+* wait 1
+母> そう いう 電話[でんわ] に は 、 気[き] を つけて=つける います=いる 。 切[き]ります=切る よ 。 | (I) {気+つけて+います am careful} about {電話 calls} like {そう+いう that}. (I) am {切ります hanging up}. | phone
+* sound record-scratch
+goro shock
+原田> 違[ちが]う よ 、 お母[かあ]さん ！ 本当[ほんとう] に 、 俺[おれ] だ よ ！ | {違う No}, {お母さん Mom}! (It) {だ is} {本当+に really} {俺 me}!
+* wait .8
+母> … 小[ちい]さい ころ 、 何[なに] が 怖[こわ]かった=怖い ？ | ...{ころ When} (you) were {小さい little}, {何 what} were (you) {怖かった scared of}? | phone
+goro sweat
+原田> … お母[かあ]さん 。 | ...(You), {お母さん Mom}.
+* wait 1
+[station mid time=night] Kumada and Tadokoro look at each other. Nobody says anything.
+kumada 240 puzzled wear=apron face=-1
+attendant 92 puzzled wear=uniform face=1
+* sound rimshot
+* wait 1.4
+母> お父[とう]さん ！ 早[はや]く=早い 来[き]て=来る ！ 電話[でんわ] ！ | {お父さん Dear}! {来て Come} {早く quick}! {電話 The phone}! | phone
+田所> 乗[の]って=乗る ください ！ 電話[でんわ] は … 何[なに] も 見[み]えません=見える ！ | {乗って Get on}, {ください please}! {電話 The phone}... (I) {見えません can't see} {何+も anything}!
+* sound rimshot
+[station wide time=night] Harada stands inside the train with the phone at his ear. Tadokoro has turned away.
+* noise evening
++ lasttrainopen 170 158 100 back
+goro 170 happy cheek,down hold=phone,l,38 face=1 g=172 k=.8
+attendant 270 plain wear=uniform back=1
+* wait .8
+* sound doors
+* sound leave
+[station wide time=night] The train has gone. Kumada wipes the counter, next to the second cup of coffee.
+* clock none
+* noise evening
++ stall 150 194 100
++ papercuphot 104 131 64
+kumada 176 happy wear=apron k=1.02
+attendant 282 plain wear=uniform face=-1
+くまだ> あの 人[ひと] も 、 ここ で 電話[でんわ] を して=する いた=いる よ 。 五年前[ごねんまえ] の 夜[よる] 。 | {あの That} {人 man} {して+いた made} a {電話 call} {ここ here}, {も too}. One {夜 night}, {五年前 five years ago}.
+田所> だれ に です か 。 | {だれ Who} to?
+* camera in to=kumada zoom=2.4 in=0
+kumada sad
+* mark called
+くまだ> 子供[こども] に 。 でも 、 出[で]なかった=出る 。 メッセージ だけ 、 残[のこ]して=残す いた=いる よ 。 | To (his) {子供 child}. {でも But} {出なかった no answer}. (He) {だけ just} {残して+いた left} a {メッセージ message}.
+* wait 1.6
+[cab mid time=night] The driver's cab, running through the dark.
+* noise train
+mei 170 plain wear=uniform hat=rail
++ console 170 204 100
+* wait 1
+運転士> 「 終電[しゅうでん] で 帰[かえ]る よ 。 話[はな]したい=話す こと が ある 」 。 | "(I) will {帰る come home} on the {終電 last train}. {ある There is} {こと something} (I) {話したい want to talk about}."
+* camera in to=mei zoom=1.6 in=2
+mei sad
+運転士> 五年[ごねん] 、 消[け]して=消す ない よ 。 お父[とう]さん の メッセージ 。 | {五年 Five years}, and (I) {消して+ない haven't deleted} (it). {お父さん Dad's} {メッセージ message}.
+* wait 1
+運転士> … 話[はなし] って 、 何[なん] だった=です の 。 | ...{何 What} {だった was} the {話 talk} (about)?
+* wait 2
+&= next | 部長[ぶちょう] が 泣[な]く | The Boss Cries
+[station wide time=night] Mimi, a rabbit, holds out an envelope. Mori, a man in a suit, is already crying.
+* clock 23:55
+* noise evening
+mimi 104 shock hold,hold hold=envelope,both,70
+boss 236 cry face=-1
+ミミ> 部長[ぶちょう] 、 わたし は まだ 何[なに] も 言[い]って=言う いません=いる 。 | {部長 Boss}, {わたし I} {言って+いません haven't said} {何+も anything} {まだ yet}.
+? 男[おとこ] の 人[ひと] は 、 どうして 毎晩[まいばん] 古[ふる]い 番号[ばんごう] に かけて=かける いました=いる か 。 | 謝[あやま]る 練習[れんしゅう] を したかった=する から です 。 | 新[あたら]しい 番号[ばんごう] を 知[し]らなかった=知る から です 。 | 原田[はらだ] さん と 話[はな]したかった=話す から です 。
+= practice | He knew nobody would answer. He was practicing his apology. | Why did the man call the old number every night?
+^ 古[ふる]い 番号[ばんごう] は 、 だれ も 使[つか]って いない はず でした 。 だから 、 安心[あんしん] して 、 謝[あやま]る 練習[れんしゅう] が できました 。
+? ゆうこ さん の 「 遅[おそ]い よ 」 は 、 どういう 意味[いみ] です か 。 | 電話[でんわ] を 待[ま]って=待つ いた=いる と いう 意味[いみ] です 。 | もう 寝[ね]る 時間[じかん] だ と いう 意味[いみ] です 。 | 電車[でんしゃ] が 遅[おく]れて=遅れる いる と いう 意味[いみ] です 。
+= late | She'd been waiting for him to call, so what she means is "you took your time". | What did Yuko mean by 遅いよ?
+^ ゆうこ さん は 、 お父[とう]さん の 電話[でんわ] を ずっと 待[ま]って いました 。 「 もっと 早[はや]く かけて ほしかった 」 と いう 気持[きも]ち です 。
+? 五年前[ごねんまえ] の 男[おとこ] の 人[ひと] は 、 子供[こども] に 何[なに] を しました=する か 。 | メッセージ を 残[のこ]しました=残す 。 | 手紙[てがみ] を 書[か]きました=書く 。 | 電話[でんわ] で けんか を しました=する 。
+= called | His child didn't pick up, so he left a message. The driver has kept one for five years, too. | What did the man from five years ago do for his child?
+^ 子供[こども] は 電話[でんわ] に 出[で]ません でした 。 それで 、 メッセージ を 残[のこ]しました 。 運転士[うんてんし] も 、 五年前[ごねんまえ] の メッセージ を 消[け]して いません 。
+~ 番号が違います is "you have the wrong number". 番号を間違えました is what the caller says: "I dialed the wrong number".
+^ かけた 人[ひと] は 「 番号[ばんごう] を 間違[まちが]えました 」 、 受[う]けた 人[ひと] は 「 番号[ばんごう] が 違[ちが]います 」 と 言[い]います 。

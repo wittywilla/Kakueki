@@ -1,0 +1,183 @@
+# a-one-two-cat-4 | NEW | いち ！ に ！ | One! Two!
+@ kind anime
+@ series one-two-cat 4
+@ subtitles on
+@ about It's night, it's raining, and somebody small is still waiting to be found.
+@ stamp flower double #0B6291 #A33A6B | いち ！ | に ！ | mike 34 54 96 mood=happy; x0kittencap 70 80 76
+@ cast ミケ mike n Mike
+@ cast おばあさん gran G Grandma
+@ cast ハル haru B Haru
+@ cast ニニ - P Nini
+@ word 六匹[ろっぴき] | six small animals
+@ word ごはん | a meal, rice
+@ word つぎ | next
+@ word じゅう | ten
+@ word サン | San, like the number three
+@ word ろく | six
+@ word いち | one
+@ word に | two
+@ word さん | three
+@ word よん | four
+@ word ご | five
+@ word もう | already, now
+@ word いい | good, ready
+@ word かい | the question at the end of もう いい かい？
+@ word まあだ | not yet: まだ, drawn out
+@ word だ | it is
+@ word よ | you know!
+@ word みつけた | found you!
+@ word ねこ | a cat
+@ word いくつ | how many
+@ word なまえ | a name
+@ word ごめん | sorry, to a friend
+@ word なに | what
+@ word ニニ | Nini, the kitten's name
+% もう いい かい ！ ？ | Ready?!
+[park wide weather=rain time=night] The park at night, in the rain. Mike runs in with a lantern and looks around.
+* noise rain
++ tree 300 100 88 back
+mike 130 cry hold=lantern,r,60 from=left by=run in=1.2
+ミケ> もう いい かい ？ | {もう+いい+かい Ready}?
+* wait .8
+mike 200 sweat by=run in=.8
+ミケ> もう いい かい ！ ？ | {もう+いい+かい READY}?! | shout
+* wait 1.2
+mike sad
+[park wide weather=rain time=night cut=wipe] Mike walks past one bush after another, counting them.
++ x0bush 92 184 56 back
++ x0bush 196 184 56 back
++ x0bush 304 184 56 back
+mike 36 sad hold=lantern,r,60
+ミケ> … いち … | ...{いち One}...
+mike 140 sad by=walk in=1.2
+ミケ> … に … | ...{に two}...
+mike 246 cry by=walk in=1.2
+ミケ> … さん … | ...{さん three}...
+* sound rattle
+* wait .8
+mike plain
+[park wide weather=rain time=night] One more bush, bigger than the others. Two gray ears are just showing at the top. They're very wet.
++ x0kittenpeek 90 130 110
++ x0bush 90 192 105
+mike 220 shock hold=lantern,r,60
+* mark ears
+* wait .8
+?> ニニ | … もう いい よ … | ...{もう+いい+よ Ready}... | ミケ
+- right | みつけた ！ | {みつけた Found} (you)!
+- near | まあだ だ よ 。 | {まあだ+だ+よ Not yet}. | … もう いい よ … | ...{もう+いい+よ Ready}...
+- near | こんばんは 。 | {こんばんは Good evening}. | … もう いい よ … | ...{もう+いい+よ Ready}...
+mike cry
+* sound cat-meow
+% いくつ ？ | How Many?
+[park wide weather=rain time=night] The kitten is out of the bush, soaked and crying. Mike sits down right next to it, with the lantern between them.
++ x0bush 60 192 90
++ x0kittensad 150 192 88
+mike 206 cry hold=lantern,l,60
+* wait .8
+ミケ> … ごめん ね 。 | ...{ごめん I'm sorry}.
+* sound purr
+* wait .6
+mike love
+[kitchen wide cut=iris] Grandma's kitchen, warm and bright. Mike has just come in, dripping, with somebody small and gray. Grandma has an empty bowl in her hands.
+* noise rain
+* sound door-open
++ x0kittensad 306 192 80
+mike 238 sweat
+gran 92 shock down,hold hold=bowl,r feet=slippers
+おばあさん> ミケ さん ！ | {ミケ Mike}!
+gran happy
+?> おばあさん | ごはん です よ 。 いくつ ？ | (It) {です is} {ごはん dinner}, {よ you know}. {いくつ How many}? | ミケ
+- right | いち 、 に ！ | {いち One}, {に two}!
+- near | ご ！ | {ご Five}! | ご ！ ？ … いくつ ？ | {ご FIVE}?! ...{いくつ How many}?
+- wrong | いち 。 | {いち One}. | いち ？ … はい 。 | {いち One}? ...{はい All right}.
+&= before
+[park wide time=evening] Earlier that evening. Everybody has gone home from hide and seek. Somebody is still hiding.
++ x0kittenpeek 170 130 110
++ x0bush 170 192 105
+ニニ> … もう いい よ 。 | ...{もう+いい+よ Ready}. | off
+* wait .8
+&= good | いち 、 に ！ | One, Two! | いくつ？ asks "how many?" Mike used to say いち, one. Today it's に, two.
+^ 「 いくつ ？ 」 「 いち 、 に ！ 」
+[kitchen wide] Two bowls of rice stand side by side on the low table. The kitten sits behind one, and Mike behind the other.
++ x0kittenglad 84 160 92 back
+mike 170 love under=1 g=166
++ lowtable 126 194 130
++ x0twobowls 124 166 110
+gran 290 laugh feet=slippers
+おばあさん> いち 、 に ！ はい 、 どうぞ ！ | {いち One}, {に two}! {はい Yes}, {どうぞ here you are}!
+* sound munch
+* wait .8
+&= oops | いち … ？ | One...? | いち is one. に is two. There was one bowl, and two hungry cats. They managed.
+^ いち … ？ いいえ ！ いち 、 に ！
+[kitchen wide] There's only one bowl on the low table. Mike and the kitten both have their eyes on it.
++ x0kitten 84 160 92 back
+mike 170 sweat under=1 g=166
++ lowtable 126 194 130
++ x0onebowl 124 166 110
+gran 290 happy feet=slippers
+ミケ> … どうぞ 。 | ...{どうぞ Here you are}.
+* sound cat-meow
+* wait .5
+gran shock
+おばあさん> に ！ ？ | {に TWO}?!
+gran laugh
+&= always
+% なまえ 、 なに ？ | What (Is Your) Name?
+[kitchen wide] Grandma looks down at the kitten. Mike counts on one paw, to show how it's done.
+* noise rain
++ x0kitten 176 192 92 id=cat
+mike 240 happy
+gran 92 happy feet=slippers
+おばあさん> なまえ 、 なに ？ | {なに What} (is your) {なまえ name}?
+* wait .7
+ミケ> いち … | {いち One}...
+* wait .8
+* hide cat
++ x0kittenglad 176 192 92
+* sound sparkle
+ニニ> に ！ | {に Two}! | off
+* mark first
+mike shock
+* wait .6
+gran laugh
+おばあさん> ニニ ！ いい なまえ ！ | {ニニ Nini}! A {いい good} {なまえ name}!
+[platform wide time=dawn cut=iris] Early morning at the station. Mike and Nini sit side by side on the platform. They're both wearing station caps.
+* noise platform
+mike 130 proud
++ x0kittencap 206 192 92
+ミケ> いち ！ | {いち One}!
+ニニ> に ！ | {に Two}! | off
+haru 292 happy from=right by=walk in=1.5
+haru shock
+ハル> いち … に … ねこ ！ ？ | {いち One}... {に two}... {ねこ cats}?!
+mike laugh
+* mark caps
+* wait .5
+[platform wide time=dawn] Mike and Nini count again. Behind them, a third tail goes slowly up.
+* camera in to=mike zoom=1.2 in=1
++ x0kittentail 270 152 100 back
++ suitcase 276 168 90
+mike 130 happy
++ x0kittencap 200 192 92
+ミケ> いち ！ | {いち One}!
+ニニ> に ！ | {に Two}! | off
+* sound cat-meow
+* wait .8
+mike shock
+ミケ> … さん ！ ？ | ...{さん THREE}?!
+&= next | どうぞ 、 ありがとう | Here You Are, Thank You
+[street wide] A street in the morning. One red apple is lying on a box, all by itself.
++ x0crate 170 192 100
++ x0apple 170 130 90
+box> どうぞ 。 | {どうぞ Help yourself}.
+? 「 いち 、 に 、 さん … 」 つぎ は 何[なん] です か 。 | よん | いち | じゅう
+= | Keep going: いち, に, さん, よん, ご, ろく, なな, はち, きゅう, じゅう. You can count to ten! | "One, two, three..." What comes next? | Four | One | Ten
+^ いち 、 に 、 さん 、 よん 、 ご 。
+? ねこ の なまえ は 、 何[なん] です か 。 | ニニ | ミケ | サン
+= first | The kitten answered に, "two". So Grandma called them ニニ. | What's the kitten's name? | Nini | Mike | San
+^ 「 なまえ 、 なに ？ 」 「 に ！ 」 … ニニ ！
+? 駅[えき] の ねこ は 、 何匹[なんびき] に なりました=なる か 。 | 二匹[にひき] | 一匹[いっぴき] | 六匹[ろっぴき]
+= caps | Mike and Nini, in two caps. What about that third tail? We don't know a thing about it. (Small animals get ひき: にひき.) | How many station cats are there now? | Two | One | Six
+^ いち 、 に … さん ！ ？
+~ You can count from one to ten now, ask いくつ？, and say なまえ、なに？ That's "what's your name?" between friends.
+^ いち 、 に 、 さん 、 よん 、 ご 、 ろく 、 なな 、 はち 、 きゅう 、 じゅう ！

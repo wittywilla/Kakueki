@@ -1,5 +1,5 @@
 import test from 'node:test'; import assert from 'node:assert/strict'; import { existsSync, readFileSync, readdirSync } from 'node:fs'; import { dirname, join, resolve } from 'node:path'; import { fileURLToPath } from 'node:url';
-const root = join(dirname(fileURLToPath(import.meta.url)), '..'), files = ['README.md', 'CHANGELOG.md', 'CREDITS.md', ...readdirSync(join(root, 'docs')).filter(f => f.endsWith('.md')).map(f => 'docs/' + f)];
+const root = join(dirname(fileURLToPath(import.meta.url)), '..'), files = ['README.md', 'CHANGELOG.md', 'CREDITS.md', 'LICENSE-VOICES.md', ...readdirSync(join(root, 'docs')).filter(f => f.endsWith('.md')).map(f => 'docs/' + f)];
 const slug = t => t.replace(/<[^>]+>/g, '').replace(/\[([^\]]*)\]\([^)]*\)/g, '$1').trim().toLowerCase().replace(/[^\p{L}\p{N}\s_-]/gu, '').replace(/\s/g, '-'), bare = s => s.replace(/```[\s\S]*?```/g, '');
 test('every link and picture in the documentation leads somewhere', () => {
   const bad = [];
@@ -13,7 +13,8 @@ test('every link and picture in the documentation leads somewhere', () => {
 
 test('every recording in the app is credited, served as sound, and kept for offline use', async () => {
   const { readdirSync, readFileSync } = await import('node:fs'), root = new URL('..', import.meta.url), text = f => readFileSync(new URL(f, root), 'utf8'), sw = text('client/sw.js'), js = text('client/sound.js');
-  const files = readdirSync(new URL('client/sounds', root)); assert.ok(files.length && text('CREDITS.md').includes('client/sounds/') && text('server/index.js').includes("'.mp3': 'audio/mpeg'"));
+  const files = readdirSync(new URL('client/sounds', root)).filter(f => f.endsWith('.mp3')); // test/sound-library.test.js looks after the rest
+  assert.ok(files.length && text('CREDITS.md').includes('client/sounds/') && text('server/index.js').includes("'.mp3': 'audio/mpeg'"));
   for (const f of files) { assert.ok(sw.includes(`'/sounds/${f}'`), f + ' is missing from sw.js'); assert.ok(js.includes(`'${f.replace('.mp3', '')}'`), f + ' is never played'); }
 });
 

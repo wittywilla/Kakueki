@@ -1,0 +1,43 @@
+# Signs on the road
+@ バス停|バスてい
+- {バス停[てい]} は あそこ です 。|The bus stop is over there.
+@ 乗り場|のりば
+- タクシー の {乗[の]り場[ば]} は どこ です か 。|Where do I get a taxi?
+! Add it to any vehicle: バス乗り場, タクシー乗り場.
+@ 路面電車|ろめんでんしゃ
+- {路面電車[ろめんでんしゃ]} に 乗[の]りましょう 。|Let's take the tram.
+! In cities that have one, people usually use the local name, such as 市電 or 都電, or just 電車.
+@ 電停|でんてい
+- {電停[でんてい]} で 待[ま]ちます 。|I'll wait at the tram stop.
+@ 時刻表|じこくひょう
+- {時刻表[じこくひょう]} を 見[み]て ください 。|Please look at the timetable.
+@ 行き先|いきさき
+- バス の {行[い]き先[さき]} を 見[み]ます 。|I look at where the bus is going.
+@ 券売機|けんばいき
+- {券売機[けんばいき]} で 切符[きっぷ] を 買[か]います 。|I buy my ticket from the machine.
+@ 整理券|せいりけん
+- バス に 乗[の]る とき 、 {整理券[せいりけん]} を 取[と]ります 。|You take a numbered ticket when you get on the bus.
+! It shows where you got on. Find the same number on the board at the front to see your fare.
+@ 運賃箱|うんちんばこ
+- お金[かね] は {運賃箱[うんちんばこ]} に 入[い]れて ください 。|Please put the money in the fare box.
+@ お札|おさつ
+- ここ に {お札[さつ]} を 入[い]れて ください 。|Put your bills in here.
+@ 百円玉|ひゃくえんだま
+- {百円玉[ひゃくえんだま]} が 二枚[にまい] あります 。|I have two 100-yen coins.
+! 玉 is a round thing, so every coin is one: 十円玉, 五百円玉.
+@ 千円札|せんえんさつ
+- {千円札[せんえんさつ]} しか ありません 。|I only have a 1,000-yen bill.
+@ 優先席|ゆうせんせき
+- ここ は {優先席[ゆうせんせき]} です 。 どうぞ 、 座[すわ]って ください 。|This is a priority seat. Please, sit down.
+! For older people, anyone who's pregnant, hurt or carrying a small child, and anyone with a disability. Not every reason shows.
+@ 車内|しゃない
+- {車内[しゃない]} で は 、 電話[でんわ] を しないで ください 。|Please don't make calls on board.
+@ 満員|まんいん
+- 朝[あさ] の 電車[でんしゃ] は {満員[まんいん]} です 。|Morning trains are packed.
+@ 空車|くうしゃ
+- 「 {空車[くうしゃ]} 」 の タクシー に 乗[の]ります 。|You take a taxi with its "vacant" sign lit.
+! It looks as if it should mean "no car". It means the car is empty, so it's yours.
+@ 高速バス|こうそくバス
+- {高速[こうそく]バス} は 安[やす]い です 。|The highway bus is cheap.
+@ 始発|しはつ
+- {始発[しはつ]} は 五時[ごじ] です 。|The first train is at five.

@@ -41,7 +41,7 @@
         "誠績"
       ],
       "answer": 0,
-      "explain": "せいせき, your results at school, is 成績. 積 and 責 have the same right-hand part and the same sound, せき. For what you've achieved, though, you need 績 with the thread radical."
+      "explain": "せいせき, your results at school, is 成績. 積 and 績 both have 責 on the right, and all three are read せき. For results you need 績, with the thread radical on the left."
     },
     {
       "id": "n3-l-04",
@@ -210,7 +210,7 @@
         "覚えるようにしている"
       ],
       "answer": 3,
-      "explain": "The writer feels that leaning on the phone has weakened their memory, and they're trying to do something about it. 覚えるようにしている means they're making an effort to memorise the numbers. 覚えられなくなった is the problem they had before, not what they're doing about it."
+      "explain": "The writer feels that leaning on the phone has weakened their memory, and they're trying to do something about it. 覚えるようにしている means they're making an effort to memorize the numbers. 覚えられなくなった is the problem they had before, not what they're doing about it."
     },
     {
       "id": "n3-r-01",
@@ -234,7 +234,7 @@
       "stem": "この文章を書いた人の考えに合うものはどれか。",
       "passage": "新しく入った人が失敗すると、つい、すぐに答えを教えたくなる。そのほうが早いからだ。しかし、教えてもらったことは忘れやすい。だから私は、「どうしてこうなったと思う？」と聞いて、少し待つことにしている。それから一緒に直し方を考える。時間はかかるが、自分で気がついたことは、なかなか忘れないものだ。",
       "options": [
-        "失敗した人には、すぐに正しいやり方を教えるべきだ。",
+        "失敗した人には、できるだけ早く正しいやり方を教えるべきだ。",
         "失敗した人には、まず自分で考える時間をあげたほうがいい。",
         "失敗しないように、先に注意しておくことが大切だ。",
         "失敗した人には、何も言わないのがいちばんだ。"
@@ -250,7 +250,7 @@
       "passage": "先日、駅前の喫茶店が閉店した。私が学生のころから通っていた店で、最後の日には大勢の客が集まった。\n\n店長の話では、客が減ったわけではないそうだ。むしろ、ここ数年は若い客が増えていたという。閉店を決めたのは、建物が古くなり、直すのに大きなお金がかかるからだった。「続けたい気持ちはあったけれど、借金をしてまで続ける年ではないからね」と店長は笑っていた。\n\n私は、いつもの席でコーヒーを飲みながら、壁にかかった写真を眺めた。そこには、開店したばかりのころの店長と、若い客たちが写っていた。この店は、コーヒーを飲む場所というだけでなく、町の人の思い出をしまっておく場所でもあったのだと思う。\n\n帰るとき、店長は小さなカップを一つくれた。今、そのカップは私の机の上にある。店はなくなったが、コーヒーをいれるたびに、あの店の静かな時間が戻ってくる。",
       "options": [
         "客が減ってしまったから",
-        "店長が病気になったから",
+        "店長が病気で続けられなくなったから",
         "建物を直すのにお金がかかるから",
         "若い客が増えすぎたから"
       ],
@@ -315,7 +315,7 @@
         "使いたい日の前の日に電話で申し込む。"
       ],
       "answer": 2,
-      "explain": "The Japanese-style room holds up to ten people, and you can eat in there. You can't eat in the meeting room, the centre's closed on Mondays, and you have to book at least three days ahead."
+      "explain": "The Japanese-style room holds up to ten people, and you can eat in there. You can't eat in the meeting room, the center's closed on Mondays, and you have to book at least three days ahead."
     },
     {
       "id": "n3-h-01",
@@ -425,59 +425,59 @@
       "id": "n3-h-03",
       "section": "listening",
       "type": "point",
-      "stem": "この人は、どうして料理を習い始めましたか。",
+      "stem": "料理を習っている人は、どうして料理を習い始めましたか。",
       "script": [
         {
           "voice": "N",
-          "text": "会社で、二人が話しています。この人は、どうして料理を習い始めましたか。"
+          "text": "会社で、二人が話しています。料理を習っている人は、どうして料理を習い始めましたか。"
         },
         {
           "voice": "A",
-          "text": "最近、料理教室に通っているそうですね。健康のためですか。"
+          "text": "最近、料理教室に通っているそうですね。"
         },
         {
           "voice": "B",
-          "text": "いえ、体は前から元気ですよ。"
+          "text": "ええ。夏に外国の友達がうちに泊まりに来るんです。自分で作った日本料理を出したくて、それで始めました。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、外で食べるとお金がかかるからですか。"
+          "text": "へえ。じゃあ、もう外では食べないんですか。そのほうがお金もかからないでしょう。"
         },
         {
           "voice": "B",
-          "text": "それもよく言われるんですが、教室のお金のほうが高いくらいです。実は、夏に外国の友達がうちに泊まりに来るんです。それで、日本の料理を自分で作って出したいと思って。"
+          "text": "それが、教室のお金のほうが高いくらいなんですよ。でも、野菜をよく食べるようになって、体の調子はよくなりました。"
         },
         {
           "voice": "A",
-          "text": "それはいいですね。お子さんも喜ぶでしょう。"
+          "text": "それはいいですね。お子さんも喜んでいるでしょう。"
         },
         {
           "voice": "B",
-          "text": "ええ、よく食べてくれます。"
+          "text": "ええ、今度はあれを作ってほしい、とよく言われます。"
         },
         {
           "voice": "N",
-          "text": "この人は、どうして料理を習い始めましたか。"
+          "text": "料理を習っている人は、どうして料理を習い始めましたか。"
         }
       ],
       "options": [
-        "子どもに頼まれたから",
-        "体の調子が悪くなったから",
+        "子どもに作ってほしいと言われたから",
+        "体の調子をよくしたかったから",
         "外で食べるとお金がかかるから",
-        "外国の友達に日本料理を作りたいから"
+        "外国の友達に日本料理を出したいから"
       ],
       "answer": 3,
-      "explain": "A friend's coming to stay from abroad, and they want to cook Japanese food for them. Health and saving money are only the other person's guesses, and they say no to both."
+      "explain": "They say why right at the start: a friend's coming to stay from abroad, and they want to serve Japanese food they've made themselves (それで始めました). Feeling better and the kids' requests both came after they'd started."
     },
     {
       "id": "n3-h-04",
       "section": "listening",
       "type": "point",
-      "stem": "この人は、引っ越した部屋の何がいちばん気に入っていますか。",
+      "stem": "引っ越した人は、新しい部屋の何がいちばん気に入っていますか。",
       "script": [
         {
           "voice": "N",
-          "text": "二人が話しています。この人は、引っ越した部屋の何がいちばん気に入っていますか。"
+          "text": "二人が話しています。引っ越した人は、新しい部屋の何がいちばん気に入っていますか。"
         },
         {
           "voice": "A",
@@ -501,11 +501,11 @@
         },
         {
           "voice": "N",
-          "text": "この人は、引っ越した部屋の何がいちばん気に入っていますか。"
+          "text": "引っ越した人は、新しい部屋の何がいちばん気に入っていますか。"
         }
       ],
       "options": [
-        "窓から見える景色",
+        "窓からの景色",
         "駅からの近さ",
         "部屋の広さ",
         "家賃の安さ"
@@ -531,7 +531,7 @@
         "すみません、もう少し静かにいたしましょうか。"
       ],
       "answer": 0,
-      "explain": "〜していただけますか is a polite way to ask someone to do something. してもよろしいですか asks if you can be quiet yourself, so it's the wrong way round."
+      "explain": "〜していただけますか is a polite way to ask someone to do something. してもよろしいですか asks if you can be quiet yourself, so it's the wrong way around."
     },
     {
       "id": "n3-h-06",

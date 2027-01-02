@@ -1,0 +1,29 @@
+[workspace]
+members = ["course", "server", "app", "lite", "pack", "program", "device"]
+resolver = "3"
+
+[workspace.package]
+version = "0.2.0-alpha"
+edition = "2024"
+license = "MPL-2.0"
+publish = false
+rust-version = "1.95"
+
+[profile.release]
+codegen-units = 1
+lto = true
+opt-level = "s"
+strip = true
+
+# The password sums are far too slow without this.
+[profile.dev.package]
+scrypt.opt-level = 3
+salsa20.opt-level = 3
+pbkdf2.opt-level = 3
+sha2.opt-level = 3
+# Its test reads hundreds of courses.
+kakueki-course.opt-level = 2
+
+# Xcode's strip damages the compiler's own plug-ins on macOS 27, so they're left whole. They aren't in the app.
+[profile.release.build-override]
+strip = false

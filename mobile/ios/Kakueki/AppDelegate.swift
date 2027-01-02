@@ -15,6 +15,10 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
         self.window = window
     }
 
+    // The connection to a server from away lasts only while the app is on the screen.
+    func sceneWillEnterForeground(_ scene: UIScene) { Remote.open() }
+    func sceneDidEnterBackground(_ scene: UIScene) { Remote.close() }
+
     // "Change server" on the Home Screen icon. It works even when the server's own pages don't.
     func windowScene(_ windowScene: UIWindowScene, performActionFor shortcutItem: UIApplicationShortcutItem, completionHandler: @escaping (Bool) -> Void) {
         root?.chooseServer()
@@ -22,7 +26,7 @@ final class SceneDelegate: UIResponder, UIWindowSceneDelegate {
     }
 }
 
-/// Shows the server, or the screen for choosing one.
+/// Shows the course inside the app, the server, or the screen for choosing one.
 final class RootViewController: UIViewController {
     private var current: UIViewController?
     private let choosing: Bool
@@ -35,11 +39,13 @@ final class RootViewController: UIViewController {
     override func viewDidLoad() {
         super.viewDidLoad()
         view.backgroundColor = UIColor(named: "Night")
-        if let server = Saved.server, !choosing { open(server) } else { chooseServer() }
+        if choosing { chooseServer() } else if let server = Saved.server { open(server) } else if Edition.full { open(.inside) } else { chooseServer() }
     }
 
     func open(_ server: Server) {
-        Saved.server = server
+        let next = server.isInside ? nil : server
+        if next != Saved.server { Reminders.clear() } // another place has other progress, and its page sets its own
+        Saved.server = next
         show(StationViewController(server: server))
     }
 

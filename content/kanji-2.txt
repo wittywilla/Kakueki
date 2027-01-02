@@ -14,7 +14,7 @@
 鈍|ドン|にぶ|dull, blunt|12
 乏|ボウ|とぼ|short of, scanty|4
 補|ホ|おぎな|supplement|12
-省|セイ,ショウ|はぶ,かえり|omit, ministry|9
+省|ショウ,セイ|はぶ,かえり|omit, ministry|9
 査|サ||look into, inspect|9
 訂|テイ||put right (text)|9
 匿|トク||hide (your name)|10
@@ -28,7 +28,7 @@
 軍|グン||army|9
 隊|タイ||squad, corps|12
 兵|ヘイ,ヒョウ||soldier|7
-為|イ||sake, purpose|9
+為|イ||do, act; sake|9
 停|テイ||halt|11
 帳|チョウ||notebook, ledger|11
 保|ホ|たも|keep, preserve|9
@@ -169,13 +169,13 @@
 額|ガク|ひたい|sum, forehead|18
 準|ジュン||level, semi-|13
 超|チョウ|こ|exceed, super-|12
-象|ショウ,ゾウ||elephant, phenomenon|12
+象|ショウ,ゾウ||phenomenon, form; elephant|12
 照|ショウ|て|shine, compare|13
 械|カイ||device, mechanism|11
 就|シュウ|つ|take up (a job)|12
 影|エイ|かげ|shadow|15
 響|キョウ|ひび|echo, resound|20
-専|セン|もっぱ|exclusive, specialise|9
+専|セン|もっぱ|exclusive, specialize|9
 態|タイ||state, attitude|14
 異|イ|こと|different, strange|11
 厚|コウ|あつ|thick (flat), kind-hearted|9
@@ -196,7 +196,7 @@
 周|シュウ|まわ|circumference, around|8
 辺|ヘン|あた,べ|vicinity, side|5
 角|カク|かど,つの|angle, corner, horn|7
-批|ヒ||criticise|7
+批|ヒ||criticize|7
 評|ヒョウ||evaluate, comment|12
 輸|ユ||transport|16
 貿|ボウ||trade|12
@@ -215,4 +215,4 @@
 凍|トウ|こお,こご|freeze|10
 溶|ヨウ|と|dissolve|13
 清|セイ,ショウ|きよ|clean, pure|11
-央|オウ||centre|5
+央|オウ||center|5

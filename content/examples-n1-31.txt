@@ -1,0 +1,42 @@
+# A polite complaint
+@ 不手際|ふてぎわ
+- 私[わたくし]ども の {不手際[ふてぎわ]} で 、 ご迷惑[めいわく] を おかけしました 。|We're sorry for the trouble our poor handling has caused you.
+@ 不備|ふび
+- 書類[しょるい] に {不備[ふび]} が あり 、 手続[てつづ]き が 進[すす]まない 。|Something's missing from the documents, so the paperwork is held up.
+@ 行き違い|いきちがい
+- どうやら 、 連絡[れんらく] に {行[い]き違[ちが]い} が あった よう です 。|It seems there was a misunderstanding in our messages.
+! Useful because it blames nobody. Two messages simply passed each other on the way.
+@ 誠意|せいい
+- 金額[きんがく] より も 、 {誠意[せいい]} ある 対応[たいおう] を 求[もと]めて いる 。|What I'm asking for is a sincere response, more than any sum of money.
+@ 遺憾|いかん
+- この よう な 事態[じたい] に なり 、 誠[まこと] に {遺憾[いかん]} です 。|It's deeply regrettable that it has come to this.
+! It expresses regret without saying sorry, and listeners notice. When you're at fault, use 申し訳ございません.
+@ 善処|ぜんしょ
+- 「 {善処[ぜんしょ]} します 」 と 言[い]われた きり 、 連絡[れんらく] が ない 。|They said they'd deal with it suitably, and I've heard nothing since.
+! Famous for promising nothing. If you need a real answer, ask いつまでに.
+@ 再発防止|さいはつぼうし
+- {再発防止[さいはつぼうし]} の 具体策[ぐたいさく] を お聞[き]かせ ください 。|Please tell me exactly what you'll do to stop this happening again.
+@ 補填|ほてん
+- 余分[よぶん] に かかった 交通費[こうつうひ] を {補填[ほてん]} して もらった 。|They made up the extra I'd spent on travel.
+@ 免責|めんせき
+- 悪天候[あくてんこう] に よる 遅[おく]れ は {免責[めんせき]} 事項[じこう] に 当[あ]たる 。|They aren't liable for delays caused by bad weather.
+@ 約款|やっかん
+- {約款[やっかん]} に 目[め] を 通[とお]して おく べき だった 。|I should have read through the terms and conditions.
+! The long text you agree to by buying a ticket or a policy. Few people read it until something goes wrong.
+@ 規定|きてい
+- {規定[きてい]} に より 、 出発[しゅっぱつ] 後[ご] の 変更[へんこう] は できかねます 。|Under our rules, we're unable to make changes after departure.
+@ 紛失|ふんしつ
+- お荷物[にもつ] を {紛失[ふんしつ]} された 場合[ばあい] は 、 窓口[まどぐち] へ お越[こ]し ください 。|If you've lost your luggage, please come to the counter.
+@ 破損|はそん
+- 受[う]け取[と]った 時点[じてん] で 、 すでに {破損[はそん]} して いた 。|It was already damaged when I received it.
+@ 過失|かしつ
+- 会社[かいしゃ] 側[がわ] に {過失[かしつ]} が あった こと は 明[あき]らか だ 。|It's clear that the company was at fault.
+@ 要望|ようぼう
+- 利用者[りようしゃ] の {要望[ようぼう]} に 応[こた]えて 、 終電[しゅうでん] が 延長[えんちょう] された 。|The last train was made later in answer to passengers' requests.
+@ 折衝|せっしょう
+- 粘[ねば]り強[づよ]い {折衝[せっしょう]} の 末[すえ] 、 合意[ごうい] に 至[いた]った 。|After patient talks, they reached an agreement.
+@ 便宜|べんぎ
+- お急[いそ]ぎ の 方[かた] に は 、 できる 限[かぎ]り {便宜[べんぎ]} を 図[はか]ります 。|We'll do all we can to help anyone in a hurry.
+! 便宜を図る is the set phrase. In the news it often means an improper favor.
+@ 申し出|もうしで
+- せっかく の {申[もう]し出[で]} だ が 、 今回[こんかい] は 辞退[じたい] した 。|It was a kind offer, but I turned it down this time.

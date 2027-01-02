@@ -16,7 +16,7 @@ import javax.net.ssl.SSLPeerUnverifiedException
 /** Asks an address for /api/status and passes on whatever it says. The page decides whether that's Kakueki. */
 object Checker {
     fun check(server: Server, online: Boolean): Map<String, Any> {
-        if (!online && !server.sharesHost("http://localhost/") && !server.sharesHost("http://127.0.0.1/")) return mapOf("failed" to "offline")
+        if (!online && !server.isHere) return mapOf("failed" to "offline")
         var at = server.url + "api/status"
         try {
             // Redirects are followed by hand, so that one can't lead to an address the app wouldn't open itself.
@@ -38,9 +38,11 @@ object Checker {
             }
             return mapOf("failed" to "other")
         } catch (e: IOException) {
-            return mapOf("failed" to if (e is ConnectException) knock(URL(at)) else why(e))
+            return mapOf("failed" to why(e, URL(at)))
         }
     }
+
+    fun why(e: IOException, at: URL) = if (e is ConnectException) knock(at) else why(e)
 
     /** Android's http client doesn't say whether it was turned away or nobody was there, so this tries the door once more. */
     private fun knock(at: URL) = try {

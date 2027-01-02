@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shortcuts xmlns:android="http://schemas.android.com/apk/res/android">
+    <shortcut android:shortcutId="server" android:icon="@mipmap/ic_launcher" android:shortcutShortLabel="@string/change_server">
+        <intent android:action="app.kakueki.client.CHANGE_SERVER" android:targetPackage="app.kakueki" android:targetClass="app.kakueki.client.MainActivity" />
+    </shortcut>
+</shortcuts>

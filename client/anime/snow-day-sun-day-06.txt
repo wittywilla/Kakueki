@@ -1,0 +1,293 @@
+# a-snow-day-6 | N5 | ゆき の 日[ひ] 、 はれ の 日[ひ] | Snow Day, Sun Day
+@ kind anime
+@ series snow-day-sun-day 6
+@ subtitles on
+@ about December. There are four big cardboard boxes outside Sora's door, and the last time there were boxes, somebody moved. There's also one more letter in the tin.
+@ stamp scallop double #3D5A80 #E0A030 | ゆきの日 はれの日 | また、明日 | xn5csnowsun 50 96 62
+@ cast ソラ kid Y Sora
+@ cast 北さん jii C Mr. Kita
+@ cast 林さん gran G Ms. Hayashi
+@ cast ひまわり - - Sunflower
+@ word ひまわり | a sunflower
+@ word ゆきだるま | a snowman
+@ word より | from (at the end of a letter)
+@ word ことし | this year
+@ word ありがとう | thank you
+@ word はる | spring
+@ word ゆき | snow
+@ word はれ | sunny weather
+@ word よかった | what a relief
+@ word おかえりなさい | welcome home
+@ word 六[むっ]つ | six (things)
+@ word 一月[いちがつ] | January
+@ word 四[よっ]つ | four (things)
+@ word 引[ひ]っ越[こ]します | moves to a new home
+@ word みかん | a mandarin orange
+@ word 沖縄[おきなわ] | Okinawa
+@ word 字[じ] | handwriting, a letter of the alphabet
+@ word 種[たね] | a seed
+@ word 封筒[ふうとう] | an envelope
+@ word 引[ひ]っ越[こ]し | moving house
+@ word 聞[き]こえました | could hear
+[xn5clanding wide] The landing between two front doors. Four big cardboard boxes stand by one of them. Ms. Hayashi and Mr. Kita stare at them.
+* noise wind
++ xn5cfourboxes 86 190 104
+gran 190 shock
+jii 292 plain from=right by=walk in=1.4
+* wait .5
+林さん> … 箱[はこ] が 、 四[よっ]つ あります=ある 。 | ...{あります There are} {四つ four} {箱 boxes}. | whisper
+* wait .5
+北さん> … 箱[はこ] です ね 。 | ...(Those) {です are} {箱 boxes}, {ね aren't they}? | whisper
+gran sad
+林さん> 一月[いちがつ] に も 、 ここ に 箱[はこ] が ありました=ある 。 … ソラ さん が 、 来[き]た=来る 日[ひ] です 。 | {ありました There were} {箱 boxes} {ここ here} in {一月 January}, {も too}. ...The {日 day} {ソラ Sora} {来た came}. | whisper
+jii shock
+* mark boxes
+* wait 1.2
+* titles
+% 四[よっ]つ の 箱[はこ] | Four Boxes
+[xn5cyardlate wide] A gray December day, and everything is bare. The grass is brown. Mr. Kita holds the dry, dark head of the sunflower. Sora comes out in a warm hat.
+* noise wind
+jii 262 sad hold,down hold=xn5cdry,l
+kid 120 happy hat=ears from=left by=walk in=1.2
+* wait .4
+ソラ> おはようございます ！ 寒[さむ]い です ね ！ | {おはようございます Good morning}! (It) {です is} {寒い cold}, {ね isn't it}?
+jii plain
+北さん> … 冬[ふゆ] です から 。 | ...{から Because} (it) {です is} {冬 winter}.
+* wait .6
+kid puzzled
+ソラ> その 花[はな] は 、 もう 寝[ね]ました=寝る か 。 | Has {その that} {花 flower} {寝ました gone to sleep} {もう already}?
+北さん> はい 。 でも 、 種[たね] が 、 たくさん あります=ある 。 | {はい Yes}. {でも But} {あります there are} {たくさん a lot} of {種 seeds}.
+* wait .8
+jii sweat
+* wait .7
+北さん> … ソラ さん 。 | ...{ソラ Sora}.
+?> 北さん | あの 箱[はこ] は … 。 引[ひ]っ越[こ]します=引っ越す か 。 | {あの Those} {箱 boxes}... Are (you) {引っ越します moving}? | ソラ
+- right | いいえ 、 ずっと ここ に います=いる 。 箱[はこ] は 、 みかん です 。 | {いいえ No}, (I) {います will stay} {ここ here} {ずっと for good}. The {箱 boxes} {です are} {みかん mandarins}.
+- near | いいえ 。 | {いいえ No}. | でも 、 箱[はこ] が 、 四[よっ]つ あります=ある 。 何[なん] の 箱[はこ] です か 。 | {でも But} {あります there are} {四つ four} {箱 boxes}. {何 What} {箱#2 boxes} {です are} (they)?
+- wrong | はい 、 とても 重[おも]い です ！ | {はい Yes}, (they) {です are} {とても very} {重い heavy}! | … は 、 はい ？ … いつ です か 。 | ...Y-{はい yes}? ...{いつ When}?
+jii shock
+* mark mikan
+* wait .6
+ソラ> 引[ひ]っ越[こ]しません=引っ越す よ ！ 沖縄[おきなわ] の おばあさん の 、 みかん です 。 | (I) {引っ越しません am not moving}! (They) {です are} {おばあさん+の Grandma's} {みかん mandarins} from {沖縄 Okinawa}.
+ソラ> 北[きた]さん も 、 どうぞ ！ | {北さん Mr. Kita}, {どうぞ please} (have some), {も too}!
+* wait .4
+林さん> … よかった ！ よかった です ね 、 北[きた]さん ！ | ...{よかった Thank goodness}! (That) {です is} {よかった#2 good}, {ね isn't it}, {北さん Mr. Kita}? | off
+jii sweat
+北さん> … 知[し]りません=知る 。 | ...(I) {知りません don't know}.
+kid laugh
+* wait .8
+林さん> … 見[み]て=見る いません=いる よ ！ | ...(I) {見て+いません am not looking}! | off
+* wait 1
+% 紙[かみ] の 下[した] | Under the Paper
+[xn5ckita wide] Mr. Kita's room, that afternoon. There's a box of mandarins on the floor, and the round blue tin is on the low table. Sora has found an envelope in it.
+* noise wind
++ xn5clowtable 176 192 100
++ xn5ctinempty 180 138 70 id=tin
++ xn5cmikanbox 48 192 92
+kid 116 happy hold,down hold=xn5cenvelope,l,70 feet=socks
+gran 300 happy feet=socks
+jii 220 plain hold,down hold=xn5cdry,l feet=socks
+* wait .5
+林さん> 北[きた]さん 、 みかん を いくつ 食[た]べました=食べる か 。 | {北さん Mr. Kita}, {いくつ how many} {みかん mandarins} did (you) {食べました eat}?
+北さん> … 知[し]りません=知る 。 … 六[むっ]つ です 。 | ...(I) {知りません don't know}. ...{六つ Six}.
+kid laugh
+* mark six
+* wait .7
+kid happy
+ソラ> 種[たね] を 、 この 封筒[ふうとう] に 入[い]れましょう=入れる 。 | {入れましょう Let's put} the {種 seeds} in {この this} {封筒 envelope}.
+* wait .4
+林さん> 春[はる] まで 、 おやすみなさい です ね 。 | {おやすみなさい Good night} {まで until} {春 spring}, {ね right}?
+* wait .4
+[tabletop close] The bottom of the round blue tin, close up. The paper at the bottom has come loose at one corner, and there's something yellow under it.
+* noise wind
++ xn5ctinpaper 170 104 150
+* sound paper
+* wait .8
+ソラ> … 北[きた]さん 。 紙[かみ] の 下[した] に 、 何[なに]か あります=ある よ 。 | ...{北さん Mr. Kita}. {あります There's} {何か something} {下 under} the {紙 paper}. | off
+[xn5ckita wide] Sora points at the tin. Mr. Kita shakes his head.
+* noise wind
++ xn5clowtable 176 192 100
++ xn5ctinempty 180 138 70
++ xn5cmikanbox 48 192 92
+kid 116 puzzled down,point feet=socks
+gran 300 puzzled feet=socks
+jii 236 plain feet=socks
+jii puzzled
+北さん> … 知[し]りません=知る 。 本当[ほんとう]に 、 知[し]りません=知る 。 | ...(I) {知りません don't know}. (I) {本当に really} {知りません#2 don't know}.
+* mark under
+* wait 1
+[tabletop close] An old letter, yellow, folded twice. The writing is small and round.
+* noise none
++ xn5coldletter 170 104 300
+ひまわり> ゆきだるま さん 、 ことし も ありがとう 。 | {ゆきだるま Snowman}, {ありがとう thank you} {ことし+も again this year}. | write
+* wait .5
+ひまわり> また 、 はる に 。 ひまわり より 。 | {また See you} in the {はる spring}. {より From} {ひまわり Sunflower}. | write
+* mark letter
+* wait 1.8
+[xn5ckita mid] Mr. Kita has stopped moving. Ms. Hayashi looks at Sora.
+* noise wind
+jii 92 shock feet=socks
+gran 250 puzzled feet=socks
+kid 172 puzzled feet=socks
+* wait 1
+?> 林さん | … この 手紙[てがみ] は 、 誰[だれ] が 書[か]きました=書く か 。 | ...{誰 Who} {書きました wrote} {この this} {手紙 letter}? | ソラ
+- right | ハナ さん です 。 北[きた]さん の 字[じ] と 、 違[ちが]います=違う 。 | {ハナ Hana}. (It) {違います is different} {と from} {北さん Mr. Kita's} {字 handwriting}.
+- near | ひまわり さん です 。 | {ひまわり Sunflower}. | ひまわり さん は 、 二人[ふたり] います=いる よ 。 どちら です か 。 | {います There are} {二人 two} {ひまわり Sunflowers}. {どちら Which} {です is} (it)?
+- wrong | わたし です 。 | {わたし Me}. | ソラ さん の 手紙[てがみ] は 、 「 ゆきだるま より 」 です よ 。 | {ソラ Sora}, (your) {手紙 letter} {です is} "{より From} the {ゆきだるま snowman}."
+&= before
+[xn5cfromwindow wide] August. Sora holds up a very small snowman on a plate, in front of a sunflower.
+* noise cicadas
++ xn5csunflower 128 196 108
+kid 222 happy hold=xn5cdrip,both,90
+* wait .4
+ソラ> … はじめまして 。 | ...{はじめまして Nice to meet you}.
+* wait .6
+[xn5ckita wide time=evening] Mr. Kita and Sora sit by the photo on the low table.
+* noise crickets
++ xn5clowtable 200 192 100
++ xn5cphotohana 204 130 60
+kid 96 plain pose=seiza feet=socks
+jii 288 plain pose=seiza feet=socks
+北さん> 手紙[てがみ] を 書[か]く 時[とき] 、 ハナ の 声[こえ] が 聞[き]こえました=聞こえる 。 | {時 When} (I) {書く wrote} {手紙 letters}, (I) {聞こえました could hear} {ハナ Hana's} {声 voice}.
+* wait .5
+&= good | ハナ さん の 字[じ] | Hana's Handwriting | 違います is "it's different". Thick brush for Mr. Kita, pencil for Sora. Small and round had to be someone else.
+^ 北[きた]さん の 字[じ] は 、 大[おお]きい です 。 この 字[じ] は 、 小[ちい]さい です 。 だから 、 違[ちが]う 人[ひと] です 。
+[xn5ckita wide] Mr. Kita holds the old letter in both hands. Nobody hurries him.
+* noise wind
+jii 170 cry hold,hold hold=xn5coldletter,both,46 feet=socks
+gran 284 sad feet=socks
+kid 72 sad feet=socks
+* wait 1.2
+北さん> … はい 。 ハナ の 字[じ] です 。 | ...{はい Yes}. (It) {です is} {ハナ Hana's} {字 handwriting}.
+* wait 1.2
+&= oops for=2 | みんな の 字[じ] | Everyone's Handwriting | わたしです is "it was me". To be quite sure, they put everybody's letters side by side.
+^ ソラ の 字[じ] と 、 北[きた]さん の 字[じ] と 、 この 字[じ] 。 三[みっ]つ とも 、 違[ちが]います 。
+[tabletop close] Three letters on a table: one in pencil, one in thick brush writing, and the old yellow one.
+* noise wind
++ xn5cthreeletters 170 98 105
+* wait .8
+ソラ> … わたし の 字[じ] は 、 下手[へた] です ね 。 | ...{わたし My} {字 handwriting} {です is} {下手 bad}, {ね isn't it}? | off
+* wait .5
+北さん> … これ は 、 ハナ の です 。 | ...{これ This one} {です is} {ハナ Hana's}. | off
+* wait 1.2
+&= always
+% 雪[ゆき] の 日[ひ] | A Snow Day
+[xn5ckita wide] The three of them in Mr. Kita's room. He looks at the letter in his hand for a long time.
+* noise none
++ xn5cmikanbox 46 192 92
+jii 200 plain hold,hold hold=xn5coldletter,both,46 feet=socks
+kid 112 sad feet=socks
+gran 300 sad feet=socks
+* wait 1
+北さん> … 三年[さんねん] 、 ここ に ありました=ある 。 | ...(It) {ありました was} {ここ here} for {三年 three years}.
+* wait .8
+kid plain
+ソラ> ハナ さん に も 、 会[あ]いたかった=会う です 。 | (I) {会いたかった wanted to meet} {ハナ Hana}, {も too}.
+* mark wish
+* wait .7
+jii happy
+北さん> … もう 、 会[あ]いました=会う よ 。 | ...(You) {もう already} {会いました met} (her).
+kid shock
+* wait 1.5
+gran shock
+林さん> あ ！ 外[そと] ！ 外[そと] を 見[み]て=見る ください=くださる ！ | {あ Oh}! {外 Outside}! {ください Please} {見て look} {外#2 outside}!
+kid smug
+ソラ> … 林[はやし]さん 、 見[み]て=見る います=いる ね 。 | ...{林さん Ms. Hayashi}, (you) {見て+います are looking}, {ね aren't you}?
+* wait .6
+gran laugh
+林さん> 見[み]て=見る います=いる ！ 毎日[まいにち] 、 見[み]て=見る います=いる ！ | (I) {見て+います am looking}! {毎日 Every day}, (I) {見て#2+います#2 am looking}!
+* mark looking
+kid laugh
+* wait 1
+[xn5cyardwinter wide weather=snow] The garden is already turning white. Sora runs out with both arms in the air. Ms. Hayashi comes down the last step very carefully, and Mr. Kita follows.
+* noise none
+kid 98 love hat=ears up,up from=right by=run in=1
+ソラ> 雪[ゆき] です ！！ | {雪 Snow}!! | shout
+* wait .4
+gran 208 sweat wear=knit hat=beanie from=right by=walk in=2
+jii 286 plain wear=overcoat from=right by=walk in=1.6
+* wait .4
+林さん> … 冷[つめ]たい ！ 三年[さんねん] 、 雪[ゆき] は 、 窓[まど] から 見[み]ました=見る 。 | ...{冷たい Cold}! For {三年 three years}, (I) {見ました watched} {雪 snow} {から from} the {窓 window}.
+gran happy
+* mark down
+* wait 1
+[xn5cyardwinter wide] A new snowman stands in the garden, as tall as Sora. Mr. Kita puts the dry sunflower on its head, like a hat. Everybody steps back to look.
+* noise none
++ xn5csnowsun 132 194 100
+jii 214 plain wear=overcoat
+gran 292 happy wear=knit hat=beanie
+kid 46 puzzled hat=ears
+* wait .5
+ソラ> 北[きた]さん 。 ポケット に 、 いつも ボタン が あります=ある ね 。 | {北さん Mr. Kita}. (You) {いつも always} {あります have} {ボタン buttons} in (your) {ポケット pocket}, {ね don't you}?
+北さん> 冬[ふゆ] は 、 いつも あります=ある 。 | In {冬 winter}, (I) {いつも always} {あります have} (some).
+* wait .6
+ソラ> … ひまわり さん と 、 雪[ゆき]だるま さん です 。 | ...{ひまわり Sunflower} {と and} the {雪だるま snowman}.
+jii happy
+北さん> はい 。 もう 、 一分[いっぷん] じゃありません=だ 。 | {はい Yes}. (It) {じゃありません isn't} {一分 one minute} {もう anymore}.
+kid love
+* mark together
+* wait 1.3
+[xn5csnowclose close] The very small snowman from the freezer stands outside in the real snow for the first time since February.
+* noise none
++ xn5cmini 170 150 150
+* wait .8
+ソラ> おかえりなさい 。 | {おかえりなさい Welcome home}. | off
+* mark welcome
+* wait 1.5
+% また 、 明日[あした] | See You Tomorrow
+[xn5cyardwinter wide time=dawn] The next morning. Sora opens the round blue tin next to the snowman with the sunflower hat, and takes out a letter.
+* noise birds
++ xn5csnowsun 96 194 100
+kid 200 puzzled hat=ears hold=xn5ctinempty,both,90
+* wait .7
+kid plain hat=ears hold=none down,hold hold=xn5cbrush,r
+* sound paper
+* wait .3
+ソラ> 手紙[てがみ] が あります=ある ！ | {あります There's} a {手紙 letter}!
+* wait .4
+ソラ> 「 雪[ゆき]だるま さん へ 」 … じゃない 。 | "{へ Dear} {雪だるま Snowman}"... (it) {じゃない isn't}.
+kid shock
+* mark notsnowman
+* wait 1
+[xn5csnowclose close] The letter, close up. The writing is thick and black, made with a brush.
+* noise birds
++ xn5cbrush 170 104 300
+北さん> ソラ さん 。 今年[ことし] は 、 ありがとう 。 | {ソラ Sora}. {ありがとう Thank you} for {今年 this year}. | off
+* wait .6
+北さん> また 、 明日[あした] 。 北[きた] より 。 | {また See you} {明日 tomorrow}. {より From} {北 Kita}. | off
+* mark tomorrow
+* wait 2
+[xn5cyardwinter wide time=dawn] Sora won't let go of the letter. At his door, Mr. Kita pretends to clear the snow with a scoop.
+* noise birds
++ xn5csnowsun 66 194 100
+kid 150 cry hat=ears down,hold hold=xn5cbrush,r
+jii 276 plain wear=overcoat hold=xn5cscoop,r
+* wait .8
+kid happy
+ソラ> 北[きた]さん ！ 「 明日[あした] 」 は 、 今日[きょう] です よ ！ | {北さん Mr. Kita}! "{明日 Tomorrow}" {です is} {今日 today}!
+jii shock
+* wait .8
+jii laugh
+* mark todayis
+* wait 1.6
+&= next | 林[はやし]さん の 手紙[てがみ] | Ms. Hayashi's Letter
+[xn5csnowclose close] The round blue tin in the snow. There's one more letter in it.
+* noise birds
++ xn5ctinopen 170 104 230
+* wait .8
+林さん> ひまわり さん へ 。 来年[らいねん] は 、 少[すこ]し 小[ちい]さい 花[はな] を 、 お願[ねが]いします=お願いする 。 | {へ Dear} {ひまわり Sunflower}. {来年 Next year}, a {少し slightly} {小さい smaller} {花 flower}, {お願いします please}. | off
+* wait .7
+林さん> … いいえ 。 大[おお]きい 花[はな] で 、 いい です 。 林[はやし] より 。 | ...{いいえ No}. A {大きい big} {花 flower} {です is} {いい fine}. {より From} {林 Hayashi}. | off
+* mark hayashi
+* wait 1.6
+? 箱[はこ] の 中[なか] に は 、 何[なに] が ありました=ある か 。 | 沖縄[おきなわ] の みかん です 。 | ソラ の 本[ほん] です 。 | 引[ひ]っ越[こ]し の 荷物[にもつ] です 。
+= mikan | Winter is the season for mandarins, and a grandmother's idea of "a few" is four boxes. | What was in the boxes?
+^ ソラ の おばあさん は 、 沖縄[おきなわ] に います 。 冬[ふゆ] に 、 みかん を たくさん 送[おく]りました=送る 。
+? 北[きた]さん は 、 「 もう 、 会[あ]いました=会う よ 」 と 言[い]いました=言う 。 どうして です か 。 | 手紙[てがみ] の 中[なか] に 、 ハナ さん が いた=いる から 。 | 昨日[きのう] 、 ハナ さん が 来[き]た=来る から 。 | ハナ さん は 、 二階[にかい] に いる から 。
+= wish | The letters, the sunflower, the tin: all year, Sora had been getting to know her. | Why did he say Sora had already met Hana?
+^ 手紙[てがみ] も 、 ひまわり も 、 缶[かん] も 、 ハナ さん の です 。 ソラ は 、 一年[いちねん] 、 ハナ さん と 話[はな]しました 。
+? 最後[さいご] の 手紙[てがみ] は 、 誰[だれ] から 、 誰[だれ] に です か 。 | 北[きた]さん から 、 ソラ に です 。 | ひまわり から 、 雪[ゆき]だるま に です 。 | ハナ さん から 、 北[きた]さん に です 。
+= tomorrow | No snowman and no sunflower this time. And not "see you in the spring", either. | Who is the last letter from, and who is it to?
+^ 「 北[きた] より 」 です から 、 北[きた]さん の 手紙[てがみ] です 。 「 春[はる] 」 じゃなくて 、 「 明日[あした] 」 です 。
+~ また、春に is "see you in the spring", and また、明日 is "see you tomorrow". Put a time that's still to come after また, and you've said goodbye without really leaving. 明日 and 来週 never need に. A season can have one.
+^ 「 また 、 明日[あした] 」 「 また 、 来週[らいしゅう] 」 「 また 、 春[はる] に 」 。 いい 言葉[ことば] です ね 。

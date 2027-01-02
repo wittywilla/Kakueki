@@ -1,0 +1,263 @@
+# a-n4-10 | N4 | 一人分[ひとりぶん] の ケーキ | A Cake for One
+@ kind anime
+@ series the-next-platform-over 10
+@ subtitles on
+@ about There's a cake on bench seven with Mei's name on it, and nobody saw who left it. Nobody except Mimi, who heard a voice just like hers.
+@ stamp flower dotted #0B6291 #A33A6B | 一人分のケーキ | HAPPY BIRTHDAY | cake 50 54 120; heart 50 30 40 ink=2
+@ person mom hair=bob,chestnut skin=2 looks=feminine age=adult glasses=round top=sweater,purple legs=longskirt,gray shoes=brown
+@ cast ミミ mimi G Mimi
+@ cast メイ mei T Mei
+@ cast ケン ken U Ken
+@ cast ソラ kid P Sora
+@ cast お母さん mom V Mei's mother
+@ word 一人分[ひとりぶん] | enough for one person
+@ word 誕生日[たんじょうび] | a birthday
+@ word おめでとう | happy (birthday), congratulations
+@ word お願[ねが]い | a favor, a wish
+@ word 言[い]わないで | don't tell
+@ word 内緒[ないしょ] | a secret
+@ word 娘[むすめ] | (my) daughter
+@ word 仕事[しごと] | work, a job
+@ word なくなった | was lost, was gone
+@ word 待[ま]って | waiting
+@ word だれか | somebody
+@ word みなさん | everybody
+@ word 放送[ほうそう] | an announcement
+@ word いた | was, were (people and animals)
+@ word ふう | (blowing)
+@ word 似[に]て | looking or sounding like
+@ word お友達[ともだち] | a friend (polite)
+@ word まちがえた | mistaken, wrong
+@ word ー | (a long vowel)
+@ word 七番[ななばん] | number seven
+@ word 守[まも]って | keeping, protecting
+@ word ぴん | straight up
+@ word うれしそう | looking happy
+@ word いちご | a strawberry
+@ word のって | on top
+@ word つらく | hard, painful (to bear)
+@ word 信[しん]じて | believing in
+@ word 軽[かる]い | light (not heavy)
+@ word 毎朝[まいあさ] | every morning
+% 七番[ななばん] の 箱[はこ] | The Box on Number Seven
+[platform wide time=dawn] Very early. An older woman with glasses has put a white cake box down on bench seven.
+* clock 6:40
+* noise birds
++ bench 196 156 120 back
++ n4seven 246 128 90 back
++ n4cakebox 176 138 66
+mom 100 plain wear=overcoat
+* sound cloth
+* wait 1
+お母さん> … メイ 、 お誕生日[たんじょうび] おめでとう 。 | ...{メイ Mei}, {お誕生日+おめでとう happy birthday}. | whisper
+* wait 1
+[station wide time=dawn] Mimi is on platform one much earlier than usual. They couldn't sleep. Their ears shoot up.
+mimi 190 yawn hold=bag,l
+* wait .5
+ミミ> … 早[はや]く 、 起[お]きて=起きる しまった=しまう 。 | ...(I) {起きて+しまった woke up} (too) {早く early}. | think
+mimi shock ears=up
+* sound heartbeat
+* wait .8
+ミミ> … 今[いま] の 声[こえ] 。 メイ さん に 、 似[に]て=似る いる 。 | ...That {声 voice} {今 just now}. (It) {似て+いる sounds like} {メイ Mei}. | think
+* titles
+[platform mid time=dawn] The older woman looks across, startled. She puts a hand to her lips.
+mom 170 shock wear=overcoat
+* wait .6
+mom plain down,mouth
+お母さん> … お願[ねが]い 。 言[い]わないで=言う ね 。 | ...{お願い Please}. {言わないで Don't tell}, OK? | whisper
+* wait .8
+[station close time=dawn] Mimi stares. Their ears are standing straight up.
+* noise none
+mimi C puzzled ears=up
+ミミ> … こんな に 小[ちい]さい 声[こえ] な のに 。 | ...{のに Even though} (it) is {こんな such} a {小さい small} {声 voice}. | think
+mimi shock
+* sound heartbeat
+ミミ> あの 人[ひと] は 、 わたし に 聞[き]こえる と 、 知[し]って=知る いる ！ | {あの That} {人 person} {知って+いる knows} {わたし I} {聞こえる can hear}! | think
+* wait 1
+% だれ から ？ | Who From?
+[platform wide time=dawn cut=wipe] Later. Mei stands in front of bench seven, staring at the cake box.
+* clock 8:06
+* noise platform
++ bench 196 156 120 back
++ n4seven 246 128 90 back
++ n4cakebox 176 138 66
+mei 96 shock cheek,cheek wear=overcoat hat=sun
+* wait .8
+メイ> わたし の 名前[なまえ] が 、 書[か]いて=書く ある 。 | {わたし My} {名前 name} is {書いて+ある written} (here).
+* wait .6
+[platform close time=dawn] The box is open on the bench. Inside is a little round cake. It's just big enough for one.
++ bench 170 176 230 back
++ n4cakeopen 170 128 140
+* sound sparkle
+* wait 1
+メイ> わあ … 。 いちご が 、 のって=のる いる ！ | {わあ Wow}... A {いちご strawberry} is {のって+いる on top}! | off
+* wait .8
+[platform wide time=dawn] Mei looks left and right. Then she looks across the tracks, and holds up a sign.
+mei 180 puzzled hold,hold hold=memo,both wear=overcoat hat=sun k=.84 g=163
+?> メイ | ミミ ！ だれか 、 見[み]た=見る ？ | {ミミ Mimi}! Did (you) {見た see} {だれか somebody}? | ミミ | write
+- right | 見[み]ました=見る 。 でも 、 まだ 、 言[い]えません=言う 。 | (I) {見ました saw} (somebody). {でも But} (I) {言えません can't say} {まだ yet}.
+- near | 見[み]えました=見える 。 でも 、 まだ 、 言[い]えません=言う 。 | (I) {見えました could see}. {でも But} (I) {言えません can't say} {まだ yet}. | 見[み]えた=見える ？ … ここ の ケーキ が ？ 目[め] が いい ん だ ね 。 | {見えた Could see}? ...The {ケーキ cake} {ここ here}? (Your) {目 eyes} {だ are} {いい good}, aren't they.
+- wrong | 見[み]ました=見る 。 わたし です 。 | (I) {見ました saw}. (It) {です was} {わたし me}. | えっ ！ … ミミ 、 まだ 、 こっち に 来[き]た=来る こと ない よ ね ？ | {えっ What}?! ...{ミミ Mimi}, (you) have {来た+こと+ない never come} {こっち over here} {まだ yet}, right?
+* wait .5
+mei smug down,down hold=none
+メイ> … ふうん 。 内緒[ないしょ] 、 な ん だ 。 | ...{ふうん Hmm}. (It) {だ is} a {内緒 secret}, huh?
+[station close time=dawn] Mimi's ears have dropped.
+mimi C sweat ears=down
+ミミ> わたし は 、 いつも 、 人[ひと] の 秘密[ひみつ] を 知[し]って=知る しまう 。 | {わたし I} {いつも always} {知って+しまう end up knowing} {人 people's} {秘密 secrets}. | think
+* wait .6
+ミミ> … でも 、 頼[たの]まれた=頼む の は 、 初[はじ]めて だ 。 | ...{でも But} (this) {だ is} the {初めて first time} (I) was {頼まれた asked}. | think
+* wait .8
+% ケン の 放送[ほうそう] | Ken's Announcement
+[station wide time=dawn] Ken is peering at the other platform. He has a microphone. Sora is next to him.
+* clock 8:08
+ken 230 shock chin,hold hold=n4mic,r wear=uniform hat=rail
+kid 120 plain
+ケン> あの 箱[はこ] 、 ケーキ だった ん です か ！ お誕生日[たんじょうび] ！ | {だった Was} {あの that} {箱 box} a {ケーキ cake}?! A {お誕生日 birthday}!
+* wait .4
+ソラ> 大[おお]きい 声[こえ] は 、 だめ だ よ 。 | {だめ No} {大きい loud} {声 voices}.
+* wait .4
+ken proud
+ケン> みなさん ！ 大切[たいせつ] な お知[し]らせ です ！ | {みなさん Everybody}! (This) {です is} an {大切 important} {お知らせ announcement}!
+* sound drum-roll
+* wait 1
+ケン> 今日[きょう] は 、 二番線[にばんせん] の メイ さん の … お誕生日[たんじょうび] です ！ | {今日 Today} {です is}... the {お誕生日 birthday} of {メイ Mei} on {二番線 platform two}!
+* sound applause
+* wait .8
+[platform wide time=dawn] Mei grabs her hat with both hands and pulls it down.
+mei 180 shock head,head wear=overcoat hat=sun
+メイ> やめて=やめる ー ！ 恥[は]ずかしい ！ | {やめて Stop} (it)! {恥ずかしい How embarrassing}!
+* react mei surprised
+* wait .8
+[station wide time=dawn] Ken, Sora and Mimi are all looking at platform two.
+mimi 70 happy
+kid 165 happy up,up
+ken 260 happy down,hold hold=n4mic,r wear=uniform hat=rail
+ソラ> … 遅[おそ]かった=遅い 。 | ...{遅かった Too late}.
+* wait .6
+?> ケン | 歌[うた] を 歌[うた]いましょう=歌う か ？ それとも … 。 | Shall (we) {歌いましょう sing} a {歌 song}? {それとも Or}... | ミミ
+- right | 静[しず]か に 、 お祝[いわ]い しましょう=する 。 | {しましょう Let's} {お祝い celebrate} {静か quietly}.
+- near | 静[しず]か に 、 お祝[いわ]い しました=する 。 | (We) {お祝い+しました celebrated} {静か quietly}. | え ？ もう 、 終[お]わった=終わる ん です か ？ | {え Huh}? {です Is} (it) {もう already} {終わった over}?
+- wrong | もっと 、 大[おお]きい 声[こえ] で お願[ねが]い します=する 。 | In a {もっと+大きい louder} {声 voice}, {お願い+します please}. | お客様[きゃくさま] … 本当[ほんとう] に ？ | {お客様 Excuse me}... {本当 really}?
+* wait .5
+&= before
+[platform wide time=evening] Mei is alone at the notice board.
+* noise crickets
++ n4board3 110 100 92 back
+mei 230 sad wear=overcoat hat=sun
+メイ> 仕事[しごと] は 、 もう 、 ない ん です 。 | (I) {ない don't have} a {仕事 job} {もう any more}. | whisper
+&= good | 音[おと] の ない お祝[いわ]い | A Party Without Sound | 見た is "saw", because you looked, and 見えた is "could see". しましょう is "let's". Small endings, but they made it a party instead of a report.
+^ 「 見[み]た 」 は 、 自分[じぶん] で 見[み]た こと です 。 「 見[み]えた 」 は 、 目[め] に 入[はい]った こと です 。 「 しましょう 」 は 、 一緒[いっしょ] に する とき の 言葉[ことば] です 。
+[station wide time=dawn] Ken, Sora and Mimi clap without making a sound.
+* noise none
+mimi 70 happy pray,pray
+kid 165 happy pray,pray
+ken 260 happy pray,pray wear=uniform hat=rail
+* wait 1.4
+[platform wide time=dawn] Across the tracks, Mei is laughing.
+* noise platform
+mei 180 laugh pray,pray wear=overcoat hat=sun
+* wait .6
+メイ> … ありがとう 。 | ...{ありがとう Thank you}. | whisper
+* wait 1
+&= oops | まちがえた 歌[うた] | The Wrong Song | 見た is "saw", because you looked, and 見えた is "could see". しましょう is "let's", and しました is "we did". The party got a little mixed up, and nobody minded.
+^ 「 見[み]た 」 と 「 見[み]えた 」 、 「 しましょう 」 と 「 しました 」 は 、 少[すこ]し だけ 違[ちが]います 。 お祝[いわ]い は 、 少[すこ]し 変[へん] に なりました が 、 みんな 、 楽[たの]しかった です 。
+[platform wide time=dawn missed=1] Mei crouches down and looks at the cake from every side.
+* noise platform
++ bench 220 156 120 back
++ n4cakebox 200 138 66
+mei 90 puzzled pose=crouch wear=overcoat hat=sun
+メイ> … どこ に も 、 カメラ 、 ない よ ね 。 | ...(There) is {ない no} {カメラ camera} {どこ+に+も anywhere}, right?
+* wait .8
+[station wide time=dawn missed=2] Ken has been asked to be louder. He checks his microphone.
+ken 170 proud down,hold hold=n4mic,r wear=uniform hat=rail
+ケン> もっと 、 大[おお]きい 声[こえ] … 。 わかりました=わかる ！ | A {もっと+大きい louder} {声 voice}... (I) {わかりました understand}!
+* wait .8
+[station wide time=dawn] Ken means to sing quietly, but he has forgotten that he's holding a microphone. Sora claps both hands over their ears.
+* noise platform
+kid 110 shock ear,ear
+ken 240 proud up,hold hold=n4mic,r wear=uniform hat=rail
+ケン> ら ー ら ら ー ♪ | Laaa la laaa!
+* sound crash
+* wait .6
+kid angry
+ソラ> … それ 、 違[ちが]う 歌[うた] ！ | ...{それ That} is the {違う wrong} {歌 song}!
+* wait .8
+&= always
+% 娘[むすめ] に は 、 内緒[ないしょ] | A Secret from (My) Daughter
+[platform wide time=day cut=fade] Mei is sitting on bench seven, with the cake on her knees. She has lit its one candle.
+* clock 8:40
+* noise birds
++ bench 196 156 120 back
++ n4seven 246 128 90 back
+mei 196 happy hold,hold hold=n4cakelit,both,56 pose=sit wear=overcoat hat=sun face=-1
+* wait .8
+メイ> ふう ー 。 | {ふう Whoo}... | whisper
+mei hold=n4cakeout,both,56
+* wait .6
+mei plain hold=n4cakecut,both,56
+メイ> … お母[かあ]さん の ケーキ と 、 同[おな]じ 味[あじ] 。 | ...The {同じ same} {味 taste} as {お母さん Mom's} {ケーキ cake}. | whisper
+* wait 1.2
+[gate wide time=evening cut=wipe] Later that evening, at the ticket gate. The older woman has come back, and is waiting.
+* clock 18:40
+* noise crowd
+mom 240 plain wear=overcoat
+mimi 100 shock hold=bag,l from=left by=walk
+* wait .6
+お母さん> … ミミ さん ね 。 今日[きょう] は 、 ありがとう 。 耳[みみ] が 、 いい の ね 。 | ...(You) are {ミミ Mimi}, right. {ありがとう Thank you} for {今日 today}. (Your) {耳 ears} are {いい good}, aren't they.
+* wait .8
+mimi puzzled
+ミミ> … どうして 、 わたし の 耳[みみ] の こと を ？ | ...{どうして How} (do you know) about {わたし my} {耳 ears}?
+* wait .5
+mom happy
+お母さん> 朝[あさ] 、 わたし が 話[はな]した=話す とき 、 耳[みみ] が 、 ぴん と 立[た]った=立つ から 。 | {から Because} {とき when} {わたし I} {話した talked} this {朝 morning}, (your) {耳 ears} {立った stood} {ぴん straight up}.
+* wait .5
+[gate close time=evening] Mimi's ears droop. They're a little embarrassed.
+mimi C sweat ears=down
+お母さん> メイ は 、 毎晩[まいばん] 、 ミミ さん の 話[はなし] を する の よ 。 うれしそう に 。 | {メイ Mei} {話+する talks} about {ミミ you} {毎晩 every night}. (She) looks {うれしそう happy}. | off
+mimi happy
+* wait .8
+[gate mid time=evening] The older woman looks down.
+mom 170 sad wear=overcoat
+* wait .8
+お母さん> 毎朝[まいあさ] 、 「 行[い]って きます 」 と 言[い]う けど … 。 仕事[しごと] の かばん が 、 とても 軽[かる]い の 。 | {毎朝 Every morning}, (she) {言う says}, "{行って+きます I'm off}," {けど but}... (her) {仕事 work} {かばん bag} is {とても very} {軽い light}.
+* wait .8
+* mark known
+お母さん> … 仕事[しごと] が なくなった=なくなる こと 、 知[し]って=知る いる の 。 最初[さいしょ] の 週[しゅう] から 。 | ...(I) {知って+いる know} (her) {仕事 job} is {なくなった gone}. {から Since} the {最初 first} {週 week}.
+* wait 1
+mom plain
+お母さん> あの 子[こ] が 、 自分[じぶん] で 言[い]う まで 、 待[ま]って=待つ いる の 。 | (I) am {待って+いる waiting} {まで until} {あの+子 she} {言う says} (it) {自分 herself}.
+* wait .8
+ミミ> … 待[ま]つ の は 、 つらく=つらい ない です か 。 | ...{ない+です Isn't} {待つ waiting} {つらく hard}? | off
+* wait .6
+mom sad
+お母さん> 少[すこ]し ね 。 | {少し A little}.
+* wait .6
+mom happy
+お母さん> でも 、 あの 子[こ] を 、 信[しん]じて=信じる いる から 。 | {でも But} (I) {信じて+いる believe} in {あの+子 her}.
+* wait 1
+[gate wide time=evening] Mimi and the older woman stand side by side without talking.
+mimi 120 sad ears=down
+mom 230 plain wear=overcoat
+ミミ> … みんな 、 知[し]って=知る いる 。 | ...{みんな Everybody} {知って+いる knows}. | think
+* wait .6
+ミミ> みんな 、 メイ さん に 、 言[い]えない=言う 。 | {みんな+言えない Nobody can tell} {メイ Mei}. | think
+* wait 1.4
+&= next | 台風[たいふう] の 日[ひ] | The Day of the Typhoon
+[platform wide time=evening weather=rain] Wind and rain. Mei holds on to her hat with both hands.
+* noise heavy-rain
+mei 190 shock head,head wear=overcoat hat=sun lean=6
+* wait .6
+[station close time=evening] Mimi has their hand over their mouth.
+mimi C shock down,mouth ears=up
+ミミ> … 今[いま] 、 わたし 、 返事[へんじ] を した=する ？ | ...Did {わたし I} {返事+した answer} {今 just now}? | think
+? だれ が ケーキ を 置[お]きました=置く か 。 | メイ の お母[かあ]さん です 。 | ケン です 。 | ミミ です 。
+= | She whispered メイ、お誕生日おめでとう, and in the evening she called Mei あの子, the way a parent does. Mei knew the taste, too: お母さんのケーキと、同じ味。 | Who left the cake?
+^ 朝[あさ] 早[はや]く 、 女[おんな] の 人[ひと] が ケーキ を 置[お]きました 。 夕方[ゆうがた] 、 その 人[ひと] は メイ の こと を 「 あの 子[こ] 」 と 言[い]いました 。 メイ も 、 「 お母[かあ]さん の ケーキ と 、 同[おな]じ 味[あじ] 」 と 言[い]いました 。
+? お母[かあ]さん は 、 何[なに] を 待[ま]って=待つ います=いる か 。 | メイ が 自分[じぶん] で 仕事[しごと] の こと を 話[はな]す の を 待[ま]って=待つ います=いる 。 | メイ が ケーキ を 作[つく]る の を 待[ま]って=待つ います=いる 。 | メイ の 電車[でんしゃ] が 来[く]る の を 待[ま]って=待つ います=いる 。
+= known | あの子が、自分で言うまで、待っているの。She's known since the first week. | What is Mei's mother waiting for?
+^ お母[かあ]さん は 、 メイ の 仕事[しごと] が なくなった こと を 、 最初[さいしょ] の 週[しゅう] から 知[し]って います 。 でも 、 メイ が 自分[じぶん] で 言[い]う の を 待[ま]って います 。
+? ミミ に とって 、 何[なに] が 初[はじ]めて でした か 。 | 秘密[ひみつ] を 守[まも]って=守る ほしい と 頼[たの]まれた=頼む こと です 。 | ケーキ を 食[た]べた=食べる こと です 。 | 朝[あさ] 早[はや]く 駅[えき] に 来[き]た=来る こと です 。
+= | Mimi's always heard secrets by accident. This time, somebody asked them to keep one: 頼まれたのは、初めてだ。 | What happened to Mimi for the first time?
+^ ミミ は 、 いつも 、 人[ひと] の 秘密[ひみつ] が 聞[き]こえて しまいます 。 でも 、 今日[きょう] は 、 「 言[い]わないで 」 と 頼[たの]まれました 。 それ は 、 初[はじ]めて の こと でした 。
+~ 見た is what you did with your eyes, and 見えた is what reached them. It's the same pair as 聞いた and 聞こえた, the pair that got Mimi into trouble in third grade.
+^ 「 見[み]る 」 と 「 見[み]える 」 は 、 「 聞[き]く 」 と 「 聞[き]こえる 」 と 同[おな]じ 関係[かんけい] です 。 「 見[み]える 」 と 「 聞[き]こえる 」 は 、 自然[しぜん] に 入[はい]って くる とき に 使[つか]います 。

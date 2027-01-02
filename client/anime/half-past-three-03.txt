@@ -1,0 +1,305 @@
+# a-half-past-three-3 | N5 | だれ も いない 三十分[さんじゅっぷん] | The Empty Half Hour
+@ kind anime
+@ series half-past-three 3
+@ subtitles on
+@ about The apartment is very clean, and neither Natsumi nor Tsutomu cleans it. Somebody does, in the only half hour when nobody's home. So they both hide.
+@ stamp wavy single #2C4E86 #6B4796 | 五時から | UNDER THE TABLE | sock 38 50 90; sock 66 54 90 ink=2
+@ cast なつみ mei O Natsumi
+@ cast つとむ clerk U Tsutomu
+@ cast あおい - P Aoi
+@ word メモ | a note
+@ word コン | one knock
+@ word いない | isn't there
+@ word 三十分[さんじゅっぷん] | thirty minutes
+@ word 五時[ごじ] | five o'clock
+@ word 五時半[ごじはん] | half past five
+@ word しー | shh
+@ word におい | a smell
+@ word えっ | what?!
+@ word いってきます | I'm off (when you go out)
+@ word カレー | curry
+@ word からい | spicy
+@ word 床[ゆか] | a floor
+@ word ハクション | achoo
+@ word ハ | ah...
+@ word つくえ | a desk
+@ word 見[み]ません | don't look, won't look
+@ word 三時半[さんじはん] | half past three
+@ word 三十八度五分[さんじゅうはちどごぶ] | 38.5 degrees Celsius (101.3°F)
+@ word 三人[さんにん] | three people
+[xn5entry wide] Wednesday, half past three, by the clock. Natsumi bows to Tsutomu, and Tsutomu has no idea why.
+* noise crickets
+mei 240 happy wear=apron
+clerk 104 tired wear=station from=left by=walk in=1
+なつみ> つとむ さん 、 いつも 、 掃除[そうじ] を ありがとうございます 。 | {つとむ Tsutomu}, {ありがとうございます thank you} for {いつも always} {掃除 cleaning}.
+* react mei bow
+なつみ> 毎日[まいにち] 、 とても きれい です ね 。 | (It) {です is} {とても very} {きれい clean} {毎日 every day}, isn't it?
+clerk puzzled
+* wait .6
+つとむ> … 掃除[そうじ] ？ わたし は 、 しません=する よ 。 なつみ さん です ね ？ | ...{掃除 Cleaning}? {わたし I} {しません don't do} (it). (It) {です is} {なつみ Natsumi}, right?
+mei plain
+なつみ> いいえ 。 わたし も 、 しません=する 。 | {いいえ No}. {わたし I} {しません don't do} (it), {も either}.
+* sound record-scratch
+mei shock
+clerk shock
+* wait 1
+[xn5dining wide] The table shines, and so does the floor. On the table there's clean washing, folded, in a neat pile.
+* noise none
+* clock 3:40
++ xn5table 170 196 100
++ xn5laundry 170 134 90
++ xn5shine 40 176 100
++ xn5shine 200 178 90
+clerk 284 puzzled wear=station feet=slippers from=right by=walk in=1
+* wait .6
+* sound sparkle
+つとむ> 床[ゆか] は 、 とても きれい です 。 | The {床 floor} {です is} {とても very} {きれい clean}. | think
+つとむ> 洗濯[せんたく] も … 。 だれ が しました=する か 。 | The {洗濯 laundry}, {も too}... {だれ Who} {しました did} (it)? | think
+clerk plain face=-1
+* wait .8
+つとむ> あおい さん … 。 でも 、 いつ ？ | {あおい Aoi}... {でも But} {いつ when}? | think
+[tabletop close] Tsutomu has drawn the day on a sheet of paper. Orange is when Natsumi is out, and blue is when he is. There's one narrow yellow gap.
+* sound write
++ xn5plan 170 100 130
+つとむ> わたし は 、 五時[ごじ] に 出[で]ます=出る 。 | {わたし I} {出ます leave} at {五時 five}. | think
+つとむ> なつみ さん は 、 五時半[ごじはん] に 帰[かえ]ります=帰る 。 | {なつみ Natsumi} {帰ります comes home} at {五時半 half past five}. | think
+* mark gap
+つとむ> 三十分[さんじゅっぷん] 、 だれ も いません=いる ！ | For {三十分 thirty minutes}, {だれ+も+いません nobody is} here! | think
+* titles
+% テーブル の 下[した] | Under the Table
+[xn5dining wide cut=fade] Thursday, just before five. Tsutomu talks very loudly to the door in the middle.
+* clock 16:58
++ xn5table 170 196 100
+clerk 262 happy wear=station feet=slippers
+つとむ> あおい さん ！ 仕事[しごと] に 行[い]きます=行く ！ | {あおい Aoi}! (I) am {行きます going} to {仕事 work}! | shout
+つとむ> いってきます ！ ！ | {いってきます I'm off}!! | shout
+clerk offR by=walk in=1.2
+* sound door-close
+* wait 1
+* sound squeak
+clerk 296 smug wear=station feet=slippers from=right by=slide in=1.6
+つとむ> … しー 。 | ...{しー Shh}. | whisper
+[xn5under mid cut=wipe] Under the table, with a flashlight. It's a tight fit for a grown man.
+* clock 17:00
+clerk 250 smug wear=station hold,hold hold=xn5torch,l,70
+* sound clock-tick
+* wait 1
+* sound squeak
+clerk shock
+* wait .6
+[xn5dining wide] Natsumi has come home on tiptoe. Somebody is under the table, with a flashlight.
++ xn5hiding 156 194 100
++ xn5torch 204 182 70
++ xn5table 170 196 100
+mei 292 smug wear=apron feet=slippers from=right by=slide in=1.4
+* wait .4
+mei shock
+なつみ> … だれ です か ？ | ...{だれ Who} {です is} (it)?
+つとむ> なつみ さん ？ ！ | {なつみ Natsumi}?! | off
+?> なつみ | つとむ さん ？ ！ どこ に います=いる か 。 | {つとむ Tsutomu}?! {どこ Where} {います are} (you)? | つとむ | off
+- right | テーブル の 下[した] に います=いる 。 | (I) {います am} {下 under} the {テーブル table}.
+- near | テーブル の 下[した] に あります=ある 。 | (A thing) {あります is} {下 under} the {テーブル table}. | あります=ある ？ つとむ さん は 、 つくえ です か 。 | {あります A thing}? {つとむ Tsutomu}, {です are} (you) a {つくえ desk}?
+- wrong | テーブル の 上[うえ] に います=いる 。 | (I) {います am} {上 on top} of the {テーブル table}. | 上[うえ] ？ はい 、 わたし も 上[うえ] に 行[い]きます=行く 。 | {上 On top}? {はい All right}, {わたし I} will {行きます go} {上#2 on top}, {も too}.
+* wait .4
+[xn5under mid] Under the table, there are two of them now. There isn't much room.
+clerk 250 sweat wear=station
+* sound thump
+mei 96 sweat wear=apron from=left by=slide in=.7
+なつみ> … こんばんは 。 | ...{こんばんは Good evening}.
+つとむ> なつみ さん 、 仕事[しごと] は ？ | {なつみ Natsumi}, {仕事 work}?
+なつみ> 今日[きょう] は 、 早[はや]い です 。 | (It) {です is} {早い early} {今日 today}.
+つとむ> … ここ は 、 狭[せま]い です ね 。 | ...{ここ This place} {です is} {狭い cramped}, isn't it?
+なつみ> はい 。 とても 。 | {はい Yes}. {とても Very}.
+[xn5under mid] They both stop breathing. Slow steps come closer. Two legs walk past the table, in one yellow sock and one blue one, behind a mop.
+mei 84 shock wear=apron face=1
+clerk 262 shock wear=station face=-1
+* sound door-open
+* wait .8
++ xn5legsmop -90 196 100 back id=aoi
+* sound footsteps
+* move aoi 172 196 in=2.4
+* wait .6
+なつみ> 黄色[きいろ] と 、 青[あお] … 。 | {黄色 Yellow}, {と and} {青 blue}... | whisper
+つとむ> しー ！ | {しー Shh}! | whisper
+* mark socks
+* sound cloth
+* move aoi 430 196 in=2
+* wait .8
+mei puzzled
+なつみ> … いい におい 。 カレー です ！ | ...A {いい nice} {におい smell}. (It) {です is} {カレー curry}! | whisper
+clerk sweat
+つとむ> なつみ さん 、 静[しず]か に … 。 | {なつみ Natsumi}, {静か quiet}... | whisper
+* wait .8
+mei sweat belly,belly
+! グー！
+* sound boing
+* wait 1
+mei shock down,down
+[xn5under mid] The legs come back, with nothing in front of them this time, and stop. A violet note comes down.
+mei 72 shock wear=apron face=1
+clerk 268 shock wear=station face=-1
++ xn5legs 430 196 100 back id=aoi
+* sound footsteps
+* move aoi 170 196 in=1.6
+* wait 1.2
++ xn5slipc 170 60 170 id=paper
+* move paper 170 168 in=1.4
+* sound paper
+* wait .6
+[tabletop close] The note, in thin violet letters.
++ xn5noteunder 170 100 190 turn=-3
+あおい> 「 テーブル の 下[した] は 、 寒[さむ]い です か 。 」 | "{です Is} (it) {寒い cold} {下 under} the {テーブル table}?" | write
+* wait .5
+[xn5under mid] Natsumi and Tsutomu look at each other. There's nobody else there now.
+mei 84 sweat wear=apron
+clerk 262 sweat wear=station
+なつみ> … はい 。 ちょっと 、 寒[さむ]い です 。 | ...{はい Yes}. (It) {です is} {ちょっと a little} {寒い cold}.
+* wait .6
+* sound door-close
+% カレー は 三[みっ]つ | Curry for Three
+[xn5dining wide] The table is set. There are two plates of curry on it, still steaming, and a note.
+* clock 17:20
++ xn5table 170 196 100
++ xn5curry 124 130 84
++ xn5curry 216 130 84
++ xn5slipc 170 129 110
+mei 46 shock wear=apron feet=slippers
+clerk 296 shock wear=station feet=slippers
+なつみ> わあ … カレー ！ | {わあ Wow}... {カレー curry}!
+つとむ> でも 、 どうして 二[ふた]つ です か 。 わたし は 、 仕事[しごと] … 。 | {でも But} {どうして why} {です is} (it) {二つ two}? {わたし I}... {仕事 work}...
+* wait .5
+[tabletop close] The rest of the note.
++ xn5noteday 170 100 190 turn=3
+あおい> 「 今日[きょう] は 、 休[やす]み です ね 。 」 | "(You) {です are} {休み off} {今日 today}, right?" | write
+* mark off
+* wait .6
+[xn5dining wide] Tsutomu would like to go back under the table. Natsumi laughs.
+* clock none
++ xn5table 170 196 100
++ xn5curry 124 130 84
++ xn5curry 216 130 84
+mei 46 laugh wear=apron feet=slippers
+clerk 296 sweat wear=station feet=slippers
+* sound char-giggle
+つとむ> … 木曜日[もくようび] は 、 休[やす]み です 。 | ...(I) {です am} {休み off} on {木曜日 Thursdays}.
+* wait .5
+* sound paper
+mei plain hold=xn5slipc,r
+つとむ> あ 、 メモ です 。 | {あ Oh}, (it) {です is} a {メモ note}.
+?> つとむ | 「 明日[あした] も 、 見[み]ます=見る か 。 」 … なつみ さん ？ | "Will (you) {見ます look} {明日 tomorrow}, {も too}?" ...{なつみ Natsumi}? | なつみ
+- right | いいえ 、 見[み]ません=見る 。 | {いいえ No}, (we) {見ません won't look}.
+- near | いいえ 、 見[み]ません=見る でした=です 。 | {いいえ No}, (we) {見ません+でした didn't look}. | 「 でした=です 」 は 、 昨日[きのう] です 。 明日[あした] は ？ | "{でした Did}" {です is} {昨日 yesterday}. And {明日 tomorrow}?
+- wrong | はい 、 見[み]ます=見る 。 | {はい Yes}, (we) will {見ます look}. | えっ ！ 明日[あした] も 、 テーブル の 下[した] です か 。 | {えっ What}?! {下 Under} the {テーブル table} {明日 tomorrow}, {も too}?
+&= good | あおい さん の 時間[じかん] | Aoi's Half Hour | You told Natsumi where Tsutomu was, and promised not to look. People and animals います, and things あります. 見ません is now and later, and 見ませんでした is the past.
+^ 人[ひと] は 「 います 」 、 物[もの] は 「 あります 」 です 。 明日[あした] は 「 見[み]ません 」 、 昨日[きのう] は 「 見[み]ません でした 」 です 。
+[xn5dining wide] Friday, half past four. Tsutomu puts up a sign on the table, and is very proud of it.
+* clock 16:30
++ xn5table 170 196 100
+clerk 288 proud wear=station feet=slippers
+* sound put-down
++ xn5sign 170 120 84
+つとむ> 五時[ごじ] から 五時半[ごじはん] は 、 あおい さん の 時間[じかん] です 。 | {五時 Five} to {五時半 half past five} {です is} {あおい Aoi's} {時間 time}.
+つとむ> わたし は 、 見[み]ません=見る ！ | {わたし I} {見ません won't look}!
+* wait .5
+* sound knock
+! コン
+clerk happy
+&= oops | 掃除[そうじ] を する 毛布[もうふ] | The Cleaning Blanket | People and animals います, and things あります. 上 is "on top", and 下 is "under". 見ません is "won't look". Aoi has found a way to clean in peace.
+^ 人[ひと] は 「 います 」 、 物[もの] は 「 あります 」 です 。 「 上[うえ] 」 と 「 下[した] 」 、 「 見[み]ます 」 と 「 見[み]ません 」 は 、 ちがいます 。
+[xn5dining wide missed=1] A little later still. Natsumi has climbed up, and sits on top of the table to eat.
+* clock 17:40
++ xn5table 170 196 100
++ xn5curry 104 130 80
++ xn5curry 236 130 80
+mei 170 happy wear=apron feet=slippers pose=seiza g=136 k=.98 hold=spoon,r
+clerk 296 sweat wear=station feet=slippers
+なつみ> つとむ さん 、 テーブル の 上[うえ] は 、 暖[あたた]かい です よ ！ | {つとむ Tsutomu}, (it) {です is} {暖かい warm} {上 on top} of the {テーブル table}!
+つとむ> なつみ さん … 下[した] です 。 | {なつみ Natsumi}... {下 under}.
+[xn5dining wide missed=2] Friday at five. A blanket in two odd socks is cleaning the room with a mop, in a bad mood.
+* clock 17:00
++ xn5table 200 196 100
++ xn5blanket 60 194 100 id=who
++ xn5mop 104 196 100 id=mop
+* move mop 204 196 in=1.4 wait=no
+* move who 160 194 in=1.4
+* sound cloth
+* move mop 114 196 in=1.2 wait=no
+* move who 70 194 in=1.2
+あおい> … 見[み]ません=見る ね ？ | ...(You) {見ません won't look}, right?
+* wait .5
+&= always
+% いただきます | Let's Eat
+[xn5dining wide cut=wipe] Thursday evening again, while it's still hot. Natsumi and Tsutomu sit at the table with a plate of curry each. There's light under the door in the middle, and a tray under the table.
+* clock 17:30
++ xn5stool 62 196 100 back
++ xn5stool 278 196 100 back
++ xn5glow 170 152 100 back
++ xn5table 170 196 100
++ xn5curry 128 130 84
++ xn5curry 212 130 84
++ xn5water 170 190 100
+mei 62 happy wear=apron feet=slippers pose=sit
+clerk 278 happy wear=station feet=slippers pose=sit
+なつみ> あおい さん の カレー は ？ | And {あおい Aoi's} {カレー curry}?
+* wait .8
+* sound knock
+! コン
+つとむ> 部屋[へや] に 、 あります=ある ね 。 | (It) {あります is} in (your) {部屋 room}, right?
+* wait .5
+つとむ> じゃあ 、 三人[さんにん] で … | {じゃあ Then}, {三人 the three of us}...
+* wait .6
+なつみ> いただきます ！ | {いただきます Let's eat}!
+あおい> … いただきます 。 | ...{いただきます Let's eat}.
+* sound dishes
+mei love
+clerk love
+* wait 1.2
+* sound munch
+* wait .6
+clerk cry
+* react clerk surprised
+mei happy
+なつみ> おいしい です ！ | (It) {です is} {おいしい delicious}!
+* wait .4
+つとむ> か … からい ！ ！ | S-{からい spicy}!!
+mei laugh
+* sound char-giggle
+* wait .8
+* sound paper
+あおい> 「 つとむ さん 、 水[みず] は 下[した] です 。 」 | "{つとむ Tsutomu}, the {水 water} {です is} {下 under}." | write
+clerk puzzled
+* wait .6
+つとむ> 下[した] ？ … あ ！ テーブル の 下[した] ！ | {下 Under}? ...{あ Oh}! {下#2 Under} the {テーブル table}!
+&= next | 三十八度五分[さんじゅうはちどごぶ] | Thirty-Eight Point Five
+[xn5dining wide] Friday afternoon. Tsutomu comes out of his room under a blanket. He's pale, and very unsteady.
+* clock 15:30
++ xn5table 130 196 100
+clerk 268 dizzy wear=blanket feet=slippers
+つとむ> ハ … ハクション ！ | Ah... {ハクション achoo}!
+* camera shake
+* wait .6
+つとむ> 仕事[しごと] … 。 | {仕事 Work}...
+* sound thump
+&= before
+[xn5dining wide] Three people live here. Natsumi and Tsutomu have never seen the third one.
+* noise none
++ xn5table 330 192 100 back
++ xn5glow 170 152 100 back
+mei 86 happy wear=apron feet=slippers
+clerk 254 happy wear=station feet=slippers
+なつみ> 名前[なまえ] は 、 あおい さん です 。 | (Their) {名前 name} {です is} {あおい Aoi}.
+つとむ> 「 はい 」 は 、 コン です 。 | "{はい Yes}" {です is} (one) {コン knock}.
+* sound knock
+! コン
+なつみ> でも … ドア は 、 開[あ]きません=開く 。 | {でも But}... the {ドア door} {開きません doesn't open}.
+? あおい さん は 、 いつ 掃除[そうじ] を します=する か 。 | 五時[ごじ] から 五時半[ごじはん] | 三時半[さんじはん] から 五時[ごじ] | 夜[よる] の 二時[にじ]
+= gap | Tsutomu leaves at five, and Natsumi is home at half past. In between, nobody's there. | When does Aoi clean?
+^ 五時[ごじ] から 五時半[ごじはん] は 、 なつみ さん も つとむ さん も いません 。
+? あおい さん の 靴下[くつした] は 、 何[なに]色[いろ] です か 。 | 黄色[きいろ] と 青[あお] | 青[あお] と 赤[あか] | 黄色[きいろ] と 白[しろ]
+= socks | Natsumi whispers it under the table: 黄色と、青. | What color are Aoi's socks?
+^ なつみ さん は 、 テーブル の 下[した] で 「 黄色[きいろ] と 、 青[あお] 」 と 言[い]いました 。
+? カレー は 、 どうして 二[ふた]つ 、 テーブル に あります=ある か 。 | 木曜日[もくようび] 、 つとむ さん は 休[やす]み です から 。 | なつみ さん は 、 二[ふた]つ 食[た]べます=食べる から 。 | あおい さん は 、 カレー が 好[す]き じゃ ありません から 。
+= off | Tsutomu is off on Thursdays, and Aoi knew. He only pretended to go to work. | Why are there two plates of curry on the table?
+^ 木曜日[もくようび] は 、 つとむ さん の 休[やす]み です 。 あおい さん は 、 分[わ]かって いました 。
+~ Say where somebody is with に います, and where a thing is with に あります. For places, use の: テーブルの下, テーブルの上.
+^ 人[ひと] は 「 〜 に います 」 、 物[もの] は 「 〜 に あります 」 です 。 場所[ばしょ] は 「 テーブル の 下[した] 」 、 「 テーブル の 上[うえ] 」 です 。

@@ -50,8 +50,8 @@
 支持|しじ|vs|support, backing
 多数決|たすうけつ|n|majority decision
 行政|ぎょうせい|n|public administration
-自治体|じちたい|n|local council
-条例|じょうれい|n|local by-law
+自治体|じちたい|n|local government (city, town, prefecture)
+条例|じょうれい|n|local ordinance
 # Between nations|こくさい|kokusai
 外交|がいこう|n|diplomacy
 首脳|しゅのう|n|national leader, head of state
@@ -90,7 +90,7 @@
 停滞|ていたい|vs|stagnation
 急増|きゅうぞう|vs|sharp increase
 急落|きゅうらく|vs|sudden drop in price
-倒産|とうさん|vs|going bust (a company)
+倒産|とうさん|vs|business failure, a company going under
 # Money matters|おかね|okane
 財政|ざいせい|n|public finances
 財産|ざいさん|n|property, fortune
@@ -121,7 +121,7 @@
 賃金|ちんぎん|n|wages
 待遇|たいぐう|vs|how staff are treated, pay and conditions
 肩書き|かたがき|n|job title
-組織|そしき|vs|organisation
+組織|そしき|vs|organization
 # Getting work done|じつむ|jitsumu
 業務|ぎょうむ|n|day-to-day work, operations
 企画|きかく|vs|planning a project
@@ -143,9 +143,9 @@
 製品|せいひん|n|manufactured product
 品質|ひんしつ|n|product quality
 在庫|ざいこ|n|stock, inventory
-仕入れる|しいれる|v1|to buy in stock
+仕入れる|しいれる|v1|to buy stock to sell
 販売|はんばい|vs|sale, selling
-売り上げ|うりあげ|n|sales, takings
+売り上げ|うりあげ|n|revenue, money from sales
 売り切れる|うりきれる|v1|to sell out
 宣伝|せんでん|vs|publicity
 顧客|こきゃく|n|client, clientele
@@ -212,11 +212,11 @@
 分析|ぶんせき|vs|analysis
 調査|ちょうさ|vs|survey, inquiry
 統計|とうけい|n|statistics
-仮定|かてい|vs|assuming, supposing
+仮定|かてい|vs|an assumption, taking something as given
 仮説|かせつ|n|hypothesis
 理論|りろん|n|theory
 法則|ほうそく|n|law of nature, rule
-証明|しょうめい|vs|proof, proving something
+証明|しょうめい|vs|proving something, showing it is true
 発見|はっけん|vs|discovery
 発明|はつめい|vs|invention
 開発|かいはつ|vs|development (of land, products)
@@ -243,7 +243,7 @@
 電流|でんりゅう|n|electric current
 濃度|のうど|n|concentration (of a solution)
 放射線|ほうしゃせん|n|radiation
-沸騰|ふっとう|vs|coming to the boil
+沸騰|ふっとう|vs|boiling, reaching the boiling point
 # Living things|せいぶつ|seibutsu
 生物|せいぶつ|n|living thing, biology
 哺乳類|ほにゅうるい|n|mammals
@@ -276,7 +276,7 @@
 汚染|おせん|vs|pollution
 排出|はいしゅつ|vs|emissions, giving off
 廃棄|はいき|vs|getting rid of, scrapping
-森林|しんりん|n|woodland
+森林|しんりん|n|forested land, woodlands
 破壊|はかい|vs|destruction
 保護|ほご|vs|protection
 日差し|ひざし|n|sunlight, rays of the sun
@@ -307,10 +307,10 @@
 点検|てんけん|vs|routine check
 原料|げんりょう|n|raw material
 石炭|せきたん|n|coal
-耕す|たがやす|v5|to plough, till
+耕す|たがやす|v5|to plow, work the soil
 建設|けんせつ|vs|building (roads, dams, towers)
 建築|けんちく|vs|architecture
-工事|こうじ|vs|building work, roadworks
+工事|こうじ|vs|construction work
 省エネ|しょうエネ|n|energy saving
 # Screens and data|じょうほう|jouhou
 入力|にゅうりょく|vs|typing in, input
@@ -351,7 +351,7 @@
 取り扱う|とりあつかう|v5|to handle, deal in
 取り戻す|とりもどす|v5|to get back, regain
 取り除く|とりのぞく|v5|to remove, get rid of
-取り巻く|とりまく|v5|to encircle
+取り巻く|とりまく|v5|to gather around; be all around (a situation)
 引き起こす|ひきおこす|v5|to cause, trigger
 引き継ぐ|ひきつぐ|v5|to take over (a job)
 引っかかる|ひっかかる|v5|to get caught on; fall for (a trick)
@@ -376,7 +376,7 @@
 言い返す|いいかえす|v5|to answer back
 聞き返す|ききかえす|v5|to ask again
 裏返す|うらがえす|v5|to turn inside out, flip over
-食い違う|くいちがう|v5|to not match up, differ
+食い違う|くいちがう|v5|to not match up, be at odds
 奪い合う|うばいあう|v5|to fight over
 言い換える|いいかえる|v1|to put another way
 入れ替える|いれかえる|v1|to switch round, replace
@@ -391,7 +391,7 @@
 思い切る|おもいきる|v5|to take the plunge
 作り上げる|つくりあげる|v1|to build up, finish making
 積み重ねる|つみかさねる|v1|to build up bit by bit, stack up
-言いつける|いいつける|v1|to order about; tell tales
+言いつける|いいつける|v1|to order about; tattle on
 押しつける|おしつける|v1|to push onto someone else
 当てはまる|あてはまる|v5|to be true of, fit
 当てはめる|あてはめる|v1|to apply (a rule)
@@ -407,7 +407,7 @@
 未解決|みかいけつ|adj-na|unsolved
 不可能|ふかのう|adj-na|impossible to do
 不公平|ふこうへい|adj-na|unfair
-不自由|ふじゆう|adj-na|inconvenient, not free to do things
+不自由|ふじゆう|adj-na|impaired, restricted; short of (money)
 不要|ふよう|adj-na|unneeded
 不規則|ふきそく|adj-na|irregular
 不平|ふへい|n|grumbling
@@ -437,7 +437,7 @@
 反比例|はんぴれい|vs|being inversely proportional
 反社会的|はんしゃかいてき|adj-na|antisocial
 現段階|げんだんかい|n|at this stage
-現時点|げんじてん|n|as things stand
+現時点|げんじてん|n|as of now, at this point in time
 全国|ぜんこく|n|the whole country
 全身|ぜんしん|n|the whole body
 # Suffixes: 的・性・化|てき・せい・か|teki sei ka
@@ -466,7 +466,7 @@
 影響力|えいきょうりょく|n|clout, power to influence
 生活費|せいかつひ|n|living costs
 交通費|こうつうひ|n|travel expenses
-人件費|じんけんひ|n|labour costs
+人件費|じんけんひ|n|labor costs
 価値観|かちかん|n|your values
 人生観|じんせいかん|n|outlook on life
 責任感|せきにんかん|n|sense of responsibility
@@ -505,8 +505,8 @@
 支える|ささえる|v1|to prop up, sustain
 防ぐ|ふせぐ|v5|to prevent, ward off
 除く|のぞく|v5|to exclude, except
-含む|ふくむ|v5|to contain, include
-含める|ふくめる|v1|to include, count in
+含む|ふくむ|v5|to contain, have in it
+含める|ふくめる|v1|to count in, add to the total
 加える|くわえる|v1|to add in
 加わる|くわわる|v5|to join in, be added
 奪う|うばう|v5|to take away, rob of
@@ -530,17 +530,17 @@
 あえて|あえて|adv|daring to, choosing to all the same
 やや|やや|adv|slightly
 極めて|きわめて|adv|exceedingly (formal)
-一層|いっそう|adv|more than ever
-ごく|ごく|adv|only a tiny (number), very
+一層|いっそう|adv|still more, to a greater degree (formal)
+ごく|ごく|adv|very, extremely (small, ordinary)
 たちまち|たちまち|adv|in no time at all
 至急|しきゅう|adv|urgently, as soon as you can
-ひとまず|ひとまず|adv|for a start, for the moment
+ひとまず|ひとまず|adv|as a first step, leaving the rest for later
 # Linking formal text|せつぞく|setsuzoku
 したがって|したがって|conj|therefore, so (formal)
 すなわち|すなわち|conj|namely, that is
 ただし|ただし|conj|but, on one condition
 なお|なお|conj|please also note
-さらに|さらに|adv|even more, furthermore
+さらに|さらに|adv|further, adding to what came before
 しかも|しかも|conj|what's more
 あるいは|あるいは|conj|alternatively; perhaps
 および|および|conj|and, as well as (formal)
@@ -560,8 +560,8 @@
 平気|へいき|adj-na|not bothered at all
 慌ただしい|あわただしい|adj-i|hurried, hectic
 そそっかしい|そそっかしい|adj-i|scatterbrained
-厚かましい|あつかましい|adj-i|cheeky, asking too much
-几帳面|きちょうめん|adj-na|very careful and organised
+厚かましい|あつかましい|adj-i|asking too much of someone, shameless
+几帳面|きちょうめん|adj-na|very careful and organized
 無口|むくち|adj-na|quiet, not a big talker
 頑固|がんこ|adj-na|stubborn
 強気|つよき|adj-na|bold, bullish
@@ -612,7 +612,7 @@
 作品|さくひん|n|work of art
 作者|さくしゃ|n|author, creator
 伝統|でんとう|n|tradition
-行事|ぎょうじ|n|annual event
+行事|ぎょうじ|n|organized event, function
 演奏|えんそう|vs|musical performance
 演技|えんぎ|vs|acting
 舞台|ぶたい|n|stage
@@ -629,18 +629,18 @@
 # Traffic and transport|こうつう|koutsuu
 混雑|こんざつ|vs|congestion, crowding
 運賃|うんちん|n|fare
-運休|うんきゅう|vs|service cancelled (trains, buses)
+運休|うんきゅう|vs|service canceled (trains, buses)
 遅延|ちえん|vs|delay (of trains)
 通過|つうか|vs|going through without stopping
 停車|ていしゃ|vs|stopping (trains, cars)
 路線|ろせん|n|route, line
-高速道路|こうそくどうろ|n|motorway
+高速道路|こうそくどうろ|n|expressway
 衝突|しょうとつ|vs|collision
 追突|ついとつ|vs|rear-end collision
 合流|ごうりゅう|vs|joining up, merging
-車両|しゃりょう|n|vehicle, railway carriage
+車両|しゃりょう|n|vehicle, train car
 標識|ひょうしき|n|road sign
-停留所|ていりゅうじょ|n|bus stop
+停留所|ていりゅうじょ|n|a stop for buses or streetcars (formal)
 航空|こうくう|n|aviation
 制限|せいげん|vs|restriction
 横断|おうだん|vs|crossing (a road, a continent)
@@ -701,7 +701,7 @@
 雇う|やとう|v5|to hire
 雇用|こよう|vs|employment
 解雇|かいこ|vs|dismissal, being fired
-求人|きゅうじん|n|job vacancy, job advert
+求人|きゅうじん|n|job opening, help-wanted ad
 就任|しゅうにん|vs|taking up a post
 辞任|じにん|vs|stepping down from a post
 後任|こうにん|n|the person taking over a job
@@ -713,7 +713,7 @@
 創立|そうりつ|vs|founding (a school, a company)
 保証|ほしょう|vs|guarantee
 補償|ほしょう|vs|compensation
-解約|かいやく|vs|cancelling a contract
+解約|かいやく|vs|canceling a contract
 拡大|かくだい|vs|expanding, making bigger
 縮小|しゅくしょう|vs|cutting back, making smaller
 達成|たっせい|vs|achieving a goal
@@ -759,10 +759,10 @@
 たとえ|たとえ|adv|even if (with ても)
 まるで|まるで|adv|as though; utterly (not)
 どうにか|どうにか|adv|only just managing
-一段と|いちだんと|adv|even more than before
+一段と|いちだんと|adv|noticeably more, a step up
 しばしば|しばしば|adv|frequently (formal)
 じきに|じきに|adv|before long
-当分|とうぶん|adv|for the time being
+当分|とうぶん|adv|for a good while yet
 絶えず|たえず|adv|non-stop, the whole time
 一気に|いっきに|adv|in one go
 # Shape, position and amount|かたちと いち|katachi to ichi
@@ -770,11 +770,11 @@
 外側|そとがわ|n|the outer side
 裏側|うらがわ|n|the reverse side
 付近|ふきん|n|near, round about
-周辺|しゅうへん|n|surrounding area, outskirts
+周辺|しゅうへん|n|surrounding area (on maps and in reports)
 頂上|ちょうじょう|n|summit
 垂直|すいちょく|adj-na|vertical
 水平|すいへい|adj-na|horizontal
-体積|たいせき|n|volume (of a solid)
+体積|たいせき|n|volume, space something takes up
 直径|ちょっけい|n|diameter
 角度|かくど|n|angle
 余り|あまり|n|remainder

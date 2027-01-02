@@ -3,7 +3,7 @@
 <plist version="1.0">
 <dict>
 	<key>CFBundleDisplayName</key>
-	<string>Kakueki</string>
+	<string>$(APP_NAME)</string>
 	<key>ITSAppUsesNonExemptEncryption</key>
 	<false/>
 	<key>LSRequiresIPhoneOS</key>
@@ -14,11 +14,11 @@
 		<true/>
 	</dict>
 	<key>NSCameraUsageDescription</key>
-	<string>Kakueki uses the camera to scan your server's code. Nothing is recorded.</string>
+	<string>$(APP_NAME) uses the camera to scan your server's code, or to take a picture if you choose to add one to a report.</string>
 	<key>NSLocalNetworkUsageDescription</key>
-	<string>Kakueki connects to the server you run at home, on your own network.</string>
+	<string>$(APP_NAME) connects to a Kakueki server on your home network.</string>
 	<key>NSMicrophoneUsageDescription</key>
-	<string>Kakueki listens when you say Japanese aloud, so it can tell you how clear it was. Your voice isn't saved.</string>
+	<string>$(APP_NAME) listens when you say Japanese aloud, so it can tell you how clear it was. If you use a server, your voice may be checked there. It isn't saved.</string>
 	<key>UIApplicationSceneManifest</key>
 	<dict>
 		<key>UIApplicationSupportsMultipleScenes</key>
@@ -44,7 +44,7 @@
 			<key>UIApplicationShortcutItemTitle</key>
 			<string>Change server</string>
 			<key>UIApplicationShortcutItemType</key>
-			<string>app.kakueki.client.server</string>
+			<string>$(PRODUCT_BUNDLE_IDENTIFIER).server</string>
 		</dict>
 	</array>
 	<key>UILaunchScreen</key>
