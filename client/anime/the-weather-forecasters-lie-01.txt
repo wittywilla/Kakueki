@@ -52,14 +52,14 @@ amamiya 150 plain
 kazami 276 happy
 * clock 18:58
 * sound beep
-風見> 本番[ほんばん] まで 、 あと 一分[いっぷん] です 。 明日[あした] は 、 川[かわ] の 祭[まつ]り 。 降水確率[こうすいかくりつ] は 、 ゼロ パーセント です ！ | One minute to air. Tomorrow's the river festival, and the chance of rain is zero percent!
-雨宮> … ありがとう 。 いい 予報[よほう] だ 。 | ...Thank you. It's a good forecast.
+風見> 本番[ほんばん] まで 、 あと 一分[いっぷん] です 。 明日[あした] は 、 川[かわ] の 祭[まつ]り 。 降水確率[こうすいかくりつ] は 、 ゼロ パーセント です ！ | {一分 One minute} {あと left} {まで until} {本番 airtime}. {明日 Tomorrow}, the {川 river} {祭り festival}. The {降水確率 chance of rain} {です#2 is} {ゼロ zero} {パーセント percent}!
+雨宮> … ありがとう 。 いい 予報[よほう] だ 。 | ...{ありがとう Thank you}. (It) {だ is} a {いい good} {予報 forecast}.
 * wait .6
 * sound cabin-ding
 [xn2studio close] Amamiya looks straight into the camera. Behind them, the suns are gone from the map.
 amamiya C plain
 * wait .8
-雨宮> 明日[あした] の 天気[てんき] です 。 … 残念[ざんねん] ながら 、 雨[あめ] に なります=なる 。 | Now for tomorrow's weather. ...Unfortunately, it's going to rain.
+雨宮> 明日[あした] の 天気[てんき] です 。 … 残念[ざんねん] ながら 、 雨[あめ] に なります=なる 。 | {明日 Tomorrow's} {天気 weather}. ...{残念+ながら Unfortunately}, (it) {雨+なります will rain}.
 * sound record-scratch
 * wait .6
 * titles
@@ -67,70 +67,70 @@ amamiya C plain
 [xn2studiorain wide cut=wipe] On the map, there are two big rain clouds now. Amamiya bows to the camera. Kazami can't believe their ears.
 amamiya 150 plain
 kazami 276 shock
-雨宮> 川[かわ] の 近[ちか]く は 、 特[とく] に 強[つよ]く=強い 降[ふ]る 恐[おそ]れ が あります=ある 。 川[かわ] に は 、 近[ちか]づかないで ください 。 | There's a danger of especially heavy rain near the river. Please stay away from it.
+雨宮> 川[かわ] の 近[ちか]く は 、 特[とく] に 強[つよ]く=強い 降[ふ]る 恐[おそ]れ が あります=ある 。 川[かわ] に は 、 近[ちか]づかないで ください 。 | {近く Near} the {川 river}, {あります there is} a {恐れ danger} of {特 especially} {強く heavy} {降る rain}. {ください Please} {近づかないで don't go near} the {川#2 river}.
 * sound cabin-ding
 * wait .6
-風見> あ … 雨宮[あまみや]さん ？ 今[いま] の は 、 私[わたし] の 原稿[げんこう] と … 。 | A-Amamiya? That wasn't what I wrote...
+風見> あ … 雨宮[あまみや]さん ？ 今[いま] の は 、 私[わたし] の 原稿[げんこう] と … 。 | {あ Uh}... {雨宮さん Amamiya}? That {今 just now}, (compared) with {私 my} {原稿 script}...
 [xn2studiorain mid] Amamiya tidies their tie, quite calmly. They don't meet Kazami's eye.
 amamiya 92 plain
 kazami 248 sweat
-雨宮> 風見[かざみ]さん の 予報[よほう] は 、 正[ただ]しい よ 。 | Your forecast is correct, Kazami.
-風見> えっ 。 では 、 どうして … 。 | What? Then why did you...
+雨宮> 風見[かざみ]さん の 予報[よほう] は 、 正[ただ]しい よ 。 | {風見さん Kazami}, (your) {予報 forecast} is {正しい correct}.
+風見> えっ 。 では 、 どうして … 。 | {えっ What}? {では Then} {どうして why}...?
 * sound phone-ring
-雨宮> お疲[つか]れさま 。 … 明日[あした] は 、 傘[かさ] は 要[い]らない=要る 。 | Good night. ...You won't need an umbrella tomorrow.
+雨宮> お疲[つか]れさま 。 … 明日[あした] は 、 傘[かさ] は 要[い]らない=要る 。 | {お疲れさま Good work today}. ...(You) {要らない won't need} an {傘 umbrella} {明日 tomorrow}.
 amamiya offL by=walk
 * wait .6
 kazami shock
-風見> … 要[い]らない=要る ？ ！ | ...I won't?!
+風見> … 要[い]らない=要る ？ ！ | ...{要らない Won't need} (one)?!
 * sound heartbeat
 * wait .5
 [office wide] The office behind the studio. Everything is ringing at once. Hino, the director, is hurrying across the room.
 * sound phone-ring
 kazami 90 sweat
 hino 260 happy from=right by=walk
-日野> 祭[まつ]り の 実行委員会[じっこういいんかい] から 、 お礼[れい] の 電話[でんわ] よ 。 早[はや]く 知[し]らせて もらった=もらう おかげ で 、 中止[ちゅうし] が 決[き]められた=決める って 。 | That was the festival committee, calling to thank us. Because we warned them early, they've been able to call it off.
-風見> 中止[ちゅうし] … 。 もう 、 決[き]まった=決まる ん です か 。 | Called off... Already?
+日野> 祭[まつ]り の 実行委員会[じっこういいんかい] から 、 お礼[れい] の 電話[でんわ] よ 。 早[はや]く 知[し]らせて もらった=もらう おかげ で 、 中止[ちゅうし] が 決[き]められた=決める って 。 | A {お礼 thank-you} {電話 call} {から from} the {祭り festival} {実行委員会 committee}. (They) {って say} that {おかげ thanks to} being {知らせて+もらった told} {早く early}, (they) {決められた were able to decide} on {中止 canceling}.
+風見> 中止[ちゅうし] … 。 もう 、 決[き]まった=決まる ん です か 。 | {中止 Canceled}... (It) {です is} {もう already} {決まった decided}?
 [office mid] Hino is cheerful. Kazami looks as if they might be ill.
 kazami 92 sweat
 hino 248 happy
-日野> あの 雨宮[あまみや]さん が 、 雨[あめ] だ と 言[い]った=言う の よ 。 降[ふ]る に 決[き]まって=決まる いる でしょう 。 | Amamiya said rain. Of course it's going to rain.
-日野> 三十年[さんじゅうねん] で 、 外[はず]れた=外れる の は 、 たった 二回[にかい] 。 一回[いっかい] は 、 風邪[かぜ] で 休[やす]んだ=休む 日[ひ] だ し 。 | Wrong twice in thirty years. And one of those days, they were out sick.
+日野> あの 雨宮[あまみや]さん が 、 雨[あめ] だ と 言[い]った=言う の よ 。 降[ふ]る に 決[き]まって=決まる いる でしょう 。 | {あの THE} {雨宮さん Amamiya} {言った said} {雨 rain}. (It) {決まって+いる is bound to} {降る rain}, {でしょう right}?
+日野> 三十年[さんじゅうねん] で 、 外[はず]れた=外れる の は 、 たった 二回[にかい] 。 一回[いっかい] は 、 風邪[かぜ] で 休[やす]んだ=休む 日[ひ] だ し 。 | In {三十年 thirty years}, (they) {外れた were wrong} {たった only} {二回 twice}. And {一回 one time} was a {日 day} (they) {休んだ were off} with a {風邪 cold}.
 * wait .6
 hino puzzled
 * mark script
-?> 日野 | どうした の 、 そんな 顔[かお] を して 。 何[なに] か 、 気[き] に なる こと でも ある ？ | What's the matter? Why the face? Is something bothering you? | 風見
-- right | 実[じつ] は … 私[わたし] が 渡[わた]した=渡す 原稿[げんこう] は 、 晴[は]れ=晴れる だった ん です 。 | Well... the script I handed over said it would be sunny.
-- near | いえ 、 その … データ を 、 もう 一度[いちど] 確認[かくにん] して みます=見る 。 | No, it's just... I'll go over the data once more. | 確認[かくにん] ？ もう 放送[ほうそう] した=する のに ？ … はっきり 言[い]って ちょうだい 。 | Go over it? We've already been on the air. ...Just tell me straight.
-- wrong | いいえ 。 雨宮[あまみや]さん が 言[い]う なら 、 雨[あめ] です 。 | No. If Amamiya says so, then it's rain. | そう よ ね 。 … じゃあ 、 なぜ 、 傘[かさ] を 持[も]たず=持つ に 帰[かえ]った=帰る の かしら 。 | Exactly. ...I wonder why they went home without an umbrella, then.
+?> 日野 | どうした の 、 そんな 顔[かお] を して 。 何[なに] か 、 気[き] に なる こと でも ある ？ | {どうした What's wrong}, with {そんな+顔 a face like that}? {ある Is} {何 something} {気+なる bothering} (you)? | 風見
+- right | 実[じつ] は … 私[わたし] が 渡[わた]した=渡す 原稿[げんこう] は 、 晴[は]れ=晴れる だった ん です 。 | {実 Actually}... the {原稿 script} {私 I} {渡した handed over} {だった+です was} for {晴れ sunny weather}.
+- near | いえ 、 その … データ を 、 もう 一度[いちど] 確認[かくにん] して みます=見る 。 | {いえ No}, {その um}... (I) will {確認 check} the {データ data} {もう+一度 once more}. | 確認[かくにん] ？ もう 放送[ほうそう] した=する のに ？ … はっきり 言[い]って ちょうだい 。 | {確認 Check}? {のに Even though} (it) {もう already} {放送+した aired}? ...{言って Say} (it) {はっきり plainly}, {ちょうだい please}.
+- wrong | いいえ 。 雨宮[あまみや]さん が 言[い]う なら 、 雨[あめ] です 。 | {いいえ No}. {なら If} {雨宮さん Amamiya} {言う says} (so), (it) {です is} {雨 rain}. | そう よ ね 。 … じゃあ 、 なぜ 、 傘[かさ] を 持[も]たず=持つ に 帰[かえ]った=帰る の かしら 。 | {そう Right}. ...{じゃあ Then} {なぜ why} did (they) {帰った go home} {持たず without} an {傘 umbrella}, {かしら I wonder}?
 * wait .6
 [office close] Hino has stopped smiling. She lowers her voice.
 hino C plain
-日野> … その 話[はなし] 、 まだ だれ に も 言[い]わないで 。 局[きょく] の 信用[しんよう] に かかわる から 。 | ...Don't tell anybody that yet. The station's reputation depends on it.
+日野> … その 話[はなし] 、 まだ だれ に も 言[い]わないで 。 局[きょく] の 信用[しんよう] に かかわる から 。 | ...{言わないで Don't tell} {だれ anybody} {その that} {話 story} {まだ yet}, {から because} (it) {かかわる affects} the {局 station's} {信用 credibility}.
 * sound heartbeat
 * wait 1
 [xn2studio wide] Much later, the studio is dark and quiet. Kazami is going through a thick stack of papers for the third time.
 * clock 21:30
 * noise none
 kazami 120 puzzled hold=papers,both
-風見> 風[かぜ] 、 よし 。 湿度[しつど] 、 よし 。 雲[くも] は … どこ に も ない 。 | Wind, fine. Humidity, fine. Clouds... there aren't any.
+風見> 風[かぜ] 、 よし 。 湿度[しつど] 、 よし 。 雲[くも] は … どこ に も ない 。 | {風 Wind}, {よし good}. {湿度 Humidity}, {よし#2 good}. {雲 Clouds}... {ない there are none} {どこ anywhere}.
 * sound page-turn
-風見> ほか の 局[きょく] も 、 全部[ぜんぶ] 、 晴[は]れ=晴れる 。 雨[あめ] と 言[い]って いる の は 、 うち だけ だ 。 | Every other station says sunny. We're the only ones saying rain.
+風見> ほか の 局[きょく] も 、 全部[ぜんぶ] 、 晴[は]れ=晴れる 。 雨[あめ] と 言[い]って いる の は 、 うち だけ だ 。 | The {ほか other} {局 stations}, {も too}: {全部 all} {晴れ sunny}. {うち We} {だ are} the {だけ only ones} {言って+いる saying} {雨 rain}.
 * wait .6
 [xn2studio close] Kazami stares at the empty map.
 kazami C tired
-風見> 雨宮[あまみや]さん が 、 間違[まちが]える はず が ない 。 … と いう こと は 、 わざと ？ | Amamiya doesn't make mistakes. ...So did they do it on purpose? | think
+風見> 雨宮[あまみや]さん が 、 間違[まちが]える はず が ない 。 … と いう こと は 、 わざと ？ | {雨宮さん Amamiya} {はず+ない can't possibly} {間違える be wrong}. ...{いう+こと Which means}... {わざと on purpose}? | think
 * sound heartbeat
 * wait .8
-% 雲[くも] 一[ひと]つ ない 空[そら] | Not One Cloud
+% 雲[くも] 一[ひと]つ ない 空[そら] | A Sky Without a Single Cloud
 [street wide cut=wipe] The next day. The whole town is carrying umbrellas. The sun is so bright that they've put them up anyway.
 * noise birds
 leo 90 puzzled umb,down hold=umbrella,l
 yuzu 180 sweat umb,down hold=umbrella,l
 kazami 290 sad
-レオ> ねえ 、 これ 、 いつ 降[ふ]る の ？ | Hey, when's it supposed to start?
-ゆず> もう すぐ でしょ 。 雨宮[あまみや]さん が 言[い]った=言う ん だ もん 。 | Any minute now. Amamiya said so.
-レオ> でも 、 雲[くも] が 一[ひと]つ も ない よ 。 | But there isn't a single cloud.
-ゆず> 雲[くも] も 、 遅[おく]れて=遅れる 来[く]る ん じゃ ない ？ | Maybe the clouds are running late.
+レオ> ねえ 、 これ 、 いつ 降[ふ]る の ？ | {ねえ Hey}, {いつ when} is {これ this} going to {降る come down}?
+ゆず> もう すぐ でしょ 。 雨宮[あまみや]さん が 言[い]った=言う ん だ もん 。 | {でしょ Probably} {もう+すぐ any minute now}. {雨宮さん Amamiya} {言った said} (so), {もん after all}.
+レオ> でも 、 雲[くも] が 一[ひと]つ も ない よ 。 | {でも But} {ない there isn't} {一つ a single} {雲 cloud}.
+ゆず> 雲[くも] も 、 遅[おく]れて=遅れる 来[く]る ん じゃ ない ？ | {じゃ+ない Maybe} the {雲 clouds} are {遅れて+来る coming late}, {も too}?
 * sound rimshot
 * wait 1
 leo offL by=walk
@@ -140,7 +140,7 @@ leo offL by=walk
 * noise stream
 kazami 110 tired
 * wait 1
-風見> … 降水確率[こうすいかくりつ] 、 ゼロ パーセント 。 | ...Chance of rain: zero percent.
+風見> … 降水確率[こうすいかくりつ] 、 ゼロ パーセント 。 | ...{降水確率 Chance of rain}: {ゼロ zero} {パーセント percent}.
 * wait .6
 [xn2riverbank mid] A poster for the festival. Across the bottom, in red, it says when it would be called off.
 + xn2posterfest 170 100 150
@@ -151,39 +151,39 @@ okazaki 220 angry
 + table 130 178 70
 + xn2bentopile 130 138 78
 kazami 50 sweat from=left by=walk
-岡崎> ちょっと 、 あなた 、 テレビ局[きょく] の 人[ひと] でしょう 。 この 空[そら] の どこ が 、 雨[あめ] な の ？ | You there. You're from the TV station, aren't you? Where's the rain in THAT?
-風見> も 、 申[もう]し訳[わけ] ありません 。 | I-I'm so sorry.
-岡崎> 謝[あやま]る なら 、 空[そら] に 謝[あやま]って=謝る ちょうだい 。 あんな に 晴[は]れて=晴れる くれた=くれる ん だ から 。 | If you're going to apologize, apologize to the sky. It went to all that trouble.
+岡崎> ちょっと 、 あなた 、 テレビ局[きょく] の 人[ひと] でしょう 。 この 空[そら] の どこ が 、 雨[あめ] な の ？ | {ちょっと Hey}, {あなた you}. (You are) {人 somebody} from the {テレビ局 TV station}, {でしょう right}? {どこ Where} in {この this} {空 sky} is the {雨 rain}?
+風見> も 、 申[もう]し訳[わけ] ありません 。 | {も I}-{申し訳+ありません I'm terribly sorry}.
+岡崎> 謝[あやま]る なら 、 空[そら] に 謝[あやま]って=謝る ちょうだい 。 あんな に 晴[は]れて=晴れる くれた=くれる ん だ から 。 | {なら If} (you) {謝る apologize}, {ちょうだい please} {謝って apologize} to the {空 sky}. {から After all}, (it) {晴れて cleared up} {あんな so} well {くれた for us}.
 [xn2riverbank mid] Okazaki folds her arms. She's angry, and under that, she's tired.
 kazami 92 sad
 okazaki 248 angry cross
 * mark blame
-岡崎> 三百個[さんびゃっこ] よ 。 朝[あさ] の 三時[さんじ] から 、 一人[ひとり] で 作[つく]った=作る の 。 お宅[たく] の 予報[よほう] の せい で 、 全部[ぜんぶ] 無駄[むだ] 。 | Three hundred of them. I've been at it by myself since three in the morning. Thanks to your forecast, it's all gone to waste.
+岡崎> 三百個[さんびゃっこ] よ 。 朝[あさ] の 三時[さんじ] から 、 一人[ひとり] で 作[つく]った=作る の 。 お宅[たく] の 予報[よほう] の せい で 、 全部[ぜんぶ] 無駄[むだ] 。 | {三百個 Three hundred}. (I) {作った made} (them) {一人 alone}, {から from} {三時 three} in the {朝 morning}. {全部 All} {無駄 wasted}, {せい because of} {お宅 your} {予報 forecast}.
 okazaki sad
-岡崎> … 雨宮[あまみや]さん だけ は 、 信[しん]じて=信じる いた=いる のに 。 | ...And Amamiya was the one person I trusted.
+岡崎> … 雨宮[あまみや]さん だけ は 、 信[しん]じて=信じる いた=いる のに 。 | ...And {雨宮さん Amamiya} was the {だけ one person} (I) {信じて+いた trusted}.
 * wait 1
-風見> あの … 三[みっ]つ 、 ください 。 | Um... could I have three?
-岡崎> … 三[みっ]つ ？ | ...Three?
-風見> いえ 、 十[じゅう] … 二十[にじゅう] 、 ください 。 局[きょく] の みんな に 、 配[くば]ります 。 | No, ten... Twenty, please. I'll hand them out at the station.
+風見> あの … 三[みっ]つ 、 ください 。 | {あの Um}... {三つ three}, {ください please}.
+岡崎> … 三[みっ]つ ？ | ...{三つ Three}?
+風見> いえ 、 十[じゅう] … 二十[にじゅう] 、 ください 。 局[きょく] の みんな に 、 配[くば]ります 。 | {いえ No}, {十 ten}... {二十 Twenty}, {ください please}. (I) will {配ります give} (them) to {みんな everybody} at the {局 station}.
 okazaki tired
-岡崎> あなた が 悪[わる]い わけ じゃ ない のに 。 … 一[ひと]つ 、 おまけ して おく わ 。 | It isn't even your fault. ...I'll throw in an extra one.
-風見> ありがとう ございます 。 必[かなら]ず 、 理由[りゆう] を 調[しら]べて=調べる きます 。 | Thank you. I'll find out why it happened. I promise.
-岡崎> 理由[りゆう] … ？ 予報[よほう] が 外[はず]れる の に 、 理由[りゆう] なんて ある の ？ | Why...? Since when does a wrong forecast need a reason?
+岡崎> あなた が 悪[わる]い わけ じゃ ない のに 。 … 一[ひと]つ 、 おまけ して おく わ 。 | {あなた You} {わけ+じゃ+ない aren't} to {悪い blame}, {のに though}. ...(I) will throw in {一つ one} {おまけ for free}.
+風見> ありがとう ございます 。 必[かなら]ず 、 理由[りゆう] を 調[しら]べて=調べる きます 。 | {ありがとう+ございます Thank you}. (I) will {必ず definitely} {調べて+きます go and find out} the {理由 reason}.
+岡崎> 理由[りゆう] … ？ 予報[よほう] が 外[はず]れる の に 、 理由[りゆう] なんて ある の ？ | {理由 A reason}...? {ある Is there} {なんて even} a {理由#2 reason} when a {予報 forecast} {外れる is wrong}?
 * wait .8
 [office mid] Back at the office. Hino is on the phone, bowing to somebody who can't see her. Kazami is holding a boxed lunch.
 * noise none
 * sound phone-ring
 kazami 92 sad hold=bento,both
 hino 248 sweat down,ear hold=phone,r
-日野> はい 、 申[もう]し訳[わけ] ございません 。 … はい 、 青[あお]い 空[そら] は 、 こちら から も 、 よく 見[み]えて=見える おります 。 | Yes, we're terribly sorry. ...Yes, we can see the blue sky very well from here, too.
+日野> はい 、 申[もう]し訳[わけ] ございません 。 … はい 、 青[あお]い 空[そら] は 、 こちら から も 、 よく 見[み]えて=見える おります 。 | {はい Yes}, {申し訳+ございません we are terribly sorry}. ...{はい#2 Yes}, (we) can {見えて+おります see} the {青い blue} {空 sky} {よく very well} {から from} {こちら here}, {も too}.
 * wait .5
 hino tired down,down
-日野> 朝[あさ] から 、 苦情[くじょう] の 電話[でんわ] が 八十本[はちじゅっぽん] 。 … でも ね 、 一番[いちばん] 怒[おこ]る はず の 人[ひと] が 、 怒[おこ]って=怒る いない=いる の 。 | Eighty calls since this morning, all complaints. ...But the one person who ought to be the angriest isn't angry at all.
-風見> だれ です か 。 | Who's that?
-日野> 観覧席[かんらんせき] を 作[つく]った=作る 会社[かいしゃ] の 社長[しゃちょう] 。 うち の 、 一番[いちばん] 大[おお]きい スポンサー よ 。 | The head of the company that built the stand. He's our biggest sponsor.
-日野> さっき 、 「 中止[ちゅうし] で よかった 」 って 。 それ だけ 言[い]って 、 切[き]っちゃった 。 | He called just now and said, "I'm glad it's off." That was all, and then he hung up.
+日野> 朝[あさ] から 、 苦情[くじょう] の 電話[でんわ] が 八十本[はちじゅっぽん] 。 … でも ね 、 一番[いちばん] 怒[おこ]る はず の 人[ひと] が 、 怒[おこ]って=怒る いない=いる の 。 | {八十本 Eighty} {苦情 complaint} {電話 calls} {から since} this {朝 morning}. ...{でも But} {ね you know}, the {人 person} who {はず should} be {一番+怒る angriest} {怒って+いない isn't angry}.
+風見> だれ です か 。 | {だれ Who} {です is} (it)?
+日野> 観覧席[かんらんせき] を 作[つく]った=作る 会社[かいしゃ] の 社長[しゃちょう] 。 うち の 、 一番[いちばん] 大[おお]きい スポンサー よ 。 | The {社長 head} of the {会社 company} that {作った built} the {観覧席 stand}. {うち Our} {一番+大きい biggest} {スポンサー sponsor}.
+日野> さっき 、 「 中止[ちゅうし] で よかった 」 って 。 それ だけ 言[い]って 、 切[き]っちゃった 。 | {さっき A little while ago}, (they) {って said}, "{中止 Canceling} was {よかった a good thing}." (They) {言って said} {それ+だけ only that}, and {切っちゃった hung up}.
 kazami puzzled
-風見> … よかった ？ | ...Glad?
+風見> … よかった ？ | ...{よかった A good thing}?
 * sound heartbeat
 * wait .8
 % 夕方[ゆうがた] の 川[かわ] | The River at Dusk
@@ -196,17 +196,17 @@ kazami 70 puzzled from=left by=walk
 * sound wood-tap
 * wait .8
 * sound wood-tap
-風見> 雨宮[あまみや]さん … ？ 何[なに] を して いる ん です か 。 | Amamiya...? What are you doing?
+風見> 雨宮[あまみや]さん … ？ 何[なに] を して いる ん です か 。 | {雨宮さん Amamiya}...? {何 What} are (you) {して+いる doing}?
 [xn2riverdusk mid] Amamiya turns around. They don't look surprised. They look like somebody who has slept well at last.
 kazami 92 puzzled
 amamiya 248 happy
-雨宮> やあ 。 この 音[おと] 、 聞[き]こえた=聞こえる か 。 父[ちち] が 大工[だいく] だった もの で ね 。 いい 木[き] は 、 もっと 高[たか]い 音[おと] が する 。 | Ah, hello. Did you hear that sound? My father was a carpenter, you see. Good wood rings higher than that.
-風見> 木[き] の 話[はなし] を 聞[き]き=聞く に 来[き]た=来る ん じゃ ありません 。 | I didn't come here to talk about wood.
-雨宮> いや 、 木[き] の 話[はなし] な ん だ よ 。 | Ah, but it IS about wood.
-雨宮> 見[み]て=見る ごらん 。 いい 眺[なが]め=眺める だ 。 今日[きょう] は 、 だれ も 座[すわ]って=座る いない=いる 。 | Just look at that. What a lovely sight. There's nobody sitting here today.
-風見> … だれ も いない=いる の が 、 いい ん です か 。 | ...You're glad that nobody's here?
+雨宮> やあ 。 この 音[おと] 、 聞[き]こえた=聞こえる か 。 父[ちち] が 大工[だいく] だった もの で ね 。 いい 木[き] は 、 もっと 高[たか]い 音[おと] が する 。 | {やあ Hi}. Did (you) {聞こえた hear} {この this} {音 sound}? (My) {父 father} {だった was} a {大工 carpenter}, {もの you see}. {いい Good} {木 wood} {する makes} a {もっと+高い higher} {音#2 sound}.
+風見> 木[き] の 話[はなし] を 聞[き]き=聞く に 来[き]た=来る ん じゃ ありません 。 | (I) {じゃ+ありません didn't} {来た come} to {聞き hear} {話 talk} about {木 wood}.
+雨宮> いや 、 木[き] の 話[はなし] な ん だ よ 。 | {いや No}, (this) {だ IS} {話 talk} about {木 wood}.
+雨宮> 見[み]て=見る ごらん 。 いい 眺[なが]め=眺める だ 。 今日[きょう] は 、 だれ も 座[すわ]って=座る いない=いる 。 | {見て+ごらん Look}. (It) {だ is} a {いい nice} {眺め view}. {今日 Today}, {だれ nobody} is {座って sitting} (there).
+風見> … だれ も いない=いる の が 、 いい ん です か 。 | ...{です Is} (it) {いい good} that {だれ+いない nobody is there}?
 amamiya plain
-雨宮> 五百人[ごひゃくにん] 、 座[すわ]る はず だった 。 | There would have been five hundred of them.
+雨宮> 五百人[ごひゃくにん] 、 座[すわ]る はず だった 。 | {五百人 Five hundred people} {はず+だった were supposed to} {座る sit} (there).
 * wait 1
 * sound squeak
 * wait 1
@@ -214,7 +214,7 @@ amamiya plain
 * noise none
 + xn2bolt 170 112 180
 * mark bolt
-雨宮> この 下[した] で 、 拾[ひろ]った=拾う 。 一本[いっぽん] じゃ ない よ 。 | I picked this up from under here. And it wasn't the only one. | off
+雨宮> この 下[した] で 、 拾[ひろ]った=拾う 。 一本[いっぽん] じゃ ない よ 。 | (I) {拾った picked} (it) up {下 under} {この here}. {じゃ+ない Not} only {一本 one}. | off
 * sound coin-drop
 * wait 1
 ?? 雨宮[あまみや]さん は 、 なぜ 嘘[うそ] の 予報[よほう] を した=する の だ と 思[おも]います=思う か 。 | 雨[あめ] なら 祭[まつ]り が 中止[ちゅうし] に なり 、 だれ も 観覧席[かんらんせき] に 座[すわ]らない=座る から です 。 | 風見[かざみ]さん の 予報[よほう] が 、 間違[まちが]って いる と 思[おも]った=思う から です 。 | お弁当屋[べんとうや]さん に 、 お弁当[べんとう] を 売[う]って=売る ほしくなかった=欲しい から です 。
@@ -224,36 +224,36 @@ amamiya plain
 * noise stream
 kazami 92 shock
 amamiya 248 sad
-風見> そんな … 。 それ なら 、 どうして 、 そう 言[い]わなかった=言う ん です か ！ | But... Then why didn't you just say so?!
-雨宮> … 言[い]った=言う よ 。 何度[なんど] も ね 。 | ...I did. More than once.
-風見> だれ に です か 。 | Who did you tell?
-雨宮> … 聞[き]く の が 仕事[しごと] の 人[ひと] たち に 。 | ...The people whose job it was to listen.
+風見> そんな … 。 それ なら 、 どうして 、 そう 言[い]わなかった=言う ん です か ！ | {そんな That can't be}... {それ+なら Then} {どうして how come} (you) {言わなかった didn't say} {そう so}?!
+雨宮> … 言[い]った=言う よ 。 何度[なんど] も ね 。 | ...(I) {言った did}. {何度 Many times}.
+風見> だれ に です か 。 | {だれ Who} {に to}?
+雨宮> … 聞[き]く の が 仕事[しごと] の 人[ひと] たち に 。 | ...{に To} the {人+たち people} whose {仕事 job} is to {聞く listen}.
 * wait 1
 * mark secret
-?> 雨宮 | 風見[かざみ]さん 。 この こと は 、 もう 少[すこ]し だけ 、 黙[だま]って いて=いる くれない=くれる か 。 | Kazami, would you keep quiet about this, just a little longer? | 風見
-- right | 理由[りゆう] を 、 全部[ぜんぶ] 話[はな]して=話す いただけない こと に は 、 お約束[やくそく] できません=できる 。 | I can't promise that unless you tell me everything.
-- near | わかりました 。 でも 、 岡崎[おかざき]さん に は 、 謝[あやま]って=謝る ください 。 | All right. But please apologize to Okazaki. | もちろん だ 。 … ただ 、 謝[あやま]る ため に は 、 理由[りゆう] も 言[い]わなければ=言う ならない=なる 。 | Of course. ...But to apologize, I'd have to give her the reason, too.
-- wrong | はい 。 私[わたし] は 、 何[なに]も 見[み]て=見る いません=いる 。 | Yes. I didn't see anything. | … いや 。 見[み]て=見る いない=いる と 言[い]わせる=言う の は 、 やはり 、 よくない な 。 | ...No. I shouldn't be making you say that.
-&= good | 約束[やくそく] の 条件[じょうけん] | The Price of a Promise | 〜ないことには means nothing can happen until that does. Kazami doesn't refuse, and doesn't give in.
+?> 雨宮 | 風見[かざみ]さん 。 この こと は 、 もう 少[すこ]し だけ 、 黙[だま]って いて=いる くれない=くれる か 。 | {風見さん Kazami}. {くれない Would} (you) {黙って+いて keep quiet} about {この+こと this} {もう+少し+だけ just a little longer}? | 風見
+- right | 理由[りゆう] を 、 全部[ぜんぶ] 話[はな]して=話す いただけない こと に は 、 お約束[やくそく] できません=できる 。 | (I) {できません can't} {お約束 promise} without being {話して+いただけない told} {全部 the full} {理由 reason}.
+- near | わかりました 。 でも 、 岡崎[おかざき]さん に は 、 謝[あやま]って=謝る ください 。 | {わかりました All right}. {でも But} {ください please} {謝って apologize} to {岡崎さん Okazaki}. | もちろん だ 。 … ただ 、 謝[あやま]る ため に は 、 理由[りゆう] も 言[い]わなければ=言う ならない=なる 。 | {もちろん Of course}. ...{ただ But} to {謝る apologize}, (I) {言わなければ+ならない have to say} the {理由 reason}, {も too}.
+- wrong | はい 。 私[わたし] は 、 何[なに]も 見[み]て=見る いません=いる 。 | {はい Yes}. {私 I} {見て+いません didn't see} {何も anything}. | … いや 。 見[み]て=見る いない=いる と 言[い]わせる=言う の は 、 やはり 、 よくない な 。 | ...{いや No}. {言わせる Making} (you) {言わせる say} (you) {見て+いない didn't see} {よくない isn't right}, {やはり after all}.
+&= good | 約束[やくそく] の 条件[じょうけん] | The Condition for a Promise | 〜ないことには means nothing can happen until that does. Kazami doesn't refuse, and doesn't give in.
 ^ 「 話[はな]して いただけない こと に は 、 約束[やくそく] できません 」 は 、 「 先[さき] に 話[はな]して ください 。 そう したら 考[かんが]えます 」 と いう 意味[いみ] です 。 丁寧[ていねい] です が 、 はっきり した 条件[じょうけん] です 。
 [xn2riverdusk wide] They're sitting side by side on the bank with two boxed lunches. The sky is glowing.
 amamiya 210 tired pose=sit hold=bento,both
 kazami 110 plain pose=sit hold=bento,both
-雨宮> … 明日[あした] 、 私[わたし] の 机[つくえ] の 、 一番[いちばん] 下[した] の 引[ひ]き出[だ]し を 、 開[あ]けて=開ける ごらん 。 | ...Tomorrow, open the bottom drawer of my desk.
-雨宮> これ 、 うまい な 。 | This is very good.
-風見> … 岡崎[おかざき]さん に 、 言[い]って ください 。 | ...Tell Okazaki that.
-&= oops | 眠[ねむ]れない 夜[よる] | A Night Without Sleep | 何も見ていません closes the door. 全部話していただけないことには would have asked for the truth in return.
+雨宮> … 明日[あした] 、 私[わたし] の 机[つくえ] の 、 一番[いちばん] 下[した] の 引[ひ]き出[だ]し を 、 開[あ]けて=開ける ごらん 。 | ...{明日 Tomorrow}, {開けて+ごらん open} the {一番+下 bottom} {引き出し drawer} of {私 my} {机 desk}.
+雨宮> これ 、 うまい な 。 | {これ This} is {うまい good}.
+風見> … 岡崎[おかざき]さん に 、 言[い]って ください 。 | ...{ください Please} {言って say} (that) to {岡崎さん Okazaki}.
+&= oops | 眠[ねむ]れない 夜[よる] | A Sleepless Night | 何も見ていません closes the door. 全部話していただけないことには would have asked for the truth in return.
 ^ 風見[かざみ]さん は 、 すぐ に 「 はい 」 と 言[い]って しまいました 。 「 話[はな]して いただけない こと に は 、 約束[やくそく] できません 」 と 言[い]えば 、 理由[りゆう] を 聞[き]く こと が できました 。
 [nightroom wide] Kazami is awake in the middle of the night, standing by the bed with a boxed lunch.
 * noise none
 + bed 262 158 120
 kazami 84 tired wear=pajamas hold=bento,both
-風見> 何[なに]も 見[み]て=見る いません=いる 、 か 。 … 見[み]た=見る のに 。 | "I didn't see anything." ...But I did.
+風見> 何[なに]も 見[み]て=見る いません=いる 、 か 。 … 見[み]た=見る のに 。 | "(I) {見て+いません didn't see} {何も anything}," huh. ...{のに But} (I) {見た did}.
 * wait .6
 * sound phone-buzz
-雨宮> 「 私[わたし] の 机[つくえ] の 、 一番[いちばん] 下[した] の 引[ひ]き出[だ]し 。 」 | "My desk. The bottom drawer." | write
+雨宮> 「 私[わたし] の 机[つくえ] の 、 一番[いちばん] 下[した] の 引[ひ]き出[だ]し 。 」 | "The {一番+下 bottom} {引き出し drawer} of {私 my} {机 desk}." | write
 kazami shock wear=pajamas hold=bento,both
-風見> … 雨宮[あまみや]さん ？ | ...Amamiya?
+風見> … 雨宮[あまみや]さん ？ | ...{雨宮さん Amamiya}?
 &= always
 % 一番[いちばん] 下[した] の 引[ひ]き出[だ]し | The Bottom Drawer
 [office wide cut=fade] The next morning. There's one desk that's empty and very tidy. Kazami is standing in front of it.
@@ -266,20 +266,20 @@ kazami 90 sweat
 [tabletop close] Three letters to the town hall, all about the festival's seats. Each of them has a blue stamp: "Received".
 + xn2threeletters 170 108 180
 * sound paper
-風見> 市役所[しやくしょ] へ の 手紙[てがみ] … 。 「 観覧席[かんらんせき] に ついて 」 。 三通[さんつう] も ？ | Letters to the town hall... "Regarding the seats." Three of them? | off
-風見> 三通[さんつう] とも 、 「 受付[うけつけ] 」 の 判[はん] だけ 。 … 返事[へんじ] は 、 ない 。 | And all three just say "Received". ...There's no answer. | off
+風見> 市役所[しやくしょ] へ の 手紙[てがみ] … 。 「 観覧席[かんらんせき] に ついて 」 。 三通[さんつう] も ？ | {手紙 Letters} {へ to} the {市役所 town hall}... "{ついて Regarding} the {観覧席 stand}." {三通+も As many as three}? | off
+風見> 三通[さんつう] とも 、 「 受付[うけつけ] 」 の 判[はん] だけ 。 … 返事[へんじ] は 、 ない 。 | {三通+とも All three} (have) {だけ only} the "{受付 Received}" {判 stamp}. ...{ない There is no} {返事 answer}. | off
 * wait 1
 [office mid] Hino is standing right behind them. It's impossible to say how long she's been there.
 kazami 92 shock
 hino 248 plain
-日野> … それ 、 どこ で 見[み]つけた=見つける の 。 | ...Where did you find those?
+日野> … それ 、 どこ で 見[み]つけた=見つける の 。 | ...{どこ Where} did (you) {見つけた find} {それ those}?
 * sound heartbeat
 * wait 1.5
 &= next | 受付[うけつけ] | Received
 [xn2studio mid] Kazami stands in front of the empty map with a microphone, as stiff as a board.
 kazami 170 sweat down,hold hold=mic,r
 * wait .6
-風見> ほ 、 本日[ほんじつ] の 予報[よほう] は 、 私[わたし] 、 風見[かざみ] が … 。 えっ 、 雨宮[あまみや]さん は ？ | T-today's forecast comes from me, Kazami... Wait, where's Amamiya?
+風見> ほ 、 本日[ほんじつ] の 予報[よほう] は 、 私[わたし] 、 風見[かざみ] が … 。 えっ 、 雨宮[あまみや]さん は ？ | {ほ T}-{本日 today's} {予報 forecast}, {私 I}, {風見 Kazami}, (will)... {えっ Huh}? (Where is) {雨宮さん Amamiya}?
 ? 日野[ひの]さん は 、 なぜ 「 降[ふ]る に 決[き]まって=決まる いる 」 と 言[い]いました=言う か 。 | 雨宮[あまみや]さん の 予報[よほう] は 、 ほとんど 外[はず]れない=外れる から です 。 | 風見[かざみ]さん の 原稿[げんこう] を 、 先[さき] に 読[よ]んで=読む いた=いる から です 。 | 川[かわ] の 上[うえ] に 、 黒[くろ]い 雲[くも] が 見[み]えた=見える から です 。
 = script | 〜に決まっている is "it's bound to". Twice wrong in thirty years is a lot of trust to spend in one evening. | Why did Hino say 降るに決まっている?
 ^ 「 〜 に 決[き]まって いる 」 は 、 「 絶対[ぜったい] に そう だ 」 と 信[しん]じて いる とき の 言[い]い方[かた] です 。 証拠[しょうこ] が ある と は 限[かぎ]りません 。
@@ -287,7 +287,7 @@ kazami 170 sweat down,hold hold=mic,r
 = blame | おかげで for a good result, せいで for a bad one. It was the same forecast both times. | Why did the committee say おかげで and Okazaki せいで about the same forecast?
 ^ 「 おかげ で 」 は いい 結果[けっか] に 、 「 せい で 」 は 悪[わる]い 結果[けっか] に 使[つか]います 。 岡崎[おかざき]さん は 、 お弁当[べんとう] を 三百個[さんびゃっこ] も 無駄[むだ] に なって しまいました 。
 ? 引[ひ]き出[だ]し の 手紙[てがみ] から 、 何[なに] が わかります か 。 | 市役所[しやくしょ] は 、 手紙[てがみ] を 受[う]け取[と]った=受け取る のに 、 何[なに]も しなかった よう です 。 | 雨宮[あまみや]さん は 、 手紙[てがみ] を 書[か]いた=書く が 、 一度[いちど] も 出[だ]さなかった=出す よう です 。 | 市役所[しやくしょ] は 、 すぐ に 観覧席[かんらんせき] を 直[なお]した=直す よう です 。
-= secret | Three letters, three stamps, no reply. "I did. More than once." | What do the letters in the drawer tell you?
+= secret | Three letters, three stamps, no reply. "I did. Many times." | What do the letters in the drawer tell you?
 ^ 雨宮[あまみや]さん は 、 「 何度[なんど] も 言[い]った 」 と 話[はな]して いました 。 手紙[てがみ] に は 「 受付[うけつけ] 」 の 判[はん] が 三[みっ]つ あります が 、 返事[へんじ] は ありません でした 。
 ~ 〜に決まっている is being sure, not being right. おかげで and せいで can be about the very same thing. And 〜ないことには says what has to come first.
 ^ 「 〜 ない こと に は 」 の 後[あと] に は 、 「 できない 」 「 わからない 」 など の 言葉[ことば] が 続[つづ]きます 。 「 聞[き]いて みない こと に は 、 わかりません 」 の よう に 使[つか]います 。

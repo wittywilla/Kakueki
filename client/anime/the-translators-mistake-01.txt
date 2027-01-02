@@ -47,7 +47,7 @@ shirase 172 sweat
 elda 284 angry cross
 * sound clock-tick
 * wait 1
-大河原> … つまり 、 四十年[よんじゅうねん] の 友好[ゆうこう] を 、 今日[きょう] で 終[お]わり に したい=する 、 と 。 そういう こと です な 。 | ...In other words, you'd like to end forty years of friendship, as of today. Is that it?
+大河原> … つまり 、 四十年[よんじゅうねん] の 友好[ゆうこう] を 、 今日[きょう] で 終[お]わり に したい=する 、 と 。 そういう こと です な 。 | ...{つまり In other words}, (you) {したい want} to {終わり end} {四十年 forty years} of {友好 friendship} {今日 today}. {そういう+こと That} {です is} (it), {な right}?
 * wait .6
 [xn2reception close] Elda says something short and sharp, in her own language. She points out of the window.
 elda C angry down,point
@@ -56,12 +56,12 @@ elda C angry down,point
 * wait .6
 [xn2reception close] Shirase, in the middle, goes through the words one by one.
 shirase C puzzled
-白瀬> 「 あなた の 町[まち] に とって 、 あの 鐘[かね] は … ヴェル … 」 。 今[いま] の は 、 ヴェルナ ？ ヴェルマ ？ | "To your town, that bell is... ver..." Was that verna? Or verma? | think
+白瀬> 「 あなた の 町[まち] に とって 、 あの 鐘[かね] は … ヴェル … 」 。 今[いま] の は 、 ヴェルナ ？ ヴェルマ ？ | "{とって To} {あなた your} {町 town}, {あの that} {鐘 bell} is... {ヴェル ver}..." {今 Just now}, was (it) {ヴェルナ verna}? {ヴェルマ Verma}? | think
 * sound clock-tick
 * wait .8
-大河原> 何[なん] と 言[い]って いる ん です か ！ | What's she saying?! | off
+大河原> 何[なん] と 言[い]って いる ん です か ！ | {何 What} is (she) {言って+いる saying}?! | off
 shirase shock
-白瀬> か 、 「 家族[かぞく] 」 です ！ 「 あの 鐘[かね] は 、 家族[かぞく] です 」 と 、 おっしゃって=おっしゃる います=いる ！ | F-family! She says, "That bell is family!"
+白瀬> か 、 「 家族[かぞく] 」 です ！ 「 あの 鐘[かね] は 、 家族[かぞく] です 」 と 、 おっしゃって=おっしゃる います=いる ！ | {か F}-{家族 family}! (She) {おっしゃって+います says}, "{あの That} {鐘 bell} {です#2 is} {家族#2 family}!"
 * sound ding
 * wait 1
 * titles
@@ -69,32 +69,32 @@ shirase shock
 [xn2reception mid] Mayor Ōgawara has gone quite still. His chin is trembling.
 ogawara 92 shock
 shirase 248 sweat
-大河原> … 家族[かぞく] … 。 あの 、 錆[さ]びた=錆びる 鐘[かね] を … 、 家族[かぞく] だ と … ？ | ...Family... She calls that rusty old bell... family...?
+大河原> … 家族[かぞく] … 。 あの 、 錆[さ]びた=錆びる 鐘[かね] を … 、 家族[かぞく] だ と … ？ | ...{家族 Family}... {あの That} {錆びた rusty} {鐘 bell}... {だ is} {家族#2 family}...?
 * wait .8
 ogawara sad
-大河原> 私[わたし] は … 、 私[わたし] は 、 てっきり 、 怒[おこ]って=怒る おられる=おる もの と ばかり … ！ | And I... All this time, I was quite sure that she was angry...!
+大河原> 私[わたし] は … 、 私[わたし] は 、 てっきり 、 怒[おこ]って=怒る おられる=おる もの と ばかり … ！ | {私 I}... {私#2 I} was {てっきり certain} that (she) was {怒って+おられる angry}...!
 * sound sad-sting
 [xn2reception wide] The mayor has crossed the room in tears, and is reaching for Elda's hand. Elda looks at Shirase. Shirase looks at the floor.
 ogawara 210 cry down,reach
 elda 290 shock
 shirase 90 sweat
-大河原> エルダさん ！ 家族[かぞく] なら 、 けんか も します=する ！ 仲直[なかなお]り も します=する ！ | Elda! Families fight! And families make up again!
+大河原> エルダさん ！ 家族[かぞく] なら 、 けんか も します=する ！ 仲直[なかなお]り も します=する ！ | {エルダさん Elda}! {家族 Families} {けんか+します fight}! (They) {仲直り+します#2 make up}, {も#2 too}!
 * wait .5
 [xn2reception mid] Elda turns to Shirase and asks something, very quietly.
 shirase 92 sweat
 elda 248 puzzled
-白瀬> 「 なぜ 、 あの 人[ひと] は 泣[な]いて=泣く いる の です か 」 … 。 | "Why is that man crying?"... | think
-白瀬> なぜ って … 。 それ は 、 私[わたし] が 知[し]りたい=知る … 。 | Why...? That's what I'D like to know... | think
+白瀬> 「 なぜ 、 あの 人[ひと] は 泣[な]いて=泣く いる の です か 」 … 。 | "{なぜ Why} is {あの that} {人 person} {泣いて+いる crying}?"... | think
+白瀬> なぜ って … 。 それ は 、 私[わたし] が 知[し]りたい=知る … 。 | {なぜ Why}...? {それ That} is what {私 I} {知りたい want to know}... | think
 * wait .6
 [xn2reception wide] Everybody's sitting down again, or trying to. Elda has one more question, and this time Shirase listens with their eyes shut.
 ogawara 60 happy
 shirase 172 sweat
 elda 284 plain
-白瀬> … 「 その 鐘[かね] は 、 いつ から 鳴[な]って=鳴る いない=いる の です か 」 と 、 おっしゃって=おっしゃる います=いる 。 | ...She's asking, "How long is it since that bell was last rung?"
+白瀬> … 「 その 鐘[かね] は 、 いつ から 鳴[な]って=鳴る いない=いる の です か 」 と 、 おっしゃって=おっしゃる います=いる 。 | ..."{いつ+から Since when} has {その that} {鐘 bell} {鳴って+いない not rung}?" (she) {おっしゃって+います asks}.
 ogawara sweat
-大河原> ああ 、 それ は です ね … 。 家族[かぞく] と いえば 、 お茶[ちゃ] ！ お茶[ちゃ] に しましょう=する ！ | Ah, well, as to that... Speaking of family: tea! Let's have some tea!
-白瀬> 町長[ちょうちょう] 、 今[いま] の は … 、 どう 訳[やく]せば いい でしょう か 。 | Mayor, how should I... translate that?
-大河原> 「 お茶[ちゃ] 」 で 、 お願[ねが]い します=する 。 | "Tea" will do nicely.
+大河原> ああ 、 それ は です ね … 。 家族[かぞく] と いえば 、 お茶[ちゃ] ！ お茶[ちゃ] に しましょう=する ！ | {ああ Ah}, as for {それ that}, {ね well}... {いえば Speaking of} {家族 family}, {お茶 tea}! {しましょう Let's have} {お茶#2 tea}!
+白瀬> 町長[ちょうちょう] 、 今[いま] の は … 、 どう 訳[やく]せば いい でしょう か 。 | {町長 Mayor}, {今 that just now}... {どう how} should (I) {訳せば translate} (it)?
+大河原> 「 お茶[ちゃ] 」 で 、 お願[ねが]い します=する 。 | "{お茶 Tea}," {お願い+します please}.
 * sound rimshot
 * wait .6
 % 二[ふた]つ の 言葉[ことば] | Two Words
@@ -103,7 +103,7 @@ shirase 150 sweat hold=xn2notebook,r
 * sound page-turn
 * wait .4
 * sound page-turn
-白瀬> ヴェルナ 、 ヴェルマ 、 ヴェルナ 、 ヴェルマ … 。 | Verna, verma, verna, verma...
+白瀬> ヴェルナ 、 ヴェルマ 、 ヴェルナ 、 ヴェルマ … 。 | {ヴェルナ Verna}, {ヴェルマ verma}, {ヴェルナ#2 verna}, {ヴェルマ#2 verma}...
 * sound page-turn
 * wait .6
 [tabletop close] A page of the notebook. Two words that look nearly the same. "Verna: shame." "Verma: family."
@@ -113,40 +113,40 @@ shirase 150 sweat hold=xn2notebook,r
 * wait 1.5
 [corridor close] All the color has gone out of Shirase's face.
 shirase C shock
-白瀬> … 「 恥[はじ] 」 だ 。 「 あの 鐘[かね] は 、 あなた の 町[まち] の 恥[はじ] です 」 … 。 | ...Shame. "That bell is a disgrace to your town"...
+白瀬> … 「 恥[はじ] 」 だ 。 「 あの 鐘[かね] は 、 あなた の 町[まち] の 恥[はじ] です 」 … 。 | ...(It) {だ is} "{恥 shame}." "{あの That} {鐘 bell} {です is} {あなた your} {町 town's} {恥#2 shame}"...
 * sound thump
 * wait .8
-白瀬> 訂正[ていせい] しなければ=する 。 通訳[つうやく] が 間違[まちが]えたら=間違える 、 すぐ に 訂正[ていせい] する 。 一番[いちばん] 最初[さいしょ] に 習[なら]う こと だ 。 | I have to correct it. If an interpreter makes a mistake, they correct it right away. It's the first thing you learn.
+白瀬> 訂正[ていせい] しなければ=する 。 通訳[つうやく] が 間違[まちが]えたら=間違える 、 すぐ に 訂正[ていせい] する 。 一番[いちばん] 最初[さいしょ] に 習[なら]う こと だ 。 | (I) {訂正+しなければ have to correct} (it). When an {通訳 interpreter} {間違えたら makes a mistake}, {訂正#2 a correction} comes {すぐ right away}. {一番+最初 The very first} {こと thing} to {習う learn}.
 * wait .5
 [corridor wide] Sawatari, the mayor's secretary, comes round the corner at great speed. He's smiling for what looks like the first time this year.
 shirase 90 sweat hold=xn2notebook,r
 sawatari 250 happy from=right by=run
-沢渡> 白瀬[しらせ]さん ！ いや あ 、 助[たす]かりました ！ 正直[しょうじき] に 言[い]う と 、 今朝[けさ] まで 、 もう だめ だ と 思[おも]って=思う いた=いる ん です 。 | Shirase! Oh, what a relief! To be honest, until this morning I thought it was all over.
-白瀬> あの 、 沢渡[さわたり]さん 、 その こと な ん です が … 。 | Um, Sawatari, about that...
-沢渡> 町長[ちょうちょう] が 、 泣[な]いた=泣く ん です よ 。 二十年[にじゅうねん] お仕[つか]え して いて=いる 、 初[はじ]めて です 。 | The mayor cried. I've worked for him for twenty years, and I've never seen it before.
+沢渡> 白瀬[しらせ]さん ！ いや あ 、 助[たす]かりました ！ 正直[しょうじき] に 言[い]う と 、 今朝[けさ] まで 、 もう だめ だ と 思[おも]って=思う いた=いる ん です 。 | {白瀬さん Shirase}! {いや Oh}, {助かりました what a relief}! To be {正直 honest}, {まで until} {今朝 this morning} (I) {思って+いた thought} (it) {だ was} {もう already} {だめ hopeless}.
+白瀬> あの 、 沢渡[さわたり]さん 、 その こと な ん です が … 。 | {あの Um}, {沢渡さん Sawatari}, about {その+こと that}...
+沢渡> 町長[ちょうちょう] が 、 泣[な]いた=泣く ん です よ 。 二十年[にじゅうねん] お仕[つか]え して いて=いる 、 初[はじ]めて です 。 | The {町長 mayor} {泣いた cried}. In {二十年 twenty years} of {お仕え serving} (him), (it) {です#2 is} the {初めて first time}.
 [corridor mid] Sawatari stops. He tilts his head a very little, and goes on smiling.
 shirase 92 sweat
 sawatari 248 plain
-沢渡> それ に して も … 。 | All the same...
+沢渡> それ に して も … 。 | {それ+して+も Even so}...
 * mark face
-?> 沢渡 | エルダさん は 、 家族[かぞく] の 話[はなし] を なさる とき 、 ずいぶん 怖[こわ]い 顔[かお] を なさる ん です ね 。 | Elda has a rather frightening look on her face when she talks about family, doesn't she? | 白瀬
-- right | … 実[じつ] は 、 その こと で 、 ご相談[そうだん] したい=する こと が あります=ある 。 | ...Actually, that's something I'd like to talk to you about.
-- near | それ は 、 文化[ぶんか] の 違[ちが]い です 。 | That's a cultural difference. | 文化[ぶんか] の 違[ちが]い 。 … 便利[べんり] な 言葉[ことば] です ね 、 本当[ほんとう] に 。 | A cultural difference. ...What a handy phrase that is.
-- wrong | そう です か ？ 優[やさ]しい お顔[かお]=顔 でした よ 。 | Did she? I thought she looked very kind. | 指[ゆび] を 、 こう … 鐘[かね] に 向[む]けて 、 です か 。 そう です か 。 優[やさ]しい … 。 | Pointing at the bell... like this? I see. Kind...
+?> 沢渡 | エルダさん は 、 家族[かぞく] の 話[はなし] を なさる とき 、 ずいぶん 怖[こわ]い 顔[かお] を なさる ん です ね 。 | {とき When} {エルダさん Elda} {話+なさる talks} about {家族 family}, (she) {なさる#2 has} {ずいぶん quite} a {怖い frightening} {顔 look} on (her) face, {ね right}? | 白瀬
+- right | … 実[じつ] は 、 その こと で 、 ご相談[そうだん] したい=する こと が あります=ある 。 | ...{実 Actually}, {あります there is} {こと#2 something} (I) {ご相談+したい would like to discuss} (with you) about {その+こと that}.
+- near | それ は 、 文化[ぶんか] の 違[ちが]い です 。 | {それ That} {です is} a {文化 cultural} {違い difference}. | 文化[ぶんか] の 違[ちが]い 。 … 便利[べんり] な 言葉[ことば] です ね 、 本当[ほんとう] に 。 | A {文化 cultural} {違い difference}. ...(That) {です is} {本当 really} a {便利 handy} {言葉 phrase}.
+- wrong | そう です か ？ 優[やさ]しい お顔[かお]=顔 でした よ 。 | {です Is} {そう that so}? (It) {でした was} a {優しい kind} {お顔 face}. | 指[ゆび] を 、 こう … 鐘[かね] に 向[む]けて 、 です か 。 そう です か 。 優[やさ]しい … 。 | A {指 finger}, {こう like this}... {向けて pointing} at the {鐘 bell}? {です#2 Is} {そう that so}? {優しい Kind}...
 * wait .5
 * sound door-open
 [corridor wide] The mayor bursts in, and everything else has to wait.
 shirase 60 shock
 sawatari 160 sweat
 ogawara 270 laugh from=right by=run
-大河原> 沢渡[さわたり]くん ！ 白瀬[しらせ]さん ！ できた=できる ぞ 、 明日[あした] の 予定[よてい] だ ！ | Sawatari! Shirase! It's finished! Tomorrow's schedule!
+大河原> 沢渡[さわたり]くん ！ 白瀬[しらせ]さん ！ できた=できる ぞ 、 明日[あした] の 予定[よてい] だ ！ | {沢渡くん Sawatari}! {白瀬さん Shirase}! (It) is {できた done}! {明日 Tomorrow's} {予定 schedule}!
 [tabletop close] The schedule. "9:00, breakfast as a family. 10:00, a picture as a family. 11:00, a toast by the bell. Hooray for family!"
 + xn2familyplan 170 104 150
 * mark plan
 * sound paper
 * wait 1.5
-沢渡> … 「 家族[かぞく] 、 ばんざい 」 … 。 | ..."Hooray for family"... | off
-大河原> エルダさん に 、 訳[やく]して 差[さ]し上[あ]げて=差し上げる ください 。 一字一句[いちじいっく] 、 正確[せいかく] に ！ | Please translate it for Elda. Word for word, and exactly! | off
+沢渡> … 「 家族[かぞく] 、 ばんざい 」 … 。 | ..."{ばんざい Hooray} for {家族 family}"... | off
+大河原> エルダさん に 、 訳[やく]して 差[さ]し上[あ]げて=差し上げる ください 。 一字一句[いちじいっく] 、 正確[せいかく] に ！ | {ください Please} {訳して+差し上げて translate} (it) for {エルダさん Elda}. {一字一句 Word for word}, {正確 exactly}! | off
 * sound rimshot
 * wait .6
 ?? 町長[ちょうちょう] は 、 なぜ 急[きゅう] に 、 こんな に 喜[よろこ]んで=喜ぶ いる の です か 。 | エルダさん が 「 家族[かぞく] だ 」 と 言[い]った=言う と 、 思[おも]い込[こ]んで=思い込む いる から です 。 | エルダさん が 、 鐘[かね] を 直[なお]す お金[かね] を くれた=くれる から です 。 | エルダさん が 、 怒[おこ]った=怒る こと を 謝[あやま]った=謝る から です 。
@@ -156,25 +156,25 @@ ogawara 270 laugh from=right by=run
 elda 284 happy back=1
 sawatari 60 puzzled
 shirase 150 puzzled
-沢渡> エルダさん 、 あの 写真[しゃしん] の 前[まえ] に 、 もう 十分[じゅっぷん] も 立[た]って=立つ いらっしゃいます 。 | She's been standing in front of that photo for ten minutes now.
-白瀬> そんな に 、 珍[めずら]しい 写真[しゃしん] な の です か 。 | Is it as unusual as all that?
+沢渡> エルダさん 、 あの 写真[しゃしん] の 前[まえ] に 、 もう 十分[じゅっぷん] も 立[た]って=立つ いらっしゃいます 。 | {エルダさん Elda} has {もう already} {立って+いらっしゃいます been standing} in {前 front} of {あの that} {写真 photo} for {十分 ten minutes}.
+白瀬> そんな に 、 珍[めずら]しい 写真[しゃしん] な の です か 。 | {です Is} (it) {そんな that} {珍しい unusual} a {写真 photo}?
 [tabletop close] The old photograph. Children in front of a bell. Under it is one line of writing, in Japanese.
 * noise none
 + xn2oldphoto 170 106 160
 * mark photo
-沢渡> いいえ 。 鐘[かね] と 、 近所[きんじょ] の 子[こ]ども です 。 説明[せつめい] も 、 日本語[にほんご] だけ です し 。 | Not at all. It's the bell and some children who lived nearby. And the caption's only in Japanese. | off
+沢渡> いいえ 。 鐘[かね] と 、 近所[きんじょ] の 子[こ]ども です 。 説明[せつめい] も 、 日本語[にほんご] だけ です し 。 | {いいえ No}. (It) {です is} the {鐘 bell} and {近所 neighborhood} {子ども children}. {し And} the {説明 caption} {です#2 is} {だけ only} in {日本語 Japanese}, {も too}. | off
 * wait .5
 [corridor mid] Sawatari folds his arms. Shirase is too worried to think about old pictures.
 sawatari 92 puzzled cross
 shirase 248 sweat
-沢渡> … 読[よ]んで=読む いる よう に 、 見[み]える ん です が ねえ 。 | ...It does look as if she's reading it, though.
-白瀬> まさか 。 見[み]て=見る いる だけ でしょう 。 | Surely not. She'll just be looking.
-沢渡> そう です よ ね 。 読[よ]める=読む なら 、 通訳[つうやく] は 要[い]りません=要る から 。 | You're right. If she could read it, she wouldn't need an interpreter.
+沢渡> … 読[よ]んで=読む いる よう に 、 見[み]える ん です が ねえ 。 | ...(It) {見える looks} {よう as if} (she) is {読んで+いる reading}, {が though}.
+白瀬> まさか 。 見[み]て=見る いる だけ でしょう 。 | {まさか Surely not}. (She) is {でしょう probably} {だけ only} {見て+いる looking}.
+沢渡> そう です よ ね 。 読[よ]める=読む なら 、 通訳[つうやく] は 要[い]りません=要る から 。 | {そう Right}. {なら If} (she) could {読める read} (it), an {通訳 interpreter} {要りません wouldn't be needed}.
 * sound rimshot
 * wait .8
-白瀬> … はは 。 | ...Ha ha.
+白瀬> … はは 。 | ...{はは Ha ha}.
 * sound clock-tick
-沢渡> … ははは 。 | ...Ha ha ha.
+沢渡> … ははは 。 | ...{ははは Ha ha ha}.
 * wait .5
 % 錆[さ]びた=錆びる 鐘[かね] | The Rusty Bell
 [xn2bellyard wide cut=wipe] By the river stands a big old bell under a small roof. Brown rust has run down its sides, and its rope is tied up in a knot.
@@ -182,36 +182,36 @@ shirase 248 sweat
 ogawara 60 plain
 shirase 280 sweat
 * wait .8
-大河原> 昔[むかし] は 、 毎日[まいにち] 、 夕方[ゆうがた] に 鳴[な]らして=鳴らす いた=いる ん です よ 。 この 音[おと] を 聞[き]いて=聞く 、 子[こ]どもたち が 家[いえ] に 帰[かえ]った=帰る もの です 。 | We used to ring it every day in the early evening. When they heard it, the children would all go home.
-白瀬> … どうして 、 鳴[な]らさなく=鳴らす なった=なる の です か 。 | ...Why did you stop?
+大河原> 昔[むかし] は 、 毎日[まいにち] 、 夕方[ゆうがた] に 鳴[な]らして=鳴らす いた=いる ん です よ 。 この 音[おと] を 聞[き]いて=聞く 、 子[こ]どもたち が 家[いえ] に 帰[かえ]った=帰る もの です 。 | {昔 Long ago}, (we) {鳴らして+いた rang} (it) {毎日 every day} in the {夕方 early evening}. {聞いて Hearing} {この this} {音 sound}, the {子どもたち children} would {帰った go} {家 home}.
+白瀬> … どうして 、 鳴[な]らさなく=鳴らす なった=なる の です か 。 | ...{どうして Why} did (you) {鳴らさなく+なった stop ringing} (it)?
 [xn2bellyard mid] The mayor looks at the knot in the rope, and then quickly at the river.
 ogawara 92 sweat
 shirase 248 puzzled
-大河原> それ は … まあ 、 いろいろ と 。 … いい 天気[てんき] です なあ ！ | Well, that's... you know, one thing and another. ...Lovely weather, isn't it?!
+大河原> それ は … まあ 、 いろいろ と 。 … いい 天気[てんき] です なあ ！ | {それ That}... {まあ well}, {いろいろ one thing and another}. ...{いい Nice} {天気 weather}, {なあ huh}?!
 * wait .8
 ogawara plain
-大河原> 白瀬[しらせ]さん 。 いい 通訳[つうやく] でした 。 … もし 何[なに] か 間違[まちが]い でも あったら と 、 昨日[きのう] は 眠[ねむ]れなかった=眠る ん です よ 。 | Shirase, you did a fine job. ...I couldn't sleep last night for worrying that there'd be some kind of mistake.
+大河原> 白瀬[しらせ]さん 。 いい 通訳[つうやく] でした 。 … もし 何[なに] か 間違[まちが]い でも あったら と 、 昨日[きのう] は 眠[ねむ]れなかった=眠る ん です よ 。 | {白瀬さん Shirase}. (That) {でした was} {いい good} {通訳 interpreting}. ...(I) {眠れなかった couldn't sleep} {昨日 last night}: {もし what if} {あったら there was} {何 some kind} of {間違い mistake}?
 * mark honest
-?> 大河原 | まあ 、 そんな 心配[しんぱい] は 、 要[い]らなかった=要る よう です な 。 | Well, it seems I needn't have worried. | 白瀬
-- right | 一[ひと]つ 、 確[たし]かめたい=確かめる 言葉[ことば] が あります=ある 。 明日[あした] の 朝[あさ] 、 お時間[じかん]=時間 を いただけない でしょう か 。 | There's one word that I'd like to check. Could you spare me some time tomorrow morning?
-- near | 通訳[つうやく] も 、 人間[にんげん] です から 、 間違[まちが]える こと は あります=ある 。 | Interpreters are human, too. We do make mistakes. | はは 、 ご謙遜[けんそん] を 。 … え ？ 今日[きょう] の 話[はなし] で は 、 ありません よ ね ？ | Ha ha, you're too modest. ...Hm? You don't mean today, do you?
-- wrong | はい 。 間違[まちが]い は 、 一[ひと]つ も ございません でした 。 | That's right. There wasn't a single mistake. | さすが だ ！ で は 、 明日[あした] の 式[しき] の 私[わたし] の あいさつ も 、 通訳[つうやく] を お願[ねが]い します=する 。 三十分[さんじゅっぷん] ほど 、 家族[かぞく] に ついて 。 | Splendid! Then you'll do my speech at tomorrow's ceremony, too. Half an hour or so, on the subject of family.
+?> 大河原 | まあ 、 そんな 心配[しんぱい] は 、 要[い]らなかった=要る よう です な 。 | {まあ Well}, {よう apparently} {そんな that} {心配 worry} {要らなかった wasn't needed}. | 白瀬
+- right | 一[ひと]つ 、 確[たし]かめたい=確かめる 言葉[ことば] が あります=ある 。 明日[あした] の 朝[あさ] 、 お時間[じかん]=時間 を いただけない でしょう か 。 | {あります There is} {一つ one} {言葉 word} (I) {確かめたい want to check}. {でしょう Could} (you) {いただけない spare} {お時間 some time} {明日 tomorrow} {朝 morning}?
+- near | 通訳[つうやく] も 、 人間[にんげん] です から 、 間違[まちが]える こと は あります=ある 。 | {通訳 Interpreters} {です are} {人間 human}, {も too}, {から so} (they) {あります sometimes} {間違える make mistakes}. | はは 、 ご謙遜[けんそん] を 。 … え ？ 今日[きょう] の 話[はなし] で は 、 ありません よ ね ？ | {はは Ha ha}, {ご謙遜 how modest}. ...{え Hm}? (You) {ありません aren't} {話 talking} about {今日 today}, {ね right}?
+- wrong | はい 。 間違[まちが]い は 、 一[ひと]つ も ございません でした 。 | {はい Yes}. {ございません+でした There wasn't} {一つ a single} {間違い mistake}. | さすが だ ！ で は 、 明日[あした] の 式[しき] の 私[わたし] の あいさつ も 、 通訳[つうやく] を お願[ねが]い します=する 。 三十分[さんじゅっぷん] ほど 、 家族[かぞく] に ついて 。 | {さすが Splendid}! {で+は Then} {お願い+します please} {通訳 interpret} {私 my} {あいさつ speech} at {明日 tomorrow's} {式 ceremony}, {も too}. {ほど About} {三十分 thirty minutes}, {ついて on} {家族 family}.
 &= good | 小[ちい]さな 約束[やくそく] | A Small Promise | Shirase hasn't confessed. But 確かめたい言葉があります can't be taken back, and now there's an appointment.
 ^ 白瀬[しらせ]さん は 、 まだ 「 間違[まちが]えました 」 と は 言[い]って いません 。 でも 、 「 確[たし]かめたい 言葉[ことば] が ある 」 と 言[い]った ので 、 明日[あした] は 本当[ほんとう] の こと を 話[はな]さざる を 得[え]ません 。
 [xn2bellyard mid] The mayor looks at Shirase for a moment, and nods. He's stopped laughing.
 ogawara 92 plain
 shirase 248 plain
-大河原> … 明日[あした] の 朝[あさ] 、 八時[はちじ] に 。 お茶[ちゃ] を 用意[ようい] して 、 待[ま]って=待つ います=いる 。 | ...Eight o'clock tomorrow, then. I'll have tea ready.
+大河原> … 明日[あした] の 朝[あさ] 、 八時[はちじ] に 。 お茶[ちゃ] を 用意[ようい] して 、 待[ま]って=待つ います=いる 。 | ...{明日 Tomorrow} {朝 morning}, at {八時 eight}. (I) will {待って+います be waiting} with {お茶 tea} {用意 ready}.
 * wait .5
-大河原> 実[じつ] は 、 私[わたし] も 、 一[ひと]つ 、 話[はな]して=話す おきたい こと が あって ね 。 | As a matter of fact, there's something I ought to tell you, too.
+大河原> 実[じつ] は 、 私[わたし] も 、 一[ひと]つ 、 話[はな]して=話す おきたい こと が あって ね 。 | {実 Actually}, {私 I}, {も too}, {あって have} {一つ one} {こと thing} (I) {おきたい want to} {話して tell} (you).
 &= oops | 三十分[さんじゅっぷん] の あいさつ | A Thirty-Minute Speech | 一つもございませんでした was the easy thing to say. Now there's a whole speech built on top of it.
 ^ 「 間違[まちが]い は 一[ひと]つ も なかった 」 と 言[い]った ばかり に 、 白瀬[しらせ]さん は 、 もっと 大[おお]きな 仕事[しごと] を 頼[たの]まれて しまいました 。 「 確[たし]かめたい 言葉[ことば] が あります 」 と 言[い]って いれば 、 訂正[ていせい] する 機会[きかい] が できた はず です 。
 [xn2reception wide] The reception room, that evening. Everybody else has gone. Shirase is pacing up and down with a thick stack of papers.
 * noise none
 shirase 110 tired hold=papers,both
-白瀬> 「 家族[かぞく] と は 、 何[なに] か 。 家族[かぞく] と は 、 鐘[かね] で ある 」 … 。 だれ が 、 これ を 訳[やく]す ん だ … 。 | "What is family? Family is a bell"... Who's going to translate this?
+白瀬> 「 家族[かぞく] と は 、 何[なに] か 。 家族[かぞく] と は 、 鐘[かね] で ある 」 … 。 だれ が 、 これ を 訳[やく]す ん だ … 。 | "{何 What} is {家族 family}? {家族#2 Family} {で+ある is} a {鐘 bell}"... {だれ Who} is going to {訳す translate} {これ this}...?
 * wait .4
-白瀬> … 私[わたし] だ 。 | ...I am.
+白瀬> … 私[わたし] だ 。 | ...{私 I} {だ am}.
 * sound rimshot
 &= always
 % 廊下[ろうか] の 声[こえ] | A Voice in the Corridor
@@ -219,7 +219,7 @@ shirase 110 tired hold=papers,both
 * clock 19:40
 * noise none
 shirase 100 sad
-白瀬> エルダさん 、 申[もう]し訳[わけ] ありません 。 私[わたし] が 、 一文字[いちもじ] 、 聞[き]き間違[まちが]えた ばかり に … 。 | Elda, I'm truly sorry. All because I misheard one single sound...
+白瀬> エルダさん 、 申[もう]し訳[わけ] ありません 。 私[わたし] が 、 一文字[いちもじ] 、 聞[き]き間違[まちが]えた ばかり に … 。 | {エルダさん Elda}, {申し訳+ありません I'm truly sorry}. {ばかり All because} {私 I} {聞き間違えた misheard} {一文字 one sound}...
 * sound footsteps
 * wait .8
 elda 260 plain from=right by=walk
@@ -229,24 +229,24 @@ shirase 92 shock hold=xn2notebook,l
 elda 248 plain
 * wait 1
 * mark knew
-エルダ> 「 恥[はじ] 」 と 「 家族[かぞく] 」 。 … よく 、 間違[まちが]えられる=間違える ん です 。 その 二[ふた]つ は 。 | "Shame" and "family". ...People often mix those two up.
+エルダ> 「 恥[はじ] 」 と 「 家族[かぞく] 」 。 … よく 、 間違[まちが]えられる=間違える ん です 。 その 二[ふた]つ は 。 | "{恥 Shame}" and "{家族 family}." ...(They) are {よく often} {間違えられる mixed up}. {その+二つ Those two}.
 * sound record-scratch
 * wait 1
 [corridor close] Shirase opens their mouth. Nothing comes out.
 shirase C shock
-白瀬> … に 、 日本語[にほんご] … ！ ？ | ...J-Japanese...?!
-エルダ> 祖母[そぼ] が 、 この 町[まち] の 生[う]まれ=生まれる な ん です 。 | My grandmother was born in this town. | off
+白瀬> … に 、 日本語[にほんご] … ！ ？ | ...{に J}-{日本語 Japanese}...?!
+エルダ> 祖母[そぼ] が 、 この 町[まち] の 生[う]まれ=生まれる な ん です 。 | (My) {祖母 grandmother} {です is} {生まれ a native} of {この this} {町 town}. | off
 [corridor mid] For the first time today, there's something like a smile at the corner of Elda's mouth.
 shirase 92 sweat
 elda 248 smug
-白瀬> で 、 では 、 最初[さいしょ] から 、 全部[ぜんぶ] … ？ | S-so, from the very beginning, you understood everything...?
-エルダ> ええ 。 けんか も します=する 、 仲直[なかなお]り も します=する … 。 全部[ぜんぶ] 。 | Yes. Families fight, families make up... Everything.
-白瀬> それ なら 、 どうして 、 何[なに]も おっしゃらなかった=おっしゃる の です か 。 | Then why didn't you say anything?
+白瀬> で 、 では 、 最初[さいしょ] から 、 全部[ぜんぶ] … ？ | {で S}-{では so}, {から from} the {最初 beginning}, {全部 everything}...?
+エルダ> ええ 。 けんか も します=する 、 仲直[なかなお]り も します=する … 。 全部[ぜんぶ] 。 | {ええ Yes}. (They) {けんか+します fight}, (they) {仲直り+します#2 make up}... {全部 Everything}.
+白瀬> それ なら 、 どうして 、 何[なに]も おっしゃらなかった=おっしゃる の です か 。 | {それ+なら Then} {どうして why} {おっしゃらなかった didn't} (you) {おっしゃらなかった say} {何も anything}?
 * wait 1
 elda plain
-エルダ> … 続[つづ]けて=続ける ください 。 明日[あした] も 。 | ...Please carry on. Tomorrow, too.
-白瀬> え … ？ | What...?
-エルダ> 間違[まちが]えた=間違える まま で 。 | With the mistake just as it is.
+エルダ> … 続[つづ]けて=続ける ください 。 明日[あした] も 。 | ...{ください Please} {続けて continue}. {明日 Tomorrow}, {も too}.
+白瀬> え … ？ | {え What}...?
+エルダ> 間違[まちが]えた=間違える まま で 。 | With the {間違えた mistake} {まま just as it is}.
 elda offR by=walk
 * sound heartbeat
 * wait 1.5
@@ -255,8 +255,8 @@ elda offR by=walk
 ogawara 110 laugh wear=apron
 sawatari 230 tired wear=apron
 * wait .6
-大河原> さあ 、 お母[かあ]さん 役[やく] は 、 だれ が やる ？ | Now then, who's going to be Mom?
-沢渡> … 町長[ちょうちょう] 。 私[わたし] を 見[み]ないで ください 。 | ...Mayor, please stop looking at me.
+大河原> さあ 、 お母[かあ]さん 役[やく] は 、 だれ が やる ？ | {さあ Now}, {だれ who} will {やる play} the {役 part} of {お母さん Mom}?
+沢渡> … 町長[ちょうちょう] 。 私[わたし] を 見[み]ないで ください 。 | ...{町長 Mayor}. {ください Please} {見ないで don't look} at {私 me}.
 ? 白瀬[しらせ]さん は 、 何[なに] を 間違[まちが]えました=間違える か 。 | よく 似[に]た=似る 二[ふた]つ の 言葉[ことば] を 、 聞[き]き間違[まちが]えました 。 | 会議[かいぎ] の 時間[じかん] を 、 町長[ちょうちょう] に 間違[まちが]えて=間違える 伝[つた]えました=伝える 。 | 鐘[かね] を くれた=くれる 町[まち] の 名前[なまえ] を 、 間違[まちが]えました=間違える 。
 = words | Verna and verma: one sound apart, and as far apart as shame and family. | What did Shirase get wrong?
 ^ 「 ヴェルナ 」 は 「 恥[はじ] 」 、 「 ヴェルマ 」 は 「 家族[かぞく] 」 と いう 意味[いみ] です 。 一文字[いちもじ] しか 違[ちが]いません が 、 意味[いみ] は まったく 違[ちが]います 。

@@ -46,7 +46,7 @@
     "Shibata": "genzo"
   },
   "the-village-that-moved": {
-    "notice": "xn2dry",
+    "notice": "xn2dry xn2dryback",
     "steps": "xn2lakebed xn2step",
     "gatepost": "xn2lakebed",
     "walls": "xn2lakebed",
@@ -73,7 +73,7 @@
     "door": "xn2busopen xn2busshut",
     "window": "xn2buswall",
     "tea bowl": "teabowl",
-    "contract": "xn2contract xn2contractm",
+    "contract": "xn2contract xn2contractm xn2contractl",
     "sheet of paper": "xn2speech",
     "microphone": "mic",
     "broom": "xn2broom",

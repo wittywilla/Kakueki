@@ -33,7 +33,6 @@
 @ word ご一緒[いっしょ] | together (polite)
 @ word でしょうか | a politer ですか
 @ word お聞[き]き | hearing (polite, with になる)
-@ word 聞[き]き間違[まちが]えて | mishearing
 @ word お取[と]り替[か]え | an exchange (polite)
 @ word 三台目[さんだいめ] | the third (machine)
 @ word 早見[はやみ]さん | Hayami (with さん)
@@ -62,22 +61,22 @@
 botan 170 angry down,ear hold=xn2handset,r
 * mark face
 * wait .6
-新井> はい 。 はい 。 お客様[きゃくさま] の おっしゃる とおり です 。 | Yes. Yes. You're absolutely right, sir.
+新井> はい 。 はい 。 お客様[きゃくさま] の おっしゃる とおり です 。 | {はい Yes}. {はい#2 Yes}. (It) {です is} {とおり just as} {お客様 you} {おっしゃる say}.
 [tone close] A yellow rubber duck. Every time she has to be polite, it gets squeezed.
 + xn2duck 170 124 230
 * sound squeak
-新井> 申[もう]し訳[わけ] ございません 。 | We're terribly sorry. | off
+新井> 申[もう]し訳[わけ] ございません 。 | {申し訳+ございません I'm terribly sorry}. | off
 * sound squeak
 * wait .5
 [xn2cellar wide] Nishi, holding a box of their things, has just come in, and stopped. They don't dare to move.
 nishi 60 shock hold=box,both
 botan 236 angry down,ear hold=xn2handset,r
 * wait .8
-西> … 声[こえ] と 顔[かお] が 、 合[あ]って いない=いる 。 | ...Her voice and her face don't match. | think
+西> … 声[こえ] と 顔[かお] が 、 合[あ]って いない=いる 。 | ...(Her) {声 voice} and {顔 face} {合って+いない don't match}. | think
 * sound squeak
 * wait 1
 * titles
-% 地下[ちか] 一階[いっかい] | Down in the Basement
+% 地下[ちか] 一階[いっかい] | Basement Level One
 [xn2cellar wide cut=wipe] A small basement office with four phones on a long desk. Three are gray, and one is red. Arai smiles at Nishi, really this time.
 * clock 13:00
 * noise office
@@ -88,34 +87,34 @@ botan 236 angry down,ear hold=xn2handset,r
 + xn2tel4 252 148 62
 nishi 40 sweat
 botan 296 happy
-新井> 西[にし]さん です ね 。 新井[あらい] です 。 電話[でんわ] は 、 好[す]き です か 。 | You must be Nishi. I'm Arai. Do you like phones?
-西> … 苦手[にがて] です 。 | ...I'm not good with them.
-新井> よかった 。 好[す]き な 人[ひと] は 、 三日[みっか] で やめる から 。 | Good. The ones who like them quit in three days.
+新井> 西[にし]さん です ね 。 新井[あらい] です 。 電話[でんわ] は 、 好[す]き です か 。 | {西さん Nishi}, {ね right}? (I) {です#2 am} {新井 Arai}. Do (you) {好き like} {電話 phones}?
+西> … 苦手[にがて] です 。 | ...(I) {です am} {苦手 not good} with (them).
+新井> よかった 。 好[す]き な 人[ひと] は 、 三日[みっか] で やめる から 。 | {よかった Good}, {から because} {人 people} who {好き like} (them) {やめる quit} {で in} {三日 three days}.
 * sound rimshot
 * wait .6
-西> 苦情[くじょう] の 電話[でんわ] ばかり 、 です か 。 | Is it all complaints?
-新井> ほめる ため に 電話[でんわ] する 人[ひと] は 、 めった に いない=いる でしょう ？ | Well, people hardly ever call to say something nice, do they?
+西> 苦情[くじょう] の 電話[でんわ] ばかり 、 です か 。 | {です Is} (it) {ばかり all} {苦情 complaint} {電話 calls}?
+新井> ほめる ため に 電話[でんわ] する 人[ひと] は 、 めった に いない=いる でしょう ？ | There are {めった+いない hardly any} {人 people} who {電話+する call} {ため to} {ほめる give praise}, {でしょう right}?
 * wait .6
 [xn2cellar mid] Mukai, an older man with a white beard, points at the strip of window near the ceiling. Two pairs of feet are going by.
 samuel 92 plain down,up
 nishi 248 puzzled
 * sound footsteps
-向井> あれ は 、 社長[しゃちょう] の 靴[くつ] 。 急[いそ]いで=急ぐ いる な 。 | Those are the president's shoes. In a hurry, I see.
-西> 靴[くつ] で 、 わかる ん です か 。 | You can tell from the shoes?
-向井> ここ から は 、 靴[くつ] しか 見[み]えない=見える から な 。 | Shoes are all you can see from here.
+向井> あれ は 、 社長[しゃちょう] の 靴[くつ] 。 急[いそ]いで=急ぐ いる な 。 | {あれ Those} are {社長 the president's} {靴 shoes}. {急いで+いる In a hurry}, {な I see}.
+西> 靴[くつ] で 、 わかる ん です か 。 | (You) {わかる can tell} from {靴 the shoes}?
+向井> ここ から は 、 靴[くつ] しか 見[み]えない=見える から な 。 | {から From} {ここ here}, (you) {見えない can't see} anything {しか but} {靴 shoes}.
 * wait .8
 [xn2cellar wide] Arai stands beside three rules on the wall, and points to them like a teacher.
 botan 150 proud point,down
 nishi 250 plain
 * mark rules
-新井> きまり は 、 三[みっ]つ だけ 。 一[いち] 、 最後[さいご] まで 聞[き]く 。 二[に] 、 「 でも 」 と 言[い]わない=言う 。 | There are only three rules. One, listen to the end. Two, never say "but".
-西> でも … 。 | But...
+新井> きまり は 、 三[みっ]つ だけ 。 一[いち] 、 最後[さいご] まで 聞[き]く 。 二[に] 、 「 でも 」 と 言[い]わない=言う 。 | There are {だけ only} {三つ three} {きまり rules}. {一 One}, {聞く listen} {まで to} {最後 the end}. {二 Two}, {言わない don't say} "{でも but}".
+西> でも … 。 | {でも But}...
 * sound record-scratch
 botan smug
-新井> ほら 。 | See?
+新井> ほら 。 | {ほら See}?
 * wait .6
 botan plain
-新井> 三[さん] 、 怒[おこ]って=怒る いる 人[ひと] は 、 困[こま]って=困る いる 人[ひと] 。 | Three. An angry person is a person in trouble.
+新井> 三[さん] 、 怒[おこ]って=怒る いる 人[ひと] は 、 困[こま]って=困る いる 人[ひと] 。 | {三 Three}, {怒って an angry} {人 person} is {人#2 a person} {困って in trouble}.
 * wait .8
 % しゃべらない=しゃべる 炊飯器[すいはんき] | The Rice Cooker That Won't Talk
 [xn2cellar mid] A gray phone on a desk starts ringing. Nishi jumps.
@@ -125,23 +124,23 @@ botan plain
 nishi 232 shock
 * sound phone-ring
 * wait .8
-新井> 西[にし]さん 、 どうぞ 。 | All yours, Nishi. | off
+新井> 西[にし]さん 、 どうぞ 。 | {どうぞ Go ahead}, {西さん Nishi}. | off
 nishi sweat
-西> い 、 今[いま] です か ！ ？ | N-now?!
+西> い 、 今[いま] です か ！ ？ | {い N}-{今 now}?!
 * sound phone-ring
 * wait .5
 [xn2cellar mid] Nishi holds the handset with both eyes wide open, as if it might bite.
 nishi 170 shock down,ear hold=xn2handset,r
-西> は 、 はい 。 カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] です 。 | Y-yes. Kanariya, customer support.
-客> おたく=おる の 炊飯器[すいはんき] が 、 しゃべらない=しゃべる ん だ ！ | Your rice cooker won't talk! | phone
+西> は 、 はい 。 カナリヤ 、 お客様[きゃくさま] 相談室[そうだんしつ] で ございます 。 | {は Y}-{はい yes}. (This) {ございます is} {カナリヤ Kanariya} {お客様 customer} {相談室 support}.
+客> おたく=おる の 炊飯器[すいはんき] が 、 しゃべらない=しゃべる ん だ ！ | {おたく Your} {炊飯器 rice cooker} {しゃべらない won't talk}! | phone
 nishi puzzled
-西> … はい ？ | ...Sorry?
+西> … はい ？ | ...{はい Sorry}?
 * wait .6
 [kitchen mid] A tidy, empty kitchen. A customer, all alone, glares at a rice cooker that says nothing.
 daichi 92 angry down,ear hold=phone,r
 + xn2cooker 250 190 130
-客> 故障[こしょう] だ ！ いつも は 、 「 ご飯[はん] が 炊[た]けました=炊く よ 」 と 言[い]う ん だ 。 昨日[きのう] から 、 黙[だま]った=黙る まま だ ！ | It's broken! It always says "Your rice is ready". It's been silent since yesterday!
-客> 音[おと] も しない=する の に 、 炊[た]けて いる 。 気味[きみ] が 悪[わる]い ！ | It cooks without making a sound. It's creepy!
+客> 故障[こしょう] だ ！ いつも は 、 「 ご飯[はん] が 炊[た]けました=炊く よ 」 と 言[い]う ん だ 。 昨日[きのう] から 、 黙[だま]った=黙る まま だ ！ | (It) {だ is} {故障 broken}! {いつも Usually} (it) {言う says} "{ご飯 The rice} {炊けました is ready}". {黙った+まま Silent} {から since} {昨日 yesterday}!
+客> 音[おと] も しない=する の に 、 炊[た]けて いる 。 気味[きみ] が 悪[わる]い ！ | {音+も+しない Not even a sound}, {の+に yet} (the rice) is {炊けて+いる cooked}. {気味+悪い Creepy}!
 * wait .6
 [xn2cellar mid] Nishi looks at Arai for help. Arai points at the wall, and then squeezes the duck.
 nishi 92 sweat down,ear hold=xn2handset,r
@@ -151,10 +150,10 @@ botan 248 plain point,hold hold=xn2duck,r
 nishi 84 sweat down,ear hold=xn2handset,r
 daichi 262 angry down,ear hold=phone,r
 * mark cooker
-?> 客 | すぐ に 、 新[あたら]しい の を 送[おく]れ=送る ！ | Send me a new one, right now! | 西
-- right | ご心配[しんぱい] を おかけ しました=する 。 音[おと] の ボタン を 、 ご一緒[いっしょ] に 確[たし]かめて=確かめる も よろしい でしょうか 。 | I'm sorry for the worry. Could we check the sound button together?
-- near | ご心配[しんぱい] を おかけ しました=する 。 でも 、 音[おと] の ボタン を 押[お]した=押す の で は ありません か 。 | I'm sorry for the worry. But didn't you press the sound button? | でも 、 だ と ！ ？ おれ が 悪[わる]い と 言[い]う の か ！ | "But"?! Are you saying it's my fault?!
-- wrong | 炊[た]けて いる なら 、 問題[もんだい] ありません ね 。 | If it's cooking, then there isn't a problem, is there? | 問題[もんだい] が ない なら 、 電話[でんわ] なんか しない=する ！ | If there wasn't a problem, I wouldn't be calling!
+?> 客 | すぐ に 、 新[あたら]しい の を 送[おく]れ=送る ！ | {送れ Send} (me) {新しい+の a new one}, {すぐ right now}! | 西
+- right | ご心配[しんぱい] を おかけ しました=する 。 音[おと] の ボタン を 、 ご一緒[いっしょ] に 確[たし]かめて=確かめる も よろしい でしょうか 。 | {ご心配+おかけ+しました I'm sorry for the worry}. {よろしい+でしょうか Would it be all right} to {確かめて check} the {音 sound} {ボタン button} {ご一緒 together}?
+- near | ご心配[しんぱい] を おかけ しました=する 。 でも 、 音[おと] の ボタン を 押[お]した=押す の で は ありません か 。 | {ご心配+おかけ+しました I'm sorry for the worry}. {でも But} didn't (you) {押した press} the {音 sound} {ボタン button}? | でも 、 だ と ！ ？ おれ が 悪[わる]い と 言[い]う の か ！ | "{でも But}"?! Are (you) {言う saying} that {おれ I} am {悪い to blame}?!
+- wrong | 炊[た]けて いる なら 、 問題[もんだい] ありません ね 。 | {なら If} (it) {炊けて+いる is cooking}, {ありません there's no} {問題 problem}, {ね right}? | 問題[もんだい] が ない なら 、 電話[でんわ] なんか しない=する ！ | {なら If} {ない there were no} {問題 problem}, (I) {しない wouldn't} {電話 call}!
 * wait .5
 [kitchen mid] The customer peers at the rice cooker, and presses a button. Then he goes very still.
 daichi 92 puzzled down,ear hold=phone,r
@@ -164,14 +163,14 @@ daichi 92 puzzled down,ear hold=phone,r
 * sound melody
 * wait .8
 daichi plain
-客> … しゃべった=しゃべる 。 | ...It spoke.
+客> … しゃべった=しゃべる 。 | ...(It) {しゃべった spoke}.
 * wait 1
 daichi sad
-客> … 家[いえ] で 、 話[はな]しかけて=話しかける くれる の は 、 これ だけ な ん だ 。 | ...It's the only thing in this house that talks to me.
+客> … 家[いえ] で 、 話[はな]しかけて=話しかける くれる の は 、 これ だけ な ん だ 。 | ...{これ This} {だ is} {だけ the only thing} that {話しかけて+くれる talks} to (me) {家 at home}.
 * wait 1.5
 [xn2cellar mid] Nishi lowers the handset. They look at it as if for the first time.
 nishi 170 sad hold=xn2handset,r
-西> … 困[こま]って=困る いる 人[ひと] だった 。 | ...He was a person in trouble. | think
+西> … 困[こま]って=困る いる 人[ひと] だった 。 | ...(He) {だった was} {人 a person} {困って+いる in trouble}. | think
 * wait 1
 ?? お客[きゃく]さん が 怒[おこ]って=怒る いた=いる の は 、 本当[ほんとう] は なぜ です か 。 | 家[いえ] で 話[はな]しかけて=話しかける くれる もの が 、 黙[だま]って しまった から です 。 | ご飯[はん] が 、 まったく 炊[た]けなかった から です 。 | 西[にし] の 声[こえ] が 、 小[ちい]さかった=小さい から です 。
 = cooker | The rice was fine. But the cooker was the only voice in his house, and it had gone quiet. | What was the customer really angry about?
@@ -180,9 +179,9 @@ nishi 170 sad hold=xn2handset,r
 * clock 14:10
 * sound phone-ring
 nishi 170 plain down,ear hold=xn2handset,r
-別の客> トースター が 歌[うた]う と 、 犬[いぬ] も 一緒[いっしょ] に 歌[うた]う ん だ 。 | When the toaster sings, my dog sings along. | phone
-西> … それ は 、 お困[こま]り です ね 。 | ...That must be difficult.
-別の客> いや 、 上手[じょうず] な ん だ 。 もっと 長[なが]い 歌[うた] は 、 ない の か 。 | No, he's good. Don't you have a longer song? | phone
+別の客> トースター が 歌[うた]う と 、 犬[いぬ] も 一緒[いっしょ] に 歌[うた]う ん だ 。 | {と When} {トースター the toaster} {歌う sings}, (my) {犬 dog} {歌う#2 sings} {一緒 along}, {も too}. | phone
+西> … それ は 、 お困[こま]り です ね 。 | ...{それ That} {です is} {お困り a problem}, {ね isn't it}?
+別の客> いや 、 上手[じょうず] な ん だ 。 もっと 長[なが]い 歌[うた] は 、 ない の か 。 | {いや No}, (my dog) {だ is} {上手 good}. {ない Isn't there} {もっと+長い a longer} {歌 song}? | phone
 * react nishi laugh
 * wait .8
 [xn2cellar wide] Arai sets the rubber duck down on the long desk. Nishi and Mukai lean in to look at it.
@@ -192,15 +191,15 @@ nishi 170 plain down,ear hold=xn2handset,r
 nishi 60 puzzled
 botan 140 plain
 samuel 290 happy
-西> その あひる は 、 何[なん] です か 。 | What's the duck for?
-新井> 私[わたし] の 「 でも 」 を 、 代[か]わり に 食[た]べて=食べる くれる の 。 一日[いちにち] に 、 三十回[さんじゅっかい] くらい 。 | It eats all my "buts" for me. About thirty a day.
+西> その あひる は 、 何[なん] です か 。 | {何 What} {です is} {その that} {あひる duck}?
+新井> 私[わたし] の 「 でも 」 を 、 代[か]わり に 食[た]べて=食べる くれる の 。 一日[いちにち] に 、 三十回[さんじゅっかい] くらい 。 | (It) {食べて+くれる eats} {私 my} "{でも buts}" {代わり for me}. {くらい About} {三十回 thirty times} {一日 a day}.
 * sound squeak
-向井> 先週[せんしゅう] は 、 五十回[ごじゅっかい] だった 。 | It was fifty last week.
-新井> 先週[せんしゅう] は 、 炊飯器[すいはんき] の 安売[やすう]り だった から 。 | Last week there was a sale on rice cookers.
+向井> 先週[せんしゅう] は 、 五十回[ごじゅっかい] だった 。 | {先週 Last week}, (it) {だった was} {五十回 fifty times}.
+新井> 先週[せんしゅう] は 、 炊飯器[すいはんき] の 安売[やすう]り だった から 。 | {から Because} {先週 last week} there {だった was} {安売り a sale} on {炊飯器 rice cookers}.
 * wait .8
-向井> おや 、 今度[こんど] は サンダル だ 。 … 秘書[ひしょ]さん 、 もう 帰[かえ]る の か 。 | Ah, sandals. ...Is the secretary going home already?
-西> … 向井[むかい]さん 、 名探偵[めいたんてい] です ね 。 | ...You're quite the detective, Mukai.
-向井> いや 。 三十年[さんじゅうねん] 、 ほか に 見[み]る もの が なかった=ない だけ だ 。 | No. In thirty years, there's been nothing else to look at.
+向井> おや 、 今度[こんど] は サンダル だ 。 … 秘書[ひしょ]さん 、 もう 帰[かえ]る の か 。 | {おや Oh}, {今度 this time} (it) {だ is} {サンダル sandals}. ...Is {秘書さん the secretary} {帰る going home} {もう already}?
+西> … 向井[むかい]さん 、 名探偵[めいたんてい] です ね 。 | ...{向井さん Mukai}, (you) {です are} {名探偵 a great detective}.
+向井> いや 。 三十年[さんじゅうねん] 、 ほか に 見[み]る もの が なかった=ない だけ だ 。 | {いや No}. (It) {だ is} {だけ just} that for {三十年 thirty years}, {なかった there was nothing} {ほか else} to {見る look at}.
 * wait .8
 % 木曜日[もくようび] の 三時[さんじ] | Thursday at Three
 [xn2cellar wide] Mukai and Arai both look up at the same moment, and stop what they're doing. Nishi looks from one to the other.
@@ -209,8 +208,8 @@ samuel 290 happy
 nishi 60 puzzled
 samuel 200 plain
 botan 276 plain
-向井> 新井[あらい]さん 。 そろそろ だ 。 | Arai. It's nearly time.
-新井> … 今日[きょう] は 、 木曜日[もくようび] でした ね 。 | ...It's Thursday, isn't it?
+向井> 新井[あらい]さん 。 そろそろ だ 。 | {新井さん Arai}. (It) {だ is} {そろそろ about time}.
+新井> … 今日[きょう] は 、 木曜日[もくようび] でした ね 。 | ...{今日 Today} is {木曜日 Thursday}, {ね isn't it}?
 * sound clock-tick
 * wait 1
 [xn2cellar mid] The red phone, all on its own, begins to ring.
@@ -224,20 +223,20 @@ botan 276 plain
 [xn2cellar mid] Arai has the duck in her hand, but she isn't squeezing it. Her face is pale.
 botan 248 sad down,hold hold=xn2duck,r
 nishi 92 puzzled
-西> 出[で]ない=出る ん です か 。 | Aren't you going to answer it?
-新井> … 西[にし]さん 。 この 方[かた] だけ は 、 怒[おこ]って=怒る いない=いる の 。 だから 、 一番[いちばん] 難[むずか]しい 。 | ...Nishi. This is the only one who isn't angry. That's what makes her the hardest.
+西> 出[で]ない=出る ん です か 。 | Won't (you) {出ない answer} (it)?
+新井> … 西[にし]さん 。 この 方[かた] だけ は 、 怒[おこ]って=怒る いない=いる の 。 だから 、 一番[いちばん] 難[むずか]しい 。 | ...{西さん Nishi}. {だけ Only} {この this} {方 person} {怒って+いない isn't angry}. {だから That's why} (this one) is {一番 the most} {難しい difficult}.
 * wait 1
 [xn2cellar close] Nishi takes a deep breath, and puts the red handset to their ear.
 nishi C sweat down,ear hold=xn2handset4,r
-西> … お電話[でんわ] ありがとう ございます 。 カナリヤ お客様[きゃくさま] 相談室[そうだんしつ] 、 西[にし] です 。 | ...Thank you for calling Kanariya customer support. This is Nishi.
+西> … お電話[でんわ] ありがとう ございます 。 カナリヤ お客様[きゃくさま] 相談室[そうだんしつ] 、 西[にし] です 。 | ...{ありがとう+ございます Thank you} for {お電話 calling}. {カナリヤ Kanariya} {お客様 customer} {相談室 support}, (this) {です is} {西 Nishi}.
 * wait .6
-早見> あら 、 新[あたら]しい 方[かた] ？ 早見[はやみ] です 。 やかん の 音[おと] が 、 また 違[ちが]う の 。 | Oh, somebody new? It's Hayami. My kettle's playing the wrong tune again. | phone
+早見> あら 、 新[あたら]しい 方[かた] ？ 早見[はやみ] です 。 やかん の 音[おと] が 、 また 違[ちが]う の 。 | {あら Oh}, {新しい a new} {方 person}? (This) {です is} {早見 Hayami}. (My) {やかん kettle's} {音 sound} is {違う wrong} {また again}. | phone
 * wait .6
 [kitchen mid] A sunny kitchen. Hayami stands by a blue kettle, holding her phone to her ear.
 yone 92 plain down,ear hold=phone,r
 + xn2kettle 250 190 130
-早見> 買[か]った=買う の は 、 先月[せんげつ] です 。 とても いい やかん よ 。 でも 、 歌[うた] が 違[ちが]う の 。 | I bought it last month. It's a very nice kettle. But it's the wrong song.
-早見> 正[ただ]しい の は 、 こう 。 | It ought to go like this.
+早見> 買[か]った=買う の は 、 先月[せんげつ] です 。 とても いい やかん よ 。 でも 、 歌[うた] が 違[ちが]う の 。 | (I) {買った bought} (it) {先月 last month}. {とても A very} {いい nice} {やかん kettle}. {でも But} {歌 the song} is {違う wrong}.
+早見> 正[ただ]しい の は 、 こう 。 | {正しい The right one} is {こう like this}.
 + xn2tune 190 70 110
 * sound music-box
 * wait 2.5
@@ -245,27 +244,27 @@ yone 92 plain down,ear hold=phone,r
 nishi 92 plain down,ear hold=xn2handset4,r
 samuel 262 plain back=1
 * wait .6
-西> … きれい な 歌[うた] です ね 。 | ...It's a beautiful song.
-早見> でしょう ？ でも 、 だれ も 知[し]らない と 言[い]う の 。 | Isn't it? But everybody says they've never heard of it. | phone
+西> … きれい な 歌[うた] です ね 。 | ...(It) {です is} {きれい a beautiful} {歌 song}.
+早見> でしょう ？ でも 、 だれ も 知[し]らない と 言[い]う の 。 | {でしょう Isn't it}? {でも But} {だれ+も everyone} {言う says} (they) {知らない don't know} (it). | phone
 [xn2callsplit mid] The screen is split down the middle: Nishi on the left, and Hayami on the right.
 nishi 84 plain down,ear hold=xn2handset4,r
 yone 262 plain down,ear hold=phone,r
 * mark tune
-?> 早見 | うち の やかん だけ 、 変[へん] な の かしら 。 | Is it just my kettle that's strange, I wonder? | 西
-- right | よろしければ 、 その 歌[うた] を 、 どこ で お聞[き]き に なった=なる の か 、 教[おし]えて=教える いただけません=いただく か 。 | If you don't mind, could you tell me where you heard that song?
-- near | その 歌[うた] は 、 お客様[きゃくさま] の 聞[き]き間違[まちが]い で は ない でしょうか 。 | Might you perhaps have misheard the song? | … そう 。 四十年[よんじゅうねん] 、 毎朝[まいあさ] 、 聞[き]き間違[まちが]えて いた=いる の かしら 。 | ...I see. Every morning for forty years, was I?
-- wrong | 新[あたら]しい やかん と 、 お取[と]り替[か]え します=する 。 | We'll exchange it for a new kettle. | いいえ 、 いい の 。 新[あたら]しい の は … もう 、 ある から 。 | No, that's all right. I already have... a new one.
-&= good | 最後[さいご] まで 聞[き]く 人[ひと] | Somebody Who Listens | お聞きになった is how you say 聞いた about a customer. Asking where she heard it is rule one: listen to the end.
-^ 「 お聞[き]き に なった 」 は 、 「 聞[き]いた 」 の 尊敬語[そんけいご] です 。 「 よろしければ 」 を 付[つ]ける と 、 相手[あいて] が 断[ことわ]りやすく なり 、 やさしい 聞[き]き方[かた] に なります 。
+?> 早見 | うち の やかん だけ 、 変[へん] な の かしら 。 | {かしら I wonder} if {だけ only} {うち my} {やかん kettle} is {変 strange}. | 西
+- right | よろしければ 、 その 歌[うた] を 、 どこ で お聞[き]き に なった=なる の か 、 教[おし]えて=教える いただけません=いただく か 。 | {よろしければ If you don't mind}, {いただけません could} (you) {教えて tell} (me) {どこ where} you {お聞き+なった heard} {その that} {歌 song}?
+- near | よろしければ 、 その 歌[うた] を 、 どこ で 伺[うかが]った=伺う の か 、 教[おし]えて=教える いただけません=いただく か 。 | {よろしければ If you don't mind}, {いただけません could} (you) {教えて tell} (me) {どこ where} (I) {伺った had the honor of hearing} {その that} {歌 song}? | 伺[うかが]った=伺う ？ … 私[わたし] が 、 どなた に ？ | {伺った Had the honor}? ...{私 I} did, and {どなた+に from whom}?
+- wrong | 新[あたら]しい やかん と 、 お取[と]り替[か]え します=する 。 | (We) will {お取り替え+します exchange} (it) for {新しい a new} {やかん kettle}. | いいえ 、 いい の 。 新[あたら]しい の は … もう 、 ある から 。 | {いいえ No}, {いい that's all right}. {新しい+の#2 A new one}... (I) {もう already} {ある have}.
+&= good | 最後[さいご] まで 聞[き]く 人[ひと] | Somebody Who Listens to the End | お聞きになった is how you say 聞いた about a customer. 伺った is humble, so it's only for yourself. Asking where she heard it is rule one: listen to the end.
+^ 「 お聞[き]き に なった 」 は 、 「 聞[き]いた 」 の 尊敬語[そんけいご] です 。 「 伺[うかが]った 」 は 謙譲語[けんじょうご] な の で 、 自分[じぶん] の こと に 使[つか]います 。 「 よろしければ 」 を 付[つ]ける と 、 相手[あいて] が 断[ことわ]りやすく なり 、 やさしい 聞[き]き方[かた] に なります 。
 [kitchen mid] Hayami looks at the kettle for a while. Her eyes are wet.
 yone 92 sad down,ear hold=phone,r
 + xn2kettle 250 190 130
 * wait .8
-早見> … 主人[しゅじん] が 、 昔[むかし] 、 うち に 持[も]って=持つ 帰[かえ]った=帰る やかん よ 。 | ...From a kettle that my husband brought home, a long time ago.
+早見> … 主人[しゅじん] が 、 昔[むかし] 、 うち に 持[も]って=持つ 帰[かえ]った=帰る やかん よ 。 | ...{やかん A kettle} that (my) {主人 husband} {持って+帰った brought home} {昔 long ago}.
 * wait .6
 yone happy
-早見> そんな こと 、 聞[き]いて=聞く くれた=くれる の は 、 あなた が 初[はじ]めて 。 | You're the first person who's ever asked me that.
-&= oops | 三台目[さんだいめ] の やかん | A Third Kettle | She never said that it was broken. A new kettle can't fix it. どこでお聞きになったのですか, "where did you hear it?", would have got a different answer.
+早見> そんな こと 、 聞[き]いて=聞く くれた=くれる の は 、 あなた が 初[はじ]めて 。 | {あなた You} are {初めて the first} to {聞いて+くれた ask} (me) {そんな+こと something like that}.
+&= oops | 三台目[さんだいめ] の やかん | The Third Kettle | She never said that it was broken. A new kettle can't fix it. どこでお聞きになったのですか, "where did you hear it?", would have got a different answer.
 ^ 早見[はやみ]さん は 、 「 壊[こわ]れて いる 」 と は 言[い]って いません 。 「 どこ で お聞[き]き に なった の です か 」 と 聞[き]けば 、 本当[ほんとう] の 話[はなし] が 聞[き]けた はず です 。
 [kitchen mid] Three blue kettles stand in a row in Hayami's kitchen. Hayami looks at them, and sighs.
 yone 60 tired
@@ -274,7 +273,7 @@ yone 60 tired
 + xn2kettle 290 190 90
 * sound melody
 * wait .8
-早見> … みんな 、 元気[げんき] ね 。 | ...Well, you're all in fine voice.
+早見> … みんな 、 元気[げんき] ね 。 | ...(You) are {みんな all} {元気 lively}, {ね aren't you}?
 * wait 1
 &= always
 % 世界[せかい] に 一台[いちだい] | The Only One in the World
@@ -293,24 +292,24 @@ samuel shock
 [xn2cellar mid time=evening] Mukai has turned around. He's staring at Nishi as if he'd seen a ghost.
 nishi 92 puzzled
 samuel 248 shock
-向井> … その 曲[きょく] 。 どこ で 聞[き]いた=聞く 。 | ...That tune. Where did you hear it?
-西> 早見[はやみ]さん です 。 四番[よんばん] の 電話[でんわ] の 。 | From Hayami. The one on phone four.
+向井> … その 曲[きょく] 。 どこ で 聞[き]いた=聞く 。 | ...{その That} {曲 tune}. {どこ Where} did (you) {聞いた hear} (it)?
+西> 早見[はやみ]さん です 。 四番[よんばん] の 電話[でんわ] の 。 | (From) {早見さん Hayami}. (The one) on {電話 phone} {四番 number four}.
 * mark song
 * wait 1
-向井> そんな はず は ない 。 | That can't be.
+向井> そんな はず は ない 。 | {そんな+はず+ない That can't be}.
 * wait .8
 [xn2cellar close time=evening] Mukai, his eyes very far away.
 samuel C sad
 * sound heartbeat
-向井> それ は 、 一九八四年[せんきゅうひゃくはちじゅうよねん] に 、 私[わたし] が 作[つく]った=作る 曲[きょく] だ 。 | I wrote that tune. In 1984.
-向井> 試作品[しさくひん] は 、 世界[せかい] に 一台[いちだい] 。 一度[いちど] も 、 売[う]って=売る いない=いる 。 | There was one test model in the whole world. It was never sold.
+向井> それ は 、 一九八四年[せんきゅうひゃくはちじゅうよねん] に 、 私[わたし] が 作[つく]った=作る 曲[きょく] だ 。 | {それ That} {だ is} {曲 a tune} {私 I} {作った wrote} in {一九八四年 1984}.
+向井> 試作品[しさくひん] は 、 世界[せかい] に 一台[いちだい] 。 一度[いちど] も 、 売[う]って=売る いない=いる 。 | There is {一台 one} {試作品 test model} in {世界 the world}. (It) has {一度+も never} been {売って+いない sold}.
 * wait 1
 [xn2cellar mid time=evening] Nishi takes a step closer. Mukai looks down at his own hands.
 nishi 92 puzzled
 samuel 248 sad
-西> その 一台[いちだい] は 、 今[いま] 、 どこ に … ？ | Where is it now, that one...?
+西> その 一台[いちだい] は 、 今[いま] 、 どこ に … ？ | {どこ Where} is {その that} {一台 one} {今 now}...?
 * wait 1.2
-向井> … 盗[ぬす]まれた=盗む 。 | ...It was stolen.
+向井> … 盗[ぬす]まれた=盗む 。 | ...(It) was {盗まれた stolen}.
 * noise none
 * sound music-box
 * wait 2.5
@@ -319,7 +318,7 @@ samuel 248 sad
 * noise office
 botan 170 angry down,ear hold=xn2handset,r
 * wait .6
-新井> 炊飯器[すいはんき] が 、 「 また カレー です か 」 と 言[い]った=言う の です ね 。 | I see. So your rice cooker said "Curry again?".
+新井> 炊飯器[すいはんき] が 、 「 また カレー です か 」 と 言[い]った=言う の です ね 。 | (Your) {炊飯器 rice cooker} {言った said} "{カレー Curry} {また again}?" {ね I see}.
 ? 西[にし] は 、 なぜ 「 声[こえ] と 顔[かお] が 合[あ]って いない=いる 」 と 思[おも]いました=思う か 。 | 声[こえ] は やさしい の に 、 顔[かお] は 怒[おこ]って=怒る いた=いる から です 。 | 声[こえ] は 大[おお]きい の に 、 顔[かお] が 小[ちい]さい から です 。 | 電話[でんわ] の 声[こえ] が 、 男[おとこ] の 人[ひと] だった から です 。
 = face | On the phone, only the voice gets through. Her face could do what it liked. | Why did Nishi think that Arai's voice and face didn't match?
 ^ 電話[でんわ] で は 、 声[こえ] しか 伝[つた]わりません 。 新井[あらい]さん は 、 やさしい 声[こえ] で 話[はな]し ながら 、 とても 怒[おこ]った 顔[かお] を して いました 。
@@ -327,7 +326,7 @@ botan 170 angry down,ear hold=xn2handset,r
 = rules | 怒っている人は、困っている人. Look for the trouble behind the anger, as with the man and his silent rice cooker. | What does the desk's third rule mean?
 ^ 「 怒[おこ]って いる 人[ひと] は 、 困[こま]って いる 人[ひと] 」 と いう の は 、 怒[おこ]り の 後[うし]ろ に ある 、 本当[ほんとう] の 困[こま]りごと を 見[み]つけよう 、 と いう こと です 。
 ? 早見[はやみ]さん は 、 やかん の 何[なに] が 違[ちが]う と 言[い]って いる の です か 。 | お湯[ゆ] が わいた=沸く とき の 歌[うた] です 。 | お湯[ゆ] が わく 速[はや]さ=速い です 。 | やかん の 色[いろ] と 形[かたち] です 。
-= tune | It's a very nice kettle. But it sings the wrong song. | What does Hayami say is wrong with her kettle?
+= tune | It's a very nice kettle. But the song is wrong. | What does Hayami say is wrong with her kettle?
 ^ 「 とても いい やかん 。 でも 、 歌[うた] が 違[ちが]う 」 と 言[い]って いました 。 壊[こわ]れて いる の で は なく 、 昔[むかし] の 歌[うた] を 、 もう 一度[いちど] 聞[き]きたい の です 。
 ? 向井[むかい]さん が 「 そんな はず は ない 」 と 言[い]った=言う の は 、 なぜ です か 。 | その 歌[うた] は 、 売[う]った=売る こと の ない 一台[いちだい] の もの だった から です 。 | 早見[はやみ]さん に 、 昨日[きのう] 会[あ]った=会う ばかり だった から です 。 | 西[にし] が 、 歌[うた] を 間違[まちが]えて=間違える 歌[うた]った=歌う から です 。
 = song | There was only ever one kettle with that tune, and no customer can have bought it. | Why did Mukai say "That can't be"?

@@ -54,13 +54,13 @@ yuki C puzzled wear=station
 + xn2stool 170 194 100 back
 rin 90 plain hold=bag,r
 yuki 290 shock wear=station hold=xn2broom,r
-凛> あ 、 電車[でんしゃ] 、 来[き]ちゃった 。 | Oh, there's my train.
+凛> あ 、 電車[でんしゃ] 、 来[き]ちゃった 。 | {あ Oh}, the {電車 train} {来ちゃった has come}.
 * sound train-brake
 rin offL by=run
 * wait .6
-結城> あと … 、 あと 、 一音[いちおん] … ！ | One more... There's one more note...!
+結城> あと … 、 あと 、 一音[いちおん] … ！ | {あと One more}... {あと#2 one more} {一音 note}...!
 * titles
-% 五時[ごじ] 四十分[よんじゅっぷん] | Twenty to Six
+% 五時[ごじ] 四十分[よんじゅっぷん] | Five-Forty
 [xn2pianoroom wide cut=wipe] The same day, in the evening. Misaki, in a gray suit, looks over his shoulder twice and then sits down at the piano.
 * clock 17:30
 + xn2piano 170 152 100 back
@@ -72,21 +72,21 @@ yuki 300 plain wear=station hold=xn2broom,r
 [xn2pianoroom close] Yūki has stopped sweeping again, in exactly the same place.
 yuki C shock wear=station
 * wait 1
-結城> … 同[おな]じ 曲[きょく] 。 しかも 、 同[おな]じ ところ で … 。 | ...The same tune. And in the very same place... | think
+結城> … 同[おな]じ 曲[きょく] 。 しかも 、 同[おな]じ ところ で … 。 | ...The {同じ same} {曲 tune}. {しかも What's more}, at the {同じ#2 same} {ところ place}... | think
 * wait .8
 [xn2pianoroom mid] Misaki has stood up, and is brushing some dust off the lid of the piano with his sleeve.
 + xn2piano 170 204 128 back
 misaki 92 plain down,reach
 yuki 248 sweat wear=station
-結城> あの 、 お客様[きゃくさま] 。 今[いま] の 曲[きょく] です けど … 。 | Excuse me, sir. About that tune...
-三崎> ああ 、 すみません 。 十分[じゅっぷん] 、 過[す]ぎて=過ぎる いました=いる か 。 | Oh, I'm sorry. Have I had my ten minutes?
-結城> いえ 、 そう で は なくて 。 終[お]わって=終わる いない=いる ん です 。 | No, it isn't that. It's that it hasn't finished.
-三崎> … ええ 。 終[お]わって=終わる いません=いる ね 。 | ...No. It hasn't, has it?
+結城> あの 、 お客様[きゃくさま] 。 今[いま] の 曲[きょく] です けど … 。 | {あの Excuse me}, {お客様 sir}. (About) the {曲 tune} {今 just now}...
+三崎> ああ 、 すみません 。 十分[じゅっぷん] 、 過[す]ぎて=過ぎる いました=いる か 。 | {ああ Oh}, {すみません sorry}. Have (I) {過ぎて+いました gone over} the {十分 ten minutes}?
+結城> いえ 、 そう で は なくて 。 終[お]わって=終わる いない=いる ん です 。 | {いえ No}, {なくて not} {そう that}. (It) {終わって+いない isn't finished}.
+三崎> … ええ 。 終[お]わって=終わる いません=いる ね 。 | ...{ええ Right}. (It) {終わって+いません isn't finished}, is it?
 * sound arrive
 misaki offL by=walk
 * wait .6
 yuki tired
-結城> … 続[つづ]き が 気[き] に なって 、 掃除[そうじ] どころ じゃ ない 。 | ...I want to know how it goes on so badly, I can't even think about sweeping.
+結城> … 続[つづ]き が 気[き] に なって 、 掃除[そうじ] どころ じゃ ない 。 | ...The {続き rest} is {気 on} (my) mind, and (this) {じゃ+ない is no} {どころ time} for {掃除 sweeping}.
 * wait .5
 [xn2pianoroom mid cut=fade] The next morning. This time Yūki gets to Rin before she can run for it.
 * clock 7:24
@@ -94,41 +94,41 @@ yuki tired
 yuki 92 happy wear=station
 rin 248 sweat
 * mark morning
-?> 凛 | あ … 、 すみません 。 下手[へた] だ し 、 朝[あさ] から 、 うるさかった=うるさい です よ ね 。 | Oh... I'm sorry. I'm not very good, and it must be annoying so early in the morning. | 結城
-- right | いえ 、 続[つづ]き が 気[き] に なって 、 掃除[そうじ] が 手[て] に つかない ん です 。 | Not at all. I'm so curious about how it goes on that I can't get my sweeping done.
-- near | とんでもない 。 とても お上手[じょうず] です よ 。 | Not at all. You play very well. | … でも 、 いつも 、 途中[とちゅう] で 、 変[へん] な 顔[かお] を して ます よ ね 。 | ...But you always have a funny look on your face partway through.
-- wrong | お一人[ひとり] 、 十分[じゅっぷん] まで と なって います=いる ので 。 | It's ten minutes per person, you see. | はい … 。 もう 、 弾[ひ]きません=弾く 。 | I see... I won't play any more.
+?> 凛 | あ … 、 すみません 。 下手[へた] だ し 、 朝[あさ] から 、 うるさかった=うるさい です よ ね 。 | {あ Oh}... {すみません I'm sorry}. (I) {だ am} {下手 bad}, and (it) {うるさかった was noisy}, {朝+から so early in the morning}, wasn't it? | 結城
+- right | いえ 、 続[つづ]き が 気[き] に なって 、 掃除[そうじ] が 手[て] に つかない ん です 。 | {いえ No}, the {続き rest} is {気 on} (my) mind, and (I) {手+つかない can't focus on} the {掃除 sweeping}.
+- near | とんでもない 。 とても お上手[じょうず] です よ 。 | {とんでもない Not at all}. (You) {です are} {とても very} {お上手 good}. | … でも 、 いつも 、 途中[とちゅう] で 、 変[へん] な 顔[かお] を して ます よ ね 。 | ...{でも But} (you) {いつも always} {して+ます make} a {変 funny} {顔 face} {途中 partway through}, right?
+- wrong | お一人[ひとり] 、 十分[じゅっぷん] まで と なって います=いる ので 。 | {お一人 One person} (gets) {まで up to} {十分 ten minutes}, {ので so}... | はい … 。 もう 、 弾[ひ]きません=弾く 。 | {はい I see}... (I) {弾きません won't play} {もう anymore}.
 * wait .6
 [xn2pianoroom mid] Rin looks down at her own fingers. It takes her some time to find the words.
 + xn2piano 170 204 128 back
 yuki 92 plain wear=station
 rin 248 plain
-結城> あの 、 最後[さいご] の 一音[いちおん] は 、 どう なる ん です か 。 | Um, what happens on the last note?
-凛> 続[つづ]き は … 、 知[し]らない ん です 。 ここ まで しか 、 教[おし]わって=教わる なくて 。 | I don't know... how it goes on. I was only ever taught this much.
+結城> あの 、 最後[さいご] の 一音[いちおん] は 、 どう なる ん です か 。 | {あの Um}, {どう what} {なる happens} on the {最後 last} {一音 note}?
+凛> 続[つづ]き は … 、 知[し]らない ん です 。 ここ まで しか 、 教[おし]わって=教わる なくて 。 | The {続き rest}... (I) {知らない don't know} (it). {しか Only} {教わって learned} {ここ+まで up to here}.
 * wait 1
-% 最後[さいご] まで 弾[ひ]かない=弾く こと | Please Don't Play to the End
+% 最後[さいご] まで 弾[ひ]かない=弾く こと | Don't Play to the End
 [tabletop close] A notice, its corners gone brown. "To anybody who plays: you're all welcome. Ten minutes each, please. Don't play to the end."
 + xn2pianonotice 170 106 160
 * mark notice
 * sound paper
 * wait 1.5
-結城> 「 最後[さいご] まで 弾[ひ]かない=弾く こと 」 … ？ こんな きまり 、 聞[き]いた=聞く こと が ない 。 | "Please don't play to the end"...? I've never heard of a rule like that. | off
-結城> 駅長[えきちょう] の 字[じ] でも ない し 、 会社[かいしゃ] の 紙[かみ] でも ない 。 … だれ が 、 貼[は]った=貼る ん だろう 。 | It isn't the stationmaster's writing, and it isn't on company paper. ...Who put it up? | off
+結城> 「 最後[さいご] まで 弾[ひ]かない=弾く こと 」 … ？ こんな きまり 、 聞[き]いた=聞く こと が ない 。 | "{弾かない+こと Don't play} {最後+まで to the end}"...? (I) have {ない never} {聞いた heard} of a {きまり rule} {こんな like this}. | off
+結城> 駅長[えきちょう] の 字[じ] でも ない し 、 会社[かいしゃ] の 紙[かみ] でも ない 。 … だれ が 、 貼[は]った=貼る ん だろう 。 | (It) {ない is neither} the {駅長 stationmaster's} {字 handwriting} nor {会社 company} {紙 paper}. ...{だれ Who} {貼った posted} (it)? | off
 * wait .8
 [office mid cut=wipe] The station office. The stationmaster is drinking something hot, and looks as if he has all the time in the world.
 goro 92 plain wear=station hold=papercuphot,r
 yuki 248 puzzled wear=station
-結城> 駅長[えきちょう] 。 待合室[まちあいしつ] の ピアノ って 、 だれ が 置[お]いた=置く ん です か 。 | Sir, who put that piano in the waiting room?
-駅長> さあ 。 私[わたし] が 来[き]た=来る とき に は 、 もう あった なあ 。 | I couldn't say. It was already there when I came.
-結城> じゃあ 、 あの 紙[かみ] は ？ | What about the notice?
-駅長> あれ も 、 もう あった 。 | That was already there, too.
-結城> … だれ が 決[き]めた=決める か も わからない=分かる きまり を 、 何年[なんねん] も 守[まも]って いる ん です か 。 | ...So we've been keeping a rule for years, and nobody knows who made it?
-駅長> 守[まも]って いて=いる 、 困[こま]った=困る 人[ひと] は 、 いない=いる から ねえ 。 | Well, it's never done anybody any harm.
+結城> 駅長[えきちょう] 。 待合室[まちあいしつ] の ピアノ って 、 だれ が 置[お]いた=置く ん です か 。 | {駅長 Sir}. {だれ Who} {置いた put} the {ピアノ piano} in the {待合室 waiting room}?
+駅長> さあ 。 私[わたし] が 来[き]た=来る とき に は 、 もう あった なあ 。 | {さあ Who knows}? (It) {あった was} {もう already} (there) when {私 I} {来た came}.
+結城> じゃあ 、 あの 紙[かみ] は ？ | {じゃあ Then} (what about) {あの that} {紙 notice}?
+駅長> あれ も 、 もう あった 。 | {あれ That} {あった was} {もう already} (there), {も too}.
+結城> … だれ が 決[き]めた=決める か も わからない=分かる きまり を 、 何年[なんねん] も 守[まも]って いる ん です か 。 | ...{守って+いる Keeping} a {きまり rule} for {何年+も years}, when (we) {わからない don't know} {だれ who} {決めた made} (it)?
+駅長> 守[まも]って いて=いる 、 困[こま]った=困る 人[ひと] は 、 いない=いる から ねえ 。 | {人+いない Nobody} has been {困った troubled} by {守って+いて keeping} (it), {から you see}.
 goro happy
-駅長> そう いえば 、 一度[いちど] だけ 、 弾[ひ]いた=弾く こと が ある よ 。 指[ゆび] 一本[いっぽん] で ね 。 五時[ごじ] 四十分[よんじゅっぷん] の 先生[せんせい] が 、 隣[となり] で 笑[わら]って=笑う いた=いる っけ 。 | Come to think of it, I did play it once. With one finger. The five-forty teacher was next to me, laughing.
+駅長> そう いえば 、 一度[いちど] だけ 、 弾[ひ]いた=弾く こと が ある よ 。 指[ゆび] 一本[いっぽん] で ね 。 五時[ごじ] 四十分[よんじゅっぷん] の 先生[せんせい] が 、 隣[となり] で 笑[わら]って=笑う いた=いる っけ 。 | {そう+いえば Come to think of it}, (I) have {弾いた played} (it) {一度+だけ just once}. With {一本 one} {指 finger}. The {五時+四十分 five-forty} {先生 teacher} {笑って+いた was laughing} {隣 alongside}.
 yuki shock
-結城> 五時[ごじ] 四十分[よんじゅっぷん] の … 、 先生[せんせい] ？ | The five-forty... teacher?
-駅長> うん 。 … はて 、 何[なん] と いう 名前[なまえ] だった か なあ 。 | That's right. ...Now, what was her name?
+結城> 五時[ごじ] 四十分[よんじゅっぷん] の … 、 先生[せんせい] ？ | The {五時+四十分 five-forty}... {先生 teacher}?
+駅長> うん 。 … はて 、 何[なん] と いう 名前[なまえ] だった か なあ 。 | {うん Yeah}. ...{はて Now}, {何 what} {だった was} (her) {名前 name}?
 * wait .8
 [xn2pianoroomrain wide cut=wipe] That evening. Rin and Misaki are both in the waiting room, at opposite ends, pretending that the piano isn't there.
 * clock 17:45
@@ -139,12 +139,12 @@ rin 60 plain
 misaki 280 plain
 * wait 1
 * mark train
-凛> … どうぞ 。 | ...Go ahead.
-三崎> いえ 、 どうぞ 。 私[わたし] は 、 電車[でんしゃ] を 待[ま]って=待つ いる だけ です から 。 | No, please. I'm only waiting for my train.
+凛> … どうぞ 。 | ...{どうぞ Go ahead}.
+三崎> いえ 、 どうぞ 。 私[わたし] は 、 電車[でんしゃ] を 待[ま]って=待つ いる だけ です から 。 | {いえ No}, {どうぞ go ahead}. {私 I} {です am} {だけ only} {待って+いる waiting for} the {電車 train}.
 * sound arrive
 * wait .6
-凛> … 来[き]ました=来る けど 、 電車[でんしゃ] 。 | ...There's your train.
-三崎> … 次[つぎ] の を 、 待[ま]って=待つ いる ん です 。 | ...I'm waiting for the next one.
+凛> … 来[き]ました=来る けど 、 電車[でんしゃ] 。 | ...(It) {来ました came}, {けど though}. The {電車 train}.
+三崎> … 次[つぎ] の を 、 待[ま]って=待つ いる ん です 。 | ...(I) {です am} {待って+いる waiting for} the {次 next one}.
 * wait .6
 [xn2pianoroomrain mid] Misaki has reached out and touched one of the keys, just one, without sitting down.
 + xn2piano 170 204 128 back
@@ -153,30 +153,30 @@ rin 248 puzzled
 * sound piano-note
 * wait 1
 rin shock
-凛> その 出[で]だし=出す … 。 もしかして 、 「 続[つづ]き は 、 また 明日[あした] 」 … ？ | The way it starts... Don't tell me: "We'll do the rest tomorrow"...?
+凛> その 出[で]だし=出す … 。 もしかして 、 「 続[つづ]き は 、 また 明日[あした] 」 … ？ | {その That} {出だし opening}... {もしかして Could it be}, "(We'll do) the {続き rest} {明日 tomorrow}"...?
 * wait .8
 misaki shock
-三崎> … 藤代[ふじしろ]先生[せんせい] を 、 ご存[ぞん]じ な ん です か 。 | ...You know Mrs. Fujishiro?
+三崎> … 藤代[ふじしろ]先生[せんせい] を 、 ご存[ぞん]じ な ん です か 。 | ...Do (you) {ご存じ know} {藤代先生 Mrs. Fujishiro}?
 * sound heartbeat
 * wait .8
 [xn2pianoroomrain mid] The two of them have sat down side by side, a polite distance apart, and forgotten about it.
 + xn2piano 170 204 128 back
 misaki 92 happy
 rin 248 happy
-凛> 五年前[ごねんまえ] です 。 ここ で 電車[でんしゃ] を 待[ま]って=待つ いたら=いる 、 「 十分[じゅっぷん] だけ 、 弾[ひ]いて=弾く みない=見る ？ 」 って 。 | It was five years ago. I was waiting for my train, and she said, "Would you like to have a go, just for ten minutes?"
-三崎> 私[わたし] は 、 二十年前[にじゅうねんまえ] です 。 同[おな]じ いす で 、 同[おな]じ 曲[きょく] を 。 | For me it was twenty years ago. On the same stool, with the same tune.
-凛> え … 。 先生[せんせい] の 生徒[せいと] って 、 私[わたし] だけ だ と 思[おも]って=思う ました 。 | What...? I thought I was her only student.
-三崎> 私[わたし] も です 。 … 二十年[にじゅうねん] 、 ずっと 。 | So did I. ...For twenty years.
+凛> 五年前[ごねんまえ] です 。 ここ で 電車[でんしゃ] を 待[ま]って=待つ いたら=いる 、 「 十分[じゅっぷん] だけ 、 弾[ひ]いて=弾く みない=見る ？ 」 って 。 | {五年前 Five years ago}. (I) was {待って+いたら waiting for} the {電車 train} {ここ here}, and (she) {って said}, "{弾いて+みない Want to try playing}, {十分+だけ just for ten minutes}?"
+三崎> 私[わたし] は 、 二十年前[にじゅうねんまえ] です 。 同[おな]じ いす で 、 同[おな]じ 曲[きょく] を 。 | {私 For me}, {二十年前 twenty years ago}. On the {同じ same} {いす stool}, the {同じ#2 same} {曲 tune}.
+凛> え … 。 先生[せんせい] の 生徒[せいと] って 、 私[わたし] だけ だ と 思[おも]って=思う ました 。 | {え What}...? (I) {思って+ました thought} {私 I} {だ was} the {先生 teacher's} {だけ only} {生徒 student}.
+三崎> 私[わたし] も です 。 … 二十年[にじゅうねん] 、 ずっと 。 | {私 Me} {も too}. ...{二十年 Twenty years}, {ずっと the whole time}.
 * wait .8
-凛> 間違[まちが]えて=間違える も 、 「 今[いま] の 音[おと] も 、 すてき ね 」 って 、 言[い]って くれました=くれる よ ね 。 | When you got something wrong, she'd say, "Oh, that's a lovely note, too." Didn't she?
-三崎> ええ 。 一度[いちど] も 、 直[なお]された=直す こと が ありません 。 | Yes. She never corrected me, not even once.
-凛> … だから 、 二人[ふたり] とも 、 こんな に 下手[へた] な ん です ね 。 | ...So that's why we're both so bad at it.
-三崎> お互[たが]い 、 上達[じょうたつ] しません=する でした ね 。 | Neither of us has improved one bit, have we?
+凛> 間違[まちが]えて=間違える も 、 「 今[いま] の 音[おと] も 、 すてき ね 」 って 、 言[い]って くれました=くれる よ ね 。 | Even after a {間違えて mistake}, (she) would {言って+くれました say}, "{今 That} {音 note} (is) {すてき lovely}, {も#2 too}," right?
+三崎> ええ 。 一度[いちど] も 、 直[なお]された=直す こと が ありません 。 | {ええ Yes}. (I) was {一度+も+ありません never once} {直された corrected}.
+凛> … だから 、 二人[ふたり] とも 、 こんな に 下手[へた] な ん です ね 。 | ...{だから That's why} {二人+とも both} (of us) {です are} {こんな this} {下手 bad} (at it).
+三崎> お互[たが]い 、 上達[じょうたつ] しません=する でした ね 。 | {お互い+しません+でした Neither of us} {上達 improved}, did we?
 * wait .6
 ?? 二人[ふたり] が 、 同[おな]じ ところ で 弾[ひ]く の を やめる の は 、 なぜ です か 。 | 二人[ふたり] とも 、 先生[せんせい] に そこ まで しか 習[なら]って=習う いない=いる から です 。 | 二人[ふたり] とも 、 電車[でんしゃ] の 時間[じかん] を 気[き] に して いる から です 。 | 二人[ふたり] とも 、 駅[えき] の 決[き]まり=決まる を 守[まも]って いる から です 。
 = morning | The same teacher, the same ten minutes, the same promise: the rest tomorrow. Neither of them knew about the other. | Why do they both stop playing in the same place?
 ^ 藤代[ふじしろ]先生[せんせい] は 、 いつも 、 最後[さいご] の 一音[いちおん] の 前[まえ] で 止[と]めて 、 「 続[つづ]き は 、 また 明日[あした] 」 と 言[い]って いました 。 だから 、 二人[ふたり] とも 、 終[お]わり を 知[し]りません 。
-% 続[つづ]き は 、 また 明日[あした] | We'll Do the Rest Tomorrow
+% 続[つづ]き は 、 また 明日[あした] | The Rest, Tomorrow
 [xn2pianoroom wide] Later. The sky has cleared. Yūki has come in with the broom, and is sweeping the same square meter for the fourth time so as not to miss anything.
 * noise none
 + xn2piano 170 152 100 back
@@ -184,18 +184,18 @@ rin 248 happy
 misaki 70 plain
 rin 170 plain
 yuki 290 happy wear=station hold=xn2broom,r
-凛> ある 日[ひ] 、 急[きゅう] に 来[こ]なく=来る なって 、 それ きり です 。 「 続[つづ]き は 、 また 明日[あした] 」 って 、 言[い]った=言う まま 。 | Then one day she stopped coming, and that was that. She'd said, "We'll do the rest tomorrow."
-三崎> … そう でした か 。 | ...I see.
+凛> ある 日[ひ] 、 急[きゅう] に 来[こ]なく=来る なって 、 それ きり です 。 「 続[つづ]き は 、 また 明日[あした] 」 って 、 言[い]った=言う まま 。 | {ある One} {日 day} (she) {急 suddenly} {来なく+なって stopped coming}, and {それ+きり that was that}. {まま After} {言った saying}, "(We'll do) the {続き rest} {明日 tomorrow}."
+三崎> … そう でした か 。 | ...{そう+でした+か I see}.
 * wait .8
 [xn2pianoroom mid] Misaki has one hand on the piano, and doesn't seem to have noticed.
 + xn2piano 170 204 128 back
 misaki 92 plain down,point
 rin 248 sad
 * mark watch
-?> 三崎 | まあ 、 続[つづ]き を 知[し]らない まま でも 、 別[べつ] に 、 困[こま]る こと は ありません けど ね 。 | Well, it isn't as though not knowing how it goes on does us any harm. | 凛
-- right | 困[こま]らない=困る のに 、 二十年[にじゅうねん] も 、 ここ で 弾[ひ]いて=弾く いる ん です か 。 | It does no harm, and yet you've been playing it here for twenty years?
-- near | インターネット で 探[さが]せば=探す 、 出[で]て=出る くる かも 。 | Maybe we could find it on the internet. | 曲[きょく] の 名前[なまえ] を 、 ご存[ぞん]じ です か 。 … 私[わたし] も 、 知[し]らない ん です 。 | Do you know what it's called? ...Neither do I.
-- wrong | そう です ね 。 ただ の 、 短[みじか]い 曲[きょく] です し 。 | You're right. It's only a short tune, after all. | … ええ 。 ただ の 、 短[みじか]い 曲[きょく] です 。 | ...Yes. It's only a short tune.
+?> 三崎 | まあ 、 続[つづ]き を 知[し]らない まま でも 、 別[べつ] に 、 困[こま]る こと は ありません けど ね 。 | {まあ Well}, even {知らない not knowing} the {続き rest}, (it) {ありません isn't} {別 particularly} a {困る problem}, {けど though}. | 凛
+- right | 困[こま]らない=困る のに 、 二十年[にじゅうねん] も 、 ここ で 弾[ひ]いて=弾く いる ん です か 。 | {のに Even though} (it's) {困らない no problem}, (you) have been {弾いて+いる playing} {ここ here} for {二十年+も twenty whole years}?
+- near | インターネット で 探[さが]せば=探す 、 出[で]て=出る くる かも 。 | If (we) {探せば search} the {インターネット internet}, (it) {かも might} {出て+くる turn up}. | 曲[きょく] の 名前[なまえ] を 、 ご存[ぞん]じ です か 。 … 私[わたし] も 、 知[し]らない ん です 。 | Do (you) {ご存じ know} the {名前 name} of the {曲 tune}? ...{私 I} {知らない don't know} (it), {も either}.
+- wrong | そう です ね 。 ただ の 、 短[みじか]い 曲[きょく] です し 。 | {そう+です+ね That's true}. (It) {です#2 is} {ただ only} a {短い short} {曲 tune}, {し after all}. | … ええ 。 ただ の 、 短[みじか]い 曲[きょく] です 。 | ...{ええ Yes}. (It) {です is} {ただ only} a {短い short} {曲 tune}.
 &= good | 四本[よんほん] の 手[て] | Four Hands | 困らないのに、二十年も is a very gentle way of saying: I don't believe you. I don't believe me, either.
 ^ 三崎[みさき]さん は 、 「 困[こま]らない 」 と 言[い]いました が 、 二十年[にじゅうねん] も 弾[ひ]き続[つづ]けて います 。 凛[りん]さん は 、 言葉[ことば] で は なく 、 行動[こうどう] の ほう を 見[み]て 、 本当[ほんとう] の 気持[きも]ち に 気[き]がつきました 。
 [xn2pianoroom wide] Misaki and Rin are sitting at the piano together, with their backs to us. There's hardly room for both of them.
@@ -208,14 +208,14 @@ yuki 300 happy wear=station
 * wait 5
 結城> … 。 | ...
 * wait 1
-結城> … やっぱり 、 弾[ひ]きかけ の まま な ん です ね 。 | ...So it still gets left half played.
+結城> … やっぱり 、 弾[ひ]きかけ の まま な ん です ね 。 | ...(It) {です is} {やっぱり still} {まま left} {弾きかけ half played}, isn't it?
 &= oops | ただ の 短[みじか]い 曲[きょく] | Only a Short Tune | 困ることはありませんけどね was waiting to be contradicted. Agreeing was the one thing that ended the conversation.
 ^ 三崎[みさき]さん は 、 「 困[こま]らない 」 と 言[い]いながら 、 続[つづ]き が 気[き] に なって いました 。 「 でも 、 ずっと 弾[ひ]いて います よ ね 」 と 言[い]って ほしかった の かもしれません 。
 [xn2pianoroom wide] Nobody's left in the waiting room but Yūki, the broom and the piano.
 + xn2piano 170 152 100 back
 + xn2stool 170 194 100 back
 yuki 280 sad wear=station hold=xn2broom,r
-結城> … 二人[ふたり] とも 、 別[べつ] の 車両[しゃりょう] に 、 乗[の]って=乗る いった=行く 。 | ...They got into different cars.
+結城> … 二人[ふたり] とも 、 別[べつ] の 車両[しゃりょう] に 、 乗[の]って=乗る いった=行く 。 | ...{二人+とも Both} (of them) {乗って+いった got into} {別 different} {車両 cars}.
 * wait 1
 &= always
 % 最後[さいご] の 二音[におん] | The Last Two Notes
@@ -227,7 +227,7 @@ yuki 280 sad wear=station hold=xn2broom,r
 yuki 60 tired wear=station
 * sound switch-off
 * wait .6
-結城> お疲[つか]れさま 。 … 続[つづ]き は 、 また 明日[あした] 。 | Good night, then. ...We'll do the rest tomorrow.
+結城> お疲[つか]れさま 。 … 続[つづ]き は 、 また 明日[あした] 。 | {お疲れさま Good work}. ...(We'll do) the {続き rest} {明日 tomorrow}.
 yuki offL by=walk
 * sound door-close
 * wait 1.5
@@ -239,7 +239,7 @@ yuki offL by=walk
 yuki C shock wear=station
 * sound heartbeat
 * wait .8
-結城> … 今[いま] の … 、 続[つづ]き … ！ | ...That was... That was the rest of it...!
+結城> … 今[いま] の … 、 続[つづ]き … ！ | ...{今 Just now}... (that was) the {続き rest}...!
 * sound running
 * sound door-open
 * sound switch-on
@@ -250,9 +250,9 @@ yuki C shock wear=station
 + xn2notebook 200 50 60
 yuki 108 shock down,reach wear=station from=left by=run
 * wait .8
-結城> だれ も 、 いない=いる … 。 いす が 、 まだ 、 温[あたた]かい 。 | Nobody... The stool's still warm.
+結城> だれ も 、 いない=いる … 。 いす が 、 まだ 、 温[あたた]かい 。 | {だれ+も+いない Nobody's here}... The {いす stool} is {まだ still} {温かい warm}.
 * wait .6
-結城> … あれ 。 いす の 高[たか]さ が 、 変[か]わって=変わる いる 。 こんな に 低[ひく]く=低い したら=する 、 大人[おとな] は 弾[ひ]けない のに 。 | ...Hang on. Somebody's changed the height. No grown-up could play with the stool as low as this.
+結城> … あれ 。 いす の 高[たか]さ が 、 変[か]わって=変わる いる 。 こんな に 低[ひく]く=低い したら=する 、 大人[おとな] は 弾[ひ]けない のに 。 | ...{あれ Huh}? The {高さ height} of the {いす stool} {変わって+いる has changed}. {大人 Adults} {弾けない can't play} with (it) {したら set} {こんな this} {低く low}.
 * sound heartbeat
 * wait 1
 [tabletop close] The notebook, open. On the left: "May 7. Waiting for the 5:40. We'll do the rest tomorrow." On the right, only the date, May 8, and a row of dots.
@@ -260,17 +260,17 @@ yuki 108 shock down,reach wear=station from=left by=run
 * mark book
 * sound page-turn
 * wait 2
-&= next | 低[ひく]い いす | The Small Stool
+&= next | 低[ひく]い いす | The Low Stool
 [xn2pianoroom mid] Noa, who is seven, is hiding behind a book that's much too small to hide behind.
 + xn2piano 170 204 128 back
 noa 170 sweat hold=book,both
 * wait .6
-ノア> … 弾[ひ]いて=弾く ません 。 まだ 、 何[なに]も 聞[き]かれて=聞く ない けど 、 弾[ひ]いて=弾く ません 。 | ...I didn't play it. I know you haven't asked me yet, but I didn't.
+ノア> … 弾[ひ]いて=弾く ません 。 まだ 、 何[なに]も 聞[き]かれて=聞く ない けど 、 弾[ひ]いて=弾く ません 。 | ...(I) {弾いて+ません didn't play}. {聞かれて+ない Haven't been asked} {何も anything} {まだ yet}, {けど but} (I) {弾いて#2+ません#2 didn't play}.
 ? 藤代[ふじしろ]先生[せんせい] は 、 なぜ 「 続[つづ]き は 、 また 明日[あした] 」 と 言[い]って いた=いる の だ と 考[かんが]えられます=考える か 。 | 次[つぎ] の 日[ひ] も 、 また 来[き]て=来る ほしかった から です 。 | 先生[せんせい] も 、 曲[きょく] の 終[お]わり を 知[し]らなかった=知る から です 。 | 一日[いちにち] で 全部[ぜんぶ] 教[おし]える と 、 お金[かね] が かかる から です 。
-= notice | Who would put up a notice that says "please don't play to the end"? Somebody who didn't want it to be over. | Why might Mrs. Fujishiro have said, "We'll do the rest tomorrow"?
+= notice | Who would put up a notice that says "don't play to the end"? Somebody who didn't want it to be over. | Why might Mrs. Fujishiro have said, "We'll do the rest tomorrow"?
 ^ 曲[きょく] が 終[お]わらなければ 、 また 会[あ]う 理由[りゆう] が できます 。 「 最後[さいご] まで 弾[ひ]かない こと 」 と いう 紙[かみ] も 、 先生[せんせい] が 貼[は]った の かもしれません 。
 ? 三崎[みさき]さん が 、 来[き]た=来る 電車[でんしゃ] に 乗[の]らなかった=乗る の は 、 なぜ です か 。 | 本当[ほんとう] は 、 ピアノ を 弾[ひ]きたかった=弾く から です 。 | 自分[じぶん] の 家[いえ] と は 、 反対[はんたい] の 方向[ほうこう] だった から です 。 | 雨[あめ] が やむ の を 、 待[ま]ちたかった=待つ から です 。
-= train | "I'm only waiting for my train." The train came. "I'm waiting for the next one." | Why didn't Misaki get on the train when it came?
+= train | "I am only waiting for the train." The train came. "I am waiting for the next one." | Why didn't Misaki get on the train when it came?
 ^ 三崎[みさき]さん は 、 「 電車[でんしゃ] を 待[ま]って いる だけ だ 」 と 言[い]いました 。 でも 、 電車[でんしゃ] が 来[き]て も 乗[の]りません でした 。 ピアノ の そば に いたい の に 、 言[い]えなかった の です 。
 ? 夜[よる] 、 ピアノ を 弾[ひ]いた=弾く の は 、 どんな 人[ひと] だ と 考[かんが]えられます=考える か 。 | 曲[きょく] の 終[お]わり を 知[し]って=知る いる 、 背[せ] の 低[ひく]い 人[ひと] です 。 | 曲[きょく] の 終[お]わり を 知[し]らない 、 背[せ] の 高[たか]い 人[ひと] です 。 | ピアノ を 直[なお]し=直す に 来[き]た=来る 、 駅[えき] の 人[ひと] です 。
 = book | It wasn't Rin and it wasn't Misaki: they don't know the ending. And the stool had been wound right down. | What can you tell about whoever played the piano that night?
