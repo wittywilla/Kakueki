@@ -1,6 +1,6 @@
 // Props and places for five N5 series: Snow Day, Sun Day; The Little Zoo Next Door; Can You Swim?; Where's My Right?; One Photo Left.
 // Same form as anime-sets.js, which joins them in. Anything that stands on the floor has the floor at y = 0. All original.
-import { K, W, M, p, o, b } from './manga-props.js';
+import { K, W, M, p, o, b } from './manga-props.js'; import { bent } from './art.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join(''), flat = (x, y, w, h, f, more = '') => `<rect x="${x}" y="${y}" width="${w}" height="${h}" fill="${f}" ${more}/>`;
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
 const at = (x, y, k, s, turn = 0) => `<g transform="translate(${x} ${y})${turn ? ` rotate(${turn})` : ''} scale(${k})">${s}</g>`;
@@ -159,7 +159,7 @@ const puff = (x, y, k = 1) => at(x, y, k, p('M-22 6q-9-1-7-8q2-6 9-5q3-9 13-8q9 
 const tree = (x, y, k, c = '#8CC57A') => at(x, y, k, p('M-7 0q3-30 0-52h14q-3 22 1 52z', '#9C7558', 2) + o(0, -74, 34, 30, c, 2.2) + L('M-14-82q6-7 13-3M6-66q7-5 12 1', 1.6, '#4F8F55'));
 const lane = (g, e) => flat(-60, 153, 460, 110, g) + L('M-60 153H400', 2.2) + many(9, i => L(`M${-30 + i * 46} ${166 + (i * 11) % 26}h12`, 1.4, e));
 const board = (x, y, w, t, size = 11, c = '#FFF6DA') => b(x - w / 2, y, w, size * 1.9, c, 2, 2.2) + say(x, y + size * 1.32, size, t);
-const gateway = () => all('#DFF1FA') + puff(70, 4) + puff(310, -14, .8) + tree(6, 154, 1.1) + tree(330, 154, 1.25, '#7DBB74') + bush(66, 153, .9) + bush(290, 153, 1) + b(104, 38, 12, 115, '#D9805A', 1, 2.4) + b(226, 38, 12, 115, '#D9805A', 1, 2.4) + p('M88 44q84-32 166 0v-26q-82-32-166 0z', '#8BC7B5', 2.6) + say(171, 26, 15, 'どうぶつえん');
+const gateway = () => all('#DFF1FA') + puff(70, 4) + puff(310, -14, .8) + tree(6, 154, 1.1) + tree(330, 154, 1.25, '#7DBB74') + bush(66, 153, .9) + bush(290, 153, 1) + b(104, 38, 12, 115, '#D9805A', 1, 2.4) + b(226, 38, 12, 115, '#D9805A', 1, 2.4) + p('M88 44q84-32 166 0v-26q-82-32-166 0z', '#8BC7B5', 2.6) + bent(171, 20.5, 16, 'どうぶつえん', { drop: 16, half: 83, gap: 1.35, fill: K });
 // The entrance, with a ticket window exactly as wide as one robot.
 N5C_PLACES.xn5czoogate = wide => wide ? gateway() + lane('#EBDDBF', '#CDB88E') : near(gateway()) + flat(-60, 190, 460, 60, '#EBDDBF') + L('M-60 190H400', 2);
 add('xn5cbooth', b(-50, -60, 100, 60, '#F2B8A0', 1, 2.6) + b(-56, -66, 112, 9, '#FFF6DA', 1, 2.2) + b(-34, -48, 68, 34, '#FFFDF2', 1, 1.8) + say(0, -35, 8.5, 'おとな 300円') + say(0, -21, 8.5, 'こども 100円'), [58, 68]);
