@@ -82,20 +82,20 @@
 + n1boxes 262 152 120 back
 mei 120 plain hold=paper,both
 * wait 1.8
-月島> 棚[たな] 、 空[から] 。 机[つくえ] 、 空[から] 。 … 備考[びこう] 、 特[とく] に なし 。 | Shelves, empty. Desk, empty. ...Remarks: none. | think
+月島> 棚[たな] 、 空[から] 。 机[つくえ] 、 空[から] 。 … 備考[びこう] 、 特[とく] に なし 。 | Shelves, empty. Desk, empty. ...Remarks, nothing in particular. | think
 * mark remarks
 * wait 1.2
 mei sad
-月島> … 嘘[うそ] だ 。 | ...That's a lie. | think
+月島> … 嘘[うそ] だ 。 | ...A lie. | think
 * wait 1.4
 [n1barelib mid] Director Sasaki has come to see the empty room. He looks at it for some time.
 * clock none
 * noise none
 boss 92 plain
 mei 250 plain
-佐々木> 明日[あした] の 朝[あさ] 、 鍵[かぎ] を 返[かえ]して=返す もらう 。 … ご苦労[くろう] だった=です 。 | I'll need the key back tomorrow morning. ...You've worked hard.
-月島> 一[ひと]つ だけ 、 廃棄[はいき] できない=できる もの が あります=ある 。 | There's just one thing I can't throw out.
-佐々木> 何[なん] だ 。 | What's that?
+佐々木> 明日[あした] の 朝[あさ] 、 鍵[かぎ] を 返[かえ]して=返す もらう 。 … ご苦労[くろう] だった=です 。 | Tomorrow morning, (I) will have the key back. ...Good work.
+月島> 一[ひと]つ だけ 、 廃棄[はいき] できない=できる もの が あります=ある 。 | There's just one thing that can't be thrown out.
+佐々木> 何[なん] だ 。 | What is (it)?
 mei happy
 月島> 窓[まど] です 。 | The window.
 boss smug
@@ -108,9 +108,9 @@ boss smug
 + tea 150 138 44
 + tea 188 138 44
 * wait 1.6
-月島> 日曜[にちよう] は 、 霧[きり] で 、 行[い]けなかった 。 | We couldn't go on Sunday. There was too much fog. | think
+月島> 日曜[にちよう] は 、 霧[きり] で 、 行[い]けなかった 。 | On Sunday, (we) couldn't go because of fog. | think
 * wait 1
-月島> 二時[にじ] 。 … 一分[いっぷん] 。 … 二分[にふん] 。 | Two o'clock. ...One minute past. ...Two. | think
+月島> 二時[にじ] 。 … 一分[いっぷん] 。 … 二分[にふん] 。 | Two o'clock. ...One minute. ...Two minutes. | think
 * wait 2
 月島> ミケ も 、 いない=いる 。 | Mike isn't here, either. | think
 * mark nobody
@@ -121,13 +121,13 @@ boss smug
 + doorway 92 250 150 back
 boss 92 puzzled
 mei 250 shock
-佐々木> 月島[つきしま] くん 。 … 源[げん] さん の 部屋[へや] に 、 電話[でんわ] が つながらない 。 | Tsukishima. ...I can't get through to Gen's apartment.
+佐々木> 月島[つきしま] くん 。 … 源[げん] さん の 部屋[へや] に 、 電話[でんわ] が つながらない 。 | Tsukishima. ...The phone won't connect to Gen's room.
 mei sad
 * wait .8
 月島> … 行[い]きましょう=行く 。 | ...Let's go.
 * sound running
 * wait 1
-[room wide cut=fade] Gen's apartment. Nobody's home. The wall is as full of notes as ever, with one new red one on top. Two cushions are out on the floor.
+[room wide cut=fade] The apartment with all the notes. Nobody's home. The wall is as full as ever, with one new red note on top. Two cushions are out on the floor.
 * clock 14:25
 * noise none
 + cushion 52 184 70 back
@@ -137,10 +137,10 @@ mei sad
 mei 232 shock
 boss 298 puzzled
 * wait 1.6
-佐々木> … 座布団[ざぶとん] が 、 二[ふた]つ 、 出[だ]して=出す ある 。 | ...He's left two cushions out.
+佐々木> … 座布団[ざぶとん] が 、 二[ふた]つ 、 出[だ]して=出す ある 。 | ...Two cushions have been put out.
 mei plain
-月島> 写真[しゃしん] が 、 ない 。 … 持[も]って=持つ 行[い]った=行く ん だ 。 | The photo's gone. ...He's taken it with him. | think
-月島> ガス の メモ も 、 薬[くすり] の メモ も 、 その まま 。 … 帰[かえ]って=帰る 来[く]る 人[ひと] の 部屋[へや] だ 。 | The gas note, the pills note: all still up. ...This is the room of somebody who means to come back. | think
+月島> 写真[しゃしん] が 、 ない 。 … 持[も]って=持つ 行[い]った=行く ん だ 。 | The photo is gone. ...(He) took (it with him). | think
+月島> ガス の メモ も 、 薬[くすり] の メモ も 、 その まま 。 … 帰[かえ]って=帰る 来[く]る 人[ひと] の 部屋[へや] だ 。 | The gas note and the medicine note, just as they were. ...The room of somebody who's coming back. | think
 * mark photo
 * wait 1.4
 [tone close] The new note, in red.
@@ -148,30 +148,30 @@ mei plain
 * noise none
 + n1rednote 170 100 150
 * wait 1.6
-月島> 満月[まんげつ] 。 零時[れいじ] 、 十三分[じゅうさんぷん] 。 … 今夜[こんや] だ 。 | Full moon. Thirteen minutes past midnight. ...That's tonight. | think
+月島> 満月[まんげつ] 。 零時[れいじ] 、 十三分[じゅうさんぷん] 。 … 今夜[こんや] だ 。 | Full moon. Thirteen minutes past midnight. ...Tonight. | think
 * wait 1.4
 [room mid] Sasaki already has his phone out. His voice is steady. His hand isn't.
 * noise none
 boss 250 plain down,hold hold=phone,r
 mei 92 plain
-佐々木> 警察[けいさつ] に は 、 私[わたし] から 連絡[れんらく] する 。 | I'll call the police.
-?> 佐々木 | 行[い]き先[さき] の こと で 、 何[なに] か 、 思[おも]い当[あ]たる こと は 。 | Do you have any idea where he might have gone? | 月島
-- right | 心当[こころあ]たり が あります=ある 。 湖[みずうみ] の 駅[えき] です 。 | I have a good idea. The station in the lake.
-- near | 心残[こころのこ]り が あります=ある 。 湖[みずうみ] の 駅[えき] です 。 | I have a deep regret. The station in the lake. | … それ は 、 源[げん] さん の ほう だろう 。 だが 、 行[い]き先[さき] は 、 よく 分[わ]かった=分かる 。 | ...That's Gen, surely. But I see where you mean.
-- wrong | たい焼[や]き屋[や] さん でしょう か 。 | The taiyaki stall, maybe? | もう 、 電話[でんわ] した=する 。 谷[たに] さん も 、 店[みせ] を 閉[し]めて=閉める 、 探[さが]して=探す くれて=くれる いる 。 | I already called them. Ms. Tani's closed the stall, and she's out looking, too.
+佐々木> 警察[けいさつ] に は 、 私[わたし] から 連絡[れんらく] する 。 | I'll contact the police.
+?> 佐々木 | 行[い]き先[さき] の こと で 、 何[なに] か 、 思[おも]い当[あ]たる こと は 。 | Does anything come to mind about where (he) went? | 月島
+- right | 心当[こころあ]たり が あります=ある 。 湖[みずうみ] の 駅[えき] です 。 | (I) have an idea. The station in the lake.
+- near | 心残[こころのこ]り が あります=ある 。 湖[みずうみ] の 駅[えき] です 。 | (I) have a lingering regret. The station in the lake. | … それ は 、 源[げん] さん の ほう だろう 。 だが 、 行[い]き先[さき] は 、 よく 分[わ]かった=分かる 。 | ...That would be Gen. But (I) understand the destination well.
+- wrong | たい焼[や]き屋[や] さん でしょう か 。 | The taiyaki shop, maybe? | もう 、 電話[でんわ] した=する 。 谷[たに] さん も 、 店[みせ] を 閉[し]めて=閉める 、 探[さが]して=探す くれて=くれる いる 。 | (I) already called. Ms. Tani has closed the shop and is searching, too.
 boss plain
 * mark idea
 * wait 1
-佐々木> 湖[みずうみ] だ な 。 車[くるま] を 出[だ]す 。 … 制限[せいげん] 速度[そくど] は 、 守[まも]る ぞ 。 今日[きょう] だけ は 、 それ が 憎[にく]い 。 | The lake, then. I'll drive. ...I'll keep to the speed limit. Just for today, I hate it.
+佐々木> 湖[みずうみ] だ な 。 車[くるま] を 出[だ]す 。 … 制限[せいげん] 速度[そくど] は 、 守[まも]る ぞ 。 今日[きょう] だけ は 、 それ が 憎[にく]い 。 | The lake, then. (I) will drive. ...I'll keep to the speed limit. Just today, I hate that.
 * wait 1.2
 [mountain wide cut=fade] A car on a mountain road, in the afternoon. There's nobody else about.
 * clock 15:40
 * noise wind
 + car 170 150 110
 * wait .8
-佐々木> 父[ちち] は 、 満月[まんげつ] の 晩[ばん] 、 台所[だいどころ] に 立[た]って=立つ いた=いる 。 … 私[わたし] は 、 一度[いちど] も 、 声[こえ] を かけなかった 。 | On full-moon nights, my father used to stand in the kitchen. ...I never once said a word to him. | off
+佐々木> 父[ちち] は 、 満月[まんげつ] の 晩[ばん] 、 台所[だいどころ] に 立[た]って=立つ いた=いる 。 … 私[わたし] は 、 一度[いちど] も 、 声[こえ] を かけなかった 。 | On nights of the full moon, my father stood in the kitchen. ...I never once spoke to (him). | off
 月島> … 部長[ぶちょう] 。 | ...Director. | off
-佐々木> 今度[こんど] は 、 かける 。 間[ま]に合[あ]う うち=内 に な 。 | This time I'm going to. While there's still time. | off
+佐々木> 今度[こんど] は 、 かける 。 間[ま]に合[あ]う うち=内 に な 。 | This time, (I) will. While there's still time. | off
 * mark speak
 * wait 1
 % 霧[きり] | Fog
@@ -182,7 +182,7 @@ mei 60 sweat g=184 wear=overcoat
 boss 122 sweat g=184
 daichi 196 sweat from=right by=run in=1.2 g=184 k=.84 wear=hivis hat=hardhat
 * wait 1.6
-監視員> お年寄[としよ]り が 一人[ひとり] 、 四時[よじ] の バス で 、 降[お]りた=降りる そう です 。 猫[ねこ] を 、 連[つ]れて=連れる 。 | They say an old man got off the four o'clock bus. He had a cat with him.
+監視員> お年寄[としよ]り が 一人[ひとり] 、 四時[よじ] の バス で 、 降[お]りた=降りる そう です 。 猫[ねこ] を 、 連[つ]れて=連れる 。 | They say one elderly person got off the four o'clock bus. With a cat.
 mei shock
 月島> … ミケ が 、 ついて=つく いる 。 | ...Mike's with him. | think
 * mark withcat
@@ -200,20 +200,20 @@ mei sad
 * noise wind
 daichi 250 plain wear=hivis hat=hardhat out,down
 mei 92 sad wear=overcoat
-監視員> 動[うご]かないで=動く ください=下さる 。 霧[きり] の 中[なか] で は 、 人[ひと] の 声[こえ] は 、 どこ から 来[く]る の か 、 分[わ]からない=分かる ん です 。 | Please stay where you are. In fog, you can't tell where a voice is coming from.
+監視員> 動[うご]かないで=動く ください=下さる 。 霧[きり] の 中[なか] で は 、 人[ひと] の 声[こえ] は 、 どこ から 来[く]る の か 、 分[わ]からない=分かる ん です 。 | Please don't move. In the fog, (you) can't tell where a person's voice is coming from.
 mei plain
-月島> … でも 、 あの 人[ひと] は 、 水[みず] の ほう へ 、 歩[ある]いて=歩く いる かも しれません=しれる 。 | ...But he might be walking toward the water.
+月島> … でも 、 あの 人[ひと] は 、 水[みず] の ほう へ 、 歩[ある]いて=歩く いる かも しれません=しれる 。 | ...But he may be walking toward the water.
 * mark voices
-監視員> 応援[おうえん] は 、 呼[よ]びました=呼ぶ 。 二人目[ふたりめ] の 遭難者[そうなんしゃ] を 、 出[だ]す わけ に は いきません 。 | Help's on its way. I can't have a second person lost out there.
+監視員> 応援[おうえん] は 、 呼[よ]びました=呼ぶ 。 二人目[ふたりめ] の 遭難者[そうなんしゃ] を 、 出[だ]す わけ に は いきません 。 | (I) have called for backup. (We) can't have a second person lost.
 * wait 1.4
 [n1fogbank mid] Tsukishima turns round. Behind her, in the fog, hangs the bell.
 * noise wind
 mei 92 puzzled wear=overcoat
 * wait 1.4
-月島> 声[こえ] は 、 だめ だ 。 … 声[こえ] で なければ=ない 。 | A voice is no good. ...If it isn't a voice... | think
+月島> 声[こえ] は 、 だめ だ 。 … 声[こえ] で なければ=ない 。 | Voices are no good. ...If (it) isn't a voice... | think
 * wait 1
 mei shock
-月島> 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | Three, then a rest, then one. | think
+月島> 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 | Three rings, a rest, then one. | think
 * wait 1.2
 [n1fogbank wide] Tsukishima stands under the bell with the rope in her hand. Sasaki stands by.
 * clock 17:31
@@ -238,8 +238,8 @@ boss 110 plain g=190 k=.8
 * noise wind
 boss 92 sad down,out
 mei 250 plain wear=overcoat
-佐々木> 代[か]わろう 。 手[て] が 、 赤[あか]い 。 | Let me. Your hands are red.
-月島> いいえ 。 この 鳴[な]らし方[かた] を 、 教[おそ]わった の は 、 私[わたし] です 。 | No. I'm the one he taught this to.
+佐々木> 代[か]わろう 。 手[て] が 、 赤[あか]い 。 | (I) will take over. (Your) hands are red.
+月島> いいえ 。 この 鳴[な]らし方[かた] を 、 教[おそ]わった の は 、 私[わたし] です 。 | No. The one who was taught this way of ringing is me.
 * wait 1
 [n1fog wide] The fog. Nothing moves in it at all.
 * clock none
@@ -263,13 +263,13 @@ mei 130 sad wear=overcoat
 mei shock
 * mark meow
 * wait 2
-% 帰[かえ]って=帰る きた=くる 人[ひと] | The One Who Came Back
+% 帰[かえ]って=帰る きた=くる 人[ひと] | The Person Who Came Back
 [n1fog wide cut=fade] Something's coming out of the fog: a small cap first, and then, behind it, a tall one. Gen has a photo frame in his arms.
 * noise wind
 mike 210 plain g=188 k=.7 from=right by=walk in=3
 jii 268 plain g=184 hat=flat wear=overcoat hold=n1sumiko,both,30 from=right by=walk in=3.4
 * wait 4
-源> … 先生[せんせい] が 、 鳴[な]らしとる 。 帰[かえ]らん と 、 叱[しか]られる 。 | ...Teacher's ringing the bell. I'd better get home, or I'll be in trouble.
+源> … 先生[せんせい] が 、 鳴[な]らしとる 。 帰[かえ]らん と 、 叱[しか]られる 。 | ...The teacher is ringing. If (I) don't go home, I'll be scolded.
 * mark teacher
 * wait 1.6
 [n1fogbank mid] Tsukishima has run to him, and now she can't say anything.
@@ -279,10 +279,10 @@ mei 110 cry wear=overcoat
 * wait 2
 jii plain
 * mark train
-?> 源 | … 列車[れっしゃ] は 、 もう 、 出[で]た=出る か 。 | ...Has the train gone? | 月島
-- right | いいえ 、 まだ です 。 ちゃんと 、 間[ま]に合[あ]いました=間に合う 。 | No, not yet. You're in time.
-- near | いいえ 、 まだ です 。 ちゃんと 、 間[ま] が 持[も]ちました 。 | No, not yet. We've kept the conversation going. | … そりゃ 、 猫[ねこ] が 一緒[いっしょ] なら 、 退屈[たいくつ] は せん よ 。 | ...Well, you're never bored with a cat along.
-- wrong | 源[げん] さん 。 列車[れっしゃ] なんて 、 来[き]ません=来る よ 。 | Gen. There isn't any train coming. | … 六百十九回[ろっぴゃくじゅうきゅうかい] 、 来[こ]なかった 。 六百二十回目[ろっぴゃくにじゅっかいめ] は 、 分[わ]からん だろう 。 | ...Six hundred and nineteen times, it didn't come. You can't be sure about number six hundred and twenty.
+?> 源 | … 列車[れっしゃ] は 、 もう 、 出[で]た=出る か 。 | ...Has the train left already? | 月島
+- right | いいえ 、 まだ です 。 ちゃんと 、 間[ま]に合[あ]いました=間に合う 。 | No, not yet. (You) made it, right on time.
+- near | いいえ 、 まだ です 。 ちゃんと 、 間[ま] が 持[も]ちました 。 | No, not yet. (We) kept the conversation going nicely. | … そりゃ 、 猫[ねこ] が 一緒[いっしょ] なら 、 退屈[たいくつ] は せん よ 。 | ...Well, with a cat along, (you) don't get bored.
+- wrong | 源[げん] さん 。 列車[れっしゃ] なんて 、 来[き]ません=来る よ 。 | Gen. No train is coming. | … 六百十九回[ろっぴゃくじゅうきゅうかい] 、 来[こ]なかった 。 六百二十回目[ろっぴゃくにじゅっかいめ] は 、 分[わ]からん だろう 。 | ...Six hundred and nineteen times, (it) didn't come. The six hundred and twentieth, (you) can't know, right?
 jii plain
 * wait 1.6
 &= before
@@ -290,7 +290,7 @@ jii plain
 * noise crickets
 jii 92 happy hat=flat
 mei 256 plain
-源> 霧[きり] が 出[で]る と 、 先生[せんせい] が 鳴[な]らす ん だ 。 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 「 帰[かえ]って=帰る おいで 」 だ 。 | When the fog comes down, the teacher rings it. Three, then a rest, then one. "Come home."
+源> 霧[きり] が 出[で]る と 、 先生[せんせい] が 鳴[な]らす ん だ 。 三[みっ]つ 鳴[な]らして 、 休[やす]んで 、 一[ひと]つ 。 「 帰[かえ]って=帰る おいで 」 だ 。 | When fog comes, the teacher rings (it). Three rings, a rest, then one. "Come home."
 [room wide time=night] Gen in his apartment, in his coat and cap. He's looking at the wall.
 * noise crickets
 jii 150 plain hat=flat wear=overcoat
@@ -301,10 +301,10 @@ jii 150 plain hat=flat wear=overcoat
 * noise wind
 jii 250 happy hat=flat wear=overcoat
 mei 110 cry wear=overcoat
-源> そう か 。 … 月島[つきしま] さん 。 あんた 、 鐘[かね] が 、 うまい なあ 。 | That's good. ...Tsukishima. You're quite a hand with a bell.
+源> そう か 。 … 月島[つきしま] さん 。 あんた 、 鐘[かね] が 、 うまい なあ 。 | I see. ...Tsukishima. You're good at the bell, aren't you?
 mei laugh
 * wait 1.8
-&= oops | 六百二十回目[ろっぴゃくにじゅっかいめ] | Number 620 | 間に合う is being in time. 間が持つ is managing to fill the silence, such as on an awkward date, and you'll mostly hear it as 間が持たない. He didn't need to be told what was true. He needed to hear that he wasn't late.
+&= oops | 六百二十回目[ろっぴゃくにじゅっかいめ] | The Six Hundred and Twentieth Time | 間に合う is being in time. 間が持つ is managing to fill the silence, such as on an awkward date, and you'll mostly hear it as 間が持たない. He didn't need to be told what was true. He needed to hear that he wasn't late.
 ^ 「 間[ま]に合[あ]う 」 は 、 時刻[じこく] に 遅[おく]れない こと 、 「 間[ま] が 持[も]つ 」 は 、 気[き]まずい 沈黙[ちんもく] に ならず に 済[す]む こと です 。 まず 、 安心[あんしん] させる 一言[ひとこと] が 必要[ひつよう] でした 。
 [n1fogbank mid] Mike sits down against Gen's leg, and won't be moved. Gen looks down at them, and then at Tsukishima.
 * noise wind
@@ -312,7 +312,7 @@ jii 250 puzzled hat=flat wear=overcoat
 mike 190 sleepy g=196 k=.9
 mei 92 cry wear=overcoat
 ミケ> ニャー 。 | Meow.
-源> … ああ 、 分[わ]かった=分かる 。 もう 、 動[うご]かん よ 。 … 月島[つきしま] さん 、 泣[な]く な 。 | ...All right, all right. I'll stay put. ...Don't cry, Tsukishima.
+源> … ああ 、 分[わ]かった=分かる 。 もう 、 動[うご]かん よ 。 … 月島[つきしま] さん 、 泣[な]く な 。 | ...Yeah, (I) get it. I won't move anymore. ...Tsukishima, don't cry.
 * wait 1.8
 &= always
 [n1fogbank wide cut=fade] They've sat down by the bell. Gen has a blanket round him. The keeper has brought him something hot to drink.
@@ -324,11 +324,11 @@ mei 168 plain g=184 pose=sit wear=overcoat
 daichi 268 plain g=184 k=.84 wear=hivis hat=hardhat
 mike 132 sleepy pose=loaf g=190 k=.6
 * wait 1.4
-監視員> 応援[おうえん] に は 、 見[み]つかった=見つかる と 連絡[れんらく] しました=する 。 | I've told them he's been found.
+監視員> 応援[おうえん] に は 、 見[み]つかった=見つかる と 連絡[れんらく] しました=する 。 | (I) told the backup that (he) was found.
 * wait 1
-源> 駅[えき] に 、 先[さき] に 着[つ]いて=着く いる つもり だった=です 。 … 途中[とちゅう] で 、 右[みぎ] も 左[ひだり] も 、 分[わ]からん よう に なって=なる な 。 | I meant to get to the station early. ...Then, on the way, I couldn't tell which way was which.
+源> 駅[えき] に 、 先[さき] に 着[つ]いて=着く いる つもり だった=です 。 … 途中[とちゅう] で 、 右[みぎ] も 左[ひだり] も 、 分[わ]からん よう に なって=なる な 。 | (I) meant to be at the station first. ...On the way, I lost track of right and left, you know.
 * wait .8
-源> こいつ が 、 裾[すそ] を 噛[か]んで 、 放[はな]さん の だ 。 … そっち は 、 水[みず] だった=です 。 | This one got hold of my pant leg and wouldn't let go. ...It was the water, that way.
+源> こいつ が 、 裾[すそ] を 噛[か]んで 、 放[はな]さん の だ 。 … そっち は 、 水[みず] だった=です 。 | This one bit (my) pant leg and wouldn't let go. ...That way was water.
 mike happy
 * mark hem
 * wait 1.4
@@ -337,27 +337,27 @@ mike happy
 * noise wind
 jii 92 happy wear=overcoat hold=taiyakibag,both,70
 boss 250 puzzled
-源> たい焼[や]き は 、 無事[ぶじ] だ 。 … 少[すこ]し 、 平[ひら]たく なった=なる が 。 | The taiyaki are all right. ...A bit flatter than they were.
-佐々木> … いくつ 、 買[か]った=買う ん です か 。 | ...How many did you buy?
-源> 六[むっ]つ 。 今夜[こんや] は 、 人[ひと] が 多[おお]い と 思[おも]って=思う な 。 | Six. I thought there'd be a crowd tonight.
+源> たい焼[や]き は 、 無事[ぶじ] だ 。 … 少[すこ]し 、 平[ひら]たく なった=なる が 。 | The taiyaki are safe. ...(They) got a little flat, though.
+佐々木> … いくつ 、 買[か]った=買う ん です か 。 | ...How many did (you) buy?
+源> 六[むっ]つ 。 今夜[こんや] は 、 人[ひと] が 多[おお]い と 思[おも]って=思う な 。 | Six. (I) thought there'd be a lot of people tonight.
 * mark six
 * wait 1
 [n1fogbank mid] Tsukishima counts heads, and then counts them again.
 * noise wind
 mei 150 puzzled wear=overcoat
-月島> 源[げん] さん と 、 澄子[すみこ] さん で 、 一[ひと]つ 。 私[わたし] 、 部長[ぶちょう] 、 監視員[かんしいん] さん 、 ミケ … 五[いつ]つ 。 | One for Gen and Sumiko. Me, the director, the keeper, Mike... That's five. | think
+月島> 源[げん] さん と 、 澄子[すみこ] さん で 、 一[ひと]つ 。 私[わたし] 、 部長[ぶちょう] 、 監視員[かんしいん] さん 、 ミケ … 五[いつ]つ 。 | Gen and Sumiko, one. Me, the director, the keeper, Mike... five. | think
 mei plain
-月島> … もう 一[ひと]つ は 。 | ...And the other one?
+月島> … もう 一[ひと]つ は 。 | ...The other one?
 * wait 1.4
 [n1fogbank mid] Sasaki stands in front of Gen. He's trying to be angry, and it isn't working.
 * clock none
 * noise wind
 boss 250 angry
 jii 92 plain wear=overcoat
-佐々木> 源[げん] さん 。 … 心配[しんぱい] 、 しました=する 。 | Gen. ...We were worried about you.
+佐々木> 源[げん] さん 。 … 心配[しんぱい] 、 しました=する 。 | Gen. ...(We) were worried.
 jii sad
 * wait .8
-源> すまん 。 … だが 、 謝[あやま]り に 来[き]た=来る ん だ 。 あの 人[ひと] に 。 作造[さくぞう] さん に 。 | I'm sorry. ...But I came to say sorry. To him. To Sakuzo.
+源> すまん 。 … だが 、 謝[あやま]り に 来[き]た=来る ん だ 。 あの 人[ひと] に 。 作造[さくぞう] さん に 。 | Sorry. ...But (I) came to apologize. To that man. To Sakuzo.
 * mark apologize
 boss sad
 * wait 2
@@ -367,16 +367,16 @@ boss sad
 mei 112 sad wear=overcoat down,out hold=n1lantern,r
 jii 256 puzzled wear=overcoat
 * wait 1.4
-月島> 源[げん] さん 。 … お待[ま]たせ しました=する 。 あの 日[ひ] 、 駅[えき] で 見[み]つけた=見つける もの の こと です 。 | Gen. ...I've kept you waiting. It's about what I found at the station that day.
+月島> 源[げん] さん 。 … お待[ま]たせ しました=する 。 あの 日[ひ] 、 駅[えき] で 見[み]つけた=見つける もの の こと です 。 | Gen. ...Sorry to keep (you) waiting. About what (I) found at the station that day.
 * wait 1
-月島> あの 晩[ばん] 、 坂[さか] を 下[お]りて 来[き]た=来る の は 、 作造[さくぞう] さん で は ありません=ある 。 | The person who came down the hill that night wasn't Sakuzo.
+月島> あの 晩[ばん] 、 坂[さか] を 下[お]りて 来[き]た=来る の は 、 作造[さくぞう] さん で は ありません=ある 。 | The one who came down the hill that night isn't Sakuzo.
 jii shock
 * wait 2.4
 [tone close] The bottom of the lantern. It's been cleaned, and the character on it is easy to read.
 * noise wind
 + n1lanternname 170 100 190
 * wait 1.6
-月島> 原[はら] … 。 フミ の 、 母親[ははおや] です 。 フミ は 、 私[わたし] の 母[はは] です 。 | Hara... Fumi's mother. And Fumi is my mother. | off
+月島> 原[はら] … 。 フミ の 、 母親[ははおや] です 。 フミ は 、 私[わたし] の 母[はは] です 。 | Hara... Fumi's mother. Fumi is my mother. | off
 * mark truth
 * wait 2.6
 [n1fogbank mid] Gen has taken the lantern in both hands. It's a long time before he looks up.
@@ -384,29 +384,29 @@ jii shock
 jii 250 sad wear=overcoat hold=n1lantern,both
 mei 92 sad wear=overcoat
 * wait 2
-源> … いちばん 上[うえ] の 家[いえ] の 。 … 忘[わす]れた=忘れる 、 と 言[い]った=言う な 、 俺[おれ] は 。 | ...The topmost house. ...I told you I'd forgotten who lived there, didn't I?
+源> … いちばん 上[うえ] の 家[いえ] の 。 … 忘[わす]れた=忘れる 、 と 言[い]った=言う な 、 俺[おれ] は 。 | ...From the topmost house. ...Forgotten, I said, didn't I?
 * wait 1.2
 月島> … はい 。 | ...Yes.
-源> 忘[わす]れとらん かった 。 … 言[い]えなかった だけ だ 。 | I hadn't forgotten. ...I just couldn't say.
+源> 忘[わす]れとらん かった 。 … 言[い]えなかった だけ だ 。 | (I) hadn't forgotten. ...I just couldn't say (it).
 * mark forgot
 * wait 1.2
-源> 名簿[めいぼ] で 、 印[しるし] の ない 人[ひと] が いる の は 、 知[し]っとった 。 … あの 明[あ]かり は 、 作造[さくぞう] さん だ と 、 思[おも]いたかった ん だ 。 | I knew from the list that somebody hadn't been ticked. ...I wanted that light to be Sakuzo.
+源> 名簿[めいぼ] で 、 印[しるし] の ない 人[ひと] が いる の は 、 知[し]っとった 。 … あの 明[あ]かり は 、 作造[さくぞう] さん だ と 、 思[おも]いたかった ん だ 。 | (I) knew there was somebody on the list without a mark. ...(I) wanted to think that light was Sakuzo.
 * wait 2
 [n1fogbank wide] Gen has got to his feet. He bows, as low as he can.
 * noise wind
 jii 250 sad wear=overcoat g=184 pose=bow
 mei 96 shock g=184 wear=overcoat
-源> 謝[あやま]る 相手[あいて] が 、 ずっと 、 目[め] の 前[まえ] に おった と は な 。 … 月島[つきしま] さん 。 俺[おれ] は … 。 | So the person I owed it to was right in front of me all along. ...Tsukishima. I...
+源> 謝[あやま]る 相手[あいて] が 、 ずっと 、 目[め] の 前[まえ] に おった と は な 。 … 月島[つきしま] さん 。 俺[おれ] は … 。 | So the person to apologize to was right in front of (me) all along. ...Tsukishima. I...
 mei plain
 * wait .6
-月島> まだ 、 早[はや]い です 。 | It's too early.
+月島> まだ 、 早[はや]い です 。 | It's still too early.
 jii shock pose=stand
 * mark early
 * wait 1.6
 [n1fogbank mid] Tsukishima is smiling, and her voice is perfectly clear.
 * noise wind
 mei 150 happy wear=overcoat
-月島> 零時[れいじ] 十三分[じゅうさんぷん] に 、 なって=なる いません=いる 。 … 謝[あやま]る なら 、 駅[えき] で 、 お願[ねが]い します=する 。 | It isn't thirteen minutes past midnight yet. ...If you're going to apologize, please do it at the station.
+月島> 零時[れいじ] 十三分[じゅうさんぷん] に 、 なって=なる いません=いる 。 … 謝[あやま]る なら 、 駅[えき] で 、 お願[ねが]い します=する 。 | It isn't thirteen minutes past midnight yet. ...If (you) are going to apologize, please do so at the station.
 * wait 2
 [n1bankmoon wide cut=fade] The fog has lifted. There's a full moon, and it's shining on the water. All five of them stand on the bank and look down.
 * clock 21:30
@@ -417,17 +417,17 @@ boss 184 plain g=184 k=.8
 daichi 244 plain g=184 k=.8 wear=hivis hat=hardhat
 mike 146 plain g=194 k=.5
 * wait 1.4
-源> … 丸[まる]い なあ 。 | ...It's so round.
-月島> 六百二十回目[ろっぴゃくにじゅっかいめ] です 。 | It's number six hundred and twenty.
+源> … 丸[まる]い なあ 。 | ...So round.
+月島> 六百二十回目[ろっぴゃくにじゅっかいめ] です 。 | The six hundred and twentieth time.
 * wait 1.6
-監視員> 立入[たちいり] 禁止[きんし] です 。 … 規則[きそく] です から 。 | It's off limits. ...Those are the rules.
+監視員> 立入[たちいり] 禁止[きんし] です 。 … 規則[きそく] です から 。 | No entry. ...(Those) are the rules.
 * wait 1.6
-監視員> … ただし 、 私[わたし] は 、 これ から 三時間[さんじかん] 、 書類[しょるい] を 書[か]きます=書く 。 下[した] を 向[む]いて 、 書[か]きます=書く 。 | ...However. I'm now going to do paperwork for three hours. I'll be looking down the whole time.
+監視員> … ただし 、 私[わたし] は 、 これ から 三時間[さんじかん] 、 書類[しょるい] を 書[か]きます=書く 。 下[した] を 向[む]いて 、 書[か]きます=書く 。 | ...However, for the next three hours, I'll be writing papers. Looking down, writing.
 * mark paperwork
 daichi smug
 boss happy
 * wait 1.4
-佐々木> … いい 字[じ] を 、 お書[か]き ください=下さる 。 | ...Do write it in a good hand.
+佐々木> … いい 字[じ] を 、 お書[か]き ください=下さる 。 | ...Please write in a good hand.
 * wait 2
 [n1bankmoon mid] Tsukishima's phone is buzzing in her hand. She looks at the name on it, and stops breathing.
 * clock none
@@ -435,15 +435,15 @@ boss happy
 mei 130 shock wear=overcoat down,hold hold=phone,r
 * sound phone-buzz
 * wait 1.4
-月島> … 母[はは] から だ 。 | ...It's my mother. | think
+月島> … 母[はは] から だ 。 | ...From my mother. | think
 * mark mother
 * wait 2.6
-&= next | 湖[みずうみ] の ほとり で | The Edge of the Lake
+&= next | 湖[みずうみ] の ほとり で | By the Lake
 [n1moonstation wide] The old stone platform, in the moonlight. Gen and Tsukishima stand on it. There isn't a sound.
 * noise none
 jii 126 plain g=150 k=.82 hat=flat wear=overcoat
 mei 210 plain g=150 k=.82 wear=overcoat
-源> … 来[く]る か な 。 | ...Do you think it'll come?
+源> … 来[く]る か な 。 | ...Will (it) come, I wonder?
 ? 月島[つきしま] が 、 空[から] に なった=なる 部屋[へや] の 備考[びこう] を 「 嘘[うそ] だ 」 と 思[おも]った=思う の は なぜ か 。 | 書[か]ききれない ほど の 思[おも]い出[で] が 、 ここ に ある から 。 | まだ 片付[かたづ]いて いない=いる 箱[はこ] が 、 残[のこ]って=残る いた=いる から 。 | 部長[ぶちょう] に 見[み]せる 書類[しょるい] を 、 書[か]き間違[まちが]えた から 。
 = remarks | She'd written "none" under "Remarks". After those two months, she could have filled every box in the room. | Why did Tsukishima think that "Remarks: none" was a lie?
 ^ 棚[たな] も 机[つくえ] も 空[から] に なりました が 、 ここ で 起[お]きた こと は 、 備考[びこう] 欄[らん] に 書[か]ききれない ほど ありました 。

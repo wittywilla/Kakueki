@@ -110,11 +110,11 @@
 mei 84 plain gloves=1 hold=paper,both
 mike 216 proud g=108 k=.62
 * wait 1.4
-月島> 目録[もくろく] を 、 作[つく]ります=作る 。 品名[ひんめい] 、 数量[すうりょう] 、 状態[じょうたい] 。 感想[かんそう] は 、 書[か]きません=書く 。 | I'm going to make a list. Name, number, condition. No remarks.
+月島> 目録[もくろく] を 、 作[つく]ります=作る 。 品名[ひんめい] 、 数量[すうりょう] 、 状態[じょうたい] 。 感想[かんそう] は 、 書[か]きません=書く 。 | (I) will make a list. Item, quantity, condition. (I) won't write impressions.
 mike cream
 ミケ> ニャー 。 | Meow.
 * wait .6
-月島> … 書[か]きません=書く 。 | ...I said, no remarks.
+月島> … 書[か]きません=書く 。 | ...(I) won't write (any).
 [library mid] Tsukishima lifts the lid off the first box. Her face changes.
 mei 130 plain gloves=1
 + n1crateopen 236 206 110
@@ -128,16 +128,16 @@ mei puzzled
 + n1stone 130 116 130
 + n1childnote 232 106 110
 * wait 1.4
-月島> 「 川[かわ] の 石[いし] 。 いちばん 遠[とお]く=遠い まで とんだ 。 七回[ななかい] 。 」 | "Stone from the river. This one went the farthest. Seven hops." | think
+月島> 「 川[かわ] の 石[いし] 。 いちばん 遠[とお]く=遠い まで とんだ 。 七回[ななかい] 。 」 | "A river stone. (It) hopped the farthest. Seven times." | think
 * wait 1.2
 [library mid] Tsukishima stands with her pencil in the air, and doesn't know what to write.
 * noise birds
 mei 150 puzzled gloves=1 down,out hold=n1pencil,r,52
 + n1crateopen 256 206 110
-月島> 品名[ひんめい] 、 石[いし] 。 数量[すうりょう] 、 一[いち] 。 状態[じょうたい] 、 良好[りょうこう] 。 | Name: stone. Number: one. Condition: good.
+月島> 品名[ひんめい] 、 石[いし] 。 数量[すうりょう] 、 一[いち] 。 状態[じょうたい] 、 良好[りょうこう] 。 | Item, stone. Quantity, one. Condition, good.
 * wait 1.4
 mei tired
-月島> … これ で は 、 何[なに] も 書[か]いて=書く いない=いる の と 同[おな]じ だ 。 | ...I might as well have written nothing. | think
+月島> … これ で は 、 何[なに] も 書[か]いて=書く いない=いる の と 同[おな]じ だ 。 | ...This is the same as not writing anything. | think
 * mark listing
 [library wide] Tsukishima sits on the floor among the open boxes. Mike has climbed into one of them, and only their cap and ears can be seen.
 * clock 11:50
@@ -148,13 +148,13 @@ mei 150 plain gloves=1 pose=seiza
 mike 300 happy g=184 k=.7
 + n1crateopen 300 196 76
 * wait 1.2
-月島> 二[に] の 箱[はこ] 。 乾[かわ]いた=乾く イナゴ 、 三匹[さんびき] 。 「 つくだに に する な 。 」 | Box two. Three dried grasshoppers. "DO NOT COOK." | think
+月島> 二[に] の 箱[はこ] 。 乾[かわ]いた=乾く イナゴ 、 三匹[さんびき] 。 「 つくだに に する な 。 」 | Box two. Dried grasshoppers, three. "Don't simmer (them) in soy sauce." | think
 * wait .6
 mei happy
-月島> 三[さん] の 箱[はこ] 。 郵便受[ゆうびんう]け の 蓋[ふた] 。 「 もう 手紙[てがみ] は こない=くる から 。 」 | Box three. The lid of a mailbox. "Because there won't be any more letters." | think
+月島> 三[さん] の 箱[はこ] 。 郵便受[ゆうびんう]け の 蓋[ふた] 。 「 もう 手紙[てがみ] は こない=くる から 。 」 | Box three. A mailbox lid. "Because no more letters will come." | think
 * wait 1
 mei plain
-月島> 四[よん] の 箱[はこ] 。 お祭[まつ]り の 鈴[すず] が 、 片方[かたほう] 。 五[ご] の 箱[はこ] 、 犬[いぬ] の 首輪[くびわ] 。 … 犬[いぬ] に は 、 名前[なまえ] が ない 。 | Box four. One festival bell, of a pair. Box five, a dog collar. ...The dog doesn't have a name. | think
+月島> 四[よん] の 箱[はこ] 。 お祭[まつ]り の 鈴[すず] が 、 片方[かたほう] 。 五[ご] の 箱[はこ] 、 犬[いぬ] の 首輪[くびわ] 。 … 犬[いぬ] に は 、 名前[なまえ] が ない 。 | Box four. One of a pair of festival bells. Box five, a dog's collar. ...The dog has no name. | think
 * wait 1.2
 [tone close] A glass jar with a tin lid. There's nothing in it at all.
 * noise none
@@ -167,7 +167,7 @@ mei plain
 mei 130 shock gloves=1 hold=paper,both
 + desk 244 206 90
 + n1jar 244 181 66
-月島> 「 うち=家 の 朝[あさ] の 空気[くうき] 。 ぜったい に あけない で ください=下さる 。 」 | "The morning air at our house. Please never, ever open." | think
+月島> 「 うち=家 の 朝[あさ] の 空気[くうき] 。 ぜったい に あけない で ください=下さる 。 」 | "The morning air at our house. Please never, ever open (it)." | think
 * mark jar
 * wait 1.4
 mei sad
@@ -179,9 +179,9 @@ mei 226 shock gloves=1
 + n1crateopen 290 190 70
 * sound knock
 * wait .8
-佐々木> … 中身[なかみ] の こと は 、 聞[き]かない=聞く 。 ただ 、 一[ひと]つ 、 困[こま]って=困る いる 。 | ...I'm not asking what's in them. But I do have a problem.
+佐々木> … 中身[なかみ] の こと は 、 聞[き]かない=聞く 。 ただ 、 一[ひと]つ 、 困[こま]って=困る いる 。 | ...(I) won't ask about the contents. But (I) have one problem.
 mei plain
-佐々木> 物置[ものおき] を 壊[こわ]せば 、 この 箱[はこ] の 置[お]き場[ば] が ない 。 会社[かいしゃ] で 預[あず]かる に は 、 名目[めいもく] が 要[い]る 。 | Once the shed comes down, there's nowhere to put these. For the company to hold them, we'd need grounds.
+佐々木> 物置[ものおき] を 壊[こわ]せば 、 この 箱[はこ] の 置[お]き場[ば] が ない 。 会社[かいしゃ] で 預[あず]かる に は 、 名目[めいもく] が 要[い]る 。 | If the shed is torn down, there's no place to put these boxes. For the company to keep (them), (we) need grounds.
 * wait .8
 [library mid] Sasaki clears his throat, and looks away. Tsukishima waits with her papers in her hand.
 * noise birds
@@ -189,13 +189,13 @@ boss 92 plain
 mei 250 puzzled gloves=1 hold=paper,both
 * wait .8
 * mark grounds
-?> 佐々木 | この 箱[はこ] は 、 いったい 何[なん] な の か 。 君[きみ] の 見解[けんかい] を 聞[き]かせて=聞く もらいたい 。 | What exactly are these boxes? I'd like to hear your view. | 月島
-- right | 村[むら] の 子供[こども]たち が 残[のこ]した=残す 、 沿線[えんせん] の 貴重[きちょう] な 記録[きろく] です 。 資料[しりょう] と して=する 、 保管[ほかん] す=する べき もの と 考[かんが]えます=考える 。 | They're a valuable record of life along the line, left by the children of the village. I believe they should be kept as documents.
-- near | 沿線[えんせん] の 貴重[きちょう] な 思[おも]い出[で] です 。 とにかく 、 捨[す]てたくない ん です 。 | They're precious memories from along the line. I just don't want to throw them away. | 気持[きも]ち は 分[わ]かる が 、 稟議書[りんぎしょ] に 「 捨[す]てたくない 」 と は 書[か]けん よ 。 | I understand how you feel. But I can't put "don't want to" on a request form.
-- wrong | 石[いし] と 、 虫[むし] と 、 空気[くうき] です 。 | A stone, some insects and some air. | … 正直[しょうじき] な の は 、 よろしい 。 正直[しょうじき] すぎる の は 、 困[こま]る 。 | ...Honesty is good. Too much of it is a problem.
+?> 佐々木 | この 箱[はこ] は 、 いったい 何[なん] な の か 。 君[きみ] の 見解[けんかい] を 聞[き]かせて=聞く もらいたい 。 | What on earth are these boxes? (I) would like to hear your view. | 月島
+- right | 村[むら] の 子供[こども]たち が 残[のこ]した=残す 、 沿線[えんせん] の 貴重[きちょう] な 記録[きろく] です 。 資料[しりょう] と して=する 、 保管[ほかん] す=する べき もの と 考[かんが]えます=考える 。 | (They) are valuable records of the area along the line, left by the village children, and should be kept as documents, (I) believe.
+- near | 沿線[えんせん] の 貴重[きちょう] な 思[おも]い出[で] です 。 とにかく 、 捨[す]てたくない ん です 。 | (They) are precious memories of the area along the line. Anyway, (I) don't want to throw them away. | 気持[きも]ち は 分[わ]かる が 、 稟議書[りんぎしょ] に 「 捨[す]てたくない 」 と は 書[か]けん よ 。 | (I) understand the feeling, but a request form can't say "don't want to throw (them) away."
+- wrong | 石[いし] と 、 虫[むし] と 、 空気[くうき] です 。 | Stones, insects and air. | … 正直[しょうじき] な の は 、 よろしい 。 正直[しょうじき] すぎる の は 、 困[こま]る 。 | ...Honest is good. Too honest is a problem.
 boss plain
 * wait 1
-佐々木> … 保管[ほかん] の 申請[しんせい] を 、 出[だ]して=出す おきなさい 。 今日中[きょうじゅう] に 。 | ...Put in a request for storage. By the end of the day.
+佐々木> … 保管[ほかん] の 申請[しんせい] を 、 出[だ]して=出す おきなさい 。 今日中[きょうじゅう] に 。 | ...Submit a storage request. By the end of today.
 * sound stamp-thud
 % 先生[せんせい] の 宿題[しゅくだい] | The Teacher's Homework
 [library mid] Tsukishima lifts a thin notebook out of the seventh box.
@@ -205,7 +205,7 @@ mei 130 puzzled gloves=1 hold=book,both
 + n1crateopen 246 206 100
 * sound page-turn
 * wait 1
-月島> 学級[がっきゅう] 日誌[にっし] 。 … 先生[せんせい] の 字[じ] だ 。 | The class diary. ...This is the teacher's handwriting. | think
+月島> 学級[がっきゅう] 日誌[にっし] 。 … 先生[せんせい] の 字[じ] だ 。 | The class diary. ...The teacher's handwriting. | think
 [class wide time=evening cut=fade] A one-room school, fifty years ago, in the evening sun. The teacher stands in front of the blackboard. A boy stands in front of her with an empty wooden box at his feet.
 * clock none
 * noise crickets
@@ -213,15 +213,15 @@ gran 92 plain
 kid 236 sad
 + n1crateopen 292 184 60
 * wait 1.4
-先生> 来月[らいげつ] 、 この 村[むら] は 、 湖[みずうみ] に なります=なる 。 | Next month, this village is going to be a lake.
-先生> みんな に 、 箱[はこ] を 一[ひと]つ ずつ 配[くば]りました 。 最後[さいご] の 宿題[しゅくだい] です 。 この 箱[はこ] に 、 村[むら] を 入[い]れて=入れる きて=くる ください=下さる 。 | I've given each of you a box. It's your last homework. I want you to put the village in it.
+先生> 来月[らいげつ] 、 この 村[むら] は 、 湖[みずうみ] に なります=なる 。 | Next month, this village will become a lake.
+先生> みんな に 、 箱[はこ] を 一[ひと]つ ずつ 配[くば]りました 。 最後[さいご] の 宿題[しゅくだい] です 。 この 箱[はこ] に 、 村[むら] を 入[い]れて=入れる きて=くる ください=下さる 。 | (I) handed out one box each to everybody. (It) is the last homework. Please put the village in this box and bring it back.
 * mark homework
 kid shock
 * wait .8
-男の子> 先生[せんせい] 、 村[むら] は 、 でかすぎて 入[はい]らない=入る よ 。 | But Teacher, it's too big. It won't fit.
+男の子> 先生[せんせい] 、 村[むら] は 、 でかすぎて 入[はい]らない=入る よ 。 | Teacher, the village is too big to fit.
 gran happy
 * wait .8
-先生> だから 、 選[えら]ぶ の 。 | That's why you have to choose.
+先生> だから 、 選[えら]ぶ の 。 | That's why (you) choose.
 [class mid time=evening] The boy looks down into the box. The teacher smiles at him.
 * noise crickets
 gran 100 happy
@@ -230,7 +230,7 @@ kid 236 puzzled
 先生> 川[かわ] の 、 どこ ？ | Which part of the river?
 * wait 1.2
 kid happy
-男の子> … いちばん 、 とんだ 石[いし] 。 | ...The stone that went the farthest.
+男の子> … いちばん 、 とんだ 石[いし] 。 | ...The stone that hopped the farthest.
 * camera in to=gran zoom=1.8 in=2
 gran happy
 * wait 1.6
@@ -238,10 +238,10 @@ gran happy
 * noise birds
 mei 150 plain gloves=1 hold=book,both
 * wait 1
-月島> 残[のこ]す もの を 選[えら]ぶ 。 捨[す]てる もの を 選[えら]ぶ の と 、 同[おな]じ 作業[さぎょう] の はず な の に 。 | Choosing what to keep. It ought to be the same job as choosing what to throw away. | think
+月島> 残[のこ]す もの を 選[えら]ぶ 。 捨[す]てる もの を 選[えら]ぶ の と 、 同[おな]じ 作業[さぎょう] の はず な の に 。 | Choosing what to keep. (It) should be the same work as choosing what to throw away. | think
 * wait .8
 mei sad
-月島> どうして 、 こんな に 違[ちが]う ん だろう 。 | So why does it feel so different? | think
+月島> どうして 、 こんな に 違[ちが]う ん だろう 。 | Why is (it) so different? | think
 * wait 1.4
 ?? 先生[せんせい] が 、 子供[こども]たち に 箱[はこ] を 配[くば]った の は 何[なん] の ため か 。 | 大切[たいせつ] だ と 思[おも]う もの を 、 自分[じぶん] で 選[えら]ばせる ため 。 | 引[ひ]っ越[こ]し=引っ越す の 荷物[にもつ] を 、 早[はや]く まとめさせる ため 。 | 学校[がっこう] の 備品[びひん] を 、 町[まち] へ 運[はこ]ばせる ため 。
 = homework | だから、選ぶの. A village won't fit in a box, so each child had to decide what the village was. | Why did the teacher give each child a box?
@@ -253,42 +253,42 @@ jii 84 plain pose=sit g=170 k=.72 hat=flat
 + n1finds 182 149 110
 mike 276 proud g=150 k=.62
 * wait 1.4
-源> … こりゃ 、 また 。 懐[なつ]かしい もの を 並[なら]べた な 。 | ...Well, now. That's quite a row of old friends.
+源> … こりゃ 、 また 。 懐[なつ]かしい もの を 並[なら]べた な 。 | ...Well, now. (You) have lined up some things that take (me) back.
 * camera in to=jii zoom=1.9 in=0
 jii happy
-源> 石[いし] は 、 ヨシオ だ 。 七回[ななかい] は 、 嘘[うそ] だ 。 六回[ろっかい] しか とばなかった 。 | The stone's Yoshio's. And seven's a lie. It only ever did six.
+源> 石[いし] は 、 ヨシオ だ 。 七回[ななかい] は 、 嘘[うそ] だ 。 六回[ろっかい] しか とばなかった 。 | The stone is Yoshio's. Seven times is a lie. (It) only hopped six times.
 [library mid] Tsukishima writes it down so quickly that her pencil squeaks.
 * noise birds
 mei 150 happy gloves=1 down,out hold=n1pencil,r,52
 * wait .6
-月島> 「 本人[ほんにん] の 申告[しんこく] 、 七回[ななかい] 。 目撃者[もくげきしゃ] に よれば=よる 、 六回[ろっかい] 。 」 | "Seven, according to the owner. Six, according to a witness."
+月島> 「 本人[ほんにん] の 申告[しんこく] 、 七回[ななかい] 。 目撃者[もくげきしゃ] に よれば=よる 、 六回[ろっかい] 。 」 | "By the owner's account, seven times. According to a witness, six times."
 * wait .6
-源> イナゴ は 、 床屋[とこや] の 子[こ] だ 。 煮[に]る と うまい ん だ が な 。 | The grasshoppers are the barber's kid's. They're good eating, you know, simmered. | off
+源> イナゴ は 、 床屋[とこや] の 子[こ] だ 。 煮[に]る と うまい ん だ が な 。 | The grasshoppers are the barber's kid's. (They) taste good simmered, though. | off
 mei sweat
 * wait 1
 [n1lineday mid] Gen holds the empty jar up to the light, and doesn't say anything for a while.
 * noise birds
 jii 170 plain hat=flat down,out hold=n1jar,r
 * wait 1.8
-源> … 開[あ]けなかった の か 。 | ...You didn't open it?
-月島> 開[あ]けないで=開ける ください=下さる 、 と ありました=ある ので 。 | It said not to. | off
+源> … 開[あ]けなかった の か 。 | ...(You) didn't open (it)?
+月島> 開[あ]けないで=開ける ください=下さる 、 と ありました=ある ので 。 | Because (it) said, "Please don't open (this)." | off
 * wait 1
 jii happy
-源> あんた は 、 いい 番人[ばんにん] だ よ 。 | You make a good guard.
+源> あんた は 、 いい 番人[ばんにん] だ よ 。 | You're a good guard.
 * wait 1.2
-源> で 、 あんた なら 、 何[なに] を 入[い]れる 。 | So what would you put in it?
+源> で 、 あんた なら 、 何[なに] を 入[い]れる 。 | So, what would you put in?
 [library mid] Tsukishima lowers her pencil. Nobody has asked her anything like that for a long time.
 * noise birds
 mei 150 shock gloves=1 down,hold hold=n1pencil,r,52
 * wait 1.2
 mei plain
-月島> … 玄関[げんかん] の 音[おと] を 。 | ...The sound of our front door.
+月島> … 玄関[げんかん] の 音[おと] を 。 | ...The sound of the front door.
 * wait .8
-月島> 実家[じっか] の 引[ひ]き戸[ど] は 、 途中[とちゅう] で 、 必[かなら]ず 引[ひ]っ掛[か]かる ん です 。 がた 、 と 。 | It's a sliding door, and it always catches halfway. With a clunk.
-源> 直[なお]さなかった の か 。 | Nobody ever fixed it? | off
+月島> 実家[じっか] の 引[ひ]き戸[ど] は 、 途中[とちゅう] で 、 必[かなら]ず 引[ひ]っ掛[か]かる ん です 。 がた 、 と 。 | The sliding door at my parents' house always catches partway. Clunk.
+源> 直[なお]さなかった の か 。 | (You) didn't fix (it)? | off
 * camera in to=mei zoom=1.9 in=2
 mei sad
-月島> … 直[なお]す 前[まえ] に 、 出[で]て=出る きました=来る 。 | ...I left before I could.
+月島> … 直[なお]す 前[まえ] に 、 出[で]て=出る きました=来る 。 | ...(I) left before fixing (it).
 * mark door
 * wait 1.6
 [office mid cut=fade] Director Sasaki reads a sheet of paper at his desk, holding it very close. Tsukishima waits.
@@ -298,12 +298,12 @@ boss 92 puzzled hold=paper,both
 mei 256 plain
 + desk 110 200 90
 * wait 1
-佐々木> 「 申請[しんせい] 理由[りゆう] 。 朝[あさ] の 空気[くうき] は 、 一度[いちど] 失[うしな]えば 、 二度[にど] と 採取[さいしゅ] できない=できる ため 。 」 … 本気[ほんき] か ね 。 | "Grounds for request: once lost, a morning's air can't be collected again." ...Are you serious?
+佐々木> 「 申請[しんせい] 理由[りゆう] 。 朝[あさ] の 空気[くうき] は 、 一度[いちど] 失[うしな]えば 、 二度[にど] と 採取[さいしゅ] できない=できる ため 。 」 … 本気[ほんき] か ね 。 | "Reason for request: because morning air, once lost, can never be collected again." ...Are (you) serious?
 mei proud
 月島> はい 。 | Yes.
 * wait 1.4
 boss plain
-佐々木> … 判[はん] は 、 ここ で いい の か 。 | ...Do I stamp it here?
+佐々木> … 判[はん] は 、 ここ で いい の か 。 | ...Is here all right for the stamp?
 * sound stamp-thud
 * wait .8
 mei happy
@@ -316,10 +316,10 @@ mei 110 plain gloves=1 pose=seiza
 + n1crate 210 190 84
 mike 290 plain g=186 k=.7
 * wait 1.4
-月島> 八[はち] の 箱[はこ] 、 カーテン の 切[き]れ端[はし] 。 九[きゅう] の 箱[はこ] 、 井戸[いど] の 水[みず] の はず が 、 蒸発[じょうはつ] 。 十[じゅう] の 箱[はこ] 、 柱[はしら] … 背比[せいくら]べ の 傷[きず] が 、 二十三[にじゅうさん] 。 | Box eight, a scrap of curtain. Box nine, water from the well. Evaporated. Box ten, a piece of a pillar... with twenty-three marks where somebody's height was measured. | think
+月島> 八[はち] の 箱[はこ] 、 カーテン の 切[き]れ端[はし] 。 九[きゅう] の 箱[はこ] 、 井戸[いど] の 水[みず] の はず が 、 蒸発[じょうはつ] 。 十[じゅう] の 箱[はこ] 、 柱[はしら] … 背比[せいくら]べ の 傷[きず] が 、 二十三[にじゅうさん] 。 | Box eight, a scrap of curtain. Box nine, supposedly well water, evaporated. Box ten, a pillar... with twenty-three height marks. | think
 * wait 1
 mei puzzled
-月島> 十一[じゅういち] 。 … この 箱[はこ] だけ 、 名前[なまえ] が ない 。 | Eleven. ...This is the only one without a name on it. | think
+月島> 十一[じゅういち] 。 … この 箱[はこ] だけ 、 名前[なまえ] が ない 。 | Eleven. ...Only this box has no name. | think
 * mark noname
 * sound knock
 * wait 1
@@ -328,7 +328,7 @@ mei puzzled
 * noise none
 + n1schoolphoto 170 100 180
 * wait 2
-月島> 乗務[じょうむ] 日誌[にっし] に 挟[はさ]まって いた=いる の と 、 同[おな]じ 日[ひ] の 写真[しゃしん] だ 。 | It was taken the same day as the one I found in the crew records. | think
+月島> 乗務[じょうむ] 日誌[にっし] に 挟[はさ]まって いた=いる の と 、 同[おな]じ 日[ひ] の 写真[しゃしん] だ 。 | A photo from the same day as the one tucked into the crew records. | think
 * wait .8
 月島> 先生[せんせい] と 、 子供[こども] が … 十一人[じゅういちにん] 。 | The teacher, and... eleven children. | think
 * wait 1
@@ -338,12 +338,12 @@ mei 112 puzzled gloves=1 down,out hold=n1schoolphoto,r,30
 + desk 240 206 120
 + lamp 308 180 66
 * wait 1
-月島> 箱[はこ] は 、 十一[じゅういち] 。 子供[こども] も 、 十一人[じゅういちにん] 。 … では 、 数[かず] は 合[あ]う 。 | Eleven boxes. Eleven children. ...So the numbers match. | think
+月島> 箱[はこ] は 、 十一[じゅういち] 。 子供[こども] も 、 十一人[じゅういちにん] 。 … では 、 数[かず] は 合[あ]う 。 | Eleven boxes. Eleven children, too. ...Then the numbers match. | think
 * wait 1.2
 mei shock
-月島> … いや 。 合[あ]いすぎる 。 | ...No. They match too well. | think
+月島> … いや 。 合[あ]いすぎる 。 | ...No. (They) match too well. | think
 * camera in to=mei zoom=2 in=0
-月島> 写[うつ]って=写る いない=いる 人[ひと] が 、 一人[ひとり] いる 。 | There's somebody who isn't in it. | think
+月島> 写[うつ]って=写る いない=いる 人[ひと] が 、 一人[ひとり] いる 。 | There's one person who isn't in the picture. | think
 * mark nophoto
 * wait 1
 * camera home in=0
@@ -353,12 +353,12 @@ jii 268 plain hat=flat
 mei 70 puzzled gloves=1 down,out hold=n1schoolphoto,r,30
 * wait 1
 * mark missing
-源> ヨシオ 、 キヨ 、 竹[たけ] に 梅[うめ] … 。 十人[じゅうにん] まで は 、 すぐ に 言[い]える ん だ が な 。 | Yoshio, Kiyo, Take and Ume... I can give you ten of them, just like that.
+源> ヨシオ 、 キヨ 、 竹[たけ] に 梅[うめ] … 。 十人[じゅうにん] まで は 、 すぐ に 言[い]える ん だ が な 。 | Yoshio, Kiyo, Take and Ume... Up to ten, (I) can say right away, though.
 * wait 1
-?> 源 | いい 写真[しゃしん] だ 。 みんな 、 いる な 。 … 何[なに] か 、 腑[ふ] に 落[お]ちない 顔[かお] だ ね 。 | It's a good picture. They're all there. ...Something's bothering you. | 月島
-- right | はい 。 全員[ぜんいん] が 写[うつ]って=写る いる なら 、 これ は 、 だれ が 撮[と]った=撮る ん でしょう 。 | Yes. If everybody's in the picture, then who took it?
-- near | はい 。 腑抜[ふぬ]け な 写真[しゃしん] だ と 思[おも]います=思う 。 | Yes. I think it's a gutless picture. | 腑抜[ふぬ]け ？ ひどい 言[い]われよう だ な 。 どこ が 気[き] に 入[い]らん ？ | Gutless? That's a bit harsh. What's wrong with it?
-- wrong | いいえ 。 お腹[なか] が すいた=空く だけ です 。 | No. I'm only hungry. | … なら 、 たい焼[や]き を 食[く]え 。 腹[はら] が 減[へ]って=減る いて=いる は 、 見[み]える もの も 見[み]えん 。 | ...Then have some taiyaki. You can't see what's in front of you on an empty stomach.
+?> 源 | いい 写真[しゃしん] だ 。 みんな 、 いる な 。 … 何[なに] か 、 腑[ふ] に 落[お]ちない 顔[かお] だ ね 。 | A good picture. Everybody's there, right? ...Something doesn't sit right, by the look on (your) face. | 月島
+- right | はい 。 全員[ぜんいん] が 写[うつ]って=写る いる なら 、 これ は 、 だれ が 撮[と]った=撮る ん でしょう 。 | Yes. If everybody's in the picture, who took this?
+- near | はい 。 腑抜[ふぬ]け な 写真[しゃしん] だ と 思[おも]います=思う 。 | Yes. (I) think (it) is a gutless picture. | 腑抜[ふぬ]け ？ ひどい 言[い]われよう だ な 。 どこ が 気[き] に 入[い]らん ？ | Gutless? What a harsh thing to say. What don't (you) like about (it)?
+- wrong | いいえ 。 お腹[なか] が すいた=空く だけ です 。 | No. (I) am just hungry. | … なら 、 たい焼[や]き を 食[く]え 。 腹[はら] が 減[へ]って=減る いて=いる は 、 見[み]える もの も 見[み]えん 。 | ...Then eat taiyaki. On an empty stomach, (you) can't see even what can be seen.
 jii plain
 * wait 1.4
 &= before
@@ -366,19 +366,19 @@ jii plain
 * noise crickets
 + n1boxes 224 184 116
 mei 62 plain wear=overcoat
-月島> 「 いつか 、 取[と]り=取る に 来[く]る 人[ひと] が いる 。 」 そう 言[い]い残[のこ]した 人[ひと] が 、 五十年[ごじゅうねん] 、 守[まも]って いた=いる 箱[はこ] 。 | "One day, somebody will come for them." A man said that, and guarded these boxes for fifty years. | think
+月島> 「 いつか 、 取[と]り=取る に 来[く]る 人[ひと] が いる 。 」 そう 言[い]い残[のこ]した 人[ひと] が 、 五十年[ごじゅうねん] 、 守[まも]って いた=いる 箱[はこ] 。 | "Someday, somebody will come to get (them)." The man who left those words guarded these boxes for fifty years. | think
 [tone close time=night] The label on one of the boxes, in the handwriting of a child.
 * noise none
 + n1boxlabel 170 100 220
 月島> 「 月見沢[つきみざわ] 分校[ぶんこう] 、 一[いち] の はこ 。 」 | "Tsukimizawa Branch School, Box One." | think
-&= good | 撮[と]った=撮る 人[ひと] | Whoever Took It | 腑に落ちない is when something won't settle in your mind, and 腑抜け is a person with no backbone. Same 腑, very different day. You asked about the one person a photograph never shows.
+&= good | 撮[と]った=撮る 人[ひと] | The Person Who Took (It) | 腑に落ちない is when something won't settle in your mind, and 腑抜け is a person with no backbone. Same 腑, very different day. You asked about the one person a photograph never shows.
 ^ 「 腑[ふ] に 落[お]ちない 」 は 納得[なっとく] できない こと 、 「 腑抜[ふぬ]け 」 は 意気地[いくじ] の ない こと です 。 写真[しゃしん] に 写[うつ]らない 撮影者[さつえいしゃ] に 目[め] を 向[む]けた の が 、 見事[みごと] でした 。
 [n1linedusk mid time=evening] Gen looks at the photograph for a long time.
 * noise crickets
 jii 190 sad hat=flat down,out hold=n1schoolphoto,r,30
 mei 70 plain gloves=1
 * wait 1.6
-源> … 写真機[しゃしんき] なんて もの は 、 村[むら] に 一台[いちだい] しか なかった=ない 。 | ...There was only one camera in the whole village.
+源> … 写真機[しゃしんき] なんて もの は 、 村[むら] に 一台[いちだい] しか なかった=ない 。 | ...There was only one camera in the village.
 mei puzzled
 源> いちばん 上[うえ] の 家[いえ] に 、 な 。 | In the topmost house.
 * wait 2
@@ -392,13 +392,13 @@ mike 262 cream g=150 k=.62
 + taiyaki 226 142 46
 * sound paper
 * wait 1.4
-月島> … おいしい です 。 | ...It's good.
+月島> … おいしい です 。 | ...Delicious.
 * wait .8
 mei shock
 月島> 源[げん] さん 。 この 写真[しゃしん] 、 撮[と]った=撮る の は だれ です か 。 | Gen. Who took this picture?
 jii plain
 * wait 1
-源> … 食[く]って から 気付[きづ]く と は 、 あんた も 村[むら] の 子[こ] だ な 。 | ...Needed something in your stomach first. You'd have fit right in, in that village.
+源> … 食[く]って から 気付[きづ]く と は 、 あんた も 村[むら] の 子[こ] だ な 。 | ...Noticing only after eating. You're a village kid, too.
 * wait 1.6
 &= always
 % 隅[すみ] の 子[こ] | The Child in the Corner
@@ -410,21 +410,21 @@ mei 120 plain gloves=1
 + lamp 262 180 66
 + paper 190 184 60
 * wait 1
-月島> 目録[もくろく] は 、 十一行[じゅういちぎょう] 。 備考[びこう] 欄[らん] が 、 足[た]りなく=足りる なった=なる 。 | The list has eleven lines. I ran out of room for remarks. | think
+月島> 目録[もくろく] は 、 十一行[じゅういちぎょう] 。 備考[びこう] 欄[らん] が 、 足[た]りなく=足りる なった=なる 。 | The list is eleven lines. The remarks column ran out of room. | think
 * wait .6
 ミケ> ニャー 。 | Meow. | off
 mei happy
-月島> … ええ 。 書[か]きました=書く よ 、 感想[かんそう] 。 | ...Yes, all right. I wrote some remarks.
+月島> … ええ 。 書[か]きました=書く よ 、 感想[かんそう] 。 | ...Yes. (I) did write (them). Impressions.
 * wait 1
 [tone close time=night] The photograph, very close. At the end of the back row, a small girl is looking away from the camera, at something outside the picture.
 * clock none
 * noise none
 + n1photocorner 170 100 200
 * wait 2
-月島> 一人[ひとり] だけ 、 こちら を 見[み]て=見る いない=いる 。 | There's one who isn't looking this way. | think
+月島> 一人[ひとり] だけ 、 こちら を 見[み]て=見る いない=いる 。 | Only one isn't looking this way. | think
 * mark corner
 * wait 1
-月島> 名前[なまえ] の ない 箱[はこ] 。 源[げん] さん が 、 言[い]えなかった 子[こ] 。 | A box without a name. And the child Gen couldn't name. | think
+月島> 名前[なまえ] の ない 箱[はこ] 。 源[げん] さん が 、 言[い]えなかった 子[こ] 。 | The box with no name. The child Gen couldn't name. | think
 * wait 1.2
 [library mid time=night] Tsukishima turns the photograph over. There's something written on the back in faded pencil.
 * noise none
@@ -437,16 +437,16 @@ mei 112 puzzled gloves=1 down,out hold=n1photoback,r,30
 * mark fumi
 * wait 1.4
 mei plain
-月島> 知[し]らない=知る 名前[なまえ] だ 。 それ な の に 、 指[ゆび] が 、 離[はな]れない 。 | I don't know anybody called that. And I can't seem to let go of it. | think
+月島> 知[し]らない=知る 名前[なまえ] だ 。 それ な の に 、 指[ゆび] が 、 離[はな]れない 。 | A name (I) don't know. And yet (my) fingers won't let go. | think
 * wait 2
-&= next | 満[み]ちて いく=行く 月[つき] | Waxing
+&= next | 満[み]ちて いく=行く 月[つき] | The Waxing Moon
 [n1linedusk wide time=evening] Evening. Outside the open window, a tape recorder, a camera and an alarm clock stand in a row beside the track. Tsukishima folds her arms.
 * noise crickets
 mei 164 proud cross pose=sit g=170 k=.72
 + n1recorder 224 148 40
 + alarm 262 146 30
 + camera 104 146 36
-月島> 今度[こんど] こそ 、 証拠[しょうこ] を 残[のこ]します=残す 。 | This time, I'm going to have proof.
+月島> 今度[こんど] こそ 、 証拠[しょうこ] を 残[のこ]します=残す 。 | This time, (I) will leave proof.
 ミケ> ニャー 。 | Meow. | off
 ? 月島[つきしま] が 最初[さいしょ] に 書[か]いた=書く 目録[もくろく] に 、 満足[まんぞく] できなかった=できる の は なぜ か 。 | 物[もの] に こめられた 意味[いみ] が 、 何[なに] も 伝[つた]わらない=伝わる から 。 | 石[いし] の 数[かず] を 、 数[かぞ]え間違[まちが]えて いた=いる から 。 | 字[じ] が 乱[みだ]れて いて=いる 、 読[よ]みにくかった から 。
 = listing | 石、一、良好: every word is right, and none of it is about the stone. | Why wasn't Tsukishima happy with the first line of her list?

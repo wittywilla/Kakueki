@@ -1,4 +1,4 @@
-# a-n1-6 | N1 | 満[み]ちて いく=行く 月[つき] | Waxing
+# a-n1-6 | N1 | 満[み]ちて いく=行く 月[つき] | The Waxing Moon
 @ kind anime
 @ series the-moonlit-timetable 6
 @ subtitles off
@@ -94,30 +94,30 @@ mei 256 plain
 * wait 1
 佐々木> 「 録音機[ろくおんき] 、 一台[いちだい] 。 写真機[しゃしんき] 、 一台[いちだい] 。 観測[かんそく] 補助員[ほじょいん] 、 一台[いちだい] 。 」 … 一台[いちだい] ？ | "Tape recorder, one. Camera, one. Observation assistant, one unit." ...One unit?
 mei happy
-月島> 遺失物係[いしつぶつがかり] から 、 三日間[みっかかん] 、 借[か]りました=借りる 。 | It's on loan from Lost Property. For three days.
+月島> 遺失物係[いしつぶつがかり] から 、 三日間[みっかかん] 、 借[か]りました=借りる 。 | (I) borrowed (it) from Lost Property for three days.
 [office wide] An old yellow robot rolls in from the right, looking very sure of itself.
 mei 64 happy
 boss 168 shock
 ponkotsu 276 plain from=right by=slide in=1.4
 * sound robot-beep
 * wait .8
-ポンコツ3号> ピッ 。 最新型[さいしんがた] の 、 観測[かんそく] 装置[そうち] です 。 | Beep. I am the latest model of observation device.
+ポンコツ3号> ピッ 。 最新型[さいしんがた] の 、 観測[かんそく] 装置[そうち] です 。 | Beep. (I) am the latest observation device.
 * wait .8
 boss puzzled
-佐々木> … 最新[さいしん] 。 | ...Latest.
+佐々木> … 最新[さいしん] 。 | ...The latest.
 [office mid] Sasaki turns the form over, and back again.
 * clock none
 boss 92 puzzled down,out hold=n1loanform,r,46
 mei 256 plain
 + desk 110 200 90
 * mark flour
-?> 佐々木 | 最後[さいご] の 行[ぎょう] だ が ね 。 「 小麦粉[こむぎこ] 、 一[いち]キロ 」 と いう の は 、 何[なん] だ 。 | Now, this last line. "Flour, one kilogram." What's that for? | 月島
-- right | 線路[せんろ] に 薄[うす]く まいて 、 何[なに] か が 通[とお]った=通る 痕跡[こんせき] を 確[たし]かめる ため です 。 | I'll dust it over the rails, to see if anything leaves a trace.
-- near | 線路[せんろ] に 薄[うす]く まいて 、 何[なに] か が 通[とお]る 前兆[ぜんちょう] を 確[たし]かめる ため です 。 | I'll dust it over the rails, to look for omens of something passing. | 前兆[ぜんちょう] ？ … 占[うらな]い に 、 会社[かいしゃ] の 金[かね] は 出[だ]せん よ 。 | Omens? ...The company doesn't pay for fortune-telling.
-- wrong | お好[この]み焼[や]き を 焼[や]く ため です 。 | I'm going to make okonomiyaki. | … 線路[せんろ] で か 。 | ...On the track?
+?> 佐々木 | 最後[さいご] の 行[ぎょう] だ が ね 。 「 小麦粉[こむぎこ] 、 一[いち]キロ 」 と いう の は 、 何[なん] だ 。 | Now, the last line. What is this "flour, one kilogram"? | 月島
+- right | 線路[せんろ] に 薄[うす]く まいて 、 何[なに] か が 通[とお]った=通る 痕跡[こんせき] を 確[たし]かめる ため です 。 | To spread thinly on the track, and check for traces of something having passed.
+- near | 線路[せんろ] に 薄[うす]く まいて 、 何[なに] か が 通[とお]る 前兆[ぜんちょう] を 確[たし]かめる ため です 。 | To spread thinly on the track, and check for omens of something about to pass. | 前兆[ぜんちょう] ？ … 占[うらな]い に 、 会社[かいしゃ] の 金[かね] は 出[だ]せん よ 。 | Omens? ...(I) can't spend company money on fortune-telling.
+- wrong | お好[この]み焼[や]き を 焼[や]く ため です 。 | To cook okonomiyaki. | … 線路[せんろ] で か 。 | ...On the track?
 boss plain
 * wait 1
-佐々木> … 領収書[りょうしゅうしょ] は 、 もらって=もらう おきなさい 。 | ...Be sure to keep the receipt.
+佐々木> … 領収書[りょうしゅうしょ] は 、 もらって=もらう おきなさい 。 | ...Get a receipt.
 * sound stamp-thud
 [n1lineday mid cut=fade] The afternoon. Gen leans in at the window by the old track. Tsukishima is holding a kilo of flour.
 * clock 15:30
@@ -125,18 +125,18 @@ boss plain
 jii 96 puzzled hat=flat
 mei 234 plain down,out hold=n1flour,r,60
 * wait 1
-源> 粉[こな] なんか 持[も]って=持つ 、 何[なに] を 揚[あ]げる ん だ い 。 | Flour? What are you frying?
+源> 粉[こな] なんか 持[も]って=持つ 、 何[なに] を 揚[あ]げる ん だ い 。 | Carrying flour, what are (you) going to fry?
 mei happy
 月島> 線路[せんろ] です 。 | The track.
 * wait 1
 jii laugh
 * wait .8
 jii plain
-源> … 満月[まんげつ] は 、 四日[よっか] 先[さき] だ ぞ 。 | ...It's four days to the full moon, you know.
+源> … 満月[まんげつ] は 、 四日[よっか] 先[さき] だ ぞ 。 | ...The full moon is four days away, you know.
 mei puzzled
-月島> 暦[こよみ] も ご覧[らん] に ならず に 、 よく お分[わ]かり です ね 。 | You didn't even look at a calendar.
+月島> 暦[こよみ] も ご覧[らん] に ならず に 、 よく お分[わ]かり です ね 。 | (You) know that well, without even looking at a calendar.
 jii happy
-源> 数[かぞ]える の が 、 癖[くせ] で ね 。 | Counting's a habit of mine.
+源> 数[かぞ]える の が 、 癖[くせ] で ね 。 | Counting is (my) habit, you see.
 * mark habit
 * wait 1
 % 待[ま]つ と いう 処理[しょり] | A Process Called Waiting
@@ -149,12 +149,12 @@ jii happy
 mei 206 plain pose=sit g=170 k=.72
 mike 258 sleepy pose=loaf g=150 k=.62
 * wait 1.6
-月島> 満月[まんげつ] まで 、 あと 四日[よっか] 。 今夜[こんや] 、 列車[れっしゃ] は 来[こ]ない=来る 。 … 来[こ]ない=来る こと を 、 確[たし]かめる 夜[よる] だ 。 | Four days to the full moon. There's no train tonight. ...Tonight's for making sure there isn't. | think
+月島> 満月[まんげつ] まで 、 あと 四日[よっか] 。 今夜[こんや] 、 列車[れっしゃ] は 来[こ]ない=来る 。 … 来[こ]ない=来る こと を 、 確[たし]かめる 夜[よる] だ 。 | Four more days until the full moon. Tonight, the train won't come. ...A night for making sure that (it) doesn't come. | think
 [tabletop close time=night] A rusty rail, close up. It's been dusted with flour, as white and smooth as fresh snow.
 * noise crickets
 + n1railflour 170 100 190
 * wait 1.4
-月島> 小麦粉[こむぎこ] 、 よし 。 録音[ろくおん] 、 よし 。 | Flour, check. Recorder, check. | off
+月島> 小麦粉[こむぎこ] 、 よし 。 録音[ろくおん] 、 よし 。 | Flour, good. Recording, good. | off
 * sound clock-tick
 [n1linewax mid time=night] Tsukishima and the robot wait side by side. The robot's head turns slowly from left to right and back.
 * clock 23:52
@@ -162,29 +162,29 @@ mike 258 sleepy pose=loaf g=150 k=.62
 mei 104 plain
 ponkotsu 236 plain
 * wait 1.2
-ポンコツ3号> ピッ 。 本日[ほんじつ] の 予測[よそく] 。 列車[れっしゃ] が 来[く]る 確率[かくりつ] 、 零[れい] パーセント 。 月[つき] が きれい な 確率[かくりつ] 、 百[ひゃく]パーセント 。 | Beep. Tonight's forecast. Chance of a train: zero percent. Chance of a beautiful moon: a hundred percent.
+ポンコツ3号> ピッ 。 本日[ほんじつ] の 予測[よそく] 。 列車[れっしゃ] が 来[く]る 確率[かくりつ] 、 零[れい] パーセント 。 月[つき] が きれい な 確率[かくりつ] 、 百[ひゃく]パーセント 。 | Beep. Today's forecast. Probability that the train comes, zero percent. Probability that the moon is beautiful, one hundred percent.
 mei happy
-月島> それ は 、 予測[よそく] で は なく=ない 、 感想[かんそう] です ね 。 | That isn't a forecast. It's an opinion.
+月島> それ は 、 予測[よそく] で は なく=ない 、 感想[かんそう] です ね 。 | That's not a forecast but an opinion, isn't it?
 * wait 1
-ポンコツ3号> … 質問[しつもん] です 。 「 待[ま]つ 」 と は 、 どの よう な 処理[しょり] です か 。 | ...I have a question. What kind of process is "waiting"?
+ポンコツ3号> … 質問[しつもん] です 。 「 待[ま]つ 」 と は 、 どの よう な 処理[しょり] です か 。 | ...Question. What kind of process is "waiting"?
 mei puzzled
 * wait 1
-月島> … 何[なに] も 起[お]きない=起きる 時間[じかん] を 、 何[なに] か が 起[お]きる 時間[じかん] と して=する 、 過[す]ごす こと 、 でしょう か 。 | ...Spending time when nothing happens as if it were time when something will. I suppose.
+月島> … 何[なに] も 起[お]きない=起きる 時間[じかん] を 、 何[なに] か が 起[お]きる 時間[じかん] と して=する 、 過[す]ごす こと 、 でしょう か 。 | ...Spending time when nothing happens as time when something happens, perhaps?
 * mark waiting
 * wait 1
 ポンコツ3号> それ は 、 故障[こしょう] で は ない の です か 。 | Isn't that a malfunction?
 mei laugh
 * wait .8
-月島> … よく 、 そう 言[い]われます 。 | ...So I've been told.
+月島> … よく 、 そう 言[い]われます 。 | ...(I) am often told so.
 [n1linewax mid time=night] The wind has turned cold. Tsukishima has put on her coat. She looks up at the moon.
 * noise wind
 mei 104 plain wear=overcoat
 ponkotsu 236 plain
-ポンコツ3号> 月島[つきしま] さん は 、 だれ か を 待[ま]った こと が あります=ある か 。 | Have you ever waited for anybody?
+ポンコツ3号> 月島[つきしま] さん は 、 だれ か を 待[ま]った こと が あります=ある か 。 | Tsukishima, have (you) ever waited for somebody?
 * camera in to=mei zoom=1.9 in=2
 mei sad
 * wait 1
-月島> 待[ま]たせた こと なら 、 あります=ある 。 二年[にねん] ほど 。 | I've kept somebody waiting. For about two years.
+月島> 待[ま]たせた こと なら 、 あります=ある 。 二年[にねん] ほど 。 | (I) have made (somebody) wait. For about two years.
 * wait 1.6
 [n1linewax wide time=night] Mike opens their eyes, gets up, and walks away along the sill without a sound.
 * clock 0:12
@@ -198,7 +198,7 @@ mike 258 plain g=150 k=.62
 mike offR by=walk in=1.6
 * wait .6
 mei puzzled
-月島> ミケ ？ … 一分[いっぷん] 、 早[はや]い 。 | Mike? ...A minute early. | think
+月島> ミケ ？ … 一分[いっぷん] 、 早[はや]い 。 | Mike? ...One minute early. | think
 * wait 1
 [tone close time=night] The alarm clock, close up. It's thirteen minutes past midnight.
 * clock none
@@ -219,7 +219,7 @@ ponkotsu 246 plain
 mei tired
 月島> … 何[なに] も 、 来[こ]なかった 。 | ...Nothing came. | think
 * wait .8
-ポンコツ3号> ピッ 。 観測[かんそく] を 終了[しゅうりょう] します=する 。 異常[いじょう] 、 なし 。 | Beep. Observation complete. Nothing unusual.
+ポンコツ3号> ピッ 。 観測[かんそく] を 終了[しゅうりょう] します=する 。 異常[いじょう] 、 なし 。 | Beep. Ending observation. Abnormalities, none.
 * wait 1.2
 % 四分[よんぷん] の 穴[あな] | A Four-Minute Hole
 [library mid cut=fade] The next morning. Tsukishima sits at the desk with the tape recorder, chin in hand. She's been listening for hours.
@@ -229,7 +229,7 @@ mei 130 tired chin
 + desk 200 204 130
 + n1recorder 236 180 70
 * wait 1.2
-月島> 虫[むし] の 声[こえ] 。 虫[むし] の 声[こえ] 。 ミケ の あくび 。 虫[むし] の 声[こえ] 。 | Crickets. Crickets. Mike, yawning. Crickets. | think
+月島> 虫[むし] の 声[こえ] 。 虫[むし] の 声[こえ] 。 ミケ の あくび 。 虫[むし] の 声[こえ] 。 | Insects singing. Insects singing. Mike's yawn. Insects singing. | think
 * wait 1.2
 mei puzzled
 * noise none
@@ -240,8 +240,8 @@ mei shock
 * noise none
 + n1recorder 170 100 230
 * wait 2.6
-月島> 切[き]れて いない=いる 。 テープ は 、 回[まわ]って=回る いる 。 音[おと] だけ が 、 ない 。 | It hasn't cut out. The tape's running. It's only the sound that's gone. | think
-月島> 満月[まんげつ] で も ない 夜[よる] に 。 | And the moon isn't even full. | think
+月島> 切[き]れて いない=いる 。 テープ は 、 回[まわ]って=回る いる 。 音[おと] だけ が 、 ない 。 | (It) isn't cut. The tape is running. Only the sound is missing. | think
+月島> 満月[まんげつ] で も ない 夜[よる] に 。 | On a night that isn't even a full moon. | think
 * wait 2
 [library mid] Tsukishima stares at the recorder with a stopwatch in her hand. Her lips move as she counts.
 * clock none
@@ -252,7 +252,7 @@ mei 130 shock down,hold hold=stopwatch,r
 * noise crickets
 mei plain
 * wait 1
-月島> 三分[さんぷん] 、 五十九[ごじゅうきゅう] … 四分[よんぷん] 。 ちょうど 、 四分[よんぷん] 。 | Three fifty-nine... four minutes. Exactly four minutes. | think
+月島> 三分[さんぷん] 、 五十九[ごじゅうきゅう] … 四分[よんぷん] 。 ちょうど 、 四分[よんぷん] 。 | Three minutes, fifty-nine... four minutes. Exactly four minutes. | think
 * mark silence
 ?? 録音[ろくおん] に は 、 どんな おかしな 点[てん] が あった=ある か 。 | 虫[むし] の 声[こえ] が 、 ちょうど 四分間[よんぷんかん] だけ 消[き]えて=消える いた=いる 。 | 列車[れっしゃ] の 走[はし]る 音[おと] が 、 四分間[よんぷんかん] だけ 入[はい]って=入る いた=いる 。 | 機械[きかい] が 止[と]まり 、 四分間[よんぷんかん] 、 何[なに] も 録音[ろくおん] されて=する いなかった=いる 。
 = silence | The tape never stopped. Only the crickets did, for exactly four minutes. | What was strange about the recording?
@@ -265,32 +265,32 @@ jii 62 plain hat=flat
 mei 166 happy down,wave
 ponkotsu 282 plain
 * wait 1
-源> 俺[おれ] は 、 部屋[へや] に は 入[はい]れん よ 。 約束[やくそく] だろう 。 | I can't come in there. You promised, didn't you?
+源> 俺[おれ] は 、 部屋[へや] に は 入[はい]れん よ 。 約束[やくそく] だろう 。 | I can't go in the room. (It) is a promise, right?
 mei sweat
-月島> … では 、 そこ で 、 聞[き]いて=聞く いて=いる ください=下さる 。 | ...Then please just listen from there.
+月島> … では 、 そこ で 、 聞[き]いて=聞く いて=いる ください=下さる 。 | ...Then please listen from there.
 * wait .8
 [library mid] Gen and the robot look each other over. Neither of them blinks.
 * clock none
 jii 92 puzzled hat=flat
 ponkotsu 246 plain
 + doorway 92 250 150 back
-源> … 見[み]ない=見る 顔[かお] だ な 。 | ...I don't know your face.
-ポンコツ3号> ピッ 。 最新型[さいしんがた] です 。 | Beep. I am the latest model.
+源> … 見[み]ない=見る 顔[かお] だ な 。 | ...A face (I) don't know.
+ポンコツ3号> ピッ 。 最新型[さいしんがた] です 。 | Beep. (I) am the latest model.
 jii happy
 * wait .8
-源> そう か い 。 俺[おれ] も 、 昔[むかし] は そう だった=です 。 | Are you? So was I, once.
+源> そう か い 。 俺[おれ] も 、 昔[むかし] は そう だった=です 。 | Is that so? I was, too, long ago.
 * wait 1.2
 [library mid] The robot's eyes blink. Tsukishima leans toward it.
 * clock none
 mei 104 puzzled
 ponkotsu 240 plain
-月島> 昨夜[さくや] の 零時十三分[れいじじゅうさんぷん] から 、 十七分[じゅうななふん] まで 。 あなた の 記録[きろく] は 、 どう なって=なる います=いる か 。 | Last night, from thirteen past midnight to seventeen past. What do your records say?
+月島> 昨夜[さくや] の 零時十三分[れいじじゅうさんぷん] から 、 十七分[じゅうななふん] まで 。 あなた の 記録[きろく] は 、 どう なって=なる います=いる か 。 | From thirteen to seventeen minutes past midnight last night. What do your records say?
 ポンコツ3号> ピッ 。 … 記録[きろく] が 、 ありません=ある 。 | Beep. ...There are no records.
 mei shock
 * wait 1
-月島> 故障[こしょう] です か 。 | A malfunction?
+月島> 故障[こしょう] です か 。 | Malfunction?
 * wait 1.4
-ポンコツ3号> いいえ 。 … 待[ま]って=待つ いました=いる 。 | No. ...I was waiting.
+ポンコツ3号> いいえ 。 … 待[ま]って=待つ いました=いる 。 | No. ...(I) was waiting.
 * mark robot
 * camera in to=mei zoom=1.9 in=0
 * wait 2
@@ -298,7 +298,7 @@ mei shock
 * noise birds
 + n1railpaws 170 100 190
 * wait 1.8
-月島> 車輪[しゃりん] の 跡[あと] は 、 ない 。 ミケ の 足跡[あしあと] だけ 。 ここ で 止[と]まって=止まる 、 … 帰[かえ]って=帰る いる 。 | No wheel marks. Only Mike's. They stopped here... and came back. | think
+月島> 車輪[しゃりん] の 跡[あと] は 、 ない 。 ミケ の 足跡[あしあと] だけ 。 ここ で 止[と]まって=止まる 、 … 帰[かえ]って=帰る いる 。 | No wheel tracks. Only Mike's footprints. (They) stop here, ...and go back. | think
 * wait 1
 [library mid] Director Sasaki stands at the door. Mike sits in front of him, looking very pleased.
 * noise office
@@ -306,16 +306,16 @@ mei shock
 boss 246 puzzled
 mike 150 proud g=196 k=1.1
 * wait 1
-佐々木> … 廊下[ろうか] に 、 白[しろ]い 足跡[あしあと] が 続[つづ]いて=続く いる ん だ が 。 | ...There's a trail of white paw prints all down the corridor.
+佐々木> … 廊下[ろうか] に 、 白[しろ]い 足跡[あしあと] が 続[つづ]いて=続く いる ん だ が 。 | ...There are white footprints all along the corridor.
 ミケ> ニャー 。 | Meow.
 * wait .8
-佐々木> 観測[かんそく] 補助員[ほじょいん] は 、 一台[いちだい] と 聞[き]いて=聞く いた=いる が ね 。 | I was told there was only one observation assistant.
+佐々木> 観測[かんそく] 補助員[ほじょいん] は 、 一台[いちだい] と 聞[き]いて=聞く いた=いる が ね 。 | (I) heard that there was one observation assistant, though.
 * wait 1
 [tone close] The one picture the camera took. It shows an empty track at night, and Mike, looking up at something.
 * noise none
 + n1nightshot 170 100 190
 * wait 1.8
-月島> 何[なに] も 、 写[うつ]って=写る いない=いる 。 … では 、 ミケ は 、 何[なに] を 見上[みあ]げて いる 。 | There's nothing in it. ...Then what's Mike looking up at? | think
+月島> 何[なに] も 、 写[うつ]って=写る いない=いる 。 … では 、 ミケ は 、 何[なに] を 見上[みあ]げて いる 。 | Nothing shows up in (it). ...Then what is Mike looking up at? | think
 * mark nightshot
 * wait 1.4
 [library mid] Gen stands at the door. He's listening to the tape with his eyes shut.
@@ -327,32 +327,32 @@ mei 224 puzzled down,out hold=n1nightshot,r,22
 jii plain
 * wait .8
 * mark verdict
-?> 源 | … それ で 、 あんた は 、 何[なに] か が 通[とお]った=通る と 思[おも]う の か い 。 | ...So. Do you think something passed by? | 月島
-- right | 断定[だんてい] は できません=できる 。 ただ 、 何[なに] も 通[とお]らなかった と も 、 言[い]い切[き]れません 。 | I can't say for certain. But I can't say that nothing did, either.
-- near | 何[なん] と も 、 言[い]い尽[つ]くせません 。 | There are no words for it. | ほう 、 言葉[ことば] に 尽[つ]くせん ほど 感動[かんどう] した=する の か い 。 虫[むし] の 声[こえ] に ？ | Oh? You were moved beyond words? By crickets?
-- wrong | いいえ 。 機械[きかい] が 壊[こわ]れて=壊れる いた=いる だけ です 。 | No. The machine was just broken. | … こいつ の 前[まえ] で 、 よく それ が 言[い]えた な 。 | ...You said that right in front of it.
+?> 源 | … それ で 、 あんた は 、 何[なに] か が 通[とお]った=通る と 思[おも]う の か い 。 | ...So, do you think something passed? | 月島
+- right | 断定[だんてい] は できません=できる 。 ただ 、 何[なに] も 通[とお]らなかった と も 、 言[い]い切[き]れません 。 | (I) can't say for certain. But (I) can't quite say that nothing passed, either.
+- near | 何[なん] と も 、 言[い]い尽[つ]くせません 。 | (I) can't fully put (it) into words. | ほう 、 言葉[ことば] に 尽[つ]くせん ほど 感動[かんどう] した=する の か い 。 虫[むし] の 声[こえ] に ？ | Oh, (you) were moved beyond words? By insects singing?
+- wrong | いいえ 。 機械[きかい] が 壊[こわ]れて=壊れる いた=いる だけ です 。 | No. The machine was just broken. | … こいつ の 前[まえ] で 、 よく それ が 言[い]えた な 。 | ...How can (you) say that, right in front of this fellow?
 jii plain
 * wait 1.2
 &= before
 [library mid time=night] Tsukishima holds up the back of an old photograph. There's a name on it in pencil.
 * noise none
 mei 112 puzzled gloves=1 down,out hold=n1photoback,r,30
-月島> 「 フミ 、 わらって 。 」 … 知[し]らない=知る 名前[なまえ] な の に 、 忘[わす]れられない=忘れる 。 | "Smile, Fumi." ...I don't know the name, and I can't forget it. | think
+月島> 「 フミ 、 わらって 。 」 … 知[し]らない=知る 名前[なまえ] な の に 、 忘[わす]れられない=忘れる 。 | "Smile, Fumi." ...A name (I) don't know, yet can't forget. | think
 [n1linedusk mid time=evening] Tsukishima stands at the open window by the old track with her arms folded.
 * noise crickets
 mei 150 proud cross
-月島> 今度[こんど] こそ 、 証拠[しょうこ] を 残[のこ]します=残す 。 | This time, I'm going to have proof.
-&= good | 言[い]い切[き]れない | Not Without a Doubt | 言い切れない leaves a door open: you can't say so flatly. 言い尽くせない is when words run out. You stopped just where the evidence did, and that's what made him talk.
+月島> 今度[こんど] こそ 、 証拠[しょうこ] を 残[のこ]します=残す 。 | This time, (I) will leave proof.
+&= good | 言[い]い切[き]れない | Can't Quite Say | 言い切れない leaves a door open: you can't say so flatly. 言い尽くせない is when words run out. You stopped just where the evidence did, and that's what made him talk.
 ^ 「 言[い]い切[き]れない 」 は 断言[だんげん] できない こと 、 「 言[い]い尽[つ]くせない 」 は 言葉[ことば] で は 表[あらわ]しきれない こと です 。 証拠[しょうこ] の 範囲[はんい] を 守[まも]った 、 誠実[せいじつ] な 答[こた]え でした 。
 [library mid] Gen's whole face has softened.
 * noise birds
 + doorway 92 250 150 back
 jii 92 happy hat=flat
 mei 246 plain
-源> いい 答[こた]え=答える だ 。 … 俺[おれ] も 昔[むかし] 、 やった=やる よ 。 小麦粉[こむぎこ] まで 、 同[おな]じ だ 。 | That's a good answer. ...I did all this once, you know. Right down to the flour.
+源> いい 答[こた]え=答える だ 。 … 俺[おれ] も 昔[むかし] 、 やった=やる よ 。 小麦粉[こむぎこ] まで 、 同[おな]じ だ 。 | A good answer. ...I did (it) too, long ago. The same, right down to the flour.
 mei shock
 * wait 1
-月島> 結果[けっか] は 。 | And what happened?
+月島> 結果[けっか] は 。 | And the result?
 jii laugh
 * wait .8
 源> 雀[すずめ] が 太[ふと]った 。 | The sparrows got fat.
@@ -364,25 +364,25 @@ jii laugh
 mei 104 sad
 ponkotsu 250 sad back=1
 * wait .8
-月島> … 申[もう]し訳[わけ] ありません=ある でした=です 。 壊[こわ]れて=壊れる いる の は 、 私[わたし] の 耳[みみ] かもしれません=かもしれない 。 | ...I'm so sorry. Perhaps it's my ears that are broken.
+月島> … 申[もう]し訳[わけ] ありません=ある でした=です 。 壊[こわ]れて=壊れる いる の は 、 私[わたし] の 耳[みみ] かもしれません=かもしれない 。 | ...(I) am very sorry. What's broken may be my ears.
 * wait 1
 ponkotsu plain back=0
-ポンコツ3号> ピッ 。 謝罪[しゃざい] を 、 受理[じゅり] しました=する 。 耳[みみ] の 点検[てんけん] を 、 お勧[すす]め します=する 。 | Beep. Apology accepted. I recommend having your ears inspected.
+ポンコツ3号> ピッ 。 謝罪[しゃざい] を 、 受理[じゅり] しました=する 。 耳[みみ] の 点検[てんけん] を 、 お勧[すす]め します=する 。 | Beep. Apology accepted. An ear inspection is recommended.
 mei laugh
 * wait 1.4
 &= always
-% 六百十八[ろっぴゃくじゅうはち] 回[かい] | Six Hundred and Eighteen
+% 六百十八[ろっぴゃくじゅうはち] 回[かい] | Six Hundred and Eighteen Times
 [office mid time=evening cut=fade] The end of the loan. The robot stands in front of Tsukishima before it rolls home. Tsukishima has the form in her hand.
 * clock 17:00
 * noise office
 ponkotsu 92 plain
 mei 218 plain down,out hold=n1loanform,r,46
 * wait .8
-ポンコツ3号> ピッ 。 貸出[かしだし] 期間[きかん] が 、 終了[しゅうりょう] します=する 。 | Beep. The loan period is now over.
+ポンコツ3号> ピッ 。 貸出[かしだし] 期間[きかん] が 、 終了[しゅうりょう] します=する 。 | Beep. The loan period is ending.
 mei happy
-月島> 三日間[みっかかん] 、 ありがとう ございました=ございます 。 | Thank you for your three days.
+月島> 三日間[みっかかん] 、 ありがとう ございました=ございます 。 | Thank you for the three days.
 * wait 1.4
-ポンコツ3号> … 次[つぎ] の 満月[まんげつ] に も 、 待[ま]って=待つ いて=いる も よろしい です か 。 | ...At the next full moon, may I wait again?
+ポンコツ3号> … 次[つぎ] の 満月[まんげつ] に も 、 待[ま]って=待つ いて=いる も よろしい です か 。 | ...May (I) wait at the next full moon, too?
 mei shock
 * wait 1
 mei happy
@@ -396,7 +396,7 @@ jii 104 plain pose=sit g=170 k=.72 hat=flat
 mike 168 plain g=150 k=.62
 mei 228 plain pose=sit g=170 k=.72 wear=overcoat face=-1
 * wait 1.4
-月島> 源[げん] さん は 、 ご覧[らん] に なった=なる こと が ある ん です か 。 あの 列車[れっしゃ] を 。 | Have you ever seen it, Gen? That train?
+月島> 源[げん] さん は 、 ご覧[らん] に なった=なる こと が ある ん です か 。 あの 列車[れっしゃ] を 。 | Gen, have (you) ever seen (it)? That train.
 * wait 1.6
 [tone close time=night] A small pocket notebook, lying open. Both sides are covered with rows and rows of small yellow circles.
 * clock none
@@ -404,49 +404,49 @@ mei 228 plain pose=sit g=170 k=.72 wear=overcoat face=-1
 + n1moonbook 170 100 200
 * sound page-turn
 * wait 1.2
-源> 六百十八回[ろっぴゃくじゅうはっかい] 。 この 五十年[ごじゅうねん] の 、 満月[まんげつ] の 数[かず] だ 。 曇[くも]り の 晩[ばん] も 、 数[かぞ]えた 。 | Six hundred and eighteen. That's how many full moons there've been in fifty years. I counted the cloudy ones, too. | off
+源> 六百十八回[ろっぴゃくじゅうはっかい] 。 この 五十年[ごじゅうねん] の 、 満月[まんげつ] の 数[かず] だ 。 曇[くも]り の 晩[ばん] も 、 数[かぞ]えた 。 | Six hundred and eighteen times. The number of full moons in these fifty years. (I) counted the cloudy nights, too. | off
 * mark moons
 * wait 1.2
 [n1linewax mid time=night] Gen looks down the track, to where it bends out of sight.
 * noise crickets
 jii 110 plain hat=flat
 mei 244 puzzled wear=overcoat
-源> 列車[れっしゃ] は 、 一度[いちど] も 見[み]とらん 。 | And I've never once seen that train.
+源> 列車[れっしゃ] は 、 一度[いちど] も 見[み]とらん 。 | (I) haven't seen the train even once.
 mei shock
 * wait 1.6
 * camera in to=mei zoom=1.9 in=0
-月島> … 一度[いちど] も 。 | ...Not once?
+月島> … 一度[いちど] も 。 | ...Not even once.
 * wait .8
 * camera in to=jii zoom=1.9 in=0
 jii happy
-源> スジ を 引[ひ]いた=引く の は 、 俺[おれ] だ から な 。 … 引[ひ]いた=引く 者[もの] が 、 待[ま]たんで どう する 。 | Well, I'm the one who drew the line. ...If the man who drew it won't wait for it, who will?
+源> スジ を 引[ひ]いた=引く の は 、 俺[おれ] だ から な 。 … 引[ひ]いた=引く 者[もの] が 、 待[ま]たんで どう する 。 | The one who drew the line is me, after all. ...If the one who drew (it) doesn't wait, what then?
 * wait 1.6
 [n1linewax mid time=night] Tsukishima has closed her hand round something in her coat pocket. She doesn't look at Gen.
 * noise crickets
 jii 110 plain hat=flat
 mei 244 sad wear=overcoat
 * wait 1
-月島> 私[わたし] は 、 見[み]て=見る しまった=しまう 。 たった 一度[いちど] 、 居合[いあ]わせた だけ で 。 | I have. I was only there the once, by chance, and I saw it. | think
+月島> 私[わたし] は 、 見[み]て=見る しまった=しまう 。 たった 一度[いちど] 、 居合[いあ]わせた だけ で 。 | I saw (it). Just by being there one single time. | think
 * mark secret
 * wait .8
-月島> 言[い]わなければ=言う 。 | I have to tell him. | think
+月島> 言[い]わなければ=言う 。 | (I) have to say (it). | think
 * wait 1
-月島> … 冷[ひ]えて きました=来る ね 。 | ...It's getting cold, isn't it?
+月島> … 冷[ひ]えて きました=来る ね 。 | ...It's gotten cold, hasn't it?
 jii happy
-源> ああ 。 茶[ちゃ] でも 、 飲[の]む か 。 | It is. How about some tea?
+源> ああ 。 茶[ちゃ] でも 、 飲[の]む か 。 | Yeah. Shall (we) have some tea?
 * wait 1
 [tone close time=night] An old ticket, close up, with a hole punched in it.
 * noise none
 + oldticket 170 100 200
 * wait 1.4
-月島> … 言[い]えなかった 。 | ...I couldn't. | think
+月島> … 言[い]えなかった 。 | ...(I) couldn't say (it). | think
 * wait 2
 &= next | 車掌[しゃしょう] の 名簿[めいぼ] | The Conductor's List
 [tabletop close] An old page with one straight, clean edge. On it is a column of names, each with a tick beside it. One name has been crossed out.
 * noise none
 + n1crewlist 170 100 190
-月島> この 切[き]り口[くち] … 乗務[じょうむ] 日誌[にっし] から 消[き]えた=消える 、 あの 一枚[いちまい] 。 | This edge... It's the page that went missing from the crew records. | off
-源> … すまん 。 切[き]った=切る の は 、 俺[おれ] だ 。 | ...I'm sorry. I'm the one who cut it out. | off
+月島> この 切[き]り口[くち] … 乗務[じょうむ] 日誌[にっし] から 消[き]えた=消える 、 あの 一枚[いちまい] 。 | This cut edge... That one page that vanished from the crew records. | off
+源> … すまん 。 切[き]った=切る の は 、 俺[おれ] だ 。 | ...Sorry. The one who cut (it) was me. | off
 ? 月島[つきしま] は 「 待[ま]つ 」 と いう こと を 、 どう 説明[せつめい] した=する か 。 | 何[なに] も 起[お]きない=起きる 時間[じかん] を 、 何[なに] か が 起[お]きる 時間[じかん] と して=する 過[す]ごす こと 。 | 何[なに] か が 起[お]きる まで 、 時間[じかん] を 忘[わす]れて=忘れる 眠[ねむ]る こと 。 | 起[お]きた=起きる こと を 、 後[あと] から 何度[なんど] も 思[おも]い出[だ]す こと 。
 = waiting | Ponkotsu thought it sounded like a malfunction. By the next morning, it knew better. | How did Tsukishima explain "waiting"?
 ^ 「 何[なに] も 起[お]きない 時間[じかん] を 、 何[なに] か が 起[お]きる 時間[じかん] と して 、 過[す]ごす こと 」 と 答[こた]えて います 。
