@@ -294,7 +294,7 @@ const TORSO = 'M-17-86q0-10 10-10h14q10 0 10 10l1 37q-18 5-36 0z';
 const CAST = {
   haru: { leg: DOTS, top: () => p(TORSO, W) + p('M-9-96q9 10 18 0M-3-88v10M3-88v9M-10-61h20', 'none', LW * .8) },
   ken: { sleeve: CHECK, leg: G, top: () => inked(TORSO, CHECK) + p('M-8-96l8 9l8-9', W, LW * .8) + p('M0-87v38', 'none', LW * .7) + [-79, -69, -59].map(y => o(3.5, y, 1, 1, K, 0)).join('') },
-  mei: { legw: 7.5, top: () => p(TORSO, W) + p('M-8-96q8 9 16 0', 'none', LW * .8) + p('M0-87l-6-3v6zM0-87l6-3v6z', K, LW * .4), fall: [.5, 17.5, 23, DENSE] },
+  mei: { legw: 7.5, top: () => p(TORSO, W) + p('M0-84v28', 'none', LW * .7) + [-77, -69, -61].map(y => o(3.2, y, 1.2, 1.2, K, 0)).join('') + p('M-7-97L-14-91L-7-82L0-88L7-82L14-91L7-97Q0-91-7-97z', W, LW * .8) + p('M0-87l-6-3v6zM0-87l6-3v6z', K, LW * .4), fall: [.5, 17.5, 23, DENSE] },
   boss: { sleeve: DENSE, leg: DENSE, top: () => inked(TORSO, DENSE) + p('M-8-96l8 13l8-13z', W) + p('M-2.500-88h5l2 17l-4.500 5l-4.500-5z', K, LW * .4) },
   get attendant() { return CAST.clerk; },
   clerk: { leg: G, top: () => p(TORSO, W) + inked('M-11-83h22l2 35q-13 3-26 0z', DOTS, LW * .8) + p('M-11-83l3-12M11-83l-3-12M-6-96l6 7l6-7', 'none', LW * .8) },
