@@ -12,6 +12,7 @@ export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station ca
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
 // Sounds made from recordings in the shared sound library. Loops play in the background, with * noise.
 export const RECORDED = w('door-slide door-open door-close knock footsteps running train-pass train-brake thunder phone-buzz phone-ring keyboard paper page-turn stamp-thud dishes pour kettle cloth umbrella-open splash clock-tick camera-shutter whoosh pop boing slide-up slide-down drum-roll rimshot sad-sting record-scratch sparkle thump crash robot-beep applause laugh cat-meow heartbeat snap pick-up put-down write stamp-gold points plastic-bag coin-drop machine-button vending coffee-machine printer lift-ding register scan receipt door-auto doorbell keys clock-strike switch-on switch-off slurp munch fry water-tap water-drops bath-bucket school-bell crossing crosswalk temple-bell shrine-bell clap-twice offering taiko festival-flute fireworks wind-chime bamboo bike-bell car-pass plane cabin-ding ferry-horn train-toy char-hello char-happy char-surprised char-puzzled char-giggle char-aww char-sleepy char-nod purr box label-peel spin rattle whistle clack wood-tap squeak cricket koto shamisen flute music-box ding');
+RECORDED.push(...w('lullaby lullaby-new lullaby-end')); // the N3 series' song
 export const LOOPS = w('rain heavy-rain birds wind waves train-ride crickets cicadas crowd office cafe stream kitchen festival bus-ride cabin');
 export const SOUNDS = w('door doors beep drop lift coin till tap already good jingle oops leave arrive melody steam sale snooze win near miss pick place pair pass arrived terminus').concat(RECORDED);
 export const NOISES = w('none konbini supa platform train evening home hall reading motor').concat(LOOPS);
@@ -33,6 +34,9 @@ export const PROPS = w(`
   stamp card liftin liftgap notice noticelong noticeone paperball calculator onestar mikan bowl buswin tin wilt cakebox statuenose slip radish checkout dumbbell stopwatch salt treadmill taxi
   van rearmirror alarm alarmring coffee chest devil devilsad devilhold water oldphoto kingcat diagram classphoto resignation track clockfive clockeight oldticket
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
+  n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
+  n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
+  n3ringing n3number n3phonetable
 `);
 export const HELD = w(`
   box key mop phone umbrella cake camera clock photo pudding onigiri jug bill paper blank book club fork spoon bag suitcase plant lantern daruma bonsai trash bird crow roomba scales robot sign
@@ -40,6 +44,7 @@ export const HELD = w(`
   brush teabowl shogi fan wallet coin hammer chopsticks sockblack basket papers receipt phonering scissors remote stamp card calculator shards paperball mikan bowl tin wilt cakebox slip radish
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
+  n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number
 `);
 // Limits, so that one file can't slow down everyone who opens it.
 export const MAX = { file: 300000, line: 700, stories: 60, scenes: 90, steps: 400, lines: 320, figures: 8, props: 24, asks: 14, cast: 24, words: 300, options: 4, choices: 4, title: 80, text: 200, english: 320, note: 500, wait: 10, problems: 50 };
