@@ -108,3 +108,13 @@ export const TOWNS = {
     from: ['https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/shigen/dashikata.html', 'https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/moerugomi.html', 'https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/moenaigomi.html', 'https://www.city.kobe.lg.jp/a04164/kurashi/recycle/gomi/dashikata/bunbetsukubun/hinmokugoto/ogatagomi/shoritesuryo.html'],
   },
 };
+// Fukuoka starts collecting plastic on its own on February 1, 2027. Until then it's burnable. The game follows the real date, and says both.
+export const CHANGES = { fukuoka: { on: '2027-02-01', read: '2027-01-01', ja: '二月[にがつ] 一日[ついたち] から 、 プラスチック は 別[べつ] の 袋[ふくろ] です 。', en: 'From February 1, 2027, plastic goes in a bag of its own.',
+  before: 'Until January 31, 2027, plastic goes with burnable trash.', after: 'Since February 1, 2027, plastic goes in its own light blue bag. Before that, it was burnable.',
+  kinds: { pla: ['プラスチック', 'plastic, in the light blue bag', 'green'] },
+  old: { tray: ['burn', 'Burnable until January 31, 2027. From February 1 it\'s recycled.'], hanger: ['burn', 'Burnable until January 31, 2027. From February 1 it\'s recycled.'], cap: ['burn', 'Burnable until January 31, 2027. From February 1 it\'s recycled.'] },
+  items: { tray: ['pla', 'Recycled since February 1, 2027. Before that, it was burned.'], hanger: ['pla', 'Things made only of plastic count, if every side is under 50 cm.'], cap: ['pla', 'Plastic caps and labels go in the light blue bag.'] } } };
+export const today = (d = new Date()) => new Date(d.getTime() + 9 * 36e5).toISOString().slice(0, 10); // The day in Japan.
+// The rules of a town on a day.
+export const rulesOn = (id, day = today()) => { const t = TOWNS[id], c = CHANGES[id]; return !c ? t : day < c.on ? { ...t, items: { ...t.items, ...c.old } } : { ...t, kinds: { burn: t.kinds.burn, ...c.kinds, ...t.kinds }, items: { ...t.items, ...c.items } }; };
+for (const id of Object.keys(CHANGES)) TOWNS[id] = rulesOn(id);

@@ -2,14 +2,27 @@
 // menu: what to do today. spot: move to another picture. readoff: find a line on a label or a notice. putin: put each thing where it goes. bench: get something ready.
 // gauge: set an amount. gather: pick out exactly what someone asked for. dayof: find a day on a calendar.
 // Everything works by dragging, by tapping and from the keyboard, and nothing has a clock.
-import { h, fill, setting, sayBtn, toast } from './core.js';
+import { h, fill, setting, sayBtn, toast, jp, S } from './core.js';
 import { plain } from './text.js';
 import { ROLE } from './cast.js';
 import { sfx, ambience } from './sound.js';
 import { picture } from './daily-art.js';
+import { LEVELS, NAMES, helpOf } from './daily-levels.js';
+import { onlyJa, turnJa } from './daily-only.js';
 const WEEK = ['日', '月', '火', '水', '木', '金', '土'], DAYS = ['Sunday', 'Monday', 'Tuesday', 'Wednesday', 'Thursday', 'Friday', 'Saturday'];
 
-export function dailyTools({ s, g, set, panel, view, show, live, next, wait, judge, react, tell, voice, J, talking, mood, html, mode, english, count }) {
+export function dailyTools({ s, g, set, panel, view, show, live, next, wait, judge, react, tell, voice, J, talking, mood, html, mode, english, count, id, title, help }) {
+  // The level and the Japanese-only switch. Both are kept on this device.
+  const kept = k => { try { return localStorage.getItem(k); } catch { return null; } }, keep = (k, v) => { try { localStorage.setItem(k, v); } catch {} };
+  const levelNow = () => { const k = kept('kk-daily-level'), mine = setting('level'); return LEVELS.includes(k) ? k : mine === 'N5' && S.cards.size < 30 ? 'NEW' : LEVELS.includes(mine) ? mine : 'N5'; };
+  let level = levelNow(), only = false, prompts = false; const mine = id.startsWith('d-');
+  const turn = () => { if (only || prompts) for (const x of [panel, g.foot]) turnJa(x, t => jp(t), only); };
+  const apply = () => { level = levelNow(); only = onlyJa(); const o = helpOf(level); prompts = o.prompts; panel.toggleAttribute('data-bare', o.bare); const top = g.stage.parentNode?.querySelector('.gname'), fx = g.stage.parentNode?.querySelector('.tools button'); if (top) { top.dataset.en ||= top.textContent; fill(top, only ? jp(title) : top.dataset.en); top.lang = only ? 'ja' : 'en'; } if (fx) { fill(fx, only ? jp('効果音[こうかおん]') : 'Effects'); fx.lang = only ? 'ja' : 'en'; } help({ ...o, english: o.english && !only, quiet: o.quiet || only, only }); turn(); };
+  const few = list => (helpOf(level).few && list.length > 4 ? list.slice(0, 4) : list);
+  if (mine) { set.dataset.daily = ''; queueMicrotask(() => { if (g.live) apply(); }); new MutationObserver(turn).observe(panel, { childList: true, subtree: true, characterData: true }); new MutationObserver(turn).observe(g.foot, { childList: true, subtree: true }); }
+  const picker = again => h('div.dlevels', h('div.dlvrow', { role: 'group', 'aria-label': only ? 'レベル' : 'Level' }, LEVELS.map(x => h('button', { type: 'button', 'aria-pressed': String(x === level), onclick: () => { keep('kk-daily-level', x); again(x); } }, h('b', { lang: 'ja' }, NAMES[x][0]), !only && h('small', NAMES[x][1])))),
+    h('button.donly', { type: 'button', role: 'switch', 'aria-checked': String(only), onclick: () => { keep('kk-only-ja', only ? '0' : '1'); again('only'); } }, h('i', { 'aria-hidden': 'true' }), h('span', h('b', { lang: 'ja' }, jp('日本語[にほんご]だけ')), !only && h('small', 'Japanese only'))));
+  s.ending = root => { if (mine && only) turnJa(root, t => jp(t), true); };
   const words = ja => J(ja, { tap: false }), small = en => h('small.tr.keep', { hidden: !english() }, en), pic = (k, o) => html('pic', picture(k, o));
   const near = (text, head = ' Not quite.') => { panel.querySelector('.nearnote')?.remove(); mood('think'); sfx('tap'); tell(h('p.nearnote', { role: 'status' }, h('strong', h('span', { lang: 'ja' }, 'おしい！'), head), ' ' + text)); };
   const clear = () => panel.querySelector('.nearnote')?.remove(), reveal = () => panel.querySelectorAll('.tr.keep').forEach(x => (x.hidden = false));
@@ -26,8 +39,10 @@ export function dailyTools({ s, g, set, panel, view, show, live, next, wait, jud
   const D = {
     // list: [{ v, k, ja, en, level }]. A link to one of them goes straight there. "Surprise me" deals them like a pack of cards.
     async menu({ key, prompt = 'What would you like to do?', list, note, links }) {
-      if (list.some(x => x.v === s.theme)) return live(s.theme); mood('wave'); set.dataset.talk = ''; const mine = setting('level');
-      const v = await new Promise(ok => { fill(panel, h('p.cue', prompt), h('div.dmenu', list.map(x => h('button.dpick', { type: 'button', onclick: () => ok(x.v) }, pic(x.k), h('span', h('strong', words(x.ja)), h('small', x.en)), h('b.dlevel', { class: x.level === mine ? 'mine' : '' }, x.level)))), note && h('p.muted.dnote', note), links && h('details.dlinks', h('summary', 'Where the rules come from'), h('ul', links.map(([name, urls]) => h('li', name + ': ', urls.map((u, i) => [i ? ', ' : '', h('a', { href: u, target: '_blank', rel: 'noopener' }, 'page ' + (i + 1))])))))); panel.scrollTop = 0; fill(g.foot, h('button.btn.wide', { onclick: () => ok(s.vary(key, list).v) }, 'Surprise me')); });
+      set.dataset.daily = '';
+      if (mine) apply(); s.level = level;
+      if (list.some(x => x.v === s.theme)) return live(s.theme); mood('wave'); set.dataset.talk = ''; 
+      const v = await new Promise(ok => { const draw = at => { fill(panel, h('p.cue', prompt), mine && picker(k => { sfx('tap'); apply(); s.level = level; draw(k); }), h('div.dmenu', list.map(x => h('button.dpick', { type: 'button', onclick: () => ok(x.v) }, pic(x.k), h('span', h('strong', words(x.ja)), h('small', x.en)), h('b.dlevel', { class: x.level === level || (level === 'NEW' && x.level === 'N5') ? 'mine' : '' }, x.level)))), note && h('p.muted.dnote', note), links && h('details.dlinks', h('summary', 'Where the rules come from'), h('ul', links.map(([name, urls]) => h('li', name + ': ', urls.map((u, i) => [i ? ', ' : '', h('a', { href: u, target: '_blank', rel: 'noopener' }, 'page ' + (i + 1))])))))); panel.scrollTop = 0; fill(g.foot, h('button.btn.wide', { onclick: () => ok(s.vary(key, list).v) }, 'Surprise me')); if (at) (at === 'only' ? panel.querySelector('.donly') : panel.querySelector('.dlvrow [aria-pressed=true]'))?.focus({ preventScroll: true }); }; draw(); });
       sfx('tap'); return live(v);
     },
     async spot(name, { cls = '', text, ja, fx, bed, ms = 400, face = 'happy', ...more } = {}) {
@@ -36,13 +51,13 @@ export function dailyTools({ s, g, set, panel, view, show, live, next, wait, jud
     },
     // rows: [{ v, ja, en }]. Every line can be picked, and one of them says what you're looking for.
     readoff({ prompt, line, kind = 'notice', title, k, rows, answer, good, wrong = 'Look at each line again. Tap English for a hint.' }) {
-      return s.solve(prompt, { line, answer, right: good, wrong, list: rows, box: bs => h('div.dpaper.' + kind, h('div.dhead', k && pic(k), h('strong', words(title[0])), small(title[1])), bs), draw: (b, o) => { b.className = 'dline'; b.append(h('span', words(o.ja)), small(o.en)); } });
+      return s.solve(prompt, { line, answer, right: good, wrong, list: rows, box: bs => h('div.dpaper.' + kind, h('div.dhead', k && pic(k), h('strong', words(title[0])), small(title[1])), bs), draw: (b, o) => { b.className = 'dline'; b.append(h('span.dlab', words(o.ja))); if (o.val) { b.append(h('span.dval', words(o.val))); b.classList.add('two'); } b.append(small(o.en)); } });
     },
     // list: [{ v, k, en }]. Small pictures to choose from, such as the marks on a care label.
     picture({ prompt, line, list, answer, good, wrong }) { return s.solve(prompt, { line, answer, right: good, wrong, list, box: bs => h('div.dpics', bs), draw: (b, o) => { b.className = 'dpicture'; b.setAttribute('aria-label', o.en); b.append(pic(o.k)); } }); },
     // items: [{ k, o?, ja, en, to, why }], boxes: [{ v, ja, en, tone?, k? }]. `to` may be a list when more than one place is fine. Gives back how many went somewhere else first.
     async putin({ prompt, line, items, boxes, done: well = 'Everything\'s in the right place.', hint = 'Drag it, or pick it and then pick a place.' }) {
-      let held = null, slips = 0; const missed = new Set(), left = new Set(items), say = h('p.dstatus', { role: 'status' }), ends = [];
+      if (!/\b(six|seven)\b/i.test(prompt)) items = few(items); let held = null, slips = 0; const missed = new Set(), left = new Set(items), say = h('p.dstatus', { role: 'status' }), ends = [];
       const hold = it => { held = it; tiles.forEach((b, x) => b.setAttribute('aria-pressed', String(x === it))); };
       const tiles = new Map(items.map(it => { const b = h('button.dthing', { type: 'button', 'aria-pressed': 'false', onclick: () => { hold(it); sfx('lift'); } }, pic(it.k, it.o), h('span', words(it.ja)), small(it.en)); b.addEventListener('lifted', () => { hold(it); sfx('lift'); }); draggable(b, els => { const at = bins.find(x => els.includes(x.el)); if (at) put(at); }); return [it, b]; }));
       const bins = boxes.map(o => { const inside = h('span.dheld'), el = h('button.dbox', { type: 'button', 'data-tone': o.tone, onclick: () => put(x) }, o.k && pic(o.k), h('b', words(o.ja)), h('small', o.en), inside), x = { o, el, inside }; return x; });

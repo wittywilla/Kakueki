@@ -2,6 +2,8 @@
 
 ## Next
 
+- The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
+- Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.
 - **The konbini and the supa are more than shopping now.** Pay a bill, send a parcel, print a document, heat your lunch, read a label, catch the evening stickers, buy a whole fish, or work a shift yourself.
 - **Pay first:** a small game in both shops about what you may do before the register, and what has to wait until after it, such as blending a smoothie or adding hot water to cup noodles.
 - **Eight new places in side quests:** the laundromat, the ramen shop, the bakery, the hair salon, karaoke, the library, the drugstore and the summer festival. Each has three things to do, from N5 up to N2 or N1.

@@ -1,5 +1,6 @@
 // A short way to write a visit. A turn is [who, Japanese, English], a choice { q, o: [[Japanese, English, tone, note?, reply?]] }, a gap { b, x, o: [answer, ...others], n }, or a function that does something with the hands.
 // Gives back how many things went a little wrong. Nothing is ever taken away for it: it only steers the ending.
+import { lastQuestion } from './daily-levels.js';
 export const G = 'good', K = 'okay', X = 'oops';
 export async function run(s, turns) {
   let off = 0;
@@ -15,7 +16,7 @@ export async function run(s, turns) {
 // The other two things someone could pick, from a longer list.
 export const two = (s, all, not) => s.shuffle(all.filter(x => x !== not)).slice(0, 2);
 // A whole visit from a list of jobs: { key: { k: picture, ja, en, level, ends: { key: [Japanese, English, mood, text] }, play } }. The menu, the endings and the links all come from that one list.
-export const visit = ({ jobs, prompt, ...q }) => ({ level: 1, ...q, endings: Object.assign({}, ...Object.values(jobs).map(j => j.ends)), async play(s) { return jobs[await s.menu({ key: q.id, prompt, list: Object.entries(jobs).map(([v, { k, ja, en, level }]) => ({ v, k, ja, en, level })) })].play(s); } });
+export const visit = ({ jobs, prompt, ...q }) => ({ level: 1, ...q, endings: Object.assign({}, ...Object.values(jobs).map(j => j.ends)), async play(s) { const end = await jobs[await s.menu({ key: q.id, prompt, list: Object.entries(jobs).map(([v, { k, ja, en, level }]) => ({ v, k, ja, en, level })) })].play(s); await lastQuestion(s, q.id); return end; } });
 // Ways to answer that come up all day long.
 export const thanks = (q = 'What do you say?') => ({ q, o: [['ありがとうございます 。', 'Thank you.', G], ['どうも 。', 'Thanks.', G], ['ごめんなさい 。', "I'm sorry.", X, 'There\'s nothing to be sorry about. ありがとうございます is all you need.']] });
 export const CLERKS = ['shiba', 'cat', 'otter', 'fox', 'sheep', 'elephant', 'hedgehog', 'bear'];
