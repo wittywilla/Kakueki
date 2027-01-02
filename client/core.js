@@ -39,6 +39,7 @@ export const LINES = {
   N5: { name: 'N5 Line', jp: 'N5線', about: 'First words and sentences' }, N4: { name: 'N4 Line', jp: 'N4線', about: 'Everyday conversation' },
   N3: { name: 'N3 Line', jp: 'N3線', about: 'Opinions and feelings' }, N2: { name: 'N2 Line', jp: 'N2線', about: 'News and work' }, N1: { name: 'N1 Line', jp: 'N1線', about: 'Full nuance' },
   EK: { name: 'Ekimae', jp: '駅前', about: 'Daily life around the station' }, TK: { name: 'Tokyo Line', jp: '東京線', about: 'How people really talk' },
+  VI: { name: 'Travel Line', jp: '旅線', about: 'What to say on a trip' }, LV: { name: 'Living Line', jp: '暮らし線', about: 'Settling in and everyday paperwork' },
 };
 export const S = { user: null, settings: {}, cards: new Map(), items: new Map(), content: null, data: null, byWord: new Map() };
 export const setting = k => S.settings[k] ?? { furigana: 'smart', romaji: false, goal: 10, retention: 0.9, level: 'N5', voice: '', rate: 0.75, kanjiKana: false, theme: 'auto', follow: 'fade', typing: 'advanced', speaking: 'on', course: 1, courseAsked: 0 }[k];
@@ -116,8 +117,13 @@ export async function saveSettings(patch) { Object.assign(S.settings, patch); do
 
 export const unsaved = () => toast(S.user?.inside ? 'You finished, but Kakueki couldn\'t save it on this device.' : 'You finished, but we couldn\'t reach the server to save it.');
 
-let toastTimer;
-export function toast(msg) { const t = document.getElementById('toast'); t.textContent = msg; t.className = 'on'; clearTimeout(toastTimer); toastTimer = setTimeout(() => (t.className = ''), 4000); }
+let toastTimer, toastSize;
+// In a lesson or a game it sits just above the panel with the feedback, or beside it on a low, wide screen, and moves when the panel grows.
+export function toast(msg) {
+  const t = document.getElementById('toast'); t.textContent = msg; t.className = 'on'; clearTimeout(toastTimer); toastSize?.disconnect();
+  const foot = document.querySelector('.player>.foot'), put = () => { const r = foot?.isConnected && foot.getBoundingClientRect(), beside = r && r.left > 40 && r.top < innerHeight / 3; t.style.bottom = r?.height && !beside ? `${Math.min(innerHeight - r.top + 10, innerHeight * .7)}px` : ''; t.style.left = beside ? `${r.left / 2}px` : ''; t.style.maxWidth = beside ? `${r.left - 24}px` : ''; };
+  put(); if (foot && window.ResizeObserver) (toastSize = new ResizeObserver(put)).observe(foot); toastTimer = setTimeout(() => { t.className = ''; toastSize?.disconnect(); }, 4000);
+}
 export function sheet(title, ...kids) {
   const root = document.getElementById('sheet-root'), back = document.activeElement; root.replaceChildren();
   const close = () => { d.close(); };
@@ -160,9 +166,15 @@ function speakVox(text, { rate, pace: fixed, kana, role, me }) {
   if (me) player.onplaying = () => { const step = () => { if (reading !== me) return; if (player.duration) me.frac(player.currentTime / player.duration); requestAnimationFrame(step); }; step(); };
   // Only the line that's playing now may clear the player. A line that was cut off reports back late, and mustn't touch the one after it.
   return new Promise(done => {
-    const fin = r => { if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
+    let watch = 0; const fin = r => { clearInterval(watch); if (turn === mineNow) { turn = null; player.onended = player.onerror = player.onplaying = null; stopPlayer = null; document.dispatchEvent(new CustomEvent('kk-voice', { detail: false })); } done(r); };
     stopPlayer = r => { player.pause(); fin(r); }; player.onended = () => fin(true); player.onerror = () => fin('failed');
-    const start = src => { player.src = src; player.preservesPitch = player.webkitPreservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed')); };
+    const start = src => { player.src = src; player.preservesPitch = player.webkitPreservesPitch = true; player.defaultPlaybackRate = player.playbackRate = v.recorded ? speed : 1; player.play().catch(e => fin(e.name === 'AbortError' || e.name === 'NotAllowedError' ? false : 'failed'));
+    // A browser may never say that a clip has ended, and everything after it would wait for ever. So this moves on a second after the end, or after six seconds without moving. A clip that's paused or still loading is left alone. It starts with the clip, or the one before would count as ended.
+    let was = -1, still = 0; watch = setInterval(() => {
+      const t = player.currentTime, end = player.ended || player.duration - t < .1; if (t !== was || (!end && (player.paused || player.readyState < 3))) { was = t; still = 0; return; }
+      if (++still >= (end ? 4 : 24)) { player.pause(); fin(true); } // counted, not timed, so waking from sleep doesn't skip a line
+    }, 250);
+    };
     if (!S.user?.inside) return start(lineAt(q)); whole(lineAt(q)).then(b => { if (turn !== mineNow) return; URL.revokeObjectURL(held); start(held = URL.createObjectURL(b)); }).catch(() => fin('failed'));
   });
 }
@@ -243,9 +255,25 @@ export function jp(text, { tap, more } = {}) {
   }
   return wrap;
 }
+// A spoken phrase has no spaces, so this finds where a line may break: 救急車を / 呼んで / ください. The longest part sets the size, so that it always fits.
+export function phraseParts(w) {
+  const cut = w.replace(/([ぁ-んを、。？！・])(?=[おご]?[一-龠々０-９\dA-Za-zァ-ヶ（])/g, (m, c) => (/[おごっ]/.test(c) ? c : c + '|'))
+    .replace(/([はがをにでともの、])(?=いま|あり|ど[このれう]|いく|いつ|いり|いけ|なら|なく|なけ|こ[のれこ]|そ[のれ]|もら|でき|つな|つけ|つら|ひど|よろ|よく|か[かき]|すぐ|だめ|だれ|ござ|はい|はぐ|ほか|やさ|ゆっ|ちょ|も[うっ]|ずっ|じめ|みんな)/g, '$1|').replace(/([をに])(?=なり|する|しま|した|して)/g, '$1|')
+    .replace(/(.)(?=ください|もらえ|いただ|しまい|まいり|いいです|ありが|ありま|ございま|よろしい|しれませ|おきます|おります|かかりま)/g, '$1|').replace(/([一-龠ァ-ヶー]{2})(?=したい)/g, '$1|').replace(/([てで])(?=いますか?$)/g, '$1|').split('|').filter(Boolean);
+  const out = []; for (const p of cut) { const was = out[out.length - 1]; if (was && (/^もう$|まも$|なる$|落とし$|後ろ$|[買使]い$|[一二三]か$/.test(was) || /^[用箱]/.test(p) || (/[一-龠][きりみちしけえべれせぎびげ]$/.test(was) && /^[一-龠]/.test(p) && !/少し$/.test(was)) || p.length < 2)) out[out.length - 1] += p; else out.push(p); }
+  return out;
+}
+// The same places in its reading.
+function kanaParts(parts, kana) {
+  if (!/、/.test(kana) && parts.some(p => /[一-龠]、/.test(p))) return [kana]; // no way to tell where it splits
+  const any = c => /[ぁ-んー]/.test(c) ? c : /[ァ-ヶ]/.test(c) ? `[${c}${String.fromCharCode(c.charCodeAt(0) - 96)}]` : /[、。？！・（）]/.test(c) ? c + '?' : '';
+  const m = new RegExp('^' + parts.map(p => '(' + p.replace(/[^ぁ-んァ-ヶー、。？！・（）]+/g, '\0').split('').map(c => c === '\0' ? '.+?' : any(c)).join('') + ')').join('') + '$').exec(kana);
+  return m ? m.slice(1) : [kana];
+}
+export const inPhrases = (text, parts = phraseParts(text)) => h('span', { style: `font-size:min(1em,calc((100vw - 76px)/${Math.max(...parts.map(p => p.length))}))` }, parts.map(p => [h('wbr'), h('span.nobr', p)]));
 export const wordFace = (item, { reading = true } = {}) => {
-  const w = item.word || item.phrase; const kids = [h('span.jp', { lang: 'ja' }, w)];
-  if (reading && hasKanji(w)) kids.push(h('span.reading', { lang: 'ja' }, item.kana));
+  const w = item.word || item.phrase, parts = item.phrase && phraseParts(w), kids = [h('span.jp', { lang: 'ja' }, parts ? inPhrases(w, parts) : w)];
+  if (reading && hasKanji(w)) kids.push(h('span.reading', { lang: 'ja' }, parts ? inPhrases(item.kana, kanaParts(parts, item.kana)) : item.kana));
   if (reading && setting('romaji')) kids.push(h('span.romaji', toRomaji(item.kana)));
   return kids;
 };

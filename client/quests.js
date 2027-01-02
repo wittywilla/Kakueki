@@ -4,6 +4,8 @@ import { VENDING } from './vending-list.js';
 import { ERRANDS } from './errands.js';
 import { PEOPLE } from './people.js';
 import { JOURNEYS } from './journey.js';
+import { LIFE, LIFE_TRIPS } from './life-all.js';
+import { ABROAD_QUESTS } from './abroad-quests.js';
 import { MANNERS } from './manners-list.js';
 import { OUTINGS } from './outing-list.js';
 import { DAILY } from './daily.js';
@@ -358,10 +360,11 @@ export const QUESTS = [
       return kind ? 'kind' : lunch ? 'lunch' : to.v;
     },
   },
-  ...RIDES, ...MORE_RIDES, ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...MANNERS, ...DAILY, ...STORIES, ...FOOD, ...GESTURES, ...OUTINGS, ...VENDING,
+  ...RIDES, ...MORE_RIDES, ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...MANNERS, ...DAILY, ...STORIES, ...FOOD, ...GESTURES, ...OUTINGS, ...VENDING, ...ABROAD_QUESTS, ...LIFE,
 ];
 // Lessons that lead straight into a trip, with the part that practises them.
 export const TRIPS = {
+  ...LIFE_TRIPS,
   'N5-03': ['a-supa', 'count', 'Ask for the right number of things'], 'N5-06': ['a-konbini', 'where', 'Ask where things are'], 'N5-07': ['a-densha', 'time', 'Ask when the next train comes'], 'N5-10': ['a-konbini', 'order', 'Order a coffee'], 'N5-12': ['a-supa', 'sale', 'Catch the half-price sale'], 'N5-13': ['a-supa', 'describe', 'Help a lost child'], 'N5-16': ['a-densha', 'types', 'Local or express? Pick your train'],
   'N5-19': ['a-supa', 'describe', 'Describe what someone is wearing'], 'N5-26': ['a-konbini', 'count', 'Order steamed buns by the number'], 'N5-27': ['a-supa', 'count', 'Use the right counter'], 'N5-30': ['a-densha', 'time', 'Hear the time of the next train'], 'N5-32': ['a-supa', 'describe', 'Describe what someone is wearing'], 'N5-33': ['a-konbini', 'order', 'Order a coffee'],
   'EK-01': ['a-konbini', 'send', 'Send a parcel from the konbini'], 'EK-02': ['a-supa', 'taste', 'Try a free sample'], 'EK-03': ['a-densha', 'ticket', 'Buy a paper ticket'], 'TK-06': ['a-densha', 'types', 'Local or express? Pick your train'], 'N4-04': ['a-densha', 'change', 'Find out where to change'], 'N4-09': ['a-konbini', 'polite', 'Ask a favour politely'], 'N4-26': ['a-densha', 'delay', "When the train's late"],

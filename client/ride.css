@@ -61,3 +61,10 @@
 /* Answers break between phrases, not in the middle of a word. */
 .set[data-frame^=go-]~.panel .opt .phrase,.ridegame .opt .phrase{display:inline-block;max-width:100%}
 .gear>.n{z-index:2}@media(max-width:359px){.stopask .btn{padding-inline:4px;white-space:nowrap;font-size:1rem}}
+/* A station that the train doesn't stop at: its sign goes past the window once. */
+.railsign{animation:railsign 2.6s linear both}@keyframes railsign{from{transform:translateX(190px)}to{transform:translateX(-190px)}}
+@media(prefers-reduced-motion:reduce){.railsign{animation:none}}
+/* Long names, such as "local for Chuo Station", get a whole row on a small screen. */
+@media(max-width:520px){.gears:has(.longest){grid-template-columns:1fr}.gears:has(.longest) .gear{grid-template-columns:72px 1fr;align-items:center;align-content:center;min-height:84px;padding:6px 10px;column-gap:10px}.gears:has(.longest) .gear .gpict{width:72px;grid-row:1/span 2}.gears:has(.longest) .gear :is(.gname,small){justify-self:start;text-align:left}}
+/* A notice is printed on pale paper, or lit up on black, whatever the theme. */
+.scene .notice small.tr{color:#4A5862}.scene .notice.ledlook small.tr{color:#FFD79A}

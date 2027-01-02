@@ -10,10 +10,10 @@
 運賃箱|うんちんばこ|n|fare box
 お札|おさつ|n|banknote
 百円玉|ひゃくえんだま|n|100-yen coin
-千円札|せんえんさつ|n|1,000-yen note
+千円札|せんえんさつ|n|1,000-yen bill
 優先席|ゆうせんせき|n|priority seat
 車内|しゃない|n|inside a bus or train
 満員|まんいん|n|packed with people
-空車|くうしゃ|n|taxi that's free
-高速バス|こうそくバス|n|long-distance coach
+空車|くうしゃ|n|taxi that's available
+高速バス|こうそくバス|n|highway bus
 始発|しはつ|n|first train or bus of the day

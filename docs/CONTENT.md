@@ -4,7 +4,7 @@ All content is plain text in `content/`. Numbered files (`vocab-n4-2.txt`, `kanj
 
 - **Vocabulary** `content/vocab-n4.txt`: a station header `# English name|日本語|romaji`, then about 18 to 24 related words as `word|kana|pos|meaning`. `pos` is one of `n vs v1 v5 vk adj-i adj-na adv exp pn num ctr conj`. `vs` words are the bare noun. Kana is hiragana, or katakana for loanwords. Meanings are short, in British spelling, and different from the meaning of any other word in the course, because they appear as quiz options.
 - **Examples and notes for words** `content/examples-n4.txt`: see [Examples for words](#examples-for-words) below.
-- **Kanji** `content/kanji.txt`: a level header `# N4`, then `字|オン,オン|くん,くん|meaning|strokes`. Kun readings are the kanji's own part only (食 is た). At least one on reading; at most three of each, commonest first. No kanji may repeat across files.
+- **Kanji** `content/kanji.txt`: a level header `# N4`, then `字|オン,オン|くん,くん|meaning|strokes`. Kun readings are the kanji's own part only (食 is た). At least one on reading, unless the official list gives none (株 has only かぶ); at most three of each, commonest first. No kanji may repeat across files.
 - **Grammar** `content/grammar.txt`: `# N4`, then `@ title|short meaning`, one paragraph of explanation, then two examples as `- sentence|English|wrong,wrong,wrong`. Sentences use spaces between tokens, `漢字[かんじ]` furigana on every kanji, and `{…}` around the tested part. The three wrong options must be clearly wrong in that sentence, not just less common. Explain nuance: formality, who says it, what it implies, and what learners confuse it with.
 - **Stories** `content/journeys.txt`: the format is documented at the top of that file. A scene with no `->` runs on into the next one.
 - **Conversations** `content/talks-n5.txt` to `talks-n1.txt`, and **Ekimae Radio** `content/radio.txt`: see [below](#conversations-and-ekimae-radio).
@@ -39,12 +39,35 @@ Writing about LGBTQ+ people? Read [INCLUSION.md](INCLUSION.md) first.
 
 Everything must be original writing. The JLPT publishes no official lists, so choose items commonly taught at each level. Run `npm test` to check it.
 
+## Visiting and living in Japan
+
+Each topic has three parts, and a test checks that all of them are there.
+
+| Part | Where it lives |
+|---|---|
+| The topic: who it's for, its levels and what it goes with | `client/abroad-topics.js` |
+| About ten phrases, as one stop | `content/visiting.txt` or `content/living.txt` |
+| Scenes to practise | `client/abroad-help.js`, `abroad-visit.js`, `abroad-trip.js`, `abroad-settle.js` and `abroad-life.js`, written with the helpers in `client/abroad-kit.js`. More levels of the same topics are in the files ending in `-more.js` |
+| Japanese only | `client/japanese-only.js` and the `client/abroad-ja-….js` files |
+| Facts | `client/abroad-facts.js` |
+
+- **Facts need an official source**, such as a ministry, a city or a public service, and the day you read it. Say when a rule differs by city or person. Change the date only after you've read the page again.
+- **Forms are always filled in for somebody made up.** Never ask for anyone's own details.
+- **Words the course doesn't teach** need a short meaning in `client/abroad-words.js`. The test lists any that are missing.
+- **Names of shops, towns and companies are made up.** Public offices and public phone lines use their real names.
+- **Every topic has a scene at every level**, from newcomers (`NEW`) to N1. Each is a different situation, not the same one with harder words.
+- **Japanese only** replaces the English around a scene with simple Japanese. In the `abroad-ja-….js` files, each line is `English|日本語[にほんご]`, and the English must match the scene exactly. If you change a line of English, change it there too. The test lists any that are missing. Hints mustn't give the answer away.
+- **From N3 up, questions come in Japanese**, and the English button shows what they mean. Getting around and these topics share this, in `client/japanese-only.js`. Japanese can sit beside the English, as `{ en, ja }`, or in the `abroad-ja-….js` files.
+- **Safety facts stay readable in the person's own language**, even with Japanese only on.
+- **The place must fit the scene.** A city office, a station desk and a tax office are separate drawings in `client/abroad-art.js`.
+- Paths only suggest. Nothing may be hidden or locked because of one.
+
 ## Conversations and Ekimae Radio
 
 Lines that start with `//` are comments. Japanese is written as in the grammar file: spaces between words, and `漢字[かんじ]` furigana on every kanji. Any file called `talks-something.txt` is loaded.
 
 ```
-@ n5-cafe | N5/At the café | カフェで | At a café | order and pay at a café | diner-room
+@ n5-tea | N5/At the café | カフェで | At a café | order and pay at a café | diner-room
 & 店員 | Waiter
 店員> お決[き]まり です か 。|Are you ready to order?
 ミケ> 紅茶[こうちゃ] を お願[ねが]いします 。|A tea, please.
@@ -62,7 +85,7 @@ Lines that start with `//` are comments. Japanese is written as in the grammar f
 | `-` | A wrong choice for the learner's line above, its English, and why it doesn't fit. N5 lines need two. |
 | `+` | Another answer to accept when the learner types the line above. |
 | `!` | `expression\|tip`. In free answers (N2 and N1), using any one of these counts. |
-| `?` | A listening question, the right answer, then two wrong ones. |
+| `?` | A listening question, the right answer, then two wrong ones. At N1, write all of it in Japanese, and ask for something nobody says outright: a reason, a feeling or what happens next. |
 | `~` | A note shown at the end. |
 | `=` | Who you're talking to, the same thing said to them, and its English. |
 

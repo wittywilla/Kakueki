@@ -14,7 +14,7 @@
 鈍|ドン|にぶ|dull, blunt|12
 乏|ボウ|とぼ|short of, scanty|4
 補|ホ|おぎな|supplement|12
-省|セイ,ショウ|はぶ,かえり|omit, ministry|9
+省|ショウ,セイ|はぶ,かえり|omit, ministry|9
 査|サ||look into, inspect|9
 訂|テイ||put right (text)|9
 匿|トク||hide (your name)|10
@@ -28,7 +28,7 @@
 軍|グン||army|9
 隊|タイ||squad, corps|12
 兵|ヘイ,ヒョウ||soldier|7
-為|イ||sake, purpose|9
+為|イ||do, act; sake|9
 停|テイ||halt|11
 帳|チョウ||notebook, ledger|11
 保|ホ|たも|keep, preserve|9
@@ -169,7 +169,7 @@
 額|ガク|ひたい|sum, forehead|18
 準|ジュン||level, semi-|13
 超|チョウ|こ|exceed, super-|12
-象|ショウ,ゾウ||elephant, phenomenon|12
+象|ショウ,ゾウ||phenomenon, form; elephant|12
 照|ショウ|て|shine, compare|13
 械|カイ||device, mechanism|11
 就|シュウ|つ|take up (a job)|12

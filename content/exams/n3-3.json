@@ -7,7 +7,7 @@
       "type": "kanji-reading",
       "stem": "<u>過去</u>の失敗を、いつまでも気にしなくていい。",
       "options": [
-        "すきょ",
+        "かこう",
         "かきょ",
         "かご",
         "かこ"
@@ -66,7 +66,7 @@
         "しはろう",
         "しはらう",
         "しばらう",
-        "ささえはらう"
+        "しっぱらう"
       ],
       "answer": 1,
       "explain": "支払う is しはらう, to pay. 支 is also in 支える (ささえる), to support, but in 支払う it's し."
@@ -257,15 +257,15 @@
       "id": "n3c-l-19",
       "section": "language",
       "type": "context",
-      "stem": "祖母は、毎朝、庭の花の（　）を取っている。",
+      "stem": "祖母は、毎朝、家の前の落ち葉をほうきで（　）いる。",
       "options": [
-        "かれた葉",
-        "やぶれた紙",
-        "消えた火",
-        "割れた皿"
+        "はいて",
+        "ふいて",
+        "みがいて",
+        "あらって"
       ],
       "answer": 0,
-      "explain": "Plants dry up and die with かれる, so the grandmother picks off the dead leaves. 割れる is for plates, and やぶれる is for paper and cloth."
+      "explain": "ほうき is a broom, and what you do with a broom is はく, to sweep. ふく is wiping with a cloth, and みがく is polishing something until it shines, or brushing your teeth."
     },
     {
       "id": "n3c-l-20",
@@ -341,15 +341,15 @@
       "id": "n3c-l-25",
       "section": "language",
       "type": "usage",
-      "stem": "<u>しんせん</u>",
+      "stem": "<u>新鮮</u>",
       "options": [
-        "駅前にしんせんなビルができて、便利になった。",
-        "しんせんな携帯電話が出たので、すぐに買った。",
-        "この店の魚はしんせんで、とてもおいしい。",
-        "来月から、しんせんな先生が学校に来る。"
+        "駅前に新鮮なビルができて、便利になった。",
+        "新鮮な携帯電話が出たので、すぐに買った。",
+        "この店の魚は新鮮で、とてもおいしい。",
+        "来月から、新鮮な先生が学校に来る。"
       ],
       "answer": 2,
-      "explain": "しんせん is fresh, for food, air and sometimes ideas. Buildings, phones and teachers are just 新しい."
+      "explain": "新鮮 (しんせん) is fresh, for food, air and sometimes ideas. Buildings, phones and teachers are just 新しい."
     },
     {
       "id": "n3c-l-26",
@@ -369,15 +369,15 @@
       "id": "n3c-l-27",
       "section": "language",
       "type": "usage",
-      "stem": "<u>おうえん</u>",
+      "stem": "<u>応援</u>",
       "options": [
-        "田中さんの意見におうえんする人は、少なかった。",
-        "決勝に出る妹を、家族みんなでおうえんした。",
-        "会社に入りたいので、三つの会社におうえんした。",
-        "知らない言葉があったので、辞書でおうえんした。"
+        "田中さんの意見に応援する人は、少なかった。",
+        "決勝に出る妹を、家族みんなで応援した。",
+        "会社に入りたいので、三つの会社に応援した。",
+        "知らない言葉があったので、辞書で応援した。"
       ],
       "answer": 1,
-      "explain": "おうえん is cheering someone on. Looking up a word is 調べる, applying for a job is 応募 (おうぼ) and agreeing with an opinion is 賛成."
+      "explain": "応援 (おうえん) is cheering someone on. Looking up a word is 調べる, applying for a job is 応募 (おうぼ) and agreeing with an opinion is 賛成."
     },
     {
       "id": "n3c-l-28",
@@ -405,7 +405,7 @@
         "はずがない"
       ],
       "answer": 1,
-      "explain": "わけにはいかない is \"I can't, because it wouldn't be right\". はずがない is \"there's no way that...\", and it's for guessing about other people, not about yourself."
+      "explain": "わけにはいかない is \"I can't, because it wouldn't be right\". はずがない says something can't be true. It doesn't say that you mustn't do it."
     },
     {
       "id": "n3c-l-30",
@@ -531,7 +531,7 @@
         "高い"
       ],
       "answer": 0,
-      "explain": "この店のパンは、 値段が 高い わりに あまり おいしくない。 \"For the price, this shop's bread isn't very good.\" わりに follows 高い and means \"considering\". あまり goes with おいしくない. So わりに is on the star."
+      "explain": "この店のパンは、 値段が 高い わりに あまり おいしくない。 \"For the price, this bakery's bread isn't very good.\" わりに follows 高い and means \"considering\". あまり goes with おいしくない. So わりに is on the star."
     },
     {
       "id": "n3c-l-39",
@@ -588,7 +588,7 @@
         "聞こえてくる"
       ],
       "answer": 2,
-      "explain": "The friend asks the writer, and 〜てくる shows the question coming towards them. 聞こえてくる is for a sound that reaches your ears."
+      "explain": "The friend asks the writer, and 〜てくる shows the question coming toward them. 聞こえてくる is for a sound that reaches your ears."
     },
     {
       "id": "n3c-l-43",
@@ -633,7 +633,7 @@
         "そのうえ"
       ],
       "answer": 1,
-      "explain": "Clocks are for telling the right time, but these do another job. しかし turns the idea round. そのうえ adds more of the same."
+      "explain": "Clocks are for telling the right time, but these do another job. しかし turns the idea around. そのうえ adds more of the same."
     },
     {
       "id": "n3c-r-01",
@@ -693,7 +693,7 @@
         "店の人に、失礼なことを言ってしまったから"
       ],
       "answer": 0,
-      "explain": "After days of speaking to nobody, they couldn't get a simple sentence out. The voice failed from lack of use, and there's no mention of being ill."
+      "explain": "After days of speaking to nobody, they couldn't get a simple sentence out. The voice failed from lack of use, and there's no mention of being sick."
     },
     {
       "id": "n3c-r-05",
@@ -730,7 +730,7 @@
       "section": "reading",
       "type": "mid-passage",
       "stem": "子どものころ、「私」がいやだったことは何か。",
-      "passage": "「多めに作って、分ける」。これは、母が昔からしていることだ。カレーを作れば隣の家に、いもを煮（に）れば上の階の人に持っていく。子どものころの私は、その役目がいやだった。鍋（なべ）を持って知らない人の家のベルを鳴らすのが、恥ずかしかったのだ。\n\n大人になって一人で暮らし始めた年、私はひどいかぜをひいた。熱が下がらず、買い物にも行けない。三日目の夜、ドアをたたく音がした。隣の部屋の学生だった。「せきが聞こえたので。作りすぎちゃって」と、スープの入った入れ物を出した。\n\nそのスープは、少し味が薄かった。だが、私は泣（な）きながら全部飲んだ。そして、「作りすぎた」というのは、たぶんうそだろうと思った。母もいつも、同じうそをついていたからだ。\n\nかぜが治ってから、私は初めてカレーを多めに作った。入れ物を返しに行くとき、何も入れないわけにはいかない。母がよくそう言っていたのを思い出したのだ。",
+      "passage": "「多めに作って、分ける」。これは、母が昔からしていることだ。カレーを作れば隣の家に、いもを煮（に）れば上の階の人に持っていく。子どものころの私は、その役目がいやだった。鍋（なべ）を持って知らない人の家のベルを鳴らすのが、恥ずかしかったのだ。\n\n大人になって一人で暮らし始めた年、私はひどいかぜをひいた。熱が下がらず、買い物にも行けない。三日目の夜、ドアをたたく音がした。隣の部屋の学生だった。「せきが聞こえたので。作りすぎちゃって」と、スープの入った入れ物を出した。\n\nそのスープは、少し味が薄かった。だが、私は泣きながら全部飲んだ。そして、「作りすぎた」というのは、たぶんうそだろうと思った。母もいつも、同じうそをついていたからだ。\n\nかぜが治ってから、私は初めてカレーを多めに作った。入れ物を返しに行くとき、何も入れないわけにはいかない。母がよくそう言っていたのを思い出したのだ。",
       "options": [
         "いつも同じ料理を食べること",
         "隣の家で食事をすること",
@@ -738,14 +738,14 @@
         "料理を近所の人に届けること"
       ],
       "answer": 3,
-      "explain": "The child had to carry the food round and ring strangers' doorbells, and that was embarrassing. The mother did the cooking herself."
+      "explain": "The child had to carry the food around and ring strangers' doorbells, and that was embarrassing. The mother did the cooking herself."
     },
     {
       "id": "n3c-r-08",
       "section": "reading",
       "type": "mid-passage",
       "stem": "「私」は、学生の「作りすぎちゃって」という言葉をどう思ったか。",
-      "passage": "「多めに作って、分ける」。これは、母が昔からしていることだ。カレーを作れば隣の家に、いもを煮（に）れば上の階の人に持っていく。子どものころの私は、その役目がいやだった。鍋（なべ）を持って知らない人の家のベルを鳴らすのが、恥ずかしかったのだ。\n\n大人になって一人で暮らし始めた年、私はひどいかぜをひいた。熱が下がらず、買い物にも行けない。三日目の夜、ドアをたたく音がした。隣の部屋の学生だった。「せきが聞こえたので。作りすぎちゃって」と、スープの入った入れ物を出した。\n\nそのスープは、少し味が薄かった。だが、私は泣（な）きながら全部飲んだ。そして、「作りすぎた」というのは、たぶんうそだろうと思った。母もいつも、同じうそをついていたからだ。\n\nかぜが治ってから、私は初めてカレーを多めに作った。入れ物を返しに行くとき、何も入れないわけにはいかない。母がよくそう言っていたのを思い出したのだ。",
+      "passage": "「多めに作って、分ける」。これは、母が昔からしていることだ。カレーを作れば隣の家に、いもを煮（に）れば上の階の人に持っていく。子どものころの私は、その役目がいやだった。鍋（なべ）を持って知らない人の家のベルを鳴らすのが、恥ずかしかったのだ。\n\n大人になって一人で暮らし始めた年、私はひどいかぜをひいた。熱が下がらず、買い物にも行けない。三日目の夜、ドアをたたく音がした。隣の部屋の学生だった。「せきが聞こえたので。作りすぎちゃって」と、スープの入った入れ物を出した。\n\nそのスープは、少し味が薄かった。だが、私は泣きながら全部飲んだ。そして、「作りすぎた」というのは、たぶんうそだろうと思った。母もいつも、同じうそをついていたからだ。\n\nかぜが治ってから、私は初めてカレーを多めに作った。入れ物を返しに行くとき、何も入れないわけにはいかない。母がよくそう言っていたのを思い出したのだ。",
       "options": [
         "気を使わせないための、優しいうそだと思った。",
         "自分のせきに怒っている言葉だと思った。",
@@ -760,7 +760,7 @@
       "section": "reading",
       "type": "mid-passage",
       "stem": "「私」が、カレーを多めに作ったのはなぜか。",
-      "passage": "「多めに作って、分ける」。これは、母が昔からしていることだ。カレーを作れば隣の家に、いもを煮（に）れば上の階の人に持っていく。子どものころの私は、その役目がいやだった。鍋（なべ）を持って知らない人の家のベルを鳴らすのが、恥ずかしかったのだ。\n\n大人になって一人で暮らし始めた年、私はひどいかぜをひいた。熱が下がらず、買い物にも行けない。三日目の夜、ドアをたたく音がした。隣の部屋の学生だった。「せきが聞こえたので。作りすぎちゃって」と、スープの入った入れ物を出した。\n\nそのスープは、少し味が薄かった。だが、私は泣（な）きながら全部飲んだ。そして、「作りすぎた」というのは、たぶんうそだろうと思った。母もいつも、同じうそをついていたからだ。\n\nかぜが治ってから、私は初めてカレーを多めに作った。入れ物を返しに行くとき、何も入れないわけにはいかない。母がよくそう言っていたのを思い出したのだ。",
+      "passage": "「多めに作って、分ける」。これは、母が昔からしていることだ。カレーを作れば隣の家に、いもを煮（に）れば上の階の人に持っていく。子どものころの私は、その役目がいやだった。鍋（なべ）を持って知らない人の家のベルを鳴らすのが、恥ずかしかったのだ。\n\n大人になって一人で暮らし始めた年、私はひどいかぜをひいた。熱が下がらず、買い物にも行けない。三日目の夜、ドアをたたく音がした。隣の部屋の学生だった。「せきが聞こえたので。作りすぎちゃって」と、スープの入った入れ物を出した。\n\nそのスープは、少し味が薄かった。だが、私は泣きながら全部飲んだ。そして、「作りすぎた」というのは、たぶんうそだろうと思った。母もいつも、同じうそをついていたからだ。\n\nかぜが治ってから、私は初めてカレーを多めに作った。入れ物を返しに行くとき、何も入れないわけにはいかない。母がよくそう言っていたのを思い出したのだ。",
       "options": [
         "かぜのときのために残したかったから",
         "一人では料理が上手にできないから",
@@ -820,7 +820,7 @@
       "section": "reading",
       "type": "info-search",
       "stem": "林さんは、水道があって、駅から歩いて行ける農園を借りたい。広さは十二平方メートル以上ほしい。どの農園がいいか。",
-      "passage": "みなと市　市民農園（のうえん）　利用者をぼしゅうします\n\n野菜や花を育ててみませんか。\n\n　　　　　　広さ　　　　　　　一年の料金　　　水道　　　駅から\n東農園　　　十五平方メートル　六千円　　　　　あり　　　歩いて五分\n西農園　　　三十平方メートル　九千円　　　　　あり　　　バスで十五分\n南農園　　　二十平方メートル　五千円　　　　　なし　　　歩いて十分\n北農園　　　十平方メートル　　三千円　　　　　あり　　　歩いて二十分\n\n・市内に住んでいる人が申し込めます。一つの家族で、一か所だけです。\n・利用できるのは、四月一日から一年間です。続けたい人は、もう一度申し込んでください。\n・申し込みは、二月一日から二月末日まで、はがきでお願いします。希望者が多い場合は、くじで決めます。結果は三月十日ごろ、はがきでお知らせします。\n・車で来る人は、西農園の駐車場だけ使えます。",
+      "passage": "みなと市　市民農園（のうえん）　利用者を募集します\n\n野菜や花を育ててみませんか。\n\n　　　　　　広さ　　　　　　　一年の料金　　　水道　　　駅から\n東農園　　　十五平方メートル　六千円　　　　　あり　　　歩いて五分\n西農園　　　三十平方メートル　九千円　　　　　あり　　　バスで十五分\n南農園　　　二十平方メートル　五千円　　　　　なし　　　歩いて十分\n北農園　　　十平方メートル　　三千円　　　　　あり　　　歩いて二十分\n\n・市内に住んでいる人が申し込めます。一つの家族で、一か所だけです。\n・利用できるのは、四月一日から一年間です。続けたい人は、もう一度申し込んでください。\n・申し込みは、二月一日から二月末日まで、はがきでお願いします。希望者が多い場合は、くじで決めます。結果は三月十日ごろ、はがきでお知らせします。\n・車で来る人は、西農園の駐車場だけ使えます。",
       "options": [
         "東農園",
         "西農園",
@@ -828,14 +828,14 @@
         "北農園"
       ],
       "answer": 0,
-      "explain": "南 has no water, 西 is a bus ride away and 北 is only ten square metres. That leaves 東, with fifteen."
+      "explain": "南 has no water, 西 is a bus ride away and 北 is only ten square meters. That leaves 東, with fifteen."
     },
     {
       "id": "n3c-r-14",
       "section": "reading",
       "type": "info-search",
       "stem": "申し込みについて、正しいものはどれか。",
-      "passage": "みなと市　市民農園（のうえん）　利用者をぼしゅうします\n\n野菜や花を育ててみませんか。\n\n　　　　　　広さ　　　　　　　一年の料金　　　水道　　　駅から\n東農園　　　十五平方メートル　六千円　　　　　あり　　　歩いて五分\n西農園　　　三十平方メートル　九千円　　　　　あり　　　バスで十五分\n南農園　　　二十平方メートル　五千円　　　　　なし　　　歩いて十分\n北農園　　　十平方メートル　　三千円　　　　　あり　　　歩いて二十分\n\n・市内に住んでいる人が申し込めます。一つの家族で、一か所だけです。\n・利用できるのは、四月一日から一年間です。続けたい人は、もう一度申し込んでください。\n・申し込みは、二月一日から二月末日まで、はがきでお願いします。希望者が多い場合は、くじで決めます。結果は三月十日ごろ、はがきでお知らせします。\n・車で来る人は、西農園の駐車場だけ使えます。",
+      "passage": "みなと市　市民農園（のうえん）　利用者を募集します\n\n野菜や花を育ててみませんか。\n\n　　　　　　広さ　　　　　　　一年の料金　　　水道　　　駅から\n東農園　　　十五平方メートル　六千円　　　　　あり　　　歩いて五分\n西農園　　　三十平方メートル　九千円　　　　　あり　　　バスで十五分\n南農園　　　二十平方メートル　五千円　　　　　なし　　　歩いて十分\n北農園　　　十平方メートル　　三千円　　　　　あり　　　歩いて二十分\n\n・市内に住んでいる人が申し込めます。一つの家族で、一か所だけです。\n・利用できるのは、四月一日から一年間です。続けたい人は、もう一度申し込んでください。\n・申し込みは、二月一日から二月末日まで、はがきでお願いします。希望者が多い場合は、くじで決めます。結果は三月十日ごろ、はがきでお知らせします。\n・車で来る人は、西農園の駐車場だけ使えます。",
       "options": [
         "二月中なら、電話で申し込んでもいい。",
         "申し込んでも、借りられないことがある。",
@@ -1039,7 +1039,7 @@
         "コンビニで買う"
       ],
       "answer": 0,
-      "explain": "They want something hot and haven't got long, so the canteen in the basement wins. The lunchbox shop mostly has cold food."
+      "explain": "They want something hot and don't have long, so the cafeteria in the basement wins. The lunchbox shop mostly has cold food."
     },
     {
       "id": "n3c-h-05",
@@ -1085,19 +1085,19 @@
         },
         {
           "voice": "B",
-          "text": "それが、買うのをやめたんだ。"
+          "text": "それが、買うのをやめたんだ。よく考えたら、使うのは月に二回ぐらいなんだよ。それなら、そのときだけ借りればいいかなって。"
         },
         {
           "voice": "A",
-          "text": "えっ、どうして？高かった？"
+          "text": "なるほど。値段も高いしね。"
         },
         {
           "voice": "B",
-          "text": "いや、お金は準備していたし、気に入ったのもあったんだよ。でも、よく考えたら、使うのは月に二回ぐらいなんだ。それなら、そのときだけ借りればいいかなって。"
+          "text": "まあ、安くはないけど、そのために貯金していたから、払えないことはなかったよ。気に入ったのもあったし。"
         },
         {
           "voice": "A",
-          "text": "なるほど。駐車場のお金もかかるしね。"
+          "text": "駐車場のお金も、毎月かかるよね。"
         },
         {
           "voice": "B",
@@ -1115,7 +1115,7 @@
         "気に入る車が見つからなかったから"
       ],
       "answer": 2,
-      "explain": "They'd only drive about twice a month, so renting makes more sense. They had the money, they'd found one they liked and parking would be free at home."
+      "explain": "They'd only drive about twice a month, so renting makes more sense. They admit cars aren't cheap, but they'd saved up for one, they'd found one they liked, and parking would be free at home."
     },
     {
       "id": "n3c-h-07",
@@ -1157,27 +1157,27 @@
         },
         {
           "voice": "A",
-          "text": "どうしたの？プレゼン、失敗したの？"
+          "text": "どうしたの？元気がないね。"
         },
         {
           "voice": "B",
-          "text": "いえ、プレゼンはうまくいったんです。部長もほめてくれました。"
+          "text": "昨日、母の誕生日だったのに、電話もしなかったんです。今朝の発表が終わって安心したら、急に思い出して。"
         },
         {
           "voice": "A",
-          "text": "じゃあ、なんで？"
+          "text": "ああ、準備で忙しかったからね。疲れも出たんじゃない？"
         },
         {
           "voice": "B",
-          "text": "終わって安心したら、気がついたんです。昨日、母の誕生日だったのに、電話もしなかったって。"
+          "text": "確かに少し眠いですけど、それは今夜早く寝れば治りますから。"
         },
         {
           "voice": "A",
-          "text": "ああ、準備で忙しかったからね。今からでも遅くないよ。"
+          "text": "発表は、部長もほめていたよ。お母さんには、今からでも遅くないって。"
         },
         {
           "voice": "B",
-          "text": "そうですね。昼休みにかけてみます。"
+          "text": "そうですね。昼休みに電話してみます。"
         },
         {
           "voice": "N",
@@ -1191,7 +1191,7 @@
         "発表がうまくいかなかったから"
       ],
       "answer": 1,
-      "explain": "The presentation went well. They were so busy getting ready that they forgot their mother's birthday, and that's what's bothering them."
+      "explain": "They were so busy getting ready for the presentation that they forgot their mother's birthday, and that's what's bothering them. They're a bit tired too, but they say a good night's sleep will fix that."
     },
     {
       "id": "n3c-h-09",
@@ -1316,7 +1316,7 @@
         "いやな家事を楽に続ける方法"
       ],
       "answer": 3,
-      "explain": "The speaker makes a chore bearable by pairing it with three favourite songs, and tells listeners to try it. They don't explain how to fold."
+      "explain": "The speaker makes a chore bearable by pairing it with three favorite songs, and tells listeners to try it. They don't explain how to fold."
     },
     {
       "id": "n3c-h-12",
@@ -1330,7 +1330,7 @@
         },
         {
           "voice": "A",
-          "text": "駅のホームで、電車が出るときに短い音楽が流れますね。昔は、大きなベルの音でした。ベルは確かに目立ちますが、聞くと人はあわてて走ってしまいます。それで、けがをする人が多かったんです。そこで、柔らかい音楽に変えた駅が出てきました。音が変わると、人の動きも変わる。走って乗る人が減ったという駅もあるそうです。今日は、このように、音が人の行動にどう影響するかを考えてみましょう。"
+          "text": "駅のホームで、電車が出るときに短い音楽が流れますね。昔は、大きなベルの音でした。ベルは確かに目立ちますが、うるさくて、せかされるようだという声もあったんです。そこで、柔らかい音楽に変えた駅が出てきました。ところが、今度は、その音楽が聞こえると、あわてて走ってしまう人がいる。それで、流すのをやめてみた駅もあるそうです。音が変わると、人の気持ちや動きも変わるんですね。今日は、このように、音が人の行動にどう影響するかを考えてみましょう。"
         },
         {
           "voice": "N",
@@ -1345,7 +1345,7 @@
         "駅のベルの作り方"
       ],
       "answer": 0,
-      "explain": "The station tunes are an example. The teacher sums up the point at the end: how sound affects what people do."
+      "explain": "The bells and the station tunes are examples. The teacher sums up the point at the end: how sound affects what people do. People running for the train is part of that, and nothing's said about accidents going up."
     },
     {
       "id": "n3c-h-13",
