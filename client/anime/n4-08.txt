@@ -163,8 +163,8 @@ mimi 176 sad hold,hold hold=n4hear,both,84 pose=sit
 * sound paper
 mimi cry hold=n4ball,both,84
 * wait 1
-[station wide time=dawn] Ken comes by with a broom. Mimi hides the ball of paper in one hand.
-mimi 110 sweat down,hold hold=n4ball,r,60
+[station wide time=dawn] Ken comes by with a broom. Mimi quickly puts both hands behind their back.
+mimi 110 sweat back,back
 ken 250 plain hold,down hold=mop,l,70 from=right by=walk wear=uniform hat=rail
 ?> ケン | 何[なに]か 、 書[か]いた=書く ん です か 。 | Did (you) {書いた write} {何か something}? | ミミ
 - right | はい 。 でも 、 まだ 言[い]えません=言う 。 | {はい Yes}. {でも But} (I) {言えません can't say} (it) {まだ yet}.
