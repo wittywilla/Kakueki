@@ -36,6 +36,8 @@ export const PROPS = w(`
   pawold pawpage lastpage openbook stampbook sketchbook memo rejected lakemap finger finger2 form formsealed formblank formflat formblankflat formsealedflat namelist trainplan resignback papercup papercuphot inkpad hanko taiyaki taiyakibag mailbag envelopebag tray ruler redpencil lamp ledgers slippers mailslot envelope lowtable stampdesk armchair doorway shutdoor stand stall trainopen trainshut lasttrain lasttrainopen lasttrainwindow traininside traindoors console
   x0news x0newssnow x0newslap x0quilt x0quiltsnow x0folded x0mikan x0peel x0snowcat x0moon x0scarf x0scarfon x0foldquilt
   x0counter x0counterback x0crate x0cratebits x0stool x0stoolbits x0steps x0stepsquilt x0stepswonky x0rule x0rulefold x0saw x0coins x0coinhill x0tower x0closed x0cushions x0undercloth x0stepstall x0ball x0spill x0cap x0kittencap x0twobowls x0onebowl
+  x0apple x0slices x0slice x0mound x0sprout x0sprouthat x0flood x0sapling x0appletree x0appletreeone x0can x0glove x0hatflat x0puddingcup x0sproutdry x0canbow
+  x0wallred x0hidered x0chamred x0wallblue x0hideblue x0chamblue x0wallyellow x0hideyellow x0chamyellow x0wallgreen x0hidegreen x0chamgreen x0wallwhite x0hidewhite x0chamwhite x0wallblack x0hideblack x0chamblack x0wallpink x0hidepink x0champink x0wallorange x0hideorange x0chamorange x0chameyes x0wallredeyes
   x0kitten x0kittenglad x0kittensad x0kittensleep x0kittenpeek x0kittentail x0plate x0fishplate x0duck x0duckb x0kittenduck x0bush
   n3redumbrella n3redheld n3shoe n3rackone n3rack n3racksign n3racksignone n3signdown n3sign n3handle
   n3notes n3mikan n3mikanbag n3case n3casemikan n3futons n3spill
@@ -48,7 +50,7 @@ export const HELD = w(`
   dumbbell stopwatch salt alarm alarmring coffee devil oldphoto classphoto resignation oldticket
   openbook stampbook sketchbook memo form formsealed formblank namelist trainplan resignback papercup papercuphot hanko taiyaki ruler redpencil envelope
   x0mikan x0scarf x0folded x0foldquilt
-  x0crate x0stool x0rulefold x0saw x0cap
+  x0crate x0stool x0rulefold x0saw x0cap x0apple x0slice x0can x0glove
   n3redumbrella n3redheld n3sign n3mikan n3mikanbag n3number
 `);
 // Limits, so that one file can't slow down everyone who opens it.

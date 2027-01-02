@@ -28,7 +28,7 @@ For somebody who knows no Japanese yet. Every line is a few words, said clearly 
 | 1 | Hello, Mike | こんにちは、ミケ | Mike greets everybody at the station, and one person never answers. |
 | 2 | Yes! No! | はい！いいえ！ | A tiny shopkeeper, a very fussy customer, and only two words. |
 | 3 | One, Two, Cat | いち、に、ねこ | Mike counts things. The number is never right, and there's always a reason. |
-| 4 | Please and Thank You | どうぞ、ありがとう | One apple is passed on, and on, and on, until it comes home. |
+| 4 | Here You Are, Thank You | どうぞ、ありがとう | One apple is passed on, and on, and on, until it comes home. |
 | 5 | What Color Is It? | なにいろ？ | A chameleon can't hide, because everybody keeps guessing. |
 | 6 | Delicious! | おいしい！ | Ponkotsu can't eat, but wants to know what the word means. |
 | 7 | Big and Small | おおきい、ちいさい | An elephant and a mouse share a bench. |

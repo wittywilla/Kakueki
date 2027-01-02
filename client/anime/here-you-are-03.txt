@@ -1,0 +1,189 @@
+# a-here-you-are-3 | NEW | ごめんなさい | I'm Sorry
+@ kind anime
+@ series here-you-are 3
+@ subtitles on
+@ about One flat hat, one missing pudding, and two friends who won't say it first.
+@ stamp clover double #A33A6B #0B6291 | ごめんなさい | SORRY | x0hatflat 50 74 96
+@ cast ミミ mimi G Mimi
+@ cast ハル haru B Haru
+@ cast ペン田 penda C Penda
+@ cast マイマイ maimai T Maimai
+@ word ご | the start of ごめんなさい
+@ word ぼうし | a hat
+@ word ぺちゃんこ | flat, squashed
+@ word なに | what
+@ word さかな | a fish
+@ word ごめんなさい | I'm sorry
+@ word ふん | hmph
+@ word プリン | a pudding
+@ word だいじょうぶ | all right, okay
+@ word あっ | oh!
+@ word みず | water
+% あ … | Oh...
+[park wide] The bench in the park. A yellow hat is lying on it. Haru comes along with a pudding, looking up at the sky.
+* noise birds
++ bench 110 160 100 back
++ hat 110 158 70 id=hat back
+haru 250 happy down,front hold=pudding,r from=right by=walk in=1.4
+haru 180 happy by=walk in=.7
+haru 110 happy pose=sit hold=none down,down
+* hide hat
++ pudding 62 150 60 id=pud
+* sound squeak
+! グシャ
+* wait .6
+haru plain
+* wait .5
+haru shock
+ハル> … あっ … | ...Oh...
+[park wide] Haru has stood up. The hat on the bench is completely flat. Mimi stands in front of it, and doesn't say a word.
+* sound sad-sting
++ bench 110 160 100 back
++ x0hatflat 110 166 90
++ pudding 62 150 60
+haru 200 sweat
+mimi 290 shock
+* mark flat
+* wait 1
+ハル> … あ … | ...Um...
+mimi angry
+* wait .5
+% ふん ！ | Hmph!
+[park wide cut=wipe] Mimi walks over to the bench and eats Haru's pudding, all at once. Haru can only stare.
++ bench 110 160 100 back
++ x0hatflat 110 166 90
+mimi 130 angry down,front hold=pudding,r
+haru 262 plain
+* wait .5
+* sound munch
+mimi eat hold=none down,down
+haru shock
+ハル> プリン ！ ！ | MY PUDDING!! | shout
+mimi angry cross,cross
+ミミ> ふん ！ | Hmph!
+haru angry cross,cross
+ハル> ふん ！ | Hmph!
+* mark hmph
+* wait .5
+[park wide cut=wipe] Mimi and Haru stand back to back. Penda comes by, looking at a phone, and walks straight into Haru.
+mimi 76 angry cross,cross face=-1
+haru 170 angry cross,cross
+penda 320 happy down,front hold=phone,r from=right by=walk in=1
+penda 222 shock by=walk in=.8 hold=none down,down
+* sound thump
+* camera shake
+haru dizzy down,down
+ペン田> あっ ！ ごめんなさい ！ | Oh! I'm sorry!
+penda sweat pose=bow
+* wait .5
+?> ペン田 | ごめんなさい ！ だいじょうぶ ？ | I'm sorry! Are you all right? | ハル
+- right | はい 、 だいじょうぶ 。 | Yes, I'm all right.
+- near | ありがとう 。 | Thank you. | ありがとう ？ … だいじょうぶ ？ | Thank you? ...Are you all right?
+- near | ふん ！ | Hmph! | えっ … だいじょうぶ ？ | Huh... Are you all right?
+penda happy pose=none
+haru plain
+ペン田> はい 。 ごめんなさい 。 | Good. I'm sorry.
+penda offL by=walk in=1.4
+* wait .5
+% … ご … | ...I'm...
+[park wide cut=wipe] Haru and Mimi are still back to back. Haru looks at the flat hat. Mimi looks at the empty pudding.
++ x0hatflat 250 192 90
++ x0puddingcup 30 192 90
+mimi 110 sad face=-1
+haru 190 sad
+* noise wind
+* wait .8
+mimi 110 plain
+ミミ> … ご … | ...I'm... | whisper
+haru plain
+ハル> … ご … | ...I'm... | whisper
+* wait .5
+mimi 110 sweat
+haru 190 sweat
+* sound clock-tick
+* wait .8
+mimi 110 plain face=1
+haru 210 plain face=-1
+?> ハル | … ごめんなさい 。 | ...I'm sorry. | ミミ
+- right | ごめんなさい ！ | I'm sorry, too!
+- near | ありがとう … | Thank you... | … ごめんなさい 。 | ...I'm sorry.
+- wrong | ふん ！ | Hmph! | … ごめんなさい … | ...I'm sorry...
+&= before
+[street wide] A few days ago. Haru runs all the way down the street to give back Mimi's hat.
+haru 240 sweat down,front hold=hat,r,70
+haru 120 happy by=run in=.9
+ハル> すみません ！ | Excuse me!
+* wait .5
+&= good | ごめんなさい ！ ごめんなさい ！ | I'm Sorry! I'm Sorry! | ごめんなさい is "I'm sorry". People often bow when they say it. Who stops first? That's the hard part.
+^ 「 ごめんなさい 。 」 「 ごめんなさい 。 」 … だれ も 止[と]まりません 。
+[park wide] Mimi and Haru bow to each other at the same moment. Then lower. Then lower still.
+mimi 90 sad
+haru 236 sad face=-1
+mimi sad pose=bow
+ミミ> ごめんなさい ！ | I'm sorry!
+haru sad pose=bow
+ハル> ごめんなさい ！ | I'm sorry!
+mimi sad pose=dogeza
+ミミ> ごめんなさい ！ ！ | I'M SORRY!! | shout
+haru sad pose=dogeza
+ハル> ごめんなさい ！ ！ | I'M SORRY!! | shout
+* sound thump
+* wait .7
+mimi laugh pose=none
+haru laugh pose=none
+* sound laugh
+&= oops | ふん … | Hmph... | ふん is a grumpy little noise. It's not a word you'll need often. ごめんなさい is.
+^ 「 ふん ！ 」 より 、 「 ごめんなさい 」 の ほう が いい です 。
+[park wide] Mimi stands alone with both arms folded. It gets dark. Haru comes back with a new pudding.
+mimi 120 angry cross,cross
+* light evening
+* wait .8
+* light night
+* noise crickets
+mimi 120 sad down,down
+haru 250 sad down,front hold=pudding,r from=right by=walk in=1.3
+ハル> … ごめんなさい 。 どうぞ 。 | ...I'm sorry. Here you are.
+mimi cry
+ミミ> ごめんなさい ！ ！ | I'm sorry!!
+* wait .5
+&= always
+% みず 、 どうぞ 。 | Have Some Water.
+[park wide time=evening cut=iris] Evening. Mimi and Haru walk home together, sharing one pudding. Haru is wearing the flat hat.
+* noise evening
+mimi 110 happy down,front hold=pudding,r
+haru 200 happy hat=sun
+mimi offL by=walk in=2 wait=no
+haru offL by=walk in=2.4
+* wait .5
+[park wide time=evening cut=wipe] The little green plant droops, all alone in the dry earth. Maimai comes slowly closer, with a full watering can.
+* noise crickets
++ x0sproutdry 230 192 90 id=dry
+maimai 60 sweat from=left by=slide in=1.8
++ x0can 120 192 80 id=can
+マイマイ> … みず 、 どうぞ 。 | ...Have some water.
+* sound water-drops
+* wait .7
+* hide dry
++ x0sprout 230 192 90
+* sound sparkle
+* mark water
+maimai love
+* wait .8
+&= next | どういたしまして | You're Welcome
+[park wide time=dawn] Early morning. The plant stands in a large puddle. Somebody runs away with an empty watering can.
++ x0sprout 170 192 90
++ x0flood 170 196 60
+penda 280 happy down,hold hold=x0can,r
+penda offR by=run in=.9
+! バシャ
+? 友達[ともだち] の ぼうし が ぺちゃんこ です 。 何[なん] と 言[い]います=言う か 。 | ごめんなさい 。 | ありがとう 。 | ふん ！
+= flat | Haru only said あっ … and that's where the trouble began. | You've sat on your friend's hat. What do you say? | I'm sorry. | Thank you. | Hmph!
+^ すぐ に 「 ごめんなさい 」 と 言[い]いましょう=言う 。
+? ミミ は 、 なに を 食[た]べました=食べる か 。 | プリン | りんご | さかな
+= hmph | The whole pudding, in one bite, and it was Haru's. | What did Mimi eat? | The pudding | An apple | A fish
+^ ハル の プリン です 。 ミミ は 、 怒[おこ]って いました 。
+? 「 ごめんなさい ！ だいじょうぶ ？ 」 … だいじょうぶ です 。 何[なん] と 言[い]います=言う か 。 | はい 、 だいじょうぶ 。 | はい 、 ごめんなさい 。 | いいえ 、 プリン 。
+= | Penda bumped into Haru and said it right away. That's how it's done. | "I'm sorry! Are you all right?" You are. What do you say? | Yes, I'm all right. | Yes, I'm sorry. | No, pudding.
+^ 「 だいじょうぶ 」 と 言[い]う と 、 みんな あんしん します 。
+~ ごめんなさい is I'm sorry. Between friends, ごめん or ごめんね will do.
+^ 友達[ともだち] に は 、 「 ごめん 」 も 使[つか]います 。

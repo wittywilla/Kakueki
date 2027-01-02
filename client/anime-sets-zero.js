@@ -101,3 +101,43 @@ add('x0cap', p('M-22 2q-2-16 14-19q20-3 28 9q4 6-2 10q-20 6-40 0z', '#8B7B52', 2
 add('x0kittencap', kbody + kface(glad, 'M-4-25q4 6 8 0z') + p('M-14-43q2-12 14-12t14 12q-14-5-28 0z', '#3E6FB0', 2.2) + p('M-14-43q14-5 28 0v4q-14-5-28 0z', '#E8604C', 1.8) + o(0, -48, 2.4, 2.4, '#FFD968', 1.2), [28, 56]);
 add('x0twobowls', [-24, 24].map(x => p(`M${x - 17}-13h34q-2 13-10 13h-14q-8 0-10-13z`, x < 0 ? '#E8604C' : '#8FB3D9', 2.2) + o(x, -13, 17, 4, W, 2) + p(`M${x - 10}-14q10-9 20 0z`, '#FFF6E2', 1.6)).join(''), [42, 22]);
 add('x0onebowl', p('M-17-13h34q-2 13-10 13h-14q-8 0-10-13z', '#E8604C', 2.2) + o(0, -13, 17, 4, W, 2) + p('M-10-14q10-9 20 0z', '#FFF6E2', 1.6), [18, 22]);
+
+// ---------- Here You Are, Thank You ----------
+const APPLE = '#E5483F', LEAF = '#7CBB6C', SOIL = '#8E6234', BARK = '#A9784A';
+const apple = (x, y, k = 1) => at(x, y, k, p('M0-17q-5-5-11-1q-7 6-2 16q5 8 13 4q8 4 13-4q5-10-2-16q-6-4-11 1z', APPLE, 2.2 / k) + L('M0-17q0-5 3-8', 1.8 / k) + p('M2-21q5-6 10-2q-4 5-10 2z', LEAF, 1.4 / k) + o(-7, -10, 2, 3.4, '#FF9A8E', 0));
+add('x0apple', apple(0, 0), [16, 27], [0, 2, 95, 0]);
+// The same apple, cut up so that everybody has a piece.
+// Cut the way it's often done in Japan: a wedge with the peel left on as two rabbit ears.
+const slice = (x, y, k = 1) => at(x, y, k, p('M-15 0q-2-13 12-16q16-2 20 12q0 5-5 5h-22q-4 0-5-1z', '#FFF3CF', 2) + p('M-12-9q4-7 12-7q10 0 14 7l-10-2l6 9l-12-9q-5 0-10 2z', APPLE, 1.6) + o(-9, -4, 1.2, 1.6, K, 0));
+add('x0slices', o(0, -3, 62, 7, W, 2.2) + [[-36, -5], [-4, -5], [30, -5], [-19, -17], [14, -17]].map(v => slice(...v)).join(''), [64, 36]);
+add('x0slice', slice(0, 0), [19, 18], [0, 3, 90, 0]);
+const mound = p('M-24 0q3-12 24-12t24 12z', SOIL, 2.2) + L('M-12-5h4M4-7h5M10-3h4', 1.3);
+add('x0mound', mound, [25, 13]);
+add('x0sprout', mound + L('M0-11q-1-8 0-14', 2.6, '#4F8F47') + p('M0-24q-10-7-14 0q6 7 14 0zM0-24q9-8 14-1q-6 7-14 1z', LEAF, 1.8), [25, 32]);
+add('x0sprouthat', mound + L('M0-11q-1-8 0-14', 2.6, '#4F8F47') + p('M0-24q-10-7-14 0q6 7 14 0zM0-24q9-8 14-1q-6 7-14 1z', LEAF, 1.8) + L('M22-2V-44', 2.4) + p('M-14-42q8-22 36-20q26 2 30 24q-10-7-17-1q-8-8-17-2q-7-7-15-1q-9-6-17 0z', '#FFD968', 2.2), [54, 63]);
+add('x0flood', p('M-150 0q20-12 70-8q40-8 80-1q50-8 90 2q40-3 60 7z', '#9BD4EE', 2) + L('M-96-3h26M-20-4h30M60-3h34', 1.6, W), [152, 12]);
+const tree = (fruit, k = 1) => at(0, 0, k, p('M-10 0q5-20 3-62h15q-2 40 4 62z', BARK, 2.6) + L('M-1-20v-24M5-30v-18', 1.5) + p('M-52-66q-16-22 6-38q-2-26 26-28q20-18 42 0q28-2 28 24q20 14 6 38q-10 18-34 10q-20 14-38 2q-24 8-36-8z', LEAF, 2.8) + L('M-28-84q8 7 15 0M8-104q8 7 15 0M14-78q8 7 15 0M-14-112q7 6 13 0', 1.8, '#4F8F47') + fruit);
+add('x0sapling', tree('', .5), [34, 76]);
+add('x0appletree', tree(''), [66, 150]);
+add('x0appletreeone', tree(apple(-26, -74, .9)), [66, 150]);
+add('x0can', p('M-16-22h28v22h-28z', '#8FB3D9', 2.4) + p('M12-12l16-12l4 5l-20 16z', '#8FB3D9', 2.2) + L('M26-28l10 9', 3) + L('M-12-22q12-14 22 0M-16-18q-12 2-10 10q2 6 10 4', 3), [34, 31], [-20, 3, 85, 0]);
+add('x0glove', p('M-12 0v-16q0-5 4-5t4 5v-5q1-5 5-4t4 5v5q1-4 5-3t3 5v13z', '#E8604C', 2.2) + b(-13, -4, 26, 7, '#FFF6E2', 2, 2) + p('M-12-8q-8-3-9-8q3-5 9 1z', '#E8604C', 2), [20, 27], [0, 0, 90, 0]);
+// More for Here You Are, Thank You: a hat that somebody sat on, an empty pudding cup, a thirsty plant and a present.
+add('x0hatflat', o(0, -5, 40, 6, '#FFD968', 2.4) + p('M-20-7q2-9 20-8q18-1 20 8q-20 5-40 0z', '#F2C14E', 2.2) + L('M-14-10l8 3M4-13l6 5M14-9l-5 2', 1.6) + L('M-20-7q20 5 40 0', 3, '#E8604C'), [41, 17]);
+add('x0puddingcup', p('M-14-16h28l-5 16h-18z', '#DCE6EE', 2.2) + o(0, -16, 14, 3.4, W, 2) + L('M4-18l12-14', 3) + L('M4-18l12-14', 1.2, '#DCE6EE'), [18, 34]);
+add('x0sproutdry', p('M-24 0q3-12 24-12t24 12z', '#C79A63', 2.2) + L('M-12-5l5 3M4-7l6 4M-2-9v5', 1.3) + L('M0-11q-2-12 8-13', 2.6, '#8FA35A') + p('M8-24q-4 8-2 14q7-4 2-14zM8-24q9 1 12 9q-8 2-12-9z', '#B9BF6A', 1.8), [25, 27]);
+add('x0canbow', SET_PROPS.x0can + p('M0-36l-12-7v13zM0-36l12-7v13z', '#F39CA6', 2) + o(0, -36, 3, 3, '#F39CA6', 1.8), [34, 46], [-20, 3, 85, 0]);
+
+// ---------- What Color Is It? ----------
+// Big pictures in a museum, each in one color, and somebody who sits in front of them. The middle of the floor is y=0.
+const COLORS = { red: '#E5483F', blue: '#4C86C6', yellow: '#FFD04A', green: '#5FAE6B', white: '#FFFDF6', black: '#3A3644', pink: '#F6A5B8', orange: '#F6923E' };
+const edge = { white: '#B9B4A8', black: '#6C6779' };
+const chamBody = (f, line, w = 2.2) => p('M-36-6q-8-22 10-34q20-12 40 0q4-14 20-12q16 4 14 18q-2 10-14 12q-4 14-18 18h-40q-8 2-12-2z', f, w, line) + `<path d="M-34-12q-22-4-22-18q2-14 16-12q10 4 6 13q-6 7-12 1" fill="none" stroke="${line}" stroke-width="${w + 5}" stroke-linecap="round"/><path d="M-34-12q-22-4-22-18q2-14 16-12q10 4 6 13q-6 7-12 1" fill="none" stroke="${f}" stroke-width="5" stroke-linecap="round"/>` + p('M-22-6v8h9v-8M6-6v8h9v-8', f, w, line);
+const chamEye = (x = 1) => o(34, -42, 9, 9, W, 2) + o(34 + 3 * x, -42, 4, 4.5, K, 0) + o(35.5 + 3 * x, -44, 1.3, 1.3, W, 0);
+for (const [name, c] of Object.entries(COLORS)) {
+  add('x0wall' + name, b(-82, -150, 164, 112, '#C49A5A', 3, 2.6) + b(-73, -141, 146, 94, c, 1, 2), [83, 151]);
+  add('x0hide' + name, chamBody(c, edge[name] || 'rgba(42,36,51,.22)', 1.6), [60, 56]); // nearly the same as what's behind it
+  add('x0cham' + name, chamBody(c, K, 2.4) + chamEye() + L('M36-29q6 3 11-2', 1.8), [60, 56]);
+}
+add('x0chameyes', chamEye(), [46, 52]);
+add('x0wallredeyes', `<g transform="translate(0 -62)">${chamBody(COLORS.red, 'rgba(42,36,51,.22)', 1.6) + chamEye()}</g>`, [60, 118]);

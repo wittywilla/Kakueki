@@ -1,0 +1,165 @@
+# a-here-you-are-2 | NEW | すみません ！ | Excuse Me!
+@ kind anime
+@ series here-you-are 2
+@ subtitles on
+@ about Kumada drops a glove. Then everybody drops something, and everybody runs.
+@ stamp octagon rails #0B6291 #B3352B | すみません | EXCUSE ME | x0glove 50 74 130
+@ cast ミミ mimi G Mimi
+@ cast くまだ kumada C Kumada
+@ cast ハル haru B Haru
+@ cast マイマイ maimai T Maimai
+@ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
+@ word すみま | the start of すみません
+@ word せん | the end of すみません
+@ word ふん | hmph
+@ word てぶくろ | a glove
+@ word ぼうし | a hat
+@ word こわかった | was scary
+@ word さむかった | was cold
+@ word たのしかった | was fun
+@ word すみません | excuse me, I'm sorry
+@ word これ | this
+@ word なに | what
+@ word りんご | an apple
+@ word はあ | phew
+@ word だれ | who
+% すみません ！ | Excuse Me!
+[street wide] A cold, bright morning. Kumada walks past in a warm coat. A red glove falls out of the pocket. Mimi sees it.
+* noise evening
+kumada 130 happy wear=overcoat from=left by=walk in=1.6
+mimi 300 plain
+* sound put-down
++ x0glove 96 192 90
+mimi shock
+kumada offL by=walk in=1.4
+mimi 124 sweat by=run in=.8
+* hide glove
+mimi 124 puzzled down,front hold=x0glove,r
+ミミ> あ ！ すみません ！ | Oh! Excuse me!
+* wait .6
+ミミ> すみません ！ ！ | EXCUSE ME!! | shout
+mimi offL by=run in=.9
+* sound put-down
++ hat 160 180 70
+* mark glove
+* wait .5
+[street wide cut=wipe] A hat is lying in the street. Haru picks it up, and looks down the road.
+haru 190 puzzled down,front hold=hat,r,70
+haru shock
+ハル> すみません ！ | Excuse me!
+haru offL by=run in=.9
+* sound coin-drop
++ wallet 170 182 70
+* wait .4
+ponkotsu 290 happy from=right by=slide in=1
+ponkotsu 200 puzzled by=slide in=.5
+* sound robot-beep
+! ピー
+ポンコツ3号> すみません ！ ！ ！ | EXCUSE ME!!! | shout
+ponkotsu offL by=slide in=.7
+% だれ ！ ？ | Who's There?!
+[street wide cut=wipe] Kumada has heard something. Far behind, three people are running and shouting, one after another.
+kumada 70 plain wear=overcoat
+* wait .4
+mimi 200 angry down,front hold=x0glove,r k=.7 g=170
+haru 256 angry down,front hold=hat,r,70 k=.66 g=168
+ponkotsu 314 angry k=.62 g=166
+* camera shake
+ミミ> すみません ！ ！ | EXCUSE ME!! | shout
+ハル> すみません ！ ！ | EXCUSE ME!! | shout
+kumada shock
+くまだ> だ 、 だれ ！ ？ | W-who's there?!
+* sound running
+kumada offL by=run in=.7
+* mark chase
+* wait .5
+[oldline wide cut=wipe] The end of the road. Kumada has nowhere left to run, and turns around, trembling. Mimi has caught up.
+* noise wind
+kumada 80 sweat up,up wear=overcoat
+mimi 240 sweat down,front hold=x0glove,r from=right by=run in=.9
+ミミ> … はあ … はあ … | ...Phew... phew...
+くまだ> … な 、 なに ？ | ...W-what?
+?> くまだ | … なに です か ？ | ...What is it? | ミミ
+- right | すみません 。 これ 、 どうぞ 。 | Excuse me. Here, this is yours.
+- near | ありがとう ！ | Thank you! | ありがとう ？ … なに です か ？ | Thank you? ...What is it?
+- near | りんご です か ？ | Is it an apple? | りんご ？ いいえ … なに です か ？ | An apple? No... what is it?
+% あ ！ | Oh!
+[oldline wide cut=wipe] Kumada looks at the glove, and then at one bare hand. Haru has arrived with a hat, and Ponkotsu is close behind.
+kumada 60 shock wear=overcoat down,front hold=x0glove,r
+mimi 150 happy
+haru 232 sweat down,front hold=hat,r,70
+ponkotsu 306 happy from=right by=slide in=.9
+くまだ> あ … ！ ありがとう ！ | Oh...! Thank you!
+* sound sparkle
+kumada love
+haru happy
+ハル> ミミ さん 、 これ ！ | Mimi, this is yours!
+mimi shock
+* wait .5
+?> ハル | これ 、 どうぞ ！ | Here you are! | ミミ
+- right | あ ！ ありがとう ！ | Oh! Thank you!
+- near | すみません ！ | Excuse me! | はい 。 … これ 、 どうぞ ！ | Yes? ...Here you are!
+- wrong | だれ ！ ？ | Who are you?! | えっ … ハル です … | Huh? ...I'm Haru...
+&= before
+[park wide time=evening] The evening before. Maimai has come too late for the apple, and plants the last seed.
++ x0mound 220 192 90
+maimai 130 plain
+マイマイ> … どうぞ 。 | ...Here you are.
+* wait .6
+&= good | ありがとう ！ ありがとう ！ | Thank You! Thank You! | すみません calls somebody you don't know: "excuse me!" It can also mean "sorry", and even "thank you".
+^ 「 すみません ！ 」 知[し]らない 人[ひと] を 呼[よ]ぶ とき の 言葉[ことば] です 。
+[oldline wide] Everybody has their own things back: Kumada the glove, and Mimi the hat. Haru pats an empty pocket, and Ponkotsu beeps.
+kumada 60 happy wear=overcoat down,front hold=x0glove,r
+mimi 146 laugh down,front hold=hat,r,70
+haru 228 shock belly,down
+ponkotsu 306 happy down,front hold=wallet,r,60 lcd=どうぞ
+ハル> あ ！ | Oh!
+ポンコツ3号> すみません 。 どうぞ 。 | Excuse me. Here you are.
+haru love
+ハル> ありがとう ！ | Thank you!
+&= oops | だれ ！ ？ | Who Are You?! | だれ is "who". It's a strange thing to say to a friend who has run all this way with your hat. ありがとう would be nice.
+^ 「 だれ ！ ？ 」 … ハル は 、 悲[かな]しい です 。 「 ありがとう 」 と 言[い]いましょう=言う 。
+[oldline wide] Haru puts on Mimi's sun hat and gives a small, sad wave. Mimi looks closer, and jumps.
+haru 200 sad wave,down hat=sun
+mimi 100 puzzled
+ハル> ハル です … ハル … | I'm Haru... Haru...
+* wait .5
+mimi shock
+ミミ> ハル さん ！ すみません ！ | Haru! I'm so sorry!
+haru laugh
+&= always
+% … すみません … | ...Excuse Me...
+[oldline wide time=evening cut=iris] The sun is going down. Maimai arrives at last, out of breath. Nobody is there.
+* noise crickets
+maimai 110 sweat from=left by=slide in=2.4
+マイマイ> … すみま … せん … | ...Ex...cuse me...
+* wait 1
+maimai sad
+* mark alone
+* wait .5
+[park wide time=evening cut=wipe] On the way home, Maimai passes the little heap of earth in the park. Something small and green is standing on it.
+* noise crickets
++ x0sprout 220 192 90
+maimai 110 sad
+* wait .7
+* sound sparkle
+maimai love
+マイマイ> … ！ | ...!
+* wait .8
+&= next | ごめんなさい | I'm Sorry
+[park wide] Mimi and Haru stand back to back, and neither of them will look at the other.
+mimi 110 angry cross,cross face=-1
+haru 230 angry cross,cross face=1
+* wait .5
+ミミ> ふん ！ | Hmph!
+? 知[し]らない 人[ひと] を 呼[よ]びます=呼ぶ 。 何[なん] と 言[い]います=言う か 。 | すみません ！ | だれ ？ | おやすみ ！
+= glove | Mimi didn't know Kumada's name, so it was すみません！ "Excuse me!" | You want to call to somebody you don't know. What do you say? | Excuse me! | Who? | Good night!
+^ 名前[なまえ] が わかりません 。 「 すみません ！ 」 と 言[い]います 。
+? くまだ は 、 なに を 落[お]としました=落とす か 。 | てぶくろ | りんご | ぼうし
+= glove | てぶくろ, a glove. And then Mimi dropped a hat, and Haru dropped a wallet! | What did Kumada drop? | A glove | An apple | A hat
+^ てぶくろ です 。 ミミ は ぼうし 、 ハル は さいふ を 落[お]としました 。
+? くまだ は 、 どうして 走[はし]りました=走る か 。 | こわかった から 。 | さむかった から 。 | たのしかった から 。
+= chase | Three people were running at Kumada and shouting. Kumada didn't know they only wanted to help. | Why did Kumada run away? | It was scary. | It was cold. | It was fun.
+^ 三人[さんにん] が 大[おお]きい 声[こえ] で 走[はし]って きました 。
+~ すみません is excuse me. Say it to call somebody, to get past, or to ask for help.
+^ 「 すみません 」 は 、 とても べんり な 言葉[ことば] です 。
