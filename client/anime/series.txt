@@ -80,3 +80,9 @@
 @ theme bento
 @ season 1 8 | 大[おお]きい 子供[こども] | Big Children
 @ about Aoki eats alone at a new job. Then somebody starts leaving lunchboxes on the desk. They're old, they're small, and they've each got a name on them.
+
+## summer | N5 | 夏休[なつやす]み 、 あと 一日[いちにち] | One More Day of Summer
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme summer
+@ season 1 8 | 十番[じゅうばん] | Number Ten
+@ about Four friends made a list of ten things to do this summer, and did none of them. It's August 31. And one of the four has something to say before tomorrow.

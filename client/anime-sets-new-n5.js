@@ -184,3 +184,40 @@ add('xn5obslip', b(-10, -7, 20, 14, '#FFFDF2', 1, 1.6) + L('M-6-3h12M-6 2h9', 1.
 // A yellow rubber glove on a blue sleeve: somebody who cleans.
 add('xn5glove', p('M-70-12h44v24h-44z', '#6C9BD2', 2.4) + b(-30, -15, 12, 30, '#F2C230', 3, 2.2) + p('M-19-12q14-4 26-3q20 0 22 5q1 4-8 4q10 1 9 6q-2 4-12 3q4 4-2 6q-14 4-35 0z', '#FFD94A', 2.4), [72, 18]);
 add('xn5bucket', p('M-15-26h30l-4 26h-22z', '#7FA6CC', 2.4) + o(0, -26, 15, 3.6, '#DCEFF8', 2) + L('M-15-26q15-22 30 0', 2) + b(-11, -19, 22, 10, '#FFFDF5', 1, 1.2) + say(0, -11.5, 6.4, 'はなえ'), [17, 40], [0, -38, 80, 0]);
+
+// ---------- One More Day of Summer ----------
+// The list, with a red ring around everything that's done. The last line is in a green pen.
+const plans = ['日の出を 見る', '流しそうめん', '海を 見る', 'スイカを わる', 'しゅくだい', 'きもだめし', '花火', '星を 見る', '写真を とる'];
+const summerlist = done => b(-94, -72, 188, 144, '#FFFDF2', 2, 2.6) + many(6, i => L(`M-88 ${-34 + i * 20}H88`, .8, '#C8D8E0')) + say(0, -50, 14, '夏休みに すること', '#2F5FA8') + L('M0-36V62', 1, '#C8D8E0')
+  + plans.map((t, i) => { const x = i < 5 ? -88 : 6, y = -24 + (i % 5) * 20; return `<text x="${x}" y="${y}" font-size="9.5" font-weight="700" fill="${K}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,sans-serif">${i + 1}. ${t}</text>` + (i < done ? p(`M${x - 2} ${y - 4}q0-9 40-9t42 9t-42 9t-40-9z`, 'none', 2, '#E0483C') : ''); }).join('')
+  + `<text x="6" y="56" font-size="11" font-weight="700" fill="#3A8A4E" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,sans-serif">10. 言う</text>`;
+for (const n of [0, 1, 2, 3, 4]) add('xn5slist' + n, summerlist(n), [95, 73]);
+add('xn5spage', b(-12, -16, 24, 32, '#FFFDF2', 1, 2) + L('M-8-10h16M-8-5h7M2-5h6M-8 0h7M2 0h6M-8 5h7M2 5h6M-8 10h7', 1.2, '#55504C') + L('M2 10h5', 1.4, '#3A8A4E'), [13, 17], [0, 12, 100, 0]);
+// A phone on its side with a far-off sunrise on it, a wall, and a phone with nothing much to see.
+const phoneview = (sky, more) => b(-88, -50, 176, 100, '#2A2A33', 12, 3) + `<clipPath id="xn5sview"><rect x="-76" y="-43" width="152" height="86" rx="4"/></clipPath><g clip-path="url(#xn5sview)">${flat(-76, -43, 152, 86, sky)}${more}</g>` + b(-76, -43, 152, 86, 'none', 4, 1.6);
+const dawncity = flat(-76, -14, 152, 30, '#FFC27A') + o(6, 6, 17, 17, '#FFF0A0', 2) + p('M-76 8h14v-14h12v20h10v-30h9v24h16v10h28v-16h10v-14h12v26h14v-8h15v26H-76z', '#8A5A78', 1.8) + flat(-76, 24, 152, 24, '#F0A066') + many(5, i => L(`M${-20 + i * 4} ${28 + i * 4}h${52 - i * 8}`, 1.6, '#FFE7A0'));
+add('xn5ssunrise', phoneview('#FF9E7A', dawncity), [90, 51]);
+add('xn5swall', phoneview('#CFC6B4', many(5, r => L(`M-76 ${-30 + r * 17}H76`, 1.4, '#A89C86') + many(5, i => L(`M${-70 + i * 36 + r % 2 * 18} ${-47 + r * 17}v17`, 1.4, '#A89C86'))) + p('M40-20q18-4 26 8v30h-26z', '#FFE39A', 0)), [90, 51]);
+add('xn5sphone', b(-18, -11, 36, 22, '#2A2A33', 4, 2) + b(-14, -8, 28, 16, '#FFB27A', 1, 1.2) + o(0, 2, 4, 4, '#FFF0A0', 1), [19, 12], [0, 8, 100, 0]);
+// A slide for noodles made of plastic bottles, with water running down it, and what goes down.
+add('xn5sslide', L('M-118-96V0M-40-70V0M40-44V0M104-22V0', 4, '#8A6A48') + many(6, i => at(-104 + i * 38, -91 + i * 12.6, 1, p('M-20-10L20 3v12L-20 2z', '#D8F0F6', 2.2) + L('M-14-3L16 7', 2.4, '#8CC8E0'), 0)) + p('M-136-116h26v22q-13 8-26 0z', '#6C9BD2', 2.4) + L('M-112-98l8 6', 4, '#8CC8E0'), [138, 118]);
+add('xn5snoodle', p('M-12-3q6-9 14-4q10-3 10 4q-2 8-12 6q-10 3-12-6z', '#FFFFFF', 2) + L('M-7-2q6-4 12 0M-6 2q6-3 11 0', 1.1, '#B9B4A8'), [13, 9]);
+add('xn5stub', p('M-20-18h40l-5 18h-30z', '#7FC0D8', 2.4) + o(0, -18, 20, 4.5, '#E6F6FA', 2), [21, 23]);
+add('xn5sbottle', p('M-5-26h10v5q6 3 6 9v12h-22v-12q0-6 6-9z', '#D8F0F6', 2) + b(-4, -30, 8, 5, '#F2A33C', 1, 1.6) + b(-11, -12, 22, 7, '#8CC8E0', 0, 1.4), [12, 31]);
+// The long steps, and the top of them: roofs, two tall buildings, and a piece of sea as wide as a thumb.
+const steps5 = () => all('#BFE3F2') + p('M-60 60q60-50 130-20t120-20t220 30v160H-60z', '#8FC47E', 2) + many(12, i => b(120 - i * 9, 20 + i * 12, 90 + i * 18, 13, i % 2 ? '#CFC8BC' : '#DAD4C8', 0, 1.8)) + L('M108 20L2 152M222 20L328 152', 3, '#8C9AA4') + b(20, 62, 62, 20, '#3F7FB0', 2, 2.2) + L('M51 82v74', 4, '#8C9AA4') + say(51, 76, 11, '海見坂', '#FFFFFF');
+SET_PLACES.xn5ssteps = wide => wide ? steps5() + floor('#C9C2B4') + L('M-60 172H400', 1, '#A9A196') : near(steps5());
+const town5 = () => all('#A9DCF2') + o(292, 22, 15, 15, '#FFE58A', 2) + p('M20 30q10-14 26-6q14-10 24 4q12 2 8 10H16q-6-4 4-8z', '#FFFFFF', 1.8) + flat(-60, 92, 460, 60, '#9CCB8A') + b(150, 78, 26, 15, '#2F7FC0', 0, 1.6) + L('M152 82h9M163 86h10', 1.4, '#CFEAF8')
+  + many(11, i => b(-50 + i * 41, 106 + (i * 7) % 12, 34, 40, ['#F4E2C0', '#F0CDB8', '#DCE6E8', '#F6EBCB'][i % 4], 1, 1.8) + p(`M${-54 + i * 41} ${107 + (i * 7) % 12}l21-13l21 13z`, ['#C4705A', '#6C88A8', '#8C9460', '#B98050'][i % 4], 1.8)) + b(104, 28, 46, 120, '#E6E0D4', 1, 2.4) + b(176, 36, 50, 112, '#D4DCE2', 1, 2.4) + many(18, i => b(110 + (i % 3) * 13, 36 + Math.floor(i / 3) * 16, 8, 9, '#8CB4CC', 0, 1.2)) + many(18, i => b(182 + (i % 3) * 14, 44 + Math.floor(i / 3) * 15, 9, 8, '#8CB4CC', 0, 1.2)) + L('M-60 140H400', 3.4, '#6B7480') + many(16, i => L(`M${-56 + i * 30} 128v24`, 3, '#6B7480')) + L('M-60 128H400', 3.4, '#6B7480');
+SET_PLACES.xn5stop = wide => wide ? town5() + floor('#CFC8BC') + L('M-60 172H400M40 152l-20 50M170 152v50M300 152l20 50', 1, '#A9A196') : near(town5());
+// What you can see between the buildings, close up.
+SET_PLACES.xn5ssea = () => all('#BDE5F5') + flat(-60, 96, 460, 120, '#2F7FC0') + L('M-60 96H400', 2) + many(7, i => L(`M${90 + (i * 47) % 150} ${108 + i * 12}h22`, 2.4, '#CFEAF8')) + p('M176 92l16 0l-3 8h-11z', '#FFFDF5', 1.8) + L('M183 92v-14', 1.8) + p('M184 78l9 12h-9z', '#F28A6A', 1.6) + b(-60, -60, 146, 280, '#E6E0D4', 0, 3) + b(254, -60, 146, 280, '#D4DCE2', 0, 3) + many(8, i => b(-4 + (i % 2) * 42, 8 + Math.floor(i / 2) * 48, 28, 32, '#8CB4CC', 1, 2) + b(266 + (i % 2) * 42, 20 + Math.floor(i / 2) * 48, 28, 32, '#8CB4CC', 1, 2));
+// A truck for moving house, and a street with Akari's home on it.
+add('xn5struck', b(-70, -66, 92, 54, '#F4F6F8', 3, 2.8) + say(-24, -35, 13, 'ひっこし', '#2F7FC0') + L('M-60-24h72', 3, '#F2A33C') + p('M22-48h26q10 0 14 12l6 14v10h-46z', '#5B8FC9', 2.8) + p('M30-42h16q6 0 9 9l2 6h-27z', '#D8F0F6', 2) + [-46, 46].map(x => o(x, -10, 11, 11, '#3A3A44', 2.4) + o(x, -10, 4, 4, '#D4DCE2', 1.6)).join(''), [72, 68]);
+// A whole watermelon, one that's been hit, a stick, and a cloth over somebody's eyes.
+const stripes = many(5, i => L(`M${-20 + i * 10}-38q${-6 + i * 3} 18 0 36`, 3, '#2F6B3A'));
+add('xn5smelon', o(0, -20, 27, 21, '#5FAE5A', 2.6) + stripes + L('M0-41q2-6 8-6', 2.4, '#7A5A38'), [28, 48]);
+add('xn5smelonopen', p('M-34-2q-12-26 8-36l12 10l-4 9l9 6l-6 7l6 6z', '#5FAE5A', 2.6) + p('M-24-30l10 8l-4 9l9 6l-6 5q-16-4-9-28z', '#F0584E', 1.6) + p('M34-2q12-26-8-36l-12 10l4 9l-9 6l6 7l-6 6z', '#5FAE5A', 2.6) + p('M24-30l-10 8l4 9l-9 6l6 5q16-4 9-28z', '#F0584E', 1.6) + [[-20, -18], [-17, -9], [20, -18], [17, -9]].map(([x, y]) => o(x, y, 1.4, 2, K, 0)).join(''), [44, 40]);
+add('xn5sstick', L('M0 10V-62', 6.4) + L('M0 9V-61', 3, '#D9B07A'), [5, 64], [0, 4, 100, 0]);
+add('xn5sblind', b(-29, -7, 58, 14, '#F4F1EA', 4, 2.2) + L('M-22-1h44', 1, '#B9B4A8'), [30, 8]);
+add('xn5sbucket', p('M-15-24h30l-4 24h-22z', '#F0A03C', 2.4) + o(0, -24, 15, 3.6, '#B8701E', 2), [17, 28]);

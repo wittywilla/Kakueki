@@ -35,7 +35,7 @@ Until episode 4, the script calls Hanae 掃除の人, "the cleaner", because tha
 
 **Facts**
 
-- Kuroda was in second grade 35 years ago, Sakura in third grade 45 years ago, and Nishimura was there 20 years ago. Hanae cooked for all of them, and has cleaned for 30 years. **She did both jobs for a while:** cooking at noon, cleaning in the evening.
+- Kuroda was in second grade 35 years ago, Sakura in third grade 45 years ago, and Nishimura was there 20 years ago. Hanae cooked for all of them. The school closed 15 years ago, a company moved in, and she stayed on as the cleaner. That makes fifty years in one building, and she's about seventy.
 - The office has a green blackboard, a wooden wall and a round clock. The stairs are wooden, with a window.
 - Notes are in pencil, in a round and careful hand. Only あおき on the green box is in the same hand. The other names are in children's writing.
 - Kuroda likes sweet rolled egg. Nishimura gave his plums to the flowers. Aoki likes their grandma's sweet tofu rice.

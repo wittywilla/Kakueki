@@ -32,7 +32,7 @@ export const ORDER = {
     "Room 203",
     "The Cat Who Took the Bus",
     "Yesterday's Me",
-    "The Last Day of Summer",
+    "One More Day of Summer",
   ],
   N4: [
     "The Lunch Exchange",

@@ -1,0 +1,236 @@
+# a-summer-4 | N5 | スイカ と 、 トラック | The Watermelon and the Truck
+@ kind anime
+@ series summer 4
+@ subtitles on
+@ about Number four: hit a watermelon with your eyes covered, while your friends tell you which way to go. Akari can't see a thing. So it's the only chance Leo has to tell the other two.
+@ stamp round thick #3F8A4A #E0584E | また明日 | SEE YOU | melon 50 54 130; car 78 32 40 ink=2
+@ cast あかり akari V Akari
+@ cast りく riku H Riku
+@ cast ゆず yuzu E Yuzu
+@ cast レオ leo Y Leo
+@ word スイカ | watermelon
+@ word スイカ割[わ]り | a game: hit a watermelon with your eyes covered
+@ word 割[わ]る | to split, to break
+@ word 八百屋[やおや]さん | the vegetable shop, or the person who runs it
+@ word 六百四十円[ろっぴゃくよんじゅうえん] | 640 yen
+@ word すいた | empty (お腹がすいた: hungry)
+@ word 固[かた]い | hard
+@ word バケツ | bucket
+@ word 四番[よんばん] | number four
+@ word 五番[ごばん] | number five
+@ word 言[い]わない | don't say
+@ word 引[ひ]っ越[こ]す | to move house
+@ word 引[ひ]っ越[こ]し | moving house
+@ word 一歩[いっぽ] | one step
+@ word 三歩[さんぽ] | three steps
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word うん | yes, in a friendly way
+@ word ううん | no, in a friendly way
+@ word じゃない | isn't
+@ word 種[たね] | a seed
+@ word 海[うみ] | the sea
+[park wide] Half past two. Akari and Riku carry a big watermelon into the park. Leo walks a long way behind them.
+* clock 14:30
+* noise cicadas
+akari 200 love hold,hold hold=xn5smelon,both,80 from=left by=walk in=1.2
+riku 110 happy from=left by=walk in=1.2
+yuzu 286 plain
+leo 30 sad from=left by=walk in=1.6
+あかり> 八百屋[やおや]さん の 、 最後[さいご] の スイカ ！ | The last watermelon in the shop!
+riku proud
+りく> 六百四十円[ろっぴゃくよんじゅうえん] で 、 いい と 言[い]った=言う よ ！ | They said 640 yen was fine!
+yuzu happy
+ゆず> よかった=いい ね 。 | That was lucky.
+* wait .6
+akari puzzled
+あかり> レオ ？ … どう した=する の ？ | Leo? ...What's wrong?
+leo shock
+* wait .5
+leo sweat
+レオ> … 何[なん] でも ない 。 お腹[なか] が 、 すいた=すく 。 | ...Nothing. I'm hungry.
+akari laugh
+あかり> さっき 、 食[た]べた=食べる でしょう ！ | You only just ate!
+* mark leo
+* titles
+% 右[みぎ] ！ 左[ひだり] ！ | Right! Left!
+[park wide] The watermelon is on the grass. Akari has a cloth over her eyes and a stick in both hands. Riku turns her around three times.
+* clock none
++ xn5smelon 272 190 100
+akari 90 happy hold,hold hold=xn5sstick,both
++ xn5sblind 92 74 76 id=b
+riku 160 happy
+りく> 一[いち] 、 二[に] 、 三[さん] ！ | One, two, three!
+* sound spin
+* wait .8
+akari dizzy
+あかり> わあ … 目[め] が 回[まわ]る … 。 | Whoa... I'm so dizzy...
+りく> 見[み]えない=見える ？ | You can't see, can you?
+あかり> うん ！ 何[なに] も 見[み]えない=見える ！ | Nope! I can't see a thing!
+[park mid] Akari turns her head one way and then the other. Riku stands back.
+akari 96 happy hold,hold hold=xn5sstick,both
++ xn5sblind 99 93 104
+riku 256 proud
+?> あかり | スイカ は 、 どっち ？ | Which way's the watermelon? | りく
+- right | 右[みぎ] に 、 三歩[さんぽ] ！ | Three steps to the right!
+- near | 右[みぎ] が 、 三歩[さんぽ] ！ | The right is three steps! | 右[みぎ] が ？ … 右[みぎ] は 、 歩[ある]かない=歩く よ ！ | The right is? ...The right doesn't walk!
+- wrong | スイカ に 聞[き]いて=聞く ！ | Ask the watermelon! | スイカ さん ！ どこ です か ！ … 返事[へんじ] が ない ！ | Watermelon! Where are you?! ...It isn't answering!
+* wait .5
+[park wide] Akari walks slowly and carefully. Behind her back, Leo pulls Riku and Yuzu close.
+* noise none
++ xn5smelon 306 190 80
+akari 222 happy hold,hold hold=xn5sstick,both face=1
++ xn5sblind 226 74 76
+riku 110 plain
+yuzu 168 plain
+leo 50 sad
+レオ> … りく 。 ゆず 。 | ...Riku. Yuzu. | whisper
+riku puzzled
+りく> 何[なに] ？ … あかり 、 まっすぐ ！ | What? ...Straight ahead, Akari!
+* wait .5
+レオ> あかり の 家[いえ] に 、 トラック が いた=いる 。 | There was a truck at Akari's house. | whisper
+* wait .6
+レオ> 引[ひ]っ越[こ]し の 、 トラック 。 | A moving truck. | whisper
+riku shock
+りく> … いつ ？ | ...When? | whisper
+レオ> 今日[きょう] の お昼[ひる] 。 | At lunchtime today. | whisper
+* wait .6
+yuzu sad
+ゆず> … あかり は 、 電話[でんわ] で 、 「 まだ 言[い]って=言う いない=いる 」 と 言[い]った=言う 。 | ...On the phone, Akari said, "I haven't told them yet." | whisper
+* mark moving
+riku shock
+yuzu sad
+* wait 1.4
+% まだ 、 言[い]わない | Not Yet
+[park mid] Akari stands still with the cloth over her eyes. She's still smiling. There's nobody near her.
+akari 170 happy hold,hold hold=xn5sstick,both
++ xn5sblind 173 93 104
+あかり> 次[つぎ] は ？ | What's next?
+* wait 1.4
+akari puzzled
+あかり> … みんな ？ | ...Everybody?
+* sound wind-chime
+* wait 1.2
+あかり> … どこ ？ | ...Where are you?
+* mark alone
+* wait 1
+[park mid] Yuzu, Riku and Leo, close together. Riku wipes his eyes with his arm.
+yuzu 246 sad
+riku 110 cry
+りく> … 明日[あした] から 、 学校[がっこう] に いない=いる の ？ | ...So from tomorrow, Akari won't be at school? | whisper
+ゆず> … 分[わ]からない=分かる 。 | ...I don't know. | whisper
+?> りく | ゆず … 。 あかり に 、 聞[き]く ？ | Yuzu... Do we ask her? | ゆず | whisper
+- right | 聞[き]かない=聞く 。 あかり は 、 今日[きょう] 、 言[い]う つもり だ から 。 | No. She's planning to tell us today.
+- near | 聞[き]かなかった=聞く 。 あかり は 、 今日[きょう] 、 言[い]う つもり だ から 。 | We didn't ask. She's planning to tell us today. | それ は 、 昨日[きのう] の こと ？ … これから の こと だ よ 。 | Was that yesterday? ...I mean from now on.
+- wrong | 聞[き]いて=聞く 。 大[おお]きい 声[こえ] で ！ | Ask her. Really loudly! | あかり … ！ … だめ 、 聞[き]けない=聞く 。 | Akari...! ...No, I can't ask her that.
+* wait .6
+riku plain
+りく> … うん 。 待[ま]つ 。 | ...Okay. We'll wait.
+ゆず> 今[いま] は 、 スイカ 。 | Right now, we've got a watermelon.
+riku happy
+りく> … あかり ！ ここ だ よ ！ みんな 、 いる よ ！ | ...Akari! We're here! We're all here!
+&= before
+[street wide] Leo found a moving truck, and it was in front of Akari's house.
++ xn5struck 236 192 110
+leo 60 shock
+レオ> … あかり の 家[いえ] だ 。 | ...This is Akari's house.
+&= good | 真[ま]ん中[なか] ！ | Right in the Middle | 〜つもり is a plan: 言うつもり, "she's planning to say it". So her friends will wait until she does.
+^ 「 言[い]う つもり 」 は 、 「 これから 言[い]います 」 です 。 友達[ともだち] は 、 待[ま]ちます 。
+[park wide] Akari brings the stick down. All of her friends are close to her now, and they shout together.
++ xn5smelon 250 190 100 id=m
+akari 170 proud hold,hold hold=xn5sstick,both
+riku 96 happy
+leo 34 happy
+yuzu 312 happy
+りく> 右[みぎ] に 、 一歩[いっぽ] ！ そこ ！ | One step right! There!
+* sound thump
+* hide m
++ xn5smelonopen 250 190 100
+! パカッ
+* camera shake
+akari love
+* react akari hop
+あかり> 割[わ]れた=割れる ！ | It split!
+&= oops | それ は 、 バケツ | That's the Bucket | 〜つもり is a plan: 言うつもり, "she's planning to say it". Her friends had a lot to think about, and forgot to say "stop".
+^ 「 つもり 」 は 、 これから の こと です 。 みんな 、 考[かんが]えて いました 。 だから 、 「 止[と]まって 」 を 忘[わす]れました 。
+[park wide] Akari brings the stick down on a yellow bucket. The watermelon is behind her.
++ xn5sbucket 242 190 110
++ xn5smelon 60 190 90 id=m
+akari 176 proud hold,hold hold=xn5sstick,both
+riku 300 shock
+* sound clack
+! カン
+* camera shake
+* wait .6
+あかり> … 固[かた]い ！ | ...It's hard!
+riku sweat
+りく> … それ は 、 バケツ 。 | ...That's the bucket.
+* sound thump
+* hide m
++ xn5smelonopen 60 190 90
+* wait .5
+りく> … あ 。 スイカ が 、 落[お]ちた=落ちる 。 | ...Oh. The watermelon rolled over and split.
+&= always
+% また 明日[あした] | See You Tomorrow
+[park wide cut=fade] They sit in a row on the grass and eat. Everybody has a big red slice. The sun is a little lower.
+* noise cicadas
+akari 60 happy pose=floor hold=watermelon,r
+riku 136 plain pose=floor hold=watermelon,r
+yuzu 212 plain pose=floor hold=watermelon,r
+leo 288 plain pose=floor hold=watermelon,r
+* sound munch
+あかり> 甘[あま]い ね ！ 四番[よんばん] 、 終[お]わり ！ | It's so sweet! Number four, done!
+* wait .8
+akari puzzled
+あかり> … みんな 、 静[しず]か だ ね 。 | ...You're all very quiet.
+leo cry
+レオ> … おいしい から 。 | ...It's just so good.
+あかり> 泣[な]いて=泣く いる の ？ ！ | Are you crying?!
+レオ> とても 、 おいしい から ！ | It's really, really good!
+riku sweat
+りく> … 種[たね] を 、 食[た]べた=食べる 。 | ...I swallowed a seed.
+akari laugh
+* sound char-giggle
+* wait .6
+[park mid] Akari looks at the slice in her hand. She has stopped laughing.
+akari 110 plain
+riku 250 plain
+あかり> … ねえ 。 | ...Hey.
+* wait 1
+riku shock
+りく> 何[なに] ？ | What?
+* wait 1.2
+akari happy
+あかり> … 種[たね] は 、 食[た]べない=食べる ほう が いい よ 。 | ...You'd better not eat the seeds.
+* mark seeds
+* wait .8
+riku sad
+りく> … うん 。 | ...Yeah.
+* wait 1
+[tabletop close] The list. There are red rings around the first four. Number ten is still there, in green.
+* noise none
++ xn5slist4 170 100 124
+ゆず> あと 、 六[むっ]つ 。 | Six to go. | off
+りく> … 急[いそ]がない=急ぐ ほう が いい ね 。 | ...Maybe we shouldn't hurry. | off
+あかり> え ？ どうして ？ | Huh? Why not? | off
+* mark six
+* wait 1.6
+&= next | 五番[ごばん] は 、 宿題[しゅくだい] | Number Five Is Homework
+[park wide] Leo holds up a homework book. Every single page is white. The other three stare at it.
+* noise none
+leo 250 happy down,up hold=openbook,r
+akari 40 shock
+riku 110 shock
+yuzu 180 shock
+レオ> きれい でしょう ！ | Isn't it lovely and clean?
+? レオ は 、 りく と ゆず に 何[なに] を 言[い]いました=言う か 。 | あかり の 家[いえ] に トラック が いました=いる 。 | スイカ が 、 とても 甘[あま]い です 。 | レオ が 、 明日[あした] 引[ひ]っ越[こ]します=引っ越す 。
+= moving | 引っ越しのトラック, a moving truck. Leo waited until Akari couldn't see their faces. | What did Leo tell Riku and Yuzu?
+^ 引[ひ]っ越[こ]し の トラック です 。 あかり は 、 引[ひ]っ越[こ]します 。
+? ゆず と りく は 、 あかり に 聞[き]きます=聞く か 。 | 聞[き]きません=聞く 。 待[ま]ちます=待つ 。 | 今[いま] 、 聞[き]きます=聞く 。 | 明日[あした] 、 学校[がっこう] で 聞[き]きます=聞く 。
+= alone | Yuzu heard the phone call, and knows that Akari's planning to say it herself. So they'll wait. | Will Yuzu and Riku ask Akari?
+^ あかり は 、 今日[きょう] 、 言[い]う つもり です 。 だから 、 友達[ともだち] は 待[ま]ちます 。
+? あかり が 「 ねえ 」 と 言[い]いました=言う 。 本当[ほんとう] は 、 何[なに] を 言[い]いたかった=言う です か 。 | 引[ひ]っ越[こ]し の こと です 。 | 種[たね] の こと です 。 | 宿題[しゅくだい] の こと です 。
+= seeds | She started to say it, and then talked about seeds instead. Some things are hard to say. Six to go, and number ten is one of them. | What did Akari really want to say when she said "Hey"?
+^ あかり は 、 引[ひ]っ越[こ]し の こと を 言[い]いたかった です 。 でも 、 言[い]いません でした 。
+~ 〜つもり is a plan: 言うつもりだ, "I'm planning to say it". 〜ないほうがいい is advice against something: 食べないほうがいい, "you'd better not eat it".
+^ 「 〜 つもり 」 は 、 これから の プラン です 。 「 〜 ない ほう が いい 」 は 、 「 しないで ください 」 より やさしい です 。

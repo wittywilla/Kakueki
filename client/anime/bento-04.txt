@@ -26,7 +26,7 @@
 @ word 字[じ] | handwriting, letters
 @ word えっ | what?!
 @ word じゃあ | well then
-@ word 三十年[さんじゅうねん] | thirty years
+@ word 五十年[ごじゅうねん] | fifty years
 @ word うれしい | happy, glad
 @ word おいしくない | doesn't taste good
 % わたし の 名前[なまえ] | My Own Name
@@ -123,7 +123,7 @@ hanae shock
 * mark name
 * wait .8
 hanae happy
-花江> 三十年[さんじゅうねん] 、 ここ で 働[はたら]いて=働く います=いる 。 | I've worked here for thirty years.
+花江> 五十年[ごじゅうねん] 、 ここ で 働[はたら]いて=働く います=いる 。 | I've worked here for fifty years.
 花江> 会社[かいしゃ] の 人[ひと] は 、 だれ も 聞[き]きません=聞く でした=です 。 | Nobody from the company ever asked.
 * wait .8
 * wait .5

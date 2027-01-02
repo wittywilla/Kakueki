@@ -1,0 +1,247 @@
+# a-summer-2 | N5 | 流[なが]しそうめん | Runaway Noodles
+@ kind anime
+@ series summer 2
+@ subtitles on
+@ about Number two is a slide for noodles. They've got plastic bottles, a lot of water and no bamboo. They've also got Leo, who stands at the far end and never says no to lunch.
+@ stamp wavy single #3A9CC0 #E0783C | 流しそうめん | SLURP! | ramen 50 54 130; waves 50 80 50 ink=2
+@ cast あかり akari V Akari
+@ cast りく riku H Riku
+@ cast ゆず yuzu E Yuzu
+@ cast レオ leo Y Leo
+@ word 流[なが]しそうめん | thin noodles that you catch as they float past
+@ word そうめん | thin white noodles, eaten cold
+@ word ペットボトル | a plastic bottle
+@ word 竹[たけ] | bamboo
+@ word 何本[なんぼん] | how many (long things)
+@ word 十二本[じゅうにほん] | twelve (long things)
+@ word 十二枚[じゅうにまい] | twelve (flat things)
+@ word 十二人[じゅうににん] | twelve people
+@ word 強[つよ]すぎる | too strong
+@ word のど | throat
+@ word かわいた | dry (のどがかわいた: thirsty)
+@ word 食[た]べられない | can't eat
+@ word 二番[にばん] | number two
+@ word 三番[さんばん] | number three
+@ word 四番[よんばん] | number four
+@ word 十番[じゅうばん] | number ten
+@ word 何段[なんだん] | how many steps
+@ word スイカ | watermelon
+@ word 三[さん]センチ | three centimeters
+@ word えっ | what?!
+@ word じゃあ | well then
+@ word うん | yes, in a friendly way
+@ word ううん | no, in a friendly way
+@ word じゃない | isn't
+@ word バンコク | Bangkok, in Thailand
+@ word 日[ひ]の出[で] | sunrise
+[park wide] Ten in the morning. Four friends sit in the park around a pile of plastic bottles. Leo is taping them together.
+* clock 10:00
+* noise cicadas
++ xn5sbottle 150 190 90
++ xn5sbottle 176 194 90
++ xn5sbottle 200 190 90
+akari 50 happy
+riku 112 plain hold,down hold=xn5sbottle,l
+yuzu 246 plain hold,hold hold=book,r,70
+leo 308 happy
+りく> 流[なが]しそうめん は 、 竹[たけ] で する よ ね 。 | You're supposed to use bamboo for this, right?
+akari proud
+あかり> 竹[たけ] は 、 ない 。 でも 、 ペットボトル が ある ！ | We don't have bamboo. But we've got plastic bottles!
+leo puzzled
+レオ> これ 、 全部[ぜんぶ] 飲[の]んだ=飲む の ？ | Did you drink all of these?
+riku tired
+りく> … うん 。 お腹[なか] が 、 まだ 冷[つめ]たい 。 | ...Yeah. My stomach's still cold.
+yuzu puzzled
+ゆず> 水[みず] は 、 どこ から 来[く]る ？ | Where does the water come from?
+あかり> あそこ ！ 公園[こうえん] の 水[みず] ！ | Over there! The park tap!
+りく> そうめん は ？ | And the noodles?
+akari sweat
+あかり> … お母[かあ]さん が 、 作[つく]った=作る 。 | ...My mom made them.
+[park mid] Leo holds up a bottle, and counts on the fingers of the other hand.
+leo 96 plain down,up hold=xn5sbottle,r,120
+riku 250 plain
+?> レオ | ペットボトル は 、 何本[なんぼん] ある ？ | How many bottles have we got? | りく
+- right | 十二本[じゅうにほん] ある 。 | There are twelve.
+- near | 十二枚[じゅうにまい] ある 。 | There are twelve sheets. | 枚[まい] ？ … 紙[かみ] じゃない よ 。 | Sheets? ...They aren't paper.
+- wrong | 十二人[じゅうににん] いる 。 | There are twelve people. | えっ ？ ！ … みんな 、 とても 静[しず]か だ ね 。 | What?! ...They're very quiet.
+* wait .4
+[park wide cut=wipe] The slide is ready. It's long, it's crooked, and it's made of bottles. Everybody cheers.
+* clock 10:40
++ xn5sslide 170 192 100
+akari 24 love up,up
+riku 96 happy
+leo 240 happy
+yuzu 306 happy
+* sound sparkle
+* react akari cheer
+* wait .8
+あかり> できた=できる ！ | We did it!
+ゆず> … ちょっと 、 曲[ま]がって=曲がる いる 。 | ...It's a bit crooked.
+あかり> いい の ！ | It's fine!
+riku happy
+りく> 一番[いちばん] 、 いい 場所[ばしょ] は 、 真[ま]ん中[なか] ！ | The best spot is the middle!
+レオ> わたし は 、 一番[いちばん] 下[した] 。 | I'll take the very bottom.
+りく> 下[した] ？ 下[した] は 、 何[なに] も 来[こ]ない=来る よ 。 | The bottom? Nothing ever gets that far.
+レオ> そう ？ | You think so?
+* titles
+% 速[はや]い ！ | Too Fast!
+[park wide] Akari stands at the top with the noodles. Riku is in the middle with his chopsticks ready, and Leo is at the bottom with a bowl.
+* clock none
++ xn5sslide 160 192 90
++ xn5stub 264 194 90
++ xn5snoodle 62 92 110 id=n
+akari 18 happy
+riku 176 proud down,up hold=chopsticks,r
+leo 312 happy hold,down hold=bowl,l
+あかり> 行[い]く よ ！ … はい ！ | Here it comes! ...Go!
+* sound splash
+* move n 256 158 in=.5
+* hide n
+* sound whoosh
+* wait .4
+riku puzzled
+りく> … 今[いま] 、 何[なに] か 、 行[い]った=行く ？ | ...Did something just go by?
+leo eat
+* sound slurp
+* wait .8
+leo happy
+レオ> おいしい ！ | Yum!
+[park wide] Again. Riku leans right over the slide. There's nothing but a white streak.
++ xn5sslide 160 192 90
++ xn5stub 264 194 90
++ xn5snoodle 62 92 110 id=n
+akari 18 happy
+riku 176 angry down,up hold=chopsticks,r
+leo 312 happy hold,down hold=bowl,l
+あかり> もう 一度[いちど] ！ | One more time!
+* sound splash
+* move n 256 158 in=.4
+* hide n
+* sound whoosh
+riku shock
+りく> あ ！ | Ah!
+leo eat
+* sound slurp
+* wait .6
+leo happy
+レオ> これ も 、 おいしい ！ | This one's good, too!
+riku cry
+りく> わたし は 、 まだ 、 何[なに] も 食[た]べて=食べる いない=いる ！ | I haven't had a single one yet!
+* mark none
+* wait .6
+% 水[みず] と 、 そうめん | Water and Noodles
+[park mid] Yuzu has been watching the water, and shuts the book.
+yuzu 246 plain hold=book,r,70
+akari 90 puzzled
+ゆず> 水[みず] が 、 強[つよ]すぎる 。 | The water's too strong.
+akari puzzled
+あかり> だから 、 速[はや]い の ？ | Is that why they're so fast?
+ゆず> うん 。 | Yeah.
+?> ゆず | 水[みず] は 、 どう した=する ほう が いい ？ | So what should we do about the water? | あかり
+- right | 弱[よわ]く=弱い した=する ほう が いい 。 | We should turn it down.
+- near | 強[つよ]く=強い した=する ほう が いい 。 | We should turn it up. | もっと ？ ！ … そうめん が 、 空[そら] に 行[い]く よ 。 | Even more?! ...The noodles will end up in the sky.
+- wrong | 水[みず] を 飲[の]んだ=飲む ほう が いい 。 | We should drink the water. | のど が かわいた=かわく の ？ … いい けど 。 | Are you thirsty? ...Well, okay.
+&= before
+[park mid] The list has ten things on it, and they have one day. The last one is "Say it", and nobody knows who wrote it.
+yuzu 240 puzzled
+leo 90 puzzled
+レオ> 「 言[い]う 」 ？ … 何[なに] を ？ | "Say it"? ...Say what?
+&= good | ゆっくり 、 ゆっくり | Nice and Slow | 〜たほうがいい gives advice: 弱くしたほうがいい, "we'd better turn it down". 本 counts long things, such as bottles.
+^ 「 〜 た ほう が いい 」 は 、 アドバイス です 。 ペットボトル は 、 「 一本[いっぽん] 、 二本[にほん] 」 です 。
+[park wide] The noodles drift down the slide at a walk. Everybody has chopsticks.
++ xn5sslide 160 192 90
++ xn5stub 264 194 90
++ xn5snoodle 62 92 110 id=n
+akari 18 happy
+riku 176 love down,hold hold=chopsticks,r
+leo 312 plain hold,down hold=bowl,l
+* noise stream
+* move n 150 122 in=1.6
+* hide n
+riku eat down,bite hold=chopsticks,r
+* sound slurp
+りく> … 冷[つめ]たい ！ おいしい ！ | ...It's cold! It's so good!
+leo sad
+レオ> … 来[こ]ない=来る 。 | ...Nothing's coming.
+akari laugh
+&= oops | 空[そら] の そうめん | Noodles in the Sky | 〜たほうがいい gives advice. Somebody turned the water the wrong way, and lunch left the ground.
+^ 「 〜 た ほう が いい 」 は 、 アドバイス です 。 水[みず] は 、 弱[よわ]く した ほう が いい です 。
+[park wide] The water roars. A bundle of noodles flies off the slide in a high curve, and lands on Riku's head.
++ xn5sslide 130 192 80
++ xn5snoodle 40 104 110 id=n
+riku 276 plain
+akari 190 shock
+* sound splash
+* move n 276 26 in=.9 by=arc
+* sound thump
+riku shock
+* wait .8
+りく> … どこ に 行[い]った=行く ？ | ...Where did they go?
+akari laugh
+あかり> りく ！ 頭[あたま] の 上[うえ] ！ | Riku! They're on your head!
+* sound char-giggle
+&= always
+% 電話[でんわ] | The Phone
+[park wide cut=fade] Half past eleven. Riku, Leo and Yuzu sit on the grass, and they're very full. Akari stands a little way off.
+* clock 11:30
+* noise birds
+riku 60 happy pose=floor
+leo 130 happy pose=floor
+yuzu 206 plain pose=floor
+akari 296 plain
+レオ> もう 、 食[た]べられない=食べられる … 。 | I can't eat another bite...
+りく> わたし も … 。 | Me neither...
+yuzu happy
+ゆず> りく は 、 二十[にじゅう] 食[た]べた=食べる 。 | You had twenty, Riku.
+riku shock
+りく> 見[み]て=見る いた=いる の ？ | You were counting?
+* wait .4
+* sound phone-buzz
+* wait .6
+akari sweat ear,down hold=phone,l
+[park mid] Akari has her back to the others, and speaks quietly into the phone.
+* clock none
+* noise none
+akari 200 plain hold,down hold=phone,l,90 ear,down
+あかり> … うん 、 お母[かあ]さん 。 … ううん 。 まだ 、 言[い]って=言う いない=いる 。 | ...Yeah, Mom. ...No. I haven't told them yet. | whisper
+* mark yet
+* wait .8
+akari sad ear,down
+あかり> … うん 。 今日[きょう] 、 言[い]う 。 | ...Yeah. I'll tell them today. | whisper
+* wait .8
+あかり> … みんな 、 楽[たの]しい 顔[かお] だ から 。 | ...It's just, they all look so happy. | whisper
+* wait 1.2
+[park wide] Akari comes back with a big smile. Yuzu has stopped reading.
+riku 60 happy pose=floor
+leo 130 sleepy pose=floor
+yuzu 206 puzzled pose=floor
+akari 290 plain
+akari 262 happy by=run in=.6
+あかり> 二番[にばん] 、 終[お]わり ！ 三番[さんばん] は 、 海[うみ] ！ | Number two, done! Number three is the sea!
+riku shock
+りく> 海[うみ] ？ ！ ここ から 、 二時間[にじかん] だ よ ！ | The sea?! That's two hours from here!
+akari proud
+あかり> まだ 、 お昼[ひる] 前[まえ] だ よ ！ | It isn't even noon yet!
+leo plain
+レオ> … 海[うみ] で 、 何[なに] を 食[た]べる ？ | ...What are we eating at the sea?
+yuzu plain
+ゆず> … 。 | ...
+* mark yuzu
+* wait 1.2
+&= next | 海[うみ] 、 三[さん]センチ | Three Centimeters of Sea
+[xn5ssteps wide] The four friends stand at the bottom of an endless flight of stone steps.
+* noise none
+riku 250 shock
+akari 90 happy up,down
+りく> … これ 、 何段[なんだん] ある ？ | ...How many steps is that?
+? りく は 、 はじめ に 、 そうめん を いくつ 食[た]べました=食べる か 。 | 何[なに] も 食[た]べません=食べる でした=です 。 | 一[ひと]つ 食[た]べました=食べる 。 | 全部[ぜんぶ] 食[た]べました=食べる 。
+= none | The water was too strong, so the noodles shot past. Leo, at the bottom, ate the lot. | At first, how many noodles did Riku get?
+^ 水[みず] が 強[つよ]かった です から 、 そうめん は 速[はや]かった です 。 レオ が 、 全部[ぜんぶ] 食[た]べました 。
+? あかり は 、 電話[でんわ] で 何[なん] と 言[い]いました=言う か 。 | 「 まだ 言[い]って=言う いない=いる 」 。 | 「 もう 言[い]った=言う 」 。 | 「 もう 食[た]べた=食べる 」 。
+= yet | まだ言っていない, "I haven't told them yet". There's something she has to say today. Who do you think wrote number ten? | What did Akari say on the phone?
+^ あかり は 、 何[なに] か を 、 まだ 言[い]って いません 。 今日[きょう] 、 言[い]います 。
+? 次[つぎ] は 、 何番[なんばん] です か 。 | 三番[さんばん] の 海[うみ] です 。 | 四番[よんばん] の スイカ です 。 | 十番[じゅうばん] の 「 言[い]う 」 です 。
+= yuzu | Two down, and number three is the sea. It's two hours away, and they've got no money. | What's next?
+^ 二番[にばん] は 、 終[お]わりました 。 次[つぎ] は 、 三番[さんばん] の 海[うみ] です 。
+~ To give advice, use the た-form and ほうがいい: 弱くしたほうがいい. Counters change with the shape: 本 for long things, 枚 for flat ones, 人 for people.
+^ アドバイス は 、 「 〜 た ほう が いい 」 です 。 長[なが]い 物[もの] は 「 本[ほん] 」 、 薄[うす]い 物[もの] は 「 枚[まい] 」 、 人[ひと] は 「 人[にん] 」 です 。
