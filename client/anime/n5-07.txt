@@ -3,7 +3,7 @@
 @ series my-first-local-train 7
 @ subtitles on
 @ about The train stops in a tunnel and the lights go out. Four voices answer Haru. Then there's a fifth.
-@ stamp ticket double #3D3A5C #C98A12 | トンネル | TONNERU | train 50 54 130; moon 74 34 45 ink=2
+@ stamp ticket double #3D3A5C #8A5A00 | トンネル | TONNERU | train 50 54 130; moon 74 34 45 ink=2
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3

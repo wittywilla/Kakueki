@@ -3,7 +3,7 @@
 @ series my-first-local-train 9
 @ subtitles on
 @ about Haru wants Grandma to hear the sea. Grandma knows this beach better than Haru thinks. She always came as far as here, and never any farther.
-@ stamp round single #1F6F8B #D9825B | 海 | UMI | waves 50 68 120; sun 50 40 60
+@ stamp round single #1F6F8B #C2410C | 海 | UMI | waves 50 68 120; sun 50 40 60
 @ cast ハル haru B Haru
 @ cast ミケ mike n Mike
 @ cast おばあちゃん gran G Grandma
