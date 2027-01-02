@@ -3,7 +3,7 @@
 @ series summer 3
 @ subtitles on
 @ about The sea is two hours away by train, and the four of them have 640 yen. Then Yuzu reads the name of a street that they've walked past all their lives.
-@ stamp drop double #2F7FC0 #E0783C | 海が見えた | I SEE THE SEA | waves 50 56 130; building 76 36 46 ink=2
+@ stamp drop double #2F7FC0 #C4581E | 海が見えた | I SEE THE SEA | waves 50 56 130; building 76 36 46 ink=2
 @ person rikusummer hair=spiky,black skin=2 age=teen top=tee,navy,yellow legs=shorts,blue shoes=white looks=masculine
 @ person akarisummer hair=ponytail,chestnut skin=2 age=teen top=polo,white,navy legs=pleats,gray shoes=brown looks=feminine
 @ person yuzusummer hair=bob,black skin=1 age=teen top=tee,cream legs=skirt,navy shoes=black glasses=round looks=feminine

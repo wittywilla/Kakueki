@@ -3,7 +3,7 @@
 @ series mikes-lunch 1
 @ subtitles on
 @ about Mike wants one fish for lunch, and has exactly one coin. But Mike is very short, and the counter is very tall.
-@ stamp round double #2F6FA8 #C8394A | さかな | ONE FISH, PLEASE | fish 50 52 130; coin 74 32 44 ink=2
+@ stamp round double #2F6FA8 #C8394A | さかな | ONE FISH, PLEASE | fish 50 52 130; mike 75 33 48 ink=2
 @ cast ミケ mike n Mike
 @ cast エミ emi O Emi
 @ cast クロ kuro U Kuro

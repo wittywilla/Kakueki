@@ -3,7 +3,7 @@
 @ series mikes-lunch 4
 @ subtitles on
 @ about Four packets lie by the old boat, and every one of them still has a fish in it. Two cats have both already eaten. Two stomachs say they haven't.
-@ stamp flower double #E0A03C #2F6FA8 | はんぶん | HALF AND HALF | fish 50 50 120; heart 74 30 44 ink=2
+@ stamp flower double #A8651A #2F6FA8 | はんぶん | HALF AND HALF | fish 50 50 120; heart 74 30 44 ink=2
 @ cast ミケ mike n Mike
 @ cast エミ emi O Emi
 @ cast クロ kuro U Kuro

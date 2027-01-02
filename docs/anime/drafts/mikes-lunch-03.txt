@@ -3,7 +3,7 @@
 @ series mikes-lunch 3
 @ subtitles on
 @ about Today there's no coin. So Mike gets a job for one day, at the fish shop. There are six fish to sell, and Mike needs one to be left.
-@ stamp soft thick #2F6FA8 #E0A03C | いらっしゃい | WELCOME! | fish 50 54 120; bell 76 32 46 ink=2
+@ stamp soft thick #2F6FA8 #A8651A | いらっしゃい | WELCOME! | fish 50 54 120; bell 76 32 46 ink=2
 @ cast ミケ mike n Mike
 @ cast エミ emi O Emi
 @ cast クロ kuro U Kuro

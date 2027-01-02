@@ -3,7 +3,7 @@
 @ series half-past-three 2
 @ subtitles on
 @ about Somebody lives behind the third door. They won't come out and they won't talk, but they'll knock: once for yes, twice for no.
-@ stamp soft dashed #6B4796 #B4551E | コン、コン | KNOCK, KNOCK | door 50 52 130; note 76 34 50 ink=2
+@ stamp soft dashed #6B4796 #B4551E | コン、コン | KNOCK, KNOCK | door 50 52 130; letter 76 34 50 ink=2
 @ cast なつみ mei O Natsumi
 @ cast つとむ clerk U Tsutomu
 @ cast ドア - P The door

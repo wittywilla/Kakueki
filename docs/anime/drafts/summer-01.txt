@@ -3,7 +3,7 @@
 @ series summer 1
 @ subtitles on
 @ about It's the last day of the summer vacation. Four friends made a list of ten things to do, and they haven't done one. Number one is the sunrise. It's already eight o'clock.
-@ stamp sun double #E0783C #2F5FA8 | 日の出 | SUNRISE | sun 50 54 130; phone 76 74 46 ink=2
+@ stamp sun double #C4581E #2F5FA8 | 日の出 | SUNRISE | sun 50 54 130; phone 76 74 46 ink=2
 @ person rikusummer hair=spiky,black skin=2 age=teen top=tee,navy,yellow legs=shorts,blue shoes=white looks=masculine
 @ person akarisummer hair=ponytail,chestnut skin=2 age=teen top=polo,white,navy legs=pleats,gray shoes=brown looks=feminine
 @ person yuzusummer hair=bob,black skin=1 age=teen top=tee,cream legs=skirt,navy shoes=black glasses=round looks=feminine

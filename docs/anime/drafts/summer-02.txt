@@ -3,7 +3,7 @@
 @ series summer 2
 @ subtitles on
 @ about Number two is a slide for noodles. They've got plastic bottles, a lot of water and no bamboo. They've also got Leo, who stands at the far end and never says no to lunch.
-@ stamp wavy single #3A9CC0 #E0783C | 流しそうめん | SLURP! | ramen 50 54 130; waves 50 80 50 ink=2
+@ stamp wavy single #2A7A9C #C4581E | 流しそうめん | SLURP! | ramen 50 54 130; waves 50 80 50 ink=2
 @ person rikusummer hair=spiky,black skin=2 age=teen top=tee,navy,yellow legs=shorts,blue shoes=white looks=masculine
 @ person akarisummer hair=ponytail,chestnut skin=2 age=teen top=polo,white,navy legs=pleats,gray shoes=brown looks=feminine
 @ person yuzusummer hair=bob,black skin=1 age=teen top=tee,cream legs=skirt,navy shoes=black glasses=round looks=feminine
