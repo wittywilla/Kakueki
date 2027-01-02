@@ -1,7 +1,8 @@
 // What server/index.js does for one learner, with the same rules and the same answers. mobile/test/inside.test.js sends both the same requests and compares.
 import { review } from './server/fsrs.js';
 import { progress } from './server/progress.js';
-import { grade, strip } from './server/exam.js';
+import { grade, strip, practice, spoken, lookBack } from './server/exam.js';
+import { TEST, ORDER, ALL, graded } from './server/overall.js';
 import { LEVELS } from './server/content.js';
 import { SHOP, EARN, MILESTONES, GOAL, GOAL_POINTS } from '../shop.js';
 import { CREDITS } from '../cast.js';
@@ -15,8 +16,8 @@ import { rowOf, shape, AT_ONCE, MOST_WATCHED } from '../watched-rules.js';
 const DAY = 86400000;
 const EARNS = new Set(['reviews', 'tap', 'writing', 'scenes', 'journeys']);
 export class Fail extends Error { constructor(status, msg) { super(msg); this.status = status; } }
-// course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js.
-export function createStudy({ course, about, file, store }) {
+// course: local/course.json. about: local/about.json. file(name) reads another file from local/. store: store.js. heard: says whether a line is recorded.
+export function createStudy({ course, about, file, store, heard }) {
   const content = { ...course, byId: new Map([...course.items, ...(course.places || []).map(id => ({ id, kind: 'place' }))].map(i => [i.id, i])) }, moves = new Map(course.moves), stories = new Set(course.journeys), exams = new Map();
   const questions = async level => { if (!LEVELS.includes(level) || !Object.keys(course.examInfo[level]).length) throw new Fail(404, 'No questions for that level yet.'); if (!exams.has(level)) exams.set(level, await file(`exams/${level}.json`)); return exams.get(level); };
   // Express challenges need the whole course, which is only read when someone races.
@@ -26,6 +27,16 @@ export function createStudy({ course, about, file, store }) {
     credit: (key, n) => { const fresh = !d.get('wallet', key); credit(d, key, n); return fresh; }, tap: day => { if (!goodDay(day)) return false; tapIn(d, day); return true; },
     stamp: k => { const was = d.get('scenes', 'express', k); d.put('scenes', { id: 'express', ending: k, times: (was?.times || 0) + 1, last: Date.now() }); return !was; },
   });
+  // ---- graded tests: the rules are in exam.js and overall.js ----
+  const poolsFor = async level => Object.fromEntries(await Promise.all((level === ALL ? ORDER : ORDER.filter(l => l === level)).filter(l => Object.keys(course.examInfo[l]).length).map(async l => [l, await questions(l)]))), older = (a, b) => a.ts - b.ts || a.id - b.id, resultsOf = d => d.rows('exams').sort(older), nextId = d => d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1;
+  // One request about a graded test: what it was, what overall.js says to do, and keeping that.
+  const gradedCall = async (action, body, hear = null) => {
+    const level = String(body.level), pools = await poolsFor(level), b = await book(), id = [...crypto.getRandomValues(new Uint8Array(8))].map(b => b.toString(16).padStart(2, '0')).join(''); await ready(); return store[action === 'list' ? 'read' : 'write'](d => {
+      const out = graded(action, body, { pools, info: course.gradedInfo, now: Date.now(), id, hear, was: d.get('sittings', level) || null, rows: () => resultsOf(d) }); if (out.error) throw new Fail(...out.error);
+      if (out.sitting) d.put('sittings', out.sitting); if (!out.row) return out.reply; const row = { id: nextId(d), ...out.row }; d.put('exams', row); d.drop('sittings', { level }); if (goodDay(body.day)) tapIn(d, body.day); const reply = out.reply(row.id), newStamps = stampUp(d, b); return newStamps.length ? { ...reply, newStamps } : reply;
+    });
+  };
+  const canPlay = async () => { const has = about.voice && heard ? await heard().catch(() => null) : null; return q => !!has && spoken(q).every(([text, who]) => text.length <= 400 && has(text, who)); };
   const byKey = (a, b) => (a.key < b.key ? -1 : 1);
 
   // Points come from work done, right or wrong, so they are worked out from history and can never be lost.
@@ -82,7 +93,8 @@ export function createStudy({ course, about, file, store }) {
         now, user: { name: '', owner: false, desktop: false, inside: true }, settings: d.settings, cards, progress: progress(content, cards, now), wallet: wallet(d), recall: { n: seen.length, ok: seen.filter(r => r.rating > 1).length },
         reviews: rows.map(r => [r.ts, r.gap === null && r.skill === 'recognise' ? 1 : 0, r.rating]), journeys: Object.fromEntries(d.rows('journeys').map(({ id, best, total, times }) => [id, { best, total, times }])), scenes: scenes(d), watched: shape(d.rows('watched')), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), courseError: null, ...shown(d, b), ...(newStamps.length && { newStamps }),
         writing: Object.fromEntries(d.rows('writing').map(({ item, ...w }) => [item, w])),
-        exams: d.rows('exams').sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo,
+        exams: d.rows('exams').filter(e => !e.result.graded).sort((a, b) => b.ts - a.ts).slice(0, 50).map(({ id, level, ts, seconds, result: r }) => ({ id, level, ts, seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(x => !x.ok).map(x => x.id) })), examInfo: course.examInfo, gradedInfo: course.gradedInfo,
+        graded: TEST.standings(resultsOf(d).filter(r => r.result.graded), d.rows('sittings')),
       };
     },
     // The same file a server gives, plus the wallet, which here has no other copy.
@@ -187,14 +199,20 @@ export function createStudy({ course, about, file, store }) {
     'GET status': () => ({ user: { name: '', inside: true }, needsSetup: false, signup: false, version: about.version }),
     'GET voices': () => ({ voices: about.voice ? [{ id: 0, name: 'Kakueki\'s own voice', credit: CREDITS, recorded: true }] : [], listen: false }),
     'GET listening': () => ({ ready: about.listening.length > 0, available: about.listening.length > 0, busy: false, bytes: about.listening.reduce((n, f) => n + f.bytes, 0), version: '1', files: about.listening, done: 0, error: null }),
-    'GET exam': async (_, url) => ({ questions: (await questions(url.searchParams.get('level'))).map(strip) }),
+    'GET exam': async (_, url) => ({ questions: practice(await questions(url.searchParams.get('level'))).map(strip) }),
     async 'POST exam'(body) {
-      const qs = await questions(body.level), ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = qs.filter(x => ids.has(x.id)); if (!picked.length) throw new Fail(400, 'No questions were submitted.'); await ready();
-      const result = grade(body.level, picked, body.answers || {}); const b = await book(); let newStamps; await store.write(d => { d.put('exams', { id: d.rows('exams').reduce((n, e) => Math.max(n, e.id), 0) + 1, level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: { ...result, detail: result.detail.map(({ explain, ...x }) => x) } }); newStamps = stampUp(d, b); }); return { ...result, ...(newStamps.length && { newStamps }) };
+      const qs = await questions(body.level), ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = practice(qs).filter(x => ids.has(x.id)); if (!picked.length) throw new Fail(400, 'No questions were submitted.'); await ready();
+      const result = grade(body.level, picked, body.answers || {}); const b = await book(); let newStamps; await store.write(d => { d.put('exams', { id: nextId(d), level: body.level, ts: Date.now(), seconds: body.seconds | 0, result: { ...result, detail: result.detail.map(({ explain, ...x }) => x) } }); newStamps = stampUp(d, b); }); return { ...result, ...(newStamps.length && { newStamps }) };
     },
     async 'POST express/start'(body) { const c = await full(); await ready(); return store.write(d => express.start(raceOf(d), body, c, Date.now(), Fail)); },
     async 'POST express/finish'(body) { const c = await full(), b = await book(); await ready(); return store.write(d => { const done = express.finish(raceOf(d), body, c, Date.now(), Fail), newStamps = stampUp(d, b); return { ...done, wallet: wallet(d), scenes: scenes(d), express: express.medals(d.rows('express').sort((a, b) => (a.scope < b.scope ? -1 : 1))), ...(newStamps.length && { newStamps }) }; }); },
     'GET express/board': () => ({ joined: false, rows: [] }), // there's only one person here
+    'GET graded': (_, url) => gradedCall('list', { level: url.searchParams.get('level') }),
+    async 'GET graded/result'(_, url) { await ready(); const r = await store.read(d => d.get('exams', +url.searchParams.get('id') || 0)); if (!r?.result.graded) throw new Fail(404, 'That result isn\'t here.'); return lookBack(r, TEST.pool(r.level, await poolsFor(r.level))); },
+    'POST graded/start': async body => gradedCall('start', body, body.sound === 'read' ? null : await canPlay()),
+    'POST graded/save': body => gradedCall('save', body),
+    'POST graded/next': async body => gradedCall('next', body, body.sound === 'read' ? null : await canPlay()),
+    'POST graded/finish': body => gradedCall('finish', body),
     // check: only say what's in the file.
     async 'POST restore'(body) {
       const got = readBackup(body.file, m => new Fail(400, m)), { cards, reviews } = got.rows; if (body.check) return { words: cards.filter(c => c.skill === 'recognise').length, answers: reviews.length, exported: got.exported, server: !got.wallet };

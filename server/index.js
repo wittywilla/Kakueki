@@ -25,8 +25,9 @@ import { allowed } from './carried.js';
 import { createJoin, differs, BIGGEST } from './join.js';
 import { createLoading } from './loading.js';
 import { carry } from './carrier.js';
-import { grade, strip } from './exam.js';
+import { grade, strip, practice, paperInfo, spoken, lookBack } from './exam.js';
 import * as express from '../client/express-host.js';
+import { TEST, graded, gradedInfoOf } from './overall.js';
 import { MANGA } from '../client/manga-data.js';
 import { ANIME } from '../client/anime-list.js';
 import { rowOf, shape, AT_ONCE, MOST_WATCHED } from '../client/watched-rules.js';
@@ -86,7 +87,7 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
   // Points come from work done, right or wrong, so they are worked out from history and can never be lost.
   function wallet(u) {
     const n = s => sql(s).get(u).n || 0, rows = sql('SELECT key, amount FROM wallet WHERE user=? ORDER BY key').all(u);
-    const earned = n('SELECT count(*) n FROM reviews WHERE user=?') * EARN.answer + (n('SELECT count(*) n FROM journeys WHERE user=?') - loading.stories(u)) * EARN.journey + n('SELECT count(*) n FROM exams WHERE user=?') * EARN.exam;
+    const earned = n('SELECT count(*) n FROM reviews WHERE user=?') * EARN.answer + (n('SELECT count(*) n FROM journeys WHERE user=?') - loading.stories(u)) * EARN.journey + n(`SELECT sum(coalesce(json_extract(result,'$.points'),${EARN.exam})) n FROM exams WHERE user=?`); // a graded test keeps its own points
     return { points: earned + rows.reduce((a, r) => a + r.amount, 0), owned: rows.filter(r => /^(buy|gift):/.test(r.key)).map(r => r.key.split(':')[1]), goals: rows.filter(r => r.key.startsWith('goal:')).map(r => r.key.slice(5)), taps: rows.filter(r => r.key.startsWith('tap:')).map(r => r.key.slice(4)) };
   }
   const goodDay = day => /^\d{4}-\d\d-\d\d$/.test(day) && Math.abs(Date.parse(day + 'T12:00:00Z') - Date.now()) < 1.6 * DAY;
@@ -108,12 +109,25 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
       journeys: Object.fromEntries(sql('SELECT * FROM journeys WHERE user=?').all(user.id).map(j => [j.id, { best: j.best, total: j.total, times: j.times }])),
       scenes: scenesOf(user.id), watched: shape(watchedOf(user.id)), express: express.medals(bestsOf(user.id)), courseError, ...stamps.show(user.id), ...(newStamps.length && { newStamps }),
       writing: Object.fromEntries(sql('SELECT item,stage,clean,tries,ts FROM writing WHERE user=?').all(user.id).map(({ item, ...w }) => [item, w])),
-      exams: sql('SELECT id,level,ts,seconds,result FROM exams WHERE user=? ORDER BY ts DESC LIMIT 50').all(user.id).map(e => { const r = JSON.parse(e.result); return { id: e.id, level: e.level, ts: e.ts, seconds: e.seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(d => !d.ok).map(d => d.id) }; }),
-      examInfo: Object.fromEntries(LEVELS.map(l => [l, (courseOf(user).exams[l] || []).reduce((a, x) => { const p = (a[x.paper] ??= {}); p[x.section] = (p[x.section] || 0) + 1; return a; }, {})])),
+      exams: sql("SELECT id,level,ts,seconds,result FROM exams WHERE user=? AND json_extract(result,'$.graded') IS NULL ORDER BY ts DESC LIMIT 50").all(user.id).map(e => { const r = JSON.parse(e.result); return { id: e.id, level: e.level, ts: e.ts, seconds: e.seconds, right: r.right, count: r.count, estimate: r.estimate, missed: r.detail.filter(d => !d.ok).map(d => d.id) }; }),
+      examInfo: Object.fromEntries(LEVELS.map(l => [l, paperInfo(courseOf(user).exams[l])])), gradedInfo: gradedLengths(),
+      graded: TEST.standings(resultsOf(user.id).filter(r => r.result.graded), sittingsOf(user.id)),
     };
   }
 
   const admin = lessons && createAdmin({ root: ROOT, dataDir, db, sql, Fail, accounts, lessons, stamps, refresh, voice, recordings, listening, extras, held, envSignup: allowSignup, github, secure: secureCookie, address: () => server.address(), course: () => ({ ...content.course.versions.at(-1), error: courseError, items: content.items.length, stops: content.stations.length, stories: content.journeys.length }) });
+  // ---- graded tests: the rules are in exam.js and overall.js ----
+  const infos = new WeakMap(), gradedLengths = () => { if (!infos.has(content)) infos.set(content, gradedInfoOf(content.exams)); return infos.get(content); };
+  const sittingsOf = u => sql('SELECT sitting FROM sittings WHERE user=?').all(u).map(r => JSON.parse(r.sitting)), resultsOf = u => sql('SELECT id,level,ts,seconds,result FROM exams WHERE user=? ORDER BY ts,id').all(u).map(r => ({ ...r, result: JSON.parse(r.result) }));
+  // One request about a graded test: what it was, what overall.js says to do, and keeping that.
+  const gradedCall = (action, user, body, hear = null) => tx(() => {
+    const level = String(body.level), out = graded(action, body, { pools: content.exams, info: gradedLengths(), now: Date.now(), id: randomBytes(8).toString('hex'), hear, was: sittingsOf(user.id).find(s => s.level === level) || null, rows: () => resultsOf(user.id) }); if (out.error) throw new Fail(...out.error);
+    if (out.sitting) sql('INSERT INTO sittings VALUES(?,?,?) ON CONFLICT DO UPDATE SET sitting=excluded.sitting').run(user.id, level, JSON.stringify(out.sitting)); if (!out.row) return out.reply;
+    const { ts, seconds, result } = out.row, id = Number(sql('INSERT INTO exams(user,level,ts,seconds,result) VALUES(?,?,?,?,?)').run(user.id, level, ts, seconds, JSON.stringify(result)).lastInsertRowid); sql('DELETE FROM sittings WHERE user=? AND level=?').run(user.id, level);
+    if (goodDay(body.day)) { credit(user.id, 'tap:' + body.day, EARN.tap); rewards(user.id); } return out.reply(id);
+  });
+  // An engine can say anything. Without one, a question has to be recorded from start to end.
+  const canPlay = async () => { const any = (await voice.list()).some(v => !v.recorded); return q => spoken(q).every(([text, who]) => text.length <= 400 && (any || recordings.has(text, '', who))); };
   const canJoin = () => admin?.signup() ?? allowSignup;
   // Someone may keep the lessons that came with Kakueki, if the owner lets them. Both courses are worked out only when they're needed.
   const mayKeep = () => !!lessons && !!admin.original(); let other = null, told = null;
@@ -246,23 +260,29 @@ export function createApp({ dataDir = join(ROOT, 'data'), allowSignup = false, s
     'GET /api/voices': async () => ({ voices: await voice.list(), listen: voice.canListen }),
     'GET /api/exam': ({ url, user }) => {
       const qs = examOf(user, url.searchParams.get('level')); if (!qs) throw new Fail(404, 'No questions for that level yet.');
-      return { questions: qs.map(strip) };
+      return { questions: practice(qs).map(strip) };
     },
     'POST /api/exam': ({ user, body }) => {
       const qs = examOf(user, body.level); if (!qs) throw new Fail(404, 'No questions for that level yet.');
-      const ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = qs.filter(x => ids.has(x.id));
+      const ids = new Set(Array.isArray(body.ids) ? body.ids : []), picked = practice(qs).filter(x => ids.has(x.id));
       if (!picked.length) throw new Fail(400, 'No questions were submitted.');
       const result = grade(body.level, picked, body.answers || {});
       sql('INSERT INTO exams(user,level,ts,seconds,result) VALUES(?,?,?,?,?)').run(user.id, body.level, Date.now(), body.seconds | 0, JSON.stringify({ ...result, detail: result.detail.map(({ explain, ...d }) => d) }));
       return result;
     },
+    'GET /api/graded': ({ user, url }) => gradedCall('list', user, { level: url.searchParams.get('level') }),
+    'GET /api/graded/result': ({ user, url }) => { const r = sql("SELECT id,level,ts,seconds,result FROM exams WHERE user=? AND id=? AND json_extract(result,'$.graded') IS NOT NULL").get(user.id, +url.searchParams.get('id') || 0); if (!r) throw new Fail(404, 'That result isn\'t here.'); return lookBack({ ...r, result: JSON.parse(r.result) }, TEST.pool(r.level, content.exams)); },
+    'POST /api/graded/start': async ({ user, body }) => gradedCall('start', user, body, body.sound === 'read' ? null : await canPlay()),
+    'POST /api/graded/save': ({ user, body }) => gradedCall('save', user, body),
+    'POST /api/graded/next': async ({ user, body }) => gradedCall('next', user, body, body.sound === 'read' ? null : await canPlay()),
+    'POST /api/graded/finish': ({ user, body }) => gradedCall('finish', user, body),
     'GET /api/export': ({ user, res }) => { res.setHeader('Content-Disposition', 'attachment; filename="kakueki-export.json"'); return exported(user); },
     ...joining.routes,
     ...loading.routes,
     ...(process.env.KAKUEKI_DESKTOP === '1' && admin && { 'POST /api/carry': ({ user, body }) => { if (!admin.isOwner(user)) throw new Fail(403, 'Only the owner can do that.'); return carry(body); } }),
   };
   // Anything that can earn a stamp says so in its answer, so the page can press it into the book there and then.
-  const EARNS = new Set(['reviews', 'tap', 'writing', 'scenes', 'journeys', 'exam', 'express/finish'].map(x => 'POST /api/' + x));
+  const EARNS = new Set(['reviews', 'tap', 'writing', 'scenes', 'journeys', 'exam', 'graded/next', 'graded/finish', 'express/finish'].map(x => 'POST /api/' + x));
   const OPEN = new Set(['GET /api/status', 'POST /api/signup', 'POST /api/salt', 'POST /api/recover', 'POST /api/login', 'POST /api/logout', 'POST /api/join/arrive']);
 
   async function readBody(req, most = 2e6) {
