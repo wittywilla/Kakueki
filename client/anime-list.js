@@ -10,4 +10,5 @@ export const ANIME = [
   { id: 'a-snow-day-2', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 2, title: 'ひまわり は どこ ？', en: "Where's the Sunflower?", mins: 4, file: 'snow-day-sun-day-02.txt', star: ['kid', 'gran'], bg: 'xn5cflowers' },
   { id: 'a-snow-day-3', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 3, title: '雪[ゆき]だるま の 新[あたら]しい 家[いえ]', en: "The Snowman's New Home", mins: 4, file: 'snow-day-sun-day-03.txt', star: ['gran', 'kid'], bg: 'xn5clanding' },
   { id: 'a-snow-day-4', level: 'N5', series: 'snow-day-sun-day', showJa: 'ゆき の 日[ひ] 、 はれ の 日[ひ]', show: 'Snow Day, Sun Day', n: 4, title: '傘[かさ]', en: 'The Umbrella', mins: 4, file: 'snow-day-sun-day-04.txt', star: ['kid', 'gran'], bg: 'xn5cyardrainy' },
+  { id: 'a-little-zoo-1', level: 'N5', series: 'the-little-zoo-next-door', showJa: 'となり の 小[ちい]さい どうぶつえん', show: 'The Little Zoo Next Door', n: 1, title: '五時[ごじ] です', en: "It's Five O'Clock", mins: 4, file: 'the-little-zoo-next-door-01.txt', star: ['haru', 'kumada'], bg: 'xn5czoogate' },
 ];

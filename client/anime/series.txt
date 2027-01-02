@@ -37,3 +37,8 @@
 @ theme snow-day-sun-day
 @ season 1 6 | ひまわり より | From, Sunflower
 @ about A child who has never seen winter writes a letter for a snowman. By the time the snow has melted, there's an answer in the tin.
+## the-little-zoo-next-door | N5 | となり の 小[ちい]さい どうぶつえん | The Little Zoo Next Door
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-little-zoo-next-door
+@ season 1 6 | 動物[どうぶつ] は 、 五[ご]ひき | Five Animals
+@ about At five o'clock the bear puts on a coat and goes home. Taku is new here, and he counts four animals. The robot at the ticket window counts five.

@@ -153,3 +153,36 @@ add('xn5ccan', p('M-14-6h28v24h-28z', '#7FB0C8', 2.4) + L('M-14 12L-32-8M-36-4l8
 // The ground on a wet day, and nothing but gray sky.
 N5C_PLACES.xn5csoilwet = () => all('#C3D0D9') + flat(-60, 60, 460, 200, '#8F6C4B') + L('M-60 60H400', 2.2) + p('M-60 60q40-14 90-4t90-3t100 2t180-2v10H-60z', '#6FA35F', 1.8) + many(14, i => L(`M${(i * 61) % 380 - 20} ${88 + (i * 37) % 104}q8-4 18 0`, 1.6, '#7A5A3C'));
 N5C_PLACES.xn5cgrey = () => all('#C3D0D9');
+
+// ---------- The Little Zoo Next Door ----------
+const puff = (x, y, k = 1) => at(x, y, k, p('M-22 6q-9-1-7-8q2-6 9-5q3-9 13-8q9 1 10 8q9-2 11 5q1 8-8 8z', '#FFFFFF', 0)), bush = (x, y, k, c = '#7DBB74') => at(x, y, k, p('M-34 0q-8-16 8-20q4-16 20-12q14-10 24 4q18 0 16 16q4 8-2 12z', c, 2.2) + L('M-14-14q4-5 9-3M8-18q5-4 9 0', 1.4, '#4F8F55'));
+const tree = (x, y, k, c = '#8CC57A') => at(x, y, k, p('M-7 0q3-30 0-52h14q-3 22 1 52z', '#9C7558', 2) + o(0, -74, 34, 30, c, 2.2) + L('M-14-82q6-7 13-3M6-66q7-5 12 1', 1.6, '#4F8F55'));
+const lane = (g, e) => flat(-60, 153, 460, 110, g) + L('M-60 153H400', 2.2) + many(9, i => L(`M${-30 + i * 46} ${166 + (i * 11) % 26}h12`, 1.4, e));
+const board = (x, y, w, t, size = 11, c = '#FFF6DA') => b(x - w / 2, y, w, size * 1.9, c, 2, 2.2) + say(x, y + size * 1.32, size, t);
+const gateway = () => all('#DFF1FA') + puff(70, 4) + puff(310, -14, .8) + tree(6, 154, 1.1) + tree(330, 154, 1.25, '#7DBB74') + bush(66, 153, .9) + bush(290, 153, 1) + b(104, 38, 12, 115, '#D9805A', 1, 2.4) + b(226, 38, 12, 115, '#D9805A', 1, 2.4) + p('M88 44q84-32 166 0v-26q-82-32-166 0z', '#8BC7B5', 2.6) + say(171, 26, 15, 'どうぶつえん');
+// The entrance, with a ticket window exactly as wide as one robot.
+N5C_PLACES.xn5czoogate = wide => wide ? gateway() + lane('#EBDDBF', '#CDB88E') : near(gateway()) + flat(-60, 190, 460, 60, '#EBDDBF') + L('M-60 190H400', 2);
+add('xn5cbooth', b(-50, -60, 100, 60, '#F2B8A0', 1, 2.6) + b(-56, -66, 112, 9, '#FFF6DA', 1, 2.2) + b(-34, -48, 68, 34, '#FFFDF2', 1, 1.8) + say(0, -35, 8.5, 'おとな 300円') + say(0, -21, 8.5, 'こども 100円'), [58, 68]);
+const bearYard = () => all('#DFF1FA') + puff(250, -6) + tree(318, 154, 1.3) + p('M-60 154V60q30-34 70-30q20-34 62-22q30-16 56 12q34-6 44 30q24 10 24 50v54z', '#B9AFA6', 2.6) + p('M60 154v-44q2-30 32-30t32 30v44z', '#4A4048', 2.4) + L('M10 60l16 14M140 50l12 16M-20 90l20 6M170 100l14 10', 1.8, '#8C837B') + bush(250, 153, .9) + board(232, 84, 46, 'くま', 12) + L('M232 107v46', 4) + L('M232 107v46', 2, WOOD);
+N5C_PLACES.xn5cbearyard = wide => wide ? bearYard() + lane('#D9CDA6', '#B8A878') : near(bearYard()) + flat(-60, 190, 460, 60, '#D9CDA6') + L('M-60 190H400', 2);
+// A low fence, for standing on the right side of.
+add('xn5cfence', L('M-150-30H150M-150-12H150', 5) + L('M-150-30H150M-150-12H150', 2.4, WOOD) + many(9, i => L(`M${-144 + i * 36}-40V0`, 7) + L(`M${-144 + i * 36}-40V0`, 4, WOOD)), [152, 42]);
+// The staff room: one very big window, one very small door, and not much to do.
+const staffRoom = out => all('#F6EEDC') + b(112, 6, 206, 104, '#DFF1FA', 2, 3.4) + `<svg x="114" y="8" width="202" height="100" viewBox="114 8 202 100">${puff(160, 26, .7) + puff(270, 20, .6) + tree(132, 96, .6) + tree(304, 98, .7, '#7DBB74') + flat(112, 92, 206, 20, '#EBDDBF') + L('M112 92h206', 1.8) + bush(190, 93, .5) + bush(252, 93, .6)}</svg>` + b(108, 110, 214, 6, WOOD, 1, 2) + b(24, 24, 34, 40, W, 1, 2.2) + flat(25, 25, 32, 9, '#E8604C') + many(12, i => flat(29 + (i % 4) * 7, 39 + Math.floor(i / 4) * 7, 4, 4, '#C9C2D6')) + b(70, 120, 32, 33, '#C98F5A', 1, 2.4) + o(95, 137, 2, 2, YELLOW, 1.2) + b(66, 112, 40, 6, WOOD, 1, 1.8) + b(20, 76, 42, 30, '#FFFDF5', 1, 1.8) + L('M26 84h28M26 91h22M26 98h26', 1.4, '#A8A0A8');
+N5C_PLACES.xn5cstaff = wide => wide ? staffRoom() + wood('#E3C193', '#C79E6A') : near(staffRoom()) + flat(-60, 190, 460, 60, '#E3C193') + L('M-60 190H400', 2);
+// People on the path outside, waving in.
+const onlooker = (x, c, hair, up) => at(x, 0, 1, p('M-11 6q0-18 11-18t11 18z', c, 1.8) + (up ? L('M8-6l9-17', 5.4) + L('M8-6l9-17', 2.6, c) + o(18, -26, 3.4, 3.4, '#FFE0C8', 1.4) : '') + o(0, -24, 11, 11, '#FFE0C8', 1.8) + p('M-11-25q-1-12 11-12t11 12q-5-5-11-5t-11 5z', hair, 1.5) + `<g class="f-eyes">${o(-4, -23, 1.3, 1.7, INK, 0) + o(4, -23, 1.3, 1.7, INK, 0)}</g>` + L('M-3-18q3 3 6 0', 1.5));
+add('xn5cvisitors', onlooker(-34, '#F7A8BC', '#8A5A34', 1) + at(-8, 2, .78, onlooker(0, YELLOW, INK, 1)) + onlooker(22, '#8BB8E8', '#4A4048', 0) + at(46, 2, .74, onlooker(0, '#9CCB86', '#B98050', 1)), [60, 42]);
+add('xn5cfamily', onlooker(-14, '#F7A8BC', '#8A5A34', 0) + at(12, 2, .78, onlooker(0, YELLOW, INK, 1)), [30, 42]);
+const zooPath = () => all('#DFF1FA') + puff(40, 0) + puff(300, -8, .8) + tree(20, 154, 1) + tree(186, 154, .9, '#7DBB74') + [[86, '#F7D6DE', 'うさぎ'], [262, '#E8D3AE', 'ライオン']].map(([x, c, t]) => b(x - 46, 66, 92, 87, c, 1, 2.6) + p(`M${x - 56} 68l56-32 56 32z`, '#C4705A', 2.4) + b(x - 17, 98, 34, 55, x > 200 ? '#8C6A4A' : '#5E5060', 2, 2.2) + board(x, 74, x > 200 ? 62 : 48, t, 9.5)).join('') + bush(330, 153, .8);
+N5C_PLACES.xn5czoopath = wide => wide ? zooPath() + lane('#EBDDBF', '#CDB88E') : near(zooPath()) + flat(-60, 190, 460, 60, '#EBDDBF') + L('M-60 190H400', 2);
+add('xn5cclosed', b(-24, -14, 48, 28, '#FFFDF2', 1, 2.2) + L('M-14-14L0-26 14-14', 1.8) + say(0, 5, 12, 'お休み'), [26, 28]);
+add('xn5cbell', L('M-26-52h52M-22-52V0M22-52V0', 5) + L('M-26-52h52M-22-52V0M22-52V0', 2.4, WOOD) + p('M-13-20q2-6 3-14q2-12 10-12t10 12q1 8 3 14z', YELLOW, 2.4) + o(0, -17, 4, 4, '#B98050', 1.8) + L('M0-52v6', 2.4), [28, 54]);
+// The apartment house next door: どうぶつ荘. Two doors downstairs, and everybody knows everybody.
+const flats = () => all('#DFF1FA') + b(20, -40, 320, 194, '#EBD9C6', 0, 2.6) + many(8, i => L(`M21 ${-30 + i * 24}H339`, .8, '#D3BDA4')) + b(20, 46, 320, 8, '#8C6A5A', 0, 2) + board(180, 12, 110, 'どうぶつそう', 13) + [[62, '#C4705A', '102'], [222, '#7FA8C4', '103']].map(([x, c, n]) => b(x, 62, 54, 92, c, 1, 2.6) + o(x + 46, 112, 2.8, 2.8, '#FFF3C4', 1.5) + b(x + 15, 72, 24, 12, '#FFFDF5', 1, 1.6) + say(x + 27, 82, 9, n)).join('') + b(140, 76, 44, 40, '#BFE3F2', 1, 2.4) + L('M162 76v40', 2) + b(298, 76, 34, 40, '#BFE3F2', 1, 2.4) + bush(4, 153, .9);
+N5C_PLACES.xn5cflats = wide => wide ? flats() + lane('#D8D2C6', '#B5AD9E') : near(flats()) + flat(-60, 190, 460, 60, '#D8D2C6') + L('M-60 190H400', 2);
+add('xn5ckidticket', b(-34, -19, 68, 38, '#FFE3A0', 2, 2.4) + L('M18-18v36', 1.6, '#C79E4A') + say(-8, 1, 13, 'こども') + say(-8, 14, 9, '100円') + o(26, 0, 4, 4, '#C79E4A', 0), [36, 20], [0, 8, 70, 0]);
+add('xn5clog', b(-30, -22, 60, 44, '#8BB8E8', 1, 2.4) + b(-25, -18, 50, 36, '#FFFDF5', 0, 1.6) + say(0, -4, 10, 'どうぶつ') + say(0, 13, 14, '4'), [32, 24], [0, 14, 80, 0]);
+add('xn5cpillow', p('M-32-18q32-8 64 0q7 18 0 36q-32 8-64 0q-7-18 0-36z', '#FFFDF5', 2.4) + L('M-20-10q5 4 3 10M18-8q-4 5-2 11', 1.6, '#C9C2D6'), [36, 24], [0, 0, 70, 0]);
+// The corner of a fence: whoever is to the left of it is outside.
+add('xn5cpen', L('M0-34H260M0-14H260M0-34L-34-62M0-14L-34-42', 5) + L('M0-34H260M0-14H260M0-34L-34-62M0-14L-34-42', 2.4, WOOD) + many(8, i => L(`M${i * 36}-44V0`, 7) + L(`M${i * 36}-44V0`, 4, WOOD)) + L('M-17-58V-14M-34-72V-28', 7) + L('M-17-58V-14M-34-72V-28', 4, WOOD), [150, 74]);
