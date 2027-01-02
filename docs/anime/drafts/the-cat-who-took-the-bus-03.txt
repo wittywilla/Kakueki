@@ -19,16 +19,18 @@
 @ word 書[か]いて | written
 @ word 会[あ]えない | can't meet
 @ word いつも | always
+@ word このくらい | about this big
+@ word きらい | not like
 @ word 松本[まつもと] | Matsumoto, a family name
 @ word サラ | Sara, a name
 @ word ちなつ | Chinatsu, a name
 @ word きく | Kiku, a name
 @ word そうた | Sota, a name
-[xn5koffice wide time=evening] Thursday evening, in the office of the bus company. Sara laughs so much that she can hardly speak. Chinatsu listens.
+[xn5koffice wide time=evening] Thursday evening, in an office with a map on the wall. Sara smiles, and shakes her head about something. Chinatsu listens.
 * noise office
 + chair 96 190 100 back
 + chair 244 190 100 back
-aisha 96 laugh pose=sit wear=uniform
+aisha 96 happy pose=sit wear=uniform
 nagisa 244 puzzled pose=sit face=-1 wear=uniform
 サラ> 左回[ひだりまわ]り に 、 変[へん] な お客[きゃく]さん が いる ん です 。 | (There) {いる+ん+です is} a {変+な strange} {お客さん passenger} {に on} (the bus) {左回り around to the left}.
 ちなつ> どんな お客[きゃく]さん です か 。 | {どんな What kind of} {お客さん passenger} {です+か is} (it)?
@@ -40,21 +42,21 @@ nagisa 244 puzzled pose=sit face=-1 wear=uniform
 * noise none
 genzo 124 sad
 aisha 238 happy wear=uniform
-松本> すみません 。 バス は 、 どこ です か 。 | {すみません Excuse me}. {どこ+です+か Where is} {バス Bus}?
+松本> すみません 。 バス は 、 どこ です か 。 | {すみません Excuse me}. {どこ+です+か Where is} the {バス bus}?
 サラ> … ここ です 。 これ が 、 バス です 。 | ...(It) {です is} {ここ here}. {これ This} {です#2 is} the {バス bus}.
 * wait .5
-松本> いいえ 。 この バス じゃない ん です 。 | {いいえ No}. (It) {じゃない+ん+です isn't} {この this} {バス bus}.
+松本> いいえ 。 ここ に は 、 いない=いる ん です 。 | {いいえ No}. (It) {いない+ん+です isn't} {ここ+に+は here}.
 aisha puzzled
-サラ> … どの バス です か ？ | ...{どの Which} {バス bus} {です+か is} (it)?
-[xn5kbus wide] The old man holds one hand low above the floor, to show how big it is.
-genzo 124 gentle down,low
+サラ> … いない=いる ？ どの バス です か ？ | ...(It) {いない isn't here}? {どの Which} {バス bus} {です+か is} (it)?
+[xn5kbus wide] The old man holds his hands a little way apart, to show how big it is.
+genzo 124 gentle hold,hold
 aisha 238 puzzled wear=uniform
 松本> 小[ちい]さい です 。 このくらい 。 | (It) {です is} {小さい small}. {このくらい About this big}.
 サラ> … 小[ちい]さい 、 バス … 。 | ...A {小さい small} {バス bus}...
 ?> サラ | どんな バス です か 。 | {どんな What kind of} {バス bus} {です+か is} (it)? | 松本
-- right | バス は 、 耳[みみ] が いい ん です 。 | {バス Bus} {ん+です has} {いい good} {耳 ears}.
-- near | バス を 、 耳[みみ] が いい ん です 。 | (I) {バス+を Bus} {ん+です have} {いい good} {耳 ears}. | バス を … ？ 耳[みみ] が いい の は 、 だれ です か ？ | {バス+を Bus}...? {だれ Who} {です+か is} {の+は the one} (with) {いい good} {耳 ears}?
-- near | バス は 、 耳[みみ] が 高[たか]い ん です 。 | {バス Bus} {ん+です has} {高い tall} {耳 ears}. | 耳[みみ] が 、 高[たか]い ？ … いくら です か ？ | {高い Expensive} {耳 ears}? ...{いくら How much} {です+か are} (they)?
+- right | バス は 、 耳[みみ] が いい ん です 。 | The {バス bus} (has) {いい+ん+です good} {耳 ears}.
+- near | バス は 、 いい 耳[みみ] な ん です 。 | The {バス bus} {な+ん+です is} a {いい good} {耳 ear}. | いい 耳[みみ] ？ … バス は 、 耳[みみ] です か ？ | A {いい good} {耳 ear}? ...{です+か Is} the {バス bus} an {耳#2 ear}?
+- near | バス は 、 耳[みみ] が 高[たか]い ん です 。 | The {バス bus} (has) {高い+ん+です tall} {耳 ears}. | 耳[みみ] が 、 高[たか]い ？ … いくら です か ？ | {高い Expensive} {耳 ears}? ...{いくら How much} {です+か are} (they)?
 * wait .5
 サラ> … バス に 、 耳[みみ] ？ ！ | ...{耳 Ears} {に on} a {バス bus}?!
 [xn5kbus wide] The old man rides the whole way around. He looks out of every window, on the left and on the right.
@@ -71,7 +73,7 @@ nagisa 240 puzzled wear=uniform
 サラ> 右[みぎ] と 左[ひだり] 、 どちら が 変[へん] です か ！ | {右 Right} {と and} {左 left}, {どちら which} {です+か is} {変 stranger}?!
 * wait .4
 % 猫[ねこ] の 耳[みみ] | The Cat's Ears
-[xn5kbus wide cut=wipe] Friday morning, on Chinatsu's bus. It stands at a stop. The cat sits in the basket, and everybody listens to Chinatsu.
+[xn5kbus wide cut=wipe] Friday morning, on Chinatsu's bus. The cat sits in the basket, and everybody listens to Chinatsu.
 * noise none
 + xn5kcatbasket 192 150 100
 tomoe 104 puzzled pose=sit
@@ -83,12 +85,12 @@ nagisa 306 plain wear=uniform hat=driver
 きく> バス の 中[なか] で ？ … 心配[しんぱい] だ ね 。 | {中+で In} the {バス bus}? ...(I) {だ am} {心配 worried}.
 * sound cat-meow
 * wait .5
-[xn5kbus mid] Sota takes out one earphone, and then the other one. He looks at the cat. The cat looks at him.
-+ xn5kcatbasket 124 168 140
-minato 250 puzzled
+[xn5kbus mid] Sota sits next to the basket, and looks at the cat. The cat looks at him.
++ xn5kcatbasket 200 190 130
+minato 76 puzzled
 * wait .7
-そうた> … あの 。 首輪[くびわ] に 、 何[なん] と 書[か]いて=書く あります=ある か 。 | ...{あの Um}. {何 What} {書いて+あります+か is written} {に on} the {首輪 collar}?
-?> そうた | ちなつ さん 。 首輪[くびわ] に 、 何[なん] と … ？ | {ちなつ Chinatsu}. {何+と What} (does it say) {に on} the {首輪 collar}...? | ちなつ
+そうた> … あの 。 首輪[くびわ] に 、 何[なに] か あります=ある ね 。 | ...{あの Um}. (There) {あります is} {何+か something} {に on} the {首輪 collar}, isn't there?
+?> そうた | ちなつ さん 。 何[なん] と 書[か]いて=書く あります=ある か 。 | {ちなつ Chinatsu}. {何+と What} {書いて+あります+か is written} (on it)? | ちなつ
 - right | 「 バス 」 と 書[か]いて=書く あります=ある 。 | (It) {書いて+あります says} "{バス Bus}."
 - near | 「 バス 」 が 書[か]いて=書く います=いる 。 | "{バス Bus}" {書いて+います is writing}. | バス が 、 書[か]いて=書く いる ん です か ？ … 何[なに] を ？ | {バス Bus} {書いて+いる+ん+です+か is writing}? ...{何+を What}?
 - wrong | 「 バス が 、 好[す]き 」 と 書[か]いて=書く あります=ある 。 | (It) {書いて+あります says}, "(I) {好き like} {バス buses}." | … 「 好[す]き 」 も ？ 猫[ねこ] が 、 自分[じぶん] で 書[か]いた=書く ん です か ？ | ..."{好き Like}," {も too}? Did the {猫 cat} {書いた+ん+です+か write} (it) {自分+で herself}?
@@ -101,8 +103,8 @@ nagisa 204 puzzled pose=sit wear=uniform hat=driver g=186
 &= good | ねえ 、 バス | Hey, Bus | と書いてあります tells what a sign or a tag says. Sota read the tag, and then he tried it out.
 ^ 「 … と 書[か]いて あります 」 は 、 字[じ] を 読[よ]む とき の 言葉[ことば] です 。
 [xn5kbus mid] Sota bends down a little to the basket. He speaks very quietly.
-+ xn5kcatbasket 124 168 140
-minato 250 gentle lean=-6
++ xn5kcatbasket 200 190 130
+minato 76 gentle lean=6
 そうた> … バス ？ | ...{バス Bus}?
 * sound cat-meow
 * wait .4
@@ -113,8 +115,8 @@ minato shock
 &= oops | 小[ちい]さい バス | A Very Small Bus | Chinatsu told them what she thought, not what was written. と書いてあります is only for the words that are really there.
 ^ 「 … と 書[か]いて あります 」 の 前[まえ] は 、 本当[ほんとう] に ある 字[じ] だけ です 。
 [xn5kbus mid] Kiku holds a toy bus in front of the cat. The cat looks past it, at Sota.
-+ xn5kcatbasket 124 168 140
-tomoe 262 love out,down hold=xn5ktoybus,l,130
++ xn5kcatbasket 200 190 130
+tomoe 62 love down,hold hold=xn5ktoybus,r,76
 きく> ほら 、 好[す]き な バス だ よ 。 | {ほら Look}, (it) {だ is} a {バス bus}, (which you) {好き+な like}.
 * sound cat-meow
 * wait .3
@@ -133,7 +135,7 @@ nagisa 306 shock wear=uniform hat=driver
 * wait 1
 ちなつ> … 「 バス は 、 どこ です か 」 … 。 | ..."{どこ+です+か Where is} {バス Bus}?"...
 きく> おじいさん は 、 猫[ねこ] を 探[さが]して=探す いる ん だ ！ | The {おじいさん old man} {探して+いる+ん+だ is looking for} the {猫 cat}!
-[xn5kmap2 close] A map of the Number 3. The cat goes around to the right. The old man goes around to the left.
+[xn5kmap2 close] A map of the Number 3, with two arrows. One goes around to the right, and the other one to the left.
 * noise none
 * mark map
 ちなつ> 猫[ねこ] は 、 右回[みぎまわ]り 。 おじいさん は 、 左回[ひだりまわ]り … 。 | The {猫 cat} (goes) {右回り around to the right}. The {おじいさん old man} (goes) {左回り around to the left}... | off
@@ -150,14 +152,14 @@ nagisa 236 tired wear=uniform hat=driver from=right by=run in=.6
 サラ> … ちなつ さん も 、 変[へん] です 。 | ...{ちなつ Chinatsu}, (you) {です are} {変 strange}, {も too}.
 * wait .8
 &= next | 右[みぎ] と 左[ひだり] | Right and Left
-[xn5kpass close] Two buses on a bridge, side by side for one second. In one window, there's an orange cat. In the other one, there's an old man with his mouth open.
+[xn5kpass close] Two buses on a bridge, side by side for one second. In one window, there's a cat in a basket. In the other one, there's an old man with his mouth open.
 * noise motor
 * wait .8
 松本> … バス ！ ！ | ...{バス Bus}!! | off
 ? おじいさん の 「 バス 」 は 、 何[なん] です か 。 | 猫[ねこ] の 名前[なまえ] です 。 | 小[ちい]さい 車[くるま] です 。 | 左回[ひだりまわ]り の バス です 。
-= name | It's small, and it has good ears. He told Sara everything. | What is the old man's "bus"?
+= name | She's small, and she has good ears. He told Sara everything. | What is the old man's "bus"?
 ^ 首輪[くびわ] に 、 「 バス 」 と 書[か]いて あります 。 猫[ねこ] の 名前[なまえ] です 。
-? どうして 、 おじいさん と 猫[ねこ] は 会[あ]えません=会う か 。 | 右回[みぎまわ]り と 左回[ひだりまわ]り だ から です 。 | おじいさん が 、 バス に 乗[の]らない=乗る から です 。 | 猫[ねこ] が 、 おじいさん を きらい だ から です 。
+? どうして 、 おじいさん と 猫[ねこ] は 、 会[あ]えない=会う ん です か 。 | 猫[ねこ] は 右回[みぎまわ]り 、 おじいさん は 左回[ひだりまわ]り だ から です 。 | おじいさん が 、 バス に 乗[の]らない=乗る から です 。 | 猫[ねこ] が 、 おじいさん を きらい だ から です 。
 = map | Both of them ride the Number 3 every day, in opposite directions. | Why can't the old man and the cat meet?
 ^ 猫[ねこ] は 右回[みぎまわ]り 、 おじいさん は 左回[ひだりまわ]り の バス に 乗[の]って います 。
 ? 猫[ねこ] の 名前[なまえ] が 分[わ]かった=分かる 人[ひと] は 、 だれ です か 。 | そうた さん です 。 | サラ さん です 。 | きく さん です 。

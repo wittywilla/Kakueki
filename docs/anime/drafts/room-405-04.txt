@@ -176,7 +176,7 @@ momo 220 love hold,hold hold=xn5rkidshoes,both,110
 音羽> 子[こ]ども の 足音[あしおと] も 、 ほしかった=ほしい です 。 … でも 、 手[て] では 、 だめ でした=です 。 | (I) {ほしかった+です wanted} {子ども+の a child's} {足音 footsteps}, {も too}. ...{でも But} {手+では with} (my) {手+では hands}, (it) {でした was} {だめ no good}. | off
 もも> … わたし が 、 はきましょう=はく か ！ | ...{はきましょう+か Shall} {わたし I} {はきましょう+か put} (them) {はきましょう+か on}?!
 % おかえり | Welcome Home
-[xn5rstudio2 wide] Everybody has a place. Shigeru has the keys, Botan has a pot, and Momo has the red shoes on. Otowa raises his hand.
+[xn5rstudio2 wide] Everybody has a place. Shigeru has the keys, Botan has a pot, and Momo wears the new red ones on her feet. Otowa raises his hand.
 + xn5rmic 22 190 100
 shigeru 62 happy feet=slippers down,hold hold=xn5rkeys,r,90
 tsubasa 126 happy feet=slippers

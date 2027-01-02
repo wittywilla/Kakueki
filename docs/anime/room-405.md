@@ -39,7 +39,7 @@ Watch: in order
 
 **Facts**
 
-- **Time:** ep. 1 is a Monday night in November and the Tuesday after. Ep. 2 is that Friday. Ep. 3 is the Monday after that. Ep. 4 is the next Sunday.
+- **Time:** ep. 1 runs from a Monday night in November to the Wednesday morning. Ep. 2 is that Friday. Ep. 3 is the Monday after that. Ep. 4 is the next Sunday.
 - **The building:** five floors, five rooms on each, one lift, a ramp at the door, a notice board and the caretaker's window in the entrance. 405 is the last door on the fourth floor, 404 is next to it, and 305 is right below.
 - **Otowa** moved in two weeks before episode 1, at night, because he'd worked all day.
 - **The sounds:** two wooden bowls for a horse, dry beans on a tray for rain, shoes on his hands for footsteps, a plastic bag for a fire. These are real ways to make them. The scream is his own.

@@ -1,0 +1,168 @@
+# a-pockets-3 | N5 | 三十一日[さんじゅういちにち] | The Thirty-First
+@ kind anime
+@ series check-your-pockets 3
+@ subtitles on
+@ about Jun has looked at the front of the notes a hundred times. Umeko turns them over.
+@ stamp flower double #8A2F5A #1F5A4E | 裏も見てね | LOOK AT THE BACK | flower 48 50 120; letter 82 30 40 ink=2
+@ cast めい mei T Mei
+@ cast うめこ umeko G Umeko
+@ cast じゅん jun A Jun
+@ word 裏[うら] | the back
+@ word 表[おもて] | the front
+@ word 花[はな] | a flower
+@ word 三月[さんがつ] | March
+@ word 十一月[じゅういちがつ] | November
+@ word 三十一日[さんじゅういちにち] | the thirty-first
+@ word 三十日[さんじゅうにち] | the thirtieth
+@ word カレンダー | a calendar
+@ word はく | to put on (shoes)
+@ word 忘[わす]れました | forgot
+@ word 天気[てんき] | the weather
+@ word ココア | cocoa
+@ word めい | Mei, a name
+@ word うめこ | Umeko, a name
+@ word じゅん | Jun, a name
+[xn5qfront close] The counter in the shop. There are four small pieces of paper on it: cold, "See?", snow, and tired.
+* noise none
+* sound put-down
+じゅん> 寒[さむ]い 日[ひ] 。 雪[ゆき] の 日[ひ] 。 つかれた=つかれる 日[ひ] … 。 | The {寒い cold} {日 day}. The {雪+の snowy} {日#2 day}. The {つかれた tired} {日#3 day}... | off
+* wait .4
+[xn5qshop wide] Jun has dark rings under his eyes. He holds up both hands like somebody with great news. Umeko folds a shirt.
+umeko 64 plain wear=samue hold,hold hold=xn5qshirt,both,90
+jun 170 dizzy up,up
+mei 276 puzzled
+じゅん> タイムマシン です 。 | (It) {です is} a {タイムマシン time machine}.
+うめこ> … じゅん くん 、 寝[ね]た=寝る ほう が いい よ 。 | ...{じゅん Jun}, (you) {ほう+が+いい should} {寝た sleep}.
+じゅん> 表[おもて] を 、 百回[ひゃっかい] 見[み]ました=見る ！ | (I) {見ました looked at} the {表 front} {百回 a hundred times}!
+* wait .5
+umeko puzzled wear=samue
+うめこ> … 裏[うら] は ？ | ...(And) the {裏 back}?
+* react jun surprised
+* wait .4
+* titles
+% 裏[うら] も 見[み]る ん だ よ | Look at the Back, Too
+[xn5qbacks close] Umeko's hand turns the four pieces over, one after the other. There are numbers on the back, and a lot of pink.
+* sound page-turn
+* wait .4
+* sound page-turn
+* wait .4
+* sound page-turn
+* mark backs
+うめこ> ポケット は 、 中[なか] を 見[み]る 。 紙[かみ] は 、 裏[うら] を 見[み]る 。 | (With) {ポケット pockets}, (you) {見る look} {中+を inside}. (With) {紙 paper}, (you) {見る#2 look at} the {裏 back}. | off
+めい> … 「 三十一[さんじゅういち] 」 … 。 カレンダー です ！ | ..."{三十一 Thirty-one}"... (It) {です is} a {カレンダー calendar}! | off
+[xn5qshop mid] Jun counts on his fingers. Mei leans over the counter.
+jun 100 puzzled up,down
+mei 236 puzzled
+?> じゅん | 今[いま] は 、 十一月[じゅういちがつ] です 。 … これ は 、 今月[こんげつ] の カレンダー です か 。 | (It) {です is} {十一月 November} {今 now}. ...{です+か Is} {これ this} {今月+の this month's} {カレンダー calendar}? | めい
+- right | いいえ 。 十一月[じゅういちがつ] は 、 三十日[さんじゅうにち] まで です 。 | {いいえ No}. {十一月 November} {です is} {まで until} the {三十日 thirtieth}.
+- near | いいえ 。 十一月[じゅういちがつ] は 、 三十日[さんじゅうにち] から です 。 | {いいえ No}. {十一月 November} {です is} {から from} the {三十日 thirtieth}. | 三十日[さんじゅうにち] から ？ … とても 、 短[みじか]い です ね 。 | {から From} the {三十日 thirtieth}? ...(It) {短い+です is} {とても very} {短い short}, isn't it?
+- near | いいえ 。 十一月[じゅういちがつ] は 、 三十人[さんじゅうにん] まで です 。 | {いいえ No}. {十一月 November} {です is} {まで up to} {三十人 thirty people}. | 三十人[さんじゅうにん] ？ … パーティー です か ？ | {三十人 Thirty people}? ...{です+か Is} (it) a {パーティー party}?
+* wait .3
+じゅん> … ない 日[ひ] の 紙[かみ] です ！ タイムマシン … | ...(It) {です is} {紙 paper} (from) a {日 day} {ない that doesn't exist}! A {タイムマシン time machine}...
+うめこ> じゅん くん 。 | {じゅん Jun}. | off
+* wait .4
+[xn5qmarch close] Umeko pushes the four pieces together. They fit. It's a picture of pink blossoms, with a big 3 in the corner. There's one hole in the middle.
+* sound paper
+* wait .8
+* mark march
+めい> … 花[はな] だ 。 三月[さんがつ] です ！ | ...(It) {だ is} {花 flowers}. (It) {です is} {三月 March}! | off
+うめこ> 三月[さんがつ] は 、 三十一日[さんじゅういちにち] まで 、 ある ね 。 | {三月 March} {ある has} (days) {まで until} the {三十一日 thirty-first}. | off
+* wait .5
+うめこ> … それ 、 うち の カレンダー だ よ 。 めい さん に 、 あげた=あげる 。 | ...{それ That} {だ is} {うち+の our} {カレンダー calendar}. (I) {あげた gave} (it) {に to} {めい Mei}. | off
+% どうして 、 分[わ]かる の ？ | How Does It Know?
+[xn5qshop wide] Everybody looks at Mei. Mei looks at the floor.
+umeko 64 puzzled wear=samue
+jun 170 shock
+mei 276 sweat
+じゅん> 三月[さんがつ] の めい さん が 、 書[か]いた=書く … 。 でも 、 どうして … ？ | The {めい Mei} {三月+の of March} {書いた wrote} (them)... {でも But} {どうして how}...?
+じゅん> 三月[さんがつ] に 、 今日[きょう] の 天気[てんき] は 、 分[わ]かりません=分かる ！ | {に In} {三月 March}, (you) {分かりません don't know} {今日+の today's} {天気 weather}!
+* wait .5
+[xn5qthree close] Three things in a row: a winter coat, a pair of snow boots, and a red tin of cocoa.
+* mark three
+うめこ> コート 。 靴[くつ] 。 ココア 。 … めい さん は 、 いつ 使[つか]う の ？ | The {コート coat}. The {靴 boots}. The {ココア cocoa}. ...{めい Mei}, {いつ when} (do you) {使う use} (them)? | off
+* wait 1
+[xn5qshop mid] Jun holds one boot in both hands, and looks into it as if it were a telescope.
+jun 100 puzzled hold,hold hold=xn5qboot,both,100
+mei 236 shock
+?> じゅん | どうして 、 靴[くつ] の 紙[かみ] は 、 雪[ゆき] が 分[わ]かりました=分かる か 。 | {どうして How} did the {紙 paper} {靴+の in the boot} {分かりました+か know} (about) the {雪 snow}? | めい
+- right | 雪[ゆき] の 日[ひ] だけ 、 この 靴[くつ] を はく から です 。 | {から+です Because} (I) {はく wear} {この these} {靴 boots} {だけ only} (on) {雪+の snowy} {日 days}.
+- near | 雪[ゆき] の 日[ひ] も 、 この 靴[くつ] を はく から です 。 | {から+です Because} (I) {はく wear} {この these} {靴 boots} (on) {雪+の snowy} {日 days}, {も too}. | 「 雪[ゆき] の 日[ひ] も 」 ？ じゃあ 、 昨日[きのう] も はきました=はく か ？ | "(On) {雪+の snowy} {日 days}, {も too}"? {じゃあ Then} did (you) {はきました+か wear} (them) {昨日 yesterday}, {も#2 too}?
+- wrong | わたし は 、 天気[てんき] が できる から です 。 | {から+です Because} {わたし I} {できる can} (do) the {天気 weather}. | 天気[てんき] が できる ！ ？ … めい さん 、 すごい です ！ ！ | (You) {できる can} (do) the {天気 weather}!? ...{めい Mei}, (you) {すごい+です are amazing}!!
+&= before
+[xn5qshop wide] Mei wrote a question, and put it in her own coat. Somebody answered it: Umeko, who checks every pocket.
+umeko 84 plain wear=samue
+mei 220 shock
+jun 292 shock
+うめこ> それ は 、 私[わたし] じゃない よ 。 私[わたし] は 、 字[じ] が 、 もっと きれい 。 | {それ That} {じゃない wasn't} {私 me}. {私+は#2 My} {字 handwriting} (is) {もっと more} {きれい beautiful}.
+&= good | 雪[ゆき] の 日[ひ] だけ | Only on Snowy Days | だけ is the whole answer. Nobody knew the future. The note only waited in the right place.
+^ 「 雪[ゆき] の 日[ひ] だけ 」 は 、 ほか の 日[ひ] は はかない 、 です 。
+[xn5qshop mid] Jun puts the boot down very slowly. His eyes are wet.
+jun 100 cry
+mei 236 happy
+じゅん> … タイムマシン より 、 いい です 。 | ...(It) {いい+です is better} {より than} a {タイムマシン time machine}.
+* wait .6
+&= oops for=2 | 天気[てんき] が できる 人[ひと] | The One Who Does the Weather | ができる is for what you can do. 天気ができる sounds as if she makes it. Jun put up a sign.
+^ 「 … が できる 」 は 、 自分[じぶん] で する こと です 。
+[xn5qweather wide] There's a new sign on the counter that says, "Mei's Weather." Jun points at it with both arms. Mei hides her face.
+mei 236 dizzy cheek,cheek
+jun 92 proud out,out
+じゅん> めい さん ！ 明日[あした] は 、 晴[は]れ を ください ！ | {めい Mei}! {明日 Tomorrow}, {晴れ sunshine}, {ください please}!
+* wait .5
+&= always
+% 三月[さんがつ] の めい | The Mei of March
+[xn5qshop mid] Mei holds the red tin. Suddenly she stands very still.
+mei 110 puzzled hold,hold hold=xn5qtin,both,100
+* wait .8
+mei shock
+めい> … あ 。 | ...{あ Oh}.
+[xn5qspring wide cut=iris] A bright day in spring. The closet is open, and the window too. Mei sits on the floor between a coat and a pair of boots, and writes on small pieces of paper.
+* noise birds
++ xn5qcoatflat 84 184 100
++ xn5qboots 262 186 90
+mei 176 happy pose=seiza hold,hold hold=pen,r,80
+* mark spring
+* sound write
+めい> 三月[さんがつ] 三十一日[さんじゅういちにち] 。 冬[ふゆ] の 物[もの] を 、 片付[かたづ]けて=片付ける いました=いる 。 | {三月 March} {三十一日 31st}. (I) {片付けて+いました was putting away} the {冬+の winter} {物 things}. | off
+めい> 次[つぎ] の 日[ひ] から 、 この お店[みせ] でした=です 。 | {から From} the {次+の next} {日 day}, (it) {でした was} {この this} {お店 shop}. | off
+* sound page-turn
+* wait .5
+[xn5qspring mid] Mei drops a note into a boot, and laughs about it.
+* noise birds
+mei 170 laugh hold,down hold=xn5qnote,l,90
+めい> とても 元気[げんき] な 日[ひ] でした=です 。 … だから 、 すぐ 忘[わす]れました=忘れる 。 | (It) {でした was} a {とても very} {元気+な good} {日 day}. ...{だから So} (I) {忘れました forgot} {すぐ right away}. | off
+* wait .6
+[xn5qshop mid] Back in the shop. Umeko has stopped folding. Mei turns the tin in her hands.
+* noise none
+umeko 90 gentle wear=samue
+mei 236 plain hold,hold hold=xn5qtin,both,90
+めい> … その 前[まえ] の 冬[ふゆ] は 、 つかれて=つかれる いました=いる 。 仕事[しごと] も 、 休[やす]みました=休む 。 | ...{その That} {冬 winter} {前+の before}, (I) {つかれて+いました was tired}. (I) {休みました took time off} {仕事 work}, {も too}.
+うめこ> … そう 。 | ...(I) {そう see}.
+* wait .8
+うめこ> いい 手紙[てがみ] だ ね 。 | (They) {だ are} {いい good} {手紙 letters}.
+* wait .8
+[xn5qmarch close] The blossoms of March on the counter again. There's still a hole in the middle.
+* wait .6
+じゅん> … めい さん 。 もう 一[ひと]つ 、 あります=ある ね 。 | ...{めい Mei}. (There) {あります is} {もう+一つ one more}, isn't there? | off
+めい> はい 。 | {はい Yes}. | off
+じゅん> どこ です か 。 | {どこ+です+か Where is} (it)? | off
+* wait .8
+めい> … 忘[わす]れました=忘れる 。 | ...(I) {忘れました forgot}. | off
+&= next | 元気[げんき] じゃない 日[ひ] の わたし | Me, on a Bad Day
+[xn5qbedam wide time=dawn] A gray Monday morning. An alarm clock rings next to a futon. Only the top of Mei's head can be seen.
+* noise none
++ xn5qbed 170 190 100
++ alarm 250 186 90
+* sound phone-buzz
+* wait .8
+めい> … 今日[きょう] は 、 だめ 。 | ...{今日 Today} (is) {だめ no good}. | off
+? 紙[かみ] の 裏[うら] は 、 何[なん] です か 。 | 三月[さんがつ] の カレンダー です 。 | 今月[こんげつ] の カレンダー です 。 | お店[みせ] の 電話[でんわ] の 番号[ばんごう] です 。
+= march | There's a 31 on it, and November has only thirty days. | What's on the back of the papers?
+^ 十一月[じゅういちがつ] に 、 三十一日[さんじゅういちにち] は ありません 。
+? めい さん は 、 いつ 手紙[てがみ] を 書[か]きました=書く か 。 | お店[みせ] の 仕事[しごと] の 前[まえ] の 日[ひ] です 。 | 今年[ことし] の 雪[ゆき] の 日[ひ] の 朝[あさ] です 。 | 昨日[きのう] の 夜[よる] 、 寝[ね]る 前[まえ] です 。
+= spring | It was March 31, and she started at the shop on the next day. | When did Mei write the letters?
+^ 三月[さんがつ] 三十一日[さんじゅういちにち] は 、 お店[みせ] の 仕事[しごと] の 前[まえ] の 日[ひ] です 。
+? どうして 、 めい さん は 手紙[てがみ] を 忘[わす]れました=忘れる か 。 | とても 元気[げんき] な 日[ひ] だった=だ から です 。 | とても つかれて=つかれる いた=いる から です 。 | とても 前[まえ] の こと だった=だ から です 。
+= spring | She says so herself: it was a very good day, so she forgot right away. | Why did Mei forget the letters?
+^ めい さん は 、 「 元気[げんき] な 日[ひ] でした 。 だから 、 忘[わす]れました 」 と 言[い]いました 。
+~ だけ sets a limit: 雪の日だけ. 寝たほうがいい is advice. ができる is for what somebody can do.
+^ 「 雪[ゆき] の 日[ひ] だけ 、 はきます 」 。 「 寝[ね]た ほう が いい よ 」 。

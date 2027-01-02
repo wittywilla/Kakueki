@@ -32,6 +32,7 @@
 @ word 二十二本[にじゅうにほん] | twenty-two (long things)
 @ word 八本[はっぽん] | eight (long things)
 @ word 起[お]きて | awake
+@ word あぶない | dangerous
 @ word もも | Momo, a name
 @ word しげる | Shigeru, a name
 @ word ぼたん | Botan, a name
@@ -49,7 +50,7 @@ momo puzzled
 もも> … 馬[うま] じゃない 。 人[ひと] の 足音[あしおと] だ ！ | ...(It) {じゃない isn't} a {馬 horse}. (It) {だ is} {人+の people's} {足音 footsteps}!
 * titles
 % 名前[なまえ] は 、 一[ひと]つ | One Name
-[xn5rhall wide cut=fade] The fourth floor. Botan has come out of Room 404, and Momo has run up the stairs with her notebook. Shigeru comes in his gray house clothes.
+[xn5rhall wide cut=fade] The fourth floor. Botan has come out of Room 404, and Momo has run up the stairs with her notebook. Shigeru comes in gray sweats.
 * noise hall
 botan 118 angry
 momo 40 proud wear=pajamas down,hold hold=xn5rbook,r,70
@@ -191,7 +192,7 @@ takumi happy
 音羽> … 仕事[しごと] です 。 | ...(It) {です is} (my) {仕事 job}.
 * wait .8
 つばさ> … 音羽[おとは] さん 、 荷物[にもつ] です 。 | ...{音羽 Otowa}, (it) {です is} a {荷物 parcel}.
-[xn5ropen mid] Otowa puts the parcel down, and looks at everybody. He's still smiling.
+[xn5ropen mid] Otowa's hands are empty now. He looks at everybody. He's still smiling.
 takumi 226 happy wear=knit
 momo 76 puzzled wear=pajamas
 音羽> … あの 、 にんじん 、 ありがとう 。 みかん は 、 おいしかった=おいしい です か 。 | ...{あの Um}, {ありがとう thank you} (for the) {にんじん carrot}. {おいしかった+です+か Was} the {みかん mandarin orange} {おいしかった+です+か good}?

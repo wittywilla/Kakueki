@@ -79,7 +79,7 @@ botan proud
 * mark bucket
 * sound lift-ding
 % ドア の 前[まえ] | In Front of the Door
-[xn5rhall wide cut=wipe] On the fourth floor, in front of Room 405. Shigeru has left the mop downstairs, and stands under the open red umbrella. The floor is completely dry.
+[xn5rhall wide cut=wipe] On the fourth floor, in front of Room 405. Shigeru stands under the open red umbrella. The floor is completely dry.
 * noise rain
 shigeru 212 sweat hold,down hold=umbrella,l,80
 botan 84 plain down,hold hold=xn5rbucket,l,90
@@ -123,7 +123,7 @@ botan 244 smug
 もも> 馬[うま] が 、 みかん を くれました=くれる ！ | The {馬 horse} {くれました gave} (me) a {みかん mandarin orange}!
 &= good | 豆[まめ] で 、 手[て] が … | Beans, Hands... | When you tell people what somebody said, put と before 言いました. ましょうか offers help: 持ちましょうか, "shall I carry it?"
 ^ 「 と 言[い]いました 」 の 前[まえ] は 、 ほか の 人[ひと] の 言葉[ことば] です 。
-[xn5rhall wide] Everybody in the corridor thinks as hard as they can. The rain has stopped.
+[xn5rhall wide] Everybody in the corridor thinks as hard as they can. It's quiet now.
 shigeru 206 puzzled
 botan 110 puzzled chin,down
 momo 290 puzzled wear=pajamas chin,down
@@ -156,7 +156,7 @@ momo 226 puzzled wear=pajamas down,hold hold=xn5rbean,r,90
 botan 96 smug
 もも> … 豆[まめ] です 。 馬[うま] に 、 豆[まめ] を もらいました=もらう 。 | ...(It) {です is} a {豆 bean}. (I) {もらいました got} a {豆#2 bean} {に from} the {馬 horse}.
 ぼたん> ほら ね 。 馬[うま] の ご飯[はん] ！ | {ほら See}? The {馬+の horse's} {ご飯 dinner}!
-[xn5ropen wide] A minute later. Everybody has gone down in the lift. Now the door of Room 405 stands open, and light falls into the empty corridor.
+[xn5ropen wide] A minute later. Everybody has gone home. Now the door of Room 405 stands open, and light falls into the empty corridor.
 * noise hall
 * sound door-open
 * wait .8

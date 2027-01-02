@@ -16,47 +16,51 @@
 @ word 止[と]まります | stops
 @ word 探[さが]して | looking for
 @ word どちら | which (of two)
+@ word 遅[おく]れて | running late
+@ word 四秒[よんびょう] | four seconds
+@ word 四本[よんほん] | four (long things)
+@ word 運転手[うんてんしゅ]さん | a driver
+@ word 貸[か]す | to lend
 @ word ちなつ | Chinatsu, a name
 @ word きく | Kiku, a name
 @ word そうた | Sota, a name
-[xn5kfront mid] Monday morning. Chinatsu sits at the wheel of the Number 3 bus, in her cap, and looks at her watch.
+[xn5kfront mid] Monday morning. Chinatsu sits at the wheel of the Number 3 bus, in her cap. She's very serious.
 * noise motor
 nagisa 170 plain wear=uniform hat=driver
 + xn5kwheel 170 196 100
-ちなつ> … 四秒[よんびょう] 、 遅[おそ]い です ね 。 | ...(It) {です is} {四秒 four seconds} {遅い late}, isn't it?
+ちなつ> … 四秒[よんびょう] 、 遅[おく]れて=遅れる いる 。 | ...(I) {遅れて+いる am running} {四秒 four seconds} {遅れて late}.
 * wait .3
 ちなつ> 三番[さんばん] 、 右回[みぎまわ]り です 。 ドア が 、 閉[し]まります=閉まる 。 | (It) {です is} {三番 Number 3}, {右回り around to the right}. The {ドア doors} {閉まります will close}.
 * sound bus-door
-[xn5kstation wide] The stop in front of the station. The bus doors are closing. Something small and orange walks up, and isn't in a hurry.
+[xn5kstation wide] The stop in front of the station. The bus doors are closing. A small cat walks up to them, and isn't in a hurry.
 + xn5kbus3 216 168 100 back
-+ xn5kcatwalk 92 190 100 id=cat
++ xn5kcatwalkr 150 190 100 id=cat
 * wait 1
 * sound bus-door
 * titles
 % 四本[よんほん] の 足[あし] | Four Feet
-[xn5kbus wide cut=wipe] Inside the bus. An orange cat sits on the seat next to the pole. Kiku has a basket full of leeks, and Sota has earphones in.
-* noise motor
+[xn5kbus wide cut=wipe] Inside the bus, still at the station. An orange cat sits on the seat next to the pole. Kiku has a basket full of leeks, and Sota looks at his phone.
+* noise none
 + xn5kcat 194 148 90 id=cat
 tomoe 104 happy pose=sit
 + xn5kleeks 40 190 90 id=leeks
-minato 256 plain
+minato 250 plain down,hold hold=phone,r,70
 * wait .6
 きく> あら 、 猫[ねこ] だ よ 。 耳[みみ] が 、 小[ちい]さい ね 。 | {あら Oh}, (it) {だ is} a {猫 cat}. (Her) {耳 ears} (are) {小さい small}, aren't they?
 そうた> … はい 。 | ...{はい Yes}.
 きく> 運転手[うんてんしゅ]さん ！ 猫[ねこ] が … | {運転手さん Driver}! A {猫 cat}...
-[xn5kfront mid] Chinatsu drives, and looks straight ahead.
+[xn5kfront mid] Chinatsu has both hands on the wheel, and looks straight ahead.
 nagisa 170 plain wear=uniform hat=driver
 + xn5kwheel 170 196 100
-ちなつ> すみません 。 今[いま] 、 運転[うんてん] して=する いる ん です 。 | {すみません Sorry}. (I) {して+いる am driving} {今 now}.
+ちなつ> すみません 。 今[いま] 、 四秒[よんびょう] 、 遅[おく]れて=遅れる いる ん です 。 | {すみません Sorry}. (I) {遅れて+いる+ん+です am running} {四秒 four seconds} {遅れて late} {今 now}.
 * wait .4
 ちなつ> … 猫[ねこ] ？ | ...A {猫 cat}?
-* sound bus-go
 * react nagisa surprised
-[xn5khospital wide] The bus stands at the next stop, in front of the hospital. Everybody has to wait for a moment.
+[xn5kstation wide] The bus hasn't moved. The doors open again. Everybody has to wait for a moment.
 + xn5kbus3 216 168 100 back
 * sound bus-door
 * wait .8
-[xn5kbus wide] The bus is standing. Chinatsu has come to the cat. She's polite, and very serious.
+[xn5kbus wide] Chinatsu has come to the cat. She's polite, and very serious.
 * noise none
 + xn5kcat 194 148 90 id=cat
 nagisa 246 plain wear=uniform hat=driver
@@ -64,7 +68,7 @@ tomoe 104 happy pose=sit
 + xn5kleeks 40 190 90 id=leeks
 minato 306 puzzled
 * mark rule
-ちなつ> お客[きゃく]さん 。 すみません 、 動物[どうぶつ] は 、 かご の 中[なか] な ん です 。 | {お客さん Passenger}. {すみません I'm sorry}, {動物 animals} {な+ん+です are} {中+の in} {かご baskets}.
+ちなつ> お客[きゃく]さん 。 すみません 、 動物[どうぶつ] は 、 かご の 中[なか] に お願[ねが]いします=お願いする 。 | {お客さん Passenger}. (I'm) {すみません sorry}, {動物 animals} {かご+の+中+に in a basket}, {お願いします please}.
 * wait .6
 * sound cat-meow
 * wait .4
@@ -72,14 +76,14 @@ minato 306 puzzled
 そうた> … 猫[ねこ] と 、 話[はな]して=話す いる … 。 | ...(She) {話して+いる is talking} {と to} a {猫 cat}...
 [xn5kbus mid] Kiku lifts her basket off the floor. Five long leeks stick out of it.
 tomoe 104 happy down,hold hold=xn5kleeks,r,90
-nagisa 246 puzzled wear=uniform hat=driver
+nagisa 284 puzzled wear=uniform hat=driver
 * mark basket
-?> きく | かご なら 、 ある よ 。 貸[か]しましょう=貸す か 。 | (I) {ある have} a {かご basket}. {貸しましょう+か Shall I lend} (it)? | ちなつ
+?> きく | かご なら 、 ある よ 。 貸[か]す よ 。 どう ？ | (I) {ある have} a {かご basket}. (I'll) {貸す lend} (it). {どう How about it}? | ちなつ
 - right | ありがとう ございます 。 お願[ねが]いします=お願いする 。 | {ありがとう+ございます Thank you}. {お願いします Please} (do).
 - near | ありがとう ございます 。 貸[か]します=貸す 。 | {ありがとう+ございます Thank you}. (I) {貸します will lend} (it). | え ？ 貸[か]す の は 、 私[わたし] だ よ 。 | {え Huh}? {私 I} {だ am} {貸す+の+は the one who lends} (it).
 - wrong | いいえ 。 ねぎ は 、 いりません=いる 。 | {いいえ No}. (I) {いりません don't need} {ねぎ leeks}. | ねぎ じゃない よ 。 かご 、 かご 。 | (I) {じゃない don't mean} the {ねぎ leeks}. The {かご basket}, the {かご#2 basket}.
 % 次[つぎ] 、 止[と]まります | Stopping Next
-[xn5kbus wide cut=wipe] The cat sits in the basket now, and the basket sits on the seat. Sota holds five leeks, and doesn't know why.
+[xn5kbus wide cut=wipe] The bus is on its way. The cat sits in the basket now, and the basket sits on the seat. Sota holds five leeks, and doesn't know why.
 * noise motor
 + xn5kcatbasket 192 150 100 id=cat
 tomoe 104 love pose=sit
@@ -88,9 +92,9 @@ minato 266 puzzled hold,down hold=xn5kleek,l,100
 きく> 猫[ねこ] は 、 耳[みみ] が いい ね 。 何[なに] か 、 聞[き]いて=聞く いる よ 。 | {猫 Cats} (have) {いい good} {耳 ears}, don't they? (She) {聞いて+いる is listening to} {何+か something}.
 そうた> … 何[なに] を 聞[き]いて=聞く いる ん です か 。 | ...{何 What} {聞いて+いる+ん+です+か is} (she) {聞いて+いる+ん+です+か listening to}?
 * wait .4
-[xn5kbus mid] The cat stands up in the basket, and looks at the red button on the pole.
-+ xn5kcatbasket 124 168 140
-minato 250 puzzled
+[xn5kbus mid] The cat sits up in the basket, right next to the red button on the pole. Sota watches her.
++ xn5kcatbasket 200 190 130
+minato 76 puzzled
 * wait .8
 * sound cat-meow
 そうた> … 降[お]りる ん です か 。 | ...(You're) {降りる+ん+です+か getting off}?
@@ -98,21 +102,30 @@ minato 250 puzzled
 * sound ding
 * wait .3
 ちなつ> 次[つぎ] 、 止[と]まります=止まる 。 | (We) {止まります will stop} {次 next}. | off
-?> ちなつ | 降[お]りる お客[きゃく]さん は 、 どちら です か 。 | {どちら+です+か Which} {お客さん passenger} {降りる is getting off}? | そうた
-- right | 猫[ねこ] な ん です 。 猫[ねこ] が 、 降[お]りる ん です 。 | (It) {な+ん+です is} the {猫 cat}. The {猫#2 cat} {降りる+ん+です is getting off}.
-- near | 猫[ねこ] な ん です 。 猫[ねこ] を 、 降[お]りる ん です 。 | (It) {な+ん+です is} the {猫 cat}. (I'm) {降りる+ん+です getting off} the {猫#2 cat}. | 猫[ねこ] を ？ ！ … 猫[ねこ] に 、 乗[の]って=乗る いた=いる ん です か 。 | (Off) the {猫 cat}?! ...{乗って+いた+ん+です+か Were} (you) {乗って+いた+ん+です+か riding} {に on} the {猫#2 cat}?
-- wrong | ぼく な ん です 。 ねぎ と 、 降[お]りる ん です 。 | (It) {な+ん+です is} {ぼく me}. (I) {降りる+ん+です am getting off} {と with} the {ねぎ leeks}. | ねぎ と ？ … 学校[がっこう] は 、 次[つぎ] です よ 。 | {と With} {ねぎ leeks}? ...(Your) {学校 school} {です is} {次 next}.
-&= good | ありがとう ございました | Thank You for Riding | んです explains something: 猫なんです, "it's the cat, you see". が marks who does it: 猫が降ります.
+[xn5khospital wide] The bus has stopped in front of the hospital.
+* noise none
++ xn5kbus3 216 168 100 back
+* sound bus-door
+* wait .5
+[xn5kbus mid] Chinatsu has come from the front. She looks at Sota, and then at the cat.
++ xn5kcatbasket 200 190 130
+minato 76 puzzled
+nagisa 292 plain wear=uniform hat=driver
+?> ちなつ | お客[きゃく]さん と 猫[ねこ] 、 どちら が 、 降[お]りる ん です か 。 | {どちら+が Which} {降りる+ん+です+か is getting off}, (you) {お客さん passenger} {と or} the {猫 cat}? | そうた
+- right | 猫[ねこ] です 。 猫[ねこ] が 、 降[お]りる ん です 。 | (It) {です is} the {猫 cat}. The {猫#2 cat} {降りる+ん+です is getting off}.
+- near | 猫[ねこ] です 。 猫[ねこ] を 、 降[お]りる ん です 。 | (It) {です is} the {猫 cat}. (I'm) {降りる+ん+です getting off} the {猫#2 cat}. | 猫[ねこ] を ？ ！ … 猫[ねこ] に 、 乗[の]って=乗る いた=いる ん です か 。 | (Off) the {猫 cat}?! ...{乗って+いた+ん+です+か Were} (you) {乗って+いた+ん+です+か riding} {に on} the {猫#2 cat}?
+- wrong | ぼく です 。 ぼく が 、 降[お]りる ん です 。 | (It) {です is} {ぼく me}. {ぼく#2 I} {降りる+ん+です am getting off}. | ねぎ と ？ … ねぎ は 、 病院[びょういん] です か ？ | {と With} {ねぎ leeks}? ...{です+か Are} the {ねぎ#2 leeks} (for) the {病院 hospital}?
+&= good | ありがとう ございました | Thank You for Riding | どちらが asks which of two, and が answers it: 猫が、降りるんです. んです explains what's going on.
 ^ 「 んです 」 は 、 説明[せつめい] の 言葉[ことば] です 。 「 猫[ねこ] が 、 降[お]りる んです 」 。
 [xn5khospital wide] The cat walks away from the bus with her tail up. Chinatsu stands at the door and bows.
-+ xn5kbus3 232 168 100 back
-nagisa 200 gentle wear=uniform hat=driver pose=bow face=-1
++ xn5kbus3 244 168 100 back
+nagisa 214 gentle wear=uniform hat=driver pose=bow face=-1
 + xn5kcatwalk 92 190 100
 ちなつ> ありがとう ございました 。 | {ありがとう+ございました Thank you very much}.
 * wait .6
-&= oops for=2 | ねぎ と 学校[がっこう] | Leeks at School | 猫が降ります means the cat gets off. 猫を降ります means somebody gets off a cat. を is for the thing you get off: バスを降ります.
+&= oops for=2 | ねぎ と 病院[びょういん] | Leeks at the Hospital | Sota said ぼくが、降りるんです, so he got off. が marks who does it: 猫が降ります. を is for the thing you get off: バスを降ります.
 ^ 「 バス を 降[お]ります 」 。 「 猫[ねこ] が 降[お]ります 」 。 「 を 」 と 「 が 」 で 、 意味[いみ] が 変[か]わります 。
-[xn5khospital wide] Two passengers stand on the sidewalk: a cat, and Sota with five leeks. The bus drives off.
+[xn5khospital wide] Two passengers stand on the sidewalk: a cat, and Sota with five leeks. They're alone.
 + xn5kcat 150 190 100
 minato 226 shock hold,down hold=xn5kleek,l,100
 * sound bus-go
@@ -126,21 +139,21 @@ minato 226 shock hold,down hold=xn5kleek,l,100
 * noise none
 + xn5kcat 92 190 100
 * wait .6
-* sound bus-go
 きく> おはよう ！ 今日[きょう] は 、 かご の 中[なか] に 何[なに] も ない よ 。 | {おはよう Good morning}! {今日 Today}, (there) {ない isn't} {何+も anything} {中+に in} the {かご basket}. | off
-[xn5kbus wide] Kiku holds up an empty basket. Sota has taken out one earphone. Chinatsu turns around from the front.
+[xn5kbus wide] Kiku holds up an empty basket. Sota has put his phone away. Chinatsu looks at the cat on the seat.
 * noise none
-tomoe 56 proud hold,down hold=xn5kbasket,l,100
-minato 150 puzzled
-nagisa 236 puzzled wear=uniform hat=driver
+tomoe 84 happy hold,down hold=xn5kbasket,l,90
++ xn5kcat 194 148 90
+minato 256 puzzled
+nagisa 306 puzzled wear=uniform hat=driver
 ちなつ> … 今日[きょう] も 、 病院[びょういん] です か 。 | ...{です+か Is} (it) the {病院 hospital} {今日 today}, {も too}?
-[xn5kschool wide] The cat gets off at the next stop, in front of the school. She doesn't look back.
+[xn5kschool wide] The cat gets off at the second stop, in front of the school. She doesn't look back.
 + xn5kbus3 232 168 100 back
 + xn5kcatwalk 104 190 100
 * sound bus-door
 * wait .6
 そうた> … 今日[きょう] は 、 学校[がっこう] です 。 | ...{今日 Today} (it) {です is} the {学校 school}. | off
-きく> だれ か を 、 探[さが]して=探す いる ん だ よ 。 | (She) {探して+いる+ん+だ is looking for} {だれ+か somebody}. | off
+きく> だれ か を 、 探[さが]して=探す いる ん だ ね 。 | (She) {探して+いる+ん+だ is looking for} {だれ+か somebody}, isn't she? | off
 * wait .8
 [xn5knote1 close] The back page of a driver's notebook. It says "cat", and under that, Monday: hospital, Tuesday: school, Wednesday: a question mark.
 * noise none
@@ -152,11 +165,11 @@ nagisa 236 puzzled wear=uniform hat=driver
 &= next | 海[うみ] まで | To the Sea
 [xn5ksea wide] The sea, the blue sky, and a bench. The cat sits on one half of it, with her back to us.
 * noise waves
-+ xn5kbench 190 176 120 back
-+ xn5kcatback 158 148 90
++ xn5kbench 170 176 130 back
++ xn5kcatback 138 146 90
 * wait 1
-ちなつ> … 四秒[よんびょう] 、 遅[おそ]い です 。 | ...(I) {です am} {四秒 four seconds} {遅い late}. | off
-? ちなつ さん は 、 猫[ねこ] に 何[なん] と 言[い]いました=言う か 。 | 「 動物[どうぶつ] は 、 かご の 中[なか] です 」 | 「 猫[ねこ] は 、 バス に 乗[の]る こと が できません=できる 」 | 「 お客[きゃく]さん 、 お金[かね] を ください 」
+ちなつ> … 四秒[よんびょう] 、 遅[おく]れて=遅れる いる 。 | ...(I) {遅れて+いる am running} {四秒 four seconds} {遅れて late}. | off
+? ちなつ さん は 、 猫[ねこ] に 何[なん] と 言[い]いました=言う か 。 | 「 動物[どうぶつ] は 、 かご の 中[なか] に お願[ねが]いします=お願いする 」 | 「 猫[ねこ] は 、 バス に 乗[の]る こと が できません=できる 」 | 「 お客[きゃく]さん 、 お金[かね] を ください 」
 = rule | Animals have to be in a basket. The cat may ride, and Chinatsu never asked for money. | What did Chinatsu say to the cat?
 ^ バス の 中[なか] で 、 動物[どうぶつ] は かご に 入[はい]ります 。
 ? だれ が 、 かご を 貸[か]しました=貸す か 。 | きく さん が 貸[か]しました=貸す 。 | ちなつ さん が 貸[か]しました=貸す 。 | そうた さん が 貸[か]しました=貸す 。
@@ -165,5 +178,5 @@ nagisa 236 puzzled wear=uniform hat=driver
 ? 火曜日[かようび] 、 猫[ねこ] は どこ で 降[お]りました=降りる か 。 | 学校[がっこう] の 前[まえ] で 降[お]りました=降りる 。 | 病院[びょういん] の 前[まえ] で 降[お]りました=降りる 。 | 駅[えき] の 前[まえ] で 降[お]りました=降りる 。
 = notebook | Monday was the hospital, and Tuesday was the school. She gets on at the station. | Where did the cat get off on Tuesday?
 ^ 月曜日[げつようび] は 病院[びょういん] 、 火曜日[かようび] は 学校[がっこう] です 。
-~ 猫は、耳がいい says something about a cat's ears. んです explains, or asks for a reason. どちら asks which one.
-^ 「 猫[ねこ] は 、 耳[みみ] が いい 」 、 「 降[お]りる んです 」 、 「 どちら です か 」 。
+~ 猫は、耳がいい says something about a cat's ears. んです explains, or asks for a reason. どちら asks which of two.
+^ 「 猫[ねこ] は 、 耳[みみ] が いい 」 、 「 降[お]りる んです 」 、 「 どちら が 、 降[お]りる んです か 」 。
