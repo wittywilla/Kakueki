@@ -6,7 +6,7 @@
 @ stamp drop single #B3352B #0B6291 | 傘どろぼう | 23:55 | umbrella 50 50 150
 @ cast くまだ kumada C Kumada
 @ cast 森 boss U Mori
-@ cast 中村 gran n Nakamura
+@ cast 中村 gran Q Nakamura
 @ cast 田所 clerk P Tadokoro
 @ cast 運転士 mei T The driver
 @ cast ミミ mimi G Mimi
