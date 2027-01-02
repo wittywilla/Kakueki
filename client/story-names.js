@@ -10,10 +10,12 @@ export const ARMS = w('down hip up wave out hold front cam ear cheek chin head b
 export const WEAR = w('work coat apron yukata scarf blanket overcoat uniform').concat(NEW_WEAR), HATS = w('sun flat rail news ears').concat(NEW_HATS);
 export const VIEWS = w('wide mid close');
 export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield n4store');
+BACKGROUNDS.push(...w('xn2stop xn2branch xn2hill xn2coast xn2arcade xn2meeting xn2lakebed xn2dam xn2lake xn2lakenight xn2town xn2square xn2cellar xn2callsplit')); // the new N2 series
 BACKGROUNDS.push(...w('n5longago n5river n5midriver'));
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
 // Sounds made from recordings in the shared sound library. Loops play in the background, with * noise.
 export const RECORDED = w('door-slide door-open door-close knock footsteps running train-pass train-brake thunder phone-buzz phone-ring keyboard paper page-turn stamp-thud dishes pour kettle cloth umbrella-open splash clock-tick camera-shutter whoosh pop boing slide-up slide-down drum-roll rimshot sad-sting record-scratch sparkle thump crash robot-beep applause laugh cat-meow heartbeat snap pick-up put-down write stamp-gold points plastic-bag coin-drop machine-button vending coffee-machine printer lift-ding register scan receipt door-auto doorbell keys clock-strike switch-on switch-off slurp munch fry water-tap water-drops bath-bucket school-bell crossing crosswalk temple-bell shrine-bell clap-twice offering taiko festival-flute fireworks wind-chime bamboo bike-bell car-pass plane cabin-ding ferry-horn train-toy char-hello char-happy char-surprised char-puzzled char-giggle char-aww char-sleepy char-nod purr box label-peel spin rattle whistle clack wood-tap squeak cricket koto shamisen flute music-box ding');
+RECORDED.push(...w('bus-go bus-door tram-bell kitchen-chop gong trash-can trash-bag trash-paper washing-machine microwave')); // the new N2 series
 RECORDED.push(...w('lullaby lullaby-new lullaby-end')); // the N3 series' song
 export const LOOPS = w('rain heavy-rain birds wind waves train-ride crickets cicadas crowd office cafe stream kitchen festival bus-ride cabin');
 export const SOUNDS = w('door doors beep drop lift coin till tap already good jingle oops leave arrive melody steam sale snooze win near miss pick place pair pass arrived terminus').concat(RECORDED);
@@ -45,6 +47,7 @@ export const PROPS = w(`
   n5page3 n5page3oil n5page4 n5last3 n5last4 n5croquette n5half n5halves n5coins n5rock n5paper n5stall n5oilystamp n5kids n5boat n5farboat n5over n5farover n5box n5boxopen n5eyes
   n4seven n4resume n4marks n4poster n4wet n4paint n4stripes n4radio
 `);
+PROPS.push(...w('xn2goat xn2goatr xn2goatface xn2sealed xn2sealedbit xn2order xn2plate xn2request xn2rules xn2hay xn2lunch xn2fence xn2bento xn2bagenv xn2fridge xn2van xn2ballotbox xn2vote xn2votes xn2tally xn2tally15 xn2croquette xn2tofu xn2fish xn2hairwax xn2alarm xn2posters xn2housea xn2houseb xn2dry xn2siren xn2glow xn2step xn2contract xn2contractm xn2buswall xn2flag xn2broom xn2busopen xn2busshut xn2stoppole xn2speech xn2tel xn2telring xn2tel4 xn2tel4ring xn2handset xn2handset4 xn2duck xn2cooker xn2kettle xn2tune')); // the new N2 series
 export const HELD = w(`
   box key mop phone umbrella cake camera clock photo pudding onigiri jug bill paper blank book club fork spoon bag suitcase plant lantern daruma bonsai trash bird crow roomba scales robot sign
   fish ramen rice bento soup tea apple ball guitar mic ticket pen medicine thermometer map letter gift trophy shoes hat sock kettle pan knife tofu tomato egg bread icecream watermelon scroll
@@ -57,5 +60,6 @@ export const HELD = w(`
   n5pad n5fishbook n5croquette n5half n5coins
   n4resume n4radio n4paint
 `);
+HELD.push(...w('xn2sealed xn2sealedbit xn2order xn2bagenv xn2croquette xn2tofu xn2fish xn2hairwax xn2alarm xn2dry xn2contract xn2contractm xn2flag xn2broom xn2speech xn2handset xn2handset4 xn2duck')); // the new N2 series
 // Limits, so that one file can't slow down everyone who opens it.
 export const MAX = { file: 300000, line: 700, stories: 60, scenes: 90, steps: 400, lines: 320, figures: 8, props: 24, asks: 14, cast: 24, words: 300, options: 4, choices: 4, title: 80, text: 200, english: 320, note: 500, wait: 10, problems: 50 };
