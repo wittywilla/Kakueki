@@ -87,3 +87,8 @@
 @ theme the-recipe-nobody-wrote-down
 @ season 1 8 | 人[ひと] に よる | It Depends on the Person
 @ about Grandfather's best sweet was never written down. Everybody who ate it remembers it perfectly, and no two of them agree.
+## the-weather-forecasters-lie | N2 | 予報士[よほうし] の 嘘[うそ] | The Weather Forecaster's Lie
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-weather-forecasters-lie
+@ season 1 8 | 本番[ほんばん] | On the Air
+@ about The most trusted forecaster in town says it'll rain, and knows that it won't. The festival is called off. Nobody can work out why anybody would want that.
