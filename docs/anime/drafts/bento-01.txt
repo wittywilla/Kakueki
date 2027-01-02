@@ -150,9 +150,9 @@ kuroda sad
 黒田> わたし は 、 ここ の 二年生[にねんせい] でした=です 。 | {わたし I} {でした was} in {二年生 second grade} {ここ here}.
 青木> ここ の ？ | {ここ Here}?
 [xn5office wide] Kuroda points at the big green blackboard on the wall.
-+ xn5desk 110 196 90
-kuroda 290 plain up,down hold=xn5obkuroda,r
-aoki 110 puzzled
++ xn5desk 76 196 90
+kuroda 232 plain up,down hold=xn5obkuroda,r
+aoki 76 puzzled
 黒田> ここ は 、 学校[がっこう] でした=です 。 | This used to be a {学校 school}.
 * wait .6
 aoki shock
@@ -166,7 +166,7 @@ aoki shock
 * wait .8
 [xn5office mid] Aoki gives Kuroda the note. She reads it slowly.
 aoki 90 plain
-kuroda 246 plain hold=xn5obslip,l
+kuroda 246 plain hold,down hold=xn5obslip,l,150
 黒田> 「 一人[ひとり] で 食[た]べない=食べる で ください 。 」 | "{食べない+で#2+ください Please don't eat} {一人+で alone}."
 * wait 1
 aoki sweat
@@ -186,7 +186,7 @@ kuroda puzzled
 + xn5stool 220 196 100 back
 + xn5desk 170 196 96
 + xn5obkuroda 170 156 90
-aoki 110 plain pose=sit
+aoki 124 plain pose=sit
 kuroda 230 eat pose=sit hold,bite hold=chopsticks,r
 * sound munch
 * wait 1.2
@@ -197,7 +197,7 @@ kuroda cry
 黒田> わたし は 、 甘[あま]い 卵焼[たまごや]き が 、 一番[いちばん] 好[す]き でした=です 。 | {わたし I} liked {甘い sweet} {卵焼き rolled egg} {一番 best} of all.
 aoki happy
 * wait .6
-goro 300 love from=right by=walk in=1
+goro 40 love from=left by=walk in=1
 西村> わたし も 食[た]べたい=食べる です ！ | {わたし I} {食べたい want some}, {も too}!
 kuroda angry
 黒田> だめ です 。 | {だめ No}.
@@ -256,9 +256,9 @@ kuroda sad
 &= next | ごろう | Goro
 [xn5office wide] Nishimura holds a blue lunchbox over his head, and dances. Kuroda and Aoki stare at him.
 * noise none
-goro 170 love up,up hold=xn5obgoro,r
-aoki 60 shock
-kuroda 280 shock
+goro 140 love up,up hold=xn5obgoro,r
+aoki 46 shock
+kuroda 236 shock
 西村> わたし の です ！ わたし の 名前[なまえ] です ！ | {です It's} {わたし#2+の#2 mine}! {です#2 That's} {わたし+の my} {名前 name}!
 ? 黄色[きいろ]い お弁当箱[べんとうばこ] は 、 だれ の です か 。 | 黒田[くろだ] さん の です 。 | 青木[あおき] さん の です 。 | 西村[にしむら] さん の です 。
 = note | The lid says くろだ in a child's letters. Kuroda had it in second grade, in this very building. | Whose is the yellow lunchbox?

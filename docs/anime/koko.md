@@ -33,7 +33,7 @@ N5, step 1, for somebody who has just learned kana. **This page gives away every
 
 **Facts**
 
-- The living room: a window on the left, Gen's photo in the middle, a round clock to its right, and a cupboard on the right with an old green telephone on it. The floor is wood, so people wear slippers.
+- The living room: a window on the left, Gen's photo in the middle, a round clock to its right that always shows the scene's time, and a cupboard on the right with an old green telephone on it. The floor is wood, so people wear slippers.
 - Gran's teacup is red, and Gen's is blue. Tea is at three.
 - Gen had Koko repaired, and died before it was ready. The repair shop's paper says "Repair", "Name: Gen", "Item: robot".
 - Koko is about as high as a cat, with a green leaf on its head and a pink heart on its chest. The heart has a keyhole and three small lights. One is lit from the end of episode 4.
@@ -46,6 +46,7 @@ N5, step 1, for somebody who has just learned kana. **This page gives away every
 **Lines nobody has checked yet** (no native speaker has read these)
 
 - Ep. 1: お名前は？ from Daichi to a robot. ここ、ここ while patting a cushion. 名前です as the near miss. はい、箱です on the telephone.
+- Ep. 2, added later: 「あれ」は、名前ですか. どれは、傘です as a wrong quiz answer.
 - Ep. 2: わたしも、「あれ」！ (he called her あれ, too). いつも、「あれ」.
-- Ep. 3: 鏡さん. 友達は、わたしです！ for "I'm the one who's your friend". お茶です。どうぞ。
-- Ep. 4: それです。「あれ」は、それです。 from Gen. 時計さん、ありがとう！ The paper: しゅうり, もの for "item" (a real one would say 品名).
+- Ep. 3: 鏡さん. 友達は、わたしです！ for "I'm the one who's your friend". お茶です。どうぞ。 「鏡」は、名前じゃありません. よねです as Gran's first name, said by herself.
+- Ep. 4: それです。「あれ」は、それです。 from Gen. 時計さん、ありがとう！ コップの鍵ですか. 「あれ」は、「ありがとう」ですか. The paper: しゅうり, もの for "item" (a real one would say 品名).

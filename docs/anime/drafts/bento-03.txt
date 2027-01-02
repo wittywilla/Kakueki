@@ -77,7 +77,7 @@ aoki sweat down,down
 [kitchen wide cut=wipe] The small kitchen in the office. Aoki has an egg in one hand. Nishimura and Kuroda have come to help.
 * clock 12:10
 * noise none
-aoki 110 sweat wear=apron down,hold hold=egg,r,110
+aoki 110 sweat wear=apron down,hold hold=egg,r,34
 goro 190 happy
 kuroda 272 plain
 西村> 黒田[くろだ] さん 、 料理[りょうり] は 上手[じょうず] です か 。 | {黒田 Kuroda}, {です are} you {上手 good} at {料理 cooking}?
@@ -96,7 +96,7 @@ aoki 90 puzzled wear=apron
 - near | 卵焼[たまごや]き を 作[つく]りました=作る 。 | I {作りました made} {卵焼き rolled egg}. | もう ？ ！ … どこ に あります=ある か 。 | {もう Already}?! ...{どこ Where} {あります is} it?
 - wrong | 卵[たまご] を 作[つく]りましょう=作る 。 | {作りましょう Let's make} an {卵 egg}. | … それ は 、 鳥[とり] の 仕事[しごと] です 。 | ...{です That's} a bird's {仕事 job}.
 * wait .5
-[kitchen wide] Aoki stands over the pan. Nishimura shouts advice from both sides.
+[kitchen wide] Aoki stands over the pan. Nishimura shouts advice.
 + counter 120 168 70
 + pan 120 160 90
 aoki 84 sweat wear=apron hold,hold hold=chopsticks,r
@@ -126,9 +126,9 @@ goro sweat
 [xn5office wide cut=wipe] Aoki is back in the office with the pink lunchbox, and Nishimura calls out.
 * clock 12:40
 * noise office
-aoki 100 tired hold,hold hold=xn5obsakura,both
-goro 200 happy up,down
-kuroda 290 plain
+aoki 56 tired hold,hold hold=xn5obsakura,both
+goro 148 happy up,down
+kuroda 236 plain
 西村> さくら さん ！ さくら さん は 、 どこ です か ！ | {さくら Sakura}! {どこ Where's} {さくら#2 Sakura}?!
 * wait .8
 aoki puzzled
@@ -140,10 +140,10 @@ kuroda shock
 * react kuroda surprised
 黒田> … 名前[なまえ] じゃありません 。 | ...It {じゃありません isn't} a first {名前 name}.
 * mark family
-[corridor wide] A long corridor. At the end there's a door, with a sign that says "President: Sakura". All three of them stand in front of it.
+[xn5oldhall wide] A long corridor. At the end there's a door, with a sign that says "President: Sakura". All three of them stand in front of it.
 * noise none
-+ doorway 280 176 100 back
-+ xn5bossplate 280 60 90
++ xn5bossdoor 284 178 100 back
++ xn5bossplate 284 60 90
 aoki 176 shock hold,hold hold=xn5obsakura,both
 goro 110 shock
 kuroda 44 sweat
@@ -178,13 +178,13 @@ goro 240 sweat
 青木> 一人[ひとり] 、 知[し]って=知る います=いる ね 。 | {一人 One person} knows.
 &= good | 四人[よにん] の お昼[ひる] | Lunch for Four | が marks the one who did it: わたしが作りました. It takes courage to say that about a black egg.
 ^ 「 だれ が 」 と 聞[き]きます 。 「 わたし が 」 と 答[こた]えます 。 「 を 」 は 、 作[つく]った 物[もの] です 。
-[xn5officepm wide] The president sits at a desk between Aoki and Nishimura, and eats. Everybody watches him.
+[xn5officepm wide] The president sits at a desk next to Aoki and Nishimura, and eats. Everybody watches him.
 + xn5stool 190 196 100 back
 + xn5desk 150 196 96
 + xn5obsakura 150 156 90
 sakura 200 eat pose=sit hold,bite hold=chopsticks,l
-aoki 60 sweat
-goro 296 sweat
+aoki 96 sweat
+goro 34 sweat
 * sound munch
 * wait 1.2
 sakura plain
@@ -197,10 +197,10 @@ goro love
 * react goro cheer
 &= oops | ドア の 前[まえ] で | Outside the Door | が marks the one who did it, and を marks what gets made. The president wasn't sure, so he shut the door to think about it.
 ^ 「 わたし が 作[つく]りました 」 です 。 「 わたし を 」 は 、 わたし が 卵焼[たまごや]き です ！
-[corridor wide] The door is shut. Aoki, Nishimura and Kuroda stand in front of it, and wait.
+[xn5oldhall wide] The door is shut. Aoki, Nishimura and Kuroda stand in front of it, and wait.
 * noise none
-+ doorway 280 176 100 back
-+ xn5bossplate 280 60 90
++ xn5bossdoor 284 178 100 back
++ xn5bossplate 284 60 90
 aoki 176 sad
 goro 110 sad
 kuroda 44 sad
@@ -240,7 +240,7 @@ aoki sad
 * camera in to=200 zoom=1.8 in=1.6
 * wait 1.6
 &= next | あおき | Aoki
-[xn5office wide] Aoki stares at a green lunchbox, and holds it at arm's length.
+[xn5office wide] Aoki stares at a green lunchbox, and holds it in both hands.
 * noise none
 + xn5desk 250 196 90
 aoki 130 shock hold,hold hold=xn5obaoki,both

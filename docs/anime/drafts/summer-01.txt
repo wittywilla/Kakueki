@@ -4,10 +4,14 @@
 @ subtitles on
 @ about It's the last day of the summer vacation. Four friends made a list of ten things to do, and they haven't done one. Number one is the sunrise. It's already eight o'clock.
 @ stamp sun double #E0783C #2F5FA8 | 日の出 | SUNRISE | sun 50 54 130; phone 76 74 46 ink=2
-@ cast あかり akari V Akari
-@ cast りく riku H Riku
-@ cast ゆず yuzu E Yuzu
-@ cast レオ leo Y Leo
+@ person rikusummer hair=spiky,black skin=2 age=teen top=tee,navy,yellow legs=shorts,blue shoes=white looks=masculine
+@ person akarisummer hair=ponytail,chestnut skin=2 age=teen top=polo,white,navy legs=pleats,gray shoes=brown looks=feminine
+@ person yuzusummer hair=bob,black skin=1 age=teen top=tee,cream legs=skirt,navy shoes=black glasses=round looks=feminine
+@ person leosummer hair=afro,dark skin=7 age=teen top=tee,red,white legs=shorts,navy shoes=white looks=masculine
+@ cast あかり akarisummer V Akari
+@ cast りく rikusummer H Riku
+@ cast ゆず yuzusummer E Yuzu
+@ cast レオ leosummer Y Leo
 @ cast なお - W Nao
 @ word スイカ | watermelon
 @ word 十時間[じゅうじかん] | ten hours
@@ -33,27 +37,27 @@
 [park wide] Ten to eight in the morning. Akari stands in the park with her hands on her hips. The other three are in a row in front of her, half asleep.
 * clock 7:50
 * noise cicadas
-akari 60 angry hip,hip
-riku 150 yawn
-yuzu 220 sleepy
-leo 290 yawn
+akarisummer 60 angry hip,hip
+rikusummer 150 yawn
+yuzusummer 220 sleepy
+leosummer 290 yawn
 * wait .6
 あかり> 遅[おそ]い ！ 三時間[さんじかん] 、 待[ま]った=待つ よ ！ | You're {遅い late}! I've {待った been waiting} for {三時間 three hours}!
-riku sweat
+rikusummer sweat
 りく> ごめん 。 寝[ね]て=寝る いた=いる 。 | {ごめん Sorry}. I {寝て+いた was asleep}.
-leo sweat
+leosummer sweat
 レオ> わたし も 。 | {わたし Me}, {も too}.
-yuzu puzzled
+yuzusummer puzzled
 ゆず> … 日[ひ]の出[で] は 、 何時[なんじ] だった=だ ？ | ...{何時 What time} {だった was} the {日の出 sunrise}?
-akari angry out,down
+akarisummer angry out,down
 あかり> 五時[ごじ] 十二分[じゅうにふん] ！ もう 、 終[お]わった=終わる よ ！ | {十二分 Twelve past} {五時 five}! It's {終わった over}!
-leo puzzled
+leosummer puzzled
 レオ> 太陽[たいよう] は 、 早[はや]い ね 。 | {太陽 The sun} gets up {早い early}.
 * sound sad-sting
 * wait .6
 [park mid] Akari takes a piece of paper out, and holds it up in front of her.
 * clock none
-akari 170 angry down,hold hold=xn5spage,r,150
+akarisummer 170 angry down,hold hold=xn5spage,r,150
 * sound paper
 あかり> 今日[きょう] は 、 八月三十一日[はちがつさんじゅういちにち] 。 夏休[なつやす]み は 、 あと 一日[いちにち] ！ | It's {八月三十一日 August 31}. We've got {一日 one day} of {夏休み vacation} {あと left}!
 [tabletop close] The list, close up. There are ten things to do in the summer vacation, and nothing has a ring around it.
@@ -68,74 +72,74 @@ akari 170 angry down,hold hold=xn5spage,r,150
 * mark zero
 * wait .8
 [park wide] The three of them look at their shoes. Akari looks from one to the next.
-akari 50 angry
-riku 150 sweat
-yuzu 220 sweat
-leo 290 sweat
+akarisummer 50 angry
+rikusummer 150 sweat
+yuzusummer 220 sweat
+leosummer 290 sweat
 りく> 七月[しちがつ] は 、 雨[あめ] だった=だ から … 。 | Well, it {雨 rained} in {七月 July}...
-yuzu plain
+yuzusummer plain
 ゆず> 八月[はちがつ] は 、 暑[あつ]かった=暑い から 。 | And it was {暑かった hot} in {八月 August}.
-leo smug
+leosummer smug
 レオ> 昨日[きのう] は 、 眠[ねむ]かった=眠い から 。 | And {昨日 yesterday}, I was {眠かった sleepy}.
-akari shock
+akarisummer shock
 * wait .6
-akari proud up,down
-* react akari hop
+akarisummer proud up,down
+* react akarisummer hop
 あかり> じゃあ 、 今日[きょう] 、 全部[ぜんぶ] する ！ | {じゃあ Then} we're {する doing} them {全部 all} {今日 today}!
-riku shock
-yuzu shock
-leo shock
-* react riku surprised
+rikusummer shock
+yuzusummer shock
+leosummer shock
+* react rikusummer surprised
 りく> 十個[じゅっこ] ？ ！ | All {十個 ten}?!
-yuzu plain
+yuzusummer plain
 ゆず> 一[ひと]つ 、 一時間[いちじかん] 。 … 十時間[じゅうじかん] 。 | {一時間 An hour} each. ...That's {十時間 ten hours}.
-akari happy
+akarisummer happy
 あかり> ほら 、 できる ！ | {ほら See}? We {できる can do} it!
 * titles
 % 太陽[たいよう] は 、 もう 上[うえ] だ | The Sun's Already Up
 [park mid] Akari points at the first line of the list. Riku scratches his head.
 * clock 8:00
-akari 96 plain hold,down hold=xn5spage,l,150
-riku 244 sweat
+akarisummer 96 plain hold,down hold=xn5spage,l,150
+rikusummer 244 sweat
 ?> あかり | りく は 、 日[ひ]の出[で] を 見[み]た=見る ？ | Did you {見た see} the {日の出 sunrise}, {りく Riku}? | りく
 - right | ううん 、 まだ 見[み]て=見る いない=いる 。 | {ううん No}, I {まだ still} {見て+いない haven't seen} it.
 - near | ううん 、 もう 見[み]て=見る いない=いる 。 | {ううん No}, I'm {見て+いない not watching} it {もう anymore}. | もう ？ … じゃあ 、 前[まえ] は 、 見[み]て=見る いた=いる の ？ | {もう Anymore}? ...{じゃあ So} you {見て+いた were watching} it {前 before}?
 - wrong | うん 、 今[いま] 、 見[み]て=見る いる 。 | {うん Yeah}, {見て+いる I'm watching} it {今 now}. | 今[いま] ？ ！ 太陽[たいよう] は 、 もう あそこ だ よ ！ | {今 Now}?! {太陽 The sun's} {もう all the way} {あそこ up there}!
-akari sad
+akarisummer sad
 あかり> … 明日[あした] は 、 だめ 。 明日[あした] は 、 夏休[なつやす]み じゃない 。 | ...{明日 Tomorrow's} {だめ no good}. {明日#2 Tomorrow} {じゃない isn't} {夏休み summer vacation}.
 * mark tomorrow
 * wait .8
 [park wide] Nobody speaks. Then Yuzu looks up from a book.
-akari 50 sad
-riku 130 sad
-leo 290 sad
-yuzu 216 plain hold,hold hold=book,r,70
+akarisummer 50 sad
+rikusummer 130 sad
+leosummer 290 sad
+yuzusummer 216 plain hold,hold hold=book,r,70
 * wait .8
 ゆず> … 太陽[たいよう] は 、 今[いま] 、 どこ か で 出[で]て=出る いる よ 。 | ...{太陽 The sun's} {出て+いる coming up} {どこ+か+で somewhere} {今 right now}.
-akari puzzled
+akarisummer puzzled
 あかり> え ？ | {え Huh}?
 ゆず> ここ は 、 八時[はちじ] 。 でも 、 バンコク は 、 六時[ろくじ] 。 | It's {八時 eight} {ここ here}. {でも But} in {バンコク Bangkok}, it's {六時 six}.
 * wait .8
-riku shock
-* react riku surprised
+rikusummer shock
+* react rikusummer surprised
 りく> … お姉[ねえ]ちゃん ！ | ...My {お姉ちゃん sister}!
-leo puzzled
+leosummer puzzled
 レオ> お姉[ねえ]ちゃん は 、 太陽[たいよう] じゃない よ 。 | Your {お姉ちゃん sister} {じゃない isn't} {太陽 the sun}.
-riku proud
+rikusummer proud
 りく> お姉[ねえ]ちゃん は 、 バンコク に いる ！ | My sister{いる 's} in {バンコク Bangkok}!
 ゆず> 電話[でんわ] を して=する ！ | {電話 Call} her!
-akari love
+akarisummer love
 * sound sparkle
 % もしもし 、 バンコク ？ | Hello, Bangkok?
 [park mid] Riku has the phone in his hand. Akari and Yuzu lean in from both sides.
 * clock 8:02
-riku 170 plain down,hold hold=xn5sphone,r,110
-akari 60 happy
-yuzu 280 happy
+rikusummer 170 plain down,hold hold=xn5sphone,r,110
+akarisummer 60 happy
+yuzusummer 280 happy
 * sound phone-ring
 * wait 1.2
 なお> … もしもし … 。 今[いま] 、 六時[ろくじ] だ よ … 。 | ...{もしもし Hello}...? {だ It's} {六時 six} in the morning... | phone
-riku sweat
+rikusummer sweat
 りく> お姉[ねえ]ちゃん 、 お願[ねが]い ！ 日[ひ]の出[で] が 見[み]たい=見る ！ | {お願い Please}, {お姉ちゃん Nao}! We {見たい want to see} the {日の出 sunrise}!
 あかり> おはよう ございます ！ あかり です ！ | {おはよう+ございます Good morning}! {です It's} {あかり Akari}!
 なお> … 日[ひ]の出[で] ？ | ...The {日の出 sunrise}? | phone
@@ -179,21 +183,21 @@ riku sweat
 * wait 1
 [park wide] They all look at each other. Akari looks at the ground.
 * noise none
-akari 50 plain hold=xn5spage,r,110
-riku 140 puzzled
-yuzu 214 puzzled
-leo 290 puzzled
+akarisummer 50 plain hold=xn5spage,r,110
+rikusummer 140 puzzled
+yuzusummer 214 puzzled
+leosummer 290 puzzled
 りく> だれ が 書[か]いた=書く ？ わたし じゃない よ 。 | {だれ Who} {書いた wrote} that? It {じゃない wasn't} {わたし me}.
 レオ> わたし も 、 書[か]いて=書く いない=いる 。 | {わたし I} {書いて+いない didn't write} it, {も either}.
 りく> 緑[みどり] の ペン … 。 あかり の ペン は 、 緑[みどり] だ よ ね 。 | A {緑 green} {ペン pen}... {あかり Akari}, isn't yours {緑#2 green}?
 * wait .8
-akari sweat
+akarisummer sweat
 * wait .6
-akari happy hold=none
+akarisummer happy hold=none
 あかり> … さあ 、 二番[にばん] ！ 行[い]こう=行く ！ | ...{さあ Come on}, {二番 number two}! {行こう Let's go}!
-akari offL by=run in=.8
+akarisummer offL by=run in=.8
 * wait .6
-yuzu plain
+yuzusummer plain
 ゆず> … 。 | ...
 * mark hurry
 * wait 1.2
@@ -202,7 +206,7 @@ yuzu plain
 * noise none
 + xn5sslide 190 192 90
 + xn5snoodle 276 150 120
-leo 312 shock
+leosummer 312 shock
 レオ> 速[はや]い ！ 速[はや]い よ ！ | It's too {速い fast}! It's too {速い#2 fast}!
 ? 四人[よにん] は 、 夏休[なつやす]み の 十個[じゅっこ] を 、 いくつ しました=する か 。 今日[きょう] の 朝[あさ] の こと です 。 | ゼロ です 。 | 一[ひと]つ です 。 | 十個[じゅっこ] です 。
 = zero | Yuzu says ゼロ. It rained, it was hot, and Leo was sleepy. That's why they have to do it all today. | This morning, how many of the ten had they done?

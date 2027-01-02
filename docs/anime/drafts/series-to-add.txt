@@ -10,3 +10,8 @@
 @ season 1 8 | 十番[じゅうばん] | Number Ten
 @ about Four friends made a list of ten things to do this summer, and did none of them. It's August 31. And one of the four has something to say before tomorrow.
 
+## mikes-lunch | N5 | ミケ の 昼[ひる]ごはん | Mike's Lunch
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme mikes-lunch
+@ season 1 8 | だれ の 昼[ひる]ごはん ？ | Whose Lunch?
+@ about Every day at noon, Mike buys one fish with one coin. And every day, Mike's stomach growls all the way home. So who's eating the fish?

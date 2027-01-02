@@ -4,10 +4,14 @@
 @ subtitles on
 @ about The sea is two hours away by train, and the four of them have 640 yen. Then Yuzu reads the name of a street that they've walked past all their lives.
 @ stamp drop double #2F7FC0 #E0783C | 海が見えた | I SEE THE SEA | waves 50 56 130; building 76 36 46 ink=2
-@ cast あかり akari V Akari
-@ cast りく riku H Riku
-@ cast ゆず yuzu E Yuzu
-@ cast レオ leo Y Leo
+@ person rikusummer hair=spiky,black skin=2 age=teen top=tee,navy,yellow legs=shorts,blue shoes=white looks=masculine
+@ person akarisummer hair=ponytail,chestnut skin=2 age=teen top=polo,white,navy legs=pleats,gray shoes=brown looks=feminine
+@ person yuzusummer hair=bob,black skin=1 age=teen top=tee,cream legs=skirt,navy shoes=black glasses=round looks=feminine
+@ person leosummer hair=afro,dark skin=7 age=teen top=tee,red,white legs=shorts,navy shoes=white looks=masculine
+@ cast あかり akarisummer V Akari
+@ cast りく rikusummer H Riku
+@ cast ゆず yuzusummer E Yuzu
+@ cast レオ leosummer Y Leo
 @ word 海見坂[うみみざか] | Sea View Slope, a street's name
 @ word センチ | centimeter
 @ word 三[さん]センチ | three centimeters
@@ -30,106 +34,106 @@
 [park wide] Noon, and very hot. Riku has a coin purse in one hand, and turns it upside down over the other. Three coins fall out.
 * clock 12:10
 * noise cicadas
-riku 110 sweat hold,hold hold=wallet,r
-akari 50 puzzled
-yuzu 220 plain
-leo 290 tired
+rikusummer 110 sweat hold,hold hold=wallet,r
+akarisummer 50 puzzled
+yuzusummer 220 plain
+leosummer 290 tired
 * sound coin-drop
 りく> 全部[ぜんぶ] で 、 六百四十円[ろっぴゃくよんじゅうえん] 。 | That's {六百四十円 640 yen} {全部 altogether}.
-akari sad
+akarisummer sad
 あかり> 海[うみ] まで 、 いくら ？ | {いくら How much} is it {まで to} {海 the sea}?
-yuzu plain
+yuzusummer plain
 ゆず> 一人[ひとり] 、 千二百円[せんにひゃくえん] 。 | {千二百円 1,200 yen} {一人 each}.
 * sound sad-sting
-leo happy
+leosummer happy
 レオ> じゃあ 、 一人[ひとり] の 、 半分[はんぶん] だけ 行[い]く ！ | {じゃあ Then} {半分 half} of {だけ one} of us can {行く go}!
-riku puzzled
+rikusummer puzzled
 りく> … どっち の 半分[はんぶん] ？ | ...{どっち Which} {半分 half}?
-yuzu plain
+yuzusummer plain
 ゆず> 歩[ある]いて=歩く 、 八時間[はちじかん] 。 | It's {八時間 eight hours} {歩いて on foot}.
-akari sad
+akarisummer sad
 あかり> … 海[うみ] は 、 遠[とお]い ね 。 | ...The sea's so {遠い far away}.
 * wait .8
 [xn5ssteps wide cut=wipe] A flight of stone steps goes up between the trees. At the bottom there's an old blue sign. Yuzu stands in front of it, and doesn't move.
-yuzu 60 plain
-akari 190 tired from=right by=walk in=1.2
-riku 262 tired from=right by=walk in=1.4
+yuzusummer 122 plain
+akarisummer 206 tired from=right by=walk in=1.2
+rikusummer 282 tired from=right by=walk in=1.4
 * wait .5
 ゆず> … ねえ 。 この 道[みち] の 名前[なまえ] 、 見[み]て=見る 。 | ...{ねえ Hey}. {見て Look at} the {名前 name} of {この this} {道 street}.
-* camera in to=60 zoom=1.8 in=.8
+* camera in to=52 zoom=1.6 in=.8
 ゆず> 「 海見坂[うみみざか] 」 。 | "{海見坂 Sea View Slope}."
 * mark sign
 * wait .8
 * camera home in=.5
-akari love
-* react akari surprised
+akarisummer love
+* react akarisummer surprised
 あかり> 海[うみ] が 見[み]える ？ ！ | You {見える can see} {海 the sea}?!
-riku shock
+rikusummer shock
 りく> 毎日[まいにち] 、 ここ を 通[とお]って=通る いる けど … 。 | {けど But} we {通って+いる walk past} {ここ here} {毎日 every day}...
 ゆず> だれ も 、 上[うえ] に 行[い]かない=行く 。 | {だれ+も Nobody} {行かない ever goes} {上 up}.
 りく> どうして ？ | {どうして Why not}?
 ゆず> 三百段[さんびゃくだん] 、 ある から 。 | {から Because} {ある there are} {三百段 three hundred steps}.
-riku dizzy
+rikusummer dizzy
 * titles
 % 三百段[さんびゃくだん] | Three Hundred Steps
 [xn5ssteps mid] Akari is already on the first step. Riku looks up at all the others.
-akari 90 happy
-riku 250 sweat
+akarisummer 90 happy
+rikusummer 250 sweat
 ?> あかり | りく 、 海[うみ] まで 、 どう やって=やる 行[い]く ？ | {りく Riku}, {どう+やって how} are we {行く getting} {まで to} {海 the sea}? | りく
 - right | … 歩[ある]いて=歩く 行[い]く 。 | ...We're {歩いて walking}.
 - near | … 歩[ある]いて=歩く 来[く]る 。 | ...It's {来る coming} here {歩いて on foot}. | 海[うみ] が ？ ！ … 足[あし] 、 ない よ ！ | {海 The sea} is?! ...It doesn't have any {足 feet}!
 - wrong | … 海[うみ] で 行[い]く 。 | ...We're {行く going} by {海 sea}. | 船[ふね] ？ … ここ は 、 坂[さか] だ よ 。 | By {船 boat}? ...This {だ is} a {坂 hill}.
-akari proud up,down
+akarisummer proud up,down
 あかり> 行[い]こう=行く ！ | {行こう Let's go}!
-[xn5ssteps wide] They climb. Leo counts out loud.
+[xn5ssteps wide] Halfway up, with just as many steps still to go. Leo counts out loud.
 * noise wind
-akari 250 happy
-yuzu 200 tired
-leo 130 tired
-riku 50 dizzy
+akarisummer 250 happy
+yuzusummer 200 tired
+leosummer 130 tired
+rikusummer 50 dizzy
 レオ> 百一[ひゃくいち] 、 百二[ひゃくに] 、 百三[ひゃくさん] … 。 | {百一 A hundred and one}, {百二 a hundred and two}, {百三 a hundred and three}...
 りく> レオ … 今[いま] 、 何時[なんじ] ？ | {レオ Leo}... {何時 what time} is it?
-leo puzzled
+leosummer puzzled
 レオ> 十二時[じゅうにじ] 四十分[よんじゅっぷん] 。 … あ 。 いくつ だった=だ ？ | {十二時 Twelve} {四十分 forty}. ...{あ Oh}. What {だった was} I on?
 * wait .6
-leo sweat
+leosummer sweat
 レオ> … 一[いち] 、 二[に] 、 三[さん] … 。 | ...{一 One}, {二 two}, {三 three}...
-riku cry
-* react riku worried
+rikusummer cry
+* react rikusummer worried
 % 海[うみ] は 、 どこ ？ | Where's the Sea?
 [xn5stop wide cut=fade] The top. There's a railing, a wide view over the town, and two tall buildings in the middle of it. All four of them are out of breath.
 * clock 12:55
 * noise wind
-akari 60 love from=left by=run in=.8
-leo 130 tired from=left by=walk in=1
-yuzu 262 tired from=left by=walk in=1.2
-riku 316 dizzy from=left by=walk in=1.4
+akarisummer 60 love from=left by=run in=.8
+leosummer 130 tired from=left by=walk in=1
+yuzusummer 262 tired from=left by=walk in=1.2
+rikusummer 316 dizzy from=left by=walk in=1.4
 あかり> 着[つ]いた=着く ！ 海[うみ] は ？ | We {着いた made it}! Where's {海 the sea}?
 りく> … 水[みず] … 水[みず] … 。 | ...{水 Water}... {水#2 water}...
 * wait 1
-akari puzzled
+akarisummer puzzled
 あかり> … 海[うみ] は ？ | ...Where is it?
 * wait .8
-leo sad
+leosummer sad
 レオ> ビル しか 、 ない 。 | There's {しか nothing but} {ビル buildings}.
 りく> この 道[みち] の 名前[なまえ] は 、 古[ふる]い から … 。 | Well, it's an {古い old} {名前 name}...
 りく> 昔[むかし] は 、 ビル が なかった=ない 。 | There {なかった weren't} any {ビル buildings} {昔 back then}.
-akari sad
+akarisummer sad
 * sound char-aww
 * wait 1
-[xn5stop mid] Yuzu takes off a pair of glasses, wipes them, and puts them back on.
-yuzu 240 plain
-riku 90 tired
+[xn5stop mid] Yuzu looks out between the two tall buildings for a long time.
+yuzusummer 240 plain
+rikusummer 90 tired
 * wait .6
 ゆず> … 見[み]えた=見える 。 | ...{見えた I see} it.
-riku shock
+rikusummer shock
 ?> りく | えっ ？ ！ 海[うみ] は 、 どこ ？ | {えっ What}?! {どこ Where's} {海 the sea}? | ゆず
 - right | ビル と ビル の 間[あいだ] 。 | {間 Between} the two {ビル buildings}.
 - near | ビル と ビル の 上[うえ] 。 | {上 Above} the two {ビル buildings}. | 上[うえ] ？ … それ は 、 空[そら] だ よ 。 | {上 Above} them? ...{だ That's} the {空 sky}.
 - wrong | ビル の 中[なか] 。 | {中 Inside} the {ビル building}. | 中[なか] ？ ！ … みんな 、 泳[およ]いで=泳ぐ いる の ？ | {中 Inside}?! ...So is {みんな everybody} {泳いで+いる swimming}?
 &= before
 [park mid] Akari said something into the phone that the others weren't supposed to hear. Yuzu heard it.
-akari 200 sad ear,down hold=phone,l,90
+akarisummer 200 sad ear,down hold=phone,l,90
 あかり> … まだ 、 言[い]って=言う いない=いる 。 | ...I {言って+いない haven't told} them {まだ yet}. | whisper
 &= good | ビル と ビル の 間[あいだ] | Between Two Buildings | AとBの間 is "between A and B". Three centimeters of sea is still the sea.
 ^ 「 ビル と ビル の 間[あいだ] 」 に 、 海[うみ] が あります 。 小[ちい]さい です が 、 海[うみ] です 。
@@ -144,53 +148,53 @@ akari 200 sad ear,down hold=phone,l,90
 &= oops | 青[あお]い 屋根[やね] | The Blue Roof | AとBの間 is "between A and B". Above them is only the sky, so it took the others a while to find it.
 ^ 「 間[あいだ] 」 は 、 二[ふた]つ の 物[もの] の 中[なか] です 。 「 上[うえ] 」 は 、 空[そら] です 。
 [xn5stop wide] Akari, Riku and Leo stand in a row, and wave at the wrong side of the town. Yuzu stands behind them.
-akari 50 love up,up
-riku 120 love up,up
-leo 190 love up,up
-yuzu 290 plain
+akarisummer 50 love up,up
+rikusummer 120 love up,up
+leosummer 190 love up,up
+yuzusummer 290 plain
 あかり> 海[うみ] ！ 青[あお]い ！ | {海 The sea}! It's so {青い blue}!
 * wait .8
 ゆず> … それ は 、 屋根[やね] 。 | ...That's a {屋根 roof}.
 * wait .6
-riku sweat
+rikusummer sweat
 ゆず> こっち 。 | {こっち Over here}.
 &= always
 % 来年[らいねん] も | Next Year, Too
 [xn5stop wide cut=fade] A little later. They all lean on the railing, and nobody wants to leave.
 * noise waves
-akari 60 plain
-riku 130 happy
-yuzu 250 happy
-leo 310 happy
+akarisummer 60 plain
+rikusummer 130 happy
+yuzusummer 250 happy
+leosummer 310 happy
 あかり> … ここ 、 好[す]き 。 | ...I {好き like} it {ここ here}.
 りく> うん 。 来年[らいねん] も 、 来[こ]よう=来る 。 | {うん Yeah}. {来よう Let's come} {も again} {来年 next year}.
 レオ> 来年[らいねん] は 、 お弁当[べんとう] も ！ | And {来年 next year}, we'll bring {お弁当 lunch}!
 * wait .8
-akari sad
+akarisummer sad
 * wait .6
-akari happy
+akarisummer happy
 あかり> … うん 。 来年[らいねん] も 。 | ...{うん Yeah}. {来年 Next year}, {も too}.
 * mark nextyear
-yuzu sad
+yuzusummer sad
 * wait 1.2
 ゆず> … あかり 。 | ...{あかり Akari}.
-akari puzzled
+akarisummer puzzled
 あかり> 何[なに] ？ | {何 What}?
 * wait .8
-yuzu happy
+yuzusummer happy
 ゆず> … 何[なん] でも ない 。 きれい だ ね 。 | ...{何+でも+ない Nothing}. {だ It's} {きれい pretty}, isn't it?
-[street wide cut=wipe] On the way down, Leo has fallen behind. There's a truck in front of one of the houses, and Leo stops to look at it.
+[xn5slane wide cut=wipe] On the way down, Leo has fallen behind. There's a truck in front of one of the houses, and Leo stops to look at it.
 * clock 13:40
 * noise cicadas
 + xn5struck 236 192 110
-leo 60 puzzled from=left by=walk in=1.4
+leosummer 60 puzzled from=left by=walk in=1.4
 * wait .8
 レオ> … 引[ひ]っ越[こ]し の トラック ？ | ...A {引っ越し moving} {トラック truck}?
 レオ> だれ が 、 引[ひ]っ越[こ]す ？ | {だれ Who's} {引っ越す moving}?
 * wait .8
-leo shock
+leosummer shock
 * noise none
-* react leo surprised
+* react leosummer surprised
 * wait .6
 レオ> … ここ … あかり の 家[いえ] だ 。 | ...This {だ is}... {あかり Akari's} {家 house}.
 * mark truck
@@ -200,8 +204,8 @@ leo shock
 [park wide] Akari stands in the park with a cloth over her eyes and a stick in her hands.
 * noise none
 + xn5smelon 250 190 100
-akari 120 happy hold,hold hold=xn5sstick,both
-+ xn5sblind 122 72 76
+akarisummer 120 happy hold,hold hold=xn5sstick,both,90,38
++ xn5sblind 124 63 76
 あかり> … みんな ？ … どこ ？ | ...{みんな Everybody}? ...{どこ Where} are you?
 ? どうして 、 電車[でんしゃ] で 海[うみ] に 行[い]きません=行く か 。 | お金[かね] が ない から 。 | 電車[でんしゃ] が ない から 。 | 海[うみ] が 嫌[きら]い だ から 。
 = sign | They've got 640 yen, and it's 1,200 yen each. But this street was named for the view. | Why don't they take the train to the sea?

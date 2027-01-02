@@ -38,7 +38,7 @@ yone puzzled
 だいち> 「 名前[なまえ] ： … 」 。 | "{名前 Name}:..." | off
 [xn5livingeve mid] Daichi holds the piece of paper out to Gran.
 * light evening
-daichi 250 puzzled out,down hold=xn5slip,l,110
+daichi 292 puzzled out,down hold=xn5slip,l,110
 yone 90 shock
 ?> だいち | 名前[なまえ] は 、 だれ の 名前[なまえ] です か 。 | The {名前 name} here... {だれ+の whose} {です is} it? | おばあちゃん
 - right | げん さん の 名前[なまえ] です 。 | {です It's} {げん Gen's} {名前 name}.
@@ -48,7 +48,7 @@ yone 90 shock
 yone sad
 おばあちゃん> げん さん の … ロボット 。 | {げん Gen's}... {ロボット robot}.
 * wait 1
-daichi 262 puzzled down,down hold=none
+daichi 292 puzzled down,down hold=none
 mame 170 happy from=right by=run in=.8
 ココ> はい ！ げん さん の ロボット です ！ | {はい Yes}! {です I'm} {げん Gen's} {ロボット robot}!
 * wait .6

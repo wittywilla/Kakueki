@@ -76,7 +76,8 @@ aoki shock
 goro 70 sweat hold=xn5obgoro,both from=left by=run in=.8
 goro 190 sweat by=run in=1
 * wait .4
-goro 190 sad pose=sit g=186 hold,hold hold=xn5obgoro,both
+goro 190 sad pose=sit g=186 down,down hold=none
++ xn5obgoro 172 150 80
 * sound char-aww
 * wait .8
 西村> … どう します=する か 。 | ...What {します do} I do?
@@ -91,7 +92,8 @@ aoki 90 plain
 * wait .5
 [xn5stairs wide] The stairs. Nishimura sits with the lunchbox, and the cleaner is there with her bucket. Aoki comes up.
 * noise none
-goro 210 sad pose=sit g=186 hold,hold hold=xn5obgoro,both
+goro 210 sad pose=sit g=186
++ xn5obgoro 192 150 80
 hanae 300 happy gloves=1 hold=xn5bucket,l
 aoki 90 plain from=left by=walk in=1.2
 青木> 西村[にしむら] さん 。 一人[ひとり] です か 。 | {西村 Nishimura}. {です Are} you {一人 on your own}?
@@ -118,7 +120,7 @@ hanae offR by=walk in=1.4
 西村> はい … 。 とても 、 大[おお]きい です … 。 | {はい Yes}... {です It's} {とても very} {大きい big}... | off
 * wait .8
 % 梅干[うめぼ]し | The Plum
-[xn5stairs mid] Nishimura holds the lunchbox as far away as he can, in both hands. Aoki looks into it.
+[xn5stairs mid] Nishimura holds the lunchbox in both hands, and can't smile. Aoki looks at it.
 goro 110 sad hold,hold hold=xn5obgoro,both
 aoki 244 plain
 西村> わたし は 、 梅干[うめぼ]し が 嫌[きら]い です 。 すっぱい です から 。 | {わたし I} {嫌い hate} {梅干し pickled plums}. {です They're} so {すっぱい sour}.
@@ -140,7 +142,8 @@ aoki 110 happy
 &= good | 取[と]りかえっこ | A Fair Trade | 食べたことがあります says you've done it before. Nishimura has found somebody who isn't afraid of a plum.
 ^ 「 食[た]べた こと が あります 」 は 、 前[まえ] に 食[た]べました=食べる 、 です 。 今[いま] は 、 「 食[た]べて=食べる います 」 です 。
 [xn5stairs wide] Nishimura and Aoki sit side by side on the stairs, and both look very happy.
-goro 120 love pose=sit g=186 hold,hold hold=xn5obgoro,both
+goro 120 love pose=sit g=186
++ xn5obgoro 142 150 80
 aoki 226 eat pose=sit g=186 hold,bite hold=chopsticks,r
 青木> 梅干[うめぼ]し は 、 わたし が 食[た]べます=食べる 。 | {食べます I'll eat} the {梅干し plum}.
 西村> じゃあ 、 卵焼[たまごや]き を どうぞ ！ | {じゃあ Then} {どうぞ have} the {卵焼き rolled egg}, too!
@@ -155,9 +158,9 @@ goro laugh
 ^ 「 食[た]べて=食べる います 」 は 、 今[いま] です 。 「 食[た]べた こと が あります 」 は 、 前[まえ] の こと です 。
 [xn5office wide] Nishimura stands by the plant in the office, and looks left and right. He has something behind his back.
 * noise office
-+ plant 200 190 120
++ plant 92 170 100 back
 goro 150 smug
-kuroda 292 plain
+kuroda 232 plain
 西村> … どうぞ 。 | ...{どうぞ Here you are}. | whisper
 * sound put-down
 * wait 1
