@@ -2,19 +2,19 @@
 @ わけがない|There's just no way…
 Add わけがない to the plain form. な-adjectives take な, and nouns take の or な. You're ruling the idea out completely because of what you know, so it's stronger and more emotional than はずがない. In casual speech people often drop the が and just say わけない. Don't mix it up with わけではない, which only softens what you're saying ("it's not that…").
 - あんな に 練習[れんしゅう] した の だ から 、 負[ま]ける {わけ が ない} 。|After all that practice, there's no way we'll lose.|こと に なる,おそれ が ある,よう に する
-- まだ 三歳[さんさい] の 子[こ] に 、 この 本[ほん] が 読[よ]める {わけ が ない} 。|There's no way a three-year-old could read this book.|に 違[ちが]いない,に 決[き]まって いる,かも しれない
+- まだ 三歳[さんさい] の 子[こ] に 、 この 本[ほん] が 読[よ]める {わけ が ない} 。|There's no way a three-year-old could read this book.|ほか ない,一方[いっぽう] だ,こと に する
 @ に決まっている|Is bound to, obviously
 This goes straight after the plain form or a noun. It's how you say "well, of course it is!" when you feel sure, even if you can't prove it. It's chatty and can come across as pushy, so switch to に違いない or と思われます when you're writing or talking to your boss.
-- 一人[ひとり] で 全部[ぜんぶ] 食[た]べたら 、 お腹[なか] を 壊[こわ]す {に 決[き]まって いる} 。|If you eat all that by yourself, you're bound to get a tummy ache.|わけ が ない,はず が ない,こと は ない
-- こんな いたずら を する の は 、 弟[おとうと] {に 決[き]まって いる} 。|A prank like this? It's obviously my little brother.|に 限[かぎ]らない,に 先立[さきだ]つ,に 応[おう]じる
+- 一人[ひとり] で 全部[ぜんぶ] 食[た]べたら 、 お腹[なか] を 壊[こわ]す {に 決[き]まって いる} 。|If you eat all that by yourself, you're bound to get a stomachache.|つつ ある,まで も ない,きり だ
+- こんな いたずら を する の は 、 弟[おとうと] {に 決[き]まって いる} 。|A prank like this? It's obviously my little brother.|に わたる,に 先立[さきだ]つ,に 応[おう]じる
 @ に相違ない|Must be, without a doubt (formal)
 This means the same as に違いない, but it's stiff and belongs in writing. You'll meet it in reports, essays and detective novels. Say it over dinner and you'll sound like you're giving a police statement.
-- 現場[げんば] の 状況[じょうきょう] から 見[み]て 、 犯人[はんにん] は 窓[まど] から 入[はい]った {に 相違[そうい] ない} 。|From the look of the scene, the culprit must have got in through the window.|に 限[かぎ]る,に かかわらない,つつ ある
-- これ は 百年[ひゃくねん] 以上[いじょう] 前[まえ] に 書[か]かれた 手紙[てがみ] {に 相違[そうい] ない} 。|There's no doubt that this letter was written over a hundred years ago.|に 応[おう]じない,に 沿[そ]わない,に 限[かぎ]らせない
+- 現場[げんば] の 状況[じょうきょう] から 見[み]て 、 犯人[はんにん] は 窓[まど] から 入[はい]った {に 相違[そうい] ない} 。|From the look of the scene, the culprit must have gotten in through the window.|に 限[かぎ]る,に かかわらない,つつ ある
+- これ は 百年[ひゃくねん] 以上[いじょう] 前[まえ] に 書[か]かれた 手紙[てがみ] {に 相違[そうい] ない} 。|There's no doubt that this letter was written over a hundred years ago.|で は いられない,に 先立[さきだ]つ,の 一方[いっぽう] だ
 @ ほかない|There's nothing for it but to
 Use the dictionary form + ほかない (or ほかはない). You'll also see よりほかない, and in everyday speech it's usually しかない. You've run out of options, so you accept the one that's left. ざるを得ない is a bit different, because there something is pushing you into it against your will.
-- 終電[しゅうでん] が 行[い]って しまった の で 、 歩[ある]いて 帰[かえ]る {ほか ない} 。|I've missed the last train, so I'll just have to walk home.|こと は ない,まで も ない,はず が ない
-- 誰[だれ] も 手伝[てつだ]って くれない なら 、 自分[じぶん] で やる {ほか ない} 。|If nobody's going to help, I'll just have to do it myself.|わけ が ない,もの で は ない,おそれ が ない
+- 終電[しゅうでん] が 行[い]って しまった の で 、 歩[ある]いて 帰[かえ]る {ほか ない} 。|I've missed the last train, so I'll just have to walk home.|こと は ない,まで も ない,一方[いっぽう] だ
+- 誰[だれ] も 手伝[てつだ]って くれない なら 、 自分[じぶん] で やる {ほか ない} 。|If nobody's going to help, I'll just have to do it myself.|一方[いっぽう] だ,つつ ある,ばかり だった
 @ ないことはない|It's not impossible; I can, but…
 Add ことはない to the ない-form. The two negatives cancel out into a hesitant "well, yes, I suppose", and the "but…" usually follows with が or けど. Watch out for the dictionary form + ことはない, which means "there's no need to".
 - 納豆[なっとう] は {食[た]べられない こと は ない} が 、 好[す]き で は ない 。|I can eat natto if I have to, but I don't like it.|食[た]べた 次第[しだい] だ,食[た]べる きり だ,食[た]べて たまらない
@@ -25,7 +25,7 @@ Swap ない for ずにはいられない (する becomes せずには). When you
 - この 小説[しょうせつ] は 、 一度[いちど] 読[よ]み 始[はじ]める と 、 最後[さいご] まで {読[よ]まず に は いられない} 。|Once you start this novel, you can't put it down until the end.|読[よ]んで たまらない,読[よ]み 次第[しだい] だ,読[よ]む おそれ だ
 @ に限る|Nothing beats…
 Put it after a noun, the dictionary form or the ない-form, usually with なら, は or たら earlier in the sentence. It's a cheerful way to say "this is the best, if you ask me". Because it's your own opinion, don't use it for plain facts.
-- 暑[あつ]い 日[ひ] は 、 冷[つめ]たい ビール {に 限[かぎ]る} 。|On a hot day, nothing beats a cold beer.|に すぎる,に 反[はん]する,に わたる
+- 暑[あつ]い 日[ひ] は 、 冷[つめ]たい 麦茶[むぎちゃ] {に 限[かぎ]る} 。|On a hot day, nothing beats cold barley tea.|に すぎる,に 反[はん]する,に わたる
 - 疲[つか]れた とき は 、 早[はや]く 寝[ね]る {に 限[かぎ]る} 。|When you're tired, nothing beats an early night.|に 加[くわ]える,に 基[もと]づく,に 伴[ともな]う
 @ に限り|Only for, only on
 You'll see this after nouns on notices, coupons and lists of rules, where a special exception is being made for one group or one day. It's formal. If you're just talking to someone, だけ is all you need.
@@ -37,7 +37,7 @@ This has two uses, and both carry a lot of feeling. One is for rotten luck, when
 - あの 真面目[まじめ]な 人[ひと] {に 限[かぎ]って} 、 嘘[うそ] を つく はず が ない 。|She's so honest. She's the last person who'd tell a lie.|に 先立[さきだ]って,に 沿[そ]って,に わたって
 @ に限らず|Not only… but also
 Put this after a noun to say that it's not just this one, and expect も to follow. It's slightly more formal than だけでなく.
-- この 店[みせ] は 週末[しゅうまつ] {に 限[かぎ]らず} 、 平日[へいじつ] も 混[こ]んで いる 。|This place is packed on weekdays too, not just at weekends.|に 限[かぎ]り,に つれて,に 基[もと]づき
+- この 店[みせ] は 週末[しゅうまつ] {に 限[かぎ]らず} 、 平日[へいじつ] も 混[こ]んで いる 。|This place is packed on weekdays too, not just on weekends.|に 限[かぎ]り,に つれて,に 基[もと]づき
 - 若[わか]い 人[ひと] {に 限[かぎ]らず} 、 お年寄[としよ]り も スマホ を 使[つか]って いる 。|It's not just young people. Older people use smartphones too.|に 先立[さきだ]ち,に わたり,に したら
 @ とは限らない|Not necessarily
 Add this to the plain form when people assume something is always true and you want to point out that it isn't. It often turns up with 必ずしも, いつも or からといって. It sounds fair and level-headed, so it works in essays as well as in conversation.
@@ -74,7 +74,7 @@ Add this to a noun or the dictionary form when one change brings another along w
 @ に反して|Contrary to
 Use this after words like 予想, 期待 and 意志, when things turn out the opposite way to what people expected or wanted. You can also use it for breaking a rule: 規則に反する. If you're just comparing two people, に対して is the one you want.
 - 予想[よそう] {に 反[はん]して} 、 試験[しけん] は とても 易[やさ]しかった 。|The exam turned out to be really easy, which nobody expected.|に わたって,に 応[おう]じて,に 伴[ともな]って
-- 親[おや] の 期待[きたい] {に 反[はん]して} 、 彼[かれ] は 大学[だいがく] を やめて しまった 。|He dropped out of university, which wasn't what his parents had hoped for.|に 応[こた]えて,に 沿[そ]って,に 基[もと]づいて
+- 親[おや] の 期待[きたい] {に 反[はん]して} 、 彼[かれ] は 大学[だいがく] を やめて しまった 。|He dropped out of college, which wasn't what his parents had hoped for.|に わたって,に つれて,に 先立[さきだ]って
 @ に加えて|In addition to
 Use this after a noun to put one more thing of the same kind on top. It's neutral to formal, and you'll hear it a lot in the news and in explanations.
 - 強[つよ]い 風[かぜ] {に 加[くわ]えて} 、 雨[あめ] も 降[ふ]って きた 。|As if the strong wind wasn't enough, now it's raining too.|に つれて,に 沿[そ]って,に 応[おう]じて
@@ -86,7 +86,7 @@ You'll find this with words like 期待, 要望 and 声援, when you give people
 @ をめぐって|Over, concerning (a dispute)
 The noun is what everyone is arguing, gossiping or going to court about, so verbs like 争う, 対立する and 議論する usually follow. It takes more than one side. If it's just you thinking about something, use について.
 - 遺産[いさん] {を めぐって} 、 兄弟[きょうだい] が 争[あらそ]って いる 。|The brothers and sisters are fighting over the inheritance.|を 込[こ]めて,を 問[と]わず,を はじめ
-- ごみ 処理場[しょりじょう] の 建設[けんせつ] {を めぐって} 、 住民[じゅうみん] の 意見[いけん] が 対立[たいりつ] した 。|The residents were divided over plans to build a waste plant.|を 抜[ぬ]き に,を 込[こ]めて,を 問[と]わず
+- ごみ 処理場[しょりじょう] の 建設[けんせつ] {を めぐって} 、 住民[じゅうみん] の 意見[いけん] が 対立[たいりつ] した 。|The residents were divided over plans to build a garbage plant.|を 抜[ぬ]き に,を 込[こ]めて,を 問[と]わず
 @ にかかわらず|Whatever (the weather, the answer…)
 Use this after a noun, or after a pair like 行く行かない. Whatever the weather, the amount or the answer, the result stays the same. It's close to を問わず. Don't confuse it with にもかかわらず, which means "despite".
 - 天候[てんこう] {に かかわらず} 、 試合[しあい] は 行[おこな]います 。|The match will go ahead whatever the weather.|に 沿[そ]って,に つれて,に かけて は
@@ -98,7 +98,7 @@ Add this to the plain form or a noun. You can also put である after な-adjec
 @ もかまわず|Without caring about
 Use a noun + もかまわず, or a whole clause + のもかまわず. Someone goes ahead without worrying about what would stop most people, like being stared at or getting soaked. It's for describing other people when they do something striking. It isn't a polite "never mind".
 - 彼女[かのじょ] は 人目[ひとめ] {も かまわず} 、 大声[おおごえ] で 泣[な]いた 。|She cried her eyes out, not caring who saw her.|に 応[こた]えて,を もと に,に 沿[そ]って
-- 服[ふく] が 汚[よご]れる の {も かまわず} 、 子供[こども] たち は 砂場[すなば] で 遊[あそ]んで いる 。|The children are playing in the sandpit and don't care if their clothes get dirty.|に 応[おう]じて,を めぐって,に 先立[さきだ]って
+- 服[ふく] が 汚[よご]れる の {も かまわず} 、 子供[こども] たち は 砂場[すなば] で 遊[あそ]んで いる 。|The children are playing in the sandbox and don't care if their clothes get dirty.|に 応[おう]じて,を めぐって,に 先立[さきだ]って
 @ はともかく|Setting aside, never mind
 Use this after a noun, with or without として, to park one issue because something else matters more. Be careful, as it can be a backhanded compliment. If you say 味はともかく about a restaurant, you're hinting that the food isn't great.
 - この 店[みせ] は 、 味[あじ] {は ともかく} 、 値段[ねだん] が 安[やす]い 。|I can't say much for the food here, but at least it's cheap.|を こめて,に ともなって,を めぐって
@@ -109,28 +109,28 @@ The first thing goes without saying, and then you add something else, usually wi
 - 地震[じしん] に 備[そな]えて 、 水[みず] {は もとより} 、 薬[くすり] も 用意[ようい] して おく べき だ 。|To be ready for an earthquake, you should have medicine as well as water, of course.|に したがって,を 抜[ぬ]き に,に かけて は
 @ を契機に|… was a turning point
 You can also say を契機にして or を契機として. Something important happens, and a new chapter starts because of it. It suits news, speeches and history books. If you're telling a friend how you got into a hobby, をきっかけに is far more natural.
-- 事故[じこ] {を 契機[けいき] に} 、 安全[あんぜん] 対策[たいさく] が 見直[みなお]された 。|The accident led to a rethink of the safety measures.|を 問[と]わず,を 抜[ぬ]き に,を 込[こ]めて
+- 事故[じこ] {を 契機[けいき] に} 、 安全[あんぜん] 対策[たいさく] が 見直[みなお]された 。|The accident led to a rethink of the safety measures.|を 問[と]わず,の くせ に,を 込[こ]めて
 - オリンピック {を 契機[けいき] と して} 、 街[まち] の 開発[かいはつ] が 進[すす]んだ 。|The Olympics were a turning point, and the city really started to develop.|を めぐって,を 込[こ]めて,を 問[と]わず
 @ をもとに|Based on, made from
 The noun is the raw material for something new, like a true story that becomes a novel or customer comments that become a product. You can add して if you like. For laws and rules, use に基づいて instead.
-- この ドラマ は 、 実際[じっさい] の 事件[じけん] {を もと に} 作[つく]られた 。|This drama is based on something that really happened.|を 問[と]わず,を 込[こ]めず,を 除[のぞ]き
+- この ドラマ は 、 実際[じっさい] の 事件[じけん] {を もと に} 作[つく]られた 。|This drama is based on something that really happened.|を 問[と]わず,を 込[こ]めて,に つれて
 - 集[あつ]めた データ {を もと に して} 、 グラフ を 作[つく]った 。|I made a graph from the data I'd collected.|を めぐって,を はじめ,を 問[と]わず
 @ を通じて|Through; throughout
 This has two meanings. It can be the person or thing that helps you hear about something or meet someone, or it can cover a whole stretch of time, as in 一年を通じて. Don't use it for trains or tools, because those take で. を通して is almost the same, but sounds a little more hands-on.
 - 友人[ゆうじん] {を 通[つう]じて} 、 妻[つま] と 知[し]り合[あ]った 。|I met my wife through a friend.|を めぐって,を 問[と]わず,を もと に
-- この 活動[かつどう] {を 通[つう]じて} 、 多[おお]く の こと を 学[まな]びました 。|I learnt so much through this activity.|を めぐって,を 問[と]わず,に 沿[そ]って
+- この 活動[かつどう] {を 通[つう]じて} 、 多[おお]く の こと を 学[まな]びました 。|I learned so much through this activity.|を めぐって,を 問[と]わず,に 沿[そ]って
 @ をはじめ|Starting with, including
 You name the best-known example and let people imagine the rest. It's formal and respectful, so speeches often open with it: 社長をはじめ、皆様. You can also say をはじめとして.
 - 京都[きょうと] に は 、 金閣寺[きんかくじ] {を はじめ} 、 有名[ゆうめい]な 寺[てら] が 多[おお]い 。|Kyoto has lots of famous temples, such as Kinkakuji.|を めぐり,を 込[こ]めて,を 問[と]わず
-- 校長[こうちょう] 先生[せんせい] {を はじめ} 、 多[おお]く の 方[かた] に お世話[せわ] に なりました 。|So many people have been kind to me, starting with the head teacher.|を めぐって,を もと に,を 込[こ]めて
+- 校長[こうちょう] 先生[せんせい] {を はじめ} 、 多[おお]く の 方[かた] に お世話[せわ] に なりました 。|So many people have been kind to me, starting with the principal.|を めぐって,を もと に,を 込[こ]めて
 @ を込めて|Filled with (a feeling)
 Use it with feelings like 愛, 心, 感謝 and 願い when you pour that feeling into something you do or make. It's perfect for cards, and 感謝を込めて is a lovely way to sign off.
-- 母[はは] に 感謝[かんしゃ] {を 込[こ]めて} 、 花[はな] を 贈[おく]った 。|I gave my mum flowers to say a big thank you.|を めぐって,を 問[と]わず,を はじめ
+- 母[はは] に 感謝[かんしゃ] {を 込[こ]めて} 、 花[はな] を 贈[おく]った 。|I gave my mom flowers to say a big thank you.|を めぐって,を 問[と]わず,を はじめ
 - 平和[へいわ] へ の 願[ねが]い {を 込[こ]めて} 、 この 歌[うた] を 作[つく]りました 。|I wrote this song as a prayer for peace.|を 問[と]わず,を 除[のぞ]いて,に かけて は
 @ を抜きにして|Without, leaving out
 Here you take away something that's normally there. At a sushi counter you can ask for わさび抜き, and when it's time to be serious you can say 冗談は抜きにして. The other forms are 抜きで and 抜きの. If は〜ない follows, it means you couldn't have done it without that person or thing.
-- 彼[かれ] の 協力[きょうりょく] {を 抜[ぬ]き に して は} 、 この 計画[けいかく] は 成功[せいこう] しなかった 。|This plan would never have worked without his help.|を はじめ と して,を 契機[けいき] と して,を 問[と]わず に
-- 冗談[じょうだん] {は 抜[ぬ]き に して} 、 そろそろ 本題[ほんだい] に 入[はい]りましょう 。|Joking aside, let's get down to business.|に かけて は,に つれて,に わたらせて
+- 彼[かれ] の 協力[きょうりょく] {を 抜[ぬ]き に して は} 、 この 計画[けいかく] は 成功[せいこう] しなかった だろう 。|This plan would never have worked without his help.|を はじめ と して,を 契機[けいき] と して,を 込[こ]めて は
+- 冗談[じょうだん] {は 抜[ぬ]き に して} 、 そろそろ 本題[ほんだい] に 入[はい]りましょう 。|Joking aside, let's get down to business.|に かけて は,に つれて,の くせ に
 @ にわたって|Over, spanning
 Use this after a length of time, an area or a number of times to show just how long or how wide something stretches. It's formal. から〜にかけて is different, as it only gives a rough start and finish.
 - 会議[かいぎ] は 五時間[ごじかん] {に わたって} 続[つづ]いた 。|The meeting dragged on for five hours.|に 応[こた]えて,に 際[さい]して,に 沿[そ]って
@@ -138,15 +138,15 @@ Use this after a length of time, an area or a number of times to show just how l
 @ にかけては|When it comes to (a skill)
 This is high praise. When it comes to this one thing, nobody's better. You can't use it for weak points, and it doesn't mean "about" in the way について does.
 - 料理[りょうり] {に かけて は} 、 彼[かれ] に かなう 者[もの] は いない 。|When it comes to cooking, nobody can match him.|に 応[こた]えて は,に つれて,に 反[はん]して は
-- 計算[けいさん] の 速[はや]さ {に かけて は} 、 誰[だれ] に も 負[ま]けない 自信[じしん] が ある 。|When it comes to doing sums quickly, I'm sure nobody can beat me.|に 沿[そ]って は,に 先立[さきだ]って は,に わたって は
+- 計算[けいさん] の 速[はや]さ {に かけて は} 、 誰[だれ] に も 負[ま]けない 自信[じしん] が ある 。|When it comes to doing math quickly, I'm sure nobody can beat me.|に 沿[そ]って は,に 先立[さきだ]って は,に わたって は
 @ からすると|Going by; from …'s point of view
 You can also say からすれば or からいうと. It gives either the clue behind your guess or the point of view you're taking. One thing to watch is that からいうと can't go straight after a person, so say 親の立場からいうと.
-- あの 様子[ようす] {から する と} 、 彼[かれ] は 何[なに] も 知[し]らない よう だ 。|From the way he's acting, I don't think he knows anything.|に した まま,を もと と,に そった まま
-- 子供[こども] {から すれ ば} 、 大人[おとな] の 話[はなし] は 退屈[たいくつ] だろう 。|Grown-ups' conversations must be so boring for children.|に つれて,に わたって,に 沿[そ]えば
+- あの 様子[ようす] {から する と} 、 彼[かれ] は 何[なに] も 知[し]らない よう だ 。|From the way he's acting, I don't think he knows anything.|に わたって,を めぐって,に 先立[さきだ]って
+- 子供[こども] {から すれ ば} 、 大人[おとな] の 話[はなし] は 退屈[たいくつ] だろう 。|Grown-ups' conversations must be so boring for children.|に つれて,に わたって,に 沿[そ]って
 @ からして|Even … shows what it's like
 You pick one small or basic thing and say that even that shows what the rest is like. It often sounds critical, as if you're saying "and that's just for starters".
 - 彼[かれ] は 礼儀[れいぎ] を 知[し]らない 。 言葉遣[ことばづか]い {から して} 失礼[しつれい] だ 。|He's got no manners. Just listen to the rude way he talks, for a start.|に 際[さい]して,を めぐって,に わたって
-- この 店[みせ] は 高級[こうきゅう] だ 。 入口[いりぐち] {から して} 普通[ふつう] の 店[みせ] と 違[ちが]う 。|This is a posh place. Even the entrance isn't like a normal shop's.|に つれて,に 応[おう]じて,を 込[こ]めて
+- この 店[みせ] は 高級[こうきゅう] だ 。 入口[いりぐち] {から して} 普通[ふつう] の 店[みせ] と 違[ちが]う 。|This is a fancy place. Even the entrance isn't like a normal shop's.|に つれて,に 応[おう]じて,を 込[こ]めて
 @ 上で|After first doing; for the purpose of
 With the た-form or noun + の, it means you do one thing properly first and then act on it. With the dictionary form, it means "when it comes to doing" or "in order to do". It sounds formal and businesslike. てから only tells you the order, but 上で says the first step really has to come first.
 - 家族[かぞく] と 相談[そうだん] した {上[うえ] で} 、 お返事[へんじ] します 。|I'll talk it over with my family and then let you know.|とたん に,ばかり に,きり で
@@ -173,7 +173,7 @@ Use the て-form + からでないと or からでなければ. You have to fini
 - 手[て] を {洗[あら]って から で なければ} 、 食[た]べて は いけません 。|You can't eat until you've washed your hands.|洗[あら]った ばかり に,洗[あら]った うえ に,洗[あら]い つつ も
 @ ないことには|Nothing can happen until…
 Add ことには to the ない-form, and finish with a negative. Nothing can get going until this one thing happens. なければ is the neutral way to say it, while ないことには really drives the point home.
-- 実際[じっさい] に {見[み]て みない こと に は} 、 いい か どう か 分[わ]からない 。|I can't tell if it's any good until I've actually seen it.|見[み]て みた うえ で,見[み]て みた おかげ で,見[み]て みる くせ に
+- 実際[じっさい] に {見[み]て みない こと に は} 、 いい か どう か 分[わ]からない 。|I can't tell if it's any good until I've actually seen it.|見[み]て みる ついで に,見[み]て みた おかげ で,見[み]て みる くせ に
 - 部長[ぶちょう] が {来[こ]ない こと に は} 、 会議[かいぎ] を 始[はじ]められない 。|We can't start the meeting until the manager gets here.|来[く]る ついで に,来[き]た うえ は,来[く]る わり に
 @ ばかりか|Not only… but even
 Put this after the plain form or a noun. The second thing goes even further than the first and takes you by surprise. It's stronger than だけでなく, and you can't follow it with an order or a request.
@@ -185,7 +185,7 @@ Add it to the plain form. な-adjectives take な, and nouns take である. One
 - 本当[ほんとう] の こと を 言[い]った {ばかり に} 、 彼[かれ] を 怒[おこ]らせて しまった 。|I made him angry just because I told the truth.|もの なら,くせ に,わり に
 @ だけに|All the more because; as you'd expect of
 Use it after the plain form or a noun. Because of what something is, the effect is bound to be bigger. You'll often see 期待していただけに, where high hopes make the disappointment even worse. だけあって looks similar, but that one is only for praise.
-- 期待[きたい] して いた {だけ に} 、 負[ま]けた と 聞[き]いて がっかり した 。|I'd got my hopes up, so I was gutted to hear we'd lost.|うち に,くせ に,うえ で
+- 期待[きたい] して いた {だけ に} 、 負[ま]けた と 聞[き]いて がっかり した 。|I'd got my hopes up, so I was crushed to hear we'd lost.|うち に,くせ に,うえ で
 - 歌手[かしゅ] {だけ に} 、 カラオケ が とても うまい 。|She's a singer, so of course she's brilliant at karaoke.|の くせ に,の わり に,どころか
 @ だけあって|As you'd expect from
 Use it after the plain form or a noun when something is every bit as good as its reputation, its price or the work behind it. It often comes with さすが. It's a compliment, so nothing bad can follow it.
@@ -193,18 +193,18 @@ Use it after the plain form or a noun when something is every bit as good as its
 - 十年[じゅうねん] も 日本[にほん] に 住[す]んで いた {だけ あって} 、 彼[かれ] は 日本語[にほんご] が 上手[じょうず] だ 。|His Japanese is good, as you'd expect after ten years of living in Japan.|わり に,くせ に,ものの
 @ だけのことはある|It's worth it; no wonder
 Use it after the plain form or a noun when something lives up to the price, the effort or the hype. It finishes the sentence, whereas だけあって joins two halves together.
-- この かばん は 丈夫[じょうぶ] だ 。 高[たか]い {だけ の こと は ある} 。|This bag's really tough. It's worth every yen.|つつ ある,まで も ない,どころ で は ない
-- 彼女[かのじょ] の 演奏[えんそう] は 素晴[すば]らしい 。 毎日[まいにち] 練習[れんしゅう] して いる {だけ の こと は ある} 。|She plays beautifully. All that daily practice has paid off.|はず が ない,おそれ が ある,わけ が ない
+- この かばん は 丈夫[じょうぶ] だ 。 高[たか]い {だけ の こと は ある} 。|This bag's really tough. It's worth every yen.|つつ ある,まで も ない,ほか ない
+- 彼女[かのじょ] の 演奏[えんそう] は 素晴[すば]らしい 。 毎日[まいにち] 練習[れんしゅう] して いる {だけ の こと は ある} 。|She plays beautifully. All that daily practice has paid off.|まで も ない,ほか ない,つつ ある
 @ どころか|Far from; let alone
 Use it after the plain form or a noun. The truth isn't just a bit different. It's the complete opposite, or goes way beyond what was said. It's lively, and you'll hear it all the time in conversation.
 - 雨[あめ] は 止[や]む {どころ か} 、 ますます 強[つよ]く なった 。|Far from stopping, the rain got heavier and heavier.|おかげ で,うえ で,以上[いじょう] は
 - 彼[かれ] は 漢字[かんじ] {どころ か} 、 ひらがな も 書[か]けない 。|He can't even write hiragana, never mind kanji.|の おかげ で,に したら,に 限[かぎ]り
 @ どころではない|Far too busy to; not the time for
 Use it after the dictionary form or a noun. You've got so much on your plate that you can't even think about it. It's the situation that's stopping you, not a lack of skill or permission.
-- 仕事[しごと] が 忙[いそが]しくて 、 旅行[りょこう] {どころ で は ない} 。|I'm far too busy with work to even think about a holiday.|に ほかならない,だけ の こと は ある,に 決[き]まって いる
+- 仕事[しごと] が 忙[いそが]しくて 、 旅行[りょこう] {どころ で は ない} 。|I'm far too busy with work to even think about a vacation.|に ほかならない,だけ の こと は ある,に 決[き]まって いる
 - 隣[となり] の 部屋[へや] が うるさくて 、 勉強[べんきょう] する {どころ で は なかった} 。|It was so noisy next door that studying was out of the question.|に 限[かぎ]った,まで も なかった,に 決[き]まって いた
 @ ところを|When you are…; although you are (polite)
-In polite set phrases like お忙しいところを, it apologises for turning up when someone's busy. It can also mark the exact moment when someone is seen, caught or rescued while doing something. It follows the plain form, or a noun + の.
+In polite set phrases like お忙しいところを, it apologizes for turning up when someone's busy. It can also mark the exact moment when someone is seen, caught or rescued while doing something. It follows the plain form, or a noun + の.
 - お忙[いそが]しい {ところ を} 、 お越[こ]し いただき ありがとう ございます 。|Thank you for coming when you're so busy.|ほか を,うえ を,わけ を
 - 泥棒[どろぼう] は 、 窓[まど] から 逃[に]げる {ところ を} 警官[けいかん] に 捕[つか]まった 。|A policeman caught the burglar climbing out of the window.|わけ を,たび を,うち を
 @ たところで|Even if (it would be no use)
@@ -214,7 +214,7 @@ Add ところで to the た-form, and follow it with a negative or a feeble resu
 @ というものだ|That's what I call…
 Use it after the plain form or a noun to give your firm verdict on what something really is or means. It's quite assertive, so go easy with people above you. It has no past or negative form, and というものではない is a separate pattern.
 - 困[こま]った とき に 助[たす]け合[あ]う の が 、 友達[ともだち] {と いう もの だ} 。|Helping each other when times are hard is what friendship's all about.|に わたる,どころ で は ない,に 基[もと]づく
-- 三日[みっか] で 全部[ぜんぶ] 覚[おぼ]えろ と は 、 無理[むり] {と いう もの だ} 。|Memorise all of it in three days? That's just asking too much.|に 沿[そ]う,に 応[おう]じる,な きり だ
+- 三日[みっか] で 全部[ぜんぶ] 覚[おぼ]えろ と は 、 無理[むり] {と いう もの だ} 。|Memorize all of it in three days? That's just asking too much.|に 沿[そ]う,に 応[おう]じる,な きり だ
 @ というものではない|It doesn't follow that
 Use it after the plain form, very often after ば〜. というものでもない works too. It gently puts right an idea that's too simple, like "the more, the better". It's much softer than わけがない.
 - 薬[くすり] は 多[おお]く 飲[の]めば いい {と いう もの で は ない} 。|Taking more medicine doesn't always mean you'll get better.|な おそれ だ,に 限[かぎ]る,ほか ない
@@ -222,7 +222,7 @@ Use it after the plain form, very often after ば〜. というものでもな�
 @ ものがある|There's something … about it
 Use it after the dictionary form of a verb or an adjective. Something moves, hurts or impresses you, and you can't quite put your finger on why. It's slightly literary, so it's great for reviews.
 - 彼[かれ] の 歌声[うたごえ] に は 、 人[ひと] の 心[こころ] を 動[うご]かす {もの が ある} 。|There's something about his singing that really moves people.|ところ だ,まで だ,べき だ
-- 親友[しんゆう] と 別[わか]れる の は 、 つらい {もの が ある} 。|There's something really painful about saying goodbye to a close friend.|つつ ある,おそれ が ある,ほか ない
+- 親友[しんゆう] と 別[わか]れる の は 、 つらい {もの が ある} 。|There's something really painful about saying goodbye to a close friend.|つつ ある,べき だ,ほか ない
 @ ものか|As if I would!; no way
 Use it after the dictionary form, and add な after な-adjectives and nouns. It's a fierce "never!", and your voice drops at the end. In conversation it's usually もんか. It sounds rough, whoever says it, and ものですか is the gentler version.
 - あんな 失礼[しつれい]な 店[みせ] に は 、 二度[にど] と 行[い]く {もの か} 。|The staff there are so rude. As if I'd ever go back!|べき だ,ほか ない,もの だ
@@ -234,7 +234,7 @@ Stick it on the end of a plain or polite sentence to say "well, because…". Fri
 @ ものなら|If only one could
 With the potential form and something like たい, it's a wish that probably won't come true. With the volitional form, it's a different pattern and a warning: do that, and there'll be trouble.
 - {帰[かえ]れる もの なら} 、 今[いま] すぐ 国[くに] に 帰[かえ]りたい 。|If only I could, I'd go home right this minute.|帰[かえ]る ものの,帰[かえ]った ばかり に,帰[かえ]る くせ に
-- 遅刻[ちこく] でも {しよう もの なら} 、 部長[ぶちょう] に ひどく 叱[しか]られる 。|If you dare turn up late, the manager will really have a go at you.|した おかげ で,する くせ に,しない うち に
+- 遅刻[ちこく] でも {しよう もの なら} 、 部長[ぶちょう] に ひどく 叱[しか]られる 。|If you dare turn up late, the manager will really chew you out.|した おかげ で,する くせ に,しない うち に
 @ ことだから|Knowing what they're like
 Say who it is, then のことだから. You both know what they're like, so you can guess what they'll do. Don't mix it up with ものだから, which is for making excuses.
 - 時間[じかん] に 正確[せいかく]な 彼女[かのじょ] の {こと だ から} 、 もう すぐ 来[く]る でしょう 。|You know how punctual she is. She'll be here any minute.|もの なら,くせ に,うえ は
@@ -257,15 +257,15 @@ Use it after the plain form to say what makes you think so, or how something got
 - 窓[まど] が 割[わ]れて いた {こと から} 、 泥棒[どろぼう] が 入[はい]った と 考[かんが]えられる 。|The window was broken, so it looks as if a burglar got in.|くせ に,もの なら,うえ は
 @ にしろ|Even if; whether … or
 Use it after the plain form or a noun. にせよ is even stiffer. It can mean "even if that's true", or you can pair it up to say "whether it's this or that". It's a more formal にしても, and some advice or a judgement often follows.
-- 忙[いそが]しかった {に しろ} 、 電話[でんわ] ぐらい できた はず だ 。|Even if you were busy, you could at least have rung me.|に つれ,に 限[かぎ]り,に 応[おう]じ
+- 忙[いそが]しかった {に しろ} 、 電話[でんわ] ぐらい できた はず だ 。|Even if you were busy, you could at least have called me.|に つれ,に 限[かぎ]り,に 応[おう]じ
 - 行[い]く に しろ 行[い]かない {に しろ} 、 早[はや]く 連絡[れんらく] して ください 。|Let me know soon, whether you're going or not.|に つれ,に 沿[そ]い,に わたり
 @ にしたら|If you put yourself in …'s shoes
 You can also say にすれば or にしてみれば. You're putting yourself in someone else's shoes and guessing how they feel, so the sentence ends with だろう or かもしれない. For your own opinion, use にとって or としては.
-- 冗談[じょうだん] の つもり でも 、 言[い]われた 人[ひと] {に したら} 不愉快[ふゆかい] だろう 。|You may have meant it as a joke, but it can't have been nice for the other person.|に 応[おう]じて,に わたって,を めぐって
+- 冗談[じょうだん] の つもり でも 、 言[い]われた 人[ひと] {に したら} 不愉快[ふゆかい] だろう 。|You may have meant it as a joke, but it can't have been nice for the other person.|に 先立[さきだ]って,に わたって,を めぐって
 - 親[おや] {に すれ ば} 、 子供[こども] は いくつ に なって も 心配[しんぱい]な もの だ 。|Parents never stop worrying about their children, however old they are.|に 際[さい]して,を 抜[ぬ]き に,に 沿[そ]って
 @ つつも|Although, even while
 Take the ます-stem and add つつも. You know you shouldn't, or you meant to do better, but you do it anyway and feel bad about it: 悪いと思いつつも. Without も, つつ can also just mean "while doing". Both are bookish, so say ながらも or のに when you're talking.
-- 体[からだ] に 悪[わる]い と {知[し]り つつ も} 、 たばこ が やめられない 。|I know it's bad for me, but I just can't give up smoking.|知[し]り 次第[しだい],知[し]った おかげ で,知[し]る ため に
+- 体[からだ] に 悪[わる]い と {知[し]り つつ も} 、 夜更[よふ]かし が やめられない 。|I know it's bad for me, but I just can't stop staying up late.|知[し]り 次第[しだい],知[し]った おかげ で,知[し]る ため に
 - 早[はや]く 返事[へんじ] を しよう と {思[おも]い つつ} 、 一週間[いっしゅうかん] も たって しまった 。|I kept meaning to reply, and now a whole week's gone by.|思[おも]う おかげ で,思[おも]い 次第[しだい],思[おも]った うえ は
 @ つつある|Is gradually …ing
 Add it to the ます-stem of a verb of change. Something is slowly changing and isn't finished yet. It's for news and essays. You can't always swap in ている, because 変わっている can mean it has already changed.
@@ -281,7 +281,7 @@ Take an adjective, drop the い or な, and add げ. So 悲しい becomes 悲し
 - 少年[しょうねん] は {得意[とくい]げ に} 、 自分[じぶん] の 作品[さくひん] を 見[み]せた 。|The boy proudly showed off what he'd made.|得意[とくい]さ に,得意[とくい]がり に,得意[とくい]な に
 @ 気味|A touch of, slightly
 Use it after the ます-stem or a noun, and read it ぎみ. There's a bit of something going on right now, and you'd rather there wasn't. Think of 風邪気味, 疲れ気味 and 太り気味. がち is different, because it's about how often something happens.
-- この 時計[とけい] は 、 最近[さいきん] {遅[おく]れ 気味[ぎみ] だ} 。|This clock's been running a bit slow lately.|遅[おく]れ がたい,遅[おく]れ 向[む]け だ,遅[おく]れ っこない
+- この 時計[とけい] は 、 最近[さいきん] {遅[おく]れ 気味[ぎみ] だ} 。|This clock's been running a bit slow lately.|遅[おく]れ がたい,遅[おく]れ 向[む]け だ,遅[おく]れ かねる
 - 最近[さいきん] 運動[うんどう] 不足[ぶそく] で 、 {太[ふと]り 気味[ぎみ] だ} 。|I haven't been getting enough exercise, and I've put on a bit of weight.|太[ふと]り がたい,太[ふと]り っこない,太[ふと]り 向[む]け だ
 @ きり|Since then, never again; only
 With the た-form and a negative, it means that was the last time, and you're still waiting. After a noun it just means "only", as in 二人きり. Friends often say っきり. て以来 only tells you when it started, but たきり adds that what you expected next never came.
@@ -290,7 +290,7 @@ With the た-form and a negative, it means that was the last time, and you're st
 @ かねる|I'm afraid I can't (polite)
 Add it to the ます-stem. You'd like to help, but in your position you can't. It's standard in customer service, where お答えしかねます is a courteous "no". Be careful with かねない. It looks like the negative, but it means "might well".
 - 申[もう]し訳[わけ] ございません が 、 その 質問[しつもん] に は お答[こた]え {し かねます} 。|I'm terribly sorry, but I'm afraid I can't answer that question.|し かねません,し つつ あります,し やすい です
-- その 意見[いけん] に は {賛成[さんせい] し かねる} ので 、 反対[はんたい] します 。|I'm afraid I can't agree with that, so I'm voting against it.|賛成[さんせい] し かねない,賛成[さんせい] し つつ ある,賛成[さんせい] せざる を 得[え]ない
+- 申[もう]し訳[わけ] ありません が 、 その ご意見[いけん] に は {賛成[さんせい] し かねます} 。|I'm sorry, but I'm afraid I can't agree with that.|賛成[さんせい] し かねません,賛成[さんせい] し つつ あります,賛成[さんせい] し 気味[ぎみ] です
 @ 得る|Can happen, be possible
 Add it to the ます-stem. You can read it うる or える, but the negative is always えない. It's a written way of saying that something is possible in theory, as in あり得る and 起こり得る. It isn't for skills, so if you mean "can swim", say 泳げる and not 泳ぎ得る.
 - どんな に 注意[ちゅうい] して も 、 事故[じこ] は {起[お]こり 得[う]る} 。|Accidents can happen, however careful you are.|起[お]こり がたい,起[お]こり っこない,起[お]こる べからず
@@ -298,10 +298,10 @@ Add it to the ます-stem. You can read it うる or える, but the negative is
 @ 末に|After much…, finally
 Use the た-form, or a noun + の, + 末に. After a long process you finally get to an answer, and it can be good or bad. It's formal and neutral, while あげく is almost always bad.
 - 何度[なんど] も 話[はな]し合[あ]った {末[すえ] に} 、 結婚[けっこん] する こと に した 。|We talked it over again and again, and in the end we decided to get married.|とたん に,もの なら,ところ を
-- 長[なが]い 議論[ぎろん] の {末[すえ] に} 、 計画[けいかく] は 中止[ちゅうし] と 決[き]まった 。|After a long debate, they decided to scrap the plan.|おそれ に,うち は,かわり に
+- 長[なが]い 議論[ぎろん] の {末[すえ] に} 、 計画[けいかく] は 中止[ちゅうし] と 決[き]まった 。|After a long debate, they decided to scrap the plan.|おそれ に,うち は,くせ に
 @ あげく|After all that, in the end (bad)
 Use the た-form, or a noun + の, + あげく, with or without に. You went through all that, and it still ended badly. You can hear how fed up the speaker is, especially with さんざん at the start. If it ended well, use 末に.
-- さんざん 迷[まよ]った {あげく} 、 何[なに] も 買[か]わず に 店[みせ] を 出[で]た 。|I dithered for ages and then left the shop without buying anything.|もの なら,ついで に,以来[いらい]
+- さんざん 迷[まよ]った {あげく} 、 何[なに] も 買[か]わず に 店[みせ] を 出[で]た 。|I dithered for ages and then left the store without buying anything.|もの なら,ついで に,以来[いらい]
 - 二時間[にじかん] も 待[ま]たされた {あげく} 、 「 今日[きょう] は 終[お]わり です 」 と 言[い]われた 。|They kept me waiting for two hours, and then said, "We're closed for the day."|もの なら,ついで に,うち に
 @ か〜ないかのうちに|No sooner than, just as
 Say the verb in the dictionary form or the た-form + か, then the same verb in the ない-form + かのうちに. The second thing starts almost before the first has finished. It's vivid, but you can still use it in conversation, unlike the literary や否や.
@@ -326,11 +326,11 @@ Put an adjective or たい into the て-form and add たまらない. The feelin
 @ てならない|Can't stop feeling
 Use it after the て-form with feelings, and with verbs that happen all by themselves, like 思える, 気がする and 思い出される. It's more formal and more private than てたまらない. It can follow wants and physical feelings too (会いたくてならない), but for those てたまらない is more common, especially in speech.
 - 息子[むすこ] の 将来[しょうらい] が {心配[しんぱい] で ならない} 。|I can't help worrying about my son's future.|心配[しんぱい] に かねない,心配[しんぱい] に 限[かぎ]る,心配[しんぱい] まで も ない
-- 彼[かれ] が 何[なに]か 隠[かく]して いる {気[き] が して ならない} 。|I can't shake off the feeling that he's hiding something.|気[き] が する もの か,気[き] が し がたい,気[き] が した きり だ
+- 彼[かれ] が 何[なに]か 隠[かく]して いる {気[き] が して ならない} 。|I can't shake off the feeling that he's hiding something.|気[き] が し 次第[しだい] だ,気[き] が し がたい,気[き] が した きり だ
 @ てまで|Even going so far as to
-Use the て-form + まで, or a noun + までして. Someone goes to extremes, and you wonder if it's really worth it. The rest of the sentence usually says no, criticises them or can't believe it.
-- 借金[しゃっきん] {して まで} 、 旅行[りょこう] に 行[い]きたい と は 思[おも]わない 。|I don't want to go travelling so badly that I'd borrow money for it.|した とたん,する 次第[しだい],した きり
-- 彼女[かのじょ] は 仕事[しごと] を {辞[や]めて まで} 、 留学[りゅうがく] する こと に した 。|She decided to study abroad, even though it meant quitting her job.|辞[や]める たび に,辞[や]め っこなく,辞[や]め がたく
+Use the て-form + まで, or a noun + までして. Someone goes to extremes, and you wonder if it's really worth it. The rest of the sentence usually says no, criticizes them or can't believe it.
+- 借金[しゃっきん] {して まで} 、 旅行[りょこう] に 行[い]きたい と は 思[おも]わない 。|I don't want to go traveling so badly that I'd borrow money for it.|した とたん,する 次第[しだい],した きり
+- 彼女[かのじょ] は 仕事[しごと] を {辞[や]めて まで} 、 留学[りゅうがく] する こと に した 。|She decided to study abroad, even though it meant quitting her job.|辞[や]める 次第[しだい],辞[や]め っこなく,辞[や]め がたく
 @ まい|Will not; probably not
 Add it to the dictionary form. Verbs like 食べる can drop the る to give 食べまい, and する becomes するまい or すまい. It's either a firm "I'll never do that" or a guess that something surely won't happen. It's literary, so in conversation use ないつもりだ or ないだろう.
 - こんな 失敗[しっぱい] は 、 二度[にど] と {する まい} と 決心[けっしん] した 。|I swore I'd never make a mistake like that again.|しよう,したい,する べき だ
@@ -338,15 +338,15 @@ Add it to the dictionary form. Verbs like 食べる can drop the る to give 食
 @ までもない|There's no need even to
 Use it after the dictionary form. It's so obvious or so minor that it isn't worth doing, as in 言うまでもない. With ことはない you're reassuring someone or giving advice, but までもない is a comment on how small the matter is.
 - その くらい の 用事[ようじ] なら 、 わざわざ {行[い]く まで も ない} 。 電話[でんわ] で 十分[じゅうぶん] だ 。|There's no need to go all the way there just for that. A phone call will do.|行[い]く ほか ない,行[い]か ざる を 得[え]ない,行[い]く に 限[かぎ]る
-- 健康[けんこう] が 大切[たいせつ]な の は 、 {言[い]う まで も ない} 。|It goes without saying that health is important.|言[い]い がたい もの か,言[い]った きり だ,言[い]う おそれ が ある
+- 健康[けんこう] が 大切[たいせつ]な の は 、 {言[い]う まで も ない} 。|It goes without saying that health is important.|言[い]い 次第[しだい] だ,言[い]った きり だ,言[い]う おそれ が ある
 @ っこない|No chance of
 Add it to the ます-stem. It's a blunt, casual "that's just not going to happen". Keep it for family and friends, and use はずがない or わけがない with everyone else.
 - こんな に たくさん の 宿題[しゅくだい] 、 一日[いちにち] で {できっこない} よ 。|There's no way I can get all this homework done in a day.|でき かねない,できる に 限[かぎ]る,でき つつ ある
 - 宝[たから]くじ なんて 、 {当[あ]たりっこない} から 買[か]わない 。|I'll never win the lottery, so I don't buy tickets.|当[あ]たる に 違[ちが]いない,当[あ]たる に 決[き]まって いる,当[あ]たり かねない
 @ 恐れがある|There's a risk that
-Use it after the dictionary form, or a noun + の. It's the formal way to warn people that something bad might happen, so you'll meet it in weather forecasts, medicine leaflets and the news. かねない is similar, but more personal, and it often blames someone's behaviour.
+Use it after the dictionary form, or a noun + の. It's the formal way to warn people that something bad might happen, so you'll meet it in weather forecasts, medicine leaflets and the news. かねない is similar, but more personal, and it often blames someone's behavior.
 - 今夜[こんや] から 明日[あす] に かけて 、 大雨[おおあめ] に なる {恐[おそ]れ が あります} 。|There's a risk of heavy rain from tonight into tomorrow.|きり が あります,おかげ が あります,ついで が あります
-- この 地震[じしん] に よる 津波[つなみ] の {恐[おそ]れ は ありません} 。|There is no risk of a tsunami from this earthquake.|おかげ は ありません,つもり は ありません,わり は ありません
+- この 薬[くすり] は 、 眠[ねむ]く なる {恐[おそ]れ が あります} 。|This medicine may make you drowsy.|一方[いっぽう] です,まで も ありません,つつ あります
 @ やら〜やら|What with … and …
 Say it twice, after nouns or dictionary forms. Everything's jumbled together, and it's all a bit much. とか and や simply list things, but やら sounds flustered.
 - 部屋[へや] に は 、 本[ほん] やら 服[ふく] {やら} が 散[ち]らかって いる 。|There are books and clothes and all sorts lying around the room.|さえ,こそ,ほど
@@ -358,13 +358,13 @@ Use a noun + も and the ば-form, then a second noun + も. な-adjectives and 
 @ ろくに〜ない|Hardly, not properly
 Put ろくに before a negative verb to grumble that something basic isn't being done properly. ろくな works the same way with a noun, as in ろくな物がない.
 - 昨日[きのう] は 忙[いそが]しくて 、 {ろく に} 昼[ひる]ご飯[はん] も 食[た]べられなかった 。|I was so busy yesterday that I barely had time for lunch.|たとえ,さぞ,いっせい に
-- 彼[かれ] は {ろく に} 練習[れんしゅう] も しない で 、 文句[もんく] ばかり 言[い]う 。|He hardly ever practises, and all he does is moan.|さっそく,せっかく,せめて
+- 彼[かれ] は {ろく に} 練習[れんしゅう] も しない で 、 文句[もんく] ばかり 言[い]う 。|He hardly ever practices, and all he does is complain.|さっそく,せっかく,せめて
 @ ないものか|Isn't there some way to…?
 Add ものか or ものだろうか to the ない-form, often of a potential verb, and start with なんとか if you like. You badly want something difficult to come true, so you're asking yourself if there isn't some way. Don't mix it up with 行くものか, which is a flat refusal.
-- なんとか して 、 母[はは] の 病気[びょうき] を {治[なお]せない もの か} 。|Isn't there anything we can do to make my mum better?|治[なお]した もの か,治[なお]す まい,治[なお]す まで も ない
-- 朝[あさ] の 電車[でんしゃ] は 、 もう 少[すこ]し {空[す]かない もの だろう か} 。|Couldn't the morning trains be just a little bit emptier?|空[す]く もの か,空[す]いた きり だ,空[す]き 次第[しだい] だ
+- なんとか して 、 母[はは] の 病気[びょうき] を {治[なお]せない もの か} 。|Isn't there anything we can do to make my mom better?|治[なお]した もの か,治[なお]す まい,治[なお]す まで も ない
+- 朝[あさ] の 電車[でんしゃ] は 、 もう 少[すこ]し {空[す]かない もの だろう か} 。|Couldn't the morning trains be just a little bit emptier?|空[す]く おそれ だ,空[す]いた きり だ,空[す]き 次第[しだい] だ
 @ たいものだ|I do wish, I would so like to
-Add it to the ます-stem, or use てほしいものだ about other people. It's for something you've wished for over a long time. It sounds more grown-up and thoughtful than plain たい, so don't use it when you just fancy a drink.
+Add it to the ます-stem, or use てほしいものだ about other people. It's for something you've wished for over a long time. It sounds more grown-up and thoughtful than plain たい, so don't use it when you just feel like a drink.
 - いつか 自分[じぶん] の 店[みせ] を {持[も]ちたい もの だ} 。|I'd so love to have my own shop one day.|持[も]つ おそれ だ,持[も]ち 向[む]け だ,持[も]った きり だ
 - 若[わか]い 人[ひと] に は 、 もっと 選挙[せんきょ] に {行[い]って ほしい もの だ} 。|I really wish more young people would vote.|行[い]った きり だ,行[い]き かねない,行[い]く まい
 @ 一方で|While, on the other hand
@@ -377,26 +377,26 @@ Use it after the plain form. な-adjectives take な or である, and nouns tak
 - この 薬[くすり] は よく 効[き]く {反面[はんめん]} 、 副作用[ふくさよう] も 強[つよ]い 。|This medicine works well, but the side effects are strong too.|もの なら,きり,次第[しだい]
 @ にほかならない|Is nothing other than
 Use it after a noun, or after から or ため. You're saying confidently that it's exactly this and nothing else, so it suits essays and speeches. にすぎない makes something sound smaller ("merely"), but にほかならない gives it more weight.
-- 今回[こんかい] の 成功[せいこう] は 、 皆[みんな] の 努力[どりょく] の 結果[けっか] {に ほかならない} 。|We owe this success entirely to everyone's hard work.|に 先立[さきだ]つ,に 限[かぎ]らせる,に 反[はん]する
+- 今回[こんかい] の 成功[せいこう] は 、 皆[みんな] の 努力[どりょく] の 結果[けっか] {に ほかならない} 。|We owe this success entirely to everyone's hard work.|に 先立[さきだ]つ,に わたる,に 応[おう]じる
 - 彼[かれ] が 厳[きび]しい の は 、 君[きみ] に 期待[きたい] して いる から {に ほかならない} 。|He's only strict with you because he expects great things.|に 沿[そ]わない,に わたる,に 応[おう]じる
 @ に越したことはない|It's always better to…
 Use it after the plain form. Nouns and な-adjectives can take である first. It's just common sense that this would be better, even if you don't strictly have to. That makes it a gentle way to give advice, as in 早いに越したことはない.
-- 用心[ようじん] する {に 越[こ]した こと は ない} 。|You can't be too careful.|に かかわった こと だ,に わたった こと は ない,に 反[はん]した こと だ
-- 値段[ねだん] は 安[やす]い {に 越[こ]した こと は ない} が 、 質[しつ] も 大切[たいせつ] だ 。|Cheaper is better, of course, but quality matters too.|に 限[かぎ]らせた こと だ,に 加[くわ]えた こと は ない,に 応[おう]じた こと だ
+- 夜道[よみち] は 危[あぶ]ない から 、 用心[ようじん] する {に 越[こ]した こと は ない} 。|The streets can be dangerous at night, so it's always best to be careful.|まで も ない,恐[おそ]れ が ある,わけ が ない
+- 値段[ねだん] は 安[やす]い {に 越[こ]した こと は ない} が 、 質[しつ] も 大切[たいせつ] だ 。|Cheaper is better, of course, but quality matters too.|まで も ない,恐[おそ]れ が ある,つつ ある
 @ を除いて|Except for
 Use it after a noun. を除けば is similar and means "apart from". It's formal and precise, so it's good for rules and announcements. In everyday life people say 以外.
 - 月曜日[げつようび] {を 除[のぞ]いて} 、 毎日[まいにち] 営業[えいぎょう] して います 。|We are open every day except Monday.|を めぐって,を 込[こ]めて,を もと に
 - 一部[いちぶ] の 地域[ちいき] {を 除[のぞ]いて} 、 全国的[ぜんこくてき] に 晴[は]れる でしょう 。|It'll be sunny across the country, except in a few areas.|を 込[こ]めて,を めぐって,を 契機[けいき] に
 @ たつもりで|As if one had, imagining that
-Use the た-form + つもりで. You act as if something were true, like putting your holiday money in the bank and telling yourself you've already been: 旅行したつもりで貯金する. If you say たつもりだ about yourself, it means "I thought I had", with a hint that you might be wrong.
+Use the た-form + つもりで. You act as if something were true, like putting your vacation money in the bank and telling yourself you've already been: 旅行したつもりで貯金する. If you say たつもりだ about yourself, it means "I thought I had", with a hint that you might be wrong.
 - 旅行[りょこう] に {行[い]った つもり で} 、 その お金[かね] を 貯金[ちょきん] した 。|I told myself I'd already been on the trip and put the money into savings.|行[い]く どころ で,行[い]き 次第[しだい] で,行[い]く まい で
 - 自分[じぶん] で は よく {調[しら]べた つもり} だった が 、 間違[まちが]い が 見[み]つかった 。|I thought I'd checked it carefully, but there were still mistakes.|調[しら]べる まい,調[しら]べ 次第[しだい],調[しら]べ っこない
 @ 向け|Intended for
-Use it after a noun, then add の, に or だ. Something was made for that group on purpose, so you'll see it a lot in business and adverts. 向き is different. It means "suited to", whether or not anyone planned it that way.
+Use it after a noun, then add の, に or だ. Something was made for that group on purpose, so you'll see it a lot in business and ads. 向き is different. It means "suited to", whether or not anyone planned it that way.
 - これ は 外国人[がいこくじん] {向[む]け} の 日本語[にほんご] の 教科書[きょうかしょ] です 。|This is a Japanese textbook written for foreigners.|気味[ぎみ],次第[しだい],きり
-- この 会社[かいしゃ] は 、 子供[こども] {向[む]け} の 番組[ばんぐみ] を 作[つく]って いる 。|This company makes TV programmes for children.|げ,気味[ぎみ],次第[しだい]
+- この 会社[かいしゃ] は 、 子供[こども] {向[む]け} の 番組[ばんぐみ] を 作[つく]って いる 。|This company makes TV shows for children.|げ,気味[ぎみ],次第[しだい]
 @ なりに|In one's own way
-Use it after a noun, adjective or verb, or say なりの before a noun. You're doing your honest best within your limits. It sounds modest when it's about you, but it can sound patronising about someone above you, so don't say 先生なりに.
+Use it after a noun, adjective or verb, or say なりの before a noun. You're doing your honest best within your limits. It sounds modest when it's about you, but it can sound patronizing about someone above you, so don't say 先生なりに.
 - 私[わたし] {なり に} 、 一生懸命[いっしょうけんめい] 考[かんが]えた 結論[けつろん] です 。|I've thought about it as hard as I can, in my own way, and this is my conclusion.|きり に,気味[ぎみ] に,どころ に
 - 子供[こども] に は 子供[こども] {なり の} 考[かんが]え が ある 。|Children have their own way of seeing things.|きり の,どころ の,気味[ぎみ] の
 @ のみならず|Not only (formal)
@@ -404,7 +404,7 @@ Use it after the plain form or a noun, often with も later on. Nouns and な-ad
 - この 問題[もんだい] は 、 学生[がくせい] {のみ ならず} 、 教師[きょうし] に も 難[むずか]しい 。|This question is hard for teachers, not just for students.|に つれて,を 込[こ]めて,に 沿[そ]って
 - 彼女[かのじょ] は 作家[さっか] である {のみ ならず} 、 医者[いしゃ] で も ある 。|She's not only a writer but a doctor too.|うち に,たび に,ついで に
 @ ようがない|There's no way to
-Add it to the ます-stem. ようもない is a little stronger. You want to do it, but you've got nothing to go on, because you don't have the number or a part is missing. It isn't about skill. If you never learnt to swim, say 泳げない, not 泳ぎようがない.
+Add it to the ます-stem. ようもない is a little stronger. You want to do it, but you've got nothing to go on, because you don't have the number or a part is missing. It isn't about skill. If you never learned to swim, say 泳げない, not 泳ぎようがない.
 - 住所[じゅうしょ] も 電話[でんわ] 番号[ばんごう] も 分[わ]からない ので 、 {連絡[れんらく] し よう が ない} 。|I don't have an address or a phone number, so there's no way to get in touch.|連絡[れんらく] し かねない,連絡[れんらく] する に 限[かぎ]る,連絡[れんらく] する に 決[き]まって いる
 - ここ まで 壊[こわ]れて しまって は 、 もう {直[なお]し よう が ない} 。|It's so badly broken that there's no way to fix it now.|直[なお]し かねない,直[なお]す に 違[ちが]いない,直[なお]し つつ ある
 @ てはいられない|Can't afford to keep …ing
@@ -413,12 +413,12 @@ Use it after the て-form. Things are too urgent to carry on like this, so you'v
 - 子供[こども] が 危[あぶ]ない 目[め] に あって いる の に 、 {黙[だま]って は いられない} 。|There's a child in danger, so I can't just keep quiet.|黙[だま]る に 限[かぎ]る,黙[だま]る まで も ない,黙[だま]って たまらない
 @ ても差し支えない|It's fine to (formal)
 Use it after the て-form, or with でも after nouns and な-adjectives. It's how a doctor, an office or a company tells you that something's fine. 差し支えなければ is a handy, polite "if you don't mind". In everyday speech, just say てもいい.
-- 熱[ねつ] が 下[さ]がれば 、 お風呂[ふろ] に {入[はい]って も 差[さ]し支[つか]えありません} 。|You can have a bath once your temperature comes down.|入[はい]って は たまりません,入[はい]り っこありません,入[はい]り よう が ありません
-- 支払[しはら]い は {明日[あした] で も 差[さ]し支[つか]えない} ので 、 ご安心[あんしん] ください 。|It's absolutely fine to pay tomorrow, so please don't worry.|明日[あした] で は たまらない,明日[あした] どころ で は ない,明日[あした] で は ならない
+- 熱[ねつ] が 下[さ]がれば 、 お風呂[ふろ] に {入[はい]って も 差[さ]し支[つか]えありません} 。|You can take a bath once your fever comes down.|入[はい]って は たまりません,入[はい]り っこありません,入[はい]り よう が ありません
+- 支払[しはら]い は {明日[あした] で も 差[さ]し支[つか]えありません} ので 、 ご安心[あんしん] ください 。|It's absolutely fine to pay tomorrow, so please don't worry.|明日[あした] で は たまりません,明日[あした] どころ で は ありません,明日[あした] で は なりません
 @ ては|Doing it over and over
-Use the て-form + は, often in pairs like 書いては消し、書いては消し. You do one thing, then the next, then go round again. It paints a picture and sounds slightly literary. You'll see the same form in warnings and complaints too, as in そう言われては困る.
-- 彼[かれ] は 手紙[てがみ] を 書[か]いて は 消[け]し 、 {書[か]いて は} 消[け]し した 。|He kept writing the letter, rubbing it out and starting again.|書[か]く まい,書[か]き っこ,書[か]く きり
-- 休[やす]み の 間[あいだ] は 、 {食[た]べて は} 寝[ね]る 生活[せいかつ] だった 。|All I did over the holidays was eat and sleep.|食[た]べ がたく,食[た]べる もの か,食[た]べ っこない
+Use the て-form + は, often in pairs like 書いては消し、書いては消し. You do one thing, then the next, then go around again. It paints a picture and sounds slightly literary. You'll see the same form in warnings and complaints too, as in そう言われては困る.
+- 彼[かれ] は 手紙[てがみ] を 書[か]いて は 消[け]し 、 {書[か]いて は} 消[け]し した 。|He kept writing the letter, erasing it and starting again.|書[か]く まい,書[か]き っこ,書[か]く きり
+- 休[やす]み の 間[あいだ] は 、 {食[た]べて は} 寝[ね]る 生活[せいかつ] だった 。|All I did over the break was eat and sleep.|食[た]べ がたく,食[た]べる もの か,食[た]べ っこない
 @ とはいうものの|That said, even so
 Use it after the plain form or a noun, or at the start of a sentence. You accept that something's true, then admit that things aren't quite so simple. It's more formal than とはいっても.
 - 春[はる] {と は いう ものの} 、 まだ 寒[さむ]い 日[ひ] が 続[つづ]いて いる 。|It's supposed to be spring, but it's still cold most days.|に 応[おう]じて,の おかげ で,を 込[こ]めて
@@ -434,10 +434,10 @@ Use the ない-form + 限り or 限りは. Nothing's going to change unless this
 @ ずに済む|Get by without having to
 Swap ない for ずに済む (する becomes せずに), or say ないで済む. You've been let off something unpleasant or expensive, and you're relieved about it.
 - 友達[ともだち] が 自転車[じてんしゃ] を 貸[か]して くれた ので 、 {買[か]わず に 済[す]んだ} 。|A friend lent me a bike, so I didn't have to buy one.|買[か]わず に は いられなかった,買[か]わ ざる を 得[え]なかった,買[か]う ほか なかった
-- 早[はや]く 病院[びょういん] に 行[い]った ので 、 {手術[しゅじゅつ] せず に 済[す]んだ} 。|I went to hospital early, so I didn't need an operation.|手術[しゅじゅつ] せず に は いられなかった,手術[しゅじゅつ] し 次第[しだい] だった,手術[しゅじゅつ] し っこなかった
+- 早[はや]く 病院[びょういん] に 行[い]った ので 、 {手術[しゅじゅつ] せず に 済[す]んだ} 。|I went to the hospital early, so I didn't need an operation.|手術[しゅじゅつ] せず に は いられなかった,手術[しゅじゅつ] し 次第[しだい] だった,手術[しゅじゅつ] し っこなかった
 @ ようではないか|Let us… (rousing)
 Use the volitional + ではないか or じゃないか. It's how someone rallies a crowd, so you'll hear it in speeches, campaigns and team talks. Traditionally it sounds masculine or commanding. With friends, ましょう or よう is plenty.
-- みんな で 力[ちから] を 合[あ]わせて 、 この 町[まち] を {守[まも]ろう で は ない か} 。|Let's all pull together and protect this town!|守[まも]る まい か,守[まも]り っこない,守[まも]った きり か
+- みんな で 力[ちから] を 合[あ]わせて 、 この 町[まち] を {守[まも]ろう で は ない か} 。|Let's all pull together and protect this town!|守[まも]り かねない,守[まも]り っこない,守[まも]った きり か
 - 失敗[しっぱい] を 恐[おそ]れず 、 もう 一度[いちど] {やって みよう で は ない か} 。|Let's not be afraid to fail. Let's give it one more go!|やって みる もの か,やって みる まい,やって みた きり だ
 @ といった|Such as
 List a few nouns with や, とか or a comma, then say といった and the group they belong to. It's slightly formal. のような says that something is similar, but with といった the things you name really are part of the group.
@@ -446,7 +446,7 @@ List a few nouns with や, とか or a comma, then say といった and the grou
 @ といったら|When it comes to how… (beyond words)
 Use a noun, very often an adjective + さ, + といったら or といったらない. The feeling is so strong that you can't describe it. It's an emotional, exclamatory way to talk. The same words can also mean "speaking of…, the first thing that comes to mind is…".
 - 初[はじ]めて 富士山[ふじさん] に 登[のぼ]った とき の 感動[かんどう] {と いったら} 、 言葉[ことば] に できない 。|I can't put into words how I felt when I climbed Mount Fuji for the first time.|に 限[かぎ]り,に わたり,を こめて
-- 試験[しけん] に 落[お]ちた とき の 悔[くや]しさ {と いったら なかった} 。|You can't imagine how gutted I was when I failed the exam.|に ほかならせた,に わたらなかった,に 沿[そ]わなかった
+- 試験[しけん] に 落[お]ちた とき の 悔[くや]しさ {と いったら なかった} 。|You can't imagine how crushed I was when I failed the exam.|だけ まし だった,気味[ぎみ] だった,に 沿[そ]って いた
 @ ところだった|Nearly did, was about to
 Use it after the dictionary form, often with もう少しで or 危うく at the start. Something nearly happened, usually something bad, but you got away with it. Don't mix it up with ているところだった, which means you were in the middle of doing it.
 - もう 少[すこ]し で 、 電車[でんしゃ] に {乗[の]り遅[おく]れる ところ だった} 。|I very nearly missed the train.|乗[の]り遅[おく]れた ばかり だった,乗[の]り遅[おく]れた きり だった,乗[の]り遅[おく]れ っこなかった
@@ -454,17 +454,17 @@ Use it after the dictionary form, often with もう少しで or 危うく at the
 @ だけましだ|At least there's that; it could be worse
 Use it after the plain form, with な for な-adjectives. Things aren't great, but there's one thing to be thankful for. It's conversational and a little resigned.
 - 給料[きゅうりょう] は 安[やす]い が 、 仕事[しごと] が ある {だけ まし だ} 。|The pay's low, but at least I've got a job.|おそれ が ある,まで も ない,に 先立[さきだ]つ
-- 風邪[かぜ] を 引[ひ]いた が 、 熱[ねつ] が ない {だけ まし だ} 。|I've got a cold, but at least I haven't got a temperature.|に 先立[さきだ]つ,次第[しだい] だ,まで も ない
+- 風邪[かぜ] を 引[ひ]いた が 、 熱[ねつ] が ない {だけ まし だ} 。|I've got a cold, but at least I don't have a fever.|に 先立[さきだ]つ,つつ ある,まで も ない
 @ ばかりだ|Just keeps getting (worse)
 Use the dictionary form of a verb of change. Things keep going one way, and it's usually downhill. It means much the same as 一方だ, but you can hear more dismay in it. Don't confuse it with the た-form + ばかりだ, which means "have only just".
 - 薬[くすり] を 飲[の]んで も 、 病気[びょうき] は {悪[わる]く なる ばかり だ} 。|I'm taking the medicine, but I just keep getting worse.|悪[わる]く なり がたい,悪[わる]く なる まで も ない,悪[わる]く なった 末[すえ] だ
 - 仕事[しごと] は {増[ふ]える ばかり} で 、 少[すこ]し も 休[やす]めない 。|My work just keeps piling up, and I never get a break.|増[ふ]え がたい,増[ふ]え 次第[しだい],増[ふ]えた あげく
 @ のもとで|Under (someone's care, conditions)
-Use it after a noun for being under someone's care, teaching or authority, or under certain conditions. In stiff writing it's のもとに. It isn't for physical things, so if you're sitting under a tree, say 木の下で and read it したで.
-- 有名[ゆうめい]な 先生[せんせい] の {もと で} 、 ピアノ を 習[なら]って いる 。|I'm learning the piano with a famous teacher.|うえ で,すえ に,わり に
-- 子供[こども] たち は 、 祖父母[そふぼ] の 愛情[あいじょう] の {もと で} 育[そだ]った 。|The children grew up surrounded by their grandparents' love.|かわり に,わり に,うえ で
+Use it after a noun for being under someone's care, teaching or authority, or under certain conditions. のもとに is stiffer, and it's the form to use for a condition, a promise or a name: 約束のもとに, 法の名のもとに. It isn't for physical things, so if you're sitting under a tree, say 木の下で and read it したで.
+- 有名[ゆうめい]な 先生[せんせい] の {もと で} 、 ピアノ を 習[なら]って いる 。|I'm learning the piano with a famous teacher.|おそれ で,すえ に,たび に
+- 子供[こども] たち は 、 祖父母[そふぼ] の 愛情[あいじょう] の {もと で} 育[そだ]った 。|The children grew up surrounded by their grandparents' love.|たび に,わり に,おそれ で
 @ に関わる|Affecting, putting … at stake
-Put it before a noun or at the end of a sentence. Something important is on the line, like your life (命), your honour (名誉) or people's trust in you (信用). に関する only tells you the topic, but with に関わる there's something to lose.
+Put it before a noun or at the end of a sentence. Something important is on the line, like your life (命), your honor (名誉) or people's trust in you (信用). に関する only tells you the topic, but with に関わる there's something to lose.
 - これ は 命[いのち] {に 関[かか]わる} 問題[もんだい] だ 。|This is a matter of life and death.|に わたる,に 沿[そ]う,に 先立[さきだ]つ
 - 品質[ひんしつ] の 悪[わる]い 製品[せいひん] を 売[う]れば 、 会社[かいしゃ] の 信用[しんよう] {に 関[かか]わる} 。|If we sell poor-quality products, people will stop trusting us.|に わたる,に 先立[さきだ]つ,に 応[おう]じる
 @ 抜く|See it through to the end
@@ -473,15 +473,15 @@ Add it to the ます-stem. It was tough, but you saw it through, as in 走り抜
 - これ は 、 よく {考[かんが]え 抜[ぬ]いた} 末[すえ] の 結論[けつろん] です 。|I've thought long and hard about this, and here's my conclusion.|考[かんが]え かねない,考[かんが]え がたい,考[かんが]え っこない
 @ ほどのことではない|Not worth…, not that serious
 Use it after the dictionary form or a noun. ほどのことでもない works too. It isn't a big enough deal for that. It's useful for calming someone down or for being modest about something you've done.
-- 小[ちい]さな 傷[きず] だ から 、 病院[びょういん] に 行[い]く {ほど の こと で は ない} 。|It's only a little cut. You don't need to go to hospital for that.|に 違[ちが]いない,おそれ が ある,ほか ない
+- 小[ちい]さな 傷[きず] だ から 、 病院[びょういん] に 行[い]く {ほど の こと で は ない} 。|It's only a little cut. You don't need to go to the hospital for that.|に 違[ちが]いない,おそれ が ある,ほか ない
 - 簡単[かんたん]な 仕事[しごと] です から 、 お礼[れい] を 言[い]われる {ほど の こと で は ありません} 。|It was an easy job, so there's really no need to thank me.|に 違[ちが]い ありません,おそれ が あります,ほか ありません
 @ 折に|When, on the occasion of (polite)
 Use a noun + の, the dictionary form or the た-form, then 折に, which is read おりに. It's a courteous "when" for nice occasions, and you'll see it in letters, greetings and customer service. Don't use it for accidents or anything else that's gone wrong.
-- 近[ちか]く に いらっしゃった {折[おり] に} は 、 ぜひ お立[た]ち寄[よ]り ください 。|If you're ever in the area, please do drop in.|きり に,あげく に,ばかり に
+- お近[ちか]く に お越[こ]し の {折[おり] に} は 、 ぜひ お立[た]ち寄[よ]り ください 。|If you're ever in the area, please do drop in.|きり に,あげく に,ばかり に
 - 先日[せんじつ] お会[あ]い した {折[おり] に} 、 この 本[ほん] を いただきました 。|You gave me this book when we met the other day.|くせ に,もの なら,わり に
 @ てもらっては困る|You can't just…, I won't have you…
-Use the て-form + もらっては困る, or the plainer ては困る. You're telling someone firmly that what they're doing isn't on. It's a telling-off, so with someone above you, ask ないでいただけますか instead.
-- ここ に 車[くるま] を {止[と]めて もらって は 困[こま]ります} 。|I'm sorry, but you can't just park here.|止[と]める に 限[かぎ]ります,止[と]めて たまりません,止[と]めた きり です
+Use the て-form + もらっては困る, or the plainer ては困る. You're telling someone firmly that what they're doing isn't OK. It's a telling-off, so with someone above you, ask ないでいただけますか instead.
+- ここ に 車[くるま] を {止[と]めて もらって は 困[こま]ります} 。|I'm sorry, but you can't just park here.|止[と]め 次第[しだい] です,止[と]めて たまりません,止[と]め 向[む]け です
 - 仕事[しごと] な の だ から 、 勝手[かって] に {休[やす]んで もらって は 困[こま]る} 。|This is a job. You can't just take time off whenever you like.|休[やす]む に 限[かぎ]る,休[やす]む ほか ない,休[やす]み つつ ある
 @ どうせ〜なら|If you're going to … anyway
 Say どうせ, then the plain form + なら or のなら. It's going to happen anyway, so you might as well do it properly. It's upbeat and practical here, although どうせ on its own often sounds defeatist, as in どうせだめだ.
@@ -500,13 +500,13 @@ Use it to start a sentence or clause. You've said one thing, and people might ju
 - 電車[でんしゃ] は 混[こ]む 。 {か と いって} 、 車[くるま] で は 時間[じかん] が かかり すぎる 。|The trains are packed. But then again, it takes too long by car.|すなわち,したがって,なぜなら
 - この 仕事[しごと] は 好[す]き で は ない 。 {か と いって} 、 辞[や]める わけ に も いかない 。|I don't like this job. But I can't just quit, either.|したがって,その ため,なぜなら
 @ ようでは|If (you go on) like this
-Use it after the plain form, and finish with something negative. If this is how things are, there isn't much hope. It's what teachers, bosses and parents say, and you can also say it when you're cross with yourself.
+Use it after the plain form, and finish with something negative. If this is how things are, there isn't much hope. It's what teachers, bosses and parents say, and you can also say it when you're mad at yourself.
 - こんな 簡単[かんたん]な 問題[もんだい] が {できない よう で は} 、 合格[ごうかく] は 難[むずか]しい 。|If you can't do a question as easy as this, you'll have a hard time passing.|できない おかげ で,できない わり に,できない ところ を
 - 毎日[まいにち] {遅刻[ちこく] する よう で は} 、 信用[しんよう] されない よ 。|If you're late every day, nobody will trust you.|遅刻[ちこく] する わり に,遅刻[ちこく] し 次第[しだい],遅刻[ちこく] する ついで に
 @ と見られる|Is thought to be (news)
 Use と見られる or と見られている after the plain form or a noun. It's how reporters give the likely explanation without saying who thinks so. If it's your own view, say と思う or ようだ instead.
-- 警察[けいさつ] に よる と 、 犯人[はんにん] は 二人[ふたり] いた {と 見[み]られて いる} 。|Police believe there were two culprits.|に 先立[さきだ]って いる,を めぐって いる,に わたって いる
-- 火事[かじ] の 原因[げんいん] は 、 たばこ の 火[ひ] {と 見[み]られる} 。|The fire is thought to have been started by a cigarette.|に わたる,を こめる,に 先立[さきだ]つ
+- 犯人[はんにん] は 二人[ふたり] いた {と 見[み]られて いる} 。|There are believed to have been two culprits.|に 先立[さきだ]って いる,を めぐって いる,に わたって いる
+- 火事[かじ] の 原因[げんいん] は 、 たばこ の 火[ひ] の 不始末[ふしまつ] {と 見[み]られる} 。|The fire is thought to have been started by a carelessly discarded cigarette.|に わたる,を こめる,に 先立[さきだ]つ
 @ とされている|Is considered, is said to be
 Use it after the plain form or a noun. You're passing on what's generally accepted without quite putting your own name to it. It's common in academic writing and journalism, and と言われている is the lighter, everyday version.
 - この 寺[てら] は 、 日本[にほん] で 一番[いちばん] 古[ふる]い {と されて いる} 。|This temple is thought to be the oldest in Japan.|に わたって いる,を めぐって いる,に 応[おう]じて いる

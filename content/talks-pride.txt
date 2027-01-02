@@ -1,5 +1,5 @@
 // Conversations for the stops "Being yourself" (N4) and "Equal rights" (N2). The format is explained in docs/CONTENT.md.
-// Akari is a train driver. She's a trans woman, and that's one fact about her among many: she also counts centimetres, loses sleep over stopping late and can't get up in the morning.
+// Akari is a train driver. She's a trans woman, and that's one fact about her among many: she also counts centimeters, loses sleep over stopping late and can't get up in the morning.
 
 @ n4-name | N4/Being yourself | じぶんの なまえ | The name she chose | respond warmly when a friend tells you about herself | park-room
 アカリ> ミケさん 。 私[わたし] 、 名前[なまえ] を 自分[じぶん] で 選[えら]んだ んです よ 。|Do you know, Mike, I chose my own name.
@@ -19,7 +19,7 @@
 ミケ> おめでとうございます ！ それ は 、 どんな 証明書[しょうめいしょ] です か 。|Congratulations! What sort of certificate is it?
 ! おめでとう|Good news comes first: おめでとうございます.
 ! どんな|どんな…ですか asks what sort of thing it is.
-佐藤> 同性[どうせい] の カップル を パートナー と 認[みと]める もの です 。 彼[かれ] と は 、 もう 十年[じゅうねん] 一緒[いっしょ] に 暮[く]らして いる ので 。|One that recognises same-sex couples as partners. He and I have been living together for ten years now.
+佐藤> 同性[どうせい] の カップル を パートナー と 認[みと]める もの です 。 彼[かれ] と は 、 もう 十年[じゅうねん] 一緒[いっしょ] に 暮[く]らして いる ので 。|One that recognizes same-sex couples as partners. He and I have been living together for ten years now.
 ミケ> 十年[じゅうねん] です か 。 ぜひ お祝[いわ]い させて ください 。|Ten years! You must let me do something to celebrate.
 ! お祝[いわ]い|お祝い is a celebration, or a present to mark one.
 ! させて ください|…させてください politely asks to be allowed to do something.
@@ -32,5 +32,5 @@
 ! 喜[よろこ]んで|喜んで is "with pleasure".
 ! 伺[うかが]い|伺う is the humble word for visiting.
 ? What does Mike promise? | To say nothing until Satō has told people himself | To tell the boss for him | To go to the ward office with him
-~ Telling other people that someone is gay or trans without their consent is called アウティング, and it can do real harm. Many councils give couples these certificates, but they don't carry the legal rights of marriage. At the end of 2026 Japan didn't yet recognise same-sex marriage, and the Supreme Court was preparing to rule on it.
+~ Telling other people that someone is gay or trans without their consent is called アウティング, and it can do real harm. Many cities and wards give couples these certificates, but they don't carry the legal rights of marriage. As of January 1, 2027, Japan doesn't recognize same-sex marriage. The Supreme Court is due to hear the arguments on March 24, 2027, and to give its ruling after that.
 = To a close friend | おめでとう ！ 十年[じゅうねん] って すごい ね 。 お祝[いわ]い しよう ！ | Congratulations! Ten years, wow. Let's celebrate!

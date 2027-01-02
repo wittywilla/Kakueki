@@ -7,7 +7,7 @@ import { draw, look } from '../scripts/hands/draw.js';
 import { readFileSync } from 'node:fs';
 import { SHAPES } from '../client/hand-shapes.js';
 globalThis.document ??= { documentElement: { dataset: {} }, createElement: () => ({}), addEventListener() {}, getElementById: () => null }; globalThis.addEventListener ??= () => {}; globalThis.matchMedia ??= () => ({ matches: false, addEventListener() {} }); globalThis.localStorage ??= { getItem: () => null, setItem() {} }; globalThis.Audio ??= class { addEventListener() {} }; globalThis.location ??= { hash: '' };
-const { hand, HANDS, RIM } = await import('../client/hands.js');
+const { hand, HANDS, RIM, secondTone, tell } = await import('../client/hands.js');
 
 const scenes = Object.fromEntries(Object.keys(SHOTS).map(k => [k, SHOTS[k]()])), each = f => { for (const k in scenes) scenes[k].forEach((s, i) => s.hands.forEach((q, n) => f(q, `${k}, step ${i + 1}, hand ${n + 1}`, s))); };
 // Which hand it is, from the bones alone: with the palm towards you and the fingers up, a right thumb is on your right.
@@ -61,6 +61,10 @@ test('the OK and money rings are open and round', () => {
     const hand = W.filter(Boolean).length; assert.ok(hole.length / hand > .08, `${k}: the hole is big enough to see (${(hole.length / hand).toFixed(3)})`); assert.ok(hole.length / (Math.PI * reach * reach) > .45, `${k}: and round (${(hole.length / (Math.PI * reach * reach)).toFixed(2)})`);
   }
 });
+test('one person has one skin tone, and only a pinky promise has two people', () => {
+  for (const k of HANDS) for (let t = 0; t < 5; t++) assert.equal(secondTone(k, t) === t, k !== 'promise front', k);
+});
+test('the words for the back of a counting hand are not the words for its palm', () => { for (let n = 1; n <= 5; n++) for (const ja of [false, true]) assert.notEqual(tell(`in${n} front`, ja), tell(`in${n} own`, ja)); });
 test('every hand has a light edge that shows up on dark backgrounds', () => {
   const lum = c => { const v = [1, 3, 5].map(i => parseInt(c.slice(i, i + 2), 16) / 255).map(x => (x <= .03928 ? x / 12.92 : ((x + .055) / 1.055) ** 2.4)); return .2126 * v[0] + .7152 * v[1] + .0722 * v[2]; }, than = (a, b) => (Math.max(lum(a), lum(b)) + .05) / (Math.min(lum(a), lum(b)) + .05);
   const css = readFileSync(new URL('../client/style.css', import.meta.url), 'utf8'), dark = [...new Set(css.match(/--(?:bg|fill|panel): ?#[0-9a-f]{6}/gi).map(s => s.slice(-7)))].filter(c => lum(c) < .2); assert.ok(dark.length); for (const c of [...dark, '#4A353B']) assert.ok(than(RIM, c) > 7, c + ' ' + than(RIM, c));

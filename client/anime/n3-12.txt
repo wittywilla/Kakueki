@@ -164,7 +164,7 @@ kumada sad
 運転士> … どのくらい 、 続[つづ]けて=続ける いる ん です か 。 | ...{どのくらい How long} {続けて+いる have you been doing} that? | off
 くまだ> 五年[ごねん] 。 | {五年 Five years}.
 * wait 1.2
-&= oops | ただ の 習慣[しゅうかん] | Just a Habit | It was easier to call it a habit. いつ帰ってきてもいいように would've been the truth, and in the dark, nobody could've seen your face.
+&= oops for=2 | ただ の 習慣[しゅうかん] | Just a Habit | It was easier to call it a habit. いつ帰ってきてもいいように would've been the truth, and in the dark, nobody could've seen your face.
 ^ 運転士[うんてんし] は 、 「 ただ の 習慣[しゅうかん] です 」 と 言[い]いました 。 でも 、 くまだ は 、 本当[ほんとう] の 理由[りゆう] が ある と 気[き]が つきました 。
 [station mid time=night] Kumada talks to the dark and smiles a little.
 * clock 23:58

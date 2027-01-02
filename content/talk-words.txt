@@ -287,7 +287,7 @@
 足元|at your feet
 改札|ticket gate
 空き家|empty house
-不動産屋|estate agent
+不動産屋|real estate agent
 灯台|lighthouse
 ビル|building
 社内|inside the company
@@ -374,7 +374,7 @@
 大切さ|importance
 植木鉢|plant pot
 恐れ|risk, fear
-携帯|mobile phone
+携帯|cell phone
 システム|system
 部|department
 パスワード|password
@@ -475,7 +475,7 @@
 存在|existence
 賞味|(賞味期限) best-before date
 期限|time limit
-代物|thing, article
+代物|thing (said with a raised eyebrow)
 笛|whistle
 
 // Words in other forms
@@ -605,9 +605,9 @@
 一礼|a bow
 一筋|devoted to one thing
 一言|a few words
-一階|ground floor (called the first floor in Japan)
-三階|second floor (called the third in Japan)
-五階|fourth floor (called the fifth in Japan)
+一階|[[first floor]], at street level
+三階|[[third floor]]
+五階|[[fifth floor]]
 五条|article five
 三割|thirty per cent
 九割|ninety per cent
@@ -675,7 +675,7 @@
 限らない|(とは限らない) not necessarily
 間違って|by mistake; being wrong
 抜けて|missing, left out (抜ける)
-ルームメイト|flatmate
+ルームメイト|roommate
 んでしょ|right? isn't it?
 違いない|(に違いない) must be, no doubt
 料理人|cook, chef
@@ -780,7 +780,7 @@
 考え方|way of thinking
 ご自分|yourself (polite)
 慎重すぎる|too cautious
-駐輪場|bicycle park
+駐輪場|bike parking
 喧嘩|quarrel, fight
 やら|(AやらBやら) what with A and B
 お休み|rest (polite)
@@ -927,6 +927,19 @@
 本来|originally, properly
 ご提案|proposal (polite)
 感銘|deep impression
+社交辞令|something said just to be polite
+候補者|candidate (the person)
+財源|where the money comes from
+応えた|(に応えた) in answer to
+海水温|sea temperature
+排出量|amount given off, emissions
+誤送信|sending something to the wrong person
+対して|(に対して) toward, to
+いただき物|something you were given (polite)
+新函館北斗|Shin-Hakodate-Hokuto (a bullet train station)
+払い戻して|refunding, paying back
+とげ|splinter, thorn
+通した|(目を通す) looked over
 言い方|way of saying something
 あたりません|(にはあたらない) there's no need to
 二週間|two weeks
@@ -983,7 +996,7 @@
 言っとく|I'll say it now (casual)
 続け方|way of keeping it up
 それぞれ|each, in their own way
-魚屋|fishmonger's
+魚屋|fish shop
 寄れる|can stop by (寄る)
 身|(身につく) body, oneself
 百回|a hundred times
@@ -1105,7 +1118,7 @@
 世|the world
 一字一句|every single word
 校正者|proofreader
-お招き|inviting (humble)
+お招き|invitation, inviting (respectful)
 誤字|misprint
 いわば|so to speak
 序の口|only the beginning
@@ -1142,6 +1155,7 @@
 名誉|honour, honorary
 駅長|stationmaster
 タマキチ|Tamakichi (a cat's name)
+コテツ|Kotetsu (a cat's name)
 氏|Mr, Ms (formal, in the news)
 浮上|surfacing
 乗客数|number of passengers
@@ -1199,7 +1213,7 @@
 ご存じない|don't know (respectful)
 ずれる|to be slightly off, out of place
 大人気|hugely popular
-パートナーシップ|partnership (registered with the council)
+パートナーシップ|partnership (registered with the city)
 藍|indigo (the plant)
 十回|ten times
 五号車|car five
@@ -1213,3 +1227,54 @@
 私ども|we (humble, for a company)
 お話し|talking (polite)
 ご対応|response, handling (polite)
+ぬいぐるみ|stuffed toy
+フロント|front desk (at a hotel)
+持っていきましょう|shall I take (持っていく)
+みどり商事|Midori Trading (a made-up company)
+わりと|rather, pretty (わりに)
+朝晩|mornings and evenings
+いやあ|oh, well (friendly)
+田中部長|Tanaka, the head of the department
+
+// Words from the rewritten N1 conversations and their questions
+言い切れない|can't say for sure (言い切る)
+お考え|idea, intention (polite)
+口約束|a spoken promise, nothing in writing
+代えて|replacing (代える)
+紛らわせて|(気を紛らわせる) taking your mind off it
+つらくて|being painful, hard to bear (つらい)
+僭越|(僭越ながら) if I may say so
+争わない|not fight, not dispute (争う)
+高橋さん|Takahashi
+得たい|want to gain (得る)
+にぎわう|to be lively and crowded
+評価|a judgment of how good something is
+結末|ending, outcome
+職人|craftsperson
+好かれる|to be liked
+引きずって|dragging; not getting over (引きずる)
+傷つく|to get hurt
+お体|your health (polite)
+抱え込ませたくない|don't want to leave someone to carry it alone (抱え込む)
+不快|unpleasant, displeased
+解けた|was cleared up, came undone (解ける)
+怒り出した|got angry all of a sudden (怒り出す)
+出かねない|might well appear (something bad)
+夜明け|dawn
+しいんと|silent, without a sound
+年配|older, elderly
+雷雨|thunderstorm
+一人前|fully trained, able to stand on your own
+伝え方|a way of getting something across
+ボルト|bolt
+締まった|tightened (締まる)
+一週間後|a week later
+西田さん|Nishida
+お盆|tray
+返却口|tray return (in a cafeteria)
+二十代|people in their twenties
+四十代|people in their forties
+藤井さん|Fujii
+松本さん|Matsumoto
+リスナー|listener (to a radio program)
+宛てて|addressed to (宛てる)

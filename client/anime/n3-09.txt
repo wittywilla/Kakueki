@@ -173,7 +173,7 @@ attendant 92 plain wear=uniform
 hoshiro puzzled
 * wait .8
 星野> … 一度[いちど] も ？ | ...{一度+も Never}?
-&= oops | まちがって いる 時計[とけい] | The Wrong Clock | 時計がまちがっているんです was a fib, and a bad one to tell a clock inspector. 遅れるかもしれません, "it may be late", would've been the truth.
+&= oops for=2 | まちがって いる 時計[とけい] | The Wrong Clock | 時計がまちがっているんです was a fib, and a bad one to tell a clock inspector. 遅れるかもしれません, "it may be late", would've been the truth.
 ^ 田所[たどころ] は 、 運転士[うんてんし] を 守[まも]りたくて 、 うそ を つきました 。 でも 、 相手[あいて] は 時計[とけい] の 専門家[せんもんか] でした 。
 [station wide time=night] Tadokoro reaches up with one hand, toward a big round clock. Hoshino is right behind them.
 * clock 23:58

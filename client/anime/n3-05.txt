@@ -178,7 +178,7 @@ boss cry
 森> うわあ … ！ | Waaah...!
 mimi sweat
 ミミ> あっ 、 また ！ | Oh no, not {また again}!
-&= oops | もう 一箱[ひとはこ] | One More Box | 毎日、泣かされました means "you made me cry every day". It was meant as a joke, but Mori isn't a man to joke with tonight. しかられて、よかったです would have said thank you.
+&= oops for=2 | もう 一箱[ひとはこ] | One More Box | 毎日、泣かされました means "you made me cry every day". It was meant as a joke, but Mori isn't a man to joke with tonight. しかられて、よかったです would have said thank you.
 ^ 「 泣[な]かされました 」 は 、 「 あなた の せい で 泣[な]いた 」 と いう 意味[いみ] です 。 冗談[じょうだん] でした が 、 部長[ぶちょう] は 、 もっと 泣[な]いて しまいました 。
 [station wide time=night] Mori is down on his knees, crying. Kumada runs over with another box of tissues.
 * clock 23:58

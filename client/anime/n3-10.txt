@@ -131,7 +131,7 @@ kumada 250 happy wear=apron face=-1
 くまだ> どうして だ い ？ 好[す]き な 味[あじ] が 選[えら]べる=選ぶ 。 | {どうして Why}? You {選べる get to choose} the {味 flavor}.
 kitsu cry
 * wait .6
-&= oops | 知[し]らない 人[ひと] 、 おめでとう | Happy Birthday, Whoever You Are | Tsune couldn't say it, and hid behind "somebody else". 実は、わたしの誕生日なんです was the sentence that needed saying.
+&= oops for=2 | 知[し]らない 人[ひと] 、 おめでとう | Happy Birthday, Whoever You Are | Tsune couldn't say it, and hid behind "somebody else". 実は、わたしの誕生日なんです was the sentence that needed saying.
 ^ ツネ は 、 恥[は]ずかしくて 、 「 知[し]らない 人[ひと] 」 と 言[い]いました 。 でも 、 ケーキ に 名前[なまえ] が 書[か]いて ありました 。
 [station wide time=night] Tsune stares at the floor. Kumada and Tadokoro clap their hands as loudly as they can.
 * clock 23:58

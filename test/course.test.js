@@ -38,7 +38,7 @@ test('a rename keeps history, new words do not reopen a stop, and a broken edit 
   const line = before.split('\n').find(l => l.startsWith(`${w.word}|${w.kana}|`)), renamed = line.replace(w.word + '|', w.word + 'ー|'), id = `v:${w.word}ー:${w.kana}`;
   writeFileSync(file, before.replace(line, renamed + '\nテスト語|てすとご|n|made-up test word')); writeFileSync(join(course, 'moves.txt'), `${w.id} -> ${id}\n`); app.refresh();
   assert.equal(db.prepare('SELECT s FROM cards WHERE item=?').get(id).s, 30); assert.equal(db.prepare('SELECT count(*) n FROM reviews WHERE item=?').get(id).n, 1); assert.equal(db.prepare('SELECT count(*) n FROM cards WHERE item=?').get(w.id).n, 0);
-  assert.equal(readdirSync(join(data, 'backups')).length, 1); assert.equal(app.content.course.since['v:テスト語:てすとご'], 2);
+  assert.equal(readdirSync(join(data, 'backups')).length, 1); assert.equal(app.content.course.since['v:テスト語:てすとご'], JSON.parse(readFileSync(join(course, 'course.json'), 'utf8')).versions.at(-1).version + 1, 'new words belong to the release after the latest');
   const good = app.content.etag; const err = console.error; console.error = () => {};
   appendFileSync(file, '\nこわれた|こわれた\n'); app.refresh(); assert.equal(app.content.etag, good, 'the last good course stays up'); db.close();
   const again = createApp({ dataDir: data, contentDir: course }); assert.equal(again.content.etag, good, 'also after a restart'); again.db.close(); console.error = err;

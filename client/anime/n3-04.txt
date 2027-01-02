@@ -179,7 +179,7 @@ yukopapa 140 sweat cheek,out
 [station mid time=night] Harada smiles at the phone.
 goro 170 happy cheek,down hold=phone,l,38 face=1
 原田> 大丈夫[だいじょうぶ] です 。 練習[れんしゅう] は 、 もう 十分[じゅうぶん] です よ 。 | {大丈夫 You'll be fine}. You've {練習 practiced} {十分 enough}.
-&= oops | かけ直[なお]し | Calling Back | きっと、まだ怒っています was too honest. 怒っているかもしれません, "she may be", would have left him a little room to hope. Harada had to call him back.
+&= oops for=2 | かけ直[なお]し | Calling Back | きっと、まだ怒っています was too honest. 怒っているかもしれません, "she may be", would have left him a little room to hope. Harada had to call him back.
 ^ 「 きっと 怒[おこ]って います 」 は 、 少[すこ]し 強[つよ]すぎました 。 「 怒[おこ]って いる かもしれません 」 なら 、 希望[きぼう] が 残[のこ]ります 。 原田[はらだ] さん は 、 急[いそ]いで かけ直[なお]しました 。
 [station wide time=night] Kumada and Tadokoro both stare at Harada. Harada is holding the phone, and it's gone quiet.
 * clock 23:58

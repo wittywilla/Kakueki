@@ -181,7 +181,7 @@ isamu shock
 * sound sparkle
 isamu love
 tomoe laugh
-&= oops | 足[あし] が 遅[おそ]い の は | Who's Slow? | He blamed Kazuko for being slow. わざと遅れたんだ, "I made us late on purpose", was what he'd been trying to say for fifty years.
+&= oops for=2 | 足[あし] が 遅[おそ]い の は | Who's Slow? | He blamed Kazuko for being slow. わざと遅れたんだ, "I made us late on purpose", was what he'd been trying to say for fifty years.
 ^ 本当[ほんとう] は 「 わざと 遅[おく]れた 」 と 言[い]いたかった の です 。 恥[は]ずかしくて 、 和子[かずこ] さん の せい に して しまいました 。
 [station wide time=night] Kazuko walks away on her own, very fast. Kiyoshi runs after her in his slippers.
 * clock 23:58

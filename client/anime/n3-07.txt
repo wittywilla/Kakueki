@@ -179,7 +179,7 @@ haru sad cheek,down hold=phone,l,48
 kumada happy down,down hold=none
 * sound phone-ring
 ハル> … ケン ？ … 早[はや]く=早い 、 帰[かえ]って=帰る きて=くる ほしい 。 | ...{ケン Ken}? ...I {ほしい want} you to {帰って+きて come home} {早く soon}.
-&= oops | 返[かえ]して ほしい | Give It Back | 返してほしい is "I want it back". 帰ってきてほしい is "I want you back". Two words that sound alike, and Haru said the safe one.
+&= oops for=2 | 返[かえ]して ほしい | Give It Back | 返してほしい is "I want it back". 帰ってきてほしい is "I want you back". Two words that sound alike, and Haru said the safe one.
 ^ 「 返[かえ]す 」 は もの 、 「 帰[かえ]る 」 は 人[ひと] に 使[つか]います 。 ハル は 、 恥[は]ずかしくて 、 炊飯器[すいはんき] の 話[はなし] を して しまいました 。
 [station mid time=night] Haru shouts into the phone. Kumada holds his head.
 * clock 23:58

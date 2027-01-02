@@ -105,7 +105,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 ぶどう|grape
 はちみつ|honey
 強さ|strength
-割り材|a mixer for other drinks
 原材料名：水|ingredients: water
 甘味料|sweetener
 香料|flavoring
@@ -136,7 +135,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 させて|letting, being allowed to (from する)
 税抜き|before tax
 税込み|tax included
-税率|tax rate
 一割|ten percent
 三割|thirty percent
 五割|fifty percent
@@ -245,8 +243,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 追加|adding
 暑さ|the heat
 寄せ|gathered to one side
-据える|to put firmly in place
-据え置き|built in, fixed in place
 茶系|the tea kinds
 縦|vertical; height
 揃える|to line up, to match
@@ -303,7 +299,6 @@ export const VENDING_WORDS = Object.fromEntries(`
 回り|spinning, turning (from 回る)
 何度|how many times
 どうか|whether or not; please
-お近く|near you (polite)
 お戻し|returning (polite)
 おいくら|how much (polite)
 ご連絡|contact (polite)
@@ -519,7 +514,7 @@ C|C
 心許ない|worryingly little
 求めて|looking for; asking for (from 求める)
 求めた|asked for (from 求める)
-ガチャ|capsule toys
+ガチャ|capsule toys (an everyday nickname)
 カプセル|capsule
 ロッカー|locker
 コインロッカー|coin locker
@@ -569,7 +564,6 @@ C|C
 45mm|45 mm
 35mm|35 mm
 200万台|two million machines
-388万台|3.88 million machines
 218万台|2.18 million machines
 未満|less than
 上限|upper limit
@@ -579,7 +573,6 @@ C|C
 カロリー|calories
 完全|complete
 一部|a part
-機内|inside the machine
 補充|restocking
 含めて|including (from 含める)
 すべて|all
@@ -588,7 +581,7 @@ C|C
 遠く|far away
 所在|where something is or lies
 背景|background
-携帯|mobile phone
+携帯|cell phone
 スマートフォン|smartphone
 通報|calling the police or the fire service
 現在地|where you are now
@@ -623,7 +616,6 @@ C|C
 処分|getting rid of
 要|needed
 際|when, on the occasion of
-保冷|keeping cold
 バッグ|bag
 ご利用|using (polite)
 お早め|soon, in good time (polite)
@@ -665,8 +657,6 @@ C|C
 ビニール傘|plastic umbrella
 集めて|collecting (from 集める)
 再生|making new again
-東急|Tōkyū, a railway company
-初日|the first day
 お知らせ|notice
 覚えて|remembering (from 覚える)
 メモ|note
@@ -754,6 +744,50 @@ Q&A|questions and answers
 役所|public office
 鉄道会社|railway company
 ブブッ|bzzt
+10パーセント|10 percent
+消費税|sales tax (consumption tax)
+山本|Yamamoto, a name
+猫舌|someone who can't take hot food or drinks (literally "cat tongue")
+固い|firm, hard
+吹き出します|it sprays out (from 吹き出す)
+140本|140 bottles
+履歴書|résumé
+払えません|can't pay (from 払える)
+付けました|put on, added (from 付ける)
+付けません|don't put on (from 付ける)
+熱め|a little hotter than usual
+ミシン目|a perforated line, for tearing along
+切り離す|to tear or cut off
+切り離して|tearing off (from 切り離す)
+五分後|in five minutes
+作って|making (from 作る)
+甘味|something sweet, a dessert (formal)
+そばがき|a soft dumpling of soba flour
+ぜんざい|sweet red bean soup, with something in it
+替えて|changing (from 替える)
+振りました|waved (from 振る)
+ほぐれる|to loosen up
+お祖父様|your grandfather (very polite)
+お決め|deciding (polite)
+飲み終わりました|finished drinking (from 飲み終わる)
+庫内|inside the machine, where its stock is kept
+内蔵|built in
+すみやか|prompt, without delay
+冷凍庫|freezer
+トイ|toy
+コイン|coin
+生搾り|freshly squeezed
+2021年|the year 2021
+10月|October
+11月|November
+500ml|500 ml
+600ml|600 ml
+195万台|1.95 million machines
+小籠包|soup dumplings
+零時|midnight, twelve o'clock
+かかり|it costs, it takes (from かかる)
+八日間|eight days
+おつり口|where the change comes out
 減って|going down (from 減る)
 間違えて|getting wrong (from 間違える)
 `.trim().split('\n').map(l => l.split('|')));

@@ -159,7 +159,7 @@ fumi puzzled
 水野> それ は 、 長[なが]すぎる=長い わ 。 | No, that's {長すぎる too long}.
 * sound rimshot
 kumada sad
-&= oops | 時間[じかん] どおり に | Right on Time | She said what an angry neighbor is supposed to say. 待ってあげてほしい was what she'd come all this way to shout.
+&= oops for=2 | 時間[じかん] どおり に | Right on Time | She said what an angry neighbor is supposed to say. 待ってあげてほしい was what she'd come all this way to shout.
 ^ 水野[みずの] は 、 怒[おこ]った まま 、 本当[ほんとう] の こと が 言[い]えません でした 。 本当[ほんとう] は 、 「 待[ま]って あげて ほしい 」 と 言[い]いたかった の です 。
 [station wide time=night] Tadokoro bows deeply to Mizuno. Mizuno looks more and more uncomfortable.
 * clock 23:58

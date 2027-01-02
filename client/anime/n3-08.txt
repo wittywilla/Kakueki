@@ -186,7 +186,7 @@ attendant 244 happy head,down wear=uniform face=-1
 田所> … 合格[ごうかく] です 。 | ...{合格 You pass}.
 yamamoto puzzled
 山本> まだ 、 受[う]けて=受ける いません=いる が 。 | I haven't {受けて taken} it {まだ yet}.
-&= oops | 三問目[さんもんめ] | Question Three | やめておきます is "I'd better not". He meant it, for about ten seconds. できるだけやってみます, "I'll try my best", was still in there.
+&= oops for=2 | 三問目[さんもんめ] | Question Three | やめておきます is "I'd better not". He meant it, for about ten seconds. できるだけやってみます, "I'll try my best", was still in there.
 ^ 「 やめて おきます 」 は 、 「 しない こと に します 」 と いう 意味[いみ] です 。 でも 、 山本[やまもと] は 本当[ほんとう] は 、 あきらめたくなかった の です 。
 [station wide time=night] Yamamoto walks away with his head down. Tadokoro runs after him, holding the book.
 * clock 23:58

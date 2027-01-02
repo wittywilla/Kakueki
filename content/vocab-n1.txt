@@ -1,12 +1,12 @@
 # Argument|ろんり|ronri
-根拠|こんきょ|n|grounds for something, basis
+根拠|こんきょ|n|grounds for a claim or belief
 矛盾|むじゅん|vs|contradiction
 前提|ぜんてい|n|premise
 概念|がいねん|n|concept
 見解|けんかい|n|official view, considered opinion
 妥協|だきょう|vs|compromise
 推測|すいそく|vs|guess, conjecture
-示唆|しさ|vs|suggestion, hint
+示唆|しさ|vs|pointing to, suggesting (of data, a remark)
 指摘|してき|vs|pointing something out
 主張|しゅちょう|vs|claim, assertion
 論じる|ろんじる|v1|to discuss, argue
@@ -21,7 +21,7 @@
 遂行|すいこう|vs|carrying out (a task, duty)
 貢献|こうけん|vs|contribution
 破綻|はたん|vs|collapse, bankruptcy
-癒着|ゆちゃく|vs|cosy, corrupt ties; adhesion
+癒着|ゆちゃく|vs|cozy, corrupt ties; adhesion
 汚職|おしょく|n|corruption
 福祉|ふくし|n|welfare
 担う|になう|v5|to shoulder (a role, burden)
@@ -29,11 +29,11 @@
 講じる|こうじる|v1|to take (steps, measures)
 滞る|とどこおる|v5|to fall behind, get held up
 # Fine distinctions|びみょう|bimyou
-緻密|ちみつ|adj-na|precise, finely detailed
+緻密|ちみつ|adj-na|intricate, worked out in fine detail
 顕著|けんちょ|adj-na|striking, very noticeable
-画期的|かっきてき|adj-na|ground-breaking
+画期的|かっきてき|adj-na|groundbreaking
 円滑|えんかつ|adj-na|smooth, without a hitch
-閑静|かんせい|adj-na|quiet (neighbourhood)
+閑静|かんせい|adj-na|quiet (neighborhood)
 健やか|すこやか|adj-na|healthy (growth, children)
 厳か|おごそか|adj-na|solemn (ceremony)
 おびただしい|おびただしい|adj-i|a huge number of, no end of

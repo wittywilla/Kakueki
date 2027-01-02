@@ -186,7 +186,7 @@ mei 170 cry wear=uniform hat=rail
 + console 170 204 100
 運転士> … はい 。 体[からだ] に 悪[わる]い って 、 何度[なんど] も 言[い]った=言う のに 。 | ...{はい Yes}. I {言った told} him {何度+も again and again} it was {体+に+悪い bad for him}.
 * wait 1
-&= oops | だれ も 待[ま]って=待つ いない=いる | Waiting for Nobody | It's hard to say it out loud after five years. 帰ると言ったのに、帰ってこない would've let Kumada in. He waits, and it comes out anyway.
+&= oops for=2 | だれ も 待[ま]って=待つ いない=いる | Waiting for Nobody | It's hard to say it out loud after five years. 帰ると言ったのに、帰ってこない would've let Kumada in. He waits, and it comes out anyway.
 ^ なぎ は 、 最初[さいしょ] は 本当[ほんとう] の こと を 言[い]えません でした 。 でも 、 くまだ は 、 急[いそ]がせないで 、 静[しず]か に 待[ま]ちました 。
 [station mid time=night] Kumada says nothing. He just stands there and waits.
 * clock 0:00
