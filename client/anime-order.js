@@ -123,4 +123,14 @@ export const ORDER = {
     "The Last Page of the Ledger",
   ],
 };
-export const WATCH = {};
+export const WATCH = {
+  "yes-no": {"after":"hello-mike"},
+  "one-two-cat": {"after":"yes-no"},
+  "here-you-are": {"after":"one-two-cat"},
+  "what-color": {"after":"here-you-are"},
+  "delicious": {"after":"what-color"},
+  "big-bench": {"after":"delicious"},
+  "its-gone": {"after":"big-bench"},
+  "i-like-it": {"after":"its-gone"},
+  "good-night": {"after":"i-like-it"},
+};
