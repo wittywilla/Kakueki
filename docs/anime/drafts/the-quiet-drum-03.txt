@@ -7,8 +7,8 @@
 @ cast ひびき noa F Hibiki
 @ cast たける kai Y Takeru
 @ cast さき hina M Saki
-@ cast 藤田[ふじた] fumi D Fujita
-@ cast 堀[ほり] isamu K Hori
+@ cast 藤田 fumi D Fujita
+@ cast 堀 isamu K Hori
 @ word 太鼓[たいこ] | a Japanese drum
 @ word 打[う]つ | to hit, to play (a drum)
 @ word 打[う]たないで | don't hit, don't play
@@ -67,7 +67,7 @@ fumi plain up,down hold=xn5tstick,l,110
 * wait 1.4
 fumi plain down,down hold=none
 * wait .5
-[xn5thall mid] Fujita hasn't looked at the drum at all. She's looking at Hibiki's face.
+[xn5thall mid] Fujita isn't looking at her own hands at all. She's looking at Hibiki's face.
 fumi 244 plain
 noa 96 puzzled
 藤田> … 今[いま] 、 あった=ある ？ | ...{あった Was} (it there) just {今 now}?
@@ -116,14 +116,14 @@ fumi 318 sweat
 noa 102 plain
 kai 58 plain
 hina 20 plain
-堀[ほり]> 新[あたら]しい 皮[かわ] が いります=いる ね 。 一[いっ]か月[げつ] です 。 | (It) {いります needs} a {新しい new} {皮 skin}. (That) {です is} {一か月 one month}.
+堀> 新[あたら]しい 皮[かわ] が いります=いる ね 。 一[いっ]か月[げつ] です 。 | (It) {いります needs} a {新しい new} {皮 skin}. (That) {です is} {一か月 one month}.
 hina shock
 kai shock
 さき> 一[いっ]か月[げつ] ？ ！ お祭[まつ]り は 、 十月[じゅうがつ] です ！ | {一か月 One month}?! The {お祭り festival} {です is} (in) {十月 October}!
-堀[ほり]> お祭[まつ]り の 前[まえ] に 、 できます=できる よ 。 | (It) {できます will be ready} {前+に before} the {お祭り festival}.
+堀> お祭[まつ]り の 前[まえ] に 、 できます=できる よ 。 | (It) {できます will be ready} {前+に before} the {お祭り festival}.
 isamu puzzled
 * wait .5
-堀[ほり]> … たぶん 。 | ...{たぶん Probably}.
+堀> … たぶん 。 | ...{たぶん Probably}.
 hina dizzy
 * sound char-giggle
 [xn5tworkshop wide] The skin is off. The drum lies open on the floor, and it's dark inside. All three children lean over the edge.
@@ -134,7 +134,7 @@ kai 170 puzzled g=176 under=1
 hina 232 puzzled lean=-14
 isamu 292 happy
 fumi 44 sweat
-堀[ほり]> 中[なか] に 、 名前[なまえ] が あります=ある よ 。 打[う]った=打つ 人[ひと] の 名前[なまえ] です 。 | {あります There are} {名前 names} {中 inside}. (They) {です are} the {名前#2 names} of the {人 people} (who) {打った played} (it).
+堀> 中[なか] に 、 名前[なまえ] が あります=ある よ 。 打[う]った=打つ 人[ひと] の 名前[なまえ] です 。 | {あります There are} {名前 names} {中 inside}. (They) {です are} the {名前#2 names} of the {人 people} (who) {打った played} (it).
 藤田> … あ 。 見[み]なくて=見る も いい よ 。 | ...{あ Oh}. (You) {見なくて+も+いい don't have to look}.
 * mark inside
 [xn5tinside close] The inside of the drum, very close. There's old writing on the wood: names, and under one of them, two words.
@@ -186,7 +186,7 @@ noa 200 shock
 isamu 288 happy
 noa 104 plain down,hold hold=brush,r,70
 fumi 42 happy
-堀[ほり]> 名前[なまえ] を 、 どうぞ 。 皮[かわ] は 、 名前[なまえ] の 後[あと] です 。 | (Your) {名前 name}, {どうぞ please}. The {皮 skin} {です is} {後 after} the {名前#2 name}.
+堀> 名前[なまえ] を 、 どうぞ 。 皮[かわ] は 、 名前[なまえ] の 後[あと] です 。 | (Your) {名前 name}, {どうぞ please}. The {皮 skin} {です is} {後 after} the {名前#2 name}.
 藤田> 何[なに] を 書[か]いて=書く も いい よ 。 | (You) {書いて+も+いい may write} {何 anything}.
 * wait .6
 * sound write
@@ -212,7 +212,7 @@ kai puzzled
 ひびき> うん 。 | {うん Right}.
 * wait 1
 &= next | 音[おと] の ない 太鼓[たいこ] | A Drum With No Sound
-[xn5triver wide] On the river bank, three children hit the empty air, all at the same moment. There isn't a drum anywhere.
+[xn5triver wide] On the river bank, three children hit the empty air, all at the same moment. There's nothing there to hit.
 * noise stream
 kai 70 happy up,hold hold=xn5tstick,l,80;xn5tstick,r,80
 noa 170 happy up,hold hold=xn5tstick,l,110;xn5tstick,r,110

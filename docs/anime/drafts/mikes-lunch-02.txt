@@ -44,8 +44,8 @@ kuro puzzled
 * titles
 % 何[なん] の 本[ほん] ？ | What Kind of Book?
 [xn5mharbor mid] Kuro walks around Mike with narrow eyes. Mike turns, too, and keeps the book in front.
-mike 184 sweat hold,down hold=book,l,84
-kuro 80 smug
+kuro 70 smug
+mike 196 sweat hold,down hold=book,l,84
 クロ> だれ の 本[ほん] です か 。 | {だれ+の Whose} {本 book} {です is} (it)?
 ミケ> わたし の 本[ほん] です 。 | (It) {です is} {わたし+の my} {本 book}.
 クロ> じゃあ 、 猫[ねこ] の 本[ほん] です ね 。 | {じゃあ Then} (it) {です is} a {猫+の cat's} {本 book}, right?
@@ -80,8 +80,8 @@ kuro laugh
 mike shock
 * react kuro laugh
 [xn5mharbor mid] The smell is very strong now. Kuro's beak is almost in the book.
-mike 196 sweat hold,down hold=book,l,84
-kuro 110 smug
+kuro 84 smug
+mike 200 sweat hold,down hold=book,l,84
 ?> クロ | ミケ さん 、 どこ に 行[い]きます=行く か 。 | {ミケ Mike}, {どこ where} will (you) {行きます go}? | ミケ
 - right | 海[うみ] に 行[い]きます=行く 。 | (I) will {行きます go} to {海 the sea}.
 - near | 海[うみ] で 行[い]きます=行く 。 | (I) will {行きます go} by {海 sea}. | 海[うみ] で ？ … ミケ さん は 、 船[ふね] です か 。 | By {海 sea}? ...{です Are} (you) a {船 boat}, {ミケ Mike}?
@@ -104,8 +104,8 @@ mike tired
 ミケ> … はい 。 あります=ある 。 | ...{はい Yes}. (It) {あります does}.
 * mark tail
 [xn5mharbor mid] Mike sits down with the packet. Kuro comes and stands close by.
-mike 190 sad hold,down hold=xn5mpack,l,130
-kuro 80 plain
+kuro 70 plain
+mike 206 sad hold,down hold=xn5mpack,l,130
 クロ> 魚[さかな] です ね 。 | (It) {です is} a {魚 fish}, right?
 ミケ> … 魚[さかな] です 。 | ...(It) {です is} a {魚 fish}.
 * wait .6

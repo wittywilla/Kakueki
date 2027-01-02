@@ -7,8 +7,8 @@
 @ cast ひびき noa F Hibiki
 @ cast たける kai Y Takeru
 @ cast さき hina M Saki
-@ cast 藤田[ふじた] fumi D Fujita
-@ cast お父[とう]さん kofi R Dad
+@ cast 藤田 fumi D Fujita
+@ cast お父さん kofi R Dad
 @ word 太鼓[たいこ] | a Japanese drum
 @ word 打[う]つ | to hit, to play (a drum)
 @ word 打[う]ったり | hitting, among other things
@@ -78,7 +78,7 @@ kai puzzled
 * mark four
 * wait .6
 % 家[いえ] の 太鼓[たいこ] | The Drums at Home
-[room wide] Hibiki is on the floor at home with two long sticks, a pillow and a cooking pot. There's no drum in this house.
+[room wide] Hibiki is on the floor at home with two long sticks, a pillow and a cooking pot. There's nothing else to hit in this house.
 * noise home
 + xn5tpillow 128 190 110
 + xn5tpot 226 190 100
@@ -90,20 +90,20 @@ noa 178 happy pose=seiza hold,hold hold=xn5tstick,l,90;xn5tstick,r,90
 * sound ding
 * wait .7
 kofi 40 happy feet=slippers up,up from=left by=run in=.7
-お父[とう]さん> いい ね ！ ！ ひびき ！ ！ | (That's) {いい good}, isn't it?! {ひびき Hibiki}!! | shout
+お父さん> いい ね ！ ！ ひびき ！ ！ | (That's) {いい good}, isn't it?! {ひびき Hibiki}!! | shout
 noa shock
 * react noa surprised
 ひびき> … お父[とう]さん 。 まだ 、 「 三[さん] 」 。 | ...{お父さん Dad}. (I'm) {まだ still} (on) "{三 three}."
-[room mid] Dad squats down and looks at the pillow, and then at the pot.
+[room mid] Dad has a look at all of this, and then at Hibiki.
 kofi 96 puzzled
 noa 232 plain
-?> お父[とう]さん | 毎日[まいにち] 、 何[なに] を して=する いる の ？ | {何 What} (are you) {して+いる doing} {毎日 every day}? | ひびき
+?> お父さん | 毎日[まいにち] 、 何[なに] を して=する いる の ？ | {何 What} (are you) {して+いる doing} {毎日 every day}? | ひびき
 - right | まくら を 打[う]ったり=打つ 、 なべ を 打[う]ったり=打つ して=する いる 。 | (I'm) {して+いる doing} things like {打ったり hitting} the {まくら pillow} and {打ったり#2 hitting} the {なべ pot}.
 - near | まくら が 打[う]ったり=打つ 、 なべ が 打[う]ったり=打つ して=する いる 。 | The {まくら pillow} and the {なべ pot} (are) {して+いる doing} things like {打ったり hitting}. | まくら が ？ ！ … だれ を ？ ！ | The {まくら pillow} (is)?! ...{だれ Who}?!
 - near | まくら を 打[う]ったり=打つ 、 なべ を 食[た]べたり=食べる して=する いる 。 | (I'm) {して+いる doing} things like {打ったり hitting} the {まくら pillow} and {食べたり eating} the {なべ pot}. | なべ を ？ ！ … ご飯[はん] 、 もう すぐ だ よ ！ | The {なべ pot}?! ...{ご飯 Dinner} (is) {もう+すぐ nearly} (ready)!
 * wait .4
 kofi happy
-お父[とう]さん> そう か ！ じゃあ 、 お父[とう]さん も ！ | {そう+か I see}! {じゃあ Then} {お父さん Dad}, {も too}!
+お父さん> そう か ！ じゃあ 、 お父[とう]さん も ！ | {そう+か I see}! {じゃあ Then} {お父さん Dad}, {も too}!
 * sound crash
 noa dizzy
 * wait .8
@@ -231,7 +231,7 @@ hina 290 puzzled ear,down feet=slippers
 たける> うん 。 ない 。 | {うん Right}. (There) {ない isn't}.
 藤田> … 古[ふる]い 太鼓[たいこ] だ から ね 。 | ...{から Because} (it) {だ is} an {古い old} {太鼓 drum}, you know.
 * wait .6
-[xn5thall close] Hibiki looks up at the big drum, and doesn't look away.
+[xn5thall close] Hibiki listens, and doesn't look away.
 noa 170 sad
 ひびき> … でも 、 「 ジー 」 。 | ...{でも But}, "{ジー jii}."
 * wait 1.2

@@ -7,8 +7,8 @@
 @ cast ひびき noa F Hibiki
 @ cast たける kai Y Takeru
 @ cast さき hina M Saki
-@ cast 藤田[ふじた] fumi D Fujita
-@ cast お父[とう]さん kofi R Dad
+@ cast 藤田 fumi D Fujita
+@ cast お父さん kofi R Dad
 @ cast ドン - J The drum
 @ word 太鼓[たいこ] | a Japanese drum
 @ word 打[う]つ | to hit, to play (a drum)
@@ -162,7 +162,7 @@ fumi happy down,down hold=none
 藤田> 次[つぎ] は 、 ひびき さん ね 。 | {次 Next} (is) {ひびき Hibiki}, all right?
 &= always
 % 夜[よる] の 太鼓[たいこ] | The Drum at Night
-[xn5thall wide time=night cut=fade] Ten o'clock, and the hall is dark. Hibiki has come back for a blue water bottle. The big drum stands alone.
+[xn5thall wide time=night cut=fade] Late that evening, and the hall is dark. Hibiki has come back for a blue water bottle. The big drum stands alone.
 * noise wind
 * clock 22:00
 + xn5tbig 236 190 100 back
@@ -195,16 +195,16 @@ noa love
 noa 150 shock feet=slippers
 kofi 48 happy feet=slippers from=left by=run in=.7
 * sound door-slide
-お父[とう]さん> ひびき ！ ！ 忘[わす]れ物[もの] 、 あった=ある ？ ！ | {ひびき Hibiki}!! Was your {忘れ物 lost thing} {あった there}?! | shout
+お父さん> ひびき ！ ！ 忘[わす]れ物[もの] 、 あった=ある ？ ！ | {ひびき Hibiki}!! Was your {忘れ物 lost thing} {あった there}?! | shout
 noa angry
 ひびき> しー ！ | {しー Shh}!
 kofi puzzled
-お父[とう]さん> え ？ | {え Huh}?
+お父さん> え ？ | {え Huh}?
 noa plain
 ひびき> … 雷[かみなり] の 後[あと] で 、 太鼓[たいこ] が 「 んー 」 と 言[い]った=言う 。 | ...{後+で After} the {雷 thunder}, the {太鼓 drum} {言った said} "{んー hmmm}."
 * sound thunder
 * wait 1.6
-お父[とう]さん> … 何[なに] も 、 聞[き]こえなかった=聞こえる よ 。 | ...(I) {聞こえなかった couldn't hear} {何+も anything}.
+お父さん> … 何[なに] も 、 聞[き]こえなかった=聞こえる よ 。 | ...(I) {聞こえなかった couldn't hear} {何+も anything}.
 noa happy
 ひびき> 小[ちい]さい 音[おと] 。 とても 、 小[ちい]さい 音[おと] 。 | A {小さい quiet} {音 sound}. A {とても very} {小さい#2 quiet} {音#2 sound}.
 * wait .8

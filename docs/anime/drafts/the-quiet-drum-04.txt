@@ -7,8 +7,8 @@
 @ cast ひびき noa F Hibiki
 @ cast たける kai Y Takeru
 @ cast さき hina M Saki
-@ cast 藤田[ふじた] fumi D Fujita
-@ cast お父[とう]さん kofi R Dad
+@ cast 藤田 fumi D Fujita
+@ cast お父さん kofi R Dad
 @ word 太鼓[たいこ] | a Japanese drum
 @ word 打[う]つ | to hit, to play (a drum)
 @ word お祭[まつ]り | a festival
@@ -27,7 +27,7 @@
 @ word ひびき | Hibiki, a name that also means "echo"
 @ word たける | Takeru, a name
 @ word さき | Saki, a name
-[xn5triver wide] September. On the river bank, three children hit the empty air, all at the same moment. There isn't a drum anywhere.
+[xn5triver wide] September. On the river bank, three children hit the empty air, all at the same moment. There's nothing there to hit.
 * noise stream
 kai 70 plain up,hold hold=xn5tstick,l,80;xn5tstick,r,80
 noa 170 plain up,hold hold=xn5tstick,l,110;xn5tstick,r,110
@@ -62,11 +62,11 @@ kofi 40 happy up,up from=left by=run in=.7
 kai 130 puzzled hold,hold hold=xn5tstick,l,80;xn5tstick,r,80
 noa 210 shock hold,hold hold=xn5tstick,l,110;xn5tstick,r,110
 hina 290 puzzled hold,hold hold=xn5tstick,l,80;xn5tstick,r,80
-お父[とう]さん> いい 音[おと] だ ね ！ ！ | (It) {だ is} a {いい good} {音 sound}!! | shout
+お父さん> いい 音[おと] だ ね ！ ！ | (It) {だ is} a {いい good} {音 sound}!! | shout
 * wait .8
 さき> … 音[おと] は 、 ない です 。 | ...(There) {ない+です isn't} a {音 sound}.
 kofi sweat
-お父[とう]さん> … え ？ | ...{え Huh}?
+お父さん> … え ？ | ...{え Huh}?
 * sound char-giggle
 * wait .5
 [xn5thall wide cut=fade] The last week of September. The big drum is back in the hall, with a clean white skin. The teacher waits beside it.
@@ -104,11 +104,11 @@ hina 282 sweat g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5ts
 たける> うるさい ね ！ | (It's) {うるさい noisy}! | shout
 ひびき> … こわい 。 | ...(I'm) {こわい scared}.
 たける> え ？ ！ 何[なに] ？ ！ | {え Huh}?! {何 What}?! | shout
-[xn5tstreet wide] From the stage, you can see only the backs of heads. Everybody talks, laughs and buys things. Nobody looks at the drums.
+[xn5tstreet wide] The festival from behind: only the backs of heads. Everybody talks, laughs and buys things. Nobody is listening.
 + xn5tcrowd 170 204 100
 fumi 300 sweat g=176
 kofi 42 happy g=176 up,up
-お父[とう]さん> ひびき ！ ！ 頑張[がんば]って=頑張る ！ ！ | {ひびき Hibiki}!! {頑張って Good luck}!! | shout
+お父さん> ひびき ！ ！ 頑張[がんば]って=頑張る ！ ！ | {ひびき Hibiki}!! {頑張って Good luck}!! | shout
 藤田> … 静[しず]か に 。 静[しず]か に ！ | ...{静か Quiet}. {静か#2 Quiet}!
 * wait .6
 藤田> … だめ だ ね 。 | ...(It) {だ is} {だめ no good}.
@@ -146,7 +146,7 @@ kofi 300 happy g=176 up,out
 * sound taiko
 * wait .3
 * sound taiko
-お父[とう]さん> 始[はじ]まった=始まる ！ ！ | (It) {始まった has begun}!! | shout
+お父さん> 始[はじ]まった=始まる ！ ！ | (It) {始まった has begun}!! | shout
 * wait .5
 kai puzzled
 たける> … だれ も 、 見[み]て=見る いない=いる 。 | ...{だれ+も Nobody} {見て+いない is watching}.
@@ -165,7 +165,7 @@ kai 62 plain g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tsti
 hina 282 plain g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5tstick,r,80 under=1
 * wait 1.5
 * noise cafe
-お父[とう]さん> … ひびき は 、 どうして 打[う]たない=打つ の ？ | ...{どうして Why} {打たない won't} {ひびき Hibiki} {打たない play}? | off
+お父さん> … ひびき は 、 どうして 打[う]たない=打つ の ？ | ...{どうして Why} {打たない won't} {ひびき Hibiki} {打たない play}? | off
 藤田> しー 。 | {しー Shh}. | off
 * noise none
 * wait 1.5
@@ -202,7 +202,7 @@ hina 282 happy g=176 wear=happi hat=headband hold,hold hold=xn5tstick,l,80;xn5ts
 kofi 130 sweat g=180
 fumi 214 happy g=180 up,down
 藤田> お父[とう]さん も 、 踊[おど]って=踊る ！ | {お父さん Dad}, (you) {踊って dance}, {も too}!
-お父[とう]さん> え 、 ぼく ？ … こわい です 。 | {え Huh}, {ぼく me}? ...(I) {です am} {こわい scared}.
+お父さん> え 、 ぼく ？ … こわい です 。 | {え Huh}, {ぼく me}? ...(I) {です am} {こわい scared}.
 fumi laugh
 藤田> みんな 、 そう です よ ！ | {みんな Everybody} {です is} {そう like that}!
 * wait .4
@@ -230,7 +230,7 @@ noa puzzled down,hold
 kai puzzled hold,hold
 hina puzzled hold,hold
 * wait 1
-[xn5triver wide time=night cut=fade] The river at night, with the dark houses on the other side. There's nobody here. And from over there, a drum.
+[xn5triver wide time=night cut=fade] The river at night, with the dark houses on the other side. There's nobody here. And from over there, a sound.
 * noise stream
 * wait 1
 * sound taiko

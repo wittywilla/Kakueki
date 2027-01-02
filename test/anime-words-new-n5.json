@@ -153,9 +153,10 @@
   "awning": "xn5mshop"
  },
  "the-quiet-drum": {
-  "drum": "xn5tbig xn5tbigtear xn5tsmall xn5topen xn5tskin",
+  "drum": "xn5tbig xn5tbigtear xn5tsmall xn5topen xn5tskin xn5tedge xn5tinside xn5tinsidenew",
   "drums": "xn5tbig xn5tsmall",
-  "big drum": "xn5tbig xn5tbigtear xn5topen",
+  "finger": "kai",
+  "big drum": "xn5tbig xn5tbigtear xn5topen xn5tedge",
   "stick": "xn5tstick",
   "sticks": "xn5tstick",
   "window": "xn5thall xn5tworkshop",
