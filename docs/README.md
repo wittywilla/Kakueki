@@ -10,7 +10,7 @@
 |---|---|---|---|---|
 | **[Kakueki for computers](DESKTOP.md)** | No | Yes | Yes | Mac, Windows and Linux |
 | **[Kakueki for phones and tablets](MOBILE.md)** | No | Yes | Yes | iPhone, iPad and Android |
-| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small phone and tablet app, if you have a server |
+| **[Kakueki Lite](MOBILE.md)** | **Yes** | Yes | After connecting once | A small app for any device, if you have a server |
 | **[Your browser](INSTALL.md#4-install-the-app-on-each-device)** | **Yes** | Yes | After connecting once | Any device, with nothing to download |
 
 To study offline with a server, its address needs https. The iPhone and iPad apps don't need that.
