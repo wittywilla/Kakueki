@@ -14,4 +14,6 @@ export const ANIME = [
   { id: 'a-n2-2', level: 'N2', series: 'section-chief-penda-works-late', showJa: 'ペン田[だ] 係長[かかりちょう] の 残業[ざんぎょう]', show: 'Section Chief Penda Works Late', n: 2, title: '申請書[しんせいしょ] の 申請書[しんせいしょ]', en: 'A Form to Request a Form', mins: 9, file: 'n2-02.txt', star: ['penda', 'ponkotsu'], bg: 'office' },
   { id: 'a-n2-3', level: 'N2', series: 'section-chief-penda-works-late', showJa: 'ペン田[だ] 係長[かかりちょう] の 残業[ざんぎょう]', show: 'Section Chief Penda Works Late', n: 3, title: '左[ひだり] の 靴[くつ]', en: 'The Left Shoe', mins: 9, file: 'n2-03.txt', star: ['penda', 'mei'], bg: 'office' },
   { id: 'a-n1-1', level: 'N1', series: 'the-moonlit-timetable', showJa: '月下[げっか] の 時刻表[じこくひょう]', show: 'The Moonlit Timetable', n: 1, title: '欠番[けつばん]', en: 'The Missing Number', mins: 9, file: 'n1-01.txt', star: ['mei', 'jii'], bg: 'library' },
+  { id: 'a-heart-1', level: 'N4', series: 'one-stop-at-a-time', showJa: '一駅[ひとえき] ずつ', show: 'One Stop at a Time', n: 1, title: '少[すこ]し おくれて', en: 'Half a Beat Late', mins: 6, file: 'heart-01.txt', star: ['shigeru', 'akari'], bg: 'park' },
+  { id: 'a-heart-2', level: 'N2', series: 'one-stop-at-a-time', showJa: '一駅[ひとえき] ずつ', show: 'One Stop at a Time', n: 2, title: '紙[かみ]づまり', en: 'Paper Jam', mins: 8, file: 'heart-02.txt', star: ['shiori', 'jun'], bg: 'office' },
 ];

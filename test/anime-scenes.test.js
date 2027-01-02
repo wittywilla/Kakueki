@@ -28,13 +28,15 @@ const N5 = {
 for (const [word, by] of Object.entries(N5)) SHOWN[word] = [SHOWN[word], by].filter(Boolean).join(' ');
 // Drawn for the N4 series (anime-sets-n4.js).
 for (const [word, more] of Object.entries({ 'form': 'n4resume', 'piece of paper|sign': 'n4wet n4poster' })) SHOWN[word] = [SHOWN[word], more].filter(Boolean).join(' ');
+// Drawn for the stories about ordinary hard days (anime-sets-heart.js).
+for (const [word, more] of Object.entries({ 'cups?': 'h4oldcup coffee', 'glass(?!es)': 'water glass', 'Aoki|Ken': 'yone' })) SHOWN[word] = [SHOWN[word], more].filter(Boolean).join(' ');
 // Named in the words on purpose, but not in the picture: who somebody is pointing at, or what has just gone.
 const UNSEEN = { 'n4-01.txt': [/The train has gone/] };
 const drawn = x => { const all = new Set([x.bg, x.weather]), q = o => { if (!o) return; for (const v of [].concat(o.hold || [])) all.add(Array.isArray(v) ? v[0] : v); for (const k of ['wear', 'hat', 'feet', 'pose']) if (o[k]) all.add(o[k]); if (o.gloves) all.add('gloves'); };
   for (const p of x.prop || []) all.add(p[0]); for (const w of x.who || []) { all.add(w[0]); q(w[3]); } for (const t of x.steps) { if (t.t === 'prop') all.add(t.prop[0]); if (t.t === 'fig') { all.add(t.name); q(t.q); } if (t.t === 'weather') all.add(t.name); } return all; };
 export function missing(x) { const all = drawn(x), out = []; for (const [word, by] of Object.entries(SHOWN)) { const m = x.alt.match(new RegExp(`(?<![\\w-])(?:${word})(?![\\w-])`)); if (m && !by.split(' ').some(n => all.has(n))) out.push(m[0]); } return out; }
 
-for (const f of fs.readdirSync(DIR).filter(f => /^n\d.*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
+for (const f of fs.readdirSync(DIR).filter(f => /^(n\d|heart).*\.txt$/.test(f))) test(`${f}: everything a scene's description names is in its picture`, () => {
   const m = parseStories(fs.readFileSync(new URL(f, DIR), 'utf8')).stories[0], scenes = [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...(m.always?.scenes || []), ...(m.next?.scenes || [])]; assert.ok(scenes.length > 10);
   assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
 });

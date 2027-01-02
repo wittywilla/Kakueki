@@ -32,3 +32,8 @@
 @ season 1 13 | 紙[かみ] の 上[うえ] の 線[せん] | The Line on the Paper
 @ season 2 13 | 乗客[じょうきゃく] たち | The Passengers
 @ about In an old timetable there's a train drawn by hand, in red, with no number. Officially, it never ran.
+## one-stop-at-a-time | N4 | 一駅[ひとえき] ずつ | One Stop at a Time
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme one-stop-at-a-time
+@ season 1 2 | ふつう の 日[ひ] | Ordinary Days
+@ about Two separate stories about people on a hard stretch of the line, and the people sitting next to them.

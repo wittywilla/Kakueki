@@ -5,12 +5,14 @@ const file = f => readFileSync(new URL('../client/anime/' + f, import.meta.url),
 const scenes = m => [...m.scenes, ...(m.endings || []).flatMap(e => e.scenes), ...['before', 'always', 'next'].flatMap(k => m[k]?.scenes || [])], lines = m => scenes(m).flatMap(x => x.steps.filter(t => t.t === 'say' || t.t === 'talk'));
 const japanese = m => [m.title, ...lines(m).flatMap(t => [t.jp, ...(t.options || []).flatMap(o => [o.jp, ...(o.back ? [o.back.jp] : [])])]), ...m.asks.flatMap(a => [a.q, ...a.o]), ...(m.endings || []).map(e => e.jp), ...scenes(m).filter(x => x.chapter).map(x => x.chapter.jp), ...(m.next ? [m.next.jp] : [])];
 
+// Two separate stories at two levels, kept together because they're about the same thing.
+const MIXED = 'one-stop-at-a-time';
 test('the series file has one series for each level, each with a studio and a song', () => {
-  assert.deepEqual(problems, []); assert.deepEqual(series.map(s => s.level), ['N5', 'N4', 'N3', 'N2', 'N1']); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
+  assert.deepEqual(problems, []); assert.deepEqual(series.filter(s => s.id !== MIXED).map(s => s.level), ['N5', 'N4', 'N3', 'N2', 'N1']); for (const s of series) assert.ok(s.studio && s.theme && s.about, s.id);
 });
 test('the list and the episode files agree', () => {
   assert.deepEqual(ANIME.map(a => a.file).sort(), readdirSync(new URL('../client/anime/', import.meta.url)).filter(f => f.endsWith('.txt') && f !== 'series.txt').sort()); assert.equal(new Set(ANIME.map(a => a.id)).size, ANIME.length);
-  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && s.level === (m.level === 'NEW' ? 'N5' : m.level)), a.id); assert.ok(a.star.length <= 2); }
+  for (const a of ANIME) { const r = load(a); assert.deepEqual(r.problems, [], a.file); const [m] = r.stories; assert.deepEqual([m.id, m.level, m.series, m.number, m.title, m.en, m.kind], [a.id, a.level, a.series, a.n, a.title, a.en, 'anime']); assert.ok(series.some(s => s.id === m.series && (s.id === MIXED || s.level === (m.level === 'NEW' ? 'N5' : m.level))), a.id); assert.ok(a.star.length <= 2); }
 });
 test('every episode has questions to answer, two endings, and a quiz with explanations', () => {
   for (const a of ANIME) { const [m] = load(a).stories, talks = lines(m).filter(t => t.t === 'talk'); assert.ok(talks.length >= 2, a.id); assert.ok(talks.every(t => t.as && t.figure), a.id); assert.ok(talks.some(t => t.options.some(o => o.kind === 'wrong')) && talks.some(t => t.options.some(o => o.kind === 'near')), a.id); assert.deepEqual(m.endings.map(e => e.end), ['good', 'oops']); assert.ok(m.asks.length >= 3 && m.asks.every(q => q.why && q.en && q.o.length === 3), a.id); }
@@ -36,7 +38,7 @@ test('the newcomer episode stays short, and its answers are in English too', () 
 });
 test('every episode is part of a serial: chapters, a cliffhanger after both endings, a preview and a stamp', async () => {
   const { ANIME_STAMPS } = await import('../client/stamp-anime.js'), { stampsFrom } = await import('../scripts/anime-stamps.js'); assert.deepEqual(ANIME_STAMPS, stampsFrom(), 'run: node scripts/anime-stamps.js');
-  for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1) assert.ok(m.before, `${a.id} needs a recap`); }
+  for (const a of ANIME) { const [m] = load(a).stories; assert.ok(scenes(m).filter(x => x.chapter).length >= 3, a.id); assert.ok(m.always && m.next && m.stamp, a.id); if (a.n > 1 && a.series !== MIXED) assert.ok(m.before, `${a.id} needs a recap`); }
 });
 test('a character has the same voice everywhere, and one that suits how they look', async () => {
   const { ALWAYS, ROLE, SUITS } = await import('../client/cast.js'), { WHO } = await import('../client/story-names.js');
