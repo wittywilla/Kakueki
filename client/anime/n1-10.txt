@@ -142,6 +142,7 @@ mike 262 happy g=150 k=.62
 源> 戸[と] が 、 半分[はんぶん] で 止[と]まる か 。 いい おふくろさん だ 。 直[なお]しちゃ いかん ぞ 。 | So the door stops halfway. She's a good mother. Don't you go fixing it.
 mei happy
 月島> はい 。 … 道具[どうぐ] は 、 持[も]って=持つ 帰[かえ]りました=帰る 。 | No. ...I took my tools home again.
+源> それ が いい 。 うるさい 戸[と] は 、 留守番[るすばん] より 役[やく] に 立[た]つ 。 | Good. A noisy door's more use than a watchman.
 * wait 1.2
 [n1lineday mid] Gen brushes the crumbs off his hands, and nods at the track.
 * clock none

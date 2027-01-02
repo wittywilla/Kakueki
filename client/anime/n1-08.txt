@@ -237,7 +237,7 @@ mei shock
 ?? 「 三[みっ]つ目[め] 」 の たい焼[や]き は 、 だれ の ため の もの だった=です か 。 | 昼食[ちゅうしょく] を 取[と]らず に 働[はたら]く 、 月島[つきしま] の ため 。 | いつも 腹[はら] を すかせて いる 、 ミケ の ため 。 | 亡[な]くなった=亡くなる 妻[つま] の 、 お墓[はか] に 供[そな]える ため 。
 = wife | It was two for forty years. It became three a month ago, when somebody who skipped lunch arrived in the records room. | Who was the third taiyaki for?
 ^ ひと月[つき] 前[まえ] に 三[みっ]つ に 増[ふ]えた の は 、 「 資料室[しりょうしつ] に 、 昼[ひる] を 食[く]わん の が 一人[ひとり] いる 」 から でした 。 つまり 、 月島[つきしま] の 分[ぶん] です 。
-[street mid] Ms. Tani holds the warm bag out. Tsukishima takes it in both arms, like something that could break.
+[street mid] Ms. Tani holds the warm bag out. Tsukishima takes it very carefully, like something that could break.
 * noise crowd
 gran 262 happy
 mei 110 sad wear=overcoat down,hold hold=taiyakibag,r,70
@@ -256,7 +256,7 @@ mei plain
 + n1framedown 290 79 62
 jii 116 plain pose=seiza hat=flat wear=overcoat
 * wait 2
-[room mid time=evening] Tsukishima has come in, out of breath, with the bag in her arms. Behind her, the wall is covered in notes. One of them is new.
+[room mid time=evening] Tsukishima has come in, out of breath, with the bag in her hand. Behind her, the wall is covered in notes. One of them is new.
 * noise crickets
 + n1notes 110 96 120 back
 mei 236 sweat wear=overcoat down,hold hold=taiyakibag,r,70
