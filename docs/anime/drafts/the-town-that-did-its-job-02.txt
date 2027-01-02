@@ -150,6 +150,8 @@ kuze 240 sweat down,hold hold=pen,r
 久世> どうして 、 名前[なまえ] まで … 。 | {どうして Why} (the) {名前 names}, {まで even}...?
 浜野> 「 危[あぶ]ない ！ 」 より 、 名前[なまえ] の ほう が 、 子供[こども] は 早[はや]く 止[と]まる の よ 。 | {子供 Children} {止まる stop} {早く faster} for (their) {名前 name} {より than} (for) "{危ない Watch out}!"
 * mark names
+久世> … それ は 、 安全[あんぜん] の ため 、 です よ ね 。 | ...{それ That} {です is} {ため for} {安全+の safety}, {よ+ね right}?
+浜野> さあ 。 楽[たの]しい から よ 。 | {さあ Who knows}? {から Because} (it's) {楽しい fun}.
 * wait .8
 [library mid cut=wipe] The library. Tachikawa answers without looking up. But she has put her pen down.
 kuze 92 plain down,hold hold=pen,r
@@ -169,6 +171,8 @@ nur sad
 久世> … それ は 、 業務[ぎょうむ] です か 。 | ...{です Is} {それ that} {業務 a duty}?
 立川> いいえ 。 | {いいえ No}.
 * mark copy
+久世> … では 、 何[なん] です か 。 | ...{では Then} {何 what} {です is} (it)?
+立川> … お答[こた]え しかねます=しかねる 。 | ...(I'm) {お答え+しかねます not able to answer}.
 * sound machine-button
 * wait 1.5
 % 書[か]いた=書く とたん に | The Moment You Write It Down

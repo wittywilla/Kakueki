@@ -34,6 +34,8 @@
 @ word 八十万部[はちじゅうまんぶ] | 800,000 copies
 @ word 一度[いちど]も | not even once
 @ word 二回目[にかいめ] | the second time
+@ word 三通[さんつう] | three letters
+@ word 探偵[たんてい] | a detective
 [xn2editroom mid] Ayase and Emoto stand on either side of a white envelope. Neither of them wants to be the one to pick it up.
 * clock 15:30
 * noise office
@@ -51,6 +53,8 @@ emoto shock
 + xn2readerenvelope 170 106 166
 綾瀬> 「 海[うみ] の 見[み]える ホーム 」 。 … お年寄[としよ]り の 、 施設[しせつ] です ね 。 | "{ホーム Home} {見える with a view} of the {海 sea}". ...(It) {です is} a {施設 home} for {お年寄り+の older people}, {ね isn't it}? | off
 江本> 有名[ゆうめい] に なる と 、 必[かなら]ず 来[く]る ん です 、 こういう 手紙[てがみ] が 。 | {と When} (a book) {なる gets} {有名 famous}, {手紙 letters} {こういう like this} {必ず always} {来る come}. | off
+綾瀬> 前[まえ] に も ？ | {前+に+も Before, too}? | off
+江本> 去年[きょねん] は 、 「 猫[ねこ] の 探偵[たんてい] は 、 うち の 猫[ねこ] です 」 と いう の が 、 三通[さんつう] 。 | {去年 Last year}, {三通 three letters} {と+いう+の saying} "The {猫+の cat} {探偵 detective} {です is} {うち+の our} {猫#2 cat}." | off
 江本> 名前[なまえ] だけ なら 、 だれ でも 書[か]けます=書く よ 。 | {だれ+でも Anybody} {書けます can write} {なら if} (it's) {だけ just} a {名前 name}. | off
 * wait .6
 [xn2editroom mid] Ayase has the book open at one page. There's a slip of paper in it.
@@ -223,6 +227,7 @@ emoto 248 shock
 emoto sad
 綾瀬> でも 、 雪[ゆき] の こと は 、 覚[おぼ]えて=覚える いらっしゃる 。 | {でも But} (she) {覚えて+いらっしゃる remembers} {こと about} the {雪 snow}.
 * mark snow
+* wait .5
 江本> … 二回目[にかいめ] の ほう が 、 いい 手紙[てがみ] です 。 | ...The {二回目+の second} {ほう+が one} {です is} the {いい better} {手紙 letter}.
 綾瀬> ええ 。 私[わたし] も 、 そう 思[おも]います=思う 。 | {ええ Yes}. {私 I} {思います think} {そう so}, {も too}.
 * wait 1

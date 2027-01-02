@@ -45,23 +45,25 @@
 @ word ヤギ | a goat
 @ word 夕飯[ゆうはん] | dinner
 @ word おきます | (〜ておく) do now, for later
+@ word 外回[そとまわ]り | visiting clients, working outside the office
+@ word 差[さ]し上[あ]げて | giving (humble)
 [xn2branch wide] Morning at the office by the sea. Miura comes in, and finds Iwata alone at the window with his back to her.
 * clock 8:50
 * noise waves
 isamu 230 plain back=1
 miura 50 happy from=left by=walk hold=xn2bagenv,l
-三浦> おはよう ございます 。 | Good morning.
+三浦> おはよう ございます 。 | {おはよう+ございます Good morning}.
 * wait .8
-岩田> … 本社[ほんしゃ] の 封筒[ふうとう] を 見[み]る の は 、 これ で 三[みっ]つ目[め] です 。 | ...That's the third envelope I've seen from head office.
+岩田> … 本社[ほんしゃ] の 封筒[ふうとう] を 見[み]る の は 、 これ で 三[みっ]つ目[め] です 。 | ...{これ+で With this} (it) {です is} {三つ目 three times} (that I)'ve {見る+の seen} (an) {封筒 envelope} (from) {本社+の head office}.
 * sound heartbeat
 miura shock
 * wait 1.2
 [xn2branch mid] Iwata turns round. He's smiling, the same as yesterday.
 miura 92 sweat
 isamu 248 happy
-岩田> さて 、 お茶[ちゃ] に しましょう=する か 。 | Well now. Shall we have some tea?
+岩田> さて 、 お茶[ちゃ] に しましょう=する か 。 | {さて Well now}, {しましょう+か shall (we) have} {お茶 tea}?
 * wait .8
-三浦> … え ？ それ だけ ？ | ...Huh? Is that it? | think
+三浦> … え ？ それ だけ ？ | ...{え What}? {だけ Just} {それ that}? | think
 * titles
 % 何[なん] の 計画[けいかく] | What Kind of Plan?
 [xn2branch wide cut=wipe] Everybody has tea. Toda, Kobayashi and Iwata are all looking at Miura, politely.
@@ -71,31 +73,31 @@ umeko 50 happy
 kobayashi 118 happy hold=papercuphot,r
 isamu 292 plain
 miura 206 sweat hold=papercuphot,r
-小林> 三浦[みうら]さん は 、 東京[とうきょう] で 、 どんな お仕事[しごと] を ？ | So, Miura, what did you do in Tokyo?
-三浦> 計画[けいかく] を 立[た]てる 仕事[しごと] です 。 | I make plans.
-戸田> 計画[けいかく] ！ すてき です ね 。 うち に は 、 計画[けいかく] が 一度[いちど] も ありません でした 。 | Plans! How lovely. We've never had a plan here.
+小林> 三浦[みうら]さん は 、 東京[とうきょう] で 、 どんな お仕事[しごと] を ？ | {三浦さん Miura}, {どんな what kind of} {お仕事 work} (did you do) {で in} {東京 Tokyo}?
+三浦> 計画[けいかく] を 立[た]てる 仕事[しごと] です 。 | (It) {です is} {仕事 work} {立てる making} {計画 plans}.
+戸田> 計画[けいかく] ！ すてき です ね 。 うち に は 、 計画[けいかく] が 一度[いちど] も ありません でした 。 | {計画 Plans}! (That) {です is} {すてき lovely}, {ね isn't it}? {うち+に+は Here} (we) {一度+も+ありません+でした have never once had} a {計画#2 plan}.
 [xn2branch mid] Iwata puts his head on one side. It's such a natural question.
 miura 92 sweat
 isamu 248 plain
 * mark plan
-?> 岩田 | それで 、 ここ で は 、 何[なに] を 計画[けいかく] なさる ん です か 。 | So, what will you be planning here? | 三浦
-- right | まず 、 皆[みな]さん に 支店[してん] の こと を 教[おし]えて=教える いただいて=いただく から 、 考[かんが]えます=考える 。 | I'd like you all to tell me about the branch first. Then I'll think about it.
-- near | まず 、 皆[みな]さん に 支店[してん] の こと を 教[おし]えて=教える さしあげて=差し上げる から 、 考[かんが]えます=考える 。 | First I'll tell you all about your branch. Then I'll think about it. | ほう 。 昨日[きのう] 来[き]た=来る ばかり な のに 、 私[わたし]たち に 教[おし]えて=教える くださる ん です か 。 | Oh? You only got here yesterday, and you're going to tell us about it?
-- wrong | ええ と … 、 お … 、 お祭[まつ]り=祭り です ！ | Um... a... a festival! | お祭[まつ]り=祭り ！ 戸田[とだ]さん 、 お祭[まつ]り=祭り です って ！ | A festival! Toda, did you hear that? A festival!
+?> 岩田 | それで 、 ここ で は 、 何[なに] を 計画[けいかく] なさる ん です か 。 | {それで So} {何 what} will (you) {計画+なさる+ん+です+か plan} {ここ+で here}? | 三浦
+- right | まず 、 皆[みな]さん に 支店[してん] の こと を 教[おし]えて=教える いただいて=いただく から 、 考[かんが]えます=考える 。 | {まず First} (I'll) (ask) {皆さん+に you all} {教えて+いただいて to tell (me)} {こと about} the {支店+の branch}, {から then} (I'll) {考えます think}.
+- near | まず 、 皆[みな]さん に 支店[してん] の こと を 教[おし]えて=教える さしあげて=差し上げる から 、 考[かんが]えます=考える 。 | {まず First} (I'll) {教えて+さしあげて kindly teach} {皆さん+に you all} {こと about} the {支店+の branch}, {から then} (I'll) {考えます think}. | ほう 。 昨日[きのう] 来[き]た=来る ばかり な のに 、 私[わたし]たち に 教[おし]えて=教える くださる ん です か 。 | {ほう Oh}? (You) {ばかり only just} {来た came} {昨日 yesterday}, {な+のに and yet} (you'll) {教えて+くださる kindly teach} {私たち+に us}?
+- wrong | ええ と … 、 お … 、 お祭[まつ]り=祭り です ！ | {ええ+と Um}... {お a}... {です It's} a {お祭り festival}! | お祭[まつ]り=祭り ！ 戸田[とだ]さん 、 お祭[まつ]り=祭り です って ！ | A {お祭り festival}! {戸田さん Toda}, (it's) a {お祭り#2 festival}, {って he says}!
 * wait .6
 [xn2branch wide] Kobayashi has already stood up. They can't wait to show her everything.
 kobayashi 118 happy
 miura 206 happy
 isamu 292 happy
-小林> では 、 さっそく ご案内[あんない] します=する 。 うち は 、 船[ふね] の 部品[ぶひん] を 売[う]って=売る いる ん です 。 直[なお]す の も 、 うち です 。 | Then let me show you round right away. We sell parts for boats. We do the repairs, too.
-三浦> お客[きゃく]さん は 、 多[おお]い ん です か 。 | Do you get many customers?
-戸田> 多[おお]い か どうか は ともかく 、 朝[あさ] が 早[はや]い です ね 。 漁師[りょうし]さん は 、 四時[よじ] に 来[き]ます=来る 。 | Many or not, they certainly come early. The fishermen are here at four.
-三浦> 四時[よじ] ！ ？ | Four?!
-戸田> 部長[ぶちょう] は 、 もう 起[お]きて=起きる います=いる から 。 | The boss is already up, you see.
+小林> では 、 さっそく ご案内[あんない] します=する 。 うち は 、 船[ふね] の 部品[ぶひん] を 売[う]って=売る いる ん です 。 直[なお]す の も 、 うち です 。 | {では Then} (I'll) {ご案内+します show (you) around} {さっそく right away}. {うち+は We} {売って+いる sell} {部品 parts} for {船+の boats}. {うち#2 We} (do the) {直す+の repairs}, {も too}.
+三浦> お客[きゃく]さん は 、 多[おお]い ん です か 。 | {です Are} (there) {多い many} {お客さん customers}?
+戸田> 多[おお]い か どうか は ともかく 、 朝[あさ] が 早[はや]い です ね 。 漁師[りょうし]さん は 、 四時[よじ] に 来[き]ます=来る 。 | {多い Many} {か+どうか or not}, {朝 mornings} {です are} {早い early}, {ね you know}. The {漁師さん fishermen} {来ます come} {に at} {四時 four}.
+三浦> 四時[よじ] ！ ？ | {四時 Four}?!
+戸田> 部長[ぶちょう] は 、 もう 起[お]きて=起きる います=いる から 。 | {から Because} the {部長 boss} {起きて+います is up} {もう already}.
 * wait .5
 [xn2branch close] Miura has taken out a pen, and then put it away again.
 miura C sad
-三浦> … いい ところ ばかり 聞[き]いたら=聞く 、 書[か]けなく なる 。 | ...If all I hear is good things, I won't be able to write it. | think
+三浦> … いい ところ ばかり 聞[き]いたら=聞く 、 書[か]けなく なる 。 | ...{聞いたら If (I) hear} {ばかり only} {いい good} {ところ points}, (I) {書けなく+なる won't be able to write} (it). | think
 * sound clack
 * wait .6
 % 三時[さんじ] の 散歩[さんぽ] | The Three O'Clock Walk
@@ -105,10 +107,11 @@ miura C sad
 + xn2goat 190 190 100
 isamu 290 happy
 miura 60 puzzled from=left by=walk
-部長さん> メエ 。 | Meh. | off
-岩田> 三時[さんじ] です 。 部長[ぶちょう] が 、 外[そと] を お回[まわ]り に なります=なる 。 | It's three o'clock. The boss is going to do the rounds.
-三浦> … 散歩[さんぽ] です ね 。 | ...You mean a walk.
-岩田> ご一緒[いっしょ] に どうぞ 。 遅[おく]れる と 、 置[お]いて=置く いかれます=行く よ 。 | Do join us. Keep up, or you'll be left behind.
+部長さん> メエ 。 | {メエ Meh}. | off
+岩田> 三時[さんじ] です 。 部長[ぶちょう] が 、 外[そと] を お回[まわ]り に なります=なる 。 | (It) {です is} {三時 three o'clock}. The {部長 boss} {お回り+に+なります makes the rounds} {外 outside}.
+三浦> … 散歩[さんぽ] です ね 。 | ...(It) {です is} a {散歩 walk}, {ね isn't it}?
+岩田> いいえ 。 外回[そとまわ]り です 。 | {いいえ No}. (It) {です is} {外回り client visits}.
+岩田> ご一緒[いっしょ] に どうぞ 。 遅[おく]れる と 、 置[お]いて=置く いかれます=行く よ 。 | {どうぞ Please} (come) {ご一緒+に together} (with us). {と If} (you) {遅れる fall behind}, (you'll) {置いて+いかれます be left behind}.
 [xn2harbor wide cut=wipe] The harbor. There are little boats on the water, and a building with its shutter down. The goat walks in front, and Miura and Iwata come after it.
 * clock none
 * noise waves
@@ -117,33 +120,35 @@ isamu 130 happy
 miura 50 puzzled
 * sound clack
 * wait .8
-漁師さん> おう 、 部長[ぶちょう] ！ お疲[つか]れさま です ！ | Hey, boss! Good work today! | off
-魚屋さん> 部長[ぶちょう] 、 今日[きょう] も いい お天気[てんき] です ね え 。 | Lovely weather again today, boss! | off
-部長さん> メエ 。 | Meh. | off
+漁師さん> おう 、 部長[ぶちょう] ！ お疲[つか]れさま です ！ | {おう Hey}, {部長 boss}! {お疲れさま+です Good work}! | off
+魚屋さん> 部長[ぶちょう] 、 今日[きょう] も いい お天気[てんき] です ね え 。 | {部長 Boss}, (it) {です is} {いい good} {お天気 weather} {今日 today}, {も too}, {ね isn't it}? | off
+部長さん> メエ 。 | {メエ Meh}. | off
 * wait .6
-三浦> … みんな 、 部長[ぶちょう] に 挨拶[あいさつ] して います=いる ね 。 | ...Everybody's saying hello to the boss.
-岩田> ええ 。 私[わたし] に は 、 だれ も しません=する 。 | Yes. Nobody ever says hello to me.
+三浦> … みんな 、 部長[ぶちょう] に 挨拶[あいさつ] して います=いる ね 。 | ...{みんな Everybody} {挨拶+して+います says hello} {に to} the {部長 boss}, {ね don't they}?
+岩田> ええ 。 私[わたし] に は 、 だれ も しません=する 。 | {ええ Yes}. {だれ+も Nobody} {しません does (it)} {私+に+は to me}.
 [xn2harbor mid] The fish seller is holding out a fish to Iwata. Or rather, past Iwata.
 botan 92 happy hold=fish,r
 isamu 248 happy
-魚屋さん> はい 、 これ 、 部長[ぶちょう] に 。 | Here, this is for the boss.
-岩田> ヤギ は 、 魚[さかな] を 食[た]べません=食べる よ 。 | Goats don't eat fish.
-魚屋さん> 知[し]って=知る います=いる 。 だから 、 いつも 、 支店長[してんちょう] が 召[め]し上[あ]がる ん でしょう ？ | I know. And that's why you always end up eating it, isn't it?
+魚屋さん> はい 、 これ 、 部長[ぶちょう] に 。 | {はい Here}, {これ this} (is) {に for} the {部長 boss}.
+岩田> ヤギ は 、 魚[さかな] を 食[た]べません=食べる よ 。 | {ヤギ Goats} {食べません don't eat} {魚 fish}.
+魚屋さん> 知[し]って=知る います=いる 。 だから 、 いつも 、 支店長[してんちょう] が 召[め]し上[あ]がる ん でしょう ？ | (I) {知って+います know}. {だから That's why} the {支店長 branch manager} {いつも always} {召し上がる eat} (it), {でしょう right}?
 isamu laugh
-岩田> … 部長[ぶちょう] の おかげ で 、 夕飯[ゆうはん] に 困[こま]った=困る こと が ありません 。 | ...Thanks to the boss, I've never had to worry about dinner.
+三浦> … 部長[ぶちょう] は 、 それ で 、 いい ん です か 。 | ...{です Is} {それ+で that} {いい all right} (with) the {部長 boss}?
+岩田> 代[か]わり に 、 新聞[しんぶん] を 差[さ]し上[あ]げて=差し上げる います=いる 。 毎朝[まいあさ] 、 とても 熱心[ねっしん] に 、 召[め]し上[あ]がります=召し上がる 。 | {代わり+に In return} (I) {差し上げて+います give} (the boss) the {新聞 newspaper}. {毎朝 Every morning} (the boss) {召し上がります eats} (it) {とても very} {熱心+に eagerly}.
+岩田> … 部長[ぶちょう] の おかげ で 、 夕飯[ゆうはん] に 困[こま]った=困る こと が ありません 。 | ...{おかげ+で Thanks to} the {部長+の boss}, (I) {こと+が+ありません never} {困った have trouble} {に with} {夕飯 dinner}.
 * wait .5
 [xn2harbor mid] A fisherman has come over to them. He doesn't look at Iwata at all, only at Miura.
 shigeru 92 plain
 miura 248 sweat
 * mark harbor
-漁師さん> あんた が 、 東京[とうきょう] から 来[き]た=来る 人[ひと] か 。 | So you're the one from Tokyo.
-三浦> はい 。 三浦[みうら] と 申[もう]します=申す 。 | Yes. My name is Miura.
-漁師さん> 先月[せんげつ] な 、 夜中[よなか] に エンジン が 止[と]まった=止まる ん だ 。 小林[こばやし]さん が 、 すぐ 来[き]て=来る くれた=くれる 。 | Last month my engine died in the middle of the night. Kobayashi came right away.
+漁師さん> あんた が 、 東京[とうきょう] から 来[き]た=来る 人[ひと] か 。 | {あんた You} ({か are}) the {人 person} {来た who came} {から from} {東京 Tokyo}?
+三浦> はい 。 三浦[みうら] と 申[もう]します=申す 。 | {はい Yes}. (I'm) {申します called} {三浦 Miura}.
+漁師さん> 先月[せんげつ] な 、 夜中[よなか] に エンジン が 止[と]まった=止まる ん だ 。 小林[こばやし]さん が 、 すぐ 来[き]て=来る くれた=くれる 。 | {先月 Last month}, {な you know}, (my) {エンジン engine} {止まった stopped} {夜中+に in the middle of the night}. {小林さん Kobayashi} {来て+くれた came} {すぐ right away}.
 shigeru happy
-漁師さん> あの 店[みせ] が なかったら 、 おれ は 今[いま]ごろ 、 まだ 海[うみ] の 上[うえ] だ 。 | If it weren't for that shop, I'd still be out there.
+漁師さん> あの 店[みせ] が なかったら 、 おれ は 今[いま]ごろ 、 まだ 海[うみ] の 上[うえ] だ 。 | {なかったら Without} {あの that} {店 shop}, {おれ I}'d {まだ still} be {海+の+上 out on the sea} {今ごろ about now}.
 * wait .8
 miura sad
-三浦> … そう です か 。 | ...I see.
+三浦> … そう です か 。 | ...{そう+です+か I see}.
 ?? 三浦[みうら] は 、 なぜ うれしそう=嬉しい に しない=する の です か 。 | 支店[してん] を 閉[し]める か どうか 、 報告[ほうこく] しなければ=する ならない=なる から です 。 | 漁師[りょうし]さん が 、 名前[なまえ] を 忘[わす]れて=忘れる しまった から です 。 | 夜中[よなか] に 、 船[ふね] を 直[なお]しに 行[い]きたくない=行く から です 。
 = harbor | The fisherman thinks he's paying the branch a compliment. She's the one who has to decide whether it stays. | Why doesn't Miura look pleased?
 ^ 漁師[りょうし]さん は 、 支店[してん] が 必要[ひつよう] だ と 話[はな]して います 。 でも 、 三浦[みうら] は 、 その 支店[してん] を 閉[し]める べき か どうか 、 書[か]かなければ なりません 。
@@ -152,42 +157,42 @@ miura sad
 * noise waves
 miura 92 puzzled
 isamu 248 plain
-三浦> 「 みなと 支店[してん] 」 … 。 うち の 会社[かいしゃ] です か 。 | "Harbor Branch"... Is that our company?
-岩田> ええ 。 三年前[さんねんまえ] まで は 。 | Yes. Until three years ago.
+三浦> 「 みなと 支店[してん] 」 … 。 うち の 会社[かいしゃ] です か 。 | "{みなと Harbor} {支店 Branch}"... {です Is} (it) {うち+の our} {会社 company}?
+岩田> ええ 。 三年前[さんねんまえ] まで は 。 | {ええ Yes}. {まで Until} {三年前 three years ago}.
 * wait .8
-岩田> ある 日[ひ] 、 本社[ほんしゃ] から 、 若[わか]い 人[ひと] が 来[き]ました=来る 。 茶色[ちゃいろ] の 封筒[ふうとう] を 持[も]って=持つ 。 | One day a young man came from head office. He had a brown envelope with him.
+岩田> ある 日[ひ] 、 本社[ほんしゃ] から 、 若[わか]い 人[ひと] が 来[き]ました=来る 。 茶色[ちゃいろ] の 封筒[ふうとう] を 持[も]って=持つ 。 | {ある+日 One day}, a {若い young} {人 person} {来ました came} {から from} {本社 head office}, {持って holding} a {茶色+の brown} {封筒 envelope}.
 * sound heartbeat
 miura shock
-岩田> みんな 、 その 人[ひと] が 好[す]き でした 。 三[さん]か月[げつ] いて=いる 、 何[なに]も 言[い]わず=言う に 、 帰[かえ]りました=帰る 。 | Everybody liked him. He was there for three months, and then he went home without a word.
+岩田> みんな 、 その 人[ひと] が 好[す]き でした 。 三[さん]か月[げつ] いて=いる 、 何[なに]も 言[い]わず=言う に 、 帰[かえ]りました=帰る 。 | {みんな Everybody} {好き+でした liked} {その that} {人 person}. (They) {いて stayed} {三か月 three months}, and {帰りました went home} {言わず+に without saying} {何も anything}.
 * wait .8
-岩田> それ きり です 。 次[つぎ] の 月[つき] に 、 シャッター が 閉[し]まりました=閉まる 。 | And that was that. The next month, the shutter came down.
+岩田> それ きり です 。 次[つぎ] の 月[つき] に 、 シャッター が 閉[し]まりました=閉まる 。 | (And) {です is} {それ+きり that was the last of it}. The {次+の next} {月 month}, the {シャッター shutter} {閉まりました came down}.
 * sound clack
 * wait 1.2
 [xn2harbor close] Iwata isn't smiling any more. But he isn't angry, either.
 isamu C plain
 * mark second
-?> 岩田 | … いい 人[ひと] だった ん です よ 。 本当[ほんとう] に 。 | ...He was a good person, you know. He really was. | 三浦
-- right | その 人[ひと] も 、 きっと 、 言[い]いたかった=言う ん だ と 思[おも]います=思う 。 | I think he must have wanted to tell you, too.
-- near | いい 人[ひと] な わけ が ありません 。 ひどい 人[ひと] です 。 | He can't have been a good person. He sounds awful. | そう でしょう か 。 … 言[い]えない 仕事[しごと] も 、 あります=ある から ね 。 | Do you think so? ...Some jobs don't let you say.
-- wrong | 私[わたし] に は 、 関係[かんけい] が ない 話[はなし] です ね 。 | That has nothing to do with me. | … そう です か 。 それ なら 、 いい ん です 。 | ...I see. That's all right, then.
+?> 岩田 | … いい 人[ひと] だった ん です よ 。 本当[ほんとう] に 。 | ...(They) {だった were} a {いい good} {人 person}, {よ you know}. {本当+に Really}. | 三浦
+- right | その 人[ひと] も 、 きっと 、 言[い]いたかった=言う ん だ と 思[おも]います=思う 。 | (I) {思います think} {きっと surely} {その that} {人 person} {言いたかった wanted to say} (it), {も too}.
+- near | いい 人[ひと] な わけ が ありません 。 ひどい 人[ひと] です 。 | {わけ+が+ありません There's no way} (they're) a {いい good} {人 person}. (They) {です are} a {ひどい terrible} {人#2 person}. | そう でしょう か 。 … 言[い]えない 仕事[しごと] も 、 あります=ある から ね 。 | {そう+でしょう+か I wonder}. ...{あります There are} {仕事 jobs} {言えない (you) can't talk about}, {も too}, {ね you know}.
+- wrong | 私[わたし] に は 、 関係[かんけい] が ない 話[はなし] です ね 。 | (That) {です is} a {話 story} {関係+が+ない that has nothing to do} {に with} {私 me}. | … そう です か 。 それ なら 、 いい ん です 。 | ...{そう+です+か I see}. {それ+なら In that case}, (it) {です is} {いい fine}.
 &= good | 言[い]いたかった=言う 人[ひと] | Somebody Who Wanted to Tell | You didn't defend him, and you didn't blame him. きっと with 〜んだと思います is a guess that comes from knowing how it feels.
 ^ 三浦[みうら] は 、 自分[じぶん] も 同[おな]じ 立場[たちば] な ので 、 その 人[ひと] の 気持[きも]ち が わかりました 。 「 その 人[ひと] も 」 の 「 も 」 に 、 三浦[みうら] の 本当[ほんとう] の 気持[きも]ち が 出[で]て います 。
 [xn2harbor wide] The goat has lain its chin on the harbor wall. Iwata looks out at the boats for a while.
 + xn2goatr 270 192 88
 isamu 170 happy
 miura 80 sad
-岩田> … 「 その 人[ひと] も 」 、 です か 。 | ..."He, too"?
+岩田> … 「 その 人[ひと] も 」 、 です か 。 | ..."{その That} {人 person}, {も too}"?
 * sound heartbeat
 miura sweat
-三浦> あ 、 いえ … 。 | Oh, no, I...
-岩田> 風[かぜ] が 出[で]て=出る きました ね 。 帰[かえ]りましょう=帰る 。 お茶[ちゃ] が 待[ま]って=待つ います=いる 。 | The wind's getting up. Let's go back. There's tea waiting.
+三浦> あ 、 いえ … 。 | {あ Oh}, {いえ no}...
+岩田> 風[かぜ] が 出[で]て=出る きました ね 。 帰[かえ]りましょう=帰る 。 お茶[ちゃ] が 待[ま]って=待つ います=いる 。 | The {風 wind} {出て+きました is getting up}, {ね isn't it}? {帰りましょう Let's go back}. {お茶 Tea} {待って+います is waiting}.
 &= oops | 関係[かんけい] が ない 話[はなし] | Nothing to Do with You | 関係がない話ですね came out a little too fast. People who have nothing to do with something don't usually need to say so.
 ^ 急[いそ]いで 「 関係[かんけい] が ない 」 と 言[い]う と 、 かえって 怪[あや]しく 聞[き]こえます 。 「 その 人[ひと] も 、 言[い]いたかった の でしょう 」 と 言[い]えば 、 嘘[うそ] に は なりません 。
 [xn2harbor mid] The goat is looking hard at Miura, from very close up.
 miura 240 sweat
 + xn2goatface 86 150 84
-部長さん> … メエ 。 | ...Meh. | off
-三浦> … 部長[ぶちょう] 。 そんな 目[め] で 、 見[み]ないで ください 。 | ...Boss. Please don't look at me like that.
+部長さん> … メエ 。 | ...{メエ Meh}. | off
+三浦> … 部長[ぶちょう] 。 そんな 目[め] で 、 見[み]ないで ください 。 | ...{部長 Boss}. {見ないで+ください Please don't look} (at me) {で with} {そんな those} {目 eyes}.
 * sound rimshot
 &= always
 % 書類[しょるい] の 棚[たな] | The Cupboard
@@ -198,23 +203,23 @@ miura 240 sweat
 miura 60 plain
 isamu 220 happy
 * sound keys
-岩田> これ を 、 渡[わた]して=渡す おきます 。 | I'd like you to have this.
+岩田> これ を 、 渡[わた]して=渡す おきます 。 | (I'll) {渡して+おきます give} {これ this} (to you) (now).
 [tabletop close time=evening] A small gold key on a wooden tag. The tag says "papers".
 + xn2cupkey 180 104 190
 * mark key
-岩田> 部長[ぶちょう] が 食[た]べる ので 、 書類[しょるい] は 全部[ぜんぶ] 、 奥[おく] の 棚[たな] に 入[い]れて=入れる あります=ある 。 | The boss would eat them, so all our papers are in the cupboard at the back. | off
-岩田> いい こと も 、 悪[わる]い こと も 、 全部[ぜんぶ] です 。 | The good and the bad. All of it. | off
+岩田> 部長[ぶちょう] が 食[た]べる ので 、 書類[しょるい] は 全部[ぜんぶ] 、 奥[おく] の 棚[たな] に 入[い]れて=入れる あります=ある 。 | {ので Because} the {部長 boss} {食べる eats} (them), {全部 all} the {書類 papers} {入れて+あります are kept} {に in} the {棚 cabinet} {奥+の at the back}. | off
+岩田> いい こと も 、 悪[わる]い こと も 、 全部[ぜんぶ] です 。 | {いい Good} {こと things} {も and} {悪い bad} {こと#2 things}. (It) {です is} {全部 everything}. | off
 * wait .8
 [xn2branch mid time=evening] Miura looks from the key to Iwata.
 miura 92 shock hold=xn2cupkey,r
 isamu 248 plain
-三浦> … 支店長[してんちょう] 。 ご存[ぞん]じ な ん です か 。 | ...Mr. Iwata. Do you know?
+三浦> … 支店長[してんちょう] 。 ご存[ぞん]じ な ん です か 。 | ...{支店長 Mr. Iwata}. Do (you) {ご存じ+な+ん+です+か know}?
 * wait .8
 isamu happy
-岩田> さあ 。 私[わたし] が 知[し]って=知る いる の は 、 お茶[ちゃ] の 時間[じかん] だけ です 。 | Know what? The only thing I know is when it's time for tea.
+岩田> さあ 。 私[わたし] が 知[し]って=知る いる の は 、 お茶[ちゃ] の 時間[じかん] だけ です 。 | {さあ Who knows}? {だけ All} {私 I} {知って+いる know} {です is} {お茶+の tea} {時間 time}.
 * wait .8
 isamu plain
-岩田> ただ 、 もし 何[なに] か を 書[か]く なら … 。 正[ただ]しく=正しい 、 書[か]いて=書く ください 。 | But if you should happen to be writing something... please get it right.
+岩田> ただ 、 もし 何[なに] か を 書[か]く なら … 。 正[ただ]しく=正しい 、 書[か]いて=書く ください 。 | {ただ Only}, {なら if} {もし by any chance} (you) {書く write} {何+か something}... {書いて+ください please write} (it) {正しく correctly}.
 * sound heartbeat
 * wait 1.2
 [xn2branch wide time=night cut=fade] Night. Miura has the cupboard open, and is sitting up late with a lamp and a great many papers.
@@ -223,32 +228,32 @@ isamu plain
 + lamp 246 152 74
 miura 130 tired hold=paper,r
 * sound page-turn
-三浦> 去年[きょねん] も 、 一昨年[おととし] も … 。 あれ 。 赤字[あかじ] じゃ ない 。 | Last year, and the year before... Wait. They weren't losing money.
+三浦> 去年[きょねん] も 、 一昨年[おととし] も … 。 あれ 。 赤字[あかじ] じゃ ない 。 | {去年 Last year}, {も and} {一昨年 the year before}... {あれ Huh}? (They) {じゃ+ない aren't} {赤字 in the red}.
 * sound page-turn
 * wait .6
-三浦> 本社[ほんしゃ] の 数字[すうじ] と 、 違[ちが]う … 。 どうして ？ | These aren't the same as head office's figures... Why not?
+三浦> 本社[ほんしゃ] の 数字[すうじ] と 、 違[ちが]う … 。 どうして ？ | (It's) {違う different} {と from} {本社+の head office's} {数字 figures}... {どうして Why}?
 * sound paper
 * wait .5
 [tabletop close time=night] An old photo has slipped out from between the papers. Two men are standing in front of the branch. One is Iwata, with more hair. The other is laughing with all his might.
 + xn2branchphoto 170 102 176
 * mark photo
-三浦> 支店長[してんちょう] 、 若[わか]い … 。 隣[となり] の 人[ひと] は … 。 | Mr. Iwata looks so young... And the one next to him is... | off
+三浦> 支店長[してんちょう] 、 若[わか]い … 。 隣[となり] の 人[ひと] は … 。 | {支店長 Mr. Iwata} (looks) {若い young}... The {人 person} {隣+の next to} (him) is... | off
 * wait 1
 [xn2branch close time=night] Miura holds her breath. She's never once seen that face laugh.
 miura C shock
 * sound thump
-三浦> … 黒川[くろかわ]さん ！ ？ | ...Kurokawa?!
+三浦> … 黒川[くろかわ]さん ！ ？ | ...{黒川さん Kurokawa}?!
 * wait 1.5
 &= before
 [xn2hill wide] The goat with the name tag that says "Department Head", looking very important.
 * noise birds
 + xn2goat 190 190 100
 miura 60 shock
-三浦> 部長[ぶちょう] は … 、 ヤギ でした 。 | The boss was... a goat. | off
+三浦> 部長[ぶちょう] は … 、 ヤギ でした 。 | The {部長 boss}... {でした was} a {ヤギ goat}. | off
 [tabletop close time=night] The letter that asks for Miura by name, with a big, round bite out of it.
 + xn2request 170 100 180
 * sound paper
-三浦> 本社[ほんしゃ] の 命令[めいれい] は 、 支店[してん] を 閉[し]める か どうか 、 調[しら]べる こと 。 だれ に も 、 言[い]えない 。 | My orders from head office: find out whether the branch should be closed. And I can't tell anybody. | off
+三浦> 本社[ほんしゃ] の 命令[めいれい] は 、 支店[してん] を 閉[し]める か どうか 、 調[しら]べる こと 。 だれ に も 、 言[い]えない 。 | {本社+の Head office's} {命令 order}: {調べる+こと find out} {か+どうか whether} to {閉める close} the {支店 branch}. (I) {言えない can't tell} {だれ+に+も anyone}. | off
 * wait .5
 &= next | 四回目[よんかいめ] で 、 動[うご]く | It Starts on the Fourth Try
 [xn2coast wide] The small white van is standing by the road, not moving. Smoke is coming out of the front.
@@ -256,7 +261,7 @@ miura 60 shock
 + xn2van 170 190 92
 * sound rattle
 * wait .6
-小林> 大丈夫[だいじょうぶ] です 。 四回目[よんかいめ] で 、 動[うご]きます=動く から 。 … 今[いま] ので 、 五回目[ごかいめ] です けど 。 | It's fine. It always starts on the fourth try. ...Although that was the fifth. | off
+小林> 大丈夫[だいじょうぶ] です 。 四回目[よんかいめ] で 、 動[うご]きます=動く から 。 … 今[いま] ので 、 五回目[ごかいめ] です けど 。 | (It) {です is} {大丈夫 all right}. {から Because} (it) {動きます runs} {で on} the {四回目 fourth try}. ...{けど Though} {今+ので just now} {です was} the {五回目 fifth}. | off
 ? 岩田[いわた]さん が 言[い]った=言う 「 二[ふた]つ目[め] の 封筒[ふうとう] 」 は 、 だれ が 持[も]って=持つ きました か 。 | みなと 支店[してん] に 三[さん]か月[げつ] いた=いる 、 若[わか]い 人[ひと] です 。 | 潮見[しおみ] 支店[してん] で 昔[むかし] 働[はたら]いて=働く いた=いる 、 黒川[くろかわ]さん です 。 | 夜中[よなか] に エンジン が 止[と]まった=止まる 、 漁師[りょうし]さん です 。
 = second | The same brown envelope, the same three months. Iwata has seen how this story goes. | Who brought the second envelope?
 ^ 三年前[さんねんまえ] 、 若[わか]い 人[ひと] が 茶色[ちゃいろ] の 封筒[ふうとう] を 持[も]って 来[き]て 、 三[さん]か月[げつ] いました 。 その 次[つぎ] の 月[つき] に 、 みなと 支店[してん] は 閉[し]まりました 。

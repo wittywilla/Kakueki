@@ -43,6 +43,8 @@
 @ word ばれた | came out, was found out
 @ word 機嫌[きげん] | a mood
 @ word 一言[ひとこと]も | not a single word
+@ word 何年[なんねん]ぶり | for the first time in how many years
+@ word 炭[すみ] | charcoal
 [xn2reception wide] The reception room, with the two flags. The mayor and Sawatari are both wearing aprons. Only one of them is enjoying it.
 * clock 7:55
 * noise none
@@ -75,6 +77,8 @@ ogawara cry
 * wait .6
 [xn2reception close] Elda's face is perfectly serious. Only one eyebrow moves, and only Shirase can see it.
 elda C smug
+大河原> 娘[むすめ] に 、 お父[とう]さん と 呼[よ]ばれた=呼ぶ の は 、 何年[なんねん]ぶり だろう … 。 | (It) {だろう must be} {何年ぶり years} (since I was) {呼ばれた+の called} "{お父さん Dad}" {に by} a {娘 daughter}...
+沢渡> 先週[せんしゅう] です 。 お電話[でんわ] で 。 | (It) {です was} {先週 last week}. {で On} the {お電話 phone}.
 白瀬> … 楽[たの]しんで=楽しむ いらっしゃる 。 絶対[ぜったい] に 、 楽[たの]しんで=楽しむ いらっしゃる 。 | ...(She) is {楽しんで+いらっしゃる enjoying} (it). (She) is {絶対+に definitely} {楽しんで+いらっしゃる#2 enjoying} (it). | think
 * wait .8
 [tabletop close] Breakfast. In the middle of the table lies a fish that's as black as a shoe. It's still smoking.
@@ -93,6 +97,7 @@ shirase 248 sweat
 * wait .6
 ogawara puzzled
 大河原> … エルダさん が 、 魚[さかな] を 見[み]て=見る いる 。 焦[こ]げた=焦げる こと が 、 ばれた=ばれる かな 。 | ...{エルダさん Elda} is {見て+いる looking} at the {魚 fish}. {かな I wonder if} (she) {ばれた found out} (that it) {焦げた burned}.
+沢渡> 炭[すみ] だ と 思[おも]って=思う いただく ほう が 、 安全[あんぜん] です 。 | (It) {ほう+が+安全+です would be safer} (if she) {思って+いただく thinks} (it)'s {炭 charcoal}. | off
 白瀬> … 目[め] が 、 あります=ある から 。 | ...{から Because} (she) {あります has} {目 eyes}.
 * wait .8
 [xn2reception close] Elda puts a piece of the fish in her mouth. She chews for a long time. Then she says something, slowly and clearly.

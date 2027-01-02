@@ -124,6 +124,7 @@ uryu 248 shock pose=seiza
 瓜生> … 聞[き]かれた=聞く 。 本当[ほんとう] に 、 聞[き]かれた=聞く 。 | ...(I) {聞かれた was asked}. (I) was {本当+に really} {聞かれた#2 asked}. | think
 九条> … 聞[き]かれた=聞く から に は 、 答[こた]えなければ=答える なりません=なる 。 | ...{から+に+は Now that} (you) {聞かれた have been asked}, (you) {答えなければ+なりません have to answer}.
 * mark mustanswer
+瓜生> … 三年[さんねん] 、 かかる の に … 。 | ...(But it) {かかる takes} {三年 three years}... | think
 * wait .8
 [xn2appraisal mid] The customer, waiting. The jar, on the table between them.
 + xn2lowdesk 170 204 62
@@ -154,6 +155,7 @@ emi happy
 客> 花[はな] 、 生[い]けて=生ける も いい です よ ね 。 | (It) {です is} {いい all right} to {生けて put} {花 flowers} (in it), {ね right}?
 瓜生> もちろん 。 … 電子[でんし]レンジ だけ は 、 お避[さ]け ください 。 | {もちろん Of course}. ...{だけ+は Just} {お避け+ください avoid} the {電子レンジ microwave}, (please).
 客> … え ？ | ...{え What}?
+瓜生> 裏[うら] に 、 書[か]いて=書く ございます 。 | (It's) {書いて+ございます written} {裏+に on the underside}.
 * wait 1
 % 猫[ねこ] の 茶碗[ちゃわん] | The Cat's Bowl
 [xn2oldhall wide cut=wipe] The corridor. The customer has wrapped the jar up again, and has remembered something on her way to the door.

@@ -157,6 +157,8 @@ tokura 280 happy
 * wait .6
 井口> 「 今月[こんげつ] だけ 」 、 二回目[にかいめ] 。 | "{だけ Only} {今月 this month}", for the {二回目 second time}. | think
 * mark second
+大槻> … 井口[いぐち]さん 。 最近[さいきん] 、 笑[わら]う ところ が 、 ない わ ね 。 | ...{井口さん Ms. Iguchi}. There {ない aren't} (any) {ところ parts} to {笑う laugh at} {最近 lately}, {ね are there}?
+井口> … 事実[じじつ] です から 。 | ...{から Well}, (they) {です are} the {事実 facts}.
 * wait .8
 [xn2minutes10 mid] June. It's ten past one, and the meeting has run through lunch. Iguchi is writing down the cookies.
 iguchi 170 tired down,hold hold=pen,r
@@ -171,6 +173,7 @@ iguchi 170 tired down,hold hold=pen,r
 * wait .8
 [xn2minutes10 close] Iguchi puts her hand over her mouth. Her shoulders are shaking.
 iguchi C laugh mouth,down
+井口> … だれ か 、 気[き]づく かしら 。 | ...{かしら I wonder if} {だれ+か anybody} {気づく will notice}. | think
 井口> … 空[す]いた=空く 。 | ...(It's) {空いた empty}. | think
 * wait 1.2
 % だれ か | Somebody

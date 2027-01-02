@@ -36,6 +36,8 @@
 @ word じいちゃん | Grandpa
 @ word お隣[となり] | next door
 @ word ころ | the time when
+@ word じいちゃん | Grandpa
+@ word 仕事中[しごとちゅう] | while at work
 [xn2damoffice wide] The dam office, on Monday morning. Through the window the lake is full again, as if there had never been anything under it.
 * clock 8:30
 * noise office
@@ -51,6 +53,10 @@ numata sweat
 沼田> … 曇[くも]り=曇る の 日[ひ] の 、 月[つき] でしょう 。 | ...(It was) {でしょう probably} the {月 moon} on a {曇り+の cloudy} {日 day}.
 沼田> … それ より 、 昨日[きのう] は 、 お疲[つか]れさま でした=です 。 | ...{それ+より More importantly}, {お疲れさま+でした good work} {昨日 yesterday}.
 * mark moon
+沼田> … 夜[よる] は 、 寝[ね]て=寝る ください=くださる 。 | ...(Please) {寝て+ください sleep} {夜+は at night}.
+永瀬> 沼田[ぬまた]さん は ？ | (What about) {沼田さん you}?
+沼田> … 私[わたし] は 、 昼[ひる] に 寝[ね]ます=寝る 。 仕事中[しごとちゅう] に 。 | ...{私 I} {寝ます sleep} {昼+に in the daytime}. {仕事中+に At work}.
+永瀬> … 聞[き]かなかった=聞く こと に します=する 。 | ...(I) {聞かなかった+こと+に+します didn't hear} (that).
 * titles
 % 今度[こんど] は 、 壁[かべ] が ある | This Time, There Are Walls
 [xn2hillvillage wide cut=wipe] The new village, up the hill. Three houses in a row. Hisada, Sugimori... Nagase knows the order already.
@@ -136,6 +142,8 @@ sugimori offR by=walk
 リク> じいちゃん 、 絶対[ぜったい] 、 知[し]って=知る る よ ね 。 | {じいちゃん Grandpa} {絶対 definitely} {知って+る knows}, {ね right}? | off
 永瀬> … 何[なに] を ？ | ...{何 What}?
 リク> 魚[さかな] の 名前[なまえ] 。 | The {魚+の fish's} {名前 name}. | off
+永瀬> … 名前[なまえ] が ある の ？ | ...(Does it) {ある have} a {名前 name}?
+リク> ある 。 でも 、 じいちゃん 、 教[おし]えて=教える くれない=くれる 。 「 大人[おとな] の 話[はなし] だ 」 って 。 | (It) {ある does}. {でも But} {じいちゃん Grandpa} {教えて+くれない won't tell} (me). "(It)'s {大人+の a grown-up} {話 matter}," {って he says}. | off
 * wait 1
 ?? 瓶[びん] の 中[なか] の 青[あお]い 毛[け] は 、 何[なん] だ と 考[かんが]えられます=考える か 。 | 石段[いしだん] を 掃除[そうじ] した=する 、 ブラシ の 毛[け] です 。 | 湖[みずうみ] に いる 、 大[おお]きい 魚[さかな] の ひげ です 。 | 久田[ひさだ]さん の 、 昔[むかし] の 着物[きもの] の 糸[いと] です 。
 = hair | Blue, stiff, and all the same length. That isn't a fish. It's a brush. | What are the blue hairs in the jar, most likely?
@@ -162,6 +170,7 @@ numata 248 plain hold=tea,r
 numata sweat
 沼田> … 掃除[そうじ] 道具[どうぐ] です 。 | ...(They) {です are} {掃除 cleaning} {道具 tools}.
 永瀬> ブラシ 、 とか です か 。 … 青[あお]い 、 ブラシ 。 | {とか Like} {です is} (it) a {ブラシ brush}? ...A {青い blue} {ブラシ#2 brush}.
+永瀬> 毛[け] は 、 抜[ぬ]けて=抜ける いません=いる か 。 | Are (any) {毛 bristles} {抜けて+いません missing}?
 沼田> … どこ に でも 、 ある ブラシ です 。 | ...(It) {です is} a {ブラシ brush} (you can) {ある find} {どこ+に+でも anywhere}.
 * mark tools
 * wait 1
