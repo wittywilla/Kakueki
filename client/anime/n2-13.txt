@@ -293,9 +293,9 @@ ken 250 laugh
 [corridor wide time=evening cut=fade] The corridor. Penda walks along it, slowly at first. Nobody calls them back.
 * clock 17:31
 * noise none
-penda 330 plain from=right by=walk hold=n2oldshut,l
+penda 330 plain from=right by=walk hold=n2oldshut,both
 * sound footsteps
-penda 110 plain hip,hip by=walk in=3.5
+penda 110 plain by=walk in=3.5
 * wait 1.4
 [lostoffice mid time=evening] Lost Property, one person short. Aoki and Ponkotsu don't know where to look.
 * noise rain
