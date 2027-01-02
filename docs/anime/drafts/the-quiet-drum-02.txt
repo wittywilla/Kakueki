@@ -22,6 +22,7 @@
 @ word ジー | a buzzing sound
 @ word 変[へん]な | strange
 @ word もう一回[いっかい] | one more time
+@ word ほんとう | really, true
 @ word ひびき | Hibiki, a name that also means "echo"
 @ word たける | Takeru, a name
 @ word さき | Saki, a name

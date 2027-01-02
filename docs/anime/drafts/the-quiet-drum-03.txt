@@ -26,6 +26,11 @@
 @ word 静[しず]かに | quietly, be quiet
 @ word 終[お]わった | is over, has finished
 @ word 聞[き]こえなかった | couldn't hear
+@ word ふじた | Fujita, a family name
+@ word ちえ | Chie, a name
+@ word 十[じゅっ]さい | ten years old
+@ word こわくなかった | wasn't scary
+@ word きいて | listening
 @ word ひびき | Hibiki, a name that also means "echo"
 @ word たける | Takeru, a name
 @ word さき | Saki, a name

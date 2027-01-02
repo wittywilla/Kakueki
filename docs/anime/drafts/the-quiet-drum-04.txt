@@ -24,6 +24,11 @@
 @ word 川[かわ] | a river
 @ word ドン | the sound of a big drum
 @ word カッ | the sound of a stick on the drum's edge
+@ word こわい | scary, scared
+@ word 六十年前[ろくじゅうねんまえ] | sixty years ago
+@ word しー | shh
+@ word もう一回[いっかい] | one more time
+@ word こわかった | was scary, was scared
 @ word ひびき | Hibiki, a name that also means "echo"
 @ word たける | Takeru, a name
 @ word さき | Saki, a name
