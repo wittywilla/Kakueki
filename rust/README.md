@@ -226,6 +226,7 @@ node test/inside.mjs --app target/drive/release/kakueki
 
 Nothing outside this folder was changed. A real move would need:
 
+- `client/core.js`, `speakVox`: it waits for a clip's `ended` event or an error, and nothing else. Twice in the Linux AppImage's tests, `ended` never came, once on a very busy computer. Reading aloud and listening tests would then stop at that line. It should also move on when a clip that isn't paused has reached its end, or hasn't moved for some seconds.
 - `docs/DESKTOP.md`: the folders above, smaller downloads, WebView2 on Windows, no AppImage advice about Chromium's sandbox, and moving from the older version. "How it works", "Build it yourself" and the signing secrets need rewriting.
 - The README and the release workflow, when Electron goes. Until then, the version in `rust/Cargo.toml` has to match `package.json`, and the build stops if it doesn't.
 - `client/`: hide the server page's links when the server hasn't got those routes yet.
