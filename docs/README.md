@@ -28,6 +28,7 @@ To study offline with a server, its address needs https. The iPhone and iPad app
 | | **[How stamps work](STAMPS.md)**: what a stamp is, how it's earned, and how it's saved | Developers |
 | <img src="images/stop-6.svg" width="40" alt="6"> | **[Changing the course](COURSE-UPDATES.md)**: edit lessons without losing progress | Lesson writers |
 | <img src="images/stop-7.svg" width="40" alt="7"> | **[Release channels](RELEASE-CHANNELS.md)**: how changes become releases | Contributors |
+| <img src="images/stop-4.svg" width="40" alt=""> | **[For parents](PARENTS.md)**: a PIN that keeps progress and settings safe when a child uses Kakueki | Parents and carers |
 | <img src="images/stop-7.svg" width="40" alt=""> | **[Express challenges](EXPRESS.md)**: the exact rules for timed races, points and the leaderboard | Anyone curious |
 | <img src="images/stop-7.svg" width="40" alt=""> | **[Around Japan](GEOGRAPHY.md)**: how places are written, and where the map and facts come from | Lesson writers |
 | <img src="images/stop-7.svg" width="40" alt=""> | **[The vending machine](VENDING.md)**: use the machine in other scenes, and add drinks or rounds | Developers |

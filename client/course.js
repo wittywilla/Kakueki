@@ -1,4 +1,5 @@
 // Course updates and the refresher that finds your stop.
+import { here } from './where.js';
 import { h, fill, add, go, S, $app, api, loadAll, card, record, setting, saveSettings, toast, LINES, pick, hush, now, speedBtn, silent } from './core.js';
 import { M, nextStop } from './learn.js';
 import { stopsOf, begin, answer, nextStopToAsk, verdict, settled } from './placement.js';
@@ -31,7 +32,7 @@ export function placement() {
   fill(foot, h('button.btn.main.wide', { onclick: next }, 'Start'));
   function next() {
     if (!live) return; if (settled(m)) return end(); const at = nextStopToAsk(m); if (at === null) return end();
-    const left = stops[at].items.filter(id => !m.used.has(id)).map(id => S.items.get(id)), kinds = [...new Set(left.map(i => i.kind))], kind = pick(kinds), item = pick(left.filter(i => i.kind === kind)), q = ask(item); let done = false;
+    const left = stops[at].items.filter(id => !m.used.has(id)).map(id => S.items.get(id)), kinds = [...new Set(left.map(i => i.kind))], kind = pick(kinds), item = pick(left.filter(i => i.kind === kind)), q = ask(item); let done = false; here({ item: item.id, step: m.asked.length + 1, open: true });
     bar.style.width = Math.min(96, m.asked.length / 18 * 100) + '%'; score.textContent = `${m.asked.length + 1}`;
     const say = r => { if (done) return; done = true; answer(m, at, item.id, r); const c = card(item.id); if (c && (r !== 'right' || c.due <= now())) record([{ item: item.id, skill: 'recognise', rating: r === 'right' ? 3 : 1, source: 'placement' }]);
       buttons.forEach((b, i) => { b.disabled = true; if (q.options[i].ok) b.classList.add('ok'); }); setTimeout(next, r === 'right' ? 450 : 1100); };
@@ -45,6 +46,6 @@ export function placement() {
     fill($app(), page); add(page, mike(right > m.asked.length / 2 ? 'proud' : 'happy', 150), h('p.arrive', { lang: 'ja' }, 'ここから！'), h('h1', `Start at ${stop.name}`), h('p.lead', `${LINES[stop.line].name}. ${right} of ${m.asked.length} right.`),
       h('p', sure >= .78 ? 'This looks like the right place for you.' : 'This is our best guess. If it feels too easy, skip ahead whenever you like.'),
       h('p.muted', warm ? 'You\'ve been here before, so it\'ll make a good warm-up.' : fillIn.length ? `We'll skip the ${fillIn.length} words and characters that come before this. They'll pop up in your reviews now and then, so you can catch anything you've forgotten.` : old && old !== stop ? 'You\'ll keep all your progress.' : ''),
-      h('div.stack', h('button.btn.main.wide', { onclick: settle }, 'Start here'), h('button.btn.wide', { onclick: async () => { await saveSettings({ courseAsked: info().version }); go('#/'); } }, 'Go back to where I was')), h('p.muted', 'You can retake this any time in Settings.')); scrollTo(0, 0);
+      h('div.stack', h('button.btn.main.wide', { 'data-lock': 'level', onclick: settle }, 'Start here'), h('button.btn.wide', { onclick: async () => { await saveSettings({ courseAsked: info().version }); go('#/'); } }, 'Go back to where I was')), h('p.muted', 'You can retake this any time in Settings.')); scrollTo(0, 0);
   }
 }

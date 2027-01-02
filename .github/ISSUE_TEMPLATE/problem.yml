@@ -1,0 +1,44 @@
+name: Something's wrong
+description: A mistake in the Japanese or English, a glitch, a sound, a picture, or something that's hard to use
+body:
+  - type: markdown
+    attributes:
+      value: |
+        The quickest way is the **Report** button in Kakueki. It fills all of this in for you.
+
+        Anyone can read what you write here. Please be kind, leave out names, addresses and phone numbers, and stick to one problem. If it's about security, [do this instead](https://github.com/wittywilla/Kakueki/blob/HEAD/docs/SECURITY.md#found-a-security-problem).
+  - type: dropdown
+    id: kind
+    attributes:
+      label: What's wrong?
+      options:
+        - The Japanese or an answer is wrong
+        - This is confusing
+        - Something's broken
+        - Sound or voice
+        - A picture looks wrong
+        - Hard to read or use
+        - The English is wrong
+        - Offensive or disrespectful
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: place
+    attributes:
+      label: Where is it?
+      placeholder: N5, the Food stop, question 12
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened, and what did you expect?
+    validations:
+      required: true
+  - type: input
+    id: device
+    attributes:
+      label: Your device and browser or app
+      description: You can skip this if it's about the Japanese or English.
+      placeholder: iPhone, Kakueki app

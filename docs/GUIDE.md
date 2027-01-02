@@ -241,7 +241,9 @@ Choose **辞 Search** at the top to look up any word, kanji or grammar point in 
 | **Voice** | Sound on or off, which voice, and how fast |
 | **Reviews** | How much you want to remember. More means more reviews |
 | **Look** | Light, dark, or the same as your device |
+| **Parental controls** | A PIN for anything that could lose progress or change the app. [For parents](PARENTS.md) |
 | **Help** | The tutorial, this guide, and reporting an issue |
+| **Reset or delete** | Starting again, or [deleting your account](#start-again-or-delete-your-account). Without a server, erasing everything on this device |
 | **Account** | Password, recovery code, a copy of your data, and signing out |
 | **This app** | On a phone or tablet: a copy of your progress, or which server you use |
 
@@ -317,23 +319,43 @@ Kakueki on a phone or tablet doesn't have accounts, unless you connect it to a s
 
 Your progress is kept through all of these. [Accounts and security](SECURITY.md) explains how it works.
 
+## Start again, or delete your account
+
+Both are in **Settings > Reset or delete**. First you see exactly what's erased and what stays, and you can save a copy of your progress. Neither can be undone.
+
+- **Reset my progress** erases what you've studied, your reviews, points, streak and stamps. You keep your account, password and settings.
+- **Delete my account** erases your account and everything in it, and signs you out everywhere.
+
+On a server, you confirm with your password. Kakueki for phones and tablets has no password, so you type a word instead. There, the second button is **Erase everything on this device**. With [parental controls](PARENTS.md) on, both need the grown-up's PIN first. Without a server, the PIN takes the place of the word.
+
+**If you share a server,** its owner chooses how each of these works. They can let you do it yourself, ask you to send them a request, or turn it off. If you've sent a request, Settings shows that it's waiting, and you can withdraw it.
+
+**If you've connected the app to a server,** your progress is in both places. **Reset my progress** starts you again in both, and on your other devices when they next sync. Deleting is one place at a time: one button deletes your account on the server, and another erases everything on this device. Use both to remove it all.
+
+**Other devices:** a reset counts for all of them. In a browser, answers they hadn't sent yet are erased too, even ones you gave offline after the reset. The full app asks you about those first.
+
+**Backups:** the server's older backups may still have your data. Daily ones are replaced after about a week. Others stay until the owner deletes them. While there is one, the owner can use it to bring your data back.
+
 ## Report a problem
 
-<img src="images/report.webp" width="260" align="right" alt="Report an issue, with the technical details open to read before sending">
+Press the speech bubble at the top of any lesson, game, test, story or page. Everything stops while you write, and you come back to the same spot. In a test with a clock, the clock stops for up to 3 minutes in all, and the questions are hidden meanwhile. If it can't stop, the form says so. Either way, you can save the report and finish it after the test.
 
-Open **Settings > Help > Report an issue**. You can report a problem, a mistake in a lesson, or an idea.
+1. Choose what's wrong.
+2. Press **Send**. Adding words is optional.
 
-Where it goes depends on how you use Kakueki:
+The report already says where you are and what device you use. Open **What's sent with it** to read all of it, and turn off anything you don't want to send. It never includes passwords, recordings, your server's address, or what you typed elsewhere.
 
-- **Kakueki on a phone or tablet,** without a server: this opens [Kakueki's page on GitHub](https://github.com/wittywilla/Kakueki/issues). You need a free GitHub account, and what you write there is public.
-- **With a server:** your report goes to **the owner of your server**.
-- **Kakueki on a computer:** it stays in the app. To send it to us, open **Settings > Manage Kakueki > Reports** and choose **Post to GitHub**.
+**Who reads it** is always shown before you send:
 
-On a server or a computer, you can include technical details, which help a lot: your browser, your screen size, the last screens you opened and any errors. Choose **See exactly what's included** to read all of it first, or turn it off. It never includes your answers or your password.
+- **With a server:** the server's owner, privately. They see your name. If the problem is in Kakueki itself, you can choose Kakueki's developer instead.
+- **Without a server:** Kakueki's developer. It opens [GitHub](https://github.com/wittywilla/Kakueki/issues) with everything filled in, and you press the button there. You need a free GitHub account, and anyone can read it.
+- **With parental controls:** only the server's owner. Without a server, the report waits for a parent, who can send it with the PIN.
 
-A server's owner might post your report on Kakueki's public GitHub page. Your name isn't included if they do.
+A server's owner might pass your report on to Kakueki's public GitHub page, without your name.
 
-<br clear="right">
+**Your words:** be kind, leave out anything personal, and write about one problem at a time. If something doesn't fit, Kakueki shows you which words to change and keeps the rest. Reporting something offensive in Kakueki? Press **It's a quote from Kakueki**.
+
+**If you're offline,** the report waits and goes later. **Settings > Your reports** shows what's waiting, what's been sent, and any answer from the owner.
 
 ## When to find a tutor
 

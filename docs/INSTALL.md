@@ -188,7 +188,7 @@ On iPhone and iPad, the installed app keeps its data apart from Safari, so you s
 
 ## 5. Back up and restore
 
-The owner can make, download and restore backups of accounts and progress under **Settings > Manage this server > Backups**. Kakueki also makes one a day and keeps the last seven. The steps below copy everything, including lesson changes.
+The owner can make, download and restore backups of accounts, progress and lesson changes under **Settings > Manage this server > Backups**. Kakueki also makes one a day and keeps the last seven. The steps below copy everything, including the server's settings.
 
 Your accounts, progress, lesson changes and imported lists are all in one data folder:
 

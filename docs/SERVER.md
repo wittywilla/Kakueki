@@ -106,7 +106,23 @@ This works when you use the start file. With Docker, systemd or a Git checkout, 
 
 **If someone's locked out,** choose **Help them back in**. You get a code that works once, for 24 hours. Give it to them yourself, in person or in a message you trust. On the sign-in page they choose **I forgot my password** and pick a new one. You never see it, and their progress is kept.
 
+**For a child,** choose **Make this a child's account** and pick a PIN. They can learn as before, and anything that could lose progress needs the PIN. You can change what's locked, set a new PIN or turn it off in the same place. [More for parents](PARENTS.md).
+
 **To remove someone,** choose **Remove**. This deletes their account and progress. Kakueki makes a backup first.
+
+**When people want to start again or leave,** they can do it in their own Settings. You choose how, separately for **resetting progress** and **deleting an account**:
+
+| Choice | What happens |
+|---|---|
+| **They do it themselves** | They confirm with their password, and it's done. *The usual choice* |
+| **They ask you first** | Their request appears on the server page, with what would be erased. You approve or decline it. |
+| **Off** | They see the option, greyed out, and are told to ask you. |
+
+- Approving a request erases everything at once, and Kakueki doesn't make a backup first. That's different from **Remove**, which does.
+- Your older backups still have what was erased, and restoring one, or bringing that person back from it, brings it back. If someone wants to be gone completely, delete the backups that have them.
+- The log says what was done, but never who.
+- Your own account can't be deleted, because a server needs an owner. To close the server and erase everyone's data, stop Kakueki and delete [its data folder](#where-things-are-kept). You can always reset your own progress.
+- **If people create accounts from an app they got in a store,** leave deleting on, or answer requests within a few days. Apple and Google expect everyone who can create an account in an app to be able to delete it. Privacy laws may ask the same of you.
 
 **If you're locked out yourself,** use your recovery code. If you've lost that too, run this in the Kakueki folder on the server computer, with your own account name:
 
@@ -124,27 +140,28 @@ sudo -u kakueki env DATA_DIR=/var/lib/kakueki node /opt/kakueki/scripts/reset-co
 
 <img src="images/server-backups.webp" width="820" alt="The backups screen, with a daily backup switch and buttons to download, restore or delete">
 
-Each backup holds every account and everyone's progress. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone.
+Each backup holds every account, everyone's progress, and the lessons you've made or changed, with their recordings. Kakueki makes one a day and keeps the last seven. It also makes one before each update, before restoring, and before removing someone.
 
 - **Download** one now and then, and keep it on another device. The backups are on the same disk as the server, so they won't help if that disk fails.
 - **Restore** first saves how things are now, then goes back and restarts.
 
-Lesson changes aren't in these backups. To copy everything, [copy the data folder](INSTALL.md#5-back-up-and-restore).
+Backups made before Kakueki kept lessons in them leave your lessons as they are when you restore one. To copy everything, [copy the data folder](INSTALL.md#5-back-up-and-restore).
 
 ## Reports
 
 <img src="images/server-reports.webp" width="820" alt="The reports screen, with a problem and a lesson mistake waiting">
 
-**Report an issue** in the app sends reports here. Nobody else sees them.
+Reports from the app come here. Nobody else sees them. The same problem in the same place is one entry, with a count.
 
-To pass one on to the people who make Kakueki, choose **Post to GitHub**:
+- **Read all of it** shows exactly where the person was, what was on screen, and their device.
+- **Reply** sends an answer to everyone who reported it. They also see when it's been read or done.
+- **Send to GitHub** passes it on to the people who make Kakueki. **That makes it public.** You see everything that's posted first, and can change the words. Names and pictures are never included.
 
-1. Edit the title and description.
-2. Choose which technical details to include: what the reporter sent, and warnings from the server around that time. The second is off until you turn it on.
-3. Read the box at the bottom. It's exactly what will be posted.
-4. Choose **Open GitHub**. Nothing is public until you press GitHub's own button.
+Until [Kakueki's relay](../relay/README.md) is set up, **Send to GitHub** opens GitHub with everything filled in, and nothing is public until you press the button there. You can also add warnings from your server around that time.
 
-The reporter's name is never included. Kakueki also hides network addresses, email addresses, keys and home folder names, but it can't recognize everything, so do check.
+**Pass technical reports on by themselves** is off to begin with. It needs the relay. When it's on, reports about broken things, sound, pictures and accessibility go to GitHub straight away. People are told before they send. Accounts with parental controls are never included.
+
+Kakueki hides network addresses, email addresses, keys and home folder names, but it can't recognize everything, so do check.
 
 ## Log
 
@@ -209,7 +226,7 @@ Everything personal is in the **data folder**:
 | `backups/` | Backups |
 | `lessons/` | Your lesson changes |
 | `lessons-history/` | Earlier versions of them, for Undo |
-| `server.json` | Your channel, sign-ups and daily backup choices |
+| `server.json` | Your channel, sign-ups, daily backups, and who can reset or delete |
 
 In the Kakueki folder, `content` is the built-in course, `voice` holds the optional voices, and `.update` keeps the version before the last update.
 

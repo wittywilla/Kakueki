@@ -1,4 +1,6 @@
 // Kana and kanji tests, plus JLPT-style practice papers.
+import { heldFor } from './hold.js';
+import { here } from './where.js';
 import { h, add, fill, go, S, $app, api, shuffle, card, known, record, speak, hush, muted, setting, saveSettings, toast, LINES, pct } from './core.js';
 import { play, summary, M } from './learn.js';
 import { KANA, KANA_ROWS } from './kana.js';
@@ -58,22 +60,22 @@ const talk = q => q?.script?.length > 1 ? JSON.stringify(q.script.slice(0, -1)) 
 async function run(level, filter, timed) {
   let qs; try { qs = (await api('exam?level=' + level)).questions.filter(filter); } catch (e) { return toast(e.status ? e.message : 'You need to be online to take a practice test. Try again once you\'re connected.'); }
   const order = ['language', 'reading', 'listening']; qs.sort((a, b) => order.indexOf(a.section) - order.indexOf(b.section));
-  document.body.classList.add('playing'); const ans = {}, start = Date.now(), limit = Math.max(60, qs.reduce((a, q) => a + ({ reading: 150, listening: 75 }[q.section] || 40), 0)); let i = 0, live = true, playing = 0;
+  document.body.classList.add('playing'); const ans = {}, start = Date.now(), before = heldFor(), spent = () => (Date.now() - start - heldFor() + before) / 1000 | 0, limit = Math.max(60, qs.reduce((a, q) => a + ({ reading: 150, listening: 75 }[q.section] || 40), 0)); let i = 0, live = true, playing = 0;
   const clock = h('span.score'), stage = h('main.stage'), foot = h('footer.foot'), stop = () => { live = false; playing++; clearInterval(tick); hush(); document.body.classList.remove('playing'); removeEventListener('hashchange', stop); removeEventListener('keydown', keys); };
   const keys = e => { if (document.querySelector('dialog[open]') || e.metaKey || e.ctrlKey || e.altKey) return; const n = +e.key; if (n) stage.querySelectorAll('.opt')[n - 1]?.click(); else if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') foot.querySelector('.main')?.click(); };
   addEventListener('keydown', keys);
-  const show = () => { const s = timed ? limit - ((Date.now() - start) / 1000 | 0) : (Date.now() - start) / 1000 | 0; if (timed && s <= 0) return void send(); clock.textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')}`; }, tick = setInterval(show, 1000);
+  const show = () => { const s = timed ? limit - spent() : spent(); if (timed && s <= 0) return void send(); clock.textContent = `${s / 60 | 0}:${String(s % 60).padStart(2, '0')}`; }, tick = setInterval(show, 1000);
   setTimeout(() => live && addEventListener('hashchange', stop)); show();
   fill($app(), h('div.player', { 'data-line': level }, h('header.phead', h('button.x', { 'aria-label': 'Leave the test', onclick: () => { if (confirm('Leave the test? You\'ll lose your answers.')) { stop(); go('#/tests'); } } }, '×'), h('strong.gname', level + ' practice'), clock), stage, foot));
   const draw = () => {
-    playing++; hush(); const me = playing, q = qs[i], alive = () => live && me === playing;
+    here({ area: 'test', title: level + ' practice test', level, id: qs[i].id, type: qs[i].type || qs[i].section, step: i + 1, of: qs.length }); playing++; hush(); const me = playing, q = qs[i], alive = () => live && me === playing;
     const bs = q.options.map((t, n) => h('button.opt', { 'aria-pressed': String(ans[q.id] === n), onclick: () => { ans[q.id] = n; bs.forEach((b, j) => b.setAttribute('aria-pressed', String(j === n))); } }, h('span.key', n + 1), q.spokenOptions ? `Option ${n + 1}` : rich(t)));
     fill(stage, h('div.q.exam', h('p.kicker', `${SECTION[q.section]} · ${i + 1} of ${qs.length}`), h('h1.qtitle', TYPE[q.type] || 'Choose the best answer'), talk(q) && talk(q) === talk(qs[i - 1]) && h('p.note', 'This is the same conversation as before, but the question at the end is different.'), q.script && h('button.btn', { onclick: () => { if (muted()) return toast('Sound is off. Turn it on in Settings to hear this.'); const id = ++playing; playScript(q, () => live && id === playing); } }, 'Play audio'), q.script && transcript(q, bs), q.passage && h('div.passage', rich(q.passage)), q.stem && h('p.stem', rich(q.stem)), h('div.opts', bs))); stage.scrollTop = 0;
     const lastQ = i === qs.length - 1; fill(foot, h('div.row', i > 0 && h('button.btn.quiet', { onclick: () => { i--; draw(); } }, 'Back'), h('button.btn.main', { onclick: () => { if (!lastQ) { i++; return draw(); } const left = qs.filter(x => ans[x.id] === undefined).length; if (!left || confirm(`You haven't answered ${left} of these. Finish anyway?`)) send(); } }, lastQ ? 'Finish' : 'Next')));
   };
   let sent = false; const send = async () => {
     if (sent) return; sent = true; clearInterval(tick);
-    try { const r = await api('exam', { level, ids: qs.map(q => q.id), answers: ans, seconds: (Date.now() - start) / 1000 | 0 }); stop(); S.data = { ...S.data, ...(await api('state').catch(() => ({}))) }; results(level, qs, r); }
+    try { const r = await api('exam', { level, ids: qs.map(q => q.id), answers: ans, seconds: spent() }); stop(); S.data = { ...S.data, ...(await api('state').catch(() => ({}))) }; results(level, qs, r); }
     catch (e) { sent = false; toast('Not graded: ' + e.message + ' Press Finish to try again.'); }
   };
   draw();

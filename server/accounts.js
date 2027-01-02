@@ -23,10 +23,13 @@ export function createAccounts({ sql, tx, Fail }) {
   const need = (body, ...keys) => { if (body.password !== undefined) throw new Fail(400, 'This app is out of date. Reload it, then try again.'); for (const k of keys) if (!(k === 'salt' ? SALT : KEY).test(body[k] || '')) throw new Fail(400, 'Something was missing from that. Reload the page, then try again.'); };
   return {
     need,
+    // Ids are used again after an account is deleted, so nothing may be remembered under one.
+    forget: user => { wrong.delete(`confirm:${user.id}`); wrong.delete(`name:${user.name.toLowerCase()}`); },
     // A made-up name gets a steady, believable answer, so this can't be used to find out who has an account.
     salt: body => { const name = nameOf(body), u = find(name); return { salt: u?.salt || createHmac('sha256', secret).update(name.toLowerCase()).digest('hex').slice(0, 32) }; },
     async login(body, req) { need(body, 'key'); const name = nameOf(body), l = limits(req, name); guard(l); missed(l); const u = find(name); if (!await keyMatches(body.key, u?.pass)) throw new Fail(401, "That name and password don't match."); clear(l); return u; },
-    async confirm(user, key, req) { const l = [[`confirm:${user.id}`, 8, MINUTE]]; guard(l); missed(l); if (!await keyMatches(key, user.pass)) throw new Fail(403, 'That isn\'t your password.'); clear(l); },
+    // strict: wrong guesses also count towards the limits for signing in, for the few things that can't be undone.
+    async confirm(user, key, req, strict) { const l = [[`confirm:${user.id}`, 8, MINUTE], ...(strict ? limits(req, user.name) : [])]; guard(l); missed(l); if (!await keyMatches(key, user.pass)) throw new Fail(403, 'That isn\'t your password.'); clear(l); },
     async create(name, body) { need(body, 'salt', 'key', 'recovery'); return { pass: await hashKey(body.key), salt: body.salt, recovery: codeHash(body.recovery) }; },
     // Works with someone's own recovery code or a one-time code from the owner. Either way they choose the new password on their own device.
     async recover(body, req) {

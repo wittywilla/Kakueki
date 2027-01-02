@@ -121,7 +121,7 @@ Your progress stays, but **export it first if you use Kakueki without a server**
 | Export my data | Yes | Yes |
 | Part of your phone's own backup | Yes, if it's turned on | No. The server has its own backups |
 | Restore my data | Yes | No. The owner can restore the server's backups |
-| Report an issue | On GitHub | To the server's owner |
+| Report a problem | To Kakueki's developer, on GitHub | To the server's owner, or Kakueki's developer |
 | Donate buttons | Android: shown in the GitHub version, hidden in the Google Play one. iPhone and iPad: hidden | The same |
 
 To study offline with a server, open the app once while you're connected, and it keeps what it needs. Your answers go to the server the next time you connect.

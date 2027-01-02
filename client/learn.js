@@ -1,4 +1,5 @@
 // Builds questions for any item and runs lessons, reviews and tests with one player.
+import { here } from './where.js';
 import { tripFor } from './stops.js';
 import { h, add, fill, go, S, $app, shuffle, pick, card, known, record, dueCards, silent, speak, hush, sayBtn, speaker, jp, wordFace, inPhrases, setting, now, say, face, LINES, speedBtn } from './core.js';
 import { doors } from './train.js';
@@ -141,6 +142,9 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
   const cta = (label, fn, cls = '') => h('button.btn.main' + cls, { onclick: fn }, label);
   const enter = fn => { onKey = e => { if (e.key === 'Enter' && e.target.tagName !== 'BUTTON') { e.preventDefault(); fn(); } }; };
 
+  here(null); here({ title, level: source === 'game' ? undefined : line });
+  // For reports: which item this is, and how far along. The answers are only added once the right one has been shown.
+  const spot = (item, more) => here({ title, item: item && [item.id, face(item)].filter(Boolean).join(' '), step: done + 1, given: undefined, want: undefined, ...more }), chosen = x => (typeof x === 'string' ? x : typeof x?.node === 'string' ? x.node : x?.node?.textContent) || undefined;
   function next() {
     if (finished) return; clearTimeout(later); setBar(); hush(); onKey = null;
     if (!queue.length) { foot.querySelectorAll('button').forEach(b => (b.disabled = true)); return end(); } // the last screen stays as it is while the answers are saved
@@ -152,6 +156,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
     if (s.goal || s.speak) wait = 0;
     if (s.goal) { const on = () => { done++; next(); }; fill(stage, h('div.teach', s.goal)); fill(foot, cta(w('Let\'s go', '出発[しゅっぱつ]'), on, '.wide')); enter(on); stage.focus({ preventScroll: true }); return; }
     if (s.teach) {
+      spot(s.teach, { type: 'new word', open: false });
       const skip = card(s.teach.id) ? null : h('button.btn.quiet', { onclick: () => { for (let i = queue.length - 1; i >= 0; i--) if ((queue[i].item || queue[i].teach)?.id === s.teach.id) { queue.splice(i, 1); done++; } results.set(s.teach.id + 'known', { item: s.teach, skill: 'recognise', misses: 0, right: 1, easy: true }); done++; next(); } }, w('I know this', '知[し]って います'));
       const on = () => { done++; next(); };
       fill(stage, h('h1.vh', card(s.teach.id) ? w('Look at this again', 'もう 一度[いちど] 見[み]ましょう') : w('Something new', '新[あたら]しい 場所[ばしょ]')), teach(s.teach)); fill(foot, h('div.row', skip, cta(w('Continue', '次[つぎ]へ'), on))); enter(on); if (say(s.teach)) voice(() => speak(say(s.teach))); stage.focus({ preventScroll: true }); return;
@@ -160,6 +165,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
     ask(s);
   }
   function ask(q) {
+    spot(q.item, { type: q.look || q.kind || (q.options ? 'choose' : q.accept ? 'type' : ''), open: true });
     let answered = false, almost = false; const missed = new Set(), tip = given => { const en = `${explain(q, given)[0].trim()} Try again.`.trim(); return q.whyJa ? w(mix(en), `${q.whyJa(given)[0]} もう 一度[いちど] 、 どうぞ 。`) : en; };
     // Another go for a near miss, or for something still new. Never in a test, and never when two choices would leave only the answer.
     const learning = source === 'lesson' || source === 'game' || (q.item && (card(q.item.id, q.skill)?.s || 0) < 5), again = close => !almost && source !== 'test' && (close || learning);
@@ -168,7 +174,7 @@ export function play({ title, steps, back = '#/', immediate = false, source = 'l
       foot.prepend(h('div.peek.nearly', mike('think', 64)), h('div.verdict.nearly', { role: 'status' }, h('i.lamp', { 'aria-hidden': 'true' }), h('strong', h('span', { lang: 'ja' }, close ? 'おしい！' : 'もう一度！'), w(' Not quite right', '')), h('p', typeof tip === 'string' ? mix((close ? 'So close! ' : '') + tip) : tip))); everyone([foot, stage], 'almost');
     };
     const finish = (ok, { note, given, override } = {}) => {
-      if (answered) return; answered = true; onKey = null; clearTimeout(later); hush(); const first = !q.again; row = ok ? row + !almost : 0;
+      if (answered) return; answered = true; here({ open: false, given: chosen(given), want: chosen(q.options?.find(o => o.ok)) || chosen(q.answer) }); onKey = null; clearTimeout(later); hush(); const first = !q.again; row = ok ? row + !almost : 0;
       // Three right in a row starts a little build-up. It's said in words as well, and nothing is made of it ending.
       const shine = ok && !almost && (row > 2 && row < 6 || row % 5 === 0) && row, sound = !ok ? 'miss' : almost ? 'saved' : shine ? 'run' + Math.min(3, row - 2) : 'good';
       const settle = rating => { if (immediate && q.item && first) record([{ item: q.item.id, skill: q.skill, rating, source }]); };

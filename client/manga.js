@@ -1,5 +1,6 @@
 // Reads the manga, from two panels to sixteen: ink drawings, speech bubbles, and Japanese that can be tapped.
-import { send, unsaved, h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
+import { here } from './where.js';
+import { easyEnough, send, unsaved, h, fill, go, S, $app, api, card, record, known, jp, speak, hush, sayBtn, sheet, toast, dayId, shuffle, helpAt, muted, speaker, speedBtn, silent } from './core.js';
 import { plain, parseTokens } from './text.js';
 import { MANGA, SFX } from './manga-data.js';
 import { MANGA_WORDS } from './manga-words.js';
@@ -14,13 +15,14 @@ const isRead = m => !!S.data.scenes?.[m.id];
 // The strips by length, so there's something for a two-minute wait and something for a long ride.
 const SIZES = [['Any length', () => true], ['Quick, 2 or 3 panels', m => m.panels.length < 4], ['Four or five panels', m => m.panels.length === 4 || m.panels.length === 5], ['Stories, 6 or more', m => m.panels.length > 5], ['You choose the ending', m => m.pick]];
 const words4 = m => (m.pick ? '' : m.panels.length === 2 ? 'Two panels' : m.panels.length === 4 ? 'Four panels' : `${m.panels.length} panels, about ${Math.max(1, Math.round(m.panels.length / 4))} min`);
+const all = () => MANGA.filter(m => easyEnough(m.level, S.content.most));
 export function mangaTiles() {
-  const shelf = h('div'), show = fits => fill(shelf, ['N5', 'N4', 'N3', 'N2', 'N1'].map(l => tiles(l, MANGA.filter(m => m.level === l && fits(m))))), bs = SIZES.map(([t, f], i) => h('button.btn.quiet', { 'aria-pressed': String(!i), onclick: e => { bs.forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); show(f); } }, t));
+  const shelf = h('div'), show = fits => fill(shelf, ['N5', 'N4', 'N3', 'N2', 'N1'].map(l => tiles(l, all().filter(m => m.level === l && fits(m))))), bs = SIZES.map(([t, f], i) => h('button.btn.quiet', { 'aria-pressed': String(!i), onclick: e => { bs.forEach(b => b.setAttribute('aria-pressed', String(b === e.currentTarget))); show(f); } }, t));
   show(SIZES[0][1]); return [h('div.msizes', { role: 'group', 'aria-label': 'Length' }, bs), shelf];
 }
 const tiles = (l, all) => all.length > 0 && h('section', h('h2', l), h('div.mtiles', all.map(m => { const art = h('span.mthumb'); art.innerHTML = draw(m.panels.at(-1), true); return h('a.mtile', { href: '#/manga/' + m.id }, art, h('strong', { lang: 'ja' }, plain(m.title)), h('span', m.en), h('small', m.pick ? `${Object.keys(S.data.scenes?.[m.id] || {}).length} of ${m.pick.options.length} endings` : (isRead(m) ? 'Read · ' : '') + words4(m))); })));
 export function readManga(id) {
-  const m = MANGA.find(x => x.id === id), app = $app(); if (!m) return void go('#/library/manga');
+  const m = all().find(x => x.id === id), app = $app(); if (!m) return void go('#/library/manga'); here({ title: m.en, level: m.level });
   const like = MANGA.filter(x => x.level === m.level && !x.long === !m.long), mode = helpAt(like.indexOf(m), like.length), queue = [];
   const words = new Map(); let en = false, up = !['N5', 'N4'].includes(m.level); try { const v = localStorage.getItem('kk-tate'); if (v) up = v === '1'; } catch {}
   document.body.classList.add('playing'); const quit = () => { run = 0; hush(); document.body.classList.remove('playing'); removeEventListener('hashchange', quit); }; setTimeout(() => location.hash === '#/manga/' + id && addEventListener('hashchange', quit));
