@@ -14,14 +14,14 @@ import { KINDS } from './vending-quiz.js';
 
 const NOTE = P('The drinks, shops and prices are made up. No native Japanese speaker has checked the Japanese yet.', '飲[の]み物[もの] 、 店[みせ] 、 値段[ねだん] は 、 本当[ほんとう] の もの で は ありません 。 日本語[にほんご] は 、 まだ 日本人[にほんじん] の 確認[かくにん] を 受[う]けて いません 。');
 const GROUPS = [[P('At the machine', '自動販売機[じどうはんばいき] の 前[まえ] で'), ['buy', 'pay', 'read', 'exact', 'order']], [P('Puzzles', 'パズル'), ['stock', 'can', 'which']], [P('Talking and stories', '会話[かいわ] と 話[はなし]'), ['help', 'ticket', 'lucky']]];
-const SECTIONS = [[P('Paying', '払[はら]い方[かた]'), 'ways card coins coinsonly newnotes oldmoney cashless qrscan qrshow abroad lever nochange'], [P('Reading the machine', '機械[きかい] の 言葉[ことば]'), 'soldout soon colors temps sugar zero barley decaf'], [P('When something goes wrong', '困[こま]った=困る 時[とき]'), 'contact operator address why disaster key'], [P('Your drink', '飲[の]み物[もの]'), 'season season25 shake fizzy microwave hotinside lucky box boxmix'], [P('Other machines', 'ほか の 機械[きかい]'), 'count ticket udon frozen ice juice umbrella capsule capsulebox locker passport']];
+const SECTIONS = [[P('Paying', '払[はら]い方[かた]'), 'ways card coins coin500 prices coinsonly newnotes oldmoney cashless qrscan qrshow abroad lever nochange'], [P('Reading the machine', '機械[きかい] の 言葉[ことば]'), 'soldout soon colors temps sugar zero barley decaf'], [P('When something goes wrong', '困[こま]った=困る 時[とき]'), 'contact operator address why disaster key'], [P('Your drink', '飲[の]み物[もの]'), 'season season25 shake fizzy microwave hotinside lucky box boxmix'], [P('Other machines', 'ほか の 機械[きかい]'), 'count ticket udon frozen ice juice umbrella capsule capsulebox locker passport']];
 
 const cat = (mood, size, ja) => { const el = mike(mood, size); if (ja) el.setAttribute('aria-label', 'ミケ'); return el; };
 async function finish(k, q, r) {
   const { g, ja, t } = k, end = q.endings[r.end], first = !S.data.scenes?.[q.id]?.[r.end]; g.quit(); sfx('finished');
   S.data.scenes = { ...S.data.scenes, [q.id]: { ...S.data.scenes?.[q.id], [r.end]: (S.data.scenes?.[q.id]?.[r.end] || 0) + 1 } };
   try { const a = await api('scenes', { id: q.id, ending: r.end, day: dayId() }); S.data.scenes = a.scenes; S.data.wallet = a.wallet; } catch { unsaved(); }
-  const count = P(`You got ${r.right} of ${r.of} first time.`, `${r.of}回[かい] の うち 、 ${r.right}回[かい] 、 一度[いちど] で できました 。`);
+  const count = P(`You got ${r.right} of ${r.of} on the first try.`, `${r.of}回[かい] の うち 、 ${r.right}回[かい] 、 一度[いちど] で できました 。`);
   fill(document.getElementById('app'), h('main.page.finish.ending.vmend', { tabindex: -1 }, h('div.stamped', cat(end[2], 130, ja), h('div.slam', stampPic(q.id, r.end))), h('p.kicker', t(first ? 'earned' : 'had')), h('h1', { lang: 'ja' }, end[0]), !ja && h('p.lead', end[1]), !ja && h('p', end[3]), !ja && h('p', h('strong', 'How you earned it: '), howEarned(q.id, r.end) + '.'), h('p', t(count)),
     h('div.stack', h('button.btn.main.wide', { onclick: () => playVending(q.id) }, t('again')), h('a.btn.wide', { href: '#/vending/facts' }, t('facts')), h('a.btn.wide', { href: '#/vending' }, t('home')))));
   scrollTo(0, 0); document.querySelector('.vmend').focus({ preventScroll: true });

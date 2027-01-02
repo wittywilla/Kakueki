@@ -1,5 +1,5 @@
 // Props and places for My First Local Train, the N5 anime. They join the ones in anime-sets.js, in the same form and already in color. All original.
-import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES } from './anime-sets.js';
+import { SET_PROPS, SET_GRIPS, SET_DIMS, SET_PLACES, onPage } from './anime-sets.js';
 import { K, W, M, p, o, b } from './manga-props.js';
 const L = (d, w = 2, s = K) => p(d, 'none', w, s), many = (n, f) => Array.from({ length: n }, (_, i) => f(i)).join('');
 const say = (x, y, size, s, fill = K, more = '') => `<text x="${x}" y="${y}" font-size="${size}" font-weight="700" text-anchor="middle" fill="${fill}" font-family="Hiragino Maru Gothic ProN,Hiragino Sans,Noto Sans JP,Yu Gothic,sans-serif" ${more}>${s}</text>`;
@@ -9,9 +9,11 @@ const add = (name, art, [w, h], grip) => { SET_PROPS[name] = art; SET_DIMS[name]
 
 // ---------- The old stamp book. Every station has two pages: notes on the left, the stamp on the right. ----------
 const spread = (left, right) => p('M0 50q-32-10-88-3v6q56-7 88 4q32-11 88-4v-6q-56-7-88 3z', '#8C4A3A', 2.4) + p('M0-48q-30-11-82-4v98q52-7 82 4q30-11 82-4v-98q-52-7-82 4z', '#F6E7C8', 2.8) + L('M0-48v98', 2) + L('M-5-46v92M5-46v92', .8, '#C9AE82') + L('M-76 41q46-6 70 3M76 41q-46-6-70 3', 1, '#C9AE82') + left + right;
+// Handwriting is set letter by letter. In the book it follows the bow of the page: this is how far down a letter sits, and how much it turns, when it's d from the middle of its page.
+const bow = (d, on) => on ? [3.5 * (d / 38) ** 2, Math.atan(7 * d / 38 ** 2) * 57.3] : [0, 0];
 // Two children's handwriting, fifty years old: Chiyo's is small and neat, in blue ink. Kenzō's is big and crooked, in pencil.
-const neat = (x, y, s, size = 8.5) => say(x, y, size, s, '#3F5F9A', 'letter-spacing=".4"');
-const rough = (x, y, s, size = 10.5) => [...s].map((c, i) => say(0, 0, size, c, '#6A5A50', `transform="translate(${(x + (i - (s.length - 1) / 2) * size * .98).toFixed(1)} ${y + [0, 1.8, -1.2, 1, -.8][i % 5]}) rotate(${[-7, 5, -3, 9, -5][i % 5]})"`)).join('');
+const neat = (x, y, s, size = 8.5) => onPage(x, y, size, s, '#3F5F9A');
+const rough = (x, y, s, size = 10.5, paged = true, gap = .98) => [...s].map((c, i) => { const d = (i - (s.length - 1) / 2) * size * gap, [dy, turn] = bow(d, paged); return say(0, 0, size, c, '#6A5A50', `transform="translate(${(x + d).toFixed(1)} ${(y + dy + [0, 1.8, -1.2, 1, -.8][i % 5]).toFixed(1)}) rotate(${([-7, 5, -3, 9, -5][i % 5] + turn).toFixed(1)})"`); }).join('');
 const MARKS = { // what's in the middle of each station's stamp, about 24 across
   book: 'M0-7q-5-3-11-1v14q6-2 11 1q5-3 11-1v-14q-6-2-11 1zM0-7v14M-8-3l5 1M-8 1l5 1M8-3l-5 1M8 1l-5 1',
   fish: 'M-11 1q7-9 15-1l6-5v12l-6-5q-8 8-15-1zM-6-1v.1M-2-3q2 4 0 8M-4-10q-2-2 0-4M3-10q-2-2 0-4',
@@ -20,7 +22,7 @@ const MARKS = { // what's in the middle of each station's stamp, about 24 across
 const mark = (x, y, r, c, kind, turn = 0) => `<g transform="translate(${x} ${y}) rotate(${turn})" stroke="${c}" fill="none" stroke-linecap="round" stroke-linejoin="round"><circle r="${r}" stroke-width="2"/><circle r="${r - 3}" stroke-width=".8"/><path transform="scale(${r / 17})" d="${MARKS[kind]}" stroke-width="1.700"/></g>`;
 // Grandma's faded stamp, and the one Haru has just pressed beside it.
 // The new stamp is left out (fresh = false) where the page is seen before Haru stamps it.
-const page = (n, name, kind, notes, fresh = true) => add('n5page' + n, spread(notes, say(42, -36, 8.5, name, BROWN) + mark(25, 4, 17, OLD, kind, -8) + (fresh ? mark(61, 8, 17, INK, kind, 5) : '')), [90, 60]);
+const page = (n, name, kind, notes, fresh = true) => add('n5page' + n, spread(notes, onPage(42, -37, 8.5, name, BROWN) + mark(25, 4, 17, OLD, kind, -8) + (fresh ? mark(61, 8, 17, INK, kind, 5) : '')), [90, 60]);
 page(2, '図書館前', 'book', neat(-44, -20, 'しずかに！', 10) + rough(-44, 2, 'はーい！！', 13) + neat(-44, 24, 'しーっ！', 10));
 
 const THIRD = rough(-44, -20, 'コロッケ', 13) + rough(-44, -4, 'ひとつ！', 13) + neat(-44, 22, 'はんぶんこ', 10.5);
@@ -30,10 +32,12 @@ page(4, '川', 'boat', rough(-44, -22, 'もういちど！', 10) + neat(-44, -4,
 page('3done', '市場', 'fish', THIRD);
 add('n5page3oil', SET_PROPS.n5page3done + `<g fill="#D9A441" opacity=".42"><path d="M48 14q6-12 20-8q14 6 9 20q-4 12-18 10q-16-2-11-22z"/><circle cx="40" cy="30" r="4"/><circle cx="73" cy="-10" r="3"/></g>`, [90, 60]);
 // The last page, as it fills up. Somebody far away writes big and crooked; Haru writes small and round.
-const fresh = (x, y, s, size = 9) => [...s].map((c, i) => say(0, 0, size, c, '#101014', `transform="translate(${(x + (i - (s.length - 1) / 2) * size).toFixed(1)} ${y + [0, 1.2, -.9, .8, -.5][i % 5]}) rotate(${[-5, 4, -2, 6, -4][i % 5]})"`)).join(''), haru = (x, y, s, size = 8.5) => say(x, y, size, s, '#C4506A');
-const last = (n, left) => add('n5last' + n, spread(left, say(42, -36, 8.5, '終点', BROWN) + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + fresh(42, 6, '待っています', 8.5)), [90, 60]);
-last(3, fresh(-43, -10, 'コロッケは、', 11) + fresh(-43, 8, 'おいしかった', 11) + fresh(-43, 26, 'ですか。', 11));
-last(4, fresh(-43, -32, 'コロッケは、', 8) + fresh(-43, -21, 'おいしかったですか。', 7) + haru(-43, 2, 'はい。', 11) + haru(-43, 20, 'だれですか。', 11));
+const fresh = (x, y, s, size = 9) => [...s].map((c, i) => { const d = (i - (s.length - 1) / 2) * size, [dy, turn] = bow(d, true); return say(0, 0, size, c, '#101014', `transform="translate(${(x + d).toFixed(1)} ${(y + dy + [0, 1.2, -.9, .8, -.5][i % 5]).toFixed(1)}) rotate(${([-5, 4, -2, 6, -4][i % 5] + turn).toFixed(1)})"`); }).join(''), haru = (x, y, s, size = 8.5) => onPage(x, y, size, s, '#C4506A');
+const last = (n, left, right = '') => add('n5last' + n, spread(left, onPage(42, -37, 8.5, '終点', BROWN) + `<circle cx="42" cy="2" r="27" fill="none" stroke="#C9AE82" stroke-width="1.600" stroke-dasharray="4 4"/>` + fresh(42, -5, '待っています', 7.6) + right), [90, 60]);
+// The second line always stays where it first appeared, under the first. The left page is for notes, so that's where Haru answers.
+const asking = fresh(42, 5, 'コロッケは、', 7.2) + fresh(42, 14.6, 'おいしかった', 7.2) + fresh(42, 24, 'ですか。', 7.2);
+last(3, '', asking); add('n5lastasked', SET_PROPS.lastpage + asking, [90, 60]);
+last(4, haru(-43, 2, 'はい。', 11) + haru(-43, 20, 'だれですか。', 11), asking);
 
 // ---------- Small things ----------
 // A thought: put it beside a head, and the thing being thought of on top.
@@ -41,12 +45,14 @@ const puff = flip => o(flip * 30, 34, 4.5, 4, W, 2) + o(flip * 24, 24, 7, 5.5, W
 add('n5thinkl', puff(-1), [48, 40]); add('n5thinkr', puff(1), [48, 40]);
 add('n5pad', b(-25, -19, 50, 38, '#FFFDF2', 2, 2.4) + flat(-24, -18, 48, 7, '#4FA59C') + L('M-25-11h50', 1.6) + L('M-17-3h34M-17 5h26', 2.4, BLUE), [27, 21], [0, 18, 82, 0]);
 add('n5fishbook', b(-24, -28, 48, 56, '#4FB0D0', 2, 2.6) + flat(-23, -27, 7, 54, '#2F7F9E') + say(3, -14, 9.5, 'さかな', W) + at(3, 6, 1, p('M-14 0q7-10 19-6l8-6q-2 6 0 12l-8-4q-12 4-19 4z', '#FFD15C', 2) + o(-7, -1, 1.3, 1.3, INK, 0)), [26, 30], [0, 26, 78, 0]);
+// The book the librarian is reading: open like openbook, but not the red stamp book.
+add('n5deskbook', p('M-34-24q18-5 34 1q16-6 34-1l-2 8h-64z', '#FFFDF2', 1.8) + p('M0-18q-18-6-37-2v40q19-4 37 2q18-6 37-2v-40q-19-4-37 2z', '#4F9A78', 2.6) + L('M0-18v40', 2, '#2F6B5E') + b(9, -8, 19, 11, CREAM, 1, 1.2) + L('M-28-8h18M-28-1h12', 2, '#BFE0CC'), [38, 27]);
 add('n5books', [[0, 56], [-4, 48], [6, 52], [-2, 44], [3, 50], [-6, 40], [2, 46]].map(([x, w], i) => b(x - w, -14 - i * 14, w * 2, 14, ['#E8604C', '#5E93C9', '#F4C24D', '#4FA59C', '#C59AD6', '#E8776A', '#8CC084'][i], 2, 2.4) + b(x - w + 8, -11 - i * 14, 12, 8, CREAM, 1, 1)).join(''), [60, 100]);
 
 // ---------- Signs and furniture. Everything that stands on the floor has the floor at y = 0. ----------
 add('n5lunch', L('M-16-46L-22 0M16-46L22 0', 4.5) + b(-30, -74, 60, 44, W, 3, 2.6) + flat(-28.700, -72.700, 57.400, 9, '#F4C24D') + say(0, -44, 15, '昼休み', INK), [32, 76]);
 // "The quiet room is upstairs." With the big plant in front, all anyone can read is "quiet".
-add('n5quiet', L('M-52-40V0M52-40V0M-62 0h20M42 0h20', 4) + b(-76, -100, 152, 62, W, 4, 3) + flat(-74.500, -98.500, 149, 7, '#3FA37A') + [...'静かな部屋は'].map((c, i) => say(-62 + i * 22, -69, 20, c, INK)).join('') + say(20, -47, 15, '二階です。', INK) + L('M64-46v-11M59-52l5-5l5 5', 2.4, '#3FA37A'), [78, 102]);
+add('n5quiet', L('M-52-40V0M52-40V0M-62 0h20M42 0h20', 4) + b(-76, -100, 152, 62, W, 4, 3) + flat(-74.500, -98.500, 149, 7, '#3FA37A') + [...'静かな部屋は'].map((c, i) => say(-60 + i * 21, -69, 19, c, INK)).join('') + say(20, -47, 15, '二階です。', INK) + L('M64-46v-11M59-52l5-5l5 5', 2.4, '#3FA37A'), [78, 102]);
 add('n5bigplant', p('M-20-34h40l-5 34h-30z', '#D9805A', 2.6) + b(-23, -40, 46, 9, '#E8946C', 2, 2.4) + [[-62, .5], [62, .5], [-40, .78], [40, .78], [-20, .98], [20, .98], [0, 1.06]].map(([t, k]) => `<g transform="translate(0 -38) rotate(${t}) scale(${k})">${p('M0 0q-25-24-17-58q3-15 17-24q14 9 17 24q8 34-17 58z', '#7CBB6C', 2.4) + L('M0-4v-64M0-22l-10-9M0-22l10-9M0-40l-11-9M0-40l11-9', 1.3, '#4F8A54')}</g>`).join(''), [70, 128]);
 
 // ---------- The market ----------
@@ -56,9 +62,9 @@ const sleeve = p('M-22 0l5-4l6 4l6-4l6 4l6-4l6 4l6-4l5 4l-4 24h-36z', CREAM, 2.2
 add('n5croquette', croquette() + `<g transform="translate(0 2)">${sleeve}</g>`, [24, 27], [0, 20, 74, 0]);
 add('n5half', croquette(1) + `<g transform="translate(-3 3) scale(.8 .9)">${sleeve}</g>`, [22, 26], [0, 18, 74, 0]);
 add('n5halves', at(-20, 0, 1.1, croquette(1)) + at(21, -2, 1.4, `<g transform="scale(-1 1)">${croquette(1)}</g>`) + L('M-22-20q-4-5 0-9t0-9M22-20q-4-5 0-9t0-9', 1.8, W), [42, 30]);
-add('n5coins', [[-12, 3], [12, 3], [0, -8]].map(([x, y]) => o(x, y, 11, 11, '#D5DCE3', 2.2) + o(x, y, 8, 8, '#E9EDF1', 1) + say(x, y + 3.5, 8.5, '100', '#5B6672')).join(''), [25, 20], [0, 12, 70, 0]);
+add('n5coins', [[-12, 3], [12, 3], [0, -8]].map(([x, y]) => o(x, y, 11, 11, '#D5DCE3', 2.2) + o(x, y, 8, 8, '#E9EDF1', 1) + say(x, y + 2.3, 6.4, '100', '#5B6672')).join(''), [25, 20], [0, 12, 70, 0]);
 // A cat's paw can only ever make a rock.
-add('n5paper', p('M-17 62V34h34v28z', '#FFCF4D', 3.4) + p('M-15 36V4L-27-10q-6-8 1-12q6-3 11 4l3 4V-44q0-7 6.500-7t6.500 7q0-9 6.500-9t6.500 9v4q0-7 6-7t6 7V8q0 16-9 28z', '#FFE3D0', 3.4) + L('M1-44v28M14-40v25M-12-14v10M-8 12q10 9 20-1', 2.4), [36, 62]);
+add('n5paper', p('M-16 62V36h32v26z', '#FFCF4D', 3.4) + [[15.800, K], [9, '#FFE3D0']].map(([w, c], i) => (i ? '' : p('M-13 38V27q-7-10-6-20h39q0 15-7 26v5z', '#FFE3D0', 3.4)) + L('M-12 4L-21-34M-3 2L-7-46M7 2L9-45M14 7L24-33M-12 17L-32-3', w, c)).join('') + p('M-11.300 36V26q-6-9-4-20h33.500q.5 14-7.800 26v4z', '#FFE3D0', 0, 'none'), [40, 62]);
 add('n5rock', p('M18 60V18q12-4 12-18q0-26-30-26t-30 26q0 14 12 18v42z', '#FFFBF5', 3.4) + L('M-11-22v13M0-25v14M11-22v13', 2.6), [36, 62]);
 const card = (x, a, c) => b(x - 42, -40, 84, 32, CREAM, 3, 2) + say(x, -27, 12, a, INK) + say(x, -12.5, 13, '200円', c);
 add('n5stall', p('M-96-58h192l9 9h-210z', '#F3D6A6', 2.6) + b(-98, -49, 196, 49, '#E39A63', 0, 2.6) + card(-49, 'コロッケ', RED) + card(49, 'たい焼き', RED)
@@ -82,7 +88,7 @@ SET_PLACES.n5midriver = () => hills + flat(-60, 96, 460, 170, '#7FC0DC') + L('M-
 add('n5boat', p('M-122-34q20 6 40 6h164q22 0 44-8q-6 40-34 50h-180q-26-12-34-48z', WOOD, 2.8) + L('M-112-16q20 4 36 4h152q18 0 38-5M-100 0h196', 1.6, '#9A6A3A') + p('M-136 20q12-8 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0v40h-240z', '#7FC0DC', 0, 'none') + L('M-136 18q12-8 24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0t24 0', 2.2, '#D8EEF6'), [138, 40]);
 add('n5farboat', at(0, 0, .42, p('M-122-34q20 6 40 6h164q22 0 44-8q-6 40-34 50h-180q-26-12-34-48z', WOOD, 5)) + L('M30-12v-34', 2.4), [54, 30]);
 // A desk with a sign on it in big, crooked letters. There's one on each side of the river, and both say the same.
-const over = turn => L('M-40-44V0M40-44V0', 7) + L('M-40-44V-2M40-44V-2', 3, DARKWOOD) + b(-48, -52, 96, 12, '#E9BE86', 2, 2.4) + L('M0-52v-10', 5) + b(-50, -112, 100, 52, CREAM, 2, 2.6) + rough(0, -93, 'スタンプは', 15) + rough(0, -72, 'むこう！', 17) + (turn ? '' : '');
+const over = turn => L('M-40-44V0M40-44V0', 7) + L('M-40-44V-2M40-44V-2', 3, DARKWOOD) + b(-48, -52, 96, 12, '#E9BE86', 2, 2.4) + L('M0-52v-10', 5) + b(-50, -112, 100, 52, CREAM, 2, 2.6) + rough(0, -93, 'スタンプは', 15, false, 1.12) + rough(0, -72, 'むこう！', 17, false) + (turn ? '' : '');
 add('n5over', over(), [52, 114]);
 add('n5farover', at(0, 0, .36, over()), [20, 42]);
 add('n5box', b(-26, -24, 52, 24, '#8C5C3A', 2, 2.6) + L('M-26-15h52', 1.6) + b(-5, -19, 10, 8, '#F4C24D', 1, 1.6), [28, 26]);

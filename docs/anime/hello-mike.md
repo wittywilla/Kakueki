@@ -14,6 +14,8 @@ Mike the station cat says hello to everybody on the platform, and everybody says
 | **Yamada** (ヤマダ), an office worker, episode 2 | boss, C | To go home | | |
 | **Yu** (ユウ), a child, episode 3 | kid, P | To give somebody an orange | | |
 
+This is a separate telling from My First Local Train, though it has the same station and most of the same faces. Here Haru meets Mike for the first time, and says ミケ, without さん. Nothing that happens here has happened there.
+
 The bear is not Kumada, who has a name, a job and another voice.
 
 **The heart of it:** one who says hello and isn't answered, and one who hears everything and can't answer yet.
@@ -34,8 +36,8 @@ The bear is not Kumada, who has a name, a job and another voice.
 **Facts**
 - It's always platform 2, and the bench is at the far end. The newspaper is the えき新聞, which doesn't exist.
 - Episode 1 is a fine day late in the year, and episode 2 the day after. It snows at the end of episode 2. Episode 3 is in deep winter, and episode 4 ends when the cherry blossoms fall.
-- The red scarf and the dotted quilt are Grandma's. The bear folds both when they leave.
-- Haru wears a coat in the snow. Grandma doesn't need one.
+- The red scarf and the dotted quilt are Grandma's. The bear folds both when they leave. From the end of episode 3 until then, the quilt stays over the bear's knees, below the newspaper.
+- Haru wears a green padded coat in the snow. The person behind the newspaper is the one in blue. Grandma doesn't need one.
 - Nobody tells Mike it's a bear. At the end of season 1, Mike knows.
 
 **Japanese to check**, since no native speaker has read it

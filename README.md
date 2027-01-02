@@ -53,8 +53,8 @@ A 各駅停車 (*kakueki teisha*) is the train that stops at every station. **Ka
 | Stop off for | What you'll find |
 |---|---|
 | **Lessons** | 4,037 words, 1,120 kanji and 585 grammar points across N5 to N1, plus all the kana. |
-| **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. |
-| **Reading** | 34 stories, 153 manga, 32 side quests, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
+| **Real life** | A line for shops, stations and buses, and one for how people speak in Tokyo. 41 topics for visiting or living in Japan, from hotels to leases. |
+| **Reading** | 34 stories, 153 manga, 125 side quests, a town newspaper with 77 articles, and news in brief. Tap any word to look it up. |
 | **Listening and speaking** | 208 conversations to take part in, 37 radio programmes, and **Say this**, which tells you how clear you were. |
 | **Games and writing** | Colour trains, particles, verb forms, pitch accent, and stroke-by-stroke writing. |
 | **Tests** | Kana and kanji tests, and 576 original questions laid out like the JLPT. |

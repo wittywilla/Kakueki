@@ -20,6 +20,7 @@
 @ word はあ | panting, out of breath
 @ word ぬれて | getting wet
 @ word ぬれる | to get wet
+@ word ぬれた | got wet (ぬれたまま, still wet)
 @ word ぬれました | got wet
 @ word なくした | lost
 @ word 二[ふた]つ目[め] | the second
@@ -31,8 +32,8 @@
 @ word 読[よ]めません | can't read (polite)
 @ word 借[か]りもの | something borrowed
 @ word 前回[ぜんかい] | last time
-@ word 差[さ]さない | not put up (an umbrella)
-@ word 差[さ]せない | can't put up (an umbrella)
+@ word 差[さ]さない | not open (an umbrella)
+@ word 差[さ]せない | can't open (an umbrella)
 @ word 盗[ぬす]んだ | stole
 @ word 盗[ぬす]む | to steal
 @ word 傘立[かさた]て | an umbrella stand
@@ -44,53 +45,54 @@
 @ word 一日中[いちにちじゅう] | all day long
 @ word 咲[さ]いてる | is blooming
 @ word べき | should, the right thing to do
-@ word 一言[ひとこと] | a word, something short
 @ word わざと | on purpose
 @ word まさか | surely not
+@ word お宅[たく] | your home (polite)
 [station wide time=night weather=rain] Rain. A man in a suit runs in, soaked through. He's hugging a red umbrella, and it's closed.
 * clock 23:55
 * noise rain
-+ n3rack 122 158 100
-kumada 300 plain wear=apron
-boss 208 tired down,front hold=n3redheld,r,70,40 from=left by=run in=1.6
++ n3rack 46 158 100
+kumada 300 plain wear=apron k=1.02
++ stall 316 194 100
+boss 156 tired down,front hold=n3redheld,r,70,40 from=left by=run in=1.6
 * sound running
-森> はあ … はあ … 。 間[ま]に合[あ]った=間に合う 。 | *Pant*... *pant*... I made it.
-+ n3signdown 148 184 90
-+ drips 208 112 110
+森> はあ … はあ … 。 間[ま]に合[あ]った=間に合う 。 | {はあ *Pant*}... {はあ#2 *pant*}... (I) {間に合った made it}.
++ n3signdown 78 184 90
++ drips 156 112 110
 * wait .8
 kumada puzzled
-くまだ> … お客[きゃく]さん 。 傘[かさ] を 持[も]って=持つ いる のに 、 どうして ぬれて=ぬれる いる ん だ い ？ | ...You've got an umbrella. So how come you're wet?
+くまだ> … お客[きゃく]さん 。 傘[かさ] を 持[も]って=持つ いる のに 、 どうして ぬれて=ぬれる いる ん だ い ？ | ...{お客さん Sir}. (You) {持って+いる have} an {傘 umbrella}, {のに but} {どうして why} {ぬれて+いる are} (you) {ぬれて+いる wet}?
 * wait 1
 * camera in to=boss zoom=2.1 in=0
 boss sad
-森> 差[さ]せない ん です 。 | I can't put it up.
+森> 差[さ]せない ん です 。 | (I) {差せない can't open} (it).
 * camera home in=0
 boss sweat umb,down hold=umbrella,l,92
 * sound umbrella-open
 * wait .8
 * react boss thinking
 * wait .8
-くまだ> その 傘[かさ] 、 お客[きゃく]さん の じゃない ね 。 | That umbrella isn't yours, is it?
+くまだ> その 傘[かさ] 、 お客[きゃく]さん の じゃない ね 。 | {その That} {傘 umbrella} {じゃない isn't} {お客さん+の yours}, {ね is it}?
 boss shock
 * react boss surprised
-森> えっ 。 どうして わかった=わかる ん です か 。 | What? How did you know?
+森> えっ 。 どうして わかった=わかる ん です か 。 | {えっ What}? {どうして How} {わかった did} (you) {わかった know}?
 kumada plain
-くまだ> 自分[じぶん] の 傘[かさ] なら 、 ぬれる 前[まえ] に 差[さ]す だろう 。 | If it were your own, you'd have put it up before you got wet.
+くまだ> 自分[じぶん] の 傘[かさ] なら 、 ぬれる 前[まえ] に 差[さ]す だろう 。 | {なら With} {自分 your own} {傘 umbrella}, (you) {だろう would probably} {差す open} (it) {前 before} {ぬれる getting wet}.
 * camera in to=boss zoom=2.1 in=0
 boss cry
 * wait 1
-森> … 盗[ぬす]んだ ん です 。 | ...I stole it.
+森> … 盗[ぬす]んだ ん です 。 | ...(I) {盗んだ stole} (it).
 * sound thunder
 * wait .8
 * titles
-% あと 四分[よんぷん] | Four Minutes
+% あと 四分[よんぷん] | Four Minutes Left
 [station mid time=night weather=rain] Mori holds the umbrella and looks up at the inside of it. Kumada leans on the counter.
 * clock 23:56
 * noise rain
 + stand 262 236 110
 kumada 250 puzzled wear=apron
 boss 95 sad umb,down hold=umbrella,l,92
-森> けさ 、 この 駅[えき] の 傘立[かさた]て から 、 勝手[かって]に 持[も]って=持つ いきました=行く 。 | This morning, I took it from the umbrella stand here. I didn't ask anybody.
+森> けさ 、 この 駅[えき] の 傘立[かさた]て から 、 勝手[かって]に 持[も]って=持つ いきました=行く 。 | {けさ This morning}, (I) {持って+いきました took} (it) {から from} {この this} {駅 station's} {傘立て umbrella stand} {勝手に without asking}.
 [station wide time=day weather=rain cut=fade] That morning. One red umbrella is left in the umbrella stand. A sheet of paper lies face down on the floor beside it.
 * clock none
 * noise platform
@@ -98,7 +100,7 @@ boss 95 sad umb,down hold=umbrella,l,92
 + n3signdown 286 184 100
 boss 40 sweat down,down from=left by=run in=1.4
 * wait .5
-box> 朝[あさ] から 大[おお]きな 会議[かいぎ] が あって=ある 、 急[いそ]いで=急ぐ いた=いる 。 | I had a big meeting first thing, and I was in a hurry.
+森> 朝[あさ] から 大[おお]きな 会議[かいぎ] が あって=ある 、 急[いそ]いで=急ぐ いた=いる ん です 。 | (I) {あって had} a {大きな big} {会議 meeting} {朝+から first thing in the morning}, and (I) {急いで+いた was in a hurry}. | off
 boss 150 plain by=walk in=1.4
 * react boss thinking
 * wait .6
@@ -115,70 +117,71 @@ boss 150 sweat down,reach
 + stand 262 236 110
 kumada 250 plain wear=apron
 boss 95 sad front,down hold=n3redheld,l,70,-40
-森> でも 、 駅[えき] を 出[で]たら=出る 、 怖[こわ]く=怖い なって=なる … 。 一日中[いちにちじゅう] 、 持[も]って=持つ 歩[ある]いた=歩く だけ です 。 | But once I'd left the station, I got scared. All I did was carry it around all day.
+森> でも 、 駅[えき] を 出[で]たら=出る 、 怖[こわ]く=怖い なって=なる … 。 一日中[いちにちじゅう] 、 持[も]って=持つ 歩[ある]いた=歩く だけ です 。 | {でも But} (I) {出たら left} the {駅 station} and {怖く+なって got scared}... {だけ Only} {持って carried} (it) {歩いた around} {一日中 all day long}.
 kumada puzzled
-くまだ> この 雨[あめ] の 中[なか] を ？ | In this rain?
+くまだ> この 雨[あめ] の 中[なか] を ？ | In {この this} {雨 rain}?
 boss angry
-森> 人[ひと] の 傘[かさ] です よ 。 勝手[かって]に 使[つか]えません=使える 。 | It's somebody else's umbrella! I can't use it without asking.
+森> 人[ひと] の 傘[かさ] です よ 。 勝手[かって]に 使[つか]えません=使える 。 | {人 Someone else's} {傘 umbrella}! (I) {使えません can't use} (it) {勝手に without asking}.
 * wait 1.2
 * camera in to=kumada zoom=2 in=0
 * wait 1
-くまだ> … 盗[ぬす]んだ のに ？ | ...But you stole it.
+くまだ> … 盗[ぬす]んだ のに ？ | ...{のに Even though} (you) {盗んだ stole} (it)?
 * sound rimshot
 * wait .8
 * camera home in=0
 boss sad
 * mark wet
-森> 名前[なまえ] が ない か 、 中[なか] を 見[み]て=見る いた=いる ん です 。 返[かえ]して=返す 、 謝[あやま]りたくて=謝る 。 | I was looking inside it for a name. I want to give it back, and say sorry.
+森> 名前[なまえ] が ない か 、 中[なか] を 見[み]て=見る いた=いる ん です 。 返[かえ]して=返す 、 謝[あやま]りたくて=謝る 。 | (I) {見て+いた was looking} {中 inside} for a {名前 name}. {謝りたくて Wanting to} {返して return} (it) and {謝りたくて apologize}.
 [tabletop close time=night] The handle of the red umbrella, with a name tag. The writing has worn away, and only one letter is left.
 + n3handle 176 78 130
 * wait 1.6
-森> 「 な 」 … 。 「 な 」 しか 読[よ]めません=読める 。 | "Na"... "Na" is all I can read. | off
+森> 「 な 」 … 。 「 な 」 しか 読[よ]めません=読める 。 | "{な Na}"... (I) {しか+読めません can only read} "{な#2 Na}." | off
 [station mid time=night weather=rain] Kumada looks at the umbrella for a long moment. Mori doesn't notice.
 + stand 262 236 110
 kumada 250 sad wear=apron
 boss 95 sad front,down hold=n3redheld,l,70,-40
 * wait 1.6
-森> 昼休[ひるやす]み に も 、 返[かえ]し=返す に 来[き]た=来る ん です 。 でも 、 人[ひと] が たくさん いて=いる … 。 | I came to put it back at lunchtime, too. But there were so many people...
-森> 娘[むすめ] に 、 いつも 言[い]って=言う いる ん です よ 。 人[ひと] の もの を 、 勝手[かって]に 使[つか]う な 、 と 。 | I'm always telling my daughter: don't use other people's things without asking.
+森> 昼休[ひるやす]み に も 、 返[かえ]し=返す に 来[き]た=来る ん です 。 でも 、 人[ひと] が たくさん いて=いる … 。 | (I) {来た came} to {返し return} (it) at {昼休み lunch break}, {も too}. {でも But} {いて there were} {たくさん many} {人 people}...
+森> 娘[むすめ] に 、 いつも 言[い]って=言う いる ん です よ 。 人[ひと] の もの を 、 勝手[かって]に 使[つか]う な 、 と 。 | (I) {いつも always} {言って+いる tell} (my) {娘 daughter}: {使う+な don't use} {人 other people's} {もの things} {勝手に without asking}.
 kumada plain
-くまだ> じゃあ 、 謝[あやま]る 練習[れんしゅう] を しよう=する 。 わたし が 、 持[も]ち主[ぬし] だ 。 | Then let's practice your apology. I'm the owner.
+くまだ> じゃあ 、 謝[あやま]る 練習[れんしゅう] を しよう=する 。 わたし が 、 持[も]ち主[ぬし] だ 。 | {じゃあ Then} {練習+しよう let's practice} {謝る apologizing}. {わたし I} {だ am} the {持ち主 owner}.
 boss puzzled
-森> え ？ … あ 、 あのう … すみません … 。 | Huh? ...Uh, um... I'm sorry...
+森> え ？ … あ 、 あのう … すみません … 。 | {え Huh}? ...{あ Uh}, {あのう um}... {すみません sorry}...
 * wait .6
 [station mid time=night weather=rain] Kumada folds his arms and makes the sternest face a bear can make.
 + stand 262 236 110
 kumada 250 angry cross,cross wear=apron
 boss 95 sweat front,down hold=n3redheld,l,70,-40
-くまだ> 声[こえ] が 小[ちい]さい 。 | I can't hear you.
+くまだ> 声[こえ] が 小[ちい]さい 。 | (Your) {声 voice} is {小さい small}.
 * camera in to=boss zoom=2 in=0
 boss shock
-森> すみません でした ！ | I'm sorry!
+森> すみません でした ！ | (I) am {すみません+でした sorry}!
 * camera home in=0
-くまだ> 何[なに] が だ い ？ | For what?
+くまだ> 何[なに] が だ い ？ | For {何 what}?
 boss cry
-森> … 怖[こわ]い です 、 くまだ さん 。 | ...You're scary, Kumada.
+森> … 怖[こわ]い です 、 くまだ さん 。 | ...(You) {です are} {怖い scary}, {くまだ Kumada}.
 kumada laugh down,down
 * wait .8
 kumada plain
-?> くまだ | 持[も]ち主[ぬし] が 来[き]たら=来る 、 何[なん] と 言[い]う つもり だ い ？ | All right. If the owner comes, what are you going to say? | 森
-- right | 勝手[かって]に 持[も]って=持つ いって=行く 、 すみません でした 。 | I'm sorry I took it without asking.
-- near | 傘[かさ] を 貸[か]して=貸す くれて=くれる 、 ありがとう ございました 。 | Thank you for lending me your umbrella. | 貸[か]した=貸す こと を 、 本人[ほんにん] は 知[し]らない=知る と 思[おも]う よ 。 | I don't think they know they lent it.
+?> くまだ | 持[も]ち主[ぬし] が 来[き]たら=来る 、 何[なん] と 言[い]う つもり だ い ？ | {来たら When} the {持ち主 owner} {来たら comes}, {何 what} {だ are} (you) {つもり planning} to {言う say}? | 森
+- right | 勝手[かって]に 持[も]って=持つ いって=行く 、 すみません でした 。 | {すみません+でした Sorry} (I) {持って+いって took} (it) {勝手に without asking}.
+- near | 傘[かさ] を 貸[か]して=貸す くれて=くれる 、 ありがとう ございました 。 | {ありがとう+ございました Thank you} for {貸して+くれて lending} (me) the {傘 umbrella}. | 貸[か]した=貸す こと を 、 本人[ほんにん] は 知[し]らない=知る と 思[おも]う よ 。 | (I) {思う think} the {本人 owner} {知らない doesn't know} about {貸した lending} (it).
 kumada happy
-くまだ> うん 。 それ で いい 。 | Good. That'll do.
-% あと 三分[さんぷん] | Three Minutes
+くまだ> うん 。 それ で いい 。 | {うん Yeah}. {それ That} will {いい do}.
+% あと 三分[さんぷん] | Three Minutes Left
 [station wide time=night weather=rain] An elderly woman hurries in, wet, with no umbrella. She goes straight to the umbrella stand. It's empty.
 * clock 23:57
 * noise rain
 + n3rack 134 158 100
 + n3signdown 166 186 80
-kumada 304 plain wear=apron
+kumada 300 plain wear=apron under=1 k=1.02
++ stall 316 194 100 back
 boss 232 plain front,down hold=n3redheld,l,70,-40
 gran 78 sweat from=left by=walk in=2.2
-中村> あら 。 ない 。 | Oh. It's gone.
+中村> あら 。 ない 。 | {あら Oh}. (It) {ない is gone}.
 * wait .6
 gran puzzled
-中村> ここ に 、 赤[あか]い 傘[かさ] が あった=ある はず な ん だ けど 。 | There should be a red umbrella here.
+中村> ここ に 、 赤[あか]い 傘[かさ] が あった=ある はず な ん だ けど 。 | There {はず should} {あった be} a {赤い red} {傘 umbrella} {ここ here}, {けど though}.
 * camera in to=boss zoom=2.1 in=0
 boss shock
 * sound heartbeat
@@ -188,118 +191,124 @@ boss sweat back,down hold=none
 * sound cloth
 * wait .6
 kumada happy
-くまだ> こんばんは 、 中村[なかむら] さん 。 | Evening, Nakamura.
+くまだ> こんばんは 、 中村[なかむら] さん 。 | {こんばんは Good evening}, {中村 Ms. Nakamura}.
 * camera in to=boss zoom=2.3 in=0
 boss shock
-森> な … ！ | Na...! | think
+森> な … ！ | {な Na}...! | think
 * mark na
 * wait 1
 [station mid time=night weather=rain] Mori stands very straight, hands behind his back. Nakamura turns to him.
 gran 92 puzzled face=1
 boss 240 sweat back,back face=-1
-中村> こんな 雨[あめ] の 日[ひ] に 、 傘[かさ] を 持[も]って=持つ いく=行く なんて 、 ひどい 人[ひと] ねえ 。 | Taking an umbrella on a day like this! What an awful person.
+中村> こんな 雨[あめ] の 日[ひ] に 、 最後[さいご] の 一本[いっぽん] を 持[も]って=持つ いく=行く なんて 、 ひどい 人[ひと] ねえ 。 | {持って+いく Taking} the {最後 last} {一本 one} on a {雨 rainy} {日 day} {こんな like this}! What an {ひどい awful} {人 person}.
 boss cry
-森> … 本当[ほんとう] に 、 ひどい 人[ひと] です 。 | ...A really awful person.
+森> … 本当[ほんとう] に 、 ひどい 人[ひと] です 。 | ...(That) {です is} {本当+に truly} an {ひどい awful} {人 person}.
 * wait .8
-中村> きのう まで は 、 ちゃんと あった=ある のに 。 | It was right here until yesterday.
-くまだ> だれ か 、 とても 困[こま]って=困る いた=いる の かも ね 。 | Maybe it was somebody who really needed it. | off
-中村> 困[こま]って=困る いて=いる も 、 一言[ひとこと] 、 言[い]う べき でしょう 。 | Even if they needed it, they should say something first.
+中村> きのう まで は 、 ちゃんと あった=ある のに 。 | {のに But} (it) {あった was} {ちゃんと right} (here) {まで until} {きのう yesterday}.
+くまだ> だれ か 、 とても 困[こま]って=困る いた=いる の かも ね 。 | {かも Maybe} {だれ+か somebody} {困って+いた was} {とても really} {困って+いた stuck}. | off
+中村> 困[こま]って=困る いて=いる も 、 借[か]りたら=借りる 、 その 日[ひ] の うち に 返[かえ]す べき でしょう 。 | {いて+も Even when} {困って stuck}, what's {借りたら borrowed} {べき should be} {返す returned} {その+日+うち that same day}, {でしょう right}?
 gran plain
-中村> あなた 、 大丈夫[だいじょうぶ] ？ 顔[かお] が 青[あお]い わ よ 。 | Are you all right? You look pale.
+中村> あなた 、 大丈夫[だいじょうぶ] ？ 顔[かお] が 青[あお]い わ よ 。 | {あなた You} {大丈夫 all right}? (Your) {顔 face} is {青い pale}.
 [station wide time=night weather=rain] The umbrella pops open behind Mori's back, all by itself, like a big red flower.
 * sound umbrella-open
 * sound boing
+kumada 310 shock wear=apron under=1 k=1.02
++ stall 316 194 100 back
 + umbrella 222 84 180 back
-kumada 310 shock wear=apron
 boss 222 shock back,back face=-1
 gran 84 shock face=1
 * wait 1.8
-中村> … 後[うし]ろ に 、 何[なに] か 咲[さ]いてる わ よ 。 | ...Something's blooming behind you.
+中村> … 後[うし]ろ に 、 何[なに] か 咲[さ]いてる わ よ 。 | ...{何+か Something} {咲いてる is blooming} {後ろ behind} (you).
 * camera in to=boss zoom=2 in=0
 boss sweat
 * wait 1
-?> 中村 | その 傘[かさ] 、 どうした=する の ？ | How did you get that umbrella? | 森
-- right | 盗[ぬす]む つもり は なかった=ない ん です 。 でも 、 勝手[かって]に 持[も]って=持つ いきました=行く 。 | I didn't mean to steal it. But I took it without asking.
-- near | 盗[ぬす]む つもり だった=です ん です 。 | I was planning to steal it. | えっ 。 わざと 盗[ぬす]んだ の ？ | What? You stole it on purpose?
-- wrong | これ は 、 わたし の 傘[かさ] です 。 | This is my umbrella. | あら 。 そう な の ？ | Oh. Is it?
+?> 中村 | その 傘[かさ] 、 どうした=する の ？ | {どうした How did} (you) {どうした get} {その that} {傘 umbrella}? | 森
+- right | 盗[ぬす]む つもり は なかった=ない ん です 。 でも 、 勝手[かって]に 持[も]って=持つ いきました=行く 。 | (I) {なかった didn't} {つもり mean} to {盗む steal}, {でも but} {持って+いきました took} (it) {勝手に without asking}.
+- near | 盗[ぬす]む つもり だった=です ん です 。 | (I) {だった was} {つもり planning} to {盗む steal} (it). | えっ 。 わざと 盗[ぬす]んだ の ？ | {えっ What}? (You) {盗んだ stole} (it) {わざと on purpose}?
+- wrong | これ は 、 わたし の 傘[かさ] です 。 | {これ This} {です is} {わたし my} {傘 umbrella}. | あら 。 そう な の ？ | {あら Oh}. {そう Is that so}?
 ?? 森[もり] さん は 、 どうして 雨[あめ] に ぬれました=ぬれる か 。 | 人[ひと] の 傘[かさ] を 勝手[かって]に 使[つか]えなかった=使える から です 。 | 傘[かさ] が 壊[こわ]れて=壊れる いた=いる から です 。 | 傘[かさ] を 会社[かいしゃ] に 忘[わす]れた=忘れる から です 。
-= wet | He'd taken somebody else's umbrella, and felt too guilty to put it up. | Why did Mori get wet?
+= wet | He'd taken somebody else's umbrella, and felt too guilty to open it. | Why did Mori get wet?
 ^ 人[ひと] の 傘[かさ] だ から 、 勝手[かって]に 使[つか]えない と 思[おも]って 、 一日中[いちにちじゅう] 持[も]って 歩[ある]いて いました 。
 &= before
-[station wide time=night] Kumada, the bear, stands at his drinks stand with two paper cups in front of him.
+[station wide time=night] Kumada, the bear, stands at his drink stand with two paper cups in front of him.
 * noise evening
 + stall 150 194 100
 + papercup 92 131 64
 + papercuphot 118 131 64
 kumada 180 plain wear=apron k=1.02
 * wait .6
-box> 前回[ぜんかい] 。 くまだ は 、 毎晩[まいばん] 二[ふた]つ目[め] の コーヒー を 置[お]いて=置く 、 だれ か を 待[ま]って=待つ いる 。 | Last time: every night, Kumada sets out a second coffee and waits for somebody.
+box> 前回[ぜんかい] 。 くまだ は 、 毎晩[まいばん] 二[ふた]つ目[め] の コーヒー を 置[お]いて=置く 、 だれ か を 待[ま]って=待つ いる 。 | {前回 Last time}. {毎晩 Every night}, {くまだ Kumada} {置いて sets out} a {二つ目 second} {コーヒー coffee} and {待って+いる waits} for {だれ+か somebody}.
 [cab mid time=night] The driver sits in the cab of the last train, looking back along the platform.
 * noise train
 mei 170 sad wear=uniform hat=rail
 + console 170 204 100
-box> そして 終電[しゅうでん] は 、 毎晩[まいばん] 十秒[じゅうびょう] 遅[おく]れて=遅れる 出[で]る 。 | And every night, the last train leaves ten seconds late.
+box> そして 終電[しゅうでん] は 、 毎晩[まいばん] 十秒[じゅうびょう] 遅[おく]れて=遅れる 出[で]る 。 | {そして And} {毎晩 every night}, the {終電 last train} {出る leaves} {十秒 ten seconds} {遅れて late}.
 * wait .6
-&= good | 借[か]りもの | Borrowed | 盗むつもりはなかった means he never meant to steal it. 盗むつもりだった would mean that was the plan.
+&= good | 借[か]りもの | Something Borrowed | 盗むつもりはなかった means he never meant to steal it. 盗むつもりだった would mean that was the plan.
 ^ 「 盗[ぬす]む つもり は なかった 」 は 、 盗[ぬす]む 気持[きも]ち が なかった と いう 意味[いみ] です 。 「 盗[ぬす]む つもり だった 」 だ と 、 わざと 盗[ぬす]んだ こと に なります 。
 [station wide time=night weather=rain] Mori bows very low, holding out the closed umbrella in both hands. Nakamura laughs.
 * clock 23:58
 * noise rain
-kumada 300 happy wear=apron
+kumada 300 happy wear=apron under=1 k=1.02
++ stall 316 194 100 back
 boss 212 sad front,front pose=bow face=-1 hold=n3redumbrella,both,70,90
 gran 84 puzzled face=1
-森> 持[も]ち主[ぬし] の 中村[なかむら] さん に 、 ずっと 謝[あやま]りたかった=謝る です 。 | I've wanted to apologize to you all day, as the owner.
+森> ずっと 、 持[も]ち主[ぬし] の 方[かた] に 謝[あやま]りたかった=謝る ん です 。 | (I) have {謝りたかった wanted to apologize} to the {持ち主+方 owner} {ずっと all this time}.
 * wait .6
 gran laugh
-中村> わたし の じゃない わ よ 。 わたし も 、 借[か]り=借りる に 来[き]た=来る の 。 | It isn't mine! I came here to borrow it, too.
+中村> わたし の じゃない わ よ 。 わたし も 、 借[か]り=借りる に 来[き]た=来る の 。 | (It) {じゃない isn't} {わたし+の mine}. {わたし#2 I} {来た came} to {借り borrow} (it), {も too}.
 boss shock pose=none
-森> … 借[か]り=借りる に ？ | ...Borrow it?
-&= oops | 中山[なかやま] さん | Mr. Nakayama | 盗むつもりはなかった, "I didn't mean to steal it", would have been enough. Mori told a small lie instead, and had to live in it for two minutes.
+森> … 借[か]り=借りる に ？ | ...To {借り borrow} (it)?
+&= oops for=2 | 中山[なかやま] さん | Mr. Nakayama | 盗むつもりはなかった, "I didn't mean to steal it", would have been enough. Mori told a small lie instead, and had to live in it for two minutes.
 ^ 「 盗[ぬす]む つもり は なかった ん です 」 と 言[い]えば 、 すぐ 終[お]わる 話[はなし] でした 。 小[ちい]さな うそ の せい で 、 森[もり] さん は 二分間[にふんかん] だけ 中山[なかやま] さん に なりました 。
 [station mid time=night weather=rain] Nakamura reads the tag on the red umbrella, and looks up at Mori.
 * clock 23:58
 * noise rain
 gran 92 puzzled down,front hold=n3redheld,r,70,40
 boss 240 sweat face=-1
-中村> 「 な 」 … 。 じゃあ 、 あなた の 名前[なまえ] は 「 な 」 … ？ | "Na"... So your name is Na...?
+中村> 「 な 」 … 。 じゃあ 、 あなた の 名前[なまえ] は 「 な 」 … ？ | "{な Na}"... {じゃあ So} {あなた your} {名前 name} is "{な#2 Na}"...?
 * wait 1
 boss shock
-森> な … な … 中山[なかやま] です 。 | Na... Na... Nakayama.
+森> な … な … 中山[なかやま] です 。 | {な Na}... {な#2 Na}... (it) {です is} {中山 Nakayama}.
 * sound sad-sting
 gran happy
-中村> あら ！ わたし は 中村[なかむら] 。 似[に]て=似る いる わ ね 。 | Oh! I'm Nakamura. What a coincidence.
+中村> あら ！ わたし は 中村[なかむら] 。 似[に]て=似る いる わ ね 。 | {あら Oh}! {わたし I} am {中村 Nakamura}. (They) {似て+いる are similar}, {わ+ね aren't they}?
 [station wide time=night weather=rain] Kumada holds out a paper cup of tea to Mori with a very straight face.
-kumada 292 plain hold,down wear=apron hold=papercuphot,l face=-1
+* clock 23:58
+kumada 300 plain hold,down wear=apron hold=papercuphot,l face=-1 under=1 k=1.02
++ stall 316 194 100 back
 boss 206 cry face=1
 gran 84 happy face=1 down,front hold=n3redheld,r,66,40
-くまだ> 中山[なかやま] さん 、 お茶[ちゃ] を どうぞ 。 | Some tea, Mr. Nakayama?
+くまだ> 中山[なかやま] さん 、 お茶[ちゃ] を どうぞ 。 | {中山 Mr. Nakayama}, {どうぞ please have} some {お茶 tea}.
 boss 226 cry pose=bow face=-1 by=slide in=.3
-森> … 森[もり] です 。 ごめんなさい 。 その 傘[かさ] 、 盗[ぬす]みました=盗む 。 | ...It's Mori. I'm sorry. I stole that umbrella.
+森> … 森[もり] です 。 ごめんなさい 。 その 傘[かさ] 、 盗[ぬす]みました=盗む 。 | ...(It) {です is} {森 Mori}. {ごめんなさい Sorry}. (I) {盗みました stole} {その that} {傘 umbrella}.
 gran laugh
-中村> わたし の じゃない わ よ 。 わたし も 、 借[か]り=借りる に 来[き]た=来る の 。 | Well, it isn't mine! I came here to borrow it, too.
+中村> わたし の じゃない わ よ 。 わたし も 、 借[か]り=借りる に 来[き]た=来る の 。 | (It) {じゃない isn't} {わたし+の mine}. {わたし#2 I} {来た came} to {借り borrow} (it), {も too}.
 &= always
 [station mid time=night weather=rain] Tadokoro, the station worker, walks up holding a sign.
 * clock 23:58
 * noise rain
 boss 92 shock face=1
 attendant 236 plain front,front wear=uniform hold=n3sign,both,62 from=right by=walk in=1.4
-田所> すみません 。 これ 、 また 落[お]ちて=落ちる いました=いる 。 | Excuse me. This fell off again.
+田所> すみません 。 これ 、 また 落[お]ちて=落ちる いました=いる 。 | {すみません Excuse me}. {これ This} {落ちて+いました had fallen down} {また again}.
 [tabletop close time=night] The sign, close up. It says: umbrellas to borrow, please help yourself.
 + n3sign 170 104 240
 * wait 1.2
 * mark sign
-田所> 「 貸[か]し傘[がさ] 。 ご自由[じゆう]に どうぞ 」 。 | "Umbrellas to borrow. Please help yourself." | off
+田所> 「 貸[か]し傘[がさ] 。 ご自由[じゆう]に どうぞ 」 。 | "{貸し傘 Umbrellas to borrow}. {ご自由に+どうぞ Please help yourself}." | off
 * wait 1.2
 [station wide time=night weather=rain] Everybody looks at Mori. He's dripping onto the floor.
+* clock 23:58
 + n3racksign 36 168 86
-kumada 306 happy wear=apron
+kumada 304 happy wear=apron under=1 k=1.02
++ stall 316 194 100 back
 attendant 242 puzzled wear=uniform face=-1
 boss 178 shock face=1
 gran 112 happy face=1 down,front hold=n3redheld,r,62,40
 + drips 178 124 74
 * wait 1.4
-森> じゃあ 、 わたし は … 一日中[いちにちじゅう] … 。 | So... all day long, I...
-くまだ> ただ 、 ぬれて=ぬれる いた=いる だけ だ ね 。 | You just got wet.
+森> じゃあ 、 わたし は … 一日中[いちにちじゅう] … 。 | {じゃあ So} {わたし I}... {一日中 all day long}...
+くまだ> ただ 、 ぬれて=ぬれる いた=いる だけ だ ね 。 | (You) {ただ+だけ only} {ぬれて+いた got wet}, {ね huh}.
 * sound rimshot
 boss laugh
 gran laugh
@@ -312,12 +321,12 @@ gran laugh
 + lasttrainopen 170 158 100 back
 gran 110 happy down,hold face=1 hold=n3redumbrella,r,80
 boss 232 plain face=-1
-中村> あなた の 家[いえ] は 、 駅[えき] から 遠[とお]い の ？ | Is your home far from your station?
-森> 歩[ある]いて=歩く 二十分[にじゅっぷん] です 。 | Twenty minutes on foot.
-中村> わたし は 五分[ごふん] 。 これ は 、 あなた が 使[つか]い なさい 。 | Mine's five. You use this.
+中村> お宅[たく] は 、 駅[えき] から 遠[とお]い の ？ | Is {お宅 your home} {遠い far} {から from} the {駅 station}?
+森> 歩[ある]いて=歩く 二十分[にじゅっぷん] です 。 | (It) {です is} {二十分 twenty minutes} {歩いて on foot}.
+中村> わたし は 五分[ごふん] 。 これ は 、 あなた が 使[つか]い なさい 。 | For {わたし me}, {五分 five minutes}. {あなた You} {使い+なさい use} {これ this}.
 boss cry
-森> … 今度[こんど] は 、 ちゃんと 差[さ]します=差す 。 | ...This time, I really will put it up.
-box> 本日[ほんじつ] の 最終[さいしゅう] 電車[でんしゃ] です 。 まもなく ドア が 閉[し]まります=閉まる 。 | This is the last train today. The doors will close soon.
+森> … 今度[こんど] は 、 ちゃんと 差[さ]します=差す 。 | ...{今度 This time}, (I) {差します will open} (it) {ちゃんと properly}.
+box> 本日[ほんじつ] の 最終[さいしゅう] 電車[でんしゃ] です 。 まもなく ドア が 閉[し]まります=閉まる 。 | (This) {です is} {本日 today's} {最終 last} {電車 train}. The {ドア doors} {閉まります will close} {まもなく shortly}.
 % 十秒[じゅうびょう] | Ten Seconds
 [station wide time=night weather=rain] The train stands with its doors shut. Behind the glass, Mori holds the red umbrella tight.
 * clock 0:00
@@ -337,7 +346,7 @@ mei 170 plain wear=uniform hat=rail
 * camera in to=mei zoom=1.6 in=1.5
 mei shock
 * wait .8
-運転士> … 赤[あか]い 傘[かさ] 。 | ...A red umbrella.
+運転士> … 赤[あか]い 傘[かさ] 。 | ...A {赤い red} {傘 umbrella}.
 * sound leave
 * wait 1.6
 [station wide time=night weather=rain] The train has gone. Tadokoro puts the sign back on the umbrella stand.
@@ -345,32 +354,34 @@ mei shock
 * noise rain
 + n3racksign 120 176 110
 attendant 58 plain wear=uniform face=1
-kumada 250 plain wear=apron
-田所> 貸[か]し傘[がさ] は 、 だれ が 始[はじ]めた=始める ん です か 。 | Who started the umbrellas?
+kumada 290 plain wear=apron k=1.02
++ stall 284 194 100
+田所> 貸[か]し傘[がさ] は 、 だれ が 始[はじ]めた=始める ん です か 。 | {だれ Who} {始めた started} the {貸し傘 umbrellas to borrow}?
 * wait .6
-くまだ> 五年前[ごねんまえ] の 、 こんな 夜[よる] だ 。 傘[かさ] の ない 人[ひと] に 、 自分[じぶん] の 傘[かさ] を あげた=あげる お客[きゃく]さん が いて=いる ね 。 | It was a night like this, five years ago. A customer gave his own umbrella to somebody who didn't have one.
+くまだ> 五年前[ごねんまえ] の 、 こんな 夜[よる] だ 。 傘[かさ] の ない 人[ひと] に 、 自分[じぶん] の 傘[かさ] を あげた=あげる お客[きゃく]さん が いて=いる ね 。 | A {夜 night} {こんな like this}, {五年前 five years ago}. {いて There was} a {お客さん customer} who {あげた gave} {自分 his own} {傘#2 umbrella} to {人 a person} {ない without} {傘 one}.
 attendant puzzled
 * mark gave
-田所> 赤[あか]い 傘[かさ] を ？ | A red one?
-くまだ> 子供[こども] の 傘[かさ] だ と 言[い]って=言う いた=いる 。 自分[じぶん] は ぬれて=ぬれる 、 行[い]って=行く しまった=しまう よ 。 | He said it was his child's. Then he went off into the rain without it.
+田所> 赤[あか]い 傘[かさ] を ？ | A {赤い red} {傘 umbrella}?
+くまだ> 子供[こども] の 傘[かさ] だ と 言[い]って=言う いた=いる 。 自分[じぶん] は ぬれた=ぬれる まま 、 行[い]って=行く しまった=しまう よ 。 | (He) {言って+いた said} (it) {だ was} a {子供 child's} {傘 umbrella}. {自分 He himself} {行って+しまった went off} {まま still} {ぬれた wet}.
 [station wide time=night weather=rain] Kumada sets the second paper cup straight on the counter. Steam rises from it.
 + stall 150 194 100
-+ papercuphot 104 131 64
++ papercup 88 131 64
++ papercuphot 116 131 64
 kumada 176 plain wear=apron k=1.02
 * wait 1
 * camera in to=kumada zoom=2 in=0
 kumada sad
-くまだ> 終電[しゅうでん] まで に は 戻[もど]る 、 と 言[い]って=言う ね 。 | "I'll be back before the last train," he said.
+くまだ> 終電[しゅうでん] まで に は 戻[もど]る 、 と 言[い]って=言う ね 。 | "(I) {戻る will be back} {まで by} the {終電 last train}," (he) {言って said}.
 * wait 1.6
 [cab mid time=night] The driver's cab. The train runs on into the dark. The driver looks straight ahead.
 * noise train
 mei 170 plain wear=uniform hat=rail
 + console 170 204 100
 * wait 1.2
-運転士> 似[に]て=似る いた=いる な … 。 子供[こども] の ころ の 、 わたし の 傘[かさ] に 。 | It looked like the one I had... when I was a child.
+運転士> 似[に]て=似る いた=いる な … 。 子供[こども] の ころ の 、 わたし の 傘[かさ] に 。 | (It) {似て+いた looked like} {わたし my} {傘 umbrella}... from {ころ when} (I) was a {子供 child}.
 * wait 1
 mei sad
-運転士> … まさか ね 。 | ...Surely not.
+運転士> … まさか ね 。 | ...{まさか Surely not}.
 * wait 2
 &= next | アンコール | Encore
 [station wide time=night] Mimi, a rabbit, plays a guitar on the platform. The only person listening is an old man on a bench, and he's fast asleep.
@@ -379,14 +390,14 @@ mei sad
 + bench 240 158 130 back
 mimi 90 happy hold=guitar,both
 jii 240 sleepy pose=sit face=-1
-ミミ> 次[つぎ] が 、 最後[さいご] の 曲[きょく] です 。 | This next song is my last.
+ミミ> 次[つぎ] が 、 最後[さいご] の 曲[きょく] です 。 | {次 Next} {です is} the {最後 last} {曲 song}.
 ? 森[もり] さん は 、 どうして 中村[なかむら] さん を 持[も]ち主[ぬし] だ と 思[おも]いました=思う か 。 | 名前[なまえ] が 「 な 」 で 始[はじ]まる から です 。 | 中村[なかむら] さん が 怒[おこ]って=怒る いた=いる から です 。 | くまだ が そう 言[い]った=言う から です 。
 = na | The tag says な, and then somebody called なかむら walks in looking for the umbrella. | Why did Mori think the umbrella was Nakamura's?
 ^ 傘[かさ] の 名前[なまえ] は 「 な 」 しか 読[よ]めません でした 。 そこ へ 「 なかむら 」 さん が 来[き]た の で 、 持[も]ち主[ぬし] だ と 思[おも]いました 。
 ? 赤[あか]い 傘[かさ] は 、 どんな 傘[かさ] でした=です か 。 | だれ でも 借[か]りられる=借りる 傘[かさ] でした=です 。 | 中村[なかむら] さん が なくした=なくす 傘[かさ] でした=です 。 | 田所[たどころ] さん が 売[う]って=売る いる 傘[かさ] でした=です 。
 = sign | The sign had fallen down: 貸し傘, umbrellas anybody can borrow. | What kind of umbrella was the red one?
 ^ 看板[かんばん] が 落[お]ちて いて 、 森[もり] さん は 気[き]が つきません でした 。 だれ でも 自由[じゆう]に 借[か]りられる 傘[かさ] だった の です 。
-? 五年前[ごねんまえ] 、 赤[あか]い 傘[かさ] を あげた=あげる 人[ひと] は 、 どう しました=する か 。 | ぬれて=ぬれる 、 どこ か へ 行[い]きました=行く 。 | 新[あたら]しい 傘[かさ] を 買[か]いました=買う 。 | 次[つぎ] の 日[ひ] に 戻[もど]って=戻る きました=くる 。
+? 五年前[ごねんまえ] 、 赤[あか]い 傘[かさ] を あげた=あげる 人[ひと] は 、 どう しました=する か 。 | ぬれた=ぬれる まま 、 どこ か へ 行[い]きました=行く 。 | 新[あたら]しい 傘[かさ] を 買[か]いました=買う 。 | 次[つぎ] の 日[ひ] に 戻[もど]って=戻る きました=くる 。
 = gave | He gave away his child's umbrella, went out into the rain, and said he'd be back before the last train. | What did the man who gave away the red umbrella do?
 ^ 子供[こども] の 傘[かさ] を 人[ひと] に あげて 、 自分[じぶん] は 雨[あめ] の 中[なか] へ 行[い]きました 。 終電[しゅうでん] まで に 戻[もど]る と 言[い]いました が 、 まだ 戻[もど]って いません 。
 ~ 〜つもりはなかった says you never meant to do something. 〜のに carries surprise: "even though you stole it".

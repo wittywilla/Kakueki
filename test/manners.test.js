@@ -24,6 +24,9 @@ function walk(x, at, out = []) {
 }
 test('every rule has a kind, a source and the date it was checked', () => {
   for (const [id, r] of Object.entries(RULES)) { assert.ok(KINDS[r.kind], id); assert.match(r.on, /^20\d\d-\d\d-\d\d$/, id); assert.ok(new Date(r.on) <= new Date(), id); assert.ok(hasJapanese(r.src[0]), id); assert.match(r.src[1], /^https:\/\/[^\s]+$/, id); assert.ok(r.en && r.ja, id); read(r.ja, id); if (r.full) read(r.full, id); }
+  for (const id of ['ontrack', 'tellstaff', 'police']) assert.equal(RULES[id].kind, 'safety', `${id} is about staying safe, not manners or a house rule`);
+  // Somebody on the track: the button comes first, and nobody climbs down.
+  const track = DAILY['m-calm'].find(x => x.id === 'cm-n52'), yes = track.opts.find(o => o.ok); assert.match(yes.t[1], /^Press the emergency stop button/); assert.match(track.why.en, /Never climb down/); assert.ok(track.pic[1].track && track.pic[1].button, 'the person on the track and the button are in the picture');
   walk([LAWYER], 'notice'); walk(Object.values(KINDS).map(k => ({ en: k.about, ja: k.aboutJa })), 'kinds');
 });
 test('nothing that could not be confirmed is taught', () => { const all = JSON.stringify([RULES, TAKE, SIGNS, POSTS, TALKS, DAILY]); for (const no of ['10,000', '一万円', '1万円']) assert.ok(!all.includes(no), no); });
@@ -50,7 +53,7 @@ test('signs and everyday manners: every level has its own questions, one right a
 test('Before you post: a different photo at every level, and everything in it can be dealt with', () => {
   assert.deepEqual(POSTS.map(x => x.level), LEVELS); assert.equal(new Set(POSTS.map(x => x.pic[0])).size, 6); assert.ok(POSTS.some(x => !x.post), 'sometimes the answer is not to post');
   for (const x of POSTS) { walk(x, x.id); assert.ok(RULES[x.rule]); whole(place(x.pic[0], { ...x.pic[1], hide: x.items.filter(i => i.box).flatMap(i => [i.box, ...(i.more || [])]) }), x.id);
-    for (const i of x.items) { assert.ok(['leave', 'hide', 'ask'].includes(i.do) && i.why && i.no, x.id); if (i.do === 'hide' || i.do === 'ask' && !i.yes) assert.ok(i.box, x.id); if (i.do === 'ask') assert.ok(i.say && i.reply, x.id);
+    for (const i of x.items) { assert.ok(['leave', 'hide', 'ask'].includes(i.do) && i.why && i.no, x.id); assert.deepEqual(Object.keys(i.no).sort(), ['ask', 'hide', 'leave'].filter(a => a !== i.do), `${x.id} ${i.name.en}: a hint for each choice that doesn't fit`); assert.notEqual(i.no[Object.keys(i.no)[0]].en, i.no[Object.keys(i.no)[1]].en, x.id); if (i.do === 'hide' || i.do === 'ask' && !i.yes) assert.ok(i.box, x.id); if (i.do === 'ask') assert.ok(i.say && i.reply, x.id);
       assert.ok(i.at[0] >= 32 && i.at[0] <= 448 && i.at[1] >= 30 && i.at[1] <= 270, `${x.id} ${i.name.en}`); for (const j of x.items) if (i !== j) assert.ok(Math.hypot(i.at[0] - j.at[0], i.at[1] - j.at[1]) >= 68, `${x.id}: ${i.name.en} and ${j.name.en} are too close to press`);
       for (const [a, b, c, d] of i.box ? [i.box, ...(i.more || [])] : []) assert.ok(a >= 0 && b >= 0 && a + c <= 480 && b + d <= 300, x.id); } }
 });

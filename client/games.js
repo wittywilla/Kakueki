@@ -1,7 +1,7 @@
 import { h, add, fill, go, S, $app, shuffle, pick, card, known, speak, hush, noteGame, sayBtn, jp, toast, face, setting, silent, engine, speedBtn } from './core.js';
 import { lineFor, sayThis } from './speak.js';
 import { play, summary, M, buildQ } from './learn.js';
-import { conjugate, FORMS } from './conj.js';
+import { FORMS, formsFor, formNote, alsoRight } from './conj.js';
 import { plain } from './text.js';
 import { KANA, toKata, normKana } from './kana.js';
 import { mike } from './mascot.js';
@@ -60,9 +60,8 @@ const WORKABLE = i => ['v1', 'v5', 'vk', 'adj-i', 'adj-na'].includes(i.pos) || (
 function workshop() {
   const mine = vocabPool(400).filter(WORKABLE);
   rounds('Verb workshop', '工場', Array.from({ length: 10 }, (_, n) => {
-    const v = pick(mine), f = conjugate(v.kana, v.pos), basic = learnedVocab().length < 150, keys = Object.keys(f).filter(k => !basic || ['polite', 'politeNeg', 'te', 'past', 'neg', 'want', 'adjNeg', 'adjPast', 'adjTe', 'adjAdv'].includes(k)), k = pick(keys), ans = f[k];
-    const alt = k === 'can' && v.pos === 'v1' ? [v.kana.slice(0, -1) + 'れる'] : k === 'can' && v.pos === 'vk' ? ['これる'] : k.startsWith('adj') && v.pos === 'adj-na' && k.includes('Neg') ? [ans.replace('じゃ', 'では')] : [];
-    return { fixed: true, skill: 'x', item: token(n, `${v.word}, ${FORMS[k]}`, ans), title: `Make the ${FORMS[k]}`, prompt: () => h('div', h('div.big', { lang: 'ja' }, v.word, v.word !== v.kana && h('span.reading', v.kana)), h('p.muted', v.en)), accept: [ans, ...alt], ime: true, answer: ans, after: ans, extra: { v5: 'う-verb: the last sound shifts.', v1: 'る-verb: drop る and add the ending.', vk: '来る is irregular.', vs: 'する is irregular.', 'adj-i': 'い-adjective: the final い changes.', 'adj-na': 'な-adjective: it behaves like a noun.' }[v.pos] };
+    const v = pick(mine), f = formsFor(v), basic = learnedVocab().length < 150, keys = Object.keys(f).filter(k => !basic || ['polite', 'politeNeg', 'te', 'past', 'neg', 'want', 'adjNeg', 'adjPast', 'adjTe', 'adjAdv'].includes(k)), k = pick(keys), ans = f[k];
+    return { fixed: true, skill: 'x', item: token(n, `${v.word}, ${FORMS[k]}`, ans), title: `Make the ${FORMS[k]}`, prompt: () => h('div', h('div.big', { lang: 'ja' }, v.word, v.word !== v.kana && h('span.reading', v.kana)), h('p.muted', v.en)), accept: [ans, ...alsoRight(v, k)], ime: true, answer: ans, after: ans, extra: formNote(v, k) };
   }), workshop);
 }
 // Tokyo accent: the first beat is low unless the drop comes right after it; the pitch falls after beat n and stays low into the particle.

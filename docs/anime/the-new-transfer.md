@@ -17,7 +17,7 @@ Miura plans things in Tokyo. One evening she's given a transfer order and a seal
 | **The Boss**, a goat | Grass, then lunch, then grass | | The vacuum cleaner | Nothing at all |
 | **Kurokawa**, in Tokyo | It done quickly | He ran this branch once, and was happy | Anybody remembering that | Gets off the train |
 
-**What really happened:** Seven years ago, head office wrote that a new department head was on the way. The three of them waited on the chosen day with flowers. The same morning, a farm delivered the goat they'd hired to keep the grass short. Nobody else ever came. They gave the goat the name tag. Last year a letter asked for Miura by name. It was Toda's: a plan that Miura wrote when she was new, turned down in Tokyo, was the only one that had ever mentioned Shiomi kindly. The goat ate the signature.
+**What really happened:** Seven years ago, head office wrote that a new department head was on the way. The three of them waited on the chosen day with flowers. The same morning, a farm delivered the goat they'd borrowed (草を食べてもらおうと借りた) to keep the grass short. Nobody else ever came. They gave the goat the name tag. Last year a letter asked for Miura by name. It was Toda's: a plan that Miura wrote when she was new, turned down in Tokyo, was the only one that had ever mentioned Shiomi kindly. The goat ate the signature.
 
 **How it isn't what we expect:** nobody at the branch is simple, and nobody in Tokyo is a villain. Goats shouldn't eat printed paper, so the staff take real care that this one doesn't.
 
@@ -25,7 +25,7 @@ Miura plans things in Tokyo. One evening she's given a transfer order and a seal
 
 **Shape:** Season 1, three months (1 to 10). 1 to 3, she's an outsider. 4 to 6, she starts to help, and the envelope gets heavier. In 7 they find it. 8 and 9, the figures. 10, she reads the report aloud, and Kurokawa is on the platform.
 
-**Facts:** The branch is in Shiomi, two hours by local train from the nearest city. · It has three staff, and the goat, whose tag says 部長. · The goat's shed is marked 部長室. · The goat eats at noon, and wants a walk at three. · Three rules on the wall: no paper on desks, shut the door, say hello to the boss. · Miura is "she". Iwata, Toda and Kurokawa are "he", "she" and "he". Kobayashi is "they". · Miura has three months, from April 1. · The name plate on her desk was already faded. · The request is dated a year before. The name on it is gone. · Kurokawa told Miura that nobody at the branch knew she was coming.
+**Facts:** The branch is in Shiomi, two hours by local train from the nearest city. · It has three staff, and the goat, whose tag says 部長. · The goat's shed is marked 部長室. · The goat eats at noon, and wants a walk at three. · Three rules on the wall: no paper on desks, shut the door, say hello to the boss. · Miura is "she". Iwata, Toda and Kurokawa are "he", "she" and "he". Kobayashi is "they". · Miura has three months, from April 1. · The name plate on her desk was already faded. · The story starts on April 1, 2027: the transfer order is dated 令和九年四月一日, and the request 令和八年四月一日. · The boss that Miura imagines is a dark shape in a suit (`xn2bossdark`), never Kurokawa. The name on it is gone. · Kurokawa told Miura that nobody at the branch knew she was coming.
 
 **Voices:** Miura O · Kobayashi H · Iwata K · Toda G · Kurokawa S · the goat P.
 

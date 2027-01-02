@@ -3,19 +3,19 @@
 いらっしゃいませ|いらっしゃいませ|ようこそ|Welcome|staff say|You don't have to answer. A little nod is plenty.
 袋はご利用ですか|ふくろはごりようですか|袋を使いますか|Do you need a bag?|staff say|For yes, say お願いします. For no, 大丈夫です. Bags cost a few yen.
 温めますか|あたためますか|熱くしますか|Would you like it heated up?|staff say|You'll hear this with bento and onigiri, often at top speed and all in one breath.
-お箸はお付けしますか|おはしはおつけしますか|箸が要りますか|Do you need chopsticks?|staff say|To say how many pairs you want: 二つお願いします.
-ポイントカードはお持ちですか|ぽいんとかーどはおもちですか|ポイントカードがありますか|Have you got a points card?|staff say|Say ないです or 大丈夫です, and that's the end of it.
-年齢確認をお願いします|ねんれいかくにんをおねがいします|年を教えてください|Could you confirm your age, please?|staff say|You'll get this when you buy alcohol. Just tap はい on the screen.
+お箸はお付けしますか|おはしはおつけしますか|箸が要りますか|Do you need chopsticks?|staff say|To say how many pairs you want: 二つお願いします. You may hear 二膳 (にぜん) back: 膳 is the counter for pairs of chopsticks.
+ポイントカードはお持ちですか|ぽいんとかーどはおもちですか|ポイントカードがありますか|Do you have a points card?|staff say|Say ないです or 大丈夫です, and that's the end of it.
+年齢確認をお願いします|ねんれいかくにんをおねがいします|二十歳以上ですか|Could you confirm your age, please?|staff say|You'll get this with alcohol and tobacco, which are only for people 20 and over. They'll point at the screen, and you tap はい if you are.
 これください|これください|これを買います|I'll have this one, please|you say|Point as you say it. It's natural to leave out を.
 お願いします|おねがいします|はい|Yes, please|you say|The most useful answer at any counter.
-カードで|かーどで|カードで払います|By card, please|you say|It works for however you're paying: 現金で (cash), Suicaで.
+カードで|かーどで|カードで払います|By card, please|you say|It works for however you're paying: 現金で (cash), 交通系で (transit card).
 レシートは大丈夫です|れしーとはだいじょうぶです|レシートは要りません|I don't need a receipt, thanks|you say|Softer than いりません.
 # Supermarket|スーパー|suupaa
 半額|はんがく|半分の値段|Half price|on a sign|The sticker to look out for on bento and sushi in the evening.
-割引|わりびき|安くなる|Money off|on a sign|２割引 is 20% off, not 2%.
+割引|わりびき|安くなる|Discounted|on a sign|２割引 is 20% off, not 2%.
 税込|ぜいこみ|税金が入っている|Tax included|on a sign|税抜 is before tax. The bigger number on the price tag is often the one without it.
 賞味期限|しょうみきげん|おいしく食べられる日|Best before|on a sign|消費期限 is stricter: eat it by then.
-レジ袋|れじぶくろ|店の袋|Carrier bag|on a sign|Supermarkets usually charge for these at the till.
+レジ袋|れじぶくろ|店の袋|Plastic shopping bag|on a sign|Supermarkets usually charge for these at the register.
 卵はどこですか|たまごはどこですか|卵はどこにありますか|Where are the eggs?|you say|Swap in anything you like. Start with すいません.
 こちらです|こちらです|ここです|It's just over here|staff say|They'll often walk you there, so follow along.
 売り切れです|うりきれです|もうありません|Sorry, we've sold out|staff say|Signs shorten it to 売切.
@@ -31,7 +31,7 @@
 何番線ですか|なんばんせんですか|どのホームですか|Which platform is it?|you say|Start with where you're going: 渋谷行きは何番線ですか.
 この電車は新宿に止まりますか|このでんしゃはしんじゅくにとまりますか|新宿へ行きますか|Does this train stop at Shinjuku?|you say|On a rapid train, ask if it stops there (止まる), not just if it goes that way (行く).
 人身事故|じんしんじこ|人の事故|Someone has been hit by a train|announcement|The usual reason for a long delay. 運転見合わせ means the trains have stopped running.
-チャージしたいんですけど|ちゃーじしたいんですけど|お金を入れたいです|I'd like to top up my card, please|you say|んですけど invites them to help without demanding it.
+チャージしたいんですけど|ちゃーじしたいんですけど|お金を入れたいです|I'd like to add money to my card, please|you say|んですけど invites them to help without demanding it.
 # Bus|バス|basu
 次、止まります|つぎとまります|次で止まります|Stopping at the next stop|announcement|You'll hear it once someone's pressed the button.
 整理券をお取りください|せいりけんをおとりください|紙を取ってください|Please take a ticket|announcement|You need one when the fare depends on how far you go. In central Tokyo, it's one flat fare.
@@ -42,22 +42,23 @@
 発車します|はっしゃします|バスが出ます|We're moving off now|announcement|Next comes おつかまりください: hold on tight.
 このバスは駅に行きますか|このばすはえきにいきますか|駅へ行きますか|Does this bus go to the station?|you say|Ask the driver before you tap your card.
 # Eating out|レストラン|resutoran
-何名様ですか|なんめいさまですか|何人ですか|How many of you are there?|staff say|Hold up your fingers and say 二人です. Don't say 二名様, because 様 isn't for yourself.
+何名様ですか|なんめいさまですか|何人ですか|How many in your party?|staff say|Hold up your fingers and say 二人です. Don't say 二名様, because 様 isn't for yourself.
 お決まりですか|おきまりですか|何にしますか|Are you ready to order?|staff say|If you're not, say もう少し待ってください.
 食券|しょっけん|食べ物の切符|Meal ticket|on a sign|At a lot of ramen shops, you buy one of these from the machine before you sit down.
-とりあえず生で|とりあえずなまで|まずビールをください|Draft beer to start with, please|you say|This is how a night at an izakaya begins. 生 is draft beer.
-お通し|おとおし|最初に出る小さい料理|A small starter you pay for|on a sign|You didn't order it, but don't worry, it's normal. Think of it as a cover charge.
-お会計お願いします|おかいけいおねがいします|お金を払いたいです|Can we get the bill, please?|you say|To do it without a word, cross your index fingers in an X.
+とりあえず生で|とりあえずなまで|まずビールをください|Draft beer to start with, please|other customers say|You may hear this at the next table, from people 20 and over. 生 is draft beer. とりあえず is the useful part: it means "to start with", and it goes with any drink.
+とりあえずウーロン茶で|とりあえずうーろんちゃで|まずウーロン茶をください|Oolong tea to start with, please|you say|Order a drink first, then look at the food. If someone offers you alcohol, say お酒は飲めないので: "I don't drink, so…"
+お通し|おとおし|最初に出る小さい料理|A small appetizer you pay for|staff say|You'll hear お通しです as they put it down. You didn't order it, but don't worry, it's normal. Think of it as a cover charge.
+お会計お願いします|おかいけいおねがいします|お金を払いたいです|Can we get the check, please?|you say|To do it without a word, cross your index fingers in an X.
 別々で|べつべつで|一人ずつ払います|We'll pay separately|you say|If you're paying together, it's 一緒で.
-ごちそうさまでした|ごちそうさまでした|おいしかったです|Thank you, that was lovely|you say|Say it to the staff on your way out. They do notice.
+ごちそうさまでした|ごちそうさまでした|おいしかったです|Thank you, that was delicious|you say|Say it to the staff on your way out. They do notice.
 # Clinic and pharmacy|びょういん・くすり|byouin, kusuri
 どうされましたか|どうされましたか|どうしましたか|So, what's the trouble?|staff say|Say what's wrong and add んです: 頭が痛いんです.
-保険証はお持ちですか|ほけんしょうはおもちですか|保険のカードがありますか|Have you got your insurance card?|staff say|These days, a lot of places read your My Number card instead.
-熱があるんです|ねつがあるんです|熱が高いです|I've got a temperature|you say|んです shows that this is why you've come.
-喉が痛いんです|のどがいたいんです|喉が痛いです|I've got a sore throat|you say|Swap in whatever hurts: 頭, お腹, 歯.
+保険証はお持ちですか|ほけんしょうはおもちですか|保険のカードがありますか|Do you have your insurance card?|staff say|People still say 保険証, but the old cards stopped being valid in December 2025, and hospitals stopped accepting expired ones after July 2026. Show a My Number card registered as your insurance card (マイナ保険証), or the 資格確認書 your insurer sent you.
+熱があるんです|ねつがあるんです|熱が高いです|I have a fever|you say|んです shows that this is why you've come.
+喉が痛いんです|のどがいたいんです|喉が痛いです|I have a sore throat|you say|Swap in whatever hurts: 頭, お腹, 歯.
 食後|しょくご|食べた後|After meals|on a sign|食前 is before meals. 食間 is between meals, not while you're eating.
 一日三回|いちにちさんかい|一日に三度|Three times a day|on a sign|It's usually followed by 一回二錠: two tablets each time.
-アレルギーがあります|あれるぎーがあります|食べられない物があります|I've got an allergy|you say|Start with what you're allergic to: 卵アレルギーがあります.
+アレルギーがあります|あれるぎーがあります|体に合わない物があります|I have an allergy|you say|Start with what you're allergic to: 卵アレルギーがあります (eggs), 薬のアレルギーがあります (medicine).
 お大事に|おだいじに|早く元気になってください|Get well soon|staff say|They'll say this as you leave. A nod or ありがとうございます is all you need.
 # Tram and taxi|しでんと タクシー|shiden to takushii
 電停|でんてい|路面電車が止まる所|Tram stop|on a sign|Often in the middle of the road. Use the crossing to get there.
@@ -69,7 +70,7 @@
 ここで降ります|ここでおります|ここで止めてください|I'll get out here|you say|ここでいいです is just as common.
 空車|くうしゃ|乗れるタクシー|This taxi is free|on a sign|賃走 means someone's already in it.
 領収書をください|りょうしゅうしょをください|払った紙をください|A receipt, please|you say|It has the company's number on it, which helps if you leave something behind.
-トランクを開けてください|とらんくをあけてください|後ろに荷物を入れたいです|Please open the boot|you say|The driver will usually help you with your bag.
+トランクを開けてください|とらんくをあけてください|後ろに荷物を入れたいです|Please open the trunk|you say|The driver will usually help you with your bag.
 # At the airport|くうこう|kuukou
 ご搭乗の最終案内|ごとうじょうのさいしゅうあんない|もうすぐ飛行機が出ます|Final boarding call|announcement|If you hear this with your flight number, run.
 搭乗口が変更になりました|とうじょうぐちがへんこうになりました|乗る所が変わりました|The gate has changed|announcement|Listen for the second number, after から. That's the new one.
@@ -79,18 +80,18 @@
 手荷物受取所|てにもつうけとりしょ|荷物をもらう所|Baggage claim|on a sign|Look for your flight number on the screens.
 荷物が出てきません|にもつがでてきません|荷物がありません|My bag hasn't come out|you say|Tell staff before you go through customs.
 申告するものはありません|しんこくするものはありません|言わなければならない物はないです|I have nothing to declare|you say|At customs. Most meat can't come in at all, even sausages and jerky, so tell them if you have some.
-欠航|けっこう|飛行機が飛ばない|Cancelled|on a sign|On the departures board in red. 遅延 is only a delay.
-両替所|りょうがえじょ|お金を変える所|Currency exchange|on a sign|On a bus, 両替 only means changing notes into coins.
+欠航|けっこう|飛行機が飛ばない|Canceled|on a sign|On the departures board in red. 遅延 is only a delay.
+両替所|りょうがえじょ|お金を変える所|Currency exchange|on a sign|On a bus, 両替 only means changing bills into coins.
 # Coaches and express trains|とおくへ いく|tooku e iku
 指定席|していせき|座る席が決まっている|Reserved seat|on a sign|Your car and seat number are on the ticket.
 自由席|じゆうせき|好きな席に座れる|Unreserved seats|on a sign|First come, first served. Some expresses don't have any.
 ここ、私の席だと思うんですが|ここわたしのせきだとおもうんですが|ここは私の席です|I think this is my seat|you say|Have your ticket in your hand. It's nearly always an honest mix-up.
 席を倒してもいいですか|せきをたおしてもいいですか|席を後ろに下げてもいいですか|May I put my seat back?|you say|A quick word to the person behind is always welcome.
-シートベルトをお締めください|しーとべるとをおしめください|シートベルトをしてください|Please fasten your seat belt|announcement|On motorway coaches, everyone wears one.
+シートベルトをお締めください|しーとべるとをおしめください|シートベルトをしてください|Please fasten your seat belt|announcement|On highway buses, everyone wears one.
 この先、揺れますのでご注意ください|このさきゆれますのでごちゅういください|少し危ないです|It may be bumpy ahead, so please take care|announcement|Time to hold on to your coffee.
-十五分休憩します|じゅうごふんきゅうけいします|十五分休みます|We'll take a fifteen-minute break|driver says|Take note of the time and the number of your coach.
+十五分休憩します|じゅうごふんきゅうけいします|十五分休みます|We'll take a fifteen-minute break|driver says|Take note of the time and the number of your bus.
 コインロッカーはどこですか|こいんろっかーはどこですか|荷物を入れる所はどこですか|Where are the coin lockers?|you say|The big ones fill up first.
-荷物をトランクに入れてください|にもつをとらんくにいれてください|大きい荷物は下に入れます|Please put my bag in the luggage space|you say|Keep valuables and power banks with you.
+荷物をトランクに入れてください|にもつをとらんくにいれてください|荷物を下に入れてください|Please put my bag in the luggage compartment|you say|荷物をトランクにお願いします is softer, and just as clear. Keep valuables and power banks with you.
 運休|うんきゅう|バスや電車が走らない|Not running|on a sign|For planes and ferries, it's 欠航.
 # Karaoke|カラオケ|karaoke
 会員カードはお持ちですか|かいいんかーどはおもちですか|会員カードがありますか|Do you have a membership card?|staff say|If it's your first time there, say 初めてです and they'll explain how it works.

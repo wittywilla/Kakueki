@@ -14,10 +14,10 @@ Kuze looks after contracts at the town hall. The bus leaves on the dot, with som
 | **The mayor** | To be liked | He's never once been on the town's bus | The word "thank you" | Learns to finish it |
 | **Hoshino**, drives the bus | To be on time, for once | She's been waiting for the same three people for nine years, and was told off for it | Having waited for nothing | Waits |
 | **Hamano**, crossing guard, 70 | To say the whole of "good morning" | She works three hours and is paid for forty-five minutes | Being told she needn't come | Is asked to stay, properly |
-| **Tachikawa**, librarian | For somebody to notice | It was she who posted everyone their own contract, with one line marked | That it worked too well | Owns up |
+| **Tachikawa**, librarian | For somebody to notice | It was she who put a copy of their own contract in everyone's mailbox, with one line marked | That it worked too well | Owns up |
 | **Ogawa**, 76 | To stop, for a day | He has no contract at all. He's just always done it | That nobody would notice | Somebody does |
 
-**What really happened:** Tachikawa was checking old papers for the library when she saw how little Hamano was paid for, and how much she did. She didn't write a complaint. She posted every worker a copy of their own contract, with a yellow line under the last word, 以上: "that is all". She meant it to last a morning. But people found that they slept well that night.
+**What really happened:** Tachikawa was checking old papers for the library when she saw how little Hamano was paid for, and how much she did. She didn't write a complaint. She put in every worker's mailbox a copy of their own contract, with a yellow line under the last word, 以上: "that is all". She meant it to last a morning. But people found that they slept well that night.
 
 **How it isn't what we expect:** it isn't a strike, and nobody is the villain. Everybody was right to stop. What the town has to learn is which kindnesses people want to give back, and which ones were being taken. At the end, the line comes back with different words, and a different person writes it each time.
 
@@ -25,7 +25,7 @@ Kuze looks after contracts at the town hall. The bus leaves on the dot, with som
 
 **Shape:** Season 1 (1 to 7). 1 the first day. 2 to 5, one person's job each, and what it was really made of. 6 who sent the envelopes. 7 the new last line.
 
-**Facts:** The town is Minase. It has one bus, one library and one crossing guard. · The first day is a Monday in June. · The bus leaves at 8:20, 12:20 and 16:20. The crossing guard works from 7:30 to 8:15. The library closes at 17:00. · The line was taken out in April. · Kuze and Ogawa's dog are "they" and "it". The mayor and Ogawa are "he". Hoshino, Hamano and Tachikawa are "she". · Nobody does anything unsafe: Hamano always finishes the crossing.
+**Facts:** The town is Minase. It has one bus, one library and one crossing guard. · The first day is a Monday in June. · The bus leaves at 8:20, 12:20 and 16:20. The crossing guard works from 7:30 to 8:15. The library closes at 17:00. · The copies were in the mailboxes the day before, a Sunday, so they weren't sent by post. · Every contract is different: Hamano's is `xn2contract`, Tachikawa's `xn2contractl` (9:00 to 17:00, lending books), the mayor's `xn2contractm`. · Lunch at the town hall and the library starts at 12:00. · The line was taken out in April. · Kuze and Ogawa's dog are "they" and "it". The mayor and Ogawa are "he". Hoshino, Hamano and Tachikawa are "she". · Nobody does anything unsafe: Hamano always finishes the crossing.
 
 **Voices:** Kuze A · the mayor C · Hoshino D · Hamano G · Tachikawa W · Ogawa J.
 

@@ -47,6 +47,8 @@
 @ word なくした | lost
 @ word 工具[こうぐ] | tools
 @ word 二年分[にねんぶん] | two years' worth
+@ word 済[す]ませる | to get something done
+@ word 笑[わら]わせたかった | wanted to make somebody laugh
 [lostoffice wide] Something tall stands in the middle of the office, under a white sheet. Penda and Aoki keep a careful distance.
 * clock 8:50
 * noise office
@@ -54,8 +56,8 @@
 ken 50 puzzled
 penda 292 puzzled
 * wait .8
-青木> 係長[かかりちょう] 。 昨日[きのう] まで 、 こんな 物[もの] 、 ありました=ある か 。 | Chief, was this here yesterday?
-ペン田> ない=ある 。 … 「 最新[さいしん] の システム 。 触[さわ]らないで=触る ください=下さる 」 と 書[か]いて=書く ある 。 | No. ..."The latest system. Please do not touch," it says.
+青木> 係長[かかりちょう] 。 昨日[きのう] まで 、 こんな 物[もの] 、 ありません=ある でした=です よ ね 。 | Chief, this wasn't here yesterday, was it?
+ペン田> なかった=ない 。 … 「 最新[さいしん] の システム 。 触[さわ]らないで=触る ください=下さる 」 と 書[か]いて=書く ある 。 | No. ..."The latest system. Please do not touch," it says.
 * wait .8
 * camera in to=penda zoom=1.5 in=.8
 penda plain
@@ -116,7 +118,8 @@ ken puzzled
 ペン田> 合[あ]わせて=合わせる やれ=やる 。 何[なに] か 、 わけ が ある ん だろう 。 | Play along. There must be some reason for it. | whisper
 * wait .6
 ken offL by=walk
-* wait .8
+* wait .4
+* camera home in=.4
 ponkotsu 92 proud from=left by=slide
 ペン田> … 3号[さんごう] に は 、 長[なが]い 間[あいだ] 、 世話[せわ] に なった=なる 。 | ...No. 3 looked after us for a long time.
 * wait .8
@@ -163,7 +166,7 @@ ken 250 sweat
 * noise office
 * mark power
 ?> 作業員 | 十分[じゅっぷん] ほど 、 切[き]る だけ です 。 何[なに] か 、 問題[もんだい] でも ？ | It'll only be off for ten minutes or so. Is there a problem? | 青木
-- right | 電源[でんげん] を 切[き]らず=切る に 済[す]ませる=済む 方法[ほうほう] は 、 ない=ある でしょうか 。 | Isn't there any way to do it without switching it off?
+- right | 電源[でんげん] を 切[き]らず=切る に 済[す]ませる 方法[ほうほう] は 、 ない=ある でしょうか 。 | Isn't there any way to do it without switching it off?
 - near | 電源[でんげん] を 切[き]らず=切る に は いられない=いる ん でしょうか 。 | Can't you help switching things off? | … そんな 趣味[しゅみ] は 、 ありません=ある けど 。 | ...It's not a hobby of mine.
 - wrong | どうぞ 。 遠慮[えんりょ]なく 、 切[き]って=切る ください=下さる 。 | Go ahead. Switch it off, by all means. | では 、 遠慮[えんりょ]なく 。 3号[さんごう] は 、 どちら です か 。 | By all means, then. Which one is No. 3?
 [lostoffice wide] The technician checks a sheet of paper. Behind them, something orange is rolling out of the picture as quietly as it can.
@@ -226,7 +229,7 @@ ken puzzled
 * wait 1
 ポンコツ3号> 係長[かかりちょう] の 眉毛[まゆげ] が 、 伸[の]びて=伸びる いました=いる 。 | The chief's eyebrows had grown.
 * wait 1.4
-?? ポンコツ は 、 なぜ 自分[じぶん] に 「 忘[わす]れ物[もの] 」 の 札[ふだ] を つけました か 。 | 忘[わす]れ物[もの] なら 、 すぐ に は 捨[す]てられない=捨てる から です 。 | 自分[じぶん] の 持[も]ち主[ぬし] を 、 探[さが]して=探す ほしかった から です 。 | 青木[あおき] を 、 笑[わら]わせたかった=笑う から です 。
+?? ポンコツ は 、 なぜ 自分[じぶん] に 「 忘[わす]れ物[もの] 」 の 札[ふだ] を つけました か 。 | 忘[わす]れ物[もの] なら 、 すぐ に は 捨[す]てられない=捨てる から です 。 | 自分[じぶん] の 持[も]ち主[ぬし] を 、 探[さが]して=探す ほしかった から です 。 | 青木[あおき] を 、 笑[わら]わせたかった=笑わせる から です 。
 = tag | Lost property has to be kept for three months. It was the safest thing Ponkotsu could think of to be. | Why did Ponkotsu put a lost property label on itself?
 ^ 忘[わす]れ物[もの] は 、 三[さん]か月[げつ] 保管[ほかん] する 決[き]まり です 。 電源[でんげん] を 切[き]られて 捨[す]てられる の が 怖[こわ]くて 、 忘[わす]れ物[もの] の ふり を した の です 。
 % 電源[でんげん] | The Switch
@@ -339,13 +342,13 @@ penda 250 plain
 作業員> 予算[よさん] の 都合[つごう] で 、 今年[ことし] は シール だけ です 。 | For budget reasons, it's just the sticker this year.
 * sound rimshot
 * wait .6
-ペン田> シール は 、 いらん=いる 。 こいつ の 名前[なまえ] は 、 もう ある 。 | We don't need the sticker. This one already has a name.
+ペン田> シール は 、 いらん=要る 。 こいつ の 名前[なまえ] は 、 もう ある 。 | We don't need the sticker. This one already has a name.
 * wait 1.2
 [lostoffice mid] The technician reads down a long sheet on the way out, and stops.
 + doorway 92 250 150 back
 clerk 92 puzzled hold=paper,both
 ken 250 happy
-作業員> あ=ある 、 一[ひと]つ だけ 。 記録[きろく] が 、 一日分[いちにちぶん] 、 抜[ぬ]けて います=いる 。 | Oh, just one thing. There's one day missing from the records.
+作業員> あ 、 一[ひと]つ だけ 。 記録[きろく] が 、 一日分[いちにちぶん] 、 抜[ぬ]けて います=いる 。 | Oh, just one thing. There's one day missing from the records.
 青木> いつ の です か 。 | Which day?
 * wait .6
 作業員> 十一年前[じゅういちねんまえ] の 、 二月[にがつ] 九日[ここのか] です 。 | February 9, eleven years ago.

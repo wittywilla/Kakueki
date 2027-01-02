@@ -9,8 +9,9 @@
 @ cast ポンコツ3号 ponkotsu P Ponkotsu No. 3
 @ cast メイ mei T Mei
 @ cast 林 jii J Hayashi
-@ word 十足[じゅっそく] | ten pairs (or shoes)
-@ word 一足[いっそく] | one pair (or shoe)
+@ word 十[とお] | ten (things)
+@ word 十個[じゅっこ] | ten (things)
+@ word 一足[いっそく] | one pair (of shoes)
 @ word 五年前[ごねんまえ] | five years ago
 @ word 二十五[にじゅうご] | twenty-five
 @ word 地面[じめん] | the ground
@@ -40,7 +41,6 @@
 @ word 例外[れいがい] | an exception
 @ word あきらめて | giving up
 @ word 急行便[きゅうこうびん] | express delivery
-@ word 四日前[よっかまえ] | four days ago
 @ word きらっと | with a flash
 @ word 天使[てんし] | an angel
 @ word ご参考[さんこう] | for your information
@@ -48,8 +48,11 @@
 @ word いきました | went off, leaving it
 @ word 二足[にそく] | two pairs
 @ word お店[みせ] | a shop
-@ word 十足目[じゅっそくめ] | the tenth pair (or shoe)
+@ word 十個目[じゅっこめ] | the tenth one
+@ word 生[う]まれつき | since birth
 @ word 張[は]り込[こ]み | a stakeout
+@ word 付[つ]き合[あ]い | time spent knowing somebody, a relationship
+@ word 待[ま]たせて | keeping somebody waiting
 [lostoffice wide time=evening] Penda stands by the slot with a briefcase, one foot already pointing at the way out.
 * clock 17:28
 * noise office
@@ -76,7 +79,7 @@ penda tired hold=none
 ken puzzled
 青木> … また 、 左[ひだり] です 。 | ...It's another left one.
 * titles
-% 十足目[じゅっそくめ] | Number Ten
+% 十個目[じゅっこめ] | Number Ten
 [lostoffice wide time=evening cut=wipe] Ten shoes stand in two neat rows on the desk. Every one of them is a left shoe.
 * clock 17:45
 * noise office
@@ -85,11 +88,11 @@ ken puzzled
 ken 50 puzzled
 penda 288 plain
 * wait 1.2
-青木> 左[ひだり] が 十足[じゅっそく] 。 右[みぎ] は 、 ゼロ 。 | Ten left shoes. And not a single right one.
-ペン田> 最初[さいしょ] の 一足[いっそく] は 、 五年前[ごねんまえ] だ 。 | The first one came five years ago.
+青木> 左[ひだり] が 十[とお] 。 右[みぎ] は 、 ゼロ 。 | Ten left shoes. And not a single right one.
+ペン田> 最初[さいしょ] の 一[ひと]つ は 、 五年前[ごねんまえ] だ 。 | The first one came five years ago.
 ken plain
 * wait .6
-青木> … 係長[かかりちょう] 。 これ 、 全部[ぜんぶ] 、 同[おな]じ 大[おお]きさ です 。 二十五[にじゅうご] センチ 。 | ...Chief. They're all the same size. Twenty-five centimeters.
+青木> … 係長[かかりちょう] 。 これ 、 全部[ぜんぶ] 、 同[おな]じ サイズ です 。 二十五[にじゅうご] センチ 。 | ...Chief. They're all the same size. Twenty-five centimeters.
 [tabletop close time=evening] The bottom of one shoe. It's perfectly clean, with a small label tied to the laces.
 + n2sole 176 100 180
 * sound sparkle
@@ -105,7 +108,7 @@ ken 40 puzzled
 * wait .5
 青木> … 途中[とちゅう] から 、 手紙[てがみ] に なって=なる います=いる よ 。 | ...Partway through, these turn into letters.
 penda sweat
-ペン田> … 長[なが]い 付[つ]き合[あ]い=付き合う だ から な 。 | ...We go back a long way.
+ペン田> … 長[なが]い 付[つ]き合[あ]い だ から な 。 | ...We go back a long way.
 * wait .6
 [lostoffice mid time=evening] Ponkotsu slides in with a fresh strip of paper in its mouth.
 ken 92 puzzled
@@ -150,7 +153,7 @@ mei sweat
 - wrong | 左[ひだり] だけ 、 です か 。 変[か]わった=変わる ご趣味[しゅみ] です ね 。 | Only left ones? That's an unusual hobby. | … やっぱり 、 変[へん] です よ ね 。 帰[かえ]ります=帰る 。 | ...I knew it was strange. I'll go.
 * camera home in=.5
 mei plain
-メイ> あ=ある 、 はい 。 見[み]て=見る もらう の が 、 早[はや]い です ね 。 | Oh, sure. It's quicker if I just show you.
+メイ> あ 、 はい 。 見[み]て=見る もらう の が 、 早[はや]い です ね 。 | Oh, sure. It's quicker if I just show you.
 [tone close] Two feet, seen from the front. The left one wears a light blue sneaker. The right one wears a tall black shoe with thick soles and wide straps.
 + n2feetmei 170 108 150
 * wait 1.4
@@ -160,7 +163,7 @@ mei 92 happy front,front hold=n2shoebag,both,90
 ken 250 puzzled
 * sound paper
 * mark mei
-メイ> 右[みぎ] だけ 、 家[いえ] に 十足[じゅっそく] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | I've got ten right shoes at home. I've never worn any of them. It seems such a waste to throw them out.
+メイ> 右[みぎ] だけ 、 家[いえ] に 十個[じゅっこ] 。 一度[いちど] も 履[は]いて=履く いない=いる ん です よ 。 もったいなくて=もったいない 、 捨[す]てられなくて=捨てる 。 | I've got ten right shoes at home. I've never worn any of them. It seems such a waste to throw them out.
 * wait .6
 メイ> どこ か に 、 逆[ぎゃく] の 人[ひと] が いない=いる か な 、 って 。 | I keep wondering if there's somebody out there who's the other way round.
 * react ken surprised
@@ -186,25 +189,25 @@ mei sad
 * wait .6
 ペン田> … どう やって=やる だ 。 | ...How?
 % 張[は]り込[こ]み | The Stakeout
-[station wide time=evening cut=iris] The station, by the outside of the slot. Two plants stand against the wall. One of them has yellow eyebrows.
+[station wide time=evening cut=iris] The station, by the outside of the slot. Two plants stand against the wall. One of them has yellow eyebrows, and the other is wearing a bright cap.
 * clock 17:20
 * noise platform
 + n2slotwall 146 92 100 back
 penda 236 plain down,down hold=none
 + n2bush 236 196 150
-ken 60 plain
-+ n2bush 60 196 130
+ken 60 plain k=.86 g=190
++ n2bush 60 196 138
 * wait 1.4
 青木> 係長[かかりちょう] 。 眉毛[まゆげ] が 、 出[で]て=出る います=いる 。 | Chief. Your eyebrows are showing. | whisper
 * wait .5
 penda sweat down,down hold=none
-ペン田> 生[う]まれつき=生まれる だ 。 | I was born this way. | whisper
+ペン田> 生[う]まれつき だ 。 | I was born this way. | whisper
 * wait .6
 青木> 来[く]る でしょう=だ か 。 | Do you think they'll come? | whisper
 penda plain down,down hold=none
 ペン田> 靴[くつ] を 入[い]れた=入れる 人間[にんげん] は 、 次[つぎ] の 日[ひ] も 来[く]る 。 気[き] に なって=なる 、 眠[ねむ]れない=眠る から な 。 | Whoever left the shoe will be back the next day. They'll have lain awake wondering about it. | whisper
 * wait .6
-青木> … 経験[けいけん] が 、 ある みたい=みる です ね 。 | ...You sound as if you know the feeling. | whisper
+青木> … 経験[けいけん] が 、 ある みたい です ね 。 | ...You sound as if you know the feeling. | whisper
 penda sweat down,down hold=none
 * wait 1
 * sound robot-beep
@@ -229,7 +232,7 @@ jii 124 puzzled face=1
 jii sad
 林> ない=ある な 。 だれ か 、 もらって=もらう くれた=くれる か な 。 | No. Maybe somebody took them. | whisper
 * wait .6
-林> 履[は]き心地[ごこち] は 、 いい 靴[くつ] だ から な あ=ある 。 | They're such comfortable shoes, after all. | whisper
+林> 履[は]き心地[ごこち] は 、 いい 靴[くつ] だ から なあ 。 | They're such comfortable shoes, after all. | whisper
 * wait .8
 [tone close time=evening] Two feet, seen from the front. This time the right one wears a red sneaker, and the left one a tall black shoe with wide straps.
 + n2feetjii 170 108 150
@@ -250,7 +253,7 @@ ken happy
 * wait .6
 ?> 林 | やはり 、 迷惑[めいわく] だった か な 。 | I suppose I've been a nuisance. | 青木
 - right | 迷惑[めいわく] どころ か 、 待[ま]って=待つ いる 人[ひと] が いる ん です 。 | Far from it. There's somebody waiting for them.
-- near | 迷惑[めいわく] な ばかり か 、 待[ま]って=待つ いる 人[ひと] まで いる ん です 。 | You're not only a nuisance, there's even somebody waiting for them. | 迷惑[めいわく] な うえ に 、 待[ま]たせて=待つ も いる の か … 。 それ は 、 申[もう]し訳[わけ]ない 。 | A nuisance, and I'm keeping somebody waiting too... I do apologize.
+- near | 迷惑[めいわく] な ばかり か 、 待[ま]って=待つ いる 人[ひと] まで いる ん です 。 | You're not only a nuisance, there's even somebody waiting for them. | 迷惑[めいわく] な うえ に 、 待[ま]たせて=待たせる も いる の か … 。 それ は 、 申[もう]し訳[わけ]ない 。 | A nuisance, and I'm keeping somebody waiting too... I do apologize.
 - wrong | ええ 。 棚[たな] が いっぱい で 、 困[こま]って=困る いました=いる 。 | Yes, actually. Our shelves are full. | … すまなかった=すまない 。 もう 、 来[こ]ない=来る よ 。 | ...I'm sorry. I won't come again.
 ?? 林[はやし] さん は 、 なぜ 左[ひだり] の 靴[くつ] を 置[お]いて=置く いきました=いく か 。 | 新[あたら]しくて=新しい 、 捨[す]てる の が もったいなかった=もったいない から です 。 | 左[ひだり] の 靴[くつ] が 、 きつかった=きつい から です 。 | 靴[くつ] を 落[お]とした=落とす こと に 気[き]づかなかった=気づく から です 。
 = sole | He only uses the right shoe of each pair. The left ones had never been worn, and were too new to throw out. | Why did Hayashi leave the left shoes?
@@ -263,7 +266,7 @@ penda C proud
 * sound stamp-thud
 [tabletop close time=night] The record from the slot, close up.
 + n2recordbig 170 100 150
-青木> 届[とど]けた=届ける の は 、 うち=うつ の 会社[かいしゃ] の 人[ひと] です 。 | Somebody who works here handed it in. | off
+青木> 届[とど]けた=届ける の は 、 うち の 会社[かいしゃ] の 人[ひと] です 。 | Somebody who works here handed it in. | off
 * wait .6
 &= good | 逆[ぎゃく] の 人[ひと] | The Other Way Round | 〜どころか means "far from it, the opposite is true". 〜ばかりか adds something more of the same kind, so 迷惑なばかりか starts by agreeing that it's a nuisance.
 ^ 「 〜 どころ か 」 は 「 まったく 反対[はんたい] に 」 、 「 〜 ばかり か 」 は 「 それ だけ で なく 、 さらに 」 と いう 意味[いみ] です 。
@@ -329,10 +332,10 @@ penda proud
 [station mid time=evening] The man is about to go when he remembers something.
 jii 250 plain
 ken 92 happy
-林> そう いえば 、 四日前[よっかまえ] も 、 この くらい の 時間[じかん] に 、 人[ひと] が いた=いる よ 。 | Come to think of it, there was somebody here four days ago, around this time.
+林> そう いえば 、 三日前[みっかまえ] も 、 この くらい の 時間[じかん] に 、 人[ひと] が いた=いる よ 。 | Come to think of it, there was somebody here three days ago, around this time.
 ken plain
 * wait .6
-林> 白[しろ]い 封筒[ふうとう] を 持[も]って=持つ ね 。 入[い]れる=入る まで 、 十分[じゅっぷん] も 立[た]って=立つ いた=いる 。 | They had a white envelope. They stood there for ten whole minutes before they put it in.
+林> 白[しろ]い 封筒[ふうとう] を 持[も]って=持つ ね 。 入[い]れる まで 、 十分[じゅっぷん] も 立[た]って=立つ いた=いる 。 | They had a white envelope. They stood there for ten whole minutes before they put it in.
 * camera in to=jii zoom=1.7 in=1
 * mark bow
 林> 入[い]れた=入れる あと 、 深[ふか]く=深い 、 頭[あたま] を 下[さ]げて=下げる いた=いる 。 | And after that, they bowed. Very deeply.
@@ -375,7 +378,7 @@ ken 92 puzzled
 ? メイ さん と 林[はやし] さん は 、 これから どう する つもり です か 。 | 一足[いっそく] の 靴[くつ] を 、 二人[ふたり] で 分[わ]けます=分ける 。 | 同[おな]じ 色[いろ] の 靴[くつ] を 、 二足[にそく] ずつ 買[か]います=買う 。 | 左[ひだり] の 靴[くつ] を 、 お店[みせ] に 返[かえ]します=返す 。
 = pair | One of them wears only left shoes and the other only right ones. One pair is exactly enough for both. | What are Mei and Hayashi going to do from now on?
 ^ メイ さん は 左[ひだり] だけ 、 林[はやし] さん は 右[みぎ] だけ を 使[つか]います 。 一足[いっそく] 買[か]えば 、 二人[ふたり] に ちょうど いい の です 。
-? ペン田[だ] は 、 メイ さん に すぐ 靴[くつ] を 渡[わた]しません=渡す でした 。 なぜ です か 。 | 持[も]ち主[ぬし] に 聞[き]かない=聞く と 、 渡[わた]せない=渡る から です 。 | 靴[くつ] の 大[おお]きさ が 、 違[ちが]った=違う から です 。 | メイ さん の 話[はなし] を 、 信[しん]じなかった=信じる から です 。
+? ペン田[だ] は 、 メイ さん に すぐ 靴[くつ] を 渡[わた]しません=渡す でした 。 なぜ です か 。 | 持[も]ち主[ぬし] に 聞[き]かない=聞く と 、 渡[わた]せない=渡す から です 。 | 靴[くつ] の 大[おお]きさ が 、 違[ちが]った=違う から です 。 | メイ さん の 話[はなし] を 、 信[しん]じなかった=信じる から です 。
 = mei | 本人に聞かないかぎり: unless the owner agrees, they're still the owner's shoes. | Why didn't Penda give Mei the shoes right away?
 ^ 「 本人[ほんにん] に 聞[き]かない かぎり 、 渡[わた]す わけ に は いかん 」 。 たとえ 必要[ひつよう] な 人[ひと] が いて も 、 靴[くつ] は まだ 持[も]ち主[ぬし] の 物[もの] だった から です 。
 ? 封筒[ふうとう] を 入[い]れた=入れる 人[ひと] は 、 その あと 何[なに] を しました=する か 。 | 深[ふか]く=深い 頭[あたま] を 下[さ]げました=下げる 。 | 走[はし]って=走る 逃[に]げました=逃げる 。 | 眼鏡[めがね] を 落[お]としました=落とす 。

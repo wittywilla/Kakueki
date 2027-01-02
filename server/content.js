@@ -162,7 +162,7 @@ export function loadContent(dataDir, dir = CONTENT) {
   }
   // An entry for a word that isn't in the course is left unused, so renaming or removing a word never stops the course loading.
   const ex = examples(); for (const i of items) if (i.kind === 'vocab' && ex.has(i.id)) { const { examples, note } = ex.get(i.id); if (examples.length) i.examples = examples; if (note) i.note = note; }
-  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK']])
+  for (const [file, line] of [['ekimae.txt', 'EK'], ['tokyo.txt', 'TK'], ['visiting.txt', 'VI'], ['living.txt', 'LV']])
     phrases(file, line).forEach((g, i) => { items.push(...g.items); addStation(line, g, g.items.map(x => x.id), i); });
   for (const s of stations) if (!s.lessons) s.lessons = spread(s.items, Math.max(1, Math.round(s.items.length / 7)));
 

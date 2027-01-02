@@ -4,6 +4,7 @@ import { VENDING } from './vending-list.js';
 import { ERRANDS } from './errands.js';
 import { PEOPLE } from './people.js';
 import { JOURNEYS } from './journey.js';
+import { ABROAD_QUESTS } from './abroad-quests.js';
 import { MANNERS } from './manners-list.js';
 import { OUTINGS } from './outing-list.js';
 import { DAILY } from './daily.js';
@@ -358,7 +359,7 @@ export const QUESTS = [
       return kind ? 'kind' : lunch ? 'lunch' : to.v;
     },
   },
-  ...RIDES, ...MORE_RIDES, ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...MANNERS, ...DAILY, ...STORIES, ...FOOD, ...GESTURES, ...OUTINGS, ...VENDING,
+  ...RIDES, ...MORE_RIDES, ...JOURNEYS, ...ERRANDS, ...PEOPLE, ...MANNERS, ...DAILY, ...STORIES, ...FOOD, ...GESTURES, ...OUTINGS, ...VENDING, ...ABROAD_QUESTS,
 ];
 // Lessons that lead straight into a trip, with the part that practises them.
 export const TRIPS = {
