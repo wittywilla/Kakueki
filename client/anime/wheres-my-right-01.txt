@@ -223,7 +223,7 @@ kuro offR plain by=run in=.7
 ヒダリ> 待[ま]って=待つ ください=くださる ！！ | {待って Wait}!!
 * wait 1
 &= next | 雨[あめ] が 入[はい]ります | Rain Gets In
-[xn5ccurb wide time=evening weather=rain] It's pouring. The shoe sits at the curb with its mouth open to the sky.
+[xn5ccurb wide weather=rain] It's pouring. The shoe sits at the curb with its mouth open to the sky.
 * noise rain
 shoe 120 sweat
 * wait .8
