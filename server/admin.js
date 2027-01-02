@@ -84,7 +84,7 @@ export function createAdmin({ relay, root, dataDir, db, sql, tx, Fail, accounts,
   const FREELY = new Set(['GET /api/admin', 'GET /api/admin/nearby', 'GET /api/admin/voice', 'POST /api/admin/unlock', 'POST /api/admin/controls']);
   const tick = () => { reports.retry().catch(() => {}); try { if (conf.autoBackup && ownerId()) backups.daily(); } catch (e) { console.error('The daily backup failed: ' + e.message); } };
   return {
-    isOwner, addReport: reports.add, myReports: reports.mine, conf: () => conf, backups: backups.list, dropBackups: () => { for (const b of backups.list()) backups.remove(b.name); }, daily: () => conf.autoBackup, name: () => conf.name, original: () => conf.original,
+    isOwner, addReport: reports.add, retryReports: reports.retry, myReports: reports.mine, conf: () => conf, backups: backups.list, dropBackups: () => { for (const b of backups.list()) backups.remove(b.name); }, daily: () => conf.autoBackup, name: () => conf.name, original: () => conf.original,
     // The desktop app only ever answers on its own computer. Elsewhere, the owner can let the home network in from the server page. A trial run of an update never does.
     host: asked => (process.env.KAKUEKI_DESKTOP === '1' ? '127.0.0.1' : conf.home && !secure && process.env.KAKUEKI_STARTER !== '' && (!asked || loopback(asked)) ? '0.0.0.0' : asked || '127.0.0.1'),
     greet: async () => { if (process.env.KAKUEKI_DESKTOP === '1' || process.env.KAKUEKI_STARTER === '' || (loopback(address()?.address) && !secure)) return; known = await announce(); if (known) console.log(`Devices at home can use the name ${known.name}`); }, signup: () => envSignup || conf.signup, start: () => { tick(); setInterval(tick, 3600000).unref(); },

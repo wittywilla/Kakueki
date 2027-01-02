@@ -8,6 +8,8 @@ How a report looks, and what a server does with it. `client/reporting.js` is the
 { "v": 1, "id": "8 to 64 letters, digits, _ or -", "made": 1767225600000, "kind": "wrong", "detail": "mine", "text": "", "quotes": [], "place": { "area": "lesson", "level": "N5", "title": "Food", "id": "…", "step": "12" }, "tech": { "version": "…", "errors": ["…"] }, "picture": null }
 ```
 
+`"ownerOnly": true` can be there too. See below.
+
 - `kind`: `wrong` `confusing` `broken` `sound` `picture` `access` `english` `offensive` `idea` `other`. Older apps send `problem` (`broken`) and `lesson` (`wrong`). Anything unknown is `other`.
 - `detail`: one of the follow-ups for that kind, or null.
 - `place` and `tech` have only the keys in `PLACE` and `TECHS`. Values are text of up to 120 characters. `screen` in `place` may have 600. `errors` is the last 12 lines of up to 300. Each is cut to 1000 before anything is hidden in it, so a huge one can't keep a server busy. Other keys are dropped, and so are empty values.
@@ -36,6 +38,8 @@ How a report looks, and what a server does with it. `client/reporting.js` is the
 Errors from `POST /api/report`, in the order they're checked: 400 it isn't a report, or an idea has no words. 413 the picture. 422 something is against the rules, with `found: [{ why, text }]`. 429 more than 30 in a day. 507 the server holds 20,000 already.
 
 **With parental controls** it needs no PIN. It can only reach the server's owner.
+
+**`ownerOnly: true`** is there when parental controls are on at the device, which the server may not know about. Such a report never goes on by itself, whatever `passOn` says, and a relay refuses it. Controls known to the server count too, both when a report arrives and again each time a waiting one is tried. The owner can still pass it on by hand.
 
 The server decides where a report goes. It keeps every one for its owner, and ignores anything in it that says otherwise.
 

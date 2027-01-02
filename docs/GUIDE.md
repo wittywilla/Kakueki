@@ -296,7 +296,7 @@ On a server, you confirm with your password. Kakueki for phones and tablets has 
 
 ## Report a problem
 
-Press the speech bubble at the top of any lesson, game, test, story or page. Everything stops while you write, and you come back to the same spot. If a test's clock can't stop, it says so, and you can save the report to finish later.
+Press the speech bubble at the top of any lesson, game, test, story or page. Everything stops while you write, and you come back to the same spot. In a test with a clock, the clock stops for up to 3 minutes in all, and the questions are hidden meanwhile. If it can't stop, the form says so. Either way, you can save the report and finish it after the test.
 
 1. Choose what's wrong.
 2. Press **Send**. Adding words is optional.

@@ -40,7 +40,8 @@ function who() {
 let passOn = false; // this server sends reports about things that don't work on to GitHub by itself. It says so itself (GET /api/reports/mine).
 const ask = (path, body) => (linked() ? askServer(path, body) : api(path, body));
 async function post(e) {
-  if (e.to === 'owner') return ask('report', e.r);
+  // Parental controls may only be on this device, so the server is told that this one stays with its owner. They may also have been turned on while it waited.
+  if (e.to === 'owner') return ask('report', { ...e.r, ...(controls() && { ownerOnly: true }) });
   const r = await fetch(RELAY, { method: 'POST', credentials: 'omit', referrerPolicy: 'no-referrer', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...e.r, picture: undefined }) }), d = await r.json().catch(() => ({})); if (!r.ok) throw Object.assign(new Error(d.error || ''), { status: r.status, data: d }); return d;
 }
 const key = () => 'kk-reports-' + (S.user?.name || '').toLowerCase();
@@ -90,7 +91,7 @@ export async function reportIssue({ sheet = null, from = null, back = document.a
   const secret = !from && unanswered() && !!at.place.item, w = who(), spot = spotName({ place: at.place }), id = from?.id || uid(), made = from?.made || Date.now(), on = { screen: true, answer: true, tech: true, errors: true }, test = ['test', 'script-test', 'express', 'placement'].includes(at.place.area);
   let kind = from?.r.draft ? '' : from?.r.kind || '', detail = from?.r.detail || null, to = from && w.to.includes(from.to) ? from.to : w.to[0], quotes = from?.r.quotes || [], picture = from?.r.picture || null, sent = false;
   const owner = () => T(w.called ? 'the owner of {who}' : 'the owner of this server', { who: w.called });
-  const build = () => { const p = { ...at.place }, t = { ...at.tech }; if (!on.screen) delete p.screen; if (!on.answer) { delete p.given; delete p.want; } if (!on.errors) delete t.errors; return clean({ v: V, id, made, kind: kind || 'other', detail, text: text.value, quotes, place: p, tech: on.tech ? t : on.errors && t.errors ? { errors: t.errors } : {}, picture: to === 'owner' ? picture : null }, { picture: to === 'owner' }); };
+  const build = () => { const p = { ...at.place }, t = { ...at.tech }; if (!on.screen) delete p.screen; if (!on.answer) { delete p.given; delete p.want; } if (!on.errors) delete t.errors; return clean({ v: V, id, made, kind: kind || 'other', detail, text: text.value, quotes, place: p, tech: on.tech ? t : on.errors && t.errors ? { errors: t.errors } : {}, picture: to === 'owner' ? picture : null, ownerOnly: w.child && to === 'owner' }, { picture: to === 'owner' }); };
 
   const title = h('h2', { id: 'rp-h', tabindex: -1 }, T('Report a problem')), err = h('div.rp-err', { role: 'alert' }), rest = h('div.rp-rest', { hidden: !kind }), more = h('div.rp-more'), target = h('div.rp-to'), all = h('pre.logbox', { tabindex: 0, 'aria-label': plain('Everything that\'s sent') }), sendBox = h('div.rp-send'), shot = h('div.rp-shot');
   const text = h('textarea.type', { id: 'rp-text', rows: 3, maxlength: MOST.text, 'aria-describedby': 'rp-rules', oninput: () => { left.text = text.value; left.at = spot; if (err.childNodes.length) fill(err); text.removeAttribute('aria-invalid'); paint(); } }); text.value = from ? from.r.text : left.at === spot ? left.text : '';
@@ -104,7 +105,7 @@ export async function reportIssue({ sheet = null, from = null, back = document.a
   }
   const link = () => issueLink(build(), words), github = () => to === 'dev' && !RELAY && !w.child;
   function paint() {
-    const r = build(); all.textContent = [said(secret ? { ...r.place, item: 'the one this question is about. It would give the answer away, so you\'ll see it once you\'ve answered' } : r.place, PLACE), said(r.tech, TECHS), r.picture ? 'Picture: the one shown above' : ''].filter(Boolean).join('\n\n') || 'Only what you chose and wrote.';
+    const r = build(); all.textContent = [said(secret ? { ...r.place, item: 'the one this question is about. It would give the answer away, so you\'ll see it once you\'ve answered' } : r.place, PLACE), said(r.tech, TECHS), r.picture ? 'Picture: the one shown above' : '', r.ownerOnly ? 'Never passed on by itself: yes' : ''].filter(Boolean).join('\n\n') || 'Only what you chose and wrote.';
     const public1 = to === 'dev', passes = to === 'owner' && passOn && !w.child && ['broken', 'sound', 'picture', 'access'].includes(r.kind);
     fill(target, h('fieldset.rp-who', h('legend', T('Who reads it')), w.to.length > 1 ? w.to.map(t => h('label', h('input', { type: 'radio', name: 'rp-to', value: t, checked: to === t, onchange: () => { to = t; paint(); document.querySelector(`.rp [name=rp-to][value=${t}]`)?.focus(); } }), h('span', h('strong', t === 'owner' ? cap(owner()) : T(DEV)), h('small', T(t === 'owner' ? 'Best for most things. They\'ll see your name.' : 'For a problem in Kakueki itself. Your name isn\'t sent.'))))) : h('p', h('strong', to === 'owner' ? cap(owner()) : T(DEV)), h('small', T(to === 'owner' ? 'Nobody else. They\'ll see your name.' : 'Your name isn\'t sent.')))),
       h('p.rp-pub', { 'data-public': public1 || passes ? '' : null }, h('strong', T(public1 || passes ? 'This will be public. ' : 'This is private. ')), public1 ? T(w.child ? 'A grown-up has to send it. If they do, anyone can read it on GitHub.' : 'Anyone can read it on GitHub.') : passes ? T('Only {who} sees your name, but this server also posts reports like this on GitHub, where anyone can read them.', { who: ownerOf(w) }) : [T('The owner can pass it on to Kakueki\'s developer, without your name. It would then be public.'), w.child && [' ', T('The owner can\'t see anything you don\'t send.')]]));
@@ -126,11 +127,13 @@ export async function reportIssue({ sheet = null, from = null, back = document.a
   function done(msg, more) { sent = true; left.text = ''; close(); tell(msg, more && [' ', more]); later(); }
   function keep() { const r = { ...build(), draft: !kind }; if (stored(box.add(r, { to, state: 'draft' }))) done(T('Saved. You can finish it in Settings > Your reports.')); }
   function openGitHub(e) {
+    if (!words) { e.preventDefault(); say(T('Just a moment…')); needWords().then(w => d.open && (w ? fill(err) : say(T('This needs a connection. Try again later.')))); return; } // nothing opens in public unchecked
     if (!fits()) return e.preventDefault(); const { url, full, paste } = link(); e.currentTarget.href = url; const a = box.add({ ...build() }, { to, state: 'open' }); if (!stored(a)) return e.preventDefault(); if (paste) copyText(full);
     setTimeout(() => posted(id, paste, () => { sent = true; left.text = ''; close(); }, inner), 60);
   }
+  let checking = false; // the word list may still be on its way
   async function submit(e) {
-    e.preventDefault(); if (!kind || sent || !fits()) return; const r = build(), b = sendBox.querySelector('.main'); b.disabled = true; fill(b, T('Sending…')); const a = box.add(r, { to }); if (!stored(a)) return paint();
+    e.preventDefault(); if (!kind || sent || checking) return; checking = true; await needWords(); checking = false; if (sent || !d.open || !fits()) return; const r = build(), b = sendBox.querySelector('.main'); b.disabled = true; fill(b, T('Sending…')); const a = box.add(r, { to }); if (!stored(a)) return paint();
     if (a.e.state === 'parent') return done(T('Saved for a grown-up. They\'ll find it in Settings > Your reports.'));
     await box.flush(); const now = box.find(id), lost = (a.lost || now?.lost) && T('There wasn\'t room for the picture.'); if (sent) return;
     if (!now || now.state === 'sent') return done(to === 'owner' ? T('Sent to {who}. Thank you!', { who: ownerOf(w) }) : T('Sent. Thank you for helping Kakueki!'), lost);
@@ -171,7 +174,7 @@ export function reportsPage(page) {
     const gitHub = e.to === 'dev' && !RELAY && ['open', 'parent', 'failed'].includes(e.state), w = who();
     return h('li', { 'data-state': e.state }, h('h3', e.title), h('p.rp-state', state(e), e.says && ` ${e.says}`, e.lost && ' Without the picture, which was too big.'), e.r.text && h('p.rp-words', e.r.text), e.reply && h('div.rp-reply', h('strong', 'The owner wrote:'), h('p', e.reply)), h('small', `${new Date(e.at || e.made).toLocaleDateString('en', { day: 'numeric', month: 'long' })}, to ${e.to === 'owner' ? 'the server\'s owner' : 'Kakueki\'s developer'}`), h('div.acts',
       e.state === 'draft' && act('Finish it', () => reportIssue({ from: e }), '.main'), e.state === 'failed' && e.why === 'rules' && act('Change it', () => reportIssue({ from: e }), '.main'), e.state === 'failed' && e.why === 'moved' && act('Choose who gets it', () => reportIssue({ from: e }), '.main'),
-      gitHub && act('Open GitHub to post it', () => parent(e, async () => { await needWords(); const { url, full, paste } = issueLink(e.r, words); if (paste) await copyText(full); box.put(e.id, { state: 'open' }); ready1(url, e.id, paste); }), '.main'),
+      gitHub && act('Open GitHub to post it', () => parent(e, async () => { if (!await needWords()) return toast('This needs a connection. Try again later.'); const { url, full, paste } = issueLink(e.r, words); if (paste) await copyText(full); box.put(e.id, { state: 'open' }); ready1(url, e.id, paste); }), '.main'),
       e.state === 'parent' && !gitHub && act('Send it', () => parent(e, async () => { const x = await box.sendNow(e.id); toast(x.state === 'sent' ? 'Sent. Thank you!' : state(x)); }), '.main'),
       e.state === 'open' && act('I posted it', () => box.put(e.id, { state: 'sent', at: Date.now() })), (e.state === 'waiting' || (e.state === 'failed' && !gitHub && !['rules', 'moved', 'norelay'].includes(e.why))) && act('Try now', async () => { const x = await box.sendNow(e.id); toast(x.state === 'sent' ? 'Sent. Thank you!' : state(x)); }),
       e.issue && h('a.btn', { href: e.issue, target: '_blank', rel: 'noopener' }, 'See it on GitHub'), act('Delete', () => { if (confirm(e.state === 'sent' ? 'Take this off your list? It stays with whoever received it.' : 'Delete this report? It hasn\'t been sent.')) box.drop(e.id); }, '.quiet')));

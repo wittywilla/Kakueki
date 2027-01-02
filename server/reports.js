@@ -23,7 +23,7 @@ export function createReports({ db, sql, Fail, conf, controls, relay = RELAY, fe
     const again = r.id && sql('SELECT id FROM reports WHERE user=? AND uid=?').get(user.id, r.id); if (again) return { ok: true, id: again.id }; // it arrived before, and the answer got lost
     if (body.picture && !r.picture) throw new Fail(413, 'That picture is too big, or isn\'t a JPEG or PNG.'); const bad = check(r.text, WORDS, { quotes: r.quotes, screen: r.place.screen }); if (bad.length) throw Object.assign(new Fail(422, 'Something in it is against the rules. Change it, then send it again.'), { more: { found: bad.map(({ why, text }) => ({ why, text })) } });
     if (sql('SELECT count(*) n FROM reports WHERE user=? AND ts>?').get(user.id, Date.now() - DAY).n >= MOST.day) throw new Fail(429, 'That\'s a lot of reports for one day. Try again tomorrow.'); if (sql('SELECT count(*) n FROM reports').get().n >= OLDEST) throw new Fail(507, 'This server has no room for more reports. Its owner can clear some.');
-    const nm = [user.name], tech = JSON.stringify(r.tech, (k, v) => (typeof v === 'string' ? hide(v, nm) : v)), place = JSON.stringify(r.place, (k, v) => (typeof v === 'string' ? hide(v, nm) : v)), pass = !old && conf().passOn && there && isTech(r.kind) && !controls.on(user.id) ? 1 : null;
+    const nm = [user.name], tech = JSON.stringify(r.tech, (k, v) => (typeof v === 'string' ? hide(v, nm) : v)), place = JSON.stringify(r.place, (k, v) => (typeof v === 'string' ? hide(v, nm) : v)), pass = !old && !r.ownerOnly && conf().passOn && there && isTech(r.kind) && !controls.on(user.id) ? 1 : null;
     const { lastInsertRowid: id } = sql("INSERT INTO reports(user,ts,kind,text,logs,status,uid,detail,place,tech,quotes,picture,grp,pass) VALUES(?,?,?,?,?,'open',?,?,?,?,?,?,?,?)").run(user.id, Date.now(), r.kind, r.text, old ? scrub(String(body.logs || '').slice(0, 8000)) : null, r.id, r.detail, place, tech, JSON.stringify(r.quotes), r.picture, old ? null : groupKey(r), pass);
     if (pass) send(Number(id)).catch(() => {}); return { ok: true, id: Number(id) };
   }
@@ -43,7 +43,7 @@ export function createReports({ db, sql, Fail, conf, controls, relay = RELAY, fe
       const issue = /^https:\/\/github\.com\/[\w.-]+\/[\w.-]+\/issues\/\d+$/.test(d.issue) ? d.issue : null; for (const x of more.all ? same(row) : [row]) sql('UPDATE reports SET issue=?, pass=NULL WHERE id=?').run(issue, x.id); return { issue };
     } finally { busy.delete(groupOf(row)); }
   }
-  const retry = async () => { if (there && conf().passOn) for (const { id } of sql('SELECT id FROM reports WHERE pass=1 ORDER BY ts LIMIT 20').all()) try { await send(id); } catch { break; } };
+  const retry = async () => { if (there && conf().passOn) for (const { id, user } of sql('SELECT id, user FROM reports WHERE pass=1 ORDER BY ts LIMIT 20').all()) { if (controls.on(user)) { sql('UPDATE reports SET pass=NULL WHERE id=?').run(id); continue; } try { await send(id); } catch { break; } } }; // controls may have been turned on since
 
   // One entry for each place and kind, with how many people said so. Newest first.
   function groups() {
