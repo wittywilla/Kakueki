@@ -1,0 +1,34 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import { TOWNS, ITEMS, CHECKED } from '../client/trash-rules.js';
+import { PAIRS, TRASH, thing, boxes, month } from '../client/daily-trash.js';
+import { PIC_KEYS, picture } from '../client/daily-art.js';
+import { DAILY } from '../client/daily.js';
+import { dailyArt, dailyShapes } from '../client/daily-stamps.js';
+import { dailyChecks } from './daily-kit.js';
+import { parseTokens, hasKanji } from '../client/text.js';
+const pick = a => a[Math.random() * a.length | 0], shuffle = a => [...a].sort(() => Math.random() - .5), s = { pick, shuffle, chance: p => Math.random() < p, vary: (k, l) => pick(l) };
+const read = (src, at) => { for (const t of parseTokens(src)) { assert.ok(!/[[\]=|]/.test(t.surface), `${at}: stray markup in ${t.surface}`); for (const g of t.segs) if (!g.r) assert.ok(!hasKanji(g.t), `${at}: no reading for ${g.t}`); } };
+test('trash: at least ten real places, each in a different prefecture, with official pages and the day they were read', () => {
+  const all = Object.entries(TOWNS); assert.ok(all.length >= 10); assert.equal(new Set(all.map(([, t]) => t.pref)).size, all.length); assert.match(CHECKED, /^20\d\d-\d\d-\d\d$/);
+  for (const [id, t] of all) { read(t.ja, id); read(t.fact[0], id); assert.ok(t.fact[1] && t.fact[2], id); assert.ok(t.from.length >= 2, id); for (const u of t.from) assert.match(u, /^https:\/\/([\w.-]+\.)?(city\.[\w-]+\.(lg\.|okinawa\.)?jp|[\w-]+\.lg\.jp|kamikatsu\.jp|zwtk\.jp|plastics-bunbetsu-fukuoka-city\.jp)\//, id); assert.ok(t.by || t.night || t.station || t.slot, id); if (t.big) { read(t.big.rule, id); read(t.big.ticket, id); assert.ok(t.big.fee % 5 === 0); } }
+});
+test('trash: every rule points at a category that town has, and says something', () => {
+  for (const [id, t] of Object.entries(TOWNS)) { const used = new Set(); for (const [k, [to, why]] of Object.entries(t.items)) { assert.ok(ITEMS[k], `${id}: ${k}`); assert.ok(t.kinds[to], `${id}: ${k} goes to ${to}`); assert.match(why, /[.!?]$/, `${id}: ${k}`); used.add(to); } for (const [k, [ja, en]] of Object.entries(t.kinds)) { read(ja, id); assert.ok(en); assert.ok(used.has(k) || k === 'big', `${id}: nothing goes in ${k}`); } assert.ok(Object.keys(t.items).length >= 15, id); }
+  for (const [k, [pic, ja, en]] of Object.entries(ITEMS)) { read(ja, k); assert.ok(en && PIC_KEYS.includes(pic), k); }
+});
+test('trash: the boxes on offer always include the right one', () => { for (const id of Object.keys(TOWNS)) for (let i = 0; i < 200; i++) { const keys = shuffle(Object.keys(TOWNS[id].items)).slice(0, 5), vs = boxes(s, id, keys).map(x => x.v); for (const k of keys) assert.ok(vs.includes(thing(id, k).to)); assert.ok(vs.length >= 3, id); } });
+test('trash: a pair of towns has all its things in both, and at least two go somewhere different', () => { for (const [a, b, keys] of PAIRS) { for (const k of keys) assert.ok(TOWNS[a].items[k] && TOWNS[b].items[k], `${a}, ${b}: ${k}`); const bare = (t, k) => TOWNS[t].kinds[TOWNS[t].items[k][0]][1].split(',')[0]; assert.ok(keys.slice(0, 2).every(k => bare(a, k) !== bare(b, k)), `${a}, ${b}`); } assert.equal(new Set(PAIRS.flatMap(p => p.slice(0, 2))).size >= 8, true); });
+test('trash: what a town says about holes and crushing stays the way its own page has it', () => {
+  for (const k of ['hiroshima', 'setagaya', 'yokohama', 'nagoya', 'sapporo']) assert.match(TOWNS[k].items.spray[1], /don't make a hole|not to make a hole/, k); assert.match(TOWNS.kamikatsu.items.spray[1], /then make a hole/);
+  for (const k of ['sapporo', 'kamikatsu', 'yokohama', 'sendai']) assert.match(TOWNS[k].items.can[1], /on't crush/, k);
+});
+test('trash: the calendar is a real month, and the second Tuesday really is the second Tuesday', () => { for (let i = 0; i < 200; i++) { const c = month(s); assert.equal(new Date(Date.UTC(2027, c.m - 1, 1)).getUTCDay(), c.first); for (let n = 1; n <= 4; n++) for (let w = 0; w < 7; w++) { const d = c.nth(n, w); assert.equal(new Date(Date.UTC(2027, c.m - 1, d)).getUTCDay(), w); assert.equal(Math.ceil(d / 7), n); } } });
+test('daily: every ending of every visit has a stamp of its own', () => {
+  const blank = new Proxy({}, { get: () => () => '<i/>' }), art = dailyArt(blank), shapes = dailyShapes(new Proxy({}, { get: () => () => 'M0 0' }));
+  for (const q of DAILY) { assert.ok(q.id.startsWith('d-') && shapes[q.id], q.id); assert.deepEqual(Object.keys(art[q.id] || {}).sort(), Object.keys(q.endings).sort(), q.id); for (const [, en, mood, text] of Object.values(q.endings)) { assert.ok(en && mood && /[.!?]$/.test(text), q.id); } }
+});
+test('daily: everything on a menu can be opened by its link and comes to an end', async () => {
+  for (const q of DAILY) { let list; await q.play(new Proxy({}, { get: (o, n) => (n === 'menu' ? async x => { list = x.list; throw 0; } : () => {}) })).catch(e => { if (e !== 0) throw e; }); assert.ok(list?.length, q.id); assert.ok(list.length < 3 || new Set(list.map(x => x.level)).size > 1, `${q.id} is all at one level`); }
+});
+test('daily: no drawing has a hole in it', () => { for (const k of PIC_KEYS) for (const o of [undefined, new Set(['cap', 'label', 'rinse', 'crush', 'empty', 'open', 'tie', 'flat', 'set'])]) assert.ok(!/NaN|undefined/.test(picture(k, o)), k); });

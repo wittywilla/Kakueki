@@ -7,8 +7,13 @@ import { mike } from './mascot.js';
 import { react as act, everyone, feeling } from './react.js';
 import { ROLE } from './cast.js';
 import { QUESTS, GOODS, TRAIN_TYPES, yen } from './quests.js';
+import { shown, counted } from './psa-topics.js';
 import { icon, frame, thing, streets, STAFF_KINDS } from './art.js';
 import { wordHelp } from './quest-words.js';
+import { playMoment } from './psa-moment.js';
+import { psaBreak } from './psa.js';
+import { dailyTools } from './daily-tools.js';
+import { DAILY_NAMES } from './daily-words.js';
 import { MANGA_WORDS } from './manga-words.js';
 import { sfx, ambience, effectsOn, setEffects } from './sound.js';
 const calm = () => matchMedia('(prefers-reduced-motion: reduce)').matches;
@@ -16,15 +21,16 @@ const wait = ms => new Promise(r => setTimeout(r, calm() ? Math.min(ms, 250) : m
 const seen = id => S.data.scenes?.[id] || {};
 const html = (cls, code) => { const el = h('div.' + cls); el.innerHTML = code; return el; }; // Only ever given our own drawings.
 const EN = { ミケ: 'Mike', 店員: 'Clerk', 店長: 'Manager', 駅員: 'Station staff', おばあさん: 'Grandmother', 子供: 'Lost child', 車掌: 'Conductor', アナウンス: 'Announcement', お巡りさん: 'Police officer', 郵便局員: 'Post office clerk', 受付: 'Reception', 先生: 'Doctor', 薬剤師: 'Pharmacist', 店主: 'Owner', 部長: 'Your boss', 佐藤: 'Satō, a coworker', 鈴木: 'Suzuki, a coworker', ハル: 'Haru, your friend', メイ: 'Mei, your friend', 隣の人: 'Your neighbour', 大家さん: 'Your landlord', 電話: 'On the phone' };
+Object.assign(EN, DAILY_NAMES);
 // Conversations and errands happen in a room. Shops have an outside, and stations have gates.
 const START = { konbini: 'konbini-out', supa: 'supa-out', station: 'station-gate' }, frameOf = where => START[where] || where + '-room';
 
 export const stampPic = (quest, key, got = true) => html('print' + (got ? '' : '.none'), stampArt(quest, key, got));
 // The animated quests' part of the stamp book. Tap a stamp to see it large, with what you did to earn it.
-export const stampTotals = () => [QUESTS.reduce((a, q) => a + Object.keys(seen(q.id)).filter(k => q.endings[k]).length, 0), QUESTS.reduce((a, q) => a + Object.keys(q.endings).length, 0)];
+export const stampTotals = () => [counted(QUESTS).reduce((a, q) => a + Object.keys(seen(q.id)).filter(k => q.endings[k]).length, 0), counted(QUESTS).reduce((a, q) => a + Object.keys(q.endings).length, 0)];
 const showStamp = (q, k) => { const [ja, en, , text] = q.endings[k]; sheet(en, h('div.bigstamp', stampPic(q.id, k)), h('p.stampname', { lang: 'ja' }, ja), h('p', h('strong', 'How you earned it: '), howEarned(q.id, k) + '.'), h('p.muted', text), h('a.btn.main.wide', { href: '#/play/' + q.id }, 'Play this quest')); };
-export const stampBook = () => QUESTS.map(q => { const got = seen(q.id), keys = Object.keys(q.endings); return h('section.stampset', h('h2', q.en, ' ', h('small', `${keys.filter(k => got[k]).length} of ${keys.length}`)), h('ul.stamps', keys.map(k => h('li', got[k] ? h('button.stamp.got', { onclick: () => showStamp(q, k), 'aria-label': `${q.endings[k][1]}. ${howEarned(q.id, k)}.` }, stampPic(q.id, k), h('b', { lang: 'ja' }, q.endings[k][0]), h('span', q.endings[k][1])) : h('div.stamp', stampPic(q.id, k, false), h('span', 'Not found yet')))))); });
-export const questTiles = () => QUESTS.map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: q.page || '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
+export const stampBook = () => QUESTS.filter(shown).map(q => { const got = seen(q.id), keys = Object.keys(q.endings); return h('section.stampset', h('h2', q.en, ' ', h('small', `${keys.filter(k => got[k]).length} of ${keys.length}`)), h('ul.stamps', keys.map(k => h('li', got[k] ? h('button.stamp.got', { onclick: () => showStamp(q, k), 'aria-label': `${q.endings[k][1]}. ${howEarned(q.id, k)}.` }, stampPic(q.id, k), h('b', { lang: 'ja' }, q.endings[k][0]), h('span', q.endings[k][1])) : h('div.stamp', stampPic(q.id, k, false), h('span', 'Not found yet')))))); });
+export const questTiles = () => QUESTS.filter(shown).map(q => { const n = Object.keys(seen(q.id)).length, all = Object.keys(q.endings).length; return h('a.tile.scene-tile', { href: q.page || '#/play/' + q.id }, h('span.roundel', { lang: 'ja', 'aria-hidden': 'true' }, q.icon), h('span', h('strong', { lang: 'ja' }, plain(q.title)), h('span', q.en), h('small', n ? `You've found ${n} of ${all} stamps` : `${all} stamps to find`))); });
 
 // Deals from a shuffled pack that's remembered on this device, so every version turns up before one comes round again.
 function deal(key, list) {
@@ -38,7 +44,7 @@ const PAY = [['cash', '現金[げんきん] で 。', 'Cash'], ['ic', 'IC カー
 const COINS = [1000, 500, 100, 50, 10, 5];
 
 export function playQuest(id, theme) {
-  const q = QUESTS.find(x => x.id === id); if (!q) return void go('#/library/quests'); if (q.page) return void go(q.page); // some have a page of their own
+  const q = QUESTS.find(x => x.id === id); if (!q || !shown(q)) return void go('#/library/quests'); if (q.page) return void go(q.page); // some have a page of their own
   const g = arena(q.en, '#/library/quests'), stop = () => ambience(null); g.off(stop);
   // Repeat trips give less help: words light up, then only the line, then nothing, and choices lose their English.
   const trips = Object.values(seen(id)).reduce((a, b) => a + b, 0), mode = helpAt(trips, 6), regular = trips >= 4;
@@ -112,6 +118,8 @@ export function playQuest(id, theme) {
         arrive: async () => { ambience('platform'); show('station-arrive', 'going'); sfx('doors'); mood('cheer'); await wait(900); },
       }; await A[name](); return live();
     },
+    // A small trash moment from litter-moments.js, now and then. It isn't scored, and it can be skipped.
+    async trash(id) { set.dataset.talk = 'mike'; await playMoment(id, { panel, foot: g.foot, live, mood, en: () => en }); set.dataset.talk = ''; return live(); },
     going: name => { view.dest = view.stop = plain(name); },
     async brief(text, npc) { view.npc = npc; show(frameOf(where)); mood('think'); set.dataset.talk = ''; fill(panel, h('p.kicker', 'Your situation'), h('p.brief', text)); await next('I\'m ready'); return live(); },
     // Buttons with one right answer. A miss is crossed out and explained, and you go on until you find it. Gives back whether the first try was right.
@@ -240,6 +248,7 @@ export function playQuest(id, theme) {
       fill(panel, h('p.cue', `Platform ${got.track}, the ${got.time}.`), h('p.sentence', J(`${got.track}番線[ばんせん]=:platform number で 待[ま]ちます=待つ 。`))); voice(`${got.track}番線で待ちます。`); await next(); return live(got.track);
     },
   };
+  Object.assign(s, dailyTools({ s, g, set, panel, view, show, live, next, wait, judge, react, tell, voice, J, talking, mood, html, mode, english: () => en, count: ok => { if (ok) right++; else asked++; } }));
   const fly = (from, to, k) => { if (calm() || !from?.animate) return; const a = from.getBoundingClientRect(), b = to.getBoundingClientRect(), el = html('flying', icon(k)); el.style.cssText = `left:${a.left + a.width / 2 - 24}px;top:${a.top + 8}px`; document.body.append(el); el.animate([{ transform: 'none' }, { transform: `translate(${(b.left - a.left) / 2}px,${(b.top - a.top) / 2 - 60}px) scale(1.15)`, offset: .45 }, { transform: `translate(${b.left + b.width / 2 - a.left - a.width / 2}px,${b.top - a.top}px) scale(.5)` }], { duration: 460, easing: 'ease-in' }).onfinish = () => el.remove(); };
   const fxBtn = h('button.btn.quiet', { 'aria-pressed': String(effectsOn()), onclick: e => { if (muted()) return toast('Sound is off for the whole app. You can turn it on in Settings.'); const on = !effectsOn(); setEffects(on); e.currentTarget.setAttribute('aria-pressed', String(on)); if (on) { sfx('tap'); toast('Sound effects on.'); } else toast('Sound effects off.'); } }, 'Effects');
   const enBtn = h('button.btn.quiet', { 'aria-pressed': 'false', onclick: e => { en = !en; e.currentTarget.setAttribute('aria-pressed', String(en)); panel.querySelectorAll('.tr:not(.keep)').forEach(x => { x.hidden = !en || (panel.dataset.hide === '1'); }); } }, 'English');
@@ -256,7 +265,7 @@ export function playQuest(id, theme) {
     S.data.scenes = { ...S.data.scenes, [id]: { ...seen(id), [end]: (seen(id)[end] || 0) + 1 } };
     try { const r = await api('scenes', { id, ending: end, day: dayId() }); S.data.scenes = r.scenes; S.data.wallet = r.wallet; } catch { unsaved(); }
     const got = seen(id), fresh = [...words.values()].filter(v => !known(v.id) && !card(v.id)).slice(0, 10);
-    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`),
+    fill(document.getElementById('app'), h('main.page.finish.ending', h('div.stamped', mike(face, 130), h('div.slam', stampPic(id, end))), h('p.kicker', first ? 'New stamp!' : 'You have this stamp already'), h('h1', { lang: 'ja' }, title), h('p.lead', sub), h('p', h('strong', 'How you earned it: '), howEarned(id, end) + '.'), h('p', text), asked > 0 && h('p.muted', `You got ${right} of ${asked} spot on.`), psaBreak(where === 'station' ? 'station' : 'street'),
       h('div.stack', h('button.btn.main.wide', { onclick: () => playQuest(id, theme) }, 'Go again'), fresh.length > 0 && h('button.btn.wide', { onclick: e => { record(fresh.map(v => ({ item: v.id, skill: 'recognise', rating: 1, source: 'story' }))); e.currentTarget.replaceWith(h('p.muted', `${fresh.length} words added to your reviews.`)); } }, `Add ${fresh.length} new word${fresh.length === 1 ? '' : 's'} to my reviews`), h('a.btn.wide', { href: '#/library/quests' }, 'Back to side quests')),
       h('section', h('h2', `Stamps: ${Object.keys(got).length} of ${Object.keys(q.endings).length}`), h('ul.endings', Object.entries(q.endings).map(([k, v]) => h('li', { class: got[k] ? 'got' : '' }, stampPic(id, k, !!got[k]), got[k] ? [h('strong', { lang: 'ja' }, v[0]), h('small', v[1])] : [h('strong', '？？？'), h('small', 'Not found yet')])))))); scrollTo(0, 0);
   }

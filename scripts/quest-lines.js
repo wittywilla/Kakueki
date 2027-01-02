@@ -1,3 +1,4 @@
+import { dailyPlayer } from './daily-player.js';
 // Every line the trips can say, by playing each one many times with an imaginary visitor who answers at random. Used here and by the website's recorder.
 export async function questLines({ QUESTS, FARES, GOODS, ROLE, put, marked: mark, rounds = 6000 }) {
   // The same lines come up again and again. Each only needs working out once.
@@ -5,6 +6,7 @@ export async function questLines({ QUESTS, FARES, GOODS, ROLE, put, marked: mark
   const rnd = a => a[Math.random() * a.length | 0], bills = new Map(), by = w => ROLE[w];
   const bill = (w, n) => { if (!bills.has(w)) bills.set(w, new Set()); bills.get(w).add(n); };
   const player = () => ({
+    ...dailyPlayer({ line: (t, w) => marked(t, by(w)) }),
     pick: rnd, shuffle: a => [...a].sort(() => Math.random() - .5), chance: p => Math.random() < p, vary: (k, l) => rnd(l), say: async (w, t) => marked(t, by(w)),
     choose: async (p, os) => { for (const o of os) if (/[ぁ-ヶ]/.test(o.jp)) marked(o.jp); return rnd(os).v; },
     blank: async (p, t, os, a) => { marked(t.replace('＿＿', a)); return Math.random() < .5; },
