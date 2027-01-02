@@ -24,6 +24,7 @@ haru offL by=run
 mike plain
 * wait .6
 ミケ> 一[いち] 。 | One.
+* sound wood-tap
 [gate wide time=dawn cut=wipe] The next morning. Haru comes in, looks at the gate, and runs away again.
 mike 262 plain
 haru 120 plain hold=stampbook,r from=left by=walk in=1.6
@@ -33,12 +34,15 @@ haru shock
 * wait .5
 haru offL by=run
 ミケ> 二[に] 。 | Two.
+* sound wood-tap
 [gate wide time=dawn cut=wipe] The morning after that. Haru looks round the edge of the picture, and is gone.
 mike 262 plain
 haru 40 sweat hold=stampbook,r from=left by=slide in=.7
+* sound pop
 * wait .8
 haru offL by=slide in=.4
 ミケ> 三[さん] 。 | Three.
+* sound wood-tap
 % 駅[えき] の 本[ほん] | A Book of Stations
 [gate mid cut=wipe] One more morning. Haru stands by the gate with the book. Mike walks up.
 haru 92 sad hold=stampbook,r
@@ -61,6 +65,7 @@ mike 222 happy hold=stampbook,both,55,90 g=208
 ミケ> ありがとう 。 | Thank you.
 ハル> えっ ！ | Huh?!
 mike offR by=run
+* sound tap
 haru offR by=run
 % 電車[でんしゃ] です | It's the Train
 [station wide] The platform. A train stands with its doors open. Mike sits inside it, next to the book.
@@ -69,6 +74,7 @@ haru offR by=run
 + stampbook 252 156 60 turn=90 back
 mike 224 happy g=152 k=.9
 haru 95 sweat from=left by=run
+* sound melody
 ?> ミケ | 電車[でんしゃ] です 。 どうぞ ！ | It's the train. After you! | ハル
 - right | ありがとう ！ | Thank you!
 - near | おはよう ！ | Good morning! | はい 、 おはよう 。 どうぞ 。 | Yes, good morning. After you.
@@ -83,10 +89,12 @@ haru 130 plain
 ハル> 一[いち] 、 二[に] … | One, two...
 haru 196 love up,up pose=jump by=hop in=.7
 ハル> 三[さん] ！ | Three!
+* sound sparkle
 &= oops | 四[よん] | Four | さようなら is "goodbye", and いいえ is "no". Mike took Haru at their word. はい is "yes", and ありがとう is "thank you".
 ^ 「 さようなら 」 は 、 帰[かえ]る とき の 言葉[ことば] です 。 ミケ は 待[ま]ちました よ 。
 [station wide] The doors are shut. The train hasn't moved, and Haru is still on the platform.
 + trainshut 232 160 100 back
+* sound doors
 haru 95 shock
 * wait 1
 ハル> 本[ほん] … | My book...
@@ -104,6 +112,7 @@ mike happy
 [carriage wide cut=iris] Inside the train. Haru has the book back, and Mike is sitting beside them.
 * noise train
 haru 120 love hold=stampbook,both
+* sound cabin-ding
 mike 226 happy
 ハル> おはよう 、 電車[でんしゃ] ！ | Good morning, train!
 * react haru laugh
@@ -113,6 +122,7 @@ mike 226 happy
 &= next | スタンプ の 本[ほん] | The Stamp Book
 [carriage mid] Haru opens the book. Mike tucks both paws away and starts to sweat.
 haru 100 puzzled hold=openbook,both
+* sound page-turn
 mike 236 sweat
 ハル> ミケ さん … | Mike...
 ミケ> はい ？ | Yes?

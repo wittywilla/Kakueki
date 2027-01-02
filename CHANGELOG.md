@@ -2,7 +2,7 @@
 
 ## Next
 
-- **A much bigger cast for the stories:** 40 new people and 10 new animals, and a way to build more in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
+- **A much bigger cast for the stories:** 40 new people, 10 new animals, a small household robot and a talking sneaker, and a way to build more people and animals in a story's script, with all kinds of hair, skin, ages and bodies, glasses, hearing aids, canes, wheelchairs and headscarves. There are 18 new voices too. [People for stories](docs/PEOPLE.md).
 - In side quests you pay with a story card that holds pretend yen. Your own card and points are never used.
 - The daily places have six levels, from new to Japanese to N1, each with its own last question, and a Japanese-only switch.
 - Trash day follows Fukuoka's new plastic rule from February 1, 2027. Nobody buys alcohol at the konbini any more, and staff never promise that food is safe for an allergy.

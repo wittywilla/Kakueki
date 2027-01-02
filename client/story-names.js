@@ -3,7 +3,7 @@
 const w = s => s.trim().split(/\s+/);
 export const LEVELS = w('NEW N5 N4 N3 N2 N1');
 import { PEOPLE, ANIMALS, NEW_WEAR, NEW_HATS } from './anime-people.js';
-export const FIGURES = w('haru mei mike ken gran jii kid clerk boss mimi kumada penda ponkotsu maimai').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
+export const FIGURES = w('haru mei mike ken gran jii kid clerk boss mimi kumada penda ponkotsu maimai shoe').concat(Object.keys(PEOPLE), Object.keys(ANIMALS));
 export const MOODS = w('happy eat proud shock angry sad sweat dizzy smug sleepy puzzled plain cry laugh love tired yawn cream');
 export const POSES = w('stand walk run crouch sit seiza bow jump floor dogeza kneel ride fly fall lie bed loaf curl stretch');
 export const ARMS = w('down hip up wave out hold front cam ear cheek chin head belly back point reach mouth bite pat stop umb low keys cross pray shrug type up-l up-r hold-l hold-r glass-l glass-r glass');
@@ -12,10 +12,10 @@ export const VIEWS = w('wide mid close');
 export const BACKGROUNDS = w('room nightroom kitchen office cafe shop station carriage gate street park class library museum clinic stage lift liftopen shrine onsen beach mountain night nightsea snow rain rainy window pane tone focus flash shock speed tabletop platform lostoffice corridor oldline oldlineopen oldcarriage cab lake paving nightfield');
 export const TIMES = w('day dawn evening night'), WEATHER = w('none rain snow petals wind'), CUTS = w('cut fade wipe iris');
 // Sounds made from recordings in the shared sound library. Loops play in the background, with * noise.
-export const RECORDED = w('door-slide door-open door-close knock footsteps running train-pass train-brake thunder phone-buzz phone-ring keyboard paper page-turn stamp-thud dishes pour kettle cloth umbrella-open splash clock-tick camera-shutter whoosh pop boing slide-up slide-down drum-roll rimshot sad-sting record-scratch sparkle thump crash robot-beep applause laugh cat-meow heartbeat');
-export const LOOPS = w('rain heavy-rain birds wind waves train-ride crickets cicadas crowd office cafe');
+export const RECORDED = w('door-slide door-open door-close knock footsteps running train-pass train-brake thunder phone-buzz phone-ring keyboard paper page-turn stamp-thud dishes pour kettle cloth umbrella-open splash clock-tick camera-shutter whoosh pop boing slide-up slide-down drum-roll rimshot sad-sting record-scratch sparkle thump crash robot-beep applause laugh cat-meow heartbeat snap pick-up put-down write stamp-gold points plastic-bag coin-drop machine-button vending coffee-machine printer lift-ding register scan receipt door-auto doorbell keys clock-strike switch-on switch-off slurp munch fry water-tap water-drops bath-bucket school-bell crossing crosswalk temple-bell shrine-bell clap-twice offering taiko festival-flute fireworks wind-chime bamboo bike-bell car-pass plane cabin-ding ferry-horn train-toy char-hello char-happy char-surprised char-puzzled char-giggle char-aww char-sleepy char-nod purr box label-peel spin rattle whistle clack wood-tap squeak cricket koto shamisen flute music-box ding');
+export const LOOPS = w('rain heavy-rain birds wind waves train-ride crickets cicadas crowd office cafe stream kitchen festival bus-ride cabin');
 export const SOUNDS = w('door doors beep drop lift coin till tap already good jingle oops leave arrive melody steam sale snooze win near miss pick place pair pass arrived terminus').concat(RECORDED);
-export const NOISES = w('none konbini supa platform train evening').concat(LOOPS);
+export const NOISES = w('none konbini supa platform train evening home hall reading motor').concat(LOOPS);
 export const CAMERA = w('in out left right up down home shake');
 export const WAYS = w('walk run hop slide'), PATHS = w('slide arc drop');
 export const HOW = w('talk think shout whisper off phone write');
