@@ -1,0 +1,1119 @@
+{
+ "about": "Examples for server/PROGRESS-FILE.md. Every server must get exactly these results. The course: a, b and c are words, か is a kana, st is a story, q can end as won or lost. Stops: s1 on the line N5 has a and b, s2 on KANA has か. \"file\" is put over an empty demo file saved at 2027-01-09T10:00:00.000Z. \"refused\" is the code of the error.",
+ "examples": [
+  {
+   "name": "new words are added as they are, and a stop can be finished",
+   "now": 1799582400000,
+   "mine": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 9,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 4,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "file": {
+    "cards": [
+     {
+      "item": "b",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "b",
+      "skill": "produce",
+      "s": 3,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 1,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "b",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      },
+      {
+       "item": "b",
+       "skill": "produce",
+       "s": 3,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 1,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {},
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 1,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 1
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "a time in the future becomes now, and a wait can only be as long as the memory explains",
+   "now": 1799582400000,
+   "mine": {},
+   "file": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1800014400000,
+      "due": 1800360000000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "b",
+      "skill": "recognise",
+      "s": 10,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 2577182400000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "c",
+      "skill": "recognise",
+      "s": 100,
+      "d": 5,
+      "last": 1799496000000.4,
+      "due": 1799150400000,
+      "reps": 9,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799582400000,
+       "due": 1799928000000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      },
+      {
+       "item": "b",
+       "skill": "recognise",
+       "s": 10,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1810296000000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      },
+      {
+       "item": "c",
+       "skill": "recognise",
+       "s": 100,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799496000000,
+       "reps": 9,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {},
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 3,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 1
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "real answers replace a guess, more and stronger answers win, and anything else stays",
+   "now": 1799582400000,
+   "mine": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 20,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 1,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "b",
+      "skill": "recognise",
+      "s": 9,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 4,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "c",
+      "skill": "recognise",
+      "s": 9,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 4,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "file": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 4,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 3,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "b",
+      "skill": "recognise",
+      "s": 12,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 5,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "c",
+      "skill": "recognise",
+      "s": 8,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 30,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 4,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 3,
+       "lapses": 0,
+       "rating": 3
+      },
+      {
+       "item": "b",
+       "skill": "recognise",
+       "s": 12,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 5,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {},
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 2,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 1,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 1,
+      "after": 1
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "a guess never replaces an answer",
+   "now": 1799582400000,
+   "mine": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 3,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 1,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "b",
+      "skill": "recognise",
+      "s": 20,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 1,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "file": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 20,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 1,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "b",
+      "skill": "recognise",
+      "s": 60,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 1,
+      "lapses": 0,
+      "rating": 3
+     }
+    ]
+   },
+   "out": {
+    "put": {
+     "cards": [],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {},
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 2,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 1,
+      "after": 1
+     },
+     "changes": false
+    }
+   }
+  },
+  {
+   "name": "writing goes up and never down, stories are only added, and all of it is marked",
+   "now": 1799582400000,
+   "mine": {
+    "writing": [
+     {
+      "item": "か",
+      "stage": 1,
+      "clean": 2,
+      "tries": 30,
+      "ts": 1799582399995
+     }
+    ],
+    "scenes": [
+     {
+      "id": "q",
+      "ending": "won",
+      "times": 2,
+      "last": 7
+     }
+    ]
+   },
+   "file": {
+    "writing": [
+     {
+      "item": "か",
+      "stage": 3,
+      "clean": 0,
+      "tries": 8,
+      "ts": 1799582400050
+     }
+    ],
+    "journeys": [
+     {
+      "id": "st",
+      "best": 9,
+      "total": 5,
+      "times": 2,
+      "last": 1799582399997
+     }
+    ],
+    "scenes": {
+     "q": {
+      "won": 9,
+      "lost": 1
+     }
+    }
+   },
+   "out": {
+    "put": {
+     "cards": [],
+     "writing": [
+      {
+       "item": "か",
+       "stage": 3,
+       "clean": 0,
+       "tries": 30,
+       "ts": 1799582400000
+      }
+     ],
+     "journeys": [
+      {
+       "id": "st",
+       "best": 5,
+       "total": 5,
+       "times": 2,
+       "last": 1799582399997
+      }
+     ],
+     "scenes": [
+      {
+       "id": "q",
+       "ending": "lost",
+       "times": 1,
+       "last": 1799582400000
+      }
+     ]
+    },
+    "settings": {},
+    "marks": [
+     "w:か",
+     "j:st",
+     "s:q:lost"
+    ],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 0,
+      "writing": 0,
+      "stories": 1
+     },
+     "better": {
+      "words": 0,
+      "writing": 1,
+      "stories": 1
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "things this course doesn't have are counted and left, and renamed things get their new names",
+   "now": 1799582400000,
+   "moves": [
+    [
+     "old",
+     "a"
+    ],
+    [
+     "j:before",
+     "j:st"
+    ],
+    [
+     "s:was",
+     "s:q"
+    ],
+    [
+     "gone",
+     "-"
+    ]
+   ],
+   "mine": {},
+   "file": {
+    "cards": [
+     {
+      "item": "old",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "gone",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     },
+     {
+      "item": "<b>",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     }
+    ],
+    "writing": [
+     {
+      "item": "a",
+      "stage": 1,
+      "clean": 0,
+      "tries": 1,
+      "ts": 1799582400000
+     }
+    ],
+    "journeys": [
+     {
+      "id": "before",
+      "best": 1,
+      "total": 2,
+      "times": 1,
+      "last": 1799582400000
+     },
+     {
+      "id": "x",
+      "best": 1,
+      "total": 2,
+      "times": 1,
+      "last": 1799582400000
+     }
+    ],
+    "scenes": {
+     "was": {
+      "won": 1
+     },
+     "q": {
+      "drawn": 1
+     }
+    }
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [
+      {
+       "id": "st",
+       "best": 1,
+       "total": 2,
+       "times": 1,
+       "last": 1799582400000
+      }
+     ],
+     "scenes": [
+      {
+       "id": "q",
+       "ending": "won",
+       "times": 1,
+       "last": 1799582400000
+      }
+     ]
+    },
+    "settings": {},
+    "marks": [
+     "j:st",
+     "s:q:won"
+    ],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 1,
+      "writing": 0,
+      "stories": 2
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 2,
+      "writing": 1,
+      "stories": 2,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "settings only fill gaps, and only with values that exist here",
+   "now": 1799582400000,
+   "mine": {
+    "settings": {
+     "level": "N3",
+     "course": 9
+    }
+   },
+   "file": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     }
+    ],
+    "settings": {
+     "level": "N5",
+     "line": "N5",
+     "start": "s1",
+     "furigana": "always",
+     "romaji": "yes",
+     "theme": "dark",
+     "hat": "crown"
+    }
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {
+     "line": "N5",
+     "furigana": "always"
+    },
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 1,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "the place to start is an item in a stop, under its new name if it has one",
+   "now": 1799582400000,
+   "moves": [
+    [
+     "old",
+     "b"
+    ]
+   ],
+   "mine": {},
+   "file": {
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     }
+    ],
+    "settings": {
+     "start": "old"
+    }
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {
+     "start": "b"
+    },
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 1,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "answers, tests and the wallet are counted and never read",
+   "now": 1799582400000,
+   "mine": {},
+   "file": {
+    "from": "elsewhere",
+    "exported": "soon",
+    "cards": [
+     {
+      "item": "a",
+      "skill": "recognise",
+      "s": 5,
+      "d": 5,
+      "last": 1799496000000,
+      "due": 1799668800000,
+      "reps": 2,
+      "lapses": 0,
+      "rating": 3
+     }
+    ],
+    "reviews": [
+     1,
+     {}
+    ],
+    "exams": [
+     "x"
+    ],
+    "wallet": [
+     {
+      "key": "tap:2027-01-01",
+      "amount": 1000000000
+     }
+    ]
+   },
+   "out": {
+    "put": {
+     "cards": [
+      {
+       "item": "a",
+       "skill": "recognise",
+       "s": 5,
+       "d": 5,
+       "last": 1799496000000,
+       "due": 1799668800000,
+       "reps": 2,
+       "lapses": 0,
+       "rating": 3
+      }
+     ],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {},
+    "marks": [],
+    "summary": {
+     "from": "kakueki",
+     "exported": null,
+     "new": {
+      "words": 1,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 2,
+      "tests": 1,
+      "shop": true
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": true
+    }
+   }
+  },
+  {
+   "name": "an empty file changes nothing, settings included",
+   "now": 1799582400000,
+   "mine": {},
+   "file": {
+    "settings": {
+     "level": "N5"
+    }
+   },
+   "out": {
+    "put": {
+     "cards": [],
+     "writing": [],
+     "journeys": [],
+     "scenes": []
+    },
+    "settings": {},
+    "marks": [],
+    "summary": {
+     "from": "demo",
+     "exported": "2027-01-09T10:00:00.000Z",
+     "new": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "better": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "same": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0
+     },
+     "left": {
+      "words": 0,
+      "writing": 0,
+      "stories": 0,
+      "answers": 0,
+      "tests": 0,
+      "shop": false
+     },
+     "stops": {
+      "before": 0,
+      "after": 0
+     },
+     "changes": false
+    }
+   }
+  },
+  {
+   "name": "not JSON",
+   "refused": "other",
+   "text": "hello"
+  },
+  {
+   "name": "someone else's JSON",
+   "refused": "other",
+   "text": "{\"app\":\"Other\"}"
+  },
+  {
+   "name": "cut short",
+   "refused": "damaged",
+   "text": "{\"app\":\"Kakueki\",\"format\":1,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{},\"cards\":[],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":["
+  },
+  {
+   "name": "a newer format",
+   "refused": "newer",
+   "text": "{\"app\":\"Kakueki\",\"format\":2,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{},\"cards\":[],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":[]}"
+  },
+  {
+   "name": "a strength no memory has",
+   "refused": "damaged",
+   "text": "{\"app\":\"Kakueki\",\"format\":1,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{},\"cards\":[{\"item\":\"a\",\"skill\":\"recognise\",\"s\":40000,\"d\":5,\"last\":1799496000000,\"due\":1799668800000,\"reps\":2,\"lapses\":0,\"rating\":3}],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":[]}"
+  },
+  {
+   "name": "more slips than answers",
+   "refused": "damaged",
+   "text": "{\"app\":\"Kakueki\",\"format\":1,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{},\"cards\":[{\"item\":\"a\",\"skill\":\"recognise\",\"s\":5,\"d\":5,\"last\":1799496000000,\"due\":1799668800000,\"reps\":2,\"lapses\":3,\"rating\":3}],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":[]}"
+  },
+  {
+   "name": "never answered",
+   "refused": "damaged",
+   "text": "{\"app\":\"Kakueki\",\"format\":1,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{},\"cards\":[{\"item\":\"a\",\"skill\":\"recognise\",\"s\":5,\"d\":5,\"last\":1799496000000,\"due\":1799668800000,\"reps\":0,\"lapses\":0,\"rating\":3}],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":[]}"
+  },
+  {
+   "name": "the same card twice",
+   "refused": "damaged",
+   "text": "{\"app\":\"Kakueki\",\"format\":1,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{},\"cards\":[{\"item\":\"a\",\"skill\":\"recognise\",\"s\":5,\"d\":5,\"last\":1799496000000,\"due\":1799668800000,\"reps\":2,\"lapses\":0,\"rating\":3},{\"item\":\"a\",\"skill\":\"recognise\",\"s\":6,\"d\":5,\"last\":1799496000000,\"due\":1799668800000,\"reps\":2,\"lapses\":0,\"rating\":3}],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":[]}"
+  },
+  {
+   "name": "thirteen levels deep",
+   "refused": "damaged",
+   "text": "{\"app\":\"Kakueki\",\"format\":1,\"from\":\"demo\",\"exported\":\"2027-01-09T10:00:00.000Z\",\"settings\":{\"x\":[[[[[[[[[[[]]]]]]]]]]]},\"cards\":[],\"reviews\":[],\"journeys\":[],\"exams\":[],\"scenes\":{},\"writing\":[],\"wallet\":[]}"
+  }
+ ]
+}
