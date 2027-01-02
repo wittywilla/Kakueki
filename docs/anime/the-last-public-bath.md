@@ -25,6 +25,8 @@ N2, step 12. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** Public baths usually open at three or four in the afternoon. · 番台 is the high desk where you pay. · The men's side and the women's side share one wall, which stops short of the ceiling, and people do talk over it. · Shoe lockers have wooden keys: if the key's gone, somebody's shoes are inside. · We never see anybody in the bath, only steam and voices. · Nagi and Kofi are "they", Yuge and Madoka are "she", Tomizawa is "he".
 
+**From episode 2:** Madoka turned her tag over, turned down the day job, and came back with Genzō and Fumi. Her tag has been turned back. · She leaves a fruit milk at the boiler room every night. · The bottle came back with a pink flower in it, from Yamane.
+
 **Level:** people say the opposite of what they mean, and change the subject. From N2: 〜わけではない, 〜ないではいられない, 〜っこない, 〜からといって, 〜つつある, 〜ものの.
 
 **Episodes:** 1 A Notice · 2 The Taxi in the Afternoon · 3 The Roof · 4 What Kofi Thought · 5 No Hot Water · 6 An Interview in the City · 7 The Seventh Tag · 8 Enough

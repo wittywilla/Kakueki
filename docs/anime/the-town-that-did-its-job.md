@@ -25,7 +25,7 @@ Kuze looks after contracts at the town hall. The bus leaves on the dot, with som
 
 **Shape:** Season 1 (1 to 7). 1 the first day. 2 to 5, one person's job each, and what it was really made of. 6 who sent the envelopes. 7 the new last line.
 
-**Facts:** The town is Minase. It has one bus, one library and one crossing guard. · The first day is a Monday in June. · The bus leaves at 8:20, 12:20 and 16:20. The crossing guard works from 7:30 to 8:15. The library closes at 17:00. · The copies were in the mailboxes the day before, a Sunday, so they weren't sent by post. · Every contract is different: Hamano's is `xn2contract`, Tachikawa's `xn2contractl` (9:00 to 17:00, lending books), the mayor's `xn2contractm`. · Lunch at the town hall and the library starts at 12:00. · The line was taken out in April. · Kuze and Ogawa's dog are "they" and "it". The mayor and Ogawa are "he". Hoshino, Hamano and Tachikawa are "she". · Nobody does anything unsafe: Hamano always finishes the crossing.
+**Facts:** The town is Minase. It has one bus, one library and one crossing guard. · The first day is a Monday in June. · The bus leaves at 8:20, 12:20 and 16:20. The crossing guard works from 7:30 to 8:15. The library closes at 17:00. · The copies arrived on the Friday before, with no sender's name. · Every contract is different: Hamano's is `xn2contract`, Tachikawa's `xn2contractl` (9:00 to 17:00, lending books), the mayor's `xn2contractm`. · Lunch at the town hall and the library starts at 12:00. · The line was taken out in April. · Kuze and Ogawa's dog are "they" and "it". The mayor and Ogawa are "he". Hoshino, Hamano and Tachikawa are "she". · Nobody does anything unsafe: Hamano always finishes the crossing.
 
 **Voices:** Kuze A · the mayor C · Hoshino D · Hamano G · Tachikawa W · Ogawa J.
 
@@ -37,6 +37,8 @@ Kuze looks after contracts at the town hall. The bus leaves on the dot, with som
 @ person hamano hair=pixie,white skin=3 looks=feminine age=older top=blouse,pink legs=pants,gray shoes=white
 @ person ogawa hair=bald,gray skin=4 looks=masculine age=older top=jacket,olive,white legs=pants,brown shoes=charcoal
 ```
+
+**From episode 2:** Kuze crossed out その他、必要な業務 in April for everybody, themselves included, and called what people did 余計. · The mayor used that line for weeding on Sundays and for night phone calls. · The list of what was in "other" has 42 lines. Number 43, 自分を責めないこと, is in green on the back: Tachikawa wrote it when she copied the list. Nobody knows that until episode 6. · Hoshino's contract is `xn2contractbus` (from 8:00, driving the town's bus). · Hamano knows 63 children by name. · The mayor's loudspeaker joke has been used twice, and shouldn't come back. · The dog turns up in every episode.
 
 **Level:** natural speed, and close to N1. What people say isn't what they mean. From N2: 〜ざるを得ない, 〜にすぎない, 〜限り, 〜にもかかわらず, 〜からといって, 〜たところで, 〜ようがない, 〜に越したことはない, 〜てからというもの, 〜次第, 〜わけではない.
 

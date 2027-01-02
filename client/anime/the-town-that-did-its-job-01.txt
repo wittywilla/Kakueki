@@ -253,7 +253,8 @@ kuze 232 sweat
 [office mid] The mayor stands at a microphone, stiff as a post. Kuze nods at him.
 * clock 16:59
 * noise none
-mayor 92 sweat down,hold hold=mic,r
++ xn2micstand 140 200 88
+mayor 92 sweat
 kuze 248 happy
 * wait .6
 町長> えー 、 町民[ちょうみん] の みなさん 。 その 、 いつも 、 本当[ほんとう] に 、 ありが | {えー Er}, {みなさん everybody} {町民 in the town}. {その Um}, {いつも always}, {本当 really}, {ありが tha}

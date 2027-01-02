@@ -26,9 +26,11 @@ N2, step 18. **This page gives away the ending.** The rules are in [ANIME.md](..
 
 **Facts:** Many real stations have a piano that anybody may play, usually with a time limit. · The tune is our own, and it's recorded as three sounds: the tune, its last two notes, and one single note. · Rin, Noa and Mrs. Fujishiro are "she", Misaki is "he", Yūki is "they".
 
+**From episode 2:** Noa played the last two notes, and nothing else: the rule said "don't play to the end", so she played only the end. She didn't know that there was a beginning. · Her mother cleans the station on Friday nights after the last train, and Noa was meant to be asleep on the office sofa. Yūki makes her promise to tell her mother. · Mrs. Fujishiro is Noa's grandmother. She's well, loud, and has a bad knee: it was only the stairs. Rin and Misaki know this now. They don't know where she lives, and Noa says that they can come "after the five". · The list (`xn2fivelist`), in her handwriting: one, the child who runs for the train (Rin); two, the one who watches the trains go (Misaki); three, somebody with a good ear; four, somebody who can't read music; five, one finger (the stationmaster, who says nothing). If Yūki says 「まだ弾けない」, Noa counts a sixth.
+
 **Level:** natural speed, and more silence than speech. From N2: 〜たきり, 〜まま, 〜うちに, 〜かけ, 〜ものだ, 〜ずにはいられない, 〜といえば.
 
-**Episodes:** 1 One More Note · 2 The Small Stool · 3 By Ear · 4 Somebody Who Can't Read Music · 5 The Notebook · 6 The Next Town · 7 The Piano Is to Be Moved · 8 See You Tomorrow
+**Episodes:** 1 One More Note · 2 The Low Stool · 3 By Ear · 4 Somebody Who Can't Read Music · 5 The Notebook · 6 The Next Town · 7 The Piano Is to Be Moved · 8 See You Tomorrow
 
 **Voices:** Yūki A, Rin W, Noa F (ready-made: noa), The stationmaster R (ready-made: goro), Misaki K.
 

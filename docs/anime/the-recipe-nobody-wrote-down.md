@@ -27,6 +27,8 @@ N2, step 8. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **Facts:** 名残 is the trace of something that's gone: the end of a season, or the last of a party. In the tea ceremony, October is the month of nagori. · A pinch of salt makes sweet bean paste taste sweeter. · Sōta and Mori: "they" and "he". Chitose and Mrs. Hayashi are "she".
 
+**From episode 2:** The fourth Nagori is brown and crisp. The postal carrier ate one seven years ago, on their first day, in the rain, and has asked for "rice crackers" ever since. · Grandfather swept as far as Mori's door for 30 years. Now Mori sweeps. · Chitose tells people that the caller from the bank is "the bean seller". The bank wants an answer by the end of this month.
+
 **Level:** longer lines, and memories that contradict each other. From N2: 〜たことに, 〜に限って, 〜どころか, 〜に違いない, 〜わりに, 人による.
 
 **Episodes:** 1 It Was Salty · 2 Happened to Be Passing · 3 The Green One · 4 Mori's Sugar · 5 October · 6 The Man from the Bank · 7 One Slip Left · 8 It Depends on the Person

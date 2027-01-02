@@ -1,0 +1,331 @@
+# a-n2-minutes-2 | N2 | 二十六年[にじゅうろくねん] | Twenty-Six Years
+@ kind anime
+@ series minutes-of-the-meeting 2
+@ subtitles off
+@ about Two years ago there were ten chairs, and Iguchi still wrote down what happened. Then Tokura asked her to change one word. It was a very small word, and only for that month.
+@ stamp ticket double #4C5B70 #C8453A | 議事録 | AS IN OTHER YEARS | pencil 50 46 100; chair 74 68 44 ink=2
+@ person fuyuki hair=short,black skin=3 looks=either top=blazer,green,white legs=pants,charcoal shoes=black
+@ person iguchi hair=pixie,gray skin=4 looks=feminine glasses=round top=cardigan,navy,white legs=skirt,gray shoes=black
+@ person tokura hair=slick,black skin=2 looks=masculine body=broad beard=goatee top=suit,navy legs=pants,navy shoes=black
+@ person otsuki hair=lowbun,white skin=3 looks=feminine age=older top=suit,purple legs=pants,purple shoes=black
+@ cast 冬木 fuyuki A Fuyuki
+@ cast 井口 iguchi Z Iguchi
+@ cast 戸倉 tokura C Tokura
+@ cast 大槻 otsuki G Ōtsuki
+@ word 井口[いぐち]さん | Iguchi (with さん)
+@ word 冬木[ふゆき]さん | Fuyuki (with さん)
+@ word 戸倉[とくら]さん | Tokura (with さん)
+@ word 議事録[ぎじろく] | the minutes of a meeting
+@ word 専務[せんむ] | a senior managing director
+@ word 社長[しゃちょう] | the president of a company
+@ word 倉庫[そうこ] | a warehouse
+@ word こま | a spinning top
+@ word 異議[いぎ] | an objection
+@ word おなか | a stomach
+@ word 二十六年[にじゅうろくねん] | twenty-six years
+@ word ころ | the time when
+@ word 伸[の]び悩[なや]んだ | grew more slowly than hoped
+@ word 伸[の]びる | to grow
+@ word 関[かん]して | (に関して) regarding
+@ word いただけましたら | if you would (very polite)
+@ word 二年間[にねんかん] | for two years
+@ word 売[う]れて | selling
+@ word 亡[な]くした | lost (someone to death)
+@ word 売[う]れなかった | didn't sell
+@ word 例年[れいねん] | other years, an ordinary year
+@ word 脚[きゃく] | (a counter for chairs)
+@ word 売[う]れた | sold
+@ word 売[う]れません | don't sell
+@ word 何[なん]とか | somehow
+@ word まいりません | (わけにはまいりません) it won't do (very polite)
+@ word 何[なん]とでも | (何とでもなる) can be managed one way or another
+@ word 亡[な]くされた | lost (someone to death; polite)
+@ word お作[つく]り | (お作りになった) made (polite)
+@ word お書[か]き | (お書きになった) wrote (polite)
+@ word お菓子代[かしだい] | the snack budget
+@ word 増額[ぞうがく] | an increase in an amount of money
+@ word さむい | cold
+@ word 書[か]き間違[まちが]えた | made a mistake in writing
+@ word 行[ぎょう] | a line of writing
+@ word 持[も]ち帰[かえ]ります | will take it back to think about
+@ word 居眠[いねむ]り | dozing off
+@ word 十五分[じゅうごふん] | fifteen minutes
+@ word 六[むっ]つ | six things
+@ word 七[なな]つ | seven things
+@ word とっく | (とっくに) long ago
+@ word 帰[かえ]りたがります | want to go home (of other people)
+@ word いただかない | (ていただかないと) have to have someone do it
+@ word そ | (the sound "so")
+@ word む | (the sound "mu")
+@ word れ | (the sound "re")
+@ word お話[はな]し | (お話しします) tell, talk (humble)
+@ word お忙[いそが]しい | busy (polite)
+@ word 戸倉[とくら]専務[せんむ] | Tokura (with the job title)
+@ word けっこう | fine, all right
+@ word 何個[なんこ] | how many (things)
+@ word 引[ひ]いた | took away, subtracted
+@ word 未定[みてい] | not decided yet
+@ word 売[う]り上[あ]げ | sales
+@ word つつ | (しつつある) in the middle of doing
+@ word お見[み]せ | (お見せする) to show (politely)
+@ word なんて | the very idea that
+@ word 何個[なんこ] | how many
+@ word 買[か]った | bought
+@ word 毎月[まいつき] | every month
+@ word 回復[かいふく] | recovery
+@ word 聞[き]こえ | (聞こえのいい) nice-sounding
+@ word 落[お]ちて | (落ちてくる) falls down
+@ word 上[うえ] | above
+[xn2minutes6night mid] The evening after the meeting. Fuyuki is standing in the dark office with the phone at their ear. Beside them is a pile of green books.
+* clock 20:30
+* noise none
+fuyuki 150 puzzled down,ear hold=phone,r
++ xn2minutepile 262 166 130
+冬木> 井口[いぐち]さん 。 いつ から 、 嘘[うそ] だった=だ ん です か 。 | {井口さん Iguchi}. {いつ+から Since when} {だった was} (it) a {嘘 lie}?
+* wait 1
+井口> … 二年[にねん] 前[まえ] の 、 四月[しがつ] 。 椅子[いす] が 、 まだ 、 十[じゅっ] 脚[きゃく] あった=ある ころ 。 | ...{四月 April}, {二年 two years} {前 ago}. {ころ When} there {あった were} {まだ still} {十+脚 ten} {椅子 chairs}. | phone
+* mark april
+冬木> 今[いま] は 、 六[むっ]つ です 。 | (It) {です is} {六つ six} {今 now}.
+井口> … あら 。 今朝[けさ] は 、 七[なな]つ だった=だ のに 。 | ...{あら Oh}. {のに But} (it) {だった was} {七つ seven} {今朝 this morning}. | phone
+* wait .8
+* titles
+% 売[う]れなかった=売れる | They Didn't Sell
+[xn2minutes10 mid cut=fade] A month before that. The president is reading the minutes, and laughing so much that the page is shaking in her hand.
+* clock 11:30
+* noise office
+otsuki 92 laugh down,hold hold=paper,r
+iguchi 248 happy
+大槻> 「 専務[せんむ] 、 居眠[いねむ]り 。 十五分[じゅうごふん] 」 ！ | "The {専務 managing director}, {居眠り dozing}. {十五分 Fifteen minutes}"!
+井口> 事実[じじつ] です から 。 | {から Well}, (it) {です is} a {事実 fact}.
+戸倉> … それ は 、 書[か]かなくて=書く も いい ん じゃ ない でしょう か 。 | ...(You) {書かなくて+も+いい don't have to write} {それ that}, {ん+じゃ+ない+でしょう+か right}? | off
+* wait .8
+大槻> 井口[いぐち]さん の 議事録[ぎじろく] は 、 毎月[まいつき] 、 母[はは] と 一緒[いっしょ] に 読[よ]んで=読む いる の よ 。 | (I) {読んで+いる read} {井口さん+の your} {議事録 minutes} {毎月 every month}, {一緒+に together} {と with} (my) {母 mother}.
+* mark mothers
+iguchi laugh
+井口> じゃあ 、 来月[らいげつ] も 、 寝[ね]て=寝る いただかない=いただく と 。 | {じゃあ Then} (he) {寝て+いただかない+と has to fall asleep} {来月 next month}, {も too}.
+* wait 1
+[xn2minutes10 wide cut=fade] April. The same room, the same motto on the wall, and ten chairs. The president isn't here today. Iguchi is taking the notes, and asking the questions.
+* clock 10:00
+* noise office
++ xn2meettable 170 198 100
++ xn2openminutes 110 134 76
+iguchi 110 plain
+tokura 250 sweat
+井口> 専務[せんむ] 。 こま は 、 売[う]れた=売れる ん です か 。 | {専務 Sir}. Did the {こま tops} {売れた sell}?
+戸倉> … 売[う]れません=売れる でした 。 | ...(They) {売れません+でした didn't sell}.
+* mark nosale
+井口> 何個[なんこ] 、 残[のこ]って=残る いる ん です か 。 | {何個 How many} {残って+いる are left}?
+戸倉> … 作[つく]った=作る 数[かず] から 、 二[に] を 引[ひ]いた=引く くらい です 。 | ...(It) {です is} {くらい about} the {数 number} (we) {作った made}, {引いた minus} {二 two}.
+井口> … だれ が 、 買[か]った=買う ん です か 。 | ...{だれ Who} {買った bought} (them)?
+戸倉> … 私[わたし] が 。 | ...{私 I} (did).
+* wait .8
+井口> 「 こま は 、 売[う]れなかった=売れる 」 。 | "The {こま tops} {売れなかった didn't sell}". | think
+* sound write
+* wait 1
+[xn2minutes10 mid] After the meeting. Tokura has the minutes in his hand. He looks like a man about to ask for money.
+iguchi 92 plain
+tokura 248 sweat down,hold hold=paper,r
+* mark oneword
+?> 戸倉 | 井口[いぐち]さん 。 この 「 売[う]れなかった=売れる 」 です が 、 もう 少[すこ]し 、 何[なん]とか なりません=なる か 。 | {井口さん Iguchi}. About {この this} "{売れなかった didn't sell}"... {なりません+か Couldn't} (you) {何とか do something} {もう+少し a little more} (about it)? | 井口
+- right | 事実[じじつ] を 、 書[か]かない=書く わけ に は 、 まいりません=まいる 。 | (I) {書かない+わけ+に+は+まいりません have to write} the {事実 facts}.
+- near | 事実[じじつ] を 、 書[か]く わけ に は 、 まいりません=まいる 。 | (I) {わけ+に+は+まいりません can't very well} {書く write} the {事実 facts}. | そう でしょう ！ そう でしょう とも ！ | {そう+でしょう Exactly}! {そう+でしょう+とも Exactly so}!
+- wrong | はい 。 何[なん]とでも なります=なる 。 | {はい Yes}. (It) {何とでも+なります can be managed any way at all}. | … それ は それ で 、 怖[こわ]い です ね 。 | ...{それ+で In its own way} {それ that} {です is} {怖い frightening}, {ね isn't it}?
+* wait .8
+[xn2minutes10 mid] Tokura lowers his voice. This time he isn't smiling his meeting smile.
+iguchi 92 puzzled
+tokura 248 sad
+戸倉> … 社長[しゃちょう] は 、 先月[せんげつ] 、 お母様[かあさま] を 亡[な]くされた=亡くす ばかり です 。 | ...The {社長 president} {ばかり+です has only just} {亡くされた lost} (her) {お母様 mother}, {先月 last month}.
+* wait .8
+戸倉> 今[いま] 、 あの こま まで 売[う]れなかった=売れる なんて … 、 とても 、 お見[み]せ できません=できる 。 お母様[かあさま] が 、 お作[つく]り に なった=なる こま です から 。 | (That) {まで even} {あの those} {こま tops} {売れなかった didn't sell}... (I) {とても+お見せ+できません can't possibly show} (her) {今 now}. {から Because} (they) {です are} {こま#2 tops} (that her) {お母様 mother} {お作り+に+なった made}.
+* mark mother
+* wait 1
+iguchi sad
+戸倉> 今月[こんげつ] だけ です 。 | (It) {です is} {だけ only} (for) {今月 this month}.
+* mark onlythis
+井口> … 来月[らいげつ] は 、 どう なさる=なさる ん です か 。 | ...{どう What} will (you) {なさる do} {来月 next month}?
+戸倉> 来月[らいげつ] に は 、 私[わたし] から 、 必[かなら]ず お話[はな]し します=する 。 | {来月+に+は Next month} {私 I} will {必ず definitely} {お話し+します tell (her)}.
+* sound clock-tick
+* wait 1.5
+[tabletop close] One line of the minutes, written three times. "The tops did not sell." "The tops were slow." "There is plenty of room to grow." The first two are crossed out. The last one has Tokura's seal beside it.
+* noise none
++ xn2threedrafts 170 106 170
+* mark drafts
+* sound write
+井口> 「 伸[の]び悩[なや]んだ 」 … 。 「 伸[の]びる 余地[よち] が 、 大[おお]いに ある 」 … 。 | "{伸び悩んだ Were slow}"... "There {ある is} {大いに plenty} of {余地 room} to {伸びる grow}"... | off
+井口> … 嘘[うそ] で は ない 。 本当[ほんとう] で も ない 。 | ...(It) {で+は+ない isn't} a {嘘 lie}. (It) {で+も+ない isn't} the {本当 truth}, {も either}. | off
+* wait 1.2
+?? 戸倉[とくら]さん が 、 言葉[ことば] を 変[か]えて=変える ほしい と 頼[たの]んだ=頼む の は 、 なぜ です か 。 | 母[はは] を 亡[な]くした=亡くす ばかり の 社長[しゃちょう] を 、 悲[かな]しませたくなかった=悲しむ から です 。 | 自分[じぶん] の 給料[きゅうりょう] を 、 上[あ]げて=上げる もらいたかった=もらう から です 。 | 自分[じぶん] が こま を 買[か]った=買う こと を 、 社長[しゃちょう] に 知[し]られたくなかった=知る から です 。
+= mother | It began as a kindness. It was one word, and it was only for that month. | Why did Tokura ask her to change the words?
+^ こま は 、 社長[しゃちょう] の お母[かあ]さん が 作[つく]った もの でした 。 戸倉[とくら]さん は 、 悲[かな]しい 知[し]らせ を 、 少[すこ]し 先[さき] に 延[の]ばした かった の です 。
+% 例年[れいねん] どおり | As in Other Years
+[xn2minutes10 wide cut=wipe] May. Ten chairs. Tokura is reading out the figures, and smiling again.
++ xn2meettable 170 198 100
++ xn2openminutes 160 134 76
+otsuki 60 tired
+iguchi 160 plain
+tokura 280 happy
+* noise office
+戸倉> こま に 関[かん]して は 、 伸[の]びる 余地[よち] が 、 大[おお]いに 。 | {関して+は As for} the {こま tops}, {大いに plenty} of {余地 room} to {伸びる grow}.
+大槻> … そう 。 異議[いぎ] なし 。 | ...{そう I see}. {なし No} {異議 objections}.
+* wait .6
+井口> 「 今月[こんげつ] だけ 」 、 二回目[にかいめ] 。 | "{だけ Only} {今月 this month}", for the {二回目 second time}. | think
+* mark second
+大槻> … 井口[いぐち]さん 。 最近[さいきん] 、 笑[わら]う ところ が 、 ない わ ね 。 | ...{井口さん Iguchi}. There {ない aren't} (any) {ところ parts} to {笑う laugh at} {最近 lately}, {ね are there}?
+井口> … 事実[じじつ] です から 。 | ...{から Well}, (they) {です are} the {事実 facts}.
+* wait .8
+[xn2minutes10 mid] June. It's ten past one, and the meeting has run through lunch. Iguchi is writing down the cookies.
+iguchi 170 tired
++ xn2counterfront 170 206 150
++ xn2openminutes 170 158 130
+* clock 13:10
+戸倉> では 、 お菓子代[かしだい] は 、 増額[ぞうがく] と 。 内容[ないよう] は 、 まだ 未定[みてい] 。 ほか に 、 変[か]わった=変わる こと は … なし 。 | {では Then}, the {お菓子代 snack budget} (will be) {増額 raised}. The {内容 contents} (are) {まだ still} {未定 undecided}. {ほか+に Apart from that}, {変わった+こと anything unusual}... {なし no}. | off
+* wait .8
+[tabletop close] The minutes for June, with three red rings on them, one around the first sound of each line. Read downward, they say おなか: "stomach".
+* noise none
++ xn2minuteshungry 170 106 160
+* mark hungry
+井口> お … 。 な … 。 か … 。 | {お O}... {な na}... {か ka}... | off
+* wait .8
+[xn2minutes10 close] Iguchi puts her hand over her mouth. Her shoulders are shaking.
+iguchi C laugh mouth,down
+井口> … だれ か 、 気[き]づく かしら 。 | ...{かしら I wonder if} {だれ+か anybody} {気づく will notice}. | think
+井口> … 空[す]いた=空く 。 | ...(I) {空いた am hungry}. | think
+* wait 1.2
+% だれ か | Somebody
+[xn2minutes8 mid cut=fade] November, a year later. Tokura stops Iguchi on her way out. He's in a good mood.
+iguchi 92 plain hold=xn2minutebook,l
+tokura 248 happy
+* noise none
+戸倉> 井口[いぐち]さん の 議事録[ぎじろく] 、 最近[さいきん] 、 短[みじか]くて=短い いい です ね 。 | {井口さん+の Your} {議事録 minutes} {です are} {短くて short} {最近 lately}, (and that's) {いい good}.
+井口> お忙[いそが]しい 方[かた] でも 、 最初[さいしょ] だけ 読[よ]めば=読む わかる よう に して=する おります=おる 。 | (I) {して+おります write (them)} {よう+に so that} {でも even} {お忙しい busy} {方 people} {わかる can understand} (them) {読めば by reading} {だけ just} the {最初 beginnings}.
+tokura laugh
+戸倉> それ は 、 助[たす]かります=助かる 。 | {それ That}'s {助かります a great help}.
+iguchi smug
+井口> … ええ 。 最初[さいしょ] だけ 、 で けっこう です 。 | ...{ええ Yes}. {だけ Just} the {最初 beginnings} {です is} {けっこう fine}.
+* mark firstonly
+* sound rimshot
+* wait 1
+[xn2minutes8 wide cut=fade] December. Eight chairs. Everybody is bundled up against the cold.
++ xn2meettable 170 198 100
++ xn2openminutes 160 134 76
+otsuki 60 tired wear=trench
+iguchi 160 tired wear=knit
+tokura 280 happy wear=parka
+* noise wind
+戸倉> 売[う]り上[あ]げ は 、 回復[かいふく] し つつ あります=ある 。 | {売り上げ Sales} {回復+し+つつ+あります are recovering}.
+大槻> … 毎月[まいつき] 、 回復[かいふく] し つつ ある の ね 。 | ...(They) {回復+し+つつ+ある are recovering} {毎月 every month}, {ね aren't they}?
+戸倉> 暖房[だんぼう] に 関[かん]して は 、 前向[まえむ]き に 検討[けんとう] いたします=いたす 。 | {関して+は As for} the {暖房 heating}, (we) will {検討+いたします consider} (it) {前向き+に positively}.
+* mark heating
+大槻> … つまり 、 つかない=つく の ね 。 | ...{つまり In other words}, (it) {つかない won't come on}.
+戸倉> それ から 、 椅子[いす] です が 、 会議[かいぎ] を 早[はや]く 終[お]わらせる=終わる ため に 、 一[ひと]つ 、 減[へ]らします=減らす 。 | {それ+から Also}, (about) the {椅子 chairs}: (we) will {減らします reduce} (them by) {一つ one}, {ため+に in order to} {終わらせる finish} {会議 meetings} {早く sooner}.
+大槻> … 椅子[いす] が 減[へ]る と 、 早[はや]く 終[お]わる の ？ | ...(Do they) {終わる finish} {早く sooner} {と when} (there) {減る are fewer} {椅子 chairs}?
+戸倉> … 立[た]って=立つ いる 者[もの] が 、 帰[かえ]りたがります=帰る ので 。 | ...{ので Because} the {者 people} {立って+いる standing} {帰りたがります want to go home}.
+* wait .8
+[tabletop close] The minutes for December. "All on schedule until March. No wasteful spending. One chair fewer." Read downward: さむい. "It's cold."
+* noise none
++ xn2minutescold 170 106 160
+井口> さ 、 む 、 い 。 | {さ Sa}, {む mu}, {い i}. | off
+* mark cold
+* wait 1
+[xn2minutes8 mid] The president has the page in her hand. Iguchi waits.
+otsuki 92 tired wear=trench down,hold hold=paper,r
+iguchi 248 puzzled wear=knit
+大槻> … はい 。 よく できて=できる いる わ 。 | ...{はい Yes}. (It's) {よく+できて+いる well done}.
+iguchi sad
+井口> … ありがとう ございます 。 | ...{ありがとう+ございます Thank you}.
+* wait 1
+井口> 読[よ]んで=読む 、 いただけましたら … 。 | {いただけましたら If (you) would} {読んで read} (it)...
+大槻> 読[よ]んだ=読む わ よ ？ | (I) {読んだ did read} (it).
+* mark readit
+* wait 1.5
+[tabletop close] The minutes for February, with three red rings. "More or less on course. The same as in other years. No objections to any item." Read downward: だれか. "Somebody".
++ xn2minuteswho 170 106 160
+* sound heartbeat
+井口> だ 。 れ 。 か 。 | {だ Da}. {れ re}. {か ka}. | off
+* mark who
+* wait 2
+[xn2minutes6night wide cut=fade] Now. Six chairs. The green books are in a pile on the floor by Fuyuki's feet.
+* clock 21:40
+* noise none
+fuyuki 150 sad down,ear hold=phone,r
++ xn2minutepile 240 172 84
+冬木> 井口[いぐち]さん 。 三月[さんがつ] だけ じゃ 、 なかった=ない ん です ね 。 | {井口さん Iguchi}. (It) {じゃ+なかった wasn't} {だけ just} {三月 March}, {ね was it}?
+冬木> … 「 おなか 」 。 「 さむい 」 。 「 だれ か 」 。 | ..."{おなか Stomach}". "{さむい Cold}". "{だれ+か Somebody}".
+* wait 1.2
+井口> … 全部[ぜんぶ] 、 見[み]つけた=見つける の 。 | ...(You) {見つけた found} {全部 all} (of them). | phone
+* wait 1
+[xn2minutescall mid] The screen is split down the middle. Fuyuki is in the dark meeting room on the left. On the right is Iguchi, at home, with the phone at her ear.
+fuyuki 80 sad down,ear hold=phone,r
+iguchi 256 gentle down,ear hold=phone,r wear=knit
+* wait .6
+* mark twoyears
+?> 井口 | 二年間[にねんかん] 、 だれ も 、 気[き]づかなかった=気づく の に 。 | {の+に Though} {だれ+も nobody} {気づかなかった noticed} for {二年間 two years}. | 冬木
+- right | 遅[おそ]く=遅い なりました=なる が 、 確[たし]か に 、 読[よ]みました=読む 。 | {遅く+なりました Late}, {が but} (I) have {確か+に certainly} {読みました read} (them).
+- near | 遅[おそ]く=遅い なりました=なる が 、 確[たし]か に 、 読[よ]まれました=読む 。 | {遅く+なりました Late}, {が but} (they) were {確か+に certainly} {読まれました read}. | … だれ に ？ あなた に 、 でしょう ？ | ...{だれ+に By whom}? {あなた+に By you}, {でしょう right}?
+- wrong | 仕事[しごと] が 、 暇[ひま] だった=だ ん です 。 | {仕事 Work} {だった was} {暇 quiet}. | … そう でしょう ね 。 売[う]れて=売れる いません=いる から 。 | ...{そう+でしょう+ね I suppose so}. {から Because} (nothing) {売れて+いません is selling}.
+&= good | 確[たし]か に 、 読[よ]みました=読む | I Have Read It | 確かに is what an office says when a document arrives: 確かに受け取りました. After two years, somebody is saying it about what the document meant.
+^ 「 確[たし]か に 読[よ]みました 」 は 、 「 私[わたし] が 、 間違[まちが]いなく 読[よ]みました 」 と いう 意味[いみ] です 。 「 読[よ]まれました 」 だ と 、 だれ が 読[よ]んだ の か 、 はっきり しません 。
+[xn2minutes6night mid] There's no sound from the phone for a while. Then somebody blows their nose, a long way off.
+fuyuki 150 sad down,ear hold=phone,r
+* wait 1.5
+井口> … 議事録[ぎじろく] って 、 ね 。 だれ か が 読[よ]む まで は 、 ただ の 紙[かみ] な の よ 。 | ...{議事録 Minutes}, {ね you see}, {な are} {ただ+の just} {紙 paper} {まで+は until} {だれ+か somebody} {読む reads} (them). | phone
+* wait 1
+&= oops | だれ が 、 読[よ]んだ=読む の か | Read by Whom? | 読まれました leaves out the person who did the reading, and that's the only part she wanted to hear.
+^ 井口[いぐち]さん は 、 「 だれ か 」 を 二年間[にねんかん] 待[ま]って いました 。 「 私[わたし] が 読[よ]みました 」 と いう 一言[ひとこと] が 、 一番[いちばん] 聞[き]きたかった の です 。
+[xn2minutes6night close] Fuyuki squeezes their eyes shut, and starts again.
+fuyuki C sweat down,ear hold=phone,r
+* wait .6
+冬木> … 私[わたし] が 、 読[よ]みました=読む 。 全部[ぜんぶ] 、 私[わたし] が 。 | ...{私 I} {読みました read} (them). {全部 All} (of them), {私#2 I} (did).
+* wait 1
+&= always
+% ドア の 前[まえ] で | At the Door
+[xn2minutes6night wide] Fuyuki has put the books back on the shelf, in order. All but one of them.
+* noise none
+fuyuki 150 plain down,ear hold=phone,r
+冬木> … 戸倉[とくら]専務[せんむ] は 、 悪[わる]い 人[ひと] な ん です か 。 | ...{です Is} {戸倉専務 Mr. Tokura} a {悪い bad} {人 person}?
+* wait 1
+井口> … いいえ 。 だから 、 困[こま]る の よ 。 | ...{いいえ No}. {だから That's why} (it's) {困る a problem}. | phone
+* mark notbad
+井口> 悪[わる]い 人[ひと] なら 、 とっく に 、 だれ か が 止[と]めて=止める いる わ 。 | {なら If} (he were) a {悪い bad} {人 person}, {だれ+か somebody} would have {止めて+いる stopped} (him) {とっく+に long ago}. | phone
+* wait 1
+[xn2minutes6night mid] Fuyuki is looking at the motto on the wall. It hasn't moved in all this time.
+fuyuki 248 plain down,ear hold=phone,r
+冬木> … 正直[しょうじき] 。 | ..."{正直 Honesty}".
+井口> その 字[じ] 、 社長[しゃちょう] の お母様[かあさま] が 、 お書[か]き に なった=なる の 。 | The {社長+の president's} {お母様 mother} {お書き+に+なった wrote} {その those} {字 characters}. | phone
+* wait 1
+冬木> 井口[いぐち]さん 。 明日[あした] 、 倉庫[そうこ] に 、 伺[うかが]って=伺う も いい です か 。 | {井口さん Iguchi}. {いい+です+か May} (I) {伺って come} to the {倉庫 warehouse} {明日 tomorrow}?
+井口> ええ 。 … ああ 、 でも 、 気[き] を つけて=つける ね 。 入[はい]る とき 、 上[うえ] から 、 こま が 落[お]ちて=落ちる くる から 。 | {ええ Yes}. ...{ああ Oh}, {でも but} {気+を+つけて be careful}. {とき When} (you) {入る come in}, {こま tops} {落ちて+くる will fall} {上+から from above}. | off
+* mark door
+* wait 1.2
+[xn2hallnight wide cut=fade] The dark corridor outside. There's light under the meeting room door. The president has been standing by it for some time, with a hand raised to knock.
+otsuki 166 shock down,reach face=1
+* sound heartbeat
+* wait 1.2
+大槻> … 「 だれ か 」 … 。 | ..."{だれ+か Somebody}"... | think
+* mark outside
+* wait 2
+&= before
+[xn2minutes7 mid] Iguchi, holding out the green book with both hands.
+* noise none
+iguchi 92 plain hold=xn2minutebook,both
+fuyuki 248 plain
+井口> … 最初[さいしょ] から 、 ちゃんと 読[よ]んで=読む ね 。 | ...{読んで Read} (it) {ちゃんと properly}, {から from} the {最初 beginning}.
+[tabletop close] The minutes for March, with four red rings.
++ xn2minutesred 170 104 150
+冬木> う … 。 そ … 。 で … 。 す … 。 | {う U}... {そ so}... {で de}... {す su}... | off
+&= next | 持[も]ち帰[かえ]ります=持ち帰る | We'll Look Into It
+[xn2minutes6 mid] Tokura has the pen this time. He's holding it as if it were somebody else's toothbrush.
+* noise none
+tokura 170 sweat down,hold hold=pen,r
+戸倉> 私[わたし] が 、 書[か]く ん です か 。 … 私[わたし] の 、 言[い]った=言う こと を ？ | {私 I}'m (the one) {書く writing}? ...{こと What} {私 I} {言った said}?
+? 井口[いぐち]さん は 、 新[あたら]しい 言葉[ことば] を 「 嘘[うそ] で は ない 。 本当[ほんとう] で も ない 」 と 考[かんが]えました=考える 。 なぜ です か 。 | 売[う]れなかった=売れる こと を 、 聞[き]こえ の いい 言葉[ことば] で 隠[かく]して=隠す いる から です 。 | こま が 、 もう すぐ 売[う]れる と わかって=わかる いる から です 。 | 戸倉[とくら]さん が 、 字[じ] を 書[か]き間違[まちが]えた=書き間違える から です 。
+= drafts | Something that doesn't sell does have room to grow. Every word is true, and nobody who reads it will know. | Why did Iguchi think that the new words were neither a lie nor the truth?
+^ 「 伸[の]びる 余地[よち] が ある 」 は 、 「 今[いま] は 売[う]れて いない 」 と いう 意味[いみ] に も なります 。 でも 、 読[よ]んだ 人[ひと] は 、 問題[もんだい] に 気[き]づきません 。
+? 社長[しゃちょう] は 、 「 読[よ]んだ=読む わ よ 」 と 言[い]いました=言う 。 何[なに] に 気[き]づいて=気づく いません=いる か 。 | 行[ぎょう] の 最初[さいしょ] の 音[おと] に 、 言葉[ことば] が 隠[かく]れて=隠れる いる こと です 。 | 部屋[へや] の 椅子[いす] が 、 一[ひと]つ 減[へ]った=減る こと です 。 | 議事録[ぎじろく] の 字[じ] が 、 きれい な こと です 。
+= readit | She read every line, from left to right. Iguchi was writing from the top down. | The president said that she'd read it. What hadn't she noticed?
+^ 社長[しゃちょう] は 、 普通[ふつう] に 読[よ]みました が 、 縦[たて] に は 読[よ]みません でした 。 だから 、 井口[いぐち]さん は 悲[かな]しい 顔[かお] を した の です 。
+? 最後[さいご] に 、 社長[しゃちょう] に ついて 、 何[なに] が わかります=わかる か 。 | 部屋[へや] の 外[そと] で 、 冬木[ふゆき]さん の 話[はなし] を 聞[き]いて=聞く いました=いる 。 | 倉庫[そうこ] に 、 一人[ひとり] で 行[い]って=行く いました=いる 。 | 議事録[ぎじろく] を 、 自分[じぶん] で 書[か]いて=書く いました=いる 。
+= outside | She repeated one of the hidden words. So she'd been at the door, and now there are two people who know. | What do we learn about the president at the end?
+^ 社長[しゃちょう] は 、 「 だれ か 」 と いう 言葉[ことば] を 繰[く]り返[かえ]しました 。 ドア の 外[そと] で 、 話[はなし] が 聞[き]こえて いた の です 。
+~ 〜つつある is "in the middle of becoming": 回復しつつあります, "are recovering", sounds fine in any meeting and promises nothing. 〜に関しては is "as regards". And 余地がある is "there's room for": room to grow, room to improve, and room for doubt.
+^ 「 書[か]かない わけ に は まいりません 」 は 、 「 書[か]かなければ なりません 」 の とても 丁寧[ていねい] な 言[い]い方[かた] です 。 「 まいりません 」 は 「 いきません 」 の 丁寧[ていねい] な 形[かたち] です 。

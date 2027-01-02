@@ -195,7 +195,7 @@ fuyuki 170 shock
 * sound sad-sting
 &= always
 % 三月[さんがつ] の 見本[みほん] | The Example for March
-[xn2minutes6 wide cut=fade] That evening. There's one chair fewer than there was this morning. Fuyuki is still here, with the green book.
+[xn2minutes6night wide cut=fade] That evening. There's one chair fewer than there was this morning. Fuyuki is still here, with the green book.
 * clock 19:10
 * noise none
 fuyuki 150 tired hold=xn2minutebook,l
@@ -210,7 +210,7 @@ fuyuki 150 tired hold=xn2minutebook,l
 * wait .6
 冬木> 電気代[でんきだい] … ？ なぜ 、 ここ だけ 、 電気代[でんきだい] ？ | The {電気代 electricity bill}...? {なぜ Why} the {電気代#2 electricity bill}, {だけ only} {ここ here}? | off
 * wait .8
-[xn2minutes6 close] Fuyuki has stopped moving. They're remembering a pair of hands that wouldn't let go.
+[xn2minutes6night close] Fuyuki has stopped moving. They're remembering a pair of hands that wouldn't let go.
 fuyuki C puzzled
 冬木> 「 最初[さいしょ] から 、 ちゃんと 読[よ]んで=読む ね 」 … 。 最初[さいしょ] … 。 行[ぎょう] の 、 最初[さいしょ] … ？ | "{読んで Read} {ちゃんと properly}, {最初+から from the beginning}"... The {最初#2 beginning}... The {最初#3 beginning} of the {行 lines}...?
 * sound write
@@ -223,11 +223,11 @@ fuyuki C puzzled
 冬木> う … 。 そ … 。 で … 。 す … 。 | {う U}... {そ so}... {で de}... {す su}... | off
 * sound heartbeat
 * wait 1.5
-[xn2minutes6 mid] On the wall behind Fuyuki hangs the company motto: "Honesty".
+[xn2minutes6night mid] On the wall behind Fuyuki hangs the company motto: "Honesty".
 fuyuki 92 shock
 * sound thump
 * wait 1.5
-[xn2minutes6 wide] Fuyuki dials a number on their phone. It's answered at the very first ring.
+[xn2minutes6night wide] Fuyuki dials a number on their phone. It's answered at the very first ring.
 fuyuki 150 sweat down,ear hold=phone,r
 * sound phone-ring
 * wait .6

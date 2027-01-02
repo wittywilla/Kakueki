@@ -1,0 +1,286 @@
+# a-n2-complaints-2 | N2 | ため息[いき] を つく 炊飯器[すいはんき] | A Rice Cooker That Sighs
+@ kind anime
+@ series the-complaints-desk 2
+@ subtitles off
+@ about A customer's rice cooker sighs at him. It's fed up with curry, it says, and it has views on his work. Kanariya has never made a cooker that can do that. So who's talking?
+@ stamp flower single #2F7A80 #A8530F | お客様相談室 | CURRY AGAIN? | pot 50 52 110; bubble 78 32 46 ink=2
+@ person nishi hair=curly,dark skin=4 looks=masculine top=sweater,yellow legs=jeans,navy shoes=white
+@ person papa hair=side,brown skin=3 looks=masculine glasses=square top=shirt,sky legs=pants,beige shoes=brown
+@ person yui hair=sideponytail,brown skin=3 looks=feminine age=child top=tee,red legs=shorts,navy shoes=white
+@ cast 西 nishi H Nishi
+@ cast 新井 botan V Arai
+@ cast 向井 samuel J Mukai
+@ cast 早見 yone Q Hayami
+@ cast 客 papa S The customer
+@ cast 炊飯器 - M The rice cooker
+@ cast ユイ yui F Yui
+@ word 西[にし]さん | Nishi (with さん)
+@ word 向井[むかい]さん | Mukai (with さん)
+@ word 早見[はやみ]さん | Hayami (with さん)
+@ word 炊飯器[すいはんき] | a rice cooker
+@ word カナリヤ | Kanariya, the company ("canary")
+@ word つく | (ため息をつく) to sigh
+@ word ついた | (ため息をついた) sighed
+@ word 向[む]いて | (向いている) be suited to
+@ word くせ | (〜くせに) even though it's only...
+@ word おっしゃいました | said (of somebody respected)
+@ word お疲[つか]れさま | you've worked hard, good work
+@ word 代[か]わって | change over, put somebody else on
+@ word 言[い]わないで | don't tell
+@ word まね | an imitation
+@ word ユイさん | Yui (with さん)
+@ word よくない | not good
+@ word お父様[とうさま] | somebody's father (polite)
+@ word お伝[つた]え | telling (humble)
+@ word なんだ | oh, so that's all it is
+@ word 炊[た]けない | can't be cooked (rice)
+@ word おいで | come here
+@ word オムレツ | an omelet
+@ word うれしい | glad, happy
+@ word お求[もと]め | buying (of a customer)
+@ word やかん | a kettle
+@ word あひる | a duck
+@ word しては | (〜にしては) considering that it's
+@ word 賢[かしこ]すぎ | too clever
+@ word 子[こ]ども | a child
+@ word 足音[あしおと] | footsteps
+@ word つきました | (ため息をつきました) let out (a sigh)
+@ word ふた | a lid
+@ word とおり | just as, exactly what
+@ word 入[い]れて | (入れていない) didn't put in
+@ word ペン | a pen
+@ word はじめまして | nice to meet you
+@ word 代[か]わります | (今、代わります) I'll put them on
+[xn2cellar mid] Arai holds a handset to her ear. Her face is furious, and her voice is like silk.
+* clock 15:20
+* noise office
+botan C angry down,ear hold=xn2handset,r
+新井> 炊飯器[すいはんき] が 、 「 また カレー です か 」 と 言[い]った=言う の です ね 。 | (Your) {炊飯器 rice cooker} {言った said} "{カレー Curry} {また again}?", {ね right}?
+* wait .6
+新井> … そして 、 ため息[いき] を ついた 。 はい 。 はい 。 | ...{そして And then} (it) {ため息+を+ついた sighed}. {はい Yes}. {はい#2 Yes}.
+* sound squeak
+[xn2cellar wide] Arai has put the call on hold. Nishi and Mukai are both staring at her.
+botan 170 plain hold=xn2handset,r
+nishi 60 puzzled
+samuel 280 puzzled
+新井> 向井[むかい]さん 。 うち の 炊飯器[すいはんき] 、 ため息[いき] なんて つきました っけ 。 | {向井さん Mukai}. Do {うち+の our} {炊飯器 rice cookers} {ため息+なんて+つきました+っけ sigh}?
+向井> つく わけ が ない だろう 。 … そんな 音[おと] は 、 入[い]れて=入れる いない=いる 。 | {わけ+が+ない There's no way} (they) {つく do}. ...(I) {入れて+いない didn't put in} {そんな+音 a sound like that}.
+* titles
+% また カレー です か | Curry Again?
+[xn2cellar mid cut=wipe] Arai holds the handset out to Nishi. Nishi looks at it in horror.
+* noise office
+botan 92 happy down,hold hold=xn2handset,r
+nishi 248 shock
+新井> こういう の は 、 西[にし]さん が 向[む]いて いる と 思[おも]う 。 | (I) {思う think} {こういう+の something like this} {向いて+いる suits} {西さん you}.
+西> 私[わたし] が 、 です か ！ ？ | {私 Me}?!
+新井> 炊飯器[すいはんき] 担当[たんとう] でしょう ？ | (You're in) {担当 charge} of {炊飯器 rice cookers}, {でしょう right}?
+西> いつ から … 。 | {いつ+から Since when}...?
+新井> 今[いま] から 。 | {から Since} {今 now}.
+[xn2callsplit mid] The screen is split down the middle: Nishi in the basement on the left, and a customer in his kitchen on the right.
+nishi 82 sweat down,ear hold=xn2handset,r
+papa 258 angry down,ear hold=phone,r
+* mark curry
+客> 毎日[まいにち] 、 文句[もんく] を 言[い]う ん です 。 「 また カレー です か 」 「 今日[きょう] も 遅[おそ]い です ね 」 。 | (It) {言う+ん+です makes} {文句 complaints} {毎日 every day}. "{カレー Curry} {また again}?" "(You) {です are} {遅い late} {今日 today}, {も too}."
+?> 客 | 機械[きかい] の くせ に 、 失礼[しつれい] じゃ ない です か 。 | (It's) {くせ+に only} a {機械 machine}. {じゃ+ない+です+か Isn't} (that) {失礼 rude}? | 西
+- right | 申[もう]し訳[わけ] ございません 。 炊飯器[すいはんき] は 、 ほか に 何[なに] か 申[もう]して=申す おりました か 。 | (We're) {申し訳+ございません very sorry}. Did (our) {炊飯器 rice cooker} {申して+おりました say} {何+か anything} {ほか+に else}?
+- near | 申[もう]し訳[わけ] ございません 。 炊飯器[すいはんき] は 、 ほか に 何[なに] か おっしゃいました か 。 | (We're) {申し訳+ございません very sorry}. Did the {炊飯器 rice cooker} {おっしゃいました graciously say} {何+か anything} {ほか+に else}? | おっしゃる ？ … 炊飯器[すいはんき] の ほう が 、 私[わたし] より 偉[えら]い ん です か 。 | "{おっしゃる Graciously say}"? ...{です Is} the {炊飯器 rice cooker} {偉い more important} {より than} {私 me}?
+- wrong | 失礼[しつれい] です が 、 カレー は 、 週[しゅう] に 何回[なんかい] です か 。 | {失礼+です+が Excuse me}, but {何回 how many times} a {週 week} {です is} (it) {カレー curry}? | … 五回[ごかい] です 。 それ が 、 何[なに] か ？ | ...(It) {です is} {五回 five}. {それ+が What about it}?
+* wait .6
+papa plain
+客> ほか に は … 、 「 電話[でんわ] は 、 あと に しません=する か 」 と か 。 | {ほか+に+は Besides that}... (things) {と+か like} "{しません+か Why don't (we) leave} the {電話 phone} for {あと later}?"
+nishi puzzled
+西> … 電話[でんわ] は 、 あと に 。 | ...The {電話 phone}, {あと+に later}.
+[kitchen mid] The customer's kitchen. The rice cooker, with its two little eyes, seems to be looking at him.
++ xn2cooker 236 190 130
+papa 92 sweat down,ear hold=phone,r
+客> この 前[まえ] なんて 、 「 シャツ 、 裏返[うらがえ]し=裏返す です よ 」 って 。 | {この+前 The other day} {って it said}, "(Your) {シャツ shirt} {です is} {裏返し inside out}."
+西> … 本当[ほんとう] に 、 裏返[うらがえ]し=裏返す だった ん です か 。 | ...{だった+ん+です+か Was} (it) {本当+に really} {裏返し inside out}? | off
+客> … 裏返[うらがえ]し=裏返す でした 。 | ...(It) {でした was} {裏返し inside out}.
+* wait .5
+[xn2cellar mid] Nishi puts the call on hold, and turns to Mukai.
+nishi 92 puzzled hold=xn2handset,r
+samuel 248 plain
+西> 向井[むかい]さん 。 炊飯器[すいはんき] が 言[い]える=言う 言葉[ことば] は 、 いくつ です か 。 | {向井さん Mukai}. {いくつ How many} {言葉 phrases} can a {炊飯器 rice cooker} {言える say}?
+向井> 三[みっ]つ だ 。 「 ご飯[はん] が 炊[た]けました=炊く 」 「 ふた が 開[あ]いて います=いる 」 。 それ から … 。 | (It) is {三つ three}. "The {ご飯 rice} {炊けました is ready}." "The {ふた lid} {開いて+います is open}." {それ+から And}...
+samuel sad
+向井> 「 お疲[つか]れさま でした 」 。 私[わたし] が 、 入[い]れた=入れる 。 | "{お疲れさま+でした You've had a long day}." {私 I} {入れた put (that) in}.
+* wait .8
+西> … いい 言葉[ことば] です ね 。 | ...(Those) {です are} {いい good} {言葉 words}.
+西> どうして 、 入[い]れた=入れる ん です か 。 | {どうして Why} did (you) {入れた put (it) in}?
+向井> 一人[ひとり] で 食[た]べる 人[ひと] も 、 いる だろう 。 | There {いる are} {人 people} who {食べる eat} {一人+で alone}, {も too}, {だろう right}?
+向井> 会社[かいしゃ] に は 、 「 いらない=いる 」 と 言[い]われた=言う が ね 。 | {会社+に+は The company} {言われた told} (me), "(We) {いらない don't need} (it)."
+* wait .5
+[xn2cellar wide] Arai has come closer, and is listening in, purely as a professional.
+nishi 60 puzzled hold=xn2handset,r
+botan 170 happy
+samuel 280 plain
+新井> それ で 、 炊飯器[すいはんき] は 、 いつ しゃべる の ？ | {それ+で So} {いつ when} does the {炊飯器 rice cooker} {しゃべる talk}?
+西> 晩[ばん]ご飯[はん] の 時[とき] だけ だ そう です 。 お父[とう]さん が 、 電話[でんわ] を 始[はじ]める と 。 | {だけ Only} {時 at} {晩ご飯+の dinner}, {そう+です apparently}. {と When} {お父さん Dad} {始める starts} a {電話 phone call}.
+向井> ほう 。 人[ひと] を 見[み]て=見る 、 話[はな]す の か 。 賢[かしこ]い な 。 | {ほう Well}. (So it) {話す talks} {人+を+見て depending on the person}? (It) is {賢い smart}.
+新井> … うち の 製品[せいひん] に しては 、 賢[かしこ]すぎ ない ？ | ...(Isn't it) {賢すぎ too smart} {に+しては for} {うち+の our} {製品 product}?
+* sound squeak
+* wait .6
+西> … お父[とう]さん 、 って 言[い]いました=言う 、 今[いま] 。 | ...(I) {言いました said} "{お父さん Dad}" {今 just now}.
+向井> 言[い]った=言う な 。 どうして だ ？ | (You) {言った did say} (it). {どうして Why}?
+nishi plain
+西> 後[うし]ろ で 、 子[こ]ども の 足音[あしおと] が する ん です 。 | {後ろ+で In the background} (I) {する can hear} a {子ども+の child's} {足音 footsteps}.
+samuel happy
+向井> ほう 。 足音[あしおと] で 、 わかる よう に なった=なる か 。 | {ほう Oh}. (You) {わかる can tell} {で by} {足音 footsteps} {よう+に+なった now}?
+* wait .5
+% 炊飯器[すいはんき] さん に 代[か]わって ください | May I Speak to the Rice Cooker?
+[xn2callsplit mid] The two of them on the phone again. The customer is holding his phone to his ear.
+nishi 82 plain down,ear hold=xn2handset,r
+papa 258 tired down,ear hold=phone,r
+西> お客様[きゃくさま] 。 恐[おそ]れ入[い]ります が 、 炊飯器[すいはんき] に 、 代[か]わって いただけます=いただく か 。 | {お客様 Sir}. (I'm) {恐れ入ります very sorry}, {が but} {代わって+いただけます+か could (you) put} the {炊飯器 rice cooker} (on)?
+papa shock
+客> … は ？ | ...{は What}?
+* sound record-scratch
+[kitchen mid] The customer holds his phone out to a rice cooker. He can't believe that he's doing it.
++ xn2cooker 236 190 130
+papa 92 sweat down,hold hold=phone,r
+客> … 今[いま] 、 代[か]わります=代わる 。 … ペン を 、 取[と]って=取る きます=来る 。 | ...(I) will {代わります put (it) on} {今 now}. ...(I) will {取って+きます go and get} a {ペン pen}.
+* sound clock-tick
++ phone 166 150 30 back
+papa offL by=walk
+* wait 1
+[xn2cellar close] Nishi straightens up, and speaks as politely as they would to the president.
+nishi C plain down,ear hold=xn2handset,r
+西> はじめまして 。 カナリヤ の 西[にし] と 申[もう]します=申す 。 | {はじめまして Nice to meet you}. (I) am {申します called} {西 Nishi}, {カナリヤ+の from Kanariya}.
+* wait 1.2
+炊飯器> … ピッ 。 ご飯[はん] が 、 炊[た]けました=炊く 。 | ...{ピッ Beep}. The {ご飯 rice} {炊けました is ready}. | phone
+* wait .8
+nishi puzzled
+西> … 今[いま] 、 「 ピッ 」 って 、 口[くち] で 言[い]いました=言う よ ね 。 | ...{今 Just now} (you) {言いました said} "{ピッ beep}" {で with} (your) {口 mouth}, {よ+ね didn't you}?
+* sound rimshot
+* wait .8
+ユイ> … ばれた ？ | ...(Have I been) {ばれた found out}? | phone
+[kitchen mid] The customer has gone to look for a pen. Beside the rice cooker stands Yui, who is eight, with his phone against her ear.
+yui 110 sweat down,ear hold=phone,r
++ xn2cooker 236 190 130
+ユイ> お父[とう]さん に は 、 言[い]わないで 。 … お願[ねが]い 。 | {言わないで Don't tell} {お父さん+に+は Dad}. ...{お願い Please}.
+西> 炊飯器[すいはんき] の まね 、 上手[じょうず] です ね 。 いつ から です か 。 | (Your) {炊飯器+の rice cooker} {まね impression} {です is} {上手 good}. {いつ+から Since when}? | off
+yui plain
+ユイ> 春[はる] から 。 お父[とう]さん 、 いつも 電話[でんわ] して る から 。 | {から Since} {春 spring}. {から#2 Because} {お父さん Dad} is {いつも always} {電話+して+る on the phone}.
+* wait .6
+yui sad
+ユイ> 私[わたし] が 「 また カレー ？ 」 って 言[い]って も 、 「 うん 」 しか 言[い]わない=言う 。 でも 、 炊飯器[すいはんき] が 言[い]ったら=言う 、 びっくり して 、 こっち を 見[み]た=見る の 。 | {言って+も Even if} {私 I} say "{カレー Curry} {また again}?", (he) {しか+言わない only says} "{うん Mm}". {でも But} {言ったら when} the {炊飯器 rice cooker} said (it), (he) {びっくり+して was startled}, and {見た looked} {こっち (this) way}.
+* sound heartbeat
+* wait 1
+?? ユイ は 、 なぜ 炊飯器[すいはんき] の まね を して いる の です か 。 | お父[とう]さん に 、 話[はなし] を 聞[き]いて=聞く ほしい から です 。 | お父[とう]さん が 作[つく]る カレー が 、 好[す]き だ から です 。 | 壊[こわ]れた=壊れる 炊飯器[すいはんき] を 、 隠[かく]したい=隠す から です 。
+= curry | To her he says, "Mm." To the rice cooker he listens. So that's who she became. | Why does Yui pretend to be the rice cooker?
+^ ユイ が 話[はな]して も 、 お父[とう]さん は 「 うん 」 と しか 答[こた]えません 。 でも 、 炊飯器[すいはんき] が 話[はな]す と 、 こちら を 見[み]て くれました 。
+[xn2callsplit mid] The screen is split down the middle: Nishi on the left, and Yui on the right, holding the phone with both hands.
+nishi 82 sad down,ear hold=xn2handset,r
+yui 258 sweat down,ear hold=phone,r
+* mark secret
+?> ユイ | … お父[とう]さん に 、 言[い]う ？ | ...(Are you going to) {言う tell} {お父さん Dad}? | 西
+- right | 私[わたし] から は 、 言[い]いません=言う 。 ユイさん の 声[こえ] で 、 言[い]って みません か 。 | (I) {言いません won't tell} (him) {私+から+は myself}. {言って+みません+か Why don't (you) try telling} (him) {で in} {ユイさん+の your own} {声 voice}?
+- near | 私[わたし] から は 、 言[い]いません=言う 。 でも 、 うそ は よくない です よ 。 | (I) {言いません won't tell} (him) {私+から+は myself}. {でも But} {うそ lying} {よくない+です isn't good}. | … ほら 。 大人[おとな] は 、 すぐ 「 でも 」 って 言[い]う 。 | ...{ほら See}? {大人 Grown-ups} {言う say} "{でも but}" {すぐ right away}.
+- wrong | 本当[ほんとう] の こと を 、 お父様[とうさま] に お伝[つた]え します=する 。 | (I will) {お伝え+します report} the {本当+の true} {こと facts} {に to} {お父様 your father}. | えっ … 。 ピッ 。 ふた が 、 開[あ]いて います=いる 。 | {えっ What}...? {ピッ Beep}. The {ふた lid} {開いて+います is open}.
+&= good | 自分[じぶん] の 声[こえ] で | In Her Own Voice | 私からは with は means "not from me, at least". It keeps the secret, and leaves the door open for her to tell it.
+^ 「 私[わたし] から は 、 言[い]いません 」 の 「 は 」 は 、 「 ほか の 人[ひと] は 言[い]う か も しれない 」 と いう 意味[いみ] を 含[ふく]みます 。 西[にし] は 、 ユイ が 自分[じぶん] で 話[はな]せる よう に しました 。
+[kitchen mid] Yui stands in front of her father. He has come back with a pen in his hand.
+papa 248 puzzled hold=pen,r
+yui 92 sweat
+ユイ> … お父[とう]さん 。 また カレー ？ | ...{お父さん Dad}. {カレー Curry} {また again}?
+* wait 1
+papa shock
+客> … その 声[こえ] 。 | ...{その That} {声 voice}.
+* wait .8
+papa laugh
+客> なんだ … 。 炊飯器[すいはんき] に 、 怒[おこ]られて=怒る いた=いる ん じゃ なかった=ない の か 。 | {なんだ Oh}... (I) {ん+じゃ+なかった wasn't} {怒られて+いた being scolded} {に by} the {炊飯器 rice cooker}.
+&= oops | ふた が 開[あ]いて います=いる | The Lid Is Open | She asked you something in her own voice, and a でも or an お伝えします sent her straight back behind the rice cooker.
+^ ユイ は 、 初[はじ]めて 自分[じぶん] の 声[こえ] で 話[はな]しました 。 「 うそ は よくない 」 と 言[い]う 前[まえ] に 、 まず 、 安心[あんしん] させて あげたい ところ でした 。
+[kitchen mid] The customer is back. He stares at the rice cooker, and the rice cooker says nothing. Behind it, a side ponytail is showing.
+papa 92 puzzled
+yui 268 sweat
++ xn2cooker 236 190 130
+炊飯器> ピッ 。 … カレー が 、 炊[た]けました=炊く 。 | {ピッ Beep}. ...The {カレー curry} {炊けました is ready}. | off
+* wait .8
+客> … カレー は 、 炊[た]けない よ 。 | ...(You) {炊けない can't cook} {カレー curry} (in that).
+* wait .6
+papa happy
+客> ユイ 。 出[で]て=出る おいで 。 | {ユイ Yui}. {出て+おいで Come on out}.
+&= always
+[kitchen mid time=night cut=fade] Late that evening. The customer comes into the kitchen. It's very quiet.
+* clock 21:40
+* noise none
++ xn2cooker 236 190 130
+papa 92 tired
+客> … ユイ は 、 もう 寝[ね]た=寝る か 。 | ...(So) {ユイ Yui} is {もう already} {寝た asleep}.
+* sound melody
+* wait .6
+炊飯器> お疲[つか]れさま でした 。 | {お疲れさま+でした You've had a long day}. | off
+* wait 1
+papa puzzled
+客> … ユイ ？ | ...{ユイ Yui}?
+* wait 1.2
+papa happy
+客> … いや 。 今[いま] の は 、 本物[ほんもの] か 。 | ...{いや No}. {今+の Was that} the {本物 real} one?
+* sound sparkle
+* wait 1
+% 木曜日[もくようび] の 一分[いっぷん] | One Minute of Thursday
+[xn2cellar wide] The next day, a Thursday. Nishi has just finished a call.
+* clock 14:55
+* noise office
++ desk 190 168 128
+nishi 70 happy
+botan 230 smug down,cheek
+新井> それで 、 修理[しゅうり] は ？ | {それで So}, (what about) the {修理 repair}?
+西> 必要[ひつよう] ありません=ある 。 … 昨日[きのう] は 、 二人[ふたり] で オムレツ だった=だ そう です 。 | (It) {ありません isn't} {必要 needed}. ...{昨日 Yesterday} (it) {だった was} an {オムレツ omelet} {二人+で for the two of them}, {そう+です apparently}.
+* wait .6
+[xn2cellar wide] Mukai has got up, rather suddenly, and is on his way out.
+samuel 250 plain
+nishi 70 puzzled
+* clock 14:59
+向井> … 倉庫[そうこ] を 、 見[み]て=見る くる 。 | ...(I'll) {見て+くる go and check} the {倉庫 storeroom}.
+samuel offR by=walk
+西> 向井[むかい]さん 、 木曜日[もくようび] の 三時[さんじ] に なる と 、 いつも … 。 | {と+なる When} it gets to {三時 three} on {木曜日+の Thursday}, {向井さん Mukai} {いつも always}...
+* sound phone-ring
+* wait .5
+[xn2callsplit mid] The screen is split down the middle: Nishi on the left with the red handset, and Hayami on the right.
+nishi 82 happy down,ear hold=xn2handset4,r
+yone 258 happy down,ear hold=phone,r
+早見> あら 、 また あなた 。 うれしい わ 。 | {あら Oh}, {あなた you} {また again}. (I'm) {うれしい glad}.
+西> 早見[はやみ]さん 。 昔[むかし] の やかん は 、 ご主人[しゅじん] が 、 どちら で お求[もと]め に なった=なる ん です か 。 | {早見さん Hayami}. {どちら+で Where} did (your) {ご主人 husband} {お求め+に+なった purchase} the {昔+の old} {やかん kettle}?
+早見> 買[か]った=買う ん じゃ ない の 。 主人[しゅじん] は ね 、 昔[むかし] 、 そちら で 働[はたら]いて=働く いた=いる の よ 。 | (He) {ん+じゃ+ない didn't} {買った buy} (it). (My) {主人 husband}, {ね you see}, {働いて+いた worked} {そちら+で there} {昔 a long time ago}.
+* mark husband
+nishi shock
+西> … カナリヤ で ！ ？ | ...{で At} {カナリヤ Kanariya}?!
+* sound heartbeat
+* wait .8
+[xn2storeroom wide] The storeroom at the end of the cellar. Mukai stands with his back to us in front of an old cardboard box. He can hear every word.
+* noise none
++ xn2testbox 210 150 90
+samuel 100 plain back=1
+早見> とても 仲[なか] の いい お友達[ともだち]=友達 が いた=いる ん です って 。 お名前[なまえ] は … 、 何[なん] だった かしら 。 | (He) {いた had} a {とても very} {仲+の+いい close} {お友達 friend}, {って he said}. {何+だった+かしら What was} the {お名前 name}...? | off
+* wait 1
+[tabletop close] The label on the box. "1984. Test model. Mukai and Hayami."
++ xn2testbox 170 108 150
+* sound music-box
+* wait 2
+&= before
+[xn2cellar mid] Nishi, on their first day, holding a red handset as if it might bite.
+* noise none
+nishi 170 sweat down,ear hold=xn2handset4,r
+西> 木曜日[もくようび] の 三時[さんじ] 。 早見[はやみ]さん の やかん は 、 「 違[ちが]う 歌[うた] 」 を 歌[うた]う そう です 。 | {三時 Three} on {木曜日+の Thursday}. {早見さん+の Hayami's} {やかん kettle} {歌う sings} a "{違う wrong} {歌 song}", {そう+です apparently}. | off
+[xn2cellar close time=evening] Mukai, his eyes very far away.
+samuel C sad
+向井> その 歌[うた] が 入[はい]った=入る やかん は 、 一台[いちだい] だけ 。 … 盗[ぬす]まれた=盗む 。 | {だけ Only} {一台 one} {やかん kettle} had {その that} {歌 song} {入った in} (it). ...(It) {盗まれた was stolen}. | off
+* wait .5
+&= next | あひる が 、 いない=いる | The Duck Is Missing
+[xn2cellar mid] Arai is on the phone, and she's sweating.
+* noise office
+botan 170 sweat down,ear hold=xn2handset,r
+新井> … お客様[きゃくさま] の 、 おっしゃる 、 とおり 、 で … 。 で … 。 で も … ！ | ...(It) is, {お客様+の sir}, {とおり just as} (you) {おっしゃる say}, {で b}... {で#2 b}... {で#3+も but}...!
+? お客[きゃく]さん の 炊飯器[すいはんき] が 、 本当[ほんとう] に 言[い]える=言う 言葉[ことば] は 、 どれ です か 。 | 「 お疲[つか]れさま でした 」 です 。 | 「 また カレー です か 」 です 。 | 「 電話[でんわ] は 、 あと に しません=する か 」 です 。
+= curry | There are only three, and that's the one Mukai put in himself. The others came from somebody small. | Which of these can the customer's rice cooker really say?
+^ 炊飯器[すいはんき] が 言[い]える の は 、 「 ご飯[はん] が 炊[た]けました 」 「 ふた が 開[あ]いて います 」 「 お疲[つか]れさま でした 」 の 三[みっ]つ です 。 ほか は 、 ユイ の 言葉[ことば] でした 。
+? 西[にし] は 、 なぜ 人[ひと] が 話[はな]して=話す いる と 気[き]づきました か 。 | 「 ピッ 」 と いう 音[おと] が 、 機械[きかい] の 音[おと] で は なかった=ない から です 。 | 炊飯器[すいはんき] が 、 歌[うた] を 歌[うた]わなかった=歌う から です 。 | お客[きゃく]さん が 、 先[さき] に 教[おし]えて=教える くれた=くれる から です 。
+= secret | 口で言いましたよね. A real beep isn't pronounced. | How did Nishi notice that it was a person talking?
+^ 「 ピッ 」 と いう 音[おと] を 、 口[くち] で 言[い]って いました 。 本物[ほんもの] の 炊飯器[すいはんき] なら 、 そんな ふう に は 聞[き]こえません 。
+? 向井[むかい]さん が 、 三時[さんじ] の 前[まえ] に 出[で]て=出る いった=行く の は 、 なぜ だ と 考[かんが]えられます=考える か 。 | 早見[はやみ]さん の 電話[でんわ] を 、 聞[き]く の が つらい から です 。 | 倉庫[そうこ] の 掃除[そうじ] を 、 頼[たの]まれて=頼む いた=いる から です 。 | 炊飯器[すいはんき] を 、 取[と]り=取る に 行[い]った=行く から です 。
+= husband | He said the kettle was stolen. Her husband worked here, and had a very good friend. Look at the two names on the box. | Why do you think Mukai left just before three?
+^ 箱[はこ] に は 、 「 向井[むかい] ・ 早見[はやみ] 」 と 書[か]いて ありました 。 早見[はやみ]さん の ご主人[しゅじん] と 、 向井[むかい]さん は 、 友達[ともだち] だった よう です 。
+~ 〜くせに, "even though it's only a...", always complains. 〜わけがない: there's no way. 申しておりました lowers your own side, and today your side is a rice cooker. おっしゃいました raises it above the customer.
+^ 「 炊飯器[すいはんき] が 申[もう]して おりました 」 は 、 自分[じぶん] の 会社[かいしゃ] の 物[もの] を 低[ひく]く する 、 少[すこ]し おかしな 言[い]い方[かた] です 。 「 おっしゃいました 」 を 使[つか]う と 、 炊飯器[すいはんき] が お客様[きゃくさま] より 偉[えら]く なります 。

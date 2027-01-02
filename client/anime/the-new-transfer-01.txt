@@ -368,7 +368,7 @@ miura puzzled
 * noise waves
 isamu 200 plain
 * wait .8
-岩田> 本社[ほんしゃ] の 封筒[ふうとう] を 見[み]る の は 、 これ で 三[みっ]つ目[め] です 。 | {これ This} {です is} {三つ目 the third} {封筒 envelope} (I) have {見る seen} from {本社 head office}.
+岩田> … 本社[ほんしゃ] の 封筒[ふうとう] は 、 これ で 三[みっ]つ目[め] です 。 | {これ This} {です is} {三つ目 the third} {封筒 envelope} from {本社 head office}.
 ? 小林[こばやし] の 話[はなし] で は 、 三時[さんじ] を 過[す]ぎる と 、 部長[ぶちょう] は どう なります=なる か 。 | 機嫌[きげん] が 悪[わる]く=悪い なります=なる 。 | 眠[ねむ]く=眠い なります=なる 。 | うち へ 帰[かえ]ります=帰る 。
 = mood | 三時までに着かないと、機嫌が悪くなる: after three, the boss gets in a bad mood, and kicks the desk. | What happens to the boss after three o'clock, according to Kobayashi?
 ^ 「 三時[さんじ] まで に 着[つ]かない と 、 機嫌[きげん] が 悪[わる]く なる 」 と 言[い]って いました 。 怒[おこ]る と 、 机[つくえ] を 蹴[け]ります 。

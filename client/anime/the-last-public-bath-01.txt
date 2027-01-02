@@ -84,9 +84,9 @@ tomizawa 248 puzzled hold=xn2washtub,both
 [xn2bathlobby wide cut=wipe] The lobby. Yuge sits up at the high desk, as she does every day. On the wall hang seven wooden tags, next to a big old clock.
 * noise none
 + xn2bandai 170 164 90
-yuge 170 happy under=1
-tomizawa 60 angry
-nagi 284 sweat
+yuge 170 happy under=1 feet=socks
+tomizawa 60 angry feet=socks
+nagi 284 sweat feet=socks
 弓削> 今年[ことし] で 、 もう 七十八[ななじゅうはち] だ から ね 。 湯[ゆ] を 沸[わ]かす の も 、 大変[たいへん] に なって きた の よ 。 | (I) {だ am} {もう already} {七十八 seventy-eight} {今年 this year}, {ね you know}. {沸かす Heating} the {湯 water} has {なって+きた gotten} {大変 hard}, {も too}.
 富沢> それ で 、 やめる の か 。 急[きゅう] に 。 | {それ+で So} (you) are {やめる quitting}? {急 All of a sudden}?
 [tabletop close] The board with seven wooden tags. Six have names on them. The seventh has only a question mark.
@@ -177,8 +177,8 @@ madoka offR by=run
 ナギ> … また 明日[あした] 、 か 。 | ..."{また+明日 See you tomorrow}," huh.
 [xn2bathlobby wide] Tomizawa, pink in the face, stands in front of the fridge with a bottle of milk. Nagi is wiping the floor beside him.
 * sound pop
-tomizawa 236 happy hold=xn2milk,r
-nagi 110 plain hold=mop,l
+tomizawa 236 happy hold=xn2milk,r feet=socks
+nagi 110 plain hold=mop,l feet=socks
 富沢> ぷはあ 。 … なあ 、 ナギ 。 | {ぷはあ Aaah}. ...{なあ Hey}, {ナギ Nagi}.
 [xn2bathlobby mid] Tomizawa turns the empty bottle around in his hands. He isn't looking at Nagi.
 nagi 92 plain
@@ -201,8 +201,8 @@ tomizawa C sweat
 * clock 23:30
 * noise none
 + xn2bandai 110 164 84
-nagi 110 tired under=1
-yuge 250 plain
+nagi 110 tired under=1 feet=socks
+yuge 250 plain feet=socks
 * sound coin-drop
 ナギ> 今日[きょう] は 、 十九人[じゅうきゅうにん] 。 … 札[ふだ] は 、 だれ も 裏返[うらがえ]さなかった=裏返す ね 。 | {今日 Today}, {十九人 nineteen people}. ...{だれ Nobody} {裏返さなかった turned over} (their) {札 tag}.
 弓削> みんな 、 やさしい から ねえ 。 言[い]いにくい=言う ん でしょう 。 | {みんな Everybody} is {やさしい kind}, {から so} (it) is {でしょう probably} {言いにくい hard to say}.

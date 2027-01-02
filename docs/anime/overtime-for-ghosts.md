@@ -33,7 +33,9 @@ N2, step 7. **This page gives away the ending.** The rules are in [ANIME.md](../
 
 **Episodes:** 1 One Line to Go · 2 Tomatoes · 3 The Fax · 4 Last Tuesday · 5 Zero · 6 The Chair by the Window · 7 Nobody Read It · 8 The Last Line
 
-**Voices:** Asahina Z, Kinoshita K, Mizuno L, Sakaki R.
+**Voices:** Asahina Z, Kinoshita K, Mizuno L, Sakaki R, Minoru (Kinoshita today, at seventy) J.
+
+**From episode 2:** the living Kinoshita, Minoru, is seventy, grows tomatoes two stations away, and is tired at ten every night, because the Kinoshita at the desk starts work then. When the one at the desk rests for ten minutes, the other isn't tired. Minoru left the report on his desk in 1988, and it was gone the next day. Nobody mentioned it, and yet it has three bosses' seals. He can't remember what came after "First of all". At the end a strip comes out of the fax machine.
 
 **Looks** (copy these lines into every episode):
 
@@ -42,4 +44,5 @@ N2, step 7. **This page gives away the ending.** The rules are in [ANIME.md](../
 @ person kinoshita hair=side,black skin=1 looks=masculine glasses=square top=suit,gray legs=pants,gray shoes=black
 @ person mizuno hair=bun,brown skin=3 looks=feminine body=broad glasses=round top=blazer,purple,white legs=pants,black shoes=black
 @ person sakaki hair=crop,gray skin=4 looks=masculine body=broad beard=moustache top=shirt,navy legs=pants,navy shoes=black
+@ person minoru hair=thinning,white skin=1 looks=masculine age=older glasses=square top=shirt,green legs=pants,brown shoes=black
 ```

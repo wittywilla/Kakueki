@@ -280,6 +280,11 @@
 @ theme minutes-of-the-meeting
 @ season 1 8 | 最後[さいご] の 議事録[ぎじろく] | The Last Minutes
 @ about A toy company is going under, and according to the minutes everything's fine. Each episode, somebody else takes the notes, and leaves something out.
+## the-piano-in-the-station | N2 | 待合室[まちあいしつ] の ピアノ | The Piano in the Station
+@ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
+@ theme the-piano-in-the-station
+@ season 1 8 | また 明日[あした] | See You Tomorrow
+@ about One piano in a small station, and many players. They all know the same tune, and every one of them stops one note before the end.
 ## the-appraisers-eye | N2 | 鑑定人[かんていにん] の 目[め] | The Appraiser's Eye
 @ studio スタジオ 乗[の]り 越[こ]し | Studio Norikoshi
 @ theme the-appraisers-eye

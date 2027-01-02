@@ -32,6 +32,8 @@ Minegishi is twenty-four, and has just been left a building: Tsubame-so, ten old
 
 **Voices:** Minegishi W, Tōyama D, Kubota S, Nao F.
 
+**From episode 2:** there is no room 205. Its wall was taken out, and the space is part of Kishi's 204, which has two kitchens. He knew, and said nothing. "Swallow" has paid 38,000 yen for 205 every month for twenty-eight years, 336 payments, and none of it was ever spent. Eight months were owed before that. Minegishi's grandmother circled the 25th on every year's calendar and wrote "205: it came", and Minegishi has gone on doing it. Tōyama knows more than she says. Nobody knows who Swallow is.
+
 **Looks** (copy these lines into every episode):
 
 ```text

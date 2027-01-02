@@ -36,6 +36,8 @@ Nagase is new at the dam office. She's been sent down with a notice: from next y
 @ person numata hair=side,gray skin=2 looks=masculine glasses=square top=suit,charcoal,white legs=pants,charcoal shoes=black
 ```
 
+**From episode 2:** The houses in the new village stand in the same order as in the old one. · The "fish whisker" is a blue brush bristle. · Numata writes one night inspection in the log every night. · The machine has one arm with a brush, and Numata steers it around walls that aren't there any more. · Nagase has until next week to read out the notice.
+
 **Level:** people interrupt, and mean more than they say. From N2: 〜どころか, 〜つつある, 〜かねる, 〜ものの, 〜とされている, 〜ないことはない, 〜きり, 〜次第, 当分の間.
 
 **Episodes:** 1 I'm Home · 2 The Swept Steps · 3 Riku's Fish · 4 The Man Who Signed · 5 One Arm and a Brush · 6 By the Front Door
