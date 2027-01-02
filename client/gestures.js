@@ -97,7 +97,7 @@ function board(b, { t, say, J }) {
   return h('div.gsboard', h('table', b.cap && h('caption', J(b.cap, { tap: false })), b.head && h('thead', h('tr', b.head.map(x => h('th', { scope: 'col' }, cell(x))))), h('tbody', b.rows.map(r => h('tr', r.map((x, i) => (i ? h('td', cell(x)) : h('th', { scope: 'row' }, cell(x)))))))), b.note && h('p.gsnote', key(b.note, x => J(x, { tap: false }))));
 }
 // The key under a table or a form, one mark to a line or as many as fit, never run together.
-const key = (src, J) => src.split(/\u3000+|\s+(?=※)/).map(x => h('span.gskey', J(x)));
+const key = (src, J) => src.split(/\u3000+|\s+(?=※)/).map(x => { const m = x.match(/^([◎○△×※－]|満\[まん\]) (.+)$/); return h('span.gskey', m ? [h('b', J(m[1])), J(m[2])] : J(x)); });
 function source(f, ja) { return h('p.gssrc', h('a', { href: f.src[1], target: '_blank', rel: 'noopener noreferrer' }, h('span', { lang: 'ja' }, f.src[0])), ' ', h('span.gson', ja ? h('span', { lang: 'ja' }, `確認 ${f.on}`) : `Checked ${f.on}`)); }
 
 // ---- Lessons: look at one thing, then use it. ----
@@ -141,9 +141,9 @@ async function playTell(k) {
 export const fingers = n => (n === 0 || n === 10 ? 'spread front' : n <= 5 ? `in${n} front` : `in${10 - n} front`);
 async function playCount(k) {
   const { lv, ja, t, J, g, show, head, next, look, ask, aloud, story, voice, live } = k, c = COUNT[lv]; let right = 0;
-  show(head('wave', h('h2', t(c.title)), h('p', t(c.about))), h('p.gssoft', t('along'))); if (c.tally) fill(k.pic, tally(0, k)); else look({ hand: fingers(0) }); await next('start');
+  show(head('wave', h('h2', t(c.title)), h('p', t(c.about))), !c.tally && h('p.gssoft', t('along'))); if (c.tally) fill(k.pic, tally(0, k)); else look({ hand: fingers(0) }); await next('start');
   await new Promise(done => { let n = 0; const top = c.words.length;
-    const step = () => { const w = n && c.words[n - 1]; if (c.tally) fill(k.pic, tally(n, k)); else look({ hand: fingers(n), tone: 2 }); show(head(n === top ? 'cheer' : 'happy', h('h2', n ? [J(w[0]), !ja && h('span.tr', { hidden: !k.en }, w[1])] : t(c.title)), n ? h('p.gsbig', { 'aria-hidden': 'true' }, String(c.numbers ? c.numbers[n - 1] : n)) : h('p', t('along')))); if (n) aloud(null, w);
+    const step = () => { const w = n && c.words[n - 1]; if (c.tally) fill(k.pic, tally(n, k)); else look({ hand: fingers(n), tone: 2 }); show(head(n === top ? 'cheer' : 'happy', h('h2', n ? [J(w[0]), !ja && h('span.tr', { hidden: !k.en }, w[1])] : t(c.title)), n ? h('p.gsbig', { 'aria-hidden': 'true' }, String(c.numbers ? c.numbers[n - 1] : n)) : h('p', t(c.tally ? c.about : 'along')))); if (n) aloud(null, w);
       fill(g.foot, h('button.btn.main.wide', { onclick: () => { if (n === top) return done(); n++; sfx('tap'); step(); } }, t(n === top ? 'next' : c.tally ? 'stroke' : n >= 5 ? 'open' : 'fold'))); g.foot.querySelector('button').focus({ preventScroll: true }); }; step(); });
   await live();
   for (const x of shuffle(c.ask)) {
