@@ -69,7 +69,7 @@ mori sweat
 ?> 森 | な 、 何[なん] だ 。 通[とお]っちゃ=通る いけない の か 。 | {な W}-{何 what}? {いけない Is there a rule against} {通っちゃ passing by}? | 颯太
 - right | いいえ 。 ちょうど お茶[ちゃ] を 入[い]れた=入れる ところ です 。 よろしければ 、 中[なか] へ どうぞ 。 | {いいえ No}. (I) have {ちょうど just} {入れた made} {お茶 tea}. {どうぞ Please} come {中+へ inside}, {よろしければ if you like}.
 - near | いいえ 。 でも 、 たまたま に して は 、 よく いらっしゃいます=いらっしゃる ね 。 | {いいえ No}. {でも But} {いらっしゃいます you come} {よく rather often} {に+して+は for} "{たまたま by chance}". | … う 。 帰[かえ]る 。 道[みち] を 間違[まちが]えた=間違える だけ だ ！ | ...{う Ugh}. (I)'m {帰る going home}. (I) {だけ just} {間違えた took the wrong} {道 street}!
-- wrong | レシピ を 、 盗[ぬす]み=盗む に 来[き]た=来る ん です か 。 | Have (you) {来た come} {盗み+に to steal} the {レシピ recipe}? | ぬ=塗る 、 盗[ぬす]む ！ ？ この 森[もり] が ！ ？ | {ぬ St}-{盗む steal}?! {この+森 Me, Mori}?!
+- wrong | レシピ を 、 盗[ぬす]み=盗む に 来[き]た=来る ん です か 。 | Have (you) {来た come} {盗み+に to steal} the {レシピ recipe}? | ぬ 、 盗[ぬす]む ！ ？ この 森[もり] が ！ ？ | {ぬ St}-{盗む steal}?! {この+森 Me, Mori}?!
 * wait .8
 [xn2sweetroom mid] The workshop. Chitose is washing beans, and doesn't turn a hair.
 chitose 92 plain wear=apron
@@ -174,7 +174,7 @@ sota 248 plain wear=apron
 颯太> … 祖父[そふ] は 、 怒[おこ]りました=怒る か 。 | ...Did (my) {祖父 grandfather} {怒りました get angry}?
 配達員> いいえ 。 手紙[てがみ] を 、 火[ひ] の そば に 干[ほ]して=干す 。 「 たまたま 、 焦[こ]がした=焦がす の が ある 」 って 、 一[ひと]つ くれました=くれる 。 | {いいえ No}. (He) {干して dried} the {手紙 letter} {そば by} the {火 fire}. And (he) {くれました gave} (me) {一つ one}, {って saying} "{ある There's} one (I) {たまたま happened} to {焦がした scorch}".
 sota shock
-配達員> 茶色[ちゃいろ] くて=い 、 ぱりぱり で 、 おせんべい みたい で … 。 | (It) was {茶色 brown} and {ぱりぱり crisp}, {みたい like} a {おせんべい rice cracker}...
+配達員> 茶色[ちゃいろ]くて=茶色い 、 ぱりぱり で 、 おせんべい みたい で … 。 | (It) was {茶色 brown} and {ぱりぱり crisp}, {みたい like} a {おせんべい rice cracker}...
 * mark cracker
 * wait .8
 [tabletop close] The brown Nagori on its dish, with its crisp, toasted skin.

@@ -94,7 +94,7 @@ ayase plain
 [xn2editroomnight mid] Emoto blows their nose, and looks at the cover with the yellow band as if they'd never seen it before.
 ayase 92 plain
 emoto 248 sad hold=xn2memoir,r
-江本> 私[わたし] 、 八十万部[はちじゅうまんぶ] 売[う]って=売る おきながら=起きる 、 一度[いちど]も 、 読[よ]んで=読む いません=いる でした 。 | {私 I} {売って+おきながら sold} {八十万部 eight hundred thousand copies}, (and) (I) {一度も never once} {読んで+いません+でした read} (it).
+江本> 私[わたし] 、 八十万部[はちじゅうまんぶ] 売[う]って=売る おきながら=おく 、 一度[いちど]も 、 読[よ]んで=読む いません=いる でした 。 | {私 I} {売って+おきながら sold} {八十万部 eight hundred thousand copies}, (and) (I) {一度も never once} {読んで+いません+でした read} (it).
 綾瀬> 知[し]って=知る います=いる 。 | (I) {知って+います know}.
 emoto shock
 江本> 知[し]って=知る いた=いる ん です か ！ | (You) {知って+いた knew}?!
