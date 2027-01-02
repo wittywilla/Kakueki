@@ -23,7 +23,7 @@ const DEFS = `<defs><pattern id="dots" width="6" height="6" patternUnits="userSp
 // ---------- People ----------
 const eyes = (y = -2) => [-9, 9].map(x => o(x, y, 2.8, 3.8, K, 0) + `<circle cx="${x + 1}" cy="${y - 1.5}" r="1" fill="${W}"/>`).join('');
 const blush = () => p('M-19 5l-2 4M-15 5l-2 4M15 5l-2 4M19 5l-2 4', 'none', LW * .55, M);
-const HEART = 'M0 5q-7-4.500-7-9a3.500 3.500 0 0 1 7-1.500a3.500 3.500 0 0 1 7 1.500q0 4.500-7 9z';
+export const HEART = 'M0 5q-7-4.500-7-9a3.500 3.500 0 0 1 7-1.500a3.500 3.500 0 0 1 7 1.500q0 4.500-7 9z';
 // Mouth shapes for the five vowels and a closed one, for figures that talk. Only one shows at a time. `snout` ones are smaller and sit under a nose.
 const IN = '#8C2F3C', TONGUE = '#F08A86';
 const speech = snout => {
@@ -298,8 +298,9 @@ const chead = mood => part('f-ears', fleece(p('M43 88C38 62 38 40 46 34S76 43 90
   + fleece(`<path d="${C_HEAD}" fill="${W}"/><path d="M38.8 96.3C42.8 71.7 62.4 57.4 89.5 54.5C89 74 77 89 60 91Q48 92 38.8 96.3z" fill="${K}"/><path d="M116.4 55.4C139.1 59.4 155.6 72 160.5 92.700Q150 89 139 88C125 86 117 72 116.4 55.4z" fill="${DOTS}"/>` + p(C_HEAD))
   + p('M45 121l-3 7M52 122l-3 7M59 123l-3 7M141 123l3 7M148 122l3 7M155 121l3 7', 'none', 2.6, M)
   + features((CAT[mood] || CAT[{ eat: 'cream', dizzy: 'sweat', laugh: 'proud', tired: 'sleepy' }[mood]] || CAT.happy)()) + `<path d="M96.5 112h7q2 0 .8 1.8l-3 3.4q-1.3 1.2-2.6 0l-3-3.4q-1.2-1.8.8-1.8z" fill="${K}"/>`
-  + tint({ k: 'cap', name: 'mike' }, inked('M66 54C52 36 66 19 100 19S148 36 134 54z', DENSE) + p('M65 50Q100 38 135 50L137 64Q100 52 63 64z', W) + p('M62 63Q100 48 138 63Q130 75 100 72Q70 75 62 63z', K, LW * .6) + o(100, 46, 7.5, 7.5, W, LW * .6));
-const ctail = (d, tip) => tube(d, 15, DOTS) + p(tip, 'none', 15 + LW * 2), cleg = (d, x, y) => tube(d, 14) + o(x, y, 10.5, 7), bell = (x, y) => o(x, y, 6, 6, W, LW * .6);
+  + tint({ k: 'cap', name: 'mike' }, inked('M66 54C52 36 66 19 100 19S148 36 134 54z', DENSE) ) + tint({ k: 'band', name: 'mike' }, p('M65 50Q100 38 135 50L137 64Q100 52 63 64z', W)) + tint({ k: 'peak', name: 'mike' }, p('M62 63Q100 48 138 63Q130 75 100 72Q70 75 62 63z', K, LW * .6)) + tint({ k: 'badge', name: 'mike' }, o(100, 46, 7.5, 7.5, W, LW * .6));
+const TIP = '#66525B', tailTip = (d, w) => p(d, 'none', w + LW * 2) + (paint ? p(d, 'none', w, TIP) : '');
+const ctail = (d, tip) => tube(d, 15, DOTS) + tailTip(tip, 15), cleg = (d, x, y) => tube(d, 14) + o(x, y, 10.5, 7), bell = (x, y) => o(x, y, 6, 6, W, LW * .6);
 const CBODY = p('M40 150Q38 128 66 128H112Q134 128 134 152Q134 172 112 172H62Q42 172 40 150z', W) + `<path d="M70 129H102Q104 144 90 150Q74 148 70 129z" fill="${DOTS}"/><path d="M41 148Q40 136 50 131Q58 142 50 156Q43 156 41 148z" fill="${K}"/>`; // his body side-on
 // Mike off his haunches. Each pose faces right, with the head at [x, y, scale, tilt] in his 200 by 200 box.
 const C_POSE = {
@@ -321,9 +322,9 @@ function cat(mood, q, mirror = 1) {
     const arms = (q.a ? q.a.split(' ') : []).flatMap(a => C_SET[a] || [a]).filter(a => C_ARM[a]), back = arms.filter(a => /^up|point/.test(a)), front = arms.filter(a => !back.includes(a));
     const limb = a => part(a.endsWith('l') ? 'f-arm-l' : 'f-arm-r', fleece(tube(C_ARM[a][0], 16) + (a === 'point' ? tube('M170 150L190 141', 6) : '')));
     const held = (q.hold ? (typeof q.hold[0] === 'string' ? [q.hold] : q.hold) : []).map(([n, s, size, rot]) => { const [ax, ay, ds, dr] = GRIP[n] || [0, 0, 100, 0], at = s === 'r' ? [173, 132] : s === 'l' ? [27, 132] : n === 'stampbook' ? [78, 168] : [100, 160]; /* a book hangs from the mouth, so the face stays clear */ return `<g transform="translate(${at[0]} ${at[1]}) scale(${s === 'l' ? -1 : 1} 1) rotate(${rot ?? dr}) scale(${(size || ds) / 100 / CS}) translate(${-ax} ${-ay})">${tint({ k: 'prop', name: n }, PROP[n])}</g>`; }).join('');
-    out = (q.tail === 0 || q.close ? '' : part('f-tail', fleece(tube(C_TAIL, 16, DOTS) + p('M25 164Q23 151 33 150', 'none', 16 + LW * 2))))
+    out = (q.tail === 0 || q.close ? '' : part('f-tail', fleece(tube(C_TAIL, 16, DOTS) + tailTip('M25 164Q23 151 33 150', 16))))
       + back.map(limb).join('') + part('f-body', fleece(p(C_BODY, W) + `<path d="M121 149Q134 160 133 182Q119 178 121 149z" fill="${DOTS}"/>` + o(85, 189, 13, 8.5) + o(115, 189, 13, 8.5))
-      + tint({ k: 'cap', name: 'mike' }, p('M68 146Q100 158 132 146L131 154Q100 167 69 154z', K, LW * .4) + o(100, 163, 6.5, 6.5, W, LW * .6)) + part('f-head', chead(mood))) + front.map(limb).join('') + held;
+      + tint({ k: 'collar', name: 'mike' }, p('M68 146Q100 158 132 146L131 154Q100 167 69 154z', K, LW * .4)) + tint({ k: 'badge', name: 'mike' }, o(100, 163, 6.5, 6.5, W, LW * .6)) + part('f-head', chead(mood))) + front.map(limb).join('') + held;
   }
   LW = keep; return `<g transform="scale(${CS}) translate(-100 -195)">${out}</g>`;
 }

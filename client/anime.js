@@ -19,7 +19,7 @@ const seen = a => S.data.scenes?.[a.id] || {}, read = f => fetch('/anime/' + f).
 const svg = (x, view = '0 0 340 200') => `<svg viewBox="${view}" preserveAspectRatio="xMidYMid slice" aria-hidden="true">${PATTERNS}${x}</svg>`;
 const fig1 = (n, x, mood, q, cam) => placed({ cam, who: [[n, x, mood, q]] })[0], drawn = f => `<g transform="scale(${f.k * f.mirror} ${f.k})">${cel(f)}</g>`;
 const item = ([n, , , size = 100, q = {}]) => `<g transform="rotate(${q.turn || 0}) scale(${size / 100})">${thing(n)}</g>`;
-const room = (bg, wide) => `<rect x="-60" y="-60" width="460" height="320" fill="${wallOf(bg)}"/>${place(bg, wide)}`;
+const room = (bg, wide, time) => `<rect x="-60" y="-60" width="460" height="320" fill="${wallOf(bg)}"/>${place(bg, wide, time)}`;
 
 // Where each episode was left, on this device: { id: { s, i, answers, far, name } }.
 const places = () => { try { return JSON.parse(localStorage.getItem('kk-anime')) || {}; } catch { return {}; } }, putPlace = (id, v) => { try { const all = places(); if (v) all[id] = v; else delete all[id]; localStorage.setItem('kk-anime', JSON.stringify(all)); } catch {} };
@@ -104,7 +104,7 @@ export async function watchAnime(id) {
   const light = t => { const [c, o] = LIGHT[t] || ['#FFF', 0]; shade.style.background = c; shade.style.opacity = o; }, weather = w => { sky.className = 'tvsky ' + (w || 'none'); fill(sky, w && w !== 'none' && Array.from({ length: w === 'rain' ? 34 : 18 }, (_, i) => h('i', { style: `left:${(i * 37 + 11) % 104 - 2}%;--d:-${((i * .618) % 1 * 6).toFixed(2)}s;--s:${(.7 + (i * .37) % 1 * .7).toFixed(2)}` }))); };
   function setScene(n) {
     const x = reel[n]; shown = n; figs = new Map(); things = new Map(); world.innerHTML = svg('<g class="far"></g><g class="near"><g class="behind"></g><g class="cast"></g><g class="front"></g></g>'); const f = c => world.querySelector('.' + c);
-    stage = { scene: x, far: f('far'), near: f('near'), behind: f('behind'), cast: f('cast'), front: f('front') }; stage.far.innerHTML = `<g class="tvplace ${x.bg}">${room(x.bg, x.cam === 'wide')}</g>`; world.className = 'tvworld on-' + x.bg;
+    stage = { scene: x, far: f('far'), near: f('near'), behind: f('behind'), cast: f('cast'), front: f('front') }; stage.far.innerHTML = `<g class="tvplace ${x.bg}">${room(x.bg, x.cam === 'wide', x.time)}</g>`; world.className = 'tvworld on-' + x.bg;
     onScreen(x.ahead ? T('ahead') : x.recap ? T('recap') : clock); for (const p of x.prop || []) addThing(p); for (const w of x.who || []) addFig(w[0], w[1], w[2], w[3]); cam({ x: 170, y: 100, z: 1 }); light(x.time); weather(x.weather); describe(x.alt);
   }
   // Moves somebody across the stage, walking on twos like a real cartoon.

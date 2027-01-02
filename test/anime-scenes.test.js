@@ -3,6 +3,8 @@ import test from 'node:test';
 import assert from 'node:assert/strict';
 import fs from 'node:fs';
 import { parseStories } from '../client/story-text.js';
+import { cel, place } from '../client/anime-art.js';
+import { NAMES, placed } from '../client/manga-art.js';
 const DIR = new URL('../client/anime/', import.meta.url);
 // A thing that a description can name, and everything that draws it: a prop, something held or worn, a figure, a pose or a place that has one in it.
 const SHOWN = {
@@ -26,3 +28,16 @@ for (const f of fs.readdirSync(DIR).filter(f => /^n\d.*\.txt$/.test(f))) test(`$
   assert.deepEqual(scenes.filter(x => !(UNSEEN[f] || []).some(r => r.test(x.alt))).map(x => [x.alt, missing(x)]).filter(([, l]) => l.length), []);
 });
 test('the check notices a thing that was left out', () => assert.deepEqual(missing({ alt: 'Haru sits at a low table.', bg: 'room', who: [['haru', 170, 'plain', {}]], steps: [] }), ['low table']));
+
+test('everybody is drawn in color, in every mood, with pink heart eyes', () => {
+  for (const name of NAMES.figures) for (const mood of NAMES.moods) {
+    const [f] = placed({ cam: 'wide', who: [[name, 170, mood, {}]] }), s = cel(f);
+    assert.ok(typeof s === 'string' && s.length > 500 && !/undefined|NaN/.test(s), `${name} ${mood} is missing`);
+    if (mood === 'love') assert.match(s, /#F0506E/, `${name} has the wrong heart eyes`);
+  }
+});
+test('places keep their own colors: blue sea, green trees, a red torii, and a moon in the library only at night', () => {
+  assert.match(place('beach', true), /M-10 210V[^>]*fill="#F7E3B0"/); assert.match(place('shrine', true), /M45 162L50[^>]*fill="#E5573F"/);
+  assert.match(place('park', true), /M112 208Q150[^>]*fill="#EBD9B4"/); assert.match(place('class', true), /#3F6B57/);
+  assert.match(place('library', true, 'night'), /#2E3468.*#FFF3C4/s); assert.doesNotMatch(place('library', true), /#2E3468/);
+});

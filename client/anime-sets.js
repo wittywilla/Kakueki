@@ -75,7 +75,7 @@ const cabin = b(-45, -150, 90, 150, '#F7F0DC', 0, 2.4) + b(-32, -122, 64, 44, '#
 add('trainopen', side(cabin + b(-50, -150, 9, 150, '#E6EBEF', 0, 2.2) + b(41, -150, 9, 150, '#E6EBEF', 0, 2.2), '#9ED3E6'), [260, 172]);
 add('trainshut', side(flat(-44, -150, 88, 150, '#DCEFF5') + leaf(-44, '#9ED3E6') + leaf(0, '#9ED3E6'), '#9ED3E6'), [260, 172]);
 add('lasttrain', side(flat(-44, -150, 88, 150, '#FFE9A0') + leaf(-44, '#FFE08A') + leaf(0, '#FFE08A'), '#FFE08A', 1), [260, 172]);
-add('lasttrainopen', side(cabin.replace('#F7F0DC', '#FFF0BE') + b(-50, -150, 9, 150, '#E6EBEF', 0, 2.2) + b(41, -150, 9, 150, '#E6EBEF', 0, 2.2), '#FFE08A', 1), [260, 172]);
+add('lasttrainopen', side(cabin.replace('#F7F0DC', '#FFF0BE').replace('#BFE3F2', '#2E3468') + b(-50, -150, 9, 150, '#E6EBEF', 0, 2.2) + b(41, -150, 9, 150, '#E6EBEF', 0, 2.2), '#FFE08A', 1), [260, 172]);
 // The lit train with one clear window (106 to the right of the doors), for somebody to look out of. Put "traininside" behind them.
 add('lasttrainwindow', SET_PROPS.lasttrain.replace('M46-172H260V0H46z"', 'M46-172H260V0H46zM64-120V-66H148V-120z" fill-rule="evenodd"').replace(/<rect x="64" y="-120" width="84" height="54" rx="7" fill="[^"]*"/, '<rect x="64" y="-120" width="84" height="54" rx="7" fill="#FFF3C4" fill-opacity=".18"'), [260, 172]);
 add('traininside', flat(56, -128, 100, 70, '#FFF0BE') + L('M76-128v20M136-128v20', 1.8), [160, 130]);
