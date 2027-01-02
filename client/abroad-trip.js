@@ -160,7 +160,7 @@ quest('v-kids', '子', '子[こ]ども=子供 と 一緒[いっしょ] に', 'Ou
     say('店員', 'お子様[こさま] は おいくつ です か。', 'How old is your little one?'),
     gap('Three.', '＿＿ です。', ['三歳[さんさい]', '三時[さんじ]', '三枚[さんまい]'], 'Three.|歳 counts years of age.')),
   lost: part('N4', 'shop', 'penguin', 'Your child has wandered off', 'You looked at a hat for four seconds.', 'Found a small explorer', ['kitten', 'ask', 'say:いた'], ['おもちゃ売り場にいた', 'In the toy department', 'love', 'Of course they were. They\'d made friends with a robot.'],
-    gap('Tell the nearest member of staff.', '子[こ]ども=子供 が ＿＿ に なりました=なる。', ['迷子[まいご]', '元気[げんき]', '先生[せんせい]'], 'My child is lost.|迷子 is a lost child. They\'ll know what to do at once.'),
+    gap('Tell the nearest staff member.', '子[こ]ども=子供 が ＿＿ に なりました=なる。', ['迷子[まいご]', '元気[げんき]', '先生[せんせい]'], 'My child is lost.|迷子 is a lost child. They\'ll know what to do at once.'),
     say('店員', 'お子様[こさま] の 服[ふく] の 色[いろ] を 教[おし]えて=教える ください。', 'What color are their clothes?'),
     ask('A yellow shirt and blue pants.', yes('黄色[きいろ] の シャツ と、青[あお]い ズボン です。', 'A yellow shirt and blue pants.'), hmm('黄色[きいろ] です。', 'Yellow.', 'A good start. Add what\'s yellow, and the pants.')),
     say('アナウンス', '黄色[きいろ] の シャツ を 着[き]た=着る 三歳[さんさい] の お子様[こさま] を お預[あず]かり して おります=おる。', 'We are looking after a three-year-old in a yellow shirt.'),
